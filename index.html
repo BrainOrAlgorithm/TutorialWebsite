@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>泉城题库 · 济南市中高考全科真题与模拟题库</title>
+  <meta name="description" content="专为济南市初高中学生打造的中考、高考全学科真题与各区县模拟题库，支持手机端与电脑端完美适配。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand" id="brandHome">
+        <span class="brand-icon">泉</span>
+        <div class="brand-text">
+          <span class="brand-title">泉城题库</span>
+          <span class="brand-sub">济南中高考全科真题库</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <button class="nav-tab active" data-stage="all">全部题库</button>
+        <button class="nav-tab" data-stage="zhongkao">济南中考</button>
+        <button class="nav-tab" data-stage="gaokao">济南高考</button>
+        <button class="nav-tab" id="navFavoritesBtn">我的收藏 <span class="badge-count" id="favCountBadge">0</span></button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm" id="authBtn">手机号登录 / 注册</button>
+        <div class="user-pill hidden" id="userPill">
+          <span class="user-avatar" id="userAvatar">学</span>
+          <span class="user-phone" id="userPhoneText"></span>
+          <button class="btn-link" id="logoutBtn" title="退出登录">退出</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 移动端底部学段切换栏 -->
+  <div class="mobile-stage-bar">
+    <button class="mobile-stage-btn active" data-stage="all">全部</button>
+    <button class="mobile-stage-btn" data-stage="zhongkao">济南中考</button>
+    <button class="mobile-stage-btn" data-stage="gaokao">济南高考</button>
+    <button class="mobile-stage-btn" id="mobileFavBtn">收藏 (<span id="mobileFavCount">0</span>)</button>
+  </div>
+
+  <!-- Hero 区域 -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-badge">2021–2026 济南市统考 &amp; 各区县一模/二模</div>
+      <h1 class="hero-title">济南市中高考全科真题与模拟题库</h1>
+      <p class="hero-desc">
+        汇集济南市历下、市中、槐荫、天桥、历城、长清、章丘等区县中高考真题与优质模拟题，覆盖九大学科，电脑与手机端均可流畅刷题。
+      </p>
+
+      <!-- 搜索框 -->
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="搜索题目关键词、知识点、年份或区县（如：二次函数、历下区一模）..."
+          autocomplete="off"
+        />
+        <button class="btn btn-primary search-clear hidden" id="clearSearchBtn">清空</button>
+      </div>
+
+      <!-- 统计概览 -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" id="statTotal">0</span>
+          <span class="stat-label">精选试题/套卷</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">9</span>
+          <span class="stat-label">全学科覆盖</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">济南区县同步</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主体内容区 -->
+  <main class="container main-content">
+    <!-- 筛选栏 -->
+    <section class="filters-panel" aria-label="题目筛选">
+      <div class="filter-group">
+        <span class="filter-label">学科：</span>
+        <div class="filter-pills" id="subjectFilters">
+          <button class="pill active" data-subject="all">全部学科</button>
+          <button class="pill" data-subject="语文">语文</button>
+          <button class="pill" data-subject="数学">数学</button>
+          <button class="pill" data-subject="英语">英语</button>
+          <button class="pill" data-subject="物理">物理</button>
+          <button class="pill" data-subject="化学">化学</button>
+          <button class="pill" data-subject="道法/政治">道法/政治</button>
+          <button class="pill" data-subject="历史">历史</button>
+          <button class="pill" data-subject="地理">地理</button>
+          <button class="pill" data-subject="生物">生物</button>
+        </div>
+      </div>
+
+      <div class="filter-row-secondary">
+        <div class="select-wrap">
+          <label for="yearFilter">年份：</label>
+          <select id="yearFilter">
+            <option value="all">全部年份</option>
+            <option value="2025">2025年</option>
+            <option value="2024">2024年</option>
+            <option value="2023">2023年</option>
+            <option value="2022">2022年</option>
+          </select>
+        </div>
+
+        <div class="select-wrap">
+          <label for="districtFilter">区县/来源：</label>
+          <select id="districtFilter">
+            <option value="all">全部区县</option>
+            <option value="济南市统考">济南市统考</option>
+            <option value="历下区">历下区</option>
+            <option value="市中区">市中区</option>
+            <option value="槐荫区">槐荫区</option>
+            <option value="天桥区">天桥区</option>
+            <option value="历城区">历城区</option>
+            <option value="章丘区">章丘区</option>
+          </select>
+        </div>
+
+        <div class="select-wrap">
+          <label for="difficultyFilter">难度：</label>
+          <select id="difficultyFilter">
+            <option value="all">全部难度</option>
+            <option value="基础">基础</option>
+            <option value="中等">中等</option>
+            <option value="压轴">压轴</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- 结果计数 -->
+    <div class="results-bar">
+      <span id="resultsCountText">正在加载题库...</span>
+      <button class="btn-link hidden" id="resetFiltersBtn">重置所有筛选</button>
+    </div>
+
+    <!-- 题目卡片网格 -->
+    <section class="question-grid" id="questionGrid"></section>
+
+    <!-- 空状态 -->
+    <div class="empty-state hidden" id="emptyState">
+      <div class="empty-icon">📚</div>
+      <h3>暂无匹配的题目</h3>
+      <p>试试切换学科、年份或清空搜索关键词。</p>
+      <button class="btn btn-primary" id="emptyResetBtn">查看全部题目</button>
+    </div>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>泉城题库</strong> · 专注于济南市中高考全学科真题收集与整理</p>
+      <p class="footer-sub">支持桌面端与移动端自适应访问 · 开源托管于 GitHub (BrainOrAlgorithm/TutorialWebsite)</p>
+    </div>
+  </footer>
+
+  <!-- 题目详情与解析弹窗 -->
+  <div class="modal-backdrop hidden" id="questionModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button class="modal-close" id="closeQuestionModal" aria-label="关闭">&times;</button>
+      </div>
+      <div class="modal-body">
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-question-content" id="modalContent"></div>
+
+        <!-- 选项区（如果是选择题） -->
+        <div class="modal-options hidden" id="modalOptions"></div>
+
+        <!-- 答案与解析区（需手机号登录后解锁） -->
+        <div class="answer-section" id="answerSection">
+          <div class="answer-locked" id="answerLocked">
+            <div class="lock-icon">🔒</div>
+            <h4>注册/登录后查看完整答案与名师解析</h4>
+            <p>使用手机号快速注册登录，即可免费解锁济南中高考全科答案、思路点拨与收藏功能。</p>
+            <button class="btn btn-primary" id="unlockLoginBtn">立即手机号登录 / 注册</button>
+          </div>
+          <div class="answer-unlocked hidden" id="answerUnlocked">
+            <div class="answer-header">
+              <span>参考答案与解析</span>
+              <span class="answer-tag">已解锁</span>
+            </div>
+            <div class="answer-box" id="modalAnswerText"></div>
+            <div class="analysis-box" id="modalAnalysisText"></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" id="modalFavBtn">☆ 收藏本题</button>
+        <button class="btn btn-primary" id="modalDoneBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 手机号注册 / 登录弹窗 -->
+  <div class="modal-backdrop hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="authModalTitle">手机号登录 / 注册</h3>
+        <button class="modal-close" id="closeAuthModal" aria-label="关闭">&times;</button>
+      </div>
+      <form class="modal-body auth-form" id="authForm">
+        <p class="auth-tip">未注册的手机号验证后将自动创建账号，解锁全科真题答案与收藏功能。</p>
+
+        <div class="form-group">
+          <label for="phoneInput">手机号码</label>
+          <div class="input-prefix-wrap">
+            <span class="input-prefix">+86</span>
+            <input
+              type="tel"
+              id="phoneInput"
+              maxlength="11"
+              placeholder="请输入11位中国大陆手机号"
+              required
+            />
+          </div>
+          <span class="form-error hidden" id="phoneError">请输入正确的11位手机号码</span>
+        </div>
+
+        <div class="form-group">
+          <label for="codeInput">短信验证码</label>
+          <div class="code-row">
+            <input
+              type="text"
+              id="codeInput"
+              maxlength="6"
+              placeholder="6位验证码"
+              required
+            />
+            <button type="button" class="btn btn-outline btn-code" id="sendCodeBtn">获取验证码</button>
+          </div>
+          <span class="form-hint" id="codeHint">演示模式：点击“获取验证码”将生成测试验证码</span>
+          <span class="form-error hidden" id="codeError">验证码错误，请重新输入</span>
+        </div>
+
+        <div class="form-group">
+          <label for="nicknameInput">学生昵称（选填）</label>
+          <input
+            type="text"
+            id="nicknameInput"
+            maxlength="16"
+            placeholder="例如：历下区初三同学"
+          />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">立即登录 / 注册</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast 提示 -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
