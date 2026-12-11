@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>泉城题库 · 济南市中高考全科真题与模拟题库</title>
-  <meta name="description" content="专为济南市初高中学生打造的中考、高考全学科真题与各区县模拟题库，支持手机端与电脑端完美适配。" />
+  <title>泉城学库 · 济南市初高中全科题库与在线电子教材</title>
+  <meta name="description" content="专为济南市七年级至高三学生打造的中高考全学科真题题库与在线电子教材听读平台，电脑端与手机端完美适配。" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -14,16 +14,22 @@
       <a href="#" class="brand" id="brandHome">
         <span class="brand-icon">泉</span>
         <div class="brand-text">
-          <span class="brand-title">泉城题库</span>
-          <span class="brand-sub">济南中高考全科真题库</span>
+          <span class="brand-title">泉城学库</span>
+          <span class="brand-sub">济南中高考题库 · 在线电子教材</span>
         </div>
       </a>
 
       <nav class="nav-links" aria-label="主导航">
-        <button class="nav-tab active" data-stage="all">全部题库</button>
-        <button class="nav-tab" data-stage="zhongkao">济南中考</button>
-        <button class="nav-tab" data-stage="gaokao">济南高考</button>
-        <button class="nav-tab" id="navFavoritesBtn">我的收藏 <span class="badge-count" id="favCountBadge">0</span></button>
+        <button class="nav-tab active" data-view="questions">
+          <span class="nav-tab-icon">📝</span>真题题库
+        </button>
+        <button class="nav-tab" data-view="textbooks">
+          <span class="nav-tab-icon">📖</span>电子教材 · 在线听读
+        </button>
+        <button class="nav-tab" data-view="favorites" id="navFavoritesBtn">
+          <span class="nav-tab-icon">⭐</span>我的书架与收藏
+          <span class="badge-count" id="favCountBadge">0</span>
+        </button>
       </nav>
 
       <div class="nav-actions">
@@ -37,24 +43,23 @@
     </div>
   </header>
 
-  <!-- 移动端底部学段切换栏 -->
+  <!-- 移动端吸顶模式切换栏 -->
   <div class="mobile-stage-bar">
-    <button class="mobile-stage-btn active" data-stage="all">全部</button>
-    <button class="mobile-stage-btn" data-stage="zhongkao">济南中考</button>
-    <button class="mobile-stage-btn" data-stage="gaokao">济南高考</button>
-    <button class="mobile-stage-btn" id="mobileFavBtn">收藏 (<span id="mobileFavCount">0</span>)</button>
+    <button class="mobile-stage-btn active" data-view="questions">📝 真题题库</button>
+    <button class="mobile-stage-btn" data-view="textbooks">📖 电子教材</button>
+    <button class="mobile-stage-btn" data-view="favorites" id="mobileFavBtn">⭐ 收藏 (<span id="mobileFavCount">0</span>)</button>
   </div>
 
   <!-- Hero 区域 -->
   <section class="hero">
     <div class="container hero-inner">
-      <div class="hero-badge">2021–2026 济南市统考 &amp; 各区县一模/二模</div>
-      <h1 class="hero-title">济南市中高考全科真题与模拟题库</h1>
-      <p class="hero-desc">
-        汇集济南市历下、市中、槐荫、天桥、历城、长清、章丘等区县中高考真题与优质模拟题，覆盖九大学科，电脑与手机端均可流畅刷题。
+      <div class="hero-badge" id="heroBadge">济南市初高中全覆盖 · 七年级至高三同步</div>
+      <h1 class="hero-title" id="heroTitle">济南市中高考全科题库 &amp; 在线有声教材</h1>
+      <p class="hero-desc" id="heroDesc">
+        按年级、学科、区县精准归类济南中高考真题与模拟卷，配套全学科同步电子教材，支持在线阅读与语音听读，手机电脑随时学。
       </p>
 
-      <!-- 搜索框 -->
+      <!-- 全局搜索框 -->
       <div class="search-box">
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="11" cy="11" r="8"></circle>
@@ -63,7 +68,7 @@
         <input
           type="text"
           id="searchInput"
-          placeholder="搜索题目关键词、知识点、年份或区县（如：二次函数、历下区一模）..."
+          placeholder="搜索题目、知识点、年级或教材课文（如：七年级、二次函数、济南的冬天）..."
           autocomplete="off"
         />
         <button class="btn btn-primary search-clear hidden" id="clearSearchBtn">清空</button>
@@ -72,18 +77,23 @@
       <!-- 统计概览 -->
       <div class="hero-stats">
         <div class="stat-item">
-          <span class="stat-num" id="statTotal">0</span>
-          <span class="stat-label">精选试题/套卷</span>
+          <span class="stat-num" id="statQuestions">0</span>
+          <span class="stat-label">精选试题</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" id="statTextbooks">0</span>
+          <span class="stat-label">同步电子教材</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">6</span>
+          <span class="stat-label">七年级–高三</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
           <span class="stat-num">9</span>
           <span class="stat-label">全学科覆盖</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-num">10+</span>
-          <span class="stat-label">济南区县同步</span>
         </div>
       </div>
     </div>
@@ -91,85 +101,213 @@
 
   <!-- 主体内容区 -->
   <main class="container main-content">
-    <!-- 筛选栏 -->
-    <section class="filters-panel" aria-label="题目筛选">
-      <div class="filter-group">
-        <span class="filter-label">学科：</span>
-        <div class="filter-pills" id="subjectFilters">
-          <button class="pill active" data-subject="all">全部学科</button>
-          <button class="pill" data-subject="语文">语文</button>
-          <button class="pill" data-subject="数学">数学</button>
-          <button class="pill" data-subject="英语">英语</button>
-          <button class="pill" data-subject="物理">物理</button>
-          <button class="pill" data-subject="化学">化学</button>
-          <button class="pill" data-subject="道法/政治">道法/政治</button>
-          <button class="pill" data-subject="历史">历史</button>
-          <button class="pill" data-subject="地理">地理</button>
-          <button class="pill" data-subject="生物">生物</button>
+    <!-- ==================== 视图一：真题题库 ==================== -->
+    <div id="questionsView">
+      <section class="filters-panel" aria-label="题目筛选">
+        <!-- 学段 -->
+        <div class="filter-group">
+          <span class="filter-label">学段：</span>
+          <div class="filter-pills" id="qStageFilters">
+            <button class="pill active" data-stage="all">全部学段</button>
+            <button class="pill" data-stage="zhongkao">初中 · 济南中考</button>
+            <button class="pill" data-stage="gaokao">高中 · 济南高考</button>
+          </div>
         </div>
+
+        <!-- 年级 -->
+        <div class="filter-group">
+          <span class="filter-label">年级：</span>
+          <div class="filter-pills" id="qGradeFilters">
+            <button class="pill active" data-grade="all">全部年级</button>
+            <button class="pill" data-grade="七年级" data-grade-stage="zhongkao">七年级</button>
+            <button class="pill" data-grade="八年级" data-grade-stage="zhongkao">八年级</button>
+            <button class="pill" data-grade="九年级" data-grade-stage="zhongkao">九年级</button>
+            <button class="pill" data-grade="高一" data-grade-stage="gaokao">高一</button>
+            <button class="pill" data-grade="高二" data-grade-stage="gaokao">高二</button>
+            <button class="pill" data-grade="高三" data-grade-stage="gaokao">高三</button>
+          </div>
+        </div>
+
+        <!-- 学科 -->
+        <div class="filter-group">
+          <span class="filter-label">学科：</span>
+          <div class="filter-pills" id="qSubjectFilters">
+            <button class="pill active" data-subject="all">全部学科</button>
+            <button class="pill" data-subject="语文">语文</button>
+            <button class="pill" data-subject="数学">数学</button>
+            <button class="pill" data-subject="英语">英语</button>
+            <button class="pill" data-subject="物理">物理</button>
+            <button class="pill" data-subject="化学">化学</button>
+            <button class="pill" data-subject="道法/政治">道法/政治</button>
+            <button class="pill" data-subject="历史">历史</button>
+            <button class="pill" data-subject="地理">地理</button>
+            <button class="pill" data-subject="生物">生物</button>
+          </div>
+        </div>
+
+        <!-- 二级条件 -->
+        <div class="filter-row-secondary">
+          <div class="select-wrap">
+            <label for="yearFilter">年份：</label>
+            <select id="yearFilter">
+              <option value="all">全部年份</option>
+              <option value="2025">2025年</option>
+              <option value="2024">2024年</option>
+              <option value="2023">2023年</option>
+              <option value="2022">2022年</option>
+            </select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="districtFilter">区县/来源：</label>
+            <select id="districtFilter">
+              <option value="all">全部区县</option>
+              <option value="济南市统考">济南市统考</option>
+              <option value="历下区">历下区</option>
+              <option value="市中区">市中区</option>
+              <option value="槐荫区">槐荫区</option>
+              <option value="天桥区">天桥区</option>
+              <option value="历城区">历城区</option>
+              <option value="长清区">长清区</option>
+              <option value="章丘区">章丘区</option>
+            </select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="difficultyFilter">难度：</label>
+            <select id="difficultyFilter">
+              <option value="all">全部难度</option>
+              <option value="基础">基础</option>
+              <option value="中等">中等</option>
+              <option value="压轴">压轴</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <span id="resultsCountText">正在加载题库...</span>
+        <button class="btn-link hidden" id="resetFiltersBtn">重置所有筛选</button>
       </div>
 
-      <div class="filter-row-secondary">
-        <div class="select-wrap">
-          <label for="yearFilter">年份：</label>
-          <select id="yearFilter">
-            <option value="all">全部年份</option>
-            <option value="2025">2025年</option>
-            <option value="2024">2024年</option>
-            <option value="2023">2023年</option>
-            <option value="2022">2022年</option>
-          </select>
-        </div>
+      <section class="question-grid" id="questionGrid"></section>
 
-        <div class="select-wrap">
-          <label for="districtFilter">区县/来源：</label>
-          <select id="districtFilter">
-            <option value="all">全部区县</option>
-            <option value="济南市统考">济南市统考</option>
-            <option value="历下区">历下区</option>
-            <option value="市中区">市中区</option>
-            <option value="槐荫区">槐荫区</option>
-            <option value="天桥区">天桥区</option>
-            <option value="历城区">历城区</option>
-            <option value="章丘区">章丘区</option>
-          </select>
-        </div>
-
-        <div class="select-wrap">
-          <label for="difficultyFilter">难度：</label>
-          <select id="difficultyFilter">
-            <option value="all">全部难度</option>
-            <option value="基础">基础</option>
-            <option value="中等">中等</option>
-            <option value="压轴">压轴</option>
-          </select>
-        </div>
+      <div class="empty-state hidden" id="emptyState">
+        <div class="empty-icon">📚</div>
+        <h3>暂无匹配的题目</h3>
+        <p>试试切换年级、学科或清空搜索关键词，后续也将持续补录更多济南真题。</p>
+        <button class="btn btn-primary" id="emptyResetBtn">查看全部题目</button>
       </div>
-    </section>
-
-    <!-- 结果计数 -->
-    <div class="results-bar">
-      <span id="resultsCountText">正在加载题库...</span>
-      <button class="btn-link hidden" id="resetFiltersBtn">重置所有筛选</button>
     </div>
 
-    <!-- 题目卡片网格 -->
-    <section class="question-grid" id="questionGrid"></section>
+    <!-- ==================== 视图二：电子教材 · 在线听读 ==================== -->
+    <div id="textbooksView" class="hidden">
+      <section class="filters-panel" aria-label="电子教材筛选">
+        <div class="filter-group">
+          <span class="filter-label">学段：</span>
+          <div class="filter-pills" id="tbStageFilters">
+            <button class="pill active" data-tb-stage="all">全部学段</button>
+            <button class="pill" data-tb-stage="zhongkao">初中教材（七–九年级）</button>
+            <button class="pill" data-tb-stage="gaokao">高中教材（高一–高三）</button>
+          </div>
+        </div>
 
-    <!-- 空状态 -->
-    <div class="empty-state hidden" id="emptyState">
-      <div class="empty-icon">📚</div>
-      <h3>暂无匹配的题目</h3>
-      <p>试试切换学科、年份或清空搜索关键词。</p>
-      <button class="btn btn-primary" id="emptyResetBtn">查看全部题目</button>
+        <div class="filter-group">
+          <span class="filter-label">年级：</span>
+          <div class="filter-pills" id="tbGradeFilters">
+            <button class="pill active" data-tb-grade="all">全部年级</button>
+            <button class="pill" data-tb-grade="七年级" data-grade-stage="zhongkao">七年级</button>
+            <button class="pill" data-tb-grade="八年级" data-grade-stage="zhongkao">八年级</button>
+            <button class="pill" data-tb-grade="九年级" data-grade-stage="zhongkao">九年级</button>
+            <button class="pill" data-tb-grade="高一" data-grade-stage="gaokao">高一</button>
+            <button class="pill" data-tb-grade="高二" data-grade-stage="gaokao">高二</button>
+            <button class="pill" data-tb-grade="高三" data-grade-stage="gaokao">高三</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">学科：</span>
+          <div class="filter-pills" id="tbSubjectFilters">
+            <button class="pill active" data-tb-subject="all">全部学科</button>
+            <button class="pill" data-tb-subject="语文">语文</button>
+            <button class="pill" data-tb-subject="数学">数学</button>
+            <button class="pill" data-tb-subject="英语">英语</button>
+            <button class="pill" data-tb-subject="物理">物理</button>
+            <button class="pill" data-tb-subject="化学">化学</button>
+            <button class="pill" data-tb-subject="道法/政治">道法/政治</button>
+            <button class="pill" data-tb-subject="历史">历史</button>
+            <button class="pill" data-tb-subject="地理">地理</button>
+            <button class="pill" data-tb-subject="生物">生物</button>
+          </div>
+        </div>
+
+        <div class="filter-row-secondary">
+          <div class="select-wrap">
+            <label for="tbTermFilter">册次：</label>
+            <select id="tbTermFilter">
+              <option value="all">全部册次</option>
+              <option value="上册">上册</option>
+              <option value="下册">下册</option>
+              <option value="必修">必修</option>
+              <option value="选择性必修">选择性必修</option>
+            </select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="tbEditionFilter">版本：</label>
+            <select id="tbEditionFilter">
+              <option value="all">全部版本</option>
+              <option value="人教版">人教版（部编）</option>
+              <option value="鲁教版">鲁教版</option>
+              <option value="外研版">外研版</option>
+              <option value="鲁科版">鲁科版</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <span id="tbResultsCountText">正在加载电子教材...</span>
+        <button class="btn-link hidden" id="tbResetFiltersBtn">重置教材筛选</button>
+      </div>
+
+      <section class="textbook-grid" id="textbookGrid"></section>
+
+      <div class="empty-state hidden" id="tbEmptyState">
+        <div class="empty-icon">📖</div>
+        <h3>暂无匹配的电子教材</h3>
+        <p>可以切换年级、学科或版本查看，后续将陆续补全济南市各年级全套教材。</p>
+        <button class="btn btn-primary" id="tbEmptyResetBtn">查看全部教材</button>
+      </div>
+    </div>
+
+    <!-- ==================== 视图三：我的书架与收藏 ==================== -->
+    <div id="favoritesView" class="hidden">
+      <div class="fav-section">
+        <div class="fav-section-header">
+          <h2>📖 我收藏的电子教材</h2>
+          <span class="fav-sub-count" id="favTbCountText">0 册</span>
+        </div>
+        <section class="textbook-grid" id="favTextbookGrid"></section>
+        <div class="empty-state-mini hidden" id="favTbEmpty">暂无收藏教材，去“电子教材”添加常用课本到书架吧。</div>
+      </div>
+
+      <div class="fav-section">
+        <div class="fav-section-header">
+          <h2>📝 我收藏的真题与错题</h2>
+          <span class="fav-sub-count" id="favQCountText">0 题</span>
+        </div>
+        <section class="question-grid" id="favQuestionGrid"></section>
+        <div class="empty-state-mini hidden" id="favQEmpty">暂无收藏试题，去“真题题库”标记重点或错题吧。</div>
+      </div>
     </div>
   </main>
 
   <!-- 页脚 -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p><strong>泉城题库</strong> · 专注于济南市中高考全学科真题收集与整理</p>
-      <p class="footer-sub">支持桌面端与移动端自适应访问 · 开源托管于 GitHub (BrainOrAlgorithm/TutorialWebsite)</p>
+      <p><strong>泉城学库</strong> · 济南市七年级至高三全科题库 &amp; 在线电子教材听读平台</p>
+      <p class="footer-sub">电脑端与手机端自适应排版 · 开源托管于 GitHub (BrainOrAlgorithm/TutorialWebsite)</p>
     </div>
   </footer>
 
@@ -185,15 +323,15 @@
         <div class="modal-meta" id="modalMeta"></div>
         <div class="modal-question-content" id="modalContent"></div>
 
-        <!-- 选项区（如果是选择题） -->
+        <!-- 选项区 -->
         <div class="modal-options hidden" id="modalOptions"></div>
 
-        <!-- 答案与解析区（需手机号登录后解锁） -->
+        <!-- 答案与解析区 -->
         <div class="answer-section" id="answerSection">
           <div class="answer-locked" id="answerLocked">
             <div class="lock-icon">🔒</div>
-            <h4>注册/登录后查看完整答案与名师解析</h4>
-            <p>使用手机号快速注册登录，即可免费解锁济南中高考全科答案、思路点拨与收藏功能。</p>
+            <h4>手机号登录 / 注册后查看完整答案与名师解析</h4>
+            <p>快速验证手机号即可免费解锁全科答案、思路点拨、教材全部章节及个人收藏功能。</p>
             <button class="btn btn-primary" id="unlockLoginBtn">立即手机号登录 / 注册</button>
           </div>
           <div class="answer-unlocked hidden" id="answerUnlocked">
@@ -213,6 +351,83 @@
     </div>
   </div>
 
+  <!-- 电子教材在线阅读与听读弹窗 -->
+  <div class="modal-backdrop hidden" id="textbookModal" role="dialog" aria-modal="true" aria-labelledby="tbModalTitle">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div class="tb-modal-head-info">
+          <h3 id="tbModalTitle">电子教材</h3>
+          <span class="tb-modal-subtitle" id="tbModalSubtitle"></span>
+        </div>
+        <div class="tb-header-actions">
+          <button class="btn btn-outline btn-sm" id="tbFavBtn">☆ 加入书架</button>
+          <button class="modal-close" id="closeTextbookModal" aria-label="关闭">&times;</button>
+        </div>
+      </div>
+
+      <div class="reader-layout">
+        <!-- 章节目录 -->
+        <aside class="reader-sidebar" id="readerChapterList" aria-label="教材目录"></aside>
+
+        <!-- 阅读与听读主区 -->
+        <div class="reader-main" id="readerMain">
+          <!-- 在线听读播放器 -->
+          <div class="audio-bar">
+            <div class="audio-controls">
+              <button class="btn btn-primary btn-sm" id="audioPlayBtn">▶ 在线听读</button>
+              <button class="btn btn-outline btn-sm hidden" id="audioPauseBtn">⏸ 暂停</button>
+              <button class="btn btn-outline btn-sm" id="audioStopBtn">⏹ 停止</button>
+            </div>
+
+            <div class="audio-status" id="audioStatus">
+              <span class="audio-dot" id="audioDot"></span>
+              <span id="audioStatusText">点击“在线听读”即可朗读当前课文</span>
+            </div>
+
+            <div class="audio-tools">
+              <label class="speed-select-wrap" title="语速">
+                语速
+                <select id="audioSpeedSelect">
+                  <option value="0.75">0.75x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.25">1.25x</option>
+                  <option value="1.5">1.5x</option>
+                </select>
+              </label>
+              <button class="btn btn-outline btn-xs" id="fontDecBtn" title="缩小字号">A-</button>
+              <button class="btn btn-outline btn-xs" id="fontIncBtn" title="放大字号">A+</button>
+              <button class="btn btn-outline btn-xs" id="eyeCareBtn" title="切换护眼模式">护眼</button>
+            </div>
+          </div>
+
+          <!-- 章节正文 -->
+          <div class="reader-content-wrap" id="readerContentWrap">
+            <h2 class="chapter-title" id="chapterTitle"></h2>
+            <div class="chapter-meta" id="chapterMeta"></div>
+
+            <!-- 未登录锁定提示（第2章及以后） -->
+            <div class="answer-locked hidden" id="chapterLocked">
+              <div class="lock-icon">🔒</div>
+              <h4>登录后解锁全册教材阅读与在线听读</h4>
+              <p>第一章支持免费试读试听，使用手机号登录后即可解锁整册全部单元课文与核心知识点笔记。</p>
+              <button class="btn btn-primary" id="chapterUnlockBtn">立即手机号登录 / 注册</button>
+            </div>
+
+            <!-- 章节正文与核心笔记 -->
+            <div id="chapterUnlockedArea">
+              <article class="chapter-text" id="chapterText"></article>
+
+              <div class="chapter-notes" id="chapterNotesBox">
+                <div class="chapter-notes-title">📌 本课核心知识点 / 学习要点</div>
+                <div class="chapter-notes-body" id="chapterNotes"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- 手机号注册 / 登录弹窗 -->
   <div class="modal-backdrop hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
     <div class="modal-card modal-sm">
@@ -221,7 +436,7 @@
         <button class="modal-close" id="closeAuthModal" aria-label="关闭">&times;</button>
       </div>
       <form class="modal-body auth-form" id="authForm">
-        <p class="auth-tip">未注册的手机号验证后将自动创建账号，解锁全科真题答案与收藏功能。</p>
+        <p class="auth-tip">未注册的手机号验证后将自动创建账号，解锁全科真题答案、完整电子教材与书架收藏。</p>
 
         <div class="form-group">
           <label for="phoneInput">手机号码</label>
@@ -255,6 +470,19 @@
         </div>
 
         <div class="form-group">
+          <label for="gradeSelectInput">所在年级（选填）</label>
+          <select id="gradeSelectInput" class="form-select">
+            <option value="">暂不选择</option>
+            <option value="七年级">七年级</option>
+            <option value="八年级">八年级</option>
+            <option value="九年级">九年级</option>
+            <option value="高一">高一</option>
+            <option value="高二">高二</option>
+            <option value="高三">高三</option>
+          </select>
+        </div>
+
+        <div class="form-group">
           <label for="nicknameInput">学生昵称（选填）</label>
           <input
             type="text"
@@ -273,6 +501,7 @@
   <div class="toast hidden" id="toast"></div>
 
   <script src="data.js"></script>
+  <script src="textbooks.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
