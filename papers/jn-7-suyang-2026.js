@@ -1,18 +1,19 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-en-suyang-2026",
-  title: "2025-2026学年济南市七年级英语学情与素养发展评估",
-  shortTitle: "七年级英语学情与素养发展评估",
+  title: "2026年济南市章丘区七年级（上）期末英语真题卷（2025-2026学年）",
+  shortTitle: "2026章丘区七年级（上）期末英语真题",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "七年级",
   term: "上册期末",
   subject: "英语",
   year: "2026",
-  district: "济南市统考",
+  schoolYear: "2025-2026学年",
+  district: "章丘区",
   totalScore: 120,
   examTime: "笔试 90 分钟（含听力全卷150分）",
-  tags: ["2026真题", "素养评估", "含逐题解析", "含专属讲义", "可下载Word"],
+  tags: ["2026真题", "章丘区", "含逐题解析", "含专属讲义", "可下载Word"],
   summary: "完整收录济南市七年级英语学情与素养发展评估笔试全卷（阅读A国际家庭日、B时间银行、C华南虎保护、六选五春节、标题匹配、文具店补全对话、Lily生日爱心三明治完形、词汇语法、情境运用及《My Shining Classmate》作文），附名师权威答案、逐题解析与专属讲义。",
   sections: [
     {
