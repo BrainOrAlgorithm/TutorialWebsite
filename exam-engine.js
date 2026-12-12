@@ -62,6 +62,81 @@
     return `${secId}__${num}`;
   }
 
+  function getSectionVisualId(paper, sec) {
+    if (sec.visualId) return sec.visualId;
+    const map = window.JINAN_PAPER_VISUAL_MAP && window.JINAN_PAPER_VISUAL_MAP.sections;
+    return map ? map[`${paper.id}::${sec.id}`] || "" : "";
+  }
+
+  function getQuestionVisualId(paper, sec, q) {
+    if (q.imageId) return q.imageId;
+    const map = window.JINAN_PAPER_VISUAL_MAP && window.JINAN_PAPER_VISUAL_MAP.questions;
+    return map ? map[`${paper.id}::${sec.id}::${q.num}`] || "" : "";
+  }
+
+  function getIllustrationSVG(id) {
+    if (!id || !window.JINAN_ILLUSTRATIONS) return "";
+    return window.JINAN_ILLUSTRATIONS[id] || "";
+  }
+
+  function stripPictureSpoiler(stem) {
+    return String(stem || "").replace(/^【图片情景：[^】]+】\s*/u, "");
+  }
+
+  function openZoomModal(visualId, title) {
+    const svg = getIllustrationSVG(visualId);
+    const modal = document.getElementById("imgZoomModal");
+    const body = document.getElementById("imgZoomBody");
+    const heading = document.getElementById("imgZoomTitle");
+    if (!svg || !modal || !body) return;
+    if (heading) heading.textContent = title || "试题插图放大查看";
+    body.innerHTML = svg;
+    modal.classList.remove("hidden");
+  }
+
+  function closeZoomModal() {
+    const modal = document.getElementById("imgZoomModal");
+    if (modal) modal.classList.add("hidden");
+  }
+
+  function svgToPngDataURL(svgStr) {
+    return new Promise((resolve) => {
+      try {
+        const vbMatch = svgStr.match(/viewBox="0 0 (\d+) (\d+)"/);
+        const origW = vbMatch ? Number(vbMatch[1]) : 360;
+        const origH = vbMatch ? Number(vbMatch[2]) : 230;
+        const scale = 2;
+        const blob = new Blob([svgStr], { type: "image/svg+xml;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const img = new Image();
+        img.onload = () => {
+          try {
+            const canvas = document.createElement("canvas");
+            canvas.width = origW * scale;
+            canvas.height = origH * scale;
+            const ctx = canvas.getContext("2d");
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            const pngUrl = canvas.toDataURL("image/png");
+            URL.revokeObjectURL(url);
+            resolve({ src: pngUrl, w: origW, h: origH });
+          } catch {
+            URL.revokeObjectURL(url);
+            resolve({ src: "", w: origW, h: origH });
+          }
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(url);
+          resolve({ src: "", w: origW, h: origH });
+        };
+        img.src = url;
+      } catch {
+        resolve({ src: "", w: 360, h: 230 });
+      }
+    });
+  }
+
   function getProgressStorageKey(paperId) {
     return `${PROGRESS_PREFIX}${paperId}`;
   }
@@ -417,12 +492,46 @@
       }
     }
 
+    const visualId = getQuestionVisualId(engineState.paper, sec, q);
+    const visualSVG = getIllustrationSVG(visualId);
+    const displayStem = visualSVG ? stripPictureSpoiler(q.stem) : q.stem;
+
+    if (visualSVG) {
+      return `
+        <div class="exam-q-card exam-q-has-pic ${cardStateClass}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
+          <div class="exam-q-head">
+            <div class="exam-q-stem-wrap">
+              <span class="exam-q-num">${escapeHTML(q.num)}</span>
+              <span class="pic-q-badge">🖼️ 看图情境题</span>
+            </div>
+            <div class="exam-q-head-right">
+              ${statusBadge}
+              <button type="button" class="btn-q-toggle ${drawerVisible ? "open" : ""}" data-toggle-q-ana="${escapeHTML(key)}">
+                ${drawerVisible ? "收起解析" : "💡 解析与讲义"}
+              </button>
+            </div>
+          </div>
+          <div class="exam-q-pic-layout">
+            <figure class="exam-q-figure" data-zoom-svg="${escapeHTML(visualId)}" data-zoom-title="第 ${escapeHTML(q.num)} 题情景配图（点击关闭返回作答）" title="点击放大查看高清插图">
+              <div class="exam-q-svg-wrap">${visualSVG}</div>
+              <figcaption class="exam-q-figcaption">🔍 点击放大查看配图</figcaption>
+            </figure>
+            <div class="exam-q-pic-right">
+              <div class="exam-q-stem exam-q-dialogue-stem">${renderRichText(displayStem)}</div>
+              ${controlHTML}
+            </div>
+          </div>
+          ${drawerHTML}
+        </div>
+      `;
+    }
+
     return `
       <div class="exam-q-card ${cardStateClass}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
         <div class="exam-q-head">
           <div class="exam-q-stem-wrap">
             <span class="exam-q-num">${escapeHTML(q.num)}</span>
-            <div class="exam-q-stem">${renderRichText(q.stem)}</div>
+            <div class="exam-q-stem">${renderRichText(displayStem)}</div>
           </div>
           <div class="exam-q-head-right">
             ${statusBadge}
@@ -572,6 +681,7 @@
       if (res.correct) secCorrect += 1;
     });
 
+    // 若开启“只看错题”，且本大题全部答对（非作文），提示全对并折叠题目
     let questionsHTML = "";
     if (sec.type === "writing") {
       if (!engineState.wrongOnly) {
@@ -587,6 +697,7 @@
       questionsHTML = `<div class="exam-questions-list">${renderedCards.join("")}</div>`;
     }
 
+    // 备选选项框（六选五 / 七选五 / 标题匹配）
     let optionBankHTML = "";
     if (sec.optionBank && sec.optionBank.length > 0) {
       const usedLetters = new Set();
@@ -614,6 +725,17 @@
       ? `答对 ${secCorrect} / ${qList.length} 题`
       : `已答 ${secAnswered} / ${qList.length} 题`;
 
+    const secVisualId = getSectionVisualId(engineState.paper, sec);
+    const secVisualSVG = getIllustrationSVG(secVisualId);
+    const secVisualHTML = secVisualSVG
+      ? `
+        <figure class="exam-sec-figure" data-zoom-svg="${escapeHTML(secVisualId)}" data-zoom-title="${escapeHTML(getShortSectionTitle(sec.title))} · 图表/示意图" title="点击放大查看高清图表">
+          <div class="exam-sec-svg-wrap">${secVisualSVG}</div>
+          <figcaption class="exam-q-figcaption">📊 配套还原图表 / 思维导图（点击可放大查看）</figcaption>
+        </figure>
+      `
+      : "";
+
     return `
       <section class="exam-section-card" data-sec-id="${escapeHTML(sec.id)}">
         <div class="exam-section-header">
@@ -625,6 +747,7 @@
         </div>
 
         ${sec.instruction ? `<div class="exam-instruction">${renderRichText(sec.instruction)}</div>` : ""}
+        ${secVisualHTML}
         ${renderPassageHTML(sec)}
         ${optionBankHTML}
         ${questionsHTML}
@@ -653,6 +776,7 @@
       .filter(Boolean)
       .join("");
 
+    // 交卷成绩汇总卡
     let resultBannerHTML = "";
     if (engineState.submitted) {
       let comment = "继续加油，结合下方逐题解析与专属名师讲义把错题彻底吃透！";
@@ -681,6 +805,7 @@
       `;
     }
 
+    // 大题快速跳转栏
     const tabsHTML = `
       <button type="button" class="sec-jump-pill ${engineState.activeSectionId === "all" ? "active" : ""}" data-sec-tab="all">
         全部大题 (${paper.sections.length})
@@ -861,6 +986,7 @@
       });
     }
 
+    // 下载与打印按钮
     ["#examDlBlankBtn", "#examBottomDlBlankBtn"].forEach((sel) => {
       const btn = root.querySelector(sel);
       if (btn) btn.addEventListener("click", () => downloadPaperWord(engineState.paper, "blank"));
@@ -874,7 +1000,14 @@
       if (btn) btn.addEventListener("click", () => window.print());
     });
 
+    // 委托点击（选项、跳转空格、展开单题解析、展开/收起讲义、登录、大题标签、朗读范文）
     root.onclick = (e) => {
+      const zoomEl = e.target.closest("[data-zoom-svg]");
+      if (zoomEl) {
+        openZoomModal(zoomEl.dataset.zoomSvg, zoomEl.dataset.zoomTitle);
+        return;
+      }
+
       const loginBtn = e.target.closest("[data-exam-login]");
       if (loginBtn) {
         getBridge().openAuthModal();
@@ -958,12 +1091,14 @@
       }
     };
 
+    // 委托输入（填空题 & 作文草稿，不重渲染以防丢失输入焦点）
     root.oninput = (e) => {
       const fillInput = e.target.closest("[data-fill-q]");
       if (fillInput) {
         const key = fillInput.dataset.fillQ;
         engineState.answers[key] = fillInput.value;
         savePaperProgress();
+        // 同步更新原文里的对应填空芯片与顶部答题数
         const blankBtn = root.querySelector(`[data-jump-q="${CSS.escape(key)}"]`);
         if (blankBtn) {
           const val = fillInput.value.trim();
@@ -1039,8 +1174,8 @@
     }
   }
 
-  // ==================== Word (.doc) 一键导出引擎 ====================
-  function buildWordHTML(paper, mode) {
+  // ==================== Word (.doc) 一键导出引擎（含嵌入配图 PNG） ====================
+  function buildWordHTML(paper, mode, pngMap) {
     const isFull = mode === "full";
     const docTitle = `${paper.title}（${isFull ? "含答案解析与名师讲义版" : "纯题原卷版"}）`;
 
@@ -1048,6 +1183,10 @@
       let body = "";
       if (sec.instruction) {
         body += `<p class="inst">${renderRichText(sec.instruction)}</p>`;
+      }
+      const secVisId = getSectionVisualId(paper, sec);
+      if (secVisId && pngMap[secVisId] && pngMap[secVisId].src) {
+        body += `<p class="doc-img-wrap"><img src="${pngMap[secVisId].src}" width="460" alt="试题图表" /></p>`;
       }
       if (sec.passage) {
         const passageFormatted = renderRichText(sec.passage).replace(/___(\d+)___/g, " ____<u>&nbsp;$1&nbsp;</u>____ ");
@@ -1070,7 +1209,17 @@
         }
       } else {
         body += (sec.questions || []).map((q) => {
-          let qHTML = `<div class="q-item"><p class="q-stem"><strong>${escapeHTML(q.num)}.</strong> ${renderRichText(q.stem)}</p>`;
+          const qVisId = getQuestionVisualId(paper, sec, q);
+          const hasImg = Boolean(qVisId && pngMap[qVisId] && pngMap[qVisId].src);
+          const cleanStem = hasImg ? stripPictureSpoiler(q.stem) : q.stem;
+          let qHTML = `<div class="q-item">`;
+          if (hasImg) {
+            qHTML += `<p class="q-stem"><strong>${escapeHTML(q.num)}.</strong></p>`;
+            qHTML += `<p class="doc-img-wrap"><img src="${pngMap[qVisId].src}" width="260" alt="第${escapeHTML(q.num)}题配图" /></p>`;
+            qHTML += `<p class="q-stem">${renderRichText(cleanStem)}</p>`;
+          } else {
+            qHTML += `<p class="q-stem"><strong>${escapeHTML(q.num)}.</strong> ${renderRichText(cleanStem)}</p>`;
+          }
           if (q.options && q.options.length && sec.type !== "gap75") {
             qHTML += `<p class="q-opts">${q.options.map((o) => `<span class="opt-span">${renderRichText(o)}</span>`).join("&nbsp;&nbsp;&nbsp;&nbsp;")}</p>`;
           } else if (sec.type === "fill" && !isFull) {
@@ -1126,6 +1275,8 @@
           .student-line { text-align: center; font-size: 10pt; border-bottom: 1.5pt solid #1e293b; padding-bottom: 8pt; margin-bottom: 14pt; }
           h2 { font-size: 11.5pt; background: #f1f5f9; padding: 5pt 8pt; border-left: 3pt solid #0284c7; margin: 14pt 0 8pt; font-family: "SimHei", "黑体", sans-serif; }
           .inst { font-style: italic; color: #334155; margin: 4pt 0 8pt; }
+          .doc-img-wrap { margin: 6pt 0 8pt; text-align: left; }
+          .doc-img-wrap img { border: 1pt solid #cbd5e1; border-radius: 4pt; }
           .passage { border: 1pt solid #cbd5e1; background: #fafafa; padding: 8pt 10pt; margin: 6pt 0 10pt; }
           .opt-bank { border: 1pt dashed #64748b; padding: 6pt 10pt; margin: 6pt 0 10pt; }
           .opt-bank p { margin: 2pt 0; }
@@ -1155,7 +1306,7 @@
     `;
   }
 
-  function downloadPaperWord(paperOrId, mode) {
+  async function downloadPaperWord(paperOrId, mode) {
     const paper = typeof paperOrId === "string"
       ? (window.JINAN_PAPERS || []).find((p) => p.id === paperOrId)
       : paperOrId;
@@ -1167,7 +1318,28 @@
       return;
     }
 
-    const html = buildWordHTML(paper, mode);
+    // 收集本卷所有需要嵌入 Word 的插图并批量转为高清 PNG Data URL
+    const visualIds = new Set();
+    (paper.sections || []).forEach((sec) => {
+      const sv = getSectionVisualId(paper, sec);
+      if (sv && getIllustrationSVG(sv)) visualIds.add(sv);
+      (sec.questions || []).forEach((q) => {
+        const qv = getQuestionVisualId(paper, sec, q);
+        if (qv && getIllustrationSVG(qv)) visualIds.add(qv);
+      });
+    });
+
+    const pngMap = {};
+    if (visualIds.size > 0) {
+      getBridge().showToast("正在生成含高清插图的 Word 文档，请稍候...");
+      await Promise.all(
+        Array.from(visualIds).map(async (id) => {
+          pngMap[id] = await svgToPngDataURL(getIllustrationSVG(id));
+        })
+      );
+    }
+
+    const html = buildWordHTML(paper, mode, pngMap);
     const blob = new Blob(["\ufeff", html], { type: "application/msword;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -1182,6 +1354,16 @@
     }, 500);
     getBridge().showToast(`已开始下载：${paper.shortTitle || paper.title}${suffix}.doc`);
   }
+
+  // 绑定图片放大预览弹窗关闭事件
+  document.addEventListener("click", (e) => {
+    if (e.target && (e.target.id === "closeImgZoomModal" || e.target.id === "imgZoomModal")) {
+      closeZoomModal();
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeZoomModal();
+  });
 
   window.QuanchengExamEngine = {
     openPaper,
