@@ -20,14 +20,17 @@
       </a>
 
       <nav class="nav-links" aria-label="主导航">
-        <button class="nav-tab active" data-view="questions">
-          <span class="nav-tab-icon">📝</span>真题题库
+        <button class="nav-tab active" data-view="papers">
+          <span class="nav-tab-icon">📝</span>真题套卷 · 刷题讲义
+        </button>
+        <button class="nav-tab" data-view="questions">
+          <span class="nav-tab-icon">🔍</span>单题精选
         </button>
         <button class="nav-tab" data-view="textbooks">
-          <span class="nav-tab-icon">📖</span>电子教材 · 在线听读
+          <span class="nav-tab-icon">📖</span>电子教材 · 听读
         </button>
         <button class="nav-tab" data-view="favorites" id="navFavoritesBtn">
-          <span class="nav-tab-icon">⭐</span>我的书架与收藏
+          <span class="nav-tab-icon">⭐</span>我的收藏
           <span class="badge-count" id="favCountBadge">0</span>
         </button>
       </nav>
@@ -45,18 +48,19 @@
 
   <!-- 移动端吸顶模式切换栏 -->
   <div class="mobile-stage-bar">
-    <button class="mobile-stage-btn active" data-view="questions">📝 真题题库</button>
-    <button class="mobile-stage-btn" data-view="textbooks">📖 电子教材</button>
-    <button class="mobile-stage-btn" data-view="favorites" id="mobileFavBtn">⭐ 收藏 (<span id="mobileFavCount">0</span>)</button>
+    <button class="mobile-stage-btn active" data-view="papers">📝 套卷讲义</button>
+    <button class="mobile-stage-btn" data-view="questions">🔍 单题</button>
+    <button class="mobile-stage-btn" data-view="textbooks">📖 教材</button>
+    <button class="mobile-stage-btn" data-view="favorites" id="mobileFavBtn">⭐ 收藏(<span id="mobileFavCount">0</span>)</button>
   </div>
 
   <!-- Hero 区域 -->
   <section class="hero">
     <div class="container hero-inner">
-      <div class="hero-badge" id="heroBadge">济南市初高中全覆盖 · 七年级至高三同步</div>
-      <h1 class="hero-title" id="heroTitle">济南市中高考全科题库 &amp; 在线有声教材</h1>
+      <div class="hero-badge" id="heroBadge">济南市初高中全覆盖 · 支持在线刷题 / 逐题解析 / 名师讲义 / Word下载</div>
+      <h1 class="hero-title" id="heroTitle">济南市中高考真题套卷、名师讲义 &amp; 在线有声教材</h1>
       <p class="hero-desc" id="heroDesc">
-        按年级、学科、区县精准归类济南中高考真题与模拟卷，配套全学科同步电子教材，支持在线阅读与语音听读，手机电脑随时学。
+        按年级、学科、济南各区县系统收录真题套卷，支持网页直接作答与自动批改，每题均配逐题解析与专属名师讲义，支持一键导出 Word 原卷与讲义版，手机电脑随时学。
       </p>
 
       <!-- 全局搜索框 -->
@@ -68,7 +72,7 @@
         <input
           type="text"
           id="searchInput"
-          placeholder="搜索题目、知识点、年级或教材课文（如：七年级、二次函数、济南的冬天）..."
+          placeholder="搜索套卷、区县（槐荫/天桥/章丘）、知识点、年级或教材课文..."
           autocomplete="off"
         />
         <button class="btn btn-primary search-clear hidden" id="clearSearchBtn">清空</button>
@@ -77,23 +81,23 @@
       <!-- 统计概览 -->
       <div class="hero-stats">
         <div class="stat-item">
+          <span class="stat-num" id="statPapers">0</span>
+          <span class="stat-label">完整真题卷</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
           <span class="stat-num" id="statQuestions">0</span>
-          <span class="stat-label">精选试题</span>
+          <span class="stat-label">在线精析题</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
           <span class="stat-num" id="statTextbooks">0</span>
-          <span class="stat-label">同步电子教材</span>
+          <span class="stat-label">有声电子教材</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
           <span class="stat-num">6</span>
           <span class="stat-label">七年级–高三</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-num">9</span>
-          <span class="stat-label">全学科覆盖</span>
         </div>
       </div>
     </div>
@@ -101,8 +105,94 @@
 
   <!-- 主体内容区 -->
   <main class="container main-content">
-    <!-- ==================== 视图一：真题题库 ==================== -->
-    <div id="questionsView">
+    <!-- ==================== 视图零：真题套卷 · 在线刷题与专属讲义 ==================== -->
+    <div id="papersView">
+      <section class="filters-panel" aria-label="套卷筛选">
+        <div class="filter-group">
+          <span class="filter-label">学段：</span>
+          <div class="filter-pills" id="pStageFilters">
+            <button class="pill active" data-p-stage="all">全部学段</button>
+            <button class="pill" data-p-stage="zhongkao">初中 · 济南中考</button>
+            <button class="pill" data-p-stage="gaokao">高中 · 济南高考</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">年级：</span>
+          <div class="filter-pills" id="pGradeFilters">
+            <button class="pill active" data-p-grade="all">全部年级</button>
+            <button class="pill" data-p-grade="七年级" data-grade-stage="zhongkao">七年级</button>
+            <button class="pill" data-p-grade="八年级" data-grade-stage="zhongkao">八年级</button>
+            <button class="pill" data-p-grade="九年级" data-grade-stage="zhongkao">九年级</button>
+            <button class="pill" data-p-grade="高一" data-grade-stage="gaokao">高一</button>
+            <button class="pill" data-p-grade="高二" data-grade-stage="gaokao">高二</button>
+            <button class="pill" data-p-grade="高三" data-grade-stage="gaokao">高三</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">学科：</span>
+          <div class="filter-pills" id="pSubjectFilters">
+            <button class="pill active" data-p-subject="all">全部学科</button>
+            <button class="pill" data-p-subject="英语">英语</button>
+            <button class="pill" data-p-subject="数学">数学</button>
+            <button class="pill" data-p-subject="物理">物理</button>
+            <button class="pill" data-p-subject="语文">语文</button>
+            <button class="pill" data-p-subject="化学">化学</button>
+            <button class="pill" data-p-subject="道法/政治">道法/政治</button>
+            <button class="pill" data-p-subject="历史">历史</button>
+            <button class="pill" data-p-subject="地理">地理</button>
+            <button class="pill" data-p-subject="生物">生物</button>
+          </div>
+        </div>
+
+        <div class="filter-row-secondary">
+          <div class="select-wrap">
+            <label for="pYearFilter">年份：</label>
+            <select id="pYearFilter">
+              <option value="all">全部年份</option>
+              <option value="2026">2026年</option>
+              <option value="2025">2025年</option>
+              <option value="2024">2024年</option>
+              <option value="2023">2023年</option>
+            </select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="pDistrictFilter">济南区县：</label>
+            <select id="pDistrictFilter">
+              <option value="all">全部区县</option>
+              <option value="济南市统考">济南市统考</option>
+              <option value="槐荫区">槐荫区</option>
+              <option value="天桥区">天桥区</option>
+              <option value="章丘区">章丘区</option>
+              <option value="历下区">历下区</option>
+              <option value="市中区">市中区</option>
+              <option value="历城区">历城区</option>
+              <option value="高新区">高新区</option>
+              <option value="长清区">长清区</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <span id="pResultsCountText">正在加载真题套卷...</span>
+        <button class="btn-link hidden" id="pResetFiltersBtn">重置套卷筛选</button>
+      </div>
+
+      <section class="paper-grid" id="paperGrid"></section>
+
+      <div class="empty-state hidden" id="pEmptyState">
+        <div class="empty-icon">📝</div>
+        <h3>暂无匹配的真题套卷</h3>
+        <p>目前首批已上线 2025-2026 济南七、八年级期末英语真题与名师讲义，其他学科与年级将持续补录。</p>
+        <button class="btn btn-primary" id="pEmptyResetBtn">查看全部套卷</button>
+      </div>
+    </div>
+
+    <!-- ==================== 视图一：单题精选 ==================== -->
+    <div id="questionsView" class="hidden">
       <section class="filters-panel" aria-label="题目筛选">
         <!-- 学段 -->
         <div class="filter-group">
@@ -286,6 +376,15 @@
     <div id="favoritesView" class="hidden">
       <div class="fav-section">
         <div class="fav-section-header">
+          <h2>📝 我收藏的真题套卷与讲义</h2>
+          <span class="fav-sub-count" id="favPCountText">0 套</span>
+        </div>
+        <section class="paper-grid" id="favPaperGrid"></section>
+        <div class="empty-state-mini hidden" id="favPEmpty">暂无收藏套卷，去“真题套卷”收藏常练试卷吧。</div>
+      </div>
+
+      <div class="fav-section">
+        <div class="fav-section-header">
           <h2>📖 我收藏的电子教材</h2>
           <span class="fav-sub-count" id="favTbCountText">0 册</span>
         </div>
@@ -303,6 +402,9 @@
       </div>
     </div>
   </main>
+
+  <!-- 在线交互刷题与专属讲义全屏工作台 -->
+  <div id="examWorkspace" class="exam-workspace hidden" aria-label="在线刷题与讲义工作台"></div>
 
   <!-- 页脚 -->
   <footer class="footer">
@@ -503,6 +605,15 @@
 
   <script src="data.js"></script>
   <script src="textbooks.js"></script>
+  <script src="papers/jn-7-huaiyin-2026.js"></script>
+  <script src="papers/jn-7-tianqiao-2026.js"></script>
+  <script src="papers/jn-7-tongkao-2026.js"></script>
+  <script src="papers/jn-7-suyang-2026.js"></script>
+  <script src="papers/jn-7-homework-2026.js"></script>
+  <script src="papers/jn-8-tianqiao-2026.js"></script>
+  <script src="papers/jn-8-zhangqiu-2026.js"></script>
+  <script src="papers/jn-8-tongkao-2026.js"></script>
+  <script src="exam-engine.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
