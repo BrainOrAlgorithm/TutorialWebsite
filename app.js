@@ -1,14 +1,22 @@
 (function () {
   const STORAGE_USER_KEY = "quancheng_user_v2";
+  const STORAGE_FAV_P_KEY = "quancheng_fav_p_v2";
   const STORAGE_FAV_Q_KEY = "quancheng_fav_q_v2";
   const STORAGE_FAV_TB_KEY = "quancheng_fav_tb_v2";
 
+  const papers = window.JINAN_PAPERS || [];
   const questions = window.JINAN_QUESTIONS || [];
   const textbooks = window.JINAN_TEXTBOOKS || [];
 
   const state = {
-    view: "questions", // questions | textbooks | favorites
+    view: "papers", // papers | questions | textbooks | favorites
     search: "",
+    // 套卷筛选状态
+    pStage: "all",
+    pGrade: "all",
+    pSubject: "all",
+    pYear: "all",
+    pDistrict: "all",
     // 题库筛选状态
     qStage: "all",
     qGrade: "all",
@@ -24,6 +32,7 @@
     tbEdition: "all",
     // 用户与收藏
     user: loadJSON(STORAGE_USER_KEY, null),
+    favPapers: loadJSON(STORAGE_FAV_P_KEY, []),
     favQuestions: loadJSON(STORAGE_FAV_Q_KEY, []),
     favTextbooks: loadJSON(STORAGE_FAV_TB_KEY, []),
     // 弹窗状态
@@ -64,15 +73,28 @@
     navTabs: document.querySelectorAll(".nav-tab[data-view]"),
     mobileStageBtns: document.querySelectorAll(".mobile-stage-btn[data-view]"),
     brandHome: document.getElementById("brandHome"),
+    papersView: document.getElementById("papersView"),
     questionsView: document.getElementById("questionsView"),
     textbooksView: document.getElementById("textbooksView"),
     favoritesView: document.getElementById("favoritesView"),
     favCountBadge: document.getElementById("favCountBadge"),
     mobileFavCount: document.getElementById("mobileFavCount"),
+    statPapers: document.getElementById("statPapers"),
     statQuestions: document.getElementById("statQuestions"),
     statTextbooks: document.getElementById("statTextbooks"),
     searchInput: document.getElementById("searchInput"),
     clearSearchBtn: document.getElementById("clearSearchBtn"),
+    // 套卷元素
+    pStageFilters: document.getElementById("pStageFilters"),
+    pGradeFilters: document.getElementById("pGradeFilters"),
+    pSubjectFilters: document.getElementById("pSubjectFilters"),
+    pYearFilter: document.getElementById("pYearFilter"),
+    pDistrictFilter: document.getElementById("pDistrictFilter"),
+    pResultsCountText: document.getElementById("pResultsCountText"),
+    pResetFiltersBtn: document.getElementById("pResetFiltersBtn"),
+    paperGrid: document.getElementById("paperGrid"),
+    pEmptyState: document.getElementById("pEmptyState"),
+    pEmptyResetBtn: document.getElementById("pEmptyResetBtn"),
     // 用户
     authBtn: document.getElementById("authBtn"),
     userPill: document.getElementById("userPill"),
@@ -103,6 +125,9 @@
     tbEmptyState: document.getElementById("tbEmptyState"),
     tbEmptyResetBtn: document.getElementById("tbEmptyResetBtn"),
     // 收藏页
+    favPaperGrid: document.getElementById("favPaperGrid"),
+    favPCountText: document.getElementById("favPCountText"),
+    favPEmpty: document.getElementById("favPEmpty"),
     favTextbookGrid: document.getElementById("favTextbookGrid"),
     favQuestionGrid: document.getElementById("favQuestionGrid"),
     favTbCountText: document.getElementById("favTbCountText"),
@@ -175,7 +200,7 @@
   }
 
   function updateFavCounts() {
-    const total = state.favQuestions.length + state.favTextbooks.length;
+    const total = state.favPapers.length + state.favQuestions.length + state.favTextbooks.length;
     el.favCountBadge.textContent = total;
     el.mobileFavCount.textContent = total;
   }
@@ -195,6 +220,7 @@
 
     if (state.activeQuestionId) renderModalAnswerState(state.activeQuestionId);
     if (state.activeTextbookId) renderActiveChapter();
+    if (window.QuanchengExamEngine) window.QuanchengExamEngine.refreshIfOpen();
   }
 
   function setUser(user) {
@@ -205,14 +231,19 @@
 
   // ==================== 视图切换 ====================
   function setView(view) {
+    if (window.QuanchengExamEngine && document.body.classList.contains("exam-mode-active")) {
+      window.QuanchengExamEngine.closePaper();
+    }
     state.view = view;
     el.navTabs.forEach((b) => b.classList.toggle("active", b.dataset.view === view));
     el.mobileStageBtns.forEach((b) => b.classList.toggle("active", b.dataset.view === view));
 
+    el.papersView.classList.toggle("hidden", view !== "papers");
     el.questionsView.classList.toggle("hidden", view !== "questions");
     el.textbooksView.classList.toggle("hidden", view !== "textbooks");
     el.favoritesView.classList.toggle("hidden", view !== "favorites");
 
+    if (view === "papers") renderPapers();
     if (view === "questions") renderQuestions();
     if (view === "textbooks") renderTextbooks();
     if (view === "favorites") renderFavoritesView();
@@ -235,6 +266,139 @@
       onResetGrade();
       pills.forEach((p) => p.classList.toggle("active", p.getAttribute(attrName) === "all"));
     }
+  }
+
+  // ==================== 真题套卷渲染 ====================
+  function buildPaperCardHTML(p) {
+    const isFav = state.favPapers.includes(p.id);
+    const engine = window.QuanchengExamEngine;
+    const counts = engine ? engine.getPaperMetaCounts(p) : { sectionCount: 0, qCount: 0, writingCount: 0, handoutCount: 0 };
+    const prog = engine ? engine.loadPaperProgress(p.id) : null;
+
+    let progBadge = "";
+    if (prog && prog.submitted && prog.totalCount > 0) {
+      const pct = Math.round((prog.correctCount / prog.totalCount) * 100);
+      progBadge = `<span class="paper-prog-pill prog-done">✅ 已批改 · 正确率 ${pct}%</span>`;
+    } else if (prog && prog.answeredCount > 0) {
+      progBadge = `<span class="paper-prog-pill prog-doing">✏️ 进行中 · 已答 ${prog.answeredCount}/${prog.totalCount} 题</span>`;
+    }
+
+    return `
+      <article class="paper-card" data-pid="${p.id}">
+        <div class="paper-card-top">
+          <div class="card-tags">
+            <span class="tag tag-stage">${p.year}真题</span>
+            <span class="tag tag-grade">${p.grade} · ${p.term}</span>
+            <span class="tag tag-subject">${p.subject}</span>
+            <span class="tag tag-district">${p.district}</span>
+          </div>
+          <button class="card-fav-btn ${isFav ? "active" : ""}" data-fav-p="${p.id}" title="收藏本套试卷">
+            ${isFav ? "★" : "☆"}
+          </button>
+        </div>
+
+        <h3 class="paper-card-title">${p.title}</h3>
+        <p class="paper-card-summary">${p.summary}</p>
+
+        <div class="paper-card-metrics">
+          <span>📋 ${counts.sectionCount} 大题 · ${counts.qCount} 题${counts.writingCount ? ` + ${counts.writingCount} 作文` : ""}</span>
+          <span>🎓 ${counts.handoutCount} 份专属讲义</span>
+          <span>⏱️ ${p.examTime}</span>
+        </div>
+
+        ${progBadge ? `<div class="paper-prog-row">${progBadge}</div>` : ""}
+
+        <div class="paper-card-actions">
+          <button type="button" class="btn btn-primary btn-sm paper-open-btn" data-open-paper="${p.id}">
+            ✏️ 在线刷题与讲义
+          </button>
+          <div class="paper-dl-group">
+            <button type="button" class="btn btn-outline btn-xs" data-dl-blank="${p.id}" title="下载纯题原卷 Word (.doc)">
+              📄 原卷
+            </button>
+            <button type="button" class="btn btn-outline btn-xs" data-dl-full="${p.id}" title="下载含答案解析与名师讲义版 Word (.doc)">
+              📘 讲义版
+            </button>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderPapers() {
+    const list = papers.filter((p) => {
+      if (state.pStage !== "all" && p.stage !== state.pStage) return false;
+      if (state.pGrade !== "all" && p.grade !== state.pGrade) return false;
+      if (state.pSubject !== "all" && p.subject !== state.pSubject) return false;
+      if (state.pYear !== "all" && p.year !== state.pYear) return false;
+      if (state.pDistrict !== "all" && p.district !== state.pDistrict) return false;
+      if (state.search.trim()) {
+        const kw = state.search.trim().toLowerCase();
+        const secText = (p.sections || []).map((s) => `${s.title} ${s.handout ? s.handout.title : ""}`).join(" ");
+        const hay = `${p.title} ${p.shortTitle} ${p.grade} ${p.term} ${p.subject} ${p.district} ${p.year} ${p.summary} ${secText}`.toLowerCase();
+        if (!hay.includes(kw)) return false;
+      }
+      return true;
+    });
+
+    el.pResultsCountText.textContent = `共找到 ${list.length} 套完整真题与讲义（点击任意试卷即可网页在线作答、看解析讲义或下载 Word）`;
+    const hasFilter =
+      state.pStage !== "all" ||
+      state.pGrade !== "all" ||
+      state.pSubject !== "all" ||
+      state.pYear !== "all" ||
+      state.pDistrict !== "all" ||
+      state.search.trim() !== "";
+    el.pResetFiltersBtn.classList.toggle("hidden", !hasFilter);
+
+    if (list.length === 0) {
+      el.paperGrid.innerHTML = "";
+      el.pEmptyState.classList.remove("hidden");
+      return;
+    }
+    el.pEmptyState.classList.add("hidden");
+    el.paperGrid.innerHTML = list.map(buildPaperCardHTML).join("");
+  }
+
+  function resetPaperFilters() {
+    state.pStage = "all";
+    state.pGrade = "all";
+    state.pSubject = "all";
+    state.pYear = "all";
+    state.pDistrict = "all";
+    state.search = "";
+    el.searchInput.value = "";
+    el.clearSearchBtn.classList.add("hidden");
+    el.pYearFilter.value = "all";
+    el.pDistrictFilter.value = "all";
+    el.pStageFilters.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.pStage === "all"));
+    el.pGradeFilters.querySelectorAll(".pill").forEach((p) => {
+      p.classList.remove("hidden");
+      p.classList.toggle("active", p.dataset.pGrade === "all");
+    });
+    el.pSubjectFilters.querySelectorAll(".pill").forEach((p) => p.classList.toggle("active", p.dataset.pSubject === "all"));
+    renderPapers();
+  }
+
+  function toggleFavPaper(id) {
+    if (!state.user) {
+      showToast("请先使用手机号登录后再收藏真题套卷");
+      openAuthModal();
+      return false;
+    }
+    const idx = state.favPapers.indexOf(id);
+    if (idx >= 0) {
+      state.favPapers.splice(idx, 1);
+      showToast("已取消收藏本套试卷");
+    } else {
+      state.favPapers.push(id);
+      showToast("试卷已加入我的收藏");
+    }
+    saveJSON(STORAGE_FAV_P_KEY, state.favPapers);
+    updateFavCounts();
+    if (state.view === "papers") renderPapers();
+    if (state.view === "favorites") renderFavoritesView();
+    return state.favPapers.includes(id);
   }
 
   // ==================== 题目渲染 ====================
@@ -413,11 +577,16 @@
 
   // ==================== 收藏页渲染 ====================
   function renderFavoritesView() {
+    const favPs = papers.filter((p) => state.favPapers.includes(p.id));
     const favTbs = textbooks.filter((tb) => state.favTextbooks.includes(tb.id));
     const favQs = questions.filter((q) => state.favQuestions.includes(q.id));
 
+    el.favPCountText.textContent = `${favPs.length} 套`;
     el.favTbCountText.textContent = `${favTbs.length} 册`;
     el.favQCountText.textContent = `${favQs.length} 题`;
+
+    el.favPEmpty.classList.toggle("hidden", favPs.length > 0);
+    el.favPaperGrid.innerHTML = favPs.map(buildPaperCardHTML).join("");
 
     el.favTbEmpty.classList.toggle("hidden", favTbs.length > 0);
     el.favTextbookGrid.innerHTML = favTbs.map(buildTextbookCardHTML).join("");
@@ -710,13 +879,14 @@
   el.mobileStageBtns.forEach((btn) => btn.addEventListener("click", () => setView(btn.dataset.view)));
   el.brandHome.addEventListener("click", (e) => {
     e.preventDefault();
-    setView("questions");
+    setView("papers");
   });
 
   // 搜索框
   el.searchInput.addEventListener("input", (e) => {
     state.search = e.target.value;
     el.clearSearchBtn.classList.toggle("hidden", !state.search.trim());
+    if (state.view === "papers") renderPapers();
     if (state.view === "questions") renderQuestions();
     if (state.view === "textbooks") renderTextbooks();
   });
@@ -724,9 +894,79 @@
     state.search = "";
     el.searchInput.value = "";
     el.clearSearchBtn.classList.add("hidden");
+    if (state.view === "papers") renderPapers();
     if (state.view === "questions") renderQuestions();
     if (state.view === "textbooks") renderTextbooks();
   });
+
+  // 套卷筛选事件
+  el.pStageFilters.addEventListener("click", (e) => {
+    const pill = e.target.closest(".pill");
+    if (!pill) return;
+    state.pStage = pill.dataset.pStage;
+    el.pStageFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
+    pill.classList.add("active");
+    syncGradePillsVisibility(el.pGradeFilters, state.pStage, state.pGrade, "data-p-grade", () => {
+      state.pGrade = "all";
+    });
+    renderPapers();
+  });
+
+  el.pGradeFilters.addEventListener("click", (e) => {
+    const pill = e.target.closest(".pill");
+    if (!pill) return;
+    state.pGrade = pill.dataset.pGrade;
+    el.pGradeFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
+    pill.classList.add("active");
+    renderPapers();
+  });
+
+  el.pSubjectFilters.addEventListener("click", (e) => {
+    const pill = e.target.closest(".pill");
+    if (!pill) return;
+    state.pSubject = pill.dataset.pSubject;
+    el.pSubjectFilters.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
+    pill.classList.add("active");
+    renderPapers();
+  });
+
+  el.pYearFilter.addEventListener("change", (e) => { state.pYear = e.target.value; renderPapers(); });
+  el.pDistrictFilter.addEventListener("change", (e) => { state.pDistrict = e.target.value; renderPapers(); });
+  el.pResetFiltersBtn.addEventListener("click", resetPaperFilters);
+  el.pEmptyResetBtn.addEventListener("click", resetPaperFilters);
+
+  function handlePaperGridClick(e) {
+    const favBtn = e.target.closest("[data-fav-p]");
+    if (favBtn) {
+      e.stopPropagation();
+      toggleFavPaper(favBtn.dataset.favP);
+      return;
+    }
+    const dlBlank = e.target.closest("[data-dl-blank]");
+    if (dlBlank) {
+      e.stopPropagation();
+      if (window.QuanchengExamEngine) window.QuanchengExamEngine.downloadPaperWord(dlBlank.dataset.dlBlank, "blank");
+      return;
+    }
+    const dlFull = e.target.closest("[data-dl-full]");
+    if (dlFull) {
+      e.stopPropagation();
+      if (window.QuanchengExamEngine) window.QuanchengExamEngine.downloadPaperWord(dlFull.dataset.dlFull, "full");
+      return;
+    }
+    const openBtn = e.target.closest("[data-open-paper]");
+    if (openBtn) {
+      e.stopPropagation();
+      if (window.QuanchengExamEngine) window.QuanchengExamEngine.openPaper(openBtn.dataset.openPaper);
+      return;
+    }
+    const card = e.target.closest("[data-pid]");
+    if (card && window.QuanchengExamEngine) {
+      window.QuanchengExamEngine.openPaper(card.dataset.pid);
+    }
+  }
+  el.paperGrid.addEventListener("click", handlePaperGridClick);
+  el.favPaperGrid.addEventListener("click", handlePaperGridClick);
 
   // 题库筛选事件
   el.qStageFilters.addEventListener("click", (e) => {
@@ -913,8 +1153,9 @@
 
     const code = String(Math.floor(100000 + Math.random() * 900000));
     state.generatedCode = code;
-    el.codeHint.textContent = `演示验证码：${code}（正式上线后将通过短信接口发送）`;
-    showToast(`验证码已发送：${code}`);
+    el.codeInput.value = code;
+    el.codeHint.textContent = `演示验证码：${code}（已自动为您填入，正式上线后将通过短信下发）`;
+    showToast(`验证码已发送并自动填入：${code}`);
 
     state.codeCountdown = 60;
     el.sendCodeBtn.disabled = true;
@@ -956,10 +1197,31 @@
     showToast("登录成功，已解锁全部答案与电子教材！");
   });
 
+  // 暴露桥接接口供 exam-engine.js 使用
+  window.QuanchengBridge = {
+    getUser: () => state.user,
+    openAuthModal,
+    showToast,
+    isPaperFav: (id) => state.favPapers.includes(id),
+    toggleFavPaper,
+    onExamClosed: () => {
+      if (state.view === "papers") renderPapers();
+      if (state.view === "favorites") renderFavoritesView();
+    },
+    onProgressChanged: () => {
+      if (state.view === "papers") renderPapers();
+    }
+  };
+
   // 初始化统计与首屏
-  el.statQuestions.textContent = questions.length;
+  const paperTotalQ = papers.reduce((sum, p) => {
+    const c = window.QuanchengExamEngine ? window.QuanchengExamEngine.getPaperMetaCounts(p) : { qCount: 0, writingCount: 0 };
+    return sum + c.qCount + c.writingCount;
+  }, 0);
+  if (el.statPapers) el.statPapers.textContent = papers.length;
+  el.statQuestions.textContent = questions.length + paperTotalQ;
   el.statTextbooks.textContent = textbooks.length;
   renderAuthUI();
   updateFavCounts();
-  renderQuestions();
+  renderPapers();
 })();
