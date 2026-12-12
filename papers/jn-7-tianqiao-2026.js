@@ -1,14 +1,15 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-en-tianqiao-2026",
-  title: "2025-2026学年山东省济南市天桥区七年级（上）期末英语试卷",
-  shortTitle: "天桥区七年级（上）期末英语真题",
+  title: "2026年济南市天桥区七年级（上）期末英语真题卷（2025-2026学年）",
+  shortTitle: "2026天桥区七年级（上）期末英语真题",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "七年级",
   term: "上册期末",
   subject: "英语",
   year: "2026",
+  schoolYear: "2025-2026学年",
   district: "天桥区",
   totalScore: 120,
   examTime: "笔试 90 分钟（含听力全卷150分）",
