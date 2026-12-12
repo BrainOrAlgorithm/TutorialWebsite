@@ -1,14 +1,15 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-en-huaiyin-2026",
-  title: "2025-2026学年山东省济南市槐荫区七年级（上）期末英语试卷",
-  shortTitle: "槐荫区七年级（上）期末英语真题",
+  title: "2026年济南市槐荫区七年级（上）期末英语真题卷（2025-2026学年）",
+  shortTitle: "2026槐荫区七年级（上）期末英语真题",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "七年级",
   term: "上册期末",
   subject: "英语",
   year: "2026",
+  schoolYear: "2025-2026学年",
   district: "槐荫区",
   totalScore: 120,
   examTime: "笔试 90 分钟（含听力全卷150分）",
@@ -219,7 +220,7 @@ window.JINAN_PAPERS.push({
         {
           num: 35,
           stem: "What's the structure (结构) of the text?",
-          options: ["A. ① / ②③④ / ⑤（总—分—总）", "B. ① / ②③④⑤（总—分）", "C. ① / ②③ + ④⑤", "D. ①②③④ / ⑤（分—总）"],
+          options: ["A. 结构图 A", "B. 结构图 B", "C. 结构图 C", "D. 结构图 D"],
           answer: "A",
           analysis: "篇章结构题。第①段提出话题与疑问，第②③④段分别介绍概念来源、多巴胺原理及颜色科学研究，第⑤段以“In a word”总结全文，属于典型的“总—分—总”结构。故选 A。",
           keyPoint: "总结段标志词：In a word / All in all / In short 出现于末段，通常是“总—分—总”结构。"
