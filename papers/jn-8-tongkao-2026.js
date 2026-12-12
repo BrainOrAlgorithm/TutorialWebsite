@@ -1,18 +1,19 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-8-en-tongkao-2026",
-  title: "2025-2026学年第一学期期末质量检测 八年级英语试题（2026.1）",
-  shortTitle: "八年级（上）期末质量检测英语卷",
+  title: "2026年济南市东南片区八年级（上）期末英语真题卷（2025-2026学年）",
+  shortTitle: "2026东南片区八年级（上）期末英语真题",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "八年级",
   term: "上册期末",
   subject: "英语",
   year: "2026",
-  district: "济南市统考",
+  schoolYear: "2025-2026学年",
+  district: "东南片区",
   totalScore: 130,
   examTime: "笔试 95 分钟（含听力全卷150分）",
-  tags: ["2026.1真题", "济南统考", "含汉译英", "济南春节作文", "含专属讲义"],
+  tags: ["2026真题", "东南片区", "含汉译英", "济南春节作文", "含专属讲义"],
   summary: "完整收录2026年1月八年级上学期期末质量检测英语笔试核心试题（控糖科普图表、目标达成阅读、中国南北差异七选五、班级派对补全对话、Bella家庭成长完形、阅读填空、10道经典汉译英及“邀请Jim来济南过春节”作文），配套逐题详解、专属讲义与Word一键下载。",
   sections: [
     {
@@ -46,11 +47,11 @@ window.JINAN_PAPERS.push({
       id: "sec-reading-b",
       title: "一、阅读理解 B篇 · 甜蜜的危险：糖分摄入图表（共5小题，满分10分）",
       type: "mcq",
-      passage: "【Dangerously Sweet: Sugar】\n(Note: 1 teaspoon = 4 g of sugar)\n\n1. How much sugar can we have a day?\n• Man: 9 teaspoons  |  Woman: 6 teaspoons  |  Child: 3 teaspoons\n\n2. How much sugar do we actually have a day?\n• The UK: 17.1 teaspoons/person  |  China: 17.75 teaspoons/person  |  The US: 18.75 teaspoons/person\n\n3. Sugar hidden in foods and drinks:\n• Ice cream (66 g): 4 teaspoons\n• Cheesecake (95 g): 5 teaspoons\n• Orange juice (300 ml): 7 teaspoons\n• Rice milk (400 ml): 6 teaspoons\n• Cola (330 ml): 9 teaspoons\n• Sports drink (590 ml): 10 teaspoons\n• Grape juice (400 ml): 12 teaspoons\n\n4. What does too much sugar do to our body?\nRemembering less well / Looking older than our age / Holes in our teeth / Heart problems / Liver problems / Stomach problems / Spending longer time in the bathroom / Feeling worried or unhappy easily / Getting fat / Sleeping less well",
+      passage: "【Dangerously Sweet: Sugar】\n(Note: 1 teaspoon = 4 g of sugar)\n\n1. How much sugar can we have a day?\n• Man: 9 teaspoons  |  Woman: 6 teaspoons  |  Child: 3 teaspoons\n\n2. How much sugar do we actually have a day?\n• The UK: 17.1 teaspoons/person  |  China: 17.75 teaspoons/person  |  The US: 18.75 teaspoons/person\n\n3. Sugar hidden in foods and drinks:\n• Ice cream (66 g): 4 teaspoons\n• Cheesecake (95 g): 4.5 teaspoons\n• Orange juice (300 ml): 6.5 teaspoons\n• Rice milk (400 ml): 6 teaspoons\n• Cola (330 ml): 9 teaspoons\n• Sports drink (590 ml): 9.5 teaspoons\n• Grape juice (400 ml): 12 teaspoons\n\n4. What does too much sugar do to our body?\nRemembering less well / Looking older than our age / Holes in our teeth / Heart problems / Liver problems / Stomach problems / Spending longer time in the bathroom / Feeling worried or unhappy easily / Getting fat / Sleeping less well",
       questions: [
         { num: 26, stem: "How much sugar can a child have one day?", options: ["A. 3 teaspoons.", "B. 4 teaspoons.", "C. 6 teaspoons.", "D. 9 teaspoons."], answer: "A", analysis: "表格第1栏明确给出 Child: 3 teaspoons of sugar。故选 A。", keyPoint: "表格数据直接定位。" },
         { num: 27, stem: "How much sugar does an American have more than a Chinese person does a day?", options: ["A. 1g.", "B. 3g.", "C. 4g.", "D. 9g."], answer: "C", analysis: "关键换算题！美国人每日 18.75 茶匙，中国人每日 17.75 茶匙，差值为 18.75 - 17.75 = 1 teaspoon；由右上角图例 1 teaspoon = 4g of sugar，故多出 4g！千万别错选 A（1g）！故选 C。", keyPoint: "超级陷阱题：茶匙（teaspoon）换算成克（g）：1 × 4g = 4g！" },
-        { num: 28, stem: "Which of the following drinks have the least sugar?", options: ["A. A box of rice milk.", "B. A cup of orange juice.", "C. A bottle of sports drink.", "D. A bottle of cola."], answer: "A", analysis: "对比四种饮品含糖量：rice milk（6茶匙）< orange juice（7茶匙）< cola（9茶匙）< sports drink（10茶匙），含糖最少的是 rice milk。故选 A。", keyPoint: "最高级 the least（最少的）对比筛选。" },
+        { num: 28, stem: "Which of the following drinks have the least sugar?", options: ["A. A box of rice milk.", "B. A cup of orange juice.", "C. A bottle of sports drink.", "D. A bottle of cola."], answer: "A", analysis: "对比四种饮品含糖量：rice milk（6茶匙）< orange juice（6.5茶匙）< cola（9茶匙）< sports drink（9.5茶匙），含糖最少的是 rice milk。故选 A。", keyPoint: "最高级 the least（最少的）对比筛选。" },
         { num: 29, stem: "What may happen to you if you drink more grape juice every day for many years?", options: ["A. Getting thinner.", "B. Having the tooth problems.", "C. Having a good memory.", "D. Being not worried."], answer: "B", analysis: "葡萄汁含糖高达12茶匙，长期摄入过多糖分会导致“holes in our teeth”（牙齿问题），A/C/D 均与图表相反。故选 B。", keyPoint: "图表关联推理：高糖饮品 → 蛀牙（tooth problems）。" },
         { num: 30, stem: "Where is the text probably from?", options: ["A. A sports newspaper.", "B. A menu.", "C. A poster for selling sugar.", "D. A health magazine."], answer: "D", analysis: "控糖与身体健康科普图文，最可能出自健康杂志（A health magazine）。故选 D。", keyPoint: "科普图文出处判断。" }
       ],
