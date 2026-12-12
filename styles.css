@@ -1310,6 +1310,42 @@ body {
 }
 
 @media (max-width: 768px) {
+  .navbar-inner {
+    gap: 8px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .user-pill {
+    padding: 3px 8px 3px 4px;
+    gap: 5px;
+    font-size: 0.78rem;
+    max-width: 215px;
+  }
+
+  .user-avatar {
+    width: 24px;
+    height: 24px;
+    font-size: 0.72rem;
+    flex-shrink: 0;
+  }
+
+  .user-phone {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 112px;
+  }
+
+  .user-pill .btn-link {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 2px 4px;
+    font-size: 0.78rem;
+  }
+
   .nav-links {
     display: none;
   }
@@ -1356,10 +1392,23 @@ body {
   }
 
   .hero-stats {
-    gap: 12px;
-    padding: 10px 14px;
+    gap: 6px;
+    padding: 10px 8px;
     width: 100%;
     justify-content: space-around;
+  }
+
+  .stat-num {
+    font-size: 1.08rem;
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+
+  .stat-divider {
+    height: 20px;
   }
 
   .filter-group {
@@ -1371,8 +1420,13 @@ body {
     flex-wrap: nowrap;
     overflow-x: auto;
     width: 100%;
-    padding-bottom: 4px;
+    padding-bottom: 2px;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .filter-pills::-webkit-scrollbar {
+    display: none;
   }
 
   .filter-row-secondary {
