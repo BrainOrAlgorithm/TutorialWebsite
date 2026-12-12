@@ -3,34 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>泉城学库 · 济南市初高中全科题库与在线电子教材</title>
-  <meta name="description" content="专为济南市七年级至高三学生打造的中高考全学科真题题库与在线电子教材听读平台，电脑端与手机端完美适配。" />
+  <title>泉城学库 · 济南市中高考真题库、名师讲义与有声教材</title>
+  <meta name="description" content="专为济南市七年级至高三学生打造的中高考全学科真题库、专属名师讲义、自动错题本、印刷级Word导出与在线电子教材听读平台。" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- 顶部导航栏 -->
+  <!-- 顶部主导航栏 -->
   <header class="navbar">
     <div class="container navbar-inner">
       <a href="#" class="brand" id="brandHome">
         <span class="brand-icon">泉</span>
         <div class="brand-text">
-          <span class="brand-title">泉城学库</span>
-          <span class="brand-sub">济南中高考题库 · 在线电子教材</span>
+          <span class="brand-title">泉城学库 <em class="brand-ver">PRO</em></span>
+          <span class="brand-sub">济南中高考真题 · 名师讲义 · 有声教材</span>
         </div>
       </a>
 
       <nav class="nav-links" aria-label="主导航">
         <button class="nav-tab active" data-view="papers">
-          <span class="nav-tab-icon">📝</span>真题套卷 · 刷题讲义
+          <span class="nav-tab-icon">📝</span>真题套卷
+        </button>
+        <button class="nav-tab" data-view="wrongbook" id="navWrongBtn">
+          <span class="nav-tab-icon">🎯</span>错题本
+          <span class="badge-count badge-danger hidden" id="wrongCountBadge">0</span>
         </button>
         <button class="nav-tab" data-view="questions">
           <span class="nav-tab-icon">🔍</span>单题精选
         </button>
         <button class="nav-tab" data-view="textbooks">
-          <span class="nav-tab-icon">📖</span>电子教材 · 听读
+          <span class="nav-tab-icon">📖</span>有声教材
         </button>
         <button class="nav-tab" data-view="favorites" id="navFavoritesBtn">
-          <span class="nav-tab-icon">⭐</span>我的收藏
+          <span class="nav-tab-icon">⭐</span>收藏
           <span class="badge-count" id="favCountBadge">0</span>
         </button>
       </nav>
@@ -46,22 +50,47 @@
     </div>
   </header>
 
-  <!-- 移动端吸顶模式切换栏 -->
+  <!-- 移动端吸顶导航栏 -->
   <div class="mobile-stage-bar">
-    <button class="mobile-stage-btn active" data-view="papers">📝 套卷讲义</button>
+    <button class="mobile-stage-btn active" data-view="papers">📝 套卷</button>
+    <button class="mobile-stage-btn" data-view="wrongbook">🎯 错题<span id="mobileWrongCount"></span></button>
     <button class="mobile-stage-btn" data-view="questions">🔍 单题</button>
     <button class="mobile-stage-btn" data-view="textbooks">📖 教材</button>
-    <button class="mobile-stage-btn" data-view="favorites" id="mobileFavBtn">⭐ 收藏(<span id="mobileFavCount">0</span>)</button>
+    <button class="mobile-stage-btn" data-view="favorites">⭐ 收藏(<span id="mobileFavCount">0</span>)</button>
   </div>
 
-  <!-- Hero 区域 -->
+  <!-- 旗舰级视觉 Hero 区域（深邃泉城渐变 + 紧凑信息密度） -->
   <section class="hero">
+    <div class="hero-glow"></div>
     <div class="container hero-inner">
-      <div class="hero-badge" id="heroBadge">济南市初高中全覆盖 · 支持在线刷题 / 逐题解析 / 名师讲义 / Word下载</div>
-      <h1 class="hero-title" id="heroTitle">济南市中高考真题套卷、名师讲义 &amp; 在线有声教材</h1>
-      <p class="hero-desc" id="heroDesc">
-        按年级、学科、济南各区县系统收录真题套卷，支持网页直接作答与自动批改，每题均配逐题解析与专属名师讲义，支持一键导出 Word 原卷与讲义版，手机电脑随时学。
-      </p>
+      <div class="hero-top-row">
+        <div class="hero-copy">
+          <div class="hero-badge" id="heroBadge">✨ 2026济南真题同步更新 · 全卷1:1高清配图 · 印刷级Word导出</div>
+          <h1 class="hero-title" id="heroTitle">济南市中高考真题库、名师讲义 &amp; 有声电子教材</h1>
+          <p class="hero-desc" id="heroDesc">
+            按济南各区县与年级精准归档，支持左文右题分栏刷题、实时答题卡、自动错题本沉淀，并支持一键导出含高清插图的标准印刷原卷与名师讲义 Word。
+          </p>
+        </div>
+
+        <div class="hero-metrics-grid">
+          <div class="metric-tile">
+            <span class="metric-num" id="statPapers">0</span>
+            <span class="metric-label">2026完整真题卷</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-num" id="statQuestions">0</span>
+            <span class="metric-label">在线精析试题</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-num" id="statVisuals">0</span>
+            <span class="metric-label">1:1原卷高清图</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-num" id="statTextbooks">0</span>
+            <span class="metric-label">有声同步教材</span>
+          </div>
+        </div>
+      </div>
 
       <!-- 全局搜索框 -->
       <div class="search-box">
@@ -72,33 +101,10 @@
         <input
           type="text"
           id="searchInput"
-          placeholder="搜索套卷、区县（槐荫/天桥/章丘）、知识点、年级或教材课文..."
+          placeholder="搜索 2026 真题、区县（槐荫/天桥/高新/章丘/东南片区）、考点、年级或课文..."
           autocomplete="off"
         />
         <button class="btn btn-primary search-clear hidden" id="clearSearchBtn">清空</button>
-      </div>
-
-      <!-- 统计概览 -->
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-num" id="statPapers">0</span>
-          <span class="stat-label">完整真题卷</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-num" id="statQuestions">0</span>
-          <span class="stat-label">在线精析题</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-num" id="statTextbooks">0</span>
-          <span class="stat-label">有声电子教材</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-num">6</span>
-          <span class="stat-label">七年级–高三</span>
-        </div>
       </div>
     </div>
   </section>
@@ -108,41 +114,43 @@
     <!-- ==================== 视图零：真题套卷 · 在线刷题与专属讲义 ==================== -->
     <div id="papersView">
       <section class="filters-panel" aria-label="套卷筛选">
-        <div class="filter-group">
-          <span class="filter-label">学段：</span>
-          <div class="filter-pills" id="pStageFilters">
-            <button class="pill active" data-p-stage="all">全部学段</button>
-            <button class="pill" data-p-stage="zhongkao">初中 · 济南中考</button>
-            <button class="pill" data-p-stage="gaokao">高中 · 济南高考</button>
+        <div class="filters-compact-grid">
+          <div class="filter-group">
+            <span class="filter-label">学段</span>
+            <div class="filter-pills" id="pStageFilters">
+              <button class="pill active" data-p-stage="all">全部</button>
+              <button class="pill" data-p-stage="zhongkao">初中 · 济南中考</button>
+              <button class="pill" data-p-stage="gaokao">高中 · 济南高考</button>
+            </div>
           </div>
-        </div>
 
-        <div class="filter-group">
-          <span class="filter-label">年级：</span>
-          <div class="filter-pills" id="pGradeFilters">
-            <button class="pill active" data-p-grade="all">全部年级</button>
-            <button class="pill" data-p-grade="七年级" data-grade-stage="zhongkao">七年级</button>
-            <button class="pill" data-p-grade="八年级" data-grade-stage="zhongkao">八年级</button>
-            <button class="pill" data-p-grade="九年级" data-grade-stage="zhongkao">九年级</button>
-            <button class="pill" data-p-grade="高一" data-grade-stage="gaokao">高一</button>
-            <button class="pill" data-p-grade="高二" data-grade-stage="gaokao">高二</button>
-            <button class="pill" data-p-grade="高三" data-grade-stage="gaokao">高三</button>
+          <div class="filter-group">
+            <span class="filter-label">年级</span>
+            <div class="filter-pills" id="pGradeFilters">
+              <button class="pill active" data-p-grade="all">全部</button>
+              <button class="pill" data-p-grade="七年级" data-grade-stage="zhongkao">七年级</button>
+              <button class="pill" data-p-grade="八年级" data-grade-stage="zhongkao">八年级</button>
+              <button class="pill" data-p-grade="九年级" data-grade-stage="zhongkao">九年级</button>
+              <button class="pill" data-p-grade="高一" data-grade-stage="gaokao">高一</button>
+              <button class="pill" data-p-grade="高二" data-grade-stage="gaokao">高二</button>
+              <button class="pill" data-p-grade="高三" data-grade-stage="gaokao">高三</button>
+            </div>
           </div>
-        </div>
 
-        <div class="filter-group">
-          <span class="filter-label">学科：</span>
-          <div class="filter-pills" id="pSubjectFilters">
-            <button class="pill active" data-p-subject="all">全部学科</button>
-            <button class="pill" data-p-subject="英语">英语</button>
-            <button class="pill" data-p-subject="数学">数学</button>
-            <button class="pill" data-p-subject="物理">物理</button>
-            <button class="pill" data-p-subject="语文">语文</button>
-            <button class="pill" data-p-subject="化学">化学</button>
-            <button class="pill" data-p-subject="道法/政治">道法/政治</button>
-            <button class="pill" data-p-subject="历史">历史</button>
-            <button class="pill" data-p-subject="地理">地理</button>
-            <button class="pill" data-p-subject="生物">生物</button>
+          <div class="filter-group">
+            <span class="filter-label">学科</span>
+            <div class="filter-pills" id="pSubjectFilters">
+              <button class="pill active" data-p-subject="all">全部</button>
+              <button class="pill" data-p-subject="英语">英语</button>
+              <button class="pill" data-p-subject="数学">数学</button>
+              <button class="pill" data-p-subject="物理">物理</button>
+              <button class="pill" data-p-subject="语文">语文</button>
+              <button class="pill" data-p-subject="化学">化学</button>
+              <button class="pill" data-p-subject="道法/政治">道法/政治</button>
+              <button class="pill" data-p-subject="历史">历史</button>
+              <button class="pill" data-p-subject="地理">地理</button>
+              <button class="pill" data-p-subject="生物">生物</button>
+            </div>
           </div>
         </div>
 
@@ -151,7 +159,7 @@
             <label for="pYearFilter">年份：</label>
             <select id="pYearFilter">
               <option value="all">全部年份</option>
-              <option value="2026">2026年</option>
+              <option value="2026">2026年（含2025-2026学年）</option>
               <option value="2025">2025年</option>
               <option value="2024">2024年</option>
               <option value="2023">2023年</option>
@@ -162,15 +170,26 @@
             <label for="pDistrictFilter">济南区县：</label>
             <select id="pDistrictFilter">
               <option value="all">全部区县</option>
-              <option value="济南市统考">济南市统考</option>
               <option value="槐荫区">槐荫区</option>
               <option value="天桥区">天桥区</option>
+              <option value="高新区">高新区</option>
               <option value="章丘区">章丘区</option>
+              <option value="东南片区">东南片区</option>
+              <option value="济南市统考">济南市统考</option>
               <option value="历下区">历下区</option>
               <option value="市中区">市中区</option>
               <option value="历城区">历城区</option>
-              <option value="高新区">高新区</option>
               <option value="长清区">长清区</option>
+            </select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="pSortFilter">排序：</label>
+            <select id="pSortFilter">
+              <option value="default">智能推荐</option>
+              <option value="grade_asc">按年级顺序（七→八）</option>
+              <option value="grade_desc">按年级倒序（八→七）</option>
+              <option value="q_desc">按题量从多到少</option>
             </select>
           </div>
         </div>
@@ -178,7 +197,7 @@
 
       <div class="results-bar">
         <span id="pResultsCountText">正在加载真题套卷...</span>
-        <button class="btn-link hidden" id="pResetFiltersBtn">重置套卷筛选</button>
+        <button class="btn-link hidden" id="pResetFiltersBtn">重置筛选</button>
       </div>
 
       <section class="paper-grid" id="paperGrid"></section>
@@ -186,56 +205,83 @@
       <div class="empty-state hidden" id="pEmptyState">
         <div class="empty-icon">📝</div>
         <h3>暂无匹配的真题套卷</h3>
-        <p>目前首批已上线 2025-2026 济南七、八年级期末英语真题与名师讲义，其他学科与年级将持续补录。</p>
+        <p>目前首批已上线 8 套 2026 济南七、八年级期末英语真题与名师讲义，其他学科与年级将持续补录。</p>
         <button class="btn btn-primary" id="pEmptyResetBtn">查看全部套卷</button>
       </div>
     </div>
 
-    <!-- ==================== 视图一：单题精选 ==================== -->
+    <!-- ==================== 视图一：我的智能错题本 ==================== -->
+    <div id="wrongbookView" class="hidden">
+      <section class="wrongbook-header-card">
+        <div class="wb-head-info">
+          <h2>🎯 我的智能错题本</h2>
+          <p id="wbSummaryText">在任意真题套卷中交卷批改或核对大题后，答错与未答的题目将自动沉淀于此，保留原卷插图与名师精析。</p>
+        </div>
+        <div class="wb-head-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="wbExportWordBtn">📥 导出错题精编讲义 (.doc)</button>
+          <button type="button" class="btn btn-outline btn-sm" id="wbClearAllBtn">🗑️ 清空错题本</button>
+        </div>
+      </section>
+
+      <div class="wb-filter-bar" id="wbGradeFilters">
+        <button type="button" class="pill active" data-wb-grade="all">全部错题</button>
+        <button type="button" class="pill" data-wb-grade="七年级">七年级</button>
+        <button type="button" class="pill" data-wb-grade="八年级">八年级</button>
+      </div>
+
+      <section class="wrongbook-list" id="wrongbookList"></section>
+
+      <div class="empty-state hidden" id="wbEmptyState">
+        <div class="empty-icon">🌟</div>
+        <h3>错题本目前干干净净！</h3>
+        <p>前往“真题套卷”在线刷题并点击交卷或“核对本大题”，所有错题会自动连同原卷配图和名师解析归集到这里。</p>
+        <button type="button" class="btn btn-primary" id="wbGoPracticeBtn">立即去刷 2026 真题 →</button>
+      </div>
+    </div>
+
+    <!-- ==================== 视图二：单题精选 ==================== -->
     <div id="questionsView" class="hidden">
       <section class="filters-panel" aria-label="题目筛选">
-        <!-- 学段 -->
-        <div class="filter-group">
-          <span class="filter-label">学段：</span>
-          <div class="filter-pills" id="qStageFilters">
-            <button class="pill active" data-stage="all">全部学段</button>
-            <button class="pill" data-stage="zhongkao">初中 · 济南中考</button>
-            <button class="pill" data-stage="gaokao">高中 · 济南高考</button>
+        <div class="filters-compact-grid">
+          <div class="filter-group">
+            <span class="filter-label">学段</span>
+            <div class="filter-pills" id="qStageFilters">
+              <button class="pill active" data-stage="all">全部</button>
+              <button class="pill" data-stage="zhongkao">初中 · 济南中考</button>
+              <button class="pill" data-stage="gaokao">高中 · 济南高考</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">年级</span>
+            <div class="filter-pills" id="qGradeFilters">
+              <button class="pill active" data-grade="all">全部</button>
+              <button class="pill" data-grade="七年级" data-grade-stage="zhongkao">七年级</button>
+              <button class="pill" data-grade="八年级" data-grade-stage="zhongkao">八年级</button>
+              <button class="pill" data-grade="九年级" data-grade-stage="zhongkao">九年级</button>
+              <button class="pill" data-grade="高一" data-grade-stage="gaokao">高一</button>
+              <button class="pill" data-grade="高二" data-grade-stage="gaokao">高二</button>
+              <button class="pill" data-grade="高三" data-grade-stage="gaokao">高三</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">学科</span>
+            <div class="filter-pills" id="qSubjectFilters">
+              <button class="pill active" data-subject="all">全部</button>
+              <button class="pill" data-subject="英语">英语</button>
+              <button class="pill" data-subject="语文">语文</button>
+              <button class="pill" data-subject="数学">数学</button>
+              <button class="pill" data-subject="物理">物理</button>
+              <button class="pill" data-subject="化学">化学</button>
+              <button class="pill" data-subject="道法/政治">道法/政治</button>
+              <button class="pill" data-subject="历史">历史</button>
+              <button class="pill" data-subject="地理">地理</button>
+              <button class="pill" data-subject="生物">生物</button>
+            </div>
           </div>
         </div>
 
-        <!-- 年级 -->
-        <div class="filter-group">
-          <span class="filter-label">年级：</span>
-          <div class="filter-pills" id="qGradeFilters">
-            <button class="pill active" data-grade="all">全部年级</button>
-            <button class="pill" data-grade="七年级" data-grade-stage="zhongkao">七年级</button>
-            <button class="pill" data-grade="八年级" data-grade-stage="zhongkao">八年级</button>
-            <button class="pill" data-grade="九年级" data-grade-stage="zhongkao">九年级</button>
-            <button class="pill" data-grade="高一" data-grade-stage="gaokao">高一</button>
-            <button class="pill" data-grade="高二" data-grade-stage="gaokao">高二</button>
-            <button class="pill" data-grade="高三" data-grade-stage="gaokao">高三</button>
-          </div>
-        </div>
-
-        <!-- 学科 -->
-        <div class="filter-group">
-          <span class="filter-label">学科：</span>
-          <div class="filter-pills" id="qSubjectFilters">
-            <button class="pill active" data-subject="all">全部学科</button>
-            <button class="pill" data-subject="语文">语文</button>
-            <button class="pill" data-subject="数学">数学</button>
-            <button class="pill" data-subject="英语">英语</button>
-            <button class="pill" data-subject="物理">物理</button>
-            <button class="pill" data-subject="化学">化学</button>
-            <button class="pill" data-subject="道法/政治">道法/政治</button>
-            <button class="pill" data-subject="历史">历史</button>
-            <button class="pill" data-subject="地理">地理</button>
-            <button class="pill" data-subject="生物">生物</button>
-          </div>
-        </div>
-
-        <!-- 二级条件 -->
         <div class="filter-row-secondary">
           <div class="select-wrap">
             <label for="yearFilter">年份：</label>
@@ -245,7 +291,6 @@
               <option value="2025">2025年</option>
               <option value="2024">2024年</option>
               <option value="2023">2023年</option>
-              <option value="2022">2022年</option>
             </select>
           </div>
 
@@ -253,14 +298,16 @@
             <label for="districtFilter">区县/来源：</label>
             <select id="districtFilter">
               <option value="all">全部区县</option>
+              <option value="槐荫区">槐荫区</option>
+              <option value="天桥区">天桥区</option>
+              <option value="高新区">高新区</option>
+              <option value="章丘区">章丘区</option>
+              <option value="东南片区">东南片区</option>
               <option value="济南市统考">济南市统考</option>
               <option value="历下区">历下区</option>
               <option value="市中区">市中区</option>
-              <option value="槐荫区">槐荫区</option>
-              <option value="天桥区">天桥区</option>
               <option value="历城区">历城区</option>
               <option value="长清区">长清区</option>
-              <option value="章丘区">章丘区</option>
             </select>
           </div>
 
@@ -291,44 +338,46 @@
       </div>
     </div>
 
-    <!-- ==================== 视图二：电子教材 · 在线听读 ==================== -->
+    <!-- ==================== 视图三：电子教材 · 在线听读 ==================== -->
     <div id="textbooksView" class="hidden">
       <section class="filters-panel" aria-label="电子教材筛选">
-        <div class="filter-group">
-          <span class="filter-label">学段：</span>
-          <div class="filter-pills" id="tbStageFilters">
-            <button class="pill active" data-tb-stage="all">全部学段</button>
-            <button class="pill" data-tb-stage="zhongkao">初中教材（七–九年级）</button>
-            <button class="pill" data-tb-stage="gaokao">高中教材（高一–高三）</button>
+        <div class="filters-compact-grid">
+          <div class="filter-group">
+            <span class="filter-label">学段</span>
+            <div class="filter-pills" id="tbStageFilters">
+              <button class="pill active" data-tb-stage="all">全部</button>
+              <button class="pill" data-tb-stage="zhongkao">初中（七–九年级）</button>
+              <button class="pill" data-tb-stage="gaokao">高中（高一–高三）</button>
+            </div>
           </div>
-        </div>
 
-        <div class="filter-group">
-          <span class="filter-label">年级：</span>
-          <div class="filter-pills" id="tbGradeFilters">
-            <button class="pill active" data-tb-grade="all">全部年级</button>
-            <button class="pill" data-tb-grade="七年级" data-grade-stage="zhongkao">七年级</button>
-            <button class="pill" data-tb-grade="八年级" data-grade-stage="zhongkao">八年级</button>
-            <button class="pill" data-tb-grade="九年级" data-grade-stage="zhongkao">九年级</button>
-            <button class="pill" data-tb-grade="高一" data-grade-stage="gaokao">高一</button>
-            <button class="pill" data-tb-grade="高二" data-grade-stage="gaokao">高二</button>
-            <button class="pill" data-tb-grade="高三" data-grade-stage="gaokao">高三</button>
+          <div class="filter-group">
+            <span class="filter-label">年级</span>
+            <div class="filter-pills" id="tbGradeFilters">
+              <button class="pill active" data-tb-grade="all">全部</button>
+              <button class="pill" data-tb-grade="七年级" data-grade-stage="zhongkao">七年级</button>
+              <button class="pill" data-tb-grade="八年级" data-grade-stage="zhongkao">八年级</button>
+              <button class="pill" data-tb-grade="九年级" data-grade-stage="zhongkao">九年级</button>
+              <button class="pill" data-tb-grade="高一" data-grade-stage="gaokao">高一</button>
+              <button class="pill" data-tb-grade="高二" data-grade-stage="gaokao">高二</button>
+              <button class="pill" data-tb-grade="高三" data-grade-stage="gaokao">高三</button>
+            </div>
           </div>
-        </div>
 
-        <div class="filter-group">
-          <span class="filter-label">学科：</span>
-          <div class="filter-pills" id="tbSubjectFilters">
-            <button class="pill active" data-tb-subject="all">全部学科</button>
-            <button class="pill" data-tb-subject="语文">语文</button>
-            <button class="pill" data-tb-subject="数学">数学</button>
-            <button class="pill" data-tb-subject="英语">英语</button>
-            <button class="pill" data-tb-subject="物理">物理</button>
-            <button class="pill" data-tb-subject="化学">化学</button>
-            <button class="pill" data-tb-subject="道法/政治">道法/政治</button>
-            <button class="pill" data-tb-subject="历史">历史</button>
-            <button class="pill" data-tb-subject="地理">地理</button>
-            <button class="pill" data-tb-subject="生物">生物</button>
+          <div class="filter-group">
+            <span class="filter-label">学科</span>
+            <div class="filter-pills" id="tbSubjectFilters">
+              <button class="pill active" data-tb-subject="all">全部</button>
+              <button class="pill" data-tb-subject="语文">语文</button>
+              <button class="pill" data-tb-subject="数学">数学</button>
+              <button class="pill" data-tb-subject="英语">英语</button>
+              <button class="pill" data-tb-subject="物理">物理</button>
+              <button class="pill" data-tb-subject="化学">化学</button>
+              <button class="pill" data-tb-subject="道法/政治">道法/政治</button>
+              <button class="pill" data-tb-subject="历史">历史</button>
+              <button class="pill" data-tb-subject="地理">地理</button>
+              <button class="pill" data-tb-subject="生物">生物</button>
+            </div>
           </div>
         </div>
 
@@ -372,7 +421,7 @@
       </div>
     </div>
 
-    <!-- ==================== 视图三：我的书架与收藏 ==================== -->
+    <!-- ==================== 视图四：我的书架与收藏 ==================== -->
     <div id="favoritesView" class="hidden">
       <div class="fav-section">
         <div class="fav-section-header">
@@ -389,28 +438,28 @@
           <span class="fav-sub-count" id="favTbCountText">0 册</span>
         </div>
         <section class="textbook-grid" id="favTextbookGrid"></section>
-        <div class="empty-state-mini hidden" id="favTbEmpty">暂无收藏教材，去“电子教材”添加常用课本到书架吧。</div>
+        <div class="empty-state-mini hidden" id="favTbEmpty">暂无收藏教材，去“有声教材”添加常用课本到书架吧。</div>
       </div>
 
       <div class="fav-section">
         <div class="fav-section-header">
-          <h2>📝 我收藏的真题与错题</h2>
+          <h2>🔍 我收藏的精选单题</h2>
           <span class="fav-sub-count" id="favQCountText">0 题</span>
         </div>
         <section class="question-grid" id="favQuestionGrid"></section>
-        <div class="empty-state-mini hidden" id="favQEmpty">暂无收藏试题，去“真题题库”标记重点或错题吧。</div>
+        <div class="empty-state-mini hidden" id="favQEmpty">暂无收藏试题，去“单题精选”标记重点或压轴题吧。</div>
       </div>
     </div>
   </main>
 
-  <!-- 在线交互刷题与专属讲义全屏工作台 -->
+  <!-- 旗舰级在线刷题与专属讲义全屏工作台 -->
   <div id="examWorkspace" class="exam-workspace hidden" aria-label="在线刷题与讲义工作台"></div>
 
   <!-- 页脚 -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p><strong>泉城学库</strong> · 济南市七年级至高三全科题库 &amp; 在线电子教材听读平台</p>
-      <p class="footer-sub">电脑端与手机端自适应排版 · 开源托管于 GitHub (BrainOrAlgorithm/TutorialWebsite)</p>
+      <p><strong>泉城学库 PRO</strong> · 济南市七年级至高三全科真题库、名师讲义与在线有声教材平台</p>
+      <p class="footer-sub">电脑端与手机端深度适配 · 支持印刷级 Word 导出 · 开源托管于 GitHub (BrainOrAlgorithm/TutorialWebsite)</p>
     </div>
   </footer>
 
@@ -424,22 +473,20 @@
       <div class="modal-body">
         <h2 class="modal-title" id="modalTitle"></h2>
         <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-visual-box hidden" id="modalVisualBox"></div>
         <div class="modal-question-content" id="modalContent"></div>
-
-        <!-- 选项区 -->
         <div class="modal-options hidden" id="modalOptions"></div>
 
-        <!-- 答案与解析区 -->
         <div class="answer-section" id="answerSection">
           <div class="answer-locked" id="answerLocked">
             <div class="lock-icon">🔒</div>
             <h4>手机号登录 / 注册后查看完整答案与名师解析</h4>
-            <p>快速验证手机号即可免费解锁全科答案、思路点拨、教材全部章节及个人收藏功能。</p>
+            <p>快速验证手机号即可免费解锁全科答案、名师讲义、教材全部章节及个人收藏功能。</p>
             <button class="btn btn-primary" id="unlockLoginBtn">立即手机号登录 / 注册</button>
           </div>
           <div class="answer-unlocked hidden" id="answerUnlocked">
             <div class="answer-header">
-              <span>参考答案与解析</span>
+              <span>参考答案与名师精析</span>
               <span class="answer-tag">已解锁</span>
             </div>
             <div class="answer-box" id="modalAnswerText"></div>
@@ -449,7 +496,10 @@
       </div>
       <div class="modal-footer">
         <button class="btn btn-outline" id="modalFavBtn">☆ 收藏本题</button>
-        <button class="btn btn-primary" id="modalDoneBtn">关闭</button>
+        <div class="modal-footer-right">
+          <button class="btn btn-outline hidden" id="modalGotoPaperBtn">📝 进入原卷刷题</button>
+          <button class="btn btn-primary" id="modalDoneBtn">关闭</button>
+        </div>
       </div>
     </div>
   </div>
@@ -469,12 +519,9 @@
       </div>
 
       <div class="reader-layout">
-        <!-- 章节目录 -->
         <aside class="reader-sidebar" id="readerChapterList" aria-label="教材目录"></aside>
 
-        <!-- 阅读与听读主区 -->
         <div class="reader-main" id="readerMain">
-          <!-- 在线听读播放器 -->
           <div class="audio-bar">
             <div class="audio-controls">
               <button class="btn btn-primary btn-sm" id="audioPlayBtn">▶ 在线听读</button>
@@ -503,12 +550,10 @@
             </div>
           </div>
 
-          <!-- 章节正文 -->
           <div class="reader-content-wrap" id="readerContentWrap">
             <h2 class="chapter-title" id="chapterTitle"></h2>
             <div class="chapter-meta" id="chapterMeta"></div>
 
-            <!-- 未登录锁定提示（第2章及以后） -->
             <div class="answer-locked hidden" id="chapterLocked">
               <div class="lock-icon">🔒</div>
               <h4>登录后解锁全册教材阅读与在线听读</h4>
@@ -516,7 +561,6 @@
               <button class="btn btn-primary" id="chapterUnlockBtn">立即手机号登录 / 注册</button>
             </div>
 
-            <!-- 章节正文与核心笔记 -->
             <div id="chapterUnlockedArea">
               <article class="chapter-text" id="chapterText"></article>
 
@@ -531,6 +575,56 @@
     </div>
   </div>
 
+  <!-- 印刷级 Word / PDF 导出中心弹窗 -->
+  <div class="modal-backdrop hidden" id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <div>
+          <h3 id="exportModalTitle">📥 印刷级试卷与讲义导出中心</h3>
+          <p class="export-modal-sub" id="exportModalSubtitle"></p>
+        </div>
+        <button class="modal-close" id="closeExportModal" aria-label="关闭">&times;</button>
+      </div>
+      <div class="modal-body export-options-list">
+        <button type="button" class="export-opt-card" data-export-mode="blank">
+          <span class="export-opt-icon">📄</span>
+          <div class="export-opt-info">
+            <strong>标准印刷原卷版（Word .doc）</strong>
+            <p>仿济南统考正规卷头与总分评分表、规范表格对齐选项、自动嵌入 2x 高清 PNG 配图与作文答题线，可直接 A4 打印考试。</p>
+          </div>
+          <span class="export-opt-tag tag-free">免费导出</span>
+        </button>
+
+        <button type="button" class="export-opt-card" data-export-mode="full">
+          <span class="export-opt-icon">📘</span>
+          <div class="export-opt-info">
+            <strong>名师精析与讲义版（Word .doc）</strong>
+            <p>包含全部原卷与高清配图，每题附【参考答案】【逐题精析】【核心考点】，每大题附专属名师讲义与高分范文。</p>
+          </div>
+          <span class="export-opt-tag tag-pro">登录免费</span>
+        </button>
+
+        <button type="button" class="export-opt-card hidden" id="exportWrongBtn" data-export-mode="wrong">
+          <span class="export-opt-icon">🎯</span>
+          <div class="export-opt-info">
+            <strong>本卷专属错题巩固版（Word .doc）</strong>
+            <p>仅导出本次作答错误或未作答的题目，附你的作答对比、原卷高清插图、逐题精析与考点讲义。</p>
+          </div>
+          <span class="export-opt-tag tag-warn">精准提分</span>
+        </button>
+
+        <button type="button" class="export-opt-card" data-export-mode="print">
+          <span class="export-opt-icon">🖨️</span>
+          <div class="export-opt-info">
+            <strong>直接打印 / 另存为高清 PDF</strong>
+            <p>自动隐藏页面按钮与导航栏，保留清晰矢量插图与当前展开的解析讲义，支持浏览器一键导出 PDF。</p>
+          </div>
+          <span class="export-opt-tag tag-free">矢量PDF</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- 手机号注册 / 登录弹窗 -->
   <div class="modal-backdrop hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
     <div class="modal-card modal-sm">
@@ -539,19 +633,13 @@
         <button class="modal-close" id="closeAuthModal" aria-label="关闭">&times;</button>
       </div>
       <form class="modal-body auth-form" id="authForm">
-        <p class="auth-tip">未注册的手机号验证后将自动创建账号，解锁全科真题答案、完整电子教材与书架收藏。</p>
+        <p class="auth-tip">未注册的手机号验证后将自动创建账号，免费解锁全卷名师讲义、讲义版 Word 导出、电子教材全部章节与书架收藏。</p>
 
         <div class="form-group">
           <label for="phoneInput">手机号码</label>
           <div class="input-prefix-wrap">
             <span class="input-prefix">+86</span>
-            <input
-              type="tel"
-              id="phoneInput"
-              maxlength="11"
-              placeholder="请输入11位中国大陆手机号"
-              required
-            />
+            <input type="tel" id="phoneInput" maxlength="11" placeholder="请输入11位中国大陆手机号" required />
           </div>
           <span class="form-error hidden" id="phoneError">请输入正确的11位手机号码</span>
         </div>
@@ -559,16 +647,10 @@
         <div class="form-group">
           <label for="codeInput">短信验证码</label>
           <div class="code-row">
-            <input
-              type="text"
-              id="codeInput"
-              maxlength="6"
-              placeholder="6位验证码"
-              required
-            />
+            <input type="text" id="codeInput" maxlength="6" placeholder="6位验证码" required />
             <button type="button" class="btn btn-outline btn-code" id="sendCodeBtn">获取验证码</button>
           </div>
-          <span class="form-hint" id="codeHint">演示模式：点击“获取验证码”将生成测试验证码</span>
+          <span class="form-hint" id="codeHint">演示模式：点击“获取验证码”将自动生成并填入测试验证码</span>
           <span class="form-error hidden" id="codeError">验证码错误，请重新输入</span>
         </div>
 
@@ -587,12 +669,7 @@
 
         <div class="form-group">
           <label for="nicknameInput">学生昵称（选填）</label>
-          <input
-            type="text"
-            id="nicknameInput"
-            maxlength="16"
-            placeholder="例如：历下区初三同学"
-          />
+          <input type="text" id="nicknameInput" maxlength="16" placeholder="例如：槐荫区初二同学" />
         </div>
 
         <button type="submit" class="btn btn-primary btn-block">立即登录 / 注册</button>
@@ -604,7 +681,7 @@
   <div class="modal-backdrop hidden" id="imgZoomModal" role="dialog" aria-modal="true" aria-label="图片放大预览">
     <div class="modal-card img-zoom-card">
       <div class="modal-header">
-        <h3 id="imgZoomTitle">试题插图放大查看</h3>
+        <h3 id="imgZoomTitle">试题插图高清放大查看</h3>
         <button class="modal-close" id="closeImgZoomModal" aria-label="关闭">&times;</button>
       </div>
       <div class="img-zoom-body" id="imgZoomBody"></div>
