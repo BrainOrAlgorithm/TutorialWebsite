@@ -1,18 +1,19 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-en-tongkao-2026",
-  title: "2025-2026学年第一学期七年级英语期末统考真题卷",
-  shortTitle: "七年级（上）期末英语统考真题",
+  title: "2026年济南市高新区七年级（上）期末英语真题卷（2025-2026学年）",
+  shortTitle: "2026高新区七年级（上）期末英语真题",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "七年级",
   term: "上册期末",
   subject: "英语",
   year: "2026",
-  district: "济南市统考",
+  schoolYear: "2025-2026学年",
+  district: "高新区",
   totalScore: 120,
   examTime: "笔试 90 分钟（含听力全卷150分）",
-  tags: ["2026真题", "济南统考", "含逐题解析", "含专属讲义", "可下载Word"],
+  tags: ["2026真题", "高新区", "含逐题解析", "含专属讲义", "可下载Word"],
   summary: "完整收录2025-2026学年第一学期七年级期末英语笔试真题（阅读A/B/C/D共20题、七选五、补全对话、完形填空15题、阅读填空10题、情境运用5题及作文），附完整标准答案、逐题名师详解与考点讲义。",
   sections: [
     {
