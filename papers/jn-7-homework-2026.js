@@ -1,14 +1,15 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-en-homework-2026",
-  title: "2026年11月19日初中英语作业 · 七年级高频专题突破与名师讲义",
-  shortTitle: "2026初中英语高频专题作业（含详解讲义）",
+  title: "2026年济南市七年级上册英语语篇专项突破卷（含名师讲义）",
+  shortTitle: "2026七上英语语篇专项突破",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "七年级",
   term: "专项突破",
   subject: "英语",
   year: "2026",
+  schoolYear: "2025-2026学年",
   district: "济南市统考",
   totalScore: 100,
   examTime: "专题精练 60 分钟",
@@ -94,7 +95,7 @@ window.JINAN_PAPERS.push({
         { num: 374, stem: "Which of the following can we put into \"△\" in Paragraph 1?", options: ["A. Is playtime important to kids?", "B. Should kids help with housework?", "C. Is it hard to teach kids to do housework?"], answer: "B", analysis: "前文对比家长让与不让孩子做家务的两种态度，空后回答“My answer is yes and here are my reasons.”，可知此处提问“孩子应该帮忙做家务吗？”。故选 B。", keyPoint: "议论文首段设问引出论点。" },
         { num: 375, stem: "What does the underlined word \"insight\" in Paragraph 4 mean in Chinese?", options: ["A. 领悟", "B. 挑战", "C. 疑问"], answer: "A", analysis: "前句说孩子们以为自己懂父母有多累，紧接着说分配家务能让这种“深刻理解/领悟”更快到来。故选 A。", keyPoint: "语境猜词：understand ... better → insight（领悟）。" },
         { num: 376, stem: "If kids help with housework, what can they gain (获得) according to the passage?\na. life skills  b. independence  c. a better understanding from parents  d. planning skills", options: ["A. abc", "B. abd", "C. acd"], answer: "B", analysis: "超高频细节陷阱！第2段得 a(life skills)，第3段得 b(independence)，第5段得 d(planning skills)；注意 c 项写反了——第4段是 kids understand their parents better（孩子理解父母），而不是 understanding FROM parents（来自父母的理解）！故选 B。", keyPoint: "超级介词陷阱：understand parents ≠ understanding from parents！" },
-        { num: 377, stem: "Which is the right structure of the passage?", options: ["A. ① / ②③ + ④⑤ / ⑥", "B. ① / ②③④⑤⑥", "C. ① / ②③④⑤ / ⑥（总—分—总）"], answer: "C", analysis: "第①段提出观点（总），第②③④⑤段用 First / Second / Third / Lastly 四个并列分论点阐述理由（分），第⑥段总结升华（总），为标准“总—分—总”结构。故选 C。", keyPoint: "议论文经典结构：① / ②③④⑤ / ⑥。" },
+        { num: 377, stem: "Which is the right structure of the passage?", options: ["A. 结构图 A", "B. 结构图 B", "C. 结构图 C"], answer: "C", analysis: "第①段提出观点（总），第②③④⑤段用 First / Second / Third / Lastly 四个并列分论点阐述理由（分），第⑥段总结升华（总），为标准“总—分—总”结构。故选 C。", keyPoint: "议论文经典结构：① / ②③④⑤ / ⑥。" },
         { num: 378, stem: "Which of the following does the writer agree with?", options: ["A. Kids should spend all the time on their schoolwork.", "B. Doing appropriate (合适的) housework at different ages is good for kids.", "C. Housework is more important to kids than schoolwork."], answer: "B", analysis: "由末段“There are simple housework tasks for kids of different ages. Doing housework helps children grow up...”可知作者赞同不同年龄做合适的家务有益成长。故选 B。", keyPoint: "末段作者观点定位。" }
       ],
       handout: {

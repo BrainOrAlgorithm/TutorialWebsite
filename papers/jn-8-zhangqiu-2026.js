@@ -1,14 +1,15 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-8-en-zhangqiu-2026",
-  title: "2025-2026学年山东省济南市章丘区八年级（上）期末英语试卷与讲义",
-  shortTitle: "章丘区八年级（上）期末英语卷",
+  title: "2026年济南市章丘区八年级（上）期末英语真题卷（2025-2026学年）",
+  shortTitle: "2026章丘区八年级（上）期末英语真题",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "八年级",
   term: "上册期末",
   subject: "英语",
   year: "2026",
+  schoolYear: "2025-2026学年",
   district: "章丘区",
   totalScore: 120,
   examTime: "笔试 90 分钟（含听力全卷150分）",
