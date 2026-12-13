@@ -1224,7 +1224,8 @@ body {
   background: #ffffff;
   text-align: center;
 }
-.modal-visual-box svg { max-width: 320px; width: 100%; height: auto; }
+.modal-visual-box svg,
+.modal-visual-box img { max-width: 420px; width: 100%; height: auto; border-radius: 8px; }
 
 .modal-question-content {
   background: var(--surface-subtle);
@@ -2598,6 +2599,35 @@ body.exam-mode-active .mobile-stage-bar {
   gap: 16px;
 }
 
+.exam-q-pic-layout > *:not(.exam-q-figure) {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* 左文右题分栏内 或 含出版级高清大图（地图/拓片/多联矢量图）时，自动切换为「上图下文」宽幅无挤压排版 */
+.exam-split-right .exam-q-pic-layout,
+.exam-q-pic-layout:has(img.exam-fig-img),
+.exam-q-pic-layout:has(svg[data-wide="1"]) {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exam-split-right .exam-q-figure {
+  width: 100%;
+  max-width: 100%;
+}
+
+.exam-q-pic-layout:has(img.exam-fig-img) .exam-q-figure,
+.exam-q-pic-layout:has(svg[data-wide="1"]) .exam-q-figure {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.exam-split-right .mcq-options-grid.compact-4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .exam-q-figure {
   width: 262px;
   flex-shrink: 0;
@@ -2672,13 +2702,23 @@ body.exam-mode-active .mobile-stage-bar {
   justify-content: center;
   overflow-y: auto;
 }
-.img-zoom-body svg {
+.img-zoom-body svg,
+.img-zoom-body img {
   width: 100%;
-  max-width: 700px;
+  max-width: 880px;
   height: auto;
   display: block;
   border-radius: 12px;
   box-shadow: var(--shadow-md);
+  background: #ffffff;
+}
+.exam-fig-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #ffffff;
 }
 
 /* ==================== 手机端底部单手悬浮操作栏 & 答题卡抽屉 ==================== */
@@ -2976,7 +3016,7 @@ body.exam-mode-active .mobile-stage-bar {
   }
 
   .exam-q-pic-layout { flex-direction: column; gap: 11px; }
-  .exam-q-figure { width: 100%; max-width: 330px; margin: 0 auto; }
+  .exam-q-figure { width: 100%; max-width: 100%; margin: 0 auto; }
   .q-detail-row { flex-direction: column; gap: 4px; }
   .exam-footer-actions { flex-direction: column; align-items: stretch; }
 
