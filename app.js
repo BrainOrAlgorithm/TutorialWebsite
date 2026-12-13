@@ -4,6 +4,10 @@
   const STORAGE_FAV_Q_KEY = "quancheng_fav_q_v2";
   const STORAGE_FAV_TB_KEY = "quancheng_fav_tb_v2";
 
+  if (window.QuanchengExamEngine && window.QuanchengExamEngine.normalizeAllPapers) {
+    window.QuanchengExamEngine.normalizeAllPapers();
+  }
+
   const papers = window.JINAN_PAPERS || [];
   const baseQuestions = window.JINAN_QUESTIONS || [];
   const textbooks = window.JINAN_TEXTBOOKS || [];
@@ -16,16 +20,20 @@
       (p.sections || []).forEach((sec) => {
         if (sec.type === "writing" || !sec.questions || !sec.questions.length) return;
         const picks = [];
-        if (sec.id === "sec-situation") {
+        if (sec.id === "sec-situation" || sec.id === "sec-zk26") {
           picks.push(...sec.questions.slice(0, 2));
-        } else if (sec.id === "sec-reading-c" || sec.id === "sec-reading") {
-          const structQ = sec.questions.find((q) => /structure/i.test(q.stem || ""));
+        } else if (sec.id === "sec-reading-c" || sec.id === "sec-read-c" || sec.id === "sec-reading") {
+          const structQ = sec.questions.find((q) => /structure|organized|picture/i.test(q.stem || ""));
           if (structQ) picks.push(structQ);
         } else if (sec.id === "sec-translation") {
           picks.push(sec.questions[0], sec.questions[sec.questions.length - 1]);
+        } else if (sec.id === "sec-multi") {
+          picks.push(...sec.questions.slice(2, 5));
+        } else if (sec.id === "sec-single" && p.subject === "物理") {
+          picks.push(sec.questions[7], sec.questions[8]);
         }
         picks.filter(Boolean).forEach((q) => {
-          const visId = visMap.questions ? visMap.questions[`${p.id}::${sec.id}::${q.num}`] || "" : "";
+          const visId = q.imageId || q.visual || (visMap.questions ? visMap.questions[`${p.id}::${sec.id}::${q.num}`] || "" : "");
           const cleanStem = String(q.stem || "").replace(/^【图片情景：[^】]+】\s*/u, "");
           featured.push({
             id: `fp_${p.id}_${sec.id}_${q.num}`,
@@ -353,6 +361,13 @@
     const isFav = state.favPapers.includes(p.id);
     const engine = window.QuanchengExamEngine;
     const counts = engine ? engine.getPaperMetaCounts(p) : { sectionCount: 0, qCount: 0, writingCount: 0, handoutCount: 0, visualCount: 0 };
+    const prov = engine && engine.getPaperProvenance ? engine.getPaperProvenance(p) : {
+      district: p.district || "济南市统考",
+      sourceOrg: p.sourceOrg || "",
+      examDate: p.examDate || "",
+      examType: p.examType || "真题卷",
+      year: p.year || "2026"
+    };
     const prog = engine ? engine.loadPaperProgress(p.id) : null;
 
     let progHTML = "";
@@ -392,6 +407,11 @@
         </div>
 
         <h3 class="paper-card-title">${escapeHTML(p.title)}</h3>
+        <div class="paper-provenance-row" aria-label="卷源出处">
+          <span class="prov-chip prov-org">🏫 ${escapeHTML(prov.sourceOrg)}</span>
+          <span class="prov-chip prov-date">📅 ${escapeHTML(prov.examDate)}</span>
+          <span class="prov-chip prov-type">🏷️ ${escapeHTML(prov.examType)}</span>
+        </div>
         <p class="paper-card-summary">${escapeHTML(p.summary)}</p>
 
         <div class="paper-card-metrics">
@@ -433,7 +453,7 @@
       if (state.search.trim()) {
         const kw = state.search.trim().toLowerCase();
         const secText = (p.sections || []).map((s) => `${s.title} ${s.handout ? s.handout.title : ""}`).join(" ");
-        const hay = `${p.title} ${p.shortTitle} ${p.schoolYear || ""} ${p.grade} ${p.term} ${p.subject} ${p.district} ${p.year} ${p.summary} ${secText}`.toLowerCase();
+        const hay = `${p.title} ${p.shortTitle} ${p.schoolYear || ""} ${p.sourceOrg || ""} ${p.examDate || ""} ${p.examType || ""} ${p.grade} ${p.term} ${p.subject} ${p.district} ${p.year} ${p.summary} ${secText}`.toLowerCase();
         if (!hay.includes(kw)) return false;
       }
       return true;
