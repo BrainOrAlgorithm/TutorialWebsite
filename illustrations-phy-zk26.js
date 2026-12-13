@@ -52,7 +52,7 @@
     <path d="M 68,84 Q 140,36 226,56 Q 262,68 232,90 Q 178,108 164,158 Q 140,126 112,114 Q 82,102 68,84 Z" fill="#fdba74" opacity="0.65"/>
     <path d="M 102,86 Q 158,56 218,70 Q 180,96 154,132 Q 132,102 102,86 Z" fill="#fef08a" opacity="0.8"/>
     <circle cx="222" cy="64" r="4" fill="#ffffff"/>
-    <text x="160" y="184" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#fde68a">“太空水母”火箭云（水蒸气 → 固态冰晶）</text>
+    <text x="160" y="184" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#fde68a">“太空水母”火箭云</text>
   `);
 
   // Q7: 透过老花镜（凸透镜）看到书本文字正立放大
@@ -436,7 +436,7 @@
       <circle cx="56" cy="158" r="7" fill="#0f172a"/><text x="56" y="162" text-anchor="middle" font-size="10" fill="#fff">-</text>
       <circle cx="114" cy="158" r="7" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/><text x="114" y="162" text-anchor="middle" font-size="8.5" fill="#0f172a">0.6</text>
       <circle cx="172" cy="158" r="7" fill="#dc2626"/><text x="172" y="162" text-anchor="middle" font-size="9.5" fill="#fff">3</text>
-      <text x="114" y="196" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="800" fill="#334155">乙（示数 1.8 A）</text>
+      <text x="114" y="196" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="800" fill="#334155">乙</text>
     </g>
   `);
 
@@ -548,12 +548,12 @@
       <line x1="152" y1="44" x2="152" y2="62" stroke="#334155" stroke-width="1.6"/><rect x="142" y="62" width="20" height="22" rx="3" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4"/>
       <text x="58" y="30" text-anchor="middle" font-size="8.5" fill="#1d4ed8">30cm</text>
       <text x="152" y="30" text-anchor="middle" font-size="8.5" fill="#c2410c">10cm</text>
-      <text x="124" y="18" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" font-weight="800" fill="#92400e">图丙（右10cm定物，左移钩码）</text>
+      <text x="124" y="18" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" font-weight="800" fill="#92400e">图丙</text>
     </g>
     <!-- 图丁：原刻度尺（40..0）与质量刻度尺（400g..0）一一对齐 -->
     <g transform="translate(276, 128)">
       <rect x="0" y="0" width="248" height="108" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-      <text x="124" y="18" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" font-weight="800" fill="#334155">图丁（刻度对照：40cm ↔ 400g）</text>
+      <text x="124" y="18" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" font-weight="800" fill="#334155">图丁</text>
       <rect x="18" y="28" width="212" height="24" rx="3" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
       <g text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">
         <text x="36" y="44">40cm</text><text x="76" y="44">30</text><text x="116" y="44">20</text><text x="156" y="44">10</text><text x="196" y="44">0</text>

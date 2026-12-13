@@ -494,13 +494,13 @@
       <rect x="16" y="24" width="102" height="24" rx="6" fill="#dbeafe"/>
       <text x="67" y="40" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#1d4ed8">学习笔记</text>
       <circle cx="67" cy="96" r="18" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
-      <text x="67" y="100" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" font-weight="800" fill="#92400e">核心考点</text>
+      <text x="67" y="100" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" font-weight="800" fill="#92400e">重点</text>
       <line x1="50" y1="86" x2="28" y2="70" stroke="#0284c7" stroke-width="2"/><rect x="14" y="58" width="28" height="14" rx="4" fill="#e0f2fe"/>
       <line x1="84" y1="86" x2="106" y2="70" stroke="#0284c7" stroke-width="2"/><rect x="92" y="58" width="28" height="14" rx="4" fill="#e0f2fe"/>
       <line x1="52" y1="110" x2="32" y2="134" stroke="#10b981" stroke-width="2"/><rect x="14" y="134" width="38" height="16" rx="4" fill="#dcfce7"/>
       <line x1="82" y1="110" x2="100" y2="134" stroke="#10b981" stroke-width="2"/><rect x="82" y="134" width="38" height="16" rx="4" fill="#dcfce7"/>
       <!-- 右页：条目笔记与钢笔 -->
-      <text x="150" y="38" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">记笔记 Take Notes</text>
+      <text x="150" y="38" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">课堂笔记</text>
       <line x1="150" y1="54" x2="250" y2="54" stroke="#64748b" stroke-width="2"/>
       <line x1="150" y1="74" x2="244" y2="74" stroke="#94a3b8" stroke-width="2"/>
       <line x1="150" y1="94" x2="250" y2="94" stroke="#64748b" stroke-width="2"/>

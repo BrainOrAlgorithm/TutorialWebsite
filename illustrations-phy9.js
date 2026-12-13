@@ -103,9 +103,6 @@
     <text x="76" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#cbd5e1">油烟微粒带负电</text>
     <!-- 中间定向移动箭头 -->
     <path d="M126 100 L214 100 M206 93 L216 100 L206 107" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="170" y="90" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#7dd3fc">负电荷定向移动</text>
-    <path d="M214 128 L126 128 M134 121 L124 128 L134 135" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="5 3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="170" y="145" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#fca5a5">电流方向(相反)</text>
     <!-- 右侧：带正电收集板 -->
     <rect x="224" y="54" width="80" height="100" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="2"/>
     <text x="264" y="74" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#fecaca">收集板</text>
@@ -190,7 +187,7 @@
     <path d="M76 114 C104 114, 120 112, 147 112" fill="none" stroke="#0284c7" stroke-width="2.2"/>
     <!-- L1左(156,50) 直接连到电池负极(147,112)（不经过开关！） -->
     <path d="M156 50 C110 56, 114 98, 147 112" fill="none" stroke="#0284c7" stroke-width="2.2"/>
-    <text x="170" y="200" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#334155">8 题实物电路图（两灯并联，开关位于一条支路）</text>
+    <text x="170" y="200" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#334155">8 题图</text>
   `, 340, 210);
 
   // Q8 四个电路图选项 A/B/C/D
@@ -272,7 +269,7 @@
       <circle cx="100" cy="120" r="4" fill="#dc2626"/>
       <text x="58" y="138" font-family="Arial" font-size="11" font-weight="800" fill="#0f172a">−  3  15</text>
       <circle cx="62" cy="124" r="3.5" fill="#0f172a"/><circle cx="77" cy="124" r="3.5" fill="#dc2626"/><circle cx="96" cy="124" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
-      <text x="100" y="162" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#334155">乙（指针向左反偏）</text>
+      <text x="100" y="162" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#334155">乙</text>
     </g>
   `, 480, 200);
 
@@ -294,7 +291,7 @@
       <text x="133" y="148" text-anchor="middle" font-family="Arial" font-size="11" font-weight="700" fill="#b45309">R</text>
       <!-- 入射光小箭头 -->
       <path d="M120 100 L127 113 M132 100 L139 113" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/>
-      <text x="103" y="168" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#334155">甲 · 串联光控电路</text>
+      <text x="103" y="168" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#334155">甲</text>
     </g>
     <!-- 乙：R-光照强度 曲线（单调递减） -->
     <g transform="translate(262,24)">
@@ -306,7 +303,7 @@
       <text x="12" y="142" font-family="Arial" font-size="11" font-weight="700" fill="#0f172a">O</text>
       <text x="150" y="146" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#0f172a">光照强度</text>
       <path d="M36 22 Q48 112 168 122" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
-      <text x="104" y="166" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#334155">乙 · 阻值随光照变化</text>
+      <text x="104" y="166" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#334155">乙</text>
     </g>
   `, 480, 200);
 
@@ -331,7 +328,6 @@
       <!-- 温度计到底部接触！ -->
       <line x1="63" y1="16" x2="63" y2="103" stroke="#1e293b" stroke-width="3.2"/>
       <circle cx="63" cy="104" r="4.5" fill="#dc2626"/>
-      <text x="63" y="22" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#b45309">玻璃泡触底</text>
       <!-- 酒精灯火苗 -->
       <path d="M56 124 Q63 108 70 124 Z" fill="#f97316"/>
       <text x="63" y="139" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#0f172a">乙</text>
@@ -339,7 +335,6 @@
     <!-- 丙：水浴法加热密封碘管 -->
     <g transform="translate(284,14)">
       <rect x="0" y="0" width="126" height="148" rx="8" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.4"/>
-      <text x="63" y="18" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" font-weight="800" fill="#6b21a8">碘的熔点约 114℃</text>
       <rect x="34" y="48" width="58" height="66" rx="4" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
       <rect x="36" y="64" width="54" height="48" fill="#93c5fd"/>
       <!-- 密封玻璃管内紫色碘蒸气 -->
@@ -383,7 +378,7 @@
       <line x1="158" y1="24" x2="144" y2="40" stroke="#dc2626" stroke-width="2"/>
       <rect x="66" y="110" width="44" height="18" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
       <text x="88" y="123" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">电源</text>
-      <text x="88" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">甲（1→3短接R）</text>
+      <text x="88" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">甲</text>
     </g>
     <!-- 乙：滑动变阻器调光（接左下a端，滑片P向右b端滑→阻值变大→灯变暗！） -->
     <g transform="translate(200,16)">
@@ -395,13 +390,13 @@
       <rect x="34" y="92" width="106" height="24" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="1.8"/>
       <line x1="34" y1="84" x2="140" y2="84" stroke="#334155" stroke-width="2.5"/>
       <rect x="78" y="78" width="18" height="14" rx="2" fill="#dc2626"/>
-      <text x="87" y="75" text-anchor="middle" font-family="Arial" font-size="10.5" font-weight="800" fill="#dc2626">P → b</text>
+      <text x="87" y="75" text-anchor="middle" font-family="Arial" font-size="10.5" font-weight="800" fill="#dc2626">P</text>
       <circle cx="42" cy="122" r="3.5" fill="#0284c7"/><text x="32" y="128" font-family="Arial" font-size="10.5" font-weight="800" fill="#0284c7">a</text>
       <circle cx="132" cy="122" r="3.5" fill="#64748b"/><text x="142" y="128" font-family="Arial" font-size="10.5" font-weight="800" fill="#64748b">b</text>
       <path d="M40 28 L16 28 L16 122 L42 122" fill="none" stroke="#0284c7" stroke-width="1.8"/>
       <path d="M134 28 L156 28 L156 64 L98 64" fill="none" stroke="#0284c7" stroke-width="1.8"/>
       <path d="M76 64 L54 64 L54 84" fill="none" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="87" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">乙（接a端，P向b滑）</text>
+      <text x="87" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">乙</text>
     </g>
     <!-- 丙：旋转式电位器 A/B/C（完全按原卷第4页方向：开口在上方，A左上、B中上、C右上，下方U形电阻片R） -->
     <g transform="translate(384,16)">
@@ -417,7 +412,7 @@
       <line x1="81" y1="72" x2="81" y2="28" stroke="#0284c7" stroke-width="2.4"/><text x="81" y="22" text-anchor="middle" font-family="Arial" font-size="12" font-weight="800" fill="#0284c7">B</text>
       <line x1="110" y1="60" x2="122" y2="42" stroke="#0f172a" stroke-width="2.4"/><text x="128" y="42" font-family="Arial" font-size="12" font-weight="800" fill="#0f172a">C</text>
       <text x="124" y="132" font-family="Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#475569">电阻片R</text>
-      <text x="81" y="151" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">丙 · 电位器</text>
+      <text x="81" y="151" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">丙</text>
     </g>
   `, 560, 184);
 
@@ -486,7 +481,7 @@
     <line x1="150" y1="110" x2="164" y2="152" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
     <circle cx="150" cy="158" r="24" fill="none" stroke="#334155" stroke-width="3"/>
     <circle cx="150" cy="158" r="5" fill="#334155"/>
-    <text x="150" y="198" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#334155">16 题图（两气门关闭，活塞向上运动）</text>
+    <text x="150" y="198" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#334155">16 题图</text>
   `, 300, 208);
 
   // Q18: 无线蓝牙耳机及充电收纳盒
@@ -629,7 +624,7 @@
       <!-- 指针垂直向上，正中指向 0.3A / 1.5A！ -->
       <line x1="100" y1="124" x2="100" y2="34" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round"/>
       <circle cx="100" cy="124" r="4.5" fill="#dc2626"/>
-      <text x="100" y="158" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">乙（指针正中：0.3A / 1.5A）</text>
+      <text x="100" y="158" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">乙</text>
     </g>
   `, 480, 198);
 
@@ -709,7 +704,7 @@
       <line x1="26" y1="104" x2="34" y2="104" stroke="#0f172a" stroke-width="1.2"/>
       <line x1="26" y1="111" x2="34" y2="111" stroke="#0f172a" stroke-width="1.2"/>
       <line x1="22" y1="118" x2="34" y2="118" stroke="#0f172a" stroke-width="2"/><text x="52" y="122" font-family="Arial" font-size="10.5" font-weight="800">90</text>
-      <text x="48" y="152" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">乙（99℃）</text>
+      <text x="48" y="152" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">乙</text>
     </g>
     <!-- 丙：小明与小红温度-时间对比曲线 -->
     <g transform="translate(232,14)">

@@ -460,7 +460,7 @@
     ${q16Coils}
     <!-- 上方 20匝 标注括号 -->
     <path d="M 68,62 L 68,52 L 228,52 L 228,62" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
-    <text x="148" y="44" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="800" fill="#b91c1c">20 匝细铜丝（5.00cm → 6.60cm）</text>
+    <text x="148" y="44" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="800" fill="#b91c1c">20 匝细铜丝</text>
     <!-- 刻度尺 -->
     <rect x="44" y="112" width="286" height="42" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
     ${q16Ticks}
