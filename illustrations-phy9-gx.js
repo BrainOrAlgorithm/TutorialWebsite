@@ -230,15 +230,24 @@
     <rect x="90" y="56" width="46" height="54" fill="#fcd34d" stroke="#d97706" stroke-width="1.6"/>
     <text x="49" y="88" text-anchor="middle" font-size="11" font-weight="800">水</text>
     <text x="113" y="88" text-anchor="middle" font-size="11" font-weight="800">油</text>
-    <text x="82" y="140" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="800">甲 · 相同电加热</text>
+    <text x="82" y="140" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="800">甲</text>
 
     <rect x="162" y="10" width="144" height="145" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1.3"/>
     <rect x="226" y="24" width="14" height="92" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-    <rect x="229" y="74" width="8" height="42" fill="#dc2626"/>
-    <g font-family="Arial, sans-serif" font-size="9.5" font-weight="800" fill="#0f172a" text-anchor="end">
-      <text x="220" y="40">10</text><text x="220" y="58">0</text><text x="220" y="78">5</text><text x="220" y="98">10</text>
+    <rect x="229" y="76" width="8" height="40" fill="#dc2626"/>
+    <g stroke="#0f172a" stroke-width="1">
+      <line x1="220" y1="36" x2="226" y2="36" stroke-width="1.6"/>
+      <line x1="222" y1="40" x2="226" y2="40"/><line x1="222" y1="44" x2="226" y2="44"/><line x1="222" y1="48" x2="226" y2="48"/><line x1="222" y1="52" x2="226" y2="52"/>
+      <line x1="219" y1="56" x2="226" y2="56" stroke-width="1.6"/>
+      <line x1="222" y1="60" x2="226" y2="60"/><line x1="222" y1="64" x2="226" y2="64"/><line x1="222" y1="68" x2="226" y2="68"/><line x1="222" y1="72" x2="226" y2="72"/>
+      <line x1="220" y1="76" x2="226" y2="76" stroke-width="1.4"/>
+      <line x1="222" y1="80" x2="226" y2="80"/><line x1="222" y1="84" x2="226" y2="84"/><line x1="222" y1="88" x2="226" y2="88"/><line x1="222" y1="92" x2="226" y2="92"/>
+      <line x1="219" y1="96" x2="226" y2="96" stroke-width="1.6"/>
     </g>
-    <text x="234" y="140" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="800" fill="#dc2626">乙 · 零下5℃(-5℃)</text>
+    <g font-family="Arial, sans-serif" font-size="9.5" font-weight="800" fill="#0f172a" text-anchor="end">
+      <text x="216" y="40">10</text><text x="216" y="60">0</text><text x="216" y="100">10</text>
+    </g>
+    <text x="234" y="140" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="800" fill="#0f172a">乙</text>
 
     <rect x="314" y="10" width="144" height="145" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
     <rect x="372" y="42" width="28" height="72" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
@@ -294,7 +303,7 @@
     <rect x="20" y="64" width="300" height="14" rx="2" fill="#facc15"/>
     <rect x="74" y="24" width="64" height="44" rx="6" fill="#f97316" stroke="#ffffff" stroke-width="1.8"/>
     <text x="106" y="50" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="800" fill="#ffffff">热熔车</text>
-    <text x="170" y="114" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#fef08a">橡胶颗粒加热升温熔化 → 冷却凝固成标线</text>
+    <text x="170" y="114" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#fef08a">道路热熔标线施工</text>
   `);
 
   // Q18: 电阻知识结构图
@@ -410,7 +419,7 @@
     <line x1="446" y1="132" x2="508" y2="94" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
     <circle cx="446" cy="132" r="5" fill="#0f172a"/>
     <text x="446" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="900" fill="#0284c7">V</text>
-    <text x="446" y="176" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">乙（指针指向 2.5 / 12.5）</text>
+    <text x="446" y="176" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">乙</text>
   `);
 
   // Q25: 水沸腾综合（甲98℃ + 乙a/b/c/d + 丙A/B/C气泡 + 丁试管水浴）
@@ -420,10 +429,16 @@
     <rect x="10" y="12" width="136" height="176" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
     <rect x="74" y="28" width="14" height="114" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
     <rect x="77" y="54" width="8" height="88" fill="#ef4444"/>
+    <!-- 80–100℃ 真实分度值 1℃ 刻度（液柱停于 98℃ 处，无答案文字剧透） -->
+    <g stroke="#334155" stroke-width="1.1">
+      <line x1="88" y1="38" x2="98" y2="38"/><line x1="88" y1="46" x2="94" y2="46"/><line x1="88" y1="54" x2="94" y2="54"/>
+      <line x1="88" y1="62" x2="94" y2="62"/><line x1="88" y1="70" x2="94" y2="70"/><line x1="88" y1="78" x2="97" y2="78"/>
+      <line x1="88" y1="86" x2="94" y2="86"/><line x1="88" y1="94" x2="94" y2="94"/><line x1="88" y1="102" x2="94" y2="102"/>
+      <line x1="88" y1="110" x2="94" y2="110"/><line x1="88" y1="118" x2="98" y2="118"/>
+    </g>
     <text x="66" y="42" text-anchor="end" font-family="Arial, sans-serif" font-size="11" font-weight="800">100</text>
     <text x="66" y="122" text-anchor="end" font-family="Arial, sans-serif" font-size="11" font-weight="800">90</text>
-    <text x="114" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#dc2626">98℃</text>
-    <text x="78" y="174" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">甲 · 98℃</text>
+    <text x="78" y="174" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">甲</text>
 
     <!-- 乙：a/b/c/d 曲线 -->
     <rect x="154" y="12" width="166" height="176" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
@@ -477,7 +492,7 @@
     <rect x="108" y="68" width="66" height="50" fill="#fcd34d" stroke="#b45309" stroke-width="1.8"/>
     <line x1="140" y1="30" x2="140" y2="116" stroke="#dc2626" stroke-width="2.5"/>
     <text x="141" y="98" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#78350f">沙子</text>
-    <text x="133" y="172" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800">甲（玻璃泡触底→上移A）</text>
+    <text x="133" y="172" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800">甲</text>
 
     <!-- 乙：水 -->
     <rect x="268" y="12" width="238" height="171" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.3"/>
@@ -526,7 +541,7 @@
       <line x1="360" y1="99" x2="360" y2="108" stroke="#0284c7" stroke-width="1.8"/>
       <text x="316" y="122" font-size="10.5" font-weight="800" fill="#dc2626">S₁</text>
       <text x="398" y="122" font-size="10.5" font-weight="800" fill="#dc2626">S₂</text>
-      <text x="360" y="188" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">丙 · 切换开关(反偏)</text>
+      <text x="360" y="188" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800">丙</text>
 
       <!-- 丁：未调零指针（略偏 0 左侧） -->
       <rect x="464" y="12" width="166" height="186" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
