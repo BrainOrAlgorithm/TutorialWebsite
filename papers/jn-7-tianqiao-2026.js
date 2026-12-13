@@ -11,6 +11,9 @@ window.JINAN_PAPERS.push({
   year: "2026",
   schoolYear: "2025-2026学年",
   district: "天桥区",
+  sourceOrg: "济南市天桥区教研室",
+  examDate: "2026年1月",
+  examType: "七年级上册期末真题",
   totalScore: 120,
   examTime: "笔试 90 分钟（含听力全卷150分）",
   tags: ["2026真题", "天桥区", "含逐题解析", "含专属讲义", "可下载Word"],
@@ -287,7 +290,7 @@ window.JINAN_PAPERS.push({
       id: "sec-writing",
       title: "七、书面表达（满分25分）",
       type: "writing",
-      instruction: "学校英语公众号正在举办以 \"My school life\" 为主题的征文活动。假如你是七年级三班的李华，请用英语写一篇短文投稿。\n内容包括：(1) 描述你的学校或教室的环境特点；(2) 介绍你的学校日常（如作息安排、所学科目、最喜欢的老师等）；(3) 谈一谈你校园生活中的感想和收获。\n词数 100 左右，不得出现真实人名、校名。",
+      instruction: "学校英文校刊主编发起以 \"My school life\" 为主题的征文活动。假如你是七年级三班的李华，请用英语写一篇短文投稿。\n内容包括：(1) 描述你的学校或教室的环境特点；(2) 介绍你的学校日常（如作息安排、所学科目、最喜欢的老师等）；(3) 谈一谈你校园生活中的感想和收获。\n词数 100 左右，不得出现真实人名、校名。",
       modelEssay: "My school life\n\nI'm Li Hua from Class 3, Grade 7. My school is beautiful with many green trees and colorful flowers. There is a big playground and a bright classroom with clean desks and chairs.\n\nWe have classes from 8 a.m. to 4 p.m. every day. We learn Chinese, math, English and other subjects. My favorite subject is English, and my favorite teacher is Ms Wang. She is kind and makes her classes interesting. After class, I often play basketball with my classmates on the playground.\n\nMy school life is busy but happy. I learn a lot of knowledge and make many good friends here. I love my school and I will work harder to make more progress.",
       handout: {
         title: "书面表达专属讲义 · 《My school life》满分结构",
