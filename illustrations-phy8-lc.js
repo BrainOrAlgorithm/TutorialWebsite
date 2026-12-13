@@ -152,7 +152,7 @@
     <line x1="150" y1="54" x2="150" y2="96" stroke="#15803d" stroke-width="3"/>
     <ellipse cx="150" cy="48" rx="22" ry="14" fill="#f472b6" stroke="#be185d" stroke-width="1.6"/>
     <ellipse cx="150" cy="144" rx="22" ry="14" fill="#f472b6" opacity="0.45" stroke="#be185d" stroke-width="1.2" stroke-dasharray="3 2"/>
-    <text x="150" y="168" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="800" fill="#0369a1">水面下降 → 物距与像距同步变大</text>
+    <text x="150" y="168" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#475569">7 题图</text>
   `);
 
   // Q8 四光路选项：凸透镜会聚 / 三棱镜色散 / 玻璃砖平移 / 凹透镜发散
@@ -423,7 +423,7 @@
     <g font-size="10.5" font-weight="800" text-anchor="middle" fill="#64748b">
       <text x="304" y="92">A</text><text x="394" y="92">B</text><text x="304" y="154" fill="#dc2626">C</text><text x="394" y="154">D</text>
     </g>
-    <text x="350" y="174" text-anchor="middle" font-size="11" font-weight="800">(5) 选不对称字母</text>
+    <text x="350" y="174" text-anchor="middle" font-size="11.5" font-weight="700">(5) 平面镜成像实验模型</text>
 
     <!-- (6) 平移窗与内倒窗 -->
     <rect x="454" y="12" width="154" height="171" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>

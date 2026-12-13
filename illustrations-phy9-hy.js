@@ -28,7 +28,7 @@
       <circle cx="114" cy="76" r="2.2"/><circle cx="206" cy="78" r="2.2"/><circle cx="160" cy="62" r="2.6"/>
     </g>
     <circle cx="160" cy="154" r="7" fill="#fb923c"/>
-    <text x="160" y="182" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#fde68a">“打铁花”：液态铁水 → 固态小铁粒</text>
+    <text x="160" y="182" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#fde68a">“打铁花”</text>
   `);
 
   // Q2: 长征七号火箭云“太空水母”（水蒸气凝华成冰晶）
@@ -93,7 +93,7 @@
     <text x="258" y="116" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">电源</text>
     <polyline points="176,58 176,42 258,42 258,88" fill="none" stroke="#0f172a" stroke-width="1.8"/>
     <polyline points="80,58 80,28 286,28 286,156 258,156 258,134" fill="none" stroke="#0f172a" stroke-width="1.6"/>
-    <text x="155" y="200" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">甲（相同电加热器串联）</text>
+    <text x="155" y="200" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">甲</text>
 
     <!-- 乙：T-t 图像（A:(0,20)→(2,80), B:(0,40)→(2,80)） -->
     <rect x="310" y="12" width="298" height="200" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
@@ -353,12 +353,12 @@
     <rect x="10" y="10" width="144" height="145" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.3"/>
     <rect x="24" y="88" width="116" height="28" rx="6" fill="#e2e8f0"/>
     <g fill="#ffffff" stroke="#0284c7" stroke-width="1"><circle cx="56" cy="64" r="3"/><circle cx="72" cy="74" r="3"/><circle cx="92" cy="62" r="3"/><circle cx="108" cy="76" r="3"/></g>
-    <text x="82" y="44" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#0369a1">撒盐降低熔点</text>
+    <text x="82" y="44" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#0369a1">道路撒盐</text>
     <text x="82" y="138" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">甲 · 路面撒盐融雪</text>
 
     <rect x="162" y="10" width="144" height="145" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.3"/>
     <ellipse cx="220" cy="86" rx="34" ry="18" fill="#7dd3fc" stroke="#0284c7" stroke-width="2"/>
-    <text x="220" y="90" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="800" fill="#0369a1">水缸凝固放热</text>
+    <text x="220" y="90" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0369a1">水缸</text>
     <circle cx="276" cy="96" r="14" fill="#4ade80" stroke="#15803d" stroke-width="1.6"/>
     <text x="234" y="138" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">乙 · 冬天菜窖放水</text>
 
@@ -392,19 +392,19 @@
     <rect x="78" y="42" width="40" height="72" rx="10" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
     <rect x="88" y="30" width="20" height="12" rx="2" fill="#2563eb"/>
     <path d="M 62,82 Q 98,96 134,82" fill="none" stroke="#dc2626" stroke-width="2.2"/>
-    <text x="98" y="136" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0369a1">① 拧瓶做功·内能增大</text>
+    <text x="98" y="136" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#334155">① 用力扭转瓶身</text>
     <!-- 2: 瓶盖冲飞 -->
     <rect x="196" y="14" width="168" height="137" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
     <rect x="260" y="54" width="40" height="62" rx="10" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
     <rect x="270" y="20" width="20" height="12" rx="2" fill="#2563eb"/>
     <path d="M 280,50 L 280,34 M 275,40 L 280,34 L 285,40" fill="none" stroke="#ea580c" stroke-width="2.4"/>
-    <text x="280" y="136" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#b45309">② 气体对外做功·盖飞出</text>
+    <text x="280" y="136" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#334155">② 拧松瓶盖冲出</text>
     <!-- 3: 瓶口白气 -->
     <rect x="378" y="14" width="168" height="137" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.3"/>
     <rect x="442" y="56" width="40" height="60" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
     <circle cx="454" cy="40" r="10" fill="#e2e8f0" opacity="0.85"/>
     <circle cx="470" cy="36" r="12" fill="#e2e8f0" opacity="0.85"/>
-    <text x="462" y="136" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#15803d">③ 降温液化·瓶口白气</text>
+    <text x="462" y="136" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#334155">③ 瓶口出现白雾</text>
   `);
 
   // Q15: 自动测定油面高度装置（油箱/浮标/杠杆/变阻器R(a-b)/保护电阻R'/串联油量表）
@@ -622,9 +622,9 @@
     <text x="446" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="900" fill="#0284c7">V</text>
     <!-- 三个接线柱（- 和 3 已接入） -->
     <circle cx="386" cy="162" r="7" fill="#0f172a"/><text x="386" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800">-</text>
-    <circle cx="446" cy="162" r="7" fill="#dc2626"/><text x="446" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#dc2626">3 (已接)</text>
+    <circle cx="446" cy="162" r="7" fill="#dc2626"/><text x="446" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#dc2626">3</text>
     <circle cx="510" cy="162" r="7" fill="#cbd5e1" stroke="#64748b" stroke-width="1.4"/><text x="510" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#64748b">15</text>
-    <text x="446" y="194" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">乙（量程 0~3V，示数 2V）</text>
+    <text x="446" y="194" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="800" fill="#0f172a">乙</text>
   `);
 
   // Q25: 水沸腾实验（甲：电热水壶 + 温度计放大82℃ + 乙：a、b 沸腾98℃及先快后慢降温曲线）
@@ -639,16 +639,17 @@
     <!-- 右侧放大圈（80~90℃，液柱至 82℃） -->
     <circle cx="192" cy="100" r="52" fill="#ffffff" stroke="#0284c7" stroke-width="2.2"/>
     <rect x="186" y="56" width="12" height="88" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.3"/>
-    <rect x="188" y="106" width="8" height="38" fill="#ef4444"/>
-    <g stroke="#0f172a" stroke-width="1.2">
-      <line x1="172" y1="68" x2="186" y2="68"/><line x1="176" y1="93" x2="186" y2="93"/>
-      <line x1="172" y1="118" x2="186" y2="118"/>
-      <line x1="179" y1="113" x2="186" y2="113"/><line x1="179" y1="108" x2="186" y2="108"/>
+    <rect x="188" y="108" width="8" height="36" fill="#ef4444"/>
+    <g stroke="#0f172a" stroke-width="1.1">
+      <line x1="172" y1="68" x2="186" y2="68" stroke-width="1.6"/>
+      <line x1="179" y1="73" x2="186" y2="73"/><line x1="179" y1="78" x2="186" y2="78"/><line x1="179" y1="83" x2="186" y2="83"/><line x1="179" y1="88" x2="186" y2="88"/>
+      <line x1="175" y1="93" x2="186" y2="93" stroke-width="1.4"/>
+      <line x1="179" y1="98" x2="186" y2="98"/><line x1="179" y1="103" x2="186" y2="103"/><line x1="179" y1="108" x2="186" y2="108"/><line x1="179" y1="113" x2="186" y2="113"/>
+      <line x1="172" y1="118" x2="186" y2="118" stroke-width="1.6"/>
     </g>
     <text x="164" y="72" text-anchor="end" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#0f172a">90</text>
     <text x="164" y="122" text-anchor="end" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#0f172a">80</text>
-    <text x="218" y="112" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#dc2626">82℃</text>
-    <text x="135" y="202" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#0f172a">甲（温度计示数 82℃）</text>
+    <text x="135" y="202" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#0f172a">甲</text>
 
     <!-- 乙：a、b 温度-时间曲线 -->
     <rect x="270" y="12" width="338" height="200" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
@@ -687,7 +688,7 @@
       <text x="72" y="36" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#dc2626">A</text>
       <text x="72" y="92" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#2563eb">B</text>
       <text x="32" y="138" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#15803d">C</text>
-      <text x="128" y="188" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#0f172a">甲（A/B 支路、C 干路）</text>
+      <text x="128" y="188" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="800" fill="#0f172a">甲</text>
 
       <!-- 乙：实物连线（或含官方红色改线方案） -->
       <rect x="260" y="12" width="328" height="186" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>

@@ -59,7 +59,7 @@
     </g>
     <path d="M 248,82 L 274,82 Q 286,88 274,94 L 248,94 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
     <line x1="42" y1="88" x2="244" y2="88" stroke="#fef08a" stroke-width="1.8" stroke-dasharray="6 4"/>
-    <text x="160" y="164" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#fef08a">子弹穿过西红柿（v ≈ 400m/s）</text>
+    <text x="160" y="164" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#fef08a">子弹穿过西红柿</text>
   `);
 
   // Q9: 水中折筷示意图 + A/B/C/D 四光路图
