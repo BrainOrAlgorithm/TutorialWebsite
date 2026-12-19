@@ -4420,7 +4420,7 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数 60—80（格式和开头已给出，不计入总词数）",
       "passage": "假如你是李华，一位美国学生 Jim 即将作为交换生到你校学习。请你作为他寄宿家庭的小主人，用英语写一封邮件给他，欢迎他的到来，并向他介绍你和你的家庭，以及你的学校生活。\n注意：1. 文中不得透露个人真实信息；2. 词数 60—80 词；3. 格式和开头已给出，不计入总词数。\n\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\n____________________________________________________\nYours,\nLi Hua",
-      "modelEssay": "【官方例文】\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
+      "modelEssay": "Dear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
       "translation": [
         {
           "para": 1,
@@ -4603,7 +4603,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "假如你是李华，一位美国学生 Jim 即将作为交换生到你校学习。请你作为他寄宿家庭的小主人，用英语写一封邮件给他，欢迎他的到来，并向他介绍你和你的家庭，以及你的学校生活。\n注意：1. 文中不得透露个人真实信息；2. 词数 60—80 词；3. 格式和开头已给出，不计入总词数。\n\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\n____________________________________________________\nYours,\nLi Hua",
-          "answer": "【官方例文】\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
+          "answer": "Dear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
           "score": 25,
           "knowledgePoint": "书面表达 · 书信（欢迎邮件：介绍家庭与学校生活）",
           "analysis": "**① 审题**：文体是邮件（称呼 Dear Jim, 和落款 Yours, Li Hua 已给出）；人称以第一人称为主，对 Jim 用 you；时态以一般现在时为主，说到他来了以后的事用 will；词数 60—80。\n**② 要点落实**：要点一“欢迎”——Welcome to my home!；要点二“介绍你和你的家庭”——There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home.；要点三“学校生活”——My school life is busy but interesting. 再用打篮球和英语俱乐部两个细节具体说明。\n**③ 结构与亮点**：已给开头 → 欢迎 → 家庭 → 学校生活 → 结尾“I'm looking forward to meeting you soon!”表达期待；冒号列举家庭成员、but 连接两个形容词、like 举例、make you feel at home 等表达都值得积累。\n**④ 改进建议**：范文介绍“你自己”只有打篮球这一爱好，自己写作时可以再补充一两句，如性格或喜欢的科目，让要点二更充分；注意不要写真实姓名和校名。\n官方参考答案：见范文。",
