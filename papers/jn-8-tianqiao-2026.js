@@ -24,13 +24,13 @@ window.JINAN_PAPERS.push({
     "含专属讲义",
     "可下载Word"
   ],
-  "summary": "2026年济南市天桥区八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 1 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 45 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
+  "summary": "2026年济南市天桥区八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 A篇",
       "type": "mcq",
-      "passage": "【Survey Report: Everyday Life Skills Among 1,000 Young People】\nQ1: Is it necessary for young people to learn everyday life skills?\n• Yes, some of them are useful. We should make ourselves better. — 92.9%\n• No, the young don't need them. — 7.1%\n\nQ2: What life skills do you want to learn most?\n• Cooking: 45.20%\n• Cleaning: 40.80%\n• First aid (急救): 33.90%\n• Shopping for food: 31.80%\n• Tidying and organizing: 7.10%\n\nQ3: Why do you spend time learning life skills?\n• Han Lin: We live and learn. It's fun to learn something new.\n• Lin Ya: I don't want to ask my parents for help all the time in my life.\n• Su Yue: Learning something new is exciting. It is also a good way to relax.",
+      "passage": "In the age of the Internet, do young people still need to spend time learning some everyday life skills? To find the answer, we did a survey (调查) among 1,000 young people.\nQ1: Is it necessary (必要的) for young people to learn life skills?\n• Yes, some of them are useful. We should make ourselves better. — 92.9%\n• No, the young don't need them. — 7.1%\n\nQ2: What life skills do you want to learn?\n• Cooking: 45.20%\n• Cleaning: 40.80%\n• First aid (急救): 33.90%\n• Shopping for food: 31.80%\n• Tidying and organizing: 7.10%\n\nQ3: Why do you spend time learning life skills?\n• Han Lin: We live and learn. It's fun to learn something new.\n• Lin Ya: I don't want to ask my parents for help all the time in my life.\n• Su Yue: Learning something new is exciting. It is also a good way to relax.",
       "questions": [
         {
           "num": 21,
@@ -42,11 +42,11 @@ window.JINAN_PAPERS.push({
             "D. Food to cook."
           ],
           "answer": "A",
-          "analysis": "**① 读题**：主旨（话题）题。题干问“这项调查是关于什么的”→ 看调查报告的标题，以及三个调查问题（Q1–Q3）共同围绕的话题。\n**② 定位**：标题“Survey Report: Everyday Life Skills Among 1,000 Young People”（调查报告：1000 名年轻人的日常生活技能情况）；Q1“Is it necessary for young people to learn everyday life skills?”（年轻人有必要学习日常生活技能吗？）；Q2“What life skills do you want to learn most?”（你最想学哪些生活技能？）；Q3“Why do you spend time learning life skills?”（你为什么花时间学习生活技能？）\n**③ 推理**：三个问题分别问“有没有必要学”“最想学什么”“为什么学”，共同的关键词是 learn (everyday) life skills → 整份调查的话题就是“学习生活技能”= 选项 A Learning life skills。\n**④ 排除**：B 项 Using the Internet（使用互联网）——全文没有提到网络，无中生有。C 项 Ways to relax（放松的方式）——只来自 Su Yue 的一句“It is also a good way to relax”，是学习生活技能的理由之一，以偏概全。D 项 Food to cook（要做的食物）——Q2 中的 Cooking 只是五项生活技能之一，文中也没谈做什么菜，以偏概全。\n**结论**：调查围绕年轻人“学习生活技能”展开。官方答案：A。",
+          "analysis": "**① 读题**：主旨（话题）题。题干问“这项调查是关于什么的”→ 看开头交代的调查目的，以及三个调查问题（Q1–Q3）共同围绕的话题。\n**② 定位**：开头“In the age of the Internet, do young people still need to spend time learning some everyday life skills? To find the answer, we did a survey among 1,000 young people.”（在互联网时代，年轻人还需要花时间学习一些日常生活技能吗？为了找到答案，我们在 1000 名年轻人中做了一项调查。）；Q1“Is it necessary for young people to learn life skills?”（年轻人有必要学习生活技能吗？）；Q2“What life skills do you want to learn?”（你想学习哪些生活技能？）；Q3“Why do you spend time learning life skills?”（你为什么花时间学习生活技能？）\n**③ 推理**：开头点明调查要回答的问题是“年轻人还要不要学日常生活技能”；三个调查问题分别问“有没有必要学”“想学什么”“为什么学”，共同的关键词都是 learn life skills → 整份调查的话题就是“学习生活技能”= 选项 A Learning life skills。\n**④ 排除**：B 项 Using the Internet（使用互联网）——开头的 In the age of the Internet 只是交代背景（在互联网时代），调查问的并不是怎样使用网络，偷换话题。C 项 Ways to relax（放松的方式）——只来自 Su Yue 的一句“It is also a good way to relax”，是学习生活技能的理由之一，以偏概全。D 项 Food to cook（要做的食物）——Q2 数据中的 Cooking 只是五项生活技能之一，文中也没谈做什么菜，以偏概全。\n**结论**：调查围绕年轻人“学习生活技能”展开。官方答案：A。",
           "knowledgePoint": "主旨理解 · 调查报告的话题",
           "handout": {
-            "core": "话题题看标题 + 各个问题的共同关键词（learn life skills）。",
-            "trap": "C、D 两项只是文中的一个细节（Su Yue 的理由、Q2 的一项技能），以偏概全。",
+            "core": "话题题看开头的调查目的 + 各个问题的共同关键词（learn life skills）。",
+            "trap": "B 项抓住开头的背景词 Internet 偷换话题；C、D 两项只是文中的一个细节（Su Yue 的理由、Q2 的一项技能），以偏概全。",
             "vocab": [
               "survey n. 调查",
               "life skill 生活技能",
@@ -64,7 +64,7 @@ window.JINAN_PAPERS.push({
             "D. About 2000."
           ],
           "answer": "C",
-          "analysis": "**① 读题**：数据计算题。问“有多少年轻人认为学习生活技能是必要的”→ 需要两个数据：调查总人数 + 认为有必要（回答 Yes）的百分比。\n**② 定位**：标题“Survey Report: Everyday Life Skills Among 1,000 Young People”说明共调查了 1000 名年轻人；Q1“Is it necessary for young people to learn everyday life skills?”下，回答“Yes, some of them are useful. We should make ourselves better.”的占 92.9%。\n**③ 推理**：认为有必要 = 对 Q1 回答 Yes 的人；人数 = 总人数 × 百分比 = 1000 × 92.9% = 929 → 选项 C About 929。\n**④ 排除**：A 项 About 71——是 1000 × 7.1% 的结果，7.1% 是回答“No, the young don't need them.”（认为不需要）的比例，正好相反。B 项 About 452——是 Q2 中 Cooking 的 45.20% 换算出的人数，张冠李戴。D 项 About 2000——超过了调查总人数 1000，不可能。\n**结论**：认为有必要学习生活技能的约有 929 人。官方答案：C。",
+          "analysis": "**① 读题**：数据计算题。问“有多少年轻人认为学习生活技能是必要的”→ 需要两个数据：调查总人数 + 认为有必要（回答 Yes）的百分比。\n**② 定位**：开头“we did a survey (调查) among 1,000 young people”说明共调查了 1000 名年轻人；Q1“Is it necessary for young people to learn life skills?”下，回答“Yes, some of them are useful. We should make ourselves better.”的占 92.9%。\n**③ 推理**：认为有必要 = 对 Q1 回答 Yes 的人；人数 = 总人数 × 百分比 = 1000 × 92.9% = 929 → 选项 C About 929。\n**④ 排除**：A 项 About 71——是 1000 × 7.1% 的结果，7.1% 是回答“No, the young don't need them.”（认为不需要）的比例，正好相反。B 项 About 452——是 Q2 中 Cooking 的 45.20% 换算出的人数，张冠李戴。D 项 About 2000——超过了调查总人数 1000，不可能。\n**结论**：认为有必要学习生活技能的约有 929 人。官方答案：C。",
           "knowledgePoint": "数据计算 · 百分比换算人数",
           "handout": {
             "core": "人数 = 总人数（1,000）× 对应百分比（92.9%）。",
@@ -86,7 +86,7 @@ window.JINAN_PAPERS.push({
             "D. Tidying and organizing."
           ],
           "answer": "C",
-          "analysis": "**① 读题**：细节理解题。关键词 most（最想学）→ 在 Q2 的五个百分比中找出数值最大的一项。\n**② 定位**：Q2“What life skills do you want to learn most?”（你最想学习哪些生活技能？）下列出：Cooking 45.20%、Cleaning 40.80%、First aid 33.90%、Shopping for food 31.80%、Tidying and organizing 7.10%。\n**③ 推理**：比较大小：45.20% > 40.80% > 33.90% > 31.80% > 7.10%，比例最高的是 Cooking（烹饪）→ 年轻人最想学的是烹饪 = 选项 C Cooking。\n**④ 排除**：A 项 First aid（急救）占 33.90%，排第三；B 项 Shopping for food（采购食物）占 31.80%，排第四；D 项 Tidying and organizing（整理收纳）只占 7.10%，是最低的一项，把 most 看成 least 才会误选。\n**结论**：最想学的生活技能是烹饪。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。题干关键词 most（最想学）→ 在 Q2 的五个百分比中找出数值最大的一项。\n**② 定位**：Q2“What life skills do you want to learn?”（你想学习哪些生活技能？）下的数据：Cooking 45.20%、Cleaning 40.80%、First aid 33.90%、Shopping for food 31.80%、Tidying and organizing 7.10%。\n**③ 推理**：比较大小：45.20% > 40.80% > 33.90% > 31.80% > 7.10%，比例最高的是 Cooking（烹饪）→ 年轻人最想学的是烹饪 = 选项 C Cooking。\n**④ 排除**：A 项 First aid（急救）占 33.90%，排第三；B 项 Shopping for food（采购食物）占 31.80%，排第四；D 项 Tidying and organizing（整理收纳）只占 7.10%，是最低的一项，把 most 看成 least 才会误选。\n**结论**：最想学的生活技能是烹饪。官方答案：C。",
           "knowledgePoint": "细节理解 · 数据比较（最大值）",
           "handout": {
             "core": "most → 找最大值：Cooking 45.20%。",
@@ -131,7 +131,7 @@ window.JINAN_PAPERS.push({
             "D. A life magazine."
           ],
           "answer": "D",
-          "analysis": "**① 读题**：推理判断（出处）题。问这篇文字最可能选自哪里 → 根据文本的形式和内容来推断。\n**② 定位**：标题“Survey Report: Everyday Life Skills Among 1,000 Young People”（调查报告：1000 名年轻人的日常生活技能情况）；正文是三个调查问题、各选项的百分比以及三位受访者的回答。\n**③ 推理**：形式：一份调查报告（Survey Report），有数据、有受访者原话；内容：年轻人日常生活中的烹饪、打扫、急救、购物、整理等技能 → 这种贴近日常生活的调查结果，最适合刊登在生活类杂志上 = 选项 D A life magazine。\n**④ 排除**：A 项 A guidebook（指南手册）——指南类读物重在教人“怎么做”，本文只报告调查结果，没有教具体做法。B 项 A storybook（故事书）——本文没有故事情节。C 项 A science fiction（科幻小说）——科幻作品讲虚构的未来科技故事，而本文是一份调查数据报告，与之不符。\n**结论**：本文最可能选自一本生活类杂志。官方答案：D。",
+          "analysis": "**① 读题**：推理判断（出处）题。问这篇文字最可能选自哪里 → 根据文本的形式和内容来推断。\n**② 定位**：开头“To find the answer, we did a survey (调查) among 1,000 young people.”（为了找到答案，我们在 1000 名年轻人中做了一项调查。）；正文是三个调查问题、各选项的百分比以及三位受访者的回答。\n**③ 推理**：形式：一份调查结果报告，有数据、有受访者原话；内容：年轻人日常生活中的烹饪、打扫、急救、购物、整理等技能 → 这种贴近日常生活的调查结果，最适合刊登在生活类杂志上 = 选项 D A life magazine。\n**④ 排除**：A 项 A guidebook（指南手册）——指南类读物重在教人“怎么做”，本文只报告调查结果，没有教具体做法。B 项 A storybook（故事书）——本文没有故事情节。C 项 A science fiction（科幻小说）——科幻作品讲虚构的未来科技故事，而本文是一份调查数据报告，与之不符。\n**结论**：本文最可能选自一本生活类杂志。官方答案：D。",
           "knowledgePoint": "推理判断 · 文章出处",
           "handout": {
             "core": "出处题 = 文本形式（调查报告）+ 内容（日常生活）→ 生活杂志。",
@@ -147,9 +147,9 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "阅读A篇 · 调查报告类图表阅读讲义",
         "corePoints": [
-          "调查报告的结构：标题（调查话题与人数）→ 若干调查问题（Q1–Q3）→ 百分比数据或受访者原话。先读标题和每个问题，做题时按题目回到对应的问题下面找答案。",
+          "调查报告的结构：开头交代调查话题与人数（we did a survey among 1,000 young people）→ 若干调查问题（Q1–Q3）→ 百分比数据或受访者原话。先读开头和每个问题，做题时按题目回到对应的问题下面找答案。",
           "数据计算题：人数 = 总人数 × 百分比（1,000 × 92.9% = 929）。先弄清问的是哪一组人（认为有必要 = 回答 Yes 的人），再找对应的百分比。",
-          "比较题看清 most / least：最想学的是数值最大的一项（Cooking 45.20%），不要看成最小值 7.10%。",
+          "比较题看清 most / least：题干问最想学的，就在 Q2 的数据里找数值最大的一项（Cooking 45.20%），不要看成最小值 7.10%。",
           "人物观点题先用人名定位，再做同义转述：ask my parents for help all the time = always depending on parents；警惕把别人的话安到这个人身上（张冠李戴）。",
           "出处题：看文本形式（调查报告 + 数据）和内容（年轻人的日常生活）→ 生活类杂志。"
         ],
@@ -175,19 +175,18 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "heading": true,
-          "en": "【Survey Report: Everyday Life Skills Among 1,000 Young People】",
-          "zh": "【调查报告：1000 名年轻人的日常生活技能情况】",
+          "en": "In the age of the Internet, do young people still need to spend time learning some everyday life skills?",
+          "zh": "在互联网时代，年轻人还需要花时间学习一些日常生活技能吗？",
           "words": [
             {
-              "w": "survey",
-              "pos": "n.",
-              "zh": "调查"
+              "w": "in the age of",
+              "pos": "phr.",
+              "zh": "在……的时代"
             },
             {
-              "w": "report",
-              "pos": "n.",
-              "zh": "报告"
+              "w": "spend time (in) doing sth",
+              "pos": "phr.",
+              "zh": "花时间做某事"
             },
             {
               "w": "everyday",
@@ -195,16 +194,38 @@ window.JINAN_PAPERS.push({
               "zh": "日常的"
             },
             {
-              "w": "skill",
+              "w": "life skill",
+              "pos": "phr.",
+              "zh": "生活技能"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "To find the answer, we did a survey (调查) among 1,000 young people.",
+          "zh": "为了找到答案，我们在 1000 名年轻人中做了一项调查。",
+          "words": [
+            {
+              "w": "survey",
               "pos": "n.",
-              "zh": "技能"
+              "zh": "调查"
+            },
+            {
+              "w": "do a survey",
+              "pos": "phr.",
+              "zh": "做调查"
+            },
+            {
+              "w": "among",
+              "pos": "prep.",
+              "zh": "在……之中"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Q1: Is it necessary for young people to learn everyday life skills?",
-          "zh": "问题 1：年轻人有必要学习日常生活技能吗？",
+          "en": "Q1: Is it necessary (必要的) for young people to learn life skills?",
+          "zh": "问题 1：年轻人有必要学习生活技能吗？",
           "words": [
             {
               "w": "necessary",
@@ -249,8 +270,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Q2: What life skills do you want to learn most?",
-          "zh": "问题 2：你最想学习哪些生活技能？",
+          "en": "Q2: What life skills do you want to learn?",
+          "zh": "问题 2：你想学习哪些生活技能？",
           "words": []
         },
         {
@@ -383,6 +404,1646 @@ window.JINAN_PAPERS.push({
               "w": "relax",
               "pos": "v.",
               "zh": "放松"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-reading-b",
+      "title": "一、阅读理解 B篇",
+      "type": "mcq",
+      "passage": "During the 2021 Shanghai Fashion Week, a young, slim and confident woman with an iron (铁质的) leg drew everyone's attention. Her name was Niu Yu. She lost her right leg in the 2008 Wenchuan earthquake. She was only 11 years old then.\n\nNiu Yu used to be in the school sports team. She loved running. But the disaster broke her dream. She had to live with an iron leg and always tried to hide it under jeans or dresses.\n\nWith the love of her family and friends, Niu Yu slowly came out of the sadness. In 2018, right before her 21st birthday, she decided to stop hiding her leg. To her surprise, she got lots of encouraging words. She also finished a half marathon in about 4 hours. She finished the hard 10-year journey of finding herself again.\n\nNow Niu Yu shares her story on social media to encourage others to look forward to the future. In 2023, she carried the torch (火炬) at the FISU World University Games. \"It is a great honour for me,\" she said. \"But it is also a good chance to show people the power of being brave.\"\n\nA disaster can bring wounds and pain. But we should always face them with courage (勇气). As the writer Nora Ephron once said, \"Above all, be the heroine of your life, not the victim (受害者).\"",
+      "questions": [
+        {
+          "num": 26,
+          "stem": "When did Niu Yu lose her right leg?",
+          "options": [
+            "A. In 2008.",
+            "B. In 2018.",
+            "C. In 2021.",
+            "D. In 2023."
+          ],
+          "answer": "A",
+          "knowledgePoint": "细节理解 · 时间（年份与事件对应）",
+          "analysis": "**① 读题**：细节理解题。问牛钰什么时候失去右腿 → 用动作 lose her right leg 定位，找到同一句中的年份。\n**② 定位**：第 1 段第 3 句“She lost her right leg in the 2008 Wenchuan earthquake.”（她在 2008 年的汶川地震中失去了右腿。）下一句“She was only 11 years old then.”（那时她只有 11 岁。）\n**③ 推理**：原文 lost her right leg（lost 是 lose 的过去式）与题干 lose her right leg 对应，同一句中的时间是 in the 2008 Wenchuan earthquake → 失去右腿发生在 2008 年 = 选项 A In 2008。\n**④ 排除**：文中出现了四个年份，各对应不同的事件。B 项 2018 年是她决定不再隐藏假腿的时间（第 3 段）；C 项 2021 年是她在上海时装周上引人注目的时间（第 1 段第 1 句）；D 项 2023 年是她在大运会上传递火炬的时间（第 4 段）。三项都是时间与事件张冠李戴。\n**结论**：牛钰在 2008 年的汶川地震中失去了右腿。官方答案：A。",
+          "handout": {
+            "core": "用动作 lost her right leg 定位，读出同一句中的年份 2008。",
+            "trap": "文中有 2008、2018、2021、2023 四个年份，B、C、D 是其他事件发生的年份。",
+            "vocab": [
+              "lose v. 失去（过去式 lost）",
+              "earthquake n. 地震",
+              "disaster n. 灾难"
+            ]
+          }
+        },
+        {
+          "num": 27,
+          "stem": "What did Niu Yu decide to do in 2018?",
+          "options": [
+            "A. Join the school team.",
+            "B. Stop hiding her leg.",
+            "C. Share her story online.",
+            "D. Carry the torch in public."
+          ],
+          "answer": "B",
+          "knowledgePoint": "细节理解 · 人物的决定（原词复现）",
+          "analysis": "**① 读题**：细节理解题。关键词 decide 和 in 2018 → 找写 2018 年的句子，看她决定做什么。\n**② 定位**：第 3 段第 2 句“In 2018, right before her 21st birthday, she decided to stop hiding her leg.”（2018 年，就在她 21 岁生日前夕，她决定不再隐藏自己的腿。）\n**③ 推理**：原文 decided to stop hiding her leg = 选项 B Stop hiding her leg，原词复现。stop doing sth 意为“停止做某事”，也就是不再像第 2 段那样“always tried to hide it under jeans or dresses”（总是设法把它藏在牛仔裤或裙子下面）。\n**④ 排除**：A 项 Join the school team——第 2 段“Niu Yu used to be in the school sports team”说的是她受伤前曾是校运动队队员，不是 2018 年的决定，时间错位。C 项 Share her story online——第 4 段“Now Niu Yu shares her story on social media”是她“现在”做的事，不是 2018 年的决定。D 项 Carry the torch in public——传递火炬发生在 2023 年（第 4 段），时间错位。\n**结论**：2018 年，她决定不再隐藏自己的腿。官方答案：B。",
+          "handout": {
+            "core": "In 2018 定位 → decided to stop hiding her leg，选项原词复现。",
+            "trap": "A 是她受伤前的经历，C 是“现在”做的事，D 发生在 2023 年，都是时间错位。",
+            "vocab": [
+              "decide to do sth 决定做某事",
+              "stop doing sth 停止做某事",
+              "hide v. 隐藏"
+            ]
+          }
+        },
+        {
+          "num": 28,
+          "stem": "How long did it take Niu Yu to finish the half marathon?",
+          "options": [
+            "A. About 1 hour.",
+            "B. About 2 hours.",
+            "C. About 4 hours.",
+            "D. About 10 hours."
+          ],
+          "answer": "C",
+          "knowledgePoint": "细节理解 · 数字（所用时间）",
+          "analysis": "**① 读题**：细节理解题。How long did it take Niu Yu to finish the half marathon? 问跑完半程马拉松花了多长时间 → 用 half marathon 定位，找句中的时间。\n**② 定位**：第 3 段第 4 句“She also finished a half marathon in about 4 hours.”（她还用大约 4 个小时跑完了一场半程马拉松。）\n**③ 推理**：finish sth in + 一段时间，表示“用多长时间完成某事”；in about 4 hours = 用了大约 4 小时。题干句型 It takes sb some time to do sth（做某事花费某人多少时间）与原文意思相同 → 选项 C About 4 hours。\n**④ 排除**：A 项 About 1 hour、B 项 About 2 hours——文中没有出现这两个时间，无中生有。D 项 About 10 hours——10 来自下一句“the hard 10-year journey of finding herself again”，指她用 10 年找回自我，单位是“年”，也不是跑步用时，数字干扰。\n**结论**：她跑完半程马拉松用了大约 4 小时。官方答案：C。",
+          "handout": {
+            "core": "half marathon 定位 → in about 4 hours。",
+            "trap": "D 项的 10 来自 10-year journey（10 年的历程），单位和事件都不同。",
+            "vocab": [
+              "half marathon 半程马拉松",
+              "It takes sb some time to do sth 做某事花费某人多少时间",
+              "journey n. 旅程；历程"
+            ]
+          }
+        },
+        {
+          "num": 29,
+          "stem": "Which of the following best describes Niu Yu?",
+          "options": [
+            "A. Shy and quiet.",
+            "B. Sad but beautiful.",
+            "C. Lovely but lazy.",
+            "D. Brave and strong."
+          ],
+          "answer": "D",
+          "knowledgePoint": "推理判断 · 人物性格",
+          "analysis": "**① 读题**：推理判断（人物性格）题。要综合全文中牛钰的表现来概括她是怎样的人，选项中的两个形容词都要符合。\n**② 定位**：第 1 段“a young, slim and confident woman with an iron leg drew everyone's attention”（装着铁质假腿、自信地出现在时装周上）；第 3 段“she decided to stop hiding her leg”“She also finished a half marathon in about 4 hours.”“She finished the hard 10-year journey of finding herself again.”；第 4 段她说“it is also a good chance to show people the power of being brave”（这也是向人们展示勇敢的力量的好机会）。\n**③ 推理**：失去右腿后不再隐藏假腿、自信地登上时装周（勇敢）+ 装着假腿跑完半程马拉松、用 10 年走出伤痛找回自我（坚强）+ 她自己强调 the power of being brave → 勇敢而坚强 = 选项 D Brave and strong。\n**④ 排除**：A 项 Shy and quiet（害羞文静）——她自信地走上时装周、在社交媒体上分享故事，与“害羞”相反。B 项 Sad but beautiful（悲伤但美丽）——悲伤只是她受伤后的一段经历，第 3 段“came out of the sadness”说明她已经走出悲伤，不能用来描述她这个人。C 项 Lovely but lazy（可爱但懒惰）——lazy 与她跑完半程马拉松、努力找回自我相矛盾。\n**结论**：牛钰是一个勇敢而坚强的人。官方答案：D。",
+          "handout": {
+            "core": "人物性格 = 综合行为（不再隐藏、跑完半马）+ 本人的话（the power of being brave）。",
+            "trap": "B 项 sad 只是她过去的一段经历；两个形容词都要符合才能选。",
+            "vocab": [
+              "brave adj. 勇敢的",
+              "strong adj. 坚强的",
+              "confident adj. 自信的",
+              "lazy adj. 懒惰的"
+            ]
+          }
+        },
+        {
+          "num": 30,
+          "stem": "What can a disaster teach us according to the text?",
+          "options": [
+            "A. Never give up running.",
+            "B. Think about disasters seriously.",
+            "C. Try to join different events.",
+            "D. Face difficulties with courage."
+          ],
+          "answer": "D",
+          "knowledgePoint": "细节理解 · 文章启示（末段议论）",
+          "analysis": "**① 读题**：问“根据文章，灾难能教给我们什么” → 找作者对灾难的议论，这类启示一般在文章最后一段。\n**② 定位**：第 5 段“A disaster can bring wounds and pain. But we should always face them with courage.”（灾难会带来创伤和痛苦。但我们应该始终勇敢地面对它们。）\n**③ 推理**：them 指代前句的 wounds and pain（创伤和痛苦），也就是灾难带来的种种困难；原文 face them with courage（勇敢地面对它们）= 选项 D Face difficulties with courage，difficulties 是对 wounds and pain 的概括。末句名言“be the heroine of your life, not the victim”（做自己人生的女主角，而不是受害者）表达的也是同一个道理。\n**④ 排除**：A 项 Never give up running——跑步只是牛钰个人的爱好，文章的启示不局限于跑步，以偏概全。B 项 Think about disasters seriously——文中没有说要“认真思考灾难”，强调的是“勇敢面对”，无中生有。C 项 Try to join different events——时装周、马拉松、大运会只是牛钰勇敢面对生活的事例，并不是文章要告诉我们的道理。\n**结论**：灾难教会我们勇敢地面对困难。官方答案：D。",
+          "handout": {
+            "core": "启示题看末段：face them with courage = face difficulties with courage。",
+            "trap": "A、C 只是牛钰个人经历中的细节，不是文章要告诉读者的道理。",
+            "vocab": [
+              "courage n. 勇气",
+              "face v. 面对",
+              "wound n. 伤口；创伤",
+              "pain n. 痛苦"
+            ]
+          }
+        }
+      ],
+      "subtitle": "共5小题，每小题2分，满分10分。阅读下面的短文，从每题所给的四个选项中选出最佳选项。",
+      "handout": {
+        "title": "阅读B篇 · 人物故事类记叙文讲义",
+        "corePoints": [
+          "人物故事按时间线展开：2008 年失去右腿 → 2018 年决定不再隐藏假腿 → 2021 年上海时装周 → 2023 年大运会传递火炬。先把“年份—事件”在文中标出来，时间细节题（第 26、27 题）就不会张冠李戴。",
+          "数字题看清单位：about 4 hours（约 4 小时）是跑半程马拉松的用时，10-year journey（10 年的历程）是她找回自我所用的时间。",
+          "人物性格题要综合全文的行为和人物本人的话（stop hiding her leg、finished a half marathon、the power of being brave），选项中的两个形容词都符合才能选。",
+          "启示题看末段作者的议论：face them with courage → Face difficulties with courage（them 指 wounds and pain，概括为 difficulties）。",
+          "细节题多为原词复现或简单同义替换：stop hiding her leg 原词复现；wounds and pain → difficulties。"
+        ],
+        "vocabulary": [
+          "slim 苗条的",
+          "confident 自信的",
+          "earthquake 地震",
+          "disaster 灾难",
+          "used to do sth 过去常常做某事",
+          "hide 隐藏",
+          "come out of 从……中走出来",
+          "to one's surprise 令某人惊讶的是",
+          "encouraging 鼓舞人心的",
+          "half marathon 半程马拉松",
+          "journey 旅程；历程",
+          "torch 火炬",
+          "honour 荣誉",
+          "courage 勇气",
+          "victim 受害者"
+        ],
+        "tips": "文中年份多，做细节题时先在题干里找“年份 / 动作”定位词，再回原文核对是否是同一句话；选项中出现文中其他年份或数字（2018、2021、2023、10）时，多半是时间错位或数字混淆的干扰项。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "During the 2021 Shanghai Fashion Week, a young, slim and confident woman with an iron (铁质的) leg drew everyone's attention.",
+          "zh": "2021 年上海时装周期间，一位装着铁质假腿、年轻苗条又自信的女子吸引了所有人的目光。",
+          "words": [
+            {
+              "w": "fashion",
+              "pos": "n.",
+              "zh": "时装；时尚"
+            },
+            {
+              "w": "slim",
+              "pos": "adj.",
+              "zh": "苗条的"
+            },
+            {
+              "w": "confident",
+              "pos": "adj.",
+              "zh": "自信的"
+            },
+            {
+              "w": "draw one's attention",
+              "pos": "phr.",
+              "zh": "吸引某人的注意"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Her name was Niu Yu.",
+          "zh": "她的名字叫牛钰。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "She lost her right leg in the 2008 Wenchuan earthquake.",
+          "zh": "她在 2008 年的汶川地震中失去了右腿。",
+          "words": [
+            {
+              "w": "lose",
+              "pos": "v.",
+              "zh": "失去（过去式 lost）"
+            },
+            {
+              "w": "earthquake",
+              "pos": "n.",
+              "zh": "地震"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She was only 11 years old then.",
+          "zh": "那时她只有 11 岁。",
+          "words": [
+            {
+              "w": "then",
+              "pos": "adv.",
+              "zh": "那时；当时"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Niu Yu used to be in the school sports team.",
+          "zh": "牛钰曾经是学校运动队的一员。",
+          "words": [
+            {
+              "w": "used to do sth",
+              "pos": "phr.",
+              "zh": "过去常常做某事；过去曾经（是）"
+            },
+            {
+              "w": "team",
+              "pos": "n.",
+              "zh": "队"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She loved running.",
+          "zh": "她热爱跑步。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But the disaster broke her dream.",
+          "zh": "但这场灾难打碎了她的梦想。",
+          "words": [
+            {
+              "w": "disaster",
+              "pos": "n.",
+              "zh": "灾难"
+            },
+            {
+              "w": "break",
+              "pos": "v.",
+              "zh": "打碎；破坏（过去式 broke）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She had to live with an iron leg and always tried to hide it under jeans or dresses.",
+          "zh": "她不得不带着一条铁质假腿生活，而且总是设法把它藏在牛仔裤或裙子下面。",
+          "words": [
+            {
+              "w": "have to",
+              "pos": "phr.",
+              "zh": "不得不"
+            },
+            {
+              "w": "live with",
+              "pos": "phr.",
+              "zh": "带着……生活"
+            },
+            {
+              "w": "hide",
+              "pos": "v.",
+              "zh": "隐藏；藏"
+            },
+            {
+              "w": "jeans",
+              "pos": "n.",
+              "zh": "牛仔裤"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "With the love of her family and friends, Niu Yu slowly came out of the sadness.",
+          "zh": "在家人和朋友的关爱下，牛钰慢慢走出了悲伤。",
+          "words": [
+            {
+              "w": "come out of",
+              "pos": "phr.",
+              "zh": "从……中走出来"
+            },
+            {
+              "w": "sadness",
+              "pos": "n.",
+              "zh": "悲伤"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In 2018, right before her 21st birthday, she decided to stop hiding her leg.",
+          "zh": "2018 年，就在她 21 岁生日前夕，她决定不再隐藏自己的腿。",
+          "words": [
+            {
+              "w": "right before",
+              "pos": "phr.",
+              "zh": "就在……之前"
+            },
+            {
+              "w": "decide to do sth",
+              "pos": "phr.",
+              "zh": "决定做某事"
+            },
+            {
+              "w": "stop doing sth",
+              "pos": "phr.",
+              "zh": "停止做某事"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "To her surprise, she got lots of encouraging words.",
+          "zh": "令她惊讶的是，她收到了许多鼓励的话语。",
+          "words": [
+            {
+              "w": "to one's surprise",
+              "pos": "phr.",
+              "zh": "令某人惊讶的是"
+            },
+            {
+              "w": "encouraging",
+              "pos": "adj.",
+              "zh": "鼓舞人心的；鼓励的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She also finished a half marathon in about 4 hours.",
+          "zh": "她还用大约 4 个小时跑完了一场半程马拉松。",
+          "words": [
+            {
+              "w": "half marathon",
+              "pos": "n.",
+              "zh": "半程马拉松"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She finished the hard 10-year journey of finding herself again.",
+          "zh": "她走完了重新找回自我的 10 年艰难历程。",
+          "words": [
+            {
+              "w": "journey",
+              "pos": "n.",
+              "zh": "旅程；历程"
+            },
+            {
+              "w": "find oneself",
+              "pos": "phr.",
+              "zh": "找到自我"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now Niu Yu shares her story on social media to encourage others to look forward to the future.",
+          "zh": "如今，牛钰在社交媒体上分享自己的故事，鼓励他人对未来充满期待。",
+          "words": [
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            },
+            {
+              "w": "social media",
+              "pos": "phr.",
+              "zh": "社交媒体"
+            },
+            {
+              "w": "encourage sb to do sth",
+              "pos": "phr.",
+              "zh": "鼓励某人做某事"
+            },
+            {
+              "w": "look forward to",
+              "pos": "phr.",
+              "zh": "期待；盼望"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In 2023, she carried the torch (火炬) at the FISU World University Games.",
+          "zh": "2023 年，她在世界大学生运动会上传递了火炬。",
+          "words": [
+            {
+              "w": "carry",
+              "pos": "v.",
+              "zh": "拿着；携带"
+            },
+            {
+              "w": "torch",
+              "pos": "n.",
+              "zh": "火炬"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"It is a great honour for me,\" she said.",
+          "zh": "“这对我来说是莫大的荣誉，”她说。",
+          "words": [
+            {
+              "w": "honour",
+              "pos": "n.",
+              "zh": "荣誉；光荣"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"But it is also a good chance to show people the power of being brave.\"",
+          "zh": "“但这也是一个向人们展示勇敢的力量的好机会。”",
+          "words": [
+            {
+              "w": "chance",
+              "pos": "n.",
+              "zh": "机会"
+            },
+            {
+              "w": "power",
+              "pos": "n.",
+              "zh": "力量"
+            },
+            {
+              "w": "brave",
+              "pos": "adj.",
+              "zh": "勇敢的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "A disaster can bring wounds and pain.",
+          "zh": "灾难会带来创伤和痛苦。",
+          "words": [
+            {
+              "w": "wound",
+              "pos": "n.",
+              "zh": "伤口；创伤"
+            },
+            {
+              "w": "pain",
+              "pos": "n.",
+              "zh": "疼痛；痛苦"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "But we should always face them with courage (勇气).",
+          "zh": "但我们应该始终勇敢地面对它们。",
+          "words": [
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对"
+            },
+            {
+              "w": "courage",
+              "pos": "n.",
+              "zh": "勇气"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "As the writer Nora Ephron once said, \"Above all, be the heroine of your life, not the victim (受害者).\"",
+          "zh": "正如作家诺拉·艾芙隆曾经说过的：“最重要的是，做自己人生的女主角，而不是受害者。”",
+          "words": [
+            {
+              "w": "once",
+              "pos": "adv.",
+              "zh": "曾经"
+            },
+            {
+              "w": "above all",
+              "pos": "phr.",
+              "zh": "最重要的是；首先"
+            },
+            {
+              "w": "heroine",
+              "pos": "n.",
+              "zh": "女主角；女英雄"
+            },
+            {
+              "w": "victim",
+              "pos": "n.",
+              "zh": "受害者"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-reading-c",
+      "title": "一、阅读理解 C篇",
+      "type": "mcq",
+      "passage": "Did you know that trees can \"talk\" with each other? They \"talk\" not to help others, but because they can't stop doing that, according to a new study recently.\n\nIt may look like each tree in a forest stands alone. But they're connected underground by mycorrhizal networks (菌根网络). These networks are made of very small threads of fungi (真菌丝).\n\nBetween 80 and 90 percent of trees are on this \"wood-wide web\". Earlier studies show that trees use it to tell others about danger, according to The Conversation. For example, when insects come to eat the leaves of a tree, the tree can send chemical signals (化学信号) through the networks. Other trees then pick up the messages and make special juice to keep the insects away.\n\nHowever, a new study led by the UK's University of Oxford says something different. After testing math models (模型), scientists found that trees do not really get anything from being nice. They may send untrue messages to fool nearby plants to make themselves better. This is because trees fight for sunlight, water and food all the time. So, it is impossible for a tree to help others when it is in trouble.\n\nSo why do they send signals? Scientists think there may be two reasons. First, trees can't stop sending messages, just like we sometimes can't stop our faces from turning red. Second, the fungi may be the ones spreading the signals because they need plants to live.\n\nThis unexpected study shows that the \"communication\" between trees is far more difficult than we ever imagined.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "What are mycorrhizal networks made of?",
+          "options": [
+            "A. Tree roots.",
+            "B. Soil and water.",
+            "C. Chemical signals.",
+            "D. Small fungal threads."
+          ],
+          "answer": "D",
+          "knowledgePoint": "细节理解 · 构成（be made of 同义替换）",
+          "analysis": "**① 读题**：细节理解题。关键词 mycorrhizal networks 和 made of → 找“菌根网络是由什么构成的”。\n**② 定位**：第 2 段第 2–3 句“But they're connected underground by mycorrhizal networks (菌根网络). These networks are made of very small threads of fungi (真菌丝).”（但它们在地下通过菌根网络连接在一起。这些网络是由非常细小的真菌丝构成的。）\n**③ 推理**：These networks 指前一句的 mycorrhizal networks；同义替换：very small threads of fungi = small fungal threads（fungi 是 fungus“真菌”的复数，fungal 是它的形容词形式“真菌的”）→ 选项 D Small fungal threads。\n**④ 排除**：A 项 Tree roots（树根）——文中只说树木在地下（underground）由网络连接，没有说网络由树根构成，无中生有。B 项 Soil and water（土壤和水）——文中没有提到。C 项 Chemical signals（化学信号）——第 3 段说树木 send chemical signals through the networks，信号是“通过网络传递的东西”，不是网络的构成材料，张冠李戴。\n**结论**：菌根网络由细小的真菌丝构成。官方答案：D。",
+          "handout": {
+            "core": "be made of 定位 → very small threads of fungi = small fungal threads。",
+            "trap": "C 项化学信号是通过网络“传递的东西”，不是网络的构成材料。",
+            "vocab": [
+              "be made of 由……构成",
+              "thread n. 线；丝",
+              "fungi n. 真菌（fungus 的复数）",
+              "fungal adj. 真菌的"
+            ]
+          }
+        },
+        {
+          "num": 32,
+          "stem": "How do trees keep insects away?",
+          "options": [
+            "A. By sending fungal threads.",
+            "B. By leaving messages.",
+            "C. By fighting against insects.",
+            "D. By making special juice."
+          ],
+          "answer": "D",
+          "knowledgePoint": "细节理解 · 方式（区分报警与驱虫）",
+          "analysis": "**① 读题**：细节理解题。How do trees keep insects away? 问树木用什么方式赶走昆虫 → 找原文 keep the insects away 所在的句子。\n**② 定位**：第 3 段第 3–4 句“For example, when insects come to eat the leaves of a tree, the tree can send chemical signals (化学信号) through the networks. Other trees then pick up the messages and make special juice to keep the insects away.”（例如，当昆虫来吃一棵树的叶子时，这棵树能通过网络发出化学信号。然后其他树木接收到这些信息，并制造出特殊的汁液来驱赶昆虫。）\n**③ 推理**：整个过程分两步：被吃的树发出化学信号（报警）→ 其他树接收信息后 make special juice（制造特殊汁液）。不定式 to keep the insects away 表示目的，真正赶走昆虫的手段是 make special juice → 选项 D By making special juice。\n**④ 排除**：A 项 By sending fungal threads——真菌丝是网络的组成部分，树木并不“发送真菌丝”，张冠李戴。B 项 By leaving messages——树木发出信号只是通知其他树有危险，这一步本身不能赶走昆虫，而且原文是 send signals，并非“留下信息”。C 项 By fighting against insects——文中的 fight 出现在第 4 段 fight for sunlight, water and food（争夺阳光、水和养料），与昆虫无关，偷换概念。\n**结论**：树木靠制造特殊汁液来驱赶昆虫。官方答案：D。",
+          "handout": {
+            "core": "keep the insects away 定位 → 前面的 make special juice 是手段。",
+            "trap": "B 项发信息只是报警，不能赶走昆虫；C 项 fight 在文中指争夺阳光、水和养料。",
+            "vocab": [
+              "keep ... away 使……远离",
+              "juice n. 汁液",
+              "pick up 接收（信息）",
+              "insect n. 昆虫"
+            ]
+          }
+        },
+        {
+          "num": 33,
+          "stem": "Why might trees send untrue messages?",
+          "options": [
+            "A. To help nearby plants grow better.",
+            "B. To get more sunlight, water and food.",
+            "C. To make fungi spread much faster.",
+            "D. To warn other plants to keep away."
+          ],
+          "answer": "B",
+          "knowledgePoint": "细节理解 · 原因（This is because）",
+          "analysis": "**① 读题**：细节理解（原因）题。关键词 untrue messages 和 Why → 找 untrue messages 所在的句子及后面说明原因的句子。\n**② 定位**：第 4 段第 3–4 句“They may send untrue messages to fool nearby plants to make themselves better. This is because trees fight for sunlight, water and food all the time.”（它们可能会发出虚假的信息来欺骗附近的植物，好让自己过得更好。这是因为树木一直在争夺阳光、水和养料。）\n**③ 推理**：目的 to make themselves better（让自己过得更好）+ 原因 This is because trees fight for sunlight, water and food all the time（因为树木一直在争夺阳光、水和养料）→ 发虚假信息是为了在竞争中为自己争得更多的阳光、水和养料 = 选项 B To get more sunlight, water and food。\n**④ 排除**：A 项 To help nearby plants grow better——原文是 fool nearby plants（欺骗附近的植物），上一句还说 trees do not really get anything from being nice（树木其实并不能从友善的举动中得到任何好处），与“帮助”相反。C 项 To make fungi spread much faster——第 5 段只是说信号可能是真菌传播的，并不是树发假信息的目的，张冠李戴。D 项 To warn other plants to keep away——“向别的树报告危险”是第 3 段早先研究的说法，而且报告的是真实的危险，不是虚假信息。\n**结论**：树木发出虚假信息，是为了争得更多的阳光、水和养料。官方答案：B。",
+          "handout": {
+            "core": "untrue messages 定位 → This is because trees fight for sunlight, water and food。",
+            "trap": "A 项与 fool nearby plants（欺骗附近的植物）意思相反。",
+            "vocab": [
+              "untrue adj. 不真实的；虚假的",
+              "fool v. 欺骗",
+              "fight for 争夺",
+              "nearby adj. 附近的"
+            ]
+          }
+        },
+        {
+          "num": 34,
+          "stem": "What do we learn from the new study?",
+          "options": [
+            "A. Trees may not help others when in trouble.",
+            "B. All trees are part of the underground networks.",
+            "C. Tree communication is easier than imagined.",
+            "D. Trees won't fight for sunlight or water to live."
+          ],
+          "answer": "A",
+          "knowledgePoint": "细节理解 · 新研究的发现",
+          "analysis": "**① 读题**：细节理解题。问从这项新研究中能了解到什么 → 新研究在第 4 段（However, a new study led by the UK's University of Oxford…），用选项逐一回原文核对。\n**② 定位**：第 4 段末句“So, it is impossible for a tree to help others when it is in trouble.”（所以，当一棵树自身陷入困境时，它是不可能去帮助其他树的。）\n**③ 推理**：推理链：树木一直在争夺阳光、水和养料 → 它们会发假信息让自己过得更好 → 自身陷入困境时不可能帮助别的树。原文 it is impossible for a tree to help others when it is in trouble ≈ 选项 A Trees may not help others when in trouble（树木在困境中可能不会帮助别的树）。\n**④ 排除**：B 项 All trees are part of the underground networks——第 3 段说的是 Between 80 and 90 percent of trees（80% 到 90% 的树木），不是 all，而且这不是新研究的发现。C 项 Tree communication is easier than imagined——末段说 far more difficult than we ever imagined（比想象的复杂难懂得多），与原文相反。D 项 Trees won't fight for sunlight or water to live——第 4 段说 trees fight for sunlight, water and food all the time（一直在争夺），与原文相反。\n**结论**：新研究表明树木在自身陷入困境时不会帮助别的树。官方答案：A。",
+          "handout": {
+            "core": "新研究在 However 之后：impossible for a tree to help others when it is in trouble。",
+            "trap": "B 项把 80–90 percent 偷换成 All；C、D 两项与原文相反。",
+            "vocab": [
+              "in trouble 处于困境",
+              "impossible adj. 不可能的",
+              "percent n. 百分之……"
+            ]
+          }
+        },
+        {
+          "num": 35,
+          "stem": "What is the text mainly about?",
+          "options": [
+            "A. Why fungi spread signals.",
+            "B. How trees keep insects away.",
+            "C. A new study on tree communication.",
+            "D. Differences between trees and other plants."
+          ],
+          "answer": "C",
+          "knowledgePoint": "主旨大意 · 全文主旨",
+          "analysis": "**① 读题**：主旨大意题。要看首段引出的话题、各段的内容和末段的总结，选出能概括全文的选项。\n**② 定位**：第 1 段“They \"talk\" not to help others, but because they can't stop doing that, according to a new study recently.”（根据最近的一项新研究，它们“交谈”不是为了帮助别的树，而是因为没法停止这样做。）末段“This unexpected study shows that the \"communication\" between trees is far more difficult than we ever imagined.”（这项出人意料的研究表明，树木之间的“交流”远比我们以往想象的复杂难懂得多。）\n**③ 推理**：第 1 段用“树会交谈”引出一项新研究 → 第 2–3 段介绍树木通过菌根网络“交流”（早先研究的观点）→ 第 4 段介绍牛津大学新研究的不同发现 → 第 5 段解释树木发信号的两个原因 → 第 6 段总结这项研究。各段都围绕“关于树木交流的一项新研究”展开 = 选项 C A new study on tree communication。\n**④ 排除**：A 项 Why fungi spread signals——只是第 5 段提到的第二个原因，以偏概全。B 项 How trees keep insects away——只是第 3 段举的一个例子，以偏概全。D 项 Differences between trees and other plants——文中没有比较树木和其他植物的不同，无中生有。\n**结论**：本文主要介绍一项关于树木交流的新研究。官方答案：C。",
+          "handout": {
+            "core": "主旨 = 首段引出的新研究 + 末段 This unexpected study 总结。",
+            "trap": "A、B 各只对应一个段落中的细节，以偏概全。",
+            "vocab": [
+              "communication n. 交流",
+              "study n. 研究",
+              "unexpected adj. 出乎意料的"
+            ]
+          }
+        }
+      ],
+      "subtitle": "共5小题，每小题2分，满分10分。阅读下面的短文，从每题所给的四个选项中选出最佳选项。",
+      "handout": {
+        "title": "阅读C篇 · 科普说明文（研究报道）讲义",
+        "corePoints": [
+          "科普研究类文章的常见结构：提出现象（树会“交谈”）→ 解释原理（地下的菌根网络）→ 旧观点（Earlier studies…）→ 新研究（However, a new study…）→ 解释原因（two reasons）→ 总结。However 是“旧观点 → 新发现”的转折点，第 33、34 题的答案都在它后面。",
+          "分清“谁做了什么”：网络由真菌丝构成（第 31 题）；被吃的树发出化学信号，其他树制造特殊汁液赶走昆虫（第 32 题）；信号也可能是真菌在传播（第 5 段）。张冠李戴是本篇最主要的陷阱。",
+          "原因题抓 because / This is because，目的抓不定式 to do（to fool nearby plants、to make themselves better）。",
+          "数量词要精确：Between 80 and 90 percent of trees ≠ All trees。",
+          "主旨题看首段引出的话题 + 末段总结（This unexpected study shows…），排除只对应某一段细节的选项。"
+        ],
+        "vocabulary": [
+          "network 网络",
+          "underground 在地下",
+          "be made of 由……构成",
+          "thread 线；丝",
+          "fungi 真菌（fungus 的复数）",
+          "chemical 化学的",
+          "signal 信号",
+          "insect 昆虫",
+          "pick up 接收（信息）",
+          "keep ... away 使……远离",
+          "untrue 不真实的；虚假的",
+          "fool 欺骗",
+          "nearby 附近的",
+          "fight for 争夺",
+          "in trouble 处于困境"
+        ],
+        "tips": "生词多不要慌：文中已用括号注出 mycorrhizal networks（菌根网络）、fungi（真菌丝）、chemical signals（化学信号），选项中的 fungal（真菌的）与 fungi 同根。注意 earlier studies（早先的研究）和 a new study（新研究）的说法不同，做题时不要混在一起。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Did you know that trees can \"talk\" with each other?",
+          "zh": "你知道树木之间能够“交谈”吗？",
+          "words": [
+            {
+              "w": "each other",
+              "pos": "pron.",
+              "zh": "互相；彼此"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "They \"talk\" not to help others, but because they can't stop doing that, according to a new study recently.",
+          "zh": "根据最近的一项新研究，它们“交谈”不是为了帮助别的树，而是因为它们没法停止这样做。",
+          "words": [
+            {
+              "w": "not ... but ...",
+              "pos": "phr.",
+              "zh": "不是……而是……"
+            },
+            {
+              "w": "according to",
+              "pos": "prep.",
+              "zh": "根据；据……所说"
+            },
+            {
+              "w": "study",
+              "pos": "n.",
+              "zh": "研究"
+            },
+            {
+              "w": "recently",
+              "pos": "adv.",
+              "zh": "最近"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It may look like each tree in a forest stands alone.",
+          "zh": "森林里的每棵树看起来可能都是孤零零地站着的。",
+          "words": [
+            {
+              "w": "look like",
+              "pos": "phr.",
+              "zh": "看起来像；似乎"
+            },
+            {
+              "w": "forest",
+              "pos": "n.",
+              "zh": "森林"
+            },
+            {
+              "w": "alone",
+              "pos": "adv.",
+              "zh": "单独地；孤零零地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But they're connected underground by mycorrhizal networks (菌根网络).",
+          "zh": "但它们在地下通过菌根网络连接在一起。",
+          "words": [
+            {
+              "w": "connect",
+              "pos": "v.",
+              "zh": "连接"
+            },
+            {
+              "w": "underground",
+              "pos": "adv.",
+              "zh": "在地下"
+            },
+            {
+              "w": "network",
+              "pos": "n.",
+              "zh": "网络"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "These networks are made of very small threads of fungi (真菌丝).",
+          "zh": "这些网络是由非常细小的真菌丝构成的。",
+          "words": [
+            {
+              "w": "be made of",
+              "pos": "phr.",
+              "zh": "由……制成；由……构成"
+            },
+            {
+              "w": "thread",
+              "pos": "n.",
+              "zh": "线；丝"
+            },
+            {
+              "w": "fungi",
+              "pos": "n.",
+              "zh": "真菌（fungus 的复数）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Between 80 and 90 percent of trees are on this \"wood-wide web\".",
+          "zh": "80% 到 90% 的树木都连在这张“树木互联网”（wood-wide web）上。",
+          "words": [
+            {
+              "w": "percent",
+              "pos": "n.",
+              "zh": "百分之……"
+            },
+            {
+              "w": "web",
+              "pos": "n.",
+              "zh": "网"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Earlier studies show that trees use it to tell others about danger, according to The Conversation.",
+          "zh": "据《对话》（The Conversation）报道，早先的研究表明，树木会利用这张网把危险告诉其他树木。",
+          "words": [
+            {
+              "w": "earlier",
+              "pos": "adj.",
+              "zh": "较早的；早先的"
+            },
+            {
+              "w": "danger",
+              "pos": "n.",
+              "zh": "危险"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "For example, when insects come to eat the leaves of a tree, the tree can send chemical signals (化学信号) through the networks.",
+          "zh": "例如，当昆虫来吃一棵树的叶子时，这棵树就能通过这些网络发出化学信号。",
+          "words": [
+            {
+              "w": "insect",
+              "pos": "n.",
+              "zh": "昆虫"
+            },
+            {
+              "w": "chemical",
+              "pos": "adj.",
+              "zh": "化学的"
+            },
+            {
+              "w": "signal",
+              "pos": "n.",
+              "zh": "信号"
+            },
+            {
+              "w": "through",
+              "pos": "prep.",
+              "zh": "通过"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Other trees then pick up the messages and make special juice to keep the insects away.",
+          "zh": "然后，其他树木接收到这些信息，并制造出特殊的汁液来驱赶昆虫。",
+          "words": [
+            {
+              "w": "pick up",
+              "pos": "phr.",
+              "zh": "接收（信息）；捡起"
+            },
+            {
+              "w": "message",
+              "pos": "n.",
+              "zh": "信息"
+            },
+            {
+              "w": "juice",
+              "pos": "n.",
+              "zh": "汁液；果汁"
+            },
+            {
+              "w": "keep ... away",
+              "pos": "phr.",
+              "zh": "使……远离"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "However, a new study led by the UK's University of Oxford says something different.",
+          "zh": "然而，由英国牛津大学牵头的一项新研究却有不同的说法。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
+            },
+            {
+              "w": "lead",
+              "pos": "v.",
+              "zh": "领导；带领（过去分词 led）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "After testing math models (模型), scientists found that trees do not really get anything from being nice.",
+          "zh": "在对数学模型进行测试后，科学家们发现，树木其实并不能从友善的举动中得到任何好处。",
+          "words": [
+            {
+              "w": "test",
+              "pos": "v.",
+              "zh": "测试"
+            },
+            {
+              "w": "model",
+              "pos": "n.",
+              "zh": "模型"
+            },
+            {
+              "w": "scientist",
+              "pos": "n.",
+              "zh": "科学家"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They may send untrue messages to fool nearby plants to make themselves better.",
+          "zh": "它们可能会发出虚假的信息来欺骗附近的植物，好让自己过得更好。",
+          "words": [
+            {
+              "w": "untrue",
+              "pos": "adj.",
+              "zh": "不真实的；虚假的"
+            },
+            {
+              "w": "fool",
+              "pos": "v.",
+              "zh": "欺骗；愚弄"
+            },
+            {
+              "w": "nearby",
+              "pos": "adj.",
+              "zh": "附近的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This is because trees fight for sunlight, water and food all the time.",
+          "zh": "这是因为树木一直在争夺阳光、水和养料。",
+          "words": [
+            {
+              "w": "fight for",
+              "pos": "phr.",
+              "zh": "争夺；为……而斗争"
+            },
+            {
+              "w": "sunlight",
+              "pos": "n.",
+              "zh": "阳光"
+            },
+            {
+              "w": "all the time",
+              "pos": "phr.",
+              "zh": "一直；总是"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "So, it is impossible for a tree to help others when it is in trouble.",
+          "zh": "所以，当一棵树自身陷入困境时，它是不可能去帮助其他树的。",
+          "words": [
+            {
+              "w": "impossible",
+              "pos": "adj.",
+              "zh": "不可能的"
+            },
+            {
+              "w": "in trouble",
+              "pos": "phr.",
+              "zh": "处于困境；遇到麻烦"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "So why do they send signals?",
+          "zh": "那么，它们为什么要发出信号呢？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Scientists think there may be two reasons.",
+          "zh": "科学家认为可能有两个原因。",
+          "words": [
+            {
+              "w": "reason",
+              "pos": "n.",
+              "zh": "原因；理由"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "First, trees can't stop sending messages, just like we sometimes can't stop our faces from turning red.",
+          "zh": "第一，树木没法停止发送信息，就像我们有时没法让自己的脸不变红一样。",
+          "words": [
+            {
+              "w": "stop ... from doing sth",
+              "pos": "phr.",
+              "zh": "阻止……做某事"
+            },
+            {
+              "w": "just like",
+              "pos": "phr.",
+              "zh": "正如；就像"
+            },
+            {
+              "w": "turn red",
+              "pos": "phr.",
+              "zh": "变红"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Second, the fungi may be the ones spreading the signals because they need plants to live.",
+          "zh": "第二，传播这些信号的可能是真菌，因为它们需要依靠植物生存。",
+          "words": [
+            {
+              "w": "spread",
+              "pos": "v.",
+              "zh": "传播；扩散"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "This unexpected study shows that the \"communication\" between trees is far more difficult than we ever imagined.",
+          "zh": "这项出人意料的研究表明，树木之间的“交流”远比我们以往想象的要复杂难懂得多。",
+          "words": [
+            {
+              "w": "unexpected",
+              "pos": "adj.",
+              "zh": "出乎意料的"
+            },
+            {
+              "w": "communication",
+              "pos": "n.",
+              "zh": "交流"
+            },
+            {
+              "w": "far",
+              "pos": "adv.",
+              "zh": "（修饰比较级）……得多"
+            },
+            {
+              "w": "imagine",
+              "pos": "v.",
+              "zh": "想象"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-reading-d",
+      "title": "一、阅读理解 D篇",
+      "type": "mcq",
+      "passage": "When you go to the hospital in the future, \"AI doctors\" might help you. On 18 January, China's first AI model made for children's healthcare came into use in Beijing Children's Hospital. After about a month of testing, it met its first patient (病人) on 13 February.\n\nThe patient was an 8-year-old boy. He had been experiencing muscle spasms (肌肉痉挛) for a long time. Two weeks before he came to Beijing Children's Hospital, a mass (肿块) at the base of his head was found. It was very hard to deal with the problem, as different hospitals had given different ideas.\n\nNi Xin, the head of the hospital, discussed the boy's problem with 13 top experts from different places. They agreed that more MRI exams should be done quickly to find out the real cause. At the same time, the AI model also got to work. Its engineers put the boy's symptoms (症状) and medical history into the model, and it gave advice that was similar to the experts'. Since this first case, the model has been working with human doctors on more difficult problems.\n\nAccording to Ni, the model was created by tech businesses using the hospital's medical information. It has knowledge from over 300 children's doctors and years of top-quality medical records. It is trained to think like a doctor and can help deal with all kinds of childhood illnesses.\n\nWang Xiaochuan, CEO of Baichuan AI, a tech partner to the hospital, said the use of AI at Beijing Children's Hospital is a big step forward in AI healthcare. It will make high-quality medical services <u>available</u> to everyone. Ni added that the hospital will keep improving its research and development of the AI model. The goal is to help hospitals and families with health care. By using this technology, the hospital hopes all 300 million children in the country will enjoy good medical care, Ni said.",
+      "questions": [
+        {
+          "num": 36,
+          "stem": "When did China's first AI model meet its first patient?",
+          "options": [
+            "A. On Feb 13.",
+            "B. On Jan 18.",
+            "C. On Feb 28.",
+            "D. On Jan 28."
+          ],
+          "answer": "A",
+          "knowledgePoint": "细节理解 · 日期（区分两个日期）",
+          "analysis": "**① 读题**：细节理解题。问中国首个（儿童医疗）AI 模型哪天接诊了第一位病人 → 用 met its first patient 定位。\n**② 定位**：第 1 段末句“After about a month of testing, it met its first patient (病人) on 13 February.”（经过大约一个月的测试，它在 2 月 13 日迎来了第一位病人。）\n**③ 推理**：原文 met its first patient 与题干完全对应，日期是 on 13 February；Feb 是 February 的缩写，英式写法“日 + 月”（13 February）和选项的“月 + 日”（Feb 13）表示同一天 → 选项 A On Feb 13。还可以验证：1 月 18 日投入使用 + about a month of testing（约一个月的测试）≈ 2 月 13 日，前后吻合。\n**④ 排除**：B 项 On Jan 18——第 1 段第 2 句“On 18 January, … came into use”是模型投入使用的日期，不是接诊首位病人的日期，张冠李戴。C 项 On Feb 28、D 项 On Jan 28——文中根本没有出现这两个日期，无中生有。\n**结论**：该 AI 模型在 2 月 13 日迎来了第一位病人。官方答案：A。",
+          "handout": {
+            "core": "met its first patient 定位 → on 13 February = On Feb 13。",
+            "trap": "B 项 Jan 18 是模型投入使用的日期，不是接诊首位病人的日期。",
+            "vocab": [
+              "patient n. 病人",
+              "come into use 投入使用",
+              "February n. 二月（缩写 Feb）"
+            ]
+          }
+        },
+        {
+          "num": 37,
+          "stem": "How did the AI model come up with its advice?",
+          "options": [
+            "A. By collecting the boy's medical records.",
+            "B. By carrying out MRI exams on the boy.",
+            "C. By examining the boy's symptoms and medical history.",
+            "D. By communicating with doctors from other hospitals."
+          ],
+          "answer": "C",
+          "knowledgePoint": "细节理解 · 方式（分清动作主体）",
+          "analysis": "**① 读题**：细节理解题。How did the AI model come up with its advice? 问 AI 模型是怎样得出建议的（come up with 想出；提出）→ 找 model 和 advice 同时出现的句子。\n**② 定位**：第 3 段第 4 句“Its engineers put the boy's symptoms (症状) and medical history into the model, and it gave advice that was similar to the experts'.”（它的工程师把男孩的症状和病史输入模型，模型给出了与专家们的意见相似的建议。）\n**③ 推理**：工程师输入 the boy's symptoms and medical history（男孩的症状和病史）→ 模型据此 gave advice（给出建议）→ 模型是通过分析男孩的症状和病史得出建议的 = 选项 C By examining the boy's symptoms and medical history（examine 意为“检查；仔细分析”）。\n**④ 排除**：A 项 By collecting the boy's medical records——资料是工程师输入的，模型并没有自己“收集”病历；第 4 段的 medical records 指用来训练模型的多年优质病历，不是这个男孩的。B 项 By carrying out MRI exams on the boy——第 3 段“more MRI exams should be done”是专家们的意见，模型不会给男孩做核磁共振检查，张冠李戴。D 项 By communicating with doctors from other hospitals——与各地 13 位专家讨论病情的是院长倪鑫（Ni Xin … discussed the boy's problem with 13 top experts），不是 AI 模型，张冠李戴。\n**结论**：AI 模型通过分析男孩的症状和病史给出建议。官方答案：C。",
+          "handout": {
+            "core": "advice 定位 → 工程师输入症状和病史，模型据此给出建议。",
+            "trap": "B 项 MRI 是专家的意见，D 项与各地专家讨论的是院长，都是张冠李戴。",
+            "vocab": [
+              "come up with 想出；提出",
+              "symptom n. 症状",
+              "medical history 病史",
+              "examine v. 检查；分析"
+            ]
+          }
+        },
+        {
+          "num": 38,
+          "stem": "What is the main idea of paragraph 4?",
+          "options": [
+            "A. The number of doctors who developed the AI model.",
+            "B. The way the AI model helps treat childhood illnesses.",
+            "C. The development background and roles of the AI model.",
+            "D. The differences between the hospital and tech businesses."
+          ],
+          "answer": "C",
+          "knowledgePoint": "段落大意 · 逐句概括（研发背景 + 作用）",
+          "analysis": "**① 读题**：段落大意题。问第 4 段的主要内容 → 读完第 4 段的三句话，逐句概括后再合并。\n**② 定位**：第 4 段“According to Ni, the model was created by tech businesses using the hospital's medical information. It has knowledge from over 300 children's doctors and years of top-quality medical records. It is trained to think like a doctor and can help deal with all kinds of childhood illnesses.”（据倪鑫介绍，这个模型是由科技企业利用该医院的医疗信息打造的。它拥有来自 300 多名儿科医生的知识以及多年积累的高质量病历。它经过训练，能像医生一样思考，可以帮助处理各种儿童疾病。）\n**③ 推理**：第 1 句：谁用什么打造了模型（科技企业 + 医院的医疗信息）；第 2 句：模型的知识从哪里来（300 多名儿科医生 + 多年优质病历）→ 这两句是“研发背景”；第 3 句：它能像医生一样思考、帮助处理各种儿童疾病 → 这是“作用”。合起来 = 选项 C The development background and roles of the AI model（AI 模型的研发背景和作用）。\n**④ 排除**：A 项 The number of doctors who developed the AI model——300 多名医生是模型知识的来源，并不是研发者（研发者是 tech businesses），而且这只是一个细节。B 项 The way the AI model helps treat childhood illnesses——本段只说它“能帮助处理各种儿童疾病”，没有讲具体怎样治疗，只对应最后一句，以偏概全。D 项 The differences between the hospital and tech businesses——本段没有比较医院和科技企业的不同，无中生有。\n**结论**：第 4 段介绍 AI 模型的研发背景和作用。官方答案：C。",
+          "handout": {
+            "core": "逐句概括：谁研发 + 知识来源 = 研发背景；能处理各种儿童疾病 = 作用。",
+            "trap": "A 项把“知识来源”的 300 多名医生说成研发者；B 项只对应最后一句。",
+            "vocab": [
+              "create v. 创建",
+              "knowledge n. 知识",
+              "train v. 训练",
+              "illness n. 疾病"
+            ]
+          }
+        },
+        {
+          "num": 39,
+          "stem": "What does the underlined word \"available\" mean in paragraph 5?",
+          "options": [
+            "A. Dangerous to use.",
+            "B. Expensive to buy.",
+            "C. Difficult to imagine.",
+            "D. Possible to get or use."
+          ],
+          "answer": "D",
+          "knowledgePoint": "词义猜测 · 上下文推断（available）",
+          "analysis": "**① 读题**：词义猜测题。问第 5 段画线词 available 的意思 → 回到原句，结合句子结构和上下文推断。\n**② 定位**：第 5 段第 2 句“It will make high-quality medical services available to everyone.”（它将让每个人都能获得高质量的医疗服务。）其中 It 指前句的 the use of AI at Beijing Children's Hospital（北京儿童医院对 AI 的使用）。\n**③ 推理**：线索 1：前句说这是 AI 医疗领域的 a big step forward（一大进步），本句应该说它带来的好处；线索 2：句子结构 make sth ___ to everyone（让某物对每个人来说……），sth 是 high-quality medical services（优质医疗服务）；线索 3：段末“the hospital hopes all 300 million children in the country will enjoy good medical care”（希望全国 3 亿儿童都能享受到良好的医疗服务）→ 让每个人都“能得到、能用上”优质医疗服务 → available = possible to get or use（可获得的；可使用的）= 选项 D。\n**④ 排除**：A 项 Dangerous to use（使用起来危险的）、B 项 Expensive to buy（买起来昂贵的）都是消极意思，与“一大进步”“希望人人享受良好医疗”的积极语境相反。C 项 Difficult to imagine（难以想象的）代入后为“让优质医疗服务对每个人来说都难以想象”，语义不通。\n**结论**：available 意为“可获得的；可使用的”。官方答案：D。",
+          "handout": {
+            "core": "make high-quality medical services available to everyone + enjoy good medical care → 能获得、能用上。",
+            "trap": "A、B、C 都不符合“一大进步”的积极语境。",
+            "vocab": [
+              "available adj. 可获得的；可用的",
+              "service n. 服务",
+              "step forward 进步"
+            ]
+          }
+        },
+        {
+          "num": 40,
+          "stem": "What can be a suitable title for the text?",
+          "options": [
+            "A. Top Experts in Beijing Children's Hospital.",
+            "B. China's First AI Model for Kids' Health Care.",
+            "C. The Importance of Medical Information for AI.",
+            "D. AI Doctors Help Solve All Children's Illnesses."
+          ],
+          "answer": "B",
+          "knowledgePoint": "主旨大意 · 最佳标题",
+          "analysis": "**① 读题**：标题题。好标题要概括全文的中心，既不能只讲一个细节，也不能说得过头。\n**② 定位**：首段“On 18 January, China's first AI model made for children's healthcare came into use in Beijing Children's Hospital.”（1 月 18 日，中国首个专为儿童医疗保健打造的 AI 模型在北京儿童医院投入使用。）后面各段依次讲首位病人（第 2–3 段）、研发背景与作用（第 4 段）、意义与目标（第 5 段）。\n**③ 推理**：全文始终围绕“中国首个儿童医疗 AI 模型”展开；同义替换：China's first AI model made for children's healthcare = China's First AI Model for Kids' Health Care（kids = children，health care = healthcare）→ 选项 B。\n**④ 排除**：A 项 Top Experts in Beijing Children's Hospital——13 位顶尖专家只在第 3 段出现，而且他们来自 different places（各地），以偏概全。C 项 The Importance of Medical Information for AI——医疗信息只在第 4 段提了一句（模型是利用医院的医疗信息打造的），以偏概全。D 项 AI Doctors Help Solve All Children's Illnesses——原文是 can help deal with all kinds of childhood illnesses（能帮助处理各种儿童疾病），“解决所有儿童疾病”言过其实；而且文章讲的是一个具体的 AI 模型，不是泛指 AI 医生。\n**结论**：最合适的标题是“中国首个儿童医疗 AI 模型”。官方答案：B。",
+          "handout": {
+            "core": "标题 = 全文主题词 China's first AI model for children's healthcare。",
+            "trap": "D 项 Solve All 说得过于绝对；A、C 只讲某一段的细节。",
+            "vocab": [
+              "suitable adj. 合适的",
+              "healthcare n. 医疗保健",
+              "kid n. 小孩"
+            ]
+          }
+        }
+      ],
+      "subtitle": "共5小题，每小题2分，满分10分。阅读下面的短文，从每题所给的四个选项中选出最佳选项。",
+      "handout": {
+        "title": "阅读D篇 · 科技新闻报道讲义",
+        "corePoints": [
+          "新闻报道的结构：导语（时间、地点、事件：1 月 18 日北京儿童医院启用中国首个儿童医疗 AI 模型）→ 具体事例（首位病人）→ 背景介绍（谁研发、知识从哪来、能做什么）→ 各方评价与展望。",
+          "日期题区分不同日期对应的事件：18 January 投入使用，13 February 接诊首位病人；注意英式写法“日 + 月”（13 February）与选项“月 + 日”（Feb 13）是同一天。",
+          "细节题分清动作的主体：与 13 位专家讨论病情的是院长 Ni Xin，建议做 MRI 检查的是专家们，把症状和病史输入模型的是工程师，给出建议的是 AI 模型。",
+          "段落大意题：逐句概括再合并（谁研发 + 知识来源 = 研发背景；能帮助处理各种儿童疾病 = 作用）。",
+          "词义猜测题：看画线词所在句的结构（make sth available to everyone）和上下文（a big step forward、enjoy good medical care），判断褒贬和意思。",
+          "标题题：抓贯穿全文的主题词（China's first AI model for children's healthcare），排除只讲某段细节（以偏概全）和说得过于绝对（all）的选项。"
+        ],
+        "vocabulary": [
+          "healthcare 医疗保健",
+          "come into use 投入使用",
+          "patient 病人",
+          "deal with 处理；应对",
+          "expert 专家",
+          "exam 检查",
+          "symptom 症状",
+          "medical history 病史",
+          "advice 建议",
+          "be similar to 与……相似",
+          "case 病例",
+          "knowledge 知识",
+          "illness 疾病",
+          "available 可获得的；可用的",
+          "technology 技术"
+        ],
+        "tips": "新闻中人物多、数字多（13 位专家、300 多名医生、3 亿儿童），先圈出每个人物和数字各自对应的事情再做题；标题题、主旨题中带 all、only、never 等绝对化词语的选项要特别小心。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "When you go to the hospital in the future, \"AI doctors\" might help you.",
+          "zh": "将来你去医院看病时，可能会有“AI 医生”来帮助你。",
+          "words": [
+            {
+              "w": "in the future",
+              "pos": "phr.",
+              "zh": "将来"
+            },
+            {
+              "w": "AI",
+              "pos": "n.",
+              "zh": "人工智能（artificial intelligence 的缩写）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "On 18 January, China's first AI model made for children's healthcare came into use in Beijing Children's Hospital.",
+          "zh": "1 月 18 日，中国首个专为儿童医疗保健打造的 AI 模型在北京儿童医院投入使用。",
+          "words": [
+            {
+              "w": "model",
+              "pos": "n.",
+              "zh": "模型"
+            },
+            {
+              "w": "healthcare",
+              "pos": "n.",
+              "zh": "医疗保健"
+            },
+            {
+              "w": "come into use",
+              "pos": "phr.",
+              "zh": "开始使用；投入使用"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "After about a month of testing, it met its first patient (病人) on 13 February.",
+          "zh": "经过大约一个月的测试，它在 2 月 13 日迎来了第一位病人。",
+          "words": [
+            {
+              "w": "test",
+              "pos": "v.",
+              "zh": "测试"
+            },
+            {
+              "w": "patient",
+              "pos": "n.",
+              "zh": "病人"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The patient was an 8-year-old boy.",
+          "zh": "这位病人是一名 8 岁的男孩。",
+          "words": [
+            {
+              "w": "8-year-old",
+              "pos": "adj.",
+              "zh": "8 岁的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He had been experiencing muscle spasms (肌肉痉挛) for a long time.",
+          "zh": "很长时间以来，他一直有肌肉痉挛的症状。",
+          "words": [
+            {
+              "w": "experience",
+              "pos": "v.",
+              "zh": "经历；遭受"
+            },
+            {
+              "w": "muscle",
+              "pos": "n.",
+              "zh": "肌肉"
+            },
+            {
+              "w": "for a long time",
+              "pos": "phr.",
+              "zh": "很长时间"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Two weeks before he came to Beijing Children's Hospital, a mass (肿块) at the base of his head was found.",
+          "zh": "在他来北京儿童医院的两周前，他的头部底端被发现长了一个肿块。",
+          "words": [
+            {
+              "w": "mass",
+              "pos": "n.",
+              "zh": "肿块；团，块"
+            },
+            {
+              "w": "base",
+              "pos": "n.",
+              "zh": "底部；基部"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It was very hard to deal with the problem, as different hospitals had given different ideas.",
+          "zh": "这个问题很难处理，因为不同的医院给出了不同的意见。",
+          "words": [
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "处理；应对"
+            },
+            {
+              "w": "as",
+              "pos": "conj.",
+              "zh": "因为"
+            },
+            {
+              "w": "idea",
+              "pos": "n.",
+              "zh": "想法；意见"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Ni Xin, the head of the hospital, discussed the boy's problem with 13 top experts from different places.",
+          "zh": "该医院院长倪鑫与来自各地的 13 位顶尖专家讨论了这个男孩的病情。",
+          "words": [
+            {
+              "w": "head",
+              "pos": "n.",
+              "zh": "负责人；首脑"
+            },
+            {
+              "w": "discuss",
+              "pos": "v.",
+              "zh": "讨论"
+            },
+            {
+              "w": "top",
+              "pos": "adj.",
+              "zh": "顶尖的；最好的"
+            },
+            {
+              "w": "expert",
+              "pos": "n.",
+              "zh": "专家"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They agreed that more MRI exams should be done quickly to find out the real cause.",
+          "zh": "他们一致认为，应该尽快做更多的核磁共振（MRI）检查，以查明真正的病因。",
+          "words": [
+            {
+              "w": "agree",
+              "pos": "v.",
+              "zh": "同意；意见一致"
+            },
+            {
+              "w": "exam",
+              "pos": "n.",
+              "zh": "检查；考试"
+            },
+            {
+              "w": "find out",
+              "pos": "phr.",
+              "zh": "查明；弄清"
+            },
+            {
+              "w": "cause",
+              "pos": "n.",
+              "zh": "原因；起因"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "At the same time, the AI model also got to work.",
+          "zh": "与此同时，这个 AI 模型也开始工作了。",
+          "words": [
+            {
+              "w": "at the same time",
+              "pos": "phr.",
+              "zh": "同时"
+            },
+            {
+              "w": "get to work",
+              "pos": "phr.",
+              "zh": "开始工作"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Its engineers put the boy's symptoms (症状) and medical history into the model, and it gave advice that was similar to the experts'.",
+          "zh": "它的工程师把男孩的症状和病史输入模型，模型给出了与专家们的意见相似的建议。",
+          "words": [
+            {
+              "w": "engineer",
+              "pos": "n.",
+              "zh": "工程师"
+            },
+            {
+              "w": "symptom",
+              "pos": "n.",
+              "zh": "症状"
+            },
+            {
+              "w": "medical history",
+              "pos": "phr.",
+              "zh": "病史"
+            },
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议"
+            },
+            {
+              "w": "be similar to",
+              "pos": "phr.",
+              "zh": "与……相似"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Since this first case, the model has been working with human doctors on more difficult problems.",
+          "zh": "从这第一个病例开始，这个模型一直在与人类医生合作处理更多疑难问题。",
+          "words": [
+            {
+              "w": "since",
+              "pos": "prep.",
+              "zh": "自从"
+            },
+            {
+              "w": "case",
+              "pos": "n.",
+              "zh": "病例；案例"
+            },
+            {
+              "w": "human",
+              "pos": "adj.",
+              "zh": "人类的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "According to Ni, the model was created by tech businesses using the hospital's medical information.",
+          "zh": "据倪鑫介绍，这个模型是由科技企业利用该医院的医疗信息打造的。",
+          "words": [
+            {
+              "w": "create",
+              "pos": "v.",
+              "zh": "创造；创建"
+            },
+            {
+              "w": "tech business",
+              "pos": "phr.",
+              "zh": "科技企业"
+            },
+            {
+              "w": "medical",
+              "pos": "adj.",
+              "zh": "医疗的；医学的"
+            },
+            {
+              "w": "information",
+              "pos": "n.",
+              "zh": "信息"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It has knowledge from over 300 children's doctors and years of top-quality medical records.",
+          "zh": "它拥有来自 300 多名儿科医生的知识以及多年积累的高质量病历。",
+          "words": [
+            {
+              "w": "knowledge",
+              "pos": "n.",
+              "zh": "知识"
+            },
+            {
+              "w": "over",
+              "pos": "prep.",
+              "zh": "超过；多于"
+            },
+            {
+              "w": "top-quality",
+              "pos": "adj.",
+              "zh": "优质的；最高质量的"
+            },
+            {
+              "w": "record",
+              "pos": "n.",
+              "zh": "记录（medical record 病历）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It is trained to think like a doctor and can help deal with all kinds of childhood illnesses.",
+          "zh": "它经过训练，能像医生一样思考，可以帮助处理各种儿童疾病。",
+          "words": [
+            {
+              "w": "train",
+              "pos": "v.",
+              "zh": "训练"
+            },
+            {
+              "w": "all kinds of",
+              "pos": "phr.",
+              "zh": "各种各样的"
+            },
+            {
+              "w": "childhood",
+              "pos": "n.",
+              "zh": "童年；儿童时期"
+            },
+            {
+              "w": "illness",
+              "pos": "n.",
+              "zh": "疾病"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Wang Xiaochuan, CEO of Baichuan AI, a tech partner to the hospital, said the use of AI at Beijing Children's Hospital is a big step forward in AI healthcare.",
+          "zh": "该医院的技术合作伙伴百川智能的首席执行官王小川说，北京儿童医院对 AI 的使用是 AI 医疗领域向前迈出的一大步。",
+          "words": [
+            {
+              "w": "CEO",
+              "pos": "n.",
+              "zh": "首席执行官"
+            },
+            {
+              "w": "partner",
+              "pos": "n.",
+              "zh": "合作伙伴"
+            },
+            {
+              "w": "step forward",
+              "pos": "phr.",
+              "zh": "向前迈出的一步；进步"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It will make high-quality medical services <u>available</u> to everyone.",
+          "zh": "它将让每个人都能获得高质量的医疗服务。",
+          "words": [
+            {
+              "w": "high-quality",
+              "pos": "adj.",
+              "zh": "高质量的"
+            },
+            {
+              "w": "service",
+              "pos": "n.",
+              "zh": "服务"
+            },
+            {
+              "w": "available",
+              "pos": "adj.",
+              "zh": "可获得的；可用的"
+            },
+            {
+              "w": "make sth available to sb",
+              "pos": "phr.",
+              "zh": "使某人能获得某物"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Ni added that the hospital will keep improving its research and development of the AI model.",
+          "zh": "倪鑫补充说，医院将不断改进对这个 AI 模型的研究与开发。",
+          "words": [
+            {
+              "w": "add",
+              "pos": "v.",
+              "zh": "补充说；又说"
+            },
+            {
+              "w": "keep doing sth",
+              "pos": "phr.",
+              "zh": "不断做某事"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "改进；提高"
+            },
+            {
+              "w": "research",
+              "pos": "n.",
+              "zh": "研究"
+            },
+            {
+              "w": "development",
+              "pos": "n.",
+              "zh": "开发；发展"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "The goal is to help hospitals and families with health care.",
+          "zh": "目标是在医疗保健方面为医院和家庭提供帮助。",
+          "words": [
+            {
+              "w": "goal",
+              "pos": "n.",
+              "zh": "目标"
+            },
+            {
+              "w": "help sb with sth",
+              "pos": "phr.",
+              "zh": "在某方面帮助某人"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "By using this technology, the hospital hopes all 300 million children in the country will enjoy good medical care, Ni said.",
+          "zh": "倪鑫说，医院希望借助这项技术，让全国 3 亿儿童都能享受到良好的医疗服务。",
+          "words": [
+            {
+              "w": "technology",
+              "pos": "n.",
+              "zh": "技术"
+            },
+            {
+              "w": "million",
+              "pos": "num.",
+              "zh": "百万（300 million = 3 亿）"
+            },
+            {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "享受"
+            },
+            {
+              "w": "care",
+              "pos": "n.",
+              "zh": "照料；护理（medical care 医疗服务）"
             }
           ]
         }
