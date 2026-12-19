@@ -1292,7 +1292,24 @@
 
   // ==================== 渲染原文（含语音听读工具条与联动空格） ====================
   function renderPassageHTML(sec, secIdx) {
-    if (!sec.passage) return "";
+    if (!sec.passage) {
+      // 阅读材料只有图片（海报、表格、流程图等）时，仍提供图中文字的逐句对照翻译
+      if (sec.type === "writing" || !hasTranslation(sec)) return "";
+      const imgTransOn = isSectionUnlocked(secIdx) && isTranslationOn(sec);
+      return `
+      <div class="exam-passage-shell${imgTransOn ? " is-bilingual" : ""}">
+        <div class="passage-toolbar">
+          <span class="passage-bar-label">${imgTransOn ? "图中文字 · 逐句对照翻译" : "图片阅读材料"}</span>
+          <div class="passage-bar-actions">
+            ${renderTransToggleHTML(sec, secIdx, imgTransOn)}
+          </div>
+        </div>
+        ${imgTransOn
+          ? `<div class="exam-passage exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
+          : `<div class="exam-passage passage-img-note">本篇阅读材料为图片，请结合题目配图作答；点击「逐句翻译」可查看图中全部文字的中英对照。</div>`}
+      </div>
+    `;
+    }
     const qByNum = {};
     (sec.questions || []).forEach((q) => {
       qByNum[String(q.num)] = q;
