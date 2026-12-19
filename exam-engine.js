@@ -1229,7 +1229,9 @@
   }
 
   function sectionHasBlanks(sec) {
-    return sec.type === "cloze" || sec.type === "gap75" || sec.type === "fill";
+    if (sec.type === "cloze" || sec.type === "gap75" || sec.type === "fill") return true;
+    // 补全对话等以选择题形式出现但正文带空的大题：译文里填好了所有空，同样要等核对后再自动展开
+    return Array.isArray(sec.translation) && sec.translation.some((t) => /\[\[\d+\|/.test(String((t && t.en) || "")));
   }
 
   // 自动展开：点开本大题任一小题的解析 / 全卷解析 / 本大题已核对。
