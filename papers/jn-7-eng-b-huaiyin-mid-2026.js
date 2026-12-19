@@ -13,7 +13,7 @@ window.EXAM_PAPERS.push({
   sourceNote: "2025~2026学年度第二学期期中质量检测 七年级英语（2026.04）· 槐荫区（含官方参考答案及评分标准）",
   sections: [
     {
-      name: "第一部分 听力（略，保留题干选项供自测）",
+      name: "第一部分 听力（含题干选项与官方参考答案，共20小题，满分30分）",
       questions: [
         { num: "1", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Alice is from the UK.", "B. Tony gets up at six.", "C. The school trip is wonderful."], answer: "B" },
         { num: "2", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Don't take photos here.", "B. Turn off the lights.", "C. Please send me an email."], answer: "A" },
@@ -52,7 +52,9 @@ window.EXAM_PAPERS.push({
       questions: [
         {
           num: "26", type: "choice", score: 2.5,
-          passage: "<strong>Let's Eat a Rainbow (彩虹)!</strong><br>Do you know you can eat a rainbow? Not from the sky, but from colorful fruits and vegetables. If you love healthy eating, here is your chance!<br>Join our one-day rainbow food activity! You can learn about amazing fruits and vegetables of different colors, make your own rainbow salad, and taste rainbow food.<br><strong>Age:</strong> Students aged 7—15<br><strong>Option A:</strong> Saturday, April 18, 9:00 a.m.—3:00 p.m. | Number: no more than 20 students | Cost: ¥25 for members, ¥30 for non-members<br><strong>Option B:</strong> Sunday, April 19, 9:00 a.m.—3:00 p.m. | Number: no more than 10 students | Cost: ¥45 for members, ¥50 for non-members<br>Email Li Lin at eatrainbow@happymail.com for more information.",
+          passageTitle: "A 篇 · Let's Eat a Rainbow (彩虹)!",
+          passageVisual: "eng7b_hy_mid_2026_rainbow",
+          passage: "<strong>Let's Eat a Rainbow (彩虹)!</strong><br>Do you know you can eat a rainbow? Not from the sky, but from colorful fruits and vegetables. If you love healthy eating, here is your chance!<br>Join our one-day rainbow food activity! You can learn about amazing fruits and vegetables of different colors, make your own rainbow salad, and taste rainbow food.<br><strong>Age:</strong> Students aged 7—15<br><strong>Option (选择) A:</strong> Saturday, April 18, 9:00 a.m.—3:00 p.m. | Number: no more than 20 students | Cost: ¥25 for members, ¥30 for non-members<br><strong>Option B:</strong> Sunday, April 19, 9:00 a.m.—3:00 p.m. | Number: no more than 10 students | Cost: ¥45 for members, ¥50 for non-members<br>Email Li Lin at eatrainbow@happymail.com for more information.",
           text: "What can students do in the activity?",
           options: ["A. Eat hamburgers.", "B. Order a salad.", "C. Cook Chinese food.", "D. Make a salad."],
           answer: "D"
@@ -61,14 +63,15 @@ window.EXAM_PAPERS.push({
         { num: "28", type: "choice", score: 2.5, text: "How much should two members and one non-member pay for Option B?", options: ["A. ¥80", "B. ¥85", "C. ¥140", "D. ¥145"], answer: "C" },
         {
           num: "29", type: "choice", score: 2.5,
-          illustration: "eng7b_hy_mid_2026_signs",
-          passage: "Today, English signs are everywhere in our daily life. Let's learn some common ones!<br>On the street, you can see many traffic signs. [Sign 1: STOP] tells cars, bikes and people to stop. [Sign 2: No Parking] means you can't put your car or bike there. When you're riding a bike to school, you must be careful. When you see [Sign 3: No Left Turn], you must not turn left, but go straight (直行) or turn right instead. If there is [Sign 4: Pedestrians Crossing], you should slow down and watch out for people crossing the road. [Sign 5: Danger !] means \"Danger!\" or \"Be careful!\" That sign reminds us that there might be something dangerous in front, like a sharp bend (急转弯), road work, or other dangers.<br>In buildings like hospitals, [Sign 6: ENTER] is where you go in, and [Sign 7: EXIT] is the way out—this is very important in emergencies (紧急情况), such as in fires (火灾) or earthquakes (地震). When you go shopping for clothes, \"S\" (small), \"M\" (medium) and \"L\" (large) show sizes. You might see [Sign 8: WIFI]—it helps you go online for free. If you see the sign [Sign 9: VIP], do you know what it means?<br>These signs are short and easy to understand. What other English signs do you know? Next time, try to find them around you.",
+          passageTitle: "B 篇 · Common English Signs",
+          passageVisual: "eng7b_hy_mid_2026_signs",
+          passage: "Today, English signs are everywhere in our daily life. Let's learn some common ones!<br>On the street, you can see many traffic signs. [Sign 1] tells cars, bikes and people to stop. [Sign 2] means you can't put your car or bike there. When you're riding a bike to school, you must be careful. When you see a [Sign 3], you must not turn left, but go straight (直行) or turn right instead. If there is a [Sign 4], you should slow down and watch out for people crossing the road. [Sign 5] means \"Danger!\" or \"Be careful!\" That sign reminds us that there might be something dangerous in front, like a sharp bend (急转弯), road work, or other dangers.<br>In buildings like hospitals, [Sign 6] is where you go in, and [Sign 7] is the way out—this is very important in emergencies (紧急情况), such as in fires (火灾) or earthquakes (地震). When you go shopping for clothes, \"S\" (small), \"M\" (medium) and \"L\" (large) show sizes. You might see [Sign 8]—it helps you go online for free. If you see the sign [Sign 9], do you know what it means?<br>These signs are short and easy to understand. What other English signs do you know? Next time, try to find them around you.",
           text: "How does the writer introduce English signs in the text?",
           options: ["A. By giving examples.", "B. By listing numbers.", "C. By telling reasons.", "D. By asking questions."],
           answer: "A"
         },
-        { num: "30", type: "choice", score: 2.5, text: "What's the rule for Sign 2 (circle with a diagonal slash over \"P\")?", options: ["A. No photos.", "B. No parking.", "C. No playing.", "D. No painting."], answer: "B" },
-        { num: "31", type: "choice", score: 2.5, text: "Which sign can guide you to leave quickly when the cinema catches a fire?", options: ["A. Sign 4 (Pedestrians Crossing)", "B. Sign 5 (Danger !)", "C. Sign 7 (EXIT)", "D. Sign 6 (ENTER)"], answer: "C" },
+        { num: "30", type: "choice", score: 2.5, text: "What's the rule for Sign 2?", options: ["A. No photos.", "B. No parking.", "C. No playing.", "D. No painting."], answer: "B" },
+        { num: "31", type: "choice", score: 2.5, illustration: "eng7b_hy_mid_2026_q31", text: "Which sign can guide you to leave quickly when the cinema catches a fire?", options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"], answer: "C" },
         { num: "32", type: "choice", score: 2.5, illustration: "eng7b_hy_mid_2026_q32", text: "Which of the following shows the structure of the text?", options: ["A. ① → (②, ③) → ④", "B. (①, ②, ③) → ④", "C. ① → (②, ③, ④)", "D. ① → ② → (③, ④)"], answer: "A" },
         {
           num: "33", type: "choice", score: 2.5,
@@ -149,13 +152,13 @@ window.EXAM_PAPERS.push({
       questions: [
         { num: "72", type: "fill", score: 2, illustration: "eng7b_hy_mid_2026_q72", text: "A: ________________________________________?\nB: Because they're very dangerous.", answer: "Why don't you like wolves? / Why do you not like wolves?" },
         { num: "73", type: "fill", score: 2, illustration: "eng7b_hy_mid_2026_q73", text: "A: ________________________________________?\nB: No, you can't. It's not good for them.", answer: "Can I/we feed (the) birds?" },
-        { num: "74", type: "fill", score: 2, illustration: "eng7b_hy_mid_2026_q74", text: "A: ________________________________________\nB: Three times a week.", answer: "How often does Steve play baseball?" },
+        { num: "74", type: "fill", score: 2, illustration: "eng7b_hy_mid_2026_q74", text: "A: ________________________________________?\nB: Three times a week.", answer: "How often does Steve play baseball?" },
         { num: "75", type: "fill", score: 2, illustration: "eng7b_hy_mid_2026_q75", text: "A: Would you like dumplings or noodles?\nB: ________________________________________.", answer: "I would like noodles. / Noodles, please!" },
         { num: "76", type: "fill", score: 2, illustration: "eng7b_hy_mid_2026_q76", text: "A: How does Jenny exercise?\nB: ________________________________________.", answer: "She uses an exercise app/ exercise apps (to exercise/ to do sports/ to play sports/ to work out). / She exercises by using an exercise app/ exercise apps." },
         {
           num: "77", type: "essay", score: 25,
-          text: "刘教授将要来你校做一场关于如何选择经典阅读的讲座。假如你是学生会主席，请发表一份告全体同学书。内容包括：\n1. 讲座时间：五月十五日下午2:00-4:00\n2. 讲座地点：学校礼堂\n3. 听讲座时同学们需要遵守的规则（至少四条）\n4. 读经典的好处并倡议同学们多读经典作品\n注意：词数100左右，开头、结尾已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-          answer: "【评分标准】21–25分：覆盖所有内容要点，语句自然流畅，结构紧凑，语言丰富地道，语法错误1–3处。"
+          text: "刘教授将要来你校做一场关于如何选择经典阅读的讲座。假如你是学生会主席，请发表一份告全体同学书。内容包括：\n1. 讲座时间：五月十五日下午2:00-4:00\n2. 讲座地点：学校礼堂\n3. 听讲座时同学们需要遵守的规则（至少四条）\n4. 读经典的好处并倡议同学们多读经典作品\n注意：1. 词数100左右，开头、结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear students,\nWe are very excited that Professor Liu will come to our school to give a lecture (讲座) on how to choose classic (经典的) reading.\n____________________________________________________\nThe Students' Union",
+          answer: "【参考范文】\nDear students,\nWe are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading. It will be held in our school hall from 2:00 p.m. to 4:00 p.m. on May 15th.\nTo make the lecture enjoyable for everyone, please follow these rules. First, arrive on time and don't be late. Second, keep quiet and listen carefully during the lecture. Third, turn off your mobile phones so we won't disturb others. Fourth, don't eat, drink, or litter in the hall—please keep it clean.\nReading classics opens our minds, improves our writing skills, and helps us learn wisdom from history. Let's pick up great books and enjoy reading together!\nThe Students' Union"
         }
       ]
     }

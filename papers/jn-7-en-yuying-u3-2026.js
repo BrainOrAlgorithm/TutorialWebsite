@@ -1,5 +1,5 @@
 /**
- * 泉城学库 PRO · 2026年10月济南育英教育集团七年级上学期英语 Unit 3 单元测试
+ * 泉城题库 PRO · 2026年10月济南育英教育集团七年级上学期英语 Unit 3 单元测试
  * 严格依据《济南育英集团 2026 级七上英语 Unit 3 单元测试》（第2–7页，笔试满分120分）1:1 逐字录入，
  * 含阅读A-C（含4幅校园布局图+4幅结构树图）、七选五、标题匹配、校园地图补全对话、印度教室巴士完形、
  * 15道音标/语法/汉语填空、连词组句、5图情境运用与英国 Tonbridge School 云访演讲稿。
@@ -23,7 +23,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（笔试 120 分 / 第2–7页完整笔试卷）",
-  summary: "完整收录《济南育英集团 2026级七上英语 Unit 3 单元测试》笔试全部 66 题（第21–86题，满分 120 分）：阅读理解 A-C（含 Q25 四幅校园四方布局选项图 + Q35 四幅篇章结构树图）、七选五、标题匹配、Q46–50 校园俯视地图补全对话、印度移动“教室巴士”完形、15 道音标与词汇语法填空、5 道连词组句、5 幅 1:1 全彩情境运用图及“云访英国 Tonbridge School”英文演讲稿高分范文！",
+  summary: "完整收录《济南育英集团 2026级七上英语 Unit 3 单元测试》笔试全部 66 题（第21–86题，满分 120 分）：阅读理解 A-C（含 Q25 四幅校园布局图 + Q35 四幅篇章结构图）、七选五、标题匹配、Q46–50 校园俯视地图补全对话、印度移动“教室巴士”完形、15 道音标与词汇语法填空、5 道连词组句、5 幅 1:1 高清情境运用图及“云访英国 Tonbridge School”英文演讲稿高分范文！",
   sections: [
     {
       id: "yy7u3-read-a",
@@ -84,10 +84,10 @@ window.JINAN_PAPERS.push({
           num: 25,
           stem: "Which of the following may be Alan's school?",
           options: [
-            { key: "A", text: "A", visual: "en7-yy-u3-q25-a" },
-            { key: "B", text: "B", visual: "en7-yy-u3-q25-b" },
-            { key: "C", text: "C", visual: "en7-yy-u3-q25-c" },
-            { key: "D", text: "D", visual: "en7-yy-u3-q25-d" }
+            { key: "A", text: "", visual: "en7-yy-u3-q25-a" },
+            { key: "B", text: "", visual: "en7-yy-u3-q25-b" },
+            { key: "C", text: "", visual: "en7-yy-u3-q25-c" },
+            { key: "D", text: "", visual: "en7-yy-u3-q25-d" }
           ],
           answer: "A",
           analysis: "第二段列出 Alan 学校的四处建筑：a library、a music room、three computer rooms、a gym。图 A 四边设施与原文 100% 匹配，B/C/D 均出现未提及的美术室、餐厅或大礼堂。选 A。",
@@ -196,10 +196,10 @@ window.JINAN_PAPERS.push({
           num: 35,
           stem: "Which of the following best shows the structure of the passage?",
           options: [
-            { key: "A", text: "A", visual: "en7-yy-u3-q35-a" },
-            { key: "B", text: "B", visual: "en7-yy-u3-q35-b" },
-            { key: "C", text: "C", visual: "en7-yy-u3-q35-c" },
-            { key: "D", text: "D", visual: "en7-yy-u3-q35-d" }
+            { key: "A", text: "", visual: "en7-yy-u3-q35-a" },
+            { key: "B", text: "", visual: "en7-yy-u3-q35-b" },
+            { key: "C", text: "", visual: "en7-yy-u3-q35-c" },
+            { key: "D", text: "", visual: "en7-yy-u3-q35-d" }
           ],
           answer: "B",
           analysis: "第①段总起引出“找线上学习伙伴”；第②段（益处）和第③段（如何选找伙伴）为并列分述；第④段以“In short”总括收尾。全篇呈“总—分—总（① → ②③ → ④）”菱形结构，对应图 B。选 B。",

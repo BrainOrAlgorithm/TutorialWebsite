@@ -77,16 +77,16 @@ window.JINAN_PAPERS.push({
           id: "13",
           stem: "The map of the Animal House is ________.",
           options: [
-            { key: "A", text: "右下入口进熊猫园，右上大象与海豚", visual: "g7-lc25-q13-a" },
-            { key: "B", text: "右下入口进海豚馆，左下大象，右上狮子与熊猫", visual: "g7-lc25-q13-b" },
-            { key: "C", text: "右下入口同时含狮园与象园，左下海豚", visual: "g7-lc25-q13-c" },
-            { key: "D", text: "右下入口首入狮园，上方大象园紧邻海豚馆，对面左下为熊猫园", visual: "g7-lc25-q13-d" }
+            { key: "A", text: "入口狮园→大象园，上方熊猫园，隔路左侧海豚馆", visual: "g7-lc25-q13-a" },
+            { key: "B", text: "入口狮园→海豚馆，上方大象园，隔路左侧熊猫园", visual: "g7-lc25-q13-b" },
+            { key: "C", text: "入口狮园→熊猫园，上方大象园，隔路左侧海豚馆", visual: "g7-lc25-q13-c" },
+            { key: "D", text: "入口狮园→大象园，上方紧邻海豚馆，隔路对面左侧熊猫园", visual: "g7-lc25-q13-d" }
           ],
           answer: "D",
           score: 2,
           knowledgePoint: "图文方位推理 · 园区地图匹配",
-          analysis: "紧扣第二段三大方位铁律：① 入口箭头（右下角 `⇦`）首先进入 **Lion Park**（右下区）；② **Elephant Park** 紧邻 **Dolphin World**（上方同侧相邻）；③ **Panda Park** 位于 **Dolphin World** 对面（隔横向主路相对，在左下方）。四幅地图中唯有图 D 完全吻合！官方答案：D。",
-          handout: { core: "三步定位地图法：入口先遇 Lion → 上排 Elephant 紧邻 Dolphin → 隔路对面 Panda → 锁定 D。", trap: "务必看清右下角入口白色箭头 `⇦` 方向！", vocab: ["next to 紧邻", "across from 隔路相对"] }
+          analysis: "紧扣第二段三大方位铁律：① 从右下入口箭头 `⇦` 先入 **Lion Park**（右下）；② 接着向前是 **Elephant Park**（下排中间）；③ **Dolphin World** 紧邻 **Elephant Park**（上方紧挨）；④ **Panda Park** 位于 **Dolphin World** 隔路对面（纵路左侧）。对照原卷四幅地图，唯有图 D 完全吻合！官方答案：D。",
+          handout: { core: "三步定位地图法：入口先遇 Lion → 紧接 Elephant → 上方紧邻 Dolphin → 隔纵路对面左侧 Panda → 锁定 D。", trap: "A/B/C/D 入口处都是 Lion，关键区别在于 Elephant/Dolphin 紧邻关系及对面 Panda 位置！", vocab: ["next to 紧邻", "across from 隔路相对"] }
         },
         { id: "14", stem: "The underlined word \"They\" in Paragraph 3 refers to (指代) \"________\".", options: [{ key: "A", text: "the animals" }, { key: "B", text: "the rules" }, { key: "C", text: "the visitors" }, { key: "D", text: "the pandas" }], answer: "B", score: 2, knowledgePoint: "代词指代题", analysis: "前句提醒“please read the rules first.”，紧接“They are on the whiteboard.”，白板上写着的正是游园守则（the rules）。官方答案：B。", handout: { core: "read the rules → They (the rules) are on the whiteboard。", trap: "无。", vocab: ["whiteboard 白板"] } },
         { id: "15", stem: "What can we learn about the rules?", options: [{ key: "A", text: "Taking our pets is OK." }, { key: "B", text: "Don't go to see dangerous animals." }, { key: "C", text: "We can not feed the animals." }, { key: "D", text: "We need to read the rules after visiting." }], answer: "C", score: 2, knowledgePoint: "细节同义转换", analysis: "守则第一条“Please don't give food to the animals.”等同于 We can not feed the animals（不能投喂动物）。A 禁止带宠物；B 原文是远离而非不看；D 应在游览前（Before visiting）阅读。官方答案：C。", handout: { core: "don't give food to = can not feed。", trap: "无。", vocab: ["dangerous 危险的"] } }

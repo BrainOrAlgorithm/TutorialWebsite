@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   tags: ["2026.11", "历下区", "七上期中", "动物拟人化", "百家姓", "全彩配图"],
-  sourceNote: "原卷《七年级英语学情调研（2026.11）》共8页，满分150分（含听力30分）；本在线版完整收录笔试全部120分真题，情景运用5幅图及作文《李华》思维导图均按原卷1:1全彩护眼精绘还原。",
+  sourceNote: "原卷《七年级英语学情调研（2026.11）》共8页，满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（Q21–Q81），阅读 A 活动海报、情景运用 5 幅原图及作文《李华》思维导图均按原卷 1:1 超清还原。",
   sections: [
     {
       id: "sec-read-a",
@@ -26,6 +26,7 @@ window.JINAN_PAPERS.push({
       subtitle: "共5小题，每小题2分，满分10分",
       type: "mcq",
       passageTitle: "A · City Park Activity Centre",
+      passageVisual: "g7-lx-citypark",
       passage: [
         "Come and enjoy sports, make new friends and relax yourself! We have many kinds of activities for you in our centre!",
         "• Activities: basketball, football, baseball, swimming, climbing\n• Places: sports hall, climbing wall, swimming pool, baseball field, football ground\n• Time: Tuesday to Sunday (from 9:00 a.m. to 5:30 p.m.)\n• Prices: children under 8: free ｜ aged 8 to 60: ¥20 / person ｜ aged over 60: ¥10 / person",
@@ -493,7 +494,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情景运用（5幅1:1全彩看图写话）",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1全彩看图写话）",
       subtitle: "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       type: "fill",
       questions: [

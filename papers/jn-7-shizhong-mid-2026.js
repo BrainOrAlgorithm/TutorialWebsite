@@ -56,10 +56,10 @@ window.JINAN_PAPERS.push({
           id: "27",
           stem: "27. What do the parents do first after lunch?",
           options: [
-            { key: "A", text: "围坐会议桌与老师交流", visual: "g7-sz-q27-a" },
-            { key: "B", text: "在教室随堂听课", visual: "g7-sz-q27-b" },
-            { key: "C", text: "在操场亲子跑步比赛", visual: "g7-sz-q27-c" },
-            { key: "D", text: "在食堂一起吃午饭", visual: "g7-sz-q27-d" }
+            { key: "A", text: "", visual: "g7-sz-q27-a" },
+            { key: "B", text: "", visual: "g7-sz-q27-b" },
+            { key: "C", text: "", visual: "g7-sz-q27-c" },
+            { key: "D", text: "", visual: "g7-sz-q27-d" }
           ],
           answer: "A",
           score: 2,
@@ -149,10 +149,10 @@ window.JINAN_PAPERS.push({
           id: "31",
           stem: "31. What does the writer think of the egg tart?",
           options: [
-            { key: "A", text: "皱眉举牌 NO（坚决反对）", visual: "g7-sz-q31-a" },
-            { key: "B", text: "开心竖起大拇指（全力点赞）", visual: "g7-sz-q31-b" },
-            { key: "C", text: "手托平衡天平（客观辩证看两面）", visual: "g7-sz-q31-c" },
-            { key: "D", text: "摊手耸肩（困惑拿不准）", visual: "g7-sz-q31-d" }
+            { key: "A", text: "", visual: "g7-sz-q31-a" },
+            { key: "B", text: "", visual: "g7-sz-q31-b" },
+            { key: "C", text: "", visual: "g7-sz-q31-c" },
+            { key: "D", text: "", visual: "g7-sz-q31-d" }
           ],
           answer: "C",
           score: 2,
@@ -172,6 +172,7 @@ window.JINAN_PAPERS.push({
       subtitle: "共4小题，每小题2分，满分8分",
       type: "mcq",
       passageTitle: "C · Family Questionnaire",
+      passageVisual: "g7-sz-questionnaire",
       passage: [
         "【Family Questionnaire (问卷)】",
         "• What are you?\nMr White: A policeman.　|　Mrs White: A math teacher.　|　Peter: A middle school student.　|　Annie: A primary school student.",
@@ -277,10 +278,10 @@ window.JINAN_PAPERS.push({
           id: "36",
           stem: "36. Which one should students take away from the lockers?",
           options: [
-            { key: "A", text: "一排课本与笔记本", visual: "g7-sz-q36-a" },
-            { key: "B", text: "爱心短袖T恤", visual: "g7-sz-q36-b" },
-            { key: "C", text: "多层蔬菜三明治", visual: "g7-sz-q36-c" },
-            { key: "D", text: "双肩书包", visual: "g7-sz-q36-d" }
+            { key: "A", text: "", visual: "g7-sz-q36-a" },
+            { key: "B", text: "", visual: "g7-sz-q36-b" },
+            { key: "C", text: "", visual: "g7-sz-q36-c" },
+            { key: "D", text: "", visual: "g7-sz-q36-d" }
           ],
           answer: "C",
           score: 2,
@@ -467,14 +468,14 @@ window.JINAN_PAPERS.push({
       passageTitle: "图文匹配 · 校园生活与中华文化",
       passageVisual: "g7-sz-match5",
       passage: [
-        "请仔细观察上方五幅彩色配图（A 校园运动场跑道与足球场　|　B 少年演奏中国传统乐器二胡　|　C 敞开的文具盒与铅笔直尺橡皮　|　D 餐厅里的北京烤鸭美食　|　E 三代同堂家谱树），将图片代号 A—E 与第 46—50 题的句子一一匹配。"
+        "请观察下列图片 A—E，并将图片与第 46—50 题对应的句子（描述）进行匹配。"
       ],
       sharedOptions: [
-        { key: "A", text: "图 A · 校园运动场（跑道与绿茵球场）" },
-        { key: "B", text: "图 B · 拉二胡（中国传统弦乐器）" },
-        { key: "C", text: "图 C · 敞开的文具盒（铅笔、钢笔、直尺、橡皮）" },
-        { key: "D", text: "图 D · 北京烤鸭（餐厅中餐美食）" },
-        { key: "E", text: "图 E · 多代同堂家谱树（Family Tree）" }
+        { key: "A", text: "图片 A" },
+        { key: "B", text: "图片 B" },
+        { key: "C", text: "图片 C" },
+        { key: "D", text: "图片 D" },
+        { key: "E", text: "图片 E" }
       ],
       questions: [
         {
@@ -883,7 +884,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "第四部分 写作 · 第一节 情景运用",
+      title: "第四部分 写作 · 第一节 情境运用",
       subtitle: "共5小题，每小题2分，满分10分（根据所提供的图片，用一个完整的句子提问或应答）",
       type: "sentence",
       questions: [

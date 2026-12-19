@@ -36,9 +36,9 @@ window.JINAN_PAPERS.push({
         {
           num: 22,
           stem: "Where should the pads be put on the patient?",
-          options: ["A. 图示 A（患者右上胸+左下胸）", "B. 图示 B（均在患者右侧）", "C. 图示 C（均在患者左侧）", "D. 图示 D（患者左上胸+右下胸）"],
-          answer: "A",
-          analysis: "文中说明：Place one pad onto the upper-right chest. Place the other onto the lower-left chest. 注意医学图示中患者面向读者，因此患者的右上胸对应读者视角的左上侧，左下胸对应读者视角的右下侧，对应图 A！",
+          options: ["A. 图示 A（均在患者右侧）", "B. 图示 B（均在患者下胸）", "C. 图示 C（均在患者左侧）", "D. 图示 D（患者右上胸+左下胸）"],
+          answer: "D",
+          analysis: "文中说明：Place one pad onto the upper-right chest. Place the other onto the lower-left chest. 注意医学图示中患者面向读者，因此患者的右上胸对应读者视角的左上侧，左下胸对应读者视角的右下侧，对应图 D！",
           keyPoint: "图文转换题：方位词 upper-right / lower-left 与医学视角左右镜像对应"
         },
         {

@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   tags: ["2026.11", "高新区", "九上期中", "种菜基因", "黄旭华", "全彩配图", "名师精讲"],
-  sourceNote: "原卷《2026-2027学年第一学期九年级英语参考样题（高新区26.11期中）》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题，情景运用5幅插图与篇章结构图均按原卷1:1全彩护眼精绘还原。",
+  sourceNote: "原卷《2026-2027学年第一学期九年级英语参考样题（高新区26.11期中）》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（21–81题），全卷9幅配图（篇章结构图4幅+情景运用5幅）均按原卷1:1超清无损精校还原。",
   sections: [
     {
       id: "sec-read-a",
@@ -304,10 +304,10 @@ window.JINAN_PAPERS.push({
           id: "33",
           stem: "33. Which is the right structure (结构) of the passage? (①=Paragraph 1  ②=Paragraph 2,...)",
           options: [
-            { key: "A", text: "①②③④ 汇入 ⑤（分—总）", visual: "g9-gx-q33-a" },
-            { key: "B", text: "① 引出 ②③④⑤（总—分）", visual: "g9-gx-q33-b" },
-            { key: "C", text: "①② / ③④ 汇入 ⑤", visual: "g9-gx-q33-c" },
-            { key: "D", text: "① 引出 ②③④ 并汇入 ⑤（总—分—总）", visual: "g9-gx-q33-d" }
+            { key: "A", text: "", visual: "g9-gx-q33-a" },
+            { key: "B", text: "", visual: "g9-gx-q33-b" },
+            { key: "C", text: "", visual: "g9-gx-q33-c" },
+            { key: "D", text: "", visual: "g9-gx-q33-d" }
           ],
           answer: "D",
           score: 2,
@@ -985,7 +985,7 @@ window.JINAN_PAPERS.push({
     {
       id: "sec-grammar",
       title: "VI. 阅读填空（中国核潜艇之父——黄旭华院士）",
-      subtitle: "共10小题，每小题1.5分，满分15分（在空白处填入1个适当的单词或括号内单词的正确形式）",
+      subtitle: "共10小题，每小题1.5分，满分15分（在空白处填入1个适当的单词或括号内单词的适当形式）",
       type: "fill",
       passageTitle: "Huang Xuhua: Pioneer of China's First Nuclear Submarine",
       passage: [

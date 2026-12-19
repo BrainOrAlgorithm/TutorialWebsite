@@ -17,8 +17,8 @@ window.JINAN_PAPERS.push({
   examType: "名校期中卷",
   totalScore: 114,
   duration: 95,
-  tags: ["2026.10", "育英集团", "七上期中", "未来教室", "音标词汇", "全彩配图"],
-  sourceNote: "原卷《济南育英集团 2026级初一英语组 期中作业卷（三）》共8页（含听力30分）；原卷标题匹配选项印刷时误将 B 标为 D（本版已勘误为规范 A–E），且词汇语法填空原卷跳过第68题号（实有61–67、69–75共14题），本版忠实保留原题号，笔试合计114分，全套插图1:1全彩精绘还原。",
+  tags: ["2026.10", "育英集团", "七上期中", "未来教室", "音标词汇", "超清原图"],
+  sourceNote: "原卷《济南育英集团 2026级初一英语组 期中作业卷（三）》共8页（含听力30分）；原卷标题匹配选项印刷时误将 B 标为 D（本版已勘误为规范 A–E），且词汇语法填空原卷跳过第68题号（实有61–67、69–75共14题），本版忠实保留原题号，笔试合计114分，全套插图1:1超清还原。",
   sections: [
     {
       id: "sec-read-a",
@@ -221,7 +221,7 @@ window.JINAN_PAPERS.push({
           stem: "76. A: What do you have in your pencil box?\nB: ____________________________.",
           visual: "g7-yy3-q76",
           answer: "I have two pencils and an eraser in my pencil box.",
-          accept: ["I have two pencils and an eraser in my pencil box.", "I have two pencils and an eraser.", "I have two pens and an eraser in my pencil box.", "I have two pens and an eraser."],
+          accept: ["I have two pencils and an eraser in my pencil box.", "I have two pencils and an eraser.", "I have three pencils and an eraser in my pencil box.", "I have three pencils and an eraser.", "I have two pens and an eraser in my pencil box.", "I have two pens and an eraser.", "I have some pencils and an eraser in my pencil box.", "I have some pencils and an eraser."],
           score: 2,
           knowledgePoint: "情景运用 · 精准计数 + 元音冠词 an",
           analysis: "拉链笔袋里清晰可见 2 支铅笔（two pencils）和 1 块橡皮（an eraser），注意 pencils 复数以及 eraser 前须用不定冠词 an。",
@@ -281,7 +281,7 @@ window.JINAN_PAPERS.push({
       questions: [
         {
           id: "81",
-          stem: "假设你是李华。你校即将举办“国际友好校园开放日”(International School Open Day)，你被安排担任英国访校学生 Peter 的校园向导 (student guide)。Peter 在来信中说，他十分期待这次参观，也想提前了解你在济南的校园生活——包括你自己、你的家人和你的学校。\n\n【内容要点】\n1. 以向导身份做简要自我介绍（姓名、年龄、家乡、班级）；\n2. 介绍学校的主要场所（如图书馆、操场、教学楼等）；\n3. 介绍家庭成员及父母（性格、爱好）；\n4. 表达对他的欢迎之意与期待见面之情。\n\n【注意】1. 词数 80–100（开头结尾已给出，不计入词数）；2. 可适当增加细节，以使行文连贯；3. 不得出现真实姓名和校名。\n\nDear Peter,\n    I'm glad to be your student guide on our School Open Day. ______________\n    _____________________________________________________________________\n    __________________________ I'll be happy to show you around when you arrive!\n                                                                    Yours,\n                                                                    Li Hua",
+          stem: "假设你是李华。你校即将举办“国际友好校园开放日”(International School Open Day)，你被安排担任英国访校学生 Peter 的校园向导 (student guide)。Peter 在来信中说，他十分期待这次参观，也想提前了解你在济南的校园生活——包括你自己、你的家人和你的学校。\n请你以邮件的形式，给 Peter 写一段介绍：先以向导身份做简单的自我介绍，再带他“云参观”你的学校，并自然地聊一聊你的家人。\n\n【内容要点】\n1. 以向导身份做简要自我介绍（姓名、年龄、家乡、班级）；\n2. 介绍学校的主要场所（如图书馆、操场、教学楼等）；\n3. 介绍家庭成员及父母（性格、爱好）；\n4. 表达对他的欢迎之意与期待见面之情。\n\n【注意】1. 词数 80–100（开头结尾已给出，不计入词数）；2. 可适当增加细节，以使行文连贯；3. 不得出现真实姓名和校名。\n\nDear Peter,\n    I'm glad to be your student guide on our School Open Day. ______________\n    _____________________________________________________________________\n    __________________________ I'll be happy to show you around when you arrive!\n                                                                    Yours,\n                                                                    Li Hua",
           score: 25,
           knowledgePoint: "应用文写作 · 综合自我介绍+校园导览+家庭介绍邮件",
           sampleAnswer: "Dear Peter,\n    I'm glad to be your student guide on our School Open Day. Let me introduce myself first. I'm Li Hua, a 13-year-old student from Jinan, and I'm in Class 1, Grade 7.\n    Our school is modern and beautiful. The tall teaching building is in the middle of the campus. On the left is our quiet library full of great books, and on the right is a large sports field where we raise the flag and play basketball.\n    I also have a warm family of three. My father is funny and loves playing Chinese chess, while my mother is kind and enjoys cooking delicious food. Warmly welcome to Jinan, and I'm really looking forward to meeting you soon! I'll be happy to show you around when you arrive!\n                                                                    Yours,\n                                                                    Li Hua",

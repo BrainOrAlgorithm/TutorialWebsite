@@ -13,7 +13,7 @@ window.EXAM_PAPERS.push({
   sourceNote: "2025～2026学年度第一学期期中质量检测 七年级英语（2025.11）· 槐荫区（含官方参考答案及逐题解析）",
   sections: [
     {
-      name: "第一部分 听力（略，保留题干选项供自测）",
+      name: "第一部分 听力（原卷 PDF 未附听力音频及听力答案，保留题干选项供自测）",
       questions: [
         { num: "1", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. UN", "B. VR", "C. UK"] },
         { num: "2", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. 10086", "B. 10010", "C. 12306"] },
@@ -147,11 +147,11 @@ window.EXAM_PAPERS.push({
     {
       name: "第五部分 写作（共两节，满分35分）",
       questions: [
-        { num: "53", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q53", text: "A: What’s this?\nB: ________________________.", answer: "It’s a piano" },
-        { num: "54", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q54", text: "A: ________________________?\nB: I like Beijing roast duck best.", answer: "What’s your favorite food" },
-        { num: "55", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q55", text: "A: ________________________?\nB: Yes, he does.", answer: "Does the boy like playing chess" },
-        { num: "56", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q56", text: "A: ________________________?\nB: At the back of the classroom.", answer: "Where is the locker" },
-        { num: "57", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q57", text: "A: What do students do to start the day?\nB: ________________________.", answer: "They do morning exercises" },
+        { num: "53", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q53", text: "A: What’s this?\nB: ________________________.", answer: "It's a piano.|It is a piano.|It’s a piano." },
+        { num: "54", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q54", text: "A: ________________________?\nB: I like Beijing roast duck best.", answer: "What's your favorite food?|What is your favorite food?|What's your favourite food?|What is your favourite food?" },
+        { num: "55", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q55", text: "A: ________________________?\nB: Yes, he does.", answer: "Does the boy like playing chess?|Does he like playing chess?" },
+        { num: "56", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q56", text: "A: ________________________?\nB: At the back of the classroom.", answer: "Where is the locker?|Where's the locker?" },
+        { num: "57", type: "fill", score: 2, illustration: "eng7a_hy_mid_2025_q57", text: "A: What do students do to start the day?\nB: ________________________.", answer: "They do morning exercises." },
         {
           num: "58", type: "essay", score: 25,
           text: "假定你是李华，你所在学校和英国 Green School 是国际友好交流学校，你的结对伙伴 Judy 想了解你和你的学校。请你写一篇短文向她介绍。内容包括：\n1. 个人情况：年龄、外貌、性格、爱好等；\n2. 学校概况：大小、环境、建筑、位置等。\n注意：词数 80 左右，开头结尾已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",

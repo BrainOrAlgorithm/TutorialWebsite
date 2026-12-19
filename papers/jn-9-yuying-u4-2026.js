@@ -17,8 +17,8 @@ window.JINAN_PAPERS.push({
   examType: "名校单元测",
   totalScore: 120,
   duration: 100,
-  tags: ["2026.10", "育英中学", "市中区", "九上U4", "记忆与成长", "全彩配图", "名师精讲"],
-  sourceNote: "原卷《济南育英中学九年级上册英语 U4 单元检测》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题，情景运用5幅连环画（含 kitchen/chicken 易混词记忆场景）均按原卷1:1全彩护眼精绘还原。",
+  tags: ["2026.10", "育英中学", "市中区", "九上U4", "记忆与成长", "1:1原卷超清图", "名师精讲"],
+  sourceNote: "原卷《济南育英中学九年级上册英语 U4 单元检测》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（21–81题），情景运用5幅配图均按原卷 1:1 高清无损精裁还原。",
   sections: [
     {
       id: "sec-read-a",
@@ -1137,7 +1137,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "VII. 书面表达 · 第一节 情景运用",
+      title: "VII. 书面表达 · 第一节 情境运用",
       subtitle: "共5小题，每小题2分，满分10分（根据所提供的图片，用一个完整的句子提问或应答）",
       type: "sentence",
       questions: [
@@ -1260,7 +1260,7 @@ window.JINAN_PAPERS.push({
       questions: [
         {
           id: "81",
-          stem: "很多同学在学习中会遇到记忆方面的困扰。校英文报正在举办征文活动，请你以 My Ways to Improve Memory 为题投稿。\n内容要点包括：\n1. 自身曾面临的记忆困境；\n2. 提升记忆力的个人实践方法（至少两种）；\n3. 呼吁大家开发大脑潜能。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名和校名。",
+          stem: "很多同学在学习中会遇到记忆方面的困扰。校英文报正在举办征文活动，请你以 My Ways to Improve Memory 为题投稿。\n内容要点包括：\n1. 自身曾面临的记忆困境；\n2. 提升记忆力的个人实践方法（至少两种）；\n3. 呼吁大家开发大脑潜能。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名、校名。",
           answer: "My Ways to Improve Memory\n\nLike many students, I used to struggle with a poor memory. I often forgot English words and historical dates right before exams, which made me really anxious.\n\nFortunately, I have found two practical methods that work wonders for me. First, I connect new information with vivid stories or mind maps. Turning boring facts into colorful pictures makes them much easier to recall. Second, I review what I have learned regularly—especially for ten minutes before bed—and make sure I get 8 hours of quality sleep every night, as rest helps our brains organize memories.\n\nOur brains have amazing potential! Let's try smart memory strategies and unlock our brain power together!",
           score: 25,
           knowledgePoint: "问题解决类说明文 · 记忆力提升方法",

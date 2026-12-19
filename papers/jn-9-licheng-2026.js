@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 130,
   duration: 100,
   tags: ["2026.11", "历城区", "九上期中", "背篓少年王发", "呼麦哪吒2", "汉译英", "全彩配图"],
-  sourceNote: "原卷《2026—2027学年第一学期期中质量检测九年级英语试题（历城区26.11）》满分150分（含听力20分）；本在线版完整收录笔试全部130分真题（阅读A/B/C/D、七选五、补全对话、完形填空、阅读填空、汉译英10句及作文），原卷论坛图、couch potato四选项图及王发背篓插图均1:1全彩护眼还原。",
+  sourceNote: "原卷《2026—2027学年第一学期期中质量检测九年级英语试题（历城区26.11）》满分150分（含听力20分）；本在线版完整收录笔试全部130分真题（阅读A/B/C/D、七选五、补全对话、完形填空、阅读填空、汉译英10句及作文），原卷论坛图、couch potato四选项图及王发背篓插图均已1:1超清还原（原卷来源：）。",
   sections: [
     {
       id: "sec-read-a",
@@ -26,6 +26,7 @@ window.JINAN_PAPERS.push({
       subtitle: "共5小题，每小题2分，满分10分",
       type: "mcq",
       passageTitle: "A · How Do You Balance Your Busy Day?",
+      passageVisual: "g9-lc-forum",
       passage: [
         "【Online Discussion】How Do You Balance Your Busy Day?\nDo you always feel like there aren't enough hours in a day? Homework, hobbies, family time... How do you guys balance everything? Please share your tips!",
         "【Tom, 14 · 1 hour ago】Actually, I don't plan much. I just do one thing at a time. But I have learned to say \"no\" to things that waste time, like watching videos online. My rule is: finish the most difficult task first. The rest feels easier.",
@@ -76,10 +77,10 @@ window.JINAN_PAPERS.push({
           id: "23",
           stem: "23. Which of the following pictures shows a \"couch potato\"?",
           options: [
-            { key: "A", text: "卡通土豆瘫在沙发上手拿遥控器", visual: "g9-lc-q23-a" },
-            { key: "B", text: "躺在床上盖被睡觉（ZZZ）", visual: "g9-lc-q23-b" },
-            { key: "C", text: "伏在书桌前托腮发呆", visual: "g9-lc-q23-c" },
-            { key: "D", text: "深夜台灯下伏案学习", visual: "g9-lc-q23-d" }
+            { key: "A", text: "", visual: "g9-lc-q23-a" },
+            { key: "B", text: "", visual: "g9-lc-q23-b" },
+            { key: "C", text: "", visual: "g9-lc-q23-c" },
+            { key: "D", text: "", visual: "g9-lc-q23-d" }
           ],
           answer: "A",
           score: 2,

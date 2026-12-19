@@ -1,39 +1,115 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-7-math-b-huaiyin-fin-2026",
-  title: "2025～2026学年度第二学期济南市槐荫区七年级数学期末质量检测真题卷",
-  shortTitle: "2026.6槐荫七下数学期末",
+  title: "2026年6月济南市槐荫区七年级（下）期末数学质量检测真题卷",
+  shortTitle: "2026槐荫七下数学期末",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "七年级",
-  term: "期末",
+  term: "下学期期末",
   subject: "数学",
   year: "2026",
   schoolYear: "2025-2026学年",
   district: "槐荫区",
   sourceOrg: "济南市槐荫区教育教学研究中心",
-  examDate: "2026年6月26日",
-  examType: "七年级下学期期末质量检测",
+  examDate: "2026年6月",
+  examType: "七年级下册期末质量检测",
   totalScore: 150,
   examTime: "120 分钟",
-  tags: ["2026期末", "槐荫区", "七年级数学", "矢量配图", "原卷"],
-  summary: "完整收录2026年6月26日济南市槐荫区七年级下学期期末质量检测数学试题（共8页，10道选择+6道填空+10道解答，满分150分），含1:1矢量配图。",
+  tags: ["2026期末", "槐荫区", "七年级下册数学", "1:1原卷超清配图", "全卷精解"],
+  summary: "完整收录2025-2026学年度第二学期济南市槐荫区七年级数学期末质量检测原卷全卷（共8页，10道选择+6道填空+10道解答，满分150分），补齐20幅1:1原卷超清配图及逐题独立验算精解。",
   sections: [
     {
       id: "sec-mcq",
       title: "一、选择题（本大题共10个小题，每小题4分，共40分）",
       type: "mcq",
       questions: [
-        { num: 1, score: 4, stem: "下列马年剪纸图案中，是轴对称图形的是（  ）", options: ["A. 单马向左", "B. 大小双马", "C. 双马对称", "D. 菱形框单马"], answerPending: true },
-        { num: 2, score: 4, stem: "若 ∠A=60°，则 ∠A 的补角的大小是（  ）", options: ["A. 30°", "B. 40°", "C. 100°", "D. 120°"], answerPending: true },
-        { num: 3, score: 4, stem: "某校开展安全知识竞赛，某班 6 名同学的得分如下：88，82，94，88，86，92，则这组数据的众数是（  ）", options: ["A. 82", "B. 88", "C. 92", "D. 94"], answerPending: true },
-        { num: 4, score: 4, stem: "电瓶车电池的最佳使用温度是 25℃ 左右，随着温度降低，化学物质活性降低导致电池不耐用。在这个变化过程中，自变量是（  ）", options: ["A. 温度", "B. 化学物质", "C. 电池", "D. 电瓶车"], answerPending: true },
-        { num: 5, score: 4, visual: "math7b-hy26-q5", stem: "如图，直线 l₁ // l₂，点 A 在直线 l₂ 上，∠BAC=90°，若 ∠1=35°，那么 ∠2 的度数是（  ）", options: ["A. 45°", "B. 50°", "C. 55°", "D. 60°"], answerPending: true },
-        { num: 6, score: 4, stem: "若一个三角形的两条边长度分别为 2 和 5，则它的第三边边长可能为（  ）", options: ["A. 2", "B. 5", "C. 7", "D. 8"], answerPending: true },
-        { num: 7, score: 4, visual: "math7b-hy26-q7", stem: "如图，若 △ABC 与 △A₁B₁C₁ 关于直线 MN 对称，BB₁ 交 MN 于点 O，则下列说法中不正确的是（  ）", options: ["A. BO=B₁O", "B. AB // A₁B₁", "C. AA₁⊥MN", "D. ∠ABC=∠A₁B₁C₁"], answerPending: true },
-        { num: 8, score: 4, visual: "math7b-hy26-q8", stem: "如图，在 △ABC 中，∠ABC=60°，BD 是 ∠ABC 的平分线，DE 垂直平分 BC，E 为垂足，则 ∠C 的度数为（  ）", options: ["A. 30°", "B. 40°", "C. 45°", "D. 50°"], answerPending: true },
-        { num: 9, score: 4, visual: "math7b-hy26-q9", stem: "一游泳池长为 90 米，甲、乙二人分别在相对两边同时朝另一边游泳，甲速度 3 米/秒，乙速度 2 米/秒，不计转向时间，从开始起到 3 分钟止，他们相遇的次数为（  ）", options: ["A. 2", "B. 3", "C. 4", "D. 5"], answerPending: true },
-        { num: 10, score: 4, visual: "math7b-hy26-q10", stem: "如图，∠ACB=90°，AC=BC，AD⊥CE，BE⊥CE，垂足分别为 D、E。①BE // AD；②△ADC ≌ △CEB；③DE=AD-BE；④若 ∠BCE=20°，则 ∠BAD=30°；⑤取 AB 中点 O，连接 OD，OE，则 △ODE 为等腰直角三角形。正确的个数是（  ）", options: ["A. 2个", "B. 3个", "C. 4个", "D. 5个"], answerPending: true }
+        {
+          num: 1,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q1",
+          stem: "下列马年剪纸图案中，是轴对称图形的是",
+          options: ["A. 见原卷图 A", "B. 见原卷图 B", "C. 见原卷图 C", "D. 见原卷图 D"],
+          answer: "C",
+          explanation: "把图形沿某条直线折叠后，直线两旁的部分能够完全重合的图形叫做轴对称图形。选项 A、B、D 中骏马均朝向一侧，找不到对称轴；选项 C 为两匹骏马沿竖直中线左右对称，是轴对称图形。故选 C。"
+        },
+        {
+          num: 2,
+          score: 4,
+          stem: "若 ∠A = 60°，则 ∠A 的补角的大小是",
+          options: ["A. 30°", "B. 40°", "C. 100°", "D. 120°"],
+          answer: "D",
+          explanation: "互为补角的两角之和为 180°，因此 ∠A 的补角为 180° - 60° = 120°。故选 D。"
+        },
+        {
+          num: 3,
+          score: 4,
+          stem: "为了增强同学们的安全意识，某校开展安全知识竞赛，某班 6 名同学的得分（单位：分）如下：88，82，94，88，86，92，则这组数据的众数是",
+          options: ["A. 82", "B. 88", "C. 92", "D. 94"],
+          answer: "B",
+          explanation: "在这组数据中，88 出现了 2 次，其余数据均只出现 1 次，出现次数最多的数据是 88，故众数为 88。故选 B。"
+        },
+        {
+          num: 4,
+          score: 4,
+          stem: "电瓶车通常使用铅酸电池和锂电池，这两种电池的最佳使用温度都是 25 摄氏度左右。随着温度降低，电池中的化学物质活性降低，从而导致电池不耐用。在这个变化过程中，自变量是",
+          options: ["A. 温度", "B. 化学物质", "C. 电池", "D. 电瓶车"],
+          answer: "A",
+          explanation: "随着温度的变化，电池中化学物质活性随之变化，因此温度是主动变化的量，即自变量。故选 A。"
+        },
+        {
+          num: 5,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q5",
+          stem: "如图，直线 l₁ ∥ l₂，点 A 在直线 l₂ 上，∠BAC = 90°，若 ∠1 = 35°，那么 ∠2 的度数是",
+          options: ["A. 45°", "B. 50°", "C. 55°", "D. 60°"],
+          answer: "C",
+          explanation: "因为 l₁ ∥ l₂，所以 AC 与 l₂ 右侧所夹的锐角等于 ∠1 的同位角，即 35°。又点 A 在直线 l₂ 上且 ∠BAC = 90°，故 ∠2 = 180° - 90° - 35° = 55°。故选 C。"
+        },
+        {
+          num: 6,
+          score: 4,
+          stem: "若一个三角形的两条边长度分别为 2 和 5，则它的第三边边长可能为",
+          options: ["A. 2", "B. 5", "C. 7", "D. 8"],
+          answer: "B",
+          explanation: "由三角形三边关系，第三边 c 满足 5 - 2 < c < 5 + 2，即 3 < c < 7，四个选项中只有 5 符合条件。故选 B。"
+        },
+        {
+          num: 7,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q7",
+          stem: "如图，若 △ABC 与 △A₁B₁C₁ 关于直线 MN 对称，BB₁ 交 MN 于点 O，则下列说法中不正确的是",
+          options: ["A. BO = B₁O", "B. AB ∥ A₁B₁", "C. AA₁ ⊥ MN", "D. ∠ABC = ∠A₁B₁C₁"],
+          answer: "B",
+          explanation: "由轴对称性质可知：对称轴 MN 垂直平分对应点连线，故 BO = B₁O、AA₁ ⊥ MN（A、C 正确）；成轴对称的两个三角形全等，对应角相等，故 ∠ABC = ∠A₁B₁C₁（D 正确）；对应线段 AB 与 A₁B₁ 所在直线关于 MN 对称，当不与 MN 平行时它们会相交于 MN 上一点，并不平行（B 不正确）。故选 B。"
+        },
+        {
+          num: 8,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q8",
+          stem: "如图，在 △ABC 中，∠ABC = 60°，BD 是 ∠ABC 的平分线，DE 垂直平分 BC，E 为垂足，则 ∠C 的度数为",
+          options: ["A. 30°", "B. 40°", "C. 45°", "D. 50°"],
+          answer: "A",
+          explanation: "因为 BD 平分 ∠ABC 且 ∠ABC = 60°，所以 ∠DBC = 30°。又因为 DE 垂直平分 BC，由线段垂直平分线性质得 DB = DC，故 ∠C = ∠DBC = 30°。故选 A。"
+        },
+        {
+          num: 9,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q9",
+          stem: "一游泳池长为 90 米，甲、乙二人分别在游泳池相对两边，同时朝另一边游泳，甲的速度是 3 米/秒，乙的速度是 2 米/秒，图中的实线和虚线分别为甲、乙与游泳池一边距离随时间的变化而变化的图象，若不计转向时间，则从开始起到 3 分钟止，他们相遇的次数为",
+          options: ["A. 2", "B. 3", "C. 4", "D. 5"],
+          answer: "D",
+          explanation: "3 分钟 = 180 秒。甲游一个单程需 90 ÷ 3 = 30 秒（图中实线，t = 0 时在 90 米处，在 30、60、90、120、150、180 秒到达两端）；乙游一个单程需 90 ÷ 2 = 45 秒（图中虚线，t = 0 时在 0 米处，在 45、90、135、180 秒到达两端）。两条折线在 (0, 180] 秒内共有 5 个交点，分别在 t = 18 秒、54 秒、90 秒（于 0 米池边迎面相遇）、126 秒、162 秒，共相遇 5 次。故选 D。"
+        },
+        {
+          num: 10,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q10",
+          stem: "如图，∠ACB = 90°，AC = BC，AD ⊥ CE，BE ⊥ CE，垂足分别为 D、E。\n① BE ∥ AD；\n② △ADC ≌ △CEB；\n③ DE = AD - BE；\n④ 若 ∠BCE = 20°，则 ∠BAD = 30°；\n⑤ 取 AB 中点 O，连接 OD，OE，则 △ODE 为等腰直角三角形。\n其中正确的个数是",
+          options: ["A. 2 个", "B. 3 个", "C. 4 个", "D. 5 个"],
+          answer: "C",
+          explanation: "① 因为 AD ⊥ CE 且 BE ⊥ CE，垂直于同一直线的两直线平行，故 BE ∥ AD（①正确）；\n② 因为 ∠ADC = ∠CEB = 90°，∠ACD = 90° - ∠BCE = ∠CBE，AC = BC，所以 △ADC ≌ △CEB（AAS）（②正确）；\n③ 由②得 CE = AD，CD = BE，结合图形点 D 在线段 CE 上，故 DE = CE - CD = AD - BE（③正确）；\n④ 在等腰直角 △ABC 中，∠BAC = 45°；若 ∠BCE = 20°，则 ∠CAD = ∠BCE = 20°，故 ∠BAD = ∠BAC - ∠CAD = 45° - 20° = 25° ≠ 30°（④错误）；\n⑤ 连接 OC，由等腰直角三角形性质得 OC = OA，∠OAC = ∠OCB = 45°，OC ⊥ AB。因为 ∠OAD = 45° - ∠CAD = 45° - ∠BCE = ∠OCE，且 AD = CE，所以 △OAD ≌ △OCE（SAS），得 OD = OE 且 ∠AOD = ∠COE，从而 ∠DOE = ∠DOC + ∠COE = ∠DOC + ∠AOD = ∠AOC = 90°，故 △ODE 为等腰直角三角形（⑤正确）。\n综上，①②③⑤共 4 个正确。故选 C。"
+        }
       ]
     },
     {
@@ -41,12 +117,53 @@ window.JINAN_PAPERS.push({
       title: "二、填空题（本大题共6个小题，每小题4分，共24分）",
       type: "blank",
       questions: [
-        { num: 11, score: 4, visual: "math7b-hy26-q11", stem: "如图，木雕蝴蝶左右两侧关于直线 l 对称，点 A 和点 D 为对称点，若 ∠A=70°，则 ∠D 的度数为 ________ 度。", answerPending: true },
-        { num: 12, score: 4, stem: "购买一套价值 15 元的生态瓶基础工具包，同时购买 x 个定价 6 元的玻璃瓶，付款总金额为 y 元，则 y 与 x 的关系式为 ________。", answerPending: true },
-        { num: 13, score: 4, visual: "math7b-hy26-q13", stem: "如图，将长方形纸片 ABCD 沿 EF 折叠，点 A、B 分别落在点 A₁、B₁ 处，若 ∠EFB₁=80°，则 ∠CFB₁ = ________ 度。", answerPending: true },
-        { num: 14, score: 4, visual: "math7b-hy26-q14", stem: "如图，在 △ABC 中，∠C=90°，AD 平分 ∠BAC，若 CD=2，AB=5，则 △ABD 的面积为 ________。", answerPending: true },
-        { num: 15, score: 4, visual: "math7b-hy26-q15", stem: "如图，在 △ABC 中，AD 为 BC 边上的中线，延长 AD 到 E 使 DE=AD，连接 BE。若 AB=5，AC=3，AD=2，则 △ABE 的周长为 ________。", answerPending: true },
-        { num: 16, score: 4, visual: "math7b-hy26-q16", stem: "如图，在 △ABC 中，AB 的垂直平分线 DE 交 BC 于 D，垂足为 E，M 为 DE 上任意一点，BA=3，AC=4，BC=6，则 AM+MC 的最小值为 ________。", answerPending: true }
+        {
+          num: 11,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q11",
+          stem: "木雕是中国传统民间工艺的重要分支，其历史可追溯至新石器时代。如图，这是工匠雕刻的木雕作品，蝴蝶的左右两侧关于直线 l 对称，点 A 和点 D 为对称点，点 B 和点 C 为对称点，若 ∠A = 70°，则 ∠D 的度数为__________度。",
+          answer: "70",
+          explanation: "成轴对称的两个图形全等，对应角相等，因此 ∠D = ∠A = 70°。"
+        },
+        {
+          num: 12,
+          score: 4,
+          stem: "在生物实践课的生态瓶搭建项目中，同学们需采购相应实验学具。购买一套价值 15 元的生态瓶基础工具包，同时购买若干个玻璃瓶，已知每个玻璃瓶定价为 6 元。设某小组购买 x 个玻璃瓶，付款总金额为 y 元，则 y 与 x 的关系式为__________。",
+          answer: "y = 6x + 15",
+          explanation: "付款总金额 = 玻璃瓶总价 + 基础工具包价格，即 y = 6x + 15。"
+        },
+        {
+          num: 13,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q13",
+          stem: "如图，将长方形纸片 ABCD 沿 EF 折叠，点 A、B 分别落在点 A₁、B₁ 处，若 ∠EFB₁ = 80°，则 ∠CFB₁ =__________度。",
+          answer: "20",
+          explanation: "由折叠性质可知 ∠EFB = ∠EFB₁ = 80°。因为点 C、F、B 在同一条直线上，所以 ∠CFB₁ = 180° - ∠EFB - ∠EFB₁ = 180° - 80° - 80° = 20°。"
+        },
+        {
+          num: 14,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q14",
+          stem: "如图，在 △ABC 中，∠C = 90°，AD 平分 ∠BAC，若 CD = 2，AB = 5，则 △ABD 的面积为__________。",
+          answer: "5",
+          explanation: "过点 D 作 DE ⊥ AB 于点 E。因为 AD 平分 ∠BAC 且 ∠C = 90°（即 DC ⊥ AC），由角平分线的性质得 DE = CD = 2。因此 S△ABD = (1/2) × AB × DE = (1/2) × 5 × 2 = 5。"
+        },
+        {
+          num: 15,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q15",
+          stem: "如图，在 △ABC 中，AD 为 BC 边上的中线，延长 AD 到点 E，使得 DE = AD，连接 BE。若 AB = 5，AC = 3，AD = 2，则 △ABE 的周长为__________。",
+          answer: "12",
+          explanation: "因为 AD 是中线，所以 BD = CD。又 DE = AD，∠BDE = ∠CDA（对顶角相等），故 △BDE ≌ △CDA（SAS），从而 BE = AC = 3。又 AE = AD + DE = 2 + 2 = 4，因此 △ABE 的周长为 AB + BE + AE = 5 + 3 + 4 = 12。"
+        },
+        {
+          num: 16,
+          score: 4,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q16",
+          stem: "如图，在 △ABC 中，AB 的垂直平分线 DE 交 BC 于点 D，垂足为 E，M 为 DE 上任意一点，BA = 3，AC = 4，BC = 6，则 AM + MC 的最小值为__________。",
+          answer: "6",
+          explanation: "连接 BM。因为 DE 垂直平分 AB，M 在 DE 上，所以 MA = MB，从而 AM + MC = BM + MC。根据两点之间线段最短，当点 M 与点 D 重合（即 B、M、C 三点共线）时，BM + MC 取得最小值 BC = 6。"
+        }
       ]
     },
     {
@@ -54,16 +171,85 @@ window.JINAN_PAPERS.push({
       title: "三、解答题（本大题共10个小题，共86分）",
       type: "blank",
       questions: [
-        { num: 17, score: 6, visual: "math7b-hy26-q17", stem: "（本小题满分 6 分）如图，已知 AB 是线段 CD 的垂直平分线，E 是 AB 上的一点，EC=7。求 ED 的长。", answerPending: true },
-        { num: 18, score: 6, visual: "math7b-hy26-q18", stem: "（本小题满分 6 分）正方形网格中每个小正方形边长为 1，△ABC 三个顶点都在格点上。\n(1) 画出 △ABC 关于直线 m 对称的 △A₁B₁C₁；\n(2) 求出 △ABC 的面积。", answerPending: true },
-        { num: 19, score: 6, visual: "math7b-hy26-q19", stem: "（本小题满分 6 分）如图，在 △ABC 中，AB=AC，AD 是 △ABC 的高，∠BAC=108°，求 ∠BAD 的度数。", answerPending: true },
-        { num: 20, score: 8, visual: "math7b-hy26-q20", stem: "（本小题满分 8 分）测量水池两边 A、B 距离：作 AB 的垂线 BF，在 BF 上取 C、D 使 CD=BC，过 D 作 BF 的垂线 DE 使 A、C、E 共线。测得 DE=52 米，求 A、B 两点之间的距离。", answerPending: true },
-        { num: 21, score: 8, visual: "math7b-hy26-q21", stem: "（本小题满分 8 分）小明从家骑车去学校，途中折回文具店买文具后再去学校。\n(1) 自变量是 ________，因变量是 ________；\n(2) 小明家到学校的路程是 ________ 米，在文具店停留了 ________ 分钟；\n(3) 买到文具后，从文具店到学校的速度为多少？", answerPending: true },
-        { num: 22, score: 8, visual: "math7b-hy26-q22", stem: "（本小题满分 8 分）“经典文化传承大赛”A队成绩：13,14,15,13,15,13,14,15；B队成绩：14,15,16,14,16,14,17,16。\n(1) A队平均数为 ______ 分，______ 队发挥更稳定；\n(2) ① A队 m₂₅ = ______，B队 m₇₅ = ______；② A队中位数 ______ B队中位数；\n(3) 选择一支队伍参加比赛并说明理由。", answerPending: true },
-        { num: 23, score: 10, stem: "（本小题满分 10 分）已知等腰 △ABC 中，AB=AC。\n(1) 若 ∠A=100°，求 ∠B 和 ∠C 的度数；\n(2) 若其中一个内角为 50°，求其他两个内角的度数。", answerPending: true },
-        { num: 24, score: 10, visual: "math7b-hy26-q24", stem: "（本小题满分 10 分）如图，AB // CD，∠B=40°，∠GED=80°，EF 平分 ∠GED。\n(1) 判断 BC 与 EF 的位置关系，并说明理由；\n(2) 求 ∠BGE 的度数。", answerPending: true },
-        { num: 25, score: 12, visual: "math7b-hy26-q25", stem: "（本小题满分 12 分）如图，在 △ABC 中，AB=AC，AB 的垂直平分线交 AB 于 N，交 AC 于 M。\n(1) 若 ∠B=70°，则 ∠NMA 的度数是 ________ 度；\n(2) 探究 ∠B 与 ∠NMA 的关系，并说明理由；\n(3) 连接 MB，若 AB=8cm，△MBC 的周长是 14cm，求 BC 的长。", answerPending: true },
-        { num: 26, score: 12, visual: "math7b-hy26-q26", stem: "（本小题满分 12 分）如图 1，在等腰直角三角形 ABC 中，AB=AC，∠BAC=90°，E、F 分别为 AB、AC 中点，H 为 EF 上动点，过 A 作 AG⊥AH 且 AG=AH，连接 GC，HB。\n(1) 证明：△AHB ≌ △AGC；\n(2) 如图 2，连接 GF，HG：① 证明：∠HFG=90°；② 当 EF=8，且线段 AG 取最小值时，直接写出 △HFG 的面积。", answerPending: true }
+        {
+          num: 17,
+          score: 6,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q17",
+          stem: "（本小题满分 6 分）如图，已知 AB 是线段 CD 的垂直平分线，E 是 AB 上的一点，EC = 7。\n求 ED 的长。",
+          answer: "ED = 7",
+          explanation: "解：\n∵ AB 是线段 CD 的垂直平分线，点 E 在 AB 上，\n∴ ED = EC（线段垂直平分线上的点到这条线段两个端点的距离相等）。\n∵ EC = 7，\n∴ ED = 7。"
+        },
+        {
+          num: 18,
+          score: 6,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q18",
+          stem: "（本小题满分 6 分）如图所示的正方形网格中，每个小正方形的边长均为 1 个单位，△ABC 的三个顶点都在格点上。\n（1）在网格中画出 △ABC 关于直线 m 对称的 △A₁B₁C₁；\n（2）求出 △ABC 的面积。",
+          answer: "（1）作图见解析（对称顶点分别距直线 m 右侧 3、5、1 格）；（2）5",
+          explanation: "（1）作图步骤：以网格左上角为 (0, 0)、向右为列、向下为行，直线 m 在第 5 列上，原三角形三顶点位置为 A(2, 1)、B(0, 3)、C(4, 4)。分别作点 A、B、C 关于直线 m 的对称点 A₁(8, 1)、B₁(10, 3)、C₁(6, 4)，顺次连接 A₁B₁、B₁C₁、C₁A₁ 即得 △A₁B₁C₁。\n\n（2）解：用最小外接长方形（宽 4 格、高 3 格）割补计算：\nS△ABC = 4 × 3 - (1/2) × 2 × 2 - (1/2) × 4 × 1 - (1/2) × 2 × 3\n       = 12 - 2 - 2 - 3\n       = 5。"
+        },
+        {
+          num: 19,
+          score: 6,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q19",
+          stem: "（本小题满分 6 分）如图，在 △ABC 中，AB = AC，AD 是 △ABC 的高，∠BAC = 108°，求 ∠BAD 的度数。",
+          answer: "54°",
+          explanation: "解：\n∵ 在 △ABC 中，AB = AC，AD 是底边 BC 上的高，\n∴ AD 也是顶角 ∠BAC 的平分线（等腰三角形“三线合一”）。\n∵ ∠BAC = 108°，\n∴ ∠BAD = (1/2)∠BAC = (1/2) × 108° = 54°。"
+        },
+        {
+          num: 20,
+          score: 8,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q20",
+          stem: "（本小题满分 8 分）为了测量平地上一个水池两边相对的两点间的距离，某数学兴趣活动小组开展了综合与实践活动。\n【活动准备】\n1. 考察水池周围地理环境；\n2. 准备好皮尺、测角仪等测量工具。\n【设计方案】\n1. 如图，在水池两边分别放置标识物，标识点 A 和点 B；\n2. 在水池边的空地上作 AB 的垂线 BF，在 BF 上取两点 C、D，通过测量使 CD = BC；\n3. 过点 D 画出 BF 的垂线 DE，并且使点 E 与点 A、C 在一条直线上。\n【数据采集】\n经测量得出 DE 的长度为 52 米。请根据以上信息，求 A、B 两点之间的距离。",
+          answer: "52 米",
+          explanation: "解：\n∵ AB ⊥ BF，DE ⊥ BF，\n∴ ∠ABC = ∠EDC = 90°。\n在 △ABC 和 △EDC 中：\n  ∠ABC = ∠EDC = 90°，\n  BC = DC，\n  ∠ACB = ∠ECD（对顶角相等），\n∴ △ABC ≌ △EDC（ASA），\n∴ AB = DE。\n∵ DE = 52 米，\n∴ AB = 52 米。\n答：A、B 两点之间的距离为 52 米。"
+        },
+        {
+          num: 21,
+          score: 8,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q21",
+          stem: "（本小题满分 8 分）小明家、文具店、学校在同一条直线上。小明从家出发骑单车上学，当他骑了一段时间后，想起要买文具，于是又折回到刚经过的文具店，买到文具后继续骑车去学校，如图是他离家的距离 y（米）与时间 t（分）之间的关系图。根据图中提供的信息回答下列问题：\n（1）自变量是__________，因变量是__________；\n（2）小明家到学校的路程是__________米，小明在文具店停留了__________分钟；\n（3）买到文具后，小明从文具店到学校的速度为多少？",
+          answer: "（1）时间 t，离家的距离 y；（2）1500，4；（3）150 米/分",
+          explanation: "（1）自变量是时间 t，因变量是离家的距离 y。\n\n（2）由图象纵坐标最高点可知，小明家到学校的路程是 1500 米；在 t = 8 分至 t = 12 分期间，离家距离保持 900 米不变，故小明在文具店停留了 12 - 8 = 4 分钟。\n\n（3）解：\n买到文具后，小明从第 12 分钟离家 900 米处出发，第 16 分钟到达离家 1500 米处的学校。\n路程为 1500 - 900 = 600（米），用时为 16 - 12 = 4（分），\n速度 = 600 ÷ 4 = 150（米/分）。\n答：小明从文具店到学校的速度为 150 米/分。"
+        },
+        {
+          num: 22,
+          score: 8,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q22",
+          stem: "（本小题满分 8 分）为了弘扬和传承中华优秀传统文化，某校举办了一场名为“经典文化传承大赛”的初赛，比赛设定满分为 20 分，参赛学生的得分均为整数。以下是 A、B 两队学生在初赛中的成绩记录（单位：分）及箱线图（见配图）：\n（1）A 队的平均数为__________分，B 队的平均数为 15.25 分；A 队的方差为 0.75，B 队的方差为 1.1875，所以__________队发挥更稳定；\n（2）请你利用四分位数、箱线图完成以下填空。\n① A 队队员成绩的 m₂₅ =__________，B 队队员成绩的 m₇₅ =__________；\n② A 队队员成绩的中位数__________B 队队员成绩的中位数（填“>”，“=”或“<”）；\n（3）请你结合以上数据分析，从 A、B 两队中选择一支队伍参加比赛，并说明理由。",
+          answer: "（1）14，A；（2）① 13，16；② <；（3）选 B 队或 A 队均可，理由合理即可（见解析）",
+          explanation: "（1）A 队成绩为 13, 14, 15, 13, 15, 13, 14, 15，平均数 = (13+14+15+13+15+13+14+15) ÷ 8 = 112 ÷ 8 = 14（分）。因为 0.75 < 1.1875，方差越小成绩越稳定，所以 A 队发挥更稳定。\n\n（2）将两队 8 名队员成绩从小到大排序：\nA 队：13, 13, 13, 14, 14, 15, 15, 15 → 下四分位数 m₂₅ = (13 + 13)/2 = 13，中位数 m₅₀ = (14 + 14)/2 = 14，上四分位数 m₇₅ = 15；\nB 队：14, 14, 14, 15, 16, 16, 16, 17 → 下四分位数 m₂₅ = 14，中位数 m₅₀ = (15 + 16)/2 = 15.5，上四分位数 m₇₅ = (16 + 16)/2 = 16。\n故：① A 队 m₂₅ = 13，B 队 m₇₅ = 16；② 14 < 15.5，填“<”。（与右侧箱线图完全一致。）\n\n（3）开放作答（言之有理即可）：\n· 选择 B 队：B 队的平均数（15.25 分）、中位数（15.5 分）以及四分位数 m₂₅、m₇₅ 均明显高于 A 队，且最高分达 17 分，整体实力与夺高分能力更强；\n· 或选择 A 队：A 队方差（0.75）小于 B 队方差（1.1875），队员成绩波动更小，发挥更稳定。"
+        },
+        {
+          num: 23,
+          score: 10,
+          stem: "（本小题满分 10 分）已知等腰 △ABC 中，AB = AC。\n（1）若 ∠A = 100°，求 ∠B 和 ∠C 的度数；\n（2）若其中一个内角为 50°，求其他两个内角的度数。",
+          answer: "（1）∠B = 40°，∠C = 40°；（2）65°、65° 或 50°、80°",
+          explanation: "（1）解：\n∵ AB = AC，∴ ∠B = ∠C。\n又 ∵ ∠A = 100°，∠A + ∠B + ∠C = 180°，\n∴ ∠B = ∠C = (180° - 100°) ÷ 2 = 40°。\n\n（2）解：分两种情况讨论：\n① 当 50° 为顶角（即 ∠A = 50°）时，两底角 ∠B = ∠C = (180° - 50°) ÷ 2 = 65°，其他两个内角为 65°、65°；\n② 当 50° 为底角（即 ∠B = 50° 或 ∠C = 50°）时，另一底角为 50°，顶角 ∠A = 180° - 2 × 50° = 80°，其他两个内角为 50°、80°。\n综上，其他两个内角的度数为 65°、65° 或 50°、80°。"
+        },
+        {
+          num: 24,
+          score: 10,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q24",
+          stem: "（本小题满分 10 分）如图，AB ∥ CD，∠B = 40°，∠GED = 80°，EF 平分 ∠GED。\n（1）判断 BC 与 EF 的位置关系，并说明理由；\n（2）求 ∠BGE 的度数。",
+          answer: "（1）BC ∥ EF；（2）140°",
+          explanation: "（1）解：BC ∥ EF。理由如下：\n∵ AB ∥ CD，∠B = 40°，\n∴ ∠BCD = ∠B = 40°（两直线平行，内错角相等）。\n∵ EF 平分 ∠GED 且 ∠GED = 80°，\n∴ ∠FED = (1/2)∠GED = 40°。\n∴ ∠BCD = ∠FED，\n∴ BC ∥ EF（同位角相等，两直线平行）。\n\n（2）解：\n∵ 点 C、E、D 共线，∠GED = 80°，\n∴ ∠GEC = 180° - ∠GED = 100°。\n在 △GCE 中，∠C = ∠BCD = 40°，\n∴ ∠CGE = 180° - 40° - 100° = 40°。\n∴ ∠BGE = 180° - ∠CGE = 140°（或由三角形外角性质直接得 ∠BGE = ∠C + ∠GEC = 40° + 100° = 140°）。"
+        },
+        {
+          num: 25,
+          score: 12,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q25",
+          stem: "（本小题满分 12 分）如图，在 △ABC 中，AB = AC，AB 的垂直平分线交 AB 于 N，交 AC 于 M。\n（1）若 ∠B = 70°，则 ∠NMA 的度数是__________度；\n（2）探究 ∠B 与 ∠NMA 的关系，并说明理由；\n（3）连接 MB，若 AB = 8 cm，△MBC 的周长是 14 cm，求 BC 的长。",
+          answer: "（1）50；（2）∠NMA = 2∠B - 90°；（3）BC = 6 cm",
+          explanation: "（1）∵ AB = AC，∠B = 70°，∴ ∠C = ∠B = 70°，∠A = 180° - 2 × 70° = 40°。又 MN ⊥ AB，即 ∠ANM = 90°，故在 Rt△ANM 中，∠NMA = 90° - ∠A = 90° - 40° = 50°。\n\n（2）解：∠NMA = 2∠B - 90°（其中 45° < ∠B < 90°）。理由如下：\n∵ AB = AC，∴ ∠C = ∠B，\n∴ ∠A = 180° - 2∠B。\n∵ MN 是 AB 的垂直平分线，∴ ∠ANM = 90°，\n∴ ∠NMA = 90° - ∠A = 90° - (180° - 2∠B) = 2∠B - 90°。\n\n（3）解：\n∵ MN 垂直平分 AB，点 M 在 MN 上，\n∴ MB = MA。\n∵ △MBC 的周长为 14 cm，\n∴ MB + MC + BC = MA + MC + BC = AC + BC = 14 cm。\n又 ∵ AC = AB = 8 cm，\n∴ BC = 14 - 8 = 6 (cm)。"
+        },
+        {
+          num: 26,
+          score: 12,
+          visual: "jn-7-math-b-huaiyin-fin-2026-q26",
+          stem: "（本小题满分 12 分）如图 1，在等腰直角三角形 ABC 中，AB = AC，∠BAC = 90°，点 E、F 分别为 AB、AC 的中点，H 为线段 EF 上一动点（不与点 E、F 重合），过点 A 作 AG ⊥ AH 且 AG = AH，连接 GC，HB。\n（1）证明：△AHB ≌ △AGC；\n（2）如图 2，连接 GF，HG，在点 H 的运动过程中，\n①证明：∠HFG = 90°；\n②当 EF = 8，且线段 AG 取最小值时，直接写出 △HFG 的面积。（本题不需要写证明理由。）",
+          answer: "（1）见解析；（2）① 见解析；② 8",
+          explanation: "（1）证明：\n∵ ∠BAC = 90°，AG ⊥ AH（即 ∠HAG = 90°），\n∴ ∠BAH + ∠HAC = 90°，∠CAG + ∠HAC = 90°（同角的余角相等，或当 H 在 EF 上时 ∠BAH = ∠BAC - ∠HAC = ∠HAG - ∠HAC = ∠CAG），\n∴ ∠BAH = ∠CAG。\n在 △AHB 和 △AGC 中：\n  AB = AC，\n  ∠BAH = ∠CAG，\n  AH = AG，\n∴ △AHB ≌ △AGC（SAS）。\n\n（2）① 证明：\n∵ AB = AC，E、F 分别为 AB、AC 的中点，\n∴ AE = (1/2)AB = (1/2)AC = AF，且 △AEF 为等腰直角三角形，∠AEF = ∠AFE = 45°。\n在 △AEH 和 △AFG 中：\n  AE = AF，\n  ∠EAH = ∠FAG（由（1）已证），\n  AH = AG，\n∴ △AEH ≌ △AFG（SAS），\n∴ ∠AFG = ∠AEH = 45°。\n∴ ∠HFG = ∠AFE + ∠AFG = 45° + 45° = 90°。\n\n② 解：\n由 AG = AH 知，当 AG 取最小值时，AH 取最小值，此时 AH ⊥ EF（垂线段最短）。\n因 △AEF 为等腰直角三角形且 EF = 8，由三线合一知 H 为 EF 中点，故 EH = FH = EF / 2 = 4。\n由①中 △AEH ≌ △AFG 得 FG = EH = 4。\n又 ∠HFG = 90°，故 S△HFG = (1/2) × FH × FG = (1/2) × 4 × 4 = 8。"
+        }
       ]
     }
   ]

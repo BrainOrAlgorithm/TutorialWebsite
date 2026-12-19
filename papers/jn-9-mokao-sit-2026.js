@@ -64,9 +64,9 @@ window.JINAN_PAPERS.push({
       questions: [
         { num: 76, stem: "A: ________________________?\nB: She likes music that she can dance to.", answer: "What kind of music does Lily like|What music does Lily like", analysis: "答句为九上 Unit 9 定语从句核心句型 music that she can dance to，图示跳舞的 Lily，填 What kind of music does Lily like?。", keyPoint: "九上 Unit 9 核心问句：What kind of music does sb. like?" },
         { num: 77, stem: "A: Hi, Grace! What's that in English?\nB: ________________________.", answer: "It is a sweater|It's a sweater", analysis: "图示一件长袖毛衣，填 It's a sweater.。", keyPoint: "基础物品名称：a sweater" },
-        { num: 78, stem: "A: Would you like to see a film with me after dinner?\nB: Sorry, ________________________.", answer: "I have to do the dishes|I have to wash the dishes", analysis: "委婉拒绝邀请用 Sorry, I have to...，图示厨房洗碗，填 I have to do/wash the dishes.。", keyPoint: "委婉拒绝理由：Sorry, I have to do the dishes." },
+        { num: 78, stem: "A: Would you like to see a film with me after dinner?\nB: Sorry, ________________________.", answer: "I have to do housework|I have to do the dishes|I have to wash the dishes", analysis: "委婉拒绝邀请用 Sorry, I have to...，图示厨房洗碗做家务，官方参考答案 I have to do housework.，写 I have to do/wash the dishes. 亦准确。", keyPoint: "委婉拒绝理由：Sorry, I have to do housework / the dishes." },
         { num: 79, stem: "A: What were you doing when it rained?\nB: ________________________.", answer: "I was playing tennis", analysis: "问句过去进行时 were you doing，图示打网球（球类运动不加 the！），填 I was playing tennis.。", keyPoint: "过去进行时 + 球类零冠词：play tennis" },
-        { num: 80, stem: "A: ________________________?\nB: Since 2016.", answer: "How long has she been a teacher|How long has she worked as a teacher|How long has she taught", analysis: "答句 Since 2016 表持续至今，图示女教师，用 How long + 现在完成时延续状态：How long has she been a teacher?。", keyPoint: "Since + 年份 ← How long has sb. been a teacher?" }
+        { num: 80, stem: "A: ________________________?\nB: Since 2016.", answer: "How long have you been a teacher|How long has she been a teacher|How long has she worked as a teacher|How long has she taught", analysis: "答句 Since 2016 表持续至今，图示女教师，官方参考答案用 How long + 现在完成时延续状态：How long have you been a teacher?。", keyPoint: "Since + 年份 ← How long have you been a teacher?" }
       ],
       handout: {
         title: "历城区二模讲义 · 乐器加 the vs 球类不加 the",
@@ -123,11 +123,11 @@ window.JINAN_PAPERS.push({
         { num: 77, stem: "A: Look, ________________________?\nB: He hurt his leg while playing football.", answer: "what's the matter with Henry|what happened to Henry|what's wrong with Henry", analysis: "图示 Henry 腿打石膏拄拐杖，问他怎么了：what's the matter with Henry / what happened to Henry?（注意前有逗号 Look, 小写开头！）。", keyPoint: "关切询问句型：what happened to sb. / what's wrong with sb." },
         { num: 78, stem: "A: What did they do last weekend?\nB: ________________________.", answer: "They had a picnic|They went for a picnic|They went on a picnic", analysis: "图示户外野餐，过去时 did → had / went：They had a picnic.。", keyPoint: "一般过去时活动：had a picnic" },
         { num: 79, stem: "A: ________________________?\nB: Every day. She thinks music makes her relaxed.", answer: "How often does she play the piano|How often does she practice the piano", analysis: "答句频率 Every day + 主语 she，图示弹钢琴，填 How often does she play the piano?。", keyPoint: "频率三单 + 乐器 the：does she play the piano" },
-        { num: 80, stem: "A: ________________________?\nB: Sure. It's behind the school library.", answer: "Could you tell me where the gym is|Can you tell me where the gym is|Could you please tell me where the gym is", analysis: "答句 Sure + 位置 behind the school library，图示学校体育馆（gym），用九上 Unit 3 礼貌问路宾语从句：Could you tell me where the gym is?（陈述语序！）", keyPoint: "九上 Unit 3 核心句型：Could you tell me where the gym is?（宾从陈述语序）" }
+        { num: 80, stem: "A: ________________________?\nB: Sure. It's behind the school library.", answer: "Could you tell me where the dining hall is|Can you tell me where the dining hall is|Could you please tell me where the dining hall is", analysis: "答句 Sure + 位置 behind the school library，原卷配图为学校食堂（DINING HALL），用九上 Unit 3 礼貌问路宾语从句：Could you tell me where the dining hall is?（陈述语序！）", keyPoint: "九上 Unit 3 核心句型：Could you tell me where the dining hall is?（宾从陈述语序）" }
       ],
       handout: {
         title: "高新区二模讲义 · 宾语从句礼貌问路与逗号小写细节",
-        corePoints: ["80 题答句开头是 **Sure.**（当然可以），说明不能直接问 Where is the gym?，而要用请求式礼貌问路 **Could you tell me where the gym is?**，且宾语从句切记用陈述语序（where the gym is ✅，where is the gym ❌）！"],
+        corePoints: ["80 题答句开头是 **Sure.**（当然可以），说明不能直接问 Where is the dining hall?，而要用请求式礼貌问路 **Could you tell me where the dining hall is?**，且宾语从句切记用陈述语序（where the dining hall is ✅，where is the dining hall ❌）！"],
         vocabulary: ["an English teacher", "what happened to", "have a picnic (had)", "play the piano", "Could you tell me where..."],
         tips: "77 题前面有 `Look,`（逗号而非感叹号），空首字母记得小写（what's / what）！"
       }
@@ -142,7 +142,7 @@ window.JINAN_PAPERS.push({
         { num: 77, stem: "A: ________________________?\nB: Yes, he can. It's his favorite ball game.", answer: "Can Tom play soccer|Can Tom play football", analysis: "答句 Yes, he can 锁死情态动词 Can，图示 Tom 踢足球，填 Can Tom play soccer/football?。", keyPoint: "情态动词 Can 能力提问" },
         { num: 78, stem: "A: ________________________?\nB: I need one.", answer: "How many glasses of milk do you need|How many cups of milk do you need", analysis: "答句 I need one（一杯），图示一杯牛奶，注意 milk 不可数但问“几杯”须用 **How many glasses of milk** do you need?！", keyPoint: "不可数名词量词提问：How many glasses of milk" },
         { num: 79, stem: "A: Did you camp in the city park?\nB: Not really. ________________________.", answer: "I had a picnic|I had a picnic there|I had a picnic in the park", analysis: "图示女孩在公园草地野餐，问句一般过去时 Did，填 I had a picnic (there).。", keyPoint: "一般过去时：had a picnic" },
-        { num: 80, stem: "A: ________________________?\nB: It's 285 meters high.", answer: "How high is the mountain|How high is the hill", analysis: "答句高度 285 meters high，图示标高 285m 的山峰，填 How high is the mountain?。", keyPoint: "高度提问：How high is ...?" }
+        { num: 80, stem: "A: ________________________?\nB: It's 285 meters high.", answer: "How high is Qianfo Mountain|How high is Qianfo Hill|How high is the mountain|How high is the hill", analysis: "答句高度 285 meters high，原卷图示标注“千佛山”及高度标尺 285m，填 How high is Qianfo Mountain/Hill?。", keyPoint: "济南地标千佛山 + 高度提问：How high is ...?" }
       ],
       handout: {
         title: "槐荫区二模讲义 · How many glasses of milk 与高度提问",

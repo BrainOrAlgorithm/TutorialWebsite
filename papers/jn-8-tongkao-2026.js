@@ -1,8 +1,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-8-en-tongkao-2026",
-  title: "2026年济南市东南片区八年级（上）期末英语真题卷（2025-2026学年）",
-  shortTitle: "2026东南片区八年级（上）期末英语真题",
+  title: "2026年济南市东南片区（历城/高新等）八年级（上）期末英语真题卷（2025-2026学年）",
+  shortTitle: "2026历城/东南片区八年级（上）期末英语真题",
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "八年级",
@@ -10,14 +10,14 @@ window.JINAN_PAPERS.push({
   subject: "英语",
   year: "2026",
   schoolYear: "2025-2026学年",
-  district: "东南片区",
-  sourceOrg: "济南市东南片区统考",
+  district: "历城区",
+  sourceOrg: "济南市东南片区（历城/高新/章丘等）联考统考",
   examDate: "2026年1月",
   examType: "八年级上册期末质量检测真题",
   totalScore: 130,
   examTime: "笔试 95 分钟（含听力全卷150分）",
-  tags: ["2026真题", "东南片区", "含汉译英", "济南春节作文", "含专属讲义"],
-  summary: "完整收录2026年1月八年级上学期期末质量检测英语笔试核心试题（控糖科普图表、目标达成阅读、中国南北差异七选五、班级派对补全对话、Bella家庭成长完形、阅读填空、10道经典汉译英及“邀请Jim来济南过春节”作文），配套逐题详解、专属讲义与Word一键下载。",
+  tags: ["2026真题", "东南片区", "历城区", "含汉译英", "济南春节作文", "含专属讲义"],
+  summary: "完整收录2026年1月八年级上学期期末质量检测英语全卷笔试试题（阅读A莫莉苹果酱、阅读B控糖科普图表、阅读C中国太空船票直播、阅读D青少年目标达成、中国南北差异七选五、班级派对补全对话、Bella家庭成长完形、阅读填空、10道经典汉译英及“邀请Jim来济南过春节”作文），配套逐题详解、专属讲义与Word一键下载。",
   sections: [
     {
       id: "sec-reading-a",
@@ -50,11 +50,12 @@ window.JINAN_PAPERS.push({
       id: "sec-reading-b",
       title: "一、阅读理解 B篇 · 甜蜜的危险：糖分摄入图表（共5小题，满分10分）",
       type: "mcq",
-      passage: "【Dangerously Sweet: Sugar】\n(Note: 1 teaspoon = 4 g of sugar)\n\n1. How much sugar can we have a day?\n• Man: 9 teaspoons  |  Woman: 6 teaspoons  |  Child: 3 teaspoons\n\n2. How much sugar do we actually have a day?\n• The UK: 17.1 teaspoons/person  |  China: 17.75 teaspoons/person  |  The US: 18.75 teaspoons/person\n\n3. Sugar hidden in foods and drinks:\n• Ice cream (66 g): 4 teaspoons\n• Cheesecake (95 g): 4.5 teaspoons\n• Orange juice (300 ml): 6.5 teaspoons\n• Rice milk (400 ml): 6 teaspoons\n• Cola (330 ml): 9 teaspoons\n• Sports drink (590 ml): 9.5 teaspoons\n• Grape juice (400 ml): 12 teaspoons\n\n4. What does too much sugar do to our body?\nRemembering less well / Looking older than our age / Holes in our teeth / Heart problems / Liver problems / Stomach problems / Spending longer time in the bathroom / Feeling worried or unhappy easily / Getting fat / Sleeping less well",
+      passageVisual: "chart-8-tk-sugar",
+      passage: "【Dangerously Sweet: Sugar】\n(Note: 1 teaspoon = 4 g of sugar)\n\n1. How much sugar can we have a day?\n• Man: 9 teaspoons  |  Woman: 6 teaspoons  |  Child: 3 teaspoons\n\n2. How much sugar do we actually have a day?\n• The UK: 17.1 teaspoons/person  |  China: 17.75 teaspoons/person  |  The US: 18.75 teaspoons/person\n\n3. Sugar that is hidden in foods and drinks (by teaspoons shown in the infographic):\n• ice cream (66 g): 4 teaspoons\n• cheesecake (95 g): 5 teaspoons\n• orange juice (300 ml): 7 teaspoons\n• rice milk (400 ml): 8 teaspoons\n• cola (330 ml): 9 teaspoons\n• sports drink (590 ml): 10 teaspoons\n• grape juice (400 ml): 12 teaspoons\n\n4. What does sugar do to our body?\nremembering less well / looking older than our age / holes in our teeth / heart problems / liver problems / stomach problems / spending longer time in the bathroom / feeling worried or unhappy easily / getting fat / sleeping less well",
       questions: [
         { num: 26, stem: "How much sugar can a child have one day?", options: ["A. 3 teaspoons.", "B. 4 teaspoons.", "C. 6 teaspoons.", "D. 9 teaspoons."], answer: "A", analysis: "表格第1栏明确给出 Child: 3 teaspoons of sugar。故选 A。", keyPoint: "表格数据直接定位。" },
         { num: 27, stem: "How much sugar does an American have more than a Chinese person does a day?", options: ["A. 1g.", "B. 3g.", "C. 4g.", "D. 9g."], answer: "C", analysis: "关键换算题！美国人每日 18.75 茶匙，中国人每日 17.75 茶匙，差值为 18.75 - 17.75 = 1 teaspoon；由右上角图例 1 teaspoon = 4g of sugar，故多出 4g！千万别错选 A（1g）！故选 C。", keyPoint: "超级陷阱题：茶匙（teaspoon）换算成克（g）：1 × 4g = 4g！" },
-        { num: 28, stem: "Which of the following drinks have the least sugar?", options: ["A. A box of rice milk.", "B. A cup of orange juice.", "C. A bottle of sports drink.", "D. A bottle of cola."], answer: "A", analysis: "对比四种饮品含糖量：rice milk（6茶匙）< orange juice（6.5茶匙）< cola（9茶匙）< sports drink（9.5茶匙），含糖最少的是 rice milk。故选 A。", keyPoint: "最高级 the least（最少的）对比筛选。" },
+        { num: 28, stem: "Which of the following drinks have the least sugar?", options: ["A. A box of rice milk.", "B. A cup of orange juice.", "C. A bottle of sports drink.", "D. A bottle of cola."], answer: "B", analysis: "严格对照原卷信息图右侧茶匙数量：orange juice (300 ml) 为 7 茶匙 < rice milk (400 ml) 8 茶匙 < cola (330 ml) 9 茶匙 < sports drink (590 ml) 10 茶匙，含糖最少的饮品是 orange juice。故选 B。", keyPoint: "最高级 the least（最少的）+ 严密逐一把数原图茶匙图标。" },
         { num: 29, stem: "What may happen to you if you drink more grape juice every day for many years?", options: ["A. Getting thinner.", "B. Having the tooth problems.", "C. Having a good memory.", "D. Being not worried."], answer: "B", analysis: "葡萄汁含糖高达12茶匙，长期摄入过多糖分会导致“holes in our teeth”（牙齿问题），A/C/D 均与图表相反。故选 B。", keyPoint: "图表关联推理：高糖饮品 → 蛀牙（tooth problems）。" },
         { num: 30, stem: "Where is the text probably from?", options: ["A. A sports newspaper.", "B. A menu.", "C. A poster for selling sugar.", "D. A health magazine."], answer: "D", analysis: "控糖与身体健康科普图文，最可能出自健康杂志（A health magazine）。故选 D。", keyPoint: "科普图文出处判断。" }
       ],
@@ -69,6 +70,60 @@ window.JINAN_PAPERS.push({
           "the least 最少的（little 的最高级）"
         ],
         tips: "做所有信息图表题，第一时间先扫一眼**右上角或底部的图例/单位换算说明**！"
+      }
+    },
+    {
+      id: "sec-reading-c",
+      title: "一、阅读理解 C篇 · 直播间售出中国太空船票（共5小题，满分10分）",
+      type: "mcq",
+      passage: "You can buy lots of things during a live-stream (直播), like food and clothes, and now even a ticket to space.\n\nOn 24th October, 2024, a special event took place in the Chinese space industry. A Chinese space company made history by selling two space travel tickets during a live-stream, which was the first time space tickets were sold in China. The tickets were priced at 1.5 million yuan each. But during the stream, they were sold for 1 million yuan each.\n\nThe space trip will be an exciting experience. It will last about 12 minutes. According to the company, passengers will sit in a spacecraft (航天器) that is about 4 metres tall and 3.5 metres wide, with six big windows and space for six people. The spacecraft will go 100 kilometres above the earth. Travellers will experience weightlessness (失重) for at least five minutes and see the earth from above before coming back down safely.\n\nHowever, there are things passengers need to follow. They must be between 18 and 60 years old and in good health. They also have to take some training before the trip.\n\nThe trip will use the company's Nebula-1 rocket (火箭). It runs on kerosene (煤油) and reuses it. This makes the launch cheaper. As this technology gets better, space tickets might become less expensive.\n\nThe company plans to do lots of tests in 2026 to make sure the space trip is safe. They hope to begin the trip in 2027.",
+      questions: [
+        { num: 31, stem: "How much did each space ticket cost during the live-stream?", options: ["A. 1 million yuan.", "B. 1.5 million yuan.", "C. 2 million yuan.", "D. 2.5 million yuan."], answer: "A", analysis: "由第二段末句“The tickets were priced at 1.5 million yuan each. But during the stream, they were sold for 1 million yuan each.”可知直播间售价为每张 100 万元。故选 A。", keyPoint: "数字细节与转折词 But 定位。" },
+        { num: 32, stem: "What is the main idea of the third paragraph?", options: ["A. How much the space tickets cost in total in the space trip.", "B. What plans a passenger has for a future space trip.", "C. The age and health needs for space passengers.", "D. Details about the space trip like the spacecraft and the experience."], answer: "D", analysis: "第三段介绍了太空旅行时长（12分钟）、航天器尺寸与载客量（6人）、飞行高度（100公里）及至少5分钟失重俯瞰地球的体验，即航天器与旅行体验细节。故选 D。", keyPoint: "段落主旨概括。" },
+        { num: 33, stem: "Who can be a passenger for the space trip?", options: ["A. 16-year-old healthy student.", "B. A 65-year-old healthy doctor.", "C. A 20-year-old healthy athlete.", "D. A 5-year-old healthy child."], answer: "C", analysis: "由第四段“They must be between 18 and 60 years old and in good health.”可知年龄须在 18 至 60 岁之间且身体健康，只有 C（20岁健康运动员）符合条件。故选 C。", keyPoint: "年龄区间条件筛选：18–60 岁。" },
+        { num: 34, stem: "Why might space tickets become less expensive in the future?", options: ["A. More people will buy them.", "B. The price of rockets will be lower.", "C. Companies want more customers.", "D. The rocket can reuse kerosene better."], answer: "D", analysis: "由第五段“It runs on kerosene and reuses it. This makes the launch cheaper. As this technology gets better, space tickets might become less expensive.”可知火箭可重复利用煤油技术日趋成熟将降低票价。故选 D。", keyPoint: "因果逻辑定位。" },
+        { num: 35, stem: "Which statement is TRUE about passengers according to the passage?", options: ["A. They will do many tests of the space trip in 2026.", "B. They may be able to go on a space trip in 2027.", "C. They don't need to prepare before the trip.", "D. They will experience weightlessness for 4 minutes."], answer: "B", analysis: "由末段“They hope to begin the trip in 2027.”可知乘客有望在 2027 年成行，B 正确。A 项做测试的是公司而非乘客；C 项行前需接受训练；D 项失重至少 5 分钟而非 4 分钟。故选 B。", keyPoint: "细节正误逐项排错。" }
+      ],
+      handout: {
+        title: "阅读C篇专属讲义 · 科技新闻数字与条件题秒杀",
+        corePoints: [
+          "直播价格干扰陷阱：定价 1.5 million yuan，直播间实际成交价（during the stream）为 1 million yuan。",
+          "核心科技词汇：spacecraft（航天器）、weightlessness（失重，-less 表无，-ness 名词后缀）、reuse（重复利用）。"
+        ],
+        vocabulary: [
+          "live-stream n. 直播",
+          "spacecraft n. 航天器",
+          "weightlessness n. 失重",
+          "in good health 身体健康"
+        ],
+        tips: "遇“Which statement is TRUE”题，特别留心主语偷换（公司 vs 乘客）和数字篡改（at least 5 minutes vs 4 minutes）！"
+      }
+    },
+    {
+      id: "sec-reading-d",
+      title: "一、阅读理解 D篇 · 青少年如何设定并实现目标（共5小题，满分10分）",
+      type: "mcq",
+      passage: "Lots of teenagers think that it is difficult to set and achieve goals. What about you? If your answer is yes, don't feel sad. The following suggestions (建议) can help you.\n\nSpecific (具体的) goals work best. \"I'm going to recycle all my used bottles and magazines\" is a much more <u>feasible</u> goal than \"I'm going to do more for the environment\" and it is easier to stick to.\n\nIt takes some time for a change to turn into a habit. It will probably take several months before a change—like getting up half an hour earlier than ever before to exercise—turns into a habit. That's because your brain needs some time to get used to the idea that the new thing you're doing is a part of your life.\n\nRepeating goals helps you stick to them. Speak your goals aloud each morning to remind yourself of what you want and what you're working for. Every time you remind yourself of your goals, you're training yourself to stick to them.\n\nMake changes to please yourself. The key to making changes is that you do so because you like <u>it</u>, not because of your parents, teachers or anyone else.\n\nMaking mistakes doesn't mean failure. Making mistakes is actually a part of learning. It may take a few tries to achieve your goals. It's natural for you to give up a few times when you try to make a change. Remember that everyone makes mistakes. Just remind yourself to get back on track.",
+      questions: [
+        { num: 36, stem: "How many suggestions are offered by the writer?", options: ["A. Three.", "B. Four.", "C. Five.", "D. Six."], answer: "C", analysis: "第 2 至第 6 段每段首句均为一条建议（具体目标、留足养成习惯的时间、每天重复目标、为取悦自己而改变、正视犯错），共 5 条建议。故选 C。", keyPoint: "篇章结构总分计数：第 2–6 段共 5 条建议。" },
+        { num: 37, stem: "What does the underlined word \"feasible\" mean in Chinese?", options: ["A. 困难的", "B. 可行的", "C. 高尚的", "D. 不现实的"], answer: "B", analysis: "由并列分句“and it is easier to stick to（更容易坚持）”可知具体目标比空泛目标更“可行的”（feasible）。故选 B。", keyPoint: "语境词义猜测：and 并列提示正向含义。" },
+        { num: 38, stem: "Why does it take time for a change to turn into a habit?", options: ["A. Because the change has no specific details.", "B. Because your parents want you to make this change.", "C. Because you may make mistakes during learning.", "D. Because your brain needs time to get used to the change."], answer: "D", analysis: "由第三段末句“That's because your brain needs some time to get used to the idea that the new thing you're doing is a part of your life.”可知大脑需要时间适应改变。故选 D。", keyPoint: "That's because 因果定位。" },
+        { num: 39, stem: "What does the underlined word \"it\" refer to?", options: ["A. Making changes.", "B. Pleasing others.", "C. Feeling unhappy.", "D. Making mistakes."], answer: "A", analysis: "定位第五段“The key to making changes is that you do so because you like it”，do so 和 it 均指代前文的 making changes（做出改变）。故选 A。", keyPoint: "代词指代就近回溯原则。" },
+        { num: 40, stem: "This article gives teenagers some advice on ______.", options: ["A. how to make friends", "B. how to do with failure", "C. how to form good habits", "D. how to set and achieve goals"], answer: "D", analysis: "首段开门见山提出主题“Lots of teenagers think that it is difficult to set and achieve goals ... The following suggestions can help you.”，全文围绕如何设定并实现目标给出建议。故选 D。", keyPoint: "总起段主旨锁定：set and achieve goals。" }
+      ],
+      handout: {
+        title: "阅读D篇专属讲义 · 说明文结构与代词/词义猜题法",
+        corePoints: [
+          "高频短语：stick to（坚持）、turn into（变成）、get used to（习惯于）、remind sb. to do（提醒某人做某事）、get back on track（重回正轨）。",
+          "猜词技巧：看到 and 连接的两个形容词（feasible ... and easier to stick to），语义色彩必一致！"
+        ],
+        vocabulary: [
+          "specific adj. 具体的",
+          "feasible adj. 可行的",
+          "stick to 坚持",
+          "get back on track 重回正轨"
+        ],
+        tips: "第36题数建议数量时，逐段读段首主题句，千万别把第一段引出句误算进去！"
       }
     },
     {

@@ -10,31 +10,31 @@ window.EXAM_PAPERS.push({
   term: "期中",
   totalScore: 150,
   duration: 120,
-  sourceNote: "2025-2026学年第一学期期中阶段性检测 七年级英语试题（2025.11 · 天桥区，含官方参考答案及逐题解析）",
+  sourceNote: "2025-2026 学年第一学期期中阶段性检测七年级英语试题（2025.11 · 天桥区，原卷 PDF 全文核校，含笔试官方参考答案及范文；原卷未附听力答案）",
   sections: [
     {
-      name: "Ⅰ. 听力测试（略，保留题干选项供自测）",
+      name: "Ⅰ. 听力测试（含原卷完整题干选项，共20小题；每小题1.5分，满分30分）",
       questions: [
-        { num: "1", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. It's under the desk.", "B. It's under the chair.", "C. It's in the box."] },
-        { num: "2", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. What's that?", "B. What's this?", "C. What colour is it?"] },
-        { num: "3", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. It's a bicycle.", "B. It's a rabbit.", "C. It's an orange."] },
-        { num: "4", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. How are you?", "B. Where are they?", "C. What's your name?"] },
-        { num: "5", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. You're welcome.", "B. It's time for class.", "C. Let's go to class."] },
-        { num: "6", type: "choice", score: 1.5, text: "Where is the rabbit?", options: ["A. On the desk.", "B. Under the bed.", "C. On the bed."] },
-        { num: "7", type: "choice", score: 1.5, text: "What colour are Tom's trousers?", options: ["A. Black.", "B. Brown.", "C. Blue."] },
-        { num: "8", type: "choice", score: 1.5, text: "What's the girl's name?", options: ["A. Helen Brown.", "B. Emma Miller.", "C. Helen Miller."] },
-        { num: "9", type: "choice", score: 1.5, text: "How many cows can this boy see?", options: ["A. Eight.", "B. Nine.", "C. Fifteen."] },
-        { num: "10", type: "choice", score: 1.5, text: "What are these?", options: ["A. They're potato plants.", "B. They're tomato plants.", "C. They're carrot plants."] },
-        { num: "11", type: "choice", score: 1.5, text: "What's the girl's first name?", options: ["A. Mary", "B. Helen", "C. Gina"] },
-        { num: "12", type: "choice", score: 1.5, text: "What is the boy's last name?", options: ["A. Smith", "B. Alan", "C. Green"] },
-        { num: "13", type: "choice", score: 1.5, text: "What colour is the ruler?", options: ["A. It's red.", "B. It's white.", "C. It's yellow."] },
-        { num: "14", type: "choice", score: 1.5, text: "What is white?", options: ["A. The ruler.", "B. The key.", "C. The telephone."] },
-        { num: "15", type: "choice", score: 1.5, text: "What's the boy's telephone number?", options: ["A. It's 685-7246.", "B. It's 495-8332.", "C. It's 495-4363."] },
-        { num: "16", type: "choice", score: 1.5, text: "Who is Emma?", options: ["A. Susan's sister.", "B. Susan's friend.", "C. Lucy's friend."] },
-        { num: "17", type: "choice", score: 1.5, text: "How many rooms are there in the house?", options: ["A. Nine.", "B. Six.", "C. Ten."] },
-        { num: "18", type: "choice", score: 1.5, text: "Where are the flowers and trees?", options: ["A. Behind the house.", "B. In the house.", "C. We don't know."] },
-        { num: "19", type: "choice", score: 1.5, text: "What colour are the trees now?", options: ["A. They're yellow.", "B. They're green.", "C. They're red."] },
-        { num: "20", type: "choice", score: 1.5, text: "Does Susan like the farm?", options: ["A. No, she doesn't.", "B. Yes, she does.", "C. We don't know."] }
+        { num: "听1", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. It's under the desk.", "B. It's under the chair.", "C. It's in the box."] },
+        { num: "听2", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. What's that?", "B. What's this?", "C. What colour is it?"] },
+        { num: "听3", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. It's a bicycle.", "B. It's a rabbit.", "C. It's an orange."] },
+        { num: "听4", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. How are you?", "B. Where are they?", "C. What's your name?"] },
+        { num: "听5", type: "choice", score: 1.5, text: "听录音，在每组句子中选出一个你所听到的句子。", options: ["A. You're welcome.", "B. It's time for class.", "C. Let's go to class."] },
+        { num: "听6", type: "choice", score: 1.5, text: "Where is the rabbit?", options: ["A. On the desk.", "B. Under the bed.", "C. On the bed."] },
+        { num: "听7", type: "choice", score: 1.5, text: "What colour are Tom's trousers?", options: ["A. Black.", "B. Brown.", "C. Blue."] },
+        { num: "听8", type: "choice", score: 1.5, text: "What's the girl's name?", options: ["A. Helen Brown.", "B. Emma Miller.", "C. Helen Miller."] },
+        { num: "听9", type: "choice", score: 1.5, text: "How many cows can this boy see?", options: ["A. Eight.", "B. Nine.", "C. Fifteen."] },
+        { num: "听10", type: "choice", score: 1.5, text: "What are these?", options: ["A. They're potato plants.", "B. They're tomato plants.", "C. They're carrot plants."] },
+        { num: "听11", type: "choice", score: 1.5, text: "What's the girl's first name?", options: ["A. Mary", "B. Helen", "C. Gina"] },
+        { num: "听12", type: "choice", score: 1.5, text: "What is the boy's last name?", options: ["A. Smith", "B. Alan", "C. Green"] },
+        { num: "听13", type: "choice", score: 1.5, text: "What colour is the ruler?", options: ["A. It's red.", "B. It's white.", "C. It's yellow."] },
+        { num: "听14", type: "choice", score: 1.5, text: "What is white?", options: ["A. The ruler.", "B. The key.", "C. The telephone."] },
+        { num: "听15", type: "choice", score: 1.5, text: "What's the boy's telephone number?", options: ["A. It's 685-7246.", "B. It's 495-8332.", "C. It's 495-4363."] },
+        { num: "听16", type: "choice", score: 1.5, text: "Who is Emma?", options: ["A. Susan's sister.", "B. Susan's friend.", "C. Lucy's friend."] },
+        { num: "听17", type: "choice", score: 1.5, text: "How many rooms are there in the house?", options: ["A. Nine.", "B. Six.", "C. Ten."] },
+        { num: "听18", type: "choice", score: 1.5, text: "Where are the flowers and trees?", options: ["A. Behind the house.", "B. In the house.", "C. We don't know."] },
+        { num: "听19", type: "choice", score: 1.5, text: "What colour are the trees now?", options: ["A. They're yellow.", "B. They're green.", "C. They're red."] },
+        { num: "听20", type: "choice", score: 1.5, text: "Does Susan like the farm?", options: ["A. No, she doesn't.", "B. Yes, she does.", "C. We don't know."] }
       ]
     },
     {
@@ -42,14 +42,15 @@ window.EXAM_PAPERS.push({
       questions: [
         {
           num: "1", type: "choice", score: 2,
-          illustration: "eng7a_tq_mid_2025_card",
+          passageTitle: "A 篇 · Dave White's Information Card",
+          passageVisual: "eng7a_tq_mid_2025_card",
           passage: "Hello, boys and girls! I’m Dave White. Here is my information card. Do you want to be my friend?",
           text: "1. How old is Dave on 1st October 2024?",
           options: ["A. 10 years old.", "B. 11 years old.", "C. 12 years old.", "D. 13 years old."],
           answer: "D"
         },
         { num: "2", type: "choice", score: 2, text: "2. Who is Jenny?", options: ["A. Dave’s mother.", "B. Dave’s aunt.", "C. Dave’s friend.", "D. Dave’s classmate."], answer: "A" },
-        { num: "3", type: "choice", score: 2, illustration: "eng7a_tq_mid_2025_q3", text: "3. Which of the following is one of Dave’s hobbies?", options: ["A. 打篮球", "B. 打乒乓球", "C. 踢足球", "D. 看书"], answer: "B" },
+        { num: "3", type: "choice", score: 2, illustration: "eng7a_tq_mid_2025_q3", text: "3. Which of the following is one of Dave’s hobbies?", options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"], answer: "B" },
         { num: "4", type: "choice", score: 2, text: "4. Where is Dave from?", options: ["A. England.", "B. China.", "C. The USA.", "D. Australia."], answer: "A" },
         { num: "5", type: "choice", score: 2, text: "5. What can we learn from Dave’s information card (信息卡)?", options: ["A. Dave’s family name is Black.", "B. Dave is in London, England now.", "C. Dave’s parents are in the same school.", "D. Dave’s phone number (电话号码) is 458822."], answer: "D" },
         {
@@ -149,8 +150,8 @@ window.EXAM_PAPERS.push({
         { num: "60", type: "fill", score: 2, illustration: "eng7a_tq_mid_2025_q60", text: "A: _______________________\nB: Yes, she is.", answer: "Is she your cousin?" },
         {
           num: "61", type: "essay", score: 25,
-          text: "假如你是李华，来自新加坡的 Tom 在国际青少年发展论坛上发布了一则征友贴。你看到帖子后，想和他成为朋友。请你用英语给他写一封回帖，表达你的交友意愿，介绍你和你的家人，并分享你的学校生活，让他更好地了解你。",
-          answer: "【官方例文】Dear Wendy, I’m so glad that you will come to China and live with my family. Let me tell you something about my family and me. I’m Li Hua, a 16-year-old student who loves reading and playing basketball. There are four people in my family: my parents, my younger sister and me. My father is a teacher and my mother works as a doctor. They are both friendly and enjoy cooking Chinese dishes. My sister is 10 and likes drawing. We have a spare room ready for you. I can show you around our school and city if you like. We’re all excited to meet you! Yours, Li Hua"
+          text: "假如你是李华，与学校合作的一所英国学校代表团于下周到中国，其中一名叫 Wendy 的学生即将寄宿到你的家庭。请你向 Wendy 写一封电子邮件介绍你自己和你的家庭情况，可以进行适当发挥。80 词左右，开头和结尾都已给出，不计入总词数。\n\nDear Wendy,\nI'm so glad that you will come to China and live with my family. Let me tell you something about my family and me.\n____________________________________________________\nYours,\nLi Hua",
+          answer: "【官方例文】Dear Wendy, I’m so glad that you will come to China and live with my family. Let me tell you something about my family and me. I’m Li Hua, a 13-year-old student who loves reading and playing basketball. There are four people in my family: my parents, my younger sister and me. My father is a teacher and my mother works as a doctor. They are both friendly and enjoy cooking Chinese dishes. My sister is 10 and likes drawing. We have a spare room ready for you. I can show you around our school and city if you like. We’re all excited to meet you! Yours, Li Hua"
         }
       ]
     }

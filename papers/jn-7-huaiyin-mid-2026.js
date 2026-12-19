@@ -26,6 +26,7 @@ window.JINAN_PAPERS.push({
       subtitle: "共5小题，每小题2分，满分10分",
       type: "mcq",
       passageTitle: "A · Li Hua and His Classmates in Jinan",
+      passageVisual: "g7-hy-reada",
       passage: [
         "Hello, everyone. My name is Li Hua. I am 12 years old. My father is an English teacher. My mother works in a hospital. I am a student in Class Ten, Grade Seven. My favourite subject is English. I think it is interesting. My favourite place is Baotu Spring. My favourite food is Bazi Meat. I love Jinan very much.",
         "I have two good friends at school. They are Wang Tao and Mary. They are also my classmates. Let's get to know them.",
@@ -703,13 +704,13 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-writing",
-      title: "第四部分 写作 · 第二节 作文（给英国笔友 Helen 介绍家庭）",
+      title: "第四部分 写作 · 第二节 书面表达（给英国笔友 Helen 介绍家庭）",
       subtitle: "满分25分，词数80左右",
       type: "essay",
       questions: [
         {
           id: "81",
-          stem: "假设你是李华。你的英国笔友 Helen 想了解你的家庭情况。请用英语给她写一封邮件，内容包括：\n1. 介绍家庭成员的外貌和性格；\n2. 介绍他们的爱好，以及你们经常一起做的活动。\n\n注意：1. 词数：80左右，开头结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear Helen,\n    How are you? I'm writing to tell you something about my family.\n    __________________________________________________________________\n    I hope to hear from you soon. Best wishes!\n                                                                    Yours,\n                                                                    Li Hua",
+          stem: "假设你是李华，你的英国笔友 Helen 想了解你的家庭情况。请用英语给她写一封邮件，内容包括：\n1. 介绍家庭成员的外貌和性格；\n2. 介绍他们的爱好，以及你们经常一起做的活动。\n\n注意：1. 词数：80左右，开头结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear Helen,\n    How are you? I'm writing to tell you something about my family.\n    __________________________________________________________________\n    I hope to hear from you soon. Best wishes!\n                                                                    Yours,\n                                                                    Li Hua",
           score: 25,
           knowledgePoint: "应用文写作 · 电子邮件（介绍家庭成员与日常活动）",
           sampleAnswer: "Dear Helen,\n    How are you? I'm writing to tell you something about my family.\n    There are three people in my family: my father, my mother and me. My father is tall and handsome. He is very funny and often makes us laugh. He loves playing basketball after work. My mother is slim with long black hair. She is kind and patient, and she enjoys cooking delicious food and gardening.\n    On weekends, we often go hiking in the park or watch movies together at home. Sometimes we play ping-pong together too. I have a warm and happy family, and I love them very much.\n    I hope to hear from you soon. Best wishes!\n                                                                    Yours,\n                                                                    Li Hua",

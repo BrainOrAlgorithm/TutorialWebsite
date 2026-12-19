@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   tags: ["2026.12", "育英中学", "市中区", "九上U8", "奥运与科技", "全彩配图", "名师精讲"],
-  sourceNote: "原卷满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（阅读A/B/C/D、七选五、补全对话、完形填空、阅读填空、情景运用及作文），所有插图均按原卷1:1全彩护眼精绘还原。",
+  sourceNote: "原卷满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（阅读A/B/C/D、七选五、补全对话、完形填空、阅读填空、情景运用及作文），全部16幅原卷插图均已升级为1:1高清原图与矢量精绘。",
   sections: [
     {
       id: "sec-read-a",
@@ -78,10 +78,10 @@ window.JINAN_PAPERS.push({
           id: "23",
           stem: "23. Which of the following pictures can best describe squash?",
           options: [
-            { key: "A", text: "高尔夫挥杆击球", visual: "g9-yy-q23-a" },
-            { key: "B", text: "球拍击打网板/反弹板", visual: "g9-yy-q23-b" },
-            { key: "C", text: "乒乓球桌前击球", visual: "g9-yy-q23-c" },
-            { key: "D", text: "四壁球场内挥拍击墙", visual: "g9-yy-q23-d" }
+            { key: "A", text: "", visual: "g9-yy-q23-a" },
+            { key: "B", text: "", visual: "g9-yy-q23-b" },
+            { key: "C", text: "", visual: "g9-yy-q23-c" },
+            { key: "D", text: "", visual: "g9-yy-q23-d" }
           ],
           answer: "D",
           score: 2,
@@ -149,10 +149,10 @@ window.JINAN_PAPERS.push({
           id: "26",
           stem: "26. Which of the following robots wins the humanoid's race?",
           options: [
-            { key: "A", text: "高大健壮人形机器人（1.8米）", visual: "g9-yy-q26-a" },
-            { key: "B", text: "矮小型白色双足机器人", visual: "g9-yy-q26-b" },
-            { key: "C", text: "圆头大眼迷你卡通机器人", visual: "g9-yy-q26-c" },
-            { key: "D", text: "四足机器狗", visual: "g9-yy-q26-d" }
+            { key: "A", text: "", visual: "g9-yy-q26-a" },
+            { key: "B", text: "", visual: "g9-yy-q26-b" },
+            { key: "C", text: "", visual: "g9-yy-q26-c" },
+            { key: "D", text: "", visual: "g9-yy-q26-d" }
           ],
           answer: "A",
           score: 2,
@@ -1138,7 +1138,7 @@ window.JINAN_PAPERS.push({
     },
     {
       id: "sec-situation",
-      title: "VII. 书面表达 · 第一节 情景运用",
+      title: "VII. 书面表达 · 第一节 情境运用",
       subtitle: "共5小题，每小题2分，满分10分（根据所提供的图片，用一个完整的句子提问或应答）",
       type: "sentence",
       questions: [
@@ -1247,7 +1247,7 @@ window.JINAN_PAPERS.push({
       questions: [
         {
           id: "81",
-          stem: "你校英文报社正在举办以 My Olympic Hero 为主题的征文活动。奥运会不只是胜负比拼，奥运英雄也不一定是摘得金牌的选手。许多没有站上领奖台的运动员，同样用行动诠释动人的奥运精神。请你向校英文报社投稿，介绍一位你心中的奥运英雄，内容包括：\n1. 简单介绍这位奥运英雄的故事；\n2. 结合人物经历，写出你对奥运精神的理解；\n3. 谈谈这种体育精神对青少年成长的意义。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名和校名。",
+          stem: "你校英文报社正在举办以 My Olympic Hero 为主题的征文活动。奥运会不只是胜负比拼，奥运英雄也不一定是摘得金牌的选手。许多没有站上领奖台的运动员，同样用行动诠释动人的奥运精神。请你向校英文报社投稿，介绍一位你心中的奥运英雄，内容包括：\n1. 简单介绍这位奥运英雄的故事；\n2. 结合人物经历，写出你对奥运精神的理解；\n3. 谈谈这种体育精神对青少年成长的意义。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名、校名。",
           answer: "My Olympic Hero\n\nWhen people talk about Olympic heroes, they often think of gold medal winners. However, my Olympic hero is Oksana Chusovitina, a legendary gymnast who has competed in eight Olympic Games.\n\nAlthough she did not stand on the podium in her later Games, she never gave up her dream. Even in her forties, she kept training hard every single day, first to raise money for her sick son, and later simply out of pure love for gymnastics. Her courage and persistence touched millions of people worldwide.\n\nFrom her story, I deeply understand that the true Olympic spirit is not just about winning medals. It is about challenging ourselves, sticking to our dreams, and showing respect for the sport. For us teenagers, this spirit is truly meaningful. Whenever we face difficulties in our studies or daily life, it encourages us to stay strong, work hard, and become better versions of ourselves.",
           score: 25,
           knowledgePoint: "人物叙议结合 · 奥运精神主题写作",

@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   tags: ["2026.11", "历下区", "九上期中", "AI柱状图", "济南站", "全彩配图", "名师精讲"],
-  sourceNote: "原卷《九年级英语学情调研（2026.11）》（历下区）满分150分（含听力30分）；本在线版完整收录笔试全部120分真题，AI用户调查柱状图、卫星篇章结构图、5幅情景运用图（含济南站地标）及4幅运动会看图报道连环画均按原卷1:1全彩护眼精绘还原。",
+  sourceNote: "原卷《九年级英语学情调研（2026.11）》（历下区）满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（21–81题），全卷11幅配图（AI用户调查柱状图论坛、卫星篇章结构4图、5幅情景运用含济南站地标及4格运动会看图报道照片）均按原卷1:1超清无损精校还原。",
   sections: [
     {
       id: "sec-read-a",
@@ -319,10 +319,10 @@ window.JINAN_PAPERS.push({
           id: "34",
           stem: "34. What's the structure of the text?",
           options: [
-            { key: "A", text: "① 分出 ② / ③ / ④ 汇入 ⑤", visual: "g9-lx-q34-a" },
-            { key: "B", text: "① 分出 (②③低轨) 与 (④高轨) 汇入 ⑤", visual: "g9-lx-q34-b" },
-            { key: "C", text: "①② 汇入 ③ 分出 ④⑤", visual: "g9-lx-q34-c" },
-            { key: "D", text: "① → ② 分出 ③④ 汇入 ⑤", visual: "g9-lx-q34-d" }
+            { key: "A", text: "", visual: "g9-lx-q34-a" },
+            { key: "B", text: "", visual: "g9-lx-q34-b" },
+            { key: "C", text: "", visual: "g9-lx-q34-c" },
+            { key: "D", text: "", visual: "g9-lx-q34-d" }
           ],
           answer: "B",
           score: 2,
@@ -1250,7 +1250,7 @@ window.JINAN_PAPERS.push({
       questions: [
         {
           id: "81",
-          stem: "假定你是校英语杂志社小记者李华。秋季运动会刚刚落幕，你拍摄了以下一组照片（①突降大雨运动场积水、同学打伞眺望 ②雨后师生齐心推水清扫积水 ③雨过天晴跑道起跑、看台欢呼 ④领奖台高举奖杯欢庆）。请你根据照片内容，写一篇英文报道。\n内容包括：1. 描述图片故事；2. 分享你的感悟。\n注意：1. 词数100词左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：temporarily 临时地　standing water 积水　the long jump 跳远",
+          stem: "假定你是校英语杂志社小记者李华。秋季运动会刚刚落幕，你拍摄了以下一组照片。请你根据照片内容，写一篇英文报道。\n内容包括：1. 描述图片故事；2. 分享你的感悟。\n注意：1. 词数100词左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇提示词：temporarily 临时地　standing water 积水　the long jump 跳远",
           visual: "g9-lx-writing-4panels",
           wideVisual: true,
           answer: "An Unforgettable Sports Meeting\n\nOur school autumn sports meeting just came to an end, and it turned out to be truly unforgettable.\n\nBefore the events began, a heavy rain suddenly poured down, leaving deep standing water across the running track. The games had to be stopped temporarily, and many students looked worried under their umbrellas. However, as soon as the rain stopped, teachers and students rushed onto the field with brooms and mops to sweep away the water together. Thanks to their teamwork, the sun came out and the races soon started! Runners dashed forward bravely while classmates cheered loudly from the stands. Finally, the winners stood proudly on the podium, raising their trophy high with bright smiles.\n\nThis sports meeting taught me more than winning medals. When everyone unites and works together, no storm can stop us from shining!",

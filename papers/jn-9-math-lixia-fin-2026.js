@@ -16,24 +16,101 @@ window.JINAN_PAPERS.push({
   examType: "九年级数学学情调研（期末）",
   totalScore: 150,
   examTime: "120 分钟",
-  tags: ["2026期末", "历下区", "九年级数学", "矢量配图", "原卷"],
-  summary: "完整收录2026年1月济南市历下区九年级数学学情调研（期末）试题（共8页，10道选择+5道填空+10道解答，满分150分），含1:1矢量配图。",
+  tags: ["2026期末", "历下区", "九年级数学", "1:1原卷超清配图", "全卷精解"],
+  summary: "完整收录2026年1月济南市历下区九年级（上）数学学情调研（期末）原卷全卷（共8页，10道选择+5道填空+10道解答，满分150分），配齐18幅1:1原卷超清配图及逐题完整独立验算解析。",
   sections: [
     {
       id: "sec-mcq",
       title: "一、选择题（本大题共10个小题，每小题4分，共40分）",
       type: "mcq",
       questions: [
-        { num: 1, score: 4, visual: "math9-lx-fin-q1", stem: "“月壤砖”是我国科学家模拟月壤成分烧制而成的，拟用于未来建造月球基地。如图是一种“月壤砖”的示意图，它的主视图是（  ）", options: ["A. 倒T形", "B. 竖两格", "C. 正T形", "D. 横三格"], answerPending: true },
-        { num: 2, score: 4, stem: "抛物线 y = -2(x - 1)² + 3 的顶点坐标是（  ）", options: ["A. (-1, -3)", "B. (-1, 3)", "C. (1, -3)", "D. (1, 3)"], answerPending: true },
-        { num: 3, score: 4, visual: "math9-lx-fin-q3", stem: "如图，在边长为 1 的小正方形组成的网格中，△ABC 的三个顶点均在格点上，则 tanA =（  ）", options: ["A. 3/5", "B. 4/3", "C. 3/4", "D. 4/5"], answerPending: true },
-        { num: 4, score: 4, visual: "math9-lx-fin-q4", stem: "如图，点 A, B, C 都在 ⊙O 上，且点 C 在弦 AB 所对的优弧上，如果 ∠AOB = 64°，那么 ∠ACB 的度数为（  ）", options: ["A. 26°", "B. 30°", "C. 32°", "D. 64°"], answerPending: true },
-        { num: 5, score: 4, stem: "已知反比例函数 y = (k - 6)/x 的图象具有下列特征：在所在象限内，y 的值随 x 值的增大而增大。那么 k 的取值范围是（  ）", options: ["A. k < 0", "B. k > 0", "C. k < 6", "D. k > 6"], answerPending: true },
-        { num: 6, score: 4, visual: "math9-lx-fin-q6", stem: "如图，五边形 ABCDE 是 ⊙O 的内接正五边形，连接 OC，则 ∠OCD 的度数是（  ）", options: ["A. 54°", "B. 60°", "C. 66°", "D. 72°"], answerPending: true },
-        { num: 7, score: 4, visual: "math9-lx-fin-q7", stem: "已知二次函数 y = ax² + bx + c 的图象如图所示，则下列说法正确的是（  ）", options: ["A. ac < 0", "B. b < 0", "C. b² - 4ac < 0", "D. a + b + c < 0"], answerPending: true },
-        { num: 8, score: 4, visual: "math9-lx-fin-q8", stem: "如图，在扇形 AOB 中，∠AOB = 90°，OA = 2，若以点 B 为圆心，OB 为半径画弧，交弧 AB 于点 C，连接 BC，则图中阴影部分的面积是（  ）", options: ["A. π/3", "B. π/4", "C. π/6", "D. π/12"], answerPending: true },
-        { num: 9, score: 4, visual: "math9-lx-fin-q9", stem: "如图，在边长为 4 的等边三角形 ABC 中，动点 D 从点 A 开始沿边 AB 向点 B 运动（点 D 不与点 B 重合），点 E 在边 BC 上，连接 CD，DE，且 ∠CDE = 60°，设 AD = x，CE = y，则 y 的最小值为（  ）", options: ["A. 1.5", "B. √3", "C. 2", "D. 3"], answerPending: true },
-        { num: 10, score: 4, stem: "已知当 -3 < x < 1 时，二次函数 y = -x² - x + c 的图象与正比例函数 y = 3x 的图象有交点，则 c 的取值范围是（  ）", options: ["A. -4 ≤ c < 5", "B. -3 < c < 5", "C. -4 ≤ c < -3", "D. -1 ≤ c ≤ 4"], answerPending: true }
+        {
+          num: 1,
+          score: 4,
+          visual: "math9-lx-fin-q1",
+          stem: "“月壤砖”是我国科学家模拟月壤成分烧制而成的，拟用于未来建造月球基地。如图是一种“月壤砖”的示意图，它的主视图是",
+          options: ["A. 见原卷图 A（倒 T 形）", "B. 见原卷图 B（竖两格）", "C. 见原卷图 C（正 T 形）", "D. 见原卷图 D（横三格）"],
+          answer: "A",
+          explanation: "从正面看该“月壤砖”，下方为横向一排连通的长方形底座，上方正中凸出一块小正方形（整体呈倒 T 形），且表面无内部竖线隔断，与选项 A 完全一致。故选 A。"
+        },
+        {
+          num: 2,
+          score: 4,
+          stem: "抛物线 y = -2(x - 1)² + 3 的顶点坐标是",
+          options: ["A. (-1, -3)", "B. (-1, 3)", "C. (1, -3)", "D. (1, 3)"],
+          answer: "D",
+          explanation: "抛物线顶点式 y = a(x - h)² + k 的顶点坐标为 (h, k)。本题中 h = 1，k = 3，因此顶点坐标为 (1, 3)。故选 D。"
+        },
+        {
+          num: 3,
+          score: 4,
+          visual: "math9-lx-fin-q3",
+          stem: "如图，在边长为 1 的小正方形组成的网格中，△ABC 的三个顶点均在格点上，则 tanA =",
+          options: ["A. 3/5", "B. 4/3", "C. 3/4", "D. 4/5"],
+          answer: "B",
+          explanation: "由网格图可知 ∠B = 90°，竖直直角边 AB = 3，水平直角边 BC = 4，故 tanA = BC / AB = 4/3。故选 B。"
+        },
+        {
+          num: 4,
+          score: 4,
+          visual: "math9-lx-fin-q4",
+          stem: "如图，点 A，B，C 都在 ⊙O 上，且点 C 在弦 AB 所对的优弧上，如果 ∠AOB = 64°，那么 ∠ACB 的度数为",
+          options: ["A. 26°", "B. 30°", "C. 32°", "D. 64°"],
+          answer: "C",
+          explanation: "同弧所对的圆周角等于圆心角的一半，故 ∠ACB = (1/2)∠AOB = (1/2) × 64° = 32°。故选 C。"
+        },
+        {
+          num: 5,
+          score: 4,
+          stem: "已知反比例函数 y = (k - 6)/x 的图象具有下列特征：在所在象限内，y 的值随 x 值的增大而增大。那么 k 的取值范围是",
+          options: ["A. k < 0", "B. k > 0", "C. k < 6", "D. k > 6"],
+          answer: "C",
+          explanation: "反比例函数在每一象限内 y 随 x 增大而增大时，比例系数小于 0，即 k - 6 < 0，解得 k < 6。故选 C。"
+        },
+        {
+          num: 6,
+          score: 4,
+          visual: "math9-lx-fin-q6",
+          stem: "如图，五边形 ABCDE 是 ⊙O 的内接正五边形，连接 OC，则 ∠OCD 的度数是",
+          options: ["A. 54°", "B. 60°", "C. 66°", "D. 72°"],
+          answer: "A",
+          explanation: "连接 OD，正五边形的中心角 ∠COD = 360° / 5 = 72°。因 OC = OD，故在等腰 △OCD 中，∠OCD = (180° - 72°) / 2 = 54°。故选 A。"
+        },
+        {
+          num: 7,
+          score: 4,
+          visual: "math9-lx-fin-q7",
+          stem: "已知二次函数 y = ax² + bx + c 的图象如图所示，则下列说法正确的是",
+          options: ["A. ac < 0", "B. b < 0", "C. b² - 4ac < 0", "D. a + b + c < 0"],
+          answer: "B",
+          explanation: "由图象可知：①抛物线开口向上，故 a > 0；与 y 轴交于正半轴，故 c > 0，因此 ac > 0（A 错）；②对称轴 x = -b/(2a) > 0，又 a > 0，故 b < 0（B 正确）；③图象与 x 轴有两个不同交点，故 b² - 4ac > 0（C 错）；④当 x = 1 时图象在 x 轴上方，即 y = a + b + c > 0（D 错）。故选 B。"
+        },
+        {
+          num: 8,
+          score: 4,
+          visual: "math9-lx-fin-q8",
+          stem: "如图，在扇形 AOB 中，∠AOB = 90°，OA = 2，若以点 B 为圆心，OB 为半径画弧，交弧 AB 于点 C，连接 BC，则图中阴影部分的面积是",
+          options: ["A. π/3", "B. π/4", "C. π/6", "D. π/12"],
+          answer: "A",
+          explanation: "连接 OC。由作法知 BC = OB = OC = OA = 2，故 △OBC 为等边三角形，∠BOC = 60°，进而 ∠AOC = 90° - 60° = 30°。由于圆 O 与圆 B 的半径均为 2，且弦 OC = 弦 BC = 2，因此由弦 BC 与弧 BC 围成的弓形面积等于由弦 OC 与弧 OC 围成的弓形面积。割补平移后，阴影部分面积恰好等于扇形 AOC 的面积：S = (30°/360°) × π × 2² = π/3。故选 A。"
+        },
+        {
+          num: 9,
+          score: 4,
+          visual: "math9-lx-fin-q9",
+          stem: "如图，在边长为 4 的等边三角形 ABC 中，动点 D 从点 A 开始沿边 AB 向点 B 运动（点 D 不与点 B 重合），点 E 在边 BC 上，连接 CD，DE，且 ∠CDE = 60°，设 AD = x，CE = y，则 y 的最小值为",
+          options: ["A. 1.5", "B. √3", "C. 2", "D. 3"],
+          answer: "D",
+          explanation: "在等边 △ABC 中，∠A = ∠B = 60°，AB = BC = AC = 4。因为 ∠BDC = ∠A + ∠ACD = 60° + ∠ACD，且 ∠BDC = ∠CDE + ∠BDE = 60° + ∠BDE，所以 ∠ACD = ∠BDE，由此得 △ACD ∽ △BDE（AA）。从而 AC / BD = AD / BE，即 4 / (4 - x) = x / (4 - y)，整理得 4 - y = x(4 - x)/4，即 y = (1/4)x² - x + 4 = (1/4)(x - 2)² + 3（0 ≤ x < 4）。当 x = 2 时，y 取得最小值 3。故选 D。"
+        },
+        {
+          num: 10,
+          score: 4,
+          stem: "已知当 -3 < x < 1 时，二次函数 y = -x² - x + c 的图象与正比例函数 y = 3x 的图象有交点，则 c 的取值范围是",
+          options: ["A. -4 ≤ c < 5", "B. -3 < c < 5", "C. -4 ≤ c < -3", "D. -1 ≤ c ≤ 4"],
+          answer: "A",
+          explanation: "联立 -x² - x + c = 3x，得 c = x² + 4x = (x + 2)² - 4。在区间 -3 < x < 1 内：对称轴 x = -2 位于区间内，此时 c 取得最小值 -4；离对称轴最远的端点为 x = 1（取不到），此时 (1 + 2)² - 4 = 5（x = -3 时值为 -3 < 5）。因此当 -3 < x < 1 时，函数值 c 的取值范围为 -4 ≤ c < 5。故选 A。"
+        }
       ]
     },
     {
@@ -41,11 +118,44 @@ window.JINAN_PAPERS.push({
       title: "二、填空题（本大题共5个小题，每小题4分，共20分）",
       type: "blank",
       questions: [
-        { num: 11, score: 4, stem: "已知 ⊙O 的半径为 5，点 P 是 ⊙O 外一点，连结 OP，则 OP 的长度可以是__________（写出一个即可）。", answerPending: true },
-        { num: 12, score: 4, stem: "在 △ABC 中，已知 ∠A 为锐角，sinA = √3/2，则 ∠A 的度数是__________°。", answerPending: true },
-        { num: 13, score: 4, visual: "math9-lx-fin-q13", stem: "如图，四边形 ABCD 为 ⊙O 的内接四边形，∠A = 100°，则 ∠C 的度数为__________°。", answerPending: true },
-        { num: 14, score: 4, visual: "math9-lx-fin-q14", stem: "如图，二次函数 y = ax² + 2ax + c (a ≠ 0) 的部分图象与 x 轴的一个交点的坐标为 (-3, 0)，则该二次函数的图象与 x 轴的另一个交点的坐标为__________。", answerPending: true },
-        { num: 15, score: 4, visual: "math9-lx-fin-q15", stem: "如图，在等腰三角形纸片 ABC 中，∠A = 120°，AB = AC = 5，D 是 AC 上一点，将纸片沿过点 D 的直线折叠，使点 C 落在边 AB 上的点 F 处，折痕 DE 交 BC 于点 E。若已知 sin∠BEF = √3/3，则 AF =__________。", answerPending: true }
+        {
+          num: 11,
+          score: 4,
+          stem: "已知 ⊙O 的半径为 5，点 P 是 ⊙O 外一点，连结 OP，则 OP 的长度可以是__________（写出一个即可）。",
+          answer: "6（答案不唯一，大于 5 的实数均可）",
+          explanation: "点 P 在 ⊙O 外等价于点 P 到圆心 O 的距离大于半径 r = 5，即 OP > 5，可填 6 等任意大于 5 的数。"
+        },
+        {
+          num: 12,
+          score: 4,
+          stem: "在 △ABC 中，已知 ∠A 为锐角，sinA = √3/2，则 ∠A 的度数是__________°。",
+          answer: "60",
+          explanation: "因为 ∠A 为锐角且 sin60° = √3/2，所以 ∠A = 60°。"
+        },
+        {
+          num: 13,
+          score: 4,
+          visual: "math9-lx-fin-q13",
+          stem: "如图，四边形 ABCD 为 ⊙O 的内接四边形，∠A = 100°，则 ∠C 的度数为__________°。",
+          answer: "80",
+          explanation: "圆内接四边形的对角互补，故 ∠C = 180° - ∠A = 180° - 100° = 80°。"
+        },
+        {
+          num: 14,
+          score: 4,
+          visual: "math9-lx-fin-q14",
+          stem: "如图，二次函数 y = ax² + 2ax + c (a ≠ 0) 的部分图象与 x 轴的一个交点的坐标为 (-3, 0)，则该二次函数的图象与 x 轴的另一个交点的坐标为__________。",
+          answer: "(1, 0)",
+          explanation: "二次函数 y = ax² + 2ax + c 的对称轴为直线 x = -2a / (2a) = -1。设另一个交点为 (x₂, 0)，由对称性得 (-3 + x₂) / 2 = -1，解得 x₂ = 1，故另一交点坐标为 (1, 0)。"
+        },
+        {
+          num: 15,
+          score: 4,
+          visual: "math9-lx-fin-q15",
+          stem: "如图，在等腰三角形纸片 ABC 中，∠A = 120°，AB = AC = 5，D 是 AC 上一点，将纸片沿过点 D 的直线折叠，使点 C 落在边 AB 上的点 F 处，折痕 DE 交 BC 于点 E。若已知 sin∠BEF = √3/3，则 AF =__________。",
+          answer: "√6 - 1",
+          explanation: "由等腰 △ABC 中 ∠A = 120°、AB = AC = 5，得 ∠B = ∠C = 30°，BC = 5√3。由折叠知 EC = EF，DC = DF，∠DFE = ∠C = 30°。设 ∠BEF = α，已知 sinα = √3/3。\n在 △BEF 中，由正弦定理得 BF / sinα = EF / sin30° = 2EF，且 EC = EF，故 BE = BC - EC = 5√3 - EF。\n作 FG ⊥ BC 于 G，在 Rt△BFG 中，BG = BF·cos30° = (√3/2)BF，FG = BF·sin30° = (1/2)BF。\n又在 Rt△EFG 中，FG / EF = sinα = √3/3，故 EF = √3·FG = (√3/2)BF，EG = √(EF² - FG²) = (√2/2)BF。\n① 若 ∠BEF 为锐角（如图，点 G 在线段 BE 上）：BE = BG + EG = ((√3 + √2)/2)BF，又 BE + EF = BC = 5√3，故 ((2√3 + √2)/2)BF = 5√3，解得 BF = 10√3 / (2√3 + √2) = 10√3(2√3 - √2) / 10 = 6 - √6（< 5，合题意），从而 AF = AB - BF = 5 - (6 - √6) = √6 - 1。\n② 若 ∠BEF 为钝角（点 G 在 BE 延长线上）：BE = BG - EG = ((√3 - √2)/2)BF，则 ((2√3 - √2)/2)BF = 5√3，解得 BF = 6 + √6 > 5，点 F 落在边 AB 外，舍去。\n综上，AF = √6 - 1。"
+        }
       ]
     },
     {
@@ -53,16 +163,84 @@ window.JINAN_PAPERS.push({
       title: "三、解答题（本大题共10个小题，共90分）",
       type: "blank",
       questions: [
-        { num: 16, score: 7, stem: "（本小题满分 7 分）计算：sin45° - 2cos60° - 3tan30° + tan60°。", answerPending: true },
-        { num: 17, score: 7, visual: "math9-lx-fin-q17", stem: "（本小题满分 7 分）如图，点 D，E 分别是 △ABC 的边 AB，AC 上的点，连接 DE，DE // BC，△ABC 的角平分线 AF 交 DE 于点 G。\n（1）求证：△ADE ∽ △ABC；\n（2）若 DE/BC = 4/7，AG = 2，求 FG 的长。", answerPending: true },
-        { num: 18, score: 7, visual: "math9-lx-fin-q18", stem: "（本小题满分 7 分）如图，在等腰三角形 ABC 中，AB = AC = 5，sinA = 3/5，BD ⊥ AC，垂足为点 D。\n（1）求 AD 的长；\n（2）求 cosC 的值。", answerPending: true },
-        { num: 19, score: 8, stem: "（本小题满分 8 分）2025年9月3日上午，军事航天部队、网络空间部队、信息支援部队、联勤保障部队这 4 支战略兵种首次集中亮相阅兵场。某班级计划举办手抄报展览，确定了 A：军事航天部队；B：网络空间部队；C：信息支援部队；D：联勤保障部队 4 个主题。\n（1）若小华随机选择其中一个主题，则选到 A 的概率是__________；\n（2）若小明和小亮每人随机选择其中一个主题，请用列表或画树状图的方法，求至少一人选到 C 的概率。", answerPending: true },
-        { num: 20, score: 8, visual: "math9-lx-fin-q20", stem: "（本小题满分 8 分）为方便乘客进出，地铁公司计划将某出入口的楼梯通道改造成无障碍通道。如图，在地铁出入口 P 处，原楼梯通道的长度 PA 为 2 m，倾斜角为 20°，调整后的无障碍通道的倾斜角为 4.5°。\n（1）求地铁出入口 P 处距离水平地面的高度；\n（2）求调整后的无障碍通道在水平方向上延伸的距离 AB。（结果精确到 0.001 m。参考数据：sin20°≈0.342，cos20°≈0.940，tan20°≈0.364，sin4.5°≈0.078，cos4.5°≈0.997，tan4.5°≈0.079）", answerPending: true },
-        { num: 21, score: 9, visual: "math9-lx-fin-q21", stem: "（本小题满分 9 分）如图，在 Rt△ABC 中，∠C = 90°，D 是斜边 AB 上的一点，以 BD 为直径的 ⊙O 与边 AC 相切于点 E。\n（1）求证：BE 平分 ∠ABC；\n（2）若 BE = 5，BC = 4，求 ⊙O 半径的长。", answerPending: true },
-        { num: 22, score: 10, visual: "math9-lx-fin-q22", stem: "（本小题满分 10 分）在某次消防实战演练中，从水枪喷水口 O 处喷出的水流呈抛物线形状，落到高楼外墙上的点 A 处，当水流到喷水口的水平距离为 3 m 时，达到最高点，此时喷出水流的高度为 18 m。\n（1）求 y 关于 x 的函数表达式；\n（2）已知水枪喷水口 O 处到高楼外墙的水平距离为 4 m，高楼外墙上的点 B 处距离地面的高度是 17.5 m，假设将水枪喷水口平移，喷出的水流所在抛物线的形状保持不变。\n①若将水枪喷水口沿竖直方向向上平移，使喷出的水流恰好落到点 B 处，求平移的距离；\n②若将水枪喷水口沿水平方向平移，使喷出的水流恰好落到点 B 处，直接写出平移的方向和距离。", answerPending: true },
-        { num: 23, score: 10, visual: "math9-lx-fin-q23", stem: "（本小题满分 10 分）如图 1，在平面直角坐标系 xOy 中，正方形 ABCD 的边长为 3，其顶点 A，D 均在 x 轴上，顶点 B 在反比例函数 y = k/x (x > 0) 的图象上，D(-5/3, 0)。\n（1）求反比例函数的表达式；\n（2）将正方形 ABCD 向右平移 m 个单位长度得到正方形 A'B'C'D' (0 < m < 3)，其边 B'C'，A'B' 分别与反比例函数的图象交于点 E，F。\n①如图 2，当点 D' 与点 O 重合时，连接 OE，OF，EF，求 △OEF 的面积；\n②如图 3，当 tan∠B'EF = 3/4 时，求 m 的值。", answerPending: true },
-        { num: 24, score: 12, visual: "math9-lx-fin-q24", stem: "（本小题满分 12 分）二次函数 y = -x² + bx + c 的图象经过 A(-1, 0)，B(3, 0) 两点，与 y 轴交于点 C，连结 BC。\n（1）求二次函数的表达式和直线 BC 的表达式；\n（2）如图，点 D 是该二次函数在第一象限内图象上的一点，过点 D 作 x 轴的垂线 l，交 BC 于点 E，DE = √2 BE。\n①求点 D 的坐标；\n②点 M 是该二次函数图象上的一点，点 N 为点 M 关于直线 BC 的对称点，当点 N 落在直线 l 上时，求点 N 的纵坐标。", answerPending: true },
-        { num: 25, score: 12, visual: "math9-lx-fin-q25", stem: "（本小题满分 12 分）如图 1，在矩形 ABCD 中，CD = 2AD，点 E 在边 BC 的延长线上（点 E 不与点 C 重合），连接 DE，点 F 在线段 DE 上，且 ∠DAF = ∠EDC，AF 与边 CD 交于点 G。\n（1）求证：CE = 2DG；\n（2）如图 2，连接 GE，点 H 为 GE 的中点，连接 CH，若 CD = 4，求 CH 的最小值；\n（3）如图 3，点 M 为边 AB 的中点，连接 DM 交 AF 于点 N，若 NG = m，GF = n，求 AN 的长（用含 m 和 n 的式子表示）。", answerPending: true }
+        {
+          num: 16,
+          score: 7,
+          stem: "（本小题满分 7 分）计算：sin45° - 2cos60° - 3tan30° + tan60°。",
+          answer: "√2/2 - 1",
+          explanation: "解：\n原式 = √2/2 - 2 × (1/2) - 3 × (√3/3) + √3\n    = √2/2 - 1 - √3 + √3\n    = √2/2 - 1。"
+        },
+        {
+          num: 17,
+          score: 7,
+          visual: "math9-lx-fin-q17",
+          stem: "（本小题满分 7 分）如图，点 D，E 分别是 △ABC 的边 AB，AC 上的点，连接 DE，DE ∥ BC，△ABC 的角平分线 AF 交 DE 于点 G。\n（1）求证：△ADE ∽ △ABC；\n（2）若 DE/BC = 4/7，AG = 2，求 FG 的长。",
+          answer: "（1）见解析；（2）FG = 3/2",
+          explanation: "（1）证明：\n∵ DE ∥ BC，\n∴ ∠ADE = ∠B，∠AED = ∠C，\n∴ △ADE ∽ △ABC（两角分别相等的两个三角形相似）。\n\n（2）解：\n∵ △ADE ∽ △ABC，且 AG、AF 分别为 △ADE 与 △ABC 对应角 ∠DAE（即 ∠BAC）的角平分线，\n∴ AG / AF = DE / BC = 4/7。\n又 ∵ AG = 2，\n∴ 2 / AF = 4/7，解得 AF = 7/2。\n∴ FG = AF - AG = 7/2 - 2 = 3/2。"
+        },
+        {
+          num: 18,
+          score: 7,
+          visual: "math9-lx-fin-q18",
+          stem: "（本小题满分 7 分）如图，在等腰三角形 ABC 中，AB = AC = 5，sinA = 3/5，BD ⊥ AC，垂足为点 D。\n（1）求 AD 的长；\n（2）求 cosC 的值。",
+          answer: "（1）AD = 4；（2）cosC = √10 / 10",
+          explanation: "（1）解：\n∵ BD ⊥ AC，∴ ∠ADB = 90°。\n在 Rt△ABD 中，AB = 5，sinA = BD / AB = 3/5，\n∴ BD = 5 × (3/5) = 3。\n由勾股定理得 AD = √(AB² - BD²) = √(5² - 3²) = 4。\n\n（2）解：\n∵ AC = 5，AD = 4，∴ CD = AC - AD = 5 - 4 = 1。\n在 Rt△BCD 中，BD = 3，CD = 1，\n由勾股定理得 BC = √(BD² + CD²) = √(3² + 1²) = √10。\n∴ cosC = CD / BC = 1 / √10 = √10 / 10。"
+        },
+        {
+          num: 19,
+          score: 8,
+          stem: "（本小题满分 8 分）2025年9月3日上午，军事航天部队、网络空间部队、信息支援部队、联勤保障部队这 4 支战略兵种首次集中亮相阅兵场，接受党和人民检阅。为增强同学们对战略兵种的认识，某班级计划举办手抄报展览，确定了 A：军事航天部队；B：网络空间部队；C：信息支援部队；D：联勤保障部队 4 个主题。\n（1）若小华随机选择其中一个主题，则选到 A：军事航天部队的概率是__________；\n（2）若小明和小亮每人随机选择其中一个主题，请用列表或画树状图的方法，求至少一人选到 C：信息支援部队的概率。",
+          answer: "（1）1/4；（2）7/16",
+          explanation: "（1）共 4 个等可能主题，选到 A 的概率为 1/4。\n\n（2）解：列表表示所有等可能结果（横为小明，竖为小亮）：\n(A,A)、(A,B)、(A,C)、(A,D)、\n(B,A)、(B,B)、(B,C)、(B,D)、\n(C,A)、(C,B)、(C,C)、(C,D)、\n(D,A)、(D,B)、(D,C)、(D,D)。\n共有 4 × 4 = 16 种等可能结果，其中至少一人选到 C 的有 (A,C)、(B,C)、(C,A)、(C,B)、(C,C)、(C,D)、(D,C) 共 7 种，\n∴ P（至少一人选到 C）= 7/16。"
+        },
+        {
+          num: 20,
+          score: 8,
+          visual: "math9-lx-fin-q20",
+          stem: "（本小题满分 8 分）为方便乘客进出，地铁公司计划将某出入口的楼梯通道改造成无障碍通道。如图，在地铁出入口 P 处，原楼梯通道的长度 PA 为 2 m，倾斜角为 20°，调整后的无障碍通道的倾斜角为 4.5°。\n（1）求地铁出入口 P 处距离水平地面的高度；\n（2）求调整后的无障碍通道在水平方向上延伸的距离 AB。（结果精确到 0.001 m，参考数据：sin20°≈0.342，cos20°≈0.940，tan20°≈0.364，sin4.5°≈0.078，cos4.5°≈0.997，tan4.5°≈0.079）",
+          answer: "（1）0.684 m；（2）6.778 m",
+          explanation: "解：过点 P 作 PC ⊥ 水平地面，垂足为 C，则点 B、A、C 共线。\n（1）在 Rt△PAC 中，PA = 2 m，∠PAC = 20°，\nPC = PA · sin20° ≈ 2 × 0.342 = 0.684 (m)。\n答：地铁出入口 P 处距离水平地面的高度约为 0.684 m。\n\n（2）在 Rt△PAC 中，AC = PA · cos20° ≈ 2 × 0.940 = 1.880 (m)。\n在 Rt△PBC 中，∠PBC = 4.5°，\nBC = PC / tan4.5° ≈ 0.684 / 0.079 ≈ 8.6582 (m)。\n∴ AB = BC - AC ≈ 8.6582 - 1.880 = 6.7782 ≈ 6.778 (m)。\n答：调整后的无障碍通道在水平方向上延伸的距离 AB 约为 6.778 m。"
+        },
+        {
+          num: 21,
+          score: 9,
+          visual: "math9-lx-fin-q21",
+          stem: "（本小题满分 9 分）如图，在 Rt△ABC 中，∠C = 90°，D 是斜边 AB 上的一点，以 BD 为直径的 ⊙O 与边 AC 相切于点 E。\n（1）求证：BE 平分 ∠ABC；\n（2）若 BE = 5，BC = 4，求 ⊙O 半径的长。",
+          answer: "（1）见解析；（2）25/8（或 3.125）",
+          explanation: "（1）证明：连接 OE。\n∵ AC 与 ⊙O 相切于点 E，∴ OE ⊥ AC。\n又 ∵ ∠C = 90°，即 BC ⊥ AC，\n∴ OE ∥ BC，∴ ∠OEB = ∠CBE。\n∵ OB = OE，∴ ∠OBE = ∠OEB，\n∴ ∠OBE = ∠CBE，即 BE 平分 ∠ABC。\n\n（2）解：连接 DE。\n∵ BD 是 ⊙O 的直径，∴ ∠DEB = 90° = ∠C。\n由（1）知 ∠DBE = ∠CBE，\n∴ △DBE ∽ △EBC（AA），\n∴ BD / BE = BE / BC，即 BD / 5 = 5 / 4，\n解得 BD = 25/4。\n∴ ⊙O 的半径 r = BD / 2 = 25/8（即 3.125）。"
+        },
+        {
+          num: 22,
+          score: 10,
+          visual: "math9-lx-fin-q22",
+          stem: "（本小题满分 10 分）在某次消防实战演练中，从水枪喷水口 O 处喷出的水流呈抛物线形状，落到高楼外墙上的点 A 处，已知喷出水流的高度 y（m）与水流到喷水口的水平距离 x（m）之间的关系如图所示，当水流到喷水口的水平距离为 3 m 时，达到最高点，此时喷出水流的高度为 18 m。\n（1）求 y 关于 x 的函数表达式；\n（2）已知水枪喷水口 O 处到高楼外墙的水平距离为 4 m，高楼外墙上的点 B 处距离地面的高度是 17.5 m，假设将水枪喷水口平移，喷出的水流所在抛物线的形状保持不变。\n①若将水枪喷水口沿竖直方向向上平移，使喷出的水流恰好落到高楼外墙上的点 B 处，求平移的距离；\n②若将水枪喷水口沿水平方向平移，使喷出的水流恰好落到高楼外墙上的点 B 处，直接写出平移的方向和距离。",
+          answer: "（1）y = -2x² + 12x（或 y = -2(x - 3)² + 18）；（2）① 向上平移 1.5 m；② 向右平移 0.5 m 或向右平移 1.5 m",
+          explanation: "（1）解：\n由题意知抛物线顶点为 (3, 18)，设函数表达式为 y = a(x - 3)² + 18。\n因为抛物线过喷水口 O(0, 0)，代入得 9a + 18 = 0，解得 a = -2。\n∴ y = -2(x - 3)² + 18 = -2x² + 12x。\n\n（2）① 解：\n当 x = 4 时，原抛物线高度 y_A = -2(4 - 3)² + 18 = 16 (m)。\n点 B 坐标为 (4, 17.5)，设向上平移 h m，则 16 + h = 17.5，解得 h = 1.5。\n答：沿竖直方向向上平移的距离为 1.5 m。\n\n② 解：\n设水枪喷水口沿水平方向向右平移 d m（d > 0 表示向右，d < 0 表示向左），则平移后抛物线为 y = -2(x - 3 - d)² + 18。\n将 B(4, 17.5) 代入得 -2(1 - d)² + 18 = 17.5，即 (1 - d)² = 1/4，\n解得 1 - d = ±0.5，即 d₁ = 0.5 或 d₂ = 1.5（均满足 d < 4，在楼外墙左侧）。\n故平移方向和距离为：向右平移 0.5 m 或向右平移 1.5 m。"
+        },
+        {
+          num: 23,
+          score: 10,
+          visual: "math9-lx-fin-q23",
+          stem: "（本小题满分 10 分）如图 1，在平面直角坐标系 xOy 中，正方形 ABCD 的边长为 3，其顶点 A，D 均在 x 轴上，顶点 B 在反比例函数 y = k/x (x > 0) 的图象上，D(-5/3, 0)。\n（1）求反比例函数的表达式；\n（2）将正方形 ABCD 向右平移 m 个单位长度得到正方形 A'B'C'D' (0 < m < 3)，其边 B'C'，A'B' 分别与反比例函数的图象交于点 E，F。\n①如图 2，当点 D' 与点 O 重合时，连接 OE，OF，EF，求 △OEF 的面积；\n②如图 3，当 tan∠B'EF = 3/4 时，求 m 的值。",
+          answer: "（1）y = 4/x；（2）① 65/18；② m = 8/3",
+          explanation: "（1）解：\n∵ 正方形 ABCD 边长为 3，D(-5/3, 0) 且 A、D 在 x 轴上、B 在第一象限，\n∴ 点 A 横坐标为 -5/3 + 3 = 4/3，故 B(4/3, 3)。\n将 B(4/3, 3) 代入 y = k/x 得 k = (4/3) × 3 = 4，\n∴ 反比例函数表达式为 y = 4/x。\n\n（2）① 解：\n当 D' 与 O 重合时，正方形 A'B'C'D' 顶点为 O(0,0)、A'(3,0)、B'(3,3)、C'(0,3)。\n点 E 在 B'C'（y = 3）上，代入 y = 4/x 得 E(4/3, 3)；\n点 F 在 A'B'（x = 3）上，代入 y = 4/x 得 F(3, 4/3)。\n∴ C'E = 4/3，B'E = 3 - 4/3 = 5/3，A'F = 4/3，B'F = 3 - 4/3 = 5/3。\nS△OEF = S正方形OA'B'C' - S△OC'E - S△OA'F - S△EB'F\n       = 3×3 - (1/2)×3×(4/3) - (1/2)×3×(4/3) - (1/2)×(5/3)×(5/3)\n       = 9 - 2 - 2 - 25/18 = 65/18。\n\n② 解：\n向右平移 m 个单位后，D'(-5/3 + m, 0)，A'(4/3 + m, 0)，B'(4/3 + m, 3)，C'(-5/3 + m, 3)。\n由 0 < m < 3 知 E 仍在 y = 3 上，即 E(4/3, 3)，故 B'E = (4/3 + m) - 4/3 = m。\n点 F 横坐标为 4/3 + m，纵坐标为 y_F = 4 / (4/3 + m) = 12 / (4 + 3m)，\n故 B'F = 3 - 12 / (4 + 3m) = 9m / (4 + 3m)。\n在 Rt△EB'F 中，tan∠B'EF = B'F / B'E = 9 / (4 + 3m) = 3/4，\n解得 4 + 3m = 12，即 m = 8/3（满足 0 < 8/3 < 3）。"
+        },
+        {
+          num: 24,
+          score: 12,
+          visual: "math9-lx-fin-q24",
+          stem: "（本小题满分 12 分）二次函数 y = -x² + bx + c 的图象经过 A(-1, 0)，B(3, 0) 两点，与 y 轴交于点 C，连结 BC。\n（1）求二次函数的表达式和直线 BC 的表达式；\n（2）如图，点 D 是该二次函数在第一象限内图象上的一点，过点 D 作 x 轴的垂线 l，交 BC 于点 E，DE = √2 BE。\n①求点 D 的坐标；\n②点 M 是该二次函数图象上的一点，点 N 为点 M 关于直线 BC 的对称点，当点 N 落在直线 l 上时，求点 N 的纵坐标。",
+          answer: "（1）y = -x² + 2x + 3，直线 BC：y = -x + 3；（2）① D(2, 3)；② 2 + √3 或 2 - √3",
+          explanation: "（1）解：\n将 A(-1, 0)、B(3, 0) 代入 y = -x² + bx + c：\n-1 - b + c = 0 且 -9 + 3b + c = 0，解得 b = 2，c = 3。\n∴ 二次函数表达式为 y = -x² + 2x + 3。\n令 x = 0 得 C(0, 3)。设直线 BC 为 y = kx + 3，代入 B(3, 0) 得 3k + 3 = 0，k = -1，\n∴ 直线 BC 的表达式为 y = -x + 3。\n\n（2）① 解：\n设 D(t, -t² + 2t + 3)（0 < t < 3），则 E(t, -t + 3)，\nDE = (-t² + 2t + 3) - (-t + 3) = -t² + 3t = t(3 - t)。\n因为 OB = OC = 3，△OBC 为等腰直角三角形，∠OBC = 45°，直线 l ⊥ x 轴，\n故 BE = √2 (3 - t)。\n由 DE = √2 BE 得 t(3 - t) = 2(3 - t)。因为 0 < t < 3，3 - t ≠ 0，\n解得 t = 2，此时 y_D = -4 + 4 + 3 = 3。\n∴ 点 D 的坐标为 (2, 3)。\n\n② 解：\n由①知直线 l 为 x = 2。因为直线 BC（y = -x + 3，即 x + y = 3）与坐标轴夹角为 45°，\n所以点 N(2, y_N) 关于直线 BC 的对称点 M 的坐标为 (3 - y_N, 3 - 2) = (3 - y_N, 1)。\n（也可理解：直线 l：x = 2 关于直线 BC：x + y = 3 对称的直线为水平直线 y = 1，故点 M 的纵坐标必为 1。）\n将 M(x_M, 1) 代入抛物线 y = -x² + 2x + 3 得：\n-x_M² + 2x_M + 3 = 1，即 x_M² - 2x_M - 2 = 0，\n解得 x_M = 1 ± √3。\n∴ y_N = 3 - x_M = 3 - (1 ± √3) = 2 ∓ √3。\n故点 N 的纵坐标为 2 + √3 或 2 - √3。"
+        },
+        {
+          num: 25,
+          score: 12,
+          visual: "math9-lx-fin-q25",
+          stem: "（本小题满分 12 分）如图 1，在矩形 ABCD 中，CD = 2AD，点 E 在边 BC 的延长线上（点 E 不与点 C 重合），连接 DE，点 F 在线段 DE 上，且 ∠DAF = ∠EDC，AF 与边 CD 交于点 G。\n（1）求证：CE = 2DG；\n（2）如图 2，连接 GE，点 H 为 GE 的中点，连接 CH，若 CD = 4，求 CH 的最小值；\n（3）如图 3，点 M 为边 AB 的中点，连接 DM 交 AF 于点 N，若 NG = m，GF = n，求 AN 的长（用含 m 和 n 的式子表示）。",
+          answer: "（1）见解析；（2）4√5 / 5；（3）AN = m(m + n) / n",
+          explanation: "（1）证明：\n在矩形 ABCD 中，∠ADG = ∠DCE = 90°。\n又 ∵ ∠DAG = ∠DAF = ∠EDC（即 ∠CDE），\n∴ △ADG ∽ △DCE（AA），\n∴ DG / CE = AD / CD。\n∵ CD = 2AD，即 AD / CD = 1/2，\n∴ DG / CE = 1/2，即 CE = 2DG。\n\n（2）解：\n∵ CD = 4，CD = 2AD，∴ AD = 2。设 DG = x（0 < x < 4），则 CG = 4 - x，由（1）得 CE = 2x。\n在 Rt△CGE 中，H 为斜边 GE 的中点，∴ CH = (1/2)GE。\n又 GE² = CG² + CE² = (4 - x)² + (2x)² = 5x² - 8x + 16 = 5(x - 4/5)² + 64/5。\n当 x = 4/5（满足 0 < 4/5 < 4）时，GE² 取最小值 64/5，GE_min = 8√5 / 5。\n∴ CH 的最小值为 (1/2) × (8√5 / 5) = 4√5 / 5。\n\n（3）解：\n∵ M 为 AB 中点，AB = CD = 2AD，∴ AM = (1/2)AB = AD。\n又 ∵ AM ∥ CD（即 AM ∥ DG），∴ △AMN ∽ △GDN，\n∴ AN / NG = AM / DG = AD / DG。\n另一方面，在 △FDG 和 △FAD 中，∠DFG = ∠AFD（公共角），∠FDG = ∠EDC = ∠DAF = ∠FAD，\n∴ △FDG ∽ △FAD（AA），\n∴ GF / DF = DF / AF = DG / AD。\n由比例连等式得 (DG / AD)² = (GF / DF) · (DF / AF) = GF / AF。\n又由 △AMN ∽ △GDN 知 DG / AD = NG / AN = m / AN，且 GF = n，AF = AN + NG + GF = AN + m + n，\n代入得 (m / AN)² = n / (AN + m + n)，\n整理得 n·AN² - m²·AN - m²(m + n) = 0，\n因式分解得 (n·AN - m(m + n))(AN + m) = 0。\n∵ AN > 0，AN + m > 0，\n∴ AN = m(m + n) / n。"
+        }
       ]
     }
   ]

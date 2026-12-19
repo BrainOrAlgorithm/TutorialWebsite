@@ -26,6 +26,7 @@ window.JINAN_PAPERS.push({
       subtitle: "共5小题，每小题2分，满分10分",
       type: "mcq",
       passageTitle: "A · Family Fun Day",
+      passageVisual: "g7-gx-familyfun",
       passage: [
         "【活动海报】Family Fun Day — A great day with fun activities for families!",
         "★ Time: 11 am - 3 pm, Saturday, September 20\n★ Place: Lake Street, Sydney\n★ Activities:\n  • Jumping castle (弹跳城堡) -- $2\n  • Face painting (面部彩绘) -- $2\n  • Small animal farm -- $4\n  • Music from a band -- $1\n  • Fun games -- $2",
@@ -125,10 +126,10 @@ window.JINAN_PAPERS.push({
           id: "26",
           stem: "26. Which picture looks the most like (最像) Cathy's house?",
           options: [
-            { key: "A", text: "双层尖顶带烟囱与木栅栏的房屋", visual: "g7-gx-q26-a" },
-            { key: "B", text: "花园小径与对称双翼小屋", visual: "g7-gx-q26-b" },
-            { key: "C", text: "依山傍湖、繁花大树环绕且飞鸟盘旋的乡村大屋", visual: "g7-gx-q26-c" },
-            { key: "D", text: "现代双层带阳台郊区住宅", visual: "g7-gx-q26-d" }
+            { key: "A", text: "", visual: "g7-gx-q26-a" },
+            { key: "B", text: "", visual: "g7-gx-q26-b" },
+            { key: "C", text: "", visual: "g7-gx-q26-c" },
+            { key: "D", text: "", visual: "g7-gx-q26-d" }
           ],
           answer: "C",
           score: 2,
@@ -263,10 +264,10 @@ window.JINAN_PAPERS.push({
           id: "34",
           stem: "34. What's the structure (结构) for this text?",
           options: [
-            { key: "A", text: "① → ② → (③ ④ ⑤ ⑥ ⑦)", visual: "g7-gx-q34-a" },
-            { key: "B", text: "总① → 分(② ③ ④ ⑤ ⑥) → 总⑦", visual: "g7-gx-q34-b" },
-            { key: "C", text: "① → (② ③ ④ ⑤ ⑥ ⑦)", visual: "g7-gx-q34-c" },
-            { key: "D", text: "(① ②) → (③ ④ ⑤ ⑥) → ⑦", visual: "g7-gx-q34-d" }
+            { key: "A", text: "", visual: "g7-gx-q34-a" },
+            { key: "B", text: "", visual: "g7-gx-q34-b" },
+            { key: "C", text: "", visual: "g7-gx-q34-c" },
+            { key: "D", text: "", visual: "g7-gx-q34-d" }
           ],
           answer: "B",
           score: 2,
@@ -574,7 +575,7 @@ window.JINAN_PAPERS.push({
           stem: "假设你是李华。即将来学校的交换生 Peter 要寄宿在你家里，为了让 Peter 能更好地融入你的家庭，请用英文给他写一封电子邮件介绍你的家人，包括年龄、外貌、性格、职业、兴趣爱好等，以及你和家人经常一起做的事情。\n\nDear Peter,\n    I'm glad to tell you something about my family. ____________________________\n    _____________________________________________________________________\n    Hope to see you soon!\n                                                                    Yours,\n                                                                    Li Hua",
           score: 25,
           knowledgePoint: "应用文写作 · 寄宿欢迎邮件（全方位介绍家人）",
-          sampleAnswer: "Dear Peter,\n    I'm glad to tell you something about my family. There are three people in my family: my father, my mother and me.\n    My father is 40 years old. He is tall and strong with short black hair. He is a helpful doctor and he is always friendly to everyone. In his free time, he enjoys playing Chinese chess and running. My mother is 38 years old. She has long hair and big bright eyes. She is a kind English teacher who loves reading and cooking delicious Chinese food for us.\n    On weekends, we often go hiking together or watch films at home. Sometimes we play ping-pong together too. I have a warm and happy family, and I love them very much.\n    Hope to see you soon!\n                                                                    Yours,\n                                                                    Li Hua",
+          sampleAnswer: "Dear Peter,\n    I'm glad to tell you something about my family. There are three people in my family: my father, my mother and me.\n    My father is 40 years old. He is tall and strong with short black hair. He is a helpful doctor and he is always friendly to everyone. In his free time, he enjoys playing Chinese chess and running. My mother is 38 years old. She has long hair and big bright eyes. She is a kind English teacher who loves reading and cooking delicious Chinese food for us.\n    On weekends, we often go hiking together or watch films at home. Sometimes we also play ping-pong in the park. We are all excited to welcome you!\n    Hope to see you soon!\n                                                                    Yours,\n                                                                    Li Hua",
           analysis: "高分审题清单：题目要求覆盖【年龄 + 外貌 + 性格 + 职业 + 兴趣爱好 + 共同活动】六大维度！动笔前务必逐项打钩检查，避免遗漏“年龄”或“职业”。",
           handout: {
             core: "六大要点缺一不可：age / looks / personality / job / hobbies / family activities。",

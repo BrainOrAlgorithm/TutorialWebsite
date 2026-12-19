@@ -1,5 +1,5 @@
 /**
- * 泉城学库 PRO · 2026年10月济南泉景中学八年级上学期英语第一次学业质量调研（期中模拟）
+ * 泉城题库 PRO · 2026年10月济南泉景中学八年级上学期英语第一次学业质量调研（期中模拟）
  * 严格依据《济南泉景中学 2025 级八上第一次学业质量调研英语试题》（共10页，笔试120分/全卷150分）1:1 逐字录入，
  * 涵盖阅读A-D（自然新闻/跨性格友谊/美国女生画汉字“曾”/AI自习室理性思考）、七选五、补全对话、两株植物完形、
  * 选题填空、上海动物园明星孟加拉虎“红糖”语法填空、5图情境运用与作文《A Sweet Family Memory》。
@@ -23,7 +23,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   examTime: "笔试 100 分钟（笔试 120 分 / 含听力总分 150 分）",
-  summary: "完整收录《济南泉景中学 2025级八上第一次学业质量调研英语试题》笔试全部 66 题（第21–86题，满分 120 分）：阅读理解涵盖自然新闻三联卡、跨性格雨伞友谊、美国大学生 Lena 手绘愤怒机器人汉字“曾”（含 4 幅选项图）、理性审视“AI自习室”与 DeepSeek 免费工具；配套七选五、补全对话、室内外两株植物完形、选词填空、上海动物园明星虎“红糖”语法填空、5幅1:1全彩情境运用插图与高分范文！",
+  summary: "完整收录《济南泉景中学 2025级八上第一次学业质量调研英语试题》笔试全部 66 题（第21–86题，满分 120 分）：阅读理解涵盖自然新闻三联卡、跨性格雨伞友谊、美国大学生 Lena 手绘愤怒机器人汉字“曾”（含 4 幅原卷超清选项图）、理性审视“AI自习室”与 DeepSeek 免费工具；配套七选五、补全对话、室内外两株植物完形、选题填空、上海动物园明星虎“红糖”语法填空、5幅1:1原卷超清情境运用插图与高分范文！",
   sections: [
     {
       id: "qj-read-a",
@@ -235,10 +235,10 @@ window.JINAN_PAPERS.push({
           num: 32,
           stem: "Which girl in the following picture is probably Lena?",
           options: [
-            { key: "A", text: "A", visual: "en8-qj-oct-q32-a" },
-            { key: "B", text: "B", visual: "en8-qj-oct-q32-b" },
-            { key: "C", text: "C", visual: "en8-qj-oct-q32-c" },
-            { key: "D", text: "D", visual: "en8-qj-oct-q32-d" }
+            { key: "A", text: "", visual: "en8-qj-oct-q32-a" },
+            { key: "B", text: "", visual: "en8-qj-oct-q32-b" },
+            { key: "C", text: "", visual: "en8-qj-oct-q32-c" },
+            { key: "D", text: "", visual: "en8-qj-oct-q32-d" }
           ],
           answer: "C",
           analysis: "由第二段“'ceng', meaning 'once', looks like an angry robot. One day, she spent 30 minutes drawing 'ceng'”可知，图中 C 女孩正在纸上绘制愤怒机器人形状的汉字“曾”，与文意完全契合。选 C。",

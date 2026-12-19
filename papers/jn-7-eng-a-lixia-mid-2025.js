@@ -10,31 +10,31 @@ window.EXAM_PAPERS.push({
   term: "期中",
   totalScore: 150,
   duration: 120,
-  sourceNote: "2025-2026 学年第一学期七年级期中教学质量检测 英语试题（2025.11 · 历下区，含官方参考答案及逐题解析）",
+  sourceNote: "2025-2026 学年第一学期七年级期中教学质量检测英语试题（2025.11 · 历下区，原卷 PDF 核校，含笔试官方参考答案及范文；原卷未附听力答案）",
   sections: [
     {
-      name: "第一部分 听力（略，保留题干选项供自测）",
+      name: "第一部分 听力（含原卷完整题干选项，共20小题；每小题1.5分，满分30分）",
       questions: [
-        { num: "1", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Sit down, please!", "B. Good afternoon", "C. Thank you"] },
-        { num: "2", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. He has a pencil.", "B. She is my aunt.", "C. It is a lake."] },
-        { num: "3", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Is this your eraser?", "B. Do you have a computer?", "C. Are there any lockers?"] },
-        { num: "4", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. I can’t play the piano.", "B. She doesn’t live in China.", "C. My bag isn’t on the desk."] },
-        { num: "5", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Where are my glasses?", "B. How old is the boy?", "C. Who’s your class teacher?"] },
-        { num: "6", type: "choice", score: 1.5, text: "What’s the girl’s last name?", options: ["A. Cindy.", "B. Black.", "C. Brown."] },
-        { num: "7", type: "choice", score: 1.5, text: "What fruit does Tom’s brother like?", options: ["A. Apples.", "B. Oranges.", "C. Pears."] },
-        { num: "8", type: "choice", score: 1.5, text: "Where is the boy’s English book?", options: ["A. In the schoolbag.", "B. On the bed.", "C. Under the table."] },
-        { num: "9", type: "choice", score: 1.5, text: "Who is the tall man?", options: ["A. Mike’s uncle.", "B. Mike’s father.", "C. Mike’s teacher."] },
-        { num: "10", type: "choice", score: 1.5, text: "How many baby chickens are there on the farm?", options: ["A. Nine.", "B. Ten.", "C. Eleven."] },
-        { num: "11", type: "choice", score: 1.5, text: "What’s wrong with the boy?", options: ["A. He is ill.", "B. He is lost.", "C. He is late."] },
-        { num: "12", type: "choice", score: 1.5, text: "Who helps the boy?", options: ["A. Ms Miller.", "B. Ms Smith.", "C. Mr Green."] },
-        { num: "13", type: "choice", score: 1.5, text: "Which classroom is for English class?", options: ["A. Room 207.", "B. Room 217.", "C. Room 270."] },
-        { num: "14", type: "choice", score: 1.5, text: "What color is the dining hall?", options: ["A. Red.", "B. Blue.", "C. White."] },
-        { num: "15", type: "choice", score: 1.5, text: "Where might they have the conversation?", options: ["A. In the dining hall.", "B. In the music hall.", "C. In the classroom building."] },
-        { num: "16", type: "choice", score: 1.5, text: "What is Lucy’s father like?", options: ["A. Shy.", "B. Strict.", "C. Kind."] },
-        { num: "17", type: "choice", score: 1.5, text: "What does Lucy’s mother do?", options: ["A. She’s a doctor.", "B. She’s a teacher.", "C. She’s a nurse."] },
-        { num: "18", type: "choice", score: 1.5, text: "Who are sitting in the middle of the photo?", options: ["A. Lucy’s parents.", "B. Lucy’s grandparents.", "C. Lucy’s cousins."] },
-        { num: "19", type: "choice", score: 1.5, text: "What does Lily like doing?", options: ["A. Reading.", "B. Drawing.", "C. Gardening."] },
-        { num: "20", type: "choice", score: 1.5, text: "How many people are there in Lucy’s family?", options: ["A. Four.", "B. Five.", "C. Six."] }
+        { num: "听1", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Sit down, please!", "B. Good afternoon", "C. Thank you"] },
+        { num: "听2", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. He has a pencil.", "B. She is my aunt.", "C. It is a lake."] },
+        { num: "听3", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Is this your eraser?", "B. Do you have a computer?", "C. Are there any lockers?"] },
+        { num: "听4", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. I can’t play the piano.", "B. She doesn’t live in China.", "C. My bag isn’t on the desk."] },
+        { num: "听5", type: "choice", score: 1.5, text: "听录音，从每组句子中选出一个你所听到的句子。", options: ["A. Where are my glasses?", "B. How old is the boy?", "C. Who’s your class teacher?"] },
+        { num: "听6", type: "choice", score: 1.5, text: "What’s the girl’s last name?", options: ["A. Cindy.", "B. Black.", "C. Brown."] },
+        { num: "听7", type: "choice", score: 1.5, text: "What fruit does Tom’s brother like?", options: ["A. Apples.", "B. Oranges.", "C. Pears."] },
+        { num: "听8", type: "choice", score: 1.5, text: "Where is the boy’s English book?", options: ["A. In the schoolbag.", "B. On the bed.", "C. Under the table."] },
+        { num: "听9", type: "choice", score: 1.5, text: "Who is the tall man?", options: ["A. Mike’s uncle.", "B. Mike’s father.", "C. Mike’s teacher."] },
+        { num: "听10", type: "choice", score: 1.5, text: "How many baby chickens are there on the farm?", options: ["A. Nine.", "B. Ten.", "C. Eleven."] },
+        { num: "听11", type: "choice", score: 1.5, text: "What’s wrong with the boy?", options: ["A. He is ill.", "B. He is lost.", "C. He is late."] },
+        { num: "听12", type: "choice", score: 1.5, text: "Who helps the boy?", options: ["A. Ms Miller.", "B. Ms Smith.", "C. Mr Green."] },
+        { num: "听13", type: "choice", score: 1.5, text: "Which classroom is for English class?", options: ["A. Room 207.", "B. Room 217.", "C. Room 270."] },
+        { num: "听14", type: "choice", score: 1.5, text: "What color is the dining hall?", options: ["A. Red.", "B. Blue.", "C. White."] },
+        { num: "听15", type: "choice", score: 1.5, text: "Where might they have the conversation?", options: ["A. In the dining hall.", "B. In the music hall.", "C. In the classroom building."] },
+        { num: "听16", type: "choice", score: 1.5, text: "What is Lucy’s father like?", options: ["A. Shy.", "B. Strict.", "C. Kind."] },
+        { num: "听17", type: "choice", score: 1.5, text: "What does Lucy’s mother do?", options: ["A. She’s a doctor.", "B. She’s a teacher.", "C. She’s a nurse."] },
+        { num: "听18", type: "choice", score: 1.5, text: "Who are sitting in the middle of the photo?", options: ["A. Lucy’s parents.", "B. Lucy’s grandparents.", "C. Lucy’s cousins."] },
+        { num: "听19", type: "choice", score: 1.5, text: "What does Lily like doing?", options: ["A. Reading.", "B. Drawing.", "C. Gardening."] },
+        { num: "听20", type: "choice", score: 1.5, text: "How many people are there in Lucy’s family?", options: ["A. Four.", "B. Five.", "C. Six."] }
       ]
     },
     {
@@ -42,7 +42,8 @@ window.EXAM_PAPERS.push({
       questions: [
         {
           num: "1", type: "choice", score: 2,
-          illustration: "eng7a_lx_mid_2025_invite",
+          passageTitle: "A 篇 · Kate's 12th Birthday Invitation Card",
+          passageVisual: "eng7a_lx_mid_2025_invite",
           passage: "Kate is a girl from the UK. She will have her 12th birthday party next month. So she makes an invitation (邀请) card for her friends.",
           text: "1. What is Kate’s party for?",
           options: ["A. Her new house.", "B. Her birthday.", "C. Her new school.", "D. Her pet’s birthday."],
@@ -83,7 +84,7 @@ window.EXAM_PAPERS.push({
         },
         { num: "17", type: "choice", score: 2, text: "17. Why does the Waldorf school believe in “slow learning”?", options: ["A. Because it makes learning very fast.", "B. Because it studies many different things.", "C. Because it gives students less homework.", "D. Because it helps students understand better."], answer: "D" },
         { num: "18", type: "choice", score: 2, text: "18. What makes Finland’s forest schools different?", options: ["A. Students study plants in a city park.", "B. Students can play with animals in class.", "C. Students have most of the classes in nature.", "D. Students only learn maths and language arts."], answer: "C" },
-        { num: "19", type: "choice", score: 2, illustration: "eng7a_lx_mid_2025_q19", text: "19. What is the structure of the text?", options: ["A. ① → (②, ③) → ④", "B. ① → (②, ③, ④) → ⑤", "C. (①, ②) → ③ → (④, ⑤)", "D. ① → (②, ③, ④, ⑤)"], answer: "B" },
+        { num: "19", type: "choice", score: 2, illustration: "eng7a_lx_mid_2025_q19", text: "19. What is the structure of the text?", options: ["A. ① → (②, ③) → ④ → ⑤", "B. ① → (②, ③, ④) → ⑤", "C. (①, ②) → ③ → (④, ⑤)", "D. ① → (②, ③, ④, ⑤)"], answer: "B" },
         { num: "20", type: "choice", score: 2, text: "20. What does the writer mainly want to tell us?", options: ["A. Learning can be anywhere.", "B. Finland has the best schools.", "C. Schools are important for kids.", "D. Deserts are difficult places."], answer: "A" }
       ]
     },
@@ -149,7 +150,8 @@ window.EXAM_PAPERS.push({
         { num: "60", type: "fill", score: 2, illustration: "eng7a_lx_mid_2025_q60", text: "A: _________________?\nB: Yes, there is. It’s behind the art hall, near the sports field.", answer: "Is there a gym in your school?" },
         {
           num: "61", type: "essay", score: 25,
-          text: "假定你是李华，来自新加坡的 Tom 在国际青少年发展论坛上发布了一则征友贴。你看到帖子后，想和他成为朋友。请你用英语给他写一封回帖，表达你的交友意愿，介绍你和你的家人，并分享你的学校生活，让他更好地了解你。\n注意：1. 词数 100 左右；2. 可适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
+          illustration: "eng7a_lx_mid_2025_q61_forum",
+          text: "假定你是李华，来自新加坡的 Tom 在国际青少年发展论坛上发布了一则征友贴。你看到帖子后，想和他成为朋友。请你用英语给他写一封回帖，表达你的交友意愿，介绍你和你的家人，并分享你的学校生活，让他更好地了解你。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
           answer: "【官方例文】Hello, Tom! I’m Li Hua, a Grade 7 student from China. I saw your post in the forum and really want to be your friend. I live with my parents in a warm family. My dad likes playing sports, and my mom enjoys cooking delicious food. We often go hiking on weekends. At school, I have many friendly classmates and caring teachers. My favorite subject is English because it’s fun to learn new words and talk with others. After class, I join the football club and play with my friends. It makes me strong and happy. I hope we can share our daily lives and learn from each other. Please write to me."
         }
       ]

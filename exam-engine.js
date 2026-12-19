@@ -1,5 +1,5 @@
 /**
- * 泉城学库 2.0 旗舰引擎 · Exam Studio Pro
+ * 泉城题库 2.0 旗舰引擎 · Exam Studio Pro
  * 功能：桌面端左文右题分栏阅读 + 实时答题卡侧栏 + 专注计时器 + 护眼纸质/暗夜主题 + 字号调节
  *       英文原文/范文听读 + 疑难标记 + 单大题即时核对 + 跨卷自动错题本 + 3模式印刷级 Word(.doc)导出（含2x高清PNG插图）
  */
@@ -27,8 +27,11 @@
 
   const defaultPrefs = {
     splitView: true,
+    splitRatio: 52,
+    sheetCollapsed: false,
     theme: "light", // light | paper | dark
-    fontSize: 16
+    fontSize: 17,
+    fontFamily: "sans" // sans | serif | kai
   };
 
   const engineState = {
@@ -51,6 +54,7 @@
     timerHandle: null,
     mobileSheetOpen: false,
     exportPaperId: null,
+    zoomSpotlight: null,
     prefs: Object.assign({}, defaultPrefs, loadJSON(PREFS_KEY, {}))
   };
 
@@ -367,20 +371,406 @@
     return String(stem || "").replace(/^【图片情景：[^】]+】\s*/u, "");
   }
 
-  function openZoomModal(visualId, title) {
+  // ==================== 聚光灯 · 可拖拽悬浮对照看图引擎 ====================
+  const zoomFloatState = {
+    inited: false,
+    scale: 1,
+    baseWidth: 0
+  };
+
+  function updateZoomPctUI() {
+    const pctBtn = document.getElementById("imgZoomPctBtn");
+    if (pctBtn) pctBtn.textContent = `${Math.round(zoomFloatState.scale * 100)}%`;
+  }
+
+  window.__zoomStep = function (delta) {
+    const body = document.getElementById("imgZoomBody");
+    const el = body && body.firstElementChild;
+    if (!el) return;
+    if (delta === 0) {
+      zoomFloatState.scale = 1;
+      zoomFloatState.baseWidth = 0;
+      body.classList.remove("is-zoomed");
+      el.style.removeProperty("width");
+      el.style.removeProperty("max-width");
+      el.style.removeProperty("max-height");
+      updateZoomPctUI();
+      return;
+    }
+    if (!zoomFloatState.baseWidth) {
+      const rect = el.getBoundingClientRect();
+      zoomFloatState.baseWidth = Math.max(rect.width || 520, 260);
+    }
+    zoomFloatState.scale = Math.min(3, Math.max(0.5, +(zoomFloatState.scale + delta).toFixed(2)));
+    body.classList.add("is-zoomed");
+    el.style.setProperty("width", `${Math.round(zoomFloatState.baseWidth * zoomFloatState.scale)}px`, "important");
+    el.style.setProperty("max-width", "none", "important");
+    el.style.setProperty("max-height", "none", "important");
+    updateZoomPctUI();
+  };
+
+  function clampFloatingPanel(panel) {
+    if (!panel || panel.classList.contains("hidden")) return;
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const rect = panel.getBoundingClientRect();
+    const minVisibleX = Math.min(160, rect.width);
+    const minLeft = -(rect.width - minVisibleX);
+    const maxLeft = vw - minVisibleX;
+    const minTop = 8;
+    const maxTop = Math.max(8, vh - 52);
+    const nextLeft = Math.min(maxLeft, Math.max(minLeft, rect.left));
+    const nextTop = Math.min(maxTop, Math.max(minTop, rect.top));
+    panel.style.left = `${Math.round(nextLeft)}px`;
+    panel.style.top = `${Math.round(nextTop)}px`;
+  }
+
+  function initFloatingZoomControls() {
+    if (zoomFloatState.inited) return;
+    const panel = document.getElementById("imgZoomModal");
+    const header = document.getElementById("imgZoomDragHeader");
+    const body = document.getElementById("imgZoomBody");
+    const resizer = document.getElementById("imgZoomResizer");
+    if (!panel || !header || !body) return;
+    zoomFloatState.inited = true;
+
+    const startPanelDrag = (e) => {
+      if (e.button !== 0) return;
+      if (e.target.closest("button")) return;
+      e.preventDefault();
+      const startX = e.clientX;
+      const startY = e.clientY;
+      const rect = panel.getBoundingClientRect();
+      const origLeft = rect.left;
+      const origTop = rect.top;
+      panel.classList.add("is-dragging");
+      document.body.classList.add("is-img-dragging");
+
+      const onMove = (ev) => {
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+        const curRect = panel.getBoundingClientRect();
+        const minVisibleX = Math.min(160, curRect.width);
+        const rawLeft = origLeft + (ev.clientX - startX);
+        const rawTop = origTop + (ev.clientY - startY);
+        const clampedLeft = Math.min(vw - minVisibleX, Math.max(-(curRect.width - minVisibleX), rawLeft));
+        const clampedTop = Math.min(Math.max(8, vh - 52), Math.max(8, rawTop));
+        panel.style.left = `${Math.round(clampedLeft)}px`;
+        panel.style.top = `${Math.round(clampedTop)}px`;
+      };
+
+      const onUp = () => {
+        panel.classList.remove("is-dragging");
+        document.body.classList.remove("is-img-dragging");
+        window.removeEventListener("pointermove", onMove);
+        window.removeEventListener("pointerup", onUp);
+        window.removeEventListener("pointercancel", onUp);
+      };
+
+      window.addEventListener("pointermove", onMove);
+      window.addEventListener("pointerup", onUp);
+      window.addEventListener("pointercancel", onUp);
+    };
+
+    header.addEventListener("pointerdown", startPanelDrag);
+
+    // 未放大时按住图片本身亦可直接四周自由拖动浮窗；放大后拖动图片用于平移浏览细节
+    body.addEventListener("pointerdown", (e) => {
+      if (e.button !== 0) return;
+      if (!body.classList.contains("is-zoomed")) {
+        startPanelDrag(e);
+        return;
+      }
+      e.preventDefault();
+      const startX = e.clientX;
+      const startY = e.clientY;
+      const startScrollL = body.scrollLeft;
+      const startScrollT = body.scrollTop;
+      body.classList.add("is-panning");
+      const onMove = (ev) => {
+        body.scrollLeft = startScrollL - (ev.clientX - startX);
+        body.scrollTop = startScrollT - (ev.clientY - startY);
+      };
+      const onUp = () => {
+        body.classList.remove("is-panning");
+        window.removeEventListener("pointermove", onMove);
+        window.removeEventListener("pointerup", onUp);
+        window.removeEventListener("pointercancel", onUp);
+      };
+      window.addEventListener("pointermove", onMove);
+      window.addEventListener("pointerup", onUp);
+      window.addEventListener("pointercancel", onUp);
+    });
+
+    // 右下角自由缩放浮窗宽高
+    if (resizer) {
+      resizer.addEventListener("pointerdown", (e) => {
+        if (e.button !== 0) return;
+        e.preventDefault();
+        e.stopPropagation();
+        const startX = e.clientX;
+        const startY = e.clientY;
+        const rect = panel.getBoundingClientRect();
+        const bodyRect = body.getBoundingClientRect();
+        const startW = rect.width;
+        const startH = rect.height;
+        panel.classList.add("is-resizing");
+
+        const onMove = (ev) => {
+          const vw = window.innerWidth;
+          const vh = window.innerHeight;
+          const nextW = Math.min(vw - 24, Math.max(320, Math.round(startW + (ev.clientX - startX))));
+          const nextH = Math.min(vh - 24, Math.max(240, Math.round(startH + (ev.clientY - startY))));
+          const bodyAvailH = Math.max(150, nextH - 84);
+          panel.style.width = `${nextW}px`;
+          panel.style.height = `${nextH}px`;
+          body.style.maxHeight = "none";
+          body.style.setProperty("--zoom-img-max-h", `${Math.max(140, bodyAvailH - 28)}px`);
+          if (!body.classList.contains("is-zoomed")) {
+            zoomFloatState.baseWidth = 0;
+          }
+        };
+
+        const onUp = () => {
+          panel.classList.remove("is-resizing");
+          window.removeEventListener("pointermove", onMove);
+          window.removeEventListener("pointerup", onUp);
+          window.removeEventListener("pointercancel", onUp);
+        };
+
+        window.addEventListener("pointermove", onMove);
+        window.addEventListener("pointerup", onUp);
+        window.addEventListener("pointercancel", onUp);
+      });
+    }
+
+    // 支持 Ctrl + 滚轮缩放图片
+    body.addEventListener("wheel", (e) => {
+      if (!e.ctrlKey) return;
+      e.preventDefault();
+      window.__zoomStep(e.deltaY < 0 ? 0.25 : -0.25);
+    }, { passive: false });
+
+    window.addEventListener("resize", () => clampFloatingPanel(panel));
+  }
+
+  function extractBaseQNum(qNumStr) {
+    const m = String(qNumStr || "").trim().match(/^(\d+)/);
+    return m ? m[1] : "";
+  }
+
+  function computeSpotlightTargets(triggerEl) {
+    if (!triggerEl || !triggerEl.closest) return null;
+
+    const qCard = triggerEl.closest(".exam-q-card[data-qcard-key]");
+    if (qCard) {
+      const fullKey = qCard.dataset.qcardKey || "";
+      const sepIdx = fullKey.indexOf("__");
+      const secId = sepIdx >= 0 ? fullKey.slice(0, sepIdx) : "";
+      const qNum = sepIdx >= 0 ? fullKey.slice(sepIdx + 2) : "";
+      const baseNum = extractBaseQNum(qNum);
+      const keys = [fullKey];
+
+      // 若属于含小题的综合大题（如 19(1)/19(2)/19(3)），自动将同一大题下全部关联小题一并清晰高亮
+      const secEl = qCard.closest(".exam-section-card");
+      if (secEl && baseNum) {
+        const subRe = new RegExp(`^${baseNum}(?:\\s*[(\\[（①-⑩.\\-]|$)`);
+        secEl.querySelectorAll(".exam-q-card[data-qcard-key]").forEach((card) => {
+          const k = card.dataset.qcardKey || "";
+          if (!k || keys.includes(k)) return;
+          const idx = k.indexOf("__");
+          const s = idx >= 0 ? k.slice(0, idx) : "";
+          const n = idx >= 0 ? k.slice(idx + 2) : "";
+          if (s === secId && subRe.test(String(n).trim())) {
+            keys.push(k);
+          }
+        });
+      }
+      return { type: "qcards", keys, primaryKey: fullKey };
+    }
+
+    const secCard = triggerEl.closest(".exam-section-card[data-sec-id]");
+    if (secCard) {
+      return { type: "section", secId: secCard.dataset.secId };
+    }
+
+    const wbCard = triggerEl.closest(".wb-card");
+    if (wbCard) {
+      return { type: "element", el: wbCard };
+    }
+
+    const modalCard = triggerEl.closest("#questionModal .modal-card");
+    if (modalCard) {
+      return { type: "element", el: modalCard };
+    }
+
+    return null;
+  }
+
+  function applyZoomSpotlight() {
+    document.querySelectorAll(".is-zoom-spotlight").forEach((el) => el.classList.remove("is-zoom-spotlight"));
+    const modal = document.getElementById("imgZoomModal");
+    const backdrop = document.getElementById("imgSpotlightBackdrop");
+    if (!modal || modal.classList.contains("hidden")) {
+      if (backdrop) backdrop.classList.add("hidden");
+      document.body.classList.remove("img-spotlight-active");
+      return null;
+    }
+
+    if (backdrop) backdrop.classList.remove("hidden");
+    document.body.classList.add("img-spotlight-active");
+
+    const sp = engineState.zoomSpotlight;
+    if (!sp) return null;
+
+    let primaryEl = null;
+    if (sp.type === "qcards" && Array.isArray(sp.keys)) {
+      sp.keys.forEach((k) => {
+        const el = document.getElementById(`qcard_${k}`);
+        if (el) {
+          el.classList.add("is-zoom-spotlight");
+          if (k === sp.primaryKey || !primaryEl) primaryEl = el;
+        }
+      });
+    } else if (sp.type === "section" && sp.secId) {
+      const el = document.getElementById(`sec_${sp.secId}`);
+      if (el) {
+        el.classList.add("is-zoom-spotlight");
+        primaryEl = el;
+      }
+    } else if (sp.type === "element" && sp.el && document.body.contains(sp.el)) {
+      sp.el.classList.add("is-zoom-spotlight");
+      primaryEl = sp.el;
+    }
+    return primaryEl;
+  }
+
+  function clearZoomSpotlight() {
+    engineState.zoomSpotlight = null;
+    document.querySelectorAll(".is-zoom-spotlight").forEach((el) => el.classList.remove("is-zoom-spotlight"));
+    const backdrop = document.getElementById("imgSpotlightBackdrop");
+    if (backdrop) backdrop.classList.add("hidden");
+    document.body.classList.remove("img-spotlight-active");
+  }
+
+  function positionFloatingZoomPanel(primaryEl) {
+    const panel = document.getElementById("imgZoomModal");
+    const body = document.getElementById("imgZoomBody");
+    if (!panel || !body) return;
+
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const isMobile = vw <= 768;
+    const panelW = isMobile ? Math.round(vw * 0.94) : Math.min(760, Math.max(480, Math.round(vw * 0.46)));
+    const maxBodyH = isMobile ? Math.min(Math.round(vh * 0.42), 340) : Math.min(Math.round(vh * 0.46), 460);
+
+    panel.style.width = `${panelW}px`;
+    panel.style.height = "";
+    body.style.height = "";
+    body.style.maxHeight = `${maxBodyH}px`;
+    body.style.removeProperty("--zoom-img-max-h");
+
+    // 汇总全部高亮关联题目的可视包围框（例如 19(1)+19(2)+19(3)），优先在零遮挡的空位停靠
+    const pad = isMobile ? 10 : 20;
+    const rect = panel.getBoundingClientRect();
+    const estH = Math.min(Math.max(rect.height || 340, 230), vh - pad * 2);
+
+    let left = Math.round((vw - panelW) / 2);
+    let top = Math.max(pad, Math.round(vh - estH - pad));
+
+    const spotEls = Array.from(document.querySelectorAll(".is-zoom-spotlight"));
+    const refEl = primaryEl || spotEls[0];
+
+    if (refEl) {
+      const pr = refEl.getBoundingClientRect();
+      let unionTop = pr.top;
+      let unionBottom = pr.bottom;
+      let unionLeft = pr.left;
+      let unionRight = pr.right;
+      spotEls.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < vh) {
+          unionTop = Math.min(unionTop, r.top);
+          unionBottom = Math.max(unionBottom, r.bottom);
+          unionLeft = Math.min(unionLeft, r.left);
+          unionRight = Math.max(unionRight, r.right);
+        }
+      });
+
+      const spaceBelowAll = vh - unionBottom;
+      const spaceAboveAll = unionTop;
+      const spaceRightAll = vw - unionRight;
+      const spaceBelowPrimary = vh - pr.bottom;
+      const spaceAbovePrimary = pr.top;
+
+      if (spaceBelowAll >= estH + 20) {
+        // 全部关联小题下方空间充足：零遮挡停靠在下方
+        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(unionLeft + (unionRight - unionLeft - panelW) / 2)));
+        top = Math.round(unionBottom + 14);
+      } else if (spaceAboveAll >= estH + 20) {
+        // 全部关联小题上方空间充足：零遮挡停靠在上方
+        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(unionLeft + (unionRight - unionLeft - panelW) / 2)));
+        top = Math.max(pad, Math.round(unionTop - estH - 14));
+      } else if (!isMobile && spaceRightAll >= panelW + 24) {
+        // 题目右侧有完整空位：零遮挡停靠右侧
+        left = Math.min(vw - panelW - pad, Math.round(unionRight + 16));
+        top = Math.min(vh - estH - pad, Math.max(pad, Math.round(unionTop)));
+      } else if (spaceBelowPrimary >= Math.min(estH + 16, 260)) {
+        // 至少完全避让当前点击的主小题题干，停靠于主小题正下方
+        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(pr.left + (pr.width - panelW) / 2)));
+        top = Math.min(vh - estH - pad, Math.round(pr.bottom + 14));
+      } else if (spaceAbovePrimary >= Math.min(estH + 16, 260)) {
+        left = Math.min(vw - panelW - pad, Math.max(pad, Math.round(pr.left + (pr.width - panelW) / 2)));
+        top = Math.max(pad, Math.round(pr.top - estH - 14));
+      } else {
+        // 兜底：右下角停靠（覆盖在虚化的答题卡区域），方便随时拖拽到任意角落
+        left = Math.max(pad, vw - panelW - pad);
+        top = Math.max(pad, vh - estH - pad);
+      }
+    }
+
+    panel.style.left = `${left}px`;
+    panel.style.top = `${top}px`;
+  }
+
+  function openZoomModal(visualId, title, triggerEl) {
     const svg = getIllustrationSVG(visualId);
     const modal = document.getElementById("imgZoomModal");
     const body = document.getElementById("imgZoomBody");
     const heading = document.getElementById("imgZoomTitle");
     if (!svg || !modal || !body) return;
+
+    initFloatingZoomControls();
+    const wasAlreadyOpen = !modal.classList.contains("hidden");
+
     if (heading) heading.textContent = title || "试题插图高清放大查看";
+    body.classList.remove("is-zoomed");
     body.innerHTML = svg;
     modal.classList.remove("hidden");
+
+    engineState.zoomSpotlight = computeSpotlightTargets(triggerEl);
+    const primaryEl = applyZoomSpotlight();
+
+    window.__zoomStep(0);
+    if (!wasAlreadyOpen) {
+      positionFloatingZoomPanel(primaryEl);
+      // 图片异步加载完成后再微调防越界
+      const img = body.querySelector("img");
+      if (img && !img.complete) {
+        img.addEventListener("load", () => positionFloatingZoomPanel(primaryEl), { once: true });
+      }
+    }
   }
 
   function closeZoomModal() {
     const modal = document.getElementById("imgZoomModal");
+    const body = document.getElementById("imgZoomBody");
     if (modal) modal.classList.add("hidden");
+    if (body) body.classList.remove("is-zoomed");
+    zoomFloatState.scale = 1;
+    zoomFloatState.baseWidth = 0;
+    updateZoomPctUI();
+    clearZoomSpotlight();
   }
 
   function svgToPngDataURL(svgStr) {
@@ -477,7 +867,7 @@
       if (sec.type === "writing" || !sec.questions) return;
       if (onlySecId && sec.id !== onlySecId) return;
       sec.questions.forEach((q) => {
-        if (q.mode === "draw") return;
+        if (q.mode === "draw" || isAnswerPending(q)) return;
         const key = qKey(sec.id, q.num);
         const userVal = String(engineState.answers[key] || "").trim();
         const res = evaluateQuestion(sec, q, userVal);
@@ -551,10 +941,21 @@
     return String(optStr || "").trim().replace(/^[A-Za-z]\s*[.、:：]\s*/, "");
   }
 
+  // 原卷优先模式：暂未附官方答案的题目标记为「官方答案待补录」——可正常作答与导出原卷，但绝不误判对错、不进错题本
+  function isAnswerPending(q) {
+    if (!q) return false;
+    if (q.answerPending) return true;
+    if (q.mode === "draw") return false;
+    return String(q.answer == null ? "" : q.answer).trim() === "";
+  }
+
   function evaluateQuestion(sec, q, userVal) {
     const raw = String(userVal || "").trim();
     if (q.mode === "draw") {
       return { answered: Boolean(raw), correct: true, isDrawing: true, caseHint: false };
+    }
+    if (isAnswerPending(q)) {
+      return { answered: Boolean(raw), correct: false, pending: true, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
     }
     if (!raw) return { answered: false, correct: false, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
 
@@ -633,6 +1034,7 @@
     let answered = 0;
     let correct = 0;
     let wrong = 0;
+    let pending = 0;
     (paper.sections || []).forEach((sec) => {
       if (sec.type === "writing" || !sec.questions) return;
       sec.questions.forEach((q) => {
@@ -640,15 +1042,18 @@
         total += 1;
         const val = answersMap[qKey(sec.id, q.num)];
         const res = evaluateQuestion(sec, q, val);
+        if (res.pending) pending += 1;
         if (res.answered) {
           answered += 1;
+          if (res.pending) return;
           if (res.correct) correct += 1;
           else wrong += 1;
         }
       });
     });
-    const accuracy = total > 0 ? Math.round((correct / total) * 100) : 0;
-    return { total, answered, correct, wrong, accuracy };
+    const gradable = total - pending;
+    const accuracy = gradable > 0 ? Math.round((correct / gradable) * 100) : 0;
+    return { total, answered, correct, wrong, accuracy, pending, gradable };
   }
 
   function countEnglishWords(text) {
@@ -856,7 +1261,7 @@
     const flagged = engineState.flags.has(key);
     const drawerVisible = secGraded || engineState.showAllHandouts || engineState.openQuestionKeys.has(key);
 
-    if (engineState.submitted && engineState.wrongOnly && res.correct) {
+    if (engineState.submitted && engineState.wrongOnly && (res.correct || res.pending)) {
       return "";
     }
 
@@ -864,6 +1269,9 @@
     let statusBadge = "";
     if (q.mode === "draw") {
       statusBadge = `<span class="q-status-badge status-draw">📐 作图自测</span>`;
+    } else if (secGraded && res.pending) {
+      cardStateClass = res.answered ? "q-answered" : "";
+      statusBadge = `<span class="q-status-badge status-pending">⏳ 官方答案待补录</span>`;
     } else if (secGraded) {
       if (res.correct) {
         cardStateClass = "q-graded-correct";
@@ -893,11 +1301,17 @@
     let controlHTML = "";
 
     if (q.mode === "draw") {
+      const drawTip = isPhysics
+        ? "✏️ 请先在草稿纸上规范完成电路作图/连线，完成后展开右侧解析核对官方标准作图与得分要点。"
+        : "✏️ 本题为主观/作图题，请先在草稿纸上规范作答，完成后点击右侧按钮核对官方参考答案与得分要点。";
+      const drawBtn = isPhysics
+        ? (drawerVisible ? "收起官方作图" : "📐 核对官方参考作图")
+        : (drawerVisible ? "收起参考答案" : "📋 核对参考答案与评分要点");
       controlHTML = `
         <div class="draw-q-box">
-          <span class="draw-q-tip">✏️ 请先在草稿纸上规范完成电路作图/连线，完成后展开右侧解析核对官方标准作图与得分要点。</span>
+          <span class="draw-q-tip">${drawTip}</span>
           <button type="button" class="btn btn-outline btn-xs" data-toggle-q-ana="${escapeHTML(key)}">
-            ${drawerVisible ? "收起官方作图" : "📐 核对官方参考作图"}
+            ${drawBtn}
           </button>
         </div>
       `;
@@ -910,7 +1324,7 @@
             const selected = userVal === letter;
             let optCls = "gap-pill-btn";
             if (selected) optCls += " selected";
-            if (secGraded) {
+            if (secGraded && !res.pending) {
               const ansLetter = getOptionLetter(q.answer);
               if (letter === ansLetter) optCls += " opt-correct";
               else if (selected) optCls += " opt-wrong";
@@ -919,12 +1333,13 @@
           }).join("")}
         </div>
       `;
-    } else if (sec.type === "fill") {
+    } else if (sec.type === "fill" || ((sec.type === "mcq" || sec.type === "cloze") && (!Array.isArray(q.options) || q.options.length === 0))) {
       let inputCls = "fill-answer-input";
-      if (secGraded) {
+      if (secGraded && !res.pending) {
         inputCls += res.correct ? " input-correct" : " input-wrong";
       }
-      const placeholderText = q.placeholder || (isPhysics ? "输入物理答案（按 Enter 自动跳至下一空）..." : "输入英文答案（按 Enter 自动跳至下一空）...");
+      const isEnglish = !engineState.paper || !engineState.paper.subject || /英语|English/i.test(engineState.paper.subject);
+      const placeholderText = q.placeholder || (isPhysics ? "输入物理答案（按 Enter 自动跳至下一空）..." : (isEnglish ? "输入英文答案（按 Enter 自动跳至下一空）..." : "输入本题答案（按 Enter 自动跳至下一空）..."));
       controlHTML = `
         <div class="fill-input-wrap">
           <input
@@ -956,7 +1371,7 @@
             let optCls = "mcq-opt-btn mcq-multi-btn";
             let missedTag = "";
             if (selected) optCls += " selected";
-            if (secGraded) {
+            if (secGraded && !res.pending) {
               if (ansSet.has(letter) && selected) optCls += " opt-correct";
               else if (ansSet.has(letter) && !selected) {
                 optCls += " opt-missed";
@@ -987,7 +1402,7 @@
             const selected = getOptionLetter(userVal) === letter && Boolean(userVal);
             let optCls = hasOptDiagrams ? "mcq-opt-btn mcq-opt-diagram-btn" : "mcq-opt-btn";
             if (selected) optCls += " selected";
-            if (secGraded) {
+            if (secGraded && !res.pending) {
               const ansLetter = getOptionLetter(q.answer);
               if (letter === ansLetter) optCls += " opt-correct";
               else if (selected) optCls += " opt-wrong";
@@ -1023,9 +1438,17 @@
           <div class="q-analysis-drawer">
             <div class="q-ans-row">
               <span class="q-ans-label">参考答案</span>
-              <span class="q-ans-val">${formatDisplayAnswer(q.answer)}</span>
-              ${secGraded && !res.correct && q.mode !== "draw" ? `<span class="q-wrongbook-chip">📌 已自动收录至错题本</span>` : ""}
+              ${res.pending
+                ? `<span class="q-ans-val q-ans-pending">⏳ 官方答案待补录</span>`
+                : `<span class="q-ans-val">${formatDisplayAnswer(q.answer)}</span>`}
+              ${secGraded && !res.correct && !res.pending && q.mode !== "draw" ? `<span class="q-wrongbook-chip">📌 已自动收录至错题本</span>` : ""}
             </div>
+            ${res.pending ? `
+              <div class="q-detail-row q-pending-row">
+                <span class="q-detail-tag tag-pending">📝 说明</span>
+                <p class="q-detail-text">本套试卷暂未附官方参考答案。为确保答案绝对准确，本题答案将经名师逐题精算核验后统一补录；当前可正常作答、保存进度与导出原卷，本题暂不计分、不计入错题本。</p>
+              </div>
+            ` : ""}
             ${ansVisSVG ? `
               <div class="q-answer-figure-wrap">
                 <span class="q-detail-tag tag-ansfig">📐 官方参考作图</span>
@@ -1205,7 +1628,8 @@
   // ==================== 渲染写作大题 ====================
   function renderWritingBodyHTML(sec, secIdx) {
     const essayText = engineState.essays[sec.id] || "";
-    const wordCount = countEnglishWords(essayText);
+    const isChineseEssay = engineState.paper && engineState.paper.subject === "语文";
+    const wordCount = isChineseEssay ? essayText.replace(/\s+/g, "").length : countEnglishWords(essayText);
     const unlocked = isSectionUnlocked(secIdx);
     const showModel = engineState.submitted || engineState.showAllHandouts || engineState.openEssaySections.has(sec.id);
 
@@ -1243,13 +1667,13 @@
       <div class="writing-workspace">
         <div class="writing-box-bar">
           <span class="writing-label">✍️ 在线作文答题纸（实时自动保存草稿）</span>
-          <span class="writing-word-count" id="wc_${escapeHTML(sec.id)}">当前英文词数：<strong>${wordCount}</strong> 词</span>
+          <span class="writing-word-count" id="wc_${escapeHTML(sec.id)}">${isChineseEssay ? `当前字数：<strong>${wordCount}</strong> 字` : `当前英文词数：<strong>${wordCount}</strong> 词`}</span>
         </div>
         <textarea
           class="writing-textarea"
           rows="9"
           data-essay-sec="${escapeHTML(sec.id)}"
-          placeholder="在这里开始英文写作，写完后可对照高分范文与写作讲义自查润色..."
+          placeholder="${isChineseEssay ? "在这里开始中文作文写作，写完后可对照高分范文与讲义自查润色..." : "在这里开始英文写作，写完后可对照高分范文与写作讲义自查润色..."}"
         >${escapeHTML(essayText)}</textarea>
         <div class="writing-actions">
           <button type="button" class="btn btn-outline btn-sm" data-toggle-essay="${escapeHTML(sec.id)}">
@@ -1311,7 +1735,7 @@
       ? `
         <figure class="exam-sec-figure" data-zoom-svg="${escapeHTML(secVisualId)}" data-zoom-title="${escapeHTML(getShortSectionTitle(sec.title))} · 高清配图" title="点击放大查看高清图表">
           <div class="exam-sec-svg-wrap">${secVisualSVG}</div>
-          <figcaption class="exam-q-figcaption">📊 配套原卷图表 / 思维导图（点击放大查看）</figcaption>
+          <figcaption class="exam-q-figcaption">📊 配套原卷图表 · 思维导图（点击放大查看）</figcaption>
         </figure>
       `
       : "";
@@ -1327,6 +1751,10 @@
             ${secVisualHTML}
             ${passageHTML}
             ${optionBankHTML}
+          </div>
+          <div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左文与右题宽度" title="按住左右拖动自由调节宽度 · 双击还原默认比例">
+            <span class="split-resizer-grip" aria-hidden="true"></span>
+            <span class="split-resizer-tip" aria-hidden="true"></span>
           </div>
           <div class="exam-split-right">
             ${questionsHTML}
@@ -1396,6 +1824,8 @@
         let cls = "sheet-num-btn";
         if (q.mode === "draw") {
           cls += " is-draw";
+        } else if (secGraded && res.pending) {
+          cls += res.answered ? " is-answered is-pending" : " is-pending";
         } else if (secGraded) {
           cls += res.correct ? " is-ok" : res.partial ? " is-partial" : " is-err";
         } else if (res.answered) {
@@ -1432,14 +1862,20 @@
       </div>
 
       <div class="sheet-prefs-bar">
-        <button type="button" class="pref-chip ${engineState.prefs.splitView ? "active" : ""} hide-mobile-flex" data-pref-split title="阅读/完形开启左右双栏对照">
+        <button type="button" class="pref-chip ${engineState.prefs.splitView ? "active" : ""} hide-mobile-flex" data-pref-split title="阅读、完形开启左右双栏对照">
           ◫ ${engineState.prefs.splitView ? "左文右题" : "上下通栏"}
         </button>
-        <button type="button" class="pref-chip ${engineState.prefs.theme === "paper" ? "active" : ""}" data-pref-theme="paper" title="切换护眼纸质背景">📜 护眼</button>
-        <button type="button" class="pref-chip ${engineState.prefs.theme === "dark" ? "active" : ""}" data-pref-theme="dark" title="切换暗夜护眼模式">🌙 暗色</button>
-        <div class="pref-font-group">
-          <button type="button" class="pref-chip" data-pref-font="-1" title="缩小字号">A-</button>
-          <button type="button" class="pref-chip" data-pref-font="1" title="放大字号">A+</button>
+        <button type="button" class="pref-chip ${engineState.prefs.theme === "paper" ? "active" : ""}" data-pref-theme="paper" title="切换护眼纸质背景">护眼</button>
+        <button type="button" class="pref-chip ${engineState.prefs.theme === "dark" ? "active" : ""}" data-pref-theme="dark" title="切换暗夜护眼模式">暗色</button>
+        <div class="pref-font-group" role="group" aria-label="自由调节正文字号">
+          <button type="button" class="pref-chip" data-pref-font="-1" title="缩小字号（最小 14px）">A-</button>
+          <button type="button" class="pref-chip pref-font-val" data-pref-font-reset="1" title="点击还原默认 17px 字号" data-font-size-val>${Math.min(24, Math.max(14, Number(engineState.prefs.fontSize) || 17))}px</button>
+          <button type="button" class="pref-chip" data-pref-font="1" title="放大字号（最大 24px）">A+</button>
+        </div>
+        <div class="pref-family-group" role="group" aria-label="正文字体切换">
+          <button type="button" class="pref-chip ${(engineState.prefs.fontFamily || "sans") === "sans" ? "active" : ""}" data-pref-family="sans" title="MiSans 清朗屏显黑体">黑体</button>
+          <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "serif" ? "active" : ""}" data-pref-family="serif" title="思源宋体（真题印刷感）">宋体</button>
+          <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "kai" ? "active" : ""}" data-pref-family="kai" title="霞鹜文楷温润阅读体">文楷</button>
         </div>
       </div>
 
@@ -1456,7 +1892,7 @@
         ${!engineState.submitted
           ? `<button type="button" class="btn btn-primary btn-block btn-sm" data-exam-submit="1">✓ 交卷自动批改</button>`
           : `<button type="button" class="btn btn-outline btn-block btn-sm" data-exam-retry="1">🔄 清空重做本卷</button>`}
-        <button type="button" class="btn btn-outline btn-block btn-sm" data-open-export="1">📥 导出 Word 试卷 / 讲义</button>
+        <button type="button" class="btn btn-outline btn-block btn-sm" data-open-export="1">📥 导出 Word 试卷 · 讲义</button>
       </div>
     `;
   }
@@ -1473,9 +1909,14 @@
     const isFav = getBridge().isPaperFav(paper.id);
     const logged = isLoggedIn();
 
-    // 应用护眼主题与自定义字号
+    // 应用护眼主题、阅读字体、自由字号、宽屏答题卡状态与可拖拽分栏比例
+    const curFontSize = Math.min(24, Math.max(14, Number(engineState.prefs.fontSize) || 17));
+    const curSplitRatio = Math.min(68, Math.max(32, Number(engineState.prefs.splitRatio) || 52));
     root.dataset.theme = engineState.prefs.theme || "light";
-    root.style.setProperty("--exam-font-size", `${engineState.prefs.fontSize || 16}px`);
+    root.dataset.font = engineState.prefs.fontFamily || "sans";
+    root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
+    root.style.setProperty("--exam-font-size", `${curFontSize}px`);
+    root.style.setProperty("--exam-split-left", `${curSplitRatio}%`);
 
     const sectionsToRender = paper.sections
       .map((sec, idx) => ({ sec, idx }))
@@ -1487,11 +1928,29 @@
       .join("");
 
     let resultBannerHTML = "";
-    if (engineState.submitted) {
+    if (engineState.submitted && stats.gradable === 0) {
+      resultBannerHTML = `
+        <div class="exam-result-banner result-pending">
+          <div class="result-score-circle">
+            <span class="result-pct">${stats.answered}</span>
+            <span class="result-sub">已作答</span>
+          </div>
+          <div class="result-info">
+            <h3>已交卷保存：共作答 <strong>${stats.answered}</strong> / ${stats.total} 题 · 用时 ${formatTimer(engineState.elapsedSec)}</h3>
+            <p>本套试卷暂未附官方参考答案，为确保绝对准确，答案将经名师逐题精算核验后统一补录。您的作答已保存，补录后可直接核对批改。</p>
+            <div class="result-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">🔄 清空重做</button>
+            </div>
+          </div>
+        </div>
+      `;
+    } else if (engineState.submitted) {
       let comment = "错题已自动沉淀至【我的错题本】，建议逐题复盘名师讲义彻底吃透！";
       if (stats.accuracy >= 90) comment = "表现惊艳！稳居济南期末顶尖梯队，复查细节稳拿满分！";
       else if (stats.accuracy >= 75) comment = "基础扎实！重点复习错题下方的考点讲义即可快速冲刺高分段！";
       else if (stats.accuracy >= 60) comment = "已经达标！建议点击“只看错题”或导出专属错题 Word 讲义集中突破！";
+      if (stats.pending > 0) comment += `（另有 ${stats.pending} 题官方答案待补录，暂不计分。）`;
+      const wrongTotal = stats.gradable - stats.correct;
 
       resultBannerHTML = `
         <div class="exam-result-banner">
@@ -1500,13 +1959,13 @@
             <span class="result-sub">正确率</span>
           </div>
           <div class="result-info">
-            <h3>自动批改完成：答对 <strong>${stats.correct}</strong> / ${stats.total} 题 · 用时 ${formatTimer(engineState.elapsedSec)}</h3>
+            <h3>自动批改完成：答对 <strong>${stats.correct}</strong> / ${stats.gradable} 题 · 用时 ${formatTimer(engineState.elapsedSec)}</h3>
             <p>${comment}</p>
             <div class="result-actions">
               <button type="button" class="btn ${engineState.wrongOnly ? "btn-primary" : "btn-outline"} btn-sm" id="examWrongOnlyBtn">
-                ${engineState.wrongOnly ? "📋 查看全卷" : `❌ 只看错题 (${stats.total - stats.correct})`}
+                ${engineState.wrongOnly ? "📋 查看全卷" : `❌ 只看错题 (${wrongTotal})`}
               </button>
-              ${stats.total - stats.correct > 0 ? `<button type="button" class="btn btn-outline btn-sm" id="examDlWrongBtn">📝 导出错题巩固卷(.doc)</button>` : ""}
+              ${wrongTotal > 0 ? `<button type="button" class="btn btn-outline btn-sm" id="examDlWrongBtn">📝 导出错题巩固卷(.doc)</button>` : ""}
               <button type="button" class="btn btn-primary btn-sm" id="examBannerDownloadFullBtn">📘 导出全卷讲义版(.doc)</button>
               <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">🔄 清空重做</button>
             </div>
@@ -1546,7 +2005,9 @@
               <div class="exam-sticky-title">${escapeHTML(paper.shortTitle || paper.title)}</div>
               <div class="exam-sticky-prog">
                 ${engineState.submitted
-                  ? `正确 ${stats.correct}/${stats.total}（${stats.accuracy}%）`
+                  ? (stats.gradable === 0
+                    ? `已交卷 ${stats.answered}/${stats.total}（答案待补录）`
+                    : `正确 ${stats.correct}/${stats.gradable}（${stats.accuracy}%）`)
                   : `已答 ${stats.answered}/${stats.total} 题`}
                 · ⏱ <span data-timer-text>${formatTimer(engineState.elapsedSec)}</span>
               </div>
@@ -1554,13 +2015,21 @@
           </div>
 
           <div class="exam-sticky-actions hide-mobile">
+            <div class="sticky-font-ctl" role="group" aria-label="快速调节字号">
+              <button type="button" class="sticky-ctl-btn" data-pref-font="-1" title="缩小字号（最小 14px）">A-</button>
+              <button type="button" class="sticky-ctl-val" data-pref-font-reset="1" title="点击还原默认 17px 字号" data-font-size-val>${curFontSize}px</button>
+              <button type="button" class="sticky-ctl-btn" data-pref-font="1" title="放大字号（最大 24px）">A+</button>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm ${engineState.prefs.sheetCollapsed ? "btn-sheet-expand" : ""}" data-toggle-sheet-rail="1" title="收起或展开右侧答题卡，自由切换宽幕视野">
+              <span data-sheet-toggle-label>${engineState.prefs.sheetCollapsed ? "⇤ 展开答题卡" : "收起答题卡 ⇥"}</span>
+            </button>
             ${!engineState.submitted
               ? `<button type="button" class="btn btn-primary btn-sm" data-exam-submit="1">✓ 交卷批改</button>`
               : `<button type="button" class="btn btn-outline btn-sm" data-exam-retry="1">🔄 重做</button>`}
             <button type="button" class="btn btn-outline btn-sm ${engineState.showAllHandouts ? "active" : ""}" data-toggle-all-ana="1">
               ${engineState.showAllHandouts ? "🙈 收起全卷解析" : "📘 全卷解析讲义"}
             </button>
-            <button type="button" class="btn btn-outline btn-sm" data-open-export="1">📥 导出 Word / PDF</button>
+            <button type="button" class="btn btn-outline btn-sm" data-open-export="1">📥 导出 Word · PDF</button>
             <button type="button" class="btn btn-outline btn-sm" id="examTopFavBtn">${isFav ? "★ 已收藏" : "☆ 收藏"}</button>
           </div>
 
@@ -1585,7 +2054,7 @@
             <h1 class="exam-paper-title">${escapeHTML(paper.title)}</h1>
             <div class="exam-provenance-banner" aria-label="真题卷源出处档案">
               <div class="prov-item"><span class="prov-k">📍 所属地区</span><strong>${escapeHTML(prov.district)}</strong></div>
-              <div class="prov-item"><span class="prov-k">🏫 命题学校 / 教研室</span><strong>${escapeHTML(prov.sourceOrg)}</strong></div>
+              <div class="prov-item"><span class="prov-k">🏫 命题学校 · 教研室</span><strong>${escapeHTML(prov.sourceOrg)}</strong></div>
               <div class="prov-item"><span class="prov-k">📅 考试时间与类型</span><strong>${escapeHTML(prov.examDate)} · ${escapeHTML(prov.examType)}</strong></div>
               <div class="prov-item"><span class="prov-k">🗓️ 归属年份</span><strong>${escapeHTML(prov.year)}年</strong></div>
             </div>
@@ -1624,7 +2093,7 @@
             ${!engineState.submitted
               ? `<button type="button" class="btn btn-primary" data-exam-submit="1">✓ 提交全卷并自动批改</button>`
               : `<button type="button" class="btn btn-outline" data-exam-retry="1">🔄 清空重做本卷</button>`}
-            <button type="button" class="btn btn-outline" data-open-export="1">📥 导出印刷级 Word / PDF</button>
+            <button type="button" class="btn btn-outline" data-open-export="1">📥 导出印刷级 Word · PDF</button>
           </div>
         </div>
 
@@ -1632,7 +2101,7 @@
         <aside class="exam-sheet-sidebar" aria-label="实时答题卡">
           <div class="sheet-sidebar-header">
             <span>📋 实时答题卡</span>
-            <span class="sheet-sidebar-sub">点击题号秒定位</span>
+            <button type="button" class="sheet-collapse-btn" data-toggle-sheet-rail="1" title="收起右侧答题卡，获得更宽阔的刷题视野">收起 ⇥</button>
           </div>
           ${sheetInnerHTML}
         </aside>
@@ -1669,6 +2138,7 @@
     `;
 
     bindExamWorkspaceEvents(root);
+    if (engineState.zoomSpotlight) applyZoomSpotlight();
   }
 
   // ==================== 跳转与事件绑定 ====================
@@ -1704,8 +2174,13 @@
     renderExamWorkspace();
     window.scrollTo({ top: 0, behavior: "smooth" });
     const stats = computePaperStats(engineState.paper, engineState.answers);
+    if (stats.gradable === 0) {
+      getBridge().showToast(`已交卷并保存作答（${stats.answered}/${stats.total}）！本卷官方答案待补录，补录后可直接核对批改`);
+      return;
+    }
     const extra = wrongAdded > 0 ? `，${wrongAdded} 道错题已自动加入错题本` : "，全对太棒了";
-    getBridge().showToast(`批改完成！正确率 ${stats.accuracy}%（${stats.correct}/${stats.total}）${extra}`);
+    const pendingNote = stats.pending > 0 ? `（另有 ${stats.pending} 题官方答案待补录，暂不计分）` : "";
+    getBridge().showToast(`批改完成！正确率 ${stats.accuracy}%（${stats.correct}/${stats.gradable}）${extra}${pendingNote}`);
   }
 
   function retryFullPaper() {
@@ -1818,7 +2293,7 @@
 
       const zoomEl = e.target.closest("[data-zoom-svg]");
       if (zoomEl) {
-        openZoomModal(zoomEl.dataset.zoomSvg, zoomEl.dataset.zoomTitle);
+        openZoomModal(zoomEl.dataset.zoomSvg, zoomEl.dataset.zoomTitle, zoomEl);
         return;
       }
 
@@ -1857,13 +2332,57 @@
         return;
       }
 
+      const prefFamily = e.target.closest("[data-pref-family]");
+      if (prefFamily) {
+        const fam = prefFamily.dataset.prefFamily || "sans";
+        engineState.prefs.fontFamily = fam;
+        savePrefs();
+        root.dataset.font = fam;
+        root.querySelectorAll("[data-pref-family]").forEach((b) => {
+          b.classList.toggle("active", b.dataset.prefFamily === fam);
+        });
+        const names = { sans: "清朗黑体", serif: "书香宋体（真题印刷感）", kai: "温润文楷（护眼教辅感）" };
+        getBridge().showToast(`已切换至「${names[fam] || fam}」排版`);
+        return;
+      }
+
+      const prefFontReset = e.target.closest("[data-pref-font-reset]");
+      if (prefFontReset) {
+        engineState.prefs.fontSize = 17;
+        savePrefs();
+        root.style.setProperty("--exam-font-size", "17px");
+        root.querySelectorAll("[data-font-size-val]").forEach((el) => { el.textContent = "17px"; });
+        getBridge().showToast("正文字号已还原为默认 17px");
+        return;
+      }
+
       const prefFont = e.target.closest("[data-pref-font]");
       if (prefFont) {
         const delta = Number(prefFont.dataset.prefFont) || 0;
-        engineState.prefs.fontSize = Math.min(20, Math.max(14, (engineState.prefs.fontSize || 16) + delta));
+        const cur = Number(engineState.prefs.fontSize) || 17;
+        const next = Math.min(24, Math.max(14, cur + delta));
+        engineState.prefs.fontSize = next;
         savePrefs();
-        root.style.setProperty("--exam-font-size", `${engineState.prefs.fontSize}px`);
-        getBridge().showToast(`正文字号已调整为 ${engineState.prefs.fontSize}px`);
+        root.style.setProperty("--exam-font-size", `${next}px`);
+        root.querySelectorAll("[data-font-size-val]").forEach((el) => { el.textContent = `${next}px`; });
+        getBridge().showToast(`正文字号已调整为 ${next}px（支持 14–24px 自由缩放）`);
+        return;
+      }
+
+      const toggleSheetRail = e.target.closest("[data-toggle-sheet-rail]");
+      if (toggleSheetRail) {
+        engineState.prefs.sheetCollapsed = !engineState.prefs.sheetCollapsed;
+        savePrefs();
+        root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
+        root.querySelectorAll("[data-sheet-toggle-label]").forEach((el) => {
+          el.textContent = engineState.prefs.sheetCollapsed ? "⇤ 展开答题卡" : "收起答题卡 ⇥";
+        });
+        root.querySelectorAll("[data-toggle-sheet-rail]").forEach((btn) => {
+          if (btn.classList.contains("btn")) {
+            btn.classList.toggle("btn-sheet-expand", engineState.prefs.sheetCollapsed);
+          }
+        });
+        getBridge().showToast(engineState.prefs.sheetCollapsed ? "已收起答题卡，进入超宽沉浸刷题视野" : "已展开右侧实时答题卡");
         return;
       }
 
@@ -1875,10 +2394,15 @@
         } else {
           engineState.checkedSections.add(secId);
           const wrongAdded = recordWrongQuestions(engineState.paper, secId);
-          if (wrongAdded > 0) {
+          const secObj = (engineState.paper.sections || []).find((s) => s.id === secId);
+          const secQs = secObj && secObj.questions ? secObj.questions.filter((q) => q.mode !== "draw") : [];
+          const secPending = secQs.filter((q) => isAnswerPending(q)).length;
+          if (secQs.length > 0 && secPending === secQs.length) {
+            getBridge().showToast("本大题官方答案待补录，作答已保存，补录后可直接核对");
+          } else if (wrongAdded > 0) {
             getBridge().showToast(`本大题核对完成，${wrongAdded} 道错题已自动收录至错题本`);
           } else {
-            getBridge().showToast("太棒了！本大题全部答对！");
+            getBridge().showToast(secPending > 0 ? `本大题已核对题目全部答对（${secPending} 题答案待补录）` : "太棒了！本大题全部答对！");
           }
         }
         savePaperProgress();
@@ -2029,7 +2553,10 @@
         savePaperProgress();
         const wcEl = document.getElementById(`wc_${secId}`);
         if (wcEl) {
-          wcEl.innerHTML = `当前英文词数：<strong>${countEnglishWords(essayArea.value)}</strong> 词`;
+          const isCn = engineState.paper && engineState.paper.subject === "语文";
+          wcEl.innerHTML = isCn
+            ? `当前字数：<strong>${essayArea.value.replace(/\s+/g, "").length}</strong> 字`
+            : `当前英文词数：<strong>${countEnglishWords(essayArea.value)}</strong> 词`;
         }
       }
     };
@@ -2045,6 +2572,56 @@
           inputs[idx + 1].scrollIntoView({ behavior: "smooth", block: "center" });
         }
       }
+    };
+
+    // 左文右题分栏自由拖拽调宽（32%–68% 实时 60fps 缩放，双击还原默认 52%）
+    root.onpointerdown = (e) => {
+      const handle = e.target.closest("[data-split-resizer]");
+      if (!handle || e.button !== 0) return;
+      const grid = handle.closest(".exam-split-grid");
+      if (!grid) return;
+      e.preventDefault();
+      const rect = grid.getBoundingClientRect();
+      if (rect.width < 400) return;
+
+      handle.classList.add("is-dragging");
+      document.body.classList.add("is-split-resizing");
+      const tip = handle.querySelector(".split-resizer-tip");
+
+      let latestRatio = Number(engineState.prefs.splitRatio) || 52;
+      const updateFromX = (clientX) => {
+        const rawPct = ((clientX - rect.left) / rect.width) * 100;
+        const clamped = Math.round(Math.min(68, Math.max(32, rawPct)) * 10) / 10;
+        latestRatio = clamped;
+        root.style.setProperty("--exam-split-left", `${clamped}%`);
+        if (tip) tip.textContent = `${Math.round(clamped)}% · ${Math.round(100 - clamped)}%`;
+      };
+
+      updateFromX(e.clientX);
+      try { handle.setPointerCapture(e.pointerId); } catch {}
+
+      const onMove = (ev) => updateFromX(ev.clientX);
+      const onUp = () => {
+        handle.classList.remove("is-dragging");
+        document.body.classList.remove("is-split-resizing");
+        window.removeEventListener("pointermove", onMove);
+        window.removeEventListener("pointerup", onUp);
+        window.removeEventListener("pointercancel", onUp);
+        engineState.prefs.splitRatio = latestRatio;
+        savePrefs();
+      };
+      window.addEventListener("pointermove", onMove);
+      window.addEventListener("pointerup", onUp);
+      window.addEventListener("pointercancel", onUp);
+    };
+
+    root.ondblclick = (e) => {
+      const handle = e.target.closest("[data-split-resizer]");
+      if (!handle) return;
+      engineState.prefs.splitRatio = 52;
+      savePrefs();
+      root.style.setProperty("--exam-split-left", "52%");
+      getBridge().showToast("已还原左文右题默认宽度（52% · 48%）");
     };
   }
 
@@ -2087,6 +2664,7 @@
   }
 
   function closePaper() {
+    closeZoomModal();
     stopSpeech();
     stopTimerHandle();
     engineState.timerRunning = false;
@@ -2247,7 +2825,7 @@
       let qList = sec.questions || [];
       if (isWrong) {
         if (sec.type === "writing") return "";
-        qList = qList.filter((q) => !evaluateQuestion(sec, q, (answersMap || {})[qKey(sec.id, q.num)]).correct);
+        qList = qList.filter((q) => !isAnswerPending(q) && !evaluateQuestion(sec, q, (answersMap || {})[qKey(sec.id, q.num)]).correct);
         if (qList.length === 0) return "";
       }
 
@@ -2317,7 +2895,7 @@
           }
 
           if (showAns) {
-            const ansText = String(q.answer || "").split("|").join(" / ");
+            const ansText = isAnswerPending(q) ? "官方答案待补录" : String(q.answer || "").split("|").join(" / ");
             const uVal = (answersMap || {})[qKey(sec.id, q.num)];
             qHTML += `
               <div class="ans-block">
@@ -2360,14 +2938,14 @@
         <style>${buildPrintGradeWordCSS()}</style>
       </head>
       <body>
-        <p class="secret-mark">${isWrong ? "泉城学库 · 个人错题精编巩固卷" : `绝密★启用前 · ${escapeHTML(prov.sourceOrg)} · ${escapeHTML(prov.examType)}`}</p>
+        <p class="secret-mark">${isWrong ? "泉城题库 · 个人错题精编巩固卷" : `绝密★启用前 · ${escapeHTML(prov.sourceOrg)} · ${escapeHTML(prov.examType)}`}</p>
         <h1>${escapeHTML(paper.title)}</h1>
         <p class="sub-meta">📍 地区：${escapeHTML(prov.district)} ｜ 🏫 出处：${escapeHTML(prov.sourceOrg)} ｜ 📅 ${escapeHTML(prov.examDate)}（${escapeHTML(prov.year)}年）</p>
         <p class="sub-meta">${escapeHTML(paper.grade)} ${escapeHTML(paper.term)} · ${escapeHTML(paper.subject)} · ${escapeHTML(paper.examTime)}</p>
         <p class="student-line">学校：______________ &nbsp;&nbsp; 班级：__________ &nbsp;&nbsp; 姓名：__________ &nbsp;&nbsp; 考号：____________</p>
         ${scoreTableHTML}
         ${sectionsHTML}
-        <p class="footer-note">由「泉城学库 · 济南中高考全科题库与名师讲义平台」出版级排版导出（BrainOrAlgorithm/TutorialWebsite）</p>
+        <p class="footer-note">由「泉城题库 · 济南中高考全科题库与名师讲义平台」出版级排版导出（BrainOrAlgorithm/TutorialWebsite）</p>
       </body>
       </html>
     `;
@@ -2466,26 +3044,26 @@
             xmlns="http://www.w3.org/TR/REC-html40">
       <head>
         <meta charset="utf-8" />
-        <title>泉城学库 · 个人错题精编讲义</title>
+        <title>泉城题库 · 个人错题精编讲义</title>
         <style>${buildPrintGradeWordCSS()}</style>
       </head>
       <body>
-        <p class="secret-mark">泉城学库 · 个人专属错题攻克手册</p>
+        <p class="secret-mark">泉城题库 · 个人专属错题攻克手册</p>
         <h1>个人高频错题精编讲义（共 ${list.length} 题）</h1>
         <p class="sub-meta">自动归集自济南市 2026 真题套卷 · 含原卷高清配图、逐题精析与核心考点</p>
         ${itemsHTML}
-        <p class="footer-note">由「泉城学库」导出 · 坚持清零每一道错题，中高考必胜！</p>
+        <p class="footer-note">由「泉城题库」导出 · 坚持清零每一道错题，中高考必胜！</p>
       </body>
       </html>
     `;
-    triggerDocDownload(html, `泉城学库_个人错题精编讲义（共${list.length}题）.doc`);
+    triggerDocDownload(html, `泉城题库_个人错题精编讲义（共${list.length}题）.doc`);
     getBridge().showToast(`已导出个人错题讲义（共 ${list.length} 题）`);
   }
 
-  // ==================== 全局弹窗监听（图片放大 & Word导出选择） ====================
+  // ==================== 全局弹窗监听（悬浮看图关闭 & Word导出选择） ====================
   document.addEventListener("click", (e) => {
     if (!e.target) return;
-    if (e.target.id === "closeImgZoomModal" || e.target.id === "imgZoomModal") {
+    if (e.target.closest && e.target.closest("#closeImgZoomModal")) {
       closeZoomModal();
     }
     if (e.target.id === "closeExportModal" || e.target.id === "exportModal") {

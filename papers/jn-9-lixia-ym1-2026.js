@@ -573,7 +573,7 @@ window.JINAN_PAPERS.push({
           score: 2,
           knowledgePoint: "情景运用 · 一般过去时被动语态特殊疑问句",
           analysis: "图为蜿蜒在崇山峻岭间的万里长城（the Great Wall），答语为“2000多年前”，最地道简洁的问句为一般过去时被动语态：When was the Great Wall built?（亦可用主动语态 When did ancient/Chinese people build the Great Wall?）。官方答案一致。",
-          handout: { core: "专有名词 the Great Wall（首字母大写、前加 the）+ 一般过去时被动 was built。", trap: "build 的过去分词是不规则变化 built，不可写成 builded！", vocab: ["the Great Wall 万里长城", "be built 建成"] }
+          handout: { core: "专有名词 the Great Wall（首字母大写、前加 the）+ 一般过去时被动 was built。", trap: "build 的过去分词是不规则变化 built，不可写成 builded！", vocab: ["the Great Wall 万里长城", "be built 被建造"] }
         }
       ]
     },

@@ -1,0 +1,4844 @@
+(function () {
+  // =========================================================================
+  // 1. 文本与 LaTeX 清洗美化器（彻底杜绝 <br> 裸标签、$\frac$ 乱码，并激活空格联动）
+  // =========================================================================
+  function cleanLatexToUnicode(s) {
+    if (!s || s.indexOf('$') === -1) return s;
+    return s.replace(/\$([^$\n]{1,120})\$/g, function (full, expr) {
+      // 严防英文价格（如 $15 ... $20）被误识别为 LaTeX 公式吞掉美元符号
+      if (/^\d+(?:\.\d+)?(?:\s|[,.;:!?）)]|$)/.test(expr)) return full;
+      if (!/[\\^_=<>]/.test(expr) && expr.length > 16) return full;
+      var t = expr
+        .replace(/\\text\{([^}]*)\}/g, '$1')
+        .replace(/\\mathrm\{([^}]*)\}/g, '$1')
+        .replace(/\\widehat\{([^}]*)\}/g, '弧$1')
+        .replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, '($1)/($2)')
+        .replace(/\\sqrt\{([^}]*)\}/g, '√($1)')
+        .replace(/\\triangle/g, '△')
+        .replace(/\\odot/g, '⊙')
+        .replace(/\\angle/g, '∠')
+        .replace(/\\parallel/g, '∥')
+        .replace(/\\perp/g, '⊥')
+        .replace(/\\sim/g, '∽')
+        .replace(/\\cong/g, '≌')
+        .replace(/\\times/g, '×')
+        .replace(/\\cdot/g, '·')
+        .replace(/\\div/g, '÷')
+        .replace(/\\pm/g, '±')
+        .replace(/\\le\b/g, '≤')
+        .replace(/\\ge\b/g, '≥')
+        .replace(/\\ne\b/g, '≠')
+        .replace(/\\approx/g, '≈')
+        .replace(/\\pi\b/g, 'π')
+        .replace(/\\sin\b/g, 'sin')
+        .replace(/\\cos\b/g, 'cos')
+        .replace(/\\tan\b/g, 'tan')
+        .replace(/\^\{\\circ\}|\^\\circ/g, '°')
+        .replace(/\^2\b|\^\{2\}/g, '²')
+        .replace(/\^3\b|\^\{3\}/g, '³')
+        .replace(/\\,/g, ' ')
+        .replace(/\\;/g, ' ')
+        .replace(/\\ /g, ' ')
+        .replace(/\\left|\\right/g, '')
+        .replace(/\\([a-zA-Z]+)/g, '$1');
+      return t.trim();
+    });
+  }
+
+  function cleanRichText(str) {
+    if (str === null || str === undefined) return '';
+    var s = String(str);
+    // 解码常见 HTML 实体，避免原样显示 &amp; / &nbsp;
+    s = s.replace(/&amp;/gi, '&').replace(/&nbsp;/gi, ' ').replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'");
+    // 将 <br> 转为换行，保留 <u>...</u>，将 <strong>/<b> 转为 **...**
+    s = s.replace(/<br\s*\/?>/gi, '\n');
+    s = s.replace(/<(?:strong|b)>([\s\S]*?)<\/(?:strong|b)>/gi, '**$1**');
+    s = s.replace(/<(?:i|em)>([\s\S]*?)<\/(?:i|em)>/gi, '$1');
+    s = s.replace(/<p[^>]*>/gi, '').replace(/<\/p>/gi, '\n');
+    // 将完形/七选五/补全对话中的 <u>(31)</u> 或 <u> 31 </u> 转为 ____31____ 激活正文点击联动空格
+    s = s.replace(/<u>\s*[（(]?\s*(\d+)\s*[）)]?\s*<\/u>/gi, '____$1____');
+    s = cleanLatexToUnicode(s);
+    return s.trim();
+  }
+
+  // =========================================================================
+  // 2. 全站元数据标准归一化器（确保每一套试卷在任意筛选维度 100% 精准命中）
+  // =========================================================================
+  var VALID_DISTRICTS = {
+    '槐荫区': 1, '天桥区': 1, '高新区': 1, '章丘区': 1, '东南片区': 1, '济南市统考': 1,
+    '历下区': 1, '市中区': 1, '历城区': 1, '长清区': 1, '莱芜区': 1, '济阳区': 1,
+    '钢城区': 1, '平阴县': 1, '商河县': 1
+  };
+  var GRADE_MAP = { '7': '七年级', '8': '八年级', '9': '九年级', '10': '高一', '11': '高二', '12': '高三' };
+  var SUBJ_MAP = {
+    'english': '英语', 'eng': '英语', 'en': '英语',
+    'math': '数学', 'maths': '数学',
+    'physics': '物理', 'phy': '物理',
+    'chinese': '语文', 'chi': '语文', 'cn': '语文',
+    'chemistry': '化学', 'chem': '化学',
+    'biology': '生物', 'bio': '生物',
+    'history': '历史', 'his': '历史',
+    'geography': '地理', 'geo': '地理',
+    'politics': '道法/政治', '道法': '道法/政治', '政治': '道法/政治'
+  };
+
+  function normalizeGrade(raw, title) {
+    var g = String(raw || '').trim();
+    if (GRADE_MAP[g]) return GRADE_MAP[g];
+    var m = (g + ' ' + String(title || '')).match(/(七年级|八年级|九年级|高一|高二|高三)/);
+    if (m) return m[1];
+    if (/初一/.test(g + title)) return '七年级';
+    if (/初二/.test(g + title)) return '八年级';
+    if (/初三|中考/.test(g + title)) return '九年级';
+    return '七年级';
+  }
+
+  function normalizeSubject(raw, title) {
+    var s = String(raw || '').trim();
+    var low = s.toLowerCase();
+    if (SUBJ_MAP[low]) return SUBJ_MAP[low];
+    if (SUBJ_MAP[s]) return SUBJ_MAP[s];
+    var t = String(title || '');
+    var m = t.match(/(英语|数学|物理|语文|化学|历史|地理|生物)/);
+    if (m) return m[1];
+    if (/道法|政治/.test(t)) return '道法/政治';
+    return s || '英语';
+  }
+
+  function normalizeDistrict(raw, title) {
+    var d = String(raw || '').trim();
+    if (VALID_DISTRICTS[d]) return d;
+    var hay = (d + ' ' + String(title || '')).replace(/济南市中考/g, '济南统考');
+    if (/历下/.test(hay)) return '历下区';
+    if (/市中|育英|泉景/.test(hay)) return '市中区';
+    if (/槐荫/.test(hay)) return '槐荫区';
+    if (/天桥/.test(hay)) return '天桥区';
+    if (/历城|稼轩/.test(hay)) return '历城区';
+    if (/高新|逸家/.test(hay)) return '高新区';
+    if (/章丘/.test(hay)) return '章丘区';
+    if (/莱芜/.test(hay)) return '莱芜区';
+    if (/商河/.test(hay)) return '商河县';
+    if (/济阳/.test(hay)) return '济阳区';
+    if (/长清/.test(hay)) return '长清区';
+    if (/钢城/.test(hay)) return '钢城区';
+    if (/平阴/.test(hay)) return '平阴县';
+    if (/东南/.test(hay)) return '东南片区';
+    return '济南市统考';
+  }
+
+  function normalizeTerm(rawTerm, rawType, title) {
+    var hay = String(rawTerm || '') + ' ' + String(rawType || '') + ' ' + String(title || '');
+    var haySem = hay.replace(/历下区?|天下|以下|如下/g, '');
+    var isLower = /下册|下学期|[七八九]下|（下）|\(下\)|第二学期/.test(haySem);
+    var isUpper = !isLower && /上册|上学期|[七八九]上|（上）|\(上\)|第一学期/.test(haySem);
+    if (/中考|学业水平考试/.test(hay) && !/一模|二模|三模|模拟|适应/.test(hay)) return '中考真题';
+    if (/一模|第一次模拟|模拟一|模拟1/.test(hay)) return '一模';
+    if (/二模|第二次模拟|模拟二|模拟2/.test(hay)) return '二模';
+    if (/三模|第三次模拟|模拟三|模拟3/.test(hay)) return '三模';
+    if (/适应性|冲刺/.test(hay)) return '适应性模拟';
+    if (/期中/.test(hay)) return isLower ? '下册期中' : isUpper ? '上册期中' : '期中';
+    if (/期末/.test(hay)) return isLower ? '下册期末' : isUpper ? '上册期末' : '期末';
+    if (/单元|Unit\s*\d+|U\d+/i.test(hay)) return '单元测试';
+    if (/月考|学情调研|阶段性|10月|9月|4月|12月/.test(hay)) return '月考';
+    return String(rawTerm || '真题').trim() || '真题';
+  }
+
+  function normalizeYear(rawYear, title) {
+    var m = String(rawYear || '').match(/20(?:19|2\d)/);
+    if (m) return m[0];
+    var m2 = String(title || '').match(/20(?:19|2\d)/);
+    return m2 ? m2[0] : '2026';
+  }
+
+  // 规范化原生 window.JINAN_PAPERS 的所有筛选字段，保证 100% 合法可筛
+  if (Array.isArray(window.JINAN_PAPERS)) {
+    window.JINAN_PAPERS.forEach(function (p) {
+      if (!p) return;
+      p.grade = normalizeGrade(p.grade, p.title);
+      p.stage = /^高/.test(p.grade) ? 'gaokao' : 'zhongkao';
+      p.subject = normalizeSubject(p.subject, p.title);
+      p.district = normalizeDistrict(p.district || p.region, p.title);
+      p.year = normalizeYear(p.year, p.title);
+      if (!p.term) p.term = normalizeTerm(p.term, p.examType, p.title);
+    });
+  }
+
+  // =========================================================================
+  // 3. 无损桥接 window.EXAM_PAPERS -> window.JINAN_EXAMS
+  //    完整保留：阅读原文/完形原文/七选五原文/补全对话原文/阅读填空原文/独立作文/全部配图/单选多选
+  // =========================================================================
+  window.JINAN_EXAMS = window.JINAN_EXAMS || [];
+  if (Array.isArray(window.EXAM_PAPERS)) {
+    var existingIds = {};
+    (window.JINAN_PAPERS || []).forEach(function (ex) { if (ex && ex.id) existingIds[ex.id] = true; });
+    window.JINAN_EXAMS.forEach(function (ex) { if (ex && ex.id) existingIds[ex.id] = true; });
+
+    window.EXAM_PAPERS.forEach(function (p) {
+      if (!p || !p.id || existingIds[p.id]) return;
+      existingIds[p.id] = true;
+
+      var tStr = String(p.title || p.shortTitle || p.id);
+      var normG = normalizeGrade(p.grade, tStr);
+      var normS = normalizeSubject(p.subject, tStr);
+      var dist = normalizeDistrict(p.district || p.region, tStr);
+      var normYear = normalizeYear(p.year, tStr);
+      var normTerm = normalizeTerm(p.term || p.semester, p.examType || p.type, tStr + ' ' + String(p.grade || ''));
+
+      var outSecs = [];
+      (p.sections || []).forEach(function (s, idx) {
+        if (!s) return;
+        var baseTitle = cleanRichText(s.title || s.name || ('第' + (idx + 1) + '部分'));
+        var baseInst = cleanRichText(s.instructions || s.instruction || s.subtitle || '');
+        var secPassage = cleanRichText(s.passage || s.passageContent || '');
+        var secVisual = s.visualId || s.passageVisual || s.passageIllustration || s.visual || s.illustration || undefined;
+        var rawQs = [];
+        (Array.isArray(s.questions) ? s.questions : []).forEach(function (q) {
+          if (!q) return;
+          var numStr = String(q.num !== undefined && q.num !== null ? q.num : (q.id || '')).trim();
+          var rm = numStr.match(/^(\d+)\s*[-–—~～]\s*(\d+)$/);
+          if (rm) {
+            var stN = parseInt(rm[1], 10), edN = parseInt(rm[2], 10), cnt = edN - stN + 1;
+            if (cnt >= 2 && cnt <= 15) {
+              var ansRaw = String(q.answer || '').trim();
+              var isGap = /七选五|六选五|五选五/.test(baseTitle);
+              var perSc = q.score ? Math.round((q.score / cnt) * 10) / 10 : (isGap ? 2 : 1.5);
+              if (isGap) {
+                var letters = [];
+                var numd = ansRaw.match(/\d+\s*[.、:：\s]\s*([A-G])\b/gi);
+                if (numd && numd.length === cnt) {
+                  numd.forEach(function (tok) { var lm = tok.match(/([A-G])$/i); letters.push(lm ? lm[1].toUpperCase() : ''); });
+                } else {
+                  var toks = ansRaw.toUpperCase().replace(/[^A-G]+/g, ' ').trim().split(/\s+/).filter(Boolean);
+                  if (toks.length === cnt) letters = toks;
+                }
+                var opts = /五选五/.test(baseTitle) ? ['A','B','C','D','E'] : (/六选五/.test(baseTitle) ? ['A','B','C','D','E','F'] : ['A','B','C','D','E','F','G']);
+                for (var gi2 = 0; gi2 < cnt; gi2++) {
+                  var nG = stN + gi2;
+                  rawQs.push({
+                    num: String(nG), type: 'choice', score: perSc,
+                    passage: gi2 === 0 ? q.passage : undefined,
+                    passageContent: gi2 === 0 ? q.passageContent : undefined,
+                    passageTitle: gi2 === 0 ? q.passageTitle : undefined,
+                    passageIllustration: gi2 === 0 ? q.passageIllustration : undefined,
+                    text: '第 ' + nG + ' 空：请选择最佳选项',
+                    options: opts,
+                    answer: letters[gi2] || '',
+                    analysis: gi2 === 0 ? (q.explanation || q.analysis || '') : ''
+                  });
+                }
+                return;
+              }
+              // 拆分合并的阅读填空/语法填空（如 66-75）
+              var ansMap = {};
+              var aRe = /(\d+)\s*[.、:：]\s*([\s\S]*?)(?=(?:\s+\d+\s*[.、:：])|$)/g;
+              var am;
+              while ((am = aRe.exec(ansRaw)) !== null) { ansMap[parseInt(am[1], 10)] = am[2].trim(); }
+              var pSrc = String(q.passage || q.passageContent || secPassage || '');
+              for (var fi = 0; fi < cnt; fi++) {
+                var nF = stN + fi;
+                var hRe = new RegExp('(?:____' + nF + '____|\\(' + nF + '\\)|<u>\\s*\\(?' + nF + '\\)?\\s*<\\/u>)\\s*(?:\\(([a-zA-Z\\s\'-]+)\\))?');
+                var hm = pSrc.match(hRe);
+                var hint = (hm && hm[1]) ? (' (' + hm[1].trim() + ')') : '';
+                rawQs.push({
+                  num: String(nF), type: 'fill', score: perSc,
+                  passage: fi === 0 ? q.passage : undefined,
+                  passageContent: fi === 0 ? q.passageContent : undefined,
+                  passageTitle: fi === 0 ? q.passageTitle : undefined,
+                  passageIllustration: fi === 0 ? q.passageIllustration : undefined,
+                  text: '第 ' + nF + ' 空' + hint,
+                  answer: ansMap[nF] || '',
+                  analysis: fi === 0 ? (q.explanation || q.analysis || '') : ''
+                });
+              }
+              return;
+            }
+          }
+          rawQs.push(q);
+        });
+
+        function inferSectionType(secObj, qsArr, titleStr) {
+          var st = String(secObj.type || '').toLowerCase();
+          if (st === 'multiple' || st === 'multi_mcq') return 'multi_mcq';
+          if (st === 'writing' || st === 'essay') return 'writing';
+          if (st === 'cloze') return 'cloze';
+          if (st === 'gap75' || st === 'seven_five') return 'gap75';
+          var hasChoice = qsArr.some(function (q) {
+            var qt = String(q.type || '').toLowerCase();
+            return qt === 'choice' || qt === 'single' || qt === 'mcq' || (Array.isArray(q.options) && q.options.length > 0);
+          });
+          if (hasChoice || st === 'single' || st === 'choice' || st === 'mcq') {
+            if (/完形/.test(titleStr)) return 'cloze';
+            if (/七选五|六选五|五选五/.test(titleStr)) return 'gap75';
+            return 'mcq';
+          }
+          if (qsArr.length === 1 && String(qsArr[0].type || '').toLowerCase() === 'essay' && (/作文|书面表达|写作/.test(titleStr) || (qsArr[0].score || 0) >= 15)) {
+            return 'writing';
+          }
+          return 'fill';
+        }
+
+        function mapQuestion(q, qi) {
+          var rawOptions = Array.isArray(q.options) ? q.options.map(function (o) {
+            if (typeof o === 'string') return cleanRichText(o);
+            if (o && typeof o === 'object') {
+              var k = String(o.key || '').trim();
+              var tx = cleanRichText(o.text || '');
+              return o.visual ? { key: k, text: tx, visual: o.visual } : (k ? (k + '. ' + tx) : tx);
+            }
+            return '';
+          }) : undefined;
+          return {
+            num: (q.num !== undefined && q.num !== null && q.num !== '') ? q.num : (q.id !== undefined ? q.id : (qi + 1)),
+            score: q.score || 2,
+            stem: cleanRichText(q.stem || q.prompt || q.text || ''),
+            options: rawOptions,
+            visual: q.visual || q.illustration || q.imageId || q.image || undefined,
+            answer: cleanRichText(q.answer || ''),
+            analysis: cleanRichText(q.explanation || q.analysis || '')
+          };
+        }
+
+        // 检查本 section 中是否有内嵌的阅读文章（q.passageContent 或长文本 q.passage）或混入的大作文
+        var groups = [];
+        var curGroup = null;
+        var lastPassageKey = null;
+
+        rawQs.forEach(function (q, qi) {
+          if (!q) return;
+          var qTypeLow = String(q.type || '').toLowerCase();
+          var qStemCheck = String(q.stem || q.prompt || q.text || '');
+          var isSituationalQ = /情景运用|情境运用|A:\s*.*B:/.test(qStemCheck) || (q.score !== undefined && q.score > 0 && q.score < 10);
+          var isBigEssay = (qTypeLow === 'essay') && !isSituationalQ && (normS === '英语' || normS === '语文') && (
+            (q.score || 0) >= 15 ||
+            /写一篇|词数|作文|书面表达|满分\s*2[05]|满分\s*15|80\s*词|100\s*词|600\s*字/.test(qStemCheck) ||
+            (rawQs.length === 1 && /作文|书面表达|写作/.test(baseTitle))
+          );
+          if (isBigEssay) {
+            // 独立拆出作文大题
+            groups.push({
+              isEssay: true,
+              essayTitle: q.passageTitle || (/作文/.test(baseTitle) ? baseTitle : (baseTitle + ' · 书面表达作文')),
+              passage: cleanRichText(q.stem || q.prompt || q.text || ''),
+              visual: q.visual || q.illustration || q.passageIllustration || q.passageVisual || secVisual,
+              modelEssay: cleanRichText(q.sampleAnswer || q.modelEssay || q.answer || ''),
+              score: q.score || 25,
+              questions: [mapQuestion(q, qi)]
+            });
+            curGroup = null;
+            lastPassageKey = null;
+            return;
+          }
+
+          // 判断这道题是否开启了一篇新的阅读/完形/对话/填空原文
+          var qPassText = '';
+          var qPassId = null;
+          if (q.passageContent && String(q.passageContent).trim().length > 0) {
+            qPassText = cleanRichText((q.passageTitle ? ('**' + q.passageTitle + '**\n\n') : '') + q.passageContent);
+            qPassId = q.passage || q.passageTitle || ('p_' + qi);
+          } else if (q.passage && String(q.passage).trim().length > 30) {
+            qPassText = cleanRichText((q.passageTitle ? ('**' + q.passageTitle + '**\n\n') : '') + q.passage);
+            qPassId = 'text_' + qi;
+          } else if (q.passage && lastPassageKey && q.passage === lastPassageKey) {
+            // 延续上一题引用的同一个 passage ID
+            qPassId = q.passage;
+          }
+
+          if (qPassText) {
+            // 开启一个新的带原文子大题
+            curGroup = {
+              isEssay: false,
+              passageTitle: q.passageTitle || '',
+              passage: qPassText,
+              visual: q.passageIllustration || q.passageVisual || undefined,
+              rawQs: [q],
+              questions: [mapQuestion(q, qi)]
+            };
+            lastPassageKey = qPassId;
+            groups.push(curGroup);
+          } else {
+            if (!curGroup) {
+              curGroup = {
+                isEssay: false,
+                passageTitle: '',
+                passage: secPassage,
+                visual: secVisual,
+                rawQs: [],
+                questions: []
+              };
+              groups.push(curGroup);
+            }
+            curGroup.rawQs.push(q);
+            curGroup.questions.push(mapQuestion(q, qi));
+          }
+        });
+
+        // 统计普通文章分组数量，用于友好命名（如“阅读理解 · 第1篇”）
+        var passageGroupCount = groups.filter(function (g) { return !g.isEssay && g.passage; }).length;
+        var pIdx = 0;
+
+        groups.forEach(function (g, gi) {
+          var subId = (s.id || ('sec-' + idx)) + (groups.length > 1 ? ('-g' + gi) : '');
+          if (g.isEssay) {
+            outSecs.push({
+              id: subId,
+              title: g.essayTitle,
+              type: 'writing',
+              instruction: baseInst,
+              passage: g.passage,
+              visualId: g.visual,
+              modelEssay: g.modelEssay,
+              questions: g.questions
+            });
+            return;
+          }
+          var secTitle = baseTitle;
+          if (passageGroupCount > 1 && g.passage) {
+            pIdx++;
+            var label = g.passageTitle ? g.passageTitle : ('第 ' + pIdx + ' 篇');
+            secTitle = baseTitle + ' · ' + label;
+          }
+          var inferredType = inferSectionType(s, g.rawQs, secTitle);
+          outSecs.push({
+            id: subId,
+            title: secTitle,
+            type: inferredType,
+            instruction: gi === 0 ? baseInst : '',
+            passage: g.passage || undefined,
+            visualId: g.visual || undefined,
+            questions: g.questions
+          });
+        });
+      });
+
+      window.JINAN_EXAMS.push({
+        id: p.id,
+        title: tStr,
+        shortTitle: p.shortTitle || (normYear + dist + normG + normS),
+        stage: /^高/.test(normG) ? 'gaokao' : 'zhongkao',
+        grade: normG,
+        subject: normS,
+        district: dist,
+        year: normYear,
+        term: normTerm,
+        totalScore: p.totalScore || 150,
+        duration: p.duration || p.timeLimit || 120,
+        sourceOrg: p.source || (dist === '济南市统考' ? '济南市教育教学研究院' : ('济南市' + dist + '教研室')),
+        summary: cleanRichText(p.summary || p.sourceNote || p.note || p.subtitle || tStr),
+        sections: outSecs
+      });
+    });
+  }
+
+  window.JINAN_ILLUSTRATIONS = window.JINAN_ILLUSTRATIONS || {};
+  window.EXAM_ILLUSTRATIONS = window.EXAM_ILLUSTRATIONS || {};
+      // Wipe ALL legacy illustrations across all subjects; ONLY keep verified HD images below
+  window.JINAN_ILLUSTRATIONS = {};
+  window.EXAM_ILLUSTRATIONS = {};
+
+  function setImg(keys, src, alt, maxW) {
+    var bustSrc = src.indexOf('?') === -1 ? (src + '?v=uhd6') : src;
+    var html = '<img src="' + bustSrc + '" alt="' + (alt || '高清配图') + '" style="width:100%;max-width:' + (maxW || 240) + 'px;height:auto;display:block;margin:0 auto;border-radius:8px;object-fit:contain;" />';
+    (Array.isArray(keys) ? keys : [keys]).forEach(function (k) {
+      window.JINAN_ILLUSTRATIONS[k] = html;
+      window.EXAM_ILLUSTRATIONS[k] = html;
+    });
+  }
+
+  // 2026 济南中考英语（76-80 + 四格漫画）
+  setImg(['g9-zk26-q76', 'zk26-76', 'eng9_zk_2026_q76', 'eng9b_jn26_q76'], 'assets/exams/eng9-zk26/q76.jpg', 'On the subway');
+  setImg(['g9-zk26-q77', 'zk26-77', 'eng9_zk_2026_q77', 'eng9b_jn26_q77'], 'assets/exams/eng9-zk26/q77.jpg', 'Asian elephant');
+  setImg(['g9-zk26-q78', 'zk26-78', 'eng9_zk_2026_q78', 'eng9b_jn26_q78'], 'assets/exams/eng9-zk26/q78.jpg', 'Making a red lantern');
+  setImg(['g9-zk26-q79', 'zk26-79', 'eng9_zk_2026_q79', 'eng9b_jn26_q79'], 'assets/exams/eng9-zk26/q79.jpg', 'Yaming feeding ducks');
+  setImg(['g9-zk26-q80', 'zk26-80', 'eng9_zk_2026_q80', 'eng9b_jn26_q80'], 'assets/exams/eng9-zk26/q80.jpg', 'Dragon boat race');
+  setImg(['g9-zk26-writing-4panels', 'eng9b_jn26_comic'], 'assets/exams/eng9-zk26/comic.jpg', '携手冲线的冠军四格漫画', 520);
+  var singingPosterHtml = '<div style="max-width:480px;margin:0 auto;background:#fff;border:1.5px solid #1e293b;border-radius:8px;padding:12px 14px;font-family:Arial,Microsoft YaHei,sans-serif;color:#0f172a;font-size:12px;line-height:1.5;text-align:left;">' +
+    '<div style="text-align:center;font-weight:700;font-size:14px;margin-bottom:4px;">🎸 Welcome to the School Singing Competition 🎈</div>' +
+    '<div style="text-align:center;font-size:11px;color:#475569;margin-bottom:8px;">Time: Thursday, June 18th, 2026, 2:30 p.m.–5:30 p.m. &nbsp;|&nbsp; Place: School Concert Hall</div>' +
+    '<div style="border-top:1px solid #cbd5e1;padding:6px 0;"><b>Competition Format (形式):</b><br>Round 1: All participants (参与者) sing a short piece.<br>Round 2: Half of the performers move on to compete for the final.<br>Round 3: The top 10 singers compete for the gold medal.</div>' +
+    '<div style="border-top:1px solid #cbd5e1;padding:6px 0;"><b>Special Features:</b><br>1. In the first round, you should hand in your recording without showing your face. Your voice is your only ID!<br>2. You may choose a classic song and sing it in your own way.</div>' +
+    '<div style="border-top:1px solid #cbd5e1;padding:6px 0;display:flex;justify-content:space-between;align-items:center;"><div><b>Prizes:</b><br>1st Prize: A classical guitar<br>2nd Prize: A music player<br>3rd Prize: A folk music CD</div><div style="border:1px dashed #64748b;border-radius:16px;padding:6px 10px;font-size:11px;text-align:center;background:#f8fafc;">All participants will get<br>a music box.</div></div>' +
+    '<div style="border-top:1px solid #cbd5e1;padding-top:6px;"><b>Notices:</b><br>1. All students in Grade 7 and Grade 8 can take part. You can join alone or in a group of 2–4 people.<br>2. Sign up in the music room before May 30th, 2026.<br>3. Prepare one complete song for your performance.<br>4. Wear tidy clothes and arrive 15 minutes early before the event gets started.</div>' +
+    '</div>';
+  ['g9-zk26-singing', 'eng9_zk_2026_poster', 'eng9b_jn26_poster'].forEach(function (k) {
+    window.JINAN_ILLUSTRATIONS[k] = singingPosterHtml;
+    window.EXAM_ILLUSTRATIONS[k] = singingPosterHtml;
+  });
+
+  // 2025 济南中考英语 + 2026 东城逸家12月月考（76-80）
+  setImg(['zk25-76', 'yijia9-76'], 'assets/exams/eng9-zk26/zk25_76.jpg', 'School entrance clock at 8:00');
+  setImg(['zk25-77', 'yijia9-77'], 'assets/exams/eng9-zk26/zk25_77.jpg', 'Family of six');
+  setImg(['zk25-78', 'yijia9-78'], 'assets/exams/eng9-zk26/zk25_78.jpg', 'Girl playing the erhu');
+  setImg(['zk25-79', 'yijia9-79', 'ym-lx-77', 'g9-lx-ym1-q77'], 'assets/exams/eng9-zk26/zk25_79.jpg', 'Boy taking the subway');
+  setImg(['zk25-80'], 'assets/exams/eng9-zk26/zk25_80.jpg', 'Cloth Tiger');
+  setImg(['yijia9-80'], 'assets/exams/eng9-zk26/yijia9_80.jpg', 'Lion Dance');
+
+  // 2024 / 2023 / 2022 济南中考英语情景运用
+  setImg(['zk24-76'], 'assets/exams/eng9-zk26/zk24_76.jpg', 'Oriental Pearl TV Tower');
+  setImg(['zk24-77'], 'assets/exams/eng9-zk26/zk24_77.jpg', 'Girl painting');
+  setImg(['zk24-78'], 'assets/exams/eng9-zk26/zk24_78.jpg', 'English magazines');
+  setImg(['zk24-79'], 'assets/exams/eng9-zk26/zk24_79.jpg', 'School dining hall');
+  setImg(['zk24-80'], 'assets/exams/eng9-zk26/zk24_80.jpg', 'Old peoples home');
+  setImg(['zk23-76'], 'assets/exams/eng9-zk26/zk23_76.jpg', 'Male doctor');
+  setImg(['zk23-77'], 'assets/exams/eng9-zk26/zk23_77.jpg', 'Cindy rock climbing');
+  setImg(['zk23-78'], 'assets/exams/eng9-zk26/zk23_78.jpg', '2 kilometers from school to bookstore');
+  setImg(['zk23-79'], 'assets/exams/eng9-zk26/zk23_79.jpg', 'Zongzi');
+  setImg(['zk23-80'], 'assets/exams/eng9-zk26/zk23_80.jpg', '2024 Olympics');
+  setImg(['zk22-91'], 'assets/exams/eng9-zk26/zk22_91.jpg', 'Black notebook');
+  setImg(['zk22-92'], 'assets/exams/eng9-zk26/zk22_92.jpg', 'Going fishing');
+  setImg(['zk22-93'], 'assets/exams/eng9-zk26/zk22_93.jpg', 'Smaller and bigger cups');
+  setImg(['zk22-94'], 'assets/exams/eng9-zk26/zk22_94.jpg', 'Gina and Lily');
+  setImg(['zk22-95'], 'assets/exams/eng9-zk26/zk22_95.jpg', 'Amusement park');
+
+  // 2026 历下区一模英语 (情景运用 5 图 + 思维导图 6/6)
+  setImg(['ym-lx-76', 'g9-lx-ym1-q76'], 'assets/exams/eng9-zk26/ym_lx_76.jpg', 'Library');
+  setImg(['ym-lx-78', 'g9-lx-ym1-q78'], 'assets/exams/eng9-zk26/ym_lx_78.jpg', 'Planting a tree');
+  setImg(['ym-lx-79', 'g9-lx-ym1-q79'], 'assets/exams/eng9-zk26/ym_lx_79.jpg', 'Lisa painting a horse');
+  setImg(['ym-lx-80', 'g9-lx-ym1-q80'], 'assets/exams/eng9-zk26/ym_lx_80.jpg', 'The Great Wall');
+  setSvg(['g9-lx-ym1-mindmap'],
+    '<rect width="520" height="220" rx="14" fill="#fffdf9" stroke="#dbe4ee" stroke-width="1.5"/>' +
+    '<g stroke="#64748b" stroke-width="2" stroke-linecap="round">' +
+    '<line x1="260" y1="88" x2="260" y2="52"/><line x1="156" y1="112" x2="118" y2="112"/>' +
+    '<line x1="364" y1="112" x2="402" y2="112"/><line x1="214" y1="136" x2="162" y2="172"/>' +
+    '<line x1="306" y1="136" x2="358" y2="172"/></g>' +
+    '<rect x="156" y="88" width="208" height="48" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.2"/>' +
+    '<text x="260" y="117" text-anchor="middle" font-family="Georgia,Arial,sans-serif" font-size="14" font-weight="800" fill="#065f46">Spring Outing Activities</text>' +
+    '<rect x="192" y="12" width="136" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>' +
+    '<text x="260" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-weight="700" fill="#92400e">have a picnic</text>' +
+    '<text x="260" y="45" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#78350f">野餐</text>' +
+    '<rect x="14" y="90" width="104" height="44" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>' +
+    '<text x="66" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0369a1">go hiking</text>' +
+    '<text x="66" y="125" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#0c4a6e">徒步</text>' +
+    '<rect x="402" y="90" width="104" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>' +
+    '<text x="454" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-weight="700" fill="#5b21b6">fly kites</text>' +
+    '<text x="454" y="125" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#4c1d95">放风筝</text>' +
+    '<rect x="78" y="166" width="136" height="42" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.4"/>' +
+    '<text x="146" y="184" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-weight="700" fill="#9d174d">admire flowers</text>' +
+    '<text x="146" y="200" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#831843">赏花</text>' +
+    '<rect x="316" y="166" width="116" height="42" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"/>' +
+    '<text x="374" y="184" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#475569">……</text>' +
+    '<text x="374" y="200" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#334155">其他</text>', '0 0 520 220', 520);
+
+  // 2026.11 槐荫区八上英语期中 (Q76 一家三口游长城 / Q77 挂照片 / Q78 喜马拉雅 / Q79 围巾 / Q80 双胞胎 Peter/Jack 唱歌对比)
+  setImg(['g8-hy-q76', 'eng8a_hy_mid_2026_q76'], 'assets/exams/eng8a-hy-mid-2026/q76_greatwall.png', 'Yaming and his parents on the Great Wall');
+  setImg(['g8-hy-q77', 'eng8a_hy_mid_2026_q77'], 'assets/exams/eng8a-hy-mid-2026/q77.jpg', 'Hanging family photo');
+  setImg(['g8-hy-q78', 'eng8a_hy_mid_2026_q78'], 'assets/exams/eng8a-hy-mid-2026/q78.jpg', 'The Himalayas');
+  setImg(['g8-hy-q79', 'eng8a_hy_mid_2026_q79'], 'assets/exams/eng8a-hy-mid-2026/q79.jpg', 'Striped scarf');
+  setImg(['g8-hy-q80', 'eng8a_hy_mid_2026_q80'], 'assets/exams/eng8a-hy-mid-2026/q80_singing.png', 'Twins Peter and Jack singing on stage');
+
+  // 2026.6.25 槐荫区七下英语期末
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q22'], 'assets/exams/eng7b-hy-fin-2026/q22.jpg?v=3', 'Sai Weng Lost His Horse', 520);
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q76'], 'assets/exams/eng7b-hy-fin-2026/q76.jpg?v=4', 'No running in hallway');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q77'], 'assets/exams/eng7b-hy-fin-2026/q77.jpg?v=4', 'Plate of strawberries');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q78'], 'assets/exams/eng7b-hy-fin-2026/q78.jpg?v=4', 'Flying a kite');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q79'], 'assets/exams/eng7b-hy-fin-2026/q79.jpg?v=4', 'Crying sad face');
+  setImg(['jn-7-eng-b-huaiyin-fin-2026-q80'], 'assets/exams/eng7b-hy-fin-2026/q80.jpg?v=4', 'Playing chess with robot');
+
+  // 2026 历下七上数学 Q2 & 2026 章丘九上物理 Q3 & 2026.11 槐荫八上语文 Q14
+  setImg(['math7-lx-fin-q2'], 'assets/exams/math7-lx-q2.jpg', '临沭柳编旋转体', 520);
+  setImg(['phy9-zq-q3'], 'assets/exams/phy9-zq-q3.jpg', '明水古城打铁花', 280);
+  setImg(['chi8a-hy-q14'], 'assets/exams/chi8a-hy-q14.jpg', '大漠孤烟直，长河落日圆', 280);
+
+  // 25.11 槐荫区七上英语期中 (Q53-Q57 专用，与 26.11 槐荫七上 g7-hy-q76..q80 为不同试卷，严禁混绑)
+  setImg(['eng7a_hy_mid_2025_q53'], 'assets/exams/eng7a-hy-mid-2025/q53.jpg', 'Upright piano');
+  setImg(['eng7a_hy_mid_2025_q54'], 'assets/exams/eng7a-hy-mid-2025/q54.jpg', 'Beijing Roast Duck');
+  setImg(['eng7a_hy_mid_2025_q55'], 'assets/exams/eng7a-hy-mid-2025/q55.jpg', 'Boy playing chess');
+  setImg(['eng7a_hy_mid_2025_q56'], 'assets/exams/eng7a-hy-mid-2025/q56.jpg', 'School lockers');
+  setImg(['eng7a_hy_mid_2025_q57'], 'assets/exams/eng7a-hy-mid-2025/q57.jpg', 'Morning exercises');
+
+  // 25.11 高新区七上英语期中 (主卷 key g7-gx25-* 同步绑定 6/6 全齐)
+  setImg(['eng7a_gx25_friends', 'g7-gx25-friends'], 'assets/exams/eng7a-gx-mid-2025/friends_hd.png', 'Four good friends table', 520);
+  setImg(['eng7a_gx25_q61', 'g7-gx25-q61'], 'assets/exams/eng7a-gx-mid-2025/q61.png', 'Girl and boy greeting each other');
+  setImg(['eng7a_gx25_q62', 'g7-gx25-q62'], 'assets/exams/eng7a-gx-mid-2025/q62.png?v=2', 'Eraser');
+  setImg(['eng7a_gx25_q63', 'g7-gx25-q63'], 'assets/exams/eng7a-gx-mid-2025/q63.jpg', 'Book under desk');
+  setImg(['eng7a_gx25_q64', 'g7-gx25-q64'], 'assets/exams/eng7a-gx-mid-2025/q64.jpg', 'Two sheep');
+  setImg(['eng7a_gx25_q65', 'g7-gx25-q65'], 'assets/exams/eng7a-gx-mid-2025/q65.jpg', 'Ping-pong bats');
+
+  function setHtml(keys, html) {
+    (Array.isArray(keys) ? keys : [keys]).forEach(function (k) {
+      window.JINAN_ILLUSTRATIONS[k] = html;
+      window.EXAM_ILLUSTRATIONS[k] = html;
+    });
+  }
+
+  function setSvg(keys, body, viewBox, maxW) {
+    var vb = viewBox || '0 0 100 90';
+    var mw = maxW || 110;
+    var html = '<svg viewBox="' + vb + '" style="width:100%;max-width:' + mw + 'px;height:auto;display:block;margin:0 auto;">' + body + '</svg>';
+    setHtml(keys, html);
+  }
+  // 2026 济南中考数学 Q2/Q4 选项图已全面升级为 1:1 超清原卷 PNG（见文件末尾 math-zk26 区块）
+
+  // 25.11 历城区七上英语期中 (102% 高清原图裁剪 + 作文卧室高清图 + 向日葵解剖图 + Q13 园区地图 A-D 矢量精绘)
+  setImg(['eng7a_lc_mid_2025_farm', 'g7-lc25-farm'], 'assets/exams/eng7a-lc-mid-2025/farm_tour.png', 'Rosewood Farm Tour Day', 360);
+  setImg(['g7-lc25-sunflower', 'eng7a_lc_mid_2025_sunflower'], 'assets/exams/eng7a-lc-mid-2025/sunflower.jpg', 'Sunflower anatomy diagram', 380);
+  setImg(['g7-lc25-q65-room', 'eng7a_lc_mid_2025_room'], 'assets/exams/eng7a-lc-mid-2025/q65_room.jpg', 'My Bedroom', 380);
+  (function () {
+    function zooMap(left, topMid, botMid, botRight) {
+      var badge = function (x, y, w, h, label, bg, bd, fg) {
+        return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="4" fill="' + bg + '" stroke="' + bd + '" stroke-width="1.2"/>' +
+          '<text x="' + (x + w / 2) + '" y="' + (y + h / 2 + 3) + '" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="800" fill="' + fg + '">★ ' + label + '</text>';
+      };
+      var sty = {
+        Lion: ['#ffedd5', '#ea580c', '#9a3412'],
+        Elephant: ['#e0f2fe', '#0284c7', '#0369a1'],
+        Dolphin: ['#ede9fe', '#7c3aed', '#5b21b6'],
+        Panda: ['#dcfce7', '#15803d', '#14532d']
+      };
+      var sL = sty[left], sTM = sty[topMid], sBM = sty[botMid], sBR = sty[botRight];
+      return '<rect width="210" height="128" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>' +
+        '<rect x="8" y="8" width="194" height="112" rx="3" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>' +
+        '<rect x="65" y="9" width="10" height="104" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>' +
+        '<rect x="9" y="20" width="174" height="10" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>' +
+        '<rect x="66" y="21" width="8" height="8" fill="#ffffff"/>' +
+        '<polygon points="199,93 189,93 189,88 179,98 189,108 189,103 199,103" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>' +
+        badge(12, 56, 50, 28, left, sL[0], sL[1], sL[2]) +
+        badge(80, 42, 52, 24, topMid, sTM[0], sTM[1], sTM[2]) +
+        badge(80, 86, 52, 24, botMid, sBM[0], sBM[1], sBM[2]) +
+        badge(136, 86, 40, 24, botRight, sBR[0], sBR[1], sBR[2]);
+    }
+    setSvg(['g7-lc25-q13-a'], zooMap('Dolphin', 'Panda', 'Elephant', 'Lion'), '0 0 210 128', 210);
+    setSvg(['g7-lc25-q13-b'], zooMap('Panda', 'Elephant', 'Dolphin', 'Lion'), '0 0 210 128', 210);
+    setSvg(['g7-lc25-q13-c'], zooMap('Dolphin', 'Elephant', 'Panda', 'Lion'), '0 0 210 128', 210);
+    setSvg(['g7-lc25-q13-d'], zooMap('Panda', 'Dolphin', 'Elephant', 'Lion'), '0 0 210 128', 210);
+  })();
+
+  // 25.11 天桥区七上英语期中已全面升级至下方 1:1 全彩超清图注册区 (eng7a_tq_mid_2025_*)
+
+  // 26.6 市中区八下英语期末 (100% 原生超清原卷裁剪 7/7 全齐：My Book My Cover 海报 + 森林防火机器人 + Q76-Q80)
+  setImg(['eng8b_sz26_poster'], 'assets/exams/eng8b-sz-fin-2026/poster.png', 'My Book, My Cover weekly project poster', 560);
+  setImg(['eng8b_sz26_robot'], 'assets/exams/eng8b-sz-fin-2026/robot.png', 'Hubei forest fire fighting robot', 320);
+  setImg(['eng8b_sz26_q76'], 'assets/exams/eng8b-sz-fin-2026/q76.png', 'Girl playing the flute', 250);
+  setImg(['eng8b_sz26_q77'], 'assets/exams/eng8b-sz-fin-2026/q77.png', 'Yellow River Mother statue', 250);
+  setImg(['eng8b_sz26_q78'], 'assets/exams/eng8b-sz-fin-2026/q78.png', 'Damaged house after earthquake', 250);
+  setImg(['eng8b_sz26_q79'], 'assets/exams/eng8b-sz-fin-2026/q79.png', 'Shake hands', 250);
+  setImg(['eng8b_sz26_q80'], 'assets/exams/eng8b-sz-fin-2026/q80_hd.png', 'The Three-Body Problem', 250);
+
+  // 2026.12 东城逸家九上月考英语 (1:1 高清矢量思维导图 Teenage Sports)
+  setSvg(['mindmap-9-yj-sports'],
+    '<defs><linearGradient id="yjBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#eef2ff"/></linearGradient></defs>' +
+    '<rect width="540" height="214" rx="14" fill="url(#yjBg)" stroke="#cbd5e1" stroke-width="1.2"/>' +
+    '<g fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round">' +
+    '<path d="M225,84 Q165,58 148,50"/><path d="M315,84 Q375,58 392,50"/>' +
+    '<path d="M225,112 Q165,138 148,148"/><path d="M270,122 L270,152"/><path d="M315,112 Q375,138 392,148"/>' +
+    '</g>' +
+    '<rect x="184" y="68" width="172" height="56" rx="28" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>' +
+    '<text x="270" y="93" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.5" font-weight="800" fill="#ffffff">Teenage Sports</text>' +
+    '<text x="270" y="112" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" font-weight="600" fill="#e0f2fe">激励青少年体育运动</text>' +
+    '<g font-family="Arial,Microsoft YaHei,sans-serif" text-anchor="middle">' +
+    '<rect x="18" y="20" width="156" height="46" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>' +
+    '<text x="96" y="40" font-size="13" font-weight="800" fill="#1d4ed8">P.E. classes</text>' +
+    '<text x="96" y="57" font-size="11" font-weight="600" fill="#475569">体育课</text>' +
+    '<rect x="366" y="20" width="156" height="46" rx="10" fill="#ffffff" stroke="#f97316" stroke-width="2"/>' +
+    '<text x="444" y="40" font-size="13" font-weight="800" fill="#c2410c">Sports meetings</text>' +
+    '<text x="444" y="57" font-size="11" font-weight="600" fill="#475569">运动会</text>' +
+    '<rect x="16" y="144" width="172" height="46" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="2"/>' +
+    '<text x="102" y="164" font-size="11.5" font-weight="800" fill="#047857">National fitness centers</text>' +
+    '<text x="102" y="181" font-size="11" font-weight="600" fill="#475569">全民健身中心</text>' +
+    '<rect x="206" y="152" width="128" height="46" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>' +
+    '<text x="270" y="172" font-size="13" font-weight="800" fill="#6d28d9">Jogging</text>' +
+    '<text x="270" y="189" font-size="11" font-weight="600" fill="#475569">慢跑</text>' +
+    '<rect x="366" y="144" width="156" height="46" rx="10" fill="#ffffff" stroke="#ef4444" stroke-width="2"/>' +
+    '<text x="444" y="164" font-size="13" font-weight="800" fill="#b91c1c">Ball games</text>' +
+    '<text x="444" y="181" font-size="11" font-weight="600" fill="#475569">球类比赛</text>' +
+    '</g>', '0 0 540 214', 520);
+  // 2026.11 槐荫区八上英语期中 (Q34 篇章结构图 A-D 1:1 矢量精绘)
+  setSvg(['g8-hy-q34-a'],
+    '<rect width="200" height="150" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#475569" stroke-width="2" fill="none">' +
+    '<line x1="100" y1="42" x2="32" y2="108"/><line x1="100" y1="42" x2="77" y2="108"/>' +
+    '<line x1="100" y1="42" x2="123" y2="108"/><line x1="100" y1="42" x2="168" y2="108"/></g>' +
+    '<g font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">' +
+    '<circle cx="100" cy="36" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="100" y="41" fill="#1d4ed8">①</text>' +
+    '<circle cx="32" cy="112" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="32" y="117" fill="#b45309">②</text>' +
+    '<circle cx="77" cy="112" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="77" y="117" fill="#b45309">③</text>' +
+    '<circle cx="123" cy="112" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="123" y="117" fill="#b45309">④</text>' +
+    '<circle cx="168" cy="112" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="168" y="117" fill="#b45309">⑤</text></g>',
+    '0 0 200 150', 180);
+  setSvg(['g8-hy-q34-b'],
+    '<rect width="200" height="150" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#475569" stroke-width="2" fill="none">' +
+    '<line x1="65" y1="30" x2="100" y2="75"/><line x1="135" y1="30" x2="100" y2="75"/>' +
+    '<line x1="100" y1="75" x2="65" y2="120"/><line x1="100" y1="75" x2="135" y2="120"/></g>' +
+    '<g font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">' +
+    '<circle cx="65" cy="30" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="65" y="35" fill="#1d4ed8">①</text>' +
+    '<circle cx="135" cy="30" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="135" y="35" fill="#1d4ed8">②</text>' +
+    '<circle cx="100" cy="75" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="100" y="80" fill="#b45309">③</text>' +
+    '<circle cx="65" cy="120" r="15" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="65" y="125" fill="#047857">④</text>' +
+    '<circle cx="135" cy="120" r="15" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="135" y="125" fill="#047857">⑤</text></g>',
+    '0 0 200 150', 180);
+  setSvg(['g8-hy-q34-c'],
+    '<rect width="200" height="150" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#475569" stroke-width="2" fill="none">' +
+    '<line x1="42" y1="30" x2="100" y2="75"/><line x1="100" y1="30" x2="100" y2="75"/>' +
+    '<line x1="158" y1="30" x2="100" y2="75"/><line x1="100" y1="75" x2="100" y2="122"/></g>' +
+    '<g font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">' +
+    '<circle cx="42" cy="30" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="42" y="35" fill="#1d4ed8">①</text>' +
+    '<circle cx="100" cy="30" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="100" y="35" fill="#1d4ed8">②</text>' +
+    '<circle cx="158" cy="30" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="158" y="35" fill="#1d4ed8">③</text>' +
+    '<circle cx="100" cy="75" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="100" y="80" fill="#b45309">④</text>' +
+    '<circle cx="100" cy="122" r="15" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="100" y="127" fill="#047857">⑤</text></g>',
+    '0 0 200 150', 180);
+  setSvg(['g8-hy-q34-d'],
+    '<rect width="200" height="150" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#475569" stroke-width="2" fill="none">' +
+    '<line x1="100" y1="22" x2="100" y2="54"/><line x1="100" y1="54" x2="62" y2="90"/>' +
+    '<line x1="100" y1="54" x2="138" y2="90"/><line x1="62" y1="90" x2="100" y2="126"/><line x1="138" y1="90" x2="100" y2="126"/></g>' +
+    '<g font-family="sans-serif" font-size="13.5" font-weight="700" text-anchor="middle">' +
+    '<circle cx="100" cy="22" r="13" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="100" y="27" fill="#1d4ed8">①</text>' +
+    '<circle cx="100" cy="54" r="13" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="100" y="59" fill="#1d4ed8">②</text>' +
+    '<circle cx="62" cy="90" r="13" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="62" y="95" fill="#b45309">③</text>' +
+    '<circle cx="138" cy="90" r="13" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="138" y="95" fill="#b45309">④</text>' +
+    '<circle cx="100" cy="126" r="13" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="100" y="131" fill="#047857">⑤</text></g>',
+    '0 0 200 150', 180);
+  // 2026.01 济南高新区七年级上册期末英语 (100% 原卷 Word 无损原图 8/8)
+  setImg(['poster-7-gx-art'], 'assets/exams/eng7a-gx-fin-2026/art_palette.png', 'Our Art Club Palette', 180);
+  setImg(['poster-7-gx-friends'], 'assets/exams/eng7a-gx-fin-2026/friends_table.png', 'Sarah, Sophia, Kevin and Alan', 520);
+  setImg(['tongkao7-76'], 'assets/exams/eng7a-gx-fin-2026/q76_school.png', 'Modern school building and playground', 260);
+  setImg(['tongkao7-77'], 'assets/exams/eng7a-gx-fin-2026/q77_biology.png', 'Microscope Biology', 240);
+  setImg(['tongkao7-78'], 'assets/exams/eng7a-gx-fin-2026/q78_drums.png', 'Boy playing the drums', 240);
+  setImg(['tongkao7-79'], 'assets/exams/eng7a-gx-fin-2026/q79_lisa.png', 'Lisa with birthday cake', 240);
+  setImg(['tongkao7-80'], 'assets/exams/eng7a-gx-fin-2026/q80_brush.png', 'Tom brushing teeth at 7:30', 240);
+  setImg(['mindmap-7-gx-school'], 'assets/exams/eng7a-gx-fin-2026/mindmap_school.png', 'My school life mind map', 480);
+
+  // 2026.01 济南市天桥区七年级上册期末英语 (100% 原卷 Word 无损全彩原图 6/6)
+  setHtml(['poster-7-tq-clubs'],
+    '<div style="max-width:520px;margin:0 auto;background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;padding:12px;font-family:Arial,Microsoft YaHei,sans-serif;color:#0f172a;">' +
+    '<div style="text-align:center;font-weight:800;font-size:15px;color:#0369a1;margin-bottom:10px;">Welcome to Kids\' Club!</div>' +
+    '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;">' +
+    '<div style="border:1px solid #e2e8f0;border-radius:8px;padding:8px;background:#fefce8;"><img src="assets/exams/eng7a-tq-fin-2026/club_art.png" alt="Art Club" style="height:54px;width:auto;margin:0 auto 6px;display:block;object-fit:contain;"/><div style="font-weight:700;font-size:12px;color:#b45309;">Art Club</div><div style="font-size:10.5px;color:#475569;margin-top:2px;">Room 101 · Mon 9:30 a.m.</div></div>' +
+    '<div style="border:1px solid #e2e8f0;border-radius:8px;padding:8px;background:#f0f9ff;"><img src="assets/exams/eng7a-tq-fin-2026/club_swim.png" alt="Swimming Club" style="height:54px;width:auto;margin:0 auto 6px;display:block;object-fit:contain;"/><div style="font-weight:700;font-size:12px;color:#0369a1;">Swimming Club</div><div style="font-size:10.5px;color:#475569;margin-top:2px;">PE office · Before Fri</div></div>' +
+    '<div style="border:1px solid #e2e8f0;border-radius:8px;padding:8px;background:#f5f3ff;"><img src="assets/exams/eng7a-tq-fin-2026/club_robot.png" alt="Robotics Club" style="height:54px;width:auto;margin:0 auto 6px;display:block;object-fit:contain;"/><div style="font-weight:700;font-size:12px;color:#6d28d9;">Robotics Club</div><div style="font-size:10.5px;color:#475569;margin-top:2px;">Lab · Tue 12:30 p.m.</div></div>' +
+    '</div></div>');
+  setImg(['tianqiao7-76'], 'assets/exams/eng7a-tq-fin-2026/q76_chess.png', 'Two kids playing chess', 250);
+  setImg(['tianqiao7-77'], 'assets/exams/eng7a-tq-fin-2026/q77_dining.png', 'Dining hall across from library', 250);
+  setImg(['tianqiao7-78'], 'assets/exams/eng7a-tq-fin-2026/q78_cooking.png', 'Students cooking in kitchen', 250);
+  setImg(['tianqiao7-79'], 'assets/exams/eng7a-tq-fin-2026/q79_history.png', 'History class Lesson 9', 250);
+  setImg(['tianqiao7-80'], 'assets/exams/eng7a-tq-fin-2026/q80_birthday.png', 'Family taking birthday photo', 250);
+
+  // 2026.01 济南市槐荫区七年级上册期末英语 (100% 原卷 Word 无损全彩原图 10/10)
+  setHtml(['poster-7-hy-clubs'],
+    '<div style="max-width:520px;margin:0 auto;background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;padding:12px;font-family:Arial,Microsoft YaHei,sans-serif;color:#0f172a;">' +
+    '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center;">' +
+    '<div style="border:1px solid #fed7aa;border-radius:8px;padding:10px;background:#fff7ed;"><img src="assets/exams/eng7a-hy-fin-2026/club_breakfast.png" alt="Breakfast Club" style="height:82px;width:auto;margin:0 auto 6px;display:block;object-fit:contain;"/><div style="font-weight:800;font-size:13px;color:#c2410c;">Breakfast Club</div><div style="font-size:11px;color:#475569;margin-top:3px;">7:30 a.m.–8:00 a.m. · $3.50/time</div></div>' +
+    '<div style="border:1px solid #bfdbfe;border-radius:8px;padding:10px;background:#eff6ff;"><img src="assets/exams/eng7a-hy-fin-2026/club_after.png" alt="After-school Club" style="height:82px;width:auto;margin:0 auto 6px;display:block;object-fit:contain;"/><div style="font-weight:800;font-size:13px;color:#1d4ed8;">After-school Club</div><div style="font-size:11px;color:#475569;margin-top:3px;">3:00 p.m.–5:30 p.m. · $7.50/time</div></div>' +
+    '</div></div>');
+  setImg(['opt-hy35-A'], 'assets/exams/eng7a-hy-fin-2026/q35_a.png', 'Structure A', 160);
+  setImg(['opt-hy35-B'], 'assets/exams/eng7a-hy-fin-2026/q35_b.png', 'Structure B', 160);
+  setImg(['opt-hy35-C'], 'assets/exams/eng7a-hy-fin-2026/q35_c.png', 'Structure C', 160);
+  setImg(['opt-hy35-D'], 'assets/exams/eng7a-hy-fin-2026/q35_d.png', 'Structure D', 160);
+  setImg(['huaiyin-71'], 'assets/exams/eng7a-hy-fin-2026/q71_violin.png', 'Jack playing the violin', 240);
+  setImg(['huaiyin-72'], 'assets/exams/eng7a-hy-fin-2026/q72_yogurt.png', 'A box of yogurt', 220);
+  setImg(['huaiyin-73'], 'assets/exams/eng7a-hy-fin-2026/q73_buildings.png', 'Dining hall, Classroom building, Sports hall', 250);
+  setImg(['huaiyin-74'], 'assets/exams/eng7a-hy-fin-2026/q74_sleep.png', 'Bob sleeping', 220);
+  setImg(['huaiyin-75'], 'assets/exams/eng7a-hy-fin-2026/q75_scientist.png', 'Scientist with microscope', 230);
+
+  // 2026.01 济南市天桥区八年级上册期末英语 (100% 原卷 Word 无损全彩原图 6/6)
+  setHtml(['chart-8-tq-skills'],
+    '<div style="max-width:540px;margin:0 auto;background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;padding:12px;text-align:center;">' +
+    '<img src="assets/exams/eng8a-tq-fin-2026/chart_pie.png" alt="Life Skills Survey Pie Chart" style="width:100%;max-width:500px;height:auto;display:block;margin:0 auto 10px;" />' +
+    '<img src="assets/exams/eng8a-tq-fin-2026/chart_bar.png" alt="Life Skills Survey Bar Chart" style="width:100%;max-width:520px;height:auto;display:block;margin:0 auto;" />' +
+    '</div>');
+  setImg(['tianqiao8-76'], 'assets/exams/eng8a-tq-fin-2026/q76_milk.png', 'Pouring milk into flour', 250);
+  setImg(['tianqiao8-77'], 'assets/exams/eng8a-tq-fin-2026/q77_photo.png', 'Hanging up a photo', 250);
+  setImg(['tianqiao8-78'], 'assets/exams/eng8a-tq-fin-2026/q78_fan.png', 'Traditional folding fan', 230);
+  setImg(['tianqiao8-79'], 'assets/exams/eng8a-tq-fin-2026/q79_run.png', 'Max runs faster than Henry', 260);
+  setImg(['tianqiao8-80'], 'assets/exams/eng8a-tq-fin-2026/q80_robots.png', 'Future robots serving', 260);
+
+  // 2026.01 济南市章丘区八年级上册期末英语 (100% 原卷 Word 无损原图 + 高清矢量 BMI 图表 6/6)
+  setHtml(['chart-8-zq-bmi'],
+    '<div style="max-width:540px;margin:0 auto;background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;padding:12px 14px;font-family:Arial,Microsoft YaHei,sans-serif;color:#0f172a;text-align:left;">' +
+    '<div style="text-align:center;font-weight:800;font-size:14px;color:#0369a1;margin-bottom:6px;">Body Mass Index (BMI) Reference Chart</div>' +
+    '<div style="text-align:center;font-size:12px;color:#475569;margin-bottom:10px;">Formula: <b>BMI = Weight (kg) / Height (m)²</b></div>' +
+    '<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px;text-align:center;font-size:11px;font-weight:700;">' +
+    '<div style="background:#e0f2fe;color:#0369a1;padding:6px 4px;border-radius:6px;">Underweight<br>&lt; 18.5</div>' +
+    '<div style="background:#dcfce7;color:#15803d;padding:6px 4px;border-radius:6px;">Normal<br>18.5–24.9</div>' +
+    '<div style="background:#fef3c7;color:#b45309;padding:6px 4px;border-radius:6px;">Overweight<br>25–29.9</div>' +
+    '<div style="background:#ffedd5;color:#c2410c;padding:6px 4px;border-radius:6px;">Obese<br>30–34.9</div>' +
+    '<div style="background:#fee2e2;color:#b91c1c;padding:6px 4px;border-radius:6px;">Ext. Obese<br>≥ 35</div>' +
+    '</div></div>');
+  setImg(['ill-8-zq-companion'], 'assets/exams/eng8a-zq-fin-2026/companion.png', 'Patient companion', 260);
+  setImg(['zhangqiu8-76'], 'assets/exams/eng8a-zq-fin-2026/q76_butter.png', 'One teaspoon of butter', 220);
+  setImg(['zhangqiu8-77'], 'assets/exams/eng8a-zq-fin-2026/q77_photographer.png', 'Photographer', 220);
+  setImg(['zhangqiu8-78'], 'assets/exams/eng8a-zq-fin-2026/q78_firefighter.png', 'Firefighter putting out fire', 220);
+  setImg(['zhangqiu8-79'], 'assets/exams/eng8a-zq-fin-2026/q79_photo.png', 'Putting photo on the wall', 220);
+
+  // 2026 济南七年级上册英语语篇专项突破卷 (100% 原卷 Word 无损原图 5/5)
+  setImg(['opt-hw377-A'], 'assets/exams/eng7a-hw-2026/q377_a.png', 'Structure A', 160);
+  setImg(['opt-hw377-B'], 'assets/exams/eng7a-hw-2026/q377_b.png', 'Structure B', 160);
+  setImg(['opt-hw377-C'], 'assets/exams/eng7a-hw-2026/q377_c.png', 'Structure C', 160);
+  setImg(['mindmap-7-hw-plants'], 'assets/exams/eng7a-hw-2026/mindmap_plants.png', 'The Importance of Plants mind map', 540);
+  setImg(['mindmap-7-hw-campus'], 'assets/exams/eng7a-hw-2026/mindmap_campus.png', 'Exploring Plants on Campus', 560);
+
+  // 2026.11 天桥区八上英语期中 (1:1 高清矢量校园科技馆研学通知海报 1/1)
+  setSvg(['g8-tq-tripnotice'],
+    '<rect width="520" height="236" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>' +
+    '<rect x="14" y="12" width="492" height="212" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>' +
+    '<rect x="14" y="12" width="492" height="36" rx="12" fill="#0369a1"/>' +
+    '<text x="260" y="35" text-anchor="middle" font-family="Arial,Microsoft YaHei,sans-serif" font-size="13.5" font-weight="800" fill="#ffffff">📌 SCHOOL TRIP NOTICE · City Science Museum (Sat, May 13th)</text>' +
+    '<g font-family="Arial,Microsoft YaHei,sans-serif">' +
+    '<rect x="28" y="58" width="218" height="122" rx="10" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>' +
+    '<text x="42" y="80" font-size="12" font-weight="800" fill="#0369a1">Trip Schedule (8:00–17:30)</text>' +
+    '<text x="42" y="102" font-size="11" fill="#94a3b8" text-decoration="line-through">• Morning: Robot Show</text>' +
+    '<text x="42" y="120" font-size="11.5" font-weight="800" fill="#059669">→ Art Show (FREE!)</text>' +
+    '<text x="42" y="142" font-size="11" fill="#1e293b">• Noon: Picnic in museum park</text>' +
+    '<text x="42" y="164" font-size="11" fill="#1e293b">• Afternoon: 4D Space Film</text>' +
+    '<rect x="262" y="58" width="230" height="122" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.8"/>' +
+    '<text x="276" y="80" font-size="12" font-weight="800" fill="#b45309">⚠ Important Update (最新消息)</text>' +
+    '<text x="276" y="102" font-size="11" fill="#78350f">• Robot show closed for repairs</text>' +
+    '<text x="276" y="122" font-size="11" fill="#78350f">• Art Show: was £10 → NOW FREE</text>' +
+    '<text x="276" y="142" font-size="11" fill="#78350f">• Meeting &amp; leaving time unchanged</text>' +
+    '<text x="276" y="164" font-size="11" font-weight="700" fill="#1d4ed8">• Sign up: Mr Stuart Noble (&lt; May 10)</text>' +
+    '<rect x="28" y="188" width="464" height="26" rx="7" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>' +
+    '<text x="260" y="205" text-anchor="middle" font-size="10.8" font-weight="600" fill="#334155">Meet at school gate on time · Bring water &amp; simple snacks · Do not take expensive things</text>' +
+    '</g>', '0 0 520 236', 520);
+
+  // 2026.05 高新区九年级二模英语 (1:1 原卷书法插图 + Q38 四幅单纯曝光效应曲线图 + Q76-80 情景运用 7/7，同步复用于二模情景汇编 em-gx-76..80)
+  setImg(['gx_g9_m2_2026_calligraphy_scene'], 'assets/exams/eng9b-gx-m2-2026/calligraphy.png', 'Chinese Calligraphy Course 2026', 230);
+  setImg(['gx_g9_m2_2026_q76', 'em-gx-76'], 'assets/exams/eng9b-gx-m2-2026/q76.png', 'English teacher pointing at ABC on blackboard', 230);
+  setImg(['gx_g9_m2_2026_q77', 'em-gx-77'], 'assets/exams/eng9b-gx-m2-2026/q77.png', 'Henry on crutches with injured leg', 230);
+  setImg(['gx_g9_m2_2026_q78', 'em-gx-78'], 'assets/exams/eng9b-gx-m2-2026/q78.png', 'Family having a picnic in the park', 230);
+  setImg(['gx_g9_m2_2026_q79', 'em-gx-79'], 'assets/exams/eng9b-gx-m2-2026/q79.png', 'Girl playing the piano', 230);
+  setImg(['gx_g9_m2_2026_q80', 'em-gx-80'], 'assets/exams/eng9b-gx-m2-2026/q80.png', 'School dining hall building', 230);
+
+  // 2026.04 槐荫区九年级一模英语 (1:1 原卷 1200px 超清抗锯齿 Q76-80，同步复用于一模情景汇编 ym-hy-76..80)
+  setImg(['hy_g9_m1_apr2026_q76', 'ym-hy-76'], 'assets/exams/eng9b-hy-m1-apr2026/q76.png', 'Boy riding a bus to school', 230);
+  setImg(['hy_g9_m1_apr2026_q77', 'ym-hy-77'], 'assets/exams/eng9b-hy-m1-apr2026/q77.png', 'Lucy with short straight hair', 230);
+  setImg(['hy_g9_m1_apr2026_q78', 'ym-hy-78'], 'assets/exams/eng9b-hy-m1-apr2026/q78.png', 'Judy seeing a dentist', 230);
+  setImg(['hy_g9_m1_apr2026_q79', 'ym-hy-79'], 'assets/exams/eng9b-hy-m1-apr2026/q79.png', 'Woman walking a dog in the park', 230);
+  setImg(['hy_g9_m1_apr2026_q80', 'ym-hy-80'], 'assets/exams/eng9b-hy-m1-apr2026/q80.png', 'Poem Rumengling by Li Qingzhao', 230);
+
+  // 2026.05 槐荫区九年级二模英语 (1:1 原卷 1200px 超清抗锯齿 7/7：阅读D蓝莓 + 阅读填空甲骨文 + Q76-80，同步复用于二模情景汇编 em-hy-76..80)
+  setImg(['eng9b_hy_mock2_2026_blueberries'], 'assets/exams/eng9b-hy-m2-2026/blueberries.png', 'Blueberries illustration', 210);
+  setImg(['eng9b_hy_mock2_2026_oracle_bone'], 'assets/exams/eng9b-hy-m2-2026/oracle_bone.png', 'Oracle bone script turtle shell', 220);
+  setImg(['eng9b_hy_mock2_2026_q76', 'em-hy-76'], 'assets/exams/eng9b-hy-m2-2026/q76.png', 'June 1st Childrens Day', 230);
+  setImg(['eng9b_hy_mock2_2026_q77', 'em-hy-77'], 'assets/exams/eng9b-hy-m2-2026/q77.png', 'Tom playing football', 230);
+  setImg(['eng9b_hy_mock2_2026_q78', 'em-hy-78'], 'assets/exams/eng9b-hy-m2-2026/q78.png', 'A glass of milk', 230);
+  setImg(['eng9b_hy_mock2_2026_q79', 'em-hy-79'], 'assets/exams/eng9b-hy-m2-2026/q79.png', 'Girl having a picnic in the park', 230);
+  setImg(['eng9b_hy_mock2_2026_q80', 'em-hy-80'], 'assets/exams/eng9b-hy-m2-2026/q80.png', 'Qianfo Mountain 285 meters high', 230);
+
+  // 2026.05 历城区八下期中英语 (1:1 原卷五联生存指南超清插图 1380x820)
+  setImg(['eng8b_lc_mid_2026_survival_5panels'], 'assets/exams/eng8b-lc-mid-2026/survival_5panels.png', 'Survival Skills 五联原卷插图', 560);
+
+  // 2026.05 历城区九年级二模英语 (1:1 原卷 1200px 超清抗锯齿 Q76-80，同步复用于二模情景汇编 em-lc-76..80)
+  setImg(['eng9b_lc_mock2_2026_q76', 'em-lc-76'], 'assets/exams/eng9b-lc-m2-2026/q76.png', 'Lily dancing ballet', 230);
+  setImg(['eng9b_lc_mock2_2026_q77', 'em-lc-77'], 'assets/exams/eng9b-lc-m2-2026/q77.png', 'Striped sweater', 230);
+  setImg(['eng9b_lc_mock2_2026_q78', 'em-lc-78'], 'assets/exams/eng9b-lc-m2-2026/q78.png', 'Girl doing housework washing dishes', 230);
+  setImg(['eng9b_lc_mock2_2026_q79', 'em-lc-79'], 'assets/exams/eng9b-lc-m2-2026/q79.png', 'Girl playing tennis', 230);
+  setImg(['eng9b_lc_mock2_2026_q80', 'em-lc-80'], 'assets/exams/eng9b-lc-m2-2026/q80.png', 'Female teacher holding book', 230);
+  setSvg(['gx_g9_m2_2026_q38_charts'],
+    '<rect width="520" height="310" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>' +
+    '<g font-family="Arial,sans-serif" font-size="11" fill="#0f172a">' +
+    // Chart A (Top-Left): solid rises concavely to peak at 15 then slight dip; dashed slopes down from O
+    '<g transform="translate(18,16)">' +
+    '<text x="4" y="82" font-size="12" font-weight="800">A.</text>' +
+    '<line x1="36" y1="120" x2="36" y2="14" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="36,10 32.5,17 39.5,17" fill="#0f172a"/>' +
+    '<line x1="28" y1="84" x2="218" y2="84" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="222,84 215,80.5 215,87.5" fill="#0f172a"/>' +
+    '<text x="42" y="20" font-weight="700" font-size="11">Preferences</text>' +
+    '<text x="164" y="77" font-weight="700" font-size="10.5">Repetitions</text>' +
+    '<text x="24" y="88" font-size="10.5">O</text>' +
+    '<text x="74" y="96" font-size="10">5</text><text x="114" y="96" font-size="10">10</text><text x="154" y="96" font-size="10">15</text>' +
+    '<path d="M36,84 Q98,38 158,40 Q180,41 196,46" fill="none" stroke="#0f172a" stroke-width="2"/>' +
+    '<line x1="36" y1="84" x2="188" y2="116" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="5,4"/>' +
+    '<circle cx="158" cy="28" r="6.5" fill="#fef3c7" stroke="#0f172a" stroke-width="1.2"/><circle cx="155.8" cy="26.5" r="1" fill="#0f172a"/><circle cx="160.2" cy="26.5" r="1" fill="#0f172a"/><path d="M155.2,30 Q158,33 160.8,30" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '<circle cx="158" cy="103" r="6.5" fill="#fee2e2" stroke="#0f172a" stroke-width="1.2"/><circle cx="155.8" cy="101.5" r="1" fill="#0f172a"/><circle cx="160.2" cy="101.5" r="1" fill="#0f172a"/><path d="M155.2,106.2 Q158,103.5 160.8,106.2" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '</g>' +
+    // Chart B (Top-Right): solid rises from O up past 15; dashed starts below O and slopes UP crossing x-axis around 5
+    '<g transform="translate(274,16)">' +
+    '<text x="4" y="82" font-size="12" font-weight="800">B.</text>' +
+    '<line x1="36" y1="120" x2="36" y2="14" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="36,10 32.5,17 39.5,17" fill="#0f172a"/>' +
+    '<line x1="28" y1="84" x2="218" y2="84" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="222,84 215,80.5 215,87.5" fill="#0f172a"/>' +
+    '<text x="42" y="20" font-weight="700" font-size="11">Preferences</text>' +
+    '<text x="164" y="77" font-weight="700" font-size="10.5">Repetitions</text>' +
+    '<text x="24" y="88" font-size="10.5">O</text>' +
+    '<text x="74" y="96" font-size="10">5</text><text x="114" y="96" font-size="10">10</text><text x="154" y="96" font-size="10">15</text>' +
+    '<path d="M36,84 Q96,42 184,36" fill="none" stroke="#0f172a" stroke-width="2"/>' +
+    '<line x1="36" y1="102" x2="188" y2="56" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="5,4"/>' +
+    '<circle cx="158" cy="27" r="6.5" fill="#fef3c7" stroke="#0f172a" stroke-width="1.2"/><circle cx="155.8" cy="25.5" r="1" fill="#0f172a"/><circle cx="160.2" cy="25.5" r="1" fill="#0f172a"/><path d="M155.2,29 Q158,32 160.8,29" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '<circle cx="60" cy="108" r="6.5" fill="#fee2e2" stroke="#0f172a" stroke-width="1.2"/><circle cx="57.8" cy="106.5" r="1" fill="#0f172a"/><circle cx="62.2" cy="106.5" r="1" fill="#0f172a"/><path d="M57.2,111.2 Q60,108.5 62.8,111.2" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '</g>' +
+    // Chart C (Bottom-Left): solid is flat horizontal line above x-axis; dashed slopes down below x-axis
+    '<g transform="translate(18,164)">' +
+    '<text x="4" y="82" font-size="12" font-weight="800">C.</text>' +
+    '<line x1="36" y1="120" x2="36" y2="14" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="36,10 32.5,17 39.5,17" fill="#0f172a"/>' +
+    '<line x1="28" y1="84" x2="218" y2="84" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="222,84 215,80.5 215,87.5" fill="#0f172a"/>' +
+    '<text x="42" y="20" font-weight="700" font-size="11">Preferences</text>' +
+    '<text x="164" y="77" font-weight="700" font-size="10.5">Repetitions</text>' +
+    '<text x="24" y="88" font-size="10.5">O</text>' +
+    '<text x="74" y="96" font-size="10">5</text><text x="114" y="96" font-size="10">10</text><text x="154" y="96" font-size="10">15</text>' +
+    '<line x1="36" y1="48" x2="188" y2="48" stroke="#0f172a" stroke-width="2"/>' +
+    '<line x1="36" y1="90" x2="188" y2="120" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="5,4"/>' +
+    '<circle cx="164" cy="36" r="6.5" fill="#fef3c7" stroke="#0f172a" stroke-width="1.2"/><circle cx="161.8" cy="34.5" r="1" fill="#0f172a"/><circle cx="166.2" cy="34.5" r="1" fill="#0f172a"/><path d="M161.2,38 Q164,41 166.8,38" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '<circle cx="164" cy="107" r="6.5" fill="#fee2e2" stroke="#0f172a" stroke-width="1.2"/><circle cx="161.8" cy="105.5" r="1" fill="#0f172a"/><circle cx="166.2" cy="105.5" r="1" fill="#0f172a"/><path d="M161.2,110.2 Q164,107.5 166.8,110.2" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '</g>' +
+    // Chart D (Bottom-Right): solid slopes straight DOWN crossing x-axis at ~10; dashed slopes straight UP crossing x-axis at ~10
+    '<g transform="translate(274,164)">' +
+    '<text x="4" y="82" font-size="12" font-weight="800">D.</text>' +
+    '<line x1="36" y1="120" x2="36" y2="14" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="36,10 32.5,17 39.5,17" fill="#0f172a"/>' +
+    '<line x1="28" y1="84" x2="218" y2="84" stroke="#0f172a" stroke-width="1.6"/>' +
+    '<polygon points="222,84 215,80.5 215,87.5" fill="#0f172a"/>' +
+    '<text x="42" y="20" font-weight="700" font-size="11">Preferences</text>' +
+    '<text x="164" y="77" font-weight="700" font-size="10.5">Repetitions</text>' +
+    '<text x="24" y="88" font-size="10.5">O</text>' +
+    '<text x="74" y="96" font-size="10">5</text><text x="114" y="96" font-size="10">10</text><text x="154" y="96" font-size="10">15</text>' +
+    '<line x1="36" y1="54" x2="188" y2="110" stroke="#0f172a" stroke-width="2"/>' +
+    '<line x1="36" y1="100" x2="188" y2="56" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="5,4"/>' +
+    '<circle cx="58" cy="48" r="6.5" fill="#fef3c7" stroke="#0f172a" stroke-width="1.2"/><circle cx="55.8" cy="46.5" r="1" fill="#0f172a"/><circle cx="60.2" cy="46.5" r="1" fill="#0f172a"/><path d="M55.2,50 Q58,53 60.8,50" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '<circle cx="54" cy="108" r="6.5" fill="#fee2e2" stroke="#0f172a" stroke-width="1.2"/><circle cx="51.8" cy="106.5" r="1" fill="#0f172a"/><circle cx="56.2" cy="106.5" r="1" fill="#0f172a"/><path d="M51.2,111.2 Q54,108.5 56.8,111.2" fill="none" stroke="#0f172a" stroke-width="1.1"/>' +
+    '</g></g>', '0 0 520 310', 520);
+
+  // 2026.01 济南东南片区（历城/高新等）八上期末英语 (300+DPI 无损原卷 PDF 控糖科普信息图 1/1)
+  setImg(['chart-8-tk-sugar', 'eng8a_lc26_sugar'], 'assets/exams/eng8a-tk-fin-2026/sugar_infographic.png?v=uhd1', 'Dangerously Sweet: Sugar 原卷高清信息图', 560);
+
+  // 2026.06 稼轩八下期末模拟一英语 (1:1 高清矢量排版海报 Volunteer jobs for students 1/1)
+  setHtml(['eng8b_jx_fin1_2026_poster'],
+    '<div style="max-width:520px;margin:0 auto;background:#f8fafc;border:1.5px solid #94a3b8;border-radius:10px;padding:12px;font-family:Arial,Microsoft YaHei,sans-serif;color:#0f172a;text-align:left;">' +
+    '<div style="text-align:center;font-weight:800;font-size:14.5px;margin-bottom:10px;color:#0f172a;">Volunteer jobs for students</div>' +
+    '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:11.5px;line-height:1.45;">' +
+    '<div style="background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:8px 10px;"><div style="font-weight:800;color:#0284c7;margin-bottom:4px;">Museum Guide Volunteer</div><div>City Museum (Tue–Sat). You need to speak English or Chinese well.</div><div style="color:#475569;margin-top:4px;font-size:11px;">Email: citymuseum@volunteerjob.lkj</div></div>' +
+    '<div style="background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:8px 10px;"><div style="font-weight:800;color:#0284c7;margin-bottom:4px;">Community Service Volunteer</div><div>Help elderly on Saturdays (read/clean), 8 a.m.–6 p.m.</div><div style="color:#475569;margin-top:4px;font-size:11px;">Call Mina at 6123-8745 (after 6 p.m.)</div></div>' +
+    '<div style="background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:8px 10px;"><div style="font-weight:800;color:#16a34a;margin-bottom:4px;">Library Volunteer</div><div>5:30 p.m.–6:30 p.m., Mon–Fri. Help put books in order.</div><div style="color:#475569;margin-top:4px;font-size:11px;">Call Vicky at 6783-4521</div></div>' +
+    '<div style="background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:8px 10px;"><div style="font-weight:800;color:#16a34a;margin-bottom:4px;">Park Clean-up Volunteer</div><div>Mon/Wed/Fri mornings; finish by 7:30 a.m. You need to bring your own gloves.</div><div style="color:#475569;margin-top:4px;font-size:11px;">Sign up at City Park office</div></div>' +
+    '</div></div>');
+
+  // 2026.06 稼轩八下期末模拟二英语 (1:1 高清矢量排版校园布告栏 1/1)
+  setHtml(['eng8b_jx_fin2_2026_notice', 'eng8b_jx26_notice'],
+    '<div style="max-width:520px;margin:0 auto;background:#fff;border:1.6px solid #1e293b;border-radius:10px;overflow:hidden;font-family:Arial,Microsoft YaHei,sans-serif;color:#0f172a;font-size:11.5px;line-height:1.45;text-align:left;">' +
+    '<div style="padding:10px 12px;border-bottom:1.2px solid #cbd5e1;background:#f8fafc;">' +
+    '<div style="text-align:center;font-weight:800;font-size:13px;color:#0369a1;margin-bottom:4px;">Dancers Wanted for Our School\'s 50th Anniversary</div>' +
+    '<div>To celebrate our school\'s 50th anniversary (周年纪念日), we are going to choose a number of dancers. Come and show yourself at <b>9:30 a.m. this Friday</b> in the <b>concert hall</b>.</div>' +
+    '</div>' +
+    '<div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1.2px solid #cbd5e1;">' +
+    '<div style="padding:10px 12px;border-right:1.2px solid #cbd5e1;">' +
+    '<div style="text-align:center;font-weight:800;font-size:12.5px;color:#7c3aed;margin-bottom:4px;">Join Us!</div>' +
+    '<div>We are <b>Heart Beat</b>. We have a pianist, a guitarist and a drummer (鼓手). We need <b>YOU to sing with us</b>. Join us at <b>4:00 p.m. this Tuesday</b> in the <b>school music hall</b>.</div>' +
+    '<div style="margin-top:4px;color:#475569;">Let\'s play wonderful music together!</div>' +
+    '</div>' +
+    '<div style="padding:10px 12px;">' +
+    '<div style="text-align:center;font-weight:800;font-size:12.5px;color:#059669;margin-bottom:4px;">Shining Club</div>' +
+    '<div>We have all kinds of clay figurine (泥塑) works for you. You can learn about Chinese traditional art from them. Create your own figurine and take it home.</div>' +
+    '<div style="margin-top:4px;color:#475569;"><b>TIME:</b> 9:00 a.m. next Wednesday<br><b>PLACE:</b> Room A201</div>' +
+    '</div>' +
+    '</div>' +
+    '<div style="padding:10px 12px;background:#fffbeb;">' +
+    '<div style="text-align:center;font-weight:800;font-size:12.5px;color:#b45309;margin-bottom:4px;">Famous Environmentalist to Give a Talk</div>' +
+    '<div>Air pollution is causing more and more problems. What can we do? A well-known environmentalist will come to our school and give a talk. Come to know more and take action!</div>' +
+    '<div style="margin-top:4px;color:#78350f;"><b>TIME:</b> 3:30 p.m.–5:30 p.m. next Thursday &nbsp;|&nbsp; <b>PLACE:</b> Hall 2</div>' +
+    '</div></div>');
+
+  // 2026.04 历下区九年级语文二模 (1:1 高清矢量材料对照表 + 白龙马成长路径图 2/2)
+  setSvg(['cn-lx2-q4-table'],
+    '<rect width="620" height="268" rx="12" fill="#fffdf8" stroke="#e2d9c8" stroke-width="1.5"/>' +
+    '<rect x="14" y="14" width="592" height="34" rx="8" fill="#1e3a5f"/>' +
+    '<text x="310" y="36" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="14" font-weight="800" fill="#ffffff">塔克拉玛干沙漠锁边工程 · 资料甲 / 资料乙对照表（原卷第 1 页）</text>' +
+    '<rect x="14" y="56" width="286" height="198" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.4"/>' +
+    '<rect x="14" y="56" width="286" height="28" rx="8" fill="#dcfce7"/>' +
+    '<text x="157" y="75" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#166534">材料甲 · 锁边工程时间轴</text>' +
+    '<g font-family="Microsoft YaHei,sans-serif" font-size="11.2" fill="#1e293b">' +
+    '<circle cx="30" cy="102" r="4" fill="#16a34a"/><text x="40" y="106"><tspan font-weight="800" fill="#15803d">1978年</tspan>：“三北”防护林启动，锁边同步开始</text>' +
+    '<line x1="30" y1="108" x2="30" y2="136" stroke="#86efac" stroke-width="2"/>' +
+    '<circle cx="30" cy="140" r="4" fill="#16a34a"/><text x="40" y="138"><tspan font-weight="800" fill="#15803d">2024.11.28</tspan>：全面锁边合龙，建成全长</text><text x="40" y="154">3046 公里环沙漠生态屏障</text>' +
+    '<line x1="30" y1="146" x2="30" y2="180" stroke="#86efac" stroke-width="2"/>' +
+    '<circle cx="30" cy="184" r="4" fill="#16a34a"/><text x="40" y="182"><tspan font-weight="800" fill="#15803d">2025年</tspan>：进入“扩边”阶段，扩边超938万亩，</text><text x="40" y="198">入选“全球十大工程成就”</text>' +
+    '<line x1="30" y1="190" x2="30" y2="224" stroke="#86efac" stroke-width="2"/>' +
+    '<circle cx="30" cy="228" r="4" fill="#16a34a"/><text x="40" y="232"><tspan font-weight="800" fill="#15803d">2026年</tspan>：计划进一步“织密”沙漠绿色防护网</text></g>' +
+    '<rect x="312" y="56" width="294" height="198" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.4"/>' +
+    '<rect x="312" y="56" width="294" height="28" rx="8" fill="#fef3c7"/>' +
+    '<text x="459" y="75" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#92400e">材料乙 · 生态保护辩论句（待排序 ①～⑥）</text>' +
+    '<g font-family="Microsoft YaHei,sans-serif" font-size="10.6" fill="#334155">' +
+    '<text x="322" y="101"><tspan font-weight="800" fill="#b45309">①</tspan> 它们都是世代在这里扎根的“原住民”。</text>' +
+    '<text x="322" y="121"><tspan font-weight="800" fill="#b45309">②</tspan> 若把5亿亩沙漠全变林地，这些物种何去何从？</text>' +
+    '<text x="322" y="141"><tspan font-weight="800" fill="#b45309">③</tspan> 沙漠生活着沙狐、胡杨、耐旱昆虫等几百种动植物。</text>' +
+    '<text x="322" y="161"><tspan font-weight="800" fill="#b45309">④</tspan> 根据这一规定，锁边只是安“刹车”，不是“掉头”。</text>' +
+    '<text x="322" y="181"><tspan font-weight="800" fill="#b45309">⑤</tspan> 所以规划纲要规定：宜林则林、宜草则草、宜沙则沙。</text>' +
+    '<text x="322" y="201"><tspan font-weight="800" fill="#b45309">⑥</tspan> 沙漠本身是独特生态系统，消灭沙漠=消灭生物群落。</text>' +
+    '<rect x="322" y="216" width="274" height="26" rx="6" fill="#fef9c3" stroke="#eab308" stroke-width="1"/>' +
+    '<text x="459" y="233" text-anchor="middle" font-size="10.8" font-weight="700" fill="#854d0e">提示：关注代词指代与“总—分—结”因果衔接</text></g>', '0 0 620 268', 580);
+  setSvg(['cn-lx2-q16-flow'],
+    '<rect width="620" height="178" rx="12" fill="#fffdf8" stroke="#e2d9c8" stroke-width="1.5"/>' +
+    '<text x="310" y="28" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13.5" font-weight="800" fill="#1e3a5f">《西游记》白龙马取经成长轨迹示意图（第 16 题原卷路径）</text>' +
+    '<rect x="20" y="44" width="166" height="46" rx="10" fill="#fee2e2" stroke="#f87171" stroke-width="1.5"/>' +
+    '<text x="103" y="64" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#991b1b">① 烧毁夜明珠</text>' +
+    '<text x="103" y="81" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#7f1d1d">获罪待刑</text>' +
+    '<line x1="188" y1="67" x2="218" y2="67" stroke="#64748b" stroke-width="2"/><polygon points="224,67 215,62 215,72" fill="#64748b"/>' +
+    '<rect x="226" y="44" width="168" height="46" rx="10" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5"/>' +
+    '<text x="310" y="64" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#0369a1">② 鹰愁涧受点化</text>' +
+    '<text x="310" y="81" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#0c4a6e">化身白马随唐僧取经</text>' +
+    '<line x1="396" y1="67" x2="426" y2="67" stroke="#64748b" stroke-width="2"/><polygon points="432,67 423,62 423,72" fill="#64748b"/>' +
+    '<rect x="434" y="44" width="166" height="46" rx="10" fill="#fef3c7" stroke="#fbbf24" stroke-width="1.5"/>' +
+    '<text x="517" y="64" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#92400e">③ 宝象国显担当</text>' +
+    '<text x="517" y="81" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#78350f">勇斗奎木狼</text>' +
+    '<path d="M517,92 L517,104 L184,104 L184,114" fill="none" stroke="#64748b" stroke-width="2"/><polygon points="184,120 179,111 189,111" fill="#64748b"/>' +
+    '<rect x="96" y="120" width="176" height="46" rx="10" fill="#dcfce7" stroke="#4ade80" stroke-width="1.5"/>' +
+    '<text x="184" y="140" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#166534">④ 朱紫国济世</text>' +
+    '<text x="184" y="157" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#14532d">救治国王</text>' +
+    '<line x1="274" y1="143" x2="316" y2="143" stroke="#64748b" stroke-width="2"/><polygon points="322,143 313,138 313,148" fill="#64748b"/>' +
+    '<rect x="324" y="120" width="228" height="46" rx="10" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>' +
+    '<text x="438" y="140" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#5b21b6">⑤ 取得真经 · 功德圆满</text>' +
+    '<text x="438" y="157" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#4c1d95">获封“八部天龙广力菩萨”</text>', '0 0 620 178', 580);
+
+  // 2026.06 天桥区中考语文适应性模拟训练 (1:1 高清矢量导图与对比表 4/4)
+  setSvg(['cn-tq26-q5'],
+    '<rect width="640" height="320" rx="14" fill="#fffdf9" stroke="#e2e8f0" stroke-width="1.4"/>' +
+    '<text x="320" y="22" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#64748b">第 5 题 · 实体书店历史演变思维导图（请补全 ① ② 两处）</text>' +
+    '<g fill="none" stroke="#475569" stroke-width="1.8">' +
+    '<path d="M 148,166 C 172,166 172,58 198,58"/><path d="M 148,166 C 172,166 172,114 198,114"/><path d="M 148,166 L 198,166"/><path d="M 148,166 C 172,166 172,220 198,220"/><path d="M 148,166 C 172,166 172,276 198,276"/></g>' +
+    '<rect x="20" y="138" width="128" height="56" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>' +
+    '<text x="84" y="171" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="14" font-weight="800" fill="#b45309">________①</text>' +
+    '<rect x="198" y="42" width="108" height="32" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/><text x="252" y="63" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">先秦</text>' +
+    '<path d="M 306,58 L 326,58 M 326,40 L 326,76 M 326,40 L 340,40 M 326,58 L 340,58 M 326,76 L 340,76" fill="none" stroke="#64748b" stroke-width="1.5"/>' +
+    '<g font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#1e293b"><text x="346" y="44">雏形：官府 / 私人藏书</text><text x="346" y="62">载体：简牍、帛书</text><text x="346" y="80">状态：无专门售卖机构</text></g>' +
+    '<rect x="198" y="98" width="126" height="32" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/><text x="261" y="119" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#1e3a8a">汉—魏晋南北朝</text>' +
+    '<path d="M 324,114 L 336,114 M 336,104 L 336,124 M 336,104 L 344,104 M 336,124 L 344,124" fill="none" stroke="#64748b" stroke-width="1.5"/>' +
+    '<g font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#1e293b"><text x="348" y="108">诞生：出现书肆（首个售书场所）</text><text x="348" y="128">技术：纸张的初步普及</text></g>' +
+    '<rect x="198" y="150" width="108" height="32" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/><text x="252" y="171" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">隋唐</text>' +
+    '<path d="M 306,166 L 326,166 M 326,156 L 326,176 M 326,156 L 340,156 M 326,176 L 340,176" fill="none" stroke="#64748b" stroke-width="1.5"/>' +
+    '<g font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#1e293b"><text x="346" y="160">发展：书肆、书坊兴起</text><text x="346" y="180">技术：雕版印刷问世</text></g>' +
+    '<rect x="198" y="204" width="108" height="32" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/><text x="252" y="225" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">宋元</text>' +
+    '<path d="M 306,220 L 326,220 M 326,210 L 326,230 M 326,210 L 340,210 M 326,230 L 340,230" fill="none" stroke="#64748b" stroke-width="1.5"/>' +
+    '<g font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#1e293b"><text x="346" y="214">成熟：书坊、书堂体系完善</text><text x="346" y="234">技术：活字印刷推广</text></g>' +
+    '<rect x="198" y="260" width="108" height="32" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/><text x="252" y="281" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">明清</text>' +
+    '<path d="M 306,276 L 326,276 M 326,266 L 326,286 M 326,266 L 340,266 M 326,286 L 340,286" fill="none" stroke="#64748b" stroke-width="1.5"/>' +
+    '<g font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#1e293b"><text x="346" y="270"><tspan font-weight="800" fill="#dc2626">____②____</tspan>：书店、书局遍布</text><text x="346" y="290">特点：城乡普及、通俗书籍流行</text></g>', '0 0 640 320', 600);
+  setSvg(['cn-tq26-q5-ans'],
+    '<rect width="620" height="145" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>' +
+    '<text x="310" y="28" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#15803d">第 5 题思维导图双维度参考答案对照</text>' +
+    '<rect x="20" y="42" width="280" height="86" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.4"/>' +
+    '<text x="34" y="64" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#1e3a8a">【按原卷导图空位逻辑】</text>' +
+    '<text x="34" y="88" font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#334155">① 根节点：中国古代书店发展演变</text>' +
+    '<text x="34" y="112" font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#334155">② 阶段词：繁盛 / 鼎盛（承接成熟）</text>' +
+    '<rect x="320" y="42" width="280" height="86" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.4"/>' +
+    '<text x="334" y="64" font-family="Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#b45309">【评论区自测答案原文】</text>' +
+    '<text x="334" y="88" font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#334155">① 造纸术成熟普及</text>' +
+    '<text x="334" y="112" font-family="Microsoft YaHei,sans-serif" font-size="11.5" fill="#334155">② 印刷技术持续精进</text>', '0 0 620 145', 580);
+  setSvg(['cn-tq26-q16'],
+    '<rect width="620" height="195" rx="14" fill="#fffdf9" stroke="#e2e8f0" stroke-width="1.4"/>' +
+    '<rect x="16" y="14" width="104" height="32" fill="#1e3a8a"/><rect x="120" y="14" width="484" height="32" fill="#1e3a8a"/>' +
+    '<text x="68" y="35" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#ffffff">版本</text>' +
+    '<text x="362" y="35" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#ffffff">《骆驼祥子》结局对照</text>' +
+    '<rect x="16" y="46" width="104" height="74" fill="#fef2f2" stroke="#cbd5e1"/><rect x="120" y="46" width="484" height="74" fill="#ffffff" stroke="#cbd5e1"/>' +
+    '<text x="68" y="88" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#b91c1c">原著</text>' +
+    '<g font-family="SimSun,Microsoft YaHei,serif" font-size="11.8" fill="#1e293b">' +
+    '<text x="132" y="68">体面的，要强的，好梦想的，利己的，个人的，健壮的，伟大的，祥子，</text>' +
+    '<text x="132" y="88">不知陪着人家送了多少回殡；不知道何时何地会埋起他自己来，埋起这</text>' +
+    '<text x="132" y="108">堕落的，自私的，不幸的，社会病胎里的产儿，个人主义的末路鬼！</text></g>' +
+    '<rect x="16" y="120" width="104" height="60" fill="#eff6ff" stroke="#cbd5e1"/><rect x="120" y="120" width="484" height="60" fill="#ffffff" stroke="#cbd5e1"/>' +
+    '<text x="68" y="155" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#1d4ed8">英译本</text>' +
+    '<g font-family="SimSun,Microsoft YaHei,serif" font-size="11.8" fill="#1e293b">' +
+    '<text x="132" y="144">夏夜的清凉，他一面跑着，一面觉得怀里小福子的身体轻轻地动了下，</text>' +
+    '<text x="132" y="164">接着就慢慢地偎依他。她还活着，他也活着，他们现在自由了。</text></g>', '0 0 620 195', 580);
+  setSvg(['cn-tq26-q24'],
+    '<rect width="600" height="170" rx="14" fill="#fffdf9" stroke="#e2e8f0" stroke-width="1.4"/>' +
+    '<text x="300" y="26" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13.5" font-weight="800" fill="#0f172a">第 24 题（60分）审题立意三大高分方向</text>' +
+    '<rect x="18" y="42" width="176" height="112" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>' +
+    '<text x="106" y="66" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#1d4ed8">立意一 · 专注深耕</text>' +
+    '<text x="30" y="92" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">看似慢，实则最快：</text><text x="30" y="112" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">耐住寂寞、深耕技艺，</text><text x="30" y="132" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">以水滴石穿成就质变。</text>' +
+    '<rect x="212" y="42" width="176" height="112" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>' +
+    '<text x="300" y="66" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#b45309">立意二 · 多元探索</text>' +
+    '<text x="224" y="92" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">广度成就热爱：</text><text x="224" y="112" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">少年敢于跨界试错，</text><text x="224" y="132" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">在丰富体验中发现天赋。</text>' +
+    '<rect x="406" y="42" width="176" height="112" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.6"/>' +
+    '<text x="494" y="66" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#15803d">立意三 · 思辨统一（最优）</text>' +
+    '<text x="418" y="92" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">先广博试错寻方向，</text><text x="418" y="112" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">择定热爱后专注深耕，</text><text x="418" y="132" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#334155">以“广度”照亮“深度”！</text>', '0 0 600 170', 580);
+
+  // 2025 济南槐荫区九年级语文一模 (1:1 高清原卷表格 Q15 名著对比表 + Q21 分镜头脚本表 2/2)
+  setSvg(['chi9b_hy_m1_2025_q15_table'],
+    '<rect width="620" height="236" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>' +
+    '<rect x="0" y="0" width="620" height="38" rx="10" fill="#f1f5f9"/>' +
+    '<line x1="0" y1="38" x2="620" y2="38" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<line x1="0" y1="138" x2="620" y2="138" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<line x1="150" y1="0" x2="150" y2="236" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<line x1="258" y1="0" x2="258" y2="236" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<g font-family="SimSun,Microsoft YaHei,serif" fill="#0f172a">' +
+    '<text x="75" y="24" text-anchor="middle" font-size="13.5" font-weight="700">作品</text>' +
+    '<text x="204" y="24" text-anchor="middle" font-size="13.5" font-weight="700">文学样式</text>' +
+    '<text x="439" y="24" text-anchor="middle" font-size="13.5" font-weight="700">示例</text>' +
+    '<text x="75" y="92" text-anchor="middle" font-size="13">《红星照耀中国》</text>' +
+    '<text x="204" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b91c1c">① ______</text>' +
+    '<text x="272" y="64" font-size="12.5"><tspan font-weight="700" fill="#b91c1c">② ______</tspan>（历史事件）中，面对恶劣的自</text>' +
+    '<text x="272" y="88" font-size="12.5">然环境和敌人的围追堵截，红军克服重重困</text>' +
+    '<text x="272" y="112" font-size="12.5">难，成功完成战略转移，体现出对革命理想</text>' +
+    '<text x="272" y="130" font-size="12.5">信念的执着追求。</text>' +
+    '<text x="75" y="192" text-anchor="middle" font-size="13">《西游记》</text>' +
+    '<text x="204" y="192" text-anchor="middle" font-size="13">古典小说</text>' +
+    '<text x="272" y="164" font-size="12.5">尽管桀骜不驯，但孙悟空嫉恶如仇，如在</text>' +
+    '<text x="272" y="188" font-size="12.5"><tspan font-weight="700" fill="#b91c1c">③ ______</tspan>（故事情节）中，他除魔降妖、</text>' +
+    '<text x="272" y="212" font-size="12.5">保护百姓，体现出对正义的守护和对弱者的</text>' +
+    '<text x="272" y="229" font-size="12.5">同情。</text></g>', '0 0 620 236', 580);
+  setSvg(['chi9b_hy_m1_2025_q21_table'],
+    '<rect width="540" height="196" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>' +
+    '<rect x="0" y="0" width="540" height="40" rx="10" fill="#f1f5f9"/>' +
+    '<line x1="0" y1="40" x2="540" y2="40" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<line x1="0" y1="79" x2="540" y2="79" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<line x1="0" y1="118" x2="540" y2="118" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<line x1="0" y1="157" x2="540" y2="157" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<line x1="168" y1="40" x2="168" y2="196" stroke="#1e293b" stroke-width="1.5"/>' +
+    '<g font-family="SimSun,Microsoft YaHei,serif" fill="#0f172a">' +
+    '<text x="24" y="26" font-size="14" font-weight="700">二班长的分镜头脚本</text>' +
+    '<text x="360" y="26" font-size="13.5" font-weight="700" fill="#334155">时长 20 秒</text>' +
+    '<text x="24" y="65" font-size="13.5" font-weight="700">配乐</text>' +
+    '<text x="190" y="65" font-size="13.5">风声、踏雪声</text>' +
+    '<text x="24" y="104" font-size="13.5" font-weight="700">远镜头</text>' +
+    '<text x="190" y="104" font-size="14" font-weight="700" fill="#b91c1c">① ____________________________</text>' +
+    '<text x="24" y="143" font-size="13.5" font-weight="700">特写镜头</text>' +
+    '<text x="190" y="143" font-size="14" font-weight="700" fill="#b91c1c">② ____________________________</text>' +
+    '<text x="24" y="182" font-size="13.5" font-weight="700">视频解说</text>' +
+    '<text x="190" y="182" font-size="14" font-weight="700" fill="#b91c1c">③ ____________________________</text></g>', '0 0 540 196', 540);
+  // 2026.06 稼轩八下期末模拟一英语 Reading D (1:1 超清原卷配图 Soundscapes)
+  setImg(['eng8b_jx_fin1_2026_soundscapes'], 'assets/exams/eng8b-jx-fin1-2026/soundscapes.png', 'Peter 森林自然声音配图', 'max-width:340px;width:100%;height:auto;border-radius:8px;border:1px solid #cbd5e1;');
+  // 2026.12 东城逸家九上月考英语 Q35 篇章结构图 A-D (1:1 复刻原卷第 6 页 P1-P5 拓扑)
+  setSvg(['opt-yj9-35-A'],
+    '<rect width="200" height="146" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#334155" stroke-width="2" fill="none">' +
+    '<line x1="100" y1="36" x2="38" y2="73"/><line x1="100" y1="36" x2="100" y2="73"/><line x1="100" y1="36" x2="162" y2="73"/>' +
+    '<line x1="38" y1="73" x2="100" y2="112"/><line x1="100" y1="73" x2="100" y2="112"/><line x1="162" y1="73" x2="100" y2="112"/></g>' +
+    '<g font-family="Arial,sans-serif" font-size="13" font-weight="800" text-anchor="middle">' +
+    '<circle cx="100" cy="30" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="100" y="35" fill="#1d4ed8">P1</text>' +
+    '<circle cx="38" cy="73" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="38" y="78" fill="#b45309">P2</text>' +
+    '<circle cx="100" cy="73" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="100" y="78" fill="#b45309">P3</text>' +
+    '<circle cx="162" cy="73" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="162" y="78" fill="#b45309">P4</text>' +
+    '<circle cx="100" cy="116" r="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="100" y="121" fill="#15803d">P5</text></g>',
+    '0 0 200 146', 180);
+  setSvg(['opt-yj9-35-B'],
+    '<rect width="200" height="146" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#334155" stroke-width="2" fill="none">' +
+    '<line x1="100" y1="42" x2="28" y2="104"/><line x1="100" y1="42" x2="76" y2="104"/><line x1="100" y1="42" x2="124" y2="104"/><line x1="100" y1="42" x2="172" y2="104"/></g>' +
+    '<g font-family="Arial,sans-serif" font-size="13" font-weight="800" text-anchor="middle">' +
+    '<circle cx="100" cy="36" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="100" y="41" fill="#1d4ed8">P1</text>' +
+    '<circle cx="28" cy="108" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="28" y="113" fill="#b45309">P2</text>' +
+    '<circle cx="76" cy="108" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="76" y="113" fill="#b45309">P3</text>' +
+    '<circle cx="124" cy="108" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="124" y="113" fill="#b45309">P4</text>' +
+    '<circle cx="172" cy="108" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="172" y="113" fill="#b45309">P5</text></g>',
+    '0 0 200 146', 180);
+  setSvg(['opt-yj9-35-C'],
+    '<rect width="200" height="146" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#334155" stroke-width="2" fill="none">' +
+    '<line x1="100" y1="36" x2="100" y2="73"/><line x1="100" y1="73" x2="38" y2="112"/><line x1="100" y1="73" x2="100" y2="112"/><line x1="100" y1="73" x2="162" y2="112"/></g>' +
+    '<g font-family="Arial,sans-serif" font-size="13" font-weight="800" text-anchor="middle">' +
+    '<circle cx="100" cy="30" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="100" y="35" fill="#1d4ed8">P1</text>' +
+    '<circle cx="100" cy="73" r="15" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/><text x="100" y="78" fill="#4338ca">P2</text>' +
+    '<circle cx="38" cy="116" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="38" y="121" fill="#b45309">P3</text>' +
+    '<circle cx="100" cy="116" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="100" y="121" fill="#b45309">P4</text>' +
+    '<circle cx="162" cy="116" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="162" y="121" fill="#b45309">P5</text></g>',
+    '0 0 200 146', 180);
+  setSvg(['opt-yj9-35-D'],
+    '<rect width="200" height="146" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<g stroke="#334155" stroke-width="2" fill="none">' +
+    '<line x1="28" y1="42" x2="100" y2="104"/><line x1="76" y1="42" x2="100" y2="104"/><line x1="124" y1="42" x2="100" y2="104"/><line x1="172" y1="42" x2="100" y2="104"/></g>' +
+    '<g font-family="Arial,sans-serif" font-size="13" font-weight="800" text-anchor="middle">' +
+    '<circle cx="28" cy="36" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="28" y="41" fill="#b45309">P1</text>' +
+    '<circle cx="76" cy="36" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="76" y="41" fill="#b45309">P2</text>' +
+    '<circle cx="124" cy="36" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="124" y="41" fill="#b45309">P3</text>' +
+    '<circle cx="172" cy="36" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="172" y="41" fill="#b45309">P4</text>' +
+    '<circle cx="100" cy="110" r="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="100" y="115" fill="#15803d">P5</text></g>',
+    '0 0 200 146', 180);
+
+  // 2026.11 市中区九年级上册期中英语真题 (原卷无损 1200px 超清裁剪 7/7)
+  setImg(['poster-9-sz-space'], 'assets/exams/eng9a-sz-mid-2026/poster_space.png', 'Space Farming Mini Book flowchart and 7 crops', 520);
+  setImg(['ill-9-sz-tugofwar'], 'assets/exams/eng9a-sz-mid-2026/tugofwar.png', 'Group laziness effect comparison illustration', 300);
+  setImg(['shizhong9-76'], 'assets/exams/eng9a-sz-mid-2026/q76.png', 'Boy studying English with computer', 250);
+  setImg(['shizhong9-77'], 'assets/exams/eng9a-sz-mid-2026/q77.png', 'Mobile phone tap-to-pay terminal', 250);
+  setImg(['shizhong9-78'], 'assets/exams/eng9a-sz-mid-2026/q78.png', 'Past taking bus vs now taking subway', 250);
+  setImg(['shizhong9-79'], 'assets/exams/eng9a-sz-mid-2026/q79.png', 'Amanda looking up new words in a dictionary', 250);
+  setImg(['shizhong9-80'], 'assets/exams/eng9a-sz-mid-2026/q80.png', 'Invention of the camera in 1839', 250);
+
+  // 2026.04 历下区九年级二模英语真题 (原卷 1:1 1200px 超清 5/5，同步复用至二模情景汇编 em-lx-76..80)
+  setImg(['lx_g9_m2_apr2026_q76', 'em-lx-76'], 'assets/exams/eng9b-lx-m2-apr2026/q76.png', 'A pair of winter gloves', 240);
+  setImg(['lx_g9_m2_apr2026_q77', 'em-lx-77'], 'assets/exams/eng9b-lx-m2-apr2026/q77.png', 'A bouquet of flowers for Mom', 240);
+  setImg(['lx_g9_m2_apr2026_q78', 'em-lx-78'], 'assets/exams/eng9b-lx-m2-apr2026/q78.png', 'Robot reading a storybook to children', 240);
+  setImg(['lx_g9_m2_apr2026_q79', 'em-lx-79'], 'assets/exams/eng9b-lx-m2-apr2026/q79.png', 'Robot vacuum cleaner sweeping floor', 240);
+  setImg(['lx_g9_m2_apr2026_q80', 'em-lx-80'], 'assets/exams/eng9b-lx-m2-apr2026/q80.png', 'Boy fixing his bicycle', 240);
+
+  // 2026.11 槐荫区九年级上册期中英语真题 (原卷 300+DPI PDF 无损超清 10/10)
+  setImg(['poster-9-hy-aed'], 'assets/exams/eng9a-hy-mid-2026/aed_poster.png', 'AED sticky pads instruction poster', 520);
+  setImg(['opt-hy9-22-A'], 'assets/exams/eng9a-hy-mid-2026/q22_a.png', 'AED pads option A', 180);
+  setImg(['opt-hy9-22-B'], 'assets/exams/eng9a-hy-mid-2026/q22_b.png', 'AED pads option B', 180);
+  setImg(['opt-hy9-22-C'], 'assets/exams/eng9a-hy-mid-2026/q22_c.png', 'AED pads option C', 180);
+  setImg(['opt-hy9-22-D'], 'assets/exams/eng9a-hy-mid-2026/q22_d.png', 'AED pads option D', 180);
+  setImg(['huaiyin9-76'], 'assets/exams/eng9a-hy-mid-2026/q76.png', 'Students working in groups', 250);
+  setImg(['huaiyin9-77'], 'assets/exams/eng9a-hy-mid-2026/q77.png', 'Taking notes and making mind maps', 250);
+  setImg(['huaiyin9-78'], 'assets/exams/eng9a-hy-mid-2026/q78.png', 'Reading Shiji by Sima Qian', 250);
+  setImg(['huaiyin9-79'], 'assets/exams/eng9a-hy-mid-2026/q79.png', 'Bare mountain before vs trees now', 250);
+  setImg(['huaiyin9-80'], 'assets/exams/eng9a-hy-mid-2026/q80.png', 'Yuan Longping developing hybrid rice', 250);
+
+  // 2026.05 商河县九年级二模英语真题 (原卷 1:1 超清 7/7，同步复用至二模情景汇编 em-sh-76..80)
+  setImg(['eng9b_sh_mock2_2026_air_cannon'], 'assets/exams/eng9b-sh-m2-2026/air_cannon.png', 'Air Cannon schematic icon', 220);
+  setImg(['eng9b_sh_mock2_2026_q22'], 'assets/exams/eng9b-sh-m2-2026/q22.png', 'Air Cannon 4-step making process', 520);
+  setImg(['eng9b_sh_mock2_2026_q76', 'em-sh-76'], 'assets/exams/eng9b-sh-m2-2026/q76.png', 'A sweater', 240);
+  setImg(['eng9b_sh_mock2_2026_q77', 'em-sh-77'], 'assets/exams/eng9b-sh-m2-2026/q77.png', 'Boy riding a bike to school', 240);
+  setImg(['eng9b_sh_mock2_2026_q78', 'em-sh-78'], 'assets/exams/eng9b-sh-m2-2026/q78.png', 'Mary with long straight hair', 240);
+  setImg(['eng9b_sh_mock2_2026_q79', 'em-sh-79'], 'assets/exams/eng9b-sh-m2-2026/q79.png', 'Sam running faster than Tom', 240);
+  setImg(['eng9b_sh_mock2_2026_q80', 'em-sh-80'], 'assets/exams/eng9b-sh-m2-2026/q80.png', 'Girl playing the piano', 240);
+
+  // 2026.01 章丘区七年级（上）期末英语真题 (原卷 400+DPI PDF 无损超清 6/6)
+  setImg(['poster-7-zq-family'], 'assets/exams/eng7a-zq-fin-2026/poster_family.png', 'International Day of Families poster table', 540);
+  setImg(['suyang7-67'], 'assets/exams/eng7a-zq-fin-2026/q67.png', 'Two geese', 240);
+  setImg(['suyang7-68'], 'assets/exams/eng7a-zq-fin-2026/q68.png', 'Chinese traditional drum', 240);
+  setImg(['suyang7-69'], 'assets/exams/eng7a-zq-fin-2026/q69.png', 'Boy playing tennis', 240);
+  setImg(['suyang7-70'], 'assets/exams/eng7a-zq-fin-2026/q70.png', 'Boy sleeping at 9:00 PM', 240);
+  setImg(['suyang7-71'], 'assets/exams/eng7a-zq-fin-2026/q71.png', 'Giant pandas in bamboo forest', 240);
+
+  // 2026.05 济阳区九年级二模英语真题 (原卷 1:1 超清 8/8，含补回隐藏河道双图+诗词大赛思维导图，并复用至二模情景汇编 em-jy-76..80)
+  setImg(['eng9b_jy_mock2_2026_q24'], 'assets/exams/eng9b-jy-m2-2026/q24.png', 'Mint oil making steps 1 to 4', 520);
+  setImg(['eng9b_jy_mock2_2026_river'], 'assets/exams/eng9b-jy-m2-2026/river.png', 'River bends and Volvox algae illustrations', 460);
+  setImg(['eng9b_jy_mock2_2026_q76', 'em-jy-76'], 'assets/exams/eng9b-jy-m2-2026/q76.png', 'A bowl of noodles', 240);
+  setImg(['eng9b_jy_mock2_2026_q77', 'em-jy-77'], 'assets/exams/eng9b-jy-m2-2026/q77.png', 'Home service robot', 240);
+  setImg(['eng9b_jy_mock2_2026_q78', 'em-jy-78'], 'assets/exams/eng9b-jy-m2-2026/q78.png', 'Ms. Gao teaching in classroom', 240);
+  setImg(['eng9b_jy_mock2_2026_q79', 'em-jy-79'], 'assets/exams/eng9b-jy-m2-2026/q79.png', 'A scarf gift for mom', 240);
+  setImg(['eng9b_jy_mock2_2026_q80', 'em-jy-80'], 'assets/exams/eng9b-jy-m2-2026/q80.png', 'Kitchen knife cutting fruit and vegetables', 240);
+  setImg(['eng9b_jy_mock2_2026_q81_mindmap'], 'assets/exams/eng9b-jy-m2-2026/q81_mindmap.png', 'Chinese Poetry Competition mindmap', 520);
+
+  // 2026.04 天桥区九年级一模英语真题 (原卷 1:1 超清 6/6，同步复用至一模情景汇编 ym-tq-76..80)
+  setImg(['tq_g9_m1_apr2026_plastic'], 'assets/exams/eng9b-tq-m1-apr2026/plastic_cycle.png', 'What Is Plastic Pollution cycle diagram', 440);
+  setImg(['tq_g9_m1_apr2026_q76', 'ym-tq-76'], 'assets/exams/eng9b-tq-m1-apr2026/q76.png', 'A bunch of bananas', 240);
+  setImg(['tq_g9_m1_apr2026_q77', 'ym-tq-77'], 'assets/exams/eng9b-tq-m1-apr2026/q77.png', 'Tea Museum entrance', 240);
+  setImg(['tq_g9_m1_apr2026_q78', 'ym-tq-78'], 'assets/exams/eng9b-tq-m1-apr2026/q78.png', 'Girl visiting her grandparents', 240);
+  setImg(['tq_g9_m1_apr2026_q79', 'ym-tq-79'], 'assets/exams/eng9b-tq-m1-apr2026/q79.png', 'Puppy kept from 2024.4 to 2026.4', 240);
+  setImg(['tq_g9_m1_apr2026_q80', 'ym-tq-80'], 'assets/exams/eng9b-tq-m1-apr2026/q80.png', 'Jinan Yellow River Bridge', 240);
+
+  // 2026.11 市中区九年级期中物理真题 (原卷 300+DPI PDF 无损超清 26/26，含官方标准电路作图答案)
+  setImg(['phy9-sz-2'], 'assets/exams/phy9a-sz-mid-2026/q2.png', '养生壶烧水白雾图示', 220);
+  setImg(['phy9-sz-3'], 'assets/exams/phy9a-sz-mid-2026/q3.png', '物态变化甲乙丙吸放热循环图', 340);
+  setImg(['phy9-sz-5'], 'assets/exams/phy9a-sz-mid-2026/q5.png', '中国空间站热风烘烤机实物图', 280);
+  setImg(['phy9-sz-6'], 'assets/exams/phy9a-sz-mid-2026/q6.png', '电阻箱读数图示', 240);
+  setImg(['phy9-sz-8'], 'assets/exams/phy9a-sz-mid-2026/q8.png', '第8题实物电路图', 280);
+  setImg(['opt-phy9-8-A'], 'assets/exams/phy9a-sz-mid-2026/q8_a.png', '第8题选项A电路图', 165);
+  setImg(['opt-phy9-8-B'], 'assets/exams/phy9a-sz-mid-2026/q8_b.png', '第8题选项B电路图', 165);
+  setImg(['opt-phy9-8-C'], 'assets/exams/phy9a-sz-mid-2026/q8_c.png', '第8题选项C电路图', 165);
+  setImg(['opt-phy9-8-D'], 'assets/exams/phy9a-sz-mid-2026/q8_d.png', '第8题选项D电路图', 165);
+  setImg(['phy9-sz-9'], 'assets/exams/phy9a-sz-mid-2026/q9.png', '第9题串联电路与电压表指针偏转图', 420);
+  setImg(['phy9-sz-10'], 'assets/exams/phy9a-sz-mid-2026/q10.png', '第10题光敏电阻报警电路与特性曲线', 420);
+  setImg(['phy9-sz-13'], 'assets/exams/phy9a-sz-mid-2026/q13.png', '第13题课本插图甲乙丙丁', 540);
+  setImg(['phy9-sz-14'], 'assets/exams/phy9a-sz-mid-2026/q14.png', '第14题简易调光台灯甲乙丙图', 540);
+  setImg(['phy9-sz-15'], 'assets/exams/phy9a-sz-mid-2026/q15.png', '第15题水与另一种液体加热温度时间图像', 480);
+  setImg(['phy9-sz-16'], 'assets/exams/phy9a-sz-mid-2026/q16.png', '第16题内燃机冲程示意图', 220);
+  setImg(['phy9-sz-18'], 'assets/exams/phy9a-sz-mid-2026/q18.png', '第18题无线蓝牙耳机及收纳盒实物图', 240);
+  setImg(['phy9-sz-19'], 'assets/exams/phy9a-sz-mid-2026/q19.png', '第19题酒精灯加热电炉丝实验电路图', 320);
+  setImg(['phy9-sz-22'], 'assets/exams/phy9a-sz-mid-2026/q22.png', '第22题双加热煤炉示意图', 220);
+  setImg(['phy9-sz-23'], 'assets/exams/phy9a-sz-mid-2026/q23.png', '第23题探究串联电路电压特点实物图', 320);
+  setImg(['phy9-sz-24'], 'assets/exams/phy9a-sz-mid-2026/q24.png', '第24题并联电路及双电流表示数图', 420);
+  setImg(['phy9-sz-25'], 'assets/exams/phy9a-sz-mid-2026/q25.png', '第25题探究镓熔化规律装置甲与温度图像乙', 480);
+  setImg(['phy9-sz-26'], 'assets/exams/phy9a-sz-mid-2026/q26.png', '第26题水沸腾实验甲乙丙丁全图', 560);
+  setImg(['phy9-sz-27'], 'assets/exams/phy9a-sz-mid-2026/q27.png', '第27题探究并联电路电流特点实物图', 340);
+  setImg(['phy9-sz-ans20'], 'assets/exams/phy9a-sz-mid-2026/ans20.png', '第20题官方参考串联开关电路图', 260);
+  setImg(['phy9-sz-ans21'], 'assets/exams/phy9a-sz-mid-2026/ans21.png', '第21题官方参考红绿灯并联电路图', 260);
+  setImg(['phy9-sz-ans27'], 'assets/exams/phy9a-sz-mid-2026/ans27.png', '第27(2)题官方参考并联实物连线图', 320);
+
+  // 2026.05 天桥区九年级二模英语真题 (原卷 1:1 超清 8/8，同步复用至二模情景汇编 em-tq-76..80)
+  setImg(['tq_g9_m2_2026_sports_poster'], 'assets/exams/eng9b-tq-m2-2026/sports_poster.png', 'Enjoy Spring Enjoy Sports school poster', 520);
+  setImg(['tq_g9_m2_2026_opera_masks'], 'assets/exams/eng9b-tq-m2-2026/opera_masks.png', 'Peking Opera masks Guan Yu Cao Cao Zhang Fei', 480);
+  setImg(['tq_g9_m2_2026_q76', 'em-tq-76'], 'assets/exams/eng9b-tq-m2-2026/q76.png', 'A ping-pong bat', 240);
+  setImg(['tq_g9_m2_2026_q77', 'em-tq-77'], 'assets/exams/eng9b-tq-m2-2026/q77.png', 'Toys store with giant teddy bear', 240);
+  setImg(['tq_g9_m2_2026_q78', 'em-tq-78'], 'assets/exams/eng9b-tq-m2-2026/q78.png', 'Tom ice skating', 240);
+  setImg(['tq_g9_m2_2026_q79', 'em-tq-79'], 'assets/exams/eng9b-tq-m2-2026/q79.png', 'Quancheng Park entrance', 240);
+  setImg(['tq_g9_m2_2026_q80', 'em-tq-80'], 'assets/exams/eng9b-tq-m2-2026/q80.png', 'Galloping Horses painting by Xu Beihong', 240);
+  setImg(['tq_g9_m2_2026_writing_wheel'], 'assets/exams/eng9b-tq-m2-2026/writing_wheel.png', 'Make it a good day 5-part circular mindmap', 420);
+
+  // 2026.06 天桥区九年级三模英语真题 (原卷 1:1 超清 6/6，同步复用至三模情景汇编 sm-tq-76..80)
+  setImg(['eng9b_tq_mock3_2026_bird'], 'assets/exams/eng9b-tq-m3-2026/bird_care.png', 'Taking Care of a Bird anatomy and needs chart', 540);
+  setImg(['eng9b_tq_mock3_2026_q76', 'sm-tq-76'], 'assets/exams/eng9b-tq-m3-2026/q76.png', 'Girl eating ice cream in summer', 240);
+  setImg(['eng9b_tq_mock3_2026_q77', 'sm-tq-77'], 'assets/exams/eng9b-tq-m3-2026/q77.png', 'Engineer holding blueprints at construction site', 240);
+  setImg(['eng9b_tq_mock3_2026_q78', 'sm-tq-78'], 'assets/exams/eng9b-tq-m3-2026/q78.png', 'Family making zongzi for Dragon Boat Festival', 240);
+  setImg(['eng9b_tq_mock3_2026_q79', 'sm-tq-79'], 'assets/exams/eng9b-tq-m3-2026/q79.png', 'China largest lakes comparison map Qinghai Lake 4340', 240);
+  setImg(['eng9b_tq_mock3_2026_q80', 'sm-tq-80'], 'assets/exams/eng9b-tq-m3-2026/q80.png', 'House with big tree planted 15 years ago', 240);
+
+  // 2026.04 章丘区九年级一模英语真题 (原卷 1:1 超清 8/8，同步复用至一模情景汇编 ym-zq-76..80)
+  setImg(['eng9b_zq26_q35'], 'assets/exams/eng9b-zq-m1-apr2026/q35_structure.png', 'Paragraph structure options A B C D (P1-P4)', 560);
+  setImg(['eng9b_zq26_bridge'], 'assets/exams/eng9b-zq-m1-apr2026/bridge.png', 'Lingering Snow of the Broken Bridge (断桥残雪)', 420);
+  setImg(['eng9b_zq26_q76', 'ym-zq-76'], 'assets/exams/eng9b-zq-m1-apr2026/q76.png', 'Two pairs of socks', 240);
+  setImg(['eng9b_zq26_q77', 'ym-zq-77'], 'assets/exams/eng9b-zq-m1-apr2026/q77.png', 'Mom cooking in the kitchen', 240);
+  setImg(['eng9b_zq26_q78', 'ym-zq-78'], 'assets/exams/eng9b-zq-m1-apr2026/q78.png', 'Boy wearing glasses', 240);
+  setImg(['eng9b_zq26_q79', 'ym-zq-79'], 'assets/exams/eng9b-zq-m1-apr2026/q79.png', 'An app icon', 240);
+  setImg(['eng9b_zq26_q80', 'ym-zq-80'], 'assets/exams/eng9b-zq-m1-apr2026/q80.png', 'Scarf with stars and hearts', 240);
+  setImg(['eng9b_zq26_mindmap'], 'assets/exams/eng9b-zq-m1-apr2026/q81_mindmap.png', 'Teenage Problems bilingual mindmap', 520);
+
+  // 2026.04 市中区九年级中考一模英语真题 (原卷 1:1 超清 10/10，同步复用至一模情景汇编 ym-sz-76..80)
+  setImg(['g9-sz-ym1-train'], 'assets/exams/eng9b-sz-ym1-2026/train.png', 'Friendly Shandong Qilu No. 1 tourist train', 340);
+  setImg(['g9-sz-ym1-q26-a'], 'assets/exams/eng9b-sz-ym1-2026/q26_a.png', 'Emoji A happy smiling face', 140);
+  setImg(['g9-sz-ym1-q26-b'], 'assets/exams/eng9b-sz-ym1-2026/q26_b.png', 'Emoji B angry furrowed face', 140);
+  setImg(['g9-sz-ym1-q26-c'], 'assets/exams/eng9b-sz-ym1-2026/q26_c.png', 'Emoji C sad droopy face', 140);
+  setImg(['g9-sz-ym1-q26-d'], 'assets/exams/eng9b-sz-ym1-2026/q26_d.png', 'Emoji D shocked open-mouth face', 140);
+  setImg(['g9-sz-ym1-q76', 'ym-sz-76'], 'assets/exams/eng9b-sz-ym1-2026/q76.png', 'Weather forecast table THU FRI SAT SUN', 240);
+  setImg(['g9-sz-ym1-q77', 'ym-sz-77'], 'assets/exams/eng9b-sz-ym1-2026/q77.png', 'Robot sweeping the floor', 240);
+  setImg(['g9-sz-ym1-q78', 'ym-sz-78'], 'assets/exams/eng9b-sz-ym1-2026/q78.png', 'Taopiaopiao movie ticket 19:30 Hall 2', 240);
+  setImg(['g9-sz-ym1-q79', 'ym-sz-79'], 'assets/exams/eng9b-sz-ym1-2026/q79.png', 'Open refrigerator full of food', 240);
+  setImg(['g9-sz-ym1-q80', 'ym-sz-80'], 'assets/exams/eng9b-sz-ym1-2026/q80.png', 'Putting passport into handbag', 240);
+
+  // 2026.05 章丘区九年级二模英语真题 (原卷 1:1 超清 6/6，同步复用至二模情景汇编 em-zq-76..80)
+  setImg(['eng9b_zq_m2_openclaw'], 'assets/exams/eng9b-zq-m2-2026/openclaw.png', 'OpenClaw red lobster AI logo', 340);
+  setImg(['eng9b_zq_m2_q76', 'em-zq-76'], 'assets/exams/eng9b-zq-m2-2026/q76.png', 'Carrots photo', 240);
+  setImg(['eng9b_zq_m2_q77', 'em-zq-77'], 'assets/exams/eng9b-zq-m2-2026/q77.png', 'Rainy clouds and raindrops', 240);
+  setImg(['eng9b_zq_m2_q78', 'em-zq-78'], 'assets/exams/eng9b-zq-m2-2026/q78.png', 'Xueye Lake scenic photo (雪野湖)', 240);
+  setImg(['eng9b_zq_m2_q79', 'em-zq-79'], 'assets/exams/eng9b-zq-m2-2026/q79.png', 'Tom and mom hanging a photo on the wall', 240);
+  setImg(['eng9b_zq_m2_q80', 'em-zq-80'], 'assets/exams/eng9b-zq-m2-2026/q80.png', 'Hands protecting the earth', 240);
+
+  // 2026.05 历下区九年级二模（三模）英语真题 (原卷 1:1 超清 6/6，同步复用至三模情景汇编 sm-lx-76..80)
+  setImg(['eng9b_lx_mock2_2026_bookmark'], 'assets/exams/eng9b-lx-m2-2026/bookmark.png', 'DIY dried flower bookmark illustration', 260);
+  setImg(['eng9b_lx_mock2_2026_q76', 'sm-lx-76'], 'assets/exams/eng9b-lx-m2-2026/q76.png', 'Books on the sofa', 240);
+  setImg(['eng9b_lx_mock2_2026_q77', 'sm-lx-77'], 'assets/exams/eng9b-lx-m2-2026/q77.png', 'Hand turning off a light switch', 240);
+  setImg(['eng9b_lx_mock2_2026_q78', 'sm-lx-78'], 'assets/exams/eng9b-lx-m2-2026/q78.png', 'Dave flying a plane as a pilot', 240);
+  setImg(['eng9b_lx_mock2_2026_q79', 'sm-lx-79'], 'assets/exams/eng9b-lx-m2-2026/q79.png', 'Lin Hui playing the violin', 240);
+  setImg(['eng9b_lx_mock2_2026_q80', 'sm-lx-80'], 'assets/exams/eng9b-lx-m2-2026/q80.png', 'Boy knocking on the office door', 240);
+
+  // 2025.05 历城区九年级二模英语真题 (原卷 1:1 超清 5/5；其中 Q77/79/80 同步复用于冲刺模拟二 cc2-77/79/80)
+  setImg(['eng9b_lc25_q76'], 'assets/exams/eng9b-lc-m2-2025/q76.png', 'Two snakes in the forest under the trees', 240);
+  setImg(['eng9b_lc25_q77', 'cc2-77'], 'assets/exams/eng9b-lc-m2-2025/q77.png', 'CCTV evening news broadcast anchors', 240);
+  setImg(['eng9b_lc25_q78'], 'assets/exams/eng9b-lc-m2-2025/q78.png', 'A bowl of noodles', 240);
+  setImg(['eng9b_lc25_q79', 'cc2-79'], 'assets/exams/eng9b-lc-m2-2025/q79.png', 'Boy with science book, lightbulb and test tubes', 240);
+  setImg(['eng9b_lc25_q80', 'cc2-80'], 'assets/exams/eng9b-lc-m2-2025/q80.png', 'Carla with long hair and sunglasses', 240);
+
+  // 2026.06 历城区七年级下册期末英语真题 (原卷 1:1 印刷级超清 2/2)
+  setImg(['eng7b_lc_fin_2026_poster'], 'assets/exams/eng7b-lc-fin-2026/poster.png', 'STAY FIT Star Activity Centre summer lessons poster', 540);
+  setImg(['eng7b_lc_fin_2026_dog'], 'assets/exams/eng7b-lc-fin-2026/dog.png', 'Blind man walking with guide dog', 260);
+
+  // 2026.06 高新区七年级下册期末英语真题 (原卷 1:1 超清 6/6)
+  setImg(['eng7b_gx_fin_2026_struct'], 'assets/exams/eng7b-gx-fin-2026/q39_struct.png', 'Passage structure options A B C D (paragraphs 1-5)', 560);
+  setImg(['eng7b_gx_fin_2026_q76'], 'assets/exams/eng7b-gx-fin-2026/q76.png', 'Tom riding a bike', 240);
+  setImg(['eng7b_gx_fin_2026_q77'], 'assets/exams/eng7b-gx-fin-2026/q77.png', 'Boy playing basketball', 240);
+  setImg(['eng7b_gx_fin_2026_q78'], 'assets/exams/eng7b-gx-fin-2026/q78.png', 'Sunny and hot weather with thermometer', 240);
+  setImg(['eng7b_gx_fin_2026_q79'], 'assets/exams/eng7b-gx-fin-2026/q79.png', 'Sam flying a kite', 240);
+  setImg(['eng7b_gx_fin_2026_q80'], 'assets/exams/eng7b-gx-fin-2026/q80.png', 'Little Women book cover', 240);
+
+  // 2026.06 市中区七年级下册期末英语真题 (原卷 1:1 超清 7/7，含补回隐藏填字游戏图 crossword.png)
+  setImg(['eng7b_sz_fin_2026_qr'], 'assets/exams/eng7b-sz-fin-2026/qr_chart.png', 'Chart I Use QR codes to order and pay', 480);
+  setImg(['eng7b_sz_fin_2026_crossword'], 'assets/exams/eng7b-sz-fin-2026/crossword.png', 'Crossword puzzle Q61-Q65', 520);
+  setImg(['eng7b_sz_fin_2026_q76'], 'assets/exams/eng7b-sz-fin-2026/q76.png', 'Tony washing the dishes', 240);
+  setImg(['eng7b_sz_fin_2026_q77'], 'assets/exams/eng7b-sz-fin-2026/q77.png', 'Smiling bright sun', 240);
+  setImg(['eng7b_sz_fin_2026_q78'], 'assets/exams/eng7b-sz-fin-2026/q78.png', 'Science Museum building', 240);
+  setImg(['eng7b_sz_fin_2026_q79'], 'assets/exams/eng7b-sz-fin-2026/q79.png', 'No mobile phones sign', 240);
+  setImg(['eng7b_sz_fin_2026_q80'], 'assets/exams/eng7b-sz-fin-2026/q80.png', 'Alice jumping rope', 240);
+
+  // 2026.06 天桥区七年级下册期末英语真题 (原卷 1:1 超清 6/6)
+  setImg(['eng7b_tq_fin_2026_zoo'], 'assets/exams/eng7b-tq-fin-2026/zoo_poster.png', 'Jinan Zoo map and visitor information table', 540);
+  setImg(['eng7b_tq_fin_2026_q76'], 'assets/exams/eng7b-tq-fin-2026/q76.png', 'Three wolves', 240);
+  setImg(['eng7b_tq_fin_2026_q77'], 'assets/exams/eng7b-tq-fin-2026/q77.png', 'No Parking road sign', 240);
+  setImg(['eng7b_tq_fin_2026_q78'], 'assets/exams/eng7b-tq-fin-2026/q78.png', 'Weather forecast Jinan and Weihai', 240);
+  setImg(['eng7b_tq_fin_2026_q79'], 'assets/exams/eng7b-tq-fin-2026/q79.png', 'Anne washing dishes in the kitchen', 240);
+  setImg(['eng7b_tq_fin_2026_q80'], 'assets/exams/eng7b-tq-fin-2026/q80.png', 'Science Museum building', 240);
+
+  // 2026.04 槐荫区七年级下册期中英语真题 (原卷 1:1 超清 9/9)
+  setImg(['eng7b_hy_mid_2026_rainbow'], 'assets/exams/eng7b-hy-mid-2026/rainbow_poster.png', 'Lets Eat a Rainbow activity poster', 540);
+  setImg(['eng7b_hy_mid_2026_signs'], 'assets/exams/eng7b-hy-mid-2026/signs_grid.png', 'Reading B English signs reference (Sign 1 to Sign 9)', 560);
+  setImg(['eng7b_hy_mid_2026_q31'], 'assets/exams/eng7b-hy-mid-2026/q31_signs.png', 'Q31 sign options A B C D', 500);
+  setImg(['eng7b_hy_mid_2026_q32'], 'assets/exams/eng7b-hy-mid-2026/q32_struct.png', 'Q32 passage structure options A B C D', 560);
+  setImg(['eng7b_hy_mid_2026_q72'], 'assets/exams/eng7b-hy-mid-2026/q72.png', 'Two wolves with cross mark', 240);
+  setImg(['eng7b_hy_mid_2026_q73'], 'assets/exams/eng7b-hy-mid-2026/q73.png', 'No feeding birds sign', 240);
+  setImg(['eng7b_hy_mid_2026_q74'], 'assets/exams/eng7b-hy-mid-2026/q74.png', 'Steve playing baseball', 240);
+  setImg(['eng7b_hy_mid_2026_q75'], 'assets/exams/eng7b-hy-mid-2026/q75.png', 'Noodles checked and dumplings', 240);
+  setImg(['eng7b_hy_mid_2026_q76'], 'assets/exams/eng7b-hy-mid-2026/q76.png', 'Jenny exercising with exercise app', 240);
+
+  // 2025.11 市中区七年级上学期期中英语试题 (原卷 1:1 全彩超清 5/5，含补回隐藏阅读 B 问卷图 & 阅读 C 侦探线索卡)
+  setImg(['eng7a_sz25_map'], 'assets/exams/eng7a-sz-mid-2025/school_map.png', 'Full-color School Map with four-way direction arrows', 560);
+  setImg(['eng7a_sz25_fred'], 'assets/exams/eng7a-sz-mid-2025/fred_smith.png', 'Questionnaire of Fred Smith', 540);
+  setImg(['eng7a_sz25_clues'], 'assets/exams/eng7a-sz-mid-2025/clue_cards.png', 'Detective Story Clue Card 1 and Clue Card 2', 540);
+  setImg(['eng7a_sz25_match'], 'assets/exams/eng7a-sz-mid-2025/match_ae.png', 'Farm animals and vegetables pictures A to E', 560);
+  setImg(['eng7a_sz25_diff'], 'assets/exams/eng7a-sz-mid-2025/find_diff.png', 'The Introduction of Helen and Peter Find the Differences Picture 1 and 2', 560);
+
+  // 2025.11 历下区七年级上册期中英语真题 (原卷 1:1 超清 8/8，含补回隐藏 Q61 论坛回帖框配图)
+  setImg(['eng7a_lx_mid_2025_invite'], 'assets/exams/eng7a-lx-mid-2025/invite.png', 'Kates 12th Birthday Invitation Card', 540);
+  setImg(['eng7a_lx_mid_2025_q19'], 'assets/exams/eng7a-lx-mid-2025/q19_struct.png', 'Q19 passage structure options A B C D (paragraphs 1-5)', 560);
+  setImg(['eng7a_lx_mid_2025_q56'], 'assets/exams/eng7a-lx-mid-2025/q56.png', 'Acoustic guitar', 240);
+  setImg(['eng7a_lx_mid_2025_q57'], 'assets/exams/eng7a-lx-mid-2025/q57.png', 'Classroom door Class 2 Grade 7', 240);
+  setImg(['eng7a_lx_mid_2025_q58'], 'assets/exams/eng7a-lx-mid-2025/q58.png', 'Two fishing rods', 240);
+  setImg(['eng7a_lx_mid_2025_q59'], 'assets/exams/eng7a-lx-mid-2025/q59.png', 'Peter playing tennis', 240);
+  setImg(['eng7a_lx_mid_2025_q60'], 'assets/exams/eng7a-lx-mid-2025/q60.png', 'School campus map with sports field, gym, teaching building and art hall', 280);
+  setImg(['eng7a_lx_mid_2025_q61_forum'], 'assets/exams/eng7a-lx-mid-2025/q61_forum.png', 'Forum reply card RE: Tom-Making new friends', 520);
+
+  // 2025.11 天桥区七年级上册期中英语真题 (原卷 1:1 全彩超清 8/8)
+  setImg(['eng7a_tq_mid_2025_card'], 'assets/exams/eng7a-tq-mid-2025/card.png', 'Dave Whites Information Card', 540);
+  setImg(['eng7a_tq_mid_2025_q3'], 'assets/exams/eng7a-tq-mid-2025/q3_hobbies.png', 'Q3 hobby options A B C D', 500);
+  setImg(['eng7a_tq_mid_2025_q9'], 'assets/exams/eng7a-tq-mid-2025/q9_struct.png', 'Q9 passage structure options A B C D (paragraphs 1-4)', 560);
+  setImg(['eng7a_tq_mid_2025_q56'], 'assets/exams/eng7a-tq-mid-2025/q56.png', 'Yellow book on the desk', 240);
+  setImg(['eng7a_tq_mid_2025_q57'], 'assets/exams/eng7a-tq-mid-2025/q57.png', 'Fresh carrots', 240);
+  setImg(['eng7a_tq_mid_2025_q58'], 'assets/exams/eng7a-tq-mid-2025/q58.png', 'Girl Linda Smith', 240);
+  setImg(['eng7a_tq_mid_2025_q59'], 'assets/exams/eng7a-tq-mid-2025/q59.png', 'Teacher Ms Gao', 240);
+  setImg(['eng7a_tq_mid_2025_q60'], 'assets/exams/eng7a-tq-mid-2025/q60.png', 'Girl cousin (表姐)', 240);
+
+  // 2026.11 历下区七年级上学期期中英语真题 (原卷 1:1 超清 7/7)
+  setImg(['g7-lx-citypark'], 'assets/exams/eng7a-lx-mid-2026/city_park_poster.png', 'City Park Activity Centre poster table', 560);
+  setImg(['g7-lx-q76'], 'assets/exams/eng7a-lx-mid-2026/q76.png', 'Black baseball cap', 240);
+  setImg(['g7-lx-q77'], 'assets/exams/eng7a-lx-mid-2026/q77.png', 'Girl playing the piano', 240);
+  setImg(['g7-lx-q78'], 'assets/exams/eng7a-lx-mid-2026/q78.png', 'Four sheep on the farm', 240);
+  setImg(['g7-lx-q79'], 'assets/exams/eng7a-lx-mid-2026/q79.png', 'Two ping-pong bats', 240);
+  setImg(['g7-lx-q80'], 'assets/exams/eng7a-lx-mid-2026/q80.png', 'Campus layout Library Teaching Building Sports Field', 260);
+  setImg(['g7-lx-mindmap'], 'assets/exams/eng7a-lx-mid-2026/q81_mindmap.png', 'Li Hua writing mindmap', 540);
+
+  // 2026.11 高新区七年级上学期期中英语真题 (原卷 1:1 超清 14/14，含补回 Family Fun Day 海报)
+  setImg(['g7-gx-familyfun'], 'assets/exams/eng7a-gx-mid-2026/family_fun_poster.png', 'Family Fun Day activity poster', 560);
+  setImg(['g7-gx-q26-a'], 'assets/exams/eng7a-gx-mid-2026/q26_a.png', 'House option A', 260);
+  setImg(['g7-gx-q26-b'], 'assets/exams/eng7a-gx-mid-2026/q26_b.png', 'House option B', 260);
+  setImg(['g7-gx-q26-c'], 'assets/exams/eng7a-gx-mid-2026/q26_c.png', 'House option C', 260);
+  setImg(['g7-gx-q26-d'], 'assets/exams/eng7a-gx-mid-2026/q26_d.png', 'House option D', 260);
+  setImg(['g7-gx-q34-a'], 'assets/exams/eng7a-gx-mid-2026/q34_a.png', 'Structure diagram A', 240);
+  setImg(['g7-gx-q34-b'], 'assets/exams/eng7a-gx-mid-2026/q34_b.png', 'Structure diagram B', 240);
+  setImg(['g7-gx-q34-c'], 'assets/exams/eng7a-gx-mid-2026/q34_c.png', 'Structure diagram C', 240);
+  setImg(['g7-gx-q34-d'], 'assets/exams/eng7a-gx-mid-2026/q34_d.png', 'Structure diagram D', 240);
+  setImg(['g7-gx-q76'], 'assets/exams/eng7a-gx-mid-2026/q76.png', 'Class 3 Grade 7 classroom plaque', 250);
+  setImg(['g7-gx-q77'], 'assets/exams/eng7a-gx-mid-2026/q77.png', 'Boy playing Chinese chess with grandfather', 250);
+  setImg(['g7-gx-q78'], 'assets/exams/eng7a-gx-mid-2026/q78.png', 'Classroom with blackboard and bookcase', 250);
+  setImg(['g7-gx-q79'], 'assets/exams/eng7a-gx-mid-2026/q79.png', 'Campus gym behind the art building', 250);
+  setImg(['g7-gx-q80'], 'assets/exams/eng7a-gx-mid-2026/q80.png', 'Students doing morning exercises', 250);
+
+  // 2025.01 济南市七年级上学期期末统考英语试题 (原卷 1:1 全彩超清 6/6，含补回 Q72 周一课程表)
+  setImg(['eng7a_jn25_q47'], 'assets/exams/eng7a-jn-fin-2025/q67_noodles.png', 'Bowl of birthday noodles with chopsticks', 240);
+  setImg(['eng7a_jn25_q48'], 'assets/exams/eng7a-jn-fin-2025/q68_linda_guitar.png', 'Linda playing the guitar', 220);
+  setImg(['eng7a_jn25_q49'], 'assets/exams/eng7a-jn-fin-2025/q69_glasses.png', 'Pair of round blue glasses', 240);
+  setImg(['eng7a_jn25_q50'], 'assets/exams/eng7a-jn-fin-2025/q70_sportsfield.png', 'Sports field across from the library', 260);
+  setImg(['eng7a_jn25_q51'], 'assets/exams/eng7a-jn-fin-2025/q71_familytree.png', 'Family tree of John Anna Tom Mary Fred Jim Peter', 320);
+  setImg(['eng7a_jn25_q52_timetable'], 'assets/exams/eng7a-jn-fin-2025/q72_timetable.png', 'Monday class and activity schedule table', 540);
+
+  // 2026.09 高新区东城逸家九年级上学期月考英语真题 (1:1 超清海报 + 已有高精彩图 Q76-80 共 6/6)
+  setImg(['eng9a_dcyj_2026_poster'], 'assets/exams/eng9a-dcyj-2026/poster.png', 'Chinese Culture Lessons 4-card poster', 560);
+  setImg(['eng9a_dcyj_2026_q76'], 'assets/exams/eng9a-dcyj-2026/q76.jpg', 'Student keeping a diary', 250);
+  setImg(['eng9a_dcyj_2026_q77'], 'assets/exams/eng9a-dcyj-2026/q77.jpg', 'Xinhua Bookstore building', 250);
+  setImg(['eng9a_dcyj_2026_q78'], 'assets/exams/eng9a-dcyj-2026/q78.jpg', 'Yuan Longping in rice field', 250);
+  setImg(['eng9a_dcyj_2026_q79'], 'assets/exams/eng9a-dcyj-2026/q79.jpg', 'Past riding bike vs now taking subway', 260);
+  setImg(['eng9a_dcyj_2026_q80'], 'assets/exams/eng9a-dcyj-2026/q80.jpg', 'Mother handing shopping list to boy', 250);
+
+  // 2026.01 天桥区九年级上学期期末英语试题 (1:1 超清矢量海报 + 原卷 1:1 精裁 Q76-80 共 6/6)
+  setImg(['eng9a_tq26_play'], 'assets/exams/eng9a-tq-fin-2026/play.png', 'THE SCHOOL PLAY Critters on Ice poster', 560);
+  setImg(['eng9a_tq26_q76'], 'assets/exams/eng9a-tq-fin-2026/q76.png', 'Girl holding hamburger under BURGER sign', 250);
+  setImg(['eng9a_tq26_q77'], 'assets/exams/eng9a-tq-fin-2026/q77.png', 'Pair of 3D glasses', 250);
+  setImg(['eng9a_tq26_q78'], 'assets/exams/eng9a-tq-fin-2026/q78.png', 'Smiling toy car', 250);
+  setImg(['eng9a_tq26_q79'], 'assets/exams/eng9a-tq-fin-2026/q79.png', 'Girl wearing a party dress', 250);
+  setImg(['eng9a_tq26_q80'], 'assets/exams/eng9a-tq-fin-2026/q80.png', 'Paper recycling box 回收纸张', 250);
+
+  // 2026.11 槐荫区七年级上学期期中英语真题 (1:1 超清原图 8/8：Reading A 表格 + 福仔柯基警犬 + 古代游戏三联卷轴 + Q76-80)
+  setImg(['g7-hy-reada'], 'assets/exams/eng7a-hy-mid-2026/reading_a_table.png', 'Wang Tao and Mary Gates friend info table', 560);
+  setImg(['g7-hy-corgi'], 'assets/exams/eng7a-hy-mid-2026/corgi.png', 'Fu Zai China first corgi police dog', 300);
+  setImg(['g7-hy-scroll'], 'assets/exams/eng7a-hy-mid-2026/scroll.png', 'Ancient Chinese games scroll touhu cuju chuiwan', 560);
+  setImg(['g7-hy-q76'], 'assets/exams/eng7a-hy-mid-2026/q76.png', 'A carrot', 240);
+  setImg(['g7-hy-q77'], 'assets/exams/eng7a-hy-mid-2026/q77.png', 'An acoustic guitar', 240);
+  setImg(['g7-hy-q78'], 'assets/exams/eng7a-hy-mid-2026/q78.png', 'Girl Lucy', 240);
+  setImg(['g7-hy-q79'], 'assets/exams/eng7a-hy-mid-2026/q79.png', 'Two boys playing ping-pong', 250);
+  setImg(['g7-hy-q80'], 'assets/exams/eng7a-hy-mid-2026/q80.png', 'Family tree dad mum me Sally', 260);
+
+  // 2026.11 市中区七年级上学期期中英语真题 (1:1 超清原图 24/24：School Day + Q27 + 蛋挞 + Q31 + 问卷 + 教室表 + Q36 + 图文匹配5图 + 0531徽标 + 卧室图 + Q76-80)
+  setImg(['g7-sz-schoolday'], 'assets/exams/eng7a-sz-mid-2026/schoolday_banner.png', 'Take Your Family to School Day 2026 banner', 560);
+  setImg(['g7-sz-q27-a'], 'assets/exams/eng7a-sz-mid-2026/q27_a.png', 'Q27 option A', 220);
+  setImg(['g7-sz-q27-b'], 'assets/exams/eng7a-sz-mid-2026/q27_b.png', 'Q27 option B', 220);
+  setImg(['g7-sz-q27-c'], 'assets/exams/eng7a-sz-mid-2026/q27_c.png', 'Q27 option C', 220);
+  setImg(['g7-sz-q27-d'], 'assets/exams/eng7a-sz-mid-2026/q27_d.png', 'Q27 option D', 220);
+  setImg(['g7-sz-eggtart'], 'assets/exams/eng7a-sz-mid-2026/eggtart.png', '60cm long egg tart illustration', 420);
+  setImg(['g7-sz-q31-a'], 'assets/exams/eng7a-sz-mid-2026/q31_a.png', 'Q31 attitude option A', 220);
+  setImg(['g7-sz-q31-b'], 'assets/exams/eng7a-sz-mid-2026/q31_b.png', 'Q31 attitude option B', 220);
+  setImg(['g7-sz-q31-c'], 'assets/exams/eng7a-sz-mid-2026/q31_c.png', 'Q31 attitude option C', 220);
+  setImg(['g7-sz-q31-d'], 'assets/exams/eng7a-sz-mid-2026/q31_d.png', 'Q31 attitude option D', 220);
+  setImg(['g7-sz-questionnaire'], 'assets/exams/eng7a-sz-mid-2026/questionnaire.png', 'Family computer usage questionnaire table', 560);
+  setImg(['g7-sz-classroom'], 'assets/exams/eng7a-sz-mid-2026/classroom_table.png', 'Class 3 classroom four treasures table', 560);
+  setImg(['g7-sz-q36-a'], 'assets/exams/eng7a-sz-mid-2026/q36_a.png', 'Q36 option A books', 220);
+  setImg(['g7-sz-q36-b'], 'assets/exams/eng7a-sz-mid-2026/q36_b.png', 'Q36 option B T-shirt', 220);
+  setImg(['g7-sz-q36-c'], 'assets/exams/eng7a-sz-mid-2026/q36_c.png', 'Q36 option C sandwich', 220);
+  setImg(['g7-sz-q36-d'], 'assets/exams/eng7a-sz-mid-2026/q36_d.png', 'Q36 option D backpack', 220);
+  setImg(['g7-sz-match5'], 'assets/exams/eng7a-sz-mid-2026/match5_grid.png', 'Five matching pictures A B C D E', 560);
+  setImg(['g7-sz-0531'], 'assets/exams/eng7a-sz-mid-2026/0531_logo.png', '0531 Youth Made logo', 340);
+  setImg(['g7-sz-bedroom'], 'assets/exams/eng7a-sz-mid-2026/bedroom.png', 'Harry Potter bedroom picture', 540);
+  setImg(['g7-sz-q76'], 'assets/exams/eng7a-sz-mid-2026/q76.png', 'Situational Q76 illustration', 240);
+  setImg(['g7-sz-q77'], 'assets/exams/eng7a-sz-mid-2026/q77.png', 'Situational Q77 illustration', 240);
+  setImg(['g7-sz-q78'], 'assets/exams/eng7a-sz-mid-2026/q78.png', 'Situational Q78 illustration', 240);
+  setImg(['g7-sz-q79'], 'assets/exams/eng7a-sz-mid-2026/q79.png', 'Situational Q79 illustration', 240);
+  setImg(['g7-sz-q80'], 'assets/exams/eng7a-sz-mid-2026/q80.png', 'Situational Q80 illustration', 240);
+
+  // T1 收官：2026 济南中考 + 各区一模/二模/冲刺情景运用全集补齐剩余 42/42 超清原图（257/257 100% 闭环）
+  setImg(['ym-lc-76'], 'assets/exams/eng9-zk26/ym_lc_76.png', 'Boy Tom with stomachache', 240);
+  setImg(['ym-lc-77'], 'assets/exams/eng9-zk26/ym_lc_77.png', 'Child playing happily in rain', 240);
+  setImg(['ym-lc-78'], 'assets/exams/eng9-zk26/ym_lc_78.png', 'Soccer ball', 240);
+  setImg(['ym-lc-79'], 'assets/exams/eng9-zk26/ym_lc_79.png', 'Geography globe', 240);
+  setImg(['ym-lc-80'], 'assets/exams/eng9-zk26/ym_lc_80.png', 'The Great Wall', 240);
+  setImg(['ym-gx-76'], 'assets/exams/eng9-zk26/ym_gx_76.png', 'An umbrella', 240);
+  setImg(['ym-gx-77'], 'assets/exams/eng9-zk26/ym_gx_77.png', 'Girl flying a kite', 240);
+  setImg(['ym-gx-78'], 'assets/exams/eng9-zk26/ym_gx_78.png', 'Cute koala on tree branch', 240);
+  setImg(['ym-gx-79'], 'assets/exams/eng9-zk26/ym_gx_79.png', 'Girl Lily playing the violin', 240);
+  setImg(['ym-gx-80'], 'assets/exams/eng9-zk26/ym_gx_80.png', 'Amusement park 游乐园', 250);
+  setImg(['ym-py-76'], 'assets/exams/eng9-zk26/ym_py_76.png', 'Girl holding cheek with toothache', 240);
+  setImg(['ym-py-77'], 'assets/exams/eng9-zk26/ym_py_77.png', 'Cotton shirt with cotton bolls', 240);
+  setImg(['ym-py-78'], 'assets/exams/eng9-zk26/ym_py_78.png', 'Girl waiting for bus in rainstorm', 260);
+  setImg(['ym-py-79'], 'assets/exams/eng9-zk26/ym_py_79.png', 'Plane flying over Changsha 长沙', 260);
+  setImg(['ym-py-80'], 'assets/exams/eng9-zk26/ym_py_80.png', 'Setting off firecrackers for Spring Festival', 250);
+  setImg(['ym-sh-76'], 'assets/exams/eng9-zk26/ym_sh_76.png', 'Boy watching movie in cinema', 250);
+  setImg(['ym-sh-77'], 'assets/exams/eng9-zk26/ym_sh_77.png', 'Boy Binbin wearing school uniform 校服', 240);
+  setImg(['ym-sh-78'], 'assets/exams/eng9-zk26/ym_sh_78.png', 'Father washing a car', 250);
+  setImg(['ym-sh-79'], 'assets/exams/eng9-zk26/ym_sh_79.png', 'Boy talking on the phone', 240);
+  setImg(['ym-sh-80'], 'assets/exams/eng9-zk26/ym_sh_80.png', 'Man mowing grass in park yesterday 昨天', 250);
+  setImg(['em-sz-76'], 'assets/exams/eng9-zk26/em_sz_76.png', 'A wallet purse', 250);
+  setImg(['em-sz-77'], 'assets/exams/eng9-zk26/em_sz_77.png', 'Cute giant panda eating bamboo', 240);
+  setImg(['em-sz-78'], 'assets/exams/eng9-zk26/em_sz_78.png', 'Happy student holding 138 score exam paper', 260);
+  setImg(['em-sz-79'], 'assets/exams/eng9-zk26/em_sz_79.png', 'An open book', 250);
+  setImg(['em-sz-80'], 'assets/exams/eng9-zk26/em_sz_80.png', 'Transit route map Thousand Buddha Mountain to Shandong Museum', 260);
+  setImg(['em-cq-76'], 'assets/exams/eng9-zk26/em_cq_76.png', 'Clock showing 7:00', 240);
+  setImg(['em-cq-77'], 'assets/exams/eng9-zk26/em_cq_77.png', 'Children planting trees together', 260);
+  setImg(['em-cq-78'], 'assets/exams/eng9-zk26/em_cq_78.png', 'Happy Mothers Day mother hugging child', 250);
+  setImg(['em-cq-79'], 'assets/exams/eng9-zk26/em_cq_79.png', 'Boy Eric in bed with a fever', 260);
+  setImg(['em-cq-80'], 'assets/exams/eng9-zk26/em_cq_80.png', '100% cotton shirt', 240);
+  setImg(['cc1-76'], 'assets/exams/eng9-zk26/cc1_76.png', 'Street map flower shop bank bookstore', 260);
+  setImg(['cc1-77'], 'assets/exams/eng9-zk26/cc1_77.png', 'A bicycle', 250);
+  setImg(['cc1-78'], 'assets/exams/eng9-zk26/cc1_78.png', 'Girl Linda with toothache', 250);
+  setImg(['cc1-79'], 'assets/exams/eng9-zk26/cc1_79.png', 'Bowl of noodles', 250);
+  setImg(['cc1-80'], 'assets/exams/eng9-zk26/cc1_80.png', 'Alarm clock at 8 oclock', 240);
+  setImg(['cc2-76'], 'assets/exams/eng9-zk26/cc2_76.png', 'School desk and chair with glasses on desk', 260);
+  setImg(['cc2-78'], 'assets/exams/eng9-zk26/cc2_78.png', 'Boy Tom riding a horse', 240);
+  setImg(['cc3-76'], 'assets/exams/eng9-zk26/cc3_76.png', 'Man warning boy not to litter', 260);
+  setImg(['cc3-77'], 'assets/exams/eng9-zk26/cc3_77.png', 'Violin labeled Linda', 260);
+  setImg(['cc3-78'], 'assets/exams/eng9-zk26/cc3_78.png', 'Camels crossing the Sahara Desert', 260);
+  setImg(['cc3-79'], 'assets/exams/eng9-zk26/cc3_79.png', 'Boy Tom walking a dog', 250);
+  setImg(['cc3-80'], 'assets/exams/eng9-zk26/cc3_80.png', 'Bridge built in 2024', 260);
+
+  // 2026.06 历城区八年级下学期期末英语试题 (1:1 超清矢量天气旅行对照表 1/1)
+  setImg(['eng8b_lc_fin_2026_table'], 'assets/exams/eng8b-lc-fin-2026/weather_table.png', 'Weather and Travel in December Xiamen Guangzhou Harbin table', 560);
+
+  // 2026.01 历城区九年级上册期末英语真题 (1:1 超清原图 3/3：Chinese Arts 三联表 + 泰山机器狗 + Life Skills 环形导图)
+  setImg(['lc_g9a_fin_2026_arts'], 'assets/exams/eng9a-lc-fin-2026/arts_table.png', 'Chinese Arts Dough Modeling Rice Paper Making Sugar Painting table', 560);
+  setImg(['lc_g9a_fin_2026_robot_dog'], 'assets/exams/eng9a-lc-fin-2026/robot_dog.png', 'Unitree B2 robot dog on Mount Tai', 360);
+  setImg(['lc_g9a_fin_2026_life_skills'], 'assets/exams/eng9a-lc-fin-2026/life_skills.png', 'My Life Skills 6-sector wheel diagram', 380);
+
+  // 2026.06 高新区八年级下册期末英语真题 (1:1 超清原图 5/5：Q76-80 情景运用)
+  setImg(['eng8b_gx_fin_2026_q76'], 'assets/exams/eng8b-gx-fin-2026/q76.png', 'A bouquet of flowers', 240);
+  setImg(['eng8b_gx_fin_2026_q77'], 'assets/exams/eng8b-gx-fin-2026/q77.png', 'Volunteer sorting waste', 240);
+  setImg(['eng8b_gx_fin_2026_q78'], 'assets/exams/eng8b-gx-fin-2026/q78.png', 'The Old Man and the Sea by Hemingway', 240);
+  setImg(['eng8b_gx_fin_2026_q79'], 'assets/exams/eng8b-gx-fin-2026/q79.png', 'Two men shaking hands', 240);
+  setImg(['eng8b_gx_fin_2026_q80'], 'assets/exams/eng8b-gx-fin-2026/q80.png', 'English teacher Ella at ABC blackboard', 250);
+
+  // 2026 莱芜区九年级一模语文试题 (1:1 去透字超清原图 1/1：第5题“向上生长”示意图)
+  setImg(['chi9b_lw26_q5'], 'assets/exams/chi9b-lw-mock1-2026/q5_growth.png', '向上生长 扎根 托举 积累 坚韧 示意图', 320);
+
+  // 2026.04 济南稼轩八年级下学期月考英语试题 (1:1 超清矢量活动海报 2025 Sports Events in China 1/1)
+  setImg(['eng8b_jx_mon_apr2026_sports'], 'assets/exams/eng8b-jx-mon-apr2026/sports_events_2025.png', '2025 Sports Events in China poster', 560);
+
+  // 2026.06 天桥区八年级下册期末英语真题 (1:1 超清原图 7/7：网页海报 + 阅读B隐藏手托人像 + Q76-80 情景运用)
+  setImg(['eng8b_tq_fin_2026_web'], 'assets/exams/eng8b-tq-fin-2026/web_hobbies.png', 'Talk About Your HOBBIES website page', 560);
+  setImg(['eng8b_tq_fin_2026_stray'], 'assets/exams/eng8b-tq-fin-2026/stray_hands.png', 'Helping hands care illustration', 260);
+  setImg(['eng8b_tq_fin_2026_q76'], 'assets/exams/eng8b-tq-fin-2026/q76.png', 'Teng Fei with stomachache', 250);
+  setImg(['eng8b_tq_fin_2026_q77'], 'assets/exams/eng8b-tq-fin-2026/q77.png', 'Lake Baikal 1620m depth', 250);
+  setImg(['eng8b_tq_fin_2026_q78'], 'assets/exams/eng8b-tq-fin-2026/q78.png', 'Lily drawing and writing at desk', 250);
+  setImg(['eng8b_tq_fin_2026_q79'], 'assets/exams/eng8b-tq-fin-2026/q79.png', 'Two boys shaking hands', 250);
+  setImg(['eng8b_tq_fin_2026_q80'], 'assets/exams/eng8b-tq-fin-2026/q80.png', 'Jinan Quancheng Square Spring Mark', 260);
+
+  // 2026.11 历城区九年级上学期期中英语真题 (1:1 超清原图 6/6：线上讨论论坛 + Q23 四选项配图 + 王发背篓网球插图)
+  setImg(['g9-lc-forum'], 'assets/exams/eng9a-lc-mid-2026/forum_balance.png', 'How Do You Balance Your Busy Day online discussion forum', 560);
+  setImg(['g9-lc-q23-a'], 'assets/exams/eng9a-lc-mid-2026/q23_a.png', 'Option A illustration', 200);
+  setImg(['g9-lc-q23-b'], 'assets/exams/eng9a-lc-mid-2026/q23_b.png', 'Option B illustration', 200);
+  setImg(['g9-lc-q23-c'], 'assets/exams/eng9a-lc-mid-2026/q23_c.png', 'Option C illustration', 200);
+  setImg(['g9-lc-q23-d'], 'assets/exams/eng9a-lc-mid-2026/q23_d.png', 'Option D illustration', 200);
+  setImg(['g9-lc-wangfa'], 'assets/exams/eng9a-lc-mid-2026/wangfa.png', 'Wang Fa carrying tennis rackets in bamboo basket', 320);
+
+  // 2026.06 历下区八年级下册期末英语真题 (1:1 超清原图 6/6：Wiley Library 借阅表 + Q76-80 情景运用)
+  setImg(['eng8b_lx_fin_2026_guide'], 'assets/exams/eng8b-lx-fin-2026/borrowing_guide.png', 'Wiley Library Borrowing Guide table', 560);
+  setImg(['eng8b_lx_fin_2026_q76'], 'assets/exams/eng8b-lx-fin-2026/q76.png', 'Stamp collection album', 250);
+  setImg(['eng8b_lx_fin_2026_q77'], 'assets/exams/eng8b-lx-fin-2026/q77.png', 'Girl seeing a dentist', 250);
+  setImg(['eng8b_lx_fin_2026_q78'], 'assets/exams/eng8b-lx-fin-2026/q78.png', 'Two boys shaking hands', 250);
+  setImg(['eng8b_lx_fin_2026_q79'], 'assets/exams/eng8b-lx-fin-2026/q79.png', 'Boy playing Chinese chess with grandpa', 250);
+  setImg(['eng8b_lx_fin_2026_q80'], 'assets/exams/eng8b-lx-fin-2026/q80.png', 'Firefighter Li Wei', 250);
+
+  // 2026.06 槐荫区八年级下册期末英语真题 (1:1 超清原图 7/7：防火指南海报 + Q76-80 情景运用 + 作文思维导图)
+  setImg(['eng8b_hy_fin_2026_fire'], 'assets/exams/eng8b-hy-fin-2026/fire_poster.png', 'Wildfire Safety Guide poster', 560);
+  setImg(['eng8b_hy_fin_2026_q76'], 'assets/exams/eng8b-hy-fin-2026/q76.png', 'Girl having a headache at desk', 250);
+  setImg(['eng8b_hy_fin_2026_q77'], 'assets/exams/eng8b-hy-fin-2026/q77.png', 'Two men shaking hands', 250);
+  setImg(['eng8b_hy_fin_2026_q78'], 'assets/exams/eng8b-hy-fin-2026/q78.png', 'Boy watching TV at 6 p.m.', 250);
+  setImg(['eng8b_hy_fin_2026_q79'], 'assets/exams/eng8b-hy-fin-2026/q79.png', 'Students planting trees as volunteers', 250);
+  setImg(['eng8b_hy_fin_2026_q80'], 'assets/exams/eng8b-hy-fin-2026/q80.png', 'Journey to the West book cover', 250);
+  setImg(['eng8b_hy_fin_2026_essay'], 'assets/exams/eng8b-hy-fin-2026/mindmap.png', 'A Meaningful Summer Holiday mind map', 520);
+
+  // 2026.10 济南育英中学九年级上册英语 U4 单元检测 (1:1 超清原图 5/5：Q76-80 情景运用)
+  setImg(['g9-yy-u4-q76'], 'assets/exams/eng9a-yy-u4-2026/q76.png', 'Boy mixing up kitchen and chicken', 250);
+  setImg(['g9-yy-u4-q77'], 'assets/exams/eng9a-yy-u4-2026/q77.png', 'Speaker giving a lecture in a hall', 250);
+  setImg(['g9-yy-u4-q78'], 'assets/exams/eng9a-yy-u4-2026/q78.png', 'Mother advising boy to write it down', 250);
+  setImg(['g9-yy-u4-q79'], 'assets/exams/eng9a-yy-u4-2026/q79.png', 'Straight campus road to school hall', 250);
+  setImg(['g9-yy-u4-q80'], 'assets/exams/eng9a-yy-u4-2026/q80.png', 'Sad boy sitting by the window', 250);
+
+  // 2026.09 济南育英中学九年级上册英语 U3 单元检测 (1:1 超清原图 6/6：Q27 情绪折线图 + Q76-80 情景运用)
+  setImg(['g9-yy-u3-q27'], 'assets/exams/eng9a-yy-u3-2026/q27_sarah.png', 'Sarah experience emotion line graph', 540);
+  setImg(['g9-yy-u3-q76'], 'assets/exams/eng9a-yy-u3-2026/q76.png', 'Two students doing physics experiments in lab', 240);
+  setImg(['g9-yy-u3-q77'], 'assets/exams/eng9a-yy-u3-2026/q77.png', 'History timelines mind map', 240);
+  setImg(['g9-yy-u3-q78'], 'assets/exams/eng9a-yy-u3-2026/q78.png', 'Boy and girl having conversations on park bench', 240);
+  setImg(['g9-yy-u3-q79'], 'assets/exams/eng9a-yy-u3-2026/q79.png', 'Girl reading her study notes', 240);
+  setImg(['g9-yy-u3-q80'], 'assets/exams/eng9a-yy-u3-2026/q80.png', 'Boy puzzled by English grammar cards', 240);
+
+  // 2026.01 济南市中区八年级上册期末英语真题 (1:1 超清原图 7/7：Forum 四帖头像 + 菠萝科学奖三联图 + Q81-85 情景运用)
+  setImg(['sz_g8a_fin_2026_forum'], 'assets/exams/eng8a-sz-fin-2026/forum_posts.png', 'Forum foreign friends posts with Paul Tom Emma and Li Yue avatars', 560);
+  setImg(['sz_g8a_fin_2026_pineapple'], 'assets/exams/eng8a-sz-fin-2026/pineapple_awards.png', 'The Pineapple Science Award Biology Medical and Psychology illustrations', 560);
+  setImg(['sz_g8a_fin_2026_q81'], 'assets/exams/eng8a-sz-fin-2026/q81.png', 'Emma running faster than Ella', 240);
+  setImg(['sz_g8a_fin_2026_q82'], 'assets/exams/eng8a-sz-fin-2026/q82.png', 'Athlete Li Wei holding a medal', 240);
+  setImg(['sz_g8a_fin_2026_q83'], 'assets/exams/eng8a-sz-fin-2026/q83.png', 'Milk carton and half a glass of milk', 240);
+  setImg(['sz_g8a_fin_2026_q84'], 'assets/exams/eng8a-sz-fin-2026/q84.png', 'Now vs In 50 years population growth', 240);
+  setImg(['sz_g8a_fin_2026_q85'], 'assets/exams/eng8a-sz-fin-2026/q85.png', 'Badminton racket and shuttlecock', 240);
+
+  // 2026.06 济南育英中学八年级下册 Unit 7 英语单元测试 (1:1 超清原图 8/8：4部名著表格 + Q34篇章结构图 + 阅读D自动驾驶汽车 + Q76-80情景运用)
+  setImg(['eng8b_yy_u7_2026_books'], 'assets/exams/eng8b-yy-u7-2026/books_poster.png', 'Four classical English novels table with covers', 560);
+  setImg(['eng8b_yy_u7_2026_q34'], 'assets/exams/eng8b-yy-u7-2026/q34_struct.png', 'Passage C structure options A B C D tree diagram', 520);
+  setImg(['eng8b_yy_u7_2026_readd_car'], 'assets/exams/eng8b-yy-u7-2026/readd_car.png', 'Level 3 autonomous driving car on road', 280);
+  setImg(['eng8b_yy_u7_2026_q76'], 'assets/exams/eng8b-yy-u7-2026/q76.png', 'The Little Prince book cover', 240);
+  setImg(['eng8b_yy_u7_2026_q77'], 'assets/exams/eng8b-yy-u7-2026/q77.png', 'Journey to the West illustration', 240);
+  setImg(['eng8b_yy_u7_2026_q78'], 'assets/exams/eng8b-yy-u7-2026/q78.png', 'Romance of the Three Kingdoms illustration', 240);
+  setImg(['eng8b_yy_u7_2026_q79'], 'assets/exams/eng8b-yy-u7-2026/q79.png', 'The Three-Body Problem book cover', 240);
+  setImg(['eng8b_yy_u7_2026_q80'], 'assets/exams/eng8b-yy-u7-2026/q80.png', 'Linda book report cover', 240);
+
+  // 2026.04 济南历下区八年级下册期中英语真题 (1:1 超清原图 7/7：腾格里沙漠营表格 + Q76-80情景运用 + Ways to Recharge电池导图)
+  setImg(['lx_g8b_mid_apr2026_camp'], 'assets/exams/eng8b-lx-mid-apr2026/camp_table.png', 'Tengger Desert Nature Camp information table', 560);
+  setImg(['lx_g8b_mid_apr2026_q76'], 'assets/exams/eng8b-lx-mid-apr2026/q76.png', 'Practicing Chinese calligraphy', 240);
+  setImg(['lx_g8b_mid_apr2026_q77'], 'assets/exams/eng8b-lx-mid-apr2026/q77.png', 'Sick girl taking her temperature', 240);
+  setImg(['lx_g8b_mid_apr2026_q78'], 'assets/exams/eng8b-lx-mid-apr2026/q78.png', 'Mount Qomolangma snow mountain', 240);
+  setImg(['lx_g8b_mid_apr2026_q79'], 'assets/exams/eng8b-lx-mid-apr2026/q79.png', 'Girl playing the Chinese flute', 240);
+  setImg(['lx_g8b_mid_apr2026_q80'], 'assets/exams/eng8b-lx-mid-apr2026/q80.png', 'Eric giving a Mothers Day gift to his mother', 240);
+  setImg(['lx_g8b_mid_apr2026_recharge'], 'assets/exams/eng8b-lx-mid-apr2026/recharge_battery.png', 'Ways to Recharge battery diagram', 500);
+
+  // 2026.11 济南历下区八年级上学期期中英语真题 (1:1 超清原图 6/6：校园微电影节网页 + Q76-80情景运用)
+  setImg(['g8-lx-filmweb'], 'assets/exams/eng8a-lx-mid-2026/filmweb_poster.png', 'Project Story Lights Camera school film website poster', 560);
+  setImg(['g8-lx-q76'], 'assets/exams/eng8a-lx-mid-2026/q76.png', 'Striped scarf', 240);
+  setImg(['g8-lx-q77'], 'assets/exams/eng8a-lx-mid-2026/q77.png', 'Girl placing flowers by the window', 240);
+  setImg(['g8-lx-q78'], 'assets/exams/eng8a-lx-mid-2026/q78.png', 'Bill and Tom height comparison', 240);
+  setImg(['g8-lx-q79'], 'assets/exams/eng8a-lx-mid-2026/q79.png', 'Wenwen doing Chinese paper cutting', 240);
+  setImg(['g8-lx-q80'], 'assets/exams/eng8a-lx-mid-2026/q80.png', 'Running cheetah', 240);
+
+  // 2026.10 济南育英中学九年级上册英语期中综合模拟（一）(1:1 超清原图 5/5：Q76-80 情景运用)
+  setImg(['en9-yy-m1-q76'], 'assets/exams/en9-yy-mock1-2026/q76.png', 'Girl drinking coffee beside coffee maker', 240);
+  setImg(['en9-yy-m1-q77'], 'assets/exams/en9-yy-mock1-2026/q77.png', 'Feynman Learning Method pyramid 90 percent teaching others', 240);
+  setImg(['en9-yy-m1-q78'], 'assets/exams/en9-yy-mock1-2026/q78.png', 'Open English dictionary page looking up new words', 240);
+  setImg(['en9-yy-m1-q79'], 'assets/exams/en9-yy-mock1-2026/q79.png', 'Vintage film camera', 240);
+  setImg(['en9-yy-m1-q80'], 'assets/exams/en9-yy-mock1-2026/q80.png', 'Noodle maker machine making noodles', 240);
+
+  // 2026.01 济南槐荫区九年级上册期末英语真题 (1:1 超清原图 9/9：DIY海报 + 隐藏导盲犬实拍 + 珊瑚礁图 + Q76-80情景运用 + 绿色校园导图)
+  setImg(['hy_g9a_fin_2026_diy'], 'assets/exams/eng9a-hy-fin-2026/diy_poster.png', 'Enjoy DIY Time Caramel Pudding and Chinese Kite poster', 560);
+  setImg(['hy_g9a_fin_2026_guidedog'], 'assets/exams/eng9a-hy-fin-2026/guidedog.png', 'Blind person walking with a guide dog', 300);
+  setImg(['hy_g9a_fin_2026_coral'], 'assets/exams/eng9a-hy-fin-2026/coral.png', 'Corals algae and coral reefs diagram', 260);
+  setImg(['hy_g9a_fin_2026_q76'], 'assets/exams/eng9a-hy-fin-2026/q76.png', 'Volleyball belonging to Carla', 240);
+  setImg(['hy_g9a_fin_2026_q77'], 'assets/exams/eng9a-hy-fin-2026/q77.png', 'Folded shirt and cotton bolls', 240);
+  setImg(['hy_g9a_fin_2026_q78'], 'assets/exams/eng9a-hy-fin-2026/q78.png', 'Two people shaking hands', 240);
+  setImg(['hy_g9a_fin_2026_q79'], 'assets/exams/eng9a-hy-fin-2026/q79.png', 'Sleepy person yawning by window', 240);
+  setImg(['hy_g9a_fin_2026_q80'], 'assets/exams/eng9a-hy-fin-2026/q80.png', 'Person taking a city bus', 240);
+  setImg(['hy_g9a_fin_2026_green_school'], 'assets/exams/eng9a-hy-fin-2026/green_school.png', 'Actions for Our Green School mind map', 520);
+
+  // 2026.01 济南市中区九年级上册期末英语真题 (1:1 超清原图 10/10：手工润唇膏 + Q24步骤图 + 隐藏阅读D电子阅读图 + Q37柱状图 + Q76-80情景运用 + 作文问卷调查图)
+  setImg(['sz_g9a_fin_2026_balm'], 'assets/exams/eng9a-sz-fin-2026/balm.png', 'Making homemade honey lip balm', 260);
+  setImg(['sz_g9a_fin_2026_q24_steps'], 'assets/exams/eng9a-sz-fin-2026/q24_steps.png', 'Four steps of making honey lip balm 1 2 3 4', 560);
+  setImg(['sz_g9a_fin_2026_readd_screen'], 'assets/exams/eng9a-sz-fin-2026/readd_screen.png', 'Teenager reading a book vs reading on a tablet screen', 240);
+  setImg(['sz_g9a_fin_2026_q37_charts'], 'assets/exams/eng9a-sz-fin-2026/q37_charts.png', 'Bar charts A B C D showing WPM vs Daily Screen Time', 580);
+  setImg(['sz_g9a_fin_2026_q76'], 'assets/exams/eng9a-sz-fin-2026/q76.png', 'Lily speaking at the Speech Competition', 240);
+  setImg(['sz_g9a_fin_2026_q77'], 'assets/exams/eng9a-sz-fin-2026/q77.png', 'Pair of paper-cutting scissors', 240);
+  setImg(['sz_g9a_fin_2026_q78'], 'assets/exams/eng9a-sz-fin-2026/q78.png', 'Jason studying in classroom with no-phone sign', 240);
+  setImg(['sz_g9a_fin_2026_q79'], 'assets/exams/eng9a-sz-fin-2026/q79.png', 'Kid with headphones dancing to music', 240);
+  setImg(['sz_g9a_fin_2026_q80'], 'assets/exams/eng9a-sz-fin-2026/q80.png', 'Gift paper bag', 240);
+  setImg(['sz_g9a_fin_2026_survey'], 'assets/exams/eng9a-sz-fin-2026/survey.png', 'How do the students solve their problems survey diagram', 540);
+
+  // 2025.11 济南市中区九年级上册期中英语真题 (1:1 超清原图 7/7：有机水果摊 + 墨菲定律书封 + Q76-80情景运用)
+  setImg(['sz_g9a_mid_2025_stall'], 'assets/exams/eng9a-sz-mid-2025/stall.png', 'Community Organic Fruit Festival fruit stall', 260);
+  setImg(['sz_g9a_mid_2025_murphy'], 'assets/exams/eng9a-sz-mid-2025/murphy.png', 'Murphys Law book cover', 220);
+  setImg(['sz_g9a_mid_2025_q76'], 'assets/exams/eng9a-sz-mid-2025/q76.png', 'Feynman Learning Method pyramid', 240);
+  setImg(['sz_g9a_mid_2025_q77'], 'assets/exams/eng9a-sz-mid-2025/q77.png', 'Parking lot between bookstore and public restroom', 240);
+  setImg(['sz_g9a_mid_2025_q78'], 'assets/exams/eng9a-sz-mid-2025/q78.png', 'Water Festival in Yunnan', 240);
+  setImg(['sz_g9a_mid_2025_q79'], 'assets/exams/eng9a-sz-mid-2025/q79.png', 'David quietly reading with glasses', 240);
+  setImg(['sz_g9a_mid_2025_q80'], 'assets/exams/eng9a-sz-mid-2025/q80.png', 'Cotton gloves made in China', 240);
+
+  // 2026.10 济南章丘区九年级上学期英语学情调研月考 (1:1 超清原图 7/7：四非遗图文表 + 沙漠治沙示意图 + Q56-60情景运用)
+  setImg(['en9-zq-oct-readA'], 'assets/exams/en9-zq-oct-2026/readA.png', 'Four Intangible Cultural Heritages of Humanity table with Zhusuan 24 Solar Terms Tai Chi and Spring Festival', 580);
+  setImg(['en9-zq-oct-readD'], 'assets/exams/en9-zq-oct-2026/readD.png', 'Desertification control technologies straw checkerboards solar panels and drone', 260);
+  setImg(['en9-zq-oct-q56'], 'assets/exams/en9-zq-oct-2026/q56.png', 'Highway tunnel illustration', 240);
+  setImg(['en9-zq-oct-q57'], 'assets/exams/en9-zq-oct-2026/q57.png', 'People going to big cities to work', 240);
+  setImg(['en9-zq-oct-q58'], 'assets/exams/en9-zq-oct-2026/q58.png', 'Portrait of Chinese aerospace pioneer Qian Xuesen', 240);
+  setImg(['en9-zq-oct-q59'], 'assets/exams/en9-zq-oct-2026/q59.png', 'APPLE English word card', 240);
+  setImg(['en9-zq-oct-q60'], 'assets/exams/en9-zq-oct-2026/q60.png', 'Frank planting a tree', 240);
+
+  // 2026.11 济南高新区九年级上学期期中英语真题 (1:1 超清原图 9/9：Q33篇章结构4图 + Q76-80情景运用5图)
+  setImg(['g9-gx-q33-a'], 'assets/exams/eng9a-gx-mid-2026/q33_a.png', 'Structure diagram A: paragraphs 1 2 3 4 converging to 5', 160);
+  setImg(['g9-gx-q33-b'], 'assets/exams/eng9a-gx-mid-2026/q33_b.png', 'Structure diagram B: paragraph 1 branching to 2 3 4 5', 160);
+  setImg(['g9-gx-q33-c'], 'assets/exams/eng9a-gx-mid-2026/q33_c.png', 'Structure diagram C: pairs 1-2 and 3-4 converging to 5', 160);
+  setImg(['g9-gx-q33-d'], 'assets/exams/eng9a-gx-mid-2026/q33_d.png', 'Structure diagram D: paragraph 1 to 2 3 4 to 5 diamond', 160);
+  setImg(['g9-gx-q76'], 'assets/exams/eng9a-gx-mid-2026/q76.png', 'Spiral notebook', 240);
+  setImg(['g9-gx-q77'], 'assets/exams/eng9a-gx-mid-2026/q77.png', 'Aa English word flashcards with apple', 240);
+  setImg(['g9-gx-q78'], 'assets/exams/eng9a-gx-mid-2026/q78.png', 'Boy sitting and reading Peoples Daily newspaper', 240);
+  setImg(['g9-gx-q79'], 'assets/exams/eng9a-gx-mid-2026/q79.png', 'Airport terminal tower and airplane taking off', 240);
+  setImg(['g9-gx-q80'], 'assets/exams/eng9a-gx-mid-2026/q80.png', 'Pair of glasses', 240);
+
+  // 2026.10 济南泉景中学八年级上学期英语第一次学业质量调研（期中模拟）(1:1 超清原图 10/10：自然新闻三联图 + Q32 Lena手绘汉字4选项 + Q81-85情景运用5图)
+  setImg(['en8-qj-oct-readA'], 'assets/exams/en8-qj-oct-2026/readA.png', 'Meet Nature News Board: Tea Garden, Antarctic Post Office, and Wildflower in Ecuador', 580);
+  setImg(['en8-qj-oct-q32-a'], 'assets/exams/en8-qj-oct-2026/q32_a.png', 'Girl working on a laptop', 180);
+  setImg(['en8-qj-oct-q32-b'], 'assets/exams/en8-qj-oct-2026/q32_b.png', 'Girl painting on an easel by the window', 180);
+  setImg(['en8-qj-oct-q32-c'], 'assets/exams/en8-qj-oct-2026/q32_c.png', 'Girl drawing Chinese character ceng as an angry robot at a desk', 180);
+  setImg(['en8-qj-oct-q32-d'], 'assets/exams/en8-qj-oct-2026/q32_d.png', 'Girl reading a book near a bookshelf', 180);
+  setImg(['en8-qj-oct-q81'], 'assets/exams/en8-qj-oct-2026/q81.png', 'Girl playing the bamboo flute', 240);
+  setImg(['en8-qj-oct-q82'], 'assets/exams/en8-qj-oct-2026/q82.png', 'Three boys running a race: Mike 8.5S, Tony 8.8S, Jack 9.2S', 240);
+  setImg(['en8-qj-oct-q83'], 'assets/exams/en8-qj-oct-2026/q83.png', 'Zhang Hua and Li Kai side by side', 240);
+  setImg(['en8-qj-oct-q84'], 'assets/exams/en8-qj-oct-2026/q84.png', 'Hand feeding fish in a fish tank', 240);
+  setImg(['en8-qj-oct-q85'], 'assets/exams/en8-qj-oct-2026/q85.png', 'Pot of steamed chicken soup labeled special', 240);
+
+  // 2026.04 济南育英教育集团八年级下册期中英语真题 (1:1 超清原图 9/9：在线问诊流程图 + 隐藏B篇5头像论坛表 + 仙人掌插图 + Q39篇章结构图 + Q81-85情景运用5图)
+  setImg(['yy_g8b_mid_2026_consultation_flow'], 'assets/exams/eng8b-yy-mid-2026/consultation_flow.png', 'Online medical consultation 11-step flowchart', 580);
+  setImg(['yy_g8b_mid_2026_forum'], 'assets/exams/eng8b-yy-mid-2026/forum_table.png', 'Free time forum table with avatars of Sally, Justin, Alejo, Thiago, and Sarah', 580);
+  setImg(['yy_g8b_mid_2026_cactus'], 'assets/exams/eng8b-yy-mid-2026/cactus.png', 'Prickly pear cactus botanical illustration', 180);
+  setImg(['yy_g8b_mid_2026_q39_struct'], 'assets/exams/eng8b-yy-mid-2026/q39_struct.png', 'Passage structure options A B C D for P1 to P6', 580);
+  setImg(['yy_g8b_mid_2026_q81'], 'assets/exams/eng8b-yy-mid-2026/q81.png', 'Mount Qomolangma snow-capped mountain peak', 240);
+  setImg(['yy_g8b_mid_2026_q82'], 'assets/exams/eng8b-yy-mid-2026/q82.png', 'Yaming practicing Chinese calligraphy with a brush', 240);
+  setImg(['yy_g8b_mid_2026_q83'], 'assets/exams/eng8b-yy-mid-2026/q83.png', 'Woman holding her neck with a sore throat', 240);
+  setImg(['yy_g8b_mid_2026_q84'], 'assets/exams/eng8b-yy-mid-2026/q84.png', 'Satellite view of a typhoon spiral eye', 240);
+  setImg(['yy_g8b_mid_2026_q85'], 'assets/exams/eng8b-yy-mid-2026/q85.png', 'Handwritten letter and envelope', 240);
+
+  // 2026.11 济南市历下区九年级上学期期中英语真题 (1:1 超清原图 11/11：AI用户调查论坛图 + Q34篇章结构4图 + Q76-80情景运用5图含济南站 + 作文四格运动会照片)
+  setImg(['g9-lx-aiforum'], 'assets/exams/eng9a-lx-mid-2026/aiforum.png', 'FORUM: HOW TO USE AI survey bar chart and user opinions', 580);
+  setImg(['g9-lx-q34-a'], 'assets/exams/eng9a-lx-mid-2026/q34_a.png', 'Structure diagram A: 1 branching to 2, 3, 4 converging to 5', 160);
+  setImg(['g9-lx-q34-b'], 'assets/exams/eng9a-lx-mid-2026/q34_b.png', 'Structure diagram B: 1 branching to 2-3 and 4 converging to 5', 160);
+  setImg(['g9-lx-q34-c'], 'assets/exams/eng9a-lx-mid-2026/q34_c.png', 'Structure diagram C: 1 and 2 converging to 3 branching to 4 and 5', 160);
+  setImg(['g9-lx-q34-d'], 'assets/exams/eng9a-lx-mid-2026/q34_d.png', 'Structure diagram D: 1 to 2 branching to 3 and 4 converging to 5', 160);
+  setImg(['g9-lx-q76'], 'assets/exams/eng9a-lx-mid-2026/q76.png', 'Lin Na with a Chinese-English dictionary', 240);
+  setImg(['g9-lx-q77'], 'assets/exams/eng9a-lx-mid-2026/q77.png', 'Bar chart showing number of hungry people decreasing from past to present', 240);
+  setImg(['g9-lx-q78'], 'assets/exams/eng9a-lx-mid-2026/q78.png', 'Family of three having a picnic on the grass', 240);
+  setImg(['g9-lx-q79'], 'assets/exams/eng9a-lx-mid-2026/q79.png', 'Villagers planting trees together', 240);
+  setImg(['g9-lx-q80'], 'assets/exams/eng9a-lx-mid-2026/q80.png', 'Jinan Railway Station landmark building', 240);
+  setImg(['g9-lx-writing-4panels'], 'assets/exams/eng9a-lx-mid-2026/writing_4panels.png', 'Four photos of the autumn sports meeting: rain, sweeping water, starting race, podium winners', 580);
+
+  // 2026.12 济南育英中学九年级上册英语 U8 单元检测 (1:1 超清原图 16/16：LA 2028 奥运新项目图 + Q23/Q26 八幅选项图 + Q35 三气泡图 + 光伏牧羊图 + Q76-80 情景运用五图)
+  setImg(['g9-yy-la2028'], 'assets/exams/eng9a-yy-u8-2026/la2028.png', 'New Sports at the LA 2028 Summer Olympics table with pictograms', 580);
+  setImg(['g9-yy-q23-a'], 'assets/exams/eng9a-yy-u8-2026/q23_a.png', 'Option A sport silhouette: golfer swinging', 160);
+  setImg(['g9-yy-q23-b'], 'assets/exams/eng9a-yy-u8-2026/q23_b.png', 'Option B sport silhouette: racket over net', 160);
+  setImg(['g9-yy-q23-c'], 'assets/exams/eng9a-yy-u8-2026/q23_c.png', 'Option C sport silhouette: table tennis', 160);
+  setImg(['g9-yy-q23-d'], 'assets/exams/eng9a-yy-u8-2026/q23_d.png', 'Option D sport silhouette: squash in four-walled court', 160);
+  setImg(['g9-yy-q26-a'], 'assets/exams/eng9a-yy-u8-2026/q26_a.png', 'Option A robot: tall humanoid Tiangong Ultra running', 180);
+  setImg(['g9-yy-q26-b'], 'assets/exams/eng9a-yy-u8-2026/q26_b.png', 'Option B robot: small bipedal robot', 180);
+  setImg(['g9-yy-q26-c'], 'assets/exams/eng9a-yy-u8-2026/q26_c.png', 'Option C robot: mini round-headed cartoon robot', 180);
+  setImg(['g9-yy-q26-d'], 'assets/exams/eng9a-yy-u8-2026/q26_d.png', 'Option D robot: four-legged robot dog', 180);
+  setImg(['g9-yy-q35-bubbles'], 'assets/exams/eng9a-yy-u8-2026/q35_bubbles.png', 'Three speech bubbles i ii iii for To the Centre of the Earth characters', 580);
+  setImg(['g9-yy-solar-grazing'], 'assets/exams/eng9a-yy-u8-2026/solar_grazing.png', 'Sheep grazing under solar panels on a solar farm', 300);
+  setImg(['g9-yy-q76'], 'assets/exams/eng9a-yy-u8-2026/q76.png', 'Ella doing figure skating', 240);
+  setImg(['g9-yy-q77'], 'assets/exams/eng9a-yy-u8-2026/q77.png', 'Boy doing pull-ups on a horizontal bar', 240);
+  setImg(['g9-yy-q78'], 'assets/exams/eng9a-yy-u8-2026/q78.png', 'Sports Day sit-and-reach exercise', 240);
+  setImg(['g9-yy-q79'], 'assets/exams/eng9a-yy-u8-2026/q79.png', '2022 Winter Olympics emblem badge', 240);
+  setImg(['g9-yy-q80'], 'assets/exams/eng9a-yy-u8-2026/q80.png', 'Li Lei boxing with gloves', 240);
+
+  // 2026.11 济南市市中区八年级上学期期中英语真题 (1:1 超清原图 16/16：旅游攻略地铁座位全表 + 侦探花园双图 + Q33篇章结构4图 + Q39动物步态4剪影 + Q81-85情景运用5图 + 作文8格济南游记连环画)
+  setImg(['g8-sz-travelguide'], 'assets/exams/eng8a-sz-mid-2026/travelguide.png', 'Green City Travel Guide: Weather, Subway Map, Must-see Spots, and Folk Song Show Seat Chart', 580);
+  setImg(['g8-sz-detective'], 'assets/exams/eng8a-sz-mid-2026/detective.png', 'Mr White family with Lily Tom Jack and backyard garden clue map', 580);
+  setImg(['g8-sz-q33-a'], 'assets/exams/eng8a-sz-mid-2026/q33_a.png', 'Structure diagram A: paragraphs 1 2 3 4 converging to 5', 160);
+  setImg(['g8-sz-q33-b'], 'assets/exams/eng8a-sz-mid-2026/q33_b.png', 'Structure diagram B: paragraph 1 branching to 2 3 4 5', 160);
+  setImg(['g8-sz-q33-c'], 'assets/exams/eng8a-sz-mid-2026/q33_c.png', 'Structure diagram C: paragraph 1 branching to 2 3 4 converging to 5', 160);
+  setImg(['g8-sz-q33-d'], 'assets/exams/eng8a-sz-mid-2026/q33_d.png', 'Structure diagram D: pairs 1-2 and 3-4 converging to 5', 160);
+  setImg(['g8-sz-q39-a'], 'assets/exams/eng8a-sz-mid-2026/q39_a.png', 'Option A silhouette: early human walking on whole feet', 160);
+  setImg(['g8-sz-q39-b'], 'assets/exams/eng8a-sz-mid-2026/q39_b.png', 'Option B silhouette: bear walking on whole feet', 160);
+  setImg(['g8-sz-q39-c'], 'assets/exams/eng8a-sz-mid-2026/q39_c.png', 'Option C silhouette: ballet dancer standing on tips of toes', 160);
+  setImg(['g8-sz-q39-d'], 'assets/exams/eng8a-sz-mid-2026/q39_d.png', 'Option D silhouette: dog walking on paws', 160);
+  setImg(['g8-sz-q81'], 'assets/exams/eng8a-sz-mid-2026/q81.png', 'Open gift box with a scarf inside', 240);
+  setImg(['g8-sz-q82'], 'assets/exams/eng8a-sz-mid-2026/q82.png', 'Anne with short hair and Amanda with long hair', 240);
+  setImg(['g8-sz-q83'], 'assets/exams/eng8a-sz-mid-2026/q83.png', 'Boy packing up clothes into a suitcase', 240);
+  setImg(['g8-sz-q84'], 'assets/exams/eng8a-sz-mid-2026/q84.png', 'Height comparison of Matt, Bob, and John', 240);
+  setImg(['g8-sz-q85'], 'assets/exams/eng8a-sz-mid-2026/q85.png', 'Hands rolling Beijing Roast Duck with pancakes', 240);
+  setImg(['g8-sz-writing-8panels'], 'assets/exams/eng8a-sz-mid-2026/writing_8panels.png', 'Eight comic panels of Peters Mid-Autumn and National Day trip to Jinan', 580);
+
+  // 2026.10 济南育英教育集团七年级上学期英语 Unit 3 单元测试 (1:1 超清原图 15/15：Q25校园布局4图 + Q35篇章结构4图 + 补全对话校园地图 + Q81-85情景运用5图 + 作文提纲卡片)
+  setImg(['en7-yy-u3-q25-a'], 'assets/exams/en7-yy-u3-2026/q25_a.png', 'Campus layout A: library, music room, three computer rooms, gym', 165);
+  setImg(['en7-yy-u3-q25-b'], 'assets/exams/en7-yy-u3-2026/q25_b.png', 'Campus layout B: art room, gym, dining hall, three computer rooms', 165);
+  setImg(['en7-yy-u3-q25-c'], 'assets/exams/en7-yy-u3-2026/q25_c.png', 'Campus layout C: music room, gym, art room, dining hall', 165);
+  setImg(['en7-yy-u3-q25-d'], 'assets/exams/en7-yy-u3-2026/q25_d.png', 'Campus layout D: library, dining hall, computer room, school hall', 165);
+  setImg(['en7-yy-u3-q35-a'], 'assets/exams/en7-yy-u3-2026/q35_a.png', 'Structure diagram A: 1 to 2 branching to 3 and 4', 155);
+  setImg(['en7-yy-u3-q35-b'], 'assets/exams/en7-yy-u3-2026/q35_b.png', 'Structure diagram B: 1 branching to 2 and 3 converging to 4', 155);
+  setImg(['en7-yy-u3-q35-c'], 'assets/exams/en7-yy-u3-2026/q35_c.png', 'Structure diagram C: 1 branching to 2, 3, and 4', 155);
+  setImg(['en7-yy-u3-q35-d'], 'assets/exams/en7-yy-u3-2026/q35_d.png', 'Structure diagram D: 1, 2, and 3 converging to 4', 155);
+  setImg(['en7-yy-u3-map'], 'assets/exams/en7-yy-u3-2026/map.png', 'Campus map with The gate, Classroom Building 1 and 2, Library, Dining hall, Sports hall, Playground, Garden', 420);
+  setImg(['en7-yy-u3-q81'], 'assets/exams/en7-yy-u3-2026/q81.png', 'Library across the road from the sports field', 220);
+  setImg(['en7-yy-u3-q82'], 'assets/exams/en7-yy-u3-2026/q82.png', 'School dining hall with students eating', 220);
+  setImg(['en7-yy-u3-q83'], 'assets/exams/en7-yy-u3-2026/q83.png', 'School gym building entrance', 220);
+  setImg(['en7-yy-u3-q84'], 'assets/exams/en7-yy-u3-2026/q84.png', 'Students raising the national flag on Monday morning', 220);
+  setImg(['en7-yy-u3-q85'], 'assets/exams/en7-yy-u3-2026/q85.png', 'Large and modern school main building', 220);
+  setImg(['en7-yy-u3-writing'], 'assets/exams/en7-yy-u3-2026/writing.png', 'Tonbridge School online visit speech outline note card', 360);
+
+  // 2025.04 济南市槐荫区九年级历史一模真题 (1:1 超清原图 6/6：琅琊刻石拓片 + 古代边疆管理表 + 1912-1921双饼图 + 全彩古代主要文明示意图 + 夏商周单元目录 + 近代宪法条款对照表)
+  setImg(['his9-hy1-f1'], 'assets/exams/his9-hy-ym1-2025/f1.png', '秦琅琊刻石拓片', 240);
+  setImg(['his9-hy1-f2'], 'assets/exams/his9-hy-ym1-2025/f2.png', '中国古代对边疆某地区管理措施表（西汉至清朝）', 520);
+  setImg(['his9-hy1-f3'], 'assets/exams/his9-hy-ym1-2025/f3.png', '1912—1921年外国资本主义在华企业比重变化双饼图', 560);
+  setImg(['his9-hy1-f4'], 'assets/exams/his9-hy-ym1-2025/f4.png', '古代主要文明示意图（全彩标示①②③④）', 580);
+  setImg(['his9-hy1-f5'], 'assets/exams/his9-hy-ym1-2025/f5.png', '夏商周时期单元目录方框（第4课至第8课）', 360);
+  setImg(['his9-hy1-f6'], 'assets/exams/his9-hy-ym1-2025/f6.png', '近代法律文献条款两栏对照表（①与②留空）', 580);
+
+  // 2026.10 济南育英教育集团七年级上学期期中作业卷（三）英语 (1:1 超清原图 7/7：四人物交友信息表 + Q34未来教室思维导图 + Q76-80情景运用5图)
+  setImg(['g7-yy3-people'], 'assets/exams/eng7a-yy-zy3-2026/people.png', 'Four international friends profiles: Linda, John Green, Liu Mei, and Yukio', 580);
+  setImg(['g7-yy3-q34'], 'assets/exams/eng7a-yy-zy3-2026/q34.png', 'Mind map of the writers experience of future classrooms with two blanks', 560);
+  setImg(['g7-yy3-q76'], 'assets/exams/eng7a-yy-zy3-2026/q76.png', 'Zippered pencil box containing pencils and an eraser', 240);
+  setImg(['g7-yy3-q77'], 'assets/exams/eng7a-yy-zy3-2026/q77.png', 'Farmyard with four sheep and ducks by a stream', 240);
+  setImg(['g7-yy3-q78'], 'assets/exams/eng7a-yy-zy3-2026/q78.png', 'Student school desk with a book inside the desk drawer', 240);
+  setImg(['g7-yy3-q79'], 'assets/exams/eng7a-yy-zy3-2026/q79.png', 'Campus map showing Library, Student Center in the middle, and Sports Field', 240);
+  setImg(['g7-yy3-q80'], 'assets/exams/eng7a-yy-zy3-2026/q80.png', 'Teacher Ms. Gao standing in front of a blackboard holding a folder', 240);
+
+  // 2026.11 济南市槐荫区八年级上学期期中语文真题 (1:1 超清原图 3/3：济南地铁APP与4号线公交导览图 + 使至塞上水墨画 + 新闻体裁横纵剖面对比图)
+  setImg(['cn8-hy26-q4'], 'assets/exams/cn8-hy-mid-2026/q4.png', '济南地铁app使用指南、地铁4号线22分钟路线示意与公交57分钟路线导览图', 580);
+  setImg(['cn8-hy26-q14'], 'assets/exams/cn8-hy-mid-2026/q14.png', '王维使至塞上水墨意境配图（大漠孤烟与长河落日，无文字剧透）', 360);
+  setImg(['cn8-hy26-q19'], 'assets/exams/cn8-hy-mid-2026/q19.png', '新闻事件、消息、特写（横剖面）与通讯（纵剖面）体裁剖面对比示意图', 540);
+
+  // 2026.06 济南市市中区九年级八校联考化学真题 (1:1 超清原图 17/17：Q3实验操作4图 + Q4粒子结构 + Q6科学探究4图 + Q10压强曲线 + Q11微观模型 + Q12菱镁矿三图 + Q14溶解度曲线 + Q17废水流程 + Q18三套装置及数据表 + Q19侯氏制碱与CuSO4沉淀曲线 + Q20双固体推断流程)
+  setImg(['chem-sz8-q3-a'], 'assets/exams/chem9-sz8-2026/q3_a.png', '实验操作A：浓硫酸沿玻璃棒缓慢注入水中稀释', 165);
+  setImg(['chem-sz8-q3-b'], 'assets/exams/chem9-sz8-2026/q3_b.png', '实验操作B：镊子将块状固体从直立试管口投入', 165);
+  setImg(['chem-sz8-q3-c'], 'assets/exams/chem9-sz8-2026/q3_c.png', '实验操作C：托盘天平左盘称量氯化钠右盘放砝码', 165);
+  setImg(['chem-sz8-q3-d'], 'assets/exams/chem9-sz8-2026/q3_d.png', '实验操作D：酒精灯加热蒸发皿并用玻璃棒搅拌蒸发氯化钠溶液', 165);
+  setImg(['chem-sz8-q4'], 'assets/exams/chem9-sz8-2026/q4.png', '甲、乙两种粒子结构示意图', 360);
+  setImg(['chem-sz8-q6'], 'assets/exams/chem9-sz8-2026/q6.png', '四套科学探究实验装置①②③④', 580);
+  setImg(['chem-sz8-q10'], 'assets/exams/chem9-sz8-2026/q10.png', '镁粉和锌粉与稀硫酸反应密闭容器内压强随时间变化曲线', 380);
+  setImg(['chem-sz8-q11'], 'assets/exams/chem9-sz8-2026/q11.png', '甲转化为丙的微观粒子反应过程示意图及原子图例', 560);
+  setImg(['chem-sz8-q12'], 'assets/exams/chem9-sz8-2026/q12.png', '菱镁矿制备高纯MgO工艺流程图一、沉淀pH表图二及FeSO4转化率温度曲线图三', 580);
+  setImg(['chem-sz8-q14'], 'assets/exams/chem9-sz8-2026/q14.png', 'a、b两种物质的溶解度曲线（标示t1、t2、t3）', 400);
+  setImg(['chem-sz8-q17'], 'assets/exams/chem9-sz8-2026/q17.png', '工业废水回收铜和硫酸锌工艺流程图', 580);
+  setImg(['chem-sz8-q18-1'], 'assets/exams/chem9-sz8-2026/q18_1.png', '实验室常见气体发生和收集装置A-F及氯酸钾制氧数字化传感器图1、图2', 580);
+  setImg(['chem-sz8-q18-3'], 'assets/exams/chem9-sz8-2026/q18_3.png', '自制制氧机装置示意图（大塑料瓶反应仓、小塑料瓶加湿仓、输氧管与鼻氧管）', 420);
+  setImg(['chem-sz8-q18-2'], 'assets/exams/chem9-sz8-2026/q18_2.png', '水煤气测定氧化铁样品纯度装置A1、B、A2、C及实验增重减轻数据表', 580);
+  setImg(['chem-sz8-q19'], 'assets/exams/chem9-sz8-2026/q19.png', '海水侯氏制碱法生产原理循环示意图', 560);
+  setImg(['chem-sz8-q19-3'], 'assets/exams/chem9-sz8-2026/q19_3.png', '100g硫酸铜溶液滴加10%氢氧化钠溶液产生沉淀质量变化曲线（标示A点80、B点160）', 400);
+  setImg(['chem-sz8-q20'], 'assets/exams/chem9-sz8-2026/q20.png', '固体样品A与固体样品B组成探究实验流程图', 580);
+
+  // 2026.04 济南市历下区八年级地理学情调研（中考二模）(1:1 超清无水印原图+矢量图表 24/24：图1-图24及3幅官方答案结构/思维导图)
+  setImg(['geo8-lx2-f1'], 'assets/exams/geo8-lx-ym2-2026/f1.png', '图1 地球公转实验演示装置（甲乙丙丁四点）', 380);
+  setImg(['geo8-lx2-f2'], 'assets/exams/geo8-lx-ym2-2026/f2.png', '图2 地球公转运动结构图（4处空白框）', 580);
+  setImg(['geo8-lx2-f2-ans'], 'assets/exams/geo8-lx-ym2-2026/f2_ans.png', '图2 官方标准答案完整因果链结构图（③→②→④→①）', 580);
+  setImg(['geo8-lx2-f3'], 'assets/exams/geo8-lx-ym2-2026/f3.png', '图3 阳宗海与汤池河等高线地形图及完整图例', 520);
+  setImg(['geo8-lx2-f4'], 'assets/exams/geo8-lx-ym2-2026/f4.png', '图4 世界主要竹子分布地及年均温等温线图', 520);
+  setImg(['geo8-lx2-f5'], 'assets/exams/geo8-lx-ym2-2026/f5.png', '图5 西亚及周边区域示意图（标注①②③与甲）', 520);
+  setImg(['geo8-lx2-f6'], 'assets/exams/geo8-lx-ym2-2026/f6.png', '图6 南极地区科考站分布与秦岭站水滴型垂直轴风机示意图', 580);
+  setImg(['geo8-lx2-f7'], 'assets/exams/geo8-lx-ym2-2026/f7.png', '图7 甲国（澳大利亚）与乙国（巴西）人口密度分布图', 560);
+  setImg(['geo8-lx2-f8'], 'assets/exams/geo8-lx-ym2-2026/f8.png', '图8 法国地形及巴黎气温曲线降水量柱状图', 560);
+  setImg(['geo8-lx2-f9'], 'assets/exams/geo8-lx-ym2-2026/f9.png', '图9 我国中部六省分布示意图', 480);
+  setImg(['geo8-lx2-f10'], 'assets/exams/geo8-lx-ym2-2026/f10.png', '图10 长江流域示意图（标注a b c d及宜宾/宜昌/湖口海拔）', 560);
+  setImg(['geo8-lx2-f11'], 'assets/exams/geo8-lx-ym2-2026/f11.png', '图11 我国小麦、玉米分布示意图', 520);
+  setImg(['geo8-lx2-f12'], 'assets/exams/geo8-lx-ym2-2026/f12.png', '图12 中国东部三大经济圈（环渤海、长三角、珠三角）示意图', 480);
+  setImg(['geo8-lx2-f13'], 'assets/exams/geo8-lx-ym2-2026/f13.png', '图13 新疆于田县周边区域及沙漠玫瑰生长习性资料卡', 580);
+  setImg(['geo8-lx2-f14-16'], 'assets/exams/geo8-lx-ym2-2026/f14_16.png', '图14 APEC成员分布图、图15 俄罗斯亚马尔项目示意图与图16 两洋铁路示意图', 600);
+  setImg(['geo8-lx2-f17'], 'assets/exams/geo8-lx-ym2-2026/f17.png', '图17 非洲两国钱币示意图（几内亚凯乐塔水电站与马达加斯加种植水稻）', 580);
+  setImg(['geo8-lx2-f18'], 'assets/exams/geo8-lx-ym2-2026/f18.png', '图18 几内亚地形、矿产与气候气温降水柱状图', 560);
+  setImg(['geo8-lx2-f19'], 'assets/exams/geo8-lx-ym2-2026/f19.png', '图19 马达加斯加地形、气候及杂交水稻五空结构图', 600);
+  setImg(['geo8-lx2-f19-ans'], 'assets/exams/geo8-lx-ym2-2026/f19_ans.png', '图19 第27(4)题官方标准答案结构图', 600);
+  setImg(['geo8-lx2-f20-21'], 'assets/exams/geo8-lx-ym2-2026/f20_21.png', '图20 云南省地形图与图21 昆明市旅游业发展统计图', 600);
+  setImg(['geo8-lx2-q28-mindmap'], 'assets/exams/geo8-lx-ym2-2026/q28_mindmap.png', '第28(2)题 昆明避寒避暑圣地四空思维导图', 580);
+  setImg(['geo8-lx2-q28-mindmap-ans'], 'assets/exams/geo8-lx-ym2-2026/q28_mindmap_ans.png', '第28(2)题 官方标准答案思维导图', 580);
+  setImg(['geo8-lx2-f22-23'], 'assets/exams/geo8-lx-ym2-2026/f22_23.png', '图22 我国2025年能源消费结构饼图与图23 2015-2025年石油对外依存度柱状图', 600);
+  setImg(['geo8-lx2-f24'], 'assets/exams/geo8-lx-ym2-2026/f24.png', '图24 藏粤直流工程线路示意图及图例', 560);
+
+  // 2026.04 济南市历下区八年级生物一模（学业水平第一次模拟考试）(1:1 超清去水印原图+矢量图表 18/18)
+  setImg(['bio8-lx1-q2'], 'assets/exams/bio8-lx-ym1-2026/q2.png', '图一植物细胞（①-⑤）与图二动物细胞（⑥-⑨）结构示意图', 480);
+  setImg(['bio8-lx1-q4'], 'assets/exams/bio8-lx-ym1-2026/q4.png', '细胞分裂a、生长b、分化c生理过程示意图', 440);
+  setImg(['bio8-lx1-q8'], 'assets/exams/bio8-lx-ym1-2026/q8.png', '四幅动物剪纸作品①鱼②龟③鸟④牛', 500);
+  setImg(['bio8-lx1-q9'], 'assets/exams/bio8-lx-ym1-2026/q9.png', '三种微生物示意图①噬菌体②细菌③酵母菌', 460);
+  setImg(['bio8-lx1-q10'], 'assets/exams/bio8-lx-ym1-2026/q10.png', '菠菜叶横切面结构示意图（标注①-⑥）', 420);
+  setImg(['bio8-lx1-q12'], 'assets/exams/bio8-lx-ym1-2026/q12.png', '探究植物三大生理功能的实验装置图一、图二与图三', 580);
+  setImg(['bio8-lx1-q14'], 'assets/exams/bio8-lx-ym1-2026/q14.png', '生物繁殖方式图一组织培养、图二嫁接、图三水螅出芽生殖', 540);
+  setImg(['bio8-lx1-q16'], 'assets/exams/bio8-lx-ym1-2026/q16.png', '一对夫妻体细胞中性染色体组成示意图甲XX、乙XY', 460);
+  setImg(['bio8-lx1-q18'], 'assets/exams/bio8-lx-ym1-2026/q18.png', '玉米种子纵切面图一（①-⑥）与切线图二（a、b）', 480);
+  setImg(['bio8-lx1-q21'], 'assets/exams/bio8-lx-ym1-2026/q21.png', '植物体根尖、木本茎、枝芽与枝条结构示意图（标注①-⑩）', 560);
+  setImg(['bio8-lx1-q22'], 'assets/exams/bio8-lx-ym1-2026/q22.png', '花生果实果皮、种子与植株示意图', 400);
+  setImg(['bio8-lx1-q25'], 'assets/exams/bio8-lx-ym1-2026/q25.png', '第25题四项生物学实验材料器具与方法目的对照表', 560);
+  setImg(['bio8-lx1-q26'], 'assets/exams/bio8-lx-ym1-2026/q26.png', '水绵观察显微镜图一、装片步骤图二、视野图三及镜头组合a-d', 580);
+  setImg(['bio8-lx1-q27'], 'assets/exams/bio8-lx-ym1-2026/q27.png', '山东栒子图一与佛慧山五种生物分类图解图二', 580);
+  setImg(['bio8-lx1-q28'], 'assets/exams/bio8-lx-ym1-2026/q28.png', '大豆花和豆荚图一、种子结构图二及萌发过程图三', 580);
+  setImg(['bio8-lx1-q29'], 'assets/exams/bio8-lx-ym1-2026/q29.png', '大棚草莓生理过程模式图一与夏季晴天大棚氧气含量变化曲线图二', 580);
+  setImg(['bio8-lx1-q30'], 'assets/exams/bio8-lx-ym1-2026/q30.png', '蚊子发育图一、青蛙发育图二与鸟卵结构图三', 580);
+  setImg(['bio8-lx1-q31'], 'assets/exams/bio8-lx-ym1-2026/q31.png', '第31题小鼠毛色三组杂交实验亲本与子代性状统计表', 540);
+
+  // 2026.11 济南市槐荫区八年级（上）期中数学真题 (1:1 超清原卷配图 16/16)
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q2'], 'assets/exams/math8a-hy-mid-2026/q2.png', '2题图：平面直角坐标系第二象限云形区域', 320);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q3'], 'assets/exams/math8a-hy-mid-2026/q3.png', '第3题函数图象选项A、B、C、D', 580);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q6'], 'assets/exams/math8a-hy-mid-2026/q6.png', '6题图：五子棋棋盘网格（标示M、①、②）', 340);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q7'], 'assets/exams/math8a-hy-mid-2026/q7.png', '7题图：实数a与b在数轴上的位置', 340);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q8'], 'assets/exams/math8a-hy-mid-2026/q8.png', '第8题一次函数图象选项A、B、C、D', 540);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q9'], 'assets/exams/math8a-hy-mid-2026/q9.png', '9题图：枯木葛藤缠绕圆柱体示意图', 320);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q10'], 'assets/exams/math8a-hy-mid-2026/q10.png', '10题图：坐标系中旋转放大的等边三角形序列', 400);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q15'], 'assets/exams/math8a-hy-mid-2026/q15.png', '15题图：甲乙两车行程y-t函数图象', 360);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q16'], 'assets/exams/math8a-hy-mid-2026/q16.png', '16题图：正方形ABCD沿EF翻折示意图', 320);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q19'], 'assets/exams/math8a-hy-mid-2026/q19.png', '19题图：-5到5平面直角坐标系网格', 380);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q20'], 'assets/exams/math8a-hy-mid-2026/q20.png', '20题图：定滑轮A、滑块B与物体C物理实验图', 300);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q21'], 'assets/exams/math8a-hy-mid-2026/q21.png', '21题图：正比例函数与一次函数AB交于点P', 320);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q22'], 'assets/exams/math8a-hy-mid-2026/q22.png', '22题图：公园池塘测距三角形ACD示意图', 280);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q24'], 'assets/exams/math8a-hy-mid-2026/q24.png', '24题图1-4：赵爽弦图、斜边高、梯形无字证明与勾股风车', 580);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q25'], 'assets/exams/math8a-hy-mid-2026/q25.png', '第25题友好函数对应值表及图1、备用图坐标系网格', 580);
+  setImg(['jn-8-math-a-huaiyin-mid-2026-q26'], 'assets/exams/math8a-hy-mid-2026/q26.png', '26题图与26题备用图：直线AB与AC综合动点几何图', 580);
+
+  // 2026.06 济南市槐荫区八年级（下）期末数学真题 (1:1 超清原卷配图 10/10，含全彩六角宫灯与手影戏)
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q2'], 'assets/exams/math8b-hy-fin-2026/q2.png', '2题图：中国传统六角宫灯全彩实景、正六棱柱及正面视图选项A-D', 580);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q7'], 'assets/exams/math8b-hy-fin-2026/q7.png', '7题图：直角三角形ABC斜边中线CD', 300);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q8'], 'assets/exams/math8b-hy-fin-2026/q8.png', '8题图：正方形ABCD与等边三角形CDE', 280);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q10'], 'assets/exams/math8b-hy-fin-2026/q10.png', '10题图：60度菱形ABCD中点连线交于点G', 340);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q12'], 'assets/exams/math8b-hy-fin-2026/q12.jpg', '12题图：传统手影戏全彩实景图', 340);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q16'], 'assets/exams/math8b-hy-fin-2026/q16.png', '16题图：矩形纸片ABCD多次折叠几何图', 400);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q20'], 'assets/exams/math8b-hy-fin-2026/q20.png', '20题图：平行四边形ABCD对角线BD与垂线AE、CF', 340);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q22'], 'assets/exams/math8b-hy-fin-2026/q22.png', '22题图：平行四边形ABCD中点M与MB=MC', 300);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q25'], 'assets/exams/math8b-hy-fin-2026/q25.png', '25题图1、图2与备用图：矩形ABOD双动点坐标系图', 580);
+  setImg(['jn-8-math-b-huaiyin-fin-2026-q26'], 'assets/exams/math8b-hy-fin-2026/q26.png', '26题图1、图2与备用图：正方形ABCD旋转90度综合几何图', 580);
+
+  // 2026.01 济南市历下区七年级（上）期末数学学情调研真题 (1:1 超清原卷配图+高清矢量表格 12/12)
+  setImg(['math7-lx-fin-q2', 'jn-7-math-a-lixia-fin-2026-q2'], 'assets/exams/math7a-lx-fin-2026/q2.png', '第2题图：临沭柳编工艺品选项A-D及旋转截面图', 560);
+  setImg(['math7-lx-fin-q8', 'jn-7-math-a-lixia-fin-2026-q8'], 'assets/exams/math7a-lx-fin-2026/q8.png', '第8题图：2020-2024年国内生产总值及其增长速度统计图', 540);
+  setImg(['math7-lx-fin-q9'], 'assets/exams/math7a-lx-fin-2026/q9.png', '第9题：某地天然气阶梯收费方案表', 580);
+  setImg(['math7-lx-fin-q10', 'jn-7-math-a-lixia-fin-2026-q10'], 'assets/exams/math7a-lx-fin-2026/q10.png', '第10题图：图形①至④黑色与白色小圆点规律排列图', 520);
+  setImg(['math7-lx-fin-q14', 'jn-7-math-a-lixia-fin-2026-q14'], 'assets/exams/math7a-lx-fin-2026/q14.png', '第14题图：正方形扩建与长方形改造面积对比图', 480);
+  setImg(['math7-lx-fin-q15', 'jn-7-math-a-lixia-fin-2026-q15'], 'assets/exams/math7a-lx-fin-2026/q15.png', '第15题图：双正方形摆放与阴影面积数形结合图', 400);
+  setImg(['math7-lx-fin-q19', 'jn-7-math-a-lixia-fin-2026-q19'], 'assets/exams/math7a-lx-fin-2026/q19.png', '第19题图：大明湖超然楼P方位角示意图', 360);
+  setImg(['math7-lx-fin-q21', 'jn-7-math-a-lixia-fin-2026-q21'], 'assets/exams/math7a-lx-fin-2026/q21.png', '第21题图：长方形苗圃四周向外扩建x米示意图', 380);
+  setImg(['math7-lx-fin-q22'], 'assets/exams/math7a-lx-fin-2026/q22.png', '第22题：公园团体优惠购票方案表格', 460);
+  setImg(['math7-lx-fin-q23', 'jn-7-math-a-lixia-fin-2026-q23'], 'assets/exams/math7a-lx-fin-2026/q23.png', '第23题：七年级必读名著阅读数量40人原始数据表及条形、扇形统计图', 580);
+  setImg(['math7-lx-fin-q24', 'jn-7-math-a-lixia-fin-2026-q24'], 'assets/exams/math7a-lx-fin-2026/q24.png', '第24题图1、图2、图3及备用图：三角板旋转角度探究图', 580);
+  setImg(['math7-lx-fin-q25', 'jn-7-math-a-lixia-fin-2026-q25'], 'assets/exams/math7a-lx-fin-2026/q25.png', '第25题图：线段AB及其延长线上点P、C、M位置图', 520);
+
+  // 2026.06 济南市高新区七年级（下）期末数学真题 (1:1 超清原卷配图+矢量表 12/12)
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q5'], 'assets/exams/math7b-gx-fin-2026/q5.png', '第5题：平行线AB、CD被直线EF所截角度图', 280);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q8'], 'assets/exams/math7b-gx-fin-2026/q8.png', '第8题图：电线杆DE与等长固定绳AB、AC', 280);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q9'], 'assets/exams/math7b-gx-fin-2026/q9.png', '第9题图：自动感应门感应器A与学生CD距离示意图', 300);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q11'], 'assets/exams/math7b-gx-fin-2026/q11.png', '第11题图：长方形ABCD动点P与三角形MPC', 360);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q12'], 'assets/exams/math7b-gx-fin-2026/q12.png', '第12题图：直角三角形ACB角平分线AD、BE与垂线PF', 340);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q15'], 'assets/exams/math7b-gx-fin-2026/q15.png', '第15题：红薯幼苗栽种数量y与人数x变化关系表', 520);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q17'], 'assets/exams/math7b-gx-fin-2026/q17.png', '第17题：三角形ABC角平分线AD示意图', 300);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q21'], 'assets/exams/math7b-gx-fin-2026/q21.png', '第21题：钝角三角形ABC作图题原图', 300);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q22'], 'assets/exams/math7b-gx-fin-2026/q22.png', '第22题：平行线与射线AH、DE角度证明图', 320);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q23'], 'assets/exams/math7b-gx-fin-2026/q23.png', '第23题：直角三角形ABC与CDE全等证明图', 300);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q25'], 'assets/exams/math7b-gx-fin-2026/q25.png', '第25题：角平分线AD与平行线EG构造等腰三角形AFG图', 300);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q27'], 'assets/exams/math7b-gx-fin-2026/q27.png', '第27题：边长10cm正方形四角剪去小正方形阴影图', 280);
+
+  // 2026.06 济南市市中区七年级（下）期末数学真题 (1:1 超清原卷配图+矢量表 16/16)
+  setImg(['math7b-sz26-q1'], 'assets/exams/math7b-sz-fin-2026/q1.png', '第1题：四幅马年主题剪纸作品选项A-D', 580);
+  setImg(['math7b-sz26-q8'], 'assets/exams/math7b-sz-fin-2026/q8.png', '第8题图：书架两摞书与等腰直角三角板距离示意图', 420);
+  setImg(['math7b-sz26-q9'], 'assets/exams/math7b-sz-fin-2026/q9.png', '第9题图：直角三角形ABC向外作三个正方形与阴影三角形ANM', 320);
+  setImg(['math7b-sz26-q10'], 'assets/exams/math7b-sz-fin-2026/q10.png', '第10题图1与图2：动点P、Q相向运动距离-时间函数图象', 560);
+  setImg(['math7b-sz26-q12'], 'assets/exams/math7b-sz-fin-2026/q12.png', '第12题图：用频率估计概率折线统计图', 380);
+  setImg(['math7b-sz26-q13'], 'assets/exams/math7b-sz-fin-2026/q13.png', '第13题图：直角三角形ABC角平分线BD示意图', 360);
+  setImg(['math7b-sz26-q14'], 'assets/exams/math7b-sz-fin-2026/q14.png', '第14题：汽车行驶时间t与油箱剩余油量Q试验数据表', 540);
+  setImg(['math7b-sz26-q15'], 'assets/exams/math7b-sz-fin-2026/q15.png', '第15题：等腰三角形ABC角平分线CD与双动点E、F最小值图', 400);
+  setImg(['math7b-sz26-q18'], 'assets/exams/math7b-sz-fin-2026/q18.png', '第18题：五角形几何全等证明原图', 280);
+  setImg(['math7b-sz26-q19'], 'assets/exams/math7b-sz-fin-2026/q19.png', '第19题：8x8正方形网格中格点三角形ABC与对称轴直线l', 400);
+  setImg(['math7b-sz26-q20'], 'assets/exams/math7b-sz-fin-2026/q20.png', '第20题：测量公园池塘两端A、B距离示意图', 280);
+  setImg(['math7b-sz26-q21'], 'assets/exams/math7b-sz-fin-2026/q21.png', '第21题图1与图2：9等份数字转盘与红绿120度转盘', 440);
+  setImg(['math7b-sz26-q22'], 'assets/exams/math7b-sz-fin-2026/q22.png', '第22题：饭堂汤碗平放与叠放高度调研信息表（含图1、图2）', 580);
+  setImg(['math7b-sz26-q23'], 'assets/exams/math7b-sz-fin-2026/q23.png', '第23题图1、图2与图3：数形结合乘法公式及等腰直角三角形拓展图', 560);
+  setImg(['math7b-sz26-q24'], 'assets/exams/math7b-sz-fin-2026/q24.png', '第24题原图与备用图：直角三角形ABC动点P运动几何图', 580);
+  setImg(['math7b-sz26-q25'], 'assets/exams/math7b-sz-fin-2026/q25.png', '第25题图1、图2与图3：等边三角形全等探究与拓展应用图', 580);
+
+  // 2026.04 济南市市中区九年级数学一模真题 (1:1 超清去水印原卷配图 15/15)
+  setImg(['math9-sz1-q2'], 'assets/exams/math9-sz-ym1-2026/q2.png', '第2题：西周云纹青铜大铙实物图1、示意图2及视图选项A-D', 580);
+  setImg(['math9-sz1-q4'], 'assets/exams/math9-sz-ym1-2026/q4.png', '第4题：济南特色图案泉标、荷花、解放阁与黑虎泉虎头', 580);
+  setImg(['math9-sz1-q5'], 'assets/exams/math9-sz-ym1-2026/q5.png', '第5题：机械零件平行线AB、CD与垂线DE角度示意图', 300);
+  setImg(['math9-sz1-q9'], 'assets/exams/math9-sz-ym1-2026/q9.png', '第9题：三角形ABC角平分线与垂直平分线尺规作图题图', 380);
+  setImg(['math9-sz1-q12'], 'assets/exams/math9-sz-ym1-2026/q12.png', '第12题图：正八边形等分阴影转盘概率图', 300);
+  setImg(['math9-sz1-q13'], 'assets/exams/math9-sz-ym1-2026/q13.png', '第13题图：正六边形顶点为圆心阴影扇形面积图', 340);
+  setImg(['math9-sz1-q14'], 'assets/exams/math9-sz-ym1-2026/q14.png', '第14题图1与图2：万架无人机表演实景与飞行高度函数图象', 500);
+  setImg(['math9-sz1-q15'], 'assets/exams/math9-sz-ym1-2026/q15.png', '第15题图：矩形ABCD沿EF翻折动点最小值几何图', 320);
+  setImg(['math9-sz1-q18'], 'assets/exams/math9-sz-ym1-2026/q18.png', '第18题：平行四边形ABCD对角线AC上点E、F全等证明图', 360);
+  setImg(['math9-sz1-q19'], 'assets/exams/math9-sz-ym1-2026/q19.png', '第19题图1与图2：抬启式水龙头实景与三角函数解直角三角形示意图', 560);
+  setImg(['math9-sz1-q20'], 'assets/exams/math9-sz-ym1-2026/q20.png', '第20题：以直角三角形高CD为直径的圆切线证明几何图', 400);
+  setImg(['math9-sz1-q21'], 'assets/exams/math9-sz-ym1-2026/q21.png', '第21题：阳光体育测试项目人数统计表与扇形统计图', 560);
+  setImg(['math9-sz1-q23'], 'assets/exams/math9-sz-ym1-2026/q23.png', '第23题图1与图2：一次函数与反比例函数及直角三角形AHC综合图', 560);
+  setImg(['math9-sz1-q24'], 'assets/exams/math9-sz-ym1-2026/q24.png', '第24题图与备用图：二次函数抛物线平移及动点角度压轴图', 560);
+  setImg(['math9-sz1-q25'], 'assets/exams/math9-sz-ym1-2026/q25.png', '第25题图1至图4：等腰直角三角形旋转探究与平行四边形压轴图', 580);
+
+  // 2026.06 济南市历下区七年级（下）期末数学学情调研真题 (1:1 超清原卷配图+矢量表 17/17)
+  setImg(['math7b-lx-q2'], 'assets/exams/math7b-lx-fin-2026/q2.png', '第2题：四幅中国传统玉器示意图选项A-D', 580);
+  setImg(['math7b-lx-q4'], 'assets/exams/math7b-lx-fin-2026/q4.png', '第4题图：水杯截面与吸管平行线角度示意图', 280);
+  setImg(['math7b-lx-q5'], 'assets/exams/math7b-lx-fin-2026/q5.png', '第5题图：三角形ABD与ACD全等判定图', 280);
+  setImg(['math7b-lx-q7'], 'assets/exams/math7b-lx-fin-2026/q7.png', '第7题图：数轴原点画弧与垂线BC示意图', 360);
+  setImg(['math7b-lx-q8'], 'assets/exams/math7b-lx-fin-2026/q8.png', '第8题图：8m×4m×4m长方体表面最短爬行路程图', 360);
+  setImg(['math7b-lx-q9'], 'assets/exams/math7b-lx-fin-2026/q9.png', '第9题图：数学测量日测教学楼四楼高度实景与几何示意图', 540);
+  setImg(['math7b-lx-q10'], 'assets/exams/math7b-lx-fin-2026/q10.png', '第10题图：等边三角形ABC角平分线与动点最小值图', 340);
+  setImg(['math7b-lx-q13'], 'assets/exams/math7b-lx-fin-2026/q13.png', '第13题图：平行线与角平分线BD角度计算图', 320);
+  setImg(['math7b-lx-q14'], 'assets/exams/math7b-lx-fin-2026/q14.png', '第14题图：长方形ABCD双动点变梯形面积图', 340);
+  setImg(['math7b-lx-q15'], 'assets/exams/math7b-lx-fin-2026/q15.png', '第15题图：直角三角形斜边中点D与DE垂直DF图', 360);
+  setImg(['math7b-lx-q17'], 'assets/exams/math7b-lx-fin-2026/q17.png', '第17题图：平行线AB、EF与三角形全等证明图', 340);
+  setImg(['math7b-lx-q19'], 'assets/exams/math7b-lx-fin-2026/q19.png', '第19题图：6×6正方形网格中格点三角形ABC与对称轴l', 340);
+  setImg(['math7b-lx-q20'], 'assets/exams/math7b-lx-fin-2026/q20.png', '第20题图1与图2：幸运刮奖1至9数字九宫格图', 520);
+  setImg(['math7b-lx-q21'], 'assets/exams/math7b-lx-fin-2026/q21.png', '第21题：同省快递包裹质量与运费标准表', 520);
+  setImg(['math7b-lx-q22'], 'assets/exams/math7b-lx-fin-2026/q22.png', '第22题图：正方形ABCD与三角形AEF勾股定理图', 300);
+  setImg(['math7b-lx-q24'], 'assets/exams/math7b-lx-fin-2026/q24.png', '第24题图1与图2：甲乙双区长方体水池注排水高度图象', 560);
+  setImg(['math7b-lx-q25'], 'assets/exams/math7b-lx-fin-2026/q25.png', '第25题图1、图2与图3：三角形轴对称综合压轴图', 580);
+
+  // 2025.04 济南市历城区九年级数学一模真题 (1:1 超清原卷配图+高清矢量图/表 16/16)
+  setImg(['jn-9-math-b-licheng-mock1-2025-q3'], 'assets/exams/math9b-lc-mock1-2025/q3.png', '第3题：圆锥、圆柱、正方体与正四棱台三视图选项A-D', 580);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q4'], 'assets/exams/math9b-lc-mock1-2025/q4.png', '第4题：平行线AB、CD与角平分线EG角度图', 380);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q8'], 'assets/exams/math9b-lc-mock1-2025/q8.png', '第8题：一次函数与反比例函数同一坐标系图象选项A-D', 580);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q9'], 'assets/exams/math9b-lc-mock1-2025/q9.png', '第9题：平行四边形ABCD尺规作角平分线与线段PQ长度图', 340);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q13'], 'assets/exams/math9b-lc-mock1-2025/q13.png', '第13题：圆内接正六边形ABCDEF阴影面积图', 300);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q14'], 'assets/exams/math9b-lc-mock1-2025/q14.png', '第14题：甲乙两货车相向而行距离-时间折线图', 320);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q15'], 'assets/exams/math9b-lc-mock1-2025/q15.png', '第15题：矩形ABCD沿AE翻折求线段EM长度图', 360);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q17'], 'assets/exams/math9b-lc-mock1-2025/q17.png', '第17题：解不等式组表示解集数轴图', 460);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q18'], 'assets/exams/math9b-lc-mock1-2025/q18.png', '第18题：菱形ABCD延长线全等证明图', 340);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q19'], 'assets/exams/math9b-lc-mock1-2025/q19.png', '第19题：光线从空气斜射入水池折射测量示意图', 420);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q20'], 'assets/exams/math9b-lc-mock1-2025/q20.png', '第20题：直线l切圆O于点A及弦EF长度求解图', 340);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q21'], 'assets/exams/math9b-lc-mock1-2025/q21.png', '第21题：50户家庭月均用水量频数分布表、扇形统计图与均值表', 580);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q22'], 'assets/exams/math9b-lc-mock1-2025/q22.png', '第22题：A、B两种食品每50g营养成分表', 520);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q23'], 'assets/exams/math9b-lc-mock1-2025/q23.png', '第23题图1与备用图：一次函数与反比例函数综合图', 560);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q24'], 'assets/exams/math9b-lc-mock1-2025/q24.png', '第24题图1、图2与图3：等腰直角三角形手拉手相似与最值图', 580);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q25'], 'assets/exams/math9b-lc-mock1-2025/q25.png', '第25题原图与备用图：抛物线角平分线与动点轨迹压轴图', 560);
+
+  // 2025.07 济南市历下区七年级（下）期末数学真题 (1:1 去水印超清原卷配图+矢量表 18/18)
+  setImg(['math7b-lx25-q2'], 'assets/exams/math7b-lx-fin-2025/q2.png', '第2题：四幅中国传统纹样图案选项A-D', 580);
+  setImg(['math7b-lx25-q4'], 'assets/exams/math7b-lx-fin-2025/q4.png', '第4题图：直尺、30度三角板与木工角尺平行线角度图', 340);
+  setImg(['math7b-lx25-q5'], 'assets/exams/math7b-lx-fin-2025/q5.png', '第5题图：四边形ABCD对角线AC平分角BAD全等判定图', 260);
+  setImg(['math7b-lx25-q7'], 'assets/exams/math7b-lx-fin-2025/q7.png', '第7题图：校园农场四边形菜地ABCD面积图', 280);
+  setImg(['math7b-lx25-q8'], 'assets/exams/math7b-lx-fin-2025/q8.png', '第8题图：某地一天内潮水高度随时间变化曲线图', 540);
+  setImg(['math7b-lx25-q9'], 'assets/exams/math7b-lx-fin-2025/q9.png', '第9题图：三角形ABC角平分线尺规作图求AB长', 280);
+  setImg(['math7b-lx25-q10'], 'assets/exams/math7b-lx-fin-2025/q10.png', '第10题图：30度角将军饮马三段折线最小值图', 300);
+  setImg(['math7b-lx25-q13'], 'assets/exams/math7b-lx-fin-2025/q13.png', '第13题图：数轴原点垂线与圆弧交点C示意图', 360);
+  setImg(['math7b-lx25-q14'], 'assets/exams/math7b-lx-fin-2025/q14.png', '第14题图：三角形ABC底边高AD与动点P面积图', 260);
+  setImg(['math7b-lx25-q15'], 'assets/exams/math7b-lx-fin-2025/q15.png', '第15题图：长方形纸片ABCD沿AM翻折直角三角形图', 320);
+  setImg(['math7b-lx25-q17'], 'assets/exams/math7b-lx-fin-2025/q17.png', '第17题图：三角形ABC与ADE平行全等证明图', 300);
+  setImg(['math7b-lx25-q19'], 'assets/exams/math7b-lx-fin-2025/q19.png', '第19题图：十等分数字转盘与小颖游戏经验提示图', 560);
+  setImg(['math7b-lx25-q20'], 'assets/exams/math7b-lx-fin-2025/q20.png', '第20题图：等腰三角形ABC底边中点D与点E求角度图', 280);
+  setImg(['math7b-lx25-q21'], 'assets/exams/math7b-lx-fin-2025/q21.png', '第21题图：正方形网格格点A、B与对称轴l作图题图', 380);
+  setImg(['math7b-lx25-q22'], 'assets/exams/math7b-lx-fin-2025/q22.png', '第22题：超市购物车叠放长度数据表与扶梯示意图', 560);
+  setImg(['math7b-lx25-q23'], 'assets/exams/math7b-lx-fin-2025/q23.png', '第23题图1：小轩房间衣柜书柜与扫地机器人入口尺寸平面图', 460);
+  setImg(['math7b-lx25-q24'], 'assets/exams/math7b-lx-fin-2025/q24.png', '第24题图1、图2与图3：小石潭花圃石塔行程路线及双函数图象', 580);
+  setImg(['math7b-lx25-q25'], 'assets/exams/math7b-lx-fin-2025/q25.png', '第25题图1、图2与图3：等腰三角形轴对称综合压轴图', 560);
+
+  // 2026.11 济南市历下区九年级数学期中考试真题 (1:1 超清原卷配图+矢量图/表 18/18)
+  setImg(['math9-lx-mid-q2'], 'assets/exams/math9-lx-mid-2026/q2.png', '第2题图：平行线a、b、c截直线m、n成比例线段图', 320);
+  setImg(['math9-lx-mid-q4'], 'assets/exams/math9-lx-mid-2026/q4.png', '第4题图：相似四边形ABCD与A\'B\'C\'D\'角度图', 340);
+  setImg(['math9-lx-mid-q5'], 'assets/exams/math9-lx-mid-2026/q5.png', '第5题：4×4正方形网格相似三角形选项A-D与原图', 560);
+  setImg(['math9-lx-mid-q8'], 'assets/exams/math9-lx-mid-2026/q8.png', '第8题：一次函数与二次函数同坐标系图象选项A-D', 580);
+  setImg(['math9-lx-mid-q9'], 'assets/exams/math9-lx-mid-2026/q9.png', '第9题图：72度黄金等腰三角形尺规作图构造等腰梯形图', 320);
+  setImg(['math9-lx-mid-q10'], 'assets/exams/math9-lx-mid-2026/q10.png', '第10题图：顶点(-2,-9a)二次函数图象性质判断图', 300);
+  setImg(['math9-lx-mid-q12'], 'assets/exams/math9-lx-mid-2026/q12.png', '第12题图：三角形ABC中点D构成相似三角形条件图', 280);
+  setImg(['math9-lx-mid-q13'], 'assets/exams/math9-lx-mid-2026/q13.png', '第13题图：二次函数y=x²-4x+3图象与不等式解集图', 280);
+  setImg(['math9-lx-mid-q14'], 'assets/exams/math9-lx-mid-2026/q14.png', '第14题图：墙角用16m篱笆围矩形最大面积示意图', 320);
+  setImg(['math9-lx-mid-q15'], 'assets/exams/math9-lx-mid-2026/q15.png', '第15题图：矩形ABCD沿CE翻折求DG长度图', 360);
+  setImg(['math9-lx-mid-q17'], 'assets/exams/math9-lx-mid-2026/q17.png', '第17题图：矩形ABCD一线三垂直相似求FC长', 400);
+  setImg(['math9-lx-mid-q18'], 'assets/exams/math9-lx-mid-2026/q18.png', '第18题图：平面直角坐标系四边形OABC位似变换图', 380);
+  setImg(['math9-lx-mid-q19'], 'assets/exams/math9-lx-mid-2026/q19.png', '第19题：竖直上抛物体高度h与运动时间t数据表', 520);
+  setImg(['math9-lx-mid-q21'], 'assets/exams/math9-lx-mid-2026/q21.png', '第21题图：直立柱子AB、CD与交叉固定钢筋求MN距离图', 340);
+  setImg(['math9-lx-mid-q22'], 'assets/exams/math9-lx-mid-2026/q22.png', '第22题图：公园抛物线拱形景观门坐标系图', 320);
+  setImg(['math9-lx-mid-q23'], 'assets/exams/math9-lx-mid-2026/q23.png', '第23题图：等腰三角形ABC双动点相似分类讨论图', 380);
+  setImg(['math9-lx-mid-q24'], 'assets/exams/math9-lx-mid-2026/q24.png', '第24题图1、图2与备用图：二次函数垂线段最值与45度角压轴图', 580);
+  setImg(['math9-lx-mid-q25'], 'assets/exams/math9-lx-mid-2026/q25.png', '第25题图1与图2：60度菱形相似证明综合压轴图', 580);
+
+  // 2026.01 济南市历下区九年级数学期末考试（学情调研）真题 (1:1 超清原卷配图 18/18)
+  setImg(['math9-lx-fin-q1'], 'assets/exams/math9-lx-fin-2026/q1.png', '第1题图：月壤砖示意图及主视图选项A-D', 580);
+  setImg(['math9-lx-fin-q3'], 'assets/exams/math9-lx-fin-2026/q3.png', '第3题图：正方形网格格点三角形ABC求tanA', 280);
+  setImg(['math9-lx-fin-q4'], 'assets/exams/math9-lx-fin-2026/q4.png', '第4题图：圆O圆心角AOB与圆周角ACB', 260);
+  setImg(['math9-lx-fin-q6'], 'assets/exams/math9-lx-fin-2026/q6.png', '第6题图：圆O内接正五边形ABCDE与OC连线', 260);
+  setImg(['math9-lx-fin-q7'], 'assets/exams/math9-lx-fin-2026/q7.png', '第7题图：二次函数y=ax²+bx+c图象', 260);
+  setImg(['math9-lx-fin-q8'], 'assets/exams/math9-lx-fin-2026/q8.png', '第8题图：90度扇形AOB与阴影部分面积图', 280);
+  setImg(['math9-lx-fin-q9'], 'assets/exams/math9-lx-fin-2026/q9.png', '第9题图：等边三角形ABC动点D、E与60度角最值图', 280);
+  setImg(['math9-lx-fin-q13'], 'assets/exams/math9-lx-fin-2026/q13.png', '第13题图：圆O内接四边形ABCD', 260);
+  setImg(['math9-lx-fin-q14'], 'assets/exams/math9-lx-fin-2026/q14.png', '第14题图：二次函数y=ax²+2ax+c部分图象', 260);
+  setImg(['math9-lx-fin-q15'], 'assets/exams/math9-lx-fin-2026/q15.png', '第15题图：120度等腰三角形纸片ABC折叠图', 360);
+  setImg(['math9-lx-fin-q17'], 'assets/exams/math9-lx-fin-2026/q17.png', '第17题图：平行线DE与角平分线AF相似三角形图', 340);
+  setImg(['math9-lx-fin-q18'], 'assets/exams/math9-lx-fin-2026/q18.png', '第18题图：等腰三角形ABC与高BD三角函数图', 340);
+  setImg(['math9-lx-fin-q20'], 'assets/exams/math9-lx-fin-2026/q20.png', '第20题图：地铁出入口楼梯通道与无障碍通道坡度图', 460);
+  setImg(['math9-lx-fin-q21'], 'assets/exams/math9-lx-fin-2026/q21.png', '第21题图：直角三角形ABC与以BD为直径相切圆O图', 400);
+  setImg(['math9-lx-fin-q22'], 'assets/exams/math9-lx-fin-2026/q22.png', '第22题图：消防实战演练水枪喷水抛物线与高楼坐标系图', 300);
+  setImg(['math9-lx-fin-q23'], 'assets/exams/math9-lx-fin-2026/q23.png', '第23题图1、图2与图3：正方形平移与反比例函数综合图', 580);
+  setImg(['math9-lx-fin-q24'], 'assets/exams/math9-lx-fin-2026/q24.png', '第24题图与备用图：抛物线与垂线对称点综合压轴图', 560);
+  setImg(['math9-lx-fin-q25'], 'assets/exams/math9-lx-fin-2026/q25.png', '第25题图1、图2与图3：矩形相似与中点最值几何压轴图', 580);
+
+  // 2026.06 济南市槐荫区七年级（下）期末数学质量检测真题 (1:1 超清原卷配图 20/20，补齐第1题剪纸图)
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q1'], 'assets/exams/math7b-hy-fin-2026/q1.png', '第1题：四幅马年剪纸图案选项A-D', 580);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q5'], 'assets/exams/math7b-hy-fin-2026/q5.png', '第5题图：平行线l1、l2与直角三角形求角2', 360);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q7'], 'assets/exams/math7b-hy-fin-2026/q7.png', '第7题图：三角形ABC与A1B1C1关于直线MN对称图', 340);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q8'], 'assets/exams/math7b-hy-fin-2026/q8.png', '第8题图：角平分线BD与BC垂直平分线DE求角C', 340);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q9'], 'assets/exams/math7b-hy-fin-2026/q9.png', '第9题图：甲乙90米游泳池往返距离与时间关系折线图', 420);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q10'], 'assets/exams/math7b-hy-fin-2026/q10.png', '第10题图：等腰直角三角形一线三垂直几何综合图', 300);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q11'], 'assets/exams/math7b-hy-fin-2026/q11.png', '第11题图：木雕蝴蝶轴对称图形', 320);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q13'], 'assets/exams/math7b-hy-fin-2026/q13.png', '第13题图：长方形纸片ABCD沿EF折叠求角度', 280);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q14'], 'assets/exams/math7b-hy-fin-2026/q14.png', '第14题图：直角三角形角平分线AD求三角形ABD面积', 320);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q15'], 'assets/exams/math7b-hy-fin-2026/q15.png', '第15题图：中线AD倍长至E构造全等三角形求周长', 360);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q16'], 'assets/exams/math7b-hy-fin-2026/q16.png', '第16题图：垂直平分线DE动点M求AM+MC最小值', 380);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q17'], 'assets/exams/math7b-hy-fin-2026/q17.png', '第17题图：线段CD垂直平分线AB与点E距离图', 360);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q18'], 'assets/exams/math7b-hy-fin-2026/q18.png', '第18题图：正方形网格格点三角形ABC与对称轴m', 340);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q19'], 'assets/exams/math7b-hy-fin-2026/q19.png', '第19题图：等腰三角形ABC与高AD三线合一求角度', 400);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q20'], 'assets/exams/math7b-hy-fin-2026/q20.png', '第20题图：利用全等三角形测量水池两点AB距离示意图', 400);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q21'], 'assets/exams/math7b-hy-fin-2026/q21.png', '第21题图：小明骑单车折返文具店离家距离与时间关系图', 440);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q22'], 'assets/exams/math7b-hy-fin-2026/q22.png', '第22题：A、B两队初赛成绩记录表与箱线图', 580);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q24'], 'assets/exams/math7b-hy-fin-2026/q24.png', '第24题图：平行线AB、CD与角平分线EF角度证明图', 380);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q25'], 'assets/exams/math7b-hy-fin-2026/q25.png', '第25题图：等腰三角形腰AB垂直平分线MN综合图', 340);
+  setImg(['jn-7-math-b-huaiyin-fin-2026-q26'], 'assets/exams/math7b-hy-fin-2026/q26.png', '第26题图1与图2：等腰直角三角形手拉手全等压轴图', 580);
+
+  // 2026.04 济南市历下区九年级数学二模真题 (1:1 去水印超清原卷配图+高清矢量图 17/17)
+  setImg(['math-lx2-q2'], 'assets/exams/math9-lx-ym2-2026/q2.png', '第2题图：校园防冲撞升降柱示意图', 260);
+  setImg(['math-lx2-q4-a'], 'assets/exams/math9-lx-ym2-2026/q4_a.png', '第4题选项A：中心对称S形曲线', 160);
+  setImg(['math-lx2-q4-b'], 'assets/exams/math9-lx-ym2-2026/q4_b.png', '第4题选项B：轴对称三叶曲线', 160);
+  setImg(['math-lx2-q4-c'], 'assets/exams/math9-lx-ym2-2026/q4_c.png', '第4题选项C：螺旋线', 160);
+  setImg(['math-lx2-q4-d'], 'assets/exams/math9-lx-ym2-2026/q4_d.png', '第4题选项D：双纽线', 160);
+  setImg(['math-lx2-q5'], 'assets/exams/math9-lx-ym2-2026/q5.png', '第5题图：平面直角坐标系网格与点A(-1,1)', 300);
+  setImg(['math-lx2-q9'], 'assets/exams/math9-lx-ym2-2026/q9.png', '第9题图：等腰直角三角形尺规作图综合图', 360);
+  setImg(['math-lx2-q13'], 'assets/exams/math9-lx-ym2-2026/q13.png', '第13题图：两个全等正五边形拼接与阴影扇形图', 300);
+  setImg(['math-lx2-q14'], 'assets/exams/math9-lx-ym2-2026/q14.png', '第14题图：甲乙两种物质质量与体积关系图象', 320);
+  setImg(['math-lx2-q15'], 'assets/exams/math9-lx-ym2-2026/q15.png', '第15题图：矩形纸片ABCD沿BE翻折求BG/AG图', 360);
+  setImg(['math-lx2-q18'], 'assets/exams/math9-lx-ym2-2026/q18.png', '第18题图：平行四边形ABCD对角线与平行线段证明图', 380);
+  setImg(['math-lx2-q19'], 'assets/exams/math9-lx-ym2-2026/q19.png', '第19题图1、图2与图3：济南侧跪无障碍公交车实景与几何示意图', 580);
+  setImg(['math-lx2-q20'], 'assets/exams/math9-lx-ym2-2026/q20.png', '第20题图：直角圆心角AOB与圆O切线CD综合图', 340);
+  setImg(['math-lx2-q21'], 'assets/exams/math9-lx-ym2-2026/q21.png', '第21题：志愿者服务时长频数频率表、扇形图与平均时长表', 580);
+  setImg(['math-lx2-q23'], 'assets/exams/math9-lx-ym2-2026/q23.png', '第23题图1与图2：正比例函数与反比例函数综合图', 560);
+  setImg(['math-lx2-q24'], 'assets/exams/math9-lx-ym2-2026/q24.png', '第24题图1与图2：双抛物线线段比与菱形判定压轴图', 580);
+  setImg(['math-lx2-q25'], 'assets/exams/math9-lx-ym2-2026/q25.png', '第25题图1、图2与图3：射线旋转与相似三角形面积比压轴图', 580);
+
+  // 2026.03 济南市莱芜区九年级一模数学真题 (1:1 超清原卷配图 13/13，补齐第18-25题7幅遗漏配图)
+  setImg(['math9b_lw26_q2'], 'assets/exams/math9b-lw-mock1-2026/q2.png', '第2题图1与图2：5个相同正方体搭成立体图形三视图变化图', 420);
+  setImg(['math9b_lw26_q4'], 'assets/exams/math9b-lw-mock1-2026/q4.png', '第4题图：平行线AB、CD与角平分线FG求角度', 300);
+  setImg(['math9b_lw26_q9'], 'assets/exams/math9b-lw-mock1-2026/q9.png', '第9题图：矩形ABCD对角线垂直平分线MN构菱形尺规作图', 320);
+  setImg(['math9b_lw26_q13'], 'assets/exams/math9b-lw-mock1-2026/q13.png', '第13题图：甲乙两人行程距离s与时间t一次函数图象', 320);
+  setImg(['math9b_lw26_q14'], 'assets/exams/math9b-lw-mock1-2026/q14.png', '第14题图：圆O沿弦AB折叠经过圆心O阴影面积图', 280);
+  setImg(['math9b_lw26_q15'], 'assets/exams/math9b-lw-mock1-2026/q15.png', '第15题图：正方形纸片ABCD沿BE翻折求GH长', 320);
+  setImg(['math9b_lw26_q18'], 'assets/exams/math9b-lw-mock1-2026/q18.png', '第18题图：平行四边形ABCD全等证明图', 340);
+  setImg(['math9b_lw26_q19'], 'assets/exams/math9b-lw-mock1-2026/q19.png', '第19题图1与图2：摩天轮实景与解直角三角形测量示意图', 520);
+  setImg(['math9b_lw26_q20'], 'assets/exams/math9b-lw-mock1-2026/q20.png', '第20题图：等腰三角形ABC与以AB为直径圆O切线DE证明图', 360);
+  setImg(['math9b_lw26_q21'], 'assets/exams/math9b-lw-mock1-2026/q21.png', '第21题：学生体育锻炼时长等级人数统计表与扇形统计图', 560);
+  setImg(['math9b_lw26_q23'], 'assets/exams/math9b-lw-mock1-2026/q23.png', '第23题图与备用图：一次函数与反比例函数矩形综合图', 520);
+  setImg(['math9b_lw26_q24'], 'assets/exams/math9b-lw-mock1-2026/q24.png', '第24题图1与图2：二次函数直线平移与三角形面积比最值图', 520);
+  setImg(['math9b_lw26_q25'], 'assets/exams/math9b-lw-mock1-2026/q25.png', '第25题图1、图2与图3：直角三角形旋转相似几何压轴图', 580);
+
+  // 2026.04 济南市历下区九年级一模数学真题 (1:1 超清无水印原卷配图 17/17)
+  setImg(['math9-lx1-q2'], 'assets/exams/math9-lx-ym1-2026/q2.png', '第2题图：小立方块组合几何体及四选项俯视图', 480);
+  setImg(['math9-lx1-q4'], 'assets/exams/math9-lx-ym1-2026/q4.png', '第4题图：轴对称与中心对称四选项图形', 480);
+  setImg(['math9-lx1-q6'], 'assets/exams/math9-lx-ym1-2026/q6.png', '第6题图：实数a、b在数轴上的对应点位置', 320);
+  setImg(['math9-lx1-q7'], 'assets/exams/math9-lx-ym1-2026/q7.png', '第7题图：格点网格中点A、B、C、D、E与△ABC', 340);
+  setImg(['math9-lx1-q9'], 'assets/exams/math9-lx-ym1-2026/q9.png', '第9题图：△ABC角平分线与垂直平分线尺规作图', 340);
+  setImg(['math9-lx1-q10'], 'assets/exams/math9-lx-ym1-2026/q10.png', '第10题图1与图2：中线三角形平移重叠面积函数图象', 480);
+  setImg(['math9-lx1-q12'], 'assets/exams/math9-lx-ym1-2026/q12.png', '第12题图：九宫格方砖阴影区域几何概率图', 240);
+  setImg(['math9-lx1-q13'], 'assets/exams/math9-lx-ym1-2026/q13.png', '第13题图：正六边形ABCDEF与平行四边形CDGH', 280);
+  setImg(['math9-lx1-q14'], 'assets/exams/math9-lx-ym1-2026/q14.png', '第14题图：小云与小涛相向而行距离时间函数图象', 320);
+  setImg(['math9-lx1-q15'], 'assets/exams/math9-lx-ym1-2026/q15.png', '第15题图：正方形纸片ABCD两次折叠求HK长', 300);
+  setImg(['math9-lx1-q18'], 'assets/exams/math9-lx-ym1-2026/q18.png', '第18题图：菱形ABCD对角线全等角证明图', 320);
+  setImg(['math9-lx1-q19'], 'assets/exams/math9-lx-ym1-2026/q19.png', '第19题图：四边形ABCD平行线距离与解直角三角形图', 360);
+  setImg(['math9-lx1-q20'], 'assets/exams/math9-lx-ym1-2026/q20.png', '第20题图：以AB为直径的圆O切线AC与弧AD中点E图', 340);
+  setImg(['math9-lx1-q21'], 'assets/exams/math9-lx-ym1-2026/q21.png', '第21题图：青年人才发展需求调查问卷、条形与扇形统计图', 580);
+  setImg(['math9-lx1-q23'], 'assets/exams/math9-lx-ym1-2026/q23.png', '第23题图1与图2：一次函数与反比例函数综合图', 540);
+  setImg(['math9-lx1-q24'], 'assets/exams/math9-lx-ym1-2026/q24.png', '第24题图1与图2：抛物线沿直线AC平移面积与等角压轴图', 560);
+  setImg(['math9-lx1-q25'], 'assets/exams/math9-lx-ym1-2026/q25.png', '第25题图1、图2与图3：矩形与直角三角形旋转手拉手瓜豆压轴图', 580);
+
+  // 2026.06 济南市中考数学官方真题 (1:1 超清原卷配图 22/22)
+  setImg(['math-zk26-q2'], 'assets/exams/math9-zk26/q2.png', '第2题图：数控车床制造高精度旋转零件立体图', 220);
+  setImg(['math-zk26-q2-a'], 'assets/exams/math9-zk26/q2_a.png', '第2题选项A：斜视弧线轮廓图', 150);
+  setImg(['math-zk26-q2-b'], 'assets/exams/math9-zk26/q2_b.png', '第2题选项B：主视图（等腰三角形+宽矩形+细矩形）', 150);
+  setImg(['math-zk26-q2-c'], 'assets/exams/math9-zk26/q2_c.png', '第2题选项C：实线双同心圆俯视图', 150);
+  setImg(['math-zk26-q2-d'], 'assets/exams/math9-zk26/q2_d.png', '第2题选项D：虚线双同心圆俯视图', 150);
+  setImg(['math-zk26-q4-a'], 'assets/exams/math9-zk26/q4_a.png', '第4题选项A：拱门地铁标志', 140);
+  setImg(['math-zk26-q4-b'], 'assets/exams/math9-zk26/q4_b.png', '第4题选项B：开口圆环地铁标志', 140);
+  setImg(['math-zk26-q4-c'], 'assets/exams/math9-zk26/q4_c.png', '第4题选项C：波浪分割圆形地铁标志', 140);
+  setImg(['math-zk26-q4-d'], 'assets/exams/math9-zk26/q4_d.png', '第4题选项D：双曲弧交叉圆形地铁标志', 140);
+  setImg(['math-zk26-q9'], 'assets/exams/math9-zk26/q9.png', '第9题图：坐标系中直线与△PAB动点平方和最值图', 340);
+  setImg(['math-zk26-q10'], 'assets/exams/math9-zk26/q10.png', '第10题图：半圆直径AB与射影尺规作弧综合图', 360);
+  setImg(['math-zk26-q12'], 'assets/exams/math9-zk26/q12.png', '第12题图：3×4黑白交替方砖地板几何概型图', 280);
+  setImg(['math-zk26-q13'], 'assets/exams/math9-zk26/q13.png', '第13题图：30°菱形ABCD与弧BD阴影面积图', 360);
+  setImg(['math-zk26-q14'], 'assets/exams/math9-zk26/q14.png', '第14题图：七、八年级徒步黄河距离时间折线图', 340);
+  setImg(['math-zk26-q15'], 'assets/exams/math9-zk26/q15.png', '第15题图：60°平行四边形纸片折叠压轴图', 360);
+  setImg(['math-zk26-q18'], 'assets/exams/math9-zk26/q18.png', '第18题图：平行四边形ABCD对角线BD全等证明图', 340);
+  setImg(['math-zk26-q19'], 'assets/exams/math9-zk26/q19.png', '第19题图1与图2：坐位体前屈甲乙同学动作图、示意图与条件表', 600);
+  setImg(['math-zk26-q20'], 'assets/exams/math9-zk26/q20.png', '第20题图：圆O直径AB与切线l垂直综合图', 340);
+  setImg(['math-zk26-q21'], 'assets/exams/math9-zk26/q21.png', '第21题图：济南特色文化测评成绩频数直方图与扇形统计图', 600);
+  setImg(['math-zk26-q23'], 'assets/exams/math9-zk26/q23.png', '第23题图1与图2：矩形OABC与反比例函数一线三垂直综合图', 580);
+  setImg(['math-zk26-q24'], 'assets/exams/math9-zk26/q24.png', '第24题图与备用图：二次函数平行四边形面积最值与定弦定角图', 580);
+  setImg(['math-zk26-q25'], 'assets/exams/math9-zk26/q25.png', '第25题图1、图2与图3：矩形中点垂线相似与瓜豆将军饮马压轴图', 600);
+
+  // 2026.11 济南市高新区八年级期中物理真题 (1:1 超清原卷配图 21/21，补齐第14/19/25/26/29题5幅遗漏配图)
+  setImg(['phy8-gx-q2'], 'assets/exams/phy8-gx-mid-2026/q2.png', '第2题图：超声波驱狗器工作情景实拍图', 240);
+  setImg(['phy8-gx-q5'], 'assets/exams/phy8-gx-mid-2026/q5.png', '第5题图：墙上手影、筷子弯折、水面倒影与日晷计时四图', 560);
+  setImg(['phy8-gx-q6'], 'assets/exams/phy8-gx-mid-2026/q6.png', '第6题图：测量小车斜面平均速度实验装置图', 340);
+  setImg(['phy8-gx-q7'], 'assets/exams/phy8-gx-mid-2026/q7.png', '第7题图：木蛤蟆拟音玩具实拍图', 220);
+  setImg(['phy8-gx-q8'], 'assets/exams/phy8-gx-mid-2026/q8.png', '第8题图：男生女生观察平面镜前铅笔像视角示意图', 280);
+  setImg(['phy8-gx-q11'], 'assets/exams/phy8-gx-mid-2026/q11.png', '第11题图：甲乙两炷香燃烧剩余长度对比图', 280);
+  setImg(['phy8-gx-q14'], 'assets/exams/phy8-gx-mid-2026/q14.png', '第14题图：智能手环运动距离、用时、步数与配速信息表', 340);
+  setImg(['phy8-gx-q15'], 'assets/exams/phy8-gx-mid-2026/q15.png', '第15题图：甲乙丙丁四个声学课本实验图', 560);
+  setImg(['phy8-gx-q16'], 'assets/exams/phy8-gx-mid-2026/q16.png', '第16题图甲与图乙：手机防窥膜超细百叶窗结构与可视范围图', 520);
+  setImg(['phy8-gx-q18'], 'assets/exams/phy8-gx-mid-2026/q18.png', '第18题图：甲乙丙丁四个实验优化改进示意图', 560);
+  setImg(['phy8-gx-q19'], 'assets/exams/phy8-gx-mid-2026/q19.png', '第19题图：音乐公路路面凹槽实景图', 280);
+  setImg(['phy8-gx-q20'], 'assets/exams/phy8-gx-mid-2026/q20.png', '第20题图甲与图乙：后视镜观察后方a、b、c三车情景图', 480);
+  setImg(['phy8-gx-q21'], 'assets/exams/phy8-gx-mid-2026/q21.png', '第21题图：借助平面镜检测视力水平距离示意图', 320);
+  setImg(['phy8-gx-q22'], 'assets/exams/phy8-gx-mid-2026/q22.png', '第22题图：甲乙两球a、b间频闪照片与刻度尺读数图', 480);
+  setImg(['phy8-gx-q23'], 'assets/exams/phy8-gx-mid-2026/q23.png', '第23题图：物体AB与竖直平面镜成像作图原图', 220);
+  setImg(['phy8-gx-q24'], 'assets/exams/phy8-gx-mid-2026/q24.png', '第24题图：光从水中斜射入空气折射作图原图', 300);
+  setImg(['phy8-gx-q25'], 'assets/exams/phy8-gx-mid-2026/q25.png', '第25题图：D608列车青岛至济南时刻表与里程表', 560);
+  setImg(['phy8-gx-q26'], 'assets/exams/phy8-gx-mid-2026/q26.png', '第26题图：我国自主研制歼-35中型多用途舰载战机图', 280);
+  setImg(['phy8-gx-q27'], 'assets/exams/phy8-gx-mid-2026/q27.png', '第27题图：竖直玻璃管内气泡每隔2s上升位置与刻度尺记录图', 220);
+  setImg(['phy8-gx-q28'], 'assets/exams/phy8-gx-mid-2026/q28.png', '第28题图甲乙丙：探究光反射规律与液面微变监视器示意图', 580);
+  setImg(['phy8-gx-q29'], 'assets/exams/phy8-gx-mid-2026/q29.png', '第29题图：点燃蜡烛A与玻璃板成像重影实验实拍图', 340);
+
+  // 2026.05 济南市历下区九年级三模物理真题 (1:1 超清原卷配图 21/21，补齐第12/17/23/25/26/27题6幅遗漏配图)
+  setImg(['phy9-lx3-q3'], 'assets/exams/phy9-lx-ym3-2026/q3.png', '第3题图：乒乓球、羽毛球、排球、铅球与《知识图谱》质量对比图', 560);
+  setImg(['phy9-lx3-q6'], 'assets/exams/phy9-lx-ym3-2026/q6.png', '第6题图：密封盒子浓盐酸挥发与紫色石蕊纸花扩散图', 240);
+  setImg(['phy9-lx3-q8'], 'assets/exams/phy9-lx-ym3-2026/q8.png', '第8题图：刷身份证进站情景与A/B/C/D四个电磁实验图', 580);
+  setImg(['phy9-lx3-q9'], 'assets/exams/phy9-lx-ym3-2026/q9.png', '第9题图：部分家庭电路简化图（含进户线a、b与插座开关灯）', 540);
+  setImg(['phy9-lx3-q10'], 'assets/exams/phy9-lx-ym3-2026/q10.png', '第10题图：弹簧测力计水中与待测液体双浸没测密度图', 220);
+  setImg(['phy9-lx3-q12'], 'assets/exams/phy9-lx-ym3-2026/q12.png', '第12题图：济南智造“行者泰山”人形机器人半马实景图', 260);
+  setImg(['phy9-lx3-q13'], 'assets/exams/phy9-lx-ym3-2026/q13.png', '第13题图：甲乙丙丁四个初中物理经典实验装置图', 560);
+  setImg(['phy9-lx3-q14'], 'assets/exams/phy9-lx-ym3-2026/q14.png', '第14题图(a)与(b)：粗细柱形容器互换甲乙液体压强变化图', 380);
+  setImg(['phy9-lx3-q15'], 'assets/exams/phy9-lx-ym3-2026/q15.png', '第15题图甲与图乙：压力传感报警串联电路与R₂-F关系图象', 380);
+  setImg(['phy9-lx3-q17'], 'assets/exams/phy9-lx-ym3-2026/q17.png', '第17题图：手机低电压高电流闪充实景图', 220);
+  setImg(['phy9-lx3-q18'], 'assets/exams/phy9-lx-ym3-2026/q18.png', '第18题图：内能知识复习思维导图完整原图', 580);
+  setImg(['phy9-lx3-q19'], 'assets/exams/phy9-lx-ym3-2026/q19.png', '第19题图：A、B两个倒置塑料瓶与插吸管出水对比图', 220);
+  setImg(['phy9-lx3-q20'], 'assets/exams/phy9-lx-ym3-2026/q20.png', '第20题图：泉城广场音乐喷泉水下射灯光学作图原图', 280);
+  setImg(['phy9-lx3-q23'], 'assets/exams/phy9-lx-ym3-2026/q23.png', '第23题图：我国自主研制AC332“吉祥鸟”高原直升机实景图', 280);
+  setImg(['phy9-lx3-q24'], 'assets/exams/phy9-lx-ym3-2026/q24.png', '第24题图甲与图乙：三档多功能电煮锅实物与简化电路图', 360);
+  setImg(['phy9-lx3-q25-1'], 'assets/exams/phy9-lx-ym3-2026/q25_1.png', '第25题图甲乙丙及A/B/C：通电螺线管外部磁场与三类磁体铁屑对比图', 580);
+  setImg(['phy9-lx3-q25-2'], 'assets/exams/phy9-lx-ym3-2026/q25_2.png', '第25题图丁与图戊：安培地球环形电流假说与通电直导线小磁针图', 560);
+  setImg(['phy9-lx3-q26-1'], 'assets/exams/phy9-lx-ym3-2026/q26_1.png', '第26题图甲乙及数据表：伏安法测小灯泡电阻实物图、电流表与实验记录表', 560);
+  setImg(['phy9-lx3-q26-2'], 'assets/exams/phy9-lx-ym3-2026/q26_2.png', '第26题图丙：小灯泡U-I变化曲线图', 320);
+  setImg(['phy9-lx3-q27-1'], 'assets/exams/phy9-lx-ym3-2026/q27_1.png', '第27题图甲乙丙丁戊：浮力大小影响因素五步实验与9等分物块图', 580);
+  setImg(['phy9-lx3-q27-2'], 'assets/exams/phy9-lx-ym3-2026/q27_2.png', '第27题(4)图A/B/C/D：阴影表示排开液体体积V排四选项对比图', 560);
+
+  // 2026.11 济南市章丘区九年级上期中物理试题 (1:1 超清原卷配图 22/22，补齐第11/14题2幅遗漏配图)
+  setImg(['phy9-zq-q2'], 'assets/exams/phy9-zq-mid-2026/q2.png', '第2题图：空气净化器电离区与集尘器工作原理图', 480);
+  setImg(['phy9-zq-q3'], 'assets/exams/phy9-zq-mid-2026/q3.png', '第3题图：明水古城打铁花实景图', 300);
+  setImg(['phy9-zq-q4'], 'assets/exams/phy9-zq-mid-2026/q4.png', '第4题图甲乙丙：电热水器防电墙螺旋通道结构与防电示意图', 540);
+  setImg(['phy9-zq-q7'], 'assets/exams/phy9-zq-mid-2026/q7.png', '第7题图：R与L并联含电流表A₁、A₂与电压表V动态电路图', 280);
+  setImg(['phy9-zq-q8'], 'assets/exams/phy9-zq-mid-2026/q8.png', '第8题图：文物展示台报警器实景图与A/B/C/D电路设计选项图', 580);
+  setImg(['phy9-zq-q9'], 'assets/exams/phy9-zq-mid-2026/q9.png', '第9题图甲与图乙：家用天然气泄漏检测仪与内部电路图', 360);
+  setImg(['phy9-zq-q10'], 'assets/exams/phy9-zq-mid-2026/q10.png', '第10题图甲与图乙：串联电路与R₁、R₂的U-I关系图像', 480);
+  setImg(['phy9-zq-q11'], 'assets/exams/phy9-zq-mid-2026/q11.png', '第11题图：氢燃料电池汽车实景图', 300);
+  setImg(['phy9-zq-q12'], 'assets/exams/phy9-zq-mid-2026/q12.png', '第12题图：含a、b、c三只电表的R₁、R₂电路图', 260);
+  setImg(['phy9-zq-q13'], 'assets/exams/phy9-zq-mid-2026/q13.png', '第13题图：验电器、电阻探究电路、滑动变阻器铭牌与伏安法四图', 560);
+  setImg(['phy9-zq-q14'], 'assets/exams/phy9-zq-mid-2026/q14.png', '第14题图：加油站静电释放器实景图', 260);
+  setImg(['phy9-zq-q15'], 'assets/exams/phy9-zq-mid-2026/q15.png', '第15题图：R₁与滑动变阻器R₂串联安全取值范围电路图', 280);
+  setImg(['phy9-zq-q16'], 'assets/exams/phy9-zq-mid-2026/q16.png', '第16题图：自制笔杆锡纸球静电消除器示意图', 260);
+  setImg(['phy9-zq-q17'], 'assets/exams/phy9-zq-mid-2026/q17.png', '第17题图：加湿器雾量调节旋钮外部与内部结构图', 360);
+  setImg(['phy9-zq-q18'], 'assets/exams/phy9-zq-mid-2026/q18.png', '第18题图：防倾斜报警重力开关电路原理图', 260);
+  setImg(['phy9-zq-q19'], 'assets/exams/phy9-zq-mid-2026/q19.png', '第19题图：4月底电能表示数（0112.5 kW·h）表盘图', 240);
+  setImg(['phy9-zq-q20'], 'assets/exams/phy9-zq-mid-2026/q20.png', '第20题图：切割机双手安全电路设计电源框图', 240);
+  setImg(['phy9-zq-q21'], 'assets/exams/phy9-zq-mid-2026/q21.png', '第21题图：楼道声光控灯与三孔插座家庭电路连线原图', 400);
+  setImg(['phy9-zq-q24'], 'assets/exams/phy9-zq-mid-2026/q24.png', '第24题图甲乙与表：空气质量监测仪电路、R-A曲线与等级表', 580);
+  setImg(['phy9-zq-q25'], 'assets/exams/phy9-zq-mid-2026/q25.png', '第25题图甲与图乙：探究水与食用油吸热本领装置及温度-时间图像', 540);
+  setImg(['phy9-zq-q26'], 'assets/exams/phy9-zq-mid-2026/q26.png', '第26题图甲与表：探究电流与电压电阻关系实物电路及实验数据表', 540);
+  setImg(['phy9-zq-q27'], 'assets/exams/phy9-zq-mid-2026/q27.png', '第27题图甲乙丙：测小灯泡电阻电路、I-U图像与测Rₓ电路图', 580);
+
+  // 2026.06 济南市天桥区八年级下期末物理真题 (1:1 超清原卷配图 20/20，补全第24题丁图数据表与第26题图一/图二/数据表)
+  setImg(['phy8b_tq26_q3'], 'assets/exams/phy8b-tq-fin-2026/q3.png', '第3题图：小明拿起并抛出实心球四个过程示意图', 560);
+  setImg(['phy8b_tq26_q4'], 'assets/exams/phy8b-tq-fin-2026/q4.png', '第4题图：筷子、托盘天平、钓鱼竿、钳子四种杠杆工具图', 560);
+  setImg(['phy8b_tq26_q5'], 'assets/exams/phy8b-tq-fin-2026/q5.png', '第5题图：用吸管吸饮料示意图', 180);
+  setImg(['phy8b_tq26_q6'], 'assets/exams/phy8b-tq-fin-2026/q6.png', '第6题图：甲乙丙探究影响动能大小的因素斜面实验图', 320);
+  setImg(['phy8b_tq26_q7'], 'assets/exams/phy8b-tq-fin-2026/q7.png', '第7题图：古代护城河吊桥匀速拉起结构简图', 360);
+  setImg(['phy8b_tq26_q8'], 'assets/exams/phy8b-tq-fin-2026/q8.png', '第8题图：甲乙两种滑轮方式提升货物示意图', 460);
+  setImg(['phy8b_tq26_q9'], 'assets/exams/phy8b-tq-fin-2026/q9.png', '第9题图：自由式滑雪U型场地比赛实景图', 300);
+  setImg(['phy8b_tq26_q10'], 'assets/exams/phy8b-tq-fin-2026/q10.png', '第10题图：升降台溢水杯与双弹簧测力计A、B验证阿基米德原理装置图', 340);
+  setImg(['phy8b_tq26_q13'], 'assets/exams/phy8b-tq-fin-2026/q13.png', '第13题图：甲清水沉底与乙盐水漂浮土豆对比图', 280);
+  setImg(['phy8b_tq26_q14'], 'assets/exams/phy8b-tq-fin-2026/q14.png', '第14题图：甲密度计、乙压铅笔、丙吹乒乓球、丁孔明灯四情景图', 560);
+  setImg(['phy8b_tq26_q15'], 'assets/exams/phy8b-tq-fin-2026/q15.png', '第15题图：鱼缸电动过滤增氧泵内部结构原理图', 320);
+  setImg(['phy8b_tq26_q16'], 'assets/exams/phy8b-tq-fin-2026/q16.png', '第16题图：绕过甲树拉绳扶正树木滑轮模型图', 360);
+  setImg(['phy8b_tq26_q17'], 'assets/exams/phy8b-tq-fin-2026/q17.png', '第17题图：玻璃杯中冲泡茶叶浮沉示意图', 200);
+  setImg(['phy8b_tq26_q19'], 'assets/exams/phy8b-tq-fin-2026/q19.png', '第19题图：牲畜自动饮水装置蓄水槽与饮水槽结构图', 320);
+  setImg(['phy8b_tq26_q20'], 'assets/exams/phy8b-tq-fin-2026/q20.png', '第20题图：悬浮在水中的潜水艇模型浮力作图原图', 300);
+  setImg(['phy8b_tq26_q21'], 'assets/exams/phy8b-tq-fin-2026/q21.png', '第21题图：智能无人配送车实景图', 260);
+  setImg(['phy8b_tq26_q23'], 'assets/exams/phy8b-tq-fin-2026/q23.png', '第23题图：我国自主研发055型万吨导弹驱逐舰实景图', 280);
+  setImg(['phy8b_tq26_q24'], 'assets/exams/phy8b-tq-fin-2026/q24.png', '第24题图甲乙丙丁及实验数据表：探究杠杆平衡条件与简易杆秤', 580);
+  setImg(['phy8b_tq26_q25'], 'assets/exams/phy8b-tq-fin-2026/q25.png', '第25题图：A至E五步实验探究影响浮力大小的因素图', 520);
+  setImg(['phy8b_tq26_q26', 'phy8b_tq26_q26_2'], 'assets/exams/phy8b-tq-fin-2026/q26.png', '第26题图一(A-D)、图二(E-F)及实验数据表：探究液体压强与U形管测密度', 580);
+
+  // 2026.06 济南市中考物理官方真题 (1:1 全彩超清原卷配图 18/18，完整收录图甲/乙/丙/丁及全部数据表)
+  setImg(['phy-zk26-q1'], 'assets/exams/phy9-zk26/q1.png', '第1题图：乘客乘坐观光电梯匀速上升实景图', 320);
+  setImg(['phy-zk26-q4'], 'assets/exams/phy9-zk26/q4.png', '第4题图：长征七号运载火箭高空水蒸气凝华“太空水母”实景图', 320);
+  setImg(['phy-zk26-q7'], 'assets/exams/phy9-zk26/q7.png', '第7题图：透过凸透镜眼镜片观察放大书本文字实景图', 300);
+  setImg(['phy-zk26-q8'], 'assets/exams/phy9-zk26/q8.png', '第8题图：电动机竖直匀速提升重物示意图', 260);
+  setImg(['phy-zk26-q9'], 'assets/exams/phy9-zk26/q9.png', '第9题图：弹射装置弹出小球沿粗糙轨道滑行至P点示意图', 420);
+  setImg(['phy-zk26-q14'], 'assets/exams/phy9-zk26/q14.png', '第14题图：蜡烛加热玻璃瓶喷出蒸汽推进玩具船示意图', 320);
+  setImg(['phy-zk26-q15'], 'assets/exams/phy9-zk26/q15.png', '第15题图甲与图乙：两物块缓慢浸入两种液体F-h关系图像', 440);
+  setImg(['phy-zk26-q18'], 'assets/exams/phy9-zk26/q18.png', '第18题图：瘪了的乒乓球放入热水恢复原状示意图', 260);
+  setImg(['phy-zk26-q19'], 'assets/exams/phy9-zk26/q19.png', '第19题图：通电螺线管a、b端绕线与右侧小磁针指向图', 400);
+  setImg(['phy-zk26-q20'], 'assets/exams/phy9-zk26/q20.png', '第20题图：弹簧测力计水平匀速拉动木块重力作图原图', 460);
+  setImg(['phy-zk26-q21'], 'assets/exams/phy9-zk26/q21.png', '第21题图：分体式电热水壶实物图与内部简化电路虚线框', 520);
+  setImg(['phy-zk26-q23'], 'assets/exams/phy9-zk26/q23.png', '第23题图：智能水下机器人作业实景图', 240);
+  setImg(['phy-zk26-q24'], 'assets/exams/phy9-zk26/q24.png', '第24题图甲与图乙：“握力计”并联电路图与压敏电阻Rp-F图像', 560);
+  setImg(['phy-zk26-q25'], 'assets/exams/phy9-zk26/q25.png', '第25题图甲乙及数据表：探究电流与电阻关系实物图、电流表及数据表', 560);
+  setImg(['phy-zk26-q26'], 'assets/exams/phy9-zk26/q26.png', '第26题图及数据表：探究光的反射定律实验装置与l1、l2五组数据', 560);
+  setImg(['phy-zk26-q26-4'], 'assets/exams/phy9-zk26/q26_4.png', '第26题(4)图A/B/C：平面镜N放置方式正视图对比', 580);
+  setImg(['phy-zk26-q27'], 'assets/exams/phy9-zk26/q27_1.png', '第27题图甲及6组数据表：探究杠杆平衡条件实验装置与记录表', 560);
+  setImg(['phy-zk26-q27-2'], 'assets/exams/phy9-zk26/q27_2.png', '第27题图乙丙丁：两种简易杆秤设计方案与原刻度/质量刻度对比图', 580);
+
+  // 2026.06 济南市历城区八年级下期末物理真题 (1:1 超清原卷配图 23/23，补全第25题丙图与全部数据表)
+  setImg(['phy8b_lc26_q1'], 'assets/exams/phy8b-lc-fin-2026/q1.png', '第1题图：钱学森、南仁东、黄旭华、邓稼先四位科学家画像', 560);
+  setImg(['phy8b_lc26_q3'], 'assets/exams/phy8b-lc-fin-2026/q3.png', '第3题图：高压密闭钢瓶外壁渗出油滴示意图', 200);
+  setImg(['phy8b_lc26_q4'], 'assets/exams/phy8b-lc-fin-2026/q4.png', '第4题图：天气预报瓶、自制气压计、U形管压强计与连通器水管图', 560);
+  setImg(['phy8b_lc26_q5'], 'assets/exams/phy8b-lc-fin-2026/q5.png', '第5题图甲乙丙丁：足球比赛四种情境对比图', 560);
+  setImg(['phy8b_lc26_q6'], 'assets/exams/phy8b-lc-fin-2026/q6.png', '第6题图甲与图乙：科技馆“最速降线”直轨道与弧形轨道示意图', 480);
+  setImg(['phy8b_lc26_q8'], 'assets/exams/phy8b-lc-fin-2026/q8.png', '第8题图：小朋友沿滑梯匀速滑下实景图', 220);
+  setImg(['phy8b_lc26_q9'], 'assets/exams/phy8b-lc-fin-2026/q9.png', '第9题图甲与图乙：济南黄河大桥新桥实景与斜拉桥塔杠杆示意图', 480);
+  setImg(['phy8b_lc26_q10'], 'assets/exams/phy8b-lc-fin-2026/q10.png', '第10题图A-D与表：盐水淡水甲乙两球状态选项及重力排水表', 580);
+  setImg(['phy8b_lc26_q13'], 'assets/exams/phy8b-lc-fin-2026/q13.png', '第13题图甲乙丙丁：运梁车、CR450高铁、核潜艇、运油-20四图', 560);
+  setImg(['phy8b_lc26_q14'], 'assets/exams/phy8b-lc-fin-2026/q14.png', '第14题图甲乙丙丁：浮力、溢水杯、U形管压强计与动能斜面四实验图', 560);
+  setImg(['phy8b_lc26_q15'], 'assets/exams/phy8b-lc-fin-2026/q15.png', '第15题图：杠杆与动滑轮竖直匀速提升重物对比图', 420);
+  setImg(['phy8b_lc26_q16'], 'assets/exams/phy8b-lc-fin-2026/q16.png', '第16题图：电动智能防护口罩涡轮风机与四层过滤结构图', 440);
+  setImg(['phy8b_lc26_q17'], 'assets/exams/phy8b-lc-fin-2026/q17.png', '第17题图甲与图乙：曹冲称象船身水位标记对比示意图', 480);
+  setImg(['phy8b_lc26_q18'], 'assets/exams/phy8b-lc-fin-2026/q18.png', '第18题图A与B：原子“枣糕模型”与核式结构模型对比图', 360);
+  setImg(['phy8b_lc26_q19'], 'assets/exams/phy8b-lc-fin-2026/q19.png', '第19题图：跳水运动员压弯跳板起跳示意图', 260);
+  setImg(['phy8b_lc26_q20'], 'assets/exams/phy8b-lc-fin-2026/q20.png', '第20题图：沉在倾斜水杯底部的石块浮力作图原图', 260);
+  setImg(['phy8b_lc26_q21'], 'assets/exams/phy8b-lc-fin-2026/q21.png', '第21题图：静止杠杆OAB求动力F₁力臂l₁作图原图', 260);
+  setImg(['phy8b_lc26_q22'], 'assets/exams/phy8b-lc-fin-2026/q22.png', '第22题图：水杯中A点距水面7cm、距杯底3cm深度标注图', 180);
+  setImg(['phy8b_lc26_q23'], 'assets/exams/phy8b-lc-fin-2026/q23.png', '第23题图：我国ZBD-05两栖步兵战车实景图', 340);
+  setImg(['phy8b_lc26_q24'], 'assets/exams/phy8b-lc-fin-2026/q24.png', '第24题图：物理老师用槽钢与吊车称量大象质量示意图', 480);
+  setImg(['phy8b_lc26_q25'], 'assets/exams/phy8b-lc-fin-2026/q25.png', '第25题图甲乙丙及数据表：探究杠杆平衡条件与托盘天平图', 580);
+  setImg(['phy8b_lc26_q26'], 'assets/exams/phy8b-lc-fin-2026/q26.png', '第26题表与图：探究重力势能大小数据表及三次白纸圆斑对比图', 580);
+  setImg(['phy8b_lc26_q27'], 'assets/exams/phy8b-lc-fin-2026/q27.png', '第27题图与表：双刻度尺测量滑轮组机械效率装置及实验数据表', 580);
+
+  // 2026.11 济南市历城区九年级上期中物理真题 (1:1 超清原卷配图 22/22，补全第21题铭牌表及25/26题数据表)
+  setImg(['phy9-lc-q4'], 'assets/exams/phy9-lc-mid-2026/q4.png', '第4题图甲与图乙：压缩注射器温度传感器装置与温度-时间曲线', 540);
+  setImg(['phy9-lc-q5'], 'assets/exams/phy9-lc-mid-2026/q5.png', '第5题图：卫生间风暖浴霸实景图', 220);
+  setImg(['phy9-lc-q6'], 'assets/exams/phy9-lc-mid-2026/q6.png', '第6题图：两灯L₁、L₂串联与电压表V₁、V₂电路图', 260);
+  setImg(['phy9-lc-q7'], 'assets/exams/phy9-lc-mid-2026/q7.png', '第7题图：手握金属螺纹与食指触点点亮应急灯实景图', 200);
+  setImg(['phy9-lc-q8'], 'assets/exams/phy9-lc-mid-2026/q8.png', '第8题图：①②③④四根不同长度直径型号铅笔芯对比图', 560);
+  setImg(['phy9-lc-q9'], 'assets/exams/phy9-lc-mid-2026/q9.png', '第9题图：灯泡L₂接线柱A、B待接入C-H并联实物电路图', 240);
+  setImg(['phy9-lc-q10'], 'assets/exams/phy9-lc-mid-2026/q10.png', '第10题图：电学盲盒盒外开关与两灯泡示意图', 320);
+  setImg(['phy9-lc-q11'], 'assets/exams/phy9-lc-mid-2026/q11.png', '第11题图：油锅炸制传统糖糕实景图', 240);
+  setImg(['phy9-lc-q12'], 'assets/exams/phy9-lc-mid-2026/q12.png', '第12题图：雷电云层与避雷针尖端放电实景图', 180);
+  setImg(['phy9-lc-q13'], 'assets/exams/phy9-lc-mid-2026/q13.png', '第13题图：电子握力器原理电路图', 280);
+  setImg(['phy9-lc-q14'], 'assets/exams/phy9-lc-mid-2026/q14.png', '第14题图：两灯并联及电流表电压表实物电路图', 280);
+  setImg(['phy9-lc-q15'], 'assets/exams/phy9-lc-mid-2026/q15.png', '第15题图甲乙丙丁：晶体熔化、水沸腾、比热容及I-U四幅实验图像', 580);
+  setImg(['phy9-lc-q18'], 'assets/exams/phy9-lc-mid-2026/q18.png', '第18题图：敦煌100兆瓦熔盐塔式光热电站定日镜阵列图', 260);
+  setImg(['phy9-lc-q19'], 'assets/exams/phy9-lc-mid-2026/q19.png', '第19题图：电子屏“拼”字“并”未发光而“扌”发光标语图', 220);
+  setImg(['phy9-lc-q20'], 'assets/exams/phy9-lc-mid-2026/q20.png', '第20题图：可充电颈部按摩仪及电路图作图虚线框', 420);
+  setImg(['phy9-lc-q21'], 'assets/exams/phy9-lc-mid-2026/q21.png', '第21题表：JSQ24—A天然气热水器铭牌参数表', 440);
+  setImg(['phy9-lc-q22'], 'assets/exams/phy9-lc-mid-2026/q22.png', '第22题图甲与图乙：噪声监测电路图与声敏电阻R-dB特性曲线', 520);
+  setImg(['phy9-lc-q23'], 'assets/exams/phy9-lc-mid-2026/q23.png', '第23题图：R₁、R₂并联与开关S₁、S₂电路图', 260);
+  setImg(['phy9-lc-q24'], 'assets/exams/phy9-lc-mid-2026/q24.png', '第24题图甲乙丙丁戊：探究水沸腾特点装置、温度计、气泡、图像与水浴实验', 580);
+  setImg(['phy9-lc-q25'], 'assets/exams/phy9-lc-mid-2026/q25.png', '第25题图甲乙丙及数据表：探究并联电路电流规律电路、表盘、实物图与三次测量表', 580);
+  setImg(['phy9-lc-q25-4'], 'assets/exams/phy9-lc-mid-2026/q25_4.png', '第25题(4)图：电流表局部接线a、b、c与0.3A表盘示数图', 320);
+  setImg(['phy9-lc-q26'], 'assets/exams/phy9-lc-mid-2026/q26.png', '第26题图甲乙丙及数据表：探究电流与电压定量关系实物图、电流表、坐标格与数据表', 580);
+
+  // 2026.11 济南市高新区九年级上期中物理真题 (1:1 超清原卷配图 28/28，补全第20/21/22题图及25/26/27题全部数据表)
+  setImg(['phy9-gx-q2'], 'assets/exams/phy9-gx-mid-2026/q2.png', '第2题图：济南乐山小区广场智能太阳能座椅实景图', 240);
+  setImg(['phy9-gx-q3'], 'assets/exams/phy9-gx-mid-2026/q3.png', '第3题图：液态空气储能电站用电低谷液化储存与高峰汽化发电流程图', 540);
+  setImg(['phy9-gx-q5'], 'assets/exams/phy9-gx-mid-2026/q5.png', '第5题图：抽油烟机排风扇M与照明灯并联接220V简化电路图', 280);
+  setImg(['phy9-gx-q6'], 'assets/exams/phy9-gx-mid-2026/q6.png', '第6题图：两灯L₁、L₂串联与电压表电流表实物连接图', 280);
+  setImg(['phy9-gx-q7'], 'assets/exams/phy9-gx-mid-2026/q7.png', '第7题表与图：镓铟锡合金无汞体温计物性表及产品实景图', 580);
+  setImg(['phy9-gx-q8'], 'assets/exams/phy9-gx-mid-2026/q8.png', '第8题图：两灯并联及电压表电流表故障分析电路图', 220);
+  setImg(['phy9-gx-q9'], 'assets/exams/phy9-gx-mid-2026/q9.png', '第9题图：调光台灯旋转电位器abc三接线柱及电源灯泡电路图', 240);
+  setImg(['phy9-gx-q10-a'], 'assets/exams/phy9-gx-mid-2026/q10_a.png', '第10题图A：进气门打开活塞向下运动的冲程示意图', 160);
+  setImg(['phy9-gx-q10-b'], 'assets/exams/phy9-gx-mid-2026/q10_b.png', '第10题图B：两气门关闭活塞向下运动的冲程示意图', 160);
+  setImg(['phy9-gx-q10-c'], 'assets/exams/phy9-gx-mid-2026/q10_c.png', '第10题图C：两气门关闭活塞向上运动的冲程示意图', 160);
+  setImg(['phy9-gx-q10-d'], 'assets/exams/phy9-gx-mid-2026/q10_d.png', '第10题图D：排气门打开活塞向上运动的冲程示意图', 160);
+  setImg(['phy9-gx-q13'], 'assets/exams/phy9-gx-mid-2026/q13.png', '第13题图甲乙丙丁：电动自行车充电插口、局部电路、钥匙开关与调速手柄', 580);
+  setImg(['phy9-gx-q14'], 'assets/exams/phy9-gx-mid-2026/q14.png', '第14题图甲乙丙丁：水与食用油加热、零下温度计、空气压缩引火仪与温度计触底', 580);
+  setImg(['phy9-gx-q15'], 'assets/exams/phy9-gx-mid-2026/q15.png', '第15题图甲乙丙丁：橡胶棒连验电器、玻璃棒相斥、防静电地毯与避雷针', 580);
+  setImg(['phy9-gx-q16'], 'assets/exams/phy9-gx-mid-2026/q16.png', '第16题图甲与图乙：道路热熔标线施工小车与成型交通标线实景图', 440);
+  setImg(['phy9-gx-q18'], 'assets/exams/phy9-gx-mid-2026/q18.png', '第18题图：电阻定义、单位、特点与影响因素知识结构图', 360);
+  setImg(['phy9-gx-q19'], 'assets/exams/phy9-gx-mid-2026/q19.png', '第19题图：指针指向3×1000r/min的汽车发动机转速表', 220);
+  setImg(['phy9-gx-q20'], 'assets/exams/phy9-gx-mid-2026/q20.png', '第20题图：商场电动扶梯220V电路设计虚线框', 360);
+  setImg(['phy9-gx-q21'], 'assets/exams/phy9-gx-mid-2026/q21.png', '第21题图：中国空间站太空烤箱实景图及电路设计虚线框', 540);
+  setImg(['phy9-gx-q22'], 'assets/exams/phy9-gx-mid-2026/q22.png', '第22题表：铝、铁/钢、铜、铅几种物质的比热容参考表', 420);
+  setImg(['phy9-gx-q23'], 'assets/exams/phy9-gx-mid-2026/q23.png', '第23题图甲与图乙：单刀双掷开关切换测压电路与电压表指针图', 480);
+  setImg(['phy9-gx-q25'], 'assets/exams/phy9-gx-mid-2026/q25_1.png', '第25题图甲乙丙：水沸腾温度计放大98℃、a/b/c/d升温曲线与A/B/C气泡对比', 560);
+  setImg(['phy9-gx-q25-4'], 'assets/exams/phy9-gx-mid-2026/q25_4.png', '第25题(4)表与图丁：酒精水煤油沸点表及水浴小试管A大容器B示意图', 480);
+  setImg(['phy9-gx-q26'], 'assets/exams/phy9-gx-mid-2026/q26.png', '第26题图甲乙及数据表：探究沙子和水吸热能力装置图与0-5min温度记录表', 560);
+  setImg(['phy9-gx-q27'], 'assets/exams/phy9-gx-mid-2026/q27_1.png', '第27题图甲与图乙：探究串联电路电压特点电路图与实物连线图', 560);
+  setImg(['phy9-gx-q27-t1'], 'assets/exams/phy9-gx-mid-2026/q27_t1.png', '第27题(2)数据表：第一次实验U_AB=7.5V错误数据记录表', 440);
+  setImg(['phy9-gx-q27-t2'], 'assets/exams/phy9-gx-mid-2026/q27_t2.png', '第27题(3)数据表：第二次与第三次实验电压记录表', 440);
+  setImg(['phy9-gx-q27-4'], 'assets/exams/phy9-gx-mid-2026/q27_4.png', '第27题图丙与图丁：双开关测L₁/L₂电压改进电路与未调零电压表盘', 540);
+
+  // 2026.11 济南市历下区九年级上期中物理真题 (1:1 超清原卷配图 27/27，补全第6/19/20/21/25乙/27丁图及数据表)
+  setImg(['phy9-lx-q3'], 'assets/exams/phy9-lx-mid-2026/q3.png', '第3题图：抽水机、容器AB、水轮机与阀门水路类比电路图', 220);
+  setImg(['phy9-lx-q4'], 'assets/exams/phy9-lx-mid-2026/q4.png', '第4题图：塑料棒靠近悬挂铝箔条实验示意图', 280);
+  setImg(['phy9-lx-q5-a'], 'assets/exams/phy9-lx-mid-2026/q5_a.png', '第5题图A：灯泡与滑动变阻器并联电路图', 180);
+  setImg(['phy9-lx-q5-b'], 'assets/exams/phy9-lx-mid-2026/q5_b.png', '第5题图B：导线将灯泡短路的滑动变阻器电路图', 180);
+  setImg(['phy9-lx-q5-c'], 'assets/exams/phy9-lx-mid-2026/q5_c.png', '第5题图C：定值电阻与灯泡串联电路图', 180);
+  setImg(['phy9-lx-q5-d'], 'assets/exams/phy9-lx-mid-2026/q5_d.png', '第5题图D：滑动变阻器一上一下与灯泡串联电路图', 180);
+  setImg(['phy9-lx-q6'], 'assets/exams/phy9-lx-mid-2026/q6.png', '第6题图A-D：窗户冰花、屋檐冰挂、树上雾凇、草上霜四图', 580);
+  setImg(['phy9-lx-q7'], 'assets/exams/phy9-lx-mid-2026/q7.png', '第7题图：比较水与食用油吸热能力双烧杯电加热实验装置图', 380);
+  setImg(['phy9-lx-q8'], 'assets/exams/phy9-lx-mid-2026/q8.png', '第8题图：济南传统美食炸藕盒实景图', 240);
+  setImg(['phy9-lx-q9'], 'assets/exams/phy9-lx-mid-2026/q9.png', '第9题图甲与图乙：扭转挤压矿泉水瓶与拧松瓶盖冲出白雾实验图', 540);
+  setImg(['phy9-lx-q10'], 'assets/exams/phy9-lx-mid-2026/q10.png', '第10题图：含接线柱ABCD的两灯电路盲盒实物示意图', 260);
+  setImg(['phy9-lx-q12'], 'assets/exams/phy9-lx-mid-2026/q12.png', '第12题图甲乙丙丁：温度计测液温、电流表电路、空气压缩引火仪、海波熔化', 560);
+  setImg(['phy9-lx-q13'], 'assets/exams/phy9-lx-mid-2026/q13.png', '第13题图甲乙丙丁：暖气热水取暖、撒盐融雪、酒精燃气筒热机、气球吸发', 560);
+  setImg(['phy9-lx-q14'], 'assets/exams/phy9-lx-mid-2026/q14.png', '第14题图：探究影响导体电阻大小因素abcd四根金属丝实验装置图', 420);
+  setImg(['phy9-lx-q15'], 'assets/exams/phy9-lx-mid-2026/q15.png', '第15题图：红灯绿灯开关S₁S₂及甲乙双表实物电路图', 300);
+  setImg(['phy9-lx-q17'], 'assets/exams/phy9-lx-mid-2026/q17.png', '第17题图：简易海水淡化蒸发液化装置剖面图', 340);
+  setImg(['phy9-lx-q18'], 'assets/exams/phy9-lx-mid-2026/q18.png', '第18题图甲乙丙：自制等离子炮演示实景与内燃机乙丙两冲程对比图', 460);
+  setImg(['phy9-lx-q19'], 'assets/exams/phy9-lx-mid-2026/q19.png', '第19题图：冬天手指触碰教室金属门把手静电实景图', 240);
+  setImg(['phy9-lx-q20'], 'assets/exams/phy9-lx-mid-2026/q20.png', '第20题图：干路电流表与并联双灯L₁L₂实物转电路图原图', 260);
+  setImg(['phy9-lx-q21'], 'assets/exams/phy9-lx-mid-2026/q21.png', '第21题图：汽车驾驶位遮阳板美妆镜与照明灯实景图', 240);
+  setImg(['phy9-lx-q22'], 'assets/exams/phy9-lx-mid-2026/q22.png', '第22题图：R₁与R₂并联及电流表A、A₁电路图', 260);
+  setImg(['phy9-lx-q24'], 'assets/exams/phy9-lx-mid-2026/q24.png', '第24题图：灯泡L与滑动变阻器R串联及电压表电流表电路图', 260);
+  setImg(['phy9-lx-q25'], 'assets/exams/phy9-lx-mid-2026/q25_1.png', '第25题图甲及数据表：探究水沸腾温度特点装置铁杆a铁圈b与0-6min记录表', 520);
+  setImg(['phy9-lx-q25-2'], 'assets/exams/phy9-lx-mid-2026/q25_2.png', '第25题图乙：科学书屋《影响沸点的因素》阅读材料', 540);
+  setImg(['phy9-lx-q26'], 'assets/exams/phy9-lx-mid-2026/q26.png', '第26题图甲乙丙及数据表：探究串联电路电压特点电路、实物、表盘与三组数据', 580);
+  setImg(['phy9-lx-q27'], 'assets/exams/phy9-lx-mid-2026/q27.png', '第27题图甲乙丙及数据表：探究电流与电阻关系电路、实物、0.48A表盘与四组数据', 580);
+  setImg(['phy9-lx-q27-5'], 'assets/exams/phy9-lx-mid-2026/q27_5.png', '第27题图丁：小斌实验所得未控压I-R曲线坐标图', 260);
+
+  // 2026.11 济南市槐荫区八年级上期中物理真题 (1:1 超清原卷配图 27/27)
+  setImg(['phy8-hy-q1'], 'assets/exams/phy8-hy-mid-2026/q1.png', '第1题图：高楼观光电梯匀速上升实景图', 220);
+  setImg(['phy8-hy-q6'], 'assets/exams/phy8-hy-mid-2026/q6.png', '第6题图：我国古代太阳日晷计时工具实景图', 200);
+  setImg(['phy8-hy-q7'], 'assets/exams/phy8-hy-mid-2026/q7.png', '第7题图：汽车AI语音助手人车交互驾驶舱实景图', 240);
+  setImg(['phy8-hy-q8'], 'assets/exams/phy8-hy-mid-2026/q8.png', '第8题图：高速摄影机拍摄子弹穿过西红柿瞬间照片', 240);
+  setImg(['phy8-hy-q9-photo'], 'assets/exams/phy8-hy-mid-2026/q9_photo.png', '第9题图：筷子斜插入盛水玻璃杯中弯折实景图', 220);
+  setImg(['phy8-hy-q9-a'], 'assets/exams/phy8-hy-mid-2026/q9_a.png', '第9题图A：光从水斜射入空气折射光线远离法线光路图', 180);
+  setImg(['phy8-hy-q9-b'], 'assets/exams/phy8-hy-mid-2026/q9_b.png', '第9题图B：光从水斜射入空气未偏折直线传播光路图', 180);
+  setImg(['phy8-hy-q9-c'], 'assets/exams/phy8-hy-mid-2026/q9_c.png', '第9题图C：光从水斜射入空气折射光线靠近法线光路图', 180);
+  setImg(['phy8-hy-q9-d'], 'assets/exams/phy8-hy-mid-2026/q9_d.png', '第9题图D：光从空气斜射入水折射光线靠近法线光路图', 180);
+  setImg(['phy8-hy-q10-a'], 'assets/exams/phy8-hy-mid-2026/q10_a.png', '第10题图A：声呐海底地形备选剖面图A', 180);
+  setImg(['phy8-hy-q10-b'], 'assets/exams/phy8-hy-mid-2026/q10_b.png', '第10题图B：声呐海底地形备选剖面图B', 180);
+  setImg(['phy8-hy-q10-c'], 'assets/exams/phy8-hy-mid-2026/q10_c.png', '第10题图C：声呐海底地形备选剖面图C', 180);
+  setImg(['phy8-hy-q10-d'], 'assets/exams/phy8-hy-mid-2026/q10_d.png', '第10题图D：声呐海底地形备选剖面图D', 180);
+  setImg(['phy8-hy-q13'], 'assets/exams/phy8-hy-mid-2026/q13.png', '第13题图：鼓面纸屑、斜面小车、激光水槽与平面镜棋子四实验装置图', 580);
+  setImg(['phy8-hy-q14'], 'assets/exams/phy8-hy-mid-2026/q14.png', '第14题图：小实沿走廊AD经过墙边竖直平面镜示意图', 260);
+  setImg(['phy8-hy-q16'], 'assets/exams/phy8-hy-mid-2026/q16.png', '第16题图：毫米刻度尺测量物块长度（6.00cm至8.80cm）示意图', 360);
+  setImg(['phy8-hy-q17'], 'assets/exams/phy8-hy-mid-2026/q17.png', '第17题图：公园噪声监测显示41.5dB装置实景图', 220);
+  setImg(['phy8-hy-q18'], 'assets/exams/phy8-hy-mid-2026/q18.png', '第18题图：自行车尾灯互垂角反射器结构示意图', 300);
+  setImg(['phy8-hy-q19'], 'assets/exams/phy8-hy-mid-2026/q19.png', '第19题图：水槽中斜插平面镜分解太阳光色散实验示意图', 260);
+  setImg(['phy8-hy-q20'], 'assets/exams/phy8-hy-mid-2026/q20.png', '第20题图：物体AB与竖直平面镜MN成像作图原图', 220);
+  setImg(['phy8-hy-q21'], 'assets/exams/phy8-hy-mid-2026/q21.png', '第21题图：太阳光与水平成60°射入深井放置平面镜作图原图', 200);
+  setImg(['phy8-hy-q22'], 'assets/exams/phy8-hy-mid-2026/q22.png', '第22题图：上海中心大厦实景图', 280);
+  setImg(['phy8-hy-q23'], 'assets/exams/phy8-hy-mid-2026/q23.png', '第23题图：激光测距仪测量地月距离示意图', 240);
+  setImg(['phy8-hy-q24'], 'assets/exams/phy8-hy-mid-2026/q24.png', '第24题表与图：北京南至上海虹桥高铁时刻表及60限速与南京南30km标志牌', 580);
+  setImg(['phy8-hy-q25'], 'assets/exams/phy8-hy-mid-2026/q25.png', '第25题图：带刻度尺斜面与小车A、B、C位置及停表示数示意图', 520);
+  setImg(['phy8-hy-q26'], 'assets/exams/phy8-hy-mid-2026/q26.png', '第26题图甲乙丙：探究光的反射定律竖板折转及光热电站追日镜图', 580);
+  setImg(['phy8-hy-q27'], 'assets/exams/phy8-hy-mid-2026/q27.png', '第27题图甲乙丙丁：探究平面镜成像特点装置、侧视a1a2a3与俯视三组数据图', 580);
+
+  // 2026.11 济南市历下区八年级上期中物理真题 (1:1 超清原卷配图 34/34)
+  setImg(['phy8-lx-q1'], 'assets/exams/phy8-lx-mid-2026/q1.png', '第1题图：《天工开物》牛牵施耙农夫立耙耕田古画图', 220);
+  setImg(['phy8-lx-q2'], 'assets/exams/phy8-lx-mid-2026/q2.png', '第2题图：两臂平伸“一庹”长度估测示意图', 190);
+  setImg(['phy8-lx-q5-a'], 'assets/exams/phy8-lx-mid-2026/q5_a.png', '第5题图A：厚刻度尺测量木块操作备选图A', 180);
+  setImg(['phy8-lx-q5-b'], 'assets/exams/phy8-lx-mid-2026/q5_b.png', '第5题图B：厚刻度尺测量木块操作备选图B', 180);
+  setImg(['phy8-lx-q5-c'], 'assets/exams/phy8-lx-mid-2026/q5_c.png', '第5题图C：厚刻度尺测量木块操作备选图C', 180);
+  setImg(['phy8-lx-q5-d'], 'assets/exams/phy8-lx-mid-2026/q5_d.png', '第5题图D：厚刻度尺测量木块操作备选图D', 180);
+  setImg(['phy8-lx-q7'], 'assets/exams/phy8-lx-mid-2026/q7.png', '第7题图：高速公路夜间反光轮廓标实景图', 220);
+  setImg(['phy8-lx-q7-a'], 'assets/exams/phy8-lx-mid-2026/q7_a.png', '第7题选项A图：日晷计时实景图', 160);
+  setImg(['phy8-lx-q7-b'], 'assets/exams/phy8-lx-mid-2026/q7_b.png', '第7题选项B图：海市蜃楼实景图', 175);
+  setImg(['phy8-lx-q7-c'], 'assets/exams/phy8-lx-mid-2026/q7_c.png', '第7题选项C图：水中折笔实景图', 160);
+  setImg(['phy8-lx-q7-d'], 'assets/exams/phy8-lx-mid-2026/q7_d.png', '第7题选项D图：佛山倒影实景图', 175);
+  setImg(['phy8-lx-q8'], 'assets/exams/phy8-lx-mid-2026/q8.png', '第8题图：玻璃罩悬挂音乐盒与抽气进气阀装置图', 240);
+  setImg(['phy8-lx-q9'], 'assets/exams/phy8-lx-mid-2026/q9_photo.png', '第9题图：小丽在教室窗户玻璃前看到自己像的实景图', 200);
+  setImg(['phy8-lx-q9-a'], 'assets/exams/phy8-lx-mid-2026/q9_a.png', '第9题图A：室外亮室内暗示意图', 175);
+  setImg(['phy8-lx-q9-b'], 'assets/exams/phy8-lx-mid-2026/q9_b.png', '第9题图B：室外暗室内亮示意图', 175);
+  setImg(['phy8-lx-q9-c'], 'assets/exams/phy8-lx-mid-2026/q9_c.png', '第9题图C：室外暗室内暗示意图', 175);
+  setImg(['phy8-lx-q9-d'], 'assets/exams/phy8-lx-mid-2026/q9_d.png', '第9题图D：室外亮室内亮示意图', 175);
+  setImg(['phy8-lx-q10'], 'assets/exams/phy8-lx-mid-2026/q10.png', '第10题图：玻璃板、白纸、支架与蜡烛AB平面镜成像装置图', 260);
+  setImg(['phy8-lx-q11'], 'assets/exams/phy8-lx-mid-2026/q11.png', '第11题图甲乙丙丁：水母耳风暴仪、加湿器、扬声器烛焰与超声探伤仪四图', 580);
+  setImg(['phy8-lx-q12'], 'assets/exams/phy8-lx-mid-2026/q12.png', '第12题图甲乙丙丁：漫反射、路灯人影、水中折射与井底之蛙四光路图', 580);
+  setImg(['phy8-lx-q14'], 'assets/exams/phy8-lx-mid-2026/q14.png', '第14题图：激光沿MO射向水槽水面在左侧壁形成A、B两点示意图', 240);
+  setImg(['phy8-lx-q15'], 'assets/exams/phy8-lx-mid-2026/q15.png', '第15题图甲乙：测速仪超声波测车速装置图与s-t折线图', 480);
+  setImg(['phy8-lx-q16'], 'assets/exams/phy8-lx-mid-2026/q16.png', '第16题图：缠绕20匝细铜丝在刻度尺5cm至6.6cm处示意图', 280);
+  setImg(['phy8-lx-q17'], 'assets/exams/phy8-lx-mid-2026/q17.png', '第17题图：白鹭水面飞翔觅食看鱼实景图', 190);
+  setImg(['phy8-lx-q18'], 'assets/exams/phy8-lx-mid-2026/q18.png', '第18题图甲乙：竹筒鸟哨A/B/C活塞结构图与《太阳当空照》简谱图', 340);
+  setImg(['phy8-lx-q19'], 'assets/exams/phy8-lx-mid-2026/q19.png', '第19题图：智能手表步行信息框（距离3000m/用时45min/步数5000/配速15min/km）', 220);
+  setImg(['phy8-lx-q20'], 'assets/exams/phy8-lx-mid-2026/q20.png', '第20题图甲乙：心形小孔阵列纸板成像装置与①②③墙面图案对比图', 580);
+  setImg(['phy8-lx-q21'], 'assets/exams/phy8-lx-mid-2026/q21.png', '第21题图：光从空气斜射向水面入射点O与法线作图原图', 240);
+  setImg(['phy8-lx-q22'], 'assets/exams/phy8-lx-mid-2026/q22.png', '第22题图：物体AB与竖直平面镜MN成像作图原图', 200);
+  setImg(['phy8-lx-q24'], 'assets/exams/phy8-lx-mid-2026/q24.png', '第24题图：机器人A、B完成2×100m接力与20m接力区示意图', 520);
+  setImg(['phy8-lx-q25'], 'assets/exams/phy8-lx-mid-2026/q25.png', '第25题图：带刻度斜面小车A、B、C位置及00:00:16至00:00:20电子表示数图', 540);
+  setImg(['phy8-lx-q26'], 'assets/exams/phy8-lx-mid-2026/q26.png', '第26题图甲乙：摆球敲击垫材料玻璃杯与分贝仪对比实验图', 540);
+  setImg(['phy8-lx-q26-table'], 'assets/exams/phy8-lx-mid-2026/q26_table.png', '第26题数据表：聚酯棉15dB、软木19dB、塑料泡沫17dB降噪数据表', 340);
+  setImg(['phy8-lx-q27'], 'assets/exams/phy8-lx-mid-2026/q27.png', '第27题图甲乙丙丁：主动式集光器导光管、烟雾半球激光罩、等高线与对称点图', 580);
+
+  // 2026.11 济南市历城区八年级上期中物理真题 (1:1 超清原卷配图 39/39)
+  setImg(['phy8-lc-q1-a'], 'assets/exams/phy8-lc-mid-2026/q1_a.png', '第1题图A：厚刻度尺测量木块备选图A', 175);
+  setImg(['phy8-lc-q1-b'], 'assets/exams/phy8-lc-mid-2026/q1_b.png', '第1题图B：厚刻度尺测量木块备选图B', 175);
+  setImg(['phy8-lc-q1-c'], 'assets/exams/phy8-lc-mid-2026/q1_c.png', '第1题图C：厚刻度尺测量木块备选图C', 175);
+  setImg(['phy8-lc-q1-d'], 'assets/exams/phy8-lc-mid-2026/q1_d.png', '第1题图D：厚刻度尺测量木块备选图D', 175);
+  setImg(['phy8-lc-q2'], 'assets/exams/phy8-lc-mid-2026/q2.png', '第2题图：济南护城河游船与石桥实景图', 240);
+  setImg(['phy8-lc-q3'], 'assets/exams/phy8-lc-mid-2026/q3.png', '第3题图：渔船声呐、超声波清洗眼镜、B超胎儿与火山爆发四实景图', 580);
+  setImg(['phy8-lc-q5'], 'assets/exams/phy8-lc-mid-2026/q5.png', '第5题图：墨子小孔成像模拟装置示意图', 240);
+  setImg(['phy8-lc-q5-a'], 'assets/exams/phy8-lc-mid-2026/q5_a.png', '第5题选项A图：水中月实景图', 175);
+  setImg(['phy8-lc-q5-b'], 'assets/exams/phy8-lc-mid-2026/q5_b.png', '第5题选项B图：空中桥彩虹实景图', 175);
+  setImg(['phy8-lc-q5-c'], 'assets/exams/phy8-lc-mid-2026/q5_c.png', '第5题选项C图：池中鱼实景图', 175);
+  setImg(['phy8-lc-q5-d'], 'assets/exams/phy8-lc-mid-2026/q5_d.png', '第5题选项D图：墙上兔手影实景图', 175);
+  setImg(['phy8-lc-q6-photo'], 'assets/exams/phy8-lc-mid-2026/q6_photo.png', '第6题图：竖直插入水中的刻度尺水下刻度变密集实景图', 190);
+  setImg(['phy8-lc-q6-a'], 'assets/exams/phy8-lc-mid-2026/q6_a.png', '第6题图A：空气与水界面折射光路备选图A', 175);
+  setImg(['phy8-lc-q6-b'], 'assets/exams/phy8-lc-mid-2026/q6_b.png', '第6题图B：空气与水界面折射光路备选图B', 175);
+  setImg(['phy8-lc-q6-c'], 'assets/exams/phy8-lc-mid-2026/q6_c.png', '第6题图C：空气与水界面折射光路备选图C', 175);
+  setImg(['phy8-lc-q6-d'], 'assets/exams/phy8-lc-mid-2026/q6_d.png', '第6题图D：空气与水界面折射光路备选图D', 175);
+  setImg(['phy8-lc-q7'], 'assets/exams/phy8-lc-mid-2026/q7.png', '第7题图：大明湖荷花在水面形成倒影实景图', 190);
+  setImg(['phy8-lc-q8-a'], 'assets/exams/phy8-lc-mid-2026/q8_a.png', '第8题图A：凸透镜会聚平行光光路图', 180);
+  setImg(['phy8-lc-q8-b'], 'assets/exams/phy8-lc-mid-2026/q8_b.png', '第8题图B：三棱镜白光色散光路图', 180);
+  setImg(['phy8-lc-q8-c'], 'assets/exams/phy8-lc-mid-2026/q8_c.png', '第8题图C：平行玻璃砖折射光路图', 180);
+  setImg(['phy8-lc-q8-d'], 'assets/exams/phy8-lc-mid-2026/q8_d.png', '第8题图D：凹透镜发散平行光光路图', 180);
+  setImg(['phy8-lc-q10'], 'assets/exams/phy8-lc-mid-2026/q10.png', '第10题图甲乙：济南春晖路无人快递车实景图与s-t折线图', 560);
+  setImg(['phy8-lc-q12'], 'assets/exams/phy8-lc-mid-2026/q12.png', '第12题图甲乙丙丁：圭表、铜镜、伏地听声与天坛三音石四图', 580);
+  setImg(['phy8-lc-q14'], 'assets/exams/phy8-lc-mid-2026/q14.png', '第14题图：《小儿垂钓》插画及草叶露珠局部放大图', 280);
+  setImg(['phy8-lc-q15'], 'assets/exams/phy8-lc-mid-2026/q15.png', '第15题图甲乙丙丁：停表、折射圆盘水槽、齿轮音调与真空罩闹钟四实验图', 580);
+  setImg(['phy8-lc-q16'], 'assets/exams/phy8-lc-mid-2026/q16.png', '第16题图：频闪摄影小球沿毫米刻度尺从A到B运动图', 480);
+  setImg(['phy8-lc-q17'], 'assets/exams/phy8-lc-mid-2026/q17.png', '第17题图：伽利略式激光扩束镜透镜①②光路图', 420);
+  setImg(['phy8-lc-q18'], 'assets/exams/phy8-lc-mid-2026/q18.png', '第18题图：双手拨动拇指琴金属条实景图', 200);
+  setImg(['phy8-lc-q20'], 'assets/exams/phy8-lc-mid-2026/q20.png', '第20题图：入射光线与水平平面镜成30°角作图原图', 260);
+  setImg(['phy8-lc-q21'], 'assets/exams/phy8-lc-mid-2026/q21.png', '第21题图：“浇不灭的蜡烛”装置图甲与箭头AB平面镜水杯作图原图乙', 380);
+  setImg(['phy8-lc-q22'], 'assets/exams/phy8-lc-mid-2026/q22.png', '第22题图：地面激光站与月球附近“天都一号”卫星角反射器测距图', 280);
+  setImg(['phy8-lc-q23'], 'assets/exams/phy8-lc-mid-2026/q23.png', '第23题图：济南黄岗路黄河隧道通车实景图', 260);
+  setImg(['phy8-lc-q24'], 'assets/exams/phy8-lc-mid-2026/q24.png', '第24题图：G2660次列车济南东至南京南时刻表', 340);
+  setImg(['phy8-lc-q25'], 'assets/exams/phy8-lc-mid-2026/q25.png', '第25题图甲乙丙：夜间玻璃窗影像、平面镜成像装置与厚玻璃板uv1v2示意图', 580);
+  setImg(['phy8-lc-q25-5'], 'assets/exams/phy8-lc-mid-2026/q25_5.png', '第25(5)题图：W、U、L、I四个字母模型平面镜成像备选图', 520);
+  setImg(['phy8-lc-q25-6'], 'assets/exams/phy8-lc-mid-2026/q25_6.png', '第25(6)题图1与图2：平移推拉窗与内倒窗实景对比图', 320);
+  setImg(['phy8-lc-q26'], 'assets/exams/phy8-lc-mid-2026/q26.png', '第26题图甲乙丙丁：故宫乾清宫金匾、冬夏至光路、直角三角板与三平面法线图', 580);
+  setImg(['phy8-lc-q27'], 'assets/exams/phy8-lc-mid-2026/q27.png', '第27题图：金属挡板与带刻度斜面小车从A滑至B装置图', 480);
+  setImg(['phy8-lc-q27-table'], 'assets/exams/phy8-lc-mid-2026/q27_table.png', '第27(4)题数据表：小刚三次测量AB段路程、时间与速度记录表', 520);
+
+  // 2026.11 济南市槐荫区九年级上期中物理真题 (1:1 超清原卷配图 31/31)
+  setImg(['phy9-hy-q1'], 'assets/exams/phy9-hy-mid-2026/q1.png', '第1题图：“打铁花”液态铁水飞溅实景图', 220);
+  setImg(['phy9-hy-q2'], 'assets/exams/phy9-hy-mid-2026/q2.png', '第2题图：“长征七号”火箭高空形成“太空水母”火箭云实景图', 200);
+  setImg(['phy9-hy-q4'], 'assets/exams/phy9-hy-mid-2026/q4.png', '第4题图：酒精灯加热试管水沸腾白气推动小风车转动实验图', 220);
+  setImg(['phy9-hy-q5'], 'assets/exams/phy9-hy-mid-2026/q5.png', '第5题图甲乙：相同电加热器串联加热A、B液体装置与温度-时间图像', 520);
+  setImg(['phy9-hy-q6-a'], 'assets/exams/phy9-hy-mid-2026/q6_a.png', '第6题图A：热水杯与冰水杯水珠位置备选图A', 175);
+  setImg(['phy9-hy-q6-b'], 'assets/exams/phy9-hy-mid-2026/q6_b.png', '第6题图B：热水杯与冰水杯水珠位置备选图B', 175);
+  setImg(['phy9-hy-q6-c'], 'assets/exams/phy9-hy-mid-2026/q6_c.png', '第6题图C：热水杯与冰水杯水珠位置备选图C', 175);
+  setImg(['phy9-hy-q6-d'], 'assets/exams/phy9-hy-mid-2026/q6_d.png', '第6题图D：热水杯与室温水杯水珠位置备选图D', 175);
+  setImg(['phy9-hy-q7'], 'assets/exams/phy9-hy-mid-2026/q7.png', '第7题图：甲乙相斥与乙丙相吸三轻质小球相互作用图', 320);
+  setImg(['phy9-hy-q8-struct'], 'assets/exams/phy9-hy-mid-2026/q8_struct.png', '第8题结构图：小灯泡灯丝、金属支架、金属螺纹壳、连接点与绝缘层剖面图', 260);
+  setImg(['phy9-hy-q8-a'], 'assets/exams/phy9-hy-mid-2026/q8_a.png', '第8题图A：干电池与小灯泡连接备选图A', 130);
+  setImg(['phy9-hy-q8-b'], 'assets/exams/phy9-hy-mid-2026/q8_b.png', '第8题图B：干电池与小灯泡连接备选图B', 145);
+  setImg(['phy9-hy-q8-c'], 'assets/exams/phy9-hy-mid-2026/q8_c.png', '第8题图C：干电池与小灯泡连接备选图C', 145);
+  setImg(['phy9-hy-q8-d'], 'assets/exams/phy9-hy-mid-2026/q8_d.png', '第8题图D：干电池与小灯泡连接备选图D', 165);
+  setImg(['phy9-hy-q9'], 'assets/exams/phy9-hy-mid-2026/q9.png', '第9题图：灯泡L1、L2与甲、乙两电表实物连接图', 280);
+  setImg(['phy9-hy-q10'], 'assets/exams/phy9-hy-mid-2026/q10.png', '第10题图：激光发生器、烟雾、光敏电阻R与R0串联测压电路图', 320);
+  setImg(['phy9-hy-q11'], 'assets/exams/phy9-hy-mid-2026/q11.png', '第11题图甲乙丙丁：静电复印、油罐车铁链、飞机导电轮胎与静电释放器四图', 560);
+  setImg(['phy9-hy-q13'], 'assets/exams/phy9-hy-mid-2026/q13.png', '第13题图甲乙丙丁：撒盐融雪、地窖放水、梳子吸纸屑与探究电阻影响因素四图', 580);
+  setImg(['phy9-hy-q14'], 'assets/exams/phy9-hy-mid-2026/q14.png', '第14题图：矿泉水瓶“空气大炮”拧瓶弹盖冒白气四连拍实景图', 540);
+  setImg(['phy9-hy-q15'], 'assets/exams/phy9-hy-mid-2026/q15.png', '第15题图：浮标杠杆、滑动变阻器R、保护电阻R′与油量表自动测油电路图', 280);
+  setImg(['phy9-hy-q16'], 'assets/exams/phy9-hy-mid-2026/q16.png', '第16题图：女孩捧热水杯与男孩搓手取暖示意图', 240);
+  setImg(['phy9-hy-q18'], 'assets/exams/phy9-hy-mid-2026/q18.png', '第18题图：一拖三车载充电线实物图', 200);
+  setImg(['phy9-hy-q19'], 'assets/exams/phy9-hy-mid-2026/q19.png', '第19题图：PM2.5净化器风扇、负电金属网B与正电棉芯C原理图', 480);
+  setImg(['phy9-hy-q20'], 'assets/exams/phy9-hy-mid-2026/q20.png', '第20题图：高铁站身份证扫描与人脸识别自动闸门示意图', 300);
+  setImg(['phy9-hy-q22'], 'assets/exams/phy9-hy-mid-2026/q22.png', '第22题图：旋钮式电阻箱示数655Ω面板图', 200);
+  setImg(['phy9-hy-q24'], 'assets/exams/phy9-hy-mid-2026/q24.png', '第24题图甲乙：便携式酒精测试仪电路图与电压表0-3V量程2V表盘图', 480);
+  setImg(['phy9-hy-q25'], 'assets/exams/phy9-hy-mid-2026/q25.png', '第25题图甲乙：电热水壶探究水沸腾82℃温度计与a、b升降温曲线图', 560);
+  setImg(['phy9-hy-q26'], 'assets/exams/phy9-hy-mid-2026/q26.png', '第26题图甲乙：并联电路电流规律A/B/C三点电路图与干路实物图', 380);
+  setImg(['phy9-hy-q26-table'], 'assets/exams/phy9-hy-mid-2026/q26_table.png', '第26(3)题数据表：IA=0.2A、IB=0.2A、IC=0.4A实验数据表', 420);
+  setImg(['phy9-hy-q27'], 'assets/exams/phy9-hy-mid-2026/q27.png', '第27题图甲乙丙：探究电流与电阻关系实物图、0.40A电流表与I-1/R图像', 580);
+  setImg(['phy9-hy-q27-table'], 'assets/exams/phy9-hy-mid-2026/q27_table.png', '第27(3)-(4)题数据表：5组定值电阻R与电流I实验数据表', 260);
+
+  // 2026.03.31 济南市历下区九年级物理一模真题 (1:1 超清原卷配图 39/39)
+  setImg(['phy9-lx1-q1'], 'assets/exams/phy9-lx-ym1-2026/q1.png', '第1题图：智能机器人敲击青铜句鑃实景图', 230);
+  setImg(['phy9-lx1-q2'], 'assets/exams/phy9-lx-ym1-2026/q2.png', '第2题图：长征六号甲运载火箭点火升空实景图', 180);
+  setImg(['phy9-lx1-q3'], 'assets/exams/phy9-lx-ym1-2026/q3.png', '第3题图：小猫观察鱼缸中金鱼实景图', 175);
+  setImg(['phy9-lx1-q3-a'], 'assets/exams/phy9-lx-ym1-2026/q3_a.png', '第3题图A：灯光下的手影', 170);
+  setImg(['phy9-lx1-q3-b'], 'assets/exams/phy9-lx-ym1-2026/q3_b.png', '第3题图B：水中山的倒影', 170);
+  setImg(['phy9-lx1-q3-c'], 'assets/exams/phy9-lx-ym1-2026/q3_c.png', '第3题图C：海市蜃楼', 170);
+  setImg(['phy9-lx1-q3-d'], 'assets/exams/phy9-lx-ym1-2026/q3_d.png', '第3题图D：树荫下的光斑', 170);
+  setImg(['phy9-lx1-q4'], 'assets/exams/phy9-lx-ym1-2026/q4.png', '第4题图：装载货物的无人快递车实景图', 220);
+  setImg(['phy9-lx1-q5'], 'assets/exams/phy9-lx-ym1-2026/q5.png', '第5题图：实心物体甲、乙质量与体积关系m-V图像', 260);
+  setImg(['phy9-lx1-q6'], 'assets/exams/phy9-lx-ym1-2026/q6.png', '第6题图：《天工开物》脚踩舂米杠杆示意图', 220);
+  setImg(['phy9-lx1-q6-a'], 'assets/exams/phy9-lx-ym1-2026/q6_a.png', '第6题图A：钓鱼竿', 170);
+  setImg(['phy9-lx1-q6-b'], 'assets/exams/phy9-lx-ym1-2026/q6_b.png', '第6题图B：跷跷板', 170);
+  setImg(['phy9-lx1-q6-c'], 'assets/exams/phy9-lx-ym1-2026/q6_c.png', '第6题图C：定滑轮', 145);
+  setImg(['phy9-lx1-q6-d'], 'assets/exams/phy9-lx-ym1-2026/q6_d.png', '第6题图D：撬棒', 170);
+  setImg(['phy9-lx1-q7'], 'assets/exams/phy9-lx-ym1-2026/q7.png', '第7题图：摩擦过的塑料棒吸引轻小纸人翩翩起舞实景图', 190);
+  setImg(['phy9-lx1-q8'], 'assets/exams/phy9-lx-ym1-2026/q8.png', '第8题图：L1、L2并联电路含干路开关S1、支路开关S2与电流表实物图', 320);
+  setImg(['phy9-lx1-q9'], 'assets/exams/phy9-lx-ym1-2026/q9.png', '第9题图甲乙：弹簧测力计拉木块与打点计时器两次等距纸带①②图', 520);
+  setImg(['phy9-lx1-q10'], 'assets/exams/phy9-lx-ym1-2026/q10.png', '第10题图：“反向蹦极”实景图及O、C、B、A扣环竖直位置示意图', 280);
+  setImg(['phy9-lx1-q11'], 'assets/exams/phy9-lx-ym1-2026/q11.png', '第11题图ABCD：托盘天平、弹簧测力计、电流表与电能表读数四图', 600);
+  setImg(['phy9-lx1-q13'], 'assets/exams/phy9-lx-ym1-2026/q13.png', '第13题图甲乙丙丁：U形管压强计、滑轮组绕法、斜面小车与测灯泡电阻四实验图', 600);
+  setImg(['phy9-lx1-q14'], 'assets/exams/phy9-lx-ym1-2026/q14.png', '第14题图甲乙：坐位体前屈测量仪实景图及简化电路图', 420);
+  setImg(['phy9-lx1-q15'], 'assets/exams/phy9-lx-ym1-2026/q15.png', '第15题图甲乙丙丁：浮木块、双提金属块、天平量筒与橡皮膜等压测密度四装置图', 600);
+  setImg(['phy9-lx1-q16'], 'assets/exams/phy9-lx-ym1-2026/q16.png', '第16题图：厨房抽油烟机排烟实景图', 210);
+  setImg(['phy9-lx1-q17'], 'assets/exams/phy9-lx-ym1-2026/q17.png', '第17题图：超声清洗机清洗眼镜实景图', 210);
+  setImg(['phy9-lx1-q18'], 'assets/exams/phy9-lx-ym1-2026/q18.png', '第18题图：济南大明湖与护城河船闸游船实景图', 220);
+  setImg(['phy9-lx1-q19'], 'assets/exams/phy9-lx-ym1-2026/q19.png', '第19题图：非洲草原狮子追捕急转弯羚羊实景图', 220);
+  setImg(['phy9-lx1-q20'], 'assets/exams/phy9-lx-ym1-2026/q20.png', '第20题图：手机吸附在倾斜纳米微吸支架上的重力作图原图', 210);
+  setImg(['phy9-lx1-q21'], 'assets/exams/phy9-lx-ym1-2026/q21.png', '第21题图：“电动发光摇摆鱼”实物图', 200);
+  setImg(['phy9-lx1-q22'], 'assets/exams/phy9-lx-ym1-2026/q22.png', '第22题图：港珠澳大桥隧道空心沉管拖运实景图', 240);
+  setImg(['phy9-lx1-q23'], 'assets/exams/phy9-lx-ym1-2026/q23.png', '第23题图：定值电阻R0与滑动变阻器R串联含电压表电流表电路图', 230);
+  setImg(['phy9-lx1-q24'], 'assets/exams/phy9-lx-ym1-2026/q24.png', '第24题图：济南地铁6号线大明湖西南遗址起重机吊装构件实景图', 250);
+  setImg(['phy9-lx1-q25'], 'assets/exams/phy9-lx-ym1-2026/q25.png', '第25题图甲乙：平行光测凸透镜焦距图甲与光具座成像图乙', 580);
+  setImg(['phy9-lx1-q25-t1'], 'assets/exams/phy9-lx-ym1-2026/q25_t1.png', '第25(3)题数据表：物距u、像距v与像的大小三组实验数据表', 460);
+  setImg(['phy9-lx1-q25-3'], 'assets/exams/phy9-lx-ym1-2026/q25_3.png', '第25题图丙与数据表：水透镜模拟晶状体装置及像距15.0cm时物距焦距对照表', 600);
+  setImg(['phy9-lx1-q26'], 'assets/exams/phy9-lx-ym1-2026/q26.png', '第26题图甲乙：静止倾斜杠杆调平图甲与弹簧测力计a/b方向拉杠杆图乙', 560);
+  setImg(['phy9-lx1-q26-table'], 'assets/exams/phy9-lx-ym1-2026/q26_table.png', '第26(2)题数据表：杠杆平衡条件四组动力、动力臂、阻力、阻力臂记录表', 520);
+  setImg(['phy9-lx1-q26-5'], 'assets/exams/phy9-lx-ym1-2026/q26_5.png', '第26题图丙：四种悬臂式红绿灯支架底座与螺钉设计备选图ABCD', 600);
+  setImg(['phy9-lx1-q27'], 'assets/exams/phy9-lx-ym1-2026/q27.png', '第27题图甲乙丙：串联电路图甲、实物连线图乙与1.90V电压表表盘图丙', 580);
+  setImg(['phy9-lx1-q27-table'], 'assets/exams/phy9-lx-ym1-2026/q27_table.png', '第27(3)题数据表：串联电路U_AB、U_BC、U_AC三次测量数据表', 460);
+
+  // 2026.04.08 济南市市中区九年级中考一模物理真题 (1:1 超清原卷配图 31/31)
+  setImg(['phy9-sz1-q2'], 'assets/exams/phy9-sz-ym1-2026/q2.png', '第2题图：2026央视春晚《武BOT》武术机器人实景图', 220);
+  setImg(['phy9-sz1-q4-a'], 'assets/exams/phy9-sz-ym1-2026/q4_a.png', '第4题图A：物理课本的长度', 135);
+  setImg(['phy9-sz1-q4-b'], 'assets/exams/phy9-sz-ym1-2026/q4_b.png', '第4题图B：保温杯的直径', 135);
+  setImg(['phy9-sz1-q4-c'], 'assets/exams/phy9-sz-ym1-2026/q4_c.png', '第4题图C：手掌的宽度', 140);
+  setImg(['phy9-sz1-q4-d'], 'assets/exams/phy9-sz-ym1-2026/q4_d.png', '第4题图D：课桌的高度', 150);
+  setImg(['phy9-sz1-q5'], 'assets/exams/phy9-sz-ym1-2026/q5.png', '第5题图甲乙：平面镜成像实验正对位置图甲与侧前方外延位置图乙', 520);
+  setImg(['phy9-sz1-q6'], 'assets/exams/phy9-sz-ym1-2026/q6.png', '第6题图：小田练习单杠横梁、右侧支架、距离s与支持力F示意图', 300);
+  setImg(['phy9-sz1-q7'], 'assets/exams/phy9-sz-ym1-2026/q7.png', '第7题图甲乙丙丁：测电笔、空气开关、长期插电充电器与高压线风筝四图', 600);
+  setImg(['phy9-sz1-q8'], 'assets/exams/phy9-sz-ym1-2026/q8.png', '第8题图：智能快递分拣机器人水平运送与托盘倾斜卸货实景图', 240);
+  setImg(['phy9-sz1-q9'], 'assets/exams/phy9-sz-ym1-2026/q9.png', '第9题图：导体棒AB在蹄形磁体磁场中连接灵敏电流计电磁感应装置图', 270);
+  setImg(['phy9-sz1-q10'], 'assets/exams/phy9-sz-ym1-2026/q10.png', '第10题图：25℃时伽利略五小球温度计①②漂浮③悬浮④⑤沉底示意图', 230);
+  setImg(['phy9-sz1-q11'], 'assets/exams/phy9-sz-ym1-2026/q11.png', '第11题图：长征十号火箭搭载“梦舟”载人飞船联合飞行试验实景图', 240);
+  setImg(['phy9-sz1-q12'], 'assets/exams/phy9-sz-ym1-2026/q12.png', '第12题图：一大一小双螯海洋“枪虾”实景图', 240);
+  setImg(['phy9-sz1-q13'], 'assets/exams/phy9-sz-ym1-2026/q13.png', '第13题图：A、B两弹簧拉力F-伸长图像及A、B测力计外形图', 480);
+  setImg(['phy9-sz1-q14'], 'assets/exams/phy9-sz-ym1-2026/q14.png', '第14题图甲乙丙丁：注射器测大气压、电热切割器、纸锅烧水与菠萝水果电池四图', 600);
+  setImg(['phy9-sz1-q15'], 'assets/exams/phy9-sz-ym1-2026/q15.png', '第15题图：电阻箱R0与A2串联后与湿敏电阻R并联及干路表A1电路图', 240);
+  setImg(['phy9-sz1-q17'], 'assets/exams/phy9-sz-ym1-2026/q17.png', '第17题图：50g与10g砝码及游码对齐4.2g标尺示数图', 230);
+  setImg(['phy9-sz1-q18'], 'assets/exams/phy9-sz-ym1-2026/q18.png', '第18题图：6.5t巨型冰壶在冰面高速撞击测试汽车实景图', 260);
+  setImg(['phy9-sz1-q19'], 'assets/exams/phy9-sz-ym1-2026/q19.png', '第19题图：三根高低不同连体玻璃管连通器花瓶实景图', 190);
+  setImg(['phy9-sz1-q20'], 'assets/exams/phy9-sz-ym1-2026/q20.png', '第20题图：叶片边缘重心为O点的露珠重力作图原图', 210);
+  setImg(['phy9-sz1-q22'], 'assets/exams/phy9-sz-ym1-2026/q22.png', '第22题图：趵突泉文创葫芦状“福禄瓶”泉水大碗茶实景图', 230);
+  setImg(['phy9-sz1-q23'], 'assets/exams/phy9-sz-ym1-2026/q23.png', '第23题参数表：山东大学“智慧一号”盾构机总质量、每分钟掘进距离、最大推进力与刀盘直径表', 320);
+  setImg(['phy9-sz1-q24'], 'assets/exams/phy9-sz-ym1-2026/q24.png', '第24题图甲乙：电阻箱R1与光敏电阻R2串联测照度电路图及R2-照度关系曲线图', 560);
+  setImg(['phy9-sz1-q25'], 'assets/exams/phy9-sz-ym1-2026/q25.png', '第25题图甲乙：甲乙两透镜正对太阳光斑实景图与光具座成像装置图', 560);
+  setImg(['phy9-sz1-q25-2'], 'assets/exams/phy9-sz-ym1-2026/q25_2.png', '第25(2)题图ABCD：四种平行光入射凸透镜测焦距光路备选图', 600);
+  setImg(['phy9-sz1-q25-3'], 'assets/exams/phy9-sz-ym1-2026/q25_3.png', '第25(3)题数据表：像距恒为15.0cm时不同物距与凸透镜焦距及像大小记录表', 520);
+  setImg(['phy9-sz1-q26-mind'], 'assets/exams/phy9-sz-ym1-2026/q26_mind.png', '第26题思维导图：探究滑动摩擦力大小影响因素现象1-3与猜想1-3思维导图', 600);
+  setImg(['phy9-sz1-q26-a'], 'assets/exams/phy9-sz-ym1-2026/q26_a.png', '第26题图甲：力传感器拉住静止金属块、水平拉动下方地板砖装置图', 280);
+  setImg(['phy9-sz1-q26-table'], 'assets/exams/phy9-sz-ym1-2026/q26_table.png', '第26(3)-(4)题数据表：6组不同材质、潮湿程度、压力与滑动摩擦力实验数据表', 520);
+  setImg(['phy9-sz1-q26-b'], 'assets/exams/phy9-sz-ym1-2026/q26_b.png', '第26题图乙：滑动摩擦力f随喷雾次数变化A-B-C-D曲线图', 280);
+  setImg(['phy9-sz1-q27'], 'assets/exams/phy9-sz-ym1-2026/q27.png', '第27题图甲乙丙：通电螺线管实验电路图甲、铁屑分布图乙与周围小磁针A/B分布图丙', 580);
+
+  // =========================================================================
+  // 2026.1 历下区八年级（上）期末数学真题（20幅1:1原卷超清配图）
+  // =========================================================================
+  setImg(['math8a-lx-fin-q2'], 'assets/exams/math8a-lx-fin-2026/q2.png', '第2题图：榫卯构件截面图，AB∥CD，∠ABC=65°', 220);
+  setImg(['math8a-lx-fin-q4'], 'assets/exams/math8a-lx-fin-2026/q4.png', '第4题图：A、B两位同学9次一分钟跳绳成绩折线统计图', 380);
+  setImg(['math8a-lx-fin-q5-a'], 'assets/exams/math8a-lx-fin-2026/q5_a.png', '第5题选项A：中华传统纹样图A', 130);
+  setImg(['math8a-lx-fin-q5-b'], 'assets/exams/math8a-lx-fin-2026/q5_b.png', '第5题选项B：中华传统纹样图B', 130);
+  setImg(['math8a-lx-fin-q5-c'], 'assets/exams/math8a-lx-fin-2026/q5_c.png', '第5题选项C：中华传统纹样图C', 130);
+  setImg(['math8a-lx-fin-q5-d'], 'assets/exams/math8a-lx-fin-2026/q5_d.png', '第5题选项D：中华传统纹样图D（中心对称双卷云纹）', 130);
+  setImg(['math8a-lx-fin-q8'], 'assets/exams/math8a-lx-fin-2026/q8.png', '第8题图：Rt△ABC沿AC方向平移得△A\'B\'C\'，点A\'在∠ABC角平分线上', 290);
+  setImg(['math8a-lx-fin-q9'], 'assets/exams/math8a-lx-fin-2026/q9.png', '第9题图：点O为△ABC三边垂直平分线交点，连接BO、CO', 240);
+  setImg(['math8a-lx-fin-q10'], 'assets/exams/math8a-lx-fin-2026/q10.png', '第10题图1与图2：坐标系中长方形EFGH沿DC平移与重叠面积S-d函数图象', 580);
+  setImg(['math8a-lx-fin-q11'], 'assets/exams/math8a-lx-fin-2026/q11.png', '第11题图：△ABC绕点A顺时针旋转40°得△AB\'C\'', 210);
+  setImg(['math8a-lx-fin-q13'], 'assets/exams/math8a-lx-fin-2026/q13.png', '第13题图：Rt△ABC中∠C=90°，角平分线AD交BC于点D', 240);
+  setImg(['math8a-lx-fin-q15'], 'assets/exams/math8a-lx-fin-2026/q15.png', '第15题图：矩形ABCD中E为AB中点，定长线段MN在BC上滑动', 270);
+  setImg(['math8a-lx-fin-q18'], 'assets/exams/math8a-lx-fin-2026/q18.png', '第18题图：共斜边AB的Rt△ABC与Rt△BAD全等证明图', 280);
+  setImg(['math8a-lx-fin-q19'], 'assets/exams/math8a-lx-fin-2026/q19.png', '第19题图：产品销售收入l₁与销售成本l₂一次函数图象', 280);
+  setImg(['math8a-lx-fin-q20'], 'assets/exams/math8a-lx-fin-2026/q20.png', '第20题图1与图2：课本30°角直角三角形拼图法与尺规截长法证明图', 520);
+  setImg(['math8a-lx-fin-q21'], 'assets/exams/math8a-lx-fin-2026/q21.png', '第21题图：俄罗斯方块网格平移与中心对称坐标系图', 340);
+  setImg(['math8a-lx-fin-q22-1'], 'assets/exams/math8a-lx-fin-2026/q22_1.png', '第22题图1与图2：八年级1班和2班科学素养竞赛成绩频数直方图', 580);
+  setImg(['math8a-lx-fin-q22-2'], 'assets/exams/math8a-lx-fin-2026/q22_2.png', '第22题数据统计表与图3：两班最小值、四分位数统计表与箱线图', 620);
+  setImg(['math8a-lx-fin-q24'], 'assets/exams/math8a-lx-fin-2026/q24.png', '第24题图与备用图：一次函数y=-(1/2)x+1绕点A旋转与y轴交点图', 520);
+  setImg(['math8a-lx-fin-q25'], 'assets/exams/math8a-lx-fin-2026/q25.png', '第25题图1与图2：等腰Rt△ABC动点旋转180°构造手拉手综合压轴图', 580);
+
+  // =========================================================================
+  // 2026.1 天桥区八年级（上）期末数学真题（21幅1:1原卷去水印超清配图）
+  // =========================================================================
+  setImg(['math8a-tq-fin-q3'], 'assets/exams/math8a-tq-fin-2026/q3.png', '第3题图：平行线AB∥CD与折线角∠A=37°、∠C=65°求∠F图', 250);
+  setImg(['math8a-tq-fin-q6'], 'assets/exams/math8a-tq-fin-2026/q6.png', '第6题图：八年级1班和2班考试成绩对比箱线图', 340);
+  setImg(['math8a-tq-fin-q8-a'], 'assets/exams/math8a-tq-fin-2026/q8_a.png', '第8题选项A：过一三四象限一次函数图象', 145);
+  setImg(['math8a-tq-fin-q8-b'], 'assets/exams/math8a-tq-fin-2026/q8_b.png', '第8题选项B：过一二四象限一次函数图象', 145);
+  setImg(['math8a-tq-fin-q8-c'], 'assets/exams/math8a-tq-fin-2026/q8_c.png', '第8题选项C：过一二三象限一次函数图象', 145);
+  setImg(['math8a-tq-fin-q8-d'], 'assets/exams/math8a-tq-fin-2026/q8_d.png', '第8题选项D：过二三四象限一次函数图象', 145);
+  setImg(['math8a-tq-fin-q9'], 'assets/exams/math8a-tq-fin-2026/q9.png', '第9题图：△ABC中BC边垂直平分线MN与动点D求周长最小值图', 270);
+  setImg(['math8a-tq-fin-q10'], 'assets/exams/math8a-tq-fin-2026/q10.png', '第10题图：∠ABC=45°双垂线CD⊥AB、BE⊥AC与BC中点H综合几何图', 280);
+  setImg(['math8a-tq-fin-q13'], 'assets/exams/math8a-tq-fin-2026/q13.png', '第13题图：直线l₁与l₂相交于点P(1,2)坐标系图', 240);
+  setImg(['math8a-tq-fin-q14'], 'assets/exams/math8a-tq-fin-2026/q14.png', '第14题图：雅西高速货车OM与轿车AN行程函数图象', 340);
+  setImg(['math8a-tq-fin-q15'], 'assets/exams/math8a-tq-fin-2026/q15.png', '第15题图：坐标系中BA绕y轴动点B逆时针旋转90°至BC求OC最小值图', 240);
+  setImg(['math8a-tq-fin-q18'], 'assets/exams/math8a-tq-fin-2026/q18.png', '第18题图：△ABC中CD平分∠ACB且DE=CE证明DE∥BC图', 260);
+  setImg(['math8a-tq-fin-q19'], 'assets/exams/math8a-tq-fin-2026/q19.png', '第19题图：DE⊥AC、BF⊥AC共线直角三角形全等证明图', 280);
+  setImg(['math8a-tq-fin-q20'], 'assets/exams/math8a-tq-fin-2026/q20.png', '第20题图：10×10网格坐标系中△ABC对称作图与将军饮马原图', 360);
+  setImg(['math8a-tq-fin-q21'], 'assets/exams/math8a-tq-fin-2026/q21.png', '第21题统计表与扇形图：40名学生校外体育活动时间分组统计表与扇形统计图', 620);
+  setImg(['math8a-tq-fin-q23'], 'assets/exams/math8a-tq-fin-2026/q23.png', '第23题图1与图2：“分移函数”作图网格与含矩形ABCD网格坐标系图', 600);
+  setImg(['math8a-tq-fin-q24'], 'assets/exams/math8a-tq-fin-2026/q24.png', '第24题图1：直线l₁与l₂相交于C及坐标轴交点A、B、D、E综合压轴图', 320);
+  setImg(['math8a-tq-fin-q25-1'], 'assets/exams/math8a-tq-fin-2026/q25_1.png', '第25题图1：含30°角Rt△ABC及其斜边中线CE示意图', 230);
+  setImg(['math8a-tq-fin-q25-2'], 'assets/exams/math8a-tq-fin-2026/q25_2.png', '第25题图2：点D在CB边上作等边△ADP连接BP几何探究图', 240);
+  setImg(['math8a-tq-fin-q25-3'], 'assets/exams/math8a-tq-fin-2026/q25_3.png', '第25题图3：点D在CB延长线上作等边△ADP连接BP几何证明图', 260);
+  setImg(['math8a-tq-fin-q25-4'], 'assets/exams/math8a-tq-fin-2026/q25_4.png', '第25题图4：∠AOB=150°坐标系中构造等边△ABC求C点坐标压轴图', 280);
+
+  // =========================================================================
+  // 2026.1 市中区八年级（上）期末数学真题（22幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math8a-sz-fin-q4'], 'assets/exams/math8a-sz-fin-2026/q4.png', '第4题图：一副直角三角板叠放求∠1度数图', 310);
+  setImg(['math8a-sz-fin-q7'], 'assets/exams/math8a-sz-fin-2026/q7.png', '第7题图：直线y₁=x+b与y₂=kx-1相交于横坐标为-1的点P', 240);
+  setImg(['math8a-sz-fin-q7-a'], 'assets/exams/math8a-sz-fin-2026/q7_a.png', '第7题选项A：数轴x>-1（空心向右）', 170);
+  setImg(['math8a-sz-fin-q7-b'], 'assets/exams/math8a-sz-fin-2026/q7_b.png', '第7题选项B：数轴x<-1（空心向左）', 170);
+  setImg(['math8a-sz-fin-q7-c'], 'assets/exams/math8a-sz-fin-2026/q7_c.png', '第7题选项C：数轴x≥-1（实心向右）', 170);
+  setImg(['math8a-sz-fin-q7-d'], 'assets/exams/math8a-sz-fin-2026/q7_d.png', '第7题选项D：数轴x≤-1（实心向左）', 170);
+  setImg(['math8a-sz-fin-q8'], 'assets/exams/math8a-sz-fin-2026/q8.png', '第8题成绩表：小莹读9分、听8分、写8分各项成绩表', 380);
+  setImg(['math8a-sz-fin-q9'], 'assets/exams/math8a-sz-fin-2026/q9.png', '第9题图：等腰△ABC中尺规作角平分线BE与BC垂直平分线PQ交于F图', 250);
+  setImg(['math8a-sz-fin-q10'], 'assets/exams/math8a-sz-fin-2026/q10.png', '第10题图：120°等腰△ABC底边垂线AD延长线上点O与OP=OB综合图', 290);
+  setImg(['math8a-sz-fin-q12'], 'assets/exams/math8a-sz-fin-2026/q12.png', '第12题图：第四套人民币1角硬币及其边缘正九边形示意图', 320);
+  setImg(['math8a-sz-fin-q13'], 'assets/exams/math8a-sz-fin-2026/q13.png', '第13题图：中华秋沙鸭出现地A、B、C网格坐标定位图', 220);
+  setImg(['math8a-sz-fin-q15'], 'assets/exams/math8a-sz-fin-2026/q15.png', '第15题图：坐标系中等边△ABC新定义“和等点”压轴图', 240);
+  setImg(['math8a-sz-fin-q17'], 'assets/exams/math8a-sz-fin-2026/q17.png', '第17题数轴：-5到5数轴作图原图', 420);
+  setImg(['math8a-sz-fin-q18'], 'assets/exams/math8a-sz-fin-2026/q18.png', '第18题图：Rt△ABC与Rt△DFE共线HL全等证明图', 280);
+  setImg(['math8a-sz-fin-q19'], 'assets/exams/math8a-sz-fin-2026/q19.png', '第19题图：等腰△ABC中AB∥DE、∠1=∠2求△CDE周长图', 270);
+  setImg(['math8a-sz-fin-q20'], 'assets/exams/math8a-sz-fin-2026/q20.png', '第20题图：12×12正方形网格坐标系△ABC轴对称与将军饮马原图', 340);
+  setImg(['math8a-sz-fin-q23-1'], 'assets/exams/math8a-sz-fin-2026/q23_1.png', '第23题成绩表：A队与B队各8名队员100米跑测试成绩表', 600);
+  setImg(['math8a-sz-fin-q23-2'], 'assets/exams/math8a-sz-fin-2026/q23_2.png', '第23题箱线图：A队与B队100米跑测试成绩对比箱线图', 260);
+  setImg(['math8a-sz-fin-q24'], 'assets/exams/math8a-sz-fin-2026/q24.png', '第24题图1与备用图：直线BC与直线AB坐标综合压轴图', 480);
+  setImg(['math8a-sz-fin-q25-1'], 'assets/exams/math8a-sz-fin-2026/q25_1.png', '第25题图1：共直角顶点双等腰Rt△ABC与△ADE（点D在BC上）', 270);
+  setImg(['math8a-sz-fin-q25-2'], 'assets/exams/math8a-sz-fin-2026/q25_2.png', '第25题图2：共直角顶点双等腰Rt△ABC与△ADE（点D在△ABC外）', 290);
+  setImg(['math8a-sz-fin-q25-3'], 'assets/exams/math8a-sz-fin-2026/q25_3.png', '第25题图3：∠BDC=60°拓展探究压轴图', 270);
+
+  // =========================================================================
+  // 2026.11 高新区八年级（上）期中数学真题（20幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math8a-gx-mid-q3'], 'assets/exams/math8a-gx-mid-2026/q3.png', '第3题图：方格纸上“高”“新”“区”三字格点坐标定位图', 210);
+  setImg(['math8a-gx-mid-q5-a'], 'assets/exams/math8a-gx-mid-2026/q5_a.png', '第5题选项A：小旗平移图A', 145);
+  setImg(['math8a-gx-mid-q5-b'], 'assets/exams/math8a-gx-mid-2026/q5_b.png', '第5题选项B：小旗关于x轴对称图B', 145);
+  setImg(['math8a-gx-mid-q5-c'], 'assets/exams/math8a-gx-mid-2026/q5_c.png', '第5题选项C：小旗关于y轴对称图C', 145);
+  setImg(['math8a-gx-mid-q5-d'], 'assets/exams/math8a-gx-mid-2026/q5_d.png', '第5题选项D：小旗关于原点对称图D', 145);
+  setImg(['math8a-gx-mid-q6-a'], 'assets/exams/math8a-gx-mid-2026/q6_a.png', '第6题选项A：过一二三象限一次函数图象', 145);
+  setImg(['math8a-gx-mid-q6-b'], 'assets/exams/math8a-gx-mid-2026/q6_b.png', '第6题选项B：过一二四象限一次函数图象', 145);
+  setImg(['math8a-gx-mid-q6-c'], 'assets/exams/math8a-gx-mid-2026/q6_c.png', '第6题选项C：过一三四象限一次函数图象', 145);
+  setImg(['math8a-gx-mid-q6-d'], 'assets/exams/math8a-gx-mid-2026/q6_d.png', '第6题选项D：过二三四象限一次函数图象', 145);
+  setImg(['math8a-gx-mid-q9'], 'assets/exams/math8a-gx-mid-2026/q9.png', '第9题图：新能源汽车快速充电桩折线ABC与普通充电桩线段AD图象', 340);
+  setImg(['math8a-gx-mid-q13'], 'assets/exams/math8a-gx-mid-2026/q13.png', '第13题图：数轴上A(a)、B(-1)、O(0)、C(√2)位置关系图', 240);
+  setImg(['math8a-gx-mid-q15'], 'assets/exams/math8a-gx-mid-2026/q15.png', '第15题图：步道y=x动点Q与花坛D(5,0)构造等腰Rt△DQE求OE+DE最小值图', 250);
+  setImg(['math8a-gx-mid-q19'], 'assets/exams/math8a-gx-mid-2026/q19.png', '第19题图：正方形网格中△ABC关于直线l轴对称作图与将军饮马原图', 310);
+  setImg(['math8a-gx-mid-q21-1'], 'assets/exams/math8a-gx-mid-2026/q21_1.png', '第21题图1：EF∥BC铅垂线段长EF=3坐标综合图', 230);
+  setImg(['math8a-gx-mid-q21-2'], 'assets/exams/math8a-gx-mid-2026/q21_2.png', '第21题图2：EF∥AO水平线段长EF=3坐标综合图', 230);
+  setImg(['math8a-gx-mid-q22-1'], 'assets/exams/math8a-gx-mid-2026/q22_1.png', '第22题数据表：浮箭漏供水时间x(h)与箭尺读数y(cm)5组实验数据表', 580);
+  setImg(['math8a-gx-mid-q22-2'], 'assets/exams/math8a-gx-mid-2026/q22_2.png', '第22题图①与图②：《九章算术》浮箭漏示意图与供水时间-箭尺读数网格坐标系', 540);
+  setImg(['math8a-gx-mid-q23'], 'assets/exams/math8a-gx-mid-2026/q23.png', '第23题图与备用图：直线y=(1/2)x-6与y=-x交于C及动点P等腰三角形综合图', 520);
+  setImg(['math8a-gx-mid-q25-1'], 'assets/exams/math8a-gx-mid-2026/q25_1.png', '第25题图1：直线l：y=-(1/2)x+2与坐标轴交于A、B图', 250);
+  setImg(['math8a-gx-mid-q25-2'], 'assets/exams/math8a-gx-mid-2026/q25_2.png', '第25题图2：高新区空地△ABC与笔直道路l动点D分割四边形面积1:4压轴图', 260);
+
+  // =========================================================================
+  // 2026.11 市中区八年级（上）期中数学真题（15幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math8a-sz-mid-q4'], 'assets/exams/math8a-sz-mid-2026/q4.png', '第4题图：影院平面图小明、小强、小华格点位置坐标图', 210);
+  setImg(['math8a-sz-mid-q7'], 'assets/exams/math8a-sz-mid-2026/q7.png', '第7题图：边长为1的正方形ABCD在数轴上以A(1)为圆心AC为半径作弧交于E', 320);
+  setImg(['math8a-sz-mid-q8-a'], 'assets/exams/math8a-sz-mid-2026/q8_a.png', '第8题选项A：双一次函数图象A', 145);
+  setImg(['math8a-sz-mid-q8-b'], 'assets/exams/math8a-sz-mid-2026/q8_b.png', '第8题选项B：双一次函数图象B', 145);
+  setImg(['math8a-sz-mid-q8-c'], 'assets/exams/math8a-sz-mid-2026/q8_c.png', '第8题选项C：双一次函数图象C', 145);
+  setImg(['math8a-sz-mid-q8-d'], 'assets/exams/math8a-sz-mid-2026/q8_d.png', '第8题选项D：双一次函数图象D', 145);
+  setImg(['math8a-sz-mid-q9'], 'assets/exams/math8a-sz-mid-2026/q9.png', '第9题数据表：某山区海拔高度x与气温y对应数据表', 520);
+  setImg(['math8a-sz-mid-q10'], 'assets/exams/math8a-sz-mid-2026/q10.png', '第10题图：坐标系中整点蛇形箭头排列规律图', 340);
+  setImg(['math8a-sz-mid-q15'], 'assets/exams/math8a-sz-mid-2026/q15.png', '第15题图：等腰Rt△ABC动点D、E满足BD=AE求AD+CE最小值压轴图', 240);
+  setImg(['math8a-sz-mid-q19'], 'assets/exams/math8a-sz-mid-2026/q19.png', '第19题图：长方形花坛ABCD与对角线栅栏AC示意图', 250);
+  setImg(['math8a-sz-mid-q21'], 'assets/exams/math8a-sz-mid-2026/q21.png', '第21题图：10×10网格坐标系中△ABC轴对称作图与将军饮马原图', 340);
+  setImg(['math8a-sz-mid-q22'], 'assets/exams/math8a-sz-mid-2026/q22.png', '第22题图：直线y₁=(3/4)x+3与y₂=kx+b相交于点B(4,a)坐标图', 250);
+  setImg(['math8a-sz-mid-q23'], 'assets/exams/math8a-sz-mid-2026/q23.png', '第23题图：智能送餐机器人聪聪与慧慧示意图及路程-时间函数图象', 460);
+  setImg(['math8a-sz-mid-q25-1'], 'assets/exams/math8a-sz-mid-2026/q25_1.png', '第25题图1：直线AB：y=-x+6与过B、C(-3,0)直线图', 250);
+  setImg(['math8a-sz-mid-q25-2'], 'assets/exams/math8a-sz-mid-2026/q25_2.png', '第25题图2：动点P构等腰Rt△BPQ求QB-QD最大值压轴图', 310);
+
+  // =========================================================================
+  // 2025.11 历城区八年级（上）期中数学真题（13幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math8a-lc-mid-q3'], 'assets/exams/math8a-lc-mid-2025/q3.png', '第3题图：枫叶标本平面直角坐标系格点定位图', 200);
+  setImg(['math8a-lc-mid-q6'], 'assets/exams/math8a-lc-mid-2025/q6.png', '第6题图：12块相同小长方形拼成宽为40的大长方形示意图', 280);
+  setImg(['math8a-lc-mid-q8'], 'assets/exams/math8a-lc-mid-2025/q8.png', '第8题图：数轴上Rt△ABC以A(-1)为圆心AC为半径画弧交于E', 290);
+  setImg(['math8a-lc-mid-q9'], 'assets/exams/math8a-lc-mid-2025/q9.png', '第9题图：直线y=kx+b与y=mx+n相交于点(2,-1)坐标系图', 220);
+  setImg(['math8a-lc-mid-q10'], 'assets/exams/math8a-lc-mid-2025/q10.png', '第10题图：直线y=-x+4与y=(1/2)x相交于点D坐标系图', 230);
+  setImg(['math8a-lc-mid-q13'], 'assets/exams/math8a-lc-mid-2025/q13.png', '第13题图：一次函数y=kx+b经过点A(1,2)坐标系图', 210);
+  setImg(['math8a-lc-mid-q14'], 'assets/exams/math8a-lc-mid-2025/q14.png', '第14题图：刘徽“勾股形”图1分割与图2双勾股形拼成长方形图', 310);
+  setImg(['math8a-lc-mid-q18'], 'assets/exams/math8a-lc-mid-2025/q18.png', '第18题图：10×10网格坐标系中△ABC与直线l(x=1)对称图', 310);
+  setImg(['math8a-lc-mid-q20'], 'assets/exams/math8a-lc-mid-2025/q20.png', '第20题图：海伦公式应用△ABC及BC边上高AD示意图', 240);
+  setImg(['math8a-lc-mid-q22'], 'assets/exams/math8a-lc-mid-2025/q22.png', '第22题图：甲、乙两种水果销售额y(元)与销售量x(kg)函数图象', 350);
+  setImg(['math8a-lc-mid-q23-1'], 'assets/exams/math8a-lc-mid-2025/q23_1.png', '第23题(1)数据表：函数y=√((x-1)²)-3的x与y对应值表', 520);
+  setImg(['math8a-lc-mid-q23-2'], 'assets/exams/math8a-lc-mid-2025/q23_2.png', '第23题(2)网格坐标系：描点画函数y=√((x-1)²)-3图象网格图', 360);
+  setImg(['math8a-lc-mid-q24'], 'assets/exams/math8a-lc-mid-2025/q24.png', '第24题图与备用图：直线l₁(y=x)与l₂交于A及坐标系压轴图', 540);
+
+  // =========================================================================
+  // 2025.6 长清区八年级（下）期末数学真题（19幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math8b-cq-fin-q1-a'], 'assets/exams/math8b-cq-fin-2025/q1_a.png', '第1题选项A：自由式小轮车体育运动图标', 135);
+  setImg(['math8b-cq-fin-q1-b'], 'assets/exams/math8b-cq-fin-2025/q1_b.png', '第1题选项B：游泳体育运动图标', 120);
+  setImg(['math8b-cq-fin-q1-c'], 'assets/exams/math8b-cq-fin-2025/q1_c.png', '第1题选项C：乒乓球体育运动图标', 125);
+  setImg(['math8b-cq-fin-q1-d'], 'assets/exams/math8b-cq-fin-2025/q1_d.png', '第1题选项D：网球体育运动图标', 125);
+  setImg(['math8b-cq-fin-q2'], 'assets/exams/math8b-cq-fin-2025/q2.png', '第2题图：实数m、0、1、n在数轴上的对应点位置图', 280);
+  setImg(['math8b-cq-fin-q7'], 'assets/exams/math8b-cq-fin-2025/q7.png', '第7题图：△ABC绕点A逆时针旋转得△AB\'C\'且点B\'在BC边上', 270);
+  setImg(['math8b-cq-fin-q8'], 'assets/exams/math8b-cq-fin-2025/q8.png', '第8题图：△ABC中位线DE与∠AFB=90°求EF长图', 280);
+  setImg(['math8b-cq-fin-q9'], 'assets/exams/math8b-cq-fin-2025/q9.png', '第9题图：∠B=135°菱形ABCD中尺规作AB中垂线交AD于E求CE图', 270);
+  setImg(['math8b-cq-fin-q10'], 'assets/exams/math8b-cq-fin-2025/q10.png', '第10题图：矩形ABCD中动点E、F满足AE=CF求BF+CE最小值图', 270);
+  setImg(['math8b-cq-fin-q13'], 'assets/exams/math8b-cq-fin-2025/q13.png', '第13题图：正六边形ABCDEF与正方形ABGH共边摆放求∠BCG图', 220);
+  setImg(['math8b-cq-fin-q14'], 'assets/exams/math8b-cq-fin-2025/q14.png', '第14题图：线段AO向右平移得平行四边形OABC面积15求点B图', 220);
+  setImg(['math8b-cq-fin-q15'], 'assets/exams/math8b-cq-fin-2025/q15.png', '第15题图：∠ABC=120°菱形ABCD折叠点A落于BC中点E求ME图', 240);
+  setImg(['math8b-cq-fin-q18'], 'assets/exams/math8b-cq-fin-2025/q18.png', '第18题图：平行四边形ABCD中AE=CF且EF与BD交于O证OE=OF图', 280);
+  setImg(['math8b-cq-fin-q20'], 'assets/exams/math8b-cq-fin-2025/q20.png', '第20题图：12×12网格坐标系△ABC平移与中心对称作图原图', 340);
+  setImg(['math8b-cq-fin-q21'], 'assets/exams/math8b-cq-fin-2025/q21.png', '第21题图：平行四边形ABCD对角线中点E、F构造四边形AECF图', 320);
+  setImg(['math8b-cq-fin-q23'], 'assets/exams/math8b-cq-fin-2025/q23.png', '第23题图：一面靠墙AD围成长方形生物园ABCD示意图', 310);
+  setImg(['math8b-cq-fin-q24'], 'assets/exams/math8b-cq-fin-2025/q24.png', '第24题主图与备用图：直线AB与BC交于B坐标系综合压轴图', 560);
+  setImg(['math8b-cq-fin-q25-1'], 'assets/exams/math8b-cq-fin-2025/q25_1.png', '第25题图1：AB=AD、BC=DC垂美四边形ABCD示意图', 280);
+  setImg(['math8b-cq-fin-q25-2'], 'assets/exams/math8b-cq-fin-2025/q25_2.png', '第25题图2：Rt△ACB向外作正方形ACFG与ABDE垂美四边形压轴图', 310);
+
+  // =========================================================================
+  // 2026.1 高新区七年级（上）期末数学真题（27幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math7a-gx-fin-q1'], 'assets/exams/math7a-gx-fin-2026/q1.png', '第1题图：直角梯形绕虚线旋转一周示意图', 130);
+  setImg(['math7a-gx-fin-q1-a'], 'assets/exams/math7a-gx-fin-2026/q1_a.png', '第1题选项A：圆台立体图', 110);
+  setImg(['math7a-gx-fin-q1-b'], 'assets/exams/math7a-gx-fin-2026/q1_b.png', '第1题选项B：上圆锥下圆柱组合几何体', 110);
+  setImg(['math7a-gx-fin-q1-c'], 'assets/exams/math7a-gx-fin-2026/q1_c.png', '第1题选项C：圆锥立体图', 110);
+  setImg(['math7a-gx-fin-q1-d'], 'assets/exams/math7a-gx-fin-2026/q1_d.png', '第1题选项D：圆柱立体图', 110);
+  setImg(['math7a-gx-fin-q3-a'], 'assets/exams/math7a-gx-fin-2026/q3_a.png', '第3题选项A：6正方形5-1排展开图', 145);
+  setImg(['math7a-gx-fin-q3-b'], 'assets/exams/math7a-gx-fin-2026/q3_b.png', '第3题选项B：6正方形1-5排展开图', 145);
+  setImg(['math7a-gx-fin-q3-c'], 'assets/exams/math7a-gx-fin-2026/q3_c.png', '第3题选项C：6正方形1-4-1型正方体展开图', 145);
+  setImg(['math7a-gx-fin-q3-d'], 'assets/exams/math7a-gx-fin-2026/q3_d.png', '第3题选项D：6正方形2-4同侧展开图', 145);
+  setImg(['math7a-gx-fin-q4'], 'assets/exams/math7a-gx-fin-2026/q4.png', '第4题图：数轴上手掌遮挡-1与0之间点的位置图', 280);
+  setImg(['math7a-gx-fin-q5'], 'assets/exams/math7a-gx-fin-2026/q5.png', '第5题图：一副三角板直角顶点重合于O叠放图', 230);
+  setImg(['math7a-gx-fin-q7'], 'assets/exams/math7a-gx-fin-2026/q7.png', '第7题图：直线上顺次四点A、B、C、D线段关系图', 250);
+  setImg(['math7a-gx-fin-q8'], 'assets/exams/math7a-gx-fin-2026/q8.png', '第8题图：班级最喜爱体育运动项目单选调查问卷框图', 430);
+  setImg(['math7a-gx-fin-q9'], 'assets/exams/math7a-gx-fin-2026/q9.png', '第9题图：长2a宽a长方形扣除半径a半圆阴影面积图', 200);
+  setImg(['math7a-gx-fin-q10'], 'assets/exams/math7a-gx-fin-2026/q10.png', '第10题图：2017-2024年中国数字经济行业市场规模与增速双轴统计图', 480);
+  setImg(['math7a-gx-fin-q11'], 'assets/exams/math7a-gx-fin-2026/q11.png', '第11题图：四组方格数字规律求m与n示意图', 480);
+  setImg(['math7a-gx-fin-q17'], 'assets/exams/math7a-gx-fin-2026/q17.png', '第17题图：尺规作线段a、b、c与直线点A、B、E、C、D示意图', 400);
+  setImg(['math7a-gx-fin-q18'], 'assets/exams/math7a-gx-fin-2026/q18.png', '第18题表：整式ax+b随x取不同值对应数据表', 520);
+  setImg(['math7a-gx-fin-q21'], 'assets/exams/math7a-gx-fin-2026/q21.png', '第21题图：6个小立方体组合体及从正面看、从左面看3×3网格图', 430);
+  setImg(['math7a-gx-fin-q23'], 'assets/exams/math7a-gx-fin-2026/q23.png', '第23题图：正方形网格格点A、B、C、D无刻度直尺作图原图', 340);
+  setImg(['math7a-gx-fin-q24'], 'assets/exams/math7a-gx-fin-2026/q24.png', '第24题图：小马同学所画∠BOA与射线OC在内侧示意图', 220);
+  setImg(['math7a-gx-fin-q25'], 'assets/exams/math7a-gx-fin-2026/q25.png', '第25题图：直线上点A、C、D、B位置示意图', 480);
+  setImg(['math7a-gx-fin-q26'], 'assets/exams/math7a-gx-fin-2026/q26.png', '第26题图：4路公共汽车从火车站到体育馆部分行车路线图', 460);
+  setImg(['math7a-gx-fin-q27-1'], 'assets/exams/math7a-gx-fin-2026/q27_1.png', '第27题①：抽取的学生成绩频数分布表', 490);
+  setImg(['math7a-gx-fin-q27-2'], 'assets/exams/math7a-gx-fin-2026/q27_2.png', '第27题②③：抽取的学生成绩频数分布直方图与扇形统计图', 480);
+  setImg(['math7a-gx-fin-q28'], 'assets/exams/math7a-gx-fin-2026/q28.png', '第28题表：党史知识竞赛3名参赛者A、B、C答对答错得分表', 520);
+  setImg(['math7a-gx-fin-q30'], 'assets/exams/math7a-gx-fin-2026/q30.png', '第30题图：刻度-8至5的数轴动点综合压轴图', 480);
+
+  // =========================================================================
+  // 2026.11 高新区七年级（上）期中数学真题（17幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math7a-gx-mid-q3'], 'assets/exams/math7a-gx-mid-2026/q3.png', '第3题图：“科技引领未来”小正方体表面展开图', 200);
+  setImg(['math7a-gx-mid-q5'], 'assets/exams/math7a-gx-mid-2026/q5.png', '第5题图：有理数a、b在数轴上的位置图', 310);
+  setImg(['math7a-gx-mid-q7'], 'assets/exams/math7a-gx-mid-2026/q7.png', '第7题图：墙上正方形、三角形、长方形三个空洞造型图', 300);
+  setImg(['math7a-gx-mid-q7-a'], 'assets/exams/math7a-gx-mid-2026/q7_a.png', '第7题选项A：直三棱柱立体图', 110);
+  setImg(['math7a-gx-mid-q7-b'], 'assets/exams/math7a-gx-mid-2026/q7_b.png', '第7题选项B：圆柱立体图', 110);
+  setImg(['math7a-gx-mid-q7-c'], 'assets/exams/math7a-gx-mid-2026/q7_c.png', '第7题选项C：圆锥立体图', 115);
+  setImg(['math7a-gx-mid-q7-d'], 'assets/exams/math7a-gx-mid-2026/q7_d.png', '第7题选项D：四棱锥立体图', 130);
+  setImg(['math7a-gx-mid-q10'], 'assets/exams/math7a-gx-mid-2026/q10.png', '第10题图：A(乘2)、B(减3)、C(平方)、D(加4)四张运算卡片', 480);
+  setImg(['math7a-gx-mid-q12'], 'assets/exams/math7a-gx-mid-2026/q12.png', '第12题图：《大戴礼记》幻方图1与图2示意图', 400);
+  setImg(['math7a-gx-mid-q15'], 'assets/exams/math7a-gx-mid-2026/q15.png', '第15题图：工程设计图纸阴影部分面积（标注x、7、2）', 290);
+  setImg(['math7a-gx-mid-q22'], 'assets/exams/math7a-gx-mid-2026/q22.png', '第22题图：数轴上点A(-1)与点B(3)位置图', 380);
+  setImg(['math7a-gx-mid-q23'], 'assets/exams/math7a-gx-mid-2026/q23.png', '第23题图：5个小正方体几何体及从正面看、从左面看、从上面看网格图', 490);
+  setImg(['math7a-gx-mid-q25'], 'assets/exams/math7a-gx-mid-2026/q25.png', '第25题图：长a宽2b长方形草地四角挖去半径b扇形花台阴影图', 300);
+  setImg(['math7a-gx-mid-q26'], 'assets/exams/math7a-gx-mid-2026/q26.png', '第26题表：30袋五常大米质量与标准偏差统计表', 500);
+  setImg(['math7a-gx-mid-q27'], 'assets/exams/math7a-gx-mid-2026/q27.png', '第27题表：“双十一”商场促销分段优惠办法表', 520);
+  setImg(['math7a-gx-mid-q29'], 'assets/exams/math7a-gx-mid-2026/q29.png', '第29题材料框：个位数字是5的两位数平方规律探究材料', 540);
+  setImg(['math7a-gx-mid-q30'], 'assets/exams/math7a-gx-mid-2026/q30.png', '第30题图1与图2：数轴“追随点”定义与M(-7)、N(2)动点压轴图', 520);
+
+  // =========================================================================
+  // 2026.5 历城区九年级二模数学真题（21幅1:1原卷超清配图）
+  // =========================================================================
+  setImg(['math9-lc-ym2-q2-a'], 'assets/exams/math9-lc-ym2-2026/q2_a.png', '第2题选项A：圆锥立体图', 110);
+  setImg(['math9-lc-ym2-q2-b'], 'assets/exams/math9-lc-ym2-2026/q2_b.png', '第2题选项B：球体立体图', 110);
+  setImg(['math9-lc-ym2-q2-c'], 'assets/exams/math9-lc-ym2-2026/q2_c.png', '第2题选项C：正方体立体图', 110);
+  setImg(['math9-lc-ym2-q2-d'], 'assets/exams/math9-lc-ym2-2026/q2_d.png', '第2题选项D：直三棱柱立体图', 105);
+  setImg(['math9-lc-ym2-q5-a'], 'assets/exams/math9-lc-ym2-2026/q5_a.png', '第5题选项A：围棋子轴对称非中心对称图形', 120);
+  setImg(['math9-lc-ym2-q5-b'], 'assets/exams/math9-lc-ym2-2026/q5_b.png', '第5题选项B：围棋子非对称摆放图形', 120);
+  setImg(['math9-lc-ym2-q5-c'], 'assets/exams/math9-lc-ym2-2026/q5_c.png', '第5题选项C：四角灰子中心白子双重对称围棋图', 120);
+  setImg(['math9-lc-ym2-q5-d'], 'assets/exams/math9-lc-ym2-2026/q5_d.png', '第5题选项D：围棋子非对称摆放图形', 120);
+  setImg(['math9-lc-ym2-q9'], 'assets/exams/math9-lc-ym2-2026/q9.png', '第9题图：△ABC角平分线BP与尺规作垂线CQ交AB于E图', 280);
+  setImg(['math9-lc-ym2-q12'], 'assets/exams/math9-lc-ym2-2026/q12.png', '第12题图：3×3正方形网格内四阴影直角三角形几何概型图', 200);
+  setImg(['math9-lc-ym2-q13'], 'assets/exams/math9-lc-ym2-2026/q13.png', '第13题图：正五边形ABCDE对角线AC与平行线l夹角∠1图', 230);
+  setImg(['math9-lc-ym2-q14'], 'assets/exams/math9-lc-ym2-2026/q14.png', '第14题图：甲乙湖边步行距离y(米)与时间t(分)函数折线图', 310);
+  setImg(['math9-lc-ym2-q15'], 'assets/exams/math9-lc-ym2-2026/q15.png', '第15题图：矩形ABCD沿平行对角线EF翻折B\'C\'过点D图', 240);
+  setImg(['math9-lc-ym2-q18'], 'assets/exams/math9-lc-ym2-2026/q18.png', '第18题图：菱形ABCD边BC、CD上CE=CF证角相等图', 270);
+  setImg(['math9-lc-ym2-q19-1'], 'assets/exams/math9-lc-ym2-2026/q19_1.png', '第19题统计图：A、B款机器人折线统计图与C款扇形统计图', 520);
+  setImg(['math9-lc-ym2-q19-2'], 'assets/exams/math9-lc-ym2-2026/q19_2.png', '第19题统计表：A、B、C三款机器人运动能力测试情况统计表', 520);
+  setImg(['math9-lc-ym2-q20'], 'assets/exams/math9-lc-ym2-2026/q20.png', '第20题图：无人机测济南仿古景观城楼CD高度斜坡仰角图', 290);
+  setImg(['math9-lc-ym2-q21'], 'assets/exams/math9-lc-ym2-2026/q21.png', '第21题图：等腰△ABC与以BC为直径的⊙O切线DE证明图', 250);
+  setImg(['math9-lc-ym2-q23'], 'assets/exams/math9-lc-ym2-2026/q23.png', '第23题主图与备用图：一次函数y=x与反比例函数y=k/x综合压轴图', 540);
+  setImg(['math9-lc-ym2-q24'], 'assets/exams/math9-lc-ym2-2026/q24.png', '第24题图1、图2、图3：双相似矩形手拉手与中点轨迹最值压轴图', 560);
+  setImg(['math9-lc-ym2-q25'], 'assets/exams/math9-lc-ym2-2026/q25.png', '第25题主图与备用图：二次函数y=x²+bx-1与动态△PQM压轴图', 540);
+
+  // =========================================================================
+  // 2026.5 长清区九年级二模数学真题（24幅1:1原卷3×超清配图）
+  // =========================================================================
+  setImg(['math9-cq-ym2-q2'], 'assets/exams/math9-cq-ym2-2026/q2.png', '第2题图：白釉暗刻龙纹高足杯（标示正面方向）', 200);
+  setImg(['math9-cq-ym2-q4-a'], 'assets/exams/math9-cq-ym2-2026/q4_a.png', '第4题选项A：博物馆标志图形A', 100);
+  setImg(['math9-cq-ym2-q4-b'], 'assets/exams/math9-cq-ym2-2026/q4_b.png', '第4题选项B：博物馆标志图形B', 105);
+  setImg(['math9-cq-ym2-q4-c'], 'assets/exams/math9-cq-ym2-2026/q4_c.png', '第4题选项C：博物馆标志图形C', 105);
+  setImg(['math9-cq-ym2-q4-d'], 'assets/exams/math9-cq-ym2-2026/q4_d.png', '第4题选项D：四回纹博物馆标志图形D', 105);
+  setImg(['math9-cq-ym2-q6'], 'assets/exams/math9-cq-ym2-2026/q6.png', '第6题图：5×2正方形网格与格点△ABC及点P', 240);
+  setImg(['math9-cq-ym2-q8'], 'assets/exams/math9-cq-ym2-2026/q8.png', '第8题图：地铁站进站口3个闸机检票通道示意图', 260);
+  setImg(['math9-cq-ym2-q9'], 'assets/exams/math9-cq-ym2-2026/q9.png', '第9题图：36°等腰△ABC角平分线BD与中垂线MN尺规作图', 230);
+  setImg(['math9-cq-ym2-q10'], 'assets/exams/math9-cq-ym2-2026/q10.png', '第10题图：坐标系中菱形OABC与双动点M、N构成△PMN图', 250);
+  setImg(['math9-cq-ym2-q10-a'], 'assets/exams/math9-cq-ym2-2026/q10_a.png', '第10题选项A：面积S随时间t变化函数图象A', 145);
+  setImg(['math9-cq-ym2-q10-b'], 'assets/exams/math9-cq-ym2-2026/q10_b.png', '第10题选项B：面积S随时间t变化函数图象B', 145);
+  setImg(['math9-cq-ym2-q10-c'], 'assets/exams/math9-cq-ym2-2026/q10_c.png', '第10题选项C：面积S随时间t变化函数图象C', 145);
+  setImg(['math9-cq-ym2-q10-d'], 'assets/exams/math9-cq-ym2-2026/q10_d.png', '第10题选项D：面积S随时间t变化函数图象D', 150);
+  setImg(['math9-cq-ym2-q12'], 'assets/exams/math9-cq-ym2-2026/q12.png', '第12题图：4×4太阳能电池板简化网格光伏吸收区阴影图', 200);
+  setImg(['math9-cq-ym2-q13'], 'assets/exams/math9-cq-ym2-2026/q13.png', '第13题图：平行线l1、l2与正五边形ABCDE夹角∠1、∠2图', 240);
+  setImg(['math9-cq-ym2-q14'], 'assets/exams/math9-cq-ym2-2026/q14.png', '第14题图：小王步行与爸爸骑车折返行程y-x函数图象', 270);
+  setImg(['math9-cq-ym2-q15'], 'assets/exams/math9-cq-ym2-2026/q15.png', '第15题图：矩形纸片ABCD沿EF折叠点B落于CD上点G图', 260);
+  setImg(['math9-cq-ym2-q18'], 'assets/exams/math9-cq-ym2-2026/q18.png', '第18题图：平行四边形ABCD与直线AC上两点E、F证明图', 260);
+  setImg(['math9-cq-ym2-q19'], 'assets/exams/math9-cq-ym2-2026/q19.png', '第19题图1与图2：伸缩臂高空作业车实物图与工作示意图', 360);
+  setImg(['math9-cq-ym2-q20'], 'assets/exams/math9-cq-ym2-2026/q20.png', '第20题图：△ABC外接圆⊙O直径AD与延长线上切线CF图', 290);
+  setImg(['math9-cq-ym2-q21'], 'assets/exams/math9-cq-ym2-2026/q21.png', '第21题图：“典籍知识闯关赛”频数分布直方图与扇形统计图', 480);
+  setImg(['math9-cq-ym2-q23'], 'assets/exams/math9-cq-ym2-2026/q23.png', '第23题图：反比例函数y=k/x与直线y=√3x交于B、C及点D图', 230);
+  setImg(['math9-cq-ym2-q24'], 'assets/exams/math9-cq-ym2-2026/q24.png', '第24题图1与图2：抛物线C1动点P及中心对称旋转抛物线C2压轴图', 490);
+  setImg(['math9-cq-ym2-q25'], 'assets/exams/math9-cq-ym2-2026/q25.png', '第25题图1、图2、图3：双正方形ABCD与CEFG旋转探究压轴图', 560);
+
+  // =========================================================================
+  // 2026.5 天桥区九年级二模数学真题（18幅1:1纯白原卷3×超清配图）
+  // =========================================================================
+  setImg(['math9-tq-ym2-q2'], 'assets/exams/math9-tq-ym2-2026/q2.png', '第2题图：中国传统盖碗茶具“三才碗”实物图（标示正面方向）', 180);
+  setImg(['math9-tq-ym2-q4-a'], 'assets/exams/math9-tq-ym2-2026/q4_a.png', '第4题选项A：四回纹博物馆标志图形A', 105);
+  setImg(['math9-tq-ym2-q4-b'], 'assets/exams/math9-tq-ym2-2026/q4_b.png', '第4题选项B：博物馆标志图形B', 115);
+  setImg(['math9-tq-ym2-q4-c'], 'assets/exams/math9-tq-ym2-2026/q4_c.png', '第4题选项C：博物馆标志图形C', 98);
+  setImg(['math9-tq-ym2-q4-d'], 'assets/exams/math9-tq-ym2-2026/q4_d.png', '第4题选项D：博物馆标志图形D', 105);
+  setImg(['math9-tq-ym2-q9'], 'assets/exams/math9-tq-ym2-2026/q9.png', '第9题图：Rt△ABC角平分线AP与AD中垂线GH尺规作图', 280);
+  setImg(['math9-tq-ym2-q13'], 'assets/exams/math9-tq-ym2-2026/q13.png', '第13题图：⊙O中圆周角∠C=45°与弦AB弓形阴影面积图', 200);
+  setImg(['math9-tq-ym2-q14'], 'assets/exams/math9-tq-ym2-2026/q14.png', '第14题图：甲乙两地80km行程距离s-时间t函数图象', 240);
+  setImg(['math9-tq-ym2-q15'], 'assets/exams/math9-tq-ym2-2026/q15.png', '第15题图：正方形ABCD对角线点E、垂线EG⊥EF及交点P几何压轴图', 310);
+  setImg(['math9-tq-ym2-q18'], 'assets/exams/math9-tq-ym2-2026/q18.png', '第18题图：菱形ABCD边AB、BC上AE=CF证AF=CE图', 250);
+  setImg(['math9-tq-ym2-q19'], 'assets/exams/math9-tq-ym2-2026/q19.png', '第19题图1与图2：住宅单元楼人脸识别系统实景图与摄像头15°仰俯角示意图', 540);
+  setImg(['math9-tq-ym2-q20'], 'assets/exams/math9-tq-ym2-2026/q20.png', '第20题图：⊙O直径AB、切线DC及垂线AE⊥DC综合图', 270);
+  setImg(['math9-tq-ym2-q21'], 'assets/exams/math9-tq-ym2-2026/q21.png', '第21题图1与图2：人工智能知识竞赛成绩频数直方图与扇形统计图', 520);
+  setImg(['math9-tq-ym2-q22'], 'assets/exams/math9-tq-ym2-2026/q22.png', '第22题图：A种机器人玩具与B种机器人玩具示意图', 330);
+  setImg(['math9-tq-ym2-q23'], 'assets/exams/math9-tq-ym2-2026/q23.png', '第23题图1：一次函数y1与反比例函数y2交于A、B及中点C综合图', 260);
+  setImg(['math9-tq-ym2-q24'], 'assets/exams/math9-tq-ym2-2026/q24.png', '第24题图1与图2：二次函数过B(4,0)、M(1,4)角平分线与锐角三角形存在性压轴图', 500);
+  setImg(['math9-tq-ym2-q25-12'], 'assets/exams/math9-tq-ym2-2026/q25_12.png', '第25题图1与图2：正方形与矩形内DE⊥CF十字架模型图', 480);
+  setImg(['math9-tq-ym2-q25-34'], 'assets/exams/math9-tq-ym2-2026/q25_34.png', '第25题图3与图4：平行四边形等角推广与筝形垂直DE/CF压轴图', 520);
+
+  // =========================================================================
+  // 2026.1 槐荫区九年级（上）期末数学真题（16幅1:1纯白原卷3×超清配图）
+  // =========================================================================
+  setImg(['math9-hy-fin-q3'], 'assets/exams/math9-hy-fin-2026/q3.png', '3题图：⊙O中圆周角∠A与圆心角∠O关系图', 190);
+  setImg(['math9-hy-fin-q4'], 'assets/exams/math9-hy-fin-2026/q4.png', '4题图：相似三角形△ABO∽△CDO标注50°与90°图', 250);
+  setImg(['math9-hy-fin-q5'], 'assets/exams/math9-hy-fin-2026/q5.png', '5题图：两面靠墙虚线篱笆围矩形苗圃示意图', 210);
+  setImg(['math9-hy-fin-q8'], 'assets/exams/math9-hy-fin-2026/q8.png', '8题图：平面直角坐标系中矩形OABC对角线AC与点B(5,2)图', 240);
+  setImg(['math9-hy-fin-q9'], 'assets/exams/math9-hy-fin-2026/q9.png', '9题图：二次函数y=ax²+bx+c对称轴x=-1与交点(1,0)图象', 230);
+  setImg(['math9-hy-fin-q10'], 'assets/exams/math9-hy-fin-2026/q10.png', '10题图：正方形ABCD中点E、垂线CG⊥DE及交点H、N、F综合图', 250);
+  setImg(['math9-hy-fin-q13'], 'assets/exams/math9-hy-fin-2026/q13.png', '13题图：△ABC中点D满足∠ABD=∠C母子相似图', 240);
+  setImg(['math9-hy-fin-q14'], 'assets/exams/math9-hy-fin-2026/q14.png', '14题图：⊙O半径10弦AB=16垂径OC⊥AB图', 190);
+  setImg(['math9-hy-fin-q15'], 'assets/exams/math9-hy-fin-2026/q15.png', '15题图：平行于x轴直线交双曲线y=6/x与y=k/x于P、Q面积图', 270);
+  setImg(['math9-hy-fin-q16'], 'assets/exams/math9-hy-fin-2026/q16.png', '16题图：正方形ABCD内AD中点O半圆动点P瓜豆原理最值图', 250);
+  setImg(['math9-hy-fin-q19'], 'assets/exams/math9-hy-fin-2026/q19.png', '19题图：菱形ABCD中边BC、CD上点E、F全等证明图', 250);
+  setImg(['math9-hy-fin-q20'], 'assets/exams/math9-hy-fin-2026/q20.png', '20题图1、图2、图3：高铁座椅靠背与小桌板实景图及24°旋转示意图', 560);
+  setImg(['math9-hy-fin-q21'], 'assets/exams/math9-hy-fin-2026/q21.png', '21题图：正方形ABCD中AM中点F与垂线EF交AD延长线于E相似图', 290);
+  setImg(['math9-hy-fin-q22'], 'assets/exams/math9-hy-fin-2026/q22.png', '22题图：⊙O直径AB、角平分线AF、切线EC与等弧AG=BG综合图', 280);
+  setImg(['math9-hy-fin-q24'], 'assets/exams/math9-hy-fin-2026/q24.png', '24题图：反比例函数y=k/x(x<0)与一次函数交于A、B、C、D图', 280);
+  setImg(['math9-hy-fin-q26'], 'assets/exams/math9-hy-fin-2026/q26.png', '26题图1与图2：抛物线y=x²+bx+c交于A、B、C及沿BC平移压轴图', 520);
+
+  // =========================================================================
+  // 2025.11 高新区九年级（上）期中数学真题（23幅1:1纯白电子原卷3×超清配图，保留全彩原图）
+  // =========================================================================
+  setImg(['math9-gx-mid25-q3'], 'assets/exams/math9-gx-mid-2025/q3.png', '第3题图：东风-5C洲际导弹实景彩图与几何示意图', 460);
+  setImg(['math9-gx-mid25-q6'], 'assets/exams/math9-gx-mid-2025/q6.png', '第6题图：不同水量瓶子敲击音调与黄金比高度示意图', 480);
+  setImg(['math9-gx-mid25-q8'], 'assets/exams/math9-gx-mid-2025/q8_stem.png', '第8题原图：4×4正方形网格中的△ABC', 165);
+  setImg(['math9-gx-mid25-q8-a'], 'assets/exams/math9-gx-mid-2025/q8_a.png', '第8题选项A：4×4网格三角形A', 135);
+  setImg(['math9-gx-mid25-q8-b'], 'assets/exams/math9-gx-mid-2025/q8_b.png', '第8题选项B：4×4网格三角形B', 135);
+  setImg(['math9-gx-mid25-q8-c'], 'assets/exams/math9-gx-mid-2025/q8_c.png', '第8题选项C：4×4网格三角形C', 135);
+  setImg(['math9-gx-mid25-q8-d'], 'assets/exams/math9-gx-mid-2025/q8_d.png', '第8题选项D：4×4网格三角形D', 135);
+  setImg(['math9-gx-mid25-q9'], 'assets/exams/math9-gx-mid-2025/q9.png', '第9题图：△ABC尺规复制角作图与中点H相似图', 260);
+  setImg(['math9-gx-mid25-q10'], 'assets/exams/math9-gx-mid-2025/q10.png', '第10题图：正三角形△AOB、△ACD与双曲线阴影△OBP', 260);
+  setImg(['math9-gx-mid25-q13'], 'assets/exams/math9-gx-mid-2025/q13.png', '第13题图：河堤横断面斜坡AB坡度1:√3示意图', 250);
+  setImg(['math9-gx-mid25-q14'], 'assets/exams/math9-gx-mid-2025/q14.png', '第14题图：城市智能交通管理系统主干道全彩实景图', 320);
+  setImg(['math9-gx-mid25-q15'], 'assets/exams/math9-gx-mid-2025/q15.png', '第15题图：正方形ABCD旋转90°得△ABF与线段EF交点G、H图', 240);
+  setImg(['math9-gx-mid25-q17-1'], 'assets/exams/math9-gx-mid-2025/q17_1.png', '第17(1)题图：小立方块组合几何体及主视图、左视图、俯视图方格', 520);
+  setImg(['math9-gx-mid25-q17-2'], 'assets/exams/math9-gx-mid-2025/q17_2.png', '第17(2)题图：楼房、旗杆与小树在路灯下中心投影作图底图', 520);
+  setImg(['math9-gx-mid25-q18'], 'assets/exams/math9-gx-mid-2025/q18.png', '第18题图：△ABC中DE∥BC平行分线段图', 250);
+  setImg(['math9-gx-mid25-q19'], 'assets/exams/math9-gx-mid-2025/q19.png', '第19题图：平面直角坐标系网格位似图形△OAB与△O₁A₁B₁', 360);
+  setImg(['math9-gx-mid25-q20'], 'assets/exams/math9-gx-mid-2025/q20.png', '第20题图：等腰△ABC中AB=BC=5解直角三角形图', 260);
+  setImg(['math9-gx-mid25-q21'], 'assets/exams/math9-gx-mid-2025/q21.png', '第21题图：AB∥CD八字型相似与反A共角相似图', 270);
+  setImg(['math9-gx-mid25-q22'], 'assets/exams/math9-gx-mid-2025/q22.png', '第22题图：高锰酸钾制氧气化学实验全彩装置图与右侧几何示意图', 560);
+  setImg(['math9-gx-mid25-q23'], 'assets/exams/math9-gx-mid-2025/q23.png', '第23题图：饮水机水温y关于时间x的函数图象网格坐标系', 540);
+  setImg(['math9-gx-mid25-q24'], 'assets/exams/math9-gx-mid-2025/q24.png', '第24题图：反比例函数y=k/x与等边△OBA及交点C、D综合图', 290);
+  setImg(['math9-gx-mid25-q25-12'], 'assets/exams/math9-gx-mid-2025/q25_12.png', '第25(1)题图1与图2：△ADE绕点A旋转手拉手相似模型图', 440);
+  setImg(['math9-gx-mid25-q25-34'], 'assets/exams/math9-gx-mid-2025/q25_34.png', '第25(2)(3)题图3与图4：等腰直角双共顶点旋转与四点共圆压轴图', 460);
+
+  // =========================================================================
+  // 2025.11 历下区七年级（上）期中数学真题 LX 2025.11（11幅1:1纯白电子原卷3×超清配图）
+  // =========================================================================
+  setImg(['math7a-lx-mid25-q3-a'], 'assets/exams/math7a-lx-mid-2025/q3_a.png', '第3题选项A：球体几何体示意图', 120);
+  setImg(['math7a-lx-mid25-q3-b'], 'assets/exams/math7a-lx-mid-2025/q3_b.png', '第3题选项B：横放三棱柱几何体示意图', 120);
+  setImg(['math7a-lx-mid25-q3-c'], 'assets/exams/math7a-lx-mid-2025/q3_c.png', '第3题选项C：圆锥几何体示意图', 120);
+  setImg(['math7a-lx-mid25-q3-d'], 'assets/exams/math7a-lx-mid-2025/q3_d.png', '第3题选项D：圆柱几何体示意图', 110);
+  setImg(['math7a-lx-mid25-q6'], 'assets/exams/math7a-lx-mid-2025/q6.png', '第6题图：数轴上对应点a与b位置图', 280);
+  setImg(['math7a-lx-mid25-q15'], 'assets/exams/math7a-lx-mid-2025/q15.png', '第15题图1与图2：长方形纸片剪成四正方形一长方形拼入阴影周长图', 520);
+  setImg(['math7a-lx-mid25-q19'], 'assets/exams/math7a-lx-mid-2025/q19.png', '第19题图：6个小立方块几何体与从正面、左面、上面看网格图', 560);
+  setImg(['math7a-lx-mid25-q21'], 'assets/exams/math7a-lx-mid-2025/q21.png', '第21题图：长6a宽4a长方形空地池塘与半圆形阅读区绿化设计图', 380);
+  setImg(['math7a-lx-mid25-q22'], 'assets/exams/math7a-lx-mid-2025/q22.png', '第22题图：货车送货数轴标点底图（-6至8）', 480);
+  setImg(['math7a-lx-mid25-q23'], 'assets/exams/math7a-lx-mid-2025/q23.png', '第23题图：空心卷筒纸纸宽14cm、内径4cm、外径10cm尺寸图与实物图', 380);
+  setImg(['math7a-lx-mid25-q25'], 'assets/exams/math7a-lx-mid-2025/q25.png', '第25题图：三角形内部取n=1、n=2、n=3个点全三角剖分规律图', 580);
+
+  // =========================================================================
+  // 2026.04 济南市槐荫区九年级数学一模真题（22幅1:1纯白电子原卷3×超清配图）
+  // =========================================================================
+  setImg(['math9-hy-ym126-q2-stem'], 'assets/exams/math9-hy-ym1-2026/q2_stem.png', '第2题原图：L形直棱柱几何体', 170);
+  setImg(['math9-hy-ym126-q2-a'], 'assets/exams/math9-hy-ym1-2026/q2_a.png', '第2题选项A：水平带竖线矩形视图', 140);
+  setImg(['math9-hy-ym126-q2-b'], 'assets/exams/math9-hy-ym1-2026/q2_b.png', '第2题选项B：水平左侧竖线矩形视图', 140);
+  setImg(['math9-hy-ym126-q2-c'], 'assets/exams/math9-hy-ym1-2026/q2_c.png', '第2题选项C：无内部实线L形俯视图', 135);
+  setImg(['math9-hy-ym126-q2-d'], 'assets/exams/math9-hy-ym1-2026/q2_d.png', '第2题选项D：带十字分界线L形视图', 135);
+  setImg(['math9-hy-ym126-q4-a'], 'assets/exams/math9-hy-ym1-2026/q4_a.png', '第4题选项A：全等符号≌', 95);
+  setImg(['math9-hy-ym126-q4-b'], 'assets/exams/math9-hy-ym1-2026/q4_b.png', '第4题选项B：求和符号Σ', 90);
+  setImg(['math9-hy-ym126-q4-c'], 'assets/exams/math9-hy-ym1-2026/q4_c.png', '第4题选项C：相似符号∽', 95);
+  setImg(['math9-hy-ym126-q4-d'], 'assets/exams/math9-hy-ym1-2026/q4_d.png', '第4题选项D：无穷大符号∞', 95);
+  setImg(['math9-hy-ym126-q6'], 'assets/exams/math9-hy-ym1-2026/q6.png', '第6题图：正五边形ABCDE边AE与CD延长线交于点F', 240);
+  setImg(['math9-hy-ym126-q9'], 'assets/exams/math9-hy-ym1-2026/q9.png', '第9题图：△ABC中角平分线BD与中垂线PQ双尺规作图', 280);
+  setImg(['math9-hy-ym126-q13'], 'assets/exams/math9-hy-ym1-2026/q13.png', '第13题图：平行线AB∥CD与角平分线FG、垂线GH图', 270);
+  setImg(['math9-hy-ym126-q14'], 'assets/exams/math9-hy-ym1-2026/q14.png', '第14题图：甲乙行程折线PQR与线段MN路程-时间图像', 280);
+  setImg(['math9-hy-ym126-q15'], 'assets/exams/math9-hy-ym1-2026/q15.png', '第15题图：矩形ABCD多步折叠至中线GM与CE上点D₁图', 260);
+  setImg(['math9-hy-ym126-q18'], 'assets/exams/math9-hy-ym1-2026/q18.png', '第18题图：菱形ABCD对角线AC延长线上点E连线图', 250);
+  setImg(['math9-hy-ym126-q19'], 'assets/exams/math9-hy-ym1-2026/q19.png', '第19题图1与图2：液晶显示器侧面图及18°舒适视线示意图', 480);
+  setImg(['math9-hy-ym126-q20'], 'assets/exams/math9-hy-ym1-2026/q20.png', '第20题图：以AB为直径半圆⊙O与切线PD垂直BC图', 260);
+  setImg(['math9-hy-ym126-q21'], 'assets/exams/math9-hy-ym1-2026/q21.png', '第21题图1与图2：数学竞赛成绩频数分布直方图与扇形统计图', 560);
+  setImg(['math9-hy-ym126-q23'], 'assets/exams/math9-hy-ym1-2026/q23.png', '第23题图1与图2：含30°与45°三角板旋转与反比例函数图象', 540);
+  setImg(['math9-hy-ym126-q24-12'], 'assets/exams/math9-hy-ym1-2026/q24_12.png', '第24题图1与图2：共顶点等积式相似先导与提炼模型图', 540);
+  setImg(['math9-hy-ym126-q24-3'], 'assets/exams/math9-hy-ym1-2026/q24_3.png', '第24题图3：直线MN定点B与AD·AC=8最值模型图', 420);
+  setImg(['math9-hy-ym126-q25'], 'assets/exams/math9-hy-ym1-2026/q25.png', '第25题图1与图2：抛物线y=-x²+2mx-m²+4与△MEF周长及定角压轴图', 560);
+
+  // =========================================================================
+  // 2026.05 济南市章丘区九年级二模数学真题（23幅1:1纯白电子原卷3×超清配图）
+  // =========================================================================
+  setImg(['math9-zq-ym226-q2-stem'], 'assets/exams/math9-zq-ym2-2026/q2_stem.png', '第2题原图：古代建筑榫卯构件示意图（榫与卯）', 280);
+  setImg(['math9-zq-ym226-q2-a'], 'assets/exams/math9-zq-ym2-2026/q2_a.png', '第2题选项A：带梯形缺口主视图', 130);
+  setImg(['math9-zq-ym226-q2-b'], 'assets/exams/math9-zq-ym2-2026/q2_b.png', '第2题选项B：竖向带虚线左视图', 95);
+  setImg(['math9-zq-ym226-q2-c'], 'assets/exams/math9-zq-ym2-2026/q2_c.png', '第2题选项C：内实外虚长方形俯视图', 150);
+  setImg(['math9-zq-ym226-q2-d'], 'assets/exams/math9-zq-ym2-2026/q2_d.png', '第2题选项D：内虚外实长方形视图', 150);
+  setImg(['math9-zq-ym226-q4-a'], 'assets/exams/math9-zq-ym2-2026/q4_a.png', '第4题选项A：六边形中心对称传统窗格图案', 110);
+  setImg(['math9-zq-ym226-q4-b'], 'assets/exams/math9-zq-ym2-2026/q4_b.png', '第4题选项B：交错旋转纹饰窗格图案', 110);
+  setImg(['math9-zq-ym226-q4-c'], 'assets/exams/math9-zq-ym2-2026/q4_c.png', '第4题选项C：编织斜格窗格图案', 110);
+  setImg(['math9-zq-ym226-q4-d'], 'assets/exams/math9-zq-ym2-2026/q4_d.png', '第4题选项D：扇形辐射轴对称窗格图案', 110);
+  setImg(['math9-zq-ym226-q6'], 'assets/exams/math9-zq-ym2-2026/q6.png', '第6题图：数轴上实数b与a的位置关系图', 240);
+  setImg(['math9-zq-ym226-q9'], 'assets/exams/math9-zq-ym2-2026/q9.png', '第9题图：Rt△ABC中垂直平分线BQ与角平分线AF尺规作图', 280);
+  setImg(['math9-zq-ym226-q12'], 'assets/exams/math9-zq-ym2-2026/q12.png', '第12题图：中国纸扇扇面高度AB与扇柄长度AC黄金分割图', 280);
+  setImg(['math9-zq-ym226-q13'], 'assets/exams/math9-zq-ym2-2026/q13.png', '第13题图：Rt△AOB中30°角扇形弧ACD与双块阴影面积图', 260);
+  setImg(['math9-zq-ym226-q14'], 'assets/exams/math9-zq-ym2-2026/q14.png', '第14题图：双反比例函数y₁=4k/x与y₂=k/x共线OA、OB与等腰△AOC图', 260);
+  setImg(['math9-zq-ym226-q15'], 'assets/exams/math9-zq-ym2-2026/q15.png', '第15题图：矩形纸片ABCD两次折叠折痕MN与FH示意图', 480);
+  setImg(['math9-zq-ym226-q18'], 'assets/exams/math9-zq-ym2-2026/q18.png', '第18题图：平行四边形ABCD中BC中点E连线延交F证矩形ABFC图', 260);
+  setImg(['math9-zq-ym226-q19'], 'assets/exams/math9-zq-ym2-2026/q19.png', '第19题图①②③：平开窗滑撑支架实物图与抽象平行四边形OCDE几何图', 560);
+  setImg(['math9-zq-ym226-q20'], 'assets/exams/math9-zq-ym2-2026/q20.png', '第20题图：⊙O切线CA与垂线ED、EG证明CF为切线综合图', 280);
+  setImg(['math9-zq-ym226-q21'], 'assets/exams/math9-zq-ym2-2026/q21.png', '第21题表与图：七年级每日课外阅读时长A-E五组频数均值表及扇形统计图', 580);
+  setImg(['math9-zq-ym226-q23'], 'assets/exams/math9-zq-ym2-2026/q23.png', '第23题图1、图2与备用图：直线AB与双曲线交点C、等积点E及正方形MDNF压轴图', 560);
+  setImg(['math9-zq-ym226-q24'], 'assets/exams/math9-zq-ym2-2026/q24.png', '第24题图①与图②：抛物线y=x²+bx+c倍角问题与对称轴定值DM+DN图', 520);
+  setImg(['math9-zq-ym226-q25-123'], 'assets/exams/math9-zq-ym2-2026/q25_123.png', '第25题图1、图2、图3：托里拆利60°旋转构造费马点思路图', 560);
+  setImg(['math9-zq-ym226-q25-456'], 'assets/exams/math9-zq-ym2-2026/q25_456.png', '第25题图4、图5与备用图：锐角三角形加权费马点与等边三角形作图压轴图', 560);
+
+  // =========================================================================
+  // 2026.05 济南市槐荫区九年级二模数学真题（24幅1:1纯白矢量PDF原卷3×超清配图）
+  // =========================================================================
+  setImg(['math9-hy-ym226-q2-stem'], 'assets/exams/math9-hy-ym2-2026/q2_stem.png', '第2题原图：四个相同小正方体搭建几何体与正面方向', 165);
+  setImg(['math9-hy-ym226-q2-a'], 'assets/exams/math9-hy-ym2-2026/q2_a.png', '第2题选项A：L形三格视图', 105);
+  setImg(['math9-hy-ym226-q2-b'], 'assets/exams/math9-hy-ym2-2026/q2_b.png', '第2题选项B：右开口倒L三格视图', 105);
+  setImg(['math9-hy-ym226-q2-c'], 'assets/exams/math9-hy-ym2-2026/q2_c.png', '第2题选项C：Γ形三格俯视图', 105);
+  setImg(['math9-hy-ym226-q2-d'], 'assets/exams/math9-hy-ym2-2026/q2_d.png', '第2题选项D：反L形三格视图', 105);
+  setImg(['math9-hy-ym226-q5'], 'assets/exams/math9-hy-ym2-2026/q5.png', '第5题图：数轴上实数a、0、b位置关系图', 280);
+  setImg(['math9-hy-ym226-q6-a'], 'assets/exams/math9-hy-ym2-2026/q6_a.png', '第6题选项A：三角尺摆放方式A', 155);
+  setImg(['math9-hy-ym226-q6-b'], 'assets/exams/math9-hy-ym2-2026/q6_b.png', '第6题选项B：三角尺平角扣直角互余摆放方式B', 145);
+  setImg(['math9-hy-ym226-q6-c'], 'assets/exams/math9-hy-ym2-2026/q6_c.png', '第6题选项C：三角尺摆放方式C', 135);
+  setImg(['math9-hy-ym226-q6-d'], 'assets/exams/math9-hy-ym2-2026/q6_d.png', '第6题选项D：三角尺邻补角摆放方式D', 145);
+  setImg(['math9-hy-ym226-q9'], 'assets/exams/math9-hy-ym2-2026/q9.png', '第9题图：Rt△ABC角平分线AD与中垂线GH双尺规作图', 260);
+  setImg(['math9-hy-ym226-q10'], 'assets/exams/math9-hy-ym2-2026/q10.png', '第10题图1与图2：正方形对角线动点P折线与y-x关系函数图象', 460);
+  setImg(['math9-hy-ym226-q12'], 'assets/exams/math9-hy-ym2-2026/q12.png', '第12题图：大正方形ABCD与对角线上小正方形A₁B₁C₁D₁对称阴影图', 230);
+  setImg(['math9-hy-ym226-q13'], 'assets/exams/math9-hy-ym2-2026/q13.png', '第13题图：正六边形ABCDEF以B为圆心AB为半径作弧AC图', 230);
+  setImg(['math9-hy-ym226-q14'], 'assets/exams/math9-hy-ym2-2026/q14.png', '第14题图：双反比例函数OA⊥OB且OA=√2OB示意图', 250);
+  setImg(['math9-hy-ym226-q15'], 'assets/exams/math9-hy-ym2-2026/q15.png', '第15题图：Rt△ACB外动点P(BP=1)与△ACP内费马点O最值图', 250);
+  setImg(['math9-hy-ym226-q18'], 'assets/exams/math9-hy-ym2-2026/q18.png', '第18题图：平行四边形ABCD对角线AC上点E、F全等证明图', 260);
+  setImg(['math9-hy-ym226-q19'], 'assets/exams/math9-hy-ym2-2026/q19.png', '第19题图1、图2、图3：机械手臂实物图与60°、135°/105°两种工况几何示意图', 560);
+  setImg(['math9-hy-ym226-q20'], 'assets/exams/math9-hy-ym2-2026/q20.png', '第20题图：⊙O直径AB内接△ABD与切线CD、垂线CG综合图', 280);
+  setImg(['math9-hy-ym226-q21'], 'assets/exams/math9-hy-ym2-2026/q21.png', '第21题图1与图2：社区服务天数条形统计图与扇形统计图', 560);
+  setImg(['math9-hy-ym226-q23'], 'assets/exams/math9-hy-ym2-2026/q23.png', '第23题图1、图2与备用图：一次函数与双曲线交点A、B及点M面积图', 580);
+  setImg(['math9-hy-ym226-q24'], 'assets/exams/math9-hy-ym2-2026/q24.png', '第24题图1、图2、图3：Rt△ABC绕点C旋转手拉手相似压轴三联图', 560);
+  setImg(['math9-hy-ym226-q25-12'], 'assets/exams/math9-hy-ym2-2026/q25_12.png', '第25题图1与图2：抛物线y=ax²+bx-4及铅垂相似线段EF、PD图', 520);
+  setImg(['math9-hy-ym226-q25-3'], 'assets/exams/math9-hy-ym2-2026/q25_3.png', '第25题图3：抛物线中定点G(0,-1)与关联动点M、N求GM+MN最值图', 250);
+
+  // =========================================================================
+  // 2025.12 济南市历城区万象新天学校九年级（上）数学月考真题（23幅1:1纯白电子原卷3×超清配图，含Q21全彩原图）
+  // =========================================================================
+  setImg(['math9a-lc-dec25-q1-stem'], 'assets/exams/math9a-lc-dec-2025/q1_stem.png', '第1题原图：扁长方体与左上圆柱组合几何体及正面方向', 175);
+  setImg(['math9a-lc-dec25-q1-a'], 'assets/exams/math9a-lc-dec-2025/q1_a.png', '第1题选项A：L形主视图', 120);
+  setImg(['math9a-lc-dec25-q1-b'], 'assets/exams/math9a-lc-dec-2025/q1_b.png', '第1题选项B：反L形视图', 120);
+  setImg(['math9a-lc-dec25-q1-c'], 'assets/exams/math9a-lc-dec-2025/q1_c.png', '第1题选项C：长方形含圆俯视图', 125);
+  setImg(['math9a-lc-dec25-q1-d'], 'assets/exams/math9a-lc-dec-2025/q1_d.png', '第1题选项D：倒T形视图', 125);
+  setImg(['math9a-lc-dec25-q2'], 'assets/exams/math9a-lc-dec-2025/q2.png', '第2题图：Rt△ABC直角三角形示意', 190);
+  setImg(['math9a-lc-dec25-q3'], 'assets/exams/math9a-lc-dec-2025/q3.png', '第3题图：平行线AD∥BE∥CF截线段图', 165);
+  setImg(['math9a-lc-dec25-q6'], 'assets/exams/math9a-lc-dec-2025/q6.png', '第6题图：以原点O为位似中心的△AOB与△COD位似图', 250);
+  setImg(['math9a-lc-dec25-q8-stem'], 'assets/exams/math9a-lc-dec-2025/q8_stem.png', '第8题原图：二次函数y=ax²+bx+c抛物线图象', 175);
+  setImg(['math9a-lc-dec25-q8-a'], 'assets/exams/math9a-lc-dec-2025/q8_a.png', '第8题选项A：一次函数与双曲线组合图象A', 150);
+  setImg(['math9a-lc-dec25-q8-b'], 'assets/exams/math9a-lc-dec-2025/q8_b.png', '第8题选项B：一次函数与双曲线组合图象B', 150);
+  setImg(['math9a-lc-dec25-q8-c'], 'assets/exams/math9a-lc-dec-2025/q8_c.png', '第8题选项C：一次函数与双曲线组合图象C', 150);
+  setImg(['math9a-lc-dec25-q8-d'], 'assets/exams/math9a-lc-dec-2025/q8_d.png', '第8题选项D：一次函数与双曲线组合图象D', 150);
+  setImg(['math9a-lc-dec25-q9'], 'assets/exams/math9a-lc-dec-2025/q9.png', '第9题图：第四象限矩形OABC对角线OB交双曲线于点D图', 250);
+  setImg(['math9a-lc-dec25-q10'], 'assets/exams/math9a-lc-dec-2025/q10.png', '第10题图：对称轴x=1过A(-1,0)抛物线图象', 220);
+  setImg(['math9a-lc-dec25-q15'], 'assets/exams/math9a-lc-dec-2025/q15.png', '第15题图：正方形ABCD中动点P、PQ⊥PA及AQ中点M路径图', 220);
+  setImg(['math9a-lc-dec25-q18'], 'assets/exams/math9a-lc-dec-2025/q18.png', '第18题图：菱形ABCD中边BC、CD上点E、F全等证明图', 230);
+  setImg(['math9a-lc-dec25-q19'], 'assets/exams/math9a-lc-dec-2025/q19.png', '第19题图：最关注的人工智能类型条形统计图与扇形统计图', 480);
+  setImg(['math9a-lc-dec25-q20'], 'assets/exams/math9a-lc-dec-2025/q20.png', '第20题图：平行四边形ABCD角平分线AF与点G相似综合图', 260);
+  setImg(['math9a-lc-dec25-q21'], 'assets/exams/math9a-lc-dec-2025/q21.png', '第21题图1与图2：丹山白塔全彩实景图及斜坡仰角测高示意图', 420);
+  setImg(['math9a-lc-dec25-q22'], 'assets/exams/math9a-lc-dec-2025/q22.png', '第22题图1与图2：反比例与一次函数交点A、B及AE顺时针旋转90°图', 520);
+  setImg(['math9a-lc-dec25-q23'], 'assets/exams/math9a-lc-dec-2025/q23.png', '第23题图1、图2、图3：等边、等腰直角与3:4:5直角手拉手相似三联图', 560);
+  setImg(['math9a-lc-dec25-q24'], 'assets/exams/math9a-lc-dec-2025/q24.png', '第24题图与备用图：抛物线过A、B、C与动点P垂距PD及15°角压轴图', 520);
+
+  // =========================================================================
+  // 2025.06 济南市市中区八年级（下）期末数学真题（22幅1:1纯白电子原卷3×超清配图，含Q1与Q7全彩原图）
+  // =========================================================================
+  setImg(['math8b-sz-fin25-q1-a'], 'assets/exams/math8b-sz-fin-2025/q1_a.png', '第1题选项A全彩原图：山东博物馆亚醜钺正面图', 110);
+  setImg(['math8b-sz-fin25-q1-b'], 'assets/exams/math8b-sz-fin-2025/q1_b.png', '第1题选项B全彩原图：山东博物馆青铜簋正面图', 135);
+  setImg(['math8b-sz-fin25-q1-c'], 'assets/exams/math8b-sz-fin-2025/q1_c.png', '第1题选项C全彩原图：山东博物馆圆形玉璧正面图', 105);
+  setImg(['math8b-sz-fin25-q1-d'], 'assets/exams/math8b-sz-fin-2025/q1_d.png', '第1题选项D全彩原图：山东博物馆蛋壳黑陶高柄杯正面图', 75);
+  setImg(['math8b-sz-fin25-q4'], 'assets/exams/math8b-sz-fin-2025/q4.png', '第4题图：AB⊥BD与CD⊥BD直角三角形全等判定图', 250);
+  setImg(['math8b-sz-fin25-q5'], 'assets/exams/math8b-sz-fin-2025/q5.png', '第5题图：刻度尺测量Rt△ABC斜边中线CD示意图', 290);
+  setImg(['math8b-sz-fin25-q7'], 'assets/exams/math8b-sz-fin-2025/q7.png', '第7题全彩原图：古建筑正八边形八角空窗实景图', 170);
+  setImg(['math8b-sz-fin25-q8'], 'assets/exams/math8b-sz-fin-2025/q8.png', '第8题图：正方形空地中心圆形喷泉与四角扇形水池示意图', 175);
+  setImg(['math8b-sz-fin25-q9'], 'assets/exams/math8b-sz-fin-2025/q9.png', '第9题图：△ABC绕点C顺时针旋转60°得△DEC几何图', 235);
+  setImg(['math8b-sz-fin25-q13'], 'assets/exams/math8b-sz-fin-2025/q13.png', '第13题图：直线y=k₁x+b与y=k₂x交于(-1,-2)图象', 225);
+  setImg(['math8b-sz-fin25-q14'], 'assets/exams/math8b-sz-fin-2025/q14.png', '第14题图：角平分线AP与垂直平分线DE尺规作图示意', 270);
+  setImg(['math8b-sz-fin25-q15'], 'assets/exams/math8b-sz-fin-2025/q15.png', '第15题图：菱形ABCD中EF∥AD及CE中点G最值图', 260);
+  setImg(['math8b-sz-fin25-q18'], 'assets/exams/math8b-sz-fin-2025/q18.png', '第18题图：平行四边形ABCD中AE⊥BD、CF⊥BD证明图', 240);
+  setImg(['math8b-sz-fin25-q20'], 'assets/exams/math8b-sz-fin-2025/q20.png', '第20题图：平面直角坐标系网格△ABC与△DEF变换图', 290);
+  setImg(['math8b-sz-fin25-q21'], 'assets/exams/math8b-sz-fin-2025/q21.png', '第21题图1、图2、图3：新台灯连杆转动测角测高三联图', 520);
+  setImg(['math8b-sz-fin25-q23'], 'assets/exams/math8b-sz-fin-2025/q23.png', '第23题图：第四象限动点P与四边形ABCD面积最值图', 235);
+  setImg(['math8b-sz-fin25-q24-1'], 'assets/exams/math8b-sz-fin-2025/q24_1.png', '第24题图1：直线y=2x+4与直线BC坐标系基础图', 240);
+  setImg(['math8b-sz-fin25-q24-2'], 'assets/exams/math8b-sz-fin-2025/q24_2.png', '第24题图2：△ABC沿射线CA方向平移B′C′过点D图', 280);
+  setImg(['math8b-sz-fin25-q24-34'], 'assets/exams/math8b-sz-fin-2025/q24_34.png', '第24题图3与备用图：沿射线BC平移3√2与等腰直角压轴图', 490);
+  setImg(['math8b-sz-fin25-q25-1'], 'assets/exams/math8b-sz-fin-2025/q25_1.png', '第25题图1：正方形ABCD中AE=BF十字架模型图', 215);
+  setImg(['math8b-sz-fin25-q25-2'], 'assets/exams/math8b-sz-fin-2025/q25_2.png', '第25题图2：正方形DE⊥AF及中点M、N连线OM、ON图', 215);
+  setImg(['math8b-sz-fin25-q25-3'], 'assets/exams/math8b-sz-fin-2025/q25_3.png', '第25题图3：边长为8的正方形沿BE折叠压轴图', 215);
+
+  // =========================================================================
+  // 2026.01 济南市槐荫区八年级（上）期末数学真题（23幅1:1纯白电子原卷3×超清配图）
+  // =========================================================================
+  setImg(['math8a-hy-fin26-q1-a'], 'assets/exams/math8a-hy-fin-2026/q1_a.png', '第1题选项A：因为符号', 75);
+  setImg(['math8a-hy-fin26-q1-b'], 'assets/exams/math8a-hy-fin-2026/q1_b.png', '第1题选项B：二次根号', 75);
+  setImg(['math8a-hy-fin26-q1-c'], 'assets/exams/math8a-hy-fin-2026/q1_c.png', '第1题选项C：相似符号', 80);
+  setImg(['math8a-hy-fin26-q1-d'], 'assets/exams/math8a-hy-fin-2026/q1_d.png', '第1题选项D：垂直符号', 75);
+  setImg(['math8a-hy-fin26-q3'], 'assets/exams/math8a-hy-fin-2026/q3.png', '第3题图：BC∥EF及△ABC角度计算图', 175);
+  setImg(['math8a-hy-fin26-q6'], 'assets/exams/math8a-hy-fin-2026/q6.png', '第6题图：一次函数y=kx+b过点A(1,2)图象', 220);
+  setImg(['math8a-hy-fin26-q7'], 'assets/exams/math8a-hy-fin-2026/q7.png', '第7题图：线段AB平移至CD坐标图', 235);
+  setImg(['math8a-hy-fin26-q8'], 'assets/exams/math8a-hy-fin-2026/q8.png', '第8题图：等腰△ABC作AB垂直平分线尺规图', 235);
+  setImg(['math8a-hy-fin26-q9'], 'assets/exams/math8a-hy-fin-2026/q9.png', '第9题图：送餐机器人小A与小I路程时间分段图象', 420);
+  setImg(['math8a-hy-fin26-q10'], 'assets/exams/math8a-hy-fin-2026/q10.png', '第10题图：长方形ABCD沿DE折叠压轴图', 210);
+  setImg(['math8a-hy-fin26-q12'], 'assets/exams/math8a-hy-fin-2026/q12.png', '第12题图：数轴表示不等式组解集图', 240);
+  setImg(['math8a-hy-fin26-q13'], 'assets/exams/math8a-hy-fin-2026/q13.png', '第13题图：学生体重箱线图', 155);
+  setImg(['math8a-hy-fin26-q14'], 'assets/exams/math8a-hy-fin-2026/q14.png', '第14题图：倾斜簸箕绕点A顺时针旋转示意图', 250);
+  setImg(['math8a-hy-fin26-q16'], 'assets/exams/math8a-hy-fin-2026/q16.png', '第16题图：对角线AC⊥BD四边形ABCD最值图', 200);
+  setImg(['math8a-hy-fin26-q19'], 'assets/exams/math8a-hy-fin-2026/q19.png', '第19题图：Rt△ADE与Rt△BEC全等证明图', 180);
+  setImg(['math8a-hy-fin26-q20'], 'assets/exams/math8a-hy-fin-2026/q20.png', '第20题图：正方形网格坐标系△ABC变换图', 260);
+  setImg(['math8a-hy-fin26-q21'], 'assets/exams/math8a-hy-fin-2026/q21.png', '第21题图：等腰△ABC垂线DE交CA延长线于F图', 190);
+  setImg(['math8a-hy-fin26-q25-12'], 'assets/exams/math8a-hy-fin-2026/q25_12.png', '第25题图1与图2：等边△ABC动点M、N与辅助线MP∥NC图', 410);
+  setImg(['math8a-hy-fin26-q25-3'], 'assets/exams/math8a-hy-fin-2026/q25_3.png', '第25题图3：过M作ME⊥AB定值ED图', 225);
+  setImg(['math8a-hy-fin26-q25-4'], 'assets/exams/math8a-hy-fin-2026/q25_4.png', '第25题图4：MN绕M顺时针旋转60°得MF压轴图', 235);
+  setImg(['math8a-hy-fin26-q26-1'], 'assets/exams/math8a-hy-fin-2026/q26_1.png', '第26题图1：Rt△ABC角平分线BD先导图', 195);
+  setImg(['math8a-hy-fin26-q26-23'], 'assets/exams/math8a-hy-fin-2026/q26_23.png', '第26题图2与图3：三角形内角平分线定理面积法证明图', 380);
+  setImg(['math8a-hy-fin26-q26-4'], 'assets/exams/math8a-hy-fin-2026/q26_4.png', '第26题图4：直线y=-(4/3)x+4角平分线坐标压轴图', 195);
+
+  // =========================================================================
+  // 2025.11 济南市历城区七年级（上）期中数学真题（16幅1:1纯白电子原卷3×超清配图）
+  // =========================================================================
+  setImg(['math7a-lc-mid25-q2-stem'], 'assets/exams/math7a-lc-mid-2025/q2_stem.png', '第2题原图：绕虚线旋转的平面图形', 95);
+  setImg(['math7a-lc-mid25-q2-a'], 'assets/exams/math7a-lc-mid-2025/q2_a.png', '第2题选项A：圆锥', 80);
+  setImg(['math7a-lc-mid25-q2-b'], 'assets/exams/math7a-lc-mid-2025/q2_b.png', '第2题选项B：上圆锥下圆柱', 80);
+  setImg(['math7a-lc-mid25-q2-c'], 'assets/exams/math7a-lc-mid-2025/q2_c.png', '第2题选项C：上下双圆锥夹圆柱', 80);
+  setImg(['math7a-lc-mid25-q2-d'], 'assets/exams/math7a-lc-mid-2025/q2_d.png', '第2题选项D：圆柱', 80);
+  setImg(['math7a-lc-mid25-q5'], 'assets/exams/math7a-lc-mid-2025/q5.png', '第5题图1与图2：圆柱形粮仓模型与侧面展开最短路径图', 340);
+  setImg(['math7a-lc-mid25-q7'], 'assets/exams/math7a-lc-mid-2025/q7.png', '第7题图：正方形ABCD沿BE折叠图', 180);
+  setImg(['math7a-lc-mid25-q8'], 'assets/exams/math7a-lc-mid-2025/q8.png', '第8题图：四个正方体组合模型与墙面“L”形三格空隙图', 470);
+  setImg(['math7a-lc-mid25-q9'], 'assets/exams/math7a-lc-mid-2025/q9.png', '第9题图：数轴上下方块规律图1至图4', 440);
+  setImg(['math7a-lc-mid25-q10'], 'assets/exams/math7a-lc-mid-2025/q10.png', '第10题图：幻圆游戏内外两圈数阵图', 210);
+  setImg(['math7a-lc-mid25-q13'], 'assets/exams/math7a-lc-mid-2025/q13.png', '第13题图：正方体表面展开图', 175);
+  setImg(['math7a-lc-mid25-q15'], 'assets/exams/math7a-lc-mid-2025/q15.png', '第15题图：折线M-P-N与折中点Q示意图', 225);
+  setImg(['math7a-lc-mid25-q18'], 'assets/exams/math7a-lc-mid-2025/q18.png', '第18题图：数轴刻度与有理数a、A、b、B位置图', 390);
+  setImg(['math7a-lc-mid25-q19'], 'assets/exams/math7a-lc-mid-2025/q19.png', '第19题图：平面内三点A、B、C作图题', 185);
+  setImg(['math7a-lc-mid25-q23'], 'assets/exams/math7a-lc-mid-2025/q23.png', '第23题图1与图2：古老水车实景图与8等分旋转示意图', 400);
+  setImg(['math7a-lc-mid25-q24'], 'assets/exams/math7a-lc-mid-2025/q24.png', '第24题图：数轴上A(-6)与B(5)距离示意图', 380);
+
+  // =========================================================================
+  // 2025.11 济南市槐荫区七年级（上）期中数学真题（18幅1:1纯白官方电子原卷4×超清配图）
+  // =========================================================================
+  setImg(['math7a-hy-mid25-q2-stem'], 'assets/exams/math7a-hy-mid-2025/q2_stem.png', '第2题原图：几何体从正面看示意图', 180);
+  setImg(['math7a-hy-mid25-q2-a'], 'assets/exams/math7a-hy-mid-2025/q2_a.png', '第2题选项A', 80);
+  setImg(['math7a-hy-mid25-q2-b'], 'assets/exams/math7a-hy-mid-2025/q2_b.png', '第2题选项B', 80);
+  setImg(['math7a-hy-mid25-q2-c'], 'assets/exams/math7a-hy-mid-2025/q2_c.png', '第2题选项C', 95);
+  setImg(['math7a-hy-mid25-q2-d'], 'assets/exams/math7a-hy-mid-2025/q2_d.png', '第2题选项D', 95);
+  setImg(['math7a-hy-mid25-q9'], 'assets/exams/math7a-hy-mid-2025/q9.png', '第9题图：数轴上有理数a、b、c位置示意图', 310);
+  setImg(['math7a-hy-mid25-q10'], 'assets/exams/math7a-hy-mid-2025/q10.png', '第10题图1与图2：中国结与第1至3个平面规律图形', 500);
+  setImg(['math7a-hy-mid25-q12'], 'assets/exams/math7a-hy-mid-2025/q12.png', '第12题图：直角三角形小旗子绕旗杆旋转图', 135);
+  setImg(['math7a-hy-mid25-q13'], 'assets/exams/math7a-hy-mid-2025/q13.png', '第13题图：正方体礼盒“仁义礼智信孝”平面展开图', 210);
+  setImg(['math7a-hy-mid25-q14'], 'assets/exams/math7a-hy-mid-2025/q14.png', '第14题图：循环程序计算流程图', 500);
+  setImg(['math7a-hy-mid25-q15'], 'assets/exams/math7a-hy-mid-2025/q15.png', '第15题图1与图2：《九章算术注》算筹正负数运算示意图', 520);
+  setImg(['math7a-hy-mid25-q17'], 'assets/exams/math7a-hy-mid-2025/q17.png', '第17题图：标数数轴图', 380);
+  setImg(['math7a-hy-mid25-q20-models'], 'assets/exams/math7a-hy-mid-2025/q20_models.png', '第20题甲图、乙图、丙图：小立方块组合几何体与俯视图', 480);
+  setImg(['math7a-hy-mid25-q20-grids'], 'assets/exams/math7a-hy-mid-2025/q20_grids.png', '第20题网格图：甲图从上面看与乙图从正面看虚线网格', 380);
+  setImg(['math7a-hy-mid25-q23'], 'assets/exams/math7a-hy-mid-2025/q23.png', '第23题图：长方形游乐场与A区B区示意图', 360);
+  setImg(['math7a-hy-mid25-q24-nets'], 'assets/exams/math7a-hy-mid-2025/q24_nets.png', '第24题(1)图①至⑥：正方体表面展开图辨析', 520);
+  setImg(['math7a-hy-mid25-q24-boxes'], 'assets/exams/math7a-hy-mid-2025/q24_boxes.png', '第24题图1与图2：无盖与有盖长方体纸盒剪折示意图', 500);
+  setImg(['math7a-hy-mid25-q26'], 'assets/exams/math7a-hy-mid-2025/q26.png', '第26题图1、图2与备用图：数轴一次与二次跳跃点压轴图', 380);
+
+  // =========================================================================
+  // 2026.01 济南市槐荫区七年级（上）期末数学真题（11幅1:1纯白官方印刷原卷4×超清配图）
+  // =========================================================================
+  setImg(['math7a-hy-fin26-q4'], 'assets/exams/math7a-hy-fin-2026/q4.png', '第4题图：圆锥平面展开图', 165);
+  setImg(['math7a-hy-fin26-q9'], 'assets/exams/math7a-hy-fin-2026/q9.png', '第9题图：尺规作角∠A₁O₁B₁=∠AOB作图痕迹图', 430);
+  setImg(['math7a-hy-fin26-q10'], 'assets/exams/math7a-hy-fin-2026/q10.png', '第10题图：正六边形低多边形风格三角剖分规律图', 520);
+  setImg(['math7a-hy-fin26-q11'], 'assets/exams/math7a-hy-fin-2026/q11.png', '第11题图：木工师傅用墨斗弹墨线示意图', 210);
+  setImg(['math7a-hy-fin26-q12'], 'assets/exams/math7a-hy-fin-2026/q12.png', '第12题图：直线AB上点O与∠AOC、∠BOC图', 260);
+  setImg(['math7a-hy-fin26-q20'], 'assets/exams/math7a-hy-fin-2026/q20.png', '第20题图：平面内四点A、B、C、D尺规作图题', 280);
+  setImg(['math7a-hy-fin26-q21'], 'assets/exams/math7a-hy-fin-2026/q21.png', '第21题图：大、小两种中国结示意图', 250);
+  setImg(['math7a-hy-fin26-q22'], 'assets/exams/math7a-hy-fin-2026/q22.png', '第22题图：平均每周体育锻炼时长频数直方图与扇形统计图', 420);
+  setImg(['math7a-hy-fin26-q24'], 'assets/exams/math7a-hy-fin-2026/q24.png', '第24题图1至图3：直线AB上方射线OC与直角三角板DOE旋转图', 560);
+  setImg(['math7a-hy-fin26-q25'], 'assets/exams/math7a-hy-fin-2026/q25.png', '第25题图1至图4：数形结合平方差与完全平方公式拼图', 560);
+  setImg(['math7a-hy-fin26-q26'], 'assets/exams/math7a-hy-fin-2026/q26.png', '第26题图：数轴-6至6动点距离示意图', 420);
+
+  // =========================================================================
+  // 2026.01 济南市天桥区七年级（上）期末数学真题（15幅1:1纯白官方印刷原卷4×超清配图）
+  // =========================================================================
+  setImg(['math7a-tq-fin26-q3-stem'], 'assets/exams/math7a-tq-fin-2026/q3_stem.png', '第3题图：6个小正方体搭成的几何体', 155);
+  setImg(['math7a-tq-fin26-q3-a'], 'assets/exams/math7a-tq-fin-2026/q3_a.png', '第3题选项A', 90);
+  setImg(['math7a-tq-fin26-q3-b'], 'assets/exams/math7a-tq-fin-2026/q3_b.png', '第3题选项B', 115);
+  setImg(['math7a-tq-fin26-q3-c'], 'assets/exams/math7a-tq-fin-2026/q3_c.png', '第3题选项C', 115);
+  setImg(['math7a-tq-fin26-q3-d'], 'assets/exams/math7a-tq-fin-2026/q3_d.png', '第3题选项D', 90);
+  setImg(['math7a-tq-fin26-q5'], 'assets/exams/math7a-tq-fin-2026/q5.png', '第5题图：数轴上有理数a、b位置示意图', 330);
+  setImg(['math7a-tq-fin26-q7'], 'assets/exams/math7a-tq-fin-2026/q7.png', '第7题图：一副三角板拼接角∠ABC示意图', 260);
+  setImg(['math7a-tq-fin26-q8'], 'assets/exams/math7a-tq-fin-2026/q8.png', '第8题图①至图③：正方形剪拼新长方形示意图', 480);
+  setImg(['math7a-tq-fin26-q10'], 'assets/exams/math7a-tq-fin-2026/q10.png', '第10题图：第1至第4个小圆规律摆放图形', 500);
+  setImg(['math7a-tq-fin26-q14'], 'assets/exams/math7a-tq-fin-2026/q14.png', '第14题图：线段延长线与中点D示意图', 350);
+  setImg(['math7a-tq-fin26-q15'], 'assets/exams/math7a-tq-fin-2026/q15.png', '第15题图：杨辉三角与莱布尼茨三角形数阵图', 470);
+  setImg(['math7a-tq-fin26-q18'], 'assets/exams/math7a-tq-fin-2026/q18.png', '第18题图：几何体与三视图虚线网格图', 520);
+  setImg(['math7a-tq-fin26-q20'], 'assets/exams/math7a-tq-fin-2026/q20.png', '第20题图：角平分线求∠AOE示意图', 260);
+  setImg(['math7a-tq-fin26-q22'], 'assets/exams/math7a-tq-fin-2026/q22.png', '第22题图：航天知识竞答频数分布直方图与扇形统计图', 450);
+  setImg(['math7a-tq-fin26-q25'], 'assets/exams/math7a-tq-fin-2026/q25.png', '第25题图1与图2：数轴动点与旋转动角压轴图', 460);
+
+  // =========================================================================
+  // 2025.11 济南市市中区九年级（上）期中数学真题（27幅1:1纯白官方电子原卷4×超清配图）
+  // =========================================================================
+  setImg(['math9a-sz-mid25-q1-stem'], 'assets/exams/math9a-sz-mid-2025/q1_stem.png', '第1题图：空心卷纸正面示意图', 135);
+  setImg(['math9a-sz-mid25-q1-a'], 'assets/exams/math9a-sz-mid-2025/q1_a.png', '第1题选项A', 95);
+  setImg(['math9a-sz-mid25-q1-b'], 'assets/exams/math9a-sz-mid-2025/q1_b.png', '第1题选项B', 95);
+  setImg(['math9a-sz-mid25-q1-c'], 'assets/exams/math9a-sz-mid-2025/q1_c.png', '第1题选项C', 95);
+  setImg(['math9a-sz-mid25-q1-d'], 'assets/exams/math9a-sz-mid-2025/q1_d.png', '第1题选项D', 95);
+  setImg(['math9a-sz-mid25-q3'], 'assets/exams/math9a-sz-mid-2025/q3.png', '第3题图：直角三角形ABC示意图', 210);
+  setImg(['math9a-sz-mid25-q5'], 'assets/exams/math9a-sz-mid-2025/q5.png', '第5题图：三个相似判别三角形①②③', 440);
+  setImg(['math9a-sz-mid25-q6'], 'assets/exams/math9a-sz-mid-2025/q6.png', '第6题图：平行线l₁∥l₂∥l₃分线段成比例', 250);
+  setImg(['math9a-sz-mid25-q7-a'], 'assets/exams/math9a-sz-mid-2025/q7_a.png', '第7题选项A函数图象', 120);
+  setImg(['math9a-sz-mid25-q7-b'], 'assets/exams/math9a-sz-mid-2025/q7_b.png', '第7题选项B函数图象', 120);
+  setImg(['math9a-sz-mid25-q7-c'], 'assets/exams/math9a-sz-mid-2025/q7_c.png', '第7题选项C函数图象', 120);
+  setImg(['math9a-sz-mid25-q7-d'], 'assets/exams/math9a-sz-mid-2025/q7_d.png', '第7题选项D函数图象', 120);
+  setImg(['math9a-sz-mid25-q8'], 'assets/exams/math9a-sz-mid-2025/q8.png', '第8题图：方格纸中格点△ABC示意图', 290);
+  setImg(['math9a-sz-mid25-q9'], 'assets/exams/math9a-sz-mid-2025/q9.png', '第9题图：平行四边形ABCD中点相似构型', 250);
+  setImg(['math9a-sz-mid25-q12'], 'assets/exams/math9a-sz-mid-2025/q12.png', '第12题图：相似三角形测池塘长度AB示意图', 200);
+  setImg(['math9a-sz-mid25-q13'], 'assets/exams/math9a-sz-mid-2025/q13.png', '第13题图：反比例函数图象与△ABC面积', 235);
+  setImg(['math9a-sz-mid25-q14'], 'assets/exams/math9a-sz-mid-2025/q14.png', '第14题图：正方体部分展开图与直角三角形', 260);
+  setImg(['math9a-sz-mid25-q15'], 'assets/exams/math9a-sz-mid-2025/q15.png', '第15题图：矩形OABC翻折与双曲线压轴图', 270);
+  setImg(['math9a-sz-mid25-q17'], 'assets/exams/math9a-sz-mid-2025/q17.png', '第17题图：△ABC子母相似模型图', 230);
+  setImg(['math9a-sz-mid25-q18'], 'assets/exams/math9a-sz-mid-2025/q18.png', '第18题图：△ABC解直角三角形求面积', 270);
+  setImg(['math9a-sz-mid25-q19'], 'assets/exams/math9a-sz-mid-2025/q19.png', '第19题图：坐标系网格中△OAB位似作图', 310);
+  setImg(['math9a-sz-mid25-q20'], 'assets/exams/math9a-sz-mid-2025/q20.png', '第20题图：四种非物质文化遗产手工艺品卡片', 520);
+  setImg(['math9a-sz-mid25-q21'], 'assets/exams/math9a-sz-mid-2025/q21.png', '第21题图：撕角正方形网格与反比例函数图象', 260);
+  setImg(['math9a-sz-mid25-q22'], 'assets/exams/math9a-sz-mid-2025/q22.png', '第22题图1至图3：小车定滑轮提物解直角三角形', 520);
+  setImg(['math9a-sz-mid25-q23'], 'assets/exams/math9a-sz-mid-2025/q23.png', '第23题图：教室消毒效果效力与时间分段函数图象', 300);
+  setImg(['math9a-sz-mid25-q24'], 'assets/exams/math9a-sz-mid-2025/q24.png', '第24题图1、图2与备用图：直线与双曲线综合压轴图', 540);
+  setImg(['math9a-sz-mid25-q25'], 'assets/exams/math9a-sz-mid-2025/q25.png', '第25题图1至图3：正方形与菱形旋转放缩综合探究图', 560);
+
+  // =========================================================================
+  // 2025.11 济南市天桥区九年级（上）期中数学真题（25幅1:1纯白官方印刷原卷4×超清配图）
+  // =========================================================================
+  setImg(['math9a-tq-mid25-q1-stem'], 'assets/exams/math9a-tq-mid-2025/q1_stem.png', '第1题图：5个小正方体搭成的几何体', 165);
+  setImg(['math9a-tq-mid25-q1-a'], 'assets/exams/math9a-tq-mid-2025/q1_a.png', '第1题选项A主视图', 110);
+  setImg(['math9a-tq-mid25-q1-b'], 'assets/exams/math9a-tq-mid-2025/q1_b.png', '第1题选项B主视图', 110);
+  setImg(['math9a-tq-mid25-q1-c'], 'assets/exams/math9a-tq-mid-2025/q1_c.png', '第1题选项C主视图', 110);
+  setImg(['math9a-tq-mid25-q1-d'], 'assets/exams/math9a-tq-mid-2025/q1_d.png', '第1题选项D主视图', 110);
+  setImg(['math9a-tq-mid25-q3'], 'assets/exams/math9a-tq-mid-2025/q3.png', '第3题图：△ABC中位线DE示意图', 235);
+  setImg(['math9a-tq-mid25-q6'], 'assets/exams/math9a-tq-mid-2025/q6.png', '第6题图：矩形场地ABCD三条小路示意图', 245);
+  setImg(['math9a-tq-mid25-q8-a'], 'assets/exams/math9a-tq-mid-2025/q8_a.png', '第8题选项A函数图象', 135);
+  setImg(['math9a-tq-mid25-q8-b'], 'assets/exams/math9a-tq-mid-2025/q8_b.png', '第8题选项B函数图象', 135);
+  setImg(['math9a-tq-mid25-q8-c'], 'assets/exams/math9a-tq-mid-2025/q8_c.png', '第8题选项C函数图象', 135);
+  setImg(['math9a-tq-mid25-q8-d'], 'assets/exams/math9a-tq-mid-2025/q8_d.png', '第8题选项D函数图象', 135);
+  setImg(['math9a-tq-mid25-q9'], 'assets/exams/math9a-tq-mid-2025/q9.png', '第9题图：玻璃瓶装水黄金分割音符示意图', 155);
+  setImg(['math9a-tq-mid25-q10'], 'assets/exams/math9a-tq-mid-2025/q10.png', '第10题图：正方形ABCD动点垂直相似压轴图', 250);
+  setImg(['math9a-tq-mid25-q13'], 'assets/exams/math9a-tq-mid-2025/q13.png', '第13题图：配紫色双转盘游戏图', 265);
+  setImg(['math9a-tq-mid25-q15'], 'assets/exams/math9a-tq-mid-2025/q15.png', '第15题图：正方形ABCD中点三线交点图', 210);
+  setImg(['math9a-tq-mid25-q17'], 'assets/exams/math9a-tq-mid-2025/q17.png', '第17题图：矩形ABCD全等证明图', 240);
+  setImg(['math9a-tq-mid25-q18'], 'assets/exams/math9a-tq-mid-2025/q18.png', '第18题图：平行四边形ABCD相似三角形图', 245);
+  setImg(['math9a-tq-mid25-q19'], 'assets/exams/math9a-tq-mid-2025/q19.png', '第19题图：坐标系网格中△OAB位似作图', 310);
+  setImg(['math9a-tq-mid25-q20'], 'assets/exams/math9a-tq-mid-2025/q20.png', '第20题图：中位线与矩形DFCG综合图', 240);
+  setImg(['math9a-tq-mid25-q22-pie'], 'assets/exams/math9a-tq-mid-2025/q22_pie.png', '第22题图：八年级被抽取的学生得分扇形统计图', 290);
+  setImg(['math9a-tq-mid25-q22-table'], 'assets/exams/math9a-tq-mid-2025/q22_table.png', '第22题表：八、九年级被抽取的学生得分统计表', 520);
+  setImg(['math9a-tq-mid25-q23-graph'], 'assets/exams/math9a-tq-mid-2025/q23_graph.png', '第23题图：材料加热与自然降温温度-时间函数图象', 280);
+  setImg(['math9a-tq-mid25-q23-table'], 'assets/exams/math9a-tq-mid-2025/q23_table.png', '第23题表：恒温60°C与间歇加热两种方案对比表', 520);
+  setImg(['math9a-tq-mid25-q24'], 'assets/exams/math9a-tq-mid-2025/q24.png', '第24题图：直线y=2x+2与双曲线y=k/x综合图', 275);
+  setImg(['math9a-tq-mid25-q25'], 'assets/exams/math9a-tq-mid-2025/q25.png', '第25题图1、图2与备用图：一线三等角与等腰三角形分类探究图', 560);
+
+  // =========================================================================
+  // 2025.01 济南市市中区七年级（上）期末数学真题（18幅1:1纯白官方印刷原卷4×超清配图）
+  // =========================================================================
+  setImg(['math7a-sz-fin25-q2-a'], 'assets/exams/math7a-sz-fin-2025/q2_a.png', '第2题选项A：三棱柱', 110);
+  setImg(['math7a-sz-fin25-q2-b'], 'assets/exams/math7a-sz-fin-2025/q2_b.png', '第2题选项B：球体', 100);
+  setImg(['math7a-sz-fin25-q2-c'], 'assets/exams/math7a-sz-fin-2025/q2_c.png', '第2题选项C：圆锥', 105);
+  setImg(['math7a-sz-fin25-q2-d'], 'assets/exams/math7a-sz-fin-2025/q2_d.png', '第2题选项D：圆柱', 90);
+  setImg(['math7a-sz-fin25-q7'], 'assets/exams/math7a-sz-fin-2025/q7.png', '第7题图：尺规作等角痕迹示意图', 310);
+  setImg(['math7a-sz-fin25-q9'], 'assets/exams/math7a-sz-fin-2025/q9.png', '第9题图：绳子AB沿M、N对折示意图', 330);
+  setImg(['math7a-sz-fin25-q10'], 'assets/exams/math7a-sz-fin-2025/q10.png', '第10题图：杨辉三角前五行数阵', 350);
+  setImg(['math7a-sz-fin25-q14'], 'assets/exams/math7a-sz-fin-2025/q14.png', '第14题图：长方形纸片ABCD沿AE折叠图', 240);
+  setImg(['math7a-sz-fin25-q15'], 'assets/exams/math7a-sz-fin-2025/q15.png', '第15题图：塑料杯子叠放高度示意图', 410);
+  setImg(['math7a-sz-fin25-q16'], 'assets/exams/math7a-sz-fin-2025/q16.png', '第16题图：长a宽2长方形纸片示意图', 235);
+  setImg(['math7a-sz-fin25-q17'], 'assets/exams/math7a-sz-fin-2025/q17.png', '第17题图：7个小正方体几何体与三视图方格', 480);
+  setImg(['math7a-sz-fin25-q21'], 'assets/exams/math7a-sz-fin-2025/q21.png', '第21题图：线段AC及中点D示意图', 310);
+  setImg(['math7a-sz-fin25-q22-t1'], 'assets/exams/math7a-sz-fin-2025/q22_t1.png', '第22题表1：小刚家上半年用电情况表', 490);
+  setImg(['math7a-sz-fin25-q22-t2'], 'assets/exams/math7a-sz-fin-2025/q22_t2.png', '第22题表2：阶梯电价收费标准表', 470);
+  setImg(['math7a-sz-fin25-q23'], 'assets/exams/math7a-sz-fin-2025/q23.png', '第23题图：阳光体育项目条形与扇形统计图', 470);
+  setImg(['math7a-sz-fin25-q24'], 'assets/exams/math7a-sz-fin-2025/q24.png', '第24题表：知识竞赛A、B得分情况表', 370);
+  setImg(['math7a-sz-fin25-q25'], 'assets/exams/math7a-sz-fin-2025/q25.png', '第25题表：平面n点连线规律探究图表', 540);
+  setImg(['math7a-sz-fin25-q26'], 'assets/exams/math7a-sz-fin-2025/q26.png', '第26题图1至图3：三角尺COD旋转动角压轴图', 560);
+
+  // =========================================================================
+  // 2025.06 济南市天桥区七年级（下）期末数学真题（23幅1:1纯白官方印刷原卷4×超清配图）
+  // =========================================================================
+  setImg(['math7b-tq-fin25-q1-a'], 'assets/exams/math7b-tq-fin-2025/q1_a.png', '第1题选项A：世乒赛标识A', 90);
+  setImg(['math7b-tq-fin25-q1-b'], 'assets/exams/math7b-tq-fin-2025/q1_b.png', '第1题选项B：世乒赛标识B', 92);
+  setImg(['math7b-tq-fin25-q1-c'], 'assets/exams/math7b-tq-fin-2025/q1_c.png', '第1题选项C：世乒赛标识C', 110);
+  setImg(['math7b-tq-fin25-q1-d'], 'assets/exams/math7b-tq-fin-2025/q1_d.png', '第1题选项D：世乒赛标识D', 108);
+  setImg(['math7b-tq-fin25-q4'], 'assets/exams/math7b-tq-fin-2025/q4.png', '第4题图：估计池塘两岸A、B距离示意图', 280);
+  setImg(['math7b-tq-fin25-q6'], 'assets/exams/math7b-tq-fin-2025/q6.png', '第6题表：抛掷瓶盖频率实验数据表', 540);
+  setImg(['math7b-tq-fin25-q7'], 'assets/exams/math7b-tq-fin-2025/q7.png', '第7题图：台风折断木杆直角三角形图', 235);
+  setImg(['math7b-tq-fin25-q8'], 'assets/exams/math7b-tq-fin-2025/q8.png', '第8题图：折叠椅抽象平行线几何图', 230);
+  setImg(['math7b-tq-fin25-q9'], 'assets/exams/math7b-tq-fin-2025/q9.png', '第9题图：30度角连续等边三角形规律图', 340);
+  setImg(['math7b-tq-fin25-q10'], 'assets/exams/math7b-tq-fin-2025/q10.png', '第10题图：长方形动点E与面积函数图像', 450);
+  setImg(['math7b-tq-fin25-q12'], 'assets/exams/math7b-tq-fin-2025/q12.png', '第12题图：120度白色扇形与灰色区域转盘', 210);
+  setImg(['math7b-tq-fin25-q14'], 'assets/exams/math7b-tq-fin-2025/q14.png', '第14题图：三角形两底角向点G折叠示意图', 310);
+  setImg(['math7b-tq-fin25-q15'], 'assets/exams/math7b-tq-fin-2025/q15.png', '第15题图：直角三角形与等腰三角形综合图', 300);
+  setImg(['math7b-tq-fin25-q18'], 'assets/exams/math7b-tq-fin-2025/q18.png', '第18题图：平行线判定推理几何图', 310);
+  setImg(['math7b-tq-fin25-q19'], 'assets/exams/math7b-tq-fin-2025/q19.png', '第19题图：共线四点B、E、C、F全等三角形图', 340);
+  setImg(['math7b-tq-fin25-q20'], 'assets/exams/math7b-tq-fin-2025/q20.png', '第20题图：振华超市九宫格翻奖牌图1与图2', 420);
+  setImg(['math7b-tq-fin25-q21'], 'assets/exams/math7b-tq-fin-2025/q21.png', '第21题图：放风筝离地垂直高度示意图', 310);
+  setImg(['math7b-tq-fin25-q22'], 'assets/exams/math7b-tq-fin-2025/q22.png', '第22题图：正方形网格三角形与对称轴l', 360);
+  setImg(['math7b-tq-fin25-q23'], 'assets/exams/math7b-tq-fin-2025/q23.png', '第23题图：快递员小李时间与距出发地距离折线图', 460);
+  setImg(['math7b-tq-fin25-q24-table'], 'assets/exams/math7b-tq-fin-2025/q24_table.png', '第24题表：角B、角C与角DFE对应数值表', 520);
+  setImg(['math7b-tq-fin25-q24-12'], 'assets/exams/math7b-tq-fin-2025/q24_12.png', '第24题图1与图2：角平分线动点F作垂线探究图', 520);
+  setImg(['math7b-tq-fin25-q24-3'], 'assets/exams/math7b-tq-fin-2025/q24_3.png', '第24题图3：点F在直线AD上运动探究图', 280);
+  setImg(['math7b-tq-fin25-q25'], 'assets/exams/math7b-tq-fin-2025/q25.png', '第25题图1与图2：等腰直角三角形手拉手压轴图', 520);
+
+  // =========================================================================
+  // 2025.11 济南市市中区七年级（上）期中数学真题（22幅1:1纯白官方印刷原卷4×超清配图）
+  // =========================================================================
+  setImg(['math7a-sz-mid25-q2-stem'], 'assets/exams/math7a-sz-mid-2025/q2_stem.png', '第2题题干图：紫砂壶景舟石瓢实物图', 180);
+  setImg(['math7a-sz-mid25-q2-a'], 'assets/exams/math7a-sz-mid-2025/q2_a.png', '第2题选项A：紫砂壶视图A', 105);
+  setImg(['math7a-sz-mid25-q2-b'], 'assets/exams/math7a-sz-mid-2025/q2_b.png', '第2题选项B：紫砂壶视图B', 95);
+  setImg(['math7a-sz-mid25-q2-c'], 'assets/exams/math7a-sz-mid-2025/q2_c.png', '第2题选项C：紫砂壶视图C', 120);
+  setImg(['math7a-sz-mid25-q2-d'], 'assets/exams/math7a-sz-mid-2025/q2_d.png', '第2题选项D：紫砂壶俯视图D', 110);
+  setImg(['math7a-sz-mid25-q4-a'], 'assets/exams/math7a-sz-mid-2025/q4_a.png', '第4题选项A：圆柱', 92);
+  setImg(['math7a-sz-mid25-q4-b'], 'assets/exams/math7a-sz-mid-2025/q4_b.png', '第4题选项B：长方体', 88);
+  setImg(['math7a-sz-mid25-q4-c'], 'assets/exams/math7a-sz-mid-2025/q4_c.png', '第4题选项C：三棱柱', 92);
+  setImg(['math7a-sz-mid25-q4-d'], 'assets/exams/math7a-sz-mid-2025/q4_d.png', '第4题选项D：圆锥', 92);
+  setImg(['math7a-sz-mid25-q6'], 'assets/exams/math7a-sz-mid-2025/q6.png', '第6题图：荷花落日红酣正方体展开图', 240);
+  setImg(['math7a-sz-mid25-q8'], 'assets/exams/math7a-sz-mid-2025/q8.png', '第8题图：有理数a、b、0、c数轴图', 340);
+  setImg(['math7a-sz-mid25-q9'], 'assets/exams/math7a-sz-mid-2025/q9.png', '第9题图：输入x运算程序框图', 470);
+  setImg(['math7a-sz-mid25-q10'], 'assets/exams/math7a-sz-mid-2025/q10.png', '第10题图：2025年1月份日历横3竖3阴影图', 280);
+  setImg(['math7a-sz-mid25-q14'], 'assets/exams/math7a-sz-mid-2025/q14.png', '第14题图1与图2：燕几图与回文桌面拼合图', 250);
+  setImg(['math7a-sz-mid25-q15'], 'assets/exams/math7a-sz-mid-2025/q15.png', '第15题表：任意三格等和填数格表', 540);
+  setImg(['math7a-sz-mid25-q16'], 'assets/exams/math7a-sz-mid-2025/q16.png', '第16题图：10个小正方体几何体与三视图方格', 540);
+  setImg(['math7a-sz-mid25-q19'], 'assets/exams/math7a-sz-mid-2025/q19.png', '第19题图：长方形绕长边旋转示意图', 145);
+  setImg(['math7a-sz-mid25-q20'], 'assets/exams/math7a-sz-mid-2025/q20.png', '第20题图：三角形铁皮剪去半圆阴影示意图', 290);
+  setImg(['math7a-sz-mid25-q21'], 'assets/exams/math7a-sz-mid-2025/q21.png', '第21题表：新能源汽车连续7天行驶路程偏差表', 520);
+  setImg(['math7a-sz-mid25-q23'], 'assets/exams/math7a-sz-mid-2025/q23.png', '第23题表：连续偶数相加规律表', 370);
+  setImg(['math7a-sz-mid25-q24'], 'assets/exams/math7a-sz-mid-2025/q24.png', '第24题表：任取2个不同整数之和示例表', 360);
+  setImg(['math7a-sz-mid25-q25'], 'assets/exams/math7a-sz-mid-2025/q25.png', '第25题图：数轴动点A(-10)、O(0)、C(8)、B(14)示意图', 480);
+
+  // =========================================================================
+  // 2025年济南市中考物理官方真题（20幅官方原版全彩1:1超清配图）
+  // =========================================================================
+  setImg(['phy-zk25-q2'], 'assets/exams/phy-zk-2025/q2.png', '第2题图：玻璃罩内机械闹钟接抽气机实验图', 340);
+  setImg(['phy-zk25-q6'], 'assets/exams/phy-zk-2025/q6.png', '第6题图：多匝线圈简易电动机原理图', 330);
+  setImg(['phy-zk25-q7'], 'assets/exams/phy-zk-2025/q7.png', '第7题图：细绳水平拉木块匀速运动示意图', 360);
+  setImg(['phy-zk25-q8'], 'assets/exams/phy-zk-2025/q8.png', '第8题图：载有重物的L形小车绕O点转动杠杆图', 430);
+  setImg(['phy-zk25-q9'], 'assets/exams/phy-zk-2025/q9.png', '第9题图：植保无人机喷洒农药实景图', 400);
+  setImg(['phy-zk25-q10'], 'assets/exams/phy-zk-2025/q10.png', '第10题图：倒置U形管抽气测量未知液体密度图甲乙', 520);
+  setImg(['phy-zk25-q14'], 'assets/exams/phy-zk-2025/q14.png', '第14题图：电阻R1、R2的I-U变化图像', 320);
+  setImg(['phy-zk25-q15'], 'assets/exams/phy-zk-2025/q15.png', '第15题图：甲乙两简易密度计刻度线示意图', 300);
+  setImg(['phy-zk25-q16'], 'assets/exams/phy-zk-2025/q16.png', '第16题图：沼气发电过程能量转化流程图', 560);
+  setImg(['phy-zk25-q17'], 'assets/exams/phy-zk-2025/q17.png', '第17题图：小车小桶上方悬挂小球惯性示意图', 320);
+  setImg(['phy-zk25-q18'], 'assets/exams/phy-zk-2025/q18.png', '第18题图：电磁继电器水位报警器原理图', 470);
+  setImg(['phy-zk25-q19'], 'assets/exams/phy-zk-2025/q19.png', '第19题图：手持礼炮实物图甲与结构简化图乙', 320);
+  setImg(['phy-zk25-q20'], 'assets/exams/phy-zk-2025/q20.png', '第20题图：水平传送带向右运送工件示意图', 360);
+  setImg(['phy-zk25-q21'], 'assets/exams/phy-zk-2025/q21.png', '第21题图：家用足浴盆实物与电路作图虚线框', 500);
+  setImg(['phy-zk25-q23'], 'assets/exams/phy-zk-2025/q23.png', '第23题图：心脏对血液恒定推力物理模型图', 340);
+  setImg(['phy-zk25-q24'], 'assets/exams/phy-zk-2025/q24.png', '第24题图：旋钮开关电加热器24V简化电路图', 410);
+  setImg(['phy-zk25-q25'], 'assets/exams/phy-zk-2025/q25.png', '第25题图：托盘天平测量鹅卵石质量砝码与游码图', 440);
+  setImg(['phy-zk25-q26-1'], 'assets/exams/phy-zk-2025/q26_1.png', '第26题图甲乙：平面镜成像实验装置与标记位置图', 480);
+  setImg(['phy-zk25-q26-2'], 'assets/exams/phy-zk-2025/q26_2.png', '第26题图丙丁戊：平面镜成像记录数据与旋转俯视图', 560);
+  setImg(['phy-zk25-q27'], 'assets/exams/phy-zk-2025/q27.png', '第27题图甲至戊：伏安法测热敏电阻及高温报警装置五联图', 560);
+
+  // =========================================================================
+  // 2024年济南市中考物理官方真题（19幅官方原版全彩1:1超清配图）
+  // =========================================================================
+  setImg(['phy-zk24-q3'], 'assets/exams/phy-zk-2024/q3.png', '第3题图：济南南部山区雾凇漫道奇观实景图', 360);
+  setImg(['phy-zk24-q6'], 'assets/exams/phy-zk-2024/q6.png', '第6题图：纸筒P端半透明纸与Q端凸透镜模拟照相机图', 380);
+  setImg(['phy-zk24-q7'], 'assets/exams/phy-zk-2024/q7.png', '第7题图：济高科创号卫星随火箭加速升空实景图', 360);
+  setImg(['phy-zk24-q8'], 'assets/exams/phy-zk-2024/q8.png', '第8题图：传统杆秤与生锈秤砣实物图', 360);
+  setImg(['phy-zk24-q9'], 'assets/exams/phy-zk-2024/q9.png', '第9题图：LED灯与白炽灯电能转化为内能和光能占比图', 430);
+  setImg(['phy-zk24-q10'], 'assets/exams/phy-zk-2024/q10.png', '第10题图：灯泡与滑动变阻器并联双电流表实物电路图', 400);
+  setImg(['phy-zk24-q13'], 'assets/exams/phy-zk-2024/q13.png', '第13题图：配备太阳能电池板与遮阳伞的公园智能脚蹬车图', 340);
+  setImg(['phy-zk24-q14'], 'assets/exams/phy-zk-2024/q14.png', '第14题图：载有舰载机的山东舰实战化训练实景图', 320);
+  setImg(['phy-zk24-q16'], 'assets/exams/phy-zk-2024/q16.png', '第16题图：济南护城河游船通行船闸实景图', 360);
+  setImg(['phy-zk24-q17'], 'assets/exams/phy-zk-2024/q17.png', '第17题图：中医针灸细针实物特写图', 340);
+  setImg(['phy-zk24-q20'], 'assets/exams/phy-zk-2024/q20.png', '第20题图：斜面下滑滑块受力作图示意图', 360);
+  setImg(['phy-zk24-q21'], 'assets/exams/phy-zk-2024/q21.png', '第21题图：家用电饭锅实物与内部电路虚线作图框', 460);
+  setImg(['phy-zk24-q22'], 'assets/exams/phy-zk-2024/q22.png', '第22题图：济南黑虎泉景区铜铸金虎雕塑实景图', 360);
+  setImg(['phy-zk24-q23'], 'assets/exams/phy-zk-2024/q23.png', '第23题图：小区平直道路行驶的无人配送车实景图', 340);
+  setImg(['phy-zk24-q24'], 'assets/exams/phy-zk-2024/q24.png', '第24题图甲乙：防溺水压敏电阻报警器简化电路及R-h图像', 490);
+  setImg(['phy-zk24-q25'], 'assets/exams/phy-zk-2024/q25.png', '第25题图：探究怎样产生感应电流电磁感应实验装置图', 350);
+  setImg(['phy-zk24-q26-1'], 'assets/exams/phy-zk-2024/q26_1.png', '第26题图a至d：电子秤与溢水杯验证漂浮木块阿基米德原理步骤图', 560);
+  setImg(['phy-zk24-q26-2'], 'assets/exams/phy-zk-2024/q26_2.png', '第26题图乙：装满水溢水杯置于电子秤上的简化验证装置图', 360);
+  setImg(['phy-zk24-q27'], 'assets/exams/phy-zk-2024/q27.png', '第27题图甲乙及坐标纸：伏安法探究铅笔芯电阻与长度关系三联图', 560);
+
+  // =========================================================================
+  // 2023年济南市中考物理官方真题（19幅官方原版全彩1:1超清配图）
+  // =========================================================================
+  setImg(['phy-zk23-q5'], 'assets/exams/phy-zk-2023/q5.png', '第5题图甲乙：案秤实物结构与2kg增砣示意图', 450);
+  setImg(['phy-zk23-q6'], 'assets/exams/phy-zk-2023/q6.png', '第6题图：2023年我国13名科考队员登顶珠峰实景图', 400);
+  setImg(['phy-zk23-q7'], 'assets/exams/phy-zk-2023/q7.png', '第7题图：济南市与青岛市2022年全年平均气温变化曲线图', 540);
+  setImg(['phy-zk23-q8'], 'assets/exams/phy-zk-2023/q8.png', '第8题图：底部有小孔的矿泉水瓶压入水中不同深度喷泉图', 320);
+  setImg(['phy-zk23-q9'], 'assets/exams/phy-zk-2023/q9.png', '第9题图：西红柿漂浮水面与石头沉底对比示意图', 360);
+  setImg(['phy-zk23-q10'], 'assets/exams/phy-zk-2023/q10.png', '第10题图：含L1、L2及甲乙丙三电表的实物电路图', 450);
+  setImg(['phy-zk23-q14'], 'assets/exams/phy-zk-2023/q14.png', '第14题图：天舟六号货运飞船与天和核心舱组合体示意图', 380);
+  setImg(['phy-zk23-q15'], 'assets/exams/phy-zk-2023/q15.png', '第15题图：鱼缸电动过滤增氧泵叶轮与进气管原理图', 380);
+  setImg(['phy-zk23-q16'], 'assets/exams/phy-zk-2023/q16.png', '第16题图：白鹤滩水电站水轮发电工程实景图', 380);
+  setImg(['phy-zk23-q17'], 'assets/exams/phy-zk-2023/q17.png', '第17题图：我国古代泥模铸造青铜钟情景图', 310);
+  setImg(['phy-zk23-q20'], 'assets/exams/phy-zk-2023/q20.png', '第20题图：拨动簧片弹出硬塑料片金属小球惯性实验图', 380);
+  setImg(['phy-zk23-q21'], 'assets/exams/phy-zk-2023/q21.png', '第21题图：带夜光指示灯的家用照明按键开关示意图', 310);
+  setImg(['phy-zk23-q23'], 'assets/exams/phy-zk-2023/q23.png', '第23题图：味极鲜酱油包装箱规格净重毛重体积标注图', 360);
+  setImg(['phy-zk23-q24'], 'assets/exams/phy-zk-2023/q24.png', '第24题图甲乙：压力传感器电路图与电流表电压表读数图', 540);
+  setImg(['phy-zk23-q25-1'], 'assets/exams/phy-zk-2023/q25_1.png', '第25题图甲：通电螺线管周围玻璃板铁屑分布图', 330);
+  setImg(['phy-zk23-q25-2'], 'assets/exams/phy-zk-2023/q25_2.png', '第25题图乙与ABCD：通电螺线管周围32个小磁针指向选项图', 520);
+  setImg(['phy-zk23-q26'], 'assets/exams/phy-zk-2023/q26.png', '第26题图：半圆形滑轨与红绿激光笔探究光反射规律装置图', 430);
+  setImg(['phy-zk23-q27-1'], 'assets/exams/phy-zk-2023/q27_1.png', '第27题图甲乙：地面潮湿小心地滑提示牌与拉运动鞋测摩擦力装置图', 520);
+  setImg(['phy-zk23-q27-2'], 'assets/exams/phy-zk-2023/q27_2.png', '第27题描点图：摩擦力f随喷雾次数变化关系坐标纸', 360);
+
+  // =========================================================================
+  // 2022年济南市中考物理官方真题（18幅官方原版全彩1:1超清配图）
+  // =========================================================================
+  setImg(['phy-zk22-q3'], 'assets/exams/phy-zk-2022/q3.png', '第3题图：我国古代打击乐器编磬实物图', 380);
+  setImg(['phy-zk22-q5'], 'assets/exams/phy-zk-2022/q5.png', '第5题图甲乙丙丁：四种家庭安全用电情景对比图', 560);
+  setImg(['phy-zk22-q6'], 'assets/exams/phy-zk-2022/q6.png', '第6题图ABCD：水平地面四种人体平衡动作剪影图', 540);
+  setImg(['phy-zk22-q7'], 'assets/exams/phy-zk-2022/q7.png', '第7题图：甲乙盛水与丙盛酒精三容器液体压强对比图', 400);
+  setImg(['phy-zk22-q8'], 'assets/exams/phy-zk-2022/q8.png', '第8题图与ABCD：瓶起子开启饮料实物与杠杆原理示意图', 500);
+  setImg(['phy-zk22-q9'], 'assets/exams/phy-zk-2022/q9.png', '第9题图：青岛白天与夜晚海陆风空气流动示意图', 450);
+  setImg(['phy-zk22-q10'], 'assets/exams/phy-zk-2022/q10.png', '第10题图：高速公路不同车型限速标志图', 280);
+  setImg(['phy-zk22-q12'], 'assets/exams/phy-zk-2022/q12.png', '第12题图甲乙丙丁：钻木取火/水电/电动列车/太阳能热水器能量转化图', 560);
+  setImg(['phy-zk22-q13'], 'assets/exams/phy-zk-2022/q13.png', '第13题图：神舟十三号载人飞船返回舱平安着陆实景图', 460);
+  setImg(['phy-zk22-q15'], 'assets/exams/phy-zk-2022/q15.png', '第15题图：卢瑟福α粒子散射实验装置示意图', 420);
+  setImg(['phy-zk22-q16'], 'assets/exams/phy-zk-2022/q16.png', '第16题图甲乙：白炽灯与节能LED灯实物对比图', 440);
+  setImg(['phy-zk22-q17'], 'assets/exams/phy-zk-2022/q17.png', '第17题图甲乙：铅柱分子引力与真空罩对比验证图', 420);
+  setImg(['phy-zk22-q18'], 'assets/exams/phy-zk-2022/q18.png', '第18题图甲乙：按钮式圆珠笔弹簧弹起A-B-C三阶段示意图', 420);
+  setImg(['phy-zk22-q19'], 'assets/exams/phy-zk-2022/q19.png', '第19题图：祝融号火星车巡视火星表面示意图', 380);
+  setImg(['phy-zk22-q20'], 'assets/exams/phy-zk-2022/q20.png', '第20题图：电热水器关/加热/速热三挡位简化电路图', 380);
+  setImg(['phy-zk22-q22'], 'assets/exams/phy-zk-2022/q22.png', '第22题图甲乙丙：天平分度盘指针与铁木铝m-V关系图像', 560);
+  setImg(['phy-zk22-q23'], 'assets/exams/phy-zk-2022/q23.png', '第23题图：红色跳棋探究平面镜成像特点实验装置图', 350);
+  setImg(['phy-zk22-q24'], 'assets/exams/phy-zk-2022/q24.png', '第24题图：探究电流与电阻关系待连接实物电路图', 520);
+
+  // =========================================================================
+  // 2021年济南市中考物理官方真题（14幅官方原版全彩1:1超清配图）
+  // =========================================================================
+  setImg(['phy-zk21-q2'], 'assets/exams/phy-zk-2021/q2.png', '第2题图：早发白帝城轻舟行江山水意境图', 340);
+  setImg(['phy-zk21-q4'], 'assets/exams/phy-zk-2021/q4.png', '第4题图：0至3V量程电压表表盘读数图', 380);
+  setImg(['phy-zk21-q5'], 'assets/exams/phy-zk-2021/q5.png', '第5题图ABCD：抽油烟机照明灯与电动机独立控制电路选项图', 520);
+  setImg(['phy-zk21-q6'], 'assets/exams/phy-zk-2021/q6.png', '第6题图ABCD：爸爸与小梅玩跷跷板水平平衡剪影选项图', 520);
+  setImg(['phy-zk21-q8'], 'assets/exams/phy-zk-2021/q8.png', '第8题图与ABCD：送餐机器人实景及电与磁四大经典实验对比图', 520);
+  setImg(['phy-zk21-q9'], 'assets/exams/phy-zk-2021/q9.png', '第9题图：千佛山缆车匀速上山实景图', 330);
+  setImg(['phy-zk21-q10'], 'assets/exams/phy-zk-2021/q10.png', '第10题图：手压密闭圆柱形空筒竖直浸入深水桶示意图', 300);
+  setImg(['phy-zk21-q15'], 'assets/exams/phy-zk-2021/q15.png', '第15题图：祝融号火星车驶离着陆平台示意图', 380);
+  setImg(['phy-zk21-q16'], 'assets/exams/phy-zk-2021/q16.png', '第16题图1与图2：高速公路限速牌及冬日捧杯哈气搓手取暖对比图', 540);
+  setImg(['phy-zk21-q17'], 'assets/exams/phy-zk-2021/q17.png', '第17题图：ZTQ-15式轻型坦克阅兵实景图', 400);
+  setImg(['phy-zk21-q18'], 'assets/exams/phy-zk-2021/q18.png', '第18题图甲乙：汽车电加热座椅垫实物与高低温三挡电路图', 520);
+  setImg(['phy-zk21-q19'], 'assets/exams/phy-zk-2021/q19.png', '第19题图：济南地铁工地塔吊提升预制件实景图', 400);
+  setImg(['phy-zk21-q20'], 'assets/exams/phy-zk-2021/q20.png', '第20题图1与图2：斜面小车停表测速及观察水沸腾双实验图', 560);
+  setImg(['phy-zk21-q21'], 'assets/exams/phy-zk-2021/q21.png', '第21题图：研究调光台灯工作原理待连接实物电路图', 500);
+
+  // =========================================================================
+  // 2019年济南市中考物理官方真题（14幅官方原版全彩1:1超清配图）
+  // =========================================================================
+  setImg(['phy-zk19-q5'], 'assets/exams/phy-zk-2019/q5.png', '第5题图：借助气球浮力送帽给楼上女士情景图', 280);
+  setImg(['phy-zk19-q7'], 'assets/exams/phy-zk-2019/q7.png', '第7题图：佩戴凸透镜矫正远视眼局部放大特写图', 360);
+  setImg(['phy-zk19-q8'], 'assets/exams/phy-zk-2019/q8.png', '第8题图与ABCD：鲁A新能源汽车号牌及电与磁四大实验选项图', 520);
+  setImg(['phy-zk19-q9'], 'assets/exams/phy-zk-2019/q9.png', '第9题图ABCD：电冰箱压缩机与照明灯独立控制电路选项图', 500);
+  setImg(['phy-zk19-q10'], 'assets/exams/phy-zk-2019/q10.png', '第10题图甲乙：两种挑重物方式杠杆阻力臂对比图', 420);
+  setImg(['phy-zk19-q12'], 'assets/exams/phy-zk-2019/q12.png', '第12题图甲乙丙丁：光色散/单摆/空气压缩引火/通电线圈磁场四联图', 560);
+  setImg(['phy-zk19-q13'], 'assets/exams/phy-zk-2019/q13.png', '第13题图甲乙丙丁：古代编钟/篆刻刀/戥秤/司南四联图', 560);
+  setImg(['phy-zk19-q14'], 'assets/exams/phy-zk-2019/q14.png', '第14题图：北斗卫星导航系统卫星在轨运行示意图', 380);
+  setImg(['phy-zk19-q16-2'], 'assets/exams/phy-zk-2019/q16_2.png', '第16(2)题图：济南五龙潭冬日云雾润蒸与夏日清泉石上流实景双图', 520);
+  setImg(['phy-zk19-q16-3'], 'assets/exams/phy-zk-2019/q16_3.png', '第16(3)题图：家庭电路组成及三孔插座接地示意图', 500);
+  setImg(['phy-zk19-q18'], 'assets/exams/phy-zk-2019/q18.png', '第18题图甲乙：并联电路双电流表与同一表盘指针读数图', 520);
+  setImg(['phy-zk19-q19-1'], 'assets/exams/phy-zk-2019/q19_1.png', '第19题图甲：四位同学对影响滑动摩擦力大小因素的猜想图', 440);
+  setImg(['phy-zk19-q19-2'], 'assets/exams/phy-zk-2019/q19_2.png', '第19题图乙丙：0至5N弹簧测力计及拉木块测滑动摩擦力装置图', 440);
+  setImg(['phy-zk19-q20'], 'assets/exams/phy-zk-2019/q20.png', '第20题图甲乙：测量小灯泡电功率待连接实物电路与I-U关系图', 540);
+
+  // === #173 2026年济南市历城区九年级（下）中考数学一模真题卷（纯矢量电子原卷4800px无水印超清精裁15图） ===
+  setImg('math9_lc_ym1_26_q2',  'assets/exams/math9-lc-ym1-2026/q2.png',  '第2题 几何体及四项视图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q4',  'assets/exams/math9-lc-ym1-2026/q4.png',  '第4题 轴对称与中心对称图形（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q6',  'assets/exams/math9-lc-ym1-2026/q6.png',  '第6题 实数a、b数轴位置图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q9',  'assets/exams/math9-lc-ym1-2026/q9.png',  '第9题 正方形尺规作图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q11', 'assets/exams/math9-lc-ym1-2026/q11.png', '第11题 3×3阴影方砖地板图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q13', 'assets/exams/math9-lc-ym1-2026/q13.png', '第13题 正五边形与等边三角形阴影扇形图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q14', 'assets/exams/math9-lc-ym1-2026/q14.png', '第14题 两人离A地距离s-t函数图象（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q15', 'assets/exams/math9-lc-ym1-2026/q15.png', '第15题 矩形ABCD与∠FEC=30°几何图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q18', 'assets/exams/math9-lc-ym1-2026/q18.png', '第18题 菱形ABCD全等证明图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q19', 'assets/exams/math9-lc-ym1-2026/q19.png', '第19题 自卸式货车卸货主视示意图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q20', 'assets/exams/math9-lc-ym1-2026/q20.png', '第20题 七八年级竞赛成绩统计表与扇形统计图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q21', 'assets/exams/math9-lc-ym1-2026/q21.png', '第21题 直径AB与切线CD圆几何图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q23', 'assets/exams/math9-lc-ym1-2026/q23.png', '第23题 反比例函数图1与备用图（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q24', 'assets/exams/math9-lc-ym1-2026/q24.png', '第24题 等腰直角三角形动点探究图1-图3（超清矢量原图）');
+  setImg('math9_lc_ym1_26_q25', 'assets/exams/math9-lc-ym1-2026/q25.png', '第25题 抛物线综合压轴原图与备用图（超清矢量原图）');
+
+  // === #174 2025年11月济南市槐荫区九年级（上）期中数学真题卷（4200px高清精修+矢量重绘17图） ===
+  setImg('math9_hy_mid_25_q3',  'assets/exams/math9-hy-mid-2025/q3.png',  '第3题 平行线分线段成比例原图');
+  setImg('math9_hy_mid_25_q6',  'assets/exams/math9-hy-mid-2025/q6.png',  '第6题 子母相似三角形原图');
+  setImg('math9_hy_mid_25_q7',  'assets/exams/math9-hy-mid-2025/q7.png',  '第7题 坡度斜坡植树示意图');
+  setImg('math9_hy_mid_25_q8',  'assets/exams/math9-hy-mid-2025/q8.png',  '第8题 反比例与一次函数共存四项图');
+  setImg('math9_hy_mid_25_q9',  'assets/exams/math9-hy-mid-2025/q9.png',  '第9题 我国纸伞菱形伞骨示意图');
+  setImg('math9_hy_mid_25_q14', 'assets/exams/math9-hy-mid-2025/q14.png', '第14题 正方形网格格点三角图');
+  setImg('math9_hy_mid_25_q15', 'assets/exams/math9-hy-mid-2025/q15.png', '第15题 五角星黄金分割点图');
+  setImg('math9_hy_mid_25_q16', 'assets/exams/math9-hy-mid-2025/q16.png', '第16题 直角三角形动点最值原图');
+  setImg('math9_hy_mid_25_q18', 'assets/exams/math9-hy-mid-2025/q18.png', '第18题 A字型相似三角形原图');
+  setImg('math9_hy_mid_25_q19', 'assets/exams/math9-hy-mid-2025/q19.png', '第19题 直角三角形解边角原图');
+  setImg('math9_hy_mid_25_q20', 'assets/exams/math9-hy-mid-2025/q20.png', '第20题 坐标系位似作图网格原图');
+  setImg('math9_hy_mid_25_q21', 'assets/exams/math9-hy-mid-2025/q21.png', '第21题 护眼台灯实物与侧面示意图');
+  setImg('math9_hy_mid_25_q22', 'assets/exams/math9-hy-mid-2025/q22.png', '第22题 平行四边形双相似证明原图');
+  setImg('math9_hy_mid_25_q23', 'assets/exams/math9-hy-mid-2025/q23.png', '第23题 函数取值表与平面直角坐标系矢量图');
+  setImg('math9_hy_mid_25_q24', 'assets/exams/math9-hy-mid-2025/q24.png', '第24题 二次函数图象与顶点M原图');
+  setImg('math9_hy_mid_25_q25', 'assets/exams/math9-hy-mid-2025/q25.png', '第25题 矩形与反比例函数图1-图2');
+  setImg('math9_hy_mid_25_q26', 'assets/exams/math9-hy-mid-2025/q26.png', '第26题 中位线旋转探究图1-图4');
+
+  // === #175 2025年济南市中考数学官方真题（4800px纯矢量电子原卷无水印超清14图） ===
+  setImg('math9_zk_25_q2',  'assets/exams/math9-zk-2025/q2.png',  '第2题 小立方块几何体与四项主视图');
+  setImg('math9_zk_25_q4',  'assets/exams/math9-zk-2025/q4.png',  '第4题 四种平面图形对称性辨析');
+  setImg('math9_zk_25_q7',  'assets/exams/math9-zk-2025/q7.png',  '第7题 正方形网格格点角比较图');
+  setImg('math9_zk_25_q9',  'assets/exams/math9-zk-2025/q9.png',  '第9题 三角形角平分线与垂直平分线尺规作图');
+  setImg('math9_zk_25_q13', 'assets/exams/math9-zk-2025/q13.png', '第13题 正六边形与平行线导角图');
+  setImg('math9_zk_25_q14', 'assets/exams/math9-zk-2025/q14.png', '第14题 甲乙相向骑行s-t函数图象');
+  setImg('math9_zk_25_q15', 'assets/exams/math9-zk-2025/q15.png', '第15题 正方形纸片折叠十字架模型图');
+  setImg('math9_zk_25_q18', 'assets/exams/math9-zk-2025/q18.png', '第18题 平行四边形证明原图');
+  setImg('math9_zk_25_q19', 'assets/exams/math9-zk-2025/q19.png', '第19题 水上乐园双滑梯解直角三角形示意图');
+  setImg('math9_zk_25_q20', 'assets/exams/math9-zk-2025/q20.png', '第20题 圆直径切线证明与计算图');
+  setImg('math9_zk_25_q21', 'assets/exams/math9-zk-2025/q21.png', '第21题 八年级体育测试成绩统计表与扇形图');
+  setImg('math9_zk_25_q23', 'assets/exams/math9-zk-2025/q23.png', '第23题 一次函数与反比例函数图1-图2');
+  setImg('math9_zk_25_q24', 'assets/exams/math9-zk-2025/q24.png', '第24题 二次函数平移综合压轴图1-图2');
+  setImg('math9_zk_25_q25', 'assets/exams/math9-zk-2025/q25.png', '第25题 旋转手拉手与平行四边形面积最值三联图');
+
+  // === #176 2020年济南市（莱芜地区）中考物理官方真题（3900px高清精修+矢量气象卡15图） ===
+  setImg('phy_zk_2020_q2',    'assets/exams/phy-zk-2020/q2.png',    '第2题 2020年6月21日济南日食实拍图');
+  setImg('phy_zk_2020_q4',    'assets/exams/phy-zk-2020/q4.png',    '第4题 通电导线在磁场中受力实验装置图');
+  setImg('phy_zk_2020_q5',    'assets/exams/phy-zk-2020/q5.png',    '第5题 商场微波炉省电与跳闸争论情境图');
+  setImg('phy_zk_2020_q6',    'assets/exams/phy-zk-2020/q6.png',    '第6题 四夹子衣架与四种晾毛巾平衡示意图');
+  setImg('phy_zk_2020_q7',    'assets/exams/phy-zk-2020/q7.png',    '第7题 济南与青岛24小时气象温差对比表（矢量重绘）');
+  setImg('phy_zk_2020_q8',    'assets/exams/phy-zk-2020/q8.png',    '第8题 公交车急刹车仪表板水杯惯性图');
+  setImg('phy_zk_2020_q9',    'assets/exams/phy-zk-2020/q9.png',    '第9题 家庭电路插排过载甲乙丙丁示意图');
+  setImg('phy_zk_2020_q12',   'assets/exams/phy-zk-2020/q12.png',   '第12题 甲乙丙丁四幅经典物理实验现象图');
+  setImg('phy_zk_2020_q14',   'assets/exams/phy-zk-2020/q14.png',   '第14题 长征三号乙运载火箭发射北斗卫星实拍图');
+  setImg('phy_zk_2020_q16_2', 'assets/exams/phy-zk-2020/q16_2.png', '第16(2)题 莱芜八大景苍峡雷鸣瀑布实景图');
+  setImg('phy_zk_2020_q16_4', 'assets/exams/phy-zk-2020/q16_4.png', '第16(4)题 弹性小球地面弹跳频闪照片');
+  setImg('phy_zk_2020_q17_1', 'assets/exams/phy-zk-2020/q17_1.png', '第17(1)题 滑冰运动员重力作图原图');
+  setImg('phy_zk_2020_q19',   'assets/exams/phy-zk-2020/q19.png',   '第19题 R1与R2串联欧姆定律电路图');
+  setImg('phy_zk_2020_q20_2', 'assets/exams/phy-zk-2020/q20_2.png', '第20(2)题 弹簧测力计验证浮力甲乙丙三图');
+  setImg('phy_zk_2020_q21',   'assets/exams/phy-zk-2020/q21.png',   '第21题 探究电流与电压关系实物电路图');
+  // === #177 2026年11月济南市历城区八年级（上）期中数学真题卷（4800px纯白矢量级原卷15图） ===
+  setImg('math8a_lc_mid26_q2',  'assets/exams/math8a-licheng-mid-2026/q2.png',  '第2题 正方形网格“少年强”坐标系图');
+  setImg('math8a_lc_mid26_q6',  'assets/exams/math8a-licheng-mid-2026/q6.png',  '第6题 一次函数图象A-D四选一图');
+  setImg('math8a_lc_mid26_q7',  'assets/exams/math8a-licheng-mid-2026/q7.png',  '第7题 二元一次方程组部分解表一表二');
+  setImg('math8a_lc_mid26_q8',  'assets/exams/math8a-licheng-mid-2026/q8.png',  '第8题 长方形墙砖粘贴示意图');
+  setImg('math8a_lc_mid26_q9',  'assets/exams/math8a-licheng-mid-2026/q9.png',  '第9题 甲乙跑步距离-时间函数图象A-D');
+  setImg('math8a_lc_mid26_q10', 'assets/exams/math8a-licheng-mid-2026/q10.png', '第10题 三直线y1、y2、y3最小值图象');
+  setImg('math8a_lc_mid26_q13', 'assets/exams/math8a-licheng-mid-2026/q13.png', '第13题 直线l1与l2相交于点A(-1,3)');
+  setImg('math8a_lc_mid26_q14', 'assets/exams/math8a-licheng-mid-2026/q14.png', '第14题 科普读物印刷数量与投入成本表');
+  setImg('math8a_lc_mid26_q15', 'assets/exams/math8a-licheng-mid-2026/q15.png', '第15题 正方形纸片折叠几何原图');
+  setImg('math8a_lc_mid26_q18', 'assets/exams/math8a-licheng-mid-2026/q18.png', '第18题 平面直角坐标系网格△ABC原图');
+  setImg('math8a_lc_mid26_q19', 'assets/exams/math8a-licheng-mid-2026/q19.png', '第19题 住宅小区空地凹四边形ABCD图');
+  setImg('math8a_lc_mid26_q20', 'assets/exams/math8a-licheng-mid-2026/q20.png', '第20题 A、B型号飞盘进价与售价表');
+  setImg('math8a_lc_mid26_q21', 'assets/exams/math8a-licheng-mid-2026/q21.png', '第21题 半程马拉松人机大战图1与s-t图2');
+  setImg('math8a_lc_mid26_q22', 'assets/exams/math8a-licheng-mid-2026/q22.png', '第22题 勾股定理证明与三应用场景图1-图4');
+  setImg('math8a_lc_mid26_q24', 'assets/exams/math8a-licheng-mid-2026/q24.png', '第24题 一次函数与等边三角形手拉手图1-图2');
+  // === #178 2026年11月济南市天桥区八年级（上）期中数学真题卷（纯矢量抗锯齿极简体积10图，总计0.5MB） ===
+  setImg('math8a_tq_mid26_q3',  'assets/exams/math8a-tianqiao-mid-2026/q3.png',  '第3题 褐马鸡网格坐标系示意图');
+  setImg('math8a_tq_mid26_q8',  'assets/exams/math8a-tianqiao-mid-2026/q8.png',  '第8题 直线y1与y2同坐标系A-D四选一矢量图');
+  setImg('math8a_tq_mid26_q9',  'assets/exams/math8a-tianqiao-mid-2026/q9.png',  '第9题 一次函数垂直射线AP与三角形全等矢量图');
+  setImg('math8a_tq_mid26_q10', 'assets/exams/math8a-tianqiao-mid-2026/q10.png', '第10题 甲乙行程图①与路程差图②矢量图');
+  setImg('math8a_tq_mid26_q15', 'assets/exams/math8a-tianqiao-mid-2026/q15.png', '第15题 直角三角形沿x轴无滑动滚转矢量图');
+  setImg('math8a_tq_mid26_q18', 'assets/exams/math8a-tianqiao-mid-2026/q18.png', '第18题 勾股定理风筝场景应用示意图');
+  setImg('math8a_tq_mid26_q19', 'assets/exams/math8a-tianqiao-mid-2026/q19.png', '第19题 平面直角坐标系网格△ABC对称原图');
+  setImg('math8a_tq_mid26_q21', 'assets/exams/math8a-tianqiao-mid-2026/q21.png', '第21题 甲乙离开A地距离-时间双线矢量图');
+  setImg('math8a_tq_mid26_q23', 'assets/exams/math8a-tianqiao-mid-2026/q23.png', '第23题 一次函数旋转90°、45°与等腰直角图1-图3矢量图');
+  setImg('math8a_tq_mid26_q24', 'assets/exams/math8a-tianqiao-mid-2026/q24.png', '第24题 数形结合建模与造桥选址图1-图3矢量图');
+  // === #179 2024年济南市中考数学官方真题（15幅印刷级纯矢量极简超清图，总计0.44MB） ===
+  setImg('math9_zk_24_q2',  'assets/exams/math9-zk-2024/q2.png',  '第2题 山东博物馆蛋壳黑陶高柄杯三视图原图');
+  setImg('math9_zk_24_q5',  'assets/exams/math9-zk-2024/q5.png',  '第5题 全等三角形△ABC≌△DEC导角图');
+  setImg('math9_zk_24_q9',  'assets/exams/math9-zk-2024/q9.png',  '第9题 正方形尺规作图构造等边三角形与15°角');
+  setImg('math9_zk_24_q10', 'assets/exams/math9-zk-2024/q10.png', '第10题 等边三角形动点P与DP²函数图象图1-图2');
+  setImg('math9_zk_24_q12', 'assets/exams/math9-zk-2024/q12.png', '第12题 四等分红白转盘概率图');
+  setImg('math9_zk_24_q13', 'assets/exams/math9-zk-2024/q13.png', '第13题 平行线与等腰直角三角形导角图');
+  setImg('math9_zk_24_q14', 'assets/exams/math9-zk-2024/q14.png', '第14题 A、B两款新能源汽车剩余电量函数图象');
+  setImg('math9_zk_24_q15', 'assets/exams/math9-zk-2024/q15.png', '第15题 矩形纸片翻折求DF压轴几何图');
+  setImg('math9_zk_24_q18', 'assets/exams/math9-zk-2024/q18.png', '第18题 菱形双高证明AF=CE原图');
+  setImg('math9_zk_24_q19', 'assets/exams/math9-zk-2024/q19.png', '第19题 轻轨高架站综合实践示意图');
+  setImg('math9_zk_24_q20', 'assets/exams/math9-zk-2024/q20.png', '第20题 圆双直径与切线证明计算原图');
+  setImg('math9_zk_24_q21', 'assets/exams/math9-zk-2024/q21.png', '第21题 八年级安全知识竞赛频数直方图与扇形统计图');
+  setImg('math9_zk_24_q23', 'assets/exams/math9-zk-2024/q23.png', '第23题 反比例函数与正比例函数旋转图1-图2');
+  setImg('math9_zk_24_q24', 'assets/exams/math9-zk-2024/q24.png', '第24题 双抛物线平行四边形与面积最值图1-图2');
+  setImg('math9_zk_24_q25', 'assets/exams/math9-zk-2024/q25.png', '第25题 相似拓展探究与圆反演定积压轴图1-图3');
+  // === #180 2026年6月济南市天桥区八年级（下）期末数学真题卷（11幅印刷级纯矢量极简超清图，总计0.28MB） ===
+  setImg('math8b_tq_fin26_q1',  'assets/exams/math8b-tianqiao-fin-2026/q1.png',  '第1题 志愿服务标志中心对称图形A-D四选一');
+  setImg('math8b_tq_fin26_q8',  'assets/exams/math8b-tianqiao-fin-2026/q8.png',  '第8题 两一次函数交于(3,-2)解不等式图');
+  setImg('math8b_tq_fin26_q9',  'assets/exams/math8b-tianqiao-fin-2026/q9.png',  '第9题 正方形对角线垂直模型求AF原图');
+  setImg('math8b_tq_fin26_q10', 'assets/exams/math8b-tianqiao-fin-2026/q10.png', '第10题 等边三角形旋转90°瓜豆最值原图');
+  setImg('math8b_tq_fin26_q14', 'assets/exams/math8b-tianqiao-fin-2026/q14.png', '第14题 矩形内动点到对角线距离之和原图');
+  setImg('math8b_tq_fin26_q15', 'assets/exams/math8b-tianqiao-fin-2026/q15.png', '第15题 120°菱形折叠求CF原图');
+  setImg('math8b_tq_fin26_q19', 'assets/exams/math8b-tianqiao-fin-2026/q19.png', '第19题 平行四边形对角线全等证明原图');
+  setImg('math8b_tq_fin26_q20', 'assets/exams/math8b-tianqiao-fin-2026/q20.png', '第20题 平面直角坐标系网格△ABC平移与旋转');
+  setImg('math8b_tq_fin26_q21', 'assets/exams/math8b-tianqiao-fin-2026/q21.png', '第21题 矩形双动点P、Q运动构成矩形与菱形');
+  setImg('math8b_tq_fin26_q24', 'assets/exams/math8b-tianqiao-fin-2026/q24.png', '第24题 一次函数45°构造与平行四边形综合图');
+  setImg('math8b_tq_fin26_q25', 'assets/exams/math8b-tianqiao-fin-2026/q25.png', '第25题 中位线与旋转手拉手最值压轴图1-图3');
+  // === #181 2026年1月济南市历城区八年级（上）期末数学真题卷（15幅印刷级纯矢量极简超清图，总计0.39MB） ===
+  setImg('math8a_lc_fin26_q2',  'assets/exams/math8a-licheng-fin-2026/q2.png',  '第2题 轴对称与中心对称图形辨析（A-D四选一）');
+  setImg('math8a_lc_fin26_q3',  'assets/exams/math8a-licheng-fin-2026/q3.png',  '第3题 平行线 m∥n 与 ∠1、∠2、∠3 角度关系');
+  setImg('math8a_lc_fin26_q4',  'assets/exams/math8a-licheng-fin-2026/q4.png',  '第4题 4×4 单位网格格点三角形 △ABC');
+  setImg('math8a_lc_fin26_q5',  'assets/exams/math8a-licheng-fin-2026/q5.png',  '第5题 函数 y=x+a 与 y=ax 共图辨析（A-D）');
+  setImg('math8a_lc_fin26_q7',  'assets/exams/math8a-licheng-fin-2026/q7.png',  '第7题 AB、AC 垂直平分线与 ∠DAE');
+  setImg('math8a_lc_fin26_q9',  'assets/exams/math8a-licheng-fin-2026/q9.png',  '第9题 圆锥、圆柱、球三组天平平衡图');
+  setImg('math8a_lc_fin26_q10', 'assets/exams/math8a-licheng-fin-2026/q10.png', '第10题 一次函数 y₁=ax+b 与 y₂=cx+d 图象');
+  setImg('math8a_lc_fin26_q12', 'assets/exams/math8a-licheng-fin-2026/q12.png', '第12题 △ABC 沿射线 BC 平移至 △A₁B₁C₁');
+  setImg('math8a_lc_fin26_q14', 'assets/exams/math8a-licheng-fin-2026/q14.png', '第14题 12个整数数据的箱线图（5, 6.5, 7.5, 10, 13）');
+  setImg('math8a_lc_fin26_q15', 'assets/exams/math8a-licheng-fin-2026/q15.png', '第15题 ∠MON=30° 垂线画弧递推规律图');
+  setImg('math8a_lc_fin26_q19', 'assets/exams/math8a-licheng-fin-2026/q19.png', '第19题 平行线判定与角平分线倒角图');
+  setImg('math8a_lc_fin26_q20', 'assets/exams/math8a-licheng-fin-2026/q20.png', '第20题 平面直角坐标系网格与 △ABC');
+  setImg('math8a_lc_fin26_q21', 'assets/exams/math8a-licheng-fin-2026/q21.png', '第21题 体育模拟测试成绩扇形图、条形图与分析表');
+  setImg('math8a_lc_fin26_q24', 'assets/exams/math8a-licheng-fin-2026/q24.png', '第24题 一次函数动点铅垂线与等角综合图');
+  setImg('math8a_lc_fin26_q25', 'assets/exams/math8a-licheng-fin-2026/q25.png', '第25题 等边三角形手拉手 60° 旋转综合（图1与图2）');
+  // === #182 2025年11月济南市槐荫区八年级（上）期中数学真题卷（17幅印刷级纯矢量极简超清图，总计0.38MB） ===
+  setImg('math8a_hy_mid25_q2',  'assets/exams/math8a-huaiyin-mid-2025/q2.png',  '第2题 函数概念图象辨析（A-D四选一）');
+  setImg('math8a_hy_mid25_q3',  'assets/exams/math8a-huaiyin-mid-2025/q3.png',  '第3题 平面直角坐标系第二象限笑脸坐标');
+  setImg('math8a_hy_mid25_q7',  'assets/exams/math8a-huaiyin-mid-2025/q7.png',  '第7题 12个数据的箱线图（3, 4, 10.5, 15, 18）');
+  setImg('math8a_hy_mid25_q8',  'assets/exams/math8a-huaiyin-mid-2025/q8.png',  '第8题 直线 y=kx+b 与 y=bx 共图辨析（A-D）');
+  setImg('math8a_hy_mid25_q9',  'assets/exams/math8a-huaiyin-mid-2025/q9.png',  '第9题 圆柱形玻璃杯外壁A到内壁B最短路径');
+  setImg('math8a_hy_mid25_q10', 'assets/exams/math8a-huaiyin-mid-2025/q10.png', '第10题 一次函数 y₁=ax+b 与 y₂=cx+d 图象');
+  setImg('math8a_hy_mid25_q14', 'assets/exams/math8a-huaiyin-mid-2025/q14.png', '第14题 一次函数交点 P(m, 1) 与二元一次方程组');
+  setImg('math8a_hy_mid25_q16', 'assets/exams/math8a-huaiyin-mid-2025/q16.png', '第16题 Rt△ABC 中 AF=CE 求 AE+BF 最小值');
+  setImg('math8a_hy_mid25_q18', 'assets/exams/math8a-huaiyin-mid-2025/q18.png', '第18题 《九章算术》折竹抵地示意图');
+  setImg('math8a_hy_mid25_q19', 'assets/exams/math8a-huaiyin-mid-2025/q19.png', '第19题 10×10 网格与格点三角形 △ABC');
+  setImg('math8a_hy_mid25_q20', 'assets/exams/math8a-huaiyin-mid-2025/q20.png', '第20题 直线 l 过 A(1,6)、B(-3,-2) 与 △AOB');
+  setImg('math8a_hy_mid25_q21', 'assets/exams/math8a-huaiyin-mid-2025/q21.png', '第21题 数轴网格正方形 OBCD 与画弧找 -√5');
+  setImg('math8a_hy_mid25_q22', 'assets/exams/math8a-huaiyin-mid-2025/q22.png', '第22题 甲、乙篮板箱线图与技术统计表');
+  setImg('math8a_hy_mid25_q23', 'assets/exams/math8a-huaiyin-mid-2025/q23.png', '第23题 赵爽弦图与勾股“双求法”图1-图3');
+  setImg('math8a_hy_mid25_q24', 'assets/exams/math8a-huaiyin-mid-2025/q24.png', '第24题 1号厚底水杯与2号水杯及 V₁-h 图象');
+  setImg('math8a_hy_mid25_q25', 'assets/exams/math8a-huaiyin-mid-2025/q25.png', '第25题 两点间距离公式探究图1、图2与备用图');
+  setImg('math8a_hy_mid25_q26', 'assets/exams/math8a-huaiyin-mid-2025/q26.png', '第26题 一线三垂直与一次函数压轴图1-图4');
+  // === #183 2026年4月济南市章丘区初中学业水平考试一模数学真题卷（14幅印刷级纯矢量极简超清图，总计0.41MB） ===
+  setImg('math9_zq_ym1_26_q2',  'assets/exams/math9-zhangqiu-ym1-2026/q2.png',  '第2题 倒置斗方杯四棱台与俯视图A-D四选一');
+  setImg('math9_zq_ym1_26_q4',  'assets/exams/math9-zhangqiu-ym1-2026/q4.png',  '第4题 二十四节气对称图形辨析（A-D四选一）');
+  setImg('math9_zq_ym1_26_q6',  'assets/exams/math9-zhangqiu-ym1-2026/q6.png',  '第6题 实数 a、b 在数轴上的位置');
+  setImg('math9_zq_ym1_26_q8',  'assets/exams/math9-zhangqiu-ym1-2026/q8.png',  '第8题 甲骨文“文”“明”“自”“由”四张卡片');
+  setImg('math9_zq_ym1_26_q9',  'assets/exams/math9-zhangqiu-ym1-2026/q9.png',  '第9题 矩形 ABCD 角平分线尺规作图与 DF 求 CF');
+  setImg('math9_zq_ym1_26_q14', 'assets/exams/math9-zhangqiu-ym1-2026/q14.png', '第14题 甲、乙机器人 100m 跑道 y-t 图象');
+  setImg('math9_zq_ym1_26_q15', 'assets/exams/math9-zhangqiu-ym1-2026/q15.png', '第15题 矩形纸片翻折以 BD 为腰的等腰三角形');
+  setImg('math9_zq_ym1_26_q18', 'assets/exams/math9-zhangqiu-ym1-2026/q18.png', '第18题 菱形 ABCD 证明 ∠BEF=∠BFE 原图');
+  setImg('math9_zq_ym1_26_q19', 'assets/exams/math9-zhangqiu-ym1-2026/q19.png', '第19题 食堂与大树仰角测量示意图');
+  setImg('math9_zq_ym1_26_q20', 'assets/exams/math9-zhangqiu-ym1-2026/q20.png', '第20题 圆直径与切线判定求 AE 长原图');
+  setImg('math9_zq_ym1_26_q21', 'assets/exams/math9-zhangqiu-ym1-2026/q21.png', '第21题 科学教育时间扇形图与条形统计图');
+  setImg('math9_zq_ym1_26_q23', 'assets/exams/math9-zhangqiu-ym1-2026/q23.png', '第23题 反比例函数与一次函数 45° 半直角三角形');
+  setImg('math9_zq_ym1_26_q24', 'assets/exams/math9-zhangqiu-ym1-2026/q24.png', '第24题 二次函数面积比与翻折 t 阶融合点图1-图3');
+  setImg('math9_zq_ym1_26_q25', 'assets/exams/math9-zhangqiu-ym1-2026/q25.png', '第25题 正方形半角旋转与手拉手相似中位线图1-图3');
+  // === #184 2026年1月济南市历城区九年级（上）期末数学真题卷（18幅印刷级纯矢量极简超清图，总计0.44MB） ===
+  setImg('math9a_lc_fin26_q1',  'assets/exams/math9a-licheng-fin-2026/q1.png',  '第1题 凹槽立体几何体与左视图A-D四选一');
+  setImg('math9a_lc_fin26_q3',  'assets/exams/math9a-licheng-fin-2026/q3.png',  '第3题 相似四边形 ABCD ∽ A′B′C′D′');
+  setImg('math9a_lc_fin26_q5',  'assets/exams/math9a-licheng-fin-2026/q5.png',  '第5题 菱形 ABCD 对角线与 OE⊥BC');
+  setImg('math9a_lc_fin26_q6',  'assets/exams/math9a-licheng-fin-2026/q6.png',  '第6题 反比例函数 y=k/x (x<0) 与阴影 △ABC');
+  setImg('math9a_lc_fin26_q7',  'assets/exams/math9a-licheng-fin-2026/q7.png',  '第7题 《数学之美》特种邮票四枚示意图');
+  setImg('math9a_lc_fin26_q8',  'assets/exams/math9a-licheng-fin-2026/q8.png',  '第8题 圆内接正五边形 ABCDE 与 ∠EFC');
+  setImg('math9a_lc_fin26_q9',  'assets/exams/math9a-licheng-fin-2026/q9.png',  '第9题 矩形 ABCD 三等分点 E、F 与 tan∠GCF');
+  setImg('math9a_lc_fin26_q10', 'assets/exams/math9a-licheng-fin-2026/q10.png', '第10题 抛物线对称轴 x=-1 与 A(-3,0)、顶点 D');
+  setImg('math9a_lc_fin26_q13', 'assets/exams/math9a-licheng-fin-2026/q13.png', '第13题 6×4 网格半圆与弓形阴影面积');
+  setImg('math9a_lc_fin26_q14', 'assets/exams/math9a-licheng-fin-2026/q14.png', '第14题 双正方形 OACD、ABEF 与反比例函数');
+  setImg('math9a_lc_fin26_q15', 'assets/exams/math9a-licheng-fin-2026/q15.png', '第15题 矩形 ABCD 角平分线与 DG=2DE');
+  setImg('math9a_lc_fin26_q18', 'assets/exams/math9a-licheng-fin-2026/q18.png', '第18题 现代科学知识测试频数直方图与扇形图');
+  setImg('math9a_lc_fin26_q19', 'assets/exams/math9a-licheng-fin-2026/q19.png', '第19题 平行四边形 ABCD 相似证明原图');
+  setImg('math9a_lc_fin26_q20', 'assets/exams/math9a-licheng-fin-2026/q20.png', '第20题 无人机双俯角测量两楼距离示意图');
+  setImg('math9a_lc_fin26_q21', 'assets/exams/math9a-licheng-fin-2026/q21.png', '第21题 外接圆直径 AE、弧中点 B 与切线 BD');
+  setImg('math9a_lc_fin26_q23', 'assets/exams/math9a-licheng-fin-2026/q23.png', '第23题 一次函数与反比例函数交点 A、B、C');
+  setImg('math9a_lc_fin26_q24', 'assets/exams/math9a-licheng-fin-2026/q24.png', '第24题 手拉手旋转相似与120°拓展探究图1-图4');
+  setImg('math9a_lc_fin26_q25', 'assets/exams/math9a-licheng-fin-2026/q25.png', '第25题 抛物线等面积点 P 与旋转无交点图1-图2');
+  // === #185 2026年12月济南高新区第一实验学校九年级（上）数学月考真题卷（阶段性测试三）（18幅印刷级纯矢量极简超清图，总计0.11MB） ===
+  setImg('math9a_gx_dec26_q1',  'assets/exams/math9a-gx-dec-2026/q1.png',  '第1题 三视图与几何体A-D四选一');
+  setImg('math9a_gx_dec26_q5',  'assets/exams/math9a-gx-dec-2026/q5.png',  '第5题 倾斜30°矩形水杯截面与最大水深');
+  setImg('math9a_gx_dec26_q7',  'assets/exams/math9a-gx-dec-2026/q7.png',  '第7题 网格位似三角形 △AOB 与 △COD');
+  setImg('math9a_gx_dec26_q8',  'assets/exams/math9a-gx-dec-2026/q8.png',  '第8题 一次与反比例函数推二次函数图象A-D');
+  setImg('math9a_gx_dec26_q9',  'assets/exams/math9a-gx-dec-2026/q9.png',  '第9题 △ABC 角平分线与垂直平分线尺规作图');
+  setImg('math9a_gx_dec26_q12', 'assets/exams/math9a-gx-dec-2026/q12.png', '第12题 一次函数与反比例函数交于A、B解不等式');
+  setImg('math9a_gx_dec26_q13', 'assets/exams/math9a-gx-dec-2026/q13.png', '第13题 面积5矩形推成面积4平行四边形与角α');
+  setImg('math9a_gx_dec26_q14', 'assets/exams/math9a-gx-dec-2026/q14.png', '第14题 等边△ABC被矩形DEFG截三等分阴影面积');
+  setImg('math9a_gx_dec26_q15', 'assets/exams/math9a-gx-dec-2026/q15.png', '第15题 菱形ABCD对角线BD与中点E连线EF');
+  setImg('math9a_gx_dec26_q17', 'assets/exams/math9a-gx-dec-2026/q17.png', '第17题 △ABC中点D与母子相似证明AB=2AD');
+  setImg('math9a_gx_dec26_q18', 'assets/exams/math9a-gx-dec-2026/q18.png', '第18题 灯塔P南偏东30°与北偏东45°航海图');
+  setImg('math9a_gx_dec26_q19', 'assets/exams/math9a-gx-dec-2026/q19.png', '第19题 机器狗负重重量与最快移动速度数据表');
+  setImg('math9a_gx_dec26_q20', 'assets/exams/math9a-gx-dec-2026/q20.png', '第20题 公园塔楼EF与坡度5:12台阶AB仰角测量图');
+  setImg('math9a_gx_dec26_q21', 'assets/exams/math9a-gx-dec-2026/q21.png', '第21题 抛物线与矩形组合隧道横截面坐标系图');
+  setImg('math9a_gx_dec26_q22', 'assets/exams/math9a-gx-dec-2026/q22.png', '第22题 教室消毒效果三段函数图象ABCD');
+  setImg('math9a_gx_dec26_q23', 'assets/exams/math9a-gx-dec-2026/q23.png', '第23题 矩形OABC反比例函数与90°旋转图1-图3');
+  setImg('math9a_gx_dec26_q24', 'assets/exams/math9a-gx-dec-2026/q24.png', '第24题 抛物线矩形周长最值与45°定角图1-备用图');
+  setImg('math9a_gx_dec26_q25', 'assets/exams/math9a-gx-dec-2026/q25.png', '第25题 正方形与60°矩形手拉手旋转共圆图1-图3');
+  // === #174 2026年4月济南市天桥区九年级数学一模真题卷（15幅印刷级纯矢量极简超清图，总计0.11MB） ===
+  setImg('math9b_tq_ym1_26_q2',  'assets/exams/math9b-tq-ym1-2026/q2.png',  '第2题 四个几何体主视图四选一');
+  setImg('math9b_tq_ym1_26_q4',  'assets/exams/math9b-tq-ym1-2026/q4.png',  '第4题 四幅人工智能图标轴对称与中心对称辨析');
+  setImg('math9b_tq_ym1_26_q9',  'assets/exams/math9b-tq-ym1-2026/q9.png',  '第9题 △ABC 角平分线与垂直平分线尺规作图');
+  setImg('math9b_tq_ym1_26_q10', 'assets/exams/math9b-tq-ym1-2026/q10.png', '第10题 直线 y1=kx+b 与抛物线 y2=ax^2 交于A、B');
+  setImg('math9b_tq_ym1_26_q12', 'assets/exams/math9b-tq-ym1-2026/q12.png', '第12题 3×3 正方形网格飞镖游戏板阴影图');
+  setImg('math9b_tq_ym1_26_q13', 'assets/exams/math9b-tq-ym1-2026/q13.png', '第13题 直尺与30°三角尺叠放求∠2');
+  setImg('math9b_tq_ym1_26_q14', 'assets/exams/math9b-tq-ym1-2026/q14.png', '第14题 双反比例函数与平行四边形 ABCD');
+  setImg('math9b_tq_ym1_26_q15', 'assets/exams/math9b-tq-ym1-2026/q15.png', '第15题 正方形 ABCD 翻折 △CBE 至 △CGE');
+  setImg('math9b_tq_ym1_26_q18', 'assets/exams/math9b-tq-ym1-2026/q18.png', '第18题 菱形 ABCD 双垂线 AE、AF 与 EF');
+  setImg('math9b_tq_ym1_26_q19', 'assets/exams/math9b-tq-ym1-2026/q19.png', '第19题 实物展示台与旋转投影宽度示意图图1-图3');
+  setImg('math9b_tq_ym1_26_q20', 'assets/exams/math9b-tq-ym1-2026/q20.png', '第20题 Rt△ABC 与直径 BD 圆切线 CE');
+  setImg('math9b_tq_ym1_26_q21', 'assets/exams/math9b-tq-ym1-2026/q21.png', '第21题 星星人与拉布布得分统计表与扇形统计图');
+  setImg('math9b_tq_ym1_26_q23', 'assets/exams/math9b-tq-ym1-2026/q23.png', '第23题 新定义正旋点与直线、双曲线、抛物线图1-图3');
+  setImg('math9b_tq_ym1_26_q24', 'assets/exams/math9b-tq-ym1-2026/q24.png', '第24题 抛物线 y=ax^2-2x+c 原图与备用图1-2');
+  setImg('math9b_tq_ym1_26_q25', 'assets/exams/math9b-tq-ym1-2026/q25.png', '第25题 ∠BAC=60° 逆时针旋转60°手拉手探究图1-图4');
+
+  // === 2026年6月济南市市中区八年级（下）期末数学真题卷（13幅纯矢量超清图，0.06MB） ===
+  setImg('math8b_sz_fin26_q1',  'assets/exams/math8b-sz-fin-2026/q1.png',  '第1题 两个全等直角三角板拼合图形A-D中心对称辨析');
+  setImg('math8b_sz_fin26_q4',  'assets/exams/math8b-sz-fin-2026/q4.png',  '第4题 平行四边形ABCD延长BC至E与外角∠1');
+  setImg('math8b_sz_fin26_q6',  'assets/exams/math8b-sz-fin-2026/q6.png',  '第6题 长宽分别为a、b的长方形示意图');
+  setImg('math8b_sz_fin26_q8',  'assets/exams/math8b-sz-fin-2026/q8.png',  '第8题 60°菱形ABCD动点P与中位线EF');
+  setImg('math8b_sz_fin26_q9',  'assets/exams/math8b-sz-fin-2026/q9.png',  '第9题 Rt△ABC绕点B顺时针旋转A′C′过点C');
+  setImg('math8b_sz_fin26_q12', 'assets/exams/math8b-sz-fin-2026/q12.png', '第12题 平行四边形ABCD过对角线交点分割阴影面积');
+  setImg('math8b_sz_fin26_q14', 'assets/exams/math8b-sz-fin-2026/q14.png', '第14题 平行河岸l1、l2造桥选址PQ最短路程');
+  setImg('math8b_sz_fin26_q15', 'assets/exams/math8b-sz-fin-2026/q15.png', '第15题 正方形ABCD沿AE翻折B至B′构成等腰△B′CD');
+  setImg('math8b_sz_fin26_q17', 'assets/exams/math8b-sz-fin-2026/q17.png', '第17题 菱形ABCD边AB、BC中点E、F证明DE=DF');
+  setImg('math8b_sz_fin26_q20', 'assets/exams/math8b-sz-fin-2026/q20.png', '第20题 平面直角坐标系网格△ABO平移与中心对称');
+  setImg('math8b_sz_fin26_q22', 'assets/exams/math8b-sz-fin-2026/q22.png', '第22题 靠墙围矩形表演区（含出口、入口）示意图');
+  setImg('math8b_sz_fin26_q24', 'assets/exams/math8b-sz-fin-2026/q24.png', '第24题 动点平行四边形CPDQ分面积与定值△AMN（图1-图2）');
+  setImg('math8b_sz_fin26_q25', 'assets/exams/math8b-sz-fin-2026/q25.png', '第25题 全等矩形ABCG与CDEF逆时针旋转中点探究（图1-图3）');
+
+  // === 2026年1月济南市高新区九年级（上）期末数学真题卷（20幅纯矢量超清图，0.10MB） ===
+  setImg('math9a_gx_fin26_q1',  'assets/exams/math9a-gx-fin-2026/q1.png',  '第1题 小明和小颖在同一盏路灯下影子合理性辨析（A-D）');
+  setImg('math9a_gx_fin26_q4',  'assets/exams/math9a-gx-fin-2026/q4.png',  '第4题 Rt△ABC（∠C=90°，AB=5，BC=3）求sinA');
+  setImg('math9a_gx_fin26_q5',  'assets/exams/math9a-gx-fin-2026/q5.png',  '第5题 圆内接四边形ABCD与∠C=110°求∠A');
+  setImg('math9a_gx_fin26_q7',  'assets/exams/math9a-gx-fin-2026/q7.png',  '第7题 相似三角形△OAB∽△OCD（OA:OC=3:2）');
+  setImg('math9a_gx_fin26_q8',  'assets/exams/math9a-gx-fin-2026/q8.png',  '第8题 正方体展开图置于直角三角形纸片ABC求tanB');
+  setImg('math9a_gx_fin26_q9',  'assets/exams/math9a-gx-fin-2026/q9.png',  '第9题 Rt△ABC绕点A逆时针旋转30°扇形阴影面积');
+  setImg('math9a_gx_fin26_q10', 'assets/exams/math9a-gx-fin-2026/q10.png', '第10题 二次函数y=ax²+bx+c对称轴x=1/3多结论辨析');
+  setImg('math9a_gx_fin26_q12', 'assets/exams/math9a-gx-fin-2026/q12.png', '第12题 △ABC边上点D、E判定△ABC∽△AED条件');
+  setImg('math9a_gx_fin26_q13', 'assets/exams/math9a-gx-fin-2026/q13.png', '第13题 坡度i=1:√3山坡植树求相邻水平距离AC');
+  setImg('math9a_gx_fin26_q14', 'assets/exams/math9a-gx-fin-2026/q14.png', '第14题 掷实心球运动示意图与抛物线轨迹图1-图2');
+  setImg('math9a_gx_fin26_q15', 'assets/exams/math9a-gx-fin-2026/q15.png', '第15题 反比例函数第二象限点P、PA=PB与△APC');
+  setImg('math9a_gx_fin26_q17', 'assets/exams/math9a-gx-fin-2026/q17.png', '第17题 △ABC中DE∥BC求底边BC长');
+  setImg('math9a_gx_fin26_q18', 'assets/exams/math9a-gx-fin-2026/q18.png', '第18题 单孔抛物线形拱桥示意图与坐标系建模');
+  setImg('math9a_gx_fin26_q19', 'assets/exams/math9a-gx-fin-2026/q19.png', '第19题 平面镜光的反射测量教学楼高度示意图');
+  setImg('math9a_gx_fin26_q20', 'assets/exams/math9a-gx-fin-2026/q20.png', '第20题 机器狗负重与最快移动速度数据表及示意图');
+  setImg('math9a_gx_fin26_q21', 'assets/exams/math9a-gx-fin-2026/q21.png', '第21题 ⊙O直径AB、内接△ABC与切线CD证明图');
+  setImg('math9a_gx_fin26_q22', 'assets/exams/math9a-gx-fin-2026/q22.png', '第22题 书架8个档案盒摆放设计图1与截面图2');
+  setImg('math9a_gx_fin26_q23', 'assets/exams/math9a-gx-fin-2026/q23.png', '第23题 一次函数与反比例函数交点A、B及△AOP');
+  setImg('math9a_gx_fin26_q24', 'assets/exams/math9a-gx-fin-2026/q24.png', '第24题 Rt△ABC中位线△EDC旋转探究图1-图2-备用图');
+  setImg('math9a_gx_fin26_q25', 'assets/exams/math9a-gx-fin-2026/q25.png', '第25题 抛物线y=x²+4x+2综合探究图与备用图');
+
+  // === 2026年5月济南市市中区九年级数学二模真题卷（15幅纯矢量超清图，0.09MB） ===
+  setImg('math9b_sz_ym2_26_q2',  'assets/exams/math9b-sz-ym2-2026/q2.png',  '第2题 几何体视图与图形辨析');
+  setImg('math9b_sz_ym2_26_q4',  'assets/exams/math9b-sz-ym2-2026/q4.png',  '第4题 几何图形角度计算示意图');
+  setImg('math9b_sz_ym2_26_q6',  'assets/exams/math9b-sz-ym2-2026/q6.png',  '第6题 数轴与不等式解集示意图');
+  setImg('math9b_sz_ym2_26_q7',  'assets/exams/math9b-sz-ym2-2026/q7.png',  '第7题 几何性质示意图');
+  setImg('math9b_sz_ym2_26_q9',  'assets/exams/math9b-sz-ym2-2026/q9.png',  '第9题 几何综合结论辨析示意图');
+  setImg('math9b_sz_ym2_26_q13', 'assets/exams/math9b-sz-ym2-2026/q13.png', '第13题 直尺与三角板平行线角度示意图');
+  setImg('math9b_sz_ym2_26_q14', 'assets/exams/math9b-sz-ym2-2026/q14.png', '第14题 一次函数图像综合比较示意图');
+  setImg('math9b_sz_ym2_26_q15', 'assets/exams/math9b-sz-ym2-2026/q15.png', '第15题 相似三角形几何填空压轴图');
+  setImg('math9b_sz_ym2_26_q18', 'assets/exams/math9b-sz-ym2-2026/q18.png', '第18题 全等三角形证明示意图');
+  setImg('math9b_sz_ym2_26_q19', 'assets/exams/math9b-sz-ym2-2026/q19.png', '第19题 解直角三角形实际测量示意图');
+  setImg('math9b_sz_ym2_26_q20', 'assets/exams/math9b-sz-ym2-2026/q20.png', '第20题 圆的切线证明与三角函数计算图');
+  setImg('math9b_sz_ym2_26_q21', 'assets/exams/math9b-sz-ym2-2026/q21.png', '第21题 频数分布直方图与扇形统计图');
+  setImg('math9b_sz_ym2_26_q23', 'assets/exams/math9b-sz-ym2-2026/q23.png', '第23题 反比例函数与一次函数综合探究图');
+  setImg('math9b_sz_ym2_26_q24', 'assets/exams/math9b-sz-ym2-2026/q24.png', '第24题 二次函数综合探究原图与备用图');
+  setImg('math9b_sz_ym2_26_q25', 'assets/exams/math9b-sz-ym2-2026/q25.png', '第25题 几何旋转相似压轴探究图1-图3');
+
+  // === 2026年11月济南市历下区八年级（上）期中数学真题卷（10幅纯矢量超清图，0.05MB） ===
+  setImg('math8a_lx_mid_26_q5',  'assets/exams/math8a-lx-mid-2026/q5.png',  '第5题 一次函数 y=kx-6 (k<0) 图象四选一 A-D');
+  setImg('math8a_lx_mid_26_q7',  'assets/exams/math8a-lx-mid-2026/q7.png',  '第7题 一次函数对应数值表（查找算错的函数值）');
+  setImg('math8a_lx_mid_26_q8',  'assets/exams/math8a-lx-mid-2026/q8.png',  '第8题 快递公司堆叠货箱与垫板高度示意图（80cm、30cm）');
+  setImg('math8a_lx_mid_26_q14', 'assets/exams/math8a-lx-mid-2026/q14.png', '第14题 济南景区甲电动车与乙公交 s-t 追及函数图象');
+  setImg('math8a_lx_mid_26_q15', 'assets/exams/math8a-lx-mid-2026/q15.png', '第15题 直线 AB: y=-x+5 与直线 BC 坐标系图');
+  setImg('math8a_lx_mid_26_q17', 'assets/exams/math8a-lx-mid-2026/q17.png', '第17题 10×8 校园平面网格示意图（食堂、实验楼、图书馆、旗杆、大门）');
+  setImg('math8a_lx_mid_26_q18', 'assets/exams/math8a-lx-mid-2026/q18.png', '第18题 平面直角坐标系虚线网格与 △ABC');
+  setImg('math8a_lx_mid_26_q23', 'assets/exams/math8a-lx-mid-2026/q23.png', '第23题 直线 l1 与 l2 交于点 P(3,3) 坐标系图');
+  setImg('math8a_lx_mid_26_q24', 'assets/exams/math8a-lx-mid-2026/q24.png', '第24题 圆柱形水箱注水流程示意图（65cm、26cm、35cm、34cm、61cm）');
+  setImg('math8a_lx_mid_26_q25', 'assets/exams/math8a-lx-mid-2026/q25.png', '第25题 直线 l1 与 l2 交于点 E(a,4) 对称探究图1与图2');
+
+  // === 2026年1月济南市高新区八年级（上）期末数学真题卷（16幅纯矢量超清图，0.08MB） ===
+  setImg('math8a_gx_fin26_q5',  'assets/exams/math8a-gx-fin-2026/q5.png',  '第5题数轴不等式组解集图');
+  setImg('math8a_gx_fin26_q6',  'assets/exams/math8a-gx-fin-2026/q6.png',  '第6题垂直平分线几何图');
+  setImg('math8a_gx_fin26_q7',  'assets/exams/math8a-gx-fin-2026/q7.png',  '第7题两一次函数交点坐标图');
+  setImg('math8a_gx_fin26_q9',  'assets/exams/math8a-gx-fin-2026/q9.png',  '第9题等边三角形定值几何图');
+  setImg('math8a_gx_fin26_q12', 'assets/exams/math8a-gx-fin-2026/q12.png', '第12题三平行线与直角三角板图');
+  setImg('math8a_gx_fin26_q13', 'assets/exams/math8a-gx-fin-2026/q13.png', '第13题两班竞赛成绩箱线图');
+  setImg('math8a_gx_fin26_q14', 'assets/exams/math8a-gx-fin-2026/q14.png', '第14题长方形白纸粘合示意图');
+  setImg('math8a_gx_fin26_q15', 'assets/exams/math8a-gx-fin-2026/q15.png', '第15题一次函数与角平分线坐标图');
+  setImg('math8a_gx_fin26_q18', 'assets/exams/math8a-gx-fin-2026/q18.png', '第18题平面直角坐标系网格作图');
+  setImg('math8a_gx_fin26_q19', 'assets/exams/math8a-gx-fin-2026/q19.png', '第19题平行线判定与性质证明图');
+  setImg('math8a_gx_fin26_q20', 'assets/exams/math8a-gx-fin-2026/q20.png', '第20题等腰三角形中线与高几何图');
+  setImg('math8a_gx_fin26_q21', 'assets/exams/math8a-gx-fin-2026/q21.png', '第21题乌鸦喝水大小球水位实验图');
+  setImg('math8a_gx_fin26_q22', 'assets/exams/math8a-gx-fin-2026/q22.png', '第22题双运动员射击散点图与四分位数表');
+  setImg('math8a_gx_fin26_q23', 'assets/exams/math8a-gx-fin-2026/q23.png', '第23题长方体容器铁块注水函数图');
+  setImg('math8a_gx_fin26_q24', 'assets/exams/math8a-gx-fin-2026/q24.png', '第24题等腰三角形推理流程图与分类图');
+  setImg('math8a_gx_fin26_q25', 'assets/exams/math8a-gx-fin-2026/q25.png', '第25题一次函数动点与等积坐标图');
+
+  // === 2026年1月济南市市中区九年级（上）期末物理真题卷（23幅超清无水印灰度图，0.89MB） ===
+  setImg('phy9a_sz_fin26_q2',      'assets/exams/phy9a-sz-fin-2026/q2.png',      '第2题 2025年九三阅兵轰油-6加油机与歼-10战机编队');
+  setImg('phy9a_sz_fin26_q3',      'assets/exams/phy9a-sz-fin-2026/q3.png',      '第3题 干旱缺水地区应急取水三步骤示意图');
+  setImg('phy9a_sz_fin26_q5',      'assets/exams/phy9a-sz-fin-2026/q5.png',      '第5题 小奇自制的验电器结构图');
+  setImg('phy9a_sz_fin26_q6',      'assets/exams/phy9a-sz-fin-2026/q6.png',      '第6题 声呐测江底时间数据表与A-D江底形状四选一');
+  setImg('phy9a_sz_fin26_q7',      'assets/exams/phy9a-sz-fin-2026/q7.png',      '第7题 辨别电池正负极A-D四种实物方案');
+  setImg('phy9a_sz_fin26_q10',     'assets/exams/phy9a-sz-fin-2026/q10.png',     '第10题 横梁OA应变电阻片R1/R2测力装置图甲与电路图乙');
+  setImg('phy9a_sz_fin26_q12',     'assets/exams/phy9a-sz-fin-2026/q12.png',     '第12题 “蒸汽船”模型示意图');
+  setImg('phy9a_sz_fin26_q13',     'assets/exams/phy9a-sz-fin-2026/q13.png',     '第13题 太阳能爆闪警示灯实物图');
+  setImg('phy9a_sz_fin26_q14',     'assets/exams/phy9a-sz-fin-2026/q14.png',     '第14题 课本四实验甲乙丙丁（海波熔化/压缩引火/串联电流/螺线管磁场）');
+  setImg('phy9a_sz_fin26_q15',     'assets/exams/phy9a-sz-fin-2026/q15.png',     '第15题 汽车尾气排放检测电磁继电器电路图');
+  setImg('phy9a_sz_fin26_q17',     'assets/exams/phy9a-sz-fin-2026/q17.png',     '第17题 海水（温度高）与沙滩（温度低）示意图');
+  setImg('phy9a_sz_fin26_q18',     'assets/exams/phy9a-sz-fin-2026/q18.png',     '第18题 葫芦丝图甲与动圈式扬声器原理图乙');
+  setImg('phy9a_sz_fin26_q19',     'assets/exams/phy9a-sz-fin-2026/q19.png',     '第19题 《天工开物》龙骨水车古版画');
+  setImg('phy9a_sz_fin26_q20_ans', 'assets/exams/phy9a-sz-fin-2026/q20_ans.png', '第20题 参考作图：三间厕所开关S1、S2、S3与指示灯串联电路');
+  setImg('phy9a_sz_fin26_q21',     'assets/exams/phy9a-sz-fin-2026/q21.png',     '第21题 教室两盏照明电灯与控制开关家庭电路作图底图');
+  setImg('phy9a_sz_fin26_q21_ans', 'assets/exams/phy9a-sz-fin-2026/q21_ans.png', '第21题 参考作图：单开关控火线与双螺口灯并联安全连线');
+  setImg('phy9a_sz_fin26_q22',     'assets/exams/phy9a-sz-fin-2026/q22.png',     '第22题 济南“骑警”警用摩托车实拍图');
+  setImg('phy9a_sz_fin26_q23',     'assets/exams/phy9a-sz-fin-2026/q23.png',     '第23题 单相电度表（62623，220V 20A 50Hz，3000r/kW·h）');
+  setImg('phy9a_sz_fin26_q24',     'assets/exams/phy9a-sz-fin-2026/q24.png',     '第24题 小灯泡L1与L2的U-I图像甲及串联乙、并联丙电路图');
+  setImg('phy9a_sz_fin26_q25',     'assets/exams/phy9a-sz-fin-2026/q25.png',     '第25题 水沸腾实验装置甲、温度计91℃乙、气泡丙(A/B)与数据表');
+  setImg('phy9a_sz_fin26_q26',     'assets/exams/phy9a-sz-fin-2026/q26.png',     '第26题 感应电流探究装置甲、摇绳发电乙、波形丙与实验记录表');
+  setImg('phy9a_sz_fin26_q27',     'assets/exams/phy9a-sz-fin-2026/q27.png',     '第27题 制作8Ω定值电阻六联图（甲电路/乙接线/丙实物/丁0.04A/戊替代电路/己10.9Ω电阻箱）');
+  setImg('phy9a_sz_fin26_q27_ans', 'assets/exams/phy9a-sz-fin-2026/q27_ans.png', '第27(1)题 参考作图：不交叉完整实物电路连线图');
+
+  // === 2026年6月济南市历城区八年级（下）期末数学真题卷（15幅超清图：Q1精修+14幅纯矢量，0.085MB） ===
+  setImg('math8b_lc_fin26_q1',  'assets/exams/math8b-lc-fin-2026/q1.png',  '第1题 汉服传统纹样中心对称辨析 A-D（如意纹、凤纹、龙纹、忍冬纹）');
+  setImg('math8b_lc_fin26_q4',  'assets/exams/math8b-lc-fin-2026/q4.png',  '第4题 托盘天平与不等式基本性质示意图（ag、bg、cg）');
+  setImg('math8b_lc_fin26_q5',  'assets/exams/math8b-lc-fin-2026/q5.png',  '第5题 直线 l1 与 l2 平面直角坐标系图象交点示意图');
+  setImg('math8b_lc_fin26_q6',  'assets/exams/math8b-lc-fin-2026/q6.png',  '第6题 Rt△ABC 绕点 B 逆时针旋转至 △A\'BC\' 示意图');
+  setImg('math8b_lc_fin26_q8',  'assets/exams/math8b-lc-fin-2026/q8.png',  '第8题 ▱ABCD 尺规作图构造菱形与高 AM 示意图');
+  setImg('math8b_lc_fin26_q9',  'assets/exams/math8b-lc-fin-2026/q9.png',  '第9题 坐标系中 △ABC 与平移 ▱BDEF 示意图');
+  setImg('math8b_lc_fin26_q10', 'assets/exams/math8b-lc-fin-2026/q10.png', '第10题 山体灯光秀等腰 △ABC 与 Rt△ADE 重叠 △ADC 示意图');
+  setImg('math8b_lc_fin26_q12', 'assets/exams/math8b-lc-fin-2026/q12.png', '第12题 正五边形 ABCDE 内部作等边 △CDP 示意图');
+  setImg('math8b_lc_fin26_q13', 'assets/exams/math8b-lc-fin-2026/q13.png', '第13题 Rt△ABC 斜边 AB 垂直平分线 DE 示意图');
+  setImg('math8b_lc_fin26_q15', 'assets/exams/math8b-lc-fin-2026/q15.png', '第15题 异侧垂线 CA、DB 与中位线 MN 示意图');
+  setImg('math8b_lc_fin26_q18', 'assets/exams/math8b-lc-fin-2026/q18.png', '第18题 菱形 ABCD 内角相等证线段相等示意图');
+  setImg('math8b_lc_fin26_q21', 'assets/exams/math8b-lc-fin-2026/q21.png', '第21题 12×12 正方形网格与线段 AB、分点 O 旋转作图');
+  setImg('math8b_lc_fin26_q23', 'assets/exams/math8b-lc-fin-2026/q23.png', '第23题 平移转化思想综合探究图1-图4与备用图');
+  setImg('math8b_lc_fin26_q24', 'assets/exams/math8b-lc-fin-2026/q24.png', '第24题 赵爽《勾股圆方图注》空心大正方形图解方程图1-图2');
+  setImg('math8b_lc_fin26_q25', 'assets/exams/math8b-lc-fin-2026/q25.png', '第25题 坐标系 ▱OABC 翻折 △ODE 与平行四边形探究图1与备用图');
+
+  // === 2026年6月济南市市中区八年级（下）期末物理真题卷（27幅超清无水印灰度图，0.50MB） ===
+  setImg('phy8b_sz_fin26_q1',      'assets/exams/phy8b-sz-fin-2026/q1.png',      '第1题图：氘原子的核式结构模型（甲乙丙丁）');
+  setImg('phy8b_sz_fin26_q2',      'assets/exams/phy8b-sz-fin-2026/q2.png',      '第2题图：图钉尖、凸棱盲道、铁轨枕木、薄斧头刃四例');
+  setImg('phy8b_sz_fin26_q3',      'assets/exams/phy8b-sz-fin-2026/q3.png',      '第3题图：水翼船、宽书包带、活塞抽水机、上窄下宽大坝四例');
+  setImg('phy8b_sz_fin26_q4',      'assets/exams/phy8b-sz-fin-2026/q4.png',      '第4题图：成年人将篮球从地上捡起举过头顶实景图');
+  setImg('phy8b_sz_fin26_q5',      'assets/exams/phy8b-sz-fin-2026/q5.png',      '第5题图：液压千斤顶原理图与A点三方向施力F1、F2、F3');
+  setImg('phy8b_sz_fin26_q6',      'assets/exams/phy8b-sz-fin-2026/q6.png',      '第6题图：小孩从公园滑梯上匀速滑下示意图');
+  setImg('phy8b_sz_fin26_q7',      'assets/exams/phy8b-sz-fin-2026/q7.png',      '第7题图：举重运动员挺举发力、上拉、翻站、上挺、站立五状态图');
+  setImg('phy8b_sz_fin26_q8',      'assets/exams/phy8b-sz-fin-2026/q8.png',      '第8题图：验证阿基米德原理a、b、c、d四步弹簧测力计实验图');
+  setImg('phy8b_sz_fin26_q9',      'assets/exams/phy8b-sz-fin-2026/q9.png',      '第9题图：双吸盘模拟马德堡半球实验示意图');
+  setImg('phy8b_sz_fin26_q10',     'assets/exams/phy8b-sz-fin-2026/q10.png',     '第10题图：科技馆最速降线装置实景图甲与直轨道/弧形轨道示意图乙');
+  setImg('phy8b_sz_fin26_q11',     'assets/exams/phy8b-sz-fin-2026/q11.png',     '第11题图：蹦床运动O、A、B、C四位置简化示意图');
+  setImg('phy8b_sz_fin26_q12',     'assets/exams/phy8b-sz-fin-2026/q12.png',     '第12题图：自行车坐垫与车架结构示意图');
+  setImg('phy8b_sz_fin26_q13',     'assets/exams/phy8b-sz-fin-2026/q13.png',     '第13题图：课本插图甲牵引滑轮、乙水注射器、丙漏斗吹球、丁染色鸡蛋');
+  setImg('phy8b_sz_fin26_q14',     'assets/exams/phy8b-sz-fin-2026/q14.png',     '第14题图：《天工开物》水磨、造铜、扁担、独轮车四幅经典插图');
+  setImg('phy8b_sz_fin26_q15',     'assets/exams/phy8b-sz-fin-2026/q15.png',     '第15题图：同一颗草莓在盐水和清水中等液面静止对比图');
+  setImg('phy8b_sz_fin26_q18',     'assets/exams/phy8b-sz-fin-2026/q18.png',     '第18题图：城市火车进站冲上缓坡站台方案设计图');
+  setImg('phy8b_sz_fin26_q19',     'assets/exams/phy8b-sz-fin-2026/q19.png',     '第19题图：高速铁路输电线坠砣牵引实景甲与滑轮A、B工作原理图乙');
+  setImg('phy8b_sz_fin26_q20',     'assets/exams/phy8b-sz-fin-2026/q20.png',     '第20题图：脚背停球实景甲与简化示意图乙');
+  setImg('phy8b_sz_fin26_q20_ans', 'assets/exams/phy8b-sz-fin-2026/q20_ans.png', '第20题官方参考作图：足球对脚背面垂直压力F压示意图');
+  setImg('phy8b_sz_fin26_q21',     'assets/exams/phy8b-sz-fin-2026/q21.png',     '第21题图：杠杆式简易起吊机OBA受力作图原图');
+  setImg('phy8b_sz_fin26_q21_ans', 'assets/exams/phy8b-sz-fin-2026/q21_ans.png', '第21题官方参考作图：杠杆A端所受竖直向下阻力F2示意图');
+  setImg('phy8b_sz_fin26_q22',     'assets/exams/phy8b-sz-fin-2026/q22.png',     '第22题图：轮船船舷吃水载重线放大示意图');
+  setImg('phy8b_sz_fin26_q23',     'assets/exams/phy8b-sz-fin-2026/q23.png',     '第23题图：古代劳动人民利用横杆与支架抬起巨木示意图');
+  setImg('phy8b_sz_fin26_q24',     'assets/exams/phy8b-sz-fin-2026/q24.png',     '第24题图：扫地机器人甲与牵引力-速度F-v关系图像乙');
+  setImg('phy8b_sz_fin26_q25',     'assets/exams/phy8b-sz-fin-2026/q25.png',     '第25题图甲乙丙丁、图戊直玻璃管放大刻度及液体压强实验数据表');
+  setImg('phy8b_sz_fin26_q26',     'assets/exams/phy8b-sz-fin-2026/q26.png',     '第26题图1甲至己磁力块浮力实验步骤与图2组合形状示意图');
+  setImg('phy8b_sz_fin26_q27',     'assets/exams/phy8b-sz-fin-2026/q27.png',     '第27题图甲乙丙杠杆平衡、图丁圆盘杠杆及三次实验数据表');
+
+  // === 2026年1月济南市高新区九年级（上）期末物理真题卷（24幅超清无水印灰度图，0.36MB） ===
+  setImg('phy9a_gx_fin26_q1',      'assets/exams/phy9a-gx-fin-2026/q1.png',      '第1题 常见用电器电流估测（A手电筒/B电子表/C计算器/D柜式空调）');
+  setImg('phy9a_gx_fin26_q2',      'assets/exams/phy9a-gx-fin-2026/q2.png',      '第2题 古人锻造铁器（加热铁、锻打铁器、淬火）示意图');
+  setImg('phy9a_gx_fin26_q4',      'assets/exams/phy9a-gx-fin-2026/q4.png',      '第4题 大烧杯中木块上方密闭装水小瓶示意图');
+  setImg('phy9a_gx_fin26_q5',      'assets/exams/phy9a-gx-fin-2026/q5.png',      '第5题 小朋友玩滑梯摩擦起电“怒发冲冠”实拍图');
+  setImg('phy9a_gx_fin26_q6',      'assets/exams/phy9a-gx-fin-2026/q6.png',      '第6题 双电压表V1/V2串联电路图甲与同偏角表盘(1.7V/8.5V)图乙');
+  setImg('phy9a_gx_fin26_q8',      'assets/exams/phy9a-gx-fin-2026/q8.png',      '第8题 风光互补路灯工作时的能量转化流程图');
+  setImg('phy9a_gx_fin26_q9',      'assets/exams/phy9a-gx-fin-2026/q9.png',      '第9题 “设计制作调光灯”铅笔芯与曲别针A-D四种电路方案');
+  setImg('phy9a_gx_fin26_q10',     'assets/exams/phy9a-gx-fin-2026/q10.png',     '第10题 简易直流电动机（线圈、磁体、小灯泡串联）实验装置图');
+  setImg('phy9a_gx_fin26_q12',     'assets/exams/phy9a-gx-fin-2026/q12.png',     '第12题 甲、乙、丙三灯串联与电压表测乙灯实物连接图');
+  setImg('phy9a_gx_fin26_q13',     'assets/exams/phy9a-gx-fin-2026/q13.png',     '第13题 干电池导线快速摩擦产生电磁波被收音机接收实验图');
+  setImg('phy9a_gx_fin26_q15',     'assets/exams/phy9a-gx-fin-2026/q15.png',     '第15题 家用燃气报警器实物甲、模拟电路乙与R1-浓度关系曲线丙');
+  setImg('phy9a_gx_fin26_q16',     'assets/exams/phy9a-gx-fin-2026/q16.png',     '第16题 氯乙烷疗伤喷雾剂喷射实拍图');
+  setImg('phy9a_gx_fin26_q19',     'assets/exams/phy9a-gx-fin-2026/q19.png',     '第19题 三灯L1/L2/L3与接线柱A-H实物电路改线图');
+  setImg('phy9a_gx_fin26_q20',     'assets/exams/phy9a-gx-fin-2026/q20.png',     '第20题 试卷切割机双手安全互锁电路设计底图');
+  setImg('phy9a_gx_fin26_q20_ans', 'assets/exams/phy9a-gx-fin-2026/q20_ans.png', '第20题 参考作图：干路S1、S2串联控制电动机M与警示灯L并联');
+  setImg('phy9a_gx_fin26_q21_ans', 'assets/exams/phy9a-gx-fin-2026/q21_ans.png', '第21题 参考作图：S1/S2/S3并联串M与S4串电铃并联电路');
+  setImg('phy9a_gx_fin26_q22',     'assets/exams/phy9a-gx-fin-2026/q22.png',     '第22题 烧水前后天然气表示数（1056.115 m³ 与 1056.140 m³）');
+  setImg('phy9a_gx_fin26_q23',     'assets/exams/phy9a-gx-fin-2026/q23.png',     '第23题 USB四线功能表、USB插头导线图甲与LED/定值电阻R图乙');
+  setImg('phy9a_gx_fin26_q23_ans', 'assets/exams/phy9a-gx-fin-2026/q23_ans.png', '第23(1)题 参考连线：④红线正极→定值电阻R→LED(+)→LED(-)→③黑线负极');
+  setImg('phy9a_gx_fin26_q24',     'assets/exams/phy9a-gx-fin-2026/q24.png',     '第24题 三档电热水器简化电路图甲与I-t工作图像乙');
+  setImg('phy9a_gx_fin26_q25',     'assets/exams/phy9a-gx-fin-2026/q25.png',     '第25题 客家板鸭晾晒甲、砂石与土壤加热装置乙及温度-时间图像丙');
+  setImg('phy9a_gx_fin26_q26',     'assets/exams/phy9a-gx-fin-2026/q26.png',     '第26题 测小灯泡电功率四联图（甲实物/乙2.2V表盘/丙I-U图像/丁S1S2R0电路）');
+  setImg('phy9a_gx_fin26_q26_ans', 'assets/exams/phy9a-gx-fin-2026/q26_ans.png', '第26(1)题 标准完整实物连线核验图（含电流表0.6A与电压表3V接线柱标注）');
+  setImg('phy9a_gx_fin26_q27',     'assets/exams/phy9a-gx-fin-2026/q27.png',     '第27题 带缺口的环形磁体示意图');
+
+  // === 2026年6月济南市槐荫区八年级（下）期末物理真题卷（25幅超清无水印灰度图，0.24MB） ===
+  setImg('phy8b_hy_fin26_q2',      'assets/exams/phy8b-hy-fin-2026/q2.png',      '第2题：针灸毫针针尖示意图');
+  setImg('phy8b_hy_fin26_q3',      'assets/exams/phy8b-hy-fin-2026/q3.png',      '第3题：船闸、飞机机翼、拦河大坝与活塞式抽水机原理图');
+  setImg('phy8b_hy_fin26_q4',      'assets/exams/phy8b-hy-fin-2026/q4.png',      '第4题：正立在水平桌面上的未装满橙汁密闭杯子');
+  setImg('phy8b_hy_fin26_q5',      'assets/exams/phy8b-hy-fin-2026/q5.png',      '第5题：水中沉底的大铁球与漂浮的小塑料球');
+  setImg('phy8b_hy_fin26_q6',      'assets/exams/phy8b-hy-fin-2026/q6.png',      '第6题：沉底橡皮泥球（甲）与漂浮碗状橡皮泥（乙）对比图');
+  setImg('phy8b_hy_fin26_q8',      'assets/exams/phy8b-hy-fin-2026/q8.png',      '第8题：轻质拔草器四种不同方向施力方式示意图');
+  setImg('phy8b_hy_fin26_q9',      'assets/exams/phy8b-hy-fin-2026/q9.png',      '第9题：某处实际地形与等高线图（标注A、B、C、D四点）');
+  setImg('phy8b_hy_fin26_q10',     'assets/exams/phy8b-hy-fin-2026/q10.png',     '第10题：反向蹦极实景图与O、C、B、A扣环运动示意图');
+  setImg('phy8b_hy_fin26_q11',     'assets/exams/phy8b-hy-fin-2026/q11.png',     '第11题：中学生做引体向上情景示意图');
+  setImg('phy8b_hy_fin26_q13',     'assets/exams/phy8b-hy-fin-2026/q13.png',     '第13题：破窗锤、液压千斤顶、自制气压计与自制喷雾器实例图');
+  setImg('phy8b_hy_fin26_q14',     'assets/exams/phy8b-hy-fin-2026/q14.png',     '第14题：漂浮筷子上下阻尼振动示意图（甲）与s-t振动图像（乙）');
+  setImg('phy8b_hy_fin26_q15',     'assets/exams/phy8b-hy-fin-2026/q15.png',     '第15题：定滑轮（甲）与动滑轮（乙）匀速提升同一钩码装置图');
+  setImg('phy8b_hy_fin26_q16',     'assets/exams/phy8b-hy-fin-2026/q16.png',     '第16题：战国青铜汲酒器及方孔/长柄/球形器/圆孔结构简图');
+  setImg('phy8b_hy_fin26_q17',     'assets/exams/phy8b-hy-fin-2026/q17.png',     '第17题：小明使用定滑轮简易拉力器锻炼示意图');
+  setImg('phy8b_hy_fin26_q18',     'assets/exams/phy8b-hy-fin-2026/q18.png',     '第18题：100mL医用酒精消毒液示意图');
+  setImg('phy8b_hy_fin26_q19',     'assets/exams/phy8b-hy-fin-2026/q19.png',     '第19题：小刚用两种不同阻力臂方式挑物行走对比图（a、b）');
+  setImg('phy8b_hy_fin26_q20',     'assets/exams/phy8b-hy-fin-2026/q20.png',     '第20题：斜面上静止装水容器中漂浮小球的受力作图题图');
+  setImg('phy8b_hy_fin26_q20_ans', 'assets/exams/phy8b-hy-fin-2026/q20_ans.png', '第20题官方参考作图：小球竖直向上浮力F_浮=3N示意图');
+  setImg('phy8b_hy_fin26_q21',     'assets/exams/phy8b-hy-fin-2026/q21.png',     '第21题：旋转飞椅实景与简化图');
+  setImg('phy8b_hy_fin26_q21_ans', 'assets/exams/phy8b-hy-fin-2026/q21_ans.png', '第21题官方参考作图：飞椅竖直向下重力G示意图');
+  setImg('phy8b_hy_fin26_q23',     'assets/exams/phy8b-hy-fin-2026/q23.png',     '第23题：月壤砖实拍（甲）、长方体样品A尺寸图（乙）与凹槽样品砖B（丙）');
+  setImg('phy8b_hy_fin26_q24',     'assets/exams/phy8b-hy-fin-2026/q24.png',     '第24题：搬运箱子的机器人测试实景图');
+  setImg('phy8b_hy_fin26_q25',     'assets/exams/phy8b-hy-fin-2026/q25.png',     '第25题：橡皮膜A/B形变对比（图1）与U形管压强计探究液体压强及测密度装置（图2）');
+  setImg('phy8b_hy_fin26_q26',     'assets/exams/phy8b-hy-fin-2026/q26.png',     '第26题：探究浮力大小影响因素实验步骤图（甲2.8N放大读数及乙丙丁戊）');
+  setImg('phy8b_hy_fin26_q27',     'assets/exams/phy8b-hy-fin-2026/q27.png',     '第27题：探究杠杆平衡条件（甲乙丙）与杠杆液体密度计（丁）实验装置图');
+
+  // === 2026年1月济南市槐荫区八年级（上）期末物理真题卷（17幅超清无水印灰度图，0.35MB） ===
+  setImg('phy8a_hy_fin26_q1',      'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q1.png',      '第1题图：神舟二十二号载人飞船与空间站核心舱交会对接实景图');
+  setImg('phy8a_hy_fin26_q2',      'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q2.png',      '第2题图：亚雪公路甲（疏）、乙（密）两种凹凸路面示意图');
+  setImg('phy8a_hy_fin26_q4',      'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q4.png',      '第4题图：液体可变焦镜片Ⅰ/Ⅱ（甲）与近视眼看远处物体成像光路（乙）');
+  setImg('phy8a_hy_fin26_q5',      'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q5.png',      '第5题图：奔腾成年蒙古马实景图');
+  setImg('phy8a_hy_fin26_q8',      'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q8.png',      '第8题图：游泳运动员张展硕静止站立在水平领奖台实景图');
+  setImg('phy8a_hy_fin26_q9',      'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q9.png',      '第9题图：冰壶比赛场景及蹬冰鞋、滑行鞋鞋底结构放大示意图');
+  setImg('phy8a_hy_fin26_q10',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q10.png',     '第10题图：平直公路行驶汽车顶上细线悬挂向左偏斜铁球示意图');
+  setImg('phy8a_hy_fin26_q11',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q11.png',     '第11题图：A噪声监测设备、B高速隔音墙、C禁鸣喇叭标志、D吸音材料四联图');
+  setImg('phy8a_hy_fin26_q12',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q12.png',     '第12题图：航拍四旋翼无人机实景图');
+  setImg('phy8a_hy_fin26_q13',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q13.png',     '第13题图：踢足球运动轨迹（a、b）与竖直向上垫排球位置（a、b、c、d）示意图');
+  setImg('phy8a_hy_fin26_q16',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q16.png',     '第16题图：《如梦令》水墨情境图、（5）鸥鹭倒影光路底图与（6）小船重心O重力示意图底图');
+  setImg('phy8a_hy_fin26_q16_ans', 'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q16_ans.png', '第16题参考作图：（5）鸥鹭对称虚像S\'与反射光路图、（6）小船重心O竖直向下重力G=2000N示意图');
+  setImg('phy8a_hy_fin26_q17',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q17.png',     '第17题图：景区透明玻璃桥实景图');
+  setImg('phy8a_hy_fin26_q18',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q18.png',     '第18题图：塔式光热电站全景及热熔盐罐、冷熔盐罐实景双图');
+  setImg('phy8a_hy_fin26_q19',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q19.png',     '第19题图：天平指针偏右（甲）、称量酱油62.0g（乙）与量筒40mL（丙）示意图');
+  setImg('phy8a_hy_fin26_q20',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q20.png',     '第20题图：探究滑动摩擦力甲乙丙三图及改进装置丁（放大示数2.8N）示意图');
+  setImg('phy8a_hy_fin26_q21',     'assets/exams/phy8a-hy-fin-2026/phy8a_hy_fin26_q21.png',     '第21题图：光具座凸透镜成像（甲）与平行主光轴光源AB成像选项A-D示意图');
+
+  // === 2026年6月济南市历下区八年级（下）期末物理真题卷（25幅超清无水印灰度图，0.42MB） ===
+  setImg('phy8b_lx_fin26_q2',      'assets/exams/phy8b-lx-fin-2026/q2.png',      '第2题图：A抽水机、B水坝上窄下宽、C用装水软管标水平线、D液压千斤顶四联图');
+  setImg('phy8b_lx_fin26_q4',      'assets/exams/phy8b-lx-fin-2026/q4.png',      '第4题图：小海使用墙面定滑轮牵引装置锻炼身体示意图');
+  setImg('phy8b_lx_fin26_q5',      'assets/exams/phy8b-lx-fin-2026/q5.png',      '第5题图：体重不同的小刚与小强练习引体向上示意图');
+  setImg('phy8b_lx_fin26_q6',      'assets/exams/phy8b-lx-fin-2026/q6.png',      '第6题图：图甲写字笔杠杆示意图与A羊角锤、B镊子、C开瓶器、D铁皮剪四联图');
+  setImg('phy8b_lx_fin26_q7',      'assets/exams/phy8b-lx-fin-2026/q7.png',      '第7题图：联合收割机边收割边向同步匀速电动装载车输送小麦实景图');
+  setImg('phy8b_lx_fin26_q8',      'assets/exams/phy8b-lx-fin-2026/q8.png',      '第8题图：火箭发射模拟实验气球沿水平细线向左运动受力示意图');
+  setImg('phy8b_lx_fin26_q9',      'assets/exams/phy8b-lx-fin-2026/q9.png',      '第9题图：力传感器、电子秤、满溢水杯、小桶与升降台探究阿基米德原理装置图');
+  setImg('phy8b_lx_fin26_q10',     'assets/exams/phy8b-lx-fin-2026/q10.png',     '第10题图：长约1m灌满水细玻璃管正放与倒插水槽中水面及橡皮膜凹凸选项A-D示意图');
+  setImg('phy8b_lx_fin26_q13',     'assets/exams/phy8b-lx-fin-2026/q13.png',     '第13题图：借助动滑轮用F1、F2匀速提升1个（甲）和2个（乙）钩码示意图');
+  setImg('phy8b_lx_fin26_q14',     'assets/exams/phy8b-lx-fin-2026/q14.png',     '第14题图：甲液体压强计、乙沙箱小桌砝码、丙动滑轮与测力计、丁注射器测大气压四联图');
+  setImg('phy8b_lx_fin26_q15',     'assets/exams/phy8b-lx-fin-2026/q15.png',     '第15题图：简易浮力秤铁块置于筒内（甲）与悬挂筒底（乙）对比示意图');
+  setImg('phy8b_lx_fin26_q17',     'assets/exams/phy8b-lx-fin-2026/q17.png',     '第17题图：中医针灸针头（甲）与煎煮中药药壶（乙）实景双图');
+  setImg('phy8b_lx_fin26_q18',     'assets/exams/phy8b-lx-fin-2026/q18.png',     '第18题图：水平桌面点燃蜡烛与右侧吸管吹气实验示意图');
+  setImg('phy8b_lx_fin26_q19',     'assets/exams/phy8b-lx-fin-2026/q19.png',     '第19题图：排球斜向上抛出运动轨迹及a、b、c三点位置示意图');
+  setImg('phy8b_lx_fin26_q20',     'assets/exams/phy8b-lx-fin-2026/q20.png',     '第20题图：工作台面上垫板与机器位置作图底图');
+  setImg('phy8b_lx_fin26_q20_ans', 'assets/exams/phy8b-lx-fin-2026/q20_ans.png', '第20题参考作图：机器对垫板的压力F_压示意图（含接触面作用点与直角符号）');
+  setImg('phy8b_lx_fin26_q21',     'assets/exams/phy8b-lx-fin-2026/q21.png',     '第21题图：济南黄河大桥斜拉索桥实景（甲）及杠杆简化模型（乙）');
+  setImg('phy8b_lx_fin26_q21_ans', 'assets/exams/phy8b-lx-fin-2026/q21_ans.png', '第21题参考作图：斜拉桥简化模型支点O及钢索拉力F的力臂l作图');
+  setImg('phy8b_lx_fin26_q22',     'assets/exams/phy8b-lx-fin-2026/q22.png',     '第22题图：两位同学用轻竹竿在O、A、B处抬水示意图');
+  setImg('phy8b_lx_fin26_q23',     'assets/exams/phy8b-lx-fin-2026/q23.png',     '第23题图：曹冲称象情境插图');
+  setImg('phy8b_lx_fin26_q24',     'assets/exams/phy8b-lx-fin-2026/q24.png',     '第24题图：固定救援车利用绞盘与水平轻质动滑轮匀速拉出陷入沙滩轿车示意图');
+  setImg('phy8b_lx_fin26_q25',     'assets/exams/phy8b-lx-fin-2026/q25.png',     '第25题图：探究浮力与排开液体体积及深度关系实验步骤A、B、C、D示意图');
+  setImg('phy8b_lx_fin26_q25_ans', 'assets/exams/phy8b-lx-fin-2026/q25_ans.png', '第25(3)题参考作图：图D实验时长方体物块水平横放且恰好一半浸入水中位置示意图');
+  setImg('phy8b_lx_fin26_q26',     'assets/exams/phy8b-lx-fin-2026/q26.png',     '第26题图：探究物体动能实验装置、甲乙丙对比简图、实验数据表及A-D四种交通标志');
+  setImg('phy8b_lx_fin26_q27',     'assets/exams/phy8b-lx-fin-2026/q27.png',     '第27题图：古代杆秤（图甲）、自制杆秤原理简图（图乙）与5次标定数据表');
+
+  // === 2026年5月济南市高新区九年级数学二模真题卷（16幅纯矢量超清图，0.088MB） ===
+  setImg('math9b_gx_ym2_26_q2',  'assets/exams/math9b-gx-ym2-2026/q2.png',  '第2题图：两棵小树在同一时刻阳光下影子的四种情况（A、B、C、D）');
+  setImg('math9b_gx_ym2_26_q4',  'assets/exams/math9b-gx-ym2-2026/q4.png',  '第4题图：上海、北京、山东、湖南四省市图书馆标志图案');
+  setImg('math9b_gx_ym2_26_q6',  'assets/exams/math9b-gx-ym2-2026/q6.png',  '第6题图：含30°角直角三角板摆放在直尺上（标注∠1、∠2）');
+  setImg('math9b_gx_ym2_26_q8',  'assets/exams/math9b-gx-ym2-2026/q8.png',  '第8题图：第二象限等腰直角三角形ABC与直线y=-x+b');
+  setImg('math9b_gx_ym2_26_q9',  'assets/exams/math9b-gx-ym2-2026/q9.png',  '第9题图：矩形ABCD中尺规作∠CBD角平分线BP及垂线CN');
+  setImg('math9b_gx_ym2_26_q10', 'assets/exams/math9b-gx-ym2-2026/q10.png', '第10题表：抛物线y=ax²+bx+c自变量x与函数y部分对应值表');
+  setImg('math9b_gx_ym2_26_q12', 'assets/exams/math9b-gx-ym2-2026/q12.png', '第12题图：正方形ABCD由8个全等三角形构成（含3块阴影）');
+  setImg('math9b_gx_ym2_26_q13', 'assets/exams/math9b-gx-ym2-2026/q13.png', '第13题图：正五边形ABCDE与以A为圆心、AB为半径的圆（扇形ABE阴影）');
+  setImg('math9b_gx_ym2_26_q15', 'assets/exams/math9b-gx-ym2-2026/q15.png', '第15题图：等腰直角三角形ABC中斜边中点D与DN⊥DM、延长线点P');
+  setImg('math9b_gx_ym2_26_q18', 'assets/exams/math9b-gx-ym2-2026/q18.png', '第18题图：平行四边形ABCD对角线AC上两点E、F（AF=CE）');
+  setImg('math9b_gx_ym2_26_q19', 'assets/exams/math9b-gx-ym2-2026/q19.png', '第19题图：斜坡AM上安装广告牌AD及支撑杆CM、CD、DM侧面结构图');
+  setImg('math9b_gx_ym2_26_q20', 'assets/exams/math9b-gx-ym2-2026/q20.png', '第20题图：以AB为直径的圆O、射线AE交圆于F及切线CD⊥AE于D');
+  setImg('math9b_gx_ym2_26_q21', 'assets/exams/math9b-gx-ym2-2026/q21.png', '第21题图表：班徽投票条形统计图、扇形统计图及A/C设计图得分统计表');
+  setImg('math9b_gx_ym2_26_q23', 'assets/exams/math9b-gx-ym2-2026/q23.png', '第23题图：直线l与反比例函数y=6/x图象（图1、图2）');
+  setImg('math9b_gx_ym2_26_q24', 'assets/exams/math9b-gx-ym2-2026/q24.png', '第24题图：特殊四边形旋转综合与实践（图1、图2、图3、备用图）');
+  setImg('math9b_gx_ym2_26_q25', 'assets/exams/math9b-gx-ym2-2026/q25.png', '第25题图：抛物线C₁与矩形PEOF主图及备用图1、备用图2');
+
+  // === 2026年6月济南市高新区八年级（下）期末数学真题卷（15幅纯矢量极简超清图，0.070MB） ===
+  setImg('math8b_gx_fin26_q1',  'assets/exams/math8b-gx-fin-2026/q1.png',  '第1题图：中国古代四个数学图案（A三角圆阵、B圆内接正六边形、C赵爽弦图、D洛书点阵）');
+  setImg('math8b_gx_fin26_q4',  'assets/exams/math8b-gx-fin-2026/q4.png',  '第4题图：平行四边形ABCD');
+  setImg('math8b_gx_fin26_q5',  'assets/exams/math8b-gx-fin-2026/q5.png',  '第5题图：黑、白面积均相等的大小两转盘（转盘甲与转盘乙）');
+  setImg('math8b_gx_fin26_q6',  'assets/exams/math8b-gx-fin-2026/q6.png',  '第6题图：平面直角坐标系xOy中菱形ABCD（顶点D在x轴上）');
+  setImg('math8b_gx_fin26_q9',  'assets/exams/math8b-gx-fin-2026/q9.png',  '第9题图：2025年1～5月份销售电车折线统计图（140、180、368、461、450辆）');
+  setImg('math8b_gx_fin26_q10', 'assets/exams/math8b-gx-fin-2026/q10.png', '第10题图：矩形ABCD中点E、F及动点G、H连线DE、FB、EF、GH示意图');
+  setImg('math8b_gx_fin26_q13', 'assets/exams/math8b-gx-fin-2026/q13.png', '第13题图：△ABC中线AD及AC、AD中点E、F连线EF');
+  setImg('math8b_gx_fin26_q14', 'assets/exams/math8b-gx-fin-2026/q14.png', '第14题图：Rt△ABC沿边AC方向平移至△DEF示意图');
+  setImg('math8b_gx_fin26_q15', 'assets/exams/math8b-gx-fin-2026/q15.png', '第15题图：Rt△ABC斜边中点D、AD中点E及AF∥BC构成的四边形ADCF');
+  setImg('math8b_gx_fin26_q18', 'assets/exams/math8b-gx-fin-2026/q18.png', '第18题图：四边形ABCD中对角线BD与AB⊥BD、CD⊥BD示意图');
+  setImg('math8b_gx_fin26_q19', 'assets/exams/math8b-gx-fin-2026/q19.png', '第19题图：平面直角坐标系网格中的△OAB（A(2,3)、B(3,1)、O(0,0)）');
+  setImg('math8b_gx_fin26_q20', 'assets/exams/math8b-gx-fin-2026/q20.png', '第20题图：“二十四节气”四张纪念邮票（A春分、B小暑、C立秋、D寒露）');
+  setImg('math8b_gx_fin26_q21', 'assets/exams/math8b-gx-fin-2026/q21.png', '第21题图：四边形纸片ABCD沿AE、AF折叠使B、D重合于点G示意图');
+  setImg('math8b_gx_fin26_q24', 'assets/exams/math8b-gx-fin-2026/q24.png', '第24题图：“等角线四边形”探究（图1正方形ABCD与点F、G；图2 Rt△ABC与AB垂直平分线）');
+  setImg('math8b_gx_fin26_q25', 'assets/exams/math8b-gx-fin-2026/q25.png', '第25题图：∠BAD=60°菱形ABCD绕点A顺时针旋转综合与实践（初始图、图1、图2、图3）');
+
+  // === 2025年6月济南市天桥区八年级（下）期末数学真题卷（12幅纯矢量极简超清图，0.052MB） ===
+  setImg('math8b_tq_fin25_q1',  'assets/exams/math8b-tq-fin-2025/q1.png',  '第1题图：四幅人工智能设计图标（A六边形芯片、B对称大脑电路、C三箭头电路、D侧视大脑电路）');
+  setImg('math8b_tq_fin25_q5',  'assets/exams/math8b-tq-fin-2025/q5.png',  '第5题图：平行四边形ABCD中∠ABC与∠BCD角平分线BE、CF交AD于点E、F');
+  setImg('math8b_tq_fin25_q8',  'assets/exams/math8b-tq-fin-2025/q8.png',  '第8题图：∠D=60°的菱形ABCD对角线AC及AD、CD中点连线EF');
+  setImg('math8b_tq_fin25_q10', 'assets/exams/math8b-tq-fin-2025/q10.png', '第10题图：以原点O为中心的同心等边三角形△A₁A₂A₃、△A₄A₅A₆、△A₇A₈A₉');
+  setImg('math8b_tq_fin25_q13', 'assets/exams/math8b-tq-fin-2025/q13.png', '第13题图：共线底边CD、GH的正六边形ABCDEF与右侧正五边形EGHPQ');
+  setImg('math8b_tq_fin25_q15', 'assets/exams/math8b-tq-fin-2025/q15.png', '第15题图：矩形ABCD内部动点E（AE=AB）及AE四等分点F连线BF、CE');
+  setImg('math8b_tq_fin25_q18', 'assets/exams/math8b-tq-fin-2025/q18.png', '第18题图：平行四边形ABCD对角线AC、BD交于O及AC上两点E、F连线BE、DF');
+  setImg('math8b_tq_fin25_q20', 'assets/exams/math8b-tq-fin-2025/q20.png', '第20题图：平面直角坐标系xOy网格中的△ABC（A(-3,-2)、B(-1,-1)、C(0,-3)）');
+  setImg('math8b_tq_fin25_q21', 'assets/exams/math8b-tq-fin-2025/q21.png', '第21题图：菱形ABCD对角线交于O、CE⊥AB延长线于E及线段OE');
+  setImg('math8b_tq_fin25_q23', 'assets/exams/math8b-tq-fin-2025/q23.png', '第23题图：图形拼接验证因式分解示意图（图1正方形拼接与图2矩形拆分拼接底图）');
+  setImg('math8b_tq_fin25_q24', 'assets/exams/math8b-tq-fin-2025/q24.png', '第24题图：等腰直角△ACB中线段CD绕点C顺时针旋转90°探究（图1、图2、备用图）');
+  setImg('math8b_tq_fin25_q25', 'assets/exams/math8b-tq-fin-2025/q25.png', '第25题图：平面直角坐标系中矩形OABC沿BD折叠落于对角线OB上E点（主图与备用图）');
+
+  // === 2026年4月济南市槐荫区九年级物理一模真题卷（27幅超清纯白底图，0.270MB） ===
+  setImg('phy9b_hy_ym1_26_q3',      'assets/exams/phy9b-hy-ym1-2026/q3.png',      '第3题图：第十五届全国运动会开幕式智能机器人敲响青铜句鑃实景图');
+  setImg('phy9b_hy_ym1_26_q4',      'assets/exams/phy9b-hy-ym1-2026/q4.png',      '第4题图：夏天强烈阳光透过树叶缝隙在地面形成大小不同的圆形光斑');
+  setImg('phy9b_hy_ym1_26_q4_a',    'assets/exams/phy9b-hy-ym1-2026/q4_a.png',    '第4题A选项图：墙上的手影');
+  setImg('phy9b_hy_ym1_26_q4_b',    'assets/exams/phy9b-hy-ym1-2026/q4_b.png',    '第4题B选项图：海市蜃楼');
+  setImg('phy9b_hy_ym1_26_q4_c',    'assets/exams/phy9b-hy-ym1-2026/q4_c.png',    '第4题C选项图：露珠下的叶脉');
+  setImg('phy9b_hy_ym1_26_q4_d',    'assets/exams/phy9b-hy-ym1-2026/q4_d.png',    '第4题D选项图：水中的倒影');
+  setImg('phy9b_hy_ym1_26_q5',      'assets/exams/phy9b-hy-ym1-2026/q5.png',      '第5题图：增大与减小压强的四个生产生活实例（甲多组车轮运输车、乙宽背带书包、丙滑雪板、丁锋利菜刀切菜）');
+  setImg('phy9b_hy_ym1_26_q6',      'assets/exams/phy9b-hy-ym1-2026/q6.png',      '第6题图：我国“海斗号”无人潜水器深潜实景图');
+  setImg('phy9b_hy_ym1_26_q7',      'assets/exams/phy9b-hy-ym1-2026/q7.png',      '第7题图：同一长方体木块以速度v匀速拉动对比图（甲平放F_甲、乙竖放F_乙、丙平放叠重物F_丙）');
+  setImg('phy9b_hy_ym1_26_q8',      'assets/exams/phy9b-hy-ym1-2026/q8.png',      '第8题图：探究平面镜成像特点实验四联图（甲蜡烛远离玻璃板、乙镜后放纸板、丙半高玻璃板、丁倾斜玻璃板）');
+  setImg('phy9b_hy_ym1_26_q9',      'assets/exams/phy9b-hy-ym1-2026/q9.png',      '第9题图：小华在水平地面上玩滑板实景图');
+  setImg('phy9b_hy_ym1_26_q10',     'assets/exams/phy9b-hy-ym1-2026/q10.png',     '第10题图：图甲网球离开球拍频闪飞行轨迹与B点；图乙B点（210J/100J）与C点（75%/70J）重力势能及动能扇形图');
+  setImg('phy9b_hy_ym1_26_q13',     'assets/exams/phy9b-hy-ym1-2026/q13.png',     '第13题图：四个物理实验情景图（甲帕斯卡裂桶、乙热铁皮罐浇冷水变瘪、丙斜面滚球撞木块、丁桌面滑轮二力平衡小车）');
+  setImg('phy9b_hy_ym1_26_q15',     'assets/exams/phy9b-hy-ym1-2026/q15.png',     '第15题图：漂浮在水槽水面上的瓷碗剖面示意图');
+  setImg('phy9b_hy_ym1_26_q16',     'assets/exams/phy9b-hy-ym1-2026/q16.png',     '第16题图：教室楼道张贴的“请不要大声喧哗”文明标志');
+  setImg('phy9b_hy_ym1_26_q18',     'assets/exams/phy9b-hy-ym1-2026/q18.png',     '第18题图：自制乒乓球发球机示意图（吹风机、T形管道、出球口、管道口、乒乓球、进球口）');
+  setImg('phy9b_hy_ym1_26_q19',     'assets/exams/phy9b-hy-ym1-2026/q19.png',     '第19题图：轮船由下游经船闸驶往上游结构示意图（闸门D/C、阀门B/A与闸室内轮船）');
+  setImg('phy9b_hy_ym1_26_q20',     'assets/exams/phy9b-hy-ym1-2026/q20.png',     '第20题图：图甲定点投篮实景照；图乙空中飞行篮球虚线轨迹与水平速度v简图');
+  setImg('phy9b_hy_ym1_26_q20_ans', 'assets/exams/phy9b-hy-ym1-2026/q20_ans.png', '第20题官方参考作图：空中篮球球心竖直向下重力示意图（标字母G）');
+  setImg('phy9b_hy_ym1_26_q21',     'assets/exams/phy9b-hy-ym1-2026/q21.png',     '第21题图：重为6N的小鸭子漂浮在水面上（已给出浮力作用点黑点）');
+  setImg('phy9b_hy_ym1_26_q21_ans', 'assets/exams/phy9b-hy-ym1-2026/q21_ans.png', '第21题官方参考作图：小鸭子所受竖直向上浮力示意图（标注F_浮=6N）');
+  setImg('phy9b_hy_ym1_26_q22',     'assets/exams/phy9b-hy-ym1-2026/q22.png',     '第22题图：验证阿基米德原理溢水杯实验前后对比图（注满水溢水杯、浸没小球与盛水小烧杯）');
+  setImg('phy9b_hy_ym1_26_q23',     'assets/exams/phy9b-hy-ym1-2026/q23.png',     '第23题图：拉杆箱实物示意图');
+  setImg('phy9b_hy_ym1_26_q24',     'assets/exams/phy9b-hy-ym1-2026/q24.png',     '第24题图：医院静脉注射输液物理模型注射器结构示意图（针头、针管、药液、活塞）');
+  setImg('phy9b_hy_ym1_26_q25',     'assets/exams/phy9b-hy-ym1-2026/q25.png',     '第25题图：测量小车沿斜面运动平均速度实验装置（0～100cm刻度尺，挡板B在0.0cm、小车起点A对齐80.0cm）');
+  setImg('phy9b_hy_ym1_26_q26',     'assets/exams/phy9b-hy-ym1-2026/q26.png',     '第26题图：广告投射灯与凸透镜成像探究四联图（甲投射灯结构、乙光具座u>v成像、丙加眼镜矫正、丁纸盒手机自制投射灯）');
+  setImg('phy9b_hy_ym1_26_q27',     'assets/exams/phy9b-hy-ym1-2026/q27.png',     '第27题图：探究杠杆平衡条件与自制杆秤四联图（甲左高右低杠杆、乙2×4=4×2平衡、丙斜拉弹簧测力计、丁0～100cm直尺杆秤A=5/B=10/C=20/D=50cm）');
+
+  // === 2026年4月济南市天桥区九年级物理一模真题卷（23幅超清纯白底图，0.326MB） ===
+  setImg('phy9b_tq_ym1_26_q2',      'assets/exams/phy9b-tq-ym1-2026/q2.png',      '第2题图：FH-97A“忠诚僚机”无人机与歼-20隐身战斗机同速同向编队飞行实景图');
+  setImg('phy9b_tq_ym1_26_q4',      'assets/exams/phy9b-tq-ym1-2026/q4.png',      '第4题图：四种光现象对比四联图（A故宫角楼水中成像、B花朵透过水滴成像、C民间皮影戏表演、D白光透过棱镜形成彩色光带）');
+  setImg('phy9b_tq_ym1_26_q5',      'assets/exams/phy9b-tq-ym1-2026/q5.png',      '第5题图：2025哈尔滨亚冬会吉祥物东北虎妮妮原图及凸透镜成像四选项对比图（A正立放大、B正立缩小、C倒立放大、D倒立缩小）');
+  setImg('phy9b_tq_ym1_26_q6',      'assets/exams/phy9b-tq-ym1-2026/q6.png',      '第6题图：志愿者清理道路冰雪实景图');
+  setImg('phy9b_tq_ym1_26_q7',      'assets/exams/phy9b-tq-ym1-2026/q7.png',      '第7题图：我国古代取火器模型剖面示意图（牛角套筒、推杆、前端艾绒）');
+  setImg('phy9b_tq_ym1_26_q9',      'assets/exams/phy9b-tq-ym1-2026/q9.png',      '第9题图：人类对磁的认识历程与“电磁转换”知识梳理流程图（磁体指向性/司南、A/电流磁效应/B、安培/磁场对电流作用/C、法拉第/D/发电机）');
+  setImg('phy9b_tq_ym1_26_q10',     'assets/exams/phy9b-tq-ym1-2026/q10.png',     '第10题图：图甲数显式圆规实物图；图乙旋转式变阻器E-O-F与滑片P、电压表V、定值电阻R₀、电流表A、开关S串联模拟电路图');
+  setImg('phy9b_tq_ym1_26_q12',     'assets/exams/phy9b-tq-ym1-2026/q12.png',     '第12题图：某物质甲、乙、丙三种物态转化关系图（乙→甲放热、甲→丙放热、乙→丙）');
+  setImg('phy9b_tq_ym1_26_q13',     'assets/exams/phy9b-tq-ym1-2026/q13.png',     '第13题图：第25届冬奥会四个运动项目情景图（甲短道速滑、乙冰壶、丙冰球、丁跳台滑雪）');
+  setImg('phy9b_tq_ym1_26_q14',     'assets/exams/phy9b-tq-ym1-2026/q14.png',     '第14题图：两节干电池(h、a)、灯泡L₁(g、f)、灯泡L₂(e、d)与开关S(c、b)实物连线电路图');
+  setImg('phy9b_tq_ym1_26_q15',     'assets/exams/phy9b-tq-ym1-2026/q15.png',     '第15题图：商场智能电动扶梯电磁继电器控制电路（压敏电阻R）与工作电路（触点1/2、R₁、电动机M）原理图');
+  setImg('phy9b_tq_ym1_26_q16',     'assets/exams/phy9b-tq-ym1-2026/q16.png',     '第16题图：搭载热成像仪和实时图像传输器的防火巡查无人机实景图');
+  setImg('phy9b_tq_ym1_26_q17',     'assets/exams/phy9b-tq-ym1-2026/q17.png',     '第17题图：光滑轨道AOB（A高H、B高h）及小球离开B点后四条虚线运动轨迹a、b、c、d示意图');
+  setImg('phy9b_tq_ym1_26_q18',     'assets/exams/phy9b-tq-ym1-2026/q18.png',     '第18题图：活塞式抽水机工作原理剖面示意图（手柄COD、圆筒、活塞、阀门A与B）');
+  setImg('phy9b_tq_ym1_26_q20',     'assets/exams/phy9b-tq-ym1-2026/q20.png',     '第20题图：图甲泰山上机器狗驮重物攀登实景图；图乙斜面上重物简图及重心O');
+  setImg('phy9b_tq_ym1_26_q20_ans', 'assets/exams/phy9b-tq-ym1-2026/q20_ans.png', '第20题官方参考作图：斜面上重物以重心O为作用点、竖直向下（垂直水平虚线）的重力示意图G');
+  setImg('phy9b_tq_ym1_26_q21_ans', 'assets/exams/phy9b-tq-ym1-2026/q21_ans.png', '第21题官方参考作图：道路井盖移动报警电路图（R₀与L、S串联，S₁并联在L两端）');
+  setImg('phy9b_tq_ym1_26_q23',     'assets/exams/phy9b-tq-ym1-2026/q23.png',     '第23题图：山东低空经济无人机智慧物流起降场景实景图');
+  setImg('phy9b_tq_ym1_26_q24',     'assets/exams/phy9b-tq-ym1-2026/q24.png',     '第24题图：图甲简易体重计串联电路（踏板压敏电阻R、定值电阻R₀、电流表A、开关S）；图乙R/Ω随压力F/N变化曲线网格图（0～45Ω、0～1600N）');
+  setImg('phy9b_tq_ym1_26_q25',     'assets/exams/phy9b-tq-ym1-2026/q25.png',     '第25题图及实验数据表：探究光的反射定律四联装置图（甲EFM、乙旋转光屏AB、丙位置1/2/3、丁倾斜纸板EF）与表一、表二测量数据');
+  setImg('phy9b_tq_ym1_26_q26',     'assets/exams/phy9b-tq-ym1-2026/q26.png',     '第26题图：验证阿基米德原理图甲（①②③④四步示数F₁～F₄）及图乙升降台双测力计AB改进装置示意图');
+  setImg('phy9b_tq_ym1_26_q27',     'assets/exams/phy9b-tq-ym1-2026/q27.png',     '第27题图：探究电流与电阻关系图甲待连实物电路、图乙电压表表盘（指针指2.7V）、实验数据表及图丙I-R反比例曲线图');
+  setImg('phy9b_tq_ym1_26_q27_ans', 'assets/exams/phy9b-tq-ym1-2026/q27_ans.png', '第27(1)题官方参考作图：电池负极（“-”）连接滑动变阻器左下接线柱的完整实物连线图');
+
+  // === 2026年4月济南市历城区九年级物理一模真题卷（29幅超清纯白底图，0.462MB） ===
+  setImg('phy9b_lc_ym1_26_q1',      'assets/exams/phy9b-lc-ym1-2026/q1.png',      '第1题图：微观世界物质结构探索历程');
+  setImg('phy9b_lc_ym1_26_q2',      'assets/exams/phy9b-lc-ym1-2026/q2.png',      '第2题图：千佛山四季景色四幅实景图');
+  setImg('phy9b_lc_ym1_26_q3',      'assets/exams/phy9b-lc-ym1-2026/q3.png',      '第3题图：光伏/核能/水力/风力四种发电方式');
+  setImg('phy9b_lc_ym1_26_q4',      'assets/exams/phy9b-lc-ym1-2026/q4.png',      '第4题图：飞机高空飞行拖出长长白线');
+  setImg('phy9b_lc_ym1_26_q5',      'assets/exams/phy9b-lc-ym1-2026/q5.png',      '第5题图：真空压缩袋与四种生活压强情景');
+  setImg('phy9b_lc_ym1_26_q6',      'assets/exams/phy9b-lc-ym1-2026/q6.png',      '第6题图：四大经典电与磁实验原理图');
+  setImg('phy9b_lc_ym1_26_q8',      'assets/exams/phy9b-lc-ym1-2026/q8.png',      '第8题图：起重机吊装材料及吊臂前端滑轮组');
+  setImg('phy9b_lc_ym1_26_q9',      'assets/exams/phy9b-lc-ym1-2026/q9.png',      '第9题图：带底部阀门AB的油水U形连通器');
+  setImg('phy9b_lc_ym1_26_q10',     'assets/exams/phy9b-lc-ym1-2026/q10.png',     '第10题图：盐水中漂浮的小金桔与沉底的大李子');
+  setImg('phy9b_lc_ym1_26_q11',     'assets/exams/phy9b-lc-ym1-2026/q11.png',     '第11题图：家庭聚餐电火锅实景');
+  setImg('phy9b_lc_ym1_26_q12',     'assets/exams/phy9b-lc-ym1-2026/q12.png',     '第12题图：吹乒乓球/压铅笔/孔明灯/密度计');
+  setImg('phy9b_lc_ym1_26_q13',     'assets/exams/phy9b-lc-ym1-2026/q13.png',     '第13题图：我国自主研发甲醇重卡');
+  setImg('phy9b_lc_ym1_26_q14',     'assets/exams/phy9b-lc-ym1-2026/q14.png',     '第14题图：撑杆跳高1～7阶段动作分解示意图');
+  setImg('phy9b_lc_ym1_26_q15',     'assets/exams/phy9b-lc-ym1-2026/q15.png',     '第15题图：阿基米德原理/沸腾/电热/动能四个实验');
+  setImg('phy9b_lc_ym1_26_q16',     'assets/exams/phy9b-lc-ym1-2026/q16.png',     '第16题图：自制丁烷等离子炮演示');
+  setImg('phy9b_lc_ym1_26_q17',     'assets/exams/phy9b-lc-ym1-2026/q17.png',     '第17题图：玻璃窗上酒精小液滴汇聚');
+  setImg('phy9b_lc_ym1_26_q18',     'assets/exams/phy9b-lc-ym1-2026/q18.png',     '第18题图：095型战略导弹核潜艇与空警-2000预警机');
+  setImg('phy9b_lc_ym1_26_q19',     'assets/exams/phy9b-lc-ym1-2026/q19.png',     '第19题图：荡秋千机械能转化与方向性');
+  setImg('phy9b_lc_ym1_26_q20',     'assets/exams/phy9b-lc-ym1-2026/q20.png',     '第20题图：盐水中静止的鸡蛋作图原图');
+  setImg('phy9b_lc_ym1_26_q20_ans', 'assets/exams/phy9b-lc-ym1-2026/q20_ans.png', '第20题官方参考作图：鸡蛋所受等长浮力与重力示意图');
+  setImg('phy9b_lc_ym1_26_q21',     'assets/exams/phy9b-lc-ym1-2026/q21.png',     '第21题图：人体感应灯与答题虚线框电源');
+  setImg('phy9b_lc_ym1_26_q21_ans', 'assets/exams/phy9b-lc-ym1-2026/q21_ans.png', '第21题官方参考作图：S1、S2与灯泡串联电路图');
+  setImg('phy9b_lc_ym1_26_q22',     'assets/exams/phy9b-lc-ym1-2026/q22.png',     '第22题图：锅中花生油炸藕盒');
+  setImg('phy9b_lc_ym1_26_q23',     'assets/exams/phy9b-lc-ym1-2026/q23.png',     '第23题图：双足机器人匀速抬起箱子');
+  setImg('phy9b_lc_ym1_26_q24',     'assets/exams/phy9b-lc-ym1-2026/q24.png',     '第24题图：干手器实物与内部简化电路图');
+  setImg('phy9b_lc_ym1_26_q25',     'assets/exams/phy9b-lc-ym1-2026/q25.png',     '第25题图：探究液体压强及双探头改装U形管装置');
+  setImg('phy9b_lc_ym1_26_q26',     'assets/exams/phy9b-lc-ym1-2026/q26.png',     '第26题图：核桃钳与杠杆平衡探究甲乙丙丁戊戌图示');
+  setImg('phy9b_lc_ym1_26_q26_ans', 'assets/exams/phy9b-lc-ym1-2026/q26_ans.png', '第26(3)题官方参考作图：动力F1随动力臂L1变化的反比例图象');
+  setImg('phy9b_lc_ym1_26_q27',     'assets/exams/phy9b-lc-ym1-2026/q27.png',     '第27题图：通电螺线管外部磁场分布及电磁铁磁性强弱电路');
+
+  // === 2026年4月济南市高新区九年级物理一模真题卷（30幅超清纯白底图，0.315MB） ===
+  setImg('phy9b_gx_ym1_26_q2',      'assets/exams/phy9b-gx-ym1-2026/q2.png',      '第2题图：背部搭载微型传感模块的半机械搜索蟑螂实景图');
+  setImg('phy9b_gx_ym1_26_q3',      'assets/exams/phy9b-gx-ym1-2026/q3.png',      '第3题图：我国古代悬挂式打击乐器——石磬实景图');
+  setImg('phy9b_gx_ym1_26_q4_a',    'assets/exams/phy9b-gx-ym1-2026/q4_a.png',    '第4题选项A：汽车左侧后视镜镜面向外旋转示意图');
+  setImg('phy9b_gx_ym1_26_q4_b',    'assets/exams/phy9b-gx-ym1-2026/q4_b.png',    '第4题选项B：汽车左侧后视镜镜面向内旋转示意图');
+  setImg('phy9b_gx_ym1_26_q4_c',    'assets/exams/phy9b-gx-ym1-2026/q4_c.png',    '第4题选项C：汽车左侧后视镜镜面向下旋转示意图');
+  setImg('phy9b_gx_ym1_26_q4_d',    'assets/exams/phy9b-gx-ym1-2026/q4_d.png',    '第4题选项D：汽车左侧后视镜镜面向上旋转示意图');
+  setImg('phy9b_gx_ym1_26_q6',      'assets/exams/phy9b-gx-ym1-2026/q6.png',      '第6题图：单位为kg/cm²的汽车轮胎胎压计表盘示意图（0～7，指针指0）');
+  setImg('phy9b_gx_ym1_26_q8',      'assets/exams/phy9b-gx-ym1-2026/q8.png',      '第8题图：矩形铜质线圈先后经过①②③④位置穿过垂直纸面向里（×）虚线磁场区示意图');
+  setImg('phy9b_gx_ym1_26_q9',      'assets/exams/phy9b-gx-ym1-2026/q9.png',      '第9题图：用手拍打竖直悬置的羽毛球筒上沿取出筒内羽毛球示意图');
+  setImg('phy9b_gx_ym1_26_q10',     'assets/exams/phy9b-gx-ym1-2026/q10.png',     '第10题图：面板上装有两个小灯泡和一个开关的暗盒立体示意图');
+  setImg('phy9b_gx_ym1_26_q11',     'assets/exams/phy9b-gx-ym1-2026/q11.png',     '第11题图：高山等高线图（500～2000米，A点位于2000m等高线、B点位于1000m等高线）');
+  setImg('phy9b_gx_ym1_26_q12',     'assets/exams/phy9b-gx-ym1-2026/q12.png',     '第12题图：海南黎陶四步非遗技艺实景图（揉团搓条、盘筑修坯、竹刀雕花、椰壳烧制）');
+  setImg('phy9b_gx_ym1_26_q13',     'assets/exams/phy9b-gx-ym1-2026/q13.png',     '第13题图：电子秤与玻璃杯测石头密度四步过程图（①75.0g、②408.0g标记、③332.0g取出、④357.0g加水至标记）');
+  setImg('phy9b_gx_ym1_26_q14',     'assets/exams/phy9b-gx-ym1-2026/q14.png',     '第14题图：病人自动输液报警器图甲实物结构、图乙电磁继电器与LED光路原理图及图丙光敏电阻A/B曲线');
+  setImg('phy9b_gx_ym1_26_q15_a',   'assets/exams/phy9b-gx-ym1-2026/q15_a.png',   '第15题选项A：伏安法串联滑动变阻器R₁测R_x电路图');
+  setImg('phy9b_gx_ym1_26_q15_b',   'assets/exams/phy9b-gx-ym1-2026/q15_b.png',   '第15题选项B：R_x与电阻箱R₂串联、电压表配单刀双掷开关测R_x电路图');
+  setImg('phy9b_gx_ym1_26_q15_c',   'assets/exams/phy9b-gx-ym1-2026/q15_c.png',   '第15题选项C：电流表配单刀双掷开关切换R_x与电阻箱R₂串联R₁电路图');
+  setImg('phy9b_gx_ym1_26_q15_d',   'assets/exams/phy9b-gx-ym1-2026/q15_d.png',   '第15题选项D：电阻箱R₂与R_x串联、电压表经单刀双掷开关S(1/2)测分压电路图');
+  setImg('phy9b_gx_ym1_26_q17',     'assets/exams/phy9b-gx-ym1-2026/q17.png',     '第17题图：路边电线杆上安装的驱鸟风轮“小风车”实景图');
+  setImg('phy9b_gx_ym1_26_q19',     'assets/exams/phy9b-gx-ym1-2026/q19.png',     '第19题图：关于能量的转化与转移知识结构图（含(1)(2)(3)三处填空）');
+  setImg('phy9b_gx_ym1_26_q20',     'assets/exams/phy9b-gx-ym1-2026/q20.png',     '第20题图：小球将固定在水平地面上的轻质弹簧压缩至最短情景图');
+  setImg('phy9b_gx_ym1_26_q20_ans', 'assets/exams/phy9b-gx-ym1-2026/q20_ans.png', '第20题官方参考作图：球心为作用点，竖直向上弹力F明显长于竖直向下重力G的受力示意图');
+  setImg('phy9b_gx_ym1_26_q21',     'assets/exams/phy9b-gx-ym1-2026/q21.png',     '第21题图：防倾斜报警装置重力开关（绕O点自由转动的金属棒a）作图框');
+  setImg('phy9b_gx_ym1_26_q21_ans', 'assets/exams/phy9b-gx-ym1-2026/q21_ans.png', '第21题官方参考作图：干路串联电源与电铃接O端、并联L₁/L₂支路分别接重力开关A/B端电路图');
+  setImg('phy9b_gx_ym1_26_q22',     'assets/exams/phy9b-gx-ym1-2026/q22.png',     '第22题图：深圳号大型邮轮海上航行实景图');
+  setImg('phy9b_gx_ym1_26_q24',     'assets/exams/phy9b-gx-ym1-2026/q24.png',     '第24题图：图甲智能快递分拣机器人、图乙R₁/R₂并联简化电路、图丙R₂-F关系曲线及送件区域阻值表');
+  setImg('phy9b_gx_ym1_26_q25',     'assets/exams/phy9b-gx-ym1-2026/q25.png',     '第25题图：探究串联电路电流特点图甲待连实物电路、图乙带鳄鱼夹a/b电压表、图丙电压表盘(6V)及三只电流表A₁/A₂/A₃表盘(均0.5A)');
+  setImg('phy9b_gx_ym1_26_q25_ans', 'assets/exams/phy9b-gx-ym1-2026/q25_ans.png', '第25题官方参考解答图：左图(1)完整串联实物连线(A₃负接C、B接电源负N)；右图(6)②标准实验数据记录表');
+  setImg('phy9b_gx_ym1_26_q26',     'assets/exams/phy9b-gx-ym1-2026/q26.png',     '第26题图：探究浮力影响因素四步实验图（a铁块浸水、b椭球体测力计放大读数3.8N、c竖放半浸2.4N、d横放半浸2.4N）');
+  setImg('phy9b_gx_ym1_26_q27',     'assets/exams/phy9b-gx-ym1-2026/q27.png',     '第27题图：拉力传感器测滑动摩擦力图甲装置及图乙(平放过1s,1.0N)、图丙(侧放)传感器F-t图像');
+
+  // === 2026年5月济南市市中区九年级物理二模真题卷（31幅超清纯白底图，0.324MB） ===
+  setImg('phy9b_sz_ym2_26_q1_a',    'assets/exams/phy9b-sz-ym2-2026/q1_a.png',    '第1题选项A：鸡蛋剖面结构图');
+  setImg('phy9b_sz_ym2_26_q1_b',    'assets/exams/phy9b-sz-ym2-2026/q1_b.png',    '第1题选项B：西瓜剖面结构图');
+  setImg('phy9b_sz_ym2_26_q1_c',    'assets/exams/phy9b-sz-ym2-2026/q1_c.png',    '第1题选项C：面包剖面结构图');
+  setImg('phy9b_sz_ym2_26_q1_d',    'assets/exams/phy9b-sz-ym2-2026/q1_d.png',    '第1题选项D：太阳系结构图');
+  setImg('phy9b_sz_ym2_26_q2',      'assets/exams/phy9b-sz-ym2-2026/q2.png',      '第2题图：光导纤维内芯、外套及光信号全反射传输示意图');
+  setImg('phy9b_sz_ym2_26_q5_a',    'assets/exams/phy9b-sz-ym2-2026/q5_a.png',    '第5题选项A：日常办公/裁缝剪刀');
+  setImg('phy9b_sz_ym2_26_q5_b',    'assets/exams/phy9b-sz-ym2-2026/q5_b.png',    '第5题选项B：短刃长柄省力铁皮/修枝剪刀');
+  setImg('phy9b_sz_ym2_26_q5_c',    'assets/exams/phy9b-sz-ym2-2026/q5_c.png',    '第5题选项C：长刃短柄普通剪刀');
+  setImg('phy9b_sz_ym2_26_q5_d',    'assets/exams/phy9b-sz-ym2-2026/q5_d.png',    '第5题选项D：长刃短柄理发剪刀');
+  setImg('phy9b_sz_ym2_26_q6',      'assets/exams/phy9b-sz-ym2-2026/q6.png',      '第6题图：减小摩擦四实例（甲行李箱滚轮、乙磁浮列车、丙轴承滚珠、丁单杠回转减握力）');
+  setImg('phy9b_sz_ym2_26_q7',      'assets/exams/phy9b-sz-ym2-2026/q7.png',      '第7题图：东西方向平直公路上汽车落水滴印迹（西侧呈圆形、东侧呈不规整碎溅痕）');
+  setImg('phy9b_sz_ym2_26_q9',      'assets/exams/phy9b-sz-ym2-2026/q9.png',      '第9题图：自制指南针（水中漂浮树叶与磁化缝衣针，标注树叶、磁针针尖、水）');
+  setImg('phy9b_sz_ym2_26_q10',     'assets/exams/phy9b-sz-ym2-2026/q10.png',     '第10题图：身高体重测量仪（甲实景图、乙含变阻器R₀与压敏电阻R并联原理电路图）');
+  setImg('phy9b_sz_ym2_26_q11',     'assets/exams/phy9b-sz-ym2-2026/q11.png',     '第11题图：《天工开物》四幅古籍情景图（甲炒蒸油料、乙耕耘犁地、丙炼煎海卤、丁踏碓舂米）');
+  setImg('phy9b_sz_ym2_26_q12',     'assets/exams/phy9b-sz-ym2-2026/q12.png',     '第12题图：并联灯泡L₁/L₂与干路电流表A、L₁支路电流表A₁实物电路图');
+  setImg('phy9b_sz_ym2_26_q13',     'assets/exams/phy9b-sz-ym2-2026/q13.png',     '第13题图：山东海阳“暖核一号”核能供热工程电厂内外热传递原理框图');
+  setImg('phy9b_sz_ym2_26_q14',     'assets/exams/phy9b-sz-ym2-2026/q14.png',     '第14题图：防洪屋模型（房子与水下基座，水位线高于基座上表面）');
+  setImg('phy9b_sz_ym2_26_q15',     'assets/exams/phy9b-sz-ym2-2026/q15.png',     '第15题图：a、b两物体相关物理量过原点y-x线性关系图像（a斜率大于b）');
+  setImg('phy9b_sz_ym2_26_q16',     'assets/exams/phy9b-sz-ym2-2026/q16.png',     '第16题图：济南大明湖景区超然楼及平静湖面水中倒影实景图');
+  setImg('phy9b_sz_ym2_26_q17',     'assets/exams/phy9b-sz-ym2-2026/q17.png',     '第17题图：医院静脉输液装置示意图（标注闲置针管、输液管、调节器、针管）');
+  setImg('phy9b_sz_ym2_26_q19',     'assets/exams/phy9b-sz-ym2-2026/q19.png',     '第19题图：发光杯结构及杯底密封区电源、发光二极管与金属端a/b电路示意图');
+  setImg('phy9b_sz_ym2_26_q20',     'assets/exams/phy9b-sz-ym2-2026/q20.png',     '第20题图：无人机无风悬停送外卖（甲无人机配送实景图、乙含外卖重心O作图简图）');
+  setImg('phy9b_sz_ym2_26_q20_ans', 'assets/exams/phy9b-sz-ym2-2026/q20_ans.png', '第20题官方参考作图：由外卖重心O竖直向下画实线箭头并标注重力符号G');
+  setImg('phy9b_sz_ym2_26_q21_ans', 'assets/exams/phy9b-sz-ym2-2026/q21_ans.png', '第21题官方参考作图：电源、红外开关S₁、光敏开关S₂与灯泡串联电路图');
+  setImg('phy9b_sz_ym2_26_q22',     'assets/exams/phy9b-sz-ym2-2026/q22.png',     '第22题表：D608列车（青岛—潍坊—青州市—淄博—济南）时刻与里程表');
+  setImg('phy9b_sz_ym2_26_q23',     'assets/exams/phy9b-sz-ym2-2026/q23.png',     '第23题图：“悟空”号全海深AUV无人无缆潜水器实景图');
+  setImg('phy9b_sz_ym2_26_q24',     'assets/exams/phy9b-sz-ym2-2026/q24.png',     '第24题图：煮茶器实景图甲、双挡位并联简化电路图乙（R₁/R₂/S₁/S₂）及铭牌参数表');
+  setImg('phy9b_sz_ym2_26_q25',     'assets/exams/phy9b-sz-ym2-2026/q25.png',     '第25题图：探究冰熔化规律水浴装置图甲、无水平段温度-时间图乙、表1数据与表2不同浓度盐水凝固点');
+  setImg('phy9b_sz_ym2_26_q26',     'assets/exams/phy9b-sz-ym2-2026/q26.png',     '第26题表：表1（小聪、小明、小玲、小莉四同学测盐水密度三步操作对比）及表2小莉测量数据');
+  setImg('phy9b_sz_ym2_26_q27',     'assets/exams/phy9b-sz-ym2-2026/q27.png',     '第27题图：探究I-U-R实物电路图甲、残缺数据表图乙、2.0V电压表盘图丙及自动收衣电磁继电器图丁与湿敏电阻曲线图戊');
+  setImg('phy9b_sz_ym2_26_q27_ans', 'assets/exams/phy9b-sz-ym2-2026/q27_ans.png', '第27(1)题官方参考改线图：电压表15V接线柱至R右端导线打×，改接3V接线柱至R右端');
+
+  // === 2026年5月济南市历下区九年级物理二模真题卷（22幅超清纯白底图，0.359MB） ===
+  setImg('phy9b_lx_ym2_26_q3',      'assets/exams/phy9b-lx-ym2-2026/q3.png',      '第3题图：乒乓球、羽毛球、排球、铅球与初中物理《知识图谱》实物对比图');
+  setImg('phy9b_lx_ym2_26_q6',      'assets/exams/phy9b-lx-ym2-2026/q6.png',      '第6题图：密封盒子内浓盐酸烧杯与右上方、右下方石蕊纸花①②扩散实验图');
+  setImg('phy9b_lx_ym2_26_q8',      'assets/exams/phy9b-lx-ym2-2026/q8.png',      '第8题图：刷身份证进站情景及A电磁铁、B电磁感应、C通电导体受力、D奥斯特实验四幅原理图');
+  setImg('phy9b_lx_ym2_26_q9',      'assets/exams/phy9b-lx-ym2-2026/q9.png',      '第9题图：部分家庭电路简化图（含进户线~220V、未知元件a/b、两孔插座、开关螺口灯及三孔插座）');
+  setImg('phy9b_lx_ym2_26_q10',     'assets/exams/phy9b-lx-ym2-2026/q10.png',     '第10题图：弹簧测力计吊合金块浸没在水中(示数F₁)与待测液体中(示数F₂)测密度示意图');
+  setImg('phy9b_lx_ym2_26_q12',     'assets/exams/phy9b-lx-ym2-2026/q12.png',     '第12题图：济南智造“行者泰山”人形机器人参加北京亦庄半马赛事图');
+  setImg('phy9b_lx_ym2_26_q13',     'assets/exams/phy9b-lx-ym2-2026/q13.png',     '第13题图：四个课本实验图（甲漏斗向上吹气乒乓球、乙金属丝a/b/c/d测电阻、丙加热水沸腾、丁焦耳定律电热烧瓶）');
+  setImg('phy9b_lx_ym2_26_q14',     'assets/exams/phy9b-lx-ym2-2026/q14.png',     '第14题图：粗细不同柱形容器中甲、乙液体等压放置图(a)及互换容器后图(b)');
+  setImg('phy9b_lx_ym2_26_q15',     'assets/exams/phy9b-lx-ym2-2026/q15.png',     '第15题图：压力传感报警装置串联电路图甲（R₁、压敏电阻R₂、压力显示器）及R₂-F关系曲线图乙');
+  setImg('phy9b_lx_ym2_26_q17',     'assets/exams/phy9b-lx-ym2-2026/q17.png',     '第17题图：手机采用闪充技术充电实景图');
+  setImg('phy9b_lx_ym2_26_q18',     'assets/exams/phy9b-lx-ym2-2026/q18.png',     '第18题图：《内能》复习思维导图（热传递/比热容①/水冷暖气应用；做功②/内能利用/四冲程内燃机）');
+  setImg('phy9b_lx_ym2_26_q19',     'assets/exams/phy9b-lx-ym2-2026/q19.png',     '第19题图：同时倒置的未盖瓶盖塑料瓶A与插有通气吸管的塑料瓶B对比图');
+  setImg('phy9b_lx_ym2_26_q20',     'assets/exams/phy9b-lx-ym2-2026/q20.png',     '第20题图：泉城广场喷泉池内水下射灯斜射向水面入射光线作图原图');
+  setImg('phy9b_lx_ym2_26_q20_ans', 'assets/exams/phy9b-lx-ym2-2026/q20_ans.png', '第20题参考作图：虚线法线、水中对称反射光线、空气中远离法线偏折折射光线及折射角r标注');
+  setImg('phy9b_lx_ym2_26_q21',     'assets/exams/phy9b-lx-ym2-2026/q21.png',     '第21题图：智能门锁电路设计作图框（电源部分已画出）');
+  setImg('phy9b_lx_ym2_26_q21_ans', 'assets/exams/phy9b-lx-ym2-2026/q21_ans.png', '第21题参考作图：干路感应开关S，指示灯L独立并联支路，S₁∥S₂再与电动机M串联支路');
+  setImg('phy9b_lx_ym2_26_q23',     'assets/exams/phy9b-lx-ym2-2026/q23.png',     '第23题图：我国自主研制的AC332“吉祥鸟”多用途高原型直升机飞行图');
+  setImg('phy9b_lx_ym2_26_q24',     'assets/exams/phy9b-lx-ym2-2026/q24.png',     '第24题图：多功能电煮锅实物图甲及高/中/低三档简化电路图乙（220V、R₁、R₂、S₁、单刀双掷开关S₂接A/B）');
+  setImg('phy9b_lx_ym2_26_q25',     'assets/exams/phy9b-lx-ym2-2026/q25.png',     '第25题图：探究通电螺线管外部磁场装置甲、铁屑分布乙、小磁针指向丙、三类磁体铁屑A/B/C、地磁场丁及直导线同心圆磁场戊');
+  setImg('phy9b_lx_ym2_26_q26',     'assets/exams/phy9b-lx-ym2-2026/q26.png',     '第26题图：伏安法测小灯泡电阻错接实物图甲、0.28A电流表盘图乙及小灯泡U-I图像图丙');
+  setImg('phy9b_lx_ym2_26_q26_ans', 'assets/exams/phy9b-lx-ym2-2026/q26_ans.png', '第26题参考作图：(1)电流表负接线柱改接滑动变阻器右上接线柱；(4)与小灯泡关于U=1.5V对称的滑动变阻器U-I曲线');
+  setImg('phy9b_lx_ym2_26_q27',     'assets/exams/phy9b-lx-ym2-2026/q27.png',     '第27题图：探究浮力实验甲(4.8N)乙(3.4N)丙(2.8N)丁(2.4N)戊(9等份1/3浸水)及第(4)问阴影表示排开液体体积A/B/C/D对比图');
+
+  // === 2026年5月济南市槐荫区九年级物理二模真题卷（29幅超清纯白底图，0.332MB） ===
+  setImg('phy9b_hy_ym2_26_q1',      'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q1.png',      '第1题图：长征十号运载火箭与飞船升空情境及发射塔标注图');
+  setImg('phy9b_hy_ym2_26_q3',      'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q3.png',      '第3题图：废纸盒与放大镜自制简易投影仪实物图甲与简化原理图乙');
+  setImg('phy9b_hy_ym2_26_q5',      'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q5.png',      '第5题图：二氧化碳(CO2)爆破筒结构与高压气体喷出示意图');
+  setImg('phy9b_hy_ym2_26_q6_a',    'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q6_a.png',    '第6题A选项图：轻质拔草器垂直手柄斜向右下施力示意图');
+  setImg('phy9b_hy_ym2_26_q6_b',    'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q6_b.png',    '第6题B选项图：轻质拔草器竖直向下施力示意图');
+  setImg('phy9b_hy_ym2_26_q6_c',    'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q6_c.png',    '第6题C选项图：轻质拔草器斜向偏竖直右下施力示意图');
+  setImg('phy9b_hy_ym2_26_q6_d',    'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q6_d.png',    '第6题D选项图：轻质拔草器水平向右施力示意图');
+  setImg('phy9b_hy_ym2_26_q7',      'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q7.png',      '第7题图：空中斜向匀速飞行进行灭蚊消杀作业的无人机');
+  setImg('phy9b_hy_ym2_26_q8',      'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q8.png',      '第8题图：四个电磁现象演示实验装置（甲通电导体受力、乙奥斯特实验、丙电磁感应、丁串联电磁铁比匝数）');
+  setImg('phy9b_hy_ym2_26_q9',      'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q9.png',      '第9题图：双灯双开关双电流表实物并联电路图');
+  setImg('phy9b_hy_ym2_26_q10',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q10.png',     '第10题图：水库水位电磁继电器自动报警检测装置原理图');
+  setImg('phy9b_hy_ym2_26_q12',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q12.png',     '第12题图：马路上行驶的油罐车及尾部拖地导静电铁链');
+  setImg('phy9b_hy_ym2_26_q13',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q13.png',     '第13题图：中国空间站基本构型（核心舱、实验舱Ⅰ、实验舱Ⅱ、载人飞船与货运飞船）');
+  setImg('phy9b_hy_ym2_26_q14',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q14.png',     '第14题图：同一鸡蛋在不同浓度盐水中沉底（甲）、悬浮（乙）、漂浮（丙）且液面相平示意图');
+  setImg('phy9b_hy_ym2_26_q15',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q15.png',     '第15题图：酒精测试仪简化电路图甲及气体传感器阻值随酒精浓度变化图像乙');
+  setImg('phy9b_hy_ym2_26_q17',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q17.png',     '第17题图：《天工开物》高温铁器浸入冷水淬火工艺插图');
+  setImg('phy9b_hy_ym2_26_q18',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q18.png',     '第18题图：正午时分水中觅食的白鹤与左侧黑色影子、右侧水中倒影');
+  setImg('phy9b_hy_ym2_26_q19',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q19.png',     '第19题图：漂浮在水面树叶上的磁化缝衣针自制指南针');
+  setImg('phy9b_hy_ym2_26_q20',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q20.png',     '第20题图：体育测试原地掷实心球运动轨迹及最高点A位置图');
+  setImg('phy9b_hy_ym2_26_q20_ans', 'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q20_ans.png', '第20题官方参考作图：实心球在最高点A所受重力G示意图');
+  setImg('phy9b_hy_ym2_26_q21',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q21.png',     '第21题图：春晚熊猫机器人实景及答题卡已画出电源示意框');
+  setImg('phy9b_hy_ym2_26_q21_ans', 'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q21_ans.png', '第21题官方参考作图：干路开关S1控制并联头部灯L与支路(电动机M+开关S2)电路图');
+  setImg('phy9b_hy_ym2_26_q22',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q22.png',     '第22题表：金、银、铜、铁常见固体金属密度参考表');
+  setImg('phy9b_hy_ym2_26_q23',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q23.png',     '第23题图：双脚站立在水平地面上的仿人机器人');
+  setImg('phy9b_hy_ym2_26_q24',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q24.png',     '第24题图：送餐机器人甲、负重过载保护电路乙、压力传感器R-F图像丙及技术参数表');
+  setImg('phy9b_hy_ym2_26_q25',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q25.png',     '第25题图：探究电磁感应与双磁体导体棒耦合实验装置（图-1、图-2、图-3）');
+  setImg('phy9b_hy_ym2_26_q26',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q26.png',     '第26题图：三通接头U形管压强计（图-1～图-4）及玻璃管橡皮膜测盐水密度装置（图-5）');
+  setImg('phy9b_hy_ym2_26_q27',     'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q27.png',     '第27题图：探究电流与电阻关系待连线实物图甲及0.40A电流表表盘示数图乙');
+  setImg('phy9b_hy_ym2_26_q27_ans', 'assets/exams/phy9b-hy-ym2-2026/phy9b_hy_ym2_26_q27_ans.png', '第27题(1)官方参考连线图：滑动变阻器右下接线柱与电压表负接线柱无交叉完整连线');
+
+  // === 2026年5月济南市天桥区九年级物理二模真题卷（27幅超清纯白底图，0.271MB） ===
+  setImg('phy9b_tq_ym2_26_q5_a',    'assets/exams/phy9b-tq-ym2-2026/q5_a.png',    '第5题选项A：手影（光沿直线传播）');
+  setImg('phy9b_tq_ym2_26_q5_b',    'assets/exams/phy9b-tq-ym2-2026/q5_b.png',    '第5题选项B：潭清疑水浅（光的折射）');
+  setImg('phy9b_tq_ym2_26_q5_c',    'assets/exams/phy9b-tq-ym2-2026/q5_c.png',    '第5题选项C：日晷计时（光沿直线传播）');
+  setImg('phy9b_tq_ym2_26_q5_d',    'assets/exams/phy9b-tq-ym2-2026/q5_d.png',    '第5题选项D：潜望镜双平面镜反射光路图');
+  setImg('phy9b_tq_ym2_26_q6',      'assets/exams/phy9b-tq-ym2-2026/q6.png',      '第6题图：家庭电路连线图（空气开关、电能表、灯泡开关、两孔与三孔插座）');
+  setImg('phy9b_tq_ym2_26_q7_a',    'assets/exams/phy9b-tq-ym2-2026/q7_a.png',    '第7题选项A：奥斯特通电导线使小磁针偏转实验');
+  setImg('phy9b_tq_ym2_26_q7_b',    'assets/exams/phy9b-tq-ym2-2026/q7_b.png',    '第7题选项B：导体棒切割磁感线与灵敏电流计（电磁感应）');
+  setImg('phy9b_tq_ym2_26_q7_c',    'assets/exams/phy9b-tq-ym2-2026/q7_c.png',    '第7题选项C：探究电磁铁磁性强弱与线圈匝数关系实验');
+  setImg('phy9b_tq_ym2_26_q7_d',    'assets/exams/phy9b-tq-ym2-2026/q7_d.png',    '第7题选项D：通电导体棒在磁场中受力运动实验（电动机原理）');
+  setImg('phy9b_tq_ym2_26_q9',      'assets/exams/phy9b-tq-ym2-2026/q9.png',      '第9题图：绕O点转动长木板OB、向右匀速运动小车与B端竖直拉力F');
+  setImg('phy9b_tq_ym2_26_q10',     'assets/exams/phy9b-tq-ym2-2026/q10.png',     '第10题图：蹦床压力测定装置（甲实景图、乙压敏电阻R与R₁串联原理图、丙R-F关系图像）');
+  setImg('phy9b_tq_ym2_26_q12',     'assets/exams/phy9b-tq-ym2-2026/q12.png',     '第12题图：初中物理四联实验（甲放大镜点火柴、乙铁皮罐浇冷水压瘪、丙沸水蒸汽顶活塞、丁电流热效应）');
+  setImg('phy9b_tq_ym2_26_q14',     'assets/exams/phy9b-tq-ym2-2026/q14.png',     '第14题图：四联力学实验（甲小车木块惯性、乙杠杆钩码平衡、丙天平称量误调平衡螺母、丁动滑轮提重物）');
+  setImg('phy9b_tq_ym2_26_q15',     'assets/exams/phy9b-tq-ym2-2026/q15.png',     '第15题图：文物防盗报警展示台（木板、弹簧、金属片A/B/C与电铃、小灯泡报警电路）');
+  setImg('phy9b_tq_ym2_26_q16',     'assets/exams/phy9b-tq-ym2-2026/q16.png',     '第16题图：水面飞行白鹭及其水中倒影实景照片');
+  setImg('phy9b_tq_ym2_26_q19',     'assets/exams/phy9b-tq-ym2-2026/q19.png',     '第19题图：电梯超载报警电磁继电器工作原理电路图（含衔铁、触点A/K/B、电动机M、电铃及压敏电阻R₀）');
+  setImg('phy9b_tq_ym2_26_q20',     'assets/exams/phy9b-tq-ym2-2026/q20.png',     '第20题图：斜面上静止倾斜烧杯、水平水面及漂浮质地均匀小球');
+  setImg('phy9b_tq_ym2_26_q20_ans', 'assets/exams/phy9b-tq-ym2-2026/q20_ans.png', '第20题官方参考作图：从小球球心严格竖直向下画实线箭头并标注G');
+  setImg('phy9b_tq_ym2_26_q21',     'assets/exams/phy9b-tq-ym2-2026/q21.png',     '第21题图：学校应急照明灯实物图甲及虚线框内预画内置电源图乙');
+  setImg('phy9b_tq_ym2_26_q21_ans', 'assets/exams/phy9b-tq-ym2-2026/q21_ans.png', '第21题官方参考电路图：干路电源与开关S串联控制并联灯泡L₁、L₂');
+  setImg('phy9b_tq_ym2_26_q22',     'assets/exams/phy9b-tq-ym2-2026/q22.png',     '第22题图：我国05式两栖步兵战车海面浮渡实景照');
+  setImg('phy9b_tq_ym2_26_q23',     'assets/exams/phy9b-tq-ym2-2026/q23.png',     '第23题图：洒水车实景照');
+  setImg('phy9b_tq_ym2_26_q24',     'assets/exams/phy9b-tq-ym2-2026/q24.png',     '第24题图：高低温两挡位电热剪刀实景图甲及含刀刃发热丝R₂、R₁、S₁、S₂等效电路图乙');
+  setImg('phy9b_tq_ym2_26_q25',     'assets/exams/phy9b-tq-ym2-2026/q25.png',     '第25题图：探究凸透镜成像规律三联图（甲平行光测焦距10.0cm、乙光具座实验、丙近视眼镜调焦）');
+  setImg('phy9b_tq_ym2_26_q26',     'assets/exams/phy9b-tq-ym2-2026/q26.png',     '第26题图：探究液体压强影响因素全景图（甲塑料瓶①②、乙橡皮膜A/B、丙丁水与盐水压强计、戊p-h定量直线图像）');
+  setImg('phy9b_tq_ym2_26_q27',     'assets/exams/phy9b-tq-ym2-2026/q27.png',     '第27题图：测小灯泡电阻待连实物电路图甲、0.28A电流表表盘图乙及5次实验数据记录表');
+  setImg('phy9b_tq_ym2_26_q27_ans', 'assets/exams/phy9b-tq-ym2-2026/q27_ans.png', '第27(1)题官方参考连线图：补连电压表3V接线柱至小灯泡右接线柱');
+
+  // === 2026年5月济南市历城区九年级物理二模真题卷（28幅超清纯白底图，0.429MB） ===
+  setImg('phy9b_lc_ym2_26_q3', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q3.png', '第3题 滑冰车在冰面滑行情景图');
+  setImg('phy9b_lc_ym2_26_q4', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q4.png', '第4题 雨过天晴操场集合升国旗积水倒影情景图');
+  setImg('phy9b_lc_ym2_26_q5', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q5.png', '第5题 放大镜指甲剪修剪指甲情景图');
+  setImg('phy9b_lc_ym2_26_q6', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q6.png', '第6题 带USB充电口与总开关的墙壁插座及铭牌参数图');
+  setImg('phy9b_lc_ym2_26_q7', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q7.png', '第7题 简易汽轮机模型实验装置图');
+  setImg('phy9b_lc_ym2_26_q8', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q8.png', '第8题 碳纳米管微观结构示意图');
+  setImg('phy9b_lc_ym2_26_q9', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q9.png', '第9题 古代城门吊桥实景甲及杠杆定滑轮结构简图乙');
+  setImg('phy9b_lc_ym2_26_q10', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q10.png', '第10题 串联滑动变阻器双电压表与电流表动态实物电路图');
+  setImg('phy9b_lc_ym2_26_q11', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q11.png', '第11题 户外露营帐篷与折叠椅情景图');
+  setImg('phy9b_lc_ym2_26_q12', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q12.png', '第12题 “智飞”号智能航行集装箱船航行情景图');
+  setImg('phy9b_lc_ym2_26_q13', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q13.png', '第13题 阻力对运动影响、阿基米德原理、重力势能与焦耳定律四实验图');
+  setImg('phy9b_lc_ym2_26_q14', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q14.png', '第14题 物理实验知识与生活应用实例对应关系表');
+  setImg('phy9b_lc_ym2_26_q15', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q15.png', '第15题 全超导托卡马克核聚变EAST实验装置图甲及内部等离子体图乙');
+  setImg('phy9b_lc_ym2_26_q16', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q16.png', '第16题 手工拼豆作品示意图');
+  setImg('phy9b_lc_ym2_26_q17', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q17.png', '第17题 机械音乐盒平面镜图甲与内部圆筒簧片构造图乙');
+  setImg('phy9b_lc_ym2_26_q18', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q18.png', '第18题 麦收时节簸扬谷物情景图');
+  setImg('phy9b_lc_ym2_26_q19', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q19.png', '第19题 干电池通电螺线管磁化铁钉图甲及细线悬挂铁钉指南针图乙');
+  setImg('phy9b_lc_ym2_26_q20', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q20.png', '第20题 快递分拣情景图甲与倾斜传送带包裹简化示意图乙');
+  setImg('phy9b_lc_ym2_26_q20_ans', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q20_ans.png', '第20题官方参考作图：快递包裹竖直向下重力G=7N示意图');
+  setImg('phy9b_lc_ym2_26_q21', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q21.png', '第21题 带照明功能的电动拖地机实物及待画电路电源框图');
+  setImg('phy9b_lc_ym2_26_q21_ans', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q21_ans.png', '第21题官方参考作图：电动机与照明灯并联、S₁在干路、S₂在灯支路电路图');
+  setImg('phy9b_lc_ym2_26_q22', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q22.png', '第22题 绿色可降解聚乳酸外卖餐盒样品图');
+  setImg('phy9b_lc_ym2_26_q23', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q23.png', '第23题 汉代传统独轮车推车送货示意图');
+  setImg('phy9b_lc_ym2_26_q24', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q24.png', '第24题 调光台灯图甲、光敏电阻串联电路图乙及R-E关系图像丙');
+  setImg('phy9b_lc_ym2_26_q25', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q25.png', '第25题 四磁力块探究影响浮力大小因素六组实验装置图A-F');
+  setImg('phy9b_lc_ym2_26_q26', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q26.png', '第26题 探究电流与电压电阻关系实物电路甲、故障表盘乙、1.8V电压表丙及实验数据汇总表');
+  setImg('phy9b_lc_ym2_26_q26_ans', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q26_ans.png', '第26(1)题官方参考补线图：电流表0.6接O、开关N接变阻器右下接线柱B');
+  setImg('phy9b_lc_ym2_26_q27', 'assets/exams/phy9b-lc-ym2-2026/phy9b_lc_ym2_26_q27.png', '第27题 手摇发电式手电筒图甲及条形磁体在线圈中上下移动电磁感应实验图乙丙丁');
+
+  // === #200 2026年1月济南市历下区九年级（上）期末物理真题卷（22幅超清纯白底图，0.201MB） ===
+  setImg('phy9a_lx_fin26_q3',      'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q3.png',      '第3题图：摩擦带正电的电风扇叶片吸引悬挂轻质小球M示意图');
+  setImg('phy9a_lx_fin26_q4',      'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q4.png',      '第4题图：A电铃电路、B电磁感应装置、C通电导体受力装置、D奥斯特实验四联原理图');
+  setImg('phy9a_lx_fin26_q6',      'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q6.png',      '第6题图：各色光在真空中的波长范围标尺（760nm~400nm，红橙黄绿青蓝紫）');
+  setImg('phy9a_lx_fin26_q7',      'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q7.png',      '第7题图：两节干电池、开关与灯泡L₁、L₂并联实物电路图');
+  setImg('phy9a_lx_fin26_q8',      'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q8.png',      '第8题图：观察碘升华实验的甲酒精灯直接加热与乙热水浴加热碘锤对比装置图');
+  setImg('phy9a_lx_fin26_q9',      'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q9.png',      '第9题表：甲、乙两电热水壶将水加热至90℃所用时间与电能表转数对比表');
+  setImg('phy9a_lx_fin26_q10',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q10.png',     '第10题图：含开关S、电流表A、灯泡L、滑动变阻器P及测灯电压表V的动态电路图');
+  setImg('phy9a_lx_fin26_q13',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q13.png',     '第13题图：插入A、B两金属片的柠檬水果电池连接电压表测电压示意图');
+  setImg('phy9a_lx_fin26_q14',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q14.png',     '第14题图：某金属在100℃~200℃区间内比热容随温度变化的关系曲线网格图');
+  setImg('phy9a_lx_fin26_q15',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q15.png',     '第15题图：自动传送带激光遮挡电磁继电器（控制电路、工作电路a/b）及光照度-光敏电阻数据表');
+  setImg('phy9a_lx_fin26_q16',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q16.png',     '第16题图：远距离高压输电铁塔实景图');
+  setImg('phy9a_lx_fin26_q18',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q18.png',     '第18题图：某用电器①消耗电能大部分输出机械能、小部分输出②的能量流向框图');
+  setImg('phy9a_lx_fin26_q19',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q19.png',     '第19题图：干电池与圆柱形磁体组成的神奇金属转框装置图甲及电路示意图乙');
+  setImg('phy9a_lx_fin26_q20_ans', 'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q20_ans.png', '第20题官方参考作图：干路开关S₁与电源，指示灯独立支路并联感应开关S₂与电动机M支路');
+  setImg('phy9a_lx_fin26_q21',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q21.png',     '第21题图：待连接的家庭电路火线、零线、地线及带开关三孔插座原图');
+  setImg('phy9a_lx_fin26_q21_ans', 'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q21_ans.png', '第21题官方参考作图：地线接上孔、零线接左孔、火线经开关接三孔插座右孔安全连线图');
+  setImg('phy9a_lx_fin26_q23',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q23.png',     '第23题图：含总开关S₁、挡位开关S₂及电热丝R₁、R₂的高低温双挡电烤箱电路简图');
+  setImg('phy9a_lx_fin26_q24',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q24.png',     '第24题图：弹簧拉环与竖直滑动变阻器R₂、定值电阻R₁及电表组成的电子拉力测量仪电路图');
+  setImg('phy9a_lx_fin26_q25',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q25.png',     '第25题图：探究I-U-R关系未完实物图甲、0.24A电流表表盘图乙及小梅组表一、小丽组表二数据');
+  setImg('phy9a_lx_fin26_q25_ans', 'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q25_ans.png', '第25(1)题官方参考连线图：滑动变阻器右上接线柱接定值电阻左端、电压表3V接线柱接定值电阻右端');
+  setImg('phy9a_lx_fin26_q26',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q26.png',     '第26题图：探究通电螺线管外部磁场实验电路甲、小磁针指向乙、电源反向指向丙及细铁屑分布图丁');
+  setImg('phy9a_lx_fin26_q27',     'assets/exams/phy9a-lx-fin-2026/phy9a_lx_fin26_q27.png',     '第27题图：风力发电机实景图甲、简化结构图乙、发电功率-风速关系图丙及扇叶长度与夹角实验数据表');
+
+  // === #200里程碑 2026年1月济南市槐荫区九年级（上）期末物理真题卷（18幅超清纯白底图，0.155MB） ===
+  setImg('phy9a_hy_fin26_q6',      'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q6.png',      '第6题图：自制指南针（水中漂浮树叶与磁化缝衣针俯视示意图）');
+  setImg('phy9a_hy_fin26_q8',      'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q8.png',      '第8题图：甲磁极斥力、乙奥斯特实验、丙通电导体受力、丁电磁感应四联实验图');
+  setImg('phy9a_hy_fin26_q9',      'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q9.png',      '第9题图：电源、灯泡L、滑动变阻器AB、开关S、电流表与电压表实物电路图');
+  setImg('phy9a_hy_fin26_q10',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q10.png',     '第10题图：由电压表改装的弹簧台秤电路原理图（含R₁分压器与R₂调零变阻器）');
+  setImg('phy9a_hy_fin26_q13',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q13.png',     '第13题图：中国古代科技四联图（甲司南、乙走马灯、丙青铜冶炼、丁琥珀拾芥）');
+  setImg('phy9a_hy_fin26_q14',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q14.png',     '第14题图：教材四典型实验（甲比热容、乙焦耳定律、丙欧姆定律、丁电阻与材料关系）');
+  setImg('phy9a_hy_fin26_q15',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q15.png',     '第15题图：仓库温度报警电磁继电器电路图（含恒压电源控制电路与220V灯/蜂鸣器工作电路）');
+  setImg('phy9a_hy_fin26_q18',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q18.png',     '第18题图：通电螺线管、电流表（上正下负）、电源、上方磁感线与右侧小磁针示意图');
+  setImg('phy9a_hy_fin26_q20',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q20.png',     '第20题图：手持式电动螺丝刀实景示意图及含电源的待画电路虚线框');
+  setImg('phy9a_hy_fin26_q20_ans', 'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q20_ans.png', '第20题参考作图：电动机M与照明灯并联、S₁在干路、S₂在照明灯支路的标准电路图');
+  setImg('phy9a_hy_fin26_q21',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q21.png',     '第21题图：居民楼道声光控开关家庭电路待画虚线框（含火线、零线引出端）');
+  setImg('phy9a_hy_fin26_q21_ans', 'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q21_ans.png', '第21题参考作图：火线经串联开关S光、S声接灯泡后连至零线的安全电路图');
+  setImg('phy9a_hy_fin26_q23',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q23.png',     '第23题图：家用蛋糕机图甲及含220V、S₁、S₂、R₁、R₂的双挡加热电路图乙');
+  setImg('phy9a_hy_fin26_q24',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q24.png',     '第24题图：潜水深度表简化串联电路图(a)及压敏电阻R_P随深度h变化曲线图(b)');
+  setImg('phy9a_hy_fin26_q25',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q25.png',     '第25题图：探究水沸腾装置甲、94℃温度计乙、101℃沸腾曲线丙及液体分子逸出示意图丁');
+  setImg('phy9a_hy_fin26_q26',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q26.png',     '第26题图：伏安法未完实物电路图甲、0.40A电流表表盘图乙及单压法测R_x电路图丙');
+  setImg('phy9a_hy_fin26_q26_ans', 'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q26_ans.png', '第26(1)题参考连线图：定值电阻右端分别连接电压表3V接线柱和滑动变阻器右下接线柱');
+  setImg('phy9a_hy_fin26_q27',     'assets/exams/phy9a-hy-fin-2026/phy9a_hy_fin26_q27.png',     '第27题图：探究感应电流产生条件实验甲乙丙及光滑导轨金属杆发电机模型图丁');
+
+  // === #201 2026年5月济南市高新区九年级物理二模真题卷（37幅超清纯白底图，0.292MB） ===
+  setImg('phy9b_gx_ym2_26_q1',      'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q1.png');
+  setImg('phy9b_gx_ym2_26_q2',      'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q2.png');
+  setImg('phy9b_gx_ym2_26_q3_a',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q3_a.png');
+  setImg('phy9b_gx_ym2_26_q3_b',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q3_b.png');
+  setImg('phy9b_gx_ym2_26_q3_c',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q3_c.png');
+  setImg('phy9b_gx_ym2_26_q3_d',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q3_d.png');
+  setImg('phy9b_gx_ym2_26_q4',      'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q4.png');
+  setImg('phy9b_gx_ym2_26_q5',      'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q5.png');
+  setImg('phy9b_gx_ym2_26_q5_a',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q5_a.png');
+  setImg('phy9b_gx_ym2_26_q5_b',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q5_b.png');
+  setImg('phy9b_gx_ym2_26_q5_c',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q5_c.png');
+  setImg('phy9b_gx_ym2_26_q5_d',    'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q5_d.png');
+  setImg('phy9b_gx_ym2_26_q7',      'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q7.png');
+  setImg('phy9b_gx_ym2_26_q8',      'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q8.png');
+  setImg('phy9b_gx_ym2_26_q9',      'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q9.png');
+  setImg('phy9b_gx_ym2_26_q10',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q10.png');
+  setImg('phy9b_gx_ym2_26_q10_a',   'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q10_a.png');
+  setImg('phy9b_gx_ym2_26_q10_b',   'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q10_b.png');
+  setImg('phy9b_gx_ym2_26_q10_c',   'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q10_c.png');
+  setImg('phy9b_gx_ym2_26_q10_d',   'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q10_d.png');
+  setImg('phy9b_gx_ym2_26_q12',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q12.png');
+  setImg('phy9b_gx_ym2_26_q13',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q13.png');
+  setImg('phy9b_gx_ym2_26_q14',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q14.png');
+  setImg('phy9b_gx_ym2_26_q15',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q15.png');
+  setImg('phy9b_gx_ym2_26_q16',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q16.png');
+  setImg('phy9b_gx_ym2_26_q17',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q17.png');
+  setImg('phy9b_gx_ym2_26_q19',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q19.png');
+  setImg('phy9b_gx_ym2_26_q20',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q20.png');
+  setImg('phy9b_gx_ym2_26_q20_ans', 'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q20_ans.png');
+  setImg('phy9b_gx_ym2_26_q21_ans', 'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q21_ans.png');
+  setImg('phy9b_gx_ym2_26_q23',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q23.png');
+  setImg('phy9b_gx_ym2_26_q24',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q24.png');
+  setImg('phy9b_gx_ym2_26_q25',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q25.png');
+  setImg('phy9b_gx_ym2_26_q26',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q26.png');
+  setImg('phy9b_gx_ym2_26_q26_ans', 'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q26_ans.png');
+  setImg('phy9b_gx_ym2_26_q27',     'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q27.png');
+  setImg('phy9b_gx_ym2_26_q27_ans', 'assets/exams/phy9b-gx-ym2-2026/phy9b_gx_ym2_26_q27_ans.png');
+
+  // === #202 2026年6月济南市历下区八年级（下）期末数学真题卷（12幅纯矢量极简超清图，0.062MB） ===
+  setImg('math8b_lx_fin26_q1',  'assets/exams/math8b-lx-fin-2026/q1.png',  '第1题图：菱形ABCD与对角线BD');
+  setImg('math8b_lx_fin26_q4',  'assets/exams/math8b-lx-fin-2026/q4.png',  '第4题图：矩形ABCD木框推动得到平行四边形A\'BCD\'及角α');
+  setImg('math8b_lx_fin26_q6',  'assets/exams/math8b-lx-fin-2026/q6.png',  '第6题图：四个标注部分角度数的平行四边形A、B、C、D');
+  setImg('math8b_lx_fin26_q9',  'assets/exams/math8b-lx-fin-2026/q9.png',  '第9题图：正方形ABCD四顶点圆弧（图1）与内嵌阴影正八边形P₁…P₈（图2）');
+  setImg('math8b_lx_fin26_q10', 'assets/exams/math8b-lx-fin-2026/q10.png', '第10题图：Rt△ABC分割（图1）、△DBE旋转180°至△DCG（图2）及△AFC平移至△EHG（图3）');
+  setImg('math8b_lx_fin26_q12', 'assets/exams/math8b-lx-fin-2026/q12.png', '第12题图：小颖语文、数学、英语、物理、道法、历史六科“发挥水平”雷达图');
+  setImg('math8b_lx_fin26_q14', 'assets/exams/math8b-lx-fin-2026/q14.png', '第14题图：菱形ABCD对角线交于O、DE⊥BC于E并连接OE');
+  setImg('math8b_lx_fin26_q15', 'assets/exams/math8b-lx-fin-2026/q15.png', '第15题图：矩形ABCD中点E、F及线段BE、EF、BD示意图');
+  setImg('math8b_lx_fin26_q19', 'assets/exams/math8b-lx-fin-2026/q19.png', '第19题图：等腰△ABC、BC中点D及平行四边形ABDE、四边形ADCE示意图');
+  setImg('math8b_lx_fin26_q22', 'assets/exams/math8b-lx-fin-2026/q22.png', '第22题图：等腰Rt△ABC沿直线向右匀速穿过矩形DEFG（初始图1与运动过程图2）');
+  setImg('math8b_lx_fin26_q24', 'assets/exams/math8b-lx-fin-2026/q24.png', '第24题图：正方形ABCD中点M、CG⊥DM于H（图1）、BE∥CH（图2）与连接AE（图3）');
+  setImg('math8b_lx_fin26_q25', 'assets/exams/math8b-lx-fin-2026/q25.png', '第25题图：菱形ABCD与AB中点M构造四边形AFBE（一般菱形图1、菱形AFBE图2、正方形图3）');
+
+  // === #203 2026年1月济南市天桥区九年级（上）期末数学真题卷（16幅纯矢量极简超清图，0.072MB） ===
+  setImg('math9a_tq_fin26_q1',  'assets/exams/math9a-tq-fin-2026/q1.png');
+  setImg('math9a_tq_fin26_q2',  'assets/exams/math9a-tq-fin-2026/q2.png');
+  setImg('math9a_tq_fin26_q5',  'assets/exams/math9a-tq-fin-2026/q5.png');
+  setImg('math9a_tq_fin26_q6',  'assets/exams/math9a-tq-fin-2026/q6.png');
+  setImg('math9a_tq_fin26_q9',  'assets/exams/math9a-tq-fin-2026/q9.png');
+  setImg('math9a_tq_fin26_q10', 'assets/exams/math9a-tq-fin-2026/q10.png');
+  setImg('math9a_tq_fin26_q13', 'assets/exams/math9a-tq-fin-2026/q13.png');
+  setImg('math9a_tq_fin26_q15', 'assets/exams/math9a-tq-fin-2026/q15.png');
+  setImg('math9a_tq_fin26_q18', 'assets/exams/math9a-tq-fin-2026/q18.png');
+  setImg('math9a_tq_fin26_q19', 'assets/exams/math9a-tq-fin-2026/q19.png');
+  setImg('math9a_tq_fin26_q20', 'assets/exams/math9a-tq-fin-2026/q20.png');
+  setImg('math9a_tq_fin26_q21', 'assets/exams/math9a-tq-fin-2026/q21.png');
+  setImg('math9a_tq_fin26_q22', 'assets/exams/math9a-tq-fin-2026/q22.png');
+  setImg('math9a_tq_fin26_q23', 'assets/exams/math9a-tq-fin-2026/q23.png');
+  setImg('math9a_tq_fin26_q24', 'assets/exams/math9a-tq-fin-2026/q24.png');
+  setImg('math9a_tq_fin26_q25', 'assets/exams/math9a-tq-fin-2026/q25.png');
+
+  // === #204 2026年1月济南市历城区九年级（上）期末物理真题卷（25幅纯白底超清图，0.446MB） ===
+  setImg('phy9a_lc_fin26_q2',      'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q2.png',      '第2题图：打磨钢轨(甲)、压缩空气引火仪(乙)、滑滑梯(丙)、水蒸气顶锅盖(丁)与汽油机做功冲程(图1)');
+  setImg('phy9a_lc_fin26_q3',      'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q3.png',      '第3题图：福建舰航空母舰及A奥斯特、B通电导体受力、C电磁铁匝数、D电磁感应四实验');
+  setImg('phy9a_lc_fin26_q4',      'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q4.png',      '第4题图：银纳米线微观结构图');
+  setImg('phy9a_lc_fin26_q5',      'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q5.png',      '第5题图：摩擦纳米发电装置（材料一、材料二与电流表正偏）');
+  setImg('phy9a_lc_fin26_q7',      'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q7.png',      '第7题图：安全用电四场景（甲测电笔、乙湿布擦屏、丙充电桩充电、丁漏电保护器）');
+  setImg('phy9a_lc_fin26_q8',      'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q8.png',      '第8题图：并联电路实物图（L₁、L₂、S₁、S₂、电流表A与电压表V）');
+  setImg('phy9a_lc_fin26_q9',      'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q9.png',      '第9题图：探究电流与电阻关系实物电路图');
+  setImg('phy9a_lc_fin26_q10',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q10.png',     '第10题图：大气污染物浓度监测电路(甲)与气敏电阻R-浓度图像(乙)');
+  setImg('phy9a_lc_fin26_q11',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q11.png',     '第11题图：干冰投入热水产生“白云”现象');
+  setImg('phy9a_lc_fin26_q12',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q12.png',     '第12题图：教材四大实验（甲水沸腾加盖、乙电阻丝板、丙焦耳定律、丁滑动变阻器调光）');
+  setImg('phy9a_lc_fin26_q13',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q13.png',     '第13题图：中国科技四图（甲空间站帆板、乙鹊桥二号与嫦娥六号、丙CR450动车组、丁龙芯3A6000芯片）');
+  setImg('phy9a_lc_fin26_q14',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q14.png',     '第14题图：电与磁原理与应用四组对应（A地磁场↔指南针、B通电受力↔电流表、C奥斯特↔电铃、D电磁感应↔动圈式扬声器）');
+  setImg('phy9a_lc_fin26_q15',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q15.png',     '第15题图：家庭燃气报警器电磁继电器电路示意图');
+  setImg('phy9a_lc_fin26_q18',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q18.png',     '第18题图：饮水机加热与保温两挡位内部电路简化图');
+  setImg('phy9a_lc_fin26_q20',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q20.png',     '第20题图：可调亮度台灯（调光旋钮与按动开关）及220V电源作图框');
+  setImg('phy9a_lc_fin26_q20_ans', 'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q20_ans.png', '第20题参考作图：220V电源与开关S、灯泡L、滑动变阻器R串联电路图');
+  setImg('phy9a_lc_fin26_q21',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q21.png',     '第21题图：智能纸巾盒及220V电源作图框');
+  setImg('phy9a_lc_fin26_q21_ans', 'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q21_ans.png', '第21题参考作图：干路开关S₁控制指示灯L与（S₂+电动机M）并联电路图');
+  setImg('phy9a_lc_fin26_q22',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q22.png',     '第22题图：老式12V车用大灯灯泡(甲)及其I-U特性曲线(乙)');
+  setImg('phy9a_lc_fin26_q23',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q23.png',     '第23题图：新款煮茶器铭牌参数表与实物图');
+  setImg('phy9a_lc_fin26_q24',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q24.png',     '第24题图：空气炸锅实物图(甲)及高低温双挡位内部电路图(乙)');
+  setImg('phy9a_lc_fin26_q25',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q25.png',     '第25题图：热敏电阻探究电路(甲)、毫安表3mA表盘(乙)及阻值-温度数据表');
+  setImg('phy9a_lc_fin26_q25_ans', 'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q25_ans.png', '第25(1)题参考补线图：电压表“−”接热敏电阻左端，电源“+”接变阻器左下端');
+  setImg('phy9a_lc_fin26_q26',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q26.png',     '第26题图：按压手电筒(甲)、电磁感应装置(乙)、右手定则(图1)、交流发电机线圈(图2)及10组实验记录表');
+  setImg('phy9a_lc_fin26_q27',     'assets/exams/phy9a-lc-fin-2026/phy9a_lc_fin26_q27.png',     '第27题图：通电螺线管铁屑与小磁针磁场探究(甲乙丙丁)及双线无感绕法(戊)');
+
+  // === #205 2026年1月济南市市中区九年级（上）期末数学真题卷（27幅纯矢量8-bit灰度超清图，0.104MB） ===
+  setImg('math9a_sz_fin26_q1_stem', 'assets/exams/math9a-sz-fin-2026/q1_stem.png', '第1题图：六根鲁班锁（图1）及其单个榫卯构件等轴测图与正面方向（图2）');
+  setImg('math9a_sz_fin26_q1_a',    'assets/exams/math9a-sz-fin-2026/q1_a.png',    '第1题选项A：纯实线矩形');
+  setImg('math9a_sz_fin26_q1_b',    'assets/exams/math9a-sz-fin-2026/q1_b.png',    '第1题选项B：中间带水平虚线的矩形（正确左视图）');
+  setImg('math9a_sz_fin26_q1_c',    'assets/exams/math9a-sz-fin-2026/q1_c.png',    '第1题选项C：两条竖实线三分的矩形（俯视图）');
+  setImg('math9a_sz_fin26_q1_d',    'assets/exams/math9a-sz-fin-2026/q1_d.png',    '第1题选项D：U形凹槽轮廓（主视图）');
+  setImg('math9a_sz_fin26_q5',      'assets/exams/math9a-sz-fin-2026/q5.png',      '第5题图：摸红球频率随试验次数变化的折线统计图（稳定于0.4）');
+  setImg('math9a_sz_fin26_q6',      'assets/exams/math9a-sz-fin-2026/q6.png',      '第6题图：4×4正方形格点网格中的△ABC求tan∠ABC');
+  setImg('math9a_sz_fin26_q7',      'assets/exams/math9a-sz-fin-2026/q7.png',      '第7题图：杠杆撬石头示意图甲与直角相似几何模型乙');
+  setImg('math9a_sz_fin26_q8',      'assets/exams/math9a-sz-fin-2026/q8.png',      '第8题图：⊙O直径AC、∠ACB=65°与同弧圆周角∠D');
+  setImg('math9a_sz_fin26_q9_a',    'assets/exams/math9a-sz-fin-2026/q9_a.png',    '第9题选项A：一三象限双曲线与负斜率负截距直线');
+  setImg('math9a_sz_fin26_q9_b',    'assets/exams/math9a-sz-fin-2026/q9_b.png',    '第9题选项B：一三象限双曲线与正斜率正截距直线');
+  setImg('math9a_sz_fin26_q9_c',    'assets/exams/math9a-sz-fin-2026/q9_c.png',    '第9题选项C：二四象限双曲线与负斜率负截距直线');
+  setImg('math9a_sz_fin26_q9_d',    'assets/exams/math9a-sz-fin-2026/q9_d.png',    '第9题选项D：一三象限双曲线与负斜率正截距直线');
+  setImg('math9a_sz_fin26_q10',     'assets/exams/math9a-sz-fin-2026/q10.png',     '第10题图：对称轴为x=-1、过A(-3,0)与B的开口向下抛物线');
+  setImg('math9a_sz_fin26_q12',     'assets/exams/math9a-sz-fin-2026/q12.png',     '第12题图：以O为位似中心按1:3缩小△ABC得到△A\'B\'C\'');
+  setImg('math9a_sz_fin26_q13',     'assets/exams/math9a-sz-fin-2026/q13.png',     '第13题图：跨第一、二象限双曲线y=k/x与y=6/x的矩形ABCD');
+  setImg('math9a_sz_fin26_q14',     'assets/exams/math9a-sz-fin-2026/q14.png',     '第14题图：正八边形ABCDEFGH与正方形GHIJ及以H为圆心的阴影扇形HAI');
+  setImg('math9a_sz_fin26_q15',     'assets/exams/math9a-sz-fin-2026/q15.png',     '第15题图：∠ACB=90°、D为BC中点、BD绕B顺时针旋转60°得BE求AE最大值');
+  setImg('math9a_sz_fin26_q17',     'assets/exams/math9a-sz-fin-2026/q17.png',     '第17题图：Rt△ABC中DE⊥AB于E求AD长');
+  setImg('math9a_sz_fin26_q18',     'assets/exams/math9a-sz-fin-2026/q18.png',     '第18题图：轮船装货日装载量y与天数x反比例函数过点(8,50)图象');
+  setImg('math9a_sz_fin26_q19',     'assets/exams/math9a-sz-fin-2026/q19.png',     '第19题图：四位中国数学家纪念邮票卡片A刘徽、B祖冲之、C华罗庚、D陈景润');
+  setImg('math9a_sz_fin26_q20',     'assets/exams/math9a-sz-fin-2026/q20.png',     '第20题图：倾斜屋顶热水器示意图（图1）与侧面几何建模图（图2，22°与30°）');
+  setImg('math9a_sz_fin26_q21',     'assets/exams/math9a-sz-fin-2026/q21.png',     '第21题图：⊙O直径AB、外接△ABC及切线EF∥AC证明与求半径图');
+  setImg('math9a_sz_fin26_q22',     'assets/exams/math9a-sz-fin-2026/q22.png',     '第22题图：120cm铁丝制作的“日”字型矩形框架ABCD');
+  setImg('math9a_sz_fin26_q23',     'assets/exams/math9a-sz-fin-2026/q23.png',     '第23题图：一次函数与反比例函数交点A、B及△OAB、△PCD相似原图与备用图');
+  setImg('math9a_sz_fin26_q24',     'assets/exams/math9a-sz-fin-2026/q24.png',     '第24题图：抛物线y=-3/4x²+bx+c与直线y=kx+2交点E、F原图与备用图');
+  setImg('math9a_sz_fin26_q25',     'assets/exams/math9a-sz-fin-2026/q25.png',     '第25题图：等腰△ABC手拉手旋转探究图1（α=60°）、图2（α=90°）与图3（中位线EF）');
+
+  // === #206 2025年11月济南市历城区九年级（上）期中数学真题卷（25幅纯矢量极简超清图，0.069MB） ===
+  setImg('math9a_lc_mid25_q1_stem', 'assets/exams/math9a-lc-mid-2025/q1_stem.png', '第1题图：带凹槽机器零件立体示意图（箭头标示正面）');
+  setImg('math9a_lc_mid25_q1_a',    'assets/exams/math9a-lc-mid-2025/q1_a.png',    '第1题选项A：U形主视图');
+  setImg('math9a_lc_mid25_q1_b',    'assets/exams/math9a-lc-mid-2025/q1_b.png',    '第1题选项B：中间带水平虚线的长方形（左视图）');
+  setImg('math9a_lc_mid25_q1_c',    'assets/exams/math9a-lc-mid-2025/q1_c.png',    '第1题选项C：中间带水平实线的长方形');
+  setImg('math9a_lc_mid25_q1_d',    'assets/exams/math9a-lc-mid-2025/q1_d.png',    '第1题选项D：三等分竖条长方形（俯视图）');
+  setImg('math9a_lc_mid25_q2',      'assets/exams/math9a-lc-mid-2025/q2.png',      '第2题图：△ABC中DE平行BC的A字型相似图');
+  setImg('math9a_lc_mid25_q4',      'assets/exams/math9a-lc-mid-2025/q4.png',      '第4题图：平面直角坐标系中的菱形ABCO');
+  setImg('math9a_lc_mid25_q6',      'assets/exams/math9a-lc-mid-2025/q6.png',      '第6题图：平行四边形ABCD中AE与BD交于F的8字相似图');
+  setImg('math9a_lc_mid25_q7_a',    'assets/exams/math9a-lc-mid-2025/q7_a.png',    '第7题选项A：双曲线在一三象限，直线过一三四象限');
+  setImg('math9a_lc_mid25_q7_b',    'assets/exams/math9a-lc-mid-2025/q7_b.png',    '第7题选项B：双曲线在二四象限，直线过二三四象限');
+  setImg('math9a_lc_mid25_q7_c',    'assets/exams/math9a-lc-mid-2025/q7_c.png',    '第7题选项C：双曲线在二四象限，直线过一二四象限');
+  setImg('math9a_lc_mid25_q7_d',    'assets/exams/math9a-lc-mid-2025/q7_d.png',    '第7题选项D：双曲线在二四象限，直线过一二三象限');
+  setImg('math9a_lc_mid25_q8',      'assets/exams/math9a-lc-mid-2025/q8.png',      '第8题图：四角剪去等大正方形的8×5矩形纸板折盒示意图');
+  setImg('math9a_lc_mid25_q9',      'assets/exams/math9a-lc-mid-2025/q9.png',      '第9题图：Rt△ABC截取BD=BC与作AD垂直平分线MN的尺规作图');
+  setImg('math9a_lc_mid25_q10',     'assets/exams/math9a-lc-mid-2025/q10.png',     '第10题图：反比例函数第二象限图象上AC⊥AB且CD∥AB示意图');
+  setImg('math9a_lc_mid25_q14',     'assets/exams/math9a-lc-mid-2025/q14.png',     '第14题图：双曲线y=-1/x与y=2/x跨象限矩形ABCD及△BCE面积图');
+  setImg('math9a_lc_mid25_q15',     'assets/exams/math9a-lc-mid-2025/q15.png',     '第15题图：矩形ABCD沿BE翻折△ABE得△A′BE与BD交于F示意图');
+  setImg('math9a_lc_mid25_q17',     'assets/exams/math9a-lc-mid-2025/q17.png',     '第17题图：菱形ABCD中边BC、CD上的点E、F与线段AE、AF');
+  setImg('math9a_lc_mid25_q18',     'assets/exams/math9a-lc-mid-2025/q18.png',     '第18题图：[-5,5]×[-5,5]平面直角坐标系网格与△ABC');
+  setImg('math9a_lc_mid25_q19',     'assets/exams/math9a-lc-mid-2025/q19.png',     '第19题图：Rt△ABC斜边上的高CD双垂直射影图');
+  setImg('math9a_lc_mid25_q20',     'assets/exams/math9a-lc-mid-2025/q20.png',     '第20题图：四个球类运动喜爱人数不完整条形统计图与扇形统计图');
+  setImg('math9a_lc_mid25_q21',     'assets/exams/math9a-lc-mid-2025/q21.png',     '第21题图：平面镜反射结合45°仰角测量高楼OE高度示意图');
+  setImg('math9a_lc_mid25_q23',     'assets/exams/math9a-lc-mid-2025/q23.png',     '第23题图：Rt△ABC双动点P、Q运动及平行线PD示意图（含备用图）');
+  setImg('math9a_lc_mid25_q24',     'assets/exams/math9a-lc-mid-2025/q24.png',     '第24题图：直线l₁(y=x)与l₂相交于A(2,2)的坐标系图（含备用图）');
+  setImg('math9a_lc_mid25_q25',     'assets/exams/math9a-lc-mid-2025/q25.png',     '第25题图：等腰直角手拉手图1、作正方形图2与矩形外点P求PB最值图3');
+
+  // === #207 2026年4月济南市历下区八年级（下）期中数学真题卷（11幅纯矢量极简超清图，0.045MB） ===
+  setImg('math8b_lx_mid26_q1',  'assets/exams/math8b-lx-mid-2026/q1.png',  '第1题图：平行四边形ABCD（∠A=125°求∠B）');
+  setImg('math8b_lx_mid26_q5',  'assets/exams/math8b-lx-mid-2026/q5.png',  '第5题图：平面直角坐标系xOy中以原点O为对角线交点的平行四边形ABCD');
+  setImg('math8b_lx_mid26_q8',  'assets/exams/math8b-lx-mid-2026/q8.png',  '第8题图：直角梯形ABCD中CD中点E、连接AE延长交BC延长线于F');
+  setImg('math8b_lx_mid26_q10', 'assets/exams/math8b-lx-mid-2026/q10.png', '第10题图：△ABC中位线DE与MN绕D、E旋转180°拼成平行四边形（图1与图2）');
+  setImg('math8b_lx_mid26_q14', 'assets/exams/math8b-lx-mid-2026/q14.png', '第14题图：边长a、b拼成大长方形直观解释因式分解3a²+4ab+b²=(3a+b)(a+b)');
+  setImg('math8b_lx_mid26_q15', 'assets/exams/math8b-lx-mid-2026/q15.png', '第15题图：∠BAD=120°的平行四边形ABCD中AF、EC中点M、N连线MN');
+  setImg('math8b_lx_mid26_q19', 'assets/exams/math8b-lx-mid-2026/q19.png', '第19题图：平行四边形ABCD对角线AC与垂线BE⊥AC、DF⊥AC');
+  setImg('math8b_lx_mid26_q20', 'assets/exams/math8b-lx-mid-2026/q20.png', '第20题图：《九章算术》圆环形内圆与外圆同心圆示意图');
+  setImg('math8b_lx_mid26_q21', 'assets/exams/math8b-lx-mid-2026/q21.png', '第21题图：7×7方格纸格点A、B、C与外点P作图题原图及备用图');
+  setImg('math8b_lx_mid26_q24', 'assets/exams/math8b-lx-mid-2026/q24.png', '第24题图：平行四边形ABCD沿射线AD、BC双动点E、F与对角线BD中点O');
+  setImg('math8b_lx_mid26_q25', 'assets/exams/math8b-lx-mid-2026/q25.png', '第25题图：等腰梯形平移腰图1、延长CD至P求BP图2与Rt△ABC中BE与DC关系图3');
+
+  // === #208 2026年4月济南市槐荫区八年级（下）期中数学真题卷（12幅纯矢量极简超清图，0.053MB） ===
+  setImg('math8b_hy_mid26_q5',  'assets/exams/math8b-hy-mid-2026/q5.png',  '第5题图：等腰梯形ABCD（AD∥BC，AB=DC，∠B=60°）');
+  setImg('math8b_hy_mid26_q6',  'assets/exams/math8b-hy-mid-2026/q6.png',  '第6题图：平行四边形ABCD中∠BAD平分线AE交BC于E');
+  setImg('math8b_hy_mid26_q8',  'assets/exams/math8b-hy-mid-2026/q8.png',  '第8题图：△ABC三边中点D、E、F及中位线DE、EF构成的四边形DBFE');
+  setImg('math8b_hy_mid26_q10', 'assets/exams/math8b-hy-mid-2026/q10.png', '第10题图：平行四边形ABCD中∠DBC=45°、DE⊥BC于E、BF⊥CD于F并交AD延长线于G');
+  setImg('math8b_hy_mid26_q13', 'assets/exams/math8b-hy-mid-2026/q13.png', '第13题图：正八边形交通“停”字标志牌（图1）及其正八边形几何轮廓（图2）');
+  setImg('math8b_hy_mid26_q15', 'assets/exams/math8b-hy-mid-2026/q15.png', '第15题图：菱形ABCD对角线AC、BD垂直相交于点E');
+  setImg('math8b_hy_mid26_q16', 'assets/exams/math8b-hy-mid-2026/q16.png', '第16题图：∠B=60°的菱形ABCD中BC中点E、AB上动点F与等边△EFG及线段CG');
+  setImg('math8b_hy_mid26_q20', 'assets/exams/math8b-hy-mid-2026/q20.png', '第20题图：四边形ABCD连结对角线AC并标注内错角∠1、∠2');
+  setImg('math8b_hy_mid26_q21', 'assets/exams/math8b-hy-mid-2026/q21.png', '第21题图：菱形ABCD中AB、BC中点E、F及线段DE、DF');
+  setImg('math8b_hy_mid26_q22', 'assets/exams/math8b-hy-mid-2026/q22.png', '第22题图：▱ABCD对角线交于O、∠ADB=90°、AB中点E及中位线OE');
+  setImg('math8b_hy_mid26_q25', 'assets/exams/math8b-hy-mid-2026/q25.png', '第25题图：平面直角坐标系中▱ABCD、线段OD与直线AE交于F（含备用图）');
+  setImg('math8b_hy_mid26_q26', 'assets/exams/math8b-hy-mid-2026/q26.png', '第26题图：平行四边形纸片ABCD沿AE折叠△ADE的三幅探究图（图1、图2、图3）');
+
+  // === #209 2025年7月济南市历下区八年级（下）期末数学真题卷（14幅纯矢量极简超清图，0.061MB） ===
+  setImg('math8b_lx_fin25_q1',  'assets/exams/math8b-lx-fin-2025/q1.png',  '第1题图：四幅人工智能App图标A、B、C、D（中心对称图形辨析）');
+  setImg('math8b_lx_fin25_q6',  'assets/exams/math8b-lx-fin-2025/q6.png',  '第6题图：△ABC及AC、BC中点D、E连线DE（中位线求角）');
+  setImg('math8b_lx_fin25_q8',  'assets/exams/math8b-lx-fin-2025/q8.png',  '第8题图：梯子AB斜靠墙面AC与地面BC、中点P示意图');
+  setImg('math8b_lx_fin25_q9',  'assets/exams/math8b-lx-fin-2025/q9.png',  '第9题图：▱ABCD绕顶点A顺时针旋转得▱AB′C′D′且C′D′过点D');
+  setImg('math8b_lx_fin25_q10', 'assets/exams/math8b-lx-fin-2025/q10.png', '第10题图：正方形ABCD（图1）及动点P路程x与y=PB/PD函数图象（图2）');
+  setImg('math8b_lx_fin25_q12', 'assets/exams/math8b-lx-fin-2025/q12.png', '第12题图：蜜蜂蜂巢七连正六边形结构（图1）与正六边形ABCDEF对角线AD（图2）');
+  setImg('math8b_lx_fin25_q13', 'assets/exams/math8b-lx-fin-2025/q13.png', '第13题图：平面直角坐标系xOy中的平行四边形ABCD');
+  setImg('math8b_lx_fin25_q15', 'assets/exams/math8b-lx-fin-2025/q15.png', '第15题图：正方形ABCD沿射线AB平移得A′B′C′D′、对角线AC′与阴影梯形');
+  setImg('math8b_lx_fin25_q18', 'assets/exams/math8b-lx-fin-2025/q18.png', '第18题图：菱形ABCD中DE⊥AB于E、DF⊥BC于F');
+  setImg('math8b_lx_fin25_q20', 'assets/exams/math8b-lx-fin-2025/q20.png', '第20题图：10×10正方形网格中格点△ABC及对称中心点O');
+  setImg('math8b_lx_fin25_q21', 'assets/exams/math8b-lx-fin-2025/q21.png', '第21题图：篮球场运动区（阴影28m×15m）与四周等宽缓冲区（空白）示意图');
+  setImg('math8b_lx_fin25_q22', 'assets/exams/math8b-lx-fin-2025/q22.png', '第22题图：矩形ABCD对角线交于O、菱形OCED、OE交CD于F及DE中点G');
+  setImg('math8b_lx_fin25_q23', 'assets/exams/math8b-lx-fin-2025/q23.png', '第23题图：直角梯形ABCD中动点P沿DA、动点M沿BC相向运动示意图');
+  setImg('math8b_lx_fin25_q25', 'assets/exams/math8b-lx-fin-2025/q25.png', '第25题图：矩形ABCD顺时针旋转探究图1（α=90°）、图2（90°<α<180°）与Rt△BCD旋转中点菱形图3');
+
+  // === #210 2024年6月济南市高新区八年级（下）期末数学真题卷（18幅纯矢量极简超清图，0.052MB） ===
+  setImg('math8b_gx_fin24_q1_a',    'assets/exams/math8b-gx-fin-2024/q1_a.png',    '第1题选项A：周易坎卦符号（断—连—断，中心对称图形）');
+  setImg('math8b_gx_fin24_q1_b',    'assets/exams/math8b-gx-fin-2024/q1_b.png',    '第1题选项B：周易兑卦符号（断—连—连）');
+  setImg('math8b_gx_fin24_q1_c',    'assets/exams/math8b-gx-fin-2024/q1_c.png',    '第1题选项C：周易震卦符号（断—断—连）');
+  setImg('math8b_gx_fin24_q1_d',    'assets/exams/math8b-gx-fin-2024/q1_d.png',    '第1题选项D：周易巽卦符号（连—连—断）');
+  setImg('math8b_gx_fin24_q5',      'assets/exams/math8b-gx-fin-2024/q5.png',      '第5题图：4×4单位正方形网格中的△ABC及中位线DE');
+  setImg('math8b_gx_fin24_q9',      'assets/exams/math8b-gx-fin-2024/q9.png',      '第9题图：平行四边形ABCD中延长CD至E、BC至F且AE∥BD示意图');
+  setImg('math8b_gx_fin24_q10',     'assets/exams/math8b-gx-fin-2024/q10.png',     '第10题图：Rt△ABC中点E在AC上，BE绕B顺时针旋转60°至F求CF最小值');
+  setImg('math8b_gx_fin24_q12',     'assets/exams/math8b-gx-fin-2024/q12.png',     '第12题图：学校餐厅四座相对餐桌纯矢量示意图');
+  setImg('math8b_gx_fin24_q13',     'assets/exams/math8b-gx-fin-2024/q13.png',     '第13题图：平面直角坐标系中顶点A与原点O重合的平行四边形ABCD');
+  setImg('math8b_gx_fin24_q15',     'assets/exams/math8b-gx-fin-2024/q15.png',     '第15题图：两个等边三角形△ABC与△DBC沿BC平移构造四边形ABD₁C₁三步图');
+  setImg('math8b_gx_fin24_q18',     'assets/exams/math8b-gx-fin-2024/q18.png',     '第18题图：平行四边形ABCD及边AB、CD中点E、F连线图');
+  setImg('math8b_gx_fin24_q19',     'assets/exams/math8b-gx-fin-2024/q19.png',     '第19题图：平面直角坐标系网格图（x∈[-2,9]，y∈[-2,8]）');
+  setImg('math8b_gx_fin24_q19_ans', 'assets/exams/math8b-gx-fin-2024/q19_ans.png', '第19(2)题参考作图：△ABC及其向右平移4、向上平移2所得△A′B′C′');
+  setImg('math8b_gx_fin24_q20',     'assets/exams/math8b-gx-fin-2024/q20.png',     '第20题图：Mg（12镁）、Al（13铝）、Zn（30锌）、Cu（29铜）四张元素卡片');
+  setImg('math8b_gx_fin24_q21',     'assets/exams/math8b-gx-fin-2024/q21.png',     '第21题图：正方形ABCD中边BC、CD中点E、F及相交于G的线段AF、DE');
+  setImg('math8b_gx_fin24_q23',     'assets/exams/math8b-gx-fin-2024/q23.png',     '第23题图：直角梯形ABCD双动点P（沿AD向右）、Q（沿CB向左）运动示意图');
+  setImg('math8b_gx_fin24_q24',     'assets/exams/math8b-gx-fin-2024/q24.png',     '第24题图：等腰△ABC与△ADE手拉手全等探究图1（∠BAC=90°）与图2（∠BAC=60°）');
+  setImg('math8b_gx_fin24_q25',     'assets/exams/math8b-gx-fin-2024/q25.png',     '第25题图1：作品甲矩形边框（长24、宽4、C甲=56、S甲=96）');
+
+  // === #211 2025年6月济南市历城区八年级（下）期末数学真题卷（19幅超清图，0.107MB） ===
+  setImg('math8b_lc_fin25_q1_a', 'assets/exams/math8b-lc-fin-2025/q1_a.png', '第1题选项A：非遗剪纸圆形太极双弧漩涡纹（中心对称图形）');
+  setImg('math8b_lc_fin25_q1_b', 'assets/exams/math8b-lc-fin-2025/q1_b.png', '第1题选项B：非遗剪纸圆形鹿角纹');
+  setImg('math8b_lc_fin25_q1_c', 'assets/exams/math8b-lc-fin-2025/q1_c.png', '第1题选项C：非遗剪纸圆形人物浪花纹');
+  setImg('math8b_lc_fin25_q1_d', 'assets/exams/math8b-lc-fin-2025/q1_d.png', '第1题选项D：非遗剪纸蝴蝶纹');
+  setImg('math8b_lc_fin25_q3',   'assets/exams/math8b-lc-fin-2025/q3.png',   '第3题 刻度尺测量 Rt△ABC 与斜边中线 CD 示意图');
+  setImg('math8b_lc_fin25_q5',   'assets/exams/math8b-lc-fin-2025/q5.png',   '第5题 平板电脑支架实物图（图1）与侧面结构示意图（图2）');
+  setImg('math8b_lc_fin25_q6',   'assets/exams/math8b-lc-fin-2025/q6.png',   '第6题 △ABC 角平分线 BD 与 BC 垂直平分线 EF 交于 F 示意图');
+  setImg('math8b_lc_fin25_q8',   'assets/exams/math8b-lc-fin-2025/q8.png',   '第8题 ▱ABCD 中 CE 平分 ∠BCD 交 AB 于 E 与连线 DE 示意图');
+  setImg('math8b_lc_fin25_q9',   'assets/exams/math8b-lc-fin-2025/q9.png',   '第9题 坐标系中 △OAB（∠AOB=120°）与平移阴影 △OCD 示意图');
+  setImg('math8b_lc_fin25_q10',  'assets/exams/math8b-lc-fin-2025/q10.png',  '第10题 正方形剪四块（图1）拼成矩形（图2）黄金分割示意图');
+  setImg('math8b_lc_fin25_q14',  'assets/exams/math8b-lc-fin-2025/q14.png',  '第14题 Rt△ABC 外侧三正方形 S1、S2、S3 与阴影三角形示意图');
+  setImg('math8b_lc_fin25_q15',  'assets/exams/math8b-lc-fin-2025/q15.png',  '第15题 等腰 △ABC（∠BAC=120°）与外点 D 几何示意图');
+  setImg('math8b_lc_fin25_q16',  'assets/exams/math8b-lc-fin-2025/q16.png',  '第16题 一元一次不等式组数轴图（-5 至 5）');
+  setImg('math8b_lc_fin25_q18',  'assets/exams/math8b-lc-fin-2025/q18.png',  '第18题 菱形 ABCD 中线段 BE 与 DF 交于 G 示意图');
+  setImg('math8b_lc_fin25_q20',  'assets/exams/math8b-lc-fin-2025/q20.png',  '第20题 A、B 两种哪吒玩偶示意图');
+  setImg('math8b_lc_fin25_q21',  'assets/exams/math8b-lc-fin-2025/q21.png',  '第21题 尺规作矩形 ABCD（图1）与矩形内作菱形 EFGH（图2）');
+  setImg('math8b_lc_fin25_q22',  'assets/exams/math8b-lc-fin-2025/q22.png',  '第22题 四幅 6×6 正方形网格数形结合探究图（图1-图4）');
+  setImg('math8b_lc_fin25_q24',  'assets/exams/math8b-lc-fin-2025/q24.png',  '第24题 正方形 ABCD 十字架垂线 AF⊥DE 及中点连线 MN 示意图');
+  setImg('math8b_lc_fin25_q25',  'assets/exams/math8b-lc-fin-2025/q25.png',  '第25题 坐标系第四象限正方形 OABC 与动点旋转 90° 综合压轴图');
+
+  // === #212 2025年5月济南市市中区九年级数学二模真题卷（13幅纯矢量极简超清图，0.087MB） ===
+  setImg('math9b_sz_ym2_25_q2',  'assets/exams/math9b-sz-ym2-2025/q2.png',  '第2题图：不锈钢漏斗立体图与A、B、C、D四幅视图选项');
+  setImg('math9b_sz_ym2_25_q5',  'assets/exams/math9b-sz-ym2-2025/q5.png',  '第5题图：数轴上原点左右两侧点A(a)与点B(b)位置示意图');
+  setImg('math9b_sz_ym2_25_q9',  'assets/exams/math9b-sz-ym2-2025/q9.png',  '第9题图：Rt△ABC中以D为圆心DA为半径作弧交AB于E及BE中垂线MN交BC于F');
+  setImg('math9b_sz_ym2_25_q13', 'assets/exams/math9b-sz-ym2-2025/q13.png', '第13题图：斜置平面镜OA与水平面OB及入射光线ED、法线、反射光线DC示意图');
+  setImg('math9b_sz_ym2_25_q14', 'assets/exams/math9b-sz-ym2-2025/q14.png', '第14题图：货车OA与轿车折线BCDE距甲地距离-时间函数图象');
+  setImg('math9b_sz_ym2_25_q15', 'assets/exams/math9b-sz-ym2-2025/q15.png', '第15题图：∠B=60°的菱形ABCD中动点E、F及等边△EFG与线段CF、CG、DG');
+  setImg('math9b_sz_ym2_25_q18', 'assets/exams/math9b-sz-ym2-2025/q18.png', '第18题图：菱形ABCD中CD、AD中点E、F及AE、CF交于点G');
+  setImg('math9b_sz_ym2_25_q19', 'assets/exams/math9b-sz-ym2-2025/q19.png', '第19题图：校园主题文化长廊立体透视图（图1）与竖直截面几何图（图2）');
+  setImg('math9b_sz_ym2_25_q20', 'assets/exams/math9b-sz-ym2-2025/q20.png', '第20题图：⊙O直径AB、弦BC与线段BD、CD交圆于E（BC=BD，EB=ED）');
+  setImg('math9b_sz_ym2_25_q21', 'assets/exams/math9b-sz-ym2-2025/q21.png', '第21题图：七年级成绩频数直方图、扇形统计图与八年级成绩频数直方图');
+  setImg('math9b_sz_ym2_25_q23', 'assets/exams/math9b-sz-ym2-2025/q23.png', '第23题图：反比例函数y=k/x与正比例函数交点A、垂线l（图1）及平行线DE∥OA′（图2）');
+  setImg('math9b_sz_ym2_25_q24', 'assets/exams/math9b-sz-ym2-2025/q24.png', '第24题图：抛物线y=ax²+bx+3交坐标轴于A、B、C及顶点D的三幅探究图（图1-图3）');
+  setImg('math9b_sz_ym2_25_q25', 'assets/exams/math9b-sz-ym2-2025/q25.png', '第25题图：等腰直角手拉手（图1）、相似手拉手（图2）与等边△ABC动点相似最值（图3）');
+
+  // === #213 2025年4月济南市市中区九年级数学一模真题卷（15幅超清配图） ===
+  setImg('math9b_sz_ym1_25_q2', 'assets/hd-diagrams/math9b_sz_ym1_25/q2.png', '第2题图：景德镇昌南里文化艺术中心主体建筑“大碗”（斗笠碗造型）与正面方向标注');
+  setImg('math9b_sz_ym1_25_q4', 'assets/hd-diagrams/math9b_sz_ym1_25/q4.png', '第4题图：水平直尺与含30°角直角三角板放置及∠1、∠2、∠3标注示意图');
+  setImg('math9b_sz_ym1_25_q5', 'assets/hd-diagrams/math9b_sz_ym1_25/q5.png', '第5题图：△ABC与△A′B′C′关于直线l轴对称示意图');
+  setImg('math9b_sz_ym1_25_q9', 'assets/hd-diagrams/math9b_sz_ym1_25/q9.png', '第9题图：Rt△ABC中尺规作∠CAB平分线AG交BC于D及AB垂直平分线PQ交AB、AD于E、F');
+  setImg('math9b_sz_ym1_25_q11', 'assets/hd-diagrams/math9b_sz_ym1_25/q11.png', '第11题图：四等分圆形转盘（上下白色、左右灰色及向上指针）');
+  setImg('math9b_sz_ym1_25_q13', 'assets/hd-diagrams/math9b_sz_ym1_25/q13.png', '第13题图：正八边形ABCDEFGH与正六边形GHIJKL共边HG及以H为圆心HG为半径的圆与阴影扇形');
+  setImg('math9b_sz_ym1_25_q14', 'assets/hd-diagrams/math9b_sz_ym1_25/q14.png', '第14题图：甲、乙两队徒步路程y/km与甲队出发时间x/h函数图象');
+  setImg('math9b_sz_ym1_25_q15', 'assets/hd-diagrams/math9b_sz_ym1_25/q15.png', '第15题图：平行四边形ABCD中△ABG沿AG翻折与△DEF沿EF翻折至共同对应点B′示意图');
+  setImg('math9b_sz_ym1_25_q18', 'assets/hd-diagrams/math9b_sz_ym1_25/q18.png', '第18题图：平行四边形ABCD及对角线AC上点E、F与线段DE、BF示意图');
+  setImg('math9b_sz_ym1_25_q19', 'assets/hd-diagrams/math9b_sz_ym1_25/q19.png', '第19题图：济南经十路非机动车道遮阳棚建筑示意图（图1）与立柱FD及太阳光线侧面几何图（图2）');
+  setImg('math9b_sz_ym1_25_q20', 'assets/hd-diagrams/math9b_sz_ym1_25/q20.png', '第20题图：⊙O直径AB、切线AC、BC交圆于弧AE中点D及弦AE交BD于F');
+  setImg('math9b_sz_ym1_25_q21', 'assets/hd-diagrams/math9b_sz_ym1_25/q21.png', '第21题图：书法社团与排舞社团“社团组织管理”评价分值条形统计图、双扇形统计图与统计量表');
+  setImg('math9b_sz_ym1_25_q23', 'assets/hd-diagrams/math9b_sz_ym1_25/q23.png', '第23题图：反比例函数y=k/x与正比例函数y=x交点A、竖直线l（图1）及直线ABD与线段AQ（图2）');
+  setImg('math9b_sz_ym1_25_q24', 'assets/hd-diagrams/math9b_sz_ym1_25/q24.png', '第24题图：抛物线C₁与线段CP（图1）及双抛物线C₁、C₂交点G与△PQG（图2）');
+  setImg('math9b_sz_ym1_25_q25', 'assets/hd-diagrams/math9b_sz_ym1_25/q25.png', '第25题图：等腰直角中点构造双策略（图1-图3）、相似直角中点探究（图4）与60°旋转最值综合（图5）');
+
+  // === #214 2025年3月济南市历下区九年级数学一模真题卷（15幅超清配图） ===
+  setImg('math9b_lx_ym1_25_q2', 'assets/hd-diagrams/math9b_lx_ym1_25/q2.png', '第2题图：山东博物馆藏大汶口文化涡纹彩陶壶及“从正面看”方向示意');
+  setImg('math9b_lx_ym1_25_q4', 'assets/hd-diagrams/math9b_lx_ym1_25/q4.png', '第4题图：直角三角板直角顶点落在平行直尺一边上的 ∠1 与 ∠2 位置示意');
+  setImg('math9b_lx_ym1_25_q5', 'assets/hd-diagrams/math9b_lx_ym1_25/q5.png', '第5题图：“福禄寿喜”四幅圆形传统剪纸纹样（A、B、C、D）');
+  setImg('math9b_lx_ym1_25_q8', 'assets/hd-diagrams/math9b_lx_ym1_25/q8.png', '第8题图：射击比赛甲、乙两名运动员10次成绩折线统计图');
+  setImg('math9b_lx_ym1_25_q9', 'assets/hd-diagrams/math9b_lx_ym1_25/q9.png', '第9题图：∠A=45°的菱形ABCD中尺规作AB垂直平分线MN交AD于E及连线CE');
+  setImg('math9b_lx_ym1_25_q13', 'assets/hd-diagrams/math9b_lx_ym1_25/q13.png', '第13题图：⊙O内接等边△ABC及左侧弓形阴影示意');
+  setImg('math9b_lx_ym1_25_q14', 'assets/hd-diagrams/math9b_lx_ym1_25/q14.png', '第14题图：虹吸注水装置示意（图1）与甲、乙容器液面高度函数图象（图2）');
+  setImg('math9b_lx_ym1_25_q15', 'assets/hd-diagrams/math9b_lx_ym1_25/q15.png', '第15题图：Rt△ABC沿MN翻折得△C\'MN及AC\'逆时针旋转30°得AE与连线CE');
+  setImg('math9b_lx_ym1_25_q18', 'assets/hd-diagrams/math9b_lx_ym1_25/q18.png', '第18题图：▱ABCD对角线BD上两点E、F（BE=DF）与连线AE、CF');
+  setImg('math9b_lx_ym1_25_q19', 'assets/hd-diagrams/math9b_lx_ym1_25/q19.png', '第19题图：七年级竞赛成绩条形统计图与八年级竞赛成绩扇形统计图');
+  setImg('math9b_lx_ym1_25_q20', 'assets/hd-diagrams/math9b_lx_ym1_25/q20.png', '第20题图：大型集装箱船驾驶塔台俯角观测（图1）与满载吃水安全视线（图2）');
+  setImg('math9b_lx_ym1_25_q21', 'assets/hd-diagrams/math9b_lx_ym1_25/q21.png', '第21题图：⊙O直径AC、内接△ABC、等弦AD=BD及过C切线EF交延长线于E、F');
+  setImg('math9b_lx_ym1_25_q23', 'assets/hd-diagrams/math9b_lx_ym1_25/q23.png', '第23题图：一次函数与双曲线交点A、垂线段ED（图1）及沿射线BA平移△O\'D\'E\'（图2）');
+  setImg('math9b_lx_ym1_25_q24', 'assets/hd-diagrams/math9b_lx_ym1_25/q24.png', '第24题图：抛物线对称轴动点M与水平弦CD（图1）、∠DCE=30°交x轴于E（图2）及备用图');
+  setImg('math9b_lx_ym1_25_q25', 'assets/hd-diagrams/math9b_lx_ym1_25/q25.png', '第25题图：BC=2CD矩形ABCD中边上动点（图1）、延长线交于H（图2）及线段BG（图3）');
+
+  // === #215 2025年4月济南市历下区九年级数学二模真题卷（18幅超清配图） ===
+  setImg('math9b_lx_ym2_25_q2', 'assets/hd-diagrams/math9b_lx_ym2_25/q2.png', '第2题图：A、B、C、D四个小正方体组合立体图形及主视图、左视图');
+  setImg('math9b_lx_ym2_25_q4', 'assets/hd-diagrams/math9b_lx_ym2_25/q4.png', '第4题图：直线AB与CD交于O、OE⊥OC、OF平分∠BOE示意图');
+  setImg('math9b_lx_ym2_25_q5', 'assets/hd-diagrams/math9b_lx_ym2_25/q5.png', '第5题图：中国古代园林建筑四种花窗图案（扇形、圆形冰裂纹、矩形瓶门、方形圆心对称花窗）');
+  setImg('math9b_lx_ym2_25_q6', 'assets/hd-diagrams/math9b_lx_ym2_25/q6.png', '第6题图：数轴上实数c、0、b、a对应点的位置示意图');
+  setImg('math9b_lx_ym2_25_q7', 'assets/hd-diagrams/math9b_lx_ym2_25/q7.png', '第7题图：动车二等座某排座位（窗户｜A、B、C｜过道｜D、F｜窗户）布局图');
+  setImg('math9b_lx_ym2_25_q9', 'assets/hd-diagrams/math9b_lx_ym2_25/q9.png', '第9题图：坐标系中折线O-A₁-A₂-A₃-A₄及各顶点坐标网格示意图');
+  setImg('math9b_lx_ym2_25_q12', 'assets/hd-diagrams/math9b_lx_ym2_25/q12.png', '第12题图：边长8cm正方形内不规则阴影图案（图1）与计算机模拟投点频率折线图（图2）');
+  setImg('math9b_lx_ym2_25_q13', 'assets/hd-diagrams/math9b_lx_ym2_25/q13.png', '第13题图：⊙O内接正六边形ABCDEF、CD中点P及线段AP示意图');
+  setImg('math9b_lx_ym2_25_q14', 'assets/hd-diagrams/math9b_lx_ym2_25/q14.png', '第14题图：七巧板原正方形分割图（图1）与拼成含A、B、C三点及虚线拼缝的图形（图2）');
+  setImg('math9b_lx_ym2_25_q15', 'assets/hd-diagrams/math9b_lx_ym2_25/q15.png', '第15题图：矩形ABCD中BE=BC、∠EBC角平分线BF与垂线CG⊥BE交于P、Q、G示意图');
+  setImg('math9b_lx_ym2_25_q18', 'assets/hd-diagrams/math9b_lx_ym2_25/q18.png', '第18题图：菱形ABCD中BC、CD上点E、F及线段AE、AF示意图');
+  setImg('math9b_lx_ym2_25_q19', 'assets/hd-diagrams/math9b_lx_ym2_25/q19.png', '第19题图：学生每周校外锻炼时间不完整条形统计图（A=2、B=4、C=22、D空缺）与扇形统计图（B占10%）');
+  setImg('math9b_lx_ym2_25_q20', 'assets/hd-diagrams/math9b_lx_ym2_25/q20.png', '第20题图：壁挂式吊灯实物结构示意图（图1）、∠ABC=90°几何图（图2）与∠ABC=120°及学习桌FH高度图（图3）');
+  setImg('math9b_lx_ym2_25_q21', 'assets/hd-diagrams/math9b_lx_ym2_25/q21.png', '第21题图：等腰△ABC与直径AG的⊙O交于D、G及平行切线DE∥CO交BC于E示意图');
+  setImg('math9b_lx_ym2_25_q22', 'assets/hd-diagrams/math9b_lx_ym2_25/q22.png', '第22题图：项目化学习——家庭购车计划分析单（A款纯电动汽车与B款燃油车行驶费用及其它费用数据采集表）');
+  setImg('math9b_lx_ym2_25_q23', 'assets/hd-diagrams/math9b_lx_ym2_25/q23.png', '第23题图：直线y=(1/2)x+b与双曲线y=k/x交于A的垂线CE（图1）、动点P（图2）及备用图');
+  setImg('math9b_lx_ym2_25_q24', 'assets/hd-diagrams/math9b_lx_ym2_25/q24.png', '第24题图：抛物线y=ax²+bx过A、B两点的平移探究图（图1）、旋转45°得AG交于F及EF图（图2）与备用图');
+  setImg('math9b_lx_ym2_25_q25', 'assets/hd-diagrams/math9b_lx_ym2_25/q25.png', '第25题图：等腰直角△ABC中BD绕D逆时针旋转90°得DE及CE（图1）与沿BD翻折得△A\'BD及A\'E（图2）');
+
+  // === #216 2025年4月济南市槐荫区九年级数学一模真题卷（15幅超清配图） ===
+  setImg('math9b_hy_ym1_25_q2', 'assets/hd-diagrams/math9b_hy_ym1_25/q2.png', '第2题图：世界著名人工智能品牌图标对称性判别四选一（A六瓣旋结、B八瓣扇形、C鲸鱼、D四格正方形窗）');
+  setImg('math9b_hy_ym1_25_q4', 'assets/hd-diagrams/math9b_hy_ym1_25/q4.png', '第4题图：平行线 a ∥ b 与直角三角形构成 ∠1 = 35° 与 ∠2 示意图');
+  setImg('math9b_hy_ym1_25_q9', 'assets/hd-diagrams/math9b_hy_ym1_25/q9.png', '第9题图：矩形 ABCD 中尺规作 ∠CBD 角平分线 BP 及垂线 CN 交 BD、AD 于 M、N 示意图');
+  setImg('math9b_hy_ym1_25_q10', 'assets/hd-diagrams/math9b_hy_ym1_25/q10.png', '第10题图：矩形 ABCD 动点 P、Q 运动示意图（图1）与 △BPQ 面积随时间变化分段函数图象（图2）');
+  setImg('math9b_hy_ym1_25_q12', 'assets/hd-diagrams/math9b_hy_ym1_25/q12.png', '第12题图：太极图中心对称黑白面积概率示意图');
+  setImg('math9b_hy_ym1_25_q13', 'assets/hd-diagrams/math9b_hy_ym1_25/q13.png', '第13题图：正五边形 ABCDE 内接于 ⊙O 及阴影扇形 OAED 示意图');
+  setImg('math9b_hy_ym1_25_q14', 'assets/hd-diagrams/math9b_hy_ym1_25/q14.png', '第14题图：甲、乙两架无人机离地高度 y 与时间 x 的函数图象交于 (20, 60)');
+  setImg('math9b_hy_ym1_25_q15', 'assets/hd-diagrams/math9b_hy_ym1_25/q15.png', '第15题图：正方形 ABCD 中 BE = DF 及线段 EF 绕 F 顺时针旋转 90° 得 MF 与连线 AM 示意图');
+  setImg('math9b_hy_ym1_25_q18', 'assets/hd-diagrams/math9b_hy_ym1_25/q18.png', '第18题图：菱形 ABCD 中边 CD、BC 上点 E、F（DE = BF）及 BE、DF 交于 G 示意图');
+  setImg('math9b_hy_ym1_25_q19', 'assets/hd-diagrams/math9b_hy_ym1_25/q19.png', '第19题图：定滑轮小车竖直提物体实物图（图1）、起始位置示意图（图2）与停止位置示意图（图3）');
+  setImg('math9b_hy_ym1_25_q20', 'assets/hd-diagrams/math9b_hy_ym1_25/q20.png', '第20题图：“乐学悦读”读书月活动学生读书量扇形统计图与不完整条形统计图');
+  setImg('math9b_hy_ym1_25_q21', 'assets/hd-diagrams/math9b_hy_ym1_25/q21.png', '第21题图：Rt△ABC 中以 AD 为直径的 ⊙O 与 BC、AB 交于 E、F 及等弦 DE = EF 示意图');
+  setImg('math9b_hy_ym1_25_q23', 'assets/hd-diagrams/math9b_hy_ym1_25/q23.png', '第23题图：直线 AB 与第二象限反比例函数 y₂ = k/x 交于 A、B 及直线 l：x = 1 示意图');
+  setImg('math9b_hy_ym1_25_q24', 'assets/hd-diagrams/math9b_hy_ym1_25/q24.png', '第24题图：等边 △ABC 中线 AM 与线段 DM 绕 D 顺时针旋转 120° 得 DE 的探究图（图1、图2）');
+  setImg('math9b_hy_ym1_25_q25', 'assets/hd-diagrams/math9b_hy_ym1_25/q25.png', '第25题图：抛物线 C₁ 与直线 BE（图1）及抛物线 C₁ 沿直线 BE 翻折得新曲线 C₂（图2）');
+
+  // === #217 2025年5月济南市槐荫区九年级数学二模真题卷（15幅超清配图） ===
+  setImg('math9b_hy_ym2_25_q3', 'assets/hd-diagrams/math9b_hy_ym2_25/q3.png', '第3题图：圆柱、三棱柱、正方体、圆锥四个几何体直观图');
+  setImg('math9b_hy_ym2_25_q5', 'assets/hd-diagrams/math9b_hy_ym2_25/q5.png', '第5题图：四个中国传统对称美学标志（A门形印章、B篆书藏字、C青铜鼎、D四方盘长回纹）');
+  setImg('math9b_hy_ym2_25_q9', 'assets/hd-diagrams/math9b_hy_ym2_25/q9.png', '第9题图：矩形ABCD中AB、BC中点E、F及EC、FD中点G、H连线示意图');
+  setImg('math9b_hy_ym2_25_q10', 'assets/hd-diagrams/math9b_hy_ym2_25/q10.png', '第10题图：对称轴为直线x=-1的二次函数y=ax²+bx+c部分图象');
+  setImg('math9b_hy_ym2_25_q12', 'assets/hd-diagrams/math9b_hy_ym2_25/q12.png', '第12题图：正方形地砖对角线及过中心直线分割的中心对称阴影区域图');
+  setImg('math9b_hy_ym2_25_q13', 'assets/hd-diagrams/math9b_hy_ym2_25/q13.png', '第13题图：一边重合拼合的正五边形与正六边形磁力片及夹角∠1示意图');
+  setImg('math9b_hy_ym2_25_q14', 'assets/hd-diagrams/math9b_hy_ym2_25/q14.png', '第14题图：双曲线y=4/x与y=12/x上的点A、B及x轴上点C、D围成的矩形ABCD');
+  setImg('math9b_hy_ym2_25_q15', 'assets/hd-diagrams/math9b_hy_ym2_25/q15.png', '第15题图：∠BAD=120°的菱形ABCD、AD中点E、BC上点F与直线AC示意图');
+  setImg('math9b_hy_ym2_25_q18', 'assets/hd-diagrams/math9b_hy_ym2_25/q18.png', '第18题图：平行四边形ABCD中AE、CF分别垂直于对角线BD延长线于E、F');
+  setImg('math9b_hy_ym2_25_q19', 'assets/hd-diagrams/math9b_hy_ym2_25/q19.png', '第19题图：环保知识竞赛成绩频数分布表、条形统计图与扇形统计图');
+  setImg('math9b_hy_ym2_25_q20', 'assets/hd-diagrams/math9b_hy_ym2_25/q20.png', '第20题图：共享单车实物示意图（图1）与车架解直角三角形几何图（图2）');
+  setImg('math9b_hy_ym2_25_q21', 'assets/hd-diagrams/math9b_hy_ym2_25/q21.png', '第21题图：△ABC中以AB上点O为圆心的⊙O过B、D两点交BC于E、交AB于F示意图');
+  setImg('math9b_hy_ym2_25_q23', 'assets/hd-diagrams/math9b_hy_ym2_25/q23.png', '第23题图：一次函数y₁=kx+b与反比例函数y₂=n/x交于A、B及y轴上点P示意图');
+  setImg('math9b_hy_ym2_25_q24', 'assets/hd-diagrams/math9b_hy_ym2_25/q24.png', '第24题图：抛物线y=ax²+bx-3交坐标轴于A、B、C及四边形CDAE（图1）与顶点P、点N（图2）');
+  setImg('math9b_hy_ym2_25_q25', 'assets/hd-diagrams/math9b_hy_ym2_25/q25.png', '第25题图：∠BAC=120°的△ABC中位线DE旋转手拉手（图1-图3）及平移旋转最值探究（图4）');
+
+  // === #218 2025年5月济南市历城区九年级数学二模真题卷（16幅超清配图） ===
+  setImg('math9b_lc_ym2_25_q3', 'assets/hd-diagrams/math9b_lc_ym2_25/q3.png', '第3题图：几何体主视图、俯视图及A、B、C、D四个立体图形选项');
+  setImg('math9b_lc_ym2_25_q4', 'assets/hd-diagrams/math9b_lc_ym2_25/q4.png', '第4题图：中国古代数学四大经典图形（杨辉三角、割圆术示意图、赵爽弦图、洛书）');
+  setImg('math9b_lc_ym2_25_q8', 'assets/hd-diagrams/math9b_lc_ym2_25/q8.png', '第8题图：正五边形ABCDE五个顶点传球游戏示意图');
+  setImg('math9b_lc_ym2_25_q9', 'assets/hd-diagrams/math9b_lc_ym2_25/q9.png', '第9题图：Rt△ABC中双尺规作图（射线CK垂直平分GB、直线BP平分外角交AC延长线于D、DF⊥AB于F）');
+  setImg('math9b_lc_ym2_25_q10', 'assets/hd-diagrams/math9b_lc_ym2_25/q10.png', '第10题图：Rt△ABC双动点D、E与中点F（图1）及DE²关于时间t的函数图象（图2）');
+  setImg('math9b_lc_ym2_25_q13', 'assets/hd-diagrams/math9b_lc_ym2_25/q13.png', '第13题图：五边形ABCDE沿虚线FG截去一角得到六边形ABCDGF示意图');
+  setImg('math9b_lc_ym2_25_q14', 'assets/hd-diagrams/math9b_lc_ym2_25/q14.png', '第14题图：公路三驿站A、C、B与甲乙无人机（图1）及距驿站C距离与时间函数图象（图2）');
+  setImg('math9b_lc_ym2_25_q15', 'assets/hd-diagrams/math9b_lc_ym2_25/q15.png', '第15题图：∠B=60°的菱形ABCD沿EF折叠使点B落在AD上点G处示意图');
+  setImg('math9b_lc_ym2_25_q18', 'assets/hd-diagrams/math9b_lc_ym2_25/q18.png', '第18题图：平行四边形ABCD中AF=CE、线段EF上两点M和N（EN=FM）及连线AN、CM');
+  setImg('math9b_lc_ym2_25_q19', 'assets/hd-diagrams/math9b_lc_ym2_25/q19.png', '第19题图：壁挂式空调送风问题示意图（空调AB、墙面BC、竖直线AD、床沿E、飘窗FG）');
+  setImg('math9b_lc_ym2_25_q20', 'assets/hd-diagrams/math9b_lc_ym2_25/q20.png', '第20题图：⊙O直径AB、垂弦CD⊥AB于E及切线CF交AB延长线于F');
+  setImg('math9b_lc_ym2_25_q21', 'assets/hd-diagrams/math9b_lc_ym2_25/q21.png', '第21题图：墨汁污损统计表（图1）、九年级每日运动时间频数分布直方图与扇形统计图');
+  setImg('math9b_lc_ym2_25_q22', 'assets/hd-diagrams/math9b_lc_ym2_25/q22.png', '第22题图：A、B两种哪吒玩偶纯矢量示意图');
+  setImg('math9b_lc_ym2_25_q23', 'assets/hd-diagrams/math9b_lc_ym2_25/q23.png', '第23题图：一次函数与反比例函数交于A、B且交x轴于C（第23题图与备用图）');
+  setImg('math9b_lc_ym2_25_q24', 'assets/hd-diagrams/math9b_lc_ym2_25/q24.png', '第24题图：等腰△ABC旋转AD至AM（∠DAM+∠BAC=180°）的探究图1、图2与图3');
+  setImg('math9b_lc_ym2_25_q25', 'assets/hd-diagrams/math9b_lc_ym2_25/q25.png', '第25题图：抛物线y=-ax²+5ax+2与坐标轴交点A、B、C、对称点D及直线AD交对称轴于E');
+
+  // === #219 2025年4月济南市高新区九年级数学二模真题卷（15幅超清配图） ===
+  setImg('math9b_gx_ym2_25_q2', 'assets/hd-diagrams/math9b_gx_ym2_25/q2.png', '第2题图：牟合方盖（图甲）、纵横双圆柱嵌入正方体模型（图乙）与A、B、C、D四幅视图选项');
+  setImg('math9b_gx_ym2_25_q6', 'assets/hd-diagrams/math9b_gx_ym2_25/q6.png', '第6题图：坡角α斜面上静止物体受力分析图（重力G、支持力F1、摩擦力F2及夹角β）');
+  setImg('math9b_gx_ym2_25_q7', 'assets/hd-diagrams/math9b_gx_ym2_25/q7.png', '第7题图：中国古代四大发明四张卡片（A印刷术、B造纸术、C火药、D指南针）');
+  setImg('math9b_gx_ym2_25_q9', 'assets/hd-diagrams/math9b_gx_ym2_25/q9.png', '第9题图：正方形ABCD对角线BD上点E、线段CE绕C顺时针旋转90°得CF且EF交CD于G');
+  setImg('math9b_gx_ym2_25_q12', 'assets/hd-diagrams/math9b_gx_ym2_25/q12.png', '第12题图：蜜蜂蜂巢正六边形网格（图1）与7个全等正六边形巢房截面图（图2，4格阴影）');
+  setImg('math9b_gx_ym2_25_q13', 'assets/hd-diagrams/math9b_gx_ym2_25/q13.png', '第13题图：甲、乙两种甜玉米10块试验田每公顷产量散点对比图');
+  setImg('math9b_gx_ym2_25_q14', 'assets/hd-diagrams/math9b_gx_ym2_25/q14.png', '第14题图：济南大明湖湖西桥拱桥线稿（图1）与抛物线y=-(1/72)x²坐标系水面AB、CD截面图（图2）');
+  setImg('math9b_gx_ym2_25_q15', 'assets/hd-diagrams/math9b_gx_ym2_25/q15.png', '第15题图：一副常用三角板拼接而成的四边形ABCD与对角线AC示意图');
+  setImg('math9b_gx_ym2_25_q18', 'assets/hd-diagrams/math9b_gx_ym2_25/q18.png', '第18题图：菱形ABCD及边AB、BC上点E、F（BE=BF）与线段DE、DF、EF示意图');
+  setImg('math9b_gx_ym2_25_q19', 'assets/hd-diagrams/math9b_gx_ym2_25/q19.png', '第19题图：高空走钢丝演出场景（图1）、位置C几何示意图（图2）与中点F几何示意图（图3）');
+  setImg('math9b_gx_ym2_25_q20', 'assets/hd-diagrams/math9b_gx_ym2_25/q20.png', '第20题图：⊙O直径AB、弦AD延长线与过点C的切线垂直于E、AC与BD交于F示意图');
+  setImg('math9b_gx_ym2_25_q21', 'assets/hd-diagrams/math9b_gx_ym2_25/q21.png', '第21题图：七、八年级抽取学生竞赛成绩统计表与八年级成绩扇形统计图');
+  setImg('math9b_gx_ym2_25_q23', 'assets/hd-diagrams/math9b_gx_ym2_25/q23.png', '第23题图：《天工开物》桔槔汲水图、杠杆装置示意图与反比例函数平面直角坐标系方格图');
+  setImg('math9b_gx_ym2_25_q24', 'assets/hd-diagrams/math9b_gx_ym2_25/q24.png', '第24题图：抛物线y=ax²+bx+2交坐标轴于A、B、C、直线BC及动点P、D、Q主图与备用图');
+  setImg('math9b_gx_ym2_25_q25', 'assets/hd-diagrams/math9b_gx_ym2_25/q25.png', '第25题图：“垂美四边形”四幅探究图（图1筝形ABCD、图2双正方形BCGE、图3一般垂美四边形、图4动点P、Q与交点O）');
+
+  // === #220 2025年4月济南市高新区九年级数学一模真题卷（13幅超清配图） ===
+  setImg('math9b_gx_ym1_25_q2', 'assets/hd-diagrams/math9b_gx_ym1_25/q2.png', '第2题图：榫卯结构“月壤砖”立体示意图与A、B、C、D四幅视图选项');
+  setImg('math9b_gx_ym1_25_q4', 'assets/hd-diagrams/math9b_gx_ym1_25/q4.png', '第4题图：直线l1、l2被截线l3、l4所截及∠1、∠2、∠3、∠4示意图');
+  setImg('math9b_gx_ym1_25_q8', 'assets/hd-diagrams/math9b_gx_ym1_25/q8.png', '第8题图：正方形四村庄A、B、C、D道路系统四个设计方案示意图');
+  setImg('math9b_gx_ym1_25_q9', 'assets/hd-diagrams/math9b_gx_ym1_25/q9.png', '第9题图：菱形ABCD中E为CD中点且BE⊥CD、连线AE与BE示意图');
+  setImg('math9b_gx_ym1_25_q12', 'assets/hd-diagrams/math9b_gx_ym1_25/q12.png', '第12题图：3×3等大小方格飞镖游戏板阴影区域示意图');
+  setImg('math9b_gx_ym1_25_q13', 'assets/hd-diagrams/math9b_gx_ym1_25/q13.png', '第13题图：以正三角形ABC三顶点为圆心画弧构成的莱洛三角形（弧三角形）');
+  setImg('math9b_gx_ym1_25_q15', 'assets/hd-diagrams/math9b_gx_ym1_25/q15.png', '第15题图：正方形ABCD中EF∥BC交AC、AB于G、F及AG、BE中点M、N连线示意图');
+  setImg('math9b_gx_ym1_25_q18', 'assets/hd-diagrams/math9b_gx_ym1_25/q18.png', '第18题图：平行四边形ABCD延长AB至E、延长CD至F且BE=DF、EF交AC于O示意图');
+  setImg('math9b_gx_ym1_25_q19', 'assets/hd-diagrams/math9b_gx_ym1_25/q19.png', '第19题图：消防云梯车侧面示意图（图1）与云梯OD、液压杆AB几何示意图（图2）');
+  setImg('math9b_gx_ym1_25_q20', 'assets/hd-diagrams/math9b_gx_ym1_25/q20.png', '第20题图：⊙O直径AB、BC中点D在圆上及DE⊥AC切线几何示意图');
+  setImg('math9b_gx_ym1_25_q21', 'assets/hd-diagrams/math9b_gx_ym1_25/q21.png', '第21题图：“工业互联网”主题日学生研学意向条形统计图、扇形统计图与活动日程表');
+  setImg('math9b_gx_ym1_25_q23', 'assets/hd-diagrams/math9b_gx_ym1_25/q23.png', '第23题图：一次函数y=-x+5、反比例函数y=k/x交于B及过B作AB垂线l坐标系示意图');
+  setImg('math9b_gx_ym1_25_q25', 'assets/hd-diagrams/math9b_gx_ym1_25/q25.png', '第25题图：矩形ABCD中点M连EM交CD延长线于F及MG⊥EF三联几何压轴图（图1-图3）');
+
+  // === #221 2025年4月济南市天桥区九年级数学一模真题卷（13幅超清配图） ===
+  setImg('math9b_tq_ym1_25_q2', 'assets/hd-diagrams/math9b_tq_ym1_25/q2.png', '第2题图：雕刻印章材料立体图（从正面看）与A、B、C、D四幅视图选项');
+  setImg('math9b_tq_ym1_25_q4', 'assets/hd-diagrams/math9b_tq_ym1_25/q4.png', '第4题图：平行线a∥b与含30°角的直角三角板ABC（∠BAC=90°、∠1、∠2）示意图');
+  setImg('math9b_tq_ym1_25_q7', 'assets/hd-diagrams/math9b_tq_ym1_25/q7.png', '第7题图：正n边形三条边AB、BC、CD与外部正方形BCEF示意图');
+  setImg('math9b_tq_ym1_25_q9', 'assets/hd-diagrams/math9b_tq_ym1_25/q9.png', '第9题图：新款茶吧机纯矢量示意图与水温y(℃)-通电时间x(min)函数图象');
+  setImg('math9b_tq_ym1_25_q14', 'assets/hd-diagrams/math9b_tq_ym1_25/q14.png', '第14题图：完全打开的120°扇形纸叠扇ABC（点D、E及扇骨扇面）示意图');
+  setImg('math9b_tq_ym1_25_q15', 'assets/hd-diagrams/math9b_tq_ym1_25/q15.png', '第15题图：∠ABC=60°的菱形ABCD折叠△ABP得△AEP及DE中点F与线段CF');
+  setImg('math9b_tq_ym1_25_q18', 'assets/hd-diagrams/math9b_tq_ym1_25/q18.png', '第18题图：矩形ABCD边BC上两点E、F及连线AF、DE示意图');
+  setImg('math9b_tq_ym1_25_q19', 'assets/hd-diagrams/math9b_tq_ym1_25/q19.png', '第19题图：手提电脑支架侧面结构图①、实验研究几何图②与应用研究几何图③');
+  setImg('math9b_tq_ym1_25_q20', 'assets/hd-diagrams/math9b_tq_ym1_25/q20.png', '第20题图：Rt△ABC中以AC上点O为圆心OC为半径的圆与AB相切于点D及弦CD');
+  setImg('math9b_tq_ym1_25_q21', 'assets/hd-diagrams/math9b_tq_ym1_25/q21.png', '第21题图：创意设计比赛成绩频数分布直方图与扇形统计图');
+  setImg('math9b_tq_ym1_25_q23', 'assets/hd-diagrams/math9b_tq_ym1_25/q23.png', '第23题图：弹簧长度y与所挂物体质量x的6次测量数据表');
+  setImg('math9b_tq_ym1_25_q24', 'assets/hd-diagrams/math9b_tq_ym1_25/q24.png', '第24题图：抛物线y=ax²+bx-3平面直角坐标系示意图及备用图');
+  setImg('math9b_tq_ym1_25_q25', 'assets/hd-diagrams/math9b_tq_ym1_25/q25.png', '第25题图：Rt△ABC折叠折痕DE与旋转△DFG综合探究图1、图2及备用图');
+
+  // === #222 2025年5月济南市天桥区九年级数学二模真题卷（15幅超清配图） ===
+  setImg('math9b_tq_ym2_25_q3', 'assets/hd-diagrams/math9b_tq_ym2_25/q3.png', '第3题图：竖直三棱柱立体示意图（含正面箭头）与A、B、C、D四幅视图选项');
+  setImg('math9b_tq_ym2_25_q4', 'assets/hd-diagrams/math9b_tq_ym2_25/q4.png', '第4题图：CPU、GPU、电路走线及同心圆形对称四款芯片图标A、B、C、D');
+  setImg('math9b_tq_ym2_25_q5', 'assets/hd-diagrams/math9b_tq_ym2_25/q5.png', '第5题图：数轴上实数m、0、1、n对应点位置示意图');
+  setImg('math9b_tq_ym2_25_q7', 'assets/hd-diagrams/math9b_tq_ym2_25/q7.png', '第7题图：平行线a∥b与直角三角形BCD（∠DCB=90°）及∠1、∠2示意图');
+  setImg('math9b_tq_ym2_25_q9', 'assets/hd-diagrams/math9b_tq_ym2_25/q9.png', '第9题图：正方形ABCD中点E在AC上及CF⊥ED交对角线BD于点M示意图');
+  setImg('math9b_tq_ym2_25_q13', 'assets/hd-diagrams/math9b_tq_ym2_25/q13.png', '第13题图：正五边形与正六边形磁力片共边拼接及所成∠1示意图');
+  setImg('math9b_tq_ym2_25_q14', 'assets/hd-diagrams/math9b_tq_ym2_25/q14.png', '第14题图：反比例函数y=k/x、射线OA与尺规作角平分线OP交曲线于点C示意图');
+  setImg('math9b_tq_ym2_25_q15', 'assets/hd-diagrams/math9b_tq_ym2_25/q15.png', '第15题图：∠B=60°的菱形ABCD沿MN翻折使B落CD边P处且PN⊥AB示意图');
+  setImg('math9b_tq_ym2_25_q18', 'assets/hd-diagrams/math9b_tq_ym2_25/q18.png', '第18题图：平行四边形ABCD中E、F分别在AD、BC上且EF、BD交于点O示意图');
+  setImg('math9b_tq_ym2_25_q19', 'assets/hd-diagrams/math9b_tq_ym2_25/q19.png', '第19题图：商场一二楼自动扶梯截面（层高8m）及虚线三段改造A-E-F-C示意图');
+  setImg('math9b_tq_ym2_25_q20', 'assets/hd-diagrams/math9b_tq_ym2_25/q20.png', '第20题图：以AD为直径的⊙O与CD相切于D且∠BCD=90°四边形ABCD示意图');
+  setImg('math9b_tq_ym2_25_q21', 'assets/hd-diagrams/math9b_tq_ym2_25/q21.png', '第21题图：甲、乙两校40名学生成绩频数分布统计表与平均数/众数/中位数/方差统计表');
+  setImg('math9b_tq_ym2_25_q23', 'assets/hd-diagrams/math9b_tq_ym2_25/q23.png', '第23题图：一次函数y=2x+4与反比例函数y=m/x交点及铅垂线MN（图1）与顺时针旋转45°（图2）');
+  setImg('math9b_tq_ym2_25_q24', 'assets/hd-diagrams/math9b_tq_ym2_25/q24.png', '第24题图：抛物线型观景台坐标系（图1）、对称支撑柱CD与EF（图2）及限高横杆CE（图3）');
+  setImg('math9b_tq_ym2_25_q25', 'assets/hd-diagrams/math9b_tq_ym2_25/q25.png', '第25题图：角平分线定理（图1）、直角三角形应用（图2）、垂直平分线EF（图3）与面积最值（图4）');
+
+  // === #223 2025年4月济南市章丘区九年级数学一模真题卷（16幅超清配图） ===
+  setImg('math9b_zq_ym1_25_q3', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q3.png', '第3题图：一副三角板叠加摆放（∠BAC=∠EDF=90°，∠B=45°，∠E=60°，BC∥EF，AC与DF交于G）');
+  setImg('math9b_zq_ym1_25_q4', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q4.png', '第4题图：数轴上实数a（-1与0之间）和b（1右侧）的位置示意图');
+  setImg('math9b_zq_ym1_25_q5', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q5.png', '第5题图：四幅民间剪纸图案选项A（蝴蝶）、B（带斜穗灯笼）、C（兔子）、D（八瓣团花雪花）');
+  setImg('math9b_zq_ym1_25_q8', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q8.png', '第8题图：湖边湖堤入口与A、B、C、D四座凉亭通道连接示意图');
+  setImg('math9b_zq_ym1_25_q9', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q9.png', '第9题图：△ABC中作BC垂直平分线EF交BC于O、以A为圆心AC为半径画弧交AB于D、作CD垂直平分线AM交CD于N及线段ON');
+  setImg('math9b_zq_ym1_25_q12', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q12.png', '第12题图：4×4正方形网格及顺次连接四边中点的阴影菱形示意图');
+  setImg('math9b_zq_ym1_25_q13', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q13.png', '第13题图：直角扇形AOB中点D、O关于直线BC对称的阴影弓形与三角形区域示意图');
+  setImg('math9b_zq_ym1_25_q14', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q14.png', '第14题图：甲（分段变速折线）与乙（匀速直线）离A地距离s与时间t的函数关系图象');
+  setImg('math9b_zq_ym1_25_q15', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q15.png', '第15题图：矩形ABCD沿折痕MN折叠使点B落在CD边F处得到四边形EFNM及连线DE示意图');
+  setImg('math9b_zq_ym1_25_q18', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q18.png', '第18题图：平行四边形ABCD对角线AC延长线上两点E、F（AE=CF）及线段DF、BE示意图');
+  setImg('math9b_zq_ym1_25_q19', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q19.png', '第19题图：公交车站台外观示意图（图1）与矩形站牌ABCD、顶棚AE及底座CF截面几何图（图2）');
+  setImg('math9b_zq_ym1_25_q20', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q20.png', '第20题图：⊙O直径AB、弦AC与CD、垂线CE⊥DB及直线CF交AB延长线于F示意图');
+  setImg('math9b_zq_ym1_25_q21', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q21.png', '第21题图：“AI知识竞赛”样本成绩不完整频数分布直方图（50～100分五段）');
+  setImg('math9b_zq_ym1_25_q23', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q23.png', '第23题图：10×10网格坐标系中y=-x+10与y=12/x图象（图1）及作图用空白网格坐标系（图2）');
+  setImg('math9b_zq_ym1_25_q24', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q24.png', '第24题图：抛物线y=ax²-2x+c与x轴交于A、B、y轴交于C及动点E（图1）、顶点D与第二象限点P（图2）');
+  setImg('math9b_zq_ym1_25_q25', 'assets/hd-diagrams/math9b_zq_ym1_25/math9b_zq_ym1_25_q25.png', '第25题图：相似三角形手拉手旋转探究图1至图6（含直角中点旋转与等腰△ABC瓜豆定比最值）');
+
+  // === #224 2025年5月济南市章丘区九年级数学二模真题卷（16幅超清配图） ===
+  setImg('math9b_zq_ym2_25_q2', 'assets/hd-diagrams/math9b_zq_ym2_25/q2.png', 'math9b_zq_ym2_25_q2');
+  setImg('math9b_zq_ym2_25_q4', 'assets/hd-diagrams/math9b_zq_ym2_25/q4.png', 'math9b_zq_ym2_25_q4');
+  setImg('math9b_zq_ym2_25_q5', 'assets/hd-diagrams/math9b_zq_ym2_25/q5.png', 'math9b_zq_ym2_25_q5');
+  setImg('math9b_zq_ym2_25_q9', 'assets/hd-diagrams/math9b_zq_ym2_25/q9.png', 'math9b_zq_ym2_25_q9');
+  setImg('math9b_zq_ym2_25_q12', 'assets/hd-diagrams/math9b_zq_ym2_25/q12.png', 'math9b_zq_ym2_25_q12');
+  setImg('math9b_zq_ym2_25_q13', 'assets/hd-diagrams/math9b_zq_ym2_25/q13.png', 'math9b_zq_ym2_25_q13');
+  setImg('math9b_zq_ym2_25_q14', 'assets/hd-diagrams/math9b_zq_ym2_25/q14.png', 'math9b_zq_ym2_25_q14');
+  setImg('math9b_zq_ym2_25_q15', 'assets/hd-diagrams/math9b_zq_ym2_25/q15.png', 'math9b_zq_ym2_25_q15');
+  setImg('math9b_zq_ym2_25_q18', 'assets/hd-diagrams/math9b_zq_ym2_25/q18.png', 'math9b_zq_ym2_25_q18');
+  setImg('math9b_zq_ym2_25_q19', 'assets/hd-diagrams/math9b_zq_ym2_25/q19.png', 'math9b_zq_ym2_25_q19');
+  setImg('math9b_zq_ym2_25_q20', 'assets/hd-diagrams/math9b_zq_ym2_25/q20.png', 'math9b_zq_ym2_25_q20');
+  setImg('math9b_zq_ym2_25_q21', 'assets/hd-diagrams/math9b_zq_ym2_25/q21.png', 'math9b_zq_ym2_25_q21');
+  setImg('math9b_zq_ym2_25_q22', 'assets/hd-diagrams/math9b_zq_ym2_25/q22.png', 'math9b_zq_ym2_25_q22');
+  setImg('math9b_zq_ym2_25_q23', 'assets/hd-diagrams/math9b_zq_ym2_25/q23.png', 'math9b_zq_ym2_25_q23');
+  setImg('math9b_zq_ym2_25_q24', 'assets/hd-diagrams/math9b_zq_ym2_25/q24.png', 'math9b_zq_ym2_25_q24');
+  setImg('math9b_zq_ym2_25_q25', 'assets/hd-diagrams/math9b_zq_ym2_25/q25.png', 'math9b_zq_ym2_25_q25');
+
+  // === #225 2025年11月济南市章丘区九年级（上）期中数学真题卷（20幅超清配图） ===
+  setImg('math9a_zq_mid_25_q1', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q1.png', '第1题图：五块小正方体组合立体图形及A、B、C、D四幅视图选项');
+  setImg('math9a_zq_mid_25_q2', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q2.png', '第2题图：△ABC中点D在边AB上及线段CD示意图');
+  setImg('math9a_zq_mid_25_q4', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q4.png', '第4题图：利用相似三角形估算河宽（AB⊥BC、CD⊥BC、A-E-D共线）示意图');
+  setImg('math9a_zq_mid_25_q6', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q6.png', '第6题图：△ADE中BC∥DE且AB/DB=3/2示意图');
+  setImg('math9a_zq_mid_25_q8', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q8.png', '第8题图：一次函数y=kx-k与反比例函数y=k/x同坐标系A、B、C、D四幅选项图');
+  setImg('math9a_zq_mid_25_q9', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q9.png', '第9题图：△ABC中尺规作∠ACH=∠B交AB中点H的弧线作图示意图');
+  setImg('math9a_zq_mid_25_q10', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q10.png', '第10题图：正方形ABCD外延H点（BH=BD）连DH交AC、BC于E、F及BE示意图');
+  setImg('math9a_zq_mid_25_q12', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q12.png', '第12题图：菱形ABCD对角线AC、BD及垂线AE⊥BC示意图');
+  setImg('math9a_zq_mid_25_q13', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q13.png', '第13题图：盆景与黄金分割线段A-B-C（AB>BC）示意图');
+  setImg('math9a_zq_mid_25_q14', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q14.png', '第14题图：小孔成像原理示意图（物距45cm、暗盒深20cm、物体AB与倒像CD）');
+  setImg('math9a_zq_mid_25_q15', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q15.png', '第15题图：坐标系中正方形OABC与反比例函数y=k/x交于D、E及△ODE示意图');
+  setImg('math9a_zq_mid_25_q17', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q17.png', '第17题图：菱形ABCD中E在AB上、F在BC上（AE=CF）及线段AF、CE示意图');
+  setImg('math9a_zq_mid_25_q18', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q18.png', '第18题图：地面直立两根立柱AB（影长BC）与DE平行投影示意图');
+  setImg('math9a_zq_mid_25_q19', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q19.png', '第19题图：四周镶等宽花边矩形地毯图案（图①）及中央6×3矩形示意图（图②）');
+  setImg('math9a_zq_mid_25_q20', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q20.png', '第20题图：方格坐标系中位似图形△OAB与△O₁A₁B₁网格图');
+  setImg('math9a_zq_mid_25_q21', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q21.png', '第21题图：AB∥CD且AC与BD交于E及线段BC示意图');
+  setImg('math9a_zq_mid_25_q22', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q22.png', '第22题图：教室消毒效果y（效力）随时间x（分钟）三段变化函数图象');
+  setImg('math9a_zq_mid_25_q23', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q23.png', '第23题图：学生放学回家方式不完整条形统计图（A至E）与扇形统计图（B占30%）');
+  setImg('math9a_zq_mid_25_q24', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q24.png', '第24题图：反比例与一次函数交于A、B、C（图1）及AE绕A顺时针旋转90°至AF（图2）');
+  setImg('math9a_zq_mid_25_q25', 'assets/hd-diagrams/math9a_zq_mid_25/math9a_zq_mid_25_q25.png', '第25题图：双正方形手拉手全等（图1）、相似（图2）及双45°平行四边形相似探究（图3）');
+
+  // === #226 2026年4月济南市章丘区九年级物理一模真题卷（24幅超清配图） ===
+  setImg('phy9b_zq_ym1_26_q4', 'assets/hd-diagrams/phy9b_zq_ym1_26/q4.png', '第4题图：金陵金箔羽毛摩擦起电吸取金箔三步过程示意图（甲、乙、丙）');
+  setImg('phy9b_zq_ym1_26_q7', 'assets/hd-diagrams/phy9b_zq_ym1_26/q7.png', '第7题图：中国古代光学智慧四实例（甲圭表日影、乙阳燧取火、丙悬镜见四邻、丁背日喷水成虹霓）');
+  setImg('phy9b_zq_ym1_26_q8', 'assets/hd-diagrams/phy9b_zq_ym1_26/q8.png', '第8题图：物理课本四幅经典插图（甲试电笔、乙干路电流表实物图、丙支路开关实物图、丁交流发电机原理图）');
+  setImg('phy9b_zq_ym1_26_q9', 'assets/hd-diagrams/phy9b_zq_ym1_26/q9.png', '第9题图：吸盘式挂衣钩吸附在平滑墙面上的实景图');
+  setImg('phy9b_zq_ym1_26_q10', 'assets/hd-diagrams/phy9b_zq_ym1_26/q10.png', '第10题图：“隔板移物”双蹄形磁体悬吊导体棒闭合回路装置（图甲）与通电导体在磁场中受力实验装置（图乙）');
+  setImg('phy9b_zq_ym1_26_q11', 'assets/hd-diagrams/phy9b_zq_ym1_26/q11.png', '第11题图：手机摄像头扫描共享单车二维码及街头共享单车实景图');
+  setImg('phy9b_zq_ym1_26_q12', 'assets/hd-diagrams/phy9b_zq_ym1_26/q12.png', '第12题图：中国现代科技四联实景图（甲神舟十六号发射、乙人造地球卫星、丙鲲龙AG600入水、丁奋斗者号潜水器）');
+  setImg('phy9b_zq_ym1_26_q13', 'assets/hd-diagrams/phy9b_zq_ym1_26/q13.png', '第13题图：力学与压强浮力四情景（甲下宽上窄水坝、乙蓄水槽与A/B/C三竖管、丙托里拆利76cm水银柱实验、丁热气球）');
+  setImg('phy9b_zq_ym1_26_q14', 'assets/hd-diagrams/phy9b_zq_ym1_26/q14.png', '第14题图：公路检查站“地磅”工作原理图（双弹簧称重台板、竖直变阻器R与接线柱1/2/3、保护电阻R₀及显示器电路）');
+  setImg('phy9b_zq_ym1_26_q15', 'assets/hd-diagrams/phy9b_zq_ym1_26/q15.png', '第15题图：“嫦娥五号”返回器“打水漂”返回着陆轨迹简化示意图（含地球、大气层虚线边界及A、B、C、D四点）');
+  setImg('phy9b_zq_ym1_26_q16', 'assets/hd-diagrams/phy9b_zq_ym1_26/q16.png', '第16题图：夜景水平桥面浅水区路灯A与深水区路灯B在水面形成倒影的实景图');
+  setImg('phy9b_zq_ym1_26_q17', 'assets/hd-diagrams/phy9b_zq_ym1_26/q17.png', '第17题图：智能扫地机器人灰尘光敏传感器电磁继电器控制电路与工作电路原理图（含触点A/B/C、电动机、指示灯与光敏电阻R）');
+  setImg('phy9b_zq_ym1_26_q18', 'assets/hd-diagrams/phy9b_zq_ym1_26/q18.png', '第18题图：城市超级充换电服务中心电动汽车充放电桩实景图');
+  setImg('phy9b_zq_ym1_26_q19', 'assets/hd-diagrams/phy9b_zq_ym1_26/q19.png', '第19题图：《天工开物》捣谷用脚踏舂实物模型（图甲）与以O为支点、脚踩动力F₁、碓头阻力F₂杠杆示意图（图乙）');
+  setImg('phy9b_zq_ym1_26_q20', 'assets/hd-diagrams/phy9b_zq_ym1_26/q20.png', '第20题图：滑块沿斜面下滑情景与重心黑点作图题图');
+  setImg('phy9b_zq_ym1_26_q20_ans', 'assets/hd-diagrams/phy9b_zq_ym1_26/q20_ans.png', '第20题官方参考作图：滑块沿斜面下滑受力示意图（竖直向下重力G、垂直斜面向上支持力F、沿斜面向上摩擦力f）');
+  setImg('phy9b_zq_ym1_26_q21_ans', 'assets/hd-diagrams/phy9b_zq_ym1_26/q21_ans.png', '第21题官方参考作图：地铁自助售票机电路设计图（S₁与S₂并联后串电动机M，再与S₃串联灯泡支路并联，所有分支交叉点标实心黑点）');
+  setImg('phy9b_zq_ym1_26_q22', 'assets/hd-diagrams/phy9b_zq_ym1_26/q22.png', '第22题图：世界最大“升船电梯”——三峡升船机游轮驶入承船厢运行实景图');
+  setImg('phy9b_zq_ym1_26_q23', 'assets/hd-diagrams/phy9b_zq_ym1_26/q23.png', '第23题图：宇树Unitree G1人形机器人实景图');
+  setImg('phy9b_zq_ym1_26_q24', 'assets/hd-diagrams/phy9b_zq_ym1_26/q24.png', '第24题图：车载电热水杯双挡简化电路图（12V电源、干路开关S₁、加热电阻R₁与R₂串联、开关S₂并联在R₂两端）');
+  setImg('phy9b_zq_ym1_26_q25', 'assets/hd-diagrams/phy9b_zq_ym1_26/q25.png', '第25题图：“探究凸透镜成像规律”三联实验图（甲测焦距f=10.0cm、乙光具座10cm/25cm/55cm、丙眼镜矫正成像）');
+  setImg('phy9b_zq_ym1_26_q26', 'assets/hd-diagrams/phy9b_zq_ym1_26/q26.png', '第26题图：小杆秤与杠杆平衡条件探究四联图（图甲杆秤A/B/C/E/D、图乙垫块M水平静止、图丙挂钩码倾斜、图丁铅笔芯三连图）');
+  setImg('phy9b_zq_ym1_26_q27', 'assets/hd-diagrams/phy9b_zq_ym1_26/q27.png', '第27题图：“探究电流与电阻的关系”三联图（甲待补线实物图、乙I–R反比例曲线及阴影面积3V图像、丙无电压表测R滑动电路图）');
+  setImg('phy9b_zq_ym1_26_q27_ans', 'assets/hd-diagrams/phy9b_zq_ym1_26/q27_ans.png', '第27(1)题参考连线答案图：将定值电阻R右接线柱平滑不交叉连至滑动变阻器右下接线柱');
+
+  // === #227 2026年5月济南市章丘区九年级物理二模真题卷（36幅超清配图） ===
+  setImg('phy9b_zq_ym2_26_q1', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q1.png', '第1题图：巴黎奥运会女子双人10m跳水同步动作实景图');
+  setImg('phy9b_zq_ym2_26_q2', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q2.png', '第2题图：祝融号火星车集热窗A与集热窗B位置示意图');
+  setImg('phy9b_zq_ym2_26_q3', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q3.png', '第3题图：手机防窥膜PE保护膜与超细百叶窗立体结构图（甲）及可视范围光路图（乙）');
+  setImg('phy9b_zq_ym2_26_q3_a', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q3_a.png', '第3题选项A图：水面形成倒影');
+  setImg('phy9b_zq_ym2_26_q3_b', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q3_b.png', '第3题选项B图：雨后空中彩虹');
+  setImg('phy9b_zq_ym2_26_q3_c', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q3_c.png', '第3题选项C图：墨子小孔成像示意');
+  setImg('phy9b_zq_ym2_26_q3_d', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q3_d.png', '第3题选项D图：筷子在水中折断现象');
+  setImg('phy9b_zq_ym2_26_q4_a', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q4_a.png', '第4题选项A图：钢丝钳');
+  setImg('phy9b_zq_ym2_26_q4_b', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q4_b.png', '第4题选项B图：食品夹');
+  setImg('phy9b_zq_ym2_26_q4_c', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q4_c.png', '第4题选项C图：钓鱼竿');
+  setImg('phy9b_zq_ym2_26_q4_d', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q4_d.png', '第4题选项D图：筷子');
+  setImg('phy9b_zq_ym2_26_q5', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q5.png', '第5题图：牧童静止骑在黄牛背上示意图');
+  setImg('phy9b_zq_ym2_26_q6', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q6.png', '第6题图：左右两容器斜管带阀门K且同种液体液面相平示意图');
+  setImg('phy9b_zq_ym2_26_q7', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q7.png', '第7题图：跳台滑雪赛道与运动员运动轨迹A-B-C-D及着陆坡示意图');
+  setImg('phy9b_zq_ym2_26_q8', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q8.png', '第8题图：灯泡与滑动变阻器P并联及电流表A1、A2实物电路图');
+  setImg('phy9b_zq_ym2_26_q9', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q9.png', '第9题图：拉弓射箭（甲）、短道速滑转弯（乙）、注射器压水（丙）与限时跳绳（丁）四联图');
+  setImg('phy9b_zq_ym2_26_q10', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q10.png', '第10题图：中国空间站太阳能帆板（甲）、鹊桥二号与嫦娥六号（乙）、CR450动车组（丙）与龙芯3A6000芯片（丁）');
+  setImg('phy9b_zq_ym2_26_q11', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q11.png', '第11题图：朝露（甲）、梅花（乙）、爆竹（丙）与司南（丁）古诗文物理四联图');
+  setImg('phy9b_zq_ym2_26_q12', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q12.png', '第12题图：《天工开物》舂米工具、试弓定力、六桨客船与筒车引水四联图');
+  setImg('phy9b_zq_ym2_26_q13', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q13.png', '第13题图：奥斯特实验（甲）、单瓶煤油电热丝串联变阻器实验（乙）、玻璃棒吸纸屑（丙）与地磁场磁感线（丁）');
+  setImg('phy9b_zq_ym2_26_q14', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q14.png', '第14题图：长征火箭升空与北斗全球导航卫星星座示意图');
+  setImg('phy9b_zq_ym2_26_q15', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q15.png', '第15题图：汽车尾气CO排放量检测电磁继电器简化电路（弹簧、衔铁、电磁铁、R1气敏电阻、R2与报警装置）');
+  setImg('phy9b_zq_ym2_26_q16', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q16.png', '第16题图：中医刮痧（甲）与拔火罐（乙）实景双联图');
+  setImg('phy9b_zq_ym2_26_q17', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q17.png', '第17题图：济南南部渗漏带与趵突泉连通器地质剖面及磁悬浮泉标文创示意图');
+  setImg('phy9b_zq_ym2_26_q18', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q18.png', '第18题图：光敏电阻R1与电磁继电器智能照明灯电路（220V、A点、灯泡L、R0、R1、S）');
+  setImg('phy9b_zq_ym2_26_q19', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q19.png', '第19题图：吊车吊臂绕O点由垂直圆弧状伸缩撑杆顶起货物示意图');
+  setImg('phy9b_zq_ym2_26_q20', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q20.png', '第20题图：小车载木箱A向左做匀速直线运动示意图');
+  setImg('phy9b_zq_ym2_26_q20_ans', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q20_ans.png', '第20题官方参考作图：木箱A重心处等长竖直向上支持力F支与竖直向下重力G受力示意图');
+  setImg('phy9b_zq_ym2_26_q21_ans', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q21_ans.png', '第21题官方参考作图：干路开关S1与电源串联控制杀菌灯L、电动机M与(S2串联电阻R)三支路并联电路图');
+  setImg('phy9b_zq_ym2_26_q22', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q22.png', '第22题图：水塔与五层楼自来水管连通器高度h1、h2、h3标注示意图');
+  setImg('phy9b_zq_ym2_26_q23', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q23.png', '第23题图：我国航空母舰山东舰航行实景照片');
+  setImg('phy9b_zq_ym2_26_q24', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q24.png', '第24题图：简易体重检测核心电路（甲）及压敏电阻RV与压力F的9×9网格关系曲线（乙）');
+  setImg('phy9b_zq_ym2_26_q25', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q25.png', '第25题图：渤海水与黄河水交汇（甲）、托盘天平82.4g（乙）、量筒40mL（丙）与U形管双探头测密度（丁）');
+  setImg('phy9b_zq_ym2_26_q26', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q26.png', '第26题图：水沸腾装置/99℃温度计/气泡a、b/海波水浴图1、海波与水升温曲线图2及双试管沸腾A、B、C图3');
+  setImg('phy9b_zq_ym2_26_q27', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q27.png', '第27题图：伏安法测电阻实物错接电路（甲）、0.12A电流表表盘（乙）及单表测Rx阻值拓展四电路A、B、C、D');
+  setImg('phy9b_zq_ym2_26_q27_ans', 'assets/hd-diagrams/phy9b_zq_ym2_26/phy9b_zq_ym2_26_q27_ans.png', '第27(1)题官方参考改错连线图：电流表负接线柱至R右端导线打红×，改接至R左接线柱');
+
+  // === #228 2026年1月济南市章丘区八年级（上）期末物理真题卷（27幅超清配图） ===
+  setImg('phy8a_zq_fin_26_q1', 'assets/hd-diagrams/phy8a_zq_fin_26/q1.png', '第1题图：嫦娥六号上升器携带月球样品自月球背面起飞实景图（标注“上升器”）');
+  setImg('phy8a_zq_fin_26_q2', 'assets/hd-diagrams/phy8a_zq_fin_26/q2.png', '第2题图：常见智能手机外观实景图');
+  setImg('phy8a_zq_fin_26_q3', 'assets/hd-diagrams/phy8a_zq_fin_26/q3.png', '第3题图：非物质文化遗产皮影戏屏幕人物光影表演实景图');
+  setImg('phy8a_zq_fin_26_q4_a', 'assets/hd-diagrams/phy8a_zq_fin_26/q4_a.png', '第4题图A：光从空气中树木斜射入水中，折射光线向法线偏折进入潜水员眼睛（正确光路）');
+  setImg('phy8a_zq_fin_26_q4_b', 'assets/hd-diagrams/phy8a_zq_fin_26/q4_b.png', '第4题图B：光在水面反射回空气进入空气中眼睛的光路图');
+  setImg('phy8a_zq_fin_26_q4_c', 'assets/hd-diagrams/phy8a_zq_fin_26/q4_c.png', '第4题图C：光线传播方向画反（从水中眼睛射向岸上树木）的光路图');
+  setImg('phy8a_zq_fin_26_q4_d', 'assets/hd-diagrams/phy8a_zq_fin_26/q4_d.png', '第4题图D：光从空气斜射入水中时折射光线远离法线偏折的光路图');
+  setImg('phy8a_zq_fin_26_q6_a', 'assets/hd-diagrams/phy8a_zq_fin_26/q6_a.png', '第6题图A：s-t图像（兔子后出发但途中追上并先到达终点）');
+  setImg('phy8a_zq_fin_26_q6_b', 'assets/hd-diagrams/phy8a_zq_fin_26/q6_b.png', '第6题图B：s-t图像（乌龟先出发并先到达终点，兔子后出发速度更快但仍后到终点，符合题意）');
+  setImg('phy8a_zq_fin_26_q6_c', 'assets/hd-diagrams/phy8a_zq_fin_26/q6_c.png', '第6题图C：s-t图像（同时出发乌龟有路程领先，但兔子反超先到终点）');
+  setImg('phy8a_zq_fin_26_q6_d', 'assets/hd-diagrams/phy8a_zq_fin_26/q6_d.png', '第6题图D：s-t图像（同时出发乌龟有路程领先，二者同时到达终点）');
+  setImg('phy8a_zq_fin_26_q7', 'assets/hd-diagrams/phy8a_zq_fin_26/q7.png', '第7题图：“AI科技化妆镜”实物及摄像头、显示屏位置标注示意图');
+  setImg('phy8a_zq_fin_26_q9', 'assets/hd-diagrams/phy8a_zq_fin_26/q9.png', '第9题图：《梦溪笔谈》中鸢的影子（图-1）、小孔成像（图-2）与水面镜面反射倒影（图-3）三联光路示意图');
+  setImg('phy8a_zq_fin_26_q10', 'assets/hd-diagrams/phy8a_zq_fin_26/q10.png', '第10题图：平直轨道上匀速行驶的小火车从顶部小孔竖直向上弹出小球实验实景图');
+  setImg('phy8a_zq_fin_26_q13', 'assets/hd-diagrams/phy8a_zq_fin_26/q13.png', '第13题图：课间15分钟校园体育活动四联图（甲：跳绳、乙：打乒乓球、丙：排球练习、丁：跳远）');
+  setImg('phy8a_zq_fin_26_q14', 'assets/hd-diagrams/phy8a_zq_fin_26/q14.png', '第14题图：方格坐标系中过原点的正比例直线图像');
+  setImg('phy8a_zq_fin_26_q15', 'assets/hd-diagrams/phy8a_zq_fin_26/q15.png', '第15题图：水平地面物块受水平推力F示意图（图甲）及推力F-t图像与速度v-t图像（图乙）');
+  setImg('phy8a_zq_fin_26_q18', 'assets/hd-diagrams/phy8a_zq_fin_26/q18.png', '第18题图：喷水池底射灯无水时在池壁S点成光斑及水位a、b虚线位置示意图');
+  setImg('phy8a_zq_fin_26_q19', 'assets/hd-diagrams/phy8a_zq_fin_26/q19.png', '第19题图：用手握住竖直玻璃瓶保持静止的受力示意图');
+  setImg('phy8a_zq_fin_26_q20', 'assets/hd-diagrams/phy8a_zq_fin_26/q20.png', '第20题图：“猴子捞月”寓言图甲与井口水面、猴子眼睛、月亮M作图底图乙');
+  setImg('phy8a_zq_fin_26_q20_ans', 'assets/hd-diagrams/phy8a_zq_fin_26/q20_ans.png', '第20题官方参考作图：作出月亮像M\'（垂直等距虚线）、反射点O及入射光线M→O与反射光线O→眼睛');
+  setImg('phy8a_zq_fin_26_q21', 'assets/hd-diagrams/phy8a_zq_fin_26/q21.png', '第21题图：物体A随水平传送带向右匀速运动示意图');
+  setImg('phy8a_zq_fin_26_q21_ans', 'assets/hd-diagrams/phy8a_zq_fin_26/q21_ans.png', '第21题官方参考作图：物体A重心竖直向上支持力F与竖直向下重力G等长受力示意图（无摩擦力）');
+  setImg('phy8a_zq_fin_26_q22', 'assets/hd-diagrams/phy8a_zq_fin_26/q22.png', '第22题图：我国“奋斗者”号载人潜水器实景图');
+  setImg('phy8a_zq_fin_26_q24', 'assets/hd-diagrams/phy8a_zq_fin_26/q24.png', '第24题图：探究平面镜成像装置立体方格图甲（蜡烛A/B/C、玻璃板及a/b/c/d）与玻璃板旋转45°俯视方格图乙（a/b/e/f）');
+  setImg('phy8a_zq_fin_26_q25', 'assets/hd-diagrams/phy8a_zq_fin_26/q25.png', '第25题图：测紫砂壶密度实验全图——图(a)紫砂壶甲、右偏指针分度盘乙、40g砝码与3.4g游码丙；图(b)标记补水法三步骤与26mL剩余水量筒放大图');
+  setImg('phy8a_zq_fin_26_q26', 'assets/hd-diagrams/phy8a_zq_fin_26/q26.png', '第26题图：斜面小车探究阻力对运动影响实验装置图与运输机空投三物资空中排列图1（A/B/C）及落地位置图2（A/B/C）');
+
+  // === #229 2026年11月济南市章丘区八年级（上）期中物理真题卷（30幅超清配图） ===
+  setImg('phy8a_zq_mid_26_q3', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q3.png', '第3题图：超声导盲手杖发射超声波探测5m内障碍物与回波原理示意图');
+  setImg('phy8a_zq_mid_26_q4', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q4.png', '第4题图：中国非物质文化遗产古琴（桐木琴体与七根丝弦）演奏示意图');
+  setImg('phy8a_zq_mid_26_q5', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q5.png', '第5题图：机场航站楼落地光滑玻璃与乘客及镜中成像示意图');
+  setImg('phy8a_zq_mid_26_q6_a', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q6_a.png', '第6题选项A：平行光经凸透镜折射后会聚于右侧焦点F光路图');
+  setImg('phy8a_zq_mid_26_q6_b', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q6_b.png', '第6题选项B：光线过左侧焦点F经凸透镜后继续发散光路图');
+  setImg('phy8a_zq_mid_26_q6_c', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q6_c.png', '第6题选项C：光线自左侧焦点F射向凹透镜后平行射出光路图');
+  setImg('phy8a_zq_mid_26_q6_d', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q6_d.png', '第6题选项D：平行光经凹透镜后会聚于右侧焦点F光路图');
+  setImg('phy8a_zq_mid_26_q7', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q7.png', '第7题图：焦距10cm凸透镜作放大镜观察书上“PHYSICS”文字成正立放大“YS”像示意图');
+  setImg('phy8a_zq_mid_26_q8', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q8.png', '第8题图：近视眼与远视眼成像及凹/凸透镜矫正四幅眼球光路图（甲、乙、丙、丁）');
+  setImg('phy8a_zq_mid_26_q9', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q9.png', '第9题图：甲（6球5等距间隔）与乙（4球3递减间隔）网球从a到b运动频闪照片示意图');
+  setImg('phy8a_zq_mid_26_q10', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q10.png', '第10题图：水平入射光线l₁经光学器件偏折为斜向右上出射光线l₂示意图');
+  setImg('phy8a_zq_mid_26_q13_a', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q13_a.png', '第13题选项A：蜡烛经小孔在半透明光屏上成倒立实像示意图');
+  setImg('phy8a_zq_mid_26_q13_b', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q13_b.png', '第13题选项B：平行光射向粗糙凹凸表面向各方向反射示意图');
+  setImg('phy8a_zq_mid_26_q13_c', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q13_c.png', '第13题选项C：小明与小猫隔墙通过上方平面镜互相看见对方的光路可逆示意图');
+  setImg('phy8a_zq_mid_26_q13_d', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q13_d.png', '第13题选项D：白光经玻璃三棱镜色散在白屏上形成彩色光带示意图');
+  setImg('phy8a_zq_mid_26_q14', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q14.png', '第14题图：甲、乙二人平直公路运动的s-t图像（交点(10s,10m)，甲5s出发、乙0s从20m出发）');
+  setImg('phy8a_zq_mid_26_q16', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q16.png', '第16题图：甲图刻度尺测木块长度（5.00cm至9.58cm）与乙图机械停表双放大读数（5分7.5秒=307.5s）');
+  setImg('phy8a_zq_mid_26_q17', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q17.png', '第17题图：明水古城电子噪声监测仪显示屏显示53.9 dB示意图');
+  setImg('phy8a_zq_mid_26_q18', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q18.png', '第18题图：光在空气与玻璃界面MN、法线PQ交点O发生反射折射（∠COM=∠AON=∠BOQ=30°）');
+  setImg('phy8a_zq_mid_26_q19', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q19.png', '第19题图：检查视力时左侧平面镜、右侧发光视力表（间距2.9m）与面向左坐的小红位置示意图');
+  setImg('phy8a_zq_mid_26_q20', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q20.png', '第20题图：站在倾斜放置平面镜前的顾客AB示意图');
+  setImg('phy8a_zq_mid_26_q20_ans', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q20_ans.png', '第20题参考作图：延长镜面作双垂线标直角符号并画出倾斜平面镜中对称虚像虚线箭头A\'B\'');
+  setImg('phy8a_zq_mid_26_q21', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q21.png', '第21题图：凸透镜（F、O、F）及已知过光心入射光线a（左下）与平行射出折射光线b（向左）');
+  setImg('phy8a_zq_mid_26_q21_ans', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q21_ans.png', '第21题参考作图：光线a直穿光心O向左下射出折射光线，光线b由右上方过右焦点F射向透镜的入射光线');
+  setImg('phy8a_zq_mid_26_q22', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q22.png', '第22题图：路段区间测速交通标识牌（限速100km/h、前方进入区间测速、长度8km）');
+  setImg('phy8a_zq_mid_26_q23', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q23.png', '第23题图：城市巡警电动巡逻车矢量示意图');
+  setImg('phy8a_zq_mid_26_q24', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q24.png', '第24题图：观光汽车匀速朝山谷隧道入口行驶（鸣笛位置→听到回声位置，方向向左v）示意图');
+  setImg('phy8a_zq_mid_26_q25', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q25.png', '第25题图：“水瓶琴”8只相同玻璃瓶从左到右装水量依次增多示意图');
+  setImg('phy8a_zq_mid_26_q26', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q26.png', '第26题图：甲图探究平面镜成像特点玻璃板与蜡烛A/B装置；乙图宠物狗照镜子沿MN截半平移示意图');
+  setImg('phy8a_zq_mid_26_q27', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q27.png', '第27题图：图1（太空水球与放大镜看字）及图2（甲测焦距50→60cm、乙光具座蜡烛20cm/透镜50cm/光屏65cm）');
+})();

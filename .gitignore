@@ -1,0 +1,5 @@
+﻿# Local temporary working scratch folder (not part of the site or backups)
+scratch/
+.DS_Store
+Thumbs.db
+*.tmp

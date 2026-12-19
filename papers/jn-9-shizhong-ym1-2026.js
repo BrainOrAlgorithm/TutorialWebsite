@@ -338,7 +338,7 @@ window.JINAN_PAPERS.push({
           answer: "B",
           score: 2,
           knowledgePoint: "七选五 · 语境照应（online ↔ social media）",
-          analysis: "前句讲金句走红，后句写“You can easily find people sharing it on social media...”（在社交媒体上随处可见分享），B 项“这句话在网络上迅速走红”完美总领后文社交媒体案例。官方答案：B。",
+          analysis: "后句写“You can easily find people sharing it on social media...”（在社交媒体上随处可见分享），B 项“这句话在网络上迅速走红”完美总领后文社交媒体案例。官方答案：B。",
           handout: { core: "spread rapidly online ↔ sharing it on social media。", trap: "无。", vocab: ["gain popularity 广受欢迎", "social media 社交媒体"] }
         },
         {

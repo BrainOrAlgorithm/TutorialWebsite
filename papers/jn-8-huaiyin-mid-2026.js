@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   tags: ["2026.11", "槐荫区", "八上期中", "泰山机器狗", "全彩配图", "名师精讲"],
-  sourceNote: "原卷《2026~2027学年第一学期期中质量检测八年级英语（2026.11）》（槐荫区）满分150分（含听力30分）；本在线版完整收录笔试全部120分真题，盲盒旅行篇章结构图与5幅情景运用原图（黄山迎客松、挂照片、喜马拉雅山脉、格子围巾、双胞胎身高对比）均1:1全彩护眼精绘还原。",
+  sourceNote: "原卷《2026~2027学年第一学期期中质量检测八年级英语（2026.11）》（槐荫区）满分150分（含听力30分）；本在线版完整收录笔试全部120分真题，盲盒旅行篇章结构图与5幅情景运用原图（一家三口游长城、挂照片、喜马拉雅山脉、格子围巾、双胞胎 Peter/Jack 唱歌对比）均1:1高清精准还原。",
   sections: [
     {
       id: "sec-read-a",
@@ -645,14 +645,14 @@ window.JINAN_PAPERS.push({
             { key: "C", text: "How can we protect these animals?" },
             { key: "D", text: "Do we need to protect animals?" }
           ],
-          answer: "D",
+          answer: "B",
           score: 1,
-          knowledgePoint: "交际用语 · 助动词与语义双重匹配",
-          analysis: "下句答“Yes, I do... We must try our best to protect them.”，Do 开头的一般疑问句且紧扣保护动物，故选 D。",
+          knowledgePoint: "交际用语 · 助动词人称呼应（Do you → Yes, I do）",
+          analysis: "下句答“Yes, I do... We must try our best to protect them.”，答语主语为 I（Yes, I do），反推问句主语必须是 you（Do you...?）而非 we（若问 Do we...? 则应答 Yes, we do.）。且后文紧接着给出保护建议，故 100% 锁定 B（Do you have any advice?），与槐荫区官方答案完全一致。",
           handout: {
-            core: "Yes, I do 锁定 Do 开头一般疑问句，protect them 直接呼应 D。",
-            trap: "无。",
-            vocab: []
+            core: "铁律：Yes, I do 必须对应 Do you...? 问句（B 项 Do you have any advice?）；D 项 Do we...? 会对应 Yes, we do。",
+            trap: "容易被后句 protect them 误导错选 D，忽视了答语 Yes, I do 的人称匹配！",
+            vocab: ["advice 建议（不可数）"]
           }
         },
         {
@@ -1147,21 +1147,22 @@ window.JINAN_PAPERS.push({
           id: "76",
           stem: "76. A: Where did Yaming go on holiday?\nB: ____________________________.",
           visual: "g8-hy-q76",
-          answer: "He went to Mount Huangshan.",
+          answer: "He went to the Great Wall.",
           accept: [
-            "He went to Mount Huangshan.",
-            "Yaming went to Mount Huangshan.",
-            "He went to Mount Huangshan with his family.",
-            "He went to Mount Huangshan on holiday.",
-            "He went to the Yellow Mountain."
+            "He went to the Great Wall.",
+            "He went to the Great Wall with his parents.",
+            "He went to the Great Wall with his family.",
+            "Yaming went to the Great Wall.",
+            "Yaming went to the Great Wall with his parents.",
+            "He went to the Great Wall on holiday."
           ],
           score: 2,
-          knowledgePoint: "情景运用 · 一般过去时 + 名胜地标（八上 U1 课文原图！）",
-          analysis: "图片为亚明一家三口在标志性迎客松与云海奇峰前合影（八上 U1 课文核心景点——黄山 Mount Huangshan）。问句为一般过去时 Where did Yaming go...?，答句用过去式 went：He went to Mount Huangshan.",
+          knowledgePoint: "情景运用 · 一般过去时 + 名胜地标（the Great Wall）",
+          analysis: "图片为亚明一家三口站在蜿蜒起伏的长城城墙与烽火台前合影（the Great Wall）。问句为一般过去时 Where did Yaming go...?，答句动词 go 变过去式 went：He went to the Great Wall (with his parents).",
           handout: {
-            core: "八上 U1 课文原场景：Guest-Greeting Pine（迎客松）+ Sea of Clouds → Mount Huangshan；注意 go 变 went！",
-            trap: "Mount 与 Huangshan 首字母均须大写，且不可加 the（若写 the Yellow Mountain 则加 the）。",
-            vocab: ["Mount Huangshan 黄山", "on holiday 度假"]
+            core: "长城专有名词务必加定冠词 the 且首字母大写：the Great Wall；一般过去时 go → went！",
+            trap: "漏掉定冠词 the 或把 Great Wall 小写都会扣分。",
+            vocab: ["the Great Wall 长城", "on holiday 度假"]
           }
         },
         {
@@ -1232,18 +1233,21 @@ window.JINAN_PAPERS.push({
           id: "80",
           stem: "80. A: What is the difference between the twins?\nB: ____________________________.",
           visual: "g8-hy-q80",
-          answer: "Jack is taller than Peter.",
+          answer: "Peter sings better than Jack.",
           accept: [
-            "Jack is taller than Peter.",
-            "Peter is shorter than Jack."
+            "Peter sings better than Jack.",
+            "Jack sings worse than Peter.",
+            "Peter is better at singing than Jack.",
+            "Peter sings more beautifully than Jack.",
+            "Jack sings louder than Peter."
           ],
           score: 2,
-          knowledgePoint: "情景运用 · 形容词比较级（身高对比）",
-          analysis: "图片左右分格对比双胞胎身高：左格 Peter 明显较矮，右格 Jack 明显更高。直接用比较级作答：Jack is taller than Peter. 或 Peter is shorter than Jack.",
+          knowledgePoint: "情景运用 · 副词比较级（sings better than）",
+          analysis: "图片呈现双胞胎 Peter 与 Jack 在舞台上唱歌对比：左图 Peter 手持话筒动听演唱（音符飘扬），右图 Jack 跑调嘶吼。结合官方参考答案，用副词比较级作答：Peter sings better than Jack.",
           handout: {
-            core: "双胞胎身高对比一击必杀：Jack is taller than Peter. / Peter is shorter than Jack.",
-            trap: "看清图上姓名对应位置（左矮 Peter，右高 Jack），千万别写反！",
-            vocab: ["twin 双胞胎之一", "difference 差异"]
+            core: "双胞胎唱歌水平对比核心句：Peter sings better than Jack.（注意第三人称单数 sings + 副词比较级 better than）。",
+            trap: "看清图上姓名标识（左 Peter 唱得动听，右 Jack 唱得跑调），且主语第三人称单数切勿漏掉 sings 的 -s！",
+            vocab: ["twin 双胞胎之一", "difference 差异", "sing better 唱得更好"]
           }
         }
       ]

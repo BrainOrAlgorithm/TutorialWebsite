@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   totalScore: 120,
   duration: 100,
   tags: ["2026.11", "市中区", "八上期中", "官方答案", "地铁座位图", "全彩配图"],
-  sourceNote: "原卷印章《样题由济南市市中区教研室提供 · 2026年八年级期中学业质量检测英语试题》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题并逐题核对官方参考答案，地铁线路图、演出选座图、侦探花园图、篇章结构图、动物步态图、情景运用5图及8幅济南游记连环画均1:1全彩护眼精绘还原。",
+  sourceNote: "原卷印章《样题由济南市市中区教研室提供 · 2026年八年级期中学业质量检测英语试题》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题并逐题核对官方参考答案，全部16幅原卷配图均已升级为1:1高清原图与矢量精绘。",
   sections: [
     {
       id: "sec-read-a",
@@ -32,7 +32,7 @@ window.JINAN_PAPERS.push({
         "【Weather】November 4th: Rainy　|　November 5th: Sunny　|　November 6th: Cloudy and rainy",
         "【Subway Map】\n• Line 1 (实线): History Museum — West Hospital — Star Bank (换乘2号线) — Central Library\n• Line 2 (实线): North Hospital — Sunshine Hotel (换乘3号线) — Star Bank (换乘1号线) — Sports Park\n• Line 3 (虚线): Hill Zoo — Nature Park — Sunshine Hotel (换乘2号线)",
         "【Must-see spots (景点)】\n• Nature Park: Collect autumn leaves, watch different plants, have outdoor nature classes. Tips: ✓ Great for plant study; ☀ Mostly outdoor; ⚠ Not good on rainy days.\n• History Museum: Watch old cultural shows, listen to old Chinese culture stories, visit the exhibition hall. Tips: ✓ All indoors; ✓ Good choice on rainy days; ✕ No photos.",
-        "【Book Seats Online (Folk Song Show)】\n• Front seats (Row 1 & Row 2): Best view, but the bright stage lights will hurt your eyes.\n• Middle seats (Row 3 & Row 4): Clear view, lights are soft. (注：座位图中仅 Row 4 有连续 4 个相邻空座 A4–D4)\n• Back seats (Row 5 & Row 6): Bad view, you can't see well."
+        "【Book Seats Online (Folk Song Show)】\n• Front seats (Row 1 & Row 2): Best view, but the bright stage lights will hurt your eyes.\n• Middle seats (Row 3 & Row 4): Clear view, lights are soft.\n• Back seats (Row 5 & Row 6): Bad view, you can't see well."
       ],
       questions: [
         {
@@ -299,10 +299,10 @@ window.JINAN_PAPERS.push({
           id: "33",
           stem: "33. What's the structure of this text?",
           options: [
-            { key: "A", text: "①②③④ 汇入 ⑤（分—总）", visual: "g8-sz-q33-a" },
-            { key: "B", text: "① 引出 ②③④⑤（总—分）", visual: "g8-sz-q33-b" },
-            { key: "C", text: "① 引出 ②③④ 并汇入 ⑤（总—分—总）", visual: "g8-sz-q33-c" },
-            { key: "D", text: "①→② 与 ③→④ 并列汇入 ⑤", visual: "g8-sz-q33-d" }
+            { key: "A", text: "", visual: "g8-sz-q33-a" },
+            { key: "B", text: "", visual: "g8-sz-q33-b" },
+            { key: "C", text: "", visual: "g8-sz-q33-c" },
+            { key: "D", text: "", visual: "g8-sz-q33-d" }
           ],
           answer: "C",
           score: 2,
@@ -429,10 +429,10 @@ window.JINAN_PAPERS.push({
           id: "39",
           stem: "39. Which picture shows the same way of moving as cattle?",
           options: [
-            { key: "A", text: "原始人全脚掌直立行走", visual: "g8-sz-q39-a" },
-            { key: "B", text: "大熊全脚掌四足行走", visual: "g8-sz-q39-b" },
-            { key: "C", text: "芭蕾舞者踮起脚尖站立（足尖行走）", visual: "g8-sz-q39-c" },
-            { key: "D", text: "小狗四足平掌行走", visual: "g8-sz-q39-d" }
+            { key: "A", text: "", visual: "g8-sz-q39-a" },
+            { key: "B", text: "", visual: "g8-sz-q39-b" },
+            { key: "C", text: "", visual: "g8-sz-q39-c" },
+            { key: "D", text: "", visual: "g8-sz-q39-d" }
           ],
           answer: "C",
           score: 2,
@@ -573,7 +573,11 @@ window.JINAN_PAPERS.push({
         "Jenny: Did they win the first prize?",
         "Lisa: No, they didn't. ___50___",
         "Jenny: That's true. Enjoying the process is the most important thing.",
-        "Lisa: Yeah, I agree."
+        "Lisa: Yeah, I agree.",
+        "Jenny: Then are you ready to go home now?",
+        "Lisa: No, I'm going to the library.",
+        "Jenny: OK. See you tomorrow, Lisa!",
+        "Lisa: See you!"
       ],
       questions: [
         {
@@ -1333,7 +1337,7 @@ window.JINAN_PAPERS.push({
       questions: [
         {
           id: "86",
-          stem: "假定你是 Peter，中秋国庆期间你来到济南，与笔友李华及家人度过美好时光。请根据以下 8 幅图片，以 Peter 的口吻写一篇旅行日志，记录图片中的小美好及你的感受。\n要求：1. 文中应包括所给图片的内容要点（①车站迎接 ②家宴团聚 ③与爷爷奶奶下棋 ④一起做月饼 ⑤游览济南泉城湖景 ⑥果园采摘 ⑦依依惜别 ⑧回家写日记珍藏照片），可适当发挥，使文章连贯；2. 文中不得出现考生的真实姓名、校名等信息；3. 词数 100 左右，开头已给出，不计入总词数。\n\nOctober 6th, Sunny\nDear Diary,\n    I just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!",
+          stem: "假设你是 Peter，中秋国庆期间你来到济南，与笔友李华及家人度过美好时光。请根据以下 8 幅图片，以 Peter 的口吻写一篇旅行日志，记录图片中的小美好及你的感受。\n要求：\n1. 文中应包括所给图片的内容要点，可适当发挥，使文章连贯；\n2. 文中不得出现考生的真实姓名、校名等信息；\n3. 词数 100 左右，开头已给出，不计入总词数。\n\nOctober 6th, Sunny\nDear Diary,\n    I just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!",
           visual: "g8-sz-writing-8panels",
           wideVisual: true,
           answer: "October 6th, Sunny\nDear Diary,\n\nI just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!\n\nWhen I arrived at the station, Li Hua and his father gave me a warm welcome. At home, they treated me to a delicious Chinese dinner. During the holiday, I played Chinese chess happily with Li Hua's grandparents and even learned how to make mooncakes with his mum! We also took a relaxing walk around a scenic lake in Jinan, admiring the bridges and pavilions, and picked fresh fruit together in an autumn orchard.\n\nWhen it was time to leave, they all saw me off warmly at the door. Back home tonight, looking at our smiling photos on the wall, I feel truly touched. Jinan's beauty and their kindness will stay in my heart forever!",

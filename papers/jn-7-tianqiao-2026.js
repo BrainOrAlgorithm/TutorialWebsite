@@ -266,7 +266,7 @@ window.JINAN_PAPERS.push({
       instruction: "根据所提供的图画情景，用一个完整的英语句子提问或应答。",
       questions: [
         { num: 76, stem: "【图片情景：两个小朋友正在下国际象棋】\nA: ________________________?\nB: Yes, I can. I learn it on the Internet.", answer: "Can you play chess", analysis: "答语为“Yes, I can.”，用 Can you...? 提问；下象棋为 play chess（棋类运动前不加 the！）。", keyPoint: "球类、棋类前一律不加冠词 the：play chess。" },
-        { num: 77, stem: "【图片情景：图书馆旁边是学堂餐厅】\nA: Excuse me, where is the dining hall?\nB: ________________________.", answer: "It's next to the library|It is next to the library", analysis: "餐厅紧挨着图书馆，用方位介词短语 next to 表示“紧挨着、在……旁边”。", keyPoint: "方位表达：It's next to the library。" },
+        { num: 77, stem: "【图片情景：图书馆对面是学堂餐厅】\nA: Excuse me, where is the dining hall?\nB: ________________________.", answer: "It's across from the library|It is across from the library|It's next to the library|It is next to the library", analysis: "学堂餐厅位于图书馆对面（across from）或旁边（next to），规范作答 It's across from the library. / It's next to the library.。", keyPoint: "方位表达：across from / next to the library。" },
         { num: 78, stem: "【图片情景：厨师们正在厨房做菜】\nA: What club does Peter want to join?\nB: ________________________.", answer: "He wants to join the cooking club", analysis: "问句主语是 Peter（男名），回答用 He，注意第三人称单数 wants！烹饪俱乐部为 the cooking club。", keyPoint: "极易扣分点：主语 He 后一定要写 wants，别忘 s！" },
         { num: 79, stem: "【图片情景：教室里正在上历史课《第九课 秦统一中国》】\nA: ________________________?\nB: Because it's interesting to learn the past.", answer: "Why do you like history", analysis: "由答语 Because 开头可知用 Why 提问；图片为历史课，故问“你为什么喜欢历史？”。", keyPoint: "Because 回答 → Why 提问。" },
         { num: 80, stem: "【图片情景：一家人在 Happy Birthday 背景前合影拍照】\nA: How do you usually celebrate your birthday, Han Lin?\nB: ________________________.", answer: "I usually take a photo with my family|I usually take photos with my family", analysis: "结合图片拍照场景与 usually 提示，用一般现在时回答：I usually take a photo with my family。", keyPoint: "拍照短语：take a photo / take photos with sb.。" }
@@ -290,7 +290,7 @@ window.JINAN_PAPERS.push({
       id: "sec-writing",
       title: "七、书面表达（满分25分）",
       type: "writing",
-      instruction: "学校英文校刊主编发起以 \"My school life\" 为主题的征文活动。假如你是七年级三班的李华，请用英语写一篇短文投稿。\n内容包括：(1) 描述你的学校或教室的环境特点；(2) 介绍你的学校日常（如作息安排、所学科目、最喜欢的老师等）；(3) 谈一谈你校园生活中的感想和收获。\n词数 100 左右，不得出现真实人名、校名。",
+      instruction: "学校英语公众号正在举办以 \"My school life\" 为主题的征文活动。假如你是七年级三班的李华，请用英语写一篇短文投稿。\n内容包括：(1) 描述你的学校或教室的环境特点；(2) 介绍你的学校日常（如作息安排、所学科目、最喜欢的老师等）；(3) 谈一谈你校园生活中的感想和收获。\n词数 100 左右，不得出现真实人名、校名。",
       modelEssay: "My school life\n\nI'm Li Hua from Class 3, Grade 7. My school is beautiful with many green trees and colorful flowers. There is a big playground and a bright classroom with clean desks and chairs.\n\nWe have classes from 8 a.m. to 4 p.m. every day. We learn Chinese, math, English and other subjects. My favorite subject is English, and my favorite teacher is Ms Wang. She is kind and makes her classes interesting. After class, I often play basketball with my classmates on the playground.\n\nMy school life is busy but happy. I learn a lot of knowledge and make many good friends here. I love my school and I will work harder to make more progress.",
       handout: {
         title: "书面表达专属讲义 · 《My school life》满分结构",
