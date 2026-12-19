@@ -992,3 +992,58 @@ body .exam-workspace[data-theme="dark"] .btn-sec-check.checked { color: #6ee7a8;
 body .exam-workspace[data-theme="dark"] .btn-sec-check:hover { background: rgba(156, 192, 255, 0.12); border-color: #9cc0ff; }
 
 body .exam-workspace[data-theme="dark"] .exam-paper-badges .tag + .tag::before { content: "·"; margin-right: 6px; opacity: 0.5; }
+
+/* =========================================================================
+   逐句对照翻译（英语阅读类大题：英文原句 → 中文翻译 → 本句生词）
+   ========================================================================= */
+body .exam-passage-bilingual { line-height: 1.7; }
+body .exam-passage-bilingual .tr-para + .tr-para { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--ew-border); }
+body .exam-passage-bilingual .tr-sent + .tr-sent { margin-top: 12px; }
+body .exam-passage-bilingual .tr-en { color: var(--ew-text); }
+body .exam-passage-bilingual .tr-zh {
+  margin-top: 3px;
+  font-size: 0.9em;
+  line-height: 1.65;
+  color: var(--ew-text2);
+  font-family: var(--font-sans, inherit);
+}
+body .exam-passage-bilingual .tr-heading .tr-en { font-weight: 700; }
+body .exam-passage-bilingual .tr-words { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; }
+body .exam-passage-bilingual .tr-word {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 1px 8px;
+  border-radius: 6px;
+  background: var(--ew-sub);
+  border: 1px solid var(--ew-border);
+  font-size: 0.78em;
+  line-height: 1.7;
+  color: var(--ew-text2);
+}
+body .exam-passage-bilingual .tr-word b { color: var(--ew-text); font-weight: 600; }
+body .exam-passage-bilingual .tr-word i { font-style: normal; color: var(--text-muted, #8a919c); }
+body .exam-passage-bilingual .tr-fill {
+  display: inline;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(58, 168, 107, 0.12);
+  color: #1f7a4a;
+  font-weight: 600;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+body .exam-passage-bilingual .tr-fill-num {
+  display: inline-block;
+  margin-right: 4px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #3aa86b;
+  color: #fff;
+  font-size: 0.72em;
+  line-height: 1.5;
+  vertical-align: 0.12em;
+}
+body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-fill { background: rgba(110, 231, 168, 0.14); color: #8ee6b4; }
+body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-word i { color: #94a3b8; }
+body .exam-passage-shell .tr-toggle.active { background: var(--primary); border-color: var(--primary); color: #fff; }

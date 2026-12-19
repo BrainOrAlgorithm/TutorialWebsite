@@ -45,6 +45,7 @@
     wrongOnly: false,
     showAllHandouts: false,
     openQuestionKeys: new Set(),
+    transMode: {},
     openEssaySections: new Set(),
     collapsedHandouts: new Set(),
     speakingKey: null,
@@ -1207,8 +1208,74 @@
     window.speechSynthesis.speak(utter);
   }
 
+  // ==================== 逐句对照翻译（属于解析内容：与解析同样的登录解锁规则） ====================
+  function hasTranslation(sec) {
+    return Boolean(sec && Array.isArray(sec.translation) && sec.translation.length);
+  }
+
+  function sectionHasBlanks(sec) {
+    return sec.type === "cloze" || sec.type === "gap75" || sec.type === "fill";
+  }
+
+  // 自动展开：点开本大题任一小题的解析 / 全卷解析 / 本大题已核对。
+  // 有空的大题（完形、七选五、填空）在核对前不随单题解析自动展开，避免提前看到其它空的答案。
+  function isTranslationOn(sec) {
+    const mode = engineState.transMode[sec.id];
+    if (mode === "on") return true;
+    if (mode === "off") return false;
+    if (engineState.showAllHandouts || isSectionGraded(sec.id)) return true;
+    if (sectionHasBlanks(sec)) return false;
+    const prefix = `${sec.id}__`;
+    for (const k of engineState.openQuestionKeys) {
+      if (k.startsWith(prefix)) return true;
+    }
+    return false;
+  }
+
+  function renderTransEnglish(str) {
+    let safe = escapeHTML(str);
+    safe = safe.replace(/\[\[(\d+)\|([^\]]+?)\]\]/g, '<span class="tr-fill"><span class="tr-fill-num">$1</span>$2</span>');
+    safe = safe.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    return safe;
+  }
+
+  function renderTranslationHTML(sec) {
+    const paras = [];
+    sec.translation.forEach((item) => {
+      if (!item || !item.en) return;
+      const last = paras[paras.length - 1];
+      const p = item.para == null ? (last ? last.para : 0) : item.para;
+      if (!last || last.para !== p) paras.push({ para: p, items: [item] });
+      else last.items.push(item);
+    });
+    return paras.map((g) => `
+      <div class="tr-para">
+        ${g.items.map((item) => {
+          const words = Array.isArray(item.words) && item.words.length
+            ? `<div class="tr-words">${item.words.map((w) => `<span class="tr-word"><b>${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}</span>`).join("")}</div>`
+            : "";
+          return `
+            <div class="tr-sent${item.heading ? " tr-heading" : ""}">
+              <div class="tr-en">${renderTransEnglish(item.en)}</div>
+              ${item.zh ? `<div class="tr-zh">${escapeHTML(item.zh)}</div>` : ""}
+              ${words}
+            </div>`;
+        }).join("")}
+      </div>`).join("");
+  }
+
+  function renderTransToggleHTML(sec, secIdx, on) {
+    if (!hasTranslation(sec)) return "";
+    if (!isSectionUnlocked(secIdx)) {
+      return `<button type="button" class="btn btn-outline btn-xs" data-exam-login="1" title="登录后查看逐句对照翻译与生词">逐句翻译 · 登录查看</button>`;
+    }
+    const spoiler = !on && sectionHasBlanks(sec) && !isSectionGraded(sec.id) && !engineState.showAllHandouts;
+    const label = on ? "收起翻译" : spoiler ? "逐句翻译（含答案）" : "逐句翻译";
+    return `<button type="button" class="btn btn-outline btn-xs tr-toggle ${on ? "active" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${label}</button>`;
+  }
+
   // ==================== 渲染原文（含语音听读工具条与联动空格） ====================
-  function renderPassageHTML(sec) {
+  function renderPassageHTML(sec, secIdx) {
     if (!sec.passage) return "";
     const qByNum = {};
     (sec.questions || []).forEach((q) => {
@@ -1253,11 +1320,16 @@
 
     const speakKey = `passage_${sec.id}`;
     const isSpeaking = engineState.speakingKey === speakKey;
+    const transOn = hasTranslation(sec) && isSectionUnlocked(secIdx) && isTranslationOn(sec);
+    const bodyHTML = transOn
+      ? `<div class="exam-passage exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
+      : `<div class="exam-passage">${html}</div>`;
     return `
-      <div class="exam-passage-shell">
+      <div class="exam-passage-shell${transOn ? " is-bilingual" : ""}">
         <div class="passage-toolbar">
-          <span class="passage-bar-label">原文精读材料</span>
+          <span class="passage-bar-label">${transOn ? "原文 · 逐句对照翻译" : "原文精读材料"}</span>
           <div class="passage-bar-actions">
+            ${renderTransToggleHTML(sec, secIdx, transOn)}
             <button
               type="button"
               class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
@@ -1267,7 +1339,7 @@
             >${isSpeaking ? "⏹ 停止朗读" : "听读原文"}</button>
           </div>
         </div>
-        <div class="exam-passage">${html}</div>
+        ${bodyHTML}
       </div>
     `;
   }
@@ -1761,7 +1833,7 @@
       `
       : "";
 
-    const passageHTML = renderPassageHTML(sec);
+    const passageHTML = renderPassageHTML(sec, secIdx);
     const canSplit = Boolean(sec.passage && sec.type !== "writing" && qList.length > 0);
     const useSplit = canSplit && engineState.prefs.splitView;
 
@@ -2211,6 +2283,7 @@
     engineState.wrongOnly = false;
     engineState.checkedSections.clear();
     engineState.openQuestionKeys.clear();
+    engineState.transMode = {};
     engineState.mobileSheetOpen = false;
     engineState.elapsedSec = 0;
     savePaperProgress();
@@ -2485,6 +2558,17 @@
         return;
       }
 
+      const transBtn = e.target.closest("[data-toggle-trans]");
+      if (transBtn) {
+        const secId = transBtn.dataset.toggleTrans;
+        const sec = (engineState.paper && engineState.paper.sections || []).find((x) => x.id === secId);
+        if (sec) {
+          engineState.transMode[secId] = isTranslationOn(sec) ? "off" : "on";
+          renderExamWorkspace();
+        }
+        return;
+      }
+
       const toggleQBtn = e.target.closest("[data-toggle-q-ana]");
       if (toggleQBtn) {
         const key = toggleQBtn.dataset.toggleQAna;
@@ -2666,6 +2750,7 @@
     engineState.wrongOnly = false;
     engineState.showAllHandouts = engineState.submitted;
     engineState.openQuestionKeys = new Set();
+    engineState.transMode = {};
     engineState.openEssaySections = new Set();
     engineState.collapsedHandouts = new Set();
     engineState.mobileSheetOpen = false;
@@ -2805,6 +2890,11 @@
       .ans-block p { margin: 2pt 0; }
       .ans-title { font-weight: bold; color: #065f46; }
       .wrong-tag { color: #b91c1c; font-weight: bold; }
+      .trans-doc-box { border-left: 2pt solid #3aa86b; padding: 4pt 0 4pt 10pt; margin: 8pt 0 10pt; font-size: 10pt; }
+      .trans-doc-title { font-weight: bold; margin: 0 0 4pt; }
+      .trans-en { margin: 6pt 0 0; }
+      .trans-zh { margin: 1pt 0 0; color: #444; }
+      .trans-words { margin: 1pt 0 0; color: #666; font-size: 8.8pt; }
       .handout-doc-box { background: #fffbeb; border: 1pt solid #f59e0b; padding: 8pt 11pt; margin: 8pt 0 12pt; font-size: 9.6pt; page-break-inside: avoid; }
       .handout-doc-title { font-weight: bold; color: #92400e; font-size: 10.5pt; margin: 0 0 4pt; font-family: "SimHei", "黑体", sans-serif; }
       .handout-doc-box ul { margin: 3pt 0 5pt 16pt; padding: 0; }
@@ -2931,6 +3021,19 @@
           qHTML += `</div>`;
           return qHTML;
         }).join("");
+      }
+
+      if (isFull && hasTranslation(sec)) {
+        body += `
+          <div class="trans-doc-box">
+            <p class="trans-doc-title">【逐句对照翻译】</p>
+            ${sec.translation.filter((it) => it && it.en).map((it) => `
+              <p class="trans-en">${renderTransEnglish(it.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>
+              ${it.zh ? `<p class="trans-zh">${escapeHTML(it.zh)}</p>` : ""}
+              ${Array.isArray(it.words) && it.words.length ? `<p class="trans-words">${it.words.map((w) => `${escapeHTML(w.w)}${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}
+            `).join("")}
+          </div>
+        `;
       }
 
       if (showAns && sec.handout) {
