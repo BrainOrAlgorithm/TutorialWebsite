@@ -1,32 +1,36 @@
-// 济南市市中区 · 济南育英中学 2026年10月 九年级上册英语 U4 单元检测
-// 来源：济南育英中学（市中区）· 2026年10月 · 2026-2027学年第一学期
-// 含全套阅读理解（提升记忆五法、童年小河与钓鱼记忆、杂志拼贴画DIY、城市热岛效应与树木降温）、七选五（护脑五招）、补全对话、完形填空（TikTok“Becoming Chinese”走红）、阅读填空、情景运用与写作精讲讲义
-
+// 济南育英中学九年级上册英语 U4 单元检测 —— 全卷官方答案 + 逐步推理精析 + 逐句对照翻译 + 大题名师讲义
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
-  id: "jn-9-yuying-u4-2026",
-  title: "济南育英中学九年级上册英语 U4 单元检测",
-  shortTitle: "育英中学九上 U4 检测",
-  district: "市中区",
-  sourceOrg: "济南育英中学（市中区）",
-  examDate: "2026年10月 · 九上U4单元检测",
-  grade: "九年级",
-  term: "九年级上册 · 2026.10 U4 单元检测",
-  year: "2026",
-  subject: "英语",
-  examType: "名校单元测",
-  totalScore: 120,
-  duration: 100,
-  tags: ["2026.10", "育英中学", "市中区", "九上U4", "记忆与成长", "1:1原卷超清图", "名师精讲"],
-  sourceNote: "原卷《济南育英中学九年级上册英语 U4 单元检测》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（21–81题），情景运用5幅配图均按原卷 1:1 高清无损精裁还原。",
-  sections: [
+  "id": "jn-9-yuying-u4-2026",
+  "title": "济南育英中学九年级上册英语 U4 单元检测",
+  "shortTitle": "育英中学九上 U4 检测",
+  "district": "市中区",
+  "sourceOrg": "济南育英中学（市中区）",
+  "examDate": "2026年10月 · 九上U4单元检测",
+  "grade": "九年级",
+  "term": "九年级上册 · 2026.10 U4 单元检测",
+  "year": "2026",
+  "subject": "英语",
+  "examType": "名校单元测",
+  "totalScore": 120,
+  "duration": 100,
+  "tags": [
+    "2026.10",
+    "育英中学",
+    "市中区",
+    "九上U4",
+    "记忆与成长",
+    "1:1原卷超清图",
+    "名师精讲"
+  ],
+  "sourceNote": "原卷《济南育英中学九年级上册英语 U4 单元检测》满分150分（含听力30分）；本在线版完整收录笔试全部120分真题（21–81题），情景运用5幅配图均按原卷 1:1 高清无损精裁还原。",
+  "sections": [
     {
-      id: "sec-read-a",
-      title: "II. 阅读理解 · A篇（五招科学提升记忆力）",
-      subtitle: "共5小题，每小题2分，满分10分",
-      type: "mcq",
-      passageTitle: "A · Five Suggestions to Improve Your Memory",
-      passage: [
+      "id": "sec-read-a",
+      "title": "II. 阅读理解 · A篇",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "type": "mcq",
+      "passage": [
         "No one remembers everything. Luckily, we don't usually have to. But everyone can improve their memory if they want to. Here is some advice.",
         "• Try to use new information immediately. For example, if you meet someone who says \"Hi, I'm Carlos\", don't just say \"Hello\". Repeat the person's name. Say \"____▲____\".",
         "• Break a big number into smaller parts. For example, it's hard to memorize 109244153. But if you break it into three parts—109/244/153—it becomes easier.",
@@ -35,333 +39,1827 @@ window.JINAN_PAPERS.push({
         "• Discuss with a friend. It is always easier to remember things through discussions. You can have a discussion about what's right and what's wrong, and it will lead to the right answer.",
         "All of the suggestions are helpful. If you follow them, you are certain to improve your memory."
       ],
-      questions: [
+      "questions": [
         {
-          id: "21",
-          stem: "21. How many suggestions are mentioned in the passage?",
-          options: [
-            { key: "A", text: "One." },
-            { key: "B", text: "Three." },
-            { key: "C", text: "Five." },
-            { key: "D", text: "Six." }
+          "id": "21",
+          "stem": "21. How many suggestions are mentioned in the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "One."
+            },
+            {
+              "key": "B",
+              "text": "Three."
+            },
+            {
+              "key": "C",
+              "text": "Five."
+            },
+            {
+              "key": "D",
+              "text": "Six."
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "细节计数 · 项目符号点数",
-          analysis: "文中以圆点项目符号（•）清晰列出 5 条提升记忆力的建议，故选 C。",
-          handout: {
-            core: "点数项目符号（•）共 5 条，一秒拿分。",
-            trap: "无。",
-            vocab: ["immediately 立刻", "formula 公式"]
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 数条目（几条建议）",
+          "analysis": "**① 读题**：细节理解（数数）题。问文中一共提到几条建议 → 找文中逐条列出的方法，一条一条数。\n**② 定位**：第 1 段末句：“Here is some advice.”（下面是一些建议。）之后第 2～6 段都以圆点（•）开头，每段第一句就是一条建议；第 7 段“All of the suggestions are helpful.”（所有这些建议都很有帮助。）是总结。\n**③ 推理**：逐条数：① Try to use new information immediately.（马上使用新信息）② Break a big number into smaller parts.（把大数字拆成小段）③ Write out what you need to remember over and over again.（把要记的内容反复写下来）④ Always review information.（经常复习）⑤ Discuss with a friend.（和朋友讨论）→ 一共 5 条 = C 项 Five。\n**④ 排除**：A One、B Three 数少了；D Six 是把第 1 段的引言或第 7 段的总结也当成了一条建议，但这两段并没有提出具体方法；每条建议后面 For example 引出的只是例子，也不能单独计数。\n**结论**：文中一共提到五条建议。官方答案：C。",
+          "handout": {
+            "core": "只数圆点后的“方法句”：use new information / break a big number / write out / review / discuss，共 5 条。",
+            "trap": "引言段（Here is some advice）、总结段和 For example 举例都不是单独的建议，别多数成 Six。",
+            "vocab": [
+              "suggestion 建议",
+              "advice 建议（不可数）",
+              "immediately 立刻"
+            ]
           }
         },
         {
-          id: "22",
-          stem: "22. Which should be put in \"▲\" in Paragraph 2?",
-          options: [
-            { key: "A", text: "Hello, Carlos." },
-            { key: "B", text: "How do you do?" },
-            { key: "C", text: "Hello, I'm Sophia." },
-            { key: "D", text: "Glad to meet you." }
+          "id": "22",
+          "stem": "22. Which should be put in \"▲\" in Paragraph 2?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hello, Carlos."
+            },
+            {
+              "key": "B",
+              "text": "How do you do?"
+            },
+            {
+              "key": "C",
+              "text": "Hello, I'm Sophia."
+            },
+            {
+              "key": "D",
+              "text": "Glad to meet you."
+            }
           ],
-          answer: "A",
-          score: 2,
-          knowledgePoint: "细节推理 · 语境补全",
-          analysis: "前句明确要求“Repeat the person's name.（重复对方的名字）”，对方刚说“Hi, I'm Carlos”，故应重复名字说“Hello, Carlos.”，选 A。",
-          handout: {
-            core: "抓住前句指令 Repeat the person's name，精准匹配含 Carlos 的 A 项。",
-            trap: "无。",
-            vocab: ["repeat 重复"]
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 补全语句（Repeat the person's name）",
+          "analysis": "**① 读题**：细节理解（补全句子）题。问第 2 段“▲”处应该填什么 → 看▲前面给出的具体做法。\n**② 定位**：第 2 段：“For example, if you meet someone who says \"Hi, I'm Carlos\", don't just say \"Hello\". Repeat the person's name. Say \"▲\".”（例如，如果你遇到一个人说“嗨，我是 Carlos”，不要只说“你好”。要重复对方的名字。你要说“▲”。）\n**③ 推理**：本条建议是 Try to use new information immediately（尽量马上使用新信息）；这里的“新信息”就是对方的名字 Carlos；Repeat the person's name 要求回应时把对方的名字说出来 → ▲处既要有问候，又要有 Carlos → A 项 Hello, Carlos.（你好，Carlos。）\n**④ 排除**：B How do you do?（你好）和 D Glad to meet you.（很高兴认识你）都只是问候语，没有重复名字，正是原文所说的 don't just say \"Hello\"（不要只说你好）；C Hello, I'm Sophia. 是介绍自己的名字，而不是重复对方的名字。\n**结论**：▲处应重复对方的名字。官方答案：A。",
+          "handout": {
+            "core": "Repeat the person's name → 回应里必须出现对方的名字 Carlos。",
+            "trap": "C 项也有名字，但 I'm Sophia 是介绍自己，不是重复对方的名字。",
+            "vocab": [
+              "repeat 重复",
+              "information 信息",
+              "immediately 立刻；马上"
+            ]
           }
         },
         {
-          id: "23",
-          stem: "23. How can we memorize a big number more easily according to the passage?",
-          options: [
-            { key: "A", text: "By storing it in a computer." },
-            { key: "B", text: "By discussing it with a friend." },
-            { key: "C", text: "By breaking it into smaller parts." },
-            { key: "D", text: "By reviewing it before you sleep." }
+          "id": "23",
+          "stem": "23. How can we memorize a big number more easily according to the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By storing it in a computer."
+            },
+            {
+              "key": "B",
+              "text": "By discussing it with a friend."
+            },
+            {
+              "key": "C",
+              "text": "By breaking it into smaller parts."
+            },
+            {
+              "key": "D",
+              "text": "By reviewing it before you sleep."
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "细节理解 · 原文定位",
-          analysis: "定位第二条建议：“Break a big number into smaller parts.” 故选 C。",
-          handout: {
-            core: "关键词 big number 精准定位第二条建议。",
-            trap: "无。",
-            vocab: ["break... into smaller parts 拆分成小段"]
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 方法（break ... into smaller parts）",
+          "analysis": "**① 读题**：细节理解题。题干关键词 memorize a big number more easily（更容易地记住一个大数字）→ 找含 big number 的那条建议。\n**② 定位**：第 3 段：“Break a big number into smaller parts. For example, it's hard to memorize 109244153. But if you break it into three parts—109/244/153—it becomes easier.”（把一个大数字拆成几个小部分。例如，109244153 很难记，但如果把它拆成 109/244/153 三部分，就容易多了。）\n**③ 推理**：原文 Break a big number into smaller parts = 选项 C By breaking it into smaller parts（原词复现，只是把祈使句改成了 by doing 表方式）；原文 it becomes easier 对应题干 more easily。\n**④ 排除**：A By storing it in a computer（存进电脑）——全文没有提到电脑，无中生有；B By discussing it with a friend 是第 6 段“和朋友讨论”的方法，讲的是记一般的事情，不是记大数字的办法，张冠李戴；D By reviewing it before you sleep 是第 5 段“睡前复习当天所学”的建议，同样张冠李戴。\n**结论**：记大数字的方法是把它拆成几小部分。官方答案：C。",
+          "handout": {
+            "core": "关键词 big number 定位第 3 段：Break a big number into smaller parts。",
+            "trap": "B、D 是文中其他段落的方法，不是针对“大数字”的，属于张冠李戴。",
+            "vocab": [
+              "memorize 记住",
+              "break ... into ... 把……分成……",
+              "part 部分"
+            ]
           }
         },
         {
-          id: "24",
-          stem: "24. What can we learn from this passage?",
-          options: [
-            { key: "A", text: "Formulas can help us learn things quickly." },
-            { key: "B", text: "Reviewing information can help us fall asleep." },
-            { key: "C", text: "Humans can improve their memory with computers." },
-            { key: "D", text: "Discussing with friends can help us remember things." }
+          "id": "24",
+          "stem": "24. What can we learn from this passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Formulas can help us learn things quickly."
+            },
+            {
+              "key": "B",
+              "text": "Reviewing information can help us fall asleep."
+            },
+            {
+              "key": "C",
+              "text": "Humans can improve their memory with computers."
+            },
+            {
+              "key": "D",
+              "text": "Discussing with friends can help us remember things."
+            }
           ],
-          answer: "D",
-          score: 2,
-          knowledgePoint: "细节正误判断",
-          analysis: "定位第五条建议：“Discuss with a friend. It is always easier to remember things through discussions.” 故选 D。B 项偷换了睡前复习的目的（为了巩固记忆而非助眠）。",
-          handout: {
-            core: "B 项经典偷换因果：before you go to sleep 只是复习时机，不是为了帮助入睡。",
-            trap: "排查 A、B、C 无中生有或偷换概念。",
-            vocab: ["over and over again 反复地"]
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 正误判断（逐项核对）",
+          "analysis": "**① 读题**：细节理解（正误判断）题。“从文中可以得知什么”，四个选项分别涉及公式、复习与睡眠、电脑、和朋友讨论 → 逐项回原文核对。\n**② 定位**：第 6 段：“Discuss with a friend. It is always easier to remember things through discussions.”（和朋友讨论。通过讨论记东西总是更容易。）\n**③ 推理**：原文 Discuss with a friend + remember things through discussions（通过讨论记住东西）= 选项 D Discussing with friends can help us remember things（和朋友讨论能帮助我们记住东西），同义转述。\n**④ 排除**：A Formulas can help us learn things quickly——第 4 段说的是“反复写下来”有助于记住 formulas（公式），公式是要记的内容，不是帮助学习的工具，偷换概念；B Reviewing information can help us fall asleep——第 5 段 before you go to sleep 只是复习的时间，复习是为了记住当天所学，而不是为了入睡，偷换因果；C Humans can improve their memory with computers——全文没有提到电脑，无中生有。\n**结论**：和朋友讨论能帮助我们记住东西。官方答案：D。",
+          "handout": {
+            "core": "remember things through discussions = Discussing with friends can help us remember things。",
+            "trap": "B 项把复习的“时间”（before you go to sleep）偷换成复习的“作用”（帮助入睡）。",
+            "vocab": [
+              "discuss 讨论",
+              "discussion 讨论（名词）",
+              "through 通过",
+              "fall asleep 入睡"
+            ]
           }
         },
         {
-          id: "25",
-          stem: "25. What is the main purpose of this passage?",
-          options: [
-            { key: "A", text: "To help us to remember everything." },
-            { key: "B", text: "To tell us why we forget things easily." },
-            { key: "C", text: "To show us how computers remember things." },
-            { key: "D", text: "To offer us advice on how to improve memory." }
+          "id": "25",
+          "stem": "25. What is the main purpose of this passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To help us to remember everything."
+            },
+            {
+              "key": "B",
+              "text": "To tell us why we forget things easily."
+            },
+            {
+              "key": "C",
+              "text": "To show us how computers remember things."
+            },
+            {
+              "key": "D",
+              "text": "To offer us advice on how to improve memory."
+            }
           ],
-          answer: "D",
-          score: 2,
-          knowledgePoint: "写作意图 · 首尾段主旨",
-          analysis: "首段“improve their memory... Here is some advice.”与尾段“All of the suggestions are helpful... improve your memory.”双重锁定 D 项。",
-          handout: {
-            core: "A 项 remember everything 与首句 No one remembers everything 直接矛盾。",
-            trap: "无。",
-            vocab: []
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 写作目的（首尾段）",
+          "analysis": "**① 读题**：写作目的题。看全文结构：开头提出什么、中间写什么、结尾落在哪里。\n**② 定位**：第 1 段：“But everyone can improve their memory if they want to. Here is some advice.”（但只要愿意，每个人都能提高记忆力。下面是一些建议。）第 7 段：“All of the suggestions are helpful. If you follow them, you are certain to improve your memory.”（所有这些建议都很有帮助。如果你照着做，你的记忆力一定会提高。）\n**③ 推理**：开头引出 advice → 第 2～6 段逐条列出提高记忆力的方法 → 结尾总结这些 suggestions 有用、能 improve your memory → 全文目的就是给读者提供提高记忆力的建议 = D 项 To offer us advice on how to improve memory（advice、improve memory 都是原词复现）。\n**④ 排除**：A To help us to remember everything 与首句“No one remembers everything.”（没有人能记住所有事情）相反；B To tell us why we forget things easily——文章没有分析人为什么容易忘事，无中生有；C To show us how computers remember things——全文没有提到电脑。\n**结论**：作者写这篇文章是为了给我们提供提高记忆力的建议。官方答案：D。",
+          "handout": {
+            "core": "首段 Here is some advice + 尾段 improve your memory → To offer us advice on how to improve memory。",
+            "trap": "A 项 remember everything 看似积极，却与首句 No one remembers everything 相反。",
+            "vocab": [
+              "purpose 目的",
+              "offer 提供",
+              "advice 建议",
+              "improve 提高"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "A篇 · 记忆方法说明文：数条目、补对话、目的题讲义",
+        "corePoints": [
+          "文章结构：第 1 段引出话题（每个人都能提高记忆力，Here is some advice）→ 第 2～6 段用圆点（•）逐条列出方法，每段第一句就是方法本身，For example 后面是举例 → 第 7 段总结（All of the suggestions are helpful）。",
+          "数条目题：只数“方法句”，引言段、总结段和 For example 举例都不算；数完再回原文核对一遍。",
+          "补全对话类细节题（▲）：先看▲前面的要求 Repeat the person's name，答案必须同时满足“问候 + 重复对方名字”。",
+          "正误判断题逐项核对，警惕“偷换因果”：before you go to sleep 只是复习的时间，不是复习的目的；formulas 是要记的内容，不是帮助记忆的工具。",
+          "写作目的题看首尾：首段 Here is some advice + 尾段 If you follow them, you are certain to improve your memory → 给出提高记忆力的建议。"
+        ],
+        "vocabulary": [
+          "improve 提高；改善",
+          "memory 记忆力",
+          "advice 建议（不可数）",
+          "suggestion 建议（可数）",
+          "immediately 立刻",
+          "repeat 重复",
+          "break ... into ... 把……分成……",
+          "memorize 记住；背熟",
+          "over and over again 反复地",
+          "formula 公式",
+          "review 复习",
+          "discuss 讨论",
+          "lead to 导致；引向",
+          "be certain to do sth 一定会做某事"
+        ],
+        "tips": "说明文中的“方法清单”题，先在每条方法前标上序号，再对照题干找对应的那一条；选项里出现文中根本没有的事物（如 computers），可直接排除。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "No one remembers everything.",
+          "zh": "没有人能记住所有的事情。",
+          "words": [
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "记住；记得"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Luckily, we don't usually have to.",
+          "zh": "幸运的是，我们通常也没有必要记住所有事情。",
+          "words": [
+            {
+              "w": "luckily",
+              "pos": "adv.",
+              "zh": "幸运地"
+            },
+            {
+              "w": "have to",
+              "pos": "phr.",
+              "zh": "不得不；必须"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But everyone can improve their memory if they want to.",
+          "zh": "但只要愿意，每个人都能提高自己的记忆力。",
+          "words": [
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改善"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "记忆力；记忆"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here is some advice.",
+          "zh": "下面是一些建议。",
+          "words": [
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议（不可数）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "• Try to use new information immediately.",
+          "zh": "尽量马上使用新信息。",
+          "words": [
+            {
+              "w": "try to do sth",
+              "pos": "phr.",
+              "zh": "尽力做某事"
+            },
+            {
+              "w": "information",
+              "pos": "n.",
+              "zh": "信息（不可数）"
+            },
+            {
+              "w": "immediately",
+              "pos": "adv.",
+              "zh": "立刻；马上"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "For example, if you meet someone who says \"Hi, I'm Carlos\", don't just say \"Hello\".",
+          "zh": "例如，如果你遇到一个人对你说“嗨，我是 Carlos”，不要只回一句“你好”。",
+          "words": [
+            {
+              "w": "for example",
+              "pos": "phr.",
+              "zh": "例如"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Repeat the person's name.",
+          "zh": "要重复对方的名字。",
+          "words": [
+            {
+              "w": "repeat",
+              "pos": "v.",
+              "zh": "重复"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Say \"____▲____\".",
+          "zh": "你要说：“____▲____”。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "• Break a big number into smaller parts.",
+          "zh": "把一个大数字拆分成几个小部分。",
+          "words": [
+            {
+              "w": "break ... into ...",
+              "pos": "phr.",
+              "zh": "把……分成……"
+            },
+            {
+              "w": "part",
+              "pos": "n.",
+              "zh": "部分"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "For example, it's hard to memorize 109244153.",
+          "zh": "例如，109244153 这个数很难记住。",
+          "words": [
+            {
+              "w": "memorize",
+              "pos": "v.",
+              "zh": "记住；背熟"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But if you break it into three parts—109/244/153—it becomes easier.",
+          "zh": "但如果你把它拆成三部分——109/244/153——它就变得容易记了。",
+          "words": [
+            {
+              "w": "become",
+              "pos": "v.",
+              "zh": "变得"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "• Write out what you need to remember over and over again.",
+          "zh": "把你需要记住的内容一遍又一遍地写出来。",
+          "words": [
+            {
+              "w": "write out",
+              "pos": "phr.",
+              "zh": "写出；完整地写下"
+            },
+            {
+              "w": "over and over again",
+              "pos": "phr.",
+              "zh": "一遍又一遍地；反复地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This will help you keep it in your mind longer, especially for memorizing formulas (公式) or facts.",
+          "zh": "这样能帮你把它记得更久，尤其是在记公式或事实的时候。",
+          "words": [
+            {
+              "w": "keep ... in one's mind",
+              "pos": "phr.",
+              "zh": "把……记在心里"
+            },
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "尤其；特别"
+            },
+            {
+              "w": "formula",
+              "pos": "n.",
+              "zh": "公式（复数 formulas）"
+            },
+            {
+              "w": "fact",
+              "pos": "n.",
+              "zh": "事实"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "• Always review information.",
+          "zh": "要经常复习学过的信息。",
+          "words": [
+            {
+              "w": "review",
+              "pos": "v.",
+              "zh": "复习；回顾"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "For example, before you go to sleep, it's a good idea to review the things you learned that day.",
+          "zh": "例如，睡觉之前复习一下当天学过的东西是个好主意。",
+          "words": [
+            {
+              "w": "go to sleep",
+              "pos": "phr.",
+              "zh": "入睡；去睡觉"
+            },
+            {
+              "w": "it's a good idea to do sth",
+              "pos": "phr.",
+              "zh": "做某事是个好主意"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "• Discuss with a friend.",
+          "zh": "和朋友讨论。",
+          "words": [
+            {
+              "w": "discuss",
+              "pos": "v.",
+              "zh": "讨论"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "It is always easier to remember things through discussions.",
+          "zh": "通过讨论来记东西总是更容易。",
+          "words": [
+            {
+              "w": "through",
+              "pos": "prep.",
+              "zh": "通过；凭借"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "You can have a discussion about what's right and what's wrong, and it will lead to the right answer.",
+          "zh": "你们可以讨论什么是对的、什么是错的，这样就能得出正确的答案。",
+          "words": [
+            {
+              "w": "have a discussion about",
+              "pos": "phr.",
+              "zh": "就……进行讨论"
+            },
+            {
+              "w": "lead to",
+              "pos": "phr.",
+              "zh": "导致；引向"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "All of the suggestions are helpful.",
+          "zh": "所有这些建议都很有帮助。",
+          "words": [
+            {
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议（可数）"
+            },
+            {
+              "w": "helpful",
+              "pos": "adj.",
+              "zh": "有帮助的；有用的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "If you follow them, you are certain to improve your memory.",
+          "zh": "如果你照着去做，你的记忆力一定会提高。",
+          "words": [
+            {
+              "w": "follow",
+              "pos": "v.",
+              "zh": "听从；遵循"
+            },
+            {
+              "w": "be certain to do sth",
+              "pos": "phr.",
+              "zh": "一定会做某事"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-read-b",
-      title: "II. 阅读理解 · B篇（奶奶屋后的小河与永不褪色的童年记忆）",
-      subtitle: "共5小题，每小题2分，满分10分",
-      type: "mcq",
-      passageTitle: "B · The Small River and Forever Memories",
-      passage: [
-        "The small river behind my grandmother's house was my childhood paradise. Every day after school, my friends and I would play by its clear water. We loved watching small fish swim near the shore and listening to birds sing in the trees. The river smelled like wet earth and green grass—a smell I can still remember when I close my eyes.",
+      "id": "sec-read-b",
+      "title": "II. 阅读理解 · B篇",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "type": "mcq",
+      "passage": [
+        "The small river behind my grandmother's house was my childhood <u>paradise</u>. Every day after school, my friends and I would play by its clear water. We loved watching small fish swim near the shore and listening to birds sing in the trees. The river smelled like wet earth and green grass—a smell I can still remember when I close my eyes.",
         "One special memory shines brightest. On my tenth birthday, Grandpa taught me to fish just using a bamboo pole and some bread. The sun was warm on our backs as we waited quietly. When I caught my first fish, Grandpa smiled and said, \"Good job!\" That night, we let the fish go back into the water.",
         "Now my hometown has changed greatly. The small and old road is gone. There are completely wide and new roads. Standing by the roads are many tall buildings. It is quite different from the hometown in the past. I feel a little upset, but when I recall my childhood days, I still feel happy and warm.",
         "I always think of what my grandpa taught me: Life keeps changing like this river, but happy memories stay with us forever. When I feel sad or worried, I think of those sunny afternoons by the water. The river reminds me to be thankful for the past but keep looking forward to the future."
       ],
-      questions: [
+      "questions": [
         {
-          id: "26",
-          stem: "26. What does the underlined word \"paradise\" mean in the first paragraph?",
-          options: [
-            { key: "A", text: "A very happy place." },
-            { key: "B", text: "A dangerous place." },
-            { key: "C", text: "A school building." },
-            { key: "D", text: "A kind of fish." }
+          "id": "26",
+          "stem": "26. What does the underlined word \"paradise\" mean in the first paragraph?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A very happy place."
+            },
+            {
+              "key": "B",
+              "text": "A dangerous place."
+            },
+            {
+              "key": "C",
+              "text": "A school building."
+            },
+            {
+              "key": "D",
+              "text": "A kind of fish."
+            }
           ],
-          answer: "A",
-          score: 2,
-          knowledgePoint: "词义猜测 · 语境情感线索",
-          analysis: "后文描写每天放学和朋友在清澈溪边玩耍、看鱼听鸟、闻青草泥土芬芳，充满无忧无虑的快乐，可知 paradise 意为“乐园/极快乐的地方（A very happy place）”，故选 A。",
-          handout: {
-            core: "paradise 原意“天堂/乐园”，结合后文快乐玩耍场景轻松锁定 A。",
-            trap: "无。",
-            vocab: ["paradise 乐园；天堂", "shore 岸边"]
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "词义猜测 · paradise（上下文描写）",
+          "analysis": "**① 读题**：词义猜测题。问第 1 段画线词 paradise 的意思 → 看 paradise 所在句以及后文对这个地方的描写。\n**② 定位**：第 1 段首句：“The small river behind my grandmother's house was my childhood paradise.”（奶奶家屋后的小河是我童年的 paradise。）后文：“Every day after school, my friends and I would play by its clear water. We loved watching small fish swim near the shore and listening to birds sing in the trees.”（每天放学后我和朋友们都在清澈的河边玩；我们喜欢看小鱼游、听鸟儿唱歌。）\n**③ 推理**：句子结构是“小河 = 我童年的 paradise”，paradise 说明的是“小河”这个地方；后文全是开心玩耍的情景：every day 都去玩 + loved watching ... and listening ... + 那种气味至今还记得 → 小河对作者来说是一个非常快乐、美好的地方 → paradise 意为“乐园；天堂” = A 项 A very happy place（一个非常快乐的地方）。\n**④ 排除**：B A dangerous place（危险的地方）与全文欢乐的气氛相反；C A school building（教学楼）——小河在奶奶家屋后，而且是 after school（放学后）才去玩，不是学校建筑；D A kind of fish（一种鱼）——paradise 说明的是 the small river 这个地方，鱼只是河里的事物，张冠李戴。\n**结论**：paradise 在这里指“非常快乐的地方；乐园”。官方答案：A。",
+          "handout": {
+            "core": "主系表结构“小河 = 童年的 paradise”+ 后文快乐玩耍的描写 → a very happy place。",
+            "trap": "D 项 fish 是河里的事物，paradise 说明的是“小河”这个地方本身。",
+            "vocab": [
+              "paradise 天堂；乐园",
+              "childhood 童年",
+              "shore 岸边"
+            ]
           }
         },
         {
-          id: "27",
-          stem: "27. What did the writer and Grandpa do with the fish they caught?",
-          options: [
-            { key: "A", text: "They cooked it for dinner." },
-            { key: "B", text: "They put it in a fish tank (鱼缸)." },
-            { key: "C", text: "They let it go back into the river." },
-            { key: "D", text: "They gave it to neighbours." }
+          "id": "27",
+          "stem": "27. What did the writer and Grandpa do with the fish they caught?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They cooked it for dinner."
+            },
+            {
+              "key": "B",
+              "text": "They put it in a fish tank (鱼缸)."
+            },
+            {
+              "key": "C",
+              "text": "They let it go back into the river."
+            },
+            {
+              "key": "D",
+              "text": "They gave it to neighbours."
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "细节理解 · 原文定位",
-          analysis: "定位第二段末句：“That night, we let the fish go back into the water.” 故选 C。",
-          handout: {
-            core: "原文直接对应放生回河中（let the fish go back into the water）。",
-            trap: "无。",
-            vocab: ["bamboo pole 竹竿"]
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 事实细节（let the fish go back）",
+          "analysis": "**① 读题**：细节理解题。题干关键词 the fish they caught（钓到的鱼）+ do with（怎么处理）→ 找第 2 段钓鱼这件事的结尾。\n**② 定位**：第 2 段末句：“That night, we let the fish go back into the water.”（那天晚上，我们把鱼放回了水里。）\n**③ 推理**：原文 let the fish go back into the water = 选项 C They let it go back into the river；the water 指的就是这条小河里的水（全文写的就是 the small river），water → river 同义替换。\n**④ 排除**：A They cooked it for dinner（做成晚饭）——原文是 That night（当晚）把鱼放回了水里，而不是吃掉，与原文相反；B They put it in a fish tank（放进鱼缸）、D They gave it to neighbours（送给邻居）——文中都没有提到，无中生有。\n**结论**：他们把鱼放回了河里。官方答案：C。",
+          "handout": {
+            "core": "let the fish go back into the water = let it go back into the river。",
+            "trap": "A 项利用了 That night 这个时间，容易让人联想到“晚饭”，但原文当晚是把鱼放了。",
+            "vocab": [
+              "catch 钓到；捉住",
+              "let sb do sth 让某人（某物）做某事",
+              "fish tank 鱼缸"
+            ]
           }
         },
         {
-          id: "28",
-          stem: "28. How does the writer probably feel about the changes in his hometown?",
-          options: [
-            { key: "A", text: "He is angry about all the changes." },
-            { key: "B", text: "He is happy with the new buildings." },
-            { key: "C", text: "He is upset but accepts the changes." },
-            { key: "D", text: "He doesn't care about the changes." }
+          "id": "28",
+          "stem": "28. How does the writer probably feel about the changes in his hometown?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is angry about all the changes."
+            },
+            {
+              "key": "B",
+              "text": "He is happy with the new buildings."
+            },
+            {
+              "key": "C",
+              "text": "He is upset but accepts the changes."
+            },
+            {
+              "key": "D",
+              "text": "He doesn't care about the changes."
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "人物情感综合推理",
-          analysis: "定位第三段末句及末段：“I feel a little upset, but when I recall my childhood days, I still feel happy and warm... Life keeps changing like this river... be thankful for the past but keep looking forward to the future.” 虽略感失落，但坦然接受变化并展望未来，故选 C。",
-          handout: {
-            core: "抓双重情感信号：a little upset（略感失落）+ keep looking forward to the future（接纳变化、向前看）。",
-            trap: "A 项 angry 程度过激，B 项忽略了 a little upset。",
-            vocab: ["recall 回忆起", "be thankful for 感恩"]
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 情感态度（upset but ...）",
+          "analysis": "**① 读题**：推理判断（情感态度）题。问作者对家乡变化的感受 → 找第 3 段描写变化之后直接表达心情的句子，再结合末段的态度。\n**② 定位**：第 3 段：“Now my hometown has changed greatly. ... It is quite different from the hometown in the past. I feel a little upset, but when I recall my childhood days, I still feel happy and warm.”（如今家乡变化很大……和过去大不相同。我有点失落，但每当回想起童年，依然感到快乐和温暖。）末段：“Life keeps changing like this river ... The river reminds me to be thankful for the past but keep looking forward to the future.”（生活像这条河一样不断变化……要感恩过去，也要一直期待未来。）\n**③ 推理**：情感信息 1：a little upset（有点失落）→ 对应选项中的 upset；情感信息 2：作者认为生活本来就在不断变化（Life keeps changing），并且要 keep looking forward to the future（一直向前看）→ 他没有抗拒变化，而是坦然接受 → 两点合起来 = C 项 He is upset but accepts the changes（他有些失落，但接受了这些变化）。\n**④ 排除**：A He is angry about all the changes——原文只是 a little upset（有点失落），没有 angry（生气），程度过重；B He is happy with the new buildings——作者的快乐来自回忆童年（when I recall my childhood days），不是来自新楼，而且忽略了 upset；D He doesn't care about the changes——作者明确说自己 feel a little upset，说明他是在意的。\n**结论**：作者对家乡的变化有些失落，但能够接受。官方答案：C。",
+          "handout": {
+            "core": "a little upset（有点失落）+ Life keeps changing / keep looking forward to the future（接受变化）→ upset but accepts。",
+            "trap": "B 项断章取义：happy and warm 是回忆童年时的感受，不是对新楼的感受。",
+            "vocab": [
+              "upset 难过的；失落的",
+              "recall 回想起",
+              "accept 接受"
+            ]
           }
         },
         {
-          id: "29",
-          stem: "29. What did the writer learn from his grandpa?",
-          options: [
-            { key: "A", text: "Forget the past." },
-            { key: "B", text: "Life is always the same." },
-            { key: "C", text: "Be thankful for the past." },
-            { key: "D", text: "Life is like the new buildings in his hometown." }
+          "id": "29",
+          "stem": "29. What did the writer learn from his grandpa?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Forget the past."
+            },
+            {
+              "key": "B",
+              "text": "Life is always the same."
+            },
+            {
+              "key": "C",
+              "text": "Be thankful for the past."
+            },
+            {
+              "key": "D",
+              "text": "Life is like the new buildings in his hometown."
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "细节理解 · 末段哲理定位",
-          analysis: "定位末段：“happy memories stay with us forever... The river reminds me to be thankful for the past but keep looking forward to the future.” 故选 C。",
-          handout: {
-            core: "直接照应原文 be thankful for the past。",
-            trap: "A、B 均与原文意思相反。",
-            vocab: []
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 人物观点（what my grandpa taught me）",
+          "analysis": "**① 读题**：细节理解题。题干关键词 learn from his grandpa → 找末段 what my grandpa taught me 及其后的内容。\n**② 定位**：末段：“I always think of what my grandpa taught me: Life keeps changing like this river, but happy memories stay with us forever.”（我总想起爷爷教我的道理：生活像这条河一样不断变化，但快乐的记忆会永远伴随我们。）末句：“The river reminds me to be thankful for the past but keep looking forward to the future.”（这条河提醒我要感恩过去，也要一直期待未来。）\n**③ 推理**：爷爷的道理 = 生活在变 + 快乐的记忆永远都在；末句中的 the river 就是爷爷那句话里的 this river，它提醒作者的内容正是作者从爷爷的教导中得到的体会：珍惜过去的美好、同时向前看 → be thankful for the past（感恩过去）= C 项 Be thankful for the past（原词复现）。\n**④ 排除**：A Forget the past（忘掉过去）与 happy memories stay with us forever、be thankful for the past 相反；B Life is always the same（生活一成不变）与 Life keeps changing 相反；D Life is like the new buildings in his hometown——原文是把生活比作 this river（这条河），不是比作新楼，张冠李戴。\n**结论**：作者从爷爷那里学到要感恩过去。官方答案：C。",
+          "handout": {
+            "core": "末段 what my grandpa taught me 之后的内容 → be thankful for the past（原词复现）。",
+            "trap": "D 项偷换了比喻对象：原文是 Life keeps changing like this river，不是像新楼。",
+            "vocab": [
+              "be thankful for 对……心怀感激",
+              "keep doing sth 不断做某事",
+              "forever 永远"
+            ]
           }
         },
         {
-          id: "30",
-          stem: "30. What is the main idea of the passage?",
-          options: [
-            { key: "A", text: "Fishing is an important skill to learn." },
-            { key: "B", text: "Childhood memories can stay with us forever." },
-            { key: "C", text: "Cities should not be built near rivers." },
-            { key: "D", text: "Grandparents are wiser than parents." }
+          "id": "30",
+          "stem": "30. What is the main idea of the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fishing is an important skill to learn."
+            },
+            {
+              "key": "B",
+              "text": "Childhood memories can stay with us forever."
+            },
+            {
+              "key": "C",
+              "text": "Cities should not be built near rivers."
+            },
+            {
+              "key": "D",
+              "text": "Grandparents are wiser than parents."
+            }
           ],
-          answer: "B",
-          score: 2,
-          knowledgePoint: "主旨大意 · 中心句提炼",
-          analysis: "全文回忆童年小河与十岁垂钓的闪光记忆，结尾点题“Life keeps changing like this river, but happy memories stay with us forever.”，B 项直击灵魂中心，故选 B。",
-          handout: {
-            core: "记叙文主旨找结尾议论升华句：happy memories stay with us forever。",
-            trap: "无。",
-            vocab: []
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "主旨大意 · 记叙文主旨（结尾感悟句）",
+          "analysis": "**① 读题**：主旨大意题。记叙文的主旨通常在结尾的感悟句中；正确选项要能概括全文，而不是只对应某一个细节。\n**② 定位**：全文脉络：第 1 段小河是童年的乐园 → 第 2 段十岁生日和爷爷钓鱼 → 第 3 段家乡巨变，但回忆童年仍感到快乐温暖 → 第 4 段：“Life keeps changing like this river, but happy memories stay with us forever.”（生活不断变化，但快乐的记忆会永远伴随我们。）\n**③ 推理**：前三段写的都是“童年的记忆”（小河、钓鱼、回忆童年时光）+ 末段点题 happy memories stay with us forever → 全文中心是：童年的美好记忆会永远伴随我们 = B 项 Childhood memories can stay with us forever（happy memories → childhood memories，stay with us forever 原词复现）。\n**④ 排除**：A Fishing is an important skill to learn——钓鱼只是第 2 段的一段回忆，以偏概全；C Cities should not be built near rivers——文中没有这一观点，无中生有；D Grandparents are wiser than parents——文中没有拿祖父母和父母作比较，无中生有。\n**结论**：本文的主旨是童年的记忆会永远伴随我们。官方答案：B。",
+          "handout": {
+            "core": "结尾感悟句 happy memories stay with us forever = Childhood memories can stay with us forever。",
+            "trap": "A 项只抓住了第 2 段的钓鱼情节，以偏概全。",
+            "vocab": [
+              "main idea 主旨",
+              "memory 记忆",
+              "forever 永远"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "B篇 · 回忆类记叙文：词义猜测、情感态度与主旨讲义",
+        "corePoints": [
+          "文章脉络：童年的小河（第 1 段）→ 十岁生日和爷爷钓鱼（第 2 段）→ 家乡巨变与作者的心情（第 3 段）→ 爷爷的道理与感悟（第 4 段）。",
+          "词义猜测：先看生词在句中说明谁（paradise 说明 the small river），再看后文的描写（每天去玩、看鱼听鸟），由情感色彩推出词义。",
+          "情感态度题要找“情感词 + 转折词”：I feel a little upset, but ... I still feel happy and warm，再结合末段 keep looking forward to the future，得出“失落但接受”。",
+          "记叙文主旨看结尾的感悟句：happy memories stay with us forever；只讲某一个情节（钓鱼）的选项是以偏概全。",
+          "排除技巧：与原文相反（Forget the past / Life is always the same）、程度过重（angry）、张冠李戴（把生活比作新楼）。"
+        ],
+        "vocabulary": [
+          "paradise 天堂；乐园",
+          "childhood 童年",
+          "shore 岸边",
+          "smell like 闻起来像",
+          "bamboo pole 竹竿",
+          "hometown 家乡",
+          "be different from 与……不同",
+          "upset 难过的",
+          "recall 回想起",
+          "keep doing sth 不断做某事",
+          "forever 永远",
+          "remind sb to do sth 提醒某人做某事",
+          "be thankful for 对……心怀感激",
+          "look forward to 期待"
+        ],
+        "tips": "回忆类记叙文常用“过去—现在—感悟”的结构；做态度题时不要只看一个情感词，要把 but 前后的两种情绪都考虑进去。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "The small river behind my grandmother's house was my childhood <u>paradise</u>.",
+          "zh": "奶奶家屋后的那条小河是我童年的乐园。",
+          "words": [
+            {
+              "w": "behind",
+              "pos": "prep.",
+              "zh": "在……后面"
+            },
+            {
+              "w": "childhood",
+              "pos": "n.",
+              "zh": "童年"
+            },
+            {
+              "w": "paradise",
+              "pos": "n.",
+              "zh": "天堂；乐园"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Every day after school, my friends and I would play by its clear water.",
+          "zh": "每天放学后，我和朋友们总会在清澈的河水边玩耍。",
+          "words": [
+            {
+              "w": "would",
+              "pos": "v.",
+              "zh": "（过去）总会，常常"
+            },
+            {
+              "w": "by",
+              "pos": "prep.",
+              "zh": "在……旁边"
+            },
+            {
+              "w": "clear",
+              "pos": "adj.",
+              "zh": "清澈的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We loved watching small fish swim near the shore and listening to birds sing in the trees.",
+          "zh": "我们喜欢看小鱼在岸边游来游去，听鸟儿在树上歌唱。",
+          "words": [
+            {
+              "w": "watch sb do sth",
+              "pos": "phr.",
+              "zh": "看着某人（某物）做某事"
+            },
+            {
+              "w": "shore",
+              "pos": "n.",
+              "zh": "岸；岸边"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The river smelled like wet earth and green grass—a smell I can still remember when I close my eyes.",
+          "zh": "小河散发着湿润的泥土和青草的气息——直到现在，只要闭上眼睛，我依然能想起那种气味。",
+          "words": [
+            {
+              "w": "smell like",
+              "pos": "phr.",
+              "zh": "闻起来像"
+            },
+            {
+              "w": "wet",
+              "pos": "adj.",
+              "zh": "湿的；潮湿的"
+            },
+            {
+              "w": "earth",
+              "pos": "n.",
+              "zh": "泥土；土地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "One special memory shines brightest.",
+          "zh": "其中有一段特别的记忆最为闪亮。",
+          "words": [
+            {
+              "w": "shine",
+              "pos": "v.",
+              "zh": "发光；闪耀"
+            },
+            {
+              "w": "brightest",
+              "pos": "adv.",
+              "zh": "最明亮地（bright 的最高级）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "On my tenth birthday, Grandpa taught me to fish just using a bamboo pole and some bread.",
+          "zh": "在我十岁生日那天，爷爷只用一根竹竿和一些面包就教会了我钓鱼。",
+          "words": [
+            {
+              "w": "teach sb to do sth",
+              "pos": "phr.",
+              "zh": "教某人做某事"
+            },
+            {
+              "w": "fish",
+              "pos": "v.",
+              "zh": "钓鱼；捕鱼"
+            },
+            {
+              "w": "bamboo pole",
+              "pos": "n.",
+              "zh": "竹竿"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The sun was warm on our backs as we waited quietly.",
+          "zh": "我们静静地等待着，阳光暖暖地照在我们背上。",
+          "words": [
+            {
+              "w": "as",
+              "pos": "conj.",
+              "zh": "当……时"
+            },
+            {
+              "w": "quietly",
+              "pos": "adv.",
+              "zh": "安静地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When I caught my first fish, Grandpa smiled and said, \"Good job!\"",
+          "zh": "当我钓到第一条鱼时，爷爷笑着说：“干得好！”",
+          "words": [
+            {
+              "w": "catch",
+              "pos": "v.",
+              "zh": "捉住；钓到（过去式 caught）"
+            },
+            {
+              "w": "Good job!",
+              "pos": "phr.",
+              "zh": "干得好！"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "That night, we let the fish go back into the water.",
+          "zh": "那天晚上，我们把鱼放回了水里。",
+          "words": [
+            {
+              "w": "let sb do sth",
+              "pos": "phr.",
+              "zh": "让某人（某物）做某事"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Now my hometown has changed greatly.",
+          "zh": "如今，我的家乡发生了巨大的变化。",
+          "words": [
+            {
+              "w": "hometown",
+              "pos": "n.",
+              "zh": "家乡"
+            },
+            {
+              "w": "greatly",
+              "pos": "adv.",
+              "zh": "大大地；非常"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The small and old road is gone.",
+          "zh": "那条又小又旧的路不见了。",
+          "words": [
+            {
+              "w": "be gone",
+              "pos": "phr.",
+              "zh": "不复存在；消失"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "There are completely wide and new roads.",
+          "zh": "现在是一条条又宽又新的马路。",
+          "words": [
+            {
+              "w": "completely",
+              "pos": "adv.",
+              "zh": "完全地"
+            },
+            {
+              "w": "wide",
+              "pos": "adj.",
+              "zh": "宽的；宽阔的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Standing by the roads are many tall buildings.",
+          "zh": "马路两旁矗立着许多高楼。",
+          "words": [
+            {
+              "w": "stand",
+              "pos": "v.",
+              "zh": "站立；矗立"
+            },
+            {
+              "w": "building",
+              "pos": "n.",
+              "zh": "建筑物；楼房"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It is quite different from the hometown in the past.",
+          "zh": "这和过去的家乡大不相同。",
+          "words": [
+            {
+              "w": "be different from",
+              "pos": "phr.",
+              "zh": "与……不同"
+            },
+            {
+              "w": "in the past",
+              "pos": "phr.",
+              "zh": "过去；从前"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I feel a little upset, but when I recall my childhood days, I still feel happy and warm.",
+          "zh": "我感到有点失落，但每当回想起童年时光，我依然觉得快乐又温暖。",
+          "words": [
+            {
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "难过的；心烦的"
+            },
+            {
+              "w": "recall",
+              "pos": "v.",
+              "zh": "回想起；回忆"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I always think of what my grandpa taught me: Life keeps changing like this river, but happy memories stay with us forever.",
+          "zh": "我总会想起爷爷教给我的道理：生活就像这条河一样不断变化，但快乐的记忆会永远伴随着我们。",
+          "words": [
+            {
+              "w": "think of",
+              "pos": "phr.",
+              "zh": "想起；想到"
+            },
+            {
+              "w": "keep doing sth",
+              "pos": "phr.",
+              "zh": "不断做某事"
+            },
+            {
+              "w": "stay with",
+              "pos": "phr.",
+              "zh": "伴随；和……在一起"
+            },
+            {
+              "w": "forever",
+              "pos": "adv.",
+              "zh": "永远"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When I feel sad or worried, I think of those sunny afternoons by the water.",
+          "zh": "每当我感到难过或担忧时，我就会想起在河边度过的那些阳光明媚的午后。",
+          "words": [
+            {
+              "w": "worried",
+              "pos": "adj.",
+              "zh": "担心的；担忧的"
+            },
+            {
+              "w": "sunny",
+              "pos": "adj.",
+              "zh": "阳光明媚的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The river reminds me to be thankful for the past but keep looking forward to the future.",
+          "zh": "这条河提醒我，要感恩过去，同时也要一直对未来满怀期待。",
+          "words": [
+            {
+              "w": "remind sb to do sth",
+              "pos": "phr.",
+              "zh": "提醒某人做某事"
+            },
+            {
+              "w": "be thankful for",
+              "pos": "phr.",
+              "zh": "对……心怀感激"
+            },
+            {
+              "w": "look forward to",
+              "pos": "phr.",
+              "zh": "期待；盼望"
+            },
+            {
+              "w": "future",
+              "pos": "n.",
+              "zh": "未来"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-read-c",
-      title: "II. 阅读理解 · C篇（远离手机的治愈手工：杂志拼贴画）",
-      subtitle: "共5小题，每小题2分，满分10分",
-      type: "mcq",
-      passageTitle: "C · Magazine Collaging: A Simple Art Form",
-      passage: [
+      "id": "sec-read-c",
+      "title": "II. 阅读理解 · C篇",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "type": "mcq",
+      "passage": [
         "Do you like DIY? Have you ever tried magazine collaging (拼贴画)? There's a reason why it is making a big comeback. It provides an easy way to relax and make something by hand while staying away from phones and computers.",
         "This art form, including cutting pictures out of magazines and putting them onto a piece of paper, is full of fun. One of the best things about magazine collaging is how easy it is to start. Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
         "Magazines are surely necessary materials for this hobby. If you don't have magazines at home, find cheap or free ones at thrift stores (慈善商店). You can also use junk mail, stamps, and even packaging (包装). \"These things can make your works more personalized,\" says Ms. Drewett, a professional collage artist.",
         "Once you have materials ready to go, it's time to start cutting. What you need to do is to cut out all the pictures that interest you. Then consider having a theme to plan your pictures. Drewett says, \"We explore all kinds of themes. Sometimes we focus on flowers for fun. Other times we talk about our daily life. We also get ideas from art history.\"",
-        "When the pictures are well prepared, map them out on your paper. This is a fluid process and you might move things around several times. \"I go back to my work again and again. It may take a few tries to get it right. Just follow your heart and enjoy yourself,\" as Drewett shares. Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
+        "When the pictures are well prepared, map them out on your paper. This is a <u>fluid</u> process and you might move things around several times. \"I go back to my work again and again. It may take a few tries to get it right. Just follow your heart and enjoy yourself,\" as Drewett shares. Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
         "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression. The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination."
       ],
-      questions: [
+      "questions": [
         {
-          id: "31",
-          stem: "31. Why does collaging become popular again?",
-          options: [
-            { key: "A", text: "It is relaxing and enjoyable." },
-            { key: "B", text: "It requires special training." },
-            { key: "C", text: "It is useful and challenging." },
-            { key: "D", text: "It needs expensive materials." }
+          "id": "31",
+          "stem": "31. Why does collaging become popular again?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is relaxing and enjoyable."
+            },
+            {
+              "key": "B",
+              "text": "It requires special training."
+            },
+            {
+              "key": "C",
+              "text": "It is useful and challenging."
+            },
+            {
+              "key": "D",
+              "text": "It needs expensive materials."
+            }
           ],
-          answer: "A",
-          score: 2,
-          knowledgePoint: "细节理解 · 首段因果定位",
-          analysis: "定位首段：“making a big comeback. It provides an easy way to relax and make something by hand... is full of fun.” 轻松解压又富有趣味，故选 A。",
-          handout: {
-            core: "making a big comeback = become popular again（强势回归/再度走红）；B、D 与第二段 Unlike... 正相反。",
-            trap: "无。",
-            vocab: ["make a comeback 卷土重来；再度流行", "collage 拼贴画"]
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 原因（make a big comeback）",
+          "analysis": "**① 读题**：细节理解（原因）题。题干关键词 become popular again（再次流行）→ 原文对应的说法是第 1 段的 making a big comeback（强势回归），找它后面给出的原因。\n**② 定位**：第 1 段：“There's a reason why it is making a big comeback. It provides an easy way to relax and make something by hand while staying away from phones and computers.”（它强势回归是有原因的：它提供了一种简单的方式，让人在远离手机和电脑的同时放松、亲手做点东西。）第 2 段首句：“This art form ... is full of fun.”（这种艺术形式充满乐趣。）\n**③ 推理**：题干 become popular again = 原文 make a big comeback；原文 an easy way to relax（轻松放松的方式）= 选项 relaxing，full of fun（充满乐趣）= 选项 enjoyable → A 项 It is relaxing and enjoyable（令人放松又有趣）。\n**④ 排除**：B 项 It requires special training、D 项 It needs expensive materials 与第 2 段“Unlike other hobbies that require expensive materials or training”（不像其他需要昂贵材料或训练的爱好）相反；C 项 It is useful and challenging（有用又有挑战性）——原文强调的是 how easy it is to start（入门容易），与 challenging 相反，useful 也没有提到。\n**结论**：拼贴画重新流行是因为它令人放松又有趣。官方答案：A。",
+          "handout": {
+            "core": "make a big comeback = become popular again；relax + full of fun = relaxing and enjoyable。",
+            "trap": "B、D 恰好是原文 Unlike other hobbies that require ... 所否定的内容，与原文相反。",
+            "vocab": [
+              "comeback 回归；重新流行",
+              "relaxing 令人放松的",
+              "enjoyable 有乐趣的",
+              "require 需要"
+            ]
           }
         },
         {
-          id: "32",
-          stem: "32. What does the underlined word \"fluid\" in paragraph 5 mean?",
-          options: [
-            { key: "A", text: "Boring." },
-            { key: "B", text: "Natural." },
-            { key: "C", text: "Changing." },
-            { key: "D", text: "Strange." }
+          "id": "32",
+          "stem": "32. What does the underlined word \"fluid\" in paragraph 5 mean?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Boring."
+            },
+            {
+              "key": "B",
+              "text": "Natural."
+            },
+            {
+              "key": "C",
+              "text": "Changing."
+            },
+            {
+              "key": "D",
+              "text": "Strange."
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "词义猜测 · 并列解释推理",
-          analysis: "定位第五段：“This is a fluid process and you might move things around several times.” 后半句紧跟“你可能会反复移动调整拼图位置”，可见这是一个灵活多变（Changing）的过程，故选 C。",
-          handout: {
-            core: "and 后紧跟具体动作阐释：move things around several times → fluid = changing（灵活变动的）。",
-            trap: "fluid 原意“流动的”，引申为“动态变化的（changing）”。",
-            vocab: ["fluid 灵活多变的", "map out 规划布局"]
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "词义猜测 · fluid（上下文解释）",
+          "analysis": "**① 读题**：词义猜测题。问第 5 段画线词 fluid 的意思 → 看 fluid 所在句和上下文中对这个“过程”的描述。\n**② 定位**：第 5 段：“This is a fluid process and you might move things around several times.”（这是一个 ______ 的过程，你可能要把东西挪来挪去好几次。）下文 Drewett 说：“I go back to my work again and again. It may take a few tries to get it right.”（我一次又一次回头调整作品，可能要试好几次才能弄好。）\n**③ 推理**：and 后半句是对 fluid process 的解释：move things around several times（反复挪动位置）+ again and again（一次又一次）+ a few tries（多次尝试）→ 这个过程不是一次定型，而是不断调整、变化的 → fluid 意为“不固定的、易变的” = C 项 Changing（变化的）。\n**④ 排除**：A 项 Boring（无聊的）与全文“full of fun”“enjoy yourself”矛盾；B 项 Natural（自然的）与“反复挪动”没有对应关系；D 项 Strange（奇怪的）文中没有任何线索。\n**结论**：fluid 在这里意为“不断变化的”。官方答案：C。",
+          "handout": {
+            "core": "fluid process 的解释就在 and 后面：move things around several times → changing。",
+            "trap": "不要只凭 fluid 的常见义“液体；流动的”去猜，要看上下文的解释。",
+            "vocab": [
+              "fluid 不固定的；易变的",
+              "process 过程",
+              "move around 挪来挪去",
+              "several times 好几次"
+            ]
           }
         },
         {
-          id: "33",
-          stem: "33. What is the right order of making collaging according to the text?\n①Find a theme.　②Glue the pictures to the paper.　③Map out the pictures.\n④Cut out the pictures.　⑤Prepare magazines.",
-          options: [
-            { key: "A", text: "①⑤④③②" },
-            { key: "B", text: "⑤①④②③" },
-            { key: "C", text: "⑤④①③②" },
-            { key: "D", text: "①④⑤②③" }
+          "id": "33",
+          "stem": "33. What is the right order of making collaging according to the text?\n①Find a theme.　②Glue the pictures to the paper.　③Map out the pictures.\n④Cut out the pictures.　⑤Prepare magazines.",
+          "options": [
+            {
+              "key": "A",
+              "text": "①⑤④③②"
+            },
+            {
+              "key": "B",
+              "text": "⑤①④②③"
+            },
+            {
+              "key": "C",
+              "text": "⑤④①③②"
+            },
+            {
+              "key": "D",
+              "text": "①④⑤②③"
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "步骤排序题 · 顺序连接词定位",
-          analysis: "严格按第 3—5 段流程：准备杂志材料（⑤）→ Once you have materials ready... start cutting 剪图（④）→ Then consider having a theme 确定主题（①）→ map them out 纸上排版（③）→ Finally, use the glue to stick 粘贴定型（②）。顺序为 ⑤④①③②，选 C。",
-          handout: {
-            core: "注意细节顺序：原文先剪出感兴趣的图片（④），再考虑定主题（①），不可想当然先选主题！",
-            trap: "易受常识干扰把 ① 排在 ④ 前面误选 B。",
-            vocab: ["come to life 栩栩如生"]
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 步骤排序（顺序词）",
+          "analysis": "**① 读题**：细节理解（排序）题。要把五个步骤按原文先后排好 → 第 3～5 段依次介绍制作过程，逐段找每个步骤的位置，并抓顺序词 Once / Then / When / Finally。\n**② 定位**：第 3 段：“Magazines are surely necessary materials for this hobby.”（先准备杂志）；第 4 段：“Once you have materials ready to go, it's time to start cutting. What you need to do is to cut out all the pictures that interest you. Then consider having a theme to plan your pictures.”；第 5 段：“When the pictures are well prepared, map them out on your paper.”“Finally, ... use the glue to stick them on the paper”。\n**③ 推理**：⑤ Prepare magazines（第 3 段，准备材料）→ ④ Cut out the pictures（第 4 段，材料就绪后先剪图）→ ① Find a theme（第 4 段 Then 之后，再考虑主题）→ ③ Map out the pictures（第 5 段，在纸上排布）→ ② Glue the pictures to the paper（第 5 段 Finally，最后粘贴）。顺序为 ⑤④①③②，即 C 项。\n**④ 排除**：B 项 ⑤①④②③ 把“定主题”放在“剪图片”之前，又把“粘贴”放在“排布”之前，两处都与原文不符；A 项 ①⑤④③②、D 项 ①④⑤②③ 都以“找主题”开头，但原文要先准备杂志、剪好图片，Then 之后才考虑主题。\n**结论**：正确顺序为 ⑤④①③②。官方答案：C。",
+          "handout": {
+            "core": "抓顺序词：Once（材料就绪）→ cut out → Then（主题）→ When ... map out → Finally（粘贴）。",
+            "trap": "凭常识以为“先定主题再剪图”，而原文是先剪图片，Then 才考虑主题。",
+            "vocab": [
+              "theme 主题",
+              "cut out 剪下",
+              "map out 排布；规划",
+              "glue 胶水；用胶水粘"
+            ]
           }
         },
         {
-          id: "34",
-          stem: "34. What can we learn about collaging?",
-          options: [
-            { key: "A", text: "It's all about daily life." },
-            { key: "B", text: "Little imagination is needed." },
-            { key: "C", text: "Computers can help a lot." },
-            { key: "D", text: "Anyone can take it up as a hobby." }
+          "id": "34",
+          "stem": "34. What can we learn about collaging?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's all about daily life."
+            },
+            {
+              "key": "B",
+              "text": "Little imagination is needed."
+            },
+            {
+              "key": "C",
+              "text": "Computers can help a lot."
+            },
+            {
+              "key": "D",
+              "text": "Anyone can take it up as a hobby."
+            }
           ],
-          answer: "D",
-          score: 2,
-          knowledgePoint: "细节正误排查",
-          analysis: "定位末句：“The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination.”（D 正确）。A 错（主题多样，不限于日常）；B 错（需要 active imagination）；C 错（staying away from computers）。故选 D。",
-          handout: {
-            core: "take up a hobby（养成一项爱好），末句 anyone can create their own works 精准印证 D。",
-            trap: "无。",
-            vocab: ["self-expression 自我表达", "take up 开始从事"]
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 综合理解（逐项核对）",
+          "analysis": "**① 读题**：推理判断题。题干问“关于拼贴画我们能了解到什么”，四个选项分别涉及主题、想象力、电脑、谁能参与，需要逐项回原文核对。\n**② 定位**：末段：“The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination.”（这项爱好的魅力在于，任何人只要有少量材料和活跃的想象力，就能创作出自己的作品。）第 2 段：“One of the best things about magazine collaging is how easy it is to start.”（入门很容易。）\n**③ 推理**：anyone can create their own works（任何人都能创作）+ easy to start（容易上手）+ just a few materials（材料简单）→ 任何人都可以把它当作爱好 = D 项 Anyone can take it up as a hobby（take up 意为“开始从事（某爱好）”）。\n**④ 排除**：A 项 It's all about daily life（全都与日常生活有关）——第 4 段说主题多种多样：flowers、daily life、art history，all 过于绝对；B 项 Little imagination is needed（几乎不需要想象力）与 an active imagination（活跃的想象力）相反；C 项 Computers can help a lot（电脑帮助很大）与第 1 段 staying away from phones and computers（远离手机和电脑）相反。\n**结论**：任何人都可以把拼贴画当作爱好。官方答案：D。",
+          "handout": {
+            "core": "anyone can create their own works = Anyone can take it up as a hobby。",
+            "trap": "A 项 all 太绝对（主题还有 flowers、art history）；B、C 都与原文相反。",
+            "vocab": [
+              "take up 开始从事（爱好）",
+              "imagination 想象力",
+              "active 活跃的",
+              "create 创作"
+            ]
           }
         },
         {
-          id: "35",
-          stem: "35. What can be a suitable title for the text?",
-          options: [
-            { key: "A", text: "A Simple Art Form" },
-            { key: "B", text: "A Big Discovery" },
-            { key: "C", text: "A Special Magazine" },
-            { key: "D", text: "A Beautiful Painting" }
+          "id": "35",
+          "stem": "35. What can be a suitable title for the text?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A Simple Art Form"
+            },
+            {
+              "key": "B",
+              "text": "A Big Discovery"
+            },
+            {
+              "key": "C",
+              "text": "A Special Magazine"
+            },
+            {
+              "key": "D",
+              "text": "A Beautiful Painting"
+            }
           ],
-          answer: "A",
-          score: 2,
-          knowledgePoint: "标题归纳",
-          analysis: "全文围绕杂志拼贴画这一上手简单、材料亲民、人人可享的手工艺术形式（This art form... how easy it is to start...）展开，A 项最贴切，故选 A。",
-          handout: {
-            core: "第二段原词 This art form + easy to start / just a few materials → A Simple Art Form。",
-            trap: "拼贴画不是杂志本身（C）也不是绘画（D）。",
-            vocab: []
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "主旨大意 · 最佳标题",
+          "analysis": "**① 读题**：最佳标题题。标题要同时概括全文的话题（写什么）和核心特点（怎么样），不能只对应某一段。\n**② 定位**：第 2 段：“This art form ... is full of fun. One of the best things about magazine collaging is how easy it is to start.”（这种艺术形式充满乐趣……最大的好处之一是入门容易。）同段：“you can start collaging with just a magazine, glue, and a pair of scissors”。末段：“anyone can create their own works with just a few materials and an active imagination.”\n**③ 推理**：话题：magazine collaging 是一种 art form（艺术形式）；特点：easy to start、只需杂志胶水剪刀、anyone can create → 简单 → A 项 A Simple Art Form（一种简单的艺术形式）同时概括了话题和特点。\n**④ 排除**：B 项 A Big Discovery（一项重大发现）——拼贴画是“重新流行”的老爱好，不是新发现；C 项 A Special Magazine（一本特别的杂志）——杂志只是材料，文章并不是介绍某本杂志，以偏概全；D 项 A Beautiful Painting（一幅美丽的画）——拼贴画是剪贴而成而不是绘画，文章介绍的是一种爱好而非某一件作品。\n**结论**：最佳标题是 A Simple Art Form。官方答案：A。",
+          "handout": {
+            "core": "话题 art form + 特点 easy to start → A Simple Art Form。",
+            "trap": "C 项只抓住了高频词 magazine，但杂志只是材料，不是文章的中心。",
+            "vocab": [
+              "title 标题",
+              "art form 艺术形式",
+              "simple 简单的",
+              "discovery 发现"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "C篇 · 手工爱好说明文：步骤排序与词义猜测讲义",
+        "corePoints": [
+          "文章结构：为什么重新流行（放松、远离屏幕）→ 入门简单（材料少）→ 准备材料 → 剪图、定主题 → 排布、粘贴 → 总结（重在享受与自我表达，人人可做）。",
+          "排序题抓顺序词：Once（材料就绪）→ cut out → Then（主题）→ When ... map out → Finally（粘贴），严格按原文先后，不按生活常识。",
+          "词义猜测：生词 fluid 后面 and 连接的 move things around several times 就是解释，再用 again and again、a few tries 验证 → changing。",
+          "同义转换：make a big comeback = become popular again；relax + full of fun = relaxing and enjoyable；anyone can create their own works = anyone can take it up as a hobby。",
+          "排除“与原文相反”的选项：require special training / expensive materials、Computers can help a lot、Little imagination is needed 都与原文意思相反。"
+        ],
+        "vocabulary": [
+          "collage 拼贴画",
+          "make a comeback 重新流行",
+          "stay away from 远离",
+          "unlike 不像；与……不同",
+          "require 需要",
+          "material 材料",
+          "a pair of scissors 一把剪刀",
+          "glue 胶水",
+          "personalized 个性化的",
+          "theme 主题",
+          "cut out 剪下",
+          "map out 排布；规划",
+          "fluid 不固定的；易变的",
+          "process 过程",
+          "self-expression 自我表达"
+        ],
+        "tips": "说明“怎么做”的文章，做题前先在原文中给每个步骤标上序号；词义猜测题把四个选项分别代回原句，看哪一个与前后文的解释一致。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Do you like DIY?",
+          "zh": "你喜欢 DIY（自己动手做）吗？",
+          "words": [
+            {
+              "w": "DIY",
+              "pos": "n.",
+              "zh": "自己动手做（do it yourself）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Have you ever tried magazine collaging (拼贴画)?",
+          "zh": "你有没有尝试过杂志拼贴画？",
+          "words": [
+            {
+              "w": "collage",
+              "pos": "n.",
+              "zh": "拼贴画（collaging 指制作拼贴画）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "There's a reason why it is making a big comeback.",
+          "zh": "它正在强势回归，这是有原因的。",
+          "words": [
+            {
+              "w": "reason",
+              "pos": "n.",
+              "zh": "原因；理由"
+            },
+            {
+              "w": "make a comeback",
+              "pos": "phr.",
+              "zh": "重新流行；东山再起"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It provides an easy way to relax and make something by hand while staying away from phones and computers.",
+          "zh": "它提供了一种简单的方式，让人在远离手机和电脑的同时放松身心、亲手做点东西。",
+          "words": [
+            {
+              "w": "provide",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            },
+            {
+              "w": "by hand",
+              "pos": "phr.",
+              "zh": "用手；手工"
+            },
+            {
+              "w": "stay away from",
+              "pos": "phr.",
+              "zh": "远离"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This art form, including cutting pictures out of magazines and putting them onto a piece of paper, is full of fun.",
+          "zh": "这种艺术形式包括从杂志上剪下图片、再把它们贴到一张纸上，充满了乐趣。",
+          "words": [
+            {
+              "w": "including",
+              "pos": "prep.",
+              "zh": "包括"
+            },
+            {
+              "w": "cut ... out of",
+              "pos": "phr.",
+              "zh": "从……中剪下"
+            },
+            {
+              "w": "be full of",
+              "pos": "phr.",
+              "zh": "充满"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "One of the best things about magazine collaging is how easy it is to start.",
+          "zh": "杂志拼贴画最大的好处之一，就是它入门非常容易。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
+          "zh": "和其他需要昂贵材料或专门训练的爱好不同，只要有一本杂志、一些胶水和一把剪刀，你就可以开始做拼贴画了。",
+          "words": [
+            {
+              "w": "unlike",
+              "pos": "prep.",
+              "zh": "不像；与……不同"
+            },
+            {
+              "w": "require",
+              "pos": "v.",
+              "zh": "需要；要求"
+            },
+            {
+              "w": "material",
+              "pos": "n.",
+              "zh": "材料"
+            },
+            {
+              "w": "training",
+              "pos": "n.",
+              "zh": "训练；培训"
+            },
+            {
+              "w": "a pair of scissors",
+              "pos": "phr.",
+              "zh": "一把剪刀"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Magazines are surely necessary materials for this hobby.",
+          "zh": "杂志当然是这项爱好的必备材料。",
+          "words": [
+            {
+              "w": "surely",
+              "pos": "adv.",
+              "zh": "当然；无疑"
+            },
+            {
+              "w": "necessary",
+              "pos": "adj.",
+              "zh": "必要的；必需的"
+            },
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "If you don't have magazines at home, find cheap or free ones at thrift stores (慈善商店).",
+          "zh": "如果你家里没有杂志，可以去慈善商店找一些便宜或免费的。",
+          "words": [
+            {
+              "w": "cheap",
+              "pos": "adj.",
+              "zh": "便宜的"
+            },
+            {
+              "w": "free",
+              "pos": "adj.",
+              "zh": "免费的"
+            },
+            {
+              "w": "thrift store",
+              "pos": "n.",
+              "zh": "慈善商店（出售捐赠的二手物品）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You can also use junk mail, stamps, and even packaging (包装).",
+          "zh": "你还可以用广告信件、邮票，甚至包装材料。",
+          "words": [
+            {
+              "w": "junk mail",
+              "pos": "n.",
+              "zh": "垃圾邮件（指寄来的广告宣传品）"
+            },
+            {
+              "w": "stamp",
+              "pos": "n.",
+              "zh": "邮票"
+            },
+            {
+              "w": "packaging",
+              "pos": "n.",
+              "zh": "包装（材料）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"These things can make your works more personalized,\" says Ms. Drewett, a professional collage artist.",
+          "zh": "“这些东西能让你的作品更有个性。”专业拼贴艺术家 Drewett 女士说。",
+          "words": [
+            {
+              "w": "work",
+              "pos": "n.",
+              "zh": "作品"
+            },
+            {
+              "w": "personalized",
+              "pos": "adj.",
+              "zh": "个性化的"
+            },
+            {
+              "w": "professional",
+              "pos": "adj.",
+              "zh": "专业的；职业的"
+            },
+            {
+              "w": "artist",
+              "pos": "n.",
+              "zh": "艺术家"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Once you have materials ready to go, it's time to start cutting.",
+          "zh": "一旦材料准备就绪，就该开始剪了。",
+          "words": [
+            {
+              "w": "once",
+              "pos": "conj.",
+              "zh": "一旦"
+            },
+            {
+              "w": "ready to go",
+              "pos": "phr.",
+              "zh": "准备就绪"
+            },
+            {
+              "w": "it's time to do sth",
+              "pos": "phr.",
+              "zh": "是做某事的时候了"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "What you need to do is to cut out all the pictures that interest you.",
+          "zh": "你需要做的，是把所有让你感兴趣的图片都剪下来。",
+          "words": [
+            {
+              "w": "cut out",
+              "pos": "phr.",
+              "zh": "剪下"
+            },
+            {
+              "w": "interest",
+              "pos": "v.",
+              "zh": "使感兴趣"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Then consider having a theme to plan your pictures.",
+          "zh": "然后考虑定一个主题来规划你的图片。",
+          "words": [
+            {
+              "w": "consider doing sth",
+              "pos": "phr.",
+              "zh": "考虑做某事"
+            },
+            {
+              "w": "theme",
+              "pos": "n.",
+              "zh": "主题"
+            },
+            {
+              "w": "plan",
+              "pos": "v.",
+              "zh": "规划；计划"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Drewett says, \"We explore all kinds of themes.",
+          "zh": "Drewett 说：“我们会探索各种各样的主题。",
+          "words": [
+            {
+              "w": "explore",
+              "pos": "v.",
+              "zh": "探索"
+            },
+            {
+              "w": "all kinds of",
+              "pos": "phr.",
+              "zh": "各种各样的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sometimes we focus on flowers for fun.",
+          "zh": "有时我们为了好玩，专门以花为主题。",
+          "words": [
+            {
+              "w": "focus on",
+              "pos": "phr.",
+              "zh": "专注于；以……为重点"
+            },
+            {
+              "w": "for fun",
+              "pos": "phr.",
+              "zh": "为了好玩"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Other times we talk about our daily life.",
+          "zh": "另一些时候，我们会讲讲自己的日常生活。",
+          "words": [
+            {
+              "w": "daily life",
+              "pos": "n.",
+              "zh": "日常生活"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We also get ideas from art history.\"",
+          "zh": "我们也会从艺术史中获取灵感。”",
+          "words": [
+            {
+              "w": "get ideas from",
+              "pos": "phr.",
+              "zh": "从……中获得灵感"
+            },
+            {
+              "w": "history",
+              "pos": "n.",
+              "zh": "历史"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "When the pictures are well prepared, map them out on your paper.",
+          "zh": "图片准备好之后，就在纸上把它们排布好。",
+          "words": [
+            {
+              "w": "prepare",
+              "pos": "v.",
+              "zh": "准备"
+            },
+            {
+              "w": "map out",
+              "pos": "phr.",
+              "zh": "规划；（在纸上）排布"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "This is a <u>fluid</u> process and you might move things around several times.",
+          "zh": "这是一个不断变化的过程，你可能要把东西挪来挪去好几次。",
+          "words": [
+            {
+              "w": "fluid",
+              "pos": "adj.",
+              "zh": "流动的；不固定的；易变的"
+            },
+            {
+              "w": "process",
+              "pos": "n.",
+              "zh": "过程"
+            },
+            {
+              "w": "move around",
+              "pos": "phr.",
+              "zh": "来回移动；挪动"
+            },
+            {
+              "w": "several",
+              "pos": "adj.",
+              "zh": "几个；数个"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"I go back to my work again and again.",
+          "zh": "“我会一次又一次地回过头来调整我的作品。",
+          "words": [
+            {
+              "w": "go back to",
+              "pos": "phr.",
+              "zh": "回到；重新回到"
+            },
+            {
+              "w": "again and again",
+              "pos": "phr.",
+              "zh": "一次又一次地"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It may take a few tries to get it right.",
+          "zh": "可能要试好几次才能把它弄好。",
+          "words": [
+            {
+              "w": "try",
+              "pos": "n.",
+              "zh": "尝试"
+            },
+            {
+              "w": "get it right",
+              "pos": "phr.",
+              "zh": "把它做对；弄好"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Just follow your heart and enjoy yourself,\" as Drewett shares.",
+          "zh": "只要跟随自己的内心，尽情享受就好。”正如 Drewett 所分享的那样。",
+          "words": [
+            {
+              "w": "follow one's heart",
+              "pos": "phr.",
+              "zh": "跟随内心"
+            },
+            {
+              "w": "enjoy oneself",
+              "pos": "phr.",
+              "zh": "玩得开心；尽情享受"
+            },
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
+          "zh": "最后，当一切看起来都满意时，用胶水把它们粘在纸上，你的艺术作品就栩栩如生地呈现出来了。",
+          "words": [
+            {
+              "w": "stick",
+              "pos": "v.",
+              "zh": "粘贴"
+            },
+            {
+              "w": "glue",
+              "pos": "n.",
+              "zh": "胶水"
+            },
+            {
+              "w": "work of art",
+              "pos": "n.",
+              "zh": "艺术品"
+            },
+            {
+              "w": "come to life",
+              "pos": "phr.",
+              "zh": "变得生动；活起来"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression.",
+          "zh": "杂志拼贴画的重点不在于追求完美，而更在于享受动手制作和自我表达的过程。",
+          "words": [
+            {
+              "w": "less about ... more about",
+              "pos": "phr.",
+              "zh": "与其说是关于……，不如说是关于……"
+            },
+            {
+              "w": "perfection",
+              "pos": "n.",
+              "zh": "完美"
+            },
+            {
+              "w": "act",
+              "pos": "n.",
+              "zh": "行为；行动"
+            },
+            {
+              "w": "self-expression",
+              "pos": "n.",
+              "zh": "自我表达"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination.",
+          "zh": "这项爱好的魅力在于，任何人只要有少量材料和活跃的想象力，就能创作出属于自己的作品。",
+          "words": [
+            {
+              "w": "beauty",
+              "pos": "n.",
+              "zh": "美妙之处；魅力"
+            },
+            {
+              "w": "create",
+              "pos": "v.",
+              "zh": "创作；创造"
+            },
+            {
+              "w": "active",
+              "pos": "adj.",
+              "zh": "活跃的；积极的"
+            },
+            {
+              "w": "imagination",
+              "pos": "n.",
+              "zh": "想象力"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-read-d",
-      title: "II. 阅读理解 · D篇（城市热岛效应与树木的天然降温作用）",
-      subtitle: "共5小题，每小题2分，满分10分",
-      type: "mcq",
-      passageTitle: "D · Trees and the Urban Heat Island Effect",
-      passage: [
+      "id": "sec-read-d",
+      "title": "II. 阅读理解 · D篇",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "type": "mcq",
+      "passageTitle": "D · Trees and the Urban Heat Island Effect",
+      "passage": [
         "On a hot summer afternoon, cities and towns are usually hotter than the nearby countryside areas. This is not just a feeling. Some cities can be as much as 7°C hotter. Scientists call this the \"urban heat island\" effect (城市热岛效应).",
         "This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat from sunlight during the day. Instead of cooling quickly after sunset, these materials slowly give out the stored heat back into the air. As a result, cities remain warm for a lot longer. In certain situations, high temperatures can even be deadly.",
         "To cut urban heat, many cities have turned to trees, which work like natural air conditioners in two main ways: First, they provide shade (树荫), preventing streets and buildings from heating up too much. Second, trees cool the air through a process called transpiration—water inside the leaves enters the air, lowering temperatures nearby.",
@@ -369,111 +1867,722 @@ window.JINAN_PAPERS.push({
         "However, scientists warn that planting trees alone cannot completely solve the problem. Even with large planting projects, urban trees may cut down only a bit of heat by the middle of this century. Because of this, experts believe cities need more solutions. For example, reflective building materials can help. At the same time, ways of cutting greenhouse gas (气体) remain necessary.",
         "Trees are powerful and valuable. They cool cities, improve air quality and make urban life more comfortable. But in a warming world, they work best as part of a larger plan rather than as the only answer."
       ],
-      questions: [
+      "questions": [
         {
-          id: "36",
-          stem: "36. What makes cities hotter than countryside areas?",
-          options: [
-            { key: "A", text: "Water pollution." },
-            { key: "B", text: "Urban buildings." },
-            { key: "C", text: "Strong sunlight." },
-            { key: "D", text: "Waste materials." }
+          "id": "36",
+          "stem": "36. What makes cities hotter than countryside areas?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Water pollution."
+            },
+            {
+              "key": "B",
+              "text": "Urban buildings."
+            },
+            {
+              "key": "C",
+              "text": "Strong sunlight."
+            },
+            {
+              "key": "D",
+              "text": "Waste materials."
+            }
           ],
-          answer: "B",
-          score: 2,
-          knowledgePoint: "细节理解 · 成因定位",
-          analysis: "定位第二段首句：“This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat... slowly give out the stored heat”，城市建筑材料白天吸热、日落后缓慢放热导致城市比乡村热，故选 B。",
-          handout: {
-            core: "city buildings = urban buildings（城市建筑）。",
-            trap: "D 项把建筑材料（building materials）偷换成了废料（waste materials）。",
-            vocab: ["urban 城市的", "give out 释放出"]
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 原因（城市热岛效应的成因）",
+          "analysis": "**① 读题**：细节理解（原因）题。题干问“是什么让城市比乡村地区更热”→ 第 1 段提出现象（城市更热，即城市热岛效应），第 2 段解释原因。\n**② 定位**：第 2 段：“This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat from sunlight during the day. Instead of cooling quickly after sunset, these materials slowly give out the stored heat back into the air. As a result, cities remain warm for a lot longer.”（这种效应与城市建筑所用的材料密切相关，这些材料白天从阳光中吸收大量热量……日落后不是很快冷却，而是慢慢把热量释放回空气中。因此城市保持温暖的时间要长得多。）\n**③ 推理**：This effect = 城市比乡村热；原因 = materials used in city buildings（城市建筑的材料）白天吸热、晚上慢慢放热 → As a result 城市一直很热 → 让城市更热的是城市建筑 = B 项 Urban buildings（urban = city，城市的）。\n**④ 排除**：C Strong sunlight——阳光同样照在乡村，它只是热量的来源；城市之所以比乡村热，是因为建筑材料把阳光的热量吸收、储存后再慢慢释放；A Water pollution（水污染）文中没有提到，无中生有；D Waste materials（废料）偷换概念，原文是 materials used in city buildings（建筑所用的材料），不是废弃材料。\n**结论**：城市建筑使城市比乡村更热。官方答案：B。",
+          "handout": {
+            "core": "This effect is closely connected with the materials used in city buildings → Urban buildings。",
+            "trap": "C 项 sunlight 只是热量的来源，城乡都有阳光，不能解释“城市比乡村热”；D 项把建筑材料偷换成了废料。",
+            "vocab": [
+              "urban 城市的",
+              "material 材料",
+              "take in 吸收",
+              "give out 释放"
+            ]
           }
         },
         {
-          id: "37",
-          stem: "37. What is paragraph 3 mainly about regarding trees?",
-          options: [
-            { key: "A", text: "How they cut greenhouse gas." },
-            { key: "B", text: "How they clean air in cities." },
-            { key: "C", text: "How they cool the nearby areas." },
-            { key: "D", text: "How they protect the environment." }
+          "id": "37",
+          "stem": "37. What is paragraph 3 mainly about regarding trees?",
+          "options": [
+            {
+              "key": "A",
+              "text": "How they cut greenhouse gas."
+            },
+            {
+              "key": "B",
+              "text": "How they clean air in cities."
+            },
+            {
+              "key": "C",
+              "text": "How they cool the nearby areas."
+            },
+            {
+              "key": "D",
+              "text": "How they protect the environment."
+            }
           ],
-          answer: "C",
-          score: 2,
-          knowledgePoint: "段落主旨 · 机制归纳",
-          analysis: "第三段解释树木宛如天然空调通过两大途径降温：一是提供树荫遮阳，二是通过叶片蒸腾作用（transpiration）降低周边温度，故选 C。",
-          handout: {
-            core: "natural air conditioners + First... shade + Second... transpiration = 如何给周边降温（cool the nearby areas）。",
-            trap: "无。",
-            vocab: ["transpiration 蒸腾作用", "shade 树荫"]
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "主旨大意 · 段落大意（主题句 + First / Second）",
+          "analysis": "**① 读题**：段落大意题。问第 3 段关于树木主要讲了什么 → 找本段主题句和展开的层次。\n**② 定位**：第 3 段首句：“To cut urban heat, many cities have turned to trees, which work like natural air conditioners in two main ways”（为了减少城市热量，许多城市求助于树木，树木像天然空调一样，主要通过两种方式起作用）；接着“First, they provide shade, preventing streets and buildings from heating up too much.”（第一，提供树荫，防止街道和建筑升温太多。）“Second, trees cool the air through a process called transpiration ... lowering temperatures nearby.”（第二，通过蒸腾作用给空气降温……降低周围的温度。）\n**③ 推理**：主题句 natural air conditioners（天然空调）+ First 树荫防止升温 + Second 蒸腾作用降温 → 全段讲的是树木“如何降温”的两种方式；lowering temperatures nearby（降低周围温度）= 选项 C How they cool the nearby areas（它们如何给周边地区降温）。\n**④ 排除**：A How they cut greenhouse gas——温室气体出现在第 5 段，而且那里说的是种树以外的办法；B How they clean air in cities——improve air quality（改善空气质量）出现在第 6 段，第 3 段讲的是降温；D How they protect the environment（如何保护环境）范围太大，没有点出“降温”这一核心。\n**结论**：第 3 段主要讲树木如何给周边地区降温。官方答案：C。",
+          "handout": {
+            "core": "natural air conditioners + First（shade）+ Second（transpiration）→ 树木如何降温。",
+            "trap": "B 项 clean air 出现在末段，不是第 3 段的内容；D 项范围过大。",
+            "vocab": [
+              "air conditioner 空调",
+              "shade 树荫",
+              "transpiration 蒸腾作用",
+              "lower 降低"
+            ]
           }
         },
         {
-          id: "38",
-          stem: "38. Why does the writer list numbers in paragraph 4?",
-          options: [
-            { key: "A", text: "To collect the data of tree cover." },
-            { key: "B", text: "To show the influence of trees." },
-            { key: "C", text: "To praise researchers' hard work." },
-            { key: "D", text: "To make predictions of the effect." }
+          "id": "38",
+          "stem": "38. Why does the writer list numbers in paragraph 4?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To collect the data of tree cover."
+            },
+            {
+              "key": "B",
+              "text": "To show the influence of trees."
+            },
+            {
+              "key": "C",
+              "text": "To praise researchers' hard work."
+            },
+            {
+              "key": "D",
+              "text": "To make predictions of the effect."
+            }
           ],
-          answer: "B",
-          score: 2,
-          knowledgePoint: "写作手法 · 列数字目的",
-          analysis: "第四段首句开宗明义“To understand how effective trees really are”，随后用近 9,000 座城市数据、减缓近 50% 热岛效应、降温 0.5~1.5°C 直观呈现树木的降温影响力，末句再呼应“have an influence on city heat”，故选 B。",
-          handout: {
-            core: "how effective trees really are + have an influence on city heat 锁定 B。",
-            trap: "无。",
-            vocab: ["have an influence on 对……有影响"]
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 写作手法（列数字的目的）",
+          "analysis": "**① 读题**：写作手法（目的）题。问作者在第 4 段列出数字的用意 → 看第 4 段开头的目的状语和数字最后说明了什么。\n**② 定位**：第 4 段首句：“To understand how effective trees really are, researchers studied ... data from nearly 9,000 cities”（为了弄清树木到底有多有效，研究人员研究了近 9000 个城市的数据）；“Trees reduce the \"urban heat island\" effect by almost 50%”（树木使城市热岛效应减弱了近 50%）；“trees can lower temperatures by about 0.5~1.5°C in many places, which can have an influence on city heat”（树木在许多地方能降温约 0.5～1.5℃，这会对城市的高温产生影响）。\n**③ 推理**：数字 9,000 cities、almost 50%、0.5~1.5°C 都是在回答 how effective trees really are（树木到底有多有效）→ 段末落在 have an influence on city heat（对城市高温有影响）→ 列数字是为了具体、有说服力地展示树木的降温作用 = B 项 To show the influence of trees（展示树木的影响）。\n**④ 排除**：A To collect the data of tree cover——收集数据是研究人员做的事，题目问的是作者列数字的目的，混淆了对象；C To praise researchers' hard work——文中没有赞扬研究人员辛苦的语句，无中生有；D To make predictions of the effect——第 4 段的数字都是研究得出的结果，对未来的预测（by the middle of this century）出现在第 5 段。\n**结论**：列数字是为了说明树木的影响。官方答案：B。",
+          "handout": {
+            "core": "数字回答的是 how effective trees really are，段末 have an influence on city heat → To show the influence of trees。",
+            "trap": "A 项是研究人员的行为，不是作者列数字的目的；D 项的“预测”在第 5 段。",
+            "vocab": [
+              "effective 有效的",
+              "data 数据",
+              "influence 影响",
+              "prediction 预测"
+            ]
           }
         },
         {
-          id: "39",
-          stem: "39. What does the writer suggest in the last two paragraphs?",
-          options: [
-            { key: "A", text: "More plans are needed to cut heat." },
-            { key: "B", text: "Trees help to solve every problem." },
-            { key: "C", text: "Experts have done enough research." },
-            { key: "D", text: "Green spaces will increase greatly." }
+          "id": "39",
+          "stem": "39. What does the writer suggest in the last two paragraphs?",
+          "options": [
+            {
+              "key": "A",
+              "text": "More plans are needed to cut heat."
+            },
+            {
+              "key": "B",
+              "text": "Trees help to solve every problem."
+            },
+            {
+              "key": "C",
+              "text": "Experts have done enough research."
+            },
+            {
+              "key": "D",
+              "text": "Green spaces will increase greatly."
+            }
           ],
-          answer: "A",
-          score: 2,
-          knowledgePoint: "细节概括 · 结尾建议",
-          analysis: "后两段指出单靠种树无法彻底解决热岛问题，“experts believe cities need more solutions... work best as part of a larger plan rather than as the only answer”，如反光建材、减少温室气体等综合方案，故选 A。",
-          handout: {
-            core: "need more solutions + part of a larger plan = More plans are needed to cut heat。",
-            trap: "B 项与 planting trees alone cannot completely solve the problem 直接相反。",
-            vocab: ["reflective building materials 反光建筑材料", "greenhouse gas 温室气体"]
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 作者观点（However 之后的结论）",
+          "analysis": "**① 读题**：推理判断（作者观点）题。范围是最后两段（第 5、6 段），找作者的建议。\n**② 定位**：第 5 段：“However, scientists warn that planting trees alone cannot completely solve the problem. ... Because of this, experts believe cities need more solutions. For example, reflective building materials can help. At the same time, ways of cutting greenhouse gas remain necessary.”（然而，科学家警告仅靠种树不能彻底解决问题……因此专家认为城市需要更多的解决办法，例如反光建材；同时，减少温室气体的方法也仍然必要。）第 6 段末句：“they work best as part of a larger plan rather than as the only answer.”（树木最好作为一个更大计划的一部分，而不是唯一的答案。）\n**③ 推理**：However 转折：种树 alone（单靠种树）不够 → need more solutions（需要更多办法）+ part of a larger plan（更大计划的一部分）→ 作者的建议是：除了种树，还需要更多降温的计划和措施 = A 项 More plans are needed to cut heat（需要更多计划来减少热量）。\n**④ 排除**：B Trees help to solve every problem 与 planting trees alone cannot completely solve the problem、rather than as the only answer 相反；C Experts have done enough research——文中没有说研究已经足够，无中生有；D Green spaces will increase greatly——文中没有预测绿地会大量增加，反而说到本世纪中叶城市树木也只能减少一点点热量。\n**结论**：作者认为需要更多的计划来降温。官方答案：A。",
+          "handout": {
+            "core": "planting trees alone cannot ... + need more solutions + part of a larger plan = More plans are needed to cut heat。",
+            "trap": "B 项 every problem 与 alone cannot completely solve / not the only answer 正好相反。",
+            "vocab": [
+              "solution 解决办法",
+              "reflective 反光的",
+              "greenhouse gas 温室气体",
+              "rather than 而不是"
+            ]
           }
         },
         {
-          id: "40",
-          stem: "40. Which section of a website is the text probably taken from?",
-          options: [
-            { key: "A", text: "Travel." },
-            { key: "B", text: "Technology." },
-            { key: "C", text: "Custom." },
-            { key: "D", text: "Environment." }
+          "id": "40",
+          "stem": "40. Which section of a website is the text probably taken from?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Travel."
+            },
+            {
+              "key": "B",
+              "text": "Technology."
+            },
+            {
+              "key": "C",
+              "text": "Custom."
+            },
+            {
+              "key": "D",
+              "text": "Environment."
+            }
           ],
-          answer: "D",
-          score: 2,
-          knowledgePoint: "文章出处 · 环保生态板块",
-          analysis: "全文讨论城市热岛效应、植树绿化降温、空气质量改善与温室气体减排，典型出自 Environment（环境）板块，故选 D。",
-          handout: {
-            core: "urban heat island / trees / greenhouse gas / warming world → Environment。",
-            trap: "无。",
-            vocab: []
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 文章出处（网站栏目）",
+          "analysis": "**① 读题**：文章出处题。根据全文话题判断这篇文章最可能来自网站的哪个栏目。\n**② 定位**：全文关键词：第 1 段 urban heat island effect（城市热岛效应）；第 2 段 materials、heat；第 3 段 trees、shade（树荫）、transpiration（蒸腾作用）；第 5 段 greenhouse gas（温室气体）；第 6 段 improve air quality（改善空气质量）、in a warming world（在日益变暖的世界里）。\n**③ 推理**：城市高温 + 树木降温 + 温室气体 + 空气质量 + 气候变暖 → 这些都属于“环境”话题 → 文章最可能出自 D 项 Environment（环境）栏目。\n**④ 排除**：A Travel（旅游）——文章没有介绍任何旅游目的地或出行信息；B Technology（科技）——虽然提到 reflective building materials（反光建材），但只是一个例子，文章主体是树木与城市高温，不是介绍科技成果；C Custom（风俗）——与风俗习惯无关。\n**结论**：本文最可能出自网站的环境栏目。官方答案：D。",
+          "handout": {
+            "core": "urban heat / trees / greenhouse gas / air quality / warming world → Environment。",
+            "trap": "B 项只抓住了 reflective building materials 这一个例子，以偏概全。",
+            "vocab": [
+              "environment 环境",
+              "technology 科技",
+              "custom 风俗；习惯",
+              "section （网站、报纸的）栏目"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "D篇 · 科普说明文：因果细节、段落大意、写作手法与出处讲义",
+        "corePoints": [
+          "文章结构：现象（城市比乡村热 = 城市热岛效应）→ 原因（建筑材料白天吸热、夜里放热）→ 对策（树木像天然空调：树荫 + 蒸腾作用）→ 数据证明（近 9000 个城市、减弱近 50%）→ 局限（仅靠种树不够，需要更多办法）→ 总结（树木最好作为更大计划的一部分）。",
+          "原因题找因果标志：This effect is closely connected with ...、As a result；注意“热量的来源（阳光）”不等于“城市更热的原因（建筑材料）”。",
+          "段落大意题找主题句 + 层次词：natural air conditioners in two main ways → First ... Second ...，概括为“树木如何降温”。",
+          "列数字的目的看数字前后的句子：To understand how effective trees really are ... have an influence on city heat → 说明树木的作用。",
+          "观点题抓转折词 However 和结论句：planting trees alone cannot ... / need more solutions / part of a larger plan rather than the only answer。",
+          "出处题看全文关键词：urban heat、trees、greenhouse gas、air quality、warming world → Environment。"
+        ],
+        "vocabulary": [
+          "urban 城市的",
+          "countryside 乡村",
+          "effect 效应；影响",
+          "material 材料",
+          "take in 吸收",
+          "give out 释放",
+          "as a result 因此",
+          "turn to 求助于",
+          "shade 树荫",
+          "prevent ... from doing 阻止……做某事",
+          "effective 有效的",
+          "data 数据",
+          "have an influence on 对……有影响",
+          "solution 解决办法",
+          "greenhouse gas 温室气体"
+        ],
+        "tips": "科普文生词多，先抓每段首句弄清“现象—原因—对策—局限”的层次，再回到具体句子找答案；括号里的中文注释能帮你扫清生词障碍。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Trees and the Urban Heat Island Effect",
+          "zh": "树木与城市热岛效应",
+          "words": [
+            {
+              "w": "urban",
+              "pos": "adj.",
+              "zh": "城市的"
+            },
+            {
+              "w": "effect",
+              "pos": "n.",
+              "zh": "效应；影响"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "On a hot summer afternoon, cities and towns are usually hotter than the nearby countryside areas.",
+          "zh": "在炎热的夏日午后，城镇通常比附近的乡村地区更热。",
+          "words": [
+            {
+              "w": "nearby",
+              "pos": "adj.",
+              "zh": "附近的"
+            },
+            {
+              "w": "countryside",
+              "pos": "n.",
+              "zh": "乡村；农村"
+            },
+            {
+              "w": "area",
+              "pos": "n.",
+              "zh": "地区；区域"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This is not just a feeling.",
+          "zh": "这不仅仅是一种感觉。",
+          "words": [
+            {
+              "w": "not just",
+              "pos": "phr.",
+              "zh": "不仅仅"
+            },
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感觉"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Some cities can be as much as 7°C hotter.",
+          "zh": "有些城市的气温可能高出多达 7 摄氏度。",
+          "words": [
+            {
+              "w": "as much as",
+              "pos": "phr.",
+              "zh": "多达"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Scientists call this the \"urban heat island\" effect (城市热岛效应).",
+          "zh": "科学家把这种现象称为“城市热岛效应”。",
+          "words": [
+            {
+              "w": "scientist",
+              "pos": "n.",
+              "zh": "科学家"
+            },
+            {
+              "w": "call sb/sth sth",
+              "pos": "phr.",
+              "zh": "把……称作……"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat from sunlight during the day.",
+          "zh": "这种效应与城市建筑所使用的材料密切相关，这些材料白天通常会从阳光中吸收大量的热量。",
+          "words": [
+            {
+              "w": "closely",
+              "pos": "adv.",
+              "zh": "密切地；紧密地"
+            },
+            {
+              "w": "be connected with",
+              "pos": "phr.",
+              "zh": "与……有关联"
+            },
+            {
+              "w": "material",
+              "pos": "n.",
+              "zh": "材料"
+            },
+            {
+              "w": "take in",
+              "pos": "phr.",
+              "zh": "吸收"
+            },
+            {
+              "w": "large amounts of",
+              "pos": "phr.",
+              "zh": "大量的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Instead of cooling quickly after sunset, these materials slowly give out the stored heat back into the air.",
+          "zh": "这些材料在日落后并不会很快冷却下来，而是慢慢地把储存的热量释放回空气中。",
+          "words": [
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "sunset",
+              "pos": "n.",
+              "zh": "日落"
+            },
+            {
+              "w": "give out",
+              "pos": "phr.",
+              "zh": "释放；发出"
+            },
+            {
+              "w": "store",
+              "pos": "v.",
+              "zh": "储存"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As a result, cities remain warm for a lot longer.",
+          "zh": "因此，城市保持温暖的时间要长得多。",
+          "words": [
+            {
+              "w": "as a result",
+              "pos": "phr.",
+              "zh": "因此；结果"
+            },
+            {
+              "w": "remain",
+              "pos": "v.",
+              "zh": "保持；仍然是"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In certain situations, high temperatures can even be deadly.",
+          "zh": "在某些情况下，高温甚至可能致命。",
+          "words": [
+            {
+              "w": "certain",
+              "pos": "adj.",
+              "zh": "某些；某种"
+            },
+            {
+              "w": "situation",
+              "pos": "n.",
+              "zh": "情况；处境"
+            },
+            {
+              "w": "temperature",
+              "pos": "n.",
+              "zh": "温度；气温"
+            },
+            {
+              "w": "deadly",
+              "pos": "adj.",
+              "zh": "致命的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "To cut urban heat, many cities have turned to trees, which work like natural air conditioners in two main ways: First, they provide shade (树荫), preventing streets and buildings from heating up too much.",
+          "zh": "为了减少城市的热量，许多城市求助于树木。树木就像天然的空调，主要通过两种方式起作用：第一，它们提供树荫，防止街道和建筑物温度升得太高。",
+          "words": [
+            {
+              "w": "cut",
+              "pos": "v.",
+              "zh": "减少；削减"
+            },
+            {
+              "w": "turn to",
+              "pos": "phr.",
+              "zh": "求助于；转向"
+            },
+            {
+              "w": "air conditioner",
+              "pos": "n.",
+              "zh": "空调"
+            },
+            {
+              "w": "provide",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "shade",
+              "pos": "n.",
+              "zh": "树荫；阴凉处"
+            },
+            {
+              "w": "prevent ... from doing sth",
+              "pos": "phr.",
+              "zh": "阻止……做某事"
+            },
+            {
+              "w": "heat up",
+              "pos": "phr.",
+              "zh": "变热；升温"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, trees cool the air through a process called transpiration—water inside the leaves enters the air, lowering temperatures nearby.",
+          "zh": "第二，树木通过一种叫作“蒸腾作用”的过程给空气降温——叶子里的水分进入空气中，从而降低周围的温度。",
+          "words": [
+            {
+              "w": "cool",
+              "pos": "v.",
+              "zh": "使变凉；冷却"
+            },
+            {
+              "w": "process",
+              "pos": "n.",
+              "zh": "过程"
+            },
+            {
+              "w": "transpiration",
+              "pos": "n.",
+              "zh": "（植物的）蒸腾作用"
+            },
+            {
+              "w": "leaf",
+              "pos": "n.",
+              "zh": "叶子（复数 leaves）"
+            },
+            {
+              "w": "lower",
+              "pos": "v.",
+              "zh": "降低"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "To understand how effective trees really are, researchers studied air temperature and tree cover data (数据) from nearly 9,000 cities and the findings were surprising.",
+          "zh": "为了弄清树木到底有多大作用，研究人员研究了近 9000 个城市的气温和树木覆盖数据，结果令人惊讶。",
+          "words": [
+            {
+              "w": "effective",
+              "pos": "adj.",
+              "zh": "有效的"
+            },
+            {
+              "w": "researcher",
+              "pos": "n.",
+              "zh": "研究人员"
+            },
+            {
+              "w": "data",
+              "pos": "n.",
+              "zh": "数据"
+            },
+            {
+              "w": "finding",
+              "pos": "n.",
+              "zh": "发现；研究结果"
+            },
+            {
+              "w": "surprising",
+              "pos": "adj.",
+              "zh": "令人惊讶的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Trees reduce the \"urban heat island\" effect by almost 50% all over the world.",
+          "zh": "在全世界范围内，树木使“城市热岛效应”减弱了将近 50%。",
+          "words": [
+            {
+              "w": "reduce",
+              "pos": "v.",
+              "zh": "减少；降低"
+            },
+            {
+              "w": "all over the world",
+              "pos": "phr.",
+              "zh": "全世界"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Since cities are usually 1~3°C hotter than nearby countryside areas, trees can lower temperatures by about 0.5~1.5°C in many places, which can have an influence on city heat during the long hot summer.",
+          "zh": "由于城市通常比附近的乡村地区高 1～3 摄氏度，而树木在许多地方能把温度降低约 0.5～1.5 摄氏度，这在漫长炎热的夏天里能对城市的高温产生影响。",
+          "words": [
+            {
+              "w": "since",
+              "pos": "conj.",
+              "zh": "因为；既然"
+            },
+            {
+              "w": "have an influence on",
+              "pos": "phr.",
+              "zh": "对……有影响"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "However, scientists warn that planting trees alone cannot completely solve the problem.",
+          "zh": "然而，科学家警告说，仅靠种树并不能彻底解决这个问题。",
+          "words": [
+            {
+              "w": "warn",
+              "pos": "v.",
+              "zh": "警告"
+            },
+            {
+              "w": "alone",
+              "pos": "adv.",
+              "zh": "仅仅；单单"
+            },
+            {
+              "w": "completely",
+              "pos": "adv.",
+              "zh": "完全地；彻底地"
+            },
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Even with large planting projects, urban trees may cut down only a bit of heat by the middle of this century.",
+          "zh": "即使有大规模的植树项目，到本世纪中叶，城市树木可能也只能减少一点点热量。",
+          "words": [
+            {
+              "w": "project",
+              "pos": "n.",
+              "zh": "项目；工程"
+            },
+            {
+              "w": "cut down",
+              "pos": "phr.",
+              "zh": "减少"
+            },
+            {
+              "w": "a bit of",
+              "pos": "phr.",
+              "zh": "一点儿"
+            },
+            {
+              "w": "century",
+              "pos": "n.",
+              "zh": "世纪"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Because of this, experts believe cities need more solutions.",
+          "zh": "正因为如此，专家们认为城市需要更多的解决办法。",
+          "words": [
+            {
+              "w": "because of",
+              "pos": "phr.",
+              "zh": "因为；由于"
+            },
+            {
+              "w": "expert",
+              "pos": "n.",
+              "zh": "专家"
+            },
+            {
+              "w": "solution",
+              "pos": "n.",
+              "zh": "解决办法"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "For example, reflective building materials can help.",
+          "zh": "例如，能反射阳光的建筑材料就能起到作用。",
+          "words": [
+            {
+              "w": "reflective",
+              "pos": "adj.",
+              "zh": "反光的；能反射的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "At the same time, ways of cutting greenhouse gas (气体) remain necessary.",
+          "zh": "与此同时，减少温室气体的方法仍然是必要的。",
+          "words": [
+            {
+              "w": "at the same time",
+              "pos": "phr.",
+              "zh": "同时"
+            },
+            {
+              "w": "greenhouse gas",
+              "pos": "n.",
+              "zh": "温室气体"
+            },
+            {
+              "w": "necessary",
+              "pos": "adj.",
+              "zh": "必要的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Trees are powerful and valuable.",
+          "zh": "树木作用强大，十分宝贵。",
+          "words": [
+            {
+              "w": "powerful",
+              "pos": "adj.",
+              "zh": "强大的；有力的"
+            },
+            {
+              "w": "valuable",
+              "pos": "adj.",
+              "zh": "宝贵的；有价值的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "They cool cities, improve air quality and make urban life more comfortable.",
+          "zh": "它们能给城市降温、改善空气质量，并让城市生活更加舒适。",
+          "words": [
+            {
+              "w": "quality",
+              "pos": "n.",
+              "zh": "质量"
+            },
+            {
+              "w": "comfortable",
+              "pos": "adj.",
+              "zh": "舒适的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "But in a warming world, they work best as part of a larger plan rather than as the only answer.",
+          "zh": "但在一个日益变暖的世界里，树木最好是作为一个更大计划的一部分来发挥作用，而不是作为唯一的解决办法。",
+          "words": [
+            {
+              "w": "warming",
+              "pos": "adj.",
+              "zh": "变暖的"
+            },
+            {
+              "w": "work",
+              "pos": "v.",
+              "zh": "起作用；奏效"
+            },
+            {
+              "w": "rather than",
+              "pos": "phr.",
+              "zh": "而不是"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-7c5",
-      title: "III. 阅读理解七选五（饮食与生活方式护脑五招）",
-      subtitle: "共5小题，每小题2分，满分10分（选项中有两项为多余选项）",
-      type: "seven_five",
-      passageTitle: "Five Tips to Improve Your Memory",
-      passage: [
+      "id": "sec-7c5",
+      "title": "III. 阅读理解 · 七选五",
+      "subtitle": "共5小题，每小题2分，满分10分（选项中有两项为多余选项）",
+      "type": "seven_five",
+      "passageTitle": "Five Tips to Improve Your Memory",
+      "passage": [
         "Most of us know that our brains become smaller in size as we get older, but did you know that diet and lifestyle have an effect on how well our brains work?",
         "Research shows that eating lots of fruit, vegetables and proteins (蛋白质) improves memory. ___41___ Eating oily fish or dark chocolate (with over 70% cocoa) and taking vitamin D3 can also help make your memory stronger.",
         "___42___ A 2011 study showed that regular exercise actually increased brain size. Another study found that exercise improved memory in some older people; surprisingly, it found that one single training period had the same effect on memory as a regular, long exercise period!",
@@ -481,90 +2590,530 @@ window.JINAN_PAPERS.push({
         "Experts say that age reduces our ability to learn, but sleep can help. ___44___ A 2019 study found that students learned things better before and after a short sleep!",
         "___45___ Try to memorize information like phone numbers and addresses rather than put the information in your phone. You could also learn a language or do brain training like crosswords (填字游戏)."
       ],
-      sharedOptions: [
-        { key: "A", text: "Or even just take a shower!" },
-        { key: "B", text: "It's important to keep a healthy body." },
-        { key: "C", text: "The role of exercise is really important too." },
-        { key: "D", text: "Use your phone to help you memorize things." },
-        { key: "E", text: "To keep your brain in good condition, you need to use it." },
-        { key: "F", text: "Try to avoid sugary foods such as cakes and milk chocolate." },
-        { key: "G", text: "For your brain to work well, 7—9 hours of sleep is necessary." }
+      "sharedOptions": [
+        {
+          "key": "A",
+          "text": "Or even just take a shower!"
+        },
+        {
+          "key": "B",
+          "text": "It's important to keep a healthy body."
+        },
+        {
+          "key": "C",
+          "text": "The role of exercise is really important too."
+        },
+        {
+          "key": "D",
+          "text": "Use your phone to help you memorize things."
+        },
+        {
+          "key": "E",
+          "text": "To keep your brain in good condition, you need to use it."
+        },
+        {
+          "key": "F",
+          "text": "Try to avoid sugary foods such as cakes and milk chocolate."
+        },
+        {
+          "key": "G",
+          "text": "For your brain to work well, 7—9 hours of sleep is necessary."
+        }
       ],
-      questions: [
+      "questions": [
         {
-          id: "41",
-          stem: "41. 请选择填入第 41 空的最佳句子：",
-          answer: "F",
-          score: 2,
-          knowledgePoint: "七选五 · 饮食正反并列衔接",
-          analysis: "本段全部围绕饮食（diet）展开：前句推荐果蔬蛋白质，后句推荐富含油脂的鱼类和 70% 以上纯黑巧（dark chocolate），中间 F 项提醒避开蛋糕和牛奶巧克力（milk chocolate）等含糖食物，形成对比呼应，故选 F。",
-          handout: {
-            core: "同范畴对比线索：avoid milk chocolate（牛奶巧克力）↔ eating dark chocolate（黑巧克力）！",
-            trap: "无。",
-            vocab: ["sugary 含糖的", "protein 蛋白质"]
+          "id": "41",
+          "stem": "请选择填入第 41 空的最佳句子：",
+          "answer": "F",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段中句（饮食话题 + 对照呼应）",
+          "analysis": "**① 空格位置**：第 2 段段中，位于两句讲“吃什么有益于记忆”的句子之间，起补充说明的作用，内容应与饮食（diet）有关。\n**② 线索**：首段提出 diet and lifestyle（饮食和生活方式）会影响大脑；空前：“Research shows that eating lots of fruit, vegetables and proteins improves memory.”（研究表明多吃水果、蔬菜和蛋白质能提高记忆力。）空后：“Eating oily fish or dark chocolate (with over 70% cocoa) and taking vitamin D3 can also help make your memory stronger.”（吃富含油脂的鱼或可可含量超过 70% 的黑巧克力、服用维生素 D3 也能增强记忆力。）——空前空后都是具体的饮食建议。\n**③ 代入验证**：F 项“Try to avoid sugary foods such as cakes and milk chocolate.”（尽量避免吃蛋糕、牛奶巧克力之类的含糖食物。）连读：多吃果蔬和蛋白质 → 少吃含糖食物 → 吃油性鱼类、黑巧克力也有益。F 与本段话题一致，而且 milk chocolate（含糖多的牛奶巧克力）与后句 dark chocolate (with over 70% cocoa) 形成对照：同样是巧克力，要选黑巧克力，而不是牛奶巧克力。\n**④ 排除**：B 项“It's important to keep a healthy body.”（保持身体健康很重要）过于笼统，没有谈到具体食物，接不上前后两句的饮食建议；D 项“Use your phone to help you memorize things.”与饮食无关，而且与第 6 段的建议相反。\n**结论**：第 41 空讲“避免含糖食物”，属于饮食话题。官方答案：F。",
+          "handout": {
+            "core": "前后句都讲食物 → 选饮食句 F；milk chocolate 与后句 dark chocolate 形成对照。",
+            "trap": "B 项 keep a healthy body 看似相关，但太笼统，没有具体的饮食内容。",
+            "vocab": [
+              "sugary 含糖的",
+              "avoid 避免",
+              "protein 蛋白质",
+              "dark chocolate 黑巧克力"
+            ]
           }
         },
         {
-          id: "42",
-          stem: "42. 请选择填入第 42 空的最佳句子：",
-          answer: "C",
-          score: 2,
-          knowledgePoint: "七选五 · 段首主题句（exercise）",
-          analysis: "本段通篇列举 2011 年研究与老年人研究，核心词反复出现 exercise（regular exercise / exercise improved memory / long exercise period），故段首主题句稳选 C。",
-          handout: {
-            core: "原词复现 exercise 三次，秒选 C！",
-            trap: "无。",
-            vocab: ["regular exercise 规律锻炼"]
+          "id": "42",
+          "stem": "请选择填入第 42 空的最佳句子：",
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段首主题句（exercise 复现）",
+          "analysis": "**① 空格位置**：第 3 段段首，是本段的主题句，要概括后面两项研究共同说明的问题。\n**② 线索**：空后：“A 2011 study showed that regular exercise actually increased brain size.”（2011 年的一项研究表明规律锻炼确实使大脑变大。）“Another study found that exercise improved memory in some older people”（另一项研究发现锻炼改善了一些老年人的记忆力）；句末又出现 a regular, long exercise period——exercise 在本段出现了三次，是本段的关键词。\n**③ 代入验证**：C 项“The role of exercise is really important too.”（锻炼的作用也非常重要。）exercise 与后文关键词复现；too（也）承接上一段的饮食：饮食重要，锻炼“也”重要，与首段 diet and lifestyle 的总起相呼应。连读：锻炼的作用也很重要。2011 年的研究表明规律锻炼使大脑变大……衔接自然。\n**④ 排除**：B 项“It's important to keep a healthy body.”虽然与运动有些联系，但没有出现 exercise，不能概括“锻炼使大脑变大、改善记忆”这两项研究；G 项讲睡眠，属于第 5 段的话题。\n**结论**：第 42 空是本段主题句“锻炼也很重要”。官方答案：C。",
+          "handout": {
+            "core": "段首主题句概括后文：exercise 在本段出现三次 → C。",
+            "trap": "B 项 healthy body 与锻炼沾边，但没有点出 exercise，不能概括两项研究。",
+            "vocab": [
+              "role 作用",
+              "exercise 锻炼",
+              "regular 规律的"
+            ]
           }
         },
         {
-          id: "43",
-          stem: "43. 请选择填入第 43 空的最佳句子：",
-          answer: "A",
-          score: 2,
-          knowledgePoint: "七选五 · 放松方式列举补充",
-          analysis: "前句列举放松方式“花 5–10 分钟冥想或听音乐”，A 项轻松补充“或者甚至只是冲个澡！（Or even just take a shower!）”，同属轻松减压方式，故选 A。",
-          handout: {
-            core: "meditate or listen to music → Or even just take a shower! 并列补充放松小招。",
-            trap: "无。",
-            vocab: ["meditation 冥想", "short-term memory 短期记忆"]
+          "id": "43",
+          "stem": "请选择填入第 43 空的最佳句子：",
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段尾句（并列补充放松方式）",
+          "analysis": "**① 空格位置**：第 4 段段尾，紧跟在“具体的放松方法”之后，是对方法的补充。\n**② 线索**：本段话题：冥想（meditation）和其他放松方式（Other ways to relax）能改善短期记忆；空前：“Try taking 5—10 minutes of your day to meditate or listen to music.”（试着每天抽 5～10 分钟冥想或听音乐。）——已经用 or 列举了两种放松方式。\n**③ 代入验证**：A 项“Or even just take a shower!”（或者甚至只是洗个澡！）Or 接着前句的 meditate or listen to music 再补充一种更简单的放松方式，even just 表示“哪怕只是”，属于 Other ways to relax。连读：每天抽 5～10 分钟冥想或听音乐——或者哪怕只是洗个澡！衔接自然。\n**④ 排除**：E 项要求多用大脑，是第 6 段的话题；B 项“保持身体健康很重要”与放松无关；D 项用手机帮助记忆，也不是放松方式。\n**结论**：第 43 空补充一种放松方式。官方答案：A。",
+          "handout": {
+            "core": "前句 meditate or listen to music → Or even just take a shower! 继续列举放松方式。",
+            "trap": "A 项以 Or 开头，单独看不像完整的句子，但正是用来接前句的并列选择。",
+            "vocab": [
+              "meditate 冥想",
+              "relax 放松",
+              "take a shower 洗澡"
+            ]
           }
         },
         {
-          id: "44",
-          stem: "44. 请选择填入第 44 空的最佳句子：",
-          answer: "G",
-          score: 2,
-          knowledgePoint: "七选五 · 原词复现（sleep）",
-          analysis: "本段围绕睡眠（sleep）护脑展开，G 项给出科学时长“大脑良好运转需要 7–9 小时睡眠”，紧承前句 sleep can help，故选 G。",
-          handout: {
-            core: "原词复现 sleep + brain work well，一秒锁定 G。",
-            trap: "无。",
-            vocab: []
+          "id": "44",
+          "stem": "请选择填入第 44 空的最佳句子：",
+          "answer": "G",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段中句（sleep 复现）",
+          "analysis": "**① 空格位置**：第 5 段段中，在“睡眠有帮助”和“一项关于小睡的研究”之间，进一步说明睡眠的作用。\n**② 线索**：空前：“Experts say that age reduces our ability to learn, but sleep can help.”（专家说年龄增长会降低学习能力，但睡眠能起到帮助作用。）空后：“A 2019 study found that students learned things better before and after a short sleep!”（2019 年的一项研究发现，学生在小睡前后学得更好！）——前后句都围绕 sleep 展开。\n**③ 代入验证**：G 项“For your brain to work well, 7—9 hours of sleep is necessary.”（要让大脑良好运转，7～9 小时的睡眠是必要的。）sleep 原词复现；先说睡眠有帮助 → 再说需要睡多久 → 最后用研究来证明睡眠的作用。连读通顺。\n**④ 排除**：C 项讲锻炼，A 项讲放松（洗澡），都不能衔接前后两句关于睡眠的内容；B 项太笼统。\n**结论**：第 44 空说明大脑需要的睡眠时长。官方答案：G。",
+          "handout": {
+            "core": "前后句都有 sleep → 选含 sleep 的 G 项。",
+            "trap": "A 项 take a shower 也是生活习惯，但属于上一段的放松话题，不讲睡眠。",
+            "vocab": [
+              "necessary 必要的",
+              "ability 能力",
+              "reduce 降低"
+            ]
           }
         },
         {
-          id: "45",
-          stem: "45. 请选择填入第 45 空的最佳句子：",
-          answer: "E",
-          score: 2,
-          knowledgePoint: "七选五 · 段首主题句（用进废退）",
-          analysis: "后文建议别把电话号码地址全扔给手机记，多自己记、学门新语言或玩填字游戏训练大脑，对应 E 项“要让大脑保持良好状态，你得多用它”，故选 E。",
-          handout: {
-            core: "D 项建议用手机记，与后句 rather than put the information in your phone 正相反，直接排除锁定 E！",
-            trap: "D 项为典型的反义干扰项。",
-            vocab: ["in good condition 状态良好", "crossword 填字游戏"]
+          "id": "45",
+          "stem": "请选择填入第 45 空的最佳句子：",
+          "answer": "E",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段首主题句（总分结构）",
+          "analysis": "**① 空格位置**：第 6 段（最后一段）段首，是本段的主题句。\n**② 线索**：空后给出具体做法：“Try to memorize information like phone numbers and addresses rather than put the information in your phone.”（试着自己记住电话号码和地址之类的信息，而不是把它们存进手机。）“You could also learn a language or do brain training like crosswords.”（你还可以学一门语言，或做填字游戏之类的大脑训练。）——这些做法的共同点都是“动脑子、多用大脑”。\n**③ 代入验证**：E 项“To keep your brain in good condition, you need to use it.”（要让大脑保持良好状态，你就需要使用它。）use it 概括了后面的 memorize、learn a language、brain training。连读：要让大脑状态好就要多用它——试着自己记电话号码和地址……还可以学语言、做填字游戏。总分结构清楚。\n**④ 排除**：D 项“Use your phone to help you memorize things.”（用手机帮你记东西）与空后 rather than put the information in your phone（而不是把信息存进手机）意思正好相反，是本题最大的干扰项；B 项太笼统，没有“用脑”的意思。\n**结论**：第 45 空是本段主题句“要多用大脑”。官方答案：E。",
+          "handout": {
+            "core": "后文 memorize / learn a language / brain training 的共同点是“用脑”→ E 项 use it。",
+            "trap": "D 项含 phone、memorize，与后文词语重合，但意思与 rather than put the information in your phone 相反。",
+            "vocab": [
+              "in good condition 状况良好",
+              "memorize 记住",
+              "crossword 填字游戏",
+              "rather than 而不是"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "七选五 · 生活方式与记忆力：话题段落的衔接线索讲义",
+        "corePoints": [
+          "文章脉络：首段提出“饮食和生活方式影响大脑”→ 第 2 段饮食 → 第 3 段锻炼 → 第 4 段放松 → 第 5 段睡眠 → 第 6 段多用大脑。每段围绕一个话题，空格句必须属于本段话题。",
+          "段首空（42、45）找主题句：概括后文几句的共同点——exercise 出现三次 → C；memorize / learn a language / brain training 都是“用脑” → E。",
+          "段中空（41、44）看前后句的共同话题：前后都讲食物 → F（milk chocolate 与后句 dark chocolate 形成对照）；前后都讲睡眠 → G。",
+          "段尾空（43）看前句的并列结构：meditate or listen to music → Or even just take a shower!",
+          "干扰项：B 项“保持健康的身体很重要”过于笼统，接不上任何一段的具体内容；D 项“用手机帮助记忆”与 rather than put the information in your phone 相反。"
+        ],
+        "vocabulary": [
+          "diet 饮食",
+          "lifestyle 生活方式",
+          "have an effect on 对……有影响",
+          "protein 蛋白质",
+          "avoid 避免",
+          "sugary 含糖的",
+          "role 作用",
+          "regular 规律的",
+          "meditation 冥想",
+          "short-term 短期的",
+          "take a shower 洗澡",
+          "ability 能力",
+          "necessary 必要的",
+          "in good condition 状况良好",
+          "crossword 填字游戏"
+        ],
+        "tips": "先通读首段和各段的非空格句，给每段标出话题（饮食 / 锻炼 / 放松 / 睡眠 / 用脑），再到选项中找同话题的句子；填完后连起来读一遍，检查 too、Or 等衔接词是否通顺。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Five Tips to Improve Your Memory",
+          "zh": "提高记忆力的五个小窍门",
+          "words": [
+            {
+              "w": "tip",
+              "pos": "n.",
+              "zh": "小窍门；建议"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Most of us know that our brains become smaller in size as we get older, but did you know that diet and lifestyle have an effect on how well our brains work?",
+          "zh": "我们大多数人都知道，随着年龄的增长，大脑的体积会变小；但你知道饮食和生活方式会影响大脑运转的好坏吗？",
+          "words": [
+            {
+              "w": "brain",
+              "pos": "n.",
+              "zh": "大脑"
+            },
+            {
+              "w": "in size",
+              "pos": "phr.",
+              "zh": "在大小（体积）上"
+            },
+            {
+              "w": "as",
+              "pos": "conj.",
+              "zh": "随着"
+            },
+            {
+              "w": "diet",
+              "pos": "n.",
+              "zh": "饮食"
+            },
+            {
+              "w": "lifestyle",
+              "pos": "n.",
+              "zh": "生活方式"
+            },
+            {
+              "w": "have an effect on",
+              "pos": "phr.",
+              "zh": "对……有影响"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Research shows that eating lots of fruit, vegetables and proteins (蛋白质) improves memory.",
+          "zh": "研究表明，多吃水果、蔬菜和蛋白质能提高记忆力。",
+          "words": [
+            {
+              "w": "research",
+              "pos": "n.",
+              "zh": "研究"
+            },
+            {
+              "w": "protein",
+              "pos": "n.",
+              "zh": "蛋白质"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改善"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[41|Try to avoid sugary foods such as cakes and milk chocolate.]]",
+          "zh": "尽量避免吃蛋糕、牛奶巧克力之类的含糖食物。",
+          "words": [
+            {
+              "w": "avoid",
+              "pos": "v.",
+              "zh": "避免"
+            },
+            {
+              "w": "sugary",
+              "pos": "adj.",
+              "zh": "含糖的；甜的"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如；比如"
+            },
+            {
+              "w": "milk chocolate",
+              "pos": "n.",
+              "zh": "牛奶巧克力"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Eating oily fish or dark chocolate (with over 70% cocoa) and taking vitamin D3 can also help make your memory stronger.",
+          "zh": "吃富含油脂的鱼或黑巧克力（可可含量超过 70%），以及服用维生素 D3，也有助于增强记忆力。",
+          "words": [
+            {
+              "w": "oily",
+              "pos": "adj.",
+              "zh": "含油的；油性的"
+            },
+            {
+              "w": "dark chocolate",
+              "pos": "n.",
+              "zh": "黑巧克力"
+            },
+            {
+              "w": "cocoa",
+              "pos": "n.",
+              "zh": "可可"
+            },
+            {
+              "w": "vitamin",
+              "pos": "n.",
+              "zh": "维生素"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[42|The role of exercise is really important too.]]",
+          "zh": "锻炼的作用也非常重要。",
+          "words": [
+            {
+              "w": "role",
+              "pos": "n.",
+              "zh": "作用；角色"
+            },
+            {
+              "w": "exercise",
+              "pos": "n.",
+              "zh": "锻炼；运动"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "A 2011 study showed that regular exercise actually increased brain size.",
+          "zh": "2011 年的一项研究表明，规律的锻炼确实使大脑的体积增大了。",
+          "words": [
+            {
+              "w": "study",
+              "pos": "n.",
+              "zh": "研究"
+            },
+            {
+              "w": "regular",
+              "pos": "adj.",
+              "zh": "规律的；定期的"
+            },
+            {
+              "w": "actually",
+              "pos": "adv.",
+              "zh": "实际上；确实"
+            },
+            {
+              "w": "increase",
+              "pos": "v.",
+              "zh": "增加；增大"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Another study found that exercise improved memory in some older people; surprisingly, it found that one single training period had the same effect on memory as a regular, long exercise period!",
+          "zh": "另一项研究发现，锻炼改善了一些老年人的记忆力；令人惊讶的是，这项研究还发现，仅仅一次训练对记忆力的效果，竟与长期规律的锻炼相同！",
+          "words": [
+            {
+              "w": "surprisingly",
+              "pos": "adv.",
+              "zh": "令人惊讶地"
+            },
+            {
+              "w": "single",
+              "pos": "adj.",
+              "zh": "单一的；单个的"
+            },
+            {
+              "w": "period",
+              "pos": "n.",
+              "zh": "一段时间"
+            },
+            {
+              "w": "the same ... as ...",
+              "pos": "phr.",
+              "zh": "与……相同的……"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "One study found that eight weeks of short, daily meditation (冥想) improved memory.",
+          "zh": "一项研究发现，连续八周每天进行简短的冥想能改善记忆力。",
+          "words": [
+            {
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "每天的；日常的"
+            },
+            {
+              "w": "meditation",
+              "pos": "n.",
+              "zh": "冥想"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Other ways to relax can also improve our short-term memory.",
+          "zh": "其他放松方式也能改善我们的短期记忆。",
+          "words": [
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            },
+            {
+              "w": "short-term",
+              "pos": "adj.",
+              "zh": "短期的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Try taking 5—10 minutes of your day to meditate or listen to music.",
+          "zh": "试着每天抽出 5～10 分钟来冥想或者听听音乐。",
+          "words": [
+            {
+              "w": "try doing sth",
+              "pos": "phr.",
+              "zh": "试着做某事"
+            },
+            {
+              "w": "meditate",
+              "pos": "v.",
+              "zh": "冥想"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[43|Or even just take a shower!]]",
+          "zh": "或者甚至只是洗个澡！",
+          "words": [
+            {
+              "w": "take a shower",
+              "pos": "phr.",
+              "zh": "洗淋浴；冲澡"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Experts say that age reduces our ability to learn, but sleep can help.",
+          "zh": "专家说，年龄增长会降低我们的学习能力，但睡眠能起到帮助作用。",
+          "words": [
+            {
+              "w": "expert",
+              "pos": "n.",
+              "zh": "专家"
+            },
+            {
+              "w": "reduce",
+              "pos": "v.",
+              "zh": "降低；减少"
+            },
+            {
+              "w": "ability",
+              "pos": "n.",
+              "zh": "能力"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "[[44|For your brain to work well, 7—9 hours of sleep is necessary.]]",
+          "zh": "要让大脑良好地运转，7～9 小时的睡眠是必不可少的。",
+          "words": [
+            {
+              "w": "work",
+              "pos": "v.",
+              "zh": "运转；工作"
+            },
+            {
+              "w": "necessary",
+              "pos": "adj.",
+              "zh": "必要的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "A 2019 study found that students learned things better before and after a short sleep!",
+          "zh": "2019 年的一项研究发现，学生在小睡之前和之后学东西的效果更好！",
+          "words": [
+            {
+              "w": "sleep",
+              "pos": "n.",
+              "zh": "睡眠；一段睡眠时间"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "[[45|To keep your brain in good condition, you need to use it.]]",
+          "zh": "要让你的大脑保持良好的状态，你就需要使用它。",
+          "words": [
+            {
+              "w": "in good condition",
+              "pos": "phr.",
+              "zh": "状况良好"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Try to memorize information like phone numbers and addresses rather than put the information in your phone.",
+          "zh": "试着自己记住电话号码、地址这类信息，而不是把它们存进手机里。",
+          "words": [
+            {
+              "w": "memorize",
+              "pos": "v.",
+              "zh": "记住；熟记"
+            },
+            {
+              "w": "address",
+              "pos": "n.",
+              "zh": "地址"
+            },
+            {
+              "w": "rather than",
+              "pos": "phr.",
+              "zh": "而不是"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "You could also learn a language or do brain training like crosswords (填字游戏).",
+          "zh": "你还可以学一门语言，或者做填字游戏之类的大脑训练。",
+          "words": [
+            {
+              "w": "language",
+              "pos": "n.",
+              "zh": "语言"
+            },
+            {
+              "w": "training",
+              "pos": "n.",
+              "zh": "训练"
+            },
+            {
+              "w": "crossword",
+              "pos": "n.",
+              "zh": "填字游戏"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-dialogue",
-      title: "IV. 补全对话（毕业前夕回忆初中恩师）",
-      subtitle: "共5小题，每小题1分，满分5分",
-      type: "mcq",
-      passageTitle: "Dialogue · Junior High Memories and Favorite Teachers",
-      passage: [
+      "id": "sec-dialogue",
+      "title": "IV. 补全对话",
+      "subtitle": "共5小题，每小题1分，满分5分",
+      "type": "mcq",
+      "passageTitle": "Dialogue · Junior High Memories and Favorite Teachers",
+      "passage": [
         "A: Hi, Alice. You look upset. What's the matter?",
         "B: Hi, Eric. The junior high school will be over soon, you know.",
         "A: That's true, Alice. ___46___",
@@ -581,111 +3130,483 @@ window.JINAN_PAPERS.push({
         "B: That's why you are so good at maths, I guess.",
         "A: ___50___ He is a perfect teacher in my heart."
       ],
-      questions: [
+      "questions": [
         {
-          id: "46",
-          stem: "46. 选出第 46 空的最佳答案：",
-          options: [
-            { key: "A", text: "Where are you going to move?" },
-            { key: "B", text: "How long have you been here?" },
-            { key: "C", text: "How do you like your school life?" },
-            { key: "D", text: "What can I do for you?" }
+          "id": "46",
+          "stem": "补全第 46 处对话：A: That's true, Alice. ______",
+          "options": [
+            {
+              "key": "A",
+              "text": "Where are you going to move?"
+            },
+            {
+              "key": "B",
+              "text": "How long have you been here?"
+            },
+            {
+              "key": "C",
+              "text": "How do you like your school life?"
+            },
+            {
+              "key": "D",
+              "text": "What can I do for you?"
+            }
           ],
-          answer: "C",
-          score: 1,
-          knowledgePoint: "交际用语 · 询问评价",
-          analysis: "下句回答“Wonderful! It has brought me a lot of good memories.”，反推问句 How do you like your school life? 故选 C。",
-          handout: {
-            core: "Wonderful! 评价感受 → How do you like...?",
-            trap: "无。",
-            vocab: []
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 答语反推问句（How do you like ...?）",
+          "analysis": "**① 空格位置**：对话第 3 轮，是 Eric（A）说的话；从下一轮 Alice 的回答看，空格处应是一个问句。\n**② 线索**：空前：Alice 说“The junior high school will be over soon, you know.”（初中很快就要结束了。）Eric 回应“That's true”（确实如此）；空后：Alice 回答“Wonderful! It has brought me a lot of good memories.”（太棒了！它给我带来了许多美好的回忆。）——Wonderful 是对某事的评价，It 指的是初中的学校生活。\n**③ 代入验证**：C 项“How do you like your school life?”（你觉得你的学校生活怎么样？）How do you like ...? 询问看法，答语用 Wonderful! 作评价，It 正好指代 your school life。连读：“初中快结束了。”“确实。你觉得你的学校生活怎么样？”“太棒了！它给我带来了许多美好的回忆。”问答对应。\n**④ 排除**：A 项“Where are you going to move?”问搬到哪里，应回答地点；B 项“How long have you been here?”问待了多久，应回答一段时间；D 项“What can I do for you?”（有什么能帮你的吗？）是店员或提供帮助时的用语。三者都不能用 Wonderful! 来回答。\n**结论**：第 46 空询问对方对学校生活的看法。官方答案：C。",
+          "handout": {
+            "core": "答语 Wonderful! 是评价 → How do you like ...? 询问看法。",
+            "trap": "B 项 How long 也是问句，但要用一段时间来回答，与 Wonderful! 不对应。",
+            "vocab": [
+              "How do you like ...? 你觉得……怎么样？",
+              "school life 学校生活",
+              "be over 结束"
+            ]
           }
         },
         {
-          id: "47",
-          stem: "47. 选出第 47 空的最佳答案：",
-          options: [
-            { key: "A", text: "I was so worried that I felt unhappy every day." },
-            { key: "B", text: "I am really sorry to hear that." },
-            { key: "C", text: "I can always get good grades in English." },
-            { key: "D", text: "I have improved my English a lot." }
+          "id": "47",
+          "stem": "补全第 47 处对话：B: ... I remember that I had trouble learning English in Grade Seven. ______",
+          "options": [
+            {
+              "key": "A",
+              "text": "I was so worried that I felt unhappy every day."
+            },
+            {
+              "key": "B",
+              "text": "I am really sorry to hear that."
+            },
+            {
+              "key": "C",
+              "text": "I can always get good grades in English."
+            },
+            {
+              "key": "D",
+              "text": "I have improved my English a lot."
+            }
           ],
-          answer: "A",
-          score: 1,
-          knowledgePoint: "交际用语 · 情绪顺承",
-          analysis: "前句说“七年级学英语遇到困难”，下句回应“这确实是个难题”，说明当时因此焦虑不开心（A），故选 A。",
-          handout: {
-            core: "had trouble + It was exactly a problem → 过去时负面情绪描述 A。",
-            trap: "无。",
-            vocab: []
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 情感顺承（had trouble → worried）",
+          "analysis": "**① 空格位置**：Alice 讲述回忆的一轮，空格在她这一轮话的末尾，是对“七年级学英语有困难”的补充；这是她讲自己的事，属于陈述，不是回应别人。\n**② 线索**：空前：“I remember that I had trouble learning English in Grade Seven.”（我记得七年级时我学英语有困难。）空后 Eric 说：“It was exactly a problem! Then how did you solve this problem in the end?”（那确实是个难题！那你最后是怎么解决的？）——说明 Alice 此时还在讲“问题”，还没有讲到解决。\n**③ 代入验证**：A 项“I was so worried that I felt unhappy every day.”（我非常担心，以至于每天都不开心。）用一般过去时描述当时的负面情绪，承接 had trouble learning English；Eric 接着说“那确实是个难题”，再问她是怎么解决的。连读通顺。\n**④ 排除**：B 项“I am really sorry to hear that.”（听到这个消息我很难过）是听话人回应别人的话，Alice 不能这样说自己的事；C 项“I can always get good grades in English.”、D 项“I have improved my English a lot.”都表示英语很好或已经进步，与 had trouble 矛盾，也与 Eric 接下来问“你最后怎么解决的”不符。\n**结论**：第 47 空描述当时学英语困难带来的烦恼。官方答案：A。",
+          "handout": {
+            "core": "had trouble learning English + 对方说 It was exactly a problem → 接负面感受（worried / unhappy）。",
+            "trap": "B 项 sorry to hear that 是听话人的回应语，不能由讲述者自己说。",
+            "vocab": [
+              "have trouble (in) doing sth 做某事有困难",
+              "so ... that ... 如此……以至于……",
+              "worried 担心的"
+            ]
           }
         },
         {
-          id: "48",
-          stem: "48. 选出第 48 空的最佳答案：",
-          options: [
-            { key: "A", text: "I think it's easy to learn English." },
-            { key: "B", text: "Mr King gave me much help." },
-            { key: "C", text: "I could learn it by myself." },
-            { key: "D", text: "I worked really hard every day." }
+          "id": "48",
+          "stem": "补全第 48 处对话：B: ______ Thanks to his help, I found the secret to English learning.",
+          "options": [
+            {
+              "key": "A",
+              "text": "I think it's easy to learn English."
+            },
+            {
+              "key": "B",
+              "text": "Mr King gave me much help."
+            },
+            {
+              "key": "C",
+              "text": "I could learn it by myself."
+            },
+            {
+              "key": "D",
+              "text": "I worked really hard every day."
+            }
           ],
-          answer: "B",
-          score: 1,
-          knowledgePoint: "交际用语 · 代词照应（his help）",
-          analysis: "紧接下句“Thanks to his help（多亏了他的帮助）”，必须先引出一位男性老师（Mr King）给予的帮助，故选 B。",
-          handout: {
-            core: "his help 反向锁死 B 项男性人物 Mr King！",
-            trap: "无。",
-            vocab: ["the secret to ……的秘诀"]
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 代词指代（his help）",
+          "analysis": "**① 空格位置**：Alice 回答 Eric 的问题，空格在这一轮的开头，后面紧接着 Thanks to his help。\n**② 线索**：空前 Eric 问：“Then how did you solve this problem in the end?”（那你最后是怎么解决这个问题的？）空后：“Thanks to his help, I found the secret to English learning.”（多亏了他的帮助，我找到了学英语的秘诀。）——his 必须指前面提到的一位男性，help 说明问题是在“别人的帮助”下解决的。\n**③ 代入验证**：B 项“Mr King gave me much help.”（King 老师给了我很多帮助。）Mr King 正是 his 的指代对象，gave me much help 与 Thanks to his help 呼应，同时回答了“怎么解决的”。后文 Alice 还问 Eric“Who is your favourite teacher?”（你最喜欢的老师是谁？），说明她刚才讲的就是一位老师。\n**④ 排除**：C 项“I could learn it by myself.”（我可以自学）与 Thanks to his help 矛盾；D 项“I worked really hard every day.”（我每天都很努力）只讲自己的努力，his 没有指代对象；A 项“I think it's easy to learn English.”没有回答怎么解决问题，也与前文 had trouble 矛盾。\n**结论**：第 48 空引出帮助 Alice 的 King 老师。官方答案：B。",
+          "handout": {
+            "core": "空后 Thanks to his help → 空格里必须先出现一位给予帮助的男性（Mr King）。",
+            "trap": "D 项“每天努力学习”也像是解决办法，但没有 his 的指代对象。",
+            "vocab": [
+              "thanks to 多亏",
+              "the secret to ……的秘诀",
+              "solve 解决"
+            ]
           }
         },
         {
-          id: "49",
-          stem: "49. 选出第 49 空的最佳答案：",
-          options: [
-            { key: "A", text: "Why do you like him?" },
-            { key: "B", text: "What's your favourite subject?" },
-            { key: "C", text: "How do you know that?" },
-            { key: "D", text: "What do you think of her?" }
+          "id": "49",
+          "stem": "补全第 49 处对话：A: Mr Chen. B: ______",
+          "options": [
+            {
+              "key": "A",
+              "text": "Why do you like him?"
+            },
+            {
+              "key": "B",
+              "text": "What's your favourite subject?"
+            },
+            {
+              "key": "C",
+              "text": "How do you know that?"
+            },
+            {
+              "key": "D",
+              "text": "What do you think of her?"
+            }
           ],
-          answer: "A",
-          score: 1,
-          knowledgePoint: "交际用语 · 询问喜爱原因",
-          analysis: "下句解释“他总能把课讲得通俗有趣，所以我们都喜欢他的课”，反推 Why do you like him? 故选 A。",
-          handout: {
-            core: "Mr Chen 为男性，排除 D（her）；答语说明原因，锁定 A。",
-            trap: "无。",
-            vocab: []
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 答语反推问句（Why ...?）",
+          "analysis": "**① 空格位置**：Alice 的一轮问话，后面是 Eric 的回答，所以空格处是问句。\n**② 线索**：空前：Eric 说他最喜欢数学老师，是 Mr Chen；空后 Eric 答：“He can always make his classes easy and interesting, so we all like his classes very much.”（他总能把课上得简单又有趣，所以我们都非常喜欢他的课。）——这是在说明“喜欢他的原因”。\n**③ 代入验证**：A 项“Why do you like him?”（你为什么喜欢他？）Why 问原因，him 指 Mr Chen，答语正好说出原因。连读：“陈老师。”“你为什么喜欢他？”“他总能把课上得简单又有趣……”问答对应。\n**④ 排除**：D 项“What do you think of her?”中 her 指女性，而 Mr Chen 是男性，答语也用 He；B 项“What's your favourite subject?”——前文已经知道他喜欢数学老师，答语也不是一门学科；C 项“How do you know that?”（你怎么知道的？）前文没有可以“知道”的信息，答语也不对应。\n**结论**：第 49 空询问喜欢陈老师的原因。官方答案：A。",
+          "handout": {
+            "core": "答语说明原因（make his classes easy and interesting, so ...）→ Why do you like him?",
+            "trap": "D 项 her 与 Mr Chen（男性）不符，代词性别要核对。",
+            "vocab": [
+              "favourite 最喜欢的",
+              "interesting 有趣的",
+              "make sth adj. 使某物……"
+            ]
           }
         },
         {
-          id: "50",
-          stem: "50. 选出第 50 空的最佳答案：",
-          options: [
-            { key: "A", text: "It doesn't matter." },
-            { key: "B", text: "No problem." },
-            { key: "C", text: "I'm not sure." },
-            { key: "D", text: "Of course." }
+          "id": "50",
+          "stem": "补全第 50 处对话：B: That's why you are so good at maths, I guess. A: ______ He is a perfect teacher in my heart.",
+          "options": [
+            {
+              "key": "A",
+              "text": "It doesn't matter."
+            },
+            {
+              "key": "B",
+              "text": "No problem."
+            },
+            {
+              "key": "C",
+              "text": "I'm not sure."
+            },
+            {
+              "key": "D",
+              "text": "Of course."
+            }
           ],
-          answer: "D",
-          score: 1,
-          knowledgePoint: "交际用语 · 肯定赞同",
-          analysis: "上句猜测“我猜这就是你数学这么好的原因吧”，下句接着夸赞“他是我心中完美的老师”，表示非常赞同：Of course. 故选 D。",
-          handout: {
-            core: "肯定对方合理推测 → Of course.",
-            trap: "无。",
-            vocab: []
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 肯定回应（Of course.）",
+          "analysis": "**① 空格位置**：对话最后一轮，Eric 回应 Alice 的猜测，空格在这一轮的开头。\n**② 线索**：空前：“That's why you are so good at maths, I guess.”（我猜这就是你数学这么好的原因吧。）空后：“He is a perfect teacher in my heart.”（他是我心目中完美的老师。）——Eric 接着夸赞老师，说明他赞同 Alice 的猜测。\n**③ 代入验证**：D 项“Of course.”（当然。）表示肯定、赞同：Alice 猜测 Eric 数学好是因为陈老师，Eric 说“当然了。他是我心目中完美的老师。”语气连贯。\n**④ 排除**：A 项“It doesn't matter.”（没关系）用来回应道歉；B 项“No problem.”（没问题）用来回应请求或感谢；C 项“I'm not sure.”（我不确定）与后面毫不犹豫的称赞矛盾。\n**结论**：第 50 空肯定对方的猜测。官方答案：D。",
+          "handout": {
+            "core": "对方猜测 + 自己接着称赞老师 → 表示赞同：Of course.",
+            "trap": "A、B 是回应道歉、请求或感谢的套话，不能回应对方的猜测。",
+            "vocab": [
+              "of course 当然",
+              "That's why ... 这就是……的原因",
+              "perfect 完美的"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "补全对话 · 初中回忆：问答对应与指代线索讲义",
+        "corePoints": [
+          "先分清每个空是“问”还是“答”：46、49 后面紧跟对方的回答，是问句；47、48、50 是说话人自己的陈述或回应。",
+          "答语反推问句：Wonderful! 是对事物的评价 → How do you like ...?（46）；答语说明原因 → Why ...?（49）。",
+          "代词指代线索：Thanks to his help 中的 his 要求空格里先出现一位男性（Mr King，48）；Mr Chen 是男性，排除带 her 的选项（49）。",
+          "前后语境一致：had trouble learning English 之后只能接负面感受（47），不能接“英语很好”；对方猜测“数学好是因为老师”，后面又夸老师完美 → 表示赞同 Of course.（50）。",
+          "注意说话人身份：I am really sorry to hear that 是听话人的回应，不能由讲述者自己说。"
+        ],
+        "vocabulary": [
+          "upset 难过的",
+          "What's the matter? 怎么了？",
+          "be over 结束",
+          "How do you like ...? 你觉得……怎么样？",
+          "have trouble (in) doing sth 做某事有困难",
+          "so ... that ... 如此……以至于……",
+          "in the end 最后",
+          "thanks to 多亏",
+          "the secret to ……的秘诀",
+          "thankful 感激的",
+          "be good at 擅长",
+          "of course 当然"
+        ],
+        "tips": "补全对话先通读全文，弄清两人的身份和话题（初中生活、最喜欢的老师）；填完后把五句话放回去连读，重点检查代词（his / him / her）和问答是否对应。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Junior High Memories and Favorite Teachers",
+          "zh": "初中回忆与最喜欢的老师",
+          "words": [
+            {
+              "w": "junior high",
+              "pos": "n.",
+              "zh": "初中"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "回忆；记忆"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "A: Hi, Alice. You look upset. What's the matter?",
+          "zh": "A：嗨，Alice。你看起来不太开心。怎么了？",
+          "words": [
+            {
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "难过的；不开心的"
+            },
+            {
+              "w": "What's the matter?",
+              "pos": "phr.",
+              "zh": "怎么了？"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "B: Hi, Eric. The junior high school will be over soon, you know.",
+          "zh": "B：嗨，Eric。你知道的，初中生活很快就要结束了。",
+          "words": [
+            {
+              "w": "be over",
+              "pos": "phr.",
+              "zh": "结束"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "A: That's true, Alice. [[46|How do you like your school life?]]",
+          "zh": "A：确实如此，Alice。你觉得你的学校生活怎么样？",
+          "words": [
+            {
+              "w": "How do you like ...?",
+              "pos": "phr.",
+              "zh": "你觉得……怎么样？"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "B: Wonderful! It has brought me a lot of good memories.",
+          "zh": "B：太棒了！它给我带来了许多美好的回忆。",
+          "words": [
+            {
+              "w": "wonderful",
+              "pos": "adj.",
+              "zh": "极好的；精彩的"
+            },
+            {
+              "w": "bring sb sth",
+              "pos": "phr.",
+              "zh": "给某人带来某物"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "A: Really? Would you like to tell me something about your special memories?",
+          "zh": "A：真的吗？你愿意给我讲讲你那些特别的回忆吗？",
+          "words": [
+            {
+              "w": "Would you like to do sth?",
+              "pos": "phr.",
+              "zh": "你愿意做某事吗？"
+            },
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "B: Yes, I'd love to. I remember that I had trouble learning English in Grade Seven. [[47|I was so worried that I felt unhappy every day.]]",
+          "zh": "B：好啊，我很乐意。我记得七年级时我学英语很吃力。我非常担心，以至于每天都不开心。",
+          "words": [
+            {
+              "w": "I'd love to.",
+              "pos": "phr.",
+              "zh": "我很乐意。"
+            },
+            {
+              "w": "have trouble (in) doing sth",
+              "pos": "phr.",
+              "zh": "做某事有困难"
+            },
+            {
+              "w": "so ... that ...",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            },
+            {
+              "w": "worried",
+              "pos": "adj.",
+              "zh": "担心的"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "A: It was exactly a problem! Then how did you solve this problem in the end?",
+          "zh": "A：那确实是个难题！那你最后是怎么解决这个问题的？",
+          "words": [
+            {
+              "w": "exactly",
+              "pos": "adv.",
+              "zh": "确实；正是"
+            },
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            },
+            {
+              "w": "in the end",
+              "pos": "phr.",
+              "zh": "最后；终于"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "B: [[48|Mr King gave me much help.]] Thanks to his help, I found the secret to English learning. I am so thankful. What about you? Who is your favourite teacher?",
+          "zh": "B：King 老师给了我很多帮助。多亏了他的帮助，我找到了学好英语的秘诀。我非常感激他。你呢？你最喜欢的老师是谁？",
+          "words": [
+            {
+              "w": "thanks to",
+              "pos": "phr.",
+              "zh": "多亏；由于"
+            },
+            {
+              "w": "the secret to",
+              "pos": "phr.",
+              "zh": "……的秘诀"
+            },
+            {
+              "w": "thankful",
+              "pos": "adj.",
+              "zh": "感激的"
+            },
+            {
+              "w": "What about you?",
+              "pos": "phr.",
+              "zh": "你呢？"
+            },
+            {
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "A: Well, I like my maths teacher best.",
+          "zh": "A：嗯，我最喜欢我的数学老师。",
+          "words": [
+            {
+              "w": "like ... best",
+              "pos": "phr.",
+              "zh": "最喜欢……"
+            },
+            {
+              "w": "maths",
+              "pos": "n.",
+              "zh": "数学"
+            }
+          ]
+        },
+        {
+          "para": 11,
+          "en": "B: Who is your maths teacher?",
+          "zh": "B：你的数学老师是谁？",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "A: Mr Chen.",
+          "zh": "A：陈老师。",
+          "words": []
+        },
+        {
+          "para": 13,
+          "en": "B: [[49|Why do you like him?]]",
+          "zh": "B：你为什么喜欢他？",
+          "words": []
+        },
+        {
+          "para": 14,
+          "en": "A: He can always make his classes easy and interesting, so we all like his classes very much.",
+          "zh": "A：他总能把课上得简单又有趣，所以我们都非常喜欢上他的课。",
+          "words": [
+            {
+              "w": "make sth adj.",
+              "pos": "phr.",
+              "zh": "使某物……"
+            },
+            {
+              "w": "interesting",
+              "pos": "adj.",
+              "zh": "有趣的"
+            }
+          ]
+        },
+        {
+          "para": 15,
+          "en": "B: That's why you are so good at maths, I guess.",
+          "zh": "B：我猜，这就是你数学这么好的原因吧。",
+          "words": [
+            {
+              "w": "That's why ...",
+              "pos": "phr.",
+              "zh": "这就是……的原因"
+            },
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            },
+            {
+              "w": "guess",
+              "pos": "v.",
+              "zh": "猜测"
+            }
+          ]
+        },
+        {
+          "para": 16,
+          "en": "A: [[50|Of course.]] He is a perfect teacher in my heart.",
+          "zh": "A：当然了。他是我心目中完美的老师。",
+          "words": [
+            {
+              "w": "of course",
+              "pos": "phr.",
+              "zh": "当然"
+            },
+            {
+              "w": "perfect",
+              "pos": "adj.",
+              "zh": "完美的"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-cloze",
-      title: "V. 完形填空（爆火海外的“Becoming Chinese”文化桥梁）",
-      subtitle: "共15小题，每小题1分，满分15分",
-      type: "mcq",
-      passageTitle: "Cloze · Sherry Zhu and \"Becoming Chinese\"",
-      passage: [
+      "id": "sec-cloze",
+      "title": "V. 完形填空",
+      "subtitle": "共15小题，每小题1分，满分15分",
+      "type": "mcq",
+      "passageTitle": "Cloze · Sherry Zhu and \"Becoming Chinese\"",
+      "passage": [
         "Sherry Zhu is a Chinese American girl. She has caught the ___51___ of the whole world with her TikTok video series (系列) \"Becoming Chinese\".",
         "Born in New Jersey, Sherry is now working in New York. She ___52___ from Johns Hopkins University with degrees in computer science and math. Later, she began to share videos about Chinese culture and ___53___ became popular.",
         "\"My videos were never planned ahead,\" Sherry said. \"I never really ___54___ to be an online star. I just filmed whatever came to mind.\"",
@@ -695,583 +3616,2190 @@ window.JINAN_PAPERS.push({
         "After she became popular, what moved Sherry most was a message from a ___60___. Before the Spring Festival, a foreign lady accidentally saw her video and sent Sherry a special message. She said that her daughter-in-law was Chinese and would soon have a baby. She wanted to send her a red envelope (红包) to show her best ___61___. However, she didn't know how much money to put inside. So she ___62___ to ask Sherry for help. This story made Sherry realize that \"Becoming Chinese\" was not only an online topic, ___63___ a bridge that helps people understand each other and get closer.",
         "With social media and technology making the world more ___64___, Sherry sees growing openness toward Chinese culture. \"With technology and information sharing, people have more ___65___. With more communication comes interest, and then understanding and respect,\" she added."
       ],
-      questions: [
+      "questions": [
         {
-          id: "51",
-          stem: "51.",
-          options: [
-            { key: "A", text: "chance" },
-            { key: "B", text: "trust" },
-            { key: "C", text: "meaning" },
-            { key: "D", text: "attention" }
+          "id": "51",
+          "stem": "第 51 空：She has caught the ______ of the whole world with her TikTok video series \"Becoming Chinese\".",
+          "options": [
+            {
+              "key": "A",
+              "text": "chance"
+            },
+            {
+              "key": "B",
+              "text": "trust"
+            },
+            {
+              "key": "C",
+              "text": "meaning"
+            },
+            {
+              "key": "D",
+              "text": "attention"
+            }
           ],
-          answer: "D",
-          score: 1,
-          knowledgePoint: "固定搭配 · catch the attention of",
-          analysis: "catch the attention of the whole world（引起全世界的关注），地道高频搭配，故选 D。",
-          handout: {
-            core: "catch / draw one's attention（吸引某人注意）。",
-            trap: "无。",
-            vocab: ["catch the attention of 吸引……的关注"]
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · catch the attention of",
+          "analysis": "**① 语境**：开篇介绍 Sherry Zhu：她凭借 TikTok 系列视频“Becoming Chinese”在全世界走红。\n**② 空格要求**：空格是名词，作 caught 的宾语，并与 of the whole world 搭配。catch the attention of sb 是固定搭配，意为“引起某人的注意”；后文 became popular（走红）、went viral（火了）也说明她受到了广泛关注。\n**③ 逐项辨析**：A. chance 机会——“抓住全世界的机会”说不通；B. trust 信任——“赢得信任”一般用 win / gain trust，而且下文没有“信任”的内容；C. meaning 意义——catch the meaning of 意为“领会……的意思”，“领会全世界的意思”不通；D. attention 注意——catch the attention of the whole world“引起全世界的关注”。只有 D 符合。\n**④ 代入验证**：She has caught the attention of the whole world with her TikTok video series \"Becoming Chinese\".（她凭借 TikTok 系列视频“Becoming Chinese”引起了全世界的关注。）\n**结论**：catch the attention of 引起……的注意。官方答案：D。",
+          "handout": {
+            "core": "catch the attention of the whole world 引起全世界的关注。",
+            "trap": "C 项 catch the meaning of 是“领会意思”，与 the whole world 搭配不通。",
+            "vocab": [
+              "attention 注意；关注",
+              "catch the attention of 引起……的注意",
+              "series 系列"
+            ]
           }
         },
         {
-          id: "52",
-          stem: "52.",
-          options: [
-            { key: "A", text: "prevented" },
-            { key: "B", text: "graduated" },
-            { key: "C", text: "heard" },
-            { key: "D", text: "borrowed" }
+          "id": "52",
+          "stem": "第 52 空：She ______ from Johns Hopkins University with degrees in computer science and math.",
+          "options": [
+            {
+              "key": "A",
+              "text": "prevented"
+            },
+            {
+              "key": "B",
+              "text": "graduated"
+            },
+            {
+              "key": "C",
+              "text": "heard"
+            },
+            {
+              "key": "D",
+              "text": "borrowed"
+            }
           ],
-          answer: "B",
-          score: 1,
-          knowledgePoint: "动词搭配 · graduate from",
-          analysis: "graduate from + 大学名称（毕业于某大学），她毕业于约翰·霍普金斯大学，故选 B。",
-          handout: {
-            core: "graduate from + 学校名称 + with degrees in...",
-            trap: "无。",
-            vocab: ["graduate from 毕业于"]
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · graduate from",
+          "analysis": "**① 语境**：第 2 段介绍 Sherry 的背景：出生在新泽西州，现在在纽约工作，学的是计算机科学和数学。\n**② 空格要求**：空格是谓语动词（一般过去时），后接 from + 大学名称，并带 with degrees in ...（获得……学位）。graduate from + 学校，意为“从……毕业”；degrees（学位）是关键线索。\n**③ 逐项辨析**：A. prevented 阻止——prevent sb from doing sth 意为“阻止某人做某事”，后面不能直接接大学名称；B. graduated 毕业——graduate from ... with degrees in ...“从……毕业并获得……学位”；C. heard 听说——hear from 意为“收到……的来信”，与学位无关；D. borrowed 借——borrow sth from 后面要有借的东西作宾语，句中没有。只有 B 符合。\n**④ 代入验证**：She graduated from Johns Hopkins University with degrees in computer science and math.（她毕业于约翰斯·霍普金斯大学，获得了计算机科学和数学学位。）\n**结论**：graduate from 毕业于。官方答案：B。",
+          "handout": {
+            "core": "graduate from + 学校 + with degrees in ...（毕业于……，获得……学位）。",
+            "trap": "A、C、D 后面都能接 from，但只有 graduate from 能与大学名称和 degrees 搭配。",
+            "vocab": [
+              "graduate from 毕业于",
+              "degree 学位",
+              "computer science 计算机科学"
+            ]
           }
         },
         {
-          id: "53",
-          stem: "53.",
-          options: [
-            { key: "A", text: "seriously" },
-            { key: "B", text: "specially" },
-            { key: "C", text: "unexpectedly" },
-            { key: "D", text: "carefully" }
+          "id": "53",
+          "stem": "第 53 空：Later, she began to share videos about Chinese culture and ______ became popular.",
+          "options": [
+            {
+              "key": "A",
+              "text": "seriously"
+            },
+            {
+              "key": "B",
+              "text": "specially"
+            },
+            {
+              "key": "C",
+              "text": "unexpectedly"
+            },
+            {
+              "key": "D",
+              "text": "carefully"
+            }
           ],
-          answer: "C",
-          score: 1,
-          knowledgePoint: "副词辨析 · 下文照应",
-          analysis: "照应下文“never planned ahead”“didn't expect it at all”，她“出乎意料地（unexpectedly）”走红了，故选 C。",
-          handout: {
-            core: "didn't expect it at all ↔ unexpectedly（意想不到地）！",
-            trap: "无。",
-            vocab: ["unexpectedly 出乎意料地"]
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "副词辨析 · unexpectedly（前后照应）",
+          "analysis": "**① 语境**：Sherry 后来开始分享有关中国文化的视频，然后走红了。下文她说视频“were never planned ahead”（从没提前计划），走红后“In fact, I didn't expect it at all.”（事实上，我完全没有料到。）\n**② 空格要求**：空格是副词，修饰 became popular，说明她是在什么情况下走红的；要与后文“没有计划、完全没料到”前后呼应。\n**③ 逐项辨析**：A. seriously 认真地；严重地——“认真地走红”不通；B. specially 特意地——与 never planned ahead 矛盾；C. unexpectedly 出乎意料地——与 I didn't expect it at all 呼应（unexpectedly 正是由 expect 变来的）；D. carefully 仔细地——“仔细地走红”不通，也与“想到什么拍什么”矛盾。只有 C 符合。\n**④ 代入验证**：Later, she began to share videos about Chinese culture and unexpectedly became popular.（后来，她开始分享有关中国文化的视频，并出人意料地走红了。）\n**结论**：unexpectedly 出乎意料地。官方答案：C。",
+          "handout": {
+            "core": "后文 didn't expect it at all ↔ unexpectedly（出乎意料地）。",
+            "trap": "B 项 specially（特意地）与 never planned ahead（从没计划）相矛盾。",
+            "vocab": [
+              "unexpectedly 出乎意料地",
+              "expect 预料",
+              "share 分享"
+            ]
           }
         },
         {
-          id: "54",
-          stem: "54.",
-          options: [
-            { key: "A", text: "remembered" },
-            { key: "B", text: "intended" },
-            { key: "C", text: "agreed" },
-            { key: "D", text: "refused" }
+          "id": "54",
+          "stem": "第 54 空：\"I never really ______ to be an online star.",
+          "options": [
+            {
+              "key": "A",
+              "text": "remembered"
+            },
+            {
+              "key": "B",
+              "text": "intended"
+            },
+            {
+              "key": "C",
+              "text": "agreed"
+            },
+            {
+              "key": "D",
+              "text": "refused"
+            }
           ],
-          answer: "B",
-          score: 1,
-          knowledgePoint: "动词辨析 · intend to do sth.",
-          analysis: "intend to do sth. 意为“打算/有意做某事”。我从未真正“打算（intended）”当网红，只是随手拍想到的点子，故选 B。",
-          handout: {
-            core: "never planned ahead ↔ never really intended to be an online star。",
-            trap: "无。",
-            vocab: ["intend to do sth. 打算做某事"]
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · intend to do sth",
+          "analysis": "**① 语境**：Sherry 谈拍视频的初衷：视频从来没有提前计划，“I just filmed whatever came to mind.”（我只是想到什么就拍什么。）\n**② 空格要求**：空格是谓语动词（一般过去时），后接 to be an online star（成为网红）；要与前句 never planned ahead、后句 just filmed whatever came to mind 一致，意思应是“从没打算当网红”。\n**③ 逐项辨析**：A. remembered 记得——remember to do 意为“记得去做某事”，“从没记得要当网红”不合逻辑；B. intended 打算——intend to do sth“打算做某事”，never intended 与 never planned ahead 意思一致；C. agreed 同意——agree to do 需要有人先提出请求，文中没有人请她当网红；D. refused 拒绝——never refused to be 意思是“从没拒绝当网红”，暗示她想当，与“没有计划、随手拍”矛盾。只有 B 符合。\n**④ 代入验证**：\"I never really intended to be an online star.（我从来没有真正打算成为网红。）\n**结论**：intend to do sth 打算做某事。官方答案：B。",
+          "handout": {
+            "core": "never planned ahead ↔ never intended to be an online star。",
+            "trap": "D 项 refused 前面有 never，双重否定变成“想当网红”，与原意相反。",
+            "vocab": [
+              "intend to do sth 打算做某事",
+              "online star 网红",
+              "film 拍摄"
+            ]
           }
         },
         {
-          id: "55",
-          stem: "55.",
-          options: [
-            { key: "A", text: "boring" },
-            { key: "B", text: "lucky" },
-            { key: "C", text: "playful" },
-            { key: "D", text: "warm" }
+          "id": "55",
+          "stem": "第 55 空：Actually, the idea behind \"Becoming Chinese\" is simple and ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "boring"
+            },
+            {
+              "key": "B",
+              "text": "lucky"
+            },
+            {
+              "key": "C",
+              "text": "playful"
+            },
+            {
+              "key": "D",
+              "text": "warm"
+            }
           ],
-          answer: "C",
-          score: 1,
-          knowledgePoint: "形容词辨析 · 语境照应",
-          analysis: "紧跟下句“she'd joke: 'You're becoming Chinese.'”，和朋友开玩笑的创意简单又“俏皮有趣（playful）”，故选 C。",
-          handout: {
-            core: "joke（开玩笑）+ 56 空 humor（幽默）共同指向 playful（俏皮风趣的）！",
-            trap: "无。",
-            vocab: ["playful 俏皮有趣的"]
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · playful（呼应 joke）",
+          "analysis": "**① 语境**：介绍“Becoming Chinese”这个点子的由来：每当 Sherry 看到朋友用筷子、喝热水，她就会开玩笑说“你正在变成中国人呢”。\n**② 空格要求**：空格是形容词，与 simple 由 and 并列，描述这个点子的特点；后句的 she'd joke（她会开玩笑说）和下一段的 humor（幽默）是关键线索。\n**③ 逐项辨析**：A. boring 无聊的——与全文积极的语气相反，一个无聊的点子也不会走红；B. lucky 幸运的——形容运气，不能说明点子本身的特点，文中也没有相关线索；C. playful 好玩的；开玩笑的——与 joke、humor 呼应，说明这个点子源于朋友之间的玩笑；D. warm 温暖的——这一段讲的是开玩笑，没有体现“温暖”。只有 C 符合。\n**④ 代入验证**：Actually, the idea behind \"Becoming Chinese\" is simple and playful.（实际上，“Becoming Chinese”背后的点子既简单又好玩。）\n**结论**：playful 好玩的。官方答案：C。",
+          "handout": {
+            "core": "后句 she'd joke（开玩笑）+ 下段 humor（幽默）→ playful（好玩的）。",
+            "trap": "D 项 warm 是褒义词，但本段讲的是玩笑，没有“温暖”的线索。",
+            "vocab": [
+              "playful 好玩的；爱开玩笑的",
+              "joke 开玩笑",
+              "behind 在……背后"
+            ]
           }
         },
         {
-          id: "56",
-          stem: "56.",
-          options: [
-            { key: "A", text: "peace" },
-            { key: "B", text: "humor" },
-            { key: "C", text: "care" },
-            { key: "D", text: "courage" }
+          "id": "56",
+          "stem": "第 56 空：\"That was just ______ I shared with my friends,\" Sherry explained.",
+          "options": [
+            {
+              "key": "A",
+              "text": "peace"
+            },
+            {
+              "key": "B",
+              "text": "humor"
+            },
+            {
+              "key": "C",
+              "text": "care"
+            },
+            {
+              "key": "D",
+              "text": "courage"
+            }
           ],
-          answer: "B",
-          score: 1,
-          knowledgePoint: "名词辨析 · 呼应 joke",
-          analysis: "承接前句的打趣玩笑（joke），这原本只是我和朋友之间分享的“幽默（humor）”，故选 B。",
-          handout: {
-            core: "joke → humor，语义无缝衔接。",
-            trap: "无。",
-            vocab: ["humor 幽默"]
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · humor（呼应 joke）",
+          "analysis": "**① 语境**：承接上段的玩笑“You're becoming Chinese.”，Sherry 解释：那原本只是她和朋友们之间分享的东西。\n**② 空格要求**：空格是名词，作 was 的表语，后面的 I shared with my friends 是修饰它的定语从句；主语 That 指上文的 joke（玩笑），所以空格要与“玩笑”同类。\n**③ 逐项辨析**：A. peace 和平；平静——与玩笑无关；B. humor 幽默——朋友间的玩笑就是一种分享的幽默，与 joke 对应；C. care 关心——文中没有体现关心；D. courage 勇气——开玩笑谈不上需要勇气。只有 B 符合。\n**④ 代入验证**：\"That was just humor I shared with my friends,\" Sherry explained.（“那只是我和朋友们之间分享的一种幽默，”Sherry 解释说。）\n**结论**：humor 幽默。官方答案：B。",
+          "handout": {
+            "core": "That 指上文的 joke → 朋友间分享的 humor（幽默）。",
+            "trap": "C 项 care 看似温馨，但上文是开玩笑，不是关心。",
+            "vocab": [
+              "humor 幽默",
+              "share 分享",
+              "explain 解释"
+            ]
           }
         },
         {
-          id: "57",
-          stem: "57.",
-          options: [
-            { key: "A", text: "left" },
-            { key: "B", text: "answered" },
-            { key: "C", text: "posted" },
-            { key: "D", text: "accepted" }
+          "id": "57",
+          "stem": "第 57 空：\"One day, I ______ it online.",
+          "options": [
+            {
+              "key": "A",
+              "text": "left"
+            },
+            {
+              "key": "B",
+              "text": "answered"
+            },
+            {
+              "key": "C",
+              "text": "posted"
+            },
+            {
+              "key": "D",
+              "text": "accepted"
+            }
           ],
-          answer: "C",
-          score: 1,
-          knowledgePoint: "动词辨析 · post online",
-          analysis: "有一天我把它“发到（posted）”网上，结果迅速爆火，post online 为网络高频搭配，故选 C。",
-          handout: {
-            core: "post sth. online（发布到网上）→ went viral（爆红）。",
-            trap: "无。",
-            vocab: ["post 发布", "go viral 走红"]
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · post ... online",
+          "analysis": "**① 语境**：这个玩笑原本只在朋友之间说；有一天它被放到了网上，很快就火了（it went viral soon）。\n**② 空格要求**：空格是谓语动词（一般过去时），宾语 it 指那个玩笑，与 online（在网上）搭配。post sth online 意为“把……发布到网上”；后句 it went viral（在网上走红）说明它已经被发到网上了。\n**③ 逐项辨析**：A. left 留下；离开——表达不出“发布”的动作；B. answered 回答——玩笑不是问题，无从回答；C. posted 发布——post it online“把它发到网上”，之后才可能 went viral；D. accepted 接受——“在网上接受它”说不通。只有 C 符合。\n**④ 代入验证**：\"One day, I posted it online.（“有一天，我把它发到了网上。）\n**结论**：post sth online 把……发到网上。官方答案：C。",
+          "handout": {
+            "core": "post sth online（发到网上）→ went viral（走红）。",
+            "trap": "A 项 left 有“留下”的意思，但不能表示“发布”这个动作。",
+            "vocab": [
+              "post 发布",
+              "online 在网上",
+              "go viral 走红"
+            ]
           }
         },
         {
-          id: "58",
-          stem: "58.",
-          options: [
-            { key: "A", text: "habits" },
-            { key: "B", text: "hobbies" },
-            { key: "C", text: "secrets" },
-            { key: "D", text: "skills" }
+          "id": "58",
+          "stem": "第 58 空：These small daily ______ are different.",
+          "options": [
+            {
+              "key": "A",
+              "text": "habits"
+            },
+            {
+              "key": "B",
+              "text": "hobbies"
+            },
+            {
+              "key": "C",
+              "text": "secrets"
+            },
+            {
+              "key": "D",
+              "text": "skills"
+            }
           ],
-          answer: "A",
-          score: 1,
-          knowledgePoint: "名词辨析 · 辨析 habit 与 hobby",
-          analysis: "用筷子、喝热水属于日常“生活习惯（daily habits）”，而非业余爱好（hobbies），故选 A。",
-          handout: {
-            core: "高频辨析：daily habits（日常习惯，如喝热水）vs. hobbies（业余爱好，如集邮画画）。",
-            trap: "切勿混淆形近词 habit 与 hobby。",
-            vocab: ["daily habits 日常习惯"]
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · habit 与 hobby",
+          "analysis": "**① 语境**：Sherry 分析视频的魅力在于日常生活：在美国，人们通常不喝热水，这些日常的小事在中美之间是不同的。\n**② 空格要求**：空格是复数名词，被 small daily（日常的小……）修饰；前文举的例子是 using chopsticks（用筷子）、drinking hot water（喝热水），都是日常生活习惯。\n**③ 逐项辨析**：A. habits 习惯——喝热水、用筷子正是日常生活习惯；B. hobbies 爱好——爱好指业余时间喜欢做的事（如画画、集邮），喝热水不是爱好；C. secrets 秘密——喝热水不是秘密；D. skills 技能——喝热水不需要技能。只有 A 符合。\n**④ 代入验证**：These small daily habits are different.（这些日常的小习惯是不一样的。）\n**结论**：daily habits 日常习惯。官方答案：A。",
+          "handout": {
+            "core": "用筷子、喝热水 = small daily habits（日常小习惯）。",
+            "trap": "habit（习惯）与 hobby（爱好）拼写相近，意思不同，别混淆。",
+            "vocab": [
+              "habit 习惯",
+              "hobby 爱好",
+              "daily 日常的"
+            ]
           }
         },
         {
-          id: "59",
-          stem: "59.",
-          options: [
-            { key: "A", text: "worried" },
-            { key: "B", text: "curious" },
-            { key: "C", text: "excited" },
-            { key: "D", text: "satisfied" }
+          "id": "59",
+          "stem": "第 59 空：And that makes people ______ and interested.\"",
+          "options": [
+            {
+              "key": "A",
+              "text": "worried"
+            },
+            {
+              "key": "B",
+              "text": "curious"
+            },
+            {
+              "key": "C",
+              "text": "excited"
+            },
+            {
+              "key": "D",
+              "text": "satisfied"
+            }
           ],
-          answer: "B",
-          score: 1,
-          knowledgePoint: "形容词辨析 · 并列语义一致",
-          analysis: "中美日常小习惯的差异让外国观众感到“好奇（curious）”又感兴趣（interested），curious and interested 完美并列，故选 B。",
-          handout: {
-            core: "different → curious and interested（好奇且感兴趣）。",
-            trap: "无。",
-            vocab: ["curious 好奇的"]
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · curious（并列一致）",
+          "analysis": "**① 语境**：中美日常小习惯的不同，一开始让人震惊（There's a shock at first），接着让人们产生某种感受并感兴趣。\n**② 空格要求**：空格是形容词，作 people 的宾语补足语（make sb + adj.），并与 interested 由 and 并列，所以感情色彩要积极，意思要与“感兴趣、想了解”相近。\n**③ 逐项辨析**：A. worried 担心的——生活习惯的不同不会让人担心，也与 interested 不协调；B. curious 好奇的——看到不一样的习惯感到好奇、想了解，与 interested 意思相近，并列自然；C. excited 兴奋的——看到别人喝热水谈不上“兴奋”，程度不符；D. satisfied 满意的——“对差异感到满意”不合逻辑。只有 B 符合。\n**④ 代入验证**：And that makes people curious and interested.（这就让人们感到好奇，并产生了兴趣。）\n**结论**：curious 好奇的。官方答案：B。",
+          "handout": {
+            "core": "different（不同）→ curious and interested（好奇且感兴趣），并列的两个词意思相近。",
+            "trap": "C 项 excited 也是积极词，但“看到差异”只会引起好奇，谈不上兴奋。",
+            "vocab": [
+              "curious 好奇的",
+              "interested 感兴趣的",
+              "make sb adj. 使某人……"
+            ]
           }
         },
         {
-          id: "60",
-          stem: "60.",
-          options: [
-            { key: "A", text: "guest" },
-            { key: "B", text: "neighbor" },
-            { key: "C", text: "partner" },
-            { key: "D", text: "stranger" }
+          "id": "60",
+          "stem": "第 60 空：After she became popular, what moved Sherry most was a message from a ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "guest"
+            },
+            {
+              "key": "B",
+              "text": "neighbor"
+            },
+            {
+              "key": "C",
+              "text": "partner"
+            },
+            {
+              "key": "D",
+              "text": "stranger"
+            }
           ],
-          answer: "D",
-          score: 1,
-          knowledgePoint: "名词辨析 · 后文线索",
-          analysis: "后句交代“a foreign lady accidentally saw her video and sent Sherry a special message（一位外国女士偶然刷到她的视频）”，素昧平生即为“陌生人（stranger）”，故选 D。",
-          handout: {
-            core: "accidentally saw her video → stranger（陌生人）。",
-            trap: "无。",
-            vocab: ["accidentally 偶然地"]
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · stranger（后文线索）",
+          "analysis": "**① 语境**：Sherry 走红后，最让她感动的是一条消息；后文交代了发消息的人：“a foreign lady accidentally saw her video and sent Sherry a special message”（一位外国女士偶然看到了她的视频，给她发了一条特别的消息）。\n**② 空格要求**：空格是名词，说明发消息的人与 Sherry 的关系；线索是 a foreign lady（一位外国女士）和 accidentally saw her video（偶然看到她的视频）——说明两人原本素不相识。\n**③ 逐项辨析**：A. guest 客人——这位女士并没有到 Sherry 家做客；B. neighbor 邻居——文中没有说她们住得近，而且是偶然看到视频才联系的；C. partner 搭档；伙伴——两人没有合作关系；D. stranger 陌生人——素不相识、偶然刷到视频的外国女士。只有 D 符合。\n**④ 代入验证**：After she became popular, what moved Sherry most was a message from a stranger.（她走红之后，最让 Sherry 感动的是一位陌生人发来的一条消息。）\n**结论**：stranger 陌生人。官方答案：D。",
+          "handout": {
+            "core": "后文 a foreign lady accidentally saw her video → 素不相识的 stranger。",
+            "trap": "空格在前、线索在后，要读完下一句再选。",
+            "vocab": [
+              "stranger 陌生人",
+              "accidentally 偶然地",
+              "move 使感动"
+            ]
           }
         },
         {
-          id: "61",
-          stem: "61.",
-          options: [
-            { key: "A", text: "praise" },
-            { key: "B", text: "wishes" },
-            { key: "C", text: "talent" },
-            { key: "D", text: "ideas" }
+          "id": "61",
+          "stem": "第 61 空：She wanted to send her a red envelope to show her best ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "praise"
+            },
+            {
+              "key": "B",
+              "text": "wishes"
+            },
+            {
+              "key": "C",
+              "text": "talent"
+            },
+            {
+              "key": "D",
+              "text": "ideas"
+            }
           ],
-          answer: "B",
-          score: 1,
-          knowledgePoint: "固定搭配 · best wishes",
-          analysis: "春节前给即将生宝宝的中国儿媳发红包，表达最美好的“祝愿（best wishes）”，故选 B。",
-          handout: {
-            core: "show one's best wishes（表达最美好的祝愿）。",
-            trap: "无。",
-            vocab: ["red envelope 红包", "best wishes 最美好的祝愿"]
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · best wishes",
+          "analysis": "**① 语境**：这位外国女士的儿媳是中国人，很快要生宝宝了；春节前，她想给儿媳送一个红包。\n**② 空格要求**：空格是名词，与 best 搭配，作 show 的宾语，说明送红包的用意。best wishes 是固定搭配，意为“最美好的祝愿”；春节、添宝宝时送红包，正是为了表达祝福。\n**③ 逐项辨析**：A. praise 赞扬——送红包不是为了表扬儿媳；B. wishes 祝愿——show one's best wishes“表达最美好的祝福”；C. talent 才能——与送红包无关；D. ideas 想法——送红包不是为了表达想法。只有 B 符合。\n**④ 代入验证**：She wanted to send her a red envelope to show her best wishes.（她想给儿媳送一个红包，来表达自己最美好的祝福。）\n**结论**：best wishes 最美好的祝愿。官方答案：B。",
+          "handout": {
+            "core": "春节 + 添宝宝 + 送红包 → show one's best wishes（表达最美好的祝福）。",
+            "trap": "A 项 praise 是“表扬”，送红包表达的是祝福而不是表扬。",
+            "vocab": [
+              "best wishes 最美好的祝愿",
+              "red envelope 红包",
+              "Spring Festival 春节"
+            ]
           }
         },
         {
-          id: "62",
-          stem: "62.",
-          options: [
-            { key: "A", text: "forgot" },
-            { key: "B", text: "promised" },
-            { key: "C", text: "decided" },
-            { key: "D", text: "failed" }
+          "id": "62",
+          "stem": "第 62 空：So she ______ to ask Sherry for help.",
+          "options": [
+            {
+              "key": "A",
+              "text": "forgot"
+            },
+            {
+              "key": "B",
+              "text": "promised"
+            },
+            {
+              "key": "C",
+              "text": "decided"
+            },
+            {
+              "key": "D",
+              "text": "failed"
+            }
           ],
-          answer: "C",
-          score: 1,
-          knowledgePoint: "动词辨析 · 因果顺承",
-          analysis: "不知红包里该包多少钱，“于是她决定（decided）向 Sherry 求助”，故选 C。",
-          handout: {
-            core: "didn't know... So she decided to ask for help。",
-            trap: "无。",
-            vocab: []
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · decide to do（因果）",
+          "analysis": "**① 语境**：这位女士想送红包，但不知道该放多少钱（she didn't know how much money to put inside）；她给 Sherry 发了消息求助。\n**② 空格要求**：空格是谓语动词（一般过去时），后接 to ask；So（所以）表示因果：因为不知道放多少钱 → 所以决定向 Sherry 求助。前文说她确实给 Sherry 发了消息，说明求助这件事已经做了。\n**③ 逐项辨析**：A. forgot 忘记——forgot to ask 意为“忘了问”，与她已经发消息求助矛盾；B. promised 承诺——“承诺去求助”不合逻辑，她并没有向谁许诺；C. decided 决定——decide to do sth“决定做某事”，符合因果关系；D. failed 未能——failed to ask 意为“没能求助”，与事实相反。只有 C 符合。\n**④ 代入验证**：So she decided to ask Sherry for help.（于是她决定向 Sherry 求助。）\n**结论**：decide to do sth 决定做某事。官方答案：C。",
+          "handout": {
+            "core": "didn't know how much money ... So she decided to ask for help（因果关系）。",
+            "trap": "A、D 都会使“求助”没有发生，与她给 Sherry 发消息的事实矛盾。",
+            "vocab": [
+              "decide to do sth 决定做某事",
+              "ask sb for help 向某人求助",
+              "however 然而"
+            ]
           }
         },
         {
-          id: "63",
-          stem: "63.",
-          options: [
-            { key: "A", text: "but" },
-            { key: "B", text: "though" },
-            { key: "C", text: "so" },
-            { key: "D", text: "until" }
+          "id": "63",
+          "stem": "第 63 空：... \"Becoming Chinese\" was not only an online topic, ______ a bridge that helps people understand each other and get closer.",
+          "options": [
+            {
+              "key": "A",
+              "text": "but"
+            },
+            {
+              "key": "B",
+              "text": "though"
+            },
+            {
+              "key": "C",
+              "text": "so"
+            },
+            {
+              "key": "D",
+              "text": "until"
+            }
           ],
-          answer: "A",
-          score: 1,
-          knowledgePoint: "固定连词结构 · not only... but (also)...",
-          analysis: "not only an online topic, but (also) a bridge（不仅是一个网络话题，更是一座沟通桥梁），固定搭配选 A。",
-          handout: {
-            core: "看到 not only，立刻秒配 but (also)！",
-            trap: "also 可以省略，but 不可省。",
-            vocab: []
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "连词辨析 · not only ... but (also) ...",
+          "analysis": "**① 语境**：这件事让 Sherry 意识到，“Becoming Chinese”的意义已经超出了一个网络话题。\n**② 空格要求**：空格是连词，与前面的 not only 呼应。not only ... but (also) ... 是固定搭配，意为“不仅……而且……”，其中 also 可以省略。\n**③ 逐项辨析**：A. but——与 not only 构成 not only ... but (also) ...；B. though 虽然——引导让步状语从句，后面要接完整的句子，也不能与 not only 搭配；C. so 所以——表结果，不能与 not only 搭配；D. until 直到——表时间，意思不通。只有 A 符合。\n**④ 代入验证**：... \"Becoming Chinese\" was not only an online topic, but a bridge that helps people understand each other and get closer.（……“Becoming Chinese”不仅是一个网络话题，更是一座帮助人们相互理解、拉近彼此距离的桥梁。）\n**结论**：not only ... but (also) ... 不仅……而且……。官方答案：A。",
+          "handout": {
+            "core": "看到 not only，后面找 but (also)。",
+            "trap": "also 可以省略，所以空格里只填 but 也正确。",
+            "vocab": [
+              "not only ... but (also) ... 不仅……而且……",
+              "topic 话题",
+              "bridge 桥梁"
+            ]
           }
         },
         {
-          id: "64",
-          stem: "64.",
-          options: [
-            { key: "A", text: "separated" },
-            { key: "B", text: "connected" },
-            { key: "C", text: "polluted" },
-            { key: "D", text: "crowded" }
+          "id": "64",
+          "stem": "第 64 空：With social media and technology making the world more ______, Sherry sees growing openness toward Chinese culture.",
+          "options": [
+            {
+              "key": "A",
+              "text": "separated"
+            },
+            {
+              "key": "B",
+              "text": "connected"
+            },
+            {
+              "key": "C",
+              "text": "polluted"
+            },
+            {
+              "key": "D",
+              "text": "crowded"
+            }
           ],
-          answer: "B",
-          score: 1,
-          knowledgePoint: "形容词辨析 · 主题照应",
-          analysis: "社交媒体与科技让世界联系得更加“紧密互联（more connected）”，照应前句 a bridge / get closer，故选 B。",
-          handout: {
-            core: "bridge + get closer + information sharing → more connected。",
-            trap: "separated（割裂的）意思完全相反。",
-            vocab: ["connected 紧密相连的"]
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · connected（主题照应）",
+          "analysis": "**① 语境**：最后一段总结：社交媒体和科技改变了世界，Sherry 看到人们对中国文化越来越开放。上文刚说“Becoming Chinese”是一座帮助人们 understand each other and get closer（相互理解、拉近距离）的桥梁。\n**② 空格要求**：空格是形容词，作 the world 的宾语补足语（with + 宾语 + making + 宾语 + 形容词）；社交媒体与科技对世界的作用应是积极的“连接”，与 bridge、get closer、information sharing 一致。\n**③ 逐项辨析**：A. separated 分开的——与 get closer 相反；B. connected 有联系的——社交媒体让世界联系更紧密，与 bridge、get closer 呼应；C. polluted 被污染的——与社交媒体无关，而且是消极意义；D. crowded 拥挤的——社交媒体不会让世界更拥挤。只有 B 符合。\n**④ 代入验证**：With social media and technology making the world more connected, Sherry sees growing openness toward Chinese culture.（随着社交媒体和科技让世界联系得越来越紧密，Sherry 看到人们对中国文化越来越开放包容。）\n**结论**：connected 有联系的。官方答案：B。",
+          "handout": {
+            "core": "bridge + get closer + information sharing → the world more connected。",
+            "trap": "A 项 separated 与上文 get closer 意思相反。",
+            "vocab": [
+              "connected 有联系的",
+              "social media 社交媒体",
+              "openness 开放；包容"
+            ]
           }
         },
         {
-          id: "65",
-          stem: "65.",
-          options: [
-            { key: "A", text: "plans" },
-            { key: "B", text: "advantages" },
-            { key: "C", text: "lessons" },
-            { key: "D", text: "conversations" }
+          "id": "65",
+          "stem": "第 65 空：\"With technology and information sharing, people have more ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "plans"
+            },
+            {
+              "key": "B",
+              "text": "advantages"
+            },
+            {
+              "key": "C",
+              "text": "lessons"
+            },
+            {
+              "key": "D",
+              "text": "conversations"
+            }
           ],
-          answer: "D",
-          score: 1,
-          knowledgePoint: "名词辨析 · 下句同义复现",
-          analysis: "紧接下句“With more communication comes interest, and then understanding and respect”，communication 与 conversations（交流对话）紧密呼应，故选 D。",
-          handout: {
-            core: "同义复现：more conversations ↔ With more communication！",
-            trap: "无。",
-            vocab: ["openness 开放包容"]
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · conversations（同义复现）",
+          "analysis": "**① 语境**：Sherry 总结：有了科技和信息共享，人们之间有了更多的……；后一句：“With more communication comes interest, and then understanding and respect”（交流多了就会产生兴趣，进而有了理解和尊重）。\n**② 空格要求**：空格是复数名词，作 have 的宾语；后句以 With more communication 开头，more communication 正是对前句 more ______ 的复述，所以空格应与 communication（交流）意思相同。\n**③ 逐项辨析**：A. plans 计划——与信息共享、交流无关；B. advantages 优势——“人们有了更多优势”与后句 more communication 接不上；C. lessons 课程；教训——与交流无关；D. conversations 交谈；对话——与后句 communication 同义复现。只有 D 符合。\n**④ 代入验证**：\"With technology and information sharing, people have more conversations.（“有了科技和信息共享，人们之间有了更多的交流。）\n**结论**：conversations 交谈；交流。官方答案：D。",
+          "handout": {
+            "core": "后句 With more communication 复述前句 → more conversations（同义复现）。",
+            "trap": "B 项 advantages 看似合理，但与后文 communication 没有呼应。",
+            "vocab": [
+              "conversation 交谈；对话",
+              "communication 交流",
+              "respect 尊重"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "完形填空 · 人物故事：语境复现与固定搭配讲义",
+        "corePoints": [
+          "故事线：Sherry 的视频引起全球关注（51）→ 背景与意外走红（52、53）→ 视频源于朋友间的玩笑（54～57）→ 走红原因：日常习惯的差异（58、59）→ 最感动的事：陌生人求助包红包（60～63）→ 总结：科技让世界更紧密，交流带来理解（64、65）。",
+          "前后照应找线索：never planned ahead / didn't expect it at all → unexpectedly（53）、intended（54）；joke → playful（55）、humor（56）；a foreign lady accidentally saw her video → stranger（60）；more communication → conversations（65）。",
+          "固定搭配：catch the attention of（51）、graduate from（52）、intend to do（54）、post ... online（57）、best wishes（61）、decide to do（62）、not only ... but (also) ...（63）。",
+          "名词辨析：habit（日常习惯，如喝热水、用筷子）≠ hobby（业余爱好）（58）。",
+          "情感与逻辑：curious and interested 并列，词义要相近（59）；So 表因果：不知道放多少钱 → 决定求助（62）；bridge / get closer → more connected（64）。"
+        ],
+        "vocabulary": [
+          "catch the attention of 引起……的注意",
+          "graduate from 毕业于",
+          "unexpectedly 出乎意料地",
+          "intend to do 打算做",
+          "playful 好玩的",
+          "humor 幽默",
+          "post 发布",
+          "go viral 走红",
+          "appeal 魅力",
+          "habit 习惯",
+          "curious 好奇的",
+          "stranger 陌生人",
+          "best wishes 最美好的祝愿",
+          "not only ... but (also) ... 不仅……而且……",
+          "connected 有联系的"
+        ],
+        "tips": "完形填空先通读全文抓故事线和情感基调，再逐空做题；拿不准的空，到上下文找原词、同义词或反义词复现（如 expect—unexpectedly、joke—humor、communication—conversations）。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Sherry Zhu and \"Becoming Chinese\"",
+          "zh": "Sherry Zhu 与“Becoming Chinese（变成中国人）”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Sherry Zhu is a Chinese American girl.",
+          "zh": "Sherry Zhu 是一位美籍华裔女孩。",
+          "words": [
+            {
+              "w": "Chinese American",
+              "pos": "n.",
+              "zh": "美籍华人；华裔美国人"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She has caught the [[51|attention]] of the whole world with her TikTok video series (系列) \"Becoming Chinese\".",
+          "zh": "她凭借自己在 TikTok 上的系列视频“Becoming Chinese（变成中国人）”引起了全世界的关注。",
+          "words": [
+            {
+              "w": "catch the attention of",
+              "pos": "phr.",
+              "zh": "引起……的注意"
+            },
+            {
+              "w": "the whole world",
+              "pos": "phr.",
+              "zh": "全世界"
+            },
+            {
+              "w": "series",
+              "pos": "n.",
+              "zh": "系列（单复数同形）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Born in New Jersey, Sherry is now working in New York.",
+          "zh": "Sherry 出生于新泽西州，现在在纽约工作。",
+          "words": [
+            {
+              "w": "be born in",
+              "pos": "phr.",
+              "zh": "出生于"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She [[52|graduated]] from Johns Hopkins University with degrees in computer science and math.",
+          "zh": "她毕业于约翰斯·霍普金斯大学，获得了计算机科学和数学学位。",
+          "words": [
+            {
+              "w": "graduate from",
+              "pos": "phr.",
+              "zh": "毕业于"
+            },
+            {
+              "w": "degree",
+              "pos": "n.",
+              "zh": "学位"
+            },
+            {
+              "w": "computer science",
+              "pos": "n.",
+              "zh": "计算机科学"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Later, she began to share videos about Chinese culture and [[53|unexpectedly]] became popular.",
+          "zh": "后来，她开始分享有关中国文化的视频，并出人意料地走红了。",
+          "words": [
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            },
+            {
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
+            },
+            {
+              "w": "unexpectedly",
+              "pos": "adv.",
+              "zh": "出乎意料地"
+            },
+            {
+              "w": "popular",
+              "pos": "adj.",
+              "zh": "受欢迎的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"My videos were never planned ahead,\" Sherry said.",
+          "zh": "“我的视频从来都不是提前计划好的，”Sherry 说。",
+          "words": [
+            {
+              "w": "plan",
+              "pos": "v.",
+              "zh": "计划；打算"
+            },
+            {
+              "w": "ahead",
+              "pos": "adv.",
+              "zh": "提前；预先"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"I never really [[54|intended]] to be an online star.",
+          "zh": "“我从来没有真正打算成为网红。",
+          "words": [
+            {
+              "w": "intend to do sth",
+              "pos": "phr.",
+              "zh": "打算做某事"
+            },
+            {
+              "w": "online star",
+              "pos": "n.",
+              "zh": "网络明星；网红"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I just filmed whatever came to mind.\"",
+          "zh": "我只是想到什么就拍什么。”",
+          "words": [
+            {
+              "w": "film",
+              "pos": "v.",
+              "zh": "拍摄"
+            },
+            {
+              "w": "whatever",
+              "pos": "pron.",
+              "zh": "无论什么；任何……的事物"
+            },
+            {
+              "w": "come to mind",
+              "pos": "phr.",
+              "zh": "（想法）浮现在脑海中"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Actually, the idea behind \"Becoming Chinese\" is simple and [[55|playful]].",
+          "zh": "实际上，“Becoming Chinese”背后的点子既简单又好玩。",
+          "words": [
+            {
+              "w": "actually",
+              "pos": "adv.",
+              "zh": "实际上"
+            },
+            {
+              "w": "behind",
+              "pos": "prep.",
+              "zh": "在……背后"
+            },
+            {
+              "w": "playful",
+              "pos": "adj.",
+              "zh": "好玩的；爱开玩笑的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Whenever Sherry noticed her friends using chopsticks, or drinking hot water, she'd joke: \"You're becoming Chinese.\"",
+          "zh": "每当 Sherry 注意到朋友们用筷子或者喝热水时，她就会开玩笑说：“你正在变成中国人呢。”",
+          "words": [
+            {
+              "w": "whenever",
+              "pos": "conj.",
+              "zh": "每当；无论何时"
+            },
+            {
+              "w": "notice sb doing sth",
+              "pos": "phr.",
+              "zh": "注意到某人正在做某事"
+            },
+            {
+              "w": "chopsticks",
+              "pos": "n.",
+              "zh": "筷子"
+            },
+            {
+              "w": "joke",
+              "pos": "v.",
+              "zh": "开玩笑"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "\"That was just [[56|humor]] I shared with my friends,\" Sherry explained.",
+          "zh": "“那只是我和朋友们之间分享的一种幽默，”Sherry 解释说。",
+          "words": [
+            {
+              "w": "humor",
+              "pos": "n.",
+              "zh": "幽默"
+            },
+            {
+              "w": "explain",
+              "pos": "v.",
+              "zh": "解释"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "\"One day, I [[57|posted]] it online.",
+          "zh": "“有一天，我把它发到了网上。",
+          "words": [
+            {
+              "w": "post",
+              "pos": "v.",
+              "zh": "（在网上）发布"
+            },
+            {
+              "w": "online",
+              "pos": "adv.",
+              "zh": "在网上"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "And it went viral (走红) soon.",
+          "zh": "很快它就在网上火了。",
+          "words": [
+            {
+              "w": "go viral",
+              "pos": "phr.",
+              "zh": "（在网上）迅速走红"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "In fact, I didn't expect it at all.\"",
+          "zh": "事实上，我完全没有料到会这样。”",
+          "words": [
+            {
+              "w": "in fact",
+              "pos": "phr.",
+              "zh": "事实上"
+            },
+            {
+              "w": "expect",
+              "pos": "v.",
+              "zh": "预料；期待"
+            },
+            {
+              "w": "at all",
+              "pos": "phr.",
+              "zh": "（用于否定句）一点也；根本"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Sherry believed the appeal (魅力) lies in everyday life.",
+          "zh": "Sherry 认为，这些视频的魅力在于日常生活。",
+          "words": [
+            {
+              "w": "appeal",
+              "pos": "n.",
+              "zh": "吸引力；魅力"
+            },
+            {
+              "w": "lie in",
+              "pos": "phr.",
+              "zh": "在于"
+            },
+            {
+              "w": "everyday",
+              "pos": "adj.",
+              "zh": "日常的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "\"There's a shock at first,\" she said.",
+          "zh": "“一开始，人们会觉得震惊，”她说。",
+          "words": [
+            {
+              "w": "shock",
+              "pos": "n.",
+              "zh": "震惊"
+            },
+            {
+              "w": "at first",
+              "pos": "phr.",
+              "zh": "起初；一开始"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "\"In the US, people don't usually drink hot water.",
+          "zh": "“在美国，人们通常不喝热水。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "These small daily [[58|habits]] are different.",
+          "zh": "这些日常的小习惯是不一样的。",
+          "words": [
+            {
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "日常的；每天的"
+            },
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "And that makes people [[59|curious]] and interested.\"",
+          "zh": "这就让人们感到好奇，并产生了兴趣。”",
+          "words": [
+            {
+              "w": "make sb adj.",
+              "pos": "phr.",
+              "zh": "使某人……"
+            },
+            {
+              "w": "curious",
+              "pos": "adj.",
+              "zh": "好奇的"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "After she became popular, what moved Sherry most was a message from a [[60|stranger]].",
+          "zh": "她走红之后，最让 Sherry 感动的是一位陌生人发来的一条消息。",
+          "words": [
+            {
+              "w": "move",
+              "pos": "v.",
+              "zh": "使感动"
+            },
+            {
+              "w": "message",
+              "pos": "n.",
+              "zh": "消息；信息"
+            },
+            {
+              "w": "stranger",
+              "pos": "n.",
+              "zh": "陌生人"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Before the Spring Festival, a foreign lady accidentally saw her video and sent Sherry a special message.",
+          "zh": "春节前，一位外国女士偶然看到了她的视频，给 Sherry 发了一条特别的消息。",
+          "words": [
+            {
+              "w": "Spring Festival",
+              "pos": "n.",
+              "zh": "春节"
+            },
+            {
+              "w": "foreign",
+              "pos": "adj.",
+              "zh": "外国的"
+            },
+            {
+              "w": "accidentally",
+              "pos": "adv.",
+              "zh": "偶然地；意外地"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "She said that her daughter-in-law was Chinese and would soon have a baby.",
+          "zh": "她说她的儿媳妇是中国人，很快就要生宝宝了。",
+          "words": [
+            {
+              "w": "daughter-in-law",
+              "pos": "n.",
+              "zh": "儿媳妇"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "She wanted to send her a red envelope (红包) to show her best [[61|wishes]].",
+          "zh": "她想给儿媳送一个红包，来表达自己最美好的祝福。",
+          "words": [
+            {
+              "w": "red envelope",
+              "pos": "n.",
+              "zh": "红包"
+            },
+            {
+              "w": "best wishes",
+              "pos": "phr.",
+              "zh": "最美好的祝愿"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "However, she didn't know how much money to put inside.",
+          "zh": "但是，她不知道红包里该放多少钱。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而；但是"
+            },
+            {
+              "w": "inside",
+              "pos": "adv.",
+              "zh": "在里面"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "So she [[62|decided]] to ask Sherry for help.",
+          "zh": "于是她决定向 Sherry 求助。",
+          "words": [
+            {
+              "w": "decide to do sth",
+              "pos": "phr.",
+              "zh": "决定做某事"
+            },
+            {
+              "w": "ask sb for help",
+              "pos": "phr.",
+              "zh": "向某人求助"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "This story made Sherry realize that \"Becoming Chinese\" was not only an online topic, [[63|but]] a bridge that helps people understand each other and get closer.",
+          "zh": "这件事让 Sherry 意识到，“Becoming Chinese”不仅是一个网络话题，更是一座帮助人们相互理解、拉近彼此距离的桥梁。",
+          "words": [
+            {
+              "w": "realize",
+              "pos": "v.",
+              "zh": "意识到"
+            },
+            {
+              "w": "not only ... but (also) ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "topic",
+              "pos": "n.",
+              "zh": "话题"
+            },
+            {
+              "w": "bridge",
+              "pos": "n.",
+              "zh": "桥梁"
+            },
+            {
+              "w": "each other",
+              "pos": "phr.",
+              "zh": "互相"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "With social media and technology making the world more [[64|connected]], Sherry sees growing openness toward Chinese culture.",
+          "zh": "随着社交媒体和科技让世界联系得越来越紧密，Sherry 看到人们对中国文化越来越开放包容。",
+          "words": [
+            {
+              "w": "social media",
+              "pos": "n.",
+              "zh": "社交媒体"
+            },
+            {
+              "w": "technology",
+              "pos": "n.",
+              "zh": "科技；技术"
+            },
+            {
+              "w": "connected",
+              "pos": "adj.",
+              "zh": "有联系的；相连的"
+            },
+            {
+              "w": "growing",
+              "pos": "adj.",
+              "zh": "日益增长的"
+            },
+            {
+              "w": "openness",
+              "pos": "n.",
+              "zh": "开放；包容"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "\"With technology and information sharing, people have more [[65|conversations]].",
+          "zh": "“有了科技和信息共享，人们之间有了更多的交流。",
+          "words": [
+            {
+              "w": "information",
+              "pos": "n.",
+              "zh": "信息"
+            },
+            {
+              "w": "conversation",
+              "pos": "n.",
+              "zh": "交谈；对话"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "With more communication comes interest, and then understanding and respect,\" she added.",
+          "zh": "交流多了，兴趣就来了，接着就会有理解和尊重，”她补充说。",
+          "words": [
+            {
+              "w": "communication",
+              "pos": "n.",
+              "zh": "交流；沟通"
+            },
+            {
+              "w": "respect",
+              "pos": "n.",
+              "zh": "尊重"
+            },
+            {
+              "w": "add",
+              "pos": "v.",
+              "zh": "补充说"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-grammar",
-      title: "VI. 阅读填空（演讲赛场跑题失利后，妈妈最温暖的托举）",
-      subtitle: "共10小题，每小题1.5分，满分15分（在空白处填入一个适当的单词或括号内单词的正确形式）",
-      type: "fill",
-      passageTitle: "Mom's Warmest Support After a Setback",
-      passage: [
+      "id": "sec-grammar",
+      "title": "VI. 阅读填空",
+      "subtitle": "共10小题，每小题1.5分，满分15分（在空白处填入一个适当的单词或括号内单词的正确形式）",
+      "type": "fill",
+      "passageTitle": "Mom's Warmest Support After a Setback",
+      "passage": [
         "Looking back on my 17 years of life, the warmest memory that never fades ___66___ about my mum, who has always stood by me through every stumble (失误) of my growth. When I was in Grade 8, I signed up for a national English speech contest, for which I had made ___67___ (care) preparations, reciting my script hundreds of times over three months. But on the contest day, I got the semi-final and final speech themes ___68___ (mix) up. I delivered a ___69___ (complete) off-topic speech in front of all the judges and the audience. I rushed off the stage with overwhelming ___70___ (sad) and refused to talk to anyone on the way home. That night, Mum didn't blame me at all. She ___71___ (hold) my cold hands and discussed ___72___ I could face this setback bravely instead of drowning in pointless self-doubt. She told me that every mistake is a valuable lesson for growth, and the most ___73___ (effect) way to learn is to accept failure bravely, a sentence I still keep ___74___ mind to this day. At that moment, I was too moved ___75___ (say) a word, but I understood deeply that Mum's love is never about my perfect win, but about holding me up gently when I fall apart."
       ],
-      questions: [
+      "questions": [
         {
-          id: "66",
-          stem: "66. ...the warmest memory that never fades ______ about my mum...",
-          answer: "is",
-          accept: ["is"],
-          score: 1.5,
-          knowledgePoint: "主谓一致 · 系动词",
-          analysis: "主句主语中心词为单数 the warmest memory（that never fades 为定语从句修饰主语），主句缺一般现在时单数系动词，故填 is。",
-          handout: {
-            core: "去枝叶抓主干：The warmest memory (that never fades) IS about my mum！",
-            trap: "切勿被前文 17 years 干扰误填 are。",
-            vocab: ["fade 褪色；淡忘"]
+          "id": "66",
+          "stem": "第 66 空：Looking back on my 17 years of life, the warmest memory that never fades ______ about my mum, who has always stood by me through every stumble of my growth.",
+          "answer": "is",
+          "accept": [
+            "is"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 主谓一致（系动词 is）",
+          "analysis": "**① 句子结构**：Looking back on my 17 years of life 是状语；主语是 the warmest memory（最温暖的记忆），that never fades 是修饰 memory 的定语从句，who has always stood by me ... 是修饰 my mum 的非限制性定语从句。主句缺谓语，空格后的 about my mum 是表语（介词短语），所以空格填系动词。\n**② 判断形式**：本空无提示词，填系动词 be。时态：作者是站在现在回顾过去（Looking back on my 17 years of life），定语从句也用一般现在时 never fades → 一般现在时；主语中心词 memory 是单数，不受 17 years 影响 → is。\n**③ 得出答案**：系动词 be + 一般现在时 + 主语单数 → is。\n**④ 代入验证**：Looking back on my 17 years of life, the warmest memory that never fades is about my mum, ...（回顾我 17 年的人生，那段永不褪色、最温暖的记忆是关于我妈妈的……）\n**结论**：官方答案：is。",
+          "handout": {
+            "core": "去掉定语从句找主干：The warmest memory ... is about my mum。",
+            "trap": "主语中心词是单数 memory，不要被 17 years 或 that never fades 干扰写成 are / was。",
+            "vocab": [
+              "fade 褪色",
+              "look back on 回顾",
+              "stand by sb 支持某人"
+            ]
           }
         },
         {
-          id: "67",
-          stem: "67. ...for which I had made ______ (care) preparations...",
-          answer: "careful",
-          accept: ["careful"],
-          score: 1.5,
-          knowledgePoint: "词性转换 · 形容词修饰名词",
-          analysis: "修饰名词 preparations（准备），结合后文背诵稿子几百遍，指做了“周密认真的（careful）”准备。",
-          handout: {
-            core: "make careful preparations（做充分周密的准备）。",
-            trap: "不要误填副词 carefully。",
-            vocab: ["make careful preparations 做充分准备"]
+          "id": "67",
+          "stem": "第 67 空：... a national English speech contest, for which I had made ______ (care) preparations, reciting my script hundreds of times over three months.",
+          "answer": "careful",
+          "accept": [
+            "careful"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 词性转换（care → careful）",
+          "analysis": "**① 句子结构**：for which I had made ______ (care) preparations 是修饰 contest 的定语从句；空格在名词 preparations（准备）前，作定语。\n**② 判断形式**：修饰名词要用形容词；care 是名词 / 动词，加后缀 -ful 变成形容词 careful（仔细的；认真的）。make careful preparations 意为“认真地做准备”，后文 reciting my script hundreds of times over three months（三个月里把讲稿背了几百遍）也说明准备得很认真。\n**③ 得出答案**：care（n.）→ careful（adj.），作定语修饰 preparations。\n**④ 代入验证**：... a national English speech contest, for which I had made careful preparations, reciting my script hundreds of times over three months.（……一场全国英语演讲比赛，我为此做了认真的准备，三个月里把讲稿背了几百遍。）\n**结论**：官方答案：careful。",
+          "handout": {
+            "core": "修饰名词 preparations → 形容词 careful（make careful preparations 认真准备）。",
+            "trap": "不要写成副词 carefully：副词不能修饰名词。",
+            "vocab": [
+              "make preparations 做准备",
+              "recite 背诵",
+              "script 讲稿"
+            ]
           }
         },
         {
-          id: "68",
-          stem: "68. ...I got the semi-final and final speech themes ______ (mix) up.",
-          answer: "mixed",
-          accept: ["mixed"],
-          score: 1.5,
-          knowledgePoint: "非谓语动词 · get sth. done（过去分词作宾补）",
-          analysis: "get... mixed up 意为“把……搞混了”，themes 与 mix 之间是被动关系，用过去分词 mixed。",
-          handout: {
-            core: "九上高频短语：get sth. mixed up（把某两样东西弄混）。",
-            trap: "无。",
-            vocab: ["mix up 弄混", "off-topic 跑题的"]
+          "id": "68",
+          "stem": "第 68 空：But on the contest day, I got the semi-final and final speech themes ______ (mix) up.",
+          "answer": "mixed",
+          "accept": [
+            "mixed"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 过去分词作宾补（get sth mixed up）",
+          "analysis": "**① 句子结构**：主干是 I got the ... themes ______ up，结构是 get + 宾语 + 宾语补足语；空格与 up 一起构成短语 mix up（弄混），作宾语 themes 的补足语。\n**② 判断形式**：宾语 themes（主题）与 mix 是被动关系——主题“被弄混”，所以用过去分词作宾补：get sth mixed up“把……弄混了”。mix 的过去分词是 mixed。\n**③ 得出答案**：mix → mixed（过去分词，表被动）。\n**④ 代入验证**：But on the contest day, I got the semi-final and final speech themes mixed up.（但在比赛当天，我把半决赛和决赛的演讲主题弄混了。）\n**结论**：官方答案：mixed。",
+          "handout": {
+            "core": "get + 宾语 + 过去分词：宾语与动词是被动关系 → get the themes mixed up。",
+            "trap": "不要受 got 的影响只想到“填过去式”，这里 mixed 是过去分词作宾补，不是谓语。",
+            "vocab": [
+              "mix up 弄混",
+              "theme 主题",
+              "semi-final 半决赛"
+            ]
           }
         },
         {
-          id: "69",
-          stem: "69. I delivered a ______ (complete) off-topic speech...",
-          answer: "completely",
-          accept: ["completely"],
-          score: 1.5,
-          knowledgePoint: "词性转换 · 副词修饰形容词",
-          analysis: "修饰复合形容词 off-topic（跑题的），形容词 complete 加 ly 变副词 completely（完全地）。",
-          handout: {
-            core: "副词修饰形容词：completely off-topic（彻底跑题的）。",
-            trap: "保留词尾 e 再加 ly：completely。",
-            vocab: ["deliver a speech 发表演讲"]
+          "id": "69",
+          "stem": "第 69 空：I delivered a ______ (complete) off-topic speech in front of all the judges and the audience.",
+          "answer": "completely",
+          "accept": [
+            "completely"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 词性转换（complete → completely）",
+          "analysis": "**① 句子结构**：主干是 I delivered a ... speech（我发表了一篇……的演讲）；off-topic（跑题的）是形容词，修饰 speech；空格在 off-topic 前面，修饰这个形容词。\n**② 判断形式**：修饰形容词要用副词；complete（完全的）是形容词，加 -ly 变成副词 completely（完全地）。注意：冠词 a 修饰的是 speech，空格修饰的是 off-topic，所以用副词而不是形容词。\n**③ 得出答案**：complete（adj.）→ completely（adv.），修饰形容词 off-topic。\n**④ 代入验证**：I delivered a completely off-topic speech in front of all the judges and the audience.（我在全体评委和观众面前发表了一篇完全跑题的演讲。）\n**结论**：官方答案：completely。",
+          "handout": {
+            "core": "副词修饰形容词：completely off-topic（完全跑题的）。",
+            "trap": "看到冠词 a 容易直接填形容词 complete，但空格修饰的是 off-topic，要用副词。",
+            "vocab": [
+              "completely 完全地",
+              "off-topic 跑题的",
+              "deliver a speech 发表演讲"
+            ]
           }
         },
         {
-          id: "70",
-          stem: "70. I rushed off the stage with overwhelming ______ (sad)...",
-          answer: "sadness",
-          accept: ["sadness"],
-          score: 1.5,
-          knowledgePoint: "词性转换 · 形容词变名词（-ness）",
-          analysis: "介词 with + 形容词 overwhelming 后须接名词，sad 加 -ness 变名词 sadness（悲伤）。",
-          handout: {
-            core: "形容词后必跟名词：overwhelming sadness（难以抑制的悲伤）。",
-            trap: "无。",
-            vocab: ["overwhelming 难以抑制的", "sadness 悲伤"]
+          "id": "70",
+          "stem": "第 70 空：I rushed off the stage with overwhelming ______ (sad) and refused to talk to anyone on the way home.",
+          "answer": "sadness",
+          "accept": [
+            "sadness"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 词性转换（sad → sadness）",
+          "analysis": "**① 句子结构**：I rushed off the stage with overwhelming ______ ...，空格在介词 with 和形容词 overwhelming（难以抑制的）之后，是介词宾语的中心词。\n**② 判断形式**：介词后面接名词，形容词 overwhelming 修饰的也应该是名词；sad 是形容词，加后缀 -ness 变成名词 sadness（悲伤）。sadness 是不可数名词，不加 -s。\n**③ 得出答案**：sad（adj.）→ sadness（n.）。\n**④ 代入验证**：I rushed off the stage with overwhelming sadness and refused to talk to anyone on the way home.（我带着难以抑制的悲伤冲下了舞台，在回家的路上不肯和任何人说话。）\n**结论**：官方答案：sadness。",
+          "handout": {
+            "core": "介词 with + 形容词 + 名词 → with overwhelming sadness。",
+            "trap": "sad 变名词直接加 -ness，不双写 d（sadness，不是 saddness）；sadness 不可数，不加 -s。",
+            "vocab": [
+              "sadness 悲伤",
+              "overwhelming 难以抑制的",
+              "refuse to do sth 拒绝做某事"
+            ]
           }
         },
         {
-          id: "71",
-          stem: "71. She ______ (hold) my cold hands and discussed...",
-          answer: "held",
-          accept: ["held"],
-          score: 1.5,
-          knowledgePoint: "动词时态 · 不规则过去式",
-          analysis: "与 and discussed 并列叙述当晚动作，一般过去时 hold → held。",
-          handout: {
-            core: "不规则动词：hold-held-held。",
-            trap: "无。",
-            vocab: []
+          "id": "71",
+          "stem": "第 71 空：She ______ (hold) my cold hands and discussed how I could face this setback bravely ...",
+          "answer": "held",
+          "accept": [
+            "held"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 一般过去时（hold → held）",
+          "analysis": "**① 句子结构**：主语 She（妈妈），空格是谓语动词，与后面的 discussed 由 and 并列：She ______ my cold hands and discussed ...\n**② 判断形式**：时间状语是 That night（那天晚上），前一句 didn't blame 和并列动词 discussed 都是一般过去时 → 用一般过去时；hold 是不规则动词，变化为 hold—held—held。\n**③ 得出答案**：hold → held。\n**④ 代入验证**：She held my cold hands and discussed how I could face this setback bravely ...（她握住我冰冷的双手，和我讨论我该如何勇敢地面对这次挫折……）\n**结论**：官方答案：held。",
+          "handout": {
+            "core": "and 连接的并列谓语时态一致：held ... and discussed ...",
+            "trap": "hold 是不规则动词，过去式是 held，不能写成 holded。",
+            "vocab": [
+              "hold 握住",
+              "discuss 讨论",
+              "blame 责怪"
+            ]
           }
         },
         {
-          id: "72",
-          stem: "72. ...and discussed ______ I could face this setback bravely...",
-          answer: "how",
-          accept: ["how"],
-          score: 1.5,
-          knowledgePoint: "宾语从句引导词 · 方式状语",
-          analysis: "妈妈握着我的手，一起讨论“如何（how）”勇敢面对这次挫折，故填 how。",
-          handout: {
-            core: "从句主谓宾齐全（I could face this setback），缺方式状语 → how。",
-            trap: "无。",
-            vocab: ["setback 挫折", "self-doubt 自我怀疑"]
+          "id": "72",
+          "stem": "第 72 空：... and discussed ______ I could face this setback bravely instead of drowning in pointless self-doubt.",
+          "answer": "how",
+          "accept": [
+            "how"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 宾语从句连接词（how）",
+          "analysis": "**① 句子结构**：discussed 后面是宾语从句 ______ I could face this setback bravely；从句 I could face this setback 有主语、谓语、宾语，结构完整，bravely 是副词。\n**② 判断形式**：从句不缺主语和宾语，所以不用 what；从句意思是“我能（怎样）勇敢地面对挫折”，讨论的是“方法”，用表示方式的连接副词 how（如何）。后面的 instead of drowning in pointless self-doubt（而不是陷在毫无意义的自我怀疑里）也说明讨论的是应对的方法。\n**③ 得出答案**：宾语从句缺方式状语 → how。\n**④ 代入验证**：... and discussed how I could face this setback bravely instead of drowning in pointless self-doubt.（……和我讨论我该如何勇敢地面对这次挫折，而不是陷在毫无意义的自我怀疑里。）\n**结论**：官方答案：how。",
+          "handout": {
+            "core": "从句结构完整、缺“方式”→ how。",
+            "trap": "what 要在从句中作主语或宾语，而 face this setback 已有宾语，不能填 what。",
+            "vocab": [
+              "setback 挫折",
+              "self-doubt 自我怀疑",
+              "instead of 而不是"
+            ]
           }
         },
         {
-          id: "73",
-          stem: "73. ...and the most ______ (effect) way to learn is to accept failure bravely...",
-          answer: "effective",
-          accept: ["effective"],
-          score: 1.5,
-          knowledgePoint: "词性转换 · 名词变形容词",
-          analysis: "the most + 形容词原级 + 名词 way，名词 effect 变形容词 effective（有效的）。",
-          handout: {
-            core: "the most effective way（最有效的方法），高中/九上高频词形转换！",
-            trap: "切勿漏写词尾 -ive。",
-            vocab: ["effective 有效的"]
+          "id": "73",
+          "stem": "第 73 空：... and the most ______ (effect) way to learn is to accept failure bravely ...",
+          "answer": "effective",
+          "accept": [
+            "effective"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 词性转换（effect → effective）",
+          "analysis": "**① 句子结构**：the most ______ way to learn is to accept failure bravely 中，主语是 the most ______ way（最……的方法），空格修饰名词 way，作定语。\n**② 判断形式**：the most + 形容词 + 名词构成形容词最高级；effect 是名词（效果），加后缀 -ive 变成形容词 effective（有效的）。effective 是多音节词，最高级用 the most effective。\n**③ 得出答案**：effect（n.）→ effective（adj.）。\n**④ 代入验证**：... and the most effective way to learn is to accept failure bravely ...（……而最有效的学习方法就是勇敢地接受失败……）\n**结论**：官方答案：effective。",
+          "handout": {
+            "core": "the most + 形容词 + 名词：the most effective way（最有效的方法）。",
+            "trap": "effect 是名词，不能直接放在 the most 后修饰 way；也不要拼成 effectful 等错误形式。",
+            "vocab": [
+              "effective 有效的",
+              "accept 接受",
+              "failure 失败"
+            ]
           }
         },
         {
-          id: "74",
-          stem: "74. ...a sentence I still keep ______ mind to this day.",
-          answer: "in",
-          accept: ["in"],
-          score: 1.5,
-          knowledgePoint: "固定搭配 · keep... in mind",
-          analysis: "keep... in mind 意为“牢记在心”，故填介词 in。",
-          handout: {
-            core: "必背短语：keep sth. in mind（把……铭记在心）。",
-            trap: "无。",
-            vocab: ["keep... in mind 牢记"]
+          "id": "74",
+          "stem": "第 74 空：..., a sentence I still keep ______ mind to this day.",
+          "answer": "in",
+          "accept": [
+            "in"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 固定短语（keep sth in mind）",
+          "analysis": "**① 句子结构**：a sentence I still keep ______ mind to this day 是对前面妈妈那句话的补充说明；其中 I still keep ... to this day 是省略了关系代词 that / which 的定语从句，先行词 sentence 在从句中作 keep 的宾语。\n**② 判断形式**：本空无提示词，与 keep 和 mind 搭配。keep sth in mind 是固定短语，意为“把……记在心里”；把定语从句还原就是 I still keep the sentence in mind，所以填介词 in。\n**③ 得出答案**：keep ... in mind → in。\n**④ 代入验证**：..., a sentence I still keep in mind to this day.（……这句话我至今仍铭记在心。）\n**结论**：官方答案：in。",
+          "handout": {
+            "core": "还原定语从句：I still keep the sentence in mind → 填 in。",
+            "trap": "keep in mind 中的 mind 前不加冠词或物主代词，也不要误填 on。",
+            "vocab": [
+              "keep sth in mind 记住",
+              "to this day 直到今天",
+              "sentence 句子"
+            ]
           }
         },
         {
-          id: "75",
-          stem: "75. At that moment, I was too moved ______ (say) a word...",
-          answer: "to say",
-          accept: ["to say"],
-          score: 1.5,
-          knowledgePoint: "固定句型 · too... to...",
-          analysis: "too + adj. + to do sth.（太……以至于不能……），我感动得一句话也说不出来：too moved to say a word。",
-          handout: {
-            core: "too... to do sth. 经典结构，too moved to say a word 还是作文高分金句！",
-            trap: "无。",
-            vocab: ["fall apart 崩溃", "hold sb. up 托举/支撑某人"]
+          "id": "75",
+          "stem": "第 75 空：At that moment, I was too moved ______ (say) a word, but I understood deeply that ...",
+          "answer": "to say",
+          "accept": [
+            "to say"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 动词不定式（too ... to ...）",
+          "analysis": "**① 句子结构**：At that moment, I was too moved ______ a word ...，主干是 I was too moved（我太感动了），空格与 a word 一起补充说明“太感动以至于……”。\n**② 判断形式**：too + adj. + to do sth 是固定结构，意为“太……而不能……”，本身含否定意义；所以 say 用动词不定式 to say。too moved to say a word 意为“感动得一句话也说不出来”。\n**③ 得出答案**：too ... to do → to say。\n**④ 代入验证**：At that moment, I was too moved to say a word, but I understood deeply that ...（那一刻，我感动得一句话也说不出来，但我深深地懂得……）\n**结论**：官方答案：to say。",
+          "handout": {
+            "core": "too + adj. + to do sth（太……而不能……）→ too moved to say a word。",
+            "trap": "too ... to ... 已含否定，不要再写 not to say；也不能只填 say 或 saying。",
+            "vocab": [
+              "too ... to ... 太……而不能……",
+              "moved 感动的",
+              "fall apart 崩溃"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "阅读填空 · 成长记叙文：十空语法考点总结",
+        "corePoints": [
+          "动词（66、71）：先找主干——主语 the warmest memory 被定语从句 that never fades 隔开，谓语用 is；叙述“那天晚上”的动作用一般过去时，与并列的 discussed 一致：hold → held。",
+          "非谓语（68、75）：get sth mixed up（宾语与动词是被动关系用过去分词）；too + adj. + to do（太……而不能……）。",
+          "词性转换（67、69、70、73）：修饰名词用形容词（careful preparations、the most effective way）；修饰形容词用副词（completely off-topic）；介词后用名词（with overwhelming sadness）。",
+          "连接词（72）：宾语从句 I could face this setback bravely 结构完整，缺“方式”→ how。",
+          "介词与固定短语（74）：keep sth in mind；还原定语从句 I still keep (the sentence) in mind 再判断。",
+          "常见变形规则：care → careful（-ful）、complete → completely（-ly）、sad → sadness（-ness）、effect → effective（-ive）。"
+        ],
+        "vocabulary": [
+          "look back on 回顾",
+          "fade 褪色",
+          "stand by sb 支持某人",
+          "sign up for 报名参加",
+          "make preparations 做准备",
+          "recite 背诵",
+          "mix up 弄混",
+          "deliver a speech 发表演讲",
+          "off-topic 跑题的",
+          "overwhelming 难以抑制的",
+          "blame 责怪",
+          "setback 挫折",
+          "self-doubt 自我怀疑",
+          "keep sth in mind 记住",
+          "fall apart 崩溃"
+        ],
+        "tips": "有提示词的空先判断词性（修饰名词→形容词，修饰形容词或动词→副词，介词后→名词），再判断形式；没有提示词的空先找固定搭配和句子缺什么成分。填完把整句读一遍，检查时态和主谓一致。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Mom's Warmest Support After a Setback",
+          "zh": "挫折之后，妈妈最温暖的支持",
+          "words": [
+            {
+              "w": "support",
+              "pos": "n.",
+              "zh": "支持"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Looking back on my 17 years of life, the warmest memory that never fades [[66|is]] about my mum, who has always stood by me through every stumble (失误) of my growth.",
+          "zh": "回顾我 17 年的人生，那段永不褪色、最温暖的记忆是关于我妈妈的——在我成长路上的每一次失误中，她都始终陪伴、支持着我。",
+          "words": [
+            {
+              "w": "look back on",
+              "pos": "phr.",
+              "zh": "回顾；回想"
+            },
+            {
+              "w": "fade",
+              "pos": "v.",
+              "zh": "褪色；逐渐消失"
+            },
+            {
+              "w": "stand by sb",
+              "pos": "phr.",
+              "zh": "支持某人；站在某人一边"
+            },
+            {
+              "w": "stumble",
+              "pos": "n.",
+              "zh": "失误；绊跌"
+            },
+            {
+              "w": "growth",
+              "pos": "n.",
+              "zh": "成长"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When I was in Grade 8, I signed up for a national English speech contest, for which I had made [[67|careful]] preparations, reciting my script hundreds of times over three months.",
+          "zh": "八年级时，我报名参加了一场全国英语演讲比赛，并为此做了认真的准备，三个月里把讲稿背了几百遍。",
+          "words": [
+            {
+              "w": "sign up for",
+              "pos": "phr.",
+              "zh": "报名参加"
+            },
+            {
+              "w": "national",
+              "pos": "adj.",
+              "zh": "全国的"
+            },
+            {
+              "w": "contest",
+              "pos": "n.",
+              "zh": "比赛"
+            },
+            {
+              "w": "make preparations",
+              "pos": "phr.",
+              "zh": "做准备"
+            },
+            {
+              "w": "recite",
+              "pos": "v.",
+              "zh": "背诵"
+            },
+            {
+              "w": "script",
+              "pos": "n.",
+              "zh": "讲稿；稿子"
+            },
+            {
+              "w": "hundreds of",
+              "pos": "phr.",
+              "zh": "数以百计的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But on the contest day, I got the semi-final and final speech themes [[68|mixed]] up.",
+          "zh": "但在比赛当天，我把半决赛和决赛的演讲主题弄混了。",
+          "words": [
+            {
+              "w": "semi-final",
+              "pos": "n.",
+              "zh": "半决赛"
+            },
+            {
+              "w": "final",
+              "pos": "adj.",
+              "zh": "决赛的；最后的"
+            },
+            {
+              "w": "theme",
+              "pos": "n.",
+              "zh": "主题"
+            },
+            {
+              "w": "get sth mixed up",
+              "pos": "phr.",
+              "zh": "把……弄混"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I delivered a [[69|completely]] off-topic speech in front of all the judges and the audience.",
+          "zh": "我在全体评委和观众面前发表了一篇完全跑题的演讲。",
+          "words": [
+            {
+              "w": "deliver a speech",
+              "pos": "phr.",
+              "zh": "发表演讲"
+            },
+            {
+              "w": "completely",
+              "pos": "adv.",
+              "zh": "完全地"
+            },
+            {
+              "w": "off-topic",
+              "pos": "adj.",
+              "zh": "跑题的；离题的"
+            },
+            {
+              "w": "judge",
+              "pos": "n.",
+              "zh": "评委；裁判"
+            },
+            {
+              "w": "audience",
+              "pos": "n.",
+              "zh": "观众；听众"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I rushed off the stage with overwhelming [[70|sadness]] and refused to talk to anyone on the way home.",
+          "zh": "我带着难以抑制的悲伤冲下了舞台，在回家的路上不肯和任何人说话。",
+          "words": [
+            {
+              "w": "rush",
+              "pos": "v.",
+              "zh": "冲；奔"
+            },
+            {
+              "w": "stage",
+              "pos": "n.",
+              "zh": "舞台"
+            },
+            {
+              "w": "overwhelming",
+              "pos": "adj.",
+              "zh": "压倒性的；难以抑制的"
+            },
+            {
+              "w": "sadness",
+              "pos": "n.",
+              "zh": "悲伤"
+            },
+            {
+              "w": "refuse to do sth",
+              "pos": "phr.",
+              "zh": "拒绝做某事"
+            },
+            {
+              "w": "on the way home",
+              "pos": "phr.",
+              "zh": "在回家的路上"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "That night, Mum didn't blame me at all.",
+          "zh": "那天晚上，妈妈一点也没有责怪我。",
+          "words": [
+            {
+              "w": "blame",
+              "pos": "v.",
+              "zh": "责怪"
+            },
+            {
+              "w": "at all",
+              "pos": "phr.",
+              "zh": "（用于否定句）一点也"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She [[71|held]] my cold hands and discussed [[72|how]] I could face this setback bravely instead of drowning in pointless self-doubt.",
+          "zh": "她握住我冰冷的双手，和我讨论我该如何勇敢地面对这次挫折，而不是陷在毫无意义的自我怀疑里。",
+          "words": [
+            {
+              "w": "hold",
+              "pos": "v.",
+              "zh": "握住；抓住（过去式 held）"
+            },
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对"
+            },
+            {
+              "w": "setback",
+              "pos": "n.",
+              "zh": "挫折"
+            },
+            {
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是"
+            },
+            {
+              "w": "drown in",
+              "pos": "phr.",
+              "zh": "沉溺于；淹没在"
+            },
+            {
+              "w": "pointless",
+              "pos": "adj.",
+              "zh": "毫无意义的"
+            },
+            {
+              "w": "self-doubt",
+              "pos": "n.",
+              "zh": "自我怀疑"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She told me that every mistake is a valuable lesson for growth, and the most [[73|effective]] way to learn is to accept failure bravely, a sentence I still keep [[74|in]] mind to this day.",
+          "zh": "她告诉我，每一个错误都是成长中宝贵的一课，而最有效的学习方法就是勇敢地接受失败——这句话我至今仍铭记在心。",
+          "words": [
+            {
+              "w": "valuable",
+              "pos": "adj.",
+              "zh": "宝贵的；有价值的"
+            },
+            {
+              "w": "lesson",
+              "pos": "n.",
+              "zh": "教训；一课"
+            },
+            {
+              "w": "effective",
+              "pos": "adj.",
+              "zh": "有效的"
+            },
+            {
+              "w": "accept",
+              "pos": "v.",
+              "zh": "接受"
+            },
+            {
+              "w": "failure",
+              "pos": "n.",
+              "zh": "失败"
+            },
+            {
+              "w": "keep sth in mind",
+              "pos": "phr.",
+              "zh": "把……记在心里"
+            },
+            {
+              "w": "to this day",
+              "pos": "phr.",
+              "zh": "直到今天"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At that moment, I was too moved [[75|to say]] a word, but I understood deeply that Mum's love is never about my perfect win, but about holding me up gently when I fall apart.",
+          "zh": "那一刻，我感动得一句话也说不出来，但我深深地懂得：妈妈的爱从来不在于我是否赢得完美，而在于我崩溃时温柔地把我托起。",
+          "words": [
+            {
+              "w": "at that moment",
+              "pos": "phr.",
+              "zh": "那时；那一刻"
+            },
+            {
+              "w": "too ... to ...",
+              "pos": "phr.",
+              "zh": "太……而不能……"
+            },
+            {
+              "w": "moved",
+              "pos": "adj.",
+              "zh": "感动的"
+            },
+            {
+              "w": "deeply",
+              "pos": "adv.",
+              "zh": "深深地"
+            },
+            {
+              "w": "hold sb up",
+              "pos": "phr.",
+              "zh": "支撑；托起某人"
+            },
+            {
+              "w": "gently",
+              "pos": "adv.",
+              "zh": "温柔地；轻轻地"
+            },
+            {
+              "w": "fall apart",
+              "pos": "phr.",
+              "zh": "崩溃；垮掉"
+            }
+          ]
         }
       ]
     },
     {
-      id: "sec-situation",
-      title: "VII. 书面表达 · 第一节 情境运用",
-      subtitle: "共5小题，每小题2分，满分10分（根据所提供的图片，用一个完整的句子提问或应答）",
-      type: "sentence",
-      questions: [
+      "id": "sec-situation",
+      "title": "VII. 书面表达 · 第一节 情境运用",
+      "subtitle": "共5小题，每小题2分，满分10分（根据所提供的图片，用一个完整的句子提问或应答）",
+      "type": "sentence",
+      "questions": [
         {
-          id: "76",
-          stem: "76. A: What memory problem do you have?\nB: ____________________________.",
-          visual: "g9-yy-u4-q76",
-          answer: "I often mix up \"kitchen\" and \"chicken\".",
-          accept: [
+          "id": "76",
+          "stem": "76. A: What memory problem do you have?\nB: ____________________________.",
+          "visual": "g9-yy-u4-q76",
+          "answer": "I often mix up \"kitchen\" and \"chicken\".",
+          "accept": [
             "I often mix up \"kitchen\" and \"chicken\".",
-            "I often mix up kitchen and chicken.",
             "I always mix up kitchen and chicken.",
+            "I usually mix up kitchen and chicken.",
+            "I sometimes mix up kitchen and chicken.",
+            "I mix up kitchen and chicken.",
+            "I often mix kitchen and chicken up.",
+            "I often mix up kitchen with chicken.",
+            "I often get kitchen and chicken mixed up.",
+            "I always get kitchen and chicken mixed up.",
+            "I often mix up the words kitchen and chicken.",
+            "I often confuse kitchen with chicken.",
             "I often confuse kitchen and chicken.",
+            "I always confuse kitchen with chicken.",
             "I can't tell kitchen from chicken.",
-            "I always forget the difference between kitchen and chicken."
+            "I often can't tell kitchen from chicken.",
+            "I can't tell the difference between kitchen and chicken.",
+            "I always forget the difference between kitchen and chicken.",
+            "My problem is that I often mix up kitchen and chicken."
           ],
-          score: 2,
-          knowledgePoint: "情景运用 · 一般现在时表达记忆困扰",
-          analysis: "图片中男孩托腮苦恼，头顶浮现两个极易混淆的单词画面：左为 `kitchen`（厨房），右为 `chicken`（小鸡）。紧扣本卷语法填空第 68 题短语 mix up，答：I often mix up \"kitchen\" and \"chicken\".",
-          handout: {
-            core: "原图细节精析：左图 kitchen（厨房）vs. 右图 chicken（小鸡），用 mix up / confuse 准确表达“常把两词弄混”。",
-            trap: "写完整主谓句（I often mix up...），拼对 kitchen 和 chicken！",
-            vocab: ["mix up 弄混", "confuse 混淆"]
+          "score": 2,
+          "knowledgePoint": "情境运用 · 一般现在时描述记忆问题（mix up）",
+          "analysis": "**① 情境**：图中男孩托着腮、一脸困惑，头顶左右两边分别画着厨房（标着 kitchen）和小鸡（标着 chicken）——这两个单词拼写和读音都很像，他总是分不清。A 问：“What memory problem do you have?”（你有什么记忆方面的问题？）\n**② 句型**：问的是“你”的问题，用第一人称 I 回答；描述经常发生的情况用一般现在时，可加频度副词 often / always；“把 A 和 B 弄混”用 mix up A and B 或 get A and B mixed up，也可以用 confuse A with B；“分不清 A 和 B”用 can't tell A from B。\n**③ 参考表达**：I often mix up \"kitchen\" and \"chicken\". / I often get \"kitchen\" and \"chicken\" mixed up. / I often confuse \"kitchen\" with \"chicken\".\n官方参考答案：I often mix up \"kitchen\" and \"chicken\".",
+          "handout": {
+            "core": "图中两个形近词 kitchen / chicken → I often mix up \"kitchen\" and \"chicken\".",
+            "trap": "用一般现在时描述经常性的问题；kitchen 和 chicken 两个词都要拼对。",
+            "vocab": [
+              "mix up 弄混",
+              "confuse A with B 把 A 和 B 混淆",
+              "kitchen 厨房",
+              "chicken 小鸡"
+            ]
           }
         },
         {
-          id: "77",
-          stem: "77. A: ____________________________?\nB: No, I didn't. I was too forgetful and missed it.",
-          visual: "g9-yy-u4-q77",
-          answer: "Did you attend the lecture?",
-          accept: [
+          "id": "77",
+          "stem": "77. A: ____________________________?\nB: No, I didn't. I was too forgetful and missed it.",
+          "visual": "g9-yy-u4-q77",
+          "answer": "Did you attend the lecture?",
+          "accept": [
             "Did you attend the lecture?",
             "Did you go to the lecture?",
             "Did you listen to the lecture?",
+            "Did you attend the lecture yesterday?",
+            "Did you go to the lecture yesterday?",
+            "Did you listen to the lecture yesterday?",
+            "Did you attend the lecture last week?",
+            "Did you go to listen to the lecture?",
+            "Did you hear the lecture?",
+            "Did you attend the talk?",
+            "Did you go to the talk?",
+            "Did you attend the speech?",
             "Did you go to the speech?",
-            "Did you attend the speech?"
+            "Did you listen to the speech?"
           ],
-          score: 2,
-          knowledgePoint: "情景运用 · 一般过去时一般疑问句",
-          analysis: "图片为礼堂大屏幕前主讲人站在讲台作报告/讲座（lecture / speech），台下坐满听众；答语“No, I didn't. I was too forgetful and missed it.”反推一般过去时一般疑问句：Did you attend / go to the lecture?（紧扣本卷听力高频词 lecture）。",
-          handout: {
-            core: "No, I didn't. → Did you...?；本卷听力第 4/9/15 题反复出现核心词 lecture（讲座）。",
-            trap: "Did 后动词必须用原形 attend / go。",
-            vocab: ["attend a lecture 听讲座", "forgetful 健忘的"]
+          "score": 2,
+          "knowledgePoint": "情境运用 · 一般过去时一般疑问句（Did you ...?）",
+          "analysis": "**① 情境**：图中一个人站在讲台后作报告，身后有大屏幕，台下坐满了听众——这是一场讲座（lecture）。B 回答：“No, I didn't. I was too forgetful and missed it.”（不，我没去。我太健忘了，错过了。）\n**② 句型**：答语 No, I didn't. 说明问句是以 Did 开头的一般过去时一般疑问句：Did you + 动词原形 ...?；结合图片，问对方有没有去听讲座：attend / go to the lecture；答语 missed it 中的 it 就指这场讲座。\n**③ 参考表达**：Did you attend the lecture? / Did you go to the lecture? / Did you listen to the lecture yesterday?\n官方参考答案：Did you attend the lecture?",
+          "handout": {
+            "core": "答语 No, I didn't. → 问句用 Did you + 动词原形 ...?",
+            "trap": "Did 后面的动词用原形（attend / go），不能写成 attended / went。",
+            "vocab": [
+              "attend a lecture 听讲座",
+              "forgetful 健忘的",
+              "miss 错过"
+            ]
           }
         },
         {
-          id: "78",
-          stem: "78. A: What advice did his mother give him?\nB: ____________________________.",
-          visual: "g9-yy-u4-q78",
-          answer: "She advised him to write it down.",
-          accept: [
+          "id": "78",
+          "stem": "78. A: What advice did his mother give him?\nB: ____________________________.",
+          "visual": "g9-yy-u4-q78",
+          "answer": "She advised him to write it down.",
+          "accept": [
             "She advised him to write it down.",
             "She told him to write it down.",
+            "She asked him to write it down.",
+            "She advised him to write them down.",
+            "She told him to write them down.",
+            "She advised him to write things down.",
             "She advised him to take notes.",
             "She told him to take notes.",
+            "She suggested that he write it down.",
+            "She suggested that he should write it down.",
+            "She suggested writing it down.",
             "His mother advised him to write it down.",
-            "His mother told him to take notes."
+            "His mother told him to write it down.",
+            "She advised him to write it down in his notebook.",
+            "She told him to write it down in his notebook."
           ],
-          score: 2,
-          knowledgePoint: "情景运用 · 一般过去时转述建议（advise/tell sb. to do sth.）",
-          analysis: "图片为男孩手拿记事本，妈妈温柔建议他“记下来/写便条（Write it down / Take notes）”。问句为一般过去时 What advice did his mother give him?，用完整过去时句子答：She advised/told him to write it down / take notes.",
-          handout: {
-            core: "did... give → 过去式 advised / told sb. to do sth.",
-            trap: "不要忘记把 advise / tell 变为过去式。",
-            vocab: ["advise sb. to do sth. 建议某人做某事", "write it down 记下来"]
+          "score": 2,
+          "knowledgePoint": "情境运用 · 一般过去时转述建议（advise sb. to do sth.）",
+          "analysis": "**① 情境**：图中男孩手里拿着本子，妈妈站在他身旁指着本子对他说话（头顶有对话气泡），意思是建议他把要记的东西写下来。A 问：“What advice did his mother give him?”（他妈妈给了他什么建议？）\n**② 句型**：问句用一般过去时（did ... give），答句也用一般过去时；转述建议用 advise sb. to do sth.（建议某人做某事）或 tell sb. to do sth.（告诉某人做某事），主语用 She（指 his mother），宾语用 him。write it down 中的 it 是代词，必须放在 write 和 down 之间。\n**③ 参考表达**：She advised him to write it down. / She told him to write it down. / She advised him to take notes.\n官方参考答案：She advised him to write it down.",
+          "handout": {
+            "core": "did ... give → 答句用过去式：She advised / told him to write it down.",
+            "trap": "代词 it 要放在 write 和 down 中间（write it down），不能写成 write down it；advise 要变成过去式 advised。",
+            "vocab": [
+              "advise sb. to do sth. 建议某人做某事",
+              "write it down 把它写下来",
+              "take notes 记笔记"
+            ]
           }
         },
         {
-          id: "79",
-          stem: "79. A: ____________________________?\nB: Of course. Walk straight, and you will see it.",
-          visual: "g9-yy-u4-q79",
-          answer: "Could you please tell me how to get to the school hall?",
-          accept: [
+          "id": "79",
+          "stem": "79. A: ____________________________?\nB: Of course. Walk straight, and you will see it.",
+          "visual": "g9-yy-u4-q79",
+          "answer": "Could you please tell me how to get to the school hall?",
+          "accept": [
             "Could you please tell me how to get to the school hall?",
-            "Could you please tell me the way to the library?",
+            "Could you tell me how to get to the school hall?",
+            "Could you please tell me the way to the school hall?",
+            "Could you tell me the way to the school hall?",
+            "Could you please tell me where the school hall is?",
+            "Could you tell me where the school hall is?",
+            "Excuse me, could you tell me how to get to the school hall?",
+            "Can you tell me how to get to the school hall?",
+            "Could you please tell me how to get to the hall?",
             "Could you tell me how to get to the hall?",
-            "Excuse me, could you tell me how to get there?",
-            "Could you please tell me how to get to the building?",
-            "Could you tell me the way to the school hall?"
+            "Could you please tell me how to get to the library?",
+            "Could you tell me the way to the library?",
+            "Could you tell me where the library is?",
+            "Can you tell me the way to the library?",
+            "Could you please tell me how to get to the teaching building?",
+            "Could you tell me the way to the teaching building?",
+            "Could you please tell me how to get to the building?"
           ],
-          score: 2,
-          knowledgePoint: "情景运用 · 礼貌问路句型",
-          analysis: "图片为一条笔直通向校园礼堂/大楼的林荫大道；答语“Of course. Walk straight, and you will see it.”对应九上核心礼貌问路句型：Could you please tell me how to get to the school hall / library?",
-          handout: {
-            core: "Of course + Walk straight → 礼貌问路标准模板 Could you please tell me how to get to...?",
-            trap: "若写 where... is，宾语从句须用陈述语序。",
-            vocab: ["walk straight 直走"]
+          "score": 2,
+          "knowledgePoint": "情境运用 · 礼貌问路（Could you please tell me how to get to ...?）",
+          "analysis": "**① 情境**：图中是一条笔直的校园道路，两旁有树，路的尽头是一座建筑。B 回答：“Of course. Walk straight, and you will see it.”（当然可以。一直往前走，你就会看到它。）——这是在给人指路。\n**② 句型**：Of course 回应的是一个礼貌的请求，Walk straight 是指路，所以空格处是礼貌问路：Could you please tell me how to get to ...? / Could you tell me the way to ...? / Could you tell me where ... is?（宾语从句用陈述语序）。答语用 it 指代地点，所以地点用单数名词，如 the school hall、the library。\n**③ 参考表达**：Could you please tell me how to get to the school hall? / Could you tell me the way to the library? / Excuse me, could you tell me where the school hall is?\n官方参考答案：Could you please tell me how to get to the school hall?",
+          "handout": {
+            "core": "Of course + Walk straight → 礼貌问路：Could you please tell me how to get to ...?",
+            "trap": "用 where 提问时宾语从句要用陈述语序：where the school hall is，不能写成 where is the school hall。",
+            "vocab": [
+              "Could you please tell me ...? 你能告诉我……吗？",
+              "how to get to 怎样到达",
+              "walk straight 直走"
+            ]
           }
         },
         {
-          id: "80",
-          stem: "80. A: ____________________________?\nB: Because my grandma forgets who I am.",
-          visual: "g9-yy-u4-q80",
-          answer: "Why are you so sad?",
-          accept: [
+          "id": "80",
+          "stem": "80. A: ____________________________?\nB: Because my grandma forgets who I am.",
+          "visual": "g9-yy-u4-q80",
+          "answer": "Why are you so sad?",
+          "accept": [
             "Why are you so sad?",
-            "Why do you look so sad?",
             "Why are you sad?",
+            "Why do you look so sad?",
+            "Why do you look sad?",
             "Why are you so upset?",
+            "Why are you upset?",
+            "Why do you look so upset?",
             "Why do you look upset?",
+            "Why are you so unhappy?",
+            "Why are you unhappy?",
+            "Why do you look so unhappy?",
+            "Why do you feel so sad?",
+            "Why do you feel sad?",
+            "Why are you so sad today?",
             "Why are you crying?"
           ],
-          score: 2,
-          knowledgePoint: "情景运用 · Why 特殊疑问句",
-          analysis: "图片中男孩在窗边趴在桌上低头难过（sad / upset）；答语为“Because my grandma forgets who I am.”（一般现在时），反推问句：Why are you so sad? / Why do you look so sad?",
-          handout: {
-            core: "Because + forgets（一般现在时）→ Why are you so sad / upset?",
-            trap: "注意答语用 my grandma，提问用第二人称 you。",
-            vocab: ["upset 难过沮丧的"]
+          "score": 2,
+          "knowledgePoint": "情境运用 · Why 特殊疑问句（问原因）",
+          "analysis": "**① 情境**：图中男孩低着头靠在窗边，看上去很难过。B 回答：“Because my grandma forgets who I am.”（因为我奶奶忘了我是谁。）\n**② 句型**：答语以 Because 开头说明原因，所以问句用 Why 提问；结合图片，问对方为什么难过：Why are you (so) sad? / Why do you look so sad?（look 是系动词，后接形容词 sad）。答语用 my grandma，说明是对方在讲自己的事，所以问句主语用 you。\n**③ 参考表达**：Why are you so sad? / Why do you look so sad? / Why are you so upset?\n官方参考答案：Why are you so sad?",
+          "handout": {
+            "core": "答语 Because ... → 用 Why 问原因：Why are you so sad?",
+            "trap": "Why do you look sad? 中 look 后接形容词 sad，不能写成 sadly；不要写成 What's wrong，它不能用 Because 来回答。",
+            "vocab": [
+              "upset 难过的",
+              "look sad 看起来难过",
+              "forget 忘记"
+            ]
           }
         }
-      ]
+      ],
+      "handout": {
+        "title": "情境运用 · 看图写句：记忆话题五图满分技巧",
+        "corePoints": [
+          "三步法：① 看图找关键信息（kitchen / chicken、讲座、记本子、笔直的路、难过的男孩）；② 根据另一句话判断句型和时态；③ 写一个完整的句子，句首大写，句末加标点。",
+          "答语反推问句：No, I didn't. → Did you ...?（77）；Of course. Walk straight ... → 礼貌问路 Could you please tell me how to get to ...?（79）；Because ... → Why ...?（80）。",
+          "问什么答什么：What memory problem do you have? → I often mix up ...（一般现在时，76）；What advice did his mother give him? → She advised / told him to ...（一般过去时，78）。",
+          "细节分：Did 后接动词原形；advise / tell sb. to do sth.；write it down 中代词 it 放在 write 和 down 之间；宾语从句用陈述语序（where the school hall is）。"
+        ],
+        "vocabulary": [
+          "mix up 弄混",
+          "confuse A with B 把 A 和 B 混淆",
+          "kitchen 厨房",
+          "chicken 小鸡；鸡肉",
+          "attend a lecture 听讲座",
+          "forgetful 健忘的",
+          "miss 错过",
+          "advise sb. to do sth. 建议某人做某事",
+          "write it down 把它写下来",
+          "take notes 记笔记",
+          "walk straight 直走",
+          "school hall 学校礼堂",
+          "upset 难过的"
+        ],
+        "tips": "本站已收录多种常见的正确写法用于自动判分；如果你的句子意思正确却被判错，请对照参考答案检查时态、动词形式和代词。"
+      }
     },
     {
-      id: "sec-writing",
-      title: "VII. 书面表达 · 第二节 作文（My Ways to Improve Memory）",
-      subtitle: "满分25分 · 词数100左右",
-      type: "essay",
-      questions: [
+      "id": "sec-writing",
+      "title": "VII. 书面表达 · 第二节 作文（My Ways to Improve Memory）",
+      "subtitle": "满分25分 · 词数100左右",
+      "type": "essay",
+      "questions": [
         {
-          id: "81",
-          stem: "很多同学在学习中会遇到记忆方面的困扰。校英文报正在举办征文活动，请你以 My Ways to Improve Memory 为题投稿。\n内容要点包括：\n1. 自身曾面临的记忆困境；\n2. 提升记忆力的个人实践方法（至少两种）；\n3. 呼吁大家开发大脑潜能。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名、校名。",
-          answer: "My Ways to Improve Memory\n\nLike many students, I used to struggle with a poor memory. I often forgot English words and historical dates right before exams, which made me really anxious.\n\nFortunately, I have found two practical methods that work wonders for me. First, I connect new information with vivid stories or mind maps. Turning boring facts into colorful pictures makes them much easier to recall. Second, I review what I have learned regularly—especially for ten minutes before bed—and make sure I get 8 hours of quality sleep every night, as rest helps our brains organize memories.\n\nOur brains have amazing potential! Let's try smart memory strategies and unlock our brain power together!",
-          score: 25,
-          knowledgePoint: "问题解决类说明文 · 记忆力提升方法",
-          analysis: "紧扣本套 U4 单元测全部语料（mind maps、睡前复习、8小时充足睡眠、联想故事）！三段完整覆盖三要点：① 过去困扰（used to struggle with...）；② 两种亲测有效的方法与原理（First... Second...）；③ 充满号召力地呼吁开发大脑潜能（unlock our brain potential）。",
-          handout: {
-            core: "考场高招“借力打力”：把本卷阅读 A 篇（睡前复习）和七选五（7–9小时睡眠、勤用大脑）的精华地道词句化用进作文里！",
-            trap: "必须明确写出至少两种具体方法，并记得在结尾写呼吁句。",
-            vocab: ["struggle with 苦苦挣扎于", "work wonders 效果奇佳", "potential 潜能", "unlock 激发；解锁"]
+          "id": "81",
+          "stem": "很多同学在学习中会遇到记忆方面的困扰。校英文报正在举办征文活动，请你以 My Ways to Improve Memory 为题投稿。\n内容要点包括：\n1. 自身曾面临的记忆困境；\n2. 提升记忆力的个人实践方法（至少两种）；\n3. 呼吁大家开发大脑潜能。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名、校名。",
+          "answer": "My Ways to Improve Memory\n\nLike many students, I used to struggle with a poor memory. I often forgot English words and historical dates right before exams, which made me really anxious.\n\nFortunately, I have found two practical methods that work wonders for me. First, I connect new information with vivid stories or mind maps. Turning boring facts into colorful pictures makes them much easier to recall. Second, I review what I have learned regularly—especially for ten minutes before bed—and make sure I get 8 hours of quality sleep every night, as rest helps our brains organize memories.\n\nOur brains have amazing potential! Let's try smart memory strategies and unlock our brain power together!",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 话题作文（记忆困境 + 方法 + 呼吁）",
+          "analysis": "**① 审题**：题目 My Ways to Improve Memory（我提高记忆力的方法），为校英文报征文；内容三要点：① 自身曾面临的记忆困境；② 提升记忆力的个人实践方法（至少两种）；③ 呼吁大家开发大脑潜能。以第一人称为主，写过去的困境用一般过去时或 used to，写方法用一般现在时，呼吁用 Let's ...。词数 100 左右，不出现真实人名、校名。\n**② 结构**：第一段写困境：Like many students, I used to struggle with a poor memory. + 具体表现（考试前忘记单词和历史年代）+ 感受（anxious）。第二段写方法：Fortunately, I have found two practical methods ...，用 First / Second 分条写出两种方法，并说明它们为什么有效。第三段写呼吁：Our brains have amazing potential! Let's ...\n**③ 范文亮点**：used to struggle with、which 引导的非限制性定语从句、work wonders、动名词作主语（Turning boring facts into colorful pictures makes them much easier to recall）、宾语从句 what I have learned、make sure、as 引导的原因状语从句；方法可以化用本卷材料：阅读 A 篇的“睡前复习”、七选五的“充足睡眠”“多用大脑”。\n**④ 注意**：方法至少写两种并写清楚具体做法；结尾的呼吁句不能漏；范文约 110 词，考场上控制在 100 词左右。",
+          "handout": {
+            "core": "三段式：困境（used to struggle with ...）→ 两种方法（First ... Second ... + 原因）→ 呼吁（Let's ...）。",
+            "trap": "方法至少写两种并写具体；时态要分清：困境用过去时，方法用现在时；结尾别忘了呼吁句。",
+            "vocab": [
+              "struggle with 为……苦恼",
+              "work wonders 产生奇效",
+              "potential 潜能",
+              "unlock 释放；解锁"
+            ]
           }
+        }
+      ],
+      "handout": {
+        "title": "书面表达 · My Ways to Improve Memory 写作指导",
+        "corePoints": [
+          "审题要点：话题作文（校英文报征文），三个要点缺一不可——① 自身曾面临的记忆困境；② 提升记忆力的个人实践方法（至少两种）；③ 呼吁大家开发大脑潜能。以第一人称为主，词数 100 左右，文中不出现真实人名、校名。",
+          "时态：写过去的困境用一般过去时或 used to do；写现在坚持的方法用一般现在时（也可用现在完成时 I have found ...）；呼吁用 Let's ... / We should ... 。",
+          "结构：三段式。第一段困境（Like many students, I used to struggle with ... + 具体表现 + 感受）→ 第二段方法（Fortunately, I have found two practical methods ... First, ... Second, ...，每种方法后用一句话说明为什么有效）→ 第三段呼吁（Our brains have amazing potential! Let's ...）。",
+          "高分句型：used to struggle with（过去曾苦恼于）；which made me really anxious（which 引导非限制性定语从句）；work wonders（产生奇效）；动名词作主语 Turning ... into ... makes them much easier to recall；make sure + 从句；as 引导原因状语从句。",
+          "范文亮点：方法具体可操作（联想故事、思维导图、睡前十分钟复习、保证 8 小时睡眠），还能化用本卷材料——阅读 A 篇的“睡前复习”、七选五的“7～9 小时睡眠”“多用大脑”。"
+        ],
+        "vocabulary": [
+          "used to do 过去常常",
+          "struggle with 为……苦恼",
+          "poor memory 记性差",
+          "anxious 焦虑的",
+          "practical 实用的",
+          "method 方法",
+          "work wonders 产生奇效",
+          "connect ... with ... 把……与……联系起来",
+          "vivid 生动的",
+          "mind map 思维导图",
+          "recall 回想起",
+          "review 复习",
+          "make sure 确保",
+          "potential 潜能",
+          "strategy 策略"
+        ],
+        "tips": "范文约 110 词，考场上控制在 100 词左右即可；两种方法一定要写具体（怎么做 + 为什么有用），结尾不要漏掉呼吁句。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "My Ways to Improve Memory",
+          "zh": "我提高记忆力的方法",
+          "words": [
+            {
+              "w": "way",
+              "pos": "n.",
+              "zh": "方法；方式"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改善"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Like many students, I used to struggle with a poor memory.",
+          "zh": "和许多同学一样，我过去也曾为记性差而苦恼。",
+          "words": [
+            {
+              "w": "used to do sth",
+              "pos": "phr.",
+              "zh": "过去常常（做某事）"
+            },
+            {
+              "w": "struggle with",
+              "pos": "phr.",
+              "zh": "为……而苦恼；努力应付"
+            },
+            {
+              "w": "poor",
+              "pos": "adj.",
+              "zh": "差的；不好的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I often forgot English words and historical dates right before exams, which made me really anxious.",
+          "zh": "我常常一到考试前就忘了英语单词和历史年代，这让我非常焦虑。",
+          "words": [
+            {
+              "w": "historical",
+              "pos": "adj.",
+              "zh": "历史的"
+            },
+            {
+              "w": "date",
+              "pos": "n.",
+              "zh": "日期；年代"
+            },
+            {
+              "w": "right before",
+              "pos": "phr.",
+              "zh": "就在……之前"
+            },
+            {
+              "w": "anxious",
+              "pos": "adj.",
+              "zh": "焦虑的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Fortunately, I have found two practical methods that work wonders for me.",
+          "zh": "幸运的是，我找到了两种对我非常有效的实用方法。",
+          "words": [
+            {
+              "w": "fortunately",
+              "pos": "adv.",
+              "zh": "幸运地"
+            },
+            {
+              "w": "practical",
+              "pos": "adj.",
+              "zh": "实用的"
+            },
+            {
+              "w": "method",
+              "pos": "n.",
+              "zh": "方法"
+            },
+            {
+              "w": "work wonders",
+              "pos": "phr.",
+              "zh": "产生奇效"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "First, I connect new information with vivid stories or mind maps.",
+          "zh": "第一，我把新知识和生动的故事或思维导图联系起来。",
+          "words": [
+            {
+              "w": "connect ... with ...",
+              "pos": "phr.",
+              "zh": "把……与……联系起来"
+            },
+            {
+              "w": "vivid",
+              "pos": "adj.",
+              "zh": "生动的"
+            },
+            {
+              "w": "mind map",
+              "pos": "n.",
+              "zh": "思维导图"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Turning boring facts into colorful pictures makes them much easier to recall.",
+          "zh": "把枯燥的知识点变成色彩丰富的图画，能让它们更容易被回想起来。",
+          "words": [
+            {
+              "w": "turn ... into ...",
+              "pos": "phr.",
+              "zh": "把……变成……"
+            },
+            {
+              "w": "boring",
+              "pos": "adj.",
+              "zh": "无聊的；枯燥的"
+            },
+            {
+              "w": "colorful",
+              "pos": "adj.",
+              "zh": "色彩丰富的"
+            },
+            {
+              "w": "recall",
+              "pos": "v.",
+              "zh": "回想起"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Second, I review what I have learned regularly—especially for ten minutes before bed—and make sure I get 8 hours of quality sleep every night, as rest helps our brains organize memories.",
+          "zh": "第二，我会定期复习学过的内容——尤其是睡前花十分钟复习——并且保证每晚有 8 小时的优质睡眠，因为休息能帮助大脑整理记忆。",
+          "words": [
+            {
+              "w": "review",
+              "pos": "v.",
+              "zh": "复习"
+            },
+            {
+              "w": "regularly",
+              "pos": "adv.",
+              "zh": "定期地；有规律地"
+            },
+            {
+              "w": "make sure",
+              "pos": "phr.",
+              "zh": "确保"
+            },
+            {
+              "w": "quality",
+              "pos": "adj.",
+              "zh": "优质的"
+            },
+            {
+              "w": "as",
+              "pos": "conj.",
+              "zh": "因为"
+            },
+            {
+              "w": "organize",
+              "pos": "v.",
+              "zh": "整理；组织"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Our brains have amazing potential!",
+          "zh": "我们的大脑拥有惊人的潜能！",
+          "words": [
+            {
+              "w": "amazing",
+              "pos": "adj.",
+              "zh": "惊人的；了不起的"
+            },
+            {
+              "w": "potential",
+              "pos": "n.",
+              "zh": "潜能；潜力"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's try smart memory strategies and unlock our brain power together!",
+          "zh": "让我们一起尝试聪明的记忆策略，共同释放大脑的力量吧！",
+          "words": [
+            {
+              "w": "strategy",
+              "pos": "n.",
+              "zh": "策略"
+            },
+            {
+              "w": "unlock",
+              "pos": "v.",
+              "zh": "解锁；释放（潜能）"
+            },
+            {
+              "w": "brain power",
+              "pos": "n.",
+              "zh": "脑力"
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "summary": "济南育英中学九年级上册英语 U4 单元检测：阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"
 });
