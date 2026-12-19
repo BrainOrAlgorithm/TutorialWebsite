@@ -24,7 +24,7 @@ window.JINAN_PAPERS.push({
     "含专属讲义",
     "可下载Word"
   ],
-  "summary": "2026年济南市章丘区八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 1 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 44 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
+  "summary": "2026年济南市章丘区八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 59 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-reading-a",
@@ -406,6 +406,1527 @@ window.JINAN_PAPERS.push({
               "w": "relax",
               "pos": "v.",
               "zh": "放松"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-reading-b",
+      "title": "一、阅读理解 · B篇",
+      "type": "mcq",
+      "passage": "\"I can't believe the robot can make delicious food. I had two dishes and I only spent 15 yuan,\" says Aunt Wang. She just finished her breakfast at the AI restaurant. The restaurant is about 130 m². It's on Hongqiao Road in Shanghai, and it opened on July 19th this year. The opening hours of the restaurant are from 7:00 a.m. to 7:00 p.m. every day. A meat dish here costs only 8 yuan and a vegetable dish costs 3.5 yuan. Food and other dishes are 6-10 yuan.\n\nIt's the first AI restaurant in our country. About 300 customers (顾客) come to the restaurant every day. First, customers order dishes on a screen. If they aren't sure what they want to eat, the AI system (系统) can even give them some advice. The robots then cook all kinds of dishes. They can also prepare the dishes for customers to take away. Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal. They can use their mobile phone to pay, or they can just show their faces or fingerprints (指纹). It's easy.\n\nNow, more and more people go to the AI restaurant from faraway to have a meal.",
+      "questions": [
+        {
+          "num": 26,
+          "stem": "How is the food in the AI restaurant?",
+          "options": [
+            "A. Cheap.",
+            "B. Healthy.",
+            "C. Expensive.",
+            "D. Fresh."
+          ],
+          "answer": "A",
+          "knowledgePoint": "细节理解 · 价格信息（only 强调便宜）",
+          "analysis": "**① 读题**：细节理解题。问 AI 餐厅的饭菜“怎么样”，四个选项分别是便宜、健康、昂贵、新鲜 → 回原文找描写饭菜价格或品质的句子。\n**② 定位**：第 1 段：“I had two dishes and I only spent 15 yuan,”（我吃了两道菜，只花了 15 元。）以及“A meat dish here costs only 8 yuan and a vegetable dish costs 3.5 yuan.”（这里一份荤菜只要 8 元，一份素菜 3.5 元。）\n**③ 推理**：两处都用了 only（只、仅仅）强调花钱少：两道菜一共 15 元 + 荤菜 8 元、素菜 3.5 元 → 价格很低 → 对应选项 A Cheap（便宜的）。\n**④ 排除**：B 项 Healthy（健康的）、D 项 Fresh（新鲜的）——原文只说饭菜 delicious（美味），没有提到是否健康、新鲜，无中生有；C 项 Expensive（昂贵的）——与 only spent 15 yuan、costs only 8 yuan 正好相反。\n**结论**：AI 餐厅的饭菜很便宜。官方答案：A。",
+          "handout": {
+            "core": "only spent 15 yuan / costs only 8 yuan → 便宜（Cheap）。",
+            "trap": "原文说的是 delicious（美味），healthy、fresh 原文没有提到，不能凭常识选。",
+            "vocab": [
+              "cheap adj. 便宜的",
+              "expensive adj. 昂贵的",
+              "cost v. 花费；价钱为",
+              "spend v. 花费"
+            ]
+          }
+        },
+        {
+          "num": 27,
+          "stem": "How many hours is the AI restaurant open?",
+          "options": [
+            "A. 7 hours.",
+            "B. 9 hours.",
+            "C. 12 hours.",
+            "D. 24 hours."
+          ],
+          "answer": "C",
+          "knowledgePoint": "细节理解 · 时间计算（a.m. 与 p.m.）",
+          "analysis": "**① 读题**：细节理解（数字计算）题。问餐厅每天营业多少个小时 → 找营业时间 opening hours，再算出时长。\n**② 定位**：第 1 段：“The opening hours of the restaurant are from 7:00 a.m. to 7:00 p.m. every day.”（这家餐厅的营业时间是每天早上 7 点到晚上 7 点。）\n**③ 推理**：a.m. 指上午（午夜 0 点到中午 12 点），p.m. 指下午和晚上。7:00 a.m. 到中午 12:00 是 5 小时，中午 12:00 到 7:00 p.m. 是 7 小时，合计 5 + 7 = 12 小时；也可以换成 24 小时制：19:00 − 7:00 = 12 小时 → 选 C 12 hours。\n**④ 排除**：A 项 7 hours——只看到数字 7 而没有计算；B 项 9 hours——计算错误，原文没有能得出 9 的信息；D 项 24 hours——是“全天营业”，与 from 7:00 a.m. to 7:00 p.m. 不符。\n**结论**：餐厅每天营业 12 小时。官方答案：C。",
+          "handout": {
+            "core": "7:00 a.m. → 7:00 p.m. 即 7:00 → 19:00，共 12 小时。",
+            "trap": "看到数字 7 就选 A；忽略了 a.m. 与 p.m. 的区别。",
+            "vocab": [
+              "opening hours 营业时间",
+              "a.m. 上午",
+              "p.m. 下午；晚上",
+              "from ... to ... 从……到……"
+            ]
+          }
+        },
+        {
+          "num": 28,
+          "stem": "What will customers do if they don't know what to eat in the AI restaurant?",
+          "options": [
+            "A. Get help from the AI.",
+            "B. Order any dishes they find.",
+            "C. Leave the restaurant.",
+            "D. Let the AI choose for them."
+          ],
+          "answer": "A",
+          "knowledgePoint": "细节理解 · 同义替换（give advice = get help）",
+          "analysis": "**① 读题**：细节理解题。题干关键词 don't know what to eat（不知道吃什么）→ 找原文中顾客“拿不准吃什么”时的做法。\n**② 定位**：第 2 段：“If they aren't sure what they want to eat, the AI system can even give them some advice.”（如果顾客拿不准自己想吃什么，AI 系统甚至还能给他们提一些建议。）\n**③ 推理**：题干 don't know what to eat = 原文 aren't sure what they want to eat；原文 the AI system can give them some advice（AI 系统给他们建议）= 选项 A Get help from the AI（从 AI 那里获得帮助）。\n**④ 排除**：B 项“看到什么菜就点什么”、C 项“离开餐厅”——原文都没有提到，无中生有；D 项“让 AI 替他们选”——原文是 AI 给出建议（advice），最后点什么菜仍由顾客自己决定，并不是 AI 代选，偷换了概念，最容易误选。\n**结论**：不知道吃什么时，顾客可以向 AI 寻求帮助。官方答案：A。",
+          "handout": {
+            "core": "aren't sure what they want to eat = don't know what to eat；give them some advice = get help from the AI。",
+            "trap": "D 项 Let the AI choose for them：AI 只提建议，不替顾客做决定。",
+            "vocab": [
+              "be sure 确定；有把握",
+              "advice n. 建议（不可数）",
+              "system n. 系统",
+              "help n. 帮助"
+            ]
+          }
+        },
+        {
+          "num": 29,
+          "stem": "How do customers know the price of the dishes?",
+          "options": [
+            "A. With smart desks.",
+            "B. By showing faces.",
+            "C. With mobile phones.",
+            "D. By showing fingerprints."
+          ],
+          "answer": "A",
+          "knowledgePoint": "细节理解 · 区分“显示价格”与“付款方式”",
+          "analysis": "**① 读题**：细节理解题。问顾客怎样知道菜品的价格 → 用关键词 price（价格）回原文定位。\n**② 定位**：第 2 段：“Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal.”（用餐前，顾客把菜放到智能餐桌上，桌子里的系统就会向他们显示这顿饭的价格。）\n**③ 推理**：把菜放到 smart desks（智能餐桌）上 → 桌子里的系统 show them the price（向他们显示价格）→ 顾客是借助智能餐桌得知价格的 = 选项 A With smart desks。\n**④ 排除**：B 项“刷脸”、C 项“用手机”、D 项“按指纹”都出自下一句“They can use their mobile phone to pay, or they can just show their faces or fingerprints.”（他们可以用手机付款，也可以只刷脸或指纹。）——这些是付款（pay）的方式，不是得知价格的方式，属于张冠李戴。\n**结论**：顾客通过智能餐桌得知饭菜的价格。官方答案：A。",
+          "handout": {
+            "core": "用 price 定位：放到 smart desks 上 → 系统 show them the price。",
+            "trap": "手机、刷脸、指纹是付款方式（pay），不是知道价格的方式。",
+            "vocab": [
+              "price n. 价格",
+              "smart adj. 智能的",
+              "pay v. 付钱",
+              "fingerprint n. 指纹"
+            ]
+          }
+        },
+        {
+          "num": 30,
+          "stem": "What will the writer probably talk about in the last paragraph?",
+          "options": [
+            "A. AI makes people have more ways to pay.",
+            "B. There will be less AI restaurants in the future.",
+            "C. The AI restaurant will be more popular than before.",
+            "D. Few robots will help customers cook in restaurants."
+          ],
+          "answer": "C",
+          "knowledgePoint": "推理判断 · 段落大意（more and more → more popular）",
+          "analysis": "**① 读题**：推理判断题。问作者在最后一段可能讲什么 → 读最后一段，概括它表达的意思。\n**② 定位**：最后一段只有一句：“Now, more and more people go to the AI restaurant from faraway to have a meal.”（现在，越来越多的人从远处来到这家 AI 餐厅吃饭。）\n**③ 推理**：more and more people（来的人越来越多）+ from faraway（甚至从很远的地方专程赶来）→ 这家餐厅吸引的顾客越来越多 → 它比以前更受欢迎了 = 选项 C The AI restaurant will be more popular than before.\n**④ 排除**：A 项“AI 让人们有更多付款方式”——付款方式出自第 2 段，不是最后一段的内容；B 项“将来 AI 餐厅会越来越少”——与 more and more 体现的趋势相反；D 项“很少有机器人在餐厅帮顾客做饭”——第 2 段明确说 The robots then cook all kinds of dishes（机器人烹制各种各样的菜），与原文相反。\n**结论**：最后一段说明 AI 餐厅越来越受欢迎。官方答案：C。",
+          "handout": {
+            "core": "more and more people ... from faraway → 越来越受欢迎（more popular than before）。",
+            "trap": "A 项付款方式出自第 2 段，不是最后一段的内容。",
+            "vocab": [
+              "more and more 越来越多的",
+              "popular adj. 受欢迎的",
+              "faraway adj. 遥远的",
+              "have a meal 吃饭"
+            ]
+          }
+        }
+      ],
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "handout": {
+        "title": "B篇 新闻类说明文 · 解题讲义",
+        "corePoints": [
+          "文章结构：第 1 段 顾客评价 + 餐厅基本信息（面积、地址、开业日期、营业时间、菜价）→ 第 2 段 用餐流程（屏幕点餐 → AI 给建议 → 机器人做菜 → 智能餐桌显示价格 → 付款）→ 第 3 段 越来越多的人慕名而来。",
+          "数字计算题（27 题）：营业时间 from 7:00 a.m. to 7:00 p.m.，注意 a.m.（上午）与 p.m.（下午、晚上）的区别，换算成 7:00—19:00，共 12 小时。",
+          "按流程定位细节：不确定吃什么 → AI 给建议（28 题）；用餐前把菜放到智能餐桌上 → 显示价格（29 题）；手机、刷脸、指纹是付款方式，属于另一个步骤。",
+          "同义替换：only spent 15 yuan / costs only 8 yuan → Cheap；give them some advice → Get help from the AI；more and more people ... from faraway → more popular。",
+          "警惕“偷换概念”：AI 只是给建议（advice），并不替顾客做决定，所以 28 题 D 项 Let the AI choose for them 不对。"
+        ],
+        "vocabulary": [
+          "delicious adj. 美味的",
+          "dish n. 一道菜；盘子",
+          "spend v. 花费（时间、金钱）",
+          "opening hours 营业时间",
+          "cost v. 花费；价钱为",
+          "customer n. 顾客",
+          "order v. 点（菜）；订购",
+          "screen n. 屏幕",
+          "system n. 系统",
+          "advice n. 建议（不可数）",
+          "take away 带走；外带",
+          "price n. 价格",
+          "pay v. 付钱",
+          "fingerprint n. 指纹",
+          "more and more 越来越多的"
+        ],
+        "tips": "数字类细节题要动笔算，不要看到原文出现的数字就直接选；同一段里“点餐—建议—做菜—显示价格—付款”几个步骤挨得很近，答题前先确认题干问的是哪一步，再回原文找对应的那一句。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "\"I can't believe the robot can make delicious food.",
+          "zh": "“我真不敢相信机器人能做出这么美味的饭菜。",
+          "words": [
+            {
+              "w": "believe",
+              "pos": "v.",
+              "zh": "相信"
+            },
+            {
+              "w": "robot",
+              "pos": "n.",
+              "zh": "机器人"
+            },
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "美味的；可口的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I had two dishes and I only spent 15 yuan,\" says Aunt Wang.",
+          "zh": "我吃了两道菜，只花了 15 元。”王阿姨说。",
+          "words": [
+            {
+              "w": "dish",
+              "pos": "n.",
+              "zh": "一道菜；盘子"
+            },
+            {
+              "w": "spend",
+              "pos": "v.",
+              "zh": "花费（时间、金钱）"
+            },
+            {
+              "w": "aunt",
+              "pos": "n.",
+              "zh": "阿姨；姑妈"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She just finished her breakfast at the AI restaurant.",
+          "zh": "她刚刚在这家 AI（人工智能）餐厅吃完早饭。",
+          "words": [
+            {
+              "w": "finish",
+              "pos": "v.",
+              "zh": "完成；结束"
+            },
+            {
+              "w": "AI",
+              "pos": "n.",
+              "zh": "人工智能（artificial intelligence 的缩写）"
+            },
+            {
+              "w": "restaurant",
+              "pos": "n.",
+              "zh": "餐厅；饭馆"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The restaurant is about 130 m².",
+          "zh": "这家餐厅面积大约 130 平方米。",
+          "words": [
+            {
+              "w": "about",
+              "pos": "adv.",
+              "zh": "大约"
+            },
+            {
+              "w": "m²",
+              "pos": "n.",
+              "zh": "平方米（square metre 的符号）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's on Hongqiao Road in Shanghai, and it opened on July 19th this year.",
+          "zh": "它位于上海虹桥路，今年 7 月 19 日开业。",
+          "words": [
+            {
+              "w": "open",
+              "pos": "v.",
+              "zh": "开业；开张"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The opening hours of the restaurant are from 7:00 a.m. to 7:00 p.m. every day.",
+          "zh": "这家餐厅的营业时间是每天早上 7 点到晚上 7 点。",
+          "words": [
+            {
+              "w": "opening hours",
+              "pos": "phr.",
+              "zh": "营业时间"
+            },
+            {
+              "w": "from ... to ...",
+              "pos": "phr.",
+              "zh": "从……到……"
+            },
+            {
+              "w": "a.m.",
+              "pos": "adv.",
+              "zh": "上午"
+            },
+            {
+              "w": "p.m.",
+              "pos": "adv.",
+              "zh": "下午；晚上"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A meat dish here costs only 8 yuan and a vegetable dish costs 3.5 yuan.",
+          "zh": "这里一份荤菜只要 8 元，一份素菜 3.5 元。",
+          "words": [
+            {
+              "w": "meat",
+              "pos": "n.",
+              "zh": "肉"
+            },
+            {
+              "w": "vegetable",
+              "pos": "n.",
+              "zh": "蔬菜"
+            },
+            {
+              "w": "cost",
+              "pos": "v.",
+              "zh": "花费；价钱为"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Food and other dishes are 6-10 yuan.",
+          "zh": "主食和其他菜品的价格在 6 到 10 元之间。",
+          "words": [
+            {
+              "w": "other",
+              "pos": "adj.",
+              "zh": "其他的；别的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It's the first AI restaurant in our country.",
+          "zh": "这是我国第一家 AI 餐厅。",
+          "words": [
+            {
+              "w": "country",
+              "pos": "n.",
+              "zh": "国家"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "About 300 customers (顾客) come to the restaurant every day.",
+          "zh": "每天大约有 300 位顾客来这家餐厅。",
+          "words": [
+            {
+              "w": "customer",
+              "pos": "n.",
+              "zh": "顾客"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "First, customers order dishes on a screen.",
+          "zh": "首先，顾客在屏幕上点菜。",
+          "words": [
+            {
+              "w": "order",
+              "pos": "v.",
+              "zh": "点（菜）；订购"
+            },
+            {
+              "w": "screen",
+              "pos": "n.",
+              "zh": "屏幕"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "If they aren't sure what they want to eat, the AI system (系统) can even give them some advice.",
+          "zh": "如果顾客拿不准自己想吃什么，AI 系统甚至还能给他们提一些建议。",
+          "words": [
+            {
+              "w": "be sure",
+              "pos": "phr.",
+              "zh": "确定；有把握"
+            },
+            {
+              "w": "system",
+              "pos": "n.",
+              "zh": "系统"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至"
+            },
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议（不可数名词）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The robots then cook all kinds of dishes.",
+          "zh": "接着，机器人会烹制各种各样的菜。",
+          "words": [
+            {
+              "w": "cook",
+              "pos": "v.",
+              "zh": "烹饪；做（饭菜）"
+            },
+            {
+              "w": "all kinds of",
+              "pos": "phr.",
+              "zh": "各种各样的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They can also prepare the dishes for customers to take away.",
+          "zh": "它们还能为顾客准备好可以打包带走的菜。",
+          "words": [
+            {
+              "w": "prepare",
+              "pos": "v.",
+              "zh": "准备"
+            },
+            {
+              "w": "take away",
+              "pos": "phr.",
+              "zh": "带走；外带"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal.",
+          "zh": "用餐前，顾客把菜放到智能餐桌上，桌子里的系统就会向他们显示这顿饭的价格。",
+          "words": [
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "智能的；聪明的"
+            },
+            {
+              "w": "show",
+              "pos": "v.",
+              "zh": "显示；给……看"
+            },
+            {
+              "w": "price",
+              "pos": "n.",
+              "zh": "价格"
+            },
+            {
+              "w": "meal",
+              "pos": "n.",
+              "zh": "一顿饭；一餐"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They can use their mobile phone to pay, or they can just show their faces or fingerprints (指纹).",
+          "zh": "他们可以用手机付款，也可以只刷一下脸或指纹。",
+          "words": [
+            {
+              "w": "mobile phone",
+              "pos": "phr.",
+              "zh": "手机"
+            },
+            {
+              "w": "pay",
+              "pos": "v.",
+              "zh": "付钱；付款"
+            },
+            {
+              "w": "fingerprint",
+              "pos": "n.",
+              "zh": "指纹"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It's easy.",
+          "zh": "这很简单。",
+          "words": [
+            {
+              "w": "easy",
+              "pos": "adj.",
+              "zh": "容易的；简单的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Now, more and more people go to the AI restaurant from faraway to have a meal.",
+          "zh": "现在，越来越多的人从远处来到这家 AI 餐厅吃饭。",
+          "words": [
+            {
+              "w": "more and more",
+              "pos": "phr.",
+              "zh": "越来越多的"
+            },
+            {
+              "w": "faraway",
+              "pos": "adj.",
+              "zh": "遥远的（from faraway 意为“从远处”，规范的写法是 from far away）"
+            },
+            {
+              "w": "have a meal",
+              "pos": "phr.",
+              "zh": "吃饭；用餐"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-reading-c",
+      "title": "一、阅读理解 · C篇",
+      "type": "mcq",
+      "passage": "Today, food delivery (外卖) is an important part of our daily lives. But did you know it started a long time ago?\n\nExpert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (206 BC-AD 220). But the term \"food delivery\" was first used in the Song Dynasty (960-1279).\n\nAt first, food delivery was a special service for important people. But later, it became popular among everyone. In the Song Dynasty, China's food takeout business reached a golden age. The book A Dream of Splendor (《东京梦华录》) says that there was a lot of food in Bianjing (today's Kaifeng in Henan). People often bought ready-made meals from local shops instead of cooking.\n\nWithout phones, ordering was harder than today. They had to visit a restaurant in person or send someone to make the order, then tell the restaurant when and where they needed the food, and the restaurant would bring it to them. The delivery person was called xianhan (闲汉).\n\nPeople wanted their delivered food to be warm and tasty. They didn't have our modern technology (技术), but they were very clever! In the Song Dynasty, they had a special dish called wenpan (温盘). It was like two plates put together with space in the middle. They would pour hot water into that space to keep the food on top warm.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "What do we know about food delivery in ancient China?",
+          "options": [
+            "A. It was very expensive.",
+            "B. It only served important people.",
+            "C. The term was first used in the Han Dynasty.",
+            "D. It became popular in the Song Dynasty."
+          ],
+          "answer": "D",
+          "knowledgePoint": "细节理解 · 朝代与事件对应",
+          "analysis": "**① 读题**：细节理解题。问关于中国古代外卖可以知道什么 → 四个选项分别涉及价格、服务对象、“外卖”一词首次使用的朝代、流行的朝代，要逐项回原文核对。\n**② 定位**：第 3 段：“At first, food delivery was a special service for important people. But later, it became popular among everyone. In the Song Dynasty, China's food takeout business reached a golden age.”（起初，外卖是专为重要人物提供的特殊服务。但后来，外卖在所有人当中都流行起来。在宋代，中国的外卖行业迎来了黄金时代。）\n**③ 推理**：became popular among everyone（在所有人中流行起来）+ reached a golden age in the Song Dynasty（宋代达到黄金时代）+ 同段 People often bought ready-made meals from local shops（人们常从当地店铺买现成的饭菜）→ 外卖在宋代非常普遍、很受欢迎 = 选项 D It became popular in the Song Dynasty.\n**④ 排除**：A 项“非常昂贵”——原文没有提到外卖的价格，无中生有；B 项“只为重要人物服务”——这只是 At first（起初）的情况，But later 之后人人都能享用，only 说法与原文不符，属于时间错位；C 项“这个说法首次在汉代使用”——第 2 段说 the term \"food delivery\" was first used in the Song Dynasty，汉代只是出现了类似外卖的餐饮服务，张冠李戴。\n**结论**：外卖在宋代流行起来。官方答案：D。",
+          "handout": {
+            "core": "At first ... But later ... 写变化；宋代 golden age → 外卖流行。",
+            "trap": "B 项 only 只符合“起初”的情况；C 项把宋代首次使用“外卖”一词错安到汉代。",
+            "vocab": [
+              "dynasty n. 朝代",
+              "term n. 说法；术语",
+              "golden age 黄金时代",
+              "among prep. 在……之中"
+            ]
+          }
+        },
+        {
+          "num": 32,
+          "stem": "How did people get their takeout food in the Song Dynasty?",
+          "options": [
+            "A. A xianhan brought it to them.",
+            "B. They picked it up themselves.",
+            "C. The chef delivered it after the food was ready.",
+            "D. They sent a servant to carry the food back."
+          ],
+          "answer": "A",
+          "knowledgePoint": "细节理解 · 宋代送餐方式",
+          "analysis": "**① 读题**：细节理解题。问宋代人怎样拿到外卖 → 找第 4 段描写订餐、送餐过程的句子。\n**② 定位**：第 4 段：“They had to visit a restaurant in person or send someone to make the order, then tell the restaurant when and where they needed the food, and the restaurant would bring it to them. The delivery person was called xianhan.”（他们得亲自去餐馆或派人去下单，然后告诉餐馆在什么时间、什么地点需要饭菜，餐馆就会把饭菜送过去。送餐的人被称为“闲汉”。）\n**③ 推理**：the restaurant would bring it to them（餐馆会把饭菜送到他们那里）+ The delivery person was called xianhan（送餐的人叫闲汉）→ 是闲汉把饭菜送到顾客手中 = 选项 A A xianhan brought it to them.\n**④ 排除**：B 项“他们自己去取”——顾客亲自去餐馆是为了下单（make the order），饭菜是餐馆送来的，不是自取；C 项“厨师在饭菜做好后送来”——原文送餐的是 delivery person（闲汉），没有提到厨师；D 项“派仆人把饭菜带回来”——原文 send someone 是派人去下单，不是去取餐，偷换了“派人”的目的。\n**结论**：宋代的外卖由闲汉送到顾客手中。官方答案：A。",
+          "handout": {
+            "core": "the restaurant would bring it to them + delivery person = xianhan。",
+            "trap": "send someone to make the order 是派人去下单，不是派人取餐。",
+            "vocab": [
+              "in person 亲自",
+              "make the order 下单",
+              "delivery n. 递送；投递",
+              "bring v. 带来；送来"
+            ]
+          }
+        },
+        {
+          "num": 33,
+          "stem": "Which picture correctly shows wenpan from the Song Dynasty?",
+          "options": [
+            {
+              "key": "A",
+              "text": "",
+              "visual": "en8-zq-q33-a"
+            },
+            {
+              "key": "B",
+              "text": "",
+              "visual": "en8-zq-q33-b"
+            },
+            {
+              "key": "C",
+              "text": "",
+              "visual": "en8-zq-q33-c"
+            },
+            {
+              "key": "D",
+              "text": "",
+              "visual": "en8-zq-q33-d"
+            }
+          ],
+          "answer": "B",
+          "knowledgePoint": "图文匹配 · 温盘的结构",
+          "analysis": "**① 读题**：图文匹配题。问哪幅图正确展示了宋代的温盘 → 先在最后一段找出温盘的结构特点，再逐一对照四幅图中 food 与 hot water 的位置。\n**② 定位**：最后一段：“It was like two plates put together with space in the middle. They would pour hot water into that space to keep the food on top warm.”（它就像两个合在一起的盘子，中间留有空隙。人们会往这个空隙里倒入热水，让上面的饭菜保持温热。）\n**③ 推理**：要素清单：① two plates put together（两层盘子叠合）；② space in the middle（中间有空隙），hot water 倒在这个空隙里，即在饭菜下面；③ the food on top（饭菜在上层）。图 B 是两层叠放的盘子，上层标着 food，下层（两盘之间的空间）标着 hot water（原图拼作 hot wter，是印刷错误），三个要素全部吻合。\n**④ 排除**：图 A 热水在上面的碗里、食物在下面的托盘里，上下颠倒；图 C 食物和热水在同一层左右并排，没有“上下两层、中间夹层”的结构；图 D 是食物放在碗里、热水在碗和托盘边缘之间（碗的四周），既不是“两个盘子合在一起”，热水也不在饭菜下方的夹层里。\n**结论**：图 B 与原文对温盘的描述一致。官方答案：B。",
+          "handout": {
+            "core": "抓三要素：两层盘子、中间空隙装热水、饭菜在上层。",
+            "trap": "图 A 上下颠倒；图 D 热水在碗的四周，不在中间夹层。",
+            "vocab": [
+              "plate n. 盘子",
+              "space n. 空间；空隙",
+              "pour v. 倒；灌",
+              "on top 在上面"
+            ]
+          }
+        },
+        {
+          "num": 34,
+          "stem": "What's the main idea of the last paragraph?",
+          "options": [
+            "A. Modern technology helps keep delivered food warm easily.",
+            "B. People in the Song Dynasty were clever at solving problems.",
+            "C. Wenpan was a special tool to keep delivered food warm.",
+            "D. Hot water was widely used in food delivery in ancient China."
+          ],
+          "answer": "C",
+          "knowledgePoint": "段落大意 · 最后一段主旨",
+          "analysis": "**① 读题**：段落大意题。问最后一段的主要内容 → 通读最后一段，找出各句共同围绕的中心。\n**② 定位**：最后一段首句：“People wanted their delivered food to be warm and tasty.”（人们希望送来的饭菜既温热又可口。）中间：“In the Song Dynasty, they had a special dish called wenpan.”（宋代人有一种叫作“温盘”的特殊盘子。）末句：“They would pour hot water into that space to keep the food on top warm.”（人们会往空隙里倒入热水，让上面的饭菜保持温热。）\n**③ 推理**：本段先提出需求（饭菜要 warm 温热）→ 再介绍解决的工具 wenpan → 最后说明它的用法和作用（keep the food on top warm）→ 中心是“温盘是一种让外卖保温的特殊工具”= 选项 C。选项中的 a special tool 对应原文 a special dish，keep delivered food warm 对应 keep the food on top warm。\n**④ 排除**：A 项“现代技术让外卖保温变得容易”——原文说 They didn't have our modern technology（古人没有现代技术），与本段内容不符；B 项“宋代人善于解决问题”——原文 they were very clever 只是引出温盘的铺垫，概括过于笼统，没有点出本段的核心“温盘”；D 项“热水在中国古代外卖中被广泛使用”——原文只说往温盘里倒热水，没有说“广泛使用”，扩大了范围。\n**结论**：最后一段主要介绍温盘这种给外卖保温的工具。官方答案：C。",
+          "handout": {
+            "core": "段落大意：需求（warm）→ 工具（wenpan）→ 用法（keep the food warm）。",
+            "trap": "B 项太笼统，D 项“广泛使用”扩大了范围，A 项与原文不符。",
+            "vocab": [
+              "tasty adj. 美味的；可口的",
+              "technology n. 技术",
+              "clever adj. 聪明的",
+              "tool n. 工具"
+            ]
+          }
+        },
+        {
+          "num": 35,
+          "stem": "What's the best title of the passage?",
+          "options": [
+            "A. The History of Food Delivery",
+            "B. Food Delivery in the Song Dynasty",
+            "C. How to Order Food in Ancient China",
+            "D. A Special Dish: Wenpan in the Song Dynasty"
+          ],
+          "answer": "A",
+          "knowledgePoint": "主旨大意 · 最佳标题",
+          "analysis": "**① 读题**：标题归纳题。最佳标题要概括全文，既不能只对应某一段，也不能超出原文范围。\n**② 定位**：第 1 段：“Today, food delivery is an important part of our daily lives. But did you know it started a long time ago?”（如今，外卖是我们日常生活中很重要的一部分。但你知道外卖在很久以前就已经出现了吗？）点明全文话题——外卖由来已久。\n**③ 推理**：理清全文脉络：第 2 段 汉代出现类似外卖的服务、宋代首次使用“外卖”一词 → 第 3 段 从服务重要人物到人人都用，宋代达到黄金时代 → 第 4 段 宋代怎样订餐、送餐（闲汉）→ 第 5 段 宋代的保温工具温盘。各段连起来就是外卖从古代起源到发展兴盛的历史 → 选项 A The History of Food Delivery（外卖的历史）。\n**④ 排除**：B 项“宋代的外卖”——文章虽然大部分篇幅写宋代，但第 2 段还写了汉代的起源，范围偏窄；C 项“古代中国如何订外卖”——只对应第 4 段；D 项“一种特殊的盘子：宋代的温盘”——只对应最后一段。B、C、D 都以偏概全。\n**结论**：最佳标题是“外卖的历史”。官方答案：A。",
+          "handout": {
+            "core": "标题要覆盖全文：汉代起源 → 宋代兴盛 → 订餐、送餐 → 保温工具 = 外卖的历史。",
+            "trap": "B、C、D 各只对应文章的一部分，以偏概全。",
+            "vocab": [
+              "history n. 历史",
+              "ancient adj. 古代的",
+              "order v. 订购；点餐",
+              "title n. 标题"
+            ]
+          }
+        }
+      ],
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "handout": {
+        "title": "C篇 文化类说明文 · 解题讲义",
+        "corePoints": [
+          "文章结构：第 1 段 引出话题（外卖早就出现了）→ 第 2 段 汉代出现类似外卖的餐饮服务，“外卖”一词在宋代首次使用 → 第 3 段 起初只服务重要人物，后来人人都用，宋代达到黄金时代 → 第 4 段 宋代怎样订餐、谁来送餐（闲汉）→ 第 5 段 保温工具“温盘”。",
+          "朝代与事件一一对应：汉代 = 类似外卖的服务出现；宋代 = “外卖”一词首次使用、行业黄金时代、闲汉送餐、温盘保温。细节题（31、32 题）最容易张冠李戴。",
+          "注意表示变化的 At first ... But later ...：“只为重要人物服务”只是起初的情况，选项里的 only 要回原文核对时间。",
+          "图文题（33 题）：先列出结构要素——two plates put together（两个盘子合在一起）、space in the middle（中间有空隙）、hot water 倒进空隙、food on top（饭菜在上面），再逐图核对 food 和 hot water 的位置。",
+          "段落大意与全文标题要分清：34 题只概括最后一段（温盘保温）；35 题要覆盖全文（从汉代到宋代的外卖发展史）。"
+        ],
+        "vocabulary": [
+          "food delivery 外卖",
+          "daily adj. 日常的",
+          "dynasty n. 朝代",
+          "term n. 说法；术语",
+          "service n. 服务",
+          "takeout n. 外卖",
+          "golden age 黄金时代",
+          "ready-made adj. 现成的",
+          "instead of 代替；而不是",
+          "in person 亲自",
+          "deliver v. 递送；投递",
+          "tasty adj. 美味的；可口的",
+          "technology n. 技术",
+          "plate n. 盘子",
+          "pour v. 倒；灌"
+        ],
+        "tips": "历史文化类文章时间词、朝代多，读文章时顺手把每个朝代对应的事件标出来；做细节题时选项中的朝代、时间、only / all 等词都要回原文逐一核对。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Today, food delivery (外卖) is an important part of our daily lives.",
+          "zh": "如今，外卖是我们日常生活中很重要的一部分。",
+          "words": [
+            {
+              "w": "food delivery",
+              "pos": "phr.",
+              "zh": "外卖"
+            },
+            {
+              "w": "important",
+              "pos": "adj.",
+              "zh": "重要的"
+            },
+            {
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "日常的；每天的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But did you know it started a long time ago?",
+          "zh": "但你知道外卖在很久以前就已经出现了吗？",
+          "words": [
+            {
+              "w": "start",
+              "pos": "v.",
+              "zh": "开始；出现"
+            },
+            {
+              "w": "a long time ago",
+              "pos": "phr.",
+              "zh": "很久以前"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (206 BC-AD 220).",
+          "zh": "专家 Hou Yinguo 说，类似于今天外卖的餐饮服务在汉代（公元前 206 年—公元 220 年）就出现了。",
+          "words": [
+            {
+              "w": "expert",
+              "pos": "n.",
+              "zh": "专家"
+            },
+            {
+              "w": "dining",
+              "pos": "n.",
+              "zh": "就餐；用餐"
+            },
+            {
+              "w": "service",
+              "pos": "n.",
+              "zh": "服务"
+            },
+            {
+              "w": "dynasty",
+              "pos": "n.",
+              "zh": "朝代"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But the term \"food delivery\" was first used in the Song Dynasty (960-1279).",
+          "zh": "但“外卖”这个说法是在宋代（960—1279 年）首次使用的。",
+          "words": [
+            {
+              "w": "term",
+              "pos": "n.",
+              "zh": "说法；术语"
+            },
+            {
+              "w": "first",
+              "pos": "adv.",
+              "zh": "首次；第一次"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "At first, food delivery was a special service for important people.",
+          "zh": "起初，外卖是专为重要人物提供的一种特殊服务。",
+          "words": [
+            {
+              "w": "at first",
+              "pos": "phr.",
+              "zh": "起初；最初"
+            },
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特殊的；特别的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But later, it became popular among everyone.",
+          "zh": "但后来，外卖在所有人当中都流行起来。",
+          "words": [
+            {
+              "w": "later",
+              "pos": "adv.",
+              "zh": "后来"
+            },
+            {
+              "w": "popular",
+              "pos": "adj.",
+              "zh": "流行的；受欢迎的"
+            },
+            {
+              "w": "among",
+              "pos": "prep.",
+              "zh": "在……之中"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In the Song Dynasty, China's food takeout business reached a golden age.",
+          "zh": "在宋代，中国的外卖行业迎来了黄金时代。",
+          "words": [
+            {
+              "w": "takeout",
+              "pos": "n.",
+              "zh": "外卖"
+            },
+            {
+              "w": "business",
+              "pos": "n.",
+              "zh": "生意；行业"
+            },
+            {
+              "w": "reach",
+              "pos": "v.",
+              "zh": "达到；到达"
+            },
+            {
+              "w": "golden age",
+              "pos": "phr.",
+              "zh": "黄金时代；鼎盛时期"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The book A Dream of Splendor (《东京梦华录》) says that there was a lot of food in Bianjing (today's Kaifeng in Henan).",
+          "zh": "《东京梦华录》这本书中写道，汴京（今河南开封）有大量的食物。",
+          "words": [
+            {
+              "w": "say",
+              "pos": "v.",
+              "zh": "（书、文章等）写着；说"
+            },
+            {
+              "w": "a lot of",
+              "pos": "phr.",
+              "zh": "大量；许多"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "People often bought ready-made meals from local shops instead of cooking.",
+          "zh": "人们常常从当地的店铺购买现成的饭菜，而不是自己做饭。",
+          "words": [
+            {
+              "w": "ready-made",
+              "pos": "adj.",
+              "zh": "现成的"
+            },
+            {
+              "w": "local",
+              "pos": "adj.",
+              "zh": "当地的；本地的"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "代替；而不是"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Without phones, ordering was harder than today.",
+          "zh": "那时没有电话，订餐比今天要难。",
+          "words": [
+            {
+              "w": "without",
+              "pos": "prep.",
+              "zh": "没有"
+            },
+            {
+              "w": "order",
+              "pos": "v.",
+              "zh": "订购；点餐（ordering 为动名词，作主语）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They had to visit a restaurant in person or send someone to make the order, then tell the restaurant when and where they needed the food, and the restaurant would bring it to them.",
+          "zh": "他们得亲自去餐馆，或者派人去下单，然后告诉餐馆他们在什么时间、什么地点需要这些饭菜，餐馆就会把饭菜送到他们那里。",
+          "words": [
+            {
+              "w": "have to",
+              "pos": "phr.",
+              "zh": "不得不；必须"
+            },
+            {
+              "w": "in person",
+              "pos": "phr.",
+              "zh": "亲自"
+            },
+            {
+              "w": "send",
+              "pos": "v.",
+              "zh": "派遣；打发"
+            },
+            {
+              "w": "make the order",
+              "pos": "phr.",
+              "zh": "下单；订购"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The delivery person was called xianhan (闲汉).",
+          "zh": "送餐的人被称为“闲汉”。",
+          "words": [
+            {
+              "w": "delivery",
+              "pos": "n.",
+              "zh": "递送；投递"
+            },
+            {
+              "w": "be called",
+              "pos": "phr.",
+              "zh": "被称为；叫作"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "People wanted their delivered food to be warm and tasty.",
+          "zh": "人们希望送来的饭菜既温热又可口。",
+          "words": [
+            {
+              "w": "want sb./sth. to do",
+              "pos": "phr.",
+              "zh": "想要某人／某物……"
+            },
+            {
+              "w": "deliver",
+              "pos": "v.",
+              "zh": "递送；投递（delivered 意为“送来的”）"
+            },
+            {
+              "w": "tasty",
+              "pos": "adj.",
+              "zh": "美味的；可口的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They didn't have our modern technology (技术), but they were very clever!",
+          "zh": "他们没有我们今天的现代技术，但他们非常聪明！",
+          "words": [
+            {
+              "w": "modern",
+              "pos": "adj.",
+              "zh": "现代的"
+            },
+            {
+              "w": "technology",
+              "pos": "n.",
+              "zh": "技术"
+            },
+            {
+              "w": "clever",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In the Song Dynasty, they had a special dish called wenpan (温盘).",
+          "zh": "宋代人有一种叫作“温盘”的特殊盘子。",
+          "words": [
+            {
+              "w": "dish",
+              "pos": "n.",
+              "zh": "盘；碟"
+            },
+            {
+              "w": "called",
+              "pos": "adj.",
+              "zh": "名叫……的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It was like two plates put together with space in the middle.",
+          "zh": "它就像两个合在一起的盘子，中间留有空隙。",
+          "words": [
+            {
+              "w": "plate",
+              "pos": "n.",
+              "zh": "盘子"
+            },
+            {
+              "w": "put together",
+              "pos": "phr.",
+              "zh": "放在一起；合在一起"
+            },
+            {
+              "w": "space",
+              "pos": "n.",
+              "zh": "空间；空隙"
+            },
+            {
+              "w": "in the middle",
+              "pos": "phr.",
+              "zh": "在中间"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They would pour hot water into that space to keep the food on top warm.",
+          "zh": "人们会往这个空隙里倒入热水，让上面的饭菜保持温热。",
+          "words": [
+            {
+              "w": "pour",
+              "pos": "v.",
+              "zh": "倒；灌"
+            },
+            {
+              "w": "keep ... warm",
+              "pos": "phr.",
+              "zh": "使……保持温暖"
+            },
+            {
+              "w": "on top",
+              "pos": "phr.",
+              "zh": "在上面；在顶部"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-reading-d",
+      "title": "一、阅读理解 · D篇",
+      "type": "mcq",
+      "passage": "By the year 2100, we will live on Mars (火星). Here is what life will be like.\n\nFirst, our spaceships are too slow to take large numbers of people to Mars—it takes months. However, by 2100, spaceships can take us to get to Mars in two or three days!\n\nSecond, people need food, water, and air to live. Because there is no soil (土壤) on Mars, scientists should be able to make many plants on Mars. ▲ However, can these plants give water to us? There is no answer now.\n\nThird, there is a problem for us to live on Mars. Mars <u>attracts</u> us much less than the Earth does. It isn't a good thing for us because we could easily jump too high and fly slowly away into space. To stop this, humans on Mars have to wear special shoes to make themselves heavier.\n\nLast, life on Mars will be better because there will be no school. Every student will have a computer at home. It is connected to the Internet. They can study, do their homework, and do exercise in the online schools. However, life on Mars may not be better than that on the Earth today. Food will not be as delicious as it is today. Also, space travels will make many people feel bad.",
+      "questions": [
+        {
+          "num": 36,
+          "stem": "How will the space travel to Mars by 2100 be?",
+          "options": [
+            "A. Much less comfortable than now.",
+            "B. Much more comfortable than now.",
+            "C. Much slower than now.",
+            "D. Much faster than now."
+          ],
+          "answer": "D",
+          "knowledgePoint": "细节理解 · 前后对比（速度）",
+          "analysis": "**① 读题**：细节理解题。问到 2100 年去火星的太空旅行会怎样，四个选项都是“与现在相比”→ 找原文中把“现在”和“2100 年”作比较的句子。\n**② 定位**：第 2 段：“First, our spaceships are too slow to take large numbers of people to Mars—it takes months. However, by 2100, spaceships can take us to get to Mars in two or three days!”（首先，我们现在的宇宙飞船速度太慢，没法把大批的人送上火星——要花好几个月。然而，到 2100 年，宇宙飞船只用两三天就能把我们送到火星！）\n**③ 推理**：现在：too slow，需要 months（好几个月）；2100 年：two or three days（两三天）。用时从几个月缩短到两三天 → 比现在快得多 = 选项 D Much faster than now.\n**④ 排除**：C 项“慢得多”——与原文相反；A、B 两项讲“舒适程度”：原文只在最后一段说 space travels will make many people feel bad（太空旅行会让许多人感到难受），并没有拿 2100 年的旅行与现在比较是否更舒适，A、B 都缺少依据。\n**结论**：到 2100 年，去火星的太空旅行会比现在快得多。官方答案：D。",
+          "handout": {
+            "core": "months → two or three days：用时变短 = much faster。",
+            "trap": "A、B 项比较的是舒适度，原文没有这样的对比。",
+            "vocab": [
+              "spaceship n. 宇宙飞船",
+              "too ... to ... 太……而不能……",
+              "however adv. 然而",
+              "comfortable adj. 舒适的"
+            ]
+          }
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is right for \"▲\" in Paragraph 3?",
+          "options": [
+            "A. No animals will live there.",
+            "B. They will get light from the sun.",
+            "C. They will give us food and air.",
+            "D. They will change the temperature there."
+          ],
+          "answer": "C",
+          "knowledgePoint": "推理判断 · 句子还原（上下文衔接）",
+          "analysis": "**① 读题**：句子还原题。问哪一项适合放在第 3 段的“▲”处 → 看▲前后的句子，找既能呼应前文、又能与后文 However 构成转折的一项。\n**② 定位**：▲前：“Second, people need food, water, and air to live. Because there is no soil on Mars, scientists should be able to make many plants on Mars.”（其次，人们需要食物、水和空气才能生存。由于火星上没有土壤，科学家应该能够在火星上培育出许多植物。）▲后：“However, can these plants give water to us? There is no answer now.”（然而，这些植物能为我们提供水吗？目前还没有答案。）\n**③ 推理**：第 1 步：本段开头列出生存需要的三样东西 food, water, and air；第 2 步：接着说要在火星上培育植物，▲处自然要说这些植物能满足哪些需要；第 3 步：后文用 However 转折，单独追问植物能不能提供 water，说明▲处讲的是另外两样 food 和 air → 选项 C They will give us food and air.（它们会为我们提供食物和空气。）代入后：植物能提供食物和空气，然而能否提供水还没有答案，前后衔接自然。\n**④ 排除**：A 项“那里不会有动物生活”——本段讲人的生存需要和植物，与动物无关；B 项“它们会从太阳获得光照”——没有回应 food, water, and air，也无法与 However, can these plants give water to us? 构成转折；D 项“它们会改变那里的温度”——文中没有提到温度，无中生有。\n**结论**：▲处应为“它们会为我们提供食物和空气”。官方答案：C。",
+          "handout": {
+            "core": "前文需求 food, water, and air + 后文 However 单问 water → ▲处说 food and air。",
+            "trap": "B 项光照是植物生长的条件，与“植物为人类提供什么”无关，也接不上 However。",
+            "vocab": [
+              "soil n. 土壤",
+              "plant n. 植物",
+              "be able to 能够",
+              "air n. 空气"
+            ]
+          }
+        },
+        {
+          "num": 38,
+          "stem": "What does the underlined word \"attracts\" possibly mean?",
+          "options": [
+            "A. Pulls.",
+            "B. Pushes.",
+            "C. Gives.",
+            "D. Misses."
+          ],
+          "answer": "A",
+          "knowledgePoint": "词义猜测 · 根据因果和解决办法推断词义",
+          "analysis": "**① 读题**：词义猜测题。问画线词 attracts 在文中的意思 → 根据上下文的因果关系推测词义，再与选项比对。\n**② 定位**：第 4 段：“Mars attracts us much less than the Earth does. It isn't a good thing for us because we could easily jump too high and fly slowly away into space. To stop this, humans on Mars have to wear special shoes to make themselves heavier.”（火星对我们的 attracts 比地球小得多。这对我们来说可不是好事，因为我们很容易跳得太高，然后慢慢飘进太空。为了防止这种情况，火星上的人必须穿上特制的鞋子，让自己变得更重。）\n**③ 推理**：线索 1（结果）：火星 attracts 我们比地球少 → 人容易跳得太高、飘进太空 → 说明火星把人“往下拉住”的力量小；线索 2（办法）：穿特制的鞋让自己更重，以免飘走 → 再次说明问题出在向下的拉力不够。由此推出 attracts 在这里指（引力）“吸住、往下拉”，与选项 A Pulls（拉）意思最接近。attract 的常用义是“吸引”，例如 attract visitors（吸引游客）。\n**④ 排除**：B 项 Pushes（推）——方向相反，推力小不会让人飘进太空；C 项 Gives（给）、D 项 Misses（想念；错过）——代入句中 Mars gives / misses us much less than the Earth does 意思不通，也与后文“跳得太高、飘走”的结果无关。\n**结论**：attracts 在文中相当于 pulls（拉、吸引）。官方答案：A。",
+          "handout": {
+            "core": "看结果（跳得太高、飘走）+ 办法（穿鞋变重）→ attract = pull。",
+            "trap": "B 项 Pushes 方向相反；C、D 项代入后句意不通。",
+            "vocab": [
+              "attract v. 吸引",
+              "pull v. 拉",
+              "push v. 推",
+              "heavy adj. 重的"
+            ]
+          }
+        },
+        {
+          "num": 39,
+          "stem": "Why does the writer say life on Mars will be better?",
+          "options": [
+            "A. Because the food will be more delicious there.",
+            "B. Because students will attend online schools there.",
+            "C. Because people will enjoy space travels.",
+            "D. Because all the computers will be connected to the Internet."
+          ],
+          "answer": "B",
+          "knowledgePoint": "细节理解 · 原因（because 引导的理由）",
+          "analysis": "**① 读题**：细节理解题。问作者为什么说火星上的生活会更好 → 找原文中 life on Mars will be better 及其后 because 引出的原因。\n**② 定位**：最后一段：“Last, life on Mars will be better because there will be no school. Every student will have a computer at home. It is connected to the Internet. They can study, do their homework, and do exercise in the online schools.”（最后，火星上的生活会更好，因为那里将没有学校。每个学生家里都会有一台电脑，电脑连着互联网。他们可以在网上学校里学习、做作业，还可以锻炼身体。）\n**③ 推理**：because there will be no school（没有实体学校）+ 后文解释 They can study ... in the online schools（在网上学校学习）→ 作者认为生活更好，是因为学生会在网上上学 = 选项 B Because students will attend online schools there.（attend 意为“上（学）；参加”。）\n**④ 排除**：A 项“那里的食物会更美味”——原文 Food will not be as delicious as it is today（食物不会像今天这样美味），与原文相反；C 项“人们会喜欢太空旅行”——原文 space travels will make many people feel bad（太空旅行会让许多人感到难受），也与原文相反，这两句都在 However 之后，讲的是火星生活不如地球的地方；D 项“所有的电脑都会连上互联网”——原文只说每个学生家里的电脑联网，all the computers 扩大了范围，而且联网只是网上上学的条件，不是作者给出的理由。\n**结论**：作者认为火星上的生活更好，是因为学生会在网上上学。官方答案：B。",
+          "handout": {
+            "core": "because there will be no school + online schools → 网上上学。",
+            "trap": "A、C 两项出自 However 之后的“不足”部分，与原文相反；D 项 all 扩大了范围。",
+            "vocab": [
+              "attend v. 上（学）；参加",
+              "online adj. 在线的；网上的",
+              "be connected to 与……相连",
+              "Internet n. 互联网"
+            ]
+          }
+        },
+        {
+          "num": 40,
+          "stem": "What is the best title for the passage?",
+          "options": [
+            "A. How Will People Travel to Mars?",
+            "B. What Will the Life Be Like on Mars?",
+            "C. When Will All People Live on Mars?",
+            "D. Where Will People Live in the Future?"
+          ],
+          "answer": "B",
+          "knowledgePoint": "主旨大意 · 最佳标题（首段中心句）",
+          "analysis": "**① 读题**：标题归纳题。最佳标题要概括全文的中心，不能只对应某一段。\n**② 定位**：第 1 段：“By the year 2100, we will live on Mars. Here is what life will be like.”（到 2100 年，我们将会住在火星上。下面就来看看那时的生活会是什么样子。）这是全文的中心句。\n**③ 推理**：全文用 First / Second / Third / Last 依次介绍火星生活的各个方面：交通（两三天就能到火星）→ 食物、水和空气 → 引力问题（要穿特制的鞋）→ 网上上学以及不如地球的地方。中心句 what life will be like 与选项 B What Will the Life Be Like on Mars?（火星上的生活会是什么样子？）一致。\n**④ 排除**：A 项“人们将怎样去火星”——只对应第 2 段，以偏概全；C 项“什么时候所有人都会住在火星上”——文章没有讨论“所有人”何时搬到火星，by the year 2100 只是背景时间；D 项“将来人们会住在哪里”——范围过大，文章不是在比较各种居住地，而是具体介绍火星上的生活。\n**结论**：最佳标题是“火星上的生活会是什么样子？”。官方答案：B。",
+          "handout": {
+            "core": "首段中心句 Here is what life will be like. = 标题 What Will the Life Be Like on Mars?",
+            "trap": "A 只对应第 2 段；D 范围过大。",
+            "vocab": [
+              "Mars n. 火星",
+              "what ... be like ……是什么样子",
+              "future n. 将来；未来",
+              "title n. 标题"
+            ]
+          }
+        }
+      ],
+      "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，选择最佳答案。",
+      "handout": {
+        "title": "D篇 科普想象类说明文 · 解题讲义",
+        "corePoints": [
+          "文章结构：第 1 段 总起句 Here is what life will be like. → First 交通 → Second 食物、水和空气 → Third 引力问题 → Last 没有实体学校、网上上学，以及 However 之后火星生活不如地球的地方。First / Second / Third / Last 是定位路标。",
+          "比较题（36 题）：现在 months（几个月）→ 2100 年 two or three days（两三天），用时变短 = 速度更快；“舒适度”原文没有与现在比较。",
+          "句子还原（37 题）：前文列出需求 food, water, and air，后文 However 单独追问植物能不能提供 water → ▲处说植物能提供另外两项 food and air。",
+          "词义猜测（38 题）：看结果（跳得太高、飘进太空）和解决办法（穿特制的鞋让自己更重）→ attract 在此指（引力）“吸住、往下拉”= pull。",
+          "原因题（39 题）抓 because 及后文解释；However 之后讲的是火星生活的不足，A、C 两项正是从这里反着出题。标题题（40 题）回到首段中心句。"
+        ],
+        "vocabulary": [
+          "Mars n. 火星",
+          "spaceship n. 宇宙飞船",
+          "too ... to ... 太……而不能……",
+          "large numbers of 大量的；许多",
+          "get to 到达",
+          "soil n. 土壤",
+          "plant n. 植物",
+          "be able to 能够",
+          "attract v. 吸引",
+          "Earth n. 地球",
+          "space n. 太空",
+          "heavy adj. 重的",
+          "be connected to 与……相连",
+          "online adj. 在线的；网上的",
+          "as ... as ... 和……一样"
+        ],
+        "tips": "说明文中 First、Second、Third、Last 是天然的定位标志，读题后先判断问的是哪一方面，再到对应段落找答案；遇到 However 要特别留意前后意思的转变，句子还原题和原因题的关键常常就在转折处。"
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "By the year 2100, we will live on Mars (火星).",
+          "zh": "到 2100 年，我们将会住在火星上。",
+          "words": [
+            {
+              "w": "by",
+              "pos": "prep.",
+              "zh": "到……时（为止）"
+            },
+            {
+              "w": "Mars",
+              "pos": "n.",
+              "zh": "火星"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here is what life will be like.",
+          "zh": "下面就来看看那时的生活会是什么样子。",
+          "words": [
+            {
+              "w": "what ... be like",
+              "pos": "phr.",
+              "zh": "……是什么样子"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "First, our spaceships are too slow to take large numbers of people to Mars—it takes months.",
+          "zh": "首先，我们现在的宇宙飞船速度太慢，没法把大批的人送上火星——飞一趟要花好几个月。",
+          "words": [
+            {
+              "w": "spaceship",
+              "pos": "n.",
+              "zh": "宇宙飞船"
+            },
+            {
+              "w": "too ... to ...",
+              "pos": "phr.",
+              "zh": "太……而不能……"
+            },
+            {
+              "w": "large numbers of",
+              "pos": "phr.",
+              "zh": "大量的；许多"
+            },
+            {
+              "w": "it takes + 时间",
+              "pos": "phr.",
+              "zh": "花费（多长时间）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "However, by 2100, spaceships can take us to get to Mars in two or three days!",
+          "zh": "然而，到 2100 年，宇宙飞船只用两三天就能把我们送到火星！",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而；不过"
+            },
+            {
+              "w": "get to",
+              "pos": "phr.",
+              "zh": "到达"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Second, people need food, water, and air to live.",
+          "zh": "其次，人们需要食物、水和空气才能生存。",
+          "words": [
+            {
+              "w": "air",
+              "pos": "n.",
+              "zh": "空气"
+            },
+            {
+              "w": "live",
+              "pos": "v.",
+              "zh": "生存；活着"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Because there is no soil (土壤) on Mars, scientists should be able to make many plants on Mars.",
+          "zh": "由于火星上没有土壤，科学家应该能够在火星上培育出许多植物。",
+          "words": [
+            {
+              "w": "soil",
+              "pos": "n.",
+              "zh": "土壤"
+            },
+            {
+              "w": "scientist",
+              "pos": "n.",
+              "zh": "科学家"
+            },
+            {
+              "w": "be able to",
+              "pos": "phr.",
+              "zh": "能够"
+            },
+            {
+              "w": "plant",
+              "pos": "n.",
+              "zh": "植物"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "▲ However, can these plants give water to us?",
+          "zh": "▲（此处应为 C 项：They will give us food and air. 它们会为我们提供食物和空气。）然而，这些植物能为我们提供水吗？",
+          "words": [
+            {
+              "w": "give sth. to sb.",
+              "pos": "phr.",
+              "zh": "把某物给某人；为某人提供某物"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "There is no answer now.",
+          "zh": "目前还没有答案。",
+          "words": [
+            {
+              "w": "answer",
+              "pos": "n.",
+              "zh": "答案"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Third, there is a problem for us to live on Mars.",
+          "zh": "第三，我们在火星上生活还存在一个问题。",
+          "words": [
+            {
+              "w": "problem",
+              "pos": "n.",
+              "zh": "问题；难题"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Mars <u>attracts</u> us much less than the Earth does.",
+          "zh": "火星对我们的吸引力（引力）比地球对我们的小得多。",
+          "words": [
+            {
+              "w": "attract",
+              "pos": "v.",
+              "zh": "吸引（此处指引力把物体往下拉）"
+            },
+            {
+              "w": "much less than",
+              "pos": "phr.",
+              "zh": "比……少得多"
+            },
+            {
+              "w": "Earth",
+              "pos": "n.",
+              "zh": "地球"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It isn't a good thing for us because we could easily jump too high and fly slowly away into space.",
+          "zh": "这对我们来说可不是好事，因为我们很容易跳得太高，然后慢慢飘进太空。",
+          "words": [
+            {
+              "w": "easily",
+              "pos": "adv.",
+              "zh": "容易地；轻易地"
+            },
+            {
+              "w": "jump",
+              "pos": "v.",
+              "zh": "跳"
+            },
+            {
+              "w": "fly away",
+              "pos": "phr.",
+              "zh": "飞走"
+            },
+            {
+              "w": "space",
+              "pos": "n.",
+              "zh": "太空"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "To stop this, humans on Mars have to wear special shoes to make themselves heavier.",
+          "zh": "为了防止这种情况发生，火星上的人必须穿上特制的鞋子，让自己变得更重。",
+          "words": [
+            {
+              "w": "stop",
+              "pos": "v.",
+              "zh": "阻止；防止"
+            },
+            {
+              "w": "human",
+              "pos": "n.",
+              "zh": "人；人类"
+            },
+            {
+              "w": "wear",
+              "pos": "v.",
+              "zh": "穿；戴"
+            },
+            {
+              "w": "heavy",
+              "pos": "adj.",
+              "zh": "重的（heavier 为比较级）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Last, life on Mars will be better because there will be no school.",
+          "zh": "最后，火星上的生活会更好，因为那里将没有学校。",
+          "words": [
+            {
+              "w": "last",
+              "pos": "adv.",
+              "zh": "最后"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Every student will have a computer at home.",
+          "zh": "每个学生家里都会有一台电脑。",
+          "words": [
+            {
+              "w": "computer",
+              "pos": "n.",
+              "zh": "电脑；计算机"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It is connected to the Internet.",
+          "zh": "电脑连着互联网。",
+          "words": [
+            {
+              "w": "be connected to",
+              "pos": "phr.",
+              "zh": "与……相连；连接到"
+            },
+            {
+              "w": "Internet",
+              "pos": "n.",
+              "zh": "互联网"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They can study, do their homework, and do exercise in the online schools.",
+          "zh": "他们可以在网上学校里学习、做作业，还可以锻炼身体。",
+          "words": [
+            {
+              "w": "do exercise",
+              "pos": "phr.",
+              "zh": "锻炼；做运动"
+            },
+            {
+              "w": "online",
+              "pos": "adj.",
+              "zh": "在线的；网上的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "However, life on Mars may not be better than that on the Earth today.",
+          "zh": "不过，火星上的生活也许并不比今天地球上的生活好。",
+          "words": [
+            {
+              "w": "may",
+              "pos": "v.",
+              "zh": "也许；可能"
+            },
+            {
+              "w": "that",
+              "pos": "pron.",
+              "zh": "（代替前面提到的 life）……的那个"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Food will not be as delicious as it is today.",
+          "zh": "食物不会像今天这样美味。",
+          "words": [
+            {
+              "w": "as ... as ...",
+              "pos": "phr.",
+              "zh": "和……一样"
+            },
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "美味的；可口的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Also, space travels will make many people feel bad.",
+          "zh": "此外，太空旅行会让许多人感到难受。",
+          "words": [
+            {
+              "w": "travel",
+              "pos": "n.",
+              "zh": "旅行"
+            },
+            {
+              "w": "make sb. do sth.",
+              "pos": "phr.",
+              "zh": "让某人做某事"
+            },
+            {
+              "w": "feel bad",
+              "pos": "phr.",
+              "zh": "感到难受；感觉不舒服"
             }
           ]
         }
@@ -2699,9 +4220,9 @@ window.JINAN_PAPERS.push({
         },
         {
           "num": 79,
-          "stem": "【图片情景：母子二人一起往墙上挂相框】\nA: ________________________?\nB: Sure!",
+          "stem": "【图片情景：一个大人和一个孩子一起往墙上挂相框】\nA: ________________________?\nB: Sure!",
           "answer": "Can you help me put the photo on the wall?",
-          "analysis": "**① 情境**：图中母子二人正一起往墙上挂相框。B 答：“Sure!”（当然可以！）——这是对请求的肯定答复，所以问句是请对方帮忙。\n**② 句型**：礼貌地请求帮助用 Can / Could you help me (to) do sth.?，help 后的动词用原形；“把照片挂到墙上”可以说 put the photo on the wall 或 hang (up) the photo。\n**③ 参考表达**：Can you help me put the photo on the wall? / Could you help me hang the photo on the wall? / Can you help me hang up the picture?\n官方参考答案：Can you help me put the photo on the wall? / Could you help me put the photo on the wall? / Can you help me hang up the photo?",
+          "analysis": "**① 情境**：图中一个大人和一个孩子正一起往墙上挂一幅相框（照片）。B 答：“Sure!”（当然可以！）——这是对请求的肯定答复，所以问句是请对方帮忙。\n**② 句型**：礼貌地请求帮助用 Can / Could you help me (to) do sth.?，help 后的动词用原形；“把照片挂到墙上”可以说 put the photo on the wall 或 hang (up) the photo。\n**③ 参考表达**：Can you help me put the photo on the wall? / Could you help me hang the photo on the wall? / Can you help me hang up the picture?\n官方参考答案：Can you help me put the photo on the wall? / Could you help me put the photo on the wall? / Can you help me hang up the photo?",
           "knowledgePoint": "情境运用 · 请求帮助（Can you help me ...?）",
           "handout": {
             "core": "答语 Sure! → 请求句 Can / Could you help me do sth.?",
