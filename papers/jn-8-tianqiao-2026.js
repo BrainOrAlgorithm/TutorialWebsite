@@ -1,57 +1,399 @@
+// 2026年济南市天桥区八年级（上）期末英语真题卷（2025-2026学年） —— 全卷官方答案 + 逐步推理精析 + 逐句对照翻译 + 大题名师讲义
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
-  id: "jn-8-en-tianqiao-2026",
-  title: "2026年济南市天桥区八年级（上）期末英语真题卷（2025-2026学年）",
-  shortTitle: "2026天桥区八年级（上）期末英语真题",
-  stage: "zhongkao",
-  stageLabel: "初中 · 济南中考",
-  grade: "八年级",
-  term: "上册期末",
-  subject: "英语",
-  year: "2026",
-  schoolYear: "2025-2026学年",
-  district: "天桥区",
-  sourceOrg: "济南市天桥区教研室",
-  examDate: "2026年1月",
-  examType: "八年级上册期末真题",
-  totalScore: 120,
-  examTime: "笔试 90 分钟（含听力全卷150分）",
-  tags: ["2026期末", "天桥区", "八年级", "含专属讲义", "可下载Word"],
-  summary: "围绕2025-2026学年济南市天桥区八年级上学期期末英语核心命题整理（生活技能调查阅读、冬季七选五、小组合作补全对话、人物成长完形、包饺子阅读填空、情境运用76-80及年度热词“韧”作文《Hello, 2026!》），支持在线刷题判分、逐题讲义学习与Word下载。",
-  sections: [
+  "id": "jn-8-en-tianqiao-2026",
+  "title": "2026年济南市天桥区八年级（上）期末英语真题卷（2025-2026学年）",
+  "shortTitle": "2026天桥区八年级（上）期末英语真题",
+  "stage": "zhongkao",
+  "stageLabel": "初中 · 济南中考",
+  "grade": "八年级",
+  "term": "上册期末",
+  "subject": "英语",
+  "year": "2026",
+  "schoolYear": "2025-2026学年",
+  "district": "天桥区",
+  "sourceOrg": "济南市天桥区教研室",
+  "examDate": "2026年1月",
+  "examType": "八年级上册期末真题",
+  "totalScore": 120,
+  "examTime": "笔试 90 分钟（含听力全卷150分）",
+  "tags": [
+    "2026期末",
+    "天桥区",
+    "八年级",
+    "含专属讲义",
+    "可下载Word"
+  ],
+  "summary": "2026年济南市天桥区八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 1 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 45 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
+  "sections": [
     {
-      id: "sec-reading-a",
-      title: "一、阅读理解 A篇 · 青年生活技能调查图表（共5小题，满分10分）",
-      type: "mcq",
-      passage: "【Survey Report: Everyday Life Skills Among 1,000 Young People】\nQ1: Is it necessary for young people to learn everyday life skills?\n• Yes, some of them are useful. We should make ourselves better. — 92.9%\n• No, the young don't need them. — 7.1%\n\nQ2: What life skills do you want to learn most?\n• Cooking: 45.20%\n• Cleaning: 40.80%\n• First aid (急救): 33.90%\n• Shopping for food: 31.80%\n• Tidying and organizing: 7.10%\n\nQ3: Why do you spend time learning life skills?\n• Han Lin: We live and learn. It's fun to learn something new.\n• Lin Ya: I don't want to ask my parents for help all the time in my life.\n• Su Yue: Learning something new is exciting. It is also a good way to relax.",
-      questions: [
-        { num: 21, stem: "What is the survey about?", options: ["A. Learning life skills.", "B. Using the Internet.", "C. Ways to relax.", "D. Food to cook."], answer: "A", analysis: "细节理解题。调查围绕“do young people still need to spend time learning some everyday life skills?”展开，主题是学习生活技能。故选 A。", keyPoint: "图表阅读先看首句和三个 Q 标题。" },
-        { num: 22, stem: "How many young people think it is necessary to learn life skills?", options: ["A. About 71.", "B. About 452.", "C. About 929.", "D. About 2000."], answer: "C", analysis: "数据计算题。总受访人数为 1,000 人，认为有必要的占 92.9%，1000 × 92.9% = 929 人。故选 C。", keyPoint: "百分比换算人数：总数 × 百分比。" },
-        { num: 23, stem: "Which life skill do young people want to learn most according to the survey?", options: ["A. First aid.", "B. Shopping for food.", "C. Cooking.", "D. Tidying and organizing."], answer: "C", analysis: "条形图数据显示 cooking 占 45.20%，比例最高。故选 C。", keyPoint: "极值定位：most 找最高百分比。" },
-        { num: 24, stem: "Why does Lin Ya want to learn life skills?", options: ["A. To find a good way to stay healthy.", "B. To stop always depending on parents.", "C. To have fun learning something new.", "D. To help others to live and learn better."], answer: "B", analysis: "由 Lin Ya 的话“I don't want to ask my parents for help all the time”可知她不想一直依赖父母。故选 B。", keyPoint: "同义替换：ask parents for help all the time = always depending on parents。" },
-        { num: 25, stem: "Where is the text probably taken from?", options: ["A. A guidebook.", "B. A storybook.", "C. A science fiction.", "D. A life magazine."], answer: "D", analysis: "推理判断题。关于年轻人生活技能的调查报告最常见于生活类杂志（A life magazine）。故选 D。", keyPoint: "文体出处：生活调查报告 → life magazine。" }
+      "id": "sec-reading-a",
+      "title": "一、阅读理解 A篇",
+      "type": "mcq",
+      "passage": "【Survey Report: Everyday Life Skills Among 1,000 Young People】\nQ1: Is it necessary for young people to learn everyday life skills?\n• Yes, some of them are useful. We should make ourselves better. — 92.9%\n• No, the young don't need them. — 7.1%\n\nQ2: What life skills do you want to learn most?\n• Cooking: 45.20%\n• Cleaning: 40.80%\n• First aid (急救): 33.90%\n• Shopping for food: 31.80%\n• Tidying and organizing: 7.10%\n\nQ3: Why do you spend time learning life skills?\n• Han Lin: We live and learn. It's fun to learn something new.\n• Lin Ya: I don't want to ask my parents for help all the time in my life.\n• Su Yue: Learning something new is exciting. It is also a good way to relax.",
+      "questions": [
+        {
+          "num": 21,
+          "stem": "What is the survey about?",
+          "options": [
+            "A. Learning life skills.",
+            "B. Using the Internet.",
+            "C. Ways to relax.",
+            "D. Food to cook."
+          ],
+          "answer": "A",
+          "analysis": "**① 读题**：主旨（话题）题。题干问“这项调查是关于什么的”→ 看调查报告的标题，以及三个调查问题（Q1–Q3）共同围绕的话题。\n**② 定位**：标题“Survey Report: Everyday Life Skills Among 1,000 Young People”（调查报告：1000 名年轻人的日常生活技能情况）；Q1“Is it necessary for young people to learn everyday life skills?”（年轻人有必要学习日常生活技能吗？）；Q2“What life skills do you want to learn most?”（你最想学哪些生活技能？）；Q3“Why do you spend time learning life skills?”（你为什么花时间学习生活技能？）\n**③ 推理**：三个问题分别问“有没有必要学”“最想学什么”“为什么学”，共同的关键词是 learn (everyday) life skills → 整份调查的话题就是“学习生活技能”= 选项 A Learning life skills。\n**④ 排除**：B 项 Using the Internet（使用互联网）——全文没有提到网络，无中生有。C 项 Ways to relax（放松的方式）——只来自 Su Yue 的一句“It is also a good way to relax”，是学习生活技能的理由之一，以偏概全。D 项 Food to cook（要做的食物）——Q2 中的 Cooking 只是五项生活技能之一，文中也没谈做什么菜，以偏概全。\n**结论**：调查围绕年轻人“学习生活技能”展开。官方答案：A。",
+          "knowledgePoint": "主旨理解 · 调查报告的话题",
+          "handout": {
+            "core": "话题题看标题 + 各个问题的共同关键词（learn life skills）。",
+            "trap": "C、D 两项只是文中的一个细节（Su Yue 的理由、Q2 的一项技能），以偏概全。",
+            "vocab": [
+              "survey n. 调查",
+              "life skill 生活技能",
+              "everyday adj. 日常的"
+            ]
+          }
+        },
+        {
+          "num": 22,
+          "stem": "How many young people think it is necessary to learn life skills?",
+          "options": [
+            "A. About 71.",
+            "B. About 452.",
+            "C. About 929.",
+            "D. About 2000."
+          ],
+          "answer": "C",
+          "analysis": "**① 读题**：数据计算题。问“有多少年轻人认为学习生活技能是必要的”→ 需要两个数据：调查总人数 + 认为有必要（回答 Yes）的百分比。\n**② 定位**：标题“Survey Report: Everyday Life Skills Among 1,000 Young People”说明共调查了 1000 名年轻人；Q1“Is it necessary for young people to learn everyday life skills?”下，回答“Yes, some of them are useful. We should make ourselves better.”的占 92.9%。\n**③ 推理**：认为有必要 = 对 Q1 回答 Yes 的人；人数 = 总人数 × 百分比 = 1000 × 92.9% = 929 → 选项 C About 929。\n**④ 排除**：A 项 About 71——是 1000 × 7.1% 的结果，7.1% 是回答“No, the young don't need them.”（认为不需要）的比例，正好相反。B 项 About 452——是 Q2 中 Cooking 的 45.20% 换算出的人数，张冠李戴。D 项 About 2000——超过了调查总人数 1000，不可能。\n**结论**：认为有必要学习生活技能的约有 929 人。官方答案：C。",
+          "knowledgePoint": "数据计算 · 百分比换算人数",
+          "handout": {
+            "core": "人数 = 总人数（1,000）× 对应百分比（92.9%）。",
+            "trap": "A 项 71 来自 7.1%（回答 No 的比例），看错组别就会选错。",
+            "vocab": [
+              "necessary adj. 必要的",
+              "useful adj. 有用的",
+              "the young 年轻人"
+            ]
+          }
+        },
+        {
+          "num": 23,
+          "stem": "Which life skill do young people want to learn most according to the survey?",
+          "options": [
+            "A. First aid.",
+            "B. Shopping for food.",
+            "C. Cooking.",
+            "D. Tidying and organizing."
+          ],
+          "answer": "C",
+          "analysis": "**① 读题**：细节理解题。关键词 most（最想学）→ 在 Q2 的五个百分比中找出数值最大的一项。\n**② 定位**：Q2“What life skills do you want to learn most?”（你最想学习哪些生活技能？）下列出：Cooking 45.20%、Cleaning 40.80%、First aid 33.90%、Shopping for food 31.80%、Tidying and organizing 7.10%。\n**③ 推理**：比较大小：45.20% > 40.80% > 33.90% > 31.80% > 7.10%，比例最高的是 Cooking（烹饪）→ 年轻人最想学的是烹饪 = 选项 C Cooking。\n**④ 排除**：A 项 First aid（急救）占 33.90%，排第三；B 项 Shopping for food（采购食物）占 31.80%，排第四；D 项 Tidying and organizing（整理收纳）只占 7.10%，是最低的一项，把 most 看成 least 才会误选。\n**结论**：最想学的生活技能是烹饪。官方答案：C。",
+          "knowledgePoint": "细节理解 · 数据比较（最大值）",
+          "handout": {
+            "core": "most → 找最大值：Cooking 45.20%。",
+            "trap": "D 项是最小值 7.10%，审题时要看清是 most 还是 least。",
+            "vocab": [
+              "cooking n. 烹饪",
+              "first aid 急救",
+              "tidy v. 整理",
+              "organize v. 整理；组织"
+            ]
+          }
+        },
+        {
+          "num": 24,
+          "stem": "Why does Lin Ya want to learn life skills?",
+          "options": [
+            "A. To find a good way to stay healthy.",
+            "B. To stop always depending on parents.",
+            "C. To have fun learning something new.",
+            "D. To help others to live and learn better."
+          ],
+          "answer": "B",
+          "analysis": "**① 读题**：细节理解（原因）题。人名 Lin Ya 是定位词 → 到 Q3“Why do you spend time learning life skills?”下面找 Lin Ya 说的话。\n**② 定位**：Q3 中 Lin Ya 说：“I don't want to ask my parents for help all the time in my life.”（我不想在生活中总是向父母求助。）\n**③ 推理**：同义转述：原文 don't want to ... all the time（不想一直……）= 选项 stop always ...（不再总是……）；原文 ask my parents for help（向父母求助）= 选项 depending on parents（依赖父母）。所以 Lin Ya 学习生活技能是为了不再总是依赖父母 = 选项 B To stop always depending on parents。\n**④ 排除**：A 项 To find a good way to stay healthy（找到保持健康的好方法）——三位受访者都没有提到健康，无中生有。C 项 To have fun learning something new——这是 Han Lin 说的“It's fun to learn something new”，张冠李戴。D 项 To help others to live and learn better——Han Lin 的“We live and learn”意为“活到老，学到老”，并没有说要帮助别人，既曲解原文，又张冠李戴。\n**结论**：Lin Ya 学生活技能是为了不再总依赖父母。官方答案：B。",
+          "knowledgePoint": "细节理解 · 人物观点（同义转述）",
+          "handout": {
+            "core": "ask my parents for help all the time = always depending on parents。",
+            "trap": "C 项是 Han Lin 的观点，人名对应错了。",
+            "vocab": [
+              "ask sb for help 向某人求助",
+              "all the time 一直；总是",
+              "depend on 依靠；依赖"
+            ]
+          }
+        },
+        {
+          "num": 25,
+          "stem": "Where is the text probably taken from?",
+          "options": [
+            "A. A guidebook.",
+            "B. A storybook.",
+            "C. A science fiction.",
+            "D. A life magazine."
+          ],
+          "answer": "D",
+          "analysis": "**① 读题**：推理判断（出处）题。问这篇文字最可能选自哪里 → 根据文本的形式和内容来推断。\n**② 定位**：标题“Survey Report: Everyday Life Skills Among 1,000 Young People”（调查报告：1000 名年轻人的日常生活技能情况）；正文是三个调查问题、各选项的百分比以及三位受访者的回答。\n**③ 推理**：形式：一份调查报告（Survey Report），有数据、有受访者原话；内容：年轻人日常生活中的烹饪、打扫、急救、购物、整理等技能 → 这种贴近日常生活的调查结果，最适合刊登在生活类杂志上 = 选项 D A life magazine。\n**④ 排除**：A 项 A guidebook（指南手册）——指南类读物重在教人“怎么做”，本文只报告调查结果，没有教具体做法。B 项 A storybook（故事书）——本文没有故事情节。C 项 A science fiction（科幻小说）——科幻作品讲虚构的未来科技故事，而本文是一份调查数据报告，与之不符。\n**结论**：本文最可能选自一本生活类杂志。官方答案：D。",
+          "knowledgePoint": "推理判断 · 文章出处",
+          "handout": {
+            "core": "出处题 = 文本形式（调查报告）+ 内容（日常生活）→ 生活杂志。",
+            "trap": "调查报告不是“教你怎么做”的指南，不要误选 guidebook。",
+            "vocab": [
+              "magazine n. 杂志",
+              "guidebook n. 指南；旅行指南",
+              "science fiction 科幻小说"
+            ]
+          }
+        }
       ],
-      handout: {
-        title: "阅读A篇专属讲义 · 图表数据计算与同义替换",
-        corePoints: [
-          "八年级上册高频短语：depend on（依赖）、ask sb. for help（向某人求助）、spend time (in) doing sth.（花时间做某事）。",
-          "图表题核心技能：把百分比乘以样本总数（1,000 × 92.9% = 929），注意不要误选 71（那是 7.1% 的反向数据！）。"
+      "handout": {
+        "title": "阅读A篇 · 调查报告类图表阅读讲义",
+        "corePoints": [
+          "调查报告的结构：标题（调查话题与人数）→ 若干调查问题（Q1–Q3）→ 百分比数据或受访者原话。先读标题和每个问题，做题时按题目回到对应的问题下面找答案。",
+          "数据计算题：人数 = 总人数 × 百分比（1,000 × 92.9% = 929）。先弄清问的是哪一组人（认为有必要 = 回答 Yes 的人），再找对应的百分比。",
+          "比较题看清 most / least：最想学的是数值最大的一项（Cooking 45.20%），不要看成最小值 7.10%。",
+          "人物观点题先用人名定位，再做同义转述：ask my parents for help all the time = always depending on parents；警惕把别人的话安到这个人身上（张冠李戴）。",
+          "出处题：看文本形式（调查报告 + 数据）和内容（年轻人的日常生活）→ 生活类杂志。"
         ],
-        vocabulary: [
-          "necessary adj. 必要的",
-          "survey n. 调查",
+        "vocabulary": [
+          "survey 调查",
+          "report 报告",
+          "everyday 日常的",
+          "life skill 生活技能",
+          "necessary 必要的",
           "first aid 急救",
-          "depend on 依赖，依靠"
+          "tidy 整理",
+          "organize 整理；组织",
+          "spend time (in) doing sth 花时间做某事",
+          "ask sb for help 向某人求助",
+          "all the time 一直；总是",
+          "depend on 依靠；依赖",
+          "relax 放松",
+          "magazine 杂志"
         ],
-        tips: "问“哪项最想学（most）”直接找条形图最长的一条；问“原因”锁定对应人名（Lin Ya）的引语并做同义转述匹配。"
-      }
+        "tips": "图表题的错误选项常常是“别的数据”：71 来自 7.1%（回答 No 的比例），452 来自 Cooking 的 45.20%。算完后回原文核对：这个数据属于哪个问题、哪一组人。"
+      },
+      "subtitle": "共5小题，每小题2分，满分10分。阅读下面的调查报告，从每题所给的四个选项中选出最佳选项。",
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "【Survey Report: Everyday Life Skills Among 1,000 Young People】",
+          "zh": "【调查报告：1000 名年轻人的日常生活技能情况】",
+          "words": [
+            {
+              "w": "survey",
+              "pos": "n.",
+              "zh": "调查"
+            },
+            {
+              "w": "report",
+              "pos": "n.",
+              "zh": "报告"
+            },
+            {
+              "w": "everyday",
+              "pos": "adj.",
+              "zh": "日常的"
+            },
+            {
+              "w": "skill",
+              "pos": "n.",
+              "zh": "技能"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Q1: Is it necessary for young people to learn everyday life skills?",
+          "zh": "问题 1：年轻人有必要学习日常生活技能吗？",
+          "words": [
+            {
+              "w": "necessary",
+              "pos": "adj.",
+              "zh": "必要的"
+            },
+            {
+              "w": "life skill",
+              "pos": "phr.",
+              "zh": "生活技能"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "• Yes, some of them are useful. We should make ourselves better. — 92.9%",
+          "zh": "• 是的，其中一些很有用。我们应该让自己变得更好。——92.9%",
+          "words": [
+            {
+              "w": "useful",
+              "pos": "adj.",
+              "zh": "有用的"
+            },
+            {
+              "w": "make oneself better",
+              "pos": "phr.",
+              "zh": "让自己变得更好"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "• No, the young don't need them. — 7.1%",
+          "zh": "• 不，年轻人不需要这些技能。——7.1%",
+          "words": [
+            {
+              "w": "the young",
+              "pos": "phr.",
+              "zh": "年轻人（the + 形容词，表示一类人）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Q2: What life skills do you want to learn most?",
+          "zh": "问题 2：你最想学习哪些生活技能？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "• Cooking: 45.20%",
+          "zh": "• 烹饪：45.20%",
+          "words": [
+            {
+              "w": "cooking",
+              "pos": "n.",
+              "zh": "烹饪；做饭"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "• Cleaning: 40.80%",
+          "zh": "• 打扫卫生：40.80%",
+          "words": [
+            {
+              "w": "cleaning",
+              "pos": "n.",
+              "zh": "打扫；清洁"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "• First aid (急救): 33.90%",
+          "zh": "• 急救：33.90%",
+          "words": [
+            {
+              "w": "first aid",
+              "pos": "phr.",
+              "zh": "急救"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "• Shopping for food: 31.80%",
+          "zh": "• 采购食物：31.80%",
+          "words": [
+            {
+              "w": "shop for",
+              "pos": "phr.",
+              "zh": "购买；选购"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "• Tidying and organizing: 7.10%",
+          "zh": "• 整理收纳：7.10%",
+          "words": [
+            {
+              "w": "tidy",
+              "pos": "v.",
+              "zh": "整理；收拾"
+            },
+            {
+              "w": "organize",
+              "pos": "v.",
+              "zh": "整理；组织"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Q3: Why do you spend time learning life skills?",
+          "zh": "问题 3：你为什么花时间学习生活技能？",
+          "words": [
+            {
+              "w": "spend time (in) doing sth",
+              "pos": "phr.",
+              "zh": "花时间做某事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "• Han Lin: We live and learn. It's fun to learn something new.",
+          "zh": "• Han Lin：活到老，学到老。学习新东西很有趣。",
+          "words": [
+            {
+              "w": "live and learn",
+              "pos": "phr.",
+              "zh": "活到老，学到老"
+            },
+            {
+              "w": "fun",
+              "pos": "adj.",
+              "zh": "有趣的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "• Lin Ya: I don't want to ask my parents for help all the time in my life.",
+          "zh": "• Lin Ya：我不想在生活中总是向父母求助。",
+          "words": [
+            {
+              "w": "ask sb for help",
+              "pos": "phr.",
+              "zh": "向某人求助"
+            },
+            {
+              "w": "all the time",
+              "pos": "phr.",
+              "zh": "一直；总是"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "• Su Yue: Learning something new is exciting. It is also a good way to relax.",
+          "zh": "• Su Yue：学习新东西令人兴奋。这也是一种很好的放松方式。",
+          "words": [
+            {
+              "w": "exciting",
+              "pos": "adj.",
+              "zh": "令人兴奋的"
+            },
+            {
+              "w": "a good way to do sth",
+              "pos": "phr.",
+              "zh": "做某事的好方法"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
+          ]
+        }
+      ]
     },
     {
-      id: "sec-gap75",
-      title: "二、阅读七选五 · 我最爱的季节：冬天（共5小题，每小题2分，满分10分）",
-      type: "gap75",
-      passage: "There are four seasons in a year, and each has its own characteristics. When it comes to favourite seasons, people may have different choices. ___41___\n\nAlthough many people think winter is a freezing (极冷的) season, I love it all the same. I think it is a beautiful season, especially when it snows. Soft snowflakes fall slowly from the sky. ___42___ During winter, there are not only snowflakes, but also beautiful plum blossoms (梅花). They give me a strong feeling. I can learn from them and never be afraid of difficulties.\n\n___43___ When the Spring Festival comes, my parents and I will go back to our hometown. We will do many things to prepare for it. We often put up couplets on the door to wish for good luck in the new year. On Chinese New Year's Eve, my family get together to have a big dinner. ___44___\n\nThe Spring Festival is not only a time for people to relax, but also an important part of Chinese culture.\n\nI think that winter has beautiful scenery and it is different from other seasons. ___45___ It brings me so much joy and warmth, and I really hope more and more people will fall in love with winter.",
-      optionBank: [
+      "id": "sec-gap75",
+      "title": "二、阅读七选五",
+      "type": "gap75",
+      "passage": "There are four seasons in a year, and each has its own characteristics. When it comes to favourite seasons, people may have different choices. ___41___\n\nAlthough many people think winter is a freezing (极冷的) season, I love it all the same. I think it is a beautiful season, especially when it snows. Soft snowflakes fall slowly from the sky. ___42___ During winter, there are not only snowflakes, but also beautiful plum blossoms (梅花). They give me a strong feeling. I can learn from them and never be afraid of difficulties.\n\n___43___ When the Spring Festival comes, my parents and I will go back to our hometown. We will do many things to prepare for it. We often put up couplets on the door to wish for good luck in the new year. On Chinese New Year's Eve, my family get together to have a big dinner. ___44___\n\nThe Spring Festival is not only a time for people to relax, but also an important part of Chinese culture.\n\nI think that winter has beautiful scenery and it is different from other seasons. ___45___ It brings me so much joy and warmth, and I really hope more and more people will fall in love with winter.",
+      "optionBank": [
         "A. It is the most beautiful season.",
         "B. People enjoy delicious mooncakes.",
         "C. As for me, my favourite season is winter.",
@@ -60,180 +402,2679 @@ window.JINAN_PAPERS.push({
         "F. Winter is also a time for Chinese people to get together.",
         "G. Everything turns white and the snowflakes shine in the sun."
       ],
-      questions: [
-        { num: 41, stem: "第 41 空", options: ["A", "B", "C", "D", "E", "F", "G"], answer: "C", analysis: "前句讲不同人对最爱季节有不同选择，下段即展开写喜欢冬天，C 项“至于我，我最喜欢的季节是冬天”完美过渡。故选 C。", keyPoint: "过渡词：As for me（至于我）。" },
-        { num: 42, stem: "第 42 空", options: ["A", "B", "C", "D", "E", "F", "G"], answer: "G", analysis: "前句写柔软的雪花缓缓飘落，G 项“万物变白，雪花在阳光下闪耀”自然承接雪景描写并复现 snowflakes。故选 G。", keyPoint: "词汇复现：snowflakes ↔ snowflakes。" },
-        { num: 43, stem: "第 43 空", options: ["A", "B", "C", "D", "E", "F", "G"], answer: "F", analysis: "本段围绕春节回乡、一家团圆展开，F 项“冬天也是中国人团聚的时节”作段落主旨句。故选 F。", keyPoint: "段落主题句：Spring Festival / get together。" },
-        { num: 44, stem: "第 44 空", options: ["A", "B", "C", "D", "E", "F", "G"], answer: "E", analysis: "前句写除夕夜一家人吃丰盛的年夜饭，E 项“饺子是这个特殊夜晚的传统美食”呼应 New Year's Eve（this special night）。故选 E。", keyPoint: "指代照应：On Chinese New Year's Eve ↔ this special night。" },
-        { num: 45, stem: "第 45 空", options: ["A", "B", "C", "D", "E", "F", "G"], answer: "A", analysis: "末段赞美冬日美景与独特魅力，A 项“它是最美的季节”与前后文赞美语境一致。故选 A。", keyPoint: "首尾赞美呼应。" }
+      "questions": [
+        {
+          "num": 41,
+          "stem": "请选择填入第 41 空的最佳句子：",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "answer": "C",
+          "analysis": "**① 空格位置**：第 1 段段尾。第 1 段是全文的引入，空格要承接“人们最喜欢的季节各不相同”，并引出作者在下文要写的季节，起过渡作用。\n**② 线索**：空前：“When it comes to favourite seasons, people may have different choices.”（说到最喜欢的季节，人们可能会有不同的选择。）空后（第 2 段首句）：“Although many people think winter is a freezing season, I love it all the same.”（虽然很多人认为冬天极其寒冷，但我仍然喜爱它。）——下文从“我”的角度写冬天。\n**③ 代入验证**：C 项“As for me, my favourite season is winter.”（至于我，我最喜欢的季节是冬天。）连读：说到最喜欢的季节，人们可能会有不同的选择。至于我，我最喜欢的季节是冬天。——As for me 从“人们”过渡到“我”，favourite season 与前句 favourite seasons 复现，winter 又引出第 2 段，衔接自然。\n**④ 排除**：A 项“It is the most beautiful season.”中的 It 在这里找不到指代对象（前文还没有说到具体哪个季节）。B 项（吃月饼，属于中秋节）、D 项（放风筝，多在春天）与全文写冬天的主题无关。\n**结论**：空格由“人们”过渡到“我最爱冬天”。官方答案：C。",
+          "knowledgePoint": "七选五 · 段尾句（过渡并引出下文）",
+          "handout": {
+            "core": "As for me 由“别人”过渡到“我”；favourite season 原词复现。",
+            "trap": "A 项的 It 在段首找不到指代对象。",
+            "vocab": [
+              "when it comes to 说到……",
+              "as for 至于",
+              "favourite adj. 最喜欢的"
+            ]
+          }
+        },
+        {
+          "num": 42,
+          "stem": "请选择填入第 42 空的最佳句子：",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "answer": "G",
+          "analysis": "**① 空格位置**：第 2 段段中，紧跟在描写下雪景色的句子之后，作用是继续描写雪景。\n**② 线索**：空前：“I think it is a beautiful season, especially when it snows. Soft snowflakes fall slowly from the sky.”（我觉得冬天很美，尤其是下雪的时候。柔软的雪花从天空中缓缓飘落。）空后：“During winter, there are not only snowflakes, but also beautiful plum blossoms.”（冬天里不仅有雪花，还有美丽的梅花。）——空格前后都围绕 snowflakes（雪花）。\n**③ 代入验证**：G 项“Everything turns white and the snowflakes shine in the sun.”（万物都变成了白色，雪花在阳光下闪闪发光。）雪花飘落 → 大地变白、雪花闪耀，描写顺序自然；the snowflakes 与前后句的 snowflakes 原词复现。\n**④ 排除**：A 项“It is the most beautiful season.”也在赞美冬天，但放在这里会打断对雪景的具体描写，它更适合放在末段作总结（见第 45 题）。F 项讲中国人团聚，与雪景无关。\n**结论**：空格继续描写雪景。官方答案：G。",
+          "knowledgePoint": "七选五 · 段中句（承接描写，原词复现）",
+          "handout": {
+            "core": "前后句都写 snowflakes → 选同样描写雪景的 G。",
+            "trap": "A 项是概括性的评价，放在描写中间会打断雪景描写。",
+            "vocab": [
+              "snowflake n. 雪花",
+              "shine v. 闪耀",
+              "turn white 变白"
+            ]
+          }
+        },
+        {
+          "num": 43,
+          "stem": "请选择填入第 43 空的最佳句子：",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "answer": "F",
+          "analysis": "**① 空格位置**：第 3 段段首，是本段的主旨句，要能概括下文内容。\n**② 线索**：空后：“When the Spring Festival comes, my parents and I will go back to our hometown.”（春节到来时，我和父母会回到老家。）“We often put up couplets on the door ...”（我们常在门上贴春联……）“On Chinese New Year's Eve, my family get together to have a big dinner.”（除夕夜，我们一家人聚在一起吃年夜饭。）——本段写的是春节回乡、全家团聚。\n**③ 代入验证**：F 项“Winter is also a time for Chinese people to get together.”（冬天也是中国人团聚的时节。）also 表示在上一段“冬天景色美”之外，再补充冬天的另一面；get together 与本段的 my family get together 原词复现。连读：冬天也是中国人团聚的时节。春节到来时，我和父母会回到老家……\n**④ 排除**：E 项也和春节有关，但其中的 this special night（这个特殊的夜晚）在段首找不到可以指代的“夜晚”。B 项（吃月饼，中秋节）、D 项（放风筝）都不是冬天团聚的内容，不能概括本段。\n**结论**：空格概括本段“冬天是团聚的时节”。官方答案：F。",
+          "knowledgePoint": "七选五 · 段首主旨句",
+          "handout": {
+            "core": "段首主旨句要概括全段：回乡、贴春联、年夜饭 → 团聚（get together）。",
+            "trap": "E 项的 this special night 要求前文已经出现某个夜晚，不能放在段首。",
+            "vocab": [
+              "get together 团聚",
+              "Spring Festival 春节",
+              "hometown n. 家乡"
+            ]
+          }
+        },
+        {
+          "num": 44,
+          "stem": "请选择填入第 44 空的最佳句子：",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "answer": "E",
+          "analysis": "**① 空格位置**：第 3 段段尾，紧跟在写除夕年夜饭的句子之后，对这个夜晚作补充说明。\n**② 线索**：空前：“On Chinese New Year's Eve, my family get together to have a big dinner.”（除夕夜，我们一家人聚在一起吃一顿丰盛的年夜饭。）——前句出现了一个具体的夜晚 New Year's Eve（除夕夜）和 a big dinner（丰盛的晚餐）。\n**③ 代入验证**：E 项“Jiaozi is a traditional dish for this special night.”（饺子是这个特殊夜晚的传统美食。）this special night 指代前句的 New Year's Eve；dish（菜肴）承接 a big dinner。连读：除夕夜，一家人聚在一起吃年夜饭。饺子是这个特殊夜晚的传统美食。\n**④ 排除**：B 项“People enjoy delicious mooncakes.”也是讲食物，但月饼是中秋节的传统食品，与除夕夜不符，是本空最大的干扰项。A 项和 G 项与年夜饭无关。\n**结论**：this special night 指代除夕夜。官方答案：E。",
+          "knowledgePoint": "七选五 · 指代衔接（this special night）",
+          "handout": {
+            "core": "this special night ↔ 前句的 New Year's Eve。",
+            "trap": "B 项同样讲美食，但月饼属于中秋节，与除夕不符。",
+            "vocab": [
+              "New Year's Eve 除夕",
+              "traditional adj. 传统的",
+              "dish n. 菜肴"
+            ]
+          }
+        },
+        {
+          "num": 45,
+          "stem": "请选择填入第 45 空的最佳句子：",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "answer": "A",
+          "analysis": "**① 空格位置**：最后一段段中。前一句总结冬天的特点，后一句以 It 开头说冬天带给“我”的感受，空格起总结、承接的作用。\n**② 线索**：空前：“I think that winter has beautiful scenery and it is different from other seasons.”（我认为冬天风景优美，而且与其他季节不同。）空后：“It brings me so much joy and warmth ...”（它带给我那么多快乐和温暖……）——前后都在赞美冬天，It 都指 winter。\n**③ 代入验证**：A 项“It is the most beautiful season.”（它是最美丽的季节。）It 指前句的 winter；从“风景优美、与众不同”到“最美的季节”，层层递进；也与第 2 段“I think it is a beautiful season”和开头“my favourite season is winter”首尾呼应。\n**④ 排除**：G 项是具体的雪景描写，已用于第 42 空，放在总结段也不如 A 有概括性；F 项讲团聚，已用于第 43 空；B、D 两项与冬天无关，是本题的两个多余选项。\n**结论**：空格总结全文，赞美冬天最美。官方答案：A。",
+          "knowledgePoint": "七选五 · 末段总结句（代词 It 衔接）",
+          "handout": {
+            "core": "总结段选概括性的评价句，It 指 winter。",
+            "trap": "G 项虽然写冬天，但它是具体描写，不适合放在总结段。",
+            "vocab": [
+              "scenery n. 风景",
+              "be different from 与……不同",
+              "warmth n. 温暖"
+            ]
+          }
+        }
       ],
-      handout: {
-        title: "七选五专属讲义 · 季节文化与排干扰技巧",
-        corePoints: [
-          "快速排除两项季节错位干扰项：B项 mooncakes（中秋·秋）、D项 fly kites on windy afternoons（春）均与冬季无关！",
-          "高级句型积累：When it comes to ...（当谈到……时）；not only ... but also ...（不仅……而且……）；fall in love with（爱上……）。"
+      "handout": {
+        "title": "七选五 · 话题衔接与指代线索讲义",
+        "corePoints": [
+          "文章脉络：引入（人们最喜欢的季节各不相同）→ 作者最爱冬天（41）→ 冬天的雪景与梅花（42）→ 冬天里的春节团聚（43、44）→ 春节的意义 → 总结冬天之美（45）。",
+          "段首、段尾句看功能：41 由“人们”过渡到“我”（As for me）并引出下文；43 是第 3 段的主旨句，用 also 补充冬天的另一面。",
+          "指代线索：this special night 指前句的 New Year's Eve（44）；It 指 winter（45）。带代词的选项，必须在空前找到明确的指代对象。",
+          "原词复现：favourite season(s)（41）、snowflakes（42）、get together（43）。",
+          "多余选项 B（中秋节吃月饼）、D（有风的午后放风筝）与“冬天”话题不符，可以先排除。"
         ],
-        vocabulary: [
-          "when it comes to 当谈及……",
-          "freezing adj. 极冷的",
+        "vocabulary": [
+          "characteristic 特点",
+          "when it comes to 说到……",
+          "as for 至于",
+          "freezing 极冷的",
+          "all the same 仍然；照样",
+          "snowflake 雪花",
+          "shine 闪耀",
+          "plum blossom 梅花",
+          "be afraid of 害怕",
+          "get together 团聚",
           "put up couplets 贴春联",
+          "New Year's Eve 除夕",
+          "traditional 传统的",
+          "scenery 风景",
           "fall in love with 爱上"
         ],
-        tips: "本篇七选五全是优质描写句，写“我最喜欢的季节”或“中国传统节日”作文时可以直接化用！"
-      }
+        "tips": "先通读七个选项，划出 As for、also、this、It 等标志词，再回到空格前后找对应线索；填完后通读全文，检查每个代词都有指代对象、每段话题前后一致。"
+      },
+      "subtitle": "共5小题，每小题2分，满分10分。从短文后的七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
+      "translation": [
+        {
+          "para": 1,
+          "en": "There are four seasons in a year, and each has its own characteristics.",
+          "zh": "一年有四个季节，每个季节都有各自的特点。",
+          "words": [
+            {
+              "w": "season",
+              "pos": "n.",
+              "zh": "季节"
+            },
+            {
+              "w": "own",
+              "pos": "adj.",
+              "zh": "自己的"
+            },
+            {
+              "w": "characteristic",
+              "pos": "n.",
+              "zh": "特点；特征"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "When it comes to favourite seasons, people may have different choices.",
+          "zh": "说到最喜欢的季节，人们可能会有不同的选择。",
+          "words": [
+            {
+              "w": "when it comes to",
+              "pos": "phr.",
+              "zh": "当谈到……；说到……"
+            },
+            {
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            },
+            {
+              "w": "choice",
+              "pos": "n.",
+              "zh": "选择"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[41|As for me, my favourite season is winter.]]",
+          "zh": "至于我，我最喜欢的季节是冬天。",
+          "words": [
+            {
+              "w": "as for",
+              "pos": "phr.",
+              "zh": "至于；就……而言"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Although many people think winter is a freezing (极冷的) season, I love it all the same.",
+          "zh": "虽然很多人认为冬天是一个极其寒冷的季节，但我仍然喜爱它。",
+          "words": [
+            {
+              "w": "although",
+              "pos": "conj.",
+              "zh": "虽然；尽管"
+            },
+            {
+              "w": "freezing",
+              "pos": "adj.",
+              "zh": "极冷的"
+            },
+            {
+              "w": "all the same",
+              "pos": "phr.",
+              "zh": "仍然；照样"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I think it is a beautiful season, especially when it snows.",
+          "zh": "我觉得冬天是个美丽的季节，尤其是在下雪的时候。",
+          "words": [
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "尤其；特别"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Soft snowflakes fall slowly from the sky.",
+          "zh": "柔软的雪花从天空中缓缓飘落。",
+          "words": [
+            {
+              "w": "soft",
+              "pos": "adj.",
+              "zh": "柔软的"
+            },
+            {
+              "w": "snowflake",
+              "pos": "n.",
+              "zh": "雪花"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[42|Everything turns white and the snowflakes shine in the sun.]]",
+          "zh": "万物都变成了白色，雪花在阳光下闪闪发光。",
+          "words": [
+            {
+              "w": "turn",
+              "pos": "v.",
+              "zh": "变成"
+            },
+            {
+              "w": "shine",
+              "pos": "v.",
+              "zh": "发光；闪耀"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "During winter, there are not only snowflakes, but also beautiful plum blossoms (梅花).",
+          "zh": "冬天里，不仅有雪花，还有美丽的梅花。",
+          "words": [
+            {
+              "w": "during",
+              "pos": "prep.",
+              "zh": "在……期间"
+            },
+            {
+              "w": "not only ... but also ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "plum blossom",
+              "pos": "n.",
+              "zh": "梅花"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They give me a strong feeling.",
+          "zh": "它们给我一种强烈的感受。",
+          "words": [
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "强烈的"
+            },
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感受；感觉"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I can learn from them and never be afraid of difficulties.",
+          "zh": "我可以向它们学习，永远不惧怕困难。",
+          "words": [
+            {
+              "w": "learn from",
+              "pos": "phr.",
+              "zh": "向……学习"
+            },
+            {
+              "w": "be afraid of",
+              "pos": "phr.",
+              "zh": "害怕"
+            },
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[43|Winter is also a time for Chinese people to get together.]]",
+          "zh": "冬天也是中国人团聚的时节。",
+          "words": [
+            {
+              "w": "get together",
+              "pos": "phr.",
+              "zh": "团聚；相聚"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When the Spring Festival comes, my parents and I will go back to our hometown.",
+          "zh": "春节到来时，我和父母会回到老家。",
+          "words": [
+            {
+              "w": "Spring Festival",
+              "pos": "n.",
+              "zh": "春节"
+            },
+            {
+              "w": "hometown",
+              "pos": "n.",
+              "zh": "家乡；故乡"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We will do many things to prepare for it.",
+          "zh": "我们会做很多事情为春节做准备。",
+          "words": [
+            {
+              "w": "prepare for",
+              "pos": "phr.",
+              "zh": "为……做准备"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We often put up couplets on the door to wish for good luck in the new year.",
+          "zh": "我们常常在门上贴春联，祈求新的一年好运。",
+          "words": [
+            {
+              "w": "put up",
+              "pos": "phr.",
+              "zh": "张贴"
+            },
+            {
+              "w": "couplet",
+              "pos": "n.",
+              "zh": "对联"
+            },
+            {
+              "w": "wish for",
+              "pos": "phr.",
+              "zh": "祈求；希望得到"
+            },
+            {
+              "w": "good luck",
+              "pos": "phr.",
+              "zh": "好运"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "On Chinese New Year's Eve, my family get together to have a big dinner.",
+          "zh": "除夕夜，我们一家人聚在一起吃一顿丰盛的年夜饭。",
+          "words": [
+            {
+              "w": "New Year's Eve",
+              "pos": "n.",
+              "zh": "除夕；新年前夜"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[44|Jiaozi is a traditional dish for this special night.]]",
+          "zh": "饺子是这个特殊夜晚的传统美食。",
+          "words": [
+            {
+              "w": "traditional",
+              "pos": "adj.",
+              "zh": "传统的"
+            },
+            {
+              "w": "dish",
+              "pos": "n.",
+              "zh": "菜肴；一道菜"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The Spring Festival is not only a time for people to relax, but also an important part of Chinese culture.",
+          "zh": "春节不仅是人们放松休息的时候，也是中国文化的重要组成部分。",
+          "words": [
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            },
+            {
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I think that winter has beautiful scenery and it is different from other seasons.",
+          "zh": "我认为冬天有美丽的风景，而且它与其他季节不同。",
+          "words": [
+            {
+              "w": "scenery",
+              "pos": "n.",
+              "zh": "风景；景色"
+            },
+            {
+              "w": "be different from",
+              "pos": "phr.",
+              "zh": "与……不同"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[45|It is the most beautiful season.]]",
+          "zh": "它是最美丽的季节。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "It brings me so much joy and warmth, and I really hope more and more people will fall in love with winter.",
+          "zh": "它带给我那么多快乐和温暖，我真心希望越来越多的人会爱上冬天。",
+          "words": [
+            {
+              "w": "joy",
+              "pos": "n.",
+              "zh": "快乐；喜悦"
+            },
+            {
+              "w": "warmth",
+              "pos": "n.",
+              "zh": "温暖"
+            },
+            {
+              "w": "more and more",
+              "pos": "phr.",
+              "zh": "越来越多的"
+            },
+            {
+              "w": "fall in love with",
+              "pos": "phr.",
+              "zh": "爱上"
+            }
+          ]
+        }
+      ],
+      "sharedOptions": [
+        {
+          "key": "A",
+          "text": "It is the most beautiful season."
+        },
+        {
+          "key": "B",
+          "text": "People enjoy delicious mooncakes."
+        },
+        {
+          "key": "C",
+          "text": "As for me, my favourite season is winter."
+        },
+        {
+          "key": "D",
+          "text": "Children like to fly kites on windy afternoons."
+        },
+        {
+          "key": "E",
+          "text": "Jiaozi is a traditional dish for this special night."
+        },
+        {
+          "key": "F",
+          "text": "Winter is also a time for Chinese people to get together."
+        },
+        {
+          "key": "G",
+          "text": "Everything turns white and the snowflakes shine in the sun."
+        }
+      ]
     },
     {
-      id: "sec-dialogue",
-      title: "三、补全对话 · 小组历史项目复盘（共5小题，每小题1分，满分5分）",
-      type: "mcq",
-      passage: "Jane: Hey, Vincent, I'm so sad. Our group got a D on the history project.\nVincent: ___46___ I thought your topic was great.\nJane: The topic was good. But we failed to work as a team.\nVincent: How come? ___47___\nJane: No, we didn't. That was the biggest problem. ___48___\nVincent: I see. So how will you solve the problem?\nJane: I think we need to have meetings often and share our plans.\nVincent: You're right! ___49___\nJane: I think we should choose a leader (领导者) in our group.\nVincent: ___50___ Then you can make sure the project goes well.",
-      questions: [
-        { num: 46, stem: "第 46 空", options: ["A. What happened?", "B. Do you understand?", "C. Can you help me?", "D. How is the weather?"], answer: "A", analysis: "听到对方小组作业得了 D 很伤心，应关切地询问“发生什么事了？（What happened?）”。故选 A。", keyPoint: "关切询问突发坏消息：What happened?" },
-        { num: 47, stem: "第 47 空", options: ["A. Did you go to the museum?", "B. Do you plan to study for history?", "C. Did you have group meetings?", "D. Do you think we can make it?"], answer: "C", analysis: "答语是“No, we didn't.”说明问句是 Did 开头的一般过去时疑问句；结合下文“need to have meetings often”可知问的是“你们开小组会了吗？”。故选 C。", keyPoint: "时态+复现双锁：didn't → Did...；meetings → group meetings。" },
-        { num: 48, stem: "第 48 空", options: ["A. We finished the project early.", "B. We never shared our plans.", "C. The teacher praised us a lot.", "D. I like history very much."], answer: "B", analysis: "下文提出解决方案“have meetings often and share our plans”，反推之前的问题是“我们从不分享计划（We never shared our plans.）”。故选 B。", keyPoint: "问题与对策镜像呼应。" },
-        { num: 49, stem: "第 49 空", options: ["A. Why do you like it?", "B. Which one did you choose?", "C. What else can you do?", "D. When will the show begin?"], answer: "C", analysis: "Jane 说完第一条改进措施后，下句又补充“choose a leader”，可知此处 Vincent 问“你们还能做些什么？（What else can you do?）”。故选 C。", keyPoint: "补充建议问句：What else ...?" },
-        { num: 50, stem: "第 50 空", options: ["A. Have a good time.", "B. Let's go after lunch.", "C. Thanks for helping me.", "D. That's a good idea."], answer: "D", analysis: "对 Jane 选组长的提议表示赞同，说“那是个好主意（That's a good idea.）”。故选 D。", keyPoint: "赞同建议交际用语。" }
+      "id": "sec-dialogue",
+      "title": "三、补全对话",
+      "type": "mcq",
+      "passage": "Jane: Hey, Vincent, I'm so sad. Our group got a D on the history project.\nVincent: ___46___ I thought your topic was great.\nJane: The topic was good. But we failed to work as a team.\nVincent: How come? ___47___\nJane: No, we didn't. That was the biggest problem. ___48___\nVincent: I see. So how will you solve the problem?\nJane: I think we need to have meetings often and share our plans.\nVincent: You're right! ___49___\nJane: I think we should choose a leader (领导者) in our group.\nVincent: ___50___ Then you can make sure the project goes well.",
+      "questions": [
+        {
+          "num": 46,
+          "stem": "补全第 46 处对话：Vincent: ______ I thought your topic was great.",
+          "options": [
+            "A. What happened?",
+            "B. Do you understand?",
+            "C. Can you help me?",
+            "D. How is the weather?"
+          ],
+          "answer": "A",
+          "analysis": "**① 空格位置**：对话第 2 轮开头，是 Vincent 听到坏消息后的第一反应，应是一个问句。\n**② 线索**：空前 Jane：“Hey, Vincent, I'm so sad. Our group got a D on the history project.”（我好难过，我们小组的历史项目得了个 D。）空后 Vincent：“I thought your topic was great.”（我还以为你们的选题很棒呢。）——Vincent 感到意外，想知道出了什么问题；接着 Jane 就解释了原因：“But we failed to work as a team.”\n**③ 代入验证**：A 项“What happened?”（发生什么事了？）连读：“我们得了个 D。”——“发生什么事了？我还以为你们的选题很棒呢。”——“选题是不错，可是我们没能团队合作。”先关心询问、对方再解释原因，衔接自然。\n**④ 排除**：B 项“Do you understand?”（你明白吗？）与 Jane 的难过无关；C 项“Can you help me?”（你能帮我吗？）是 Vincent 向 Jane 求助，不合情境；D 项“How is the weather?”（天气怎么样？）与话题无关。\n**结论**：听到坏消息先关切地询问发生了什么。官方答案：A。",
+          "knowledgePoint": "补全对话 · 关切询问（What happened?）",
+          "handout": {
+            "core": "对方说坏消息 → What happened? / What's wrong?",
+            "trap": "空后紧接着的 I thought your topic was great 表示意外，下文 Jane 解释原因，说明这里是在询问情况。",
+            "vocab": [
+              "happen v. 发生",
+              "project n. 项目；课题",
+              "topic n. 话题；题目"
+            ]
+          }
+        },
+        {
+          "num": 47,
+          "stem": "补全第 47 处对话：Vincent: How come? ______",
+          "options": [
+            "A. Did you go to the museum?",
+            "B. Do you plan to study for history?",
+            "C. Did you have group meetings?",
+            "D. Do you think we can make it?"
+          ],
+          "answer": "C",
+          "analysis": "**① 空格位置**：对话第 4 轮，Vincent 说完“How come?”（怎么会这样？）之后的追问，是问句；空后就是 Jane 的回答。\n**② 线索**：空前 Jane：“But we failed to work as a team.”（可是我们没能团队合作。）空后 Jane：“No, we didn't. That was the biggest problem.”——No, we didn't 说明问句是以 Did you 开头的一般过去时一般疑问句，内容与“团队合作”有关；后文的解决办法“we need to have meetings often”也与问句内容呼应。\n**③ 代入验证**：C 项“Did you have group meetings?”（你们开过小组会吗？）连读：“怎么会这样？你们开过小组会吗？”——“没有。那就是最大的问题。”问答对应，又与下文“need to have meetings often”呼应。\n**④ 排除**：B 项“Do you plan to study for history?”、D 项“Do you think we can make it?”以 Do 开头，答语应为 No, we don't / No, I don't，时态不符，先排除。A 项“Did you go to the museum?”虽然也是 Did 问句，但去没去博物馆与“团队合作失败”无关。\n**结论**：答语 No, we didn't 对应 Did 问句，内容是开小组会。官方答案：C。",
+          "knowledgePoint": "补全对话 · 由答语反推问句（Did ...? — No, we didn't.）",
+          "handout": {
+            "core": "No, we didn't. → Did you ...?；再结合话题（团队合作）和下文（have meetings）。",
+            "trap": "A 项也是 Did 问句，只看时态会误选，必须再看内容是否切题。",
+            "vocab": [
+              "How come? 怎么会？为什么？",
+              "meeting n. 会议",
+              "fail to do sth 未能做某事"
+            ]
+          }
+        },
+        {
+          "num": 48,
+          "stem": "补全第 48 处对话：Jane: No, we didn't. That was the biggest problem. ______",
+          "options": [
+            "A. We finished the project early.",
+            "B. We never shared our plans.",
+            "C. The teacher praised us a lot.",
+            "D. I like history very much."
+          ],
+          "answer": "B",
+          "analysis": "**① 空格位置**：对话第 5 轮 Jane 的话的末尾，是一个陈述句，进一步说明“最大的问题”是什么。\n**② 线索**：空前：“No, we didn't. That was the biggest problem.”（我们没开过小组会，那就是最大的问题。）空后 Vincent：“I see. So how will you solve the problem?”（我明白了。那你们打算怎么解决？）Jane：“I think we need to have meetings often and share our plans.”（我们需要经常开会，并分享各自的计划。）——解决办法是“经常开会 + 分享计划”，反推问题是“不开会 + 不分享计划”。\n**③ 代入验证**：B 项“We never shared our plans.”（我们从来没有分享过各自的计划。）连读：“我们没开过会，那是最大的问题。我们从来没分享过计划。”——“我明白了，那你们怎么解决？”——“经常开会，分享计划。”never shared our plans 与 share our plans 一问题一办法，前后呼应。\n**④ 排除**：A 项“We finished the project early.”（我们提前完成了项目）、C 项“The teacher praised us a lot.”（老师大力表扬了我们）都是好事，与“得了 D、很难过、最大的问题”矛盾；D 项“I like history very much.”（我很喜欢历史）没有说明问题。\n**结论**：问题是从不分享计划，与下文的解决办法对应。官方答案：B。",
+          "knowledgePoint": "补全对话 · 承上启下（由解决办法反推问题）",
+          "handout": {
+            "core": "办法 share our plans ← 问题 never shared our plans。",
+            "trap": "A、C 两项是好消息，与“得 D、很难过”的情绪相反。",
+            "vocab": [
+              "share v. 分享",
+              "solve v. 解决",
+              "problem n. 问题"
+            ]
+          }
+        },
+        {
+          "num": 49,
+          "stem": "补全第 49 处对话：Vincent: You're right! ______",
+          "options": [
+            "A. Why do you like it?",
+            "B. Which one did you choose?",
+            "C. What else can you do?",
+            "D. When will the show begin?"
+          ],
+          "answer": "C",
+          "analysis": "**① 空格位置**：对话第 8 轮，Vincent 肯定了 Jane 的办法（You're right!）之后继续发问，是问句。\n**② 线索**：空前 Jane 已经说出第一个办法：“I think we need to have meetings often and share our plans.”；空后 Jane 又给出另一个办法：“I think we should choose a leader in our group.”（我认为我们应该在小组里选一个组长。）——说明 Vincent 问的是“还有别的办法吗”。\n**③ 代入验证**：C 项“What else can you do?”（你们还能做些什么呢？）else 意为“另外的、其他的”，正好引出第二个办法。连读：“你说得对！你们还能做些什么呢？”——“我认为我们应该在小组里选一个组长。”\n**④ 排除**：A 项“Why do you like it?”问喜欢的原因；B 项“Which one did you choose?”问已经选了哪一个，而下文 should choose 是还没做的打算，时态和内容都不符；D 项“When will the show begin?”问演出何时开始。三项都与答语不对应。\n**结论**：答语是又一个办法，问句用 What else can you do?。官方答案：C。",
+          "knowledgePoint": "补全对话 · 追问补充（What else ...?）",
+          "handout": {
+            "core": "前面已有一个办法，后面再补充一个 → What else ...?",
+            "trap": "B 项含 choose，与下文 choose a leader 字面相同，但问的是“选了哪一个”，答语对不上。",
+            "vocab": [
+              "else adv. 其他的；另外的",
+              "choose v. 选择",
+              "leader n. 领导者；组长"
+            ]
+          }
+        },
+        {
+          "num": 50,
+          "stem": "补全第 50 处对话：Vincent: ______ Then you can make sure the project goes well.",
+          "options": [
+            "A. Have a good time.",
+            "B. Let's go after lunch.",
+            "C. Thanks for helping me.",
+            "D. That's a good idea."
+          ],
+          "answer": "D",
+          "analysis": "**① 空格位置**：对话最后一轮开头，是 Vincent 对 Jane“选组长”这一建议的回应。\n**② 线索**：空前 Jane：“I think we should choose a leader in our group.”（提出建议：选一个组长）；空后：“Then you can make sure the project goes well.”（这样你们就能确保项目进展顺利了。）——Then 后面是在说这个建议的好处，可见 Vincent 赞同这一建议。\n**③ 代入验证**：D 项“That's a good idea.”（这是个好主意。）连读：“我们应该选一个组长。”——“这是个好主意。这样你们就能确保项目进展顺利了。”先表示赞同，再说明好处，自然连贯。\n**④ 排除**：A 项“Have a good time.”（玩得开心）用于对方要去玩的时候；B 项“Let's go after lunch.”（我们午饭后去吧）是提议出发，前文没有要去哪里；C 项“Thanks for helping me.”（谢谢你帮我）——Jane 并没有帮 Vincent。三项都不能回应对方的建议。\n**结论**：对建议表示赞同，再说明好处。官方答案：D。",
+          "knowledgePoint": "补全对话 · 表示赞同（That's a good idea.）",
+          "handout": {
+            "core": "对方提建议 → That's a good idea. + Then ...（好处）。",
+            "trap": "C 项是道谢，但对话中 Jane 并没有帮助 Vincent。",
+            "vocab": [
+              "make sure 确保",
+              "go well 进展顺利",
+              "idea n. 主意"
+            ]
+          }
+        }
       ],
-      handout: {
-        title: "补全对话专属讲义 · 一般过去时问句照应",
-        corePoints: [
-          "How come?（怎么会这样？= Why?）是八年级高频口语表达。",
-          "fail to do sth.（未能做到某事）：We failed to work as a team."
+      "handout": {
+        "title": "补全对话 · 问答对应与上下文呼应讲义",
+        "corePoints": [
+          "对话脉络：Jane 的小组历史项目得了 D（46 询问发生了什么）→ 问题是没能团队合作（47 追问、48 具体说明）→ 解决办法：经常开会、分享计划（49 追问还能做什么）→ 选一个组长（50 表示赞同）。",
+          "由答语反推问句：No, we didn't. → 问句是 Did you ...?（47），先排除以 Do 开头、时态不符的选项。",
+          "由“办法”反推“问题”：need to have meetings often and share our plans → 问题是没开会、没分享计划（48 We never shared our plans.）。",
+          "else 表示“另外的”：前面已说出一个办法，后面又给出一个办法 → What else can you do?（49）。",
+          "回应建议：That's a good idea. 后面常接 Then ... 说明这样做的好处（50）。"
         ],
-        vocabulary: [
-          "fail to do 未能做到",
+        "vocabulary": [
+          "project 项目；课题",
+          "topic 话题；题目",
+          "fail to do sth 未能做某事",
+          "work as a team 团队合作",
           "How come? 怎么会？为什么？",
-          "solve the problem 解决问题",
-          "make sure 确保"
+          "meeting 会议",
+          "share 分享",
+          "solve 解决",
+          "else 其他的；另外的",
+          "choose 选择",
+          "leader 领导者；组长",
+          "make sure 确保",
+          "go well 进展顺利"
         ],
-        tips: "第47题看到答句 No, we didn't，直接排除 B、D（Do 开头），在 A、C 中根据下句 meetings 一秒定 C！"
-      }
+        "tips": "填完后把五个选项放回对话通读一遍，检查一问一答是否对应、时态是否一致、情绪是否连贯（Jane 一开始很难过，Vincent 先关心再出主意）。"
+      },
+      "subtitle": "共5小题，每小题1分，满分5分。根据对话内容，从每题所给的四个选项中选出能填入空白处的最佳选项。",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Jane: Hey, Vincent, I'm so sad. Our group got a D on the history project.",
+          "zh": "Jane：嘿，Vincent，我好难过。我们小组的历史项目得了个 D。",
+          "words": [
+            {
+              "w": "group",
+              "pos": "n.",
+              "zh": "小组"
+            },
+            {
+              "w": "history",
+              "pos": "n.",
+              "zh": "历史"
+            },
+            {
+              "w": "project",
+              "pos": "n.",
+              "zh": "项目；课题"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Vincent: [[46|What happened?]] I thought your topic was great.",
+          "zh": "Vincent：发生什么事了？我还以为你们的选题很棒呢。",
+          "words": [
+            {
+              "w": "happen",
+              "pos": "v.",
+              "zh": "发生"
+            },
+            {
+              "w": "topic",
+              "pos": "n.",
+              "zh": "话题；题目"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Jane: The topic was good. But we failed to work as a team.",
+          "zh": "Jane：选题是不错。可是我们没能做到团队合作。",
+          "words": [
+            {
+              "w": "fail to do sth",
+              "pos": "phr.",
+              "zh": "未能做某事"
+            },
+            {
+              "w": "work as a team",
+              "pos": "phr.",
+              "zh": "团队合作"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Vincent: How come? [[47|Did you have group meetings?]]",
+          "zh": "Vincent：怎么会这样？你们开过小组会吗？",
+          "words": [
+            {
+              "w": "How come?",
+              "pos": "phr.",
+              "zh": "怎么会？为什么？"
+            },
+            {
+              "w": "meeting",
+              "pos": "n.",
+              "zh": "会议"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Jane: No, we didn't. That was the biggest problem. [[48|We never shared our plans.]]",
+          "zh": "Jane：没有。那就是最大的问题。我们从来没有分享过各自的计划。",
+          "words": [
+            {
+              "w": "problem",
+              "pos": "n.",
+              "zh": "问题"
+            },
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            },
+            {
+              "w": "plan",
+              "pos": "n.",
+              "zh": "计划"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Vincent: I see. So how will you solve the problem?",
+          "zh": "Vincent：我明白了。那你们打算怎么解决这个问题呢？",
+          "words": [
+            {
+              "w": "I see.",
+              "pos": "phr.",
+              "zh": "我明白了。"
+            },
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Jane: I think we need to have meetings often and share our plans.",
+          "zh": "Jane：我觉得我们需要经常开会，并分享各自的计划。",
+          "words": [
+            {
+              "w": "need to do sth",
+              "pos": "phr.",
+              "zh": "需要做某事"
+            },
+            {
+              "w": "have meetings",
+              "pos": "phr.",
+              "zh": "开会"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Vincent: You're right! [[49|What else can you do?]]",
+          "zh": "Vincent：你说得对！你们还能做些什么呢？",
+          "words": [
+            {
+              "w": "else",
+              "pos": "adv.",
+              "zh": "其他的；另外的"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "Jane: I think we should choose a leader (领导者) in our group.",
+          "zh": "Jane：我认为我们应该在小组里选一个组长。",
+          "words": [
+            {
+              "w": "choose",
+              "pos": "v.",
+              "zh": "选择"
+            },
+            {
+              "w": "leader",
+              "pos": "n.",
+              "zh": "领导者；组长"
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "Vincent: [[50|That's a good idea.]] Then you can make sure the project goes well.",
+          "zh": "Vincent：这是个好主意。这样你们就能确保项目进展顺利了。",
+          "words": [
+            {
+              "w": "idea",
+              "pos": "n.",
+              "zh": "主意；想法"
+            },
+            {
+              "w": "make sure",
+              "pos": "phr.",
+              "zh": "确保"
+            },
+            {
+              "w": "go well",
+              "pos": "phr.",
+              "zh": "进展顺利"
+            }
+          ]
+        }
+      ]
     },
     {
-      id: "sec-cloze",
-      title: "四、完形填空 · 害羞女孩Betty的舞台蜕变（共15小题，每小题1分，满分15分）",
-      type: "cloze",
-      passage: "Betty lived in a small town. Beautiful flowers were everywhere in the town. Betty was a ___51___ girl with few words in front of people. And she hardly ___52___ other people around her. She felt like a wallflower that always stayed quiet in the dark.\n\nHowever, Fiona, her neighbor and ___53___, was quite different from her. Fiona was a(n) ___54___ girl and she loved to talk with others. She encouraged Betty to ___55___.\n\"Life isn't always as beautiful as flowers, but everyone has the ___56___ to make it full of flowers,\" she said to Betty.\n\nAfter hearing Fiona's ___57___, Betty began to change. She started going to a theater class and enjoyed ___58___ in the theater group. Day by day, her talent (天赋) for acting began to shine.\n\nHowever, new problems were ___59___ far away. Betty's success made one of her classmates, Lisa, unhappy. Instead of trying to ___60___ her, Betty simply kept being friendly and showed her true self. Finally they became friends. All the changes made Betty feel ___61___ every day. She was ready to try more new things and make more new friends.\n\nBetty got good results from hard work ___62___ Mr Johnson, the town's movie maker, watched one of her plays. He ___63___ her acting so much that he invited her to star in his new movie. Betty's big day arrived. People were happy to see her movie.\n\nBetty ___64___ became more confident than before. Her ___65___ showed us that a great friend can help a lot and that anyone can be a better person.",
-      questions: [
-        { num: 51, stem: "第 51 空", options: ["A. lazy", "B. shy", "C. loud", "D. funny"], answer: "B", analysis: "后文“with few words in front of people”和“stayed quiet”说明 Betty 是个“害羞的”（shy）女孩。选 B。", keyPoint: "性格线索：with few words → shy。" },
-        { num: 52, stem: "第 52 空", options: ["A. talked to", "B. agreed with", "C. looked for", "D. learned from"], answer: "A", analysis: "她害羞少言，几乎不和周围人“说话”（hardly talked to），与下段 Fiona loved to talk with others 形成对比。选 A。", keyPoint: "人物对比线索：hardly talked to ↔ loved to talk with。" },
-        { num: 53, stem: "第 53 空", options: ["A. son", "B. teacher", "C. mother", "D. friend"], answer: "D", analysis: "结尾点明“a great friend can help a lot”，可知 Fiona 是她的邻居兼“朋友”（friend）。选 D。", keyPoint: "结尾呼应。" },
-        { num: 54, stem: "第 54 空", options: ["A. awful", "B. clever", "C. outgoing", "D. boring"], answer: "C", analysis: "前有 quite different from her（与害羞相反），后有 loved to talk with others，且空前为 a(n)，故填元音开头的 outgoing（外向的）。选 C。", keyPoint: "反义对比 + 冠词 a(n) 双重验证。" },
-        { num: 55, stem: "第 55 空", options: ["A. wait", "B. change", "C. help", "D. spare"], answer: "B", analysis: "下段首句即“Betty began to change”，原词复现 change！选 B。", keyPoint: "下句原词复现。" },
-        { num: 56, stem: "第 56 空", options: ["A. ability", "B. feeling", "C. problem", "D. duty"], answer: "A", analysis: "固定搭配 have the ability to do sth.（有能力做某事），每个人都有能力让生活充满鲜花。选 A。", keyPoint: "核心名词搭配：have the ability to do。" },
-        { num: 57, stem: "第 57 空", options: ["A. news", "B. songs", "C. words", "D. wishes"], answer: "C", analysis: "上段直接引用了 Fiona 鼓励她的话，听了 Fiona 的“话”（words）后她开始改变。选 C。", keyPoint: "指代前文引语：words。" },
-        { num: 58, stem: "第 58 空", options: ["A. hunting", "B. searching", "C. describing", "D. performing"], answer: "D", analysis: "在戏剧社团里喜欢“表演”（performing），与后文 talent for acting 呼应。选 D。", keyPoint: "enjoy doing + 语境词 performing。" },
-        { num: 59, stem: "第 59 空", options: ["A. always", "B. usually", "C. never", "D. sometimes"], answer: "C", analysis: "However 转折，紧接着说同学 Lisa 因嫉妒而不开心，说明新问题“从未”远离（never far away）。选 C。", keyPoint: "地道英语表达：never far away（总会接踵而至）。" },
-        { num: 60, stem: "第 60 空", options: ["A. show", "B. please", "C. miss", "D. teach"], answer: "B", analysis: "Instead of（没有）去刻意“取悦/讨好”（please）Lisa，Betty 只是保持友善并展现真实的自己。选 B。", keyPoint: "熟词生义：please 作动词意为“取悦，使高兴”！" },
-        { num: 61, stem: "第 61 空", options: ["A. bored", "B. nervous", "C. calm", "D. fresh"], answer: "D", analysis: "积极变化让 Betty 每天都觉得焕然一新、充满朝气（feel fresh）。选 D。", keyPoint: "褒义形容词辨析。" },
-        { num: 62, stem: "第 62 空", options: ["A. if", "B. when", "C. before", "D. although"], answer: "B", analysis: "“当”电影制作人观看了她的一场戏剧时，她的努力收获了好结果，用 when 引导时间状语从句。选 B。", keyPoint: "时间状语从句连词 when。" },
-        { num: 63, stem: "第 63 空", options: ["A. enjoyed", "B. influenced", "C. improved", "D. wasted"], answer: "A", analysis: "如此“欣赏/喜欢”（enjoyed）她的演技，以至于邀请她出演新电影（so much that...）。选 A。", keyPoint: "因果语境：enjoyed → invited。" },
-        { num: 64, stem: "第 64 空", options: ["A. easily", "B. hardly", "C. finally", "D. wisely"], answer: "C", analysis: "经历一路成长与历练，Betty “最终”（finally）变得比以前更加自信。选 C。", keyPoint: "叙事收尾副词 finally。" },
-        { num: 65, stem: "第 65 空", options: ["A. plan", "B. story", "C. danger", "D. care"], answer: "B", analysis: "她的“故事”（story）向我们展示了好友的助力与成长的可能。选 B。", keyPoint: "记叙文结尾主旨句：Her story showed us that...。" }
+      "id": "sec-cloze",
+      "title": "四、完形填空",
+      "type": "cloze",
+      "passage": "Betty lived in a small town. Beautiful flowers were everywhere in the town. Betty was a ___51___ girl with few words in front of people. And she hardly ___52___ other people around her. She felt like a wallflower that always stayed quiet in the dark.\n\nHowever, Fiona, her neighbor and ___53___, was quite different from her. Fiona was a(n) ___54___ girl and she loved to talk with others. She encouraged Betty to ___55___.\n\"Life isn't always as beautiful as flowers, but everyone has the ___56___ to make it full of flowers,\" she said to Betty.\n\nAfter hearing Fiona's ___57___, Betty began to change. She started going to a theater class and enjoyed ___58___ in the theater group. Day by day, her talent (天赋) for acting began to shine.\n\nHowever, new problems were ___59___ far away. Betty's success made one of her classmates, Lisa, unhappy. Instead of trying to ___60___ her, Betty simply kept being friendly and showed her true self. Finally they became friends. All the changes made Betty feel ___61___ every day. She was ready to try more new things and make more new friends.\n\nBetty got good results from hard work ___62___ Mr Johnson, the town's movie maker, watched one of her plays. He ___63___ her acting so much that he invited her to star in his new movie. Betty's big day arrived. People were happy to see her movie.\n\nBetty ___64___ became more confident than before. Her ___65___ showed us that a great friend can help a lot and that anyone can be a better person.",
+      "questions": [
+        {
+          "num": 51,
+          "stem": "第 51 空：Betty was a ______ girl with few words in front of people.",
+          "options": [
+            "A. lazy",
+            "B. shy",
+            "C. loud",
+            "D. funny"
+          ],
+          "answer": "B",
+          "analysis": "**① 语境**：开头介绍主人公 Betty：她在别人面前话很少，几乎不和身边的人交流，觉得自己像一朵总待在暗处的“壁花”。\n**② 空格要求**：空格是形容词，修饰 girl，描写性格。本句后半“with few words in front of people”（在别人面前话很少）和下文“always stayed quiet in the dark”（总是安静地待在暗处）是直接线索；第 2 段说 Fiona“quite different from her”且喜欢和人交谈，也反衬出 Betty 内向。\n**③ 逐项辨析**：A. lazy 懒惰的——文中没有体现懒惰；B. shy 害羞的——与“人前话少、总是安静”完全一致；C. loud 大声的、吵闹的——与 quiet 相反；D. funny 有趣的、滑稽的——没有依据。只有 B 符合。\n**④ 代入验证**：Betty was a shy girl with few words in front of people.（Betty 是个害羞的女孩，在别人面前话很少。）\n**结论**：官方答案：B。",
+          "knowledgePoint": "形容词辨析 · 人物性格（shy）",
+          "handout": {
+            "core": "with few words + stayed quiet → shy。",
+            "trap": "C 项 loud 与后文 quiet 意思相反。",
+            "vocab": [
+              "shy adj. 害羞的",
+              "few adj. 很少的",
+              "in front of 在……面前"
+            ]
+          }
+        },
+        {
+          "num": 52,
+          "stem": "第 52 空：And she hardly ______ other people around her.",
+          "options": [
+            "A. talked to",
+            "B. agreed with",
+            "C. looked for",
+            "D. learned from"
+          ],
+          "answer": "A",
+          "analysis": "**① 语境**：继续写 Betty 的害羞：她几乎不和身边的人……\n**② 空格要求**：空格是动词短语（一般过去时），宾语是 other people around her；hardly（几乎不）表示否定，空格应是害羞的人很少做的事。下段 Fiona“loved to talk with others”（喜欢和别人交谈）与之形成对比。\n**③ 逐项辨析**：A. talked to 和……说话——害羞的人几乎不和人说话，又与下文 talk with others 对比呼应；B. agreed with 同意——与性格描写无关；C. looked for 寻找——“几乎不找身边的人”不合语境；D. learned from 向……学习——与害羞无关。只有 A 符合。\n**④ 代入验证**：And she hardly talked to other people around her.（而且她几乎不和身边的人说话。）\n**结论**：官方答案：A。",
+          "knowledgePoint": "动词短语辨析 · talk to",
+          "handout": {
+            "core": "hardly talked to（Betty）↔ loved to talk with others（Fiona）。",
+            "trap": "hardly 本身表示否定，不要再理解成“努力地”。",
+            "vocab": [
+              "hardly adv. 几乎不",
+              "talk to 和……说话",
+              "agree with 同意"
+            ]
+          }
+        },
+        {
+          "num": 53,
+          "stem": "第 53 空：However, Fiona, her neighbor and ______, was quite different from her.",
+          "options": [
+            "A. son",
+            "B. teacher",
+            "C. mother",
+            "D. friend"
+          ],
+          "answer": "D",
+          "analysis": "**① 语境**：第 2 段引出另一个人物 Fiona：她是 Betty 的邻居，同时也是她的……，性格与 Betty 截然不同。\n**② 空格要求**：空格是名词，与 neighbor 并列，说明 Fiona 和 Betty 的关系。下句“Fiona was a(n) ___ girl”说明 Fiona 是个女孩；全文结尾点题“a great friend can help a lot”（一个好朋友能给人很大的帮助），说明 Fiona 是 Betty 的朋友。\n**③ 逐项辨析**：A. son 儿子——Fiona 是女孩，性别不符；B. teacher 老师——Fiona 是 girl，又是邻居，不是老师；C. mother 母亲——同样与 girl 矛盾；D. friend 朋友——与结尾 a great friend 呼应。只有 D 符合。\n**④ 代入验证**：However, Fiona, her neighbor and friend, was quite different from her.（然而，她的邻居兼朋友 Fiona 却和她截然不同。）\n**结论**：官方答案：D。",
+          "knowledgePoint": "名词辨析 · 人物关系（friend）",
+          "handout": {
+            "core": "Fiona 是 girl + 结尾 a great friend can help a lot → friend。",
+            "trap": "完形中的人物关系要到后文找线索，结尾的主题句常常给出答案。",
+            "vocab": [
+              "neighbor n. 邻居",
+              "be different from 与……不同",
+              "friend n. 朋友"
+            ]
+          }
+        },
+        {
+          "num": 54,
+          "stem": "第 54 空：Fiona was a(n) ______ girl and she loved to talk with others.",
+          "options": [
+            "A. awful",
+            "B. clever",
+            "C. outgoing",
+            "D. boring"
+          ],
+          "answer": "C",
+          "analysis": "**① 语境**：Fiona 和害羞的 Betty 截然不同，她喜欢和别人交谈。\n**② 空格要求**：空格是形容词，修饰 girl。上句 quite different from her（与害羞的 Betty 很不一样）+ 本句后半 she loved to talk with others（喜欢和别人交谈）→ Fiona 性格外向。空前写成 a(n)，awful 和 outgoing 都以元音音素开头，冠词帮不上忙，要靠句意判断。\n**③ 逐项辨析**：A. awful 糟糕的、可怕的——贬义，与后文她热心鼓励 Betty 不符；B. clever 聪明的——与“喜欢和人交谈”没有直接联系；C. outgoing 外向的——与 shy 相反，又与 loved to talk with others 一致；D. boring 无聊的——贬义，不合语境。只有 C 符合。\n**④ 代入验证**：Fiona was an outgoing girl and she loved to talk with others.（Fiona 是个外向的女孩，她喜欢和别人交谈。）\n**结论**：官方答案：C。",
+          "knowledgePoint": "形容词辨析 · 性格对比（outgoing）",
+          "handout": {
+            "core": "quite different from（shy）Betty + loved to talk with others → outgoing。",
+            "trap": "a(n) 不能区分 awful 和 outgoing，必须看句意。",
+            "vocab": [
+              "outgoing adj. 外向的",
+              "awful adj. 糟糕的",
+              "clever adj. 聪明的"
+            ]
+          }
+        },
+        {
+          "num": 55,
+          "stem": "第 55 空：She encouraged Betty to ______.",
+          "options": [
+            "A. wait",
+            "B. change",
+            "C. help",
+            "D. spare"
+          ],
+          "answer": "B",
+          "analysis": "**① 语境**：外向的 Fiona 鼓励害羞的 Betty……，并对她说了一番“每个人都有能力让生活开满鲜花”的话。\n**② 空格要求**：encourage sb. to do sth.（鼓励某人做某事），空格填动词原形。第 4 段首句“After hearing Fiona's words, Betty began to change.”（听了 Fiona 的话以后，Betty 开始改变）原词复现 change；后文 Betty 去上戏剧课、交新朋友，都是“改变”的具体表现。\n**③ 逐项辨析**：A. wait 等待——与鼓励的内容无关；B. change 改变——与下文 began to change 原词复现；C. help 帮助——是 Fiona 在帮助 Betty，文中并没有鼓励 Betty 去帮助别人；D. spare 抽出（时间）、饶恕——不合语境。只有 B 符合。\n**④ 代入验证**：She encouraged Betty to change.（她鼓励 Betty 做出改变。）\n**结论**：官方答案：B。",
+          "knowledgePoint": "动词辨析 · 原词复现（change）",
+          "handout": {
+            "core": "下文 Betty began to change → 原词复现 change。",
+            "trap": "C 项 help 是 Fiona 的行为，不是她鼓励 Betty 去做的事。",
+            "vocab": [
+              "encourage sb to do sth 鼓励某人做某事",
+              "change v. 改变",
+              "spare v. 抽出（时间）"
+            ]
+          }
+        },
+        {
+          "num": 56,
+          "stem": "第 56 空：... but everyone has the ______ to make it full of flowers,\" she said to Betty.",
+          "options": [
+            "A. ability",
+            "B. feeling",
+            "C. problem",
+            "D. duty"
+          ],
+          "answer": "A",
+          "analysis": "**① 语境**：Fiona 鼓励 Betty：生活并不总像鲜花一样美丽，但每个人都有……让它开满鲜花。\n**② 空格要求**：空格是名词，后接不定式 to make it full of flowers，构成 have the ___ to do sth.；but 表示转折：生活不总是美好（客观情况），但每个人都“能够”让它变美好（主观能力）。\n**③ 逐项辨析**：A. ability 能力——have the ability to do sth.“有能力做某事”，符合鼓励的语气；B. feeling 感觉——“有感觉让生活开满鲜花”说不通；C. problem 问题——意思不通；D. duty 责任——“有责任”带有义务、强制的意味，与鼓励 Betty 相信自己的语境不符。只有 A 符合。\n**④ 代入验证**：\"Life isn't always as beautiful as flowers, but everyone has the ability to make it full of flowers,\" she said to Betty.（“生活并不总是像鲜花一样美丽，但每个人都有能力让它开满鲜花。”她对 Betty 说。）\n**结论**：官方答案：A。",
+          "knowledgePoint": "名词辨析 · have the ability to do sth.",
+          "handout": {
+            "core": "have the ability to do sth. 有能力做某事。",
+            "trap": "D 项 duty（责任）不符合鼓励别人的语气。",
+            "vocab": [
+              "ability n. 能力",
+              "be full of 充满",
+              "duty n. 责任"
+            ]
+          }
+        },
+        {
+          "num": 57,
+          "stem": "第 57 空：After hearing Fiona's ______, Betty began to change.",
+          "options": [
+            "A. news",
+            "B. songs",
+            "C. words",
+            "D. wishes"
+          ],
+          "answer": "C",
+          "analysis": "**① 语境**：Betty 听了 Fiona 的……之后开始改变。\n**② 空格要求**：空格是名词，作 hearing 的宾语，指上一段 Fiona 对 Betty 说的那番话：引号里的“Life isn't always as beautiful as flowers, but ...”以及“she said to Betty”。\n**③ 逐项辨析**：A. news 消息、新闻——Fiona 说的是鼓励的话，不是新闻；B. songs 歌曲——Fiona 并没有唱歌；C. words 话、言语——正是 Fiona 对 Betty 说的那番话，与 she said to Betty 对应；D. wishes 祝愿——引号内是道理和鼓励，不是祝福语。只有 C 符合。\n**④ 代入验证**：After hearing Fiona's words, Betty began to change.（听了 Fiona 的话以后，Betty 开始改变。）\n**结论**：官方答案：C。",
+          "knowledgePoint": "名词辨析 · 上文呼应（words）",
+          "handout": {
+            "core": "she said to Betty → Fiona's words（她说的话）。",
+            "trap": "D 项 wishes（祝愿）与引号里讲道理、鼓励的内容不符。",
+            "vocab": [
+              "words n. 话；言语",
+              "news n. 消息；新闻",
+              "wish n. 祝愿"
+            ]
+          }
+        },
+        {
+          "num": 58,
+          "stem": "第 58 空：She started going to a theater class and enjoyed ______ in the theater group.",
+          "options": [
+            "A. hunting",
+            "B. searching",
+            "C. describing",
+            "D. performing"
+          ],
+          "answer": "D",
+          "analysis": "**① 语境**：Betty 开始去上戏剧课，并且喜欢在戏剧社里……；下句说她的表演天赋开始显露。\n**② 空格要求**：enjoy 后接动名词（enjoy doing sth.）；地点是 in the theater group（在戏剧社里）；下句“her talent for acting began to shine”（她的表演天赋开始显露）中的 acting 提示空格与“表演”有关。\n**③ 逐项辨析**：A. hunting 打猎——与戏剧社无关；B. searching 搜寻——不合语境；C. describing 描述——不是戏剧社的主要活动，也引不出“表演天赋”；D. performing 表演——与 theater group 和后文 acting 呼应。只有 D 符合。\n**④ 代入验证**：She started going to a theater class and enjoyed performing in the theater group.（她开始去上戏剧课，并且喜欢在戏剧社里表演。）\n**结论**：官方答案：D。",
+          "knowledgePoint": "动词辨析 · enjoy doing（performing）",
+          "handout": {
+            "core": "theater group + 后文 talent for acting → performing。",
+            "trap": "enjoy 后接动名词，四个选项形式相同，只能靠语义区分。",
+            "vocab": [
+              "perform v. 表演",
+              "theater n. 戏剧；剧院",
+              "talent n. 天赋"
+            ]
+          }
+        },
+        {
+          "num": 59,
+          "stem": "第 59 空：However, new problems were ______ far away.",
+          "options": [
+            "A. always",
+            "B. usually",
+            "C. never",
+            "D. sometimes"
+          ],
+          "answer": "C",
+          "analysis": "**① 语境**：Betty 的表演天赋刚刚显露，However 一转：新的问题……；紧接着写她的成功让同学 Lisa 不高兴。\n**② 空格要求**：空格是频度副词，修饰 far away（离得远）。However 表示转折：前面一切顺利，后面出现了新麻烦（Lisa 不高兴）→ 新问题“并不遥远、很快就来了”。\n**③ 逐项辨析**：A. always 总是——“新问题总是很遥远”等于说没有新问题，与下文 Lisa 不高兴矛盾；B. usually 通常、D. sometimes 有时——都表示新问题多半或有时离得很远，同样与下文新问题马上出现不符；C. never 从不——“新问题从未远离”，即麻烦很快又出现了，与 However 的转折和下文一致。只有 C 符合。\n**④ 代入验证**：However, new problems were never far away.（然而，新的问题从未远离——麻烦很快又来了。）\n**结论**：官方答案：C。",
+          "knowledgePoint": "副词辨析 · 语篇逻辑（never far away）",
+          "handout": {
+            "core": "However 转折 + 下文出现新问题 → never far away（从未远离）。",
+            "trap": "always far away 意思是“总是很遥远”，正好说反了。",
+            "vocab": [
+              "far away 遥远",
+              "however adv. 然而",
+              "success n. 成功"
+            ]
+          }
+        },
+        {
+          "num": 60,
+          "stem": "第 60 空：Instead of trying to ______ her, Betty simply kept being friendly and showed her true self.",
+          "options": [
+            "A. show",
+            "B. please",
+            "C. miss",
+            "D. teach"
+          ],
+          "answer": "B",
+          "analysis": "**① 语境**：Lisa 因为 Betty 的成功而不高兴；Betty 没有刻意去……她，只是一直保持友善、展现真实的自己，最后两人成了朋友。\n**② 空格要求**：空格是动词原形（try to do sth.），宾语 her 指 Lisa。Instead of（而不是）表示前后对比：“刻意……她”↔“只是保持友善、做真实的自己”（simply kept being friendly and showed her true self）→ 空格应是一种刻意迎合别人、不够真实的做法。\n**③ 逐项辨析**：A. show 展示——show her 后缺少要展示的内容，意思不完整；B. please 使高兴、讨好——try to please sb.“设法讨好某人”，与 showed her true self（做真实的自己）形成对比；C. miss 想念、错过——不合语境；D. teach 教——与 Lisa 不高兴这个问题无关。只有 B 符合。\n**④ 代入验证**：Instead of trying to please her, Betty simply kept being friendly and showed her true self.（Betty 没有刻意去讨好她，只是一直保持友善，展现真实的自己。）\n**结论**：官方答案：B。",
+          "knowledgePoint": "动词辨析 · 熟词生义（please 讨好）",
+          "handout": {
+            "core": "Instead of trying to please her ↔ showed her true self（讨好 vs. 做真实的自己）。",
+            "trap": "please 在这里是动词“使高兴；讨好”，不是“请”。",
+            "vocab": [
+              "please v. 使高兴；讨好",
+              "instead of 而不是",
+              "true self 真实的自我"
+            ]
+          }
+        },
+        {
+          "num": 61,
+          "stem": "第 61 空：All the changes made Betty feel ______ every day.",
+          "options": [
+            "A. bored",
+            "B. nervous",
+            "C. calm",
+            "D. fresh"
+          ],
+          "answer": "D",
+          "analysis": "**① 语境**：Betty 与 Lisa 成了朋友，这一切变化让她每天都感到……；下句说她准备好尝试更多新事物、结交更多新朋友。\n**② 空格要求**：空格是形容词，作 feel 的表语（make sb. feel + adj.）。All the changes 都是积极的变化；下句 She was ready to try more new things and make more new friends 说明她精神饱满、充满朝气 → 感情色彩应为积极、有活力。\n**③ 逐项辨析**：A. bored 厌倦的、B. nervous 紧张的——都是消极情绪，与积极的变化矛盾；C. calm 平静的——虽不消极，但与下句“准备好尝试更多新事物、结交新朋友”的积极、有活力的状态衔接不上；D. fresh 精神饱满的、焕然一新的——每天都有新鲜感，正好引出下句的 try more new things。只有 D 最符合。\n**④ 代入验证**：All the changes made Betty feel fresh every day.（所有这些变化都让 Betty 每天都感到焕然一新、精神饱满。）\n**结论**：官方答案：D。",
+          "knowledgePoint": "形容词辨析 · 情感态度（fresh）",
+          "handout": {
+            "core": "积极的变化 + 下文 ready to try more new things → fresh（精神饱满的）。",
+            "trap": "C 项 calm 不是消极词，但表达不出“充满活力、乐于尝试”的状态。",
+            "vocab": [
+              "fresh adj. 精神饱满的；新鲜的",
+              "calm adj. 平静的",
+              "be ready to do sth 准备好做某事"
+            ]
+          }
+        },
+        {
+          "num": 62,
+          "stem": "第 62 空：Betty got good results from hard work ______ Mr Johnson, the town's movie maker, watched one of her plays.",
+          "options": [
+            "A. if",
+            "B. when",
+            "C. before",
+            "D. although"
+          ],
+          "answer": "B",
+          "analysis": "**① 语境**：镇上的电影制作人 Johnson 先生看了 Betty 的一场演出，非常欣赏，邀请她主演电影——这正是她努力的回报。\n**② 空格要求**：空格是连词，连接两个分句：“Betty 的努力有了好结果”与“Johnson 先生观看了她的一场戏剧”。两件事同时发生：就在 Johnson 先生观看演出的时候，她的努力得到了回报 → 需要表示时间的连词。\n**③ 逐项辨析**：A. if 如果——表示假设，而这里讲的是已经发生的事实（got、watched 都是一般过去时）；B. when 当……时——引导时间状语从句，符合句意；C. before 在……之前——“在他看演出之前就有了好结果”，与下句“他看后邀请她拍电影”的先后顺序不符；D. although 尽管——前后不是让步关系。只有 B 符合。\n**④ 代入验证**：Betty got good results from hard work when Mr Johnson, the town's movie maker, watched one of her plays.（镇上的电影制作人 Johnson 先生观看了她的一场戏剧演出，这时 Betty 的努力有了好结果。）\n**结论**：官方答案：B。",
+          "knowledgePoint": "连词辨析 · 时间状语从句（when）",
+          "handout": {
+            "core": "两个分句同时发生的已发生事实 → when 引导时间状语从句。",
+            "trap": "if 表示假设，不能用来叙述已经发生的事。",
+            "vocab": [
+              "result n. 结果",
+              "hard work 努力",
+              "movie maker 电影制作人"
+            ]
+          }
+        },
+        {
+          "num": 63,
+          "stem": "第 63 空：He ______ her acting so much that he invited her to star in his new movie.",
+          "options": [
+            "A. enjoyed",
+            "B. influenced",
+            "C. improved",
+            "D. wasted"
+          ],
+          "answer": "A",
+          "analysis": "**① 语境**：Johnson 先生看了 Betty 的演出后，邀请她在他的新电影中担任主演。\n**② 空格要求**：空格是谓语动词（一般过去时），宾语是 her acting（她的表演）；so much that 表示结果：因为非常……她的表演，所以邀请她主演 → 空格应表示“喜欢、欣赏”。\n**③ 逐项辨析**：A. enjoyed 欣赏、喜爱——非常欣赏她的表演才会邀请她主演，因果成立；B. influenced 影响——他是观众，谈不上“影响她的表演”；C. improved 改进——他只是看了一场戏，没有帮她改进表演；D. wasted 浪费——贬义，与“邀请她主演”矛盾。只有 A 符合。\n**④ 代入验证**：He enjoyed her acting so much that he invited her to star in his new movie.（他非常欣赏她的表演，于是邀请她在自己的新电影中担任主演。）\n**结论**：官方答案：A。",
+          "knowledgePoint": "动词辨析 · so ... that ... 因果（enjoyed）",
+          "handout": {
+            "core": "so much that 表结果：邀请她主演 ← 非常欣赏她的表演（enjoyed）。",
+            "trap": "B 项 influenced 不能说明“邀请主演”的原因。",
+            "vocab": [
+              "so ... that ... 如此……以至于",
+              "invite sb to do sth 邀请某人做某事",
+              "star in 主演"
+            ]
+          }
+        },
+        {
+          "num": 64,
+          "stem": "第 64 空：Betty ______ became more confident than before.",
+          "options": [
+            "A. easily",
+            "B. hardly",
+            "C. finally",
+            "D. wisely"
+          ],
+          "answer": "C",
+          "analysis": "**① 语境**：最后一段，故事的结局：Betty 变得比以前更自信了。\n**② 空格要求**：空格是副词，修饰 became more confident than before。全文中 Betty 从“害羞的壁花”到上戏剧课、交朋友、主演电影，经历了一系列变化，这里写的是变化的最终结果 → 需要表示“最终、终于”的词。\n**③ 逐项辨析**：A. easily 容易地——她的改变靠的是努力（hard work），还遇到过新问题（Lisa 不高兴），并不轻松；B. hardly 几乎不——句子会变成“几乎没有变得更自信”，与全文相反；C. finally 终于、最后——表示经过一系列变化后的结果；D. wisely 明智地——不能修饰“变得自信”。只有 C 符合。\n**④ 代入验证**：Betty finally became more confident than before.（Betty 终于变得比以前更加自信了。）\n**结论**：官方答案：C。",
+          "knowledgePoint": "副词辨析 · 故事结局（finally）",
+          "handout": {
+            "core": "经历一系列变化后的结果 → finally。",
+            "trap": "B 项 hardly 表否定，会让句意与全文相反。",
+            "vocab": [
+              "finally adv. 终于；最后",
+              "confident adj. 自信的",
+              "than before 比以前"
+            ]
+          }
+        },
+        {
+          "num": 65,
+          "stem": "第 65 空：Her ______ showed us that a great friend can help a lot and that anyone can be a better person.",
+          "options": [
+            "A. plan",
+            "B. story",
+            "C. danger",
+            "D. care"
+          ],
+          "answer": "B",
+          "analysis": "**① 语境**：全文最后一句点明主题：她的……告诉我们，一个好朋友能给人很大的帮助，而且任何人都能成为更好的人。\n**② 空格要求**：空格是名词，作 showed 的主语；能“告诉我们一个道理”的，是 Betty 从害羞到自信的整个经历，也就是她的故事。\n**③ 逐项辨析**：A. plan 计划——文中没有写 Betty 的计划；B. story 故事、经历——Betty 的整个成长经历正好说明这个道理；C. danger 危险——文中没有危险情节；D. care 关心——帮助 Betty 的是 Fiona，“Betty 的关心”体现不出“好朋友能帮大忙”。只有 B 符合。\n**④ 代入验证**：Her story showed us that a great friend can help a lot and that anyone can be a better person.（她的故事告诉我们：一个好朋友能给人很大的帮助，而且任何人都可以成为更好的自己。）\n**结论**：官方答案：B。",
+          "knowledgePoint": "名词辨析 · 结尾点题（story）",
+          "handout": {
+            "core": "结尾点题句：Her story showed us that ...（她的故事告诉我们……）。",
+            "trap": "D 项 care 容易联想到“朋友的关心”，但句子的主语是 Her（Betty），不是 Fiona。",
+            "vocab": [
+              "story n. 故事；经历",
+              "show v. 表明",
+              "danger n. 危险"
+            ]
+          }
+        }
       ],
-      handout: {
-        title: "完形填空专属讲义 · 熟词生义 please 与八上核心词汇",
-        corePoints: [
-          "第60题熟词生义：please 不仅是“请”，作动词更是“取悦、讨好”（try to please sb.）！八上/中考超高频考点！",
-          "第59题地道表达：new problems were never far away（新问题从未远离/接踵而至）。",
-          "高分金句摘抄：Life isn't always as beautiful as flowers, but everyone has the ability to make it full of flowers."
+      "handout": {
+        "title": "完形填空 · 人物成长故事的线索与熟词生义讲义",
+        "corePoints": [
+          "故事线：害羞少言的 Betty（51、52）→ 外向的邻居兼朋友 Fiona 鼓励她改变（53–57）→ 上戏剧课，表演天赋显露（58）→ 新问题：同学 Lisa 不高兴，Betty 不刻意讨好、真诚相待（59、60）→ 每天焕然一新（61）→ 被电影制作人看中（62、63）→ 终于变得自信，故事揭示道理（64、65）。",
+          "人物对比：shy（Betty）↔ outgoing（Fiona）；hardly talked to other people ↔ loved to talk with others。",
+          "原词复现：encouraged Betty to change → Betty began to change（55）；she said to Betty → Fiona's words（57）；performing ↔ acting（58）。",
+          "逻辑词：However（59 转折）、Instead of（60 对比）、when（62 时间）、so ... that ...（63 因果）。",
+          "熟词生义：please 作动词意为“使高兴；讨好”（try to please sb.）；fresh 形容人时意为“精神饱满的”；star 作动词，star in 意为“主演”。"
         ],
-        vocabulary: [
-          "encourage sb. to do 鼓励某人做某事",
-          "instead of doing 而不是做……",
-          "have the ability to do 有能力做……",
-          "confident adj. 自信的"
+        "vocabulary": [
+          "shy 害羞的",
+          "hardly 几乎不",
+          "wallflower 壁花（聚会中不合群、受冷落的人）",
+          "outgoing 外向的",
+          "encourage sb to do sth 鼓励某人做某事",
+          "ability 能力",
+          "be full of 充满",
+          "theater 戏剧；剧院",
+          "perform 表演",
+          "talent 天赋",
+          "instead of 而不是",
+          "please 使高兴；讨好",
+          "invite sb to do sth 邀请某人做某事",
+          "star in 主演",
+          "confident 自信的"
         ],
-        tips: "八年级完形非常强调“情感线索 + 熟词生义”，遇到看似眼熟却放在动词位置的词（如 please, star in 主演），要迅速反应其动词词义！"
-      }
+        "tips": "先通读全文，抓住人物性格和情感变化（害羞 → 改变 → 自信）；拿不准的空到前后文找原词复现、同义词或对比词，再把选项代回原句检查句意。"
+      },
+      "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题所给的四个选项中选出可以填入空白处的最佳选项。",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Betty lived in a small town.",
+          "zh": "Betty 住在一个小镇上。",
+          "words": [
+            {
+              "w": "town",
+              "pos": "n.",
+              "zh": "城镇；小镇"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Beautiful flowers were everywhere in the town.",
+          "zh": "镇上到处都是美丽的花。",
+          "words": [
+            {
+              "w": "everywhere",
+              "pos": "adv.",
+              "zh": "到处"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Betty was a [[51|shy]] girl with few words in front of people.",
+          "zh": "Betty 是个害羞的女孩，在别人面前话很少。",
+          "words": [
+            {
+              "w": "shy",
+              "pos": "adj.",
+              "zh": "害羞的"
+            },
+            {
+              "w": "few",
+              "pos": "adj.",
+              "zh": "很少的；几乎没有的"
+            },
+            {
+              "w": "in front of",
+              "pos": "phr.",
+              "zh": "在……面前"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "And she hardly [[52|talked to]] other people around her.",
+          "zh": "而且她几乎不和身边的人说话。",
+          "words": [
+            {
+              "w": "hardly",
+              "pos": "adv.",
+              "zh": "几乎不"
+            },
+            {
+              "w": "talk to",
+              "pos": "phr.",
+              "zh": "和……说话"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She felt like a wallflower that always stayed quiet in the dark.",
+          "zh": "她觉得自己就像一朵“壁花”，总是安安静静地待在暗处。",
+          "words": [
+            {
+              "w": "feel like",
+              "pos": "phr.",
+              "zh": "感觉像……"
+            },
+            {
+              "w": "wallflower",
+              "pos": "n.",
+              "zh": "壁花（比喻聚会中不合群、受冷落的人）"
+            },
+            {
+              "w": "quiet",
+              "pos": "adj.",
+              "zh": "安静的"
+            },
+            {
+              "w": "in the dark",
+              "pos": "phr.",
+              "zh": "在黑暗中；在暗处"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "However, Fiona, her neighbor and [[53|friend]], was quite different from her.",
+          "zh": "然而，她的邻居兼朋友 Fiona 却和她截然不同。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
+            },
+            {
+              "w": "neighbor",
+              "pos": "n.",
+              "zh": "邻居"
+            },
+            {
+              "w": "be different from",
+              "pos": "phr.",
+              "zh": "与……不同"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Fiona was a(n) [[54|outgoing]] girl and she loved to talk with others.",
+          "zh": "Fiona 是个外向的女孩，她喜欢和别人交谈。",
+          "words": [
+            {
+              "w": "outgoing",
+              "pos": "adj.",
+              "zh": "外向的；开朗的"
+            },
+            {
+              "w": "talk with",
+              "pos": "phr.",
+              "zh": "与……交谈"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She encouraged Betty to [[55|change]].",
+          "zh": "她鼓励 Betty 做出改变。",
+          "words": [
+            {
+              "w": "encourage sb to do sth",
+              "pos": "phr.",
+              "zh": "鼓励某人做某事"
+            },
+            {
+              "w": "change",
+              "pos": "v.",
+              "zh": "改变"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"Life isn't always as beautiful as flowers, but everyone has the [[56|ability]] to make it full of flowers,\" she said to Betty.",
+          "zh": "“生活并不总是像鲜花一样美丽，但每个人都有能力让它开满鲜花。”她对 Betty 说。",
+          "words": [
+            {
+              "w": "as ... as ...",
+              "pos": "phr.",
+              "zh": "和……一样"
+            },
+            {
+              "w": "ability",
+              "pos": "n.",
+              "zh": "能力（have the ability to do sth 有能力做某事）"
+            },
+            {
+              "w": "be full of",
+              "pos": "phr.",
+              "zh": "充满"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "After hearing Fiona's [[57|words]], Betty began to change.",
+          "zh": "听了 Fiona 的话以后，Betty 开始改变。",
+          "words": [
+            {
+              "w": "words",
+              "pos": "n.",
+              "zh": "话；言语（复数）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She started going to a theater class and enjoyed [[58|performing]] in the theater group.",
+          "zh": "她开始去上戏剧课，并且喜欢在戏剧社里表演。",
+          "words": [
+            {
+              "w": "theater",
+              "pos": "n.",
+              "zh": "戏剧；剧院"
+            },
+            {
+              "w": "enjoy doing sth",
+              "pos": "phr.",
+              "zh": "喜欢做某事"
+            },
+            {
+              "w": "perform",
+              "pos": "v.",
+              "zh": "表演"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Day by day, her talent (天赋) for acting began to shine.",
+          "zh": "一天天过去，她的表演天赋开始显露光芒。",
+          "words": [
+            {
+              "w": "day by day",
+              "pos": "phr.",
+              "zh": "一天天地；逐日"
+            },
+            {
+              "w": "talent",
+              "pos": "n.",
+              "zh": "天赋；才能"
+            },
+            {
+              "w": "acting",
+              "pos": "n.",
+              "zh": "表演"
+            },
+            {
+              "w": "shine",
+              "pos": "v.",
+              "zh": "发光；显露才华"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "However, new problems were [[59|never]] far away.",
+          "zh": "然而，新的问题从未远离（麻烦很快又来了）。",
+          "words": [
+            {
+              "w": "far away",
+              "pos": "phr.",
+              "zh": "遥远；在远处"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Betty's success made one of her classmates, Lisa, unhappy.",
+          "zh": "Betty 的成功让她的一个同学 Lisa 很不高兴。",
+          "words": [
+            {
+              "w": "success",
+              "pos": "n.",
+              "zh": "成功"
+            },
+            {
+              "w": "make sb + adj.",
+              "pos": "phr.",
+              "zh": "使某人……"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Instead of trying to [[60|please]] her, Betty simply kept being friendly and showed her true self.",
+          "zh": "Betty 没有刻意去讨好她，只是一直保持友善，展现真实的自己。",
+          "words": [
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "please",
+              "pos": "v.",
+              "zh": "使高兴；讨好"
+            },
+            {
+              "w": "keep doing sth",
+              "pos": "phr.",
+              "zh": "一直做某事"
+            },
+            {
+              "w": "friendly",
+              "pos": "adj.",
+              "zh": "友好的"
+            },
+            {
+              "w": "true self",
+              "pos": "phr.",
+              "zh": "真实的自我"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Finally they became friends.",
+          "zh": "最后，她们成了朋友。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "All the changes made Betty feel [[61|fresh]] every day.",
+          "zh": "所有这些变化都让 Betty 每天都感到焕然一新、精神饱满。",
+          "words": [
+            {
+              "w": "make sb do sth",
+              "pos": "phr.",
+              "zh": "让某人做某事"
+            },
+            {
+              "w": "fresh",
+              "pos": "adj.",
+              "zh": "精神饱满的；焕然一新的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "She was ready to try more new things and make more new friends.",
+          "zh": "她已经准备好去尝试更多新事物，结交更多新朋友。",
+          "words": [
+            {
+              "w": "be ready to do sth",
+              "pos": "phr.",
+              "zh": "准备好做某事"
+            },
+            {
+              "w": "make friends",
+              "pos": "phr.",
+              "zh": "交朋友"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Betty got good results from hard work [[62|when]] Mr Johnson, the town's movie maker, watched one of her plays.",
+          "zh": "镇上的电影制作人 Johnson 先生观看了她的一场戏剧演出，这时 Betty 的努力有了好结果。",
+          "words": [
+            {
+              "w": "result",
+              "pos": "n.",
+              "zh": "结果；成果"
+            },
+            {
+              "w": "hard work",
+              "pos": "phr.",
+              "zh": "努力；辛勤工作"
+            },
+            {
+              "w": "movie maker",
+              "pos": "phr.",
+              "zh": "电影制作人"
+            },
+            {
+              "w": "play",
+              "pos": "n.",
+              "zh": "戏剧"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "He [[63|enjoyed]] her acting so much that he invited her to star in his new movie.",
+          "zh": "他非常欣赏她的表演，于是邀请她在自己的新电影中担任主演。",
+          "words": [
+            {
+              "w": "so ... that ...",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            },
+            {
+              "w": "invite sb to do sth",
+              "pos": "phr.",
+              "zh": "邀请某人做某事"
+            },
+            {
+              "w": "star in",
+              "pos": "phr.",
+              "zh": "主演"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Betty's big day arrived.",
+          "zh": "Betty 的大日子到来了。",
+          "words": [
+            {
+              "w": "big day",
+              "pos": "phr.",
+              "zh": "重要的日子；大日子"
+            },
+            {
+              "w": "arrive",
+              "pos": "v.",
+              "zh": "到来；到达"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "People were happy to see her movie.",
+          "zh": "人们很高兴看到她的电影。",
+          "words": [
+            {
+              "w": "be happy to do sth",
+              "pos": "phr.",
+              "zh": "乐于做某事；高兴做某事"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Betty [[64|finally]] became more confident than before.",
+          "zh": "Betty 终于变得比以前更加自信了。",
+          "words": [
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "终于；最后"
+            },
+            {
+              "w": "confident",
+              "pos": "adj.",
+              "zh": "自信的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Her [[65|story]] showed us that a great friend can help a lot and that anyone can be a better person.",
+          "zh": "她的故事告诉我们：一个好朋友能给人很大的帮助，而且任何人都可以成为更好的自己。",
+          "words": [
+            {
+              "w": "story",
+              "pos": "n.",
+              "zh": "故事；经历"
+            },
+            {
+              "w": "show",
+              "pos": "v.",
+              "zh": "表明；显示"
+            },
+            {
+              "w": "anyone",
+              "pos": "pron.",
+              "zh": "任何人"
+            }
+          ]
+        }
+      ]
     },
     {
-      id: "sec-fill",
-      title: "五、阅读填空 · 第一次包饺子（共10小题，每小题1.5分，满分15分）",
-      type: "fill",
-      passage: "The dumpling is one of the ___66___ (popular) foods in China. The people in a family often get together to make dumplings on New Year's Eve. Yesterday I decided ___67___ (make) this delicious food for my family. That was the first time that I had made dumplings. Rolling out (擀薄) dumpling wrappers (面皮) and making dumpling filling were difficult for me.\n\nFirst, some meat, one cabbage and one carrot were necessary. Second, mum ___68___ (teach) me to cut up the meat and vegetables so that I could ___69___ (easy) make the dumpling filling with those pieces by adding some salt and pepper. ___70___ (three), I put the finished dumpling filling in a bowl. Fourth, I was going to make the dough (面团). Fifth, I cut the dough into small ___71___ (piece), and then made them into round ones. Sixth, I put the filling in the center of a dumpling wrapper one ___72___ one, and folded the dumpling wrappers up. Lastly, I put the dumplings into the pot and cooked ___73___ (they) for a few minutes. In this way, I cooked delicious dumplings.\n\n___74___ it was difficult for me to make dumplings for the first time, I still found the fun of cooking. And I thought it was ___75___ interesting experience.",
-      questions: [
-        { num: 66, stem: "第 66 空 (popular)", answer: "most popular", analysis: "最高级黄金句型 one of the + 形容词最高级 + 可数名词复数，多音节词 popular 最高级为 most popular。", keyPoint: "one of the + 最高级 + 复数！" },
-        { num: 67, stem: "第 67 空 (make)", answer: "to make", analysis: "固定搭配 decide to do sth.（决定做某事），故填 to make。（注：原卷答案页印刷笔误为 to take，结合原文提示词 make 与句意应严格为 to make！）", keyPoint: "decide to do sth. 决定做某事。" },
-        { num: 68, stem: "第 68 空 (teach)", answer: "taught", analysis: "全文叙述昨天（Yesterday）包饺子的经历，用一般过去时，teach 的不规则过去式为 taught。", keyPoint: "不规则动词过去式：teach → taught。" },
-        { num: 69, stem: "第 69 空 (easy)", answer: "easily", analysis: "修饰动词 make，形容词 easy 变副词改 y 为 i 加 ly → easily。", keyPoint: "形容词变副词：easy → easily。" },
-        { num: 70, stem: "第 70 空 (three)", answer: "Third", analysis: "承接前文 First、Second 及后文 Fourth、Fifth，表示“第三”，用序数词且位于句首首字母大写：Third。", keyPoint: "序数词 + 句首大写提醒！" },
-        { num: 71, stem: "第 71 空 (piece)", answer: "pieces", analysis: "把面团切成许多小块，可数名词 piece 用复数形式 pieces。", keyPoint: "cut ... into small pieces。" },
-        { num: 72, stem: "第 72 空（无提示词）", answer: "by", analysis: "固定短语 one by one（一个接一个地）。", keyPoint: "固定介词短语：one by one。" },
-        { num: 73, stem: "第 73 空 (they)", answer: "them", analysis: "作动词 cooked 的宾语，主格 they 变为宾格 them。", keyPoint: "动词后接代词宾格。" },
-        { num: 74, stem: "第 74 空（无提示词）", answer: "Although|Though", analysis: "句意：“虽然”第一次包饺子很难，但我依然体会到了烹饪的乐趣，表让步用 Although 或 Though（注意句首大写，且不能与 but 连用！）。", keyPoint: "让步状语从句：Although / Though（不与 but 连用）。" },
-        { num: 75, stem: "第 75 空（无提示词）", answer: "an", analysis: "experience 表“一次经历”时为可数名词，interesting 以元音音素开头，故用不定冠词 an。", keyPoint: "熟词可数性：experience 作“经历”可数（an interesting experience），作“经验”不可数！" }
+      "id": "sec-fill",
+      "title": "五、阅读填空",
+      "type": "fill",
+      "passage": "The dumpling is one of the ___66___ (popular) foods in China. The people in a family often get together to make dumplings on New Year's Eve. Yesterday I decided ___67___ (make) this delicious food for my family. That was the first time that I had made dumplings. Rolling out (擀薄) dumpling wrappers (面皮) and making dumpling filling were difficult for me.\n\nFirst, some meat, one cabbage and one carrot were necessary. Second, mum ___68___ (teach) me to cut up the meat and vegetables so that I could ___69___ (easy) make the dumpling filling with those pieces by adding some salt and pepper. ___70___ (three), I put the finished dumpling filling in a bowl. Fourth, I was going to make the dough (面团). Fifth, I cut the dough into small ___71___ (piece), and then made them into round ones. Sixth, I put the filling in the center of a dumpling wrapper one ___72___ one, and folded the dumpling wrappers up. Lastly, I put the dumplings into the pot and cooked ___73___ (they) for a few minutes. In this way, I cooked delicious dumplings.\n\n___74___ it was difficult for me to make dumplings for the first time, I still found the fun of cooking. And I thought it was ___75___ interesting experience.",
+      "questions": [
+        {
+          "num": 66,
+          "stem": "第 66 空：The dumpling is one of the ______ (popular) foods in China.",
+          "answer": "most popular",
+          "analysis": "**① 句子结构**：主干是 The dumpling is one of the ___ foods（饺子是……食物之一）；空格在 the 和复数名词 foods 之间，作定语修饰 foods，in China 是比较的范围。\n**② 判断形式**：one of the + 形容词最高级 + 可数名词复数，表示“最……的……之一”。popular 是多音节形容词，最高级在前面加 most，不能加 -est。\n**③ 得出答案**：popular → most popular。空前已经有 the，空格里不要再写 the。\n**④ 代入验证**：The dumpling is one of the most popular foods in China.（饺子是中国最受欢迎的食物之一。）\n**结论**：官方答案：most popular。",
+          "knowledgePoint": "阅读填空 · 形容词最高级（one of the + 最高级 + 复数名词）",
+          "handout": {
+            "core": "one of the + 最高级 + 复数名词；多音节词最高级加 most。",
+            "trap": "空前已有 the，不要写成 the most popular；也不能写成 popularest。",
+            "vocab": [
+              "popular adj. 受欢迎的",
+              "dumpling n. 饺子"
+            ]
+          },
+          "accept": [
+            "most popular"
+          ]
+        },
+        {
+          "num": 67,
+          "stem": "第 67 空：Yesterday I decided ______ (make) this delicious food for my family.",
+          "answer": "to make",
+          "analysis": "**① 句子结构**：主干是 I decided ___ this delicious food；decided 是谓语动词，空格作 decided 的宾语，this delicious food 是 make 的宾语。\n**② 判断形式**：decide to do sth.“决定做某事”，decide 后面接动词不定式作宾语，不能接动词原形或 -ing 形式。\n**③ 得出答案**：make → to make。\n**④ 代入验证**：Yesterday I decided to make this delicious food for my family.（昨天，我决定为家人做这种美食。）\n**结论**：官方答案：to make。",
+          "knowledgePoint": "阅读填空 · 非谓语动词（decide to do sth.）",
+          "handout": {
+            "core": "decide to do sth. 决定做某事。",
+            "trap": "decided 已经是谓语，空格不能再填 made。",
+            "vocab": [
+              "decide to do sth 决定做某事",
+              "delicious adj. 美味的"
+            ]
+          },
+          "accept": [
+            "to make"
+          ]
+        },
+        {
+          "num": 68,
+          "stem": "第 68 空：Second, mum ______ (teach) me to cut up the meat and vegetables ...",
+          "answer": "taught",
+          "analysis": "**① 句子结构**：Second, mum ___ me to cut up the meat and vegetables ...；mum 是主语，空格作谓语，构成 teach sb. to do sth.（教某人做某事）。\n**② 判断形式**：文章写的是 Yesterday（昨天）第一次包饺子的经过，上下文的 decided、were、put、cut、folded 都是一般过去时 → 这里也用一般过去时。teach 是不规则动词。\n**③ 得出答案**：teach → taught（不规则变化，不能写成 teached）。\n**④ 代入验证**：Second, mum taught me to cut up the meat and vegetables ...（第二，妈妈教我把肉和蔬菜切碎……）\n**结论**：官方答案：taught。",
+          "knowledgePoint": "阅读填空 · 一般过去时（不规则动词 teach → taught）",
+          "handout": {
+            "core": "全文讲昨天的事 → 一般过去时；teach → taught。",
+            "trap": "teach 是不规则动词，写成 teached 不得分。",
+            "vocab": [
+              "teach sb to do sth 教某人做某事",
+              "cut up 切碎"
+            ]
+          },
+          "accept": [
+            "taught"
+          ]
+        },
+        {
+          "num": 69,
+          "stem": "第 69 空：... so that I could ______ (easy) make the dumpling filling with those pieces ...",
+          "answer": "easily",
+          "analysis": "**① 句子结构**：so that 引导目的状语从句：I could ___ make the dumpling filling ...；主语 I，谓语 could make，空格位于情态动词 could 和实义动词 make 之间，作状语。\n**② 判断形式**：修饰动词 make 要用副词，表示“轻松地调馅”。easy 是以“辅音字母 + y”结尾的形容词，变副词时改 y 为 i 再加 -ly。\n**③ 得出答案**：easy → easily。\n**④ 代入验证**：... so that I could easily make the dumpling filling with those pieces by adding some salt and pepper.（……这样我就能用这些碎块，再加点盐和胡椒粉，轻松地调好饺子馅。）\n**结论**：官方答案：easily。",
+          "knowledgePoint": "阅读填空 · 副词修饰动词（easy → easily）",
+          "handout": {
+            "core": "修饰动词用副词：easy → easily。",
+            "trap": "不要写成 easyly；改 y 为 i 再加 -ly。",
+            "vocab": [
+              "easily adv. 轻松地",
+              "so that 以便"
+            ]
+          },
+          "accept": [
+            "easily"
+          ]
+        },
+        {
+          "num": 70,
+          "stem": "第 70 空：______ (three), I put the finished dumpling filling in a bowl.",
+          "answer": "Third",
+          "analysis": "**① 句子结构**：___, I put the finished dumpling filling in a bowl.；空格位于句首，后面有逗号，是表示步骤先后的状语。\n**② 判断形式**：上文有 First、Second，下文有 Fourth、Fifth、Sixth、Lastly，是按步骤排序 → 这里是第三步，要用序数词；位于句首，首字母大写。\n**③ 得出答案**：three（基数词）→ third（序数词，不规则变化）→ 句首大写为 Third。\n**④ 代入验证**：Third, I put the finished dumpling filling in a bowl.（第三，我把调好的饺子馅放进碗里。）\n**结论**：官方答案：Third。",
+          "knowledgePoint": "阅读填空 · 序数词（three → Third，句首大写）",
+          "handout": {
+            "core": "First, Second, ___, Fourth → 序数词 Third。",
+            "trap": "third 是不规则变化，不能写成 threeth；在句首要大写。",
+            "vocab": [
+              "third num. 第三",
+              "bowl n. 碗"
+            ]
+          },
+          "accept": [
+            "Third"
+          ]
+        },
+        {
+          "num": 71,
+          "stem": "第 71 空：Fifth, I cut the dough into small ______ (piece), and then made them into round ones.",
+          "answer": "pieces",
+          "analysis": "**① 句子结构**：I cut the dough into small ___；cut ... into ...“把……切成……”，空格作介词 into 的宾语，被形容词 small 修饰。\n**② 判断形式**：piece 是可数名词；面团被切成许多小块，后面又用复数代词 them 指代这些小块（made them into round ones）→ 用复数。\n**③ 得出答案**：piece → pieces（直接加 -s）。\n**④ 代入验证**：Fifth, I cut the dough into small pieces, and then made them into round ones.（第五，我把面团切成小块，然后把它们擀成圆形的面皮。）\n**结论**：官方答案：pieces。",
+          "knowledgePoint": "阅读填空 · 可数名词复数（piece → pieces）",
+          "handout": {
+            "core": "后文 them 指代 → 复数 pieces。",
+            "trap": "small 前没有 a，且后文用 them，单数 piece 不对。",
+            "vocab": [
+              "piece n. 块；片",
+              "dough n. 面团"
+            ]
+          },
+          "accept": [
+            "pieces"
+          ]
+        },
+        {
+          "num": 72,
+          "stem": "第 72 空：Sixth, I put the filling in the center of a dumpling wrapper one ______ one ...",
+          "answer": "by",
+          "analysis": "**① 句子结构**：I put the filling in the center of a dumpling wrapper one ___ one, and folded the dumpling wrappers up.；空格在 one 和 one 之间，“one ___ one”整体作方式状语。\n**② 判断形式**：本空没有提示词，考查固定短语。one by one 意为“一个接一个地、逐个地”，符合往饺子皮里一个个放馅的动作。\n**③ 得出答案**：one by one → 填介词 by。\n**④ 代入验证**：Sixth, I put the filling in the center of a dumpling wrapper one by one, and folded the dumpling wrappers up.（第六，我把馅一个接一个地放在饺子皮的中间，再把饺子皮对折包好。）\n**结论**：官方答案：by。",
+          "knowledgePoint": "阅读填空 · 固定短语（one by one）",
+          "handout": {
+            "core": "one by one 一个接一个地。",
+            "trap": "不要填 after（one after another 才是“一个接一个”的另一种说法）。",
+            "vocab": [
+              "one by one 一个接一个地",
+              "fold up 折起来"
+            ]
+          },
+          "accept": [
+            "by"
+          ]
+        },
+        {
+          "num": 73,
+          "stem": "第 73 空：Lastly, I put the dumplings into the pot and cooked ______ (they) for a few minutes.",
+          "answer": "them",
+          "analysis": "**① 句子结构**：... and cooked ___ for a few minutes；cooked 是及物动词，空格作它的宾语，指代前面的 the dumplings。\n**② 判断形式**：在动词后作宾语要用人称代词的宾格；指代复数名词 dumplings，用第三人称复数。\n**③ 得出答案**：they（主格）→ them（宾格）。\n**④ 代入验证**：Lastly, I put the dumplings into the pot and cooked them for a few minutes.（最后，我把饺子放进锅里，煮了几分钟。）\n**结论**：官方答案：them。",
+          "knowledgePoint": "阅读填空 · 人称代词宾格（they → them）",
+          "handout": {
+            "core": "动词后作宾语用宾格：they → them。",
+            "trap": "不要写成 their（形容词性物主代词）或 theirs。",
+            "vocab": [
+              "pot n. 锅",
+              "lastly adv. 最后"
+            ]
+          },
+          "accept": [
+            "them"
+          ]
+        },
+        {
+          "num": 74,
+          "stem": "第 74 空：______ it was difficult for me to make dumplings for the first time, I still found the fun of cooking.",
+          "answer": "Although",
+          "analysis": "**① 句子结构**：___ it was difficult for me to make dumplings for the first time, I still found the fun of cooking.；逗号前后是两个完整的分句，空格处需要一个引导状语从句的连词。\n**② 判断形式**：前半句“第一次包饺子对我来说很难”与后半句“我仍然体会到了烹饪的乐趣”是让步关系，still（仍然）是提示词 → 用 although / though（虽然）；位于句首，首字母大写。英语中 although / though 不能与 but 连用，本句后半句也没有 but。\n**③ 得出答案**：Although（或 Though）。\n**④ 代入验证**：Although it was difficult for me to make dumplings for the first time, I still found the fun of cooking.（虽然第一次包饺子对我来说很难，但我仍然体会到了烹饪的乐趣。）\n**结论**：官方答案：Although / Though。",
+          "knowledgePoint": "阅读填空 · 让步状语从句（Although / Though）",
+          "handout": {
+            "core": "“难 …… 仍然有乐趣”是让步关系 → Although / Though。",
+            "trap": "不能填 But（会与后半句构成“但是……，我仍然……”，句子不完整）；句首要大写。",
+            "vocab": [
+              "although conj. 虽然",
+              "still adv. 仍然",
+              "fun n. 乐趣"
+            ]
+          },
+          "accept": [
+            "Although",
+            "Though"
+          ]
+        },
+        {
+          "num": 75,
+          "stem": "第 75 空：And I thought it was ______ interesting experience.",
+          "answer": "an",
+          "analysis": "**① 句子结构**：And I thought (that) it was ___ interesting experience.；宾语从句 it was ___ interesting experience 中，空格在形容词 interesting 前，作名词 experience 的限定词。\n**② 判断形式**：本空没有提示词。experience 表示“一次经历”时是可数名词，这里是单数，泛指“一次有趣的经历”，前面需要不定冠词；紧跟的 interesting 以元音音素 /ɪ/ 开头 → 用 an。\n**③ 得出答案**：an。\n**④ 代入验证**：And I thought it was an interesting experience.（而且我觉得那是一次有趣的经历。）\n**结论**：官方答案：an。",
+          "knowledgePoint": "阅读填空 · 不定冠词（an）",
+          "handout": {
+            "core": "experience 作“经历”讲可数；元音音素前用 an。",
+            "trap": "experience 作“经验”讲是不可数名词，作“经历”讲是可数名词，这里是后者。",
+            "vocab": [
+              "experience n. 经历；经验",
+              "interesting adj. 有趣的"
+            ]
+          },
+          "accept": [
+            "an"
+          ]
+        }
       ],
-      handout: {
-        title: "阅读填空专属讲义 · 八上核心语法大集合",
-        corePoints: [
-          "最高级结构：one of the + 最高级 + 复数名词（one of the most popular foods）。",
-          "不规则过去式：teach → taught（极易错拼成 teached！）。",
-          "大小写预警：第70题 Third、第74题 Although/Though 均在句首，首字母不大写会扣分！",
-          "一词两性：experience（经验[U] vs. 经历[C] → an interesting experience）。"
+      "handout": {
+        "title": "阅读填空 · 十空语法考点总结",
+        "corePoints": [
+          "形容词与副词：one of the + 形容词最高级 + 可数名词复数（66 most popular）；修饰动词用副词（69 easy → easily，改 y 为 i 加 -ly）。",
+          "动词：decide to do sth.（67 to make）；全文写“昨天”第一次包饺子，用一般过去时，teach → taught（68，不规则变化）。",
+          "数词与名词：表示步骤顺序用序数词，句首首字母大写（70 Third）；可数名词表示多个用复数（71 small pieces）。",
+          "代词与固定短语：作及物动词的宾语用宾格（73 they → them）；one by one 一个接一个地（72）。",
+          "连词与冠词：前后是让步关系用 Although / Though，不能再与 but 连用（74）；元音音素前用 an（75 an interesting experience）。"
         ],
-        vocabulary: [
-          "decide to do 决定做",
+        "vocabulary": [
+          "dumpling 饺子",
+          "New Year's Eve 除夕",
+          "decide to do sth 决定做某事",
+          "roll out 擀薄",
+          "wrapper （饺子）皮",
+          "filling 馅",
+          "cabbage 卷心菜",
+          "carrot 胡萝卜",
           "cut up 切碎",
-          "one by one 一个接一个",
-          "in this way 用这种方式"
+          "so that 以便",
+          "pepper 胡椒粉",
+          "dough 面团",
+          "one by one 一个接一个地",
+          "fold up 折起来",
+          "in this way 用这种方法",
+          "experience 经历"
         ],
-        tips: "八年级阅读填空最爱考“形容词最高级 + 不规则过去式 + 让步连词 Although + 句首大写”，这4个点每次考完都要逐一复查！"
-      }
+        "tips": "做完后把答案放回原句通读一遍，重点检查三处：时态（Yesterday → 一般过去时）、单复数（small pieces）、句首大写（Third、Although）。"
+      },
+      "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内所给单词的正确形式。",
+      "translation": [
+        {
+          "para": 1,
+          "en": "The dumpling is one of the [[66|most popular]] foods in China.",
+          "zh": "饺子是中国最受欢迎的食物之一。",
+          "words": [
+            {
+              "w": "dumpling",
+              "pos": "n.",
+              "zh": "饺子"
+            },
+            {
+              "w": "one of the most popular",
+              "pos": "phr.",
+              "zh": "最受欢迎的……之一（one of the + 最高级 + 复数名词）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The people in a family often get together to make dumplings on New Year's Eve.",
+          "zh": "除夕夜，一家人常常聚在一起包饺子。",
+          "words": [
+            {
+              "w": "get together",
+              "pos": "phr.",
+              "zh": "聚在一起"
+            },
+            {
+              "w": "make dumplings",
+              "pos": "phr.",
+              "zh": "包饺子"
+            },
+            {
+              "w": "New Year's Eve",
+              "pos": "n.",
+              "zh": "除夕"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Yesterday I decided [[67|to make]] this delicious food for my family.",
+          "zh": "昨天，我决定为家人做这种美食。",
+          "words": [
+            {
+              "w": "decide to do sth",
+              "pos": "phr.",
+              "zh": "决定做某事"
+            },
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "美味的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "That was the first time that I had made dumplings.",
+          "zh": "那是我第一次包饺子。",
+          "words": [
+            {
+              "w": "the first time",
+              "pos": "phr.",
+              "zh": "第一次"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Rolling out (擀薄) dumpling wrappers (面皮) and making dumpling filling were difficult for me.",
+          "zh": "擀饺子皮和调饺子馅对我来说都很难。",
+          "words": [
+            {
+              "w": "roll out",
+              "pos": "phr.",
+              "zh": "擀薄；擀开"
+            },
+            {
+              "w": "wrapper",
+              "pos": "n.",
+              "zh": "包装纸；（饺子）皮"
+            },
+            {
+              "w": "filling",
+              "pos": "n.",
+              "zh": "馅"
+            },
+            {
+              "w": "difficult",
+              "pos": "adj.",
+              "zh": "困难的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "First, some meat, one cabbage and one carrot were necessary.",
+          "zh": "首先，需要准备一些肉、一棵卷心菜和一根胡萝卜。",
+          "words": [
+            {
+              "w": "cabbage",
+              "pos": "n.",
+              "zh": "卷心菜"
+            },
+            {
+              "w": "carrot",
+              "pos": "n.",
+              "zh": "胡萝卜"
+            },
+            {
+              "w": "necessary",
+              "pos": "adj.",
+              "zh": "必需的；必要的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Second, mum [[68|taught]] me to cut up the meat and vegetables so that I could [[69|easily]] make the dumpling filling with those pieces by adding some salt and pepper.",
+          "zh": "第二，妈妈教我把肉和蔬菜切碎，这样我就能用这些碎块，再加点盐和胡椒粉，轻松地调好饺子馅。",
+          "words": [
+            {
+              "w": "teach sb to do sth",
+              "pos": "phr.",
+              "zh": "教某人做某事"
+            },
+            {
+              "w": "cut up",
+              "pos": "phr.",
+              "zh": "切碎"
+            },
+            {
+              "w": "so that",
+              "pos": "conj.",
+              "zh": "以便；为了"
+            },
+            {
+              "w": "easily",
+              "pos": "adv.",
+              "zh": "轻松地；容易地"
+            },
+            {
+              "w": "add",
+              "pos": "v.",
+              "zh": "加；添加"
+            },
+            {
+              "w": "pepper",
+              "pos": "n.",
+              "zh": "胡椒粉"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[70|Third]], I put the finished dumpling filling in a bowl.",
+          "zh": "第三，我把调好的饺子馅放进碗里。",
+          "words": [
+            {
+              "w": "third",
+              "pos": "num.",
+              "zh": "第三"
+            },
+            {
+              "w": "finished",
+              "pos": "adj.",
+              "zh": "完成的；做好的"
+            },
+            {
+              "w": "bowl",
+              "pos": "n.",
+              "zh": "碗"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Fourth, I was going to make the dough (面团).",
+          "zh": "第四，我要和面团了。",
+          "words": [
+            {
+              "w": "fourth",
+              "pos": "num.",
+              "zh": "第四"
+            },
+            {
+              "w": "dough",
+              "pos": "n.",
+              "zh": "面团"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Fifth, I cut the dough into small [[71|pieces]], and then made them into round ones.",
+          "zh": "第五，我把面团切成小块，然后把它们擀成圆形的面皮。",
+          "words": [
+            {
+              "w": "cut ... into ...",
+              "pos": "phr.",
+              "zh": "把……切成……"
+            },
+            {
+              "w": "piece",
+              "pos": "n.",
+              "zh": "块；片"
+            },
+            {
+              "w": "make ... into ...",
+              "pos": "phr.",
+              "zh": "把……做成……"
+            },
+            {
+              "w": "round",
+              "pos": "adj.",
+              "zh": "圆形的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Sixth, I put the filling in the center of a dumpling wrapper one [[72|by]] one, and folded the dumpling wrappers up.",
+          "zh": "第六，我把馅一个接一个地放在饺子皮的中间，再把饺子皮对折包好。",
+          "words": [
+            {
+              "w": "center",
+              "pos": "n.",
+              "zh": "中心；中间"
+            },
+            {
+              "w": "one by one",
+              "pos": "phr.",
+              "zh": "一个接一个地"
+            },
+            {
+              "w": "fold up",
+              "pos": "phr.",
+              "zh": "折叠；折起来"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Lastly, I put the dumplings into the pot and cooked [[73|them]] for a few minutes.",
+          "zh": "最后，我把饺子放进锅里，煮了几分钟。",
+          "words": [
+            {
+              "w": "lastly",
+              "pos": "adv.",
+              "zh": "最后"
+            },
+            {
+              "w": "pot",
+              "pos": "n.",
+              "zh": "锅"
+            },
+            {
+              "w": "a few",
+              "pos": "phr.",
+              "zh": "几个；一些"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In this way, I cooked delicious dumplings.",
+          "zh": "就这样，我煮出了美味的饺子。",
+          "words": [
+            {
+              "w": "in this way",
+              "pos": "phr.",
+              "zh": "用这种方法；就这样"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[74|Although]] it was difficult for me to make dumplings for the first time, I still found the fun of cooking.",
+          "zh": "虽然第一次包饺子对我来说很难，但我仍然体会到了烹饪的乐趣。",
+          "words": [
+            {
+              "w": "although",
+              "pos": "conj.",
+              "zh": "虽然；尽管"
+            },
+            {
+              "w": "for the first time",
+              "pos": "phr.",
+              "zh": "第一次（作状语）"
+            },
+            {
+              "w": "find",
+              "pos": "v.",
+              "zh": "发现；体会到"
+            },
+            {
+              "w": "still",
+              "pos": "adv.",
+              "zh": "仍然"
+            },
+            {
+              "w": "fun",
+              "pos": "n.",
+              "zh": "乐趣"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "And I thought it was [[75|an]] interesting experience.",
+          "zh": "而且我觉得那是一次有趣的经历。",
+          "words": [
+            {
+              "w": "experience",
+              "pos": "n.",
+              "zh": "经历（可数）；经验（不可数）"
+            }
+          ]
+        }
+      ]
     },
     {
-      id: "sec-situation",
-      title: "六、情境运用（共5小题，每小题2分，满分10分）",
-      type: "fill",
-      instruction: "根据图片情景描述，用一个完整的英语句子提问或应答。",
-      questions: [
-        { num: 76, stem: "【图片情景：把牛奶倒入装有面粉的碗中】\nA: What's the next step in making the cake?\nB: ________________________.", answer: "The next step is to pour the milk into the flour|Pour the milk into the flour", analysis: "“把牛奶倒入面粉里”用八上美食制作单元核心短语 pour ... into ...：The next step is to pour the milk into the flour.", keyPoint: "固定短语：pour the milk into the flour。" },
-        { num: 77, stem: "【图片情景：妈妈让 Tom 帮忙往墙上挂相框照片】\nA: Tom, ________________________?\nB: OK, mom. I'm coming.", answer: "can you help me hang up the photo|could you help me hang up the photo|can you help me put up the photo", analysis: "礼貌请求帮助用 can/could you help me (to) do sth.?；挂照片为 hang up the photo（注意句中 Tom 后面已有逗号，can 首字母小写！）。", keyPoint: "短语：hang up the photo；注意逗号后首字母小写。" },
-        { num: 78, stem: "【图片情景：一把中国传统折扇】\nA: Did you buy anything special in Sichuan?\nB: Yes. ________________________.", answer: "I bought a folding fan", analysis: "问句用一般过去时 Did you buy...?，回答务必用 buy 的过去式 bought！折扇为 a folding fan。", keyPoint: "时态一致：Did → bought！八上新教材词块 folding fan（折扇）。" },
-        { num: 79, stem: "【图片情景：田径跑道上 Max 跑在 Henry 前面】\nA: ________________________?\nB: No, Max runs faster than him.", answer: "Does Henry run as fast as Max", analysis: "答语“No, Max runs faster than him.”反推问句是问“Henry 跑得和 Max 一样快吗？”，用同级比较 as + 副词原级 + as，一般现在时三单用 Does 提问。", keyPoint: "同级比较：Does Henry run as fast as Max?" },
-        { num: 80, stem: "【图片情景：未来室内有很多机器人正在服务与打扫】\nA: What will the future be like?\nB: ________________________.", answer: "There will be more robots", analysis: "问句用一般将来时 will，回答未来景象用 There be 句型的将来时：There will be more robots.", keyPoint: "There be 一般将来时：There will be...（绝不能写成 There will have!）。" }
+      "id": "sec-situation",
+      "title": "六、情境运用（共5小题，每小题2分，满分10分）",
+      "type": "fill",
+      "instruction": "根据图片情景描述，用一个完整的英语句子提问或应答。",
+      "questions": [
+        {
+          "num": 76,
+          "stem": "【图片情景：把牛奶倒入装有面粉的碗中】\nA: What's the next step in making the cake?\nB: ________________________.",
+          "answer": "The next step is to pour the milk into the flour.",
+          "analysis": "**① 情境**：图中是把牛奶倒进装有面粉的碗里。A 问：“What's the next step in making the cake?”（做蛋糕的下一步是什么？）B 要说出这一步。\n**② 句型**：回答步骤可以用“The next step is to do sth.”（下一步是做某事），is to 后接动词原形；也可以直接用祈使句。“把牛奶倒进面粉里”用 pour ... into ...；milk 和 flour 都是不可数名词，前面可以用 the 特指，不能加 -s。\n**③ 参考表达**：The next step is to pour the milk into the flour. / Pour the milk into the flour. / Next, pour the milk into the flour.\n官方参考答案：The next step is to pour the milk into the flour. / Pour the milk into the flour.",
+          "knowledgePoint": "情境运用 · 描述步骤（pour ... into ...）",
+          "handout": {
+            "core": "问步骤 → The next step is to + 动词原形 / 祈使句；倒入 = pour ... into ...。",
+            "trap": "milk、flour 是不可数名词，不能写成 milks、flours。",
+            "vocab": [
+              "pour ... into ... 把……倒入……",
+              "flour n. 面粉",
+              "step n. 步骤"
+            ]
+          },
+          "accept": [
+            "The next step is to pour the milk into the flour.",
+            "The next step is to pour milk into the flour.",
+            "The next step is to pour some milk into the flour.",
+            "The next step is pouring the milk into the flour.",
+            "The next step is to pour the milk into the bowl.",
+            "The next step is to add the milk to the flour.",
+            "Pour the milk into the flour.",
+            "Pour milk into the flour.",
+            "Pour some milk into the flour.",
+            "Pour the milk into the bowl.",
+            "Next, pour the milk into the flour.",
+            "Then pour the milk into the flour.",
+            "Add the milk to the flour.",
+            "We should pour the milk into the flour.",
+            "We need to pour the milk into the flour.",
+            "You should pour the milk into the flour."
+          ]
+        },
+        {
+          "num": 77,
+          "stem": "【图片情景：妈妈让 Tom 帮忙往墙上挂相框照片】\nA: Tom, ________________________?\nB: OK, mom. I'm coming.",
+          "answer": "can you help me hang up the photo",
+          "analysis": "**① 情境**：图中妈妈请 Tom 帮忙把相框里的照片挂到墙上。A（妈妈）先叫“Tom,”，B 回答“OK, mom. I'm coming.”（好的，妈妈，我来了。）——说明 A 在请 Tom 帮忙。\n**② 句型**：请求帮助用一般疑问句 Can / Could you help me (to) do sth.?，could 语气更委婉；“把照片挂起来”用 hang up the photo / put up the photo（也可说 hang the photo on the wall）。空格前已有“Tom,”，can 不在句首，首字母小写；句末用问号。\n**③ 参考表达**：can you help me hang up the photo? / could you help me put up the photo? / could you please help me hang the photo on the wall?\n官方参考答案：can you help me hang up the photo? / could you help me hang up the photo? / can you help me put up the photo?",
+          "knowledgePoint": "情境运用 · 请求帮助（Can / Could you help me ...?）",
+          "handout": {
+            "core": "请求帮助：Can / Could you help me (to) do sth.?；挂照片 = hang up the photo。",
+            "trap": "help me 后接动词原形或 to do，不能写成 help me hanging。",
+            "vocab": [
+              "hang up 挂起",
+              "put up 挂起；张贴",
+              "photo n. 照片"
+            ]
+          },
+          "accept": [
+            "can you help me hang up the photo",
+            "could you help me hang up the photo",
+            "can you help me put up the photo",
+            "could you help me put up the photo",
+            "can you help me to hang up the photo",
+            "could you help me to hang up the photo",
+            "can you help me hang the photo up",
+            "could you help me hang the photo up",
+            "can you help me hang the photo on the wall",
+            "could you help me hang the photo on the wall",
+            "can you help me put the photo on the wall",
+            "could you help me put the photo on the wall",
+            "can you help me hang up the picture",
+            "could you help me hang up the picture",
+            "can you please help me hang up the photo",
+            "could you please help me hang up the photo",
+            "can you come and help me hang up the photo",
+            "could you come and help me hang up the photo",
+            "will you help me hang up the photo",
+            "can you hang up the photo for me",
+            "could you hang up the photo for me",
+            "can you put up the photo for me",
+            "could you put up the photo for me"
+          ]
+        },
+        {
+          "num": 78,
+          "stem": "【图片情景：一把中国传统折扇】\nA: Did you buy anything special in Sichuan?\nB: Yes. ________________________.",
+          "answer": "I bought a folding fan",
+          "analysis": "**① 情境**：图中是一把中国传统折扇。A 问：“Did you buy anything special in Sichuan?”（你在四川买了什么特别的东西吗？）B 先答 Yes，接着要说出买了什么。\n**② 句型**：问句是一般过去时 Did you buy ...?，回答也要用一般过去时：I bought + 物品；buy 的过去式是不规则的 bought（不能写成 buyed）。“折扇”是 folding fan，可数名词单数，前面加 a。\n**③ 参考表达**：I bought a folding fan. / I bought a Chinese folding fan. / I bought a folding fan there.\n官方参考答案：I bought a folding fan.",
+          "knowledgePoint": "情境运用 · 一般过去时（buy → bought）",
+          "handout": {
+            "core": "Did you buy ...? → I bought ...（buy 的过去式 bought）。",
+            "trap": "bought 不要写成 buyed 或 brought（bring 的过去式）。",
+            "vocab": [
+              "folding fan 折扇",
+              "buy v. 买（过去式 bought）",
+              "special adj. 特别的"
+            ]
+          },
+          "accept": [
+            "I bought a folding fan",
+            "I bought a folding fan.",
+            "I bought a Chinese folding fan.",
+            "I bought a traditional folding fan.",
+            "I bought a beautiful folding fan.",
+            "I bought a folding fan there.",
+            "I bought a folding fan in Sichuan.",
+            "I bought a traditional Chinese fan.",
+            "I bought a Chinese fan.",
+            "I bought a fan.",
+            "I bought a fan there.",
+            "I got a folding fan."
+          ]
+        },
+        {
+          "num": 79,
+          "stem": "【图片情景：田径跑道上 Max 跑在 Henry 前面】\nA: ________________________?\nB: No, Max runs faster than him.",
+          "answer": "Does Henry run as fast as Max",
+          "analysis": "**① 情境**：图中田径跑道上 Max 跑在 Henry 前面。B 答：“No, Max runs faster than him.”（不，Max 跑得比他快。）\n**② 句型**：答语以 No 开头，说明问句是一般疑问句；him 指 Henry，所以问句要问“Henry 跑得和 Max 一样快吗？”。答语用一般现在时 runs，主语 Henry 是第三人称单数，问句用 Does Henry run ...?（Does 后动词用原形 run）；同级比较用 as + 副词原级 + as。\n**③ 参考表达**：Does Henry run as fast as Max? / Does Henry run faster than Max? / Is Henry as fast as Max?\n官方参考答案：Does Henry run as fast as Max?",
+          "knowledgePoint": "情境运用 · 由答语反推问句（as ... as 同级比较）",
+          "handout": {
+            "core": "No, Max runs faster than him. → Does Henry run as fast as Max?",
+            "trap": "Does 后面用动词原形 run，不能写成 runs；as ... as 中间用原级 fast。",
+            "vocab": [
+              "as fast as 和……一样快",
+              "faster than 比……快",
+              "run v. 跑"
+            ]
+          },
+          "accept": [
+            "Does Henry run as fast as Max",
+            "Does Henry run as fast as Max?",
+            "Does Henry run as quickly as Max?",
+            "Does Henry run faster than Max?",
+            "Does Henry run more quickly than Max?",
+            "Is Henry as fast as Max?",
+            "Is Henry faster than Max?"
+          ]
+        },
+        {
+          "num": 80,
+          "stem": "【图片情景：未来室内有很多机器人正在服务与打扫】\nA: What will the future be like?\nB: ________________________.",
+          "answer": "There will be more robots.",
+          "analysis": "**① 情境**：图中是未来的室内，许多机器人在为人服务、打扫卫生。A 问：“What will the future be like?”（未来会是什么样子？）\n**② 句型**：问句用一般将来时 will，回答也用一般将来时。描述“将会有……”用 there be 句型的将来时 There will be + 名词（不能说 There will have）；图中机器人很多，robot 用复数 robots。\n**③ 参考表达**：There will be more robots. / There will be more robots in people's homes. / Robots will help people do housework.\n官方参考答案：There will be more robots.",
+          "knowledgePoint": "情境运用 · 一般将来时（There will be ...）",
+          "handout": {
+            "core": "将来“有”→ There will be + 名词。",
+            "trap": "不能写成 There will have；robots 要用复数。",
+            "vocab": [
+              "robot n. 机器人",
+              "future n. 未来",
+              "There will be ... 将会有……"
+            ]
+          },
+          "accept": [
+            "There will be more robots.",
+            "There will be more robots in the future.",
+            "There will be more and more robots.",
+            "There will be many robots.",
+            "There will be lots of robots.",
+            "There will be a lot of robots.",
+            "There will be more robots in people's homes.",
+            "There will be more robots at home.",
+            "There will be robots in every home.",
+            "There will be more robots to help people.",
+            "There will be more robots to help us.",
+            "There are going to be more robots.",
+            "Robots will do housework for people.",
+            "Robots will help people do housework.",
+            "Robots will help us do housework.",
+            "Robots will do the housework."
+          ]
+        }
       ],
-      handout: {
-        title: "情境运用专属讲义 · 八上五大王牌句型",
-        corePoints: [
-          "1. 美食制作：pour ... into ...（把……倒入……）。",
-          "2. 礼貌请求：can/could you help me hang up the photo?（挂照片）。",
-          "3. 一般过去时：buy → bought（折扇 a folding fan）。",
-          "4. 同级比较：as + adj./adv.原级 + as（run as fast as）。",
-          "5. 将来存在句：There will be ...（切忌中式英语 There will have!）。"
+      "handout": {
+        "title": "情境运用 · 看图写句五大句型",
+        "corePoints": [
+          "三步法：① 看图找关键词（牛奶和面粉、墙上的照片、折扇、跑道上的两个人、机器人）；② 看对话中另一句话，确定句型和时态；③ 写出完整的句子，注意大小写、单复数和句末标点。",
+          "问步骤 → The next step is to do sth. 或直接用祈使句（76 pour the milk into the flour）。",
+          "请求帮助 → Can / Could you help me (to) do sth.?（77 hang up the photo）；空格前已有“Tom,”时，can 不在句首，要小写。",
+          "Did 提问 → 一般过去时回答：buy → bought（78）；由答语反推问句：No, Max runs faster than him. → Does Henry run as fast as Max?（79）。",
+          "将来时的存在句：There will be + 名词（80 There will be more robots.），不能说 There will have。"
         ],
-        vocabulary: [
+        "vocabulary": [
+          "step 步骤",
           "pour ... into ... 把……倒入……",
+          "flour 面粉",
           "hang up 挂起",
+          "put up 挂起；张贴",
+          "photo 照片",
           "folding fan 折扇",
-          "There will be 将会有"
+          "as fast as 和……一样快",
+          "faster than 比……快",
+          "robot 机器人",
+          "There will be ... 将会有……"
         ],
-        tips: "76-80题简直是把八年级上册每一个单元的核心语法都考了一遍，这5个句型一定要全部默写过关！"
-      }
+        "tips": "本站已收录多种常见的正确写法用于自动判分；如果你的写法意思正确却被判错，请对照参考答案检查时态、单复数和介词。"
+      },
+      "subtitle": "共5小题，每小题2分，满分10分。根据图片情景描述，用一个完整的英语句子提问或应答。"
     },
     {
-      id: "sec-writing",
-      title: "七、书面表达 · 《Hello, 2026!》（年度汉字“韧”主题，满分25分）",
-      type: "writing",
-      instruction: "岁末之际，“韧”字在“汉语盘点 2025”活动中当选年度国内字。于个人而言，“韧”是直面挫折时的不放弃，是遭遇困难时的不退缩。学校英语报正在举办以 \"Hello, 2026!\" 为题的征文活动，请你写一篇英语短文投稿（词数100左右）。\n内容包括：\n(1) 结合你过去一年的收获或不足，阐述对“韧”字的理解；\n(2) 说明个人新年决心，并阐明立下决心的原因以及你计划如何实现。",
-      modelEssay: "Hello, 2026!\n\nThe word \"Ren\", which means resilience in English, was chosen as the Chinese Character of the Year in 2025. It means never giving up when facing difficulties. Looking back at my past year, I realize that resilience is what I lacked most. When I struggled with math problems or felt tired during sports, I often wanted to give up. But resilience teaches us to keep trying.\n\nIn 2026, I am going to be more resilient. I plan to improve my math and keep healthy because both a sharp mind and a strong body matter for my future. To achieve this, I will practice math every day and run for 30 minutes three times a week. Whenever I face challenges, I will remind myself: \"Don't stop!\"\n\nWith resilience as my guide, I believe I can turn my wishes into real actions and make progress step by step.",
-      handout: {
-        title: "书面表达专属讲义 · 年度热词“韧”+ 新年决心高分模板",
-        corePoints: [
-          "核心主题词翻译：“韧” = resilience (n.) / resilient (adj.)；也可以用地道初中表达 never giving up when facing difficulties 解释，避免生僻词失误。",
-          "高分句型 1（回顾与反思）：Looking back at my past year, I realize that ...（回顾过去一年，我意识到……）。",
-          "高分句型 2（新年决心三件套）：① I am going to / I plan to ...（决心）；② because ...（原因）；③ To achieve this, I will ...（具体做法）。",
-          "高分结尾金句：I believe I can turn my wishes into real actions and make progress step by step."
+      "id": "sec-writing",
+      "title": "七、书面表达 · Hello, 2026!（满分25分）",
+      "type": "writing",
+      "instruction": "岁末之际，“韧”字在“汉语盘点 2025”活动中当选年度国内字。于个人而言，“韧”是直面挫折时的不放弃，是遭遇困难时的不退缩。学校英语报正在举办以 \"Hello, 2026!\" 为题的征文活动，请你写一篇英语短文投稿（词数100左右）。\n内容包括：\n(1) 结合你过去一年的收获或不足，阐述对“韧”字的理解；\n(2) 说明个人新年决心，并阐明立下决心的原因以及你计划如何实现。",
+      "modelEssay": "Hello, 2026!\n\nThe word \"Ren\", which means resilience in English, was chosen as the Chinese Character of the Year in 2025. It means never giving up when facing difficulties. Looking back at my past year, I realize that resilience is what I lacked most. When I struggled with math problems or felt tired during sports, I often wanted to give up. But resilience teaches us to keep trying.\n\nIn 2026, I am going to be more resilient. I plan to improve my math and keep healthy because both a sharp mind and a strong body matter for my future. To achieve this, I will practice math every day and run for 30 minutes three times a week. Whenever I face challenges, I will remind myself: \"Don't stop!\"\n\nWith resilience as my guide, I believe I can turn my wishes into real actions and make progress step by step.",
+      "handout": {
+        "title": "书面表达《Hello, 2026!》· 审题、结构与高分句型",
+        "corePoints": [
+          "审题要点：① 结合自己过去一年的收获或不足，谈对“韧”的理解；② 写出个人新年决心；③ 说明立下决心的原因；④ 说明计划如何实现。四点缺一不可，词数 100 左右。",
+          "三段式结构：第一段点题并回顾 2025（“韧”当选年度字，意思是 never giving up when facing difficulties；结合自己的不足或收获）→ 第二段写 2026 的决心、原因和做法 → 第三段表决心、收尾。",
+          "“韧”的表达：resilience (n.) / resilient (adj.)；不会这两个词时，用 never give up、keep trying、not be afraid of difficulties 解释，同样能把意思说清楚。",
+          "高分句型：Looking back at my past year, I realize that ...；I plan to ... because ...；To achieve this, I will ...；Whenever I face challenges, I will remind myself ...；I believe I can turn my wishes into real actions.",
+          "范文亮点：which 引导的非限制性定语从句（The word \"Ren\", which means resilience in English, ...）、what 引导的表语从句（what I lacked most）、both ... and ...、step by step 首尾呼应“韧”的主题。"
         ],
-        vocabulary: [
-          "look back at 回顾",
+        "vocabulary": [
+          "resilience 韧性",
+          "resilient 坚韧的；有韧性的",
           "give up 放弃",
+          "face difficulties 面对困难",
+          "look back at 回顾",
+          "realize 意识到",
+          "struggle with 与……斗争；为……发愁",
           "keep trying 坚持尝试",
-          "turn ... into ... 把……变成……",
-          "step by step 一步步地"
+          "improve 提高",
+          "achieve 实现",
+          "challenge 挑战",
+          "remind 提醒",
+          "make progress 取得进步",
+          "step by step 一步一步地"
         ],
-        tips: "时态切换是本题拿高分的关键：第一段回顾2025年用**一般过去时**（struggled, felt, wanted）；第二段写2026年决心用**一般将来时**（am going to / will / plan to）！"
-      }
+        "tips": "时态是得分关键：回顾过去一年用一般过去时（struggled, felt, wanted），新年决心用一般将来时或表计划的结构（am going to / will / plan to），谈对“韧”的理解用一般现在时。范文约 146 词，考场上可删去部分细节，控制在 100 词左右。"
+      },
+      "subtitle": "满分25分 · 词数100左右",
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Hello, 2026!",
+          "zh": "你好，2026！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The word \"Ren\", which means resilience in English, was chosen as the Chinese Character of the Year in 2025.",
+          "zh": "“韧”字在英语中意为 resilience（韧性），它在 2025 年被评选为年度汉字。",
+          "words": [
+            {
+              "w": "resilience",
+              "pos": "n.",
+              "zh": "韧性；恢复力"
+            },
+            {
+              "w": "be chosen as",
+              "pos": "phr.",
+              "zh": "被选为"
+            },
+            {
+              "w": "character",
+              "pos": "n.",
+              "zh": "（汉）字"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It means never giving up when facing difficulties.",
+          "zh": "它的意思是在面对困难时永不放弃。",
+          "words": [
+            {
+              "w": "give up",
+              "pos": "phr.",
+              "zh": "放弃"
+            },
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对"
+            },
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Looking back at my past year, I realize that resilience is what I lacked most.",
+          "zh": "回顾过去的一年，我意识到韧性正是我最缺少的东西。",
+          "words": [
+            {
+              "w": "look back at",
+              "pos": "phr.",
+              "zh": "回顾"
+            },
+            {
+              "w": "realize",
+              "pos": "v.",
+              "zh": "意识到"
+            },
+            {
+              "w": "lack",
+              "pos": "v.",
+              "zh": "缺少；缺乏"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When I struggled with math problems or felt tired during sports, I often wanted to give up.",
+          "zh": "当我为数学难题苦苦挣扎，或者运动时感到疲惫时，我常常想要放弃。",
+          "words": [
+            {
+              "w": "struggle with",
+              "pos": "phr.",
+              "zh": "与……斗争；为……发愁"
+            },
+            {
+              "w": "tired",
+              "pos": "adj.",
+              "zh": "疲倦的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But resilience teaches us to keep trying.",
+          "zh": "但韧性教会我们要坚持不懈地尝试。",
+          "words": [
+            {
+              "w": "keep trying",
+              "pos": "phr.",
+              "zh": "坚持尝试；不断努力"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In 2026, I am going to be more resilient.",
+          "zh": "2026 年，我要变得更有韧性。",
+          "words": [
+            {
+              "w": "resilient",
+              "pos": "adj.",
+              "zh": "坚韧的；有韧性的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I plan to improve my math and keep healthy because both a sharp mind and a strong body matter for my future.",
+          "zh": "我计划提高数学成绩并保持健康，因为敏捷的头脑和强健的身体对我的未来都很重要。",
+          "words": [
+            {
+              "w": "plan to do sth",
+              "pos": "phr.",
+              "zh": "计划做某事"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改进"
+            },
+            {
+              "w": "keep healthy",
+              "pos": "phr.",
+              "zh": "保持健康"
+            },
+            {
+              "w": "sharp",
+              "pos": "adj.",
+              "zh": "敏锐的；敏捷的"
+            },
+            {
+              "w": "matter",
+              "pos": "v.",
+              "zh": "要紧；有关系"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "To achieve this, I will practice math every day and run for 30 minutes three times a week.",
+          "zh": "为了实现这个目标，我会每天练习数学，并且每周跑步三次，每次 30 分钟。",
+          "words": [
+            {
+              "w": "achieve",
+              "pos": "v.",
+              "zh": "实现；达到"
+            },
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Whenever I face challenges, I will remind myself: \"Don't stop!\"",
+          "zh": "每当遇到挑战时，我都会提醒自己：“别停下！”",
+          "words": [
+            {
+              "w": "whenever",
+              "pos": "conj.",
+              "zh": "每当；无论何时"
+            },
+            {
+              "w": "challenge",
+              "pos": "n.",
+              "zh": "挑战"
+            },
+            {
+              "w": "remind",
+              "pos": "v.",
+              "zh": "提醒"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "With resilience as my guide, I believe I can turn my wishes into real actions and make progress step by step.",
+          "zh": "以韧性为指引，我相信自己能把愿望变成实际行动，一步一步地取得进步。",
+          "words": [
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "指引；向导"
+            },
+            {
+              "w": "turn ... into ...",
+              "pos": "phr.",
+              "zh": "把……变成……"
+            },
+            {
+              "w": "action",
+              "pos": "n.",
+              "zh": "行动"
+            },
+            {
+              "w": "make progress",
+              "pos": "phr.",
+              "zh": "取得进步"
+            },
+            {
+              "w": "step by step",
+              "pos": "phr.",
+              "zh": "一步一步地；逐步地"
+            }
+          ]
+        }
+      ]
     }
   ]
 });
