@@ -1,185 +1,4650 @@
-// 2025.11 济南市市中区七年级上学期期中英语真题（全卷逐字原卷重建 + 5张超清配图 + 官方参考答案与范文）
-window.EXAM_PAPERS = window.EXAM_PAPERS || [];
-window.EXAM_PAPERS.push({
-  id: "jn-7-eng-a-shizhong-mid-2025",
-  title: "2025.11 济南市市中区七年级上学期期中英语试题（含官方答案）",
-  district: "市中区",
-  grade: "七年级上册",
-  subject: "英语",
-  year: 2025,
-  term: "期中",
-  totalScore: 150,
-  duration: 120,
-  sourceNote: "2025-2026 学年第一学期七年级期中学业质量监测英语试题（2025.11 · 市中区，原卷 PDF 全文核校，含笔试官方参考答案及范文；原卷未附听力答案）",
-  sections: [
+// 2025.11 济南市市中区七年级上学期期中英语试题（含官方答案） —— 全卷官方答案 + 逐题精析 + 大题名师讲义
+// 数据格式：window.JINAN_PAPERS（大题 id、题号与原桥接版完全一致，已保存的作答进度与错题本不受影响）
+window.JINAN_PAPERS = window.JINAN_PAPERS || [];
+window.JINAN_PAPERS.push({
+  "id": "jn-7-eng-a-shizhong-mid-2025",
+  "title": "2025.11 济南市市中区七年级上学期期中英语试题（含官方答案）",
+  "shortTitle": "2025市中区七年级英语",
+  "stage": "zhongkao",
+  "grade": "七年级",
+  "term": "上册期中",
+  "subject": "英语",
+  "year": "2025",
+  "district": "市中区",
+  "sourceOrg": "济南市市中区教研室",
+  "totalScore": 150,
+  "duration": 120,
+  "summary": "2025.11 济南市市中区七年级上学期期中英语：听力 20 题（原卷未附听力答案）；阅读理解 A 篇学校平面图、B 篇调查问卷、C 篇侦探故事；阅读还原（家庭成员）；图文匹配（农场动植物）；补全对话；完形填空《浪浪山小妖怪》；看图填词与词形变化；连词组句；书面表达“给交换生 Jim 的欢迎邮件”。",
+  "sourceNote": "2025-2026 学年第一学期七年级期中学业质量监测英语试题（2025.11 · 市中区，原卷 PDF 全文核校，含笔试官方参考答案及范文；原卷未附听力答案）",
+  "sections": [
     {
-      name: "第一部分 听力（含原卷完整题干选项，共20小题；每小题1.5分，满分30分）",
-      questions: [
-        { num: "听1", type: "choice", score: 1.5, text: "听录音，选出句子中所包含的信息。", options: ["A. new", "B. use", "C. cute"] },
-        { num: "听2", type: "choice", score: 1.5, text: "听录音，选出句子中所包含的信息。", options: ["A. lunch", "B. fun", "C. fine"] },
-        { num: "听3", type: "choice", score: 1.5, text: "听录音，选出句子中所包含的信息。", options: ["A. section", "B. information", "C. conversation"] },
-        { num: "听4", type: "choice", score: 1.5, text: "听录音，选出句子中所包含的信息。", options: ["A. any other", "B. each other", "C. the other"] },
-        { num: "听5", type: "choice", score: 1.5, text: "听录音，选出句子中所包含的信息。", options: ["A. lots of", "B. a lot", "C. a lot of"] },
-        { num: "听6", type: "choice", score: 1.5, text: "听句子，选出最佳应答。", options: ["A. My cat.", "B. My cousin.", "C. My grandparents."] },
-        { num: "听7", type: "choice", score: 1.5, text: "听句子，选出最佳应答。", options: ["A. They are white.", "B. They are my watches.", "C. They are on the table."] },
-        { num: "听8", type: "choice", score: 1.5, text: "听句子，选出最佳应答。", options: ["A. Thank you.", "B. The same to you.", "C. All right."] },
-        { num: "听9", type: "choice", score: 1.5, text: "听句子，选出最佳应答。", options: ["A. Yes, it's Teng Fei.", "B. It's my mother's.", "C. It's my uncle."] },
-        { num: "听10", type: "choice", score: 1.5, text: "听句子，选出最佳应答。", options: ["A. Yes, they are.", "B. No, they aren't.", "C. Yes, there are."] },
-        { num: "听11", type: "choice", score: 1.5, text: "Who are the people in the first photo?", options: ["A. Lily's parents.", "B. Lily's grandparents.", "C. Lily's brothers."] },
-        { num: "听12", type: "choice", score: 1.5, text: "What's Lily's little brother's name?", options: ["A. Jack.", "B. Mike.", "C. Tom."] },
-        { num: "听13", type: "choice", score: 1.5, text: "How many people are there in Lily's family?", options: ["A. Five.", "B. Six.", "C. Seven."] },
-        { num: "听14", type: "choice", score: 1.5, text: "Where is the Chinese book?", options: ["A. On Tony's desk.", "B. On Mary's desk.", "C. On the teacher's desk."] },
-        { num: "听15", type: "choice", score: 1.5, text: "What's the relationship between the two speakers?", options: ["A. Classmates.", "B. Teacher and student.", "C. Father and daughter."] },
-        { num: "听16", type: "choice", score: 1.5, text: "How old is Karen?", options: ["A. 13.", "B. 14.", "C. 15."] },
-        { num: "听17", type: "choice", score: 1.5, text: "Where do David and his family live?", options: ["A. In Beijing.", "B. In New York.", "C. In London."] },
-        { num: "听18", type: "choice", score: 1.5, text: "What can Sarah do well?", options: ["A. Speak Chinese.", "B. Play basketball.", "C. Sing and dance."] },
-        { num: "听19", type: "choice", score: 1.5, text: "What does Wang Hao like?", options: ["A. Staying at home on weekends.", "B. Playing on his grandparents' farm.", "C. Watching sports games with friends."] },
-        { num: "听20", type: "choice", score: 1.5, text: "Who are from the same country?", options: ["A. David and Sarah.", "B. Karen and Wang Hao.", "C. Karen and David."] }
-      ]
-    },
-    {
-      name: "第二部分 阅读 · 第一节 阅读理解（共15小题；每小题2分，满分30分）",
-      questions: [
+      "id": "sec-0",
+      "title": "第一部分 听力（共20小题）",
+      "type": "mcq",
+      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出句子中所包含的信息；6–10 题听句子选出最佳应答；11–20 题听对话或短文回答问题。本卷未附录音与听力答案，本部分暂不判分。",
+      "questions": [
         {
-          num: "1", type: "choice", score: 2,
-          passageTitle: "A 篇 · School Map",
-          passageVisual: "eng7a_sz25_map",
-          passage: "Here is a map of a school. The four-way arrow (↔↕) shows the four <u>directions</u>. Look in front of you, there is a tall building. Students have lunch in it from Monday to Friday.",
-          text: "1. What does the underlined word \"directions\" mean?",
-          options: ["A. 方向", "B. 方法", "C. 方案", "D. 方块"],
-          answer: "A"
+          "id": "听1",
+          "stem": "听录音，选出句子中所包含的信息。",
+          "options": [
+            {
+              "key": "A",
+              "text": "new"
+            },
+            {
+              "key": "B",
+              "text": "use"
+            },
+            {
+              "key": "C",
+              "text": "cute"
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听辨单词 · 含 /juː/ 音的单词",
+          "analysis": "**① 读题预测**：本题要选出句子中包含的单词。三个选项 new /njuː/（新的）、use /juːz/（使用）、cute /kjuːt/（可爱的）都含有 /juː/ 音，只听元音分不出来。\n**② 听音要点**：抓首尾辅音——new 以 /n/ 开头、元音结尾；use 直接以 /j/ 音开头、以浊辅音 /z/ 结尾；cute 以 /k/ 开头、以清辅音 /t/ 结尾。还可借助搭配判断：a new school（形容词）、use a computer（动词）、a cute cat（形容词）。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "元音相同时比较首尾辅音：n- / 无辅音 / k-；-z / -t。",
+            "trap": "cute 开头的 /kj/ 连得很紧，漏听 /k/ 容易误选 use；use 作动词读 /juːz/，作名词读 /juːs/。",
+            "vocab": [
+              "new adj. 新的",
+              "use v. 使用",
+              "cute adj. 可爱的"
+            ]
+          }
         },
-        { num: "2", type: "choice", score: 2, text: "2. What's in front of you?", options: ["A. A classroom.", "B. The sports field.", "C. The dining hall.", "D. The gym."], answer: "C" },
-        { num: "3", type: "choice", score: 2, text: "3. Where is the student centre?", options: ["A. It's in front of the library.", "B. It's across from the teachers' building.", "C. It's in the middle of the school.", "D. It's between the library and the gym."], answer: "D" },
-        { num: "4", type: "choice", score: 2, text: "4. How many classroom buildings can you see on the map?", options: ["A. One.", "B. Two.", "C. Three.", "D. Four."], answer: "B" },
-        { num: "5", type: "choice", score: 2, text: "5. On the map, you can see ________ right next to the school gate.\n①School Hall  ②Science Building  ③Music Hall  ④Library  ⑤Art building", options: ["A. ①②", "B. ②③", "C. ③④", "D. ①⑤"], answer: "B" },
         {
-          num: "6", type: "choice", score: 2,
-          passageTitle: "B 篇 · Questionnaire (调查问卷) — Fred Smith",
-          passageVisual: "eng7a_sz25_fred",
-          passage: "<strong>Questionnaire (调查问卷)</strong>  Name: <u>Fred Smith</u>   Class: <u>Eight</u>   Grade: <u>Seven</u>   Birthday: <u>2012-9-10</u><br>1. Where are you from? ☑A. The UK.  ☐B. China.  ☐C. Canada.  ☐D. The US.<br>2. How good is your English? ☑A. Excellent.  ☐B. Good.  ☐C. OK.  ☐D. Not bad.<br>3. What's your favourite color? ☐A. Red.  ☐B. Yellow.  ☑C. Blue.  ☐D. Black.<br>4. What do you often do after class? ☐A. Play chess.  ☑B. Play football.  ☐C. Draw pictures.  ☐D. Others: <u>basketball, tennis, baseball, etc.</u><br>5. Who influences (影响) you the most at home? ☑A. Mum.  ☐B. Dad.  ☐C. I'm not sure.  ☐D. Others: ________<br>Why: Because my mother is an English teacher. She likes to read English stories to my sister and me. <u>The apple doesn't fall far from the tree.</u> My sister and I like reading too.",
-          text: "6. Who is Fred?",
-          options: ["A. He is an English boy.", "B. He is an American boy.", "C. He is a ten-year-old boy.", "D. He is a student of Grade 8."],
-          answer: "A"
+          "id": "听2",
+          "stem": "听录音，选出句子中所包含的信息。",
+          "options": [
+            {
+              "key": "A",
+              "text": "lunch"
+            },
+            {
+              "key": "B",
+              "text": "fun"
+            },
+            {
+              "key": "C",
+              "text": "fine"
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听辨单词 · 元音 /ʌ/ 与 /aɪ/",
+          "analysis": "**① 读题预测**：本题要选出句子中包含的单词。lunch /lʌntʃ/（午饭）和 fun /fʌn/（乐趣）元音相同；fun 和 fine /faɪn/（好的）都是 f…n 结构，只差元音。\n**② 听音要点**：同时注意两点——开头是 /l/ 还是 /f/；中间是短促的 /ʌ/ 还是由大到小滑动的 /aɪ/。lunch 结尾还有明显的 /tʃ/ 音。常见搭配也能帮忙：have lunch、have fun、I'm fine。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "抓两处差异：首辅音 l / f，元音 /ʌ/ / /aɪ/。",
+            "trap": "fun 与 fine 只差一个元音，最容易混；/aɪ/ 口型由大到小，有明显滑动。",
+            "vocab": [
+              "have lunch 吃午饭",
+              "have fun 玩得开心",
+              "fine adj. 健康的；好的"
+            ]
+          }
         },
-        { num: "7", type: "choice", score: 2, text: "7. What does Fred think of his English?", options: ["A. He thinks it's very good.", "B. He thinks it needs work.", "C. He thinks it's very funny.", "D. He thinks it's not interesting."], answer: "A" },
-        { num: "8", type: "choice", score: 2, text: "8. What may Fred have in his pencil-case?", options: ["A. A red ruler.", "B. A blue ruler.", "C. A yellow ruler.", "D. A black ruler."], answer: "B" },
-        { num: "9", type: "choice", score: 2, text: "9. What after-school activity does Fred like?", options: ["A. Painting.", "B. Board games.", "C. Ball games.", "D. Hiking."], answer: "C" },
-        { num: "10", type: "choice", score: 2, text: "10. What does the underlined sentence \"The apple doesn't fall far from the tree.\" mean?", options: ["A. 人不可貌相", "B. 赠人玫瑰，手有余香", "C. 一天一苹果，医生远离我", "D. 有其母必有其子"], answer: "D" },
         {
-          num: "11", type: "choice", score: 2,
-          passageTitle: "C 篇 · Detective Story: Leo's Birthday Card",
-          passageVisual: "eng7a_sz25_clues",
-          passage: "Hey there! I'm a detective (侦探).<br>Now I'm in Leo's bedroom. He can't find his birthday card. It's a card with a football on it. Leo says he always puts important things in his bookcase.<br>Oh, the birthday card isn't in it, but we find a clue (线索).<br><em>[Clue Card 1] Leo, Your card is not here. It is in a blue book in your classroom. Find the book and you will find a number. It is the code to open my brown locker. ——X</em><br>Now, Leo and I are in the classroom. We find the blue book. In the book, we find the number \"5\". Then we find the brown locker in the hallway. We use the number \"5\" to open it. Great! We get the birthday card! There is also a real football in the locker.<br><em>[Clue Card 2] Leo, Your card is here and the real football is for you. Happy birthday! ——Your sister, Mia</em>",
-          text: "11. What is on the birthday card?",
-          options: ["A. A basketball.", "B. A football.", "C. A baseball.", "D. A volleyball."],
-          answer: "B"
+          "id": "听3",
+          "stem": "听录音，选出句子中所包含的信息。",
+          "options": [
+            {
+              "key": "A",
+              "text": "section"
+            },
+            {
+              "key": "B",
+              "text": "information"
+            },
+            {
+              "key": "C",
+              "text": "conversation"
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听辨单词 · -tion 结尾的多音节词",
+          "analysis": "**① 读题预测**：三个词 section（部分）、information（信息）、conversation（对话）都以 -tion /ʃn/ 结尾，结尾听不出区别。\n**② 听音要点**：先数音节——section /ˈsekʃn/ 只有两个音节、重音在开头；information /ˌɪnfəˈmeɪʃn/ 和 conversation /ˌkɒnvəˈseɪʃn/ 都是四个音节，再听开头 in- 还是 con-，重读音节是 -ma- 还是 -sa-。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "-tion 结尾的词：先数音节，再听开头和重读音节。",
+            "trap": "information 与 conversation 节奏相同，只能靠 in- / con- 和 -ma- / -sa- 区分。",
+            "vocab": [
+              "section n. 部分",
+              "information n. 信息",
+              "conversation n. 对话；交谈"
+            ]
+          }
         },
-        { num: "12", type: "choice", score: 2, text: "12. Where do they find the clue?", options: ["A. In the schoolbag.", "B. On the bookcase.", "C. In a blue book.", "D. In the bedroom."], answer: "D" },
-        { num: "13", type: "choice", score: 2, text: "13. What is the code?", options: ["A. The birthday card.", "B. The brown locker.", "C. The number \"5\".", "D. The real football."], answer: "C" },
-        { num: "14", type: "choice", score: 2, text: "14. Who is the \"X\"?", options: ["A. Leo's best friend.", "B. Leo's teacher.", "C. Leo's classmate.", "D. Leo's sister."], answer: "D" },
-        { num: "15", type: "choice", score: 2, text: "15. Which is the RIGHT order of the story?\na. We find a clue in the bookcase.\nb. We find the card in the locker.\nc. We find a number in a blue book.\nd. We open the locker with a code.", options: ["A. a-c-d-b", "B. c-a-b-d", "C. a-b-c-d", "D. d-c-a-b"], answer: "A" }
-      ]
-    },
-    {
-      name: "第二部分 阅读 · 第二节 阅读还原（共5小题；每小题2分，满分10分）",
-      questions: [
         {
-          num: "16-20", type: "fill", score: 10,
-          passage: "Parents, brothers and sisters are my family members. Great-grandparents, grandparents, aunts, uncles and cousins are my family members, too.<br><u>(16)</u> My name is Joe Cooper. I have two grandfathers. One is my father's father. He is John Cooper. The other is my mother's father. He is Robin Smith. My father's mother is Laura Cooper. My mother's mother is Ruth Smith. <u>(17)</u><br>Many people don't know their great-grandparents. Great-grandparents are the parents of their grandparents. <u>(18)</u><br>My mother's or father's brothers are my uncles. My mother Rose Cooper has one brother. My father Simon Cooper has two brothers. My mother's or father's sisters are my aunts. <u>(19)</u> My aunt's and uncles' sons or daughters are my cousins. I have seven cousins.<br>If you want to know your family history, you can start with a family tree. <u>(20)</u><br><br>选项：<br>A. They are both my grandmothers.<br>B. My mother has one but my father has no sisters.<br>C. It can help you learn more about your family.<br>D. I don't know my great-grandparents well, either.<br>E. The parents of my mother and father are my grandparents.",
-          text: "请依次写出第16—20题的最佳选项字母（如：E A D B C）：",
-          answer: "E A D B C"
+          "id": "听4",
+          "stem": "听录音，选出句子中所包含的信息。",
+          "options": [
+            {
+              "key": "A",
+              "text": "any other"
+            },
+            {
+              "key": "B",
+              "text": "each other"
+            },
+            {
+              "key": "C",
+              "text": "the other"
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听辨短语 · each other / the other / any other",
+          "analysis": "**① 读题预测**：三个短语都以 other 结尾，区别只在第一个词：any other（任何其他的）、each other（互相）、the other（两者中的另一个）。\n**② 听音要点**：盯住第一个词——any /ˈeni/、each /iːtʃ/、the（在元音前读 /ði/）。the other /ði ˈʌðə/ 与 each other /iːtʃ ˈʌðə/ 开头都是 /i/ 音，要听清有没有 /tʃ/。还可结合句意：help each other、one … the other …、than any other …。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "听第一个词：any / each / the；each 有 /tʃ/ 音。",
+            "trap": "the other 与 each other 开头元音相近，要听清有没有 /tʃ/。",
+            "vocab": [
+              "each other 互相",
+              "one … the other … 一个……另一个……",
+              "any other 任何其他的"
+            ]
+          }
+        },
+        {
+          "id": "听5",
+          "stem": "听录音，选出句子中所包含的信息。",
+          "options": [
+            {
+              "key": "A",
+              "text": "lots of"
+            },
+            {
+              "key": "B",
+              "text": "a lot"
+            },
+            {
+              "key": "C",
+              "text": "a lot of"
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听辨短语 · a lot / a lot of / lots of",
+          "analysis": "**① 读题预测**：三个短语都表示“很多”：lots of、a lot、a lot of。a lot 单独使用（Thanks a lot.），a lot of 和 lots of 后面接名词。\n**② 听音要点**：依次确认三点——开头有没有 a；lot 后有没有 /s/；后面有没有 of。连读时 a lot of 常读成 /ə ˈlɒtəv/，of 弱读得很轻，容易漏听。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "三步确认：有无 a、有无 -s、有无 of。",
+            "trap": "of 弱读很轻，常被连读到 lot 上；不要把 a lot of 听成 a lot。",
+            "vocab": [
+              "a lot of 许多",
+              "lots of 许多",
+              "a lot 非常；很多（单独使用）"
+            ]
+          }
+        },
+        {
+          "id": "听6",
+          "stem": "听句子，选出最佳应答。",
+          "options": [
+            {
+              "key": "A",
+              "text": "My cat."
+            },
+            {
+              "key": "B",
+              "text": "My cousin."
+            },
+            {
+              "key": "C",
+              "text": "My grandparents."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "情景应答 · 根据疑问词和 be 动词选答语",
+          "analysis": "**① 读题预测**：三个答语 My cat（动物）、My cousin（一个人）、My grandparents（两个人）都以 My 开头，说明问句在问“是谁 / 是什么”。\n**② 听音要点**：抓疑问词和 be 动词——Who 问人、What 问动物或东西；is / he / she 对应单数的 cousin，are / they 对应复数的 grandparents。例如听到 Who are they? 就要找复数的人。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "Who / What + is / are 决定答语：人还是动物，单数还是复数。",
+            "trap": "cousin 和 grandparents 都是人，只能靠 is / are、he / she / they 区分单复数。",
+            "vocab": [
+              "cousin n. 堂（表）兄弟姐妹",
+              "grandparent n. 祖父母；外祖父母",
+              "pet n. 宠物"
+            ]
+          }
+        },
+        {
+          "id": "听7",
+          "stem": "听句子，选出最佳应答。",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are white."
+            },
+            {
+              "key": "B",
+              "text": "They are my watches."
+            },
+            {
+              "key": "C",
+              "text": "They are on the table."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "情景应答 · 特殊疑问句的疑问词",
+          "analysis": "**① 读题预测**：三个答语都以 They are 开头：white 回答颜色（What colour are they?），my watches 回答“是什么”（What are these / those?），on the table 回答位置（Where are they?）。\n**② 听音要点**：只要抓住句首的疑问词——Where → 位置；What colour → 颜色；What → 物品。What colour 与 What 开头相同，要听清后面有没有 colour。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "答语句型相同时，答案取决于问句的疑问词。",
+            "trap": "What colour 和 What 都以 What 开头，要听清后面有没有 colour。",
+            "vocab": [
+              "watch n. 手表",
+              "What colour …? ……是什么颜色？",
+              "on the table 在桌子上"
+            ]
+          }
+        },
+        {
+          "id": "听8",
+          "stem": "听句子，选出最佳应答。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thank you."
+            },
+            {
+              "key": "B",
+              "text": "The same to you."
+            },
+            {
+              "key": "C",
+              "text": "All right."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "情景应答 · 交际用语",
+          "analysis": "**① 读题预测**：三个答语用于不同场合：Thank you. 回应称赞、帮助或递东西；The same to you. 回应祝愿（Happy New Year! / Have a nice weekend!）；All right. 答应请求或建议（Please … / Let's …）。\n**② 听音要点**：先判断原句的交际意图——是称赞、祝愿，还是请求或建议，再选对应答语。听到节日祝福不要只顾说 Thank you。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "先判断说话人的意图：称赞 / 祝愿 / 请求或建议。",
+            "trap": "听到祝福语不要只顾说 Thank you，节日祝福常用 The same to you. 回应。",
+            "vocab": [
+              "The same to you. 你也一样。",
+              "All right. 好的。",
+              "Thank you. 谢谢。"
+            ]
+          }
+        },
+        {
+          "id": "听9",
+          "stem": "听句子，选出最佳应答。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, it's Teng Fei."
+            },
+            {
+              "key": "B",
+              "text": "It's my mother's."
+            },
+            {
+              "key": "C",
+              "text": "It's my uncle."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "情景应答 · Who 与 Whose 的辨别",
+          "analysis": "**① 读题预测**：三个答语对应三种问句：Yes, it's Teng Fei. 回答一般疑问句（Is …?）；It's my mother's. 用名词所有格，回答 Whose …?；It's my uncle. 回答 Who's …?\n**② 听音要点**：先听句首是 Is 还是疑问词；再分辨 Who /huː/ 和 Whose /huːz/——两者只差结尾一个 /z/ 音。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "一般疑问句 → Yes / No；Whose → 某人的（'s）；Who → 某人。",
+            "trap": "Who 和 Whose 读音只差 /z/；mother's 的 's 也要听清。",
+            "vocab": [
+              "whose pron. 谁的",
+              "uncle n. 叔叔；舅舅",
+              "mother's 妈妈的（名词所有格）"
+            ]
+          }
+        },
+        {
+          "id": "听10",
+          "stem": "听句子，选出最佳应答。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, they are."
+            },
+            {
+              "key": "B",
+              "text": "No, they aren't."
+            },
+            {
+              "key": "C",
+              "text": "Yes, there are."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "情景应答 · Are they …? 与 Are there …? 的回答",
+          "analysis": "**① 读题预测**：Yes, they are. / No, they aren't. 回答 Are they …?；Yes, there are. 回答 Are there …?，答语结构必须与问句一致。\n**② 听音要点**：第一步听清问句里是 they /ðeɪ/ 还是 there /ðeə/；如果是 Are there …?，只有 C 项结构对应；如果是 Are they …?，再根据问句内容判断肯定还是否定。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "答语要与问句结构一致：Are they → they are；Are there → there are。",
+            "trap": "they 和 there 发音相近，they 的元音是 /eɪ/，there 的元音是 /eə/。",
+            "vocab": [
+              "Are there …? 有……吗？",
+              "they pron. 他们；它们",
+              "there be 有"
+            ]
+          }
+        },
+        {
+          "id": "听11",
+          "stem": "Who are the people in the first photo?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lily's parents."
+            },
+            {
+              "key": "B",
+              "text": "Lily's grandparents."
+            },
+            {
+              "key": "C",
+              "text": "Lily's brothers."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听对话 · 细节理解（人物与照片对应）",
+          "analysis": "**① 读题预测**：题干问第一张照片（the first photo）里是谁，选项是 Lily 的父母、祖父母、兄弟，对话很可能在介绍好几张家庭照片。\n**② 听音要点**：抓 first / second / this one / next 等顺序词，把照片和人物一一对应，边听边记“1—…；2—…”。parents 与 grandparents 只差 grand-，要听清；第一个提到的人不一定在第一张照片里。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "听顺序词 first / second / next，把人物和照片对应记录。",
+            "trap": "第一个提到的人物不一定在第一张照片里；parents 与 grandparents 只差 grand-。",
+            "vocab": [
+              "photo n. 照片",
+              "parent n. 父（母）亲",
+              "grandparent n. 祖父母；外祖父母"
+            ]
+          }
+        },
+        {
+          "id": "听12",
+          "stem": "What's Lily's little brother's name?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Jack."
+            },
+            {
+              "key": "B",
+              "text": "Mike."
+            },
+            {
+              "key": "C",
+              "text": "Tom."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听对话 · 细节理解（人名）",
+          "analysis": "**① 读题预测**：题干问 Lily 的弟弟叫什么，三个名字 Jack、Mike、Tom 发音差别明显，难点在于对话里可能出现好几个人名。\n**② 听音要点**：盯住 little brother / younger brother，记下紧跟其后的名字，或 This is my little brother, … 这类介绍句；其他人名（堂兄、朋友等）都是干扰项。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "盯住关键词 little brother，记下紧跟其后的名字。",
+            "trap": "对话中出现的其他人名是干扰项，不要见名字就选。",
+            "vocab": [
+              "little brother 弟弟",
+              "name n. 名字",
+              "This is … 这是……（介绍人物）"
+            ]
+          }
+        },
+        {
+          "id": "听13",
+          "stem": "How many people are there in Lily's family?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Five."
+            },
+            {
+              "key": "B",
+              "text": "Six."
+            },
+            {
+              "key": "C",
+              "text": "Seven."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听对话 · 数字计算（家庭人数）",
+          "analysis": "**① 读题预测**：题干问 Lily 家有几口人，选项 Five / Six / Seven，属于数字计算题，可能直接说出，也可能需要自己数。\n**② 听音要点**：留意 There are … people in my family；如果没有直接说，就边听边记出现的家庭成员（爸爸、妈妈、祖父母、兄弟姐妹……），最后别忘了把 Lily 自己算进去。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "边听边记家庭成员，最后把说话人自己也算上。",
+            "trap": "最容易漏算的是 Lily 本人；也要注意不住在一起或照片外的人是否计入。",
+            "vocab": [
+              "How many …? 多少……？",
+              "family n. 家庭",
+              "people n. 人；人们"
+            ]
+          }
+        },
+        {
+          "id": "听14",
+          "stem": "Where is the Chinese book?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On Tony's desk."
+            },
+            {
+              "key": "B",
+              "text": "On Mary's desk."
+            },
+            {
+              "key": "C",
+              "text": "On the teacher's desk."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听对话 · 细节理解（物品位置）",
+          "analysis": "**① 读题预测**：题干问语文书（the Chinese book）在哪儿，选项是 Tony 的桌子、Mary 的桌子、老师的桌子，区别在名词所有格。\n**② 听音要点**：锁定 Chinese book，听它后面的 on … desk；对话中可能还有英语书、数学书等其他书，也可能先说错再更正（It isn't on …, it's on …），否定后面的才是答案。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "锁定 Chinese book，听它后面的介词短语 on … desk。",
+            "trap": "其他书的位置和被否定的位置都是干扰项。",
+            "vocab": [
+              "Chinese book 语文书",
+              "desk n. 书桌",
+              "on prep. 在……上面"
+            ]
+          }
+        },
+        {
+          "id": "听15",
+          "stem": "What's the relationship between the two speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Classmates."
+            },
+            {
+              "key": "B",
+              "text": "Teacher and student."
+            },
+            {
+              "key": "C",
+              "text": "Father and daughter."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听对话 · 推断人物关系",
+          "analysis": "**① 读题预测**：题干问两人的关系：同学、师生、父女。关系题要从称呼和话题来推断。\n**② 听音要点**：特别留意开头和结尾的称呼语——Mr. / Ms. / Miss + 姓，多为师生；Dad，多为父女；互相直呼名字、谈到 our class，多为同学。对话中提到老师不等于说话人就是老师。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "称呼语是判断人物关系的最直接线索。",
+            "trap": "对话中提到老师不等于说话人就是老师，要看两人之间怎么称呼。",
+            "vocab": [
+              "classmate n. 同学",
+              "relationship n. 关系",
+              "daughter n. 女儿"
+            ]
+          }
+        },
+        {
+          "id": "听16",
+          "stem": "How old is Karen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "13."
+            },
+            {
+              "key": "B",
+              "text": "14."
+            },
+            {
+              "key": "C",
+              "text": "15."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听短文 · 数字辨音（年龄）",
+          "analysis": "**① 读题预测**：题干问 Karen 的年龄，选项 13 / 14 / 15 都是 -teen 结尾的数字，区别在前半部分。\n**② 听音要点**：抓开头 thir- / four- / fif-（thirteen、fourteen、fifteen）；同时确认这个年龄说的是 Karen，材料里可能还会提到其他人的年龄。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "-teen 数字听开头：thir- / four- / fif-。",
+            "trap": "材料里可能还提到其他人的年龄，要把年龄和人名对应。",
+            "vocab": [
+              "thirteen num. 十三",
+              "fourteen num. 十四",
+              "fifteen num. 十五"
+            ]
+          }
+        },
+        {
+          "id": "听17",
+          "stem": "Where do David and his family live?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In Beijing."
+            },
+            {
+              "key": "B",
+              "text": "In New York."
+            },
+            {
+              "key": "C",
+              "text": "In London."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听短文 · 细节理解（居住地）",
+          "analysis": "**① 读题预测**：题干问 David 和家人住在哪里，选项是北京、纽约、伦敦。要注意“来自哪里”和“住在哪里”可能不同。\n**② 听音要点**：抓 live / lives in 后面的地点；be from / come from 后面的是国籍或家乡，一个人可能来自某国，却和家人住在另一个城市。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "问“住在哪”就听 live in，问“来自哪”才听 be from。",
+            "trap": "来自的地方和现在住的地方可能不同，这是常见陷阱。",
+            "vocab": [
+              "live in 住在",
+              "be from 来自",
+              "London 伦敦"
+            ]
+          }
+        },
+        {
+          "id": "听18",
+          "stem": "What can Sarah do well?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Speak Chinese."
+            },
+            {
+              "key": "B",
+              "text": "Play basketball."
+            },
+            {
+              "key": "C",
+              "text": "Sing and dance."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听短文 · 细节理解（能力）",
+          "analysis": "**① 读题预测**：题干问 Sarah 擅长做什么，选项是说汉语、打篮球、唱歌跳舞。\n**② 听音要点**：抓 can … well、be good at、do well in 等表达；分清 can /kæn/（常弱读）和 can't /kɑːnt/（重读、元音较长）；别把其他人的特长安到 Sarah 身上。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "抓 can … well / be good at，并分清 can 与 can't。",
+            "trap": "can't 的 /t/ 常被吞音，要靠重读和长元音判断。",
+            "vocab": [
+              "can … well 能把……做好",
+              "speak Chinese 说汉语",
+              "sing and dance 唱歌跳舞"
+            ]
+          }
+        },
+        {
+          "id": "听19",
+          "stem": "What does Wang Hao like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Staying at home on weekends."
+            },
+            {
+              "key": "B",
+              "text": "Playing on his grandparents' farm."
+            },
+            {
+              "key": "C",
+              "text": "Watching sports games with friends."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听短文 · 细节理解（喜好）",
+          "analysis": "**① 读题预测**：题干问 Wang Hao 喜欢什么，三个选项都是课余或周末活动：周末待在家、在祖父母的农场玩、和朋友看体育比赛。\n**② 听音要点**：听 like / love / enjoy 后面的内容，留意 doesn't like、but 等否定和转折，转折后面往往才是真正的喜好。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "听 like / love / enjoy 后的动名词短语。",
+            "trap": "材料中提到的活动不一定都是他喜欢的，注意否定和转折。",
+            "vocab": [
+              "farm n. 农场",
+              "on weekends 在周末",
+              "sports game 体育比赛"
+            ]
+          }
+        },
+        {
+          "id": "听20",
+          "stem": "Who are from the same country?",
+          "options": [
+            {
+              "key": "A",
+              "text": "David and Sarah."
+            },
+            {
+              "key": "B",
+              "text": "Karen and Wang Hao."
+            },
+            {
+              "key": "C",
+              "text": "Karen and David."
+            }
+          ],
+          "answer": "",
+          "score": 1.5,
+          "knowledgePoint": "听短文 · 综合判断（国籍）",
+          "analysis": "**① 读题预测**：题干问哪两个人来自同一个国家，需要知道 Karen、David、Sarah、Wang Hao 四个人的国籍，是综合判断题。\n**② 听音要点**：听前画个小表“Karen—？David—？Sarah—？Wang Hao—？”，听到 be from / come from 和国家名就填进去，听完再比较；不要凭名字猜国籍，也不要把 live in（住在）当成 be from（来自）。\n本卷未收录听力原文与答案，本题暂不判分。",
+          "handout": {
+            "core": "边听边填表：人名 + 国家，听完再比较。",
+            "trap": "注意来自哪国（be from）和住在哪里（live in）不是一回事。",
+            "vocab": [
+              "country n. 国家",
+              "the same 相同的",
+              "come from 来自"
+            ]
+          }
         }
-      ]
+      ],
+      "handout": {
+        "title": "七上期中听力 · 听前预测与三类题型技巧",
+        "corePoints": [
+          "第一节“选出所含信息”（1–5）：先横向比较三个选项的差异点——相同元音看首尾辅音（new / use / cute），同结尾的长词数音节（section / information / conversation），短语听开头和介词（each other / the other；a lot / a lot of）。",
+          "第二节“选最佳应答”（6–10）：先看答语推测问句——Who 问人、What 问物、Where 问位置、Whose 问所属；Yes / No 开头的答语回答一般疑问句；they are 与 there are 要和问句结构一致。",
+          "交际用语按场合选：称赞或帮助 → Thank you.；祝愿 → The same to you.；请求或建议 → All right.",
+          "对话与短文（11–20）：先读题干划关键词（first photo、little brother、Chinese book、live、can … well、like），数字题边听边记，人物多时画表格把人和信息对应。",
+          "常见陷阱：第一次出现的信息被否定或更正；be from（来自）与 live in（住在）混淆；把别人的信息安到题干人物身上。"
+        ],
+        "vocabulary": [
+          "cute 可爱的",
+          "information 信息",
+          "conversation 对话",
+          "each other 互相",
+          "a lot of 许多",
+          "cousin 堂（表）兄弟姐妹",
+          "grandparent 祖父母；外祖父母",
+          "watch 手表",
+          "The same to you. 你也一样。",
+          "whose 谁的",
+          "photo 照片",
+          "classmate 同学",
+          "relationship 关系",
+          "be from 来自",
+          "farm 农场"
+        ],
+        "tips": "本卷未附听力录音、原文和答案，可先用题干和选项练习“听前预测”：每题读完选项先说出“我要听什么”，拿到录音后再完整自测。"
+      }
     },
     {
-      name: "第二部分 阅读 · 第三节 图文匹配（共5小题；每小题2分，满分10分）",
-      questions: [
+      "id": "sec-1-g0",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A 篇（学校平面图 School Map）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分。阅读短文并结合学校平面图答题。",
+      "visualId": "eng7a_sz25_map",
+      "passage": "**A 篇 · School Map**\n\nHere is a map of a school. The four-way arrow (↔↕) shows the four <u>directions</u>. Look in front of you, there is a tall building. Students have lunch in it from Monday to Friday.",
+      "translation": [
         {
-          num: "21", type: "choice", score: 2,
-          passageTitle: "Fun Things about Animals and Plants on the Farm",
-          passageVisual: "eng7a_sz25_match",
-          passage: "阅读下面五个语段，从上方图片 A—E 中选择一幅最符合其主旨的图片。每个语段只对应一幅图片。",
-          text: "21. This is a kind of vegetable. Long ago, the first one was in Central Asia. It was purple or yellow. But later (之后), people made it orange because it was easy to plant.",
-          options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D", "E. 图 E"],
-          answer: "C"
+          "para": 1,
+          "en": "School Map",
+          "zh": "学校平面图",
+          "words": [
+            {
+              "w": "map",
+              "pos": "n.",
+              "zh": "地图；平面图"
+            }
+          ],
+          "heading": true
         },
-        { num: "22", type: "choice", score: 2, text: "22. It is a kind of animal. It can see things without (不需要) turning their heads. It can swim and some of them can fly for hours. It often eats water plants and small fish.", options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D", "E. 图 E"], answer: "E" },
-        { num: "23", type: "choice", score: 2, text: "23. It is a kind of animal and it is very smart. It can remember (记住) 100 friends' faces. If you often give it food, it will remember you and walk up to you to ask for food. Most of them can't swim.", options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D", "E. 图 E"], answer: "B" },
-        { num: "24", type: "choice", score: 2, text: "24. Before 1700, people planted it to make gardens beautiful. Someone thinks it's dangerous (危险的) to eat. But now most people think it's healthy and delicious to eat.", options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D", "E. 图 E"], answer: "D" },
-        { num: "25", type: "choice", score: 2, text: "25. It loves making friends. It has its best friends. They eat grass and play together. And it can make 20-30 liters of milk every day!", options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D", "E. 图 E"], answer: "A" }
-      ]
-    },
-    {
-      name: "第三部分 语言运用 · 第一节 补全对话（共5小题；每小题1分，满分5分）",
-      questions: [
         {
-          num: "26-30", type: "fill", score: 5,
-          passage: "Betty: Hi, Mark! Long time no see! How are you?<br>Mark: Hey, Betty! I'm fine, thanks. I'm in a new school now.<br>Betty: Wow, that's amazing! <u>(26)</u><br>Mark: Yes, they are! My Chinese teacher is really kind and always takes us to the library.<br>Betty: Lucky you! <u>(27)</u><br>Mark: Of course! I love reading storybooks by the window.<br>Betty: Sounds cool. <u>(28)</u><br>Mark: Sure! Oscar is my best friend now. His uncle has a big farm outside town.<br>Betty: A farm? <u>(29)</u><br>Mark: Lots of things—sheep, cows, chickens and even geese. There are 15 chickens and 3 cows!<br>Betty: That's interesting! <u>(30)</u><br>Mark: Certainly! Come and join us next Saturday!<br><br>选项：<br>A. Are the teachers nice?<br>B. That's a good idea!<br>C. Do you like reading there?<br>D. What can you see on the farm?<br>E. What are your teachers like?<br>F. Do you have any new friends?<br>G. Can I visit the farm with you next time?",
-          text: "请依次写出第26—30题的最佳选项字母（如：A C F D G）：",
-          answer: "A C F D G"
+          "para": 2,
+          "en": "Here is a map of a school.",
+          "zh": "这是一所学校的平面图。",
+          "words": [
+            {
+              "w": "here is …",
+              "pos": "phr.",
+              "zh": "这是……；……在这里"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The four-way arrow (↔↕) shows the four <u>directions</u>.",
+          "zh": "四向箭头（↔↕）表示四个方向。",
+          "words": [
+            {
+              "w": "arrow",
+              "pos": "n.",
+              "zh": "箭头"
+            },
+            {
+              "w": "show",
+              "pos": "v.",
+              "zh": "显示；表明"
+            },
+            {
+              "w": "direction",
+              "pos": "n.",
+              "zh": "方向"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Look in front of you, there is a tall building.",
+          "zh": "看看你的前面，有一座高高的楼。",
+          "words": [
+            {
+              "w": "in front of",
+              "pos": "phr.",
+              "zh": "在……前面"
+            },
+            {
+              "w": "building",
+              "pos": "n.",
+              "zh": "建筑物；楼房"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Students have lunch in it from Monday to Friday.",
+          "zh": "学生们从周一到周五都在这座楼里吃午饭。",
+          "words": [
+            {
+              "w": "have lunch",
+              "pos": "phr.",
+              "zh": "吃午饭"
+            },
+            {
+              "w": "from … to …",
+              "pos": "phr.",
+              "zh": "从……到……"
+            }
+          ]
         }
-      ]
-    },
-    {
-      name: "第三部分 语言运用 · 第二节 完形填空（共10小题；每小题1分，满分10分）",
-      questions: [
+      ],
+      "questions": [
         {
-          num: "31", type: "choice", score: 1,
-          passage: "Do you know the Chinese film <em>Little monsters of Langlang Mountain</em> (《浪浪山小妖怪》)? Many Chinese students like it very much because it's a warm story about growth (成长) and <u>(31)</u>. It has nice pictures, too.<br>There is a beautiful <u>(32)</u> —Langlang Mountain. A little pig <u>(33)</u> there. He is a small animal in the mountain. Every day, he does many small jobs. But he <u>(34)</u> to leave the mountain to see new things.<br>One day, he hears a good idea to be great, so he makes a big plan. He asks <u>(35)</u> small animals for help and he feels happy to <u>(36)</u> them. They work <u>(37)</u> as a team to do a good job. Now the little pig is not afraid of any difficulties (困难) <u>(38)</u> he can solve (解决) them with his friends' help. At last, the little pig <u>(39)</u> that even in Langlang Mountain, he can live a happy life. He finds his own value (价值) and becomes happy.<br>This story tells us that everyone is great and <u>(40)</u>. Just like the little pig, we can have an amazing life.",
-          text: "第31题：", options: ["A. teachers", "B. friendship", "C. family", "D. students"], answer: "B"
+          "id": "1",
+          "stem": "1. What does the underlined word \"directions\" mean?",
+          "options": [
+            {
+              "key": "A",
+              "text": "方向"
+            },
+            {
+              "key": "B",
+              "text": "方法"
+            },
+            {
+              "key": "C",
+              "text": "方案"
+            },
+            {
+              "key": "D",
+              "text": "方块"
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "词义猜测 · 结合图示猜词（directions）",
+          "analysis": "**① 读题**：词义猜测题，问画线词 directions 的中文意思，要从上下文和图示找线索。\n**② 定位**：第 2 句“The four-way arrow (↔↕) shows the four directions.”（四向箭头表示四个……），平面图左下角也画着这个四向箭头。\n**③ 推理**：箭头的作用是指示朝向；四向箭头分别指向上、下、左、右，在地图上对应东、西、南、北 → “四个方向” → directions = 方向。\n**④ 排除**：把选项代回原句——“箭头表示四个方法 / 方案 / 方块”都说不通；B 方法 = way，C 方案 = plan，D 方块 = square，都与箭头无关。\n**结论**：directions 意为“方向”，选 A。官方答案：A。",
+          "handout": {
+            "core": "看图 + 上下文：四向箭头指向四方 → directions 方向。",
+            "trap": "不要只看单词长相乱猜，选项要代回原句检查：箭头“表示四个方法 / 方案 / 方块”都说不通。",
+            "vocab": [
+              "direction n. 方向",
+              "arrow n. 箭头",
+              "show v. 显示；表明"
+            ]
+          }
         },
-        { num: "32", type: "choice", score: 1, text: "第32题：", options: ["A. yard", "B. school", "C. place", "D. farm"], answer: "C" },
-        { num: "33", type: "choice", score: 1, text: "第33题：", options: ["A. lives", "B. goes", "C. studies", "D. plays"], answer: "A" },
-        { num: "34", type: "choice", score: 1, text: "第34题：", options: ["A. needs", "B. helps", "C. likes", "D. wants"], answer: "D" },
-        { num: "35", type: "choice", score: 1, text: "第35题：", options: ["A. other", "B. each", "C. any", "D. most"], answer: "A" },
-        { num: "36", type: "choice", score: 1, text: "第36题：", options: ["A. call", "B. meet", "C. get", "D. tell"], answer: "B" },
-        { num: "37", type: "choice", score: 1, text: "第37题：", options: ["A. late", "B. fast", "C. together", "D. well"], answer: "C" },
-        { num: "38", type: "choice", score: 1, text: "第38题：", options: ["A. and", "B. but", "C. so", "D. because"], answer: "D" },
-        { num: "39", type: "choice", score: 1, text: "第39题：", options: ["A. knows", "B. means", "C. changes", "D. answers"], answer: "A" },
-        { num: "40", type: "choice", score: 1, text: "第40题：", options: ["A. similar", "B. smart", "C. important", "D. different"], answer: "C" }
-      ]
-    },
-    {
-      name: "第三部分 语言运用 · 第三节 词汇语法填空（共15小题；41—50每题1分，51—55每题2分，满分20分）",
-      questions: [
         {
-          num: "41", type: "fill", score: 1,
-          passageTitle: "The Introduction of Helen and Peter — Find the Differences",
-          passageVisual: "eng7a_sz25_diff",
-          passage: "阅读下面句子，根据图片提示（Picture 1 对应 41—45 题，Picture 2 对应 46—50 题）或用括号内所给单词的正确形式（51—55 题）完成句子。",
-          text: "41. (Picture 1) Peter is playing the ____________ now.", answer: "violin"
+          "id": "2",
+          "stem": "2. What's in front of you?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A classroom."
+            },
+            {
+              "key": "B",
+              "text": "The sports field."
+            },
+            {
+              "key": "C",
+              "text": "The dining hall."
+            },
+            {
+              "key": "D",
+              "text": "The gym."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 图文结合定位建筑",
+          "analysis": "**① 读题**：细节理解题，问“你的前面是什么”，要找文中 in front of you 的句子，再到图上核对。\n**② 定位**：第 3、4 句“Look in front of you, there is a tall building. Students have lunch in it from Monday to Friday.”（看你的前面，有一座高楼。学生们周一到周五在里面吃午饭。）\n**③ 推理**：在里面吃午饭的楼 = 餐厅 = dining hall；再看平面图，代表“你”的小人正站在 Dining Hall 门前，图文一致。\n**④ 排除**：A 教室是上课的地方；B 运动场（Sports Field）在地图中部偏左，是运动的地方；D 体育馆（Gym）在地图右上角。三者都不在小人正前方，也不是吃午饭的地方。\n**结论**：你前面的是餐厅，选 C。官方答案：C。",
+          "handout": {
+            "core": "Students have lunch in it → 吃午饭的楼 = dining hall。",
+            "trap": "不要被 tall building 误导而选别的高楼，关键信息是 have lunch。",
+            "vocab": [
+              "in front of 在……前面",
+              "have lunch 吃午饭",
+              "dining hall 餐厅"
+            ]
+          }
         },
-        { num: "42", type: "fill", score: 1, text: "42. (Picture 1) A picture of a ____________ is on the wall.", answer: "horse" },
-        { num: "43", type: "fill", score: 1, text: "43. (Picture 1) There is a ____________ on the sofa.", answer: "cap" },
-        { num: "44", type: "fill", score: 1, text: "44. (Picture 1) A box is ____________ the desk.", answer: "under" },
-        { num: "45", type: "fill", score: 1, text: "45. (Picture 1) Helen is doing the project on the ____________.", answer: "computer" },
-        { num: "46", type: "fill", score: 1, text: "46. (Picture 2) Peter is playing the ____________ now.", answer: "guitar" },
-        { num: "47", type: "fill", score: 1, text: "47. (Picture 2) A picture of a ____________ is on the wall.", answer: "bird" },
-        { num: "48", type: "fill", score: 1, text: "48. (Picture 2) There are two ____________ on the sofa.", answer: "pillows" },
-        { num: "49", type: "fill", score: 1, text: "49. (Picture 2) A bottle is in the ____________.", answer: "drawer" },
-        { num: "50", type: "fill", score: 1, text: "50. (Picture 2) Helen is doing ____________.", answer: "exercise" },
-        { num: "51", type: "fill", score: 2, text: "51. Helen and Peter ____________ (be) from the US.", answer: "are" },
-        { num: "52", type: "fill", score: 2, text: "52. Helen is Peter's sister. They have different ____________ (hobby).", answer: "hobbies" },
-        { num: "53", type: "fill", score: 2, text: "53. Helen likes sports and she always ____________ (go) hiking with her friends on weekends.", answer: "goes" },
-        { num: "54", type: "fill", score: 2, text: "54. Peter likes music and he would like ____________ (play) in the school band.", answer: "to play" },
-        { num: "55", type: "fill", score: 2, text: "55. Do you want to make friends with ____________ (they)?", answer: "them" }
-      ]
-    },
-    {
-      name: "第四部分 写作（共两节，满分35分）",
-      questions: [
-        { num: "56", type: "fill", score: 2, text: "56. 连词组句：can't, find, glasses, I, my (.)", answer: "I can't find my glasses." },
-        { num: "57", type: "fill", score: 2, text: "57. 连词组句：do, spell, how, name, your, you (?)", answer: "How do you spell your name?" },
-        { num: "58", type: "fill", score: 2, text: "58. 连词组句：the, tree, behind, cat, Tom's, is (.)", answer: "Tom's cat is behind the tree." },
-        { num: "59", type: "fill", score: 2, text: "59. 连词组句：fishing, of, spend, father, does, your, time, lot, a (?)", answer: "Does your father spend a lot of time fishing?" },
-        { num: "60", type: "fill", score: 2, text: "60. 连词组句：there, a, is, whiteboard, your, in, classroom (?)", answer: "Is there a whiteboard in your classroom?" },
         {
-          num: "61", type: "essay", score: 25,
-          text: "假如你是李华，一位美国学生 Jim 即将作为交换生到你校学习。请你作为他寄宿家庭的小主人，用英语写一封邮件给他，欢迎他的到来，并向他介绍你和你的家庭，以及你的学校生活。\n注意：1. 文中不得透露个人真实信息；2. 词数 60—80 词；3. 格式和开头已给出，不计入总词数。\n\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\n____________________________________________________\nYours,\nLi Hua",
-          answer: "【官方例文】\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua"
+          "id": "3",
+          "stem": "3. Where is the student centre?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's in front of the library."
+            },
+            {
+              "key": "B",
+              "text": "It's across from the teachers' building."
+            },
+            {
+              "key": "C",
+              "text": "It's in the middle of the school."
+            },
+            {
+              "key": "D",
+              "text": "It's between the library and the gym."
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 方位介词（between … and …）",
+          "analysis": "**① 读题**：看图细节题，问学生中心（Student Centre）在哪里，要在平面图上找到它，再看它周围的建筑。\n**② 定位**：平面图最上面一排，从左到右依次是 Library（图书馆）、Student Centre（学生中心）、Gym（体育馆）。\n**③ 推理**：学生中心左边是图书馆、右边是体育馆 → 它夹在两者之间 → between the library and the gym。\n**④ 排除**：A“在图书馆前面”——图书馆前面（下方）是一座 Classroom Building；B“在教师楼对面”——Teachers' Building 在地图左侧中部，与学生中心不相对；C“在学校中间”——学校中间是 Sports Field 运动场。\n**结论**：学生中心在图书馆和体育馆之间，选 D。官方答案：D。",
+          "handout": {
+            "core": "between A and B = 在 A 和 B 之间；先在图上找到目标，再看它左右两边是什么。",
+            "trap": "across from（在……对面）和 in front of（在……前面）不同，答题前要在图上逐一核对。",
+            "vocab": [
+              "between … and … 在……和……之间",
+              "across from 在……对面",
+              "in the middle of 在……中间"
+            ]
+          }
+        },
+        {
+          "id": "4",
+          "stem": "4. How many classroom buildings can you see on the map?",
+          "options": [
+            {
+              "key": "A",
+              "text": "One."
+            },
+            {
+              "key": "B",
+              "text": "Two."
+            },
+            {
+              "key": "C",
+              "text": "Three."
+            },
+            {
+              "key": "D",
+              "text": "Four."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 图中数数",
+          "analysis": "**① 读题**：看图数数题，问图上一共能看到几座教学楼（classroom building）。\n**② 定位**：在平面图上找 Classroom Building 标签：第一座在图书馆正下方（地图左上部）；第二座在地图右侧、Dining Hall（餐厅）的右边。\n**③ 推理**：同名标签一共出现 2 次 → 有两座教学楼 → Two。\n**④ 排除**：A 只数了左边那座大楼；C、D 把 Teachers' Building（教师楼）、Science Building（科学楼）、Art Building（艺术楼）等也算了进去，它们都不是教学楼。\n**结论**：选 B。官方答案：B。",
+          "handout": {
+            "core": "数数题：把同名标签全部圈出来再数。",
+            "trap": "只看到左边那座大楼容易误选 One；其他 building 不是 classroom building。",
+            "vocab": [
+              "classroom building 教学楼",
+              "How many …? 多少……？",
+              "teachers' building 教师楼"
+            ]
+          }
+        },
+        {
+          "id": "5",
+          "stem": "5. On the map, you can see ________ right next to the school gate.\n①School Hall  ②Science Building  ③Music Hall  ④Library  ⑤Art building",
+          "options": [
+            {
+              "key": "A",
+              "text": "①②"
+            },
+            {
+              "key": "B",
+              "text": "②③"
+            },
+            {
+              "key": "C",
+              "text": "③④"
+            },
+            {
+              "key": "D",
+              "text": "①⑤"
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 方位（right next to）+ 排除法",
+          "analysis": "**① 读题**：看图细节题 + 组合选项，问紧挨着校门（right next to the school gate）的是哪两座建筑。\n**② 定位**：校门在平面图最下方正中。校门左侧紧挨着 Science Building（②）；校门右侧也紧挨着一座建筑，本站图片中它没有显示文字标签。\n**③ 推理**：逐个核对序号——① School Hall 在左下角，和校门之间隔着科学楼，不是；② Science Building 紧挨校门左侧，是；④ Library 在地图最上方，不是；⑤ Art Building 在地图右上部，不是。① ④ ⑤ 都被排除，校门右侧那座建筑只能是 ③ Music Hall。\n**④ 排除**：含 ① 的 A、D 和含 ④ 的 C 全部排除，只剩 B（②③）。\n**结论**：选 B。官方答案：B。",
+          "handout": {
+            "core": "组合选项题：先排除肯定不对的序号（①④⑤），剩下的选项就是答案。",
+            "trap": "School Hall 和 Science Building 都在下排，但只有 Science Building 紧挨校门。",
+            "vocab": [
+              "right next to 紧挨着",
+              "school gate 校门",
+              "science building 科学楼",
+              "school hall 学校礼堂"
+            ]
+          }
         }
-      ]
+      ],
+      "handout": {
+        "title": "A 篇 学校平面图 · 看图定位解题讲义",
+        "corePoints": [
+          "图文类阅读先找“我”的位置：文中说 Look in front of you, there is a tall building. Students have lunch in it，图上的小人正站在 Dining Hall（餐厅）前面。",
+          "平面图要先把所有标签读一遍：上排 Library、Student Centre、Gym；中部有 Classroom Building、Teachers' Building、Sports Field、Art Building、Dining Hall 和另一座 Classroom Building；下排 School Hall、Science Building，校门在最下方正中。",
+          "方位短语是本篇考点：in front of 在……前面、between … and … 在……之间、across from 在……对面、in the middle of 在……中间、next to 紧挨着。",
+          "数数题把同名标签全部圈出来再数（Classroom Building 出现两次）。",
+          "组合选项题用排除法：先找出一个肯定不对的序号，含它的选项一起排除。"
+        ],
+        "vocabulary": [
+          "map 地图；平面图",
+          "direction 方向",
+          "in front of 在……前面",
+          "building 建筑物；楼房",
+          "library 图书馆",
+          "student centre 学生中心",
+          "gym 体育馆",
+          "dining hall 餐厅",
+          "classroom building 教学楼",
+          "teachers' building 教师楼",
+          "sports field 运动场",
+          "science building 科学楼",
+          "school hall 学校礼堂",
+          "school gate 校门",
+          "between … and … 在……和……之间"
+        ],
+        "tips": "看图题不要凭生活经验答题，每个选项都回到图上核对位置。本站平面图中校门右侧那座建筑没有显示文字标签，第 5 题可以用排除法解出。"
+      }
+    },
+    {
+      "id": "sec-1-g1",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B 篇（Fred Smith 的调查问卷）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分。阅读调查问卷（☑ 表示 Fred 勾选的选项）答题。",
+      "visualId": "eng7a_sz25_fred",
+      "passage": "**B 篇 · Questionnaire (调查问卷) — Fred Smith**\n\n**Questionnaire (调查问卷)**  Name: <u>Fred Smith</u>   Class: <u>Eight</u>   Grade: <u>Seven</u>   Birthday: <u>2012-9-10</u>\n1. Where are you from? ☑A. The UK.  ☐B. China.  ☐C. Canada.  ☐D. The US.\n2. How good is your English? ☑A. Excellent.  ☐B. Good.  ☐C. OK.  ☐D. Not bad.\n3. What's your favourite color? ☐A. Red.  ☐B. Yellow.  ☑C. Blue.  ☐D. Black.\n4. What do you often do after class? ☐A. Play chess.  ☑B. Play football.  ☐C. Draw pictures.  ☐D. Others: <u>basketball, tennis, baseball, etc.</u>\n5. Who influences (影响) you the most at home? ☑A. Mum.  ☐B. Dad.  ☐C. I'm not sure.  ☐D. Others: ________\nWhy: Because my mother is an English teacher. She likes to read English stories to my sister and me. <u>The apple doesn't fall far from the tree.</u> My sister and I like reading too.",
+      "translation": [
+        {
+          "para": 1,
+          "en": "**Questionnaire (调查问卷)**",
+          "zh": "调查问卷",
+          "words": [
+            {
+              "w": "questionnaire",
+              "pos": "n.",
+              "zh": "调查问卷"
+            }
+          ],
+          "heading": true
+        },
+        {
+          "para": 1,
+          "en": "Name: <u>Fred Smith</u>   Class: <u>Eight</u>   Grade: <u>Seven</u>   Birthday: <u>2012-9-10</u>",
+          "zh": "姓名：Fred Smith　班级：八班　年级：七年级　生日：2012年9月10日",
+          "words": [
+            {
+              "w": "class",
+              "pos": "n.",
+              "zh": "班级"
+            },
+            {
+              "w": "grade",
+              "pos": "n.",
+              "zh": "年级"
+            },
+            {
+              "w": "birthday",
+              "pos": "n.",
+              "zh": "生日"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "1. Where are you from?",
+          "zh": "1. 你来自哪里？",
+          "words": [
+            {
+              "w": "be from",
+              "pos": "phr.",
+              "zh": "来自"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "☑A. The UK.  ☐B. China.  ☐C. Canada.  ☐D. The US.",
+          "zh": "☑A. 英国。☐B. 中国。☐C. 加拿大。☐D. 美国。",
+          "words": [
+            {
+              "w": "the UK",
+              "pos": "n.",
+              "zh": "英国"
+            },
+            {
+              "w": "Canada",
+              "pos": "n.",
+              "zh": "加拿大"
+            },
+            {
+              "w": "the US",
+              "pos": "n.",
+              "zh": "美国"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "2. How good is your English?",
+          "zh": "2. 你的英语水平怎么样？",
+          "words": [
+            {
+              "w": "How good is …?",
+              "pos": "phr.",
+              "zh": "……有多好？（问水平）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "☑A. Excellent.  ☐B. Good.  ☐C. OK.  ☐D. Not bad.",
+          "zh": "☑A. 优秀。☐B. 良好。☐C. 还行。☐D. 不错。",
+          "words": [
+            {
+              "w": "excellent",
+              "pos": "adj.",
+              "zh": "优秀的；极好的"
+            },
+            {
+              "w": "not bad",
+              "pos": "phr.",
+              "zh": "不错"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "3. What's your favourite color?",
+          "zh": "3. 你最喜欢什么颜色？",
+          "words": [
+            {
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            },
+            {
+              "w": "color",
+              "pos": "n.",
+              "zh": "颜色（英式拼写 colour）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "☐A. Red.  ☐B. Yellow.  ☑C. Blue.  ☐D. Black.",
+          "zh": "☐A. 红色。☐B. 黄色。☑C. 蓝色。☐D. 黑色。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "4. What do you often do after class?",
+          "zh": "4. 你课后经常做什么？",
+          "words": [
+            {
+              "w": "often",
+              "pos": "adv.",
+              "zh": "经常"
+            },
+            {
+              "w": "after class",
+              "pos": "phr.",
+              "zh": "课后"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "☐A. Play chess.  ☑B. Play football.  ☐C. Draw pictures.  ☐D. Others: <u>basketball, tennis, baseball, etc.</u>",
+          "zh": "☐A. 下棋。☑B. 踢足球。☐C. 画画。☐D. 其他：篮球、网球、棒球等。",
+          "words": [
+            {
+              "w": "play chess",
+              "pos": "phr.",
+              "zh": "下棋"
+            },
+            {
+              "w": "draw pictures",
+              "pos": "phr.",
+              "zh": "画画"
+            },
+            {
+              "w": "tennis",
+              "pos": "n.",
+              "zh": "网球"
+            },
+            {
+              "w": "baseball",
+              "pos": "n.",
+              "zh": "棒球"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "5. Who influences (影响) you the most at home?",
+          "zh": "5. 在家里谁对你的影响最大？",
+          "words": [
+            {
+              "w": "influence",
+              "pos": "v.",
+              "zh": "影响"
+            },
+            {
+              "w": "the most",
+              "pos": "phr.",
+              "zh": "最；最多"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "☑A. Mum.  ☐B. Dad.  ☐C. I'm not sure.  ☐D. Others: ________",
+          "zh": "☑A. 妈妈。☐B. 爸爸。☐C. 我不确定。☐D. 其他：________",
+          "words": [
+            {
+              "w": "sure",
+              "pos": "adj.",
+              "zh": "确定的；肯定的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Why: Because my mother is an English teacher.",
+          "zh": "原因：因为我妈妈是一名英语老师。",
+          "words": [
+            {
+              "w": "because",
+              "pos": "conj.",
+              "zh": "因为"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "She likes to read English stories to my sister and me.",
+          "zh": "她喜欢给我和姐姐（或妹妹）读英语故事。",
+          "words": [
+            {
+              "w": "read sth. to sb.",
+              "pos": "phr.",
+              "zh": "给某人读某物"
+            },
+            {
+              "w": "story",
+              "pos": "n.",
+              "zh": "故事"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "<u>The apple doesn't fall far from the tree.</u>",
+          "zh": "苹果落地，离树不远。（比喻孩子像父母，即“有其母必有其子”。）",
+          "words": [
+            {
+              "w": "fall",
+              "pos": "v.",
+              "zh": "落下；掉下"
+            },
+            {
+              "w": "far from",
+              "pos": "phr.",
+              "zh": "离……远"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "My sister and I like reading too.",
+          "zh": "我和姐姐（或妹妹）也都喜欢阅读。",
+          "words": [
+            {
+              "w": "like doing sth.",
+              "pos": "phr.",
+              "zh": "喜欢做某事"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "6",
+          "stem": "6. Who is Fred?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is an English boy."
+            },
+            {
+              "key": "B",
+              "text": "He is an American boy."
+            },
+            {
+              "key": "C",
+              "text": "He is a ten-year-old boy."
+            },
+            {
+              "key": "D",
+              "text": "He is a student of Grade 8."
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 国籍与表头信息",
+          "analysis": "**① 读题**：细节理解题，问 Fred 是谁。四个选项分别涉及国籍（A、B）、年龄（C）、年级（D），要逐项到问卷中核对。\n**② 定位**：问卷第 1 题“Where are you from?”勾选了“☑A. The UK.”；表头“Class: Eight   Grade: Seven   Birthday: 2012-9-10”。\n**③ 推理**：同义转述：原文 from the UK（来自英国）= 选项 an English boy（一个英国男孩）。\n**④ 排除**：B American（美国的）——The US 没有打钩；C“十岁的男孩”——10 是生日 2012-9-10 里的日期（10 日），不是年龄；D“八年级学生”——Class: Eight 是“八班”，Grade: Seven 才是年级，他上七年级。\n**结论**：选 A。官方答案：A。",
+          "handout": {
+            "core": "the UK（英国）→ English（英国的）。",
+            "trap": "Class（班级）与 Grade（年级）不要混淆；生日中的数字不是年龄。",
+            "vocab": [
+              "the UK 英国",
+              "English adj. 英国的；英语的",
+              "American adj. 美国的",
+              "grade n. 年级"
+            ]
+          }
+        },
+        {
+          "id": "7",
+          "stem": "7. What does Fred think of his English?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He thinks it's very good."
+            },
+            {
+              "key": "B",
+              "text": "He thinks it needs work."
+            },
+            {
+              "key": "C",
+              "text": "He thinks it's very funny."
+            },
+            {
+              "key": "D",
+              "text": "He thinks it's not interesting."
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 同义转述（excellent = very good）",
+          "analysis": "**① 读题**：细节理解题，问 Fred 认为自己的英语怎么样，要找问卷中关于英语水平的那一题。\n**② 定位**：问卷第 2 题“How good is your English?”（你的英语水平怎么样？），Fred 勾选了“☑A. Excellent.”（优秀）。\n**③ 推理**：同义转述：原文 Excellent（优秀的；极好的）= 选项 very good（非常好）→ 他认为自己的英语非常好。\n**④ 排除**：B“需要改进”与“优秀”意思相反；C funny（有趣的；好笑的）和 D“没意思”说的是有不有趣，而问卷问的是水平高低，都答非所问。\n**结论**：选 A。官方答案：A。",
+          "handout": {
+            "core": "excellent = very good（同义转述）。",
+            "trap": "题干 What does Fred think of …? 问的是评价，要对应问卷中他自己的选择。",
+            "vocab": [
+              "excellent adj. 优秀的；极好的",
+              "think of 认为；看待",
+              "need work 需要改进"
+            ]
+          }
+        },
+        {
+          "id": "8",
+          "stem": "8. What may Fred have in his pencil-case?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A red ruler."
+            },
+            {
+              "key": "B",
+              "text": "A blue ruler."
+            },
+            {
+              "key": "C",
+              "text": "A yellow ruler."
+            },
+            {
+              "key": "D",
+              "text": "A black ruler."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 根据喜好推测（may）",
+          "analysis": "**① 读题**：推理判断题，题干中的 may 表示推测：Fred 的文具盒里“可能”有什么颜色的尺子。四个选项只有颜色不同 → 要找与颜色有关的信息。\n**② 定位**：问卷第 3 题“What's your favourite color?”（你最喜欢什么颜色？），Fred 勾选了“☑C. Blue.”。\n**③ 推理**：推理链：他最喜欢蓝色 + 人们常选自己喜欢的颜色的文具 → 他的文具盒里最可能有一把蓝色的尺子。\n**④ 排除**：Red、Yellow、Black 在问卷中都是没打钩的选项，A、C、D 没有依据。\n**结论**：选 B。官方答案：B。",
+          "handout": {
+            "core": "may 推断题：找到原文依据（favourite color: Blue）再推。",
+            "trap": "问卷中列出的其他颜色都是没勾选的干扰项。",
+            "vocab": [
+              "favourite adj. 最喜欢的",
+              "pencil-case n. 文具盒；笔袋",
+              "ruler n. 尺子"
+            ]
+          }
+        },
+        {
+          "id": "9",
+          "stem": "9. What after-school activity does Fred like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Painting."
+            },
+            {
+              "key": "B",
+              "text": "Board games."
+            },
+            {
+              "key": "C",
+              "text": "Ball games."
+            },
+            {
+              "key": "D",
+              "text": "Hiking."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 归类概括（ball games）",
+          "analysis": "**① 读题**：细节理解（归类）题，问 Fred 喜欢什么课后活动，选项是概括性的活动类别。\n**② 定位**：问卷第 4 题“What do you often do after class?”（你课后经常做什么？），Fred 勾选了“☑B. Play football.”（踢足球）。\n**③ 推理**：具体 → 类别：football（足球）属于 ball games（球类运动）。\n**④ 排除**：A Painting（绘画）对应 Draw pictures，B Board games（棋盘游戏）对应 Play chess，这两项在问卷中都没打钩；D Hiking（远足）问卷里没有出现。\n**结论**：选 C。官方答案：C。",
+          "handout": {
+            "core": "具体活动 → 上位概念：football → ball games。",
+            "trap": "Board games 对应的 Play chess 没有打钩，不要选错。",
+            "vocab": [
+              "ball game 球类运动",
+              "board game 棋盘游戏",
+              "painting n. 绘画",
+              "hiking n. 远足；徒步"
+            ]
+          }
+        },
+        {
+          "id": "10",
+          "stem": "10. What does the underlined sentence \"The apple doesn't fall far from the tree.\" mean?",
+          "options": [
+            {
+              "key": "A",
+              "text": "人不可貌相"
+            },
+            {
+              "key": "B",
+              "text": "赠人玫瑰，手有余香"
+            },
+            {
+              "key": "C",
+              "text": "一天一苹果，医生远离我"
+            },
+            {
+              "key": "D",
+              "text": "有其母必有其子"
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "句意理解 · 英语谚语",
+          "analysis": "**① 读题**：句意理解题，问画线谚语“The apple doesn't fall far from the tree.”的意思，要结合它前后的句子来理解。\n**② 定位**：前文“Because my mother is an English teacher. She likes to read English stories to my sister and me.”（妈妈是英语老师，喜欢给我们读英语故事）；后文“My sister and I like reading too.”（我和姐姐或妹妹也喜欢阅读）。\n**③ 推理**：字面意思是“苹果落地，离树不远”：苹果 = 孩子，树 = 父母。上下文：妈妈爱读英语故事 + 孩子们也爱读书 → 孩子像妈妈 → “有其母必有其子”。\n**④ 排除**：A“人不可貌相”对应 Don't judge a book by its cover；B“赠人玫瑰，手有余香”讲帮助别人；C“一天一苹果，医生远离我”对应 An apple a day keeps the doctor away，只是同样含有 apple，与上下文无关。\n**结论**：选 D。官方答案：D。",
+          "handout": {
+            "core": "谚语题联系上下文：母亲爱读书 → 孩子也爱读书 → 孩子像父母。",
+            "trap": "C 项“一天一苹果”也含 apple，只看字面容易误选。",
+            "vocab": [
+              "fall v. 落下；掉下",
+              "far from 离……远",
+              "influence v. 影响"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "B 篇 调查问卷 · 表格信息题解题讲义",
+        "corePoints": [
+          "问卷类阅读：☑ 才是 Fred 的选择，☐ 是没选的选项，答题时只看打钩的内容。",
+          "表头信息是陷阱集中地：Class: Eight 是“八班”，Grade: Seven 才是“七年级”；Birthday 2012-9-10 里的 10 是日期，不是年龄。",
+          "同义转述：from the UK → English boy；Excellent → very good；Play football → ball games。",
+          "推断题（may）要有依据：最喜欢蓝色 → 可能有一把蓝色的尺子。",
+          "谚语题看上下文：妈妈爱读书，孩子也爱读书 → 孩子像父母。"
+        ],
+        "vocabulary": [
+          "questionnaire 调查问卷",
+          "class 班级",
+          "grade 年级",
+          "birthday 生日",
+          "the UK 英国",
+          "Canada 加拿大",
+          "the US 美国",
+          "excellent 优秀的",
+          "favourite 最喜欢的",
+          "after class 课后",
+          "play chess 下棋",
+          "tennis 网球",
+          "baseball 棒球",
+          "influence 影响",
+          "far from 离……远"
+        ],
+        "tips": "表格题答案往往不是原词，而是原文的同义转述（English ↔ the UK，ball games ↔ football）；做完后再核对一遍“班级 / 年级 / 生日”这些易混信息。"
+      }
+    },
+    {
+      "id": "sec-1-g2",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C 篇（侦探故事：Leo 的生日贺卡）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分。阅读故事和两张线索卡答题。",
+      "visualId": "eng7a_sz25_clues",
+      "passage": "**C 篇 · Detective Story: Leo's Birthday Card**\n\nHey there! I'm a detective (侦探).\nNow I'm in Leo's bedroom. He can't find his birthday card. It's a card with a football on it. Leo says he always puts important things in his bookcase.\nOh, the birthday card isn't in it, but we find a clue (线索).\n[Clue Card 1] Leo, Your card is not here. It is in a blue book in your classroom. Find the book and you will find a number. It is the code to open my brown locker. ——X\nNow, Leo and I are in the classroom. We find the blue book. In the book, we find the number \"5\". Then we find the brown locker in the hallway. We use the number \"5\" to open it. Great! We get the birthday card! There is also a real football in the locker.\n[Clue Card 2] Leo, Your card is here and the real football is for you. Happy birthday! ——Your sister, Mia",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Detective Story: Leo's Birthday Card",
+          "zh": "侦探故事：Leo 的生日贺卡",
+          "words": [
+            {
+              "w": "detective",
+              "pos": "n.",
+              "zh": "侦探"
+            },
+            {
+              "w": "birthday card",
+              "pos": "phr.",
+              "zh": "生日贺卡"
+            }
+          ],
+          "heading": true
+        },
+        {
+          "para": 2,
+          "en": "Hey there! I'm a detective (侦探).",
+          "zh": "嘿，大家好！我是一名侦探。",
+          "words": [
+            {
+              "w": "Hey there!",
+              "pos": "phr.",
+              "zh": "嘿，你好！（打招呼）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Now I'm in Leo's bedroom.",
+          "zh": "现在我在 Leo 的卧室里。",
+          "words": [
+            {
+              "w": "bedroom",
+              "pos": "n.",
+              "zh": "卧室"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He can't find his birthday card.",
+          "zh": "他找不到自己的生日贺卡了。",
+          "words": [
+            {
+              "w": "find",
+              "pos": "v.",
+              "zh": "找到"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It's a card with a football on it.",
+          "zh": "那是一张上面印着足球的贺卡。",
+          "words": [
+            {
+              "w": "card",
+              "pos": "n.",
+              "zh": "卡片；贺卡"
+            },
+            {
+              "w": "with",
+              "pos": "prep.",
+              "zh": "带有；有"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Leo says he always puts important things in his bookcase.",
+          "zh": "Leo 说他总是把重要的东西放在书柜里。",
+          "words": [
+            {
+              "w": "always",
+              "pos": "adv.",
+              "zh": "总是"
+            },
+            {
+              "w": "important",
+              "pos": "adj.",
+              "zh": "重要的"
+            },
+            {
+              "w": "bookcase",
+              "pos": "n.",
+              "zh": "书柜；书架"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Oh, the birthday card isn't in it, but we find a clue (线索).",
+          "zh": "哦，生日贺卡不在书柜里，但我们发现了一条线索。",
+          "words": [
+            {
+              "w": "clue",
+              "pos": "n.",
+              "zh": "线索"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[Clue Card 1]",
+          "zh": "【线索卡 1】",
+          "words": [],
+          "heading": true
+        },
+        {
+          "para": 5,
+          "en": "Leo, Your card is not here.",
+          "zh": "Leo：你的贺卡不在这里。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "It is in a blue book in your classroom.",
+          "zh": "它在你教室里的一本蓝色的书里。",
+          "words": [
+            {
+              "w": "classroom",
+              "pos": "n.",
+              "zh": "教室"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Find the book and you will find a number.",
+          "zh": "找到这本书，你就会找到一个数字。",
+          "words": [
+            {
+              "w": "number",
+              "pos": "n.",
+              "zh": "数字；号码"
+            },
+            {
+              "w": "Find … and you will …",
+              "pos": "phr.",
+              "zh": "做……，你就会……（祈使句 + and + 将来时）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It is the code to open my brown locker.",
+          "zh": "它就是打开我那个棕色储物柜的密码。",
+          "words": [
+            {
+              "w": "code",
+              "pos": "n.",
+              "zh": "密码；代码"
+            },
+            {
+              "w": "brown",
+              "pos": "adj.",
+              "zh": "棕色的"
+            },
+            {
+              "w": "locker",
+              "pos": "n.",
+              "zh": "储物柜；寄存柜"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "——X",
+          "zh": "——X（写卡人的署名）",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Now, Leo and I are in the classroom.",
+          "zh": "现在，Leo 和我来到了教室。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "We find the blue book.",
+          "zh": "我们找到了那本蓝色的书。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "In the book, we find the number \"5\".",
+          "zh": "在书里，我们发现了数字“5”。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Then we find the brown locker in the hallway.",
+          "zh": "接着，我们在走廊里找到了那个棕色的储物柜。",
+          "words": [
+            {
+              "w": "then",
+              "pos": "adv.",
+              "zh": "然后；接着"
+            },
+            {
+              "w": "hallway",
+              "pos": "n.",
+              "zh": "走廊；门厅"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "We use the number \"5\" to open it.",
+          "zh": "我们用数字“5”打开了它。",
+          "words": [
+            {
+              "w": "use … to do sth.",
+              "pos": "phr.",
+              "zh": "用……做某事"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Great!",
+          "zh": "太好了！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "We get the birthday card!",
+          "zh": "我们拿到了生日贺卡！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "There is also a real football in the locker.",
+          "zh": "储物柜里还有一个真的足球。",
+          "words": [
+            {
+              "w": "also",
+              "pos": "adv.",
+              "zh": "也；还"
+            },
+            {
+              "w": "real",
+              "pos": "adj.",
+              "zh": "真的；真正的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "[Clue Card 2]",
+          "zh": "【线索卡 2】",
+          "words": [],
+          "heading": true
+        },
+        {
+          "para": 7,
+          "en": "Leo, Your card is here and the real football is for you.",
+          "zh": "Leo：你的贺卡在这里，这个真足球是送给你的。",
+          "words": [
+            {
+              "w": "be for sb.",
+              "pos": "phr.",
+              "zh": "给某人的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Happy birthday!",
+          "zh": "生日快乐！",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "——Your sister, Mia",
+          "zh": "——你的姐姐（或妹妹）Mia",
+          "words": [
+            {
+              "w": "sister",
+              "pos": "n.",
+              "zh": "姐姐；妹妹"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "11",
+          "stem": "11. What is on the birthday card?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A basketball."
+            },
+            {
+              "key": "B",
+              "text": "A football."
+            },
+            {
+              "key": "C",
+              "text": "A baseball."
+            },
+            {
+              "key": "D",
+              "text": "A volleyball."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 物品特征",
+          "analysis": "**① 读题**：细节理解题，问生日贺卡上面（on the birthday card）有什么。\n**② 定位**：第 2 段“He can't find his birthday card. It's a card with a football on it.”（他找不到生日贺卡了。那是一张上面印着足球的贺卡。）\n**③ 推理**：It 指 his birthday card；a card with a football on it = 上面有足球的卡片 → 贺卡上是足球。\n**④ 排除**：A 篮球、C 棒球、D 排球文中都没有提到。注意：储物柜里的 a real football（真足球）是 Mia 送的礼物，和贺卡上的图案不是一回事。\n**结论**：选 B。官方答案：B。",
+          "handout": {
+            "core": "a card with a football on it = 上面有足球的贺卡。",
+            "trap": "贺卡上的足球和储物柜里的真足球是两回事，审清题干问的是 on the birthday card。",
+            "vocab": [
+              "birthday card 生日贺卡",
+              "with prep. 带有",
+              "volleyball n. 排球"
+            ]
+          }
+        },
+        {
+          "id": "12",
+          "stem": "12. Where do they find the clue?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the schoolbag."
+            },
+            {
+              "key": "B",
+              "text": "On the bookcase."
+            },
+            {
+              "key": "C",
+              "text": "In a blue book."
+            },
+            {
+              "key": "D",
+              "text": "In the bedroom."
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 地点（介词 in / on 辨析）",
+          "analysis": "**① 读题**：细节理解题，问他们在哪里找到线索（the clue），要找 find a clue 的句子，并确认当时他们所在的地点。\n**② 定位**：第 2 段“Now I'm in Leo's bedroom. … Leo says he always puts important things in his bookcase.”；第 3 段“Oh, the birthday card isn't in it, but we find a clue.”；线索卡 1 的图上也标注着“found in the bookcase”。\n**③ 推理**：it 指 his bookcase → 线索是在书柜里找到的；侦探说“Now I'm in Leo's bedroom” → 书柜在卧室里 → 他们是在卧室里找到线索的。\n**④ 排除**：B“On the bookcase”是“在书柜上面”，原文是 in his bookcase（在书柜里面），介词被偷换；C“在一本蓝色的书里”是下一步找到数字（密码）的地方；A 书包文中没有提到。\n**结论**：选 D。官方答案：D。",
+          "handout": {
+            "core": "先定位 we find a clue，再看这时“我们”在哪：Leo 的卧室。",
+            "trap": "B 项 on the bookcase 偷换了介词，原文是 in his bookcase；C 项是下一步找到数字的地点。",
+            "vocab": [
+              "bedroom n. 卧室",
+              "bookcase n. 书柜",
+              "clue n. 线索"
+            ]
+          }
+        },
+        {
+          "id": "13",
+          "stem": "13. What is the code?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The birthday card."
+            },
+            {
+              "key": "B",
+              "text": "The brown locker."
+            },
+            {
+              "key": "C",
+              "text": "The number \"5\"."
+            },
+            {
+              "key": "D",
+              "text": "The real football."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 代词指代",
+          "analysis": "**① 读题**：细节理解题，问密码（the code）是什么，要找 code 一词出现的句子。\n**② 定位**：线索卡 1“Find the book and you will find a number. It is the code to open my brown locker.”；第 5 段“In the book, we find the number \"5\". … We use the number \"5\" to open it.”\n**③ 推理**：It is the code 中的 It 指前一句的 a number → 书里的数字就是开储物柜的密码；书里找到的数字是 5，他们也正是用 5 打开了储物柜 → 密码是数字“5”。\n**④ 排除**：A 生日贺卡是要找的东西；B 棕色储物柜是用密码打开的东西；D 真足球是储物柜里的礼物，都不是密码。\n**结论**：选 C。官方答案：C。",
+          "handout": {
+            "core": "It is the code … 中的 It 回指 a number。",
+            "trap": "code 是“密码”，不要把用密码打开的 locker 当成密码本身。",
+            "vocab": [
+              "code n. 密码",
+              "number n. 数字",
+              "locker n. 储物柜"
+            ]
+          }
+        },
+        {
+          "id": "14",
+          "stem": "14. Who is the \"X\"?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Leo's best friend."
+            },
+            {
+              "key": "B",
+              "text": "Leo's teacher."
+            },
+            {
+              "key": "C",
+              "text": "Leo's classmate."
+            },
+            {
+              "key": "D",
+              "text": "Leo's sister."
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 人物身份",
+          "analysis": "**① 读题**：推理判断题，问写线索卡 1 的 X 是谁，需要把两张线索卡联系起来推断。\n**② 定位**：线索卡 1 署名 X：“It is the code to open my brown locker.”（它是打开我的棕色储物柜的密码）；线索卡 2 就在这个储物柜里，署名“——Your sister, Mia”，内容是“Your card is here and the real football is for you. Happy birthday!”\n**③ 推理**：推理链：棕色储物柜是 X 的（my brown locker）+ 储物柜里的卡片是 Mia 写的，还说贺卡和足球是送给 Leo 的 → 设下线索、把礼物放进自己储物柜的人就是 Mia → X = Leo 的姐姐（或妹妹）Mia。\n**④ 排除**：A 好朋友、B 老师、C 同学在文中都没有出现，不能因为线索在教室里就猜是同学或老师。\n**结论**：选 D。官方答案：D。",
+          "handout": {
+            "core": "两张线索卡对照看：my brown locker（X 的储物柜）→ 储物柜里的卡署名 Your sister, Mia。",
+            "trap": "不要凭“在教室里找书”就猜是同学或老师，要以署名为依据。",
+            "vocab": [
+              "sister n. 姐姐；妹妹",
+              "brown adj. 棕色的",
+              "be for sb. 给某人的"
+            ]
+          }
+        },
+        {
+          "id": "15",
+          "stem": "15. Which is the RIGHT order of the story?\na. We find a clue in the bookcase.\nb. We find the card in the locker.\nc. We find a number in a blue book.\nd. We open the locker with a code.",
+          "options": [
+            {
+              "key": "A",
+              "text": "a-c-d-b"
+            },
+            {
+              "key": "B",
+              "text": "c-a-b-d"
+            },
+            {
+              "key": "C",
+              "text": "a-b-c-d"
+            },
+            {
+              "key": "D",
+              "text": "d-c-a-b"
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "篇章结构 · 事件排序",
+          "analysis": "**① 读题**：事件排序题，要按故事发生的先后给 a、b、c、d 排序。\n**② 定位**：按地点梳理原文：卧室——“the birthday card isn't in it, but we find a clue”；教室——“In the book, we find the number \"5\".”；走廊——“We use the number \"5\" to open it.”；最后——“Great! We get the birthday card!”\n**③ 推理**：一一对应选项：在书柜里找到线索（a）→ 在蓝色的书里找到数字（c）→ 用密码打开储物柜（d）→ 在储物柜里找到贺卡（b），顺序为 a-c-d-b。\n**④ 排除**：B、D 两项都不是从“找到线索”开始；C 项 a-b-c-d 把“找到贺卡”放在“找到数字”之前，不开锁就拿不到贺卡，不合逻辑。\n**结论**：选 A。官方答案：A。",
+          "handout": {
+            "core": "排序题：按地点变化（卧室 → 教室 → 走廊）梳理事件。",
+            "trap": "开锁（d）一定在拿到贺卡（b）之前，C 项顺序颠倒。",
+            "vocab": [
+              "order n. 顺序",
+              "open … with … 用……打开……",
+              "find v. 找到"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "C 篇 侦探故事 · 记叙文线索与排序解题讲义",
+        "corePoints": [
+          "故事线（按地点推进）：卧室书柜找到线索卡 1 → 教室蓝色的书里找到数字 5 → 走廊棕色储物柜用 5 打开 → 拿到贺卡和真足球、看到线索卡 2。",
+          "排序题抓地点和顺序词：Now / Then / Great! 标出每一步，再对照选项。",
+          "代词指代：It is the code … 中的 It 指前面的 a number；my brown locker 中的 my 指写卡片的 X。",
+          "人物推断：线索卡 1 署名 X，说储物柜是“我的”；储物柜里的线索卡 2 署名 Your sister, Mia → X 就是 Mia。",
+          "介词陷阱：in the bookcase（在书柜里）≠ on the bookcase（在书柜上）。"
+        ],
+        "vocabulary": [
+          "detective 侦探",
+          "birthday card 生日贺卡",
+          "bedroom 卧室",
+          "important 重要的",
+          "bookcase 书柜",
+          "clue 线索",
+          "classroom 教室",
+          "number 数字",
+          "code 密码",
+          "locker 储物柜",
+          "hallway 走廊",
+          "real 真的",
+          "be for sb. 给某人的"
+        ],
+        "tips": "侦探故事类阅读可以边读边画“路线图”：地点 → 发现了什么。做排序题和推断题时，对照路线图逐步核对。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "第二部分 阅读 · 第二节 阅读还原（Joe Cooper 的家庭成员）",
+      "type": "gap75",
+      "subtitle": "共5小题，每小题2分，满分10分。从 A—E 五个选项中选出能填入文中空白处的最佳选项（五个选项各用一次）。",
+      "passage": "Parents, brothers and sisters are my family members. Great-grandparents, grandparents, aunts, uncles and cousins are my family members, too.\n____16____ My name is Joe Cooper. I have two grandfathers. One is my father's father. He is John Cooper. The other is my mother's father. He is Robin Smith. My father's mother is Laura Cooper. My mother's mother is Ruth Smith. ____17____\nMany people don't know their great-grandparents. Great-grandparents are the parents of their grandparents. ____18____\nMy mother's or father's brothers are my uncles. My mother Rose Cooper has one brother. My father Simon Cooper has two brothers. My mother's or father's sisters are my aunts. ____19____ My aunt's and uncles' sons or daughters are my cousins. I have seven cousins.\nIf you want to know your family history, you can start with a family tree. ____20____",
+      "sharedOptions": [
+        {
+          "key": "A",
+          "text": "They are both my grandmothers."
+        },
+        {
+          "key": "B",
+          "text": "My mother has one but my father has no sisters."
+        },
+        {
+          "key": "C",
+          "text": "It can help you learn more about your family."
+        },
+        {
+          "key": "D",
+          "text": "I don't know my great-grandparents well, either."
+        },
+        {
+          "key": "E",
+          "text": "The parents of my mother and father are my grandparents."
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Parents, brothers and sisters are my family members.",
+          "zh": "父母、兄弟姐妹都是我的家庭成员。",
+          "words": [
+            {
+              "w": "parent",
+              "pos": "n.",
+              "zh": "父亲；母亲"
+            },
+            {
+              "w": "family member",
+              "pos": "phr.",
+              "zh": "家庭成员"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Great-grandparents, grandparents, aunts, uncles and cousins are my family members, too.",
+          "zh": "曾祖父母、祖父母和外祖父母、姑姑和姨妈、叔叔和舅舅，还有堂（表）兄弟姐妹，也都是我的家庭成员。",
+          "words": [
+            {
+              "w": "grandparent",
+              "pos": "n.",
+              "zh": "祖父（母）；外祖父（母）"
+            },
+            {
+              "w": "aunt",
+              "pos": "n.",
+              "zh": "姑母；姨母；伯母；舅母"
+            },
+            {
+              "w": "uncle",
+              "pos": "n.",
+              "zh": "叔叔；伯伯；舅舅"
+            },
+            {
+              "w": "cousin",
+              "pos": "n.",
+              "zh": "堂（表）兄弟姐妹"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[16|The parents of my mother and father are my grandparents.]]",
+          "zh": "我妈妈和爸爸的父母是我的祖父母和外祖父母。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "My name is Joe Cooper.",
+          "zh": "我叫 Joe Cooper。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I have two grandfathers.",
+          "zh": "我有两位祖父（爷爷和外公）。",
+          "words": [
+            {
+              "w": "grandfather",
+              "pos": "n.",
+              "zh": "祖父；外祖父"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "One is my father's father.",
+          "zh": "一位是我爸爸的爸爸。",
+          "words": [
+            {
+              "w": "one",
+              "pos": "pron.",
+              "zh": "（两者中的）一个"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He is John Cooper.",
+          "zh": "他是 John Cooper。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The other is my mother's father.",
+          "zh": "另一位是我妈妈的爸爸。",
+          "words": [
+            {
+              "w": "the other",
+              "pos": "pron.",
+              "zh": "（两者中的）另一个"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He is Robin Smith.",
+          "zh": "他是 Robin Smith。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "My father's mother is Laura Cooper.",
+          "zh": "我爸爸的妈妈是 Laura Cooper。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "My mother's mother is Ruth Smith.",
+          "zh": "我妈妈的妈妈是 Ruth Smith。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[17|They are both my grandmothers.]]",
+          "zh": "她们两位都是我的祖母（奶奶和外婆）。",
+          "words": [
+            {
+              "w": "both",
+              "pos": "adv.",
+              "zh": "两者都"
+            },
+            {
+              "w": "grandmother",
+              "pos": "n.",
+              "zh": "祖母；外祖母"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Many people don't know their great-grandparents.",
+          "zh": "许多人都不了解自己的曾祖父母。",
+          "words": [
+            {
+              "w": "great-grandparent",
+              "pos": "n.",
+              "zh": "曾祖父（母）；曾外祖父（母）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Great-grandparents are the parents of their grandparents.",
+          "zh": "曾祖父母就是他们的祖父母的父母。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[18|I don't know my great-grandparents well, either.]]",
+          "zh": "我也不太了解我的曾祖父母。",
+          "words": [
+            {
+              "w": "either",
+              "pos": "adv.",
+              "zh": "也（用于否定句）"
+            },
+            {
+              "w": "know sb. well",
+              "pos": "phr.",
+              "zh": "很了解某人"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "My mother's or father's brothers are my uncles.",
+          "zh": "我妈妈或爸爸的兄弟是我的舅舅或叔叔、伯伯。",
+          "words": [
+            {
+              "w": "brother",
+              "pos": "n.",
+              "zh": "兄弟"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "My mother Rose Cooper has one brother.",
+          "zh": "我妈妈 Rose Cooper 有一个兄弟。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "My father Simon Cooper has two brothers.",
+          "zh": "我爸爸 Simon Cooper 有两个兄弟。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "My mother's or father's sisters are my aunts.",
+          "zh": "我妈妈或爸爸的姐妹是我的姨妈或姑姑。",
+          "words": [
+            {
+              "w": "sister",
+              "pos": "n.",
+              "zh": "姐妹"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[19|My mother has one but my father has no sisters.]]",
+          "zh": "我妈妈有一个姐妹，但我爸爸没有姐妹。",
+          "words": [
+            {
+              "w": "but",
+              "pos": "conj.",
+              "zh": "但是"
+            },
+            {
+              "w": "have no …",
+              "pos": "phr.",
+              "zh": "没有……"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "My aunt's and uncles' sons or daughters are my cousins.",
+          "zh": "我姨妈和舅舅、叔叔们的儿子或女儿是我的表（堂）兄弟姐妹。",
+          "words": [
+            {
+              "w": "son",
+              "pos": "n.",
+              "zh": "儿子"
+            },
+            {
+              "w": "daughter",
+              "pos": "n.",
+              "zh": "女儿"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I have seven cousins.",
+          "zh": "我有七个表（堂）兄弟姐妹。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "If you want to know your family history, you can start with a family tree.",
+          "zh": "如果你想了解自己的家族历史，可以从画一张家谱图（家族树）开始。",
+          "words": [
+            {
+              "w": "history",
+              "pos": "n.",
+              "zh": "历史"
+            },
+            {
+              "w": "start with",
+              "pos": "phr.",
+              "zh": "从……开始"
+            },
+            {
+              "w": "family tree",
+              "pos": "phr.",
+              "zh": "家谱图；家族树"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[20|It can help you learn more about your family.]]",
+          "zh": "它能帮助你更多地了解你的家庭。",
+          "words": [
+            {
+              "w": "help sb. (to) do sth.",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
+            },
+            {
+              "w": "learn about",
+              "pos": "phr.",
+              "zh": "了解"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "16",
+          "stem": "请选择填入第 16 空的最佳句子：",
+          "answer": "E",
+          "score": 2,
+          "knowledgePoint": "阅读还原 · 段首主题句",
+          "analysis": "**① 空格位置**：第二段段首，应是本段的主题句，概括本段要讲的内容。\n**② 线索**：空后整段介绍 Joe 的祖父母：“I have two grandfathers. … My father's mother is Laura Cooper. My mother's mother is Ruth Smith.”，本段话题是 grandparents；第一段也刚列出了 grandparents 这一家庭成员。\n**③ 代入验证**：放入 E 项：“The parents of my mother and father are my grandparents. My name is Joe Cooper. I have two grandfathers.”（我妈妈和爸爸的父母是我的祖父母。我叫 Joe Cooper。我有两位祖父。）先说明什么是祖父母，再具体介绍，与后面几段“曾祖父母是……”“舅舅、叔叔是……”的写法一致。\n**④ 排除**：A 项也与祖父母有关，但其中的 They 放在段首没有可指代的对象，而且只讲祖母，概括不了全段。\n**结论**：选 E。官方答案：E。",
+          "handout": {
+            "core": "段首空：概括本段内容（本段讲 grandparents）。",
+            "trap": "A 项也和祖父母有关，但 They 必须有前文可指代，放在段首不成立。",
+            "vocab": [
+              "grandparent n. 祖父母；外祖父母",
+              "parent n. 父亲；母亲",
+              "grandfather n. 祖父；外祖父"
+            ]
+          }
+        },
+        {
+          "id": "17",
+          "stem": "请选择填入第 17 空的最佳句子：",
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "阅读还原 · 代词指代（They）",
+          "analysis": "**① 空格位置**：第二段段尾，对前面介绍的人物进行小结。\n**② 线索**：空前两句“My father's mother is Laura Cooper. My mother's mother is Ruth Smith.”介绍了两位女性长辈；前文还有“I have two grandfathers.”。\n**③ 代入验证**：放入 A 项：“My mother's mother is Ruth Smith. They are both my grandmothers.”（我妈妈的妈妈是 Ruth Smith。她们俩都是我的祖母。）They 指 Laura Cooper 和 Ruth Smith，both（两者都）对应“两位”，与前面的“两位祖父”形成对照。\n**④ 排除**：B 项虽然提到 mother，但讲的是有没有姐妹，与祖母无关；E 项是祖父母的定义，放在段尾与段首重复。\n**结论**：选 A。官方答案：A。",
+          "handout": {
+            "core": "They 回指前面的两位女性长辈；both 对应“两个人”。",
+            "trap": "B 项虽然也提到 mother，但讲的是有没有姐妹，与祖母无关。",
+            "vocab": [
+              "both adv. 两者都",
+              "grandmother n. 祖母；外祖母",
+              "mother's mother 外婆"
+            ]
+          }
+        },
+        {
+          "id": "18",
+          "stem": "请选择填入第 18 空的最佳句子：",
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "阅读还原 · 原词复现与否定呼应（either）",
+          "analysis": "**① 空格位置**：第三段段尾，接着前面关于曾祖父母的话题，说到“我”自己的情况。\n**② 线索**：空前“Many people don't know their great-grandparents. Great-grandparents are the parents of their grandparents.”——话题词是 great-grandparents，而且第一句是否定句 don't know。\n**③ 代入验证**：放入 D 项：“Many people don't know their great-grandparents. … I don't know my great-grandparents well, either.”（许多人都不了解自己的曾祖父母……我也不太了解我的曾祖父母。）great-grandparents 原词复现；either 用在否定句中表示“也”，呼应前面的 don't know。\n**④ 排除**：其余选项都没有提到曾祖父母，接不上本段话题；too 用于肯定句，either 用于否定句，这也是判断的标志。\n**结论**：选 D。官方答案：D。",
+          "handout": {
+            "core": "原词复现 great-grandparents + 否定句的“也”用 either。",
+            "trap": "too 用于肯定句，either 用于否定句；看到 either 要在前文找否定。",
+            "vocab": [
+              "great-grandparent n. 曾祖父母",
+              "either adv. 也（用于否定句）",
+              "know sb. well 很了解某人"
+            ]
+          }
+        },
+        {
+          "id": "19",
+          "stem": "请选择填入第 19 空的最佳句子：",
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "阅读还原 · 句式平行与上下文照应",
+          "analysis": "**① 空格位置**：第四段段中，紧跟在“姑姑、姨妈是谁”这一句之后。\n**② 线索**：前文的结构是“My mother's or father's brothers are my uncles. My mother Rose Cooper has one brother. My father Simon Cooper has two brothers.”（先说明 uncles 是谁，再说妈妈、爸爸各有几个兄弟）；空前一句“My mother's or father's sisters are my aunts.”（说明 aunts 是谁）。\n**③ 代入验证**：照前面的结构，接下来应说妈妈、爸爸各有几个姐妹。放入 B 项：“My mother has one but my father has no sisters.”（我妈妈有一个姐妹，但我爸爸没有姐妹。）one 指 one sister，句式与前文平行。后文“My aunt's and uncles' sons …”中 aunt's 是单数所有格，说明 Joe 只有一位姨妈，与 B 项吻合。\n**④ 排除**：A 项讲祖母、D 项讲曾祖父母，话题不符；C 项的 It 在这里没有可指代的对象。\n**结论**：选 B。官方答案：B。",
+          "handout": {
+            "core": "前文讲 brothers 的数量 → 空格讲 sisters 的数量。",
+            "trap": "注意后文 aunt's（单数）和 uncles'（复数）的所有格写法，它们能验证答案。",
+            "vocab": [
+              "sister n. 姐妹",
+              "aunt n. 姑姑；姨妈",
+              "have no … 没有……"
+            ]
+          }
+        },
+        {
+          "id": "20",
+          "stem": "请选择填入第 20 空的最佳句子：",
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "阅读还原 · 结尾句与代词指代（It）",
+          "analysis": "**① 空格位置**：全文最后一句，在提出建议之后补充说明，收束全文。\n**② 线索**：空前“If you want to know your family history, you can start with a family tree.”（如果你想了解家族历史，可以从家谱图开始。）\n**③ 代入验证**：放入 C 项：“… you can start with a family tree. It can help you learn more about your family.”（……可以从家谱图开始。它能帮助你更多地了解你的家庭。）It 指 a family tree，说明家谱图的作用，与“了解家族历史”相呼应。\n**④ 排除**：A、B、D、E 讲的都是具体的家庭成员，放在讲“家谱图”的句子后面都接不上。\n**结论**：选 C。官方答案：C。",
+          "handout": {
+            "core": "It 回指 a family tree；结尾句说明作用、收束全文。",
+            "trap": "做最后一空时，排除法只剩一个选项也要代回原文检查逻辑。",
+            "vocab": [
+              "family tree 家谱图；家族树",
+              "history n. 历史",
+              "learn about 了解"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "阅读还原《我的家庭成员》· 指代与复现解题讲义",
+        "corePoints": [
+          "文章脉络：总起（家庭成员有哪些）→ 祖父母（16、17）→ 曾祖父母（18）→ 叔舅、姑姨与表亲（19）→ 用家谱图了解家族历史（20）。",
+          "段首句（16）：看全段在讲什么，选能概括本段内容的句子——本段讲两位祖父和两位祖母，主题句介绍 grandparents。",
+          "指代线索：They（17）指前面两位祖母 Laura Cooper 和 Ruth Smith；It（20）指前面的 a family tree。",
+          "原词复现与否定呼应：18 空前后都是 great-grandparents，且前句是否定 don't know，选项用 either（也，用于否定句）呼应。",
+          "句式平行（19）：前文 My mother … has one brother. My father … has two brothers.，空格处用同样的结构说 sisters。"
+        ],
+        "vocabulary": [
+          "family member 家庭成员",
+          "great-grandparent 曾祖父母",
+          "grandparent 祖父母；外祖父母",
+          "grandfather 祖父；外祖父",
+          "grandmother 祖母；外祖母",
+          "aunt 姑姑；姨妈",
+          "uncle 叔叔；舅舅",
+          "cousin 堂（表）兄弟姐妹",
+          "both 两者都",
+          "either 也（否定句）",
+          "one … the other … 一个……另一个……",
+          "family tree 家谱图",
+          "history 历史",
+          "start with 从……开始",
+          "learn about 了解"
+        ],
+        "tips": "英语家庭称谓不分父系和母系：uncle 可以是叔叔、伯伯、舅舅，aunt 可以是姑姑、姨妈，cousin 指所有堂（表）兄弟姐妹。填完后把五个句子放回原文通读一遍，检查代词指代和逻辑是否通顺。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "第二部分 阅读 · 第三节 图文匹配（农场里的动植物趣闻）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分。阅读五个语段，从图片 A—E 中选出与之相符的一幅，每个语段只对应一幅图片。",
+      "visualId": "eng7a_sz25_match",
+      "passage": "**Fun Things about Animals and Plants on the Farm**\n\n阅读下面五个语段，从上方图片 A—E 中选择一幅最符合其主旨的图片。每个语段只对应一幅图片。",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Fun Things about Animals and Plants on the Farm",
+          "zh": "农场里动植物的趣事",
+          "words": [
+            {
+              "w": "plant",
+              "pos": "n.",
+              "zh": "植物"
+            },
+            {
+              "w": "farm",
+              "pos": "n.",
+              "zh": "农场"
+            }
+          ],
+          "heading": true
+        },
+        {
+          "para": 2,
+          "en": "21. This is a kind of vegetable.",
+          "zh": "21. 这是一种蔬菜。",
+          "words": [
+            {
+              "w": "a kind of",
+              "pos": "phr.",
+              "zh": "一种"
+            },
+            {
+              "w": "vegetable",
+              "pos": "n.",
+              "zh": "蔬菜"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Long ago, the first one was in Central Asia.",
+          "zh": "很久以前，最早的这种蔬菜出现在中亚。",
+          "words": [
+            {
+              "w": "long ago",
+              "pos": "phr.",
+              "zh": "很久以前"
+            },
+            {
+              "w": "Central Asia",
+              "pos": "n.",
+              "zh": "中亚"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It was purple or yellow.",
+          "zh": "它是紫色或黄色的。",
+          "words": [
+            {
+              "w": "purple",
+              "pos": "adj.",
+              "zh": "紫色的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But later (之后), people made it orange because it was easy to plant.",
+          "zh": "但后来人们把它培育成了橙色，因为橙色的容易种植。",
+          "words": [
+            {
+              "w": "later",
+              "pos": "adv.",
+              "zh": "后来；之后"
+            },
+            {
+              "w": "make sth. + adj.",
+              "pos": "phr.",
+              "zh": "使某物……"
+            },
+            {
+              "w": "plant",
+              "pos": "v.",
+              "zh": "种植"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "22. It is a kind of animal.",
+          "zh": "22. 它是一种动物。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It can see things without (不需要) turning their heads.",
+          "zh": "它不用转头就能看到东西。",
+          "words": [
+            {
+              "w": "without",
+              "pos": "prep.",
+              "zh": "没有；不用"
+            },
+            {
+              "w": "turn",
+              "pos": "v.",
+              "zh": "转动"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It can swim and some of them can fly for hours.",
+          "zh": "它会游泳，其中一些还能连续飞上好几个小时。",
+          "words": [
+            {
+              "w": "some of …",
+              "pos": "phr.",
+              "zh": "……中的一些"
+            },
+            {
+              "w": "for hours",
+              "pos": "phr.",
+              "zh": "好几个小时"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It often eats water plants and small fish.",
+          "zh": "它经常吃水草和小鱼。",
+          "words": [
+            {
+              "w": "water plant",
+              "pos": "phr.",
+              "zh": "水生植物；水草"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "23. It is a kind of animal and it is very smart.",
+          "zh": "23. 它是一种动物，而且非常聪明。",
+          "words": [
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It can remember (记住) 100 friends' faces.",
+          "zh": "它能记住 100 个朋友的脸。",
+          "words": [
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "记住"
+            },
+            {
+              "w": "face",
+              "pos": "n.",
+              "zh": "脸"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If you often give it food, it will remember you and walk up to you to ask for food.",
+          "zh": "如果你经常给它喂食，它就会记住你，还会走到你跟前向你讨吃的。",
+          "words": [
+            {
+              "w": "walk up to",
+              "pos": "phr.",
+              "zh": "走近；走到……跟前"
+            },
+            {
+              "w": "ask for",
+              "pos": "phr.",
+              "zh": "要；请求"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Most of them can't swim.",
+          "zh": "它们中的大多数不会游泳。",
+          "words": [
+            {
+              "w": "most of …",
+              "pos": "phr.",
+              "zh": "……中的大多数"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "24. Before 1700, people planted it to make gardens beautiful.",
+          "zh": "24. 1700 年以前，人们种它是为了让花园更漂亮。",
+          "words": [
+            {
+              "w": "garden",
+              "pos": "n.",
+              "zh": "花园"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Someone thinks it's dangerous (危险的) to eat.",
+          "zh": "有人认为吃它很危险。",
+          "words": [
+            {
+              "w": "dangerous",
+              "pos": "adj.",
+              "zh": "危险的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "But now most people think it's healthy and delicious to eat.",
+          "zh": "但现在大多数人认为吃它既健康又美味。",
+          "words": [
+            {
+              "w": "healthy",
+              "pos": "adj.",
+              "zh": "健康的"
+            },
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "美味的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "25. It loves making friends.",
+          "zh": "25. 它喜欢交朋友。",
+          "words": [
+            {
+              "w": "make friends",
+              "pos": "phr.",
+              "zh": "交朋友"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "It has its best friends.",
+          "zh": "它有自己最好的朋友。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "They eat grass and play together.",
+          "zh": "它们一起吃草、一起玩耍。",
+          "words": [
+            {
+              "w": "grass",
+              "pos": "n.",
+              "zh": "草"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "And it can make 20-30 liters of milk every day!",
+          "zh": "而且它每天能产 20～30 升牛奶！",
+          "words": [
+            {
+              "w": "liter",
+              "pos": "n.",
+              "zh": "升（英式拼写 litre）"
+            },
+            {
+              "w": "milk",
+              "pos": "n.",
+              "zh": "牛奶"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "21",
+          "stem": "21. This is a kind of vegetable. Long ago, the first one was in Central Asia. It was purple or yellow. But later (之后), people made it orange because it was easy to plant.",
+          "options": [
+            {
+              "key": "A",
+              "text": "图 A"
+            },
+            {
+              "key": "B",
+              "text": "图 B"
+            },
+            {
+              "key": "C",
+              "text": "图 C"
+            },
+            {
+              "key": "D",
+              "text": "图 D"
+            },
+            {
+              "key": "E",
+              "text": "图 E"
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "图文匹配 · 抓关键特征（orange vegetable）",
+          "analysis": "**① 读题**：图文匹配题。先给五幅图命名：A 奶牛、B 公鸡、C 胡萝卜、D 西红柿、E 鸭子，再找出本段描写的是哪一种。\n**② 定位**：第 1 句“This is a kind of vegetable.”（这是一种蔬菜）；后文“It was purple or yellow. But later, people made it orange because it was easy to plant.”（它以前是紫色或黄色的，后来人们把它培育成了橙色，因为容易种植）。\n**③ 推理**：vegetable → 只能是 C 胡萝卜或 D 西红柿；现在是橙色（orange）→ 胡萝卜的典型颜色 → 图 C。\n**④ 排除**：D 西红柿虽然也是蔬菜，但它的特征（以前种在花园里、被认为吃了危险）在第 24 段；A、B、E 都是动物。\n**结论**：选 C。官方答案：C。",
+          "handout": {
+            "core": "a kind of vegetable + orange → 胡萝卜。",
+            "trap": "西红柿也是蔬菜，要靠 purple or yellow → orange 这一颜色线索区分。",
+            "vocab": [
+              "vegetable n. 蔬菜",
+              "purple adj. 紫色的",
+              "later adv. 后来",
+              "plant v. 种植"
+            ]
+          }
+        },
+        {
+          "id": "22",
+          "stem": "22. It is a kind of animal. It can see things without (不需要) turning their heads. It can swim and some of them can fly for hours. It often eats water plants and small fish.",
+          "options": [
+            {
+              "key": "A",
+              "text": "图 A"
+            },
+            {
+              "key": "B",
+              "text": "图 B"
+            },
+            {
+              "key": "C",
+              "text": "图 C"
+            },
+            {
+              "key": "D",
+              "text": "图 D"
+            },
+            {
+              "key": "E",
+              "text": "图 E"
+            }
+          ],
+          "answer": "E",
+          "score": 2,
+          "knowledgePoint": "图文匹配 · 抓关键特征（swim + fly）",
+          "analysis": "**① 读题**：图文匹配题。开头“It is a kind of animal.”说明是动物，要在 A 奶牛、B 公鸡、E 鸭子中找出符合全部特征的一种。\n**② 定位**：“It can see things without turning their heads. It can swim and some of them can fly for hours. It often eats water plants and small fish.”（不用转头就能看东西；会游泳，有的能连续飞好几个小时；常吃水草和小鱼。）\n**③ 推理**：特征叠加：会游泳 + 会飞 + 吃水草和小鱼 → 生活在水边的家禽 → 鸭子 → 图 E。\n**④ 排除**：B 鸡——第 23 段说 Most of them can't swim（大多数不会游泳）；A 奶牛既不会飞也不吃鱼。\n**结论**：选 E。官方答案：E。",
+          "handout": {
+            "core": "swim + fly + water plants and small fish → 鸭子。",
+            "trap": "鸡和鸭都是家禽，关键区别是会不会游泳。",
+            "vocab": [
+              "without prep. 没有；不用",
+              "fly v. 飞",
+              "for hours 好几个小时",
+              "water plant 水草"
+            ]
+          }
+        },
+        {
+          "id": "23",
+          "stem": "23. It is a kind of animal and it is very smart. It can remember (记住) 100 friends' faces. If you often give it food, it will remember you and walk up to you to ask for food. Most of them can't swim.",
+          "options": [
+            {
+              "key": "A",
+              "text": "图 A"
+            },
+            {
+              "key": "B",
+              "text": "图 B"
+            },
+            {
+              "key": "C",
+              "text": "图 C"
+            },
+            {
+              "key": "D",
+              "text": "图 D"
+            },
+            {
+              "key": "E",
+              "text": "图 E"
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "图文匹配 · 抓关键特征（can't swim）",
+          "analysis": "**① 读题**：图文匹配题。开头“It is a kind of animal”，要抓住能锁定这种动物的关键特征，尤其注意最后一句。\n**② 定位**：“It can remember 100 friends' faces. If you often give it food, it will remember you and walk up to you to ask for food. Most of them can't swim.”（能记住 100 个朋友的脸；常喂它，它会走过来讨吃的；大多数不会游泳。）\n**③ 推理**：会走到人跟前讨食 → 常见的家禽家畜；Most of them can't swim（大多数不会游泳）→ 不是鸭子 → 鸡 → 图 B（公鸡）。\n**④ 排除**：E 鸭子会游泳，与最后一句相反；A 奶牛的特征是吃草、产奶，在第 25 段。\n**结论**：选 B。官方答案：B。",
+          "handout": {
+            "core": "最后一句 can't swim 是区分鸡和鸭的关键。",
+            "trap": "只看 smart、remember faces 难以判断，要读完整段再选。",
+            "vocab": [
+              "smart adj. 聪明的",
+              "remember v. 记住",
+              "walk up to 走近",
+              "ask for 要；请求"
+            ]
+          }
+        },
+        {
+          "id": "24",
+          "stem": "24. Before 1700, people planted it to make gardens beautiful. Someone thinks it's dangerous (危险的) to eat. But now most people think it's healthy and delicious to eat.",
+          "options": [
+            {
+              "key": "A",
+              "text": "图 A"
+            },
+            {
+              "key": "B",
+              "text": "图 B"
+            },
+            {
+              "key": "C",
+              "text": "图 C"
+            },
+            {
+              "key": "D",
+              "text": "图 D"
+            },
+            {
+              "key": "E",
+              "text": "图 E"
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "图文匹配 · 抓关键特征（dangerous → delicious）",
+          "analysis": "**① 读题**：图文匹配题。本段没有出现 vegetable 或 animal，要从 planted it、eat 等词判断类别。\n**② 定位**：“Before 1700, people planted it to make gardens beautiful. Someone thinks it's dangerous to eat. But now most people think it's healthy and delicious to eat.”（1700 年以前人们种它来美化花园；有人认为吃它很危险；但现在大多数人认为它健康又美味。）\n**③ 推理**：planted it（被种植）+ eat（可以吃）→ 一种可食用的植物；以前当观赏植物、怕吃了危险 → 现在健康美味，这正是西红柿的故事 → 图 D。\n**④ 排除**：C 胡萝卜的特征是颜色由紫、黄变成橙色，已对应第 21 段；A、B、E 是动物，不能被“种植”。\n**结论**：选 D。官方答案：D。",
+          "handout": {
+            "core": "以前观赏、怕有毒 → 现在健康美味：西红柿。",
+            "trap": "本段没有出现 vegetable 一词，要从 planted it、eat 判断它是植物。",
+            "vocab": [
+              "garden n. 花园",
+              "dangerous adj. 危险的",
+              "healthy adj. 健康的",
+              "delicious adj. 美味的"
+            ]
+          }
+        },
+        {
+          "id": "25",
+          "stem": "25. It loves making friends. It has its best friends. They eat grass and play together. And it can make 20-30 liters of milk every day!",
+          "options": [
+            {
+              "key": "A",
+              "text": "图 A"
+            },
+            {
+              "key": "B",
+              "text": "图 B"
+            },
+            {
+              "key": "C",
+              "text": "图 C"
+            },
+            {
+              "key": "D",
+              "text": "图 D"
+            },
+            {
+              "key": "E",
+              "text": "图 E"
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "图文匹配 · 抓关键特征（grass + milk）",
+          "analysis": "**① 读题**：图文匹配题。要找出这种“爱交朋友”的动物，关键看它吃什么、产什么。\n**② 定位**：“They eat grass and play together. And it can make 20-30 liters of milk every day!”（它们一起吃草、玩耍。而且它每天能产 20～30 升牛奶！）\n**③ 推理**：eat grass（吃草）+ make milk（产奶）→ 奶牛 → 图 A。\n**④ 排除**：B 鸡、E 鸭子不吃草，也不产奶；loves making friends 不是唯一特征，milk 才是锁定答案的关键词。\n**结论**：选 A。官方答案：A。",
+          "handout": {
+            "core": "eat grass + milk → 奶牛。",
+            "trap": "make friends 不是唯一特征，milk 才是锁定答案的关键词。",
+            "vocab": [
+              "make friends 交朋友",
+              "grass n. 草",
+              "liter n. 升",
+              "milk n. 牛奶"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "图文匹配《农场里的动植物趣闻》· 抓关键特征讲义",
+        "corePoints": [
+          "先给五幅图命名：A 奶牛、B 公鸡、C 胡萝卜、D 西红柿、E 鸭子，再到语段里找能锁定它的特征词。",
+          "先分大类：语段开头 a kind of vegetable / a kind of animal，或 planted it、eat it 等说明是植物还是动物。",
+          "抓唯一特征：orange（胡萝卜）、swim + fly + water plants（鸭子）、can't swim + ask for food（鸡）、dangerous → delicious（西红柿）、grass + milk（奶牛）。",
+          "排除法：每幅图只用一次，先做最有把握的（25 milk → 奶牛），再做较难的。",
+          "常识要服从原文：判断依据必须是语段中的词句，而不是自己的印象。"
+        ],
+        "vocabulary": [
+          "a kind of 一种",
+          "vegetable 蔬菜",
+          "purple 紫色的",
+          "later 后来",
+          "plant 种植；植物",
+          "without 没有；不用",
+          "for hours 好几个小时",
+          "smart 聪明的",
+          "remember 记住",
+          "ask for 要；请求",
+          "garden 花园",
+          "dangerous 危险的",
+          "healthy 健康的",
+          "delicious 美味的",
+          "make friends 交朋友"
+        ],
+        "tips": "图文匹配题每个语段都有一两个“一看就知道是谁”的词（orange、milk、fly 等），先找到这些词，就不会被 It is a kind of animal 这样的共同开头干扰。"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "第三部分 语言运用 · 第一节 补全对话（Mark 的新学校和农场）",
+      "type": "gap75",
+      "subtitle": "共5小题，每小题1分，满分5分。从 A—G 七个选项中选出能填入对话空白处的最佳选项，其中有两项为多余选项。",
+      "passage": "Betty: Hi, Mark! Long time no see! How are you?\nMark: Hey, Betty! I'm fine, thanks. I'm in a new school now.\nBetty: Wow, that's amazing! ____26____\nMark: Yes, they are! My Chinese teacher is really kind and always takes us to the library.\nBetty: Lucky you! ____27____\nMark: Of course! I love reading storybooks by the window.\nBetty: Sounds cool. ____28____\nMark: Sure! Oscar is my best friend now. His uncle has a big farm outside town.\nBetty: A farm? ____29____\nMark: Lots of things—sheep, cows, chickens and even geese. There are 15 chickens and 3 cows!\nBetty: That's interesting! ____30____\nMark: Certainly! Come and join us next Saturday!",
+      "sharedOptions": [
+        {
+          "key": "A",
+          "text": "Are the teachers nice?"
+        },
+        {
+          "key": "B",
+          "text": "That's a good idea!"
+        },
+        {
+          "key": "C",
+          "text": "Do you like reading there?"
+        },
+        {
+          "key": "D",
+          "text": "What can you see on the farm?"
+        },
+        {
+          "key": "E",
+          "text": "What are your teachers like?"
+        },
+        {
+          "key": "F",
+          "text": "Do you have any new friends?"
+        },
+        {
+          "key": "G",
+          "text": "Can I visit the farm with you next time?"
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Betty: Hi, Mark! Long time no see! How are you?",
+          "zh": "Betty：嗨，Mark！好久不见！你好吗？",
+          "words": [
+            {
+              "w": "Long time no see.",
+              "pos": "phr.",
+              "zh": "好久不见。"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Mark: Hey, Betty! I'm fine, thanks. I'm in a new school now.",
+          "zh": "Mark：嘿，Betty！我很好，谢谢。我现在在一所新学校上学。",
+          "words": [
+            {
+              "w": "fine",
+              "pos": "adj.",
+              "zh": "健康的；很好的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Betty: Wow, that's amazing! [[26|Are the teachers nice?]]",
+          "zh": "Betty：哇，太棒了！那里的老师好吗？",
+          "words": [
+            {
+              "w": "amazing",
+              "pos": "adj.",
+              "zh": "令人惊喜的；了不起的"
+            },
+            {
+              "w": "nice",
+              "pos": "adj.",
+              "zh": "友好的；好的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Mark: Yes, they are! My Chinese teacher is really kind and always takes us to the library.",
+          "zh": "Mark：是的，他们都很好！我的语文老师特别和蔼，总是带我们去图书馆。",
+          "words": [
+            {
+              "w": "kind",
+              "pos": "adj.",
+              "zh": "和蔼的；友好的"
+            },
+            {
+              "w": "take sb. to …",
+              "pos": "phr.",
+              "zh": "带某人去……"
+            },
+            {
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Betty: Lucky you! [[27|Do you like reading there?]]",
+          "zh": "Betty：你真幸运！你喜欢在那里看书吗？",
+          "words": [
+            {
+              "w": "Lucky you!",
+              "pos": "phr.",
+              "zh": "你真幸运！"
+            },
+            {
+              "w": "there",
+              "pos": "adv.",
+              "zh": "在那里"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Mark: Of course! I love reading storybooks by the window.",
+          "zh": "Mark：当然！我喜欢坐在窗边看故事书。",
+          "words": [
+            {
+              "w": "of course",
+              "pos": "phr.",
+              "zh": "当然"
+            },
+            {
+              "w": "storybook",
+              "pos": "n.",
+              "zh": "故事书"
+            },
+            {
+              "w": "by",
+              "pos": "prep.",
+              "zh": "在……旁边"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Betty: Sounds cool. [[28|Do you have any new friends?]]",
+          "zh": "Betty：听起来很酷。你交到新朋友了吗？",
+          "words": [
+            {
+              "w": "sound",
+              "pos": "v.",
+              "zh": "听起来"
+            },
+            {
+              "w": "cool",
+              "pos": "adj.",
+              "zh": "酷的；很棒的"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Mark: Sure! Oscar is my best friend now. His uncle has a big farm outside town.",
+          "zh": "Mark：当然！Oscar 现在是我最好的朋友。他的叔叔（或舅舅）在城外有一个大农场。",
+          "words": [
+            {
+              "w": "sure",
+              "pos": "adv.",
+              "zh": "当然；没问题"
+            },
+            {
+              "w": "outside",
+              "pos": "prep.",
+              "zh": "在……外面"
+            },
+            {
+              "w": "farm",
+              "pos": "n.",
+              "zh": "农场"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "Betty: A farm? [[29|What can you see on the farm?]]",
+          "zh": "Betty：农场？在农场里能看到什么？",
+          "words": [
+            {
+              "w": "on the farm",
+              "pos": "phr.",
+              "zh": "在农场里"
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "Mark: Lots of things—sheep, cows, chickens and even geese. There are 15 chickens and 3 cows!",
+          "zh": "Mark：很多东西——绵羊、奶牛、鸡，甚至还有鹅。那里有 15 只鸡和 3 头奶牛！",
+          "words": [
+            {
+              "w": "lots of",
+              "pos": "phr.",
+              "zh": "许多"
+            },
+            {
+              "w": "sheep",
+              "pos": "n.",
+              "zh": "羊；绵羊（单复数同形）"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至"
+            },
+            {
+              "w": "geese",
+              "pos": "n.",
+              "zh": "鹅（单数 goose）"
+            }
+          ]
+        },
+        {
+          "para": 11,
+          "en": "Betty: That's interesting! [[30|Can I visit the farm with you next time?]]",
+          "zh": "Betty：真有意思！下次我能和你一起去参观农场吗？",
+          "words": [
+            {
+              "w": "interesting",
+              "pos": "adj.",
+              "zh": "有趣的"
+            },
+            {
+              "w": "visit",
+              "pos": "v.",
+              "zh": "参观；拜访"
+            },
+            {
+              "w": "next time",
+              "pos": "phr.",
+              "zh": "下次"
+            }
+          ]
+        },
+        {
+          "para": 12,
+          "en": "Mark: Certainly! Come and join us next Saturday!",
+          "zh": "Mark：当然可以！下周六来和我们一起去吧！",
+          "words": [
+            {
+              "w": "certainly",
+              "pos": "adv.",
+              "zh": "当然；肯定"
+            },
+            {
+              "w": "join",
+              "pos": "v.",
+              "zh": "加入；和……一起"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "26",
+          "stem": "请选择填入第 26 空的最佳选项：",
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 根据答语反推一般疑问句",
+          "analysis": "**① 空格位置**：Betty 说的话，后面紧接 Mark 的回答，所以空格是一个问句。\n**② 线索**：前文 Mark 说“I'm in a new school now.”；空后答语“Yes, they are! My Chinese teacher is really kind and always takes us to the library.”——Yes, they are 说明问句以 Are 开头、主语是复数；后面夸语文老师和蔼 → 问的是老师。\n**③ 代入验证**：“Wow, that's amazing! Are the teachers nice?”——“Yes, they are! My Chinese teacher is really kind …”（哇，太棒了！那里的老师好吗？——是的，都很好！我的语文老师特别和蔼……）问答完全对应。\n**④ 排除**：E 项“What are your teachers like?”话题也是老师，但它是特殊疑问句，不能用 Yes 回答。\n**结论**：选 A。官方答案：A。",
+          "handout": {
+            "core": "Yes, they are → Are + 复数主语 …?",
+            "trap": "E 项话题也是老师，但特殊疑问句不能用 Yes / No 回答。",
+            "vocab": [
+              "nice adj. 友好的；好的",
+              "kind adj. 和蔼的",
+              "What … like? ……怎么样？"
+            ]
+          }
+        },
+        {
+          "id": "27",
+          "stem": "请选择填入第 27 空的最佳选项：",
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 指代（there）与一般疑问句",
+          "analysis": "**① 空格位置**：Betty 说的话，后面是 Mark 的回答，空格是问句。\n**② 线索**：上一轮 Mark 说老师“always takes us to the library”；空后答语“Of course! I love reading storybooks by the window.”——Of course 回答一般疑问句，内容是喜欢在那里看故事书。\n**③ 代入验证**：“Lucky you! Do you like reading there?”——“Of course! I love reading storybooks by the window.”（你真幸运！你喜欢在那里看书吗？——当然！我喜欢坐在窗边看故事书。）there 指上文的 the library，like reading 与 love reading 对应。\n**④ 排除**：D、E 是特殊疑问句，不能用 Of course 回答；F 问朋友、G 问农场，与“读书”无关。\n**结论**：选 C。官方答案：C。",
+          "handout": {
+            "core": "there 回指 the library；答语 I love reading … 对应 Do you like reading …?",
+            "trap": "答语是 Of course 开头，问句必须是一般疑问句，D、E 这类特殊疑问句先排除。",
+            "vocab": [
+              "library n. 图书馆",
+              "storybook n. 故事书",
+              "by the window 在窗边"
+            ]
+          }
+        },
+        {
+          "id": "28",
+          "stem": "请选择填入第 28 空的最佳选项：",
+          "answer": "F",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 根据答语内容确定话题",
+          "analysis": "**① 空格位置**：Betty 说的话，后面是 Mark 的回答，空格是问句。\n**② 线索**：空后答语“Sure! Oscar is my best friend now.”——Sure 回答一般疑问句；内容是介绍现在最好的朋友 → 问的是朋友。\n**③ 代入验证**：“Sounds cool. Do you have any new friends?”——“Sure! Oscar is my best friend now.”（听起来很酷。你交到新朋友了吗？——当然！Oscar 现在是我最好的朋友。）Mark 刚转到新学校，问有没有新朋友很自然。\n**④ 排除**：G 问能否一起去农场，但此时农场还没有被提到；D 问农场上有什么，也接不上 Oscar is my best friend。\n**结论**：选 F。官方答案：F。",
+          "handout": {
+            "core": "答语谈 best friend → 问句问 friends。",
+            "trap": "any 用于疑问句，Do you have any …? 是询问“有没有”的常用句型。",
+            "vocab": [
+              "new friend 新朋友",
+              "best friend 最好的朋友",
+              "sure adv. 当然"
+            ]
+          }
+        },
+        {
+          "id": "29",
+          "stem": "请选择填入第 29 空的最佳选项：",
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 根据答语反推特殊疑问句",
+          "analysis": "**① 空格位置**：Betty 说的话，在“A farm?”之后，后面是 Mark 的回答，空格是问句。\n**② 线索**：空后答语“Lots of things—sheep, cows, chickens and even geese. There are 15 chickens and 3 cows!”——列举了农场上的各种动物 → 问句问“能看到什么”。\n**③ 代入验证**：“A farm? What can you see on the farm?”——“Lots of things—sheep, cows, chickens and even geese.”（农场？在农场里能看到什么？——很多东西：绵羊、奶牛、鸡，甚至还有鹅。）What 问“什么”，答语列举事物，完全对应。\n**④ 排除**：G 项也提到 farm，但它是请求，答语应是 Sure / Certainly 之类，而不是列举动物。\n**结论**：选 D。官方答案：D。",
+          "handout": {
+            "core": "答语列举事物 → What 提问。",
+            "trap": "G 项也提到 farm，但它是请求，答语应是 Certainly / Sure 之类，而不是列举动物。",
+            "vocab": [
+              "on the farm 在农场里",
+              "sheep n. 羊",
+              "goose n. 鹅（复数 geese）"
+            ]
+          }
+        },
+        {
+          "id": "30",
+          "stem": "请选择填入第 30 空的最佳选项：",
+          "answer": "G",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 提出请求与应答",
+          "analysis": "**① 空格位置**：Betty 说的话，后面是 Mark 的回答，空格是一个请求。\n**② 线索**：空后答语“Certainly! Come and join us next Saturday!”——Certainly 表示同意请求，Come and join us 是邀请对方一起来 → Betty 提出了“想一起去”的请求。\n**③ 代入验证**：“That's interesting! Can I visit the farm with you next time?”——“Certainly! Come and join us next Saturday!”（真有意思！下次我能和你一起去参观农场吗？——当然可以！下周六来和我们一起去吧！）\n**④ 排除**：B 项“That's a good idea!”是对别人建议的回应，不是请求，后面不能接 Certainly；E 项问老师，话题早已结束。\n**结论**：选 G。官方答案：G。",
+          "handout": {
+            "core": "Certainly! + Come and join us → 前面是 Can I …? 请求。",
+            "trap": "B 项是答语，放在问句的位置不合逻辑。",
+            "vocab": [
+              "visit v. 参观；拜访",
+              "next time 下次",
+              "certainly adv. 当然",
+              "join v. 加入"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "补全对话《Mark 的新学校》· 答语反推问句讲义",
+        "corePoints": [
+          "答语反推问句：Yes, they are! → 用 Are … 开头的一般疑问句（26）；Lots of things — sheep, cows … → What can you see …?（29）。",
+          "Of course / Sure / Certainly 回答一般疑问句或请求：27 问喜不喜欢、28 问有没有、30 提请求。",
+          "指代线索：26 的答语 they 指老师们；27 的 there 指上一句的 the library；30 的 the farm 呼应前文 a big farm。",
+          "特殊疑问句不能用 Yes / No 回答，所以 E（What are your teachers like?）放在 26 空不成立。",
+          "B 项 That's a good idea! 是答语而不是问句，后面接 Certainly! 不合逻辑，是多余选项。"
+        ],
+        "vocabulary": [
+          "Long time no see. 好久不见。",
+          "amazing 令人惊喜的",
+          "kind 和蔼的",
+          "take sb. to … 带某人去……",
+          "library 图书馆",
+          "Lucky you! 你真幸运！",
+          "storybook 故事书",
+          "sound 听起来",
+          "outside 在……外面",
+          "sheep 羊",
+          "goose 鹅（复数 geese）",
+          "certainly 当然",
+          "visit 参观",
+          "join 加入",
+          "next time 下次"
+        ],
+        "tips": "做补全对话时先看空格后面的答语，判断问句类型（一般疑问句还是特殊疑问句、问什么）；填完后把整段对话通读一遍，检查问答是否对应。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "第三部分 语言运用 · 第二节 完形填空（电影《浪浪山小妖怪》）",
+      "type": "cloze",
+      "subtitle": "共10小题，每小题1分，满分10分。阅读短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "passage": "Do you know the Chinese film Little monsters of Langlang Mountain (《浪浪山小妖怪》)? Many Chinese students like it very much because it's a warm story about growth (成长) and ____31____. It has nice pictures, too.\nThere is a beautiful ____32____ —Langlang Mountain. A little pig ____33____ there. He is a small animal in the mountain. Every day, he does many small jobs. But he ____34____ to leave the mountain to see new things.\nOne day, he hears a good idea to be great, so he makes a big plan. He asks ____35____ small animals for help and he feels happy to ____36____ them. They work ____37____ as a team to do a good job. Now the little pig is not afraid of any difficulties (困难) ____38____ he can solve (解决) them with his friends' help. At last, the little pig ____39____ that even in Langlang Mountain, he can live a happy life. He finds his own value (价值) and becomes happy.\nThis story tells us that everyone is great and ____40____. Just like the little pig, we can have an amazing life.",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Do you know the Chinese film Little monsters of Langlang Mountain (《浪浪山小妖怪》)?",
+          "zh": "你知道中国电影《浪浪山小妖怪》吗？",
+          "words": [
+            {
+              "w": "film",
+              "pos": "n.",
+              "zh": "电影"
+            },
+            {
+              "w": "monster",
+              "pos": "n.",
+              "zh": "怪物；妖怪"
+            },
+            {
+              "w": "mountain",
+              "pos": "n.",
+              "zh": "山"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Many Chinese students like it very much because it's a warm story about growth (成长) and [[31|friendship]].",
+          "zh": "许多中国学生都非常喜欢这部电影，因为它讲述了一个关于成长和友谊的温暖故事。",
+          "words": [
+            {
+              "w": "warm",
+              "pos": "adj.",
+              "zh": "温暖的；温馨的"
+            },
+            {
+              "w": "growth",
+              "pos": "n.",
+              "zh": "成长"
+            },
+            {
+              "w": "friendship",
+              "pos": "n.",
+              "zh": "友谊"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It has nice pictures, too.",
+          "zh": "它的画面也很美。",
+          "words": [
+            {
+              "w": "picture",
+              "pos": "n.",
+              "zh": "画面；图画"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "There is a beautiful [[32|place]] —Langlang Mountain.",
+          "zh": "有一个美丽的地方——浪浪山。",
+          "words": [
+            {
+              "w": "place",
+              "pos": "n.",
+              "zh": "地方"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "A little pig [[33|lives]] there.",
+          "zh": "一只小猪住在那里。",
+          "words": [
+            {
+              "w": "live",
+              "pos": "v.",
+              "zh": "居住；生活"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He is a small animal in the mountain.",
+          "zh": "他是山里的一只小动物。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Every day, he does many small jobs.",
+          "zh": "他每天都要干许多零碎的小活儿。",
+          "words": [
+            {
+              "w": "job",
+              "pos": "n.",
+              "zh": "工作；活儿"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But he [[34|wants]] to leave the mountain to see new things.",
+          "zh": "但他想离开大山，去看看新鲜事物。",
+          "words": [
+            {
+              "w": "want to do sth.",
+              "pos": "phr.",
+              "zh": "想要做某事"
+            },
+            {
+              "w": "leave",
+              "pos": "v.",
+              "zh": "离开"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "One day, he hears a good idea to be great, so he makes a big plan.",
+          "zh": "有一天，他听到一个能让自己变得了不起的好主意，于是定下了一个大计划。",
+          "words": [
+            {
+              "w": "one day",
+              "pos": "phr.",
+              "zh": "（过去或将来的）某一天"
+            },
+            {
+              "w": "idea",
+              "pos": "n.",
+              "zh": "主意；想法"
+            },
+            {
+              "w": "make a plan",
+              "pos": "phr.",
+              "zh": "制订计划"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He asks [[35|other]] small animals for help and he feels happy to [[36|meet]] them.",
+          "zh": "他向其他小动物求助，并且很高兴能结识它们。",
+          "words": [
+            {
+              "w": "ask sb. for help",
+              "pos": "phr.",
+              "zh": "向某人求助"
+            },
+            {
+              "w": "other",
+              "pos": "adj.",
+              "zh": "其他的；别的"
+            },
+            {
+              "w": "meet",
+              "pos": "v.",
+              "zh": "遇见；结识"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They work [[37|together]] as a team to do a good job.",
+          "zh": "他们作为一个团队齐心协力，把事情做得很好。",
+          "words": [
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起；共同"
+            },
+            {
+              "w": "as a team",
+              "pos": "phr.",
+              "zh": "作为一个团队"
+            },
+            {
+              "w": "do a good job",
+              "pos": "phr.",
+              "zh": "干得好；做好工作"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Now the little pig is not afraid of any difficulties (困难) [[38|because]] he can solve (解决) them with his friends' help.",
+          "zh": "现在小猪不再害怕任何困难了，因为有朋友们的帮助，他能解决这些困难。",
+          "words": [
+            {
+              "w": "be afraid of",
+              "pos": "phr.",
+              "zh": "害怕"
+            },
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            },
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            },
+            {
+              "w": "with one's help",
+              "pos": "phr.",
+              "zh": "在某人的帮助下"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "At last, the little pig [[39|knows]] that even in Langlang Mountain, he can live a happy life.",
+          "zh": "最后，小猪明白了：即使在浪浪山，他也能过上幸福的生活。",
+          "words": [
+            {
+              "w": "at last",
+              "pos": "phr.",
+              "zh": "最后；终于"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "即使；甚至"
+            },
+            {
+              "w": "live a happy life",
+              "pos": "phr.",
+              "zh": "过幸福的生活"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He finds his own value (价值) and becomes happy.",
+          "zh": "他找到了自己的价值，变得快乐起来。",
+          "words": [
+            {
+              "w": "own",
+              "pos": "adj.",
+              "zh": "自己的"
+            },
+            {
+              "w": "value",
+              "pos": "n.",
+              "zh": "价值"
+            },
+            {
+              "w": "become",
+              "pos": "v.",
+              "zh": "变得"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This story tells us that everyone is great and [[40|important]].",
+          "zh": "这个故事告诉我们，每个人都很了不起，也都很重要。",
+          "words": [
+            {
+              "w": "tell sb. that …",
+              "pos": "phr.",
+              "zh": "告诉某人……"
+            },
+            {
+              "w": "important",
+              "pos": "adj.",
+              "zh": "重要的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Just like the little pig, we can have an amazing life.",
+          "zh": "就像这只小猪一样，我们都能拥有精彩的人生。",
+          "words": [
+            {
+              "w": "just like",
+              "pos": "phr.",
+              "zh": "正如；就像"
+            },
+            {
+              "w": "amazing",
+              "pos": "adj.",
+              "zh": "令人惊叹的；精彩的"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "31",
+          "stem": "第 31 空：Many Chinese students like it very much because it's a warm story about growth (成长) and ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "teachers"
+            },
+            {
+              "key": "B",
+              "text": "friendship"
+            },
+            {
+              "key": "C",
+              "text": "family"
+            },
+            {
+              "key": "D",
+              "text": "students"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · 上下文照应（friendship）",
+          "analysis": "**① 语境**：第一段介绍电影《浪浪山小妖怪》：很多学生喜欢它，因为它是一个关于成长和______的温暖故事。\n**② 空格要求**：需要一个名词，与 growth（成长）并列，概括故事主题。线索在后文：小猪“asks other small animals for help”，大家“work together as a team”，他靠“his friends' help”解决困难。\n**③ 逐项辨析**：A. teachers 老师——文中没有老师；B. friendship 友谊——与后文朋友互助、团队合作对应；C. family 家庭——文中没有提到小猪的家人；D. students 学生——学生是观众，不是故事主题。只有 B 符合。\n**④ 代入验证**：“it's a warm story about growth and friendship”（这是一个关于成长和友谊的温暖故事）。\n**结论**：官方答案：B。",
+          "handout": {
+            "core": "主题词看全文：friends' help、as a team → friendship。",
+            "trap": "开头的空要结合后文来做，不要只凭 Chinese students 就选 students。",
+            "vocab": [
+              "growth n. 成长",
+              "friendship n. 友谊",
+              "warm adj. 温暖的"
+            ]
+          }
+        },
+        {
+          "id": "32",
+          "stem": "第 32 空：There is a beautiful ______ —Langlang Mountain.",
+          "options": [
+            {
+              "key": "A",
+              "text": "yard"
+            },
+            {
+              "key": "B",
+              "text": "school"
+            },
+            {
+              "key": "C",
+              "text": "place"
+            },
+            {
+              "key": "D",
+              "text": "farm"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · 破折号后的解释说明",
+          "analysis": "**① 语境**：第二段开头介绍故事发生的地点：有一个美丽的______——浪浪山。\n**② 空格要求**：需要一个名词；破折号后的 Langlang Mountain 是对空格的解释说明，空格要能指“一座山”。\n**③ 逐项辨析**：A. yard 院子；B. school 学校；C. place 地方；D. farm 农场。浪浪山是一座山，只能说它是“一个地方”，选 C。\n**④ 代入验证**：“There is a beautiful place —Langlang Mountain.”（有一个美丽的地方——浪浪山。）\n**结论**：官方答案：C。",
+          "handout": {
+            "core": "破折号后的内容解释前面的名词：Langlang Mountain 是一个 place。",
+            "trap": "farm 也是户外场所，但山不是农场。",
+            "vocab": [
+              "place n. 地方",
+              "mountain n. 山",
+              "yard n. 院子"
+            ]
+          }
+        },
+        {
+          "id": "33",
+          "stem": "第 33 空：A little pig ______ there.",
+          "options": [
+            {
+              "key": "A",
+              "text": "lives"
+            },
+            {
+              "key": "B",
+              "text": "goes"
+            },
+            {
+              "key": "C",
+              "text": "studies"
+            },
+            {
+              "key": "D",
+              "text": "plays"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · live（居住）",
+          "analysis": "**① 语境**：介绍主人公：一只小猪______在那里；下一句“He is a small animal in the mountain.”（他是山里的一只小动物）。\n**② 空格要求**：需要动词三单形式，说明小猪和浪浪山的关系；线索是下一句——他本来就是山里的动物。\n**③ 逐项辨析**：A. lives 居住——山里的动物住在山里，符合；B. goes 去——go there 是“去那里”，与他本来就在山里矛盾，后文他还想离开大山；C. studies 学习、D. plays 玩——都说明不了他与浪浪山的关系。选 A。\n**④ 代入验证**：“A little pig lives there.”（一只小猪住在那里。）\n**结论**：官方答案：A。",
+          "handout": {
+            "core": "下一句 He is a small animal in the mountain → 他住在那里。",
+            "trap": "go there 表示“去那里”，不能说明他本来就在山里。",
+            "vocab": [
+              "live v. 居住；生活",
+              "there adv. 在那里",
+              "animal n. 动物"
+            ]
+          }
+        },
+        {
+          "id": "34",
+          "stem": "第 34 空：But he ______ to leave the mountain to see new things.",
+          "options": [
+            {
+              "key": "A",
+              "text": "needs"
+            },
+            {
+              "key": "B",
+              "text": "helps"
+            },
+            {
+              "key": "C",
+              "text": "likes"
+            },
+            {
+              "key": "D",
+              "text": "wants"
+            }
+          ],
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · 转折关系中的愿望（want to do）",
+          "analysis": "**① 语境**：小猪每天都干许多零碎的小活儿（Every day, he does many small jobs.），但他______离开大山去看看新事物。\n**② 空格要求**：句首 But 表示转折——前面是平淡的日常，后面应是他心里的愿望；“______ to leave”需要能接不定式的动词。\n**③ 逐项辨析**：A. needs 需要——强调客观必要，不是愿望；B. helps 帮助——helps to leave the mountain 说不通；C. likes 喜欢——表示一贯的爱好，而他还没离开过大山；D. wants 想要——want to do sth. 表示心里想做某事，与 But 的转折最吻合。选 D。\n**④ 代入验证**：“But he wants to leave the mountain to see new things.”（但他想离开大山，去看看新鲜事物。）\n**结论**：官方答案：D。",
+          "handout": {
+            "core": "But 前后对比：每天干小活儿 ↔ 想出去看新事物 → wants to。",
+            "trap": "likes to 表示一贯爱做的事，wants to 表示心里想做的事，本句是愿望。",
+            "vocab": [
+              "want to do sth. 想要做某事",
+              "leave v. 离开",
+              "job n. 工作；活儿"
+            ]
+          }
+        },
+        {
+          "id": "35",
+          "stem": "第 35 空：He asks ______ small animals for help and he feels happy to meet them.",
+          "options": [
+            {
+              "key": "A",
+              "text": "other"
+            },
+            {
+              "key": "B",
+              "text": "each"
+            },
+            {
+              "key": "C",
+              "text": "any"
+            },
+            {
+              "key": "D",
+              "text": "most"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "限定词辨析 · other + 复数名词",
+          "analysis": "**① 语境**：小猪定下大计划后，向______小动物求助，并且很高兴结识它们。\n**② 空格要求**：空格修饰复数名词 small animals；小猪自己就是一只小动物（He is a small animal in the mountain），所以他求助的是“除他之外的”小动物。\n**③ 逐项辨析**：A. other 其他的——后接复数名词，表示“别的”，符合；B. each 每个——后接单数名词（each small animal），与 animals 不符；C. any 任何——多用于否定句和疑问句，在这个肯定句中语意不通；D. most 大多数——文中没有比较数量的语境。选 A。\n**④ 代入验证**：“He asks other small animals for help …”（他向其他小动物求助……）\n**结论**：官方答案：A。",
+          "handout": {
+            "core": "他自己也是小动物 → other small animals 其他小动物。",
+            "trap": "each 后接单数名词；other 后接复数名词。",
+            "vocab": [
+              "other adj. 其他的；别的",
+              "ask sb. for help 向某人求助",
+              "each adj. 每个"
+            ]
+          }
+        },
+        {
+          "id": "36",
+          "stem": "第 36 空：He asks other small animals for help and he feels happy to ______ them.",
+          "options": [
+            {
+              "key": "A",
+              "text": "call"
+            },
+            {
+              "key": "B",
+              "text": "meet"
+            },
+            {
+              "key": "C",
+              "text": "get"
+            },
+            {
+              "key": "D",
+              "text": "tell"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · meet（结识）",
+          "analysis": "**① 语境**：小猪向其他小动物求助，并且很高兴能______它们（them 指这些小动物）。\n**② 空格要求**：feel happy to do sth.（很高兴做某事），需要及物动词原形、后接 them；语境是和新伙伴相识。\n**③ 逐项辨析**：A. call 打电话；称呼——不合语境；B. meet 遇见；结识——和新伙伴相识，符合（Nice / Glad to meet you）；C. get 得到——不能说“得到它们”；D. tell 告诉——通常要接告诉的内容（tell sb. sth.），只有 them 意思不完整。选 B。\n**④ 代入验证**：“… and he feels happy to meet them.”（……并且很高兴能结识它们。）\n**结论**：官方答案：B。",
+          "handout": {
+            "core": "feel happy to meet sb. 很高兴认识某人。",
+            "trap": "tell 后面一般接 sb. sth. 或 sb. that …，这里只有 them，说不完整。",
+            "vocab": [
+              "meet v. 遇见；结识",
+              "feel happy to do sth. 很高兴做某事",
+              "call v. 打电话；称呼"
+            ]
+          }
+        },
+        {
+          "id": "37",
+          "stem": "第 37 空：They work ______ as a team to do a good job.",
+          "options": [
+            {
+              "key": "A",
+              "text": "late"
+            },
+            {
+              "key": "B",
+              "text": "fast"
+            },
+            {
+              "key": "C",
+              "text": "together"
+            },
+            {
+              "key": "D",
+              "text": "well"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "副词辨析 · work together as a team",
+          "analysis": "**① 语境**：小动物们作为一个团队______工作，把事情做好。\n**② 空格要求**：需要副词修饰 work；线索是紧跟其后的 as a team（作为一个团队），强调合作。\n**③ 逐项辨析**：A. late 晚——与团队合作无关；B. fast 快——文中没有依据；C. together 一起——work together as a team 一起合作，符合；D. well 好——虽能修饰 work，但后面 do a good job 已表达“做得好”，意思重复，也体现不出合作。选 C。\n**④ 代入验证**：“They work together as a team to do a good job.”（他们作为一个团队齐心协力，把事情做得很好。）\n**结论**：官方答案：C。",
+          "handout": {
+            "core": "as a team → together（一起）。",
+            "trap": "D 项 well 与后文 do a good job 意思重复，没有体现“合作”。",
+            "vocab": [
+              "together adv. 一起",
+              "as a team 作为一个团队",
+              "do a good job 干得好"
+            ]
+          }
+        },
+        {
+          "id": "38",
+          "stem": "第 38 空：Now the little pig is not afraid of any difficulties (困难) ______ he can solve (解决) them with his friends' help.",
+          "options": [
+            {
+              "key": "A",
+              "text": "and"
+            },
+            {
+              "key": "B",
+              "text": "but"
+            },
+            {
+              "key": "C",
+              "text": "so"
+            },
+            {
+              "key": "D",
+              "text": "because"
+            }
+          ],
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "连词辨析 · 因果关系（because）",
+          "analysis": "**① 语境**：现在小猪不怕任何困难了，______在朋友们的帮助下他能解决这些困难。\n**② 空格要求**：需要连词连接两个句子。先判断逻辑关系：后句“he can solve them with his friends' help”是前句“not afraid of any difficulties”的原因。\n**③ 逐项辨析**：A. and 和——表并列；B. but 但是——表转折，前后并不矛盾；C. so 所以——后面接结果，方向反了；D. because 因为——后面接原因，符合。选 D。\n**④ 代入验证**：“… is not afraid of any difficulties because he can solve them with his friends' help.”（小猪不再害怕任何困难，因为有朋友帮助，他能解决这些困难。）\n**结论**：官方答案：D。",
+          "handout": {
+            "core": "判断两句的逻辑：后句解释前句的原因 → because。",
+            "trap": "so 与 because 方向相反：because 后接原因，so 后接结果。",
+            "vocab": [
+              "be afraid of 害怕",
+              "difficulty n. 困难",
+              "solve v. 解决",
+              "because conj. 因为"
+            ]
+          }
+        },
+        {
+          "id": "39",
+          "stem": "第 39 空：At last, the little pig ______ that even in Langlang Mountain, he can live a happy life.",
+          "options": [
+            {
+              "key": "A",
+              "text": "knows"
+            },
+            {
+              "key": "B",
+              "text": "means"
+            },
+            {
+              "key": "C",
+              "text": "changes"
+            },
+            {
+              "key": "D",
+              "text": "answers"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · know that 从句",
+          "analysis": "**① 语境**：经历了这些之后，最后小猪______：即使在浪浪山，他也能过上幸福的生活；下一句“He finds his own value and becomes happy.”（他找到了自己的价值）。\n**② 空格要求**：需要能接 that 宾语从句的动词，表示“明白了一个道理”；At last 提示这是故事最后的领悟。\n**③ 逐项辨析**：A. knows 知道；明白——know that … 符合；B. means 意思是——主语一般是词语或事物，不说“小猪的意思是”；C. changes 改变——不能接 that 从句；D. answers 回答——上文没有问题可回答。选 A。\n**④ 代入验证**：“At last, the little pig knows that even in Langlang Mountain, he can live a happy life.”（最后，小猪明白了：即使在浪浪山，他也能过上幸福的生活。）\n**结论**：官方答案：A。",
+          "handout": {
+            "core": "At last + 道理 → knows that …（终于明白……）。",
+            "trap": "means 的主语通常是词语或事物，不说“小猪的意思是……”。",
+            "vocab": [
+              "at last 最后；终于",
+              "know v. 知道；明白",
+              "live a happy life 过幸福的生活"
+            ]
+          }
+        },
+        {
+          "id": "40",
+          "stem": "第 40 空：This story tells us that everyone is great and ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "similar"
+            },
+            {
+              "key": "B",
+              "text": "smart"
+            },
+            {
+              "key": "C",
+              "text": "important"
+            },
+            {
+              "key": "D",
+              "text": "different"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · 照应主题（important）",
+          "analysis": "**① 语境**：最后一段总结故事的道理：每个人都很了不起，而且______。\n**② 空格要求**：需要形容词，与 great 并列作表语；线索是上一段最后一句“He finds his own value (价值) and becomes happy.”——找到自己的价值。\n**③ 逐项辨析**：A. similar 相似的——文中没有比较；B. smart 聪明的——没有提到聪明；C. important 重要的——每个人都有自己的价值，即每个人都很重要，与 value 呼应；D. different 不同的——文章强调的是“有价值”，不是“不一样”。选 C。\n**④ 代入验证**：“This story tells us that everyone is great and important.”（这个故事告诉我们，每个人都很了不起，也都很重要。）\n**结论**：官方答案：C。",
+          "handout": {
+            "core": "结尾主题句照应前文：own value → important。",
+            "trap": "different 看似能讲“每个人不一样”，但文章强调的是每个人都有价值。",
+            "vocab": [
+              "important adj. 重要的",
+              "value n. 价值",
+              "similar adj. 相似的"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "完形填空《浪浪山小妖怪》· 记叙文逻辑与搭配讲义",
+        "corePoints": [
+          "故事线：介绍电影（成长与友谊的温暖故事）→ 小猪住在浪浪山、每天干小活儿却想出去看看 → 定计划、请其他小动物帮忙、团队合作 → 有朋友帮助不再怕困难 → 明白在浪浪山也能幸福、找到自身价值 → 主题：每个人都很了不起、很重要。",
+          "上下文照应：friendship（31）↔ friends' help、as a team；place（32）↔ Langlang Mountain；important（40）↔ his own value。",
+          "逻辑连词：But（34 前后转折：每天干小活儿 ↔ 想离开）；because（38 后句是前句的原因）。",
+          "固定搭配：want to do、ask sb. for help、feel happy to do、work together as a team、be afraid of、live a happy life。",
+          "限定词辨析：other + 复数名词（其他的）；each + 单数名词；any 多用于否定句和疑问句。"
+        ],
+        "vocabulary": [
+          "film 电影",
+          "monster 怪物；妖怪",
+          "growth 成长",
+          "friendship 友谊",
+          "place 地方",
+          "leave 离开",
+          "make a plan 制订计划",
+          "ask sb. for help 向某人求助",
+          "together 一起",
+          "as a team 作为一个团队",
+          "be afraid of 害怕",
+          "difficulty 困难",
+          "solve 解决",
+          "at last 最后",
+          "value 价值"
+        ],
+        "tips": "完形填空先通读全文抓住主题（成长与友谊、每个人都有价值），再逐空做题；拿不准的空到前后文找原词或同义词复现，填完后整篇再读一遍。"
+      }
+    },
+    {
+      "id": "sec-6",
+      "title": "第三部分 语言运用 · 第三节 词汇语法填空（Helen 和 Peter · 看图找不同）",
+      "type": "fill",
+      "subtitle": "共15小题；41—50 题每题1分，51—55 题每题2分，满分20分。41—50 题根据图片提示填词（Picture 1 对应 41—45 题，Picture 2 对应 46—50 题）；51—55 题用括号内所给单词的正确形式填空。",
+      "visualId": "eng7a_sz25_diff",
+      "passage": "**The Introduction of Helen and Peter — Find the Differences**\n\n阅读下面句子，根据图片提示（Picture 1 对应 41—45 题，Picture 2 对应 46—50 题）或用括号内所给单词的正确形式（51—55 题）完成句子。",
+      "questions": [
+        {
+          "id": "41",
+          "stem": "41. (Picture 1) Peter is playing the ____________ now.",
+          "answer": "violin",
+          "accept": [
+            "violin"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · 乐器（play the violin）",
+          "analysis": "**① 看图**：Picture 1 中 Peter 把琴架在肩上、拿着琴弓拉琴，演奏的是小提琴；Picture 2 中他弹的是吉他（第 46 题）。\n**② 句子结构**：“Peter is playing the ______ now.”是现在进行时，play the + 乐器名词，空前已有 the，空格填乐器名称。\n**③ 得出答案**：小提琴 → violin（注意拼写 v-i-o-l-i-n）。\n**④ 代入验证**：“Peter is playing the violin now.”（Peter 现在正在拉小提琴。）\n**结论**：官方答案：violin。",
+          "handout": {
+            "core": "play the + 乐器；图 1 是小提琴 violin。",
+            "trap": "violin 拼写易错（v-i-o-l-i-n），不要写成 voilin。",
+            "vocab": [
+              "violin n. 小提琴",
+              "play the violin 拉小提琴"
+            ]
+          }
+        },
+        {
+          "id": "42",
+          "stem": "42. (Picture 1) A picture of a ____________ is on the wall.",
+          "answer": "horse",
+          "accept": [
+            "horse"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · 名词（horse）",
+          "analysis": "**① 看图**：Picture 1 墙上挂的画里是一匹马；Picture 2 的画里换成了一只鸟（第 47 题）。\n**② 句子结构**：“A picture of a ______ is on the wall.”，a picture of a … 意为“一幅……的画”，空前有不定冠词 a，填单数可数名词。\n**③ 得出答案**：马 → horse（注意不要写成 house“房子”）。\n**④ 代入验证**：“A picture of a horse is on the wall.”（墙上有一幅马的画。）\n**结论**：官方答案：horse。",
+          "handout": {
+            "core": "a picture of a + 单数名词；图 1 画里是马。",
+            "trap": "注意 horse 与 house（房子）拼写只差一个字母。",
+            "vocab": [
+              "horse n. 马",
+              "a picture of … 一幅……的画",
+              "wall n. 墙"
+            ]
+          }
+        },
+        {
+          "id": "43",
+          "stem": "43. (Picture 1) There is a ____________ on the sofa.",
+          "answer": "cap",
+          "accept": [
+            "cap",
+            "hat"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · There is + 单数名词（cap）",
+          "analysis": "**① 看图**：Picture 1 中沙发上放着一顶白色的帽子；Picture 2 的沙发上则是两个靠垫（第 48 题）。\n**② 句子结构**：“There is a ______ on the sofa.”是 There be 句型，is a 后面接单数可数名词。\n**③ 得出答案**：帽子 → cap（有帽檐的便帽；写 hat 也符合图意），用单数，不能写 caps。\n**④ 代入验证**：“There is a cap on the sofa.”（沙发上有一顶帽子。）\n**结论**：官方答案：cap。",
+          "handout": {
+            "core": "There is a + 单数可数名词。",
+            "trap": "空前是 is a，不能填复数 caps。",
+            "vocab": [
+              "cap n. （有檐的）帽子",
+              "sofa n. 沙发",
+              "There is … ……有……"
+            ]
+          }
+        },
+        {
+          "id": "44",
+          "stem": "44. (Picture 1) A box is ____________ the desk.",
+          "answer": "under",
+          "accept": [
+            "under",
+            "below"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · 方位介词（under）",
+          "analysis": "**① 看图**：Picture 1 中一个盒子放在桌子下面的地上。\n**② 句子结构**：“A box is ______ the desk.”中 is 后面需要一个方位介词，和 the desk 构成介词短语，说明盒子的位置。\n**③ 得出答案**：在……下面 → under。on the desk 是“在桌面上”，in the desk 是“在桌子里”，都与图不符。\n**④ 代入验证**：“A box is under the desk.”（一个盒子在桌子下面。）\n**结论**：官方答案：under。",
+          "handout": {
+            "core": "图中盒子在桌子下面 → under。",
+            "trap": "be 动词后接介词短语表示位置，不要填名词或动词。",
+            "vocab": [
+              "under prep. 在……下面",
+              "box n. 盒子",
+              "desk n. 书桌；桌子"
+            ]
+          }
+        },
+        {
+          "id": "45",
+          "stem": "45. (Picture 1) Helen is doing the project on the ____________.",
+          "answer": "computer",
+          "accept": [
+            "computer",
+            "laptop"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · 名词（computer）",
+          "analysis": "**① 看图**：Picture 1 中 Helen 正在用一台笔记本电脑做事；Picture 2 中她在做运动（第 50 题）。\n**② 句子结构**：“Helen is doing the project on the ______.”，on the + 名词表示“在（某种设备）上”，填单数名词。\n**③ 得出答案**：电脑 → computer（写 laptop“笔记本电脑”也符合图意）。\n**④ 代入验证**：“Helen is doing the project on the computer.”（Helen 正在电脑上做项目。）\n**结论**：官方答案：computer。",
+          "handout": {
+            "core": "on the computer 在电脑上（用电脑）。",
+            "trap": "computer 拼写注意 -ter 结尾。",
+            "vocab": [
+              "computer n. 电脑",
+              "project n. 项目；课题",
+              "do the project 做项目"
+            ]
+          }
+        },
+        {
+          "id": "46",
+          "stem": "46. (Picture 2) Peter is playing the ____________ now.",
+          "answer": "guitar",
+          "accept": [
+            "guitar"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · 乐器（play the guitar）",
+          "analysis": "**① 看图**：Picture 2 中 Peter 抱着琴、用手拨弦，弹的是吉他，与 Picture 1 的小提琴（第 41 题）是一处“不同”。\n**② 句子结构**：“Peter is playing the ______ now.”，play the + 乐器名词，空前已有 the，空格填乐器名称。\n**③ 得出答案**：吉他 → guitar（注意拼写 gu- 开头、-ar 结尾）。\n**④ 代入验证**：“Peter is playing the guitar now.”（Peter 现在正在弹吉他。）\n**结论**：官方答案：guitar。",
+          "handout": {
+            "core": "图 2 是吉他 guitar；play the guitar 弹吉他。",
+            "trap": "guitar 拼写注意 gu- 开头、-ar 结尾。",
+            "vocab": [
+              "guitar n. 吉他",
+              "play the guitar 弹吉他"
+            ]
+          }
+        },
+        {
+          "id": "47",
+          "stem": "47. (Picture 2) A picture of a ____________ is on the wall.",
+          "answer": "bird",
+          "accept": [
+            "bird"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · 名词（bird）",
+          "analysis": "**① 看图**：Picture 2 墙上的画里是一只彩色的鸟，与 Picture 1 的马（第 42 题）是一处“不同”。\n**② 句子结构**：“A picture of a ______ is on the wall.”，空前有不定冠词 a，填单数可数名词。\n**③ 得出答案**：鸟 → bird，用单数，不能写 birds。\n**④ 代入验证**：“A picture of a bird is on the wall.”（墙上有一幅鸟的画。）\n**结论**：官方答案：bird。",
+          "handout": {
+            "core": "a picture of a + 单数名词；图 2 画里是鸟。",
+            "trap": "注意单数：a picture of a bird，不能写 birds。",
+            "vocab": [
+              "bird n. 鸟",
+              "a picture of … 一幅……的画"
+            ]
+          }
+        },
+        {
+          "id": "48",
+          "stem": "48. (Picture 2) There are two ____________ on the sofa.",
+          "answer": "pillows",
+          "accept": [
+            "pillows",
+            "cushions"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · There are two + 复数名词（pillows）",
+          "analysis": "**① 看图**：Picture 2 中沙发上放着两个深色的靠垫（枕头）。\n**② 句子结构**：“There are two ______ on the sofa.”是 There be 句型，are two 后面必须接可数名词复数。\n**③ 得出答案**：靠垫 / 枕头 pillow → 复数 pillows（也可用 cushions）；只写 pillow 不得分。\n**④ 代入验证**：“There are two pillows on the sofa.”（沙发上有两个靠垫。）\n**结论**：官方答案：pillows。",
+          "handout": {
+            "core": "There are two + 复数名词。",
+            "trap": "看到 two 一定要写复数，只写 pillow 不得分。",
+            "vocab": [
+              "pillow n. 枕头；靠垫",
+              "cushion n. 靠垫",
+              "There are … ……有……（复数）"
+            ]
+          }
+        },
+        {
+          "id": "49",
+          "stem": "49. (Picture 2) A bottle is in the ____________.",
+          "answer": "drawer",
+          "accept": [
+            "drawer"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · 名词（drawer）",
+          "analysis": "**① 看图**：Picture 2 中桌子的抽屉被拉开了，里面放着一个瓶子；Picture 1 中抽屉是关着的。\n**② 句子结构**：“A bottle is in the ______.”，in the + 名词表示“在……里面”，填单数名词。\n**③ 得出答案**：抽屉 → drawer（draw + er，注意拼写）。\n**④ 代入验证**：“A bottle is in the drawer.”（一个瓶子在抽屉里。）\n**结论**：官方答案：drawer。",
+          "handout": {
+            "core": "in the drawer 在抽屉里。",
+            "trap": "drawer 拼写易错：draw（画）+ er，读 /drɔː/。",
+            "vocab": [
+              "drawer n. 抽屉",
+              "bottle n. 瓶子",
+              "in the drawer 在抽屉里"
+            ]
+          }
+        },
+        {
+          "id": "50",
+          "stem": "50. (Picture 2) Helen is doing ____________.",
+          "answer": "exercise",
+          "accept": [
+            "exercise",
+            "exercises",
+            "some exercise"
+          ],
+          "score": 1,
+          "knowledgePoint": "看图填词 · do exercise（锻炼）",
+          "analysis": "**① 看图**：Picture 2 中 Helen 一只手臂高举、弓步伸展，正在运动；Picture 1 中她在用电脑做项目（第 45 题）。\n**② 句子结构**：“Helen is doing ______.”，空格作 doing 的宾语，固定搭配 do exercise 意为“锻炼；做运动”。\n**③ 得出答案**：运动 → exercise（表示“锻炼”时是不可数名词；写 exercises“做操；做运动”也可以）。\n**④ 代入验证**：“Helen is doing exercise.”（Helen 正在做运动。）\n**结论**：官方答案：exercise。",
+          "handout": {
+            "core": "do exercise 锻炼；做运动。",
+            "trap": "exercise 拼写注意 ex- 开头、-cise 结尾。",
+            "vocab": [
+              "exercise n. 运动；锻炼",
+              "do exercise 做运动"
+            ]
+          }
+        },
+        {
+          "id": "51",
+          "stem": "51. Helen and Peter ____________ (be) from the US.",
+          "answer": "are",
+          "accept": [
+            "are"
+          ],
+          "score": 2,
+          "knowledgePoint": "词形变化 · be 动词与主语一致",
+          "analysis": "**① 句子结构**：“Helen and Peter ______ (be) from the US.”主语是 Helen and Peter，空格处是谓语 be 动词，be from 意为“来自”。\n**② 判断形式**：主语是用 and 连接的两个人 → 复数；句子陈述一般事实 → 一般现在时。\n**③ 得出答案**：be → 复数主语的一般现在时 → are。\n**④ 代入验证**：“Helen and Peter are from the US.”（Helen 和 Peter 来自美国。）\n**结论**：官方答案：are。",
+          "handout": {
+            "core": "A and B 作主语 → 复数 → are。",
+            "trap": "不要因为 Peter 是单数就写 is，主语是两个人。",
+            "vocab": [
+              "be from 来自",
+              "the US 美国"
+            ]
+          }
+        },
+        {
+          "id": "52",
+          "stem": "52. Helen is Peter's sister. They have different ____________ (hobby).",
+          "answer": "hobbies",
+          "accept": [
+            "hobbies"
+          ],
+          "score": 2,
+          "knowledgePoint": "词形变化 · 名词复数（hobby → hobbies）",
+          "analysis": "**① 句子结构**：“They have different ______ (hobby).”主语 They，谓语 have，空格是宾语，被 different 修饰。\n**② 判断形式**：different（不同的）说明不止一种爱好，可数名词要用复数；hobby 以“辅音字母 + y”结尾。\n**③ 得出答案**：hobby → 变 y 为 i 再加 -es → hobbies（元音字母 + y 结尾的词如 boy 才直接加 -s）。\n**④ 代入验证**：“Helen is Peter's sister. They have different hobbies.”（Helen 是 Peter 的姐姐（或妹妹），他们有不同的爱好。）\n**结论**：官方答案：hobbies。",
+          "handout": {
+            "core": "辅音字母 + y 结尾的名词：变 y 为 i 加 es。",
+            "trap": "不要写成 hobbys；元音字母 + y 结尾（如 boy）才直接加 s。",
+            "vocab": [
+              "hobby n. 爱好",
+              "different adj. 不同的"
+            ]
+          }
+        },
+        {
+          "id": "53",
+          "stem": "53. Helen likes sports and she always ____________ (go) hiking with her friends on weekends.",
+          "answer": "goes",
+          "accept": [
+            "goes"
+          ],
+          "score": 2,
+          "knowledgePoint": "词形变化 · 一般现在时第三人称单数",
+          "analysis": "**① 句子结构**：“… she always ______ (go) hiking with her friends on weekends.”主语是 she，空格是谓语动词，go hiking 意为“去远足”。\n**② 判断形式**：always（总是）和 on weekends（在周末）表示经常性的动作 → 一般现在时；主语 she 是第三人称单数 → 动词用三单形式。\n**③ 得出答案**：go 以字母 o 结尾 → 加 -es → goes。\n**④ 代入验证**：“Helen likes sports and she always goes hiking with her friends on weekends.”（Helen 喜欢运动，她周末总是和朋友们去远足。）\n**结论**：官方答案：goes。",
+          "handout": {
+            "core": "频度副词 + 三单主语 → 动词三单形式；以 o 结尾加 es。",
+            "trap": "不要写成 gos 或 going；always 后不用进行时。",
+            "vocab": [
+              "go hiking 去远足",
+              "always adv. 总是",
+              "on weekends 在周末"
+            ]
+          }
+        },
+        {
+          "id": "54",
+          "stem": "54. Peter likes music and he would like ____________ (play) in the school band.",
+          "answer": "to play",
+          "accept": [
+            "to play"
+          ],
+          "score": 2,
+          "knowledgePoint": "非谓语动词 · would like to do",
+          "analysis": "**① 句子结构**：“… he would like ______ (play) in the school band.”主语 he，谓语 would like（想要），空格是 would like 的宾语。\n**② 判断形式**：固定搭配 would like to do sth.（想要做某事），后面接动词不定式。\n**③ 得出答案**：play → 不定式 → to play（不能只写 play，也不能写 playing）。\n**④ 代入验证**：“Peter likes music and he would like to play in the school band.”（Peter 喜欢音乐，他想在学校乐队里演奏。）\n**结论**：官方答案：to play。",
+          "handout": {
+            "core": "would like to do sth. 想要做某事。",
+            "trap": "不要只写 play 或写成 playing；like doing 是“喜欢做”，would like to do 是“想要做”。",
+            "vocab": [
+              "would like to do sth. 想要做某事",
+              "school band 学校乐队"
+            ]
+          }
+        },
+        {
+          "id": "55",
+          "stem": "55. Do you want to make friends with ____________ (they)?",
+          "answer": "them",
+          "accept": [
+            "them"
+          ],
+          "score": 2,
+          "knowledgePoint": "代词 · 人称代词宾格",
+          "analysis": "**① 句子结构**：“Do you want to make friends with ______ (they)?”空格在介词 with 后面，作介词的宾语；make friends with sb. 意为“和某人交朋友”。\n**② 判断形式**：人称代词在介词或动词后面作宾语时要用宾格。\n**③ 得出答案**：they → 宾格 → them（their 是形容词性物主代词，后面必须接名词）。\n**④ 代入验证**：“Do you want to make friends with them?”（你想和他们交朋友吗？）\n**结论**：官方答案：them。",
+          "handout": {
+            "core": "介词 / 动词后作宾语 → 宾格（they → them）。",
+            "trap": "their 是形容词性物主代词，后面必须接名词，不能单独放在 with 后面。",
+            "vocab": [
+              "make friends with 和……交朋友",
+              "them pron. 他们（宾格）"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "词汇语法填空 · 看图填词与词形变化讲义",
+        "corePoints": [
+          "41—50 看图找不同：两幅图中 Peter 演奏的乐器（violin / guitar）、墙上画的内容（horse / bird）、沙发上的东西（cap / two pillows）、桌子下或抽屉里的东西（box under the desk / bottle in the drawer）、Helen 在做的事（用电脑做项目 / 做运动）各不相同，先对照两图找出差异再填词。",
+          "看句子结构定词形：There is a + 单数名词；There are two + 复数名词（pillows）；play the + 乐器；a picture of a + 单数名词。",
+          "方位介词：under 在……下面；in the drawer 在抽屉里；on the wall / on the sofa 在墙上 / 沙发上；on the computer 在电脑上。",
+          "51—55 词形变化：be 动词随主语（复数主语用 are）；名词复数（hobby → hobbies）；第三人称单数（go → goes）；would like to do；介词后用宾格（they → them）。"
+        ],
+        "vocabulary": [
+          "violin 小提琴",
+          "guitar 吉他",
+          "horse 马",
+          "cap （有檐的）帽子",
+          "pillow 枕头；靠垫",
+          "drawer 抽屉",
+          "under 在……下面",
+          "computer 电脑",
+          "project 项目；课题",
+          "exercise 运动；锻炼",
+          "hobby 爱好",
+          "go hiking 去远足",
+          "band 乐队",
+          "would like to do 想要做",
+          "make friends with 和……交朋友"
+        ],
+        "tips": "看图填词要拼写准确（violin、guitar、drawer、exercise 是易错词）；词形填空填完后把整句读一遍，检查主谓一致、单复数和时态。"
+      }
+    },
+    {
+      "id": "sec-7-g0",
+      "title": "第四部分 写作 · 第一节 连词组句",
+      "type": "fill",
+      "subtitle": "共5小题，每小题2分，满分10分。将所给单词连成意思通顺、结构完整的句子（括号内为句末标点）。",
+      "questions": [
+        {
+          "id": "56",
+          "stem": "56. 连词组句：can't, find, glasses, I, my (.)",
+          "answer": "I can't find my glasses.",
+          "accept": [
+            "I can't find my glasses."
+          ],
+          "score": 2,
+          "knowledgePoint": "连词组句 · 含情态动词的否定陈述句",
+          "analysis": "**① 定句型**：括号内是句号 → 陈述句，语序为“主语 + 谓语 + 宾语”。\n**② 找主干**：主语 I；谓语是情态动词否定 can't + 动词原形 find；宾语是 glasses，my 修饰它放在前面 → my glasses。\n**③ 连句**：I + can't find + my glasses → I can't find my glasses.\n**④ 检查**：五个词全部用上；句首 I 大写；glasses 表示“眼镜”时总用复数。句意：我找不到我的眼镜了。\n**结论**：官方答案：I can't find my glasses.",
+          "handout": {
+            "core": "陈述句语序：主语 + can't + 动词原形 + 宾语。",
+            "trap": "句首 I 要大写；不能把 can't 改写成 cannot。",
+            "vocab": [
+              "glasses n. 眼镜",
+              "can't 不能",
+              "find v. 找到"
+            ]
+          }
+        },
+        {
+          "id": "57",
+          "stem": "57. 连词组句：do, spell, how, name, your, you (?)",
+          "answer": "How do you spell your name?",
+          "accept": [
+            "How do you spell your name?"
+          ],
+          "score": 2,
+          "knowledgePoint": "连词组句 · 特殊疑问句（How do you spell …?）",
+          "analysis": "**① 定句型**：括号内是问号，且有疑问词 how → 特殊疑问句，语序为“疑问词 + 助动词 + 主语 + 动词原形 + 其他”。\n**② 找主干**：疑问词 How；助动词 do；主语 you；谓语动词 spell；宾语 name，your 修饰它 → your name。\n**③ 连句**：How + do + you + spell + your name → How do you spell your name?\n**④ 检查**：六个词全部用上，助动词 do 必须放在主语 you 前面。句意：你的名字怎么拼写？这是询问拼写的常用句型。\n**结论**：官方答案：How do you spell your name?",
+          "handout": {
+            "core": "特殊疑问句：疑问词 + do + 主语 + 动词原形 …?",
+            "trap": "助动词 do 要放在主语 you 前面，不能写成 How you do spell …",
+            "vocab": [
+              "spell v. 拼写",
+              "How do you spell …? ……怎么拼写？",
+              "name n. 名字"
+            ]
+          }
+        },
+        {
+          "id": "58",
+          "stem": "58. 连词组句：the, tree, behind, cat, Tom's, is (.)",
+          "answer": "Tom's cat is behind the tree.",
+          "accept": [
+            "Tom's cat is behind the tree."
+          ],
+          "score": 2,
+          "knowledgePoint": "连词组句 · 主系表结构（方位介词短语作表语）",
+          "analysis": "**① 定句型**：括号内是句号 → 陈述句；所给词中有 is 和介词 behind → “主语 + is + 介词短语”表示位置。\n**② 找主干**：名词所有格 Tom's 后面要紧跟名词 → Tom's cat 作主语；系动词 is；表语是介词短语 behind the tree。\n**③ 连句**：Tom's cat + is + behind the tree → Tom's cat is behind the tree.\n**④ 检查**：六个词全部用上；Tom's tree 虽然也能组成短语，但“汤姆的猫在树后面”才是合理的句意。\n**结论**：官方答案：Tom's cat is behind the tree.",
+          "handout": {
+            "core": "主语（Tom's cat）+ is + 介词短语（behind the tree）。",
+            "trap": "Tom's 是名词所有格，后面必须紧跟名词 cat；不要组成意思不合理的 Tom's tree。",
+            "vocab": [
+              "behind prep. 在……后面",
+              "tree n. 树",
+              "Tom's 汤姆的（名词所有格）"
+            ]
+          }
+        },
+        {
+          "id": "59",
+          "stem": "59. 连词组句：fishing, of, spend, father, does, your, time, lot, a (?)",
+          "answer": "Does your father spend a lot of time fishing?",
+          "accept": [
+            "Does your father spend a lot of time fishing?"
+          ],
+          "score": 2,
+          "knowledgePoint": "连词组句 · 一般疑问句 + spend time doing sth.",
+          "analysis": "**① 定句型**：括号内是问号，所给词中有助动词 does、没有疑问词 → 一般疑问句，语序为“Does + 主语 + 动词原形 + 其他”。\n**② 找主干**：主语 your father；谓语 spend；固定结构 spend time (in) doing sth.（花时间做某事），a lot of 修饰 time → spend a lot of time fishing。\n**③ 连句**：Does + your father + spend + a lot of time + fishing → Does your father spend a lot of time fishing?\n**④ 检查**：九个词全部用上；does 已体现第三人称单数，spend 用原形，不能写 spends。句意：你爸爸花很多时间钓鱼吗？\n**结论**：官方答案：Does your father spend a lot of time fishing?",
+          "handout": {
+            "core": "Does + 主语 + 动词原形 …?；spend a lot of time doing sth.",
+            "trap": "does 已经体现第三人称单数，spend 要用原形，不能写成 spends。",
+            "vocab": [
+              "spend time doing sth. 花时间做某事",
+              "a lot of 许多",
+              "fishing n. 钓鱼"
+            ]
+          }
+        },
+        {
+          "id": "60",
+          "stem": "60. 连词组句：there, a, is, whiteboard, your, in, classroom (?)",
+          "answer": "Is there a whiteboard in your classroom?",
+          "accept": [
+            "Is there a whiteboard in your classroom?"
+          ],
+          "score": 2,
+          "knowledgePoint": "连词组句 · There be 句型的一般疑问句",
+          "analysis": "**① 定句型**：括号内是问号，所给词中有 there 和 is → There be 句型的一般疑问句，把 is 提到 there 前面：Is there + 主语 + 地点？\n**② 找主干**：主语是 a whiteboard（一块白板）；地点状语是 in your classroom，放在句末。\n**③ 连句**：Is there + a whiteboard + in your classroom → Is there a whiteboard in your classroom?\n**④ 检查**：七个词全部用上，句首 Is 大写。句意：你们教室里有白板吗？肯定回答是 Yes, there is.\n**结论**：官方答案：Is there a whiteboard in your classroom?",
+          "handout": {
+            "core": "There be 句型变一般疑问句：Is there …?",
+            "trap": "地点状语 in your classroom 放在句末；肯定回答是 Yes, there is.",
+            "vocab": [
+              "whiteboard n. 白板",
+              "Is there …? ……有……吗？",
+              "classroom n. 教室"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "连词组句 · 先定句型再排语序",
+        "corePoints": [
+          "第一步看标点定句型：句号 → 陈述句（主语 + 谓语 + 宾语 / 表语）；问号 → 疑问句（一般疑问句把 be 动词、助动词或情态动词提前，特殊疑问句以疑问词开头）。",
+          "第二步找主干：先找谓语动词（can't find、do … spell、is、does … spend），再找主语和宾语。",
+          "第三步放修饰成分：形容词性物主代词和名词所有格放在名词前（my glasses、your name、Tom's cat），介词短语放在句末（behind the tree、in your classroom）。",
+          "固定结构要整体记：spend time (in) doing sth.、a lot of、Is there …?、How do you spell …?",
+          "检查：句首字母大写、每个单词都用上且只用一次、句末标点与括号一致。"
+        ],
+        "vocabulary": [
+          "glasses 眼镜",
+          "can't 不能",
+          "spell 拼写",
+          "behind 在……后面",
+          "spend time doing sth. 花时间做某事",
+          "a lot of 许多",
+          "fishing 钓鱼",
+          "whiteboard 白板",
+          "classroom 教室",
+          "Is there …? 有……吗？"
+        ],
+        "tips": "连词组句不能增减或改动所给单词（如把 can't 写成 cannot），写完后数一数单词个数；疑问句里助动词 do / does 后面的动词要用原形。"
+      }
+    },
+    {
+      "id": "sec-7-g1",
+      "title": "第四部分 写作 · 第二节 书面表达（给交换生 Jim 的欢迎邮件）",
+      "type": "writing",
+      "subtitle": "满分25分 · 词数 60—80（格式和开头已给出，不计入总词数）",
+      "passage": "假如你是李华，一位美国学生 Jim 即将作为交换生到你校学习。请你作为他寄宿家庭的小主人，用英语写一封邮件给他，欢迎他的到来，并向他介绍你和你的家庭，以及你的学校生活。\n注意：1. 文中不得透露个人真实信息；2. 词数 60—80 词；3. 格式和开头已给出，不计入总词数。\n\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\n____________________________________________________\nYours,\nLi Hua",
+      "modelEssay": "【官方例文】\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Dear Jim,",
+          "zh": "亲爱的 Jim：",
+          "words": [
+            {
+              "w": "dear",
+              "pos": "adj.",
+              "zh": "亲爱的（用于信件称呼）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I'm glad to hear that you are coming to Jinan.",
+          "zh": "听说你要来济南了，我很高兴。",
+          "words": [
+            {
+              "w": "be glad to do sth.",
+              "pos": "phr.",
+              "zh": "很高兴做某事"
+            },
+            {
+              "w": "hear that …",
+              "pos": "phr.",
+              "zh": "听说……"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Welcome to my home!",
+          "zh": "欢迎来我家！",
+          "words": [
+            {
+              "w": "welcome to …",
+              "pos": "phr.",
+              "zh": "欢迎来到……"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "There are four people in my family: my parents, my younger sister and me.",
+          "zh": "我家有四口人：我的父母、我的妹妹和我。",
+          "words": [
+            {
+              "w": "younger sister",
+              "pos": "phr.",
+              "zh": "妹妹"
+            },
+            {
+              "w": "parent",
+              "pos": "n.",
+              "zh": "父亲；母亲"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They are all friendly and will make you feel at home.",
+          "zh": "他们都很友好，会让你感觉就像在自己家一样。",
+          "words": [
+            {
+              "w": "friendly",
+              "pos": "adj.",
+              "zh": "友好的"
+            },
+            {
+              "w": "make sb. do sth.",
+              "pos": "phr.",
+              "zh": "让某人做某事"
+            },
+            {
+              "w": "feel at home",
+              "pos": "phr.",
+              "zh": "感觉自在；像在家一样"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My school life is busy but interesting.",
+          "zh": "我的校园生活很忙碌，但也很有趣。",
+          "words": [
+            {
+              "w": "school life",
+              "pos": "phr.",
+              "zh": "校园生活"
+            },
+            {
+              "w": "busy",
+              "pos": "adj.",
+              "zh": "忙碌的"
+            },
+            {
+              "w": "interesting",
+              "pos": "adj.",
+              "zh": "有趣的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I enjoy playing basketball with my classmates after school.",
+          "zh": "放学后我喜欢和同学们一起打篮球。",
+          "words": [
+            {
+              "w": "enjoy doing sth.",
+              "pos": "phr.",
+              "zh": "喜欢做某事"
+            },
+            {
+              "w": "classmate",
+              "pos": "n.",
+              "zh": "同学"
+            },
+            {
+              "w": "after school",
+              "pos": "phr.",
+              "zh": "放学后"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We also have many clubs, like the English Club.",
+          "zh": "我们还有很多社团，比如英语俱乐部。",
+          "words": [
+            {
+              "w": "club",
+              "pos": "n.",
+              "zh": "俱乐部；社团"
+            },
+            {
+              "w": "like",
+              "pos": "prep.",
+              "zh": "比如；像"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I think you will like it here.",
+          "zh": "我想你会喜欢这里的。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I'm looking forward to meeting you soon!",
+          "zh": "我期待着很快和你见面！",
+          "words": [
+            {
+              "w": "look forward to doing sth.",
+              "pos": "phr.",
+              "zh": "期待做某事"
+            },
+            {
+              "w": "soon",
+              "pos": "adv.",
+              "zh": "很快；不久"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Yours,",
+          "zh": "你的朋友（信尾客套语）",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Li Hua",
+          "zh": "李华",
+          "words": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "61",
+          "stem": "假如你是李华，一位美国学生 Jim 即将作为交换生到你校学习。请你作为他寄宿家庭的小主人，用英语写一封邮件给他，欢迎他的到来，并向他介绍你和你的家庭，以及你的学校生活。\n注意：1. 文中不得透露个人真实信息；2. 词数 60—80 词；3. 格式和开头已给出，不计入总词数。\n\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\n____________________________________________________\nYours,\nLi Hua",
+          "answer": "【官方例文】\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 书信（欢迎邮件：介绍家庭与学校生活）",
+          "analysis": "**① 审题**：文体是邮件（称呼 Dear Jim, 和落款 Yours, Li Hua 已给出）；人称以第一人称为主，对 Jim 用 you；时态以一般现在时为主，说到他来了以后的事用 will；词数 60—80。\n**② 要点落实**：要点一“欢迎”——Welcome to my home!；要点二“介绍你和你的家庭”——There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home.；要点三“学校生活”——My school life is busy but interesting. 再用打篮球和英语俱乐部两个细节具体说明。\n**③ 结构与亮点**：已给开头 → 欢迎 → 家庭 → 学校生活 → 结尾“I'm looking forward to meeting you soon!”表达期待；冒号列举家庭成员、but 连接两个形容词、like 举例、make you feel at home 等表达都值得积累。\n**④ 改进建议**：范文介绍“你自己”只有打篮球这一爱好，自己写作时可以再补充一两句，如性格或喜欢的科目，让要点二更充分；注意不要写真实姓名和校名。\n官方参考答案：见范文。",
+          "handout": {
+            "core": "三要点逐一落实：欢迎 → 家庭 → 学校生活，再用期待句结尾。",
+            "trap": "不要漏写“介绍你自己”；不要写真实姓名、校名；词数控制在 60—80。",
+            "vocab": [
+              "feel at home 感觉自在",
+              "school life 校园生活",
+              "look forward to doing 期待做某事"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "书面表达《欢迎交换生 Jim》· 审题、结构与高分句型",
+        "corePoints": [
+          "审题要点：① 文体是邮件（书信格式：称呼 Dear Jim, / 落款 Yours, Li Hua 已给出）；② 人称以第一人称为主，对 Jim 用 you；③ 时态以一般现在时为主，说到 Jim 来了以后的事用 will；④ 三个要点：欢迎他、介绍你和你的家庭、介绍你的学校生活，缺一不可。",
+          "结构：已给开头（I'm glad to hear …）→ 欢迎（Welcome to my home!）→ 家庭（几口人、都有谁、什么样）→ 学校生活（总体感受 + 课外活动 + 社团）→ 结尾表达期待（I'm looking forward to …）。",
+          "高分句型：There are four people in my family: …（冒号列举）；They will make you feel at home.；My school life is busy but interesting.（but 连接两个形容词）；I enjoy doing …；We have many clubs, like …；I'm looking forward to meeting you soon!",
+          "范文亮点：每个要点都有一个总说句再加细节；用 also、like、but 让句子连贯；结尾用期待句收束，语气热情友好。",
+          "可以补充的内容：范文介绍“你自己”只用了一句爱好（I enjoy playing basketball …），考场上可再加一两句，如自己的性格、喜欢的科目，让“介绍你”这一要点更充分。"
+        ],
+        "vocabulary": [
+          "welcome to … 欢迎来到……",
+          "be glad to do 很高兴做……",
+          "younger sister 妹妹",
+          "friendly 友好的",
+          "feel at home 感觉自在",
+          "school life 校园生活",
+          "busy 忙碌的",
+          "interesting 有趣的",
+          "enjoy doing 喜欢做",
+          "classmate 同学",
+          "after school 放学后",
+          "club 俱乐部；社团",
+          "look forward to doing 期待做",
+          "soon 很快"
+        ],
+        "tips": "范文正文约 68 词，符合 60—80 词的要求；写作时注意不要写真实姓名和校名，开头和落款已给出不计入词数。七年级写作重在句子正确：主谓一致（There are four people）、enjoy 后接 doing、look forward to 后接 doing。"
+      }
     }
   ]
 });
