@@ -89,6 +89,14 @@
       .replace(/'/g, "&#39;");
   }
 
+  // 展示用标题：去掉宣传性括注与冗余“济南市”前缀（完整标题保留在 title 提示中）
+  function cleanPaperTitle(raw) {
+    let t = String(raw || "");
+    t = t.replace(/[（(][^（）()]*(?:含|配图|插图|答案|超清|全彩|精析|讲义|高清)[^（）()]*[）)]/g, "");
+    t = t.replace(/济南市(?=(?:历下|市中|槐荫|天桥|历城|长清|章丘|济阳|莱芜|钢城|高新|平阴|商河|南部山区))/g, "");
+    return t.replace(/\s{2,}/g, " ").trim() || String(raw || "");
+  }
+
   function renderRichText(str) {
     let safe = escapeHTML(str);
     safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
@@ -303,9 +311,9 @@
             const trapStr = String(q.handout.trap || "").trim();
             const validTrap = trapStr && !/^无[。.]?$/.test(trapStr);
             if (validTrap && q.keyPoint && !String(q.keyPoint).includes(trapStr)) {
-              q.keyPoint = `${q.keyPoint} ｜ ⚠️ 避坑：${trapStr}`;
+              q.keyPoint = `${q.keyPoint} ｜ 避坑：${trapStr}`;
             } else if (validTrap && !q.keyPoint) {
-              q.keyPoint = `⚠️ 避坑：${trapStr}`;
+              q.keyPoint = `避坑：${trapStr}`;
             }
             if (coreStr && secCorePoints.length < 7) {
               secCorePoints.push(`第${q.num}题 · ${coreStr}`);
@@ -1159,7 +1167,7 @@
     }
     engineState.speakingKey = null;
     document.querySelectorAll("[data-speak-key]").forEach((btn) => {
-      btn.textContent = btn.dataset.speakLabel || "🔊 朗读";
+      btn.textContent = btn.dataset.speakLabel || "朗读";
       btn.classList.remove("active");
     });
   }
@@ -1248,15 +1256,15 @@
     return `
       <div class="exam-passage-shell">
         <div class="passage-toolbar">
-          <span class="passage-bar-label">📖 原文精读材料</span>
+          <span class="passage-bar-label">原文精读材料</span>
           <div class="passage-bar-actions">
             <button
               type="button"
               class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
               data-speak-key="${escapeHTML(speakKey)}"
               data-speak-passage="${escapeHTML(sec.id)}"
-              data-speak-label="🔊 听读原文"
-            >${isSpeaking ? "⏹ 停止朗读" : "🔊 听读原文"}</button>
+              data-speak-label="听读原文"
+            >${isSpeaking ? "⏹ 停止朗读" : "听读原文"}</button>
           </div>
         </div>
         <div class="exam-passage">${html}</div>
@@ -1281,7 +1289,7 @@
     let cardStateClass = "";
     let statusBadge = "";
     if (q.mode === "draw") {
-      statusBadge = `<span class="q-status-badge status-draw">📐 作图自测</span>`;
+      statusBadge = `<span class="q-status-badge status-draw">作图自测</span>`;
     } else if (secGraded && res.pending) {
       cardStateClass = res.answered ? "q-answered" : "";
       statusBadge = `<span class="q-status-badge status-pending">⏳ 官方答案待补录</span>`;
@@ -1289,19 +1297,19 @@
       if (res.correct) {
         cardStateClass = "q-graded-correct";
         statusBadge = sec.type === "multi_mcq"
-          ? `<span class="q-status-badge status-ok">✅ 全对 (+${res.maxPts}分)</span>`
-          : `<span class="q-status-badge status-ok">✅ 正确</span>`;
+          ? `<span class="q-status-badge status-ok">全对 (+${res.maxPts}分)</span>`
+          : `<span class="q-status-badge status-ok">正确</span>`;
       } else if (res.partial) {
         cardStateClass = "q-graded-partial";
-        statusBadge = `<span class="q-status-badge status-partial">🟡 漏选 (+${res.partialPts}分)</span>`;
+        statusBadge = `<span class="q-status-badge status-partial">漏选 (+${res.partialPts}分)</span>`;
       } else if (res.answered) {
         cardStateClass = "q-graded-wrong";
         statusBadge = sec.type === "multi_mcq"
-          ? `<span class="q-status-badge status-err">❌ 错选 (0分)</span>`
-          : `<span class="q-status-badge status-err">❌ 错题</span>`;
+          ? `<span class="q-status-badge status-err">错选 (0分)</span>`
+          : `<span class="q-status-badge status-err">错题</span>`;
       } else {
         cardStateClass = "q-graded-empty";
-        statusBadge = `<span class="q-status-badge status-empty">⚪ 未答</span>`;
+        statusBadge = `<span class="q-status-badge status-empty">未答</span>`;
       }
     } else if (res.answered) {
       cardStateClass = "q-answered";
@@ -1315,11 +1323,11 @@
 
     if (q.mode === "draw") {
       const drawTip = isPhysics
-        ? "✏️ 请先在草稿纸上规范完成电路作图/连线，完成后展开右侧解析核对官方标准作图与得分要点。"
-        : "✏️ 本题为主观/作图题，请先在草稿纸上规范作答，完成后点击右侧按钮核对官方参考答案与得分要点。";
+        ? "请先在草稿纸上规范完成电路作图/连线，完成后展开右侧解析核对官方标准作图与得分要点。"
+        : "本题为主观/作图题，请先在草稿纸上规范作答，完成后点击右侧按钮核对官方参考答案与得分要点。";
       const drawBtn = isPhysics
-        ? (drawerVisible ? "收起官方作图" : "📐 核对官方参考作图")
-        : (drawerVisible ? "收起参考答案" : "📋 核对参考答案与评分要点");
+        ? (drawerVisible ? "收起官方作图" : "核对官方参考作图")
+        : (drawerVisible ? "收起参考答案" : "核对参考答案与评分要点");
       controlHTML = `
         <div class="draw-q-box">
           <span class="draw-q-tip">${drawTip}</span>
@@ -1364,7 +1372,7 @@
             autocomplete="off"
             spellcheck="false"
           />
-          ${secGraded && res.caseHint ? `<div class="case-hint">💡 拼写正确，考场请注意句首或专有名词大小写（参考：${escapeHTML(String(q.answer).split("|")[0])}）。</div>` : ""}
+          ${secGraded && res.caseHint ? `<div class="case-hint">拼写正确，考场请注意句首或专有名词大小写（参考：${escapeHTML(String(q.answer).split("|")[0])}）。</div>` : ""}
         </div>
       `;
     } else if (sec.type === "multi_mcq") {
@@ -1373,7 +1381,7 @@
       const ansSet = new Set(parseMultiLetters(q.answer));
       controlHTML = `
         <div class="multi-hint-row">
-          <span class="multi-q-badge">☑ 多项选择</span>
+          <span class="multi-q-badge">多项选择</span>
           <span class="multi-rule-text">至少选 2 项 · 全对得4分 · 漏选无错得2–3分 · 错选0分</span>
           ${userSet.size > 0 ? `<span class="multi-picked-pill">已选：${Array.from(userSet).sort().join("")}</span>` : ""}
         </div>
@@ -1454,32 +1462,32 @@
               ${res.pending
                 ? `<span class="q-ans-val q-ans-pending">⏳ 官方答案待补录</span>`
                 : `<span class="q-ans-val">${formatDisplayAnswer(q.answer)}</span>`}
-              ${secGraded && !res.correct && !res.pending && q.mode !== "draw" ? `<span class="q-wrongbook-chip">📌 已自动收录至错题本</span>` : ""}
+              ${secGraded && !res.correct && !res.pending && q.mode !== "draw" ? `<span class="q-wrongbook-chip">已自动收录至错题本</span>` : ""}
             </div>
             ${res.pending ? `
               <div class="q-detail-row q-pending-row">
-                <span class="q-detail-tag tag-pending">📝 说明</span>
+                <span class="q-detail-tag tag-pending">说明</span>
                 <p class="q-detail-text">本套试卷暂未附官方参考答案。为确保答案绝对准确，本题答案将经名师逐题精算核验后统一补录；当前可正常作答、保存进度与导出原卷，本题暂不计分、不计入错题本。</p>
               </div>
             ` : ""}
             ${ansVisSVG ? `
               <div class="q-answer-figure-wrap">
-                <span class="q-detail-tag tag-ansfig">📐 官方参考作图</span>
+                <span class="q-detail-tag tag-ansfig">官方参考作图</span>
                 <figure class="q-answer-figure" data-zoom-svg="${escapeHTML(ansVisId)}" data-zoom-title="第 ${escapeHTML(q.num)} 题标准作图与辅助线解析" title="点击放大核对官方标准作图">
                   <div class="exam-q-svg-wrap">${ansVisSVG}</div>
-                  <figcaption class="exam-q-figcaption">🔍 点击放大核对官方标准作图 / 辅助线解析</figcaption>
+                  <figcaption class="exam-q-figcaption">点击放大核对官方标准作图 / 辅助线解析</figcaption>
                 </figure>
               </div>
             ` : ""}
             ${q.analysis ? `
               <div class="q-detail-row">
-                <span class="q-detail-tag tag-ana">📖 逐题精析</span>
+                <span class="q-detail-tag tag-ana">逐题精析</span>
                 <p class="q-detail-text">${renderRichText(q.analysis)}</p>
               </div>
             ` : ""}
             ${q.keyPoint ? `
               <div class="q-detail-row q-keypoint-row">
-                <span class="q-detail-tag tag-kp">🎯 考点讲义</span>
+                <span class="q-detail-tag tag-kp">考点讲义</span>
                 <p class="q-detail-text">${renderRichText(q.keyPoint)}</p>
               </div>
             ` : ""}
@@ -1488,7 +1496,7 @@
       } else {
         drawerHTML = `
           <div class="q-analysis-drawer q-drawer-locked">
-            <span>🔒 手机号免费登录后解锁本题逐题精析与核心考点讲义</span>
+            <span>手机号免费登录后解锁本题逐题精析与核心考点讲义</span>
             <button type="button" class="btn btn-primary btn-xs" data-exam-login="1">立即登录解锁</button>
           </div>
         `;
@@ -1502,7 +1510,7 @@
           ${flagged ? "★ 存疑" : "☆ 标记"}
         </button>
         <button type="button" class="btn-q-toggle ${drawerVisible ? "open" : ""}" data-toggle-q-ana="${escapeHTML(key)}">
-          ${drawerVisible ? "收起解析" : "💡 解析"}
+          ${drawerVisible ? "收起解析" : "解析"}
         </button>
       </div>
     `;
@@ -1523,7 +1531,7 @@
           </div>
           <figure class="exam-q-wide-figure" data-zoom-svg="${escapeHTML(visualId)}" data-zoom-title="第 ${escapeHTML(q.num)} 题高清图示" title="点击放大查看高清图示">
             <div class="exam-q-svg-wrap">${visualSVG}</div>
-            <figcaption class="exam-q-figcaption">🔍 点击放大查看原卷高清图示</figcaption>
+            <figcaption class="exam-q-figcaption">点击放大查看原卷高清图示</figcaption>
           </figure>
           ${controlHTML}
           ${drawerHTML}
@@ -1532,7 +1540,7 @@
     }
 
     if (visualSVG) {
-      const picBadgeLabel = isPhysics ? "📐 物理图示题" : sec.type === "fill" ? "🖼️ 看图情境题" : "🖼️ 配图试题";
+      const picBadgeLabel = isPhysics ? "物理图示题" : sec.type === "fill" ? "看图情境题" : "配图试题";
       return `
         <div class="exam-q-card exam-q-has-pic ${cardStateClass}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
           <div class="exam-q-head">
@@ -1545,7 +1553,7 @@
           <div class="exam-q-pic-layout">
             <figure class="exam-q-figure" data-zoom-svg="${escapeHTML(visualId)}" data-zoom-title="第 ${escapeHTML(q.num)} 题高清配图" title="点击放大查看高清插图">
               <div class="exam-q-svg-wrap">${visualSVG}</div>
-              <figcaption class="exam-q-figcaption">🔍 点击放大查看配图</figcaption>
+              <figcaption class="exam-q-figcaption">点击放大查看配图</figcaption>
             </figure>
             <div class="exam-q-pic-right">
               <div class="exam-q-stem exam-q-dialogue-stem">${renderRichText(displayStem)}</div>
@@ -1588,19 +1596,19 @@
           <div class="handout-body">
             ${coreList ? `
               <div class="handout-block">
-                <div class="handout-block-title">📌 核心考点与语法精讲</div>
+                <div class="handout-block-title">核心考点与语法精讲</div>
                 <ul class="handout-core-list">${coreList}</ul>
               </div>
             ` : ""}
             ${vocabPills ? `
               <div class="handout-block">
-                <div class="handout-block-title">${engineState.paper && engineState.paper.subject === "物理" ? "📚 本题核心公式与物理关键词" : "📚 本题高频词块与必背表达"}</div>
+                <div class="handout-block-title">${engineState.paper && engineState.paper.subject === "物理" ? "本题核心公式与物理关键词" : "本题高频词块与必背表达"}</div>
                 <div class="handout-vocab-grid">${vocabPills}</div>
               </div>
             ` : ""}
             ${h.tips ? `
               <div class="handout-tips-box">
-                <span class="handout-tips-label">💡 考场提分与避坑技巧：</span>
+                <span class="handout-tips-label">考场提分与避坑技巧：</span>
                 <span>${renderRichText(h.tips)}</span>
               </div>
             ` : ""}
@@ -1610,7 +1618,7 @@
         bodyHTML = `
           <div class="handout-locked-box">
             <div class="handout-locked-info">
-              <span class="lock-mini">🔒</span>
+              <span class="lock-mini"></span>
               <div>
                 <strong>手机号登录后免费解锁《${escapeHTML(h.title)}》</strong>
                 <p>含核心考点精讲、高频词块表与避坑指南，同时开放全卷名师讲义版 Word 导出。</p>
@@ -1626,7 +1634,7 @@
       <div class="section-handout-card">
         <div class="handout-header" data-toggle-handout="${escapeHTML(sec.id)}">
           <div class="handout-header-left">
-            <span class="handout-badge">🎓 专属名师讲义</span>
+            <span class="handout-badge">专属名师讲义</span>
             <h4 class="handout-title">${escapeHTML(h.title)}</h4>
           </div>
           <button type="button" class="handout-collapse-btn">
@@ -1654,14 +1662,14 @@
         modelHTML = `
           <div class="model-essay-card">
             <div class="model-essay-head">
-              <span>✨ 满分参考范文（Model Essay）</span>
+              <span>满分参考范文（Model Essay）</span>
               <button
                 type="button"
                 class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
                 data-speak-key="${escapeHTML(speakKey)}"
                 data-speak-essay="${escapeHTML(sec.id)}"
-                data-speak-label="🔊 朗读范文"
-              >${isSpeaking ? "⏹ 停止朗读" : "🔊 朗读范文"}</button>
+                data-speak-label="朗读范文"
+              >${isSpeaking ? "⏹ 停止朗读" : "朗读范文"}</button>
             </div>
             <div class="model-essay-body">${renderRichText(sec.modelEssay || "")}</div>
           </div>
@@ -1669,7 +1677,7 @@
       } else {
         modelHTML = `
           <div class="q-analysis-drawer q-drawer-locked">
-            <span>🔒 手机号登录后免费查看满分范文并支持在线听读</span>
+            <span>手机号登录后免费查看满分范文并支持在线听读</span>
             <button type="button" class="btn btn-primary btn-xs" data-exam-login="1">立即登录解锁</button>
           </div>
         `;
@@ -1679,7 +1687,7 @@
     return `
       <div class="writing-workspace">
         <div class="writing-box-bar">
-          <span class="writing-label">✍️ 在线作文答题纸（实时自动保存草稿）</span>
+          <span class="writing-label">在线作文答题纸（实时自动保存草稿）</span>
           <span class="writing-word-count" id="wc_${escapeHTML(sec.id)}">${isChineseEssay ? `当前字数：<strong>${wordCount}</strong> 字` : `当前英文词数：<strong>${wordCount}</strong> 词`}</span>
         </div>
         <textarea
@@ -1690,7 +1698,7 @@
         >${escapeHTML(essayText)}</textarea>
         <div class="writing-actions">
           <button type="button" class="btn btn-outline btn-sm" data-toggle-essay="${escapeHTML(sec.id)}">
-            ${showModel ? "收起高分范文" : "✨ 查看高分范文与听读"}
+            ${showModel ? "收起高分范文" : "查看高分范文与听读"}
           </button>
         </div>
         ${modelHTML}
@@ -1730,7 +1738,7 @@
       });
       optionBankHTML = `
         <div class="option-bank-box">
-          <div class="option-bank-title">📋 备选选项池（已选选项自动标记）</div>
+          <div class="option-bank-title">备选选项池（已选选项自动标记）</div>
           <div class="option-bank-list">
             ${sec.optionBank.map((item) => {
               const letter = getOptionLetter(item);
@@ -1748,7 +1756,7 @@
       ? `
         <figure class="exam-sec-figure" data-zoom-svg="${escapeHTML(secVisualId)}" data-zoom-title="${escapeHTML(getShortSectionTitle(sec.title))} · 高清配图" title="点击放大查看高清图表">
           <div class="exam-sec-svg-wrap">${secVisualSVG}</div>
-          <figcaption class="exam-q-figcaption">📊 配套原卷图表 · 思维导图（点击放大查看）</figcaption>
+          <figcaption class="exam-q-figcaption">配套原卷图表 · 思维导图（点击放大查看）</figcaption>
         </figure>
       `
       : "";
@@ -1788,7 +1796,7 @@
       : `已答 ${secAnswered}/${qList.length}`;
 
     const checkBtnHTML = sec.type !== "writing" && !engineState.submitted
-      ? `<button type="button" class="btn-sec-check ${secGraded ? "checked" : ""}" data-check-sec="${escapeHTML(sec.id)}">${secGraded ? "✅ 本题已核对" : "✓ 核对本大题"}</button>`
+      ? `<button type="button" class="btn-sec-check ${secGraded ? "checked" : ""}" data-check-sec="${escapeHTML(sec.id)}">${secGraded ? "本题已核对" : "✓ 核对本大题"}</button>`
       : "";
 
     return `
@@ -1823,7 +1831,7 @@
           <div class="sheet-group">
             <div class="sheet-group-title">${escapeHTML(getShortSectionTitle(sec.title))}</div>
             <button type="button" class="sheet-essay-btn ${hasDraft ? "answered" : ""}" data-sheet-sec="${escapeHTML(sec.id)}">
-              ✍️ ${hasDraft ? "作文草稿已保存" : "前往书面表达"}
+              ${hasDraft ? "作文草稿已保存" : "前往书面表达"}
             </button>
           </div>
         `;
@@ -1866,7 +1874,7 @@
         </div>
         <div class="sheet-prog-track"><div class="sheet-prog-fill" style="width:${pct}%"></div></div>
         <div class="sheet-timer-row">
-          <span class="sheet-timer-val">⏱ <strong data-timer-text>${formatTimer(engineState.elapsedSec)}</strong></span>
+          <span class="sheet-timer-val"><strong data-timer-text>${formatTimer(engineState.elapsedSec)}</strong></span>
           <div class="sheet-timer-btns">
             <button type="button" class="mini-chip-btn" data-timer-toggle>${engineState.timerRunning ? "⏸ 暂停" : "▶ 继续"}</button>
             <button type="button" class="mini-chip-btn" data-timer-reset>归零</button>
@@ -1904,8 +1912,8 @@
       <div class="sheet-footer-btns">
         ${!engineState.submitted
           ? `<button type="button" class="btn btn-primary btn-block btn-sm" data-exam-submit="1">✓ 交卷自动批改</button>`
-          : `<button type="button" class="btn btn-outline btn-block btn-sm" data-exam-retry="1">🔄 清空重做本卷</button>`}
-        <button type="button" class="btn btn-outline btn-block btn-sm" data-open-export="1">📥 导出 Word 试卷 · 讲义</button>
+          : `<button type="button" class="btn btn-outline btn-block btn-sm" data-exam-retry="1">清空重做本卷</button>`}
+        <button type="button" class="btn btn-outline btn-block btn-sm" data-open-export="1">导出 Word 试卷 · 讲义</button>
       </div>
     `;
   }
@@ -1952,7 +1960,7 @@
             <h3>已交卷保存：共作答 <strong>${stats.answered}</strong> / ${stats.total} 题 · 用时 ${formatTimer(engineState.elapsedSec)}</h3>
             <p>本套试卷暂未附官方参考答案，为确保绝对准确，答案将经名师逐题精算核验后统一补录。您的作答已保存，补录后可直接核对批改。</p>
             <div class="result-actions">
-              <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">🔄 清空重做</button>
+              <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">清空重做</button>
             </div>
           </div>
         </div>
@@ -1976,11 +1984,11 @@
             <p>${comment}</p>
             <div class="result-actions">
               <button type="button" class="btn ${engineState.wrongOnly ? "btn-primary" : "btn-outline"} btn-sm" id="examWrongOnlyBtn">
-                ${engineState.wrongOnly ? "📋 查看全卷" : `❌ 只看错题 (${wrongTotal})`}
+                ${engineState.wrongOnly ? "查看全卷" : `只看错题 (${wrongTotal})`}
               </button>
-              ${wrongTotal > 0 ? `<button type="button" class="btn btn-outline btn-sm" id="examDlWrongBtn">📝 导出错题巩固卷(.doc)</button>` : ""}
-              <button type="button" class="btn btn-primary btn-sm" id="examBannerDownloadFullBtn">📘 导出全卷讲义版(.doc)</button>
-              <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">🔄 清空重做</button>
+              ${wrongTotal > 0 ? `<button type="button" class="btn btn-outline btn-sm" id="examDlWrongBtn">导出错题巩固卷(.doc)</button>` : ""}
+              <button type="button" class="btn btn-primary btn-sm" id="examBannerDownloadFullBtn">导出全卷讲义版(.doc)</button>
+              <button type="button" class="btn btn-outline btn-sm" id="examRetryBtn">清空重做</button>
             </div>
           </div>
         </div>
@@ -2022,7 +2030,7 @@
                     ? `已交卷 ${stats.answered}/${stats.total}（答案待补录）`
                     : `正确 ${stats.correct}/${stats.gradable}（${stats.accuracy}%）`)
                   : `已答 ${stats.answered}/${stats.total} 题`}
-                · ⏱ <span data-timer-text>${formatTimer(engineState.elapsedSec)}</span>
+                · <span data-timer-text>${formatTimer(engineState.elapsedSec)}</span>
               </div>
             </div>
           </div>
@@ -2038,16 +2046,16 @@
             </button>
             ${!engineState.submitted
               ? `<button type="button" class="btn btn-primary btn-sm" data-exam-submit="1">✓ 交卷批改</button>`
-              : `<button type="button" class="btn btn-outline btn-sm" data-exam-retry="1">🔄 重做</button>`}
+              : `<button type="button" class="btn btn-outline btn-sm" data-exam-retry="1">重做</button>`}
             <button type="button" class="btn btn-outline btn-sm ${engineState.showAllHandouts ? "active" : ""}" data-toggle-all-ana="1">
-              ${engineState.showAllHandouts ? "🙈 收起全卷解析" : "📘 全卷解析讲义"}
+              ${engineState.showAllHandouts ? "收起全卷解析" : "全卷解析讲义"}
             </button>
-            <button type="button" class="btn btn-outline btn-sm" data-open-export="1">📥 导出 Word · PDF</button>
+            <button type="button" class="btn btn-outline btn-sm" data-open-export="1">导出 Word · PDF</button>
             <button type="button" class="btn btn-outline btn-sm" id="examTopFavBtn">${isFav ? "★ 已收藏" : "☆ 收藏"}</button>
           </div>
 
           <button type="button" class="btn btn-outline btn-xs show-mobile-only" data-open-sheet="1">
-            📋 答题卡 ${stats.answered}/${stats.total}
+            答题卡 ${stats.answered}/${stats.total}
           </button>
         </div>
       </div>
@@ -2057,30 +2065,30 @@
         <div class="exam-main-col">
           <header class="exam-paper-header">
             <div class="exam-paper-badges">
-              <span class="tag tag-year">${escapeHTML(paper.year)}年真题</span>
-              ${paper.schoolYear ? `<span class="tag tag-stage">${escapeHTML(paper.schoolYear)}</span>` : ""}
+              <span class="tag tag-subject tag-subj-${escapeHTML(paper.subject)}">${escapeHTML(paper.subject)}</span>
               <span class="tag tag-grade">${escapeHTML(paper.grade)} · ${escapeHTML(paper.term)}</span>
-              <span class="tag tag-subject">${escapeHTML(paper.subject)}</span>
               <span class="tag tag-district">${escapeHTML(paper.district)}</span>
-              ${counts.visualCount > 0 ? `<span class="tag tag-visual">🖼️ 含 ${counts.visualCount} 幅原卷插图</span>` : ""}
+              <span class="tag tag-year">${escapeHTML(paper.year)}</span>
             </div>
-            <h1 class="exam-paper-title">${escapeHTML(paper.title)}</h1>
-            <div class="exam-provenance-banner" aria-label="真题卷源出处档案">
-              <div class="prov-item"><span class="prov-k">📍 所属地区</span><strong>${escapeHTML(prov.district)}</strong></div>
-              <div class="prov-item"><span class="prov-k">🏫 命题学校 · 教研室</span><strong>${escapeHTML(prov.sourceOrg)}</strong></div>
-              <div class="prov-item"><span class="prov-k">📅 考试时间与类型</span><strong>${escapeHTML(prov.examDate)} · ${escapeHTML(prov.examType)}</strong></div>
-              <div class="prov-item"><span class="prov-k">🗓️ 归属年份</span><strong>${escapeHTML(prov.year)}年</strong></div>
+            <h1 class="exam-paper-title" title="${escapeHTML(paper.title)}">${escapeHTML(cleanPaperTitle(paper.title))}</h1>
+            <div class="exam-meta-line">
+              <span>${escapeHTML(prov.sourceOrg)}</span>
+              <span class="meta-opt">${escapeHTML(prov.examDate || `${prov.year}年`)}</span>
+              <span title="${escapeHTML(paper.examTime)}">${escapeHTML(String(paper.examTime || "").replace(/（[^）]*）/g, "").trim())}</span>
+              <span>${counts.qCount} 题${counts.writingCount ? ` + ${counts.writingCount} 作文` : ""}</span>
+              ${counts.handoutCount ? `<span class="meta-opt">${counts.handoutCount} 份讲义</span>` : ""}
+              ${counts.visualCount > 0 ? `<span class="meta-opt">${counts.visualCount} 幅原卷插图</span>` : ""}
             </div>
-            <p class="exam-paper-summary">${escapeHTML(paper.summary)}</p>
-            <div class="exam-paper-meta-row">
-              <span>📋 ${counts.sectionCount} 大题 · ${counts.qCount} 题${counts.writingCount ? ` + ${counts.writingCount} 作文` : ""}</span>
-              <span>🎓 ${counts.handoutCount} 份专属讲义</span>
-              <span>⏱️ ${escapeHTML(paper.examTime)}</span>
-            </div>
+            ${paper.summary ? `
+              <details class="exam-summary-fold">
+                <summary>试卷简介</summary>
+                <p class="exam-paper-summary">${escapeHTML(paper.summary)}</p>
+              </details>
+            ` : ""}
             ${!logged ? `
               <div class="exam-guest-tip">
-                <span>💡 全卷免费在线作答、自动批改、错题归集与原卷导出；前两大题解析与讲义已开放试看，</span>
-                <button type="button" class="btn-link" data-exam-login="1">手机号免费登录解锁全卷讲义与讲义版 Word →</button>
+                <span>可免费作答、自动批改、导出原卷；前两大题的解析可直接查看。</span>
+                <button type="button" class="btn-link" data-exam-login="1">登录后查看全部解析</button>
               </div>
             ` : ""}
           </header>
@@ -2094,7 +2102,7 @@
           <div class="exam-sections-wrap">
             ${renderedSectionsHTML || `
               <div class="empty-state">
-                <div class="empty-icon">🎉</div>
+                <div class="empty-icon"></div>
                 <h3>太棒了，当前视图下没有错题！</h3>
                 <p>全部客观题与填空题均已答对，点击下方可查看全卷讲义进一步巩固。</p>
                 <button type="button" class="btn btn-primary" id="examShowAllAfterEmptyBtn">查看全部题目与讲义</button>
@@ -2105,15 +2113,15 @@
           <div class="exam-footer-actions">
             ${!engineState.submitted
               ? `<button type="button" class="btn btn-primary" data-exam-submit="1">✓ 提交全卷并自动批改</button>`
-              : `<button type="button" class="btn btn-outline" data-exam-retry="1">🔄 清空重做本卷</button>`}
-            <button type="button" class="btn btn-outline" data-open-export="1">📥 导出印刷级 Word · PDF</button>
+              : `<button type="button" class="btn btn-outline" data-exam-retry="1">清空重做本卷</button>`}
+            <button type="button" class="btn btn-outline" data-open-export="1">导出印刷级 Word · PDF</button>
           </div>
         </div>
 
         <!-- 桌面端固定右侧答题卡面板 -->
         <aside class="exam-sheet-sidebar" aria-label="实时答题卡">
           <div class="sheet-sidebar-header">
-            <span>📋 实时答题卡</span>
+            <span>实时答题卡</span>
             <button type="button" class="sheet-collapse-btn" data-toggle-sheet-rail="1" title="收起右侧答题卡，获得更宽阔的刷题视野">收起 ⇥</button>
           </div>
           ${sheetInnerHTML}
@@ -2123,24 +2131,24 @@
       <!-- 手机端底部单手快捷悬浮工具栏 -->
       <div class="mobile-exam-dock">
         <button type="button" class="dock-btn" data-open-sheet="1">
-          <span class="dock-ico">📋</span><span>答题卡</span>
+          <span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>答题卡</span>
         </button>
         <button type="button" class="dock-btn ${engineState.showAllHandouts ? "active" : ""}" data-toggle-all-ana="1">
-          <span class="dock-ico">📘</span><span>${engineState.showAllHandouts ? "收起解析" : "全卷解析"}</span>
+          <span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span><span>${engineState.showAllHandouts ? "收起解析" : "全卷解析"}</span>
         </button>
         <button type="button" class="dock-btn" data-open-export="1">
-          <span class="dock-ico">📥</span><span>导出Word</span>
+          <span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span><span>导出Word</span>
         </button>
         ${!engineState.submitted
           ? `<button type="button" class="dock-btn dock-primary" data-exam-submit="1"><span class="dock-ico">✓</span><span>交卷批改</span></button>`
-          : `<button type="button" class="dock-btn dock-primary" data-exam-retry="1"><span class="dock-ico">🔄</span><span>重新刷题</span></button>`}
+          : `<button type="button" class="dock-btn dock-primary" data-exam-retry="1"><span class="dock-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span><span>重新刷题</span></button>`}
       </div>
 
       <!-- 手机端底部滑出式答题卡抽屉 -->
       <div class="mobile-sheet-backdrop ${engineState.mobileSheetOpen ? "" : "hidden"}" id="mobileSheetBackdrop">
         <div class="mobile-sheet-drawer">
           <div class="mobile-sheet-head">
-            <h3>📋 答题卡与护眼设置</h3>
+            <h3>答题卡与护眼设置</h3>
             <button type="button" class="modal-close" data-close-sheet="1" aria-label="关闭">&times;</button>
           </div>
           <div class="mobile-sheet-body">
@@ -2554,7 +2562,7 @@
         });
         const progEl = root.querySelector(".exam-sticky-prog");
         if (progEl && !engineState.submitted) {
-          progEl.innerHTML = `已答 ${stats.answered}/${stats.total} 题 · ⏱ <span data-timer-text>${formatTimer(engineState.elapsedSec)}</span>`;
+          progEl.innerHTML = `已答 ${stats.answered}/${stats.total} 题 · <span data-timer-text>${formatTimer(engineState.elapsedSec)}</span>`;
         }
         return;
       }
@@ -2953,7 +2961,7 @@
       <body>
         <p class="secret-mark">${isWrong ? "泉城题库 · 个人错题精编巩固卷" : `绝密★启用前 · ${escapeHTML(prov.sourceOrg)} · ${escapeHTML(prov.examType)}`}</p>
         <h1>${escapeHTML(paper.title)}</h1>
-        <p class="sub-meta">📍 地区：${escapeHTML(prov.district)} ｜ 🏫 出处：${escapeHTML(prov.sourceOrg)} ｜ 📅 ${escapeHTML(prov.examDate)}（${escapeHTML(prov.year)}年）</p>
+        <p class="sub-meta">地区：${escapeHTML(prov.district)} ｜ 出处：${escapeHTML(prov.sourceOrg)} ｜ ${escapeHTML(prov.examDate)}（${escapeHTML(prov.year)}年）</p>
         <p class="sub-meta">${escapeHTML(paper.grade)} ${escapeHTML(paper.term)} · ${escapeHTML(paper.subject)} · ${escapeHTML(paper.examTime)}</p>
         <p class="student-line">学校：______________ &nbsp;&nbsp; 班级：__________ &nbsp;&nbsp; 姓名：__________ &nbsp;&nbsp; 考号：____________</p>
         ${scoreTableHTML}

@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web@latest/style.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web@latest/style.css" /></noscript>
   <link rel="stylesheet" href="styles.css?v=brand15" />
+  <link rel="stylesheet" href="redesign.css?v=1" />
 </head>
 <body>
   <!-- 顶部主导航栏 -->
@@ -413,7 +414,7 @@
           <section class="paper-grid" id="paperGrid"></section>
 
           <div class="empty-state hidden" id="pEmptyState">
-            <div class="empty-icon">📝</div>
+            <div class="empty-icon"></div>
             <h3>暂无匹配的真题套卷</h3>
             <p>已完整收录济南核心七区与市统考的数学、物理、英语、语文等 229 套全真试卷与超清配图，试试放宽区县或年份筛选条件。</p>
             <button class="btn btn-primary" id="pEmptyResetBtn">查看全部套卷</button>
@@ -460,7 +461,7 @@
       <section class="wrongbook-list" id="wrongbookList"></section>
 
       <div class="empty-state hidden" id="wbEmptyState">
-        <div class="empty-icon">🌟</div>
+        <div class="empty-icon"></div>
         <h3>错题本目前干干净净！</h3>
         <p>前往「真题套卷」在线刷题并点击交卷或「核对本大题」，所有错题会自动连同原卷配图和名师解析归集到这里。</p>
         <button type="button" class="btn btn-primary" id="wbGoPracticeBtn">立即去刷 2026 真题 →</button>
@@ -568,7 +569,7 @@
       <section class="question-grid" id="questionGrid"></section>
 
       <div class="empty-state hidden" id="emptyState">
-        <div class="empty-icon">📚</div>
+        <div class="empty-icon"></div>
         <h3>暂无匹配的题目</h3>
         <p>试试切换年级、学科或清空搜索关键词，后续也将持续补录更多济南真题。</p>
         <button class="btn btn-primary" id="emptyResetBtn">查看全部题目</button>
@@ -651,7 +652,7 @@
       <section class="textbook-grid" id="textbookGrid"></section>
 
       <div class="empty-state hidden" id="tbEmptyState">
-        <div class="empty-icon">📖</div>
+        <div class="empty-icon"></div>
         <h3>暂无匹配的电子教材</h3>
         <p>可以切换年级、学科或版本查看，后续将陆续补全济南市各年级全套教材。</p>
         <button class="btn btn-primary" id="tbEmptyResetBtn">查看全部教材</button>
@@ -662,7 +663,7 @@
     <div id="favoritesView" class="hidden">
       <div class="fav-section">
         <div class="fav-section-header">
-          <h2>📝 我收藏的真题套卷与讲义</h2>
+          <h2>我收藏的真题套卷与讲义</h2>
           <span class="fav-sub-count" id="favPCountText">0 套</span>
         </div>
         <section class="paper-grid" id="favPaperGrid"></section>
@@ -671,7 +672,7 @@
 
       <div class="fav-section">
         <div class="fav-section-header">
-          <h2>📖 我收藏的电子教材</h2>
+          <h2>我收藏的电子教材</h2>
           <span class="fav-sub-count" id="favTbCountText">0 册</span>
         </div>
         <section class="textbook-grid" id="favTextbookGrid"></section>
@@ -680,7 +681,7 @@
 
       <div class="fav-section">
         <div class="fav-section-header">
-          <h2>🔍 我收藏的精选单题</h2>
+          <h2>我收藏的精选单题</h2>
           <span class="fav-sub-count" id="favQCountText">0 题</span>
         </div>
         <section class="question-grid" id="favQuestionGrid"></section>
@@ -716,7 +717,7 @@
 
         <div class="answer-section" id="answerSection">
           <div class="answer-locked" id="answerLocked">
-            <div class="lock-icon">🔒</div>
+            <div class="lock-icon"></div>
             <h4>手机号登录 · 注册后查看完整答案与名师解析</h4>
             <p>快速验证手机号即可免费解锁全科答案、名师讲义、教材全部章节及个人收藏功能。</p>
             <button class="btn btn-primary" id="unlockLoginBtn">立即手机号登录 · 注册</button>
@@ -734,7 +735,7 @@
       <div class="modal-footer">
         <button class="btn btn-outline" id="modalFavBtn">☆ 收藏本题</button>
         <div class="modal-footer-right">
-          <button class="btn btn-outline hidden" id="modalGotoPaperBtn">📝 进入原卷刷题</button>
+          <button class="btn btn-outline hidden" id="modalGotoPaperBtn">进入原卷刷题</button>
           <button class="btn btn-primary" id="modalDoneBtn">关闭</button>
         </div>
       </div>
@@ -792,7 +793,7 @@
             <div class="chapter-meta" id="chapterMeta"></div>
 
             <div class="answer-locked hidden" id="chapterLocked">
-              <div class="lock-icon">🔒</div>
+              <div class="lock-icon"></div>
               <h4>登录后解锁全册教材阅读与在线听读</h4>
               <p>第一章支持免费试读试听，使用手机号登录后即可解锁整册全部单元课文与核心知识点笔记。</p>
               <button class="btn btn-primary" id="chapterUnlockBtn">立即手机号登录 / 注册</button>
@@ -802,7 +803,7 @@
               <article class="chapter-text" id="chapterText"></article>
 
               <div class="chapter-notes" id="chapterNotesBox">
-                <div class="chapter-notes-title">📌 本课核心知识点 / 学习要点</div>
+                <div class="chapter-notes-title">本课核心知识点 / 学习要点</div>
                 <div class="chapter-notes-body" id="chapterNotes"></div>
               </div>
             </div>
@@ -817,14 +818,14 @@
     <div class="modal-card modal-md">
       <div class="modal-header">
         <div>
-          <h3 id="exportModalTitle">📥 印刷级试卷与讲义导出中心</h3>
+          <h3 id="exportModalTitle">印刷级试卷与讲义导出中心</h3>
           <p class="export-modal-sub" id="exportModalSubtitle"></p>
         </div>
         <button class="modal-close" id="closeExportModal" aria-label="关闭">&times;</button>
       </div>
       <div class="modal-body export-options-list">
         <button type="button" class="export-opt-card" data-export-mode="blank">
-          <span class="export-opt-icon">📄</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>标准印刷原卷版（Word .doc）</strong>
             <p>仿济南统考正规卷头与总分评分表、规范表格对齐选项、自动嵌入 2x 高清 PNG 配图与作文答题线，可直接 A4 打印考试。</p>
@@ -833,7 +834,7 @@
         </button>
 
         <button type="button" class="export-opt-card" data-export-mode="full">
-          <span class="export-opt-icon">📘</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>名师精析与讲义版（Word .doc）</strong>
             <p>包含全部原卷与高清配图，每题附【参考答案】【逐题精析】【核心考点】，每大题附专属名师讲义与高分范文。</p>
@@ -842,7 +843,7 @@
         </button>
 
         <button type="button" class="export-opt-card hidden" id="exportWrongBtn" data-export-mode="wrong">
-          <span class="export-opt-icon">🎯</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>本卷专属错题巩固版（Word .doc）</strong>
             <p>仅导出本次作答错误或未作答的题目，附你的作答对比、原卷高清插图、逐题精析与考点讲义。</p>
@@ -851,7 +852,7 @@
         </button>
 
         <button type="button" class="export-opt-card" data-export-mode="print">
-          <span class="export-opt-icon">🖨️</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>直接打印 / 另存为高清 PDF</strong>
             <p>自动隐藏页面按钮与导航栏，保留清晰矢量插图与当前展开的解析讲义，支持浏览器一键导出 PDF。</p>
@@ -1185,7 +1186,7 @@
   <script src="illustrations-phy9.js"></script>
   <script src="illustrations-zk-sit.js"></script>
   <script src="illustrations-hd-overrides.js?v=uhd7"></script>
-  <script src="exam-engine.js?v=uhd10"></script>
-  <script src="app.js?v=brand14"></script>
+  <script src="exam-engine.js?v=uhd11"></script>
+  <script src="app.js?v=brand15"></script>
 </body>
 </html>

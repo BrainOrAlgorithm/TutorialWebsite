@@ -125,6 +125,15 @@
     else localStorage.setItem(key, JSON.stringify(val));
   }
 
+  // 卡片展示用标题：去掉“（含官方参考答案与1:1超清配图）”等宣传后缀与冗余的“济南市”前缀，完整标题保留在 title 提示中
+  const DISTRICT_RE = "(?:历下|市中|槐荫|天桥|历城|长清|章丘|济阳|莱芜|钢城|高新|平阴|商河|南部山区)";
+  function cleanCardTitle(raw) {
+    let t = String(raw || "");
+    t = t.replace(/[（(][^（）()]*(?:含|配图|插图|答案|超清|全彩|精析|讲义|高清)[^（）()]*[）)]/g, "");
+    t = t.replace(new RegExp("济南市(?=" + DISTRICT_RE + ")", "g"), "");
+    return t.replace(/\s{2,}/g, " ").trim() || String(raw || "");
+  }
+
   function escapeHTML(str) {
     return String(str ?? "")
       .replace(/&/g, "&amp;")
@@ -392,8 +401,8 @@
         : Math.round((prog.answeredCount / prog.totalCount) * 100);
       const pillCls = prog.submitted ? "prog-done" : "prog-doing";
       const label = prog.submitted
-        ? `✅ 已批改 · 正确率 ${donePct}%（${prog.correctCount}/${prog.totalCount}）`
-        : `✏️ 进行中 · 已答 ${prog.answeredCount}/${prog.totalCount} 题`;
+        ? `已批改 · 正确率 ${donePct}%（${prog.correctCount}/${prog.totalCount}）`
+        : `进行中 · 已答 ${prog.answeredCount}/${prog.totalCount} 题`;
       progHTML = `
         <div class="paper-prog-block">
           <div class="paper-prog-row">
@@ -428,7 +437,7 @@
             </button>
           </div>
 
-          <h3 class="paper-card-title">${escapeHTML(p.title)}</h3>
+          <h3 class="paper-card-title" title="${escapeHTML(p.title)}">${escapeHTML(cleanCardTitle(p.title))}</h3>
 
           <div class="paper-provenance-row" aria-label="卷源出处">
             <span class="prov-chip prov-org">${escapeHTML(metaOrg)}</span>
@@ -447,7 +456,7 @@
               <span><strong>${counts.handoutCount}</strong> 份讲义</span>
               ${shortTime ? `<span class="metric-dot">·</span><span>${escapeHTML(shortTime)}</span>` : ""}
             </div>
-            ${counts.visualCount > 0 ? `<span class="tag tag-visual" title="含 ${counts.visualCount} 幅原卷超清配图"><i class="tag-spark" aria-hidden="true">✦</i>${counts.visualCount}图</span>` : ""}
+            ${counts.visualCount > 0 ? `<span class="tag tag-visual" title="含 ${counts.visualCount} 幅原卷超清配图"><i class="tag-spark" aria-hidden="true"></i>${counts.visualCount}图</span>` : ""}
           </div>
 
           ${progHTML}
@@ -890,20 +899,20 @@
             <div class="wb-content-right">
               <div class="wb-stem">${escapeHTML(cleanStem).replace(/\n/g, "<br>")}</div>
               <div class="wb-compare-row">
-                <span class="wb-wrong-ans">❌ 曾答：${escapeHTML(it.userWrongAnswer || "未作答")}</span>
-                <span class="wb-right-ans">✅ 正解：${escapeHTML(String(it.answer || "").split("|").join(" / "))}</span>
+                <span class="wb-wrong-ans">曾答：${escapeHTML(it.userWrongAnswer || "未作答")}</span>
+                <span class="wb-right-ans">正解：${escapeHTML(String(it.answer || "").split("|").join(" / "))}</span>
               </div>
-              ${it.analysis ? `<div class="wb-analysis"><strong>📖 精析：</strong>${escapeHTML(it.analysis)}</div>` : ""}
-              ${it.keyPoint ? `<div class="wb-keypoint"><strong>🎯 考点：</strong>${escapeHTML(it.keyPoint)}</div>` : ""}
+              ${it.analysis ? `<div class="wb-analysis"><strong>精析：</strong>${escapeHTML(it.analysis)}</div>` : ""}
+              ${it.keyPoint ? `<div class="wb-keypoint"><strong>考点：</strong>${escapeHTML(it.keyPoint)}</div>` : ""}
             </div>
           </div>
 
           <div class="wb-card-actions">
             <button type="button" class="btn btn-outline btn-xs" data-wb-goto="${escapeHTML(it.paperId)}::${escapeHTML(it.secId)}::${escapeHTML(it.qNum)}">
-              📝 回到原卷定位本题
+              回到原卷定位本题
             </button>
             <button type="button" class="btn btn-primary btn-xs" data-wb-mastered="${escapeHTML(it.id)}">
-              ✅ 已掌握，移出错题本
+              已掌握，移出错题本
             </button>
           </div>
         </article>
@@ -991,7 +1000,7 @@
         <div class="book-cover" data-color="${escapeHTML(tb.color || "blue")}">
           <div class="book-cover-top">
             <span class="book-edition">${escapeHTML(tb.edition)}</span>
-            <span class="book-audio-badge">🎧 在线听读</span>
+            <span class="book-audio-badge">在线听读</span>
           </div>
           <div class="book-cover-main">
             <div class="book-cover-grade">${escapeHTML(tb.grade)} · ${escapeHTML(tb.term)}</div>
@@ -1009,7 +1018,7 @@
             </button>
             <div class="book-action-group">
               <button class="btn btn-outline btn-xs" data-open-tb="${escapeHTML(tb.id)}">在线阅读</button>
-              <button class="btn btn-primary btn-xs" data-listen-tb="${escapeHTML(tb.id)}">🎧 听读</button>
+              <button class="btn btn-primary btn-xs" data-listen-tb="${escapeHTML(tb.id)}">听读</button>
             </div>
           </div>
         </div>
@@ -1282,7 +1291,7 @@
       const isLocked = idx > 0 && !state.user;
       const badge = idx === 0
         ? `<span class="chapter-free-tag">试读/听</span>`
-        : isLocked ? `<span class="chapter-lock-tag">🔒 需登录</span>` : `<span class="chapter-free-tag">已解锁</span>`;
+        : isLocked ? `<span class="chapter-lock-tag">需登录</span>` : `<span class="chapter-free-tag">已解锁</span>`;
       return `
         <button class="chapter-nav-item ${idx === state.activeChapterIdx ? "active" : ""}" data-ch-idx="${idx}">
           <div class="chapter-nav-top"><span>${escapeHTML(ch.unit)}</span>${badge}</div>
