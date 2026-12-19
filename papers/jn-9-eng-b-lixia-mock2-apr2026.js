@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历下区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 4 月济南市历下区九年级二模英语全卷 81 题：听力 1–20 题；阅读 A–D 篇（电子词典使用说明、河流与水井的寓言、“酷”的历史与含义、纳米比亚的新兴旅游）与七选五（青少年的完美主义）；补全对话（加入读书俱乐部）、完形填空（从律师到小说家）、阅读填空（使用 AI 的经验）；情境运用 5 图与书面表达《My Family Values》，均附官方答案与逐题精析。",
+  "summary": "2026年4月济南市历下区九年级二模英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（新电子词典使用说明）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage A**\n\nDear students,\nYour new English e-dictionary is a helpful tool for your English learning. Before using it, let's get to know its basic details clearly.\nThis e-dictionary comes in two classic colors: black and grey, which look simple and stylish. It has a long-lasting battery life—after a full charge (充电), it can work for up to 3 days, so you don't need to charge it often. Weighing only about 200 grams, it's lightweight and easy to carry in your schoolbag or pocket. The screen size is 4 inches, which is just right for reading words and example sentences.\nBy using it properly, you can not only improve your English but also make the service life of this e-dictionary longer.\n\n• Main Functions (功能): Translate words. / Pronounce words and sentences. / Provide English passages to read.\n• Carrying & Storage: Always put it in its protective cover when carrying it to avoid unexpected knocks. / Store it in a dry, clean and cool place. / Keep it away from direct sunlight or high temperature.\n• Charging Rules: Only use the required charging tools. / Pull it out in time after it's fully charged to avoid overcharging.\n• Warning (If it cannot work well): Don't take it apart by yourself. / Ask your parents or teachers for help. / Call the service hotline: 400-880-5678.",
@@ -1203,7 +1203,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（骄傲的河流与沉默的水井）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nOnce upon a time, a lively river ran through a small village, while a deep well (井) hid quietly in the yard of a kind farmer. The river was always proud of its endless water, laughing at the well for being small. \"Look at me,\" it shouted proudly, \"I carry big ships, water all the crops in the fields, and give life to every tree and flower along my banks. What could you possibly do with your little pool of water?\"\n\nThe well kept silent, just giving clean and fresh water to the farmer's family day after day. It never spoke, even when the river made fun of it. One hot summer, a serious <u>drought</u> hit the land. The sun burned brightly for weeks without a drop of rain. The river's water slowly dried up, leaving only dry mud and dead fish in its empty bed. But the well, protected by the thick earth around it, still held its valuable, cool water. Villagers came from far and wide to get water, and the farmer's small yard soon became busy with people getting water from the well.\n\nLowering its head, the river said to the well, \"I used to laugh at you, but now I realize that true value lies in doing one's best, not in showing off.\" From then on, whenever the rain came, the river would give some water to the well, and the two became good friends.",
@@ -1741,7 +1741,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（“酷”的历史与含义）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nMost of us have probably wanted to be cool at some point in our lives. And it's easy to see why—being part of the in-crowd does have its advantages. Studies have shown that cool people are more admired and are seen as being more friendly and attractive. But what exactly does it mean to be \"cool\"?\n\nThe idea of coolness goes back centuries, with similar ideas found in traditional cultures. In Europe, \"cool\" first appeared in the 16th-century Italian idea sprezzatura, which was an effortless, natural kind of cool, and it spread quickly. The Mona Lisa is a good example of this, with her graceful pose and mysterious smile. This form of coolness was all about being calm and perfecting the art of making difficult things look easy. So one way to be cool might be not trying too hard. Most people feel uncomfortable when someone tries too hard to impress others.\n\nWords for coolness go in and out of fashion, but \"cool\" has the most staying power. Using \"cool\" to mean \"fashionable\" started in African-American jazz culture in the 1930s and 1940s. Musicians with a relaxed, controlled style of play were described as \"cool\", and later in the 1950s and 1960s, groups like Beatniks and Hippies began using the word. Over time, businesses used \"cool\" to sell many products, from clothes and cars to phones and perfumes.\n\nBut what makes someone cool in 2026? A recent study involving nearly 6,000 people from different countries across the world looked at common qualities of someone they considered cool. The results show that cool people need to have six main qualities: being more powerful, enjoyable, brave, independent, open-minded, and outgoing. These qualities are similar across cultures, so researchers believe coolness has a universal social role. Cool people often break old rules, create new things, and influence others to accept new trends. Being seen as \"cool\" can also raise a person's social position because it shows creativity and the ability to drive cultural change.",
@@ -2453,7 +2453,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（纳米比亚：新兴旅游目的地）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nIn 2026, many well-known cities are dealing with over-tourism. They are talking about rules such as limiting or stopping tourist ships. But a new group of countries are ready to welcome more international visitors. Countries in Africa, South America, and Asia are taking different steps: they are developing airports, relaxing visa (签证) rules, and starting special activities to attract visitors.\n\nTourism is an important part of the global economy (经济). For example, in 2025, nearly $12 trillion of the global economy is from tourism, around 10% of the global GDP. Tourism also created one-in-three new jobs worldwide, according to the World Travel and Tourism Council. For this reason, the countries that are opening their doors to tourists can learn from those countries whose tourism grew too fast.\n\nOne such country is Namibia. It is one of the driest and least populated countries on Earth. It has long attracted travelers looking for unusual experiences. In recent years, it has spent more money on building tourist facilities (设施). Since 2019, over N$136 million has been spent on road improvement in national parks. The Namibia Tourism Board has also started a travel activity to attract visitors from Asia, the Middle East, and North America.\n\nNamibia is excellent for wildlife watching. Joanna Reeve from Intrepid Travel said it is less crowded than other safari parks, so tourists can often have private views. The country is also well-known for green tourism. More than 80 local reserves (保护区) cover 20% of its land, which is a successful model of community-based wildlife management. This attracts visitors who care about the environment.\n\nJarrod Kyte from Steppes Travel mentioned that there has been a growing rise in need for Namibia. The NamibRand Nature Reserve, a Dark Sky Reserve, offers clear views of the Milky Way (银河). Better local airlines make travel plans easier. Kyte advises first-time visitors to mix a Namibia trip with a nearby country visit. This will create a more exciting Southern Africa adventure.\n\nIn conclusion, as the tourism changes slowly, countries like Namibia are becoming as exciting new places, offering unique experiences while also focusing on environmentally friendly growth.",
@@ -3241,7 +3241,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（青少年的完美主义）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nFor many teenagers, it's hard to run away from the pressure to be perfect. They push themselves to get straight A's, star on the sports field, present a perfect social media look, and even be the \"best\" friend or family member. ____41____ What they don't always realize, however, is the bad effects this habit has on their mental health.\n\nPerfectionism is not the same as going for excellence. ____42____ Going for excellence means enjoying the process of growing and accepting small failures as part of learning. Perfectionism, on the other hand, is controlled by fear and self-doubt. It is an all-or-nothing mindset (心态) that tells them \"If I am not the best, I am a loser.\" ____43____ \n\nOne of the most harmful results of perfectionism is putting things off. The fear of not being perfect often stops teenagers from starting a task at all. They would rather avoid trying than face possible imperfection, creating a harmful cycle of avoidance. Thoughts like \"If I can't write the perfect paper, I won't even start\" become common, causing late work and increasing pressure.\n\n ____44____ It slowly breaks their ability to overcome difficulties. When every small mistake is seen as a shame, it is difficult to build healthy self-confidence. A low grade or simple bad words can make them doubt their own value for a long time.\n\nThe good news is that teenagers can get out of the perfectionism trouble. Start by treating mistakes as necessary learning steps. ____45____ Instead of being hard on yourself for not being good enough, praise yourself for trying your best. Over time, you will feel lighter and more confident.",
@@ -3983,7 +3983,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Kitty 想加入读书俱乐部）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nKitty: Hi, Nora!\nNora: Hi, Kitty, long time no see!\nKitty: ____46____ You're a member, right? How many books do the members have to read?\nNora: Every member must read one book every month. That's one of our rules.\nKitty: OK, I got it. ____47____ \nNora: Well, everyone has to take part in our discussions.\nKitty: Hmm... I'm not very good at speaking in front of people. That makes me nervous.\nNora: ____48____ You don't have to say too much in our discussions. Think of it as a relaxing chat between friends.\nKitty: That doesn't sound too bad. ____49____ \nNora: We all take turns choosing a book. The book can't be longer than 200 pages. So, will you join?\nKitty: I want to think about it more.\nNora: OK! ____50____ ",
@@ -4391,7 +4391,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（从律师到小说家的十八年）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nJust a few years out of law school, I made a life-changing decision: I wanted to write ____51____ . The only thing I had ever published before was a dry law-review article. I had made great efforts to write when I came home at night ____52____ a long day at work, but my body and mind were actually too tired. Finally, I made up my mind to ____53____ my job.\n\nI began my new writing journey on a February morning. I sat down at my kitchen table at 7:30 a.m., made a ____54____ and held myself to it strictly. Every day I would focus on writing until lunchtime. Then I would lie down on the floor for 20 minutes to ____55____ my tired mind and refresh my thoughts. After that short break, I would return to my ____56____ and write for a few more hours.\n\nIn my first year as a full-time writer, I ____57____ to sell two short stories. Then I spent years working on a novel, but I was ____58____ with it, so I ended up putting it away in a drawer. ____59____ , my second novel, Billy Lynn's Long Halftime Walk, was finally published and went on to receive the famous National Book Critics Circle Prize for fiction.\n\nMy success may sound like a typical overnight story, but in reality it was far from ____60____ . After I quit my job, for every story I published, I was ____61____ at least 30 times. The novel I hid in the drawer had ____62____ me four full years to complete. My real breakthrough came 18 years after I ____63____ sat down to write at the kitchen table.\n\nReal success never comes by ____64____ . Sometimes talents are not something you are born with, ____65____ the amazing thing that comes out after 20 years of silent effort and never giving up.",
@@ -5377,7 +5377,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（我使用 AI 的经验）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nThese years, I have gained a lot of experience using AI in my life and work. Now I would like 66.________ (share) some of my tips with you.\n\nFirst, when asking for help, I always ask for different choices. For example, if I need help with writing, I will tell AI to give me three or five different 67.________ (kind) of articles. This forces me to think again and make wiser choices. Second, I often provide AI 68.________ some examples. This way, the result is more like what I want.\n\nI also ask AI to help with job descriptions. Last year, when I was looking for a job, I asked AI to practice 69.________ interview with me. Many questions 70.________ (ask) by AI until a good self-introduction finished. Finally, I got the job. I have learned that the clearer questions I give AI, the 71.________ (good) performance it will show. That means role-playing can work well 72.________ I give AI tasks with more than one answer, such as giving advice or brainstorming.\n\nFinally, being polite to AI is a good habit I have kept. Saying \"please\" and \"thank you\" may not 73.________ (let) AI become more correct, but it makes me more comfortable when I am talking with it.\n\nAll in all, AI 74.________ (make) my life and work much simpler and more convenient so far. I have already depended 75.________ (heavy) on AI to plan my time, solve problems, and even ask about health problems when I am sick. I have truly benefited a lot from AI in my daily life and work.",

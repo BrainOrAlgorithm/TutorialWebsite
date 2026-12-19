@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026年6月济南稼轩学校八年级下册期末学业水平摸底调研（二）英语试题，共 86 题：听力 1–20 题（未附录音与答案）；阅读 A 篇校园布告栏、B 篇动物收容所志愿经历、C 篇过度捕捞让大型鱼类濒临消失、D 篇《黑神话：悟空》让古建筑焕发新生；七选五 86 版《西游记》；补全对话；完形填空 Cory 帮迷路男孩回家；阅读填空荒岛烟雾信号；汉译英 10 句；书面表达“实践 成长”演讲稿。",
+  "summary": "2026.06 济南稼轩八年级下册期末模拟二英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、汉译英、作文，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026.06 稼轩期末学业水平摸底调研（二）——英语（共11页完整试题）",
   "sections": [
     {
@@ -679,7 +679,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（校园布告栏四则通知）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_jx_fin2_2026_notice",
@@ -1241,7 +1241,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（在动物收容所做志愿者）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Two years ago, when I was making summer plans, at first I chose Plan A—working at an animal hospital or a place that trains animals to work with the disabled. But unluckily, people needed to be at least sixteen to do such work, and I wasn't old enough. So I chose Plan B—volunteering at an animal shelter in my city.\nWorking at an animal shelter wasn't what I expected. I couldn't wear my favorite T-shirt when training the dogs because the dogs liked giving me big kisses. I couldn't wear new shoes either when feeding the cats. When the cats disliked some food, they would spit (吐) it out and make my shoes dirty. However it was still an interesting experience. Although there were many hard jobs, I had great fun playing with the animals. I loved walking around and deciding which dog I should take to the training room.\nI spent all summer volunteering, and Plan B is probably the best decision I have ever made. Many people don't realize that they don't need to work at the shelter to give assistance. Shelters are often short of necessary things, so collecting money and helping out at the front desk can also be of great help!",
@@ -1715,7 +1715,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（过度捕捞让大型鱼类濒临消失）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "After a 10-year project to count tuna and other large fish in the world's oceans, scientists have made a very surprising discovery: these fish are almost gone. Because of too much fishing, almost 90 percent of the worldwide population of large fish—the ones we usually eat—has disappeared. If we don't act, these animals will totally disappear. That will influence every animal in the ocean.\nThe <u>demand</u> for fish is growing. Almost a billion people around the world get their protein (蛋白质) mostly from fish. Doctors praise seafood for being low in fat. But what seems like a healthy choice for humans is causing a disaster to our oceans. \"People are consuming (消费) too much,\" says Lance Morgan, a scientist at the Marine Conservation Biology Institute.\nA dish of tuna in restaurants costs more than just one animal's life. When fish like tuna disappear from the ecosystem (生态系统), the ocean's food chain (链) breaks down. Animals such as sharks, which normally eat tuna, may die because they find no food.\n\"The news may be scary, but taking action from now on can prevent harm that hasn't happened yet. World organizations are ordering countries to stop fishing too much. The Monterey Bay Aquarium gives seafood choices to anyone hoping to keep healthy without destroying the environment.\n\"If you <u>care about wildlife, first spend time and consider your own</u> values and beliefs,\" says Morgan. \"Then decide what you're going to eat.\"",
@@ -2328,7 +2328,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（《黑神话：悟空》让古建筑焕发新生）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Which book is your favorite one? Many people may choose Journey to the West. Now the book breathes new life into ancient buildings. China's video game Black Myth: Wukong uses 3D scanning technology to recreate Chinese wonderful old buildings. This method not only reduced costs but also provided players with a new look into the beauty of Chinese culture.\nLiu Xiaoyu, a player from Beijing, expressed admiration for the game's high quality and its lively description of ancient buildings. \"The historical buildings in the game are so well mixed with the storyline. I'm planning to visit the filming locations soon to experience the cultural heritage (遗产) first-hand,\" Liu said.\nChina is home to a large number of well-protected ancient buildings. Known as the \"treasure of ancient Chinese buildings,\" Shanxi has 531 nationally protected cultural heritage sites—near 10.5 percent of the country's total—the highest in China. Black Myth: Wukong covers 36 filming locations, with 27 of them located in Shanxi. One such location is the Xiaoxitian Temple where tourists go to the rather beautiful Daxiong Hall, a 100-square-meter building with an amazing 400-year-old sculptures (雕塑).\n\"The ancient buildings are there, and once you see them, you'll fall in love with them, and discover the beauty of Chinese culture,\" said Yang Qi, the game's art director. \"What we do is simply to make players embrace it through the game.\"\nBesides the buildings, the game also shows people the traditional Chinese clothing styles, Chinese landscape and Chinese paintings as well. Through Black Myth: Wukong, eastern beauty shines, offering players an opportunity (机会) to admire traditional culture and modern technology at the same time.",
@@ -2961,7 +2961,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读七选五（电视剧版《西游记》为何深入人心）",
+      "title": "III. 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "When it comes to Journey to the West, the words \"You are carrying the luggage, and I am leading the horse ...\" ring in the ears of many people. For many people, their understanding of Journey to the West began with the 1986 TV series (电视剧). Some have never read the original (原版的) book.\n____41____ Nearly 90 percent of Chinese people watched it at the time, and it has been rebroadcast (重播) over 3,000 times. CCTV said it was an amazing, one-of-a-kind work.\nIn fact, this TV version is quite different from the book. In the book, Sun Wukong has a wild side. ____42____ When he faces problems, he sometimes has the fears and anxieties of an ordinary person. This TV version also changed some of the book's key events.\nHowever, many people still love this series and believe that this version shows the \"true\" Journey to the West story. ____43____ This might be because the TV series successfully caught the most important part of the original work. It was able to show the key values like the seeking of truth, the importance of keeping going, and the success of good over bad. ____44____.\n\"____45____\" An internet user wrote on his social media. \"The characters are interesting and well-rounded (丰满的). Also, it shows the same spirit and ideas as the book — pointing out problems in real society and praising heroes with a spirit of rebellion (反叛). At the same time, it shows most of the original story.\"",
@@ -3554,7 +3554,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（Sandy 读不腻的狄更斯小说）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。根据对话内容，从每小题所给的四个选项中选出最佳选项。",
       "passage": "A: Hi, Sandy! You're always reading the novel.\nB: Yes, Nancy. I'll never be tired of it.\nA: ____46____\nB: Four times. Every time I read it, I can learn something new from it.\nA: Really? ____47____\nB: Charles Dickens.\nA: Wow, a great English writer.\nB: ____48____ He's my favorite writer.\nA: May I have a look at it?\nB: Sure, here you are!... What do you think of this novel?\nA: ____49____ I haven't seen such a novel for long. Where did you buy it?\nB: In Xinhua Bookstore.\nA: I don't know where it is. ____50____\nB: No, only 10 minutes' walk from here, next to Hongxing Cinema.\nA: Oh, I see. I'm going there to get one, too. Thank you!\nB: You're welcome.",
@@ -3976,7 +3976,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（离家出走的 Cory 帮迷路男孩回家）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Cory had an argument with his mother. He got really angry and left home in the morning. He spent almost the whole day on the street, feeling so ____51____.\nIt was getting dark. He was still walking down an empty street where there were no passers-by (过路人). People must have been at home now for ____52____ since it was freezing cold on such a winter evening. Cory was walking to a crossroad (十字路口) when suddenly he saw a little boy standing in the middle of the road alone ____53____ him.\nThe boy's situation ____54____ Cory. He hurried up to the boy, asking anxiously, \"____55____ did you come here? What's your name?\" The boy burst into tears and answered, \"I'm Simon. I was playing with my dog. The dog ran away, and I ran after him for long and then I lost my way\"\nCory took the little boy to different neighborhoods, trying to look for his home. He knocked on every door, but without ____56____. Tired and hungry, he realized Simon must have been very hungry. He ____57____ him some bread that he had bought. It began to snow ____58____ he took off his coat and put it around Simon. ____59____, there was still a shop with the door open. He borrowed a phone to call the police station. The policemen checked every ____60____ person's report at once for Simon's home. In the end, they successfully got in ____61____ with the little boy's parents.\nSeeing the reunion of Simon and his parents, Cory was deeply moved. He ____62____ his own parents, the warm home and his mother's delicious supper. He thought his parents must have been as worried as Simon's. And they must have been anxiously searching ____63____ for their son right now. The more he thought about it, the ____64____ he felt for what he had done to his mother. All his ____65____ died away and he rushed towards his home.",
@@ -5013,7 +5013,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填空（荒岛余生：坏事也能变成好运）",
+      "title": "VI. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "A man was washed up on a small island because of a shipwreck (沉船). Every day he checked to see if there was a passing-by ship. He hoped that someone could help him, ____66____ no one seemed to come. \"Although I ____67____ (lose) everything, I haven't lost my life yet. I still have hopes and chances\", he said to himself. So he tried to build a little house out of the wood. It could protect him from dangerous animals.\nOne day, he went out to look for food. ____68____ the time he came back, he found the little house on fire. The smoke was rising into the sky. Everything was lost at that moment. It was the worst thing he had ever met. He felt ____69____ (terrible) upset about losing all his things and cried sadly. However, early the next morning, when he ____70____ (build) his little house again, a ship arrived on the island. The sailors (水手) had come ____71____ (save) him. The man was deeply thankful for ____72____ (they) help and asked, \"How did you know I was here?\" \"We saw your smoke signal (信号),\" they ____73____ (reply). What a ____74____ (surprise) change life brings! Sometimes bad things can turn into good luck and make ____75____ difference. So never lose heart no matter what kind of problems you meet and wherever you are.",

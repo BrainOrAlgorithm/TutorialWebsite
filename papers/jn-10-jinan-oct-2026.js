@@ -26,7 +26,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-read-a",
-      "title": "第二部分 阅读 · A篇（校园四大热门社团）",
+      "title": "第二部分 阅读 · A篇",
       "subtitle": "共3小题，每小题2分，满分6分",
       "type": "mcq",
       "passageTitle": "A · 4 Most Popular Clubs in Our School",
@@ -516,7 +516,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-b",
-      "title": "第二部分 阅读 · B篇（回望高中成长与舞台记忆）",
+      "title": "第二部分 阅读 · B篇",
       "subtitle": "共4小题，每小题2分，满分8分",
       "type": "mcq",
       "passageTitle": "B · Memories of Greenville Senior High Academy",
@@ -1061,7 +1061,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-c",
-      "title": "第二部分 阅读 · C篇（前沿科技：可生物降解纤维素机器人）",
+      "title": "第二部分 阅读 · C篇",
       "subtitle": "共4小题，每小题2分，满分8分",
       "type": "mcq",
       "passageTitle": "C · Biodegradable Cellulose Robots",
@@ -1714,7 +1714,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-d",
-      "title": "第二部分 阅读 · D篇（社交媒体与日常饮食）",
+      "title": "第二部分 阅读 · D篇",
       "subtitle": "共4小题，每小题2分，满分8分",
       "type": "mcq",
       "passage": [
@@ -2298,7 +2298,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-7c5",
-      "title": "第二部分 第二节 · 阅读七选五（平稳度过“初升高”过渡期）",
+      "title": "第二部分 第二节 · 阅读七选五",
       "subtitle": "共5小题，每小题2分，满分10分（选项中有两项为多余选项）",
       "type": "seven_five",
       "passageTitle": "Making a Smooth Transition to High School",
@@ -2900,7 +2900,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-cloze",
-      "title": "第三部分 语言运用 · 完形填空（妈妈的餐巾纸便条）",
+      "title": "第三部分 语言运用 · 完形填空",
       "subtitle": "共15小题，每小题1分，满分15分",
       "type": "mcq",
       "passageTitle": "Cloze · Mom's Napkin Notes",
@@ -4114,5 +4114,5 @@ window.JINAN_PAPERS.push({
       ]
     }
   ],
-  "summary": "2026 年 10 月济南市高一年级开学学情检测英语笔试部分（满分 80 分）：阅读理解 A–D 四篇共 15 题、七选五 5 题、完形填空 15 题，以及给英国朋友 Ryan 写邮件介绍最喜欢的课间运动的应用文写作（25 分）。"
+  "summary": "2026年10月济南市高一年级开学统考英语真题：阅读理解 4 篇、阅读七选五、完形填空、应用文，共 35 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"
 });

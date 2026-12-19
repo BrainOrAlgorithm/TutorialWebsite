@@ -48,6 +48,7 @@
     transMode: {},
     openEssaySections: new Set(),
     collapsedHandouts: new Set(),
+    peekedHandouts: new Set(),
     speakingKey: null,
     speechRate: 0.95,
     elapsedSec: 0,
@@ -1686,11 +1687,21 @@
   }
 
   // ==================== 渲染大题专属名师讲义 ====================
+  function isHandoutRevealed(sec) {
+    return sec.type === "writing" || engineState.showAllHandouts || isSectionGraded(sec.id);
+  }
+
   function renderSectionHandoutHTML(sec, secIdx) {
     if (!sec.handout) return "";
     const h = sec.handout;
     const unlocked = isSectionUnlocked(secIdx);
-    const isCollapsed = engineState.collapsedHandouts.has(sec.id);
+    // 讲义含解题提示：作答中的大题默认收起，核对本大题 / 交卷 / 打开全卷解析后自动展开（写作讲义始终展开）。
+    // peekedHandouts：判分前手动展开的大题；collapsedHandouts：判分后手动收起的大题。
+    const handoutRevealed = isHandoutRevealed(sec);
+    const isCollapsed = handoutRevealed ? engineState.collapsedHandouts.has(sec.id) : !engineState.peekedHandouts.has(sec.id);
+    const earlyHint = isCollapsed && !handoutRevealed;
+    // 讲义标题常点出文章主旨，收起状态下只显示通用标题
+    const handoutTitle = earlyHint ? "本大题名师讲义" : (h.title || "本大题名师讲义");
 
     let bodyHTML = "";
     if (!isCollapsed) {
@@ -1740,10 +1751,10 @@
         <div class="handout-header" data-toggle-handout="${escapeHTML(sec.id)}">
           <div class="handout-header-left">
             <span class="handout-badge">专属名师讲义</span>
-            <h4 class="handout-title">${escapeHTML(h.title)}</h4>
+            <h4 class="handout-title">${escapeHTML(handoutTitle)}</h4>
           </div>
           <button type="button" class="handout-collapse-btn">
-            ${isCollapsed ? "展开讲义 ▾" : "收起讲义 ▴"}
+            ${earlyHint ? "含解题提示 · 核对后自动展开 ▾" : (isCollapsed ? "展开讲义 ▾" : "收起讲义 ▴")}
           </button>
         </div>
         ${bodyHTML}
@@ -2629,8 +2640,10 @@
       const handoutHeader = e.target.closest("[data-toggle-handout]");
       if (handoutHeader) {
         const secId = handoutHeader.dataset.toggleHandout;
-        if (engineState.collapsedHandouts.has(secId)) engineState.collapsedHandouts.delete(secId);
-        else engineState.collapsedHandouts.add(secId);
+        const hSec = ((engineState.paper && engineState.paper.sections) || []).find((x) => x && x.id === secId);
+        const hSet = hSec && !isHandoutRevealed(hSec) ? engineState.peekedHandouts : engineState.collapsedHandouts;
+        if (hSet.has(secId)) hSet.delete(secId);
+        else hSet.add(secId);
         renderExamWorkspace();
         return;
       }
@@ -2793,6 +2806,7 @@
     engineState.transMode = {};
     engineState.openEssaySections = new Set();
     engineState.collapsedHandouts = new Set();
+    engineState.peekedHandouts = new Set();
     engineState.mobileSheetOpen = false;
 
     document.body.classList.add("exam-mode-active");

@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 5 月济南市天桥区九年级二模英语：听力 20 题；阅读 A–D 四篇（春季运动会海报、自学英语 40 余年的烟台老人、京剧脸谱的颜色、发光植物研究）与七选五（色彩漫步）；补全对话（古代牙刷）、完形填空（智者与骆驼）、阅读填空（年轻人精明消费）；情境运用 5 题与作文“Make It a Good Day”。",
+  "summary": "2026年5月济南市天桥区九年级二模英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -674,7 +674,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（春季运动会通知海报）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "tq_g9_m2_2026_sports_poster",
@@ -1253,7 +1253,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（自学英语 40 余年的“Jiang 爷爷”）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nJiang Yongqi is a folk artist from Yantai, Shandong. He is widely known as \"Grandpa Jiang\". He has taught himself English for over 40 years and can communicate with foreigners naturally. His life story fully shows the spirit of \"never too old to learn\".\n\nBorn in 1958, Jiang only finished primary school and later worked as a carpenter (木匠). In 1978, he decided to learn English by himself. At that time, he couldn't afford textbooks, so he studied by listening to English on an old radio. He made a strict plan, which pushed him to learn 10 new words every day. He wrote words on a small blackboard opposite his bed. He reviewed them whenever he passed by. Through years of hard work, he mastered over 6,000 English words.\n\nIn the 1980s, Jiang got a chance to work as a translator for foreign guests. This made him decide to become a tour guide. He got tour guide knowledge on his own and soon became excellent.\n\nDue to health problems, Jiang retired (退休). But he didn't stop learning. He set up a stall (货摊) at Yantai Mountain, making beautiful artworks by hand. He still keeps learning English and often communicates with foreign visitors. Since 2018, he has been sharing his daily life on short video platforms (平台) to introduce Yantai. By now, he has got more than one million fans. \"I take such a strong responsibility to let more and more foreign visitors learn about my beautiful country,\" Jiang said.",
@@ -1916,7 +1916,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（京剧脸谱的颜色含义）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "tq_g9_m2_2026_opera_masks",
@@ -2507,7 +2507,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（让植物发光的研究）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nThere are a number of animals that glow (发光) in some way—including several kinds of insects and fish. Some kinds of mushrooms glow, too. But plants don't glow. Now, scientists are working to change that and trying to make plants glow.\n\nWhen a living thing gives off a glow, it's called bioluminescence (生物发光). Fireflies are a well-known example of bioluminescence. Though less well-known, many mushrooms are also bioluminescent.\n\nFireflies and other bioluminescent creatures light up thanks to chemicals inside their bodies. These chemicals are known as luciferins (荧光素). Plants don't naturally have luciferins, so there are no naturally bioluminescent plants. But that hasn't stopped scientists from trying to create <u>them</u>.\n\nIn the past, scientists have created glowing plants by adding DNA from the glowing bacteria (细菌). But the glowing effect was weak, probably because of the huge differences between simple bacteria and plants. Scientists have also created glowing plants by adding luciferins to plants. But it only works as long as the chemicals last. In 2017, a team at MIT was able to cause plants to glow for about four hours.\n\nNow, researchers have come up with a new method of creating glowing plants which lasts as long as the plant is alive. Though mushrooms and plants grow very differently, the scientists focused on an acid (酸) that is found in both of them. By adding certain parts of the DNA from glowing mushrooms to tobacco plants, the scientists were able to create plants that could make their own luciferins using this acid.\n\nThe glowing came from all parts of the plant. The scientists report that the greenish light was about 10 times brighter than in earlier glowing plants. The glow was strong enough to be easily recorded with a common camera, but it didn't influence the health of the plants.",
@@ -3211,7 +3211,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（色彩漫步 Color Walk）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nDo you remember playing the \"I Spy\" game on long car rides as a kid? A color walk is very similar. You pick a color and then look for things in that color while you walk. This popular activity is a kind of walking meditation (冥想). ____41____ \n\nThere are many benefits of walking meditation. Many adults do not get enough exercise. ____42____ Walking can lower blood pressure, reduce the risk of heart disease, and help you sleep better. It can also make you feel less tired and get sick less often. A 2018 study found that a 10-minute brisk (轻快的), meditative walk can reduce stress and improve mood. Another study in 2022 showed that walking in nature helps with anxiety and depression.\n\n ____43____ They may feel bored or restless. A walking meditation is easier because you move your body and focus on a simple task. A color walk keeps you in the present moment. This is especially helpful for people who often feel worried or keep thinking about problems. Looking for colors around you stops you from thinking about stress.\n\nSo how can we take a color walk? First, go outside without music or podcasts. ____44____ Second, pick one color, such as red, blue, yellow, or green. Then look for different shades (色调) of that color. For example, if you choose green, you might see grass, tree leaves, a green car, or someone's green backpack. Enjoy finding each thing. You can change colors every 10 minutes or walk with a friend. ____45____ The most important thing is to get outside, exercise, and practice mindfulness.",
@@ -3891,7 +3891,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（博物馆里的古代牙刷）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nDavid: Excuse me!\nGuide: Yes. ____46____ \nDavid: I have a question. Look, what are these?\nGuide: Oh, they are ancient Chinese toothbrushes.\nDavid: Wow! ____47____ \nGuide: The oldest one is from the Tang Dynasty of China.\nDavid: Were they already widely used at that time?\nGuide: ____48____ They didn't get popular until the Song Dynasty.\nDavid: And what were the old toothbrushes made of?\nGuide: The handles (牙刷柄) were made of bone or bamboo.\nDavid: Fantastic! ____49____ \nGuide: Yes. They reached Europe through the Maritime Silk Road in the 15th century.\nDavid: What an amazing invention! Thank you so much.\nGuide: ____50____ ",
@@ -4346,7 +4346,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（智者与 100 头骆驼）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nNear a desert village lived James, a wealthy yet unhappy young businessman. Though ____51____ , he was often troubled by endless challenges.\nOne day, a wise old man arrived with 100 camels, known for solving ____52____ trouble. James poured out his worries and begged for a way to make them ____53____ . The old man promised an answer the next day, ____54____ first asked James to watch over the camels for the night and make sure all of them sat down to rest before he slept.\nThe next morning, the old man asked James ____55____ his night went. James said sadly, \"I didn't sleep at all. No matter how hard I tried, I ____56____ get all the camels to sit together. Even if I managed to get some camels to sit on one side, a few others would ____57____ on the other side.\"\n\"That's ____58____ . As you may have noticed last night, some camels sat down on their own, while others required some ____59____ , and yet many camels did not sit even after great effort. However, ____60____ you had come back later, you would have seen that some of the camels, even though they didn't sit at first, finally sat down on their own,\" the old man said.\nJames ____61____ .\nThe old man continued, \"Problems are just like ____62____ —some problems get solved by themselves, some get solved when you put in some effort, and some do not get solved even after you have tried your best. ____63____ such problems to time. At the right time, these problems will come to an end ____64____ .\"\nJames felt a sense of understanding. It completely changed the way he faced life's ____65____ .",
@@ -5322,7 +5322,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（年轻人的“精明消费”）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nLi Weiqi, a 24-year-old man working in Shenzhen, is smart with his money. When he ____66____ (eat) out after work, he seldom pays full price. He always uses apps to get discounts (折扣). Last week, he needed ____67____ e-bike to go to work, but new ones cost too much. He ____68____ (end) up buying a nice used e-bike on Xianyu—it only cost a quarter of the new one's price.\nLi is not alone. More and more young people like him are choosing to be smart spenders and this trend (趋势) ____69____ (grow) stronger now.\nBuying second-hand things is ____70____ (they) first money-saving secret. On platforms, they can find almost anything in good condition at much ____71____ (low) prices. This not only saves money, but it's also good ____72____ the environment. Their second secret is looking for discounts. They are good at using apps ____73____ (find) discounts on food, clothes, daily services and more. They often scan QR codes for cash rewards or wait for big sales on different platforms.\nWhy do they do this? They want to use the saved money to do more important things, for example, learning new ____74____ (skill), traveling, or even saving for their future. For these young people, being ____75____ (care) with money isn't being mean. It's about making smart choices to live a better life.",

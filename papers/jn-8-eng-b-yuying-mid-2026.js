@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "育英教育集团 2024 级八年级下学期期中英语试题（2026 年 4 月），满分 150 分：听力 20 题；阅读理解 4 篇（线上问诊流程图、网友的空闲时光、如何处理冲突、海滩沙与沙漠沙）和七选五；补全对话、完形填空、单句语法填空、阅读填空（中小学春假）；情境运用 5 题和书信作文。",
+  "summary": "2026年4月济南市育英教育集团八年级下册期中英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、语法填空、阅读填空、情境运用、作文，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 A篇（线上问诊流程图）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "yy_g8b_mid_2026_consultation_flow",
@@ -1123,7 +1123,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（五位网友的空闲时光）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "yy_g8b_mid_2026_forum",
@@ -1804,7 +1804,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（如何正确处理冲突）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nConflict (冲突) is a part of life, especially with friends and family during our teenage years. It can make us feel uncomfortable, lonely, or even unloved. If we don't deal with conflict well, it can hurt our relationship. However, if we work together to solve the problem in a healthy way, it can make our relationship stronger. Here are some useful ways.\n\nWhen conflict comes, it's best to talk about it openly. Or things will only get worse, especially if both sides feel angry but don't say anything. ___▲___ Instead, find a good time to talk calmly with the other person. This helps start a conversation rather than an argument.\n\nWhen you're describing how you feel or saying what you'd like to happen, you want the other person to listen to you. In the same way, when the other person is talking, it's important not to <u>interrupt</u> but to pay attention to the other person, or you'll never understand his or her thoughts. You should also notice the other person's feelings, even if you feel very differently.\n\nDealing with conflict isn't about one person winning and the other losing. It's about finding a solution that's acceptable to both sides. If you both stick to getting your own way completely, either the conflict will continue or you'll end up falling out. Instead, work together to find a middle ground. This way will help you solve problems positively.",
@@ -2353,7 +2353,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（海滩沙与沙漠沙）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "yy_g8b_mid_2026_cactus",
@@ -2961,7 +2961,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（朋友向你求助时怎么办）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从短文后的七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**What to Do When a Friend Asks for Advice**\n\n\"What do you think I should do?\" your friend asks, sitting beside you and waiting for an answer. This is not an easy situation. If you say something your friend disagrees with or something unhelpful, you might feel that you have let her down.\n\nIt's natural to want to give a solution when someone comes to you with a problem. It's also easy to just say, \"Everything will be OK.\" ____41____ But we often say that just because we feel we need to say something. We are happy that our friend came to us for help, even if we don't really think we can help. ____42____ The answer is yes, but we should do it in the right way.\n\nIn fact, friends often just want someone to listen. Try to find out whether they are really asking for advice, or just want to talk about what is on their mind. ____43____ After listening, you can ask, \"Would you like me to give you some advice?\"\n\nIt is also important to be honest. If you can't think of a way to solve your friend's problem, just say so. Your friend will not be upset. You can still listen carefully and try to put yourself in her shoes. ____44____ You can ask yourself \"What would I do if I were in that situation?\" Later you can go back to your friend with some helpful ideas.\n\n ____45____ It is hard to listen to your friend repeat the same thing, but you cannot help. However, your friend will be thankful if you just let her \"talk it out\". Just being there for her may be all you need to do.",
@@ -3461,7 +3461,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（台风来袭）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。根据对话内容，从每题 A、B、C、D 四个选项中选出最佳选项。",
       "passage": "**补全对话**\n\nA: Hey, Mat. You look worried. What's the matter?\nB: I just read the article about the typhoon in the magazine.\nA: Really? 46. ______\nB: It landed at 9 o'clock on July 23rd.\nA: 47. ______\nB: Not very serious for most people. Many people were well-prepared. But one family got hurt badly.\nA: 48. ______ What was the family doing during the typhoon?\nB: They were driving home from their relatives' house.\nA: Oh, no! It's too dangerous to travel during a typhoon.\nB: 49. ______ And the typhoon was worse than they expected.\nA: That's really bad. We need to prepare something before the typhoon comes.\nB: 50. ______ We could cover our windows and move our things off the floor.\nA: That's good! And it's better to stay inside during the typhoon.",
@@ -3893,7 +3893,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（12 岁的 Maya 用海姆立克急救法救同学）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。从每题 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
       "passage": "**完形填空**\n\nMaya Miller is a 12-year-old girl from New York. That day, during lunch in the school dining hall, she noticed ____51____ unexpected happening. Her friend Nancy held a hand to her own throat without a word. Her face quickly turned red, then blue. Though Nancy was unable to ____52____ , Maya knew she was having trouble breathing.\n\nRight away, Maya jumped from her seat and stood behind Nancy. She pushed Nancy a bit forward, put her arms ____53____ Nancy's waist (腰部), and then ____54____ as hard as she could.\n\nIt wasn't long before a piece of hot dog came out of Nancy's throat. Thanks to her ____55____ action, Nancy was free to breathe again.\n\n\"I didn't really think about it — I just did it,\" said Maya. \"I wasn't ____56____ at all, and I knew that I had to do something fast, so I did.\" And she did it just right.\n\nMost ____57____ , Maya had just learned the Heimlich Maneuver (海姆立克急救法) for less than 24 hours! She ____58____ took part in a \"Kids at Home\" safety class. At the class, she and other children learned basic first aid and practiced ____59____ to help each other. Maya was a really fast learner! She used what she'd learnt and stopped her friend's ____60____ in real life.\n\nA few days later, Maya was given an award ____61____ the head teacher Ms. Clark. \"We take pride in Maya for her action in such a difficult situation. And she ____62____ the problem very well.\" Maya also gave students some advice: try to stay calm when accidents happen and learn first aid so that we can think of ____63____ quickly.\n\nMaya was also excited to get a personal tour of a hospital ____64____ she dreamed of becoming a doctor. \"I am ____65____ to help more people,\" she said. \"That would be cool to work in a hospital.\"",
@@ -4889,7 +4889,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 语法填空（用所给词的正确形式完成句子）",
+      "title": "第三部分 语言运用 · 第三节 语法填空",
       "type": "fill",
       "subtitle": "共7小题，每小题1分，满分7分。阅读下面句子，用括号内所给单词的正确形式完成句子。",
       "questions": [
@@ -5062,7 +5062,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第三部分 语言运用 · 第四节 阅读填空（中小学春假）",
+      "title": "第三部分 语言运用 · 第四节 阅读填空",
       "type": "fill",
       "subtitle": "共8小题，每小题1分，满分8分。阅读短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nHangzhou first introduced the spring break for primary and middle school students in 2004, and it has developed into a national plan this year. Instead of being a local test, it is now a 73. ________ (wide) popular plan in many places.\n\nSpring break dates are different across the country, usually lasting two or three days. In many places, it is connected with the Qingming Festival holiday to give students a 74. ________ (long) rest than usual. Educators advise that it's important for schools 75. ________ (not give) homework during the break, allowing teenagers to get close to nature freely. They believe that staying away from heavy homework is good for 76. ________ (student) physical and mental health.\n\nTo inspire students to step outside, many places also provide special things, 77. ________ (include) free tickets and public transport. Visitors can also enjoy different 78. ________ (wonder) spring-time activities. For example, they can 79. ________ (experience) digging bamboo shoots in a Sichuan forest or hiking among green tea plants at Mengding Mountain.\n\nWhile reducing stress, the holiday holds deep educational meanings. After all, students will never know how wonderful the world is 80. ________ they experience it themselves.",

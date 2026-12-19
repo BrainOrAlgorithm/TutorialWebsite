@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "完整收录 2026 年 5 月济南市槐荫区九年级英语二模全卷 81 题：听力 1–20 题（附官方答案与听前预测技巧）；阅读 A 篇大兴社区慈善集市、B 篇一次赊账经历中“好名声的力量”、C 篇非遗英歌舞、D 篇蓝莓为什么看起来是蓝色的；七选五“好奇心与不满足感成就伟大”；补全对话“我心中的英雄”；完形填空两名法国青年徒步来中国；阅读填空 AI 助力甲骨文研究；情景运用 5 幅原卷插图；书面表达《Home, Sweet Home》。每题配逐步推理的精析与考点讲义，每个大题配名师讲义与逐句对照翻译。",
+  "summary": "2026.05 济南市槐荫区九年级英语二模真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026 年学业水平阶段性调研测试 九年级英语（2026.05 · 槐荫区，含官方参考答案与评分标准）",
   "sections": [
     {
@@ -674,7 +674,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 A篇（大兴社区慈善集市）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Join Our Community Fair!**\nThis weekend, Daxing Community will hold a special charity (慈善) fair. It is a warm public activity to help people in need. Welcome to join us!\n**Date:** Saturday, May 3rd  **Time:** 10:00 AM-3:00 PM  **Location:** Central Community Park\n**Activities & Fun Things:** Free Health Check-ups; Book Donation Drive; Eco-Friendly Workshop; Food Drive (pet food); Kids' Fun Area; Live Music & Performances.\n**Volunteer Sign-Up:** Volunteers are needed to do preparation work, help at the fair, and keep the place clean and tidy. Sign up at the community center or in our WeChat group.\n**Parking:** Public parking lot next to Central Community Park. Call 555-1234.",
@@ -1106,7 +1106,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 B篇（一次赊账经历：好名声的力量）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "One summer day when I was in high school, my father gave me a task to buy some tools for our farm. I loved nothing better than driving our family's truck to do something, but this time I was not so happy, because my father had told me I would have to ask for credit (赊账) at the store.\nSixteen is such a proud age. Young men at that age want respect but not pity. I had seen many times that my friends were refused when they asked for credit, and I could feel their disappointment and shame. We lived in a poor village, where money was seriously needed. So I knew clearly how difficult it might be to make the store owner believe me and get the credit.\nThe hot sun beat down heavily, making me feel uneasy. At the Davy Brothers store, Buck Davy was talking to a farmer. After I finished choosing the things I wanted, I slowly walked over to him. \"I need to put these on credit.\" I said to him, shyly and carefully. The farmer gave me a kind look, but Buck's face didn't change in the slightest. \"No problem,\" he said in a relaxed voice. \"I know your daddy will pay for them in time.\" Then he turned to the farmer, \"This boy is James Williams' son.\"\nThe farmer nodded to me in a friendly way. I was so proud of my father. \"James Williams' son\"—these three words opened the door to these adults' respect and trust. At that moment, I fully understood how valuable my father's good name was. Since then, I have also tried my best to pay attention to my own actions and behaviors.",
@@ -1704,7 +1704,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 C篇（英歌舞：“英雄之舞”）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "The Yingge dance, also named \"Dance of the Heroes\", has a history dating back to the Ming Dynasty. It is a folk art form that mixes opera, dance and martial arts (武术). It is quite popular in Guangdong Province in South China and Puning is home to over 100 Yingge teams. In 2006, Puning Yingge dance was listed as part of China's national intangible cultural heritage.\nThe Yingge dance usually gets inspiration from The Water Margin (水浒传), one of China's Four Great Classical Novels. During main festivals, the sound of Yingge drums fills cities and villages. The dancers wear colorful traditional costumes, put on beautiful facial makeup (化妆) and dance joyfully. When watching the dance, people can feel a strong sense of courage and power, along with an energetic and lively feeling.\nTypically, the lead dancer acts like a snake, which is a symbol of flexibility (灵活性) and wisdom, giving the dance deep cultural meaning. Holding a cloth snake, the lead dancer copies the snake's movements. When he makes his way through the dance team, he also guides the team's direction. His fine steps and skillful movements make him the center of the performance.\nDuring performances, dancers hold the Yingge sticks at their mid-points, shaking them and forming the shape of number 8. At the same time, their fingers create continuous movements. Moreover, each dancer jumps sideways and hits the sticks to the drum beats as if they are riding a horse. Their heads and bodies move naturally to the beat too.\nTraditionally, only adult men could join the Yingge teams. Today, however, the dance has opened its doors to both men and women. Modern dance has also been introduced, yet the heart of the tradition remains untouched. It is this mix that keeps the heroic spirit of Yingge alive, making it a true \"Dance of the Heroes\".",
@@ -2408,7 +2408,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 D篇（蓝莓真的是蓝色的吗）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng9b_hy_mock2_2026_blueberries",
@@ -3126,7 +3126,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（好奇心与不满足感成就伟大）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Have you ever thought about what really makes people achieve great things? Take Newton as an example. He didn't just care about the apple falling, he kept asking why it fell straight down. ____41____\nAfter watching how people act in different areas for many years, I have realized something very important. Two qualities, curiosity (好奇心) and dissatisfaction, set great achievers apart from those who have no special performance. ____42____ you need both to be great.\nLuckily, we don't need to learn these qualities. We are born with them, and we just need to bring them back. A great man from ancient China once said, \"The great man is he who does not lose his child's heart.\" ____43____ We stop asking questions. We stop going against the usual ways. We just follow what others do. So we must push ourselves to wake them up and keep them active.\nThen, how can you start? ____44____ A friend of mine couldn't cook well. She was curious about how to improve, so she started with simple dishes. Now she cooks for her family with joy.\nAnother way to start is to answer the excuses you make for yourself. Do you think you have no special ability or time? Many people without special abilities or with little time still manage to get things done. Harriet Stowe, a mother of six, wrote parts of Uncle Tom's Cabin while she was cooking. ____45____ Remember that Thomas Costain published his first novel at 57, and Grandma Moses showed her first pictures at 78.",
@@ -3753,7 +3753,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（我心中的英雄）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Thomas: Hi, Lin Hua, who is your hero?\nLin Hua: Have a guess. He is Chinese and he made important contributions (贡献) to our country.\nThomas: ____46____\nLin Hua: He was a scientist. He worked hard to make our country stronger and safer. I'm interested in physics and I want to be a man like him.\nThomas: ____47____ Could it be Deng Jiaxian?\nLin Hua: Yes, you're right. ____48____ How about you?\nThomas: Norman Bethune is my hero. He was a famous doctor.\nLin Hua: ____49____\nThomas: He was from Canada. And he helped the Chinese people during the War of Resistance Against Japanese Aggression (抗日战争).\nLin Hua: He is really great. We've learned a lot from the famous people.\nThomas: ____50____",
@@ -4108,7 +4108,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（两名法国青年徒步来中国）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Have you ever dreamed of visiting another country without taking a plane? Two young French men, Loic Voisot and Benjamin Humblot, made this wonderful dream come true. They traveled all the way from Europe to China ____51____, and their amazing journey surprised people everywhere.\nThe two brave friends began their special trip in September 2024. They ____52____ from Annecy, a beautiful French city famous for its clean lakes. After more than a year of walking along the Silk Road, they crossed 16 different ____53____. They covered more than 12,850 kilometers and spent 518 days on the way. ____54____, they arrived in Shanghai, China in February 2026. On average, they walked about 25 kilometers every ____55____. They often felt tired and had sore legs, but they never ____56____. They even wore out 7 pairs of shoes during the trip.\nThe journey was full of warm and interesting moments. When they got to Lanzhou, China, they learned to ____57____ local beef noodles and thought it was hard but very interesting. In many small towns, local people offered them warm drinks and best ____58____. When they reached Shanghai, over 100 people from different countries joined them for the final walk to the Bund (外滩) to ____59____ their success.\nAlong the way, they faced many ____60____. The roads were long and the weather was sometimes terrible, ____61____ they kept moving forward. They took photos, recorded videos, and ____62____ their stories online to share their journey with the world. Many people were ____63____ by their courage and sent them messages of support.\nThe two young men avoided taking planes because they wanted to ____64____ the environment. They also believed walking was a slower but ____65____ way to travel. Their story tells us that nothing is impossible if we have courage and keep trying.",
@@ -5121,7 +5121,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（AI 助力甲骨文研究）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "visualId": "eng9b_hy_mock2_2026_oracle_bone",

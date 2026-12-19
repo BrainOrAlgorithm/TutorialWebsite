@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "完整收录 2026 年 1 月济南市槐荫区九年级上学期期末英语试题全卷 81 题：听力 1–20 题（附官方答案与听前预测技巧）；阅读 A 篇 DIY 活动海报（焦糖布丁与中国风筝）、B 篇导盲犬训练师刘长泰、C 篇从自然现象预测天气、D 篇珊瑚对抗变暖的海水；七选五“团队中的不同角色”；补全对话学校慈善义卖；完形填空社区旧栅栏变身彩绘墙；阅读填空“薛谭学讴”；情境运用 5 幅原卷插图；作文 Actions for Our Green School。每题配逐步推理的精析、考点讲义与高频词块，每篇语篇配逐句对照翻译。",
+  "summary": "2026年1月济南市槐荫区九年级上册期末英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -676,7 +676,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（Enjoy DIY Time：焦糖布丁与中国风筝）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "hy_g9a_fin_2026_diy",
@@ -1243,7 +1243,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（导盲犬训练师刘长泰）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "hy_g9a_fin_2026_guidedog",
@@ -1853,7 +1853,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（从自然现象预测天气）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nAn old saying used for forecasting (预测) the weather says, \"Red sky at night, good news for sailors (水手). Red sky in the morning, sailors take warning.\" What makes it interesting is that this saying, based on long experience, actually holds some scientific truth. When the sky turns red at sunset, it often means that clear weather is coming from the west. However, a red sky at sunrise, which usually follows a clear night, may suggest that storms are moving in.\n\nWeather forecasting, which has been an important human practice for thousands of years, dates back to the 5th century BC when the Greeks used natural signs to guide sailors. Today, however, <u>meteorologists</u> depend on scientific tools to study global weather conditions and make predictions much earlier. These forecasts, important for everyone from pilots to farmers, help people make smart choices, and now most of us can get them simply by checking a phone or watching TV.\n\nIf you are interested in reading weather signs from nature, here are some useful tips. One basic rule to remember is that weather systems generally move from west to east. Another is that low air pressure usually brings rain or snow. Therefore, by paying attention to certain signs, one can make simple predictions. For example, if a rainbow appears in the west at sunrise, sunny weather is likely to follow. Also, because smells travel more easily in wet air, flowers often have a stronger scent (香味) before rain. Animals offer clues too. For example, ants moving to higher ground or birds flying low can both signal a drop in air pressure. This drop can influence birds' hearing, which may explain why they fly low. So, the next time you admire a red sky at night, you can be fairly confident that the next day will be fine for being outdoors.",
@@ -2529,7 +2529,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（珊瑚对抗变暖的海水）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "hy_g9a_fin_2026_coral",
@@ -3144,7 +3144,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（团队中的不同角色）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**More Than a Leader: The Power of Team Roles**\n\nWhen a team wins, we often think of one person—the leader. It's true that a good leader is important. ____41____ A team is like a complex (复杂的) machine; it needs many different parts, each with a special job, to work together perfectly. Understanding this can make your group projects much more successful and enjoyable.\n\n ____42____ This person is like the planner. They help set clear goals, make a schedule, and make sure everyone knows what to do next. Without this role, the team might feel lost or waste time. Then there is the \"Creator\". This role is full of new ideas and thinks creatively. ____43____ \n\nThe \"Supporter\" is the heart of the team. They may not always speak loudly, but they are great listeners. They notice if someone is upset and help solve conflicts (冲突). ____44____ Of course, every team needs a \"Doer\". This is the person who turns ideas into action. They are ready to work, stay focused on the job, and enjoy finishing tasks one by one.\n\nThe most exciting part is that you are not stuck in one role. You might be the Organizer for a science project but become the creative Creator for an art show. ____45____ When you learn to value these different roles, you will find that your team becomes stronger than one person working alone.",
@@ -3767,7 +3767,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（学校慈善义卖）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nRuby: Hi, Mike! Our school's Charity (慈善) Sale is coming.\nMike: ____46____ Is it in the classroom again?\nRuby: No. ____47____ \nMike: Sounds great! What are you going to sell?\nRuby: I'll sell some of my old storybooks and some cookies. I really love those books, but I hope they can find new readers.\nMike: That's a sweet idea. It's like giving your old friends a new home. ____48____ \nRuby: Well, we'll also have a \"Lucky Ring\" game. If you get three rings on the bottles, you can win a small gift.\nMike: That will be fun! ____49____ \nRuby: Of course! We need more helpers. You can help at the game area.\nMike: No problem. ____50____ \nRuby: It will start at 2:00 p.m. and last until 5:00 p.m. Don't be late!\nMike: Sure! See you then!",
@@ -4183,7 +4183,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（社区旧栅栏变身彩绘墙）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nFor a long time, the old fence (栅栏) around Oak Community—the place where they lived—was broken and ugly. Most people just walked ____51____ it. But last year, things changed.\n\nIt ____52____ with an idea from Ms. Carter, an art teacher. She thought the fence could become a painting wall. Some ____53____ thought it was silly, but a few children were interested. \"Let's try!\" they said.\n\nThey began by ____54____ . To everyone's surprise, more people came to ____55____ . After that, they bought paint and shared brushes. Slowly, the fence was filled with pictures of flowers, trees, and animals. It was turning into public art.\n\nThe work was hard. Some adults didn't know how to paint, ____56____ the children ended up helping them. They worked side by side, talking and laughing. A warm feeling grew with every stroke (笔画).\n\nNow, the fence is the neighborhood's ____57____ . People stop to take photos. Children ____58____ at these paintings and say, \"I painted that!\" It is no longer something ____59____ , but a symbol of teamwork.\n\nMore ____60____ , people on the street now know each other better. They talk more. The project has taught children they can make a difference for ____61____ . \"I learned ____62____ can be found if you work together,\" said one girl.\n\nThe wall's success has encouraged more ____63____ . People are now thinking about cleaning up the community square. One good change ____64____ lead to another.\n\nLooking at the bright fence, Ms. Carter smiles. \"This shows anything is possible when we join ____65____ ,\" she says. \"It's not just about paint; it's about building a happier home for everyone.\"",
@@ -5204,7 +5204,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（薛谭学讴）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nIn ancient China, there was a young man named Xue Tan who loved singing. He became a student of Qin Qing, a great 66. ________ (music) known for his magical voice. After practicing for a few months, Xue Tan became proud. \"I think I 67. ________ (learn) everything!\" he told his teacher. \"I'm ready to leave and perform on my own!\"\n\nInstead of getting angry, Qin Qing smiled and held 68. ________ goodbye party for him on a quiet hillside. As the sun set, Qin Qing began to sing. His voice started 69. ________ (smooth), like a gentle breeze (微风). Then it grew 70. ________ (loud) and stronger, shaking the trees around them. The clouds in the pink evening sky seemed to freeze in place. Birds 71. ________ (stop) flying to listen, and even the wind went silent. Xue Tan's face turned red with shame. He realized his teacher's singing was like a roaring ocean, 72. ________ his own voice was just a tiny stream (溪流). He fell to his knees and cried, \"I was wrong to think I knew everything! Please let me keep learning 73. ________ you.\" Qin Qing kindly helped him up. \"True skill isn't about showing off,\" he said. \"It's about listening to the world, to your heart, and to those who came before you.\"\n\nFrom that day on, Xue Tan decided 74. ________ (practice) hard. He imitated (模仿) the rhythm of rainstorms and learned melodies (旋律) from bird songs. Years later, when his talent 75. ________ (praise) by people, he always said, \"I'm still just Qin Qing's student.\"",

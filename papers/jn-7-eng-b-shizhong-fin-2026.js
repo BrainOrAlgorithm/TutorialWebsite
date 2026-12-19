@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "收录济南市市中区 2026 年 6 月七年级下册期末英语试题全卷 81 题：听力 1–20 题（原卷暂未附录音与答案，附听前预测技巧）；阅读 A 篇二维码点餐、B 篇小马过河、C 篇抽时间和家人聊天；阅读还原“成长路上的几条建议”；信息匹配为五个人选旅行目的地；补全对话 Linda 在上海读《花木兰》；完形填空 Lily 画彩虹；词汇语法填空（填字游戏、音标填词、适当形式填空）；情景运用 5 幅原卷插图；书面表达《我的课外活动》。除听力外每题均配步骤化精析、考点讲义与高频词，每篇语篇配逐句对照翻译。",
+  "summary": "2026.06 济南市市中区七年级下册期末英语真题：听力、阅读理解 3 篇、阅读还原、信息匹配、补全对话、完形填空、词汇语法填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026 年七年级期末学业质量检测 英语试题（2026.06 · 市中区教研室，共10页完整试题）",
   "sections": [
     {
@@ -676,7 +676,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A 篇（二维码点餐 QR Code Menus）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng7b_sz_fin_2026_qr",
@@ -1200,7 +1200,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B 篇（小马过河）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Once upon a time, there was a little horse who lived on a farm. One day, his mother asked him to take a bag of corn to the mill (磨坊) on the other side of the river.\nThe little horse carried the bag happily, but when he reached the river, he stopped. The water looked deep and fast. He didn't know if it was safe to cross (横渡).\nHe asked a cow nearby, \"Is the river deep?\" The cow said, \"Not at all! I cross it every day. It only reaches my knees.\" Then he saw a squirrel and asked the same question. \"Oh no!\" said the squirrel. \"The river is very deep. It almost drowned (淹死) me!\"\nThe little horse became <u>confused</u>. Who should he believe? He wanted to go back, but then he remembered what his mother said \"Don't be afraid to try. You'll never know until you test (试验) it yourself.\"\nSo the little horse walked carefully into the river. It was a little cold, but not too deep. He walked through it safely and felt proud. From that day, he learned to listen to others, but also to think for himself.",
@@ -1708,7 +1708,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C 篇（抽出时间和家人聊聊天）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Making time to talk helps you share your feelings, news and ideas. <u>This</u> brings people together and makes you feel better.\nIt is important to make time to talk. If you're unhappy at school or angry with a friend, talking about it with your parents helps you see things more clearly. Your family can give helpful advice. Talking to your family can also help you know what happened in the world. If news stories sound scary, talking to parents helps you understand and feel less worried.\nWhether (无论) your day is amazing or awful, it feels good to come home and tell your family about it. But finding time to talk isn't always easy. Learning and hobbies take up lots of your day, and parents are busy with work or housework at home. The World Happiness Report studied people in 140 countries and found that sharing a meal brings people closer and makes them happier. If it's hard to find time for this, try to make it special when you do. It's also easier to open up outside in nature because you feel relaxed and more focused.\nKnowing how to start a conversation is a great life skill. If you're unsure of what to talk about with someone, here are three ways to help you.\n1. Start by smiling. Say something nice such as \"That dress looks nice on you.\"\n2. Listen carefully. Keep the conversation going by asking more questions.\n3. Show you're interested. Most people like to talk about themselves, so if you show you're interested, they'll be happy to have a talk.",
@@ -2310,7 +2310,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读还原（成长路上的几条建议）",
+      "title": "第二部分 阅读 · 第二节 阅读还原",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从 A–G 七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Growing up is like going on an exciting journey.\n____36____ Don't compare (比较) yourself with others all the time, because your value (价值) doesn't depend on (取决于) what others think. ____37____\nWhen facing a challenge, try to be as brave as you can. ____38____ We met similar difficulties when we were little, but we managed to move forward. Both a strong mind and past experience are important for success.\nRemember to always believe in yourself. ____39____ Work harder, and you'll have another chance to grow.\nI find it very helpful to talk to my parents when I feel lost. ____40____",
@@ -2759,7 +2759,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第二部分 阅读 · 第三节 信息匹配（为五个人选旅行目的地）",
+      "title": "第二部分 阅读 · 第三节 信息匹配",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。为 41–45 题五个人的愿望选出最合适的地点介绍（A–F），有一项为多余选项。",
       "passage": "41. Tina: \"I want to climb a famous mountain in China.\"\n42. Kevin: \"I'm interested in ancient cities.\"\n43. Nancy: \"I'd like to sunbathe at a beach.\"\n44. Leo: \"I like ice works of art.\"\n45. Dora: \"I hope to take a boat on the lake.\"\n\nA. It is a beautiful city in the south of China. It is summer all year round. People can enjoy the warm sunshine and beautiful beaches.\nB. It's a city called Ice City. The most popular place here is the Ice and Snow World, and you can see large ice buildings and cartoon characters.\nC. People there live colourful lives. The Yangtze River flows through it, and you can take a boat to enjoy the amazing sights.\nD. It's a very old and amazing walled city in Shanxi, China. Walking in Pingyao Ancient City feels like traveling back to ancient times.\nE. It's like a magical painting. If you're lucky, you can see the Sea of Clouds at Mount Huangshan.\nF. It is famous for its springs. Baotu Spring is the No.1 spring in China. You can take a boat on Daming Lake.",
@@ -3223,7 +3223,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Linda 在上海读《花木兰》）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Linda: Hi Lucy. This is Linda.\nLucy: Hi, Linda. ____46____\nLinda: Pretty Good! I really enjoy the life in Shanghai. The life here is colorful.\nLucy: ____47____\nLinda: It's sunny and warm.\nLucy: What are you doing at the moment?\nLinda: I'm reading a story named Hua Mulan. ____48____\nLucy: Cool! ____49____\nLinda: A girl named Hua Mulan pretended to be a boy to join the army instead of her father.\nLucy: That's really interesting. I want to read it some day.\nLinda: ____50____ Oh, I have to go now. I'll call you later.\nLucy: OK. Bye.",
@@ -3627,7 +3627,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第二节 完形填空（Lily 画彩虹）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共10小题，每小题1分，满分10分",
       "passage": "It was a boring day for Lily. It was raining outside.\nLily ____51____ with her grandmother. Her grandmother was cooking. She wanted to make a fruit salad first. Lily would like to go outside and play ____52____ with her friends. \"Grandma, how can I make the sun come out?\" she ____53____.\n\"When you see a rainbow (彩虹), the rain will stop soon,\" Grandma smiled.\nLily looked up, ____54____ there was no rainbow in the sky. ____55____, she had an idea! She could ____56____ a rainbow, and then the sun could come out and drive away the clouds.\nLily got busy. Her grandmother told her the colours of a rainbow to help her get it right.\nIt took Lily 20 minutes to finish drawing the rainbow. She ____57____ her picture up to the window. But it didn't work.\nSome time ____58____, Lily started to put her picture back into the box. Just then, she looked out of the window and saw a ____59____ rainbow in the sky.\nLily told the ____60____ news to her grandma. Grandma was still cooking, but she was happy for Lily.\nLily called her friends. \"The rainbow is out!\" she said. \"Let's play football after lunch!\"",
@@ -4350,7 +4350,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第三部分 语言运用 · 第三节 词汇语法填空（填字游戏 + 音标填词 + 用所给词的适当形式填空）",
+      "title": "第三部分 语言运用 · 第三节 词汇语法填空",
       "type": "fill",
       "subtitle": "共15小题，满分20分。61–65 题为填字游戏，每小题1分；66–68 题根据音标写单词、69–75 题用括号内所给词的适当形式填空，每小题1.5分。",
       "visualId": "eng7b_sz_fin_2026_crossword",

@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "收录 2026 年 1 月济南市市中区八年级上册期末英语试题全卷 86 题：听力 1–20 题（附官方答案与听前预测技巧）；阅读 A 篇外国朋友交友帖、B 篇给家人写一封特别的信、C 篇菠萝科学奖、D 篇瑞典无人机送汉堡；七选五“如何列好待办清单”；补全对话社区公园清洁活动；完形填空奶茶杯上的暖心留言；语法填空 7 句；阅读填空《疯狂动物城2》；情境运用 5 幅原卷插图；作文《My Memory Dish》。每题配分步精析与讲义，每篇短文配逐句对照翻译。",
+  "summary": "2026年1月济南市市中区八年级上册期末英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、语法填空、阅读填空、情境运用、作文，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（Forum 外国朋友交友帖）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "sz_g8a_fin_2026_forum",
@@ -1274,7 +1274,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（给家人写一封特别的信）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nSome of my family members, like my grandparents, don't live near me. During the winter holidays and some other vacations, my little sister and I will visit them with our parents. On other days, we often write letters to them.\n\nOne time, we decided to make a special letter to send to our grandparents. First, we took out lots of markers. We used paper and folded it in half. Then, we drew a picture on the front. In the picture, we were making cookies with our grandparents. We colored it all in. On the inside, we wrote down our wish list for the next holiday, including making cookies for them.\n\nAnother time, we wrote a letter to our cousin Peter and cut it up into large pieces. We included a note in the envelope (信封). The note explained that he should put the puzzle (拼图) pieces together to read the letter. It was a lot of fun!\n\nWriting a letter is a special way to <u>stay in touch</u> with your family. The letter doesn't have to be perfect. Just write something and put it in the mailbox. It will make your family members really happy!",
@@ -1809,7 +1809,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（菠萝科学奖）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "sz_g8a_fin_2026_pineapple",
@@ -2462,7 +2462,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（无人机送汉堡）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nImagine ordering your favourite burger and having it fly to your door. Well, that's exactly what's happening on an island in Sweden!\n\nA company from Norway, Aviant, is testing a new service: sending food by drone (无人机). The drones bring hot, fresh burgers from a fast-food restaurant to people's homes on Värmdö island. This island is near Stockholm, the capital of Sweden, but it is not easy to get to quickly. Especially in the long winter months, when it gets very cold and the sea freezes, the journey becomes even more challenging. You can drive or take a boat, but you can't cycle or walk there. And tens of thousands of people live there, with tens of thousands more coming to stay for the summer.\n\n\"As you can see on the map, there are 87,000 people who cannot get a home delivery (投递) service,\" said an Aviant official. \"They live in areas far from the city centre and would like to order takeaway (外卖) food, but they have no choice.\"\n\nRight now, this drone service is being tested. They deliver only about 10 meals a week. They can fly for 10 minutes and travel about 10 kilometers. People are excited to see drones bringing their food. It's like a flying robot delivering dinner!\n\nThe testing took three years. At first, the food arrived cold or wet! But now, even in the cold weather of Sweden and Norway, the food stays warm when it arrives.\n\nAviant plans to expand the service next to an area in Norway. If everything goes well, they hope to use drones to deliver food in more places across Northern Europe, and maybe even in North America one day.\n\nSo, could your next meal come from the sky? For some people, that future is already here!",
@@ -3125,7 +3125,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（如何列好待办清单）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nIt's easy to get worried when you have a lot on your plate. By creating an organized to-do list, you can feel ready for anything in your life. ____41____ \n\nList all of your tasks.\nThese tasks include simple things like taking a shower and difficult ones like preparing a presentation for English class. ____42____ It will make sure you don't forget anything, and it will also help you clear your mind.\n\n ____43____ \nFor example, you may have a to-do list for school and a to-do list for home. By creating separate lists, you can focus your attention and energy on one set of tasks at a time.\n\nMake your list look nice.\nThis might seem unimportant, but it can change the way you look at your to-do list. ____44____ Just create a list that encourages you to stay positive and get things done.\n\nPlace it where you can see it.\nThere is no point in creating a list if you put it in a drawer and forget about it. ____45____ Physically seeing a list of tasks you need to complete can light the motivational (激发性的) fire within you.",
@@ -3619,7 +3619,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（社区公园清洁活动）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nAmy: Hi, Ken. Our community will hold an activity to clean up the park this Saturday. ____46____ \nKen: Yes, I did. How about you?\nAmy: Me too. I'm just thinking about what to prepare. Do you have any advice?\nKen: Well, we might need gloves and rubbish bags. ____47____ \nAmy: Good idea. Let's take some from home.\nKen: OK. ____48____ \nAmy: Oh, I'd love to.\nKen: Great! It's green and healthy.\nAmy: Right. By the way, I also plan to plant a tree there if possible.\nKen: ____49____ It's meaningful to make our neighborhood greener.\nAmy: Will you bring your younger sister with us?\nKen: Yeah, she wants to come. ____50____ \nAmy: Great! Let's meet at the park gate at 9 a.m.",
@@ -4064,7 +4064,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（奶茶杯上的暖心留言）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nLast Saturday, Lily, sixteen, helped at her aunt's small milk-tea shop. It was close to the city hospital, ____51____ many nurses and doctors came in for a quick drink. At five o'clock a young nurse named Kate walked in, looking very tired. She ordered a warm brown-sugar milk tea and sat at the corner table. Lily saw Kate's eyes were ____52____ , as if she had been crying.\n\n\"Kind words give people a ____53____ of hope.\" Lily remembered what her aunt said ____54____ making the drink. She took a blank paper cup, wrote a short message with a red marker, and stuck it on the side: \"Thank you for keeping our city ____55____ . Tomorrow will be kinder.\" She ____56____ a tiny smiling sun beside the words.\n\nKate took the drink ____57____ noticing the note. After the first sip (一小口) she saw the message. Lily watched from behind the counter. Kate's face changed ____58____ —surprise first, then a soft smile. She took a photo of the cup, finished the tea, and walked back to the counter. \"Can I speak to the girl who ____59____ this drink?\" she asked. Lily stepped forward, a little ____60____ . Kate placed a hospital badge (徽章) on the table. \"I just finished a twelve-hour shift (轮班). Three patients died today. Your note felt like a warm hand pulling me ____61____ cold water. I will keep the cup on my desk to remember that strangers care.\"\n\nBefore leaving, Kate ____62____ two more drinks and told Lily to give them to the next healthcare workers who came in. She wrote on a piece of paper, \"Kindness is like bubble tea (珍珠奶茶)— ____63____ spreads (扩散) when you shake it. Trust the good you send out; it ____64____ comes back.\"\n\nFor the rest of the evening Lily kept thinking about the note that went from her hand to a stranger's ____65____ . That night she wrote in her diary: \"If you want to help others, you don't need big plans. A tiny note can make a big smile.\"",
@@ -5108,7 +5108,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 语法填空（用所给词的正确形式完成句子）",
+      "title": "第三部分 语言运用 · 第三节 语法填空",
       "type": "fill",
       "subtitle": "共7小题，每小题1分，满分7分。用括号内所给单词的正确形式完成句子。",
       "questions": [
@@ -5282,7 +5282,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第三部分 语言运用 · 第四节 阅读填空（《疯狂动物城2》）",
+      "title": "第三部分 语言运用 · 第四节 阅读填空",
       "type": "fill",
       "subtitle": "共8小题，每小题1分，满分8分。在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nIn 2016, Disney's Zootopia《疯狂动物城》 was a huge success. The movie 73. _______(show) a city full of talking animals and had a good message about teamwork.\n\nNow, Zootopia 2 is coming with another 74. _______(excite) adventure! This time, Judy Hopps and Nick Wilde have a new challenge. The police 75. _______(partner) find that their friendship isn't strong enough. Their boss, Chief Bogo, makes them join a special program 76. _______(fix) their teamwork. But then, something big happens. A snake comes to Zootopia and brings new danger. Judy and Nick try to solve the problem. Together, they go undercover (卧底) to a new place. There they meet new characters and face their biggest challenge.\n\nZootopia 2 is as fun and moving as the 77. _______(one) movie. It shows how friends can learn to work together again. Many people plan to watch this new movie. A viewer 78. _______ Guangzhou mentioned that the story let people feel warm and real. \"I believe more young people 79. _______(fall) in love with it since it mixes laughter with thoughtful messages.\" So don't 80. _______(miss) the wild ride!",

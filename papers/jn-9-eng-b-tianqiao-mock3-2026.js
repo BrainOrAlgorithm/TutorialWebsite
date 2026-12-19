@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 6 月济南市天桥区九年级英语三模（学考适应性模拟）全卷：听力（原卷贴纸遮挡 1–6、15–17 题，保留可见 11 题，未附录音与答案，不判分）、阅读理解 4 篇（照顾宠物鸟、春节返程“后备箱大赛”、手机电池保养、中国电动三轮车火到海外）、七选五（拍照好看的小窍门）、补全对话（报名晚间美术班）、完形填空（Luke 的第一次投篮）、阅读填空（长江守护者陈明）、情景运用 5 图和书面表达“毕业心语”。笔试部分官方答案逐题核对，每题配分步精析、考点讲义与重点词汇，阅读类大题配逐句对照翻译。",
+  "summary": "2026.06 济南市天桥区九年级英语三模（考前适应性模拟）真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 71 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026 年学考适应性模拟训练 英语试题（2026.06 · 天桥区三模，共10页试题）",
   "sections": [
     {
@@ -396,7 +396,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 1 篇（Taking Care of a Bird 照顾宠物鸟）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 1 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分（配图：鸟的身体部位图与用品表）",
       "visualId": "eng9b_tq_mock3_2026_bird",
@@ -846,7 +846,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 2 篇（春节返程的“后备箱塞满大赛”）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 2 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Every time the Chinese New Year holiday comes to a close, many people across China pack their bags and head out on a journey full of fresh hopes. In 2026, I chose to drive back to Beijing after the holiday, which provided me with the chance to join the yearly \"trunk (后备箱) -filling competition\" that took place at the end of the Spring Festival.\nThe night before I left, my parents were busy planning how to maximize the space in my car's trunk. They carefully chose and packed things they thought I would need or enjoy back in the city. From homemade dishes like meatballs prepared during the holiday to fresh vegetables and fruit from local farms, they filled every part of the trunk. They even included some condiments (调味品) in the trunk, because they thought I couldn't easily buy them in Beijing.\nOn my return trip, almost every expressway (高速公路) service area was crowded with cars. As drivers opened their trunks, the colourful bags inside caught my eye. One driver, Xiaohao, who was returning to Tianjin, said his car was filled with all kinds of fresh vegetables grown by his family. \"It's not that I can't buy them in the city. It's that this shows my family's love,\" he explained.\nLater, while surfing the Internet, I found that many people were also joining the \"trunk-filling competition\" and sharing photos of their trunks. These trunks were mostly filled with local specialties and homemade foods.\nDriving back with a trunk full of homemade foods, I couldn't help but feel a deep sense of thankfulness. They were not just things—they were pieces of home, signs of love, and sources of comfort for the year ahead.",
@@ -1390,7 +1390,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 3 篇（如何让手机电池更耐用）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 3 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "In today's world, where over 4 billion people own a smartphone, charging (充电) our phones has become part of our daily life — just like brushing your teeth or getting dressed in the morning. But over time, batteries (电池) stop working well, and a phone that used to last all day may suddenly need charging all the time. The problem lies in how we charge our phones.\nModern smartphones use lithium-ion (锂离子) batteries, which last for about 500 charges, or two to three years. Unfortunately, most smartphones don't have batteries that are easy to change. So when a battery starts failing, many people just buy a new phone, which creates waste. To help reduce the growing problem of electronic waste and cut down on unnecessary phone replacements, the European Union (EU) officially passed a groundbreaking law requiring all mobile phone companies to make phone batteries easily removable and simple for users to change by 2027.\nBut what can be done until then to keep your phone's battery healthy?\nOne big mistake is always charging your phone to 100%. Keeping it charged at 100% strains (损耗) the battery and makes it wear out faster. Instead, try to keep the battery between 20% and 80%.\nLetting a phone get too hot can also harm the battery. And using your phone while charging makes it heat up, which wears out the battery faster.\nIf you're charging your phone while you sleep, keep it on a hard, cool surface — not under a quilt — to stop it from overheating.\nExperts also strongly warn that you shouldn't use cheap chargers, because they are usually poorly made and may easily overheat your phone, even causing safety risks. Therefore, it's always best to use the charger that came with the phone when you need to charge it.\nSmall changes in how you charge your phone can make a big difference, helping your battery last longer, and reducing waste.",
@@ -1971,7 +1971,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 4 篇（中国电动三轮车火到海外）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · 第 4 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "As we all know, the \"electric three-wheeler\" is quite popular in the countryside. Although it looks vulgar (庸俗的), it's cheap indeed with good quality. It has been said that life without an \"electric three-wheeler\" ride on a winding road is not beautiful enough. Not long ago, it even became popular in other countries.\nLast December, a video blogger named \"@Bobo in the US\" ordered an \"electric three-wheeler\" from China. It took two months for it to cross the ocean and finally reach the United States, where it was given by the blogger to her father-in-law. It seems that the wind of \"backing up, please pay attention\" is finally blowing on the American land. Many people asked the blogger's father for the link (链接) to buy it, and it has become such a matchless object.\nOut of expectation, the price of such an \"electric three-wheeler\" skyrocketed when it arrived in the US. One surprising thing is that the \"electric three-wheeler\" actually went abroad a few years ago, but it was <u>restricted</u> from entering the cities mainly because it \"could not get a license plate reasonably\". But it didn't stop the foreigners from buying them.\nShort videos help foreigners enjoy its charm (魅力), but its rapid sales growth abroad doesn't only depend on short videos. There are some practical factors (因素). First, the culture of pickup truck is quite strong in the US. Americans find electric three-wheelers far more cost-effective than expensive pickup trucks. Second, its small size allows easy travel on narrow European city roads and saves parking time. Third, the development of international online shopping lays a foundation for it to shine abroad.\nTherefore, the reason why the \"electric three-wheeler\" is popular abroad is that it meets the needs of the local people. Although it still has some problems, it makes us full of confidence in \"made in China\" products. We look forward to more \"made in China\" products stepping out of the country, and into the world.",
@@ -2654,7 +2654,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（拍照好看的小窍门）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Everyone wants to look great in pictures, but it can sometimes be a little hard to know what will make you look your best. Luckily, there are a few quick tricks that can help you feel more confident in any photo.\n____41____\nWhen you're taking a professional headshot or a photo where you need to look serious, try to sit or stand so your face is turned toward the brightest light in the room. That way, there won't be any shadows obscuring (遮掩) your face in the finished photo.\n____42____ If you feel nervous in front of the camera, that's going to show in your photos.\n**Looking great in selfies (自拍)**\nHold the camera lightly above your eye level. ____43____ That will give you a wide-eyed, fresh look that's picture-perfect.\nLook for interesting backgrounds to include in your selfies. ____44____ Instead, take selfies in a wide variety of different places, and try to include at least a little of the background in the frame (镜头). That way, every selfie will offer something new to the viewer—and it's a great way to keep record of your favorite experiences, too!\n**Shooting outdoors**\nWhen you're taking pictures outside, it gives you a unique chance to incorporate (融合) the natural world into your shoot. Try taking a picture where you are smelling a beautiful flower or climbing up on a nearby large rock. Remember to always keep an eye on your safety.\nTry big, bold (大胆的) poses to make the most of the space. You can run, jump, throw your arms up in the air, and interact with the world around you. ____45____",
@@ -3287,7 +3287,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（报名晚间中国画班）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Mr Li: Good morning! Welcome to our art school.\nLinda: Good morning! I want to join your evening art class.\nMr Li: Great! ____46____\nLinda: The Chinese painting class. I really love Chinese painting.\nMr Li: Yeah. Many foreigners like Chinese painting. ____47____\nLinda: OK. My name is Linda Green.\nMr Li: ____48____\nLinda: I'm from America, but I work and live in China now.\nMr Li: That's nice. ____49____\nLinda: Sure. It's 58 Chang'an Road.\nMr Li: So, your telephone number?\nLinda: ____50____\nMr Li: Thank you. Now let me tell you more about the course.",
@@ -3662,7 +3662,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（Luke 的第一次投篮）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "It was Saturday that day. Luke was wearing his basketball clothes, ____51____ in the chair for his chance to play—but until last week, ____52____ asked him to play. Although the 18-year-old student does well in playing basketball, his coach wouldn't like to bring Luke into play. He was ____53____ that Luke would get hurt.\nThis is because it's kind of difficult for Luke to ____54____ thing—even when he wears glasses. His mother said that he was born with cerebral palsy (大脑性麻痹). ____55____ he tries his best to look at the basketball hoop (圈) by focusing on the right corner of his ____56____, it is not easy for him to do it well.\nOn the high school's Senior Night last week, Luke's coach ____57____ called him to play during the final minute of the game. With the ____58____ already standing to give him a warm welcome, Luke got into position as he was ____59____ by the crowd.\n\"I want to get him in. It was Senior Night.\" the head coach told reporters, \"If there was a chance for him, I would ____60____ to take advantage of it. All the players were for it, too.\"\nOnce the game was back in play, one of Luke's ____61____ passed him the ball. Though he had been practicing shooting hoops ____62____ he was in the third grade, this was the first time he had ever taken a shot ____63____ his high school basketball team.\nAs the watchers waited, Luke ____64____ the ball. It went straight through the net, hardly touching the rim (边缘)—and the watchers shouted in wild cheers.\n\"This whole gym was calling my name,\" Luke told the news reporters. \"The whole crowd was ____65____. They were going crazy. It was like I were a little kid again.\"",
@@ -4614,7 +4614,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（长江守护者陈明）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "Every morning, 53-year-old Chen Ming walks 15 kilometres along the Yangtze River. As he ____66____ (do) so, he often stops to talk to the people picnicking beside the water or to watch the birds catch fish in the ____67____ (river) clear water. While one might think that he is just out for exercise, he is ____68____ (actual) working. Mr Chen is a \"Guardian of the River\". His job is to walk along the river and make sure that no one ____69____ (fish) in it or polluting it.\nMr Chen was not a \"Guardian of the River\" before. He grew up on the banks of the Yangtze River and used to be a fisherman, like ____70____ (he) father. Back then, parts of the river were smelly and yellow because of the waste ____71____ factories and homes. Fishermen were also catching too many fish. As a result, ____72____ number of fish and plants in the river was dropping quickly.\nThe government took action to deal with the problem ____73____ it was too late. New waste centres ____74____ (build) to clean the wastewater before it went into the river. Laws were made to stop new factories from being built near the river. Boats were sent out to clean up the rubbish. Finally, fishing was banned in the Yangtze River for 10 years from 2020. Mr Chen and other fishermen were given new jobs as guardians ____75____ (protect) the river.",

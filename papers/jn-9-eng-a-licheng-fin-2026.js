@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025—2026 学年第一学期济南市历城区九年级英语期末试题（2026.01），共 86 题：听力 1–20 题（附官方答案）；阅读 A 篇 Lily 为生病的奶奶做米糕、B 篇中国传统艺术探究活动广告、C 篇泰山上的运垃圾机器狗、D 篇找回好奇心（求知欲）；七选五“如何提高学习专注力”；补全对话；完形填空姐妹俩捡到钱包；阅读填空学校读书俱乐部；汉译英 10 句；书面表达《My Life Skills》。",
+  "summary": "2026年1月济南市历城区九年级上册期末英语真题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、汉译英、写作，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（Lily 为生病的奶奶做米糕）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage A**\n\nLily was an 8-year-old girl, and she lived with her grandma. Her parents worked in another city, so grandma took care of her every day. Grandma was a kind woman and she loved to cook Lily's favorite food—sweet rice cakes. Every morning, Lily would wake up to the smell of rice cakes in the kitchen.\n\nOne day, grandma fell ill and couldn't cook anymore. Lily was very worried. She wanted to do something for grandma, so she decided to make sweet rice cakes by herself. She found grandma's recipe and tried to follow it step by step. At first, she made a mess—she put too much sugar and burned the cakes. But she didn't give up. She tried again and again, and finally, she made delicious rice cakes.\n\nWhen grandma tasted the rice cakes, she cried happily. \"My little girl has grown up,\" she said. Lily hugged her grandma and said, \"I will take care of you from now on.\" From then on, Lily learned to cook many kinds of food, and she always made sure grandma had delicious meals every day. Their love for each other became even stronger.",
@@ -1177,7 +1177,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（中国传统艺术探究活动）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "lc_g9a_fin_2026_arts",
@@ -1697,7 +1697,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（泰山上的运垃圾机器狗）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "lc_g9a_fin_2026_robot_dog",
@@ -2267,7 +2267,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（找回我们的好奇心）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\n① Have you ever been amazed by a 3-year-old's endless \"why\" questions? \"It's time for your bath!\" \"Why?\" \"Because we wash before bed.\" \"Why?\" \"To stay clean.\" \"Why?\" \"Because dirty beds make you sick!\" \"Why?\" \"Um... because I say so!\" \"But why?\" This simple talk shows how natural curiosity(好奇心) starts early. Young children learn the world through questions. They want to understand everything around them.\n\n② However, many of us lose this natural curiosity as we grow up. As teenagers, we face pressures from schoolwork, family rules, and society. Social media(社交媒体) also fills our minds with quick information, leaving little time for deep thinking. We stop asking \"why\" and start following daily life instead.\n\n③ And some people still have a wrong idea. They feel that curiosity is only for children or not useful for grown-ups. They believe that putting all hearts into work is much more important. As a matter of fact, curiosity is never too old. It is a helpful way to keep learning and growing, no matter our age.\n\n④ Let's talk about \"intellectual(智力的) curiosity\". It means a strong wish to learn and understand new things. Unlike the careless curiosity of childhood (like touching hot water), it is purposeful. It drives us to read books, ask questions, and find answers. For example, instead of just using a mobile phone, an intellectually curious person might wonder how it works and try to learn about its technology.\n\n⑤ Studies show that intellectual curiosity has many good points. In school, students who ask questions and get deeper understanding usually get better grades. They also learn to solve problems and welcome challenges. In daily life, being curious about others' opinions and feelings helps build better friendships. When we take time to listen and understand why someone thinks differently, we will have less arguments and become closer.\n\n⑥ So, how can we bring back this curiosity? Start by asking simple questions every day: \"How does this recipe work?\" \"Why did my friend act that way?\" \"What can I learn from this experience?\" By making curiosity a habit, we open doors to new knowledge, better relationships, and a more exciting life. Never stop wondering—because the world is full of answers waiting for your \"why\"!",
@@ -3104,7 +3104,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解七选五（如何提高学习专注力）",
+      "title": "III. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的选项中选出能填入空白处的最佳选项，选项中有两项为多余选项。",
       "passage": "**阅读七选五**\n\nMany students find it difficult to focus (集中) when they are studying. With so many distractions around, like phones and noise, it's easy to lose concentration(专心). ____41____ Here are some simple methods that can help you focus better and make your study time more effective.\n\nFirst, find a quiet and comfortable place to study. It could be a desk in your room, a library, or any place where you won't be easily interrupted. ____42____ This means turning off the TV and putting your phone on silent mode or in another room. When you remove these distractions, your brain can pay full attention to your work.\n\n ____43____ Trying to study for hours without a break can actually make you tired and less productive. A good method is the \"Pomodoro Technique\". You study for 25 minutes, and then you take a short 5-minute break. After four such sessions, you can take a longer break of 15—20 minutes. During your break, you can stretch, get a drink, or just relax.\n\nAnother helpful way is to set clear goals for each study session. Instead of just saying \"I will study math,\" tell yourself \"I will finish these 10 math problems.\" ____44____ It feels great to see what you have achieved, and this will keep you motivated.\n\nFinally, make sure you get enough sleep and eat healthy food. Your brain is like an engine, it needs good fuel to run properly. If you are tired or hungry, it is much harder to concentrate. ____45____ By taking care of your body, you are also preparing your mind for successful studying.\n\nRemember, improving your focus takes time and practice. Start with one or two of these tips, and you will slowly see a difference.",
@@ -3721,7 +3721,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（好久不见的 Maria）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "passage": "**补全对话**\n\nA: Hi, Maria! Long time no see. ____46____ \nB: Everything goes well, but I am very busy.\nA: ____47____ \nB: I am preparing for the math exam. It's coming next week and I need to review a lot.\nA: Life could be hard for the ninth graders. Do you have any time to do sports recently?\nB: ____48____ I do sports every day.\nA: Doing exercise is a lifelong activity. ____49____ \nB: I agree.\nA: ____50____ \nB: Sure, I'd like to. We can play it together this weekend if you're free.\nA: Great! Let's make it Saturday afternoon.\nB: OK!",
@@ -4110,7 +4110,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（姐妹俩捡到钱包之后）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。",
       "passage": "**完形填空**\n\nOn a warm December afternoon, the girls Jordan and Harper were with their mom Jane at Walmart when they ____51____ a wallet in the parking lot. With her wide eyes, sister Harper ran to ____52____ it up. Jane opened it and found a lot of money inside. Harper held the wallet tightly ____53____ she wanted to make sure no \"thief(小偷)\" could steal it.\n\nThe girls and Jane talked to security(保安部门) in hopes of finding the ____54____ but had no luck. In the end, they returned home with great ____55____ , leaving the wallet and their phone number as required at security.\n\nThe next day, the girls and their mom ____56____ a call from the wallet owner Lesa Stricklan, who said she was at Walmart buying coats when she realized her wallet had gone ____57____ .\n\nLesa was very ____58____ that someone turned it in. She came to see the girls and Jane to express ____59____ and give them some gifts. Deeply moved by what they had done, Lesa built up a special ____60____ with them. \"I'm their grandma now,\" Lesa said about the girls. \"Those are my new grandkids.\" Jordan and Harper, with their sweet hearts and their decisiveness(果断) to protect what's ____61____ , had done more than return a wallet.\n\n ____62____ , the girls taught us a beautiful lesson about honesty. Their small act of kindness ____63____ the world. And in the end, they got a little something ____64____ , too: a new grandma and a heart full of ____65____ that will last a lifetime.",
@@ -5005,7 +5005,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填空（学校读书俱乐部）",
+      "title": "VI. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入一个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nOur school has a reading club. It started last year and now has over 50 members. Miss Li, 66. ______(we) English teacher, is in charge of the club. She always encourages us 67. ______(read) books that interest us.\n\nEvery Friday afternoon, we meet in the school library. We bring our favorite books and share what we think of them. It's great everyone's different ideas can 68. ______(hear) here. Last week, I shared a story about a brave boy. Many classmates said they liked it, which made me 69. ______(happy) than before.\n\nNow, I 70. ______(make) many new friends and learned a lot of new things in the reading club. I used to be shy, but now I talk more freely with others. My reading skills have improved a lot, and there's a big 71. ______(improve) in my writing too.\n\nNext month, we will invite a young writer to give us 72. ______ talk. I'm really looking forward to it. Reading not only makes me feel relaxed, but also opens up a whole new world for me. I think everyone should join a reading club 73. ______ they love books.\n\nIt's a wonderful place to enjoy good books and build friendship. I'm sure we will have more fun in the club 74. ______ the future. Let's keep reading and discover more interesting 75. ______(story) together!",

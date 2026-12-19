@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市高新区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025–2026 学年第二学期济南市高新区八年级英语期末试题（2026.06）全卷 81 题：听力 1–20 题；阅读 A 篇社区养老中心招募志愿者、B 篇 Stella 走出考试失利、C 篇积极倾听、D 篇中西方的“面子”文化；七选五如何开始读经典名著；补全对话山东博物馆志愿者；完形填空“雪中送炭”的故事；阅读填空美国人 Viola 在济南的饮食与种菜生活；情境运用 5 幅原卷插图；书面表达应聘山东省图书馆“一日志愿者”邮件。每题配官方答案与逐题精析，阅读类大题配逐句对照翻译与生词。",
+  "summary": "2026.06 济南市高新区八年级下册期末英语真题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年第二学期期末 八年级英语参考样题（2026.06 · 高新区，含官方参考答案与高分范文）",
   "sections": [
     {
@@ -676,7 +676,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（社区养老中心招募志愿者）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage A · Volunteer Wanted for Community Elderly Center**\n\n**Volunteer Wanted for Community Elderly Center**\n\nDo you like staying with the elderly? Do you have free time on weekends? Our community elderly center needs volunteers to help with daily work.\n\n**Responsibilities (职责):**\n1. Chat with the elderly and listen to their stories.\n2. Help them read newspapers or books.\n3. Organize small activities like chess games or singing.\n\n**Requirements (要求):**\n* You must be patient and friendly (no experience needed).\n* You can work at least 2 hours a time (Saturday and Sunday).\n* You are a middle school student or above.\n\n**Benefits (福利):**\n* A volunteer certificate (证书) after 3 months.\n* Free training on how to communicate with the elderly.\n* Chance to learn about the life of the elderly and develop empathy (同理心).\n\nIf you are interested, please call Ms. Li at 0531-5566789 or send an email to elderlycenter@163.com.\nDeadline: July 30th.",
@@ -1213,7 +1213,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（Stella 走出考试失利）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nWhen 16-year-old Stella received her exam results last summer, she was heartbroken. She had studied for weeks, sacrificing (牺牲) time with friends and giving up her favorite hobbies. But the grades she received were far below what she had hoped for.\n\n\"I felt like a complete failure,\" Stella said. \"I thought all my hard work had been for nothing. I didn't want to show my face at school.\"\n\nFor two weeks, Stella stayed in her room, refusing to talk to anyone. Her mother tried to comfort her, but Stella pushed her away. She was angry at herself and didn't know how to move forward.\n\nThen one afternoon, her mother left a book on her bed. It was a biography (传记) of J. K. Rowling, the author of Harry Potter. Stella started reading and discovered that Rowling had been rejected (拒绝) by twelve publishers before one finally agreed to publish her first book. If Rowling had given up after the first rejection, the world would never have met Harry Potter.\n\nThat story changed something inside Stella. She realized that failure wasn't the opposite of success—it was part of the journey to success. She asked her teachers for more help, changed her study habits, and started setting smaller, achievable goals.\n\nWhen the next exam period came, Stella was nervous but prepared. Her grades improved significantly, but more importantly, she had gained something she didn't have before: resilience (韧性). \"I'm not afraid to fail anymore,\" she said. \"I know I can get back up.\"",
@@ -1815,7 +1815,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（学会积极倾听）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nWhen we talk, we expect others to listen carefully. But when someone else is speaking, do we show them the same respect?\n\nListening well does not come naturally to most people. We live in a busy world, so we often focus on certain things and miss the rest. This means we often do not truly pay attention to what people are saying. One way to listen with more care is to practice active listening.\n\nActive listening means focusing completely on what someone is saying and showing you understand. It is a way to make the speaker feel heard and valued.\n\nActive listening is not only hearing words. It also means noticing nonverbal (非口头的) communication. Nonverbal communication includes body language, tone of voice, and speaking speed. By practicing active listening, we can remember important information better and show others that we care. This useful skill makes people want to share their thoughts with us. It also helps build stronger relationships.\n\nTo become better at active listening, give the speaker your full attention. Although this sounds simple, it is easier said than done. The first step is to stop thinking about your phone and clear your mind of your own thoughts. Try not to plan what you will say next. When you let go of things that can distract (分心) you, it becomes easier to focus completely on the speaker.\n\nAnother way to practice active listening is to pay attention to body language. Research shows that 55% of face-to-face communication is nonverbal, 38% is vocal, and only 7% comes from words. So when someone is speaking, their body language is giving you information too. Keeping this in mind, you can respond (回应) properly by nodding, smiling, or looking at them politely.\n\nNow do you know how to listen actively?",
@@ -2481,7 +2481,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（中西方的“面子”文化）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nThe idea of \"saving face\" is a well-known idea and phrase in China. However, it is hard for Westerners to fully understand it. In simple words, this difference comes from the different social and cultural development of China and Western countries over time.\n\nBasically, American culture values individualism and directness. People there speak their mind and focus on personal views. In comparison, Chinese culture focuses more on keeping good personal relationships and living peacefully as a whole. We always care about others' feelings and try not to hurt anyone in public.\n\nFor example, in a business team meeting in the US, your partners may praise you for giving direct advice to your boss, because it shows your active initiative (主动性). But in China, it is more proper to avoid being too direct. You can talk to your boss about the problem privately later. This small difference helps people keep a friendly and respectful relationship at work.\n\nHere is another daily-life example about \"saving face\". Suppose (假设) you see an older gentleman on the street with toilet paper stuck to his shoe. In the US, people will pull him to one side, and quietly tell him the truth, so that he can remove it right away. In this way, you can help him avoid the embarrassment of not noticing the problem himself.\n\nHowever, some of my Chinese friends would choose not to mention it. They would let the older gentleman find the problem on his own. This method can save him from public embarrassment and prevent him from losing face in front of other people.\n\nUnderstanding the different meanings of \"saving face\" in China and Western countries can help you deal with all kinds of social situations politely and properly. It helps us communicate better with people from different cultures.",
@@ -3175,7 +3175,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解七选五（如何开始读经典名著）",
+      "title": "III. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读理解七选五**\n\nMost people think classics are hard, long, old language, and they're kind of boring. It's real and very common to have a fear of reading a classic book. ____41____ So if you don't want to miss it, follow the tips before starting any classic.\n\nBe a reader first. It would be better if you are already a reader when reading classics. Some people start reading with classic books, but they just cannot get into them. ____42____ So when you are already reading modern books, you already have that feeling of being a reader. Then it's easy to start classics.\n\n ____43____ You need to know which classics work for you. Different people have different choices of thinking and writing. Different writers have different ways of expressing their feelings and thinking. So when you love a writer, you also love their book, whatever its age.\n\nDon't be afraid. To read a classic, you don't need to be a literature expert. If you really love classics, then you can understand it. When you feel afraid, your mind cannot think clearly and you miss the easy meaning. ____44____ \n\nRead short classics. Many classics are very long, so people feel scared to even start them. And the language in classics can make reading slower. ____45____ You don't have to finish the big, scary ones to feel like you are a classics lover.",
@@ -3701,7 +3701,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（在山东博物馆做志愿者）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "passage": "**补全对话**\n\nA: Hi, Tengfei! I haven't seen you for a few days. ____46____ \nB: Hi, Yaming. I've been volunteering at the Shandong Museum.\nA: That sounds cool! What's it like there?\nB: ____47____ The museum has a long history and many ancient treasures.\nA: Wow! Are there any special exhibitions right now?\nB: Yes. ____48____ Some of the relics (文物) are over 3,000 years old. I also help guide visitors and answer their questions.\nA: That must be a great experience. ____49____ \nB: Sure. I learn a lot about history and how to talk to people politely.\nA: I really want to visit the museum sometime. Maybe I can join you as a volunteer too!\nB: That's a good idea. ____50____ ",
@@ -4113,7 +4113,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（“雪中送炭”的故事）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题A、B、C、D四个选项中，选出一个能填入文章中相应空白处的最佳答案。",
       "passage": "**完形填空**\n\nA long time ago, there was a warm-hearted king in the ____51____ of Zhao. He always cared about his ____52____ people very much.\n\nOne winter, the weather was quite cold. It snowed heavily for days and the whole world was covered with thick snow. All the local people had to stay inside their houses. What's worse, many families had nearly run out of firewood. Everyone was trembling because of the low ____53____ .\n\nOn a snowy night, the king of Zhao put on warm clothes and warmed ____54____ beside the fire in the palace. However, he still felt a little cold. Staring at the heavy snow outside the window, he thought to himself, \"I feel cold even in this warm palace. The common people must be suffering ____55____ much colder weather.\" He ____56____ thinking about how to help them get through the cold winter.\n\nSoon, the king made a ____57____ to support the people who were in trouble. He ____58____ his soldiers to prepare all necessary things and start their trip right away. They visited every family door by door and offered warm clothes and firewood to each household.\n\nWhen the local people saw the king and his soldiers coming to give them clothes and firewood, they were ____59____ touched. They praised the king one after ____60____ , \"What a great king we have! When we were in the most difficult time and needed help ____61____ , he gave us hope. This is exactly helping others at the most necessary moment!\"\n\nFrom then on, the saying \"offering timely help\" has been passed down. People use it to describe the ____62____ of giving support to others in time when they are in terrible trouble and need help the most, just like ____63____ firewood on cold snowy winter days.\n\nWe should learn from the kind king too. ____64____ other people meet difficulties, we should try our best to give them a ____65____ and become kind and helpful persons in our life.",
@@ -5137,7 +5137,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填空（Viola 在济南的美食与种菜生活）",
+      "title": "VI. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nViola Wilson, an American woman, moved to Jinan in her 66. ______ (forty) with her family. For her, living in a foreign country makes her enjoy different special experiences. It is surprising for her that Chinese people care about food culture so deeply.\n\nMany vegetables in China are not new to Viola, 67. ______ the way they cooked is much more different. For example, Viola 68. ______ (eat) tomatoes before. However, as soon as she tries the Chinese-style dish, she feels like she is eating a new type of vegetable. Viola thinks her Chinese neighbor cooks the 69. ______ (good) dishes in the world. Because she always puts some magic sauce (调味汁) when she is preparing food. So far, she has learnt how 70. ______ (make) some special dishes from her.\n\nBesides cooking, growing vegetables 71. ______ (be) one of Chinese favorite activities in 72. ______ (they) free time. They like growing vegetables 73. ______ much that they grow vegetables on the farmland and in their greenhouses. Viola also started to grow vegetables last year, including carrots and beans. \"When working on the farm, I am in my own little world,\" Viola said to the reporter 74. ______ (serious). \"And I can forget about the world's problems for a short time.\"\n\nViola plans to tell his friends what she experienced in China by making 75. ______ (video). She hopes more people can join her and enjoy planting vegetables.",

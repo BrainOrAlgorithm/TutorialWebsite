@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市教育教学研究院",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2024—2025学年济南市七年级上学期期末统考英语试卷（2025.01），共72题、满分150分：听力20题；阅读理解A篇 Jack 的新学校、B篇社团招新、C篇给 Müller 先生的建议信；六选五“如何学好初中”；标题匹配；补全对话；完形填空“Lily 的画展”；词汇语法运用；情境运用5图；书面表达“给笔友 Flora 介绍周一安排”。",
+  "summary": "2025.01 济南市七年级上学期期末统考英语试题（含官方答案）：听力、阅读理解 3 篇、阅读六选五、标题匹配、补全对话、完形填空、词汇语法运用、情境运用、作文，共 71 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2024—2025学年济南市七年级区域教育质量监测（2025.01期末统考）原卷10页完整核校，含听力与笔试全部官方参考答案、1:1全彩超清插图与高分写作范文。",
   "sections": [
     {
@@ -672,7 +672,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇（Jack 在新学校的第一天）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共3小题，每小题2.5分，满分7.5分（本节 A、B、C 三篇共12小题，满分30分）",
       "passage": "**A 篇 · Jack's First Day at Green Valley School**\n\nHi, I'm Jack. Today is my first day at Green Valley School. The school building has five floors. I have a map to help find my classrooms. My homeroom is Room 1A. It's on the first floor. My maths class is in Room 5B, and it is next to the library on the top floor of the building. The library is a big room with lots of books. For lunch, I go to the dining hall. It's on the second floor. In the afternoon, I have science in Room 1C, and it's on the first floor too, just like my homeroom. My last class is art in Room 3D, which is next to the gym on the third floor. I like my new school and I can find my way around easily with the school map.",
@@ -1012,7 +1012,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇（学校社团招新）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共4小题，每小题2.5分，满分10分",
       "passage": "**B 篇 · School Clubs**\n\nCome and join the clubs! You can make friends, learn new skills, and do something interesting outside of your daily classes. Here are some clubs for you.\n\n▶ Drama Club\nDo you like telling stories and acting them out? Do you want to develop (提高) acting skills and teamwork skills? Come to our club at 4:00 p.m. on Friday. See you in Room 107.\nEmail Amy at amy20@gmail.com.cn for more information.\n\n▶ Music Club\nAre you interested in singing? Do you want to be a singer? We have a singing class at 9:00 a.m. on Thursday morning. If you would like to join our club, please meet Ms. Li in the music room. You will fall in love with music!\nIf you have any questions, please send them to 1823854971@qq.com.\n\n▶ Sports Club\nIf you want to build a good body or enjoy an activity after a full day of classwork, come to join us. By playing sports together, you can make new friends and be more confident (自信的).\nTime: 10:00 a.m. Wednesday\nPlace: playground\nCall Sarah at 17700986345.",
@@ -1506,7 +1506,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇（写给 Müller 先生的建议信）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2.5分，满分12.5分",
       "passage": "**C 篇 · A Letter to Mr Müller**\n\nDear Mr Müller,\n    We have some ideas on how to make our school life better.\n    First of all, the morning lessons are from 9 o'clock to 12 o'clock and there are short breaks between lessons. It will be fine if there is a small café. We will be able to buy something to drink or eat. Then we can have a bit of fun time before the next lesson starts.\n    Besides, after a half-hour lunch, we would like to have another half hour of break. It will be great if there is a reading bar (书吧) for us to enjoy a good book and share book ideas with friends.\n    What's more, now we can play football or do other sports on the playground, but we also need to sit down and have some quiet time. It's best to have a few seats around the sports field.\n    Lastly, we are so interested in Chinese and would really like to have a Chinese club. We all know that China is a great country. We hope to find more information about China and learn to speak some Chinese. It would be a third language for most of us.\n    Thanks for giving us the chance to say what we think and we hope you find it helpful.\nYours truly,\nFriederike",
@@ -2010,7 +2010,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读六选五（如何学好初中课程）",
+      "title": "第二部分 阅读 · 第二节 阅读六选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从六个选项中选出能填入空白处的最佳选项，有一项为多余选项。",
       "passage": "**阅读六选五 · How to Learn Well in Your Junior School**\n\n阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有一项为多余选项。\n\nDo you want to know how to learn well in your junior school? Here are some ideas for you.\n\nListen carefully.\nWe listen in class so that we know what we need to learn, and to show respect (尊重) to the teacher. Also, we should listen to our classmates when they talk. ____33____ And remember to take notes when you hear something important.\n\n____34____\nMake your school day timetable and put it on your bedroom wall. ____35____ You need to start to do it a little earlier. This will give you time to check (检查) your work before you give it to the teacher.\n\nFind something fun.\n____36____ Maybe yours is art or computer science? However, it's also important to enjoy the other subjects, too. Try to find something fun in every subject. Maybe you don't love maths because you think it's boring. But if you work hard and get a little better, you may find it interesting.\n\nAsk for help.\nDo you have problems doing the biology or history homework? Don't just sit there. Ask a teacher or a classmate for help, or join a homework club at school. Lastly, don't say \"I can't!\"; say, \"I can!\" ____37____",
@@ -2555,7 +2555,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第二部分 阅读 · 第三节 标题匹配（为五段短文选标题）",
+      "title": "第二部分 阅读 · 第三节 标题匹配",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分。为每段短文选择一个最符合其主旨的标题。",
       "passage": "**标题匹配 · 为五段短文选择最佳标题**\n\n阅读下面五个语段，从给定的选项中选择一个最符合其主旨的标题。每个语段只对应一个最佳标题。\n\nA. My Personal Profile\nB. My Favorite Day\nC. My Summer Activities\nD. Classes, but not in a Classroom\nE. Weekend Time with My Grandparents",
@@ -3265,7 +3265,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Jason 和李梅谈新学校）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**补全对话 · Jason & Li Mei Talking About a New School**\n\n阅读下面对话，从每题所给的 A、B、C、D 四个选项中选出一个最佳答案完成对话。\n\nJason: Hi, Li Mei! ____43____\nLi Mei: Hi, Jason! I love my school life very much.\nJason: ____44____ Tell me more about it.\nLi Mei: My new school is very big and beautiful. There are many modern buildings in it.\nJason: That sounds great! ____45____\nLi Mei: The art building, because I like drawing. And next to it is a large sports field.\nJason: Wow, I like that. ____46____\nLi Mei: Yes. It's behind the sports field. There are all kinds of books in it and it's a great place for the book club.\nJason: Can I go to visit your school?\nLi Mei: Of course. You can come tomorrow. It's our school open day.\nJason: OK. See you tomorrow.\nLi Mei: ____47____",
@@ -3667,7 +3667,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第二节 完形填空（Lily 的画展）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共8小题，每小题1分，满分8分",
       "passage": "**完形填空 · Lily's Art Show**\n\n阅读下面短文，从文后每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。\n\n    Lily really loves to paint. She spends lots of her free time drawing and ____48____ to show the lovely pictures at the school art show. But she's worried that other people might not like her work.\n    Lily tells her good friend Helen about her worries. Helen gives ____49____ a smile and says, \"Don't be afraid, Lily. Just believe in yourself. You're really good at painting!\" Helen's words make Lily feel much better.\n    With Helen's help, Lily starts working harder on her paintings. Every day, she ____50____ in her room, trying to make her pictures look their best. Sometimes, she doesn't ____51____ the right colors and feels a bit sad, but she remembers Helen's words and ____52____ going.\n    Finally, the day of the art show comes. Lily feels a bit nervous (不安的) ____53____ excited when she stands next to her paintings, waiting for people to see them. Soon, she hears people saying her work is ____54____. One of her paintings, a picture of a sunny day, catches people's eyes and becomes the talk of the show.\n    With her hard work and love for painting, Lily makes it. She feels really ____55____. She thanks her friend Helen for helping her. She wants to share her love for art with the other students. So she hopes to start a club at school to let more students learn about it.",
@@ -4329,7 +4329,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第三部分 语言运用 · 第三节 词汇语法运用（56–66 题）",
+      "title": "第三部分 语言运用 · 第三节 词汇语法运用",
       "type": "fill",
       "subtitle": "共11小题；56–60 题根据汉语提示填写单词，每小题1分；61–66 题用所给词的适当形式填空，每小题2分；满分17分",
       "questions": [

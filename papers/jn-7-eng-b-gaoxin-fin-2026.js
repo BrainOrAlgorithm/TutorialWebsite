@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市高新区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025–2026 学年第二学期济南市高新区七年级英语期末试题，含听力（未附录音与答案）、四篇阅读理解、七选五、补全对话、完形填空、阅读填空、看图情景运用和书面表达，满分150分。",
+  "summary": "2026.06 济南市高新区七年级下册期末英语真题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年第二学期期末 七年级英语参考样题（2026.6 · 高新区，共10页完整试题）",
   "sections": [
     {
@@ -678,7 +678,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · 第 1 篇（Wang Wei 的济南推荐帖）",
+      "title": "II. 阅读理解 · 第 1 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "📱 **10:56  |  Wi-Fi · 满格电量（手机在线互动帖）**\n👤 **Lily:** Where are you now, Wang Wei?\n👤 **Wang Wei:** I'm at the theatre in Jinan. Look! The people are performing (表演) shows about Xin Qiji, a great hero from Jinan. The actors are singing loudly and acting perfectly. They wear colorful ancient clothes.\n👤 **Lily:** Wow, I'm planning to take a trip to Jinan next month. What can I do to learn more about the city before the trip?\n👤 **Wang Wei:** How about watching Xin Qiji's show first? The show tells the story of his life and how he protected (保护) our country.\n👤 **Lily:** That sounds great. What interesting things can I do in Jinan after I get there?\n👤 **Wang Wei:** Jinan is also famous for its culture, long history and local food. You can visit great places like Baotu Spring and Daming Lake. You can also try popular local snacks such as braised pork (把子肉) and oil twists (油旋).\n👤 **Lily:** Nice! I can't wait to start my trip.",
@@ -1046,7 +1046,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · 第 2 篇（智能熊猫公交车）",
+      "title": "II. 阅读理解 · 第 2 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Look! Here comes a cute bus. It looks like a panda with black ears and big eyes. It can carry 22 passengers (乘客) and is about 12 meters long. A Chinese company (公司) made it. People call it Smart Panda Bus. The Smart Panda Bus uses AI. It can do many things. The bus can even drive by itself. Don't worry! It's very safe.\nWhen you get on the bus, you use your card on a machine. It will read your card and know who you are. There are also some robots on the bus. You can talk to <u>them</u> and ask them for help. If there are thieves (小偷) on the bus, they will call the police. Also, on each bus, there is another machine. You can buy foods and drinks in it.\nPeople in some cities, such as Changzhou in Jiangsu, Jinan in Shandong and Deyang in Sichuan can take the bus. Do you want to take the panda bus? More cities will put the bus into use. I think soon you will be able to take the bus in your city.",
@@ -1549,7 +1549,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · 第 3 篇（旅行家徐霞客）",
+      "title": "II. 阅读理解 · 第 3 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "As the saying goes, \"Read ten thousand books and travel ten thousand miles.\" Traveling is a very popular thing now. But a long time ago, some people already traveled around China and they got a lot from traveling.\nAbout 400 years ago in China, there was a traveler. He spent about 30 years traveling across China. His name was Xu Xiake. Xu Xiake was from Jiangsu Province. When he was a child, Xu enjoyed reading books about Chinese mountains and rivers. These mountains and rivers were very beautiful. He made a wish to see them one day.\nAt that time, many other children studied hard to take exams. But Xu's father often let his son go out and <u>discover</u> the world. Xu started to travel when he was about 22 years old. Before he left, his mother made him a hat for the traveling.\nXu traveled to 21 provinces and over 100 cities in China. He climbed thousands of mountains and discovered over 350 caves (洞穴). He also discovered the Yangtze River's headwaters (上游源头).\nUsually Xu traveled on foot. He slept and ate in the places where few people lived. Sometimes he met dangerous animals, but he wasn't afraid. He always enjoyed traveling. He kept a diary while traveling and the book The Travels of Xu Xiake is still popular today!",
@@ -2095,7 +2095,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · 第 4 篇（天气对人的影响）",
+      "title": "II. 阅读理解 · 第 4 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Different weather makes people feel different. It has an influence (影响) on people's health, intelligence (智力) and feelings.\nIn August, it is always hot and wet in the southern part of the United States. People there have heart trouble and other kinds of health problems during this month. In the Northeast and the Middle West, it is very hot at some times and very cold at other times.\nThe weather can also influence intelligence. For example, the IQ (智商) of students was very high when a very strong wind came, and it can help people have higher intelligence. Very hot weather makes students in many schools of the United States often get bad grades in exams in July and August.\nWeather also has a strong influence on people's feelings. Winter may be a bad time for thin people. They usually feel cold during these months. They might feel unhappy during cold weather. But fat people may have a hard time in hot summer. At about 18℃, people feel well.\nAre you feeling good, tired or unhappy today? It may be the weather's problem.",
@@ -2571,7 +2571,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解七选五（公明仪对牛弹琴）",
+      "title": "III. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Long ago, there was a musician (音乐家) called Gongming Yi. He was good at playing the qixianqin. He loved it so much that he played it at home almost every day. ____41____ When they were free, they often went to Gongming Yi's house and listened to his music.\n____42____ Suddenly, he had an idea and thought, \"Everyone loves my music. Why don't I play for this cow?\" Then he moved his qixianqin to the front of the cow and began to play it. He played it very well and the music was beautiful, but the cow showed no interest in it. ____43____\nHe thought the music he played could be too difficult for the cow. So he tried to play some easy music. ____44____ Gongming Yi felt unhappy. He asked himself, \"Do I really play well?\" At last, he said to himself, \"The cow didn't know my music.\" Then he took his qixianqin and went away.\nThis is not just a funny story, but it can also teach us something. ____45____ First, don't say anything to the people who don't know about you at all. Second, if you talk to a wrong listener, you are wasting time.",
@@ -3051,7 +3051,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（餐馆点午餐）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。根据对话内容，从每小题所给的四个选项中选出最佳选项。",
       "passage": "A: Morning, sir! ____46____\nB: Yes, please. I'm looking for something to eat for lunch. ____47____\nA: For lunch, we have noodles, dumplings, and salad. Would you like to try our noodles?\nB: Sure. ____48____\nA: The noodles are 15 yuan. Would you like something to drink with that?\nB: Yes, please. I'd like some water. ____49____\nA: Yes, the water is free. You don't need to pay for it. Anything else?\nB: No. That's all.\nA: Great. Your order will be ready in about ten minutes.\nB: That's fine. ____50____\nA: You're welcome. Enjoy your meal!",
@@ -3443,7 +3443,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（Bernie 和西瓜的瓜心）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "My father's friend Bernie has a big store to sell fruits and vegetables. When I was a kid, watermelon was a special ____51____. Every summer, when the first watermelons arrived, we went to his store to ____52____ the watermelon. Bernie took a knife and cut open a watermelon. We ____53____ the watermelon quickly, sat with our legs hanging on the dock (码头) and bent (弯曲) a little so the ____54____ wouldn't get on our clothes. We ate only the best part—the ____55____, juicy, red center with no seeds (籽) and threw away the rest part.\nMy father said Bernie was a rich man. Bernie had a lot of money. At first, I thought that's ____56____ my father thought he was rich. But later, I ____57____—because he knew how to enjoy life. Bernie worked hard, but he also took time to enjoy life with friends and ate only the ____58____ of the watermelon.\nI learned that being rich was not just about money. Some people had a lot but seldom ____59____. Others didn't have much and lived a ____60____ life, but they still felt rich.\n____61____ you didn't take time to sit on the dock, hang your legs, and share small happy moments with others, work might be taking over your ____62____.\nFor many years, I forgot this ____63____. I was too busy trying to make money and ____64____.\nNow, I remember again. I hope I still have time to enjoy life. That's the center of the watermelon. The rest? I throw it away. Now, I am truly ____65____.",
@@ -4401,7 +4401,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填空（慢跑的好处）",
+      "title": "VI. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "Every day, in all ____66____ (kind) of weather, a lot of men and women go jogging. Look! Lots of people ____67____ (jog) along the street now. Why is jogging so popular now? Most people start jogging ____68____ they think it is a very good exercise. Jogging makes the heart strong and helps people keep ____69____ (health). If you keep jogging, you don't have to go without meals to be slim. Jogging can also make you feel better about yourself.\nBenny is ____70____ 42-year-old man and works in an office. He ____71____ (begin) jogging a few years ago because he was fat. At ____72____ (one) he could only run about 500 meters, but two years later, he could run over 20 kilometers.\nDo you jog? If you do, be sure to ask your doctor ____73____ advice. Does jogging cost much? Almost nothing. But it is very important ____74____ (have) a good pair of shoes. They should be made especially for jogging. If not, when you run on hard ground for a long time, ____75____ (you) feet may hurt.",

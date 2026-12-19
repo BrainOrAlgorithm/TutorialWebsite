@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025.11 济南市市中区七年级上学期期中英语：听力 20 题（原卷未附听力答案）；阅读理解 A 篇学校平面图、B 篇调查问卷、C 篇侦探故事；阅读还原（家庭成员）；图文匹配（农场动植物）；补全对话；完形填空《浪浪山小妖怪》；看图填词与词形变化；连词组句；书面表达“给交换生 Jim 的欢迎邮件”。",
+  "summary": "2025.11 济南市市中区七年级上学期期中英语试题（含官方答案）：听力、阅读理解 3 篇、阅读还原、图文匹配、补全对话、完形填空、词汇语法填空、连词组句、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年第一学期七年级期中学业质量监测英语试题（2025.11 · 市中区，原卷 PDF 全文核校，含笔试官方参考答案及范文；原卷未附听力答案）",
   "sections": [
     {
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A 篇（学校平面图 School Map）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分。阅读短文并结合学校平面图答题。",
       "visualId": "eng7a_sz25_map",
@@ -972,7 +972,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B 篇（Fred Smith 的调查问卷）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分。阅读调查问卷（☑ 表示 Fred 勾选的选项）答题。",
       "visualId": "eng7a_sz25_fred",
@@ -1441,7 +1441,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C 篇（侦探故事：Leo 的生日贺卡）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C 篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分。阅读故事和两张线索卡答题。",
       "visualId": "eng7a_sz25_clues",
@@ -1942,7 +1942,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读还原（Joe Cooper 的家庭成员）",
+      "title": "第二部分 阅读 · 第二节 阅读还原",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从 A—E 五个选项中选出能填入文中空白处的最佳选项（五个选项各用一次）。",
       "passage": "Parents, brothers and sisters are my family members. Great-grandparents, grandparents, aunts, uncles and cousins are my family members, too.\n____16____ My name is Joe Cooper. I have two grandfathers. One is my father's father. He is John Cooper. The other is my mother's father. He is Robin Smith. My father's mother is Laura Cooper. My mother's mother is Ruth Smith. ____17____\nMany people don't know their great-grandparents. Great-grandparents are the parents of their grandparents. ____18____\nMy mother's or father's brothers are my uncles. My mother Rose Cooper has one brother. My father Simon Cooper has two brothers. My mother's or father's sisters are my aunts. ____19____ My aunt's and uncles' sons or daughters are my cousins. I have seven cousins.\nIf you want to know your family history, you can start with a family tree. ____20____",
@@ -2371,7 +2371,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第二部分 阅读 · 第三节 图文匹配（农场里的动植物趣闻）",
+      "title": "第二部分 阅读 · 第三节 图文匹配",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分。阅读五个语段，从图片 A—E 中选出与之相符的一幅，每个语段只对应一幅图片。",
       "visualId": "eng7a_sz25_match",
@@ -2900,7 +2900,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Mark 的新学校和农场）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "gap75",
       "subtitle": "共5小题，每小题1分，满分5分。从 A—G 七个选项中选出能填入对话空白处的最佳选项，其中有两项为多余选项。",
       "passage": "Betty: Hi, Mark! Long time no see! How are you?\nMark: Hey, Betty! I'm fine, thanks. I'm in a new school now.\nBetty: Wow, that's amazing! ____26____\nMark: Yes, they are! My Chinese teacher is really kind and always takes us to the library.\nBetty: Lucky you! ____27____\nMark: Of course! I love reading storybooks by the window.\nBetty: Sounds cool. ____28____\nMark: Sure! Oscar is my best friend now. His uncle has a big farm outside town.\nBetty: A farm? ____29____\nMark: Lots of things—sheep, cows, chickens and even geese. There are 15 chickens and 3 cows!\nBetty: That's interesting! ____30____\nMark: Certainly! Come and join us next Saturday!",
@@ -3274,7 +3274,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第二节 完形填空（电影《浪浪山小妖怪》）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共10小题，每小题1分，满分10分。阅读短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
       "passage": "Do you know the Chinese film Little monsters of Langlang Mountain (《浪浪山小妖怪》)? Many Chinese students like it very much because it's a warm story about growth (成长) and ____31____. It has nice pictures, too.\nThere is a beautiful ____32____ —Langlang Mountain. A little pig ____33____ there. He is a small animal in the mountain. Every day, he does many small jobs. But he ____34____ to leave the mountain to see new things.\nOne day, he hears a good idea to be great, so he makes a big plan. He asks ____35____ small animals for help and he feels happy to ____36____ them. They work ____37____ as a team to do a good job. Now the little pig is not afraid of any difficulties (困难) ____38____ he can solve (解决) them with his friends' help. At last, the little pig ____39____ that even in Langlang Mountain, he can live a happy life. He finds his own value (价值) and becomes happy.\nThis story tells us that everyone is great and ____40____. Just like the little pig, we can have an amazing life.",

@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市高新区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "济南高新区东城逸家初级中学 2026 年 9 月九年级英语月考全卷 81 题：听力 1–20 题（本卷未收录录音与答案，附听前预测技巧）；阅读 A 篇中国文化课程海报、B 篇美国青年 Connor 在中国的 16 年、C 篇科技助力农业减少粮食浪费、D 篇城市灯光让鸟儿唱得更久；七选五“猫为什么不喜欢水”；补全对话参观机器人展；完形填空 Lin 的十一岁生日礼物；阅读填空 Ethan 的才艺表演；情景运用 5 幅插图；书面表达 The Best Way to Learn English。",
+  "summary": "2026.09 济南高新区东城逸家九年级上册英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "济南高新区东城逸家初级中学 2026-2027 学年第一学期规范答题 英语试题（2026.09.28，共8页完整试题）",
   "sections": [
     {
@@ -679,7 +679,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇（中国文化课程海报）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "translation": [
@@ -1108,7 +1108,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇（美国青年 Connor 在中国的 16 年）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Sixteen years ago, American teenager Connor decided to move to China. Neither his friends nor his family understood his decision. Just like many Western people, he thought China was a place with a slow life, quiet streets and traditional customs. He was excited, but he didn't realize that the reality (现实) would be completely different and would change his life forever.\nWhen his plane landed in Beijing, he was shocked by the size of the city and the number of people. At first, he felt lost. However, he soon found that Beijing was lively, full of energy, bright lights and non-stop change. Seeing streets rebuilt with new buildings in just a few months made him realize his old ideas about China were wrong.\nLiving in this active environment was challenging, but Connor gradually <u>adapted</u>. He learned Chinese, made friends with local people, and started to understand the new culture around him. He found that people here were very knowledgeable and often enjoyed talking about interesting topics. What's more, he noticed that this experience changed his own personality. Back in America, he had been a bit quiet, but living in China helped him become much more outgoing. It was like he discovered a new, more confident part of himself.\nNow, 16 years later, China is Connor's home. He married a Chinese woman and they have a son. His life in China taught him it's important to experience things himself instead of believing stereotypes (刻板印象). It also taught him that our views on the world can change wonderfully when we open up to new places and people. For Connor, China is where he truly grew up.",
@@ -1716,7 +1716,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇（科技让农业更聪明、更少浪费）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Have you ever wondered how food ends up on your plate? Growing food is hard work, but today, modern technology is making farming smarter and better. In China, farmers and scientists are using new ideas to grow more food and, very importantly, to waste less. This helps make sure there is enough food for everyone.\nIn some places, the work doesn't stop after the harvest (收获). The food, like rice and grain (谷物), is kept in very large buildings. In the past, bad insects could sometimes eat the food. But now, some of these buildings have a smart AI system (系统). This computer system watches the food 24 hours a day. If it sees any problems, it sends an alarm. This is like having a clever robot guard that keeps the food safe and clean.\nThere is also smart technology for preparing the food. For example, when we get rice from the fields, it has a brown coat that we need to take off. A company in China has found a new way to do this. Their special machines can take off the coat very carefully. This method wastes less rice and can produce 32 kilograms more rice for every ton. It is like peeling an apple perfectly, so that you can eat more of it.\nThese new ideas show that farming is not just about working in the fields. It is also about using science and technology to solve problems. If we are smart about how we grow, keep, and prepare our food, we can make sure that every grain is used well. This is a great way to help feed more people and take care of our world.",
@@ -2285,7 +2285,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇（城市灯光让鸟儿唱得更久）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "A new study shows that birds in cities stay active longer because of artificial (人为的) light. It found that birds in bright city areas sing for more time each day than those in the quiet countryside.\nLight pollution comes from street lights, buildings, and cars. This brightens the natural darkness and can fool animals into thinking it is daytime for longer than it is.\nScientists studied more than four million bird calls from BirdWeather, a citizen-science project (one where the public gathers the information). People send in recordings of birdsong and BirdWeather uses artificial intelligence (AI) to recognise the sounds they send. Then <u>it</u> uses that information to study birds' behaviour and population changes. The information that users sent in was compared with a survey of light pollution taken from images collected by satellites (卫星) in space.\nResearchers listened to birdsong from the mornings and evenings when the birds were most active. They found that birds in towns or cities, which have lots of light pollution, sing for an average of 50 minutes longer every day. They start about 20 minutes earlier in the morning and then continue for about 30 minutes more in the evening.\nNot all birds act the same way toward artificial light. Birds with relatively larger eyes seemed more sensitive (敏感的) to it. American robins, Australian magpie-larks and European goldfinches remain active for a longer time each day than average, while small-eyed birds such as sparrows (麻雀) showed less change.\nHowever, not all birds act the same. More study is needed into how birds are influenced. For example, Dr. Brent Pease from Southern Illinois University, said it was unclear if less sleep time is bad for birds. He pointed out that \"they have developed interesting strategies to deal with loss of sleep during migratory (迁徙的) periods.\"",
@@ -2882,7 +2882,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（猫为什么不喜欢水）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "While surfing the internet, you might have seen videos of cats taking a shower. Most cats fight or look unhappy. ____41____\nEvolution (进化) may be the first reason. Different from dogs, cats haven't changed much over the past 10,000 years. They still act a lot like their ancestor, the African wildcat. \"African wildcats are typically going to be hunting on land. So they didn't really develop the habit of being in the water,\" cat expert Kristy Vitale told Popular Science. So it makes sense that today's cats don't jump into pools with much excitement.\n____42____ Jennifer Vonk, a cat expert from Oakland University, said that cats find being wet uncomfortable, and it can mess with their sense of smell. ____43____ It may also bring new smells they don't like, like the chemicals (化学物质) in tap water.\nOn the other hand, getting wet may throw off a cat's balance. For example, whiskers (胡须) help cats explore their surroundings and find their way. ____44____\n\"In general, cats do not need to be given a bath by their owners,\" US professor Alison Diesel told VMBS News. ____45____ Taking showers may also harm cats, which can influence the human-animal relationship.",
@@ -3442,7 +3442,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（参观机器人展）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Weiwei: Hi, Mark! The robot show is starting today.\nMark: Really? ____46____\nWeiwei: Of course! A new home robot named \"Lingbao\" can understand your feelings.\nMark: ____47____ Can even a machine understand our feelings? How does it do that?\nWeiwei: By remembering your habits. For example, if you always listen to music after school, the music player will turn itself on.\nMark: Wow, it's like a real friend! ____48____\nWeiwei: A robot can now help patients learn to walk again. They're changing our lives.\nMark: That's truly meaningful.\nWeiwei: ____49____\nMark: It is a challenge, but it's getting better.\nWeiwei: It seems robots will be our helpful partners in the future.\nMark: ____50____ Let's go and see the future for ourselves!",
@@ -3863,7 +3863,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（Lin 的十一岁生日礼物）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "For his eleventh birthday, Lin was given a gift that would shape his life. On that day his father took him to the Children's Activity Centre and said he could choose any ____51____ that interested him. There was just one requirement: Lin would have to ____52____ to study it for at least one year.\nTo that point Lin had had many hobbies, but ____53____ kept his interest for more than a week or two. His mum once gave him a bag of stamps to encourage stamp collecting. That hobby ____54____ a week. Then his father got him some paints. Those paints were now under his bed, still ____55____. This time Lin's parents would let him ____56____.\nLin's eyes moved down the noticeboard and stopped at \"Photography\". He liked the idea of taking beautiful pictures, ____57____ the notice said that each student needed their own camera. Although Lin's family weren't poor, they weren't rich ____58____, and a camera cost a lot of money.\nKnowing a camera was more than his family could easily afford (买得起), he continued looking down the noticeboard for other courses. The next course to ____59____ his eye was \"Cooking\". It sounded like something he would enjoy: inexpensive and ____60____. It could be done alone and it was also creative.\nHis dad agreed although he had ____61____. Much to his parents' surprise, Lin kept his promise. He studied ____62____ at the centre every Saturday, and practised at home, making delicious meals for his family. Lin got great satisfaction ____63____ the pleasure his food brought to others.\nThe months turned to years but his love for cooking ____64____ changed.\nNow Lin is an adult and ____65____ a successful restaurant. When customers say they enjoy his meals, he still gets the same pleasure he did as a child and remembers the special gift he received all those years ago.",
@@ -4847,7 +4847,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（Ethan 的才艺表演）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "Every day after school, Ethan would rush home, play his guitar and lose himself in the music. Playing was his greatest joy.\nOne day, there would be a local talent show in his town. Ethan decided ____66____ (join), but soon he started to worry. He compared himself ____67____ other musicians and began to question his skills. The fear of failure began to weigh on him.\nEthan's grandfather noticed Ethan ____68____ trouble. He then shared a story from when he was young. \"I once dreamed of being a painter, ____69____ self-doubt held me back,\" he said, \"I went to see ____70____ old artist, who told me to paint a picture in front of a crowd. I was scared and didn't know what to do.\"\nThe artist smiled and said, \"Don't worry about ____71____ others think. Paint from your heart. True beauty ____72____ (come) from being real, not being perfect.\" With this advice, Ethan's grandfather let his feelings guide him. The crowd watched as a beautiful picture took shape.\nInspired (启发) by his grandfather's story, Ethan walked onto the stage ____73____ (brave) and played like never before. His fingers danced over the strings (弦), creating music that touched the hearts of his listeners.\nEthan didn't win the talent show, but he felt like a ____74____ (win). He learned that success isn't just about winning a prize—it's about enjoying what you love to do. The true prize is the journey ____75____ (it).",

@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "收录济南育英中学 2026 年 6 月八年级下册 Unit 7 英语单元测试全卷 81 题：听力 1–20 题（本卷未附录音与听力答案，提供听前预测技巧）；阅读 A 篇四部经典英文小说推介表、B 篇中学生阅读习惯调查、C 篇翻译让中国作品走向世界、D 篇 L3 自动驾驶汽车获批上路；七选五如何挑选一本好书；补全对话“手拉手”乡村活动；完形填空读《鲁滨孙漂流记》有感；阅读填空《快乐王子》；情境运用 5 幅图书插图；作文为英语读书报告“推荐一本好书”。除听力外每题配官方答案、分步精析与考点讲义，阅读类大题配逐句对照翻译。",
+  "summary": "2026.06 济南育英八年级下册 Unit 7 英语单元测试：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2024级八下英语 Unit 7 单元素养提升（2026.06 · 育英中学，共8页完整试题，全套8张1:1原卷超清配图 ）",
   "sections": [
     {
@@ -672,7 +672,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇（四部经典英文小说）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_yy_u7_2026_books",
@@ -1170,7 +1170,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇（中学生阅读习惯调查）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nReading is one of the best habits a person can develop. It is like a key that opens the door to a whole new world. For middle school students, reading not only improves their language skills, but also <u>enriches</u> their knowledge and shapes their personality. However, many teenagers spend too much time on phones and computer games, and they hardly have time to read books.\n\nA recent survey was done among 500 eighth-grade students in our city. The result shows that only 35% of students keep a weekly reading habit. About 40% of students read books only when their teachers ask them to do homework. The rest of the students almost never read extra books after school. Most students said they had no time for reading because of too much schoolwork. Some others thought reading was boring and playing online games was much more fun.\n\nIn fact, reading can help us relax after busy study. When you read a storybook, you can forget your stress and troubles for a while. Reading history books lets us know more about the past and learn lessons from history. Reading science books opens our eyes to the magic of nature and technology. What's more, reading can improve our writing ability. The more we read, the better we can write articles.\n\nParents and teachers should guide teenagers to form good reading habits. Schools can set up reading corners and hold reading sharing activities every month. Parents can set a good example by reading with their children at home every evening. Choosing interesting books that students like is also a good way to make them fall in love with reading. Never think reading is a waste of time. It is the most valuable investment in our life.",
@@ -1793,7 +1793,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇（翻译让中国作品走向世界）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nChinese culture is becoming more and more popular in the world. Translation (翻译) plays an important role. Here are two Chinese books and one Chinese movie. They are all popular in the West.\n\n**The Three-Body Problem**\nThe Three-Body Problem, as the most well-known work of Chinese science fiction, won the Hugo Award. Its translator (翻译家), Ken Liu, helped it become popular. Ken Liu can speak both Chinese and English. That made him the best person to translate the story. Ken Liu didn't translate the book word for word. Instead, he tried to make it easier for English readers to understand. Foreign readers like the English version (版本). Many English speakers have become fans of Liu Cixin, the writer of the book.\n\n**Ne Zha (《哪吒之魔童降世》)**\nThe American translator Jeremiah Willhite translated the film. He learned Chinese while in college and is a big fan of Chinese culture. He has read many classic Chinese books, such as Tao Te Ching (《道德经》). His work has helped English speakers enjoy the movie. On the movie review (影评) website RottenTomatoes, Ne Zha has a rating (评分) of 88 percent.\n\n**Legends of the Condor Heroes (《射雕英雄传》)**\nThe British translator Anna Holmwood began to learn Chinese at 21. When she read Jin Yong's work Legends of the Condor Heroes, she loved the stories and characters in the book. She wanted to bring the book to more people. Many phrases in the book are hard to translate. But Holmwood made them easy to understand and natural. The English book came out in the UK in 2018.",
@@ -2369,7 +2369,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇（L3 自动驾驶汽车获批上路）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_yy_u7_2026_readd_car",
@@ -3109,7 +3109,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第三节 阅读七选五（如何挑选一本好书）",
+      "title": "第二部分 阅读 · 第三节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nReading is a lifelong journey. Put yourself into a world of books and get lost in another world—but where do you start? ____41____ \n\n**Ask a librarian for help.**\nThe best people to answer your questions are librarians! ____42____ If you tell a librarian what you have read before and what you liked or disliked about it, they will suggest some possible books for you to try.\n\n**Make a change.**\n ____43____ You may get used to reading history books or you just take an interest in science fiction. What about the books about culture? You'll never know until you try. Give a new style a chance and you may enter a whole new world of reading.\n\n**Read reviews.**\nBook reviews can help you decide if a book is for you. There are usually short reviews on the covers of books. ____44____ Some websites provide book advice from writers, parents and teachers. Some people's ideas about the books are very interesting. Their ideas may help you get the right pick.\n\n ____45____ \nReading something comfortable might be your first choice. But why not challenge yourself to read something more difficult? It is a good way of pushing yourself to improve your reading skills.",
@@ -3629,7 +3629,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（“手拉手”乡村活动）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nMike: Hello, Tom!\nTom: Mike! ____46____ Where have you been?\nMike: I've been to the countryside.\nTom: ____47____ \nMike: For a week.\nTom: For what?\nMike: For the \"hand-in-hand\" activity. We gave some money and school things to the children there to help them go to school.\nTom: ____48____ What else did you do?\nMike: We lived together with the children in their homes and made friends with them.\nTom: Great! ____49____ \nMike: Though they live a hard life, they study very hard. By the way, ____50____ \nTom: We just had our mid-term exams in our school, and I have passed it.\nMike: Congratulations!\nTom: Thank you.",
@@ -4025,7 +4025,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（读《鲁滨孙漂流记》有感）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空 · Reading Robinson Crusoe**\n\nLast year, my English teacher asked us to read the classic novel Robinson Crusoe. At first, I thought it was just a common story for kids, and I had little ____51____ in it. I always loved short stories and funny videos, so a long novel seemed ____52____ and tiring. But my teacher smiled and said, \"This book will change your mind. It's not just a story, but a lesson about life and courage.\" I decided to follow her advice and gave the book a try.\n\nOn the first night, I planned to read only ten pages, but I was so attracted that I couldn't put it down. The writer told the story of Robinson Crusoe, a young man who loved adventures and wanted to see the ____53____ places in the world. He left his comfortable home and went to sea with a big dream. Unluckily, a strong storm destroyed his ship, and all the other sailors died. He was the only person alive and was washed up on a small, lonely island with no houses, no people, and not much food.\n\nLife on the island was ____54____ difficult than he could imagine. He had to face hunger, illness, bad weather, and even wild animals. But he never lost hope. Every morning, he got up early to ____55____ food. He learned to grow corn, make tools and build a strong house to ____56____ himself from danger. He wrote diaries every day to drive away from ____57____ and record his hard life.\n\nWhat touched me most was his strong mind. He worked ____58____ than anyone else to improve his life. He never gave up even in the ____59____ situation. Several years later, he saved a man from some bad men and ____60____ him Friday. They became close friends and helped each other. ____61____ , a passing ship saved them and took them back home.\n\nThis book has become one of my ____62____ books in my life. It tells us that life is full of difficulties, but we must be brave enough to face them. I will ____63____ this lesson deep in my heart. I hope more teenagers can ____64____ good reading habits and enjoy the fun of great books. Thanks to this book, I will keep trying to become the ____65____ version of myself.",
@@ -5131,7 +5131,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（《快乐王子》）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入 1 个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空 · The Happy Prince**\n\nThe Happy Prince is the main character from Oscar Wilde's famous story The Happy Prince. Here is an 66. _______ (introduce) of him.\n\nThe prince was not a real prince. In fact, he was a statue (雕像). People covered his body with gold and expensive stones years ago. Since then, he 67. _______ (stand) in a small town. People called him the Happy Prince because there was a smile on his face. However, gradually, the prince could not smile any more.\n\nMost people in the town were so poor and day 68. _______ day they couldn't even feed themselves at all. The prince was very sad and decided to help them. The prince wanted 69. _______ (get) to his feet, but he couldn't. A little bird helped him give away his gold to 70. _______ poor.\n\nThe bird was on his way back to his home when the prince stopped him and 71. _______ (state) the situation to him. The bird chose to stay, as the prince was so kind. He still wished to go home but now it was too late. The cold weather killed him. The bird 72. _______ (lose) its life while helping poor people. Its 73. _______ (die) broke the prince's heart into two halves and he 74. _______ (doubt) his own life. However, when spring came, an angel visited the town and chose 75. _______ (they) as the two most valuable things on earth. At last, they could live in a garden of gold for long.",

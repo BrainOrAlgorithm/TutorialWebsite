@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025—2026 学年第二学期济南市历城区七年级英语期末质量检测全卷 86 题：听力 1–20 题（原卷未附录音与答案）；阅读 A 篇 Lily 画彩虹、B 篇 STAY FIT 运动课程海报、C 篇导盲犬、D 篇“耳虫”现象；七选五“人人都能传播传统文化”；补全对话 Tom 和 Bob 的电话；完形填空“小鸟寻找幸福”；用所给词的适当形式填空 10 题；汉译英 10 句；书面表达给笔友 Peter 推荐济南景点。除听力外均附官方答案，并配逐题分步精析、逐句对照翻译与大题讲义。",
+  "summary": "2026.06 济南市历城区七年级下册期末英语真题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、用所给词的适当形式填空、汉译英、书面表达，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025—2026 学年第二学期期末质量检测 七年级英语试题（2026.06 · 历城区，共8页完整试题）",
   "sections": [
     {
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（Lily 画彩虹盼天晴）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "It's a boring day for Lily. It's raining outside, and it's cloudy.\nLily is staying at home with her grandmother. Her grandmother is cooking. She wants to make a fruit salad first. Lily would like to go outside to play football with her friends. \"Grandma, how can I make the weather sunny?\" she asks.\n\"If you can see a rainbow (彩虹), the weather will get sunny,\" Grandma laughs.\nLily looks around, but no rainbows are in the sky. Then she has an idea! She can draw a rainbow, and then it can come out and drive away the clouds.\nLily gets busy. Her grandmother tells her the colours of a rainbow to help her get it right.\nIt takes 20 minutes for Lily to finish her best rainbow drawing. She holds her picture up to the window. It doesn't work. But some time later, when Lily wants to put her picture back into the box, she looks out of the window, and there really is a rainbow.\nLily tells the exciting news to her grandma. Grandma is still cooking, but she is happy for Lily.\nLily calls her friends. They can go out to have fun after lunch.",
@@ -1255,7 +1255,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（STAY FIT 暑期运动课程海报）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分。阅读 STAY FIT 暑期运动中心海报，回答第 26–30 题。",
       "visualId": "eng7b_lc_fin_2026_poster",
@@ -1700,7 +1700,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（导盲犬 Guide Dogs）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng7b_lc_fin_2026_dog",
@@ -2243,7 +2243,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（脑中挥之不去的“耳虫”）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "It is fun when a nice song stays in your head. But it becomes bad if the song plays again and again all the time!\nPeople call these songs earworms. You may have an earworm after you listen to a song. You can also think of the song and get an earworm when you go to the place where you first listened to it.\nScientists study earworms for many years. They find some songs are easier to stay in our heads. First, these songs are usually fast. Second, their music is easy to remember. Third, their sound changes in special ways.\nWith brain (大脑) pictures, scientists find out what happens inside our heads with earworms. When we listen to music or just think about it, one part of our brain starts to work. It helps us understand all kinds of sounds. It sends messages to other brain parts about our memories and feelings. Some scientists say the brain keeps sending these messages without stopping, so we hear the same song over and over in our mind.\nWhy does our brain play one song again and again? People still don't know the exact answer. A long time ago, people had no writing. They told useful things to each other with songs. So our brains might learn to keep songs inside to remember important news.\nNo matter why earworms happen, playing songs again and again can make us unhappy. But we have good ways to stop it. We can listen to a new song or play games to stop thinking about the old song. Eating what you like also works, because it stops the brain from keeping the song's memory (记忆). If you do nothing, the song will <u>disappear</u> by itself soon. That's really good news!",
@@ -2939,7 +2939,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解七选五（人人都能传播传统文化）",
+      "title": "III. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Traditional (传统的) Chinese culture is the greatest treasure of our country. It has traditional poems, tea culture, paper-cutting and traditional festivals. Now China is famous around the world, and more foreign teenagers want to learn about Chinese culture. However, most middle school students believe that sharing traditional culture is only the job of experts (专家). ____41____ Every student is able to share it in easy ways.\nFirst, we should learn cultural knowledge well at school. When we have Chinese classes, we can listen carefully to cultural stories behind texts. ____42____ It makes us remember cultural things much better. We cannot share culture well if we know little about it ourselves.\nSecond, we can show traditional culture at social activities. Many places hold cultural activities on weekends. We can share how we make paper-cutting or enjoy traditional poems there. ____43____ People will have a good feeling about these acts.\nThird, we can share culture online wisely. We all know that short-videos are popular among young people. We don't need to make difficult videos. ____44____ Simple pictures and short sentences work perfectly.\nFinally, we need to keep a right way of thinking. We should respect all kinds of cultures from other countries when we show our own culture. We must not laugh at different cultural habits. ____45____ It also helps people from different countries get along well.",
@@ -3551,7 +3551,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（Tom 和 Bob 的电话）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。根据对话内容，从每题所给的四个选项中选出最佳选项。",
       "passage": "A: Hello, this is Tom speaking. ____46____\nB: Yes, this is Bob. Hi, Tom.\nA: Long time no see. What are you doing these days?\nB: I'm staying at my uncle's farm with my family for a few days.\nA: That sounds nice. ____47____\nB: No, I didn't. But I rode a horse yesterday.\nA: Wow, it is so cool! And ____48____\nB: It's warm but it's raining right now. So we plan to watch a movie indoors.\nA: Are you having any fresh fruit there?\nB: Yes. ____49____ He always picks fresh fruit and makes salad for us.\nA: That's great. ____50____ Talk to you later.\nB: Thank you. Goodbye.",
@@ -3969,7 +3969,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（小鸟寻找幸福）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。通读短文，从每题所给的四个选项中选出最佳选项。",
       "passage": "A bird goes to look for its happiness in other places. It flies and flies until it ____51____ sees a little dying flower, whose face is full of ____52____. Not knowing ____53____, the bird asks the little flower, \"You're going to die. But why are you still so happy?\" \"Because my ____54____ will come true,\" says the little flower. \"What is your dream?\" \"To bear sweet fruit.\" Then the little bird ____55____ it—happiness is a ____56____ in the heart.\nThe bird continues flying and sees a lame (瘸的) duck ____57____ a little duck get home. Although its leg is ____58____, it has a smiling face. \"I'm happy because I can help others,\" says the lame duck. So the bird knows it—happiness is a love in the heart.\nThe bird keeps flying and suddenly sees a spider (蜘蛛) climbing up a ____59____. The spider falls off the wall halfway, but it keeps ____60____ again and falls off again. Even so, the spider doesn't ____61____. The little bird asks the spider in surprise, \"You fail again and again, why do you have ____62____ but not sadness on your face?\" \"As long as I never ____63____ trying, I'm able to climb up it. ____64____ I keep trying, I'm so happy,\" says the spider. The little bird realizes it—happiness is a faith (信念) in the heart. So the little bird doesn't ____65____ happiness any more because it has seen the truth—happiness is not in the faraway place but in your own heart.",

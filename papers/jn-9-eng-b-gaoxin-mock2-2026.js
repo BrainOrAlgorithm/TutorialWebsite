@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市高新区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "完整收录 2026 年 5 月济南市高新区九年级第二次模拟考试英语试题全卷 81 题：听力 1–20 题（本卷未附录音与听力答案，提供听前预测技巧）；阅读 A 篇书法课程海报、B 篇 Emily 丢失的风筝、C 篇完美主义的两面性、D 篇单纯曝光效应与广告；七选五谈真正的朋友如何帮我们看清自己；补全对话劳动周去农场；完形填空毕业礼物与妈妈的胸针；阅读填词教育部“健康学校”新指南；情境运用 5 幅原卷插图；书面表达“学生是否有必要用电子设备完成作业”。笔试部分逐题附官方答案、分步精析与考点讲义，各大题配名师讲义和逐句对照翻译。",
+  "summary": "2026年5月济南市高新区九年级二模英语真题：听力、阅读理解 4 篇、七选五、补全对话、完形填空、阅读填词、情境运用、写作，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -677,7 +677,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（中国书法课程海报）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "gx_g9_m2_2026_calligraphy_scene",
@@ -1270,7 +1270,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（Emily 丢失的风筝）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nIn a peaceful neighborhood, there lived a young girl named Emily. Emily was fond of flying kites. She had a collection of kites, each with its own story.\n\nOne sunny afternoon, Emily took her favorite kite, a colorful kite in the shape of a butterfly to the nearby park. The kite was valuable to her, for it was made by her father by hand. Emily felt a sense of happiness when the kite flew high in the sky.\n\nSuddenly, an unexpected strong wind pulled the kite from her hand and the kite disappeared into the blue sky. She spent hours searching for her lost kite, but it was nowhere to be found. Her eyes welled with tears, and her heart ached with loss.\n\nAs days turned into weeks, Emily couldn't shake the feeling of sadness that hung over her. She missed her kite dearly. To reduce the sadness left by her lost kite, Emily decided to create new memories with her family.\n\nOne day, Emily and her family flew kites again. Everyone enjoyed the warm sunshine and the happy time together. Seeing the bright, sweet smiles on her family's faces and the kites flying high in the endless sky, Emily felt relieved(释然的) about the lost kite. As time went on, Emily discovered her connection to the kite wasn't just about the physical object(物体). It was about the memories she had created while flying it with her family. It was normal to lose something we love in our lives. Letting go of the past could lead to new and beautiful experiences at present.",
@@ -1842,7 +1842,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（完美主义的两面性）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nDo you want to be perfect? Do you get angry when life is not perfect? If so, you are a perfectionist(完美主义者). Perfectionists always try to do everything perfectly. Some perfectionists may expect other people around them to be perfect, too.\n\nMany cultures put a high value on working hard to get perfect results. It can be good to always try to be excellent. For example, some players may be perfectionists. They work hard for the best possible result. They try to do perfectly in a competition. Sometimes we even depend on the high expectations of perfectionists. For example, when a doctor is carrying out an operation, we would like it to be perfect.\n\nBut each coin has two sides. Perfectionism can also have bad effects. There are three different kinds of perfectionism. The first kind is connected to the self. This is when a person wants himself to be perfect. When he fails, he will be really disappointed. Another kind of perfectionist expects other people to be perfect. Such perfectionists will criticize(批评) the people around them if they fail to do something perfectly. The third kind of perfectionist believes that other people expect him to be perfect. This kind of perfectionism often begins when children have very strict parents. All three kinds of perfectionism can have <u>pernicious</u> effects. Perfectionism can lead to problems like feeling upset, drinking too much, eating unhealthily, heart conditions and so on.\n\nIf you have one task, you should put your mind to it and try your best to do it well. On the other hand, you should learn to accept the best and worst of who you are. You should know some things about you will never change and believe you are good enough for today.",
@@ -2446,7 +2446,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（单纯曝光效应与广告）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nSome people think they will not be influenced by advertisements. They might not have heard of the \"mere exposure effect\"(单纯曝光效应)—the more one is exposed to something, the easier it is for him or her to like it.\n\nThere are two main reasons for the effect. The first is certainty. Our minds naturally learn to be careful around new things that could possibly harm us. If we see something repeatedly without bad results, we are led to believe it is safe. The second is perceptual fluency(知觉流畅性). We naturally prefer simple things that need little thought. Tasks like understanding something new take lots of attention and time, so we try to avoid them.\n\nRobert Zajonc, the discoverer of the effect, tested how a group of people reacted to a set of disordered shapes. The shapes changed so quickly that it was impossible to notice that some were repeated. When the people were asked which shapes they liked most, they chose those that they had seen the most often, even though they didn't notice that.\n\nAccording to the effect, it takes about 15 repetitions(重复) for a person to develop maximum(最大限度) preference for a product. However, the effect does not work on everyone in the same way. If the exposure is too often, people get mad. Also, when people don't like a product at first, repetition can make them dislike it more.\n\nNow tell me what you think about ads. If mere exposure can create preferences that we don't realize, should we be alarmed or forbid(禁止) all the ads? Perhaps the point is not whether to turn down ads but how to help ourselves understand the influence of ads and make smarter choices.",
@@ -3062,7 +3062,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解 · 七选五（真正的朋友帮我们看清自己）",
+      "title": "III. 阅读理解 · 七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nWhen students think of a real friend, they often imagine someone kind, loyal(忠诚的), and always ready to help. ____41____ Yet sometimes a friend is most helpful not when they give quick advice, but when they help us think more clearly.\n\nFor example, imagine a student who is upset after an argument. One friend quickly says, \"Forget it. You did nothing wrong.\" Another friend listens first and then asks, \"What do you think hurt you most?\" The second answer may sound less comfortable at first. ____42____ In fact, discomfort and usefulness are not always opposites.\n\nThis is because thoughtful friendship often gives us a chance to reflect(反思). Real friends do not simply protect our feelings when we meet problems. ____43____ They may help us notice when we are hiding, blaming, or refusing to see another side. That kind of support can be challenging, but it often leads to stronger self-understanding.\n\nOf course, this does not mean friends should turn every talk into a lesson. Friendship still needs warmth and acceptance. ____44____ If every conversation feels like a lesson, trust may become weaker, not stronger. Good friendship makes honesty possible because care comes first.\n\nWhat matters is balance. Good friends know when to stand beside us quietly, when to encourage us, and when to ask one honest question that opens a deeper view. These moments may not look dramatic(激动人心的), but they often shape how young people understand problems and choice.\n\nIn this sense, friendship is not only social support, but also one place where self-understanding can grow. ____45____ ",
@@ -3720,7 +3720,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（劳动周去农场）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题 A、B、C、D 四个选项中选出最佳答案完成对话。",
       "passage": "**补全对话**\n\nLi Lan: Hi, Susan. Guess what? The Labor(劳动) Week is coming.\nSusan: ____46____ Is it at school?\nLi Lan: No. ____47____ There will be a lot of interesting activities.\nSusan: Really? What will you do there?\nLi Lan: We will learn to plant vegetables and milk the cows.\nSusan: It must be fun. ____48____ \nLi Lan: We'll also have some environmental protection activities. For example, we will turn old bottles into flower pots and plant flowers in them.\nSusan: Sounds like a good way to recycle things! ____49____ \nLi Lan: Sure. We'll start next Monday and meet at the school gate at 9:00 a.m..\nSusan: No problem. ____50____ ",
@@ -4100,7 +4100,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（毕业礼物与妈妈的胸针）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题 A、B、C、D 四个选项中选出能填入相应空白处的最佳答案。",
       "passage": "**完形填空**\n\nGraduation party was a great success! All my friends received wonderful ____51____ : a diamond, a watch, or something else special. I was wondering ____52____ my family had prepared a surprise for me.\n\nAnd when I got home - there was the pink dresser set(梳妆盒)! The one in Mr. Schiller's store that I always ____53____ ! Mama and Papa smiled at my excitement.\n\nThe next morning, I ____54____ my wonderful dresser set to my sister Christine. She ____55____ me and said, \"So you got what you wanted. Guess what Mama exchanged for that. Her silver brooch(胸针)!\"\n\n\"What? That's the only thing her mother ____56____ her! If I knew - I would never let her—\" I started to cry then, and Papa ____57____ my shoulder gently. \"Mama wanted you to be ____58____ , more than she wanted the brooch.\"\n\nI knew what I must do. And on my way to the store, I thought of how ____59____ it was for Mama to ask Mr. Schiller to take the brooch as payment(抵偿).\n\nMr. Schiller ____60____ the dresser set carefully. Bravely, I asked, if he would give me back the brooch, I would work for him every ____61____ day of my summer vacation. He kindly agreed. It was not so hard as I ____62____ .\n\nI left the store not only with Mama's brooch, but with a ____63____ that started tomorrow. I felt very ____64____ . It seemed that the dresser set ____65____ became a childish and silly thing.\n\nI pinned(用针别住) the brooch on my dress. I would keep it forever.",
@@ -5068,7 +5068,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填词（教育部“健康学校”新指南）",
+      "title": "VI. 阅读填词",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填词**\n\nIn early 2026, the Ministry of Education released a new guideline(指导方针) to build \"healthy schools\" across China. It tries to move the focus from \"score first\" 66.______ \"health first\". More and more students are facing serious physical and mental health problems. These problems 67.______(bring) great pressure to schools and families for a long time.\n\nOne of the biggest difficulties is that some schools often replace(替代) P.E. classes with other 68.______(subject) in practice. To solve this, strict checks 69.______(need). Officials can check schools in surprise and watch students' daily exercise. Students' health should be taken into school evaluation(评价), and health data should be open to the public.\n\nAlthough many parents worry that exercise takes up students' study time, in fact, proper exercise makes students more active and 70.______(good) at learning. To help students get enough rest 71.______ do more sports, too much after-school training should be reduced.\n\n72.______ guideline also focuses on college students' health. In the past, college students had few P.E. classes and 73.______(take) little exercise. Now colleges should offer them P.E. classes and ask them 74.______(exercise) at least three times a week.\n\nMental health is important, too. Schools, families and society should work with each other. Teachers need to notice students' mental problems early and give them help in time.\n\nThis guideline will help schools change 75.______(they) ideas. It shows that health is the first lesson for every student.",

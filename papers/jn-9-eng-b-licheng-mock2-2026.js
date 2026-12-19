@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "完整收录 2026 年 5 月济南市历城区九年级学业水平模拟测试（二）英语试题全卷 81 题：听力 1–20 题；阅读 A 篇学校“减压区”介绍、B 篇湖边捡垃圾的感悟、C 篇香蕉会不会消失、D 篇太空小鼠在地球产下健康幼崽；七选五 Ying 的终身学习经历；补全对话英语演讲比赛获奖；完形填空感恩的力量；阅读填空柳树与巨石；情境运用 5 幅原卷插图；书面表达“阳光成长”心理社团播音稿。每题附官方答案、分步精析与考点讲义，阅读类大题附逐句对照翻译。",
+  "summary": "2026.05 济南市历城区九年级英语二模真题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026 年九年级学业水平模拟测试（二）英语试题（2026.05 · 历城区，含官方参考答案与稼轩二模范文）",
   "sections": [
     {
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "Ⅱ. 阅读理解 · A篇（学校“减压区”介绍）",
+      "title": "Ⅱ. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Welcome to Our School's \"De-Stress Zone\"**\nFeeling stressed with exams and homework? Our school has set up a special \"De-Stress Zone\" (减压区) in Room 205 of the Library Building to help you relax and get your energy back. It is a quiet and comfortable place away from noisy classrooms for students to take a break.\nThe De-Stress Zone is open every school day from 10:00 AM to 4:00 PM. You can come anytime during these hours — no need to book a time.\n**What you can do inside:**\n• **Relax & Read:** Sit on a comfortable beanbag chair and read story books, comics and light magazines.\n• **Creative Corner:** Use coloring books, puzzles (拼图) and building blocks (积木) to calm your mind.\n• **Listen & Unwind (放松):** Borrow a headset to enjoy soft music or nature sounds.\n• **Share Encouragement:** Write or read warm messages on the \"Kindness Wall\" to cheer each other up.\nThis is a quiet place for alone time. To keep it peaceful, please put your phones on silent and keep your voice low. A teacher from the Support Center is always there if you want to talk.\nWe welcome all students to the De-Stress Zone. Take a short break, relax yourself, and return to your studies with a clear mind!",
@@ -1223,7 +1223,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "Ⅱ. 阅读理解 · B篇（湖边小路上的垃圾）",
+      "title": "Ⅱ. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Near my home lies a small lake with a walking path (小路) around it. When my kids were little, I took them there several times a week. Walking along the path was really enjoyable. It let us get close to nature and enjoy its beauty.\nOne autumn day, I found the path was in a bad condition. It was full of rubbish left by other visitors. The next time we came, I brought a big bag. We walked around the lake, picked up the rubbish and put it into the bag.\nBefore putting the bag into the car, I looked back at the lake shining in the sun and the trees with beautiful red and golden leaves, and I smiled. It took us twice as long as usual to walk around the lake. But we felt a strong sense of satisfaction. We did not make the lake more beautiful, but we cleaned up something that made <u>it</u> less so.\nIn this life we are all more important than we realize. Every single thing we do can add or take away from the beauty of this world. We all need to make wise choices. We need to do our part and give something back. Maybe it is an act of kindness, a word of love, or even picking up a single piece of rubbish.",
@@ -1730,7 +1730,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "Ⅱ. 阅读理解 · C篇（香蕉会消失吗？）",
+      "title": "Ⅱ. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Bananas are one of the most loved fruits on earth. But every so often, we hear people ask, \"Is the fruit dying out?\" On the face of it, the question sounds silly. However, if you go a little deeper, there's more to it than that.\n99% of the bananas we sell and eat today are Cavendish bananas. Farmers all choose to grow this type of banana because it tastes the best - sweet, creamy. What's more, its thick skin enables it to travel well, so it's perfect for the global fruit market.\nHowever, it's extremely hard for Cavendish bananas to produce seeds (种子). The only way for farmers to quickly grow more bananas is to plant offshoots (分枝). This produces plenty of bananas for sale, and the quality doesn't change much. The problem is all the banana plants are actually the \"<u>clones</u>\" of their parent plants. They all have the same genes (基因) - and the same weak points! If one of them can be easily harmed by a certain disease, all of them can.\nNow, a serious banana disease, called \"Panama TR4\", has already been found. It can easily harm nearly all Cavendish bananas. If it continues to spread, there will probably be very few Cavendish bananas left in the world.\nHistory can give us a clear warning. In the early 20th century, Gros Michel bananas were the most popular. Like Cavendish bananas, they were grown almost entirely from offshoots. After an old disease started spreading in the 1950s, Gros Michel bananas disappeared from supermarket shelves within ten years.\nBut there is also a difference between the two cases. After Gros Michel bananas nearly died out, we still had Cavendish bananas to switch to. Right now, there are no replacements (替代品) ready for large farms. Although a world without bananas sounds like a sci-fi (科幻) story, we have seen this happen before.",
@@ -2402,7 +2402,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "Ⅱ. 阅读理解 · D篇（太空小鼠在地球产下健康幼崽）",
+      "title": "Ⅱ. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "A major breakthrough has been made in China's space biology research — a female mouse that traveled to space has successfully given birth to healthy babies on Earth. This achievement marks an important step forward in understanding how space environments affect the way animals have babies.\nThe four mice for the experiment were sent into space on October 31, 2025, aboard the Shenzhou 21 spaceship. They were selected from 300 candidates after strict physical and behavioral tests. They lived in a special home on China's space station for about 14 days. During their stay, they were looked after carefully and had enough food and water. After returning safely to Earth on November 14, one female mouse became pregnant naturally and gave birth to nine baby mice on December 10. Six of the newborns have survived (存活), which is a normal survival rate (比率).\nHowever, their journey was not without difficulties. Because the schedule was changed, the mice's stay in space was longer than planned. As a result, the food for the mice was not enough. To solve this difficulty, the ground research team acted quickly. The team developed methods to address both water and food issues. For food, bean milk was chosen as a safe and good replacement (代替) from the astronauts' supplies. They worked together around the clock to make sure the mice stayed healthy.\nDuring the task, an AI-powered system played a key role. It tracked (跟踪) the mice's movement, feeding, and sleep patterns closely. This up-to-date information helped researchers make timely decisions and keep the mice healthy. For example, when the system showed that the mice were moving less than usual, the team would ______.\nThis task not only shows that short-term space travel does not harm mice's ability to have babies, but also gives useful samples for future research. Scientists will keep studying the babies' growth and may even find out whether they can have their own babies, in order to understand how long-term space travel affects living things.",
@@ -3085,7 +3085,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "Ⅲ. 阅读理解七选五（Ying 的终身学习经历）",
+      "title": "Ⅲ. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "____41____ However, for many people, it is still a challenge. Some people feel sleepy after reading just a few pages of a book, while others often quit their online courses after the second class, so their learning stops there. But no matter what situation you are in, don't lose your passion (热情) for learning. ____42____\n\"As a child, I was only good at math. But in high school, I discovered another subject that I not only excelled in but also enjoyed — physics. It helped me see how it was connected to the world around me. For example, I could work out the movement of stars after learning it. ____43____ I went from disliking learning to truly enjoying it,\" Ying said.\nAfter entering university, Ying changed from being a learner to becoming a popular \"teacher\" among classmates. He continued, \"It all started when a friend asked me to tutor him, so I decided to give it a try. ____44____ Before teaching others, I had to make my thoughts clear and find simple ways to explain them. This forced me to understand the subject better.\"\nYing also has another way to improve his enjoyment of learning: taking certification exams (认证考试). He explained, \"Exams can push you to learn. In preparing for an exam, you know exactly what you need to study. And the fixed exam date forces you to make a complete study plan. Most importantly, the risk of failing the exam keeps you focused. ____45____\"\nFinally, Ying added, \"Try learning about different things — it might surprise you.\" With this in mind, let's enjoy lifelong learning together!",
@@ -3647,7 +3647,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "Ⅳ. 补全对话（英语演讲比赛获奖）",
+      "title": "Ⅳ. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "A: Hi, Zhang Wei! You look so happy today. ____46____\nB: Hi, Li Jun! I just won the first prize in the English speech contest.\nA: Congratulations! ____47____\nB: I prepared for it for a whole month.\nA: ____48____\nB: I talked about the importance of protecting traditional Chinese culture.\nA: That's a good topic. ____49____\nB: I felt a little nervous at first, but then I calmed down.\nA: You did a great job! ____50____\nB: Thank you!",
@@ -4019,7 +4019,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "Ⅴ. 完形填空（感恩的力量）",
+      "title": "Ⅴ. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "To appreciate something means to be grateful or thankful for it. When you are grateful, you will ____51____ yourself up to receive all kinds of good things in life. You can receive almost everything you want, ____52____. If you want healing (痊愈), start by feeling grateful that you are still ____53____. If it is more money that you want, start being grateful for whatever amount of money you already have.\nYou see, being grateful is the key to successful relationships and to live healthier and happier lives. This is ____54____ the importance of being grateful lies: In a word, it makes ____55____ better.\nOne of my favorite ____56____ is \"If you learn to appreciate more of what you already have, you will find yourself having ____57____ to appreciate.\" Think about that!\nSomething as short as a \"Thank you for being in my life\" or \"I ____58____ having you here with me\", can go a long way. It will make the other person feel good. ____59____, it will make you feel even better!\nSo ____60____ your younger brother spilled milk all over your new shirt right before you walked out the door for school, but he makes you laugh so much and makes you ____61____ the luckiest sister in the world.\nI strongly ____62____ you to make a commitment (承诺) to yourself for the next week. Decide to ____63____ every morning and think of at least 5 things that you are ____64____ for. Then say them out loud. You will notice a smile on your face without even trying. In 30 days you will feel completely renewed. This is the ____65____ of being grateful!",
@@ -4943,7 +4943,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "Ⅵ. 阅读填空（柳树与巨石）",
+      "title": "Ⅵ. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入适当的词，或用括号内所给单词的正确形式填空。",
       "passage": "In a quiet mountain village, there grew a tall willow (柳树). Its soft branches waved gently ____66____ the wind. Beside it lay a huge boulder (巨石), strong and still, proud of ____67____ (it) own power.\nThe willow ____68____ (turn) green every spring, but the boulder never changed at all. \"Why do you never change?\" the willow asked. The boulder said, \"Stability (稳固) is the true force.\"\nOne day, ____69____ terrible storm came. The wind blew harder than ever. The boulder stood straight, not moving at all. It laughed at the willow which bowed ____70____ (low) in the wind.\nAfter the storm, the boulder ____71____ (find) with many breaks. It would soon break. The willow, however, remained fresh and whole.\n\"____72____ did you stay safe?\" the boulder asked.\nThe willow smiled, \"Being strong doesn't mean never giving in. Sometimes we must change ____73____ (live) well. Hardness breaks, while softness lasts.\"\nIn fact, the willow saw many ____74____ (storm) over the years. It learned the true ____75____ (valuable) of life.",

@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "收录 2026 年 4 月济南市天桥区九年级英语一模（复习诊断测试）全卷 81 题：听力 1–20 题；阅读 A 篇环保海报《End Plastic Pollution》、B 篇菜园里的大石头、C 篇 AI 导游、D 篇“为什么早上心情更好”；七选五谈如何提高记忆力，补全对话介绍墨子，完形填空写动物收容所的志愿服务，阅读填空讲俄罗斯教师 Tanya 在中国；情境运用 5 图与书面表达“邀请 Peter 参加泉城书房开放日”。每题附官方答案与分步精析，阅读类大题附逐句对照翻译。",
+  "summary": "2026年4月济南市天桥区九年级一模英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -677,7 +677,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（环保海报：End Plastic Pollution）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "tq_g9_m1_apr2026_plastic",
@@ -1164,7 +1164,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（菜园里的“大石头”）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nIn a family's vegetable garden, there was a big rock that people often tripped over and got hurt. One day, the son asked, \"Dad, why don't we dig out that awful stone?\" The father replied, \"That rock has been there since your grandfather's time. It's huge, and I have no idea how long it would take to dig it out. Instead of wasting time trying to remove it, it's better to just be careful around it.\"\n\nYears later, the boy grew up, got married and became a father himself. One day, his daughter said, \"Dad, I really hate that big rock in the vegetable garden. Let's find someone to move it someday.\" The father said, \"No way! That rock is really heavy. If it could be moved, it would have been gone when I was a kid.\"\n\nThe daughter was upset because she'd tripped over it many times. So she decided to solve the problem. One morning, she took a hoe (锄头) and a bucket of water. She poured water around the rock to soften the soil and waited for 10 minutes. Then, she used the hoe to make the soil soft. She thought it would take all day to dig it out, but to her surprise, it only took a few minutes. The rock wasn't as big as they had thought. They had all been fooled by how big it seemed.\n\nThis shows that the things we think are holding us back are often made bigger by our own worries. Sometimes, it is the \"stubborn (顽固的) stones\" in our minds that stop us from discovering new solutions and <u>opportunities</u>.",
@@ -1764,7 +1764,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（AI 导游让旅行更个性化）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nWu Hongbo, a visitor from Dalian, recently used AI to plan a tour of Shanxi. By telling the AI app about his travel plans, he received a week-long plan made just for him covering transportation, places of interest and hotel information.\n\nAs a martial arts (武术) novel fan, Wu had long dreamed of visiting Yanmen Pass, a part of the Great Wall featured in his favorite stories. The app recommended (推荐) just <u>that</u>, alongside other cool cultural spots and local dishes. \"This AI plan surprised me,\" Wu said. \"The recommendations perfectly matched my taste, deepening my understanding of Shanxi.\"\n\nAs travelers look for trips that fit their personal interests, AI \"digital (电子的) guides\" are helping to make travel planning faster and of higher quality. On Chinese social media (媒体), plans such as \"DeepSeek's five-day trip to Shandong\" and \"AI's two-day trip to Chengdu\" are becoming very popular. During a trip, AI can also give real-time guidance. With voice and location technology, the AI guide is just like a personal guide. It tells visitors the history, culture and special features of the places of interest.\n\nLiu Xilei, a visitor from Hebei province, did not ask for a human tour guide when he visited the Jinci Temple in Taiyuan. Instead, he used the AI chatbot Doubao as his tour guide. Liu said he learned a lot about the temple's history, buildings and culture. The travel app Mafengwo has started an \"AI Local Guide\" programme. It asks local people who have lived there for over five years to train the AI, giving each guide its own local style. For example, the AI in Fujian recommends small restaurants with ginger duck, while the one in Guizhou helps people find the best spicy food.\n\n\"These AI tour guides show the true spirit of a city.\" said Mafengwo's Sun Yunlei. \"In the future, AI tour guides will work with human guides. Together, they will provide better and more personal travel services and make trips more wonderful.\" said Li Xinjian from Beijing International Studies University.",
@@ -2448,7 +2448,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（为什么早上心情更好）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nHave you ever had a bad day and been told, \"You'll feel better in the morning\"? Well, science says that might actually be true!\n\nA study from the University College London (UCL) found that people generally feel better in the morning and worse at night. This research offers clear evidence that our emotions follow a daily cycle we may not fully understand. The study looked at nearly 1 million survey replies from 50,000 adults over two years. Researchers asked people questions like, \"In the past week, how happy did you feel?\" and \"How satisfied have you been with your life?\" The large number of participants (参加者) made the results highly reliable. They found that happiness, life satisfaction and general well-being were highest for people who answered the survey in the morning. But the feeling <u>decreased</u> as the day went on, reaching its lowest point around midnight.\n\nScientists believe our body's biological clock plays a big role in this. It controls when we wake up and when we feel sleepy, and it also influences our mood. Cortisol (皮质醇), a hormone (荷尔蒙) that controls mood and emotions, is at its highest in the morning and drops at night. This could explain why people feel better at the start of the day and worse later on.\n\nOther factors (因素) can also influence our mood. For example, our daily routines, work and social lives change between weekdays and weekends, and that can influence how we feel. This is also supported by the study's findings, because happiness and life satisfaction were higher on Mondays and Fridays than on Sundays. And Tuesdays were the happiest day of the week. Seasons influence our mood as well — people feel happier and less worried in spring, summer and autumn compared to winter. However, the time of day still influences our mood, no matter the season.\n\nThese findings could help mental health services, says UCL's Feifei Bu. If people feel worse at night, she said, more support should be available during those hours.",
@@ -3084,7 +3084,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（如何提高记忆力）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nWould you like to improve your memory? To start with, it is important to understand how memory works.\n\n ____41____ Short-term memory helps you remember things that you only need for a short time, like phone numbers for a call. Long-term memory is the ability to remember things for days, years, or even a lifetime. So the key question is: How do you make sure what you learn enters your long-term memory? By using some clever memory techniques (技巧) and leading a healthy life, you will see some great results. Let's take a look.\n\nFirst, pay attention. However, you might fail to remember all the information. So, try taking notes and writing down key points. After all, it is easier to remember a summary than every word in a passage. ____42____ It means the more you review what you learn, the more likely you will remember it. However, you should not wear out your brain. Try studying for 40 minutes, and then take a break. ____43____ Another way is to make use of senses. Use tables, graphs, and mind maps to create images and organize information. You can also turn information into a story and \"watch\" it in your mind like a film. Besides, use other senses. ____44____ \n\nLast but not least, boost (提升) your memory by staying healthy. ____45____ While you sleep, your brain organizes your memories. Bad sleep makes it harder for new information to enter your long-term memory. What's more, eat well. Your brain needs food like an engine needs fuel. Healthy food and drink will help your brain work much better.",
@@ -3770,7 +3770,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（我最敬佩的人——墨子）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nAdam: Hi! Yaming. Who is the person you admire the most?\nYaming: ____46____ \nAdam: Oh, who is he? I haven't heard of him before.\nYaming: He is one of the most inspiring people in Chinese history.\nAdam: ____47____ \nYaming: He lived more than 2000 years ago, during the Warring States Period.\nAdam: Was he a great thinker like Confucius?\nYaming: Yes, indeed. His ideas live on.\nAdam: ____48____ \nYaming: He thought everyone should show kindness and care to others.\nAdam: A great man!\nYaming: We should certainly learn from him and work together to build a peaceful world.\nAdam: ____49____ \nYaming: He was also the inventor of the kite.\nAdam: Thanks for telling me so much about Mozi.\nYaming: ____50____ ",
@@ -4223,7 +4223,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（动物收容所的志愿服务）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nVolunteering can bring surprising changes and shape who we are. This is exactly what ____51____ to me. I was always scared of dogs and cats before I turned 14. I thought they were loud and unpredictable, and I'd cross the street to ____52____ stray (流浪的) animals. When my teacher asked our class to do community service for a school project, I had no idea what to do ____53____ my best friend suggested the local animal shelter, a place for homeless animals.\n\nHowever, things didn't ____54____ as well as I thought. On the first day, a tiny, energetic puppy suddenly barked ____55____ at me. I jumped back in ____56____ and knocked over a bowl of water. The shelter manager, Mrs. Lee, smiled and said, \"They're just as scared of you as you are of them.\" She patiently taught me to speak softly, ____57____ my hand gently, and move slowly. Little by little, I got ____58____ . I started feeding the kittens, walking the older dogs that ____59____ wanted, and cleaning their cages (笼子) with care and joy.\n\nOne week later, I met a small black cat ____60____ a broken paw (爪子). She was shy and hid in the ____61____ , but I sat quietly beside her every day, talking to her patiently and leaving her favorite treats. After two weeks, she finally climbed onto my lap and purred, which touched my ____62____ deeply. That moment ____63____ everything. I realized that animals, just like people, need love and patience.\n\nBy the time I ____64____ my community service, I wasn't afraid anymore. I even adopted (收养) the black cat and named her Luna. Volunteering at the shelter taught me how ____65____ can truly change a life, both theirs and mine.",
@@ -5250,7 +5250,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（俄罗斯教师 Tanya 在中国）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nWith the development of China-Russia relations, more and more Chinese students begin to study Russian to prepare 66. ______ studying in Russia. Also many people study it to work on China-Russia trade and tourism.\n\nTanya who comes from Russia is working in China. She 67. ______ (teach) Russian at a high school in Jilin, China. During the past year, Tanya and her students 68. ______ (become) good friends. To her surprise, she got many different 69. ______ (gift) on Chinese Teachers' Day. It was her first time to have such 70. ______ interesting experience in the country.\n\nTanya loves China. \"There 71. ______ (be) many people who can speak Russian in China and they are kind to me. I like them and I feel happy to live here.\" Tanya said. She also enjoys Chinese food and is 72. ______ (interest) in using mobile payment.\n\nAs Tanya often puts pictures of her life on the Internet, her friends in Russia often ask her different kinds of questions about China. \"For many Russians, China is a great country. So I often invite them 73. ______ (visit).\" Tanya said. Tanya thinks of 74. ______ (she) as a bridge to connect China and Russia. 75. ______, she thinks that she is \"only a little bridge and more big bridges need to be set up\".",

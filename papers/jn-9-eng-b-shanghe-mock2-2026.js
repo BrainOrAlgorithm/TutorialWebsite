@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市商河县教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "收录 2026 年 5 月济南市商河县九年级英语二模全卷 81 题：听力 1–20 题；阅读 A 篇自制“空气炮”实验、B 篇女子乐队 The Pink Stars、C 篇非遗叶雕、D 篇笑为什么停不下来；七选五“学会独立”；补全对话电话邀约看电影；完形填空和爷爷下网络象棋；阅读填空张雪从修车学徒到世界冠军；情景运用 5 幅原卷插图；书面表达学生会主席关于周末自我管理的发言稿。官方答案逐题核对，每题配分步精析与讲义，阅读类大题配逐句对照翻译。",
+  "summary": "2026.05 济南市商河县九年级英语二模真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026 年九年级学业水平第二次模拟考试 英语（2026.05 · 商河县，含官方参考答案）",
   "sections": [
     {
@@ -672,7 +672,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（自制“空气炮”小实验）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng9b_sh_mock2_2026_air_cannon",
@@ -1189,7 +1189,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（女子摇滚乐队 The Pink Stars）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "I'm Helen. I'm in a rock band called The Pink Stars with two other girls from my school. We didn't really know each other before we started playing together, but now we're great friends. Finding a place to practise is a problem, but we're lucky because my parents don't mind us using a room in my house two or three times a week.\nOn Saturday afternoons, we don't go to the cinema or have coffee. We give a concert in a large music shop. It's great fun! We really enjoy choosing what we'll wear. Sometimes we go shopping for something special a day or two before our concert.\nWhen we started giving concerts, only our families came to see us. But soon, our brothers and sisters started inviting their friends. We felt a little shy at first, but we were glad when they loved our music. Now more and more people come to the shop just to listen to us! We are <u>making a name</u> for ourselves. From then on, lots of people know us.\nI sing and play the guitar. I can also play the piano but I don't like it very much. Rachel plays the drums and Annie plays the guitar and piano. We have our own website, so to learn more about The Pink Stars, visit www.pinkstars.com. It has all the information about our concerts.",
@@ -1673,7 +1673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（非遗叶雕：落叶上的艺术）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Leaf carving is an ancient form of folk art in China. Artists use natural fallen leaves to create wonderful works. This art is special because artists follow the leaves' natural shapes and vein lines (纹路) to work.\nI first watched leaf carving in the studio of Chen Lining, a famous artist in Jiaozuo, Henan. He sat quietly with a brush and a small knife, focusing all his attention on a big leaf. The common fallen leaf seemed to get a new life in his hands.\nChen Lining told us that making a leaf carving has simple steps: choosing leaves, carving, polishing and pressing. First, pick suitable leaves. The best leaves have clear veins, a wide surface and even small holes. These natural marks are perfect for carving. After choosing leaves, wash them carefully and put them in water to keep them soft. Dry leaves break easily, so this step is very important.\nThe hardest part is carving. Artists watch the natural vein lines closely and use a small knife to cut out beautiful patterns little by little. This work needs a steady (平稳的) hand and a long-term focus. One small mistake can break the whole leaf and waste the work.\nAfter carving, artists polish the leaf gently to make it smooth and bright. Finally, they press it between heavy books for several weeks until it becomes flat and dry.\nNowadays, leaf carving is becoming more popular among young people. Some artists even combine leaf carving with modern design, making bookmarks and paintings. It not only shows traditional Chinese culture, but also reminds us to respect nature and protect the environment.",
@@ -2353,7 +2353,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（为什么笑起来停不下来）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Have you ever started laughing and found you couldn't stop? Don't worry—you're not alone! Sometimes laughter becomes uncontrollable, and there are scientific reasons behind it.\nLaughter is <u>contagious</u>—when you see others laugh, you often want to laugh too. A German study found that hearing laughter makes our brains prepare our face muscles (肌肉) to join in. Scientists asked volunteers to listen to different sounds, and when they heard laughter, the parts of their brains that control smiles became active. Even if you don't understand why someone is laughing, your brain tells your body to laugh along.\nWhen laughter starts, it's hard to turn it off. Why? Because your brain stops caring about what is \"right\" or \"wrong\" and just follows the crowd. Dr. Robert Provine, an expert on laughter, says laughter is a social signal that connects people. It's like a chain reaction (连锁反应)—once one person starts, others join in, making it even harder to stop.\nBesides the social influence, laughter also changes our bodies in ways that make it hard to stop. <u>It</u> makes the brain produce happy things, like endorphins (内啡肽). These things stop pain, make us feel good, help us deal with stress, protect our heart, and control our wish to eat. Because they feel so good, our brain doesn't want to stop laughing once it starts. That's fun at a party, but it can be embarrassing when you need to be quiet, like reading in front of the class.\n\"Uncontrollable laughter comes from many things: your feelings, your brain's reward system (奖励系统), your muscles, and the people around you,\" Dr. Schacht says. \"It's not controlled by just only one thing in the brain.\"",
@@ -2925,7 +2925,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（学会独立）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Learning to be more independent is a skill that will help you face challenges and make decisions as you grow older.\n____41____\nBeing independent can mean different things to different people. Mostly, it is about being able to take care of yourself, make your own decisions, and be responsible for things in your life. However, it does not mean you have to do everything alone.\n____42____\nThere are many benefits (益处). Independent children are more likely to try new things and deal with better when things go wrong. As we grow up, it's important to manage feelings and situations by ourselves. This builds confidence. ____43____\nHow can you be more independent?\n____44____ Ask parents or teachers to let you practice a skill without their help. If you fail, try again. Start small and build confidence. Independence doesn't mean doing everything alone. ____45____ Believe in yourself. A big part of becoming independent is having the confidence to know you can make decisions, try new things, and think for yourself.",
@@ -3397,7 +3397,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Daming 打电话约 Tony 看电影）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Tony: Hi, Tony speaking!\nDaming: Hi, Tony. It's Daming. ____46____\nTony: Oh, it's very nice of you to ask me. ____47____\nDaming: It's about animals in danger, and what the government is doing to protect them.\nTony: Oh, I'd like to see it. I'm doing my homework about that. ____48____\nDaming: At eight o'clock.\nTony: ____49____\nDaming: Outside the school gate.\nTony: OK. ____50____\nDaming: See you.",
@@ -3750,7 +3750,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（和爷爷一起下网络象棋）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "My grandpa loves playing Chinese chess. In China, people came to play with ____51____ every day.\nBut after he came to Canada for a visit, ____52____ would play with him anymore.\nOne day, I found him ____53____ in a chair, looking lonely. I came up with an idea. I helped him get an online name, so he could play ____54____ on the Internet.\nI woke him up and said, \"Grandpa, someone is waiting to play with you.\" His eyes ____55____ wide.\nI told him to sit before the ____56____, where a chess board was ready. He could play with good players from around the world.\nHe had difficulty controlling the mouse—he was too slow. ____57____ I became his hand. He told me ____58____ to move, and I clicked (点击). After a few tests, we started a ____59____ game.\nWe played against someone with a high score. In online chess, a clock ____60____ time after each move. Because we were still getting used to working together, we moved ____61____. The other player moved again before we answered. Grandpa got serious: \"He moved two steps! He ____62____!\"\nAs I tried to explain, the other player moved once more. Grandpa was very ____63____. He stopped playing the game, saying, \"I won't play with someone who doesn't follow the ____64____!\" That was the end of our online game.\nA month later, Grandpa left ____65____ China. He could play chess with his friends again. As for me, I will always remember the time I played with my grandpa online.",
@@ -4711,7 +4711,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（张雪：从修车学徒到世界冠军）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词或括号内单词的正确形式。",
       "passage": "Zhang Xue grew up in a poor village in Hunan. When he was 14, he rode a motorcycle (摩托车) for the first time. At that moment, he said to ____66____ (he), \"I will never leave it.\" He left school and ____67____ (become) an apprentice (学徒) in a repair shop. By the age of 20, he could build an engine from nothing.\nAt 19, he did something unforgettable. He kept calling a TV station ____68____ (ask) for a chance to show his riding skills. On the filming day, it rained ____69____ (heavy). He fell many times, ____70____ he never gave up. He even followed the TV car for over 100 ____71____ (kilometer) in the heavy rain.\nYears later, he started his own company, ZXMOTO. ____72____ late March 2026, his motorcycle won two races in a row at the World Superbike Championship in Portugal. It was the first time a Chinese brand had won such a top event. His bike ____73____ (drive) by a self-developed engine. \"We ____74____ (show) the world what China can do,\" Zhang said proudly.\nFrom a repair shop boy to a world champion (冠军), Zhang's journey proves that if you have passion and never give up, your dream ____75____ (come) true one day.",

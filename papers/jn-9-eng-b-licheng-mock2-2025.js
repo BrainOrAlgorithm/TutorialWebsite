@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025 年 5 月济南市历城区九年级学业水平模拟测试（二）英语试题，共 81 题：听力 20 题，阅读理解 A–D 四篇（雨林奇遇、阳光图书馆活动、动物是否会开玩笑、养宠物助力职业发展），七选五（英国人聊天气与中国人聊吃饭），补全对话（去敬老院做志愿者），完形填空（一个笑话带来的温暖），阅读填空（活在当下的完美一天），情景运用 5 题和书面表达《Hiking Along the Yellow River》。全卷附官方答案、逐题分步精析、逐句对照翻译和大题讲义。",
+  "summary": "2025.05 济南历城区九年级二模英语试题（含官方答案）：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025 年九年级学业水平模拟测试（二）英语试题（济南历城区，含完整原卷听力/阅读/七选五/补全对话/完形/阅读填空/情景运用/作文及官方参考答案）",
   "sections": [
     {
@@ -666,7 +666,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（亚马孙雨林奇遇记）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**A 篇**\n\nOn a very hot August day, I was camping near the wet Amazon rainforest in Brazil. At first, everything went as planned. We put up a tent and moved our things inside. I have a feeling that something amazing might happen.\nI needed to have a rest, so I sat on a black stone. But it wasn’t a stone at all—it was a little baby chimpanzee (黑猩猩)! I saw that the chimpanzee was in a strange state. It seemed as if it had a broken arm. So I put a banana leaf around its arm. Then it went to another chimpanzee which I believed was its mother.\nA few minutes later, I went to have a swim. I rushed to the river and happened to jump onto a log (木头). To my surprise, the log under my feet moved. I was standing on a crocodile (鳄鱼)! It slipped slowly into the river and started to swim. Suddenly, the crocodile turned over and I fell into the water. The next thing I saw was a huge waterfall!\nI fell down the waterfall and landed in a secret hole behind the waterfall! Then, I saw the sunlight on the other side of the hole. It was a big hole! To my surprise, I found out that I was back to my tent. Nobody seemed to notice me.",
@@ -1227,7 +1227,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（阳光图书馆活动介绍）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**B 篇 · The Sunshine Library**\n\n**The Sunshine Library**\nThe Sunshine Library provides all kinds of services, as well as plenty of activities.\n\n**Opening Hours**\nMonday: 9:00 a.m.-5:30 p.m.   |   Tuesday: 9:00 a.m.-5:00 p.m.\nWednesday: 9:00 a.m.-5:30 p.m.   |   Thursday: 9:00 a.m.-8:00 p.m.\nFriday: 9:00 a.m.-5:30 p.m.   |   Saturday: 9:00 a.m.-4:00 p.m.\nSunday: closed   |   Closed on public holidays.\n\n**Children’s Story Time**\nExperience the magic of story time with your children at the library. It includes stories, songs and bookmark making activities for children aged 2-5.\nTime: 10:00 a.m.-10:30 a.m.   |   Cost: Free\n\n**Maker Space**\nCome and join us for interesting craft (手工艺) activities in the library. The activities are for children aged 2-10.\nTime: 11:00 a.m.-2:00 p.m.   |   Cost: Free\n\n**Manage Your Time**\nThe holiday is coming. Learn how to make your to-do list, track (跟踪) your habits, or just be creative. It is for those aged 12 and older.\nTime: 2:00 p.m.-3:30 p.m.   |   Cost: Free\n\n**English Conversation Group**\nOur friendly group meets at the library every Monday afternoon. Come along to make new friends and improve your English. Learners above 15 are welcomed.\nTime: 1:00 p.m.-2:00 p.m.   |   Cost: Free\n\nFor more information, please visit our website: www.sunshinelibrary.com.",
@@ -1870,7 +1870,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（动物也会开玩笑吗）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**C 篇**\n\nLaughter is a common way for humans to connect and build close relationships. Even babies laugh when parents make funny faces, and as we grow older, we learn to make others laugh, too. But is this ability only for humans? Scientists have noticed some animal behaviors that look like joking...\nHave you ever seen a dog let people come close to its toy, and then playfully run away with it? Biologist Charles Darwin thought this might be a dog’s way of joking. Marc Bekoff, a biology teacher at the University of Colorado, saw dogs playfully teasing (逗弄) each other by running closely then quickly away. His research shows dogs just want to have fun or deal with stress.\nIn a 2024 study, Isabelle Laumer teams watched four apes (猿) and found 18 playful teasing behaviors. They saw young apes softly move behind adults, and suddenly touch them to surprise <u>**them**</u>, then wait to see their reactions—just like human children do. This suggests humor might have started early in our long history of development.\nWhat about laughing? When playing, dogs make sounds similar to laughter. Dolphins make happy noises while play-fighting. Mice even make joyful sounds when you tickle them, says Jeffrey Burgdorf from Northwestern University.\nBut is this really humor? Are the apes really joking or just wanting attention? What would be the purpose of animals teasing? “For humans, humor helps break the ice and build relationships,” says Laumer. “We’re not sure if it’s same in apes or other animals, but it’s possible.”",
@@ -2443,7 +2443,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（养宠物助力职业发展）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**D 篇**\n\nHaving a pet might not only improve your personal life but also help your career, says a new study ordered by Banfield Pet Hospital and carried out by Kelton Global Research. The report, which included 857 working adults in the U.S., shows strong connections between owning pets and doing well at work.\nInterestingly, 93% of top company leaders (like CEOs and CFOs) said they had pets as kids, and 78% linked some of their career achievements to those early years with pets. Of these leaders, 83% had dogs growing up, 59% had cats, and 37% had other pets, showing many owned more than one type. Experts believe pets help build skills needed for leadership, such as learning to be responsible, kind, focused, imaginative, and organized.\nBrian Garish, president of Banfield, stressed how important pets are in shaping people’s lives: “From taking care of pets as children to having them as adult friends, pets help form who we are and how we connect with others.” The study also found that people who get pets later in life still gain work-related benefits. An impressive 86% of current pet owners say their animals help them manage time better, stick to daily routines, and handle multiple tasks more easily.\nAnother <u>**pet benefit**</u> is that pets also improve how workmates get along. Eight out of ten people said they feel closer to workmates who have pets, and 79% think pet owners work harder. This “pet benefit” might come from seeing pet owners as honest and approachable (平易近人的).\nThe results question the idea that career success comes only from formal (正规的) education or job training. Instead, they show pets act as quiet teachers, helping people grow skills like teamwork, organization, management and building trust. Whether through childhood memories or adult friendships, pets seem to offer a special way to move forward in your job—showing that pets might be the best helpers in building a career.",
@@ -3040,7 +3040,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解七选五（英国人聊天气，中国人聊吃饭）",
+      "title": "III. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "British people talk about the weather a lot—even when they’re not actually talking about weather itself. When you meet someone in the street, you don’t need to say, “How are you?” You just say, “Lovely day, isn’t it?” or “Goodness, it’s cold!” and straight away you seem like a nice person. ____41____\nMy Chinese is OK—but only OK. I can order food and buy T-shirts, but what I really want to do is a chat (聊天) to Chinese people in a friendly way. So I asked my Chinese teacher how to ask, “How’s the weather?” in Chinese. I was surprised at his response. “Only scientists and weather forecasters use the word ‘weather’—it’s very technical,” he said.\nIn Britain, people like to really discuss the weather. ____42____ They know the difference between “cloudy” and “overcast”; they want to know whether it’s “pouring”, “drizzling” or just “spitting” with rain.\nHowever, in Chinese weather is often just “good” or “not good”. So how do Chinese people make a small talk? ____43____ In Chinese, it is: Ni chi le ma? If British people talk about the weather all the time, it is nothing compared with how much Chinese people talk about food.\n____44____ You could tell the time by looking at what kind of food is being served from street vendors. Rice porridge and baozi in the morning, corns at lunch, egg pancakes at dinner, and meat, meat, meat, all hours of the day and night.\n____45____ So it shouldn’t be too hard for anyone to get used to this kind of chat. The question is, what will British people think when someone has spent time in China, then goes home and can’t stop discussing their eating habits? Too many food discussions might make British listeners feel lost.",
@@ -3573,7 +3573,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（周末去敬老院做志愿者）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "A: Hi, Jenny, what’s your plan for the coming weekend?\nB: I’m going to the old people’s home. ____46____\nA: Sure, I’d love to. ____47____\nB: We can tell some interesting stories to the old. They are much too lonely. I want them to be happier.\nA: You are so kind. ____48____\nB: Yes! We could bring some homemade cookies or draw cards for them.\nA: Good idea! ____49____\nB: Of course. More helpers mean better care.\nA: ____50____\nB: Let’s meet at the school gate at 8:30 on Saturday morning.\nA: Great! I’m excited to make a difference.\nB: OK, see you.",
@@ -3976,7 +3976,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（一个笑话带来的温暖）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "“I have a joke for you,” I said, hoping to cheer up my wife, who was still ____51____ after our earlier argument.\n“____52____?” she replied without looking up from her book.\n“Which is faster, hot or cold?” I asked, and watched her expressions carefully for any sign of ____53____. “Hot,” I continued, “because you can ____54____ a cold!”\nFor a moment, there was silence. Then, to my ____55____, she couldn’t help laughing, her earlier disappointment disappearing. The nervous condition from our ____56____ seemed to die away as she shook her head, smiling.\nEncouraged by this small victory, I decided to have a ____57____ at work. The next day at the restaurant, I told my joke to a workmate during our shift. He acted ____58____, just rolling (翻) his eyes. But I didn’t give up. I tried it on a younger waiter, then the manager, and ____59____ the serious boss. One smiled politely, and the others just looked confused. No one ____60____.\nThen, a week later, during a short ____61____ between lunch and dinner service, the same young waiter came to me. “Hey,” he said, thinking about something in his mind. “What do you call a deer with no ____62____?”\nI smiled, surprised but ____63____. “I don’t know. What?”\n“No eye-deer!” he said proudly.\nI started laughing—not just at the joke, but at how unexpectedly the tables had turned. That small ____64____ stayed with me, and I began sharing jokes more often—with customers, bus drivers, even strangers in line at the coffee shop. Slowly, I noticed how humor could turn normal moments into something ____65____ and more human. Laughter, I realized, wasn’t just about telling the perfect joke, but the best medicine.",
@@ -5015,7 +5015,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填空（活在当下的完美一天）",
+      "title": "VI. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "Last Sunday, I had a perfect day! My aunt came to my home ____66____ her six-year-old daughter Alice in the morning. While my aunt was talking with my mom at home, my cousin felt a bit bored. So I took Alice to the park near my home. There we bought two kites and started flying ____67____ (they). While we ____68____ (do) that, Alice jumped up and down and I knew she was truly having great fun. Later, we ____69____ (sit) down on a bench and Alice looked up at me and said, “What ____70____ great day today!” I smiled at her and agreed. We did something quite common, yet we were very happy.\nMany people wait for their “best days”. But I think today is our perfect day. ____71____ adults, we often make plans ____72____ (careful) in order to have a great day. Some people think that making a lot of money makes them have a nice day. I think we should be more like ____73____ (child). They don’t think about money ____74____ what will happen tomorrow. They really live in the moment and enjoy the moment!\nWe often hear the expression that we should live in the present. Yesterday is a history. Tomorrow is a mystery. Today is a gift. That’s why it ____75____ (call) present. So seize the day!",

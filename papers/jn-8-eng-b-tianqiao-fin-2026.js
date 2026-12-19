@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 6 月济南市天桥区八年级下册期末英语试题：听力 20 题（本卷未收录录音与答案）、阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、情境运用 5 题和以 Stay Positive 为题的作文，满分 150 分。",
+  "summary": "2026.06 济南市天桥区八年级下册期末英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年第二学期八年级学业质量监测 济南市天桥区英语试题（2026.06，共10页完整试题）",
   "sections": [
     {
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 A篇（分享你的爱好 · 网页）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_tq_fin_2026_web",
@@ -1229,7 +1229,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 B篇（14 岁的 Zhu Shangyan 义卖救助流浪动物）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_tq_fin_2026_stray",
@@ -1914,7 +1914,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 C篇（撒哈拉之眼）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nThe Eye of the Sahara is one of the most amazing natural wonders on earth. It's a special place in the desert of Mauritania, Africa. Looking from the sky, it looks like a huge, bright eye! It is as long as about 438 football fields. The Eye looks like a big round pizza with different coloured parts, which catches the eyes of lots of explorers and tourists every year.\n\nHow was it made? Millions of years ago, the ground under the sand started to rise up. Then, wind and rain slowly washed away the soft rocks, leaving the hard ones behind. Over time, these hard rocks made the beautiful circles we see today. From above, you can count about 20 circles. Each one has a different colour that comes from different kinds of rocks. The biggest circle is on the outside, with smaller ones inside. These colors show us how the earth changed little by little for millions of years.\n\nBut the Eye of the Sahara is in trouble. The desert is very dry, and sandstorms often blow over it. The sand can make the rocks difficult to see. Also, not many people know about this amazing place because it's far from big cities. What's worse, some tourists do not follow the rules and <u>damage</u> the old rocks with careless actions.\n\nWhat can we do to help? Scientists are studying the Eye to find ways to protect the rocks from sand. Some people suggest building a small road or a simple visitor centre nearby. This way more tourists can come and see the Eye of the Sahara. Most importantly, tourists should follow visiting rules and avoid hurting the rock layers (层).\n\nLet's take small actions right now to guard this special \"eye\", keeping this fantastic natural wonder alive forever.",
@@ -2597,7 +2597,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 D篇（手势让演讲更有说服力）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nWhen we think about good communication, we usually pay attention to the words we say. But sometimes, how we move our hands can matter just as much. A new study shows that hand gestures (手势) can make a speaker seem clearer, more confident and more believable.\n\nResearchers from North America wanted to learn about how hand gestures influence the way people understand and feel about a speaker. First, they used AI tools to study over 2,000 TED Talks—popular educational videos where speakers give short talks on different ideas. The AI looked at how often speakers used gestures that matched their message. Then, the researchers looked at how popular each talk was—how many people liked or positively marked it online—and found that talks with more of these matching gestures usually got better effect from audiences. Next, more than 1,600 people watched short videos and marked the speakers. Speakers who used strong hand gestures were seen as easier to understand and seemed more skilled and confident, showing that meaningful gestures can make a message much clearer to an audience.\n\nThese helpful movements are called \"illustrators\"—hand gestures that go together with what the speaker is saying. For example, when someone says \"the numbers are increasing\" and moves their hand higher, or if a person says \"we made a small change\" and shows a small space between their fingers.\n\nThese kinds of gestures give a visual (视觉的) message that makes it easier for the listener to follow the speaker's ideas. <u>They</u> help to turn difficult thoughts into something clearer and easier to understand.\n\nAnd the researchers found that when people understand ideas more easily, they are likely to see the speaker as more skilled, confident and believable.\n\nSo, if you want to become a better speaker, don't only think about your words—think about your hands, too!",
@@ -3141,7 +3141,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（睡前读书助眠）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，选项中有两项为多余选项。",
       "passage": "**阅读七选五**\n\nDo you find it difficult to fall asleep at night? ____41____ Research has found that people who read before bed usually sleep better and longer than those who don't. This simple, low-cost habit can make a noticeable difference to both sleep quality and daily energy levels.\n\nIn a study, almost 500 participants (参与者) were asked to read a book in bed for 15 to 30 minutes before trying to sleep. ____42____ Both groups were also asked not to eat or drink anything with caffeine (咖啡因) in the hour before bedtime, to ensure fair results. ____43____ They also felt more rested and less tired in the morning, which made them more focused during the day.\n\nOne of the reasons why reading a book could improve sleep is that it's deeply relaxing. When you read in bed, your heart slows down a little, while your muscles relax. ____44____ \n\nFor many people, reading a book also means they won't be looking at a phone or computer screen. This is important, because the light from screens can negatively affect sleep quality.\n\nOf course, this means that reading an e-book on a screen probably won't have the same positive effect on sleep. Even devices (设备) made just for reading still give off blue light. It is known to make it harder to fall asleep.\n\n ____45____ It's a simple way to turn your nights into restful ones and start your days with more energy.",
@@ -3704,7 +3704,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（筹备爱国主题班会）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题所给的A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "passage": "**补全对话**\n\nFu Xing: Hi, everyone. Do you know we are going to have a class meeting this Wednesday?\nLi Ming: Yes. We were talking about it just now. ____46____ \nFu Xing: Well, the meeting is about our love for China. How about singing some songs about loving China?\nLi Ming: ____47____ I love singing and I believe some of our classmates can play the erhu or the pipa while I'm singing.\nFu Xing: Cool! Wang Fang and I can perform Chinese kung fu. We are kung fu boys!\nLi Ming: That's amazing! ____48____ \nFu Xing: Every Friday afternoon. Can you write a short play with kung fu in it?\nLi Ming: Sure, I'd love to.\nFu Xing: ____49____ We have so many great classmates!\nLi Ming: Let's start preparing today! Shall we meet at 6 o'clock in the gym?\nFu Xing: ____50____ See you then.",
@@ -4105,7 +4105,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（奶奶的苹果树）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题所给的A、B、C、D四个选项中选出可以填入空白处的最佳选项。",
       "passage": "**完形填空**\n\nHi, I'm Bella. My grandmother, Mary, is so into gardening. After retiring from the hospital, she spends most of her time working in her ____51____ . Year after year, in spring, she plants seeds (种子) and ____52____ the beautiful flowers. When autumn comes, she gets busy harvesting (收获) fruits and collecting fallen ____53____ . Through her care, the yard becomes a living work of art that ____54____ with every season.\n\nHowever, gardening is not always easy, and my grandma meets with ____55____ too. For years, a big apple tree in the middle of the yard never had any fruit. My grandma tried almost ____56____ : she read gardening books, searched online, and even ____57____ and sang to the tree. But nothing worked. ____58____ , Grandma asked her friend Jamie, an expert, for help.\n\n\"Maybe you should hit the ____59____ of the tree to stimulate (刺激) its roots (根部),\" Jamie said. \"What? Are you sure?\" Grandma thought it was strange because she never heard of it before. But she ____60____ to have a try. Some neighbours came out to watch and thought she was crazy. However, Grandma didn't ____61____ and did it every day.\n\nTo her surprise, something strange happened the next spring. Flowers began to ____62____ on the apple tree, and by autumn, its branches were heavy ____63____ fruit. My grandma was so excited that she invited all of us to enjoy the apples.\n\nNow, ____64____ we go through a hard time, Grandma shares the story of her apple tree. She says that, just like the tree, we too must sometimes face challenges to grow ____65____ .",
@@ -5122,7 +5122,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（委内瑞拉教师 Raydis 与相声）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nRaydis Franco is a Venezuelan teacher who has a special love for Xiangsheng, a traditional comedy show. His love for Chinese (66)______ (begin) in a simple way when he was in high school. At high school, one of his (67)______ (classmate) gave a speech in Chinese. Raydis could not understand a word, (68)______ it deeply attracted him. \"It was like music,\" he thought.\n\nHe was so (69)______ (interest) in Chinese that he came to China and studied at Tianjin University in 2015. While living in Tianjin, he heard from a friend, who invited him (70)______ (enjoy) Xiangsheng. He was amazed at the clever wordplay and quickly fell in love with the art. Therefore, he decided to study it well. Soon he determined to learn (71)______ famous artists. He kept practising every day. He even created pieces by (72)______ (he).\n\nLater Franco joined in (73)______ program to introduce Xiangsheng to Spanish speakers. At first, he didn't know how to create these comedy pieces in Spanish. He tried different ways, which got a surprising effect (效果). All his effort paid off. Now he (74)______ (create) his own style already. He believes that a good laugh can bring people together, and that (75)______ (be) the most beautiful thing about his work.",

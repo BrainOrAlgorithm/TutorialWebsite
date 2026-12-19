@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市济阳区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 5 月济南市济阳区九年级二模英语全卷 81 题：听力 1–20 题（原卷未附录音与听力答案，附听前预测技巧）；阅读 A 篇薄荷油驱蚊活动通知、B 篇三天河流观察日记、C 篇童年失忆症、D 篇雪林的重要性与危机；七选五可穿戴设备与心理健康；补全对话谈马克·吐温的小说；完形填空“生活的意义在于看待方式”；阅读填空美国女孩 Mahoney 的中国民族服饰挑战；情景运用 5 幅图；书面表达邀请交换生 David 参加校园诗词大赛。每题配逐步推理的精析、考点讲义与逐句对照翻译。",
+  "summary": "2026.05 济南市济阳区九年级英语二模真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026 年初中学业水平模拟考试 英语试题（2026.05 · 济阳区，共12页完整试题）",
   "sections": [
     {
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 A篇（薄荷油驱蚊 DIY 活动通知）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Notice:** Are mosquitoes (蚊子) driving you crazy? This summer, make some mint (薄荷) oil to drive them away! This weekend, you can try making mint oil FOR FREE.\n**Time:** 9:00 a.m.—11:50 a.m. Saturday (April 25)  **Place:** Sunshine Community Center\n**Please note:** We'll get all the tools and materials ready. For 40 people only. First come, first served. Call Lucy at 34589999 by 7:00 p.m. Friday.\n**Steps:** Cut up the mint. Put it into a bottle with olive (橄榄) oil. Cover the bottle and place it in hot water. When the water cools down, move the bottle to a warm area and leave it there for at least two hours. Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle. Let the oil go through the cloth into the bottle.",
@@ -1163,7 +1163,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 B篇（三天河流观察日记）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng9b_jy_mock2_2026_river",
@@ -1812,7 +1812,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 C篇（童年失忆症背后的秘密）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Do you have memories from when you were a baby? Most of us don't have them. This is called \"childhood amnesia (童年失忆症)\". However, these memories are actually kept in the brain until we become adults, even though we aren't aware of them.\nProfessor Cristina Alberini at New York University found that the experiences learned in infancy (婴幼儿期) are kept as hidden memories. It happens in the <u>hippocampus</u> when an infant's (婴儿的) brain is growing. Changes in brain chemicals help this process. Alberini did experiments on mice and found that adding some chemicals later can bring back hidden memories. This shows that early memories aren't lost but are kept.\nAlthough most of us can't remember the things that happened to us when we were little, the age at which each person has their first memory can be different.\nDifferent backgrounds may explain the difference. Professor Wang Qi at Cornell University in the US has shown that the earliest memories of Americans date back to around 3.5 years of age, almost six months earlier than in Chinese people. Wang said that this is because American people are more self-focused (以自我为中心). However, in Asia, people play more roles in society and have more relationships with others. So it may take more time for Asian babies to remember many details.\nHow often parents talk about past experiences with their children can also influence when first memories appear. New Zealand's Maori people have their first memories as early as at the age of 2.5. It's because the Maori culture values stories and deep conversations about past events.",
@@ -2445,7 +2445,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 D篇（雪林的重要性与危机）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Snow forests make up about 30% of the world's total forest areas. These wonderful woodlands are not as famous as the Amazon or other rain forests, but they are important. To mark the International Day of Forests, we report on why they are so important for Earth's health and why they are at risk.\nAlso known as northern or taiga (针叶林) forests, snow forests are found in the far north of the world, in areas that are quite cold and usually have a lot of snowfall. They lie across parts of Canada, China, Finland, Japan, Norway, Russia, Sweden and the US. Snow forests spread for thousands of miles and cover about 17% of the Earth's total land area.\nSnow forests have very cold winters that can last up to six months, but even so, they are home to all kinds of animals. Animals that live in the snow forests include foxes, hares, mice, and wolves. In the US and Canada, as many as five billion birds from more than 300 species (物种) live in the forests in the breeding (繁殖) season.\nSnow forests are facing several threats. Trees are being cut down faster and faster for their wood, which can be used for construction (建设). Some forests are being cleared to make space for new roads and houses, or to allow coal mining and oil and gas industries to grow. All these threaten (威胁) the homes of wildlife. As the world gets warmer, the risk of fires in snow forests threatens huge areas.\nEnvironmental and wildlife groups around the world are working hard to make snow forests protected areas. This means that cutting down trees is controlled in some areas. When wood is needed, replanting plans and careful management help to reduce the bad influence.",
@@ -3107,7 +3107,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（可穿戴设备与心理健康）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Wearable technology is more popular than ever. From smartwatches to health-tracking rings (健康追踪手环), these wearable tools allow us to track heart conditions and more. While these tools often encourage healthier lifestyles and physical activities, they can also lead to an unhealthy dependence. Many people consider the fitness tracker data (数据) as medical advice. ____41____ The more users fixate (热衷于) on the results, the more they train their brains to worry about them.\n____42____ If you catch yourself checking them too often, you should try to break the habit. It won't feel comfortable at first, but if you don't take action to stop it, this habit will only grow stronger. When the need to check data takes over, just take a break and bring yourself to the present moment. ____43____\nBesides getting over this unhealthy habit, rethinking your relationship with these wearable tools can further reduce stress. Reducing your time spent using them and creating tech-free breaks allow for more mindful living. Research shows that reducing screen time has health benefits. ____44____ Instead of depending on a wearable tool to track sleep, focus on a fixed sleep schedule (规律作息). Simple habits — like setting bedtimes and reducing screen time before sleep — can make a big difference.\nWhile wearable tools are beneficial, balance is also important. ____45____ Data is great, necessary and helpful, but we shouldn't be so data-driven that we forget to be human.",
@@ -3756,7 +3756,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（马克·吐温的小说）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Tom: Hi. Bill! You're reading the novel again.\nBill: Yes, Tom. I'll never be tired of it.\nTom: ____46____\nBill: Three times. Every time I read it, I can always learn something new.\nTom: Really? ____47____\nBill: Mark Twain. I think he is a great writer. ____48____\nTom: He is also my favorite foreign writer. Can I look at the book and see if it interests me?\nBill: OK, here you are!\nTom: ____49____ I haven't seen such a novel for long. His novels still make sense to people today. Where did you buy it?\nBill: In the SISYPHE Bookshop.\nTom: Oh, I don't know where it is. ____50____\nBill: No. Only about 1.5 kilometers from our school. It's convenient to go by bike or subway.\nTom: Oh, I see. I'm riding there to get one, too. Thank you!",
@@ -4178,7 +4178,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（生活的意义在于看待方式）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "One afternoon, Emma and Lisa sat on a park bench without any word, watching people go by. Then, Emma broke the ____51____.\n\"Do you ever wonder why we keep doing the same things day after day?\" Emma asked.\nHaving totally no idea, Lisa asked in ____52____, \"What do you mean?\"\n\"Well, every day, we wake up, go to school, come home, and repeat. It feels... ____53____, like we're just finishing the task.\"\nLisa nodded thoughtfully. \"I get that. But isn't there something bigger behind ____54____? Like, a purpose?\"\nThen Lisa ____55____ to a man jogging by happily. \"See that guy? He's running, but he's ____56____. Maybe it's not about the running itself, but how he feels about doing it.\"\nEmma raised an eyebrow (眉毛). \"So, you're saying it's about perspective (角度)?\"\n\"____57____,\" Lisa said. \"Maybe it is not the tasks themselves, but how we see them makes us bored. The small things can be important ____58____ we find meaning in them.\"\nEmma thought for a moment. \"But how do you find meaning in something like dealing with schoolwork?\"\nLisa smiled, \"Maybe it's a step ____59____ a bigger goal. Life's like a puzzle (拼图). Each piece might seem ____60____ or unimportant, but gradually, they are put together and create something meaningful. It's up to us to see the bigger ____61____.\"\n\"So, it's not about changing what we do, but how we see it.\" Emma nodded ____62____.\n\"That's true,\" Lisa said. \"When you change the way you ____63____ something, even the ____64____ things can become meaningful.\"\nEmma looked around, her eyes getting ____65____. \"I get it now. It's not about the tasks — it's about the meaning we give them.\"",
@@ -5285,7 +5285,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（美国女孩 Mahoney 的中国文化挑战）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。有提示词的空填所给词的正确形式，没有提示词的空填一个适当的词。",
       "passage": "In the busy streets of Shanghai, a young woman wearing traditional Chinese ethnic (民族的) clothing turns heads. Her name is Mahoney, ____66____ American girl.\nMahoney ____67____ (live) in Shanghai since she was a child. From folk dance to traditional food, she has always had a deep love for Chinese culture. The ____68____ (long) she stays in China, the more she loses herself in ____69____ (it) beauty. Now her social media series (系列), \"Foreigners Challenge: Wearing All 56 Chinese Ethnic Clothes,\" is popular online.\nThe series begins ____70____ a video of her wearing traditional Mongolian clothing. As she walks down the street, many people stop to take photos with her, and some ask her questions ____71____ (learn) more about what she's wearing.\nMahoney explored many other ethnic clothes as well. She looked into the culture and history behind the clothes. Sometimes, she even ____72____ (travel) to visit the ethnic groups.\nMahoney says this challenge isn't just about fashion. It's also about bridging different ____73____ (culture). In fact, her friends in the U.S. didn't know much about China's rich traditions ____74____ they saw her videos.\nLately, Mahoney has started a new \"Foreigners Challenge.\" She wants to try 100 of China's intangible cultural heritages (非物质文化遗产). For her, it is more than fun. She hopes that her videos ____75____ (encourage) more people to take a closer look at Chinese culture.",

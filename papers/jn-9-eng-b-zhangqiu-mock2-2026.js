@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市章丘区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "济南市章丘区 2026 年 5 月九年级英语二模全卷 81 题：听力 1–20 题；阅读 A 篇中国学生的首个春假、B 篇老渔夫在急流中钓大鱼的启示、C 篇睡眠周期与 Sleep Calculator、D 篇 AI 智能体工具 OpenClaw；七选五“如何战胜拖延”；补全对话学校科技节；完形填空机器人走迷宫比赛；阅读填空胡同里的“传书”图书馆；情景运用 5 幅原卷插图；书面表达《Love What We Do》。",
+  "summary": "2026.05 济南市章丘区九年级二模英语试题（含官方答案）：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "济南市章丘区 2026 年初中学业水平考试英语模拟试题（二）（2026.05，共 10 页完整原卷 + 官方参考答案）",
   "sections": [
     {
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（中国学生的首个春假）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "【A】\n    This April, many Chinese students enjoyed their first-ever spring break! Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday. \"It feels like we're walking in space!\" he said excitedly.\n    Spring break usually happens around the Qingming Festival in early April. So far this year, nearly 100 cities across China—like those in Jiangsu, Anhui, and Sichuan—have started giving students a 6- to 8-day vacation by combining Qingming with extra days off.\n    Unlike regular holidays, schools give little or no written homework during spring break. Instead, they encourage outdoor activities, family time, and hands-on learning. In Nanjing, children can join nature walks or visit cultural sites. In Hefei, some explore science museum to learn about new technologies.\n    The idea began in Hangzhou in 2004 and has grown since China's \"double reduction\" policy eased schoolwork pressure. Now, even companies are helping—some offer parents paid leave so families can travel together.\n    Travel bookings have risen sharply, especially for museums, zoos, and theme parks. Experts say today's spring trips focus more on fun experiences than just sightseeing. As one teacher put it: \"This break helps students relax, learn outside class, and grow happily.\"",
@@ -1210,7 +1210,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（老渔夫的急流钓鱼启示）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "【B】\n    A group of young friends loved to go fishing in a calm little lake. They often spent whole afternoons there, laughing and enjoying the quiet water. But they were always surprised to see an old fisherman sitting by the nearby river, where the water moved fast and made loud noises.\n    The young people thought the old man was a little silly. \"How can anyone catch fish in such wild water?\" they said to each other. They were sure he would give up soon. But week after week, the fisherman kept coming back.\n    One sunny afternoon, one of the boys walked over to the old man. \"Why do you fish here?\" he asked. \"The water is too quick. There can't be any fish!\" The fisherman didn't answer. Instead, he picked up his basket and turned it over. Out fell several large, fat fish, still jumping on the grass.\n    The young man couldn't believe his eyes. \"How did you catch such big fish here?\" he asked.\n    The old man smiled kindly. \"Small fish are fine in the lake—there's just enough oxygen for them. But big fish need more. They swim where the water moves fast, because big waves bring more oxygen. Most people think fish prefer calm water, but that's not always true.\" He paused, then added, \"Strong waves may look difficult for fish, but they actually help them grow bigger and stronger. Sometimes, what seems hard can be what helps us most.\"\n    The young man listened quietly. He realized the old fisherman was not just talking about fish—he was talking about life. That day, the young man learned something he would never forget: challenges don't always hold us back. Sometimes, they help us grow.",
@@ -1826,7 +1826,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（睡眠周期与 Sleep Calculator）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "【C】\n    Warning: this article may make you want to yawn (打哈欠). Why? It's because we're looking into the world of sleep cycles (周期) in light of World Sleep Day which was celebrated on March 21.\n    Our bodies sleep in 90-minute cycles, experiencing five to six each night. At first, you enter a light stage of sleep when your muscles (肌肉) relax. Then, the body temperature drops, and the heart rate slows.\n    Next comes deep sleep. It's difficult to wake up during this stage. This is when your body repairs itself and builds up energy for the day ahead. Finally, you get into the rapid eye movement (REM, 快速眼动) sleep stage. It is when most dreaming happens. After REM sleep, the cycle repeats.\n    Waking up in the morning in the \"wrong\" stage can make you feel especially tired. An app called Sleep Calculator can help you avoid this. It's a tool designed to work out the perfect bedtime for you based on your wake-up time.\n    Developed by the UK company Hillarys, this smart calculator takes into account (考虑到) the sleep cycles our bodies go through each night. Whether you're an early bird or a night owl, simply input your wake-up time, and the calculator will work its magic, suggesting the perfect bedtime to make sure that you rise and shine with a spring in your step.\n    It's also worth noting that you shouldn't just start your sleep cycle whenever you want. Many young people go to bed late and get up late, such as sleeping from 2 a.m. to 10 a.m. They think as long as they have 8 hours of sleep, everything will be fine.\n    But in fact, our bodies can tell the time, particularly by using light and temperature. If we wake up too late, we may feel a bit like a zombie (僵尸). That's why sometimes we feel even more tired after oversleeping.",
@@ -2491,7 +2491,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（AI 智能体工具 OpenClaw）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng9b_zq_m2_openclaw",
@@ -3344,7 +3344,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（如何战胜拖延）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，选项中有两项为多余选项。",
       "passage": "Do you often find yourself putting things off until the last minute? You are not alone. Procrastination (拖延)—the act of delaying something you should be doing—is a common habit. ____41____ The good news is that you can learn to beat it with a few simple strategies.\n    Start by breaking down a large task into smaller ones. A big project can feel scary, which makes you want to avoid it. ____42____ For example, instead of \"write a report,\" try \"find three sources\" or \"write the first paragraph.\" Each small win gives you a sense of progress.\n    Another useful method is the \"five-minute rule.\" Tell yourself you will work on the task for just five minutes. ____43____ Often, starting is the hardest part. Once you begin, it's much easier to continue. You may even find yourself working much longer than five minutes.\n    Also, remove distractions (分心). Put your phone in another room, close unneeded browser tabs, and tell your family you need quiet time. ____44____\n    ____45____ Don't expect to change overnight. If you procrastinate again, don't give up. Just try the strategies again the next day. Over time, your brain will learn that starting is not so painful after all.",
@@ -3950,7 +3950,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（学校科技节）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Lucy: Hi, Li Ming! Did you go to the school Science and Technology Festival yesterday?\nLi: ____46____\nLucy: Really? What made you so excited?\nLi: There was a robot exhibition. Some robots could play chess with students.\nLucy: That sounds cool! ____47____\nLi: Yes! There was also a 3D printing workshop. I made a small key chain by myself.\nLucy: Wow, hands-on experience! ____48____\nLi: It started at 9 a.m. and lasted until 4 p.m. But the VR experience area was the most popular.\nLucy: VR? ____49____\nLi: You put on a headset and you could \"walk\" on Mars or \"swim\" in the ocean. It felt so real!\nLucy: Amazing! I regret missing it. ____50____\nLi: Sure. They plan to hold another one next month. I'll text you the date.",
@@ -4414,7 +4414,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（机器人走迷宫比赛）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Two months ago, my school held a robot competition. It was a great ____51____ for students to show their creativity and teamwork. I joined a team with three of my classmates, and we decided to ____52____ a robot that could solve a simple maze (迷宫).\n    Preparing for the competition was not easy. We ____53____ many hours after school, researching, designing, and building our robot. At first, our robot often ____54____ and couldn't work well. We felt ____55____ and wanted to give up. But our teacher encouraged us to ____56____ trying.\n    One week before the competition, our robot ____57____ a serious problem. It couldn't ____58____ the maze correctly. We were very worried. We stayed up late for several nights, ____59____ the problem and testing new ideas. Finally, we found the ____60____ and fixed it.\n    On the day of the competition, we felt ____61____ but confident. When our turn came, we started our robot. It moved ____62____ and successfully solved the maze! We won the first prize! We were so ____63____ that we jumped with joy.\n    This experience taught me that science and technology are ____64____. It also showed me the ____65____ of teamwork and never giving up.",
@@ -5349,7 +5349,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（胡同里的“传书”图书馆）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "In a narrow hutong in Beijing lies a small library. It is only seven meters in size, but thousands of books (66) ____ (keep) in it. (67) ____ traditional libraries, this one doesn't require its readers to return the books. Instead, it encourages them (68) ____ (pass) those books on to someone else when they have finished reading.\n    This library was started by Mr. Xu, a businessman, in 2010. The idea took shape when Xu recommended books online to students, but (69) ____ (find) it hard for them to get the books from their school libraries. So, Xu bought and gave away nearly 1,000 books in the following year. The students who received the books were very (70) ____ (thank). Their thank-you notes got Xu to turn his book-gifting effort into a physical space.\n    Xu's library might be (71) ____ (small) in the world, but in another sense, it's also the biggest because (72) ____ (it) books keep moving. Once, a reader took home an English book on Chinese history. A week later, he passed it on to a neighbour. Amazingly, the book travelled all (73) ____ way abroad and ended up in Germany. \"The journey of the book is a wonder. Many wonders like this keep the culture of reading alive,\" Xu tells the newspaper.\n    Xu says he will continue this work (74) ____ the library is now faced with the challenge of e-books. \"This is the most meaningful thing I (75) ____ (do) in my life,\" he says. \"I hope that the library can stay open forever.\"",

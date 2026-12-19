@@ -18,11 +18,11 @@ window.JINAN_PAPERS.push({
   "totalScore": 120,
   "duration": 100,
   "examTime": "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  "summary": "2026年4月济南市历下区九年级一模英语笔试部分（满分120分）：阅读理解A–D四篇（博物馆游览须知、Emma的写作与成功的真谛、全球变暖与座头鲸繁殖地、心理学“习惯化”效应）、七选五（黑河跨境小学的俄罗斯学生）、补全对话（书法与剪纸）、完形填空（“自行车老人”王大爷）、阅读填空（诗仙李白）、情境运用5题和书面表达《Step into Spring》春游活动方案。每题附官方答案与分步解析，阅读类大题附逐句对照翻译。",
+  "summary": "2026年4月济南市历下区九年级中考一模英语真题（含官方参考答案与1:1全彩插图）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-read-a",
-      "title": "第二部分 阅读 · 第一节 A篇（美国自然历史博物馆游览须知）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageTitle": "A · The American Museum of Natural History",
@@ -1282,7 +1282,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-c",
-      "title": "第二部分 阅读 · 第一节 C篇（全球变暖与座头鲸）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageTitle": "C · Global Warming and Humpback Whales' Breeding Grounds",
@@ -1934,7 +1934,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-d",
-      "title": "第二部分 阅读 · 第一节 D篇（心理学科普文）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passage": [
@@ -2756,7 +2756,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-75",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（黑龙江黑河跨境小学里的中俄学童）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "subtitle": "共5小题，每小题2分，满分10分。选项中有两项为多余选项。",
       "type": "gap75",
       "passageTitle": "Cross-Border Education in Heihe, Heilongjiang",
@@ -3378,7 +3378,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-dialogue",
-      "title": "第三部分 语言运用 · 第一节 补全对话（畅谈中国书法与剪纸体验）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "subtitle": "共5小题，每小题1分，满分5分",
       "type": "mcq",
       "passageTitle": "Completing the Dialogue · Chinese Calligraphy & Paper Cutting",
@@ -3855,7 +3855,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-cloze",
-      "title": "第三部分 语言运用 · 第二节 完形填空（社区里的“自行车老人”王大爷）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "subtitle": "共15小题，每小题1分，满分15分",
       "type": "cloze",
       "passageTitle": "Cloze · The Bicycle Man",
@@ -4900,7 +4900,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-grammar-fill",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（诗仙李白与盛唐诗魂）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "subtitle": "共10小题，每小题1.5分，满分15分",
       "type": "fill",
       "passageTitle": "Li Bai — The Poet Immortal",

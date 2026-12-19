@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历下区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025年11月济南市历下区七年级上册期中英语试题，含听力 20 题（原卷未附听力答案）、阅读理解 4 篇（生日邀请卡、公鸡 Henry、自制密室逃脱、世界各地的创意学校）、七选五（校园农场）、补全对话、完形填空（中美女孩的夏令营友谊）、阅读填空（老人与房子）、情景运用 5 题和书面表达（回复交友帖）。笔试部分附官方答案与范文，每题配分步精析。",
+  "summary": "2025.11 济南市历下区七年级上册期中英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年第一学期七年级期中教学质量检测英语试题（2025.11 · 历下区，原卷 PDF 核校，含笔试官方参考答案及范文；原卷未附听力答案）",
   "sections": [
     {
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇（Kate 的 12 岁生日邀请卡）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng7a_lx_mid_2025_invite",
@@ -1020,7 +1020,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇（骄傲的公鸡 Henry）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Henry is a rooster (公鸡) on a farm. He’s beautiful and has a loud sound. Every morning, he jumps onto the high field on the farm and crows (啼叫), “Cock-a-doodle-doo!” When the sun comes up, he thinks, “My crow wakes up the sun!”\nHe often looks down on the other animals. When the pink pigs play in the mud, he shakes his head and says, “You’re so dirty!” When the black and white cows eat grass slowly, he laughs, “You do nothing but eat all day!” “I’m the most important animal here. If I don’t crow, the farm will close!” he says loudly.\nOne morning, Henry gets up late. When he jumps onto the high field, the sun is already in the sky. He cries, “Oh no! I didn’t crow. Why is the sun up?” He runs around the farm and sees the pigs eating their breakfast happily. The cows are standing in the field, waiting to give milk. Everything on the farm goes on well.\nHenry feels very sad. Just then, the smart old horse comes to Henry, “Everyone on the farm has a job. We are all important in different ways.” Henry’s face turns red. From that day on, he learns to be kind to everyone on the farm.",
@@ -1560,7 +1560,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇（在家自制密室逃脱游戏）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Do you want to play a fun game at home? You can make your own escape room (密室逃脱). It’s cool! You and your friends work together to “get out” of a room before time’s up. It’s easy, and here’s how to do that.\nFirst, pick an interesting theme (主题). It can be about a sports game, or a time travel with a nice gift in the end. A theme makes the game really exciting. And you know what things to get before the game. For example, you can use things about the theme-pictures, posters, or everyday things like hats and lights—to make the room feel real.\nSecond, writing a short and fun story is also important. You can read it at the start. For example: “You’re great men. But now you’re in a large forest. Finish the tasks (任务) to get out before 8 o’clock!” It must be very fun. Then, make small tasks to help players get out of the room. You can use a riddle (谜语) like: “I have four legs but I don’t walk. You can sit on me to talk.” The answer is a chair. Put a <u>clue</u> in a drawer. That can help players find a key to a box. Inside the box is the next clue! You can even put a gift in the end, like pens or candies. You will be happy to win.\nBefore you play the game, let your parents try first. They can help make sure everything works. Then, ask your friends to come, set a timer, and let the fun begin!\nDoes this sound fun? Give it a try and enjoy the game with your family and friends.",
@@ -2218,7 +2218,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇（世界各地的创意学校）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Schools are usually buildings with desks, whiteboards, and playgrounds. But there are many different and creative schools around the world.\nIn Sweden, the Vittra School turns the city into a classroom. Students aged 6 to 16 spend about two days a week learning outside. Their “classrooms” could be supermarkets, cafés, parks or sports fields. For example, they may interview (采访) famous people at a café and then write reports. Also, they could study plants in a city park. The school believes this helps students learn from real life.\nThe Atacama Desert (沙漠) is one of the driest places on the earth. A Waldorf school there uses the desert as a “living classroom”. Students spend 30% of their week outdoors. They work with local scientists to study desert plants and animals. In art class, they use natural things like clay and wool. For science, they learn the ways to save water. The school also believes in “slow learning”, helping students to study deeply over months.\nFinland’s forest schools take outdoor learning to a new level (高度). These schools are for students aged 3 to 16, and 80% of lessons are in the forest, whether it’s rainy or snowy. Lessons are hands-on. For maths, students might count tree rings to learn about tree age. For language arts, they write stories about animals like squirrels. Teachers say these schools help students get relaxed.\nUnlike traditional schools, these schools use places like cafés, parks, deserts and forests—to make learning useful. They solve different problems, but share one idea: the whole world can be a big classroom.",
@@ -2904,7 +2904,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（Happy School Farm 校园农场）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "There is a wonderful farm near the sports field in our school. ____21____ This is not just a farm—it is also a place where we work, play, and learn together.\nOn the farm, students grow plants like carrots, potatoes, and tomatoes with the help of our teachers. ____22____ We water the plants, clean the ground, and watch them grow day by day. When the vegetables are ready, we pick them and take them home to share with families. ____23____ The food tastes so good because we grow it ourselves!\n____24____ In biology class, we study the plants and learn interesting things about them. In art class, we draw beautiful pictures of the vegetables and show them to our classmates. These fun activities make learning more exciting and meaningful.\nHappy School Farm is really a special place for all of us. It helps us learn new skills, ____25____",
@@ -3358,7 +3358,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Flora 和 Sally 聊新学校）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Flora: Hi, Sally! This is Flora.\nSally: Hi, Flora! It’s so good to hear from you!\nFlora: Me too! ____26____\nSally: It’s great! How many students are there in your class?\nFlora: There are forty-five students.\nSally: Wow! It’s big! ____27____\nFlora: Do you like your class teacher?\nSally: Yes. She is very nice.\nFlora: That’s good. ____28____\nSally: Of course. Her name is Zoe. We love playing ping-pong together. What about you?\nFlora: I have two, Anna and Mia. We all like drawing.\nSally: ____29____ What do you usually do after class?\nFlora: ____30____ It’s my favourite club.\nSally: Cool! Let’s meet up this weekend and talk more!\nFlora: No problem!",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（美国女孩 Sarah 的中国夏令营）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Sarah is a girl from the US. She has beautiful blue eyes and long hair. She comes to ____31____ for a summer camp. However, she is a little nervous (焦虑的) at first ____32____ she doesn’t have any friends here.\nSun Mei, a Chinese girl, sees Sarah and walks to ____33____.\n“Hi, I’m Sun Mei,” she says with a smile. “I’m on my way to dinner. Do you want to join me?”\n“Yes, I’d love to!” Sarah says ____34____.\nThe two girls have dinner together and then go for a walk. They ____35____ the cool evening and talk about their day.\nDay by day, they become closer. During the day, they visit many ____36____ places like the Great Wall and Tian’anmen Square. They also learn about Chinese culture through (通过) fun ____37____ like learning kung fu and making mooncakes. At night, they often ____38____ for hours about their lives and dreams.\nOn their ____39____ night together, the two friends talk.\n“It is so nice to meet you at this camp. Thank you ____40____ being my friend. The time we spend together is really ____41____,” says Sarah.\n“I’m so lucky to be your ____42____!” Sun Mei says. “You’re such a good listener. ____43____ I am sad or have a problem, you’re there to help me. And thanks to you, my English is much better now!”\nThe next morning, they are both sad to say goodbye.\n“You are ____44____ welcome to China, Sarah. I’ll miss you!” Sun Mei says.\n“Me too! See you next time. Here is my phone number. Remember to ____45____ me!” says Sarah.",
@@ -4818,7 +4818,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（老人与他的房子）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "There is an old man in a small town. He lives in a big and nice house by himself. As he is old, he needs to sell ____46____ (he) house and go to the old people’s home.\nMany people want ____47____ (buy) the beautiful house, so the price (价格) goes up day by day. The old man plants some flowers in the garden and ____48____ (drink) tea in the living room as usual.\nOne day, ____49____ young man comes to him. “Sir, I really love your house. It’s my dream home. I’d like to buy it. ____50____ I only have 20,000 yuan. Would you please sell it to me?”\n“But someone gives a price much higher than that,” answers the old man.\n“I know, sir. But if you sell it to me, you can ____51____ (live) in the house, plant flowers in the garden and also have tea ____52____ me. I will look after you ____53____ (good) and make you happy.”\nAt this time, the old man smiles and asks, “Why do you want to take care of me, not just buy the house?” The young man says slowly, “Because I think a house becomes a home when there ____54____ (be) love in it. I hope to give you a wonderful life.”\nFrom that day on, they live together like a family. They often read ____55____ (book), drink tea, and work in the garden. And the old man doesn’t feel lonely anymore.",

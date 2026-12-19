@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025—2026 学年第二学期济南市天桥区七年级英语期末学业质量监测全卷 81 题：听力 1–20 题；阅读 A 篇济南动物园游览图表、B 篇大禹治水、C 篇秋天树叶变色的原因、D 篇交通规则的重要性；七选五“为什么孩子最先会叫 ma”；补全对话足球与古代蹴鞠；完形填空爱吃甜食的 Ethan；阅读填空独臂冲浪女孩 Bethany Hamilton；情景运用 5 幅看图写句；书面表达 A Meaningful Children's Day。全卷附官方答案、逐题分步精析、逐句对照翻译与大题讲义。",
+  "summary": "2026.06 济南市天桥区七年级下册期末英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年第二学期七年级学业质量监测英语试题（2026.06 · 天桥区，含官方参考答案与范文）",
   "sections": [
     {
@@ -680,7 +680,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（济南动物园游览指南）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng7b_tq_fin_2026_zoo",
@@ -1171,7 +1171,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（大禹治水）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Long long ago, the Yellow River often brought terrible floods (洪水). Lots of water ran into villages and made many people lose their homes.\nThere was a man named Gun. He wanted to stop the floods quickly so he built high walls to stop the water. He tried to stop floods for nine years, but this way didn't work well. After a few months, the floods kept coming.\nLater, Gun's son Yu took over the work. He did not build walls. Instead, he dug (挖) many man-made waterways to carry floodwater into the sea. He spent many years working for the people.\nAlthough he passed by his own home three times, he didn't go inside. He wanted to finish the job first. At last, he finished the hard job well.\nSometimes, when we face a big problem, it's OK to stop and think. It's powerful to learn from past mistakes and find a better way. Anyone can make a difference with patience (耐心) and wisdom.\nYu used his mind and heart to stop the floods. That's what made him really great. His story also teaches us to work with nature. Now people respect Yu and they tell his story to their children.",
@@ -1772,7 +1772,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（秋天树叶为什么会变色）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "In spring and summer, the weather is fine, and we can see green trees and colourful flowers everywhere. But as autumn arrives, an amazing change happens. The tree leaves begin to turn colour—changing from green to red, yellow and orange. It is really a wonderful sight. But why?\nWhen we ask our parents the question at a young age, they may tell us a man with a paintbrush comes at night and paints leaves those beautiful colours. But in fact (事实上) trees need food, just like all living things. And leaves use sunlight to make food for trees. One important part inside them helps make this happen. That is chlorophyll (叶绿素).\nChlorophyll helps keep leaves green. But in autumn, the weather becomes cold, and the days get short. When there is not enough sunshine, leaves can't make as much food as before. Then the leaves start to slow down and prepare to take a rest. But don't feel bad for the trees. They have saved enough food to help them live through the long winter.\nWhen leaves stop making food, they do not need the help from chlorophyll any more. Slowly, chlorophyll goes away. So does the green colour. Then we begin to see other leaf colours. But why can't we see <u>them</u> before? That is because green is a stronger colour than others.\nNature is magical in many ways, isn't it?",
@@ -2373,7 +2373,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（交通规则的重要性）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Imagine (想象) a world with no traffic rules. Cars drive wherever they want. Bikes move quickly on sidewalks (人行道). People cross busy streets anytime, anywhere. Things would be out of order and dangerous!\nThankfully, our real world is not like that. We have traffic rules that everyone must follow. These rules are not made to make our lives difficult. They are here to create order and, most importantly, to keep everyone safe.\nThink about traffic lights. Red means \"stop\", green means \"go\", and yellow means \"slow down and be ready to stop\". They stop cars from hitting each other and keep walkers safe too. Zebra lines (斑马线) give people a safe place to walk across the street. Drivers know to watch for walkers there.\nTraffic rules help traffic move well. When everyone follows the same rules — like stopping at stop signs (标志) and using turn signals (转向灯) when turning — there are fewer <u>traffic jams</u>. You can get to school, a friend's house, or back home more quickly.\nDifferent places sometimes have different rules. In the UK and Thailand, people drive on the left side of the road. In the US and China, drivers use the right side. But the most important rules, like stopping at a red light, are the same almost everywhere in the world. The goal is always the same: safety and order for all.\nSo, the next time you wait for a green light, remember it's not just a sign or a colour. It's a promise we all make to take care of each other. Together, by following the rules, we turn a dangerous road into a safe way for everyone's journey.",
@@ -3057,7 +3057,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（为什么孩子最先会叫“ma”）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "There are over 7,000 languages all over the world. But one short sound stays nearly the same in almost every corner—\"ma\". In many countries, people call their mothers with it. In China, we say \"Mama\". ____41____ French people say \"Maman\", and Arabic speakers call mum \"Ummi\". Nearly all these words start with the sound \"m\". Why? ____42____\nScientists find the answers lie in babies' first sounds. When hungry babies eat, they say \"m\" with closed little mouths. At the same time, when they open their mouths to cry, they can make the sound \"a\" most easily. ____43____ So \"ma\" becomes babies' first natural sound.\nAt first, babies make \"ma\" just for fun. But mothers always rush over once hearing the sound. They bring warm milk, soft hugs and full love. Little by little, kids learn the meaning of \"ma\". It is the person taking care of them every day. Mum gives babies replies (回应) every time. Babies learn the word brings warmth and care. ____44____ These sounds become common words for fathers.\nWe have this special language rule. It connects (联系) kids and parents from different countries.\n____45____. It is the first word of love. It holds the warm bond (纽带) between moms and kids. That's why kids worldwide usually say \"ma\" as their first word.",
@@ -3704,7 +3704,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（足球比赛与古代蹴鞠）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Bob: Hi Li Ming! I hear your class won the school football match. Great job!\nLi Ming: Thanks! We practise a lot these days.\nBob: ____46____\nLi Ming: Every day after school. What sport do you often do?\nBob: I jog every morning. ____47____\nLi Ming: Good for you! Do you like football?\nBob: Sure! It looks exciting but I never try. ____48____\nLi Ming: Of course. By the way, football comes from old Chinese sport cuju. ____49____\nBob: Was cuju popular long ago in China?\nLi Ming: Yes. It was first used for military (军事的) training.\nBob: ____50____ Shall we play together after class?\nLi Ming: OK. Let's meet on the sports field at 5 p.m.",
@@ -4124,7 +4124,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（爱吃甜食的 Ethan）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "From a young age, Ethan had a sweet ____51____. He liked eating pizza, fries, and burgers and he always drank milk shakes, cola, or ____52____ sugary (含糖的) drinks. The sweeter it was, the more he liked it.\nOne morning, his mum said, \"This has to ____53____, Ethan. You're eating far too much sugar.\"\n\"Why? ____54____ I love sugar,\" Ethan answered with a bright smile.\n\"Just look at what you're eating for breakfast,\" said his mum.\nEthan looked at the food in front of him and ____55____ good. \"I'm having juice and a donut (甜圈),\" he said. Then, he took a bite of his donut. He chewed (咀嚼), but ____56____ stopped as a sharp pain (痛) shot through his teeth. \"Ow!\" he ____57____, and held the right side of his face.\n\"Ethan, you have no ____58____ but to pay a visit to the dentist.\"\n\"No, I won't! It's the most terrible thing,\" Ethan said. He ____59____ another bite, but his teeth were really painful.\n\"Why do all the delicious foods have to be bad ____60____ me?\" he asked.\n\"Your favourite foods are full of sugar and fat. You need good food for healthy teeth, eyes, and even your brain!\" she explained. \"____61____ you don't choose healthier food, I won't buy any fast food or sweets.\"\n\"I don't ____62____ you!\" Ethan said.\nHis mother became much ____63____. \"That's right. Your dessert will only be yogurt or fresh fruit.\"\n\"No ____64____ at all?\" Ethan asked in surprise.\n\"Okay, fine,\" Ethan said. He didn't ____65____ to, but another sharp pain in his teeth made him give in. Maybe he really needed to go to hospital.",
@@ -5170,7 +5170,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（独臂冲浪女孩 Bethany Hamilton）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入一个适当的词或括号内单词的正确形式。",
       "passage": "Bethany Hamilton is from Hawaii. As a child, her dream was to become a surfer (冲浪者). When she ____66____ (be) just 13 years old, she and her friends often surfed ____67____ (happy) in the ocean. One day, when they were surfing, ____68____ shark attacked (袭击) her. In the attack, Hamilton lost all of her left arm and nearly died. Should she ____69____ (keep) going, or give up surfing? She knew things could go either way.\nHowever, just 26 ____70____ (day) later, she went surfing again. Two years after that, she won a top surfing competition (比赛). Both of the things seemed hard even for a person with both arms, ____71____ Bethany made it. She got a special surfboard, exercised her legs and learnt how to surf with only one arm.\nBethany enjoyed every minute on her surfboard. She worked hard ____72____ (ride) the waves (浪潮) of her dream. She ____73____ (use) her experience to teach people to never give up. She wrote a book about the shark attack and her difficulties. She also went on TV shows and talked about ____74____ (she) experiences. In 2011, there was even a movie ____75____ her life. She has also won some awards (奖) for her courage. What a brave girl!",

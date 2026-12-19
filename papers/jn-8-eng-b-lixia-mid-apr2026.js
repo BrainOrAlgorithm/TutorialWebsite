@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历下区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026年4月济南市历下区八年级下册期中英语试卷（满分150分，120分钟）：听力20题，阅读理解A–D四篇（腾格里沙漠营地、小兔子Pip、城市蜘蛛的“降噪网”、春晚舞蹈《喜雨》），七选五、补全对话、完形填空、阅读填空，情境运用5题及作文《Ways to Recharge》。全卷附官方答案、逐题分步解析和逐句对照翻译。",
+  "summary": "2026年4月济南市历下区八年级下册期中英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -684,7 +684,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（腾格里沙漠自然营地）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "lx_g8b_mid_apr2026_camp",
@@ -1301,7 +1301,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（小兔子 Pip 与暴风雨）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nIn a small hole lived a young rabbit named Pip. Pip was afraid of many things: foxes, wolves, loud noises. But most of all, he feared storms. When the sky turned gray and the wind began to blow, Pip would hide(躲藏) in the deepest part of his hole, shaking. His mother would comfort him, \"The storm will pass. It always does.\"\n\nOne afternoon, Pip was far from home. The sky was blue. Everything was peaceful. Then, without warning, the wind appeared. The air grew heavy. Pip's ears went up. Storm was coming. He started running. But the storm was faster. Rain began to fall—first slow drops, then a flood. Lightning quickly split the sky. Pip froze. His legs wouldn't move.\n\nThen he heard a small squeak(吱). He looked around and saw a baby squirrel(松鼠), shaking under a leaf, alone and scared. Pip's own fear was still there, but now there was something else too—a need to help. He hopped to the squirrel. \"Follow me! I know a place!\" Together, they ran. Pip led the squirrel to a hollow log(原木) he knew. They hid inside just as the rain poured down. For a long time, the squirrel pressed against him, shaking. But Pip didn't shake anymore. He was too busy being brave for someone else.\n\nWhen the storm passed and the sun came out, Pip led the squirrel back to its tree. His mother thanked Pip again and again. Pip hopped home.\n\nHis mother was waiting. \"I was so worried,\" she said.\n\"I'm okay,\" Pip said. And he was. More than okay. He had faced the storm. Not because he wasn't afraid, but because someone needed him to.",
@@ -2087,7 +2087,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（城市蜘蛛的“降噪网”）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nCity noise is everywhere in our life. It never stops. World Health Organization says that loud noise, like that from traffic or tools, can be a very harmful type of pollution. For example, it can make people feel more stressed, have trouble sleeping, and even cause heart problems. From cars to clocks, city noise is also making life difficult for some animals, especially for spiders(蜘蛛).\n\nSpiders make special webs that are not very sticky. They wait in their webs for hunting. Then, they quickly move to catch small insects. To do this, spiders need to feel the vibrations(震动) right away when insects touch their webs. But their webs often stick to trees, rocks and buildings. These objects are like highways for vibrations caused by environmental noise like traffic. If there's too much noise around, it can be hard for spiders to notice the tiny insects they want to catch.\n\nBut nature is full of surprises! Scientists found city spiders making changes in their webs. The spiders solved the noise problem by creating greater webs with stronger silk and more connection points. It is just like how people hang thick curtains(窗帘) to <u>block out</u> traffic noise. Spiders just improved their webs instead! These improvements of new webs act like natural noise-canceling headphones(降噪耳机) sending fewer vibrations to spiders. As a result, spiders can better feel the importance of vibrations from insects.\n\nA team led by scientist Brandi Pessman at the University of Nebraska-Lincoln found out about this clever change. Their study helps us learn more about how animals deal with environmental noise. It might inspire better soundproofing(隔音的) ideas for humans too!",
@@ -2755,7 +2755,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（春晚舞蹈《喜雨》）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nGood rain knows its time right; it falls when spring arrives. The beautiful dance, Joyful Rain, based on ancient poems, has landed on the stage of the 2026 CCTV Spring Festival Gala(晚会). The dance is not a chance success. Instead, it's the careful work of teachers and students at Zhejiang Conservatory of Music. The idea comes from two old Chinese poems—Du Fu's Spring Night Joyful Rain and Wei Zhuang's Pusa Man.\n\nThe most eye-catching part is the bamboo hats with bead curtains(珠帘). Each hat is 90 centimeters wide, 1.5 meters long, and weighs about 2.5 kilograms. At first, the heavy hats and easy-to-tangle curtains were the biggest challenges for the dancers. They had to practice for hours every day to control the hats well. They even practiced 10 hours a day to get every move right, until their bodies remembered the steps. The costumes(服装) are beautiful and light. The music uses the ruan and erhu to paint a lively spring scene.\n\nThis is the fourth time that the dance team has appeared on the CCTV Spring Festival Gala. Joyful Rain has shown the beauty of Chinese art to the world. The young dancers grow together, with older students helping younger ones practice and improve. ___★___.\n\nThrough this dance, the team wants to show not just the beauty of rain, but also the deep culture and feelings that rain brings to Chinese people. Rain is not just water from the sky, it is also a sign of new life and hope. Meanwhile, right after the gala, we met the solar term(节气) \"Rain Water\". Old sayings say rain on this day means a lucky year. The dance and the solar term both carry the same meaning—hope.\n\nThe dance director said, the show is a poetic answer to people's emotional needs. It teaches us that beauty doesn't need to be loud, and growth has its own rhythm(节奏). \"<u>Joyful rain brings spring, and good things will happen.</u>\" May this \"rain\" from the stage fill our whole year and may all things turn out well.",
@@ -3523,7 +3523,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（泉城济南的休闲公园）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，选项中有两项为多余选项。",
       "passage": "**阅读七选五**\n\nJinan, famous as the City of Springs, has grown more popular because of plenty of leisure(休闲) parks. From \"pocket parks\" between communities to parks in the outer areas, the government keeps trying its best to make our city greener.\n\n ____41____ . These leisure parks open up forests, hills, rivers and lakes so that visitors can walk through nature and get closer to wildlife. This year, our city will build more than 40 different kinds of parks. More universities choose to \"open their gates\" and share their greenery. A university has even opened its 800,000-square-meter green land to the public, which has turned into a new park for visitors to relax.\n\n ____42____ . For one thing, parks have become a place to spread intangible cultural heritage(非物质文化遗产) to the public. For example, Daming Lake has held several shows of Jinan's traditional Liuzi Opera for free. Shadow Puppetry(皮影戏) is on show every day in Five Dragon Pool. ____43____ . That's why so many parks in Jinan provide yards for playing ball games, and most of them often hold fitness activities.\n\nIn addition to meeting people's needs, park designers also add environmental protection ideas. ____44____ . Take Huashan Wetland Park as an example. The park has reached carbon-neutral(碳中和) since 2019. It also fully reuses rainwater and creates green energy.\n\n ____45____ . It meets people's needs for a better living experience and makes the natural environment nicer everywhere.",
@@ -4133,7 +4133,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Lisa 和好朋友闹别扭了）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nJudy: Hi, Lisa! You look upset, what's wrong?\nLisa: Well... I argued with my best friend, Ella.\nJudy: Sorry to hear that. ____46____ \nLisa: She had a birthday party at home but she didn't invite me.\nJudy: ____47____ \nLisa: Yes. Everyone got the invitation card but I didn't! I don't know why.\nJudy: That isn't nice.\nLisa: So, I was angry and said something hurtful to her. ____48____ \nJudy: I guess you should call her up. Maybe she just forgot to send the invitation card to you.\nLisa: But I don't want to talk about it on the phone.\nJudy: ____49____ You can show your emotion in the message.\nLisa: That sounds like a good idea. Thanks for your advice.\nJudy: No problem. I hope you can clear the air soon.\nLisa: Thank you. ____50____ ",
@@ -4557,7 +4557,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（转学生找到了归属）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
       "passage": "**完形填空**\n\nChanging schools felt like stepping into an unknown world. All my classmates had already got their own social circle, and I was just a quiet stranger standing ____51____ . As a shy boy, my hands, my legs always shook when I stood ____52____ the new class. I could only mumble(嘟囔) my name in a low voice, then rushed to my seat, with my face turning red from nervousness. Would classmates like me?\n\nAt lunch time, I filled my water bottle by ____53____ , walking slowly past groups of laughing and talking students. I felt ____54____ and lonely. The first English class made me ____55____ more worried. The lessons here were a bit faster than before, and my classmates' pronunciation and grammar were much better than ____56____ . I sat with my head down, feeling upset and thinking that I would ____57____ be accepted by the class.\n\nDuring PE class, quietly, I sat under a big tree, watching others play badminton. Suddenly, I ____58____ a very weak voice crying, \"Help!\" I turned around quickly and saw a girl fall down in the hallway. She ____59____ to pass out(晕倒). Without thinking twice, I ran to her side at once and shouted loudly for the teacher. My class teacher rushed and ____60____ her to the nurse's office carefully. ____61____ , the girl was fine ____62____ she rested for a while.\n\nWhen I returned to class, ____63____ warm and amazing happened. My classmates crowded around me, asking about the girl worriedly. Some said I was so brave, and one classmate even invited me to walk home together after school. My eyes lit up and I smiled widely. At that moment, I truly felt ____64____ of the class. I didn't need to pretend to be outgoing to fit in. Kindness and courage helped me find my ____65____ in this warm new school.",
@@ -5644,7 +5644,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（Kelly 学游泳）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nKelly Turner 66. ________ (throw) her backpack onto the sofa. \"Mom! You signed me up for swimming lessons without asking me?\"\n\"Yes. You've been afraid of the water for too long. It's time to face it.\"\n\"You know how 67. ________ (comfortable) I am in the pool! I can't even put my face under water!\"\n\"Sweetheart, I used to be afraid of trying new things too. But when I let go of my worries, I realized how silly my fears were.\"\nKelly thought 68. ________ a long time. \"Okay, Mom. I'll try.\"\nThe first day was terrible. Kelly stood near the pool, scared. Coach Harry noticed. He sat down next to 69. ________ (she). \"I was exactly like you at your age. My mom didn't push me—she just sat there every day 70. ________ I was ready. I'll sit with you too. Take all the time you need.\"\nDay by day, Coach Harry taught her how to swim. 71. ________ (slow), Kelly started to enjoy the water.\nFour 72. ________ (month) passed. One afternoon, Kelly's mom came. She couldn't 73. ________ (believe) her eyes. Kelly was swimming confidently and happily.\nLater, Kelly tried out for the school swim team. She made it.\n\"You were right, Mom,\" Kelly said. \"Pushing me 74. ________ (face) my fear was the best thing you could do. If I didn't listen to you, I would never make the team. From now on, whenever I'm scared of something, I 75. ________ (remember) your advice.\"\nMrs. Turner smiled and hugged her daughter tight.",

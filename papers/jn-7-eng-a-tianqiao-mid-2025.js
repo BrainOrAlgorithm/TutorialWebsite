@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025年11月济南市天桥区七年级上册期中英语试题，含听力（原卷未附听力答案）、阅读理解四篇、七选五、补全对话、完形填空、阅读填词、情景运用和书面表达（附官方例文）。",
+  "summary": "2025.11 济南市天桥区七年级上册期中英语真题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填词、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年第一学期期中阶段性检测七年级英语试题（2025.11 · 天桥区，原卷 PDF 全文核校，含笔试官方参考答案及范文；原卷未附听力答案）",
   "sections": [
     {
@@ -678,7 +678,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "Ⅱ. 阅读理解 · A篇（Dave White 的信息卡）",
+      "title": "Ⅱ. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng7a_tq_mid_2025_card",
@@ -1081,7 +1081,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "Ⅱ. 阅读理解 · B篇（Kate 的学校农场）",
+      "title": "Ⅱ. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "①I’m Kate. Welcome to our school farm. It’s big and cool.\n②Look, this is the vegetable garden. You can see carrots, tomatoes and potatoes. I like tomatoes very much because they are big and juicy (多汁的). In labour class (劳动课), we are little farmers. We can water and pick the vegetables. It’s fun. One tomato is two yuan. One potato is one yuan and one carrot is one yuan, too.\n③There are also many animals. We have twelve rabbits, fifty hens, five cows and fifteen horses. We can feed (喂) rabbits with carrots. We can also milk the cows and make a house for the hens. Then we can get fresh milk and eggs. And we can ride horses in PE class.\n④Our school farm is so cool and interesting! What’s your dream school farm like?",
@@ -1601,7 +1601,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "Ⅱ. 阅读理解 · C篇（Josh 的“幸运袜”）",
+      "title": "Ⅱ. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Josh has a maths test today. He gets up early in the morning. He looks for his blue socks, but he can’t find them.\n“Mum! Where are my blue socks?” asks Josh.\n“I washed them,” says Mum. “They are wet (湿的).”\n“I have a maths test today, and I must wear them,” says Josh. “Every time I wear them, I can get good grades in my test.”\n“Don’t be <u>silly</u>,” says Mum. “You work hard every day, and you will get good grades in your test.”\nAt school, Josh finds his friends take their lucky (幸运的) things. Larry takes his yellow card. Roger wears his white hat. Bob has his green pen. Josh is worried (担心的) about his test.\nNow, it’s time for the test. Josh answers all the questions. Before Josh goes home, his teacher tells him that he gets an A in his test.\nJosh is so happy. He tells his mum about that. Mum says, “The socks do not make you do well. Only you can make yourself do well.” Josh thinks his mum is right.",
@@ -2147,7 +2147,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "Ⅱ. 阅读理解 · D篇（怎样交到好朋友）",
+      "title": "Ⅱ. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Do you want to make new friends? How can you make good ones? The following ways may help you.\n**Meet new people**\nYou can do new activities in your school. This gives you time to meet new people. If you have the same hobby, you may become friends later on. So try to talk with them and play with them in your free time.\n**Spend time with people**\nTo make friends, try to spend time with others. <u>This</u> gives you time to get to know each other. Plan time for something fun or interesting, such as going to the movies (电影), going for a walk or having a meal together.\n**Learn to listen**\nWhen other people are speaking, listen to them carefully (认真地). Don’t stop them or make fun of (取笑) them. Then they may have a good impression (印象) of you. This may give you a start of becoming friends.",
@@ -2645,7 +2645,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "Ⅲ. 阅读理解七选五（让家“焕然一新”的小妙招）",
+      "title": "Ⅲ. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Although（虽然）you can’t change your home often, you can make your home look new. Here are some easy ways to help you have a “new” home.\nKeep your home clean. It is an easy way to make your home look new. Do you want a comfortable（舒服的）home? ____21____ Nobody wants to live in a dirty home.\n____22____ You can keep a dog or a cat. Having a dog or a cat can make you happy and healthy. When you arrive home, your dog or cat will give you a warm welcome. ____23____ It often runs to you and goes around you happily.\nPut some plants and flowers in your home. They can make your home beautiful. ____24____ They can also make you feel happy.\nHang some photos or pictures on walls. ____25____ You can also hang pictures of animals and plants. These pictures can make your home warm and beautiful. Then you may think you have a “new” room.",
@@ -3179,7 +3179,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "Ⅳ. 补全对话（Cindy 和 Nick 看全家福）",
+      "title": "Ⅳ. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Cindy: Hi, Nick! How are you?\nNick: Hi, Cindy! I’m OK. What about you?\nCindy: I’m fine. Wow, ____26____\nNick: It’s a photo of my family.\nCindy: ____27____\nNick: She is my little sister.\nCindy: She looks so cute. Look at that boy in red. Is he your brother?\nNick: ____28____ He’s my cousin.\nCindy: Oh, I see. ____29____\nNick: He is Marcus.\nCindy: ____30____\nNick: OK, M-A-R-C-U-S.\nCindy: Well, thanks. Have a good day!\nNick: You, too.",
@@ -3563,7 +3563,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "Ⅴ. 完形填空（我的新邻居 Bill）",
+      "title": "Ⅴ. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "I’m Wei Hua. I live in Beijing. The Smiths ____31____ my new neighbours (邻居). Let me ____32____ you something about them.\nThey just live next to my house. They are ____33____ Canada. There are ____34____ members in their family. They’re Mr Smith, Mrs Smith and ____35____ son Bill. Bill is my new ____36____ this year. We are both in Class 1. We have four classes in the morning and two in the ____37____. We finish school at 4:00 p.m. Bill ____38____ likes sports. He goes to the basketball club every weekend. Bill is good at English, so he always helps me with my ____39____. But he doesn’t like math. He thinks it is ____40____ from English. He can ____41____ Chinese chess very well. He also loves Chinese food like Sichuan food, Xi’an food and Guangdong food. He says they are ____42____ delicious. The school dining hall is Bill’s favourite place ____43____ there are different kinds of delicious food. He loves the ____44____ very much in China. And we have lots of fun together. I am ____45____ to be with Bill every day.",
@@ -4500,7 +4500,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "Ⅵ. 阅读填词（Jason 的学校）",
+      "title": "Ⅵ. 阅读填词",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内所给单词的正确形式。",
       "passage": "My name is Jason Lee. I have a good friend and 46.________ (he) name is Fu Xing. We are in 47.________ same school. Welcome to our school. It is really beautiful and 48.________ (interest). You can find a garden with many 49.________ (kind) of flowers in it. Behind the garden is a library. The library is not big. 50.________ it’s very nice. There 51.________ (be) about 6,000 books in it. About 5,000 of them are in Chinese and about 1,000 are in English. Miss Wang 52.________ (work) in the library. There is a computer room in the library. The students can use their ID cards to go into the computer room in the library. We have classes 53.________ the computer room too. The library is my favorite place. My classroom is on the 54.________ (one) floor in the classroom building. Would you like 55.________ (come) to my school?",

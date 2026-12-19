@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "完整收录 2025~2026 学年第二学期济南市槐荫区八年级英语期末质量检测全卷 81 题：听力 1–20 题（附官方答案与听前预测技巧）；阅读 A 篇野火安全指南（含原卷海报）、B 篇燕子与快乐王子、C 篇 Evans 用太阳能灯照亮非洲村庄、D 篇深圳前海中国首个机器人志愿服务站；七选五“亚马逊雨林”；补全对话谈《老人与海》；完形填空鸭妈妈智斗狐狸；阅读填空“推秋千的温暖回报”；情境运用 5 幅原卷插图；书面表达《A Meaningful Summer Holiday》。每题配逐步推理的精析、考点与避坑提示，每个大题配讲义，阅读类篇章附逐句对照翻译。",
+  "summary": "2026.06 济南市槐荫区八年级下册期末英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025~2026 学年度第二学期期末质量检测 八年级英语（2026.06 · 槐荫区，含官方答案 · 7/7原卷1:1超清配图）",
   "sections": [
     {
@@ -674,7 +674,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇（野火安全指南）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_hy_fin_2026_fire",
@@ -1271,7 +1271,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇（燕子与快乐王子）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nOn a cold night, a little swallow (燕子) flies over the city. He feels very tired and wants to have a good sleep in the city. When he sees the statue (雕塑) of the happy prince, he flies down and gets ready to sleep at the feet of the happy prince.\n\nJust when he is putting his head down, he feels some water on him. He thinks it is strange to rain right now. Then he looks up. There are lots of stars in the sky. Suddenly, he sees some tears running down the prince's face. He is very surprised.\n\n\"Why are you crying?\" asks the swallow.\n\n\"On a small street, there's an old house. From one of the windows, I see a woman sitting at a table. She's making new clothes for a rich woman. On the bed, her little boy is ill. He's asking for oranges. But his mother only has water to give him. The boy has no food to eat, so he is crying loudly. How poor they are! Little Swallow, could you please take the red jewel (珠宝) from my sword (剑) to <u>them</u>?\" answers the prince.\n\nThe swallow then takes the jewel from the prince's sword and flies away. He flies into the woman's room and puts it near the boy's bed.\n\nAfter he flies back; he tells the prince what he does. \"That's strange,\" he says, \"It's so cold but I feel very warm now.\"\n\n\"That's because you help people,\" says the prince.\n\nThe little swallow keeps thinking about the prince's words, and then he falls asleep.",
@@ -1836,7 +1836,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇（Evans 的太阳能灯）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nEvans Wadongo was from a village of Africa. He had to do homework by the light of a kerosene lamp (煤油灯). Evans' eyes hurt badly and therefore his studying became difficult. It was common in his village. Many children left school for this reason so they stayed poor for the rest of their lives.\n\nAlthough studying was difficult, Evans was an excellent student and went to a university. He continued to worry about the kerosene lamp. By this time, he realized it was not just bad for schoolchildren but also for the whole family. First, it can cause illnesses such as coughs. Also, the light can hurt people's eyes. Besides, it can lead to fires. Lastly, kerosene is expensive, so families have less money for food. It was difficult to come up with a different kind of lamp that was cheap and good for the environment. Yet Evans did not give up.\n\nOne day, he had an idea. He could use a small solar (太阳能的) light. Sunlight is free and solar power is good for the environment. Evans built his first solar lamp, and it worked. He began to build more lamps and sent them to local families. An organization heard about this and provided money for him to build more solar lamps.\n\nEach lamp only cost $20. However, this was a lot of money to many villagers, who only made $34 a week, so Evans made sure he kept the cost down. First, Evans used environmentally friendly materials (材料). Next, volunteers built the lamps. Finally, people from many countries donated money to his team, so the lamps were usually free.\n\nThousands of people had safe lights. Julia, a mother of three, said, \"Thanks to Evans, my children have light to read, and I have my own light to cook.\" The solar lamps made a big difference.",
@@ -2541,7 +2541,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇（中国首个机器人志愿服务站）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nVisitors to Qianhai Stone Park in Shenzhen are greeted by a special group of volunteers—robots in red T-shirt. These robots are part of China's first robot volunteer service station. The station opened in the park on March 20 and is run with support from the local government (政府) and companies (公司).\n\nThe robot volunteers offer several types of services, including daily advice, basic services, safety reminders, knowledge sharing, emergency support, and face-to-face communication. Besides these volunteer services, they can also perform for fun.\n\nInside the station, robots take on different roles. Xiao Dai can take the medical items from a medical box for visitors and offer first-aid supplies. Ai Bao hands out drinking water and snacks, while Xiao Gai serves as a guide, answering questions about the park, telling visitors where to take good photos, and recommending fun places. Out in the park, protection robots like Xiao Chen and Xiao Liang act as safety officers, spreading safety tips and recent messages.\n\nThe most eye-catching robot is Oli, whose lively dance moves attract a great number of visitors and many of them come to take photos with it. Oli can communicate in both Chinese and English, and more languages will be added in the future. Ivana, a visitor from France, was deeply impressed. \"The park is full of surprises,\" she said. \"It really shows the beauty of technology.\"\n\nHuman volunteers also work alongside the robots, creating a friendly and high-tech experience. According to the officers of Qianhai, the station provides real-world testing grounds for robot development. By opening such a public service station, Qianhai hopes to speed up the use of smart technology in daily life and support the growth of local robotics companies.",
@@ -3185,7 +3185,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（亚马逊雨林）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五 · The Amazon Rain Forest**\n\nRain forests are forests that get a lot of rain—sometimes more than 2.5 centimeters per day! They are mainly found in tropical (热带) areas near the equator (赤道), where the weather is hot and wet all year round. ____41____ Among them, the Amazon rain forest (亚马逊雨林) in South America is the largest one in the world.\n\nThe Amazon covers a huge area. More than half of it lies in Brazil (巴西). ____42____ Because of its size, the Amazon has a great influence on the world's climate, helping to keep the air clean and fresh.\n\n ____43____ It is home to more kinds of plants and animals than anywhere else on Earth. The rainforest grows in different tree layers (层), and each layer offers comfortable homes for special living things. Colorful birds and monkeys stay high in the treetops, while all kinds of insects live among lower plants. Such different living environments help the Amazon hold thousands of kinds of wildlife.\n\nPeople also live in the Amazon. There are over 400 different local groups. ____44____ They used to stay deep in the forest, finding food, building homes, and making medicine from plants. Nowadays, some of them leave the forest sometimes to sell food in nearby towns. However, they still keep many of their own traditions and ways of life.\n\nToday, the Amazon is facing a serious problem: tree cutting. Too many trees are being cut down by humans. The loss of forests also affects the world's weather and causes more animals to lose their homes. We can't let the rain forest disappear. ____45____ ",
@@ -3779,7 +3779,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（读《老人与海》）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nA: Hi, Alice. You look excited. What's up?\nB: I've just finished reading The Old Man and the Sea. It's amazing!\nA: ____46____ I haven't read it yet. What's it about?\nB: It's about an old fisherman. He hasn't caught a fish for months, but he never gives up.\nA: Wow, that sounds like a story about keeping trying. ____47____ \nB: The fisherman catches a huge fish, but sharks eat it on the way back.\nA: That's sad! ____48____ \nB: Well, the book taught me that man is not made for defeat. You should never give up.\nA: That's such a powerful lesson. ____49____ \nB: The writer is Ernest Hemingway. He won the Pulitzer Prize for this book.\nA: I've heard of him. ____50____ I can't wait to read it.\nB: Sure! I can lend it to you tomorrow.",
@@ -4220,7 +4220,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（鸭妈妈智斗狐狸）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nOne day, a mother duck and her ducklings (小鸭子) were on their way to a lake. All of a sudden, the mother duck saw a fox. She became ____51____ and shouted, \"Children, hurry to the ____52____ . There's a fox!\"\n\nThe ducklings headed toward the lake. The mother duck began to walk back and forth, dragging (拖拽) her ____53____ along the ground. When the fox saw her, he was quite ____54____ . He said to ____55____ , \"It looks like she's hurt and can't fly! I can ____56____ catch her!\" He ran toward the mother duck without thinking twice.\n\nThe mother duck led the fox away from the lake. The fox ____57____ her. The mother duck looked at her ducklings and saw that they had reached the lake. She felt ____58____ . She stopped and took a deep ____59____ .\n\nThe fox thought she was tired and he came ____60____ . However, ____61____ the fox came nearby, the mother duck quickly spread her wings and ____62____ into the air. She ____63____ in the middle of the lake and her ducklings swam to her.\n\nThe fox was too angry to say a word. The mother duck had tricked (戏弄) him and protected her children in ____64____ . Now he could not reach them because they were in the middle of the lake. The mother duck swam ____65____ her little ducklings happily. Thanks to her smart plan, all the babies got away from danger safely.",
@@ -5135,7 +5135,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（推秋千的温暖回报）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nOne day, I took my two kids to the playground. My daughter ran to the swing and asked for a push. While helping her, I noticed another girl trying (66)______ (make) her own swing go high by herself. She tried hard but she still couldn't make it. So the little girl looked (67)______ (happy).\n\nI walked to the little girl and asked if I could give her a big push. She smiled and (68)______ (say) yes. For the next two hours, I pushed the swings and played with both girls. When we went home, I was tired, but my heart was flying much (69)______ (high) than the swings. That happy feeling (70)______ (be) in my heart since that day.\n\nTwo years later, after work, I went to pick up my kids. While I was waiting outside the school gate, a little girl came over and smiled (71)______ (sweet) at me. She gave me (72)______ big hug before catching her bus. As I watched her run away, I realized she was the girl I had pushed in the park. For years, I have kept her sweet smile and warm hug in my mind.\n\nIn life, the love we give others will find (73)______ (it) way back to us. It may travel (74)______ heart to heart or blossom (开花) where it was planted. The love we share, the (75)______ (kind) we give, and the happiness we create will always return with a pleasant surprise.",

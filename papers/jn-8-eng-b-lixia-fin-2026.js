@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历下区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 6 月济南市历下区八年级下学期期末英语学情调研全卷 81 题：听力 1–20 题（未附录音与答案，提供听前预测技巧）；阅读 A 篇 Wiley 图书馆借阅指南（图表）、B 篇 Frank 学会“多放糖、少放辣椒”地说真话、C 篇随手善举研究、D 篇探寻“泰坦尼克号”残骸；七选五外国人流行的“Becoming Chinese”风尚；补全对话李华与英国笔友交流；完形填空 Andrew 送给妻子的特别生日礼物；阅读填空《不再追逐蝴蝶的男孩》读后感；情境运用 5 幅原卷插图；作文 Growing Through Teamwork。阅读至作文各题配官方答案、分步精析与讲义，阅读类大题与范文配逐句对照翻译。",
+  "summary": "2026.06 济南市历下区八年级下册期末英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026.06 历下区八年级英语学情调研（共8页完整试题 · 6/6原卷1:1超清配图）",
   "sections": [
     {
@@ -685,7 +685,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇（Wiley 图书馆借阅指南）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分。借阅指南的表格见原卷插图，逐句对照翻译中已按表格逐行译出。",
       "visualId": "eng8b_lx_fin_2026_guide",
@@ -1185,7 +1185,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇（Frank 学会“多放糖、少放辣椒”地说真话）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nFrank never lied to his schoolmates. \"Your freckles (雀斑) remind me of strange rocks,\" he told Dotty. Dotty covered her face sadly. \"Your singing is like screaming,\" Frank told Carol. Carol ran away angrily. Everyone was upset, and Frank wasn't happy either. So, he walked to Grandpa's house.\n\nFrank told Grandpa what happened. Just then, Mrs. Peacock walked by, wearing her hat. She asked Grandpa if he liked it. \"Well,\" Grandpa said, \"there are an awful lot of flowers up there. But my favorite is the purple one.\" Mrs. Peacock smiled and thanked him. Frank said Grandpa lied. \"No, Frank, I told the truth. I do like the purple flower best. I talked about the good things instead of the not-so-good things,\" said Grandpa.\n\nLater, Mr. Pickles came with some relish (酱料) and asked Grandpa to try some. It was so spicy that even Grandpa's eyes watered. Mr. Pickles wanted to sell the relish, so he asked Grandpa to be honest.\n\n\"More... sugar... less... pepper!\" Grandpa coughed as he said. Frank was surprised that Mr. Pickles wasn't angry! Grandpa explained, \"He asked me for the truth... and I gave it to him.\"\n\n\"So I shouldn't give the truth unless someone asks for it?\" Frank was confused.\n\n\"You should always give people the truth,\" said Grandpa. \"You just have to find the right way.\"\n\nThe next afternoon when Frank saw Carol practicing singing, he said, \"You sure can reach those high notes.\" Carol smiled at Frank. In Frank's mind, honesty was still the best policy, but he also knew it was best served with \"more sugar and less pepper\"!",
@@ -1863,7 +1863,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇（随手善举的力量）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nResearch has shown that adults undervalue the influence of random (随机的) acts of kindness. They consider that their actions won't make too much of a difference. But small acts of kindness have a bigger effect than they think.\n\nIn 2023, researchers Margaret Echelbarger and Nick Epley print a study in the Journal of Experimental Psychology. It described a study they had run to find out if the same is true for kids. The study was held at a science museum in Chicago. Researchers talked to 101 children who visited the museum. With their parents' agreement, the kids were offered two free, museum-designed pencils. They could take both pencils home or perform an act of kindness: allowing the researchers to give one of the pencils to a stranger. The kid could point out the person who should get the pencil.\n\nBefore giving the pencil away, the researchers asked the children how happy they thought the receiver would feel. Would the person be very happy? Or would it seem like no big deal? Many kids found it hard to guess. Some said, \"I'd like to give my pencil, but I'm not sure how they will feel.\" The receivers were happy to get the pencils. In fact, they were much happier than the givers had predicted. \"Like, 'You could have chosen anyone, but you chose me. I feel I'm luckier than anyone else.'\" Echelbarger says. Also, the givers reported that they had a sense of satisfaction after doing a good deed.\n\nThe study shows that doing good feels good—for both the giver and the receiver. Echelbarger hopes it will encourage children to pass around kindness, even in small ways like saying hello or holding a door. We all like getting such kindness, so we should give it too.",
@@ -2492,7 +2492,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇（探寻“泰坦尼克号”残骸）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nHave you heard of the famous ship Titanic? On April 14, 1912, the ship hit an iceberg on its way from Ireland to New York City and sank. The disaster caused the deaths of more than 1,500 people. For decades (a decade = ten years), the ship sat on the floor of the Atlantic Ocean. At that time, underwater technology was very limited (受限的), making it impossible for humans to search the dark deep ocean. Even so, lots of ocean experts never gave up the wish to find the wreck (残骸) and learn the hidden facts of the terrible accident.\n\nIn 1982, two scientists began their difficult search across a 100-square-mile sea area. They first used SAR, a sonar tool to find objects on the seafloor, but found nothing after covering 75% of the area. Later they changed to Argo, a machine with sonar and cameras pulled behind their ship. Following pieces of broken ship from videos, they found the Titanic in 1985, the first discovery after its sinking.\n\nOne year later, another research group carried out close underwater visits with new technology. They took Alvin, a small submersible, and Jason Jr., a tiny robot fixed to Alvin. The robot could explore narrow, risky spaces that Alvin could not get into safely. Their first two dives failed: Alvin had battery trouble on the first trip, and Jason Jr. nearly got lost on the second. Luckily, the third dive succeeded. Altogether, they finished 12 dives to take plenty of photos and videos.\n\nScientists are trying to visit the Titanic wreck as often as possible before metal-eating bacteria (细菌) causes the wreck to collapse (倒塌). At the same time, these dives led to important developments in science and technology. They proved the abilities of new camera and sonar systems, underwater robots, and submersibles. In addition, scientists also made discoveries about the deep ocean ecosystem.\n\nNowadays, scientists continue to explore the wreck of the Titanic. With each dive, they <u>contribute to</u> the development of research and keep the history of the ship.",
@@ -3235,7 +3235,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（Becoming Chinese：外国人的“中式生活”风尚）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五 · Becoming Chinese**\n\nA new trend (风尚) called \"Becoming Chinese\" is popular among foreigners on social media like TikTok in 2026. From New York to London, many foreigners post videos of their \"Chinese-style daily life\". Some even joke that people are living in a \"highly Chinese time\".\n\nDifferent from earlier cultural trends, this one is not about Chinese symbols like pandas or the Great Wall. ____41____ More foreigners try Chinese ways of keeping healthy, such as washing feet before sleep and practicing Baduanjin. They think these easy habits help them stay healthy and relaxed in busy lives. Some also love drinking herbal tea and eating goji berries (枸杞) to keep away some illnesses.\n\nThese simple changes show foreigners understand Chinese culture better. In the past, they only watched Chinese culture online or visited famous places. ____42____ They never want to change their own nationality. They just love and follow simple Chinese living ways. For example, lots of young foreigners carry thermoses (保温杯) and drink warm water every day. ____43____ And these changes are also simple, low-cost and easy to keep.\n\nThree reasons explain why this trend becomes hot. The biggest cause is people's growing need for health and relaxation. First, people around the world are tired of fast life and hope to keep healthy mentally and physically. ____44____ They change foreigners' outdated (陈旧的) ideas about China. Third, easier visa-free trips let more foreigners visit China. They share their real experiences online, which makes more people interested in Chinese daily life.\n\nThe changes show that these daily habits are, in themselves, a form of quiet cultural influence. ____45____ And big cultural shows usually cost much money and effort. This trend will help people from different countries understand each other deeper.",
@@ -3921,7 +3921,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（李华与英国笔友交流）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nGrace: Hey, Li Hua! How is it going?\nLi Hua: Pretty good. I've just found a pen pal from the UK online!\nGrace: Sounds Great! Your English must be good.\nLi Hua: In fact, not really. ____46____ I'm afraid to make grammar mistakes.\nGrace: Take it easy. Nobody expects you to speak English perfectly.\nLi Hua: That's true. And I want to communicate better with him. ____47____ \nGrace: Yes. British people are quite private. You should avoid topics like age or weight.\nLi Hua: Got it. I don't want to get bored ____48____ \nGrace: Sports and hobbies are both popular topics.\nLi Hua: Great! Anything else?\nGrace: Most of all, never share information such as your ID number, address etc. ____49____ \nLi Hua: Right! Thanks a lot.\nGrace: ____50____ ",
@@ -4403,7 +4403,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（Andrew 送给妻子的特别生日礼物）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nAndrew wanted to prepare a special gift for his wife Jennifer's birthday. He knew common gifts like jewelry (珠宝) or flowers would not make her happy. Jennifer loved animals, especially dogs. Every weekend, they worked as ____51____ at an animal shelter. Unluckily, their own dog Sierra died a few weeks ago, and Jennifer was in deep ____52____ .\n\nOne day, ____53____ they were working at the shelter, Andrew saw many homeless dogs sitting ____54____ in their cages. Some of them had sad eyes. A few were thin and dirty. They wagged their tails weakly when people walked by. Andrew felt a ____55____ in his heart. Suddenly, he got a great idea. There were 40 dogs waiting to find new homes there. Each dog needed $110 for its ____56____ , including food and medical service. Paying for all 40 dogs would cost him $4,400, but Andrew thought helping these cute animals was more ____57____ than anything expensive. He believed this would ____58____ his wife up.\n\nJennifer's birthday was on November 13th. Andrew paid all the costs and gave Jennifer an early birthday gift. First, he gave her a lovely cup ____59____ a warm message about Sierra on it. Then he ____60____ her a beautiful card, which said that he was helping all 40 dogs find ____61____ new families.\n\nWhen Jennifer finished reading the card, she cried with joy! ____62____ Andrew's kindness, 40 dogs got the chance to find their new homes. Jennifer said it was the most ____63____ gift she had ever received in her life. Andrew knew what really ____64____ to his wife. He showed his deep love not by buying expensive gifts, ____65____ by doing what Jennifer loved and helping animals in need.",
@@ -5405,7 +5405,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（《不再追逐蝴蝶的男孩》读后感）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nLast week, I read a story \"The Boy Who Stopped Chasing Butterflies\". After reading it, I was touched by the simple but powerful fact hidden in the gardener's words. As a student facing daily pressure, I often find (66)______ (me) \"chasing butterflies\" without knowing it.\n\nLike the boy, I used to believe that (67)______ I wanted something, I had to run after it with all my strength. I tried hard (68)______ (leave) good impressions on others, sometimes with gifts or nice words. But since I read this story, I (69)______ (realize) that the more I tried, the further my goals seemed to go away.\n\nThe gardener's advice influenced me (70)______ (deep). Instead of running after others, we should (71)______ (focus) on improving ourselves—just like planting flowers and watering them every day. When we grow our kindness, honesty, the right people will come to us. It is the same with friendships and (72)______ (dream). If we want to succeed, don't always compare ourselves (73)______ others. Instead, we should \"grow our gardens\" by studying continuously, and being patient with our progress.\n\nThis story reminds me that real attraction comes from inner beauty. From now on, I want to be like (74)______ flower — quietly blooming and strongly rooted. And butterflies (75)______ (arrive) in their own time soon.",

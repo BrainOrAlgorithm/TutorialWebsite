@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "完整收录济南市槐荫区 2026 年 4 月九年级英语一模（学业水平阶段性调研测试）全卷 81 题：听力 1–20 题；阅读 A 篇环保学生水杯、B 篇 Karina 的意外分组、C 篇非遗列车、D 篇海洋动物迁徙地图 MiCO；七选五“运动与身心健康”；补全对话李雷的研学之旅；完形填空美术馆里的盲人丈夫；阅读填空每周一次的家庭晚餐；情境运用 5 幅原卷插图；作文《I Love Myself》。官方答案逐题核对，每题配逐步推理精析，阅读类大题配逐句对照翻译与名师讲义。",
+  "summary": "2026年4月济南市槐荫区九年级一模英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -673,7 +673,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（环保学生水杯产品介绍）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage A · Eco-Friendly Student Water Bottle**\n\nAre you looking for a safe and useful water bottle for school? Our Eco-Friendly Student Water Bottle is perfect for kids! It is designed for middle school students, with a simple look and practical uses. They can use it for drinking water, fruit, juice or milk. It's light enough to carry in the schoolbag, and easy to clean. The following aspects(方面) can help you better understand our product.\n\nProduct Information:\n• Size: 500 ml (enough for morning classes; won't take too much space)\n• Color: Sky blue, cherry pink, pure white\n• Material: Food-grade plastic (passed safety tests; no harmful chemicals)\n• Special Feature: Leak-proof cap; easy to open with one hand\n• Washing way: Wash with warm water and soft brush; do not use hot water (>60°C)\n• Price: ¥39 each; ¥69 for two (free shipping if you buy two or more)\n\nImportant Tips:\n1. Keep the bottle away from fire.\n2. Do not put hot drinks (like coffee or tea) in the bottle.\n3. To avoid doing harm to your body, replace (替换) the bottle every 6 months.\nCome and buy your favorite bottles for your children!",
@@ -1249,7 +1249,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（Karina 的意外分组）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nIn my ninth-grade world history class, Mrs. Bartlett announced a group project: creating a newspaper about the culture we were studying. We each wrote down three friends we wanted to team up with, and I was certain that I'd get my dream group.\n\nThe next day, as Mrs. Bartlett called out group names, my heart turned cold. My best friend Missy was in Group Three, but my name wasn't there. Instead, I was placed in the last group with Mauro, Juliette and Rachel—the boy who hardly ever spoke English, the girl who always wore a hat in class, and the girl everyone thought was strange. The result was so unexpected. How could I face this group?\n\nI went up to Mrs. Bartlett, hoping she could change her mind. However, she said, \"I know who you want to be with, Karina, but only you can help your group finish this project. Maybe you could see your teammates in a new way.\" I was shocked and amazed. She had seen something in me, so I nodded my head and made a decision to have a try.\n\nAs the week went on, I grew sincerely interested in learning something about them. Finally, I began to enjoy staying with my group. In fact, Mauro was making an effort to learn English; Juliette wore a hat for health reasons; Rachel dreamed of being a fashion designer. They weren't strangers at all—just people no one had cared to understand.\n\nI did learn something that week. I was given a chance to see other people in a new light.",
@@ -1821,7 +1821,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（火车上的非遗文化）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\nHave you ever wondered what else you can do on the train besides sleeping or browsing(浏览) on your phone? Actually, in China, trains have become new places that bring people and the nation's intangible cultural heritage(ICH, 非物质文化遗产) together.\n\nTrains go across China and they are becoming great places for introducing local traditional culture. A good example is the K7041 train from Harbin to Mohe in Northeast China's Heilongjiang Province. On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument. Tourists on the train, especially those from southern China, sang and danced excitedly with the two performers. Gulayier said the train made it easier to hold tourists' attention on his shows. He thought the train was a good <u>platform</u> for promoting(促进) ICH.\n\nTraditional heritage comes to life on trains. More ICH such as Qinhuai lanterns from Nanjing, Yulin puppet shows(木偶戏), and tea-picking operas in Guangxi have also been shown on high-speed trains across China. It offers passengers a close-up way to experience traditional culture.\n\nProfessor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains. He has pointed out another advantage of this. Beyond cultural promotion, it offers help for tourism. When passengers enjoy local traditions on board, they often develop a deeper interest in exploring the places they pass through.\n\nHowever, the ICH train journeys still have challenges, including the small space on trains and passengers getting on and off at each station. So some ways are coming up: cultural corners show traditional arts, and QR codes(二维码) connect to more online information. These help passengers to explore ICH at their own time and continue learning after their journey ends.\n\nThe success of ICH trains offers valuable lessons for cultural protection all over the world, proving that new ideas and tradition can work together to keep cultural heritage alive.",
@@ -2505,7 +2505,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（海洋动物迁徙地图 MiCO）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage D**\n\nMany sea animals depend on specific routes (路线) to migrate (迁徙). The routes offer these sea travelers the right conditions to guide them through the oceans. Humans try to discover the routes and have drawn their own lines, but they are not clear because of unexpected changes in nature.\n\nTo find out the routes that sea animals often take, some scientists in Australia and the US have now created a special map that shows the ways connecting ocean habitats(栖息地).\n\nThe new map, named the Migratory Connectivity in the Ocean (MiCO), collects data(数据) and makes it easier for scientists to see where sea animals may follow these ways. The database(数据库) includes information on 109 animals, based on around 30 years of data, and shows where they are going to and from.\n\n\"MiCO connects almost 2,000 important habitats and shows the importance of cross-country(跨国的) teamwork,\" says the research team. They find that all of the animals recorded in MiCO face less protection at some point because of different national rules. That means no country is able to fully protect migratory animals if there is no help from others. \"For example, green turtles lay their eggs in Costa Rica and then travel north to Nicaragua,\" the team says. \"They are well protected in Costa Rica, but in Nicaragua, people are allowed to catch them, and many die there every year.\"\n\nMiCO works to provide useful knowledge on migratory connectivity(连通性) to help protect sea animals. In 2023, a UN report found climate(气候) changes are harming migratory animals. MiCO catches the information from different times and the team hopes it may be used to tell those changes in connectivity. MiCO is also expected to collect information on more migratory sea animals because there is less than one-third of data collected now.\n\n\"So far, the migratory information shown within the MiCO system only touches the surface of the true connectivity of the world's oceans,\" the team says.",
@@ -3137,7 +3137,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（运动与身心健康）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nEveryone has their own way to get back their energy, even if they don't really notice it. For me, a walk around the block or a few push-ups can always make me feel better quickly. A walk in the forest is even better if I have time. ____41____ When I feel stressed or tired, moving my body lets me forget pressure and calm down fast.\n\nStudies have shown that mental health and physical health are closely connected—what is good for the body is often good for the mind. Knowing that may change your day and even your life. ____42____ They do not realize that weak bodies often lead to tired minds and low moods(情绪).\n\nPhysical activities have many mental health benefits(好处). They include improved brain health, better thinking ability, a lower chance of feeling nervous, better sleep, and so on. ____43____ It can lift our feelings and make us more active in daily life. A study of over 12 million adults found that those who exercised experienced 43 percent fewer days of poor mental health than those who didn't.\n\n ____44____ When the weather changes—days become shorter and the air turns colder—it is easy to stop exercising. Holidays can also break our daily habits, as people may be busy or tired. At these times, healthy lifestyles are easily broken.\n\nSo how should we exercise? The answer is to take part in real sports, rather than only light activities. Sports with proper strength(力量) can bring all the benefits mentioned above. They also help us feel more confident and improve our self-respect. ____45____ \n\nNo matter whether it is during the holidays or at any time of the year, as long as we choose to move, every step we take can bring good changes to our body and mind. So, choose the way that fits you best! Move your way!",
@@ -3832,7 +3832,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（李雷的研学之旅）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nAlice: Hi, Li Lei. Long time no see. How's it going?\nLi Lei: Everything is great!\nAlice: I heard you had a study tour. ____46____ \nLi Lei: It was wonderful.\nAlice: Where did you go?\nLi Lei: ____47____ There was an ancient mirror from about 1,000 years ago still shining. It was a symbol of culture at that time, and showed how clever ancient people were.\nAlice: ____48____ Anything else?\nLi Lei: Yes. There were also many beautiful clay pots. They were tools for daily use.\nAlice: Oh, I see. ____49____ \nLi Lei: Yes, I went with my teachers and classmates, and we shared what we had learned in groups.\nAlice: Sounds interesting! I hope to go there when I'm free. ____50____ \nLi Lei: You are welcome.",
@@ -4241,7 +4241,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（美术馆里的盲人丈夫）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nOne afternoon, I visited an art museum while waiting for my husband to finish a business meeting.\n\nA young ____51____ ahead of me talked non-stop between themselves. The wife was doing all the talk, ____52____ the husband kept silent all the time. Feeling ____53____ by their noise, I moved on.\n\nI met with them several times while ____54____ the paintings. Each time I heard her talking to her husband, I moved away ____55____ .\n\nI met them again at the gift shop near the door. Before they left, the man pulled out something white ____56____ his pocket. He soon made it into a long stick and then tapped (轻敲) his way with his wife.\n\n\"He's a brave man,\" the clerk at the shop said. \"Most of us would ____57____ if we were blind at such a young age. But he made a promise that his life wouldn't ____58____ . So, as before, he and his wife come in ____59____ there's a new art show.\"\n\n\"But what does he get from the art?\" I asked. \"He can't see.\"\n\n\"Can't see? You're ____60____ . He sees a lot. More than you or I do,\" the clerk said. \"His wife ____61____ the paintings so he can see them in his head.\"\n\nAs I watched this couple walk away hand in hand, I saw the ____62____ of a young wife describing paintings to a person without sight and the courage of a husband who would not allow blindness to change his life. They taught me what true love really ____63____ . It is about patience, understanding and ____64____ each other no matter what happens.\n\nI was looking forward to a ____65____ view of the art works that day—yet what I gained was far deeper. From that day on, I began to appreciate the little beautiful moments in my life.",
@@ -5283,7 +5283,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（每周一次的家庭聚餐）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nAs long as I can recall, family dinners have always been a part of my life. Since I was a little boy, my mom has always told us that we must have family dinners at least once a week. So every Sunday, a big meal 66. ________ (cook) all morning and then brought to my grandma's house. Then we wait for all family members to come till we eat at the table, my grandma's old wooden table.\n\nI used to think this tradition was boring and unnecessary. However, everything changed 67. ________ that rainy Sunday. I failed 68. ________ important exam at school, which made me so upset. At dinner, everyone listened to me quietly and patiently, then they tried to give me warm advice. My uncles shared their own embarrassing 69. ________ (story), while my cousins patted my shoulder gently, encouraging me to keep trying. That night, sitting under the warm lamplight, I 70. ________ (feel) the deep, silent love from my family.\n\nI finally understand the true meaning of this tradition. Dinner is not about delicious food or fun activities, but a chance to connect with each other 71. ________ (deep). This tradition 72. ________ (bring) us closer. Actually, it is the 73. ________ (valuable) gift in my life.\n\nNow I find it wonderful 74. ________ (gather) as a family and talk about 75. ________ (we) days after a busy week. I'm always expecting Sunday to come.",

@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 5 月济南市历城区八年级下册期中英语试题，全卷 86 题：听力 1–20 题（未附录音及答案）；阅读理解 A 篇遇险生存技能、B 篇父亲读懂儿子的感恩笔记、C 篇面人制作的传承、D 篇 3D 打印为陆龟造新壳；七选五“音乐公路”；补全对话“割伤手指去看医生”；完形填空“女儿飞往福建接妈妈回家过年”；阅读填空“清洁工叫什么名字”；汉译英 10 句；书面表达“给笔友 Mike 回信谈缓解学业压力”。笔试部分附官方答案，逐题配精析与讲义。",
+  "summary": "2026.05 济南市历城区八年级下册期中英语真题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、汉译英、书面表达，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025-2026 学年度第二学期期中质量检测 八年级英语试题（2026.05 · 历城区，含官方参考答案）",
   "sections": [
     {
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（遇险生存技能指南）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_lc_mid_2026_survival_5panels",
@@ -1376,7 +1376,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（父亲读懂了儿子的感恩笔记）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "A father worked hard to pay for his family's needs. The pressure of working, paying bills (账单) and hosting visiting friends made him feel like he was carrying a heavy bag on his back. Over time, he became angry easily, shouting at his son and arguing with his wife over small things.\nOne evening, the son came up to him with a notebook, \"Dad, can you help me with my schoolwork?\"\nAlready stressed, the father sent the boy away. Without a word, his son left. Later, when the father felt a little better, he went to the child's room, finding the boy asleep with homework in hand. He carefully took the notebook and put it down. His eyes fell on the notebook:\nThings that don't seem good at first will turn out to be good later\nI'm thankful for exams because after them, we get summer holidays.\nI'm thankful for medicine because it helps me get better.\nI'm thankful for my dad. He makes me sad sometimes, but he hugs me and plays with me often.\nTears filled the father's eyes. For the first time, he saw his life differently:\n\"Paying bills means we have a house. Friends visiting means we are not alone. Working hard means I can live better.\"\nHe kissed his son and said softly, \"Sorry.\" The moonlight went through the window, covering them in a gentle glow.\nThe problems we face in life will continue to weigh us down when we see them hopelessly. But a hopeful mind will turn them into stepping stones, and we can always find ways out.",
@@ -2023,7 +2023,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（面人制作的传承之路）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Dough figurine making (面人制作) is a traditional Chinese art. It has a history of about 2,000 years in China. Though some people said it might <u>vanish</u>, dough figurine makers are still working very hard to stop it from dying.\nPeng Xiaoping is a great dough figurine making artist. He also teaches students about traditional art. \"I pass on not only the skills, but also the experience of running a business.\" he said. \"If I only teach them how to make the figurines, my students won't be able to make a living (谋生) from it, and it will not be possible to pass on the traditional art to more people.\"\nMany young people are interested in this traditional art, but they're facing many difficulties. There are few professional (专业的) classes teaching students about this art. Also, because of the materials (材料), if dough figurine makers make any mistake, they have to do it all over again.\nPeng believes he can teach young people in a new way. \"One of my friends is studying animation (动画) design at university, so I'm thinking about bringing animation and dough figurines together. Making dough figurine cartoons would be an exciting way to pass on the art to young people.\" he said.\nWe are excited about the future of traditional art as dough figurine makers in China continue to look for ways to bring new life to their practice.",
@@ -2524,7 +2524,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（3D 打印给陆龟 Freddy 新生）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Sometimes animals are so badly injured that common medicine cannot help them. However, animal lovers can still come to save them. In Brazil, a group of them use their knowledge of medicine and computer technology to create man-made body parts for those injured animals.\nThe technology is called three-dimensional (3D) printing, which can create all kinds of objects from a cup to a toy truck. It takes a lot of plastic. Now, a Canadian company has solved this problem. It has invented the ProtoCycler, which can turn waste plastic, such as bottles, into plastic that can be used in a 3D printer.\nLast year, the Brazil team used 3D printing to help a poor tortoise (陆龟), Freddy. A forest fire had burned 85% of her shell, the hardest part of her back. In other words, her shell was nearly gone. The whole team worked together to give her another chance at life.\nFirst, they took photos of Freddy and of a healthy tortoise with a complete shell. Then, they used a computer program to design a new shell that would fit her exactly. A 3D printer created the new plastic shell. After that, the finished shell was attached to (贴附于) Freddy's body. The new shell fit well, but the white plastic did not have a natural look. Later, an artist painted the shell so that it looked like a real one. The results were very fantastic. Freddy now lives with the people who helped save her life.",
@@ -3147,7 +3147,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解七选五（世界各地的音乐公路）",
+      "title": "III. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Many people love to listen to music while driving. Thanks to the musical roads around the world, drivers now don't need to turn the radio on. ____41____\nA musical road can create music when a car's tires go over grooves (凹槽) on the road. To produce beautiful music, drivers must pass over the grooves at a certain speed. Signs often tell drivers the right speed.\n____42____ Since the mid-1990, musical roads have appeared in many different countries. ____43____ To remind drivers of the incoming music, people mark all the roads with colored musical notes. Drivers can decide whether to go over the grooves or not because they are set on the side of the road.\nIn Hungary, there is a musical road in honor of one of the country's most popular musical performers — Laszlo Bodi. Bodi was the lead singer for the band. ____44____ Sadly, Bodi passed away in 2013. But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".\nMusical roads also help ensure the safety of drivers. In Indonesia, a road plays the first six notes of \"Happy Birthday\". The fifth note is a little out of tune, though. This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents. ____45____",
@@ -3735,7 +3735,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（Peter 割伤了手指）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Rachel: Hi, Peter! You look terrible! ____46____\nPeter: Hi, Rachel! I cut my finger yesterday.\nRachel: ____47____ You should be more careful.\nPeter: That's true.\nRachel: ____48____\nPeter: Yes, I did. My father drove me to see the doctor.\nRachel: ____49____\nPeter: He washed the cut and put some medicine on it.\nRachel: Don't touch the water and you will be better soon.\nPeter: OK, I will. ____50____\nRachel: You're welcome.",
@@ -4092,7 +4092,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（女儿飞往福建接妈妈回家过年）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Li Qiushuang's parents went to work in Fujian over 20 years ago. Every year before the ____51____ Festival, they would go back to Chongqing together.\nThis year, however, Li's grandma wasn't feeling ____52____. Li's father went home ____53____ to look after her, leaving Li's mother alone in Fujian. In a video call, Li's mother said she wouldn't come home for the ____54____. For one thing, she wanted to make more money; and for another, it was ____55____ for her to go back to Chongqing by herself.\n____56____ hearing her mother's words, Li bought a plane ticket to Fujian. She ____57____ to bring her mother back home. \"My mother ____58____ ever goes out. She doesn't even know ____59____ to take a taxi or a bus. As her daughter, how could I let her ____60____ the Spring Festival alone in another place? How ____61____ she would be!\" Li said. Li kept it a secret from her mother, hoping to ____62____ her.\nOn the evening of February 9, 2026, Li ____63____ the plane and went to her mother's home in Fujian. Standing quietly outside, Li made a video call ____64____ she found her mother was eating dinner. After hanging up the ____65____, she knocked on the door. When her mother opened the door, she first looked surprised and then couldn't help laughing.",
@@ -4956,7 +4956,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填空（一道关于清洁工名字的考题）",
+      "title": "VI. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "A teacher gave his students a test. Most of the students finished all the questions without much effort until they all read the last one. It was \"What is the ____66____ (one) name of the woman who cleans the school?\"\nAll of the students ____67____ (think) that was some kind of joke. They had all seen the cleaning woman many ____68____ (time) during each day at school, ____69____ no one knew her name.\nSo all the students handed in the test papers, leaving the last question unanswered. Just before the class ended, one of the students asked ____70____ (quiet) if the last question would count toward the results of the test.\n\"Of course\", said the teacher.\nJust a few seconds later, the teacher went on, \"____71____ our lives, you meet many people every day and they are important, so they each are worth your attention and care, even if all you do is smile and say Hello\".\nAll the students realized its ____72____ (important). Over the following days, each of the students tried ____73____ (find) out the name of the cleaner. They all learned that cleaner's name was Dorothy. Everyone introduced ____74____ (they) to the cleaner carefully. And they will never forget ____75____ lesson that their teacher gave them.",

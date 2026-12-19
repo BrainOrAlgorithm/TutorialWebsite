@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2025年11月济南市市中区九年级上学期期中英语试题（满分150分）：听力20题（暂未附录音与答案）、阅读理解4篇与七选五、补全对话、完形填空、阅读填空、情境运用（看图写句）和书面表达（App设计构想邮件）。",
+  "summary": "2025年11月济南市市中区九年级上册期中英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -685,7 +685,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（社区有机水果节海报）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "sz_g9a_mid_2025_stall",
@@ -1285,7 +1285,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（美国多州推行“无手机校园”）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nMore American states are pushing to stop using mobile phones in schools because of teachers' caring about students' studies and mental (精神的) health.\n\nLast year, Florida became the first state to stop the use of mobile phones in schools. In July, 2024, Virginia became one of a growing number of US states to stop mobile phone use in public schools. Before Virginia, Indiana and Ohio passed their own laws this year. Several other states, including Oklahoma, Vermont, and Kansas, also introduced what is being called \"phone-free schools\" legislation (立法). The New York government said a new legislation to stop mobile phone use could take effect in 2025.\n\nIn a recent public study, the Pew Research Center reported that nearly three quarters of the US high school teachers say mobile phone distraction (分心) is a serious problem in the classroom. Another study made by Common Sense Media showed that 97% of kids use their phones at school. Each student gets about 60 messages on average during school hours in one day and spends 43 minutes on their phone—about the same length as a full class period. And many experts have raised alarms about how phone use is hurting kids' mental health and well-being.\n\nMany teachers in the US said students use social media, listen to music, and shop online during the school day. A high school science teacher said, \"Students used to have an understanding that they aren't supposed to use their phones in class. Those days are gone. The only <u>measure</u> that works is to simply remove (拿走) the mobile phones from the students.\"",
@@ -1796,7 +1796,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（数字科技点燃青少年“博物馆热”）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C**\n\n\"Museum fever\" swept across China during the National Day holiday in 2025. More than 120 million people visited museums and cultural places. 35% of them were teens. AI and digital (数字的) tools have turned museums into interactive (互动式的) playgrounds. Here, young visitors can touch history and feel new ideas.\n\nAt Xi'an Museum, a digital art show called West Expo Treasures welcomed 82,000 young visitors in just 7 days. By waving a hand, they could make ancient chime bells ring and see a golden dragon \"fly\" out of the exhibits (展览) into their hands. <u>Here, teens stayed for 47 minutes—twice as long as at normal exhibits.</u> \"It's like time travel. Now I really understand why Tang Dynasty culture was so great,\" said Li Jiawei, 15.\n\nLearning through play is popular in many museums. At Shanghai Museum's \"Archaeology (考古) Palace\", 56,000 teens tried digging for fossils (化石) and used microscopes (显微镜) to look at old objects. Normally, each teen completed 3 VR repair tasks. 92% said they learned more than in history class. Yu Ruoxuan, a French-Chinese teen, said, \"Fixing virtual vases makes history feel real which differs the learning in books.\"\n\nIn Hangzhou's Huantan Village, college students helped build a VR museum. There, 28 local teens used AI to design 120 exhibits in Song Dynasty style. The museum got 3,000 visits in 5 days. \"We used tech to share our village's history with everyone!\" said Chen Yu, a 16-year-old local boy.\n\nThis National Day showed that \"museum fever\" is a cultural awakening. Technology showed teens more than exhibits—it showed them a deep sense of cultural belonging and pride. Powered by these immersive (沉浸式的) experiences, Chinese youth are now ready to carry their culture into the future.",
@@ -2453,7 +2453,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（墨菲定律）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "sz_g9a_mid_2025_murphy",
@@ -3173,7 +3173,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（大脑如何记住新知识）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nHave you ever wondered where a memory goes when you learn something new? The answer lies in your brain. Learning isn't magic. ____41____ \n\nImagine your brain is a forest. When you learn something for the first time, it's like walking through the grass and creating a new path (小路). If you only walk that path once, the grass will spring back. ____42____ This is what happens when you forget.\n\nBut if you walk the same path again and again—by practising a math problem, reviewing vocabulary, or playing a song on the piano, the path will be clear, wide, and lasting. It becomes a road.\n\nIn your brain, these \"roads\" are real connections between brain cells called neurons (神经元). The more you use a connection, the stronger it gets. ____43____ This term comes from two words: \"neuro\" (related to the brain) and \"plasticity\" (the ability to change)—which means your brain is \"plastic\".\n\nWhat makes these connections strong? There are two key factors (因素) involved. One factor is focusing. ____44____ Your brain lets out a chemical that acts like \"glue\" when you pay close attention. It can make the new connection stronger. And while you sleep, your brain is busy replaying the day's learning and using the new roads repeatedly. So a good night's sleep isn't lazy. It's the other factor that makes the connection stronger.\n\n ____45____ Every time you learn something new, your brain actually grows and forms new connections. So learning isn't just about trying hard—it's about knowing how your brain works and using that to make new knowledge stick.",
@@ -3798,7 +3798,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Bill 的春节庙会之旅）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。从每题所给的四个选项中选出最佳选项补全对话。",
       "passage": "**补全对话**\n\nPaul: Hey, Bill! I saw your vlog online. How's your winter holiday in China?\nBill: ____46____ The Spring Festival Temple Fair (庙会) was the most unforgettable.\nPaul: ____47____ \nBill: It's for celebrating the Spring Festival! People go there for fun and traditions.\nPaul: I see. ____48____ \nBill: Right. The lantern riddles, the lion dances, traditional food and handcrafts ... all attracted me.\nPaul: By the way! The folk opera performance in your vlog really caught my eye. ____49____ \nBill: Yes, there was. It was a folk story about the 12 zodiac animals (生肖).\nPaul: Wow, could you tell me a little more about it?\nBill: ____50____ It mainly talks about how the 12 animals competed to be in the zodiac. The actors' performance was wonderful, too.\nPaul: Cool! I can't wait to watch it in person.\nBill: I bet you will love it.",
@@ -4263,7 +4263,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（Noah 的钢琴练习）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题A、B、C、D四个选项中选出可以填入空白处的最佳选项。",
       "passage": "**完形填空**\n\nMrs. Everett's music studio always filled with the smell of old wood and lemon polish. For 12-year-old Noah, the metronome's (节拍器) sound felt like a count down to failure. His fingers, so sure ____51____ a soccer ball, turned all wrong on the piano keys.\n\n\"I'll never get this,\" he sighed (叹气) after practising the same Mozart phrase over and over again. Mrs. Everett wasn't ____52____ . She placed a chocolate on the piano. \"For when you play it through once without stopping,\" she said. \"The mistake doesn't matter. The not-giving-up does.\"\n\nNoah ____53____ his head. \"But it sounds terrible.\"\n\n\"Let me show you something.\" She opened a worn notebook filled with her own ____54____ notes. The early notes were full of red corrections: something ____55____ here, or something missing there. \"See this?\" She pointed to the page. \"That day I ____56____ .\"\n\n\"But look at this later one.\" She turned to where the ____57____ piece was marked with a star. \"The beauty wasn't in the star—it was in all these terrible pages that came ____58____ .\"\n\nNoah ____59____ the notebook and then his own practice notebook. He noticed his mistakes were always in the same two parts. He focused on and only ____60____ the two parts. His fingers finally found the right keys, ____61____ the satisfaction was deeper than that from any soccer goal.\n\nHe never did get the ____62____ that day. But he still felt happy about his progress. The next week, when he played the phrase ____63____ , Mrs. Everett smiled. \"The music was always in your hands. You just had to give it time to find ____64____ way out.\"\n\nSo mistakes don't matter—what ____65____ is correcting them and sticking with patience to finally succeed, just as Noah did with his piano practice.",
@@ -5326,7 +5326,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（龙井茶的传说）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nLongjing Tea, also known as West Lake Dragon Well Tea, is a kind of famous green tea in China. It has a history of over 1,200 years. It 66. ______(name) after an ancient village called Dragon Well to the southwest of the West Lake in Hangzhou, Zhejiang. I wonder 67. ______ you have tasted Longjing Tea before. Now let me introduce it to you.\n\nLongjing Tea is famous for its green color, beautiful shape and fragrance (芳香). There is a legend (传说) about it. It is said that Emperor Qianlong of the Qing Dynasty once visited Shifeng Mountain during his visit to Hangzhou. At the foot of the mountain, he found that some ladies 68. ______(pick) the tea. He was so interested that he decided to pick the tea 69. ______(he). While picking the tea, he received the news of his 70. ______(mother) illness, so he put the leaves in his right sleeve (袖子) carelessly and left Hangzhou to Beijing. He visited his mother as soon as he arrived in Beijing. When his mother 71. ______(smell) the fragrance of the leaves 72. ______ his sleeve, she was quite so surprised at such a pleasant smell that she wanted to have a taste right away. To everyone's surprise, she was 73. ______(complete) refreshed (精神恢复的) after drinking a cup of Longjing Tea. What magical tea! Since then, people 74. ______(regard) Shifeng Longjing Tea as the tribute tea (贡茶).\n\nNow people not only spread this high-quality tea but also share the rich culture behind it. It has won the hearts of many tea lovers. Its growing popularity around the world brings 75. ______(proud) to its producers.",

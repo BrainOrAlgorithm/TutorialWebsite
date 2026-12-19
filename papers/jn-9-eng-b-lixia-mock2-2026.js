@@ -20,7 +20,7 @@ window.JINAN_PAPERS.push({
   "duration": 120,
   "examTime": "笔试 120 分钟（满分 150 分，含听力 30 分）",
   "sourceNote": "2026 年九年级学业水平第二次模拟考试 英语试题（2026.05 · 历下区，含官方参考答案与评分意见）",
-  "summary": "完整收录《2026年九年级学业水平第二次模拟考试·英语试题》（济南市历下区，2026.05）全卷 81 题：听力 1–20 题（附官方答案与听前预测技巧）；阅读 A 篇 DIY 书签制作指南、B 篇 38 岁的 Carlos 从不识字到 TikTok 读书博主、C 篇美洲虎也会“喵喵”叫的最新发现、D 篇孩子需要更多自由玩耍的空间；七选五“如何面对被拒绝”；补全对话于师傅直播教面塑；完形填空女儿 Heidi 的“玻璃罐”往事；阅读填空方言与词汇学习；情景运用 5 幅原卷插图；书面表达《My Opinions on Camping》。官方答案逐题核对，每题配逐句定位的精析、考点讲义、避坑提示与高频词块，每个大题配专属名师讲义。",
+  "summary": "2026.05 济南市历下区九年级英语二模（三模）真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "tags": [
     "2026",
     "历下区",
@@ -674,7 +674,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（亲手制作 DIY 书签）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "visualId": "eng9b_lx_mock2_2026_bookmark",
@@ -1244,7 +1244,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（36 岁开始学认字的 Carlos）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageTitle": "B",
@@ -1847,7 +1847,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（美洲虎也会“喵喵”叫）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageTitle": "C",
@@ -2442,7 +2442,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（孩子需要更多自由玩耍的空间）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageTitle": "D",
@@ -3047,7 +3047,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（如何面对被拒绝）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "type": "gap75",
       "passage": [
@@ -3722,7 +3722,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（于师傅直播教面塑）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "subtitle": "共5小题，每小题1分，满分5分",
       "type": "mcq",
       "passageTitle": "Completing the Dialogue · Dough Figurine Livestream",
@@ -4121,7 +4121,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（女儿 Heidi 的“玻璃罐”往事）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "subtitle": "共15小题，每小题1分，满分15分",
       "type": "cloze",
       "passage": [
@@ -5230,7 +5230,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（方言、词汇与语言文化）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "type": "fill",
       "passage": [

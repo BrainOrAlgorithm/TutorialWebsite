@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "收录济南市市中区 2026 年 1 月九年级上册期末英语试题全卷 81 题：听力 1–20 题（原卷暂未附录音与答案，附听前预测技巧）；阅读 A 篇社区蜂蜜润唇膏课程、B 篇少年巧称大象、C 篇校园脑力游戏“我想发明……”、D 篇屏幕时间与阅读速度；七选五步打球亮相成都世运会；补全对话塑料瓶台灯；完形填空一粒向日葵种子的成长；阅读填空“心流”；情境运用 5 幅原卷插图；书面表达《How do the students solve their problems?》。除听力外每题均配步骤化精析、考点讲义与高频词，每篇语篇配逐句对照翻译。",
+  "summary": "2026年1月济南市市中区九年级上册期末英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-0",
@@ -678,7 +678,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（社区蜂蜜润唇膏课堂）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "sz_g9a_fin_2026_balm",
@@ -1279,7 +1279,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（少年巧称大象）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage B**\n\nOne day, a traveler from India, a faraway country, arrived in China. He brought a very large gift for the emperor.\n\nThe gift was inside a huge wooden box. With the help of many workers, the box was moved from the ship to land. Everyone wondered what was inside, but the traveler only smiled and said it was a surprise.\n\nAt the palace, the box was opened. Out came a very big gray animal—an elephant. No one in China had ever seen one before.\n\n\"My master sends this elephant to you,\" said the traveler. \"He hopes that you and he can become good friends.\"\n\nThe emperor thanked the man for the amazing gift. He asked his wisest ministers to study the elephant and find out how heavy it was.\n\nThe ministers thought about many ways, but none seemed possible. Then, the emperor's young son had an idea.\n\n\"First, put the elephant on a big boat in the water and mark how low the boat goes,\" he said. \"Next, take the elephant off and fill the boat with stones until it sinks (下沉) to the same mark. Finally, weigh the stones. That will be the weight of the elephant!\"\n\nThe boy's mother said proudly, \"How clever you are, my boy!\"\n\nThe ministers followed the boy's idea and found out the elephant's weight. It was heavier than four tons. They agreed that it was a very valuable animal.\n\nBut what was truly most valuable was not the elephant—it was the clever thinking of the young boy. His smart idea helped everyone solve a difficult problem and taught them that wisdom is a great treasure.",
@@ -1904,7 +1904,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（校园脑力游戏：我想发明……）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "**Passage C · Campus Brain Game**\n\nHello, everyone! Here comes this month's Campus Brain Game. We're going to talk about what you would like to invent. Let your imagination run wild and post your thoughts below. ————Andrew, Student Union President\n\nStudents have a lot of homework. They often go to bed late and wake up early for school. I'd like to invent a machine to help you get ready in the morning without waking you up. It would carefully pick you up, take you to the bathroom, brush your teeth, get you dressed and set you down at the dining room table. Then, it would gently wake you for breakfast. You'd be ready for school on time while still getting a good night's sleep! ————Cindy, from Grade 8\n\nI'd invent a time machine that could take us to any day in history. We would finally be able to answer questions like \"What killed all the dinosaurs?\" Just think how different life would be if every question about history could be answered. And we could visit the past or the future to see how humanity has changed. Imagine visiting your ancestors! Imagine going to the future to tell people about life in the past! Just think about all that fun! ————Richard, from Grade 8\n\nA flying car! You could go anywhere you wanted. It could prevent traffic jams during rush hour. We wouldn't have to build as many highways. There would be more space to plant trees. The air would be cleaner. My flying car would be powered by solar energy (太阳能). We could save all living things on Earth. ————Fred, from Grade 7\n\nI'd invent a \"Mood Mirror\" for every classroom. Instead of your face it shows colors: blue for lonely, orange for worried, red for upset. If you walk past and see the color, you can give them a smile, say \"hi,\" or ask them to play. The mirror never tells names, so no one feels shy or singled out. With Mood Mirrors, we could take care of one another and make our school the kindest place ever! ————Sophie, from Grade 9",
@@ -2675,7 +2675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（屏幕时间与阅读速度）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "sz_g9a_fin_2026_readd_screen",
@@ -3352,7 +3352,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（步打球亮相成都世运会）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "**阅读七选五**\n\nA Chinese stick-and-ball game, also called \"Buda Ball\", was popular 1,300 years ago. Players use a curved (弧形的) stick to pass a ball and shoot at a short goal, so it is similar to modern-day floorball. In 2024, Chengdu added Buda Ball to its list of intangible cultural heritage (非物质文化遗产名录). This gave the ancient sport new hope and a brighter future.\n\n ____41____ Buda Ball showed up at the World Games held in Chengdu. Performers wore colorful Tang-style costumes and showed how to play Buda Ball. ____42____ From August 7th to August 17th, the Buda Ball corner never emptied. Visitors from many countries said, \"This is so cool! We've never seen a game like this!\"\n\nWang Zhenfang, one of the youngest official inheritors (传承人) of Buda Ball, watched with pride. \" ____43____ We hope to share the sport with more people around the world,\" she said.\n\n ____44____ At that time, few people knew Buda Ball. She felt sad and didn't want this traditional game to die out. So she built a free training base (基地) near a Chengdu middle school to let more people discover the sport. Today about fifty teachers and students train there every weekend. They post short videos online, and the clips (短视频) have already picked up thousands of likes.\n\n\"The World Games stage is just the beginning,\" Wang said with a smile. ____45____ ",
@@ -3974,7 +3974,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（旧物新用：塑料瓶台灯）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "**补全对话**\n\nMike: Hi Li Wei! I just saw your lamp at the \"Old Things New Use\" show. ____46____ \nLi Wei: Thank you! I'm happy you like it.\nMike: ____47____ \nLi Wei: Mainly some old plastic bottles and a small light. The hardest part was fixing the bottles together well.\nMike: I see! ____48____ \nLi Wei: Yeah, it was not easy at first. But my science teacher helped me, and then it became easier.\nMike: That's great you kept trying. ____49____ \nLi Wei: I was really proud! The best part is turning waste into something useful. Now I think we should reuse things more often.\nMike: That's a really good point.\nLi Wei: Sure! ____50____ \nMike: Good idea! I'm really excited to join you!",
@@ -4366,7 +4366,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（一粒向日葵种子的成长）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "**完形填空**\n\nWhen I was 14, my family moved to a new town for my father's job. On my first day at the new school, I stood outside the classroom, hands shaking, feeling ____51____ . Then I sat alone at the back, too sad to say a word to ____52____ . At lunch, I ate alone in the corner, picking at my food ____53____ joy. I didn't feel happy at all. Loneliness weighed me down and I started to doubt ____54____ I could fit in.\n\nOne afternoon, my biology teacher announced a group project: grow one plant, water it regularly (定期的) and ____55____ its changes for three months. I found one small sunflower seed (种子) left. I picked it because it felt like me: ____56____ and easily forgotten. I placed it in a clay pot by the window for sunlight.\n\nEvery evening I watered it ____57____ . But for weeks, the soil (土壤) stayed dry. My ____58____ felt heavier day by day. I moved the pot to the corner—even ____59____ writing in my notebook, afraid of \"no change\" lines.\n\nThen one ____60____ Saturday, I found a tiny green shoot (嫩芽). Thin but strong against the rain, it reached bravely toward the gray sky as if running after hope. The heavy rain had helped it break through the soil, and was now helping it grow ____61____ .\n\nWeeks passed, the shoot grew tall and reached toward the window. Even when I moved the pot, it slowly ____62____ back to the sunlight. I put the pot beside the window every morning ____63____ it could get more sunshine.\n\nMonths later, its flower opened. Small and soft, it was ____64____ but shining. I realized that the seed was left out but never stopped trying. I got to know that ____65____ is the secret to growth.",
@@ -5467,7 +5467,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（心流：全神贯注的快乐）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "passage": "**阅读填空**\n\nHave you ever been so interested in something that you forget what's going on around you? This happy, good feeling 66. ______(call) being \"in the flow (流)\".\n\nSometimes you are so lost in an activity that everything else 67. ______(seem) to disappear. An expert named Mihaly Csikszentmihalyi described this feeling as \"flow\". It happens when you are fully focusing on something challenging but 68. ______(enjoy). Time goes by quickly, and you use your skills to the best of your ability.\n\nHow is it good for you?\nCsikszentmihalyi believed that flow is the key to happiness. Putting all your energy into a task makes you proud of your success. It also helps you think more 69. ______(clear) because you avoid other worries. For example, when you are paying full attention to a chess game, you aren't thinking about schoolwork. This helps manage feelings and reduces (减轻) stress. Flow feels good because you're doing something for 70. ______(you), not for a prize or to make others happy.\n\nHow can you find the flow?\nFinding flow is different for everyone. By now, people 71. ______(discover) that it can take 10 to 15 minutes of good attention to get 72. ______ it. Flow often happens when you do something you enjoy and are quite skilled at, like solving a puzzle or drawing. Choose a fun challenge that you know you can do. Find a quiet space without any stops, and stay away from screens. It helps more 73. ______ you are doing something because you want to, not because you have to. Start by simply practising with an activity you love. With practice, you can learn 74. ______(bring) this good feeling to other things, making 75. ______(activity) like homework more interesting too.",

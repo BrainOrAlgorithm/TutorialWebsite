@@ -25,11 +25,11 @@ window.JINAN_PAPERS.push({
     "全彩配图",
     "名师精讲"
   ],
-  "summary": "收录 2026 年济南市九年级学业水平考试（中考）英语笔试部分（120 分，不含听力）：阅读理解 A–D 篇、七选五、补全对话、完形填空、阅读填空、情境运用 5 题和看图回信作文。每题附官方答案与分步解析，阅读类大题附逐句对照翻译，作文附参考范文及译文。",
+  "summary": "2026年济南市中考英语官方真题（含官方参考答案与名师精讲）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
     {
       "id": "sec-read-a",
-      "title": "第二部分 阅读 · 第一节 阅读理解 A篇（校园歌唱比赛公告）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 A篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageVisual": "g9-zk26-singing",
@@ -602,7 +602,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-b",
-      "title": "第二部分 阅读 · 第一节 阅读理解 B篇（来自严厉校长的暖心表扬电话）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 B篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageTitle": "B · A Different Phone Call from School",
@@ -1272,7 +1272,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-c",
-      "title": "第二部分 阅读 · 第一节 阅读理解 C篇（杂志拼贴画）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 C篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passage": [
@@ -2024,7 +2024,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-d",
-      "title": "第二部分 阅读 · 第一节 阅读理解 D篇（城市热岛效应与树木降温科学评估）",
+      "title": "第二部分 阅读 · 第一节 阅读理解 D篇",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
       "passageTitle": "D · Urban Heat Island Effect and Cooling Trees",
@@ -2753,7 +2753,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-7choose5",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（如何将人生挑战转化为成长力量）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "subtitle": "共5小题，每小题2分，满分10分",
       "type": "gap75",
       "passageTitle": "How Challenges Bring Out Meaningful Growth",
@@ -3459,7 +3459,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-dialogue",
-      "title": "第三部分 语言运用 · 第一节 补全对话（图书馆智能自助借还书系统）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "subtitle": "共5小题，每小题1分，满分5分",
       "type": "mcq",
       "passageTitle": "David & Ms. Li at the Smart Library",
@@ -3906,7 +3906,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-cloze",
-      "title": "第三部分 语言运用 · 第二节 完形填空（学会独处，聆听内心）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "subtitle": "共15小题，每小题1分，满分15分",
       "type": "mcq",
       "passageTitle": "Being Alone Doesn't Mean Being Lonely",
@@ -4882,7 +4882,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-grammar-fill",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（中国园林的“天人合一”之美）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "subtitle": "共10小题，每小题1.5分，满分15分",
       "type": "fill",
       "passageTitle": "Chinese Gardens: Unity Between Man and Nature",

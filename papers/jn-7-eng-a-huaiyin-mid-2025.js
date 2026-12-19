@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "济南市槐荫区 2025—2026 学年第一学期七年级英语期中质量检测（2025.11）全卷：听力 20 题（原卷未附录音与听力答案）、语音 5 题、阅读理解 3 篇（Sam 的日记、Kate 的新书包、Teng Fei 交朋友）、六选五“如何与家人相处融洽”、标题匹配、补全对话、完形填空“赢不是一切”、词汇语法运用、看图完成对话和书面表达“向友好学校伙伴介绍自己和学校”。笔试部分官方答案逐题核对，每题配分步精析与讲义。",
+  "summary": "2025.11 济南市槐荫区七年级上册期中英语真题：听力、语音、阅读理解 3 篇、阅读六选五、标题匹配、补全对话、完形填空、词汇语法运用、看图完成对话、书面表达，共 77 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025～2026学年度第一学期期中质量检测 七年级英语（2025.11）· 槐荫区（含官方参考答案及逐题解析）",
   "sections": [
     {
@@ -884,7 +884,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2-g0",
-      "title": "第三部分 阅读 · 第一节 阅读理解 第1篇（Sam 的日记）",
+      "title": "第三部分 阅读 · 第一节 阅读理解 第1篇",
       "type": "mcq",
       "subtitle": "本篇共3小题，每小题2.5分，满分7.5分（第一节共12小题，满分30分）",
       "passage": "Sam is a student who likes keeping diaries (日记). Here are some entries from his diary. Let’s take a look!\n**September 6, Wednesday Sunny:** I like my art teacher. He has black hair and big eyes. Today in class, he draws a funny picture on the blackboard. It makes everyone laugh. He is also kind. We never feel bad in his class.\n**September 10, Sunday Windy:** Some people have pet friends or toy friends, but my best friends are my books. I stay (待) with them all afternoon! I read a science book and a storybook. They take me to different worlds and I can learn new things from them.",
@@ -1267,7 +1267,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2-g1",
-      "title": "第三部分 阅读 · 第一节 阅读理解 第2篇（Kate 的新书包）",
+      "title": "第三部分 阅读 · 第一节 阅读理解 第2篇",
       "type": "mcq",
       "subtitle": "本篇共4小题，每小题2.5分，满分10分",
       "passage": "Tomorrow is Kate’s first day of middle school, and a new term (学期) starts. Her mother buys her a new black schoolbag. Kate is excited to have it. She sits on the chair, puts the schoolbag on the desk and starts packing it.\nFirst, she puts her pencil box into the schoolbag. What’s in the pencil box? She has two pens, an eraser, and a ruler. She also puts her colour pencils in the pencil box. She can draw pictures with them for her English teacher, Mrs Smith. Next, she puts her scissors in the schoolbag. She wants to make cards with them for her friends. Then, she puts all her textbooks (课本) in it.\nKate puts all the school things in her schoolbag. What a great term it will be!",
@@ -1649,7 +1649,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2-g2",
-      "title": "第三部分 阅读 · 第一节 阅读理解 第3篇（Teng Fei 在新学校交到朋友）",
+      "title": "第三部分 阅读 · 第一节 阅读理解 第3篇",
       "type": "mcq",
       "subtitle": "本篇共5小题，每小题2.5分，满分12.5分",
       "passage": "For some, going to a new school can be both exciting and difficult. At first, Teng Fei feels sad because he has no one to talk to at the new school. He usually keeps his head down on the way to school.\nEvery morning Mrs Qin reads stories to the class. Today, Teng Fei is surprised (感到惊喜的) when Mrs Qin reads a story about Sanmao.\nTeng Fei knows a lot about Sanmao’s stories, because his father gives him the books to celebrate (庆祝) his 12th birthday. Teng Fei wants to show his books to the class after this class.\n“These are books about Sanmao. You see, this one is about Sanmao making new friends, and that one is about Sanmao helping the old,” he says excitedly.\n“Can I borrow (借) the books from you? I’m also interested in Sanmao. Why don’t we meet after school? Could you tell me everything about the books you know, Fei?” Chen Jie, one of Teng Fei’s classmates asks. The friendly name Fei rings in Teng Fei’s ears. It sounds just like what an old friend would say. Teng Fei smiles (微笑).\nNow he really has friends.",
@@ -2117,7 +2117,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 阅读 · 第二节 阅读六选五（如何与家人相处融洽）",
+      "title": "第三部分 阅读 · 第二节 阅读六选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从六个选项中选出能填入空白处的最佳选项，有一项为多余选项。",
       "passage": "As the saying goes, “East or west, home is the best.” Family is very important in our lives. ____18____ But do you know how to have a good relationship (关系) with your family? Here are some tips to help you get along well with (相处融洽) them.\n**Be together and have fun**\nMake time to stay with your family and enjoy it! ____19____ For example, you can go out together, play sports, watch a film, or read your favourite books together. When you do these things together, everyone will have a good time.\n____20____\nSmall things can be very important to your family. For example, you can cook dinner for your parents. It will make them very happy. You can also give your favourite toy to your little brother or sister. Then they will be happy too.\n**Share feelings and feel family love**\nTalking about your feelings with your family can make you closer. ____21____ When you are sad or worried, don’t keep it to yourself. You can talk to your parents, brothers or sisters. They want to listen and help you. When you share, your family will understand you better, and you will feel more love at home.\n____22____ If (如果) we stay together more, share our feelings and help one another, our home will be a warm and happy place.",
@@ -2641,7 +2641,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 阅读 · 第三节 标题匹配（五篇生活小短文）",
+      "title": "第三部分 阅读 · 第三节 标题匹配",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。为第 23–27 段各选出一个最佳标题。",
       "passage": "23. Today I am thirteen. Mom buys a big chocolate cake and dad cooks my favourite chicken soup. My little sister gives me a blue pen as a gift. We sing the birthday song together and I blow out the candles. Then we eat the cake and take a happy photo in our house.\n24. It rains heavily this morning. I take my red umbrella and walk slowly. My shoes get wet, but the air is fresh. After school the rain stops and I see a beautiful rainbow in the sky. I stand by the door and count seven colours before I go home.\n25. This year, I am a student in Grade Seven. My new school is big and beautiful. Our teachers are very helpful. My classmates are friendly. We study and play together every day. I like my new school, and I like my school life here very much.\n26. There is always laughter in my home. I live with my parents and my sister. My dad and my mom are very kind. My sister is in Grade 9 and she often helps me with my homework. We like to stay with each other. I feel so happy to have this warm family.\n27. We have a happy trip on October 2. We go to my grandma’s house. The weather is cool and sunny. Her yard is very big and beautiful. We play games and eat fruit there. My grandma tells us interesting stories. We all feel very happy.",
@@ -3188,7 +3188,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第四部分 语言运用 · 第一节 补全对话（Lisa 到朋友家做客）",
+      "title": "第四部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。根据对话内容，从每小题的四个选项中选出最佳选项。",
       "passage": "A: Welcome to my home, Lisa!\nB: Thank you. ____28____\nA: Yes, it is.\nB: Oh, the man in blue looks very kind. Who is he?\nA: He’s my father. ____29____ He works in the hospital.\nB: And the woman in the white dress?\nA: She is my mother. She likes gardening very much!\nB: Oh, look at the beautiful flowers by the window. ____30____\nA: Yes!\nB: How does she look after (照顾) them?\nA: ____31____\nB: Wow, great! Can I take some photos?\nA: ____32____ My mother will be very happy to hear that.",
@@ -3572,7 +3572,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第四部分 语言运用 · 第二节 完形填空（赢不是一切）",
+      "title": "第四部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共10小题，每小题1分，满分10分。",
       "passage": "Mike is a 13-year-old boy. He loves ____33____, so he often plays card games, computer games and sports games. He ____34____ to win because winning is everything (一切) to him.\nThere is a race (赛跑) in his class this afternoon, and there are ____35____ teams (团队)—the blue team and the red team. Mike is on the ____36____ one.\nBefore the race, he says, “I must win”. But things don’t go very well. Mike doesn’t feel good about his new ____37____. He falls down (摔倒).\n“Come on. Let’s run together,” a boy stops and says to Mike.\nMike looks at ____38____. Alan is on the red team, ____39____ he wants to help Mike.\n“We’re not on the same team. ____40____ do you want to help me?” Mike asks.\n“Winning isn’t everything,” Alan says. “It’s just a race, and there are a lot of races in our life. And I want to be ____41____ to others.”\nMike ____42____ to know Alan’s words. Yes, winning isn’t everything, but being kind is one of the most important things.",

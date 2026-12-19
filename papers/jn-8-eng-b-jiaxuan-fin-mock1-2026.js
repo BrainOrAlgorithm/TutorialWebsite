@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "2026 年 6 月济南稼轩八年级下册期末模拟（一）英语试卷，含听力 20 题、阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、汉译英 10 句和一篇志愿者自荐信作文，满分 150 分。",
+  "summary": "2026.06 济南稼轩八年级下册期末模拟一英语真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、汉译英、作文，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "49级初二6月份学科素养展示——英语（2026.06 · 稼轩，含官方答案、逐题详解与范文）",
   "sections": [
     {
@@ -674,7 +674,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "Ⅱ. 阅读理解 · A篇（学生志愿者招募海报）",
+      "title": "Ⅱ. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_jx_fin1_2026_poster",
@@ -1128,7 +1128,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "Ⅱ. 阅读理解 · B篇（Lucy 为孩子们缝毯子）",
+      "title": "Ⅱ. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "Lucy Brown, aged 12, puts smiles on the faces of kids and keeps them very warm too. She sews (缝纫) blankets (毯子) for children who are dealing with challenges such as being sick, feeling unhappy, or losing a family member.\nLucy got the idea four years ago. She had just learned to sew and made a blanket as a gift for her friend's birthday. \"She loved it,\" Lucy says. \"So, I thought maybe other kids might need that kind of love.\"\nHer mom posted on the Internet that Lucy wanted to make a blanket for someone who needed care. They collected the kids' suggestions. When 20 suggestions came, Lucy didn't just choose one. She met all of their needs! She has already made more than 800 blankets for kids in countries.\nHer favorite part is learning about each child. \"I love hearing their stories and getting to know them,\" she says. She tries to design styles according to the children's interests.\nOn each of the blanket, Lucy adds a hand-sewn (手工缝制的) heart. \"That's to let anyone who gets the blanket know they are loved,\" she says.\nMany kids who receive a blanket keep in touch with Lucy. She now has friends all over the world. \"I love knowing that I can make a difference,\" Lucy says. \"Everyone can do something. Even the smallest act of kindness can change lives.\"",
@@ -1725,7 +1725,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "Ⅱ. 阅读理解 · C篇（风靡全球的“Becoming Chinese”潮流）",
+      "title": "Ⅱ. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "In recent years, a special and warm new trend (趋势) named \"Becoming Chinese\" has taken social media by storm all over the world. It became really hot in 2026 and attracted millions of young people from different countries.\nThe whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger. In her video, she did not show any fancy or surprising performances. Instead, she simply shared some common Chinese daily habits in her life: drinking warm water all day long, wearing comfortable slippers (拖鞋) at home, and enjoying a bowl of hot congee (粥) for breakfast every morning. These small and ordinary living ways looked simple but full of warmth.\nSoon after the video came out, it <u>went viral</u> online in just a few days. Lots of foreign people online were deeply interested in these slow and healthy Chinese lifestyles. They began to follow the trend and tried these habits by themselves. Many of them posted their own short videos online, showing that they were drinking goji (枸杞) tea in the afternoon, practicing Baduanjin to relax their bodies, and washing feet in hot water before going to bed. After keeping doing these things for some time, most foreigners said they slept better, felt less stressed, and became much healthier than before.\nHowever, this popular trend does not mean foreign people want to change their own sense of belonging. They have no plan to give up their own traditions or home culture. In fact, it clearly shows that today's young people from all over the world truly admire the gentle, simple and healthy ancient wisdom behind Chinese daily culture. Slowly but surely, traditional Chinese daily culture is winning more and more hearts around the world and building a bridge of cultural communication between different countries.",
@@ -2324,7 +2324,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "Ⅱ. 阅读理解 · D篇（Peter 的“声音风景”）",
+      "title": "Ⅱ. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng8b_jx_fin1_2026_soundscapes",
@@ -2910,7 +2910,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "Ⅲ. 阅读七选五（学会分享）",
+      "title": "Ⅲ. 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Do you like letting others borrow your things? Sharing games, food and your time can make you feel closer and more connected. But what does sharing really mean?\nSharing means offering part of what you have to someone else. This could be something you own or things you can't see such as your thoughts and feelings. But sharing isn't always easy for everyone. Maybe you don't like handing over a favorite book or letting others know how you feel. Or perhaps you find it hard to say \"no\" when friends ask to borrow your things. ____41____\nSharing also brings health benefits. Sharing good news with someone makes you feel happier. This is because your brain gives off a feel-good chemical called oxytocin (催产素)—which also happens when we share a hug. ____42____ When you share your feelings, you build up trust. This gives you a \"sense of belonging\" and helps you know you're not alone.\nSo how can you practice sharing in daily life? Try taking something to school or a club to share at break time, like a snack or a new game. Talk about a film, a book or music you like and see where the conversation goes. ____43____ You can do so by sharing small feelings first, and try to match what others tell you. For example, if someone tells you about their interests or hobbies, share yours too.\n____44____ Listening carefully when others speak will make it easier for people to share with you. You can nod or give short responses like \"I see\" to show you're focused. Sometimes they just need someone to listen, so you don't need to give advice right away. They will be thankful if you just allow them to \"talk it out\".\n____45____ Start today, and you'll soon find that every bit you give away, you get back in warmth and connection.",
@@ -3570,7 +3570,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "Ⅳ. 补全对话（暑假去海滩做志愿者）",
+      "title": "Ⅳ. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Mike: Hey, Sarah! Have you finished your science project about environmental protection?\nSarah: ____46____. I just need to add some pictures.\nMike: That's great! By the way, what are you doing for the summer vacation?\nSarah: ____47____. I want to do something meaningful.\nMike: How about volunteering to clean up the beach?\nSarah: ____48____. It's a good way to help the environment.\nMike: Yes! ____49____.\nSarah: Sure! Let's ask our classmates to join us.\nMike: Good idea! ____50____.",
@@ -3933,7 +3933,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "Ⅴ. 完形填空（Jason 遭遇龙卷风）",
+      "title": "Ⅴ. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Jason and his father were going to the store by car. It was a(n) ____51____ day. The ____52____ was dark but there were few clouds. As they drove up the street, there started to be a loud sound heard across the ground ____53____.\nJason's father realized that a tornado was coming. He stopped the car and told Jason to get out quickly. Jason and his father made their way to a ____54____ building. At this time the wind was blowing harder. Debris (碎片) was falling all over the place. Jason couldn't see his ____55____ anymore. He also realized that he wasn't getting to the building ____56____ enough. He was afraid the wind would ____57____ him up and throw him into the air. ____58____ he made his way towards the building, he noticed a ditch (沟渠) to his right. He scrambled (爬) to the ditch and ____59____ on the ground. More debris ____60____ overhead. His heart was beating hard, and he was ____61____. He had never been in a tornado before.\nAfter a while, the wind died down and the loud sound was gone. Jason slowly ____62____ his head and nervously looked around. What he saw was a great mess. Jason could ____63____ recognize (认出) the buildings in front of him.\nHe ____64____ up and with shaky legs walked into the building, where he saw his dad. He ran across the room and held dad in his arms.\n\"Jason! How are you? I've been worried about you!\" said his father. \"I couldn't find you anywhere just now!\"\nJason breathed a sigh of relief and sat down. He did have a ____65____ to tell!",
@@ -4971,7 +4971,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "Ⅵ. 阅读填空（小明的阅读生活）",
+      "title": "Ⅵ. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "**A Good Read for a Passionate Reader**\nXiao Ming is a big reader who loves exploring different kinds of books. He ____66____ (develop) a good reading habit for years.\nLast week, he ____67____ (steal) some time from his homework to finish a novel. It is a wonderful ____68____ (history) novel about ancient China. He was so into it that he read ____69____ (secret) under his desk during a math class once.\nXiao Ming also likes fantasy books. His favorite story is about a boy who gets lost in a magical world and has to force ____70____ (he) to be brave. He thinks reading such books can help build up one's imagination day ____71____ day.\nYesterday, his teacher asked him to give ____72____ introduction to a mystery book in class. He chose a story about a detective. \"Have you ever read a mystery novel?\" he asked his classmates. Most of them said yes, ____73____ one girl even shared that she had just finished a science fiction book where aliens planned ____74____ (attack) the earth. While the students ____75____ (talk) about interesting stories, the teacher walked into the classroom. Everyone was excited to exchange thoughts on books.",

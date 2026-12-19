@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "完整收录济南市槐荫区 2025–2026 学年第二学期七年级英语期中质量检测（2026.04）全卷 77 题：听力 1–20 题、语音辨音、阅读 A 篇彩虹美食活动海报、B 篇常见英语标志、C 篇导盲马 Digby、六选五“学生睡眠”、标题匹配、补全对话“餐馆点餐”、完形填空“油漆匠 Peter 与花瓶”、词汇语法运用、情景运用 5 图及书面表达“经典阅读讲座告全体同学书”。每题配官方答案与分步精析，每个大题配名师讲义，阅读类语篇配逐句对照翻译。",
+  "summary": "2026.04 济南市槐荫区七年级下册期中英语真题：听力、语音、阅读理解 3 篇、阅读六选五、标题匹配、补全对话、完形填空、词汇语法运用、情景运用、书面表达，共 76 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2025~2026学年度第二学期期中质量检测 七年级英语（2026.04）· 槐荫区（含官方参考答案及评分标准）",
   "sections": [
     {
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1",
-      "title": "第二部分 语音（字母及字母组合发音辨析）",
+      "title": "第二部分 语音",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分。选出划线部分发音与其他三项不同的一项。",
       "questions": [
@@ -885,7 +885,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2-g0",
-      "title": "第三部分 阅读 · 第一节 阅读理解 · A篇（彩虹美食活动海报）",
+      "title": "第三部分 阅读 · 第一节 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共3小题，每小题2.5分，满分7.5分",
       "visualId": "eng7b_hy_mid_2026_rainbow",
@@ -1229,7 +1229,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2-g1",
-      "title": "第三部分 阅读 · 第一节 阅读理解 · B篇（常见的英语标志）",
+      "title": "第三部分 阅读 · 第一节 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共4小题，每小题2.5分，满分10分",
       "visualId": "eng7b_hy_mid_2026_signs",
@@ -1707,7 +1707,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2-g2",
-      "title": "第三部分 阅读 · 第一节 阅读理解 · C篇（英国第一匹导盲马 Digby）",
+      "title": "第三部分 阅读 · 第一节 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2.5分，满分12.5分",
       "passage": "Animals are our close friends. We know that guide dogs help blind people move around and finish daily tasks. Now, some horses can do the same job. Digby is a small American horse. It is the first guide horse in England. Its owner is a blind man called Mohammed Patel. Patel is scared of dogs, so he chooses Digby as his guide.\nDigby receives lots of training with Patel. It learns to walk at a gentle (轻柔的) speed and lead Patel along the streets. It also helps Patel get books from shelves (架子) and pick out clothes when he goes shopping.\nDigby is not small at all. It is about 0.8 meters tall, so it can't enter Patel's office. When it is taken to the office, it knocks off (撞倒) things on desks. So Patel has to say goodbye to Digby. He feels he loses a friend. Later, Digby gets a new role. It helps blind people visit some well-known places in London.\nWe know a guide dog can work for around 8 years. But a guide horse can work for nearly 40 years, which makes it a \"lifelong friend\" for people.",
@@ -2232,7 +2232,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 阅读 · 第二节 阅读六选五（学生睡眠不足）",
+      "title": "第三部分 阅读 · 第二节 阅读六选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从六个选项中选出能填入空白处的最佳选项，有一项为多余选项。",
       "passage": "Experts say that students usually need eight to ten hours' sleep at night. ____38____\nSome Chinese parents are usually happy to see their children studying late. ____39____ But not all parents are happy about this because thousands of student \"early birds\" in China have to get up before six every morning.\nA report shows that without (没有) a good night's sleep, students may get tired more easily. ____40____ Too much homework is not the only reason why students stay up late. ____41____ ____42____ So some clever students never study late, and they can work well in class.",
@@ -2569,7 +2569,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 阅读 · 第三节 标题匹配（为五段短文选标题）",
+      "title": "第三部分 阅读 · 第三节 标题匹配",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。为每段短文选择一个最符合其主旨的标题，每个标题只用一次。",
       "passage": "43. Today, there is a new tech called DeepSeek. It has a smart brain to answer questions. It works well but costs little. Its model, DeepSeek-R1, works out hard problems in our lives. Many people use it to work better. Later, it may help old people and doctors.\n44. There is a special robot from Japan called NICOBO. It is not for cleaning or working. Instead, it is a friend for lonely people. NICOBO looks like a ball, and it can turn around, nod, and look at you. It can also say some words and tell some stories. Many people in Japan like it very much.\n45. People live in different kinds of houses around the world. Wang Hui lives in a cave house in Shanxi. It is cool in summer and warm in winter. John's family lives in an ice house in Sweden. It is warm and strong. Teddy's house is on the water in Thailand. He goes out by boat every day.\n46. Tea is one of the most popular drinks in China. There are many kinds: green tea, black tea, Oolong tea and white tea. People say there are 10,000 kinds, but we mainly drink these. Doctors say green tea is good for us, so we should drink some every day.\n47. Hello, I'm Li Xuan from Jinan. I dream of being a painter. I love painting because I can show my feelings by drawing pictures. I often sit by the window and draw the blue sky, white clouds, and the small yard. I will keep practising and I believe I can be a good painter in the future.",
@@ -3212,7 +3212,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第四部分 语言运用 · 第一节 补全对话（餐馆点餐）",
+      "title": "第四部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "A: Welcome to our restaurant! Here is a menu for you. ____48____\nB: Let me have a look.\nA: Sir, may I take your order?\nB: Yes. I'd like some soup.\nA: ____49____\nB: I'd like beef soup. ____50____\nA: Yes. There are some tomatoes in it.\nB: OK. I'd like a bowl of beef soup.\nA: Would you like rice or steamed buns (馒头) to go with the beef soup?\nB: ____51____\nA: OK. We have Mapo tofu. Would you like to try it?\nB: Yes, please. What's the total?\nA: Just a moment, please. A bowl of beef soup, two steamed buns, and a plate of Mapo tofu. The total amount is 45 yuan.\nB: I see. ____52____\nA: Thank you, sir. Enjoy your meal!",
@@ -3633,7 +3633,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第四部分 语言运用 · 第二节 完形填空（油漆匠 Peter 与花瓶）",
+      "title": "第四部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共8小题，每小题1分，满分8分",
       "passage": "A rich woman has an expensive and beautiful vase (花瓶). And she loves it very much. She wants to ____53____ her bedroom the same color as the vase. Some painters try to mix (调配) the color right, but nobody comes ____54____ enough to make the woman happy. At last, a painter named Peter comes along. He looks very confident (自信的), saying he can mix the color right. And he ____55____. The woman is pleased (满意的) with the result and gives Peter a lot of ____56____ to thank him. After that, Peter becomes very ____57____.\n____58____ many years, Peter's son asks him, \"Dad, ____59____ did you get those walls to match the vase so perfectly?\"\n\"Easy, my son,\" Peter answers. \"I painted the ____60____ !\"\nThe story tells us that if we look at it in a different light, the problem may be easier to solve (解决).",

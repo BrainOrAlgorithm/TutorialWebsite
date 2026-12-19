@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市章丘区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "收录 2026 年 4 月济南市章丘区九年级一模英语全卷 81 题：听力 1–20 题；阅读 A 篇手机储物柜新规、B 篇旅馆里的飓风之夜、C 篇被称为“长颈鹿”的热心人、D 篇鱼为什么成群游动；七选五“保护环境从小事做起”；补全对话“加入英语俱乐部”；完形填空“难忘的长城之旅”；阅读填空“西湖断桥”；情景运用 5 幅插图；书面表达《Stay Positive and Be a Sunny Teenager》。每题附官方答案、分步精析与考点讲义，阅读类大题附逐句对照翻译。",
+  "summary": "2026.04 济南市章丘区九年级一模英语试题（含参考答案）：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "2026 年九年级英语学情调研（2026.04 · 章丘区一模，共 11 页完整原卷 + 参考答案）",
   "sections": [
     {
@@ -679,7 +679,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "第二部分 阅读 · 第一节 A篇（格林中学的手机储物柜新规）",
+      "title": "第二部分 阅读 · 第一节 A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "【A】\n    Nowadays, many schools make rules about mobile phones. Green Middle School has a new way to solve this problem.\n    From this term, all students must put their phones in special lockers outside the classroom before the first class. The lockers are yellow and blue. Each student has a small key. They can only get their phones back during the 30-minute lunch break and after school.\n    The school says this rule helps students focus on lessons. Teachers won't take away phones any more. Students also don't need to worry about losing phones in class.\n    Li Min from Grade 9 says, \"At first, I felt bored without my phone. But soon I found I listened more carefully in class and talked more with my classmates.\"\n    Another student, Zhang Tao, thinks the rule is great. \"I used to play games on my phone between classes. Now I read books or do sports instead. I feel much better.\"\n    The school will keep this rule for the whole school year. They hope students can form good study habits and enjoy real school life.",
@@ -1190,7 +1190,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇（旅馆里的飓风之夜）",
+      "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "【B】\n    Yesterday my dad and I went hiking in the mountain. We enjoyed the fresh air and would live in the hotel room for another two days. However, I thought it was one of the most unforgettable experiences of my life! A storm woke me up early. I got up and looked out of the window of our hotel. I listened to the thunder (雷声) and watched the lightning. It wasn't scary at that time, but it was exciting!\n    But then I looked at my phone and saw on the news that a hurricane was coming. I asked my dad what a hurricane is and asked him if he knew what to do. He told me not to worry because a hurricane is just a big storm. We stayed in our hotel room and by the afternoon, there was even more rain. And the winds were getting stronger and stronger.\n    In the evening, a hotel worker asked all the visitors to go to the dining hall. When we were all inside, we put tables in front of the doors and then we got down on the floor together in the corner. We waited and waited. The winds got louder, the rain became heavier and then it suddenly went dark. I was so startled that I held my dad's hand. We stayed there for a long time.\n    Finally, morning arrived. The storm was over. I felt so happy that we were safe. I hope I will never have a night like that again.",
@@ -1783,7 +1783,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇（被称为“长颈鹿”的热心人）",
+      "title": "第二部分 阅读 · 第一节 C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "【C】\n    Claude and Louise are \"giraffes\", so are police officers Hankins and Pearson. These men and women don't look like giraffes. They look like you and me. Then why do people call them \"giraffes\"?\n    A giraffe is an animal that sticks (伸出) its long neck out, can see places far away and has a large heart. In the same way, a \"giraffe\" can be a person who likes to \"stick his or her neck out\" for other people, always watches for future happenings and has a warm heart for people around. \"The Giraffe Project\" is a 10-year-old group which finds and honors (表彰) \"giraffes\" in the US and in the world. The group wants to teach people to do something to build a better world. The group members try to tell people to \"stick their necks out\" and help others.\n    Claude and Louise were getting old and they left their work with some money that they saved for future use. One day, however, they saw a homeless man looking for a place to keep warm and they decided that they should \"stick their necks out\" and give him some help. Today, they live in Friends' House, where they invite twelve homeless people to stay every night.\n    Police officers Hankins and Pearson work in a large city. They see crimes every day and their work is sometimes dangerous. They work hard for their money. However, these two men put their savings together and even borrowed money to start an education center to teach young people in a poor part of the city. Hankins and Pearson are certainly \"giraffes\".",
@@ -2300,7 +2300,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇（鱼为什么成群游动）",
+      "title": "第二部分 阅读 · 第一节 D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "【D】\n    Have you noticed such a scene: Fish often travel in schools (成群结队). With perfect timing, they bend and break together. Scientists have long wondered why schooling is so common.\n    A new study has compared the energy a fish uses as it swims. \"Moving in a school reduced the energy a fish used by more than half,\" says George Lauder.\n    Lauder and schoolmate Yangfan Zhang worked with giant danio (大鲌). These small fish love to swim in schools.\n    Sometimes the team put eight at a time into a water tank shaped like a racetrack (跑道). Other times, they just put in a single fish. The danio didn't loop around (循环) the tank like race cars. Instead, the danio swam in one spot, like a runner on a treadmill (跑步机). When they \"ran\" together, a motor pushed the tank's water around. This created a current (水流).\n    As the fish swam, a special device measured how much oxygen (氧气) they used. As we all know, people who run a short distance very fast use a lot of oxygen. They usually need some time to recover. Here, the researchers used oxygen as a standard of how much energy the fish used to swim.\n    To make them swim fast, the researchers increased the speed of the water current. When they slowed the water down, the fish slowed down, too.\n    Schooling fish used less oxygen than when they swam alone. And, they took less time to recover. In other words, they had an easier time \"catching their breath\" after schooling.\n    By schooling, fish can save their energy for other important things, says Frank, who works at West Chester University in Pennsylvania. For example, if fish are young, they can put that energy into growth. As adults, they can use it to produce young or to avoid being caught by their enemies.",
@@ -2981,7 +2981,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五（保护环境从身边小事做起）",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "Protecting the environment is everyone's duty. With the development of society, environmental problems are becoming more and more serious, such as air pollution, water pollution and waste pollution. ____41____ It's time for us to take action to protect our home.\n    There are many simple ways we can do in our daily life to protect the environment. ____42____ For example, we can bring our own shopping bags when going shopping instead of using plastic bags. This can reduce the amount of white pollution.\n    Saving water is another important way to protect the environment. We often waste water without noticing it. ____43____ We can also reuse water, like using the water from washing vegetables to water flowers.\n    Besides, saving energy is necessary for environmental protection. ____44____ Turning off the lights when we leave a room and using energy-saving bulbs can help save a lot of electricity. Walking or riding a bike instead of driving a car is also a good choice.\n    Protecting the environment is not a difficult task. ____45____ If everyone does a little, our world will become much more beautiful.",
@@ -3483,7 +3483,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话（Lucy 想加入英语俱乐部）",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Lucy: Hi, Tom! I heard you joined the school English club last week.\nTom: Yes, I did. ____46____\nLucy: Really? What do you usually do in the club?\nTom: We practice speaking English every afternoon. ____47____ Sometimes we also watch English short videos.\nLucy: That sounds great! ____48____\nTom: Of course you can. The club is open to all students. You just need to sign up at the teacher's office.\nLucy: Perfect! ____49____\nTom: We meet at 4:30 every Monday to Friday. You can come tomorrow afternoon if you want.\nLucy: Thank you so much! ____50____\nTom: You're welcome. I'm sure you'll have a good time there.",
@@ -3853,7 +3853,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空（难忘的长城之旅）",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Last year, I went on a school trip to the Great Wall with my classmates. It was an unforgettable ____51____ that left a deep mark in my heart.\n    Early in the morning, we ____52____ at the school gate and set off by bus. The weather was perfect, with the sky shining in bright blue and white clouds floating ____53____. On the way, we sang English songs and chatted happily, making the two-hour drive seem much ____54____ than expected. When we finally arrived at the foot of the Great Wall, a grand sight came into ____55____.\n    Standing there, I was deeply ____56____ by its beauty and grandeur (壮丽). It looked like a huge dragon ____57____ through the green mountains. With excitement, we started climbing. At first, I walked fast and full of energy, but after half an hour, my legs felt heavy and I wanted to ____58____. Just then, ____59____ deskmate walked beside me and encouraged me with words of support. With her encouragement, I kept moving forward step by step.\n    When we reached the top, the view was simply ____60____. We could see endless mountains and clear skies in all directions. Everyone cheered and took photos to record the wonderful moment. Our teacher told us about the long ____61____ of the Great Wall — it was built more than 2,000 years ago to protect the country ____62____ foreign enemies. It's truly one of the greatest wonders of the world.\n    During the trip, we ____63____ our snacks and told interesting stories with each other. We helped the classmates who fell behind, which made our friendship much stronger. ____64____ we were tired after climbing down, our hearts were filled with joy.\n    This trip not only let me ____65____ the great beauty of the Great Wall but also taught me that perseverance can lead us to success. It will always be a precious memory for me.",
@@ -4944,7 +4944,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（西湖断桥）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词或括号内单词的正确形式。",
       "visualId": "eng9b_zq26_bridge",

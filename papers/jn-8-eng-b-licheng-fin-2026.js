@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市历城区教研室",
   "totalScore": 150,
   "duration": 120,
-  "summary": "济南市历城区 2025—2026 学年第二学期八年级英语期末试题：听力 20 题、阅读理解 4 篇（含 12 月城市天气与旅行图表）、七选五、补全对话、完形填空、阅读填空、汉译英 10 句和书信写作（介绍防震科普志愿社团）。听力未附录音与官方答案，不判分。",
+  "summary": "2026.06 济南市历城区八年级下学期期末英语试题：听力、阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、汉译英、写作，共 85 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sourceNote": "济南市历城区 2025—2026 学年第二学期期末质量检测八年级英语试题（全卷10页逐字录入 + 1:1 超清阅读图表）",
   "sections": [
     {
@@ -676,7 +676,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g0",
-      "title": "II. 阅读理解 · A篇（Li Jun 一家的农场生活）",
+      "title": "II. 阅读理解 · A篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "A\nLi Jun's family live on a lovely farm in the countryside. They're enjoying their quiet life here. And they keep many animals because they love them very much.\nLi Jun loves ducks. He has ten brown ducks and feeds them every day. These ducks feed on rice and vegetables.\nCows are Li Jun's mother's favorite. She keeps six cows. And she can get milk from them.\nLi Jun's father loves horses. He keeps two big white horses and nine little horses. The white horses are very beautiful. He enjoys riding horses and it's his favorite outdoor activity. Li Jun also likes riding horses, and he often goes horse riding with his father. He thinks it's really interesting.\nLi Jun's grandparents live with them, and they keep a small dog. This dog loves playing with them, and it can help look after their home and other animals.",
@@ -1126,7 +1126,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g1",
-      "title": "II. 阅读理解 · B篇（12 月城市天气与旅行表）",
+      "title": "II. 阅读理解 · B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "B\nAs our country is so big, the weather in different cities is usually different. Let's take a look at some cities in December.\n请阅读下方原卷天气与旅行对照表并回答第 26—30 题。",
@@ -1635,7 +1635,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g2",
-      "title": "II. 阅读理解 · C篇（老照片与年轻的心）",
+      "title": "II. 阅读理解 · C篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "C\nRecently, I've found many old photos of Mum, Dad, David, me and my first dog Coco. They meant a lot to me. I wondered how to keep them forever. Luckily, my son used a new app to restore (恢复) and improve some of the old photos. Looking at them brought back so many loving and happy memories. I even used one as my computer screen saver.\nIt is surprising that, 60 years later, that girl still lives inside of me. I still love comfortable chairs, warm stoves, Snoopy shirts, hugging dogs and reading books on cold winter days. But when I look in the mirror now, all I see is a thin face, grey hair and lots of wrinkles (皱纹). The only thing that hasn't completely changed is the eyes. They are hiding behind glasses now and full of wisdom (智慧) given by ages. But they still have that same joyful shining light.\nIt can be a little bit strange at times to look at the little girl on the computer screen and the 66-year-old woman in the mirror. They look so different. However, they are both me. We can't stop getting older, but we can remain both joyful and young at heart forever.",
@@ -2158,7 +2158,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-1-g3",
-      "title": "II. 阅读理解 · D篇（中国航天员的太空烧烤）",
+      "title": "II. 阅读理解 · D篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
       "passage": "D\nHave you ever wondered if astronauts can enjoy grilled (烤的) food in space, or how they cook in a weightless environment? It is known to all that astronauts usually eat freeze-dried meals, but things have changed with a new invention. Six astronauts from Shenzhou XX and Shenzhou XXI successfully grilled chicken wings and beef in Tiangong Space Station. This marks the first real cooking experience in space for the spacemen.\n________ First, hot air doesn't rise in space like it does on our planet. This causes food to cook very slowly. Second, tiny particles (粒子) of oil and smoke spread everywhere in the spaceship. These particles are dangerous and bad for the astronauts' health.\nLuckily, Chinese engineers created a smart oven to fix these problems. This oven has a small fan to move hot air around. A closed system is added to it to catch smoke and oil. This can keep the inside of the spaceship clean and safe. This special oven makes it possible for astronauts to enjoy fresh-made food including cakes.\nIn a video from the station about 400 km above Earth, an astronaut put the chicken wings on a special plate. They were cooked in the oven at 180°C for 28 minutes. When the hot wings came out of the oven, the <u>aroma</u> spread everywhere in the space station. All astronauts came together to try them. They said they loved the wonderful smell. After tasting them, they felt very happy. The wings were absolutely delicious. They greatly enjoyed this special meal in space.\nThis smart invention not only improves the astronauts' life in space but also shows China's great progress in space technology. Clearly, people's love for delicious food can go far beyond the Earth!",
@@ -2863,7 +2863,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-2",
-      "title": "III. 阅读理解七选五（别把孩子逼得太紧）",
+      "title": "III. 阅读理解七选五",
       "type": "gap75",
       "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
       "passage": "These days, many parents push their children into learning more skills. ____41____ However, such a busy life can place great pressure on students.\n____42____ Life for Cathy Taylor's three children is very busy. \"On most days after school,\" Cathy says, \"I take one of my two boys to basketball practice and my daughter to football training. Then I have to take my other son to piano lessons. Maybe I could cut out a few of their activities, but I believe these activities are important for my children's future. ____43____\" However, the tired children don't get home until after 7:00 p.m. They have a quick dinner, and then it's time for homework.\nLinda Miller, a mother of three, knows all about such stress. \"In some families, competition starts very young and continues until the kids get older,\" she says. \"Mothers send their small kids to all kinds of classes. And they are always comparing them with other children. It's crazy. I don't think that's fair. Why don't they just let their kids be kids? ____44____\"\n____45____ Dr. Alice Green says all these activities can cause a lot of stress for children. \"Kids should have time to relax and think for themselves, too. Although it's normal to want successful children, it's even more important to have happy children.\"",
@@ -3393,7 +3393,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-3",
-      "title": "IV. 补全对话（Alex 与 Susa 的电话）",
+      "title": "IV. 补全对话",
       "type": "mcq",
       "subtitle": "共5小题，每小题1分，满分5分",
       "passage": "Alex: Hello, this is Alex.\nSusa: Hello! This is Susa speaking. ____46____\nAlex: Very good. We're having fun. Singapore is a good place in July.\nSusa: ____47____\nAlex: Yes, it is. It's about 37°C. And it's always bright and sunny all day.\nSusa: What are you busy doing right now?\nAlex: ____48____ I am making good progress these days.\nSusa: That sounds so cool! It feels great to wait for fish to bite the hook (钩子).\nAlex: Haha, you're right. What about your life? ____49____\nSusa: It's snowy outside. You know I like snow very much.\nAlex: Me too! I think it's interesting to have a snowball fight.\nSusa: ____50____ It's very funny.",
@@ -3804,7 +3804,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-4",
-      "title": "V. 完形填空（教爷爷奶奶拍短视频）",
+      "title": "V. 完形填空",
       "type": "cloze",
       "subtitle": "共15小题，每小题1分，满分15分",
       "passage": "Last month, I bought my grandparents a smartphone to keep in touch with our family. Soon they showed great ____51____ in short videos and asked me to teach them to record daily moments. I never imagined the process would be full of fun and surprise.\nAt first, funny ____52____ happened one after another. Grandpa held the phone like a heavy stone, shaking all the time. He often forgot to press the record button and kept talking to the dark screen for several minutes.\nGrandma behaved even more ____53____. She always touched the screen too hard and often turned on special filters (特效滤镜) that made her face look round and funny. Once, she sent a funny ____54____ of her to our family group by mistake, making everyone laugh loudly.\nI never felt upset or impatient. ____55____, I worked out clear steps and practiced with them patiently every afternoon. Later, we ____56____ to create a warm family video of our daily life together.\nI was very ____57____ to record the whole process and guided my grandparents softly all the way. We prepared for days and corrected mistakes over and over again.\nNone of us felt bored or ____58____ halfway. Finally, we finished the video and ____59____ it online soon after. Lots of likes came from our relatives and friends in a short time. At that moment, warm and happy ____60____ appeared on my grandparents' faces.\nThis special experience brought me a ____61____ lesson about family love and patient company. ____62____ we slow down our busy steps, we can discover gentle beauty hidden in our life.\nI gradually understand that a perfect work never only depends on skills, but on true ____63____ deep inside our heart. Such a lovely memory will ____64____ in my mind through all my junior high years.\nWhenever I look back at these funny and warm moments, I will feel ____65____ from the bottom of my heart.",
@@ -4916,7 +4916,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-5",
-      "title": "VI. 阅读填空（卖掉旧物，把钱捐给儿童福利院）",
+      "title": "VI. 阅读填空",
       "type": "fill",
       "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入一个适当的词，或填入括号内单词的正确形式。",
       "passage": "My children are growing up fast. My daughter is 16 and my boy is already in junior high school. As they get bigger, our house seems to get ____66____ (small). So we want to sell some of our things in a yard sale and give ____67____ money to a children's home.\nWe have already cleared out a lot of ____68____ (thing) from our bedrooms. We ____69____ (decide) to each sell five things that we no longer use. My son was quite sad at first. Although he has not played with his old toys ____70____ a long time, he still wants to keep them. For example, he has owned a train and railway set since his ____71____ (four) birthday, and he played with it almost every week until he was about seven. And he did not want to lose his toy monkey, either. He ____72____ (sleep) next to the monkey every night when he was a child. My daughter was more understanding, ____73____ she also felt sad to part with certain toys.\nAs for me, I did not want ____74____ (give) up my football shirts, but, to be honest, I have not played for a while now. I ____75____ (get) older too.",
