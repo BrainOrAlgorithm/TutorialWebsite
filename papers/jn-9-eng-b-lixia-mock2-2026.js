@@ -57,7 +57,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 主语与核心动词短语",
-          "analysis": "三个选项的主语（I / He / Everything）和动词短语（water flowers / makes his bed / goes well）完全不同，听音时只要抓住句首主语和核心动词就能锁定答案。录音句为 C 项“Everything goes well.”（一切顺利）。注意 everything 作主语时谓语用第三人称单数 goes。官方答案：C。",
+          "analysis": "**① 读题预测**：本题“选出所听到的句子”。三个选项的主语（I / He / Everything）和动词短语（water flowers / makes his bed / goes well）完全不同，是整句辨听。\n**② 听音要点**：先抓句首主语，再抓核心动词短语，两处对上即可锁定。注意 everything 作主语时谓语用第三人称单数 goes。\n**结论**：按官方答案，录音句为 C 项“Everything goes well.”（一切顺利）。官方答案：C。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "先看选项找差异：主语 + 动词短语是区分点。",
             "trap": "everything 后的 goes 带 -es，不要与 go well 原形混淆。",
@@ -88,7 +88,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 否定缩写与时态",
-          "analysis": "三个选项分别是一般现在时否定 doesn't、一般将来时否定 won't、现在完成时否定 haven't。录音句为 C 项“I haven't decided yet.”（我还没决定）。句末 yet 是现在完成时否定句的标志词，听到 yet 可进一步确认。官方答案：C。",
+          "analysis": "**① 读题预测**：三个选项主语不同（It / She / I），否定形式也不同：一般现在时否定 doesn't、一般将来时否定 won't、现在完成时否定 haven't。\n**② 听音要点**：抓否定缩写 doesn't / won't / haven't，再配合主语确认；句末 yet 是现在完成时否定句的标志词，听到 yet 可进一步确认。\n**结论**：按官方答案，录音句为 C 项“I haven't decided yet.”（我还没决定）。官方答案：C。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "否定缩写听辨：doesn't /ˈdʌznt/、won't /wəʊnt/、haven't /ˈhævnt/。",
             "trap": "won't 与 want 发音相近，要靠后面的动词原形判断。",
@@ -119,7 +119,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 特殊疑问词",
-          "analysis": "三句都是特殊疑问句，区别在开头的疑问词 What / Why / When 以及后面的助动词 should / were / do。录音句为 B 项“Why were they late?”（他们为什么迟到了？），一般过去时 were 也是辨别线索。官方答案：B。",
+          "analysis": "**① 读题预测**：三句都是特殊疑问句，区别在开头的疑问词 What / Why / When 以及后面的助动词 should / were / do。\n**② 听音要点**：三个疑问词都以 wh 开头，要听清后面的元音；再用助动词 were（一般过去时）和句末 late 二次确认。\n**结论**：按官方答案，录音句为 B 项“Why were they late?”（他们为什么迟到了？）。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "特殊疑问句先抓句首疑问词，再听助动词确认时态。",
             "trap": "why /waɪ/ 与 what /wɒt/ 开头相同，要听清后面的元音。",
@@ -149,7 +149,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 感叹句结构",
-          "analysis": "三个选项是三种感叹句：What a + 形容词 + 单数可数名词 / What + 形容词 + 复数名词 / How + 形容词 + 主语 + 谓语。录音句为 A 项“What a lovely day!”（多么美好的一天！）。官方答案：A。",
+          "analysis": "**① 读题预测**：三个选项是三种感叹句：What a + 形容词 + 单数可数名词 / What + 形容词 + 复数名词 / How + 形容词 + 主语 + 谓语。\n**② 听音要点**：先听开头是 What 还是 How，可排除 C；再听 What 后面有没有 a、名词是单数 day 还是复数 stories，区分 A 和 B。\n**结论**：按官方答案，录音句为 A 项“What a lovely day!”（多么美好的一天！）。官方答案：A。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "What a lovely day! = How lovely the day is!",
             "trap": "What 修饰名词，How 修饰形容词或副词，写作中也常考。",
@@ -179,7 +179,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 一般疑问句与交际用语",
-          "analysis": "三句都是一般疑问句，开头的助动词 Did / Would / Are 就是区分点。录音句为 B 项“Would you like some tea?”（你想喝点茶吗？），这是礼貌地提供食物或饮料的常用句型，此时用 some 而不用 any。官方答案：B。",
+          "analysis": "**① 读题预测**：三句都是一般疑问句，开头的助动词 Did / Would / Are 就是区分点，话题分别是比赛、喝茶、旅行。\n**② 听音要点**：抓句首助动词，再听核心名词 game / tea / trip。Would you like some ...? 是礼貌地提供食物或饮料的常用句型，此时用 some 而不用 any。\n**结论**：按官方答案，录音句为 B 项“Would you like some tea?”（你想喝点茶吗？）。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "Would you like ...? 礼貌提议；肯定答语 Yes, please. / 否定答语 No, thanks.",
             "trap": "表示提议的问句里用 some，不用 any。",
@@ -209,7 +209,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1.5,
           "knowledgePoint": "对话理解 · 交通方式",
-          "analysis": "听前预测：本题考交通方式。对话中 fly、take a plane、flight、airport 等说法都对应 By air；这类题常先提到一种被否定或放弃的交通方式作干扰，要以 Mike 最终的打算为准。官方答案：A（乘飞机）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干 How ... travel 问交通方式，plan to 说明问的是 Mike 的打算；三个选项分别是乘飞机、乘船、乘火车。\n**② 听音要点**：By air 在录音中常换说法出现，如 fly、take a plane、flight、airport；这类题常先提到一种被否定或放弃的交通方式作干扰，要留意 but / instead 之后的内容，以 Mike 最终的打算为准。\n**结论**：按官方答案，Mike 打算乘飞机出行。官方答案：A。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "by air = by plane = fly to ...",
             "trap": "注意 but / however / changed my mind 之后的信息才是最终决定。",
@@ -240,7 +240,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "对话理解 · 人物判断",
-          "analysis": "听前预测：三个人名都可能在对话中出现，要听清 take care of / look after / feed the dog 这类说法对应的是谁。常见的干扰是“本来想找某人帮忙，但他没空”。官方答案：C（Mark）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干问“谁将照顾这只狗”，will 指将来的安排；三个人名都可能在对话中出现。\n**② 听音要点**：要听清 take care of / look after / feed the dog 这类说法对应的是谁。常见的干扰是“本来想找某人帮忙，但他没空”，所以听到第一个人名不要急着选，要以最后确定的人为准。\n**结论**：按官方答案，照顾狗的是 Mark。官方答案：C。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "take care of = look after 照顾。",
             "trap": "人名题要排除被否定的人选（如 ... is busy / ... is away）。",
@@ -270,7 +270,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "对话理解 · 时间信息",
-          "analysis": "听前预测：时间题常设置“先提出一个时间→对方有事→改到另一个时间”，或需要简单推算（如 an hour later / half an hour earlier）。要以双方最终约定的时间为准。官方答案：B（下午 6 点）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干问两人见面的时间，三个选项都是整点、依次相差一小时，说明对话中很可能出现不止一个时间。\n**② 听音要点**：时间题常设置“先提出一个时间→对方有事→改到另一个时间”，或需要简单推算（如 an hour later / half an hour earlier）。边听边在选项旁标记每个时间是被接受还是被否定，以双方最终约定的时间为准。\n**结论**：按官方答案，两人约在下午 6 点见面。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "听到的第一个时间不一定是答案，以最终敲定的为准。",
             "trap": "注意 How about ...? / Let's make it ... 等改约时间的表达。",
@@ -300,7 +300,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "对话理解 · 地点与先后顺序",
-          "analysis": "听前预测：题干中的 first 是关键词，说明对话会出现不止一个地点。要抓 first / before that / then / after that 等顺序词，分清先去哪里、后去哪里。官方答案：C（White 老师的办公室）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干中的 first 是关键词，说明男士下课后要去不止一个地方，问的是第一站。\n**② 听音要点**：抓 first / before that / then / after that 等顺序词，分清先去哪里、后去哪里；最后提到的地点不一定是最先去的地点。\n**结论**：按官方答案，男士下课后先去 White 老师的办公室。官方答案：C。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "题干有 first / last / next 时，一定要排出顺序。",
             "trap": "最后提到的地点不一定是最先去的地点。",
@@ -330,7 +330,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "对话理解 · 说话意图",
-          "analysis": "听前预测：意图题要听说话人的功能句型。表示建议常用 You'd better ... / Why not ...? / How about ...? / You should ...；表示感谢常用 Thank you for ...；表示邀请常用 Would you like to ...?。官方答案：B（提出建议）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干问 Michelle 说话的意图，三个选项分别是表示感谢、提出建议、发出邀请，对应三类功能句型。\n**② 听音要点**：表示建议常用 You'd better ... / Why not ...? / How about ...? / You should ...；表示感谢常用 Thank you for ...；表示邀请常用 Would you like to ...?。对话里即使出现 thanks、dinner 等词，也要判断整句的功能。\n**结论**：按官方答案，Michelle 是在提出建议。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "建议类句型：You'd better / Why not / How about / You should。",
             "trap": "对话里可能出现 thanks 或 dinner 等词作干扰，要判断整句的功能。",
@@ -361,7 +361,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "长对话 · 数量统计",
-          "analysis": "听前预测：数量题需要边听边记。11–15 题围绕学校社团展开，由 13 题选项可知会出现 drawing / music / basketball 等社团。听到一个社团名就在草稿上记一笔，最后数总数。官方答案：B（四个社团）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：11–15 题是一段关于学校社团的长对话。本题是数量统计题，从 13 题的选项看，对话可能涉及绘画、音乐、篮球等社团。\n**② 听音要点**：不要靠记忆，听到一个社团名就在草稿上记一笔，最后数总数；同一个社团被重复提到只算一次。\n**结论**：按官方答案，对话中共提到四个社团。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "统计题边听边记，不靠记忆。",
             "trap": "同一个社团被重复提到只算一次。",
@@ -391,7 +391,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "长对话 · 数字信息",
-          "analysis": "听前预测：数字范围题要听清两个数字，注意 eight / eighteen、ten / twelve 等易混读音。官方答案：B（每组 8 到 10 人）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干 size of each group 问每组人数，三个选项都是数字范围，而且相邻选项共用一个数字（8、10），容易混淆。\n**② 听音要点**：两个数字都要听清，注意 eight / eighteen、ten / twelve 等易混读音；范围也可能用 between ... and ... / from ... to ... 表达。\n**结论**：按官方答案，每组 8 到 10 人。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "from ... to ... / between ... and ... 都表示范围。",
             "trap": "-teen 与 -ty 的重音不同（eighTEEN / EIGHTy）。",
@@ -421,7 +421,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1.5,
           "knowledgePoint": "长对话 · 同义转述",
-          "analysis": "听前预测：题干 new learners 在录音中常换个说法出现，如 beginners、no experience needed、you don't need to be good at it、start from the basics 等。听到这类说法时，看它说的是哪个社团。官方答案：A（绘画社）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干关键词 suitable for new learners（适合初学者），三个选项是三个社团。\n**② 听音要点**：new learners 在录音中常换个说法出现，如 beginners、no experience needed、you don't need to be good at it、start from the basics 等。听到这类说法时，看它说的是哪个社团。\n**结论**：按官方答案，适合初学者的是绘画社。官方答案：A。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "new learners = beginners。",
             "trap": "录音很少原词复现题干，要习惯同义转述。",
@@ -451,7 +451,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1.5,
           "knowledgePoint": "长对话 · 时间信息",
-          "analysis": "听前预测：要同时听清星期和上下午两个信息。选项中 afternoon 出现两次，所以星期是关键。官方答案：A（周五下午）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干问社团活动的时间，选项由“星期 + 上午 / 下午”两部分组成。\n**② 听音要点**：星期和时段两个信息都要对上。选项中 afternoon 出现两次，所以星期（Friday / Sunday）是关键；如果听到 morning，则对应 B。还要注意 every Friday / this Saturday 之类的修饰语。\n**结论**：按官方答案，社团活动在周五下午举行。官方答案：A。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "星期 + 时段两个要素都要对上。",
             "trap": "注意 every Friday / this Saturday 这类修饰语。",
@@ -481,7 +481,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "长对话 · 下一步行动",
-          "analysis": "听前预测：“接下来做什么”的答案一般在对话结尾，常用 I'll ... / Let me ... / I'm going to ... right now 等表达。at once = right away = right now。官方答案：C（马上填写表格）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：“接下来做什么”类题目，答案一般在对话结尾两三句。\n**② 听音要点**：常用 I'll ... / Let me ... / I'm going to ... right now 等表达；at once = right away = right now。如果中途听到 instead（换个社团）或 tools（工具），要判断那是不是女孩最终的决定。\n**结论**：按官方答案，女孩接下来会马上填写表格。官方答案：C。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "下一步行动题重点听对话最后两三句。",
             "trap": "对话中途提到的计划可能已被否定。",
@@ -512,7 +512,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 日常习惯",
-          "analysis": "听前预测：16–20 题是一篇独白，讲说话人自己的一次经历。题干 usually / every morning 指他的固定习惯，录音中常用 I used to ... / Every morning I ... 引出。官方答案：B（在公园跑步）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：16–20 题是一篇独白，讲说话人自己的一次经历。题干 usually / every morning 问的是他平时的固定习惯。\n**② 听音要点**：录音中常用 I used to ... / Every morning I ... 引出习惯；要把“平时做的事”和“那天早上发生的事”区分开，不要把故事里的特殊动作当成习惯。\n**结论**：按官方答案，说话人平时每天早上在公园跑步。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "先通读 16–20 题题干，能预知故事大意。",
             "trap": "“那天早上”做的事和“平时”做的事要区分开。",
@@ -542,7 +542,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 目的原因",
-          "analysis": "听前预测：目的题常由 to do / so that / because 引出。题干 that morning 说明这是平常习惯之外的一件事。官方答案：B（为了买面包）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干 that morning 说明这是平常习惯之外的一件事；Why 问带 10 美元的目的。\n**② 听音要点**：目的题常由 to do / so that / because 引出。10 dollars 已经在题干中出现，重点是听它“用来做什么”；C 项的 young man 是故事里的人物，属于原词干扰。\n**结论**：按官方答案，他那天带 10 美元是为了买面包。官方答案：B。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "to do 表目的：bring money to buy some bread。",
             "trap": "C 项 young man 是故事中的人物，属于“原词复现”式干扰。",
@@ -572,7 +572,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 人物情绪",
-          "analysis": "听前预测：情绪题既可能直接说出 scared / afraid / frightened，也可能通过动作描写体现，如 shaking、ran away、his face turned white。官方答案：C（害怕的）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：情绪题，题干问的是故事中另一个人物 the young man 的感受。\n**② 听音要点**：情绪既可能直接说出 scared / afraid / frightened，也可能通过动作描写体现，如 shaking、ran away、his face turned white；要分清是年轻人的情绪还是说话人自己的情绪。\n**结论**：按官方答案，年轻人感到害怕。官方答案：C。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "scared = afraid = frightened。",
             "trap": "注意区分说话人的情绪和年轻人的情绪。",
@@ -602,10 +602,10 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 真相与转折",
-          "analysis": "听前预测：题干 real reason 暗示故事有反转，说话人一开始的想法（钱在公园被偷了，即 B 项）是误会，真相要听 But when I got home ... / Later I found ... 之后的内容。官方答案：A（钱落在家里了）。（本站暂未收录本题录音与听力原文，以下解析依据官方答案与题干信息给出听前预测与答题技巧。）",
+          "analysis": "**① 读题预测**：题干 real reason（真正的原因）暗示故事有反转：说话人一开始对“钱不见了”的判断很可能是误会。\n**② 听音要点**：B 项“在公园被偷”很可能是他起初的猜测，真相要听 But when I got home ... / Later I found ... 之后的内容；C 项提到 wife，说明妻子可能出场，要分清她说了什么。\n**结论**：按官方答案，钱其实落在家里了。官方答案：A。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "real reason / actually / in fact 后面才是真相。",
-            "trap": "B 项正是故事中的误会，是最强干扰项。",
+            "trap": "B 项（在公园被偷）很可能是说话人起初的误会，是最强干扰项；real reason 要听转折之后的内容。",
             "vocab": [
               "leave sth. at home 把某物落在家里",
               "steal v. 偷（stole, stolen）"
@@ -632,10 +632,10 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 主旨归纳",
-          "analysis": "主旨题要综合全篇。把 16–19 题的官方答案连起来，可以推断故事脉络：说话人每天早上在公园跑步；那天带了 10 美元买面包，发现钱不见了，以为被偷了，年轻人因此很害怕；最后发现钱其实落在家里。误会了别人当然是一段尴尬的经历。（以上脉络依据题目信息推断。）官方答案：C（他的一次尴尬经历）。",
+          "analysis": "**① 读题预测**：主旨题要综合全篇。三个选项分别是运动计划、勇敢行为、尴尬经历。\n**② 听音要点**：把 16–19 题的官方答案连起来推断故事脉络：说话人每天早上在公园跑步；那天带了 10 美元去买面包；故事里有一个感到害怕的年轻人；钱“不见了”的真正原因是落在了家里，说明他之前的判断是一场误会（以上脉络依据题目信息推断）。误会了别人，自然是一段尴尬的经历。A 项只对应“跑步”这个背景；B 项与“误会一场”的结局不符。\n**结论**：按官方答案，说话人主要讲的是自己的一次尴尬经历。官方答案：C。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）",
           "handout": {
             "core": "主旨题 = 串联各小题答案 + 找故事结局。",
-            "trap": "B 项 brave 只是说话人当时的“自以为”，跟结局（误会别人）不符。",
+            "trap": "A 项只对应“跑步”这个背景，B 项“勇敢”与“误会一场”的结局不符；主旨题要看故事的结局。",
             "vocab": [
               "embarrassing adj. 令人尴尬的",
               "experience n. 经历",
@@ -715,7 +715,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（for 引导的理由）",
-          "analysis": "定位 What to prepare 部分：“Please prepare a piece of thick card paper, for your DIY bookmark can be used for a long time with high-quality paper.” 这里的 for 是连词，意为“因为”，后面说明理由：用高质量的纸，书签能用很久，即 C 项“It lasts long.”。A 项“轻便”、B 项“色彩丰富”文中都没有提到，书签的颜色来自彩笔；D 项“好看”是靠图案和干花装饰实现的，不是选高质量纸的理由。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干问“为什么高质量的纸适合做书签”，关键词 high-quality paper → 回原文找出现 high-quality paper 的句子，看它给出的理由。\n**② 定位**：What to prepare 部分第 1 句：“Please prepare a piece of thick card paper, for your DIY bookmark can be used for a long time with high-quality paper.”（请准备一张厚卡纸，因为用优质纸张做成的 DIY 书签可以用很长时间。）\n**③ 推理**：句中的 for 是连词，意为“因为”，后面就是理由。原文 can be used for a long time（能用很长时间）= 选项 C lasts long（耐用、持久；last 作动词意为“持续；耐用”）。\n**④ 排除**：A 项 It is light（轻便）——文中没有提到纸的轻重，无中生有。B 项 It is colorful（色彩丰富）——书签的颜色来自后文的 colored pens 和“Next, color your bookmark!”，不是纸本身的特点，张冠李戴。D 项 It looks beautiful（好看）——让书签变漂亮靠的是画图案、粘干花（“to make it more beautiful”），不是选高质量纸的理由。\n**结论**：高质量的纸做的书签能用很久。官方答案：C。",
           "handout": {
             "core": "can be used for a long time = lasts long（同义转述）。",
             "trap": "for 在这里是并列连词“因为”，不是介词“为了”。",
@@ -750,7 +750,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · NOT 题排除法",
-          "analysis": "定位 What to prepare 部分：“Then get scissors, colored pens and glue.” 文中提到的工具是剪刀（A）、胶水（B）、彩笔（D），没有提到尺子，所以 C 项“Rulers.”就是 NOT mentioned 的答案。官方答案：C。",
+          "analysis": "**① 读题**：细节理解中的 NOT 题。要找“文中没有作为工具提到的”一项：把四个选项逐一回原文核对，找得到的排除，找不到的就是答案。\n**② 定位**：What to prepare 部分第 2 句：“Then get scissors, colored pens and glue.”（然后准备好剪刀、彩笔和胶水。）\n**③ 推理**：逐项核对：A. Scissors = 原文 scissors（提到）；B. Glue = 原文 glue（提到）；D. Colored pens = 原文 colored pens（提到）；C. Rulers（尺子）——全文找不到 ruler。所以没有提到的是尺子。\n**④ 排除**：易错点在于第一步要求把纸剪成“about 2 inches wide and 6 inches tall”（约 2 英寸宽、6 英寸高），容易联想到“量尺寸要用尺子”而不选 C。但这只是生活经验，原文并没有写 ruler；NOT 题只看原文有没有提到。\n**结论**：文中没有提到的工具是尺子。官方答案：C。",
           "handout": {
             "core": "NOT 题：把文中出现的选项逐一划掉，剩下的就是答案。",
             "trap": "切割步骤给出了尺寸（2 inches wide and 6 inches tall），容易让人联想到尺子，但原文并没有提到 ruler。",
@@ -786,7 +786,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 步骤顺序",
-          "analysis": "制作步骤用顺序词串起来：First 剪纸（A）→ Next 上色画图案（C）→ If you want 粘软布或干花（B，可选步骤）→ Finally “leave it in a cool place and let everything dry completely”。最后一步是把书签放在阴凉处晾干，即 D 项“Dry the bookmark.”。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（步骤顺序）题。问制作书签的“最后一步”→ 在 How to make 部分找表示顺序的词，重点是 Finally。\n**② 定位**：“Finally, leave it in a cool place and let everything dry completely.”（最后，把它放在阴凉的地方，让所有东西彻底晾干。）\n**③ 推理**：按顺序词排出步骤：First 剪纸（= A）→ Next 上色、画图案（= C）→ If you want 粘软布或干花（= B，可选步骤）→ Finally 放在阴凉处晾干。原文 let everything dry completely = 选项 D Dry the bookmark（把书签晾干）。\n**④ 排除**：A 项 Cut the paper 是第一步（First）；C 项 Draw patterns 是第二步（Next）；B 项 Stick cloth pieces（stick = glue on，粘贴）是 If you want 引出的可选步骤，排在晾干之前。三者都不是最后一步，属于顺序错位。\n**结论**：最后一步是晾干书签。官方答案：D。",
           "handout": {
             "core": "抓顺序词 First → Next → Finally，Finally 后面就是最后一步。",
             "trap": "B 项 Stick cloth pieces 是可选步骤（If you want），而且排在晾干之前。",
@@ -822,7 +822,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 综合信息",
-          "analysis": "开头说“Instead of buying one, why not make your own?”（不用买，自己做），材料部分又说“Common daily things are enough.”（日常常见的东西就够了），可以推断自制书签花钱很少，选 B 项“It costs little money.”。A 项错误，书签只有 2 英寸宽、6 英寸高，很小；C 项与“This whole project takes less than 10 minutes.”矛盾；D 项与“Common daily things are enough.”矛盾。官方答案：B。",
+          "analysis": "**① 读题**：推理判断题。问“关于书签可以得知什么”，四个选项分别涉及大小、花费、用时、工具，需要逐项回原文验证。\n**② 定位**：第 1 段第 2 句：“Instead of buying one, why not make your own?”（与其买一枚，为什么不自己动手做一枚呢？）What to prepare 部分：“Common daily things are enough.”（常见的日常用品就足够了。）\n**③ 推理**：原文信息 1：不用花钱买，自己做 + 原文信息 2：常见的日常用品就足够了 → 结论：做这枚书签花不了多少钱 = 选项 B It costs little money。\n**④ 排除**：A 项 It must be very big——原文“about 2 inches wide and 6 inches tall”（约 2 英寸宽、6 英寸高），书签很小，与原文相反。C 项 It takes a long time——与“This whole project takes less than 10 minutes.”（整个制作过程不到 10 分钟）相反。D 项 It needs special tools——与“Common daily things are enough.”相反，剪刀、彩笔、胶水都是日常用品。\n**结论**：自制书签花钱很少。官方答案：B。",
           "handout": {
             "core": "Instead of buying one + Common daily things are enough → 花钱少。",
             "trap": "C、D 两项都与原文直接矛盾，要逐项回原文核对。",
@@ -857,7 +857,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 文章出处",
-          "analysis": "全文是一篇手工制作指南，讲准备材料和制作步骤，结尾还说“If you want more DIY ideas, visit www.diyeasy.com.”，引导读者访问网站获取更多手工创意。所以本文最可能来自一个艺术手工类网站，选 A 项。B 项科学报告、C 项旅游杂志、D 项历史书都与手工制作主题不符。官方答案：A。",
+          "analysis": "**① 读题**：推理判断（文章出处）题。要根据文章的主题、写法和结尾线索判断它最可能出自哪里。\n**② 定位**：全文结构：开头介绍自制书签 → What to prepare（准备材料）→ How to make（制作步骤）→ 结尾。最后一句：“If you want more DIY ideas, visit www.diyeasy.com.”（如果你想获得更多 DIY 创意，请访问 www.diyeasy.com。）\n**③ 推理**：线索 1：内容是手工制作指南（材料 + 步骤），属于手工艺术类话题 + 线索 2：结尾引导读者访问网址获取更多 DIY 创意，这是网站文章的典型写法 → 结论：最可能出自艺术（手工）类网站 = 选项 A An art website。\n**④ 排除**：B 项 A science report（科学报告）——文中没有实验、数据或研究结论；C 项 A travel magazine（旅游杂志）——内容与旅行无关；D 项 A history book（历史书）——没有涉及任何历史。三者都与“手工制作”主题不符。\n**结论**：本文最可能来自艺术类网站。官方答案：A。",
           "handout": {
             "core": "出处题看两点：文章主题（手工 DIY）+ 文末线索（visit 网址）。",
             "trap": "看到网址就要想到 website，但还要核对主题是否匹配。",
@@ -1279,7 +1279,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 人物过去的状况",
-          "analysis": "第一段：“For years, he had difficulty in reading, being able to read only a few simple words.”（多年来他读书很困难，只认识几个简单的词），即 A 项“He could hardly read.”。B 项错误：“he often lied about his reading ability to avoid embarrassment”，他为了避免尴尬还撒谎，说明他很在意自己的弱点；C 项错误：“He worked part-time jobs”，做的是兼职；D 项是他现在每晚做的事，不是过去。官方答案：A。",
+          "analysis": "**① 读题**：细节理解题。问 Carlos 过去的状况 → 找描写他“以前”的句子，集中在第 1 段（2024 年决定改变之前）。\n**② 定位**：第 1 段第 3 句：“For years, he had difficulty in reading, being able to read only a few simple words.”（多年来，他阅读困难，只认得几个简单的单词。）\n**③ 推理**：同义替换：原文 had difficulty in reading + only a few simple words = 选项 A could hardly read（几乎不会读；hardly 意为“几乎不”）。\n**④ 排除**：B 项 He didn't mind his weakness（不在乎自己的弱点）——原文“he often lied about his reading ability to avoid embarrassment”（为了避免尴尬，他常在阅读能力上撒谎），说明他很在意，与原文相反。C 项 He had a full-time job——原文“He worked part-time jobs”，做的是兼职，full-time ≠ part-time。D 项 He read stories to his daughter——第 4 段“He reads to his daughter every night”是他现在做的事；过去他只是希望“I want to read her bedtime stories one day”，时间错位。\n**结论**：过去的 Carlos 几乎不会阅读。官方答案：A。",
           "handout": {
             "core": "only a few simple words = could hardly read（同义转述）。",
             "trap": "D 项把“现在”的事放到“过去”，是时间错位型干扰。",
@@ -1315,7 +1315,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 方式方法",
-          "analysis": "第二段：“Every night, they sat together at the kitchen table, starting with simple picture books and slowly moving to children's chapter books.” 从简单的图画书慢慢过渡到儿童章节书，是一步一步地练习，选 C 项“By practicing step by step.”。A 项错误，音频软件是他以前用来逃避阅读的办法（He depended on audio apps）；B 项是他后来做的事；D 项文中没有提到，他是在家里和妻子一起学的。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（方式）题。问 Carlos 是怎样开始提高阅读能力的 → 找他“开始学习阅读”的内容，即第 2 段。\n**② 定位**：第 2 段第 2 句：“Every night, they sat together at the kitchen table, starting with simple picture books and slowly moving to children's chapter books.”（每天晚上，他们一起坐在厨房的餐桌旁，从简单的图画书读起，慢慢过渡到儿童章节书。）\n**③ 推理**：starting with simple picture books（从简单的图画书开始）→ slowly moving to children's chapter books（慢慢过渡到儿童章节书），由易到难、逐步推进，再加上 Every night（每晚坚持）→ 正是选项 C practicing step by step（一步一步地练习）。\n**④ 排除**：A 项 By using some audio apps——原文“He depended on audio apps”在第 1 段，是他过去回避阅读的办法，不是提高阅读的方法，时间错位。B 项 By teaching others to read——帮助别人是第 3、4 段的后来之事，不是他“开始提高”的方式。D 项 By taking an online course——文中没有提到网课，他是在家里的餐桌旁和妻子一起学的，无中生有。\n**结论**：他靠由易到难、一步步地练习开始提高。官方答案：C。",
           "handout": {
             "core": "starting with ... slowly moving to ... = step by step。",
             "trap": "A 项 audio apps 是原文词，但它出现在“问题”部分而不是“改进”部分。",
@@ -1351,7 +1351,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 事件结果",
-          "analysis": "第三段：“People began to follow his progress, cheering him on as he read more challenging books.” 人们关注他的进步并为他加油，即他得到了支持，选 D 项。A 项“变富”文中没有提到；B 项与“read more challenging books”相反；C 项错误，最后一段说“hopes to write a children's book someday”，写书只是他的愿望，还没有实现。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（事件结果）题。问他在网上分享阅读历程之后发生了什么 → 题干 shared ... online 对应原文第 3 段的 sharing his reading journey on social media。\n**② 定位**：第 3 段第 1–2 句：“Later, he even started sharing his reading journey on social media, which brought something unexpected. People began to follow his progress, cheering him on as he read more challenging books.”（后来，他甚至开始在社交媒体上分享自己的阅读历程，这给他带来了意想不到的收获。人们开始关注他的进步，在他读更有难度的书时为他加油鼓劲。）\n**③ 推理**：原文 follow his progress（关注他的进步）+ cheering him on（为他加油）= 选项 D received support（得到了支持）。后文“Carlos has over 250,000 followers on TikTok”也说明支持他的人很多。\n**④ 排除**：A 项 He became rich——文中只说他有很多粉丝，没有提到钱，无中生有。B 项 He stopped reading——原文“as he read more challenging books”说明他在读更难的书，与原文相反。C 项 He wrote a book——第 4 段“hopes to write a children's book someday”，写书只是将来的愿望，把愿望当成了已发生的事。\n**结论**：分享之后，他得到了许多人的支持。官方答案：D。",
           "handout": {
             "core": "cheer sb. on = give sb. support（为某人加油）。",
             "trap": "C 项把“希望将来做的事”当成“已经发生的事”。",
@@ -1387,7 +1387,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 人物性格",
-          "analysis": "Caring（有爱心的）：他学认字是为了“I want to read her bedtime stories one day”，现在每晚给女儿读书，还在网上为成年学习者分享经验，希望别人“feel less alone”。Brave（勇敢的）：36 岁才开始学认字，还把自己不会读书这件曾经让他尴尬的事公开分享到社交媒体上。所以选 B 项“Caring and brave.”。A 项 shy 与公开分享不符；C 项 strict 文中没有体现；D 项 honest 与“he often lied about his reading ability”矛盾。官方答案：B。",
+          "analysis": "**① 读题**：推理判断（人物性格）题。每个选项都有两个形容词，两个词都必须有原文依据才能选。\n**② 定位**：第 1 段：“I want to read her bedtime stories one day”；第 2 段：“Carlos began learning to read at the age of 36”“But he kept going”；第 3 段：“he even started sharing his reading journey on social media”“I realized my story might help someone else feel less alone”；第 4 段：“He reads to his daughter every night”。\n**③ 推理**：caring（有爱心的、关心他人的）：为了将来能给女儿读睡前故事而学认字，现在每晚给女儿读书；还希望自己的故事能让别人“feel less alone”，并为成年学习者分享技巧 → caring 成立。brave（勇敢的）：36 岁才从图画书学起，想放弃时坚持下来；还把曾经让他尴尬到要撒谎的“不会阅读”公开分享到网上 → brave 成立。两个词都有依据，选 B。\n**④ 排除**：A 项 Shy but polite——shy（害羞）与他公开分享、做读书直播相反。C 项 Kind but strict——strict（严格）文中没有任何体现，无中生有。D 项 Active and honest——honest（诚实）与“he often lied about his reading ability”矛盾。\n**结论**：Carlos 既有爱心又勇敢。官方答案：B。",
           "handout": {
             "core": "性格题要从人物的言行中找证据，每个形容词都要有原文支撑。",
             "trap": "D 项 honest 与他过去撒谎的细节矛盾，active 也缺少直接依据。",
@@ -1423,7 +1423,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "主旨大意 · 文章寓意",
-          "analysis": "Carlos 38 岁，36 岁才开始学认字，经过坚持不懈的努力，不仅能读书，还帮助了很多人。文章想告诉我们“活到老，学到老，学习永远不晚”，即 D 项“It's never too late to learn.”。A 项“时不我待”、B 项“金窝银窝不如自己的草窝”、C 项“凡事都有两面性”都与文章主旨不符。官方答案：D。",
+          "analysis": "**① 读题**：主旨大意（文章寓意）题。要概括整个故事想说明的道理，四个选项是四句谚语。\n**② 定位**：全文主线：第 1 段 Carlos 多年来“being able to read only a few simple words”→ 第 2 段“Carlos began learning to read at the age of 36”，一年后“he could read full paragraphs without help”→ 第 3 段他的分享激励了很多人 → 第 4 段他过上了自己想要的生活。\n**③ 推理**：原文信息 1：他 36 岁才开始学认字（起步很晚）+ 原文信息 2：坚持一年就能独立读完整段文字，还帮助了别人 → 结论：学习什么时候开始都不晚 = 选项 D It's never too late to learn（学习永远不嫌晚；活到老，学到老）。\n**④ 排除**：A 项 Time waits for no man（时不我待）——强调抓紧时间，而本文强调“开始得晚也能成功”，不符合主旨。B 项 East or west, home is best（金窝银窝不如自己的草窝）——讲家最好，文章没有比较各地。C 项 Each coin has two sides（凡事都有两面性）——文章没有讨论事物的利弊两面。\n**结论**：故事告诉我们学习永远不晚。官方答案：D。",
           "handout": {
             "core": "寓意题抓人物经历的核心：年龄（36 岁）+ 结果（学会读书并帮助他人）。",
             "trap": "不要只看到“家庭”就选 B 项，文章的核心是学习。",
@@ -1883,7 +1883,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 新发现",
-          "analysis": "第一段：“However, scientists have recently uncovered something that goes against the long-standing idea: jaguars can actually \"meow\", much like small house cats.” 冒号后面就是新发现的内容，即 B 项“They can meow like house cats.”。C 项“大声咆哮”正是被推翻的旧观点；A、D 两项文中没有提到。官方答案：B。",
+          "analysis": "**① 读题**：细节理解题。问关于美洲虎的“新发现”→ 找 discovery / uncovered / found 等词所在的句子。\n**② 定位**：第 1 段第 2 句：“However, scientists have recently uncovered something that goes against the long-standing idea: jaguars can actually \"meow\", much like small house cats.”（然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和家里的小猫非常相似。）\n**③ 推理**：recently uncovered（最近发现）= 题干 new discovery；冒号后面就是发现的具体内容。原文 can actually \"meow\", much like small house cats = 选项 B can meow like house cats。\n**④ 排除**：C 项 They roar loudly to communicate——这是第 1 段第 1 句“It is widely believed that big cats are often seen roaring loudly”的旧观念，However 之后正是要推翻它，与原文相反。A 项 They live differently in the wild——文中没有说美洲虎的生活方式不同，无中生有。D 项 They stay top in power in nature——第 1 段只说美洲虎是“one of the Amazon's most powerful animals”，这是背景介绍而不是新发现，而且“处于顶端”也超出了 one of 的范围。\n**结论**：新发现是美洲虎能像家猫一样喵喵叫。官方答案：B。",
           "handout": {
             "core": "However 之后是作者真正要说的新观点，冒号后面是具体内容。",
             "trap": "C 项 roar loudly 是开头提到的“普遍看法”，不是新发现。",
@@ -1919,7 +1919,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 研究方法",
-          "analysis": "第二段：“Researchers ... set up cameras in the wide Pantanal wetlands and surrounding forests ... Over the course of two years, the cameras filmed uncommon scenes ...” 研究人员在野外架设相机，拍摄两年，通过分析拍到的视频来研究美洲虎，选 B 项“By examining the videos.”。A 项错误，研究在野外而不是实验室进行；C 项喂养幼崽、D 项看美洲虎电影文中都没有提到。官方答案：B。",
+          "analysis": "**① 读题**：细节理解（研究方法）题。问科学家怎样研究美洲虎 → 找以 Researchers 开头、介绍研究过程的第 2 段。\n**② 定位**：第 2 段第 1–2 句：“Researchers from Brazil and the US set up cameras in the wide Pantanal wetlands and surrounding forests ...”“Over the course of two years, the cameras filmed uncommon scenes of mother jaguars and their babies communicating in their natural homes.”（研究人员在广阔的潘塔纳尔湿地及周边森林里架设了摄像机……在两年的时间里，这些摄像机拍下了美洲虎妈妈和幼崽在自然栖息地中相互交流的罕见画面。）\n**③ 推理**：set up cameras（架设摄像机）+ the cameras filmed ... scenes（拍下画面）→ 得到了视频资料；紧接着一句“What they found was unexpected”，说明他们的发现来自对这些画面的观察分析 → 选项 B By examining the videos（通过研究视频）。\n**④ 排除**：A 项 By doing lab research——摄像机架在野外的湿地和森林，拍的是 in their natural homes（自然栖息地）的画面，不是在实验室，与原文相反。C 项 By feeding baby jaguars——文中没有提到喂养，无中生有。D 项 By watching jaguar movies——movies 指电影，原文是研究人员自己在野外拍摄的画面，偷换概念。\n**结论**：科学家通过研究野外摄像机拍下的视频来研究美洲虎。官方答案：B。",
           "handout": {
             "core": "set up cameras + filmed → 研究视频。",
             "trap": "D 项 movies 与 videos 字面相近，但意思完全不同。",
@@ -1955,7 +1955,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因目的",
-          "analysis": "第二段：“mother jaguars were making soft meowing sounds to call their young ... helped them find each other in thick woods”；第三段：“these meowing sounds are short, soft, and meant for close communication — perfect for keeping a family unit together”。可见母美洲虎发出轻柔的声音是为了和幼崽近距离交流，选 D 项。A、C 两项是“roar”（咆哮）的作用（showing power or preventing enemies）；B 项错误，喵喵叫是对环境的适应（adaptation），而不是去改变环境；而且文中说这种声音“without inviting unwanted attention”，正好是为了避免引起其他动物注意。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（目的）题。问美洲虎妈妈为什么发出轻柔的声音 → 找 soft meowing sounds 及其后表示目的的 to do / meant for。\n**② 定位**：第 2 段：“mother jaguars were making soft meowing sounds to call their young. The babies answered with similar meows, creating a gentle exchange that helped them find each other in thick woods.”（美洲虎妈妈发出轻柔的喵喵声，用来呼唤自己的幼崽。幼崽们也用相似的喵喵声回应，形成一种温柔的“对话”，帮助它们在茂密的树林中找到彼此。）第 3 段：“these meowing sounds are short, soft, and meant for close communication — perfect for keeping a family unit together”（这些喵喵声短促、轻柔，专门用于近距离交流——非常适合让一家子聚在一起）。\n**③ 推理**：to call their young（呼唤幼崽）+ meant for close communication（用于近距离交流）+ keeping a family unit together（让一家子在一起）→ 目的就是和幼崽保持紧密联系 = 选项 D To connect closely with their young。\n**④ 排除**：A 项 To show their great power、C 项 To warn dangerous enemies——第 3 段说“the far-carrying roar showing power or preventing enemies”，显示力量、防范敌人是“吼声”的作用，不是喵喵声的作用，张冠李戴；况且喵喵声恰恰是为了“without inviting unwanted attention from other animals”（不招来其他动物的注意）。B 项 To change their living environment——原文说这种行为是“a natural adaptation to the environment”（对环境的自然适应），是适应环境而不是改变环境，与原文相反。\n**结论**：美洲虎妈妈发出轻柔的声音是为了和幼崽紧密联系。官方答案：D。",
           "handout": {
             "core": "meant for close communication = connect closely with their young。",
             "trap": "注意区分 roar 与 meow 两种声音的不同作用。",
@@ -1991,7 +1991,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "段落理解 · 对比信息",
-          "analysis": "第四段：“While lions, tigers, and leopards are physically unable to meow because of the differences in their vocal anatomy, jaguars appear to have kept this ability.” 狮子、老虎、豹子不能喵喵叫，而美洲虎保留了这种能力，说明美洲虎在发声能力上与其他大型猫科动物不同，选 C 项。A 项与“The discovery has greatly excited wildlife scientists.”矛盾；B 项与最后一段“how much we still have to learn”矛盾；D 项与“physically unable to meow”矛盾。官方答案：C。",
+          "analysis": "**① 读题**：段落细节题，范围限定在第 4 段 → 把四个选项逐一回第 4 段核对。\n**② 定位**：第 4 段第 3 句：“While lions, tigers, and leopards are physically unable to meow because of the differences in their vocal anatomy, jaguars appear to have kept this ability ...”（狮子、老虎和豹子由于发声器官结构上的差异，在生理上无法发出喵喵声，而美洲虎似乎保留了这种能力……）\n**③ 推理**：While 表对比：狮子、老虎、豹子 unable to meow ↔ 美洲虎 have kept this ability → 美洲虎在发声能力上与其他大型猫科动物不同 = 选项 C Jaguars differ from other big cats in vocal ability（vocal 意为“发声的”）。\n**④ 排除**：A 项 Jaguars' meowing behavior has no special value——第 4 段首句“The discovery has greatly excited wildlife scientists.”，并指出这是“the first time such behavior has been scientifically recorded in jaguars”，与原文相反。B 项 Scientists have fully understood jaguars' growth——第 4 段只是用 perhaps 推测这种能力的来源（“perhaps pointing to a gradual development or a special life skill”），并没有完全弄清，fully 过于绝对；第 5 段还说“how much we still have to learn”。D 项 Lions and tigers can also meow from time to time——与“physically unable to meow”相反。\n**结论**：第 4 段说明美洲虎的发声能力与其他大型猫科动物不同。官方答案：C。",
           "handout": {
             "core": "While 表对比：其他大猫不能 ↔ 美洲虎能。",
             "trap": "D 项把原文的“不能”偷换成“偶尔能”。",
@@ -2027,7 +2027,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "主旨大意 · 写作目的",
-          "analysis": "全文围绕一个最新发现展开：“scientists have recently uncovered ...”，并强调“this is the first time such behavior has been scientifically recorded in jaguars”。作者的目的是分享关于美洲虎的新知识，选 C 项“To share fresh facts about jaguars.”。A 项文中没有呼吁保护美洲虎；B 项比较只出现在第四段，是局部内容；D 项错误，相机拍摄只是本次研究用到的方法，文章没有介绍新的研究方法。官方答案：C。",
+          "analysis": "**① 读题**：主旨大意（写作目的）题。要看全文主要在做什么，而不是某一段的细节。\n**② 定位**：第 1 段：“scientists have recently uncovered something ... jaguars can actually \"meow\"”“This surprising discovery ...”；第 4 段：“this is the first time such behavior has been scientifically recorded in jaguars”；第 5 段：“This finding not only deepens our understanding of jaguar behaviors ...”。\n**③ 推理**：第 1 段提出新发现 → 第 2 段讲怎样发现的 → 第 3 段解释这种叫声的作用 → 第 4 段讲发现的意义以及美洲虎与其他大猫的区别 → 第 5 段总结启示。全文围绕“美洲虎会喵喵叫”这一最新发现展开：recently uncovered / first time / this finding = 选项 C fresh facts（新的事实）。所以写作目的是分享关于美洲虎的新知识。\n**④ 排除**：A 项 To remind us to protect jaguars——文中没有呼吁保护美洲虎，无中生有。B 项 To compare jaguars with other cats——比较只出现在第 4 段的一句话中，以偏概全。D 项 To offer new ways to study jaguars——架设摄像机只是本次研究用到的手段，文章并没有介绍新的研究方法，偷换概念。\n**结论**：本文的目的是分享关于美洲虎的新发现。官方答案：C。",
           "handout": {
             "core": "写作目的题：看全文反复强调的内容（recently / first time → 新发现）。",
             "trap": "B、D 两项都只对应文章局部信息，以偏概全。",
@@ -2478,7 +2478,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "篇章结构 · 段落展开方式",
-          "analysis": "第一段先写小兔子在后院自由奔跑、尘土飞扬，接着写“A human child acting this way would probably be made by their parents to clean up the yard and stay indoors.”（如果是人类孩子这样做，很可能会被父母要求打扫院子、待在屋里），最后感叹“If only more children could be as lucky as rabbits.”。作者把兔子和孩子的遭遇放在一起对比，选 B 项“By making comparisons.”。A 项举例、C 项解释原因、D 项介绍研究都不是本段的写法，研究数据出现在第二段。官方答案：B。",
+          "analysis": "**① 读题**：篇章结构题。问第 1 段的展开方式 → 看第 1 段写了哪几个对象、它们之间是什么关系。\n**② 定位**：第 1 段先写小兔子：“Most of the time, it runs around sharply and rushes into corners so wildly that dirt flies up in messy circles.”；再写人类孩子：“A human child acting this way would probably be made by their parents to clean up the yard and stay indoors.”（如果一个人类小孩这样做，很可能会被父母逼着把院子打扫干净，并待在屋里。）最后：“If only more children could be as lucky as rabbits.”（要是有更多孩子能像兔子一样幸运就好了。）\n**③ 推理**：兔子可以随意奔跑、弄得尘土飞扬（自由）↔ 孩子做同样的事会被父母罚去打扫、关在屋里（不自由）；as lucky as rabbits 直接点明两者的对照 → 本段用的是对比的写法 = 选项 B By making comparisons。\n**④ 排除**：A 项 By giving examples——本段没有列举事例去证明某个观点，兔子的作用是和孩子形成对照。C 项 By explaining reasons——本段没有解释原因，原因在第 3 段（“This situation does not happen by chance.”）。D 项 By presenting a research——研究数据（世界卫生组织的报告）出现在第 2 段，不在第 1 段。\n**结论**：第 1 段通过兔子和孩子的对比展开。官方答案：B。",
           "handout": {
             "core": "兔子 vs. 孩子 + as lucky as → 对比。",
             "trap": "兔子不是“例子”，而是用来和孩子作对比的对象。",
@@ -2514,7 +2514,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "词义猜测 · 构词法 + 上下文",
-          "analysis": "构词法：in-（不）+ sufficient（足够的）= 不足够的。上下文：前一句说“most young people today aren't able to enjoy such freedom of movement”（大多数年轻人不能自由活动），后面又说长时间不动的年轻人越来越多，可知 81% 的青少年“运动不足”，选 B 项“Not enough.”。官方答案：B。",
+          "analysis": "**① 读题**：词义猜测题。问划线词 insufficient 的意思 → 用“构词法 + 上下文”两条线索。\n**② 定位**：第 2 段：“In fact, most young people today aren't able to enjoy such freedom of movement. The World Health Organization reports that 81 percent of teenagers around the world take insufficient exercise, and it adds that the number of young people who stay still for long hours usually goes up with economic growth.”（事实上，如今大多数年轻人都没法像这样自由自在地活动。世界卫生组织报告称，全世界 81% 的青少年运动量不足；该组织还补充说，长时间静坐不动的年轻人数量通常会随着经济的增长而上升。）\n**③ 推理**：线索 1（构词法）：in-（表否定，“不”）+ sufficient（足够的）= 不足够的。线索 2（上文）：most young people ... aren't able to enjoy such freedom of movement（大多数年轻人不能自由活动）。线索 3（下文）：the number of young people who stay still for long hours ... goes up（长时间不动的年轻人越来越多）。三条线索都指向“运动量不够”→ insufficient = Not enough。\n**④ 排除**：把其余选项代入原句：A 项 Very safe（“81% 的青少年进行非常安全的运动”）、C 项 Quite popular（“很受欢迎的运动”）、D 项 Never boring（“从不无聊的运动”）都与上下文“缺少活动”的意思不符。\n**结论**：insufficient 意为“不足的”。官方答案：B。",
           "handout": {
             "core": "insufficient = not enough；in- 是表示否定的前缀。",
             "trap": "猜词题要把选项代回原句，检查是否与上下文一致。",
@@ -2550,7 +2550,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "段落大意 · 段首句",
-          "analysis": "第三段首句“This situation does not happen by chance.”（这种情况不是偶然发生的），接着讲原因：很多孩子去不了树林、田野等开阔场地；有些父母不允许孩子做这类活动；美国的父母出于安全担忧和社会规范，常常阻止孩子“野玩”。整段都在讲孩子缺少自由活动的原因，选 A 项。B 项辅导功课文中没有提到；C 项与“fail to reach woods, fields, and other open spaces”不符；D 项安全问题只是原因之一，以偏概全。官方答案：A。",
+          "analysis": "**① 读题**：段落大意题，范围是第 3 段 → 先看段首句，再看全段是否围绕它展开。\n**② 定位**：第 3 段首句：“This situation does not happen by chance.”（这种情况并不是偶然发生的。）This situation 指第 2 段所说的“年轻人缺少自由活动、运动不足”。\n**③ 推理**：首句说“不是偶然的”→ 后面必然讲原因：原因 1“Many children fail to reach woods, fields, and other open spaces”（去不了树林、田野等开阔场地）；原因 2“others are not allowed to do such activities by their parents”（父母不允许）；原因 3 美国父母出于“safety worries or the influence of social standards”（安全担忧或社会规范的影响）阻止孩子“wild play”；最后指出这种对安静的偏爱可能让人误以为“不活动更好”。全段 = 孩子缺少自由活动的原因 = 选项 A Why children are short of free movement（be short of 缺少）。\n**④ 排除**：B 项 How parents help with kids' schoolwork——文中没有提到辅导功课，无中生有。C 项 Where children play in open public places——原文说孩子们恰恰“fail to reach”开阔场地，而 waiting rooms、subways 等公共场所是要求孩子保持安静的地方，与原文相反。D 项 What safety problems kids face outdoors——原文只提到父母的 safety worries，是原因之一，并没有讲孩子在户外遇到哪些安全问题，以偏概全。\n**结论**：第 3 段讲孩子缺少自由活动的原因。官方答案：A。",
           "handout": {
             "core": "段首句 + 段内列举 → 本段讲“为什么”。",
             "trap": "D 项 safety 只是原因之一（safety worries），不能概括全段。",
@@ -2586,7 +2586,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 益处",
-          "analysis": "第四段：“active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.” stay on task 意为“专注于手头的任务”，即注意力控制得更好，选 C 项“Better attention control.”。A 项把原文“lower future risk of being overweight or developing illnesses”（超重、生病的风险更低）偷换成“危险的风险更低”；B 项文中没有提到；D 项“完全预防疾病”说得太绝对，原文只说风险更低。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。问第 4 段中好动的孩子能得到什么好处 → 在第 4 段找写 active kids 的句子，逐项比对。\n**② 定位**：第 4 段第 1 句：“Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.”（研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更能专注于手头的任务。）\n**③ 推理**：stay on task 意为“专注于手头的任务、不分心”。原文 more likely to stay on task = 选项 C Better attention control（注意力控制得更好）。\n**④ 排除**：A 项 A lower risk of danger——原文是“a lower future risk of being overweight or developing illnesses”（超重、患病的风险更低），把“超重、患病”偷换成了“危险”。B 项 Great housework skills——文中没有提到家务，无中生有。D 项 Full prevention of illness——原文只说患病风险“更低”（lower risk），full prevention（完全预防）过于绝对。\n**结论**：好动的孩子注意力更集中。官方答案：C。",
           "handout": {
             "core": "stay on task = 专注 = better attention control。",
             "trap": "D 项 full prevention 过于绝对，原文是 lower risk。",
@@ -2622,7 +2622,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "文章用兔子引出话题，接着用数据说明青少年运动不足，分析原因，说明运动对孩子的好处，最后建议父母给孩子更多自由。全文的中心是“孩子需要更多自由玩耍的空间”，选 C 项“Kids Need More Freedom to Play”。A 项兔子只是引子；B 项社会规范只是原因之一；D 项提高成绩只是运动的好处之一。官方答案：C。",
+          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要覆盖全文、体现作者观点，不能只对应某一段。\n**② 定位**：各段要点：第 1 段兔子自由奔跑 vs. 孩子被管束，“If only more children could be as lucky as rabbits.”；第 2 段 81% 的青少年运动不足；第 3 段分析原因；第 4 段运动的好处；第 5 段：“Thankfully, providing kids with more freedom doesn't cost much money.”（值得庆幸的是，给孩子更多的自由并不需要花很多钱。）\n**③ 推理**：引出话题（兔子与孩子）→ 提出问题（运动不足）→ 分析原因 → 说明好处 → 给出建议（给孩子更多自由），层层推进，中心是“孩子需要更多自由活动、玩耍的机会”；第 5 段的 providing kids with more freedom 与选项 C 意思一致 → C Kids Need More Freedom to Play。\n**④ 排除**：A 项 Little Rabbits Want Protection——兔子只是第 1 段引出话题的引子，文中也没说兔子需要保护。B 项 The Influence of Social Standards——社会规范只是第 3 段提到的原因之一，以偏概全。D 项 Ways to Improve Teenagers' Grades——成绩更好只是第 4 段提到的好处之一，以偏概全。\n**结论**：最佳标题是“孩子需要更多自由玩耍”。官方答案：C。",
           "handout": {
             "core": "标题题要能覆盖全文，并点出作者观点。",
             "trap": "开头的引子（兔子）和局部细节（社会规范、成绩）都不能作标题。",
@@ -3094,7 +3094,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "七选五 · 段首句与指代衔接",
-          "analysis": "空后一句“Such bad memories may remain in our minds for long”中的 Such bad memories（这样不好的回忆）需要前文有一个“具体的经历”可以指代。第一段说被拒绝很伤人，B 项“Most people have been turned down before.”（大多数人都曾被拒绝过）正好引出“被拒绝的经历”，而 turned down 就是 refused 的同义表达。A 项讲“礼貌地拒绝别人”，话题方向相反；D 项讲“嫉妒别人拥有的东西”，与被拒绝无关。官方答案：B。",
+          "analysis": "**① 空格位置**：第 2 段段首，是本段的总起句：既要承接第 1 段“被拒绝很伤人”，又要引出本段对这种痛苦的说明。\n**② 线索**：空前（第 1 段）：“Rejection, or being refused, hurts a lot.”（被拒绝是非常伤人的。）空后：“Such bad memories may remain in our minds for long ...”（这样糟糕的记忆可能会在我们心中留存很久……）——Such bad memories 是指代，要求空格句先提到一段具体的“经历”，后文才能称它为 memories。\n**③ 代入验证**：B 项“Most people have been turned down before.”（大多数人以前都被拒绝过。）turned down = refused，与第 1 段关键词同义复现；“以前被拒绝过”是一段经历，正好被下一句的 Such bad memories 指代。连读：大多数人以前都被拒绝过。这样糟糕的记忆可能会在我们心中留存很久……前后衔接自然。\n**④ 排除**：A 项“We should refuse others in a polite way.”（我们应该礼貌地拒绝别人）讲“拒绝别人”，与本文“被别人拒绝”方向相反，也引不出 bad memories。D 项“Many of us worry too much about what others have.”（担心别人拥有什么）与被拒绝无关。G 项虽含 being refused，但讲“逃避被拒绝会不敢冒险”，是第 4 段的话题，不能被 Such bad memories 指代。\n**结论**：第 41 空填 B，引出“被拒绝的经历”。官方答案：B。",
           "handout": {
             "core": "Such bad memories 回指 B 项中被拒绝的经历；turn down = refuse。",
             "trap": "A 项 refuse others 是“拒绝别人”，本文讲的是“被别人拒绝”，主被动方向相反。",
@@ -3111,7 +3111,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 代词指代与上下文复现",
-          "analysis": "空前说被排斥时“you will suddenly feel cold and lonely, like being forced out of a forest camp to face wild dangers”，空后说“Long ago, our ancestors depended on group warmth to stay alive.”。C 项“This natural feeling comes from ancient times.”中 This natural feeling 指代前面“又冷又孤独的感受”，ancient times 又与后文 Long ago, our ancestors 对应，承上启下。官方答案：C。",
+          "analysis": "**① 空格位置**：第 3 段段中，夹在“被冷落时的感受”和“祖先的生存方式”之间，起承上启下的作用。\n**② 线索**：空前：“When you are socially left out, you will suddenly feel cold and lonely, like being forced out of a forest camp to face wild dangers.”（当你在社交中被冷落时，你会突然感到冰冷和孤独……）空后：“Long ago, our ancestors depended on group warmth to stay alive.”（很久以前，我们的祖先依靠群体的温暖才得以生存。）空格句要同时连接“这种感受”和“很久以前的祖先”。\n**③ 代入验证**：C 项“This natural feeling comes from ancient times.”（这种自然的感受源自远古时代。）This natural feeling 指代空前的 feel cold and lonely（承上）；ancient times 与空后的 Long ago, our ancestors 对应（启下），并回答了段首问题“Why does rejection hit so hard?”。连读：被冷落时你会觉得又冷又孤独……这种自然的感受源自远古时代。很久以前，我们的祖先依靠群体的温暖生存……逻辑完整。\n**④ 排除**：F 项“But we still have a strong wish for care and protection from others.”用 But 表转折，still（仍然）要求前面先说“情况已经变了”，空前并没有这样的内容，它应放在第 43 空。B 项（大多数人被拒绝过）、G 项（逃避被拒绝）都引不出后面关于祖先的内容。\n**结论**：第 42 空填 C，承上启下。官方答案：C。",
           "handout": {
             "core": "This natural feeling ↔ cold and lonely；ancient times ↔ Long ago, our ancestors。",
             "trap": "七选五中带 This / Such / It 的句子，一定要先确认前文有可以指代的对象。",
@@ -3128,7 +3128,7 @@ window.JINAN_PAPERS.push({
           "answer": "F",
           "score": 2,
           "knowledgePoint": "七选五 · 转折关系",
-          "analysis": "空前说“Things have changed over time. People today won't usually have to face such dangers.”（时代变了，现代人通常不必面对那样的危险）。F 项“But we still have a strong wish for care and protection from others.”用 But 转折：虽然危险不在了，但我们仍然渴望得到别人的关心和保护——这正解释了为什么被拒绝在今天依然很痛苦，与第二段开头的问题“Why does rejection hit so hard?”呼应。官方答案：F。",
+          "analysis": "**① 空格位置**：第 3 段段尾，是本段的总结句，要回到段首问题“Why does rejection hit so hard?”。\n**② 线索**：空前：“Things have changed over time. People today won't usually have to face such dangers.”（随着时间推移，情况已经变了。如今的人们通常不必再面对这样的危险。）——按这个说法，被拒绝似乎不该再那么痛，所以空格处需要一个转折，说明为什么今天被拒绝仍然很痛。\n**③ 代入验证**：F 项“But we still have a strong wish for care and protection from others.”（但我们仍然强烈渴望得到他人的关爱和保护。）But 与空前“危险已经不存在”构成转折；still 对应 Things have changed（虽然变了，但仍然……）；care and protection 呼应上文的 group warmth（群体的温暖）。连读：如今的人们通常不必再面对这样的危险，但我们仍然强烈渴望得到他人的关爱和保护——所以被拒绝依然让人很痛。\n**④ 排除**：E 项（试着应对困难）、G 项（逃避被拒绝会不敢冒险）讲的是应对方法和后果，属于第 4、5 段的话题，放在这里与“原因”脱节；A、D 两项与本段无关。\n**结论**：第 43 空填 F，转折并总结本段。官方答案：F。",
           "handout": {
             "core": "不再有危险 → But 仍然渴望被关心保护：转折 + 照应段首问题。",
             "trap": "F 项的 But 和 still 是关键标志词，要与前句的 won't usually 形成对比。",
@@ -3145,7 +3145,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "score": 2,
           "knowledgePoint": "七选五 · 因果关系",
-          "analysis": "空前说“the fear of being refused hurts us far more than such experience itself”（对被拒绝的恐惧比被拒绝本身伤害更大），空后说“As a result, our social world will become smaller and smaller.”（结果，我们的社交圈会越来越小）。G 项“If we always avoid being refused, we'll gradually not dare to take risks.”（如果总是逃避被拒绝，我们会渐渐不敢冒险）是“原因”，“社交圈越来越小”是它导致的“结果”，因果链完整。官方答案：G。",
+          "analysis": "**① 空格位置**：第 4 段段中，夹在“恐惧比被拒绝本身更伤人”和“As a result, ...”之间，需要写出导致后果的“原因”。\n**② 线索**：空前：“However, it is not wise to keep away from rejection all the time in modern life. In fact, the fear of being refused hurts us far more than such experience itself.”（一味躲避被拒绝并不明智；对被拒绝的恐惧比被拒绝本身伤害更大。）空后：“As a result, our social world will become smaller and smaller.”（结果，我们的社交圈会变得越来越小。）As a result 表结果，所以空格句必须是导致“社交圈变小”的原因。\n**③ 代入验证**：G 项“If we always avoid being refused, we'll gradually not dare to take risks.”（如果我们总是逃避被拒绝，就会渐渐不敢去冒险。）avoid being refused 复现空前的 keep away from rejection / the fear of being refused；因果链：总是逃避被拒绝 → 渐渐不敢冒险 → As a result 社交圈越来越小，逻辑完整。\n**④ 排除**：E 项“Instead of being defeated by difficulty, we can try to manage it.”是积极的建议，后面不能接“社交圈越来越小”这样的消极结果；A 项（礼貌地拒绝别人）讲的是拒绝别人，与本段无关。\n**结论**：第 44 空填 G，交代原因。官方答案：G。",
           "handout": {
             "core": "空后有 As a result 时，空格处填“原因”。",
             "trap": "注意 G 项 avoid being refused 与本段首句“keep away from rejection”的复现关系。",
@@ -3163,7 +3163,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 并列建议与段落主题",
-          "analysis": "最后一段给出建议：“we should step out of our comfort zone, bravely try new things and learn to accept failure.”，空后说“We are fully able to overcome the fear of being refused”。E 项“Instead of being defeated by difficulty, we can try to manage it.”（与其被困难打败，不如试着应对它）延续“勇敢面对、接受失败”的积极态度，并引出后句“我们完全能够克服恐惧”。官方答案：E。",
+          "analysis": "**① 空格位置**：第 5 段（末段）段中，在具体建议之后、全文总结句之前，起承上启下的作用。\n**② 线索**：空前：“Meanwhile, we should step out of our comfort zone, bravely try new things and learn to accept failure.”（同时，我们应该走出舒适区，勇敢地尝试新事物，并学会接受失败。）空后：“We are fully able to overcome the fear of being refused, and this small change will surely bring us unexpected positive results.”（我们完全有能力克服对被拒绝的恐惧……）空格句应延续积极应对的态度，并引出“我们完全能够克服”。\n**③ 代入验证**：E 项“Instead of being defeated by difficulty, we can try to manage it.”（我们可以试着去应对困难，而不是被它打败。）difficulty 概括了上文的 failure 等困难，try to manage it 与 learn to accept failure 态度一致；we can try ... 又自然引出 We are fully able to overcome ...（从“可以试着应对”到“完全能够克服”，语气层层加强）。\n**④ 排除**：A 项“We should refuse others in a polite way.”虽然也是建议句，但讲的是“拒绝别人”，而本文讲的是如何面对“被别人拒绝”，话题偏离；D 项“Many of us worry too much about what others have.”与被拒绝无关。A、D 是本题的两个多余选项。\n**结论**：第 45 空填 E，承上启下。官方答案：E。",
           "handout": {
             "core": "accept failure → manage difficulty → overcome the fear：态度一致、层层推进。",
             "trap": "A、D 两项与全文“直面被拒绝”的主题无关，是本题的两个多余选项。",
@@ -3764,7 +3764,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 转折照应",
-          "analysis": "Li Jian 问“How did you feel?”（你感觉怎么样？），所以答语应该说感受。空后的“But it was a wonderful try!”用 But 转折，前面应该是一种不太好的感受，C 项“I was a bit nervous.”（我有点紧张）与“但这是一次很棒的尝试”形成转折。D 项“It was a great success.”与 But 后面的内容不构成转折；A、B 两项与感受无关。官方答案：C。",
+          "analysis": "**① 空格位置**：对话第 2 轮，是于师傅的答句，回答 Li Jian 的问题“How did you feel?”（您感觉怎么样？）。\n**② 线索**：空前问“感受”→ 答句应说出一种感受；空后“But it was a wonderful try!”（不过这是一次很棒的尝试！）——But 表转折，说明空格里是一种不太好的感受，与“很棒的尝试”相对。\n**③ 代入验证**：C 项“I was a bit nervous.”（我有点紧张。）连读：“您感觉怎么样？”——“我有点紧张。不过这是一次很棒的尝试！”先说负面感受，再用 But 转向正面评价，问答对应、转折通顺。\n**④ 排除**：D 项“It was a great success.”是正面评价，与 But 后面的 wonderful try 同向，构不成转折；A 项“I got up very late.”（我起得很晚）、B 项“It was a quiet village.”（那是个安静的村子）都没有回答“感觉怎么样”。\n**结论**：第 46 处说感受并与 But 形成转折。官方答案：C。",
           "handout": {
             "core": "How did you feel? → 回答感受；But 前后意思相反。",
             "trap": "D 项意思正面，与 But 后的 wonderful try 同向，不能构成转折。",
@@ -3799,7 +3799,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "情景交际 · 根据答语反推问句",
-          "analysis": "答语“About 300 pieces. They were sold out in just one hour.”（大约 300 件，一个小时就卖完了）回答的是数量，前文又提到“some even bought your artworks”，所以问句应为“你卖了多少件？”，选 A 项“How many did you sell?”。B 项问哪件最好、C 项问工具、D 项问老师，都与答语不符。官方答案：A。",
+          "analysis": "**① 空格位置**：对话第 3 轮，是 Li Jian 的问句；空后是于师傅的回答，可以根据答语反推问句。\n**② 线索**：空前：“Over 20,000 people saw it and some even bought your artworks.”（有两万多人观看，有些人甚至买了您的作品。）空后答语：“About 300 pieces. They were sold out in just one hour.”（大约 300 件。仅仅一个小时就卖光了。）——答的是数量，所以问句要问“卖了多少件”。\n**③ 代入验证**：A 项“How many did you sell?”（您卖出了多少件？）How many 问数量 ↔ About 300 pieces 答数量；sell 与前文 bought、后文 sold out 前后呼应。连读：“有些人甚至买了您的作品。您卖出了多少件？”——“大约 300 件，一个小时就卖光了。”\n**④ 排除**：B 项“Which piece was the best?”（哪件最好？）应回答具体某一件；C 项“What tools did you need?”（需要什么工具？）应回答工具；D 项“Who taught you to make them?”（谁教您做的？）应回答人。都与“About 300 pieces”对不上。\n**结论**：答语是数量，问句用 How many。官方答案：A。",
           "handout": {
             "core": "答语是数量 → How many 提问。",
             "trap": "根据答语反推问句是补全对话最常用的方法。",
@@ -3834,7 +3834,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 一般疑问句与答语对应",
-          "analysis": "答语“Yes, quite a few! And many people said they would come to our village to learn and relax next holiday.”说明问句是一般疑问句，答案是“相当多”的人，而且后面接着说很多人要来村里学习——可见问的是“你涨粉了吗？”，选 B 项“Did you get more fans?”。A 项“全部完成了吗”不能用 quite a few 回答；C、D 两项与下文无关。官方答案：B。",
+          "analysis": "**① 空格位置**：对话第 5 轮，是 Li Jian 的问句；从答语开头的 Yes 可知是一般疑问句。\n**② 线索**：空后答语：“Yes, quite a few! And many people said they would come to our village to learn and relax next holiday.”（是的，还不少呢！而且很多人说下个假期要来我们村学习、放松一下。）——Yes 说明问句是一般疑问句；quite a few（相当多）说明问的是可数的人或物多不多；后面接着说很多人要来村里，说明谈论的是关注他的“人”。\n**③ 代入验证**：B 项“Did you get more fans?”（您收获了更多粉丝吗？）连读：“您收获了更多粉丝吗？”——“是的，还不少呢！而且很多人说下个假期要来我们村学习、放松一下。”Yes 对应一般疑问句，quite a few 对应 more fans，“很多人要来村里”进一步说明粉丝变多了。\n**④ 排除**：A 项“Have you finished all?”（全都完成了吗？）不能用 quite a few（相当多）回答；C 项“Are you free tomorrow?”（您明天有空吗？）、D 项“Should you arrive earlier?”（您应该早点到吗？）都与后面“很多人要来村里”毫无关联。\n**结论**：问的是有没有收获更多粉丝。官方答案：B。",
           "handout": {
             "core": "Yes, quite a few! → 问可数的人或物，结合下文“很多人要来”锁定 fans。",
             "trap": "quite a few 意为“相当多”，不是“很少”。",
@@ -3869,7 +3869,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 发出邀请",
-          "analysis": "于师傅说“I will have another livestream next Saturday.”（下周六还有一场直播），Li Jian 回答“Of course! What can I do?”（当然！我能做点什么？），可见于师傅在邀请他参加，选 B 项“Would you like to come?”。A 项问看法，不能用 Of course 回答；C 项“为什么不自己做”与下文不符；D 项“你能理解我吗”与语境无关。官方答案：B。",
+          "analysis": "**① 空格位置**：于师傅这一轮话的结尾，后面是 Li Jian 的回答，所以空格应是能用“Of course!”来回答的问句。\n**② 线索**：空前：“I will have another livestream next Saturday.”（下周六我还要再做一场直播。）空后：“Of course! What can I do?”（当然愿意！我能做些什么呢？）——Li Jian 爽快答应，还问自己能帮什么忙，说明于师傅是在邀请他参加。\n**③ 代入验证**：B 项“Would you like to come?”（你愿意来吗？）Would you like to ...? 是发出邀请的句型，常用 Of course / Sure / I'd love to 回答。连读：“下周六我还要再做一场直播。你愿意来吗？”——“当然愿意！我能做些什么呢？”\n**④ 排除**：A 项“What do you think of it?”（你觉得它怎么样？）是问看法的特殊疑问句，不能用 Of course 回答；C 项“Why not do it by yourself?”（为什么不自己做呢？）与下文 Li Jian 问“我能做什么”矛盾；D 项“Can you understand me?”（你能理解我吗？）虽然能用 Of course 回答，但接不上“What can I do?”。\n**结论**：于师傅在邀请 Li Jian 来参加直播。官方答案：B。",
           "handout": {
             "core": "Would you like to ...? → Of course! / I'd love to.",
             "trap": "A 项 What do you think of it? 是特殊疑问句，不能用 Of course 回答。",
@@ -3903,7 +3903,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 下文 also 照应",
-          "analysis": "Li Jian 问“What can I do?”（我能做什么？），于师傅应该给他安排一项任务。空后 Li Jian 说“Cool! And I can also share short videos on TikTok.”，also 表明他要补充另一项任务，所以空格处也应是一项直播中的具体任务，D 项“You can answer online questions.”（你可以回答网友的提问）符合。A、B、C 三项都没有回答“能做什么”。官方答案：D。",
+          "analysis": "**① 空格位置**：对话中于师傅的答句，回答 Li Jian 的问题“What can I do?”（我能做些什么呢？）。\n**② 线索**：空前问“我能做什么”→ 答句应给 Li Jian 安排一项具体任务；空后：“Cool! And I can also share short videos on TikTok.”（太酷了！我还可以在 TikTok 上分享短视频。）——also（也、还）说明 Li Jian 是在于师傅安排的任务之外再补充一项，所以空格里也应该是一件和直播有关的具体任务。\n**③ 代入验证**：D 项“You can answer online questions.”（你可以在线回答网友的提问。）连读：“我能做些什么呢？”——“你可以在线回答网友的提问。”——“太酷了！我还可以在 TikTok 上分享短视频。”You can ... 正好回答 What can I do?；“在线答问”和“分享短视频”都是在网上帮忙，also 前后并列。\n**④ 排除**：A 项“It takes time to learn.”（学这个需要时间）、B 项“I want to learn different cultures.”（我想了解不同的文化）、C 项“You know a lot about this.”（你对此很了解）都没有回答“能做什么”，也接不上 Li Jian 的 also。\n**结论**：于师傅给 Li Jian 安排的任务是在线答问。官方答案：D。",
           "handout": {
             "core": "What can I do? → You can ...；下文 also 说明前面也是一项任务。",
             "trap": "C 项 You know a lot about this. 是夸奖，不是安排任务。",
@@ -4158,7 +4158,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "动词辨析 · break into pieces",
-          "analysis": "Heidi 坐在玻璃罐的盖子上，罐子突然“碎成”锋利的玻璃碎片。break into pieces 是固定搭配“碎成碎片”，后文“I described the broken glass”也照应了 broke。A 项 fell（掉落）、B 项 walked（走）不合逻辑；D 项 turned into 意为“变成”，不能描述突然碎裂。官方答案：C。",
+          "analysis": "**① 语境**：3 岁的 Heidi 坐在装日晒茶的大玻璃罐的盖子上，结果罐子突然出事，下一段她腿上被划了一道很深的口子。\n**② 空格要求**：空格是谓语动词（一般过去时），要与 into sharp pieces of glass（成为锋利的玻璃碎片）搭配。break into pieces 是固定搭配“碎成碎片”；后文“I described the broken glass”中的 broken 正是 break 的过去分词，前后呼应。\n**③ 逐项辨析**：A. fell 掉落、跌倒——罐子是被 Heidi 坐碎的，原文没有它从高处掉下来的情节；B. walked 走——罐子不会走，不合逻辑；C. broke 破碎——与 into pieces 构成 break into pieces，且有后文 broken glass 呼应；D. turned 转变——turn into 表示“变成”，侧重性质或形态的转变，不用来描写玻璃突然碎裂。只有 C 符合。\n**④ 代入验证**：But the jar suddenly broke into sharp pieces of glass.（可是罐子突然碎成了一块块锋利的玻璃碎片。）\n**结论**：填 broke（break into pieces 碎成碎片）。官方答案：C。",
           "handout": {
             "core": "break into (sharp) pieces 碎成碎片；后文 broken glass 呼应。",
             "trap": "D 项 turn into 表示“逐渐变成”，与 suddenly 和“碎裂”的情境不符。",
@@ -4193,7 +4193,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · 上下文复现",
-          "analysis": "腿上有一道很深的伤口（a deep cut on her leg），流出来的当然是血。“with + 名词 + doing”是独立主格结构，blood pouring out 意为“血流如注”。后文“the broken glass, blood and wait”和“a bloody accident”都复现了 blood。A 项 water、C 项 smoke、D 项 anger 都不合语境。官方答案：B。",
+          "analysis": "**① 语境**：罐子碎了，Heidi 尖叫起来，她的腿上有一道很深的伤口。\n**② 空格要求**：空格是名词，与后面的 pouring out（往外涌）构成“名词 + 现在分词”的独立主格结构（不带 with），表示伴随情况；前面的 with a deep cut on her leg 是“with + 名词 + 介词短语”的复合结构。由 a deep cut（很深的伤口）可知往外涌的是血。后文“I described the broken glass, blood and wait”和“a bloody accident”都复现了 blood。\n**③ 逐项辨析**：A. water 水——伤口不会涌出水；B. blood 血——与 deep cut 对应，且后文两次复现；C. smoke 烟——与受伤无关；D. anger 愤怒——抽象名词，不能从伤口里“涌出”。只有 B 符合。\n**④ 代入验证**：Heidi screamed with a deep cut on her leg, blood pouring out.（Heidi 尖叫起来，她的腿上划了一道很深的口子，鲜血直往外涌。）\n**结论**：填 blood（血）。官方答案：B。",
           "handout": {
             "core": "a deep cut → blood pouring out；后文 blood、bloody 两次复现。",
             "trap": "D 项 anger（愤怒）不能 pour out，而且与小孩受伤的情境不符。",
@@ -4228,7 +4228,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · 上下文复现",
-          "analysis": "到医院后“经过漫长的等待”，Anderson 医生才出现。后文作者回忆时说“I described the broken glass, blood and wait.”，wait 再次出现，直接锁定答案。A 项 rest（休息）、B 项 talk（谈话）、D 项 visit（拜访）都不符合在急诊等医生的情境。官方答案：C。",
+          "analysis": "**① 语境**：一家人急忙赶到医院，Heidi 一直在哭，作者在安慰她；经过很长时间的“……”之后，Anderson 医生才出现。\n**② 空格要求**：a long 后面接名词，After a long ______ 表示医生出现之前经历的一段过程。后文作者回忆时说“I described the broken glass, blood and wait.”，wait 原词复现，是最直接的线索。\n**③ 逐项辨析**：A. rest 休息——孩子在流血、哭闹，不可能是“休息”；B. talk 谈话——上文没有任何交谈的内容；C. wait 等待——在急诊等医生，且后文原词复现；D. visit 拜访——急忙赶去医院看急诊不是“拜访”。只有 C 符合。\n**④ 代入验证**：After a long wait, Dr. Anderson appeared, calm and friendly.（漫长的等待之后，Anderson 医生出现了，他沉着冷静，和蔼可亲。）\n**结论**：填 wait（等待）。官方答案：C。",
           "handout": {
             "core": "After a long wait 经过漫长的等待；后文 blood and wait 复现。",
             "trap": "完形填空要善用后文复现：作者回忆的三个细节就是 51、52、53 三空的答案。",
@@ -4263,7 +4263,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "副词辨析 · 语境态度",
-          "analysis": "伤口“pretty deep but not serious”（挺深但不严重），对受伤的孩子来说这是“幸运的”，选 D 项 Luckily。A 项 Exactly（确切地）、B 项 Certainly（当然）、C 项 Gradually（逐渐地）都不能表达庆幸的语气。官方答案：D。",
+          "analysis": "**① 语境**：医生一边讲笑话一边检查伤口，检查结果是伤口“pretty deep but not serious”（挺深但不严重）。\n**② 空格要求**：句首副词，修饰整个句子，表达作者对检查结果的态度。孩子受伤、全家慌忙赶到医院，得知“不严重”时作者的心情是庆幸。\n**③ 逐项辨析**：A. Exactly 确切地；正是——不表达态度；B. Certainly 当然；无疑——“当然不严重”与前文全家慌忙赶往医院的紧张不符；C. Gradually 逐渐地——表示变化过程，检查结果谈不上“逐渐”；D. Luckily 幸运的是——表达庆幸，与 not serious 相符。只有 D 符合。\n**④ 代入验证**：Luckily, it was pretty deep but not serious.（幸运的是，伤口虽然挺深，但并不严重。）\n**结论**：填 Luckily（幸运的是）。官方答案：D。",
           "handout": {
             "core": "not serious → 庆幸 → Luckily。",
             "trap": "B 项 Certainly 语气生硬，也不符合作者的心情。",
@@ -4298,7 +4298,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "副词辨析 · so ... that ... 结果",
-          "analysis": "医生让 Heidi 非常放松，以至于缝合伤口时她“几乎没有注意到”，选 D 项 hardly。so relaxed that 后面的结果应该是“感觉不到疼”。A 项 even noticed（甚至注意到）、B 项 only noticed（只注意到）、C 项 almost noticed（差点注意到）都与“非常放松”的结果不符。官方答案：D。",
+          "analysis": "**① 语境**：医生讲笑话让 Heidi 非常放松，然后给她的伤口缝针。\n**② 空格要求**：so ... that ... 结构，that 后面是“非常放松”带来的结果；空格是修饰 noticed 的副词。放松到极点的结果应是“几乎没察觉到缝针”，需要一个表示否定意义的副词。\n**③ 逐项辨析**：A. even 甚至——“甚至注意到了缝针”不是放松的结果；B. only 只——“只注意到”语义不通；C. almost 几乎——almost noticed（差点注意到）说法别扭，也不能突出放松的效果；D. hardly 几乎不——hardly noticed（几乎没注意到）正是放松的结果。只有 D 符合。\n**④ 代入验证**：He made Heidi so relaxed that she hardly noticed when he stitched the wound.（他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有察觉。）\n**结论**：填 hardly（几乎不）。官方答案：D。",
           "handout": {
             "core": "so relaxed that she hardly noticed 放松到几乎没察觉。",
             "trap": "hardly 本身表示否定（几乎不），不要误以为是“努力地”。",
@@ -4333,7 +4333,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · blow up",
-          "analysis": "医生拿出一只医用手套，“像吹气球一样把它吹起来”。blow up 意为“吹胀”，like a balloon 是明显的提示，后文“it finally lost its air”（终于漏气了）也说明手套里吹进了空气。B 项 grew、C 项 put、D 项 hung 都不能与 like a balloon 搭配。官方答案：A。",
+          "analysis": "**① 语境**：包扎好伤口后，医生拿出一只医用手套，像对待气球一样处理它，然后在上面画了一张鸡脸，Heidi 把它当玩具玩了好几天。\n**② 空格要求**：空格是能与 up 搭配的动词（过去式），且要符合 like a balloon（像气球一样）。blow up 意为“吹胀、充气”；后文“it finally lost its air”（它最后漏光了气）说明手套里被吹进了空气。\n**③ 逐项辨析**：A. blew——blow up 吹胀，与 like a balloon、lost its air 呼应；B. grew——grow up 长大，手套不会长大；C. put——put up 张贴、举起，不能让手套鼓起来；D. hung——hang up 挂起、挂断电话，与气球无关。只有 A 符合。\n**④ 代入验证**：After bandaging, he took out a medical glove and blew it up like a balloon.（包扎好之后，他拿出一只医用手套，把它像气球一样吹了起来。）\n**结论**：填 blew（blow up 吹胀）。官方答案：A。",
           "handout": {
             "core": "blow ... up like a balloon；后文 lost its air 呼应。",
             "trap": "注意 blow 的过去式是不规则的 blew。",
@@ -4368,7 +4368,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "介词辨析 · 在表面画",
-          "analysis": "在吹起来的手套“上面”画一张鸡脸，表示在物体表面用介词 on。后文“funny chicken-head glove”也说明鸡头画在手套上。A 项 in 表示在内部，B 项 for、D 项 to 都不合适。官方答案：C。",
+          "analysis": "**① 语境**：医生把手套吹成气球后，在它上面画了一张小鸡的脸，后文称之为“funny chicken-head glove”（滑稽的鸡头手套）。\n**② 空格要求**：介词，表示“在（手套）表面”画画。在物体表面画画、写字用介词 on：draw sth. on sth.。\n**③ 逐项辨析**：A. in 在……里面——鸡脸画在手套外表面，不是里面；B. for 为了——draw ... for it 意为“为它画”，不表示位置；C. on 在……表面——draw ... on it 在它上面画；D. to 向、到——不与 draw 搭配表示位置。只有 C 符合。\n**④ 代入验证**：Then he drew a chicken face on it.（接着，他在上面画了一张小鸡的脸。）\n**结论**：填 on（在……表面）。官方答案：C。",
           "handout": {
             "core": "draw sth. on sth. 在……上画……",
             "trap": "画在物体表面用 on，不用 in。",
@@ -4402,7 +4402,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "连词辨析 · until",
-          "analysis": "Heidi 玩这个鸡头玩具玩了好几天，“直到”它终于漏气。for days 表示持续，until 引导动作持续到的时间点，finally 也是提示。A 项 after（在……之后）、C 项 when（当……时）、D 项 unless（除非）都不能表达“一直持续到”的意思。官方答案：B。",
+          "analysis": "**① 语境**：Heidi 很喜欢这个小鸡玩具，一连玩了好几天，最后手套漏光了气。\n**② 空格要求**：连词，连接“玩了好几天”和“最后漏光了气”。for days 是一段持续的时间，finally 表示终点，需要“一直……直到……”的关系。\n**③ 逐项辨析**：A. after 在……之后——“漏气之后玩了好几天”与事实相反；B. until 直到——持续性动作 played ... for days 一直延续到 it finally lost its air；C. when 当……时——只表示时间点，体现不出“一直玩到”；D. unless 除非——表示条件，语义不通。只有 B 符合。\n**④ 代入验证**：Heidi laughed and played with her new chicken toy for days until it finally lost its air.（Heidi 笑了起来，一连好几天都在玩她的新小鸡玩具，直到它最后漏光了气。）\n**结论**：填 until（直到）。官方答案：B。",
           "handout": {
             "core": "持续性动作 + until + 终止的时间点（finally lost its air）。",
             "trap": "D 项 unless 表示条件“除非”，不表示时间。",
@@ -4437,7 +4437,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · 回忆往事",
-          "analysis": "Fast forward thirty years（时间快进三十年），一家人在节日晚餐上“回忆起”那次玻璃罐事故，接着作者讲述当年的细节。recall 意为“回忆”，选 A 项。B 项 reached（到达）、C 项 realized（意识到）不合语境；D 项 repeated（重复）意味着事故又发生了一次，错误。官方答案：A。",
+          "analysis": "**① 语境**：时间快进到三十年后的一次节日晚餐，接下来作者讲述当年的碎玻璃、鲜血和等待，Heidi 也说出了自己的记忆。\n**② 空格要求**：及物动词过去式，宾语是 the sun-tea accident（日晒茶罐事故）；后文两人各自讲述当年的经过，说明是在“回忆、谈起”那次事故。\n**③ 逐项辨析**：A. recalled 回忆起——三十年后在饭桌上回忆往事，并引出后文两人的讲述；B. reached 到达——“到达事故”说不通；C. realized 意识到——宾语一般是事实或道理，“意识到那次事故”不合语境；D. repeated 重复——“重复那次事故”意味着事故又发生一次，不合逻辑。只有 A 符合。\n**④ 代入验证**：Fast forward thirty years, we recalled the sun-tea accident at a holiday dinner.（时间快进到三十年后，在一次节日晚餐上，我们回忆起了那次日晒茶罐事故。）\n**结论**：填 recalled（回忆起）。官方答案：A。",
           "handout": {
             "core": "thirty years later + 讲述往事 → recall。",
             "trap": "D 项 repeated the accident 是“事故重演”，不是“重提往事”。",
@@ -4472,7 +4472,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 人物反应",
-          "analysis": "作者描述了碎玻璃、血和漫长的等待，Heidi 却说“Oh, Mom, that's not what happened at all.”（妈妈，事情根本不是这样的），说明她听到妈妈的描述很“惊讶”，选 C 项 surprised。A 项 upset（难过）、B 项 afraid（害怕）与她“开心地回忆那天”不符；D 项 interested（感兴趣）不能引出后面的否定。官方答案：C。",
+          "analysis": "**① 语境**：作者讲述了碎玻璃、鲜血和漫长的等待，Heidi 听后对妈妈说：“Oh, Mom ... that's not what happened at all.”（噢，妈妈……事情根本不是那样的。）\n**② 空格要求**：系动词 looked 后接形容词作表语，描写 Heidi 听到妈妈的版本时的表情；下文她说“根本不是那样”，说明妈妈的讲述完全出乎她的意料。\n**③ 逐项辨析**：A. upset 难过的——下文她说自己“looked back happily on that day”，并不难过；B. afraid 害怕的——三十年后回忆往事，没有害怕的理由；C. surprised 惊讶的——妈妈的版本和她的记忆完全不同，所以吃惊，与 not ... at all 对应；D. interested 感兴趣的——引不出后面对妈妈说法的否定。只有 C 符合。\n**④ 代入验证**：Heidi looked surprised.（Heidi 看起来很惊讶。）\n**结论**：填 surprised（惊讶的）。官方答案：C。",
           "handout": {
             "core": "后文“that's not what happened at all” → 吃惊。",
             "trap": "人物情绪要看后文的反应，而不是只看前文。",
@@ -4507,7 +4507,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 对比与概括",
-          "analysis": "冒号后面是 Heidi 的记忆：很快的碰撞、直接开车去医院、和善的医生和有趣的鸡头手套，而且“She said she looked back happily on that day.”。与妈妈记忆中的“碎玻璃、血和等待”相比，她的回忆“美好得多”，选 D 项 beautiful。B 项 painful 与 happily 相反；A 项 careful（仔细的）、C 项 normal（普通的）都不能概括冒号后的内容。官方答案：D。",
+          "analysis": "**① 语境**：Heidi 讲出了自己的记忆：“a quick crash, a straight drive to the hospital, and kind Dr. Anderson with his funny chicken-head glove”（短促的一声碎响、一路直奔医院、和蔼的 Anderson 医生和他那只滑稽的鸡头手套），并说“she looked back happily on that day”。\n**② 空格要求**：much more + 形容词，构成比较级，把 Heidi 的记忆与妈妈的记忆（碎玻璃、鲜血、漫长的等待）作对比；冒号后的内容就是对这个形容词的具体说明。\n**③ 逐项辨析**：A. careful 仔细的——Heidi 的记忆反而很简略（a quick crash），并不“更仔细”；B. painful 痛苦的——与 kind、funny、happily 相反；C. normal 普通的——概括不了“和蔼的医生、滑稽的手套、开心的回忆”；D. beautiful 美好的——与冒号后的温馨内容和 happily 一致。只有 D 符合。\n**④ 代入验证**：She shared her memory which was much more beautiful: ...（她讲出了自己的记忆，那段记忆要美好得多：……）\n**结论**：填 beautiful（美好的）。官方答案：D。",
           "handout": {
             "core": "冒号后的内容 + looked back happily → beautiful。",
             "trap": "B 项 painful 是妈妈的记忆，不是 Heidi 的。",
@@ -4542,7 +4542,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · 主旨升华",
-          "analysis": "作者意识到“把不愉快的部分放到一边”是一种值得学习的“技能”，选 B 项 skill。后文“Heidi taught me to always look on the bright side”也说明这是可以学会的本领。A 项 task（任务）、C 项 secret（秘密）、D 项 choice（选择）都与 worth learning 搭配不当。官方答案：B。",
+          "analysis": "**① 语境**：作者把 Heidi 的话琢磨了好几天：在 Heidi 眼里，那是一次去看“Anderson 医生爷爷”的甜蜜经历，而不是血淋淋的事故。作者意识到，把艰难的部分放到一边是一种值得学习的“……”。\n**② 空格要求**：名词，被 worth learning（值得学习）修饰，指 putting aside the hard parts 这种能力；后文“Heidi taught me to always look on the bright side”中的 taught 也说明这是可以教、可以学的本领。\n**③ 逐项辨析**：A. task 任务——任务是要去“完成”的，不说“值得学习的任务”；B. skill 技能、本领——技能需要学习，与 worth learning、taught 都对应；C. secret 秘密——秘密是被“知道”的，不是学会的；D. choice 选择——选择是“做出”的，不是学来的。只有 B 符合。\n**④ 代入验证**：I realized putting aside the hard parts was a skill worth learning.（我意识到，把那些艰难的部分放到一边，是一项值得学习的本领。）\n**结论**：填 skill（本领）。官方答案：B。",
           "handout": {
             "core": "a skill worth learning 值得学习的技能。",
             "trap": "worth learning 提示答案是“可以学会的东西”。",
@@ -4577,7 +4577,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "疑问词辨析 · 反问句",
-          "analysis": "“The past is past.”（过去的就过去了），那么“我们为什么还要时不时地重温那些艰难的部分呢？”这是一个反问句，表示“没有必要”，所以用 Why。A 项 When、C 项 How、D 项 Where 都不能表达反问的意思。官方答案：B。",
+          "analysis": "**① 语境**：作者感悟“The past is past.”（过去的就让它过去吧），后面紧接着一个问句。\n**② 空格要求**：疑问词引导问句，与前一句形成反问：既然过去了，“为什么”还要时不时地重温那些艰难的部分？反问句表示“没有必要这样做”，问的是原因。\n**③ 逐项辨析**：A. When 什么时候——问时间，接不上“过去的就过去了”；B. Why 为什么——“为什么还要……”表示没必要，与前句和下文“live in the moment”（活在当下）一致；C. How 怎样——问方式，不符；D. Where 在哪里——问地点，不符。只有 B 符合。\n**④ 代入验证**：Why do we go over the hard parts from time to time?（我们为什么还要时不时地去重温那些艰难的部分呢？）\n**结论**：填 Why，构成反问。官方答案：B。",
           "handout": {
             "core": "The past is past. + Why do we ...? 反问：何必重温？",
             "trap": "反问句表达的是作者的观点，并不是真的在问时间或地点。",
@@ -4612,7 +4612,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词短语 · look on the bright side",
-          "analysis": "look on the bright side 是固定短语，意为“看到事情好的一面，保持乐观”，与上文“live in the moment and enjoy the good”一致。B 项 call on（拜访）、C 项 depend on（依靠）、D 项 reflect on（反思）都不能与 the bright side 搭配。官方答案：A。",
+          "analysis": "**① 语境**：作者说自己现在努力“live in the moment and enjoy the good”（活在当下，享受美好），这是从 Heidi 身上学到的。\n**② 空格要求**：动词要与 on the bright side 搭配。look on the bright side 是固定短语，意为“看到事情光明的一面，乐观对待”，与 enjoy the good 意思一致。\n**③ 逐项辨析**：A. look——look on the bright side 看到好的一面；B. call——call on 拜访；号召，不与 the bright side 搭配；C. depend——depend on 依靠，“依靠光明的一面”说不通；D. reflect——reflect on 反思，“反思光明的一面”与语境不符。只有 A 符合。\n**④ 代入验证**：Heidi taught me to always look on the bright side.（Heidi 教会我要永远看到事情光明的一面。）\n**结论**：填 look（look on the bright side）。官方答案：A。",
           "handout": {
             "core": "look on the bright side 往好处看；乐观面对。",
             "trap": "固定搭配题要整体记忆，不能只看介词 on。",
@@ -4646,7 +4646,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "动词辨析 · 被动语态与主旨呼应",
-          "analysis": "像 Anderson 医生这样的人对孩子的善意“不会很快被忘记”。三十年后 Heidi 仍然记得医生和鸡头手套，正说明这份善意会被长久记住，选 C 项 forgotten。A 项 valued（重视）、D 项 understood（理解）与 not soon 搭配语义别扭；B 项 regretted（后悔）意思不符。官方答案：C。",
+          "analysis": "**① 语境**：结尾作者感谢所有像 Anderson 医生那样精通本职工作的人，说他们对孩子的善意不会很快被“……”。全文中，三十年后 Heidi 依然记得医生和鸡头手套。\n**② 空格要求**：will not soon be + 过去分词，是一般将来时的被动语态；与 not soon 连用，要表达“会被长久记住”的积极含义，呼应作者的感激之情和 Heidi 三十年后仍记得医生的事实。\n**③ 逐项辨析**：A. valued 被重视——not soon be valued（不会很快被重视）是消极含义，与感谢的语气相反；B. regretted 被后悔——善意不会让人后悔，语义不通；C. forgotten 被遗忘——not soon be forgotten（不会很快被遗忘），正如 Heidi 三十年后还记得医生；D. understood 被理解——not soon be understood（不会很快被理解）同样是消极含义，与上文不符。只有 C 符合。\n**④ 代入验证**：Their kindness to children will not soon be forgotten.（他们对孩子们的善意，不会很快被人遗忘。）\n**结论**：填 forgotten（被遗忘）。官方答案：C。",
           "handout": {
             "core": "will not soon be forgotten 不会很快被遗忘；呼应 Heidi 三十年后的记忆。",
             "trap": "not soon be forgotten 是双重否定式的肯定：会被长久记住。",
@@ -5248,7 +5248,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "冠词 · 不定冠词 a / an",
-          "analysis": "“______ special sign of human culture”是 Language 的同位语，泛指“人类文化的一个特殊标志”，sign 是单数可数名词，要用不定冠词；special 以辅音音素 /s/ 开头，用 a。官方答案：a。",
+          "analysis": "**① 句子结构**：主干是 Language ... has a long history（语言有着悠久的历史）；两个逗号之间的“______ special sign of human culture”是 Language 的同位语，说明语言是什么。空格位于名词短语 special sign 前，作限定词。\n**② 判断形式**：本空没有提示词，考虑冠词。sign（标志）是单数可数名词，前面必须有限定词；这里泛指“人类文化的一种特殊标志”，用不定冠词；紧跟的 special 以辅音音素 /s/ 开头，用 a 而不用 an。\n**③ 得出答案**：单数可数名词 + 泛指 + 后一个词以辅音音素开头 → a。\n**④ 代入验证**：Language, a special sign of human culture, has a long history going back to ancient times.（语言作为人类文化的一种特殊标志，有着可以追溯到远古时代的悠久历史。）\n**结论**：官方答案：a。",
           "handout": {
             "core": "单数可数名词泛指 → a / an；看后一个词的首音素决定用 a 还是 an。",
             "trap": "不要因为 special 以字母 s 开头就犹豫，关键是读音：/ˈspeʃl/ 以辅音开头，用 a。",
@@ -5267,7 +5267,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "名词 · 可数名词复数",
-          "analysis": "habit 是可数名词，当地人（local people）的生活习惯不止一种，要用复数 habits。living habits 是常见搭配“生活习惯”。官方答案：habits。",
+          "analysis": "**① 句子结构**：主干是 Every dialect is special and shows ...；空格与 living 构成名词短语，和 the history、culture 并列，作 shows 的宾语。\n**② 判断形式**：所给词 habit（习惯）是可数名词；of local people（当地人的）生活习惯不止一种，要用复数。living habits 是常见搭配“生活习惯”。\n**③ 得出答案**：habit → habits（可数名词复数，直接加 -s）。\n**④ 代入验证**：Every dialect is special and shows the history, culture and living habits of local people.（每一种方言都很特别，体现了当地人的历史、文化和生活习惯。）\n**结论**：官方答案：habits。",
           "handout": {
             "core": "living habits 生活习惯（复数）。",
             "trap": "名词填空先判断可数还是不可数，再判断单复数。",
@@ -5286,7 +5286,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词 · 一般现在时的被动语态",
-          "analysis": "they 指 These dialects，方言是“被”地理、社会和商业影响，空后有 by 引出动作执行者，要用被动语态。全句陈述的是一般事实，用一般现在时；主语 they 是复数，所以填 are influenced。官方答案：are influenced。",
+          "analysis": "**① 句子结构**：because 引导原因状语从句，从句主语 they 指代 These dialects（这些方言），空格作从句的谓语。\n**② 判断形式**：语态——方言是“被”地理、社会和商业影响的，空后有 by 引出动作的执行者，用被动语态 be + 过去分词；时态——这是对原因的一般性陈述，用一般现在时；人称——主语 they 是复数，be 动词用 are。\n**③ 得出答案**：influence → 过去分词 influenced → 一般现在时被动语态 are influenced。\n**④ 代入验证**：These dialects are changing little by little because they are influenced by geography, society and business.（这些方言正在一点点地发生变化，因为它们受到地理、社会和商业的影响。）\n**结论**：官方答案：are influenced。",
           "handout": {
             "core": "主语是动作承受者 + by → 被动语态 be done。",
             "trap": "被动语态的 be 要与主语（they，复数）保持一致，用 are 不用 is。",
@@ -5307,7 +5307,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "连词 · 让步状语从句",
-          "analysis": "前半句说“教育技术大大进步”，后半句说“很多学生仍然很难学好更多单词”，两者是让步关系，主句中的 still 也是提示，填 Although 或 Though（尽管）。位于句首，首字母要大写。注意 although 不能和 but 连用。官方答案：Although / Though。",
+          "analysis": "**① 句子结构**：逗号前“______ education technology improves greatly”是从句，逗号后“it is still hard for many students to learn more words well”是主句；空格是引导从句的连词。\n**② 判断形式**：前句“教育技术大大进步”，后句“很多学生仍然很难学好更多单词”，意思相反却同时成立，是让步关系（尽管……仍然……）；主句中的 still 是让步的提示词。空格在句首，首字母要大写。\n**③ 得出答案**：表示让步的连词 → Although / Though（尽管）。注意 although / though 不能再和 but 连用，本句主句前没有 but，正好符合。\n**④ 代入验证**：Although education technology improves greatly, it is still hard for many students to learn more words well.（尽管教育技术有了很大的进步，但对许多学生来说，学好更多的单词仍然很难。）\n**结论**：官方答案：Although / Though。",
           "handout": {
             "core": "让步关系 + 主句 still → Although / Though。",
             "trap": "although 与 but 不能同时出现在一个句子里；句首单词首字母大写。",
@@ -5327,7 +5327,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · 疑问词 + 不定式",
-          "analysis": "“疑问词 + 动词不定式”结构可以作宾语，how to use them 意为“如何使用它们”，作 knowing 的宾语。官方答案：to use。",
+          "analysis": "**① 句子结构**：主干是 The difficulties include not only remembering new words but also knowing ...；空格在 knowing 之后，“how ______ them”整体作 knowing 的宾语。\n**② 判断形式**：句中已有谓语 include，空格不能再作谓语，要用非谓语动词；“疑问词 + 动词不定式”可以作宾语，how to do sth. 意为“如何做某事”。\n**③ 得出答案**：use → to use（how to use them 如何使用它们）。\n**④ 代入验证**：The difficulties include not only remembering new words but also knowing how to use them correctly in daily talks and writing.（这些困难不仅包括记住新单词，还包括知道如何在日常交谈和写作中正确地使用它们。）\n**结论**：官方答案：to use。",
           "handout": {
             "core": "know how to do sth. 知道怎样做某事。",
             "trap": "不要漏掉 to，也不要写成 using。",
@@ -5346,7 +5346,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 形容词变副词",
-          "analysis": "空格修饰动词短语 express our ideas（清楚地表达想法），修饰动词要用副词，clear 变为 clearly。官方答案：clearly。",
+          "analysis": "**① 句子结构**：think 后面是省略了 that 的宾语从句 rich vocabulary helps us communicate well and express our ideas ______；空格在动词短语 express our ideas 之后，作状语。\n**② 判断形式**：修饰动词 express（表达）要用副词，说明“怎样表达”；与前面并列的 communicate well 中的副词 well 结构一致。\n**③ 得出答案**：clear（形容词）→ clearly（副词，加 -ly）。\n**④ 代入验证**：Many people think rich vocabulary helps us communicate well and express our ideas clearly.（许多人认为，丰富的词汇量能帮助我们顺畅地交流，并清楚地表达自己的想法。）\n**结论**：官方答案：clearly。",
           "handout": {
             "core": "修饰动词用副词：express ... clearly。",
             "trap": "不要因为前面有名词 ideas 就填形容词 clear。",
@@ -5366,7 +5366,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "形容词与副词 · 比较级",
-          "analysis": "空前的 much 用来修饰比较级（much better 好得多），而这里修饰动词 understand，要用 well 的比较级。good 和 well 的比较级都是 better。官方答案：better。",
+          "analysis": "**① 句子结构**：主干是 It helps students learn words ... and understand them much ______；空格在 understand them 之后，修饰动词 understand，作状语。\n**② 判断形式**：修饰动词要用副词，good 对应的副词是 well；空前的 much 用来修饰比较级（much + 比较级 =“……得多”），所以要用比较级。\n**③ 得出答案**：good → 副词 well → 比较级 better（good 和 well 的比较级都是不规则的 better）。\n**④ 代入验证**：It helps students learn words in different situations and understand them much better.（它能帮助学生在不同的情境中学习单词，并且把它们理解得透彻得多。）\n**结论**：官方答案：better。",
           "handout": {
             "core": "much / even / far / a little + 比较级。",
             "trap": "good / well 的比较级是不规则的 better，不能写成 gooder。",
@@ -5385,7 +5385,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "主谓一致 · 动名词短语作主语",
-          "analysis": "主语是动名词短语 Protecting different languages，动名词作主语时谓语用单数；全句陈述一般事实，用一般现在时，所以填 is。官方答案：is。",
+          "analysis": "**① 句子结构**：主语是动名词短语 Protecting different languages，空格是谓语动词，a way to keep traditional culture alive 是表语。\n**② 判断形式**：动名词（短语）作主语，谓语动词用单数（languages 只是 protecting 的宾语，不要被它误导）；本句陈述一般事实，用一般现在时。\n**③ 得出答案**：be → 一般现在时、第三人称单数 → is。\n**④ 代入验证**：Protecting different languages is also a way to keep traditional culture alive.（保护不同的语言也是让传统文化延续下去的一种方式。）\n**结论**：官方答案：is。",
           "handout": {
             "core": "动名词（短语）作主语 → 谓语用单数。",
             "trap": "不要被紧挨着的复数名词 languages 干扰而误填 are。",
@@ -5405,7 +5405,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 现在完成时",
-          "analysis": "时间状语 in recent years（近年来）是现在完成时的标志；主语 plenty of ancient dialects 是复数，助动词用 have，填 have disappeared。disappear 是不及物动词，没有被动语态。官方答案：have disappeared。",
+          "analysis": "**① 句子结构**：主语是 plenty of ancient dialects，空格是谓语动词，in recent years 是时间状语。\n**② 判断形式**：时态——in recent years（近年来）是现在完成时的标志，表示过去发生并对现在有影响；人称——主语是 plenty of + 复数名词 dialects，助动词用 have；语态——disappear 是不及物动词，没有被动语态。\n**③ 得出答案**：disappear → 过去分词 disappeared → have disappeared。\n**④ 代入验证**：However, plenty of ancient dialects have disappeared in recent years.（然而，近年来，许多古老的方言已经消失了。）\n**结论**：官方答案：have disappeared。",
           "handout": {
             "core": "in recent years / so far / since ... → 现在完成时。",
             "trap": "plenty of + 可数名词复数时谓语用复数；disappear 不能用被动语态。",
@@ -5426,7 +5426,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般将来时",
-          "analysis": "时间状语 in the coming years（在未来几年）表示将来，用一般将来时 will continue（be going to continue 也可以）。continue to do sth. 意为“继续做某事”。官方答案：will continue。",
+          "analysis": "**① 句子结构**：As（随着）引导状语从句 As countries become more connected；主句主语是 more language expressions，空格是主句谓语，后面接 to spread（continue to do sth. 继续做某事）。\n**② 判断形式**：时间状语 in the coming years（在未来几年）表示将来，用一般将来时；will 后接动词原形（也可用 are going to continue）。不要受从句 become（一般现在时）的影响而填 continue。\n**③ 得出答案**：continue → will continue。\n**④ 代入验证**：As countries become more connected, more language expressions will continue to spread from one to another in the coming years.（随着各国之间的联系日益紧密，在未来几年里，将会有更多的语言表达在各国之间不断传播。）\n**结论**：官方答案：will continue。",
           "handout": {
             "core": "in the coming years / in the future → 一般将来时。",
             "trap": "As countries become more connected 是时间/原因状语从句，用一般现在时，但主句仍用将来时。",
@@ -5870,8 +5870,8 @@ window.JINAN_PAPERS.push({
             "The books are on the couch."
           ],
           "score": 2,
-          "knowledgePoint": "情景运用 · There be / be + 介词短语表方位",
-          "analysis": "图中几本书放在沙发上。问句“Where are the books?”问的是书的位置，回答用“They are on the sofa.”，也可以说“The books are on the sofa.”。books 是复数，be 动词用 are；表示“在沙发上”用介词 on。官方参考答案：“They / The books are on the sofa.”。",
+          "knowledgePoint": "情景运用 · be + 介词短语表方位",
+          "analysis": "**① 情境**：图中是一张沙发，上面放着几本书。A 问“Where are the books?”（书在哪里？），B 要说出书的位置。\n**② 句型**：问位置，用“主语 + be + 介词短语”回答，一般现在时。the books 是复数，可用代词 They 代替，be 动词用 are；“在沙发上”用介词 on：on the sofa。\n**③ 参考表达**：They are on the sofa. / They're on the sofa. / The books are on the sofa.（sofa 也可以换成 couch）\n官方参考答案：“They / The books are on the sofa.”。",
           "handout": {
             "core": "Where are ...? → They are + 介词短语（on the sofa）。",
             "trap": "主语是复数 books，用 are 不用 is；回答时用代词 They 代替 the books。",
@@ -5914,7 +5914,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般过去时一般疑问句",
-          "analysis": "图中一根手指正在按电灯开关，旁边的灯泡被打了叉，表示“关灯”。答语“Yes, I did. It can save electricity.”用 did 回答，说明问句是一般过去时的一般疑问句：Did you turn off the light(s)?，也可以说 switch off 或 turn the light off。官方参考答案：“Did you turn off the light(s) (when you left the room)?”。",
+          "analysis": "**① 情境**：图中一根手指按在电灯开关上，旁边的灯泡被打了叉，表示“关灯”。B 回答“Yes, I did. It can save electricity.”（是的，我关了。这样能节约用电。）\n**② 句型**：答语用 did 回答，说明问句是一般过去时的一般疑问句：Did + 主语 + 动词原形 ...?；“关灯”用 turn off / switch off the light(s)，也可以说 turn the light off。\n**③ 参考表达**：Did you turn off the light(s)? / Did you turn off the light when you left the room? / Did you switch off the lights?\n官方参考答案：“Did you turn off the light(s) (when you left the room)?”。",
           "handout": {
             "core": "Yes, I did. → Did you + 动词原形 ...?；关灯 = turn / switch off the light。",
             "trap": "Did 后面要用动词原形，不能写成 turned；代词作宾语时要放中间（turn it off）。",
@@ -5940,7 +5940,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · be going to 表将来 + 职业名词",
-          "analysis": "图中写着 Dave，画的是一架飞机，说明 Dave 将来想当“飞行员”。问句用 be going to 提问“Is Dave going to be a cook?”，否定回答后要说出他真正的职业：He is going to be a pilot.（也可以说 He will be a pilot.）。官方参考答案：“Dave / He is going to be a pilot. / He will be a pilot.”。",
+          "analysis": "**① 情境**：图中写着名字 Dave，画的是一架飞机，表示 Dave 将来要当飞行员。A 问“Is Dave going to be a cook?”（Dave 打算当厨师吗？），B 先否定“No.”，再说出他真正要从事的职业。\n**② 句型**：沿用问句的 be going to 表示将来：Dave / He is going to be + 职业；也可以用 will be。pilot（飞行员）是可数名词单数，前面要加 a。\n**③ 参考表达**：He is going to be a pilot. / He's going to be a pilot. / He will be a pilot.\n官方参考答案：“Dave / He is / He's going to be a pilot. / He will be a pilot.”。",
           "handout": {
             "core": "问句用什么时态，答句就用什么时态：Is ... going to be ...? → He is going to be ...",
             "trap": "pilot 是可数名词单数，前面不要漏掉冠词 a。",
@@ -5970,7 +5970,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 现在完成时 + How long 提问",
-          "analysis": "图中写着 Lin Hui，画的是一个女孩在拉小提琴。答语“For 6 years.”是一段时间，要用 How long 提问；从过去持续到现在的动作用现在完成时（或现在完成进行时）：How long has Lin Hui played / been playing the violin?。演奏乐器时，乐器名词前要加 the。官方参考答案：“How long has Lin Hui played the violin?”。",
+          "analysis": "**① 情境**：图中写着名字 Lin Hui，画的是一个女孩在拉小提琴。B 回答“For 6 years. She is in the school music club now.”（6 年了。她现在在学校音乐社。）\n**② 句型**：答语 For 6 years 是一段时间，要用 How long 提问；动作从过去一直持续到现在，用现在完成时 How long has + 主语 + 过去分词 ...?（也可用现在完成进行时 has been playing）。主语 Lin Hui 是第三人称单数，助动词用 has；play 后接乐器要加 the：play the violin。\n**③ 参考表达**：How long has Lin Hui played the violin? / How long has Lin Hui been playing the violin? / How long has she learned the violin?\n官方参考答案：“How long has Lin Hui played the violin?”。",
           "handout": {
             "core": "For + 一段时间 → How long has sb. done ...?",
             "trap": "play the violin 中的 the 不能漏；主语 Lin Hui 是第三人称单数，助动词用 has。",
@@ -6006,7 +6006,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · be supposed to do 应该做",
-          "analysis": "图中一个男生正站在办公室门口敲门。问句用“What are we supposed to do ...?”（我们应该做什么？），答句沿用 be supposed to do 结构：We / You are supposed to knock on / at the door.。“敲门”是 knock on / at the door。官方参考答案：“You / We are supposed to knock on / at the door.”。",
+          "analysis": "**① 情境**：图中一个男生站在办公室门前，抬手正要敲门。A 问“What are we supposed to do before entering Mr. Green's office?”（进 Green 先生的办公室之前，我们应该做什么？）\n**② 句型**：沿用问句的 be supposed to do（应该做某事）结构作答：We / You are supposed to + 动词原形，一般现在时；“敲门”是 knock on / at the door，knock 后面不能漏掉介词。\n**③ 参考表达**：We are supposed to knock on the door. / You're supposed to knock at the door. / You are supposed to knock on the door first.\n官方参考答案：“You are / We are supposed to knock on / at the door.”。",
           "handout": {
             "core": "be supposed to do sth. 应该做某事；问答句型保持一致。",
             "trap": "不要漏掉 to，也不要写成 knock the door（knock 后面要加 on 或 at）。",
