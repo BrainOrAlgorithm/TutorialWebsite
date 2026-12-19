@@ -1085,10 +1085,23 @@
     return map[type] || "综合题";
   }
 
+  // 同义答案较多时（如情景运用整句的多种写法）只列出前 3 种，其余以“等 N 种写法”概括
+  const MAX_SHOWN_ALT_ANSWERS = 3;
+
   function formatDisplayAnswer(ansStr) {
     const parts = String(ansStr || "").split("|").map((s) => s.trim()).filter(Boolean);
     if (parts.length <= 1) return escapeHTML(ansStr || "");
-    return `${escapeHTML(parts[0])} <span class="alt-ans-note">（同义可接受：${parts.slice(1).map(escapeHTML).join(" / ")}）</span>`;
+    const alts = parts.slice(1);
+    const shown = alts.slice(0, MAX_SHOWN_ALT_ANSWERS).map(escapeHTML).join(" / ");
+    const more = alts.length > MAX_SHOWN_ALT_ANSWERS ? ` 等，共 ${parts.length} 种写法均判对` : "";
+    return `${escapeHTML(parts[0])} <span class="alt-ans-note">（同义可接受：${shown}${more}）</span>`;
+  }
+
+  // 纯文本版（Word 导出用）：同样只列前几种同义写法
+  function formatPlainAnswer(ansStr) {
+    const parts = String(ansStr || "").split("|").map((s) => s.trim()).filter(Boolean);
+    if (parts.length <= 1 + MAX_SHOWN_ALT_ANSWERS) return parts.join(" / ");
+    return `${parts.slice(0, 1 + MAX_SHOWN_ALT_ANSWERS).join(" / ")} 等（共 ${parts.length} 种写法均可）`;
   }
 
   // ==================== 专注计时器 ====================
@@ -2895,7 +2908,7 @@
           }
 
           if (showAns) {
-            const ansText = isAnswerPending(q) ? "官方答案待补录" : String(q.answer || "").split("|").join(" / ");
+            const ansText = isAnswerPending(q) ? "官方答案待补录" : formatPlainAnswer(q.answer);
             const uVal = (answersMap || {})[qKey(sec.id, q.num)];
             qHTML += `
               <div class="ans-block">
@@ -3030,7 +3043,7 @@
           ${it.options && it.options.length ? buildOptionTableHTML({ type: it.secType }, { options: it.options }, it.optionVisuals, pngMap) : ""}
           <div class="ans-block">
             <p class="wrong-tag">【曾错答案】${escapeHTML(it.userWrongAnswer || "未作答")}（累计出错 ${it.wrongCount || 1} 次）</p>
-            <p><strong>【正确答案】</strong>${escapeHTML(String(it.answer || "").split("|").join(" / "))}</p>
+            <p><strong>【正确答案】</strong>${escapeHTML(formatPlainAnswer(it.answer))}</p>
             ${it.analysis ? `<p><strong>【逐题精析】</strong>${renderRichText(it.analysis)}</p>` : ""}
             ${it.keyPoint ? `<p><strong>【核心考点】</strong>${renderRichText(it.keyPoint)}</p>` : ""}
           </div>
