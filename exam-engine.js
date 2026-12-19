@@ -1223,6 +1223,7 @@
     const mode = engineState.transMode[sec.id];
     if (mode === "on") return true;
     if (mode === "off") return false;
+    if (sec.type === "writing") return true; // 范文默认逐句对照（范文本身已需点开才显示）
     if (engineState.showAllHandouts || isSectionGraded(sec.id)) return true;
     if (sectionHasBlanks(sec)) return false;
     const prefix = `${sec.id}__`;
@@ -1234,6 +1235,7 @@
 
   function renderTransEnglish(str) {
     let safe = escapeHTML(str);
+    safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
     safe = safe.replace(/\[\[(\d+)\|([^\]]+?)\]\]/g, '<span class="tr-fill"><span class="tr-fill-num">$1</span>$2</span>');
     safe = safe.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
     return safe;
@@ -1265,7 +1267,7 @@
   }
 
   function renderTransToggleHTML(sec, secIdx, on) {
-    if (!hasTranslation(sec)) return "";
+    if (!hasTranslation(sec) || sec.type === "writing") return "";
     if (!isSectionUnlocked(secIdx)) {
       return `<button type="button" class="btn btn-outline btn-xs" data-exam-login="1" title="登录后查看逐句对照翻译与生词">逐句翻译 · 登录查看</button>`;
     }
@@ -1320,7 +1322,7 @@
 
     const speakKey = `passage_${sec.id}`;
     const isSpeaking = engineState.speakingKey === speakKey;
-    const transOn = hasTranslation(sec) && isSectionUnlocked(secIdx) && isTranslationOn(sec);
+    const transOn = sec.type !== "writing" && hasTranslation(sec) && isSectionUnlocked(secIdx) && isTranslationOn(sec);
     const bodyHTML = transOn
       ? `<div class="exam-passage exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
       : `<div class="exam-passage">${html}</div>`;
@@ -1731,19 +1733,26 @@
       if (unlocked) {
         const speakKey = `essay_${sec.id}`;
         const isSpeaking = engineState.speakingKey === speakKey;
+        const essayTrOn = hasTranslation(sec) && isTranslationOn(sec);
+        const essayTrBtn = hasTranslation(sec)
+          ? `<button type="button" class="btn btn-outline btn-xs tr-toggle ${essayTrOn ? "active" : ""}" data-toggle-trans="${escapeHTML(sec.id)}">${essayTrOn ? "只看英文" : "逐句翻译"}</button>`
+          : "";
         modelHTML = `
           <div class="model-essay-card">
             <div class="model-essay-head">
               <span>满分参考范文（Model Essay）</span>
+              <span class="model-essay-actions">${essayTrBtn}
               <button
                 type="button"
                 class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
                 data-speak-key="${escapeHTML(speakKey)}"
                 data-speak-essay="${escapeHTML(sec.id)}"
                 data-speak-label="朗读范文"
-              >${isSpeaking ? "⏹ 停止朗读" : "朗读范文"}</button>
+              >${isSpeaking ? "⏹ 停止朗读" : "朗读范文"}</button></span>
             </div>
-            <div class="model-essay-body">${renderRichText(sec.modelEssay || "")}</div>
+            ${essayTrOn
+              ? `<div class="model-essay-body exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
+              : `<div class="model-essay-body">${renderRichText(sec.modelEssay || "")}</div>`}
           </div>
         `;
       } else {

@@ -1047,3 +1047,5 @@ body .exam-passage-bilingual .tr-fill-num {
 body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-fill { background: rgba(110, 231, 168, 0.14); color: #8ee6b4; }
 body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-word i { color: #94a3b8; }
 body .exam-passage-shell .tr-toggle.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+body .model-essay-actions { display: inline-flex; gap: 6px; align-items: center; }
+body .model-essay-card .tr-toggle.active { background: var(--primary); border-color: var(--primary); color: #fff; }

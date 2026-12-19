@@ -893,7 +893,354 @@ window.JINAN_PAPERS.push({
           "less than 少于"
         ],
         "tips": "NOT 题、步骤题都要回到原文逐项核对，不要凭生活经验作答（例如尺子）。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Reading a good book feels even better when you have a special bookmark.",
+          "zh": "如果有一枚特别的书签，读一本好书的感觉会更加美妙。",
+          "words": [
+            {
+              "w": "bookmark",
+              "pos": "n.",
+              "zh": "书签"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "（修饰比较级）更加；甚至"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Instead of buying one, why not make your own?",
+          "zh": "与其买一枚，为什么不自己动手做一枚呢？",
+          "words": [
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "代替；而不是"
+            },
+            {
+              "w": "why not do sth",
+              "pos": "phr.",
+              "zh": "为什么不做某事（表建议）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's quick, fun, and you can make it exactly how you like.",
+          "zh": "这样做又快又有趣，而且你可以完全按照自己喜欢的样子来做。",
+          "words": [
+            {
+              "w": "exactly",
+              "pos": "adv.",
+              "zh": "完全地；确切地"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Now I'll show you how to make a good DIY (do it yourself) bookmark.",
+          "zh": "现在我来教你如何做一枚好看的 DIY（自己动手做）书签。",
+          "words": [
+            {
+              "w": "DIY (do it yourself)",
+              "pos": "n.",
+              "zh": "自己动手做"
+            },
+            {
+              "w": "show sb how to do sth",
+              "pos": "phr.",
+              "zh": "向某人展示如何做某事"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "heading": true,
+          "en": "What to prepare:",
+          "zh": "准备材料：",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Please prepare a piece of thick card paper, for your DIY bookmark can be used for a long time with high-quality paper.",
+          "zh": "请准备一张厚卡纸，因为用优质纸张做成的 DIY 书签可以用很长时间。",
+          "words": [
+            {
+              "w": "prepare",
+              "pos": "v.",
+              "zh": "准备"
+            },
+            {
+              "w": "thick",
+              "pos": "adj.",
+              "zh": "厚的"
+            },
+            {
+              "w": "for",
+              "pos": "conj.",
+              "zh": "因为（补充说明理由）"
+            },
+            {
+              "w": "high-quality",
+              "pos": "adj.",
+              "zh": "高质量的；优质的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Then get scissors, colored pens and glue.",
+          "zh": "然后准备好剪刀、彩笔和胶水。",
+          "words": [
+            {
+              "w": "scissors",
+              "pos": "n.",
+              "zh": "剪刀"
+            },
+            {
+              "w": "glue",
+              "pos": "n.",
+              "zh": "胶水"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Common daily things are enough.",
+          "zh": "常见的日常用品就足够了。",
+          "words": [
+            {
+              "w": "common",
+              "pos": "adj.",
+              "zh": "常见的；普通的"
+            },
+            {
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "日常的；每天的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You can also prepare dried flowers or some nice small things if you like.",
+          "zh": "如果你喜欢，还可以准备一些干花或者漂亮的小物件。",
+          "words": [
+            {
+              "w": "dried",
+              "pos": "adj.",
+              "zh": "干的；干燥的（dried flowers 干花）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "heading": true,
+          "en": "How to make a DIY bookmark:",
+          "zh": "如何制作 DIY 书签：",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "First, cut the paper into a long, thin rectangle (长方形) — about 2 inches wide and 6 inches tall.",
+          "zh": "首先，把纸剪成一个细长的长方形——大约 2 英寸宽、6 英寸高。",
+          "words": [
+            {
+              "w": "cut ... into ...",
+              "pos": "phr.",
+              "zh": "把……剪成/切成……"
+            },
+            {
+              "w": "thin",
+              "pos": "adj.",
+              "zh": "细的；薄的"
+            },
+            {
+              "w": "inch",
+              "pos": "n.",
+              "zh": "英寸"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Next, color your bookmark!",
+          "zh": "接下来，给你的书签涂上颜色吧！",
+          "words": [
+            {
+              "w": "color",
+              "pos": "v.",
+              "zh": "给……涂色"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You can draw your favorite patterns or write beautiful lines from the books you read.",
+          "zh": "你可以画上自己最喜欢的图案，或者写下你读过的书中的优美句子。",
+          "words": [
+            {
+              "w": "pattern",
+              "pos": "n.",
+              "zh": "图案；模式"
+            },
+            {
+              "w": "line",
+              "pos": "n.",
+              "zh": "（诗文的）行；句子"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "If you want, you can glue on small things like soft cloth pieces or dried flowers to make it more beautiful.",
+          "zh": "如果你愿意，还可以粘上一些小东西，比如柔软的布片或干花，让它更漂亮。",
+          "words": [
+            {
+              "w": "glue on",
+              "pos": "phr.",
+              "zh": "粘上"
+            },
+            {
+              "w": "soft",
+              "pos": "adj.",
+              "zh": "柔软的"
+            },
+            {
+              "w": "cloth",
+              "pos": "n.",
+              "zh": "布；布料"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Finally, leave it in a cool place and let everything dry completely.",
+          "zh": "最后，把它放在阴凉的地方，让所有东西彻底晾干。",
+          "words": [
+            {
+              "w": "leave",
+              "pos": "v.",
+              "zh": "把……放在（某处）；留下"
+            },
+            {
+              "w": "cool",
+              "pos": "adj.",
+              "zh": "凉爽的；阴凉的"
+            },
+            {
+              "w": "dry",
+              "pos": "v.",
+              "zh": "变干；弄干"
+            },
+            {
+              "w": "completely",
+              "pos": "adv.",
+              "zh": "完全地；彻底地"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "That's it!",
+          "zh": "这样就做好了！",
+          "words": [
+            {
+              "w": "That's it.",
+              "pos": "phr.",
+              "zh": "就这样；完成了"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "This whole project takes less than 10 minutes.",
+          "zh": "整个制作过程只需要不到 10 分钟。",
+          "words": [
+            {
+              "w": "whole",
+              "pos": "adj.",
+              "zh": "整个的；全部的"
+            },
+            {
+              "w": "project",
+              "pos": "n.",
+              "zh": "项目；（手工）制作活动"
+            },
+            {
+              "w": "less than",
+              "pos": "phr.",
+              "zh": "少于；不到"
+            },
+            {
+              "w": "take",
+              "pos": "v.",
+              "zh": "花费（时间）"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Your handmade bookmark will be one-of-a-kind.",
+          "zh": "你亲手制作的书签将是独一无二的。",
+          "words": [
+            {
+              "w": "handmade",
+              "pos": "adj.",
+              "zh": "手工制作的"
+            },
+            {
+              "w": "one-of-a-kind",
+              "pos": "adj.",
+              "zh": "独一无二的"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you.",
+          "zh": "下次你拿起书本时，有自己亲手做的书签陪在身边，你会感到温暖又快乐。",
+          "words": [
+            {
+              "w": "pick up",
+              "pos": "phr.",
+              "zh": "拿起；捡起"
+            },
+            {
+              "w": "joyful",
+              "pos": "adj.",
+              "zh": "快乐的；高兴的"
+            },
+            {
+              "w": "beside",
+              "pos": "prep.",
+              "zh": "在……旁边"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "If you want more DIY ideas, visit www.diyeasy.com.",
+          "zh": "如果你想获得更多 DIY 创意，请访问 www.diyeasy.com。",
+          "words": [
+            {
+              "w": "idea",
+              "pos": "n.",
+              "zh": "主意；想法"
+            },
+            {
+              "w": "visit",
+              "pos": "v.",
+              "zh": "访问（网站）；参观"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-1-g1",
@@ -1110,7 +1457,393 @@ window.JINAN_PAPERS.push({
           "purpose 目标；意义"
         ],
         "tips": "第 28 题 C 项、第 26 题 D 项都是“把计划或现在的事当成已经发生/过去的事”，答题时要看清时态和时间状语。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Carlos Mendez, 38, grew up in a working-class community in Houston, Texas.",
+          "zh": "38 岁的 Carlos Mendez 在美国得克萨斯州休斯敦的一个工人阶层社区长大。",
+          "words": [
+            {
+              "w": "grow up",
+              "pos": "phr.",
+              "zh": "长大"
+            },
+            {
+              "w": "working-class",
+              "pos": "adj.",
+              "zh": "工人阶层的；工薪阶层的"
+            },
+            {
+              "w": "community",
+              "pos": "n.",
+              "zh": "社区"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "\"School never felt like it was for me,\" he once said.",
+          "zh": "“我从来都不觉得学校适合我。”他曾经这样说。",
+          "words": [
+            {
+              "w": "feel like",
+              "pos": "phr.",
+              "zh": "感觉像……"
+            },
+            {
+              "w": "once",
+              "pos": "adv.",
+              "zh": "曾经"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "For years, he had difficulty in reading, being able to read only a few simple words.",
+          "zh": "多年来，他阅读困难，只认得几个简单的单词。",
+          "words": [
+            {
+              "w": "have difficulty (in) doing sth",
+              "pos": "phr.",
+              "zh": "做某事有困难"
+            },
+            {
+              "w": "be able to do sth",
+              "pos": "phr.",
+              "zh": "能够做某事"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He worked part-time jobs — building work, gardening, food service, but his reading problem always held him back.",
+          "zh": "他做过各种兼职工作——干建筑活、做园艺、做餐饮服务，但阅读问题总是拖他的后腿。",
+          "words": [
+            {
+              "w": "part-time",
+              "pos": "adj.",
+              "zh": "兼职的；非全日制的"
+            },
+            {
+              "w": "gardening",
+              "pos": "n.",
+              "zh": "园艺"
+            },
+            {
+              "w": "service",
+              "pos": "n.",
+              "zh": "服务"
+            },
+            {
+              "w": "hold back",
+              "pos": "phr.",
+              "zh": "阻碍；妨碍（某人进步）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He depended on audio apps (音频软件) and asked others to read messages for him, and he often lied about his reading ability to avoid embarrassment.",
+          "zh": "他依靠音频软件，还请别人替他读信息；为了避免尴尬，他还常常在自己的阅读能力上撒谎。",
+          "words": [
+            {
+              "w": "depend on",
+              "pos": "phr.",
+              "zh": "依靠；依赖"
+            },
+            {
+              "w": "lie",
+              "pos": "v.",
+              "zh": "说谎（lie about 就……撒谎）"
+            },
+            {
+              "w": "ability",
+              "pos": "n.",
+              "zh": "能力"
+            },
+            {
+              "w": "avoid",
+              "pos": "v.",
+              "zh": "避免"
+            },
+            {
+              "w": "embarrassment",
+              "pos": "n.",
+              "zh": "尴尬；难堪"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "In 2024, after his daughter was born, he decided to change his life.",
+          "zh": "2024 年，女儿出生后，他决定改变自己的生活。",
+          "words": [
+            {
+              "w": "be born",
+              "pos": "phr.",
+              "zh": "出生"
+            },
+            {
+              "w": "decide to do sth",
+              "pos": "phr.",
+              "zh": "决定做某事"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "\"I want to read her bedtime stories one day,\" he told himself.",
+          "zh": "“我希望有一天能给她读睡前故事。”他对自己说。",
+          "words": [
+            {
+              "w": "bedtime",
+              "pos": "n.",
+              "zh": "就寝时间（bedtime story 睡前故事）"
+            },
+            {
+              "w": "one day",
+              "pos": "phr.",
+              "zh": "（将来）有一天"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "With the help of his wife, Lila, Carlos began learning to read at the age of 36.",
+          "zh": "在妻子 Lila 的帮助下，Carlos 36 岁时开始学习阅读。",
+          "words": [
+            {
+              "w": "with the help of",
+              "pos": "phr.",
+              "zh": "在……的帮助下"
+            },
+            {
+              "w": "at the age of",
+              "pos": "phr.",
+              "zh": "在……岁时"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Every night, they sat together at the kitchen table, starting with simple picture books and slowly moving to children's chapter books.",
+          "zh": "每天晚上，他们一起坐在厨房的餐桌旁，从简单的图画书读起，慢慢过渡到儿童章节书。",
+          "words": [
+            {
+              "w": "start with",
+              "pos": "phr.",
+              "zh": "从……开始"
+            },
+            {
+              "w": "move to",
+              "pos": "phr.",
+              "zh": "转到；过渡到"
+            },
+            {
+              "w": "chapter",
+              "pos": "n.",
+              "zh": "章节"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "\"There were nights I wanted to give up,\" he said.",
+          "zh": "“有些晚上我真想放弃。”他说。",
+          "words": [
+            {
+              "w": "give up",
+              "pos": "phr.",
+              "zh": "放弃"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But he kept going, and after a year, he could read full paragraphs without help.",
+          "zh": "但他坚持了下来，一年后，他已经能在没有别人帮助的情况下读完整段文字了。",
+          "words": [
+            {
+              "w": "keep going",
+              "pos": "phr.",
+              "zh": "坚持下去；继续"
+            },
+            {
+              "w": "full",
+              "pos": "adj.",
+              "zh": "完整的；满的"
+            },
+            {
+              "w": "paragraph",
+              "pos": "n.",
+              "zh": "段落"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Later, he even started sharing his reading journey on social media, which brought something unexpected.",
+          "zh": "后来，他甚至开始在社交媒体上分享自己的阅读历程，这给他带来了意想不到的收获。",
+          "words": [
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            },
+            {
+              "w": "journey",
+              "pos": "n.",
+              "zh": "旅程；历程"
+            },
+            {
+              "w": "social media",
+              "pos": "phr.",
+              "zh": "社交媒体"
+            },
+            {
+              "w": "unexpected",
+              "pos": "adj.",
+              "zh": "出乎意料的；意想不到的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "People began to follow his progress, cheering him on as he read more challenging books.",
+          "zh": "人们开始关注他的进步，在他读更有难度的书时为他加油鼓劲。",
+          "words": [
+            {
+              "w": "follow",
+              "pos": "v.",
+              "zh": "关注；跟随"
+            },
+            {
+              "w": "progress",
+              "pos": "n.",
+              "zh": "进步；进展"
+            },
+            {
+              "w": "cheer sb on",
+              "pos": "phr.",
+              "zh": "为某人加油"
+            },
+            {
+              "w": "challenging",
+              "pos": "adj.",
+              "zh": "有挑战性的；有难度的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"I realized my story might help someone else feel less alone,\" he said.",
+          "zh": "“我意识到，我的故事也许能让别人不再觉得那么孤单。”他说。",
+          "words": [
+            {
+              "w": "realize",
+              "pos": "v.",
+              "zh": "意识到"
+            },
+            {
+              "w": "alone",
+              "pos": "adj.",
+              "zh": "孤独的；独自的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Today, Carlos has over 250,000 followers on TikTok, where he posts live book readings and shares tips for adult learners.",
+          "zh": "如今，Carlos 在 TikTok 上拥有超过 25 万名粉丝，他在那里发布读书直播，并为成年学习者分享学习技巧。",
+          "words": [
+            {
+              "w": "follower",
+              "pos": "n.",
+              "zh": "关注者；粉丝"
+            },
+            {
+              "w": "post",
+              "pos": "v.",
+              "zh": "发布（信息、视频等）"
+            },
+            {
+              "w": "tip",
+              "pos": "n.",
+              "zh": "技巧；建议"
+            },
+            {
+              "w": "adult",
+              "pos": "adj.",
+              "zh": "成年的；成年人的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Many people say his videos have inspired them to pick up a book again.",
+          "zh": "许多人说，他的视频激励他们重新拿起了书本。",
+          "words": [
+            {
+              "w": "inspire sb to do sth",
+              "pos": "phr.",
+              "zh": "激励某人做某事"
+            },
+            {
+              "w": "pick up",
+              "pos": "phr.",
+              "zh": "拿起；捡起"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now, Carlos lives with his family in Austin, Texas.",
+          "zh": "现在，Carlos 和家人住在得克萨斯州的奥斯汀。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He reads to his daughter every night and hopes to write a children's book someday.",
+          "zh": "他每天晚上都给女儿读书，并希望将来有一天能写一本儿童读物。",
+          "words": [
+            {
+              "w": "hope to do sth",
+              "pos": "phr.",
+              "zh": "希望做某事"
+            },
+            {
+              "w": "someday",
+              "pos": "adv.",
+              "zh": "（将来）某一天"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"I never thought I'd be someone who could help others learn to read,\" he said.",
+          "zh": "“我从没想过自己会成为一个能帮助别人学会阅读的人。”他说。",
+          "words": [
+            {
+              "w": "help sb (to) do sth",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"This life, this family, this purpose — it's everything I've ever wanted.\"",
+          "zh": "“这样的生活，这样的家庭，这样的人生目标——这就是我一直以来想要的一切。”",
+          "words": [
+            {
+              "w": "purpose",
+              "pos": "n.",
+              "zh": "目的；（人生）目标"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-1-g2",
@@ -1330,7 +2063,382 @@ window.JINAN_PAPERS.push({
           "beast 野兽"
         ],
         "tips": "第 33 题 C 项（warn enemies）与原文“without inviting unwanted attention”方向相反，是本篇最大的陷阱。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "It is widely believed that big cats are often seen roaring (咆哮) loudly in the wild.",
+          "zh": "人们普遍认为，在野外常常能看到大型猫科动物大声咆哮。",
+          "words": [
+            {
+              "w": "It is widely believed that ...",
+              "pos": "phr.",
+              "zh": "人们普遍认为……"
+            },
+            {
+              "w": "roar",
+              "pos": "v.",
+              "zh": "咆哮；吼叫"
+            },
+            {
+              "w": "in the wild",
+              "pos": "phr.",
+              "zh": "在野外"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "However, scientists have recently uncovered something that goes against the long-standing idea: jaguars (美洲虎) can actually \"meow\", much like small house cats.",
+          "zh": "然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和家里的小猫非常相似。",
+          "words": [
+            {
+              "w": "uncover",
+              "pos": "v.",
+              "zh": "发现；揭露"
+            },
+            {
+              "w": "go against",
+              "pos": "phr.",
+              "zh": "违背；与……相反"
+            },
+            {
+              "w": "long-standing",
+              "pos": "adj.",
+              "zh": "长期存在的"
+            },
+            {
+              "w": "actually",
+              "pos": "adv.",
+              "zh": "实际上；其实"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "This surprising discovery is changing how we understand the communication among one of the Amazon's most powerful animals.",
+          "zh": "这一惊人的发现正在改变我们对美洲虎——这种亚马孙地区最强大的动物之一——彼此交流方式的认识。",
+          "words": [
+            {
+              "w": "surprising",
+              "pos": "adj.",
+              "zh": "令人惊讶的"
+            },
+            {
+              "w": "discovery",
+              "pos": "n.",
+              "zh": "发现"
+            },
+            {
+              "w": "communication",
+              "pos": "n.",
+              "zh": "交流；沟通"
+            },
+            {
+              "w": "powerful",
+              "pos": "adj.",
+              "zh": "强大的；有力的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Researchers from Brazil and the US set up cameras in the wide Pantanal wetlands and surrounding forests — one of the largest national park areas in Brazil.",
+          "zh": "来自巴西和美国的研究人员在广阔的潘塔纳尔湿地及周边森林里架设了摄像机——那里是巴西面积最大的国家公园区域之一。",
+          "words": [
+            {
+              "w": "researcher",
+              "pos": "n.",
+              "zh": "研究人员"
+            },
+            {
+              "w": "set up",
+              "pos": "phr.",
+              "zh": "安装；架设；建立"
+            },
+            {
+              "w": "wetland",
+              "pos": "n.",
+              "zh": "湿地"
+            },
+            {
+              "w": "surrounding",
+              "pos": "adj.",
+              "zh": "周围的；附近的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Over the course of two years, the cameras filmed uncommon scenes of mother jaguars and their babies communicating in their natural homes.",
+          "zh": "在两年的时间里，这些摄像机拍下了美洲虎妈妈和幼崽在自然栖息地中相互交流的罕见画面。",
+          "words": [
+            {
+              "w": "over the course of",
+              "pos": "phr.",
+              "zh": "在……期间"
+            },
+            {
+              "w": "film",
+              "pos": "v.",
+              "zh": "拍摄"
+            },
+            {
+              "w": "uncommon",
+              "pos": "adj.",
+              "zh": "罕见的；不常见的"
+            },
+            {
+              "w": "scene",
+              "pos": "n.",
+              "zh": "场景；画面"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "What they found was unexpected: instead of the deep roars typical of big cats, mother jaguars were making soft meowing sounds to call their young.",
+          "zh": "他们的发现出人意料：美洲虎妈妈发出的并不是大型猫科动物典型的那种低沉吼声，而是轻柔的“喵喵”声，用来呼唤自己的幼崽。",
+          "words": [
+            {
+              "w": "unexpected",
+              "pos": "adj.",
+              "zh": "出乎意料的"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "be typical of",
+              "pos": "phr.",
+              "zh": "是……的典型特征"
+            },
+            {
+              "w": "young",
+              "pos": "n.",
+              "zh": "（动物的）幼崽"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The babies answered with similar meows, creating a gentle exchange that helped them find each other in thick woods.",
+          "zh": "幼崽们也用相似的喵喵声回应，形成一种温柔的“对话”，帮助它们在茂密的树林中找到彼此。",
+          "words": [
+            {
+              "w": "similar",
+              "pos": "adj.",
+              "zh": "相似的"
+            },
+            {
+              "w": "gentle",
+              "pos": "adj.",
+              "zh": "温柔的；轻柔的"
+            },
+            {
+              "w": "exchange",
+              "pos": "n.",
+              "zh": "交流；交换"
+            },
+            {
+              "w": "thick",
+              "pos": "adj.",
+              "zh": "茂密的；厚的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This behavior appears to be a natural adaptation (适应) to the environment, where thick leaves can easily separate a mother from her babies.",
+          "zh": "这种行为似乎是对环境的一种自然适应，因为在那样的环境里，茂密的树叶很容易把母亲和幼崽隔开。",
+          "words": [
+            {
+              "w": "behavior",
+              "pos": "n.",
+              "zh": "行为"
+            },
+            {
+              "w": "appear to be",
+              "pos": "phr.",
+              "zh": "似乎是；看起来是"
+            },
+            {
+              "w": "adaptation",
+              "pos": "n.",
+              "zh": "适应"
+            },
+            {
+              "w": "separate A from B",
+              "pos": "phr.",
+              "zh": "把 A 和 B 分开"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Unlike the far-carrying roar showing power or preventing enemies, these meowing sounds are short, soft, and meant for close communication — perfect for keeping a family unit together without inviting unwanted attention from other animals.",
+          "zh": "那种能传得很远的吼声是用来显示力量或防范敌人的，而这些喵喵声则不同，它们短促、轻柔，专门用于近距离交流——非常适合让一家子聚在一起，又不会招来其他动物不必要的注意。",
+          "words": [
+            {
+              "w": "unlike",
+              "pos": "prep.",
+              "zh": "与……不同"
+            },
+            {
+              "w": "prevent",
+              "pos": "v.",
+              "zh": "防止；阻止（文中指防范敌人）"
+            },
+            {
+              "w": "be meant for",
+              "pos": "phr.",
+              "zh": "专为……；用于……"
+            },
+            {
+              "w": "attention",
+              "pos": "n.",
+              "zh": "注意；关注"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The discovery has greatly excited wildlife scientists.",
+          "zh": "这一发现让野生动物科学家们兴奋不已。",
+          "words": [
+            {
+              "w": "excite",
+              "pos": "v.",
+              "zh": "使兴奋"
+            },
+            {
+              "w": "wildlife",
+              "pos": "n.",
+              "zh": "野生动物"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "As far as researchers know, this is the first time such behavior has been scientifically recorded in jaguars.",
+          "zh": "据研究人员所知，这是首次在美洲虎身上科学地记录到这样的行为。",
+          "words": [
+            {
+              "w": "as far as sb knows",
+              "pos": "phr.",
+              "zh": "据某人所知"
+            },
+            {
+              "w": "this is the first time (that) ...",
+              "pos": "phr.",
+              "zh": "这是第一次……（从句常用现在完成时）"
+            },
+            {
+              "w": "record",
+              "pos": "v.",
+              "zh": "记录"
+            },
+            {
+              "w": "scientifically",
+              "pos": "adv.",
+              "zh": "科学地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "While lions, tigers, and leopards are physically unable to meow because of the differences in their vocal anatomy (声音解剖学), jaguars appear to have kept this ability — perhaps pointing to a gradual development or a special life skill.",
+          "zh": "狮子、老虎和豹子由于发声器官结构上的差异，在生理上无法发出喵喵声，而美洲虎似乎保留了这种能力——这或许表明这种能力是逐步演化而来的，又或许是一项特殊的生存技能。",
+          "words": [
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "然而；而（表对比）"
+            },
+            {
+              "w": "physically",
+              "pos": "adv.",
+              "zh": "身体上；生理上"
+            },
+            {
+              "w": "be unable to do sth",
+              "pos": "phr.",
+              "zh": "不能做某事"
+            },
+            {
+              "w": "point to",
+              "pos": "phr.",
+              "zh": "表明；指向"
+            },
+            {
+              "w": "gradual",
+              "pos": "adj.",
+              "zh": "逐渐的；逐步的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "This finding not only deepens our understanding of jaguar behaviors but also reminds us how much we still have to learn about even the most typical species.",
+          "zh": "这一发现不仅加深了我们对美洲虎行为的了解，还提醒我们：即使是对那些最典型的物种，我们要了解的东西也还有很多。",
+          "words": [
+            {
+              "w": "finding",
+              "pos": "n.",
+              "zh": "发现；研究结果"
+            },
+            {
+              "w": "not only ... but also ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "deepen",
+              "pos": "v.",
+              "zh": "加深"
+            },
+            {
+              "w": "remind",
+              "pos": "v.",
+              "zh": "提醒"
+            },
+            {
+              "w": "species",
+              "pos": "n.",
+              "zh": "物种"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It tells us that in the wild, the line between \"powerful beast\" and \"caring parent\" is often softer than we imagine.",
+          "zh": "它告诉我们，在野外，“强大的野兽”与“慈爱的父母”之间的界限往往比我们想象的更模糊。",
+          "words": [
+            {
+              "w": "line",
+              "pos": "n.",
+              "zh": "界线；界限"
+            },
+            {
+              "w": "beast",
+              "pos": "n.",
+              "zh": "野兽"
+            },
+            {
+              "w": "caring",
+              "pos": "adj.",
+              "zh": "有爱心的；关心他人的"
+            },
+            {
+              "w": "imagine",
+              "pos": "v.",
+              "zh": "想象"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-1-g3",
@@ -1551,7 +2659,391 @@ window.JINAN_PAPERS.push({
           "mental health 心理健康"
         ],
         "tips": "标题题选“覆盖全文 + 体现观点”的选项；A 项只对应引子，最容易误选。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Recently, a baby rabbit has been hanging around my backyard.",
+          "zh": "最近，一只小兔子总在我家后院里转悠。",
+          "words": [
+            {
+              "w": "hang around",
+              "pos": "phr.",
+              "zh": "闲逛；转悠"
+            },
+            {
+              "w": "backyard",
+              "pos": "n.",
+              "zh": "后院"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It sometimes nibbles (啃) on green plants or lies lazily in the sunshine.",
+          "zh": "它有时啃啃绿色植物，有时懒洋洋地躺在阳光下。",
+          "words": [
+            {
+              "w": "lie",
+              "pos": "v.",
+              "zh": "躺"
+            },
+            {
+              "w": "lazily",
+              "pos": "adv.",
+              "zh": "懒洋洋地"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Most of the time, it runs around sharply and rushes into corners so wildly that dirt flies up in messy circles.",
+          "zh": "大多数时候，它都在急速地四处乱窜，冲进角落时动作猛烈得让泥土一圈圈地乱飞起来。",
+          "words": [
+            {
+              "w": "most of the time",
+              "pos": "phr.",
+              "zh": "大多数时候"
+            },
+            {
+              "w": "rush",
+              "pos": "v.",
+              "zh": "冲；奔"
+            },
+            {
+              "w": "so ... that ...",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            },
+            {
+              "w": "wildly",
+              "pos": "adv.",
+              "zh": "疯狂地；狂野地"
+            },
+            {
+              "w": "messy",
+              "pos": "adj.",
+              "zh": "凌乱的；脏乱的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A human child acting this way would probably be made by their parents to clean up the yard and stay indoors.",
+          "zh": "如果一个人类小孩这样做，很可能会被父母逼着把院子打扫干净，并待在屋里。",
+          "words": [
+            {
+              "w": "be made to do sth",
+              "pos": "phr.",
+              "zh": "被迫做某事（make sb do sth 的被动形式）"
+            },
+            {
+              "w": "clean up",
+              "pos": "phr.",
+              "zh": "打扫干净"
+            },
+            {
+              "w": "indoors",
+              "pos": "adv.",
+              "zh": "在室内"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "If only more children could be as lucky as rabbits.",
+          "zh": "要是有更多孩子能像兔子一样幸运就好了。",
+          "words": [
+            {
+              "w": "if only",
+              "pos": "phr.",
+              "zh": "要是……就好了"
+            },
+            {
+              "w": "as ... as ...",
+              "pos": "phr.",
+              "zh": "和……一样"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In fact, most young people today aren't able to enjoy such freedom of movement.",
+          "zh": "事实上，如今大多数年轻人都没法像这样自由自在地活动。",
+          "words": [
+            {
+              "w": "in fact",
+              "pos": "phr.",
+              "zh": "事实上"
+            },
+            {
+              "w": "freedom",
+              "pos": "n.",
+              "zh": "自由"
+            },
+            {
+              "w": "movement",
+              "pos": "n.",
+              "zh": "活动；运动"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The World Health Organization reports that 81 percent of teenagers around the world take <u>insufficient</u> exercise, and it adds that the number of young people who stay still for long hours usually goes up with economic (经济的) growth.",
+          "zh": "世界卫生组织报告称，全世界 81% 的青少年运动量不足；该组织还补充说，长时间静坐不动的年轻人数量通常会随着经济的增长而上升。",
+          "words": [
+            {
+              "w": "insufficient",
+              "pos": "adj.",
+              "zh": "不足的；不够的"
+            },
+            {
+              "w": "the number of",
+              "pos": "phr.",
+              "zh": "……的数量"
+            },
+            {
+              "w": "stay still",
+              "pos": "phr.",
+              "zh": "保持不动"
+            },
+            {
+              "w": "go up",
+              "pos": "phr.",
+              "zh": "上升；增加"
+            },
+            {
+              "w": "growth",
+              "pos": "n.",
+              "zh": "增长；发展"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This situation does not happen by chance.",
+          "zh": "这种情况并不是偶然发生的。",
+          "words": [
+            {
+              "w": "situation",
+              "pos": "n.",
+              "zh": "情况；形势"
+            },
+            {
+              "w": "by chance",
+              "pos": "phr.",
+              "zh": "偶然；碰巧"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Many children fail to reach woods, fields, and other open spaces where they might play freely, while others are not allowed to do such activities by their parents.",
+          "zh": "许多孩子去不了树林、田野以及其他可以自由玩耍的开阔场所，而另一些孩子则是父母不允许他们进行这类活动。",
+          "words": [
+            {
+              "w": "fail to do sth",
+              "pos": "phr.",
+              "zh": "未能做某事"
+            },
+            {
+              "w": "freely",
+              "pos": "adv.",
+              "zh": "自由地"
+            },
+            {
+              "w": "be allowed to do sth",
+              "pos": "phr.",
+              "zh": "被允许做某事"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In the United States, many parents usually stop their children from wild play because of safety worries or the influence of social standards, which require kids to stay quiet in public places like waiting rooms, subways, bookstores and restaurants.",
+          "zh": "在美国，出于对安全的担忧或受社会规范的影响，许多父母通常不让孩子无拘无束地玩耍；这些社会规范要求孩子们在等候室、地铁、书店和餐馆等公共场所保持安静。",
+          "words": [
+            {
+              "w": "stop sb from doing sth",
+              "pos": "phr.",
+              "zh": "阻止某人做某事"
+            },
+            {
+              "w": "influence",
+              "pos": "n.",
+              "zh": "影响"
+            },
+            {
+              "w": "standard",
+              "pos": "n.",
+              "zh": "标准；规范"
+            },
+            {
+              "w": "require sb to do sth",
+              "pos": "phr.",
+              "zh": "要求某人做某事"
+            },
+            {
+              "w": "public",
+              "pos": "adj.",
+              "zh": "公共的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, this preference for calm behavior may wrongly suggest that inactivity is better, despite the fact that physical movement is especially important for children's development.",
+          "zh": "然而，这种对安静行为的偏爱可能会错误地暗示“不活动更好”，尽管事实上身体活动对孩子的成长发育尤为重要。",
+          "words": [
+            {
+              "w": "preference",
+              "pos": "n.",
+              "zh": "偏爱；偏好"
+            },
+            {
+              "w": "suggest",
+              "pos": "v.",
+              "zh": "暗示；表明"
+            },
+            {
+              "w": "despite the fact that ...",
+              "pos": "phr.",
+              "zh": "尽管……"
+            },
+            {
+              "w": "physical",
+              "pos": "adj.",
+              "zh": "身体的"
+            },
+            {
+              "w": "development",
+              "pos": "n.",
+              "zh": "发展；发育"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.",
+          "zh": "研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更能专注于手头的任务。",
+          "words": [
+            {
+              "w": "risk",
+              "pos": "n.",
+              "zh": "风险"
+            },
+            {
+              "w": "overweight",
+              "pos": "adj.",
+              "zh": "超重的"
+            },
+            {
+              "w": "develop",
+              "pos": "v.",
+              "zh": "患上（疾病）；发展"
+            },
+            {
+              "w": "active",
+              "pos": "adj.",
+              "zh": "活跃的；积极的"
+            },
+            {
+              "w": "be likely to do sth",
+              "pos": "phr.",
+              "zh": "可能做某事"
+            },
+            {
+              "w": "stay on task",
+              "pos": "phr.",
+              "zh": "专注于任务"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "And a recent study suggested that increased sedentary (久坐的) behavior in youth could affect a person's mental health into adulthood.",
+          "zh": "而最近的一项研究表明，青少年时期久坐行为增多，可能会影响一个人直至成年后的心理健康。",
+          "words": [
+            {
+              "w": "affect",
+              "pos": "v.",
+              "zh": "影响"
+            },
+            {
+              "w": "mental health",
+              "pos": "phr.",
+              "zh": "心理健康"
+            },
+            {
+              "w": "youth",
+              "pos": "n.",
+              "zh": "青少年时期；青春"
+            },
+            {
+              "w": "adulthood",
+              "pos": "n.",
+              "zh": "成年期"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Thankfully, providing kids with more freedom doesn't cost much money.",
+          "zh": "值得庆幸的是，给孩子更多的自由并不需要花很多钱。",
+          "words": [
+            {
+              "w": "thankfully",
+              "pos": "adv.",
+              "zh": "幸亏；值得庆幸的是"
+            },
+            {
+              "w": "provide sb with sth",
+              "pos": "phr.",
+              "zh": "为某人提供某物"
+            },
+            {
+              "w": "cost",
+              "pos": "v.",
+              "zh": "花费"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Mostly, it just requires a little creativity.",
+          "zh": "大多数情况下，这只需要一点点创造力。",
+          "words": [
+            {
+              "w": "mostly",
+              "pos": "adv.",
+              "zh": "主要地；大多数情况下"
+            },
+            {
+              "w": "creativity",
+              "pos": "n.",
+              "zh": "创造力"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "For example, parents can let kids play freely on a cheap yoga ball or do simple movement challenges.",
+          "zh": "例如，父母可以让孩子在便宜的瑜伽球上自由玩耍，或者做一些简单的运动挑战。",
+          "words": [
+            {
+              "w": "let sb do sth",
+              "pos": "phr.",
+              "zh": "让某人做某事"
+            },
+            {
+              "w": "challenge",
+              "pos": "n.",
+              "zh": "挑战"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-2",
@@ -1708,7 +3200,525 @@ window.JINAN_PAPERS.push({
           "positive 积极的"
         ],
         "tips": "做七选五时先读选项，划出 This / Such / But / Instead of 等标志词，再回到空格前后找对应线索；填完后通读全文检查逻辑是否通顺。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Rejection, or being refused, hurts a lot.",
+          "zh": "被拒绝，也就是遭到回绝，是非常伤人的。",
+          "words": [
+            {
+              "w": "rejection",
+              "pos": "n.",
+              "zh": "拒绝；被拒"
+            },
+            {
+              "w": "refuse",
+              "pos": "v.",
+              "zh": "拒绝"
+            },
+            {
+              "w": "hurt",
+              "pos": "v.",
+              "zh": "使伤心；使疼痛"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Whether in a professional, social or romantic situation, there's an especially strong pain if we feel we are not wanted.",
+          "zh": "无论是在工作、社交还是恋爱中，如果我们觉得自己不被需要，就会感到格外强烈的痛苦。",
+          "words": [
+            {
+              "w": "whether",
+              "pos": "conj.",
+              "zh": "无论（是……还是……）"
+            },
+            {
+              "w": "professional",
+              "pos": "adj.",
+              "zh": "职业的；专业的"
+            },
+            {
+              "w": "social",
+              "pos": "adj.",
+              "zh": "社交的；社会的"
+            },
+            {
+              "w": "romantic",
+              "pos": "adj.",
+              "zh": "恋爱的；浪漫的"
+            },
+            {
+              "w": "pain",
+              "pos": "n.",
+              "zh": "痛苦；疼痛"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[41|Most people have been turned down before.]]",
+          "zh": "大多数人以前都被拒绝过。",
+          "words": [
+            {
+              "w": "turn down",
+              "pos": "phr.",
+              "zh": "拒绝"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Such bad memories may remain in our minds for long, just like a heavy rock stuck in our head.",
+          "zh": "这样糟糕的记忆可能会在我们心中留存很久，就像一块沉重的石头卡在脑袋里。",
+          "words": [
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "记忆；回忆"
+            },
+            {
+              "w": "remain",
+              "pos": "v.",
+              "zh": "保持；留存"
+            },
+            {
+              "w": "stick",
+              "pos": "v.",
+              "zh": "卡住；粘住（过去分词 stuck）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Scientist Helen Fisher, who studies human behavior, found rejection and body injury had much in common.",
+          "zh": "研究人类行为的科学家 Helen Fisher 发现，被拒绝和身体受伤有很多共同之处。",
+          "words": [
+            {
+              "w": "behavior",
+              "pos": "n.",
+              "zh": "行为"
+            },
+            {
+              "w": "injury",
+              "pos": "n.",
+              "zh": "伤害；损伤"
+            },
+            {
+              "w": "have much in common",
+              "pos": "phr.",
+              "zh": "有很多共同之处"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Brain tests showed areas connected with physical and mental pain were more active.",
+          "zh": "大脑测试显示，与身体疼痛和精神痛苦相关的脑区更加活跃。",
+          "words": [
+            {
+              "w": "be connected with",
+              "pos": "phr.",
+              "zh": "与……有关；与……相连"
+            },
+            {
+              "w": "physical",
+              "pos": "adj.",
+              "zh": "身体的"
+            },
+            {
+              "w": "mental",
+              "pos": "adj.",
+              "zh": "精神的；心理的"
+            },
+            {
+              "w": "active",
+              "pos": "adj.",
+              "zh": "活跃的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Time did reduce the painful feelings for many people, but for some they could last for months or years.",
+          "zh": "对许多人来说，时间确实减轻了痛苦的感受，但对有些人来说，这种感受可能会持续数月甚至数年。",
+          "words": [
+            {
+              "w": "did + verb",
+              "pos": "phr.",
+              "zh": "确实……（did + 动词原形，表强调）"
+            },
+            {
+              "w": "reduce",
+              "pos": "v.",
+              "zh": "减少；减轻"
+            },
+            {
+              "w": "painful",
+              "pos": "adj.",
+              "zh": "痛苦的"
+            },
+            {
+              "w": "last",
+              "pos": "v.",
+              "zh": "持续"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Why does rejection hit so hard?",
+          "zh": "为什么被拒绝会让人如此受打击？",
+          "words": [
+            {
+              "w": "hit",
+              "pos": "v.",
+              "zh": "打击；（坏事）给……造成冲击"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When you are socially left out, you will suddenly feel cold and lonely, like being forced out of a forest camp to face wild dangers.",
+          "zh": "当你在社交中被冷落时，你会突然感到冰冷和孤独，就像被赶出森林营地，被迫去面对野外的种种危险。",
+          "words": [
+            {
+              "w": "leave out",
+              "pos": "phr.",
+              "zh": "冷落；把……排除在外（be left out 被冷落）"
+            },
+            {
+              "w": "lonely",
+              "pos": "adj.",
+              "zh": "孤独的；寂寞的"
+            },
+            {
+              "w": "force",
+              "pos": "v.",
+              "zh": "强迫；迫使"
+            },
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[42|This natural feeling comes from ancient times.]]",
+          "zh": "这种自然的感受源自远古时代。",
+          "words": [
+            {
+              "w": "natural",
+              "pos": "adj.",
+              "zh": "自然的；天生的"
+            },
+            {
+              "w": "ancient",
+              "pos": "adj.",
+              "zh": "古代的；远古的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Long ago, our ancestors depended on group warmth to stay alive.",
+          "zh": "很久以前，我们的祖先依靠群体的温暖才得以生存。",
+          "words": [
+            {
+              "w": "ancestor",
+              "pos": "n.",
+              "zh": "祖先；祖宗"
+            },
+            {
+              "w": "depend on",
+              "pos": "phr.",
+              "zh": "依靠；依赖"
+            },
+            {
+              "w": "warmth",
+              "pos": "n.",
+              "zh": "温暖"
+            },
+            {
+              "w": "stay alive",
+              "pos": "phr.",
+              "zh": "活下去；存活"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Being kicked off the group could have meant death, so it was something to be avoided at all costs.",
+          "zh": "被赶出群体在当时可能就意味着死亡，所以这是人们无论如何都要避免的事。",
+          "words": [
+            {
+              "w": "kick off",
+              "pos": "phr.",
+              "zh": "（文中）踢出；赶出"
+            },
+            {
+              "w": "could have done",
+              "pos": "phr.",
+              "zh": "（过去）本可能……"
+            },
+            {
+              "w": "avoid",
+              "pos": "v.",
+              "zh": "避免"
+            },
+            {
+              "w": "at all costs",
+              "pos": "phr.",
+              "zh": "不惜一切代价；无论如何"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Things have changed over time.",
+          "zh": "随着时间的推移，情况已经发生了变化。",
+          "words": [
+            {
+              "w": "over time",
+              "pos": "phr.",
+              "zh": "随着时间的推移"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "People today won't usually have to face such dangers.",
+          "zh": "如今的人们通常不必再面对这样的危险。",
+          "words": [
+            {
+              "w": "danger",
+              "pos": "n.",
+              "zh": "危险"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[43|But we still have a strong wish for care and protection from others.]]",
+          "zh": "但我们仍然强烈渴望得到他人的关爱和保护。",
+          "words": [
+            {
+              "w": "wish",
+              "pos": "n.",
+              "zh": "愿望；渴望"
+            },
+            {
+              "w": "care",
+              "pos": "n.",
+              "zh": "关心；照顾"
+            },
+            {
+              "w": "protection",
+              "pos": "n.",
+              "zh": "保护"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "However, it is not wise to keep away from rejection all the time in modern life.",
+          "zh": "然而，在现代生活中，一味地躲避被拒绝并不明智。",
+          "words": [
+            {
+              "w": "wise",
+              "pos": "adj.",
+              "zh": "明智的"
+            },
+            {
+              "w": "keep away from",
+              "pos": "phr.",
+              "zh": "远离；避开"
+            },
+            {
+              "w": "all the time",
+              "pos": "phr.",
+              "zh": "一直；总是"
+            },
+            {
+              "w": "modern",
+              "pos": "adj.",
+              "zh": "现代的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In fact, the fear of being refused hurts us far more than such experience itself.",
+          "zh": "事实上，对被拒绝的恐惧对我们的伤害，远远超过被拒绝这件事本身。",
+          "words": [
+            {
+              "w": "fear",
+              "pos": "n.",
+              "zh": "害怕；恐惧"
+            },
+            {
+              "w": "far",
+              "pos": "adv.",
+              "zh": "（修饰比较级）……得多"
+            },
+            {
+              "w": "experience",
+              "pos": "n.",
+              "zh": "经历"
+            },
+            {
+              "w": "itself",
+              "pos": "pron.",
+              "zh": "本身"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[44|If we always avoid being refused, we'll gradually not dare to take risks.]]",
+          "zh": "如果我们总是逃避被拒绝，就会渐渐不敢去冒险。",
+          "words": [
+            {
+              "w": "gradually",
+              "pos": "adv.",
+              "zh": "逐渐地"
+            },
+            {
+              "w": "dare",
+              "pos": "v.",
+              "zh": "敢于；胆敢"
+            },
+            {
+              "w": "take risks",
+              "pos": "phr.",
+              "zh": "冒险"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "As a result, our social world will become smaller and smaller.",
+          "zh": "结果，我们的社交圈就会变得越来越小。",
+          "words": [
+            {
+              "w": "as a result",
+              "pos": "phr.",
+              "zh": "结果；因此"
+            },
+            {
+              "w": "smaller and smaller",
+              "pos": "phr.",
+              "zh": "越来越小（比较级 + and + 比较级）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "To live a satisfying life, we need to discover our interests and strengths.",
+          "zh": "要过上令人满意的生活，我们需要发现自己的兴趣和长处。",
+          "words": [
+            {
+              "w": "satisfying",
+              "pos": "adj.",
+              "zh": "令人满意的"
+            },
+            {
+              "w": "discover",
+              "pos": "v.",
+              "zh": "发现"
+            },
+            {
+              "w": "strength",
+              "pos": "n.",
+              "zh": "长处；优势"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Meanwhile, we should step out of our comfort zone, bravely try new things and learn to accept failure.",
+          "zh": "同时，我们应该走出舒适区，勇敢地尝试新事物，并学会接受失败。",
+          "words": [
+            {
+              "w": "meanwhile",
+              "pos": "adv.",
+              "zh": "同时；与此同时"
+            },
+            {
+              "w": "step out of",
+              "pos": "phr.",
+              "zh": "走出"
+            },
+            {
+              "w": "comfort zone",
+              "pos": "phr.",
+              "zh": "舒适区"
+            },
+            {
+              "w": "accept",
+              "pos": "v.",
+              "zh": "接受"
+            },
+            {
+              "w": "failure",
+              "pos": "n.",
+              "zh": "失败"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[45|Instead of being defeated by difficulty, we can try to manage it.]]",
+          "zh": "我们可以试着去应对困难，而不是被它打败。",
+          "words": [
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "defeat",
+              "pos": "v.",
+              "zh": "打败；击败"
+            },
+            {
+              "w": "manage",
+              "pos": "v.",
+              "zh": "应对；处理；设法做到"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "We are fully able to overcome the fear of being refused, and this small change will surely bring us unexpected positive results.",
+          "zh": "我们完全有能力克服对被拒绝的恐惧，而这个小小的改变必定会给我们带来意想不到的积极结果。",
+          "words": [
+            {
+              "w": "fully",
+              "pos": "adv.",
+              "zh": "完全地；充分地"
+            },
+            {
+              "w": "overcome",
+              "pos": "v.",
+              "zh": "克服"
+            },
+            {
+              "w": "unexpected",
+              "pos": "adj.",
+              "zh": "意想不到的"
+            },
+            {
+              "w": "positive",
+              "pos": "adj.",
+              "zh": "积极的；正面的"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-3",
@@ -1924,7 +3934,190 @@ window.JINAN_PAPERS.push({
           "Would you like to ...? 你愿意……吗？"
         ],
         "tips": "填完后把五句话放回对话中整体读一遍，检查问答是否对应、语气是否连贯。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Li Jian: Hi, Uncle Yu. I saw you on the livestream (直播) yesterday! You were teaching dough figurine (面塑) making. How did you feel?",
+          "zh": "Li Jian：您好，于叔叔。我昨天在直播里看到您了！您当时在教大家做面塑。您感觉怎么样？",
+          "words": [
+            {
+              "w": "livestream",
+              "pos": "n.",
+              "zh": "直播"
+            },
+            {
+              "w": "dough figurine",
+              "pos": "phr.",
+              "zh": "面塑"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Mr. Yu: [[46|I was a bit nervous.]] But it was a wonderful try!",
+          "zh": "于师傅：我有点紧张。不过这是一次很棒的尝试！",
+          "words": [
+            {
+              "w": "a bit",
+              "pos": "phr.",
+              "zh": "有点儿"
+            },
+            {
+              "w": "nervous",
+              "pos": "adj.",
+              "zh": "紧张的"
+            },
+            {
+              "w": "try",
+              "pos": "n.",
+              "zh": "尝试"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Li Jian: You were great! Over 20,000 people saw it and some even bought your artworks. [[47|How many did you sell?]]",
+          "zh": "Li Jian：您太棒了！有两万多人观看，有些人甚至买了您的作品。您卖出了多少件？",
+          "words": [
+            {
+              "w": "artwork",
+              "pos": "n.",
+              "zh": "艺术品；作品"
+            },
+            {
+              "w": "sell",
+              "pos": "v.",
+              "zh": "卖；出售"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Mr. Yu: About 300 pieces. They were sold out in just one hour.",
+          "zh": "于师傅：大约 300 件。仅仅一个小时就卖光了。",
+          "words": [
+            {
+              "w": "piece",
+              "pos": "n.",
+              "zh": "件；块"
+            },
+            {
+              "w": "sell out",
+              "pos": "phr.",
+              "zh": "卖光（be sold out 被卖光）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Li Jian: Wow! That's fantastic. [[48|Did you get more fans?]]",
+          "zh": "Li Jian：哇！太了不起了。您收获了更多粉丝吗？",
+          "words": [
+            {
+              "w": "fantastic",
+              "pos": "adj.",
+              "zh": "极好的；了不起的"
+            },
+            {
+              "w": "fan",
+              "pos": "n.",
+              "zh": "粉丝；迷"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Mr. Yu: Yes, quite a few! And many people said they would come to our village to learn and relax next holiday.",
+          "zh": "于师傅：是的，还不少呢！而且很多人说下个假期要来我们村学习、放松一下。",
+          "words": [
+            {
+              "w": "quite a few",
+              "pos": "phr.",
+              "zh": "相当多；不少"
+            },
+            {
+              "w": "village",
+              "pos": "n.",
+              "zh": "村庄"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Li Jian: That's wonderful. You're not just shaping dough — you're keeping our culture alive.",
+          "zh": "Li Jian：太好了。您不只是在捏面团——更是在让我们的文化传承下去。",
+          "words": [
+            {
+              "w": "shape",
+              "pos": "v.",
+              "zh": "把……做成某种形状；塑造"
+            },
+            {
+              "w": "keep ... alive",
+              "pos": "phr.",
+              "zh": "使……延续下去；使……保持活力"
+            },
+            {
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "Mr. Yu: I'm glad young people still care. I will have another livestream next Saturday. [[49|Would you like to come?]]",
+          "zh": "于师傅：我很高兴年轻人仍然关心这些。下周六我还要再做一场直播。你愿意来吗？",
+          "words": [
+            {
+              "w": "care",
+              "pos": "v.",
+              "zh": "关心；在乎"
+            },
+            {
+              "w": "Would you like to do sth?",
+              "pos": "phr.",
+              "zh": "你愿意做某事吗？"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "Li Jian: Of course! What can I do?",
+          "zh": "Li Jian：当然愿意！我能做些什么呢？",
+          "words": []
+        },
+        {
+          "para": 10,
+          "en": "Mr. Yu: [[50|You can answer online questions.]]",
+          "zh": "于师傅：你可以在线回答网友的提问。",
+          "words": [
+            {
+              "w": "online",
+              "pos": "adj.",
+              "zh": "在线的；网上的"
+            }
+          ]
+        },
+        {
+          "para": 11,
+          "en": "Li Jian: Cool! And I can also share short videos on TikTok.",
+          "zh": "Li Jian：太酷了！我还可以在 TikTok 上分享短视频。",
+          "words": [
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-4",
@@ -2490,7 +4683,550 @@ window.JINAN_PAPERS.push({
           "live in the moment 活在当下"
         ],
         "tips": "完形填空先通读全文把握情感线；遇到拿不准的空，到后文找原词或同义词复现。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "My 3-year-old daughter Heidi ran around the backyard, playful as usual.",
+          "zh": "我 3 岁的女儿 Heidi 像往常一样调皮，在后院里跑来跑去。",
+          "words": [
+            {
+              "w": "backyard",
+              "pos": "n.",
+              "zh": "后院"
+            },
+            {
+              "w": "playful",
+              "pos": "adj.",
+              "zh": "爱玩的；顽皮的"
+            },
+            {
+              "w": "as usual",
+              "pos": "phr.",
+              "zh": "像往常一样"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She noticed the large jar (罐子) of sun tea and sat on its closed cover — a perfect little seat.",
+          "zh": "她注意到了那个装着日晒茶（放在阳光下泡出的茶）的大罐子，便坐在了它盖紧的盖子上——这简直是一个完美的小座位。",
+          "words": [
+            {
+              "w": "notice",
+              "pos": "v.",
+              "zh": "注意到"
+            },
+            {
+              "w": "jar",
+              "pos": "n.",
+              "zh": "罐子；广口瓶"
+            },
+            {
+              "w": "cover",
+              "pos": "n.",
+              "zh": "盖子"
+            },
+            {
+              "w": "seat",
+              "pos": "n.",
+              "zh": "座位"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But the jar suddenly [[51|broke]] into sharp pieces of glass.",
+          "zh": "可是罐子突然碎成了一块块锋利的玻璃碎片。",
+          "words": [
+            {
+              "w": "break into pieces",
+              "pos": "phr.",
+              "zh": "碎成碎片（break-broke-broken）"
+            },
+            {
+              "w": "sharp",
+              "pos": "adj.",
+              "zh": "锋利的"
+            },
+            {
+              "w": "glass",
+              "pos": "n.",
+              "zh": "玻璃"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Heidi screamed (尖叫) with a deep cut on her leg, [[52|blood]] pouring out.",
+          "zh": "Heidi 尖叫起来，她的腿上划了一道很深的口子，鲜血直往外涌。",
+          "words": [
+            {
+              "w": "scream",
+              "pos": "v.",
+              "zh": "尖叫"
+            },
+            {
+              "w": "cut",
+              "pos": "n.",
+              "zh": "伤口；切口"
+            },
+            {
+              "w": "blood",
+              "pos": "n.",
+              "zh": "血；血液"
+            },
+            {
+              "w": "pour out",
+              "pos": "phr.",
+              "zh": "涌出；倒出"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We rushed to the hospital.",
+          "zh": "我们急忙赶往医院。",
+          "words": [
+            {
+              "w": "rush",
+              "pos": "v.",
+              "zh": "冲；急忙赶往"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I tried to comfort her as she cried.",
+          "zh": "她哭的时候，我努力安慰她。",
+          "words": [
+            {
+              "w": "comfort",
+              "pos": "v.",
+              "zh": "安慰"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "After a long [[53|wait]], Dr. Anderson appeared, calm and friendly.",
+          "zh": "漫长的等待之后，Anderson 医生出现了，他沉着冷静，和蔼可亲。",
+          "words": [
+            {
+              "w": "wait",
+              "pos": "n.",
+              "zh": "等待；等候"
+            },
+            {
+              "w": "appear",
+              "pos": "v.",
+              "zh": "出现"
+            },
+            {
+              "w": "calm",
+              "pos": "adj.",
+              "zh": "冷静的；沉着的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He told a silly joke as he examined the cut.",
+          "zh": "他一边检查伤口，一边讲了个傻乎乎的笑话。",
+          "words": [
+            {
+              "w": "silly",
+              "pos": "adj.",
+              "zh": "傻的；愚蠢的"
+            },
+            {
+              "w": "joke",
+              "pos": "n.",
+              "zh": "笑话"
+            },
+            {
+              "w": "examine",
+              "pos": "v.",
+              "zh": "检查"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[54|Luckily]], it was pretty deep but not serious.",
+          "zh": "幸运的是，伤口虽然挺深，但并不严重。",
+          "words": [
+            {
+              "w": "luckily",
+              "pos": "adv.",
+              "zh": "幸运地"
+            },
+            {
+              "w": "pretty",
+              "pos": "adv.",
+              "zh": "相当；非常"
+            },
+            {
+              "w": "serious",
+              "pos": "adj.",
+              "zh": "严重的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He made Heidi so relaxed that she [[55|hardly]] noticed when he stitched (缝合) the wound.",
+          "zh": "他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有察觉。",
+          "words": [
+            {
+              "w": "so ... that ...",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            },
+            {
+              "w": "relaxed",
+              "pos": "adj.",
+              "zh": "放松的"
+            },
+            {
+              "w": "hardly",
+              "pos": "adv.",
+              "zh": "几乎不"
+            },
+            {
+              "w": "wound",
+              "pos": "n.",
+              "zh": "伤口"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "After bandaging, he took out a medical glove and [[56|blew]] it up like a balloon.",
+          "zh": "包扎好之后，他拿出一只医用手套，把它像气球一样吹了起来。",
+          "words": [
+            {
+              "w": "bandage",
+              "pos": "v.",
+              "zh": "用绷带包扎"
+            },
+            {
+              "w": "medical",
+              "pos": "adj.",
+              "zh": "医疗的；医学的"
+            },
+            {
+              "w": "glove",
+              "pos": "n.",
+              "zh": "手套"
+            },
+            {
+              "w": "blow up",
+              "pos": "phr.",
+              "zh": "把……吹胀；给……充气（blow-blew-blown）"
+            },
+            {
+              "w": "balloon",
+              "pos": "n.",
+              "zh": "气球"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Then he drew a chicken face [[57|on]] it.",
+          "zh": "接着，他在上面画了一张小鸡的脸。",
+          "words": [
+            {
+              "w": "draw",
+              "pos": "v.",
+              "zh": "画（draw-drew-drawn）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Heidi laughed and played with her new chicken toy for days [[58|until]] it finally lost its air.",
+          "zh": "Heidi 笑了起来，一连好几天都在玩她的新小鸡玩具，直到它最后漏光了气。",
+          "words": [
+            {
+              "w": "until",
+              "pos": "conj.",
+              "zh": "直到……为止"
+            },
+            {
+              "w": "lose",
+              "pos": "v.",
+              "zh": "失去（lose-lost-lost）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Fast forward thirty years, we [[59|recalled]] the sun-tea accident at a holiday dinner.",
+          "zh": "时间快进到三十年后，在一次节日晚餐上，我们回忆起了那次日晒茶罐事故。",
+          "words": [
+            {
+              "w": "fast forward",
+              "pos": "phr.",
+              "zh": "快进（指时间跳到以后）"
+            },
+            {
+              "w": "recall",
+              "pos": "v.",
+              "zh": "回想起；回忆"
+            },
+            {
+              "w": "accident",
+              "pos": "n.",
+              "zh": "事故；意外"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I described the broken glass, blood and wait.",
+          "zh": "我讲述了碎玻璃、鲜血和那段等待。",
+          "words": [
+            {
+              "w": "describe",
+              "pos": "v.",
+              "zh": "描述"
+            },
+            {
+              "w": "broken",
+              "pos": "adj.",
+              "zh": "破碎的；破损的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Heidi looked [[60|surprised]].",
+          "zh": "Heidi 看起来很惊讶。",
+          "words": [
+            {
+              "w": "surprised",
+              "pos": "adj.",
+              "zh": "惊讶的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"Oh, Mom,\" she said, \"that's not what happened at all.\"",
+          "zh": "“噢，妈妈，”她说，“事情根本不是那样的。”",
+          "words": [
+            {
+              "w": "not ... at all",
+              "pos": "phr.",
+              "zh": "根本不；一点也不"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "She shared her memory which was much more [[61|beautiful]]: a quick crash, a straight drive to the hospital, and kind Dr. Anderson with his funny chicken-head glove.",
+          "zh": "她讲出了自己的记忆，那段记忆要美好得多：短促的一声碎响，一路直奔医院，还有和蔼的 Anderson 医生和他那只滑稽的鸡头手套。",
+          "words": [
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "记忆；回忆"
+            },
+            {
+              "w": "crash",
+              "pos": "n.",
+              "zh": "碎裂声；撞击声"
+            },
+            {
+              "w": "straight",
+              "pos": "adj.",
+              "zh": "直接的；笔直的"
+            },
+            {
+              "w": "funny",
+              "pos": "adj.",
+              "zh": "滑稽的；好笑的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "She said she looked back happily on that day.",
+          "zh": "她说，回想起那一天，她感到很开心。",
+          "words": [
+            {
+              "w": "look back on",
+              "pos": "phr.",
+              "zh": "回顾；回想"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "I thought about Heidi's words for days.",
+          "zh": "接下来好几天，我一直在琢磨 Heidi 的话。",
+          "words": [
+            {
+              "w": "think about",
+              "pos": "phr.",
+              "zh": "思考；考虑"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "To her, it was a sweet visit to Grandpa Dr. Anderson instead of a bloody accident.",
+          "zh": "对她来说，那不是一场血淋淋的事故，而是一次去看“Anderson 医生爷爷”的甜蜜探访。",
+          "words": [
+            {
+              "w": "sweet",
+              "pos": "adj.",
+              "zh": "甜蜜的；美好的"
+            },
+            {
+              "w": "visit",
+              "pos": "n.",
+              "zh": "拜访；探望"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "bloody",
+              "pos": "adj.",
+              "zh": "血淋淋的；流血的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "I realized putting aside the hard parts was a [[62|skill]] worth learning.",
+          "zh": "我意识到，把那些艰难的部分放到一边，是一项值得学习的本领。",
+          "words": [
+            {
+              "w": "realize",
+              "pos": "v.",
+              "zh": "意识到"
+            },
+            {
+              "w": "put aside",
+              "pos": "phr.",
+              "zh": "把……放到一边；搁置"
+            },
+            {
+              "w": "skill",
+              "pos": "n.",
+              "zh": "技能；本领"
+            },
+            {
+              "w": "be worth doing",
+              "pos": "phr.",
+              "zh": "值得做某事"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "The past is past.",
+          "zh": "过去的就让它过去吧。",
+          "words": [
+            {
+              "w": "past",
+              "pos": "n.",
+              "zh": "过去；往事"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "[[63|Why]] do we go over the hard parts from time to time?",
+          "zh": "我们为什么还要时不时地去重温那些艰难的部分呢？",
+          "words": [
+            {
+              "w": "go over",
+              "pos": "phr.",
+              "zh": "回顾；重温；仔细检查"
+            },
+            {
+              "w": "from time to time",
+              "pos": "phr.",
+              "zh": "时不时；有时"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Now I try to live in the moment and enjoy the good.",
+          "zh": "现在，我努力活在当下，享受美好的事物。",
+          "words": [
+            {
+              "w": "live in the moment",
+              "pos": "phr.",
+              "zh": "活在当下"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Heidi taught me to always [[64|look]] on the bright side.",
+          "zh": "Heidi 教会我要永远看到事情光明的一面。",
+          "words": [
+            {
+              "w": "look on the bright side",
+              "pos": "phr.",
+              "zh": "看到事情好的一面；保持乐观"
+            },
+            {
+              "w": "teach sb to do sth",
+              "pos": "phr.",
+              "zh": "教某人做某事"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "And I am truly thankful to all the Dr. Andersons who are so good at what they do.",
+          "zh": "我也由衷地感谢所有像 Anderson 医生那样精通本职工作的人。",
+          "words": [
+            {
+              "w": "truly",
+              "pos": "adv.",
+              "zh": "真诚地；真正地"
+            },
+            {
+              "w": "be thankful to sb",
+              "pos": "phr.",
+              "zh": "感激某人"
+            },
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Their kindness to children will not soon be [[65|forgotten]].",
+          "zh": "他们对孩子们的善意，不会很快被人遗忘。",
+          "words": [
+            {
+              "w": "kindness",
+              "pos": "n.",
+              "zh": "善良；善意"
+            },
+            {
+              "w": "forget",
+              "pos": "v.",
+              "zh": "忘记（forget-forgot-forgotten）"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-5",
@@ -2727,7 +5463,393 @@ window.JINAN_PAPERS.push({
           "in the coming years 在未来几年"
         ],
         "tips": "做完后把答案放回原句通读一遍，重点检查三点：主谓一致、时态与时间状语是否匹配、句首单词是否大写。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "en": "Language, [[66|a]] special sign of human culture, has a long history going back to ancient times.",
+          "zh": "语言作为人类文化的一种特殊标志，有着可以追溯到远古时代的悠久历史。",
+          "words": [
+            {
+              "w": "sign",
+              "pos": "n.",
+              "zh": "标志；迹象"
+            },
+            {
+              "w": "human",
+              "pos": "adj.",
+              "zh": "人类的"
+            },
+            {
+              "w": "go back to",
+              "pos": "phr.",
+              "zh": "追溯到"
+            },
+            {
+              "w": "ancient",
+              "pos": "adj.",
+              "zh": "古代的；古老的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Every dialect (方言) is special and shows the history, culture and living [[67|habits]] of local people.",
+          "zh": "每一种方言都很特别，体现了当地人的历史、文化和生活习惯。",
+          "words": [
+            {
+              "w": "dialect",
+              "pos": "n.",
+              "zh": "方言"
+            },
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯（living habits 生活习惯）"
+            },
+            {
+              "w": "local",
+              "pos": "adj.",
+              "zh": "当地的；本地的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "These dialects are changing little by little because they [[68|are influenced]] by geography, society and business.",
+          "zh": "这些方言正在一点点地发生变化，因为它们受到地理、社会和商业的影响。",
+          "words": [
+            {
+              "w": "little by little",
+              "pos": "phr.",
+              "zh": "逐渐地；一点一点地"
+            },
+            {
+              "w": "influence",
+              "pos": "v.",
+              "zh": "影响（be influenced by 受……影响）"
+            },
+            {
+              "w": "geography",
+              "pos": "n.",
+              "zh": "地理"
+            },
+            {
+              "w": "society",
+              "pos": "n.",
+              "zh": "社会"
+            },
+            {
+              "w": "business",
+              "pos": "n.",
+              "zh": "商业；生意"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "With global communication increasing, it becomes more important to understand and treasure different kinds of languages.",
+          "zh": "随着全球交流日益增多，理解和珍视各种不同的语言变得更加重要。",
+          "words": [
+            {
+              "w": "global",
+              "pos": "adj.",
+              "zh": "全球的"
+            },
+            {
+              "w": "communication",
+              "pos": "n.",
+              "zh": "交流"
+            },
+            {
+              "w": "increase",
+              "pos": "v.",
+              "zh": "增加；增长"
+            },
+            {
+              "w": "treasure",
+              "pos": "v.",
+              "zh": "珍惜；珍视"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[69|Although]] education technology improves greatly, it is still hard for many students to learn more words well.",
+          "zh": "尽管教育技术有了很大的进步，但对许多学生来说，学好更多的单词仍然很难。",
+          "words": [
+            {
+              "w": "although",
+              "pos": "conj.",
+              "zh": "尽管；虽然"
+            },
+            {
+              "w": "technology",
+              "pos": "n.",
+              "zh": "技术"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "改进；提高"
+            },
+            {
+              "w": "It is hard for sb to do sth.",
+              "pos": "phr.",
+              "zh": "对某人来说做某事很难"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The difficulties include not only remembering new words but also knowing how [[70|to use]] them correctly in daily talks and writing.",
+          "zh": "这些困难不仅包括记住新单词，还包括知道如何在日常交谈和写作中正确地使用它们。",
+          "words": [
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            },
+            {
+              "w": "include",
+              "pos": "v.",
+              "zh": "包括"
+            },
+            {
+              "w": "not only ... but also ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "correctly",
+              "pos": "adv.",
+              "zh": "正确地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Many people think rich vocabulary helps us communicate well and express our ideas [[71|clearly]].",
+          "zh": "许多人认为，丰富的词汇量能帮助我们顺畅地交流，并清楚地表达自己的想法。",
+          "words": [
+            {
+              "w": "vocabulary",
+              "pos": "n.",
+              "zh": "词汇；词汇量"
+            },
+            {
+              "w": "communicate",
+              "pos": "v.",
+              "zh": "交流；沟通"
+            },
+            {
+              "w": "express",
+              "pos": "v.",
+              "zh": "表达"
+            },
+            {
+              "w": "clearly",
+              "pos": "adv.",
+              "zh": "清楚地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "An important way is to read lots of books, newspapers and short articles often.",
+          "zh": "一个重要的方法就是经常大量阅读书籍、报纸和短文。",
+          "words": [
+            {
+              "w": "article",
+              "pos": "n.",
+              "zh": "文章"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Keeping a positive attitude also makes a big difference.",
+          "zh": "保持积极的态度也会起到很大的作用。",
+          "words": [
+            {
+              "w": "positive",
+              "pos": "adj.",
+              "zh": "积极的"
+            },
+            {
+              "w": "attitude",
+              "pos": "n.",
+              "zh": "态度"
+            },
+            {
+              "w": "make a difference",
+              "pos": "phr.",
+              "zh": "有影响；起作用"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It helps students learn words in different situations and understand them much [[72|better]].",
+          "zh": "它能帮助学生在不同的情境中学习单词，并且把它们理解得透彻得多。",
+          "words": [
+            {
+              "w": "situation",
+              "pos": "n.",
+              "zh": "情境；情况"
+            },
+            {
+              "w": "much",
+              "pos": "adv.",
+              "zh": "（修饰比较级）……得多"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After all, words are not simple marks.",
+          "zh": "毕竟，词语并不是简单的符号。",
+          "words": [
+            {
+              "w": "after all",
+              "pos": "phr.",
+              "zh": "毕竟"
+            },
+            {
+              "w": "mark",
+              "pos": "n.",
+              "zh": "记号；符号"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They show our ideas, feelings and the world we live in.",
+          "zh": "它们展现了我们的思想、情感以及我们所生活的世界。",
+          "words": [
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感情；感受"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Every language carries special cultural meanings.",
+          "zh": "每一种语言都承载着特殊的文化内涵。",
+          "words": [
+            {
+              "w": "carry",
+              "pos": "v.",
+              "zh": "承载；携带"
+            },
+            {
+              "w": "cultural",
+              "pos": "adj.",
+              "zh": "文化的"
+            },
+            {
+              "w": "meaning",
+              "pos": "n.",
+              "zh": "意义；含义"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Protecting different languages [[73|is]] also a way to keep traditional culture alive.",
+          "zh": "保护不同的语言也是让传统文化延续下去的一种方式。",
+          "words": [
+            {
+              "w": "protect",
+              "pos": "v.",
+              "zh": "保护"
+            },
+            {
+              "w": "traditional",
+              "pos": "adj.",
+              "zh": "传统的"
+            },
+            {
+              "w": "keep ... alive",
+              "pos": "phr.",
+              "zh": "使……延续下去；使……保持活力"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, plenty of ancient dialects [[74|have disappeared]] in recent years.",
+          "zh": "然而，近年来，许多古老的方言已经消失了。",
+          "words": [
+            {
+              "w": "plenty of",
+              "pos": "phr.",
+              "zh": "大量的；许多"
+            },
+            {
+              "w": "disappear",
+              "pos": "v.",
+              "zh": "消失"
+            },
+            {
+              "w": "in recent years",
+              "pos": "phr.",
+              "zh": "近年来"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As countries become more connected, more language expressions [[75|will continue]] to spread from one to another in the coming years.",
+          "zh": "随着各国之间的联系日益紧密，在未来几年里，将会有更多的语言表达在各国之间不断传播。",
+          "words": [
+            {
+              "w": "connected",
+              "pos": "adj.",
+              "zh": "有联系的；相连的"
+            },
+            {
+              "w": "expression",
+              "pos": "n.",
+              "zh": "表达；词语"
+            },
+            {
+              "w": "continue to do sth",
+              "pos": "phr.",
+              "zh": "继续做某事"
+            },
+            {
+              "w": "spread",
+              "pos": "v.",
+              "zh": "传播；蔓延"
+            },
+            {
+              "w": "in the coming years",
+              "pos": "phr.",
+              "zh": "在未来几年里"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We should love our own languages and respect different language cultures around the world.",
+          "zh": "我们应该热爱自己的语言，并尊重世界各地不同的语言文化。",
+          "words": [
+            {
+              "w": "respect",
+              "pos": "v.",
+              "zh": "尊重"
+            },
+            {
+              "w": "around the world",
+              "pos": "phr.",
+              "zh": "世界各地"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sec-6-g0",
@@ -2957,7 +6079,245 @@ window.JINAN_PAPERS.push({
           "civilized 文明的"
         ],
         "tips": "范文约 135 词，用于学习句型和结构；考场上要控制在 100 词左右，可以把第二段的经历和第三段的建议各压缩成一两句。文中不要出现真实的人名和校名。"
-      }
+      },
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "My Opinions on Camping",
+          "zh": "我对露营的看法",
+          "words": [
+            {
+              "w": "opinion",
+              "pos": "n.",
+              "zh": "观点；看法"
+            },
+            {
+              "w": "camping",
+              "pos": "n.",
+              "zh": "露营"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Recently, camping has become a popular leisure activity in Jinan.",
+          "zh": "最近，露营已成为济南一项热门的休闲活动。",
+          "words": [
+            {
+              "w": "popular",
+              "pos": "adj.",
+              "zh": "受欢迎的；流行的"
+            },
+            {
+              "w": "leisure",
+              "pos": "n.",
+              "zh": "闲暇；休闲（leisure activity 休闲活动）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Every weekend, you can see colorful tents in city parks, by lakes, and in nearby woods.",
+          "zh": "每到周末，在城市公园里、湖边和附近的树林里，都能看到五颜六色的帐篷。",
+          "words": [
+            {
+              "w": "colorful",
+              "pos": "adj.",
+              "zh": "五颜六色的；色彩丰富的"
+            },
+            {
+              "w": "tent",
+              "pos": "n.",
+              "zh": "帐篷"
+            },
+            {
+              "w": "nearby",
+              "pos": "adj.",
+              "zh": "附近的"
+            },
+            {
+              "w": "wood",
+              "pos": "n.",
+              "zh": "树林（常用复数 woods）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In my opinion, camping is a wonderful way to relax as long as we do it responsibly.",
+          "zh": "在我看来，只要我们以负责任的方式露营，它就是一种很好的放松方式。",
+          "words": [
+            {
+              "w": "in my opinion",
+              "pos": "phr.",
+              "zh": "在我看来"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            },
+            {
+              "w": "as long as",
+              "pos": "phr.",
+              "zh": "只要"
+            },
+            {
+              "w": "responsibly",
+              "pos": "adv.",
+              "zh": "负责任地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Last spring, I went camping with my family by a quiet lake.",
+          "zh": "去年春天，我和家人在一个宁静的湖边露营。",
+          "words": [
+            {
+              "w": "go camping",
+              "pos": "phr.",
+              "zh": "去露营"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Breathing fresh air, listening to birds, and chatting under the stars helped me forget all my study stress and brought our family much closer.",
+          "zh": "呼吸新鲜空气、聆听鸟鸣、在星空下聊天，让我忘掉了所有的学习压力，也让我们一家人亲近了许多。",
+          "words": [
+            {
+              "w": "breathe",
+              "pos": "v.",
+              "zh": "呼吸"
+            },
+            {
+              "w": "chat",
+              "pos": "v.",
+              "zh": "聊天"
+            },
+            {
+              "w": "stress",
+              "pos": "n.",
+              "zh": "压力"
+            },
+            {
+              "w": "bring ... closer",
+              "pos": "phr.",
+              "zh": "使……更亲近"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "However, we must protect the environment while enjoying nature.",
+          "zh": "然而，在享受大自然的同时，我们必须保护环境。",
+          "words": [
+            {
+              "w": "protect",
+              "pos": "v.",
+              "zh": "保护"
+            },
+            {
+              "w": "environment",
+              "pos": "n.",
+              "zh": "环境"
+            },
+            {
+              "w": "nature",
+              "pos": "n.",
+              "zh": "大自然"
+            },
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "在……的同时；当……时"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "First, always take away all our rubbish instead of leaving it on the grass.",
+          "zh": "第一，一定要把我们所有的垃圾都带走，而不是把它们留在草地上。",
+          "words": [
+            {
+              "w": "take away",
+              "pos": "phr.",
+              "zh": "带走；拿走"
+            },
+            {
+              "w": "rubbish",
+              "pos": "n.",
+              "zh": "垃圾"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "leave",
+              "pos": "v.",
+              "zh": "留下；遗留"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, avoid lighting fires in green areas and never pick flowers or hurt trees.",
+          "zh": "第二，避免在绿地里生火，也绝不要采摘花朵或伤害树木。",
+          "words": [
+            {
+              "w": "avoid doing sth",
+              "pos": "phr.",
+              "zh": "避免做某事"
+            },
+            {
+              "w": "light a fire",
+              "pos": "phr.",
+              "zh": "生火"
+            },
+            {
+              "w": "pick",
+              "pos": "v.",
+              "zh": "采；摘"
+            },
+            {
+              "w": "hurt",
+              "pos": "v.",
+              "zh": "伤害"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If everyone camps in a civilized way, we can enjoy nature and keep Jinan green and beautiful together.",
+          "zh": "如果每个人都文明露营，我们就能一起享受大自然，让济南保持绿色和美丽。",
+          "words": [
+            {
+              "w": "camp",
+              "pos": "v.",
+              "zh": "露营"
+            },
+            {
+              "w": "civilized",
+              "pos": "adj.",
+              "zh": "文明的"
+            },
+            {
+              "w": "in a ... way",
+              "pos": "phr.",
+              "zh": "以……的方式"
+            },
+            {
+              "w": "keep sth + adj.",
+              "pos": "phr.",
+              "zh": "使某物保持某种状态"
+            }
+          ]
+        }
+      ]
     }
   ]
 });
