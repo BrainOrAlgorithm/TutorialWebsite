@@ -1193,7 +1193,7 @@ window.JINAN_PAPERS.push({
       "title": "第二部分 阅读 · 第一节 B篇",
       "type": "mcq",
       "subtitle": "共5小题，每小题2分，满分10分",
-      "passage": "【B】\n    Yesterday my dad and I went hiking in the mountain. We enjoyed the fresh air and would live in the hotel room for another two days. However, I thought it was one of the most unforgettable experiences of my life! A storm woke me up early. I got up and looked out of the window of our hotel. I listened to the thunder (雷声) and watched the lightning. It wasn't scary at that time, but it was exciting!\n    But then I looked at my phone and saw on the news that a hurricane was coming. I asked my dad what a hurricane is and asked him if he knew what to do. He told me not to worry because a hurricane is just a big storm. We stayed in our hotel room and by the afternoon, there was even more rain. And the winds were getting stronger and stronger.\n    In the evening, a hotel worker asked all the visitors to go to the dining hall. When we were all inside, we put tables in front of the doors and then we got down on the floor together in the corner. We waited and waited. The winds got louder, the rain became heavier and then it suddenly went dark. I was so startled that I held my dad's hand. We stayed there for a long time.\n    Finally, morning arrived. The storm was over. I felt so happy that we were safe. I hope I will never have a night like that again.",
+      "passage": "【B】\n    Yesterday my dad and I went hiking in the mountain. We enjoyed the fresh air and would live in the hotel room for another two days. However, I thought it was one of the most unforgettable experiences of my life! A storm woke me up early. I got up and looked out of the window of our hotel. I listened to the thunder (雷声) and watched the lightning. It wasn't scary at that time, but it was exciting!\n    But then I looked at my phone and saw on the news that a hurricane was coming. I asked my dad what a hurricane is and asked him if he knew what to do. He told me not to worry because a hurricane is just a big storm. We stayed in our hotel room and by the afternoon, there was even more rain. And the winds were getting stronger and stronger.\n    In the evening, a hotel worker asked all the visitors to go to the dining hall. When we were all inside, we put tables in front of the doors and then we got down on the floor together in the corner. We waited and waited. The winds got louder, the rain became heavier and then it suddenly went dark. I was so <u>startled</u> that I held my dad's hand. We stayed there for a long time.\n    Finally, morning arrived. The storm was over. I felt so happy that we were safe. I hope I will never have a night like that again.",
       "translation": [
         {
           "para": 1,
@@ -1483,7 +1483,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I was so startled that I held my dad's hand.",
+          "en": "I was so <u>startled</u> that I held my dad's hand.",
           "zh": "我吓了一大跳，紧紧抓住了爸爸的手。",
           "words": [
             {
