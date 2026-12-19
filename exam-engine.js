@@ -190,8 +190,8 @@
 
       (paper.sections || []).forEach((sec) => {
         if (!sec) return;
-        if (sec.type === "sentence") sec.type = "fill";
-        else if (sec.type === "seven_five") sec.type = "gap75";
+        if (sec.type === "sentence" || sec.type === "short") sec.type = "fill";
+        else if (sec.type === "seven_five" || sec.type === "gapfill") sec.type = "gap75";
         else if (sec.type === "essay") sec.type = "writing";
         else if (sec.type === "mcq" && (/完形/.test(sec.title || "") || /cloze/i.test(sec.id || ""))) {
           sec.type = "cloze";
