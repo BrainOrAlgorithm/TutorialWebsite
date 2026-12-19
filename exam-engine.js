@@ -1765,6 +1765,160 @@
   }
 
   // ==================== 渲染写作大题 ====================
+  // ==================== 作文 · 满分写作思路（审题 → 提纲 → 逐步成文 → 满分理由 → 失分点 → 词汇句型） ====================
+  function wgText(v) {
+    return renderRichText(String(v == null ? "" : v));
+  }
+
+  function wgList(arr) {
+    return (Array.isArray(arr) ? arr : []).filter((x) => x !== null && x !== undefined && x !== "");
+  }
+
+  function renderWritingGuideHTML(sec) {
+    const g = sec.writingGuide;
+    if (!g || typeof g !== "object") return "";
+    const blocks = [];
+    const t = g.task || {};
+
+    const facts = [
+      ["文体", t.genre], ["写作对象", t.audience], ["人称", t.person], ["时态", t.tense], ["词数要求", t.wordLimit]
+    ].filter((f) => f[1]);
+    const points = wgList(t.points);
+    const notes = wgList(t.notes);
+    if (facts.length || points.length || notes.length) {
+      blocks.push(`
+        <section class="wg-block">
+          <h4 class="wg-h"><span class="wg-no">1</span>审题：先弄清楚“写什么、写给谁、怎么写”</h4>
+          ${facts.length ? `<dl class="wg-facts">${facts.map((f) => `<div><dt>${f[0]}</dt><dd>${wgText(f[1])}</dd></div>`).join("")}</dl>` : ""}
+          ${points.length ? `
+            <div class="wg-sub">要点清单（逐条落实到范文，一个都不能漏）</div>
+            <ol class="wg-points">${points.map((p) => {
+              const pt = typeof p === "string" ? { point: p } : p;
+              const quotes = wgList(Array.isArray(pt.quote) ? pt.quote : [pt.quote]);
+              return `<li><div class="wg-point">${wgText(pt.point)}</div>${quotes.length ? `<div class="wg-quote">${quotes.map((q) => `<div>${wgText(q)}</div>`).join("")}</div>` : ""}</li>`;
+            }).join("")}</ol>` : ""}
+          ${notes.length ? `<div class="wg-sub">特别注意</div><ul class="wg-notes">${notes.map((n) => `<li>${wgText(n)}</li>`).join("")}</ul>` : ""}
+        </section>`);
+    }
+
+    const outline = wgList(g.outline);
+    if (outline.length) {
+      blocks.push(`
+        <section class="wg-block">
+          <h4 class="wg-h"><span class="wg-no">2</span>谋篇布局：全文提纲</h4>
+          <ol class="wg-outline">${outline.map((o) => {
+            const it = typeof o === "string" ? { content: o } : o;
+            return `<li>${it.part ? `<b>${wgText(it.part)}</b>` : ""}${it.content ? `<div>${wgText(it.content)}</div>` : ""}${it.purpose ? `<div class="wg-purpose">${wgText(it.purpose)}</div>` : ""}</li>`;
+          }).join("")}</ol>
+        </section>`);
+    }
+
+    const steps = wgList(g.steps);
+    if (steps.length) {
+      blocks.push(`
+        <section class="wg-block">
+          <h4 class="wg-h"><span class="wg-no">3</span>一步一步写出来</h4>
+          <div class="wg-steps">${steps.map((s, i) => {
+            const st = typeof s === "string" ? { detail: s } : s;
+            const writes = wgList(Array.isArray(st.write) ? st.write : (st.write ? [st.write] : []));
+            return `
+              <div class="wg-step">
+                <div class="wg-step-title"><span class="wg-step-no">第 ${i + 1} 步</span>${wgText(st.title || "")}</div>
+                ${st.detail ? `<div class="wg-step-detail">${wgText(st.detail)}</div>` : ""}
+                ${writes.length ? `<div class="wg-write">${writes.map((w) => `<div>${wgText(w)}</div>`).join("")}</div>` : ""}
+                ${st.why ? `<div class="wg-step-why"><b>为什么这样写：</b>${wgText(st.why)}</div>` : ""}
+              </div>`;
+          }).join("")}</div>
+        </section>`);
+    }
+
+    const full = wgList(g.fullMarks);
+    if (full.length) {
+      blocks.push(`
+        <section class="wg-block">
+          <h4 class="wg-h"><span class="wg-no">4</span>为什么这篇能拿满分</h4>
+          <div class="wg-marks">${full.map((m) => {
+            const it = typeof m === "string" ? { detail: m } : m;
+            return `<div class="wg-mark">${it.aspect ? `<div class="wg-mark-k">${wgText(it.aspect)}</div>` : ""}<div class="wg-mark-v">${wgText(it.detail || "")}</div></div>`;
+          }).join("")}</div>
+        </section>`);
+    }
+
+    const pits = wgList(g.pitfalls);
+    if (pits.length) {
+      blocks.push(`
+        <section class="wg-block">
+          <h4 class="wg-h"><span class="wg-no">5</span>常见失分点（对照自查）</h4>
+          <ul class="wg-pits">${pits.map((p) => {
+            if (typeof p === "string") return `<li>${wgText(p)}</li>`;
+            return `<li>${p.wrong ? `<div class="wg-wrong">✗ ${wgText(p.wrong)}</div>` : ""}${p.right ? `<div class="wg-right">✓ ${wgText(p.right)}</div>` : ""}${p.why ? `<div class="wg-pit-why">${wgText(p.why)}</div>` : ""}</li>`;
+          }).join("")}</ul>
+        </section>`);
+    }
+
+    const vocab = wgList(g.keyVocab);
+    if (vocab.length) {
+      blocks.push(`
+        <section class="wg-block">
+          <h4 class="wg-h"><span class="wg-no">6</span>重点词汇与短语（范文原句中的用法）</h4>
+          <div class="wg-table-wrap"><table class="wg-vocab">
+            <thead><tr><th>词汇 / 短语</th><th>释义</th><th>范文中的用法</th></tr></thead>
+            <tbody>${vocab.map((v) => {
+              const it = typeof v === "string" ? { w: v } : v;
+              return `<tr><td><b>${escapeHTML(it.w || "")}</b>${it.pos ? ` <i>${escapeHTML(it.pos)}</i>` : ""}</td><td>${wgText(it.zh || "")}${it.note ? `<div class="wg-vnote">${wgText(it.note)}</div>` : ""}</td><td>${wgText(it.inEssay || "")}</td></tr>`;
+            }).join("")}</tbody>
+          </table></div>
+        </section>`);
+    }
+
+    const sents = wgList(g.keySentences);
+    if (sents.length) {
+      blocks.push(`
+        <section class="wg-block">
+          <h4 class="wg-h"><span class="wg-no">7</span>亮点句型（可直接迁移到其他作文）</h4>
+          <div class="wg-sents">${sents.map((s) => {
+            const it = typeof s === "string" ? { en: s } : s;
+            return `<div class="wg-sent"><div class="wg-sent-en">${wgText(it.en || "")}</div>${it.zh ? `<div class="wg-sent-zh">${wgText(it.zh)}</div>` : ""}${it.pattern ? `<div class="wg-sent-pat"><b>句型：</b>${wgText(it.pattern)}</div>` : ""}${it.note ? `<div class="wg-sent-note">${wgText(it.note)}</div>` : ""}</div>`;
+          }).join("")}</div>
+        </section>`);
+    }
+
+    if (g.officialNote) {
+      blocks.push(`
+        <section class="wg-block wg-official">
+          <h4 class="wg-h"><span class="wg-no">i</span>关于本篇范文</h4>
+          <div class="wg-step-detail">${wgText(g.officialNote)}</div>
+        </section>`);
+    }
+
+    if (!blocks.length) return "";
+    return `
+      <div class="writing-guide-card">
+        <div class="writing-guide-head">满分写作思路 · 一步一步拆解这篇范文</div>
+        <div class="writing-guide-body">${blocks.join("")}</div>
+      </div>`;
+  }
+
+  function renderWritingGuidePrintHTML(sec) {
+    const g = sec.writingGuide;
+    if (!g || typeof g !== "object") return "";
+    const t = g.task || {};
+    let h = `<div class="ans-block"><p class="ans-title">【满分写作思路】</p>`;
+    const facts = [["文体", t.genre], ["写作对象", t.audience], ["人称", t.person], ["时态", t.tense], ["词数", t.wordLimit]].filter((f) => f[1]);
+    if (facts.length) h += `<p>${facts.map((f) => `<strong>${f[0]}：</strong>${wgText(f[1])}`).join("；")}</p>`;
+    const pts = wgList(t.points);
+    if (pts.length) h += `<p><strong>要点：</strong>${pts.map((p, i) => `${i + 1}. ${wgText(typeof p === "string" ? p : p.point)}`).join("　")}</p>`;
+    const outline = wgList(g.outline);
+    if (outline.length) h += `<p><strong>提纲：</strong>${outline.map((o) => wgText(typeof o === "string" ? o : `${o.part || ""}${o.part && o.content ? "：" : ""}${o.content || ""}`)).join(" → ")}</p>`;
+    wgList(g.steps).forEach((st, i) => {
+      const it = typeof st === "string" ? { detail: st } : st;
+      h += `<p><strong>第 ${i + 1} 步 ${wgText(it.title || "")}</strong> ${wgText(it.detail || "")}</p>`;
+    });
+    const vocab = wgList(g.keyVocab);
+    if (vocab.length) h += `<p><strong>重点词汇：</strong>${vocab.map((v) => typeof v === "string" ? escapeHTML(v) : `${escapeHTML(v.w || "")} ${escapeHTML(v.zh || "")}`).join("；")}</p>`;
+    return h + `</div>`;
+  }
+
   function renderWritingBodyHTML(sec, secIdx) {
     const essayText = engineState.essays[sec.id] || "";
     const isChineseEssay = engineState.paper && engineState.paper.subject === "语文";
@@ -1784,7 +1938,7 @@
         modelHTML = `
           <div class="model-essay-card">
             <div class="model-essay-head">
-              <span>满分参考范文（Model Essay）</span>
+              <span>满分参考范文（Model Essay）${sec.writingGuide && sec.writingGuide.wordCount ? `<span class="model-essay-wc">${escapeHTML(String(sec.writingGuide.wordCount))}</span>` : ""}</span>
               <span class="model-essay-actions">${essayTrBtn}
               <button
                 type="button"
@@ -1798,6 +1952,7 @@
               ? `<div class="model-essay-body exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
               : `<div class="model-essay-body">${renderRichText(sec.modelEssay || "")}</div>`}
           </div>
+          ${renderWritingGuideHTML(sec)}
         `;
       } else {
         modelHTML = `
@@ -1823,7 +1978,7 @@
         >${escapeHTML(essayText)}</textarea>
         <div class="writing-actions">
           <button type="button" class="btn btn-outline btn-sm" data-toggle-essay="${escapeHTML(sec.id)}">
-            ${showModel ? "收起高分范文" : "查看高分范文与听读"}
+            ${showModel ? (sec.writingGuide ? "收起范文与写作思路" : "收起高分范文") : (sec.writingGuide ? "查看满分范文 · 写作思路 · 翻译" : "查看高分范文与听读")}
           </button>
         </div>
         ${modelHTML}
@@ -3019,6 +3174,7 @@
           body += `<div>${"<p class='wline'>&nbsp;</p>".repeat(12)}</div>`;
         } else if (sec.modelEssay) {
           body += `<div class="ans-block"><p class="ans-title">【满分参考范文】</p><p>${renderRichText(sec.modelEssay)}</p></div>`;
+          body += renderWritingGuidePrintHTML(sec);
         }
       } else {
         body += qList.map((q) => {

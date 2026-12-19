@@ -5625,34 +5625,35 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "visualId": "g9-zk26-writing-4panels",
       "passage": "假定你是李华，你校微信公众号发布了学校春季运动会的相关报道，其中一组题为“携手冲线的冠军”的图片引起了你的笔友 Dennis 的关注，他来信想了解具体发生了什么。请你用英语写一封回信，为他讲述事件的全过程。\n\n内容包括：\n1. 描述图片故事（①两女孩领跑追逐 ②前方选手意外摔倒，后方同学立刻停步 ③俯身搀扶拉起 ④152号与245号携手相扶共同冲过终点线）；\n2. 分享你的感悟。\n\n注意：1. 词数 100 左右，开头、结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：finishing line 终点线　champion 冠军\n\nDear Dennis,\n    How's it going? Glad to receive your e-mail. I'm writing to tell you something about ...\n    What do you think of the story? Looking forward to your reply!\nYours,\nLi Hua",
-      "modelEssay": "Dear Dennis,\n    How's it going? Glad to receive your e-mail. I'm writing to tell you something about the running race of our spring sports meeting last Friday.\n    Chen Jie and Li Mei competed in the 800-meter race at our spring sports meeting. In the first half, they spared no effort to take the lead, with Chen Jie just a little behind. When only 10 meters remained to the finishing line, Li Mei suddenly fell down. Seeing this, Chen Jie stopped at once to help her stand up. They supported each other and crossed the finishing line arm in arm. All students cheered for the two special champions. I was greatly touched. The story tells us real sportsmanship lies in friendship and kindness rather than winning the race.\n    What do you think of the story? Looking forward to your reply!\nYours,\nLi Hua",
+      "modelEssay": "Dear Dennis,\n    How's it going? Glad to receive your e-mail. I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".\n    It happened during the girls' 800-meter race at our spring sports meeting. No. 152 was leading the race, with No. 245 close behind. Unluckily, No. 152 suddenly fell over. Instead of running past her, No. 245 stopped at once. She held out her hand and pulled her up. Supporting each other, they crossed the finishing line side by side. Everyone watching cheered for them.\n    The story moved me deeply. To me, a true champion is not just the fastest runner, but the one who never leaves others behind. Winning matters, but kindness and friendship matter more.\n    What do you think of the story? Looking forward to your reply!\nYours,\nLi Hua",
       "handout": {
         "title": "书面表达《携手冲线的冠军》· 看图记叙回信写作讲义",
         "corePoints": [
-          "审题要点：① 文体是给笔友 Dennis 的回信，开头（Dear Dennis ... I'm writing to tell you something about ...）和结尾（What do you think of the story? ... Yours, Li Hua）已给出；② 内容两部分：按四幅图讲清事件经过 + 分享感悟；③ 叙事用一般过去时，感悟可用一般现在时；④ 不得出现真实的人名、校名。",
-          "结构：补全开头句（the running race of our spring sports meeting）→ 按图 ①②③④ 依次叙述：两人领跑追逐 → 前方选手摔倒 → 后方同学停步搀扶 → 携手冲过终点 → 写观众反应和自己的感受 → 一句话点明感悟。",
-          "四图对应句（范文）：① they spared no effort to take the lead, with Chen Jie just a little behind；② Li Mei suddenly fell down；③ Seeing this, Chen Jie stopped at once to help her stand up；④ They supported each other and crossed the finishing line arm in arm。",
-          "高分句型：with 复合结构（with Chen Jie just a little behind）；When only 10 meters remained to the finishing line, ...（时间状语从句交代紧张时刻）；Seeing this, ...（现在分词作状语）；... lies in ... rather than ...（在于……而不在于……）。",
-          "范文亮点：用 All students cheered for the two special champions 照应参考词汇 champion，用 I was greatly touched 自然过渡到感悟，最后以 real sportsmanship lies in friendship and kindness rather than winning the race 点明主题，叙事与感悟比例恰当。"
+          "审题要点：① 文体是给笔友 Dennis 的回信，开头（How's it going? … something about …）和结尾（What do you think of the story? …）已给出，开头句的后半句要自己补全；② 内容两部分：按四幅图讲清事件经过 + 分享感悟；③ 叙事用一般过去时，感悟用一般现在时；④ 不得出现真实的人名、校名——用号码布 No. 152 / No. 245 称呼两位选手最稳妥。",
+          "结构：补全开头句（点明要讲这组图片）→ 一句背景（春季运动会女子 800 米）→ 按图①②③④依次叙述：152 号领跑、245 号紧随 → 152 号摔倒、245 号立刻停步 → 伸手拉起 → 互相搀扶冲过终点 → 观众欢呼 → 感受 + 观点 + 升华。",
+          "四图对应句（范文）：① No. 152 was leading the race, with No. 245 close behind.；② Unluckily, No. 152 suddenly fell over. Instead of running past her, No. 245 stopped at once.；③ She held out her hand and pulled her up.；④ Supporting each other, they crossed the finishing line side by side.",
+          "高分句型：with 复合结构（with No. 245 close behind）；Instead of doing …（用“没做什么”衬托善举）；现在分词作状语（Supporting each other, …）；not just … but the one who …（给“冠军”下新定义）。",
+          "感悟要紧扣故事：故事讲的是“停下来扶起对手”，所以观点落在“真正的冠军不丢下别人”“善良和友谊比输赢更重要”。"
         ],
         "vocabulary": [
+          "titled 题为……的",
           "sports meeting 运动会",
-          "compete in 参加（比赛）",
-          "spare no effort to do 不遗余力地做",
-          "take the lead 领先",
-          "remain 剩下；保持",
-          "finishing line 终点线",
-          "fall down 摔倒",
+          "lead the race 领跑",
+          "close behind 紧随其后",
+          "fall over 摔倒",
+          "instead of doing 没有做……而是",
           "at once 立刻",
+          "hold out 伸出",
+          "pull sb. up 把某人拉起来",
           "support each other 互相扶持",
-          "arm in arm 手挽手",
+          "cross the finishing line 冲过终点线",
+          "side by side 并肩",
           "cheer for 为……欢呼",
           "champion 冠军",
-          "be touched 被感动",
-          "sportsmanship 体育精神",
-          "rather than 而不是"
+          "leave sb. behind 丢下某人",
+          "matter v. 要紧"
         ],
-        "tips": "看图作文要“图图有句”，每幅图至少写一句，并用 Suddenly、Seeing this、Finally 等过渡词连接；叙事部分统一用一般过去时（competed、fell、stopped、crossed），感悟句可用一般现在时（tells、lies in）。正文控制在 100 词左右，人物可以用虚构的名字（如范文中的 Chen Jie、Li Mei），不要写真实的人名、校名。"
+        "tips": "看图作文要“图图有句”：每幅图至少一句，转折处（图②）写两句；用 Unluckily、Instead of、Supporting each other、To me 等衔接。叙事统一用一般过去时（was leading、fell、stopped、held、pulled、crossed、cheered），感悟用一般现在时。正文以 90–110 词为宜（开头、结尾不计入）。"
       },
       "translation": [
         {
@@ -5664,14 +5665,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "How's it going?",
-          "zh": "近来好吗？",
-          "words": [
-            {
-              "w": "How's it going?",
-              "pos": "phr.",
-              "zh": "近来怎么样？（朋友间的问候语）"
-            }
-          ]
+          "zh": "最近怎么样？",
+          "words": []
         },
         {
           "para": 2,
@@ -5681,7 +5676,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "receive",
               "pos": "v.",
-              "zh": "收到"
+              "zh": "收到；接到"
             },
             {
               "w": "e-mail",
@@ -5692,9 +5687,31 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm writing to tell you something about the running race of our spring sports meeting last Friday.",
-          "zh": "我写信是想告诉你上周五我们学校春季运动会上一场赛跑的事情。",
+          "en": "I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".",
+          "zh": "我写信是想跟你讲讲那组题为《携手冲线的冠军》的照片。",
           "words": [
+            {
+              "w": "title",
+              "pos": "v.",
+              "zh": "给……加标题（titled 题为……的）"
+            },
+            {
+              "w": "hand in hand",
+              "pos": "phr.",
+              "zh": "手拉手；携手"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It happened during the girls' 800-meter race at our spring sports meeting.",
+          "zh": "事情发生在我们学校春季运动会的女子 800 米比赛中。",
+          "words": [
+            {
+              "w": "happen",
+              "pos": "v.",
+              "zh": "发生"
+            },
             {
               "w": "race",
               "pos": "n.",
@@ -5702,103 +5719,93 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "sports meeting",
-              "pos": "n.",
+              "pos": "phr.",
               "zh": "运动会"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Chen Jie and Li Mei competed in the 800-meter race at our spring sports meeting.",
-          "zh": "在我们的春季运动会上，Chen Jie 和 Li Mei 参加了 800 米赛跑。",
+          "en": "No. 152 was leading the race, with No. 245 close behind.",
+          "zh": "当时 152 号正在领跑，245 号紧随其后。",
           "words": [
             {
-              "w": "compete in",
-              "pos": "phr.",
-              "zh": "参加（比赛）"
-            },
-            {
-              "w": "800-meter",
-              "pos": "adj.",
-              "zh": "800 米的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "In the first half, they spared no effort to take the lead, with Chen Jie just a little behind.",
-          "zh": "在前半程，她们都不遗余力地争取领先，Chen Jie 只稍稍落后一点。",
-          "words": [
-            {
-              "w": "the first half",
-              "pos": "phr.",
-              "zh": "前半程；上半场"
-            },
-            {
-              "w": "spare no effort to do sth",
-              "pos": "phr.",
-              "zh": "不遗余力地做某事"
-            },
-            {
-              "w": "take the lead",
-              "pos": "phr.",
-              "zh": "领先"
-            },
-            {
-              "w": "behind",
-              "pos": "adv.",
-              "zh": "在后面；落后"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "When only 10 meters remained to the finishing line, Li Mei suddenly fell down.",
-          "zh": "当离终点线只剩 10 米时，Li Mei 突然摔倒了。",
-          "words": [
-            {
-              "w": "remain",
+              "w": "lead",
               "pos": "v.",
-              "zh": "剩下；留下"
+              "zh": "领先；带领"
             },
             {
-              "w": "finishing line",
-              "pos": "n.",
-              "zh": "终点线"
-            },
-            {
-              "w": "fall down",
+              "w": "close behind",
               "pos": "phr.",
-              "zh": "摔倒"
+              "zh": "紧随其后"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Seeing this, Chen Jie stopped at once to help her stand up.",
-          "zh": "看到这一幕，Chen Jie 立刻停下来，扶她站起来。",
+          "en": "Unluckily, No. 152 suddenly fell over.",
+          "zh": "不幸的是，152 号突然摔倒了。",
           "words": [
             {
-              "w": "stop to do sth",
+              "w": "unluckily",
+              "pos": "adv.",
+              "zh": "不幸地"
+            },
+            {
+              "w": "suddenly",
+              "pos": "adv.",
+              "zh": "突然"
+            },
+            {
+              "w": "fall over",
               "pos": "phr.",
-              "zh": "停下来去做某事"
+              "zh": "摔倒；跌倒"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Instead of running past her, No. 245 stopped at once.",
+          "zh": "245 号没有趁机从她身边跑过去，而是立刻停了下来。",
+          "words": [
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "代替；而不是"
+            },
+            {
+              "w": "past",
+              "pos": "prep.",
+              "zh": "经过；从……旁边过去"
             },
             {
               "w": "at once",
               "pos": "phr.",
               "zh": "立刻；马上"
-            },
-            {
-              "w": "stand up",
-              "pos": "phr.",
-              "zh": "站起来"
             }
           ]
         },
         {
           "para": 3,
-          "en": "They supported each other and crossed the finishing line arm in arm.",
-          "zh": "她们互相搀扶着，手挽手冲过了终点线。",
+          "en": "She held out her hand and pulled her up.",
+          "zh": "她伸出手，把 152 号拉了起来。",
+          "words": [
+            {
+              "w": "hold out",
+              "pos": "phr.",
+              "zh": "伸出"
+            },
+            {
+              "w": "pull up",
+              "pos": "phr.",
+              "zh": "拉起；拔起"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Supporting each other, they crossed the finishing line side by side.",
+          "zh": "她们互相搀扶着，并肩冲过了终点线。",
           "words": [
             {
               "w": "support",
@@ -5806,85 +5813,97 @@ window.JINAN_PAPERS.push({
               "zh": "支撑；扶持"
             },
             {
-              "w": "each other",
-              "pos": "phr.",
-              "zh": "互相"
-            },
-            {
               "w": "cross",
               "pos": "v.",
               "zh": "越过；穿过"
             },
             {
-              "w": "arm in arm",
+              "w": "finishing line",
               "pos": "phr.",
-              "zh": "手挽手；臂挽臂"
+              "zh": "终点线"
+            },
+            {
+              "w": "side by side",
+              "pos": "phr.",
+              "zh": "并肩地"
             }
           ]
         },
         {
           "para": 3,
-          "en": "All students cheered for the two special champions.",
-          "zh": "全体同学都为这两位特别的冠军欢呼。",
+          "en": "Everyone watching cheered for them.",
+          "zh": "所有观看比赛的人都为她们欢呼喝彩。",
           "words": [
             {
               "w": "cheer for",
               "pos": "phr.",
-              "zh": "为……欢呼"
-            },
-            {
-              "w": "champion",
-              "pos": "n.",
-              "zh": "冠军"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I was greatly touched.",
-          "zh": "我深受感动。",
-          "words": [
-            {
-              "w": "greatly",
-              "pos": "adv.",
-              "zh": "非常；大大地"
-            },
-            {
-              "w": "touched",
-              "pos": "adj.",
-              "zh": "感动的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "The story tells us real sportsmanship lies in friendship and kindness rather than winning the race.",
-          "zh": "这个故事告诉我们，真正的体育精神在于友谊和善良，而不在于赢得比赛。",
-          "words": [
-            {
-              "w": "sportsmanship",
-              "pos": "n.",
-              "zh": "体育精神"
-            },
-            {
-              "w": "lie in",
-              "pos": "phr.",
-              "zh": "在于"
-            },
-            {
-              "w": "kindness",
-              "pos": "n.",
-              "zh": "善良；友善"
-            },
-            {
-              "w": "rather than",
-              "pos": "phr.",
-              "zh": "而不是"
+              "zh": "为……欢呼；为……加油"
             }
           ]
         },
         {
           "para": 4,
+          "en": "The story moved me deeply.",
+          "zh": "这个故事深深地打动了我。",
+          "words": [
+            {
+              "w": "move",
+              "pos": "v.",
+              "zh": "使感动"
+            },
+            {
+              "w": "deeply",
+              "pos": "adv.",
+              "zh": "深深地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "To me, a true champion is not just the fastest runner, but the one who never leaves others behind.",
+          "zh": "在我看来，真正的冠军不只是跑得最快的人，更是那个从不丢下别人的人。",
+          "words": [
+            {
+              "w": "true",
+              "pos": "adj.",
+              "zh": "真正的"
+            },
+            {
+              "w": "champion",
+              "pos": "n.",
+              "zh": "冠军"
+            },
+            {
+              "w": "leave behind",
+              "pos": "phr.",
+              "zh": "丢下；把……落在后面"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Winning matters, but kindness and friendship matter more.",
+          "zh": "输赢固然重要，但善良和友谊更重要。",
+          "words": [
+            {
+              "w": "matter",
+              "pos": "v.",
+              "zh": "要紧；有关系"
+            },
+            {
+              "w": "kindness",
+              "pos": "n.",
+              "zh": "善良；友好"
+            },
+            {
+              "w": "friendship",
+              "pos": "n.",
+              "zh": "友谊"
+            }
+          ]
+        },
+        {
+          "para": 5,
           "en": "What do you think of the story?",
           "zh": "你觉得这个故事怎么样？",
           "words": [
@@ -5896,7 +5915,7 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
+          "para": 5,
           "en": "Looking forward to your reply!",
           "zh": "期待你的回信！",
           "words": [
@@ -5908,23 +5927,380 @@ window.JINAN_PAPERS.push({
             {
               "w": "reply",
               "pos": "n.",
-              "zh": "回信；回复"
+              "zh": "回复；回信"
             }
           ]
         },
         {
-          "para": 5,
+          "para": 6,
           "en": "Yours,",
-          "zh": "你的朋友",
+          "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 5,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "书信（回信）· 看图记叙 + 谈感悟：本质是“一个完整的小故事 + 一段感悟”，装在书信格式里",
+          "audience": "笔友 Dennis——他在学校公众号上看到这组图片，来信想知道“具体发生了什么”",
+          "person": "讲故事用第三人称（No. 152 / No. 245 / she / they）；写感悟用第一人称（me）；开头结尾对 Dennis 说话用 you",
+          "tense": "讲图片故事用一般过去时（was leading, fell, stopped, held, pulled, crossed, cheered）；写感悟用一般现在时（is, leaves, matters），因为是在讲道理",
+          "wordLimit": "100 词左右，开头、结尾已给出，不计入总词数。“左右”按 90–110 词把握",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Dennis,",
+            "How's it going? Glad to receive your e-mail. I'm writing to tell you something about",
+            "What do you think of the story? Looking forward to your reply!",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "补全开头句：点明要讲的是 Dennis 关心的那组图片",
+              "quote": "something about the photos titled \"Champions Hand in Hand\"."
+            },
+            {
+              "point": "图①：两名女生领跑，152 号在前，245 号紧追",
+              "quote": "No. 152 was leading the race, with No. 245 close behind."
+            },
+            {
+              "point": "图②（上）：前面的 152 号意外摔倒",
+              "quote": "Unluckily, No. 152 suddenly fell over."
+            },
+            {
+              "point": "图②（下）：后面的 245 号立刻停步，没有趁机超过",
+              "quote": "Instead of running past her, No. 245 stopped at once."
+            },
+            {
+              "point": "图③：俯身伸手，把摔倒的同学拉起来",
+              "quote": "She held out her hand and pulled her up."
+            },
+            {
+              "point": "图④：两人互相搀扶，一起冲过终点线",
+              "quote": "Supporting each other, they crossed the finishing line side by side."
+            },
+            {
+              "point": "分享感悟（感受 + 观点 + 升华）",
+              "quote": [
+                "The story moved me deeply.",
+                "To me, a true champion is not just the fastest runner, but the one who never leaves others behind.",
+                "Winning matters, but kindness and friendship matter more."
+              ]
+            }
+          ],
+          "notes": [
+            "开头只给到 something about …，后半句必须自己补全（补全的部分计入词数），要写明讲的是哪件事。",
+            "不得出现真实的人名、校名：用图中号码布 No. 152 / No. 245 称呼两位选手最稳妥——既和图片一一对应，又不会触碰“真实人名”的红线。",
+            "看清图意再动笔：摔倒的是领先的 152 号，停下来扶人的是后面的 245 号，千万不要写反。",
+            "题目允许“适当增加细节”：比赛项目（800-meter race）、观众欢呼（Everyone watching cheered for them）都属于合理细节，但不能改变图意。",
+            "参考词汇 finishing line、champion 要用上，而且要用对：cross the finishing line（冲过终点线），a true champion（真正的冠军，指人）。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（大半已给出）",
+            "content": "补全 I'm writing to tell you something about … → 点明要讲这组图片。1 句。",
+            "purpose": "回应来信：Dennis 问的就是这组图片，开门见山才算“切题”。"
+          },
+          {
+            "part": "第 2 段 · 主体：讲故事（约 65 词）",
+            "content": "背景 1 句 → 图① 1 句 → 图② 2 句（摔倒 + 停步）→ 图③ 1 句 → 图④ 1 句 → 场面收尾 1 句。严格按时间顺序，每幅图至少一句。",
+            "purpose": "完成第 1 个任务“描述图片故事”；图②是转折，写两句，把故事的“感人点”突出出来。"
+          },
+          {
+            "part": "第 3 段 · 感悟（约 30 词）",
+            "content": "感受 1 句（The story moved me deeply.）→ 观点 1 句（什么是真正的冠军）→ 升华 1 句（善良和友谊比输赢更重要）。",
+            "purpose": "完成第 2 个任务“分享感悟”；观点紧扣故事，不喊空口号。"
+          },
+          {
+            "part": "第 4 段 · 结尾（已给出）",
+            "content": "What do you think of the story? Looking forward to your reply! 照抄，接在感悟后面正好是向 Dennis 提问。",
+            "purpose": "书信格式完整，与开头首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "补全开头句，开门见山说明“我要讲什么”",
+            "detail": "题目给的开头停在 something about …，这半句由你来补。最直接的写法就是点出 Dennis 关心的那组图片和它的标题：the photos titled \"Champions Hand in Hand\"（题为《携手冲线的冠军》的那组照片）。titled 是过去分词作后置定语，意思是“题为……的”，一个词就把“题为”交代清楚。开头只负责点题，不要在这里展开故事。",
+            "write": "I'm writing to tell you something about the photos titled \"Champions Hand in Hand\".",
+            "why": "回信第一要务是回应来信——Dennis 问的就是这组图片，开头直接点名，阅卷老师第一眼就能确认“切题”。"
+          },
+          {
+            "title": "先用一句话交代背景：什么场合、什么比赛",
+            "detail": "讲故事之前先给一个“舞台”：题目说是学校春季运动会，所以写 at our spring sports meeting；girls' 800-meter race（女子 800 米）是题目允许的“适当增加细节”，让故事更具体。从 It happened … 开始，整段统一用一般过去时。注意 800-meter 中间有连字符，作定语时 meter 不加 s。",
+            "write": "It happened during the girls' 800-meter race at our spring sports meeting.",
+            "why": "有了时间、场合和项目，后面四幅图的动作才有着落；背景只写一句，不喧宾夺主。"
+          },
+          {
+            "title": "图①：一前一后领跑——用 with 复合结构一句写清两个人",
+            "detail": "图①中 152 号在前，245 号紧随其后。用过去进行时 was leading 写出“当时正在领跑”的画面感；再用 with + 名词 + 副词短语（with No. 245 close behind）把后面的人顺带交代出来，比写成 No. 152 ran in front. No. 245 ran behind her. 两个简单句紧凑得多。称呼人物直接用号码 No. 152 / No. 245。",
+            "write": "No. 152 was leading the race, with No. 245 close behind.",
+            "why": "with 复合结构是中考作文公认的高级句式；过去进行时又为下一句的“突然摔倒”做好了铺垫（正在领跑时突然摔倒）。"
+          },
+          {
+            "title": "图②：意外摔倒 + 立刻停步——写好全文的转折点",
+            "detail": "图②要写两个动作：① 前面的 152 号摔倒；② 后面的 245 号立刻停下。先用 Unluckily 提示“意外”、suddenly 写出“突然”，fall over 就是“摔倒”。第二句是全文最关键的一句：用 Instead of running past her（她没有趁机从旁边跑过去）把“本可以做的事”和“实际做的事”对比起来，再用 at once 对应题目里的“立刻”停步。",
+            "write": [
+              "Unluckily, No. 152 suddenly fell over.",
+              "Instead of running past her, No. 245 stopped at once."
+            ],
+            "why": "Instead of doing 一出现，人物的选择和品质就立住了——故事为什么感人，就在这一句。转折处写足两句，叙事才有起伏。"
+          },
+          {
+            "title": "图③：伸手拉起——用具体动词写出画面",
+            "detail": "图③里 245 号俯身、伸手，把坐在跑道上的 152 号拉起来。用两个连贯动作 held out her hand and pulled her up：hold out（伸出）、pull up（拉起）都是具体动作，比笼统的 helped her 生动得多。注意 hold 的过去式是 held。",
+            "write": "She held out her hand and pulled her up.",
+            "why": "动词越具体，画面越清楚，阅卷老师读到这里就能“看见”图③。"
+          },
+          {
+            "title": "图④：携手冲线 + 场面收尾",
+            "detail": "图④两人互相搀扶、并肩冲过终点线。用现在分词短语 Supporting each other 作伴随状语（它的逻辑主语就是主句的 they），主句用上参考词汇：crossed the finishing line side by side。再加一句现场反应 Everyone watching cheered for them（watching 作后置定语，“在场观看的人”），给故事一个温暖的结尾，也为下一段的感悟做铺垫。",
+            "write": [
+              "Supporting each other, they crossed the finishing line side by side.",
+              "Everyone watching cheered for them."
+            ],
+            "why": "分词作状语 + 参考词汇的正确使用，语言亮点和内容要点一句同时拿到；场面句让叙事有始有终。"
+          },
+          {
+            "title": "写感悟：感受 → 观点 → 升华，三句层层递进",
+            "detail": "第一句说感受：The story moved me deeply.（move 作“使感动”）。第二句给观点：用 not just … but … 和定语从句 the one who never leaves others behind，给“冠军”下一个新定义——这正好呼应标题里的 champion，也呼应故事里“停下来不丢下对手”的情节。第三句用对比收尾：Winning matters, but kindness and friendship matter more. 时态换成一般现在时，因为是在讲普遍的道理。",
+            "write": [
+              "The story moved me deeply.",
+              "To me, a true champion is not just the fastest runner, but the one who never leaves others behind.",
+              "Winning matters, but kindness and friendship matter more."
+            ],
+            "why": "感悟从故事里自然得出：故事讲的是“停下来扶人”，结论就落在“不丢下别人”“善良和友谊比输赢更重要”，与故事严丝合缝，不是贴标签式的口号。"
+          },
+          {
+            "title": "接上给出的结尾，全文五项自查",
+            "detail": "给出的结尾 What do you think of the story? 正好接在感悟后面，向 Dennis 提问、邀请回信。交卷前逐项检查：① 七个要点是否都有对应句；② 叙事是否全用过去时（was leading, fell, stopped, held, pulled, crossed, cheered）；③ 正文约 102 词，在 90–110 词之间；④ 没有真实人名、校名；⑤ 拼写和标点：No. 后面有句点和空格，800-meter 有连字符，girls' 的撇号在 s 后面。",
+            "why": "满分作文 = 内容全 + 语言准 + 结构顺 + 格式对 + 字数够，最后一步的自查就是把这五项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯、衔接自然；完全达到写作目的。下面四条逐一对应，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "四幅图每幅至少一句（转折的图② 写了两句），感悟写了三句；开头补全句回应了 Dennis “想知道发生了什么”的来信目的。人物、动作与图片一一对应，没有写反，也没有添加与图意矛盾的情节。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。高级结构自然分布：with 复合结构、Instead of doing、现在分词作状语（Supporting each other）、现在分词作后置定语（Everyone watching）、过去分词作定语（titled）、not just … but …、定语从句（the one who …）。动词具体：fell over, held out, pulled up, cheered for；短语地道：close behind, side by side, leave … behind。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：开头点题 → 叙事 → 感悟 → 结尾，层次一目了然。叙事严格按图①→④的时间顺序；Unluckily、Instead of、Supporting each other、To me 等衔接手段让句与句之间没有跳跃。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头、结尾、落款与题目完全一致，书信格式完整；对笔友语气亲切自然。时态切换有理有据：故事用一般过去时，感悟用一般现在时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文约 102 词，符合“100 词左右”；用号码称呼人物，遵守“不得出现真实人名、校名”；参考词汇 finishing line、champion 都用上并且用对。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "No. 245 fell over and No. 152 helped her.",
+            "right": "No. 152 fell over, and No. 245 stopped to help her.",
+            "why": "看反图意：摔倒的是领先的 152 号，扶人的是后面的 245 号。看图作文先核对人物和动作，再动笔。"
+          },
+          {
+            "wrong": "No. 152 is leading the race. Suddenly she falls down.",
+            "right": "No. 152 was leading the race. Suddenly she fell over.",
+            "why": "讲已经发生的事要用一般过去时，而且全段统一；fall 的过去式是 fell。"
+          },
+          {
+            "wrong": "Li Mei and Wang Fang from Lixia No. 1 Middle School …",
+            "right": "No. 152 and No. 245 …",
+            "why": "题目明确要求“不得出现真实的人名、校名”；直接用号码布称呼，最安全也最贴合图片。"
+          },
+          {
+            "wrong": "感悟只写一句 We should help others.",
+            "right": "感受 + 观点 + 升华三句，观点紧扣故事（a true champion … never leaves others behind）",
+            "why": "感悟单薄、与故事脱节，会被判“要点不充分”或“内容空洞”而降档。"
+          },
+          {
+            "wrong": "They are both championship.",
+            "right": "They are both champions.",
+            "why": "champion 指“冠军（人）”，是可数名词，两个人用复数；championship 是“锦标赛；冠军称号”，不能指人。"
+          },
+          {
+            "wrong": "把开头、结尾也算进词数，正文只写了 70 词左右",
+            "right": "开头、结尾不计入，正文写够 90–110 词",
+            "why": "字数明显不足说明内容不充实，会直接影响档次。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "titled",
+            "pos": "adj.",
+            "zh": "题为……的；以……为标题的",
+            "inEssay": "the photos titled \"Champions Hand in Hand\""
+          },
+          {
+            "w": "sports meeting",
+            "pos": "phr.",
+            "zh": "运动会",
+            "inEssay": "at our spring sports meeting"
+          },
+          {
+            "w": "lead the race",
+            "pos": "phr.",
+            "zh": "在比赛中领先；领跑",
+            "inEssay": "No. 152 was leading the race"
+          },
+          {
+            "w": "close behind",
+            "pos": "phr.",
+            "zh": "紧随其后",
+            "inEssay": "with No. 245 close behind"
+          },
+          {
+            "w": "unluckily",
+            "pos": "adv.",
+            "zh": "不幸地",
+            "note": "叙事转折常用：Unluckily / Unfortunately, …",
+            "inEssay": "Unluckily, No. 152 suddenly fell over."
+          },
+          {
+            "w": "fall over",
+            "pos": "phr.",
+            "zh": "摔倒；跌倒",
+            "note": "过去式 fell over",
+            "inEssay": "suddenly fell over"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "代替做某事；没有做某事而……",
+            "inEssay": "Instead of running past her"
+          },
+          {
+            "w": "at once",
+            "pos": "phr.",
+            "zh": "立刻；马上",
+            "note": "= right away",
+            "inEssay": "stopped at once"
+          },
+          {
+            "w": "hold out",
+            "pos": "phr.",
+            "zh": "伸出",
+            "note": "过去式 held out",
+            "inEssay": "held out her hand"
+          },
+          {
+            "w": "pull sb. up",
+            "pos": "phr.",
+            "zh": "把某人拉起来",
+            "inEssay": "pulled her up"
+          },
+          {
+            "w": "support each other",
+            "pos": "phr.",
+            "zh": "互相扶持；互相支持",
+            "inEssay": "Supporting each other"
+          },
+          {
+            "w": "cross the finishing line",
+            "pos": "phr.",
+            "zh": "冲过终点线",
+            "inEssay": "crossed the finishing line"
+          },
+          {
+            "w": "side by side",
+            "pos": "phr.",
+            "zh": "并肩地；肩并肩",
+            "inEssay": "side by side"
+          },
+          {
+            "w": "cheer for sb.",
+            "pos": "phr.",
+            "zh": "为某人欢呼、加油",
+            "inEssay": "cheered for them"
+          },
+          {
+            "w": "move",
+            "pos": "v.",
+            "zh": "使感动",
+            "note": "be moved by … 被……感动",
+            "inEssay": "The story moved me deeply."
+          },
+          {
+            "w": "champion",
+            "pos": "n.",
+            "zh": "冠军（指人）",
+            "note": "championship 锦标赛；冠军称号",
+            "inEssay": "a true champion"
+          },
+          {
+            "w": "leave sb. behind",
+            "pos": "phr.",
+            "zh": "丢下某人；把某人落在后面",
+            "inEssay": "never leaves others behind"
+          },
+          {
+            "w": "matter",
+            "pos": "v.",
+            "zh": "要紧；有关系",
+            "note": "It doesn't matter. 没关系",
+            "inEssay": "Winning matters"
+          },
+          {
+            "w": "kindness",
+            "pos": "n.",
+            "zh": "善良；友好的行为",
+            "inEssay": "kindness and friendship matter more"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "No. 152 was leading the race, with No. 245 close behind.",
+            "zh": "152 号正在领跑，245 号紧随其后。",
+            "pattern": "主句, with + 名词 + 形容词 / 副词 / 介词短语（with 复合结构作伴随状语）",
+            "note": "迁移：She walked into the room, with a book in her hand. / He fell asleep, with the TV on."
+          },
+          {
+            "en": "Instead of running past her, No. 245 stopped at once.",
+            "zh": "245 号没有从她身边跑过去，而是立刻停了下来。",
+            "pattern": "Instead of doing sth., sb. did …",
+            "note": "用“没做什么”衬托“做了什么”，写人物的善举和选择特别有力。迁移：Instead of going home, he stayed to help me with my maths."
+          },
+          {
+            "en": "Supporting each other, they crossed the finishing line side by side.",
+            "zh": "她们互相搀扶着，并肩冲过了终点线。",
+            "pattern": "现在分词短语（作伴随状语）, 主句",
+            "note": "分词的逻辑主语必须和主句主语一致（是 they 在互相搀扶）。迁移：Hearing the news, we all jumped with joy."
+          },
+          {
+            "en": "To me, a true champion is not just the fastest runner, but the one who never leaves others behind.",
+            "zh": "在我看来，真正的冠军不只是跑得最快的人，更是那个从不丢下别人的人。",
+            "pattern": "A true … is not just …, but the one who …",
+            "note": "用定语从句给一个概念“下新定义”，是感悟段的万能升华句。迁移：A true friend is not just someone who plays with you, but the one who helps you when you are in trouble."
+          },
+          {
+            "en": "Winning matters, but kindness and friendship matter more.",
+            "zh": "输赢固然重要，但善良和友谊更重要。",
+            "pattern": "A matters, but B matters more.",
+            "note": "短句对比收尾，干脆有力，适合放在感悟段最后一句。"
+          }
+        ],
+        "officialNote": "原卷参考范文用 Chen Jie、Li Mei 两个编造的名字称呼选手；题目要求“不得出现真实的人名”，阅卷时无法判断名字是否真实，存在风险。本范文改用图中号码布 No. 152 / No. 245，与四幅图一一对应，并把正文控制在约 102 词、严格按图①→④的顺序叙述。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

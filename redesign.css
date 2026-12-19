@@ -1052,3 +1052,68 @@ body .model-essay-card .tr-toggle.active { background: var(--primary); border-co
 
 /* 图片型阅读材料的提示条 */
 .exam-workspace .passage-img-note { font-size: 0.92em; color: var(--ew-muted, #667085); font-style: normal; }
+
+/* =========================================================================
+   作文 · 满分写作思路（审题 → 提纲 → 逐步成文 → 满分理由 → 失分点 → 词汇句型）
+   ========================================================================= */
+body .model-essay-wc { margin-left: 8px; font-weight: 500; font-size: 0.8em; color: #2f7a4b; }
+body .writing-guide-card { border: 1px solid var(--rd-primary-soft-border, #d6e2f8); border-radius: var(--radius-md); background: var(--ew-card, #fff); overflow: hidden; }
+body .writing-guide-head { padding: 10px 16px; background: var(--primary-light, #eef3fc); color: var(--primary); font-weight: 700; font-size: 0.92rem; }
+body .writing-guide-body { padding: 6px 16px 14px; font-size: 0.93rem; line-height: 1.75; color: var(--ew-text); }
+body .wg-block { padding: 12px 0; }
+body .wg-block + .wg-block { border-top: 1px dashed var(--ew-border); }
+body .wg-h { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 0.96rem; font-weight: 700; color: var(--ew-text); }
+body .wg-no { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 999px; background: var(--primary); color: #fff; font-size: 0.78rem; flex: none; }
+body .wg-sub { margin: 10px 0 4px; font-weight: 600; font-size: 0.88rem; color: var(--ew-text2); }
+body .wg-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 6px 12px; margin: 0; }
+body .wg-facts > div { display: flex; gap: 8px; padding: 6px 10px; border-radius: 8px; background: var(--ew-sub); border: 1px solid var(--ew-border); }
+body .wg-facts dt { flex: none; width: 4.5em; font-weight: 600; color: var(--primary); }
+body .wg-facts dd { margin: 0; color: var(--ew-text); }
+body .wg-points, body .wg-outline { margin: 0; padding-left: 1.4em; }
+body .wg-points li + li, body .wg-outline li + li { margin-top: 6px; }
+body .wg-point { font-weight: 600; }
+body .wg-quote { margin-top: 2px; padding: 3px 10px; border-left: 3px solid #3aa86b; background: rgba(58, 168, 107, 0.08); color: #1f6b41; font-size: 0.92em; border-radius: 0 6px 6px 0; }
+body .wg-notes { margin: 0; padding-left: 1.2em; }
+body .wg-pits { margin: 0; padding: 0; list-style: none; }
+body .wg-pits li { padding: 6px 10px; border-radius: 8px; background: var(--ew-sub); border: 1px solid var(--ew-border); }
+body .wg-notes li + li, body .wg-pits li + li { margin-top: 5px; }
+body .wg-purpose { color: var(--ew-text2); font-size: 0.92em; }
+body .wg-steps { display: flex; flex-direction: column; gap: 10px; }
+body .wg-step { padding: 10px 12px; border: 1px solid var(--ew-border); border-radius: 10px; background: var(--ew-sub); }
+body .wg-step-title { font-weight: 700; color: var(--ew-text); }
+body .wg-step-no { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; background: var(--primary); color: #fff; font-size: 0.78rem; line-height: 1.7; vertical-align: 0.08em; }
+body .wg-step-detail { margin-top: 4px; color: var(--ew-text); }
+body .wg-write { margin-top: 6px; padding: 6px 10px; border-left: 3px solid #3aa86b; background: rgba(58, 168, 107, 0.08); color: #1f6b41; border-radius: 0 6px 6px 0; font-family: var(--font-serif, Georgia, "Times New Roman", serif); }
+body .wg-write > div + div { margin-top: 2px; }
+body .wg-step-why { margin-top: 6px; color: var(--ew-text2); font-size: 0.93em; }
+body .wg-marks { display: flex; flex-direction: column; gap: 8px; }
+body .wg-mark { display: grid; grid-template-columns: 150px 1fr; gap: 10px; padding: 8px 10px; border-radius: 8px; background: var(--ew-sub); border: 1px solid var(--ew-border); }
+body .wg-mark-k { font-weight: 700; color: var(--primary); }
+body .wg-wrong { color: #b42318; }
+body .wg-right { color: #1f7a4a; }
+body .wg-pit-why { color: var(--ew-text2); font-size: 0.93em; }
+body .wg-table-wrap { overflow-x: auto; }
+body .wg-vocab { width: 100%; border-collapse: collapse; font-size: 0.92em; }
+body .wg-vocab th, body .wg-vocab td { padding: 6px 8px; border: 1px solid var(--ew-border); text-align: left; vertical-align: top; }
+body .wg-vocab th { background: var(--ew-sub); font-weight: 600; color: var(--ew-text2); white-space: nowrap; }
+body .wg-vocab td:first-child { white-space: nowrap; }
+body .wg-vocab td i { font-style: normal; color: var(--text-muted, #8a919c); font-size: 0.9em; }
+body .wg-vnote { color: var(--ew-text2); font-size: 0.92em; }
+body .wg-sents { display: flex; flex-direction: column; gap: 8px; }
+body .wg-sent { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--ew-border); }
+body .wg-sent-en { font-weight: 600; font-family: var(--font-serif, Georgia, "Times New Roman", serif); }
+body .wg-sent-zh { color: var(--ew-text2); font-size: 0.93em; }
+body .wg-sent-pat, body .wg-sent-note { margin-top: 3px; font-size: 0.92em; }
+@media (max-width: 640px) {
+  body .wg-mark { grid-template-columns: 1fr; gap: 2px; }
+  body .wg-vocab td:first-child { white-space: normal; }
+  body .writing-guide-body { padding: 4px 12px 12px; }
+}
+body .exam-workspace[data-theme="dark"] .writing-guide-card { background: transparent; border-color: rgba(156, 192, 255, 0.3); }
+body .exam-workspace[data-theme="dark"] .writing-guide-head { background: rgba(156, 192, 255, 0.12); color: #9cc0ff; }
+body .exam-workspace[data-theme="dark"] .wg-quote,
+body .exam-workspace[data-theme="dark"] .wg-write { color: #8ee6b4; background: rgba(110, 231, 168, 0.1); }
+body .exam-workspace[data-theme="dark"] .wg-mark-k,
+body .exam-workspace[data-theme="dark"] .wg-facts dt { color: #9cc0ff; }
+body .exam-workspace[data-theme="dark"] .wg-wrong { color: #fca5a5; }
+body .exam-workspace[data-theme="dark"] .wg-right { color: #8ee6b4; }
