@@ -936,6 +936,15 @@
       .trim();
   }
 
+  function looseFillPunct(val) {
+    return String(val || "")
+      .toLowerCase()
+      .replace(/[.。]/g, "")
+      .replace(/[,，;；:：!！?？"“”、]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
   function parseMultiLetters(str) {
     const chars = String(str || "").toUpperCase().replace(/[^A-Z]/g, "").split("");
     return Array.from(new Set(chars)).sort();
@@ -992,6 +1001,11 @@
       if (accepted.some((ans) => ans === userNorm)) return { answered: true, correct: true, caseHint: false };
       if (accepted.some((ans) => ans.toLowerCase() === userNorm.toLowerCase())) return { answered: true, correct: true, caseHint: true };
       if (accepted.some((ans) => ans.replace(/\s+/g, "").toLowerCase() === userCompact)) return { answered: true, correct: true, caseHint: false };
+      // 句子型答案：忽略句中标点（逗号、句号、问号、引号等）的差异，撇号仍需一致（it's ≠ its）
+      // 仅用于英语卷（数学/物理等数值答案中的小数点、冒号不可忽略）
+      const isEnglishPaper = engineState.paper && /英语|english/i.test(String(engineState.paper.subject || ""));
+      const userLoose = isEnglishPaper ? looseFillPunct(userNorm) : "";
+      if (userLoose && accepted.some((ans) => looseFillPunct(ans) === userLoose)) return { answered: true, correct: true, caseHint: false };
       return { answered: true, correct: false, caseHint: false };
     }
 

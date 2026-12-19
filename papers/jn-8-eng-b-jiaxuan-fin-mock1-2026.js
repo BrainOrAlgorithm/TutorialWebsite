@@ -1,167 +1,6134 @@
-// 2026.06 济南稼轩学校八年级下册期末模拟一英语真题
-window.EXAM_PAPERS = window.EXAM_PAPERS || [];
-window.EXAM_PAPERS.push({
-  id: "jn-8-eng-b-jiaxuan-fin-mock1-2026",
-  title: "2026.06 济南稼轩八年级下册期末模拟一英语真题",
-  district: "历城区",
-  grade: "八年级下册",
-  subject: "英语",
-  year: 2026,
-  term: "期末模拟",
-  totalScore: 150,
-  duration: 120,
-  sourceNote: "49级初二6月份学科素养展示——英语（2026.06 · 稼轩，含官方答案、逐题详解与范文）",
-  sections: [
+// 2026.06 济南稼轩八年级下册期末模拟一英语真题 —— 全卷官方答案 + 逐题精析 + 大题名师讲义
+// 数据格式：window.JINAN_PAPERS（大题 id、题号与原桥接版完全一致，已保存的作答进度与错题本不受影响）
+window.JINAN_PAPERS = window.JINAN_PAPERS || [];
+window.JINAN_PAPERS.push({
+  "id": "jn-8-eng-b-jiaxuan-fin-mock1-2026",
+  "title": "2026.06 济南稼轩八年级下册期末模拟一英语真题",
+  "shortTitle": "2026历城区八年级英语",
+  "stage": "zhongkao",
+  "grade": "八年级",
+  "term": "一模",
+  "subject": "英语",
+  "year": "2026",
+  "district": "历城区",
+  "sourceOrg": "济南市历城区教研室",
+  "totalScore": 150,
+  "duration": 120,
+  "summary": "2026 年 6 月济南稼轩八年级下册期末模拟（一）英语试卷，含听力 20 题、阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、汉译英 10 句和一篇志愿者自荐信作文，满分 150 分。",
+  "sourceNote": "49级初二6月份学科素养展示——英语（2026.06 · 稼轩，含官方答案、逐题详解与范文）",
+  "sections": [
     {
-      name: "I. 听力测试（共20小题；每小题1.5分，满分30分，含完整题干与官方参考答案）",
-      questions: [
-        { num: "1", type: "choice", score: 1, text: "听录音，选出你所听到的句子。", options: ["A. He is lucky.", "B. That's great.", "C. I'm sorry to hear that."], answer: "A" },
-        { num: "2", type: "choice", score: 1, text: "听录音，选出你所听到的句子。", options: ["A. I haven't seen the film.", "B. Lily didn't catch the bus.", "C. Bob can't play tennis."], answer: "B" },
-        { num: "3", type: "choice", score: 1, text: "听录音，选出你所听到的句子。", options: ["A. Because I was hungry.", "B. Because I was studying.", "C. Because my alarm didn't go off."], answer: "B" },
-        { num: "4", type: "choice", score: 1, text: "听录音，选出你所听到的句子。", options: ["A. Could I borrow that book?", "B. Did they have a fight?", "C. Will Ken camp in the mountains?"], answer: "A" },
-        { num: "5", type: "choice", score: 1, text: "听录音，选出你所听到的句子。", options: ["A. Hide under a hard table.", "B. Move quickly to the ground.", "C. Be careful of falling rocks."], answer: "B" },
-        { num: "6", type: "choice", score: 1, text: "When will they finish the work?", options: ["A. At 7:00 p.m.", "B. At 8:00 p.m.", "C. At 9:00 p.m."], answer: "C" },
-        { num: "7", type: "choice", score: 1, text: "What may the girl do?", options: ["A. Write a report about school life.", "B. Send an email to Mr. Li.", "C. Search for information online."], answer: "C" },
-        { num: "8", type: "choice", score: 1, text: "Which book does Mike like better?", options: ["A. Treasure Island.", "B. Alice in Wonderland.", "C. Journey to the West."], answer: "C" },
-        { num: "9", type: "choice", score: 1, text: "How long has Nancy kept her pet dog?", options: ["A. For about a week.", "B. For about a month.", "C. For about a year."], answer: "B" },
-        { num: "10", type: "choice", score: 1, text: "What do the speakers mainly talk about?", options: ["A. The doctor's advice.", "B. Fresh vegetables.", "C. Healthy drinks."], answer: "A" },
-        { num: "11", type: "choice", score: 1, text: "Where was James at that time?", options: ["A. At the birthday party.", "B. At home.", "C. At school."], answer: "C" },
-        { num: "12", type: "choice", score: 1, text: "What was James doing at that time?", options: ["A. Riding a bike.", "B. Having a P.E. class.", "C. Having a birthday party."], answer: "B" },
-        { num: "13", type: "choice", score: 1, text: "How did James go home?", options: ["A. By bus.", "B. By bike.", "C. By car."], answer: "C" },
-        { num: "14", type: "choice", score: 1, text: "What were they doing when Amy got to the party?", options: ["A. Cutting the cake.", "B. Playing games.", "C. Singing songs."], answer: "A" },
-        { num: "15", type: "choice", score: 1, text: "What can we know from the talk?", options: ["A. James didn't get wet at all.", "B. Amy took a raincoat with her.", "C. Amy arrived at the party on time."], answer: "B" },
-        { num: "16", type: "choice", score: 1, text: "What was the old man doing?", options: ["A. Cooking.", "B. Sleeping.", "C. Gardening."], answer: "B" },
-        { num: "17", type: "choice", score: 1, text: "Where did the fly (苍蝇) sit?", options: ["A. On the man's nose.", "B. On the man's hand.", "C. On the monkey's nose."], answer: "A" },
-        { num: "18", type: "choice", score: 1, text: "How did the monkey feel after seeing the fly again?", options: ["A. Excited.", "B. Happy.", "C. Angry."], answer: "C" },
-        { num: "19", type: "choice", score: 1, text: "What happened to the man at last?", options: ["A. He fell down.", "B. He was hurt.", "C. He ran away."], answer: "B" },
-        { num: "20", type: "choice", score: 1, text: "What can we learn from the story?", options: ["A. Think twice before doing things.", "B. We should do things more quickly.", "C. The monkey is as clever as people."], answer: "A" }
-      ]
-    },
-    {
-      name: "II. 阅读理解（共20小题；每小题2分，满分40分）",
-      questions: [
+      "id": "sec-0",
+      "title": "Ⅰ. 听力测试（1–20 题 · 官方答案 + 听前预测技巧）",
+      "type": "mcq",
+      "subtitle": "共20小题。第一节（1–5）选出所听到的句子；6–20 题听对话或短文回答问题（从题干看，11–15 为同一段对话，16–20 为同一篇短文）。本站暂未附录音与听力原文。",
+      "questions": [
         {
-          num: "21", type: "choice", score: 2,
-          passage: "jx_fin1_A",
-          passageTitle: "Passage A · Volunteer jobs for students",
-          passageIllustration: "eng8b_jx_fin1_2026_poster",
-          passageContent: "Please read the Volunteer Jobs poster above carefully and choose the best answer for Questions 21–25.",
-          text: "21. What language do you need for the museum volunteer job?",
-          options: ["A. French or English.", "B. English or Chinese.", "C. Only Japanese.", "D. English or French"],
-          answer: "B",
-          analysis: "在 Museum Guide Volunteer 部分明确提到 You need to speak English or Chinese well."
+          "id": "1",
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is lucky."
+            },
+            {
+              "key": "B",
+              "text": "That's great."
+            },
+            {
+              "key": "C",
+              "text": "I'm sorry to hear that."
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "听辨句子 · 句首主语与句尾关键词",
+          "analysis": "**① 读题预测**：本题“选出所听到的句子”。三个选项都是日常交际短句，但句首和意思完全不同：A 项 He is lucky 以 He is 开头，是描述别人的陈述句（lucky 幸运的）；B 项 That's great 表示高兴、称赞；C 项 I'm sorry to hear that 表示同情、遗憾。\n**② 听音要点**：先抓句首：听到 He is 对应 A，听到 That's 对应 B，听到 I'm sorry 对应 C；再用句尾关键词 lucky / great / hear that 确认。注意 lucky 与 luckily、unlucky 的读音区别。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，录音句为 A 项“He is lucky.”（他很幸运。）官方答案：A。",
+          "handout": {
+            "core": "先横向比较选项：句首主语 + 句尾关键词是区分点。",
+            "trap": "lucky（幸运的）与 unlucky（不幸的）只差一个音节 un-，要听清。",
+            "vocab": [
+              "lucky adj. 幸运的",
+              "I'm sorry to hear that. 听到这个消息我很难过。",
+              "That's great. 太好了。"
+            ]
+          }
         },
-        { num: "22", type: "choice", score: 2, text: "22. When can you call Mina for the community volunteer job?", options: ["A. At 8 a.m.", "B. At 5 p.m.", "C. At 8 p.m.", "D. At 9 a.m."], answer: "C", analysis: "Community Service Volunteer 中提到 call Mina at 6123-8745 (after 6 p.m.)。" },
-        { num: "23", type: "choice", score: 2, text: "23. How long does the library volunteer need to work each day?", options: ["A. 1 hour.", "B. 2 hours.", "C. 3 hours.", "D. Half an hour."], answer: "A", analysis: "5:30 p.m.—6:30 p.m. 共计 1 小时。" },
-        { num: "24", type: "choice", score: 2, text: "24. What must you bring for the park clean-up volunteer job?", options: ["A. Your own bike.", "B. Your own gloves.", "C. Your own bags.", "D. Your own water."], answer: "B", analysis: "You need to bring your own gloves." },
-        { num: "25", type: "choice", score: 2, text: "25. Where may you read this text?", options: ["A. A story book.", "B. A travel guide.", "C. A newspaper.", "D. A science magazine."], answer: "C", analysis: "学生志愿者招募信息通常发布在报纸上。" },
         {
-          num: "26", type: "choice", score: 2,
-          passage: "Lucy Brown, aged 12, puts smiles on the faces of kids and keeps them very warm too. She sews (缝纫) blankets (毯子) for children who are dealing with challenges such as being sick, feeling unhappy, or losing a family member.<br>Lucy got the idea four years ago. She had just learned to sew and made a blanket as a gift for her friend's birthday. \"She loved it,\" Lucy says. \"So, I thought maybe other kids might need that kind of love.\"<br>Her mom posted on the Internet that Lucy wanted to make a blanket for someone who needed care. They collected the kids' suggestions. When 20 suggestions came, Lucy didn't just choose one. She met all of their needs! She has already made more than 800 blankets for kids in countries.<br>Her favorite part is learning about each child. \"I love hearing their stories and getting to know them,\" she says. She tries to design styles according to the children's interests.<br>On each of the blanket, Lucy adds a hand-sewn (手工缝制的) heart. \"That's to let anyone who gets the blanket know they are loved,\" she says.<br>Many kids who receive a blanket keep in touch with Lucy. She now has friends all over the world. \"I love knowing that I can make a difference,\" Lucy says. \"Everyone can do something. Even the smallest act of kindness can change lives.\"",
-          text: "26. When did Lucy get the idea to sew blankets for other kids?",
-          options: ["A. At the age of 4.", "B. At the age of 8.", "C. At the age of 12.", "D. At the age of 20."],
-          answer: "B",
-          analysis: "12 岁，四年前产生这个想法，即 8 岁时。"
+          "id": "2",
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I haven't seen the film."
+            },
+            {
+              "key": "B",
+              "text": "Lily didn't catch the bus."
+            },
+            {
+              "key": "C",
+              "text": "Bob can't play tennis."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "听辨句子 · 主语与否定缩写",
+          "analysis": "**① 读题预测**：三个选项主语不同（I / Lily / Bob），否定形式也不同：haven't（现在完成时）、didn't（一般过去时）、can't（情态动词）；动词短语分别是 seen the film（看过电影）、catch the bus（赶上公交车）、play tennis（打网球）。\n**② 听音要点**：先抓主语：人名 Lily、Bob 和代词 I 很好区分；再抓否定缩写 haven't / didn't / can't 和后面的动词短语。didn't 与 can't 后面都接动词原形，要靠 catch the bus 与 play tennis 来确认。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，录音句为 B 项“Lily didn't catch the bus.”（Lily 没赶上公交车。）官方答案：B。",
+          "handout": {
+            "core": "主语（人名）+ 否定缩写 + 动词短语，三处对上即可锁定。",
+            "trap": "didn't 与 can't 都是否定缩写，听不清时用后面的动词短语确认。",
+            "vocab": [
+              "catch the bus 赶上公交车",
+              "film n. 电影",
+              "play tennis 打网球"
+            ]
+          }
         },
-        { num: "27", type: "choice", score: 2, text: "27. Who made the kids know Lucy's idea?", options: ["A. Her mother.", "B. Her friend.", "C. Her friend's mother.", "D. Her machine."], answer: "A" },
-        { num: "28", type: "choice", score: 2, text: "28. Why does Lucy add a hand-sewn heart on each of the blanket?", options: ["A. Because all the kids like hearts.", "B. Because her mother wants her to do it.", "C. Because she wants to make the blanket more beautiful.", "D. Because she wants to let the kids know they are loved."], answer: "D" },
-        { num: "29", type: "choice", score: 2, text: "29. Which of the following can best describe Lucy?", options: ["A. Brave and clever.", "B. Beautiful and quiet.", "C. Kind and caring.", "D. Honest and polite."], answer: "C" },
-        { num: "30", type: "choice", score: 2, text: "30. What can be the best title of the passage?", options: ["A. Small Action, Big Love", "B. Giving and Taking", "C. Mother and Daughter", "D. Blankets and Lives"], answer: "A" },
         {
-          num: "31", type: "choice", score: 2,
-          passage: "In recent years, a special and warm new trend (趋势) named \"Becoming Chinese\" has taken social media by storm all over the world. It became really hot in 2026 and attracted millions of young people from different countries.<br>The whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger. In her video, she did not show any fancy or surprising performances. Instead, she simply shared some common Chinese daily habits in her life: drinking warm water all day long, wearing comfortable slippers (拖鞋) at home, and enjoying a bowl of hot congee (粥) for breakfast every morning. These small and ordinary living ways looked simple but full of warmth.<br>Soon after the video came out, it <u>went viral</u> online in just a few days. Lots of foreign people online were deeply interested in these slow and healthy Chinese lifestyles. They began to follow the trend and tried these habits by themselves. Many of them posted their own short videos online, showing that they were drinking goji (枸杞) tea in the afternoon, practicing Baduanjin to relax their bodies, and washing feet in hot water before going to bed. After keeping doing these things for some time, most foreigners said they slept better, felt less stressed, and became much healthier than before.<br>However, this popular trend does not mean foreign people want to change their own sense of belonging. They have no plan to give up their own traditions or home culture. In fact, it clearly shows that today's young people from all over the world truly admire the gentle, simple and healthy ancient wisdom behind Chinese daily culture. Slowly but surely, traditional Chinese daily culture is winning more and more hearts around the world and building a bridge of cultural communication between different countries.",
-          text: "31. How did the trend \"Becoming Chinese\" begin?",
-          options: ["A. Foreign travelers shared Chinese food online.", "B. Many foreign students learned Chinese traditions at school.", "C. Chinese people introduced their lifestyles to foreign friends.", "D. A Chinese-American blogger posted her daily life video on TikTok."],
-          answer: "D"
+          "id": "3",
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Because I was hungry."
+            },
+            {
+              "key": "B",
+              "text": "Because I was studying."
+            },
+            {
+              "key": "C",
+              "text": "Because my alarm didn't go off."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "听辨句子 · because 后的原因",
+          "analysis": "**① 读题预测**：三个选项都以 Because 开头说明原因，区别全在 Because 之后：A 项 I was hungry（我饿了）；B 项 I was studying（我当时在学习，过去进行时）；C 项 my alarm didn't go off（我的闹钟没响）。\n**② 听音要点**：Because 相同，不用管，重点听后半句：主语是 I 还是 my alarm；是 was + 形容词 hungry，还是 was + 动词 -ing 形式 studying。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，录音句为 B 项“Because I was studying.”（因为我当时在学习。）官方答案：B。",
+          "handout": {
+            "core": "选项开头相同时，只听不同的部分。",
+            "trap": "hungry 与 studying 都跟在 I was 之后，要听清是形容词还是 -ing 形式。",
+            "vocab": [
+              "hungry adj. 饥饿的",
+              "alarm n. 闹钟",
+              "go off （闹钟）响"
+            ]
+          }
         },
-        { num: "32", type: "choice", score: 2, text: "32. What result did foreign people online get after trying Chinese daily habits?", options: ["A. They slept a long time and felt more relaxed.", "B. They lived a healthier and less stressful life.", "C. They stopped their own traditional lifestyles.", "D. They gave up drinking coffee and started drinking goji tea."], answer: "B" },
-        { num: "33", type: "choice", score: 2, text: "33. The underlined phrase \"went viral\" most probably means ______.", options: ["A. disappeared quietly", "B. caused big trouble", "C. was copied by few people", "D. became widely popular"], answer: "D" },
-        { num: "34", type: "choice", score: 2, text: "34. Which is the correct order according to the passage?\n① The video became popular online.  ② Chinese culture wins global love.\n③ Foreigners tried Chinese healthy lifestyles.  ④ A Chinese-American blogger shared her daily habits.", options: ["A. ②①③④", "B. ④①③②", "C. ④③①②", "D. ③②①④"], answer: "B" },
-        { num: "35", type: "choice", score: 2, text: "35. Which of the following is NOT true?", options: ["A. Foreigners keep their own culture and traditions.", "B. Many foreigners love gentle and healthy Chinese wisdom.", "C. The trend helps cultural communication between countries.", "D. Young people online copied the blogger's video completely."], answer: "D" },
         {
-          num: "36", type: "choice", score: 2, passageIllustration: "eng8b_jx_fin1_2026_soundscapes",
-          passage: "As we often use eyes to touch nature, most of us \"lose\" the ability to listen to the world.<br>Peter writes music. He likes sounds and uses natural sounds as part of his music. He often went out to the wild with his microphone and recorded interesting sounds to put in movies or to use in his own songs. Instead of trying to <u>capture</u> just the sound of one animal or bird, he recorded the sound of everything all together—the animals, the trees, the wind and the earth. He called these recordings \"soundscapes\"—the sound of a certain place. Every soundscape Peter recorded had a lot of information.<br>Back in his workshop, Peter used a computer to make a picture of all the sounds going on in a place. Each animal, bird and insect had its own place on the picture—its own notes in the music. The busier the picture, the richer the life in that place. \"While a picture may be worth 1,000 words, a soundscape is worth 1,000 pictures,\" Peter said. \"Our ears tell us the sound of every leaf and animal and speak to the natural sources (来源) of our lives, which may hold the secrets of love for all things, especially our own humanity.\"<br>But not everything is satisfying. When Peter began recording over forty years ago, he could record for ten hours and get one hour of usable material good enough for a movie. Now, because of human activities, it can take up to 1,000 hours or more to get the same thing. Some of the places he has recorded over the years have slowly fallen silent. His sound pictures show that although nature might look the same to humans, it has lost part of its orchestra (管弦乐队).<br>So next time you are in the forests, try another way to look—shut your eyes, and listen.",
-          text: "36. Why did Peter record natural sounds?",
-          options: ["A. To write songs for a music group.", "B. To discover rich lives in the forest.", "C. To use some of them in his music.", "D. To make music about birds singing."],
-          answer: "C"
+          "id": "4",
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Could I borrow that book?"
+            },
+            {
+              "key": "B",
+              "text": "Did they have a fight?"
+            },
+            {
+              "key": "C",
+              "text": "Will Ken camp in the mountains?"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "听辨句子 · 一般疑问句句首助动词",
+          "analysis": "**① 读题预测**：三个选项都是一般疑问句，但句首的情态动词或助动词不同：Could（请求许可）/ Did（问过去）/ Will（问将来）；主语也不同：I / they / Ken；核心动词分别是 borrow（借入）、have a fight（打架；吵架）、camp（露营）。\n**② 听音要点**：抓句首第一个词 Could / Did / Will，再用核心动词 borrow / fight / camp 核对。Could I ...? 是请求别人允许自己做某事的礼貌说法。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，录音句为 A 项“Could I borrow that book?”（我可以借那本书吗？）官方答案：A。",
+          "handout": {
+            "core": "一般疑问句听句首：Could / Did / Will 各不相同。",
+            "trap": "Could 与 Did 都是短促的弱读，要结合后面的主语 I / they 一起判断。",
+            "vocab": [
+              "borrow v. 借（入）",
+              "have a fight 打架；吵架",
+              "camp v. 露营"
+            ]
+          }
         },
-        { num: "37", type: "choice", score: 2, text: "37. What does the underlined word \"capture\" in paragraph 2 mean?", options: ["A. Shut.", "B. Catch.", "C. Touch.", "D. Check."], answer: "B" },
-        { num: "38", type: "choice", score: 2, text: "38. What is a sound picture in the text?", options: ["A. The sound of every leaf and animal in nature.", "B. The sound recorded in the natural environment.", "C. A picture of music with sounds of 1,000 animals.", "D. A picture of music with natural sounds in a place."], answer: "D" },
-        { num: "39", type: "choice", score: 2, text: "39. What can we learn from paragraph 4?", options: ["A. Recording sounds needs less material.", "B. Sound pictures are the same as before.", "C. Some beautiful sounds in nature are lost.", "D. Human activities improve recording results."], answer: "C" },
-        { num: "40", type: "choice", score: 2, text: "40. What does the writer mainly want to tell us?", options: ["A. Nature is the source of our future.", "B. Nature has wonders to be heard.", "C. Making music enriches our lives.", "D. Making music needs information."], answer: "B" }
-      ]
-    },
-    {
-      name: "III. 阅读理解七选五（共5小题；每小题2分，满分10分）",
-      questions: [
         {
-          num: "41-45", type: "fill", score: 10,
-          passage: "Do you like letting others borrow your things? Sharing games, food and your time can make you feel closer and more connected. But what does sharing really mean?<br>Sharing means offering part of what you have to someone else. This could be something you own or things you can't see such as your thoughts and feelings. But sharing isn't always easy for everyone. Maybe you don't like handing over a favorite book or letting others know how you feel. Or perhaps you find it hard to say \"no\" when friends ask to borrow your things. <u>(41)</u><br>Sharing also brings health benefits. Sharing good news with someone makes you feel happier. This is because your brain gives off a feel-good chemical called oxytocin (催产素)—which also happens when we share a hug. <u>(42)</u> When you share your feelings, you build up trust. This gives you a \"sense of belonging\" and helps you know you're not alone.<br>So how can you practice sharing in daily life? Try taking something to school or a club to share at break time, like a snack or a new game. Talk about a film, a book or music you like and see where the conversation goes. <u>(43)</u> You can do so by sharing small feelings first, and try to match what others tell you. For example, if someone tells you about their interests or hobbies, share yours too.<br><u>(44)</u> Listening carefully when others speak will make it easier for people to share with you. You can nod or give short responses like \"I see\" to show you're focused. Sometimes they just need someone to listen, so you don't need to give advice right away. They will be thankful if you just allow them to \"talk it out\".<br><u>(45)</u> Start today, and you'll soon find that every bit you give away, you get back in warmth and connection.<br><br>选项：<br>A. However, sharing isn't just about talking.<br>B. Some people are better at sharing than others.<br>C. Studies show sharing helps you feel less stressed.<br>D. Perhaps it's hard to just listen when you can't help.<br>E. Sharing is a skill you build, not a gift you're born with.<br>F. The good news is, this is a skill that you can learn gradually.<br>G. If you want to get better at sharing your feelings, start slowly.",
-          text: "请依次写出第41—45题的最佳选项字母（如：F C G A E）：",
-          answer: "F C G A E"
+          "id": "5",
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hide under a hard table."
+            },
+            {
+              "key": "B",
+              "text": "Move quickly to the ground."
+            },
+            {
+              "key": "C",
+              "text": "Be careful of falling rocks."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "听辨句子 · 祈使句句首动词",
+          "analysis": "**① 读题预测**：三个选项都是祈使句（以动词原形开头），内容都像是遇到灾害（如地震）时的自我保护建议：A 项 Hide under a hard table（躲到坚固的桌子下面）；B 项 Move quickly to the ground（迅速转移到地面上）；C 项 Be careful of falling rocks（小心落石）。\n**② 听音要点**：祈使句只要抓住句首动词：Hide / Move / Be careful 读音差别明显；再用 under a hard table / to the ground / falling rocks 确认。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，录音句为 B 项“Move quickly to the ground.”（迅速转移到地面上。）官方答案：B。",
+          "handout": {
+            "core": "祈使句抓句首动词原形。",
+            "trap": "三个选项话题相同（安全自救），不能凭常识选，要以听到的动词为准。",
+            "vocab": [
+              "hide v. 躲藏",
+              "be careful of 小心……",
+              "falling rocks 落石"
+            ]
+          }
+        },
+        {
+          "id": "6",
+          "stem": "When will they finish the work?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 7:00 p.m."
+            },
+            {
+              "key": "B",
+              "text": "At 8:00 p.m."
+            },
+            {
+              "key": "C",
+              "text": "At 9:00 p.m."
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "短对话 · 时间推算",
+          "analysis": "**① 读题预测**：题干问“他们什么时候完成工作”，will 指向将来的完成时间。三个选项都是晚上整点，彼此相差一小时，这是典型的时间干扰或计算题。\n**② 听音要点**：对话中可能出现多个时间（开始时间、原计划时间、还需要多久），要听清和 finish 对应的那一个；如果听到“现在几点 + 还要几个小时”，要做加法。第一个听到的时间往往是干扰项。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，他们将在晚上 9 点完成工作。官方答案：C。",
+          "handout": {
+            "core": "时间题边听边记下所有时间，最后对照题干的 finish 作答。",
+            "trap": "相差一小时的三个选项，往往一个是开始时间、一个是原计划、一个是最终时间。",
+            "vocab": [
+              "finish v. 完成",
+              "p.m. 下午；晚上",
+              "work n. 工作"
+            ]
+          }
+        },
+        {
+          "id": "7",
+          "stem": "What may the girl do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Write a report about school life."
+            },
+            {
+              "key": "B",
+              "text": "Send an email to Mr. Li."
+            },
+            {
+              "key": "C",
+              "text": "Search for information online."
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "短对话 · 推测打算（may）",
+          "analysis": "**① 读题预测**：题干用 may 问女孩“可能会做什么”，答案要根据对话中的计划或建议来判断。三个选项分别是写一篇关于学校生活的报告、给李老师发电子邮件、在网上查找资料。\n**② 听音要点**：对话中可能三件事都会提到，要听清女孩最后决定做哪一件；注意 so / I think I'll / Why not ...? 之后的信息。听到 search、online、on the Internet 等词时与 C 项对应。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，女孩可能会上网查找资料。官方答案：C。",
+          "handout": {
+            "core": "“可能做什么”听最后的决定，而不是最先提到的事。",
+            "trap": "report、email 可能都会在对话中出现，但不一定是女孩要做的事。",
+            "vocab": [
+              "report n. 报告",
+              "search for 搜寻；查找",
+              "online adv. 在网上"
+            ]
+          }
+        },
+        {
+          "id": "8",
+          "stem": "Which book does Mike like better?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Treasure Island."
+            },
+            {
+              "key": "B",
+              "text": "Alice in Wonderland."
+            },
+            {
+              "key": "C",
+              "text": "Journey to the West."
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "短对话 · 比较喜好（like better）",
+          "analysis": "**① 读题预测**：题干问 Mike 更喜欢哪本书，like ... better 说明对话中会比较两本书。三个选项都是名著：Treasure Island《金银岛》、Alice in Wonderland《爱丽丝漫游奇境》、Journey to the West《西游记》。\n**② 听音要点**：抓表示偏好的表达：prefer、like ... better、more interesting、my favorite 后面的书名；同时分清是谁的喜好，另一位说话人喜欢的书往往是干扰项。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，Mike 更喜欢《西游记》。官方答案：C。",
+          "handout": {
+            "core": "比较题抓 prefer / like ... better 后面的对象。",
+            "trap": "对话中提到的第一本书和另一位说话人喜欢的书常是干扰项。",
+            "vocab": [
+              "Treasure Island《金银岛》",
+              "Alice in Wonderland《爱丽丝漫游奇境》",
+              "Journey to the West《西游记》"
+            ]
+          }
+        },
+        {
+          "id": "9",
+          "stem": "How long has Nancy kept her pet dog?",
+          "options": [
+            {
+              "key": "A",
+              "text": "For about a week."
+            },
+            {
+              "key": "B",
+              "text": "For about a month."
+            },
+            {
+              "key": "C",
+              "text": "For about a year."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "短对话 · 持续时间（How long + 现在完成时）",
+          "analysis": "**① 读题预测**：How long has Nancy kept ...? 是现在完成时，问 Nancy 养这只宠物狗多久了。三个选项数字相同（about a ...），只有时间单位不同：week / month / year。\n**② 听音要点**：重点听时间单位；注意录音中可能用 since + 时间点（如 since last month）来表达，需要换算成 for + 时间段。keep 是延续性动词，可以与时间段连用。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，Nancy 养这只狗大约一个月了。官方答案：B。",
+          "handout": {
+            "core": "How long 问时间段，重点听单位 week / month / year。",
+            "trap": "since + 时间点要换算成 for + 时间段再对照选项。",
+            "vocab": [
+              "keep v. 饲养；保持",
+              "pet dog 宠物狗",
+              "for about a month 大约一个月"
+            ]
+          }
+        },
+        {
+          "id": "10",
+          "stem": "What do the speakers mainly talk about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The doctor's advice."
+            },
+            {
+              "key": "B",
+              "text": "Fresh vegetables."
+            },
+            {
+              "key": "C",
+              "text": "Healthy drinks."
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "短对话 · 谈话主题",
+          "analysis": "**① 读题预测**：主旨题，问两人主要在谈什么。三个选项都与健康有关：医生的建议、新鲜蔬菜、健康饮品，范围大小不同。\n**② 听音要点**：主旨题不要被某一个细节带走：对话里如果提到“多吃蔬菜”“多喝水”等具体内容，要判断它们是不是医生建议中的一部分。听到 the doctor said / told me / advised 时，说明谈话围绕“医生的建议”展开，蔬菜、饮品只是其中的细节。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，两人主要在谈医生的建议。官方答案：A。",
+          "handout": {
+            "core": "主旨题选能概括全部细节的“大”选项。",
+            "trap": "蔬菜、饮品可能只是建议中的具体内容，属于局部细节。",
+            "vocab": [
+              "advice n. 建议",
+              "fresh adj. 新鲜的",
+              "healthy adj. 健康的"
+            ]
+          }
+        },
+        {
+          "id": "11",
+          "stem": "Where was James at that time?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At the birthday party."
+            },
+            {
+              "key": "B",
+              "text": "At home."
+            },
+            {
+              "key": "C",
+              "text": "At school."
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "长对话 · 地点（过去某一时刻）",
+          "analysis": "**① 读题预测**：11–15 题从题干看是同一段对话，人物是 James 和 Amy，话题与一次生日聚会有关，第 15 题的 get wet（淋湿）、raincoat（雨衣）说明当时还下了雨。本题问 James“当时”在哪里，at that time 指过去某一时刻。\n**② 听音要点**：听地点词 school / home / party，并分清是谁在那里：Amy 去了聚会，James 的地点可能不同，不要张冠李戴。第 12 题问他当时在做什么，两题可以互相印证。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，James 当时在学校。官方答案：C。",
+          "handout": {
+            "core": "多人对话先分清人物，再记各自的地点和活动。",
+            "trap": "At the birthday party 是 Amy 的去处，不一定是 James 的。",
+            "vocab": [
+              "at that time 在那时",
+              "birthday party 生日聚会",
+              "at school 在学校"
+            ]
+          }
+        },
+        {
+          "id": "12",
+          "stem": "What was James doing at that time?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Riding a bike."
+            },
+            {
+              "key": "B",
+              "text": "Having a P.E. class."
+            },
+            {
+              "key": "C",
+              "text": "Having a birthday party."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "长对话 · 过去进行时（正在做的事）",
+          "analysis": "**① 读题预测**：题干用过去进行时问 James 当时正在做什么。三个选项分别对应不同的地点：骑自行车（在路上）、上体育课（在学校）、开生日聚会（在聚会上），与第 11 题的地点相关联。\n**② 听音要点**：听 was + 动词 -ing 结构后面的动作；结合第 11 题的答案（在学校），P.E. class（体育课）与学校吻合，可以互相印证。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，James 当时正在上体育课。官方答案：B。",
+          "handout": {
+            "core": "相邻小题互相印证：地点（学校）↔ 活动（体育课）。",
+            "trap": "Having a birthday party 是聚会上的活动，不要把 Amy 那边的事安到 James 身上。",
+            "vocab": [
+              "P.E. class 体育课",
+              "ride a bike 骑自行车",
+              "have a party 举行聚会"
+            ]
+          }
+        },
+        {
+          "id": "13",
+          "stem": "How did James go home?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By bus."
+            },
+            {
+              "key": "B",
+              "text": "By bike."
+            },
+            {
+              "key": "C",
+              "text": "By car."
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "长对话 · 交通方式",
+          "analysis": "**① 读题预测**：交通方式题，三个选项 by bus / by bike / by car 都是“by + 交通工具”。\n**② 听音要点**：对话中可能出现不止一种交通方式（例如本来想骑车或坐公交，后来情况有变），要听最终是怎样回家的；注意 picked me up（开车接我）、drove me home（开车送我回家）等表达都对应 by car。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，James 是坐车回家的。官方答案：C。",
+          "handout": {
+            "core": "交通方式题听最终的选择，留意 but / so 后的变化。",
+            "trap": "drive sb. home、pick sb. up 都表示开车接送，对应 by car。",
+            "vocab": [
+              "by bus 乘公交车",
+              "by bike 骑自行车",
+              "by car 乘小汽车"
+            ]
+          }
+        },
+        {
+          "id": "14",
+          "stem": "What were they doing when Amy got to the party?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cutting the cake."
+            },
+            {
+              "key": "B",
+              "text": "Playing games."
+            },
+            {
+              "key": "C",
+              "text": "Singing songs."
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "长对话 · when 引导的时间点",
+          "analysis": "**① 读题预测**：题干用“过去进行时 + when 从句”问：Amy 到达聚会时，大家正在做什么。三个选项都是生日聚会上常见的活动：切蛋糕、玩游戏、唱歌。\n**② 听音要点**：聚会活动往往依次出现（唱生日歌、切蛋糕、玩游戏），要抓 when I got there / when I arrived 后面的那一个动作，其他活动可能发生在她到达之前或之后。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，Amy 到达时大家正在切蛋糕。官方答案：A。",
+          "handout": {
+            "core": "when 问的是某一时刻，只听那一刻正在进行的动作。",
+            "trap": "提到的几个活动有先后顺序，不要选成之前或之后做的事。",
+            "vocab": [
+              "get to 到达",
+              "cut the cake 切蛋糕",
+              "sing songs 唱歌"
+            ]
+          }
+        },
+        {
+          "id": "15",
+          "stem": "What can we know from the talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "James didn't get wet at all."
+            },
+            {
+              "key": "B",
+              "text": "Amy took a raincoat with her."
+            },
+            {
+              "key": "C",
+              "text": "Amy arrived at the party on time."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "长对话 · 推断判断",
+          "analysis": "**① 读题预测**：推断判断题，三个选项分别涉及：James 是否完全没淋湿、Amy 是否带了雨衣、Amy 是否准时到达聚会。\n**② 听音要点**：注意绝对化的表达 at all（完全）和 on time（准时），这类选项常被原文中的 a little、late 等信息推翻；听到 raincoat 时要分清是谁带的。结合第 14 题（Amy 到达时大家已经在切蛋糕），她很可能并没有准时到达，C 项要谨慎。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，能从对话中得知 Amy 带了雨衣。官方答案：B。",
+          "handout": {
+            "core": "判断题逐项核对，警惕 at all、on time 这类绝对化说法。",
+            "trap": "on time、at all 这类绝对化的选项，必须有明确依据才能选。",
+            "vocab": [
+              "get wet 淋湿",
+              "raincoat n. 雨衣",
+              "on time 准时"
+            ]
+          }
+        },
+        {
+          "id": "16",
+          "stem": "What was the old man doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cooking."
+            },
+            {
+              "key": "B",
+              "text": "Sleeping."
+            },
+            {
+              "key": "C",
+              "text": "Gardening."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "短文 · 人物动作（故事背景）",
+          "analysis": "**① 读题预测**：16–20 题是一篇短文。从 5 个题干看，讲的是一位老人、一只猴子和一只苍蝇（fly）的故事。本题问老人当时在做什么，属于故事开头的背景信息。\n**② 听音要点**：故事开头常用过去进行时交代背景，听 was + 动词 -ing；sleeping、asleep、take a nap 都对应 B 项。下一题问苍蝇落在哪里，老人如果在睡觉，苍蝇落在他身上就很自然，可互相印证。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，老人当时在睡觉。官方答案：B。",
+          "handout": {
+            "core": "读完 5 个题干先预测故事线，再按顺序听。",
+            "trap": "asleep、take a nap 都是“睡觉”的同义表达。",
+            "vocab": [
+              "fly n. 苍蝇",
+              "asleep adj. 睡着的",
+              "garden v. 做园艺"
+            ]
+          }
+        },
+        {
+          "id": "17",
+          "stem": "Where did the fly (苍蝇) sit?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On the man's nose."
+            },
+            {
+              "key": "B",
+              "text": "On the man's hand."
+            },
+            {
+              "key": "C",
+              "text": "On the monkey's nose."
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "短文 · 方位细节（谁的什么部位）",
+          "analysis": "**① 读题预测**：问苍蝇落在哪里。A、B 两项都在老人身上（鼻子、手），C 项在猴子鼻子上，两两之间各有一个不同点：部位 nose / hand，所属 the man's / the monkey's。\n**② 听音要点**：要同时听清两处信息：身体部位是 nose 还是 hand，所属者是 the man 还是 the monkey。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，苍蝇落在老人的鼻子上。官方答案：A。",
+          "handout": {
+            "core": "两个变量（部位 + 所属者）都要听准。",
+            "trap": "C 项部位对了、所属者错了，是典型的“张冠李戴”。",
+            "vocab": [
+              "sit on 落在……上",
+              "nose n. 鼻子",
+              "monkey n. 猴子"
+            ]
+          }
+        },
+        {
+          "id": "18",
+          "stem": "How did the monkey feel after seeing the fly again?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Excited."
+            },
+            {
+              "key": "B",
+              "text": "Happy."
+            },
+            {
+              "key": "C",
+              "text": "Angry."
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "短文 · 情感态度",
+          "analysis": "**① 读题预测**：情感题，after seeing the fly again 中的 again 说明苍蝇被赶走后又飞了回来。A、B 两项 Excited、Happy 是积极情绪，C 项 Angry 是消极情绪。\n**② 听音要点**：苍蝇赶走了又回来，容易让人不耐烦；听 angry、got mad、was annoyed 等表达。情绪题也可以借助后文的动作来判断。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，猴子再次看到苍蝇时很生气。官方答案：C。",
+          "handout": {
+            "core": "again 暗示同一件事反复发生，情绪往往由好变坏。",
+            "trap": "A、B 意思接近、同属积极情绪，可以一起排除。",
+            "vocab": [
+              "excited adj. 兴奋的",
+              "angry adj. 生气的",
+              "again adv. 再一次"
+            ]
+          }
+        },
+        {
+          "id": "19",
+          "stem": "What happened to the man at last?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He fell down."
+            },
+            {
+              "key": "B",
+              "text": "He was hurt."
+            },
+            {
+              "key": "C",
+              "text": "He ran away."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "短文 · 故事结局（被动语态）",
+          "analysis": "**① 读题预测**：问老人最后怎么了，at last 提示答案在故事的结尾。三个选项：摔倒、受伤（被动语态 was hurt）、逃跑。\n**② 听音要点**：抓结尾处的 hurt、injured、pain 等词；注意 He was hurt（他受伤了）是被动语态，伤害可能来自别人的动作。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，老人最后受伤了。官方答案：B。",
+          "handout": {
+            "core": "结局题听最后几句，抓 at last / finally / in the end。",
+            "trap": "fell down（摔倒）与 was hurt（受伤）意思相近，要以录音中的原词为准。",
+            "vocab": [
+              "at last 最后",
+              "be hurt 受伤",
+              "run away 逃跑"
+            ]
+          }
+        },
+        {
+          "id": "20",
+          "stem": "What can we learn from the story?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Think twice before doing things."
+            },
+            {
+              "key": "B",
+              "text": "We should do things more quickly."
+            },
+            {
+              "key": "C",
+              "text": "The monkey is as clever as people."
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "短文 · 寓意主旨",
+          "analysis": "**① 读题预测**：寓意题。把前几题的官方答案串起来：老人在睡觉 → 苍蝇落在他鼻子上 → 猴子看到苍蝇又飞回来很生气 → 最后老人受了伤。由此可以推测，老人受伤与猴子生气后的鲁莽举动有关（以上脉络依据题目信息推断），寓意是做事之前要考虑后果。\n**② 听音要点**：寓意常在故事结尾点明，听 So / We should / The story tells us 之后的句子。A 项 Think twice before doing things（三思而后行）与“鲁莽造成伤害”的结局相符；B 项“做事要更快”方向相反；C 项“猴子和人一样聪明”与故事结局矛盾。\n（本站暂未收录本题录音与听力原文，以上依据题干、选项与官方答案给出听前预测与答题技巧。）\n**结论**：按官方答案，这个故事告诉我们做事之前要三思。官方答案：A。",
+          "handout": {
+            "core": "寓意题 = 串联各小题答案 + 看故事结局。",
+            "trap": "B 项“做事更快”恰好与“三思而后行”相反。",
+            "vocab": [
+              "think twice 三思",
+              "clever adj. 聪明的",
+              "learn from 从……中学到"
+            ]
+          }
         }
-      ]
+      ],
+      "handout": {
+        "title": "听力 · 听前预测与四类题型抓分技巧",
+        "corePoints": [
+          "第一节“选出所听句子”（1–5）：先横向比较三个选项的差异（句首主语、疑问句的助动词、否定缩写、句尾关键词），听音时只盯差异点。",
+          "短对话（6–10）：时间推算、可能的打算、比较喜好、持续时间、谈话主题是高频考点；出现 but / actually / finally 时，后面往往才是最终答案。",
+          "长对话（11–15）：James 和 Amy 的对话，题干多用过去进行时和 when 从句提问；要分清“谁”“在哪里”“正在做什么”，相邻小题可以互相印证。",
+          "短文（16–20）：读完 5 个题干就能预测故事线（老人睡觉 → 苍蝇落在鼻子上 → 猴子生气 → 老人受伤 → 寓意），听的时候按顺序对号入座。",
+          "本卷暂未附录音与听力原文，可先用题干和选项练习“听前预测”，有录音时再完整自测。"
+        ],
+        "vocabulary": [
+          "lucky 幸运的",
+          "catch the bus 赶上公交车",
+          "go off （闹钟）响",
+          "borrow 借（入）",
+          "have a fight 打架；吵架",
+          "falling rocks 落石",
+          "search for 查找",
+          "Treasure Island《金银岛》",
+          "Journey to the West《西游记》",
+          "advice 建议",
+          "P.E. class 体育课",
+          "raincoat 雨衣",
+          "fly 苍蝇",
+          "think twice 三思"
+        ],
+        "tips": "听前先划出题干中的疑问词（When / Where / How long / What ... doing），再比较选项差异；第一个听到的时间、地点、人物常常是干扰项，要听到对话结束再下结论。"
+      }
     },
     {
-      name: "IV. 补全对话（共5小题；每小题1分，满分5分）",
-      questions: [
-        { num: "46", type: "choice", score: 1, passage: "Mike: Hey, Sarah! Have you finished your science project about environmental protection?<br>Sarah: <u>(46)</u>. I just need to add some pictures.<br>Mike: That's great! By the way, what are you doing for the summer vacation?<br>Sarah: <u>(47)</u>. I want to do something meaningful.<br>Mike: How about volunteering to clean up the beach?<br>Sarah: <u>(48)</u>. It's a good way to help the environment.<br>Mike: Yes! <u>(49)</u>.<br>Sarah: Sure! Let's ask our classmates to join us.<br>Mike: Good idea! <u>(50)</u>.", text: "第46题：", options: ["A. Not yet.", "B. Yes, almost.", "C. I don't like it.", "D. It's too hard."], answer: "B" },
-        { num: "47", type: "choice", score: 1, text: "第47题：", options: ["A. I'm going shopping.", "B. I haven't decided yet.", "C. I'll stay at home.", "D. I hate traveling."], answer: "B" },
-        { num: "48", type: "choice", score: 1, text: "第48题：", options: ["A. That sounds boring.", "B. I'm too busy.", "C. That's a great idea!", "D. No, thanks."], answer: "C" },
-        { num: "49", type: "choice", score: 1, text: "第49题：", options: ["A. Do you want to come with me?", "B. I don't care.", "C. It's not important.", "D. You should stay home."], answer: "A" },
-        { num: "50", type: "choice", score: 1, text: "第50题：", options: ["A. The beach is dirty.", "B. The more people, the better!", "C. I don't like teamwork.", "D. Let's just go alone."], answer: "B" }
-      ]
-    },
-    {
-      name: "V. 完形填空（共15小题；每小题1分，满分15分）",
-      questions: [
-        { num: "51", type: "choice", score: 1, passage: "Jason and his father were going to the store by car. It was a(n) <u>(51)</u> day. The <u>(52)</u> was dark but there were few clouds. As they drove up the street, there started to be a loud sound heard across the ground <u>(53)</u>.<br>Jason's father realized that a tornado was coming. He stopped the car and told Jason to get out quickly. Jason and his father made their way to a <u>(54)</u> building. At this time the wind was blowing harder. Debris (碎片) was falling all over the place. Jason couldn't see his <u>(55)</u> anymore. He also realized that he wasn't getting to the building <u>(56)</u> enough. He was afraid the wind would <u>(57)</u> him up and throw him into the air. <u>(58)</u> he made his way towards the building, he noticed a ditch (沟渠) to his right. He scrambled (爬) to the ditch and <u>(59)</u> on the ground. More debris <u>(60)</u> overhead. His heart was beating hard, and he was <u>(61)</u>. He had never been in a tornado before.<br>After a while, the wind died down and the loud sound was gone. Jason slowly <u>(62)</u> his head and nervously looked around. What he saw was a great mess. Jason could <u>(63)</u> recognize (认出) the buildings in front of him.<br>He <u>(64)</u> up and with shaky legs walked into the building, where he saw his dad. He ran across the room and held dad in his arms.<br>\"Jason! How are you? I've been worried about you!\" said his father. \"I couldn't find you anywhere just now!\"<br>Jason breathed a sigh of relief and sat down. He did have a <u>(65)</u> to tell!", text: "第51题：", options: ["A. excellent", "B. unusual", "C. happy", "D. important"], answer: "B" },
-        { num: "52", type: "choice", score: 1, text: "第52题：", options: ["A. sky", "B. night", "C. street", "D. room"], answer: "A" },
-        { num: "53", type: "choice", score: 1, text: "第53题：", options: ["A. quickly", "B. luckily", "C. suddenly", "D. usually"], answer: "C" },
-        { num: "54", type: "choice", score: 1, text: "第54题：", options: ["A. old", "B. tall", "C. nearby", "D. beautiful"], answer: "C" },
-        { num: "55", type: "choice", score: 1, text: "第55题：", options: ["A. car", "B. dad", "C. way", "D. friend"], answer: "B" },
-        { num: "56", type: "choice", score: 1, text: "第56题：", options: ["A. slowly", "B. high", "C. quickly", "D. well"], answer: "C" },
-        { num: "57", type: "choice", score: 1, text: "第57题：", options: ["A. call", "B. clean", "C. fix", "D. pick"], answer: "D" },
-        { num: "58", type: "choice", score: 1, text: "第58题：", options: ["A. If", "B. As", "C. Although", "D. Until"], answer: "B" },
-        { num: "59", type: "choice", score: 1, text: "第59题：", options: ["A. lay", "B. fell", "C. beat", "D. hit"], answer: "A" },
-        { num: "60", type: "choice", score: 1, text: "第60题：", options: ["A. flew", "B. dropped", "C. rose", "D. sat"], answer: "A" },
-        { num: "61", type: "choice", score: 1, text: "第61题：", options: ["A. upset", "B. crazy", "C. nervous", "D. strange"], answer: "C" },
-        { num: "62", type: "choice", score: 1, text: "第62题：", options: ["A. raised", "B. shook", "C. nodded", "D. turned"], answer: "A" },
-        { num: "63", type: "choice", score: 1, text: "第63题：", options: ["A. almost", "B. hardly", "C. easily", "D. clearly"], answer: "B" },
-        { num: "64", type: "choice", score: 1, text: "第64题：", options: ["A. woke", "B. stood", "C. jumped", "D. looked"], answer: "B" },
-        { num: "65", type: "choice", score: 1, text: "第65题：", options: ["A. book", "B. joke", "C. newspaper", "D. story"], answer: "D" }
-      ]
-    },
-    {
-      name: "VI. 阅读填空（共10小题；每小题1.5分，满分15分）",
-      questions: [
+      "id": "sec-1-g0",
+      "title": "Ⅱ. 阅读理解 · A篇（学生志愿者招募海报）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "visualId": "eng8b_jx_fin1_2026_poster",
+      "passage": "**Passage A · Volunteer jobs for students**\n\nPlease read the Volunteer Jobs poster above carefully and choose the best answer for Questions 21–25.",
+      "translation": [
         {
-          num: "66-75", type: "fill", score: 15,
-          passage: "<b>A Good Read for a Passionate Reader</b><br>Xiao Ming is a big reader who loves exploring different kinds of books. He <u>(66)</u> (develop) a good reading habit for years.<br>Last week, he <u>(67)</u> (steal) some time from his homework to finish a novel. It is a wonderful <u>(68)</u> (history) novel about ancient China. He was so into it that he read <u>(69)</u> (secret) under his desk during a math class once.<br>Xiao Ming also likes fantasy books. His favorite story is about a boy who gets lost in a magical world and has to force <u>(70)</u> (he) to be brave. He thinks reading such books can help build up one's imagination day <u>(71)</u> day.<br>Yesterday, his teacher asked him to give <u>(72)</u> introduction to a mystery book in class. He chose a story about a detective. \"Have you ever read a mystery novel?\" he asked his classmates. Most of them said yes, <u>(73)</u> one girl even shared that she had just finished a science fiction book where aliens planned <u>(74)</u> (attack) the earth. While the students <u>(75)</u> (talk) about interesting stories, the teacher walked into the classroom. Everyone was excited to exchange thoughts on books.",
-          text: "请依次写出第66—75题的答案（用空格或换行分隔）：",
-          answer: "66. has developed  67. stole  68. historical  69. secretly  70. himself  71. by  72. an  73. and  74. to attack  75. were talking"
+          "para": 1,
+          "heading": true,
+          "en": "Passage A · Volunteer jobs for students",
+          "zh": "A 篇 · 学生志愿者工作",
+          "words": [
+            {
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
+            },
+            {
+              "w": "job",
+              "pos": "n.",
+              "zh": "工作"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Please read the Volunteer Jobs poster above carefully and choose the best answer for Questions 21–25.",
+          "zh": "请仔细阅读上面的志愿者工作海报，并为第 21–25 题选出最佳答案。",
+          "words": [
+            {
+              "w": "poster",
+              "pos": "n.",
+              "zh": "海报"
+            },
+            {
+              "w": "above",
+              "pos": "adv.",
+              "zh": "在上面"
+            },
+            {
+              "w": "carefully",
+              "pos": "adv.",
+              "zh": "仔细地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "heading": true,
+          "en": "Museum Guide Volunteer",
+          "zh": "博物馆讲解志愿者",
+          "words": [
+            {
+              "w": "museum",
+              "pos": "n.",
+              "zh": "博物馆"
+            },
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "讲解员；导游"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "City Museum (Tue–Sat).",
+          "zh": "市博物馆（周二至周六）。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You need to speak English or Chinese well.",
+          "zh": "你需要说好英语或汉语。",
+          "words": [
+            {
+              "w": "need to do sth",
+              "pos": "phr.",
+              "zh": "需要做某事"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Email: citymuseum@volunteerjob.lkj",
+          "zh": "电子邮箱：citymuseum@volunteerjob.lkj",
+          "words": [
+            {
+              "w": "email",
+              "pos": "n.",
+              "zh": "电子邮件"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "heading": true,
+          "en": "Community Service Volunteer",
+          "zh": "社区服务志愿者",
+          "words": [
+            {
+              "w": "community",
+              "pos": "n.",
+              "zh": "社区"
+            },
+            {
+              "w": "service",
+              "pos": "n.",
+              "zh": "服务"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Help elderly on Saturdays (read/clean), 8 a.m.–6 p.m.",
+          "zh": "每周六帮助老人（为他们读书、帮他们打扫），时间为上午 8 点至下午 6 点。",
+          "words": [
+            {
+              "w": "elderly",
+              "pos": "n.",
+              "zh": "老年人（the elderly）；adj. 年老的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Call Mina at 6123-8745 (after 6 p.m.)",
+          "zh": "请拨打 6123-8745 联系 Mina（下午 6 点以后）。",
+          "words": [
+            {
+              "w": "call",
+              "pos": "v.",
+              "zh": "给……打电话"
+            },
+            {
+              "w": "after",
+              "pos": "prep.",
+              "zh": "在……之后"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "heading": true,
+          "en": "Library Volunteer",
+          "zh": "图书馆志愿者",
+          "words": [
+            {
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "5:30 p.m.–6:30 p.m., Mon–Fri.",
+          "zh": "周一至周五，下午 5:30 至 6:30。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Help put books in order.",
+          "zh": "帮忙把图书整理好。",
+          "words": [
+            {
+              "w": "in order",
+              "pos": "phr.",
+              "zh": "按顺序；整齐"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Call Vicky at 6783-4521",
+          "zh": "请拨打 6783-4521 联系 Vicky。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "heading": true,
+          "en": "Park Clean-up Volunteer",
+          "zh": "公园清洁志愿者",
+          "words": [
+            {
+              "w": "clean-up",
+              "pos": "n.",
+              "zh": "清理；打扫"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Mon/Wed/Fri mornings; finish by 7:30 a.m.",
+          "zh": "每周一、三、五早上；7:30 之前结束。",
+          "words": [
+            {
+              "w": "finish",
+              "pos": "v.",
+              "zh": "完成；结束"
+            },
+            {
+              "w": "by",
+              "pos": "prep.",
+              "zh": "不迟于；在……之前"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You need to bring your own gloves.",
+          "zh": "你需要自带手套。",
+          "words": [
+            {
+              "w": "bring",
+              "pos": "v.",
+              "zh": "带来"
+            },
+            {
+              "w": "own",
+              "pos": "adj.",
+              "zh": "自己的"
+            },
+            {
+              "w": "glove",
+              "pos": "n.",
+              "zh": "手套"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Sign up at City Park office",
+          "zh": "请到市公园办公室报名。",
+          "words": [
+            {
+              "w": "sign up",
+              "pos": "phr.",
+              "zh": "报名；注册"
+            },
+            {
+              "w": "office",
+              "pos": "n.",
+              "zh": "办公室"
+            }
+          ]
         }
-      ]
+      ],
+      "questions": [
+        {
+          "id": "21",
+          "stem": "21. What language do you need for the museum volunteer job?",
+          "options": [
+            {
+              "key": "A",
+              "text": "French or English."
+            },
+            {
+              "key": "B",
+              "text": "English or Chinese."
+            },
+            {
+              "key": "C",
+              "text": "Only Japanese."
+            },
+            {
+              "key": "D",
+              "text": "English or French"
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 海报信息查找（语言要求）",
+          "analysis": "**① 读题**：细节理解题。题干问博物馆志愿者工作需要什么语言 → 关键词 museum，到海报的 Museum Guide Volunteer（博物馆讲解志愿者）一栏中找。\n**② 定位**：Museum Guide Volunteer 栏：“City Museum (Tue–Sat). You need to speak English or Chinese well.”（市博物馆，周二至周六。你需要说好英语或汉语。）\n**③ 推理**：题干 What language do you need = 原文 You need to speak ...；原文 English or Chinese 与选项 B English or Chinese 逐字对应。\n**④ 排除**：A 项 French or English 和 D 项 English or French 都含 French（法语），海报中根本没有提到法语，无中生有（两项只是词序不同，可以一起排除）；C 项 Only Japanese（只要日语）同样没有出现。\n**结论**：博物馆志愿者需要说好英语或汉语。官方答案：B。",
+          "handout": {
+            "core": "题干关键词 museum → 找 Museum Guide Volunteer 一栏。",
+            "trap": "A、D 两项只是词序不同，都含海报中没有的 French。",
+            "vocab": [
+              "museum n. 博物馆",
+              "guide n. 讲解员；导游",
+              "volunteer n. 志愿者"
+            ]
+          }
+        },
+        {
+          "id": "22",
+          "stem": "22. When can you call Mina for the community volunteer job?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 8 a.m."
+            },
+            {
+              "key": "B",
+              "text": "At 5 p.m."
+            },
+            {
+              "key": "C",
+              "text": "At 8 p.m."
+            },
+            {
+              "key": "D",
+              "text": "At 9 a.m."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 时间信息（工作时间 vs. 联系时间）",
+          "analysis": "**① 读题**：细节理解（时间）题。问什么时候可以给 Mina 打电话 → 到 Community Service Volunteer（社区服务志愿者）一栏中找 Mina 的联系方式。\n**② 定位**：该栏写道：“Help elderly on Saturdays (read/clean), 8 a.m.–6 p.m.”（每周六帮助老人读书、打扫，上午 8 点到下午 6 点。）“Call Mina at 6123-8745 (after 6 p.m.)”（请在下午 6 点以后拨打 6123-8745 联系 Mina。）\n**③ 推理**：打电话的时间要求是 after 6 p.m.（下午 6 点以后）。逐个检查选项：只有 C 项 At 8 p.m.（晚上 8 点）在 6 p.m. 之后，符合要求。\n**④ 排除**：A 项 8 a.m. 和 B 项 5 p.m. 都在 8 a.m.–6 p.m. 这一时段内，这是“做志愿服务的时间”，不是“打电话的时间”，张冠李戴；D 项 9 a.m. 是上午，也早于下午 6 点。注意 a.m. 指上午，p.m. 指下午和晚上。\n**结论**：只有晚上 8 点在“6 p.m. 以后”。官方答案：C。",
+          "handout": {
+            "core": "after 6 p.m. → 选 6 点以后的时间。",
+            "trap": "8 a.m.–6 p.m. 是服务时间，不是联系时间，8 a.m. 是干扰项。",
+            "vocab": [
+              "the elderly 老年人",
+              "call v. 给……打电话",
+              "a.m. / p.m. 上午 / 下午"
+            ]
+          }
+        },
+        {
+          "id": "23",
+          "stem": "23. How long does the library volunteer need to work each day?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1 hour."
+            },
+            {
+              "key": "B",
+              "text": "2 hours."
+            },
+            {
+              "key": "C",
+              "text": "3 hours."
+            },
+            {
+              "key": "D",
+              "text": "Half an hour."
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 时间计算",
+          "analysis": "**① 读题**：细节理解（计算）题。问图书馆志愿者每天要工作多长时间 → 到 Library Volunteer（图书馆志愿者）一栏中找时间。\n**② 定位**：Library Volunteer 栏：“5:30 p.m.–6:30 p.m., Mon–Fri. Help put books in order.”（周一至周五，下午 5:30 至 6:30。帮忙把图书整理好。）\n**③ 推理**：每天的工作时段是 5:30 p.m. 到 6:30 p.m.，6:30 − 5:30 = 1 小时，所以每天工作 1 小时 = 选项 A 1 hour。\n**④ 排除**：B 项 2 hours、C 项 3 hours 计算错误；D 项 Half an hour（半小时）是只看到两个时间中的“:30”而产生的误判。Mon–Fri 说明一周工作 5 天，问的是“每天”，与天数无关。\n**结论**：图书馆志愿者每天工作 1 小时。官方答案：A。",
+          "handout": {
+            "core": "先列式再选：6:30 − 5:30 = 1 小时。",
+            "trap": "Mon–Fri 是工作的天数，不影响“每天”的时长。",
+            "vocab": [
+              "library n. 图书馆",
+              "put ... in order 把……整理好",
+              "Mon–Fri 周一至周五"
+            ]
+          }
+        },
+        {
+          "id": "24",
+          "stem": "24. What must you bring for the park clean-up volunteer job?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Your own bike."
+            },
+            {
+              "key": "B",
+              "text": "Your own gloves."
+            },
+            {
+              "key": "C",
+              "text": "Your own bags."
+            },
+            {
+              "key": "D",
+              "text": "Your own water."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 同义转换（must = need to）",
+          "analysis": "**① 读题**：细节理解题。问做公园清洁志愿者必须带什么 → 到 Park Clean-up Volunteer（公园清洁志愿者）一栏中找“带”（bring）的内容。\n**② 定位**：Park Clean-up Volunteer 栏：“Mon/Wed/Fri mornings; finish by 7:30 a.m. You need to bring your own gloves.”（每周一、三、五早上；7:30 之前结束。你需要自带手套。）\n**③ 推理**：题干 must bring = 原文 need to bring（必须带 = 需要带）；原文 your own gloves 与选项 B Your own gloves 逐字对应。\n**④ 排除**：A 项自行车、C 项袋子、D 项水，海报中都没有提到，无中生有。打扫公园时也许会用到袋子和水，但阅读题只能以原文为依据，不能凭生活经验作答。\n**结论**：公园清洁志愿者需要自带手套。官方答案：B。",
+          "handout": {
+            "core": "must bring = need to bring。",
+            "trap": "袋子、水是生活中可能用到的东西，但海报没有提到。",
+            "vocab": [
+              "bring v. 带来",
+              "glove n. 手套",
+              "own adj. 自己的"
+            ]
+          }
+        },
+        {
+          "id": "25",
+          "stem": "25. Where may you read this text?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A story book."
+            },
+            {
+              "key": "B",
+              "text": "A travel guide."
+            },
+            {
+              "key": "C",
+              "text": "A newspaper."
+            },
+            {
+              "key": "D",
+              "text": "A science magazine."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "文章出处 · 根据文体判断",
+          "analysis": "**① 读题**：文章出处题。问可能在哪里读到这篇材料 → 先判断材料的文体和用途，再看哪种读物会刊登这类内容。\n**② 定位**：海报标题是“Volunteer jobs for students”（面向学生的志愿者工作），正文分四栏列出 Museum Guide、Community Service、Library、Park Clean-up 四个岗位，每栏都有工作时间和联系方式（Email / Call / Sign up）。\n**③ 推理**：列出岗位、时间、联系方式 → 这是一则招募志愿者的启事（广告）；这类面向本地读者、有时效性的招募信息常常刊登在报纸上 → 选项 C A newspaper。\n**④ 排除**：A 项故事书刊登的是故事；B 项旅游指南介绍景点、交通、食宿，不会刊登志愿者招募启事；D 项科学杂志刊登的是科普文章。这三项都与“招募启事”的文体不符。\n**结论**：这类招募启事最可能出现在报纸上。官方答案：C。",
+          "handout": {
+            "core": "出处题先定文体：招募启事 / 广告 → 报纸。",
+            "trap": "海报中出现了 City Museum、City Park，容易误选旅游指南，但材料的目的是招募志愿者。",
+            "vocab": [
+              "newspaper n. 报纸",
+              "travel guide 旅游指南",
+              "magazine n. 杂志"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "A篇 志愿者招募海报 · 应用文信息查找讲义",
+        "corePoints": [
+          "海报分四栏：Museum Guide（博物馆讲解）、Community Service（社区服务）、Library（图书馆）、Park Clean-up（公园清洁）。先看题干中的岗位名称，再到对应栏目找答案。",
+          "时间题分清两类时间：工作时间（8 a.m.–6 p.m.）和联系时间（after 6 p.m.）；a.m. 指上午，p.m. 指下午和晚上。",
+          "计算题先列式：5:30 p.m.–6:30 p.m. → 每天 1 小时；Mon–Fri 是工作的天数，与“每天”的时长无关。",
+          "同义转换：must bring = need to bring；What language do you need = You need to speak ...",
+          "出处题看文体：招募启事、广告类应用文常见于报纸（newspaper）。"
+        ],
+        "vocabulary": [
+          "volunteer 志愿者",
+          "guide 讲解员；导游",
+          "museum 博物馆",
+          "community 社区",
+          "service 服务",
+          "the elderly 老年人",
+          "library 图书馆",
+          "put ... in order 把……整理好",
+          "clean-up 清理",
+          "glove 手套",
+          "sign up 报名",
+          "office 办公室",
+          "poster 海报"
+        ],
+        "tips": "应用文不需要通读全文，按“题干关键词 → 栏目 → 句子”快速定位；凡是选项中出现海报上没有的信息（如 French、bike、bags），可以直接排除。"
+      }
     },
     {
-      name: "VII. 书面表达（共两节，满分45分）",
-      questions: [
-        { num: "76", type: "fill", score: 2, text: "汉译英：我们通常只说“你好”或者握手。", answer: "We usually just say \"hello\" or shake hands." },
-        { num: "77", type: "fill", score: 2, text: "汉译英：这么倒霉的一天，竟还有这等好运！", answer: "What luck on my unlucky day!" },
-        { num: "78", type: "fill", score: 2, text: "汉译英：下大雪的时候，你正在做什么？", answer: "What were you doing when it snowed heavily?" },
-        { num: "79", type: "fill", score: 2, text: "汉译英：准时或晚到几分钟都是正常的。", answer: "It's normal to be on time or a few minutes late." },
-        { num: "80", type: "fill", score: 2, text: "汉译英：我担心自己会做蠢事。", answer: "I'm worried about doing something silly." },
-        { num: "81", type: "fill", score: 2, text: "汉译英：Peter 曾经听说过这本书吗？", answer: "Has Peter ever heard of this book?" },
-        { num: "82", type: "fill", score: 2, text: "汉译英：他在博物馆做志愿者多久了？", answer: "How long has he worked as / been a volunteer at the museum?" },
-        { num: "83", type: "fill", score: 2, text: "汉译英：一个人可以被毁灭，但绝不能被打败。", answer: "A man can be destroyed but not defeated." },
-        { num: "84", type: "fill", score: 2, text: "汉译英：我的一个朋友已经在这里做了很长时间志愿工作了。", answer: "One of my friends has volunteered here for a long time." },
-        { num: "85", type: "fill", score: 2, text: "汉译英：我们正开车回家的时候，大风开始刮起来了。", answer: "We were driving home when the strong winds started." },
+      "id": "sec-1-g1",
+      "title": "Ⅱ. 阅读理解 · B篇（Lucy 为孩子们缝毯子）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "passage": "Lucy Brown, aged 12, puts smiles on the faces of kids and keeps them very warm too. She sews (缝纫) blankets (毯子) for children who are dealing with challenges such as being sick, feeling unhappy, or losing a family member.\nLucy got the idea four years ago. She had just learned to sew and made a blanket as a gift for her friend's birthday. \"She loved it,\" Lucy says. \"So, I thought maybe other kids might need that kind of love.\"\nHer mom posted on the Internet that Lucy wanted to make a blanket for someone who needed care. They collected the kids' suggestions. When 20 suggestions came, Lucy didn't just choose one. She met all of their needs! She has already made more than 800 blankets for kids in countries.\nHer favorite part is learning about each child. \"I love hearing their stories and getting to know them,\" she says. She tries to design styles according to the children's interests.\nOn each of the blanket, Lucy adds a hand-sewn (手工缝制的) heart. \"That's to let anyone who gets the blanket know they are loved,\" she says.\nMany kids who receive a blanket keep in touch with Lucy. She now has friends all over the world. \"I love knowing that I can make a difference,\" Lucy says. \"Everyone can do something. Even the smallest act of kindness can change lives.\"",
+      "translation": [
         {
-          num: "86", type: "essay", score: 25,
-          text: "假定你是李华，你在网上得知会展中心将在 7 月举办一场国际文化博览会，正在招募英语志愿者。请你给会展中心负责外事工作的 Mr. White 写一封英文自荐信，内容包括：1. 擅长英语；2. 善于沟通；3. 有相关经历。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：博览会 exposition；申请 apply to\n开头已给出：Dear Mr. White, I'm writing to apply to be a volunteer for the coming exposition. ...... 结尾已给出：I'm looking forward to your reply. Yours, Li Hua",
-          answer: "【官方参考范文】\nDear Mr. White,\n    I'm writing to apply to be a volunteer for the coming exposition.\n    I'm a middle school student and will graduate this June. I like English and I learn it quite well. I won first prize in the school English speech competition held last year. Besides, I'm outgoing, helpful and good at communicating with others. Last summer, I worked as a volunteer in a museum. I helped the foreign visitors to know more about China and learn a lot about Chinese culture, such as Chinese art, music and so on. I did a good job.\n    If I get the chance, I promise I will offer the best service. Wish the international culture exposition a great success. I'm looking forward to your reply.\nYours,\nLi Hua"
+          "para": 1,
+          "en": "Lucy Brown, aged 12, puts smiles on the faces of kids and keeps them very warm too.",
+          "zh": "12 岁的 Lucy Brown 让孩子们的脸上露出笑容，还让他们感到非常温暖。",
+          "words": [
+            {
+              "w": "aged",
+              "pos": "adj.",
+              "zh": "……岁的"
+            },
+            {
+              "w": "smile",
+              "pos": "n.",
+              "zh": "微笑"
+            },
+            {
+              "w": "keep",
+              "pos": "v.",
+              "zh": "使保持（某种状态）"
+            },
+            {
+              "w": "warm",
+              "pos": "adj.",
+              "zh": "温暖的；暖和的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She sews (缝纫) blankets (毯子) for children who are dealing with challenges such as being sick, feeling unhappy, or losing a family member.",
+          "zh": "她为那些正面临种种困难的孩子缝制毯子，比如生病的、心情不好的或失去了家人的孩子。",
+          "words": [
+            {
+              "w": "sew",
+              "pos": "v.",
+              "zh": "缝纫"
+            },
+            {
+              "w": "blanket",
+              "pos": "n.",
+              "zh": "毯子"
+            },
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "应对；处理"
+            },
+            {
+              "w": "challenge",
+              "pos": "n.",
+              "zh": "挑战；难题"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "lose",
+              "pos": "v.",
+              "zh": "失去"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Lucy got the idea four years ago.",
+          "zh": "Lucy 是在四年前有了这个想法的。",
+          "words": [
+            {
+              "w": "idea",
+              "pos": "n.",
+              "zh": "主意；想法"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She had just learned to sew and made a blanket as a gift for her friend's birthday.",
+          "zh": "当时她刚学会缝纫，就做了一条毯子，作为送给朋友的生日礼物。",
+          "words": [
+            {
+              "w": "learn to do sth",
+              "pos": "phr.",
+              "zh": "学会做某事"
+            },
+            {
+              "w": "as",
+              "pos": "prep.",
+              "zh": "作为"
+            },
+            {
+              "w": "gift",
+              "pos": "n.",
+              "zh": "礼物"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "\"She loved it,\" Lucy says.",
+          "zh": "“她很喜欢这条毯子，”Lucy 说。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"So, I thought maybe other kids might need that kind of love.\"",
+          "zh": "“所以我想，也许其他孩子也会需要那样的爱。”",
+          "words": [
+            {
+              "w": "maybe",
+              "pos": "adv.",
+              "zh": "也许"
+            },
+            {
+              "w": "might",
+              "pos": "modal v.",
+              "zh": "可能"
+            },
+            {
+              "w": "that kind of",
+              "pos": "phr.",
+              "zh": "那种"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Her mom posted on the Internet that Lucy wanted to make a blanket for someone who needed care.",
+          "zh": "她妈妈在网上发帖说，Lucy 想为需要关爱的人做一条毯子。",
+          "words": [
+            {
+              "w": "post",
+              "pos": "v.",
+              "zh": "发布（帖子、信息）"
+            },
+            {
+              "w": "the Internet",
+              "pos": "n.",
+              "zh": "互联网"
+            },
+            {
+              "w": "care",
+              "pos": "n.",
+              "zh": "关心；照顾"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They collected the kids' suggestions.",
+          "zh": "她们收集了孩子们的建议。",
+          "words": [
+            {
+              "w": "collect",
+              "pos": "v.",
+              "zh": "收集"
+            },
+            {
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When 20 suggestions came, Lucy didn't just choose one.",
+          "zh": "收到 20 条建议后，Lucy 并没有只挑其中一条。",
+          "words": [
+            {
+              "w": "choose",
+              "pos": "v.",
+              "zh": "选择"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She met all of their needs!",
+          "zh": "她满足了所有人的需求！",
+          "words": [
+            {
+              "w": "meet one's needs",
+              "pos": "phr.",
+              "zh": "满足某人的需要"
+            },
+            {
+              "w": "need",
+              "pos": "n.",
+              "zh": "需要；需求"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She has already made more than 800 blankets for kids in countries.",
+          "zh": "她已经为各国的孩子们做了 800 多条毯子。",
+          "words": [
+            {
+              "w": "already",
+              "pos": "adv.",
+              "zh": "已经"
+            },
+            {
+              "w": "more than",
+              "pos": "phr.",
+              "zh": "多于；超过"
+            },
+            {
+              "w": "country",
+              "pos": "n.",
+              "zh": "国家"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Her favorite part is learning about each child.",
+          "zh": "她最喜欢的环节是了解每一个孩子。",
+          "words": [
+            {
+              "w": "favorite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            },
+            {
+              "w": "part",
+              "pos": "n.",
+              "zh": "部分；环节"
+            },
+            {
+              "w": "learn about",
+              "pos": "phr.",
+              "zh": "了解"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"I love hearing their stories and getting to know them,\" she says.",
+          "zh": "“我喜欢听他们的故事，慢慢了解他们，”她说。",
+          "words": [
+            {
+              "w": "get to know",
+              "pos": "phr.",
+              "zh": "逐渐了解；结识"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She tries to design styles according to the children's interests.",
+          "zh": "她努力根据孩子们的兴趣来设计（毯子的）样式。",
+          "words": [
+            {
+              "w": "design",
+              "pos": "v.",
+              "zh": "设计"
+            },
+            {
+              "w": "style",
+              "pos": "n.",
+              "zh": "样式；风格"
+            },
+            {
+              "w": "according to",
+              "pos": "phr.",
+              "zh": "根据"
+            },
+            {
+              "w": "interest",
+              "pos": "n.",
+              "zh": "兴趣"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "On each of the blanket, Lucy adds a hand-sewn (手工缝制的) heart.",
+          "zh": "Lucy 在每一条毯子上都缝上了一颗手工缝制的心。",
+          "words": [
+            {
+              "w": "add",
+              "pos": "v.",
+              "zh": "添加"
+            },
+            {
+              "w": "hand-sewn",
+              "pos": "adj.",
+              "zh": "手工缝制的"
+            },
+            {
+              "w": "heart",
+              "pos": "n.",
+              "zh": "心；心形"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"That's to let anyone who gets the blanket know they are loved,\" she says.",
+          "zh": "“这是为了让每一个收到毯子的人都知道，自己是被爱着的，”她说。",
+          "words": [
+            {
+              "w": "let sb. do sth",
+              "pos": "phr.",
+              "zh": "让某人做某事"
+            },
+            {
+              "w": "anyone",
+              "pos": "pron.",
+              "zh": "任何人"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Many kids who receive a blanket keep in touch with Lucy.",
+          "zh": "许多收到毯子的孩子都和 Lucy 保持着联系。",
+          "words": [
+            {
+              "w": "receive",
+              "pos": "v.",
+              "zh": "收到"
+            },
+            {
+              "w": "keep in touch with",
+              "pos": "phr.",
+              "zh": "与……保持联系"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "She now has friends all over the world.",
+          "zh": "如今她在世界各地都有朋友。",
+          "words": [
+            {
+              "w": "all over the world",
+              "pos": "phr.",
+              "zh": "全世界；世界各地"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "\"I love knowing that I can make a difference,\" Lucy says.",
+          "zh": "“我很高兴知道自己能带来改变，”Lucy 说。",
+          "words": [
+            {
+              "w": "make a difference",
+              "pos": "phr.",
+              "zh": "产生影响；起作用"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "\"Everyone can do something.",
+          "zh": "“每个人都能做点什么。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Even the smallest act of kindness can change lives.\"",
+          "zh": "哪怕是最微小的善举，也能改变别人的生活。”",
+          "words": [
+            {
+              "w": "act",
+              "pos": "n.",
+              "zh": "行为；举动"
+            },
+            {
+              "w": "kindness",
+              "pos": "n.",
+              "zh": "善良；善意"
+            },
+            {
+              "w": "change",
+              "pos": "v.",
+              "zh": "改变"
+            }
+          ]
         }
-      ]
+      ],
+      "questions": [
+        {
+          "id": "26",
+          "stem": "26. When did Lucy get the idea to sew blankets for other kids?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At the age of 4."
+            },
+            {
+              "key": "B",
+              "text": "At the age of 8."
+            },
+            {
+              "key": "C",
+              "text": "At the age of 12."
+            },
+            {
+              "key": "D",
+              "text": "At the age of 20."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 数字推算（年龄）",
+          "analysis": "**① 读题**：细节理解（推算）题。问 Lucy 几岁时想到给其他孩子缝毯子 → 需要两个信息：她现在的年龄 + 她是多久以前想到的。\n**② 定位**：第 1 段第 1 句：“Lucy Brown, aged 12, puts smiles on the faces of kids ...”（12 岁的 Lucy Brown……）第 2 段第 1 句：“Lucy got the idea four years ago.”（Lucy 四年前有了这个想法。）\n**③ 推理**：现在 12 岁，想法产生在四年前 → 12 − 4 = 8，她当时 8 岁 = 选项 B At the age of 8。\n**④ 排除**：A 项 4 是“four years ago”中的数字；C 项 12 是她现在的年龄；D 项 20 是第 3 段“When 20 suggestions came”中建议的条数。这三项都是把原文中的数字直接照搬过来的干扰项。\n**结论**：Lucy 8 岁时有了这个想法。官方答案：B。",
+          "handout": {
+            "core": "现在的年龄 − 几年前 = 当时的年龄（12 − 4 = 8）。",
+            "trap": "原文直接出现的数字 4、12、20 都是干扰项。",
+            "vocab": [
+              "aged adj. ……岁的",
+              "idea n. 主意；想法",
+              "four years ago 四年前"
+            ]
+          }
+        },
+        {
+          "id": "27",
+          "stem": "27. Who made the kids know Lucy's idea?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Her mother."
+            },
+            {
+              "key": "B",
+              "text": "Her friend."
+            },
+            {
+              "key": "C",
+              "text": "Her friend's mother."
+            },
+            {
+              "key": "D",
+              "text": "Her machine."
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 人物（谁传播了想法）",
+          "analysis": "**① 读题**：细节理解题。问是谁让孩子们知道了 Lucy 的想法 → 找“发布、传播”这个想法的句子。\n**② 定位**：第 3 段第 1 句：“Her mom posted on the Internet that Lucy wanted to make a blanket for someone who needed care.”（她妈妈在网上发帖说，Lucy 想为需要关爱的人做一条毯子。）\n**③ 推理**：posted on the Internet（在网上发帖）就是让别人知道的方式，发帖的人是 Her mom = 选项 A Her mother。下一句“They collected the kids' suggestions.”（她们收集了孩子们的建议）也说明孩子们是通过网帖知道并回应的。\n**④ 排除**：B 项 Her friend——朋友只是第 2 段中收到生日礼物（毯子）的人，并没有传播想法；C 项 Her friend's mother——文中没有提到；D 项 Her machine——文中没有提到机器，而且毯子上的心是 hand-sewn（手工缝制的）。\n**结论**：是 Lucy 的妈妈在网上发帖让孩子们知道的。官方答案：A。",
+          "handout": {
+            "core": "made the kids know = posted on the Internet。",
+            "trap": "朋友是毯子的第一个收礼人，不是传播想法的人。",
+            "vocab": [
+              "post v. 发布（帖子）",
+              "the Internet 互联网",
+              "suggestion n. 建议"
+            ]
+          }
+        },
+        {
+          "id": "28",
+          "stem": "28. Why does Lucy add a hand-sewn heart on each of the blanket?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Because all the kids like hearts."
+            },
+            {
+              "key": "B",
+              "text": "Because her mother wants her to do it."
+            },
+            {
+              "key": "C",
+              "text": "Because she wants to make the blanket more beautiful."
+            },
+            {
+              "key": "D",
+              "text": "Because she wants to let the kids know they are loved."
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 原因（That's to do 表目的）",
+          "analysis": "**① 读题**：细节理解（原因）题。问 Lucy 为什么在每条毯子上缝一颗手工心 → 找 hand-sewn heart 所在的第 5 段。\n**② 定位**：第 5 段：“On each of the blanket, Lucy adds a hand-sewn heart. \"That's to let anyone who gets the blanket know they are loved,\" she says.”（Lucy 在每一条毯子上都缝上一颗手工缝制的心。她说：“这是为了让每一个收到毯子的人都知道自己是被爱着的。”）\n**③ 推理**：That 指代“缝心”这件事，be to do 在这里表示目的（这是为了……）；let anyone who gets the blanket know they are loved = 选项 D let the kids know they are loved。\n**④ 排除**：A 项“所有孩子都喜欢心形”——文中没有说，无中生有；B 项“妈妈要她这样做”——妈妈只负责发帖，无中生有；C 项“让毯子更漂亮”——Lucy 自己给出的理由是传递爱，而不是让毯子好看。\n**结论**：缝心是为了让孩子们知道自己被爱着。官方答案：D。",
+          "handout": {
+            "core": "That's to let ... know ... = 这是为了让……知道……（目的）。",
+            "trap": "C 项“更漂亮”是生活常识，不是文中给出的理由。",
+            "vocab": [
+              "hand-sewn adj. 手工缝制的",
+              "heart n. 心；心形",
+              "let sb. do sth. 让某人做某事"
+            ]
+          }
+        },
+        {
+          "id": "29",
+          "stem": "29. Which of the following can best describe Lucy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Brave and clever."
+            },
+            {
+              "key": "B",
+              "text": "Beautiful and quiet."
+            },
+            {
+              "key": "C",
+              "text": "Kind and caring."
+            },
+            {
+              "key": "D",
+              "text": "Honest and polite."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "推理判断 · 人物品质",
+          "analysis": "**① 读题**：人物性格推断题。要根据 Lucy 的所作所为概括她的品质，选项中的两个形容词都要能在文中找到依据。\n**② 定位**：第 1 段：她为生病、不开心或失去亲人的孩子缝毯子；第 3 段：“Lucy didn't just choose one. She met all of their needs!”（Lucy 没有只挑一条建议，她满足了所有人的需求！）第 4 段：“I love hearing their stories and getting to know them”；第 5 段：缝心是为了让孩子们知道自己被爱着。\n**③ 推理**：主动帮助身处困境的孩子 → kind（善良的）；满足每个人的需要、了解每个孩子的故事、按孩子的兴趣设计样式 → caring（关心他人的）。两个词都有依据 → 选项 C Kind and caring。\n**④ 排除**：A 项 Brave and clever（勇敢、聪明）——文中没有体现勇敢的事例；B 项 Beautiful and quiet（漂亮、安静）——文中没有描写她的外貌，也没有说她安静；D 项 Honest and polite（诚实、有礼貌）——文中没有相关事例。\n**结论**：Lucy 是一个善良、关心他人的女孩。官方答案：C。",
+          "handout": {
+            "core": "性格题：每个形容词都要有原文事例支撑。",
+            "trap": "积极的形容词看起来都“对”，但没有原文依据的就要排除。",
+            "vocab": [
+              "kind adj. 善良的",
+              "caring adj. 关心他人的",
+              "meet one's needs 满足某人的需要"
+            ]
+          }
+        },
+        {
+          "id": "30",
+          "stem": "30. What can be the best title of the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Small Action, Big Love"
+            },
+            {
+              "key": "B",
+              "text": "Giving and Taking"
+            },
+            {
+              "key": "C",
+              "text": "Mother and Daughter"
+            },
+            {
+              "key": "D",
+              "text": "Blankets and Lives"
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "主旨大意 · 最佳标题",
+          "analysis": "**① 读题**：最佳标题题。标题要概括全文主旨：既不能只对应某一段，也不能偏离中心。\n**② 定位**：全文围绕 Lucy 为困境中的孩子缝毯子、传递关爱展开；结尾 Lucy 说：“Everyone can do something. Even the smallest act of kindness can change lives.”（每个人都能做点什么。哪怕是最微小的善举，也能改变别人的生活。）\n**③ 推理**：缝毯子是小小的善举（the smallest act of kindness → Small Action）；它让孩子们感受到被爱（that kind of love / they are loved → Big Love）。选项 A Small Action, Big Love（小行动，大爱心）既点出 Lucy 的行动，又点出全文的中心。\n**④ 排除**：B 项 Giving and Taking（给予与索取）——Lucy 只给予、不索取，Taking 与原文不符；C 项 Mother and Daughter（母亲与女儿）——妈妈只在第 3 段出现一次，以偏概全；D 项 Blankets and Lives（毯子与生活）——只罗列了两个话题词，没有体现“善举”和“爱”这一中心。\n**结论**：“小行动，大爱心”最能概括全文。官方答案：A。",
+          "handout": {
+            "core": "标题题找文章的中心句：Even the smallest act of kindness can change lives.",
+            "trap": "C 项妈妈只出现一次，属于局部信息。",
+            "vocab": [
+              "act of kindness 善举",
+              "make a difference 产生影响",
+              "change lives 改变生活"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "B篇 人物故事 · Lucy 用毯子传递爱",
+        "corePoints": [
+          "故事线：现在（12 岁，为困境中的孩子缝毯子）→ 起因（四年前给朋友做生日礼物）→ 经过（妈妈网上发帖、满足 20 个孩子的需求、已做 800 多条）→ 细节（了解每个孩子、缝上手工心）→ 收获与感悟（朋友遍天下，小善举能改变生活）。",
+          "数字推算题：现在的年龄 − 几年前 = 当时的年龄（12 − 4 = 8）；选项中原文直接出现的数字（4、12、20）多是干扰项。",
+          "原因题抓表目的的结构：That's to let ... know ...（这是为了让……知道……）。",
+          "人物性格题要有事例支撑：帮助生病、伤心的孩子 + 满足所有人的需求 + 了解每个孩子 → kind and caring。",
+          "标题题抓中心句：Even the smallest act of kindness can change lives. → Small Action, Big Love。"
+        ],
+        "vocabulary": [
+          "sew 缝纫",
+          "blanket 毯子",
+          "deal with 处理；应对",
+          "challenge 挑战；难题",
+          "post 发布",
+          "suggestion 建议",
+          "meet one's needs 满足某人的需要",
+          "design 设计",
+          "according to 根据",
+          "hand-sewn 手工缝制的",
+          "keep in touch with 与……保持联系",
+          "make a difference 产生影响；有作用",
+          "act of kindness 善举"
+        ],
+        "tips": "细节题回原文找同义表达；推断题要说得出“原文依据 + 推理”；只出现一次的人物（如妈妈）通常不是标题的核心。"
+      }
+    },
+    {
+      "id": "sec-1-g2",
+      "title": "Ⅱ. 阅读理解 · C篇（风靡全球的“Becoming Chinese”潮流）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "passage": "In recent years, a special and warm new trend (趋势) named \"Becoming Chinese\" has taken social media by storm all over the world. It became really hot in 2026 and attracted millions of young people from different countries.\nThe whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger. In her video, she did not show any fancy or surprising performances. Instead, she simply shared some common Chinese daily habits in her life: drinking warm water all day long, wearing comfortable slippers (拖鞋) at home, and enjoying a bowl of hot congee (粥) for breakfast every morning. These small and ordinary living ways looked simple but full of warmth.\nSoon after the video came out, it <u>went viral</u> online in just a few days. Lots of foreign people online were deeply interested in these slow and healthy Chinese lifestyles. They began to follow the trend and tried these habits by themselves. Many of them posted their own short videos online, showing that they were drinking goji (枸杞) tea in the afternoon, practicing Baduanjin to relax their bodies, and washing feet in hot water before going to bed. After keeping doing these things for some time, most foreigners said they slept better, felt less stressed, and became much healthier than before.\nHowever, this popular trend does not mean foreign people want to change their own sense of belonging. They have no plan to give up their own traditions or home culture. In fact, it clearly shows that today's young people from all over the world truly admire the gentle, simple and healthy ancient wisdom behind Chinese daily culture. Slowly but surely, traditional Chinese daily culture is winning more and more hearts around the world and building a bridge of cultural communication between different countries.",
+      "translation": [
+        {
+          "para": 1,
+          "en": "In recent years, a special and warm new trend (趋势) named \"Becoming Chinese\" has taken social media by storm all over the world.",
+          "zh": "近年来，一股名为“Becoming Chinese（变成中国人）”的、特别而温暖的新潮流席卷了全球的社交媒体。",
+          "words": [
+            {
+              "w": "in recent years",
+              "pos": "phr.",
+              "zh": "近年来"
+            },
+            {
+              "w": "trend",
+              "pos": "n.",
+              "zh": "趋势；潮流"
+            },
+            {
+              "w": "social media",
+              "pos": "phr.",
+              "zh": "社交媒体"
+            },
+            {
+              "w": "take ... by storm",
+              "pos": "phr.",
+              "zh": "风靡；席卷"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It became really hot in 2026 and attracted millions of young people from different countries.",
+          "zh": "它在 2026 年变得非常火爆，吸引了来自不同国家的数百万年轻人。",
+          "words": [
+            {
+              "w": "hot",
+              "pos": "adj.",
+              "zh": "热门的；火爆的"
+            },
+            {
+              "w": "attract",
+              "pos": "v.",
+              "zh": "吸引"
+            },
+            {
+              "w": "millions of",
+              "pos": "phr.",
+              "zh": "数以百万计的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger.",
+          "zh": "这股潮流最初起源于一位美籍华人生活方式博主制作的一段 TikTok 短视频。",
+          "words": [
+            {
+              "w": "start with",
+              "pos": "phr.",
+              "zh": "以……开始"
+            },
+            {
+              "w": "create",
+              "pos": "v.",
+              "zh": "创作；制作"
+            },
+            {
+              "w": "Chinese-American",
+              "pos": "n.",
+              "zh": "美籍华人"
+            },
+            {
+              "w": "lifestyle",
+              "pos": "n.",
+              "zh": "生活方式"
+            },
+            {
+              "w": "blogger",
+              "pos": "n.",
+              "zh": "博主"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In her video, she did not show any fancy or surprising performances.",
+          "zh": "在视频中，她并没有展示任何花哨的或令人惊讶的表演。",
+          "words": [
+            {
+              "w": "fancy",
+              "pos": "adj.",
+              "zh": "花哨的；精致的"
+            },
+            {
+              "w": "surprising",
+              "pos": "adj.",
+              "zh": "令人惊讶的"
+            },
+            {
+              "w": "performance",
+              "pos": "n.",
+              "zh": "表演"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Instead, she simply shared some common Chinese daily habits in her life: drinking warm water all day long, wearing comfortable slippers (拖鞋) at home, and enjoying a bowl of hot congee (粥) for breakfast every morning.",
+          "zh": "相反，她只是分享了自己生活中一些常见的中国日常习惯：一整天都喝温水，在家穿舒适的拖鞋，每天早餐享用一碗热粥。",
+          "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反；反而"
+            },
+            {
+              "w": "simply",
+              "pos": "adv.",
+              "zh": "仅仅；只是"
+            },
+            {
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "日常的"
+            },
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯"
+            },
+            {
+              "w": "all day long",
+              "pos": "phr.",
+              "zh": "一整天"
+            },
+            {
+              "w": "comfortable",
+              "pos": "adj.",
+              "zh": "舒适的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "These small and ordinary living ways looked simple but full of warmth.",
+          "zh": "这些细小而平凡的生活方式看起来很简单，却充满了温暖。",
+          "words": [
+            {
+              "w": "ordinary",
+              "pos": "adj.",
+              "zh": "普通的；平凡的"
+            },
+            {
+              "w": "be full of",
+              "pos": "phr.",
+              "zh": "充满"
+            },
+            {
+              "w": "warmth",
+              "pos": "n.",
+              "zh": "温暖"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Soon after the video came out, it <u>went viral</u> online in just a few days.",
+          "zh": "视频发布后不久，短短几天之内它就在网上迅速走红了。",
+          "words": [
+            {
+              "w": "come out",
+              "pos": "phr.",
+              "zh": "发布；出现"
+            },
+            {
+              "w": "go viral",
+              "pos": "phr.",
+              "zh": "（在网上）迅速走红；疯传"
+            },
+            {
+              "w": "online",
+              "pos": "adv.",
+              "zh": "在网上"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Lots of foreign people online were deeply interested in these slow and healthy Chinese lifestyles.",
+          "zh": "许多外国网友对这些慢节奏、健康的中国生活方式产生了浓厚的兴趣。",
+          "words": [
+            {
+              "w": "foreign",
+              "pos": "adj.",
+              "zh": "外国的"
+            },
+            {
+              "w": "deeply",
+              "pos": "adv.",
+              "zh": "深深地"
+            },
+            {
+              "w": "be interested in",
+              "pos": "phr.",
+              "zh": "对……感兴趣"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They began to follow the trend and tried these habits by themselves.",
+          "zh": "他们开始追随这股潮流，亲自尝试这些习惯。",
+          "words": [
+            {
+              "w": "follow",
+              "pos": "v.",
+              "zh": "追随；跟随"
+            },
+            {
+              "w": "by oneself",
+              "pos": "phr.",
+              "zh": "亲自；独自"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Many of them posted their own short videos online, showing that they were drinking goji (枸杞) tea in the afternoon, practicing Baduanjin to relax their bodies, and washing feet in hot water before going to bed.",
+          "zh": "他们中的许多人在网上发布了自己的短视频，展示自己下午喝枸杞茶、练八段锦放松身体，以及睡前用热水泡脚。",
+          "words": [
+            {
+              "w": "post",
+              "pos": "v.",
+              "zh": "发布"
+            },
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After keeping doing these things for some time, most foreigners said they slept better, felt less stressed, and became much healthier than before.",
+          "zh": "坚持做这些事一段时间后，大多数外国人表示，他们睡得更好了，压力变小了，身体也比以前健康多了。",
+          "words": [
+            {
+              "w": "keep doing sth",
+              "pos": "phr.",
+              "zh": "坚持做某事"
+            },
+            {
+              "w": "foreigner",
+              "pos": "n.",
+              "zh": "外国人"
+            },
+            {
+              "w": "stressed",
+              "pos": "adj.",
+              "zh": "有压力的；紧张的"
+            },
+            {
+              "w": "healthy",
+              "pos": "adj.",
+              "zh": "健康的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "However, this popular trend does not mean foreign people want to change their own sense of belonging.",
+          "zh": "然而，这股流行的潮流并不意味着外国人想要改变自己的归属感。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
+            },
+            {
+              "w": "popular",
+              "pos": "adj.",
+              "zh": "流行的；受欢迎的"
+            },
+            {
+              "w": "mean",
+              "pos": "v.",
+              "zh": "意味着"
+            },
+            {
+              "w": "sense of belonging",
+              "pos": "phr.",
+              "zh": "归属感"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They have no plan to give up their own traditions or home culture.",
+          "zh": "他们并不打算放弃自己的传统或本国文化。",
+          "words": [
+            {
+              "w": "give up",
+              "pos": "phr.",
+              "zh": "放弃"
+            },
+            {
+              "w": "tradition",
+              "pos": "n.",
+              "zh": "传统"
+            },
+            {
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In fact, it clearly shows that today's young people from all over the world truly admire the gentle, simple and healthy ancient wisdom behind Chinese daily culture.",
+          "zh": "事实上，这清楚地表明，如今来自世界各地的年轻人真心欣赏中国日常文化背后那种温和、简单、健康的古老智慧。",
+          "words": [
+            {
+              "w": "in fact",
+              "pos": "phr.",
+              "zh": "事实上"
+            },
+            {
+              "w": "admire",
+              "pos": "v.",
+              "zh": "欣赏；钦佩"
+            },
+            {
+              "w": "gentle",
+              "pos": "adj.",
+              "zh": "温和的"
+            },
+            {
+              "w": "ancient",
+              "pos": "adj.",
+              "zh": "古老的；古代的"
+            },
+            {
+              "w": "wisdom",
+              "pos": "n.",
+              "zh": "智慧"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Slowly but surely, traditional Chinese daily culture is winning more and more hearts around the world and building a bridge of cultural communication between different countries.",
+          "zh": "中国传统日常文化正缓慢而稳步地赢得全世界越来越多人的喜爱，并在不同国家之间架起一座文化交流的桥梁。",
+          "words": [
+            {
+              "w": "slowly but surely",
+              "pos": "phr.",
+              "zh": "缓慢而稳步地"
+            },
+            {
+              "w": "win one's heart",
+              "pos": "phr.",
+              "zh": "赢得某人的喜爱"
+            },
+            {
+              "w": "bridge",
+              "pos": "n.",
+              "zh": "桥梁"
+            },
+            {
+              "w": "cultural",
+              "pos": "adj.",
+              "zh": "文化的"
+            },
+            {
+              "w": "communication",
+              "pos": "n.",
+              "zh": "交流"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "31",
+          "stem": "31. How did the trend \"Becoming Chinese\" begin?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Foreign travelers shared Chinese food online."
+            },
+            {
+              "key": "B",
+              "text": "Many foreign students learned Chinese traditions at school."
+            },
+            {
+              "key": "C",
+              "text": "Chinese people introduced their lifestyles to foreign friends."
+            },
+            {
+              "key": "D",
+              "text": "A Chinese-American blogger posted her daily life video on TikTok."
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 事件起因",
+          "analysis": "**① 读题**：细节理解题。问“Becoming Chinese”这股潮流是怎样开始的 → 找 started / began 等表示“起源”的词所在的句子。\n**② 定位**：第 2 段第 1 句：“The whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger.”（这股潮流最初起源于一位美籍华人生活方式博主制作的一段 TikTok 短视频。）第 3 句接着说她“simply shared some common Chinese daily habits in her life”（只是分享了自己生活中一些常见的中国日常习惯）。\n**③ 推理**：first started with = 题干 begin；a short TikTok video created by a Chinese-American lifestyle blogger + shared ... daily habits in her life = 选项 D A Chinese-American blogger posted her daily life video on TikTok（一位美籍华人博主在 TikTok 上发布了自己日常生活的视频）。\n**④ 排除**：A 项“外国游客在网上分享中国美食”——发视频的是美籍华人博主，不是外国游客，张冠李戴；B 项“许多外国学生在学校学习中国传统”——文中没有提到学校，无中生有；C 项“中国人向外国朋友介绍自己的生活方式”——原文的起点是一位博主在社交媒体上发视频，并不是中国人面对面向外国朋友介绍，与原文不符。\n**结论**：潮流始于一位美籍华人博主在 TikTok 上发布的日常生活视频。官方答案：D。",
+          "handout": {
+            "core": "first started with = began with，紧跟其后的就是起因。",
+            "trap": "A 项把“美籍华人博主”换成了“外国游客”，主体错了。",
+            "vocab": [
+              "trend n. 趋势；潮流",
+              "blogger n. 博主",
+              "Chinese-American n. 美籍华人"
+            ]
+          }
+        },
+        {
+          "id": "32",
+          "stem": "32. What result did foreign people online get after trying Chinese daily habits?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They slept a long time and felt more relaxed."
+            },
+            {
+              "key": "B",
+              "text": "They lived a healthier and less stressful life."
+            },
+            {
+              "key": "C",
+              "text": "They stopped their own traditional lifestyles."
+            },
+            {
+              "key": "D",
+              "text": "They gave up drinking coffee and started drinking goji tea."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 结果（同义转述）",
+          "analysis": "**① 读题**：细节理解（结果）题。问外国网友尝试中国日常习惯后得到了什么结果 → 找 After keeping doing these things 之后的内容。\n**② 定位**：第 3 段最后一句：“After keeping doing these things for some time, most foreigners said they slept better, felt less stressed, and became much healthier than before.”（坚持做这些事一段时间后，大多数外国人表示，他们睡得更好了，压力变小了，身体也比以前健康多了。）\n**③ 推理**：原文 felt less stressed（感到压力更小）= 选项 less stressful；became much healthier（变得健康多了）= healthier → 选项 B They lived a healthier and less stressful life（他们过上了更健康、压力更小的生活）。\n**④ 排除**：A 项 slept a long time（睡了很长时间）——原文是 slept better（睡得更好），说的是睡眠质量而不是时间长短，偷换概念；C 项“他们放弃了自己的传统生活方式”——第 4 段说“They have no plan to give up their own traditions or home culture.”，与原文相反；D 项“他们戒掉咖啡、开始喝枸杞茶”——文中只提到喝枸杞茶，没有提到咖啡，无中生有。\n**结论**：外国网友过上了更健康、压力更小的生活。官方答案：B。",
+          "handout": {
+            "core": "felt less stressed + became healthier = a healthier and less stressful life。",
+            "trap": "slept better（睡得更好）≠ slept a long time（睡得久）。",
+            "vocab": [
+              "stressed adj. 有压力的",
+              "stressful adj. 压力大的",
+              "healthy adj. 健康的"
+            ]
+          }
+        },
+        {
+          "id": "33",
+          "stem": "33. The underlined phrase \"went viral\" most probably means ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "disappeared quietly"
+            },
+            {
+              "key": "B",
+              "text": "caused big trouble"
+            },
+            {
+              "key": "C",
+              "text": "was copied by few people"
+            },
+            {
+              "key": "D",
+              "text": "became widely popular"
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "词义猜测 · 上下文推断（go viral）",
+          "analysis": "**① 读题**：词义猜测题。问划线短语 went viral 的意思 → 联系上下文推断。\n**② 定位**：第 3 段第 1–3 句：“Soon after the video came out, it went viral online in just a few days. Lots of foreign people online were deeply interested in these slow and healthy Chinese lifestyles. They began to follow the trend ...”（视频发布后不久，短短几天之内它就在网上 went viral。许多外国网友对这些慢节奏、健康的中国生活方式产生了浓厚兴趣，开始追随这股潮流……）\n**③ 推理**：上文线索：第 1 段说这股潮流“has taken social media by storm all over the world”（席卷了全球社交媒体），“attracted millions of young people”（吸引了数百万年轻人）；下文线索：Lots of foreign people ... were deeply interested（许多外国网友很感兴趣）+ began to follow the trend（开始跟风）。“几天之内”+“很多人感兴趣并跟着做”→ 视频迅速被大量传播 → went viral = became widely popular（迅速走红，广泛流行）。\n**④ 排除**：把其余选项代入原句：A 项 disappeared quietly（悄悄消失了）、C 项 was copied by few people（几乎没人模仿）都与下文“很多外国人跟着尝试”相反；B 项 caused big trouble（引起了大麻烦）——全文对这股潮流的评价都是积极的（warm、healthy），没有任何“麻烦”。\n**结论**：went viral 意为“迅速走红”。官方答案：D。",
+          "handout": {
+            "core": "go viral（在网上）迅速走红、疯传 = become widely popular。",
+            "trap": "viral 本义与“病毒”有关，但这里比喻像病毒一样迅速传播，是褒义。",
+            "vocab": [
+              "go viral 迅速走红",
+              "come out 发布；出现",
+              "follow the trend 追随潮流"
+            ]
+          }
+        },
+        {
+          "id": "34",
+          "stem": "34. Which is the correct order according to the passage?\n① The video became popular online.  ② Chinese culture wins global love.\n③ Foreigners tried Chinese healthy lifestyles.  ④ A Chinese-American blogger shared her daily habits.",
+          "options": [
+            {
+              "key": "A",
+              "text": "②①③④"
+            },
+            {
+              "key": "B",
+              "text": "④①③②"
+            },
+            {
+              "key": "C",
+              "text": "④③①②"
+            },
+            {
+              "key": "D",
+              "text": "③②①④"
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "篇章结构 · 事件排序",
+          "analysis": "**① 读题**：事件排序题。把四个事件逐一放回原文，确定它们在文中的先后顺序。\n**② 定位**：④ 博主分享日常习惯 → 第 2 段第 1 句“The whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger.”；① 视频走红 → 第 3 段第 1 句“Soon after the video came out, it went viral online”；③ 外国人尝试中国健康的生活方式 → 第 3 段“They began to follow the trend and tried these habits by themselves.”；② 中国文化赢得全球喜爱 → 第 4 段最后一句“traditional Chinese daily culture is winning more and more hearts around the world”。\n**③ 推理**：按时间信号词排列：first started（最先）→ Soon after the video came out（视频发布后不久）→ began to follow（随后开始跟着做）→ Slowly but surely ... is winning（逐渐赢得，最终结果）→ 顺序为 ④①③② = 选项 B。\n**④ 排除**：A 项把最终结果 ② 放在了最前面；C 项把 ③ 放在 ① 之前，但原文是视频先走红（went viral），外国网友才开始跟着尝试（began to follow the trend）；D 项以 ③ 开头，忽略了潮流的起点是博主的视频。\n**结论**：正确顺序是 ④①③②。官方答案：B。",
+          "handout": {
+            "core": "排序题抓时间信号词：first → soon after → began to → slowly but surely。",
+            "trap": "C 项颠倒了“视频走红”和“外国人跟着尝试”的先后。",
+            "vocab": [
+              "first adv. 首先；最初",
+              "soon after 不久之后",
+              "slowly but surely 缓慢而稳步地"
+            ]
+          }
+        },
+        {
+          "id": "35",
+          "stem": "35. Which of the following is NOT true?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Foreigners keep their own culture and traditions."
+            },
+            {
+              "key": "B",
+              "text": "Many foreigners love gentle and healthy Chinese wisdom."
+            },
+            {
+              "key": "C",
+              "text": "The trend helps cultural communication between countries."
+            },
+            {
+              "key": "D",
+              "text": "Young people online copied the blogger's video completely."
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "细节判断 · NOT 题逐项核对",
+          "analysis": "**① 读题**：判断正误题，要选 NOT true（与原文不符）的一项：把四个选项逐一回原文核对，相符的排除，不符的就是答案。\n**② 定位**：第 2 段：博主分享的是“drinking warm water all day long, wearing comfortable slippers at home, and enjoying a bowl of hot congee for breakfast”（整天喝温水、在家穿舒适的拖鞋、早餐喝一碗热粥）；第 3 段：“Many of them posted their own short videos online, showing that they were drinking goji tea in the afternoon, practicing Baduanjin to relax their bodies, and washing feet in hot water before going to bed.”（他们中的许多人在网上发布了自己的短视频，展示自己下午喝枸杞茶、练八段锦放松身体、睡前用热水泡脚。）\n**③ 推理**：外国网友发的是 their own short videos（他们自己的短视频），内容（枸杞茶、八段锦、泡脚）也和博主的视频（温水、拖鞋、热粥）不同，所以 D 项 Young people online copied the blogger's video completely（网上的年轻人完全照搬了博主的视频）与原文不符，就是答案。\n**④ 核对其余选项**：A 项“外国人保留着自己的文化和传统”↔ 第 4 段“They have no plan to give up their own traditions or home culture.”，相符；B 项“许多外国人喜爱温和、健康的中国智慧”↔“truly admire the gentle, simple and healthy ancient wisdom behind Chinese daily culture”，相符；C 项“这股潮流有助于国家间的文化交流”↔“building a bridge of cultural communication between different countries”，相符。三项都能在原文中找到依据，排除。\n**结论**：D 项与原文不符。官方答案：D。",
+          "handout": {
+            "core": "NOT 题：能在原文找到依据的选项逐一划掉。",
+            "trap": "completely（完全地）这类绝对化的词，常常是错误选项的标志。",
+            "vocab": [
+              "copy v. 模仿；复制",
+              "completely adv. 完全地",
+              "admire v. 欣赏；钦佩"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "C篇 社会热点 · “Becoming Chinese”潮流解题讲义",
+        "corePoints": [
+          "结构：现象（潮流风靡全球）→ 起源（美籍华人博主的 TikTok 视频）→ 发展（视频走红，外国网友跟着尝试，身体更健康）→ 评论（并不是要改变归属感，而是欣赏中国日常文化中的智慧，搭起文化交流的桥梁）。",
+          "词义猜测题联系上下文：in just a few days + Lots of foreign people ... were deeply interested + began to follow the trend → went viral = became widely popular。",
+          "排序题找时间信号词：first started → Soon after → began to → Slowly but surely。",
+          "NOT 题逐项核对：博主分享的是温水、拖鞋、热粥，外国网友展示的是枸杞茶、八段锦、泡脚，并非“完全照搬”。",
+          "However 之后是作者的观点：外国人没有放弃自己的文化，而是欣赏中国文化中温和、简单、健康的智慧。"
+        ],
+        "vocabulary": [
+          "trend 趋势；潮流",
+          "social media 社交媒体",
+          "attract 吸引",
+          "blogger 博主",
+          "daily habit 日常习惯",
+          "comfortable 舒适的",
+          "ordinary 普通的；平凡的",
+          "go viral 迅速走红",
+          "foreigner 外国人",
+          "stressed 有压力的",
+          "sense of belonging 归属感",
+          "give up 放弃",
+          "admire 欣赏；钦佩",
+          "wisdom 智慧",
+          "cultural communication 文化交流"
+        ],
+        "tips": "细节题警惕“偷换概念”：slept better（睡得更好）≠ slept a long time（睡得很久）；文中没有出现的内容（如 coffee）可以直接排除。"
+      }
+    },
+    {
+      "id": "sec-1-g3",
+      "title": "Ⅱ. 阅读理解 · D篇（Peter 的“声音风景”）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "visualId": "eng8b_jx_fin1_2026_soundscapes",
+      "passage": "As we often use eyes to touch nature, most of us \"lose\" the ability to listen to the world.\nPeter writes music. He likes sounds and uses natural sounds as part of his music. He often went out to the wild with his microphone and recorded interesting sounds to put in movies or to use in his own songs. Instead of trying to <u>capture</u> just the sound of one animal or bird, he recorded the sound of everything all together—the animals, the trees, the wind and the earth. He called these recordings \"soundscapes\"—the sound of a certain place. Every soundscape Peter recorded had a lot of information.\nBack in his workshop, Peter used a computer to make a picture of all the sounds going on in a place. Each animal, bird and insect had its own place on the picture—its own notes in the music. The busier the picture, the richer the life in that place. \"While a picture may be worth 1,000 words, a soundscape is worth 1,000 pictures,\" Peter said. \"Our ears tell us the sound of every leaf and animal and speak to the natural sources (来源) of our lives, which may hold the secrets of love for all things, especially our own humanity.\"\nBut not everything is satisfying. When Peter began recording over forty years ago, he could record for ten hours and get one hour of usable material good enough for a movie. Now, because of human activities, it can take up to 1,000 hours or more to get the same thing. Some of the places he has recorded over the years have slowly fallen silent. His sound pictures show that although nature might look the same to humans, it has lost part of its orchestra (管弦乐队).\nSo next time you are in the forests, try another way to look—shut your eyes, and listen.",
+      "translation": [
+        {
+          "para": 1,
+          "en": "As we often use eyes to touch nature, most of us \"lose\" the ability to listen to the world.",
+          "zh": "由于我们常常用眼睛去接触自然，我们中的大多数人都“失去”了聆听世界的能力。",
+          "words": [
+            {
+              "w": "nature",
+              "pos": "n.",
+              "zh": "自然；大自然"
+            },
+            {
+              "w": "ability",
+              "pos": "n.",
+              "zh": "能力"
+            },
+            {
+              "w": "listen to",
+              "pos": "phr.",
+              "zh": "听；聆听"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Peter writes music.",
+          "zh": "Peter 从事音乐创作。",
+          "words": [
+            {
+              "w": "music",
+              "pos": "n.",
+              "zh": "音乐"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He likes sounds and uses natural sounds as part of his music.",
+          "zh": "他喜欢声音，并把自然界的声音用作自己音乐的一部分。",
+          "words": [
+            {
+              "w": "natural",
+              "pos": "adj.",
+              "zh": "自然的"
+            },
+            {
+              "w": "as",
+              "pos": "prep.",
+              "zh": "作为"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He often went out to the wild with his microphone and recorded interesting sounds to put in movies or to use in his own songs.",
+          "zh": "他常常带着麦克风到野外去，录下有趣的声音，用在电影里或者用在自己的歌曲中。",
+          "words": [
+            {
+              "w": "the wild",
+              "pos": "phr.",
+              "zh": "野外"
+            },
+            {
+              "w": "microphone",
+              "pos": "n.",
+              "zh": "麦克风"
+            },
+            {
+              "w": "record",
+              "pos": "v.",
+              "zh": "录制"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Instead of trying to <u>capture</u> just the sound of one animal or bird, he recorded the sound of everything all together—the animals, the trees, the wind and the earth.",
+          "zh": "他没有只去捕捉某一种动物或鸟的声音，而是把所有的声音一起录了下来——动物、树木、风和大地的声音。",
+          "words": [
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "代替；而不是"
+            },
+            {
+              "w": "capture",
+              "pos": "v.",
+              "zh": "捕捉；捕获"
+            },
+            {
+              "w": "all together",
+              "pos": "phr.",
+              "zh": "全部一起"
+            },
+            {
+              "w": "earth",
+              "pos": "n.",
+              "zh": "大地；地球"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He called these recordings \"soundscapes\"—the sound of a certain place.",
+          "zh": "他把这些录音称为“声景”——也就是某个特定地方的声音。",
+          "words": [
+            {
+              "w": "call",
+              "pos": "v.",
+              "zh": "把……称为"
+            },
+            {
+              "w": "recording",
+              "pos": "n.",
+              "zh": "录音"
+            },
+            {
+              "w": "certain",
+              "pos": "adj.",
+              "zh": "某个；特定的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Every soundscape Peter recorded had a lot of information.",
+          "zh": "Peter 录下的每一段声景都包含着大量信息。",
+          "words": [
+            {
+              "w": "information",
+              "pos": "n.",
+              "zh": "信息"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Back in his workshop, Peter used a computer to make a picture of all the sounds going on in a place.",
+          "zh": "回到工作室后，Peter 用电脑把一个地方正在发生的所有声音做成一幅图。",
+          "words": [
+            {
+              "w": "workshop",
+              "pos": "n.",
+              "zh": "工作室；车间"
+            },
+            {
+              "w": "go on",
+              "pos": "phr.",
+              "zh": "发生；进行"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Each animal, bird and insect had its own place on the picture—its own notes in the music.",
+          "zh": "每一种动物、鸟和昆虫在图上都有自己的位置——也就是在这段音乐中有自己的音符。",
+          "words": [
+            {
+              "w": "insect",
+              "pos": "n.",
+              "zh": "昆虫"
+            },
+            {
+              "w": "note",
+              "pos": "n.",
+              "zh": "音符"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The busier the picture, the richer the life in that place.",
+          "zh": "图上越热闹，那个地方的生命就越丰富。",
+          "words": [
+            {
+              "w": "the busier ..., the richer ...",
+              "pos": "phr.",
+              "zh": "越……，就越……"
+            },
+            {
+              "w": "rich",
+              "pos": "adj.",
+              "zh": "丰富的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"While a picture may be worth 1,000 words, a soundscape is worth 1,000 pictures,\" Peter said.",
+          "zh": "“一幅图也许抵得上千言万语，而一段声景却抵得上一千幅图，”Peter 说。",
+          "words": [
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "然而；虽然（表对比）"
+            },
+            {
+              "w": "be worth",
+              "pos": "phr.",
+              "zh": "值……；抵得上"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"Our ears tell us the sound of every leaf and animal and speak to the natural sources (来源) of our lives, which may hold the secrets of love for all things, especially our own humanity.\"",
+          "zh": "“我们的耳朵让我们听到每一片树叶、每一种动物的声音，也让我们触及生命的自然本源；而这些本源中，或许藏着热爱万物——尤其是热爱我们自身人性——的秘密。”",
+          "words": [
+            {
+              "w": "leaf",
+              "pos": "n.",
+              "zh": "树叶"
+            },
+            {
+              "w": "source",
+              "pos": "n.",
+              "zh": "来源；本源"
+            },
+            {
+              "w": "hold",
+              "pos": "v.",
+              "zh": "包含；容纳"
+            },
+            {
+              "w": "secret",
+              "pos": "n.",
+              "zh": "秘密"
+            },
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "尤其；特别"
+            },
+            {
+              "w": "humanity",
+              "pos": "n.",
+              "zh": "人性；人类"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But not everything is satisfying.",
+          "zh": "但并不是一切都令人满意。",
+          "words": [
+            {
+              "w": "satisfying",
+              "pos": "adj.",
+              "zh": "令人满意的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When Peter began recording over forty years ago, he could record for ten hours and get one hour of usable material good enough for a movie.",
+          "zh": "四十多年前 Peter 刚开始录音时，录十个小时就能得到一小时足以用在电影里的可用素材。",
+          "words": [
+            {
+              "w": "over",
+              "pos": "prep.",
+              "zh": "超过；多于"
+            },
+            {
+              "w": "usable",
+              "pos": "adj.",
+              "zh": "可用的"
+            },
+            {
+              "w": "material",
+              "pos": "n.",
+              "zh": "材料；素材"
+            },
+            {
+              "w": "enough",
+              "pos": "adv.",
+              "zh": "足够地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now, because of human activities, it can take up to 1,000 hours or more to get the same thing.",
+          "zh": "如今，由于人类活动的影响，要得到同样的素材可能需要多达 1,000 小时甚至更久。",
+          "words": [
+            {
+              "w": "because of",
+              "pos": "phr.",
+              "zh": "由于；因为"
+            },
+            {
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
+            },
+            {
+              "w": "take",
+              "pos": "v.",
+              "zh": "花费（时间）"
+            },
+            {
+              "w": "up to",
+              "pos": "phr.",
+              "zh": "多达"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Some of the places he has recorded over the years have slowly fallen silent.",
+          "zh": "这些年来他录过音的一些地方，已经慢慢变得寂静无声。",
+          "words": [
+            {
+              "w": "over the years",
+              "pos": "phr.",
+              "zh": "这些年来"
+            },
+            {
+              "w": "fall silent",
+              "pos": "phr.",
+              "zh": "变得寂静；安静下来"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "His sound pictures show that although nature might look the same to humans, it has lost part of its orchestra (管弦乐队).",
+          "zh": "他的声音图片表明，虽然在人类看来自然可能没有什么变化，但它已经失去了它“管弦乐队”中的一部分。",
+          "words": [
+            {
+              "w": "although",
+              "pos": "conj.",
+              "zh": "虽然；尽管"
+            },
+            {
+              "w": "the same",
+              "pos": "phr.",
+              "zh": "相同的"
+            },
+            {
+              "w": "lose",
+              "pos": "v.",
+              "zh": "失去"
+            },
+            {
+              "w": "orchestra",
+              "pos": "n.",
+              "zh": "管弦乐队"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "So next time you are in the forests, try another way to look—shut your eyes, and listen.",
+          "zh": "所以，下次你在森林里时，试试另一种“看”的方式——闭上眼睛，去聆听。",
+          "words": [
+            {
+              "w": "next time",
+              "pos": "phr.",
+              "zh": "下次"
+            },
+            {
+              "w": "forest",
+              "pos": "n.",
+              "zh": "森林"
+            },
+            {
+              "w": "shut",
+              "pos": "v.",
+              "zh": "关上；合上"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "36",
+          "stem": "36. Why did Peter record natural sounds?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To write songs for a music group."
+            },
+            {
+              "key": "B",
+              "text": "To discover rich lives in the forest."
+            },
+            {
+              "key": "C",
+              "text": "To use some of them in his music."
+            },
+            {
+              "key": "D",
+              "text": "To make music about birds singing."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 目的（不定式作目的状语）",
+          "analysis": "**① 读题**：细节理解（目的）题。问 Peter 为什么录制自然的声音 → 找 recorded 所在的句子，看表示目的的 to do。\n**② 定位**：第 2 段第 2–3 句：“He likes sounds and uses natural sounds as part of his music. He often went out to the wild with his microphone and recorded interesting sounds to put in movies or to use in his own songs.”（他喜欢声音，并把自然的声音用作自己音乐的一部分。他常带着麦克风到野外去，录下有趣的声音，用在电影里或者用在自己的歌曲中。）\n**③ 推理**：to put in movies or to use in his own songs 是不定式作目的状语；uses natural sounds as part of his music（把自然的声音用作他音乐的一部分）= 选项 C To use some of them in his music（把其中一些用在他的音乐里）。\n**④ 排除**：A 项“为一个乐队写歌”——文中没有提到乐队（music group），无中生有；B 项“发现森林中丰富的生命”——第 3 段说图上越热闹，那里的生命越丰富，这是录音之后得到的发现，不是他录音的目的；D 项“创作关于鸟鸣的音乐”——原文说“Instead of trying to capture just the sound of one animal or bird, he recorded the sound of everything all together”，他录的是所有的声音，不只是鸟叫，与原文相反。\n**结论**：Peter 录制自然的声音，是为了把它们用在自己的音乐里。官方答案：C。",
+          "handout": {
+            "core": "目的题找不定式 to do：to put in movies or to use in his own songs。",
+            "trap": "B 项是录音带来的结果，不是录音的目的。",
+            "vocab": [
+              "record v. 录制",
+              "microphone n. 麦克风",
+              "the wild 野外"
+            ]
+          }
+        },
+        {
+          "id": "37",
+          "stem": "37. What does the underlined word \"capture\" in paragraph 2 mean?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Shut."
+            },
+            {
+              "key": "B",
+              "text": "Catch."
+            },
+            {
+              "key": "C",
+              "text": "Touch."
+            },
+            {
+              "key": "D",
+              "text": "Check."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "词义猜测 · Instead of 对比结构",
+          "analysis": "**① 读题**：词义猜测题。问第 2 段划线词 capture 的意思 → 在本句中找对比结构和同义词。\n**② 定位**：第 2 段：“Instead of trying to capture just the sound of one animal or bird, he recorded the sound of everything all together—the animals, the trees, the wind and the earth.”（他没有只想去 capture 某一种动物或鸟的声音，而是把所有的声音一起录了下来——动物、树木、风和大地的声音。）\n**③ 推理**：Instead of A, B（不是 A，而是 B）中，A 和 B 是同一类动作的对比：capture just the sound of one animal（只 capture 一种动物的声音）↔ recorded the sound of everything（录下所有的声音）。对比的是“一种”和“全部”，动作本身相同 → capture 与 recorded 意思相近，指“捕捉、获取（声音）”→ 选项 B Catch（抓住；捕捉）。\n**④ 排除**：把其余选项代入句子：A 项 Shut（关闭）、C 项 Touch（触摸）、D 项 Check（检查）——声音不能被“关上”或“触摸”，“检查一种动物的声音”也与后半句的 recorded 不对应。\n**结论**：capture 意为“捕捉；捕获”。官方答案：B。",
+          "handout": {
+            "core": "Instead of A, B：A、B 是同类动作 → capture ≈ record ≈ catch。",
+            "trap": "C 项 Touch 出现在首段“use eyes to touch nature”中，是原文词干扰。",
+            "vocab": [
+              "capture v. 捕捉；捕获",
+              "instead of 代替；而不是",
+              "catch v. 抓住"
+            ]
+          }
+        },
+        {
+          "id": "38",
+          "stem": "38. What is a sound picture in the text?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The sound of every leaf and animal in nature."
+            },
+            {
+              "key": "B",
+              "text": "The sound recorded in the natural environment."
+            },
+            {
+              "key": "C",
+              "text": "A picture of music with sounds of 1,000 animals."
+            },
+            {
+              "key": "D",
+              "text": "A picture of music with natural sounds in a place."
+            }
+          ],
+          "answer": "D",
+          "score": 2,
+          "knowledgePoint": "细节理解 · 概念辨析（sound picture）",
+          "analysis": "**① 读题**：概念理解题。问文中的 sound picture（声音图片）是什么 → 找 Peter 用电脑把声音“画”成图的第 3 段。\n**② 定位**：第 3 段第 1–2 句：“Back in his workshop, Peter used a computer to make a picture of all the sounds going on in a place. Each animal, bird and insect had its own place on the picture—its own notes in the music.”（回到工作室后，Peter 用电脑把一个地方正在发生的所有声音做成一幅图。每一种动物、鸟和昆虫在图上都有自己的位置——也就是在这段音乐中有自己的音符。）\n**③ 推理**：a picture of all the sounds going on in a place（一个地方所有声音的图）+ its own notes in the music（音乐中各自的音符）→ 声音图片就是一幅用音乐（音符）表现某个地方自然声音的图 = 选项 D A picture of music with natural sounds in a place。\n**④ 排除**：A 项“自然界中每一片树叶、每一种动物的声音”——出自 Peter 的话“Our ears tell us the sound of every leaf and animal”，说的是耳朵能听到什么，不是声音图片的定义；B 项“在自然环境中录下的声音”——这是 soundscape（声景录音）本身，还没有被做成图，混淆了两个概念；C 项“包含 1,000 种动物声音的音乐图”——1,000 出自比喻句“a soundscape is worth 1,000 pictures”，偷换了数字的含义。\n**结论**：声音图片是一幅表现某地自然声音的“音乐图”。官方答案：D。",
+          "handout": {
+            "core": "soundscape = 录下的某地声音；sound picture = 用电脑把这些声音做成的图。",
+            "trap": "B 项描述的是录音本身（soundscape），不是图。",
+            "vocab": [
+              "workshop n. 工作室",
+              "insect n. 昆虫",
+              "note n. 音符"
+            ]
+          }
+        },
+        {
+          "id": "39",
+          "stem": "39. What can we learn from paragraph 4?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Recording sounds needs less material."
+            },
+            {
+              "key": "B",
+              "text": "Sound pictures are the same as before."
+            },
+            {
+              "key": "C",
+              "text": "Some beautiful sounds in nature are lost."
+            },
+            {
+              "key": "D",
+              "text": "Human activities improve recording results."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "段落理解 · 第 4 段细节归纳",
+          "analysis": "**① 读题**：段落细节题。问从第 4 段可以知道什么 → 逐句理解第 4 段，再与选项比对。\n**② 定位**：第 4 段：“When Peter began recording over forty years ago, he could record for ten hours and get one hour of usable material ... Now, because of human activities, it can take up to 1,000 hours or more to get the same thing. Some of the places he has recorded over the years have slowly fallen silent. His sound pictures show that although nature might look the same to humans, it has lost part of its orchestra.”（四十多年前……录十个小时就能得到一小时可用的素材……如今由于人类活动，要得到同样的素材可能需要多达 1,000 小时甚至更久。这些年来他录过音的一些地方已经慢慢变得寂静无声。他的声音图片表明，虽然在人类看来自然可能没有变化，但它已经失去了它“管弦乐队”中的一部分。）\n**③ 推理**：fallen silent（变得寂静）+ lost part of its orchestra（失去了一部分“乐队”，即一部分自然的声音）→ 选项 C Some beautiful sounds in nature are lost（自然界中一些美妙的声音消失了）。\n**④ 排除**：A 项“录音需要的素材更少”——现在要录 1,000 小时才能得到过去 10 小时就能得到的素材，录音变难了，与原文相反；B 项“声音图片和以前一样”——原文说的是 nature might look the same（自然看起来一样），而声音图片恰恰显示自然少了一部分声音，偷换了主语；D 项“人类活动改善了录音效果”——because of human activities 导致录音更难，与原文相反。\n**结论**：第 4 段说明自然界中一些美妙的声音正在消失。官方答案：C。",
+          "handout": {
+            "core": "fallen silent + lost part of its orchestra = 一些声音消失了。",
+            "trap": "B 项把“自然看起来一样”偷换成“声音图片一样”。",
+            "vocab": [
+              "usable adj. 可用的",
+              "fall silent 变得寂静",
+              "orchestra n. 管弦乐队"
+            ]
+          }
+        },
+        {
+          "id": "40",
+          "stem": "40. What does the writer mainly want to tell us?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nature is the source of our future."
+            },
+            {
+              "key": "B",
+              "text": "Nature has wonders to be heard."
+            },
+            {
+              "key": "C",
+              "text": "Making music enriches our lives."
+            },
+            {
+              "key": "D",
+              "text": "Making music needs information."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "主旨大意 · 作者意图（首尾呼应）",
+          "analysis": "**① 读题**：主旨（写作意图）题。问作者主要想告诉我们什么 → 重点看首段和尾段，再用中间的例子印证。\n**② 定位**：首段：“As we often use eyes to touch nature, most of us \"lose\" the ability to listen to the world.”（由于我们常常用眼睛去接触自然，我们中的大多数人都“失去”了聆听世界的能力。）尾段：“So next time you are in the forests, try another way to look—shut your eyes, and listen.”（所以，下次你在森林里时，试试另一种“看”的方式——闭上眼睛，去聆听。）\n**③ 推理**：首尾呼应：只用眼睛看 → 失去了聆听的能力 → 呼吁闭上眼睛去听；中间用 Peter 的声景说明自然的声音丰富而珍贵（a soundscape is worth 1,000 pictures），而且正在减少 → 作者想告诉我们：自然中有许多值得去聆听的奇妙之处 = 选项 B Nature has wonders to be heard。\n**④ 排除**：A 项“自然是我们未来的源泉”——原文说的是 the natural sources of our lives（我们生命的自然本源），没有提到“未来”，偷换概念；C 项“创作音乐丰富我们的生活”和 D 项“创作音乐需要信息”——Peter 做音乐只是全文的例子，作者的落脚点是“聆听自然”，以偏概全。\n**结论**：作者想告诉我们：自然中有值得聆听的奇妙之处。官方答案：B。",
+          "handout": {
+            "core": "主旨题看首尾：lose the ability to listen ↔ shut your eyes, and listen。",
+            "trap": "C、D 只抓住了例子（Peter 做音乐），没有抓住作者的观点。",
+            "vocab": [
+              "wonder n. 奇迹；奇妙之处",
+              "source n. 来源",
+              "shut v. 关闭；合上"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "D篇 科普说明文 · Peter 的“声音风景”",
+        "corePoints": [
+          "结构：引子（我们习惯用眼睛接触自然，失去了聆听的能力）→ Peter 录制 soundscapes → 把声音做成“声音图片”→ 问题（人类活动让自然的声音减少）→ 呼吁（闭上眼睛去聆听）。",
+          "目的题找不定式：recorded interesting sounds to put in movies or to use in his own songs。",
+          "词义题利用 Instead of A, B 的对比：capture just the sound of one animal ↔ recorded the sound of everything → capture = catch。",
+          "区分两个概念：soundscape 是录下的“某地的声音”；sound picture 是用电脑把这些声音做成的“图”，每种生物都有自己的音符。",
+          "主旨题看首尾呼应：lose the ability to listen ↔ shut your eyes, and listen → Nature has wonders to be heard。"
+        ],
+        "vocabulary": [
+          "ability 能力",
+          "natural 自然的",
+          "the wild 野外",
+          "microphone 麦克风",
+          "record 录制",
+          "capture 捕捉",
+          "soundscape 声景",
+          "workshop 工作室",
+          "insect 昆虫",
+          "note 音符",
+          "be worth 值得；抵得上",
+          "source 来源",
+          "usable 可用的",
+          "material 素材",
+          "fall silent 变得寂静"
+        ],
+        "tips": "本篇的数字干扰多（1,000 words / 1,000 pictures / 1,000 hours）：先弄清每个数字在原文中说的是什么，再看选项有没有偷换。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "Ⅲ. 阅读七选五（学会分享）",
+      "type": "gap75",
+      "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
+      "passage": "Do you like letting others borrow your things? Sharing games, food and your time can make you feel closer and more connected. But what does sharing really mean?\nSharing means offering part of what you have to someone else. This could be something you own or things you can't see such as your thoughts and feelings. But sharing isn't always easy for everyone. Maybe you don't like handing over a favorite book or letting others know how you feel. Or perhaps you find it hard to say \"no\" when friends ask to borrow your things. ____41____\nSharing also brings health benefits. Sharing good news with someone makes you feel happier. This is because your brain gives off a feel-good chemical called oxytocin (催产素)—which also happens when we share a hug. ____42____ When you share your feelings, you build up trust. This gives you a \"sense of belonging\" and helps you know you're not alone.\nSo how can you practice sharing in daily life? Try taking something to school or a club to share at break time, like a snack or a new game. Talk about a film, a book or music you like and see where the conversation goes. ____43____ You can do so by sharing small feelings first, and try to match what others tell you. For example, if someone tells you about their interests or hobbies, share yours too.\n____44____ Listening carefully when others speak will make it easier for people to share with you. You can nod or give short responses like \"I see\" to show you're focused. Sometimes they just need someone to listen, so you don't need to give advice right away. They will be thankful if you just allow them to \"talk it out\".\n____45____ Start today, and you'll soon find that every bit you give away, you get back in warmth and connection.",
+      "sharedOptions": [
+        {
+          "key": "A",
+          "text": "However, sharing isn't just about talking."
+        },
+        {
+          "key": "B",
+          "text": "Some people are better at sharing than others."
+        },
+        {
+          "key": "C",
+          "text": "Studies show sharing helps you feel less stressed."
+        },
+        {
+          "key": "D",
+          "text": "Perhaps it's hard to just listen when you can't help."
+        },
+        {
+          "key": "E",
+          "text": "Sharing is a skill you build, not a gift you're born with."
+        },
+        {
+          "key": "F",
+          "text": "The good news is, this is a skill that you can learn gradually."
+        },
+        {
+          "key": "G",
+          "text": "If you want to get better at sharing your feelings, start slowly."
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Do you like letting others borrow your things?",
+          "zh": "你喜欢让别人借用你的东西吗？",
+          "words": [
+            {
+              "w": "let sb. do sth",
+              "pos": "phr.",
+              "zh": "让某人做某事"
+            },
+            {
+              "w": "borrow",
+              "pos": "v.",
+              "zh": "借（入）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Sharing games, food and your time can make you feel closer and more connected.",
+          "zh": "分享游戏、食物和你的时间，能让你（和别人）感觉更亲近、联系更紧密。",
+          "words": [
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            },
+            {
+              "w": "close",
+              "pos": "adj.",
+              "zh": "亲近的；亲密的"
+            },
+            {
+              "w": "connected",
+              "pos": "adj.",
+              "zh": "有联系的；关系紧密的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But what does sharing really mean?",
+          "zh": "但是，分享到底意味着什么呢？",
+          "words": [
+            {
+              "w": "mean",
+              "pos": "v.",
+              "zh": "意味着"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Sharing means offering part of what you have to someone else.",
+          "zh": "分享，就是把你所拥有的一部分给予别人。",
+          "words": [
+            {
+              "w": "offer",
+              "pos": "v.",
+              "zh": "提供；给予"
+            },
+            {
+              "w": "someone else",
+              "pos": "phr.",
+              "zh": "别人"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This could be something you own or things you can't see such as your thoughts and feelings.",
+          "zh": "这可以是你拥有的某样东西，也可以是看不见的东西，比如你的想法和感受。",
+          "words": [
+            {
+              "w": "own",
+              "pos": "v.",
+              "zh": "拥有"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "thought",
+              "pos": "n.",
+              "zh": "想法"
+            },
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感受；感情"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But sharing isn't always easy for everyone.",
+          "zh": "但分享并不是对每个人来说都很容易。",
+          "words": [
+            {
+              "w": "always",
+              "pos": "adv.",
+              "zh": "总是（not always 并不总是）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Maybe you don't like handing over a favorite book or letting others know how you feel.",
+          "zh": "也许你不喜欢把心爱的书交给别人，或者不喜欢让别人知道你的感受。",
+          "words": [
+            {
+              "w": "hand over",
+              "pos": "phr.",
+              "zh": "交出；移交"
+            },
+            {
+              "w": "favorite",
+              "pos": "adj.",
+              "zh": "最喜爱的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Or perhaps you find it hard to say \"no\" when friends ask to borrow your things.",
+          "zh": "又或许，当朋友要借你的东西时，你觉得很难说“不”。",
+          "words": [
+            {
+              "w": "perhaps",
+              "pos": "adv.",
+              "zh": "也许"
+            },
+            {
+              "w": "find it hard to do sth",
+              "pos": "phr.",
+              "zh": "发现做某事很难"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[41|The good news is, this is a skill that you can learn gradually.]]",
+          "zh": "好消息是，这是一项你可以逐渐学会的技能。",
+          "words": [
+            {
+              "w": "skill",
+              "pos": "n.",
+              "zh": "技能"
+            },
+            {
+              "w": "gradually",
+              "pos": "adv.",
+              "zh": "逐渐地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Sharing also brings health benefits.",
+          "zh": "分享还会带来健康方面的好处。",
+          "words": [
+            {
+              "w": "health",
+              "pos": "n.",
+              "zh": "健康"
+            },
+            {
+              "w": "benefit",
+              "pos": "n.",
+              "zh": "好处；益处"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Sharing good news with someone makes you feel happier.",
+          "zh": "和别人分享好消息，会让你感觉更快乐。",
+          "words": [
+            {
+              "w": "share sth with sb",
+              "pos": "phr.",
+              "zh": "和某人分享某物"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This is because your brain gives off a feel-good chemical called oxytocin (催产素)—which also happens when we share a hug.",
+          "zh": "这是因为你的大脑会释放出一种让人感觉良好的化学物质，叫作催产素——我们互相拥抱时，也会发生这种情况。",
+          "words": [
+            {
+              "w": "brain",
+              "pos": "n.",
+              "zh": "大脑"
+            },
+            {
+              "w": "give off",
+              "pos": "phr.",
+              "zh": "释放；发出"
+            },
+            {
+              "w": "chemical",
+              "pos": "n.",
+              "zh": "化学物质"
+            },
+            {
+              "w": "hug",
+              "pos": "n.",
+              "zh": "拥抱"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[42|Studies show sharing helps you feel less stressed.]]",
+          "zh": "研究表明，分享能帮你减轻压力。",
+          "words": [
+            {
+              "w": "study",
+              "pos": "n.",
+              "zh": "研究"
+            },
+            {
+              "w": "stressed",
+              "pos": "adj.",
+              "zh": "有压力的；紧张的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When you share your feelings, you build up trust.",
+          "zh": "当你分享自己的感受时，你就在建立信任。",
+          "words": [
+            {
+              "w": "build up",
+              "pos": "phr.",
+              "zh": "建立；增强"
+            },
+            {
+              "w": "trust",
+              "pos": "n.",
+              "zh": "信任"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This gives you a \"sense of belonging\" and helps you know you're not alone.",
+          "zh": "这会给你一种“归属感”，让你知道自己并不孤单。",
+          "words": [
+            {
+              "w": "sense of belonging",
+              "pos": "phr.",
+              "zh": "归属感"
+            },
+            {
+              "w": "alone",
+              "pos": "adj.",
+              "zh": "孤单的；独自的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "So how can you practice sharing in daily life?",
+          "zh": "那么，你在日常生活中该怎样练习分享呢？",
+          "words": [
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
+            },
+            {
+              "w": "daily life",
+              "pos": "phr.",
+              "zh": "日常生活"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Try taking something to school or a club to share at break time, like a snack or a new game.",
+          "zh": "试着带点东西去学校或俱乐部，在休息时间和大家分享，比如一份零食或一个新游戏。",
+          "words": [
+            {
+              "w": "try doing sth",
+              "pos": "phr.",
+              "zh": "尝试做某事"
+            },
+            {
+              "w": "club",
+              "pos": "n.",
+              "zh": "俱乐部；社团"
+            },
+            {
+              "w": "break time",
+              "pos": "phr.",
+              "zh": "休息时间；课间"
+            },
+            {
+              "w": "snack",
+              "pos": "n.",
+              "zh": "零食"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Talk about a film, a book or music you like and see where the conversation goes.",
+          "zh": "聊聊你喜欢的电影、书或音乐，看看话题会聊到哪里。",
+          "words": [
+            {
+              "w": "talk about",
+              "pos": "phr.",
+              "zh": "谈论"
+            },
+            {
+              "w": "conversation",
+              "pos": "n.",
+              "zh": "谈话；交谈"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[43|If you want to get better at sharing your feelings, start slowly.]]",
+          "zh": "如果你想更善于分享自己的感受，那就慢慢开始。",
+          "words": [
+            {
+              "w": "get better at",
+              "pos": "phr.",
+              "zh": "在……方面变得更好"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You can do so by sharing small feelings first, and try to match what others tell you.",
+          "zh": "你可以先从分享一些小的感受做起，并试着与别人向你倾诉的内容相呼应。",
+          "words": [
+            {
+              "w": "do so",
+              "pos": "phr.",
+              "zh": "这样做"
+            },
+            {
+              "w": "match",
+              "pos": "v.",
+              "zh": "与……相配；呼应"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "For example, if someone tells you about their interests or hobbies, share yours too.",
+          "zh": "例如，如果有人跟你讲他们的兴趣爱好，你也分享一下你自己的。",
+          "words": [
+            {
+              "w": "for example",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "interest",
+              "pos": "n.",
+              "zh": "兴趣"
+            },
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[44|However, sharing isn't just about talking.]]",
+          "zh": "然而，分享并不只是说话。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Listening carefully when others speak will make it easier for people to share with you.",
+          "zh": "别人说话时认真倾听，会让别人更容易和你分享。",
+          "words": [
+            {
+              "w": "make it easier for sb. to do sth",
+              "pos": "phr.",
+              "zh": "使某人更容易做某事"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You can nod or give short responses like \"I see\" to show you're focused.",
+          "zh": "你可以点点头，或者说一句“我明白”之类的简短回应，表明你在专心听。",
+          "words": [
+            {
+              "w": "nod",
+              "pos": "v.",
+              "zh": "点头"
+            },
+            {
+              "w": "response",
+              "pos": "n.",
+              "zh": "回应"
+            },
+            {
+              "w": "focused",
+              "pos": "adj.",
+              "zh": "专注的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Sometimes they just need someone to listen, so you don't need to give advice right away.",
+          "zh": "有时候他们只是需要有人倾听，所以你不必马上给出建议。",
+          "words": [
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议"
+            },
+            {
+              "w": "right away",
+              "pos": "phr.",
+              "zh": "立刻；马上"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They will be thankful if you just allow them to \"talk it out\".",
+          "zh": "如果你只是让他们把心里话“说出来”，他们就会很感激。",
+          "words": [
+            {
+              "w": "thankful",
+              "pos": "adj.",
+              "zh": "感激的"
+            },
+            {
+              "w": "allow sb. to do sth",
+              "pos": "phr.",
+              "zh": "允许某人做某事"
+            },
+            {
+              "w": "talk it out",
+              "pos": "phr.",
+              "zh": "把话说出来；倾诉"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "[[45|Sharing is a skill you build, not a gift you're born with.]]",
+          "zh": "分享是一项后天培养的技能，而不是与生俱来的天赋。",
+          "words": [
+            {
+              "w": "gift",
+              "pos": "n.",
+              "zh": "天赋；礼物"
+            },
+            {
+              "w": "be born with",
+              "pos": "phr.",
+              "zh": "生来就有"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Start today, and you'll soon find that every bit you give away, you get back in warmth and connection.",
+          "zh": "从今天开始吧，你很快就会发现：你付出的每一点，都会以温暖和情感联结的方式回到你身边。",
+          "words": [
+            {
+              "w": "give away",
+              "pos": "phr.",
+              "zh": "赠送；给出"
+            },
+            {
+              "w": "get back",
+              "pos": "phr.",
+              "zh": "取回；得到回报"
+            },
+            {
+              "w": "warmth",
+              "pos": "n.",
+              "zh": "温暖"
+            },
+            {
+              "w": "connection",
+              "pos": "n.",
+              "zh": "联系；联结"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "41",
+          "stem": "请选择填入第 41 空的最佳句子：",
+          "answer": "F",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段尾总结句（The good news is 转折）",
+          "analysis": "**① 空格位置**：第 2 段段尾。本段先给“分享”下定义，接着列举分享的种种难处；空格是本段的收尾句，要回应这些难处，并为下文“怎样练习分享”作铺垫。\n**② 线索**：空前：“But sharing isn't always easy for everyone. Maybe you don't like handing over a favorite book or letting others know how you feel. Or perhaps you find it hard to say \"no\" when friends ask to borrow your things.”（但分享并不是对每个人来说都很容易。也许你不喜欢把心爱的书交给别人……又或许，朋友要借你的东西时，你觉得很难说“不”。）——前面全是“难处”（相当于坏消息）。后文第 4 段问“So how can you practice sharing in daily life?”（那么在日常生活中该怎样练习分享呢？），说明分享是可以练习的。\n**③ 代入验证**：F 项“The good news is, this is a skill that you can learn gradually.”（好消息是，这是一项你可以逐渐学会的技能。）The good news is 与前面的种种难处形成转折；this 指代 sharing；learn gradually（逐渐学会）又与后文的 practice sharing 相呼应。连读：分享并不容易……好消息是，这是一项可以逐渐学会的技能。前后衔接自然。\n**④ 排除**：B 项“有些人比别人更擅长分享”只是换个说法重复“分享对有些人不容易”，没有回应难处，也引不出后文的“练习”；E 项虽然也说分享是一种技能，但它适合作全文的总结（见第 45 空），而且 F 项的 The good news is 必须紧跟“坏消息”，只有放在这里才说得通。\n**结论**：第 41 空用 F，把“难处”转向“可以学会”。官方答案：F。",
+          "handout": {
+            "core": "The good news is 前面一定有“坏消息”（困难、问题）。",
+            "trap": "E、F 都说分享是技能，要靠 The good news is 和 this 的指代来区分位置。",
+            "vocab": [
+              "hand over 交出；移交",
+              "skill n. 技能",
+              "gradually adv. 逐渐地"
+            ]
+          }
+        },
+        {
+          "id": "42",
+          "stem": "请选择填入第 42 空的最佳句子：",
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段中并列（同类好处）",
+          "analysis": "**① 空格位置**：第 3 段段中。本段主题句是“Sharing also brings health benefits.”（分享还会带来健康方面的好处），空格前后都在列举好处，空格应再补充一条。\n**② 线索**：空前：“Sharing good news with someone makes you feel happier. This is because your brain gives off a feel-good chemical called oxytocin ...”（和别人分享好消息会让你更快乐。这是因为大脑会释放一种叫催产素的“快乐”化学物质……）空后：“When you share your feelings, you build up trust.”（当你分享感受时，你就在建立信任。）——空格要与 feel happier 并列，最好也属于 health benefits。\n**③ 代入验证**：C 项“Studies show sharing helps you feel less stressed.”（研究表明，分享能帮你减轻压力。）feel less stressed 与 feel happier 结构相同、同属身心健康方面的好处；Studies show 也与上一句的科学解释（大脑释放化学物质）相衔接。连读：分享好消息让你更快乐……研究表明，分享能帮你减轻压力。当你分享感受时，你会建立信任……\n**④ 排除**：A 项以 However 表转折，但空格前后都在讲好处，不需要转折；B 项“有些人更擅长分享”与“健康益处”无关；D 项讲的是“帮不上忙时很难只倾听”，属于倾听的话题，放在这里前后都接不上。\n**结论**：第 42 空用 C，补充分享的又一个好处。官方答案：C。",
+          "handout": {
+            "core": "同段并列：feel happier → feel less stressed，都是 health benefits。",
+            "trap": "A 项的 However 要求前后意思相反，这里前后都是“好处”。",
+            "vocab": [
+              "benefit n. 好处；益处",
+              "give off 释放；发出",
+              "stressed adj. 有压力的"
+            ]
+          }
+        },
+        {
+          "id": "43",
+          "stem": "请选择填入第 43 空的最佳句子：",
+          "answer": "G",
+          "score": 2,
+          "knowledgePoint": "七选五 · 指代衔接（do so）",
+          "analysis": "**① 空格位置**：第 4 段段中。本段讲怎样在日常生活中练习分享：前面是分享东西、聊话题，空格后转到怎样分享“感受”。\n**② 线索**：空前：“Try taking something to school or a club to share at break time ... Talk about a film, a book or music you like and see where the conversation goes.”（试着带点东西去学校或俱乐部，在课间分享……聊聊你喜欢的电影、书或音乐，看看话题会聊到哪里。）空后：“You can do so by sharing small feelings first, and try to match what others tell you.”（你可以先从分享一些小的感受做起，并试着与别人向你倾诉的内容相呼应。）——do so（这样做）必须指代空格中提到的一个动作，而且这个动作与“分享感受”有关。\n**③ 代入验证**：G 项“If you want to get better at sharing your feelings, start slowly.”（如果你想更善于分享自己的感受，那就慢慢开始。）do so 指代 start slowly / get better at sharing your feelings；start slowly ↔ sharing small feelings first（先分享小的感受），your feelings ↔ small feelings 原词复现。连读：……如果你想更善于分享感受，就慢慢开始。你可以先分享一些小的感受……衔接紧密。\n**④ 排除**：F 项“这是一项可以逐渐学会的技能”虽有 gradually（逐渐），但句中的 this 在这里找不到指代对象，也不能被 do so 承接；A 项“分享不只是说话”引出的是“倾听”，与空后“先分享小的感受”不对应。\n**结论**：第 43 空用 G，引出“从分享小感受开始”。官方答案：G。",
+          "handout": {
+            "core": "do so 回指前一句的动作：start slowly ↔ sharing small feelings first。",
+            "trap": "F 项的 gradually 与 slowly 意思相近，但 this 无所指代。",
+            "vocab": [
+              "get better at 在……方面变得更好",
+              "do so 这样做",
+              "match v. 与……相配；呼应"
+            ]
+          }
+        },
+        {
+          "id": "44",
+          "stem": "请选择填入第 44 空的最佳句子：",
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段首主题句（However 承上启下）",
+          "analysis": "**① 空格位置**：第 5 段段首，是本段的主题句，要概括本段内容，同时与上一段衔接。\n**② 线索**：空后：“Listening carefully when others speak will make it easier for people to share with you. You can nod or give short responses like \"I see\" ... Sometimes they just need someone to listen ...”（别人说话时认真倾听，会让别人更容易和你分享。你可以点头，或者说一句“我明白”……有时候他们只是需要有人倾听……）——整段都在讲“听”；而上一段讲的是怎样“说”：带东西分享、聊话题、分享感受。\n**③ 代入验证**：A 项“However, sharing isn't just about talking.”（然而，分享并不只是说话。）However 把话题从上一段的“说”转到本段的“听”，起承上启下的作用。连读：然而，分享并不只是说。别人说话时认真倾听，会让别人更容易和你分享……\n**④ 排除**：D 项“Perhaps it's hard to just listen when you can't help.”（帮不上忙的时候，也许很难只是倾听。）虽然含有 listen，但它讲的是倾听的“难处”，而本段讲的是倾听的作用和方法，并明确说“you don't need to give advice right away”（你不必马上给建议），D 项不能作为主题句；B 项与倾听无关。\n**结论**：第 44 空用 A，由“说”过渡到“听”。官方答案：A。",
+          "handout": {
+            "core": "段首主题句要概括全段：本段讲“倾听”→ sharing isn't just about talking。",
+            "trap": "D 项含 listen，但讲的是“难处”，与本段的方法和好处不一致。",
+            "vocab": [
+              "however adv. 然而",
+              "response n. 回应",
+              "focused adj. 专注的"
+            ]
+          }
+        },
+        {
+          "id": "45",
+          "stem": "请选择填入第 45 空的最佳句子：",
+          "answer": "E",
+          "score": 2,
+          "knowledgePoint": "七选五 · 文末总结句",
+          "analysis": "**① 空格位置**：最后一段（第 6 段）段首，是全文的总结句，要概括全文的中心。\n**② 线索**：空后：“Start today, and you'll soon find that every bit you give away, you get back in warmth and connection.”（从今天开始吧，你很快就会发现，你付出的每一点，都会以温暖和联结的方式回到你身边。）——Start today 号召读者开始“练习”，所以空格应总结“分享是可以练出来的”；前文第 2 段的 learn gradually、第 4 段的 practice sharing 也都指向这一点。\n**③ 代入验证**：E 项“Sharing is a skill you build, not a gift you're born with.”（分享是一项后天培养的技能，而不是与生俱来的天赋。）以 Sharing 开头总括全文；skill you build 呼应前文的 practice 和 start slowly；既然是可以培养的技能，自然引出 Start today（从今天开始吧）。\n**④ 排除**：F 项需要前面有“坏消息”作对比，而且 this 无所指代（第 5 段讲的是倾听），它已用于第 41 空；B、D 是本题的两个多余选项：B 项“有些人更擅长分享”与“分享可以培养”的结论相悖，D 项讲倾听的难处，不能作全文总结。\n**结论**：第 45 空用 E，总结全文。官方答案：E。",
+          "handout": {
+            "core": "文末总结句：概括中心 + 引出号召（Start today）。",
+            "trap": "E、F 意思相近，F 的 The good news is 只能放在“难处”之后。",
+            "vocab": [
+              "be born with 生来就有",
+              "gift n. 天赋；礼物",
+              "connection n. 联系；联结"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "七选五《学会分享》· 衔接线索解题讲义",
+        "corePoints": [
+          "文章脉络：提问（分享到底意味着什么）→ 定义与难处 → 好处（更快乐、压力更小、建立信任）→ 怎样练习“说”（分享东西、话题和感受）→ 学会“听” → 总结（分享是可以培养的技能）。",
+          "转折信号：The good news is（41）要求前面有难处或坏消息；However（44）把话题从“说”转到“听”。",
+          "同类并列：feel happier → feel less stressed（42），都属于 health benefits。",
+          "指代线索：do so（43 空后）回指 start slowly；start slowly ↔ sharing small feelings first。",
+          "总结句放在最后一段段首：Sharing is a skill you build（45）与 Start today 相承接；多余选项 B、D 与所在段落的话题不符。"
+        ],
+        "vocabulary": [
+          "share 分享",
+          "connected 有联系的；关系紧密的",
+          "offer 提供；给予",
+          "hand over 交出",
+          "skill 技能",
+          "gradually 逐渐地",
+          "benefit 好处",
+          "give off 释放；发出",
+          "chemical 化学物质",
+          "stressed 有压力的",
+          "build up 建立",
+          "trust 信任",
+          "sense of belonging 归属感",
+          "response 回应",
+          "be born with 生来就有"
+        ],
+        "tips": "先读七个选项，划出 The good news is / However / If you want to / Studies show 等标志词，再回到空格前后找对应；填完后通读全文，检查每段的话题是否一致。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "Ⅳ. 补全对话（暑假去海滩做志愿者）",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题1分，满分5分",
+      "passage": "Mike: Hey, Sarah! Have you finished your science project about environmental protection?\nSarah: ____46____. I just need to add some pictures.\nMike: That's great! By the way, what are you doing for the summer vacation?\nSarah: ____47____. I want to do something meaningful.\nMike: How about volunteering to clean up the beach?\nSarah: ____48____. It's a good way to help the environment.\nMike: Yes! ____49____.\nSarah: Sure! Let's ask our classmates to join us.\nMike: Good idea! ____50____.",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Mike: Hey, Sarah! Have you finished your science project about environmental protection?",
+          "zh": "Mike：嘿，Sarah！你那个关于环境保护的科学项目做完了吗？",
+          "words": [
+            {
+              "w": "project",
+              "pos": "n.",
+              "zh": "项目；课题"
+            },
+            {
+              "w": "environmental",
+              "pos": "adj.",
+              "zh": "环境的"
+            },
+            {
+              "w": "protection",
+              "pos": "n.",
+              "zh": "保护"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Sarah: [[46|Yes, almost]]. I just need to add some pictures.",
+          "zh": "Sarah：是的，差不多了。我只需要再加一些图片。",
+          "words": [
+            {
+              "w": "almost",
+              "pos": "adv.",
+              "zh": "几乎；差不多"
+            },
+            {
+              "w": "add",
+              "pos": "v.",
+              "zh": "添加"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Mike: That's great! By the way, what are you doing for the summer vacation?",
+          "zh": "Mike：太好了！顺便问一下，暑假你打算做什么？",
+          "words": [
+            {
+              "w": "by the way",
+              "pos": "phr.",
+              "zh": "顺便问一下"
+            },
+            {
+              "w": "vacation",
+              "pos": "n.",
+              "zh": "假期"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sarah: [[47|I haven't decided yet]]. I want to do something meaningful.",
+          "zh": "Sarah：我还没决定。我想做点有意义的事。",
+          "words": [
+            {
+              "w": "decide",
+              "pos": "v.",
+              "zh": "决定"
+            },
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Mike: How about volunteering to clean up the beach?",
+          "zh": "Mike：去海滩做志愿者、清理垃圾怎么样？",
+          "words": [
+            {
+              "w": "How about doing sth?",
+              "pos": "phr.",
+              "zh": "做某事怎么样？"
+            },
+            {
+              "w": "volunteer",
+              "pos": "v.",
+              "zh": "自愿做；当志愿者"
+            },
+            {
+              "w": "clean up",
+              "pos": "phr.",
+              "zh": "打扫干净"
+            },
+            {
+              "w": "beach",
+              "pos": "n.",
+              "zh": "海滩"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Sarah: [[48|That's a great idea!]] It's a good way to help the environment.",
+          "zh": "Sarah：真是个好主意！这是保护环境的好办法。",
+          "words": [
+            {
+              "w": "way",
+              "pos": "n.",
+              "zh": "方法；方式"
+            },
+            {
+              "w": "environment",
+              "pos": "n.",
+              "zh": "环境"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Mike: Yes! [[49|Do you want to come with me?]]",
+          "zh": "Mike：对！你想和我一起去吗？",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Sarah: Sure! Let's ask our classmates to join us.",
+          "zh": "Sarah：当然！我们叫上同学们一起吧。",
+          "words": [
+            {
+              "w": "ask sb. to do sth",
+              "pos": "phr.",
+              "zh": "请某人做某事"
+            },
+            {
+              "w": "join",
+              "pos": "v.",
+              "zh": "加入"
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "Mike: Good idea! [[50|The more people, the better!]]",
+          "zh": "Mike：好主意！人越多越好！",
+          "words": [
+            {
+              "w": "the more ..., the better ...",
+              "pos": "phr.",
+              "zh": "越多越好"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "46",
+          "stem": "第 46 空：Sarah: ______. I just need to add some pictures.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Not yet."
+            },
+            {
+              "key": "B",
+              "text": "Yes, almost."
+            },
+            {
+              "key": "C",
+              "text": "I don't like it."
+            },
+            {
+              "key": "D",
+              "text": "It's too hard."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 一般疑问句的回答",
+          "analysis": "**① 空格位置**：对话第 2 轮，是 Sarah 的答句，回答 Mike 的一般疑问句“Have you finished your science project about environmental protection?”（你那个关于环境保护的科学项目做完了吗？）。\n**② 线索**：空后：“I just need to add some pictures.”（我只需要再加一些图片。）——just need to 说明项目已经基本完成，只差一点收尾；接着 Mike 说“That's great!”（太好了！），是对好消息的积极回应。\n**③ 代入验证**：B 项“Yes, almost.”（是的，差不多了。）连读：“你的项目做完了吗？”——“是的，差不多了。我只需要再加一些图片。”——“太好了！”almost 与 just need to add some pictures 呼应，也与 Mike 的“太好了”相衔接。\n**④ 排除**：A 项“Not yet.”（还没有。）是最大的干扰项：项目确实还没有完全做完，但 Not yet 强调“没做完”，接在后面的 Mike 的“That's great!”就显得不自然；B 项强调“快做完了”，更符合语境。C 项“I don't like it.”（我不喜欢它）和 D 项“It's too hard.”（太难了）都没有回答“做完没有”，而且语气消极，与“只需要加图片”和“太好了”矛盾。\n**结论**：Sarah 的项目快完成了，用 B。官方答案：B。",
+          "handout": {
+            "core": "答句要与后句、下一轮的反应一致：just need to ... + That's great! → Yes, almost.",
+            "trap": "A 项 Not yet 单看问句也能答，但接不上 Mike 的“That's great!”。",
+            "vocab": [
+              "project n. 项目；课题",
+              "environmental protection 环境保护",
+              "almost adv. 几乎；差不多"
+            ]
+          }
+        },
+        {
+          "id": "47",
+          "stem": "第 47 空：Sarah: ______. I want to do something meaningful.",
+          "options": [
+            {
+              "key": "A",
+              "text": "I'm going shopping."
+            },
+            {
+              "key": "B",
+              "text": "I haven't decided yet."
+            },
+            {
+              "key": "C",
+              "text": "I'll stay at home."
+            },
+            {
+              "key": "D",
+              "text": "I hate traveling."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 根据下文建议反推",
+          "analysis": "**① 空格位置**：对话第 4 轮，Sarah 回答 Mike 的特殊疑问句“what are you doing for the summer vacation?”（暑假你打算做什么？）。\n**② 线索**：空后：“I want to do something meaningful.”（我想做点有意义的事。）——只是一个笼统的愿望，没有具体安排；接着 Mike 提建议“How about volunteering to clean up the beach?”（去海滩做志愿者、清理垃圾怎么样？）——对方给出建议，说明 Sarah 还没有决定做什么。\n**③ 代入验证**：B 项“I haven't decided yet.”（我还没决定。）连读：“暑假你打算做什么？”——“我还没决定。我想做点有意义的事。”——“去海滩做志愿者怎么样？”问、答、建议环环相扣。\n**④ 排除**：A 项“I'm going shopping.”（我要去购物）和 C 项“I'll stay at home.”（我会待在家里）都是已经定好的安排，Mike 就没必要再提建议，而且购物、待在家都与“做有意义的事”不符；D 项“I hate traveling.”（我讨厌旅行）答非所问。\n**结论**：Sarah 还没决定暑假做什么，用 B。官方答案：B。",
+          "handout": {
+            "core": "下文有人给建议（How about ...?），说明上文的人还没主意。",
+            "trap": "A、C 是具体计划，与后面的“想做有意义的事”和 Mike 的建议矛盾。",
+            "vocab": [
+              "summer vacation 暑假",
+              "decide v. 决定",
+              "meaningful adj. 有意义的"
+            ]
+          }
+        },
+        {
+          "id": "48",
+          "stem": "第 48 空：Sarah: ______. It's a good way to help the environment.",
+          "options": [
+            {
+              "key": "A",
+              "text": "That sounds boring."
+            },
+            {
+              "key": "B",
+              "text": "I'm too busy."
+            },
+            {
+              "key": "C",
+              "text": "That's a great idea!"
+            },
+            {
+              "key": "D",
+              "text": "No, thanks."
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 回应建议",
+          "analysis": "**① 空格位置**：对话第 6 轮，Sarah 回应 Mike 的建议“How about volunteering to clean up the beach?”（去海滩做志愿者、清理垃圾怎么样？）。\n**② 线索**：How about ...? 是提建议，回答要表示接受或拒绝；空后“It's a good way to help the environment.”（这是保护环境的好办法。）是积极的评价，说明 Sarah 接受了建议。\n**③ 代入验证**：C 项“That's a great idea!”（真是个好主意！）连读：“去海滩做志愿者怎么样？”——“真是个好主意！这是保护环境的好办法。”态度一致，前后连贯。\n**④ 排除**：A 项“That sounds boring.”（听起来很无聊）、B 项“I'm too busy.”（我太忙了）、D 项“No, thanks.”（不了，谢谢）都表示拒绝，与后面的积极评价矛盾；而且 Sarah 刚说过自己还没决定、想做有意义的事，也不会说自己太忙。\n**结论**：Sarah 接受了建议，用 C。官方答案：C。",
+          "handout": {
+            "core": "回应建议看后句的态度：积极评价 → 接受建议。",
+            "trap": "D 项 No, thanks 是礼貌的拒绝，和后句“好办法”矛盾。",
+            "vocab": [
+              "How about doing ...? ……怎么样？",
+              "clean up 打扫干净",
+              "environment n. 环境"
+            ]
+          }
+        },
+        {
+          "id": "49",
+          "stem": "第 49 空：Mike: Yes! ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do you want to come with me?"
+            },
+            {
+              "key": "B",
+              "text": "I don't care."
+            },
+            {
+              "key": "C",
+              "text": "It's not important."
+            },
+            {
+              "key": "D",
+              "text": "You should stay home."
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "补全对话 · 邀请与应答（Sure!）",
+          "analysis": "**① 空格位置**：对话第 7 轮，Mike 先用“Yes!”表示赞同，再说空格中的句子；下一轮 Sarah 用“Sure!”作答。\n**② 线索**：空后 Sarah 说：“Sure! Let's ask our classmates to join us.”（当然！我们叫上同学们一起吧。）——Sure 常用来回答请求或邀请；join us（加入我们）说明 Mike 和 Sarah 两人要一起去。\n**③ 代入验证**：A 项“Do you want to come with me?”（你想和我一起去吗？）连读：“对！你想和我一起去吗？”——“当然！我们叫上同学们一起吧。”邀请与接受相对应，us 也与“我们一起去”吻合。\n**④ 排除**：B 项“I don't care.”（我不在乎）、C 项“It's not important.”（这不重要）都与 Mike 前面热情的“Yes!”矛盾，也不能用“Sure!”来回答；D 项“You should stay home.”（你应该待在家里）与前面建议去海滩的内容相反。\n**结论**：Mike 邀请 Sarah 一起去，用 A。官方答案：A。",
+          "handout": {
+            "core": "Sure! 回答的是邀请或请求 → Do you want to ...?",
+            "trap": "B、C 语气冷淡，与 Mike 的“Yes!”不一致。",
+            "vocab": [
+              "come with sb. 和某人一起去",
+              "Sure! 当然！",
+              "join v. 加入"
+            ]
+          }
+        },
+        {
+          "id": "50",
+          "stem": "第 50 空：Mike: Good idea! ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "The beach is dirty."
+            },
+            {
+              "key": "B",
+              "text": "The more people, the better!"
+            },
+            {
+              "key": "C",
+              "text": "I don't like teamwork."
+            },
+            {
+              "key": "D",
+              "text": "Let's just go alone."
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "补全对话 · the + 比较级, the + 比较级",
+          "analysis": "**① 空格位置**：对话最后一轮，Mike 先用“Good idea!”回应 Sarah 的提议“Let's ask our classmates to join us.”（我们叫上同学们一起吧。），再补充一句。\n**② 线索**：Good idea 表示赞成叫更多同学参加，空格应进一步支持这个提议，说明叫上更多人的好处。\n**③ 代入验证**：B 项“The more people, the better!”（人越多越好！）是“the + 比较级, the + 比较级”（越……就越……）结构。连读：“我们叫上同学们一起吧。”——“好主意！人越多越好！”赞成并说明理由，自然收尾。\n**④ 排除**：A 项“The beach is dirty.”（海滩很脏）与“叫同学”无关；C 项“I don't like teamwork.”（我不喜欢团队合作）和 D 项“Let's just go alone.”（我们还是自己去吧）都与 Good idea 矛盾。\n**结论**：Mike 赞成多叫些同学，用 B。官方答案：B。",
+          "handout": {
+            "core": "Good idea! 之后要继续支持对方的提议。",
+            "trap": "D 项 go alone 与“叫上同学”正好相反。",
+            "vocab": [
+              "the more, the better 越多越好",
+              "teamwork n. 团队合作",
+              "alone adv. 独自"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "补全对话《暑假海滩志愿活动》· 情景交际线索",
+        "corePoints": [
+          "一般疑问句（Have you finished ...?）的回答要与后句一致：just need to add some pictures → Yes, almost。",
+          "下文有人提建议（How about ...?），说明前面的人还没拿定主意 → I haven't decided yet。",
+          "回应建议看后句的态度：It's a good way to help the environment 是积极评价 → That's a great idea!",
+          "Sure! 常用来回答请求或邀请 → Do you want to come with me?",
+          "常用句型：the + 比较级, the + 比较级（越……越……）→ The more people, the better!"
+        ],
+        "vocabulary": [
+          "project 项目；课题",
+          "environmental protection 环境保护",
+          "by the way 顺便问一下",
+          "summer vacation 暑假",
+          "decide 决定",
+          "meaningful 有意义的",
+          "How about doing ...? ……怎么样？",
+          "volunteer 当志愿者",
+          "clean up 打扫干净",
+          "beach 海滩",
+          "join 加入",
+          "the more, the better 越多越好"
+        ],
+        "tips": "补全对话要“瞻前顾后”：既看空格前的问句，也看空格后的话和下一轮的反应；态度一致、问答对应的选项才是答案。"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "Ⅴ. 完形填空（Jason 遭遇龙卷风）",
+      "type": "cloze",
+      "subtitle": "共15小题，每小题1分，满分15分",
+      "passage": "Jason and his father were going to the store by car. It was a(n) ____51____ day. The ____52____ was dark but there were few clouds. As they drove up the street, there started to be a loud sound heard across the ground ____53____.\nJason's father realized that a tornado was coming. He stopped the car and told Jason to get out quickly. Jason and his father made their way to a ____54____ building. At this time the wind was blowing harder. Debris (碎片) was falling all over the place. Jason couldn't see his ____55____ anymore. He also realized that he wasn't getting to the building ____56____ enough. He was afraid the wind would ____57____ him up and throw him into the air. ____58____ he made his way towards the building, he noticed a ditch (沟渠) to his right. He scrambled (爬) to the ditch and ____59____ on the ground. More debris ____60____ overhead. His heart was beating hard, and he was ____61____. He had never been in a tornado before.\nAfter a while, the wind died down and the loud sound was gone. Jason slowly ____62____ his head and nervously looked around. What he saw was a great mess. Jason could ____63____ recognize (认出) the buildings in front of him.\nHe ____64____ up and with shaky legs walked into the building, where he saw his dad. He ran across the room and held dad in his arms.\n\"Jason! How are you? I've been worried about you!\" said his father. \"I couldn't find you anywhere just now!\"\nJason breathed a sigh of relief and sat down. He did have a ____65____ to tell!",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Jason and his father were going to the store by car.",
+          "zh": "Jason 和他父亲正开车去商店。",
+          "words": [
+            {
+              "w": "store",
+              "pos": "n.",
+              "zh": "商店"
+            },
+            {
+              "w": "by car",
+              "pos": "phr.",
+              "zh": "乘汽车"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It was a(n) [[51|unusual]] day.",
+          "zh": "那是不同寻常的一天。",
+          "words": [
+            {
+              "w": "unusual",
+              "pos": "adj.",
+              "zh": "不寻常的；反常的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The [[52|sky]] was dark but there were few clouds.",
+          "zh": "天空很暗，可几乎没有云。",
+          "words": [
+            {
+              "w": "dark",
+              "pos": "adj.",
+              "zh": "黑暗的；昏暗的"
+            },
+            {
+              "w": "few",
+              "pos": "adj.",
+              "zh": "很少的；几乎没有的"
+            },
+            {
+              "w": "cloud",
+              "pos": "n.",
+              "zh": "云"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "As they drove up the street, there started to be a loud sound heard across the ground [[53|suddenly]].",
+          "zh": "他们沿着街道往前开时，突然，地面上传来一阵巨响。",
+          "words": [
+            {
+              "w": "drive",
+              "pos": "v.",
+              "zh": "开车（drive-drove-driven）"
+            },
+            {
+              "w": "loud",
+              "pos": "adj.",
+              "zh": "响亮的；大声的"
+            },
+            {
+              "w": "across",
+              "pos": "prep.",
+              "zh": "遍及；横穿"
+            },
+            {
+              "w": "suddenly",
+              "pos": "adv.",
+              "zh": "突然"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Jason's father realized that a tornado was coming.",
+          "zh": "Jason 的父亲意识到龙卷风要来了。",
+          "words": [
+            {
+              "w": "realize",
+              "pos": "v.",
+              "zh": "意识到"
+            },
+            {
+              "w": "tornado",
+              "pos": "n.",
+              "zh": "龙卷风"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He stopped the car and told Jason to get out quickly.",
+          "zh": "他停下车，让 Jason 赶快下车。",
+          "words": [
+            {
+              "w": "tell sb. to do sth",
+              "pos": "phr.",
+              "zh": "告诉某人做某事"
+            },
+            {
+              "w": "get out",
+              "pos": "phr.",
+              "zh": "下车；出去"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Jason and his father made their way to a [[54|nearby]] building.",
+          "zh": "Jason 和父亲朝附近的一栋建筑跑去。",
+          "words": [
+            {
+              "w": "make one's way to",
+              "pos": "phr.",
+              "zh": "朝……走去"
+            },
+            {
+              "w": "nearby",
+              "pos": "adj.",
+              "zh": "附近的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At this time the wind was blowing harder.",
+          "zh": "这时，风刮得更猛了。",
+          "words": [
+            {
+              "w": "blow",
+              "pos": "v.",
+              "zh": "（风）刮；吹"
+            },
+            {
+              "w": "hard",
+              "pos": "adv.",
+              "zh": "猛烈地；用力地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Debris (碎片) was falling all over the place.",
+          "zh": "碎片落得到处都是。",
+          "words": [
+            {
+              "w": "debris",
+              "pos": "n.",
+              "zh": "碎片；残骸"
+            },
+            {
+              "w": "all over the place",
+              "pos": "phr.",
+              "zh": "到处"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Jason couldn't see his [[55|dad]] anymore.",
+          "zh": "Jason 再也看不见爸爸了。",
+          "words": [
+            {
+              "w": "anymore",
+              "pos": "adv.",
+              "zh": "（不）再"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He also realized that he wasn't getting to the building [[56|quickly]] enough.",
+          "zh": "他还意识到，自己往那栋楼跑得不够快。",
+          "words": [
+            {
+              "w": "get to",
+              "pos": "phr.",
+              "zh": "到达"
+            },
+            {
+              "w": "enough",
+              "pos": "adv.",
+              "zh": "足够地"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He was afraid the wind would [[57|pick]] him up and throw him into the air.",
+          "zh": "他担心大风会把他卷起来，抛到空中。",
+          "words": [
+            {
+              "w": "be afraid (that)",
+              "pos": "phr.",
+              "zh": "担心；害怕"
+            },
+            {
+              "w": "pick up",
+              "pos": "phr.",
+              "zh": "拿起；（风）卷起"
+            },
+            {
+              "w": "throw",
+              "pos": "v.",
+              "zh": "扔；抛"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[58|As]] he made his way towards the building, he noticed a ditch (沟渠) to his right.",
+          "zh": "就在他朝那栋楼走去时，他注意到右边有一条沟渠。",
+          "words": [
+            {
+              "w": "towards",
+              "pos": "prep.",
+              "zh": "朝着；向"
+            },
+            {
+              "w": "notice",
+              "pos": "v.",
+              "zh": "注意到"
+            },
+            {
+              "w": "ditch",
+              "pos": "n.",
+              "zh": "沟渠"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He scrambled (爬) to the ditch and [[59|lay]] on the ground.",
+          "zh": "他爬进沟里，趴在了地上。",
+          "words": [
+            {
+              "w": "scramble",
+              "pos": "v.",
+              "zh": "爬；攀爬"
+            },
+            {
+              "w": "lie",
+              "pos": "v.",
+              "zh": "躺；平卧（lie-lay-lain）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "More debris [[60|flew]] overhead.",
+          "zh": "更多的碎片从他头顶上方飞过。",
+          "words": [
+            {
+              "w": "fly",
+              "pos": "v.",
+              "zh": "飞（fly-flew-flown）"
+            },
+            {
+              "w": "overhead",
+              "pos": "adv.",
+              "zh": "在头顶上方"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "His heart was beating hard, and he was [[61|nervous]].",
+          "zh": "他的心怦怦直跳，非常紧张。",
+          "words": [
+            {
+              "w": "beat",
+              "pos": "v.",
+              "zh": "（心脏）跳动"
+            },
+            {
+              "w": "nervous",
+              "pos": "adj.",
+              "zh": "紧张的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He had never been in a tornado before.",
+          "zh": "他以前从来没有遇到过龙卷风。",
+          "words": [
+            {
+              "w": "never",
+              "pos": "adv.",
+              "zh": "从不；从未"
+            },
+            {
+              "w": "before",
+              "pos": "adv.",
+              "zh": "以前"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After a while, the wind died down and the loud sound was gone.",
+          "zh": "过了一会儿，风势渐渐减弱，巨响也消失了。",
+          "words": [
+            {
+              "w": "after a while",
+              "pos": "phr.",
+              "zh": "过了一会儿"
+            },
+            {
+              "w": "die down",
+              "pos": "phr.",
+              "zh": "逐渐减弱；平息"
+            },
+            {
+              "w": "be gone",
+              "pos": "phr.",
+              "zh": "消失；不见了"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Jason slowly [[62|raised]] his head and nervously looked around.",
+          "zh": "Jason 慢慢抬起头，紧张地向四周张望。",
+          "words": [
+            {
+              "w": "raise",
+              "pos": "v.",
+              "zh": "抬起；举起"
+            },
+            {
+              "w": "nervously",
+              "pos": "adv.",
+              "zh": "紧张地"
+            },
+            {
+              "w": "look around",
+              "pos": "phr.",
+              "zh": "环顾四周"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "What he saw was a great mess.",
+          "zh": "他看到的是一片狼藉。",
+          "words": [
+            {
+              "w": "mess",
+              "pos": "n.",
+              "zh": "混乱；脏乱"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Jason could [[63|hardly]] recognize (认出) the buildings in front of him.",
+          "zh": "Jason 几乎认不出眼前的建筑了。",
+          "words": [
+            {
+              "w": "hardly",
+              "pos": "adv.",
+              "zh": "几乎不"
+            },
+            {
+              "w": "recognize",
+              "pos": "v.",
+              "zh": "认出"
+            },
+            {
+              "w": "in front of",
+              "pos": "phr.",
+              "zh": "在……前面"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He [[64|stood]] up and with shaky legs walked into the building, where he saw his dad.",
+          "zh": "他站起身来，拖着发抖的双腿走进那栋楼，在那里看到了爸爸。",
+          "words": [
+            {
+              "w": "stand up",
+              "pos": "phr.",
+              "zh": "站起来（stand-stood-stood）"
+            },
+            {
+              "w": "shaky",
+              "pos": "adj.",
+              "zh": "颤抖的；摇晃的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He ran across the room and held dad in his arms.",
+          "zh": "他跑过房间，一把抱住了爸爸。",
+          "words": [
+            {
+              "w": "run across",
+              "pos": "phr.",
+              "zh": "跑过"
+            },
+            {
+              "w": "hold sb. in one's arms",
+              "pos": "phr.",
+              "zh": "把某人抱在怀里"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"Jason! How are you? I've been worried about you!\" said his father.",
+          "zh": "“Jason！你怎么样？我一直在担心你！”他父亲说。",
+          "words": [
+            {
+              "w": "be worried about",
+              "pos": "phr.",
+              "zh": "担心"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"I couldn't find you anywhere just now!\"",
+          "zh": "“我刚才哪儿都找不到你！”",
+          "words": [
+            {
+              "w": "anywhere",
+              "pos": "adv.",
+              "zh": "任何地方"
+            },
+            {
+              "w": "just now",
+              "pos": "phr.",
+              "zh": "刚才"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Jason breathed a sigh of relief and sat down.",
+          "zh": "Jason 松了一口气，坐了下来。",
+          "words": [
+            {
+              "w": "breathe a sigh of relief",
+              "pos": "phr.",
+              "zh": "松了一口气"
+            },
+            {
+              "w": "relief",
+              "pos": "n.",
+              "zh": "宽慰；轻松"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "He did have a [[65|story]] to tell!",
+          "zh": "他这回可真有故事可讲了！",
+          "words": [
+            {
+              "w": "story",
+              "pos": "n.",
+              "zh": "故事；经历"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "51",
+          "stem": "第 51 空：It was a(n) ______ day.",
+          "options": [
+            {
+              "key": "A",
+              "text": "excellent"
+            },
+            {
+              "key": "B",
+              "text": "unusual"
+            },
+            {
+              "key": "C",
+              "text": "happy"
+            },
+            {
+              "key": "D",
+              "text": "important"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · unusual（与下文天气呼应）",
+          "analysis": "**① 语境**：Jason 和爸爸开车去商店。“It was a(n) ____ day. The sky was dark but there were few clouds.”（那是____的一天。天空很暗，可几乎没有云。）紧接着地面上传来巨响，原来是龙卷风要来了。\n**② 空格要求**：形容词，修饰 day。下一句就是线索：天空很暗，却几乎没有云——天暗通常是因为云多，这里却云很少，天气很反常，也为后文的龙卷风作铺垫。空前的 a(n) 表示用 a 或 an 都有可能，是出题人为了不泄露答案而写的，不能靠冠词来排除选项，要看语境。\n**③ 逐项辨析**：A. excellent 极好的——暗示天气好、心情好，与天色昏暗、龙卷风来袭矛盾；B. unusual 不寻常的、反常的——与“天暗却少云”的怪异天气吻合；C. happy 快乐的——描写的是人的心情，不能说明天气反常，与后文的危险情节也不符；D. important 重要的——文中没有说这一天有什么重要的事。只有 B 符合。\n**④ 代入验证**：It was an unusual day.（那是不同寻常的一天。）\n**结论**：官方答案：B。",
+          "handout": {
+            "core": "用下一句的细节（天暗却少云）判断这是“反常”的一天。",
+            "trap": "a(n) 表示 a 或 an 都可以，不能用冠词排除选项，要靠下一句的天气描写判断。",
+            "vocab": [
+              "unusual adj. 不寻常的",
+              "excellent adj. 极好的",
+              "important adj. 重要的"
+            ]
+          }
+        },
+        {
+          "id": "52",
+          "stem": "第 52 空：The ______ was dark but there were few clouds.",
+          "options": [
+            {
+              "key": "A",
+              "text": "sky"
+            },
+            {
+              "key": "B",
+              "text": "night"
+            },
+            {
+              "key": "C",
+              "text": "street"
+            },
+            {
+              "key": "D",
+              "text": "room"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · sky（与 clouds 搭配）",
+          "analysis": "**① 语境**：描写那天的天气：“The ____ was dark but there were few clouds.”（____很暗，但几乎没有云。）\n**② 空格要求**：名词，作主语；能说“暗”、又与 clouds（云）相关的只能是天空。but 表转折：天暗一般是因为云多，这里却云很少，形成反差。\n**③ 逐项辨析**：A. sky 天空——天空暗、云少，搭配合理；B. night 夜晚——上一句说的是 day（白天），矛盾；C. street 街道——街道与云无关；D. room 房间——他们在车里、在街上，不合语境。只有 A 符合。\n**④ 代入验证**：The sky was dark but there were few clouds.（天空很暗，可几乎没有云。）\n**结论**：官方答案：A。",
+          "handout": {
+            "core": "dark + few clouds → sky。",
+            "trap": "B 项 night 与上一句的 day 矛盾。",
+            "vocab": [
+              "sky n. 天空",
+              "dark adj. 黑暗的；昏暗的",
+              "few adj. 很少的；几乎没有"
+            ]
+          }
+        },
+        {
+          "id": "53",
+          "stem": "第 53 空：... there started to be a loud sound heard across the ground ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "quickly"
+            },
+            {
+              "key": "B",
+              "text": "luckily"
+            },
+            {
+              "key": "C",
+              "text": "suddenly"
+            },
+            {
+              "key": "D",
+              "text": "usually"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "副词辨析 · suddenly（事发突然）",
+          "analysis": "**① 语境**：“As they drove up the street, there started to be a loud sound heard across the ground ____.”（当他们沿着街道开车时，____地面上传来一阵巨响。）下一段爸爸意识到龙卷风来了。\n**② 空格要求**：副词，修饰“传来巨响”这个动作。巨响毫无预兆地出现，需要一个表示“突然”的词。\n**③ 逐项辨析**：A. quickly 快速地——侧重动作的速度，不能表示声音出现得突然；B. luckily 幸运地——龙卷风来袭不是幸运的事；C. suddenly 突然地——符合事发突然的情境；D. usually 通常——这种巨响不是平时就有的。只有 C 符合。\n**④ 代入验证**：As they drove up the street, there started to be a loud sound heard across the ground suddenly.（他们沿着街道往前开时，突然，地面上传来一阵巨响。）\n**结论**：官方答案：C。",
+          "handout": {
+            "core": "毫无预兆的事 → suddenly。",
+            "trap": "quickly 强调速度快，suddenly 强调出乎意料。",
+            "vocab": [
+              "suddenly adv. 突然",
+              "loud adj. 响亮的",
+              "across prep. 遍及；横穿"
+            ]
+          }
+        },
+        {
+          "id": "54",
+          "stem": "第 54 空：Jason and his father made their way to a ______ building.",
+          "options": [
+            {
+              "key": "A",
+              "text": "old"
+            },
+            {
+              "key": "B",
+              "text": "tall"
+            },
+            {
+              "key": "C",
+              "text": "nearby"
+            },
+            {
+              "key": "D",
+              "text": "beautiful"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · nearby（紧急避险就近）",
+          "analysis": "**① 语境**：龙卷风要来了，爸爸停下车，让 Jason 赶快下车。“Jason and his father made their way to a ____ building.”（Jason 和父亲朝一栋____建筑走去。）\n**② 空格要求**：形容词，修饰 building。紧急情况下要尽快躲进离自己最近的建筑；后文“he wasn't getting to the building quickly enough”（他往那栋楼跑得不够快）也说明他们是想尽快躲进去。\n**③ 逐项辨析**：A. old 旧的、B. tall 高的、D. beautiful 漂亮的——建筑的新旧、高矮、美丑都与“紧急躲避”无关；C. nearby 附近的——龙卷风来袭时就近躲避最合理。只有 C 符合。\n**④ 代入验证**：Jason and his father made their way to a nearby building.（Jason 和父亲朝附近的一栋建筑跑去。）\n**结论**：官方答案：C。",
+          "handout": {
+            "core": "紧急避险 → 就近躲避 → nearby。",
+            "trap": "tall 看似能形容建筑，但与“快躲起来”无关。",
+            "vocab": [
+              "nearby adj. 附近的",
+              "make one's way to 朝……走去",
+              "building n. 建筑物"
+            ]
+          }
+        },
+        {
+          "id": "55",
+          "stem": "第 55 空：Jason couldn't see his ______ anymore.",
+          "options": [
+            {
+              "key": "A",
+              "text": "car"
+            },
+            {
+              "key": "B",
+              "text": "dad"
+            },
+            {
+              "key": "C",
+              "text": "way"
+            },
+            {
+              "key": "D",
+              "text": "friend"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · 前后文复现（dad）",
+          "analysis": "**① 语境**：风越刮越猛，碎片落得到处都是。“Jason couldn't see his ____ anymore.”（Jason 再也看不见他的____了。）\n**② 空格要求**：名词。前后呼应：后文 Jason 走进那栋楼，“where he saw his dad”（在那里看到了爸爸）；爸爸也说“I couldn't find you anywhere just now!”（我刚才哪儿都找不到你！）——说明两人在风中走散了。\n**③ 逐项辨析**：A. car 汽车——车已经停在路上，他们弃车躲避，看不见车并不是重点；B. dad 爸爸——与后文父子重逢的情节呼应；C. way 路——couldn't see his way 虽能表示“看不清路”，但后文的线索是“找不到爸爸”；D. friend 朋友——文中没有朋友出现。只有 B 符合。\n**④ 代入验证**：Jason couldn't see his dad anymore.（Jason 再也看不见爸爸了。）\n**结论**：官方答案：B。",
+          "handout": {
+            "core": "后文 saw his dad / I couldn't find you → 两人走散了。",
+            "trap": "C 项 way 语法可行，但与后文的线索不对应。",
+            "vocab": [
+              "not ... anymore 不再",
+              "debris n. 碎片",
+              "all over the place 到处"
+            ]
+          }
+        },
+        {
+          "id": "56",
+          "stem": "第 56 空：He also realized that he wasn't getting to the building ______ enough.",
+          "options": [
+            {
+              "key": "A",
+              "text": "slowly"
+            },
+            {
+              "key": "B",
+              "text": "high"
+            },
+            {
+              "key": "C",
+              "text": "quickly"
+            },
+            {
+              "key": "D",
+              "text": "well"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "副词辨析 · quickly enough",
+          "analysis": "**① 语境**：“He also realized that he wasn't getting to the building ____ enough. He was afraid the wind would pick him up ...”（他还意识到，自己往那栋楼去得不够____。他担心大风会把他卷起来……）\n**② 空格要求**：副词，放在 enough 前面（副词 + enough），修饰 getting to the building。龙卷风逼近，他担心来不及 → 速度“不够快”。\n**③ 逐项辨析**：A. slowly 慢慢地——“去得不够慢”不合逻辑；B. high 高——与“到达那栋楼”无关；C. quickly 快地——“去得不够快”，符合紧急情境；D. well 好——“到达得不够好”说不通。只有 C 符合。\n**④ 代入验证**：He also realized that he wasn't getting to the building quickly enough.（他还意识到，自己往那栋楼跑得不够快。）\n**结论**：官方答案：C。",
+          "handout": {
+            "core": "enough 放在副词后：quickly enough 足够快。",
+            "trap": "A 项 slowly 与语境正好相反。",
+            "vocab": [
+              "realize v. 意识到",
+              "get to 到达",
+              "enough adv. 足够地"
+            ]
+          }
+        },
+        {
+          "id": "57",
+          "stem": "第 57 空：He was afraid the wind would ______ him up and throw him into the air.",
+          "options": [
+            {
+              "key": "A",
+              "text": "call"
+            },
+            {
+              "key": "B",
+              "text": "clean"
+            },
+            {
+              "key": "C",
+              "text": "fix"
+            },
+            {
+              "key": "D",
+              "text": "pick"
+            }
+          ],
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "动词短语辨析 · pick sb. up",
+          "analysis": "**① 语境**：“He was afraid the wind would ____ him up and throw him into the air.”（他担心大风会把他____起来，抛到空中。）\n**② 空格要求**：动词原形（would 后），与 up 构成短语，并且要能和 throw him into the air（把他抛向空中）连贯——先被风“卷起”，再被“抛出”。\n**③ 逐项辨析**：A. call up 给……打电话；B. clean up 打扫干净；C. fix up 修理；安排；D. pick up 拿起；捡起（这里指被风卷起来）。只有 pick up 能与“抛向空中”衔接。\n**④ 代入验证**：He was afraid the wind would pick him up and throw him into the air.（他担心大风会把他卷起来，抛到空中。）\n**结论**：官方答案：D。",
+          "handout": {
+            "core": "pick sb. up 把某人拿起、卷起 → 再 throw into the air。",
+            "trap": "四个选项都能与 up 搭配，要看哪一个能接上 throw him into the air。",
+            "vocab": [
+              "pick up 拿起；卷起",
+              "throw v. 扔；抛",
+              "be afraid (that) 担心"
+            ]
+          }
+        },
+        {
+          "id": "58",
+          "stem": "第 58 空：______ he made his way towards the building, he noticed a ditch to his right.",
+          "options": [
+            {
+              "key": "A",
+              "text": "If"
+            },
+            {
+              "key": "B",
+              "text": "As"
+            },
+            {
+              "key": "C",
+              "text": "Although"
+            },
+            {
+              "key": "D",
+              "text": "Until"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "连词辨析 · as（当……时）",
+          "analysis": "**① 语境**：“____ he made his way towards the building, he noticed a ditch to his right.”（____他朝那栋楼走去，他注意到右边有一条沟渠。）\n**② 空格要求**：连词，引导状语从句。“朝楼走去”和“注意到沟渠”同时发生 → 需要表示“当……时；在……的过程中”的连词。\n**③ 逐项辨析**：A. If 如果——这是已经发生的事，不是假设；B. As 当……时——表示两个动作同时发生，符合语境；C. Although 尽管——前后没有让步、转折关系；D. Until 直到——“直到他朝楼走去，他才注意到沟渠”说不通，而且 until 表示“直到……才”时主句要用否定。只有 B 符合。\n**④ 代入验证**：As he made his way towards the building, he noticed a ditch to his right.（就在他朝那栋楼走去时，他注意到右边有一条沟渠。）\n**结论**：官方答案：B。",
+          "handout": {
+            "core": "两个动作同时发生 → as（当……时）。",
+            "trap": "until 表“直到……才”时主句要用否定，这里主句是肯定句。",
+            "vocab": [
+              "towards prep. 朝着",
+              "notice v. 注意到",
+              "ditch n. 沟渠"
+            ]
+          }
+        },
+        {
+          "id": "59",
+          "stem": "第 59 空：He scrambled to the ditch and ______ on the ground.",
+          "options": [
+            {
+              "key": "A",
+              "text": "lay"
+            },
+            {
+              "key": "B",
+              "text": "fell"
+            },
+            {
+              "key": "C",
+              "text": "beat"
+            },
+            {
+              "key": "D",
+              "text": "hit"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · lie（躺）的过去式 lay",
+          "analysis": "**① 语境**：“He scrambled to the ditch and ____ on the ground. More debris flew overhead.”（他爬到沟里，____在地上。更多的碎片从他头顶上方飞过。）\n**② 空格要求**：不及物动词的过去式（与 scrambled 并列，一般过去时），后接 on the ground。遇到龙卷风时，正确的做法是在低洼处平躺或趴下，所以碎片才会从他头顶上方（overhead）飞过。\n**③ 逐项辨析**：A. lay 躺（lie 的过去式，lie—lay—lain）——主动趴在沟里躲避，符合情境；B. fell 摔倒（fall 的过去式）——表示意外跌倒，而他是主动爬到沟里躲避的；C. beat 敲打、D. hit 击打——都是及物动词，后面要接宾语，语义也不通。只有 A 符合。\n**④ 代入验证**：He scrambled to the ditch and lay on the ground.（他爬进沟里，趴在了地上。）\n**结论**：注意 lay 在这里是 lie（躺）的过去式，不是“放置”的 lay。官方答案：A。",
+          "handout": {
+            "core": "lie（躺）的过去式是 lay：lie—lay—lain。",
+            "trap": "fell 是意外摔倒，而 Jason 是主动趴下躲避。",
+            "vocab": [
+              "scramble v. 爬；攀爬",
+              "lie v. 躺（lie-lay-lain）",
+              "overhead adv. 在头顶上方"
+            ]
+          }
+        },
+        {
+          "id": "60",
+          "stem": "第 60 空：More debris ______ overhead.",
+          "options": [
+            {
+              "key": "A",
+              "text": "flew"
+            },
+            {
+              "key": "B",
+              "text": "dropped"
+            },
+            {
+              "key": "C",
+              "text": "rose"
+            },
+            {
+              "key": "D",
+              "text": "sat"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · fly（飞）的过去式 flew",
+          "analysis": "**① 语境**：Jason 趴在沟里，“More debris ____ overhead.”（更多的碎片在他头顶上方____。）\n**② 空格要求**：动词过去式，与 overhead（在头顶上方）搭配。前文“He was afraid the wind would ... throw him into the air”和“Debris was falling all over the place”说明狂风把碎片卷在空中，碎片是在头顶上方“飞”。\n**③ 逐项辨析**：A. flew 飞（fly 的过去式）——碎片从头顶上方飞过，符合情境；B. dropped 落下——掉落要落到地上或砸到人身上，与 overhead（从头顶上方经过）不搭配；C. rose 升起——碎片不是在头顶上方“升起”；D. sat 坐——碎片不会“坐”。只有 A 符合。\n**④ 代入验证**：More debris flew overhead.（更多的碎片从他头顶上方飞过。）\n**结论**：官方答案：A。",
+          "handout": {
+            "core": "overhead 从头顶上方经过 → flew。",
+            "trap": "dropped 表示往下落，与 overhead 的“掠过上方”不一致。",
+            "vocab": [
+              "fly v. 飞（fly-flew-flown）",
+              "overhead adv. 在头顶上方",
+              "drop v. 落下"
+            ]
+          }
+        },
+        {
+          "id": "61",
+          "stem": "第 61 空：His heart was beating hard, and he was ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "upset"
+            },
+            {
+              "key": "B",
+              "text": "crazy"
+            },
+            {
+              "key": "C",
+              "text": "nervous"
+            },
+            {
+              "key": "D",
+              "text": "strange"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · nervous（前后复现）",
+          "analysis": "**① 语境**：“His heart was beating hard, and he was ____. He had never been in a tornado before.”（他的心怦怦直跳，他很____。他以前从没遇到过龙卷风。）\n**② 空格要求**：形容词作表语，描写人物心情：心跳加速 + 第一次遇到龙卷风 → 紧张、害怕。下一段“Jason slowly raised his head and nervously looked around”中的 nervously 正是 nervous 的副词形式，前后呼应。\n**③ 逐项辨析**：A. upset 心烦的、难过的——侧重因事情不顺而难过，与心跳加速的紧张不符；B. crazy 疯狂的——不合情理；C. nervous 紧张的——与 heart beating hard、后文 nervously 都对应；D. strange 奇怪的——不能描写他此时的心情。只有 C 符合。\n**④ 代入验证**：His heart was beating hard, and he was nervous.（他的心怦怦直跳，非常紧张。）\n**结论**：官方答案：C。",
+          "handout": {
+            "core": "前文 heart beating hard + 后文 nervously → nervous。",
+            "trap": "upset 是“难过、心烦”，不是“紧张”。",
+            "vocab": [
+              "beat v. （心脏）跳动",
+              "nervous adj. 紧张的",
+              "upset adj. 心烦的；难过的"
+            ]
+          }
+        },
+        {
+          "id": "62",
+          "stem": "第 62 空：Jason slowly ______ his head and nervously looked around.",
+          "options": [
+            {
+              "key": "A",
+              "text": "raised"
+            },
+            {
+              "key": "B",
+              "text": "shook"
+            },
+            {
+              "key": "C",
+              "text": "nodded"
+            },
+            {
+              "key": "D",
+              "text": "turned"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · raise one's head",
+          "analysis": "**① 语境**：风停了，巨响也消失了。“Jason slowly ____ his head and nervously looked around.”（Jason 慢慢地____头，紧张地环顾四周。）\n**② 空格要求**：动词过去式，与 his head 搭配。前文他趴在沟里（lay on the ground），要看周围的情况，先得“抬起头”。\n**③ 逐项辨析**：A. raised 抬起——趴着的人先抬头、再环顾四周，与前文衔接；B. shook 摇（头）——表示否定或无奈，不合语境；C. nodded 点（头）——表示同意，不合语境；D. turned 转（头）——他此时还趴在地上，先要抬头，而且后面的 looked around（环顾四周）本身就包含了转头。只有 A 符合。\n**④ 代入验证**：Jason slowly raised his head and nervously looked around.（Jason 慢慢抬起头，紧张地向四周张望。）\n**结论**：官方答案：A。",
+          "handout": {
+            "core": "趴着（lay on the ground）→ 抬头（raised his head）→ 环顾（looked around）。",
+            "trap": "shake / nod one's head 有“摇头 / 点头”的特定含义。",
+            "vocab": [
+              "raise v. 抬起；举起",
+              "look around 环顾四周",
+              "die down 逐渐减弱"
+            ]
+          }
+        },
+        {
+          "id": "63",
+          "stem": "第 63 空：Jason could ______ recognize the buildings in front of him.",
+          "options": [
+            {
+              "key": "A",
+              "text": "almost"
+            },
+            {
+              "key": "B",
+              "text": "hardly"
+            },
+            {
+              "key": "C",
+              "text": "easily"
+            },
+            {
+              "key": "D",
+              "text": "clearly"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "副词辨析 · hardly（几乎不）",
+          "analysis": "**① 语境**：“What he saw was a great mess. Jason could ____ recognize the buildings in front of him.”（他看到的是一片狼藉。Jason ____认出眼前的建筑。）\n**② 空格要求**：副词，修饰 recognize。前一句 a great mess（一片狼藉）说明周围被破坏得面目全非 → 他“几乎认不出来”。\n**③ 逐项辨析**：A. almost 几乎——could almost recognize 意为“差不多能认出”，与一片狼藉的破坏程度不符；B. hardly 几乎不——几乎认不出，与 a great mess 吻合；C. easily 容易地、D. clearly 清楚地——都与“一片狼藉”矛盾。只有 B 符合。\n**④ 代入验证**：Jason could hardly recognize the buildings in front of him.（Jason 几乎认不出眼前的建筑了。）\n**结论**：官方答案：B。",
+          "handout": {
+            "core": "a great mess → could hardly recognize（几乎认不出）。",
+            "trap": "almost（几乎）是肯定意义，hardly（几乎不）是否定意义。",
+            "vocab": [
+              "mess n. 混乱；脏乱",
+              "hardly adv. 几乎不",
+              "recognize v. 认出"
+            ]
+          }
+        },
+        {
+          "id": "64",
+          "stem": "第 64 空：He ______ up and with shaky legs walked into the building, where he saw his dad.",
+          "options": [
+            {
+              "key": "A",
+              "text": "woke"
+            },
+            {
+              "key": "B",
+              "text": "stood"
+            },
+            {
+              "key": "C",
+              "text": "jumped"
+            },
+            {
+              "key": "D",
+              "text": "looked"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "动词短语辨析 · stand up",
+          "analysis": "**① 语境**：“He ____ up and with shaky legs walked into the building, where he saw his dad.”（他____起来，拖着发抖的双腿走进那栋楼，在那里看到了爸爸。）\n**② 空格要求**：动词过去式，与 up 搭配。他之前趴在沟里，要走进楼里，先得“站起来”；with shaky legs（双腿发抖）说明他的动作很吃力。\n**③ 逐项辨析**：A. woke up 醒来——他并没有睡着；B. stood up 站起来——从趴着到站起、再走进楼里，顺理成章；C. jumped up 跳起来——与 shaky legs（腿发抖）矛盾；D. looked up 抬头看——前文已经抬过头（raised his head），而且“抬头看”之后不能直接接“拖着发抖的腿走进楼里”。只有 B 符合。\n**④ 代入验证**：He stood up and with shaky legs walked into the building, where he saw his dad.（他站起身来，拖着发抖的双腿走进那栋楼，在那里看到了爸爸。）\n**结论**：官方答案：B。",
+          "handout": {
+            "core": "趴着 → stood up → walked into the building。",
+            "trap": "jumped up 动作太有力，与 shaky legs 矛盾。",
+            "vocab": [
+              "stand up 站起来",
+              "shaky adj. 颤抖的",
+              "hold sb. in one's arms 把某人抱在怀里"
+            ]
+          }
+        },
+        {
+          "id": "65",
+          "stem": "第 65 空：He did have a ______ to tell!",
+          "options": [
+            {
+              "key": "A",
+              "text": "book"
+            },
+            {
+              "key": "B",
+              "text": "joke"
+            },
+            {
+              "key": "C",
+              "text": "newspaper"
+            },
+            {
+              "key": "D",
+              "text": "story"
+            }
+          ],
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · tell a story",
+          "analysis": "**① 语境**：父子重逢，Jason 松了一口气，坐了下来。“He did have a ____ to tell!”（他确实有一个____可讲了！）\n**② 空格要求**：名词，与 tell 搭配（tell a story 讲故事）。他刚刚亲身经历了一场龙卷风，这段惊险的经历就是一个值得讲给别人听的故事；did 用来加强语气，意为“确实”。\n**③ 逐项辨析**：A. book 书——书是“读”的，不说 tell a book；B. joke 笑话——遭遇龙卷风是惊险的事，不是笑话；C. newspaper 报纸——不能“讲”；D. story 故事——tell a story 是固定搭配，也符合他刚刚的惊险经历。只有 D 符合。\n**④ 代入验证**：He did have a story to tell!（他这回可真有故事可讲了！）\n**结论**：官方答案：D。",
+          "handout": {
+            "core": "tell a story 讲故事；did + 动词原形表示强调。",
+            "trap": "tell a joke 也是搭配，但与惊险的经历不符。",
+            "vocab": [
+              "breathe a sigh of relief 松了一口气",
+              "tell a story 讲故事",
+              "joke n. 笑话"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "完形填空《Jason 遭遇龙卷风》· 记叙文情节与复现线索",
+        "corePoints": [
+          "故事线：反常天气（unusual day、天暗少云、突然巨响）→ 逃生（停车、奔向附近的建筑、与爸爸走散、趴进沟里）→ 风停（抬头、几乎认不出周围的建筑）→ 重逢（站起身、抱住爸爸、有故事可讲）。",
+          "前后复现：55 dad ↔ 后文 saw his dad / I couldn't find you；61 nervous ↔ 后文 nervously looked around。",
+          "动词短语：pick sb. up（卷起）、stand up（站起来）、make one's way to（朝……走去）、die down（逐渐减弱）。",
+          "动作要合乎逻辑：趴在沟里（lay on the ground）→ 抬起头（raised his head）→ 站起来（stood up）；jumped up 与 shaky legs 矛盾。",
+          "副词辨析：suddenly 突然 / quickly 快；hardly 几乎不 / almost 几乎。"
+        ],
+        "vocabulary": [
+          "unusual 不寻常的",
+          "tornado 龙卷风",
+          "realize 意识到",
+          "nearby 附近的",
+          "debris 碎片",
+          "pick up 卷起；拿起",
+          "ditch 沟渠",
+          "lie 躺（lie-lay-lain）",
+          "overhead 在头顶上方",
+          "nervous 紧张的",
+          "die down 逐渐减弱",
+          "mess 混乱",
+          "hardly 几乎不",
+          "recognize 认出",
+          "breathe a sigh of relief 松了一口气"
+        ],
+        "tips": "完形填空先通读全文，把握情节和人物情绪；拿不准的空，到后文找原词、同义词或反义词复现。注意 lie（躺）的过去式是 lay，不要和 lay（放置）混淆。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "Ⅵ. 阅读填空（小明的阅读生活）",
+      "type": "fill",
+      "subtitle": "共10小题，每小题1.5分，满分15分。在空白处填入一个适当的词，或填入括号内单词的正确形式。",
+      "passage": "**A Good Read for a Passionate Reader**\nXiao Ming is a big reader who loves exploring different kinds of books. He ____66____ (develop) a good reading habit for years.\nLast week, he ____67____ (steal) some time from his homework to finish a novel. It is a wonderful ____68____ (history) novel about ancient China. He was so into it that he read ____69____ (secret) under his desk during a math class once.\nXiao Ming also likes fantasy books. His favorite story is about a boy who gets lost in a magical world and has to force ____70____ (he) to be brave. He thinks reading such books can help build up one's imagination day ____71____ day.\nYesterday, his teacher asked him to give ____72____ introduction to a mystery book in class. He chose a story about a detective. \"Have you ever read a mystery novel?\" he asked his classmates. Most of them said yes, ____73____ one girl even shared that she had just finished a science fiction book where aliens planned ____74____ (attack) the earth. While the students ____75____ (talk) about interesting stories, the teacher walked into the classroom. Everyone was excited to exchange thoughts on books.",
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "A Good Read for a Passionate Reader",
+          "zh": "给热情读者的一本好书",
+          "words": [
+            {
+              "w": "read",
+              "pos": "n.",
+              "zh": "读物；阅读（a good read 一本好读的书）"
+            },
+            {
+              "w": "passionate",
+              "pos": "adj.",
+              "zh": "热情的；热爱的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Xiao Ming is a big reader who loves exploring different kinds of books.",
+          "zh": "小明是个爱读书的人，喜欢探索各种各样的书。",
+          "words": [
+            {
+              "w": "reader",
+              "pos": "n.",
+              "zh": "读者（a big reader 爱读书的人）"
+            },
+            {
+              "w": "explore",
+              "pos": "v.",
+              "zh": "探索"
+            },
+            {
+              "w": "different kinds of",
+              "pos": "phr.",
+              "zh": "各种各样的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He [[66|has developed]] a good reading habit for years.",
+          "zh": "多年来，他已经养成了良好的阅读习惯。",
+          "words": [
+            {
+              "w": "develop",
+              "pos": "v.",
+              "zh": "养成；发展"
+            },
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Last week, he [[67|stole]] some time from his homework to finish a novel.",
+          "zh": "上周，他从写作业的时间里“偷”出一些时间，读完了一本小说。",
+          "words": [
+            {
+              "w": "steal",
+              "pos": "v.",
+              "zh": "偷（steal-stole-stolen）"
+            },
+            {
+              "w": "novel",
+              "pos": "n.",
+              "zh": "小说"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It is a wonderful [[68|historical]] novel about ancient China.",
+          "zh": "这是一部关于中国古代的精彩历史小说。",
+          "words": [
+            {
+              "w": "historical",
+              "pos": "adj.",
+              "zh": "历史的；有关历史的"
+            },
+            {
+              "w": "ancient",
+              "pos": "adj.",
+              "zh": "古代的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He was so into it that he read [[69|secretly]] under his desk during a math class once.",
+          "zh": "他太入迷了，有一次在数学课上，他偷偷地在课桌底下看书。",
+          "words": [
+            {
+              "w": "be into sth",
+              "pos": "phr.",
+              "zh": "对……着迷"
+            },
+            {
+              "w": "so ... that ...",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            },
+            {
+              "w": "secretly",
+              "pos": "adv.",
+              "zh": "秘密地；偷偷地"
+            },
+            {
+              "w": "once",
+              "pos": "adv.",
+              "zh": "一次；曾经"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Xiao Ming also likes fantasy books.",
+          "zh": "小明也喜欢奇幻类的书。",
+          "words": [
+            {
+              "w": "fantasy",
+              "pos": "n.",
+              "zh": "幻想；奇幻作品"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "His favorite story is about a boy who gets lost in a magical world and has to force [[70|himself]] to be brave.",
+          "zh": "他最喜欢的故事讲的是一个男孩在魔法世界里迷了路，不得不逼着自己勇敢起来。",
+          "words": [
+            {
+              "w": "get lost",
+              "pos": "phr.",
+              "zh": "迷路"
+            },
+            {
+              "w": "magical",
+              "pos": "adj.",
+              "zh": "有魔力的；神奇的"
+            },
+            {
+              "w": "force sb. to do sth",
+              "pos": "phr.",
+              "zh": "强迫某人做某事"
+            },
+            {
+              "w": "brave",
+              "pos": "adj.",
+              "zh": "勇敢的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He thinks reading such books can help build up one's imagination day [[71|by]] day.",
+          "zh": "他认为读这类书能帮助人一天天地培养想象力。",
+          "words": [
+            {
+              "w": "build up",
+              "pos": "phr.",
+              "zh": "增强；逐步建立"
+            },
+            {
+              "w": "imagination",
+              "pos": "n.",
+              "zh": "想象力"
+            },
+            {
+              "w": "day by day",
+              "pos": "phr.",
+              "zh": "一天天地；逐日"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Yesterday, his teacher asked him to give [[72|an]] introduction to a mystery book in class.",
+          "zh": "昨天，老师让他在课堂上介绍一本推理小说。",
+          "words": [
+            {
+              "w": "give an introduction to",
+              "pos": "phr.",
+              "zh": "对……作介绍"
+            },
+            {
+              "w": "mystery",
+              "pos": "n.",
+              "zh": "推理（悬疑）作品；谜"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "He chose a story about a detective.",
+          "zh": "他选了一个关于侦探的故事。",
+          "words": [
+            {
+              "w": "choose",
+              "pos": "v.",
+              "zh": "选择（choose-chose-chosen）"
+            },
+            {
+              "w": "detective",
+              "pos": "n.",
+              "zh": "侦探"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"Have you ever read a mystery novel?\" he asked his classmates.",
+          "zh": "“你们读过推理小说吗？”他问同学们。",
+          "words": [
+            {
+              "w": "ever",
+              "pos": "adv.",
+              "zh": "曾经"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Most of them said yes, [[73|and]] one girl even shared that she had just finished a science fiction book where aliens planned [[74|to attack]] the earth.",
+          "zh": "大多数同学都说读过，还有一个女孩甚至分享说，她刚读完一本讲外星人计划进攻地球的科幻小说。",
+          "words": [
+            {
+              "w": "science fiction",
+              "pos": "phr.",
+              "zh": "科幻小说"
+            },
+            {
+              "w": "alien",
+              "pos": "n.",
+              "zh": "外星人"
+            },
+            {
+              "w": "plan to do sth",
+              "pos": "phr.",
+              "zh": "计划做某事"
+            },
+            {
+              "w": "attack",
+              "pos": "v.",
+              "zh": "攻击；进攻"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "While the students [[75|were talking]] about interesting stories, the teacher walked into the classroom.",
+          "zh": "学生们正在谈论有趣的故事时，老师走进了教室。",
+          "words": [
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "当……的时候"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Everyone was excited to exchange thoughts on books.",
+          "zh": "大家都很兴奋地交流着对书的看法。",
+          "words": [
+            {
+              "w": "exchange",
+              "pos": "v.",
+              "zh": "交流；交换"
+            },
+            {
+              "w": "thought",
+              "pos": "n.",
+              "zh": "想法；看法"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "66",
+          "stem": "第 66 空：He ______ (develop) a good reading habit for years.",
+          "answer": "has developed",
+          "accept": [
+            "has developed"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 现在完成时（for + 时间段）",
+          "analysis": "**① 句子结构**：主语 He，空格作谓语，宾语是 a good reading habit，for years 是时间状语。\n**② 判断形式**：for years（多年来）是“for + 时间段”，表示动作从过去一直持续到现在 → 用现在完成时 have / has done；主语 He 是第三人称单数 → has；develop 的过去分词是 developed（规则变化）。\n**③ 得出答案**：develop → has developed（现在完成时，第三人称单数）。\n**④ 代入验证**：He has developed a good reading habit for years.（多年来，他已经养成了良好的阅读习惯。）\n**结论**：官方答案：has developed。",
+          "handout": {
+            "core": "for + 时间段 → 现在完成时 has / have done。",
+            "trap": "主语 He 是第三人称单数，用 has 不用 have。",
+            "vocab": [
+              "develop v. 养成；发展",
+              "habit n. 习惯",
+              "for years 多年来"
+            ]
+          }
+        },
+        {
+          "id": "67",
+          "stem": "第 67 空：Last week, he ______ (steal) some time from his homework to finish a novel.",
+          "answer": "stole",
+          "accept": [
+            "stole"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 一般过去时（不规则动词 steal）",
+          "analysis": "**① 句子结构**：主语 he，空格作谓语，宾语是 some time，from his homework 表示“从作业（的时间）里”，to finish a novel 表示目的。\n**② 判断形式**：句首 Last week（上周）是表示过去的时间状语 → 一般过去时；steal 是不规则动词，变化为 steal—stole—stolen，过去式是 stole。\n**③ 得出答案**：steal → stole（不规则动词的过去式）。\n**④ 代入验证**：Last week, he stole some time from his homework to finish a novel.（上周，他从写作业的时间里“偷”出一些时间，读完了一本小说。）\n**结论**：官方答案：stole。",
+          "handout": {
+            "core": "Last week → 一般过去时；steal—stole—stolen。",
+            "trap": "不要写成 stealed 或 stolen。",
+            "vocab": [
+              "steal v. 偷（steal-stole-stolen）",
+              "novel n. 小说",
+              "finish v. 完成"
+            ]
+          }
+        },
+        {
+          "id": "68",
+          "stem": "第 68 空：It is a wonderful ______ (history) novel about ancient China.",
+          "answer": "historical",
+          "accept": [
+            "historical"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 词性转换（名词 → 形容词 historical）",
+          "analysis": "**① 句子结构**：主干是 It is a ... novel；空格位于形容词 wonderful 和名词 novel 之间，修饰 novel，作定语。\n**② 判断形式**：修饰名词要用形容词；history（历史）是名词，形容词是 historical（与历史有关的；历史的），historical novel 意为“历史小说”。注意 historic 意为“有历史意义的；历史上著名的”，不用来表示“历史题材的小说”。\n**③ 得出答案**：history → historical（名词变形容词：去 y，加 -ical）。\n**④ 代入验证**：It is a wonderful historical novel about ancient China.（这是一部关于中国古代的精彩历史小说。）\n**结论**：官方答案：historical。",
+          "handout": {
+            "core": "名词前作定语 → 形容词：history → historical。",
+            "trap": "historic 意为“有历史意义的”，historical novel 才是“历史小说”。",
+            "vocab": [
+              "historical adj. 历史的；有关历史的",
+              "ancient adj. 古代的",
+              "wonderful adj. 精彩的"
+            ]
+          }
+        },
+        {
+          "id": "69",
+          "stem": "第 69 空：He was so into it that he read ______ (secret) under his desk during a math class once.",
+          "answer": "secretly",
+          "accept": [
+            "secretly"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 词性转换（形容词 → 副词 secretly）",
+          "analysis": "**① 句子结构**：主句 He was so into it（他太入迷了），so ... that ... 引导结果状语从句；从句主语 he，谓语 read（过去式，这里不带宾语），空格修饰动词 read。\n**② 判断形式**：修饰动词要用副词；secret（秘密的；秘密）的副词形式是 secretly（秘密地；偷偷地）。\n**③ 得出答案**：secret → secretly（加 -ly 变副词）。\n**④ 代入验证**：He was so into it that he read secretly under his desk during a math class once.（他太入迷了，有一次在数学课上，他偷偷地在课桌底下看书。）\n**结论**：官方答案：secretly。",
+          "handout": {
+            "core": "修饰动词 read → 副词 secretly。",
+            "trap": "read 后面没有宾语，空格不是名词，不能填 secret。",
+            "vocab": [
+              "be into sth. 对……着迷",
+              "so ... that ... 如此……以至于……",
+              "secretly adv. 偷偷地"
+            ]
+          }
+        },
+        {
+          "id": "70",
+          "stem": "第 70 空：... a boy who gets lost in a magical world and has to force ______ (he) to be brave.",
+          "answer": "himself",
+          "accept": [
+            "himself"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 反身代词（force oneself to do）",
+          "analysis": "**① 句子结构**：who 引导定语从句修饰 a boy；从句中 has to force ____ to be brave，force sb. to do sth.（强迫某人做某事）——空格作 force 的宾语。\n**② 判断形式**：强迫的对象就是男孩自己，宾语与主语（a boy）是同一个人 → 用反身代词；he 对应的反身代词是 himself。\n**③ 得出答案**：he → himself（第三人称单数男性反身代词）。\n**④ 代入验证**：His favorite story is about a boy who gets lost in a magical world and has to force himself to be brave.（他最喜欢的故事讲的是一个男孩在魔法世界里迷了路，不得不逼着自己勇敢起来。）\n**结论**：官方答案：himself。",
+          "handout": {
+            "core": "宾语与主语是同一人 → 反身代词：force oneself to do。",
+            "trap": "不要填宾格 him，him 会变成“强迫别人”。",
+            "vocab": [
+              "get lost 迷路",
+              "force sb. to do sth. 强迫某人做某事",
+              "brave adj. 勇敢的"
+            ]
+          }
+        },
+        {
+          "id": "71",
+          "stem": "第 71 空：He thinks reading such books can help build up one's imagination day ______ day.",
+          "answer": "by",
+          "accept": [
+            "by"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 固定搭配 day by day",
+          "analysis": "**① 句子结构**：主干是 He thinks (that) ...；宾语从句中 reading such books 是主语，can help build up one's imagination 是谓语和宾语；空格位于 day ... day 之间，构成时间状语。\n**② 判断形式**：本空没有提示词，考固定搭配。day by day（一天天地；逐日）表示逐渐变化，与 build up（逐步增强）意思吻合。day after day 中的 after 也只是一个词，但它表示“日复一日（重复同样的事）”，常带单调、乏味的意味，不能表达“想象力逐渐增长”。\n**③ 得出答案**：day by day → by。\n**④ 代入验证**：He thinks reading such books can help build up one's imagination day by day.（他认为读这类书能帮助人一天天地培养想象力。）\n**结论**：官方答案：by。",
+          "handout": {
+            "core": "day by day 一天天地（逐渐变化）。",
+            "trap": "day after day 是“日复一日”，强调重复，不表示逐渐增长。",
+            "vocab": [
+              "build up 增强；逐步建立",
+              "imagination n. 想象力",
+              "day by day 一天天地"
+            ]
+          }
+        },
+        {
+          "id": "72",
+          "stem": "第 72 空：Yesterday, his teacher asked him to give ______ introduction to a mystery book in class.",
+          "answer": "an",
+          "accept": [
+            "an"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 不定冠词 an",
+          "analysis": "**① 句子结构**：主干是 his teacher asked him to give ... introduction（ask sb. to do sth.）；空格位于名词 introduction 前，作限定词。\n**② 判断形式**：本空没有提示词，考冠词。introduction（介绍）在这里是可数名词单数，give an introduction to ...（对……作介绍）；这里泛指“做一次介绍”，用不定冠词；introduction 以元音音素开头 → 用 an。\n**③ 得出答案**：单数可数名词 + 泛指 + 元音音素开头 → an。\n**④ 代入验证**：Yesterday, his teacher asked him to give an introduction to a mystery book in class.（昨天，老师让他在课堂上介绍一本推理小说。）\n**结论**：官方答案：an。",
+          "handout": {
+            "core": "give an introduction to ... 对……作介绍。",
+            "trap": "看首字母的读音：introduction 以元音音素开头，用 an 不用 a。",
+            "vocab": [
+              "introduction n. 介绍",
+              "mystery n. 推理（悬疑）作品",
+              "detective n. 侦探"
+            ]
+          }
+        },
+        {
+          "id": "73",
+          "stem": "第 73 空：Most of them said yes, ______ one girl even shared that she had just finished a science fiction book ...",
+          "answer": "and",
+          "accept": [
+            "and"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 并列连词 and（递进）",
+          "analysis": "**① 句子结构**：逗号前后是两个完整的分句：Most of them said yes（他们大多数人说读过）/ one girl even shared that ...（有个女孩甚至分享说……），中间需要一个连词把它们连起来。\n**② 判断形式**：判断两个分句的逻辑关系：前句说大多数同学都读过推理小说，后句用 even（甚至）引出更进一步的情况——一个女孩还分享了自己刚读完的科幻小说。后句是顺着“大家都爱读书”的话题再进一步，不是与前句相反，所以不用表示转折的 but，而用表示并列、递进的 and。\n**③ 得出答案**：and（并列连词）。\n**④ 代入验证**：Most of them said yes, and one girl even shared that she had just finished a science fiction book where aliens planned to attack the earth.（大多数同学都说读过，还有一个女孩甚至分享说，她刚读完一本讲外星人计划进攻地球的科幻小说。）\n**结论**：官方答案：and。",
+          "handout": {
+            "core": "两个分句之间要用连词；顺承、递进用 and。",
+            "trap": "even 引出的是“更进一步”，不是转折，不要填 but。",
+            "vocab": [
+              "science fiction 科幻小说",
+              "alien n. 外星人",
+              "even adv. 甚至"
+            ]
+          }
+        },
+        {
+          "id": "74",
+          "stem": "第 74 空：... a science fiction book where aliens planned ______ (attack) the earth.",
+          "answer": "to attack",
+          "accept": [
+            "to attack"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 非谓语（plan to do）",
+          "analysis": "**① 句子结构**：where 引导定语从句，修饰 a science fiction book；从句主语 aliens，谓语 planned，空格作 planned 的宾语。\n**② 判断形式**：plan to do sth.（计划做某事）：plan 后面接动词不定式作宾语 → to + 动词原形。\n**③ 得出答案**：attack → to attack（动词不定式）。\n**④ 代入验证**：... a science fiction book where aliens planned to attack the earth.（……一本讲外星人计划进攻地球的科幻小说。）\n**结论**：官方答案：to attack。",
+          "handout": {
+            "core": "plan to do sth. 计划做某事。",
+            "trap": "planned 已经是谓语，空格不能再填过去式 attacked。",
+            "vocab": [
+              "plan to do sth. 计划做某事",
+              "attack v. 攻击；进攻",
+              "earth n. 地球"
+            ]
+          }
+        },
+        {
+          "id": "75",
+          "stem": "第 75 空：While the students ______ (talk) about interesting stories, the teacher walked into the classroom.",
+          "answer": "were talking",
+          "accept": [
+            "were talking"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "阅读填空 · 过去进行时（while 从句）",
+          "analysis": "**① 句子结构**：While 引导时间状语从句，主语 the students，空格作谓语；主句是 the teacher walked into the classroom。\n**② 判断形式**：主句 walked 是一般过去时，表示一个短暂的动作；while 从句表示“老师走进来的时候，学生们正在做的事”，是持续的背景动作 → 用过去进行时 was / were doing；主语 the students 是复数 → were。\n**③ 得出答案**：talk → were talking（过去进行时，复数）。\n**④ 代入验证**：While the students were talking about interesting stories, the teacher walked into the classroom.（学生们正在谈论有趣的故事时，老师走进了教室。）\n**结论**：官方答案：were talking。",
+          "handout": {
+            "core": "while + 过去进行时（持续）+ 主句一般过去时（短暂）。",
+            "trap": "主语 students 是复数，用 were 不用 was。",
+            "vocab": [
+              "while conj. 当……的时候",
+              "talk about 谈论",
+              "exchange thoughts 交流想法"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "阅读填空《小明的阅读生活》· 十空语法考点",
+        "corePoints": [
+          "动词时态（66 / 67 / 75）：for years → 现在完成时 has developed；Last week → 一般过去时 stole（不规则变化）；while 从句 + 主句一般过去时 → 过去进行时 were talking。",
+          "非谓语（74）：plan to do sth. → to attack。",
+          "词性转换（68 / 69）：修饰名词用形容词 historical；修饰动词用副词 secretly。",
+          "代词（70）：force oneself to do sth.，宾语与主语是同一人 → 反身代词 himself。",
+          "无提示词（71 / 72 / 73）：固定搭配 day by day；元音音素开头的单数可数名词前用 an；顺承、递进用 and。"
+        ],
+        "vocabulary": [
+          "develop a habit 养成习惯",
+          "steal 偷（stole-stolen）",
+          "novel 小说",
+          "historical 历史的",
+          "be into 对……着迷",
+          "secretly 偷偷地",
+          "fantasy 奇幻作品",
+          "force oneself to do 强迫自己做",
+          "imagination 想象力",
+          "day by day 一天天地",
+          "give an introduction to 介绍",
+          "mystery 推理（悬疑）作品",
+          "detective 侦探",
+          "science fiction 科幻小说",
+          "alien 外星人"
+        ],
+        "tips": "有提示词先判断词性，再判断形式（时态、单复数、比较级、非谓语）；没有提示词就从冠词、介词、连词、代词四类中考虑。做完后把答案代回原句通读一遍。"
+      }
+    },
+    {
+      "id": "sec-6-g0",
+      "title": "Ⅶ. 书面表达 · 第一节 汉译英（76–85 题）",
+      "type": "fill",
+      "subtitle": "共10小题，每小题2分，满分20分。把下列句子翻译成英语。",
+      "questions": [
+        {
+          "id": "76",
+          "stem": "汉译英：我们通常只说“你好”或者握手。",
+          "answer": "We usually just say \"hello\" or shake hands.",
+          "accept": [
+            "We usually just say \"hello\" or shake hands.",
+            "We usually just say “hello” or shake hands.",
+            "We usually just say 'hello' or shake hands.",
+            "We usually just say hello or shake hands.",
+            "We usually only say \"hello\" or shake hands.",
+            "We usually only say “hello” or shake hands.",
+            "We usually only say 'hello' or shake hands.",
+            "We usually only say hello or shake hands.",
+            "We normally just say \"hello\" or shake hands.",
+            "We normally just say “hello” or shake hands.",
+            "We normally just say 'hello' or shake hands.",
+            "We normally just say hello or shake hands.",
+            "We normally only say \"hello\" or shake hands.",
+            "We normally only say “hello” or shake hands.",
+            "We normally only say 'hello' or shake hands.",
+            "We normally only say hello or shake hands."
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · 一般现在时 + 频度副词（shake hands）",
+          "analysis": "**① 拆分句意**：主语“我们”= We；“通常”= usually；“只”= just / only；“说‘你好’”= say \"hello\"；“或者握手”= or shake hands。\n**② 句型与时态**：讲平时的习惯做法 → 一般现在时，主语 We 后谓语用动词原形 say、shake；频度副词 usually 和 just 放在实义动词 say 之前；say \"hello\" 与 shake hands 由 or 连接，共用主语 We。“握手”是两个人的手，shake hands 中 hands 要用复数。\n**③ 参考表达**：We usually just say \"hello\" or shake hands. / We usually only say \"hello\" or shake hands.\n官方参考答案：We usually just say \"hello\" or shake hands.",
+          "handout": {
+            "core": "习惯做法 → 一般现在时；usually just + 动词原形。",
+            "trap": "shake hands 中 hands 必须用复数。",
+            "vocab": [
+              "usually adv. 通常",
+              "shake hands 握手",
+              "just adv. 只；仅仅"
+            ]
+          }
+        },
+        {
+          "id": "77",
+          "stem": "汉译英：这么倒霉的一天，竟还有这等好运！",
+          "answer": "What luck on my unlucky day!",
+          "accept": [
+            "What luck on my unlucky day!",
+            "What good luck on my unlucky day!",
+            "What luck on such an unlucky day!",
+            "What good luck on such an unlucky day!",
+            "What luck on this unlucky day!",
+            "What good luck on this unlucky day!"
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · What 引导的感叹句（不可数名词 luck）",
+          "analysis": "**① 拆分句意**：这是一个感叹句。核心意思“竟有这等好运！”= What luck!；“在这么倒霉的一天”= on my unlucky day（unlucky 不幸的、倒霉的）。\n**② 句型与时态**：What 引导的感叹句结构：What + (a / an) + (形容词) + 名词 (+ 主语 + 谓语)!。luck（运气）是不可数名词，前面不加 a，What luck! 意为“运气真好！”；表示“在某一天”用介词 on；luck（好运）与 unlucky（倒霉的）前后形成对照。\n**③ 参考表达**：What luck on my unlucky day! / What good luck on my unlucky day! / What luck on such an unlucky day!\n官方参考答案：What luck on my unlucky day!",
+          "handout": {
+            "core": "What + 不可数名词！：What luck!",
+            "trap": "luck 是不可数名词，不能说 What a luck。",
+            "vocab": [
+              "luck n. 运气",
+              "unlucky adj. 不幸的；倒霉的",
+              "What + n.! 多么……啊！"
+            ]
+          }
+        },
+        {
+          "id": "78",
+          "stem": "汉译英：下大雪的时候，你正在做什么？",
+          "answer": "What were you doing when it snowed heavily?",
+          "accept": [
+            "What were you doing when it snowed heavily?",
+            "What were you doing when it was snowing heavily?",
+            "What were you doing when it snowed hard?",
+            "What were you doing when it was snowing hard?",
+            "What were you doing while it was snowing heavily?",
+            "What were you doing while it was snowing hard?",
+            "What were you doing when there was a heavy snow?",
+            "What were you doing when the heavy snow came?",
+            "When it snowed heavily, what were you doing?",
+            "When it was snowing heavily, what were you doing?",
+            "When it snowed hard, what were you doing?",
+            "While it was snowing heavily, what were you doing?"
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · 过去进行时 + when 从句",
+          "analysis": "**① 拆分句意**：主句“你正在做什么”= What were you doing；从句“下大雪的时候”= when it snowed heavily。\n**② 句型与时态**：问过去某一时刻正在进行的动作 → 过去进行时 was / were doing，主语 you 用 were，特殊疑问句语序为 What + were + you + doing；when 引导时间状语从句，用一般过去时说明“下大雪”这一时间；表示天气用 it 作主语，“雪下得大”用副词 heavily 修饰动词 snow（也可以说 snowed hard），不能说 big。\n**③ 参考表达**：What were you doing when it snowed heavily? / What were you doing when it was snowing heavily? / When it snowed heavily, what were you doing?\n官方参考答案：What were you doing when it snowed heavily?",
+          "handout": {
+            "core": "“……的时候你正在做什么”→ What were you doing when ...?",
+            "trap": "“下大雪”用 snow heavily，副词修饰动词，不能说 snow big。",
+            "vocab": [
+              "snow heavily 下大雪",
+              "when conj. 当……时",
+              "past continuous 过去进行时"
+            ]
+          }
+        },
+        {
+          "id": "79",
+          "stem": "汉译英：准时或晚到几分钟都是正常的。",
+          "answer": "It's normal to be on time or a few minutes late.",
+          "accept": [
+            "It's normal to be on time or a few minutes late.",
+            "It is normal to be on time or a few minutes late.",
+            "It's normal to be on time or be a few minutes late.",
+            "It is normal to be on time or be a few minutes late.",
+            "It's normal to arrive on time or a few minutes late.",
+            "It is normal to arrive on time or a few minutes late.",
+            "It's normal to come on time or a few minutes late.",
+            "It is normal to come on time or a few minutes late.",
+            "Being on time or a few minutes late is normal.",
+            "It's normal to be on time or to be a few minutes late.",
+            "It is normal to be on time or to be a few minutes late."
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · It's + adj. + to do（形式主语）",
+          "analysis": "**① 拆分句意**：“……是正常的”= It's normal ...；“准时”= be on time；“晚到几分钟”= be a few minutes late。\n**② 句型与时态**：用句型 It is + 形容词 + to do sth.（做某事是……的），it 是形式主语，真正的主语是后面的不定式 to be on time or a few minutes late；“几分钟”= a few minutes（a few 修饰可数名词复数）；表示“晚了多长时间”，把时间放在 late 前面：a few minutes late。\n**③ 参考表达**：It's normal to be on time or a few minutes late. / It is normal to arrive on time or a few minutes late. / Being on time or a few minutes late is normal.\n官方参考答案：It's normal to be on time or a few minutes late.",
+          "handout": {
+            "core": "It's + adj. + to do sth.：it 是形式主语。",
+            "trap": "“晚到几分钟”= a few minutes late，时间段放在 late 前面。",
+            "vocab": [
+              "normal adj. 正常的",
+              "on time 准时",
+              "a few minutes late 晚几分钟"
+            ]
+          }
+        },
+        {
+          "id": "80",
+          "stem": "汉译英：我担心自己会做蠢事。",
+          "answer": "I'm worried about doing something silly.",
+          "accept": [
+            "I'm worried about doing something silly.",
+            "I am worried about doing something silly.",
+            "I'm worried about doing something stupid.",
+            "I am worried about doing something stupid.",
+            "I'm worried that I will do something silly.",
+            "I am worried that I will do something silly.",
+            "I'm worried that I'll do something silly.",
+            "I'm worried I'll do something silly.",
+            "I'm worried I will do something silly.",
+            "I am worried I will do something silly.",
+            "I worry about doing something silly.",
+            "I worry that I will do something silly.",
+            "I worry that I'll do something silly.",
+            "I'm worried that I might do something silly.",
+            "I'm worried I might do something silly."
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · be worried about doing（不定代词 + 形容词）",
+          "analysis": "**① 拆分句意**：“我担心……”= I'm worried about ...；“做蠢事”= do something silly。\n**② 句型与时态**：be worried about + 名词 / 动名词（担心……）：介词 about 后面接动词要用 -ing 形式 → doing；形容词修饰 something、anything 等不定代词时要放在后面：something silly（愚蠢的事）。也可以用宾语从句：I'm worried (that) I will do something silly。\n**③ 参考表达**：I'm worried about doing something silly. / I'm worried that I will do something silly. / I worry about doing something silly.\n官方参考答案：I'm worried about doing something silly.",
+          "handout": {
+            "core": "be worried about doing sth.；something + 形容词。",
+            "trap": "不能写成 silly something，形容词要后置。",
+            "vocab": [
+              "be worried about 担心",
+              "silly adj. 愚蠢的",
+              "something pron. 某事"
+            ]
+          }
+        },
+        {
+          "id": "81",
+          "stem": "汉译英：Peter 曾经听说过这本书吗？",
+          "answer": "Has Peter ever heard of this book?",
+          "accept": [
+            "Has Peter ever heard of this book?",
+            "Has Peter ever heard about this book?",
+            "Has Peter heard of this book before?",
+            "Has Peter heard about this book before?",
+            "Has Peter ever heard of the book?",
+            "Has Peter ever heard about the book?"
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · 现在完成时一般疑问句（ever + hear of）",
+          "analysis": "**① 拆分句意**：“曾经……过”表示经历，用 ever；“听说”= hear of；“这本书”= this book。\n**② 句型与时态**：询问到现在为止的经历 → 现在完成时 have / has done；主语 Peter 是第三人称单数，一般疑问句把 has 提到句首：Has + 主语 + ever + 过去分词 ...?；hear 的过去分词是 heard（hear—heard—heard）。\n**③ 参考表达**：Has Peter ever heard of this book? / Has Peter ever heard about this book?\n官方参考答案：Has Peter ever heard of this book?",
+          "handout": {
+            "core": "曾经……过 → Has / Have + 主语 + ever + done?",
+            "trap": "主语 Peter 是第三人称单数，用 Has 不用 Have。",
+            "vocab": [
+              "hear of 听说",
+              "ever adv. 曾经",
+              "heard（hear 的过去分词）"
+            ]
+          }
+        },
+        {
+          "id": "82",
+          "stem": "汉译英：他在博物馆做志愿者多久了？",
+          "answer": "How long has he been a volunteer at the museum?",
+          "accept": [
+            "How long has he been a volunteer at the museum?",
+            "How long has he been a volunteer in the museum?",
+            "How long has he worked as a volunteer at the museum?",
+            "How long has he worked as a volunteer in the museum?",
+            "How long has he volunteered at the museum?",
+            "How long has he volunteered in the museum?",
+            "How long has he been volunteering at the museum?",
+            "How long has he been volunteering in the museum?",
+            "How long has he been working as a volunteer at the museum?",
+            "How long has he been working as a volunteer in the museum?"
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · How long + 现在完成时（延续性动词）",
+          "analysis": "**① 拆分句意**：“多久了”= How long；“做志愿者”= be a volunteer / work as a volunteer；“在博物馆”= at the museum。\n**② 句型与时态**：“做……多久了”指从过去持续到现在的状态 → 现在完成时，用 How long 提问：How long + has + 主语 + 过去分词 ...?；与 How long 连用的必须是延续性动词，be（是）的过去分词 been 可以表示持续的状态，也可以说 worked as a volunteer（担任志愿者），或者直接用动词 volunteered。\n**③ 参考表达**：How long has he been a volunteer at the museum? / How long has he worked as a volunteer at the museum? / How long has he volunteered at the museum?\n官方参考答案：How long has he worked as / been a volunteer at the museum?（两种说法都正确）",
+          "handout": {
+            "core": "How long + has / have + 主语 + 延续性动词的过去分词？",
+            "trap": "与 How long 连用不能用短暂性动词，如不能说 How long has he become a volunteer。",
+            "vocab": [
+              "How long 多长时间",
+              "volunteer n. 志愿者；v. 自愿做",
+              "work as 担任"
+            ]
+          }
+        },
+        {
+          "id": "83",
+          "stem": "汉译英：一个人可以被毁灭，但绝不能被打败。",
+          "answer": "A man can be destroyed but not defeated.",
+          "accept": [
+            "A man can be destroyed but not defeated.",
+            "A man can be destroyed, but not defeated.",
+            "A man can be destroyed but never defeated.",
+            "A man can be destroyed, but never defeated.",
+            "A man can be destroyed but can't be defeated.",
+            "A man can be destroyed, but can't be defeated.",
+            "A man can be destroyed but cannot be defeated.",
+            "A man can be destroyed, but cannot be defeated.",
+            "A man can be destroyed but he can never be defeated.",
+            "A man can be destroyed, but he can never be defeated.",
+            "A man can be destroyed but he can't be defeated.",
+            "A man can be destroyed, but he can't be defeated.",
+            "A man can be destroyed but can never be defeated.",
+            "A man can be destroyed, but can never be defeated."
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · 情态动词的被动语态（can be done）",
+          "analysis": "**① 拆分句意**：这是海明威小说《老人与海》中的名句。“一个人”= A man；“可以被毁灭”= can be destroyed；“但不能被打败”= but not defeated。\n**② 句型与时态**：含情态动词的被动语态：can be + 过去分词；destroy（毁灭）→ destroyed，defeat（打败）→ defeated。but 连接两个并列的部分，后半句省略了与前面相同的 can be，只保留 not defeated，简洁有力；也可以把后半句写完整：but he can never be defeated。\n**③ 参考表达**：A man can be destroyed but not defeated. / A man can be destroyed, but he can never be defeated.\n官方参考答案：A man can be destroyed but not defeated.",
+          "handout": {
+            "core": "情态动词的被动语态：can be + 过去分词。",
+            "trap": "destroy、defeat 都要用过去分词 destroyed、defeated。",
+            "vocab": [
+              "destroy v. 毁灭；摧毁",
+              "defeat v. 打败",
+              "The Old Man and the Sea《老人与海》"
+            ]
+          }
+        },
+        {
+          "id": "84",
+          "stem": "汉译英：我的一个朋友已经在这里做了很长时间志愿工作了。",
+          "answer": "One of my friends has volunteered here for a long time.",
+          "accept": [
+            "One of my friends has volunteered here for a long time.",
+            "One of my friends has been volunteering here for a long time.",
+            "One of my friends has been a volunteer here for a long time.",
+            "One of my friends has worked as a volunteer here for a long time.",
+            "One of my friends has done volunteer work here for a long time.",
+            "A friend of mine has volunteered here for a long time.",
+            "A friend of mine has been volunteering here for a long time.",
+            "A friend of mine has been a volunteer here for a long time.",
+            "A friend of mine has worked as a volunteer here for a long time.",
+            "A friend of mine has done volunteer work here for a long time."
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · 现在完成时 + for a long time（one of + 复数名词）",
+          "analysis": "**① 拆分句意**：“我的一个朋友”= One of my friends（也可以说 A friend of mine）；“做志愿工作”= volunteer（动词）；“在这里”= here；“很长时间了”= for a long time。\n**② 句型与时态**：“已经做了很长时间”表示从过去持续到现在 → 现在完成时 + for a long time；“One of + 名词复数”作主语时，谓语动词与 one 保持一致，用单数 has；volunteer 作动词时意为“自愿做；做志愿者”，过去分词是 volunteered。\n**③ 参考表达**：One of my friends has volunteered here for a long time. / A friend of mine has volunteered here for a long time. / One of my friends has been a volunteer here for a long time.\n官方参考答案：One of my friends has volunteered here for a long time.",
+          "handout": {
+            "core": "One of + 复数名词 作主语 → 谓语用单数 has。",
+            "trap": "one of 后面的 friends 要用复数，但谓语用 has。",
+            "vocab": [
+              "one of …之一",
+              "volunteer v. 做志愿者",
+              "for a long time 很长时间"
+            ]
+          }
+        },
+        {
+          "id": "85",
+          "stem": "汉译英：我们正开车回家的时候，大风开始刮起来了。",
+          "answer": "We were driving home when the strong winds started.",
+          "accept": [
+            "We were driving home when the strong winds started.",
+            "We were driving home when the strong wind started.",
+            "We were driving home when the strong winds began.",
+            "We were driving home when the strong wind began.",
+            "We were driving home when the strong winds started to blow.",
+            "We were driving home when the strong wind started to blow.",
+            "We were driving home when the strong wind began to blow.",
+            "We were driving home when the strong winds began to blow.",
+            "We were driving home when a strong wind started to blow.",
+            "We were driving home when a strong wind began to blow.",
+            "While we were driving home, the strong winds started.",
+            "While we were driving home, the strong wind started to blow.",
+            "While we were driving home, the strong wind began to blow."
+          ],
+          "score": 2,
+          "knowledgePoint": "汉译英 · 过去进行时 + when（正在做 A 时 B 发生了）",
+          "analysis": "**① 拆分句意**：“我们正开车回家”= We were driving home；“……的时候，大风开始刮起来了”= when the strong winds started。\n**② 句型与时态**：“正在做 A 的时候，B 发生了”→ 表示持续背景的动作用过去进行时（were driving），表示突然发生的短暂动作用一般过去时（started），when 引导后者；drive home 中的 home 是副词，前面不加 to；“大风”用 strong winds，不用 big。也可以用 while 引导进行的动作：While we were driving home, the strong winds started.\n**③ 参考表达**：We were driving home when the strong winds started. / We were driving home when the strong wind began to blow. / While we were driving home, the strong winds started.\n官方参考答案：We were driving home when the strong winds started.",
+          "handout": {
+            "core": "主句过去进行时（背景）+ when 从句一般过去时（突发）。",
+            "trap": "drive home 中 home 是副词，不能写成 drive to home。",
+            "vocab": [
+              "drive home 开车回家",
+              "strong wind 大风",
+              "start v. 开始"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "汉译英 10 句 · 时态与句型翻译技巧",
+        "corePoints": [
+          "三步法：① 找主干（谁 + 做什么）；② 定时态（看“正……的时候”“已经……了”“曾经……过”等时间信号）；③ 套句型、查细节（单复数、冠词、介词、标点）。",
+          "过去进行时 + when（78 / 85）：正在做 A 时（were doing），B 突然发生（一般过去时）。",
+          "现在完成时（81 / 82 / 84）：曾经……过 → Has ... ever done?；……多久了 → How long has ... been ...?；已经做了很长时间 → has done ... for a long time。",
+          "常用句型：It's + adj. + to do（79）；be worried about doing（80）；What + 不可数名词的感叹句（77）；含情态动词的被动语态 can be done（83）。",
+          "细节：shake hands 用复数；something silly 形容词后置；One of my friends 作主语时谓语用单数 has。"
+        ],
+        "vocabulary": [
+          "shake hands 握手",
+          "luck 运气",
+          "unlucky 倒霉的",
+          "snow heavily 下大雪",
+          "normal 正常的",
+          "on time 准时",
+          "be worried about 担心",
+          "silly 愚蠢的",
+          "hear of 听说",
+          "volunteer 志愿者；做志愿者",
+          "destroy 毁灭",
+          "defeat 打败",
+          "strong wind 大风"
+        ],
+        "tips": "本站已收录多种常见的正确译法用于自动判分；如果你的译文意思正确却被判错，请对照参考答案检查时态、单复数和介词。"
+      }
+    },
+    {
+      "id": "sec-6-g1",
+      "title": "Ⅶ. 书面表达 · 第二节 作文（博览会英语志愿者自荐信）",
+      "type": "writing",
+      "subtitle": "满分25分 · 词数100左右（开头和结尾已给出，不计入总词数）",
+      "passage": "假定你是李华，你在网上得知会展中心将在 7 月举办一场国际文化博览会，正在招募英语志愿者。请你给会展中心负责外事工作的 Mr. White 写一封英文自荐信，内容包括：1. 擅长英语；2. 善于沟通；3. 有相关经历。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：博览会 exposition；申请 apply to\n开头已给出：Dear Mr. White, I'm writing to apply to be a volunteer for the coming exposition. ...... 结尾已给出：I'm looking forward to your reply. Yours, Li Hua",
+      "modelEssay": "Dear Mr. White,\n    I'm writing to apply to be a volunteer for the coming exposition.\n    I'm a middle school student and will graduate this June. I like English and I learn it quite well. I won first prize in the school English speech competition held last year. Besides, I'm outgoing, helpful and good at communicating with others. Last summer, I worked as a volunteer in a museum. I helped the foreign visitors to know more about China and learn a lot about Chinese culture, such as Chinese art, music and so on. I did a good job.\n    If I get the chance, I promise I will offer the best service. Wish the international culture exposition a great success. I'm looking forward to your reply.\nYours,\nLi Hua",
+      "translation": [
+        {
+          "para": 1,
+          "en": "Dear Mr. White,",
+          "zh": "亲爱的 White 先生：",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I'm writing to apply to be a volunteer for the coming exposition.",
+          "zh": "我写信是想申请成为即将举办的博览会的志愿者。",
+          "words": [
+            {
+              "w": "apply to do sth",
+              "pos": "phr.",
+              "zh": "申请做某事"
+            },
+            {
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
+            },
+            {
+              "w": "coming",
+              "pos": "adj.",
+              "zh": "即将到来的"
+            },
+            {
+              "w": "exposition",
+              "pos": "n.",
+              "zh": "博览会"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I'm a middle school student and will graduate this June.",
+          "zh": "我是一名中学生，今年六月就要毕业了。",
+          "words": [
+            {
+              "w": "middle school",
+              "pos": "phr.",
+              "zh": "中学"
+            },
+            {
+              "w": "graduate",
+              "pos": "v.",
+              "zh": "毕业"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I like English and I learn it quite well.",
+          "zh": "我喜欢英语，而且学得相当好。",
+          "words": [
+            {
+              "w": "quite",
+              "pos": "adv.",
+              "zh": "相当；十分"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I won first prize in the school English speech competition held last year.",
+          "zh": "在去年举办的学校英语演讲比赛中，我获得了一等奖。",
+          "words": [
+            {
+              "w": "win first prize",
+              "pos": "phr.",
+              "zh": "获得一等奖"
+            },
+            {
+              "w": "speech",
+              "pos": "n.",
+              "zh": "演讲"
+            },
+            {
+              "w": "competition",
+              "pos": "n.",
+              "zh": "比赛；竞赛"
+            },
+            {
+              "w": "hold",
+              "pos": "v.",
+              "zh": "举办（hold-held-held）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Besides, I'm outgoing, helpful and good at communicating with others.",
+          "zh": "此外，我性格外向，乐于助人，善于与人沟通。",
+          "words": [
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外"
+            },
+            {
+              "w": "outgoing",
+              "pos": "adj.",
+              "zh": "外向的"
+            },
+            {
+              "w": "helpful",
+              "pos": "adj.",
+              "zh": "乐于助人的"
+            },
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            },
+            {
+              "w": "communicate with",
+              "pos": "phr.",
+              "zh": "与……交流"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Last summer, I worked as a volunteer in a museum.",
+          "zh": "去年夏天，我在一家博物馆做过志愿者。",
+          "words": [
+            {
+              "w": "work as",
+              "pos": "phr.",
+              "zh": "担任；做……工作"
+            },
+            {
+              "w": "museum",
+              "pos": "n.",
+              "zh": "博物馆"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I helped the foreign visitors to know more about China and learn a lot about Chinese culture, such as Chinese art, music and so on.",
+          "zh": "我帮助外国游客更多地了解中国，学到很多关于中国文化的知识，比如中国的艺术、音乐等等。",
+          "words": [
+            {
+              "w": "help sb. (to) do sth",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
+            },
+            {
+              "w": "foreign",
+              "pos": "adj.",
+              "zh": "外国的"
+            },
+            {
+              "w": "visitor",
+              "pos": "n.",
+              "zh": "游客；参观者"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "and so on",
+              "pos": "phr.",
+              "zh": "等等"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I did a good job.",
+          "zh": "我做得很好。",
+          "words": [
+            {
+              "w": "do a good job",
+              "pos": "phr.",
+              "zh": "干得好"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If I get the chance, I promise I will offer the best service.",
+          "zh": "如果我能得到这次机会，我保证会提供最好的服务。",
+          "words": [
+            {
+              "w": "chance",
+              "pos": "n.",
+              "zh": "机会"
+            },
+            {
+              "w": "promise",
+              "pos": "v.",
+              "zh": "保证；承诺"
+            },
+            {
+              "w": "offer",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "service",
+              "pos": "n.",
+              "zh": "服务"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Wish the international culture exposition a great success.",
+          "zh": "预祝国际文化博览会取得圆满成功。",
+          "words": [
+            {
+              "w": "wish sb./sth. sth.",
+              "pos": "phr.",
+              "zh": "祝愿……"
+            },
+            {
+              "w": "international",
+              "pos": "adj.",
+              "zh": "国际的"
+            },
+            {
+              "w": "success",
+              "pos": "n.",
+              "zh": "成功"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I'm looking forward to your reply.",
+          "zh": "期待您的回复。",
+          "words": [
+            {
+              "w": "look forward to",
+              "pos": "phr.",
+              "zh": "期待；盼望"
+            },
+            {
+              "w": "reply",
+              "pos": "n.",
+              "zh": "回复；答复"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Yours,",
+          "zh": "您真诚的，",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Li Hua",
+          "zh": "李华",
+          "words": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "86",
+          "stem": "假定你是李华，你在网上得知会展中心将在 7 月举办一场国际文化博览会，正在招募英语志愿者。请你给会展中心负责外事工作的 Mr. White 写一封英文自荐信，内容包括：1. 擅长英语；2. 善于沟通；3. 有相关经历。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：博览会 exposition；申请 apply to\n开头已给出：Dear Mr. White, I'm writing to apply to be a volunteer for the coming exposition. ...... 结尾已给出：I'm looking forward to your reply. Yours, Li Hua",
+          "answer": "Dear Mr. White,\n    I'm writing to apply to be a volunteer for the coming exposition.\n    I'm a middle school student and will graduate this June. I like English and I learn it quite well. I won first prize in the school English speech competition held last year. Besides, I'm outgoing, helpful and good at communicating with others. Last summer, I worked as a volunteer in a museum. I helped the foreign visitors to know more about China and learn a lot about Chinese culture, such as Chinese art, music and so on. I did a good job.\n    If I get the chance, I promise I will offer the best service. Wish the international culture exposition a great success. I'm looking forward to your reply.\nYours,\nLi Hua",
+          "score": 25
+        }
+      ],
+      "handout": {
+        "title": "书面表达《志愿者自荐信》· 审题、结构与高分句型",
+        "corePoints": [
+          "审题：文体是自荐信（申请信），写给负责外事工作的 Mr. White；以第一人称 I 为主，介绍自己用一般现在时，讲过去的经历用一般过去时。三个要点缺一不可：① 擅长英语；② 善于沟通；③ 有相关经历。",
+          "结构：开头（已给出，说明写信目的）→ 主体（个人情况 + 英语能力 + 沟通能力 + 志愿经历，用 Besides、Last summer 等衔接）→ 结尾（表决心、送祝愿，接已给出的 I'm looking forward to your reply.）。",
+          "范文亮点：用获奖事实证明英语好（won first prize in the school English speech competition held last year）；一句话写全性格优势（outgoing, helpful and good at communicating with others）；用去年夏天在博物馆做志愿者的经历回应要点 3，并用 such as ... and so on 补充细节。",
+          "高分句型：I'm writing to apply to be ... / I'm good at communicating with others. / Besides, ... / I worked as a volunteer in ... / If I get the chance, I promise I will ... / I'm looking forward to your reply.",
+          "注意：开头和结尾已给出，不计入词数，主体部分控制在 100 词左右；文中不得出现真实的姓名、校名，落款用 Li Hua。"
+        ],
+        "vocabulary": [
+          "apply to do 申请做",
+          "volunteer 志愿者",
+          "exposition 博览会",
+          "graduate 毕业",
+          "speech competition 演讲比赛",
+          "win first prize 获得一等奖",
+          "outgoing 外向的",
+          "helpful 乐于助人的",
+          "communicate with 与……交流",
+          "foreign visitors 外国游客",
+          "offer the best service 提供最好的服务",
+          "look forward to 期待",
+          "reply 回复"
+        ],
+        "tips": "自荐信要“用事实说话”：每个要点最好配一个具体的例子（比赛获奖、志愿经历），比只说“I'm good at English”更有说服力；结尾表决心（I promise ...）能给阅卷老师留下好印象。"
+      }
     }
   ]
 });
