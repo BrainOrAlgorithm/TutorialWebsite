@@ -1,0 +1,1982 @@
+[
+ {
+  "kind": "w",
+  "key": "update",
+  "text": "update.",
+  "asr": "Next word. Update.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "be-closed-for-repairs",
+  "text": "be closed for repairs.",
+  "asr": "Next word, be closed for repairs.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7224
+ },
+ {
+  "kind": "w",
+  "key": "stay-the-same",
+  "text": "stay the same.",
+  "asr": "Next word, stay the same.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "noon",
+  "text": "noon.",
+  "asr": "Next word. Noon.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "stay-at-home",
+  "text": "stay at home.",
+  "asr": "Next word, stay at home.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "11-year-old",
+  "text": "11-year-old.",
+  "asr": "Next word, 11-year-old.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "instant",
+  "text": "instant.",
+  "asr": "Next word, instant.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "do-business",
+  "text": "do business.",
+  "asr": "Next word, do business.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "sell-sth-for",
+  "text": "sell something for.",
+  "asr": "Next word, sell something for.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "walk-up-to",
+  "text": "walk up to.",
+  "asr": "Next word, walk up to.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "move-on-to",
+  "text": "move on to.",
+  "asr": "Next word, move on to.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "minute",
+  "text": "minute.",
+  "asr": "Next word, minute.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "picky",
+  "text": "picky.",
+  "asr": "Next word, picky.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "be-careful-with",
+  "text": "be careful with.",
+  "asr": "Next word. Be careful with.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "keep-sth-for-sb",
+  "text": "keep something for somebody.",
+  "asr": "Next word. Keep something for somebody.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 7248
+ },
+ {
+  "kind": "w",
+  "key": "instant-photo",
+  "text": "instant photo.",
+  "asr": "Next word, instant photo.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "set-prices",
+  "text": "set prices.",
+  "asr": "Next word, set prices.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "wheel",
+  "text": "wheel.",
+  "asr": "Next word, wheel.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "do-the-dishes",
+  "text": "do the dishes.",
+  "asr": "Next word. Do the dishes.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "a-pair-of",
+  "text": "a pair of.",
+  "asr": "Next word, a pair of.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "neatly",
+  "text": "neatly.",
+  "asr": "Next word. Neatly.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "balcony",
+  "text": "balcony.",
+  "asr": "Next word, balcony.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "bee",
+  "text": "bee.",
+  "asr": "Next word. Be.",
+  "wer": 1.0,
+  "dur": 0.59,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "mindless",
+  "text": "mindless.",
+  "asr": "Next word, mindless.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "roll",
+  "text": "roll.",
+  "asr": "Next word, roll.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "male",
+  "text": "male.",
+  "asr": "Next word, mail.",
+  "wer": 1.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "remind-sb-not-to-do-sth",
+  "text": "remind somebody not to do something.",
+  "asr": "Next word, remind somebody not to do something.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 10152
+ },
+ {
+  "kind": "w",
+  "key": "be-willing-to",
+  "text": "be willing to.",
+  "asr": "Next word, be willing to.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "it-takes-to-do-sth",
+  "text": "It takes something to do something.",
+  "asr": "Next word. It takes something to do something.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8088
+ },
+ {
+  "kind": "w",
+  "key": "gourd",
+  "text": "gourd.",
+  "asr": "Next word, gourd.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "hand-painted",
+  "text": "hand-painted.",
+  "asr": "Next word, hand-painted.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "as-a-gift",
+  "text": "as a gift.",
+  "asr": "Next word, as a gift.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "everyone",
+  "text": "everyone.",
+  "asr": "Next word, everyone.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "think-much-about",
+  "text": "think much about.",
+  "asr": "Next word, think much about.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "another-time",
+  "text": "another time.",
+  "asr": "Next word, another time.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "arrival",
+  "text": "arrival.",
+  "asr": "Next word. Arrival.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "phone",
+  "text": "phone.",
+  "asr": "Next word, phone.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "meeting-place",
+  "text": "meeting place.",
+  "asr": "Next word, meeting place.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "it-turns-out-that",
+  "text": "it turns out that.",
+  "asr": "Next word. It turns out that...",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "television",
+  "text": "television.",
+  "asr": "Next word, television.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "physical-exercise",
+  "text": "physical exercise.",
+  "asr": "Next word, physical exercise.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "make-jokes-about",
+  "text": "make jokes about.",
+  "asr": "Next word, make jokes about.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "forgetfulness",
+  "text": "forgetfulness.",
+  "asr": "Next word, forgetfulness.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "early-in-the-morning",
+  "text": "early in the morning.",
+  "asr": "Next word, early in the morning.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "unwilling",
+  "text": "unwilling.",
+  "asr": "Next word. Unwilling.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "keep-sb-doing-sth",
+  "text": "keep somebody doing something.",
+  "asr": "Next word, keep somebody doing something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7824
+ },
+ {
+  "kind": "w",
+  "key": "as-a-team",
+  "text": "as a team.",
+  "asr": "Next word, as a team.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "be-full-of-energy",
+  "text": "be full of energy.",
+  "asr": "Next word, be full of energy.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "hair",
+  "text": "hair.",
+  "asr": "Next word, hair.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "a-symbol-of",
+  "text": "a symbol of.",
+  "asr": "Next word, a symbol of.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "goodness",
+  "text": "goodness.",
+  "asr": "Next word, goodness.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "practise-with-sb",
+  "text": "practise with somebody.",
+  "asr": "Next word, practice with somebody.",
+  "wer": 0.333,
+  "dur": 1.21,
+  "bytes": 6600
+ },
+ {
+  "kind": "s",
+  "key": "718e12fb",
+  "text": "School Trip Notice.",
+  "asr": "School Trip Notice",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6624
+ },
+ {
+  "kind": "s",
+  "key": "2196eddd",
+  "text": "Dear students.",
+  "asr": "Dear Students,",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5376
+ },
+ {
+  "kind": "s",
+  "key": "85fb18e0",
+  "text": "We are going to have a school trip to the city science museum on Saturday, May 13th.",
+  "asr": "We are going to have a school trip to the City Science Museum on Saturday, May 13th.",
+  "wer": 0.0,
+  "dur": 5.0,
+  "bytes": 23040
+ },
+ {
+  "kind": "s",
+  "key": "100194ec",
+  "text": "The trip starts at eight a.m. and ends at five thirty p.m.",
+  "asr": "The trip starts at 8 a.m. and ends at 5.30 p.m.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 16608
+ },
+ {
+  "kind": "s",
+  "key": "9191d683",
+  "text": "We will meet at the school gate.",
+  "asr": "We will meet at the school gate.",
+  "wer": 0.0,
+  "dur": 1.52,
+  "bytes": 7704
+ },
+ {
+  "kind": "s",
+  "key": "946dfc36",
+  "text": "Please arrive on time.",
+  "asr": "Please arrive on time.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7032
+ },
+ {
+  "kind": "s",
+  "key": "b43f7086",
+  "text": "Important Update.",
+  "asr": "Important update.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6432
+ },
+ {
+  "kind": "s",
+  "key": "cd8f090e",
+  "text": "The robot show is closed for repairs.",
+  "asr": "The robot show is closed for repairs.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 11472
+ },
+ {
+  "kind": "s",
+  "key": "fa34d2f9",
+  "text": "We will visit the Art Show instead.",
+  "asr": "We will visit the art show instead.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9000
+ },
+ {
+  "kind": "s",
+  "key": "0297501a",
+  "text": "The good news is that the Art Show was £10 each, but now it is free.",
+  "asr": "The good news is that the art show was 10 pounds each, but now it is free.",
+  "wer": 0.062,
+  "dur": 4.2,
+  "bytes": 19944
+ },
+ {
+  "kind": "s",
+  "key": "832d06c0",
+  "text": "The meeting and leaving time stays the same.",
+  "asr": "the meeting and leaving time stays the same.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "abbc86f0",
+  "text": "Trip Schedule.",
+  "asr": "Trip schedule.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4824
+ },
+ {
+  "kind": "s",
+  "key": "41c8e7e7",
+  "text": "Morning: Robot Show.",
+  "asr": "Morning Robot Show.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7176
+ },
+ {
+  "kind": "s",
+  "key": "fd3906e1",
+  "text": "Noon: Picnic in the museum park.",
+  "asr": "Noon, picnic in the museum park.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 10392
+ },
+ {
+  "kind": "s",
+  "key": "ec7f422f",
+  "text": "Afternoon: 4D Space Film.",
+  "asr": "Afternoon 4D space film",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 9936
+ },
+ {
+  "kind": "s",
+  "key": "8055764d",
+  "text": "Please bring your water and simple snacks.",
+  "asr": "Please bring your water and simple snacks.",
+  "wer": 0.0,
+  "dur": 2.3,
+  "bytes": 11016
+ },
+ {
+  "kind": "s",
+  "key": "a45f1dc8",
+  "text": "Do not take expensive things.",
+  "asr": "Do not take expensive things.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 8952
+ },
+ {
+  "kind": "s",
+  "key": "03e52f33",
+  "text": "If you want to join, please sign up with Mr Stuart Noble before May 10th.",
+  "asr": "If you want to join, please sign up with Mr. Stewart Noble before May 10th.",
+  "wer": 0.133,
+  "dur": 4.38,
+  "bytes": 20208
+ },
+ {
+  "kind": "s",
+  "key": "ba5a8ce2",
+  "text": "How do you spend your summer holiday?",
+  "asr": "How do you spend your summer holiday?",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "78b0ed79",
+  "text": "Do you stay at home?",
+  "asr": "Do you stay at home?",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5376
+ },
+ {
+  "kind": "s",
+  "key": "17b00d74",
+  "text": "Or do you travel to another city?",
+  "asr": "Or do you travel to another city?",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "792bf242",
+  "text": "An 11-year-old boy in Guangzhou did something different this summer.",
+  "asr": "An 11-year-old boy in Guangzhou did something different this summer.",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 17808
+ },
+ {
+  "kind": "s",
+  "key": "8a7a2296",
+  "text": "His name is Huang Zixuan.",
+  "asr": "His name is Huang Zeshuan.",
+  "wer": 0.2,
+  "dur": 1.73,
+  "bytes": 8760
+ },
+ {
+  "kind": "s",
+  "key": "45b3ac95",
+  "text": "Every afternoon, he went to Shamian Island to take instant photos for tourists.",
+  "asr": "Every afternoon, he went to Xamyuan Island to take instant photos for tourists.",
+  "wer": 0.077,
+  "dur": 5.02,
+  "bytes": 24072
+ },
+ {
+  "kind": "s",
+  "key": "a0b0f85f",
+  "text": "His father didn't want him to stay at home and play computer games all day.",
+  "asr": "His father didn't want him to stay at home and play computer games all day.",
+  "wer": 0.0,
+  "dur": 3.99,
+  "bytes": 18960
+ },
+ {
+  "kind": "s",
+  "key": "e9a82d47",
+  "text": "So he told his son to go out and take photos.",
+  "asr": "so he told his son to go out and take photos.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "bf125086",
+  "text": "Huang used his father's old camera.",
+  "asr": "Huang used his father's old camera.",
+  "wer": 0.0,
+  "dur": 2.08,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "db96a7b4",
+  "text": "Huang found this more fun than staying at home.",
+  "asr": "Huang found this more fun than staying at home.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 11904
+ },
+ {
+  "kind": "s",
+  "key": "f5b779c6",
+  "text": "He set his own prices.",
+  "asr": "He set his own prices.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "59aee4e0",
+  "text": "One photo cost 18 yuan.",
+  "asr": "One photo cost 18 yuan.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 9720
+ },
+ {
+  "kind": "s",
+  "key": "a68171af",
+  "text": "Two photos cost 30 yuan.",
+  "asr": "Two photos cost 30 yuan.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "cc7bdca6",
+  "text": "He was good at doing business and sold four photos for 58 yuan instead of 60 yuan!",
+  "asr": "He was good at doing business and sold four photos for 58 yuan instead of 60 yuan.",
+  "wer": 0.0,
+  "dur": 5.65,
+  "bytes": 27192
+ },
+ {
+  "kind": "s",
+  "key": "46317cf4",
+  "text": "He worked about two to three hours every afternoon.",
+  "asr": "He worked about two to three hours every afternoon.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 14112
+ },
+ {
+  "kind": "s",
+  "key": "4184eacf",
+  "text": "He looked for young tourists on the street.",
+  "asr": "He looked for young tourists on the street.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9888
+ },
+ {
+  "kind": "s",
+  "key": "85d61793",
+  "text": "He walked up to them and said, \"Hi, would you like an instant photo?\"",
+  "asr": "He walked up to them and said, hi, would you like an instant photo?",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 17904
+ },
+ {
+  "kind": "s",
+  "key": "b2a82777",
+  "text": "If they said no, he moved on to the next person.",
+  "asr": "If they said no, he moved on to the next person.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 14112
+ },
+ {
+  "kind": "s",
+  "key": "ed6d01d3",
+  "text": "Taking photos was not always easy.",
+  "asr": "Taking photos was not always easy.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11688
+ },
+ {
+  "kind": "s",
+  "key": "781469f3",
+  "text": "A simple photo took about two minutes.",
+  "asr": "A simple photo took about two minutes.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10392
+ },
+ {
+  "kind": "s",
+  "key": "859c4e70",
+  "text": "But some customers were very picky.",
+  "asr": "But some customers were very picky.",
+  "wer": 0.0,
+  "dur": 2.16,
+  "bytes": 10560
+ },
+ {
+  "kind": "s",
+  "key": "98b17dc1",
+  "text": "That could take up to 20 minutes.",
+  "asr": "That could take up to 20 minutes.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 8952
+ },
+ {
+  "kind": "s",
+  "key": "fd8cc151",
+  "text": "The photo paper was expensive, so he was very careful with every photo.",
+  "asr": "The photo paper was expensive, so he was very careful with every photo.",
+  "wer": 0.0,
+  "dur": 4.67,
+  "bytes": 22368
+ },
+ {
+  "kind": "s",
+  "key": "96c74aad",
+  "text": "This summer, Huang made about 1,200 yuan.",
+  "asr": "This summer, Huang made about 1,200 yuan.",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15192
+ },
+ {
+  "kind": "s",
+  "key": "d14319fc",
+  "text": "His parents kept it for him.",
+  "asr": "His parents kept it for him.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "afe3fd15",
+  "text": "He could use it to buy toys or school things.",
+  "asr": "He could use it to buy toys or school things.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "d96b65a6",
+  "text": "This was how he spent his summer holiday, doing something he truly loved.",
+  "asr": "This was how he spent his summer holiday, doing something he truly loved.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 19632
+ },
+ {
+  "kind": "s",
+  "key": "1a0e37af",
+  "text": "Children need to help with housework at home.",
+  "asr": "Children need to help with housework at home.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "de4814c7",
+  "text": "However, some children don't enjoy doing it.",
+  "asr": "However, some children don't enjoy doing it.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11904
+ },
+ {
+  "kind": "s",
+  "key": "8df6158f",
+  "text": "Hazel, Jono and Charlie disliked doing chores.",
+  "asr": "Hazel, Jana and Charlie dislike doing chores.",
+  "wer": 0.286,
+  "dur": 3.03,
+  "bytes": 14208
+ },
+ {
+  "kind": "s",
+  "key": "ad1ffd85",
+  "text": "To change their ideas, the children's mum had a good idea, she cut hard, colourful paper with scissors and glued the paper together.",
+  "asr": "To change their ideas, the children's mom had a good idea. She cut hard, colorful paper with scissors and glued the paper together.",
+  "wer": 0.087,
+  "dur": 8.25,
+  "bytes": 37344
+ },
+ {
+  "kind": "s",
+  "key": "2a47ad53",
+  "text": "She wrote different chores and children's names on the paper.",
+  "asr": "She wrote different chores and children's names on the paper.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 15552
+ },
+ {
+  "kind": "s",
+  "key": "3c98aeb8",
+  "text": "Then she decorated it beautifully.",
+  "asr": "Then she decorated it beautifully.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "cd68e83e",
+  "text": "A chore wheel was born.",
+  "asr": "A chore wheel was born.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 6576
+ },
+ {
+  "kind": "s",
+  "key": "11fa5d96",
+  "text": "Every week, the children turn the wheel and do the jobs next to their names.",
+  "asr": "Every week, the children turn the wheel and do the jobs next to their names.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 19656
+ },
+ {
+  "kind": "s",
+  "key": "1bdad271",
+  "text": "Now, after several weeks, the family is seeing good results.",
+  "asr": "Now, after several weeks, the family is seeing good results.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 16992
+ },
+ {
+  "kind": "s",
+  "key": "29d3b2ec",
+  "text": "The kids enjoy turning the chore wheel and doing chores.",
+  "asr": "The kids enjoy turning the chore wheel and doing chores.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "291bb642",
+  "text": "At the same time, their parents often listen to their ideas to help improve the chores.",
+  "asr": "At the same time, their parents often listen to their ideas to help improve the chores.",
+  "wer": 0.0,
+  "dur": 5.16,
+  "bytes": 23472
+ },
+ {
+  "kind": "s",
+  "key": "adef93fc",
+  "text": "For example, when Hazel was doing the dishes, she found the dish-washing gloves were too big for her and that the water kept getting inside the gloves.",
+  "asr": "For example, when Hazel was doing the dishes, she found the dishwashing gloves were too big for her and that the water kept getting inside the gloves.",
+  "wer": 0.071,
+  "dur": 8.6,
+  "bytes": 39816
+ },
+ {
+  "kind": "s",
+  "key": "2b82cb31",
+  "text": "She told her parents that she wanted to buy a smaller pair of gloves.",
+  "asr": "She told her parents that she wanted to buy a smaller pair of gloves.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17064
+ },
+ {
+  "kind": "s",
+  "key": "f7b7e07c",
+  "text": "So the next time, her family went shopping and she chose a pair of blue dish-washing gloves.",
+  "asr": "So the next time, her family went shopping, and she chose a pair of blue dishwashing gloves.",
+  "wer": 0.111,
+  "dur": 5.29,
+  "bytes": 24816
+ },
+ {
+  "kind": "s",
+  "key": "7dc867c2",
+  "text": "Now, she looks forward to doing the dishes because she can use her new gloves!",
+  "asr": "Now, she looks forward to doing the dishes because she can use her new gloves.",
+  "wer": 0.0,
+  "dur": 4.3,
+  "bytes": 20400
+ },
+ {
+  "kind": "s",
+  "key": "f67b667d",
+  "text": "The children now have fun doing chores.",
+  "asr": "The children now have fun doing chores.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "29459ce0",
+  "text": "They thank their mum for her great idea.",
+  "asr": "They thank their mom for her great idea.",
+  "wer": 0.125,
+  "dur": 2.12,
+  "bytes": 10272
+ },
+ {
+  "kind": "s",
+  "key": "5a7a55e5",
+  "text": "They say they have a strong feeling of satisfaction after finishing their chores.",
+  "asr": "They say they have a strong feeling of satisfaction after finishing their chores.",
+  "wer": 0.0,
+  "dur": 4.37,
+  "bytes": 21624
+ },
+ {
+  "kind": "s",
+  "key": "2529386e",
+  "text": "Sometimes they even invite their mum to join their chore games.",
+  "asr": "Sometimes, they even invite their mom to join their chore games.",
+  "wer": 0.091,
+  "dur": 3.65,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "76143aa2",
+  "text": "They often share funny chore stories with each other during dinner.",
+  "asr": "They often share funny chore stories with each other during dinner.",
+  "wer": 0.0,
+  "dur": 3.27,
+  "bytes": 16488
+ },
+ {
+  "kind": "s",
+  "key": "aa3ba1c3",
+  "text": "Now the kids even sort their chore tools neatly on the balcony, everything is tidy and fun.",
+  "asr": "Now the kids even sort their chore tools neatly on the balcony. Everything is tidy and fun.",
+  "wer": 0.0,
+  "dur": 5.43,
+  "bytes": 25488
+ },
+ {
+  "kind": "s",
+  "key": "d1f21d06",
+  "text": "Playful Bees Roll Wooden Balls.",
+  "asr": "Playful bees roll wooden balls.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9480
+ },
+ {
+  "kind": "s",
+  "key": "80368b20",
+  "text": "People often use the saying \"as busy as a bee\" to describe hard-working people in English culture.",
+  "asr": "People often use the saying, as busy as a bee, to describe hardworking people in English culture.",
+  "wer": 0.111,
+  "dur": 6.09,
+  "bytes": 27456
+ },
+ {
+  "kind": "s",
+  "key": "6bf1f004",
+  "text": "For a long time, people thought bees were just mindless insects.",
+  "asr": "For a long time, people thought bees were just mindless insects.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17832
+ },
+ {
+  "kind": "s",
+  "key": "08564cac",
+  "text": "They worked all day for honey and couldn't relax or feel anything.",
+  "asr": "They worked all day for honey and couldn't relax or feel anything.",
+  "wer": 0.0,
+  "dur": 3.82,
+  "bytes": 18048
+ },
+ {
+  "kind": "s",
+  "key": "85a9734b",
+  "text": "However, a new study from Queen Mary University of London has changed this traditional idea.",
+  "asr": "However, a new study from Queen Mary University of London has changed this traditional idea.",
+  "wer": 0.0,
+  "dur": 5.91,
+  "bytes": 28872
+ },
+ {
+  "kind": "s",
+  "key": "5279fd14",
+  "text": "Many scientists used to think play was a special activity only for animals with complex brains, such as dogs and monkeys.",
+  "asr": "Many scientists used to think play was a special activity only for animals with complex brains, such as dogs and monkeys.",
+  "wer": 0.0,
+  "dur": 8.23,
+  "bytes": 37584
+ },
+ {
+  "kind": "s",
+  "key": "a6dafcfd",
+  "text": "Few expected that tiny insects like bees could also have playful moments.",
+  "asr": "Few expected that tiny insects like bees could also have playful moments.",
+  "wer": 0.0,
+  "dur": 4.53,
+  "bytes": 20760
+ },
+ {
+  "kind": "s",
+  "key": "61c247e3",
+  "text": "The researchers did lots of careful tests to learn about bees' activities.",
+  "asr": "The researchers did lots of careful tests to learn about bees' activities.",
+  "wer": 0.0,
+  "dur": 4.4,
+  "bytes": 21192
+ },
+ {
+  "kind": "s",
+  "key": "c1e92db2",
+  "text": "They found that bees love playing with small wooden balls in their free time.",
+  "asr": "They found that bees love playing with small wooden balls in their free time.",
+  "wer": 0.0,
+  "dur": 3.78,
+  "bytes": 18552
+ },
+ {
+  "kind": "s",
+  "key": "c3ed8d47",
+  "text": "The study also showed clear differences in bees' playing habits.",
+  "asr": "The study also showed clear differences in bees playing habits.",
+  "wer": 0.0,
+  "dur": 3.76,
+  "bytes": 17880
+ },
+ {
+  "kind": "s",
+  "key": "ab67509c",
+  "text": "Younger bees were more active in rolling balls than older ones, and adult male bees spent more time playing than female bees.",
+  "asr": "Younger bees were more active in rolling balls than older ones, and adult male bees spent more time playing than female bees.",
+  "wer": 0.0,
+  "dur": 8.02,
+  "bytes": 36960
+ },
+ {
+  "kind": "s",
+  "key": "d16c369a",
+  "text": "Just like young kids, young bees seem more lively and are willing to try new things for fun.",
+  "asr": "Just like young kids, young bees seem more lively and are willing to try new things for fun.",
+  "wer": 0.0,
+  "dur": 5.3,
+  "bytes": 24720
+ },
+ {
+  "kind": "s",
+  "key": "61fa30a9",
+  "text": "In one special test, 45 bees were given two choices.",
+  "asr": "In one special test, 45 bees were given two choices.",
+  "wer": 0.0,
+  "dur": 3.84,
+  "bytes": 18312
+ },
+ {
+  "kind": "s",
+  "key": "1fbd015c",
+  "text": "They could fly straight to get sweet food, or play with colorful wooden balls first and then get their treats.",
+  "asr": "They could fly straight to get sweet food, or play with colorful wooden balls first and then get their treats.",
+  "wer": 0.0,
+  "dur": 6.14,
+  "bytes": 27840
+ },
+ {
+  "kind": "s",
+  "key": "a4adb95a",
+  "text": "Surprisingly, most bees chose to enjoy a short period of play before eating, which showed their simple need to relax.",
+  "asr": "Surprisingly, most bees chose to enjoy a short period of play before eating, which showed their simple need to relax.",
+  "wer": 0.0,
+  "dur": 7.15,
+  "bytes": 33264
+ },
+ {
+  "kind": "s",
+  "key": "e3d75692",
+  "text": "This research is very meaningful.",
+  "asr": "This research is very meaningful.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 9696
+ },
+ {
+  "kind": "s",
+  "key": "8a5d6a8a",
+  "text": "It tells us that bees are not cold and mindless insects as we once thought.",
+  "asr": "It tells us that bees are not cold and mindless insects as we once thought.",
+  "wer": 0.0,
+  "dur": 4.64,
+  "bytes": 21456
+ },
+ {
+  "kind": "s",
+  "key": "3e9f68b2",
+  "text": "Instead, they have active minds and simple feelings.",
+  "asr": "Instead, they have active minds and simple feelings.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "5b201154",
+  "text": "Insects are much smarter and more thoughtful than we used to think.",
+  "asr": "Insects are much smarter and more thoughtful than we used to think.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16464
+ },
+ {
+  "kind": "s",
+  "key": "7f4a3b86",
+  "text": "Learning about bees' special lives helps us better know the natural world around us.",
+  "asr": "Learning about bees' special lives helps us better know the natural world around us.",
+  "wer": 0.0,
+  "dur": 5.07,
+  "bytes": 24096
+ },
+ {
+  "kind": "s",
+  "key": "9541bfc5",
+  "text": "It also reminds us not to judge living things only by our old common sense.",
+  "asr": "It also reminds us not to judge living things, only by our old common sense.",
+  "wer": 0.0,
+  "dur": 4.71,
+  "bytes": 22224
+ },
+ {
+  "kind": "s",
+  "key": "33c50c3e",
+  "text": "The Quiet Beauty of Chinese Painting.",
+  "asr": "the quiet beauty of Chinese painting.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 9744
+ },
+ {
+  "kind": "s",
+  "key": "a05ab610",
+  "text": "Chinese painting is one of the greatest traditional arts in China.",
+  "asr": "Chinese painting is one of the greatest traditional arts in China.",
+  "wer": 0.0,
+  "dur": 3.82,
+  "bytes": 18120
+ },
+ {
+  "kind": "s",
+  "key": "e8bc7a98",
+  "text": "It has a long history of thousands of years.",
+  "asr": "It has a long history of thousands of years.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "075faa13",
+  "text": "Many visitors from other countries love it for its quiet and special beauty.",
+  "asr": "Many visitors from other countries love it for its quiet and special beauty.",
+  "wer": 0.0,
+  "dur": 4.46,
+  "bytes": 21024
+ },
+ {
+  "kind": "s",
+  "key": "be71ddc6",
+  "text": "Here are some interesting facts about it.",
+  "asr": "Here are some interesting facts about it.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 10248
+ },
+ {
+  "kind": "s",
+  "key": "15009738",
+  "text": "First, Chinese painters usually use brushes, ink and rice paper.",
+  "asr": "First, Chinese painters usually use brushes, ink, and rice paper.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 20736
+ },
+ {
+  "kind": "s",
+  "key": "51d68635",
+  "text": "They do not need lots of colorful paints.",
+  "asr": "They do not need lots of colorful paints.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "137ed667",
+  "text": "Black ink is the most important for them.",
+  "asr": "Black ink is the most important for them.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "854cd723",
+  "text": "With black ink, painters can make different dark or light shades.",
+  "asr": "With black ink, painters can make different dark or light shades.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16632
+ },
+ {
+  "kind": "s",
+  "key": "d3806173",
+  "text": "They can show high mountains, clear rivers and green trees with only ink.",
+  "asr": "They can show high mountains, clear rivers, and green trees with only ink.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 19104
+ },
+ {
+  "kind": "s",
+  "key": "694f9b80",
+  "text": "Second, Chinese paintings are more than simple pictures.",
+  "asr": "Second, Chinese paintings are more than simple pictures.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16104
+ },
+ {
+  "kind": "s",
+  "key": "d7ec8a3f",
+  "text": "They also carry poems and wonderful stories behind them.",
+  "asr": "They also carry poems and wonderful stories behind them.",
+  "wer": 0.0,
+  "dur": 3.45,
+  "bytes": 16608
+ },
+ {
+  "kind": "s",
+  "key": "08a6819e",
+  "text": "Painters put their own ideas and true feelings into their works.",
+  "asr": "Painters put their own ideas and true feelings into their works.",
+  "wer": 0.0,
+  "dur": 3.83,
+  "bytes": 18072
+ },
+ {
+  "kind": "s",
+  "key": "56843e2a",
+  "text": "When you watch a painting carefully, you can feel the painter's deep love for nature.",
+  "asr": "When you watch a painting carefully, you can feel the painter's deep love for nature.",
+  "wer": 0.0,
+  "dur": 4.46,
+  "bytes": 21072
+ },
+ {
+  "kind": "s",
+  "key": "7830bb18",
+  "text": "Third, many Chinese paintings show mountains, rivers, flowers or birds.",
+  "asr": "Third, many Chinese paintings show mountains, rivers, flowers, or birds.",
+  "wer": 0.0,
+  "dur": 4.66,
+  "bytes": 22320
+ },
+ {
+  "kind": "s",
+  "key": "bdbf49ae",
+  "text": "These natural things are the most popular subjects.",
+  "asr": "These natural things are the most popular subjects.",
+  "wer": 0.0,
+  "dur": 3.05,
+  "bytes": 14784
+ },
+ {
+  "kind": "s",
+  "key": "9dedcf31",
+  "text": "They help people feel peaceful and get close to nature.",
+  "asr": "They help people feel peaceful and get close to nature.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 13824
+ },
+ {
+  "kind": "s",
+  "key": "125b1f51",
+  "text": "You can enjoy such great works in many city museums.",
+  "asr": "You can enjoy such great works in many city museums.",
+  "wer": 0.0,
+  "dur": 2.96,
+  "bytes": 15336
+ },
+ {
+  "kind": "s",
+  "key": "5b3a94d6",
+  "text": "If you want to learn Chinese painting, you need to be patient.",
+  "asr": "If you want to learn Chinese painting, you need to be patient.",
+  "wer": 0.0,
+  "dur": 3.43,
+  "bytes": 16104
+ },
+ {
+  "kind": "s",
+  "key": "379020b1",
+  "text": "It takes lots of practice to paint well.",
+  "asr": "It takes lots of practice to paint well.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "54aca9fa",
+  "text": "It will open a new world and bring you a special way to enjoy the beauty around us.",
+  "asr": "It will open a new world and bring you a special way to enjoy the beauty around us.",
+  "wer": 0.0,
+  "dur": 4.71,
+  "bytes": 22536
+ },
+ {
+  "kind": "s",
+  "key": "e3ff9a43",
+  "text": "Anna: Hi, Dave. You look happy today. Did you have a great weekend?",
+  "asr": "Ana, hi Dave. You look happy today. Did you have a great weekend?",
+  "wer": 0.077,
+  "dur": 3.89,
+  "bytes": 17976
+ },
+ {
+  "kind": "s",
+  "key": "fb6afb83",
+  "text": "Dave: Yes, pretty good. I went to a gourd festival.",
+  "asr": "Dave, yes, pretty good. I went to a gourd festival.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "574538bf",
+  "text": "Anna: Gourd festival? Sounds fun. Where was the festival?",
+  "asr": "Ana Gourd Festival, sounds fun. Where was the festival?",
+  "wer": 0.111,
+  "dur": 3.62,
+  "bytes": 16896
+ },
+ {
+  "kind": "s",
+  "key": "a301f8fe",
+  "text": "Dave: It was in Liaocheng.",
+  "asr": "Dave, it was in Laochang.",
+  "wer": 0.2,
+  "dur": 1.63,
+  "bytes": 7656
+ },
+ {
+  "kind": "s",
+  "key": "b8bd5c09",
+  "text": "Anna: What did you see there?",
+  "asr": "Anna, what did you see there?",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 7968
+ },
+ {
+  "kind": "s",
+  "key": "eb966c2b",
+  "text": "Dave: We saw lots of beautiful hand-painted gourds. Some artists were making gourd art.",
+  "asr": "Dave, we saw lots of beautiful hand-painted gourds. Some artists were making gourd art.",
+  "wer": 0.0,
+  "dur": 5.51,
+  "bytes": 25008
+ },
+ {
+  "kind": "s",
+  "key": "8da01a08",
+  "text": "Anna: That's amazing! Did you buy anything special?",
+  "asr": "Ana, that's amazing. Did you buy anything special?",
+  "wer": 0.125,
+  "dur": 3.06,
+  "bytes": 14544
+ },
+ {
+  "kind": "s",
+  "key": "73de51c9",
+  "text": "Dave: Yes! I bought a small gourd as a gift for my grandparents. They loved it so much.",
+  "asr": "Dave, yes, I bought a small gourd as a gift for my grandparents. They loved it so much.",
+  "wer": 0.0,
+  "dur": 5.38,
+  "bytes": 24120
+ },
+ {
+  "kind": "s",
+  "key": "0af01efe",
+  "text": "Anna: Cool! Can you share the photos with me?",
+  "asr": "Anna, cool, can you share the photos with me?",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "ab82de36",
+  "text": "Dave: No problem. I will share them on WeChat.",
+  "asr": "Dave, no problem. I will share them on WeChat.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13104
+ },
+ {
+  "kind": "s",
+  "key": "1b4a8403",
+  "text": "Anna: Great. I can't wait.",
+  "asr": "On a grate, I can't wait.",
+  "wer": 0.6,
+  "dur": 1.71,
+  "bytes": 8088
+ },
+ {
+  "kind": "s",
+  "key": "781de7dc",
+  "text": "My grandfather is 72 and last month my grandmother celebrated her 70th birthday.",
+  "asr": "My grandfather is 72, and last month my grandmother celebrated her 70th birthday.",
+  "wer": 0.0,
+  "dur": 5.88,
+  "bytes": 27552
+ },
+ {
+  "kind": "s",
+  "key": "1c5078c6",
+  "text": "I first noticed that they were having trouble remembering things when I went to their flat for dinner.",
+  "asr": "I first noticed that they were having trouble remembering things when I went to their flat for dinner.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 25392
+ },
+ {
+  "kind": "s",
+  "key": "d6bfde51",
+  "text": "My grandmother forgot a fish in the oven and burnt it.",
+  "asr": "My grandmother forgot a fish in the oven and burnt it.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14448
+ },
+ {
+  "kind": "s",
+  "key": "06c2b7e1",
+  "text": "Everyone forgets things sometimes, so I did not think much about it.",
+  "asr": "Everyone forgets things sometimes, so I did not think much about it.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 18384
+ },
+ {
+  "kind": "s",
+  "key": "2d074b09",
+  "text": "Another time we planned to go out for dinner together.",
+  "asr": "Another time, we plan to go out for dinner together.",
+  "wer": 0.1,
+  "dur": 3.01,
+  "bytes": 14616
+ },
+ {
+  "kind": "s",
+  "key": "a6002473",
+  "text": "We told Grandpa to meet us at the station, but he and Grandma weren't there after our arrival.",
+  "asr": "We told Grandpa to meet us at the station, but he and Grandma weren't there after our arrival.",
+  "wer": 0.0,
+  "dur": 5.24,
+  "bytes": 23688
+ },
+ {
+  "kind": "s",
+  "key": "d68303ab",
+  "text": "My mother phoned them and my grandfather said they were at home waiting for us.",
+  "asr": "My mother phoned them, and my grandfather said they were at home waiting for us.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 20448
+ },
+ {
+  "kind": "s",
+  "key": "e2c625bc",
+  "text": "They knew we were having dinner together but they forgot about the meeting place.",
+  "asr": "They knew we were having dinner together, but they forgot about the meeting place.",
+  "wer": 0.0,
+  "dur": 4.15,
+  "bytes": 19008
+ },
+ {
+  "kind": "s",
+  "key": "f06b3925",
+  "text": "It turned out that they kept forgetting simple things.",
+  "asr": "It turned out that they kept forgetting simple things.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "6af776bf",
+  "text": "I then started thinking about how to help my grandparents improve their memory.",
+  "asr": "I then started thinking about how to help my grandparents improve their memory.",
+  "wer": 0.0,
+  "dur": 4.22,
+  "bytes": 20208
+ },
+ {
+  "kind": "s",
+  "key": "560eba59",
+  "text": "Although my memory is good, I list things to bring to school the next day before I go to bed.",
+  "asr": "Although my memory is good, I list things to bring to school the next day before I go to bed.",
+  "wer": 0.0,
+  "dur": 5.15,
+  "bytes": 24240
+ },
+ {
+  "kind": "s",
+  "key": "8bfc247a",
+  "text": "It's a good habit to stop me from forgetting anything.",
+  "asr": "It's a good habit to stop me from forgetting anything.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 13824
+ },
+ {
+  "kind": "s",
+  "key": "9469ca90",
+  "text": "So I told my grandparents to write down important things and share information with each other.",
+  "asr": "So I told my grandparents to write down important things and share information with each other.",
+  "wer": 0.0,
+  "dur": 5.17,
+  "bytes": 24072
+ },
+ {
+  "kind": "s",
+  "key": "ccbb96d4",
+  "text": "By doing these things, my grandparents can help each other remember things.",
+  "asr": "By doing these things, my grandparents can help each other remember things.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20328
+ },
+ {
+  "kind": "s",
+  "key": "243bc12f",
+  "text": "I talked with the school nurse and hoped she could give me some advice to help my grandparents.",
+  "asr": "I talked with the school nurse and hoped she could give me some advice to help my grandparents.",
+  "wer": 0.0,
+  "dur": 4.95,
+  "bytes": 23256
+ },
+ {
+  "kind": "s",
+  "key": "f40b1b52",
+  "text": "She said that eating fruit and fish can help with memory.",
+  "asr": "She said that eating fruit and fish can help with memory.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14328
+ },
+ {
+  "kind": "s",
+  "key": "fe19ffc5",
+  "text": "I wrote those suggestions in my notebook carefully and gave it to my grandparents.",
+  "asr": "I wrote those suggestions in my notebook carefully and gave it to my grandparents.",
+  "wer": 0.0,
+  "dur": 4.5,
+  "bytes": 20784
+ },
+ {
+  "kind": "s",
+  "key": "c0e61110",
+  "text": "I also did some Internet research and found some useful help.",
+  "asr": "I also did some internet research and found some useful help.",
+  "wer": 0.0,
+  "dur": 3.7,
+  "bytes": 17376
+ },
+ {
+  "kind": "s",
+  "key": "a6f9f57a",
+  "text": "My grandparents watch lots of television.",
+  "asr": "My grandparents watch lots of television.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12528
+ },
+ {
+  "kind": "s",
+  "key": "e9217be3",
+  "text": "I gave them my chess set to help exercise their mind.",
+  "asr": "I gave them my chest, set to help exercise their mind.",
+  "wer": 0.091,
+  "dur": 3.26,
+  "bytes": 15480
+ },
+ {
+  "kind": "s",
+  "key": "3b1ed739",
+  "text": "They love dancing, so I found a club in the next block.",
+  "asr": "They love dancing, so I found a club in the next block.",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 15264
+ },
+ {
+  "kind": "s",
+  "key": "a202d5f0",
+  "text": "Now they go there often and have more physical exercise.",
+  "asr": "Now they go there often and have more physical exercise.",
+  "wer": 0.0,
+  "dur": 3.4,
+  "bytes": 16920
+ },
+ {
+  "kind": "s",
+  "key": "3fda231d",
+  "text": "Several weeks later, their memory improved a lot.",
+  "asr": "Several weeks later, their memory improved a lot.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14376
+ },
+ {
+  "kind": "s",
+  "key": "87a25e0e",
+  "text": "They even make jokes about their old forgetfulness now, and it's nice to see them doing well.",
+  "asr": "They even make jokes about their old forgetfulness now, and it's nice to see them doing well.",
+  "wer": 0.0,
+  "dur": 5.09,
+  "bytes": 23568
+ },
+ {
+  "kind": "s",
+  "key": "a01e0ad6",
+  "text": "Teamwork in a Community Service Activity.",
+  "asr": "teamwork, and a community service activity.",
+  "wer": 0.167,
+  "dur": 2.49,
+  "bytes": 12240
+ },
+ {
+  "kind": "s",
+  "key": "eb4c1317",
+  "text": "Last fall, our school organized a community service activity.",
+  "asr": "Last fall, our school organized a community service activity.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 18096
+ },
+ {
+  "kind": "s",
+  "key": "6e321433",
+  "text": "It was an unforgettable experience for all the students who took part in it.",
+  "asr": "It was an unforgettable experience for all the students who took part in it.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 20016
+ },
+ {
+  "kind": "s",
+  "key": "18cf0ab3",
+  "text": "We met at the school gate early in the morning and walked to the nearby neighborhood together.",
+  "asr": "We met at the school gate early in the morning and walked to the nearby neighborhood together.",
+  "wer": 0.0,
+  "dur": 4.81,
+  "bytes": 22464
+ },
+ {
+  "kind": "s",
+  "key": "e7daa1bb",
+  "text": "Our main task was to clean the public garden.",
+  "asr": "Our main task was to clean the public garden.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "98737ebe",
+  "text": "At first, some students worked more quickly than others, while a few felt lazy and unwilling to move.",
+  "asr": "At first, some students worked more quickly than others, while a few felt lazy and unwilling to move.",
+  "wer": 0.0,
+  "dur": 6.02,
+  "bytes": 28440
+ },
+ {
+  "kind": "s",
+  "key": "18687659",
+  "text": "Our head teacher smiled and decided to keep us working as a team.",
+  "asr": "Our head teacher smiled and decided to keep us working as a team.",
+  "wer": 0.0,
+  "dur": 3.88,
+  "bytes": 17736
+ },
+ {
+  "kind": "s",
+  "key": "741af677",
+  "text": "Nobody should leave others behind.",
+  "asr": "nobody should leave others behind.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 10104
+ },
+ {
+  "kind": "s",
+  "key": "d1c9db98",
+  "text": "We picked up rubbish, watered young trees and fixed old benches.",
+  "asr": "We picked up rubbish, watered young trees and fixed old benches.",
+  "wer": 0.0,
+  "dur": 3.83,
+  "bytes": 18240
+ },
+ {
+  "kind": "s",
+  "key": "b7ef0bb7",
+  "text": "The air was cool, but everyone was full of energy.",
+  "asr": "The air was cool, but everyone was full of energy.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 14280
+ },
+ {
+  "kind": "s",
+  "key": "96c346a9",
+  "text": "We even thought we would finish the cleaning easily.",
+  "asr": "We even thought we would finish the cleaning easily.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "4fc653e7",
+  "text": "An old man stopped to praise us.",
+  "asr": "An old man stopped to praise us.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "9ae4554c",
+  "text": "He said our garden looked much tidier than before.",
+  "asr": "He said our garden looked much tidier than before.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 13464
+ },
+ {
+  "kind": "s",
+  "key": "5c28324b",
+  "text": "Before we left, we made a small rule board for the garden.",
+  "asr": "Before we left, we made a small rule board for the garden.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 14928
+ },
+ {
+  "kind": "s",
+  "key": "a3a38a28",
+  "text": "This activity teaches me that small efforts can bring great happiness to the whole community.",
+  "asr": "This activity teaches me that small efforts can bring great happiness to the whole community.",
+  "wer": 0.0,
+  "dur": 5.18,
+  "bytes": 24360
+ },
+ {
+  "kind": "s",
+  "key": "257e0dd3",
+  "text": "I hope our school will hold more similar activities because they teach us the importance of teamwork.",
+  "asr": "I hope our school will hold more similar activities because they teach us the importance of teamwork.",
+  "wer": 0.0,
+  "dur": 5.69,
+  "bytes": 27024
+ },
+ {
+  "kind": "s",
+  "key": "bc0671e6",
+  "text": "Friends Help Us Grow.",
+  "asr": "Friends help us grow.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6696
+ },
+ {
+  "kind": "s",
+  "key": "71003982",
+  "text": "My best friend and I both love reading, and we often share books.",
+  "asr": "My best friend and I both love reading, and we often share books.",
+  "wer": 0.0,
+  "dur": 3.63,
+  "bytes": 16776
+ },
+ {
+  "kind": "s",
+  "key": "4afcca81",
+  "text": "However, we are different in personality.",
+  "asr": "However, we are different in personality.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 11928
+ },
+ {
+  "kind": "s",
+  "key": "4e9fafda",
+  "text": "She is more outgoing than me, while I am quieter and more careful.",
+  "asr": "She is more outgoing than me, while I am quieter and more careful.",
+  "wer": 0.0,
+  "dur": 3.76,
+  "bytes": 16992
+ },
+ {
+  "kind": "s",
+  "key": "65106032",
+  "text": "Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others.",
+  "asr": "Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others.",
+  "wer": 0.0,
+  "dur": 5.79,
+  "bytes": 27504
+ },
+ {
+  "kind": "s",
+  "key": "5eff017f",
+  "text": "She encouraged me and practised with me every day.",
+  "asr": "She encouraged me and practiced with me every day.",
+  "wer": 0.111,
+  "dur": 3.02,
+  "bytes": 14376
+ },
+ {
+  "kind": "s",
+  "key": "52ee9e42",
+  "text": "In the end, I won second prize and became more confident.",
+  "asr": "In the end, I won second prize and became more confident.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 16440
+ },
+ {
+  "kind": "s",
+  "key": "eb8fc1fc",
+  "text": "In my opinion, a good friend doesn't have to be the same as you.",
+  "asr": "In my opinion, a good friend doesn't have to be the same as you.",
+  "wer": 0.0,
+  "dur": 3.55,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "57ecab62",
+  "text": "A good friend should believe in you and help you grow, just like mine.",
+  "asr": "A good friend should believe in you and help you grow, just like mine.",
+  "wer": 0.0,
+  "dur": 3.75,
+  "bytes": 17112
+ }
+]
