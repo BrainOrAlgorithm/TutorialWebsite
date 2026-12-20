@@ -4926,4 +4926,76 @@
   setImg('eng9a_sd_fin_26_q30_a',  'assets/exams/eng9a-sd-fin-2026/q30_a.png',  '第30题选项A原卷插图', 160);
   setImg('eng9a_sd_fin_26_q30_b',  'assets/exams/eng9a-sd-fin-2026/q30_b.png',  '第30题选项B原卷插图', 160);
   setImg('eng9a_sd_fin_26_q30_c',  'assets/exams/eng9a-sd-fin-2026/q30_c.png',  '第30题选项C原卷插图', 160);
+
+  // === #239 2025年6月济南市章丘区七年级下学期期末英语真题（10幅1:1原卷超清配图） ===
+  setImg('eng7b_zq_fin_25_q7_a',          'assets/exams/eng7b-zq-fin-2025/q7_a.png',          '第7题选项A篇章结构图', 150);
+  setImg('eng7b_zq_fin_25_q7_b',          'assets/exams/eng7b-zq-fin-2025/q7_b.png',          '第7题选项B篇章结构图', 150);
+  setImg('eng7b_zq_fin_25_q7_c',          'assets/exams/eng7b-zq-fin-2025/q7_c.png',          '第7题选项C篇章结构图', 150);
+  setImg('eng7b_zq_fin_25_q7_d',          'assets/exams/eng7b-zq-fin-2025/q7_d.png',          '第7题选项D篇章结构图', 150);
+  setImg('eng7b_zq_fin_25_q48',           'assets/exams/eng7b-zq-fin-2025/q48.png',           '第48题图', 230);
+  setImg('eng7b_zq_fin_25_q49',           'assets/exams/eng7b-zq-fin-2025/q49.png',           '第49题图', 230);
+  setImg('eng7b_zq_fin_25_q50',           'assets/exams/eng7b-zq-fin-2025/q50.png',           '第50题图', 230);
+  setImg('eng7b_zq_fin_25_q51',           'assets/exams/eng7b-zq-fin-2025/q51.png',           '第51题图', 230);
+  setImg('eng7b_zq_fin_25_q52',           'assets/exams/eng7b-zq-fin-2025/q52.png',           '第52题图', 230);
+  setImg('eng7b_zq_fin_25_writing_table', 'assets/exams/eng7b-zq-fin-2025/writing_table.png', '作文提示表格：端午节小组成员活动记录', 420);
+  // === #240 2026年11月济南市章丘区八年级上学期期中英语真题（5幅1:1原卷超清配图） ===
+  setImg('eng8a_zq_mid_26_q76', 'assets/exams/eng8a-zq-mid-2026/q76.png', '第76题图', 230);
+  setImg('eng8a_zq_mid_26_q77', 'assets/exams/eng8a-zq-mid-2026/q77.png', '第77题图', 230);
+  setImg('eng8a_zq_mid_26_q78', 'assets/exams/eng8a-zq-mid-2026/q78.png', '第78题图', 230);
+  setImg('eng8a_zq_mid_26_q79', 'assets/exams/eng8a-zq-mid-2026/q79.png', '第79题图', 230);
+  setImg('eng8a_zq_mid_26_q80', 'assets/exams/eng8a-zq-mid-2026/q80.png', '第80题图', 230);
+  // === #241 2026年11月济南市历城区七年级上学期期中英语真题（1幅1:1原卷超清插图） ===
+  setImg('eng7a_lc_mid_26_read_b', 'assets/exams/eng7a-lc-mid-2026/read_b.png', '阅读理解B篇：七年级校园旅行计划（Trip A / Trip B）图文表', 640);
+  // === #242 2025年11月济南市章丘区七年级上学期期中英语真题（5幅1:1原卷超清插图） ===
+  setImg('eng7a_zq_mid_25_q47', 'assets/exams/eng7a-zq-mid-2025/q47.png', '第47题图', 240);
+  setImg('eng7a_zq_mid_25_q48', 'assets/exams/eng7a-zq-mid-2025/q48.png', '第48题图', 240);
+  setImg('eng7a_zq_mid_25_q49', 'assets/exams/eng7a-zq-mid-2025/q49.png', '第49题图', 240);
+  setImg('eng7a_zq_mid_25_q50', 'assets/exams/eng7a-zq-mid-2025/q50.png', '第50题图', 240);
+  setImg('eng7a_zq_mid_25_q51', 'assets/exams/eng7a-zq-mid-2025/q51.png', '第51题图', 240);
+  // === #243 2026年6月济南市历下区七年级下学期期末英语真题（6幅1:1原卷超清配图） ===
+  setImg('eng7b_lx_fin_26_read_a', 'assets/exams/eng7b-lx-fin-2026/read_a.png', '阅读理解A篇：Come and Visit Greenland Wildlife Zoo! 游览指南海报', 560);
+  setImg('eng7b_lx_fin_26_q76',    'assets/exams/eng7b-lx-fin-2026/q76.png',    '第76题图', 230);
+  setImg('eng7b_lx_fin_26_q77',    'assets/exams/eng7b-lx-fin-2026/q77.png',    '第77题图', 230);
+  setImg('eng7b_lx_fin_26_q78',    'assets/exams/eng7b-lx-fin-2026/q78.png',    '第78题图', 230);
+  setImg('eng7b_lx_fin_26_q79',    'assets/exams/eng7b-lx-fin-2026/q79.png',    '第79题图', 230);
+  setImg('eng7b_lx_fin_26_q80',    'assets/exams/eng7b-lx-fin-2026/q80.png',    '第80题图', 230);
+  // === #244 2026年1月济南市历下区八年级上学期期末英语真题（6幅1:1原卷超清插图） ===
+  setImg('eng8a_lx_fin_26_read_a', 'assets/exams/eng8a-lx-fin-2026/read_a.png', '阅读A篇济南云巴示意图', 260);
+  setImg('eng8a_lx_fin_26_q76', 'assets/exams/eng8a-lx-fin-2026/q76.png', '第76题图', 230);
+  setImg('eng8a_lx_fin_26_q77', 'assets/exams/eng8a-lx-fin-2026/q77.png', '第77题图', 230);
+  setImg('eng8a_lx_fin_26_q78', 'assets/exams/eng8a-lx-fin-2026/q78.png', '第78题图', 230);
+  setImg('eng8a_lx_fin_26_q79', 'assets/exams/eng8a-lx-fin-2026/q79.png', '第79题图', 230);
+  setImg('eng8a_lx_fin_26_q80', 'assets/exams/eng8a-lx-fin-2026/q80.png', '第80题图', 230);
+  // === #245 2026年1月济南市槐荫区八年级上学期期末英语真题（8幅1:1原卷超清插图） ===
+  setImg('eng8a_hy_fin_26_read_a', 'assets/exams/eng8a-hy-fin-2026/read_a.png', '阅读A篇：Eat Well, Feel Great! 健康饮食指南图文海报', 560);
+  setImg('eng8a_hy_fin_26_q23', 'assets/exams/eng8a-hy-fin-2026/q23.png', '第23题图', 220);
+  setImg('eng8a_hy_fin_26_q38', 'assets/exams/eng8a-hy-fin-2026/q38.png', '第38题图：一天中人体皮质醇水平变化曲线图', 480);
+  setImg('eng8a_hy_fin_26_q76', 'assets/exams/eng8a-hy-fin-2026/q76.png', '第76题图', 220);
+  setImg('eng8a_hy_fin_26_q77', 'assets/exams/eng8a-hy-fin-2026/q77.png', '第77题图', 220);
+  setImg('eng8a_hy_fin_26_q78', 'assets/exams/eng8a-hy-fin-2026/q78.png', '第78题图', 220);
+  setImg('eng8a_hy_fin_26_q79', 'assets/exams/eng8a-hy-fin-2026/q79.png', '第79题图', 220);
+  setImg('eng8a_hy_fin_26_q80', 'assets/exams/eng8a-hy-fin-2026/q80.png', '第80题图', 220);
+  // === #246 2026年11月济南市历城区八年级上学期期中英语真题（3幅1:1原卷超清插图） ===
+  setImg('eng8a_lc_mid_26_read_b', 'assets/exams/eng8a-lc-mid-2026/read_b.png', '阅读理解B篇原卷信息海报：The Folk Art Museum 传统民俗艺术博物馆参观指南', 560);
+  setImg('eng8a_lc_mid_26_read_c', 'assets/exams/eng8a-lc-mid-2026/read_c.png', '阅读理解C篇原卷插图：奇幻童书封面与男孩飞鸟', 220);
+  setImg('eng8a_lc_mid_26_read_d', 'assets/exams/eng8a-lc-mid-2026/read_d.png', '阅读理解D篇原卷插图：身着巨型白腰杓鹬道具服的Matt', 165);
+  // === #247 2026年11月济南高新区八年级上学期期中英语真题（11幅1:1原卷超清插图） ===
+  setImg('eng8a_gx_mid_26_read_a', 'assets/exams/eng8a-gx-mid-2026/read_a.png', '阅读A篇：中国二十四节气网页介绍图文表（雨水、白露、立冬）', 560);
+  setImg('eng8a_gx_mid_26_q40_a', 'assets/exams/eng8a-gx-mid-2026/q40_a.png', '第40题选项A篇章结构图', 150);
+  setImg('eng8a_gx_mid_26_q40_b', 'assets/exams/eng8a-gx-mid-2026/q40_b.png', '第40题选项B篇章结构图', 150);
+  setImg('eng8a_gx_mid_26_q40_c', 'assets/exams/eng8a-gx-mid-2026/q40_c.png', '第40题选项C篇章结构图', 150);
+  setImg('eng8a_gx_mid_26_q40_d', 'assets/exams/eng8a-gx-mid-2026/q40_d.png', '第40题选项D篇章结构图', 150);
+  setImg('eng8a_gx_mid_26_q76', 'assets/exams/eng8a-gx-mid-2026/q76.png', '第76题图', 240);
+  setImg('eng8a_gx_mid_26_q77', 'assets/exams/eng8a-gx-mid-2026/q77.png', '第77题图', 240);
+  setImg('eng8a_gx_mid_26_q78', 'assets/exams/eng8a-gx-mid-2026/q78.png', '第78题图', 240);
+  setImg('eng8a_gx_mid_26_q79', 'assets/exams/eng8a-gx-mid-2026/q79.png', '第79题图', 240);
+  setImg('eng8a_gx_mid_26_q80', 'assets/exams/eng8a-gx-mid-2026/q80.png', '第80题图', 240);
+  setImg('eng8a_gx_mid_26_writing_mindmap', 'assets/exams/eng8a-gx-mid-2026/writing_mindmap.png', '作文思维导图：我的好朋友', 520);
+  // === #248 2026年4月济南市槐荫区八年级下学期期中英语真题（6幅1:1原卷超清插图） ===
+  setImg('eng8b_hy_mid_26_read_a', 'assets/exams/eng8b-hy-mid-2026/read_a.png', '阅读理解A篇：FIRST AID FOR BURNS 烧伤急救指南图表', 560);
+  setImg('eng8b_hy_mid_26_q76',    'assets/exams/eng8b-hy-mid-2026/q76.png',    '第76题图', 230);
+  setImg('eng8b_hy_mid_26_q77',    'assets/exams/eng8b-hy-mid-2026/q77.png',    '第77题图', 230);
+  setImg('eng8b_hy_mid_26_q78',    'assets/exams/eng8b-hy-mid-2026/q78.png',    '第78题图', 230);
+  setImg('eng8b_hy_mid_26_q79',    'assets/exams/eng8b-hy-mid-2026/q79.png',    '第79题图', 230);
+  setImg('eng8b_hy_mid_26_q80',    'assets/exams/eng8b-hy-mid-2026/q80.png',    '第80题图', 230);
 })();
