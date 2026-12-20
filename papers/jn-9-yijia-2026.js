@@ -5009,52 +5009,61 @@ window.JINAN_PAPERS.push({
       "title": "十、书面表达第二节 · 作文《Enjoy Sports, Keep Fit!》（满分25分）",
       "type": "writing",
       "instruction": "假定你是李华，你校英语社团发起了关于“激励青少年进行体育运动”的主题论坛活动。请你根据思维导图（P.E. classes 体育课 / Sports meetings 运动会 / National fitness centers 全民健身中心 / Jogging 慢跑 / Ball games 球类比赛）做出两种最佳选择，并用英语写一篇文章，发表在论坛上。\n内容包括：\n1. 你的选择；\n2. 陈述理由；\n3. 发出倡议。\n\n注意：\n1. 词数 100 左右，题目已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等信息。\n参考词汇：encouraging 激励人的",
-      "modelEssay": "Enjoy Sports, Keep Fit!\n\nNowadays, many teenagers spend too much time on screens and lack exercise. To encourage teenagers to do more sports, I think P.E. classes and ball games are the two best choices.\n\nFirst, colorful P.E. classes are an encouraging and regular way for every student to exercise. With professional teachers' guidance, we can learn sports skills safely and build up our bodies together during busy school days. Second, ball games like basketball and football are exciting and popular among teenagers. They not only help us relax after class, but also teach us the spirit of teamwork and never giving up.\n\nSports bring us energy, health, and true friendship. Let's step out of the classroom, join in sports actively, and enjoy a healthier and happier teenage life!",
+      "modelEssay": "Enjoy Sports, Keep Fit!\n    Nowadays, many teenagers spend too much time on screens. I think jogging and ball games are the two best choices to help them enjoy sports.\n    First, jogging is easy for everyone to start. It needs no special equipment, and just twenty minutes a day can make us stronger. Second, ball games like basketball and football are great fun. The cheers from teammates are so encouraging that we never want to give up. Besides, we can learn teamwork and make new friends.\n    Let's put down our phones and go outside to exercise for at least an hour every day. Enjoy sports, keep fit!",
       "handout": {
-        "title": "书面表达《Enjoy Sports, Keep Fit!》· 思维导图选择类作文讲义",
+        "title": "书面表达《Enjoy Sports, Keep Fit!》· 选择 + 理由 + 倡议类论坛文章写作讲义",
         "corePoints": [
-          "审题要点：身份是李华，文章发表在英语社团的论坛上；要从思维导图五项（P.E. classes / Sports meetings / National fitness centers / Jogging / Ball games）中选出“两种最佳选择”；三个内容要点——你的选择、陈述理由、发出倡议，缺一不可；词数 100 左右，标题已给出，不计入词数。",
-          "结构：第 1 段点出现状并亮明两种选择 → 第 2 段用 First / Second 分别陈述理由（每项写 2 句左右，说清“好在哪里”）→ 第 3 段总结并发出倡议（Let's …!）。",
-          "高分句型：To encourage teenagers to do more sports, I think … are the two best choices. / With professional teachers' guidance, we can … / They not only …, but also … / Let's step out of the classroom and …!",
-          "范文亮点：开头用 spend too much time on screens and lack exercise 点明现状；用题目参考词 encouraging 修饰体育课；not only … but also … 并列两个好处；结尾三个动词短语并列，倡议有力。",
-          "也可以选择其他两项，如 jogging（简单易行，随时随地都能进行）+ national fitness centers（设施齐全，周末可以和家人一起锻炼），关键是理由要具体、有说服力。"
+          "审题要点：① 文体是论坛文章，主题是“激励青少年进行体育运动”；② 三个要点——从思维导图（P.E. classes、Sports meetings、National fitness centers、Jogging、Ball games）中做出两种最佳选择、陈述理由、发出倡议；③ 标题已给出，不计入词数；④ 参考词汇 encouraging 要用上、用对；⑤ 不得出现真实人名、校名。",
+          "三段式结构：① 现状 + 选择（Nowadays, many teenagers spend too much time on screens. … jogging and ball games are the two best choices.）→ ② 理由（First 慢跑 … Second 球类 … Besides …）→ ③ 倡议（Let's put down our phones … Enjoy sports, keep fit!）。",
+          "理由要具体：慢跑——easy for everyone to start、needs no special equipment、just twenty minutes a day；球类——great fun、the cheers from teammates are so encouraging、learn teamwork and make new friends。",
+          "参考词汇用法：encouraging 是“令人鼓舞的”，主语是事物（The cheers … are so encouraging）；encouraged 是“（人）受到鼓舞的”。",
+          "高分句型：… are the two best choices to help them enjoy sports；sth. is easy for sb. to do；need no + 名词；so … that …；Let's … for at least an hour every day."
         ],
         "vocabulary": [
+          "spend time on 在……上花时间",
           "teenager 青少年",
-          "lack exercise 缺乏锻炼",
-          "encourage sb to do 鼓励某人做",
+          "choice 选择",
+          "jogging 慢跑",
+          "ball game 球类运动",
+          "be easy for sb. to do 对某人来说做……很容易",
+          "equipment 装备（不可数）",
+          "great fun 非常有趣",
+          "cheer 加油声",
+          "teammate 队友",
           "encouraging 激励人的",
-          "regular 有规律的",
-          "professional 专业的",
-          "guidance 指导",
-          "build up one's body 增强体质",
-          "be popular among 在……中受欢迎",
-          "relax 放松",
-          "the spirit of teamwork 团队合作精神",
-          "never give up 永不放弃",
-          "join in 参加",
+          "so … that … 如此……以至于",
+          "give up 放弃",
+          "teamwork 团队合作",
+          "make friends 交朋友",
+          "put down 放下",
+          "at least 至少",
           "keep fit 保持健康"
         ],
-        "tips": "范文正文约 120 词，用于学习结构和句型；考场上控制在 100 词左右即可。用 First / Second / Let's 等标志词让阅卷老师一眼看到三个要点，文中不要出现真实的人名和校名。"
+        "tips": "只选两项，每项至少两句理由，并且理由要能“激励”大家去运动；倡议用 Let's 写出具体行动。参考词汇 encouraging 一定要用上。正文以 90–110 词为宜（标题不计），文中不出现真实人名、校名。"
       },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "Enjoy Sports, Keep Fit!",
           "zh": "享受运动，保持健康！",
           "words": [
             {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "享受……的乐趣；喜爱"
+            },
+            {
               "w": "keep fit",
               "pos": "phr.",
-              "zh": "保持健康"
+              "zh": "保持健康；保持身材"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "Nowadays, many teenagers spend too much time on screens and lack exercise.",
-          "zh": "如今，许多青少年在电子屏幕上花了太多时间，缺乏锻炼。",
+          "en": "Nowadays, many teenagers spend too much time on screens.",
+          "zh": "如今，许多青少年在电子屏幕前花的时间太多了。",
           "words": [
             {
               "w": "nowadays",
@@ -5067,7 +5076,7 @@ window.JINAN_PAPERS.push({
               "zh": "青少年"
             },
             {
-              "w": "spend time on sth",
+              "w": "spend time on sth.",
               "pos": "phr.",
               "zh": "在某事上花时间"
             },
@@ -5075,38 +5084,23 @@ window.JINAN_PAPERS.push({
               "w": "screen",
               "pos": "n.",
               "zh": "屏幕"
-            },
-            {
-              "w": "lack",
-              "pos": "v.",
-              "zh": "缺乏"
-            },
-            {
-              "w": "exercise",
-              "pos": "n.",
-              "zh": "锻炼；运动"
             }
           ]
         },
         {
           "para": 2,
-          "en": "To encourage teenagers to do more sports, I think P.E. classes and ball games are the two best choices.",
-          "zh": "为了鼓励青少年多参加体育运动，我认为体育课和球类运动是两种最佳选择。",
+          "en": "I think jogging and ball games are the two best choices to help them enjoy sports.",
+          "zh": "我认为，慢跑和球类运动是帮助他们享受运动乐趣的两个最佳选择。",
           "words": [
             {
-              "w": "encourage sb to do sth",
-              "pos": "phr.",
-              "zh": "鼓励某人做某事"
-            },
-            {
-              "w": "P.E. class",
-              "pos": "phr.",
-              "zh": "体育课"
+              "w": "jog",
+              "pos": "v.",
+              "zh": "慢跑（jogging n. 慢跑运动）"
             },
             {
               "w": "ball game",
               "pos": "phr.",
-              "zh": "球类运动"
+              "zh": "球类运动；球类比赛"
             },
             {
               "w": "choice",
@@ -5117,13 +5111,69 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "First, colorful P.E. classes are an encouraging and regular way for every student to exercise.",
-          "zh": "首先，丰富多彩的体育课对每个学生来说，都是一种激励人心又有规律的锻炼方式。",
+          "en": "First, jogging is easy for everyone to start.",
+          "zh": "首先，慢跑人人都能轻松开始。",
           "words": [
             {
-              "w": "colorful",
+              "w": "be easy for sb. to do sth.",
+              "pos": "phr.",
+              "zh": "对某人来说做某事很容易"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It needs no special equipment, and just twenty minutes a day can make us stronger.",
+          "zh": "它不需要任何特殊装备，而且每天只要二十分钟，就能让我们变得更强壮。",
+          "words": [
+            {
+              "w": "special",
               "pos": "adj.",
-              "zh": "丰富多彩的"
+              "zh": "特殊的；特别的"
+            },
+            {
+              "w": "equipment",
+              "pos": "n.",
+              "zh": "装备；设备（不可数）"
+            },
+            {
+              "w": "make sb. + adj.",
+              "pos": "phr.",
+              "zh": "使某人……"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Second, ball games like basketball and football are great fun.",
+          "zh": "其次，篮球、足球这样的球类运动非常有趣。",
+          "words": [
+            {
+              "w": "like",
+              "pos": "prep.",
+              "zh": "像；比如"
+            },
+            {
+              "w": "great fun",
+              "pos": "phr.",
+              "zh": "非常有趣（fun 不可数）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The cheers from teammates are so encouraging that we never want to give up.",
+          "zh": "队友们的加油声非常鼓舞人心，让我们永远都不想放弃。",
+          "words": [
+            {
+              "w": "cheer",
+              "pos": "n.",
+              "zh": "欢呼声；加油声"
+            },
+            {
+              "w": "teammate",
+              "pos": "n.",
+              "zh": "队友"
             },
             {
               "w": "encouraging",
@@ -5131,85 +5181,9 @@ window.JINAN_PAPERS.push({
               "zh": "激励人的；鼓舞人心的"
             },
             {
-              "w": "regular",
-              "pos": "adj.",
-              "zh": "有规律的；定期的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "With professional teachers' guidance, we can learn sports skills safely and build up our bodies together during busy school days.",
-          "zh": "在专业老师的指导下，我们能在忙碌的上学日里安全地学习运动技能，一起强身健体。",
-          "words": [
-            {
-              "w": "professional",
-              "pos": "adj.",
-              "zh": "专业的"
-            },
-            {
-              "w": "guidance",
-              "pos": "n.",
-              "zh": "指导"
-            },
-            {
-              "w": "skill",
-              "pos": "n.",
-              "zh": "技能"
-            },
-            {
-              "w": "safely",
-              "pos": "adv.",
-              "zh": "安全地"
-            },
-            {
-              "w": "build up one's body",
+              "w": "so ... that ...",
               "pos": "phr.",
-              "zh": "增强体质"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Second, ball games like basketball and football are exciting and popular among teenagers.",
-          "zh": "其次，篮球、足球等球类运动令人兴奋，在青少年中很受欢迎。",
-          "words": [
-            {
-              "w": "exciting",
-              "pos": "adj.",
-              "zh": "令人兴奋的"
-            },
-            {
-              "w": "be popular among",
-              "pos": "phr.",
-              "zh": "在……中受欢迎"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "They not only help us relax after class, but also teach us the spirit of teamwork and never giving up.",
-          "zh": "它们不仅能帮助我们在课后放松身心，还能教会我们团队合作和永不放弃的精神。",
-          "words": [
-            {
-              "w": "not only … but also …",
-              "pos": "phr.",
-              "zh": "不仅……而且……"
-            },
-            {
-              "w": "relax",
-              "pos": "v.",
-              "zh": "放松"
-            },
-            {
-              "w": "spirit",
-              "pos": "n.",
-              "zh": "精神"
-            },
-            {
-              "w": "teamwork",
-              "pos": "n.",
-              "zh": "团队合作"
+              "zh": "如此……以至于……"
             },
             {
               "w": "give up",
@@ -5219,55 +5193,407 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "Sports bring us energy, health, and true friendship.",
-          "zh": "运动给我们带来活力、健康和真挚的友谊。",
+          "para": 3,
+          "en": "Besides, we can learn teamwork and make new friends.",
+          "zh": "此外，我们还能学会团队合作，结交新朋友。",
           "words": [
             {
-              "w": "energy",
-              "pos": "n.",
-              "zh": "活力；精力"
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外；而且"
             },
             {
-              "w": "health",
+              "w": "teamwork",
               "pos": "n.",
-              "zh": "健康"
+              "zh": "团队合作"
             },
             {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
+              "w": "make friends",
+              "pos": "phr.",
+              "zh": "交朋友"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Let's step out of the classroom, join in sports actively, and enjoy a healthier and happier teenage life!",
-          "zh": "让我们走出教室，积极参加体育运动，享受更健康、更快乐的青春生活吧！",
+          "en": "Let's put down our phones and go outside to exercise for at least an hour every day.",
+          "zh": "让我们放下手机，走到户外，每天至少锻炼一个小时吧。",
           "words": [
             {
-              "w": "step out of",
+              "w": "put down",
               "pos": "phr.",
-              "zh": "走出"
+              "zh": "放下"
             },
             {
-              "w": "join in",
+              "w": "exercise",
+              "pos": "v.",
+              "zh": "锻炼；运动"
+            },
+            {
+              "w": "at least",
               "pos": "phr.",
-              "zh": "参加（活动）"
-            },
-            {
-              "w": "actively",
-              "pos": "adv.",
-              "zh": "积极地"
-            },
-            {
-              "w": "teenage",
-              "pos": "adj.",
-              "zh": "青少年的；青春期的"
+              "zh": "至少"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Enjoy sports, keep fit!",
+          "zh": "享受运动，保持健康！",
+          "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "议论性短文 · 论坛发言（选择 + 理由 + 倡议）：本质是“亮出两项选择 → 逐条说理 → 发出号召”的倡议类文章",
+          "audience": "参加英语社团“激励青少年进行体育运动”主题论坛的同学们——文章要能说动同龄人去运动，所以理由要贴近中学生的生活，结尾要有号召力",
+          "person": "第一人称表达观点（I think）；说理时用 we / us，把自己和读者放在一起；倡议用 Let's …，拉近与读者的距离",
+          "tense": "全文以一般现在时为主：现状（spend）、选择（are the two best choices）、理由（is easy, needs, can make, are）都是在讲普遍情况；倡议用祈使句（Let's …；Enjoy sports, keep fit!）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。标题 Enjoy Sports, Keep Fit! 已给出，不计入总词数：本文正文 102 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Enjoy Sports, Keep Fit!"
+          ],
+          "points": [
+            {
+              "point": "你的选择：从思维导图的五项中选出两种最佳选择（本文选 Jogging 和 Ball games）",
+              "quote": "I think jogging and ball games are the two best choices to help them enjoy sports."
+            },
+            {
+              "point": "陈述理由 ①：为什么选慢跑",
+              "quote": [
+                "First, jogging is easy for everyone to start.",
+                "It needs no special equipment, and just twenty minutes a day can make us stronger."
+              ]
+            },
+            {
+              "point": "陈述理由 ②：为什么选球类运动（用上参考词汇 encouraging）",
+              "quote": [
+                "Second, ball games like basketball and football are great fun.",
+                "The cheers from teammates are so encouraging that we never want to give up.",
+                "Besides, we can learn teamwork and make new friends."
+              ]
+            },
+            {
+              "point": "发出倡议",
+              "quote": [
+                "Let's put down our phones and go outside to exercise for at least an hour every day.",
+                "Enjoy sports, keep fit!"
+              ]
+            }
+          ],
+          "notes": [
+            "只能“选两项”：思维导图有 P.E. classes、Sports meetings、National fitness centers、Jogging、Ball games 五项，写两项最佳选择，不要把五项全部罗列一遍。",
+            "每一项选择都要配理由，而且理由要扣住论坛主题“激励青少年运动”：慢跑——门槛低、人人能开始；球类——有趣、队友的鼓励让人坚持。",
+            "参考词汇 encouraging（激励人的）是形容词，说明“事物令人鼓舞”：The cheers … are so encouraging。不要写成 I am encouraging，也不要和 encouraged（人受到鼓舞）混用。",
+            "“发出倡议”是独立要点，最容易写得太空。用 Let's … 写出具体行动（放下手机、走到户外、每天至少锻炼一小时），比只写 Let's do more sports. 有说服力。",
+            "标题已给出，照抄在第一行，不计入词数；文中不得出现真实的人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（2 句）",
+            "content": "现状：青少年花太多时间在屏幕前 → 亮出选择：jogging and ball games are the two best choices。",
+            "purpose": "先说“为什么需要激励”，再给出选择，开门见山完成要点 1。"
+          },
+          {
+            "part": "第 2 段 · 陈述理由（约 58 词）",
+            "content": "First 慢跑：容易开始 + 不需装备、每天二十分钟就见效；Second 球类：有趣 + 队友的加油让人不放弃 + Besides 学会合作、结交朋友。",
+            "purpose": "两项选择各配具体理由，First / Second / Besides 层次分明；参考词汇 encouraging 用在最自然的位置。"
+          },
+          {
+            "part": "第 3 段 · 发出倡议（2 句）",
+            "content": "Let's put down our phones and go outside to exercise for at least an hour every day. → 口号 Enjoy sports, keep fit!",
+            "purpose": "完成要点 3；“放下手机”与开头的“屏幕时间太长”呼应，口号回扣标题。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头写现状，引出“为什么要激励大家运动”",
+            "detail": "论坛的主题是“激励青少年进行体育运动”，开头先说一个大家都熟悉的问题：Nowadays, many teenagers spend too much time on screens.（如今很多青少年花太多时间在屏幕前）。spend time on sth. 是“在某事上花时间”；time 是不可数名词，所以用 too much time，不能写 too many time。这句话交代了写作的背景，后面的选择和倡议都从这里出发。",
+            "write": "Nowadays, many teenagers spend too much time on screens.",
+            "why": "现状只写一句，迅速把读者带进话题，又为结尾“放下手机”的倡议埋下伏笔。"
+          },
+          {
+            "title": "亮出选择：两种最佳选择一句说清",
+            "detail": "题目要求“做出两种最佳选择”，第二句就把选择亮出来：I think jogging and ball games are the two best choices，the two best choices 直接对应题目的“两种最佳选择”。后面再用不定式 to help them enjoy sports 作后置定语修饰 choices（能帮助他们享受运动乐趣的选择），them 指上一句的 many teenagers，既扣住论坛主题“激励青少年运动”，又呼应标题里的 Enjoy Sports。注意不要写成 To help them enjoy sports, I think …：句首的不定式逻辑主语是 I，变成“我为了帮助他们而认为”，逻辑不通。思维导图里写的是 Jogging、Ball games，放进句子中间时首字母要小写。",
+            "write": "I think jogging and ball games are the two best choices to help them enjoy sports.",
+            "why": "要点 1 一句完成，阅卷老师一眼就能看到“选了哪两项”；不定式后置定语让选择和论坛主题紧紧相连。"
+          },
+          {
+            "title": "理由一：慢跑门槛低，人人都能开始",
+            "detail": "用 First 引出第一个选择的理由。要激励别人运动，最重要的是“容易开始”，所以写 jogging is easy for everyone to start（sth. is easy for sb. to do，“对某人来说做某事很容易”）。再用两个具体事实支撑：It needs no special equipment（不需要特殊装备；no 直接放在名词前，比 doesn't need any 简洁）；just twenty minutes a day can make us stronger（每天只要二十分钟就能让我们更强壮，make sb. + 形容词）。just 强调“只要这么一点时间”，正好说明“容易”。",
+            "write": [
+              "First, jogging is easy for everyone to start.",
+              "It needs no special equipment, and just twenty minutes a day can make us stronger."
+            ],
+            "why": "理由不是空喊“慢跑对健康有好处”，而是用“不需装备”“每天二十分钟”两个细节说明它为什么适合每一个青少年，有说服力。"
+          },
+          {
+            "title": "理由二：球类运动有趣、有人鼓励——用上参考词汇",
+            "detail": "Second 引出第二个选择。先写最直接的吸引力：ball games like basketball and football are great fun（like 是介词“比如”；fun 是不可数名词，great fun 意为“非常有趣”，前面不加 a）。再写“激励”作用，自然用上参考词汇：The cheers from teammates are so encouraging that we never want to give up.——so + 形容词 + that 从句，写出“鼓舞到让我们永远不想放弃”。encouraging 是“令人鼓舞的”，主语是事物（the cheers）。最后用 Besides 补充第三个好处：learn teamwork and make new friends。",
+            "write": [
+              "Second, ball games like basketball and football are great fun.",
+              "The cheers from teammates are so encouraging that we never want to give up.",
+              "Besides, we can learn teamwork and make new friends."
+            ],
+            "why": "参考词汇用在最贴切的位置，而且“队友的加油让人坚持”正好扣住论坛主题“激励”；Besides 再补一个好处，理由更充分。"
+          },
+          {
+            "title": "发出倡议：具体行动 + 口号收尾",
+            "detail": "要点 3 是“发出倡议”，用 Let's … 号召大家一起行动。倡议要具体：put down our phones（放下手机，呼应开头的 too much time on screens）、go outside to exercise（不定式表目的）、for at least an hour every day（每天至少一小时）。Let's = Let us，后面接动词原形，并列的 go 也用原形。最后一句 Enjoy sports, keep fit! 回扣标题，像口号一样简短有力。",
+            "write": [
+              "Let's put down our phones and go outside to exercise for at least an hour every day.",
+              "Enjoy sports, keep fit!"
+            ],
+            "why": "倡议有具体行动、有时间要求，又和开头首尾呼应；口号式结尾简洁，有感染力。"
+          },
+          {
+            "title": "全文自查",
+            "detail": "交卷前逐项检查：① 三个要点——选择（第 1 段末句）、两项理由（第 2 段 First / Second）、倡议（第 3 段）是否都有；② 参考词汇 encouraging 用作形容词，主语是事物；③ 时态以一般现在时为主，倡议用祈使句；④ 正文 102 词（标题不计）；⑤ 没有真实人名、校名；⑥ 细节：too much time、easy for everyone to start、great fun 不加 a、so … that …、Let's + 动词原形。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够；最后的自查就是把这五项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯、衔接自然；完全达到写作目的。本文三个要点齐全，参考词汇用对，三段结构清楚，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "选择：第 1 段明确写出 jogging and ball games are the two best choices；理由：慢跑写了“容易开始、不需装备、每天二十分钟见效”，球类写了“有趣、队友的鼓励让人坚持、学会合作和交友”；倡议：Let's put down our phones and go outside to exercise for at least an hour every day.。每条理由都扣住“激励青少年运动”这个主题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构多样而自然：不定式作后置定语（the two best choices to help them enjoy sports）、sth. is easy for sb. to do、need no + 名词、make sb. + 形容词、so … that …、go outside to exercise。参考词汇 encouraging 用作形容词，用法准确；短语地道：spend time on、great fun、give up、make new friends、put down、at least、keep fit。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：现状 + 选择 → 理由 → 倡议。理由段用 First、Second、Besides 分层；结尾的 put down our phones 呼应开头的 too much time on screens，Enjoy sports, keep fit! 回扣标题，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄题目；论坛发言用 I think 表态、用 we 说理、用 Let's 号召，语气积极、有感染力，符合“激励”的写作目的。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 102 词，符合“100 词左右”（标题不计）；没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I think P.E. classes, sports meetings, national fitness centers, jogging and ball games are all good.",
+            "right": "I think jogging and ball games are the two best choices.",
+            "why": "题目要求“做出两种最佳选择”，五项全部罗列等于没有选择，也没有篇幅写理由。"
+          },
+          {
+            "wrong": "Ball games are very encourage. / The cheers are encouraged.",
+            "right": "The cheers from teammates are so encouraging that we never want to give up.",
+            "why": "encourage 是动词；“令人鼓舞的”用 -ing 形容词 encouraging，主语是事物；encouraged 是“（人）受到鼓舞的”，如 We feel encouraged.。"
+          },
+          {
+            "wrong": "Many teenagers spend too many time to play phones.",
+            "right": "Many teenagers spend too much time on screens.",
+            "why": "time 不可数，用 too much；spend time on sth. 或 spend time (in) doing sth.，不能接 to do。"
+          },
+          {
+            "wrong": "Jogging is good. Ball games are good too.",
+            "right": "First, jogging is easy for everyone to start. It needs no special equipment …",
+            "why": "理由要具体（为什么好、好在哪里），只说 good 等于没有陈述理由，要点 2 会被判不充分。"
+          },
+          {
+            "wrong": "Ball games are a great fun.",
+            "right": "Ball games are great fun.",
+            "why": "fun 是不可数名词，前面不加 a；“很有趣”说 great fun / a lot of fun。"
+          },
+          {
+            "wrong": "Let's to go outside and exercises every day.",
+            "right": "Let's go outside and exercise every day.",
+            "why": "Let's 后接动词原形，and 连接的并列动词 exercise 也用原形。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "spend time on sth.",
+            "pos": "phr.",
+            "zh": "在某事上花时间",
+            "note": "spend time (in) doing sth. 花时间做某事",
+            "inEssay": "spend too much time on screens",
+            "inEssayZh": "在电子屏幕前花太多时间"
+          },
+          {
+            "w": "teenager",
+            "pos": "n.",
+            "zh": "青少年",
+            "inEssay": "many teenagers",
+            "inEssayZh": "许多青少年"
+          },
+          {
+            "w": "choice",
+            "pos": "n.",
+            "zh": "选择",
+            "note": "动词 choose；make a choice 做出选择",
+            "inEssay": "the two best choices",
+            "inEssayZh": "两个最佳选择"
+          },
+          {
+            "w": "jogging",
+            "pos": "n.",
+            "zh": "慢跑（运动）",
+            "note": "jog v. 慢跑；go jogging 去慢跑",
+            "inEssay": "jogging and ball games",
+            "inEssayZh": "慢跑和球类运动"
+          },
+          {
+            "w": "ball game",
+            "pos": "phr.",
+            "zh": "球类运动；球类比赛",
+            "inEssay": "ball games like basketball and football",
+            "inEssayZh": "篮球、足球这样的球类运动"
+          },
+          {
+            "w": "be easy for sb. to do sth.",
+            "pos": "phr.",
+            "zh": "对某人来说做某事很容易",
+            "inEssay": "jogging is easy for everyone to start",
+            "inEssayZh": "慢跑人人都能轻松开始"
+          },
+          {
+            "w": "equipment",
+            "pos": "n.",
+            "zh": "装备；设备",
+            "note": "不可数名词，不加 s",
+            "inEssay": "It needs no special equipment",
+            "inEssayZh": "它不需要任何特殊装备"
+          },
+          {
+            "w": "make sb. + adj.",
+            "pos": "phr.",
+            "zh": "使某人……",
+            "inEssay": "can make us stronger",
+            "inEssayZh": "能让我们变得更强壮"
+          },
+          {
+            "w": "great fun",
+            "pos": "phr.",
+            "zh": "非常有趣",
+            "note": "fun 不可数，不说 a great fun",
+            "inEssay": "are great fun",
+            "inEssayZh": "非常有趣"
+          },
+          {
+            "w": "cheer",
+            "pos": "n.",
+            "zh": "欢呼声；加油声",
+            "note": "cheer for sb. 为某人加油",
+            "inEssay": "The cheers from teammates",
+            "inEssayZh": "队友们的加油声"
+          },
+          {
+            "w": "teammate",
+            "pos": "n.",
+            "zh": "队友",
+            "inEssay": "The cheers from teammates",
+            "inEssayZh": "队友们的加油声"
+          },
+          {
+            "w": "encouraging",
+            "pos": "adj.",
+            "zh": "激励人的；鼓舞人心的",
+            "note": "encourage v. 鼓励；encouraged adj.（人）受到鼓舞的",
+            "inEssay": "are so encouraging",
+            "inEssayZh": "非常鼓舞人心"
+          },
+          {
+            "w": "so ... that ...",
+            "pos": "phr.",
+            "zh": "如此……以至于……",
+            "inEssay": "so encouraging that we never want to give up",
+            "inEssayZh": "鼓舞人心到让我们永远不想放弃"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "we never want to give up",
+            "inEssayZh": "我们永远不想放弃"
+          },
+          {
+            "w": "teamwork",
+            "pos": "n.",
+            "zh": "团队合作",
+            "inEssay": "we can learn teamwork",
+            "inEssayZh": "我们能学会团队合作"
+          },
+          {
+            "w": "make friends",
+            "pos": "phr.",
+            "zh": "交朋友",
+            "inEssay": "make new friends",
+            "inEssayZh": "结交新朋友"
+          },
+          {
+            "w": "put down",
+            "pos": "phr.",
+            "zh": "放下",
+            "inEssay": "Let's put down our phones",
+            "inEssayZh": "让我们放下手机"
+          },
+          {
+            "w": "at least",
+            "pos": "phr.",
+            "zh": "至少",
+            "inEssay": "for at least an hour every day",
+            "inEssayZh": "每天至少一个小时"
+          },
+          {
+            "w": "keep fit",
+            "pos": "phr.",
+            "zh": "保持健康；保持身材",
+            "note": "= keep healthy",
+            "inEssay": "Enjoy sports, keep fit!",
+            "inEssayZh": "享受运动，保持健康！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I think jogging and ball games are the two best choices to help them enjoy sports.",
+            "zh": "我认为，慢跑和球类运动是帮助他们享受运动乐趣的两个最佳选择。",
+            "pattern": "I think A and B are the two best choices to do sth.",
+            "note": "选择类作文的开门句：主句亮出选择，不定式后置定语扣主题。迁移：I think planting trees and saving energy are the two best choices to make our school greener."
+          },
+          {
+            "en": "First, jogging is easy for everyone to start.",
+            "zh": "首先，慢跑人人都能轻松开始。",
+            "pattern": "sth. is easy for sb. to do",
+            "note": "说明一件事“门槛低、人人能做”。迁移：This game is easy for children to learn."
+          },
+          {
+            "en": "It needs no special equipment, and just twenty minutes a day can make us stronger.",
+            "zh": "它不需要任何特殊装备，而且每天只要二十分钟，就能让我们变得更强壮。",
+            "pattern": "need no + 名词；just + 时间 + can make sb. + 形容词比较级",
+            "note": "用具体的数字和细节支撑理由，比空说 It's good for our health. 有力。迁移：Reading needs no special place, and just ten minutes a day can make us wiser."
+          },
+          {
+            "en": "The cheers from teammates are so encouraging that we never want to give up.",
+            "zh": "队友们的加油声非常鼓舞人心，让我们永远都不想放弃。",
+            "pattern": "主语（事物）+ be + so + encouraging + that 从句",
+            "note": "-ing 形容词说明事物“令人……”，so … that … 写出结果。迁移：The story was so moving that many of us cried."
+          },
+          {
+            "en": "Let's put down our phones and go outside to exercise for at least an hour every day.",
+            "zh": "让我们放下手机，走到户外，每天至少锻炼一个小时吧。",
+            "pattern": "Let's do A and do B to do C for at least + 时间 + every day.",
+            "note": "倡议句要有具体行动和时间要求，才有号召力。迁移：Let's turn off the lights and take the stairs to save energy every day."
+          }
+        ],
+        "officialNote": "原参考范文正文 127 词，超出“100 词左右”的要求。本范文选择慢跑和球类运动两项，每项都有具体理由，参考词汇 encouraging 用作形容词，正文 102 词。",
+        "wordCount": "正文 102 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

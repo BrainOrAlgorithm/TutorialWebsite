@@ -5120,41 +5120,42 @@ window.JINAN_PAPERS.push({
       "title": "十、书面表达 · AI 工具给我的学习带来的改变",
       "type": "writing",
       "passage": "AI 工具正掀起时代变革的浪潮，也深刻改变着我们的学习方式。请写一篇英语短文，向学校英文报投稿，结合自身经历，谈谈 AI 工具给你的学习带来了怎样的影响和改变。\n\n内容包括：\n1. What AI tools do you often use?\n2. What do you use them for?\n3. What changes have they brought to your study?\n\n要求：词数 100 词左右；语句通顺，意思连贯，语法正确。文中不得出现真实人名、校名。",
-      "modelEssay": "How AI Tools Have Changed My Study\n\nWith the rapid development of technology, AI tools have become helpful partners in my daily study. Among them, I often use DeepSeek and an English speaking app.\n\nI mainly use these tools to solve difficult problems and improve my language skills. When I get stuck on a math problem, AI explains it step by step instead of just giving me the final answer. Besides, I practice English conversations with my AI app every evening, which corrects my pronunciation and grammar immediately.\n\nThanks to AI tools, my study has changed greatly. First, I save much time and learn much more efficiently than before. More importantly, I have become more confident and active in exploring new knowledge. Of course, I always remind myself to think independently first and use AI wisely rather than depend on it completely.",
+      "modelEssay": "    AI tools are changing the way we learn. I often use two of them: an AI chat assistant and an English speaking app.\n    I use the chat assistant to understand difficult math problems. Instead of just giving me the answers, it explains them step by step. I also use the speaking app to practice oral English every evening, and it corrects my pronunciation at once.\n    These tools have brought great changes to my studies. Now I do better in math, and I'm no longer afraid of speaking English. But I never let AI do my homework, because it should help me think, not think for me.",
       "handout": {
-        "title": "书面表达《AI 工具给我的学习带来的改变》满分攻略",
+        "title": "书面表达《AI 工具给我的学习带来的改变》· 问题式要点投稿写作讲义",
         "corePoints": [
-          "审题：向学校英文报投稿，以第一人称结合自身经历来写；介绍常用工具和用途用一般现在时，说明已经带来的变化用现在完成时（have changed / have become）。",
-          "三个要点缺一不可：① 常用的 AI 工具（如 AI 学习助手、英语口语应用、智能词典）；② 用它们做什么（分步讲解难题、练习口语、纠正发音和语法）；③ 带来的改变（节省时间、效率提高、更自信更主动），结尾再加一句辩证的提醒（先独立思考，不完全依赖 AI）。",
-          "三段式结构：开头点题（With the rapid development of technology, AI tools have become ...）→ 中间写工具与用途（I mainly use these tools to ... When I ..., AI ... Besides, ...）→ 结尾写改变并升华（Thanks to AI tools, ... First, ... More importantly, ... Of course, ...）。",
-          "高分句型：With the rapid development of ...；instead of just giving me the final answer；..., which corrects my pronunciation and grammar immediately（非限制性定语从句）；Thanks to ..., my study has changed greatly；remind myself to ... rather than depend on it completely。",
-          "过渡词串联全文：Among them / When / Besides / Thanks to / First / More importantly / Of course。"
+          "审题要点：① 文体是向学校英文报投稿的短文，第一人称，结合自身经历；② 三个问题都要回答——What AI tools do you often use? / What do you use them for? / What changes have they brought to your study?；③ 100 词左右，没有要求标题，全文都计入词数；④ 不得出现真实人名、校名。",
+          "三段式结构：① 点题 + 两种工具（AI tools are changing the way we learn. I often use two of them: …）→ ② 两种工具的用途和作用 → ③ 总述变化 + 两个具体变化 + 一句态度。",
+          "范文关键句：I use the chat assistant to understand difficult math problems.；Instead of just giving me the answers, it explains them step by step.；These tools have brought great changes to my studies.；But I never let AI do my homework, because it should help me think, not think for me.",
+          "时态：用途、作用、现状用一般现在时；总述变化用现在完成时（have brought）；开头 are changing 用现在进行时。",
+          "高分句型：the way we learn；use sth. to do sth.；Instead of doing …；no longer；be afraid of doing；let sb. do sth.。"
         ],
         "vocabulary": [
-          "rapid development 飞速发展",
-          "technology 科技",
-          "partner 伙伴",
-          "mainly 主要地",
-          "solve difficult problems 解决难题",
-          "improve language skills 提高语言能力",
-          "get stuck on 被……难住",
+          "the way we learn 我们学习的方式",
+          "chat assistant 聊天助手",
+          "app 应用程序",
+          "use sth. to do sth. 用某物做某事",
+          "instead of doing 而不是做……",
+          "explain 讲解",
           "step by step 一步一步地",
-          "instead of 而不是",
-          "correct 纠正",
+          "oral English 英语口语",
+          "correct v. 纠正",
           "pronunciation 发音",
-          "efficiently 高效地",
-          "confident 自信的",
-          "think independently 独立思考",
-          "depend on 依赖"
+          "at once 立刻",
+          "bring changes to 给……带来变化",
+          "do better in 在……方面做得更好",
+          "no longer 不再",
+          "be afraid of doing 害怕做某事",
+          "let sb. do sth. 让某人做某事"
         ],
-        "tips": "范文约 140 词，用于学习结构和句型；考场上要求 100 词左右，可以把第二段的两种用途各压缩成一句。文中不得出现真实的人名、校名；介绍 AI 工具时写清工具类型和具体用途即可。"
+        "tips": "三个问题按顺序一段答一个，答案都要落到“我”的具体经历上：用什么、怎么用、有什么变化。变化最好和用途一一对应。全文以 90–110 词为宜（如果自拟标题，标题也算词数）；不写真实人名、校名，产品用类别说法即可。"
       },
       "subtitle": "满分25分 · 词数100左右",
       "translation": [
         {
           "para": 1,
-          "en": "How AI Tools Have Changed My Study",
-          "zh": "AI 工具如何改变了我的学习",
+          "en": "AI tools are changing the way we learn.",
+          "zh": "AI 工具正在改变我们的学习方式。",
           "words": [
             {
               "w": "tool",
@@ -5162,93 +5163,60 @@ window.JINAN_PAPERS.push({
               "zh": "工具"
             },
             {
-              "w": "change",
-              "pos": "v.",
-              "zh": "改变"
+              "w": "the way we learn",
+              "pos": "phr.",
+              "zh": "我们学习的方式"
             }
-          ],
-          "heading": true
+          ]
         },
         {
-          "para": 2,
-          "en": "With the rapid development of technology, AI tools have become helpful partners in my daily study.",
-          "zh": "随着科技的飞速发展，AI 工具已经成为我日常学习中得力的伙伴。",
+          "para": 1,
+          "en": "I often use two of them: an AI chat assistant and an English speaking app.",
+          "zh": "我常用其中的两种：一个 AI 聊天助手和一款英语口语应用。",
           "words": [
             {
-              "w": "with the development of",
+              "w": "chat assistant",
               "pos": "phr.",
-              "zh": "随着……的发展"
+              "zh": "聊天助手"
             },
             {
-              "w": "rapid",
-              "pos": "adj.",
-              "zh": "迅速的；飞速的"
-            },
-            {
-              "w": "technology",
+              "w": "app",
               "pos": "n.",
-              "zh": "科技；技术"
-            },
-            {
-              "w": "partner",
-              "pos": "n.",
-              "zh": "伙伴"
-            },
-            {
-              "w": "daily",
-              "pos": "adj.",
-              "zh": "日常的"
+              "zh": "应用程序；手机软件"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Among them, I often use DeepSeek and an English speaking app.",
-          "zh": "在这些工具中，我经常使用 DeepSeek 和一款英语口语应用。",
+          "en": "I use the chat assistant to understand difficult math problems.",
+          "zh": "我用聊天助手来弄懂数学难题。",
           "words": [
             {
-              "w": "among",
-              "pos": "prep.",
-              "zh": "在……之中"
+              "w": "use sth. to do sth.",
+              "pos": "phr.",
+              "zh": "用某物做某事"
+            },
+            {
+              "w": "understand",
+              "pos": "v.",
+              "zh": "理解；弄懂"
+            },
+            {
+              "w": "difficult",
+              "pos": "adj.",
+              "zh": "困难的"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "I mainly use these tools to solve difficult problems and improve my language skills.",
-          "zh": "我主要用这些工具来解决难题、提高语言能力。",
+          "para": 2,
+          "en": "Instead of just giving me the answers, it explains them step by step.",
+          "zh": "它不只是把答案直接给我，而是一步一步地讲解题目。",
           "words": [
             {
-              "w": "mainly",
-              "pos": "adv.",
-              "zh": "主要地"
-            },
-            {
-              "w": "solve",
-              "pos": "v.",
-              "zh": "解决"
-            },
-            {
-              "w": "improve",
-              "pos": "v.",
-              "zh": "提高；改进"
-            },
-            {
-              "w": "language skills",
+              "w": "instead of doing sth.",
               "pos": "phr.",
-              "zh": "语言技能；语言能力"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "When I get stuck on a math problem, AI explains it step by step instead of just giving me the final answer.",
-          "zh": "当我被一道数学题难住时，AI 会一步一步地给我讲解，而不是只给我最终答案。",
-          "words": [
-            {
-              "w": "get stuck on",
-              "pos": "phr.",
-              "zh": "被……难住；卡在……上"
+              "zh": "而不是做某事"
             },
             {
               "w": "explain",
@@ -5258,34 +5226,24 @@ window.JINAN_PAPERS.push({
             {
               "w": "step by step",
               "pos": "phr.",
-              "zh": "一步一步地"
-            },
-            {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "而不是"
-            },
-            {
-              "w": "final",
-              "pos": "adj.",
-              "zh": "最终的"
+              "zh": "一步一步地；逐步地"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Besides, I practice English conversations with my AI app every evening, which corrects my pronunciation and grammar immediately.",
-          "zh": "此外，我每天晚上都用 AI 应用练习英语对话，它能立即纠正我的发音和语法。",
+          "para": 2,
+          "en": "I also use the speaking app to practice oral English every evening, and it corrects my pronunciation at once.",
+          "zh": "我还每天晚上用口语应用练习英语口语，它能立刻纠正我的发音。",
           "words": [
-            {
-              "w": "besides",
-              "pos": "adv.",
-              "zh": "此外；而且"
-            },
             {
               "w": "practice",
               "pos": "v.",
               "zh": "练习"
+            },
+            {
+              "w": "oral English",
+              "pos": "phr.",
+              "zh": "英语口语"
             },
             {
               "w": "correct",
@@ -5298,121 +5256,408 @@ window.JINAN_PAPERS.push({
               "zh": "发音"
             },
             {
-              "w": "grammar",
+              "w": "at once",
+              "pos": "phr.",
+              "zh": "立刻；马上"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These tools have brought great changes to my studies.",
+          "zh": "这些工具给我的学习带来了巨大的变化。",
+          "words": [
+            {
+              "w": "bring changes to sth.",
+              "pos": "phr.",
+              "zh": "给……带来变化（bring-brought-brought）"
+            },
+            {
+              "w": "studies",
               "pos": "n.",
-              "zh": "语法"
-            },
-            {
-              "w": "immediately",
-              "pos": "adv.",
-              "zh": "立即；马上"
+              "zh": "学业；学习（study 表示“学业”时常用复数）"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Thanks to AI tools, my study has changed greatly.",
-          "zh": "多亏了 AI 工具，我的学习发生了很大的变化。",
+          "para": 3,
+          "en": "Now I do better in math, and I'm no longer afraid of speaking English.",
+          "zh": "现在我的数学成绩提高了，而且我也不再害怕说英语了。",
           "words": [
             {
-              "w": "thanks to",
+              "w": "do better in",
               "pos": "phr.",
-              "zh": "多亏；由于"
+              "zh": "在……方面做得更好；……成绩更好"
             },
             {
-              "w": "greatly",
-              "pos": "adv.",
-              "zh": "大大地；非常"
+              "w": "no longer",
+              "pos": "phr.",
+              "zh": "不再"
+            },
+            {
+              "w": "be afraid of doing sth.",
+              "pos": "phr.",
+              "zh": "害怕做某事"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "First, I save much time and learn much more efficiently than before.",
-          "zh": "首先，我节省了很多时间，学习效率也比以前高得多。",
+          "para": 3,
+          "en": "But I never let AI do my homework, because it should help me think, not think for me.",
+          "zh": "但我从不让 AI 替我写作业，因为它应该帮助我思考，而不是替我思考。",
           "words": [
             {
-              "w": "save time",
+              "w": "let sb. do sth.",
               "pos": "phr.",
-              "zh": "节省时间"
+              "zh": "让某人做某事"
             },
             {
-              "w": "efficiently",
-              "pos": "adv.",
-              "zh": "高效地"
-            },
-            {
-              "w": "than before",
-              "pos": "phr.",
-              "zh": "比以前"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "More importantly, I have become more confident and active in exploring new knowledge.",
-          "zh": "更重要的是，我在探索新知识时变得更加自信、更加积极主动了。",
-          "words": [
-            {
-              "w": "more importantly",
-              "pos": "phr.",
-              "zh": "更重要的是"
-            },
-            {
-              "w": "confident",
-              "pos": "adj.",
-              "zh": "自信的"
-            },
-            {
-              "w": "active",
-              "pos": "adj.",
-              "zh": "积极的；主动的"
-            },
-            {
-              "w": "explore",
-              "pos": "v.",
-              "zh": "探索"
-            },
-            {
-              "w": "knowledge",
+              "w": "homework",
               "pos": "n.",
-              "zh": "知识"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Of course, I always remind myself to think independently first and use AI wisely rather than depend on it completely.",
-          "zh": "当然，我总是提醒自己要先独立思考，明智地使用 AI，而不是完全依赖它。",
-          "words": [
+              "zh": "家庭作业"
+            },
             {
-              "w": "remind sb to do sth",
+              "w": "think for sb.",
               "pos": "phr.",
-              "zh": "提醒某人做某事"
-            },
-            {
-              "w": "independently",
-              "pos": "adv.",
-              "zh": "独立地"
-            },
-            {
-              "w": "wisely",
-              "pos": "adv.",
-              "zh": "明智地"
-            },
-            {
-              "w": "rather than",
-              "pos": "phr.",
-              "zh": "而不是"
-            },
-            {
-              "w": "depend on",
-              "pos": "phr.",
-              "zh": "依赖；依靠"
+              "zh": "替某人思考"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "说明 + 记叙类短文 · 英文报投稿：围绕三个问题（常用哪些 AI 工具 / 用来做什么 / 带来哪些变化），结合自身经历写“AI 与我的学习”",
+          "audience": "学校英文报的读者——同学和老师。他们想看到的是“你”的真实经历：AI 工具具体怎样帮你学习、你具体有了什么变化",
+          "person": "第一人称（I / my），因为题目要求“结合自身经历”",
+          "tense": "一般现在时为主：常用的工具（use）、用途和作用（explains, corrects）、现在的状态（do better, I'm no longer afraid）；开头 are changing 用现在进行时，写“正在发生的变化”；总述变化用现在完成时 have brought，表示“到现在为止已经带来的结果”",
+          "wordLimit": "词数 100 词左右，“左右”按 90–110 词把握。原题没有给出标题和开头，也没有要求写标题，全文都计入：本文 106 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "What AI tools do you often use?（常用哪些 AI 工具）",
+              "quote": "I often use two of them: an AI chat assistant and an English speaking app."
+            },
+            {
+              "point": "What do you use them for?（用它们做什么）",
+              "quote": [
+                "I use the chat assistant to understand difficult math problems.",
+                "Instead of just giving me the answers, it explains them step by step.",
+                "I also use the speaking app to practice oral English every evening, and it corrects my pronunciation at once."
+              ]
+            },
+            {
+              "point": "What changes have they brought to your study?（带来了哪些变化，含对 AI 的正确态度）",
+              "quote": [
+                "These tools have brought great changes to my studies.",
+                "Now I do better in math, and I'm no longer afraid of speaking English.",
+                "But I never let AI do my homework, because it should help me think, not think for me."
+              ]
+            }
+          ],
+          "notes": [
+            "三个要点是三个英文问题，答案要一一对应：最好一段回答一个问题，阅卷老师一眼就能找到。",
+            "题目要求“结合自身经历”：工具、用途、变化都写“我”的具体情况（弄懂数学难题、每天晚上练口语、数学成绩提高、不再害怕说英语），不要写成泛泛的“AI 有很多优点”。",
+            "不得出现真实人名、校名。具体的 AI 产品名称也不必写，用 an AI chat assistant、an English speaking app 这样的类别说法，读者一看就懂。",
+            "题目没有要求写标题，本文不加标题，直接分三段作答；如果自拟标题，标题的词也要算进总词数。",
+            "谈 AI 可以加一句“正确使用”的态度（不让 AI 替我写作业），让文章更成熟；但只写一句，不要变成另一个话题。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头 + 问题 1（2 句）",
+            "content": "一句引出话题（AI tools are changing the way we learn.）→ 我常用的两种工具：an AI chat assistant and an English speaking app。",
+            "purpose": "开门见山回答第 1 个问题；two of them 指代上一句的 AI tools，衔接自然。"
+          },
+          {
+            "part": "第 2 段 · 问题 2：用来做什么（3 句）",
+            "content": "聊天助手：弄懂数学难题 + 一步步讲解而不是直接给答案；口语应用：每天晚上练口语 + 立刻纠正发音。",
+            "purpose": "两个工具各写“用途 + 怎样帮我”，都是自己的具体经历。"
+          },
+          {
+            "part": "第 3 段 · 问题 3：带来的变化（3 句）",
+            "content": "总述（have brought great changes）→ 两个具体变化（数学进步、不再害怕说英语）→ 一句态度（AI 帮我思考，而不是替我思考）。",
+            "purpose": "变化和第 2 段的两个工具一一对应；最后一句升华，呼应 instead of just giving me the answers。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头一句引出话题",
+            "detail": "题目背景说 AI 工具正深刻改变我们的学习方式，开头就用一句话把这个意思说出来：AI tools are changing the way we learn.。现在进行时 are changing 表示“正在发生、还在继续的变化”；the way we learn 是“我们学习的方式”，the way 后面直接跟一个句子，非常地道。开头只写一句，马上进入第 1 个问题。",
+            "write": "AI tools are changing the way we learn.",
+            "why": "一句话点题，既回应题目背景，又自然引出下一句“我常用的两种工具”。"
+          },
+          {
+            "title": "回答问题 1：我常用哪两种 AI 工具",
+            "detail": "two of them 指代上一句的 AI tools，避免重复；冒号后面列出两个工具：an AI chat assistant（AI 聊天助手）和 an English speaking app（英语口语应用）。注意冠词：AI 读作 /eɪ aɪ/，English 读作 /ˈɪŋ-/，都以元音音素开头，所以用 an。不写具体的产品名称，用类别说法最清楚。",
+            "write": "I often use two of them: an AI chat assistant and an English speaking app.",
+            "why": "第 1 个问题一句答完，两个工具也给第 2 段的“用途”定好了顺序：先聊天助手，后口语应用。"
+          },
+          {
+            "title": "回答问题 2（工具一）：用聊天助手弄懂数学难题",
+            "detail": "use sth. to do sth.（用某物做某事）正好回答 What do you use them for?：I use the chat assistant to understand difficult math problems.。第二句写它怎样帮我：Instead of just giving me the answers, it explains them step by step.——instead of 后接动名词 giving；just 表示“仅仅、只是”，说明它不是只给答案；step by step 是“一步一步地”；them 指上一句的 problems。这一句也为结尾“正确使用 AI”埋下伏笔：好的用法是弄懂思路，不是抄答案。",
+            "write": [
+              "I use the chat assistant to understand difficult math problems.",
+              "Instead of just giving me the answers, it explains them step by step."
+            ],
+            "why": "用途写得具体（数学难题），还写出了它“怎样”帮助我，结合了自身经历；Instead of doing 是九年级常用的高分结构。"
+          },
+          {
+            "title": "回答问题 2（工具二）：用口语应用练习说英语",
+            "detail": "用 also 引出第二个工具：I also use the speaking app to practice oral English every evening——every evening 写出频率，体现“自身经历”。再用 and 接上它的作用：it corrects my pronunciation at once。correct 在这里是动词“纠正”；pronunciation（发音）是 pronounce 的名词形式，拼写时中间没有 o（不是 pronounciation）；at once 意为“立刻”，突出 AI 能马上反馈。",
+            "write": "I also use the speaking app to practice oral English every evening, and it corrects my pronunciation at once.",
+            "why": "第二个工具同样写“用途 + 作用”，和上一个工具的写法平行，第 2 段结构整齐。"
+          },
+          {
+            "title": "回答问题 3：先总述变化，再写两个具体变化",
+            "detail": "先用现在完成时总述：These tools have brought great changes to my studies.（bring changes to sth. 给……带来变化）——几乎就是把题目 What changes have they brought to your study? 变成了陈述句，阅卷老师一看就知道这段在答第 3 问。study 表示“学业、学习”时，英语里更常用复数 studies（my studies），用单数 my study 容易被理解成“我的书房”。接着写两个具体变化，和第 2 段的两个工具一一对应：数学 → Now I do better in math（do better in 在……方面做得更好）；口语 → I'm no longer afraid of speaking English（no longer 不再；be afraid of 后接动名词 speaking）。",
+            "write": [
+              "These tools have brought great changes to my studies.",
+              "Now I do better in math, and I'm no longer afraid of speaking English."
+            ],
+            "why": "总—分结构清楚；两个变化都是看得见的结果，而且和前文的用途前后呼应，说服力强。"
+          },
+          {
+            "title": "加一句态度，让文章更成熟",
+            "detail": "题目要谈 AI 对学习的“影响”，加一句正确使用 AI 的态度，文章立刻显得有思考：But I never let AI do my homework, because it should help me think, not think for me.。let sb. do sth. 中 let 后的动词不带 to；help me think（帮我思考）和 think for me（替我思考）只换了词序，意思却完全相反，对比鲜明、好记。这一句也呼应第 2 段的 Instead of just giving me the answers。",
+            "write": "But I never let AI do my homework, because it should help me think, not think for me.",
+            "why": "结尾不只是罗列好处，而是给出理性的态度，写作目的（向校报读者分享 AI 对学习的影响）完成得更充分。"
+          },
+          {
+            "title": "全文自查",
+            "detail": "交卷前逐项检查：① 三个问题是否都有答案——工具（第 1 段）、用途（第 2 段）、变化（第 3 段）；② 时态：一般现在时为主，总述变化用现在完成时 have brought；③ 全文 106 词，在 90–110 词之间；④ 没有真实人名、校名；⑤ 细节：an AI、use … to do、instead of giving、pronunciation 的拼写、afraid of speaking、let AI do。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够；自查就是把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯、衔接自然；完全达到写作目的。本文三段分别回答三个问题，语言准确，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "问题 1：an AI chat assistant and an English speaking app；问题 2：聊天助手用来弄懂数学难题（一步步讲解），口语应用用来每天晚上练口语（立刻纠正发音）；问题 3：have brought great changes → 数学进步、不再害怕说英语，并补充一句正确使用 AI 的态度。每一点都是“我”的具体经历，符合“结合自身经历”的要求。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构多样：现在进行时（are changing）、the way we learn、use sth. to do sth.、Instead of doing、现在完成时（have brought）、no longer、be afraid of doing、let sb. do sth.、because 原因状语从句，以及 help me think, not think for me 的对照。词汇准确：explain、step by step、correct、pronunciation、at once、do better in。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三个问题，层次一目了然。two of them 承接开头，also 引出第二个工具，These tools 总起第三段，But 引出态度；变化与用途一一对应（数学—数学，口语—口语），最后一句又呼应第 2 段的 instead of just giving me the answers。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "题目没有要求标题，本文三段直接作答；第一人称讲述自己的经历，语气平实可信，适合在校报上与同学分享。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 106 词，符合“100 词左右”；没有真实人名、校名，也没有写具体的产品名称。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "AI tools have many advantages. They can help people do many things.",
+            "right": "I use the chat assistant to understand difficult math problems.",
+            "why": "题目要求“结合自身经历”，泛泛谈 AI 的好处偏离了“我的学习”，要点会被判不具体。"
+          },
+          {
+            "wrong": "I often use a AI chat assistant.",
+            "right": "I often use an AI chat assistant.",
+            "why": "冠词看读音：AI 读 /eɪ aɪ/，以元音音素开头，用 an。"
+          },
+          {
+            "wrong": "I use it for understand math problems.",
+            "right": "I use it to understand math problems. / I use it for math.",
+            "why": "use sth. to do sth. 后接动词原形；use sth. for 后接名词或动名词。"
+          },
+          {
+            "wrong": "It corrects my pronounce at once.",
+            "right": "It corrects my pronunciation at once.",
+            "why": "pronounce 是动词，作宾语要用名词 pronunciation，拼写中间没有 o。"
+          },
+          {
+            "wrong": "I'm no longer afraid of speak English.",
+            "right": "I'm no longer afraid of speaking English.",
+            "why": "of 是介词，后面接动名词 speaking。"
+          },
+          {
+            "wrong": "But I never let AI to do my homework.",
+            "right": "But I never let AI do my homework.",
+            "why": "let sb. do sth.：let 后面的动词用不带 to 的原形。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "the way we learn",
+            "pos": "phr.",
+            "zh": "我们学习的方式",
+            "note": "the way + 从句：the way he talks 他说话的方式",
+            "inEssay": "changing the way we learn",
+            "inEssayZh": "改变我们的学习方式"
+          },
+          {
+            "w": "chat assistant",
+            "pos": "phr.",
+            "zh": "聊天助手",
+            "inEssay": "an AI chat assistant",
+            "inEssayZh": "一个 AI 聊天助手"
+          },
+          {
+            "w": "app",
+            "pos": "n.",
+            "zh": "应用程序；手机软件",
+            "note": "= application",
+            "inEssay": "an English speaking app",
+            "inEssayZh": "一款英语口语应用"
+          },
+          {
+            "w": "use sth. to do sth.",
+            "pos": "phr.",
+            "zh": "用某物做某事",
+            "note": "use sth. for sth. 把某物用于……",
+            "inEssay": "I use the chat assistant to understand difficult math problems",
+            "inEssayZh": "我用聊天助手来弄懂数学难题"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "而不是做某事；代替做某事",
+            "inEssay": "Instead of just giving me the answers",
+            "inEssayZh": "它不只是把答案直接给我"
+          },
+          {
+            "w": "explain",
+            "pos": "v.",
+            "zh": "解释；讲解",
+            "note": "名词 explanation",
+            "inEssay": "it explains them step by step",
+            "inEssayZh": "它一步一步地讲解题目"
+          },
+          {
+            "w": "step by step",
+            "pos": "phr.",
+            "zh": "一步一步地；逐步地",
+            "inEssay": "step by step",
+            "inEssayZh": "一步一步地"
+          },
+          {
+            "w": "oral English",
+            "pos": "phr.",
+            "zh": "英语口语",
+            "note": "= spoken English",
+            "inEssay": "to practice oral English every evening",
+            "inEssayZh": "每天晚上练习英语口语"
+          },
+          {
+            "w": "correct",
+            "pos": "v.",
+            "zh": "纠正；改正",
+            "note": "也可作形容词“正确的”",
+            "inEssay": "it corrects my pronunciation",
+            "inEssayZh": "它纠正我的发音"
+          },
+          {
+            "w": "pronunciation",
+            "pos": "n.",
+            "zh": "发音",
+            "note": "动词 pronounce；注意名词拼写",
+            "inEssay": "my pronunciation",
+            "inEssayZh": "我的发音"
+          },
+          {
+            "w": "at once",
+            "pos": "phr.",
+            "zh": "立刻；马上",
+            "note": "= right away",
+            "inEssay": "corrects my pronunciation at once",
+            "inEssayZh": "立刻纠正我的发音"
+          },
+          {
+            "w": "bring changes to sth.",
+            "pos": "phr.",
+            "zh": "给……带来变化",
+            "note": "bring-brought-brought",
+            "inEssay": "have brought great changes to my studies",
+            "inEssayZh": "给我的学习带来了巨大的变化"
+          },
+          {
+            "w": "do better in",
+            "pos": "phr.",
+            "zh": "在……方面做得更好；……成绩更好",
+            "note": "do well in 在……方面做得好",
+            "inEssay": "Now I do better in math",
+            "inEssayZh": "现在我的数学成绩提高了"
+          },
+          {
+            "w": "no longer",
+            "pos": "phr.",
+            "zh": "不再",
+            "note": "= not … any longer",
+            "inEssay": "I'm no longer afraid of speaking English",
+            "inEssayZh": "我不再害怕说英语了"
+          },
+          {
+            "w": "be afraid of doing sth.",
+            "pos": "phr.",
+            "zh": "害怕做某事",
+            "inEssay": "afraid of speaking English",
+            "inEssayZh": "害怕说英语"
+          },
+          {
+            "w": "let sb. do sth.",
+            "pos": "phr.",
+            "zh": "让某人做某事",
+            "inEssay": "I never let AI do my homework",
+            "inEssayZh": "我从不让 AI 替我写作业"
+          },
+          {
+            "w": "think for sb.",
+            "pos": "phr.",
+            "zh": "替某人思考",
+            "note": "think for oneself 独立思考",
+            "inEssay": "help me think, not think for me",
+            "inEssayZh": "帮助我思考，而不是替我思考"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "AI tools are changing the way we learn.",
+            "zh": "AI 工具正在改变我们的学习方式。",
+            "pattern": "sth. is/are changing the way we + 动词",
+            "note": "开头点题的万能句，写“新事物带来的变化”都能用。迁移：Mobile phones are changing the way we communicate."
+          },
+          {
+            "en": "Instead of just giving me the answers, it explains them step by step.",
+            "zh": "它不只是把答案直接给我，而是一步一步地讲解题目。",
+            "pattern": "Instead of just doing A, sb./sth. does B.",
+            "note": "用“不是只做什么”衬托“实际做什么”，突出事物的特点。迁移：Instead of just telling us the rules, our coach shows us how to play."
+          },
+          {
+            "en": "I also use the speaking app to practice oral English every evening, and it corrects my pronunciation at once.",
+            "zh": "我还每天晚上用口语应用练习英语口语，它能立刻纠正我的发音。",
+            "pattern": "I also use sth. to do … , and it does … at once.",
+            "note": "“用途 + 作用”一句写完，适合介绍工具、方法。迁移：I also use a dictionary app to check new words, and it tells me the meaning at once."
+          },
+          {
+            "en": "These tools have brought great changes to my studies.",
+            "zh": "这些工具给我的学习带来了巨大的变化。",
+            "pattern": "sth. has/have brought great changes to …",
+            "note": "把题目的问句改成陈述句作段首句，阅卷老师一眼就能看出这段在答哪个要点。迁移：The new library has brought great changes to our school life."
+          },
+          {
+            "en": "But I never let AI do my homework, because it should help me think, not think for me.",
+            "zh": "但我从不让 AI 替我写作业，因为它应该帮助我思考，而不是替我思考。",
+            "pattern": "sth. should help me do, not do for me",
+            "note": "同样的词换个顺序形成对照，结尾简短有力。迁移：A good teacher should help us learn, not learn for us."
+          }
+        ],
+        "officialNote": "原参考范文正文约 135 词（不含标题），超出“100 词左右”的要求，文中还写出了具体的产品名称。本范文用 an AI chat assistant、an English speaking app 等类别说法，三段分别回答三个问题，全文 106 词。",
+        "wordCount": "全文 106 词"
+      }
     }
   ]
 });

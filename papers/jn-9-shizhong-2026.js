@@ -4994,38 +4994,41 @@ window.JINAN_PAPERS.push({
       "title": "七、书面表达 · A Person Who Has Changed Me（满分25分）",
       "type": "writing",
       "instruction": "假设你是李华，你校正在与英国友好学校开展校报互访活动。本期你校英文校报的主题是 \"People Who Change Us\"，优秀文章将刊登在英国友好学校的校报上，供那里的学生阅读。请你以 \"A Person Who Has Changed Me\" 为题，用英语写一篇短文投稿，介绍一位对你的学习或生活产生重要影响的人。\n内容包括：\n1. 他/她是谁；\n2. 他/她做了什么（请写一个具体事例）；\n3. 你发生了哪些变化（学习、习惯或性格等方面）；\n4. 你想对他/她说的话。\n注意：词数100左右（开头已给出，不计入总词数）；文中不得出现真实姓名、校名等信息。\n开头已给出：Everyone has someone special in their life. For me, that person is ...",
-      "modelEssay": "A Person Who Has Changed Me\n\nEveryone has someone special in their life. For me, that person is my English teacher, Ms. Lin.\n\nI used to be very shy and afraid of speaking English in class. Last term, I failed an important exam and almost gave up. Seeing how upset I was, Ms. Lin had a warm talk with me after school. She patiently helped me analyze my mistakes and encouraged me to read aloud every morning. Whenever I answered a question, even softly, she always smiled and praised my courage.\n\nWith her help, great changes have taken place in me. Not only have I developed a good habit of reading English daily, but I have also become much more confident and active in class. My grades have improved a lot too.\n\nMs. Lin, thank you for always believing in me. You have truly lit up my journey of growing up.",
+      "modelEssay": "A Person Who Has Changed Me\n    Everyone has someone special in their life. For me, that person is my English teacher, who never gives up on her students.\n    I used to be too shy to speak in class. Last term, she chose me for an English speech contest, but I almost said no. Instead of choosing someone else, she helped me practice after school every day. In the end, I won second prize!\n    Since then, I have become much more confident. Now I often answer questions in class and read English aloud every morning, so my English has improved a lot.\n    I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
       "handout": {
-        "title": "书面表达讲义 · A Person Who Has Changed Me",
+        "title": "书面表达《A Person Who Has Changed Me》· 写人记事类投稿写作讲义",
         "corePoints": [
-          "审题：话题是“改变我的人”；文体是投给英文校报的短文，读者是英国友好学校的学生；四个要点缺一不可——①他/她是谁；②他/她做了什么（一个具体事例）；③我的变化（学习、习惯或性格）；④想对他/她说的话。开头句已给出，要紧接 For me, that person is ... 写下去。",
-          "四段式结构：① 点明人物（接开头句：my English teacher, Ms. Lin）→ ② 具体事例（以前的我 + 一件事：考试失利 → 课后谈心 → 鼓励晨读 → 表扬勇气）→ ③ 我的变化（习惯、性格、成绩）→ ④ 想说的话（感谢 + 抒情）。",
-          "时态切换：以前的我用 used to be；事例用一般过去时（failed / had a warm talk / encouraged）；变化用现在完成时（great changes have taken place / I have become / have improved），表示“到现在为止已经改变”。",
-          "高分句型：Seeing how upset I was, ...（现在分词短语作状语）；Whenever I answered a question, ...（whenever 引导时间状语从句）；Not only have I developed ..., but I have also become ...（not only 位于句首时部分倒装）；Thank you for always believing in me.",
-          "范文亮点：用一个完整、具体的事例支撑“改变”，细节真实（even softly 小声回答也被表扬）；结尾 You have truly lit up my journey of growing up. 情感真挚、点题有力。"
+          "审题要点：① 文体是投给英文校报的短文，读者是英国友好学校的学生；② 四个要点缺一不可——他/她是谁、一个具体事例、我的变化（学习、习惯或性格）、想对他/她说的话；③ 标题和开头 Everyone has someone special in their life. For me, that person is … 已给出，接着 that person is 往下写；④ 不得出现真实姓名、校名，用 my English teacher、she 称呼即可。",
+          "四段式结构：① 补全开头句，交代人物 + 特点（my English teacher, who never gives up on her students）→ ② 一个具体事例：以前的我 → 起因 → 经过 → 结果 → ③ 我的变化（性格、习惯、学习）→ ④ 用直接引语写想对她说的话。",
+          "时态切换：人物特点用一般现在时（never gives up）；事例用一般过去时（used to be, chose, said, helped, won）；变化用现在完成时（have become, has improved）。",
+          "范文关键句：I used to be too shy to speak in class.；Instead of choosing someone else, she helped me practice after school every day.；Since then, I have become much more confident.；I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
+          "高分句型：who 引导的非限制性定语从句；used to do；too … to …；Instead of doing …；Since then + 现在完成时；thank sb. for doing sth. + when 从句。"
         ],
         "vocabulary": [
-          "shy adj. 害羞的",
-          "be afraid of 害怕",
-          "fail v. 失败；考试不及格",
-          "give up 放弃",
-          "upset adj. 难过的；沮丧的",
-          "patiently adv. 耐心地",
-          "analyze v. 分析",
-          "encourage sb. to do 鼓励某人做某事",
+          "give up on sb. 放弃某人",
+          "used to do 过去常常",
+          "too … to … 太……而不能……",
+          "shy 害羞的",
+          "term 学期",
+          "choose sb. for sth. 选某人参加……",
+          "speech contest 演讲比赛",
+          "say no 拒绝",
+          "instead of doing 没有做……而是",
+          "help sb. do sth. 帮助某人做某事",
+          "in the end 最后",
+          "win second prize 获得二等奖",
+          "since then 从那以后",
+          "confident 自信的",
           "read aloud 朗读",
-          "praise v. 表扬",
-          "courage n. 勇气",
-          "take place 发生",
-          "confident adj. 自信的",
-          "believe in 信任",
-          "light up 照亮"
+          "improve 提高",
+          "believe in 信任；相信"
         ],
-        "tips": "范文除已给出的开头句外约 130 词，供学习句型和结构；考场上控制在 100 词左右即可，可把第二段的事例压缩为两三句。文中不要出现真实的姓名和校名，范文中的 Ms. Lin 只是虚构的称呼。"
+        "tips": "“一个具体事例”要写成一件有时间、有经过、有结果的事，不要只写“她很好、总是帮助我”。变化要和“以前的我”对比着写。最后一个要点“想对他/她说的话”最容易漏，用 I want to say to her, \"…\" 写出来。续写部分以 90–110 词为宜（标题和开头不计），文中不出现真实姓名、校名。"
       },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "A Person Who Has Changed Me",
           "zh": "一个改变了我的人",
           "words": [
@@ -5034,8 +5037,7 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "改变"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
@@ -5045,42 +5047,48 @@ window.JINAN_PAPERS.push({
             {
               "w": "special",
               "pos": "adj.",
-              "zh": "特别的"
+              "zh": "特别的；特殊的"
             }
           ]
         },
         {
           "para": 2,
-          "en": "For me, that person is my English teacher, Ms. Lin.",
-          "zh": "对我来说，这个人就是我的英语老师林老师。",
-          "words": []
-        },
-        {
-          "para": 3,
-          "en": "I used to be very shy and afraid of speaking English in class.",
-          "zh": "我以前非常害羞，害怕在课堂上说英语。",
+          "en": "For me, that person is my English teacher, who never gives up on her students.",
+          "zh": "对我来说，这个人就是我的英语老师，她从不放弃自己的学生。",
           "words": [
             {
-              "w": "used to be",
+              "w": "give up on sb.",
               "pos": "phr.",
-              "zh": "过去曾是"
-            },
-            {
-              "w": "shy",
-              "pos": "adj.",
-              "zh": "害羞的"
-            },
-            {
-              "w": "be afraid of",
-              "pos": "phr.",
-              "zh": "害怕"
+              "zh": "对某人失去信心；放弃某人"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last term, I failed an important exam and almost gave up.",
-          "zh": "上学期，我在一次重要的考试中失利，几乎要放弃了。",
+          "en": "I used to be too shy to speak in class.",
+          "zh": "我以前太害羞了，不敢在课堂上发言。",
+          "words": [
+            {
+              "w": "used to do sth.",
+              "pos": "phr.",
+              "zh": "过去常常做某事；过去曾经（现在已不再）"
+            },
+            {
+              "w": "too ... to ...",
+              "pos": "phr.",
+              "zh": "太……而不能……"
+            },
+            {
+              "w": "shy",
+              "pos": "adj.",
+              "zh": "害羞的；腼腆的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Last term, she chose me for an English speech contest, but I almost said no.",
+          "zh": "上学期，她选我去参加一场英语演讲比赛，可我差点儿就拒绝了。",
           "words": [
             {
               "w": "term",
@@ -5088,153 +5096,109 @@ window.JINAN_PAPERS.push({
               "zh": "学期"
             },
             {
-              "w": "fail",
-              "pos": "v.",
-              "zh": "失败；考试不及格"
+              "w": "choose sb. for sth.",
+              "pos": "phr.",
+              "zh": "选某人参加……（choose-chose-chosen）"
             },
             {
-              "w": "give up",
+              "w": "speech contest",
               "pos": "phr.",
-              "zh": "放弃"
+              "zh": "演讲比赛"
+            },
+            {
+              "w": "say no",
+              "pos": "phr.",
+              "zh": "拒绝；说不"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Seeing how upset I was, Ms. Lin had a warm talk with me after school.",
-          "zh": "看到我那么难过，林老师放学后和我进行了一次温暖的谈心。",
+          "en": "Instead of choosing someone else, she helped me practice after school every day.",
+          "zh": "她没有改选别人，而是每天放学后帮我练习。",
           "words": [
             {
-              "w": "upset",
-              "pos": "adj.",
-              "zh": "难过的；沮丧的"
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "代替；而不是"
             },
             {
-              "w": "have a talk with sb.",
+              "w": "someone else",
               "pos": "phr.",
-              "zh": "和某人谈话"
+              "zh": "别的人；其他人"
+            },
+            {
+              "w": "help sb. do sth.",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
+            },
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
             }
           ]
         },
         {
           "para": 3,
-          "en": "She patiently helped me analyze my mistakes and encouraged me to read aloud every morning.",
-          "zh": "她耐心地帮我分析错误，并鼓励我每天早上大声朗读。",
+          "en": "In the end, I won second prize!",
+          "zh": "最后，我获得了二等奖！",
           "words": [
             {
-              "w": "patiently",
-              "pos": "adv.",
-              "zh": "耐心地"
-            },
-            {
-              "w": "analyze",
-              "pos": "v.",
-              "zh": "分析"
-            },
-            {
-              "w": "encourage sb. to do sth.",
+              "w": "in the end",
               "pos": "phr.",
-              "zh": "鼓励某人做某事"
+              "zh": "最后；终于"
             },
             {
-              "w": "read aloud",
+              "w": "win second prize",
               "pos": "phr.",
-              "zh": "朗读"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Whenever I answered a question, even softly, she always smiled and praised my courage.",
-          "zh": "每当我回答问题时，哪怕声音很小，她也总是微笑着表扬我的勇气。",
-          "words": [
-            {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当；无论何时"
-            },
-            {
-              "w": "softly",
-              "pos": "adv.",
-              "zh": "轻声地"
-            },
-            {
-              "w": "praise",
-              "pos": "v.",
-              "zh": "表扬"
-            },
-            {
-              "w": "courage",
-              "pos": "n.",
-              "zh": "勇气"
+              "zh": "获得二等奖（win-won-won）"
             }
           ]
         },
         {
           "para": 4,
-          "en": "With her help, great changes have taken place in me.",
-          "zh": "在她的帮助下，我发生了巨大的变化。",
+          "en": "Since then, I have become much more confident.",
+          "zh": "从那以后，我变得自信多了。",
           "words": [
             {
-              "w": "with one's help",
+              "w": "since then",
               "pos": "phr.",
-              "zh": "在某人的帮助下"
-            },
-            {
-              "w": "take place",
-              "pos": "phr.",
-              "zh": "发生"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Not only have I developed a good habit of reading English daily, but I have also become much more confident and active in class.",
-          "zh": "我不仅养成了每天读英语的好习惯，而且在课堂上也变得自信、积极多了。",
-          "words": [
-            {
-              "w": "not only ... but also ...",
-              "pos": "phr.",
-              "zh": "不仅……而且……"
-            },
-            {
-              "w": "develop a habit",
-              "pos": "phr.",
-              "zh": "养成习惯"
+              "zh": "从那以后"
             },
             {
               "w": "confident",
               "pos": "adj.",
               "zh": "自信的"
-            },
-            {
-              "w": "active",
-              "pos": "adj.",
-              "zh": "积极的；活跃的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "My grades have improved a lot too.",
-          "zh": "我的成绩也提高了很多。",
+          "en": "Now I often answer questions in class and read English aloud every morning, so my English has improved a lot.",
+          "zh": "现在我经常在课上回答问题，每天早上还大声朗读英语，所以我的英语进步了很多。",
           "words": [
             {
-              "w": "grade",
-              "pos": "n.",
-              "zh": "成绩；分数"
+              "w": "answer questions",
+              "pos": "phr.",
+              "zh": "回答问题"
+            },
+            {
+              "w": "read aloud",
+              "pos": "phr.",
+              "zh": "朗读；大声读"
             },
             {
               "w": "improve",
               "pos": "v.",
-              "zh": "提高；改善"
+              "zh": "提高；改进"
             }
           ]
         },
         {
           "para": 5,
-          "en": "Ms. Lin, thank you for always believing in me.",
-          "zh": "林老师，谢谢您一直信任我。",
+          "en": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
+          "zh": "我想对她说：“谢谢您在我都不相信自己的时候，依然相信我。”",
           "words": [
             {
               "w": "thank sb. for doing sth.",
@@ -5244,33 +5208,366 @@ window.JINAN_PAPERS.push({
             {
               "w": "believe in",
               "pos": "phr.",
-              "zh": "信任；相信"
-            }
-          ]
-        },
-        {
-          "para": 5,
-          "en": "You have truly lit up my journey of growing up.",
-          "zh": "您真正照亮了我的成长之路。",
-          "words": [
-            {
-              "w": "light up",
-              "pos": "phr.",
-              "zh": "照亮（过去分词 lit）"
-            },
-            {
-              "w": "journey",
-              "pos": "n.",
-              "zh": "旅程"
-            },
-            {
-              "w": "grow up",
-              "pos": "phr.",
-              "zh": "成长；长大"
+              "zh": "信任；相信（某人的能力）"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "记叙文 · 英文校报投稿（写人）：本质是“一个人 + 一件具体的事 + 我的变化 + 我想对他/她说的话”，用一件事写出“他/她怎样改变了我”",
+          "audience": "英国友好学校的学生——优秀文章会刊登在对方的校报上。读者没见过这位老师，所以人物要靠一件具体的事“立起来”，不能只写空泛的评价",
+          "person": "第一人称（I / me）讲自己的经历；写老师用第三人称（she / her）；最后“想对她说的话”用直接引语，引号里直接对老师说话，改用第二人称（you）",
+          "tense": "介绍人物用一般现在时（is, never gives up）；事例用一般过去时（used to be, chose, said, helped, won）；变化用现在完成时（have become, has improved）加一般现在时（Now I often answer …），表示“从那时到现在已经发生的改变”",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。开头 Everyone has someone special in their life. For me, that person is … 已给出，不计入总词数；题目规定的标题 A Person Who Has Changed Me 也不计入。本文续写部分 101 词（即使把标题的 6 个词也算进去，也只有 107 词，仍在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "A Person Who Has Changed Me",
+            "Everyone has someone special in their life. For me, that person is"
+          ],
+          "points": [
+            {
+              "point": "他/她是谁（补全开头句）",
+              "quote": "my English teacher, who never gives up on her students."
+            },
+            {
+              "point": "他/她做了什么——一个具体事例（起因、经过、结果）",
+              "quote": [
+                "Last term, she chose me for an English speech contest, but I almost said no.",
+                "Instead of choosing someone else, she helped me practice after school every day.",
+                "In the end, I won second prize!"
+              ]
+            },
+            {
+              "point": "你发生了哪些变化（性格、习惯、学习），并与“以前的我”对照",
+              "quote": [
+                "I used to be too shy to speak in class.",
+                "Since then, I have become much more confident.",
+                "Now I often answer questions in class and read English aloud every morning, so my English has improved a lot."
+              ]
+            },
+            {
+              "point": "你想对他/她说的话",
+              "quote": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\""
+            }
+          ],
+          "notes": [
+            "开头只给到 that person is …，后半句要自己补全（补全的部分计入词数），一句话说清“他/她是谁”。标题照抄在第一行，实词首字母大写。",
+            "文中不得出现真实姓名、校名：用 my English teacher、she / her 称呼最稳妥；不要编 Ms. Lin、Mr. Wang 这类姓名（阅卷老师无法判断真假），也不写学校名称。",
+            "要点 2 要求“一个具体事例”：必须是一件有时间、有经过、有结果的事（上学期 → 演讲比赛 → 每天放学后帮我练习 → 获得二等奖），只写 She is kind and always helps me. 这样的概括不算完成要点。",
+            "要点 3 写“变化”，最好有对比：先交代“以前的我”（used to be too shy to speak in class），再写“现在的我”。题目括号里的学习、习惯、性格三个方面，本文各写到一点。",
+            "要点 4 最容易漏写或写成对读者的评价（She is a good teacher.）。题目要的是“对他/她说的话”，用 I want to say to her, \"…\" 的直接引语最清楚。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（补全首句）",
+            "content": "补全 For me, that person is …：交代身份（my English teacher）+ 一个定语从句点出她最大的特点（who never gives up on her students）。1 句。",
+            "purpose": "完成要点 1；“从不放弃学生”给全文定下主线，也为下一段的事例埋下伏笔——读者会想知道她怎样“不放弃”我。"
+          },
+          {
+            "part": "第 2 段 · 具体事例（约 45 词）",
+            "content": "以前的我 1 句 → 起因：被选去参加英语演讲比赛，我差点拒绝 1 句 → 经过：她没有换人，而是每天放学后帮我练习 1 句 → 结果：获得二等奖 1 句。",
+            "purpose": "完成要点 2；先写“以前的我”，第 3 段的变化才有对比。起因、经过、结果齐全，是一个完整的小故事。"
+          },
+          {
+            "part": "第 3 段 · 我的变化（约 28 词）",
+            "content": "性格：much more confident 1 句 → 课堂表现、新习惯和英语成绩 1 句。",
+            "purpose": "完成要点 3；Since then 把变化和事例连起来，三个方面（性格、习惯、学习）都写到。"
+          },
+          {
+            "part": "第 4 段 · 想对她说的话（1 句）",
+            "content": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
+            "purpose": "完成要点 4；感谢的内容正好总结全文（她相信我 → 我变自信），与开头的 never gives up on her students 首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "补全开头句：一句话说清“她是谁”",
+            "detail": "给出的开头停在 that person is …，后面要接一个名词短语说明身份：my English teacher。只写身份太单薄，再加一个非限制性定语从句 who never gives up on her students，点出她最突出的特点。give up on sb. 意思是“对某人失去信心、放弃某人”，比 give up（放弃做某事）多一个 on，对象是“人”。这里讲的是她一贯的品质，用一般现在时，主语是 who（指老师），所以 gives 加 s。题目禁止出现真实姓名，所以不写 Ms. Lin 之类的名字。",
+            "write": "my English teacher, who never gives up on her students.",
+            "why": "要点 1 一句完成；定语从句是九年级的语法重点，“从不放弃学生”又为全文定下主线，后面的事例就是对这句话的证明。"
+          },
+          {
+            "title": "写事例前先交代“以前的我”，为变化埋下对比",
+            "detail": "要写“她改变了我”，就得先让读者看到“以前的我”是什么样。used to do 表示“过去常常、过去是这样（现在不再这样）”，一用上就暗示“后来变了”。too shy to speak in class 用 too … to …（太……而不能……）结构，一句话把“太害羞”和“不敢发言”连在一起，比 I was very shy. I didn't speak in class. 两个简单句紧凑。注意 used to 后面接动词原形 be，shy 是形容词。",
+            "write": "I used to be too shy to speak in class.",
+            "why": "有了“以前”，第 3 段的“现在”（much more confident, often answer questions in class）才有对比，变化一目了然。"
+          },
+          {
+            "title": "事例的起因：老师选我参赛，我却想退缩",
+            "detail": "具体事例先给时间：Last term（上学期），全句用一般过去时。choose sb. for sth. 是“选某人参加某事”，choose 的过去式是 chose。接着用 but 写出转折：老师选了我，我却 almost said no（差一点就拒绝了）。almost 表示“差一点，但最后没有”，正好给下一句老师的行动留出空间。speech contest 是“演讲比赛”，前面用 an 是因为 English 以元音音素开头。",
+            "write": "Last term, she chose me for an English speech contest, but I almost said no.",
+            "why": "事例有时间、有场合、有冲突（老师选我 ↔ 我想拒绝），故事一开头就抓住读者，也和上一句“太害羞”紧密衔接。"
+          },
+          {
+            "title": "事例的经过和结果：她没有换人，而是天天帮我练",
+            "detail": "这是全文的核心句，要写出老师“不放弃”的具体行动。用 Instead of choosing someone else（没有改选别人）先说“她本可以做的事”，再说“她实际做的事”：helped me practice after school every day。help sb. do sth. 中 do 用原形；after school、every day 两个时间状语让她的付出具体可见。最后一句短句写结果 In the end, I won second prize!（won 是 win 的过去式），感叹号带出喜悦，故事有了完整的结局。",
+            "write": [
+              "Instead of choosing someone else, she helped me practice after school every day.",
+              "In the end, I won second prize!"
+            ],
+            "why": "Instead of doing 句式用“没做什么”衬托“做了什么”，最能写出人物的品质，又正好回扣开头的 never gives up on her students；有了结果，这个事例才完整、可信。"
+          },
+          {
+            "title": "写我的变化：性格 + 习惯 + 学习",
+            "detail": "用 Since then（从那以后）把变化和上一段的事例连起来。变化是“从过去到现在已经形成的结果”，所以用现在完成时 have become、has improved。第一句写性格：much more confident（much 修饰比较级，意思是“……得多”），正好对应第 2 段的 too shy。第二句写现在的样子：Now I often answer questions in class（对照“以前不敢在课堂上发言”）and read English aloud every morning（新养成的习惯），再用 so 引出学习上的收获 my English has improved a lot。",
+            "write": [
+              "Since then, I have become much more confident.",
+              "Now I often answer questions in class and read English aloud every morning, so my English has improved a lot."
+            ],
+            "why": "要点 3 写得具体：性格、习惯、学习三个方面各有一个细节，而且每一个都和前文“以前的我”对得上，前后呼应，不是空喊“我进步了”。"
+          },
+          {
+            "title": "写想对她说的话：用直接引语收尾",
+            "detail": "要点 4 要的是“对她说的话”，最清楚的写法是 I want to say to her, \"…\"：引号前用逗号，引号里第一个词大写，句末的句号放在引号里面。引号里是对老师当面说话，所以用 you。内容不要空喊 You are the best teacher.，而是说出她改变我的关键：Thank you for believing in me when I didn't believe in myself.（谢谢您在我都不相信自己的时候依然相信我）。thank sb. for doing sth. 中 for 是介词，后面接动名词 believing；believe in sb. 是“信任某人、相信某人的能力”，比 believe sb.（相信某人说的话）更贴切；when 引导的时间状语从句把“她相信我”和“我不相信自己”放在一起对比。",
+            "write": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
+            "why": "一句话完成要点 4，又呼应开头的 never gives up on her students 和全文“从害羞到自信”的主线，结尾有真情实感，不空洞。"
+          },
+          {
+            "title": "全文自查",
+            "detail": "交卷前逐项检查：① 四个要点是否都有对应句——她是谁（首句）、具体事例（演讲比赛的起因、经过、结果）、我的变化（第 3 段）、想说的话（末句）；② 时态：事例用一般过去时（chose, said, helped, won），变化用现在完成时（have become, has improved）；③ 续写部分 101 词，在 90–110 词之间；④ 没有真实姓名、校名；⑤ 细节：used to be、too shy to speak、helped me practice（原形）、thank you for believing（动名词）、引号和标点完整。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够；自查就是把这五项逐一落实，避免因小错降档。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯、衔接自然；完全达到写作目的。本文四个要点各有对应句，语言没有错误，四段层次清楚，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 由补全的开头句完成（my English teacher, who never gives up on her students）；要点 2 是一个有起因、经过、结果的具体事例（选我参赛 → 我差点拒绝 → 她每天放学后帮我练习 → 获得二等奖）；要点 3 写了性格、习惯、学习三方面的变化；要点 4 用直接引语写出想对她说的话。全文紧扣“她怎样改变了我”，没有跑题的内容。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。九年级重点结构自然出现：非限制性定语从句（who never gives up on her students）、used to do、too … to …、Instead of doing、help sb. do sth.、现在完成时（have become, has improved）、much + 比较级、when 引导的时间状语从句、thank sb. for doing sth.。短语地道：give up on sb.、say no、in the end、win second prize、read aloud、believe in。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：人物 → 事例 → 变化 → 想说的话，与四个要点一一对应。段内有 Last term、but、Instead of、In the end、Since then、Now、so 等衔接；全文有一条主线：开头“从不放弃学生” → 事例里“没有改选别人” → 结尾“在我不相信自己时相信我”，前后呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄题目，开头一字不改地接续；第一人称讲述，语气真诚，适合刊登在校报上给英国学生阅读。时态切换有理有据：人物特点用一般现在时，事例用一般过去时，变化用现在完成时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "续写部分 101 词，符合“100 词左右”（标题和开头不计）；全文没有出现真实姓名、校名，只用 my English teacher、she 称呼人物。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "For me, that person is my English teacher, Ms. Lin.",
+            "right": "For me, that person is my English teacher, who never gives up on her students.",
+            "why": "题目规定“不得出现真实姓名”，阅卷老师无法判断名字的真假，用身份称呼最安全；而且只报名字不提供信息，不如用定语从句点出人物特点。"
+          },
+          {
+            "wrong": "She is very kind and she always helps me with my study.",
+            "right": "Last term, she chose me for an English speech contest … she helped me practice after school every day.",
+            "why": "要点 2 要求“一个具体事例”。只有概括、没有时间和经过，等于漏写要点，会被降档。"
+          },
+          {
+            "wrong": "I used to shy. / I was used to be shy.",
+            "right": "I used to be shy.",
+            "why": "used to 后接动词原形，shy 是形容词，前面要有 be；be used to doing 是“习惯于做某事”，意思完全不同。"
+          },
+          {
+            "wrong": "I was too shy that I couldn't speak in class.",
+            "right": "I used to be too shy to speak in class. / I was so shy that I couldn't speak in class.",
+            "why": "too … to … 和 so … that … 是两个固定结构，不能混用：too 后接 to do，so 后接 that 从句。"
+          },
+          {
+            "wrong": "Since then, I became very more confident.",
+            "right": "Since then, I have become much more confident.",
+            "why": "Since then 表示“从那时到现在”，要用现在完成时；修饰比较级用 much / a lot / even，不能用 very。"
+          },
+          {
+            "wrong": "I want to say to her, thank you for believe me.",
+            "right": "I want to say to her, \"Thank you for believing in me …\"",
+            "why": "for 是介词，后面接动名词 believing；“信任某人、相信某人的能力”是 believe in sb.；直接引语要加引号，引号里首字母大写。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "give up on sb.",
+            "pos": "phr.",
+            "zh": "对某人失去信心；放弃某人",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "never gives up on her students",
+            "inEssayZh": "从不放弃自己的学生"
+          },
+          {
+            "w": "used to do sth.",
+            "pos": "phr.",
+            "zh": "过去常常做某事；过去曾经（现在已不再）",
+            "note": "be used to doing sth. 习惯于做某事",
+            "inEssay": "I used to be too shy",
+            "inEssayZh": "我以前太害羞了"
+          },
+          {
+            "w": "too ... to ...",
+            "pos": "phr.",
+            "zh": "太……而不能……",
+            "note": "= so … that … can't …",
+            "inEssay": "too shy to speak in class",
+            "inEssayZh": "太害羞而不敢在课堂上发言"
+          },
+          {
+            "w": "shy",
+            "pos": "adj.",
+            "zh": "害羞的；腼腆的",
+            "note": "反义：confident / outgoing",
+            "inEssay": "too shy",
+            "inEssayZh": "太害羞"
+          },
+          {
+            "w": "term",
+            "pos": "n.",
+            "zh": "学期",
+            "note": "last term 上学期；this term 本学期",
+            "inEssay": "Last term",
+            "inEssayZh": "上学期"
+          },
+          {
+            "w": "choose sb. for sth.",
+            "pos": "phr.",
+            "zh": "选某人参加……",
+            "note": "choose-chose-chosen",
+            "inEssay": "she chose me for an English speech contest",
+            "inEssayZh": "她选我去参加一场英语演讲比赛"
+          },
+          {
+            "w": "speech contest",
+            "pos": "phr.",
+            "zh": "演讲比赛",
+            "note": "give a speech 发表演讲",
+            "inEssay": "an English speech contest",
+            "inEssayZh": "一场英语演讲比赛"
+          },
+          {
+            "w": "say no",
+            "pos": "phr.",
+            "zh": "拒绝；说不",
+            "inEssay": "I almost said no",
+            "inEssayZh": "我差点儿就拒绝了"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "没有做某事而……；代替做某事",
+            "inEssay": "Instead of choosing someone else",
+            "inEssayZh": "她没有改选别人"
+          },
+          {
+            "w": "help sb. do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "note": "= help sb. to do sth. / help sb. with sth.",
+            "inEssay": "she helped me practice after school every day",
+            "inEssayZh": "她每天放学后帮我练习"
+          },
+          {
+            "w": "in the end",
+            "pos": "phr.",
+            "zh": "最后；终于",
+            "note": "= finally / at last",
+            "inEssay": "In the end, I won second prize!",
+            "inEssayZh": "最后，我获得了二等奖！"
+          },
+          {
+            "w": "win second prize",
+            "pos": "phr.",
+            "zh": "获得二等奖",
+            "note": "win-won-won；first prize 一等奖",
+            "inEssay": "I won second prize",
+            "inEssayZh": "我获得了二等奖"
+          },
+          {
+            "w": "since then",
+            "pos": "phr.",
+            "zh": "从那以后",
+            "note": "句子常用现在完成时",
+            "inEssay": "Since then, I have become much more confident.",
+            "inEssayZh": "从那以后，我变得自信多了。"
+          },
+          {
+            "w": "confident",
+            "pos": "adj.",
+            "zh": "自信的",
+            "note": "名词 confidence；be confident of / about …",
+            "inEssay": "much more confident",
+            "inEssayZh": "自信多了"
+          },
+          {
+            "w": "read aloud",
+            "pos": "phr.",
+            "zh": "朗读；大声读",
+            "inEssay": "read English aloud every morning",
+            "inEssayZh": "每天早上大声朗读英语"
+          },
+          {
+            "w": "improve",
+            "pos": "v.",
+            "zh": "提高；改进",
+            "note": "名词 improvement",
+            "inEssay": "my English has improved a lot",
+            "inEssayZh": "我的英语进步了很多"
+          },
+          {
+            "w": "thank sb. for doing sth.",
+            "pos": "phr.",
+            "zh": "因做某事而感谢某人",
+            "inEssay": "Thank you for believing in me",
+            "inEssayZh": "谢谢您相信我"
+          },
+          {
+            "w": "believe in",
+            "pos": "phr.",
+            "zh": "信任；相信（某人的能力）",
+            "note": "believe sb. 相信某人说的话",
+            "inEssay": "when I didn't believe in myself",
+            "inEssayZh": "在我都不相信自己的时候"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "For me, that person is my English teacher, who never gives up on her students.",
+            "zh": "对我来说，这个人就是我的英语老师，她从不放弃自己的学生。",
+            "pattern": "身份名词, who + 一般现在时（非限制性定语从句，补充人物特点）",
+            "note": "介绍人物时，身份后面接一个 who 从句点出特点，一句话把“是谁”和“什么样”都交代清楚。迁移：That person is my grandpa, who always tells me interesting stories."
+          },
+          {
+            "en": "I used to be too shy to speak in class.",
+            "zh": "我以前太害羞了，不敢在课堂上发言。",
+            "pattern": "sb. used to be too + adj. + to do sth.",
+            "note": "写“变化”类作文时，先用 used to 交代过去的样子，后文再写现在，对比鲜明。迁移：I used to be too lazy to get up early."
+          },
+          {
+            "en": "Instead of choosing someone else, she helped me practice after school every day.",
+            "zh": "她没有改选别人，而是每天放学后帮我练习。",
+            "pattern": "Instead of doing sth., sb. did …",
+            "note": "用“没做什么”衬托“做了什么”，写人物的品质和选择特别有力。迁移：Instead of blaming me, my father helped me find out the mistakes."
+          },
+          {
+            "en": "Since then, I have become much more confident.",
+            "zh": "从那以后，我变得自信多了。",
+            "pattern": "Since then, sb. has/have become much + 比较级",
+            "note": "Since then 引出“到现在为止”的变化，谓语用现在完成时；much 修饰比较级。迁移：Since then, I have become much more interested in science."
+          },
+          {
+            "en": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
+            "zh": "我想对她说：“谢谢您在我都不相信自己的时候，依然相信我。”",
+            "pattern": "I want to say to sb., \"Thank you for doing … when …\"",
+            "note": "写“想对某人说的话”用直接引语最清楚；thank sb. for doing 后面加一个 when 从句，感谢就具体了。迁移：I want to say to my mom, \"Thank you for standing by me when I failed.\""
+          }
+        ],
+        "officialNote": "原参考范文续写部分约 133 词，超出“100 词左右”的要求，并用 Ms. Lin 这一姓名称呼老师（题目要求不得出现真实姓名，阅卷时无法判断名字是否真实）。本范文改用身份称呼，用一个“英语演讲比赛”的具体事例写出老师的帮助，续写部分 101 词，四个要点各有对应句。",
+        "wordCount": "正文 101 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

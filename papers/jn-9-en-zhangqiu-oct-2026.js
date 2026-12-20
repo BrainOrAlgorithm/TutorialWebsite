@@ -4912,39 +4912,42 @@ window.JINAN_PAPERS.push({
       "title": "四、写作 · 第二节 书面表达",
       "type": "writing",
       "passage": "61. 校园是我们学习成长的地方，承载着美好的回忆，也见证着时代的变迁。近年来，随着国家对教育事业的重视和支持，学校面貌发生了巨大改变。某英文杂志社正在举办题为“Great Changes in My School”的征文活动，请你用英文写一篇短文投稿，介绍你的校园的变化。\n\n【内容包括】\n1. 校园环境的提升；\n2. 学习方式的转变；\n3. 校园活动的丰富；\n4. 变化带来的影响和感受。\n\n【注意】\n1. 词数不少于 100 词；\n2. 要点齐全，可适当增加细节，以使行文连贯；\n3. 不得出现真实的姓名和校名；\n【参考词汇】campus 校园；smart whiteboard 智能白板",
-      "modelEssay": "Great Changes in My School\n\n    Over the past few years, great changes have taken place in my school. Our campus has become much more modern and lively than before.\n\n    First of all, the school environment has improved greatly. There used to be only old teaching buildings and a small dusty playground. Now, tall bright buildings stand among green trees and colorful flowers, and we have a standard running track where students love exercising.\n\n    Second, our way of learning has changed a lot. In the past, teachers only used chalk and blackboards. Today, every classroom is equipped with a smart whiteboard and multimedia tools, which make lessons much more vivid and interactive. We can also explore digital resources in our modern library.\n\n    Besides, after-school activities are richer than ever. We can choose from dozens of clubs, such as robotics, calligraphy, music, and science experiments, helping us develop different talents.\n\n    These wonderful changes not only make our school life more enjoyable, but also inspire us to study harder. I feel truly proud of my school and look forward to its brighter future!",
+      "modelEssay": "Great Changes in My School\n    Over the past few years, great changes have taken place in my school.\n    First, our campus has become much more beautiful. The old buildings have been replaced by bright new ones, and there are trees and flowers everywhere.\n    Second, the way we learn has changed a lot. Now every classroom has a smart whiteboard. Instead of just listening to the teacher, we learn from videos on it and discuss problems in groups.\n    Third, school activities are richer than ever. We can join over twenty clubs, such as the robot club and the drama club.\n    These changes have not only made our school life more colorful but also helped us develop our interests. I feel lucky to study here and love my school more than ever.",
       "handout": {
-        "title": "书面表达 · Great Changes in My School · 写作讲义",
+        "title": "书面表达《Great Changes in My School》· 变化类征文写作讲义",
         "corePoints": [
-          "审题：为英文杂志征文投稿，介绍“我的学校的巨大变化”；四个要点缺一不可——校园环境的提升、学习方式的转变、校园活动的丰富、变化带来的影响和感受；词数不少于 100；不出现真实的姓名和校名；参考词汇 campus、smart whiteboard 要自然用上。",
-          "结构：开头段总起（Over the past few years, great changes have taken place in my school.）→ 中间三段分写环境、学习方式、课外活动（First of all / Second / Besides）→ 结尾段写影响和感受（not only… but also…，I feel proud of…）。",
-          "时态：总述变化用现在完成时（have taken place / has improved / has changed）；写过去用 used to / In the past + 一般过去时；写现在用一般现在时（Now / Today）。",
-          "高分句型：There used to be… Now…；Every classroom is equipped with…, which make lessons…；… are richer than ever；These changes not only… but also…；look forward to…",
-          "范文亮点：每个要点都用“过去 vs. 现在”的对比写出变化；which 引导的非限制性定语从句、not only… but also… 等结构使句式丰富；结尾表达自豪与期待，情感自然。"
+          "审题要点：① 文体是征文投稿，介绍自己学校的变化；② 四个要点——校园环境的提升、学习方式的转变、校园活动的丰富、变化带来的影响和感受；③ 词数不少于 100 词（硬性下限）；④ 参考词汇 campus、smart whiteboard 要用上；⑤ 不得出现真实姓名、校名。",
+          "五段式结构：总述（Over the past few years, great changes have taken place in my school.）→ First 环境 → Second 学习方式 → Third 活动 → 影响和感受。每段第一句是主题句，后面跟细节。",
+          "写变化要有今昔对比：The old buildings have been replaced by bright new ones.；Instead of just listening to the teacher, we learn from videos on it and discuss problems in groups.；School activities are richer than ever.",
+          "时态：变化用现在完成时（have taken place, has become, have been replaced, has changed, have made），现在的样子用一般现在时。",
+          "高分句型：现在完成时的被动语态；Instead of doing …；比较级 + than ever；not only … but also …；feel lucky to do。"
         ],
         "vocabulary": [
+          "over the past few years 在过去的几年里",
           "take place 发生",
           "campus 校园",
-          "modern 现代化的",
-          "lively 充满活力的",
-          "environment 环境",
-          "used to be 过去是",
-          "running track 跑道",
-          "be equipped with 配备有",
+          "be replaced by 被……取代",
+          "everywhere 到处",
+          "the way we learn 我们学习的方式",
           "smart whiteboard 智能白板",
-          "vivid 生动的",
-          "interactive 互动的",
-          "digital resources 数字资源",
-          "dozens of 几十个；许多",
-          "inspire 激励",
-          "look forward to 期待"
+          "instead of doing 而不是做……",
+          "learn from 从……中学习",
+          "discuss 讨论",
+          "in groups 分组",
+          "than ever 比以往任何时候都",
+          "such as 例如",
+          "not only … but also … 不仅……而且……",
+          "colorful 丰富多彩的",
+          "develop one's interests 培养兴趣",
+          "feel lucky to do 为……感到幸运"
         ],
-        "tips": "范文约 175 词，用于学习结构和句型；考场上写够 100 词以上即可，四个要点每个写一到两句。写“变化”类作文，每个要点至少用一组 In the past / used to… 与 Now / Today… 的对比；写完检查要点是否齐全、时态是否前后一致、参考词汇是否用上。"
+        "tips": "四个要点各写一段，每段“主题句 + 细节”，并写出“以前 / 现在”的对比。两个参考词汇都要用上。词数不少于 100 词，考场上写到 110–130 词最稳妥；不出现真实姓名、校名。"
       },
       "subtitle": "满分25分 · 词数不少于100词",
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "Great Changes in My School",
           "zh": "我们学校的巨大变化",
           "words": [
@@ -4953,8 +4956,7 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "变化"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
@@ -4974,215 +4976,104 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "Our campus has become much more modern and lively than before.",
-          "zh": "我们的校园比以前现代化得多，也更有活力了。",
+          "para": 3,
+          "en": "First, our campus has become much more beautiful.",
+          "zh": "首先，我们的校园变得美丽多了。",
           "words": [
             {
               "w": "campus",
               "pos": "n.",
               "zh": "校园"
-            },
-            {
-              "w": "modern",
-              "pos": "adj.",
-              "zh": "现代化的；现代的"
-            },
-            {
-              "w": "lively",
-              "pos": "adj.",
-              "zh": "充满活力的；热闹的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First of all, the school environment has improved greatly.",
-          "zh": "首先，学校的环境有了很大的改善。",
+          "en": "The old buildings have been replaced by bright new ones, and there are trees and flowers everywhere.",
+          "zh": "旧楼已经被明亮的新楼取代，到处都是树木和鲜花。",
           "words": [
             {
-              "w": "first of all",
+              "w": "be replaced by",
               "pos": "phr.",
-              "zh": "首先"
+              "zh": "被……取代"
             },
             {
-              "w": "environment",
-              "pos": "n.",
-              "zh": "环境"
+              "w": "bright",
+              "pos": "adj.",
+              "zh": "明亮的"
             },
             {
-              "w": "improve",
-              "pos": "v.",
-              "zh": "改善；提高"
-            },
-            {
-              "w": "greatly",
+              "w": "everywhere",
               "pos": "adv.",
-              "zh": "大大地；非常"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "There used to be only old teaching buildings and a small dusty playground.",
-          "zh": "过去这里只有陈旧的教学楼和一个尘土飞扬的小操场。",
-          "words": [
-            {
-              "w": "there used to be",
-              "pos": "phr.",
-              "zh": "过去有"
-            },
-            {
-              "w": "teaching building",
-              "pos": "phr.",
-              "zh": "教学楼"
-            },
-            {
-              "w": "dusty",
-              "pos": "adj.",
-              "zh": "满是灰尘的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Now, tall bright buildings stand among green trees and colorful flowers, and we have a standard running track where students love exercising.",
-          "zh": "现在，高大明亮的教学楼矗立在绿树和五颜六色的鲜花之间，我们还有了一条标准跑道，同学们很喜欢在上面锻炼。",
-          "words": [
-            {
-              "w": "stand",
-              "pos": "v.",
-              "zh": "矗立；坐落"
-            },
-            {
-              "w": "among",
-              "pos": "prep.",
-              "zh": "在……之中"
-            },
-            {
-              "w": "standard",
-              "pos": "adj.",
-              "zh": "标准的"
-            },
-            {
-              "w": "running track",
-              "pos": "phr.",
-              "zh": "跑道"
-            },
-            {
-              "w": "exercise",
-              "pos": "v.",
-              "zh": "锻炼"
+              "zh": "到处；处处"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Second, our way of learning has changed a lot.",
+          "en": "Second, the way we learn has changed a lot.",
           "zh": "其次，我们的学习方式发生了很大的变化。",
           "words": [
             {
-              "w": "way of learning",
+              "w": "the way we learn",
               "pos": "phr.",
-              "zh": "学习方式"
+              "zh": "我们学习的方式"
             }
           ]
         },
         {
           "para": 4,
-          "en": "In the past, teachers only used chalk and blackboards.",
-          "zh": "过去，老师们只用粉笔和黑板。",
+          "en": "Now every classroom has a smart whiteboard.",
+          "zh": "现在每间教室都有一块智能白板。",
           "words": [
-            {
-              "w": "in the past",
-              "pos": "phr.",
-              "zh": "过去"
-            },
-            {
-              "w": "chalk",
-              "pos": "n.",
-              "zh": "粉笔"
-            },
-            {
-              "w": "blackboard",
-              "pos": "n.",
-              "zh": "黑板"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Today, every classroom is equipped with a smart whiteboard and multimedia tools, which make lessons much more vivid and interactive.",
-          "zh": "如今，每间教室都配备了智能白板和多媒体工具，这让课堂生动得多，互动性也强得多。",
-          "words": [
-            {
-              "w": "be equipped with",
-              "pos": "phr.",
-              "zh": "配备有"
-            },
             {
               "w": "smart whiteboard",
               "pos": "phr.",
               "zh": "智能白板"
-            },
-            {
-              "w": "multimedia",
-              "pos": "adj.",
-              "zh": "多媒体的"
-            },
-            {
-              "w": "tool",
-              "pos": "n.",
-              "zh": "工具"
-            },
-            {
-              "w": "vivid",
-              "pos": "adj.",
-              "zh": "生动的"
-            },
-            {
-              "w": "interactive",
-              "pos": "adj.",
-              "zh": "互动的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "We can also explore digital resources in our modern library.",
-          "zh": "我们还可以在现代化的图书馆里探索数字资源。",
+          "en": "Instead of just listening to the teacher, we learn from videos on it and discuss problems in groups.",
+          "zh": "我们不再只是听老师讲，而是通过白板上的视频学习，并分组讨论问题。",
           "words": [
             {
-              "w": "explore",
+              "w": "instead of doing sth.",
+              "pos": "phr.",
+              "zh": "而不是做某事"
+            },
+            {
+              "w": "learn from",
+              "pos": "phr.",
+              "zh": "从……中学习"
+            },
+            {
+              "w": "discuss",
               "pos": "v.",
-              "zh": "探索"
+              "zh": "讨论"
             },
             {
-              "w": "digital",
-              "pos": "adj.",
-              "zh": "数字的"
-            },
-            {
-              "w": "resource",
-              "pos": "n.",
-              "zh": "资源"
+              "w": "in groups",
+              "pos": "phr.",
+              "zh": "分组；成组地"
             }
           ]
         },
         {
           "para": 5,
-          "en": "Besides, after-school activities are richer than ever.",
-          "zh": "此外，课外活动比以往任何时候都更加丰富。",
+          "en": "Third, school activities are richer than ever.",
+          "zh": "第三，校园活动比以往任何时候都更加丰富。",
           "words": [
             {
-              "w": "besides",
-              "pos": "adv.",
-              "zh": "此外"
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
             },
             {
-              "w": "after-school",
+              "w": "rich",
               "pos": "adj.",
-              "zh": "课外的；放学后的"
+              "zh": "丰富的"
             },
             {
               "w": "than ever",
@@ -5193,81 +5084,428 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "We can choose from dozens of clubs, such as robotics, calligraphy, music, and science experiments, helping us develop different talents.",
-          "zh": "我们可以从几十个社团中进行选择，比如机器人、书法、音乐和科学实验社团，这帮助我们发展各种不同的才能。",
+          "en": "We can join over twenty clubs, such as the robot club and the drama club.",
+          "zh": "我们可以参加二十多个社团，比如机器人社和戏剧社。",
           "words": [
             {
-              "w": "choose from",
+              "w": "join",
+              "pos": "v.",
+              "zh": "参加；加入（组织）"
+            },
+            {
+              "w": "over",
+              "pos": "prep.",
+              "zh": "超过；多于"
+            },
+            {
+              "w": "such as",
               "pos": "phr.",
-              "zh": "从……中选择"
+              "zh": "例如"
             },
             {
-              "w": "dozens of",
-              "pos": "phr.",
-              "zh": "几十个；许多"
-            },
-            {
-              "w": "robotics",
+              "w": "robot",
               "pos": "n.",
-              "zh": "机器人技术"
+              "zh": "机器人"
             },
             {
-              "w": "calligraphy",
+              "w": "drama",
               "pos": "n.",
-              "zh": "书法"
-            },
-            {
-              "w": "talent",
-              "pos": "n.",
-              "zh": "才能；天赋"
+              "zh": "戏剧"
             }
           ]
         },
         {
           "para": 6,
-          "en": "These wonderful changes not only make our school life more enjoyable, but also inspire us to study harder.",
-          "zh": "这些美好的变化不仅让我们的校园生活更加愉快，还激励我们更加努力地学习。",
+          "en": "These changes have not only made our school life more colorful but also helped us develop our interests.",
+          "zh": "这些变化不仅让我们的校园生活更加丰富多彩，还帮助我们培养了兴趣爱好。",
           "words": [
             {
-              "w": "not only ... but also",
+              "w": "not only ... but also ...",
               "pos": "phr.",
-              "zh": "不仅……而且"
+              "zh": "不仅……而且……"
             },
             {
-              "w": "enjoyable",
+              "w": "colorful",
               "pos": "adj.",
-              "zh": "令人愉快的"
+              "zh": "丰富多彩的"
             },
             {
-              "w": "inspire sb to do sth",
-              "pos": "phr.",
-              "zh": "激励某人做某事"
+              "w": "develop",
+              "pos": "v.",
+              "zh": "培养；发展"
+            },
+            {
+              "w": "interest",
+              "pos": "n.",
+              "zh": "兴趣；爱好"
             }
           ]
         },
         {
           "para": 6,
-          "en": "I feel truly proud of my school and look forward to its brighter future!",
-          "zh": "我真心为我的学校感到自豪，并期待它更加光明的未来！",
+          "en": "I feel lucky to study here and love my school more than ever.",
+          "zh": "我为能在这里学习而感到幸运，也比以往任何时候都更爱我的学校。",
           "words": [
             {
-              "w": "be proud of",
+              "w": "feel lucky to do sth.",
               "pos": "phr.",
-              "zh": "为……感到自豪"
-            },
-            {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；真心地"
-            },
-            {
-              "w": "look forward to",
-              "pos": "phr.",
-              "zh": "期待；盼望"
+              "zh": "因做某事而感到幸运"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "说明文 · 征文投稿（介绍校园变化）：本质是“总述变化 → 环境、学习方式、活动三方面今昔对比 → 影响和感受”",
+          "audience": "英文杂志社“Great Changes in My School”征文的读者——他们不了解你的学校，所以每一方面的变化都要写出具体的“以前怎样 / 现在怎样”",
+          "person": "第一人称介绍自己的学校：my school、I 表达个人感受，we / our 代表全校同学",
+          "tense": "现在完成时是主线：总述（have taken place）、环境（has become, have been replaced）、学习方式（has changed）、影响（have made, helped）都表示“从过去到现在已经发生、并有了结果的变化”；描述现在的样子用一般现在时（has a smart whiteboard, learn, are richer, can join, feel）",
+          "wordLimit": "词数不少于 100 词（硬性下限），本文按 100–130 词把握。征文题目 Great Changes in My School 直接作标题，不计入：正文 125 词；即使把标题也算进去也是 130 词，同样满足要求",
+          "limit": [
+            100,
+            130
+          ],
+          "given": [
+            "Great Changes in My School"
+          ],
+          "points": [
+            {
+              "point": "校园环境的提升",
+              "quote": [
+                "First, our campus has become much more beautiful.",
+                "The old buildings have been replaced by bright new ones, and there are trees and flowers everywhere."
+              ]
+            },
+            {
+              "point": "学习方式的转变",
+              "quote": [
+                "Second, the way we learn has changed a lot.",
+                "Now every classroom has a smart whiteboard.",
+                "Instead of just listening to the teacher, we learn from videos on it and discuss problems in groups."
+              ]
+            },
+            {
+              "point": "校园活动的丰富",
+              "quote": [
+                "Third, school activities are richer than ever.",
+                "We can join over twenty clubs, such as the robot club and the drama club."
+              ]
+            },
+            {
+              "point": "变化带来的影响和感受",
+              "quote": [
+                "These changes have not only made our school life more colorful but also helped us develop our interests.",
+                "I feel lucky to study here and love my school more than ever."
+              ]
+            }
+          ],
+          "notes": [
+            "四个要点各写一段，用 First / Second / Third 引出，最后一段写影响和感受，阅卷老师一眼就能对上要点。",
+            "参考词汇 campus、smart whiteboard 都要用上：campus（校园）写环境，smart whiteboard（智能白板）写学习方式，而且要用对——a smart whiteboard（可数，单数前加 a）。",
+            "写“变化”就要有对比：环境用 The old buildings have been replaced by …，学习方式用 Instead of just listening to the teacher …，活动用 richer than ever。只写“现在很好”看不出变化。",
+            "要点 4 有两层意思：影响（变化对我们有什么作用）+ 感受（我的心情），两层都要写到。",
+            "“不少于 100 词”是硬性下限，宁可多写几词也不要不够；可以适当增加细节（如 over twenty clubs），但不要另起新话题。不得出现真实姓名、校名，只说 my school。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 总述（1 句）",
+            "content": "Over the past few years, great changes have taken place in my school.",
+            "purpose": "开门见山点题，用现在完成时定下全文的时态主线。"
+          },
+          {
+            "part": "第 2 段 · 要点 1：校园环境（2 句）",
+            "content": "总句（campus has become much more beautiful）→ 细节：旧楼换新楼 + 到处是树木和鲜花。",
+            "purpose": "用上参考词 campus；被动语态写出“旧楼被新楼取代”，今昔对比一句完成。"
+          },
+          {
+            "part": "第 3 段 · 要点 2：学习方式（3 句）",
+            "content": "总句（the way we learn has changed）→ 现在每间教室有智能白板 → 不再只是听讲，而是看视频学习、分组讨论。",
+            "purpose": "用上参考词 smart whiteboard；Instead of 写出“从被动听讲到主动学习”的转变。"
+          },
+          {
+            "part": "第 4 段 · 要点 3：校园活动（2 句）",
+            "content": "总句（school activities are richer than ever）→ 细节：二十多个社团，如机器人社、戏剧社。",
+            "purpose": "一句总、一句分，用数字和例子说明“丰富”。"
+          },
+          {
+            "part": "第 5 段 · 要点 4：影响和感受（2 句）",
+            "content": "影响：not only … but also …（生活更丰富多彩、培养兴趣）→ 感受：feel lucky、love my school more than ever。",
+            "purpose": "影响和感受两层都写到；more than ever 与上一段的 than ever 呼应，结尾有感情。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头总述：一句话点明“巨大变化”",
+            "detail": "征文题目是 Great Changes in My School，开头就用一句话总述：Over the past few years, great changes have taken place in my school.。over the past few years（在过去的几年里）是现在完成时的典型时间状语；take place 意为“发生”，是不及物动词短语，不能用被动语态。这一句定下全文的时态主线：变化用现在完成时。",
+            "write": "Over the past few years, great changes have taken place in my school.",
+            "why": "一句话点题，阅卷老师马上知道文章写什么；这也是“变化”类作文最常用、最稳妥的开头句。"
+          },
+          {
+            "title": "要点 1：校园环境——用上 campus，写出今昔对比",
+            "detail": "First 引出第一个方面。先用总句 our campus has become much more beautiful（参考词 campus；much 修饰比较级 more beautiful）。再给细节，用现在完成时的被动语态写对比：The old buildings have been replaced by bright new ones（旧楼已被明亮的新楼取代），ones 代替前面的 buildings，避免重复；接着用 there are trees and flowers everywhere 补充画面。注意被动语态的 been 不能漏。",
+            "write": [
+              "First, our campus has become much more beautiful.",
+              "The old buildings have been replaced by bright new ones, and there are trees and flowers everywhere."
+            ],
+            "why": "一句被动语态就同时写出了“以前”（old buildings）和“现在”（bright new ones），变化一目了然；被动语态也是九年级的重点语法。"
+          },
+          {
+            "title": "要点 2：学习方式——用上 smart whiteboard，写出“从听到做”",
+            "detail": "Second 引出第二个方面，总句 the way we learn has changed a lot（the way + 从句，“我们学习的方式”）。接着写现在的条件：Now every classroom has a smart whiteboard.（参考词；every + 单数名词作主语，谓语用 has）。最后写方式上的转变：Instead of just listening to the teacher（以前只是听老师讲），we learn from videos on it and discuss problems in groups（现在通过白板上的视频学习、分组讨论）。it 指上一句的 smart whiteboard，两句衔接紧密。",
+            "write": [
+              "Second, the way we learn has changed a lot.",
+              "Now every classroom has a smart whiteboard.",
+              "Instead of just listening to the teacher, we learn from videos on it and discuss problems in groups."
+            ],
+            "why": "“学习方式”的变化不只是多了一块白板，而是学习方法从被动听讲变成主动学习、合作讨论——Instead of 一句把这个转变写得清清楚楚。"
+          },
+          {
+            "title": "要点 3：校园活动——比较级 + 数字 + 例子",
+            "detail": "Third 引出第三个方面。总句用比较级：school activities are richer than ever（比以往任何时候都丰富；rich 的比较级是 richer，不能写 more richer）。再用具体的数字和例子支撑：We can join over twenty clubs（over 意为“超过”），such as the robot club and the drama club（such as 用来举例）。",
+            "write": [
+              "Third, school activities are richer than ever.",
+              "We can join over twenty clubs, such as the robot club and the drama club."
+            ],
+            "why": "“丰富”要用事实说明：二十多个社团 + 两个具体社团，比空说 There are many activities. 有说服力。"
+          },
+          {
+            "title": "要点 4：影响和感受——两层都写到",
+            "detail": "先写影响，用 not only … but also … 连接两个结果：These changes have not only made our school life more colorful（make + 宾语 + 形容词）but also helped us develop our interests（help sb. do sth.）。made 和 helped 都在 have 后面，结构平行。再写感受：I feel lucky to study here（feel lucky to do，为……感到幸运）and love my school more than ever——more than ever 与上一段的 than ever 呼应，结尾落在“爱学校”的真情实感上。",
+            "write": [
+              "These changes have not only made our school life more colorful but also helped us develop our interests.",
+              "I feel lucky to study here and love my school more than ever."
+            ],
+            "why": "影响（客观作用）和感受（主观心情）都写到，要点 4 完整；not only … but also … 是九年级高分结构，又用得很自然。"
+          },
+          {
+            "title": "全文自查",
+            "detail": "交卷前逐项检查：① 四个要点各有一段，First / Second / Third 清楚；② 参考词 campus、smart whiteboard 都用上；③ 时态：变化用现在完成时（have taken place, has become, have been replaced, has changed, have made），现状用一般现在时；④ 正文 125 词，不少于 100 词；⑤ 没有真实姓名、校名；⑥ 细节：take place 不用被动、have been replaced、every classroom has、richer（不加 more）、not only … but also … 前后平行。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够；自查就是把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯、衔接自然；完全达到写作目的。本文四个要点各成一段，参考词汇全部用对，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "环境：校园更美，旧楼换新楼，处处有树木和鲜花；学习方式：每间教室有智能白板，从只听老师讲变成看视频学习、分组讨论；活动：二十多个社团，如机器人社、戏剧社；影响和感受：生活更丰富多彩、培养了兴趣，我感到幸运、更爱学校。每个要点都有“总句 + 细节”，而且写出了今昔对比。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。九年级重点结构自然出现：现在完成时（have taken place, has become, has changed）、现在完成时的被动语态（have been replaced by）、the way we learn、Instead of doing、比较级 + than ever、not only … but also …、make + 宾语 + 形容词、help sb. do sth.、feel lucky to do。参考词汇 campus、smart whiteboard 用法准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "总—分—总结构：总述 → First / Second / Third 三个方面 → 影响和感受。每段第一句都是主题句；it 指代 smart whiteboard，These changes 总括上文，more than ever 呼应 than ever，衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "以征文题目作标题；第一人称介绍自己的学校，语气真诚、积极，符合征文投稿的要求。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 125 词（标题不计；算上标题也只有 130 词），满足“不少于 100 词”；没有出现真实姓名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Great changes have been taken place in my school.",
+            "right": "Great changes have taken place in my school.",
+            "why": "take place 是不及物动词短语，没有被动语态。"
+          },
+          {
+            "wrong": "The old buildings have replaced by new ones.",
+            "right": "The old buildings have been replaced by new ones.",
+            "why": "楼是“被取代”，现在完成时的被动语态是 have / has been done，been 不能漏。"
+          },
+          {
+            "wrong": "Every classroom have a smart whiteboard.",
+            "right": "Every classroom has a smart whiteboard.",
+            "why": "every + 单数名词作主语，谓语用单数 has。"
+          },
+          {
+            "wrong": "School activities are more richer than before.",
+            "right": "School activities are richer than ever.",
+            "why": "rich 的比较级是 richer，前面不能再加 more；than ever 意为“比以往任何时候都”。"
+          },
+          {
+            "wrong": "These changes not only made our school life colorful, but also help us develop our interests.",
+            "right": "These changes have not only made our school life more colorful but also helped us develop our interests.",
+            "why": "not only … but also … 连接的两部分要结构平行、时态一致（have made … helped）。"
+          },
+          {
+            "wrong": "Our school is very beautiful. We have smart whiteboards. We have many clubs.",
+            "right": "The old buildings have been replaced by bright new ones … Instead of just listening to the teacher, we …",
+            "why": "题目写的是“变化”，只写现在、没有对比，就看不出变化在哪里，要点会被判不充分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "over the past few years",
+            "pos": "phr.",
+            "zh": "在过去的几年里",
+            "note": "常与现在完成时连用",
+            "inEssay": "Over the past few years",
+            "inEssayZh": "在过去的几年里"
+          },
+          {
+            "w": "take place",
+            "pos": "phr.",
+            "zh": "发生",
+            "note": "不及物，无被动；= happen",
+            "inEssay": "great changes have taken place in my school",
+            "inEssayZh": "我们学校发生了巨大的变化"
+          },
+          {
+            "w": "campus",
+            "pos": "n.",
+            "zh": "校园",
+            "note": "on campus 在校园里",
+            "inEssay": "our campus has become much more beautiful",
+            "inEssayZh": "我们的校园变得美丽多了"
+          },
+          {
+            "w": "be replaced by",
+            "pos": "phr.",
+            "zh": "被……取代",
+            "note": "replace A with B 用 B 替换 A",
+            "inEssay": "The old buildings have been replaced by bright new ones",
+            "inEssayZh": "旧楼已经被明亮的新楼取代"
+          },
+          {
+            "w": "everywhere",
+            "pos": "adv.",
+            "zh": "到处；处处",
+            "inEssay": "there are trees and flowers everywhere",
+            "inEssayZh": "到处都是树木和鲜花"
+          },
+          {
+            "w": "the way we learn",
+            "pos": "phr.",
+            "zh": "我们学习的方式",
+            "inEssay": "the way we learn has changed a lot",
+            "inEssayZh": "我们的学习方式发生了很大的变化"
+          },
+          {
+            "w": "smart whiteboard",
+            "pos": "phr.",
+            "zh": "智能白板",
+            "note": "可数：a smart whiteboard",
+            "inEssay": "every classroom has a smart whiteboard",
+            "inEssayZh": "每间教室都有一块智能白板"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "而不是做某事；代替做某事",
+            "inEssay": "Instead of just listening to the teacher",
+            "inEssayZh": "不再只是听老师讲"
+          },
+          {
+            "w": "learn from",
+            "pos": "phr.",
+            "zh": "从……中学习",
+            "inEssay": "we learn from videos on it",
+            "inEssayZh": "我们通过白板上的视频学习"
+          },
+          {
+            "w": "discuss",
+            "pos": "v.",
+            "zh": "讨论",
+            "note": "及物动词，直接接宾语：discuss problems；名词 discussion",
+            "inEssay": "discuss problems in groups",
+            "inEssayZh": "分组讨论问题"
+          },
+          {
+            "w": "in groups",
+            "pos": "phr.",
+            "zh": "分组；成组地",
+            "inEssay": "discuss problems in groups",
+            "inEssayZh": "分组讨论问题"
+          },
+          {
+            "w": "than ever",
+            "pos": "phr.",
+            "zh": "比以往任何时候都",
+            "note": "比较级 + than ever",
+            "inEssay": "school activities are richer than ever",
+            "inEssayZh": "校园活动比以往任何时候都更丰富"
+          },
+          {
+            "w": "such as",
+            "pos": "phr.",
+            "zh": "例如",
+            "note": "用来列举同类事物中的几个",
+            "inEssay": "such as the robot club and the drama club",
+            "inEssayZh": "比如机器人社和戏剧社"
+          },
+          {
+            "w": "not only ... but also ...",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "have not only made our school life more colorful but also helped us develop our interests",
+            "inEssayZh": "不仅让我们的校园生活更加丰富多彩，还帮助我们培养了兴趣爱好"
+          },
+          {
+            "w": "colorful",
+            "pos": "adj.",
+            "zh": "丰富多彩的",
+            "inEssay": "our school life more colorful",
+            "inEssayZh": "我们的校园生活更加丰富多彩"
+          },
+          {
+            "w": "develop one's interests",
+            "pos": "phr.",
+            "zh": "培养兴趣",
+            "inEssay": "helped us develop our interests",
+            "inEssayZh": "帮助我们培养了兴趣爱好"
+          },
+          {
+            "w": "feel lucky to do sth.",
+            "pos": "phr.",
+            "zh": "因做某事而感到幸运",
+            "inEssay": "I feel lucky to study here",
+            "inEssayZh": "我为能在这里学习而感到幸运"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Over the past few years, great changes have taken place in my school.",
+            "zh": "在过去的几年里，我们学校发生了巨大的变化。",
+            "pattern": "Over the past few years, great changes have taken place in …",
+            "note": "“变化”类作文的万能开头句，注意 take place 不用被动。迁移：Over the past few years, great changes have taken place in my hometown."
+          },
+          {
+            "en": "The old buildings have been replaced by bright new ones, and there are trees and flowers everywhere.",
+            "zh": "旧楼已经被明亮的新楼取代，到处都是树木和鲜花。",
+            "pattern": "The old … have been replaced by new ones.",
+            "note": "现在完成时的被动语态，一句写出今昔对比；ones 代替前面的复数名词。迁移：The old desks have been replaced by new ones."
+          },
+          {
+            "en": "Instead of just listening to the teacher, we learn from videos on it and discuss problems in groups.",
+            "zh": "我们不再只是听老师讲，而是通过白板上的视频学习，并分组讨论问题。",
+            "pattern": "Instead of just doing A, we do B and C.",
+            "note": "写“方式的转变”最清楚的句型：前半句是过去的做法，后半句是现在的做法。迁移：Instead of just reading textbooks, we do experiments and share our findings."
+          },
+          {
+            "en": "Third, school activities are richer than ever.",
+            "zh": "第三，校园活动比以往任何时候都更加丰富。",
+            "pattern": "主语 + be + 比较级 + than ever.",
+            "note": "比较级 + than ever 表示“比以往任何时候都……”，适合作段落主题句。迁移：Our hometown is cleaner than ever."
+          },
+          {
+            "en": "These changes have not only made our school life more colorful but also helped us develop our interests.",
+            "zh": "这些变化不仅让我们的校园生活更加丰富多彩，还帮助我们培养了兴趣爱好。",
+            "pattern": "These changes have not only made … + adj. but also helped sb. do sth.",
+            "note": "总结“影响”的高分句，前后两部分结构平行。迁移：The trip has not only made us closer but also helped us learn a lot about history."
+          }
+        ],
+        "officialNote": "原参考范文正文约 175 词（不含标题），明显长于考场作文的常规篇幅（题目要求不少于 100 词）。本范文四个要点各写一段，参考词汇 campus、smart whiteboard 都用上，正文 125 词。",
+        "wordCount": "正文 125 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

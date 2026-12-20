@@ -1070,6 +1070,13 @@ window.JINAN_PAPERS.push({
               "project n. 项目；作品",
               "step n. 步骤"
             ]
+          },
+          "stemZh": "短文中提到了多少项 DIY 活动？",
+          "optionsZh": {
+            "A": "一项。",
+            "B": "两项。",
+            "C": "三项。",
+            "D": "四项。"
           }
         },
         {
@@ -1105,6 +1112,13 @@ window.JINAN_PAPERS.push({
               "oven n. 烤箱",
               "tin foil 锡纸"
             ]
+          },
+          "stemZh": "制作布丁的关键步骤是哪一步？",
+          "optionsZh": {
+            "A": "在 160℃ 下烤制。",
+            "B": "在冰箱里冷却。",
+            "C": "用锡纸盖住。",
+            "D": "加入奶油和牛奶。"
           }
         },
         {
@@ -1139,6 +1153,13 @@ window.JINAN_PAPERS.push({
               "weekend n. 周末",
               "weekday n. 工作日"
             ]
+          },
+          "stemZh": "学生们可以在什么时候来这里制作中国风筝？",
+          "optionsZh": {
+            "A": "周一下午 3:00—4:00。",
+            "B": "周五下午 4:00—5:00。",
+            "C": "周六下午 5:00—6:00。",
+            "D": "周日下午 6:00—7:00。"
           }
         },
         {
@@ -1174,7 +1195,8 @@ window.JINAN_PAPERS.push({
               "scissors n. 剪刀",
               "bamboo n. 竹子"
             ]
-          }
+          },
+          "stemZh": "人们制作风筝需要哪些工具？\n① 剪刀。  ② 纸。  ③ 一台相机。  ④ 胶水。"
         },
         {
           "id": "25",
@@ -1209,6 +1231,13 @@ window.JINAN_PAPERS.push({
               "schoolwork n. 学业；功课",
               "dining hall 餐厅；食堂"
             ]
+          },
+          "stemZh": "这篇短文最可能选自哪里？",
+          "optionsZh": {
+            "A": "一份科学报告。",
+            "B": "学校布告栏。",
+            "C": "一本 DIY 书。",
+            "D": "一张餐馆海报。"
           }
         }
       ],
@@ -1678,6 +1707,13 @@ window.JINAN_PAPERS.push({
               "guide dog 导盲犬",
               "work as 担任；当"
             ]
+          },
+          "stemZh": "关于刘长泰，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "他每天遛狗两次。",
+            "B": "他训练狗已经十年了。",
+            "C": "他主要教简单的指令。",
+            "D": "他是一位来自西安的年轻训练师。"
           }
         },
         {
@@ -1713,6 +1749,13 @@ window.JINAN_PAPERS.push({
               "make sure 确保；查明",
               "separately adv. 分别地"
             ]
+          },
+          "stemZh": "刘长泰为什么每天早上把狗一只一只地单独遛？",
+          "optionsZh": {
+            "A": "为了检查它们的健康状况。",
+            "B": "为了开始训练每一只狗。",
+            "C": "为了建立更亲密的关系。",
+            "D": "为了帮助它们适应户外环境。"
           }
         },
         {
@@ -1748,6 +1791,13 @@ window.JINAN_PAPERS.push({
               "patience n. 耐心",
               "outdoors adv. 在户外"
             ]
+          },
+          "stemZh": "根据刘长泰的说法，导盲犬训练是什么样的？",
+          "optionsZh": {
+            "A": "它大多是室内工作。",
+            "B": "它充满了有趣的活动。",
+            "C": "它需要极大的耐心。",
+            "D": "它随季节而变化。"
           }
         },
         {
@@ -1783,6 +1833,13 @@ window.JINAN_PAPERS.push({
               "refuse v. 拒绝",
               "sense v. 察觉；感觉到"
             ]
+          },
+          "stemZh": "根据短文，“智能不服从”（smart disobedience）是什么？",
+          "optionsZh": {
+            "A": "拒绝不安全的指令。",
+            "B": "自己做决定。",
+            "C": "等待新的指令。",
+            "D": "听从主人的指示。"
           }
         },
         {
@@ -1819,6 +1876,13 @@ window.JINAN_PAPERS.push({
               "proud adj. 自豪的",
               "meaningful adj. 有意义的"
             ]
+          },
+          "stemZh": "刘长泰如何看待自己的工作？",
+          "optionsZh": {
+            "A": "简单但无聊。",
+            "B": "辛苦但报酬高。",
+            "C": "危险但必要。",
+            "D": "辛苦但有意义。"
           }
         }
       ],
@@ -2352,6 +2416,13 @@ window.JINAN_PAPERS.push({
               "forecast v. 预测；预报",
               "sign n. 迹象；征兆"
             ]
+          },
+          "stemZh": "这句古老的谚语是关于什么的？",
+          "optionsZh": {
+            "A": "夜空。",
+            "B": "天气的征兆。",
+            "C": "水手的工作。",
+            "D": "早晨的美景。"
           }
         },
         {
@@ -2388,6 +2459,13 @@ window.JINAN_PAPERS.push({
               "global adj. 全球的",
               "prediction n. 预测"
             ]
+          },
+          "stemZh": "第 2 段中画线词 meteorologists 是什么意思？",
+          "optionsZh": {
+            "A": "研究天气的科学家。",
+            "B": "观察动物的人。",
+            "C": "热爱植物和动物的人。",
+            "D": "电视天气预报员。"
           }
         },
         {
@@ -2424,6 +2502,13 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "difference n. 差异"
             ]
+          },
+          "stemZh": "第 2 段是如何展开的？",
+          "optionsZh": {
+            "A": "通过列举数字。",
+            "B": "通过提出问题。",
+            "C": "通过讲述故事。",
+            "D": "通过说明不同之处。"
           }
         },
         {
@@ -2460,6 +2545,13 @@ window.JINAN_PAPERS.push({
               "signal v. 预示",
               "drop n. 下降"
             ]
+          },
+          "stemZh": "下列哪一项可能是要下雨的征兆？",
+          "optionsZh": {
+            "A": "鸟儿飞得很高。",
+            "B": "蚂蚁正往更高的地方搬。",
+            "C": "中午时西边一直挂着彩虹。",
+            "D": "花儿在下雨前常常需要更多的水。"
           }
         },
         {
@@ -2495,6 +2587,13 @@ window.JINAN_PAPERS.push({
               "tip n. 窍门；建议",
               "nature n. 大自然"
             ]
+          },
+          "stemZh": "作者写这篇短文的目的是什么？",
+          "optionsZh": {
+            "A": "号召我们热爱和保护大自然。",
+            "B": "教我们成为天气预报员。",
+            "C": "告诉我们大自然如何给出天气征兆。",
+            "D": "解释天气预报为什么重要。"
           }
         }
       ],
@@ -2970,6 +3069,13 @@ window.JINAN_PAPERS.push({
               "live on 靠……生存",
               "energy n. 能量"
             ]
+          },
+          "stemZh": "从第 1 段我们可以知道什么？",
+          "optionsZh": {
+            "A": "珊瑚帮助海藻变得色彩缤纷。",
+            "B": "海藻为珊瑚提供家园。",
+            "C": "珊瑚和海藻相互依存。",
+            "D": "海藻为珊瑚制造氮。"
           }
         },
         {
@@ -3005,6 +3111,13 @@ window.JINAN_PAPERS.push({
               "the early 1980s 20 世纪 80 年代初",
               "influence v. 影响"
             ]
+          },
+          "stemZh": "第 2 段中画线部分 the first 指的是什么？",
+          "optionsZh": {
+            "A": "20 世纪 90 年代末的那场热浪。",
+            "B": "20 世纪 80 年代初的那场热浪。",
+            "C": "2015—2016 年的太平洋海水。",
+            "D": "到 2030 年珊瑚礁的消失。"
           }
         },
         {
@@ -3040,6 +3153,13 @@ window.JINAN_PAPERS.push({
               "to some degree 在某种程度上",
               "completely adv. 完全地"
             ]
+          },
+          "stemZh": "是什么使珊瑚难以在更温暖的海水中生存？",
+          "optionsZh": {
+            "A": "它们无法完全适应。",
+            "B": "改变新陈代谢的代价太大。",
+            "C": "有益的海藻生活得太远了。",
+            "D": "它们的自我保护能力正在变弱。"
           }
         },
         {
@@ -3075,6 +3195,13 @@ window.JINAN_PAPERS.push({
               "take action 采取行动",
               "protect v. 保护"
             ]
+          },
+          "stemZh": "最后一段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "健康的珊瑚礁给科学家带来快乐。",
+            "B": "水下世界正处于危险之中。",
+            "C": "个人技能是科学研究的关键。",
+            "D": "我们应该采取行动保护珊瑚。"
           }
         },
         {
@@ -3110,6 +3237,13 @@ window.JINAN_PAPERS.push({
               "suitable adj. 合适的",
               "title n. 标题"
             ]
+          },
+          "stemZh": "下列哪一项可以作为这篇短文的合适标题？",
+          "optionsZh": {
+            "A": "科学家与珊瑚",
+            "B": "正在消失的珊瑚礁",
+            "C": "珊瑚礁的一生",
+            "D": "珊瑚与变暖的海水抗争"
           }
         }
       ],
@@ -3151,31 +3285,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "First, let's consider the role of the \"Organizer\"."
+          "text": "First, let's consider the role of the \"Organizer\".",
+          "zh": "首先，我们来看看“组织者”这个角色。"
         },
         {
           "key": "B",
-          "text": "So the most popular person must be the leader."
+          "text": "So the most popular person must be the leader.",
+          "zh": "所以最受欢迎的人一定是领导者。"
         },
         {
           "key": "C",
-          "text": "For example, they might finish their work early."
+          "text": "For example, they might finish their work early.",
+          "zh": "例如，他们可能会提前完成工作。"
         },
         {
           "key": "D",
-          "text": "However, a team's success depends on more than that."
+          "text": "However, a team's success depends on more than that.",
+          "zh": "然而，团队的成功取决于的不只是这一点。"
         },
         {
           "key": "E",
-          "text": "Discovering your different sides is part of the fun in teamwork."
+          "text": "Discovering your different sides is part of the fun in teamwork.",
+          "zh": "发现自己不同的一面，是团队合作的乐趣之一。"
         },
         {
           "key": "F",
-          "text": "They are creative and always ask, \"Can we try it in a new way?\""
+          "text": "They are creative and always ask, \"Can we try it in a new way?\"",
+          "zh": "他们富有创造力，总是问：“我们能不能用新的方法试一试？”"
         },
         {
           "key": "G",
-          "text": "Through their attention and kindness, they build trust within the team."
+          "text": "Through their attention and kindness, they build trust within the team.",
+          "zh": "通过他们的关注和善意，他们在团队内部建立起信任。"
         }
       ],
       "translation": [
@@ -4011,6 +4152,13 @@ window.JINAN_PAPERS.push({
               "sale n. 出售；义卖会",
               "exciting adj. 令人兴奋的"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Mike：______ 还是在教室里举办吗？",
+          "optionsZh": {
+            "A": "我不确定。",
+            "B": "真的吗？太令人兴奋了！",
+            "C": "太遗憾了。",
+            "D": "别为此担心。"
           }
         },
         {
@@ -4046,6 +4194,13 @@ window.JINAN_PAPERS.push({
               "playground n. 操场",
               "Sounds great! 听起来很棒！"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Ruby：不是。______",
+          "optionsZh": {
+            "A": "它只面向老师。",
+            "B": "我一点也不喜欢它。",
+            "C": "也许你可以问问别人。",
+            "D": "我们将在操场上举办。"
           }
         },
         {
@@ -4081,6 +4236,13 @@ window.JINAN_PAPERS.push({
               "else adv. 别的；其他的",
               "also adv. 也；还"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Mike：这个想法真贴心，就像给你的老朋友们找了一个新家。______",
+          "optionsZh": {
+            "A": "它在哪里？",
+            "B": "谁会来？",
+            "C": "那儿还会有什么别的吗？",
+            "D": "你为什么卖书？"
           }
         },
         {
@@ -4116,6 +4278,13 @@ window.JINAN_PAPERS.push({
               "helper n. 帮手",
               "area n. 区域"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Mike：那一定很有趣！______",
+          "optionsZh": {
+            "A": "我可以帮忙管游戏吗？",
+            "B": "你的书有趣吗？",
+            "C": "食物贵吗？",
+            "D": "有多少份礼物？"
           }
         },
         {
@@ -4151,6 +4320,13 @@ window.JINAN_PAPERS.push({
               "last v. 持续",
               "until prep. 直到"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Mike：没问题。______",
+          "optionsZh": {
+            "A": "我没有时间。",
+            "B": "那里见！",
+            "C": "没关系。",
+            "D": "它几点开始？"
           }
         }
       ],
@@ -4690,6 +4866,13 @@ window.JINAN_PAPERS.push({
               "fence n. 栅栏",
               "ugly adj. 丑陋的"
             ]
+          },
+          "stemZh": "第 51 空：大多数人只是______它走过。",
+          "optionsZh": {
+            "A": "进入；到……里面",
+            "B": "经过；从……旁边过",
+            "C": "在……下面",
+            "D": "从；来自"
           }
         },
         {
@@ -4724,6 +4907,13 @@ window.JINAN_PAPERS.push({
               "start with 以……开始",
               "idea n. 想法；主意"
             ]
+          },
+          "stemZh": "第 52 空：这一切随着美术老师 Carter 女士的一个想法而______。",
+          "optionsZh": {
+            "A": "领导；引导（lead 的过去式）",
+            "B": "开始（start 的过去式）",
+            "C": "拯救；节省（save 的过去式）",
+            "D": "保护（protect 的过去式）"
           }
         },
         {
@@ -4759,6 +4949,13 @@ window.JINAN_PAPERS.push({
               "silly adj. 愚蠢的；傻的",
               "a few 几个"
             ]
+          },
+          "stemZh": "第 53 空：一些______觉得这个想法很傻，但有几个孩子很感兴趣。",
+          "optionsZh": {
+            "A": "邻居（neighbor 的复数）",
+            "B": "学生（student 的复数）",
+            "C": "朋友（friend 的复数）",
+            "D": "工人（worker 的复数）"
           }
         },
         {
@@ -4794,6 +4991,13 @@ window.JINAN_PAPERS.push({
               "paint n. 颜料",
               "brush n. 画笔"
             ]
+          },
+          "stemZh": "第 54 空：他们从______开始做起。",
+          "optionsZh": {
+            "A": "建造",
+            "B": "分享",
+            "C": "清理；打扫",
+            "D": "绘画；粉刷"
           }
         },
         {
@@ -4828,6 +5032,13 @@ window.JINAN_PAPERS.push({
               "to one's surprise 令某人惊讶的是",
               "come to do 来做某事"
             ]
+          },
+          "stemZh": "第 55 空：出乎所有人意料的是，更多的人来______。",
+          "optionsZh": {
+            "A": "学习",
+            "B": "教",
+            "C": "休息",
+            "D": "帮忙"
           }
         },
         {
@@ -4863,6 +5074,13 @@ window.JINAN_PAPERS.push({
               "end up doing 最终做某事",
               "but conj. 但是"
             ]
+          },
+          "stemZh": "第 56 空：一些大人不会画画，______最后孩子们帮助了他们。",
+          "optionsZh": {
+            "A": "如果",
+            "B": "除非",
+            "C": "但是",
+            "D": "因为"
           }
         },
         {
@@ -4897,6 +5115,13 @@ window.JINAN_PAPERS.push({
               "pride n. 骄傲；自豪",
               "neighborhood n. 街区；社区"
             ]
+          },
+          "stemZh": "第 57 空：如今，这道栅栏成了街区的______。",
+          "optionsZh": {
+            "A": "骄傲；自豪",
+            "B": "生活；生命",
+            "C": "希望",
+            "D": "技能"
           }
         },
         {
@@ -4931,6 +5156,13 @@ window.JINAN_PAPERS.push({
               "point at 指着",
               "painting n. 画"
             ]
+          },
+          "stemZh": "第 58 空：孩子们______着这些画说：“那是我画的！”",
+          "optionsZh": {
+            "A": "笑（laugh at 嘲笑）",
+            "B": "发现；找到",
+            "C": "想；认为",
+            "D": "指（point at 指着）"
           }
         },
         {
@@ -4966,6 +5198,13 @@ window.JINAN_PAPERS.push({
               "symbol n. 象征",
               "teamwork n. 团队合作"
             ]
+          },
+          "stemZh": "第 59 空：它不再是______的东西，而是团队合作的象征。",
+          "optionsZh": {
+            "A": "安静的",
+            "B": "丑陋的",
+            "C": "危险的",
+            "D": "昂贵的"
           }
         },
         {
@@ -5000,6 +5239,13 @@ window.JINAN_PAPERS.push({
               "more importantly 更重要的是",
               "each other 彼此"
             ]
+          },
+          "stemZh": "第 60 空：更______的是，如今街上的人们彼此更熟悉了。",
+          "optionsZh": {
+            "A": "突然地",
+            "B": "最近",
+            "C": "可能",
+            "D": "重要地（more importantly 更重要的是）"
           }
         },
         {
@@ -5034,6 +5280,13 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响；带来改变",
               "themselves pron. 他们自己"
             ]
+          },
+          "stemZh": "第 61 空：这个项目让孩子们明白，他们能够为______带来改变。",
+          "optionsZh": {
+            "A": "我们自己",
+            "B": "她自己",
+            "C": "它自己",
+            "D": "他们自己"
           }
         },
         {
@@ -5068,6 +5321,13 @@ window.JINAN_PAPERS.push({
               "beauty n. 美",
               "work together 合作"
             ]
+          },
+          "stemZh": "第 62 空：“我懂得了，只要大家齐心协力，就能发现______。”一个女孩说。",
+          "optionsZh": {
+            "A": "运气",
+            "B": "和平；平静",
+            "C": "美；美丽",
+            "D": "方式；方法"
           }
         },
         {
@@ -5102,6 +5362,13 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓励；激发",
               "community square 社区广场"
             ]
+          },
+          "stemZh": "第 63 空：彩绘墙的成功激发了更多的______。",
+          "optionsZh": {
+            "A": "信息；消息（message 的复数）",
+            "B": "象征；符号（symbol 的复数）",
+            "C": "想法；主意（idea 的复数）",
+            "D": "规则（rule 的复数）"
           }
         },
         {
@@ -5136,6 +5403,13 @@ window.JINAN_PAPERS.push({
               "lead to 导致；带来",
               "change n. 改变"
             ]
+          },
+          "stemZh": "第 64 空：一个好的改变______带来另一个好的改变。",
+          "optionsZh": {
+            "A": "应该",
+            "B": "能；可以",
+            "C": "需要",
+            "D": "必须"
           }
         },
         {
@@ -5170,6 +5444,13 @@ window.JINAN_PAPERS.push({
               "join hands 携手；联手",
               "possible adj. 可能的"
             ]
+          },
+          "stemZh": "第 65 空：“这说明，只要我们把______连在一起，一切皆有可能。”她说。",
+          "optionsZh": {
+            "A": "手（hand 的复数；join hands 携手合作）",
+            "B": "图画（picture 的复数）",
+            "C": "刷子；画笔（brush 的复数）",
+            "D": "工具（tool 的复数）"
           }
         }
       ],
@@ -6047,47 +6328,378 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右",
       "visualId": "hy_g9a_fin_2026_green_school",
       "passage": "假定你是李华，你校英语社团发起了“绿色校园，行动有我”主题论坛活动。请你根据思维导图提示，选择两种你认为最有效的校园环保活动，并用英语写一篇文章，发表在论坛上。\n内容包括：\n1. 你的选择；\n2. 陈述理由；\n3. 发出倡议。\n注意：1. 词数100左右，标题已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Actions for Our Green School\n\nBuilding a green school is everyone's responsibility. Among all the green activities, I think \"Sort waste\" and \"Save energy\" are the two most effective ones for our campus.\n\nFirst, sorting waste makes a big difference. Every day, students produce lots of paper, plastic bottles and food leftovers. If we put waste into different bins properly, recyclable materials can be reused instead of polluting our earth. Second, saving energy is simple yet powerful. Turning off lights, fans and smart screens whenever we leave the classroom not only cuts down electricity waste, but also helps us form a good green habit.\n\nSmall actions add up to great changes. Let's take action from today and work together to make our school greener, cleaner and more beautiful!",
+      "modelEssay": "Actions for Our Green School\n    A green school needs everyone's help. Among all the actions, I think sorting waste and green transportation are the two most effective ones.\n    First, sorting waste is simple but useful. Every day we throw away lots of paper, plastic bottles and leftover food. If we put them into the right bins, many of them can be recycled instead of polluting the earth. Second, green transportation makes a big difference. Walking or riding bikes to school means fewer cars on the road and less air pollution. It also keeps us healthy.\n    Every small action counts. Let's start today and make our school greener together!",
+      "writingGuide": {
+        "task": {
+          "genre": "议论性短文 · 论坛文章（选择 + 理由 + 倡议）：本质是“从思维导图中选两项 → 分别说理 → 号召大家行动”",
+          "audience": "英语社团“绿色校园，行动有我”主题论坛上的同学——要说服大家一起行动，所以理由要具体可信，倡议要马上就能做到",
+          "person": "第一人称表达选择（I think）；说理和倡议用 we / us / Let's，把读者拉进来",
+          "tense": "一般现在时为主：选择和理由讲的都是普遍事实（is, throw away, can be recycled, makes, means, keeps）；If 条件句写“这样做的结果”（If we put …, … can be recycled）；倡议用祈使句 Let's …",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。标题 Actions for Our Green School 已给出，不计入总词数：本文正文 103 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Actions for Our Green School"
+          ],
+          "points": [
+            {
+              "point": "你的选择：从思维导图中选出两种最有效的校园环保活动（本文选 Sort waste 和 Green transportation）",
+              "quote": "Among all the actions, I think sorting waste and green transportation are the two most effective ones."
+            },
+            {
+              "point": "陈述理由 ①：垃圾分类为什么有效",
+              "quote": [
+                "First, sorting waste is simple but useful.",
+                "Every day we throw away lots of paper, plastic bottles and leftover food.",
+                "If we put them into the right bins, many of them can be recycled instead of polluting the earth."
+              ]
+            },
+            {
+              "point": "陈述理由 ②：绿色出行为什么有效",
+              "quote": [
+                "Second, green transportation makes a big difference.",
+                "Walking or riding bikes to school means fewer cars on the road and less air pollution.",
+                "It also keeps us healthy."
+              ]
+            },
+            {
+              "point": "发出倡议",
+              "quote": [
+                "Every small action counts.",
+                "Let's start today and make our school greener together!"
+              ]
+            }
+          ],
+          "notes": [
+            "看清思维导图：中心是 Actions for Our Green School（绿色校园，行动有我），四周是 Sort waste（垃圾分类）、Save energy（节约能源）、Green transportation（绿色出行）、Plant trees and flowers（植树种花）和省略号。只选两项，选导图上的最稳妥。",
+            "每项选择都要写“做法 + 好处”：垃圾分类——投进正确的垃圾桶 → 能回收、不污染；绿色出行——步行或骑车上学 → 车少、污染少，还能锻炼身体。",
+            "导图上的短语放进句子要变形：Sort waste 是动词短语，作主语要改成动名词 sorting waste；Green transportation 是名词短语，可以直接作主语。",
+            "“发出倡议”是独立要点，用 Let's … 号召大家行动，不能只写一句“我们应该保护环境”。",
+            "标题已给出，照抄在第一行，不计入词数；不得出现真实的人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（2 句）",
+            "content": "一句点题（A green school needs everyone's help.）→ 亮出选择（sorting waste and green transportation are the two most effective ones）。",
+            "purpose": "先点明“人人都要出力”，再给出两项选择，开门见山完成要点 1。"
+          },
+          {
+            "part": "第 2 段 · 陈述理由（6 句，约 67 词）",
+            "content": "First 垃圾分类：简单有用 → 每天扔掉大量废物 → 分类后能回收、不污染；Second 绿色出行：带来很大改变 → 车少、污染少 → 还能保持健康。",
+            "purpose": "两项各写三句：“总评 + 做法 / 现象 + 好处”，First / Second 层次分明。"
+          },
+          {
+            "part": "第 3 段 · 发出倡议（2 句）",
+            "content": "Every small action counts. → Let's start today and make our school greener together!",
+            "purpose": "完成要点 3；短句点出“小行动也重要”，再用 Let's 号召行动，扣回标题里的 Actions 和 Green School。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头一句点题：绿色校园人人有责",
+            "detail": "论坛主题是“绿色校园，行动有我”，开头先用一句短句点题：A green school needs everyone's help.（建设绿色校园需要每个人出一份力）。green 在这里是“环保的”；everyone's 是 everyone 的所有格。这句话既回应了主题里的“有我”，也为结尾的倡议埋下伏笔。",
+            "write": "A green school needs everyone's help.",
+            "why": "开头短而有力，读者马上明白文章要谈什么，也自然引出下一句的选择。"
+          },
+          {
+            "title": "亮出选择：两项最有效的活动",
+            "detail": "题目要求“选择两种你认为最有效的校园环保活动”，所以第二句就亮出选择：Among all the actions, I think sorting waste and green transportation are the two most effective ones.。among 用于三者或三者以上“在……之中”，正好对应导图上的多项活动；导图上的 Sort waste 是动词短语，作主语要改成动名词 sorting waste；Green transportation 是名词短语，直接用；the two most effective ones 中，ones 代替 actions，避免重复。",
+            "write": "Among all the actions, I think sorting waste and green transportation are the two most effective ones.",
+            "why": "要点 1 一句完成，“the two most effective”与题目“两种最有效的”一字一句对应，切题明显。"
+          },
+          {
+            "title": "理由一：垃圾分类——现象 + 做法 + 好处",
+            "detail": "First 引出第一项，先给一句总评：sorting waste is simple but useful（简单却有用）。然后写现象：Every day we throw away lots of paper, plastic bottles and leftover food.——三样东西都是校园里每天能看到的，具体可信。最后用 If 条件句写做法和好处：If we put them into the right bins（做法：投进正确的垃圾桶），many of them can be recycled instead of polluting the earth（好处：能被回收利用，而不是污染地球）。can be recycled 是情态动词的被动语态，因为废品是“被回收”；instead of 后接动名词 polluting。",
+            "write": [
+              "First, sorting waste is simple but useful.",
+              "Every day we throw away lots of paper, plastic bottles and leftover food.",
+              "If we put them into the right bins, many of them can be recycled instead of polluting the earth."
+            ],
+            "why": "“总评—现象—做法和好处”三步，把“为什么有效”讲得清清楚楚；If 条件句、被动语态、instead of doing 都用得自然。"
+          },
+          {
+            "title": "理由二：绿色出行——做法 + 两个好处",
+            "detail": "Second 引出第二项，总评用短语 make a big difference（产生很大影响）。然后写做法和第一个好处：Walking or riding bikes to school means fewer cars on the road and less air pollution.——动名词短语作主语，谓语用单数 means；fewer 修饰可数名词 cars，less 修饰不可数名词 pollution，两个词一句话里对照使用。再用一句短句补充第二个好处：It also keeps us healthy.（keep + 宾语 + 形容词）。",
+            "write": [
+              "Second, green transportation makes a big difference.",
+              "Walking or riding bikes to school means fewer cars on the road and less air pollution.",
+              "It also keeps us healthy."
+            ],
+            "why": "一个好处讲环境，一个好处讲健康，理由充分；fewer / less 的准确使用是语言亮点。"
+          },
+          {
+            "title": "发出倡议：短句 + Let's 号召",
+            "detail": "要点 3 是“发出倡议”。先用一句短句 Every small action counts.（每一个小行动都很重要；count 在这里是不及物动词“重要、有价值”），说明“人人都能做到”。再用 Let's 号召：Let's start today and make our school greener together!——“从今天做起”英语直接说 start today；make + 宾语 + 比较级 greener，扣回标题里的 Green School；together 呼应开头的 everyone's help。",
+            "write": [
+              "Every small action counts.",
+              "Let's start today and make our school greener together!"
+            ],
+            "why": "倡议简短、具体、有号召力，又和开头、标题首尾呼应，完成了论坛文章“号召行动”的写作目的。"
+          },
+          {
+            "title": "全文自查",
+            "detail": "交卷前逐项检查：① 三个要点——选择（第 1 段末句）、两项理由（第 2 段 First / Second）、倡议（第 3 段）是否都有；② 导图短语的变形：sorting waste（动名词）；③ 语法：can be recycled（被动）、instead of polluting、Walking … means（单数）、fewer cars / less air pollution、Let's + 动词原形；④ 正文 103 词（标题不计）；⑤ 没有真实人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够；自查就是把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯、衔接自然；完全达到写作目的。本文三个要点齐全，两项理由都具体，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "选择：从思维导图选出 sorting waste 和 green transportation 两项；理由：垃圾分类写了现象（每天扔掉大量纸、塑料瓶、剩饭）、做法（投进正确的垃圾桶）和好处（回收利用、不污染地球），绿色出行写了做法（步行或骑车上学）和两个好处（车少污染少、保持健康）；倡议：Every small action counts. Let's start today …。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构多样：among 引出选择、动名词作主语（sorting waste, Walking or riding bikes to school）、If 条件句、情态动词被动语态（can be recycled）、instead of doing、fewer + 可数名词 / less + 不可数名词、keep + 宾语 + 形容词、make + 宾语 + 比较级、Let's 祈使句。词汇准确：effective、throw away、leftover、recycle、pollute、make a big difference、count。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：点题 + 选择 → 理由 → 倡议。理由段用 First / Second 分层，每项都是“总评 + 具体说明”；结尾的 together 呼应开头的 everyone's help，greener 扣回标题 Green School。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄题目；论坛文章用 I think 表态、用 we 说理、用 Let's 号召，语气积极，有感染力。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 103 词，符合“100 词左右”（标题不计）；没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I think sort waste, save energy, green transportation and plant trees are all effective.",
+            "right": "I think sorting waste and green transportation are the two most effective ones.",
+            "why": "题目要求只选两项；导图上的动词短语作主语要改成动名词。"
+          },
+          {
+            "wrong": "Sort waste is simple but useful.",
+            "right": "Sorting waste is simple but useful.",
+            "why": "动词短语不能直接作主语，要用动名词 sorting waste（或不定式）。"
+          },
+          {
+            "wrong": "Many of them can recycle.",
+            "right": "Many of them can be recycled.",
+            "why": "废品是“被回收”，要用情态动词的被动语态 can be done。"
+          },
+          {
+            "wrong": "Walking to school means less cars and fewer air pollution.",
+            "right": "Walking to school means fewer cars and less air pollution.",
+            "why": "fewer 修饰可数名词复数（cars），less 修饰不可数名词（pollution），不能用反。"
+          },
+          {
+            "wrong": "Walk or ride bikes to school mean fewer cars.",
+            "right": "Walking or riding bikes to school means fewer cars.",
+            "why": "动词短语作主语要用动名词形式；动名词短语作主语，谓语用单数 means。"
+          },
+          {
+            "wrong": "Let's starting from today and makes our school greener.",
+            "right": "Let's start today and make our school greener together!",
+            "why": "Let's 后接动词原形，and 后面并列的 make 也用原形；“从今天做起”英语直接说 start today。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "among",
+            "pos": "prep.",
+            "zh": "在……之中（三者或以上）",
+            "note": "between 用于两者之间",
+            "inEssay": "Among all the actions",
+            "inEssayZh": "在所有的行动中"
+          },
+          {
+            "w": "sort waste",
+            "pos": "phr.",
+            "zh": "垃圾分类",
+            "note": "sort v. 把……分类；作主语用 sorting waste",
+            "inEssay": "sorting waste is simple but useful",
+            "inEssayZh": "垃圾分类简单却很有用"
+          },
+          {
+            "w": "green transportation",
+            "pos": "phr.",
+            "zh": "绿色出行",
+            "inEssay": "green transportation makes a big difference",
+            "inEssayZh": "绿色出行能带来很大的改变"
+          },
+          {
+            "w": "effective",
+            "pos": "adj.",
+            "zh": "有效的",
+            "note": "名词 effect；the most effective 最有效的",
+            "inEssay": "the two most effective ones",
+            "inEssayZh": "最有效的两项"
+          },
+          {
+            "w": "throw away",
+            "pos": "phr.",
+            "zh": "扔掉",
+            "note": "代词作宾语放中间：throw it away",
+            "inEssay": "we throw away lots of paper",
+            "inEssayZh": "我们扔掉大量的纸张"
+          },
+          {
+            "w": "leftover",
+            "pos": "adj.",
+            "zh": "剩下的；吃剩的",
+            "note": "leftovers n. 剩饭剩菜",
+            "inEssay": "leftover food",
+            "inEssayZh": "剩饭剩菜"
+          },
+          {
+            "w": "bin",
+            "pos": "n.",
+            "zh": "垃圾桶；箱子",
+            "inEssay": "put them into the right bins",
+            "inEssayZh": "把它们投进正确的垃圾桶"
+          },
+          {
+            "w": "recycle",
+            "pos": "v.",
+            "zh": "回收利用",
+            "note": "be recycled 被回收；recyclable adj. 可回收的",
+            "inEssay": "many of them can be recycled",
+            "inEssayZh": "其中很多就能被回收利用"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "而不是做某事",
+            "inEssay": "instead of polluting the earth",
+            "inEssayZh": "而不是去污染地球"
+          },
+          {
+            "w": "pollute",
+            "pos": "v.",
+            "zh": "污染",
+            "note": "名词 pollution",
+            "inEssay": "polluting the earth",
+            "inEssayZh": "污染地球"
+          },
+          {
+            "w": "make a big difference",
+            "pos": "phr.",
+            "zh": "产生很大影响；带来很大改变",
+            "inEssay": "makes a big difference",
+            "inEssayZh": "能带来很大的改变"
+          },
+          {
+            "w": "ride a bike",
+            "pos": "phr.",
+            "zh": "骑自行车",
+            "note": "= ride bikes / cycle",
+            "inEssay": "riding bikes to school",
+            "inEssayZh": "骑自行车上学"
+          },
+          {
+            "w": "fewer / less",
+            "pos": "adj.",
+            "zh": "更少的",
+            "note": "fewer + 可数名词复数；less + 不可数名词",
+            "inEssay": "fewer cars on the road and less air pollution",
+            "inEssayZh": "路上的汽车更少，空气污染也更少"
+          },
+          {
+            "w": "air pollution",
+            "pos": "phr.",
+            "zh": "空气污染",
+            "inEssay": "less air pollution",
+            "inEssayZh": "空气污染更少"
+          },
+          {
+            "w": "keep sb. healthy",
+            "pos": "phr.",
+            "zh": "使某人保持健康",
+            "note": "keep + 宾语 + 形容词",
+            "inEssay": "It also keeps us healthy.",
+            "inEssayZh": "它还能让我们保持健康。"
+          },
+          {
+            "w": "count",
+            "pos": "v.",
+            "zh": "重要；有价值",
+            "note": "Every minute counts. 每一分钟都很重要",
+            "inEssay": "Every small action counts.",
+            "inEssayZh": "每一个小小的行动都很重要。"
+          },
+          {
+            "w": "make sth. + adj.",
+            "pos": "phr.",
+            "zh": "使某物……",
+            "inEssay": "make our school greener together",
+            "inEssayZh": "一起让我们的学校变得更环保"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Among all the actions, I think sorting waste and green transportation are the two most effective ones.",
+            "zh": "在所有的行动中，我认为垃圾分类和绿色出行是最有效的两项。",
+            "pattern": "Among all the …, I think A and B are the two most effective ones.",
+            "note": "“选择类”作文的亮观点句；ones 代替前面的复数名词。迁移：Among all the subjects, I think English and math are the two most useful ones."
+          },
+          {
+            "en": "If we put them into the right bins, many of them can be recycled instead of polluting the earth.",
+            "zh": "如果我们把它们投进正确的垃圾桶，其中很多就能被回收利用，而不是去污染地球。",
+            "pattern": "If we do …, sth. can be done instead of doing …",
+            "note": "If 条件句写做法，被动语态写结果，instead of 写对比。迁移：If we turn off the lights, a lot of energy can be saved instead of being wasted."
+          },
+          {
+            "en": "Second, green transportation makes a big difference.",
+            "zh": "其次，绿色出行能带来很大的改变。",
+            "pattern": "sth. makes a big difference.",
+            "note": "作理由的总评句，简短有力。迁移：Saving water makes a big difference."
+          },
+          {
+            "en": "Walking or riding bikes to school means fewer cars on the road and less air pollution.",
+            "zh": "步行或骑自行车上学，就意味着路上的汽车更少，空气污染也更少。",
+            "pattern": "Doing … means fewer + 可数名词 and less + 不可数名词.",
+            "note": "动名词短语作主语，谓语用单数；fewer / less 对照使用。迁移：Using both sides of the paper means fewer trees cut down and less waste."
+          },
+          {
+            "en": "Let's start today and make our school greener together!",
+            "zh": "让我们从今天做起，一起让我们的学校变得更环保吧！",
+            "pattern": "Let's start today and make … + 比较级 + together!",
+            "note": "倡议句的经典结尾；“从今天做起”说 start today，不说 start from today。迁移：Let's start today and make our city cleaner together!"
+          }
+        ],
+        "officialNote": "原参考范文正文 123 词，超出“100 词左右”的要求。本范文从思维导图中选垃圾分类和绿色出行两项，每项都写“做法 + 好处”，正文 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "Actions for Our Green School",
-          "zh": "为绿色校园而行动",
+          "zh": "绿色校园，行动有我",
           "words": [
             {
               "w": "action",
               "pos": "n.",
               "zh": "行动"
-            },
-            {
-              "w": "green",
-              "pos": "adj.",
-              "zh": "环保的；绿色的"
-            }
-          ],
-          "heading": true
-        },
-        {
-          "para": 2,
-          "en": "Building a green school is everyone's responsibility.",
-          "zh": "建设绿色校园是每个人的责任。",
-          "words": [
-            {
-              "w": "build",
-              "pos": "v.",
-              "zh": "建设；建造"
-            },
-            {
-              "w": "responsibility",
-              "pos": "n.",
-              "zh": "责任"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Among all the green activities, I think \"Sort waste\" and \"Save energy\" are the two most effective ones for our campus.",
-          "zh": "在所有的环保活动中，我认为“垃圾分类”和“节约能源”是对我们校园最有效的两项。",
+          "en": "A green school needs everyone's help.",
+          "zh": "建设绿色校园需要每个人出一份力。",
+          "words": [
+            {
+              "w": "green",
+              "pos": "adj.",
+              "zh": "环保的；绿色的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Among all the actions, I think sorting waste and green transportation are the two most effective ones.",
+          "zh": "在所有的行动中，我认为垃圾分类和绿色出行是最有效的两项。",
           "words": [
             {
               "w": "among",
@@ -6097,46 +6709,46 @@ window.JINAN_PAPERS.push({
             {
               "w": "sort waste",
               "pos": "phr.",
-              "zh": "垃圾分类"
+              "zh": "垃圾分类（sort v. 把……分类）"
             },
             {
-              "w": "save energy",
+              "w": "green transportation",
               "pos": "phr.",
-              "zh": "节约能源"
+              "zh": "绿色出行"
             },
             {
               "w": "effective",
               "pos": "adj.",
               "zh": "有效的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "First, sorting waste is simple but useful.",
+          "zh": "首先，垃圾分类简单却很有用。",
+          "words": [
+            {
+              "w": "simple",
+              "pos": "adj.",
+              "zh": "简单的"
             },
             {
-              "w": "campus",
-              "pos": "n.",
-              "zh": "校园"
+              "w": "useful",
+              "pos": "adj.",
+              "zh": "有用的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, sorting waste makes a big difference.",
-          "zh": "首先，垃圾分类能起到很大的作用。",
+          "en": "Every day we throw away lots of paper, plastic bottles and leftover food.",
+          "zh": "我们每天都会扔掉大量的纸张、塑料瓶和剩饭剩菜。",
           "words": [
             {
-              "w": "make a big difference",
+              "w": "throw away",
               "pos": "phr.",
-              "zh": "产生很大影响；作用很大"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Every day, students produce lots of paper, plastic bottles and food leftovers.",
-          "zh": "每天，学生们都会产生大量的废纸、塑料瓶和剩饭剩菜。",
-          "words": [
-            {
-              "w": "produce",
-              "pos": "v.",
-              "zh": "产生；制造"
+              "zh": "扔掉"
             },
             {
               "w": "plastic",
@@ -6144,16 +6756,16 @@ window.JINAN_PAPERS.push({
               "zh": "塑料的"
             },
             {
-              "w": "leftovers",
-              "pos": "n.",
-              "zh": "剩饭剩菜"
+              "w": "leftover",
+              "pos": "adj.",
+              "zh": "剩下的；吃剩的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "If we put waste into different bins properly, recyclable materials can be reused instead of polluting our earth.",
-          "zh": "如果我们把垃圾正确地投放到不同的垃圾桶里，可回收的材料就能被再次利用，而不会污染我们的地球。",
+          "en": "If we put them into the right bins, many of them can be recycled instead of polluting the earth.",
+          "zh": "如果我们把它们投进正确的垃圾桶，其中很多就能被回收利用，而不是去污染地球。",
           "words": [
             {
               "w": "bin",
@@ -6161,29 +6773,14 @@ window.JINAN_PAPERS.push({
               "zh": "垃圾桶；箱子"
             },
             {
-              "w": "properly",
-              "pos": "adv.",
-              "zh": "正确地；恰当地"
-            },
-            {
-              "w": "recyclable",
-              "pos": "adj.",
-              "zh": "可回收利用的"
-            },
-            {
-              "w": "material",
-              "pos": "n.",
-              "zh": "材料"
-            },
-            {
-              "w": "reuse",
+              "w": "recycle",
               "pos": "v.",
-              "zh": "再利用"
+              "zh": "回收利用"
             },
             {
-              "w": "instead of",
+              "w": "instead of doing sth.",
               "pos": "phr.",
-              "zh": "而不是；代替"
+              "zh": "而不是做某事"
             },
             {
               "w": "pollute",
@@ -6194,84 +6791,81 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Second, saving energy is simple yet powerful.",
-          "zh": "其次，节约能源简单易行，却很有效。",
+          "en": "Second, green transportation makes a big difference.",
+          "zh": "其次，绿色出行能带来很大的改变。",
           "words": [
             {
-              "w": "yet",
-              "pos": "conj.",
-              "zh": "然而；但是"
-            },
-            {
-              "w": "powerful",
-              "pos": "adj.",
-              "zh": "强有力的；效果大的"
+              "w": "make a big difference",
+              "pos": "phr.",
+              "zh": "产生很大影响；带来很大改变"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Turning off lights, fans and smart screens whenever we leave the classroom not only cuts down electricity waste, but also helps us form a good green habit.",
-          "zh": "每次离开教室时都关掉电灯、风扇和智能屏幕，不仅能减少电的浪费，还能帮助我们养成良好的环保习惯。",
+          "en": "Walking or riding bikes to school means fewer cars on the road and less air pollution.",
+          "zh": "步行或骑自行车上学，就意味着路上的汽车更少，空气污染也更少。",
           "words": [
             {
-              "w": "turn off",
+              "w": "ride a bike",
               "pos": "phr.",
-              "zh": "关掉"
+              "zh": "骑自行车"
             },
             {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当；无论何时"
+              "w": "mean",
+              "pos": "v.",
+              "zh": "意味着"
             },
             {
-              "w": "not only ... but also ...",
+              "w": "fewer",
+              "pos": "adj.",
+              "zh": "更少的（修饰可数名词）"
+            },
+            {
+              "w": "less",
+              "pos": "adj.",
+              "zh": "更少的（修饰不可数名词）"
+            },
+            {
+              "w": "air pollution",
               "pos": "phr.",
-              "zh": "不仅……而且……"
-            },
+              "zh": "空气污染"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It also keeps us healthy.",
+          "zh": "它还能让我们保持健康。",
+          "words": [
             {
-              "w": "cut down",
+              "w": "keep sb. healthy",
               "pos": "phr.",
-              "zh": "减少"
-            },
-            {
-              "w": "electricity",
-              "pos": "n.",
-              "zh": "电；电力"
-            },
-            {
-              "w": "form a habit",
-              "pos": "phr.",
-              "zh": "养成习惯"
+              "zh": "使某人保持健康"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Small actions add up to great changes.",
-          "zh": "小行动汇聚成大改变。",
+          "en": "Every small action counts.",
+          "zh": "每一个小小的行动都很重要。",
           "words": [
             {
-              "w": "add up to",
-              "pos": "phr.",
-              "zh": "合计达到；积累成"
+              "w": "count",
+              "pos": "v.",
+              "zh": "重要；有价值"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Let's take action from today and work together to make our school greener, cleaner and more beautiful!",
-          "zh": "让我们从今天开始行动起来，齐心协力让我们的校园更绿色、更干净、更美丽！",
+          "en": "Let's start today and make our school greener together!",
+          "zh": "让我们从今天做起，一起让我们的学校变得更环保吧！",
           "words": [
             {
-              "w": "take action",
-              "pos": "phr.",
-              "zh": "采取行动"
-            },
-            {
-              "w": "work together",
-              "pos": "phr.",
-              "zh": "共同努力"
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起；共同"
             }
           ]
         }
@@ -6280,37 +6874,52 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "假定你是李华，你校英语社团发起了“绿色校园，行动有我”主题论坛活动。请你根据思维导图提示，选择两种你认为最有效的校园环保活动，并用英语写一篇文章，发表在论坛上。\n内容包括：\n1. 你的选择；\n2. 陈述理由；\n3. 发出倡议。\n注意：1. 词数100左右，标题已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Actions for Our Green School\n\nBuilding a green school is everyone's responsibility. Among all the green activities, I think \"Sort waste\" and \"Save energy\" are the two most effective ones for our campus.\n\nFirst, sorting waste makes a big difference. Every day, students produce lots of paper, plastic bottles and food leftovers. If we put waste into different bins properly, recyclable materials can be reused instead of polluting our earth. Second, saving energy is simple yet powerful. Turning off lights, fans and smart screens whenever we leave the classroom not only cuts down electricity waste, but also helps us form a good green habit.\n\nSmall actions add up to great changes. Let's take action from today and work together to make our school greener, cleaner and more beautiful!",
-          "score": 25
+          "answer": "Actions for Our Green School\n    A green school needs everyone's help. Among all the actions, I think sorting waste and green transportation are the two most effective ones.\n    First, sorting waste is simple but useful. Every day we throw away lots of paper, plastic bottles and leftover food. If we put them into the right bins, many of them can be recycled instead of polluting the earth. Second, green transportation makes a big difference. Walking or riding bikes to school means fewer cars on the road and less air pollution. It also keeps us healthy.\n    Every small action counts. Let's start today and make our school greener together!",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 论坛文章（绿色校园：选择 + 理由 + 倡议）",
+          "analysis": "**① 审题**：英语社团“绿色校园，行动有我”论坛文章，标题 Actions for Our Green School 已给出、不计入词数；从思维导图中选两种最有效的校园环保活动；以一般现在时为主，倡议用 Let's；100 词左右；不得出现真实人名、校名。\n**② 要点**：① 你的选择（范文选 Sort waste 和 Green transportation）；② 陈述理由（垃圾分类：投进正确的垃圾桶 → 能回收、不污染；绿色出行：步行或骑车上学 → 车少、空气污染少，还能保持健康）；③ 发出倡议（Every small action counts. Let's start today …）。\n**③ 结构**：点题 + 选择 → First / Second 分别说理 → 倡议。\n**④ 语言**：Among all the actions, I think … are the two most effective ones.；If we put them into the right bins, many of them can be recycled instead of polluting the earth.；Walking or riding bikes to school means fewer cars on the road and less air pollution.；Let's start today and make our school greener together! 范文正文 103 词（标题不计）。",
+          "handout": {
+            "core": "从导图选两项，每项写“做法 + 好处”，最后用 Let's 发出倡议。",
+            "trap": "把导图上的活动全部罗列、理由只说 It's good、漏写倡议，都会丢要点分；Sort waste 作主语要改成 sorting waste，fewer / less 不能用反。",
+            "vocab": [
+              "sort waste 垃圾分类",
+              "green transportation 绿色出行",
+              "recycle v. 回收利用",
+              "make a big difference 带来很大改变",
+              "count v. 重要"
+            ]
+          }
         }
       ],
       "handout": {
-        "title": "期末作文《Actions for Our Green School》满分攻略",
+        "title": "期末作文《Actions for Our Green School》· 选择 + 理由 + 倡议类论坛文章写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 你的选择——从思维导图的 Sort waste（垃圾分类）、Save energy（节约能源）、Green transportation（绿色出行）、Plant trees and flowers（植树种花）……中选出两项；② 陈述理由——每一项都要说明为什么有效；③ 发出倡议——用 Let's ... 号召大家行动。",
-          "三段式结构：开头点明观点（Building a green school is everyone's responsibility. ... I think A and B are the two most effective ones）→ 中间用 First / Second 分别说明两项活动及理由 → 结尾总结并倡议（Small actions add up to great changes. Let's ...）。",
-          "理由要具体，写清“做法 + 好处”：put waste into different bins → recyclable materials can be reused；turn off lights → cut down electricity waste + form a good green habit。",
-          "高分句型：Among all ..., I think ... are the two most effective ones / ... makes a big difference / instead of doing / not only ... but also ... / whenever we ... / add up to / Let's take action ...",
-          "范文亮点：First / Second 层次清楚；用 If 条件句和 not only ... but also 讲理由；结尾用三个比较级 greener, cleaner and more beautiful 收束，倡议有感染力。"
+          "审题三要点，缺一不可：① 你的选择——从思维导图的 Sort waste（垃圾分类）、Save energy（节约能源）、Green transportation（绿色出行）、Plant trees and flowers（植树种花）……中选出两项；② 陈述理由——每一项都要说明为什么有效；③ 发出倡议——用 Let's … 号召大家行动。标题已给出，不计入词数；不得出现真实人名、校名。",
+          "三段式结构：点题 + 选择（A green school needs everyone's help. Among all the actions, I think sorting waste and green transportation are the two most effective ones.）→ First / Second 分别说理 → 倡议（Every small action counts. Let's start today and make our school greener together!）。",
+          "理由要写“做法 + 好处”：put them into the right bins → many of them can be recycled instead of polluting the earth；walking or riding bikes to school → fewer cars on the road and less air pollution + keeps us healthy。",
+          "导图短语要变形：Sort waste 作主语改成 sorting waste；fewer 修饰可数名词（cars），less 修饰不可数名词（pollution）。",
+          "高分句型：Among all the …, I think … are the two most effective ones.；If 条件句 + can be done；instead of doing；make a big difference；Doing … means …；Let's start today and …"
         ],
         "vocabulary": [
-          "responsibility 责任",
-          "effective 有效的",
-          "campus 校园",
+          "action 行动",
+          "among 在……之中",
           "sort waste 垃圾分类",
-          "save energy 节约能源",
-          "make a big difference 产生很大影响",
-          "leftovers 剩饭剩菜",
-          "recyclable 可回收利用的",
-          "reuse 再利用",
+          "green transportation 绿色出行",
+          "effective 有效的",
+          "throw away 扔掉",
+          "leftover 剩下的",
+          "bin 垃圾桶",
+          "recycle 回收利用",
+          "instead of doing 而不是做……",
           "pollute 污染",
-          "turn off 关掉",
-          "electricity 电",
-          "form a habit 养成习惯",
-          "add up to 积累成",
-          "take action 采取行动"
+          "make a big difference 带来很大改变",
+          "ride a bike 骑自行车",
+          "fewer / less 更少的",
+          "air pollution 空气污染",
+          "keep sb. healthy 使某人保持健康",
+          "count v. 重要"
         ],
-        "tips": "范文正文约 120 词，可用来学习句型和结构；考场上控制在 100 词左右即可。如果选择绿色出行或植树种花，同样要写清“做法 + 好处”，例如 walk or ride bikes to school → cut down air pollution；plant trees → make the air fresher。文中不要出现真实的人名和校名，标题已给出，不计入词数。"
+        "tips": "只选两项，每项写“做法 + 好处”，用 First / Second 分开；倡议单独成段，用 Let's 写出马上能做的行动。若选节约能源或植树种花，同样要写清做法和好处（turn off the lights → save electricity；plant trees → make the air fresher）。正文以 90–110 词为宜（标题不计）。"
       }
     }
   ]

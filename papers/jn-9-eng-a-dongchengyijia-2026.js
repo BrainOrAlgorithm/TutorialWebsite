@@ -936,6 +936,13 @@ window.JINAN_PAPERS.push({
               "kite n. 风筝",
               "craft n. 手工；工艺"
             ]
+          },
+          "stemZh": "学生应该去哪里学习制作中国风筝？",
+          "optionsZh": {
+            "A": "学校音乐室。",
+            "B": "学校美术室。",
+            "C": "学校餐厅。",
+            "D": "学校手工室。"
           }
         },
         {
@@ -971,6 +978,13 @@ window.JINAN_PAPERS.push({
               "one and a half hours 一个半小时",
               "a.m. 上午"
             ]
+          },
+          "stemZh": "中国传统音乐课持续多长时间？",
+          "optionsZh": {
+            "A": "一小时。",
+            "B": "一个半小时。",
+            "C": "两小时。",
+            "D": "两个半小时。"
           }
         },
         {
@@ -1006,6 +1020,13 @@ window.JINAN_PAPERS.push({
               "p.m. 下午",
               "clothes n. 衣服；服装"
             ]
+          },
+          "stemZh": "周日下午你可以上哪门课？",
+          "optionsZh": {
+            "A": "中国传统音乐。",
+            "B": "中国传统艺术。",
+            "C": "中国传统美食。",
+            "D": "中国传统服饰。"
           }
         },
         {
@@ -1041,6 +1062,13 @@ window.JINAN_PAPERS.push({
               "instrument n. 乐器",
               "dining hall 餐厅"
             ]
+          },
+          "stemZh": "根据材料，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "学生可以在学校餐厅试穿汉服。",
+            "B": "Mrs. Li 能教学生演奏中国乐器。",
+            "C": "Mrs. Wang 可能对中国传统美食了解很多。",
+            "D": "你可以拨打 120-3541268 咨询中国传统服饰课的情况。"
           }
         },
         {
@@ -1076,6 +1104,13 @@ window.JINAN_PAPERS.push({
               "magazine n. 杂志",
               "review n. 评论"
             ]
+          },
+          "stemZh": "这篇材料最可能选自哪里？",
+          "optionsZh": {
+            "A": "一本故事书。",
+            "B": "一本科学杂志。",
+            "C": "一篇影评。",
+            "D": "学校布告栏。"
           }
         }
       ],
@@ -1540,6 +1575,13 @@ window.JINAN_PAPERS.push({
               "shocked adj. 震惊的",
               "confident adj. 自信的"
             ]
+          },
+          "stemZh": "Connor 决定搬到中国时感觉如何？",
+          "optionsZh": {
+            "A": "兴奋。",
+            "B": "自豪。",
+            "C": "震惊。",
+            "D": "自信。"
           }
         },
         {
@@ -1576,6 +1618,13 @@ window.JINAN_PAPERS.push({
               "realize v. 意识到",
               "situation n. 情况"
             ]
+          },
+          "stemZh": "是什么让 Connor 意识到自己以前对中国的看法是错误的？",
+          "optionsZh": {
+            "A": "友好的当地人。",
+            "B": "传统的中国食物。",
+            "C": "人们谈论的话题。",
+            "D": "北京的真实情况。"
           }
         },
         {
@@ -1612,6 +1661,13 @@ window.JINAN_PAPERS.push({
               "get used to 习惯于",
               "challenging adj. 有挑战性的"
             ]
+          },
+          "stemZh": "下列哪一项最能解释第 3 段中画线词 adapted 的意思？",
+          "optionsZh": {
+            "A": "习惯了。",
+            "B": "在……方面取得了成功。",
+            "C": "帮忙做……。",
+            "D": "远离了。"
           }
         },
         {
@@ -1647,6 +1703,13 @@ window.JINAN_PAPERS.push({
               "outgoing adj. 外向的",
               "quiet adj. 安静的；文静的"
             ]
+          },
+          "stemZh": "关于 Connor，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "16 年前他就很了解中国。",
+            "B": "他一点汉语也不会说。",
+            "C": "他把中国视为自己的家。",
+            "D": "他在美国时曾经很外向。"
           }
         },
         {
@@ -1683,6 +1746,13 @@ window.JINAN_PAPERS.push({
               "shape v. 塑造",
               "open up to 对……敞开心扉"
             ]
+          },
+          "stemZh": "作者在最后一段暗示了什么？",
+          "optionsZh": {
+            "A": "Connor 将会回到美国。",
+            "B": "经历塑造世界观。",
+            "C": "刻板印象很容易改变。",
+            "D": "婚姻帮助 Connor 成长。"
           }
         }
       ],
@@ -2108,6 +2178,13 @@ window.JINAN_PAPERS.push({
               "end up 最终到达；最终处于",
               "plate n. 盘子"
             ]
+          },
+          "stemZh": "作者为什么以一个问题开篇？",
+          "optionsZh": {
+            "A": "为了让读者对食物话题产生兴趣。",
+            "B": "为了提供更多关于食物的信息。",
+            "C": "为了介绍现代建筑技术。",
+            "D": "为了解释种植粮食的困难。"
           }
         },
         {
@@ -2144,6 +2221,13 @@ window.JINAN_PAPERS.push({
               "insect n. 昆虫",
               "guard n. 警卫"
             ]
+          },
+          "stemZh": "智能 AI 系统如何保护粮食？",
+          "optionsZh": {
+            "A": "杀死害虫。",
+            "B": "种出更多粮食。",
+            "C": "发出问题警报。",
+            "D": "建造特殊的建筑。"
           }
         },
         {
@@ -2180,6 +2264,13 @@ window.JINAN_PAPERS.push({
               "peel v. 削皮；剥皮",
               "lead to 导致"
             ]
+          },
+          "stemZh": "从专用机器这个例子中，我们可以推断出什么？",
+          "optionsZh": {
+            "A": "稻谷的褐色外皮实际上完全没有用。",
+            "B": "削苹果和给稻谷去皮使用的是同一种技术。",
+            "C": "中国公司生产的大米是世界上最多的。",
+            "D": "新的稻谷去皮方法使粮食浪费更少。"
           }
         },
         {
@@ -2215,6 +2306,13 @@ window.JINAN_PAPERS.push({
               "step n. 步骤；环节",
               "grain n. 谷物；颗粒"
             ]
+          },
+          "stemZh": "作者如何看待在农业中运用科技？",
+          "optionsZh": {
+            "A": "它只在粮食储存方面起作用。",
+            "B": "对农民来说它花费太高。",
+            "C": "它在农业的许多环节都有帮助。",
+            "D": "它带来的麻烦多于帮助。"
           }
         },
         {
@@ -2251,6 +2349,13 @@ window.JINAN_PAPERS.push({
               "reduce v. 减少",
               "waste n./v. 浪费"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "现代科技帮助农民减少粮食浪费。",
+            "B": "中国公司更擅长制造农具。",
+            "C": "AI 系统是粮食储存中最重要的部分。",
+            "D": "有了新机器，种植粮食变得容易多了。"
           }
         }
       ],
@@ -2705,6 +2810,13 @@ window.JINAN_PAPERS.push({
               "artificial adj. 人造的",
               "countryside n. 乡村"
             ]
+          },
+          "stemZh": "在第 1 段中，关于城市里的鸟儿，作者想告诉我们什么？",
+          "optionsZh": {
+            "A": "天黑时它们鸣唱得更少。",
+            "B": "白天它们唱得响亮得多。",
+            "C": "它们每天保持活跃的时间更长。",
+            "D": "它们的鸣唱时间与乡村鸟儿差不多。"
           }
         },
         {
@@ -2741,6 +2853,13 @@ window.JINAN_PAPERS.push({
               "behaviour n. 行为",
               "population n. 数量；种群"
             ]
+          },
+          "stemZh": "第 3 段中的 it 指的是什么？",
+          "optionsZh": {
+            "A": "人工智能（AI）。",
+            "B": "那位科学家。",
+            "C": "那位用户。",
+            "D": "BirdWeather（公民科学项目）。"
           }
         },
         {
@@ -2777,6 +2896,13 @@ window.JINAN_PAPERS.push({
               "sparrow n. 麻雀",
               "while conj. 而（表对比）"
             ]
+          },
+          "stemZh": "根据第 5 段，哪种鸟对人造光不那么敏感？",
+          "optionsZh": {
+            "A": "麻雀。",
+            "B": "欧洲金翅雀。",
+            "C": "美洲知更鸟。",
+            "D": "澳洲鹊鹩。"
           }
         },
         {
@@ -2813,6 +2939,13 @@ window.JINAN_PAPERS.push({
               "loss n. 丧失；减少",
               "migratory adj. 迁徙的"
             ]
+          },
+          "stemZh": "从最后一段 Brent Pease 博士的话中，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "睡眠减少对城市鸟类肯定有害。",
+            "B": "候鸟从来不会睡眠不足。",
+            "C": "鸟类可能有办法解决睡眠不足的问题。",
+            "D": "研究人员已经完全了解了鸟类的睡眠策略。"
           }
         },
         {
@@ -2848,6 +2981,13 @@ window.JINAN_PAPERS.push({
               "light pollution 光污染",
               "influence v. 影响"
             ]
+          },
+          "stemZh": "下列哪一项可以作为这篇短文的合适标题？",
+          "optionsZh": {
+            "A": "鸟儿在城市里歌声动听",
+            "B": "城市灯光让鸟儿鸣唱得更久",
+            "C": "BirdWeather 做了一项关于空气污染的调查",
+            "D": "天气对鸟儿的鸣唱影响很大"
           }
         }
       ],
@@ -2889,31 +3029,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "She explained that cats can clean themselves."
+          "text": "She explained that cats can clean themselves.",
+          "zh": "她解释说，猫能够自己清洁身体。"
         },
         {
           "key": "B",
-          "text": "Being wet may also influence cats' senses."
+          "text": "Being wet may also influence cats' senses.",
+          "zh": "身上弄湿也可能影响猫的感官。"
         },
         {
           "key": "C",
-          "text": "Is it actually a good idea to try to wash a cat too often?"
+          "text": "Is it actually a good idea to try to wash a cat too often?",
+          "zh": "试图过于频繁地给猫洗澡，真的是个好主意吗？"
         },
         {
           "key": "D",
-          "text": "Water can hide a cat's natural smell, making them upset."
+          "text": "Water can hide a cat's natural smell, making them upset.",
+          "zh": "水会掩盖猫身上天然的气味，让它们心烦意乱。"
         },
         {
           "key": "E",
-          "text": "Have you ever wondered why most cats don't like water?"
+          "text": "Have you ever wondered why most cats don't like water?",
+          "zh": "你有没有想过，为什么大多数猫不喜欢水呢？"
         },
         {
           "key": "F",
-          "text": "Playing with soft balls can always make cats really happy."
+          "text": "Playing with soft balls can always make cats really happy.",
+          "zh": "玩软软的小球总能让猫非常开心。"
         },
         {
           "key": "G",
-          "text": "When whiskers get wet, cats might not sense movements."
+          "text": "When whiskers get wet, cats might not sense movements.",
+          "zh": "胡须湿了的时候，猫可能就感觉不到周围的动静了。"
         }
       ],
       "translation": [
@@ -3691,6 +3838,13 @@ window.JINAN_PAPERS.push({
               "robot n. 机器人",
               "feeling n. 情感；感受"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Mark：真的吗？______",
+          "optionsZh": {
+            "A": "有什么新型的机器人吗？",
+            "B": "你可以为这台机器付钱吗？",
+            "C": "你看过这部电影吗？",
+            "D": "这个机器人能帮忙做家务吗？"
           }
         },
         {
@@ -3726,6 +3880,13 @@ window.JINAN_PAPERS.push({
               "machine n. 机器",
               "That's all right. 没关系。"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Mark：______ 连机器都能理解我们的感受吗？它是怎么做到的？",
+          "optionsZh": {
+            "A": "没关系！",
+            "B": "玩得开心！",
+            "C": "多好笑的笑话啊！",
+            "D": "那听起来太神奇了！"
           }
         },
         {
@@ -3761,6 +3922,13 @@ window.JINAN_PAPERS.push({
               "patient n. 病人",
               "learn to do sth 学会做某事"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Mark：哇，它就像一个真正的朋友！______",
+          "optionsZh": {
+            "A": "它会说话吗？",
+            "B": "它贵吗？",
+            "C": "还有别的吗？",
+            "D": "它好用吗？"
           }
         },
         {
@@ -3796,6 +3964,13 @@ window.JINAN_PAPERS.push({
               "own v. 拥有",
               "challenge n. 挑战"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Weiwei：______（Mark：这是个挑战，但情况正在变好。）",
+          "optionsZh": {
+            "A": "你愿意和我一起出去玩吗？",
+            "B": "普通家庭能拥有这些机器人吗？",
+            "C": "人们拍照容易吗？",
+            "D": "机器人能和人类下棋吗？"
           }
         },
         {
@@ -3831,6 +4006,13 @@ window.JINAN_PAPERS.push({
               "partner n. 伙伴",
               "for oneself 亲自"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Mark：______ 我们亲自去看看未来吧！",
+          "optionsZh": {
+            "A": "到时候见。",
+            "B": "我希望不是这样。",
+            "C": "我不确定。",
+            "D": "我同意你的看法。"
           }
         }
       ],
@@ -4324,6 +4506,13 @@ window.JINAN_PAPERS.push({
               "interest v. 使感兴趣",
               "activity centre 活动中心"
             ]
+          },
+          "stemZh": "第 51 空：……说他可以选择任何他感兴趣的______。",
+          "optionsZh": {
+            "A": "课程",
+            "B": "书",
+            "C": "游戏；比赛",
+            "D": "通知；布告"
           }
         },
         {
@@ -4359,6 +4548,13 @@ window.JINAN_PAPERS.push({
               "requirement n. 要求",
               "at least 至少"
             ]
+          },
+          "stemZh": "第 52 空：Lin 必须______至少学一年。",
+          "optionsZh": {
+            "A": "拒绝",
+            "B": "承诺；答应",
+            "C": "忘记",
+            "D": "敢于；胆敢"
           }
         },
         {
@@ -4394,6 +4590,13 @@ window.JINAN_PAPERS.push({
               "none pron. 没有一个",
               "interest n. 兴趣"
             ]
+          },
+          "stemZh": "第 53 空：在那之前，Lin 有过很多爱好，但______能让他保持兴趣超过一两个星期。",
+          "optionsZh": {
+            "A": "全部；所有",
+            "B": "没有一个；都不",
+            "C": "一些",
+            "D": "许多"
           }
         },
         {
@@ -4429,6 +4632,13 @@ window.JINAN_PAPERS.push({
               "stamp n. 邮票",
               "encourage v. 鼓励"
             ]
+          },
+          "stemZh": "第 54 空：那个爱好______一个星期。",
+          "optionsZh": {
+            "A": "花费（cost 的过去式）",
+            "B": "结束（end 的过去式）",
+            "C": "持续（last 的过去式）",
+            "D": "花费（时间）；度过（spend 的过去式）"
           }
         },
         {
@@ -4464,6 +4674,13 @@ window.JINAN_PAPERS.push({
               "unopened adj. 未打开的",
               "empty adj. 空的"
             ]
+          },
+          "stemZh": "第 55 空：那些颜料如今还在他的床底下，仍然______。",
+          "optionsZh": {
+            "A": "破的；坏了的",
+            "B": "空的",
+            "C": "丢失的；迷路的",
+            "D": "未打开的；未开封的"
           }
         },
         {
@@ -4499,6 +4716,13 @@ window.JINAN_PAPERS.push({
               "decide v. 决定",
               "choose v. 选择"
             ]
+          },
+          "stemZh": "第 56 空：这一次，Lin 的父母打算让他______。",
+          "optionsZh": {
+            "A": "检查",
+            "B": "决定",
+            "C": "猜测",
+            "D": "等待"
           }
         },
         {
@@ -4534,6 +4758,13 @@ window.JINAN_PAPERS.push({
               "notice n. 通知；告示",
               "camera n. 相机"
             ]
+          },
+          "stemZh": "第 57 空：他喜欢拍美丽照片这个主意，______通知上说每个学生都需要有自己的相机。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "如果",
+            "C": "但是",
+            "D": "因为"
           }
         },
         {
@@ -4569,6 +4800,13 @@ window.JINAN_PAPERS.push({
               "although conj. 虽然",
               "cost v. 花费"
             ]
+          },
+          "stemZh": "第 58 空：虽然 Lin 家并不穷，但他们______不富裕，而且一台相机要花很多钱。",
+          "optionsZh": {
+            "A": "也；太（用于肯定句）",
+            "B": "也（用于否定句句末）",
+            "C": "也；而且",
+            "D": "也不；两者都不"
           }
         },
         {
@@ -4604,6 +4842,13 @@ window.JINAN_PAPERS.push({
               "noticeboard n. 布告栏",
               "cooking n. 烹饪"
             ]
+          },
+          "stemZh": "第 59 空：下一个______他目光的课程是“烹饪”。",
+          "optionsZh": {
+            "A": "关闭；合上",
+            "B": "覆盖；遮住",
+            "C": "抓住；吸引（catch one's eye 吸引某人的目光）",
+            "D": "伤害；使疼痛"
           }
         },
         {
@@ -4639,6 +4884,13 @@ window.JINAN_PAPERS.push({
               "inexpensive adj. 不贵的",
               "creative adj. 有创造力的"
             ]
+          },
+          "stemZh": "第 60 空：这听起来像是他会喜欢的事：花费不高，而且______。",
+          "optionsZh": {
+            "A": "方便的",
+            "B": "困难的",
+            "C": "重要的",
+            "D": "受欢迎的"
           }
         },
         {
@@ -4674,6 +4926,13 @@ window.JINAN_PAPERS.push({
               "agree v. 同意",
               "to one's surprise 令某人惊讶的是"
             ]
+          },
+          "stemZh": "第 61 空：尽管心存______，他爸爸还是同意了。",
+          "optionsZh": {
+            "A": "希望（hope 的复数）",
+            "B": "怀疑；疑虑（doubt 的复数）",
+            "C": "梦想（dream 的复数）",
+            "D": "想法；主意（idea 的复数）"
           }
         },
         {
@@ -4709,6 +4968,13 @@ window.JINAN_PAPERS.push({
               "delicious adj. 美味的",
               "meal n. 一餐；饭菜"
             ]
+          },
+          "stemZh": "第 62 空：他每个星期六都在活动中心学习______，还在家练习，给家人做美味的饭菜。",
+          "optionsZh": {
+            "A": "烹饪",
+            "B": "绘画",
+            "C": "摄影",
+            "D": "体育运动"
           }
         },
         {
@@ -4744,6 +5010,13 @@ window.JINAN_PAPERS.push({
               "pleasure n. 快乐；愉悦",
               "bring sth to sb 给某人带来某物"
             ]
+          },
+          "stemZh": "第 63 空：Lin ______自己做的饭菜给别人带来的快乐中获得了极大的满足感。",
+          "optionsZh": {
+            "A": "关于",
+            "B": "除……之外",
+            "C": "没有",
+            "D": "从；来自"
           }
         },
         {
@@ -4779,6 +5052,13 @@ window.JINAN_PAPERS.push({
               "love for 对……的热爱",
               "never adv. 从不"
             ]
+          },
+          "stemZh": "第 64 空：几个月变成了几年，但他对烹饪的热爱______改变。",
+          "optionsZh": {
+            "A": "总是",
+            "B": "经常",
+            "C": "有时",
+            "D": "从不"
           }
         },
         {
@@ -4814,6 +5094,13 @@ window.JINAN_PAPERS.push({
               "adult n. 成年人",
               "successful adj. 成功的"
             ]
+          },
+          "stemZh": "第 65 空：如今 Lin 已经长大成人，并且______一家成功的餐馆。",
+          "optionsZh": {
+            "A": "建造（build 的第三人称单数）",
+            "B": "出售（sell 的第三人称单数）",
+            "C": "经营；管理（run 的第三人称单数）",
+            "D": "参观；拜访（visit 的第三人称单数）"
           }
         }
       ],
@@ -5685,263 +5972,536 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "假设你是李华，你校英语社团将举办一场主题为“The Best Way to Learn English”的征文比赛。请你根据以下提示，写一篇短文投稿。提示：你认为学习英语最好的方法是什么（如：多听多说、阅读英文书籍、看英文电影等）；说明你为什么认为这个方法最好；分享你使用这个方法的一些具体例子或经验。\n要求：文中不得出现真实的人名、校名。词数 100 左右。",
-      "modelEssay": "The Best Way to Learn English\n\nEnglish is widely used around the world, and finding an effective way to learn it really matters. In my opinion, the best way to learn English is by reading English books and watching English movies.\n\nFirst of all, this method connects English learning with our personal interests, so we never feel bored. Second, it exposes us to natural expressions, native pronunciation, and real-life cultural contexts that textbooks rarely offer.\n\nTake my own experience as an example. Last year, I had trouble remembering new words and speaking fluently. Then I started reading short English novels for 20 minutes every evening and watching one classic English film every weekend. Whenever I heard useful sentences, I wrote them down in my notebook and repeated them aloud. Within a few months, not only did my vocabulary grow quickly, but my listening and speaking skills also improved a lot.\n\nAll in all, if you combine interest with daily practice through English books and movies, you will surely fall in love with English and master it with ease.",
+      "modelEssay": "The Best Way to Learn English\n    In my opinion, the best way to learn English is to watch English movies.\n    First, movies are interesting, so I never feel bored while learning. Second, I can hear how native speakers really talk, which helps me improve my listening and speaking.\n    I used to find English listening very hard. Last year, I started watching an English movie every weekend, first with Chinese subtitles and later with English ones. I also wrote down useful sentences and repeated them after the actors. Now I can understand most of what I hear, and my spoken English sounds more natural.\n    Why not give it a try?",
+      "writingGuide": {
+        "task": {
+          "genre": "议论性短文 · 征文投稿（观点 + 理由 + 亲身经历）：本质是“亮出观点 → 两条理由 → 用自己的经历证明 → 建议读者试一试”",
+          "audience": "英语社团“The Best Way to Learn English”征文比赛的评委和同学——要让读者信服“这就是最好的方法”，所以理由要清楚，经历要具体",
+          "person": "第一人称（I / my）：观点是“我”的，经历也是“我”的",
+          "tense": "观点和理由用一般现在时（is, are, feel, can hear, helps）；过去的经历用一般过去时（started, wrote, repeated），used to find 写“以前的我”；现在的效果用一般现在时（can understand, sounds）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。征文主题 The Best Way to Learn English 直接作标题，不计入：正文 103 词；即使把标题的 6 个词也算进去，也只有 109 词，仍在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "The Best Way to Learn English"
+          ],
+          "points": [
+            {
+              "point": "你认为学习英语最好的方法是什么",
+              "quote": "In my opinion, the best way to learn English is to watch English movies."
+            },
+            {
+              "point": "说明你为什么认为这个方法最好",
+              "quote": [
+                "First, movies are interesting, so I never feel bored while learning.",
+                "Second, I can hear how native speakers really talk, which helps me improve my listening and speaking."
+              ]
+            },
+            {
+              "point": "分享你使用这个方法的具体例子或经验",
+              "quote": [
+                "I used to find English listening very hard.",
+                "Last year, I started watching an English movie every weekend, first with Chinese subtitles and later with English ones.",
+                "I also wrote down useful sentences and repeated them after the actors.",
+                "Now I can understand most of what I hear, and my spoken English sounds more natural."
+              ]
+            }
+          ],
+          "notes": [
+            "方法只选一种：题目举了多听多说、阅读英文书籍、看英文电影等例子，选一种写深写透，比罗列三四种方法更有说服力，也更容易控制字数。",
+            "“为什么最好”至少写两条理由，用 First / Second 分开，阅卷老师一眼就能数清楚。",
+            "第 3 个要点要“具体”：什么时候开始、怎么做（多久一次、字幕怎样换、记句子、跟读）、效果如何，最好写出“以前 → 现在”的对比。",
+            "不得出现真实的人名、校名；电影名也不必写，写 an English movie 即可。",
+            "题目没有给开头和结尾，标题直接用征文主题；结尾可以加一句简短的建议，但不要再展开新的方法。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 亮观点（1 句）",
+            "content": "In my opinion, the best way to learn English is to watch English movies.",
+            "purpose": "开门见山完成要点 1，句子直接套用征文主题，切题明显。"
+          },
+          {
+            "part": "第 2 段 · 两条理由（2 句）",
+            "content": "First：电影有趣，学习不枯燥；Second：能听到真实的英语，提高听力和口语。",
+            "purpose": "完成要点 2；一条讲“兴趣”（能坚持），一条讲“效果”（学得好），两条互不重复。"
+          },
+          {
+            "part": "第 3 段 · 亲身经历（4 句，约 55 词）",
+            "content": "以前的我（听力很难）→ 做法：去年起每周末看一部电影，先中文字幕后英文字幕 → 补充做法：记句子、跟读 → 效果：大部分能听懂，口语更自然。",
+            "purpose": "完成要点 3；“以前—做法—效果”是一个完整的小故事，证明这个方法确实有效。"
+          },
+          {
+            "part": "第 4 段 · 结尾建议（1 句）",
+            "content": "Why not give it a try?",
+            "purpose": "征文读者是同学，一句建议收尾，简洁亲切，又不另起话题。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头直接亮出观点",
+            "detail": "征文的题目就是“学英语的最佳方法”，第一句直接回答：In my opinion, the best way to learn English is to watch English movies.。the best way to do sth. 意为“做某事的最好方法”；is 后面用不定式 to watch 作表语，和前面的 to learn 结构对称。In my opinion 表明这是个人观点，语气得体。方法只选“看英文电影”一种。",
+            "write": "In my opinion, the best way to learn English is to watch English movies.",
+            "why": "要点 1 一句完成，而且句子几乎就是征文主题本身，切题一目了然。"
+          },
+          {
+            "title": "理由一：有趣，所以学得下去",
+            "detail": "用 First 引出第一条理由：movies are interesting, so I never feel bored while learning.。so 连接因果，前因后果清清楚楚；bored 是“（人）感到厌倦的”，主语是 I，所以用 bored，不用 boring；while learning 是 while I am learning 的省略，“在学习的时候”。这条理由抓住“兴趣”，说明这个方法能让人坚持下去。",
+            "write": "First, movies are interesting, so I never feel bored while learning.",
+            "why": "理由短而有力，而且是中学生都有共鸣的真实感受。"
+          },
+          {
+            "title": "理由二：能听到真实的英语，提高听说",
+            "detail": "用 Second 引出第二条理由：I can hear how native speakers really talk——how native speakers really talk 是宾语从句，用陈述语序；really 强调“真实地、实际上”。再用 which 引导非限制性定语从句，指代前面整句话：which helps me improve my listening and speaking（help sb. do sth.）。listening and speaking 点明看电影能练的两项技能，也为下一段“听力很难”的经历做好铺垫。",
+            "write": "Second, I can hear how native speakers really talk, which helps me improve my listening and speaking.",
+            "why": "第二条理由讲“效果”，和第一条讲“兴趣”互不重复；宾语从句和 which 定语从句是九年级的高分结构，用得很自然。"
+          },
+          {
+            "title": "经历（上）：以前的我 + 开始的做法",
+            "detail": "先用 I used to find English listening very hard. 交代“以前的我”：used to do 表示过去如此、现在已不同；find + 宾语 + 形容词（find … hard 觉得……很难）。接着写具体做法：Last year, I started watching an English movie every weekend（start doing sth. 开始做某事；every weekend 写出频率）。后面用两个介词短语补充一个很真实的细节：first with Chinese subtitles and later with English ones（先看中文字幕，后来换成英文字幕；ones 代替 subtitles，避免重复）。",
+            "write": [
+              "I used to find English listening very hard.",
+              "Last year, I started watching an English movie every weekend, first with Chinese subtitles and later with English ones."
+            ],
+            "why": "有时间（last year）、有频率（every weekend）、有“由易到难”的细节，经历具体可信，正是题目要的“具体例子或经验”。"
+          },
+          {
+            "title": "经历（下）：补充做法 + 现在的效果",
+            "detail": "再补一个做法：I also wrote down useful sentences and repeated them after the actors.（write down 记下；repeat after sb. 跟着某人读），两个动词都用一般过去时。然后用 Now 引出效果，与上面的 used to 形成对比：Now I can understand most of what I hear（most of what I hear 意为“我听到的内容中的大部分”，what 引导名词性从句），and my spoken English sounds more natural（sound 是系动词，后面接形容词 natural，不用副词）。",
+            "write": [
+              "I also wrote down useful sentences and repeated them after the actors.",
+              "Now I can understand most of what I hear, and my spoken English sounds more natural."
+            ],
+            "why": "“以前听力很难 → 现在大部分能听懂”，前后对比证明了方法的效果；效果写到听和说两方面，又呼应了第二条理由里的 listening and speaking。"
+          },
+          {
+            "title": "结尾：一句建议",
+            "detail": "征文的读者是同学，最后用一句建议收尾：Why not give it a try?（为什么不试一试呢？）。why not 后面直接接动词原形，是提建议的常用句式；give it a try 意为“试一试”，it 指“看英文电影学英语”这个方法。只写一句，不再引出新的方法。",
+            "write": "Why not give it a try?",
+            "why": "简洁、亲切，把文章从“我的经验”自然推向“推荐给你”，完成征文分享方法的写作目的。"
+          },
+          {
+            "title": "全文自查",
+            "detail": "交卷前逐项检查：① 三个要点——方法（第 1 段）、理由（第 2 段 First / Second）、经历（第 3 段）是否都有；② 时态：观点和理由用一般现在时，经历用一般过去时，现在的效果用一般现在时；③ 正文 103 词（标题不计），在 90–110 词之间；④ 没有真实人名、校名；⑤ 细节：is to watch、feel bored（不是 boring）、how native speakers really talk（陈述语序）、started watching、sounds more natural（形容词）。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够；自查就是把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯、衔接自然；完全达到写作目的。本文三个要点各占一段，语言准确，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "方法：看英文电影（只选一种，观点鲜明）；理由：有趣不枯燥 + 能听到真实的英语、提高听说；经历：去年起每周末看一部电影，字幕由中文换成英文，记句子、跟读，现在大部分能听懂、口语更自然。经历有时间、做法和效果，正是题目要求的“具体例子或经验”。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构多样：the best way to do sth. is to do sth.、so 引导的结果、while doing、how 引导的宾语从句、which 引导的非限制性定语从句、used to do、find + 宾语 + 形容词、start doing、what 引导的名词性从句（most of what I hear）、系动词 sound + 形容词、Why not do …?。词汇准确：native speakers、subtitles、repeat after、spoken English、natural。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "观点 → 理由 → 经历 → 建议，四段层层推进。First / Second 分条说理；经历段用 used to … Last year … also … Now … 串起时间线；效果写到听和说，呼应第二条理由里的 listening and speaking。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "以征文主题作标题；第一人称分享观点和经验，结尾用 Why not give it a try? 向读者提建议，语气真诚、亲切。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 103 词（标题不计；算上标题也只有 109 词），符合“100 词左右”；没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I think the best way to learn English is listening, reading, watching movies and singing songs.",
+            "right": "In my opinion, the best way to learn English is to watch English movies.",
+            "why": "题目问的是“最好的方法”，罗列一大串等于没有观点，也挤掉了写理由和经历的篇幅。"
+          },
+          {
+            "wrong": "The best way to learn English is watch English movies.",
+            "right": "The best way to learn English is to watch English movies.",
+            "why": "be 动词后面作表语，要用不定式 to watch（或动名词 watching），不能直接用动词原形。"
+          },
+          {
+            "wrong": "Movies are interesting, so I never feel boring.",
+            "right": "Movies are interesting, so I never feel bored.",
+            "why": "人“感到厌倦”用 bored；boring 是“令人厌倦的”，用来形容事物。"
+          },
+          {
+            "wrong": "I can hear how do native speakers really talk.",
+            "right": "I can hear how native speakers really talk.",
+            "why": "宾语从句用陈述语序，不能加助动词 do。"
+          },
+          {
+            "wrong": "Last year, I started watch an English movie every weekend.",
+            "right": "Last year, I started watching an English movie every weekend.",
+            "why": "start doing sth. / start to do sth.，start 后面不能直接接动词原形。"
+          },
+          {
+            "wrong": "My spoken English sounds more naturally.",
+            "right": "My spoken English sounds more natural.",
+            "why": "sound 是系动词，后面接形容词作表语，不用副词。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "the best way to do sth.",
+            "pos": "phr.",
+            "zh": "做某事的最好方法",
+            "note": "the way to do / of doing sth.",
+            "inEssay": "the best way to learn English is to watch English movies",
+            "inEssayZh": "学习英语最好的方法就是看英文电影"
+          },
+          {
+            "w": "in my opinion",
+            "pos": "phr.",
+            "zh": "在我看来；依我看",
+            "note": "= I think …",
+            "inEssay": "In my opinion",
+            "inEssayZh": "在我看来"
+          },
+          {
+            "w": "feel bored",
+            "pos": "phr.",
+            "zh": "感到厌倦；觉得无聊",
+            "note": "bored 形容人，boring 形容事物",
+            "inEssay": "I never feel bored while learning",
+            "inEssayZh": "我在学习时从不觉得枯燥"
+          },
+          {
+            "w": "native speaker",
+            "pos": "phr.",
+            "zh": "说母语的人（以英语为母语的人）",
+            "inEssay": "how native speakers really talk",
+            "inEssayZh": "以英语为母语的人真正是怎么说话的"
+          },
+          {
+            "w": "improve",
+            "pos": "v.",
+            "zh": "提高；改进",
+            "note": "名词 improvement",
+            "inEssay": "helps me improve my listening and speaking",
+            "inEssayZh": "有助于提高我的听力和口语"
+          },
+          {
+            "w": "used to do sth.",
+            "pos": "phr.",
+            "zh": "过去常常做某事；过去曾经",
+            "note": "be used to doing sth. 习惯于做某事",
+            "inEssay": "I used to find English listening very hard",
+            "inEssayZh": "我以前觉得英语听力很难"
+          },
+          {
+            "w": "find + n. + adj.",
+            "pos": "phr.",
+            "zh": "觉得……（怎么样）",
+            "note": "find it hard to do sth. 觉得做某事很难",
+            "inEssay": "find English listening very hard",
+            "inEssayZh": "觉得英语听力很难"
+          },
+          {
+            "w": "start doing sth.",
+            "pos": "phr.",
+            "zh": "开始做某事",
+            "note": "= start to do sth.",
+            "inEssay": "I started watching an English movie every weekend",
+            "inEssayZh": "我开始每个周末看一部英文电影"
+          },
+          {
+            "w": "subtitle",
+            "pos": "n.",
+            "zh": "字幕",
+            "note": "常用复数 subtitles",
+            "inEssay": "first with Chinese subtitles and later with English ones",
+            "inEssayZh": "先看中文字幕的，后来换成英文字幕的"
+          },
+          {
+            "w": "write down",
+            "pos": "phr.",
+            "zh": "写下；记下",
+            "note": "代词作宾语放中间：write them down",
+            "inEssay": "wrote down useful sentences",
+            "inEssayZh": "把有用的句子记下来"
+          },
+          {
+            "w": "repeat after sb.",
+            "pos": "phr.",
+            "zh": "跟着某人读；跟读",
+            "inEssay": "repeated them after the actors",
+            "inEssayZh": "跟着演员跟读这些句子"
+          },
+          {
+            "w": "most of",
+            "pos": "phr.",
+            "zh": "……中的大部分",
+            "inEssay": "most of what I hear",
+            "inEssayZh": "我听到的内容中的大部分"
+          },
+          {
+            "w": "spoken English",
+            "pos": "phr.",
+            "zh": "英语口语",
+            "note": "= oral English",
+            "inEssay": "my spoken English sounds more natural",
+            "inEssayZh": "我的英语口语听起来更自然了"
+          },
+          {
+            "w": "sound + adj.",
+            "pos": "phr.",
+            "zh": "听起来……",
+            "note": "sound 是系动词，接形容词",
+            "inEssay": "sounds more natural",
+            "inEssayZh": "听起来更自然"
+          },
+          {
+            "w": "natural",
+            "pos": "adj.",
+            "zh": "自然的；地道的",
+            "inEssay": "more natural",
+            "inEssayZh": "更自然"
+          },
+          {
+            "w": "why not do sth.",
+            "pos": "phr.",
+            "zh": "为什么不做某事呢（提建议）",
+            "note": "= Why don't you do sth.?",
+            "inEssay": "Why not give it a try?",
+            "inEssayZh": "为什么不试一试呢？"
+          },
+          {
+            "w": "give it a try",
+            "pos": "phr.",
+            "zh": "试一试",
+            "note": "= have a try",
+            "inEssay": "give it a try",
+            "inEssayZh": "试一试"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "In my opinion, the best way to learn English is to watch English movies.",
+            "zh": "在我看来，学习英语最好的方法就是看英文电影。",
+            "pattern": "In my opinion, the best way to do A is to do B.",
+            "note": "观点类作文的开门句，主语和表语都用不定式，结构对称。迁移：In my opinion, the best way to relax is to take a walk in the park."
+          },
+          {
+            "en": "First, movies are interesting, so I never feel bored while learning.",
+            "zh": "首先，电影很有趣，所以我在学习时从不觉得枯燥。",
+            "pattern": "A is interesting, so I never feel bored while doing …",
+            "note": "用 so 连接因果写理由；注意 bored / boring 的区别。迁移：Reading stories is fun, so I never feel bored while practicing English."
+          },
+          {
+            "en": "Second, I can hear how native speakers really talk, which helps me improve my listening and speaking.",
+            "zh": "其次，我能听到以英语为母语的人真正是怎么说话的，这有助于提高我的听力和口语。",
+            "pattern": "I can hear how …（宾语从句）, which helps me do sth.",
+            "note": "which 引导非限制性定语从句，指代前面整句话，用来补充“这带来的好处”。迁移：I read English news every day, which helps me learn new words."
+          },
+          {
+            "en": "Last year, I started watching an English movie every weekend, first with Chinese subtitles and later with English ones.",
+            "zh": "去年，我开始每个周末看一部英文电影，先看中文字幕的，后来换成英文字幕的。",
+            "pattern": "Last year, I started doing … every weekend, first with A and later with B.",
+            "note": "写经历要有时间、频率和变化过程。迁移：Last year, I started running every morning, first for ten minutes and later for half an hour."
+          },
+          {
+            "en": "Now I can understand most of what I hear, and my spoken English sounds more natural.",
+            "zh": "现在，我听到的内容大部分都能听懂，我的英语口语听起来也更自然了。",
+            "pattern": "Now I can do most of what …, and … sounds + 形容词比较级.",
+            "note": "用 Now 引出效果，与前文的 used to 形成对比。迁移：Now I can answer most of the questions in class, and my voice sounds more confident."
+          }
+        ],
+        "officialNote": "原参考范文正文约 172 词（不含标题），超出“100 词左右”的要求，并且同时写了读书和看电影两种方法。本范文只选“看英文电影”一种方法，两条理由加一段具体经历，正文 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "The Best Way to Learn English",
           "zh": "学习英语的最佳方法",
           "words": [
             {
-              "w": "the best way to do sth",
+              "w": "the best way to do sth.",
               "pos": "phr.",
               "zh": "做某事的最好方法"
-            }
-          ],
-          "heading": true
-        },
-        {
-          "para": 2,
-          "en": "English is widely used around the world, and finding an effective way to learn it really matters.",
-          "zh": "英语在世界各地被广泛使用，找到一种有效的学习方法真的很重要。",
-          "words": [
-            {
-              "w": "widely",
-              "pos": "adv.",
-              "zh": "广泛地"
-            },
-            {
-              "w": "around the world",
-              "pos": "phr.",
-              "zh": "在世界各地"
-            },
-            {
-              "w": "effective",
-              "pos": "adj.",
-              "zh": "有效的"
-            },
-            {
-              "w": "matter",
-              "pos": "v.",
-              "zh": "要紧；重要"
             }
           ]
         },
         {
           "para": 2,
-          "en": "In my opinion, the best way to learn English is by reading English books and watching English movies.",
-          "zh": "在我看来，学习英语最好的方法是读英文书、看英文电影。",
+          "en": "In my opinion, the best way to learn English is to watch English movies.",
+          "zh": "在我看来，学习英语最好的方法就是看英文电影。",
           "words": [
             {
               "w": "in my opinion",
               "pos": "phr.",
-              "zh": "在我看来"
+              "zh": "在我看来；依我看"
+            },
+            {
+              "w": "movie",
+              "pos": "n.",
+              "zh": "电影"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First of all, this method connects English learning with our personal interests, so we never feel bored.",
-          "zh": "首先，这种方法把英语学习和我们的个人兴趣结合在一起，所以我们永远不会觉得枯燥。",
+          "en": "First, movies are interesting, so I never feel bored while learning.",
+          "zh": "首先，电影很有趣，所以我在学习时从不觉得枯燥。",
           "words": [
             {
-              "w": "first of all",
+              "w": "feel bored",
               "pos": "phr.",
-              "zh": "首先"
+              "zh": "感到厌倦；觉得无聊"
             },
             {
-              "w": "method",
-              "pos": "n.",
-              "zh": "方法"
-            },
-            {
-              "w": "connect ... with ...",
-              "pos": "phr.",
-              "zh": "把……与……联系起来"
-            },
-            {
-              "w": "personal",
-              "pos": "adj.",
-              "zh": "个人的"
-            },
-            {
-              "w": "bored",
-              "pos": "adj.",
-              "zh": "厌倦的；无聊的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Second, it exposes us to natural expressions, native pronunciation, and real-life cultural contexts that textbooks rarely offer.",
-          "zh": "其次，它让我们接触到课本很少提供的地道表达、母语者的发音以及真实生活中的文化语境。",
-          "words": [
-            {
-              "w": "expose sb to sth",
-              "pos": "phr.",
-              "zh": "使某人接触到某事物"
-            },
-            {
-              "w": "expression",
-              "pos": "n.",
-              "zh": "表达；措辞"
-            },
-            {
-              "w": "native",
-              "pos": "adj.",
-              "zh": "本族语的；母语的"
-            },
-            {
-              "w": "pronunciation",
-              "pos": "n.",
-              "zh": "发音"
-            },
-            {
-              "w": "context",
-              "pos": "n.",
-              "zh": "语境；背景"
-            },
-            {
-              "w": "rarely",
-              "pos": "adv.",
-              "zh": "很少；难得"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Take my own experience as an example.",
-          "zh": "以我自己的经历为例。",
-          "words": [
-            {
-              "w": "take ... as an example",
-              "pos": "phr.",
-              "zh": "以……为例"
-            },
-            {
-              "w": "experience",
-              "pos": "n.",
-              "zh": "经历"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Last year, I had trouble remembering new words and speaking fluently.",
-          "zh": "去年，我在记新单词和流利地说英语方面都有困难。",
-          "words": [
-            {
-              "w": "have trouble doing sth",
-              "pos": "phr.",
-              "zh": "做某事有困难"
-            },
-            {
-              "w": "fluently",
-              "pos": "adv.",
-              "zh": "流利地"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Then I started reading short English novels for 20 minutes every evening and watching one classic English film every weekend.",
-          "zh": "后来，我开始每天晚上读 20 分钟英文短篇小说，每个周末看一部经典英文电影。",
-          "words": [
-            {
-              "w": "novel",
-              "pos": "n.",
-              "zh": "小说"
-            },
-            {
-              "w": "classic",
-              "pos": "adj.",
-              "zh": "经典的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Whenever I heard useful sentences, I wrote them down in my notebook and repeated them aloud.",
-          "zh": "每当我听到有用的句子，就把它们记在笔记本上，并大声跟读。",
-          "words": [
-            {
-              "w": "whenever",
+              "w": "while",
               "pos": "conj.",
-              "zh": "每当"
+              "zh": "在……期间；当……时"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Second, I can hear how native speakers really talk, which helps me improve my listening and speaking.",
+          "zh": "其次，我能听到以英语为母语的人真正是怎么说话的，这有助于提高我的听力和口语。",
+          "words": [
+            {
+              "w": "native speaker",
+              "pos": "phr.",
+              "zh": "说母语的人（这里指以英语为母语的人）"
             },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改进"
+            },
+            {
+              "w": "listening",
+              "pos": "n.",
+              "zh": "听力"
+            },
+            {
+              "w": "speaking",
+              "pos": "n.",
+              "zh": "口语；说"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I used to find English listening very hard.",
+          "zh": "我以前觉得英语听力很难。",
+          "words": [
+            {
+              "w": "used to do sth.",
+              "pos": "phr.",
+              "zh": "过去常常做某事；过去曾经"
+            },
+            {
+              "w": "find + n. + adj.",
+              "pos": "phr.",
+              "zh": "觉得……（怎么样）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Last year, I started watching an English movie every weekend, first with Chinese subtitles and later with English ones.",
+          "zh": "去年，我开始每个周末看一部英文电影，先看中文字幕的，后来换成英文字幕的。",
+          "words": [
+            {
+              "w": "start doing sth.",
+              "pos": "phr.",
+              "zh": "开始做某事"
+            },
+            {
+              "w": "weekend",
+              "pos": "n.",
+              "zh": "周末"
+            },
+            {
+              "w": "subtitle",
+              "pos": "n.",
+              "zh": "字幕"
+            },
+            {
+              "w": "later",
+              "pos": "adv.",
+              "zh": "后来；以后"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I also wrote down useful sentences and repeated them after the actors.",
+          "zh": "我还把有用的句子记下来，并跟着演员跟读。",
+          "words": [
             {
               "w": "write down",
               "pos": "phr.",
               "zh": "写下；记下"
             },
             {
-              "w": "repeat",
-              "pos": "v.",
-              "zh": "重复"
+              "w": "useful",
+              "pos": "adj.",
+              "zh": "有用的"
             },
             {
-              "w": "aloud",
-              "pos": "adv.",
-              "zh": "出声地；大声地"
+              "w": "repeat after sb.",
+              "pos": "phr.",
+              "zh": "跟着某人读；跟读"
+            },
+            {
+              "w": "actor",
+              "pos": "n.",
+              "zh": "演员"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Within a few months, not only did my vocabulary grow quickly, but my listening and speaking skills also improved a lot.",
-          "zh": "短短几个月内，我的词汇量不仅增长得很快，听力和口语能力也提高了很多。",
+          "en": "Now I can understand most of what I hear, and my spoken English sounds more natural.",
+          "zh": "现在，我听到的内容大部分都能听懂，我的英语口语听起来也更自然了。",
           "words": [
             {
-              "w": "within",
-              "pos": "prep.",
-              "zh": "在……之内"
-            },
-            {
-              "w": "not only ... but (also) ...",
+              "w": "most of",
               "pos": "phr.",
-              "zh": "不仅……而且……"
+              "zh": "……中的大部分"
             },
             {
-              "w": "vocabulary",
-              "pos": "n.",
-              "zh": "词汇（量）"
+              "w": "spoken English",
+              "pos": "phr.",
+              "zh": "英语口语"
             },
             {
-              "w": "improve",
+              "w": "sound",
               "pos": "v.",
-              "zh": "提高；改善"
+              "zh": "听起来"
+            },
+            {
+              "w": "natural",
+              "pos": "adj.",
+              "zh": "自然的；地道的"
             }
           ]
         },
         {
           "para": 5,
-          "en": "All in all, if you combine interest with daily practice through English books and movies, you will surely fall in love with English and master it with ease.",
-          "zh": "总之，如果你通过英文书籍和电影把兴趣与日常练习结合起来，你一定会爱上英语，并轻松地掌握它。",
+          "en": "Why not give it a try?",
+          "zh": "为什么不试一试呢？",
           "words": [
             {
-              "w": "all in all",
+              "w": "why not do sth.",
               "pos": "phr.",
-              "zh": "总之"
+              "zh": "为什么不做某事呢（提建议）"
             },
             {
-              "w": "combine ... with ...",
+              "w": "give it a try",
               "pos": "phr.",
-              "zh": "把……与……结合"
-            },
-            {
-              "w": "fall in love with",
-              "pos": "phr.",
-              "zh": "爱上"
-            },
-            {
-              "w": "master",
-              "pos": "v.",
-              "zh": "掌握"
-            },
-            {
-              "w": "with ease",
-              "pos": "phr.",
-              "zh": "轻松地"
+              "zh": "试一试"
             }
           ]
         }
@@ -5950,37 +6510,52 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "假设你是李华，你校英语社团将举办一场主题为“The Best Way to Learn English”的征文比赛。请你根据以下提示，写一篇短文投稿。提示：你认为学习英语最好的方法是什么（如：多听多说、阅读英文书籍、看英文电影等）；说明你为什么认为这个方法最好；分享你使用这个方法的一些具体例子或经验。\n要求：文中不得出现真实的人名、校名。词数 100 左右。",
-          "answer": "The Best Way to Learn English\n\nEnglish is widely used around the world, and finding an effective way to learn it really matters. In my opinion, the best way to learn English is by reading English books and watching English movies.\n\nFirst of all, this method connects English learning with our personal interests, so we never feel bored. Second, it exposes us to natural expressions, native pronunciation, and real-life cultural contexts that textbooks rarely offer.\n\nTake my own experience as an example. Last year, I had trouble remembering new words and speaking fluently. Then I started reading short English novels for 20 minutes every evening and watching one classic English film every weekend. Whenever I heard useful sentences, I wrote them down in my notebook and repeated them aloud. Within a few months, not only did my vocabulary grow quickly, but my listening and speaking skills also improved a lot.\n\nAll in all, if you combine interest with daily practice through English books and movies, you will surely fall in love with English and master it with ease.",
-          "score": 25
+          "answer": "The Best Way to Learn English\n    In my opinion, the best way to learn English is to watch English movies.\n    First, movies are interesting, so I never feel bored while learning. Second, I can hear how native speakers really talk, which helps me improve my listening and speaking.\n    I used to find English listening very hard. Last year, I started watching an English movie every weekend, first with Chinese subtitles and later with English ones. I also wrote down useful sentences and repeated them after the actors. Now I can understand most of what I hear, and my spoken English sounds more natural.\n    Why not give it a try?",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 征文（学英语的最佳方法：观点 + 理由 + 亲身经历）",
+          "analysis": "**① 审题**：英语社团征文，主题 The Best Way to Learn English；第一人称；观点和理由用一般现在时，个人经历用一般过去时；100 词左右；不得出现真实人名、校名。\n**② 要点**：① 最好的方法是什么（范文只选“看英文电影”一种）；② 为什么最好（有趣不枯燥 + 能听到真实的英语、提高听说）；③ 具体例子或经验（去年起每周末看一部电影，字幕由中文换成英文，记句子、跟读，现在大部分能听懂、口语更自然）。\n**③ 结构**：亮观点 → First / Second 两条理由 → “以前—做法—效果”的亲身经历 → Why not give it a try? 收尾。\n**④ 语言**：the best way to do … is to do …；I can hear how native speakers really talk, which helps me …；I used to find English listening very hard.；first with Chinese subtitles and later with English ones；most of what I hear；sounds more natural。范文正文 103 词（标题不计）。",
+          "handout": {
+            "core": "只选一种方法，两条理由分条写，经历写成“以前—做法—效果”的小故事。",
+            "trap": "罗列多种方法、只说“这个方法很好”而没有理由、经历只有一句空话，都会丢要点分；feel bored 不要写成 feel boring。",
+            "vocab": [
+              "in my opinion 在我看来",
+              "native speaker 以英语为母语的人",
+              "subtitle n. 字幕",
+              "repeat after sb. 跟读",
+              "give it a try 试一试"
+            ]
+          }
         }
       ],
       "handout": {
-        "title": "书面表达《The Best Way to Learn English》· 征文写作攻略",
+        "title": "书面表达《The Best Way to Learn English》· 观点 + 理由 + 经历类征文写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 你认为学英语最好的方法是什么（可选多听多说、读英文书、看英文电影等，选一到两种即可）；② 为什么这个方法最好（至少两条理由）；③ 分享使用这个方法的具体例子或经验。文中不得出现真实的人名、校名。",
-          "四段式结构：开头点题、亮观点（In my opinion, the best way to learn English is ...）→ 理由（First of all ... Second ...）→ 亲身经历（Take my own experience as an example. Last year, I had trouble ... Then I started ... Within a few months ...）→ 结尾总结（All in all, if you ..., you will ...）。",
-          "时态：观点和理由用一般现在时；个人经历用一般过去时（had trouble / started / wrote / repeated）；结尾用 if 条件句 + 一般将来时。",
-          "高分句型：the best way to do sth is by doing sth；connect ... with ...；have trouble doing sth；Whenever I ..., I ...；not only did my vocabulary grow ..., but ... also ...（not only 位于句首时前半句部分倒装）；combine ... with ...；fall in love with ...；with ease。",
-          "范文亮点：理由具体（结合兴趣不枯燥 + 接触地道表达和发音），经历有时间、频率和数字（20 minutes every evening、one film every weekend、within a few months），结尾再次点明 books and movies，首尾呼应。"
+          "审题三要点，缺一不可：① 你认为学英语最好的方法是什么（多听多说、读英文书、看英文电影等，选一种写深写透）；② 为什么这个方法最好（至少两条理由）；③ 分享使用这个方法的具体例子或经验。100 词左右，文中不得出现真实的人名、校名。",
+          "四段式结构：亮观点（In my opinion, the best way to learn English is to watch English movies.）→ 两条理由（First … Second …）→ 亲身经历（I used to … Last year, I started … I also … Now I …）→ 一句建议（Why not give it a try?）。",
+          "时态：观点和理由用一般现在时；经历用一般过去时（started, wrote, repeated）；现在的效果用一般现在时（can understand, sounds）。",
+          "经历要具体：时间（last year）、频率（every weekend）、做法（first with Chinese subtitles and later with English ones；wrote down useful sentences and repeated them after the actors）、效果（understand most of what I hear；sounds more natural）。",
+          "高分句型：the best way to do … is to do …；how 引导的宾语从句；which 引导的非限制性定语从句；used to do；find + 宾语 + 形容词；most of what I hear；Why not do …?"
         ],
         "vocabulary": [
-          "effective 有效的",
+          "the best way to do sth. 做某事的最好方法",
           "in my opinion 在我看来",
-          "method 方法",
-          "connect ... with ... 把……和……联系起来",
-          "personal interest 个人兴趣",
-          "expression 表达",
-          "pronunciation 发音",
-          "have trouble doing sth 做某事有困难",
-          "fluently 流利地",
-          "novel 小说",
-          "write down 写下",
-          "repeat 重复",
-          "vocabulary 词汇",
+          "feel bored 感到厌倦",
+          "native speaker 以英语为母语的人",
           "improve 提高",
-          "master 掌握"
+          "used to do 过去常常",
+          "find … hard 觉得……很难",
+          "start doing 开始做某事",
+          "subtitle 字幕",
+          "write down 记下",
+          "repeat after sb. 跟读",
+          "most of ……中的大部分",
+          "spoken English 英语口语",
+          "sound + adj. 听起来……",
+          "natural 自然的",
+          "why not do …? 为什么不……呢",
+          "give it a try 试一试"
         ],
-        "tips": "范文约 170 词，用于学习结构和句型；考场上要控制在 100 词左右，可以把理由压缩成两句，经历部分保留一个具体做法和一个结果即可。不要只罗列方法，一定要写清“为什么最好”和“我的经历”。"
+        "tips": "方法只选一种，两条理由用 First / Second 分开，经历写成“以前—做法—效果”的小故事。正文以 90–110 词为宜（标题不计），不要出现真实的人名、校名。"
       }
     }
   ]
