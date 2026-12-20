@@ -1,0 +1,1811 @@
+[
+ {
+  "kind": "w",
+  "key": "bread",
+  "text": "bread.",
+  "asr": "Next word, bread.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "fruit-juice",
+  "text": "fruit juice.",
+  "asr": "Next word, fruit juice.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "a-cup-of",
+  "text": "a cup of.",
+  "asr": "Next word, a cup of.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "polar-bear",
+  "text": "polar bear.",
+  "asr": "Next word, polar bear.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "ice",
+  "text": "ice.",
+  "asr": "Next word, ice.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "seal",
+  "text": "seal.",
+  "asr": "Next word, seal.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "once-a-year",
+  "text": "once a year.",
+  "asr": "Next word. Once a year.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "keep-quiet",
+  "text": "keep quiet.",
+  "asr": "Next word, keep quiet.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "back-away",
+  "text": "back away.",
+  "asr": "Next word, back away.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "dressing",
+  "text": "dressing.",
+  "asr": "Next word, dressing.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "psychologist",
+  "text": "psychologist.",
+  "asr": "Next word, psychologist.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "a-way-of-doing-sth",
+  "text": "a way of doing something.",
+  "asr": "Next word, a way of doing something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6768
+ },
+ {
+  "kind": "w",
+  "key": "as-a-saying-goes",
+  "text": "as a saying goes.",
+  "asr": "Next word, as a saying goes.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "too-many",
+  "text": "too many.",
+  "asr": "Next word, too many.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "hamburger",
+  "text": "hamburger.",
+  "asr": "Next word, hamburger.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "soda",
+  "text": "soda.",
+  "asr": "Next word, soda.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "arm",
+  "text": "arm.",
+  "asr": "Next word, arm.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2496
+ },
+ {
+  "kind": "w",
+  "key": "day-and-night",
+  "text": "day and night.",
+  "asr": "Next word, day and night.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "when-to-do-sth",
+  "text": "when to do something.",
+  "asr": "Next word, when to do something.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "make-good-use-of",
+  "text": "make good use of.",
+  "asr": "Next word, make good use of.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "taxi",
+  "text": "taxi.",
+  "asr": "Next word, taxi.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "winter",
+  "text": "winter.",
+  "asr": "Next word. Winter.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "mild",
+  "text": "mild.",
+  "asr": "Next word, mild.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "send-sb-sth",
+  "text": "send somebody something.",
+  "asr": "Next word, send somebody something.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6552
+ },
+ {
+  "kind": "w",
+  "key": "laugh-about",
+  "text": "laugh about.",
+  "asr": "Next word, laugh about.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "as-little-as",
+  "text": "as little as.",
+  "asr": "Next word. As little as.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "without-stopping",
+  "text": "without stopping.",
+  "asr": "Next word, without stopping.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "welcome-party",
+  "text": "welcome party.",
+  "asr": "Next word, welcome party.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "over-there",
+  "text": "over there.",
+  "asr": "Next word. Over there.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "candy",
+  "text": "candy.",
+  "asr": "Next word, candy.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "dance",
+  "text": "dance.",
+  "asr": "Next word, dance.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-about-sth",
+  "text": "tell somebody about something.",
+  "asr": "Next word, tell somebody about something.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 7488
+ },
+ {
+  "kind": "w",
+  "key": "be-for-sb",
+  "text": "be for somebody.",
+  "asr": "Next word, be for somebody.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "come-on",
+  "text": "come on.",
+  "asr": "Next word. Come on.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "come",
+  "text": "come.",
+  "asr": "Next word, come.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2544
+ },
+ {
+  "kind": "w",
+  "key": "i-can-t-wait",
+  "text": "I can't wait.",
+  "asr": "Next word, I can't wait.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "same",
+  "text": "same.",
+  "asr": "Next word, same.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "yogurt",
+  "text": "yogurt.",
+  "asr": "Next word, yogurt.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "sports-hall-gym",
+  "text": "sports hall.",
+  "asr": "Next word, sports hall.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "classroom-building",
+  "text": "classroom building.",
+  "asr": "Next word, classroom building.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "school-life",
+  "text": "school life.",
+  "asr": "Next word, school life.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "be-in-the-club",
+  "text": "be in the club.",
+  "asr": "Next word, be in the club.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "busy-but-happy",
+  "text": "busy but happy.",
+  "asr": "Next word, busy but happy.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "something-new",
+  "text": "something new.",
+  "asr": "Next word, something new.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "write-back",
+  "text": "write back.",
+  "asr": "Next word, write back.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "make-sth",
+  "text": "make something +.",
+  "asr": "Next word, make something plus.",
+  "wer": 0.5,
+  "dur": 1.11,
+  "bytes": 5904
+ },
+ {
+  "kind": "s",
+  "key": "ee6d6799",
+  "text": "Breakfast Club.",
+  "asr": "Breakfast Club",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5664
+ },
+ {
+  "kind": "s",
+  "key": "d7cc221e",
+  "text": "*Open: seven thirty a.m. to eight a.m.",
+  "asr": "Open 730 a.m. to 8 a.m.",
+  "wer": 0.143,
+  "dur": 2.57,
+  "bytes": 12216
+ },
+ {
+  "kind": "s",
+  "key": "0aaa3456",
+  "text": "*Cost: $3.50 a time.",
+  "asr": "cost $3.50 a time.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12744
+ },
+ {
+  "kind": "s",
+  "key": "029d9de8",
+  "text": "Your children can have a healthy breakfast of eggs, bread and fruit juice.",
+  "asr": "Your children can have a healthy breakfast of eggs, bread, and fruit juice.",
+  "wer": 0.0,
+  "dur": 4.15,
+  "bytes": 19368
+ },
+ {
+  "kind": "s",
+  "key": "ac581bed",
+  "text": "In the club they can also try making a cup of tea with their friends.",
+  "asr": "In the club, they can also try making a cup of tea with their friends.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 17928
+ },
+ {
+  "kind": "s",
+  "key": "1d9cb8a6",
+  "text": "Then they will feel good and be ready for the school day.",
+  "asr": "then they will feel good and be ready for the school day.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "1e108c21",
+  "text": "After-school Club.",
+  "asr": "After School Club",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "bdc75da1",
+  "text": "*Open: three p.m. to five thirty p.m.",
+  "asr": "Open 3 p.m. to 5.30 p.m.",
+  "wer": 0.0,
+  "dur": 2.59,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "33b781aa",
+  "text": "*Cost: $7.50 a time.",
+  "asr": "cost $7.50 a time.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "d808f05f",
+  "text": "Here your children can relax, play and study.",
+  "asr": "Here your children can relax, play, and study.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 13008
+ },
+ {
+  "kind": "s",
+  "key": "c16b9d8a",
+  "text": "There are different sports to enjoy and a quiet room for homework and reading.",
+  "asr": "There are different sports to enjoy and a quiet room for homework and reading.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 19176
+ },
+ {
+  "kind": "s",
+  "key": "a0f12f59",
+  "text": "There will also be healthy food and drink.",
+  "asr": "There will also be healthy food and drink.",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "81286545",
+  "text": "For more information, call school office at 023-9266-1192.",
+  "asr": "For more information, call school office at 2390-266-1192.",
+  "wer": 0.19,
+  "dur": 5.78,
+  "bytes": 27816
+ },
+ {
+  "kind": "s",
+  "key": "d404a60e",
+  "text": "Three kinds of bears live in Alaska, America.",
+  "asr": "Three kinds of bears live in Alaska, America.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "4b2138a9",
+  "text": "They are the polar bear, the black bear and the brown bear.",
+  "asr": "They are the polar bear, the black bear, and the brown bear.",
+  "wer": 0.0,
+  "dur": 3.12,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "1b217631",
+  "text": "People can also call polar bears white bears because they are white.",
+  "asr": "People can also call polar bears white bears because they are white.",
+  "wer": 0.0,
+  "dur": 3.86,
+  "bytes": 18216
+ },
+ {
+  "kind": "s",
+  "key": "edd21dff",
+  "text": "They usually live on the ice and like to eat seals.",
+  "asr": "They usually live on the ice and like to eat seals.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 13512
+ },
+ {
+  "kind": "s",
+  "key": "f02f5f12",
+  "text": "They always work hard to find seals.",
+  "asr": "They always work hard to find seals.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "aaa29901",
+  "text": "Polar bears often clean themselves after eating.",
+  "asr": "Polar bears often clean themselves after eating.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13824
+ },
+ {
+  "kind": "s",
+  "key": "27af3d97",
+  "text": "Black bears live in the forests.",
+  "asr": "Black bears live in the forests.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "370fd08e",
+  "text": "They love to eat many kinds of plants very much.",
+  "asr": "They love to eat many kinds of plants very much.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 13056
+ },
+ {
+  "kind": "s",
+  "key": "deaef69f",
+  "text": "Brown bears usually live in the mountains.",
+  "asr": "Brown bears usually live in the mountains.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11592
+ },
+ {
+  "kind": "s",
+  "key": "f5ebb1cb",
+  "text": "Once a year, during a special season, they go to rivers and lakes to catch fish.",
+  "asr": "Once a year, during a special season, they go to rivers and lakes to catch fish.",
+  "wer": 0.0,
+  "dur": 4.67,
+  "bytes": 22344
+ },
+ {
+  "kind": "s",
+  "key": "283cf0ce",
+  "text": "Polar bears are very dangerous and people don't live near their homes.",
+  "asr": "Polar bears are very dangerous, and people don't live near their homes.",
+  "wer": 0.0,
+  "dur": 4.13,
+  "bytes": 19752
+ },
+ {
+  "kind": "s",
+  "key": "e19c4db7",
+  "text": "People should be far from black bears too.",
+  "asr": "People should be far from black bears too.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "8b06732f",
+  "text": "If you meet a black bear in the forest, you must keep quiet first and then you can back away slowly.",
+  "asr": "If you meet a black bear in the forest, you must keep quiet first, and then you can back away slowly.",
+  "wer": 0.0,
+  "dur": 5.44,
+  "bytes": 25440
+ },
+ {
+  "kind": "s",
+  "key": "0858f8bb",
+  "text": "Brown bears sometimes come to people for food.",
+  "asr": "Brown bears sometimes come to people for food.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13248
+ },
+ {
+  "kind": "s",
+  "key": "85c7782b",
+  "text": "You can't let the brown bears find your food on the floor, so you must put it in your bag and keep it tidy.",
+  "asr": "You can't let the brown bears find your food on the floor, so you must put it in your bag and keep it tidy.",
+  "wer": 0.0,
+  "dur": 5.41,
+  "bytes": 25824
+ },
+ {
+  "kind": "s",
+  "key": "533b5f05",
+  "text": "What's your favourite colour to wear?",
+  "asr": "What's your favorite color to wear?",
+  "wer": 0.333,
+  "dur": 1.75,
+  "bytes": 9024
+ },
+ {
+  "kind": "s",
+  "key": "05f28c1c",
+  "text": "Do you know \"dopamine dressing\"?",
+  "asr": "Do you know dopamine dressing?",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "fb385157",
+  "text": "It was one of the fashions in 2025.",
+  "asr": "It was one of the fashions in 2025.",
+  "wer": 0.0,
+  "dur": 2.64,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "f98e47ac",
+  "text": "However, is there any science behind this?",
+  "asr": "However, is there any science behind this?",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11928
+ },
+ {
+  "kind": "s",
+  "key": "a86df476",
+  "text": "\"Dopamine dressing\" was from the book Dress Your Best Life.",
+  "asr": "Dopamine dressing was from the book Dress Your Best Life.",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "92671439",
+  "text": "American fashion psychologist, Dawn Karen wrote this book in 2020.",
+  "asr": "American fashion psychologist Don Koren wrote this book in 2020",
+  "wer": 0.182,
+  "dur": 4.59,
+  "bytes": 21696
+ },
+ {
+  "kind": "s",
+  "key": "296f1e4c",
+  "text": "In the book, \"dopamine dressing\" is about wearing colourful clothes to get more dopamine.",
+  "asr": "In the book, Dopamine Dressing is about wearing colorful clothes to get more dopamine.",
+  "wer": 0.071,
+  "dur": 5.28,
+  "bytes": 23664
+ },
+ {
+  "kind": "s",
+  "key": "a6121a4c",
+  "text": "Dopamine is something in our brain.",
+  "asr": "Dopamine is something in our brain.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "7740cc07",
+  "text": "It makes people feel good.",
+  "asr": "It makes people feel good.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7512
+ },
+ {
+  "kind": "s",
+  "key": "8fcb9ef2",
+  "text": "Our brain gives it out when we eat delicious food, play with our pets, listen to our favourite songs, after we exercise or when we win a game.",
+  "asr": "Our brain gives it out when we eat delicious food, play with our pets, listen to our favorite songs after we exercise or when we win a game.",
+  "wer": 0.036,
+  "dur": 8.4,
+  "bytes": 39072
+ },
+ {
+  "kind": "s",
+  "key": "d80de75f",
+  "text": "In Science Focus Magazine, some studies show a relationship between the colours of the clothes we wear and how we act and feel.",
+  "asr": "In Science Focus Magazine, some studies show a relationship between the colors of the clothes we wear and how we act and feel.",
+  "wer": 0.043,
+  "dur": 7.68,
+  "bytes": 36072
+ },
+ {
+  "kind": "s",
+  "key": "9b1523b1",
+  "text": "One study finds that wearing red can make it easier to take action.",
+  "asr": "One study finds that wearing red can make it easier to take action.",
+  "wer": 0.0,
+  "dur": 4.12,
+  "bytes": 19776
+ },
+ {
+  "kind": "s",
+  "key": "b4f8505f",
+  "text": "It also shows bright colours can make people feel active.",
+  "asr": "It also shows bright colors can make people feel active.",
+  "wer": 0.1,
+  "dur": 3.46,
+  "bytes": 16896
+ },
+ {
+  "kind": "s",
+  "key": "bd949242",
+  "text": "One more study shows that wearing green can make people feel relaxed because it is the colour of nature.",
+  "asr": "One more study shows that wearing green can make people feel relaxed because it is the color of nature.",
+  "wer": 0.053,
+  "dur": 6.02,
+  "bytes": 28896
+ },
+ {
+  "kind": "s",
+  "key": "a7070333",
+  "text": "Yellow, a warm colour, can bring people happiness.",
+  "asr": "Yellow, a warm color, can bring people happiness.",
+  "wer": 0.125,
+  "dur": 3.09,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "92b9d844",
+  "text": "But there are some problems with these studies because people from different cultures have different ideas about dressing and colours.",
+  "asr": "But there are some problems with these studies, because people from different cultures have different ideas about dressing and colors.",
+  "wer": 0.05,
+  "dur": 7.27,
+  "bytes": 34392
+ },
+ {
+  "kind": "s",
+  "key": "869d06e8",
+  "text": "In a word, \"dopamine dressing\" shows that we can wear colourful clothes to get more dopamine and feel good.",
+  "asr": "In a word, dopamine dressing shows that we can wear colorful clothes to get more dopamine and feel good.",
+  "wer": 0.053,
+  "dur": 6.45,
+  "bytes": 29280
+ },
+ {
+  "kind": "s",
+  "key": "ecaafb01",
+  "text": "Dressing is more than just a fashion.",
+  "asr": "Dressing is more than just a fashion.",
+  "wer": 0.0,
+  "dur": 2.08,
+  "bytes": 10536
+ },
+ {
+  "kind": "s",
+  "key": "72b1c369",
+  "text": "It's also a way of showing ourselves.",
+  "asr": "It's also a way of showing ourselves.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 10320
+ },
+ {
+  "kind": "s",
+  "key": "24d01c55",
+  "text": "These days, we students are sometimes very busy with our schoolwork and other activities.",
+  "asr": "These days, we students are sometimes very busy with our schoolwork and other activities.",
+  "wer": 0.0,
+  "dur": 5.25,
+  "bytes": 25320
+ },
+ {
+  "kind": "s",
+  "key": "ee66945d",
+  "text": "What should we do to keep healthy when we have a lot to do?",
+  "asr": "What should we do to keep healthy when we have a lot to do?",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13920
+ },
+ {
+  "kind": "s",
+  "key": "6f1e8857",
+  "text": "Here are some ways to help us.",
+  "asr": "Here are some ways to help us.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8088
+ },
+ {
+  "kind": "s",
+  "key": "20dec0e1",
+  "text": "Do some relaxing sports.",
+  "asr": "Do some relaxing sports.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7968
+ },
+ {
+  "kind": "s",
+  "key": "56e3775f",
+  "text": "Running, swimming and walking are good for our health.",
+  "asr": "Running, swimming, and walking are good for our health.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12744
+ },
+ {
+  "kind": "s",
+  "key": "e3328c35",
+  "text": "If you like ball games, you can try to play tennis, ping-pong and basketball.",
+  "asr": "If you like ball games, you can try to play tennis, ping pong, and basketball.",
+  "wer": 0.0,
+  "dur": 4.51,
+  "bytes": 20400
+ },
+ {
+  "kind": "s",
+  "key": "855d2cc0",
+  "text": "These sports take our stress away and make us relaxed.",
+  "asr": "These sports take our stress away and make us relaxed.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "58427939",
+  "text": "Join in school activities.",
+  "asr": "Join in school activities.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8256
+ },
+ {
+  "kind": "s",
+  "key": "918e0f7f",
+  "text": "You can join in the Art Festival, Sports Day, English Day and other activities in school.",
+  "asr": "You can join in the Art Festival, Sports Day, English Day, and other activities in school.",
+  "wer": 0.0,
+  "dur": 5.46,
+  "bytes": 25608
+ },
+ {
+  "kind": "s",
+  "key": "582a4cb5",
+  "text": "They are fun and can make you happy, which is also good for your health.",
+  "asr": "They are fun and can make you happy, which is also good for your health.",
+  "wer": 0.0,
+  "dur": 3.85,
+  "bytes": 18120
+ },
+ {
+  "kind": "s",
+  "key": "c3057030",
+  "text": "Get enough sleep.",
+  "asr": "Get enough sleep.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5232
+ },
+ {
+  "kind": "s",
+  "key": "77d40e83",
+  "text": "Most of us need eight to nine hours of sleep at night so that we can feel good and do well.",
+  "asr": "Most of us need eight to nine hours of sleep at night so that we can feel good and do well.",
+  "wer": 0.0,
+  "dur": 5.06,
+  "bytes": 24528
+ },
+ {
+  "kind": "s",
+  "key": "23eb9185",
+  "text": "As a saying goes, \"Early to bed, early to rise.\"",
+  "asr": "As a saying goes, early to bed, early to rise.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 14400
+ },
+ {
+  "kind": "s",
+  "key": "942e1666",
+  "text": "It can help to keep us healthy.",
+  "asr": "It can help to keep us healthy.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8520
+ },
+ {
+  "kind": "s",
+  "key": "41ba25ae",
+  "text": "Eat healthy food.",
+  "asr": "Eat healthy food.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 5880
+ },
+ {
+  "kind": "s",
+  "key": "fcf4463f",
+  "text": "Try to eat a lot of fruit and vegetables.",
+  "asr": "Try to eat a lot of fruit and vegetables.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "f70f94aa",
+  "text": "They are healthy.",
+  "asr": "They are healthy.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 4968
+ },
+ {
+  "kind": "s",
+  "key": "3c53cb6a",
+  "text": "Don't eat too much ice-cream or too many hamburgers.",
+  "asr": "Don't eat too much ice cream or too many hamburgers.",
+  "wer": 0.0,
+  "dur": 2.96,
+  "bytes": 14376
+ },
+ {
+  "kind": "s",
+  "key": "0b5118ff",
+  "text": "They aren't healthy for you.",
+  "asr": "They aren't healthy for you.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6576
+ },
+ {
+  "kind": "s",
+  "key": "7cea70ef",
+  "text": "Drink much water and milk.",
+  "asr": "drink much water and milk.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "0a39ac4a",
+  "text": "Avoid cola and other sodas.",
+  "asr": "Avoid cola and other sodas.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "43331a3b",
+  "text": "It's not so hard to keep healthy.",
+  "asr": "It's not so hard to keep healthy.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9360
+ },
+ {
+  "kind": "s",
+  "key": "995c99ea",
+  "text": "Follow these ways, and you will make it.",
+  "asr": "Follow these ways and you will make it.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "c824377d",
+  "text": "A Special Friend.",
+  "asr": "A special friend.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "733f1c89",
+  "text": "My friend has a round face and three hands, but no arms.",
+  "asr": "My friend has a round face and three hands, but no arms.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16632
+ },
+ {
+  "kind": "s",
+  "key": "733c1d29",
+  "text": "It works day and night without stopping.",
+  "asr": "It works day and night without stopping.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "ec59d142",
+  "text": "It tells me when to get up, study, and play.",
+  "asr": "It tells me when to get up, study, and play.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12240
+ },
+ {
+  "kind": "s",
+  "key": "8b531aff",
+  "text": "It never says a word, but it teaches me to make good use of time.",
+  "asr": "It never says a word, but it teaches me to make good use of time.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 18120
+ },
+ {
+  "kind": "s",
+  "key": "ce8533df",
+  "text": "What is it?",
+  "asr": "What is it?",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4272
+ },
+ {
+  "kind": "s",
+  "key": "09fdcd02",
+  "text": "Can you tell me?",
+  "asr": "Can you tell me?",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5328
+ },
+ {
+  "kind": "s",
+  "key": "fb7d057d",
+  "text": "Small Job, Big Love.",
+  "asr": "Small Job, Big Love.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7224
+ },
+ {
+  "kind": "s",
+  "key": "3ce46dea",
+  "text": "My father is a taxi driver.",
+  "asr": "My father is a taxi driver.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "99475224",
+  "text": "Every morning, he cleans his car and starts his work.",
+  "asr": "Every morning, he cleans his car and starts his work.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14592
+ },
+ {
+  "kind": "s",
+  "key": "5edc041e",
+  "text": "He drives people safely to different places.",
+  "asr": "He drives people safely to different places.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "b0c69ffc",
+  "text": "He often shares interesting city stories with passengers.",
+  "asr": "He often shares interesting city stories with passengers.",
+  "wer": 0.0,
+  "dur": 3.28,
+  "bytes": 16920
+ },
+ {
+  "kind": "s",
+  "key": "ae873df9",
+  "text": "He says, \"My car is a small moving home. I enjoy bringing warmth to every trip.\"",
+  "asr": "He says, my car is a small moving home. I enjoy bringing warmth to every trip.",
+  "wer": 0.0,
+  "dur": 4.94,
+  "bytes": 22272
+ },
+ {
+  "kind": "s",
+  "key": "42f5e997",
+  "text": "I think his job is important and great.",
+  "asr": "I think his job is important and great.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "3606abd8",
+  "text": "Every Minute Counts.",
+  "asr": "Every minute counts.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6192
+ },
+ {
+  "kind": "s",
+  "key": "6da4b0d7",
+  "text": "Time is special because you can never get it back once it's gone.",
+  "asr": "Time is special because you can never get it back once it's gone.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 17328
+ },
+ {
+  "kind": "s",
+  "key": "f14fcf8b",
+  "text": "Once a minute is gone, it's gone forever.",
+  "asr": "Once a minute is gone, it's gone forever.",
+  "wer": 0.0,
+  "dur": 2.46,
+  "bytes": 12048
+ },
+ {
+  "kind": "s",
+  "key": "035fc887",
+  "text": "If we waste time, we waste a little of our life.",
+  "asr": "If we waste time, we waste a little of our life.",
+  "wer": 0.0,
+  "dur": 2.78,
+  "bytes": 13560
+ },
+ {
+  "kind": "s",
+  "key": "c7473171",
+  "text": "That's why we must use time well.",
+  "asr": "That's why we must use time well.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9528
+ },
+ {
+  "kind": "s",
+  "key": "8b9d4e3c",
+  "text": "We use it to learn new things, help our family, and play with friends.",
+  "asr": "We use it to learn new things, help our family, and play with friends.",
+  "wer": 0.0,
+  "dur": 3.92,
+  "bytes": 18936
+ },
+ {
+  "kind": "s",
+  "key": "382fcfdb",
+  "text": "Making full use of our time is one key to building a happy and successful future.",
+  "asr": "Making full use of our time is one key to building a happy and successful future.",
+  "wer": 0.0,
+  "dur": 5.28,
+  "bytes": 24096
+ },
+ {
+  "kind": "s",
+  "key": "f4cbf544",
+  "text": "Two Winters in One Country.",
+  "asr": "two winters in one country.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 9024
+ },
+ {
+  "kind": "s",
+  "key": "ab8a3a63",
+  "text": "In Harbin, North China, winter is a white world.",
+  "asr": "In Harbin, North China, winter is a white world.",
+  "wer": 0.0,
+  "dur": 3.05,
+  "bytes": 14904
+ },
+ {
+  "kind": "s",
+  "key": "c78738e6",
+  "text": "Xiao Ming builds snowmen and enjoys the snow here.",
+  "asr": "Xiaoming builds snowmen and enjoys the snow here.",
+  "wer": 0.222,
+  "dur": 2.99,
+  "bytes": 14280
+ },
+ {
+  "kind": "s",
+  "key": "b379cb2f",
+  "text": "In Guangzhou, South China, winter is mild and green.",
+  "asr": "In Guangzhou, South China, winter is mild and green.",
+  "wer": 0.0,
+  "dur": 3.31,
+  "bytes": 15768
+ },
+ {
+  "kind": "s",
+  "key": "203276fb",
+  "text": "His cousin Lin Huan still plays basketball outside in a sweater.",
+  "asr": "His cousin, Lien Huan, still plays basketball outside in a sweater.",
+  "wer": 0.091,
+  "dur": 3.83,
+  "bytes": 18552
+ },
+ {
+  "kind": "s",
+  "key": "34d9df5f",
+  "text": "Xiao Ming sends Lin Huan a photo of a big snowman.",
+  "asr": "Xiaoming sends Lin Huan, a photo of a big snowman.",
+  "wer": 0.182,
+  "dur": 3.33,
+  "bytes": 15360
+ },
+ {
+  "kind": "s",
+  "key": "0121d947",
+  "text": "Lin Huan posts back a picture of sunny flowers.",
+  "asr": "Lean Juan posts back a picture of sunny flowers.",
+  "wer": 0.222,
+  "dur": 2.79,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "e9c50a28",
+  "text": "They laugh about their different winters, both loving their own.",
+  "asr": "They laugh about their different winters, both loving their own.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15480
+ },
+ {
+  "kind": "s",
+  "key": "7f5cad92",
+  "text": "A New Way of Travel.",
+  "asr": "A new way of travel.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6360
+ },
+ {
+  "kind": "s",
+  "key": "c7e1a08e",
+  "text": "Jinan's Yunba is a new sky train.",
+  "asr": "Jinan Xiongba is a new SkyTrain.",
+  "wer": 0.571,
+  "dur": 2.38,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "e0c58728",
+  "text": "It runs quietly over the streets.",
+  "asr": "It runs quietly over the streets.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9792
+ },
+ {
+  "kind": "s",
+  "key": "3f79291a",
+  "text": "The train is small, green, and electric.",
+  "asr": "The train is small, green, and electric.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 11424
+ },
+ {
+  "kind": "s",
+  "key": "02517ef0",
+  "text": "It passes many places like schools and parks.",
+  "asr": "It passes many places like schools and parks.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13272
+ },
+ {
+  "kind": "s",
+  "key": "da1f1966",
+  "text": "You can ride for as little as 2 yuan.",
+  "asr": "You can ride for as little as two you want.",
+  "wer": 0.222,
+  "dur": 2.13,
+  "bytes": 10656
+ },
+ {
+  "kind": "s",
+  "key": "014c6a6f",
+  "text": "It helps people travel quickly and see the city.",
+  "asr": "It helps people travel quickly and see the city.",
+  "wer": 0.0,
+  "dur": 2.79,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "759b2667",
+  "text": "Riding it is very fun!",
+  "asr": "Writing it is very fun.",
+  "wer": 0.2,
+  "dur": 1.49,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "8f67b595",
+  "text": "A: The school welcome party is coming, Lisa. Let's go shopping for it this afternoon!",
+  "asr": "A, the school welcome party is coming, Lisa. Let's go shopping for it this afternoon.",
+  "wer": 0.0,
+  "dur": 5.24,
+  "bytes": 24576
+ },
+ {
+  "kind": "s",
+  "key": "73dfbae3",
+  "text": "B: Great idea! What do we need to buy?",
+  "asr": "Be great idea, what do we need to buy?",
+  "wer": 0.111,
+  "dur": 2.39,
+  "bytes": 11208
+ },
+ {
+  "kind": "s",
+  "key": "7713dd88",
+  "text": "A: We need some nice lights, small toys and snacks.",
+  "asr": "A. We need some nice lights, small toys and snacks.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 15240
+ },
+ {
+  "kind": "s",
+  "key": "6c7b2696",
+  "text": "B: OK. Look, there's a party shop over there!",
+  "asr": "Be okay. Look, there's a party shop over there.",
+  "wer": 0.222,
+  "dur": 2.97,
+  "bytes": 13800
+ },
+ {
+  "kind": "s",
+  "key": "a8035497",
+  "text": "[At the shop].",
+  "asr": "at the shop.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4392
+ },
+ {
+  "kind": "s",
+  "key": "c652a6ce",
+  "text": "A: Wow, these lights look really good. What colour do you like?",
+  "asr": "A. Wow, these lights look really good. What color do you like?",
+  "wer": 0.083,
+  "dur": 3.45,
+  "bytes": 16128
+ },
+ {
+  "kind": "s",
+  "key": "f629b080",
+  "text": "B: I like the warm yellow and light pink ones. They'll make the party so nice and warm.",
+  "asr": "B. I like the warm yellow and light pink ones. They'll make the party so nice and warm.",
+  "wer": 0.0,
+  "dur": 5.22,
+  "bytes": 23688
+ },
+ {
+  "kind": "s",
+  "key": "3f97fbd9",
+  "text": "A: Good choice. How many should we buy?",
+  "asr": "A good choice. How many should we buy?",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 10968
+ },
+ {
+  "kind": "s",
+  "key": "2d5541b5",
+  "text": "B: We need about twenty.",
+  "asr": "B, we need about 20.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "4413e549",
+  "text": "A: That should be enough. And what snacks should we get?",
+  "asr": "A, that should be enough, and what snack should we get?",
+  "wer": 0.091,
+  "dur": 3.09,
+  "bytes": 14256
+ },
+ {
+  "kind": "s",
+  "key": "bed23c4b",
+  "text": "B: How about cakes and juice?",
+  "asr": "B. How about Cakes and Juice?",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "6627ca0a",
+  "text": "A: That sounds great. Oh, the price of cakes is a little high. Let's get some candies.",
+  "asr": "Hey, that sounds great. Oh, the price of cakes is a little high. Let's get some candies",
+  "wer": 0.059,
+  "dur": 5.2,
+  "bytes": 23880
+ },
+ {
+  "kind": "s",
+  "key": "cea27e72",
+  "text": "B: Sure. Let's go!",
+  "asr": "Be sure, let's go!",
+  "wer": 0.25,
+  "dur": 1.42,
+  "bytes": 6744
+ },
+ {
+  "kind": "s",
+  "key": "5f9a310a",
+  "text": "Billy is a school boy.",
+  "asr": "Billy is a schoolboy.",
+  "wer": 0.4,
+  "dur": 1.43,
+  "bytes": 6648
+ },
+ {
+  "kind": "s",
+  "key": "b0acba84",
+  "text": "One day, he sees some girls studying ballet in a club at school.",
+  "asr": "One day, he sees some girls studying ballet in a club at school.",
+  "wer": 0.0,
+  "dur": 3.59,
+  "bytes": 17112
+ },
+ {
+  "kind": "s",
+  "key": "5d83be33",
+  "text": "He loves it very much and wants to dance in the club.",
+  "asr": "He loves it very much and wants to dance in the club.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 14592
+ },
+ {
+  "kind": "s",
+  "key": "49507edd",
+  "text": "Then after school, he tells his dad about it excitedly.",
+  "asr": "Then after school, he tells his dad about it excitedly.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15576
+ },
+ {
+  "kind": "s",
+  "key": "cccfe05c",
+  "text": "But Dad says, \"Ballet isn't for boys.\"",
+  "asr": "But dad says ballet isn't for boys.",
+  "wer": 0.0,
+  "dur": 2.37,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "8ba2757f",
+  "text": "However, Billy doesn't think Dad is right and he thinks that boys can do it, too.",
+  "asr": "However, Billy doesn't think Dad is right, and he thinks that boys can do it too.",
+  "wer": 0.0,
+  "dur": 4.45,
+  "bytes": 20568
+ },
+ {
+  "kind": "s",
+  "key": "b0c820b5",
+  "text": "The next morning, he comes to the club and meets the ballet teacher, Miss Wilson.",
+  "asr": "The next morning, he comes to the club and meets the ballet teacher, Miss Wilson.",
+  "wer": 0.0,
+  "dur": 4.53,
+  "bytes": 21888
+ },
+ {
+  "kind": "s",
+  "key": "c65831d1",
+  "text": "\"Nice to meet you, Miss Wilson. I'm Billy and I really want to join the ballet club.\" Billy says.",
+  "asr": "Nice to meet you, Ms. Wilson. I'm Billy and I really want to join the Ballet Club.\" Billy says.",
+  "wer": 0.053,
+  "dur": 5.46,
+  "bytes": 25344
+ },
+ {
+  "kind": "s",
+  "key": "b04894ce",
+  "text": "\"Sure, Billy.\" Miss Wilson says.",
+  "asr": "Sure, Billy, Miss Wilson says.",
+  "wer": 0.0,
+  "dur": 2.13,
+  "bytes": 9480
+ },
+ {
+  "kind": "s",
+  "key": "523a31af",
+  "text": "\"We dance from four o'clock to six o'clock every afternoon. Come on.\"",
+  "asr": "We dance from four o'clock to six o'clock every afternoon. Come on.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 18600
+ },
+ {
+  "kind": "s",
+  "key": "1a5c2c5c",
+  "text": "\"Great!\" Billy says happily.",
+  "asr": "Great, Billy says happily.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 8784
+ },
+ {
+  "kind": "s",
+  "key": "0bb82915",
+  "text": "\"I can't wait. See you then, Miss Wilson.\"",
+  "asr": "I can't wait. See you then, Miss Wilson.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11664
+ },
+ {
+  "kind": "s",
+  "key": "2f5d9751",
+  "text": "From that day on, Billy dances in the club.",
+  "asr": "From that day on, Billy dances in the club.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "b23b97de",
+  "text": "Ballet is really not easy for Billy.",
+  "asr": "Ballet is really not easy for Billy.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 10320
+ },
+ {
+  "kind": "s",
+  "key": "a70ba028",
+  "text": "But he never gives up and practices hard every day.",
+  "asr": "But he never gives up and practices hard every day.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15984
+ },
+ {
+  "kind": "s",
+  "key": "4dfaa5c8",
+  "text": "After six months, the day of the school art festival comes.",
+  "asr": "After six months, the day of the school art festival comes.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 16200
+ },
+ {
+  "kind": "s",
+  "key": "a7cdd908",
+  "text": "All the parents come to school to watch it.",
+  "asr": "All the parents come to school to watch it.",
+  "wer": 0.0,
+  "dur": 2.13,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "f31810a7",
+  "text": "At the show, Billy's dad watches him dance ballet beautifully.",
+  "asr": "At the show, Billy's dad watches him dance ballet beautifully.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "2ab995fb",
+  "text": "At that time, he wants to tell Billy, \"I was wrong, Billy. Your great love for ballet and hard work show that you're right. Ballet isn't for girls only.\"",
+  "asr": "At that time, he wants to tell Billy, I was wrong, Billy. Your great love for ballet and hard work show that you're right. Ballet isn't for girls only.",
+  "wer": 0.0,
+  "dur": 9.09,
+  "bytes": 39720
+ },
+ {
+  "kind": "s",
+  "key": "5e50d760",
+  "text": "Dear William.",
+  "asr": "Dear William",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4536
+ },
+ {
+  "kind": "s",
+  "key": "d8cdcd1a",
+  "text": "I'm glad to tell you about my school life.",
+  "asr": "I'm glad to tell you about my school life.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "b859b84a",
+  "text": "We have many subjects, such as Chinese, math, English and history.",
+  "asr": "We have many subjects, such as Chinese, math, English, and history.",
+  "wer": 0.0,
+  "dur": 4.14,
+  "bytes": 20016
+ },
+ {
+  "kind": "s",
+  "key": "3a11888f",
+  "text": "My favorite subject is English because my teacher always makes her classes fun.",
+  "asr": "My favorite subject is English, because my teacher always makes her classes fun.",
+  "wer": 0.0,
+  "dur": 4.87,
+  "bytes": 22536
+ },
+ {
+  "kind": "s",
+  "key": "e19b9a7c",
+  "text": "Our school has many special activities.",
+  "asr": "Our school has many special activities.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "204da90f",
+  "text": "On Friday afternoons, we go to different clubs.",
+  "asr": "On Friday afternoons, we go to different clubs.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 14232
+ },
+ {
+  "kind": "s",
+  "key": "4187ac31",
+  "text": "I'm in the music club, and I often sing with my friends there.",
+  "asr": "I'm in the music club, and I often sing with my friends there.",
+  "wer": 0.0,
+  "dur": 3.31,
+  "bytes": 16008
+ },
+ {
+  "kind": "s",
+  "key": "13d47acb",
+  "text": "Every autumn, we also have a sports day.",
+  "asr": "Every autumn, we also have a sports day.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 12216
+ },
+ {
+  "kind": "s",
+  "key": "788096ee",
+  "text": "I enjoy my school life very much.",
+  "asr": "I enjoy my school life very much.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "ce2456d6",
+  "text": "It is busy but happy.",
+  "asr": "It is busy but happy.",
+  "wer": 0.0,
+  "dur": 1.52,
+  "bytes": 7152
+ },
+ {
+  "kind": "s",
+  "key": "5bacbaea",
+  "text": "My teachers are kind, and my classmates are friendly.",
+  "asr": "My teachers are kind and my classmates are friendly.",
+  "wer": 0.0,
+  "dur": 3.05,
+  "bytes": 14544
+ },
+ {
+  "kind": "s",
+  "key": "aad54a79",
+  "text": "I learn something new every day.",
+  "asr": "I learn something new every day.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "1440dc4c",
+  "text": "What about your school life?",
+  "asr": "What about your school life?",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7632
+ },
+ {
+  "kind": "s",
+  "key": "87d55828",
+  "text": "Please write back soon.",
+  "asr": "Please write back soon.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 6792
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
