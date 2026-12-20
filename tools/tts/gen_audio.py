@@ -209,10 +209,12 @@ def trim(a, thr_db=-45, pad_s=(0.06, 0.10)):
 def encode_mp3(a, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     pcm = (np.clip(a, -1, 1) * 32767).astype("<i2").tobytes()
+    tmp = f"{path}.{os.getpid()}.part"           # write to a temp file, then rename: a half-written MP3 never exists
     subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
                     "-c:a", "libmp3lame", "-q:a", "8", "-ar", str(SR), "-ac", "1",
-                    "-map_metadata", "-1", "-id3v2_version", "0", "-write_id3v1", "0", path],
+                    "-map_metadata", "-1", "-id3v2_version", "0", "-write_id3v1", "0", "-f", "mp3", tmp],
                    input=pcm, check=True)
+    os.replace(tmp, path)
 
 # ---------------------------------------------------------------- main
 def main():
