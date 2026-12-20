@@ -276,3 +276,11 @@
 | 269 | jn-7-math-a-licheng-fin-2026 | 数学 | 七年级 | 历城区 | 2026年1月济南市历城区七年级（上）期末数学真题卷（含官方参考答案） | https://www.xiaohongshu.com/discovery/item/6b1ca30b000000002a00c351 |
 | 270 | jn-7-math-a-zhangqiu-fin-2026 | 数学 | 七年级 | 章丘区 | 2026年1月济南市章丘区七年级（上）期末数学真题卷 | https://www.xiaohongshu.com/discovery/item/69869cb0000000000a02ead5 |
 | 271 | `jn-9-phy-a-tianqiao-mid-2025` | 物理 | 九年级 | 天桥区 | 2025年11月济南市天桥区九年级（上）期中物理真题卷（2025-2026学年） | https://v.douyin.com/m9GjCvtb_3w/ (https://www.douyin.com/note/7699687117546327305) |
+| 272 | `jn-9-phy-a-tianqiao-fin-2026` | 物理 | 九年级 | 天桥区 | 2026年1月济南市天桥区九年级（上）期末物理真题卷（2025-2026学年） | https://v.douyin.com/3NPra4m97cg/ / https://v.douyin.com/rehEiX79B9Q/ (https://www.douyin.com/note/7600305521698211770) |
+| 273 | `jn-8-phy-a-shizhong-mid-2026` | 物理 | 八年级 | 市中区 | 2026年11月济南市市中区八年级（上）期中物理真题卷（2026-2027学年） | https://www.xiaohongshu.com/discovery/item/6ae8611d000000003602af45 |
+| 274 | `jn-9-phy-b-shizhong-ym1-2025` | 物理 | 九年级 | 市中区 | 2025年4月济南市市中区九年级物理一模真题卷 | https://www.xiaohongshu.com/discovery/item/69b2230f00000000280099ae |
+| 275 | `jn-9-phy-b-huaiyin-ym1-2025` | 物理 | 九年级 | 槐荫区 | 2025年4月济南市槐荫区九年级物理一模真题卷 | https://www.xiaohongshu.com/discovery/item/69b607ca0000000022028d8d |
+| 276 | `jn-9-phy-b-lixia-ym2-2025` | 物理 | 九年级 | 历下区 | 2025年4月济南市历下区九年级物理二模真题卷 | https://www.xiaohongshu.com/discovery/item/69e0ec630000000022029627 |
+| 277 | `jn-9-phy-b-shizhong-ym2-2025` | 物理 | 九年级 | 市中区 | 2025年5月济南市市中区九年级物理二模真题卷 | https://www.xiaohongshu.com/discovery/item/6824b244000000002001f655 |
+| 278 | `jn-9-phy-b-gaoxin-ym2-2025` | 物理 | 九年级 | 高新区 | 2025年5月济南市高新区九年级物理二模真题卷 | https://www.xiaohongshu.com/discovery/item/69eaefaf0000000012029802 |
+| 279 | `jn-7-eng-a-licheng-fin-2026` | 英语 | 七年级 | 历城区 | 2026年1月济南市历城区七年级上学期期末英语真题 | https://www.xiaohongshu.com/discovery/item/6af928cd000000002500a485 |

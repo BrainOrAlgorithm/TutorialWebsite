@@ -529,3 +529,16 @@
 - **#269 2026.1 历城区七上期末数学（含官方答案）**：https://www.xiaohongshu.com/discovery/item/6b1ca30b000000002a00c351
 - **#270 2026.1 章丘区七上期末数学（达成2026.1七上期末数学7/7全满贯）**：https://www.xiaohongshu.com/discovery/item/69869cb0000000000a02ead5
 - **#271 2025.11 天桥区九上期中物理（2025-2026学年，4K 11页完整电子版）**：https://v.douyin.com/m9GjCvtb_3w/ (https://www.douyin.com/note/7699687117546327305)
+### Batch 7 物理专项 + 2025 一二模 + 2026.1 七上期末英语全满贯新增归档（#272–#279）
+- **#272 2026.1 天桥区九上期末物理（2025-2026学年，8页全卷+29幅超清图）**：https://v.douyin.com/3NPra4m97cg/ ｜ 同卷重复短链：https://v.douyin.com/rehEiX79B9Q/ (https://www.douyin.com/note/7600305521698211770)
+- **#273 2026.11 市中区八上期中物理（2026-2027学年，8页全卷+2页官方答案，27幅1:1原卷超清图）**：https://www.xiaohongshu.com/discovery/item/6ae8611d000000003602af45
+- **#274 2025.4 市中区九下物理一模（8页全卷+2页官方答案，33幅1:1原卷超清图）**：https://www.xiaohongshu.com/discovery/item/69b2230f00000000280099ae
+- **#275 2025.4 槐荫区九下物理一模（8页全卷+2页官方答案，26幅超清图）**：https://www.xiaohongshu.com/discovery/item/69b607ca0000000022028d8d
+- **#276 2025.4 历下区九下物理二模（LX 2025.4，8页全卷+3页官方答案，22幅1:1原卷超清图）**：https://www.xiaohongshu.com/discovery/item/69e0ec630000000022029627
+- **#277 2025.5 市中区九下物理二模（8页全彩高清原卷+逐题独立精析，35幅超清图）**：https://www.xiaohongshu.com/discovery/item/6824b244000000002001f655
+- **#278 2025.5 高新区九下物理二模（10页全彩原卷+3页官方答案，26幅1:1原卷超清图）**：https://www.xiaohongshu.com/discovery/item/69eaefaf0000000012029802
+- **#279 2026.1 历城区七上期末英语（达成2026.1七上期末英语7/7七区全满贯，10页原卷+官方答案，4幅1:1原卷插图）**：https://www.xiaohongshu.com/discovery/item/6af928cd000000002500a485
+- **排重 / 待补归档（未入库）**：
+  - 26.5.15 章丘二模物理（实核卷头为 2026 年章丘二模，与库内 #227 jn-9-phy-b-zhangqiu-ym2-2026 100% 同卷）：https://www.xiaohongshu.com/discovery/item/6a071a610000000035028d2d
+  - 2026.11 天桥区八上期中物理（第 1 页 Q1/Q3/Q4 被封面贴纸遮挡，第 2–8 页与 3 页官方答案已高清存底，待补干净第 1 页）：https://v.douyin.com/cQw47RbNOFg/ (https://www.douyin.com/note/7703832000596263142)
+  - 2026.1 章丘区九上期末物理（待人工完成抖音验证）：https://v.douyin.com/AYPKMnE88V4/
