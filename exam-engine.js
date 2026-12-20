@@ -190,7 +190,7 @@
       <li class="ms-kn"><span class="ms-kn-name">${T(k.name)}</span><span class="ms-kn-body">${T(k.content)}</span></li>`).join("");
     const figs = list(s.figures).map((f) => `
       <figure class="ms-fig">
-        <div class="ms-fig-svg">${sanitizeSolutionSvg(f.svg)}</div>
+        <div class="ms-fig-svg" data-zoom-sol data-zoom-title="第 ${escapeHTML(q.num)} 题解题图（可放大、拖动查看）" title="点击放大查看解题图">${sanitizeSolutionSvg(f.svg)}</div>
         ${list(f.legend).length ? `<ul class="ms-legend">${list(f.legend).map((l) => `
           <li><span class="ms-swatch ms-sw-${escapeHTML(l.style || "dash")}" style="--c:${escapeHTML(/^#[0-9a-f]{3,8}$/i.test(l.color || "") ? l.color : "#e11d48")}"></span><span>${T(l.label)}</span></li>`).join("")}
         </ul>` : ""}
@@ -862,8 +862,8 @@
     panel.style.top = `${top}px`;
   }
 
-  function openZoomModal(visualId, title, triggerEl) {
-    const svg = getIllustrationSVG(visualId);
+  function openZoomModal(visualId, title, triggerEl, rawHTML) {
+    const svg = rawHTML || getIllustrationSVG(visualId);
     const modal = document.getElementById("imgZoomModal");
     const body = document.getElementById("imgZoomBody");
     const heading = document.getElementById("imgZoomTitle");
@@ -2802,6 +2802,12 @@
       if (toggleAllAna) {
         engineState.showAllHandouts = !engineState.showAllHandouts;
         renderExamWorkspace();
+        return;
+      }
+
+      const zoomSol = e.target.closest("[data-zoom-sol]");
+      if (zoomSol) {
+        openZoomModal("", zoomSol.dataset.zoomTitle, zoomSol, zoomSol.innerHTML);
         return;
       }
 
