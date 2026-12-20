@@ -1,0 +1,3080 @@
+[
+ {
+  "kind": "w",
+  "key": "be-talented-in",
+  "text": "be talented in.",
+  "asr": "Next word, be talented in.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "study-abroad",
+  "text": "study abroad.",
+  "asr": "Next word, study abroad.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "cancel",
+  "text": "cancel.",
+  "asr": "Next word, cancel.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "bow",
+  "text": "bow.",
+  "asr": "Next word, bow.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2328
+ },
+ {
+  "kind": "w",
+  "key": "set-out",
+  "text": "set out.",
+  "asr": "Next word. Set out.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "make-full-use-of",
+  "text": "make full use of.",
+  "asr": "Next word, make full use of.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5976
+ },
+ {
+  "kind": "w",
+  "key": "be-expected-to",
+  "text": "be expected to.",
+  "asr": "Next word. Be expected to.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "self-study-room",
+  "text": "self-study room.",
+  "asr": "Next word, self-study room.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "student-id",
+  "text": "student ID.",
+  "asr": "Next word, student ID.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5976
+ },
+ {
+  "kind": "w",
+  "key": "library-card",
+  "text": "library card.",
+  "asr": "Next word, library card.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "call-for",
+  "text": "call for.",
+  "asr": "Next word, call for.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "audition",
+  "text": "audition.",
+  "asr": "Next word, audition.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "critter",
+  "text": "critter.",
+  "asr": "Next word, critter.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "ice-skates",
+  "text": "ice skates.",
+  "asr": "Next word, ice skates.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "director",
+  "text": "director.",
+  "asr": "Next word, director.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "snail",
+  "text": "snail.",
+  "asr": "Next word, snail.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "goose",
+  "text": "goose.",
+  "asr": "Next word, goose.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "set-design",
+  "text": "set design.",
+  "asr": "Next word, set design.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "background",
+  "text": "background.",
+  "asr": "Next word, background.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "umbrella",
+  "text": "umbrella.",
+  "asr": "Next word, umbrella.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "glove",
+  "text": "glove.",
+  "asr": "Next word. Glove.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "on-stage",
+  "text": "on stage.",
+  "asr": "Next word, on stage.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "cocoa",
+  "text": "cocoa.",
+  "asr": "Next word, cocoa.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "final",
+  "text": "final.",
+  "asr": "Next word. Final.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "birthmark",
+  "text": "birthmark.",
+  "asr": "Next word, birthmark.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "colour",
+  "text": "colour.",
+  "asr": "Next word, color.",
+  "wer": 1.0,
+  "dur": 0.6,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "strawberry",
+  "text": "strawberry.",
+  "asr": "Next word, strawberry.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "feel-sb-doing-sth",
+  "text": "feel somebody doing something.",
+  "asr": "Next word. Feel somebody doing something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8352
+ },
+ {
+  "kind": "w",
+  "key": "secretly",
+  "text": "secretly.",
+  "asr": "Next word. Secretly.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "look-away",
+  "text": "look away.",
+  "asr": "Next word, look away.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "disaster",
+  "text": "disaster.",
+  "asr": "Next word, disaster.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "cloudy",
+  "text": "cloudy.",
+  "asr": "Next word, Cloudy.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "right",
+  "text": "right.",
+  "asr": "Next word. Write.",
+  "wer": 1.0,
+  "dur": 0.59,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "fill",
+  "text": "fill.",
+  "asr": "Next word, fill.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "rose",
+  "text": "rose.",
+  "asr": "Next word, rose.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "meet",
+  "text": "meet.",
+  "asr": "Next word, meet.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "smiling",
+  "text": "smiling.",
+  "asr": "Next word, smiling.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "sunny",
+  "text": "sunny.",
+  "asr": "Next word, sunny.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "turn-away",
+  "text": "turn away.",
+  "asr": "Next word, turn away.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "anyway",
+  "text": "anyway.",
+  "asr": "Next word, anyway.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "wetland",
+  "text": "wetland.",
+  "asr": "Next word. Wetland.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "fall-on",
+  "text": "fall on.",
+  "asr": "Next word, fall on.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "theme",
+  "text": "theme.",
+  "asr": "Next word, theme.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "present",
+  "text": "present.",
+  "asr": "Next word, present.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "either-or",
+  "text": "either something or.",
+  "asr": "Next word. Either something or...",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "surface",
+  "text": "surface.",
+  "asr": "Next word, surface.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "a-large-number-of",
+  "text": "a large number of.",
+  "asr": "Next word, a large number of.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
+  "key": "along-with",
+  "text": "along with.",
+  "asr": "Next word, along with...",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "ecosystem",
+  "text": "ecosystem.",
+  "asr": "Next word, ecosystem.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "type",
+  "text": "type.",
+  "asr": "Next word. Type.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2592
+ },
+ {
+  "kind": "w",
+  "key": "sponge",
+  "text": "sponge.",
+  "asr": "Next word, sponge.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "take-in",
+  "text": "take in.",
+  "asr": "Next word, take in.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "carbon",
+  "text": "carbon.",
+  "asr": "Next word, carbon.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "gas",
+  "text": "gas.",
+  "asr": "Next word, gas.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "mud",
+  "text": "mud.",
+  "asr": "Next word, mud.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "greenhouse-effect",
+  "text": "greenhouse effect.",
+  "asr": "Next word, greenhouse effect.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "water-cycle",
+  "text": "water cycle.",
+  "asr": "Next word, water cycle.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "heavy-rainfall",
+  "text": "heavy rainfall.",
+  "asr": "Next word, heavy rainfall.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5424
+ },
+ {
+  "kind": "w",
+  "key": "flood",
+  "text": "flood.",
+  "asr": "Next word, flood.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "downstream",
+  "text": "downstream.",
+  "asr": "Next word. Downstream.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "unfortunately",
+  "text": "unfortunately.",
+  "asr": "Next word, unfortunately.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "nearly",
+  "text": "nearly.",
+  "asr": "Next word, nearly.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "climate-change",
+  "text": "climate change.",
+  "asr": "Next word, climate change.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "take-actions",
+  "text": "take actions.",
+  "asr": "Next word, take actions.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "just-like-this",
+  "text": "just like this.",
+  "asr": "Next word, just like this.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "surely",
+  "text": "surely.",
+  "asr": "Next word, surely.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "stupid",
+  "text": "stupid.",
+  "asr": "Next word, stupid.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "awake",
+  "text": "awake.",
+  "asr": "Next word, awake.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "say-no-to",
+  "text": "say no to.",
+  "asr": "Next word. Say no to.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "recommendation",
+  "text": "recommendation.",
+  "asr": "Next word, recommendation.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "unveil",
+  "text": "unveil.",
+  "asr": "Next word. Unveil.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "preference",
+  "text": "preference.",
+  "asr": "Next word, preference.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "meet-one-s-needs",
+  "text": "meet one's needs.",
+  "asr": "Next word, meet one's needs.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "it-s-time-to-do-sth",
+  "text": "It's time to do something.",
+  "asr": "Next word. It's time to do something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
+  "key": "narrow",
+  "text": "narrow.",
+  "asr": "Next word. Narrow.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "information-cocoon",
+  "text": "information cocoon.",
+  "asr": "Next word, information cocoon.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
+  "key": "believe-it-or-not",
+  "text": "believe it or not.",
+  "asr": "Next word, believe it or not.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "unlock",
+  "text": "unlock.",
+  "asr": "Next word, unlock.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "totally",
+  "text": "totally.",
+  "asr": "Next word, totally.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "lose-patience",
+  "text": "lose patience.",
+  "asr": "Next word, lose patience.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "entertainment",
+  "text": "entertainment.",
+  "asr": "Next word, entertainment.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "be-patient-with",
+  "text": "be patient with.",
+  "asr": "Next word, be patient with.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "negative",
+  "text": "negative.",
+  "asr": "Next word, negative.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "label-as",
+  "text": "label something as something.",
+  "asr": "Next word, label something as something.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "opposite",
+  "text": "opposite.",
+  "asr": "Next word. Opposite.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "regretful",
+  "text": "regretful.",
+  "asr": "Next word, regretful.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "hate",
+  "text": "hate.",
+  "asr": "next word hate",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2760
+ },
+ {
+  "kind": "w",
+  "key": "bit-by-bit",
+  "text": "bit by bit.",
+  "asr": "Next word, bit by bit.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "without-realizing-it",
+  "text": "without realizing it.",
+  "asr": "Next word, without realizing it.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
+  "key": "entertain",
+  "text": "entertain.",
+  "asr": "Next word. Entertain.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "from-time-to-time",
+  "text": "from time to time.",
+  "asr": "Next word, from time to time.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "healthy",
+  "text": "healthy.",
+  "asr": "Next word, healthy.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "take-a-walk",
+  "text": "take a walk.",
+  "asr": "Next word, take a walk.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "diary",
+  "text": "diary.",
+  "asr": "Next word, diary.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "trusted",
+  "text": "trusted.",
+  "asr": "Next word. Trusted.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "emotion",
+  "text": "emotion.",
+  "asr": "Next word, emotion.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "out-loud",
+  "text": "out loud.",
+  "asr": "Next word, out loud.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "the-last-minute",
+  "text": "the last minute.",
+  "asr": "Next word, the last minute.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "this-way",
+  "text": "this way.",
+  "asr": "Next word. This way.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "whether-or",
+  "text": "whether something or.",
+  "asr": "Next word, whether something or.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "be-perfect-for",
+  "text": "be perfect for.",
+  "asr": "Next word, be perfect for.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "in-short",
+  "text": "in short.",
+  "asr": "Next word, in short.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "ink-painting",
+  "text": "ink painting.",
+  "asr": "Next word, ink painting.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "peony",
+  "text": "peony.",
+  "asr": "Next word, peony.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "art",
+  "text": "art.",
+  "asr": "Next word, art.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-sth-n",
+  "text": "call somebody.",
+  "asr": "Next word, call somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "market",
+  "text": "market.",
+  "asr": "Next word, market.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "lucky-you",
+  "text": "Lucky you!",
+  "asr": "Next word. Lucky you.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "pink",
+  "text": "pink.",
+  "asr": "Next word, pink.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-to-sp",
+  "text": "take somebody to sp.",
+  "asr": "Next word, take somebody to S.B.",
+  "wer": 0.5,
+  "dur": 1.34,
+  "bytes": 7320
+ },
+ {
+  "kind": "w",
+  "key": "good-luck",
+  "text": "good luck.",
+  "asr": "Next word, good luck.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "the-king-of-flowers",
+  "text": "the king of flowers.",
+  "asr": "Next word, the king of flowers.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 6336
+ },
+ {
+  "kind": "w",
+  "key": "art-market",
+  "text": "art market.",
+  "asr": "Next word, art market.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "newspaper",
+  "text": "newspaper.",
+  "asr": "Next word, newspaper.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "primary-school",
+  "text": "primary school.",
+  "asr": "Next word, primary school.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "what-it-was-like",
+  "text": "what it was like.",
+  "asr": "Next word, what it was like.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "health",
+  "text": "health.",
+  "asr": "Next word, health.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "field-trip",
+  "text": "field trip.",
+  "asr": "Next word, field trip.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "post-office",
+  "text": "post office.",
+  "asr": "Next word, post office.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "in-pairs",
+  "text": "in pairs.",
+  "asr": "Next word, in pairs.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "hold-hands",
+  "text": "hold hands.",
+  "asr": "Next word. Hold hands.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "deep-inside",
+  "text": "deep inside.",
+  "asr": "Next word, deep inside.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "sadness",
+  "text": "sadness.",
+  "asr": "Next word, sadness.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "move-away",
+  "text": "move away.",
+  "asr": "Next word, move away.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "lose-touch",
+  "text": "lose touch.",
+  "asr": "Next word, lose touch.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "the-ups-and-downs",
+  "text": "the ups and downs.",
+  "asr": "Next word, the ups and downs.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "sadly",
+  "text": "sadly.",
+  "asr": "Next word. Sadly.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "life-long",
+  "text": "life-long.",
+  "asr": "Next word, lifelong.",
+  "wer": 1.0,
+  "dur": 0.81,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "take-one-s-life",
+  "text": "take one's life.",
+  "asr": "Next word, take one's life.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "an-act-of-kindness",
+  "text": "an act of kindness.",
+  "asr": "Next word, an act of kindness.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6432
+ },
+ {
+  "kind": "w",
+  "key": "light-up",
+  "text": "light up.",
+  "asr": "Next word, light up.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "true",
+  "text": "true.",
+  "asr": "Next word. True.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "thankful",
+  "text": "thankful.",
+  "asr": "Next word, thankful.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "be-kind-to",
+  "text": "be kind to.",
+  "asr": "Next word. Be kind to.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "bring-into",
+  "text": "bring something into something.",
+  "asr": "Next word, bring something into something.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7584
+ },
+ {
+  "kind": "w",
+  "key": "technician",
+  "text": "technician.",
+  "asr": "Next word, technician.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "workshop",
+  "text": "workshop.",
+  "asr": "Next word, workshop.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "be-well-known-for",
+  "text": "be well-known for.",
+  "asr": "Next word, be well known for.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "at-the-age-of",
+  "text": "at the age of.",
+  "asr": "Next word, at the age of.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "invite_v",
+  "text": "invite.",
+  "asr": "Next word. Invite.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "gallery",
+  "text": "gallery.",
+  "asr": "Next word, gallery.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "copy",
+  "text": "copy.",
+  "asr": "Next word, copy.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "original",
+  "text": "original.",
+  "asr": "Next word, original.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "pottery",
+  "text": "pottery.",
+  "asr": "Next word, pottery.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "maker",
+  "text": "maker.",
+  "asr": "Next word, maker.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "up-to-now",
+  "text": "up to now.",
+  "asr": "Next word. Up to now.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "make-contributions-to",
+  "text": "make contributions to.",
+  "asr": "Next word, make contributions to.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7608
+ },
+ {
+  "kind": "w",
+  "key": "be-honored-as",
+  "text": "be honored as.",
+  "asr": "Next word, be honored as",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "honor",
+  "text": "honor.",
+  "asr": "Next word, honor.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "be-considered",
+  "text": "be considered.",
+  "asr": "Next word, be considered.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "one-of-the-greatest",
+  "text": "one of the greatest.",
+  "asr": "Next word, one of the greatest.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "hard-work",
+  "text": "hard work.",
+  "asr": "Next word, hard work.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "zisha-art",
+  "text": "Zisha art.",
+  "asr": "Next word, Zisha art.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "invite",
+  "text": "invite.",
+  "asr": "Next word. Invite.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "contribution",
+  "text": "contribution.",
+  "asr": "Next word, contribution.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "hamburger-burger",
+  "text": "hamburger.",
+  "asr": "Next word, hamburger.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "dumpling",
+  "text": "dumpling.",
+  "asr": "Next word, dumpling.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "3d-glasses-3d",
+  "text": "3D glasses 3D.",
+  "asr": "Next word, 3D Glasses 3D.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8496
+ },
+ {
+  "kind": "w",
+  "key": "toy-car",
+  "text": "toy car.",
+  "asr": "Next word. Toy car.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "dress",
+  "text": "dress.",
+  "asr": "Next word, dress.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "save-the-earth",
+  "text": "save the earth.",
+  "asr": "Next word, save the Earth.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "iced",
+  "text": "iced.",
+  "asr": "Next word, iced.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "stomach",
+  "text": "stomach.",
+  "asr": "Next word, stomach.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "grandparent",
+  "text": "grandparent.",
+  "asr": "Next word, grandparent.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "suggestion",
+  "text": "suggestion.",
+  "asr": "Next word, suggestion.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "diet",
+  "text": "diet.",
+  "asr": "Next word, diet.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "vegetable",
+  "text": "vegetable.",
+  "asr": "Next word, vegetable.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "one-the-other",
+  "text": "one something the other.",
+  "asr": "Next word, one something the other.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6432
+ },
+ {
+  "kind": "w",
+  "key": "go-to-bed",
+  "text": "go to bed.",
+  "asr": "Next word. Go to bed.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "sleep",
+  "text": "sleep.",
+  "asr": "Next word, sleep.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "way-of-life",
+  "text": "way of life.",
+  "asr": "Next word, way of life.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "iced-drink",
+  "text": "iced drink.",
+  "asr": "Next word, ice drink.",
+  "wer": 0.5,
+  "dur": 0.8,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "baduanjin",
+  "text": "baduanjin.",
+  "asr": "Next word, BatuEngine.",
+  "wer": 1.0,
+  "dur": 0.94,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "a-balanced-diet",
+  "text": "a balanced diet.",
+  "asr": "Next word, a balanced diet.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "get-enough-sleep",
+  "text": "get enough sleep.",
+  "asr": "Next word, get enough sleep.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "keep-a-balanced-diet",
+  "text": "keep a balanced diet.",
+  "asr": "Next word. Keep a balanced diet.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
+  "key": "be-sure-that",
+  "text": "be sure that.",
+  "asr": "Next word. Be sure that.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4560
+ },
+ {
+  "kind": "s",
+  "key": "67807f5a",
+  "text": "THE SCHOOL PLAY.",
+  "asr": "The School Play",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5088
+ },
+ {
+  "kind": "s",
+  "key": "a5bff72f",
+  "text": "Calling all students for auditions!",
+  "asr": "Calling all students for auditions.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "138f88f5",
+  "text": "Critters on Ice! is about animals and ice skates.",
+  "asr": "Critters on Ice is about animals and ice skates.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14256
+ },
+ {
+  "kind": "s",
+  "key": "13c038b5",
+  "text": "The writer and director is our drama teacher, Ms Ann Core.",
+  "asr": "The writer and director is our drama teacher, M.S. Anne Kaur.",
+  "wer": 0.364,
+  "dur": 3.6,
+  "bytes": 17520
+ },
+ {
+  "kind": "s",
+  "key": "68ecac82",
+  "text": "Actors are needed for the following roles:.",
+  "asr": "Actors are needed for the following roles.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11328
+ },
+ {
+  "kind": "s",
+  "key": "f2dfe8ec",
+  "text": "Richard, the slow rabbit.",
+  "asr": "Richard the Slow Rabbit",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "381b802f",
+  "text": "Flora, the fast snail.",
+  "asr": "Flora the Fast Snail.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7320
+ },
+ {
+  "kind": "s",
+  "key": "0f91e8d3",
+  "text": "James, the serious goose.",
+  "asr": "James the Serious Goose.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "2f9c1f60",
+  "text": "Tim, the smart horse.",
+  "asr": "Tim the smart horse.",
+  "wer": 0.0,
+  "dur": 1.43,
+  "bytes": 6864
+ },
+ {
+  "kind": "s",
+  "key": "db32281c",
+  "text": "Not an actor? We also need:.",
+  "asr": "Not an actor. We also need.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 9480
+ },
+ {
+  "kind": "s",
+  "key": "6676e84d",
+  "text": "Set Design: Someone to draw fun winter backgrounds.",
+  "asr": "Set design, someone to draw fun winter backgrounds.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "7062b5d0",
+  "text": "He or she must also prepare things, such as umbrellas, gloves, and ice skates to use in the play.",
+  "asr": "He or she must also prepare things, such as umbrellas, gloves, and ice skates to use in the play.",
+  "wer": 0.0,
+  "dur": 6.08,
+  "bytes": 29040
+ },
+ {
+  "kind": "s",
+  "key": "b1df311b",
+  "text": "Light: Someone to make the actors \"shine\" on stage.",
+  "asr": "Light someone to make the actors shine on stage.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 14760
+ },
+ {
+  "kind": "s",
+  "key": "0a1871e8",
+  "text": "Green and blue lights follow each animal.",
+  "asr": "Green and blue lights follow each animal.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "773144f7",
+  "text": "Sound: Someone to make sure every word is heard.",
+  "asr": "Sound, someone to make sure every word is heard.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "9ab4c920",
+  "text": "Auditions are on May 27, at three thirty in the gym.",
+  "asr": "Auditions are on May 27, at 3.30 in the gym.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "50fcb163",
+  "text": "Hot cocoa will be served.",
+  "asr": "Hot cocoa will be served.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 7680
+ },
+ {
+  "kind": "s",
+  "key": "b5044c66",
+  "text": "Final role choices will be posted before June 6.",
+  "asr": "Final Role Choices will be posted before June 6.",
+  "wer": 0.0,
+  "dur": 3.4,
+  "bytes": 16032
+ },
+ {
+  "kind": "s",
+  "key": "e7670412",
+  "text": "Don't miss this chance!",
+  "asr": "Don't miss this chance.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6648
+ },
+ {
+  "kind": "s",
+  "key": "76f07876",
+  "text": "I suppose everyone has something they don't like about themselves.",
+  "asr": "I suppose everyone has something they don't like about themselves.",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16368
+ },
+ {
+  "kind": "s",
+  "key": "bd95c422",
+  "text": "For me, it's the birthmark on my face.",
+  "asr": "For me, it's the birthmark on my face.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "828414e8",
+  "text": "It was bright red, the colour of a strawberry.",
+  "asr": "It was bright red, the color of a strawberry.",
+  "wer": 0.111,
+  "dur": 2.57,
+  "bytes": 12048
+ },
+ {
+  "kind": "s",
+  "key": "184b3f3c",
+  "text": "Sometimes I felt people secretly looking at my face.",
+  "asr": "Sometimes, I felt people secretly looking at my face.",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 15576
+ },
+ {
+  "kind": "s",
+  "key": "4c2c7e01",
+  "text": "But when I turned my head, they looked away.",
+  "asr": "But when I turned my head, they looked away.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 10944
+ },
+ {
+  "kind": "s",
+  "key": "78ecb8e1",
+  "text": "On crowded buses and trains, it felt just like a disaster.",
+  "asr": "On crowded buses and trains, it felt just like a disaster.",
+  "wer": 0.0,
+  "dur": 3.83,
+  "bytes": 17856
+ },
+ {
+  "kind": "s",
+  "key": "a342c88f",
+  "text": "With so many people around me, my birthmark burnt red hot.",
+  "asr": "With so many people around me, my birthmark burnt red hot.",
+  "wer": 0.0,
+  "dur": 3.61,
+  "bytes": 16584
+ },
+ {
+  "kind": "s",
+  "key": "44e7d6fb",
+  "text": "Therefore, I always kept my hair long to cover it until that day.",
+  "asr": "Therefore, I always kept my hair long to cover it until that day.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 17928
+ },
+ {
+  "kind": "s",
+  "key": "4d23afc4",
+  "text": "It was a cloudy morning.",
+  "asr": "It was a cloudy morning.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6768
+ },
+ {
+  "kind": "s",
+  "key": "c971e200",
+  "text": "A new student named Maddie arrived in our class.",
+  "asr": "A new student named Maddie arrived in our class.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "3cfbb0d3",
+  "text": "She sat right beside me.",
+  "asr": "She sat right beside me.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7200
+ },
+ {
+  "kind": "s",
+  "key": "e8b7d1e6",
+  "text": "Instead of looking away, Maddie studied my face.",
+  "asr": "Instead of looking away, Maddie studied my face.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "44041642",
+  "text": "This made me so nervous.",
+  "asr": "This made me so nervous.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7632
+ },
+ {
+  "kind": "s",
+  "key": "62c9a456",
+  "text": "Clouds came through the window and filled my heart.",
+  "asr": "Clouds came through the window and filled my heart.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12144
+ },
+ {
+  "kind": "s",
+  "key": "79e939e3",
+  "text": "Suddenly, she said something I would never forget.",
+  "asr": "Suddenly, she said something I would never forget.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13104
+ },
+ {
+  "kind": "s",
+  "key": "b67a37ac",
+  "text": "\"Sally, right?\" she said.",
+  "asr": "Sally Wright, she said.",
+  "wer": 0.25,
+  "dur": 1.64,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "6d2f2322",
+  "text": "\"You have a red rose on your face. How beautiful!\"",
+  "asr": "You have a red rose on your face. How beautiful.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 13032
+ },
+ {
+  "kind": "s",
+  "key": "cfa9cd00",
+  "text": "I looked up and met her smiling eyes.",
+  "asr": "I looked up and met her smiling eyes.",
+  "wer": 0.0,
+  "dur": 2.03,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "2836cdd7",
+  "text": "Although I only replied \"thank you\", it turned sunny in my heart.",
+  "asr": "Although I only replied, thank you, it turned sunny in my heart.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 16416
+ },
+ {
+  "kind": "s",
+  "key": "47ee3eed",
+  "text": "When I got home, I rushed to the bathroom and looked in the mirror.",
+  "asr": "When I got home, I rushed to the bathroom and looked in the mirror.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16272
+ },
+ {
+  "kind": "s",
+  "key": "3e6078ef",
+  "text": "For the first time, I could look at my birthmark without quickly turning away.",
+  "asr": "For the first time, I could look at my birthmark without quickly turning away.",
+  "wer": 0.0,
+  "dur": 4.19,
+  "bytes": 19704
+ },
+ {
+  "kind": "s",
+  "key": "3541bf37",
+  "text": "The shape of it was truly like a flower.",
+  "asr": "The shape of it was truly like a flower.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "f64ebbc5",
+  "text": "The next day, to my surprise, Maddie painted a red rose on her own face!",
+  "asr": "The next day, to my surprise, Maddie painted a red rose on her own face.",
+  "wer": 0.0,
+  "dur": 4.34,
+  "bytes": 21048
+ },
+ {
+  "kind": "s",
+  "key": "09a13827",
+  "text": "I haven't told Maddie the whole story yet.",
+  "asr": "I haven't told Maddie the whole story yet.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10680
+ },
+ {
+  "kind": "s",
+  "key": "7db1e442",
+  "text": "Anyway, she has changed me.",
+  "asr": "Anyway, she has changed me.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "2ef54631",
+  "text": "I have already learnt that I am what I am.",
+  "asr": "I have already learnt that I am what I am.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 9936
+ },
+ {
+  "kind": "s",
+  "key": "92c5127c",
+  "text": "Everyone has something special and different, that is what is interesting.",
+  "asr": "Everyone has something special and different. That is what is interesting.",
+  "wer": 0.0,
+  "dur": 3.9,
+  "bytes": 19272
+ },
+ {
+  "kind": "s",
+  "key": "a59207bf",
+  "text": "Do you know World Wetlands Day?",
+  "asr": "Do you know World Wetlands Day?",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "5e3eeda1",
+  "text": "It falls on February 2nd every year and we welcomed the 29th World Wetlands Day last year, with the theme, Protecting Wetlands for Our Common Future.",
+  "asr": "It falls on February 2nd, every year, and we welcomed the 29th World Wetlands Day last year, with the theme, protecting wetlands for our common future.",
+  "wer": 0.0,
+  "dur": 10.09,
+  "bytes": 46296
+ },
+ {
+  "kind": "s",
+  "key": "65fdc9d6",
+  "text": "Wetlands are areas where water covers the soil or is present either at or near the surface of the soil for different periods during the year.",
+  "asr": "Wetlands are areas where water covers the soil or is present either at or near the surface of the soil for different periods during the year.",
+  "wer": 0.0,
+  "dur": 8.5,
+  "bytes": 38760
+ },
+ {
+  "kind": "s",
+  "key": "e94c03b6",
+  "text": "They are really important for a large number of reasons that you might not realize.",
+  "asr": "They are really important for a large number of reasons that you might not realize.",
+  "wer": 0.0,
+  "dur": 4.7,
+  "bytes": 22896
+ },
+ {
+  "kind": "s",
+  "key": "6aa829ce",
+  "text": "Wetlands, along with oceans and forests, are known as the three major ecosystems of the Earth.",
+  "asr": "Wetlands, along with oceans and forests, are known as the three major ecosystems of the Earth.",
+  "wer": 0.0,
+  "dur": 6.02,
+  "bytes": 29064
+ },
+ {
+  "kind": "s",
+  "key": "63c68448",
+  "text": "There are different types of wetlands.",
+  "asr": "There are different types of wetlands.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8784
+ },
+ {
+  "kind": "s",
+  "key": "7a529b5a",
+  "text": "We have got things like rivers, pools and lakes.",
+  "asr": "We have got things like rivers, pools, and lakes.",
+  "wer": 0.0,
+  "dur": 2.78,
+  "bytes": 13512
+ },
+ {
+  "kind": "s",
+  "key": "78afa0be",
+  "text": "And wetlands support different kinds of wildlife.",
+  "asr": "and wetlands support different kinds of wildlife.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13488
+ },
+ {
+  "kind": "s",
+  "key": "6aca0e8b",
+  "text": "As a matter of fact, 50% of the world's plants and animals depend on wetlands.",
+  "asr": "As a matter of fact, 50% of the world's plants and animals depend on wetlands.",
+  "wer": 0.0,
+  "dur": 5.19,
+  "bytes": 24432
+ },
+ {
+  "kind": "s",
+  "key": "5cfcf8e8",
+  "text": "Wetlands act like sponges, taking in water and also carbon from the air.",
+  "asr": "Wetlands act like sponges, taking in water and also carbon from the air.",
+  "wer": 0.0,
+  "dur": 4.57,
+  "bytes": 21648
+ },
+ {
+  "kind": "s",
+  "key": "9072e24c",
+  "text": "The plants in wetlands take in climate-changing gases as they grow.",
+  "asr": "The plants and wetlands take in climate changing gases as they grow.",
+  "wer": 0.083,
+  "dur": 4.04,
+  "bytes": 19056
+ },
+ {
+  "kind": "s",
+  "key": "929f9a91",
+  "text": "Then when the plants die, they sink into mud, catching carbon instead of letting it all return to the air.",
+  "asr": "Then when the plants die, they sink into mud, catching carbon instead of letting it all return to the air.",
+  "wer": 0.0,
+  "dur": 6.19,
+  "bytes": 28080
+ },
+ {
+  "kind": "s",
+  "key": "5ad25ee4",
+  "text": "This can help to reduce the greenhouse effect.",
+  "asr": "This can help to reduce the greenhouse effect.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12048
+ },
+ {
+  "kind": "s",
+  "key": "2f12258a",
+  "text": "Wetlands also play an important role in the water cycle.",
+  "asr": "Wetlands also play an important role in the water cycle.",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 16488
+ },
+ {
+  "kind": "s",
+  "key": "111ea142",
+  "text": "They can store lots of water during heavy rainfall, reducing floods in downstream areas.",
+  "asr": "They can store lots of water during heavy rainfall, reducing floods in downstream areas.",
+  "wer": 0.0,
+  "dur": 5.43,
+  "bytes": 25416
+ },
+ {
+  "kind": "s",
+  "key": "77828e24",
+  "text": "Then the water will flow back into rivers and streams slowly.",
+  "asr": "Then the water will flow back into rivers and stream slowly.",
+  "wer": 0.091,
+  "dur": 3.44,
+  "bytes": 16560
+ },
+ {
+  "kind": "s",
+  "key": "eabe8b80",
+  "text": "Unfortunately, we have actually lost nearly 90% of the wetlands in the last 100 years, three times faster than forests.",
+  "asr": "Unfortunately, we have actually lost nearly 90% of the wetlands in the last 100 years, three times faster than forests.",
+  "wer": 0.0,
+  "dur": 8.61,
+  "bytes": 40488
+ },
+ {
+  "kind": "s",
+  "key": "5e2bf8c5",
+  "text": "Do you know why?",
+  "asr": "Do you know why?",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4752
+ },
+ {
+  "kind": "s",
+  "key": "9b0a794c",
+  "text": "It's things like pollution, climate change and human activities.",
+  "asr": "It's things like pollution, climate change, and human activities.",
+  "wer": 0.0,
+  "dur": 3.82,
+  "bytes": 18216
+ },
+ {
+  "kind": "s",
+  "key": "a107f9b9",
+  "text": "Wetlands are important to everything, and we need to take actions to protect them.",
+  "asr": "Wetlands are important to everything, and we need to take actions to protect them.",
+  "wer": 0.0,
+  "dur": 4.77,
+  "bytes": 23040
+ },
+ {
+  "kind": "s",
+  "key": "e7c1cce4",
+  "text": "\"It is just too funny, hahaha...\", and just like this, three hours have passed until you realize you have done nothing!",
+  "asr": "It is just too funny, hahaha. And just like this, three hours have passed until you realize you have done nothing.",
+  "wer": 0.0,
+  "dur": 6.43,
+  "bytes": 29664
+ },
+ {
+  "kind": "s",
+  "key": "ab473ef7",
+  "text": "Some experts say if we don't put our phones down, we are surely going to be stupid.",
+  "asr": "Some experts say if we don't put our phones down, we are surely going to be stupid.",
+  "wer": 0.0,
+  "dur": 4.69,
+  "bytes": 22056
+ },
+ {
+  "kind": "s",
+  "key": "52e6526c",
+  "text": "Studies even show that more and more people are watching short videos as long as they are awake.",
+  "asr": "Studies even show that more and more people are watching short videos as long as they are awake.",
+  "wer": 0.0,
+  "dur": 5.46,
+  "bytes": 25368
+ },
+ {
+  "kind": "s",
+  "key": "596fafa0",
+  "text": "So why is it so hard to say no to short videos?",
+  "asr": "So why is it so hard to say no to short videos?",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 14256
+ },
+ {
+  "kind": "s",
+  "key": "ee13cc93",
+  "text": "Algorithmic recommendation must be the answer, because it is so smart that it can unveil our preferences, discovering what we are interested in and meeting our needs.",
+  "asr": "Algorithmic recommendation must be the answer, because it is so smart that it can unveil our preferences, discovering what we are interested in and meeting our needs.",
+  "wer": 0.0,
+  "dur": 10.28,
+  "bytes": 46680
+ },
+ {
+  "kind": "s",
+  "key": "fc210647",
+  "text": "The more we like something, the more it will feed us similar topics forever.",
+  "asr": "The more we like something, the more it will feed us similar topics forever.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18336
+ },
+ {
+  "kind": "s",
+  "key": "423e4436",
+  "text": "Now, you see why it's so hard to refuse short videos.",
+  "asr": "Now, you see why it's so hard to refuse short videos.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14808
+ },
+ {
+  "kind": "s",
+  "key": "f3ee6d29",
+  "text": "It's time to find out why they make you stupid.",
+  "asr": "It's time to find out why they make you stupid.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "96ae47ba",
+  "text": "One reason is that they narrow your field of perception!",
+  "asr": "One reason is that they narrow your field of perception.",
+  "wer": 0.0,
+  "dur": 3.15,
+  "bytes": 15696
+ },
+ {
+  "kind": "s",
+  "key": "bbb1c201",
+  "text": "When looking through many similar videos, you might think you're becoming more knowledgeable.",
+  "asr": "When looking through many similar videos, you might think you're becoming more knowledgeable.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 21168
+ },
+ {
+  "kind": "s",
+  "key": "0f3a488d",
+  "text": "Sadly, the truth is you are actually in an \"information cocoon\", because you always stick to a few certain subjects that interest you.",
+  "asr": "Sadly, the truth is you are actually in an information cocoon, because you always stick to a few certain subjects that interest you.",
+  "wer": 0.0,
+  "dur": 7.58,
+  "bytes": 35760
+ },
+ {
+  "kind": "s",
+  "key": "a2afcbed",
+  "text": "Believe it or not, if you unlock your mother's phone, you may find that you two are living in totally different worlds!",
+  "asr": "Believe it or not, if you unlock your mother's phone, you may find that you too are living in totally different worlds.",
+  "wer": 0.045,
+  "dur": 6.53,
+  "bytes": 30432
+ },
+ {
+  "kind": "s",
+  "key": "32cb9418",
+  "text": "Another is that you may lose patience for reading, thinking, etc.",
+  "asr": "Another is that you may lose patience for reading, thinking, etc.",
+  "wer": 0.0,
+  "dur": 3.99,
+  "bytes": 19104
+ },
+ {
+  "kind": "s",
+  "key": "86d4b571",
+  "text": "Since you've already got used to this low-cost-and-high-return form of entertainment, you will never be patient with anything that requires time and effort.",
+  "asr": "Since you've already got used to this low-cost anti-return form of entertainment, you will never be patient with anything that requires time and effort.",
+  "wer": 0.074,
+  "dur": 8.89,
+  "bytes": 41904
+ },
+ {
+  "kind": "s",
+  "key": "447f08a8",
+  "text": "What is the third one?",
+  "asr": "What is the third one?",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6720
+ },
+ {
+  "kind": "s",
+  "key": "3271cc6a",
+  "text": "You will get very emotional.",
+  "asr": "you will get very emotional.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8112
+ },
+ {
+  "kind": "s",
+  "key": "6c342a92",
+  "text": "Imagine this: you see a video that tells a negative story about someone and labels him as bad, you might feel the same way and even share your opinions online at once.",
+  "asr": "Imagine this you see a video that tells a negative story about someone and labels him as bad You might feel the same way and even share your opinions online at once",
+  "wer": 0.0,
+  "dur": 10.36,
+  "bytes": 46608
+ },
+ {
+  "kind": "s",
+  "key": "116e872d",
+  "text": "However, a few days later, you find the truth is just the opposite, and you feel regretful and even hate yourself.",
+  "asr": "However, a few days later, you find the truth is just the opposite, and you feel regretful and even hate yourself.",
+  "wer": 0.0,
+  "dur": 6.82,
+  "bytes": 32280
+ },
+ {
+  "kind": "s",
+  "key": "2899826a",
+  "text": "See, you become stupid bit by bit without realizing it.",
+  "asr": "See? You become stupid bit by bit without realizing it.",
+  "wer": 0.0,
+  "dur": 3.28,
+  "bytes": 15480
+ },
+ {
+  "kind": "s",
+  "key": "421502b3",
+  "text": "Maybe it's time to wake up, you need a better way to entertain yourself!",
+  "asr": "Maybe it's time to wake up. You need a better way to entertain yourself.",
+  "wer": 0.0,
+  "dur": 3.92,
+  "bytes": 19392
+ },
+ {
+  "kind": "s",
+  "key": "f031bc03",
+  "text": "Many teenagers say they feel stressed from time to time.",
+  "asr": "Many teenagers say they feel stressed from time to time.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 15480
+ },
+ {
+  "kind": "s",
+  "key": "0da02960",
+  "text": "Exams, homework and relationships with friends can all cause stress.",
+  "asr": "Exams, homework, and relationships with friends can all cause stress.",
+  "wer": 0.0,
+  "dur": 4.3,
+  "bytes": 20184
+ },
+ {
+  "kind": "s",
+  "key": "944a99d2",
+  "text": "So how can we deal with stress in a healthy way?",
+  "asr": "So how can we deal with stress in a healthy way?",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 12528
+ },
+ {
+  "kind": "s",
+  "key": "ebe563a7",
+  "text": "First, doing sports is a great way to reduce stress.",
+  "asr": "First, doing sports is a great way to reduce stress.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "851af511",
+  "text": "When you play basketball, swim or even take a walk, your body will produce endorphins.",
+  "asr": "When you play basketball, swim, or even take a walk, your body will produce endorphins.",
+  "wer": 0.0,
+  "dur": 5.24,
+  "bytes": 24144
+ },
+ {
+  "kind": "s",
+  "key": "f6d4f616",
+  "text": "These chemicals can make you feel relaxed and happy.",
+  "asr": "These chemicals can make you feel relaxed and happy.",
+  "wer": 0.0,
+  "dur": 2.96,
+  "bytes": 13968
+ },
+ {
+  "kind": "s",
+  "key": "f9db3fd8",
+  "text": "They can also help you sleep better at night.",
+  "asr": "They can also help you sleep better at night.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10560
+ },
+ {
+  "kind": "s",
+  "key": "65c773ff",
+  "text": "Besides, sports can help you to forget your worries and focus on the game itself.",
+  "asr": "Besides, sports can help you to forget your worries and focus on the game itself.",
+  "wer": 0.0,
+  "dur": 4.57,
+  "bytes": 21480
+ },
+ {
+  "kind": "s",
+  "key": "4ce302b5",
+  "text": "Second, sharing your feelings is a useful method.",
+  "asr": "Second, sharing your feelings is a useful method.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "b2c8f7e8",
+  "text": "Writing down your feelings in a diary or talking to a trusted friend can help you let out your negative emotions.",
+  "asr": "Writing down your feelings in a diary or talking to a trusted friend can help you let out your negative emotions.",
+  "wer": 0.0,
+  "dur": 6.73,
+  "bytes": 31656
+ },
+ {
+  "kind": "s",
+  "key": "df8e042a",
+  "text": "Sometimes, just saying your problems out loud can make them seem less serious.",
+  "asr": "Sometimes, just saying your problems out loud can make them seem less serious.",
+  "wer": 0.0,
+  "dur": 4.51,
+  "bytes": 21000
+ },
+ {
+  "kind": "s",
+  "key": "2f626633",
+  "text": "Third, learning to manage your time wisely is important.",
+  "asr": "Third, learning to manage your time wisely is important.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16152
+ },
+ {
+  "kind": "s",
+  "key": "e01b9b00",
+  "text": "Don't wait until the last minute to finish your tasks.",
+  "asr": "Don't wait until the last minute to finish your tasks.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 14424
+ },
+ {
+  "kind": "s",
+  "key": "829bc244",
+  "text": "You can make a to-do list every morning and finish tasks one by one.",
+  "asr": "You can make a to-do list every morning and finish tasks one by one.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18792
+ },
+ {
+  "kind": "s",
+  "key": "a1ffca42",
+  "text": "This way, you won't feel stressed out by too much work.",
+  "asr": "This way, you won't feel stressed out by too much work.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "3e14d813",
+  "text": "Finally, remember to take time to do things you enjoy.",
+  "asr": "Finally, remember to take time to do things you enjoy.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14904
+ },
+ {
+  "kind": "s",
+  "key": "043d10f5",
+  "text": "Whether it's listening to music, drawing pictures or playing video games, hobbies are perfect for relaxing your mind.",
+  "asr": "Whether it's listening to music, drawing pictures, or playing video games, hobbies are perfect for relaxing your mind.",
+  "wer": 0.0,
+  "dur": 6.92,
+  "bytes": 31560
+ },
+ {
+  "kind": "s",
+  "key": "781d2317",
+  "text": "Spending time on hobbies can make your life more colorful.",
+  "asr": "Spending time on hobbies can make your life more colorful.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15192
+ },
+ {
+  "kind": "s",
+  "key": "a0b3444a",
+  "text": "In short, there are many ways to deal with stress.",
+  "asr": "In short, there are many ways to deal with stress.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "149f388b",
+  "text": "The key is to find what works best for you.",
+  "asr": "The key is to find what works best for you.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "5cf4a240",
+  "text": "Linda: Hi, Li Mei! What a beautiful painting!",
+  "asr": "Lineda Hailemais, what a beautiful painting.",
+  "wer": 0.5,
+  "dur": 2.74,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "a673664d",
+  "text": "Li Mei: It's a Chinese ink painting of peonies. My grandpa gave it to me last week.",
+  "asr": "Li Mei, it's a Chinese ink painting of peonies. My grandpa gave it to me last week.",
+  "wer": 0.0,
+  "dur": 5.39,
+  "bytes": 24792
+ },
+ {
+  "kind": "s",
+  "key": "a2df8aa5",
+  "text": "Linda: It looks nice.",
+  "asr": "LeanDah, it looks nice.",
+  "wer": 0.25,
+  "dur": 1.61,
+  "bytes": 7752
+ },
+ {
+  "kind": "s",
+  "key": "e15ab903",
+  "text": "Li Mei: Thanks. Peonies are very popular in Chinese art.",
+  "asr": "Li Mei, thanks. Pianese are very popular in Chinese art.",
+  "wer": 0.1,
+  "dur": 3.73,
+  "bytes": 17232
+ },
+ {
+  "kind": "s",
+  "key": "c8d3c76a",
+  "text": "Linda: Do they have special meanings?",
+  "asr": "Lineda, do they have special meanings?",
+  "wer": 0.167,
+  "dur": 2.22,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "11aa46db",
+  "text": "Li Mei: Yes. They stand for good luck and happiness, we call peonies \"the king of flowers\".",
+  "asr": "Li-Mei, yes. They stand for good luck and happiness, we call Peonies, the King of Flowers.",
+  "wer": 0.0,
+  "dur": 5.35,
+  "bytes": 24864
+ },
+ {
+  "kind": "s",
+  "key": "7539f2dc",
+  "text": "Linda: Amazing! Who created this painting?",
+  "asr": "Lindar Amazing, who created this painting.",
+  "wer": 0.167,
+  "dur": 2.99,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "bdf11f50",
+  "text": "Li Mei: An old local artist. My grandpa got it from the art market nearby.",
+  "asr": "Lee May, an old local artist. My grandpa got it from the art market nearby.",
+  "wer": 0.133,
+  "dur": 4.92,
+  "bytes": 22896
+ },
+ {
+  "kind": "s",
+  "key": "34e629ed",
+  "text": "Linda: Lucky you! Can you tell me more about it?",
+  "asr": "Lean Da, Lucky You. Can you tell me more about it?",
+  "wer": 0.2,
+  "dur": 2.7,
+  "bytes": 12696
+ },
+ {
+  "kind": "s",
+  "key": "e2bcb963",
+  "text": "Li Mei: Sure. It uses soft pink and red colors to make the flowers look lively.",
+  "asr": "Limay, sure. It uses soft pink and red colors to make the flowers look lively.",
+  "wer": 0.125,
+  "dur": 5.2,
+  "bytes": 24408
+ },
+ {
+  "kind": "s",
+  "key": "7b75e6bb",
+  "text": "Linda: Can we visit the art market?",
+  "asr": "LeanDah, can we visit the art market?",
+  "wer": 0.143,
+  "dur": 2.32,
+  "bytes": 10800
+ },
+ {
+  "kind": "s",
+  "key": "497fd077",
+  "text": "Li Mei: Of course! I can take you to that art market this Saturday.",
+  "asr": "Li-Mei, of course. I can take you to that art market this Saturday.",
+  "wer": 0.0,
+  "dur": 3.92,
+  "bytes": 18144
+ },
+ {
+  "kind": "s",
+  "key": "746a1cd8",
+  "text": "When I was a young man in college I began to write for a local newspaper.",
+  "asr": "When I was a young man in college, I began to write for a local newspaper.",
+  "wer": 0.0,
+  "dur": 4.11,
+  "bytes": 19536
+ },
+ {
+  "kind": "s",
+  "key": "008dde9b",
+  "text": "One day I received a letter from a young woman who was in my primary school many years ago.",
+  "asr": "One day I received a letter from a young woman who was in my primary school many years ago.",
+  "wer": 0.0,
+  "dur": 5.47,
+  "bytes": 25608
+ },
+ {
+  "kind": "s",
+  "key": "f0256e91",
+  "text": "She told me what it was like for her during her childhood.",
+  "asr": "She told me what it was like for her during her childhood.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "f771476a",
+  "text": "Because of health problems, she looked different and was often laughed at.",
+  "asr": "Because of health problems, she looked different and was often laughed at.",
+  "wer": 0.0,
+  "dur": 3.82,
+  "bytes": 18672
+ },
+ {
+  "kind": "s",
+  "key": "47e47011",
+  "text": "And she felt scared, sad, and lonely.",
+  "asr": "and she felt scared, sad, and lonely.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "a9a95155",
+  "text": "Then one day our teachers took us all on a field trip to the local post office.",
+  "asr": "Then one day, our teachers took us all on a field trip to the local post office.",
+  "wer": 0.0,
+  "dur": 4.67,
+  "bytes": 22152
+ },
+ {
+  "kind": "s",
+  "key": "83a9e245",
+  "text": "They asked us to walk in pairs and hold hands.",
+  "asr": "They asked us to walk in pairs and hold hands.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13032
+ },
+ {
+  "kind": "s",
+  "key": "42b9ec25",
+  "text": "No one wanted to hold her hand.",
+  "asr": "No one wanted to hold her hand.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "e5c66cde",
+  "text": "But suddenly, I volunteered.",
+  "asr": "But suddenly, I volunteered.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 8544
+ },
+ {
+  "kind": "s",
+  "key": "2801dc9b",
+  "text": "I thought something deep inside me had opened my eyes to see her sadness.",
+  "asr": "I thought something deep inside me had opened my eyes to see her sadness.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 20568
+ },
+ {
+  "kind": "s",
+  "key": "0383613e",
+  "text": "I held her hand and talked to her all the way to the post office and back.",
+  "asr": "I held her hand and talked to her all the way to the post office and back.",
+  "wer": 0.0,
+  "dur": 4.36,
+  "bytes": 20400
+ },
+ {
+  "kind": "s",
+  "key": "d81ed851",
+  "text": "She wrote that the kindness I showed her made her school life better.",
+  "asr": "She wrote that the kindness I showed her made her school life better.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 16320
+ },
+ {
+  "kind": "s",
+  "key": "bd7df9d2",
+  "text": "Her family moved away that year, and we lost touch until her letter reached me.",
+  "asr": "Her family moved away that year, and we lost touch until her letter reached me.",
+  "wer": 0.0,
+  "dur": 4.59,
+  "bytes": 21600
+ },
+ {
+  "kind": "s",
+  "key": "6892ec4e",
+  "text": "We then wrote to each other to share the ups and downs of our lives.",
+  "asr": "We then wrote to each other to share the ups and downs of our lives.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 16752
+ },
+ {
+  "kind": "s",
+  "key": "b5910a69",
+  "text": "Sadly, her life-long health problems took her life a few years later.",
+  "asr": "Sadly, her lifelong health problems took her life a few years later.",
+  "wer": 0.154,
+  "dur": 4.23,
+  "bytes": 20304
+ },
+ {
+  "kind": "s",
+  "key": "7757b38d",
+  "text": "It is said that a single act of kindness can change a person's life and light up the whole world.",
+  "asr": "It is said that a single act of kindness can change a person's life and light up the whole world.",
+  "wer": 0.0,
+  "dur": 5.61,
+  "bytes": 25800
+ },
+ {
+  "kind": "s",
+  "key": "ea6a9241",
+  "text": "After getting that letter, I knew this was true.",
+  "asr": "After getting that letter, I knew this was true.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "72769a4e",
+  "text": "Every act of kindness is valuable.",
+  "asr": "Every act of kindness is valuable.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "9d31894d",
+  "text": "And each one has the power to change a life.",
+  "asr": "and each one has the power to change a life.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "f32af04f",
+  "text": "I am thankful that I had the chance to be kind to a sad, little girl.",
+  "asr": "I am thankful that I had the chance to be kind to a sad little girl.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17688
+ },
+ {
+  "kind": "s",
+  "key": "3260ea15",
+  "text": "That day, I brought a little love into her life, and she later brought great meaning into mine.",
+  "asr": "That day, I brought a little love into her life, and she later brought great meaning into mine.",
+  "wer": 0.0,
+  "dur": 5.15,
+  "bytes": 23784
+ },
+ {
+  "kind": "s",
+  "key": "57f2cf03",
+  "text": "Gu Jingzhou, a great master of Chinese Zisha art, was born in 1915 in Shangyuan Village, Yixing City, Jiangsu Province.",
+  "asr": "Gu Jingzhou, a great master of Chinese Zesha art, was born in 1915 in Xiangyuan Village, Yixing City, Jiangsu Province.",
+  "wer": 0.095,
+  "dur": 8.79,
+  "bytes": 40080
+ },
+ {
+  "kind": "s",
+  "key": "7057b739",
+  "text": "In 1933, Gu Jingzhou started learning Zisha skills with his grandmother.",
+  "asr": "In 1933, Gu Jingzhou started learning za sha skills with his grandmother.",
+  "wer": 0.154,
+  "dur": 5.23,
+  "bytes": 24480
+ },
+ {
+  "kind": "s",
+  "key": "3a8e93f2",
+  "text": "He learned all the traditional skills from his family and other technicians in his family workshop.",
+  "asr": "He learned all the traditional skills from his family and other technicians in his family workshop.",
+  "wer": 0.0,
+  "dur": 5.76,
+  "bytes": 27456
+ },
+ {
+  "kind": "s",
+  "key": "387f9b67",
+  "text": "He also put his knowledge of Chinese culture in Zisha making, so he soon became well-known for his wonderful products.",
+  "asr": "He also put his knowledge of Chinese culture in Zesha making, so he soon became well known for his wonderful products.",
+  "wer": 0.048,
+  "dur": 7.03,
+  "bytes": 33048
+ },
+ {
+  "kind": "s",
+  "key": "6517ea12",
+  "text": "At the age of 20, he was invited to Shanghai's Lang's Gallery to copy ancient Zisha pot.",
+  "asr": "At the age of 20, he was invited to Shanghai's Langs Gallery to copy ancient za sha pot.",
+  "wer": 0.118,
+  "dur": 6.09,
+  "bytes": 27960
+ },
+ {
+  "kind": "s",
+  "key": "6da6989f",
+  "text": "His copied products were so excellent that many customers thought they were more fantastic than the originals.",
+  "asr": "His copied products were so excellent that many customers thought they were more fantastic than the originals.",
+  "wer": 0.0,
+  "dur": 6.3,
+  "bytes": 29184
+ },
+ {
+  "kind": "s",
+  "key": "76f7f575",
+  "text": "In 1954, Gu helped the government set up the Tangdu Pottery Co.",
+  "asr": "In 1954, GU helped the government set up the Tongdu Pottery Co.",
+  "wer": 0.071,
+  "dur": 4.45,
+  "bytes": 20016
+ },
+ {
+  "kind": "s",
+  "key": "5108f214",
+  "text": "He taught new Zisha makers, and many of his students later became famous in China.",
+  "asr": "He taught nude za sha makers, and many of his students later became famous in China.",
+  "wer": 0.2,
+  "dur": 5.09,
+  "bytes": 24360
+ },
+ {
+  "kind": "s",
+  "key": "65251a62",
+  "text": "Up to now, his students have made important contributions to the development of Zisha art in China.",
+  "asr": "Up to now, his students have made important contributions to the development of Zesha art in China.",
+  "wer": 0.059,
+  "dur": 6.26,
+  "bytes": 29088
+ },
+ {
+  "kind": "s",
+  "key": "e760c3e8",
+  "text": "In 1958, he took part in the innovation of Zisha skills and designed many new tools.",
+  "asr": "In 1958, he took part in the innovation of za sha skills and designed many new tools.",
+  "wer": 0.111,
+  "dur": 6.13,
+  "bytes": 28416
+ },
+ {
+  "kind": "s",
+  "key": "0f842d26",
+  "text": "In 1988, Gu Jingzhou was honored as the National Traditional Art Master of China, the highest honor for Chinese Zisha makers.",
+  "asr": "In 1988, Gu Jingzhou was honored as the National Traditional Art Master of China, the highest honor for Chinese Zesha makers.",
+  "wer": 0.043,
+  "dur": 8.77,
+  "bytes": 40776
+ },
+ {
+  "kind": "s",
+  "key": "4558e11e",
+  "text": "He is still considered one of the greatest Zisha masters in history.",
+  "asr": "He is still considered one of the greatest Zashah masters in history.",
+  "wer": 0.083,
+  "dur": 3.93,
+  "bytes": 19224
+ },
+ {
+  "kind": "s",
+  "key": "c0c778f5",
+  "text": "His story tells us that hard work and innovation can make people become successful in their fields.",
+  "asr": "His story tells us that hard work and innovation can make people become successful in their fields.",
+  "wer": 0.0,
+  "dur": 5.9,
+  "bytes": 28320
+ },
+ {
+  "kind": "s",
+  "key": "a1fdd18f",
+  "text": "Dear Tom.",
+  "asr": "Dear Tom.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4248
+ },
+ {
+  "kind": "s",
+  "key": "04251c75",
+  "text": "I'm glad to know that you're interested in the Chinese lifestyle.",
+  "asr": "I'm glad to know that you're interested in the Chinese lifestyle.",
+  "wer": 0.0,
+  "dur": 3.45,
+  "bytes": 16752
+ },
+ {
+  "kind": "s",
+  "key": "46f0a666",
+  "text": "Let me share two Chinese habits of my family.",
+  "asr": "Let me share two Chinese habits of my family.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12384
+ },
+ {
+  "kind": "s",
+  "key": "c077fee0",
+  "text": "First, we drink warm water instead of iced drinks, even in summer.",
+  "asr": "First, we drink warm water instead of ice drinks, even in summer.",
+  "wer": 0.083,
+  "dur": 4.07,
+  "bytes": 19128
+ },
+ {
+  "kind": "s",
+  "key": "2d50691c",
+  "text": "It is good for our stomachs and keeps us healthy.",
+  "asr": "It is good for our stomachs and keeps us healthy.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12840
+ },
+ {
+  "kind": "s",
+  "key": "364c38cd",
+  "text": "Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning.",
+  "asr": "Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning.",
+  "wer": 0.0,
+  "dur": 6.48,
+  "bytes": 29472
+ },
+ {
+  "kind": "s",
+  "key": "7146b81c",
+  "text": "It not only makes us stronger but also helps us relax.",
+  "asr": "It not only makes us stronger, but also helps us relax.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 17088
+ },
+ {
+  "kind": "s",
+  "key": "490322c3",
+  "text": "Here are two suggestions for a healthier lifestyle.",
+  "asr": "Here are two suggestions for a healthier lifestyle.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 13776
+ },
+ {
+  "kind": "s",
+  "key": "5a67dc2c",
+  "text": "One is to keep a balanced diet with more vegetables and fruit.",
+  "asr": "One is to keep a balanced diet with more vegetables and fruit.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 17568
+ },
+ {
+  "kind": "s",
+  "key": "a938f8c6",
+  "text": "The other is to go to bed early and get enough sleep.",
+  "asr": "The other is to go to bed early and get enough sleep.",
+  "wer": 0.0,
+  "dur": 2.96,
+  "bytes": 13848
+ },
+ {
+  "kind": "s",
+  "key": "0156ce71",
+  "text": "I'm sure you'll enjoy the Chinese way of life!",
+  "asr": "I'm sure you'll enjoy the Chinese way of life.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
