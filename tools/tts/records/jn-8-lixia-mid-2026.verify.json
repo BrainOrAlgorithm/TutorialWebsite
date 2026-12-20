@@ -1,0 +1,2360 @@
+[
+ {
+  "kind": "w",
+  "key": "prop",
+  "text": "prop.",
+  "asr": "Next word. Prop.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "fee",
+  "text": "fee.",
+  "asr": "Next word, fee.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "nectar",
+  "text": "nectar.",
+  "asr": "Next word, nectar.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "worker-bee",
+  "text": "worker bee.",
+  "asr": "Next word, worker B.",
+  "wer": 0.5,
+  "dur": 0.83,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "hive",
+  "text": "hive.",
+  "asr": "Next word, hive.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "side-to-side",
+  "text": "side to side.",
+  "asr": "Next word, side to side.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "crack",
+  "text": "crack.",
+  "asr": "Next word, crack.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "the-next-morning",
+  "text": "the next morning.",
+  "asr": "Next word, the next morning.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "leave-sb-behind",
+  "text": "leave somebody behind.",
+  "asr": "Next word, leave somebody behind.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6528
+ },
+ {
+  "kind": "w",
+  "key": "be-true",
+  "text": "be true.",
+  "asr": "Next word. Be true.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "leaking",
+  "text": "leaking.",
+  "asr": "Next word, leaking.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "gallon",
+  "text": "gallon.",
+  "asr": "Next word, gallon.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "put-into-practice",
+  "text": "put something into practice.",
+  "asr": "Next word, put something into practice.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7152
+ },
+ {
+  "kind": "w",
+  "key": "in-one-s-opinion",
+  "text": "in one's opinion.",
+  "asr": "Next word, in one's opinion.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "a-tool-for-good",
+  "text": "a tool for good.",
+  "asr": "Next word, a tool for good.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "be-willing-to-do-sth",
+  "text": "be willing to do something.",
+  "asr": "Next word, be willing to do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "curl",
+  "text": "curl.",
+  "asr": "Next word, curl.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "unfold",
+  "text": "unfold.",
+  "asr": "Next word, unfold.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "resurrection",
+  "text": "resurrection.",
+  "asr": "Next word, resurrection.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "group-work",
+  "text": "group work.",
+  "asr": "Next word, group work.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "do-one-s-share",
+  "text": "do one's share.",
+  "asr": "Next word. Do one's share.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "point-of-view",
+  "text": "point of view.",
+  "asr": "Next word, point of view.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "argue",
+  "text": "argue.",
+  "asr": "Next word, argue.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "tell-on-sb",
+  "text": "tell on somebody.",
+  "asr": "Next word, tell on somebody.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "behind-schedule",
+  "text": "behind schedule.",
+  "asr": "Next word, behind schedule.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "get-credit-for",
+  "text": "get credit for.",
+  "asr": "Next word, get credit for.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "new",
+  "text": "new.",
+  "asr": "Next word, new.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2472
+ },
+ {
+  "kind": "w",
+  "key": "know-nothing-about",
+  "text": "know nothing about.",
+  "asr": "Next word, know nothing about.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "close_v",
+  "text": "close.",
+  "asr": "Next word, close.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "reading-corner",
+  "text": "reading corner.",
+  "asr": "Next word, reading corner.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "take-bus-no-6",
+  "text": "take Bus No. 6.",
+  "asr": "Next word, take bus number six.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
+  "key": "break-in-half",
+  "text": "break in half.",
+  "asr": "Next word, break in half.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "force-sb-sth-to-do",
+  "text": "force somebody to do.",
+  "asr": "Next word. Force somebody to do.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6384
+ },
+ {
+  "kind": "w",
+  "key": "in-one-s-way",
+  "text": "in one's way.",
+  "asr": "Next word, in one's way.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "in-a-hurry",
+  "text": "in a hurry.",
+  "asr": "Next word, in a hurry.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "seller",
+  "text": "seller.",
+  "asr": "Next word, seller.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "coat-with",
+  "text": "coat something with something.",
+  "asr": "Next word. Coat something with something.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6768
+ },
+ {
+  "kind": "w",
+  "key": "coating",
+  "text": "coating.",
+  "asr": "Next word, coding.",
+  "wer": 1.0,
+  "dur": 0.66,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "in-a-circle",
+  "text": "in a circle.",
+  "asr": "Next word, in a circle.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "hawthorn",
+  "text": "hawthorn.",
+  "asr": "Next word, Hawthorne.",
+  "wer": 1.0,
+  "dur": 0.74,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "give-it-another-go",
+  "text": "give it another go.",
+  "asr": "Next word, give it another go.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "spin-spun",
+  "text": "spin.",
+  "asr": "Next word, spin.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "take-a-bite",
+  "text": "take a bite.",
+  "asr": "Next word, take a bite.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "buy-sb-sth",
+  "text": "buy somebody something.",
+  "asr": "Next word, buy somebody something.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "by-the-window",
+  "text": "by the window.",
+  "asr": "Next word, by the window.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "cheetah",
+  "text": "cheetah.",
+  "asr": "Next word, cheetah.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "land-animal",
+  "text": "land animal.",
+  "asr": "Next word, land animal.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "be-weak-in",
+  "text": "be weak in.",
+  "asr": "Next word. Be weekend.",
+  "wer": 0.667,
+  "dur": 0.78,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "both-of-us",
+  "text": "both of us.",
+  "asr": "Next word. Both of us.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "than-ever-before",
+  "text": "than ever before.",
+  "asr": "next word than ever before.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "fail-a-test",
+  "text": "fail a test.",
+  "asr": "Next word, fail a test.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "practise-doing",
+  "text": "practise doing.",
+  "asr": "Next word, practice doing.",
+  "wer": 0.5,
+  "dur": 0.94,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "practise-doing-sth",
+  "text": "practise doing something.",
+  "asr": "Next word, practice doing something.",
+  "wer": 0.333,
+  "dur": 1.37,
+  "bytes": 6792
+ },
+ {
+  "kind": "s",
+  "key": "a9846483",
+  "text": "www.filmmaking-ginkgohill.edu.com.",
+  "asr": "www.filmmakingjinkohill.com",
+  "wer": 0.6,
+  "dur": 3.31,
+  "bytes": 14976
+ },
+ {
+  "kind": "s",
+  "key": "bcbe4a42",
+  "text": "Project: Story, Lights, Camera!",
+  "asr": "Project Story Lights Camera",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 9696
+ },
+ {
+  "kind": "s",
+  "key": "d675dc34",
+  "text": "For: All Grade 7 to 9 students in our school.",
+  "asr": "for all grades 7 to 9 students in our school.",
+  "wer": 0.1,
+  "dur": 2.8,
+  "bytes": 13872
+ },
+ {
+  "kind": "s",
+  "key": "151b457d",
+  "text": "Place: Ginkgo Hill Middle School.",
+  "asr": "Place Ginkgo Hill Middle School.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "958161c0",
+  "text": "Date: 25 October, 21 November.",
+  "asr": "Date 25 October, 21 November.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14568
+ },
+ {
+  "kind": "s",
+  "key": "5193c8c5",
+  "text": "Open: Weekdays and Saturday morning.",
+  "asr": "Open weekdays and Saturday morning.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "064c5128",
+  "text": "Story Writing Zone.",
+  "asr": "Storywriting Zone",
+  "wer": 0.667,
+  "dur": 1.31,
+  "bytes": 6672
+ },
+ {
+  "kind": "s",
+  "key": "07ad24ae",
+  "text": "Learn how to write short stories and video scripts.",
+  "asr": "Learn how to write short stories and video scripts.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 13128
+ },
+ {
+  "kind": "s",
+  "key": "e61f13e7",
+  "text": "Make story posters for the school art festival.",
+  "asr": "Make Story posters for the school art festival.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "c4c40139",
+  "text": "Shooting Workshop.",
+  "asr": "Shooting Workshop",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5448
+ },
+ {
+  "kind": "s",
+  "key": "ed5339c5",
+  "text": "Shoot short videos with mobile phones.",
+  "asr": "Shoot short videos with mobile phones.",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "c54826f3",
+  "text": "Use the film prop bag to make your videos better.",
+  "asr": "Use the film prop bag to make your videos better.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "90767ed3",
+  "text": "Show your films in the school art festival.",
+  "asr": "Show your films in the school art festival.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "7819c2bf",
+  "text": "Film Sharing Talk.",
+  "asr": "Film sharing talk.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6624
+ },
+ {
+  "kind": "s",
+  "key": "3716b81e",
+  "text": "Watch the films made by students.",
+  "asr": "Watch the films made by students.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "f0fb3bbe",
+  "text": "Talk about simple skills for making videos.",
+  "asr": "Talk about simple skills for making videos.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "3461c070",
+  "text": "Fees.",
+  "asr": "fees.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3696
+ },
+ {
+  "kind": "s",
+  "key": "538097d8",
+  "text": "Free for all students to sign up.",
+  "asr": "Free for all students to sign up.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9912
+ },
+ {
+  "kind": "s",
+  "key": "08872376",
+  "text": "$18 for a film prop bag (Two students can share one prop bag).",
+  "asr": "$18 for a film prop bag. Two students can share one prop bag.",
+  "wer": 0.0,
+  "dur": 4.49,
+  "bytes": 20976
+ },
+ {
+  "kind": "s",
+  "key": "1b3abc34",
+  "text": "Important Notes.",
+  "asr": "Important Notes",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5640
+ },
+ {
+  "kind": "s",
+  "key": "9f0b1f54",
+  "text": "Students need to sign up before 20 October.",
+  "asr": "Students need to sign up before 20 October.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "fa873b4d",
+  "text": "Each student can join only one activity each day.",
+  "asr": "Each student can join only one activity each day.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "e9999cd4",
+  "text": "We can only take 30 students for each activity per day.",
+  "asr": "We can only take 30 students for each activity per day.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "78410b58",
+  "text": "Timetable.",
+  "asr": "Timetable.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4344
+ },
+ {
+  "kind": "s",
+  "key": "f0fba6c4",
+  "text": "eight thirty a.m. to nine thirty a.m. . Story Writing Zone . Student Center.",
+  "asr": "8.30 a.m. to 9.30 a.m., Story Writing Zone, Student Center.",
+  "wer": 0.0,
+  "dur": 4.91,
+  "bytes": 22512
+ },
+ {
+  "kind": "s",
+  "key": "e493de3c",
+  "text": "ten a.m. to eleven fifteen a.m. . Shooting Workshop . Art Room 3.",
+  "asr": "10 a.m. to 11 15 a.m. shooting workshop art room 3",
+  "wer": 0.0,
+  "dur": 4.81,
+  "bytes": 21672
+ },
+ {
+  "kind": "s",
+  "key": "846a915d",
+  "text": "two p.m. to three thirty p.m. . Film Sharing Talk . School Hall.",
+  "asr": "2 p.m. to 3.30 p.m. Film Sharing Talk, School Hall.",
+  "wer": 0.0,
+  "dur": 4.46,
+  "bytes": 19944
+ },
+ {
+  "kind": "s",
+  "key": "0582d638",
+  "text": "Online Booking: Book now at school website.",
+  "asr": "online booking book now at school website",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12216
+ },
+ {
+  "kind": "s",
+  "key": "b401da9f",
+  "text": "Contact us: Phone 87652190, Email filmmaking@ginkgohill.edu.com.",
+  "asr": "Contact us. Phone 87,652,190. Email Filmmaking at Jinkohill, edu.com.",
+  "wer": 1.333,
+  "dur": 8.9,
+  "bytes": 39816
+ },
+ {
+  "kind": "s",
+  "key": "ec048663",
+  "text": "Once upon a time, there was a group of bees living in an old tree.",
+  "asr": "Once upon a time, there was a group of bees living in an old tree.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 17640
+ },
+ {
+  "kind": "s",
+  "key": "c3442a70",
+  "text": "Every day, most bees flew out to look for nectar.",
+  "asr": "Every day, most bees flew out to look for nectar.",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 14112
+ },
+ {
+  "kind": "s",
+  "key": "e17c0a00",
+  "text": "But one young worker bee named Ada hated the hard work.",
+  "asr": "But one young worker bee named Ada hated the hard work.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 14688
+ },
+ {
+  "kind": "s",
+  "key": "cc4f8383",
+  "text": "She stayed inside the hive all day and enjoyed the sweet honey made by the others.",
+  "asr": "She stayed inside the hive all day and enjoyed the sweet honey made by the others.",
+  "wer": 0.0,
+  "dur": 4.68,
+  "bytes": 21456
+ },
+ {
+  "kind": "s",
+  "key": "c0f0ccd2",
+  "text": "One day, a strong wind hit the old tree suddenly.",
+  "asr": "One day, a strong wind hit the old tree suddenly.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 13704
+ },
+ {
+  "kind": "s",
+  "key": "cdd92eec",
+  "text": "It blew through the branches and hit the tree trunk again and again.",
+  "asr": "It blew through the branches and hit the tree trunk again and again.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "5e7c2a4d",
+  "text": "The hive shook badly and moved side to side.",
+  "asr": "The hive shook badly and moved side to side.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12384
+ },
+ {
+  "kind": "s",
+  "key": "af032d27",
+  "text": "Many small pieces of the hive fell off, and thin cracks appeared on the hive wall.",
+  "asr": "Many small pieces of the hive fell off, and thin cracks appeared on the hive wall.",
+  "wer": 0.0,
+  "dur": 4.65,
+  "bytes": 21264
+ },
+ {
+  "kind": "s",
+  "key": "ada598a3",
+  "text": "The worker bees quickly got to work and started to fix the broken parts of the hive.",
+  "asr": "The worker bees quickly got to work and started to fix the broken parts of the hive.",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 22224
+ },
+ {
+  "kind": "s",
+  "key": "ce674284",
+  "text": "They kept working until late at night, trying their best to keep their home safe.",
+  "asr": "They kept working until late at night, trying their best to keep their home safe.",
+  "wer": 0.0,
+  "dur": 4.35,
+  "bytes": 19728
+ },
+ {
+  "kind": "s",
+  "key": "9112172d",
+  "text": "But Ada just watched others work and did nothing.",
+  "asr": "But Ada just watched others work and did nothing.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 13320
+ },
+ {
+  "kind": "s",
+  "key": "1e2290b4",
+  "text": "Unluckily, the parts they fixed yesterday still fell off the next morning, so the worker bees needed to fix the hive in the tree again.",
+  "asr": "Unluckily, the parts they fixed yesterday still fell off the next morning, so the worker bees needed to fix the hive in the tree again.",
+  "wer": 0.0,
+  "dur": 7.47,
+  "bytes": 35160
+ },
+ {
+  "kind": "s",
+  "key": "4b038f5a",
+  "text": "But only Ada didn't know how to do that.",
+  "asr": "But only Ada didn't know how to do that.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10632
+ },
+ {
+  "kind": "s",
+  "key": "9531953a",
+  "text": "At last, the other worker bees had to leave her behind.",
+  "asr": "At last, the other worker bees had to leave her behind.",
+  "wer": 0.0,
+  "dur": 3.26,
+  "bytes": 15240
+ },
+ {
+  "kind": "s",
+  "key": "8e13f8d0",
+  "text": "Ada stood alone in the fallen hive, filled with tears.",
+  "asr": "Ada stood alone in the fallen hive, filled with tears.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 15384
+ },
+ {
+  "kind": "s",
+  "key": "359e9d70",
+  "text": "Watching other bees fly away, she realized she had to do something to change.",
+  "asr": "Watching other bees fly away, she realized she had to do something to change.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 20040
+ },
+ {
+  "kind": "s",
+  "key": "3d42957a",
+  "text": "She began to learn skills and work hard.",
+  "asr": "She began to learn skills and work hard.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10728
+ },
+ {
+  "kind": "s",
+  "key": "3580a8e7",
+  "text": "Days later, Ada mastered the necessary skills.",
+  "asr": "Days later, Ada mastered the necessary skills.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "6ab7a3b9",
+  "text": "Then she joined all the bees together and worked with them to rebuild their hive.",
+  "asr": "Then she joined all the bees together and worked with them to rebuild their hive.",
+  "wer": 0.0,
+  "dur": 4.47,
+  "bytes": 20808
+ },
+ {
+  "kind": "s",
+  "key": "a36838aa",
+  "text": "With everyone's hard work, they made a new warm home.",
+  "asr": "With everyone's hard work, they made a new warm home.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 13464
+ },
+ {
+  "kind": "s",
+  "key": "78a2b72a",
+  "text": "This story teaches us an important lesson.",
+  "asr": "This story teaches us an important lesson.",
+  "wer": 0.0,
+  "dur": 2.37,
+  "bytes": 11472
+ },
+ {
+  "kind": "s",
+  "key": "948a0b4f",
+  "text": "It is also true in our daily life.",
+  "asr": "It is also true in our daily life.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10848
+ },
+ {
+  "kind": "s",
+  "key": "2fa8494e",
+  "text": "If we always wait for others to finish all the hard work, we will never learn useful skills.",
+  "asr": "If we always wait for others to finish all the hard work, we will never learn useful skills.",
+  "wer": 0.0,
+  "dur": 5.32,
+  "bytes": 25920
+ },
+ {
+  "kind": "s",
+  "key": "f2509571",
+  "text": "We cannot get the ability to solve problems by only enjoying others' results.",
+  "asr": "We cannot get the ability to solve problems by only enjoying others' results.",
+  "wer": 0.0,
+  "dur": 4.8,
+  "bytes": 22848
+ },
+ {
+  "kind": "s",
+  "key": "73d0f9c0",
+  "text": "How much water can a leaking tap waste?",
+  "asr": "How much water can a leaking tap waste?",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "091eed6e",
+  "text": "When Neha Blunt, a 13-year-old student from America, found out that one leaking tap might waste thousands of gallons of clean water each month, she felt truly shocked.",
+  "asr": "When Naha Blunt, a 13-year-old student from America, found out that one leaking tap might waste thousands of gallons of clean water each month, she felt truly shocked.",
+  "wer": 0.033,
+  "dur": 10.36,
+  "bytes": 46344
+ },
+ {
+  "kind": "s",
+  "key": "59c8d6b4",
+  "text": "She couldn't believe how much clean water was wasted every single day.",
+  "asr": "She couldn't believe how much clean water was wasted every single day.",
+  "wer": 0.0,
+  "dur": 4.03,
+  "bytes": 19416
+ },
+ {
+  "kind": "s",
+  "key": "d3413286",
+  "text": "She began to look closely at daily life and found a common problem: many people waste water without even noticing it.",
+  "asr": "She began to look closely at daily life and found a common problem. Many people waste water without even noticing it.",
+  "wer": 0.0,
+  "dur": 7.19,
+  "bytes": 33312
+ },
+ {
+  "kind": "s",
+  "key": "d0d37855",
+  "text": "Neha was crazy about computer science.",
+  "asr": "Naha was crazy about computer science.",
+  "wer": 0.167,
+  "dur": 2.41,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "311d8d53",
+  "text": "She decided to put her knowledge into practice and make a real change.",
+  "asr": "She decided to put her knowledge into practice and make a real change.",
+  "wer": 0.0,
+  "dur": 3.99,
+  "bytes": 19464
+ },
+ {
+  "kind": "s",
+  "key": "e28b835c",
+  "text": "She spent many weekends learning new skills and building a web app named Water Saver.",
+  "asr": "She spent many weekends learning new skills and building a web app named WaterSaver.",
+  "wer": 0.133,
+  "dur": 5.04,
+  "bytes": 23952
+ },
+ {
+  "kind": "s",
+  "key": "0d4b6e72",
+  "text": "The app does not simply ask people to cut down water use.",
+  "asr": "The app does not simply ask people to cut down water use.",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 16320
+ },
+ {
+  "kind": "s",
+  "key": "72af3504",
+  "text": "Instead, it makes water protection fun and easy to learn.",
+  "asr": "Instead, it makes water protection fun and easy to learn.",
+  "wer": 0.0,
+  "dur": 3.41,
+  "bytes": 16344
+ },
+ {
+  "kind": "s",
+  "key": "aef36ebb",
+  "text": "It offers users useful information and simple ways to save water at home.",
+  "asr": "It offers users useful information and simple ways to save water at home.",
+  "wer": 0.0,
+  "dur": 4.84,
+  "bytes": 23640
+ },
+ {
+  "kind": "s",
+  "key": "6be138d4",
+  "text": "For example, users can learn how to collect rainwater and stop unnecessary water waste.",
+  "asr": "For example, users can learn how to collect rainwater and stop unnecessary water waste.",
+  "wer": 0.0,
+  "dur": 5.78,
+  "bytes": 27192
+ },
+ {
+  "kind": "s",
+  "key": "ef21fdd0",
+  "text": "Neha did not stop after finishing the app.",
+  "asr": "Naha did not stop after finishing the app.",
+  "wer": 0.125,
+  "dur": 2.52,
+  "bytes": 12216
+ },
+ {
+  "kind": "s",
+  "key": "86e43521",
+  "text": "She worked with her local community and gave talks in her school and neighborhood to encourage more people to change their daily habits.",
+  "asr": "She worked with her local community and gave talks in her school and neighborhood to encourage more people to change their daily habits.",
+  "wer": 0.0,
+  "dur": 7.8,
+  "bytes": 35664
+ },
+ {
+  "kind": "s",
+  "key": "1be703c1",
+  "text": "Her efforts inspired many people around her.",
+  "asr": "Her efforts inspired many people around her.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "b0a4a282",
+  "text": "According to Action For Nature, Neha's project has helped over 1 million people around the world learn about water protection.",
+  "asr": "According to Action for Nature, Neha's project has helped over one million people around the world learn about water protection.",
+  "wer": 0.0,
+  "dur": 7.58,
+  "bytes": 34824
+ },
+ {
+  "kind": "s",
+  "key": "0b487947",
+  "text": "It also encouraged over 100,000 people to change their daily habits.",
+  "asr": "It also encouraged over 100,000 people to change their daily habits.",
+  "wer": 0.0,
+  "dur": 4.93,
+  "bytes": 23304
+ },
+ {
+  "kind": "s",
+  "key": "eaaad703",
+  "text": "So far, it has saved about 20 million gallons of water.",
+  "asr": "So far, it has saved about 20 million gallons of water.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15648
+ },
+ {
+  "kind": "s",
+  "key": "efcf7f72",
+  "text": "In August this year, Neha won third prize in the International Young Eco-Hero Awards for her project.",
+  "asr": "In August this year, Naha won third prize in the International Young EcoHero Awards for her project.",
+  "wer": 0.167,
+  "dur": 6.34,
+  "bytes": 28488
+ },
+ {
+  "kind": "s",
+  "key": "f0a9bd2e",
+  "text": "Still, Neha thinks the prize is not the most valuable part of her story.",
+  "asr": "Still, Naha thinks the prize is not the most valuable part of her story.",
+  "wer": 0.071,
+  "dur": 4.51,
+  "bytes": 21216
+ },
+ {
+  "kind": "s",
+  "key": "e8f6a50e",
+  "text": "She was just a teenager when she found this common problem.",
+  "asr": "She was just a teenager when she found this common problem.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15912
+ },
+ {
+  "kind": "s",
+  "key": "669c208a",
+  "text": "And she solved it with technology, her favourite subject.",
+  "asr": "And she solved it with technology, her favorite subject.",
+  "wer": 0.111,
+  "dur": 3.21,
+  "bytes": 15792
+ },
+ {
+  "kind": "s",
+  "key": "ef5510e7",
+  "text": "In her opinion, technology can be a powerful tool for good.",
+  "asr": "In her opinion, technology can be a powerful tool for good.",
+  "wer": 0.0,
+  "dur": 3.71,
+  "bytes": 17040
+ },
+ {
+  "kind": "s",
+  "key": "47cf3030",
+  "text": "Her story tells us that great ideas do not only belong to famous scientists or inventors.",
+  "asr": "Her story tells us that great ideas do not only belong to famous scientists or inventors.",
+  "wer": 0.0,
+  "dur": 5.83,
+  "bytes": 28056
+ },
+ {
+  "kind": "s",
+  "key": "55673cd1",
+  "text": "Teenagers can also find problems around them, come up with creative solutions and make a real difference to the world.",
+  "asr": "Teenagers can also find problems around them, come up with creative solutions, and make a real difference to the world.",
+  "wer": 0.0,
+  "dur": 6.91,
+  "bytes": 32472
+ },
+ {
+  "kind": "s",
+  "key": "83de9ac9",
+  "text": "As long as they are willing to take action.",
+  "asr": "as long as they are willing to take action.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "ddcc040e",
+  "text": "In the dry deserts of North America, there is a special plant called Selaginella lepidophylla.",
+  "asr": "In the dry deserts of North America, there is a special plant called Salaginella lepidophila.",
+  "wer": 0.133,
+  "dur": 5.4,
+  "bytes": 25008
+ },
+ {
+  "kind": "s",
+  "key": "d8469d1b",
+  "text": "Most plants in hot and dry environments try their best to keep every drop of water inside their leaves.",
+  "asr": "Most plants in hot and dry environments try their best to keep every drop of water inside their leaves.",
+  "wer": 0.0,
+  "dur": 6.2,
+  "bytes": 28104
+ },
+ {
+  "kind": "s",
+  "key": "48acc95e",
+  "text": "However, when a long dry period comes, this special plant acts in a completely different way: it gives up its water, curls its branches into a brown ball, and looks as if it were totally dead.",
+  "asr": "However, when a long dry period comes, this special plant acts in a completely different way. It gives up its water, curls its branches into a brown ball, and looks as if it were totally dead.",
+  "wer": 0.0,
+  "dur": 12.08,
+  "bytes": 54216
+ },
+ {
+  "kind": "s",
+  "key": "adf221bf",
+  "text": "Although it looks dead, the plant is still alive.",
+  "asr": "Although it looks dead, the plant is still alive.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "6762353c",
+  "text": "The dry ball can even be moved by the wind across the sand.",
+  "asr": "The dry ball can even be moved by the wind across the sand.",
+  "wer": 0.0,
+  "dur": 3.52,
+  "bytes": 17376
+ },
+ {
+  "kind": "s",
+  "key": "645da644",
+  "text": "How can the plant stay alive for such a long time?",
+  "asr": "How can the plant stay alive for such a long time?",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "51638a8c",
+  "text": "Scientists have found that it has some special ways to protect itself.",
+  "asr": "Scientists have found that it has some special ways to protect itself.",
+  "wer": 0.0,
+  "dur": 3.74,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "e8b07d5e",
+  "text": "When there is not enough water, the plant makes some natural sugars.",
+  "asr": "When there is not enough water, the plant makes some natural sugars.",
+  "wer": 0.0,
+  "dur": 3.63,
+  "bytes": 18096
+ },
+ {
+  "kind": "s",
+  "key": "a37c2058",
+  "text": "These sugars help protect it from being hurt.",
+  "asr": "These sugars help protect it from being hurt.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 11280
+ },
+ {
+  "kind": "s",
+  "key": "8a7a1a35",
+  "text": "At the same time, the plant slows down its life activities.",
+  "asr": "At the same time, the plant slows down its life activities.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16752
+ },
+ {
+  "kind": "s",
+  "key": "4726aa6c",
+  "text": "In this way, it can wait for water without using much energy or water.",
+  "asr": "In this way, it can wait for water without using much energy or water.",
+  "wer": 0.0,
+  "dur": 4.42,
+  "bytes": 20112
+ },
+ {
+  "kind": "s",
+  "key": "4e1b1e7d",
+  "text": "It is almost like going into a long sleep.",
+  "asr": "It is almost like going into a long sleep.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 11280
+ },
+ {
+  "kind": "s",
+  "key": "61f1a664",
+  "text": "The real magic happens when rain finally arrives in the desert.",
+  "asr": "The real magic happens when rain finally arrives in the desert.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17856
+ },
+ {
+  "kind": "s",
+  "key": "98882078",
+  "text": "As soon as its dry roots touch water, the plant revives quickly.",
+  "asr": "As soon as its dry roots touch water, the plant revives quickly.",
+  "wer": 0.0,
+  "dur": 3.7,
+  "bytes": 17280
+ },
+ {
+  "kind": "s",
+  "key": "afe8ed95",
+  "text": "Within just three to four hours, the brown ball begins to unfold its branches.",
+  "asr": "Within just three to four hours, the brown ball begins to unfold its branches.",
+  "wer": 0.0,
+  "dur": 4.77,
+  "bytes": 22824
+ },
+ {
+  "kind": "s",
+  "key": "0d2a4fd4",
+  "text": "In less than twenty-four hours, the dry brown ball turns into a bright green, healthy plant again.",
+  "asr": "In less than 24 hours, the dry brown ball turns into a bright green, healthy plant again.",
+  "wer": 0.0,
+  "dur": 5.65,
+  "bytes": 26400
+ },
+ {
+  "kind": "s",
+  "key": "52ae438f",
+  "text": "Because of this amazing change, people also call it the \"resurrection plant\".",
+  "asr": "Because of this amazing change, people also call it the resurrection plant.",
+  "wer": 0.0,
+  "dur": 4.35,
+  "bytes": 21000
+ },
+ {
+  "kind": "s",
+  "key": "7a9efed0",
+  "text": "Today, scientists are studying this plant to learn more about its way of surviving dry weather.",
+  "asr": "Today, scientists are studying this plant to learn more about its way of surviving dry weather.",
+  "wer": 0.0,
+  "dur": 5.44,
+  "bytes": 26304
+ },
+ {
+  "kind": "s",
+  "key": "f1a13a1b",
+  "text": "They hope this knowledge may one day help crops, such as vegetables and grains, grow better when there is not enough water.",
+  "asr": "They hope this knowledge may one day help crops, such as vegetables and grains, grow better when there is not enough water.",
+  "wer": 0.0,
+  "dur": 6.97,
+  "bytes": 32712
+ },
+ {
+  "kind": "s",
+  "key": "d129e134",
+  "text": "The plant shows us that even a small plant can have a surprising way to survive in difficult situations.",
+  "asr": "The plant shows us that even a small plant can have a surprising way to survive in difficult situations.",
+  "wer": 0.0,
+  "dur": 6.3,
+  "bytes": 29544
+ },
+ {
+  "kind": "s",
+  "key": "dc640427",
+  "text": "How to Do Group Work Well.",
+  "asr": "How to do group work well.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7848
+ },
+ {
+  "kind": "s",
+  "key": "433bfdb3",
+  "text": "Group work is common at school.",
+  "asr": "Group work is common at school.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8520
+ },
+ {
+  "kind": "s",
+  "key": "2eefe797",
+  "text": "Teachers often ask students to finish tasks in small groups.",
+  "asr": "Teachers often ask students to finish tasks in small groups.",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 17424
+ },
+ {
+  "kind": "s",
+  "key": "87a7306b",
+  "text": "It gives you a chance to learn new knowledge and practice working with others.",
+  "asr": "It gives you a chance to learn new knowledge and practice working with others.",
+  "wer": 0.0,
+  "dur": 3.86,
+  "bytes": 18624
+ },
+ {
+  "kind": "s",
+  "key": "17a7312e",
+  "text": "However, a group work is not always easy.",
+  "asr": "However, a group work is not always easy.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12480
+ },
+ {
+  "kind": "s",
+  "key": "3762fe3e",
+  "text": "You may meet different opinions, and sometimes a member may not do their share.",
+  "asr": "You may meet different opinions, and sometimes a member may not do their share.",
+  "wer": 0.0,
+  "dur": 4.4,
+  "bytes": 21288
+ },
+ {
+  "kind": "s",
+  "key": "406b7717",
+  "text": "Take time to talk about your goal before you start.",
+  "asr": "Take time to talk about your goal before you start.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "520d55a8",
+  "text": "What must the group finish?",
+  "asr": "What must the group finish?",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "e096c205",
+  "text": "Then discuss each member's strengths.",
+  "asr": "then discuss each member's strengths.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 10104
+ },
+ {
+  "kind": "s",
+  "key": "3bf31e80",
+  "text": "Some students are good at organizing and writing ideas.",
+  "asr": "Some students are good at organizing and writing ideas.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 15696
+ },
+ {
+  "kind": "s",
+  "key": "8e79b4c9",
+  "text": "Others are good at drawing, speaking, or collecting information.",
+  "asr": "Others are good at drawing, speaking, or collecting information.",
+  "wer": 0.0,
+  "dur": 3.74,
+  "bytes": 17040
+ },
+ {
+  "kind": "s",
+  "key": "13dcf392",
+  "text": "Use these strengths to give everyone a proper job.",
+  "asr": "Use these strengths to give everyone a proper job.",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "4189cfa9",
+  "text": "Also make a few simple rules, such as listening, sharing work, and finishing tasks on time.",
+  "asr": "Also make a few simple rules, such as listening, sharing work, and finishing tasks on time.",
+  "wer": 0.0,
+  "dur": 5.42,
+  "bytes": 25056
+ },
+ {
+  "kind": "s",
+  "key": "858eb899",
+  "text": "Listen carefully when others share their ideas.",
+  "asr": "Listen carefully when others share their ideas.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12744
+ },
+ {
+  "kind": "s",
+  "key": "c56a8584",
+  "text": "Do not interrupt.",
+  "asr": "Do not interrupt.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6240
+ },
+ {
+  "kind": "s",
+  "key": "d6640082",
+  "text": "Try to understand their point of view, even if it is different from yours.",
+  "asr": "Try to understand their point of view, even if it is different from yours.",
+  "wer": 0.0,
+  "dur": 3.98,
+  "bytes": 19392
+ },
+ {
+  "kind": "s",
+  "key": "c4efc45e",
+  "text": "Good listening helps the group work better.",
+  "asr": "Good listening helps the group work better.",
+  "wer": 0.0,
+  "dur": 2.46,
+  "bytes": 11352
+ },
+ {
+  "kind": "s",
+  "key": "7a8a92b3",
+  "text": "Be polite if you disagree with a plan.",
+  "asr": "Be polite if you disagree with a plan.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "6d629fb1",
+  "text": "Explain your idea calmly and clearly.",
+  "asr": "Explain your idea calmly and clearly.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10512
+ },
+ {
+  "kind": "s",
+  "key": "4d97dc9b",
+  "text": "Do not argue loudly or shout at your teammates.",
+  "asr": "Do not argue loudly or shout at your teammates.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 12984
+ },
+ {
+  "kind": "s",
+  "key": "ae191f02",
+  "text": "Instead, discuss together and look for a better way.",
+  "asr": "Instead, discuss together and look for a better way.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14424
+ },
+ {
+  "kind": "s",
+  "key": "658b0ef8",
+  "text": "If someone does not do their part, talk to them kindly first.",
+  "asr": "If someone does not do their part, talk to them kindly first.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 16008
+ },
+ {
+  "kind": "s",
+  "key": "2d1a1a7a",
+  "text": "If the problem continues, ask your teacher for help.",
+  "asr": "If the problem continues, ask your teacher for help.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14400
+ },
+ {
+  "kind": "s",
+  "key": "61c2b73d",
+  "text": "That is not telling on someone.",
+  "asr": "That is not telling on someone.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "abd91652",
+  "text": "In fact, it is solving a group problem.",
+  "asr": "In fact, it is solving a group problem.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 10680
+ },
+ {
+  "kind": "s",
+  "key": "34e5697a",
+  "text": "Set small deadlines for each part.",
+  "asr": "Set small deadlines for each part.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "013488a9",
+  "text": "You should check your progress often.",
+  "asr": "You should check your progress often.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 8928
+ },
+ {
+  "kind": "s",
+  "key": "ea136377",
+  "text": "If some tasks are behind schedule, discuss how to fix them right away.",
+  "asr": "If some tasks are behind schedule, discuss how to fix them right away.",
+  "wer": 0.0,
+  "dur": 4.03,
+  "bytes": 18936
+ },
+ {
+  "kind": "s",
+  "key": "2967131f",
+  "text": "Make sure everyone does a fair share and gets credit for real work.",
+  "asr": "Make sure everyone does a fair share and gets credit for real work.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 17376
+ },
+ {
+  "kind": "s",
+  "key": "20b50baf",
+  "text": "Good group work can be fun and useful.",
+  "asr": "Good group work can be fun and useful.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10848
+ },
+ {
+  "kind": "s",
+  "key": "921ee513",
+  "text": "You can finish the task better and learn from your classmates.",
+  "asr": "you can finish the task better and learn from your classmates.",
+  "wer": 0.0,
+  "dur": 3.4,
+  "bytes": 16128
+ },
+ {
+  "kind": "s",
+  "key": "7957c4b1",
+  "text": "Group work teaches communication, respect, and problem-solving.",
+  "asr": "Group work teaches communication, respect, and problem-solving.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 17760
+ },
+ {
+  "kind": "s",
+  "key": "e2094574",
+  "text": "The above skills will help you in school and in life.",
+  "asr": "The above skills will help you in school and in life.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "6733aafa",
+  "text": "Dialogue · Asking About Nice Places in Town.",
+  "asr": "Dialogue asking about nice places in town.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 13200
+ },
+ {
+  "kind": "s",
+  "key": "db67a167",
+  "text": "Matt: Excuse me! I'm new here. I know nothing about the town. Could you help me?",
+  "asr": "Matt, excuse me. I'm new here. I know nothing about the town. Could you help me?",
+  "wer": 0.0,
+  "dur": 4.52,
+  "bytes": 20928
+ },
+ {
+  "kind": "s",
+  "key": "96bd09c5",
+  "text": "Julie: Sure! What do you want to know about the town?",
+  "asr": "Julia, sure. What do you want to know about the town?",
+  "wer": 0.091,
+  "dur": 3.0,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "c02525a7",
+  "text": "Matt: I'm looking for some nice places to relax. Could you tell me where to get some great coffee?",
+  "asr": "Matt, I'm looking for some nice places to relax. Could you tell me where to get some great coffee?",
+  "wer": 0.0,
+  "dur": 5.41,
+  "bytes": 25440
+ },
+ {
+  "kind": "s",
+  "key": "de1dd453",
+  "text": "Julie: Sunlight Café. It serves the smoothest coffee. You'll love it.",
+  "asr": "Julia Sunlight Cafe. It serves the smoothest coffee. You'll love it.",
+  "wer": 0.182,
+  "dur": 4.41,
+  "bytes": 20592
+ },
+ {
+  "kind": "s",
+  "key": "a1a0409b",
+  "text": "Matt: Sounds wonderful. By the way, do you know the City Book House?",
+  "asr": "Matt sounds wonderful. By the way, do you know the City Book House?",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "70b6f138",
+  "text": "Julie: Yes. It has the newest books and the quietest reading corner.",
+  "asr": "Julia, yes. It has the newest books and the quietest reading corner.",
+  "wer": 0.083,
+  "dur": 4.5,
+  "bytes": 21000
+ },
+ {
+  "kind": "s",
+  "key": "b9d04c95",
+  "text": "Matt: Nice. How can I get to the book house? I don't want to walk so far.",
+  "asr": "Matt, nice. How can I get to the book house? I don't want to walk so far.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 19080
+ },
+ {
+  "kind": "s",
+  "key": "24f5427b",
+  "text": "Julie: You could take Bus No. 6. It only takes about 15 minutes.",
+  "asr": "Julia, you could take bus number 6. It only takes about 15 minutes.",
+  "wer": 0.077,
+  "dur": 4.47,
+  "bytes": 21312
+ },
+ {
+  "kind": "s",
+  "key": "83db73d1",
+  "text": "Matt: Great. Could you tell me if there is a good place to enjoy paintings?",
+  "asr": "Matt, great. Could you tell me if there is a good place to enjoy paintings?",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 19584
+ },
+ {
+  "kind": "s",
+  "key": "68869041",
+  "text": "Julie: Riverside Gallery. It has the most wonderful paintings.",
+  "asr": "Julia Riverside Gallery. It has the most wonderful paintings",
+  "wer": 0.111,
+  "dur": 4.19,
+  "bytes": 19560
+ },
+ {
+  "kind": "s",
+  "key": "40ee8ada",
+  "text": "Matt: Can I go there today? I really want to see them.",
+  "asr": "Matt, can I go there today? I really want to see them.",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 13992
+ },
+ {
+  "kind": "s",
+  "key": "5b745e76",
+  "text": "Julie: Of course. It opens at nine a.m. and closes at five p.m. You can get there now.",
+  "asr": "Julia, of course. It opens at 9 a.m. and closes at 5 p.m. You can get there now.",
+  "wer": 0.056,
+  "dur": 5.79,
+  "bytes": 26664
+ },
+ {
+  "kind": "s",
+  "key": "428b8e83",
+  "text": "Matt: Great! Thanks a lot for your help.",
+  "asr": "Matt, great. Thanks a lot for your help.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "3669d631",
+  "text": "Julie: My pleasure.",
+  "asr": "Julia, my pleasure.",
+  "wer": 0.333,
+  "dur": 1.44,
+  "bytes": 6864
+ },
+ {
+  "kind": "s",
+  "key": "5c9efc02",
+  "text": "Cloze · The Pace of Bamboo and Growth.",
+  "asr": "Close the pace of bamboo and growth.",
+  "wer": 0.143,
+  "dur": 2.16,
+  "bytes": 10440
+ },
+ {
+  "kind": "s",
+  "key": "9322fd68",
+  "text": "Last summer vacation, I spent four weeks with my grandfather in a small village.",
+  "asr": "Last summer vacation, I spent four weeks with my grandfather in a small village.",
+  "wer": 0.0,
+  "dur": 4.9,
+  "bytes": 22800
+ },
+ {
+  "kind": "s",
+  "key": "accfb05e",
+  "text": "Grandpa loved making bamboo baskets by hand.",
+  "asr": "Grandpa loved making bamboo baskets by hand.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 14040
+ },
+ {
+  "kind": "s",
+  "key": "06c70fcc",
+  "text": "I watched him work and thought it looked easy.",
+  "asr": "I watched him work and thought it looked easy.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 10776
+ },
+ {
+  "kind": "s",
+  "key": "eab50807",
+  "text": "I asked if I could have a try.",
+  "asr": "I asked if I could have a try.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8808
+ },
+ {
+  "kind": "s",
+  "key": "f8fd786e",
+  "text": "Grandpa smiled and handed me a thin piece of bamboo.",
+  "asr": "Grandpa smiled and handed me a thin piece of bamboo.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15768
+ },
+ {
+  "kind": "s",
+  "key": "52b11de4",
+  "text": "At first, I was excited.",
+  "asr": "At first, I was excited.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8328
+ },
+ {
+  "kind": "s",
+  "key": "fb146f8e",
+  "text": "I bent the bamboo too hard, and it broke in half at once.",
+  "asr": "I bent the bamboo too hard, and it broke in half at once.",
+  "wer": 0.0,
+  "dur": 3.4,
+  "bytes": 15408
+ },
+ {
+  "kind": "s",
+  "key": "e89715a0",
+  "text": "I tried again and again, but I kept breaking the bamboo pieces.",
+  "asr": "I tried again and again, but I kept breaking the bamboo pieces.",
+  "wer": 0.0,
+  "dur": 3.82,
+  "bytes": 17328
+ },
+ {
+  "kind": "s",
+  "key": "82ac2430",
+  "text": "Soon I felt upset and wanted to give up.",
+  "asr": "Soon I felt upset and wanted to give up.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 11640
+ },
+ {
+  "kind": "s",
+  "key": "be934d43",
+  "text": "My hands got a little hurt from the hard bamboo, and I almost wanted to throw the pieces away.",
+  "asr": "My hands got a little hurt from the hard bamboo, and I almost wanted to throw the pieces away.",
+  "wer": 0.0,
+  "dur": 5.44,
+  "bytes": 25248
+ },
+ {
+  "kind": "s",
+  "key": "75922680",
+  "text": "Grandpa did not stop me or ask me to keep going.",
+  "asr": "Grandpa did not stop me or ask me to keep going.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "a316bfee",
+  "text": "He just sat beside me and showed me how he worked.",
+  "asr": "He just sat beside me and showed me how he worked.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "a19fdbcd",
+  "text": "He moved his hands slowly and softly.",
+  "asr": "He moved his hands slowly and softly.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "f4aed078",
+  "text": "\"Bamboo has its own pace,\" he said.",
+  "asr": "Bamboo has its own pace, he said.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10272
+ },
+ {
+  "kind": "s",
+  "key": "ba8484bc",
+  "text": "\"You can't force it to bend in your way.",
+  "asr": "You can't force it to bend in your way.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "92dc8ce8",
+  "text": "You need to understand it first.\"",
+  "asr": "You need to understand it first.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 9072
+ },
+ {
+  "kind": "s",
+  "key": "52a1f923",
+  "text": "I watched carefully and followed his steps.",
+  "asr": "I watch carefully and followed his steps.",
+  "wer": 0.143,
+  "dur": 2.19,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "df5b2496",
+  "text": "Hours passed.",
+  "asr": "Hours passed.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5760
+ },
+ {
+  "kind": "s",
+  "key": "fd2cde92",
+  "text": "My back ached, and my fingers felt sore.",
+  "asr": "My back ached and my fingers felt sore.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "3dc84088",
+  "text": "I slowed down and learned not to use too much strength all at once.",
+  "asr": "I slowed down and learned not to use too much strength all at once.",
+  "wer": 0.0,
+  "dur": 3.74,
+  "bytes": 17544
+ },
+ {
+  "kind": "s",
+  "key": "6fc81b91",
+  "text": "Little by little, I learned to control my strength.",
+  "asr": "Little by little, I learned to control my strength.",
+  "wer": 0.0,
+  "dur": 2.85,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "fe633e53",
+  "text": "On the fifth day, I finally finished a small basket!",
+  "asr": "On the fifth day, I finally finished a small basket.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14712
+ },
+ {
+  "kind": "s",
+  "key": "771814c4",
+  "text": "Although it was not perfect, it could hold a few small stones well.",
+  "asr": "Although it was not perfect, it could hold a few small stones well.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 17664
+ },
+ {
+  "kind": "s",
+  "key": "b11c5ef3",
+  "text": "That experience taught me more than how to make bamboo baskets.",
+  "asr": "That experience taught me more than how to make bamboo baskets.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "d3e39102",
+  "text": "In my school life, I always wanted fast progress.",
+  "asr": "In my school life, I always wanted fast progress.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14952
+ },
+ {
+  "kind": "s",
+  "key": "133db18f",
+  "text": "When I couldn't get good grades quickly, I felt worried.",
+  "asr": "When I couldn't get good grades quickly, I felt worried.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13488
+ },
+ {
+  "kind": "s",
+  "key": "0c89da35",
+  "text": "Now I know growth is not a race.",
+  "asr": "Now I know growth is not a race.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9984
+ },
+ {
+  "kind": "s",
+  "key": "2212c867",
+  "text": "Some things need time and care.",
+  "asr": "Some things need time and care.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9048
+ },
+ {
+  "kind": "s",
+  "key": "c054d6e4",
+  "text": "We cannot push everything forward in a hurry.",
+  "asr": "We cannot push everything forward in a hurry.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11904
+ },
+ {
+  "kind": "s",
+  "key": "8dcd1109",
+  "text": "I will carry this lesson with me.",
+  "asr": "I will carry this lesson with me.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 8808
+ },
+ {
+  "kind": "s",
+  "key": "fa967ad7",
+  "text": "Every small, careful effort brings us closer to our goals.",
+  "asr": "Every small, careful effort brings us closer to our goals.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16080
+ },
+ {
+  "kind": "s",
+  "key": "10d6911f",
+  "text": "We need to respect the pace of our own growth, just like respecting the bamboo, and move forward with a peaceful heart, just as the bamboo teaches us.",
+  "asr": "We need to respect the pace of our own growth, just like respecting the bamboo, and move forward with a peaceful heart, just as the bamboo teaches us.",
+  "wer": 0.0,
+  "dur": 8.56,
+  "bytes": 39288
+ },
+ {
+  "kind": "s",
+  "key": "1198416d",
+  "text": "Making Tanghulu in Beijing.",
+  "asr": "making Tang Hulu in Beijing.",
+  "wer": 0.5,
+  "dur": 1.69,
+  "bytes": 8352
+ },
+ {
+  "kind": "s",
+  "key": "804e635d",
+  "text": "During my trip to Beijing this winter, my friend Yaming took me to a local street market to try Tanghulu.",
+  "asr": "During my trip to Beijing this winter, my friend Yaming took me to a local street market to try Tong hulu.",
+  "wer": 0.1,
+  "dur": 6.35,
+  "bytes": 29208
+ },
+ {
+  "kind": "s",
+  "key": "9d1b67bf",
+  "text": "As a visitor from the UK who loved traditional snacks, I was happy to taste a special Chinese treat made of fresh hawthorns on a stick.",
+  "asr": "As a visitor from the UK who loved traditional snacks, I was happy to taste a special Chinese treat made of fresh hawthorns on a stick.",
+  "wer": 0.0,
+  "dur": 8.47,
+  "bytes": 40056
+ },
+ {
+  "kind": "s",
+  "key": "c4f6b61b",
+  "text": "The market was full of colourful snacks.",
+  "asr": "The market was full of colorful snacks.",
+  "wer": 0.143,
+  "dur": 2.2,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "707c3ac5",
+  "text": "Standing near a big pot of hot sugar, I watched the seller coat the red fruit with sugar.",
+  "asr": "Standing near a big pot of hot sugar, I watch the cellar coat the red fruit with sugar.",
+  "wer": 0.111,
+  "dur": 5.06,
+  "bytes": 23448
+ },
+ {
+  "kind": "s",
+  "key": "e4cd902b",
+  "text": "I felt like I could almost taste the sweet sugar coating.",
+  "asr": "I felt like I could almost taste the sweet sugar coating.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "9a9abdcd",
+  "text": "Then, Yaming got two sticks and invited me to make one myself.",
+  "asr": "Then, Yamming got two sticks, and invited me to make one myself.",
+  "wer": 0.083,
+  "dur": 3.9,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "536b14ab",
+  "text": "However, holding the cold stick over the hot pot, I felt a little nervous.",
+  "asr": "However, holding the cold stick over the hot pot, I felt a little nervous.",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 19608
+ },
+ {
+  "kind": "s",
+  "key": "50a3a693",
+  "text": "\"What if I drop the fruit into the sugar and burn my fingers?\" I thought.",
+  "asr": "What if I dropped the fruit into the sugar and burned my fingers? I thought.",
+  "wer": 0.133,
+  "dur": 3.92,
+  "bytes": 18816
+ },
+ {
+  "kind": "s",
+  "key": "bbdda792",
+  "text": "At first, I couldn't make anything nice because my hands shook badly.",
+  "asr": "At first, I couldn't make anything nice, because my hands shook badly.",
+  "wer": 0.0,
+  "dur": 4.16,
+  "bytes": 19440
+ },
+ {
+  "kind": "s",
+  "key": "31fcf128",
+  "text": "I made a big mess on my first try, but Yaming did not mind at all.",
+  "asr": "I made a big mess on my first try, but Yamming did not mind at all.",
+  "wer": 0.062,
+  "dur": 3.92,
+  "bytes": 18816
+ },
+ {
+  "kind": "s",
+  "key": "3430bac8",
+  "text": "Instead, he smiled politely and showed me how to move the stick slowly in a circle.",
+  "asr": "Instead, he smiled politely and showed me how to move the stick slowly in a circle.",
+  "wer": 0.0,
+  "dur": 4.74,
+  "bytes": 21936
+ },
+ {
+  "kind": "s",
+  "key": "a0dd0bcd",
+  "text": "He was much more careful than I was when he covered each hawthorn with sugar.",
+  "asr": "He was much more careful than I was when he covered each hawthorn with sugar.",
+  "wer": 0.0,
+  "dur": 4.22,
+  "bytes": 20280
+ },
+ {
+  "kind": "s",
+  "key": "608733df",
+  "text": "When I saw how Yaming did that, I decided to give it another go.",
+  "asr": "When I saw how Yamming did that, I decided to give it another go.",
+  "wer": 0.071,
+  "dur": 3.77,
+  "bytes": 17112
+ },
+ {
+  "kind": "s",
+  "key": "0a213573",
+  "text": "After practicing twice, I put another stick into the sugar pot, then spun it quickly, and this time I made it.",
+  "asr": "After practicing twice, I put another stick into the sugar pot, then spun it quickly, and this time I made it.",
+  "wer": 0.0,
+  "dur": 6.66,
+  "bytes": 30216
+ },
+ {
+  "kind": "s",
+  "key": "4c919d67",
+  "text": "When I took my first big bite, the sugar tasted fantastic and Yaming nodded with great joy.",
+  "asr": "When I took my first big bite, the sugar tasted fantastic and yamming nodded with great joy.",
+  "wer": 0.059,
+  "dur": 5.95,
+  "bytes": 27744
+ },
+ {
+  "kind": "s",
+  "key": "167ecf26",
+  "text": "This experience became one of the most unforgettable memories I had during this trip.",
+  "asr": "This experience became one of the most unforgettable memories I had during this trip.",
+  "wer": 0.0,
+  "dur": 5.03,
+  "bytes": 23184
+ },
+ {
+  "kind": "s",
+  "key": "d3bce6ab",
+  "text": "Dear teachers and classmates.",
+  "asr": "Dear Teachers and Classmates.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8448
+ },
+ {
+  "kind": "s",
+  "key": "e22d4a4b",
+  "text": "I am Li Hua.",
+  "asr": "I am Li Hua.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4848
+ },
+ {
+  "kind": "s",
+  "key": "6238cc36",
+  "text": "It's my great honor to share my ideas and story about friendship here.",
+  "asr": "It's my great honor to share my ideas and story about friendship here.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 20232
+ },
+ {
+  "kind": "s",
+  "key": "e5f1aa22",
+  "text": "In my eyes, friendship means helping each other and growing together.",
+  "asr": "In my eyes, friendship means helping each other and growing together.",
+  "wer": 0.0,
+  "dur": 3.86,
+  "bytes": 18480
+ },
+ {
+  "kind": "s",
+  "key": "2972d9a4",
+  "text": "Last term, I failed a maths test and felt very upset.",
+  "asr": "Last term, I failed a maths test and felt very upset.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 16752
+ },
+ {
+  "kind": "s",
+  "key": "7cc13120",
+  "text": "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
+  "asr": "My best friend sat down beside me and said, don't worry, let's work on it together.",
+  "wer": 0.0,
+  "dur": 4.94,
+  "bytes": 22008
+ },
+ {
+  "kind": "s",
+  "key": "46bfc6a6",
+  "text": "After that, she helped me with maths every afternoon.",
+  "asr": "After that, she helped me with maths every afternoon.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "63a5190d",
+  "text": "She was weak in English, so I helped her practise speaking in return.",
+  "asr": "She was weak in English, so I helped her practice speaking in return.",
+  "wer": 0.077,
+  "dur": 3.78,
+  "bytes": 17376
+ },
+ {
+  "kind": "s",
+  "key": "e890e9d3",
+  "text": "Now both of us are doing much better in our studies.",
+  "asr": "Now both of us are doing much better in our studies.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 14568
+ },
+ {
+  "kind": "s",
+  "key": "eb21b79d",
+  "text": "I am more confident in maths, and she is no longer afraid to speak English in class.",
+  "asr": "I am more confident in maths, and she is no longer afraid to speak English in class.",
+  "wer": 0.0,
+  "dur": 4.98,
+  "bytes": 23568
+ },
+ {
+  "kind": "s",
+  "key": "a961c422",
+  "text": "We are also closer than ever before.",
+  "asr": "We are also closer than ever before.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "0de2e7a3",
+  "text": "True friends make us better people.",
+  "asr": "True friends make us better people.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9984
+ },
+ {
+  "kind": "s",
+  "key": "44ed1da1",
+  "text": "Thank you for listening!",
+  "asr": "Thank you for listening.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6792
+ }
+]
