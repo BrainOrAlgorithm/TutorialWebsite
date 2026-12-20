@@ -3347,5 +3347,139 @@
                            "https://v.douyin.com/wBziDTjv1DU/",
                            "https://www.douyin.com/note/7600771732676947822"
                        ]
+    },
+    {
+        "index":  239,
+        "id":  "jn-7-eng-b-zhangqiu-fin-2025",
+        "file":  "papers/jn-7-eng-b-zhangqiu-fin-2025.js",
+        "title":  "2025年6月济南市章丘区七年级下学期期末英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "章丘区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/Yb0DVGLYypM/",
+                           "https://www.douyin.com/note/7649196513058426112"
+                       ]
+    },
+    {
+        "index":  240,
+        "id":  "jn-8-eng-a-zhangqiu-mid-2026",
+        "file":  "papers/jn-8-eng-a-zhangqiu-mid-2026.js",
+        "title":  "2026年11月济南市章丘区八年级上学期期中英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "章丘区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/Gsg0YLLPVOU/",
+                           "https://www.douyin.com/note/7707204050719005411"
+                       ]
+    },
+    {
+        "index":  241,
+        "id":  "jn-7-eng-a-licheng-mid-2026",
+        "file":  "papers/jn-7-eng-a-licheng-mid-2026.js",
+        "title":  "2026年11月济南市历城区七年级上学期期中英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "历城区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/8eQiBJHz8Cs/",
+                           "https://www.douyin.com/note/7707677859528387786"
+                       ]
+    },
+    {
+        "index":  242,
+        "id":  "jn-7-eng-a-zhangqiu-mid-2025",
+        "file":  "papers/jn-7-eng-a-zhangqiu-mid-2025.js",
+        "title":  "2025年11月济南市章丘区七年级上学期期中英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "章丘区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/I3UOznfU_eM/",
+                           "https://www.douyin.com/note/7698260411392478464"
+                       ]
+    },
+    {
+        "index":  243,
+        "id":  "jn-7-eng-b-lixia-fin-2026",
+        "file":  "papers/jn-7-eng-b-lixia-fin-2026.js",
+        "title":  "2026年6月济南市历下区七年级下学期期末英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "历下区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a431cd8000000001102c4d5"
+                       ]
+    },
+    {
+        "index":  244,
+        "id":  "jn-8-eng-a-lixia-fin-2026",
+        "file":  "papers/jn-8-eng-a-lixia-fin-2026.js",
+        "title":  "2026年1月济南市历下区八年级上学期期末英语真题（含官方参考答案与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "历下区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aca17fb000000001203df4c"
+                       ]
+    },
+    {
+        "index":  245,
+        "id":  "jn-8-eng-a-huaiyin-fin-2026",
+        "file":  "papers/jn-8-eng-a-huaiyin-fin-2026.js",
+        "title":  "2026年1月济南市槐荫区八年级上学期期末英语真题（含参考答案详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "槐荫区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697815aa000000001a026e2b"
+                       ]
+    },
+    {
+        "index":  246,
+        "id":  "jn-8-eng-a-licheng-mid-2026",
+        "file":  "papers/jn-8-eng-a-licheng-mid-2026.js",
+        "title":  "2026年11月济南市历城区八年级上学期期中英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "历城区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af400d0000000001603c792"
+                       ]
+    },
+    {
+        "index":  247,
+        "id":  "jn-8-eng-a-gaoxin-mid-2026",
+        "file":  "papers/jn-8-eng-a-gaoxin-mid-2026.js",
+        "title":  "2026年11月济南高新区八年级上学期期中英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "高新区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aeb3a24000000001a017916"
+                       ]
+    },
+    {
+        "index":  248,
+        "id":  "jn-8-eng-b-huaiyin-mid-2026",
+        "file":  "papers/jn-8-eng-b-huaiyin-mid-2026.js",
+        "title":  "2026年4月济南市槐荫区八年级下学期期中英语真题（含官方参考答案与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "槐荫区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69eff07700000000230058d7"
+                       ]
     }
 ]

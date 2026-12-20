@@ -1,7 +1,7 @@
-# 泉城题库 PRO · 全站 238 套真题原始来源链接备份总表
+# 泉城题库 PRO · 全站 248 套真题原始来源链接备份总表
 
 - 更新时间：2026-12-19 10:35:49
-- 收录套卷总数：**238 套**（其中精准逐卷映射链接：**219 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
+- 收录套卷总数：**248 套**（其中精准逐卷映射链接：**219 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
 
 | # | 年份 | 年级 | 学科 | 区县 | 试卷名称 | 试卷文件 | 原始来源链接 / 出处 |
 |---:|:---:|:---:|:---:|:---:|---|---|---|
@@ -243,3 +243,13 @@
 | 236 | `jn-9-eng-a-tianqiao-mid-2025` | 英语 | 九年级 | 天桥区 | 2025年11月济南市天桥区九年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/69184bbc0000000007031df3 |
 | 237 | `jn-9-eng-a-zhangqiu-mid-2026` | 英语 | 九年级 | 章丘区 | 2026年11月济南市章丘区九年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/6af6af7f0000000024030c76 |
 | 238 | `jn-9-eng-a-shandong-fin-2026` | 英语 | 九年级 | 省市联考 | 2026年1月山东省统考九年级上学期期末英语真题 | https://v.douyin.com/wBziDTjv1DU/ (https://www.douyin.com/note/7600771732676947822) |
+| 239 | `jn-7-eng-b-zhangqiu-fin-2025` | 英语 | 七年级 | 章丘区 | 2025年6月济南市章丘区七年级下学期期末英语真题 | https://v.douyin.com/Yb0DVGLYypM/ (https://www.douyin.com/note/7649196513058426112) |
+| 240 | `jn-8-eng-a-zhangqiu-mid-2026` | 英语 | 八年级 | 章丘区 | 2026年11月济南市章丘区八年级上学期期中英语真题 | https://v.douyin.com/Gsg0YLLPVOU/ (https://www.douyin.com/note/7707204050719005411) |
+| 241 | `jn-7-eng-a-licheng-mid-2026` | 英语 | 七年级 | 历城区 | 2026年11月济南市历城区七年级上学期期中英语真题 | https://v.douyin.com/8eQiBJHz8Cs/ (https://www.douyin.com/note/7707677859528387786) |
+| 242 | `jn-7-eng-a-zhangqiu-mid-2025` | 英语 | 七年级 | 章丘区 | 2025年11月济南市章丘区七年级上学期期中英语真题 | https://v.douyin.com/I3UOznfU_eM/ (https://www.douyin.com/note/7698260411392478464) |
+| 243 | `jn-7-eng-b-lixia-fin-2026` | 英语 | 七年级 | 历下区 | 2026年6月济南市历下区七年级下学期期末英语真题 | https://www.xiaohongshu.com/discovery/item/6a431cd8000000001102c4d5 |
+| 244 | `jn-8-eng-a-lixia-fin-2026` | 英语 | 八年级 | 历下区 | 2026年1月济南市历下区八年级上学期期末英语真题 | https://www.xiaohongshu.com/discovery/item/6aca17fb000000001203df4c |
+| 245 | `jn-8-eng-a-huaiyin-fin-2026` | 英语 | 八年级 | 槐荫区 | 2026年1月济南市槐荫区八年级上学期期末英语真题 | https://www.xiaohongshu.com/discovery/item/697815aa000000001a026e2b |
+| 246 | `jn-8-eng-a-licheng-mid-2026` | 英语 | 八年级 | 历城区 | 2026年11月济南市历城区八年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/6af400d0000000001603c792 |
+| 247 | `jn-8-eng-a-gaoxin-mid-2026` | 英语 | 八年级 | 高新区 | 2026年11月济南高新区八年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/6aeb3a24000000001a017916 |
+| 248 | `jn-8-eng-b-huaiyin-mid-2026` | 英语 | 八年级 | 槐荫区 | 2026年4月济南市槐荫区八年级下学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/69eff07700000000230058d7 |

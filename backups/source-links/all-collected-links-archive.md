@@ -477,3 +477,19 @@
 - **#237 2026.11 章丘区九上期中英语**：https://www.xiaohongshu.com/discovery/item/6af6af7f0000000024030c76
 - **#238 2026.1 山东统考九上期末英语**：https://v.douyin.com/wBziDTjv1DU/ (https://www.douyin.com/note/7600771732676947822)
 - **同卷核验（2026.6 章丘区八下期末英语 = 与已收录 jn-8-eng-b-gaoxin-fin-2026 100% 同卷）**：https://v.douyin.com/JceMdc-7Jy4/ (https://www.douyin.com/note/7657501680372894666)
+### 2026-12-20 批次三（#239–#248 七/八年级英语 10 套新卷 + 4 套同卷排重记录）
+- **#239 2025.6 章丘区七下期末英语**：https://v.douyin.com/Yb0DVGLYypM/ (https://www.douyin.com/note/7649196513058426112)
+- **#240 2026.11 章丘区八上期中英语**：https://v.douyin.com/Gsg0YLLPVOU/ (https://www.douyin.com/note/7707204050719005411)
+- **#241 2026.11 历城区七上期中英语**：https://v.douyin.com/8eQiBJHz8Cs/ (https://www.douyin.com/note/7707677859528387786)
+- **#242 2025.11 章丘区七上期中英语**：https://v.douyin.com/I3UOznfU_eM/ (https://www.douyin.com/note/7698260411392478464)
+- **#243 2026.6 历下区七下期末英语**：https://www.xiaohongshu.com/discovery/item/6a431cd8000000001102c4d5
+- **#244 2026.1 历下区八上期末英语**：https://www.xiaohongshu.com/discovery/item/6aca17fb000000001203df4c
+- **#245 2026.1 槐荫区八上期末英语**：https://www.xiaohongshu.com/discovery/item/697815aa000000001a026e2b
+- **#246 2026.11 历城区八上期中英语**：https://www.xiaohongshu.com/discovery/item/6af400d0000000001603c792
+- **#247 2026.11 高新区八上期中英语**：https://www.xiaohongshu.com/discovery/item/6aeb3a24000000001a017916
+- **#248 2026.4 槐荫区八下期中英语**：https://www.xiaohongshu.com/discovery/item/69eff07700000000230058d7
+- **排重跳过（与库内已有 150 分双语精解版完全同卷）**：
+  - 2025.11 天桥七上期中英语（= jn-7-eng-a-tianqiao-mid-2025）：https://v.douyin.com/iaJghp6DFR8/ (https://www.douyin.com/note/7572486685334911333)
+  - 2026.6 历城七下期末英语（= jn-7-eng-b-licheng-fin-2026）：https://www.xiaohongshu.com/discovery/item/6a4673d100000000060345e9
+  - 2026.4 育英八下期中英语（= jn-8-eng-b-yuying-mid-2026）：https://www.xiaohongshu.com/discovery/item/6a00906a0000000037036b4b
+  - 2026.1 章丘八上期末英语（= jn-8-zhangqiu-2026）：https://www.xiaohongshu.com/discovery/item/6963e19f000000000a03ccf7
