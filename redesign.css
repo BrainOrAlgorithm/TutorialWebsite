@@ -1125,3 +1125,5 @@ body .mcq-opt-text .opt-zh { display: block; margin-top: 2px; font-size: 0.84em;
 body .option-bank-item .opt-zh { display: block; margin-top: 2px; font-size: 0.88em; line-height: 1.55; color: var(--ew-text2); }
 body .mcq-opt-btn.opt-correct .opt-zh { color: inherit; opacity: 0.85; }
 body .exam-workspace[data-theme="dark"] .q-stem-zh::before { color: #9cc0ff; }
+body .wg-use-en { color: var(--ew-text); }
+body .wg-use-zh { margin-top: 2px; color: var(--ew-text2); font-size: 0.95em; }

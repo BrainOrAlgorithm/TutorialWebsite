@@ -3996,10 +3996,10 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "camera 照相机",
-            "B": "surprise 惊喜；意外的事",
-            "C": "truth 真相；事实",
-            "D": "store 商店"
+            "A": "照相机",
+            "B": "惊喜；意外的事",
+            "C": "真相；事实",
+            "D": "商店"
           }
         },
         {
@@ -4037,10 +4037,10 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "something 某事；某物",
-            "B": "anything 任何事；任何东西",
-            "C": "everything 一切；所有事",
-            "D": "nothing 没有什么；没有任何东西"
+            "A": "某事；某物",
+            "B": "任何事；任何东西",
+            "C": "一切；所有事",
+            "D": "没有什么；没有任何东西"
           }
         },
         {
@@ -4078,10 +4078,10 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "changed 改变（change 的过去式）",
-            "B": "worked 工作；起作用（work 的过去式）",
-            "C": "started 开始（start 的过去式）",
-            "D": "broke 打破；坏了（break 的过去式）"
+            "A": "改变（change 的过去式）",
+            "B": "工作；起作用（work 的过去式）",
+            "C": "开始（start 的过去式）",
+            "D": "打破；坏了（break 的过去式）"
           }
         },
         {
@@ -4119,10 +4119,10 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "classes 课；班级",
-            "B": "goals 目标",
-            "C": "activities 活动",
-            "D": "holidays 假期"
+            "A": "课；班级（class 的复数）",
+            "B": "目标（goal 的复数）",
+            "C": "活动（activity 的复数）",
+            "D": "假期（holiday 的复数）"
           }
         },
         {
@@ -4160,10 +4160,10 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "so 所以；因此",
-            "B": "but 但是",
-            "C": "or 或者；否则",
-            "D": "because 因为"
+            "A": "所以；因此",
+            "B": "但是",
+            "C": "或者；否则",
+            "D": "因为"
           }
         },
         {
@@ -6220,122 +6220,141 @@ window.JINAN_PAPERS.push({
             "w": "titled",
             "pos": "adj.",
             "zh": "题为……的；以……为标题的",
-            "inEssay": "the photos titled \"Champions Hand in Hand\""
+            "inEssay": "the photos titled \"Champions Hand in Hand\"",
+            "inEssayZh": "题为《携手冲线的冠军》的那组照片"
           },
           {
             "w": "sports meeting",
             "pos": "phr.",
             "zh": "运动会",
-            "inEssay": "at our spring sports meeting"
+            "inEssay": "at our spring sports meeting",
+            "inEssayZh": "在我们学校的春季运动会上"
           },
           {
             "w": "lead the race",
             "pos": "phr.",
             "zh": "在比赛中领先；领跑",
-            "inEssay": "No. 152 was leading the race"
+            "inEssay": "No. 152 was leading the race",
+            "inEssayZh": "152 号当时正在领跑"
           },
           {
             "w": "close behind",
             "pos": "phr.",
             "zh": "紧随其后",
-            "inEssay": "with No. 245 close behind"
+            "inEssay": "with No. 245 close behind",
+            "inEssayZh": "245 号紧随其后"
           },
           {
             "w": "unluckily",
             "pos": "adv.",
             "zh": "不幸地",
             "note": "叙事转折常用：Unluckily / Unfortunately, …",
-            "inEssay": "Unluckily, No. 152 suddenly fell over."
+            "inEssay": "Unluckily, No. 152 suddenly fell over.",
+            "inEssayZh": "不幸的是，152 号突然摔倒了。"
           },
           {
             "w": "fall over",
             "pos": "phr.",
             "zh": "摔倒；跌倒",
             "note": "过去式 fell over",
-            "inEssay": "suddenly fell over"
+            "inEssay": "suddenly fell over",
+            "inEssayZh": "突然摔倒了"
           },
           {
             "w": "instead of doing sth.",
             "pos": "phr.",
             "zh": "代替做某事；没有做某事而……",
-            "inEssay": "Instead of running past her"
+            "inEssay": "Instead of running past her",
+            "inEssayZh": "没有从她身边跑过去"
           },
           {
             "w": "at once",
             "pos": "phr.",
             "zh": "立刻；马上",
             "note": "= right away",
-            "inEssay": "stopped at once"
+            "inEssay": "stopped at once",
+            "inEssayZh": "立刻停了下来"
           },
           {
             "w": "hold out",
             "pos": "phr.",
             "zh": "伸出",
             "note": "过去式 held out",
-            "inEssay": "held out her hand"
+            "inEssay": "held out her hand",
+            "inEssayZh": "伸出了她的手"
           },
           {
             "w": "pull sb. up",
             "pos": "phr.",
             "zh": "把某人拉起来",
-            "inEssay": "pulled her up"
+            "inEssay": "pulled her up",
+            "inEssayZh": "把她拉了起来"
           },
           {
             "w": "support each other",
             "pos": "phr.",
             "zh": "互相扶持；互相支持",
-            "inEssay": "Supporting each other"
+            "inEssay": "Supporting each other",
+            "inEssayZh": "互相搀扶着"
           },
           {
             "w": "cross the finishing line",
             "pos": "phr.",
             "zh": "冲过终点线",
-            "inEssay": "crossed the finishing line"
+            "inEssay": "crossed the finishing line",
+            "inEssayZh": "冲过了终点线"
           },
           {
             "w": "side by side",
             "pos": "phr.",
             "zh": "并肩地；肩并肩",
-            "inEssay": "side by side"
+            "inEssay": "side by side",
+            "inEssayZh": "并肩地"
           },
           {
             "w": "cheer for sb.",
             "pos": "phr.",
             "zh": "为某人欢呼、加油",
-            "inEssay": "cheered for them"
+            "inEssay": "cheered for them",
+            "inEssayZh": "为她们欢呼喝彩"
           },
           {
             "w": "move",
             "pos": "v.",
             "zh": "使感动",
             "note": "be moved by … 被……感动",
-            "inEssay": "The story moved me deeply."
+            "inEssay": "The story moved me deeply.",
+            "inEssayZh": "这个故事深深地打动了我。"
           },
           {
             "w": "champion",
             "pos": "n.",
             "zh": "冠军（指人）",
             "note": "championship 锦标赛；冠军称号",
-            "inEssay": "a true champion"
+            "inEssay": "a true champion",
+            "inEssayZh": "一位真正的冠军"
           },
           {
             "w": "leave sb. behind",
             "pos": "phr.",
             "zh": "丢下某人；把某人落在后面",
-            "inEssay": "never leaves others behind"
+            "inEssay": "never leaves others behind",
+            "inEssayZh": "从不丢下别人"
           },
           {
             "w": "matter",
             "pos": "v.",
             "zh": "要紧；有关系",
             "note": "It doesn't matter. 没关系",
-            "inEssay": "Winning matters"
+            "inEssay": "Winning matters",
+            "inEssayZh": "输赢固然重要"
           },
           {
             "w": "kindness",
             "pos": "n.",
             "zh": "善良；友好的行为",
-            "inEssay": "kindness and friendship matter more"
+            "inEssay": "kindness and friendship matter more",
+            "inEssayZh": "善良和友谊更重要"
           }
         ],
         "keySentences": [

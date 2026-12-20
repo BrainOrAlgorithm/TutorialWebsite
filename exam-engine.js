@@ -1798,6 +1798,14 @@
     return (Array.isArray(arr) ? arr : []).filter((x) => x !== null && x !== undefined && x !== "");
   }
 
+  // 范文中含有某段文字的那一句的中文翻译（词汇表“范文中的用法”一栏的后备中文）
+  function wgSentenceZh(sec, frag) {
+    const f = String(frag || "").replace(/\s+/g, " ").trim().toLowerCase();
+    if (!f || !Array.isArray(sec.translation)) return "";
+    const hit = sec.translation.find((t) => t && t.en && String(t.en).replace(/\s+/g, " ").toLowerCase().includes(f));
+    return hit && hit.zh ? hit.zh : "";
+  }
+
   function renderWritingGuideHTML(sec) {
     const g = sec.writingGuide;
     if (!g || typeof g !== "object") return "";
@@ -1889,7 +1897,8 @@
             <thead><tr><th>词汇 / 短语</th><th>释义</th><th>范文中的用法</th></tr></thead>
             <tbody>${vocab.map((v) => {
               const it = typeof v === "string" ? { w: v } : v;
-              return `<tr><td><b>${escapeHTML(it.w || "")}</b>${it.pos ? ` <i>${escapeHTML(it.pos)}</i>` : ""}</td><td>${wgText(it.zh || "")}${it.note ? `<div class="wg-vnote">${wgText(it.note)}</div>` : ""}</td><td>${wgText(it.inEssay || "")}</td></tr>`;
+              const useZh = it.inEssayZh || wgSentenceZh(sec, it.inEssay);
+              return `<tr><td><b>${escapeHTML(it.w || "")}</b>${it.pos ? ` <i>${escapeHTML(it.pos)}</i>` : ""}</td><td>${wgText(it.zh || "")}${it.note ? `<div class="wg-vnote">${wgText(it.note)}</div>` : ""}</td><td><div class="wg-use-en">${wgText(it.inEssay || "")}</div>${useZh ? `<div class="wg-use-zh">${wgText(useZh)}</div>` : ""}</td></tr>`;
             }).join("")}</tbody>
           </table></div>
         </section>`);
