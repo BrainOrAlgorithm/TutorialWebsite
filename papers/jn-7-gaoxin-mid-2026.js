@@ -5105,46 +5105,49 @@ window.JINAN_PAPERS.push({
           "id": "81",
           "stem": "假设你是李华。即将来学校的交换生 Peter 要寄宿在你家里，为了让 Peter 能更好地融入你的家庭，请用英文给他写一封电子邮件介绍你的家人，包括年龄、外貌、性格、职业、兴趣爱好等，以及你和家人经常一起做的事情。\n\nDear Peter,\n    I'm glad to tell you something about my family. ____________________________\n    _____________________________________________________________________\n    Hope to see you soon!\n                                                                    Yours,\n                                                                    Li Hua",
           "score": 25,
-          "knowledgePoint": "书面表达 · 电子邮件（介绍家人：年龄、外貌、性格、职业、爱好、家庭活动）",
-          "sampleAnswer": "Dear Peter,\n    I'm glad to tell you something about my family. There are three people in my family: my father, my mother and me.\n    My father is 40 years old. He is tall and strong with short black hair. He is a helpful doctor and he is always friendly to everyone. In his free time, he enjoys playing Chinese chess and running. My mother is 38 years old. She has long hair and big bright eyes. She is a kind English teacher who loves reading and cooking delicious Chinese food for us.\n    On weekends, we often go hiking together or watch films at home. Sometimes we also play ping-pong in the park. We are all excited to welcome you!\n    Hope to see you soon!\n                                                                    Yours,\n                                                                    Li Hua",
-          "analysis": "**① 审题**：文体是写给交换生 Peter 的电子邮件，开头句和结尾已给出；人称以 I / we 和 he / she 为主，时态用一般现在时。\n**② 要点**：介绍家人的年龄、外貌、性格、职业、兴趣爱好，以及“你和家人经常一起做的事情”，共六项，缺一项都会扣分；最容易漏掉的是年龄和职业。\n**③ 结构**：总说家庭成员 → 逐个介绍每位家人（年龄 → 外貌 → 职业和性格 → 爱好）→ 全家常一起做的事 + 表达欢迎。\n**④ 语言**：用 with 短语描写外貌（tall and strong with short black hair），用 who 从句连接职业与爱好（a kind English teacher who loves …），用 enjoy / love doing 写爱好，注意三单动词加 -s。",
+          "knowledgePoint": "书面表达 · 电子邮件（向寄宿交换生介绍家人：年龄、外貌、性格、职业、爱好 + 一起做的事）",
+          "sampleAnswer": "Dear Peter,\n    I'm glad to tell you something about my family. There are three people in my family: my parents and me.\n    My father is 42 years old. He is tall and strong. He is kind and patient, so he is a good doctor. He likes playing Chinese chess. My mother is 40 years old. She has long hair and big eyes. She is friendly and funny. She is a music teacher, and she loves singing.\n    On weekends, we often play ping-pong or go hiking together. You can join us!\n    Hope to see you soon!\nYours,\nLi Hua",
+          "analysis": "**① 审题**：给即将寄宿在你家的交换生 Peter 写电子邮件，开头句和结尾已给出；介绍家人用第三人称单数，全文一般现在时；原题未规定词数，按七年级常规 60–90 词把握。\n**② 要点**：家人的年龄、外貌、性格、职业、兴趣爱好，以及你和家人经常一起做的事，共六项，缺一项都会扣分；最容易漏的是年龄和职业。\n**③ 结构**：There are three people in my family: my parents and me. 总说 → 爸爸、妈妈各按“年龄 → 外貌 → 性格 → 职业 → 爱好”介绍 → On weekends, we often play ping-pong or go hiking together. → 邀请 You can join us! → 给出的结尾。\n**④ 语言**：be + 数字 + years old；She has long hair and big eyes.（三单用 has，hair 不可数）；He is kind and patient, so he is a good doctor.（so 连接性格和职业）；like / love doing。范文正文 79 词。",
           "handout": {
-            "core": "六个要点：age / looks / personality / job / hobbies / family activities。",
-            "trap": "很多同学只写外貌和爱好，漏掉年龄、职业或“一起做的事”而失分。",
+            "core": "六项要点：age / looks / personality / job / hobbies / family activities，每位家人按同一顺序写。",
+            "trap": "漏写年龄、职业或“一起做的事”会扣要点分；三单 has / likes / loves，hair 不加 s。",
             "vocab": [
-              "exchange student 交换生",
-              "in one's free time 在某人空闲时",
-              "welcome v. 欢迎"
+              "… years old ……岁",
+              "tall and strong 又高又壮",
+              "kind and patient 善良又有耐心",
+              "play Chinese chess 下中国象棋",
+              "go hiking 去远足"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达 · 写邮件介绍家人",
+        "title": "书面表达 · 给寄宿交换生 Peter 写邮件介绍家人",
         "corePoints": [
-          "审题要点：文体是电子邮件（开头 Dear Peter、结尾 Hope to see you soon! / Yours, Li Hua 已给出）；人称以第一人称 I / we 和第三人称 he / she 为主；时态用一般现在时。",
-          "要点清单：家人的年龄、外貌、性格、职业、兴趣爱好 + 和家人经常一起做的事，六项缺一不可，写完逐项打钩。",
-          "结构：第一段（已给出开头句）总说家里有几口人 → 第二段逐个介绍家人（每人按 年龄 → 外貌 → 职业和性格 → 爱好 的顺序）→ 第三段写全家常一起做的事并表达欢迎。",
-          "高分句型：There are … people in my family: …；He is tall and strong with short black hair.；She is a kind English teacher who loves …；In his free time, he enjoys doing …；On weekends, we often … together.",
-          "范文亮点：with 短语描写外貌，who 引导定语从句把职业和爱好连在一起，be friendly to everyone 写性格，enjoy / love doing 写爱好，结尾 We are all excited to welcome you! 回应邮件目的。"
+          "审题：电子邮件，开头 Dear Peter, / I'm glad to tell you something about my family. 和结尾 Hope to see you soon! / Yours, Li Hua 已给出；介绍家人用第三人称单数，全文一般现在时。原题未规定词数，按 60–90 词把握。",
+          "要点清单（六项缺一不可）：年龄、外貌、性格、职业、兴趣爱好 + 你和家人经常一起做的事。最容易漏的是年龄和职业。",
+          "结构：There are three people in my family: my parents and me. → 爸爸（年龄 → 外貌 → 性格 + 职业 → 爱好）→ 妈妈（同样顺序）→ On weekends, we often … together. → You can join us! → 给出的结尾。",
+          "范文要点句：My father is 42 years old. He is tall and strong. He is kind and patient, so he is a good doctor. He likes playing Chinese chess. / She has long hair and big eyes. She is friendly and funny. She is a music teacher, and she loves singing.",
+          "得分细节：be + 数字 + years old；三单用 has / likes / loves；hair 不可数；职业前加 a / an；棋类、球类前不加 the；用 so、and 把短句连起来，语言更连贯。"
         ],
         "vocabulary": [
-          "exchange student 交换生",
-          "be glad to do sth. 很高兴做某事",
+          "there be 有",
+          "… years old ……岁",
           "tall and strong 又高又壮",
-          "short black hair 黑色短发",
-          "helpful adj. 乐于助人的",
-          "be friendly to sb. 对某人友好",
-          "in one's free time 在某人空闲时",
-          "enjoy doing sth. 喜欢做某事",
-          "kind adj. 和蔼的；善良的",
-          "cook delicious food 做美味的饭菜",
+          "kind 善良的",
+          "patient 有耐心的",
+          "doctor 医生",
+          "play Chinese chess 下中国象棋",
+          "have long hair 留着长发",
+          "friendly 友好的",
+          "funny 风趣的",
+          "music teacher 音乐老师",
+          "love doing 喜爱做某事",
+          "on weekends 在周末",
           "go hiking 去远足",
-          "play ping-pong 打乒乓球",
-          "be excited to do sth. 对做某事感到兴奋",
-          "welcome v. 欢迎"
+          "join 加入"
         ],
-        "tips": "动笔前先列提纲：每位家人写 3–4 句，覆盖年龄、外貌、性格、职业、爱好；全家活动写 1–2 句；注意第三人称单数动词加 -s（He enjoys … / She loves …），每段之间用 On weekends / Sometimes 等词自然过渡。"
+        "tips": "动笔前先画一张小表：横排写“年龄、外貌、性格、职业、爱好”，竖排写爸爸、妈妈，每格填一个词，再一格一句写成文章；最后写一句全家一起做的事并邀请 Peter 加入。写完检查 he / she 后面的动词形式。"
       },
       "translation": [
         {
@@ -5172,8 +5175,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There are three people in my family: my father, my mother and me.",
-          "zh": "我家有三口人：我爸爸、我妈妈和我。",
+          "en": "There are three people in my family: my parents and me.",
+          "zh": "我家有三口人：我的爸爸妈妈和我。",
           "words": [
             {
               "w": "there be",
@@ -5181,16 +5184,16 @@ window.JINAN_PAPERS.push({
               "zh": "有；存在"
             },
             {
-              "w": "people",
+              "w": "parent",
               "pos": "n.",
-              "zh": "人；人们"
+              "zh": "父亲；母亲（parents 父母）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "My father is 40 years old.",
-          "zh": "我爸爸 40 岁。",
+          "en": "My father is 42 years old.",
+          "zh": "我爸爸 42 岁。",
           "words": [
             {
               "w": "… years old",
@@ -5201,114 +5204,126 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He is tall and strong with short black hair.",
-          "zh": "他又高又壮，留着一头黑色短发。",
+          "en": "He is tall and strong.",
+          "zh": "他又高又壮。",
           "words": [
+            {
+              "w": "tall",
+              "pos": "adj.",
+              "zh": "高的"
+            },
             {
               "w": "strong",
               "pos": "adj.",
               "zh": "强壮的"
-            },
-            {
-              "w": "with",
-              "pos": "prep.",
-              "zh": "有；带有"
-            },
-            {
-              "w": "hair",
-              "pos": "n.",
-              "zh": "头发"
             }
           ]
         },
         {
           "para": 3,
-          "en": "He is a helpful doctor and he is always friendly to everyone.",
-          "zh": "他是一名乐于助人的医生，对每个人都很友好。",
+          "en": "He is kind and patient, so he is a good doctor.",
+          "zh": "他善良又有耐心，所以是一名好医生。",
           "words": [
             {
-              "w": "helpful",
+              "w": "kind",
               "pos": "adj.",
-              "zh": "乐于助人的"
+              "zh": "善良的；和蔼的"
+            },
+            {
+              "w": "patient",
+              "pos": "adj.",
+              "zh": "有耐心的"
+            },
+            {
+              "w": "so",
+              "pos": "conj.",
+              "zh": "所以；因此"
             },
             {
               "w": "doctor",
               "pos": "n.",
               "zh": "医生"
-            },
-            {
-              "w": "be friendly to sb.",
-              "pos": "phr.",
-              "zh": "对某人友好"
             }
           ]
         },
         {
           "para": 3,
-          "en": "In his free time, he enjoys playing Chinese chess and running.",
-          "zh": "空闲时，他喜欢下中国象棋和跑步。",
+          "en": "He likes playing Chinese chess.",
+          "zh": "他喜欢下中国象棋。",
           "words": [
             {
-              "w": "in one's free time",
-              "pos": "phr.",
-              "zh": "在某人空闲时"
-            },
-            {
-              "w": "enjoy doing sth.",
+              "w": "like doing sth.",
               "pos": "phr.",
               "zh": "喜欢做某事"
             },
             {
-              "w": "Chinese chess",
+              "w": "play Chinese chess",
               "pos": "phr.",
-              "zh": "中国象棋"
+              "zh": "下中国象棋"
             }
           ]
         },
         {
           "para": 3,
-          "en": "My mother is 38 years old.",
-          "zh": "我妈妈 38 岁。",
+          "en": "My mother is 40 years old.",
+          "zh": "我妈妈 40 岁。",
           "words": []
         },
         {
           "para": 3,
-          "en": "She has long hair and big bright eyes.",
-          "zh": "她留着长发，有一双明亮的大眼睛。",
+          "en": "She has long hair and big eyes.",
+          "zh": "她留着长头发，有一双大眼睛。",
           "words": [
             {
-              "w": "bright",
-              "pos": "adj.",
-              "zh": "明亮的"
+              "w": "hair",
+              "pos": "n.",
+              "zh": "头发（不可数）"
+            },
+            {
+              "w": "eye",
+              "pos": "n.",
+              "zh": "眼睛"
             }
           ]
         },
         {
           "para": 3,
-          "en": "She is a kind English teacher who loves reading and cooking delicious Chinese food for us.",
-          "zh": "她是一位和蔼的英语老师，喜欢读书，也喜欢给我们做美味的中国菜。",
+          "en": "She is friendly and funny.",
+          "zh": "她待人友好，又很风趣。",
           "words": [
             {
-              "w": "kind",
+              "w": "friendly",
               "pos": "adj.",
-              "zh": "和蔼的；善良的"
+              "zh": "友好的"
             },
             {
-              "w": "cook",
-              "pos": "v.",
-              "zh": "烹饪；做（饭菜）"
+              "w": "funny",
+              "pos": "adj.",
+              "zh": "有趣的；滑稽的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She is a music teacher, and she loves singing.",
+          "zh": "她是一名音乐老师，非常喜欢唱歌。",
+          "words": [
+            {
+              "w": "music",
+              "pos": "n.",
+              "zh": "音乐"
             },
             {
-              "w": "delicious",
-              "pos": "adj.",
-              "zh": "美味的"
+              "w": "love doing sth.",
+              "pos": "phr.",
+              "zh": "喜爱做某事"
             }
           ]
         },
         {
           "para": 4,
-          "en": "On weekends, we often go hiking together or watch films at home.",
-          "zh": "周末，我们常常一起去远足，或者在家看电影。",
+          "en": "On weekends, we often play ping-pong or go hiking together.",
+          "zh": "周末我们经常一起打乒乓球或者去远足。",
           "words": [
             {
               "w": "on weekends",
@@ -5316,48 +5331,31 @@ window.JINAN_PAPERS.push({
               "zh": "在周末"
             },
             {
+              "w": "ping-pong",
+              "pos": "n.",
+              "zh": "乒乓球"
+            },
+            {
               "w": "go hiking",
               "pos": "phr.",
               "zh": "去远足；去徒步"
             },
             {
-              "w": "film",
-              "pos": "n.",
-              "zh": "电影"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Sometimes we also play ping-pong in the park.",
-          "zh": "有时我们还会在公园里打乒乓球。",
-          "words": [
-            {
-              "w": "sometimes",
+              "w": "together",
               "pos": "adv.",
-              "zh": "有时"
-            },
-            {
-              "w": "ping-pong",
-              "pos": "n.",
-              "zh": "乒乓球"
+              "zh": "一起"
             }
           ]
         },
         {
           "para": 4,
-          "en": "We are all excited to welcome you!",
-          "zh": "我们都很期待欢迎你的到来！",
+          "en": "You can join us!",
+          "zh": "到时候你也可以和我们一起！",
           "words": [
             {
-              "w": "be excited to do sth.",
-              "pos": "phr.",
-              "zh": "对做某事感到兴奋"
-            },
-            {
-              "w": "welcome",
+              "w": "join",
               "pos": "v.",
-              "zh": "欢迎"
+              "zh": "加入；和……一起做"
             }
           ]
         },
@@ -5380,12 +5378,372 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（向寄宿交换生介绍家人）：本质是“逐个介绍家人 + 全家常一起做的事”，装在邮件格式里",
+          "audience": "即将寄宿在你家的交换生 Peter——让他提前认识你的家人，住进来以后能更快融入你的家庭",
+          "person": "介绍家人用第三人称单数（he / she）；说全家一起做的事用 we；对 Peter 说话用 you",
+          "tense": "全文用一般现在时：年龄、外貌、性格、职业、爱好和平时常做的事都是现在的情况（is, has, likes, loves, play, go）；he / she 作主语时 has、likes、loves 不能写错",
+          "wordLimit": "原题未规定词数，按七年级同类考题常规 60–90 词把握。题目印好的称呼 Dear Peter,、开头句 I'm glad to tell you something about my family.、结尾句 Hope to see you soon! 和落款 Yours, / Li Hua 不计入：本文正文 79 词（连同给出的部分全文 98 词）",
+          "limit": [
+            60,
+            90
+          ],
+          "given": [
+            "Dear Peter,",
+            "I'm glad to tell you something about my family.",
+            "Hope to see you soon!",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "接开头句：总说家里有哪些人",
+              "quote": "There are three people in my family: my parents and me."
+            },
+            {
+              "point": "家人的年龄",
+              "quote": [
+                "My father is 42 years old.",
+                "My mother is 40 years old."
+              ]
+            },
+            {
+              "point": "家人的外貌",
+              "quote": [
+                "He is tall and strong.",
+                "She has long hair and big eyes."
+              ]
+            },
+            {
+              "point": "家人的性格",
+              "quote": [
+                "He is kind and patient",
+                "She is friendly and funny."
+              ]
+            },
+            {
+              "point": "家人的职业",
+              "quote": [
+                "so he is a good doctor",
+                "She is a music teacher"
+              ]
+            },
+            {
+              "point": "家人的兴趣爱好",
+              "quote": [
+                "He likes playing Chinese chess.",
+                "she loves singing"
+              ]
+            },
+            {
+              "point": "你和家人经常一起做的事情",
+              "quote": "On weekends, we often play ping-pong or go hiking together."
+            },
+            {
+              "point": "回应写信目的：让 Peter 融入你的家庭",
+              "quote": "You can join us!"
+            }
+          ],
+          "notes": [
+            "题目列出六项：年龄、外貌、性格、职业、兴趣爱好，以及“你和家人经常一起做的事情”。前五项要落到每位家人身上，最后一项是全家一起的——六项都要有对应的句子，写完逐项打钩。",
+            "最容易漏的是“年龄”和“职业”：很多同学只写长相和爱好。按“年龄 → 外貌 → 性格 → 职业 → 爱好”的固定顺序写，就不会漏。",
+            "开头句 I'm glad to tell you something about my family. 已经给出，后面紧接着用 There are three people in my family: … 先总说，再分说每个人。",
+            "写信目的是让 Peter“更好地融入你的家庭”：写完一起做的事，顺势邀请他加入（You can join us!），再接给出的结尾 Hope to see you soon!。",
+            "原题没有规定词数，七年级按 60–90 词把握即可；每位家人四五句、每句一个要点，比写长句更稳妥。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（首句已给出）",
+            "content": "接在给出的开头句后面，用 1 句 there be 总说家里有三口人。",
+            "purpose": "先总后分，告诉 Peter 接下来要介绍谁。"
+          },
+          {
+            "part": "第 2 段 · 主体：逐个介绍家人（8 句）",
+            "content": "爸爸：年龄 → 外貌 → 性格 + 职业 → 爱好；妈妈：年龄 → 外貌 → 性格 → 职业 + 爱好。按题目“年龄、外貌、性格、职业、兴趣爱好”的顺序，一项一句（或两项合成一句）。",
+            "purpose": "顺序固定，五项一项不漏；两个人用同一个顺序，读起来整齐清楚。"
+          },
+          {
+            "part": "第 3 段 · 一起做的事 + 邀请（2 句）",
+            "content": "周末全家常做的事 → 邀请 Peter 一起参加。",
+            "purpose": "完成第六项内容，同时回应写信目的——让 Peter 融入家庭。"
+          },
+          {
+            "part": "第 4 段 · 结尾（已给出）",
+            "content": "Hope to see you soon! 和落款 Yours, / Li Hua 照抄。",
+            "purpose": "邮件格式完整，和上一句的邀请自然衔接。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "补全开头：先总说家里有谁",
+            "detail": "题目给出的开头句是 I'm glad to tell you something about my family.，下一句就该告诉 Peter 我家有哪些人。用 there be 句型：There are three people in my family，后面加冒号列出具体是谁：my parents and me。three people 是复数，be 动词用 are；列举时把自己放在最后，而且用宾格 me。",
+            "write": "There are three people in my family: my parents and me.",
+            "why": "先总说、再分说，层次分明；阅卷老师一看就知道下面要介绍爸爸和妈妈两个人。"
+          },
+          {
+            "title": "爸爸（一）：年龄一句，外貌一句",
+            "detail": "按题目的顺序先写年龄：My father is 42 years old.——“……岁”就是 be + 数字 + years old，数字大于 1 时 year 要加 s。再写外貌：He is tall and strong.（又高又壮），用 tall、strong 两个形容词描写身材，中间用 and 连接。两句都很短，但各对应一个要点，清清楚楚。",
+            "write": [
+              "My father is 42 years old.",
+              "He is tall and strong."
+            ],
+            "why": "年龄、外貌各一句，要点一目了然，是七年级最稳妥的写法。"
+          },
+          {
+            "title": "爸爸（二）：性格和职业用 so 连成一句，再写爱好",
+            "detail": "性格和职业之间有因果关系，可以合成一句：He is kind and patient（他善良又有耐心——性格），so he is a good doctor（所以他是一名好医生——职业）。so 表示结果，这样两条信息就不是干巴巴的罗列。接着写爱好：He likes playing Chinese chess.——like doing sth.（喜欢做某事），主语 He 是三单，likes 加 -s；“下棋”是 play chess，棋类前不加 the。",
+            "write": [
+              "He is kind and patient, so he is a good doctor.",
+              "He likes playing Chinese chess."
+            ],
+            "why": "用 so 把性格和职业连起来，一句交代两项要点，句子之间有逻辑，语言也有了变化。"
+          },
+          {
+            "title": "妈妈：同样的顺序，换不同的句型",
+            "detail": "妈妈也按“年龄 → 外貌 → 性格 → 职业和爱好”来写。年龄：My mother is 40 years old.。外貌换一个动词：She has long hair and big eyes.——has 表示“长着”，主语 She 是三单，用 has，不用 have；hair 指头发时不可数，不加 s，eyes 是复数。性格：She is friendly and funny.（友好又风趣）。最后用 and 把职业和爱好合成一句：She is a music teacher, and she loves singing.——音乐老师爱唱歌，职业和爱好互相呼应；love doing 和爸爸的 likes doing 意思相近而不重复。",
+            "write": [
+              "My mother is 40 years old.",
+              "She has long hair and big eyes.",
+              "She is friendly and funny.",
+              "She is a music teacher, and she loves singing."
+            ],
+            "why": "两位家人五项全齐；is + 形容词、has + 名词、is a … teacher 三种句型轮换，读起来不单调。"
+          },
+          {
+            "title": "全家一起做的事 + 邀请 Peter",
+            "detail": "最后一项是“你和家人经常一起做的事情”，主语换成 we：On weekends, we often play ping-pong or go hiking together.——On weekends（在周末）放句首点明时间；often 放在实义动词 play 前面；or 连接两项活动；together 强调“全家一起”。写信是为了让 Peter 融入你的家庭，所以紧接着发出邀请：You can join us!（到时候你也可以和我们一起！），自然过渡到给出的结尾 Hope to see you soon!。",
+            "write": [
+              "On weekends, we often play ping-pong or go hiking together.",
+              "You can join us!"
+            ],
+            "why": "第六项要点写到；一句邀请回应写信目的，Peter 读完就会觉得自己已经被这个家庭接纳。"
+          },
+          {
+            "title": "自查：六项打钩 + 三单 + 字数",
+            "detail": "① 对照题目六项逐一打钩：年龄（42 / 40 years old）、外貌（tall and strong / long hair and big eyes）、性格（kind and patient / friendly and funny）、职业（doctor / music teacher）、爱好（Chinese chess / singing）、一起做的事（play ping-pong or go hiking）；② he / she 后面用 is / has / likes / loves；③ hair 不加 s，play 后面的棋类、球类不加 the；④ 正文 79 词，在 60–90 词之间；⑤ 称呼、开头句、结尾句和落款与题目完全一致。",
+            "why": "要点全、语言准、格式对、字数合适——自查就是把这几项再落实一遍。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语言准确，有一定变化；行文连贯；格式规范，达到写作目的。本题满分 25 分，对照下面几条，本文全部做到。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "题目列出的六项全部写到，每项都能指出对应的句子：年龄 My father is 42 years old. / My mother is 40 years old.；外貌 tall and strong / long hair and big eyes；性格 kind and patient / friendly and funny；职业 a good doctor / a music teacher；爱好 playing Chinese chess / singing；一起做的事 play ping-pong or go hiking together。结尾 You can join us! 回应了“让 Peter 融入家庭”的写信目的。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误；用到 there be、be + 数字 + years old、has + 外貌、like / love doing、so 和 and 连接的并列句等七年级核心结构。句型有变化：is tall and strong（形容词）→ has long hair（名词）→ is a music teacher（职业）；likes / loves 两个“喜欢”不重复。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "先总（There are three people in my family）、再分（爸爸、妈妈）、后合（全家一起做的事）；两位家人都按“年龄 → 外貌 → 性格 → 职业 → 爱好”的同一顺序介绍，条理清楚；so、and、or、together 让句子之间衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "邮件格式与题目完全一致：Dear Peter, 开头，给出的首句和结尾句原样保留，落款 Yours, / Li Hua。对即将到来的客人语气亲切友好。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "原题未规定词数，按七年级常规 60–90 词把握：正文 79 词，在范围之内；全文只用 my father / my mother 称呼家人。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My father is 42 year old.",
+            "right": "My father is 42 years old.",
+            "why": "数字大于 1 时 year 用复数 years。"
+          },
+          {
+            "wrong": "She have long hairs.",
+            "right": "She has long hair.",
+            "why": "主语 She 是三单，用 has；hair 表示“头发（总称）”时是不可数名词，不加 s。"
+          },
+          {
+            "wrong": "He like play Chinese chess.",
+            "right": "He likes playing Chinese chess.",
+            "why": "主语 He 是三单，动词加 -s；like 后面接 doing（或 to do），不能直接接动词原形。"
+          },
+          {
+            "wrong": "My mother is music teacher.",
+            "right": "My mother is a music teacher.",
+            "why": "表示职业的可数名词单数前要加 a / an。"
+          },
+          {
+            "wrong": "只写爸爸妈妈的外貌和爱好，没写年龄和职业",
+            "right": "每位家人都按“年龄 → 外貌 → 性格 → 职业 → 爱好”逐项写",
+            "why": "题目列出的每一项都是要点，漏一项就进不了第一档。"
+          },
+          {
+            "wrong": "On weekends, we often play the ping-pong.",
+            "right": "On weekends, we often play ping-pong or go hiking together.",
+            "why": "球类、棋类前不加 the；“一起做的事”要写出全家（we … together），不要只写一个人的活动。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "there be",
+            "pos": "phr.",
+            "zh": "有；存在",
+            "note": "复数主语用 There are …",
+            "inEssay": "There are three people in my family",
+            "inEssayZh": "我家有三口人"
+          },
+          {
+            "w": "… years old",
+            "pos": "phr.",
+            "zh": "……岁",
+            "note": "42-year-old 作定语时用单数且加连字符",
+            "inEssay": "My father is 42 years old.",
+            "inEssayZh": "我爸爸 42 岁。"
+          },
+          {
+            "w": "tall and strong",
+            "pos": "phr.",
+            "zh": "又高又壮",
+            "inEssay": "He is tall and strong.",
+            "inEssayZh": "他又高又壮。"
+          },
+          {
+            "w": "kind",
+            "pos": "adj.",
+            "zh": "善良的；和蔼的",
+            "note": "be kind to sb. 对某人友好",
+            "inEssay": "He is kind",
+            "inEssayZh": "他很善良"
+          },
+          {
+            "w": "patient",
+            "pos": "adj.",
+            "zh": "有耐心的",
+            "note": "作名词是“病人”",
+            "inEssay": "kind and patient",
+            "inEssayZh": "善良又有耐心"
+          },
+          {
+            "w": "so",
+            "pos": "conj.",
+            "zh": "所以；因此",
+            "note": "so 引出结果，不和 because 同时用",
+            "inEssay": "so he is a good doctor",
+            "inEssayZh": "所以他是一名好医生"
+          },
+          {
+            "w": "play Chinese chess",
+            "pos": "phr.",
+            "zh": "下中国象棋",
+            "note": "棋类、球类前不加 the",
+            "inEssay": "He likes playing Chinese chess.",
+            "inEssayZh": "他喜欢下中国象棋。"
+          },
+          {
+            "w": "have long hair",
+            "pos": "phr.",
+            "zh": "留着长发",
+            "note": "hair 不可数；三单用 has",
+            "inEssay": "She has long hair",
+            "inEssayZh": "她留着长头发"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的",
+            "note": "be friendly to sb. 对某人友好",
+            "inEssay": "She is friendly and funny.",
+            "inEssayZh": "她待人友好，又很风趣。"
+          },
+          {
+            "w": "funny",
+            "pos": "adj.",
+            "zh": "有趣的；滑稽的",
+            "inEssay": "friendly and funny",
+            "inEssayZh": "友好又风趣"
+          },
+          {
+            "w": "music teacher",
+            "pos": "phr.",
+            "zh": "音乐老师",
+            "inEssay": "She is a music teacher",
+            "inEssayZh": "她是一名音乐老师"
+          },
+          {
+            "w": "love doing sth.",
+            "pos": "phr.",
+            "zh": "喜爱做某事",
+            "note": "= like doing sth.，程度更深",
+            "inEssay": "she loves singing",
+            "inEssayZh": "她非常喜欢唱歌"
+          },
+          {
+            "w": "on weekends",
+            "pos": "phr.",
+            "zh": "在周末",
+            "inEssay": "On weekends",
+            "inEssayZh": "在周末"
+          },
+          {
+            "w": "go hiking",
+            "pos": "phr.",
+            "zh": "去远足；去徒步",
+            "note": "go + doing：go swimming / go shopping",
+            "inEssay": "go hiking together",
+            "inEssayZh": "一起去远足"
+          },
+          {
+            "w": "join",
+            "pos": "v.",
+            "zh": "加入；和……一起做",
+            "note": "join us / join the club",
+            "inEssay": "You can join us!",
+            "inEssayZh": "你也可以和我们一起！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "There are three people in my family: my parents and me.",
+            "zh": "我家有三口人：我的爸爸妈妈和我。",
+            "pattern": "There are + 数字 + people in my family: …",
+            "note": "冒号后面列出家庭成员，把 me 放在最后。迁移：There are four people in my family: my grandma, my parents and me."
+          },
+          {
+            "en": "He is kind and patient, so he is a good doctor.",
+            "zh": "他善良又有耐心，所以是一名好医生。",
+            "pattern": "sb. is + 性格形容词, so sb. is + 职业 / 结果",
+            "note": "用 so 把性格和职业连成因果，避免短句罗列。迁移：She is very patient, so she is a good teacher."
+          },
+          {
+            "en": "She has long hair and big eyes.",
+            "zh": "她留着长头发，有一双大眼睛。",
+            "pattern": "sb. has + 形容词 + 名词 + and + 形容词 + 名词",
+            "note": "描写外貌的基本句型，三单用 has。迁移：My brother has short black hair and a round face."
+          },
+          {
+            "en": "She is a music teacher, and she loves singing.",
+            "zh": "她是一名音乐老师，非常喜欢唱歌。",
+            "pattern": "sb. is a(n) + 职业, and sb. loves doing …",
+            "note": "职业和爱好一句写完、互相呼应。迁移：My uncle is a cook, and he loves trying new dishes."
+          },
+          {
+            "en": "On weekends, we often play ping-pong or go hiking together.",
+            "zh": "周末我们经常一起打乒乓球或者去远足。",
+            "pattern": "On weekends, we often do A or do B together.",
+            "note": "写“家人经常一起做的事”的万能句，often 放在实义动词前。迁移：After dinner, we often take a walk or watch TV together."
+          }
+        ],
+        "officialNote": "原参考范文正文 108 词（不含题目给出的部分），原题未规定词数，按七年级常规 60–90 词偏长，且用了 who loves reading and cooking … 这样的定语从句。本范文按题目所列“年龄、外貌、性格、职业、兴趣爱好、一起做的事”的顺序逐项写，正文 79 词。",
+        "wordCount": "正文 79 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Dear Peter,\n    I'm glad to tell you something about my family. There are three people in my family: my parents and me.\n    My father is 42 years old. He is tall and strong. He is kind and patient, so he is a good doctor. He likes playing Chinese chess. My mother is 40 years old. She has long hair and big eyes. She is friendly and funny. She is a music teacher, and she loves singing.\n    On weekends, we often play ping-pong or go hiking together. You can join us!\n    Hope to see you soon!\nYours,\nLi Hua"
     }
   ],
   "summary": "2026年11月济南高新区七年级上学期期中英语真题：阅读理解 4 篇、七选五、补全对话、完形填空 A篇、完形填空 B篇、阅读填空、情景运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

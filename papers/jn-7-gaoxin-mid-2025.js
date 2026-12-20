@@ -4802,47 +4802,40 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右",
       "type": "writing",
       "passage": "学校即将举办“家庭文化分享会”，要求每位同学向班级新转来的同学介绍自己和家人、帮助新同学快速融入集体。请你写一篇发言稿，内容需包含：\n1. 你的兴趣爱好与擅长的事情；\n2. 家人的职业与日常喜好；\n3. 家人对你兴趣爱好的支持（比如家人陪你做喜欢的事）。\n\n写作要求：1. 不得使用真实的姓名和学校名；2. 可适当加入细节，使内容充实，行文连贯；3. 词数 100 词左右。",
-      "modelEssay": "Dear new classmates,\n\nWelcome to our class! I'm really glad to share my life and family with you. It'll help us get to know each other better. I love drawing and I'm good at creating cute cartoon characters that are full of fun.\n\nMy dad is an engineer. He likes playing chess in his free time. My mom, who is a teacher, loves reading. They always support my hobby. Every weekend, Mom accompanies me to the art gallery to enjoy wonderful works. And Dad sometimes acts as my model when I draw.\n\nI believe we'll get along well soon. Let's chat more and be close friends!",
+      "modelEssay": "Hello, everyone!\n    Welcome to our class! Today I want to tell you about my family and me. I love sports, and I'm good at playing ping-pong.\n    There are three people in my family. My father is a doctor. He likes running every morning. My mother is an English teacher. She enjoys reading in her free time.\n    My parents always support my hobby. My father often plays ping-pong with me on weekends. My mother sometimes watches my games and cheers for me.\n    If you need any help, just come to me. I hope we can be good friends soon. Thank you!",
       "handout": {
-        "title": "书面表达 · 介绍自己和家人的发言稿写作讲义",
+        "title": "书面表达 ·“家庭文化分享会”发言稿（介绍自己和家人）写作讲义",
         "corePoints": [
-          "审题：文体是发言稿，听众是新转来的同学；以第一人称为主，介绍家人时用第三人称单数；时态以一般现在时为主；三个要点缺一不可：① 自己的兴趣爱好与擅长的事；② 家人的职业与日常喜好；③ 家人怎样支持你的爱好。",
-          "结构：称呼（Dear new classmates,）→ 开头欢迎并说明目的（Welcome to our class! I'm really glad to share …）→ 正文依次写三个要点 → 结尾表达希望（I believe we'll get along well soon. Let's chat more and be close friends!）。",
-          "高分句型：I love drawing and I'm good at …；He likes playing chess in his free time.；They always support my hobby.；Every weekend, Mom accompanies me to …；Dad sometimes acts as my model when I draw.",
-          "范文亮点：用 that are full of fun、who is a teacher 两个定语从句合并信息（这是八年级的语法，会用可以加分，写成两个简单句也完全正确）；用 Every weekend、sometimes 把“家人支持”写成具体的事例。",
-          "写作要求“不得使用真实的姓名和学校名”：范文全程用 My dad / My mom 称呼家人，没有出现真实姓名和校名。"
+          "审题：文体是发言稿，听众是班里新转来的同学，目的是帮他们快速融入集体；以第一人称为主，介绍家人用第三人称单数；全文一般现在时；100 词左右；不得出现真实的姓名和校名。",
+          "三个要点一个都不能少：① 我的爱好和特长；② 爸爸、妈妈的职业和日常喜好（每人两点）；③ 家人怎样支持我的爱好（要写具体的事，如陪我做喜欢的事）。",
+          "结构：Hello, everyone! → 欢迎 + 说明内容 + 爱好特长 → There are three people in my family. 爸爸、妈妈各写职业和喜好 → My parents always support my hobby. 爸爸、妈妈各举一个例子 → 主动帮忙 + 希望成为朋友 + Thank you!",
+          "范文要点句：I love sports, and I'm good at playing ping-pong. / My father is a doctor. He likes running every morning. / My mother is an English teacher. She enjoys reading in her free time. / My father often plays ping-pong with me on weekends. My mother sometimes watches my games and cheers for me.",
+          "得分细节：三单动词加 -s / -es（likes, enjoys, plays, watches, cheers）；an English teacher；be good at / like / enjoy 后接 doing；play ping-pong 不加 the；频度副词 always / often / sometimes 放在实义动词前。"
         ],
         "vocabulary": [
-          "classmate 同学",
-          "share sth with sb 和某人分享某物",
-          "get to know each other 互相了解",
-          "be good at 擅长",
-          "create 创作",
-          "cartoon character 卡通人物",
-          "be full of 充满",
-          "engineer 工程师",
-          "play chess 下棋",
+          "welcome to … 欢迎来到……",
+          "tell sb. about sth. 向某人介绍某事",
+          "sports 体育运动",
+          "be good at doing 擅长做某事",
+          "ping-pong 乒乓球",
+          "doctor 医生",
+          "like / enjoy doing 喜欢做某事",
           "in one's free time 在某人的空闲时间",
           "support 支持",
           "hobby 爱好",
-          "accompany sb to … 陪某人去……",
-          "act as 充当",
-          "get along well 相处融洽"
+          "on weekends 在周末",
+          "cheer for 为……加油",
+          "need help 需要帮助",
+          "hope 希望"
         ],
-        "tips": "介绍家人时谓语动词用第三人称单数（likes、loves、accompanies、acts）；三个要点各写 2–3 句，用 Every weekend、sometimes 等时间词把细节写具体，全文控制在 100 词左右。"
+        "tips": "先列提纲再动笔：每个要点写 2–3 句，“支持”一定要举具体例子，而且要和自己的爱好对应。写完逐句检查 he / she 后面的动词有没有加 -s，like / enjoy / be good at 后面有没有用 -ing。全文控制在 90–110 词。"
       },
       "translation": [
         {
           "para": 1,
-          "en": "Dear new classmates,",
-          "zh": "亲爱的新同学们：",
-          "words": [
-            {
-              "w": "classmate",
-              "pos": "n.",
-              "zh": "同学"
-            }
-          ]
+          "en": "Hello, everyone!",
+          "zh": "大家好！",
+          "words": []
         },
         {
           "para": 2,
@@ -4858,86 +4851,110 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm really glad to share my life and family with you.",
-          "zh": "我非常高兴能和大家分享我的生活和我的家庭。",
+          "en": "Today I want to tell you about my family and me.",
+          "zh": "今天我想向大家介绍一下我的家人和我自己。",
           "words": [
             {
-              "w": "be glad to do",
+              "w": "tell sb. about sth.",
               "pos": "phr.",
-              "zh": "很高兴做"
+              "zh": "向某人介绍某事；告诉某人关于某事的情况"
             },
             {
-              "w": "share sth with sb",
-              "pos": "phr.",
-              "zh": "和某人分享某物"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "It'll help us get to know each other better.",
-          "zh": "这会帮助我们更好地相互了解。",
-          "words": [
-            {
-              "w": "get to know",
-              "pos": "phr.",
-              "zh": "了解；认识"
-            },
-            {
-              "w": "each other",
-              "pos": "phr.",
-              "zh": "互相"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I love drawing and I'm good at creating cute cartoon characters that are full of fun.",
-          "zh": "我喜欢画画，并且擅长创作充满乐趣的可爱卡通人物。",
-          "words": [
-            {
-              "w": "be good at doing",
-              "pos": "phr.",
-              "zh": "擅长做"
-            },
-            {
-              "w": "create",
-              "pos": "v.",
-              "zh": "创作；创造"
-            },
-            {
-              "w": "cartoon character",
-              "pos": "phr.",
-              "zh": "卡通人物"
-            },
-            {
-              "w": "be full of",
-              "pos": "phr.",
-              "zh": "充满"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "My dad is an engineer.",
-          "zh": "我爸爸是一名工程师。",
-          "words": [
-            {
-              "w": "engineer",
+              "w": "family",
               "pos": "n.",
-              "zh": "工程师"
+              "zh": "家庭；家人"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I love sports, and I'm good at playing ping-pong.",
+          "zh": "我热爱运动，而且擅长打乒乓球。",
+          "words": [
+            {
+              "w": "sport",
+              "pos": "n.",
+              "zh": "体育运动（常用复数 sports）"
+            },
+            {
+              "w": "be good at doing sth.",
+              "pos": "phr.",
+              "zh": "擅长做某事"
+            },
+            {
+              "w": "ping-pong",
+              "pos": "n.",
+              "zh": "乒乓球"
             }
           ]
         },
         {
           "para": 3,
-          "en": "He likes playing chess in his free time.",
-          "zh": "他空闲时喜欢下棋。",
+          "en": "There are three people in my family.",
+          "zh": "我家有三口人。",
           "words": [
             {
-              "w": "play chess",
+              "w": "there be",
               "pos": "phr.",
-              "zh": "下棋（chess 国际象棋）"
+              "zh": "有；存在"
+            },
+            {
+              "w": "people",
+              "pos": "n.",
+              "zh": "人；人们"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My father is a doctor.",
+          "zh": "我爸爸是一名医生。",
+          "words": [
+            {
+              "w": "doctor",
+              "pos": "n.",
+              "zh": "医生"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He likes running every morning.",
+          "zh": "他喜欢每天早上跑步。",
+          "words": [
+            {
+              "w": "like doing sth.",
+              "pos": "phr.",
+              "zh": "喜欢做某事"
+            },
+            {
+              "w": "run",
+              "pos": "v.",
+              "zh": "跑；跑步"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My mother is an English teacher.",
+          "zh": "我妈妈是一名英语老师。",
+          "words": [
+            {
+              "w": "teacher",
+              "pos": "n.",
+              "zh": "老师；教师"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She enjoys reading in her free time.",
+          "zh": "她空闲时喜欢读书。",
+          "words": [
+            {
+              "w": "enjoy doing sth.",
+              "pos": "phr.",
+              "zh": "喜欢做某事；享受做某事的乐趣"
             },
             {
               "w": "free time",
@@ -4947,22 +4964,20 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "My mom, who is a teacher, loves reading.",
-          "zh": "我妈妈是一名老师，她非常喜欢读书。",
+          "para": 4,
+          "en": "My parents always support my hobby.",
+          "zh": "我的父母一直支持我的爱好。",
           "words": [
             {
-              "w": "reading",
+              "w": "parent",
               "pos": "n.",
-              "zh": "阅读；读书"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "They always support my hobby.",
-          "zh": "他们总是支持我的爱好。",
-          "words": [
+              "zh": "父亲；母亲（parents 父母）"
+            },
+            {
+              "w": "always",
+              "pos": "adv.",
+              "zh": "总是；一直"
+            },
             {
               "w": "support",
               "pos": "v.",
@@ -4976,89 +4991,453 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "Every weekend, Mom accompanies me to the art gallery to enjoy wonderful works.",
-          "zh": "每个周末，妈妈都陪我去美术馆欣赏精彩的作品。",
+          "para": 4,
+          "en": "My father often plays ping-pong with me on weekends.",
+          "zh": "周末爸爸经常陪我打乒乓球。",
           "words": [
             {
-              "w": "accompany",
-              "pos": "v.",
-              "zh": "陪伴"
+              "w": "often",
+              "pos": "adv.",
+              "zh": "经常；常常"
             },
             {
-              "w": "art gallery",
+              "w": "on weekends",
               "pos": "phr.",
-              "zh": "美术馆"
-            },
-            {
-              "w": "enjoy",
-              "pos": "v.",
-              "zh": "欣赏；享受"
-            },
-            {
-              "w": "work",
-              "pos": "n.",
-              "zh": "作品"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "And Dad sometimes acts as my model when I draw.",
-          "zh": "而且我画画时，爸爸有时还会当我的模特。",
-          "words": [
-            {
-              "w": "act as",
-              "pos": "phr.",
-              "zh": "充当；担任"
-            },
-            {
-              "w": "model",
-              "pos": "n.",
-              "zh": "模特"
+              "zh": "在周末"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I believe we'll get along well soon.",
-          "zh": "我相信我们很快就会相处得很好。",
+          "en": "My mother sometimes watches my games and cheers for me.",
+          "zh": "妈妈有时会来看我比赛，为我加油。",
           "words": [
             {
-              "w": "believe",
-              "pos": "v.",
-              "zh": "相信"
+              "w": "sometimes",
+              "pos": "adv.",
+              "zh": "有时"
             },
             {
-              "w": "get along well",
+              "w": "game",
+              "pos": "n.",
+              "zh": "比赛；游戏"
+            },
+            {
+              "w": "cheer for sb.",
               "pos": "phr.",
-              "zh": "相处融洽"
+              "zh": "为某人加油、欢呼"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "If you need any help, just come to me.",
+          "zh": "如果你需要什么帮助，尽管来找我。",
+          "words": [
+            {
+              "w": "need",
+              "pos": "v.",
+              "zh": "需要"
+            },
+            {
+              "w": "help",
+              "pos": "n.",
+              "zh": "帮助"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I hope we can be good friends soon.",
+          "zh": "我希望我们很快就能成为好朋友。",
+          "words": [
+            {
+              "w": "hope",
+              "pos": "v.",
+              "zh": "希望"
             },
             {
               "w": "soon",
               "pos": "adv.",
-              "zh": "很快"
+              "zh": "很快；不久"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Let's chat more and be close friends!",
-          "zh": "让我们多多交流，成为亲密的朋友吧！",
-          "words": [
+          "para": 5,
+          "en": "Thank you!",
+          "zh": "谢谢大家！",
+          "words": []
+        }
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "发言稿 ·“家庭文化分享会”上向新同学介绍自己和家人：本质是“我的爱好特长 + 家人的职业喜好 + 家人怎样支持我”，装在发言稿的开头和结尾里",
+          "audience": "班里新转来的同学——让他们认识你和你的家人，帮他们尽快融入班集体",
+          "person": "以第一人称（I / my / we）为主；介绍爸爸、妈妈时用第三人称单数（he / she）；开头、结尾直接对新同学说话用 you",
+          "tense": "全文用一般现在时：爱好、职业、家人平时的习惯都是经常性的情况（love, am good at, is, likes, enjoys, support, plays, watches, cheers）；主语是 My father / He / My mother / She 时，动词一律加 -s / -es",
+          "wordLimit": "词数 100 词左右，“左右”按 90–110 词把握。题目没有给出开头和结尾，全文都计入：本文 100 词（含开头的 Hello, everyone! 和结尾的 Thank you!）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
             {
-              "w": "chat",
-              "pos": "v.",
-              "zh": "聊天"
+              "point": "开头：欢迎新同学，说明今天要介绍什么（呼应“帮助新同学融入集体”）",
+              "quote": [
+                "Welcome to our class!",
+                "Today I want to tell you about my family and me."
+              ]
             },
             {
-              "w": "close",
-              "pos": "adj.",
-              "zh": "亲密的"
+              "point": "要点 1：你的兴趣爱好与擅长的事情",
+              "quote": "I love sports, and I'm good at playing ping-pong."
+            },
+            {
+              "point": "要点 2：家人的职业",
+              "quote": [
+                "My father is a doctor.",
+                "My mother is an English teacher."
+              ]
+            },
+            {
+              "point": "要点 2：家人的日常喜好",
+              "quote": [
+                "He likes running every morning.",
+                "She enjoys reading in her free time."
+              ]
+            },
+            {
+              "point": "要点 3：家人对你兴趣爱好的支持（家人陪你做喜欢的事）",
+              "quote": [
+                "My parents always support my hobby.",
+                "My father often plays ping-pong with me on weekends.",
+                "My mother sometimes watches my games and cheers for me."
+              ]
+            },
+            {
+              "point": "结尾：主动提供帮助、表达交友愿望（达到“帮助新同学融入集体”的目的）",
+              "quote": [
+                "If you need any help, just come to me.",
+                "I hope we can be good friends soon."
+              ]
             }
+          ],
+          "notes": [
+            "文体是发言稿：开头先向全体听众打招呼（Hello, everyone!），结尾致谢（Thank you!）；不要写 Yours, … 之类的书信落款。",
+            "“不得使用真实的姓名和学校名”：发言里不必报自己的名字，也不要说 I'm from … Middle School；介绍家人用 My father / My mother 即可。",
+            "要点 2 其实有两个小点——“职业”和“日常喜好”，爸爸、妈妈都要各写到这两点，不能只写一个人或只写职业。",
+            "要点 3 的关键在括号里的提示“家人陪你做喜欢的事”：必须写出具体的事情（陪我打球、来看我比赛），只写一句 They support me. 会被判要点不充分。",
+            "三个要点要前后对得上：要点 3 里家人支持的，必须是要点 1 里写的那项爱好（本文都是乒乓球），内容才连贯。",
+            "听众是新同学：开头欢迎、结尾主动帮忙，才算真正达到“帮助新同学快速融入集体”的写作目的。"
           ]
-        }
-      ]
+        },
+        "outline": [
+          {
+            "part": "第 1 行 · 称呼",
+            "content": "Hello, everyone! 向全班同学打招呼。",
+            "purpose": "发言稿的标准开场，一行就表明文体。"
+          },
+          {
+            "part": "第 1 段 · 开头 + 要点 1（3 句）",
+            "content": "欢迎新同学 → 说明今天介绍“我和我的家人” → 一句话写出我的爱好和特长。",
+            "purpose": "先欢迎，体现写作目的；再亮出自己的爱好和特长，开门见山。"
+          },
+          {
+            "part": "第 2 段 · 要点 2（5 句）",
+            "content": "总说家里有三口人 → 爸爸：职业一句 + 喜好一句 → 妈妈：职业一句 + 喜好一句。",
+            "purpose": "先总后分；每位家人都是“职业 + 喜好”两句，整齐清楚，阅卷老师一眼就能找到要点。"
+          },
+          {
+            "part": "第 3 段 · 要点 3（3 句）",
+            "content": "总起句“爸妈一直支持我的爱好” → 爸爸陪我打乒乓球 → 妈妈来看比赛、为我加油。",
+            "purpose": "用两个具体例子把“支持”写实，紧扣题目提示“家人陪你做喜欢的事”。"
+          },
+          {
+            "part": "第 4 段 · 结尾（3 句）",
+            "content": "主动提供帮助 → 希望成为好朋友 → Thank you!",
+            "purpose": "回到听众和写作目的，发言稿以致谢收尾，格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开场：先打招呼，再欢迎，再说明今天讲什么",
+            "detail": "发言稿第一行先向全体听众打招呼：Hello, everyone!。接着想一想听众是谁——班里新转来的同学，所以第一句就说 Welcome to our class!（欢迎来到我们班！），直接体现“帮助新同学融入集体”的目的。然后用一句话说明发言内容：Today I want to tell you about my family and me.。tell sb. about sth. 意思是“向某人介绍某事”；my family and me 里 me 放在最后，这是英语把自己放在后面的礼貌说法，而且它在介词 about 后面作宾语，要用 me，不用 I。",
+            "write": [
+              "Hello, everyone!",
+              "Welcome to our class!",
+              "Today I want to tell you about my family and me."
+            ],
+            "why": "称呼、欢迎、主题句三句到位：文体（发言稿）、听众（新同学）、内容（我和家人）在开头全部交代清楚。"
+          },
+          {
+            "title": "要点 1：一句话写清“爱好”和“擅长”",
+            "detail": "要点 1 有两个小点：兴趣爱好、擅长的事情。用 and 把两个分句连成一句：I love sports（我热爱运动——爱好），and I'm good at playing ping-pong（我擅长打乒乓球——特长）。be good at 的 at 是介词，后面接动词要用 -ing 形式：good at playing，不能写 good at play；play 后面接球类运动不加 the：play ping-pong。先说大范围的“运动”，再落到具体的“乒乓球”，第 3 段写家人陪我打乒乓球就有了伏笔。",
+            "write": "I love sports, and I'm good at playing ping-pong.",
+            "why": "love 和 be good at doing 是七年级介绍自己最常用的两个结构，一句话同时拿下两个小点；乒乓球为后面的“家人支持”埋下伏笔。"
+          },
+          {
+            "title": "要点 2（总起 + 爸爸）：职业一句，喜好一句",
+            "detail": "先用 there be 句型总说家里几口人：There are three people in my family.（three people 是复数，所以用 are）。再写爸爸。职业：My father is a doctor.（doctor 以辅音音素开头，冠词用 a）。日常喜好：He likes running every morning.——like doing 表示“喜欢做某事”，run 变 -ing 要双写 n：running；主语 He 是第三人称单数，likes 必须加 -s。every morning 说明这是他每天的习惯，正好对应题目的“日常喜好”。",
+            "write": [
+              "There are three people in my family.",
+              "My father is a doctor.",
+              "He likes running every morning."
+            ],
+            "why": "先总后分，层次清楚；“职业 + 喜好”各一句，要点 2 的两个小点在爸爸身上都落实了。"
+          },
+          {
+            "title": "要点 2（妈妈）：同样两句，但换一个动词",
+            "detail": "妈妈也写职业和喜好两句。职业：My mother is an English teacher.——English 以元音音素开头，冠词要用 an，这是七年级最常考的细节。喜好：上一句已经用了 likes，这里换成 enjoys：She enjoys reading in her free time.（enjoy doing 同样接 -ing）；in her free time（在她的空闲时间）点明这是业余爱好。主语 She，enjoys 要加 -s。",
+            "write": [
+              "My mother is an English teacher.",
+              "She enjoys reading in her free time."
+            ],
+            "why": "an English teacher 冠词准确；likes → enjoys 换词不重复，语言有变化又不超出七年级水平。"
+          },
+          {
+            "title": "要点 3：先总说“支持”，再举两个具体例子",
+            "detail": "题目括号里提示“比如家人陪你做喜欢的事”，所以不能只写一句 They support me.，要写出家人具体怎么支持。先用一句总起：My parents always support my hobby.（always 放在实义动词 support 前面）。再分别写爸爸和妈妈：爸爸“陪我做”——My father often plays ping-pong with me on weekends.（play … with sb. 和某人一起打……；on weekends 在周末）；妈妈“来看我比赛、为我加油”——My mother sometimes watches my games and cheers for me.（cheer for sb. 为某人加油）。三个频度副词 always / often / sometimes 都放在实义动词前，动词随主语加 -s / -es：plays, watches, cheers。",
+            "write": [
+              "My parents always support my hobby.",
+              "My father often plays ping-pong with me on weekends.",
+              "My mother sometimes watches my games and cheers for me."
+            ],
+            "why": "“总起 + 两个例子”把“支持”写得具体可感；例子里的乒乓球呼应要点 1，前后连贯。"
+          },
+          {
+            "title": "结尾：回到新同学，主动帮忙，再致谢",
+            "detail": "这次发言的目的是“帮助新同学快速融入集体”，所以结尾要回到听众身上。先主动提供帮助：If you need any help, just come to me.（如果你需要帮助，尽管来找我）——if 引导条件句，just 表示“尽管、只管”，语气亲切。再表达愿望：I hope we can be good friends soon.（hope 后面直接接一个完整的句子）。最后用发言稿的固定结束语 Thank you! 收尾。",
+            "write": [
+              "If you need any help, just come to me.",
+              "I hope we can be good friends soon.",
+              "Thank you!"
+            ],
+            "why": "结尾既有行动（主动帮忙）又有愿望（成为朋友），完全达到写作目的；Thank you! 让发言稿格式完整。"
+          },
+          {
+            "title": "自查：要点、三单、冠词、-ing、字数",
+            "detail": "交卷前逐项检查：① 三个要点是否都有对应的句子——爱好和特长（第 1 段）、爸妈的职业和喜好（第 2 段）、家人怎样支持（第 3 段）；② 主语是 He / She / My father / My mother 的句子，动词是否加了 -s / -es（likes, enjoys, plays, watches, cheers）；③ 冠词：a doctor, an English teacher；④ be good at / like / enjoy 后面是否都用了 -ing 形式；⑤ 没有写真实的姓名和校名；⑥ 全文约 100 词，在 90–110 词之间。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数够，最后一步就是把这五项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，有一定变化；上下文连贯；格式、语气符合文体，达到写作目的。本题满分 25 分，下面几条逐一对照，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点各占一段：要点 1 用一句话写出爱好（I love sports）和特长（I'm good at playing ping-pong）；要点 2 爸爸、妈妈各写了“职业 + 日常喜好”（a doctor / running；an English teacher / reading）；要点 3 先总起再举两个例子（plays ping-pong with me / watches my games and cheers for me），正好对应题目提示的“家人陪你做喜欢的事”。开头欢迎、结尾主动帮忙，紧扣“帮助新同学融入集体”。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误，用的全是七年级学过的结构：there be、be good at doing、like / enjoy doing、if 条件句、hope + 句子。表达有变化：love / likes / enjoys 三个“喜欢”不重复；always / often / sometimes 三个频度副词层层变化；短语地道：tell you about、in her free time、on weekends、cheer for、come to me。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段正好对应“开头 + 三个要点 + 结尾”：第 1 段欢迎并介绍自己，第 2 段先总说三口人再分说爸妈，第 3 段先用 My parents always support my hobby. 总起再分写爸爸和妈妈，第 4 段回到听众。乒乓球从第 1 段贯穿到第 3 段，前后呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "发言稿格式完整：Hello, everyone! 开场，Thank you! 结束；对新同学说话亲切自然（Welcome to our class! / just come to me）。人称时态准确：说自己用 I，说家人用 he / she，全文一般现在时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 100 词，正好在“100 词左右”的中间；没有出现真实的姓名和学校名，家人一律用 My father / My mother 称呼。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My father like running every morning.",
+            "right": "My father likes running every morning.",
+            "why": "主语 My father 是第三人称单数，一般现在时的动词要加 -s——这是介绍家人时最常见的扣分点。"
+          },
+          {
+            "wrong": "My mother is a English teacher.",
+            "right": "My mother is an English teacher.",
+            "why": "English 以元音音素开头，前面用 an。"
+          },
+          {
+            "wrong": "I'm good at play ping-pong.",
+            "right": "I'm good at playing ping-pong.",
+            "why": "be good at 中的 at 是介词，后面接动词要用 -ing 形式；like、enjoy 后面同样用 doing。"
+          },
+          {
+            "wrong": "My father often plays the ping-pong with me.",
+            "right": "My father often plays ping-pong with me.",
+            "why": "play 后面接球类、棋类运动不加 the；接乐器才加 the（play the piano）。"
+          },
+          {
+            "wrong": "My parents support me.（要点 3 只写这一句）",
+            "right": "My parents always support my hobby. My father often plays ping-pong with me on weekends. My mother sometimes watches my games and cheers for me.",
+            "why": "题目要写出家人怎样支持你的爱好，并提示“陪你做喜欢的事”；没有具体事例，要点 3 不充分。"
+          },
+          {
+            "wrong": "Hello, everyone! My name is Zhang Ming. I'm from No. 1 Middle School.",
+            "right": "Hello, everyone! Welcome to our class! Today I want to tell you about my family and me.",
+            "why": "写作要求“不得使用真实的姓名和学校名”；发言不需要报名字和校名，直接欢迎、介绍即可。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "welcome to …",
+            "pos": "phr.",
+            "zh": "欢迎来到……",
+            "note": "Welcome to our school / China!",
+            "inEssay": "Welcome to our class!",
+            "inEssayZh": "欢迎来到我们班！"
+          },
+          {
+            "w": "tell sb. about sth.",
+            "pos": "phr.",
+            "zh": "向某人介绍某事",
+            "inEssay": "tell you about my family and me",
+            "inEssayZh": "向大家介绍我的家人和我自己"
+          },
+          {
+            "w": "sport",
+            "pos": "n.",
+            "zh": "体育运动",
+            "note": "泛指“运动”常用复数：love sports",
+            "inEssay": "I love sports",
+            "inEssayZh": "我热爱运动"
+          },
+          {
+            "w": "be good at doing sth.",
+            "pos": "phr.",
+            "zh": "擅长做某事",
+            "note": "at 后接名词或动词 -ing",
+            "inEssay": "I'm good at playing ping-pong",
+            "inEssayZh": "我擅长打乒乓球"
+          },
+          {
+            "w": "ping-pong",
+            "pos": "n.",
+            "zh": "乒乓球",
+            "note": "= table tennis；play ping-pong 不加 the",
+            "inEssay": "playing ping-pong",
+            "inEssayZh": "打乒乓球"
+          },
+          {
+            "w": "doctor",
+            "pos": "n.",
+            "zh": "医生",
+            "inEssay": "My father is a doctor.",
+            "inEssayZh": "我爸爸是一名医生。"
+          },
+          {
+            "w": "like doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "note": "主语是三单时用 likes",
+            "inEssay": "He likes running every morning.",
+            "inEssayZh": "他喜欢每天早上跑步。"
+          },
+          {
+            "w": "enjoy doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事；享受做某事的乐趣",
+            "note": "enjoy 后面只能接 doing，不能接 to do",
+            "inEssay": "She enjoys reading",
+            "inEssayZh": "她喜欢读书"
+          },
+          {
+            "w": "in one's free time",
+            "pos": "phr.",
+            "zh": "在某人的空闲时间",
+            "inEssay": "in her free time",
+            "inEssayZh": "在她的空闲时间"
+          },
+          {
+            "w": "support one's hobby",
+            "pos": "phr.",
+            "zh": "支持某人的爱好",
+            "note": "hobby 复数 hobbies",
+            "inEssay": "My parents always support my hobby.",
+            "inEssayZh": "我的父母一直支持我的爱好。"
+          },
+          {
+            "w": "play … with sb.",
+            "pos": "phr.",
+            "zh": "和某人一起打（玩）……",
+            "inEssay": "plays ping-pong with me",
+            "inEssayZh": "陪我打乒乓球"
+          },
+          {
+            "w": "on weekends",
+            "pos": "phr.",
+            "zh": "在周末",
+            "note": "也说 at weekends",
+            "inEssay": "on weekends",
+            "inEssayZh": "在周末"
+          },
+          {
+            "w": "cheer for sb.",
+            "pos": "phr.",
+            "zh": "为某人加油、欢呼",
+            "inEssay": "cheers for me",
+            "inEssayZh": "为我加油"
+          },
+          {
+            "w": "need help",
+            "pos": "phr.",
+            "zh": "需要帮助",
+            "inEssay": "If you need any help",
+            "inEssayZh": "如果你需要什么帮助"
+          },
+          {
+            "w": "come to sb.",
+            "pos": "phr.",
+            "zh": "来找某人",
+            "inEssay": "just come to me",
+            "inEssayZh": "尽管来找我"
+          },
+          {
+            "w": "hope",
+            "pos": "v.",
+            "zh": "希望",
+            "note": "hope + 句子 / hope to do",
+            "inEssay": "I hope we can be good friends soon.",
+            "inEssayZh": "我希望我们很快就能成为好朋友。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I love sports, and I'm good at playing ping-pong.",
+            "zh": "我热爱运动，而且擅长打乒乓球。",
+            "pattern": "I love …, and I'm good at doing …",
+            "note": "一句话同时写出“爱好”和“特长”，是自我介绍的万能句。迁移：I love music, and I'm good at playing the piano."
+          },
+          {
+            "en": "There are three people in my family.",
+            "zh": "我家有三口人。",
+            "pattern": "There are + 数词 + people in my family.",
+            "note": "介绍家庭的总起句，先总说再分说。迁移：There are four people in my family: my parents, my sister and me."
+          },
+          {
+            "en": "She enjoys reading in her free time.",
+            "zh": "她空闲时喜欢读书。",
+            "pattern": "主语 + likes / enjoys + doing + in one's free time.",
+            "note": "写别人的爱好，三单动词加 -s。迁移：My grandpa enjoys growing flowers in his free time."
+          },
+          {
+            "en": "My father often plays ping-pong with me on weekends.",
+            "zh": "周末爸爸经常陪我打乒乓球。",
+            "pattern": "sb. + often + does sth. + with me + 时间",
+            "note": "写“家人陪我做事”的现成句型，频度副词放在实义动词前。迁移：My mother often goes to the library with me on Sundays."
+          },
+          {
+            "en": "If you need any help, just come to me.",
+            "zh": "如果你需要帮助，尽管来找我。",
+            "pattern": "If you need …, just …",
+            "note": "对新同学、新朋友表达友好的结尾句。迁移：If you have any questions, just ask me."
+          }
+        ],
+        "officialNote": "原参考范文（106 词）三个要点齐全，但开头用的是书信式称呼 Dear new classmates,，结尾没有发言稿的致谢语，段落之间空行而不缩进；文中还用了 that are full of fun、who is a teacher 两个定语从句和 accompanies、acts as my model 等超出七年级上学期所学的表达。本范文改用发言稿的开头和结尾（Hello, everyone! … Thank you!），全部使用七年级所学句型，全文 100 词。",
+        "wordCount": "全文 100 词"
+      }
     }
   ]
 });

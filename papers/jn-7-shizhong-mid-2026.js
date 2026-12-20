@@ -4408,47 +4408,48 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "同桌的你，是每天陪你晨读、借你半块橡皮、和你一起分享初中新生活的人。班级英语角本周推出“My Deskmate, My Friend”栏目，将展出同学们用英语写下的同桌小传。请为你的同桌写一篇英语小传。\n内容包括：1. 他/她的基本信息（姓名、年龄、外貌特征）；2. 他/她的喜好（喜欢的颜色、喜欢的物品等）；3. 他/她的爱好特长（平时爱做什么，有什么拿手本领）。\n注意：1. 文中不出现真实姓名，请取一个英文名字（如 Tom, Lucy…）；2. 词数 60—80 词；3. 题目已给出，不计入总词数。",
-          "answer": "My Deskmate, My Friend\n\nMy deskmate is Tom. He is a 12-year-old boy from Class 1, Grade 7. He is tall and thin with short black hair and a warm smile.\n\nTom's favourite colour is blue, so his schoolbag, pencil box and water bottle are all blue. In his free time, he loves playing basketball and drawing cartoons. He is also really good at playing the guitar and often plays nice songs for us.\n\nTom is kind and helpful. I'm so lucky to have him as my deskmate and best friend!",
+          "answer": "My Deskmate, My Friend\n    My deskmate is Lucy. She is 12 years old. She is tall and thin, with long hair and big eyes.\n    Her favourite colour is blue. Her favourite thing is a blue pencil box with a cat on it.\n    In her free time, she likes drawing and singing. She is really good at drawing animals.\n    Lucy is kind and helpful. She often lends me her eraser. I'm lucky to have her as my deskmate and friend!",
           "score": 20,
-          "knowledgePoint": "书面表达 · 人物介绍（一般现在时 + 第三人称单数）",
-          "analysis": "**① 审题**：文体是人物介绍（同桌小传），写的是同桌，人称用第三人称单数，时态用一般现在时；三项要点：基本信息（姓名、年龄、外貌）、喜好（颜色、物品等）、爱好特长；要用英文名，正文 60—80 词。\n**② 谋篇**：第一段写基本信息：My deskmate is Tom. He is a 12-year-old boy from Class 1, Grade 7. He is tall and thin with short black hair and a warm smile.；第二段写喜好与爱好特长：Tom's favourite colour is blue, so ...；In his free time, he loves ...；He is also really good at ...；第三段评价性格、表达感情：Tom is kind and helpful. I'm so lucky to have him as my deskmate and best friend!\n**③ 亮点**：with 短语描写外貌；so 连接原因和结果，把“喜欢蓝色”落实到具体物品上；loves doing 和 be good at doing 两个常用结构分别写爱好和特长；结尾点题，呼应标题中的 My Friend。\n**④ 易错**：he 后的动词用三单（loves、plays）；play the guitar 加 the，play basketball 不加 the；favourite 后接名词（favourite colour）。范文正文约 87 词，略多于 80 词，考场上可删去 and often plays nice songs for us 这类修饰成分来控制词数。",
+          "knowledgePoint": "书面表达 · 人物介绍（同桌小传：第三人称单数 + 一般现在时）",
+          "analysis": "**① 审题**：为同桌写英语小传，人称用第三人称单数，时态用一般现在时；题目已给出，不计入词数；正文 60—80 词；不出现真实姓名，取英文名。\n**② 要点**：基本信息（姓名、年龄、外貌）、喜好（喜欢的颜色、物品）、爱好特长（平时爱做什么、拿手本领），共七个小点，每点至少一句。\n**③ 结构**：My deskmate is Lucy. She is 12 years old. She is tall and thin, with long hair and big eyes. → Her favourite colour is blue. Her favourite thing is … → In her free time, she likes … She is really good at … → Lucy is kind and helpful. She often lends me her eraser. I'm lucky to have her as my deskmate and friend!\n**④ 语言**：with 短语写外貌；be good at doing 写特长；lend sb. sth.（借给）不要写成 borrow；she / her 全文一致。范文正文 75 词。",
           "handout": {
-            "core": "三段式：基本信息（名字、年龄、外貌）→ 喜好与爱好特长 → 性格评价与感情。",
-            "trap": "写同桌要用第三人称单数（He loves / He plays），并注意词数不超过 80。",
+            "core": "三项七点：姓名、年龄、外貌 → 颜色、物品 → 爱好、特长，最后用一件小事写友情。",
+            "trap": "she / he 前后混用、hair 加 s、lend 写成 borrow、正文超过 80 词，都会扣分。",
             "vocab": [
               "deskmate 同桌",
+              "favourite colour 最喜欢的颜色",
               "be good at doing 擅长做某事",
-              "in one's free time 在空闲时间",
-              "kind and helpful 善良又乐于助人"
+              "lend sb. sth. 把某物借给某人",
+              "be lucky to do 做某事很幸运"
             ]
           }
         }
       ],
       "handout": {
-        "title": "作文 My Deskmate, My Friend · 人物介绍写作攻略",
+        "title": "作文 · My Deskmate, My Friend 同桌小传写作讲义",
         "corePoints": [
-          "审题要点：为同桌写英语小传，三项内容缺一不可——① 基本信息（英文名、年龄、外貌）；② 喜好（喜欢的颜色、物品等）；③ 爱好特长（平时爱做什么、擅长什么）。不出现真实姓名，词数 60—80，题目不计入词数。",
-          "结构：第一段介绍姓名、年龄、班级和外貌 → 第二段写喜好与爱好特长 → 第三段评价性格、表达感情，呼应题目中的 My Friend。",
-          "时态与人称：全文用一般现在时；写同桌用第三人称单数，is / has / loves / plays 的形式不能错。",
-          "高分句型：He is a 12-year-old boy from Class 1, Grade 7. / He is tall and thin with short black hair. / ..., so his ... are all blue. / In his free time, he loves doing ... / He is good at doing ... / I'm so lucky to have him as my deskmate.",
-          "范文亮点：用 with 短语描写外貌；用 so 把“喜欢蓝色”落实到书包、铅笔盒、水瓶等具体物品；用 loves doing、be good at doing 写爱好和特长；结尾用 kind and helpful 评价性格。范文正文约 87 词，考场上可删去 and often plays nice songs for us 等修饰成分，把词数控制在 80 词以内。"
+          "审题：为同桌写英语小传（人物介绍），第三人称单数、一般现在时；题目 My Deskmate, My Friend 已给出，不计入词数；正文 60—80 词（硬性区间）；不出现真实姓名，取英文名。",
+          "三项七个小点：① 基本信息——姓名、年龄、外貌；② 喜好——喜欢的颜色、喜欢的物品；③ 爱好特长——平时爱做什么、拿手本领。",
+          "结构：基本信息 3 句 → 喜好 2 句 → 爱好特长 2 句 → 性格 + 小事 + 情感 3 句（回扣标题 My Friend）。",
+          "范文要点句：She is tall and thin, with long hair and big eyes. / Her favourite thing is a blue pencil box with a cat on it. / She is really good at drawing animals. / She often lends me her eraser. / I'm lucky to have her as my deskmate and friend!",
+          "得分细节：12 years old；hair 不可数；she / her 全文一致；likes doing；be good at doing；lend sb. sth.（借给）≠ borrow（借来）。"
         ],
         "vocabulary": [
           "deskmate 同桌",
-          "12-year-old 12 岁的",
+          "… years old ……岁",
           "tall and thin 又高又瘦",
-          "short black hair 黑色短发",
-          "smile 微笑",
+          "with long hair 留着长发",
           "favourite colour 最喜欢的颜色",
           "pencil box 铅笔盒",
           "in one's free time 在空闲时间",
+          "like doing 喜欢做某事",
           "be good at doing 擅长做某事",
-          "play the guitar 弹吉他",
-          "kind 善良的",
-          "helpful 乐于助人的",
-          "lucky 幸运的"
+          "kind and helpful 善良又乐于助人",
+          "lend sb. sth. 把某物借给某人",
+          "eraser 橡皮",
+          "be lucky to do 做某事很幸运"
         ],
-        "tips": "写完检查四点：三项要点是否齐全；每个 he / she 后的动词是否用了三单形式；乐器前加 the、球类前不加 the；词数是否在 60—80 之间。"
+        "tips": "七个小点每点写一句就有五十多词；再用一件小事（如借橡皮、一起晨读）写出友情，正文控制在 60—80 词。写完检查 she / he 是否前后一致、动词三单是否加 -s。"
       },
       "translation": [
         {
@@ -4466,32 +4467,32 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My deskmate is Tom.",
-          "zh": "我的同桌是 Tom。",
+          "en": "My deskmate is Lucy.",
+          "zh": "我的同桌是 Lucy。",
           "words": []
         },
         {
           "para": 2,
-          "en": "He is a 12-year-old boy from Class 1, Grade 7.",
-          "zh": "他是一个 12 岁的男孩，来自七年级一班。",
+          "en": "She is 12 years old.",
+          "zh": "她 12 岁。",
           "words": [
             {
-              "w": "12-year-old",
-              "pos": "adj.",
-              "zh": "12 岁的"
-            },
-            {
-              "w": "grade",
-              "pos": "n.",
-              "zh": "年级"
+              "w": "… years old",
+              "pos": "phr.",
+              "zh": "……岁"
             }
           ]
         },
         {
           "para": 2,
-          "en": "He is tall and thin with short black hair and a warm smile.",
-          "zh": "他又高又瘦，留着黑色短发，笑容温暖。",
+          "en": "She is tall and thin, with long hair and big eyes.",
+          "zh": "她又高又瘦，留着长发，有一双大眼睛。",
           "words": [
+            {
+              "w": "tall",
+              "pos": "adj.",
+              "zh": "高的"
+            },
             {
               "w": "thin",
               "pos": "adj.",
@@ -4500,19 +4501,19 @@ window.JINAN_PAPERS.push({
             {
               "w": "with",
               "pos": "prep.",
-              "zh": "有；带着"
+              "zh": "带有；长着"
             },
             {
-              "w": "smile",
+              "w": "hair",
               "pos": "n.",
-              "zh": "微笑"
+              "zh": "头发"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Tom's favourite colour is blue, so his schoolbag, pencil box and water bottle are all blue.",
-          "zh": "Tom 最喜欢的颜色是蓝色，所以他的书包、铅笔盒和水瓶都是蓝色的。",
+          "en": "Her favourite colour is blue.",
+          "zh": "她最喜欢的颜色是蓝色。",
           "words": [
             {
               "w": "favourite",
@@ -4523,62 +4524,74 @@ window.JINAN_PAPERS.push({
               "w": "colour",
               "pos": "n.",
               "zh": "颜色"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Her favourite thing is a blue pencil box with a cat on it.",
+          "zh": "她最喜欢的东西是一个蓝色的铅笔盒，上面印着一只小猫。",
+          "words": [
+            {
+              "w": "thing",
+              "pos": "n.",
+              "zh": "东西；物品"
             },
             {
               "w": "pencil box",
-              "pos": "n.",
-              "zh": "铅笔盒"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "In his free time, he loves playing basketball and drawing cartoons.",
-          "zh": "空闲时，他喜欢打篮球和画漫画。",
-          "words": [
-            {
-              "w": "free time",
-              "pos": "n.",
-              "zh": "空闲时间"
-            },
-            {
-              "w": "draw",
-              "pos": "v.",
-              "zh": "画"
-            },
-            {
-              "w": "cartoon",
-              "pos": "n.",
-              "zh": "卡通画；漫画"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "He is also really good at playing the guitar and often plays nice songs for us.",
-          "zh": "他还很擅长弹吉他，经常为我们弹奏好听的歌曲。",
-          "words": [
-            {
-              "w": "be good at",
               "pos": "phr.",
-              "zh": "擅长"
-            },
-            {
-              "w": "guitar",
-              "pos": "n.",
-              "zh": "吉他"
+              "zh": "铅笔盒；文具盒"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Tom is kind and helpful.",
-          "zh": "Tom 善良又乐于助人。",
+          "en": "In her free time, she likes drawing and singing.",
+          "zh": "空闲时，她喜欢画画和唱歌。",
+          "words": [
+            {
+              "w": "in one's free time",
+              "pos": "phr.",
+              "zh": "在某人的空闲时间"
+            },
+            {
+              "w": "draw",
+              "pos": "v.",
+              "zh": "画画"
+            },
+            {
+              "w": "sing",
+              "pos": "v.",
+              "zh": "唱歌"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She is really good at drawing animals.",
+          "zh": "她特别擅长画动物。",
+          "words": [
+            {
+              "w": "be good at doing sth.",
+              "pos": "phr.",
+              "zh": "擅长做某事"
+            },
+            {
+              "w": "animal",
+              "pos": "n.",
+              "zh": "动物"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Lucy is kind and helpful.",
+          "zh": "Lucy 善良又乐于助人。",
           "words": [
             {
               "w": "kind",
               "pos": "adj.",
-              "zh": "善良的；友好的"
+              "zh": "善良的"
             },
             {
               "w": "helpful",
@@ -4588,23 +4601,380 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "I'm so lucky to have him as my deskmate and best friend!",
-          "zh": "能有他做我的同桌和最好的朋友，我真是太幸运了！",
+          "para": 5,
+          "en": "She often lends me her eraser.",
+          "zh": "她经常把橡皮借给我。",
           "words": [
             {
-              "w": "lucky",
-              "pos": "adj.",
-              "zh": "幸运的"
+              "w": "lend sb. sth.",
+              "pos": "phr.",
+              "zh": "把某物借给某人"
             },
             {
-              "w": "as",
-              "pos": "prep.",
-              "zh": "作为"
+              "w": "eraser",
+              "pos": "n.",
+              "zh": "橡皮"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I'm lucky to have her as my deskmate and friend!",
+          "zh": "有她做我的同桌和朋友，我真幸运！",
+          "words": [
+            {
+              "w": "be lucky to do sth.",
+              "pos": "phr.",
+              "zh": "做某事很幸运"
+            },
+            {
+              "w": "have sb. as …",
+              "pos": "phr.",
+              "zh": "有某人作为……"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "人物介绍 · 同桌小传（班级英语角“My Deskmate, My Friend”栏目展出）：本质是“基本信息 + 喜好 + 爱好特长”三块，加一句情感收尾",
+          "audience": "班级英语角的读者——同学们会在栏目里读到你写的同桌",
+          "person": "写的是同桌，全文用第三人称单数（本文是女生：she / her）；最后表达自己的感受时用 I",
+          "tense": "全文用一般现在时：年龄、外貌、喜好、爱好特长都是现在的情况（is, likes, lends）；she 作主语时 likes、lends 要加 -s",
+          "wordLimit": "词数 60—80 词，题目 My Deskmate, My Friend 已给出，不计入总词数：本文正文 75 词。这是硬性区间，写够七个小点后就收尾，不要贪多",
+          "limit": [
+            60,
+            80
+          ],
+          "given": [
+            "My Deskmate, My Friend"
+          ],
+          "points": [
+            {
+              "point": "基本信息 · 姓名（英文名）",
+              "quote": "My deskmate is Lucy."
+            },
+            {
+              "point": "基本信息 · 年龄",
+              "quote": "She is 12 years old."
+            },
+            {
+              "point": "基本信息 · 外貌特征",
+              "quote": "She is tall and thin, with long hair and big eyes."
+            },
+            {
+              "point": "喜好 · 喜欢的颜色",
+              "quote": "Her favourite colour is blue."
+            },
+            {
+              "point": "喜好 · 喜欢的物品",
+              "quote": "Her favourite thing is a blue pencil box with a cat on it."
+            },
+            {
+              "point": "爱好特长 · 平时爱做什么",
+              "quote": "In her free time, she likes drawing and singing."
+            },
+            {
+              "point": "爱好特长 · 拿手本领",
+              "quote": "She is really good at drawing animals."
+            },
+            {
+              "point": "收尾：性格 + 小事 + 情感，回扣标题 My Friend",
+              "quote": [
+                "Lucy is kind and helpful.",
+                "She often lends me her eraser.",
+                "I'm lucky to have her as my deskmate and friend!"
+              ]
+            }
+          ],
+          "notes": [
+            "三项内容其实是七个小点：基本信息（姓名、年龄、外貌）、喜好（喜欢的颜色、喜欢的物品）、爱好特长（平时爱做什么、有什么拿手本领）。每个小点至少写一句。",
+            "姓名不能写真实的中文名，要取一个英文名（如题目举例的 Tom、Lucy）。写女生全文用 she / her，写男生全文用 he / his，不能前后混用。",
+            "60—80 词是硬性区间，题目不计入：七个小点每点一句已有五十多词，再加两三句收尾就够了，写多了反而超字数。",
+            "题目开头的情景（陪你晨读、借你半块橡皮、一起分享初中新生活）可以化用成一个小细节，让小传有温度，也呼应标题里的 My Friend。",
+            "题目已给出，照抄在第一行即可，正文从姓名写起。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "My Deskmate, My Friend 照抄，不计入词数。",
+            "purpose": "格式与题目一致。"
+          },
+          {
+            "part": "第 1 段 · 基本信息（3 句）",
+            "content": "姓名 → 年龄 → 外貌。",
+            "purpose": "第一项内容的三个小点一句一个，开门见山。"
+          },
+          {
+            "part": "第 2 段 · 喜好（2 句）",
+            "content": "喜欢的颜色 → 喜欢的物品（蓝色的小猫铅笔盒）。",
+            "purpose": "颜色和物品前后呼应（blue → a blue pencil box），两句连成一个整体。"
+          },
+          {
+            "part": "第 3 段 · 爱好特长（2 句）",
+            "content": "平时爱做什么 → 最拿手的本领。",
+            "purpose": "爱好和特长分开写，要点清楚；特长从爱好里引出（drawing → good at drawing animals）。"
+          },
+          {
+            "part": "第 4 段 · 结尾（3 句）",
+            "content": "性格 → 借橡皮的小事 → 有她做同桌和朋友很幸运。",
+            "purpose": "用一件小事写出友情，回扣标题 My Friend 和题目开头的情景。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "基本信息：姓名一句，年龄一句",
+            "detail": "小传第一句先说“我的同桌是谁”：My deskmate is Lucy.——按要求取英文名，这里用题目举例的 Lucy。下一句写年龄：She is 12 years old.——七年级学生一般 12、13 岁；数字大于 1，year 要用复数 years。确定写的是女生之后，全文都用 she / her。",
+            "write": [
+              "My deskmate is Lucy.",
+              "She is 12 years old."
+            ],
+            "why": "开门见山交代姓名和年龄，两个小点各一句，清清楚楚。"
+          },
+          {
+            "title": "外貌：be + 形容词，再用 with 补充细节",
+            "detail": "外貌先用 be + 形容词写身材：She is tall and thin（又高又瘦）；再用 with 短语补充头发和眼睛：with long hair and big eyes（留着长发，有一双大眼睛）。with 在这里表示“带有、长着”，一句话写出三个外貌特征。hair 指头发时不可数，不加 s；eyes 用复数。",
+            "write": "She is tall and thin, with long hair and big eyes.",
+            "why": "with 短语是七年级描写外貌的亮点结构，一句顶两句，又节省字数。"
+          },
+          {
+            "title": "喜好：颜色一句，物品一句，用 blue 串起来",
+            "detail": "第二项内容有两个小点：喜欢的颜色、喜欢的物品。颜色：Her favourite colour is blue.——favourite colour（最喜欢的颜色），Her 是“她的”。物品：Her favourite thing is a blue pencil box with a cat on it.——物品正好是蓝色的，和上一句的颜色呼应；with a cat on it（上面印着一只猫）用介词短语描写物品，让东西“看得见”。两句都用 Her favourite … is …，结构整齐，一看就知道是在写“喜好”。",
+            "write": [
+              "Her favourite colour is blue.",
+              "Her favourite thing is a blue pencil box with a cat on it."
+            ],
+            "why": "颜色、物品两个小点各一句；用颜色把两句串起来，内容连贯，不是孤立的罗列。"
+          },
+          {
+            "title": "爱好和特长：先说爱做什么，再说最拿手的",
+            "detail": "第三项内容也有两个小点。爱好：In her free time, she likes drawing and singing.——in her free time（在她的空闲时间）点明是平时的爱好；主语 she，likes 加 -s，后面两个 -ing 形式用 and 连接。特长：She is really good at drawing animals.——be good at doing（擅长做某事），really 加强语气；从爱好 drawing 里挑出最拿手的“画动物”，特长就有了具体内容。",
+            "write": [
+              "In her free time, she likes drawing and singing.",
+              "She is really good at drawing animals."
+            ],
+            "why": "爱好、特长分两句，要点清楚；特长由爱好具体化而来，前后衔接自然。"
+          },
+          {
+            "title": "结尾：性格 + 一件小事 + 情感，回扣标题",
+            "detail": "标题是 My Deskmate, My Friend，结尾要落到“朋友”上。先写性格：Lucy is kind and helpful.（善良又乐于助人）；再用一件小事来证明：She often lends me her eraser.——lend sb. sth. 是“把某物借给某人”，正好化用题目开头“借你半块橡皮”的情景；最后表达情感：I'm lucky to have her as my deskmate and friend!——be lucky to do（做某事很幸运），have sb. as …（有某人作为……），deskmate and friend 回扣标题。",
+            "write": [
+              "Lucy is kind and helpful.",
+              "She often lends me her eraser.",
+              "I'm lucky to have her as my deskmate and friend!"
+            ],
+            "why": "性格词 + 小事 + 情感，三句层层推进；结尾回扣标题，小传有温度、有中心。"
+          },
+          {
+            "title": "自查：七个小点、人称、字数",
+            "detail": "① 七个小点逐一打钩：姓名（Lucy）、年龄（12 years old）、外貌（tall and thin, long hair, big eyes）、颜色（blue）、物品（pencil box）、爱好（drawing and singing）、特长（good at drawing animals）；② she 后面的动词：is / likes / lends，her 没有写成 his；③ favourite、colour 拼写前后一致；④ 正文 75 词，在 60—80 词之间；⑤ 没有出现真实的中文姓名。",
+            "why": "要点全、人称统一、字数在区间内——这三项是这道题最容易丢分的地方。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，有一定变化；行文连贯；达到写作目的。本题满分 20 分，对照下面几条，本文全部做到。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三项内容、七个小点每点都有对应句：姓名 My deskmate is Lucy.；年龄 She is 12 years old.；外貌 tall and thin, with long hair and big eyes；颜色 Her favourite colour is blue.；物品 a blue pencil box with a cat on it；爱好 likes drawing and singing；特长 good at drawing animals。结尾的性格和借橡皮的小事回扣标题 My Friend。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误；with 短语描写外貌和物品、Her favourite … is …、like doing、be good at doing、lend sb. sth.、be lucky to do 都是七年级能掌握的结构，用得准确；she 的动词形式（is, likes, lends）全文一致。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段对应“基本信息 → 喜好 → 爱好特长 → 情感”，层次分明；blue 把颜色和物品连起来，drawing 把爱好和特长连起来，结尾 deskmate and friend 回扣标题，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄；人物介绍用第三人称、一般现在时，符合“英语角栏目展出的同桌小传”；语气亲切，写出了同桌情谊。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 75 词，在 60—80 词的硬性区间之内（题目不计入）；用英文名 Lucy，没有出现真实姓名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "She is twelve year old.",
+            "right": "She is 12 years old.",
+            "why": "数字大于 1 时 year 用复数 years。"
+          },
+          {
+            "wrong": "She is tall and thin, with long hairs.",
+            "right": "She is tall and thin, with long hair and big eyes.",
+            "why": "hair 表示头发总称时不可数，不加 s。"
+          },
+          {
+            "wrong": "Her favourite colour is blue. He likes drawing.",
+            "right": "Her favourite colour is blue. She likes drawing.",
+            "why": "写女同桌全文用 she / her，写男同桌全文用 he / his，人称不能前后混用。"
+          },
+          {
+            "wrong": "She good at draw animals.",
+            "right": "She is really good at drawing animals.",
+            "why": "be good at 中的 be 不能丢；at 后面接动词要用 -ing 形式。"
+          },
+          {
+            "wrong": "She often borrows me her eraser.",
+            "right": "She often lends me her eraser.",
+            "why": "lend 是“借给（别人）”，borrow 是“（从别人那里）借来”；同桌把橡皮借给我，用 lend sb. sth.。"
+          },
+          {
+            "wrong": "My deskmate is Wang Lili.",
+            "right": "My deskmate is Lucy.",
+            "why": "题目要求文中不出现真实姓名，请取一个英文名字。"
+          },
+          {
+            "wrong": "写了 100 多词，把同桌的家人、考试成绩都写了进去",
+            "right": "只写三项要点 + 两三句收尾，正文控制在 60—80 词",
+            "why": "60—80 词是硬性要求，超出会扣分；与要点无关的内容也不加分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "deskmate",
+            "pos": "n.",
+            "zh": "同桌",
+            "inEssay": "My deskmate is Lucy.",
+            "inEssayZh": "我的同桌是 Lucy。"
+          },
+          {
+            "w": "… years old",
+            "pos": "phr.",
+            "zh": "……岁",
+            "inEssay": "She is 12 years old.",
+            "inEssayZh": "她 12 岁。"
+          },
+          {
+            "w": "tall and thin",
+            "pos": "phr.",
+            "zh": "又高又瘦",
+            "inEssay": "She is tall and thin",
+            "inEssayZh": "她又高又瘦"
+          },
+          {
+            "w": "with",
+            "pos": "prep.",
+            "zh": "带有；长着",
+            "note": "a girl with long hair 长头发的女孩",
+            "inEssay": "with long hair and big eyes",
+            "inEssayZh": "留着长发，有一双大眼睛"
+          },
+          {
+            "w": "favourite colour",
+            "pos": "phr.",
+            "zh": "最喜欢的颜色",
+            "note": "美式拼写 favorite color",
+            "inEssay": "Her favourite colour is blue.",
+            "inEssayZh": "她最喜欢的颜色是蓝色。"
+          },
+          {
+            "w": "pencil box",
+            "pos": "phr.",
+            "zh": "铅笔盒；文具盒",
+            "inEssay": "a blue pencil box with a cat on it",
+            "inEssayZh": "一个上面印着小猫的蓝色铅笔盒"
+          },
+          {
+            "w": "in one's free time",
+            "pos": "phr.",
+            "zh": "在某人的空闲时间",
+            "inEssay": "In her free time",
+            "inEssayZh": "在她的空闲时间"
+          },
+          {
+            "w": "like doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "inEssay": "she likes drawing and singing",
+            "inEssayZh": "她喜欢画画和唱歌"
+          },
+          {
+            "w": "be good at doing sth.",
+            "pos": "phr.",
+            "zh": "擅长做某事",
+            "note": "= do well in doing sth.",
+            "inEssay": "She is really good at drawing animals.",
+            "inEssayZh": "她特别擅长画动物。"
+          },
+          {
+            "w": "kind and helpful",
+            "pos": "phr.",
+            "zh": "善良又乐于助人",
+            "inEssay": "Lucy is kind and helpful.",
+            "inEssayZh": "Lucy 善良又乐于助人。"
+          },
+          {
+            "w": "lend sb. sth.",
+            "pos": "phr.",
+            "zh": "把某物借给某人",
+            "note": "= lend sth. to sb.；borrow sth. from sb. 向某人借某物",
+            "inEssay": "She often lends me her eraser.",
+            "inEssayZh": "她经常把橡皮借给我。"
+          },
+          {
+            "w": "eraser",
+            "pos": "n.",
+            "zh": "橡皮",
+            "inEssay": "her eraser",
+            "inEssayZh": "她的橡皮"
+          },
+          {
+            "w": "be lucky to do sth.",
+            "pos": "phr.",
+            "zh": "做某事很幸运",
+            "inEssay": "I'm lucky to have her",
+            "inEssayZh": "我真幸运能有她"
+          },
+          {
+            "w": "have sb. as …",
+            "pos": "phr.",
+            "zh": "有某人作为……",
+            "inEssay": "have her as my deskmate and friend",
+            "inEssayZh": "有她做我的同桌和朋友"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "She is tall and thin, with long hair and big eyes.",
+            "zh": "她又高又瘦，留着长发，有一双大眼睛。",
+            "pattern": "sb. is + 形容词, with + 外貌特征.",
+            "note": "一句写出身材和五官。迁移：He is short and strong, with short black hair and a round face."
+          },
+          {
+            "en": "Her favourite thing is a blue pencil box with a cat on it.",
+            "zh": "她最喜欢的东西是一个蓝色的铅笔盒，上面印着一只小猫。",
+            "pattern": "Her / His favourite thing is + 物品 + with … on it.",
+            "note": "用介词短语把物品写具体。迁移：His favourite thing is a red schoolbag with a panda on it."
+          },
+          {
+            "en": "She is really good at drawing animals.",
+            "zh": "她特别擅长画动物。",
+            "pattern": "sb. is (really) good at doing …",
+            "note": "写特长的基本句型。迁移：He is really good at playing the guitar."
+          },
+          {
+            "en": "She often lends me her eraser.",
+            "zh": "她经常把橡皮借给我。",
+            "pattern": "sb. often lends me + 物品. （lend sb. sth. = lend sth. to sb.）",
+            "note": "用一件小事写出友情。迁移：My deskmate often lends me his ruler."
+          },
+          {
+            "en": "I'm lucky to have her as my deskmate and friend!",
+            "zh": "有她做我的同桌和朋友，我真幸运！",
+            "pattern": "I'm lucky to have sb. as my …",
+            "note": "人物介绍的温暖结尾句。迁移：I'm lucky to have him as my best friend."
+          }
+        ],
+        "officialNote": "原参考范文正文 87 词，超出 60—80 词的要求。本范文三项内容的七个小点各写一句，再用性格、借橡皮的小事和一句感受收尾，正文 75 词。",
+        "wordCount": "正文 75 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "My Deskmate, My Friend\n    My deskmate is Lucy. She is 12 years old. She is tall and thin, with long hair and big eyes.\n    Her favourite colour is blue. Her favourite thing is a blue pencil box with a cat on it.\n    In her free time, she likes drawing and singing. She is really good at drawing animals.\n    Lucy is kind and helpful. She often lends me her eraser. I'm lucky to have her as my deskmate and friend!"
     }
   ],
   "summary": "2026年11月济南市市中区七年级上学期期中英语真题：阅读理解 4 篇、六选五、图文匹配、补全对话、完形填空、词汇语法填空、情境运用、作文，共 55 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

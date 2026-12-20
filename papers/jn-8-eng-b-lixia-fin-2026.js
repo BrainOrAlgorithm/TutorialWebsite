@@ -6478,7 +6478,365 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 围绕“Growing Through Teamwork”主题写一篇英语短文投稿，词数 100 左右",
       "passage": "\"Together we can do so much.\" ——Helen Keller\n同学们，我们的初二校园生活多姿多彩，相信这一学期你与班级同学一起参加过运动会，各种艺术或运动类比赛吧。学校的英语报社正在开展以“Growing Through Teamwork”为主题的征文活动。请你写一篇英语短文进行投稿。\n内容要求：\n1. 写一次你参加集体活动的经历；\n2. 谈谈这次经历带给你的感悟与收获。\n注意：\n1. 词数 100 左右；\n2. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Growing Through Teamwork\n\nAs Helen Keller once said, \"Together we can do so much.\" This term, I truly understood the power of teamwork through our school sports meeting.\n\nOur class took part in the 4×100-meter relay race. At first, we dropped the baton several times during practice and felt worried. Instead of blaming each other, we encouraged one another and practiced passing the baton after school every day. On the race day, everyone ran as fast as possible and handed off smoothly. With our classmates cheering loudly, we finally won first place.\n\nThis unforgettable experience taught me that trust, patience, and cooperation can overcome any difficulty. Teamwork has not only brought us victory, but also helped me grow into a better person.",
+      "modelEssay": "Growing Through Teamwork\n    This term, our class took part in the tug-of-war at the school sports meeting.\n    At first, we kept losing in practice because we didn't pull at the same time. Some of us even blamed each other. Then we practiced every day after school. Our monitor gave the signal, and we pulled together. In the competition, we held the rope tightly and won first place!\n    This experience taught me that a team is strong only when everyone works for the same goal. I also learned to encourage others instead of blaming them. Just as Helen Keller said, \"Together we can do so much.\"",
+      "writingGuide": {
+        "task": {
+          "genre": "记叙文 + 议论（征文投稿）：本质是“讲一次集体活动的经历 + 谈从中得到的感悟和收获”，扣住主题 Growing Through Teamwork",
+          "audience": "学校英语报社的读者——全校同学。征文要让读者看到一个真实具体的合作故事，并从中读到“团队合作让人成长”",
+          "person": "第一人称：讲经历时用 we / our class（集体活动，主角是全班），谈个人收获时用 I / me",
+          "tense": "讲经历用一般过去时（took part in, kept losing, blamed, practiced, gave, pulled, held, won）；感悟中的道理用一般现在时（a team is strong only when everyone works …），因为它是普遍成立的；“这次经历让我明白 / 我学会了”是过去发生的事，用 taught、learned",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。原题没有给出标题和开头；范文以征文主题 Growing Through Teamwork 作标题，标题的 3 个词也计入：全文 105 词；不算标题，正文 102 词，两种算法都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "要求 1 · 经历：交代活动（本学期、全班、运动会上的拔河比赛）",
+              "quote": "This term, our class took part in the tug-of-war at the school sports meeting."
+            },
+            {
+              "point": "要求 1 · 经历：遇到的困难（总输、用力不齐、互相埋怨）",
+              "quote": [
+                "At first, we kept losing in practice because we didn't pull at the same time.",
+                "Some of us even blamed each other."
+              ]
+            },
+            {
+              "point": "要求 1 · 经历：怎样合作克服（天天练习、听口令一齐拉）",
+              "quote": [
+                "Then we practiced every day after school.",
+                "Our monitor gave the signal, and we pulled together."
+              ]
+            },
+            {
+              "point": "要求 1 · 经历：结果（获得第一名）",
+              "quote": "In the competition, we held the rope tightly and won first place!"
+            },
+            {
+              "point": "要求 2 · 感悟：团队为同一目标努力才强大",
+              "quote": "This experience taught me that a team is strong only when everyone works for the same goal."
+            },
+            {
+              "point": "要求 2 · 收获：学会鼓励别人而不是责怪别人",
+              "quote": "I also learned to encourage others instead of blaming them."
+            },
+            {
+              "point": "收尾：引用题目给出的名言，扣回主题",
+              "quote": "Just as Helen Keller said, \"Together we can do so much.\""
+            }
+          ],
+          "notes": [
+            "题目说“相信这一学期你与班级同学一起参加过运动会，各种艺术或运动类比赛”——经历必须是本学期、和同学一起参加的集体活动（拔河、接力、合唱、篮球赛……），不能写个人项目（如一个人参加的跳远）。",
+            "要求 1 是“写一次经历”，要有过程：困难 → 怎样合作 → 结果。只写一句 We took part in the relay race and won. 就只有结果没有经历，撑不起主题。",
+            "要求 2 有两层：感悟（明白了什么道理）+ 收获（自己有了什么变化）。两层最好分开写，各一句，而且都要从刚才的经历里自然得出。",
+            "主题是 Growing Through Teamwork，“合作”和“成长”两个关键词都要落到实处：合作体现在“听口令一齐拉”，成长体现在“从互相埋怨到学会鼓励”。",
+            "题目开头给了海伦·凯勒的名言，可以引用来开头或收尾，但要注意引号和标点：Just as Helen Keller said, \"Together we can do so much.\"",
+            "不得出现真实的人名、校名：同学用 our monitor、some of us，学校用 the school 即可。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题",
+            "content": "Growing Through Teamwork（直接用征文主题作标题）。",
+            "purpose": "一眼扣题；投稿短文有标题更规范。"
+          },
+          {
+            "part": "第 1 段 · 开头（1 句，约 14 词）",
+            "content": "交代活动信息：时间 this term、人物 our class、活动 the tug-of-war、场合 the school sports meeting。",
+            "purpose": "开门见山，让读者立刻知道要讲哪一次集体活动。"
+          },
+          {
+            "part": "第 2 段 · 经历（5 句，约 50 词）",
+            "content": "困难（总是输，因为用力不齐；有人互相埋怨）→ 合作（天天练习；班长发口令，大家一齐拉）→ 结果（紧握绳子，拿到第一名）。",
+            "purpose": "完成要求 1；“困难 → 合作 → 结果”有起伏，合作的过程就是主题里的 teamwork。"
+          },
+          {
+            "part": "第 3 段 · 感悟与收获（3 句，约 38 词）",
+            "content": "感悟（a team is strong only when …）→ 收获（learned to encourage others instead of blaming them）→ 引用名言收尾。",
+            "purpose": "完成要求 2；“从埋怨到鼓励”正是自己的成长，名言呼应题目开头，点明 Growing Through Teamwork。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "定标题、选经历：选一个“有困难、有转折”的集体项目",
+            "detail": "先用征文主题 Growing Through Teamwork 作标题。再选经历：题目提示了运动会、艺术或运动类比赛，选拔河（tug-of-war）最合适——它是全班一起参加的项目，输赢完全取决于大家是否齐心，和 teamwork 天然相关，而且容易写出“先失败、后合作、再成功”的起伏。第一句就交代清楚时间（This term）、人物（our class）、活动（the tug-of-war）和场合（at the school sports meeting），take part in 表示“参加活动”，用一般过去时 took part in。",
+            "write": [
+              "Growing Through Teamwork",
+              "This term, our class took part in the tug-of-war at the school sports meeting."
+            ],
+            "why": "选材贴合题目提示又紧扣主题；开头一句交代活动的四个要素，阅卷老师马上能定位“要求 1 的经历”。"
+          },
+          {
+            "title": "写困难：用 because 说清楚“为什么输”",
+            "detail": "故事要有起伏，先写困难。At first（起初）点出时间顺序的起点；kept losing in practice（练习中一直输）用 keep doing 表示“不断地……”；再用 because 引出原因 we didn't pull at the same time（大家没有同时用力），原因写具体，后面的“解决办法”才有针对性。第二句 Some of us even blamed each other.（有人甚至互相埋怨）是一个关键伏笔——第三段的“收获”就从这里来。",
+            "write": [
+              "At first, we kept losing in practice because we didn't pull at the same time.",
+              "Some of us even blamed each other."
+            ],
+            "why": "困难写得具体，而且“互相埋怨”为后面的成长做了铺垫，前后呼应，结构紧凑。"
+          },
+          {
+            "title": "写合作：针对原因找办法——练习 + 口令",
+            "detail": "用 Then 转折，写大家怎样合作：Then we practiced every day after school.（每天放学后一起练习）；Our monitor gave the signal, and we pulled together.（班长发口令，我们一齐用力）——这一句正好解决了上面“没有同时用力”的问题，pull together 一语双关，既是“一齐拉”，也有“齐心协力”的意思。两个分句用 and 连接，动作一先一后，画面清楚。",
+            "write": [
+              "Then we practiced every day after school.",
+              "Our monitor gave the signal, and we pulled together."
+            ],
+            "why": "合作的办法和前面的困难一一对应，teamwork 不是一句空话，而是看得见的动作；这是全文扣题的关键。"
+          },
+          {
+            "title": "写结果：用具体动作带出第一名",
+            "detail": "比赛当天写一个具体动作 we held the rope tightly（紧紧握住绳子），再写结果 won first place（获得第一名），用感叹号表达激动。tightly 是副词，修饰动词 held；hold 的过去式是 held，win 的过去式是 won。",
+            "write": "In the competition, we held the rope tightly and won first place!",
+            "why": "经历有始有终，“困难 → 合作 → 成功”的线索完整；结果句短而有力，为下一段的感悟做好铺垫。"
+          },
+          {
+            "title": "写感悟：从经历里提炼一个道理",
+            "detail": "感悟要从刚才的故事里来，而不是喊口号。用 This experience taught me that …（这次经历让我明白……）引出道理，that 从句里用一般现在时，因为讲的是普遍成立的道理：a team is strong only when everyone works for the same goal（只有每个人都为同一个目标努力，团队才强大）。only when 强调“只有……才”，正好对应故事里“大家不齐心就输、齐心就赢”。",
+            "write": "This experience taught me that a team is strong only when everyone works for the same goal.",
+            "why": "感悟紧扣故事、观点清楚，完成要求 2 的第一层；宾语从句 + only when 时间状语从句，句式有层次。"
+          },
+          {
+            "title": "写收获：从“埋怨”到“鼓励”，写出自己的成长",
+            "detail": "收获要落在“我”身上：I also learned to encourage others instead of blaming them.（我还学会了鼓励别人，而不是责怪他们）。learn to do 表示“学会做”；instead of doing 用“没做什么”衬托“做了什么”，而且 blaming 正好呼应第二段的 blamed each other——读者能清楚地看到“我”的变化，这就是主题里的 Growing。also 衔接上一句的感悟。",
+            "write": "I also learned to encourage others instead of blaming them.",
+            "why": "收获具体、有前后对比，Growing 有了实实在在的内容；instead of doing 是常用的高分结构。"
+          },
+          {
+            "title": "引用名言收尾，扣回主题",
+            "detail": "最后引用题目开头给出的海伦·凯勒名言：Just as Helen Keller said, \"Together we can do so much.\"（正如海伦·凯勒所说……）。Just as … said 是引用名言的固定说法；注意标点：said 后面用逗号，引号内的句子首字母大写，句号放在引号里面。名言放在全文最后，和标题、和题目开头首尾呼应。",
+            "write": "Just as Helen Keller said, \"Together we can do so much.\"",
+            "why": "用题目给的名言收尾，既点题又有力度；引用格式规范，体现语言的准确性。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 要点：经历（活动、困难、合作、结果）+ 感悟 + 收获，一个不少；② 时态：经历全部用一般过去时（took, kept, blamed, practiced, gave, pulled, held, won），道理用一般现在时（is, works）；③ 拼写：tug-of-war 有两个连字符，practiced、tightly、encourage 拼写正确；④ 词数：全文 105 词（不算标题 102 词），在 90–110 词之间；⑤ 规范：没有真实人名、校名，名言的引号和逗号用对。",
+            "why": "满分作文 = 内容全 + 语言准 + 结构顺 + 字数够，自查把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，内容完整、切题；语法结构和词汇准确、恰当；上下文连贯；完全达到写作目的。本文经历有过程、感悟有道理、收获有变化，语言无错误，逐条对得上。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要求 1 的经历写全了“活动信息 → 困难 → 合作 → 结果”四步；要求 2 分两层：感悟（a team is strong only when everyone works for the same goal）和收获（learned to encourage others instead of blaming them）。主题词 teamwork 体现在 pulled together，Growing 体现在从 blamed each other 到 encourage others 的变化。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句型适合八年级又有亮点：keep doing（kept losing）、because 原因状语从句、宾语从句 + only when（taught me that a team is strong only when …）、learn to do、instead of doing、Just as … said 引用名言。动词具体：pulled together、held the rope tightly、won first place。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：交代活动 → 讲经历 → 谈感悟和收获。叙事按时间顺序，用 At first、Then、In the competition 推进；第二段的 blamed each other 与第三段的 instead of blaming them 前后呼应，结尾名言与题目开头呼应。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "征文以真实经历打动人：叙事具体，议论简短有力，语气真诚积极，符合校报投稿的要求；标题直接用征文主题，规范醒目。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 105 词（不算标题 102 词），符合“100 词左右”；人物只用 our class、our monitor、some of us，学校只用 the school，没有真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Our class took part in the tug-of-war and won first place. I learned teamwork is important.",
+            "right": "写出“困难 → 合作 → 结果”的过程，再分别写感悟和收获",
+            "why": "只有结果没有经历，感悟也只是一句口号，要点不充分，会被降档。"
+          },
+          {
+            "wrong": "At first, we keep losing in practice.",
+            "right": "At first, we kept losing in practice.",
+            "why": "讲已经发生的经历用一般过去时，全段统一：kept, blamed, practiced, gave, pulled, held, won。"
+          },
+          {
+            "wrong": "Some of us even blamed each others.",
+            "right": "Some of us even blamed each other.",
+            "why": "each other 是固定短语，other 不加 s。"
+          },
+          {
+            "wrong": "I also learned to encourage others instead of blame them.",
+            "right": "I also learned to encourage others instead of blaming them.",
+            "why": "instead of 中的 of 是介词，后面接动名词 doing。"
+          },
+          {
+            "wrong": "We held the rope tight and win the first.",
+            "right": "We held the rope tightly and won first place.",
+            "why": "修饰动词 held 用副词 tightly；win 的过去式是 won；“获得第一名”说 win first place。"
+          },
+          {
+            "wrong": "Just as Helen Keller said \"together we can do so much\".",
+            "right": "Just as Helen Keller said, \"Together we can do so much.\"",
+            "why": "引用前用逗号，引语首字母大写，句号放在引号里面。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "teamwork",
+            "pos": "n.",
+            "zh": "团队合作",
+            "inEssay": "Growing Through Teamwork",
+            "inEssayZh": "在团队合作中成长"
+          },
+          {
+            "w": "take part in",
+            "pos": "phr.",
+            "zh": "参加（活动）",
+            "note": "join 参加（组织、团体）：join the club",
+            "inEssay": "took part in the tug-of-war",
+            "inEssayZh": "参加了拔河比赛"
+          },
+          {
+            "w": "tug-of-war",
+            "pos": "n.",
+            "zh": "拔河比赛",
+            "inEssay": "the tug-of-war at the school sports meeting",
+            "inEssayZh": "学校运动会上的拔河比赛"
+          },
+          {
+            "w": "sports meeting",
+            "pos": "phr.",
+            "zh": "运动会",
+            "inEssay": "the school sports meeting",
+            "inEssayZh": "学校运动会"
+          },
+          {
+            "w": "keep doing sth.",
+            "pos": "phr.",
+            "zh": "一直做某事；不断做某事",
+            "inEssay": "we kept losing in practice",
+            "inEssayZh": "我们在练习中一直输"
+          },
+          {
+            "w": "at the same time",
+            "pos": "phr.",
+            "zh": "同时",
+            "inEssay": "we didn't pull at the same time",
+            "inEssayZh": "我们没有同时用力拉"
+          },
+          {
+            "w": "blame",
+            "pos": "v.",
+            "zh": "责怪；埋怨",
+            "note": "blame sb. for sth. 因某事责怪某人",
+            "inEssay": "Some of us even blamed each other.",
+            "inEssayZh": "我们中有些人甚至互相埋怨起来。"
+          },
+          {
+            "w": "each other",
+            "pos": "phr.",
+            "zh": "互相",
+            "note": "other 不加 s",
+            "inEssay": "blamed each other",
+            "inEssayZh": "互相埋怨"
+          },
+          {
+            "w": "give the signal",
+            "pos": "phr.",
+            "zh": "发出信号；喊口令",
+            "inEssay": "Our monitor gave the signal",
+            "inEssayZh": "班长发出口令"
+          },
+          {
+            "w": "pull together",
+            "pos": "phr.",
+            "zh": "一齐用力拉；齐心协力",
+            "inEssay": "we pulled together",
+            "inEssayZh": "我们一齐用力拉"
+          },
+          {
+            "w": "tightly",
+            "pos": "adv.",
+            "zh": "紧紧地",
+            "note": "tight adj. 紧的",
+            "inEssay": "held the rope tightly",
+            "inEssayZh": "紧紧握住绳子"
+          },
+          {
+            "w": "win first place",
+            "pos": "phr.",
+            "zh": "获得第一名",
+            "note": "win 的过去式 won",
+            "inEssay": "won first place",
+            "inEssayZh": "获得了第一名"
+          },
+          {
+            "w": "teach sb. that ...",
+            "pos": "phr.",
+            "zh": "使某人明白……",
+            "note": "teach 的过去式 taught",
+            "inEssay": "This experience taught me that",
+            "inEssayZh": "这次经历让我明白"
+          },
+          {
+            "w": "only when ...",
+            "pos": "phr.",
+            "zh": "只有当……时（才）",
+            "inEssay": "a team is strong only when everyone works for the same goal",
+            "inEssayZh": "只有每个人都为同一个目标努力，团队才强大"
+          },
+          {
+            "w": "encourage",
+            "pos": "v.",
+            "zh": "鼓励",
+            "note": "encourage sb. to do sth. 鼓励某人做某事",
+            "inEssay": "encourage others",
+            "inEssayZh": "鼓励别人"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "而不是做某事",
+            "inEssay": "instead of blaming them",
+            "inEssayZh": "而不是责怪他们"
+          },
+          {
+            "w": "just as ... said",
+            "pos": "phr.",
+            "zh": "正如……所说",
+            "inEssay": "Just as Helen Keller said",
+            "inEssayZh": "正如海伦·凯勒所说"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "At first, we kept losing in practice because we didn't pull at the same time.",
+            "zh": "起初，我们在练习中总是输，因为大家没有同时用力拉。",
+            "pattern": "At first, sb. kept doing … because …",
+            "note": "写困难时，先写“一直怎样”，再用 because 说清原因，后面的解决办法才有针对性。迁移：At first, I kept making mistakes because I was too nervous."
+          },
+          {
+            "en": "Our monitor gave the signal, and we pulled together.",
+            "zh": "班长发出口令，我们就一齐用力拉。",
+            "pattern": "分句 1, and 分句 2（两个先后发生的动作）",
+            "note": "用 and 连接两个动作，写出合作的画面。迁移：The teacher gave us a sign, and we all started to sing."
+          },
+          {
+            "en": "This experience taught me that a team is strong only when everyone works for the same goal.",
+            "zh": "这次经历让我明白：只有每个人都为同一个目标而努力，一个团队才会强大。",
+            "pattern": "This experience taught me that + 道理（一般现在时）",
+            "note": "写感悟的万能句；that 从句里讲道理用一般现在时。迁移：This experience taught me that practice makes perfect."
+          },
+          {
+            "en": "I also learned to encourage others instead of blaming them.",
+            "zh": "我还学会了鼓励别人，而不是责怪他们。",
+            "pattern": "learn to do sth. instead of doing sth.",
+            "note": "用“不再做什么”衬托“学会了什么”，最能写出成长。迁移：I learned to ask for help instead of giving up."
+          },
+          {
+            "en": "Just as Helen Keller said, \"Together we can do so much.\"",
+            "zh": "正如海伦·凯勒所说：“团结起来，我们就能做成很多事。”",
+            "pattern": "Just as sb. said, \"…\"",
+            "note": "引用名言开头或收尾，注意逗号和引号。迁移：Just as the saying goes, \"Practice makes perfect.\""
+          }
+        ],
+        "officialNote": "原参考范文全文 123 词（不算标题 120 词），超出“100 词左右”的要求。本范文改写拔河比赛的经历，全文 105 词：经历按“困难 → 合作 → 结果”展开，感悟和收获分两句写，并让“互相埋怨 → 学会鼓励”前后呼应，突出 Growing。",
+        "wordCount": "全文 105 词"
+      },
       "translation": [
         {
           "para": 1,
@@ -6489,7 +6847,12 @@ window.JINAN_PAPERS.push({
             {
               "w": "grow",
               "pos": "v.",
-              "zh": "成长；长大"
+              "zh": "成长"
+            },
+            {
+              "w": "through",
+              "pos": "prep.",
+              "zh": "通过；凭借"
             },
             {
               "w": "teamwork",
@@ -6500,30 +6863,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "As Helen Keller once said, \"Together we can do so much.\"",
-          "zh": "正如海伦·凯勒曾经说过的：“只要团结在一起，我们就能做成许多事。”",
-          "words": [
-            {
-              "w": "as",
-              "pos": "conj.",
-              "zh": "正如"
-            },
-            {
-              "w": "once",
-              "pos": "adv.",
-              "zh": "曾经"
-            },
-            {
-              "w": "together",
-              "pos": "adv.",
-              "zh": "一起；共同"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "This term, I truly understood the power of teamwork through our school sports meeting.",
-          "zh": "这学期，通过学校的运动会，我真正懂得了团队合作的力量。",
+          "en": "This term, our class took part in the tug-of-war at the school sports meeting.",
+          "zh": "这学期，我们班参加了学校运动会上的拔河比赛。",
           "words": [
             {
               "w": "term",
@@ -6531,14 +6872,14 @@ window.JINAN_PAPERS.push({
               "zh": "学期"
             },
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地"
+              "w": "take part in",
+              "pos": "phr.",
+              "zh": "参加（活动）"
             },
             {
-              "w": "power",
+              "w": "tug-of-war",
               "pos": "n.",
-              "zh": "力量"
+              "zh": "拔河比赛"
             },
             {
               "w": "sports meeting",
@@ -6549,131 +6890,95 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Our class took part in the 4×100-meter relay race.",
-          "zh": "我们班参加了 4×100 米接力赛。",
-          "words": [
-            {
-              "w": "take part in",
-              "pos": "phr.",
-              "zh": "参加"
-            },
-            {
-              "w": "relay race",
-              "pos": "phr.",
-              "zh": "接力赛"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "At first, we dropped the baton several times during practice and felt worried.",
-          "zh": "起初，我们在训练中好几次掉棒，大家都很担心。",
+          "en": "At first, we kept losing in practice because we didn't pull at the same time.",
+          "zh": "起初，我们在练习中总是输，因为大家没有同时用力拉。",
           "words": [
             {
               "w": "at first",
               "pos": "phr.",
-              "zh": "起初"
+              "zh": "起初；一开始"
             },
             {
-              "w": "drop",
-              "pos": "v.",
-              "zh": "掉落；使落下"
-            },
-            {
-              "w": "baton",
-              "pos": "n.",
-              "zh": "接力棒"
-            },
-            {
-              "w": "several",
-              "pos": "adj.",
-              "zh": "几个；数个"
+              "w": "keep doing sth.",
+              "pos": "phr.",
+              "zh": "一直做某事；不断做某事"
             },
             {
               "w": "practice",
               "pos": "n.",
-              "zh": "练习；训练"
+              "zh": "练习"
+            },
+            {
+              "w": "at the same time",
+              "pos": "phr.",
+              "zh": "同时"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Instead of blaming each other, we encouraged one another and practiced passing the baton after school every day.",
-          "zh": "我们没有互相埋怨，而是彼此鼓励，每天放学后都练习交接棒。",
+          "en": "Some of us even blamed each other.",
+          "zh": "我们中有些人甚至互相埋怨起来。",
           "words": [
-            {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "而不是"
-            },
             {
               "w": "blame",
               "pos": "v.",
-              "zh": "责备；埋怨"
+              "zh": "责怪；埋怨"
             },
             {
-              "w": "encourage",
-              "pos": "v.",
-              "zh": "鼓励"
-            },
-            {
-              "w": "one another",
+              "w": "each other",
               "pos": "phr.",
               "zh": "互相"
-            },
-            {
-              "w": "practice doing sth",
-              "pos": "phr.",
-              "zh": "练习做某事"
-            },
-            {
-              "w": "pass",
-              "pos": "v.",
-              "zh": "传递"
             }
           ]
         },
         {
           "para": 3,
-          "en": "On the race day, everyone ran as fast as possible and handed off smoothly.",
-          "zh": "比赛当天，每个人都尽全力飞奔，交接棒也非常顺利。",
+          "en": "Then we practiced every day after school.",
+          "zh": "后来，我们每天放学后都进行练习。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Our monitor gave the signal, and we pulled together.",
+          "zh": "班长发出口令，我们就一齐用力拉。",
           "words": [
             {
-              "w": "as fast as possible",
-              "pos": "phr.",
-              "zh": "尽可能快地"
+              "w": "monitor",
+              "pos": "n.",
+              "zh": "班长"
             },
             {
-              "w": "hand off",
-              "pos": "phr.",
-              "zh": "（接力中）交接棒"
+              "w": "signal",
+              "pos": "n.",
+              "zh": "信号；口令"
             },
             {
-              "w": "smoothly",
-              "pos": "adv.",
-              "zh": "顺利地"
+              "w": "pull",
+              "pos": "v.",
+              "zh": "拉；拔"
             }
           ]
         },
         {
           "para": 3,
-          "en": "With our classmates cheering loudly, we finally won first place.",
-          "zh": "在同学们响亮的加油声中，我们最终获得了第一名。",
+          "en": "In the competition, we held the rope tightly and won first place!",
+          "zh": "比赛中，我们紧紧握住绳子，最终获得了第一名！",
           "words": [
             {
-              "w": "with sb doing sth",
-              "pos": "phr.",
-              "zh": "在某人做某事的情况下（with 复合结构）"
+              "w": "competition",
+              "pos": "n.",
+              "zh": "比赛；竞赛"
             },
             {
-              "w": "cheer",
-              "pos": "v.",
-              "zh": "欢呼；加油"
+              "w": "rope",
+              "pos": "n.",
+              "zh": "绳子"
             },
             {
-              "w": "finally",
+              "w": "tightly",
               "pos": "adv.",
-              "zh": "最终"
+              "zh": "紧紧地"
             },
             {
               "w": "win first place",
@@ -6684,60 +6989,67 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This unforgettable experience taught me that trust, patience, and cooperation can overcome any difficulty.",
-          "zh": "这次难忘的经历让我明白：信任、耐心与合作能够战胜任何困难。",
+          "en": "This experience taught me that a team is strong only when everyone works for the same goal.",
+          "zh": "这次经历让我明白：只有每个人都为同一个目标而努力，一个团队才会强大。",
           "words": [
             {
-              "w": "unforgettable",
-              "pos": "adj.",
-              "zh": "难忘的"
-            },
-            {
-              "w": "trust",
+              "w": "experience",
               "pos": "n.",
-              "zh": "信任"
+              "zh": "经历"
             },
             {
-              "w": "patience",
+              "w": "teach sb. that ...",
+              "pos": "phr.",
+              "zh": "使某人明白……"
+            },
+            {
+              "w": "team",
               "pos": "n.",
-              "zh": "耐心"
+              "zh": "团队；队伍"
             },
             {
-              "w": "cooperation",
+              "w": "goal",
               "pos": "n.",
-              "zh": "合作"
-            },
-            {
-              "w": "overcome",
-              "pos": "v.",
-              "zh": "克服；战胜"
-            },
-            {
-              "w": "difficulty",
-              "pos": "n.",
-              "zh": "困难"
+              "zh": "目标"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Teamwork has not only brought us victory, but also helped me grow into a better person.",
-          "zh": "团队合作不仅给我们带来了胜利，还帮助我成长为一个更好的人。",
+          "en": "I also learned to encourage others instead of blaming them.",
+          "zh": "我还学会了鼓励别人，而不是责怪他们。",
           "words": [
             {
-              "w": "not only ... but also ...",
+              "w": "learn to do sth.",
               "pos": "phr.",
-              "zh": "不但……而且……"
+              "zh": "学会做某事"
             },
             {
-              "w": "victory",
-              "pos": "n.",
-              "zh": "胜利"
+              "w": "encourage",
+              "pos": "v.",
+              "zh": "鼓励"
             },
             {
-              "w": "grow into",
+              "w": "instead of doing sth.",
               "pos": "phr.",
-              "zh": "成长为"
+              "zh": "代替做某事；而不是做某事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Just as Helen Keller said, \"Together we can do so much.\"",
+          "zh": "正如海伦·凯勒所说：“团结起来，我们就能做成很多事。”",
+          "words": [
+            {
+              "w": "just as ... said",
+              "pos": "phr.",
+              "zh": "正如……所说"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起；共同"
             }
           ]
         }
@@ -6746,48 +7058,51 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "\"Together we can do so much.\" ——Helen Keller\n同学们，我们的初二校园生活多姿多彩，相信这一学期你与班级同学一起参加过运动会，各种艺术或运动类比赛吧。学校的英语报社正在开展以“Growing Through Teamwork”为主题的征文活动。请你写一篇英语短文进行投稿。\n内容要求：\n1. 写一次你参加集体活动的经历；\n2. 谈谈这次经历带给你的感悟与收获。\n注意：\n1. 词数 100 左右；\n2. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Growing Through Teamwork\n\nAs Helen Keller once said, \"Together we can do so much.\" This term, I truly understood the power of teamwork through our school sports meeting.\n\nOur class took part in the 4×100-meter relay race. At first, we dropped the baton several times during practice and felt worried. Instead of blaming each other, we encouraged one another and practiced passing the baton after school every day. On the race day, everyone ran as fast as possible and handed off smoothly. With our classmates cheering loudly, we finally won first place.\n\nThis unforgettable experience taught me that trust, patience, and cooperation can overcome any difficulty. Teamwork has not only brought us victory, but also helped me grow into a better person.",
+          "answer": "Growing Through Teamwork\n    This term, our class took part in the tug-of-war at the school sports meeting.\n    At first, we kept losing in practice because we didn't pull at the same time. Some of us even blamed each other. Then we practiced every day after school. Our monitor gave the signal, and we pulled together. In the competition, we held the rope tightly and won first place!\n    This experience taught me that a team is strong only when everyone works for the same goal. I also learned to encourage others instead of blaming them. Just as Helen Keller said, \"Together we can do so much.\"",
           "score": 25,
-          "knowledgePoint": "书面表达 · 记叙 + 感悟（Growing Through Teamwork）",
+          "knowledgePoint": "书面表达 · 记叙 + 感悟（征文 Growing Through Teamwork）",
+          "analysis": "**① 审题**：为校英语报征文写短文，主题 Growing Through Teamwork；第一人称，经历用一般过去时，道理用一般现在时。两个要求：写一次本学期与同学一起参加的集体活动经历；谈这次经历的感悟与收获。词数 100 左右，不得出现真实的人名、校名。\n**② 要点**：经历——本学期运动会拔河比赛；起初总输、用力不齐、互相埋怨；天天练习，听班长口令一齐拉；最终获得第一名。感悟——只有大家为同一目标努力，团队才强大；收获——学会鼓励别人而不是责怪别人。\n**③ 结构**：交代活动 → 经历（困难 → 合作 → 结果）→ 感悟 + 收获 + 引用题目所给名言收尾。\n**④ 语言**：kept losing … because …；Our monitor gave the signal, and we pulled together.；This experience taught me that a team is strong only when …；learned to encourage others instead of blaming them；Just as Helen Keller said, \"…\"。范文全文 105 词。",
           "handout": {
-            "core": "一次集体活动经历（困难 → 合作 → 结果）+ 感悟收获，两个要点缺一不可。",
-            "trap": "只讲道理没有具体经历，或经历写得太长而没有感悟，都会被扣要点分。",
+            "core": "一次集体活动经历（困难 → 合作 → 结果）+ 感悟 + 收获，缺一不可。",
+            "trap": "只写结果没有过程，或只喊口号没有具体收获，都会被扣要点分；经历要用一般过去时。",
             "vocab": [
               "teamwork 团队合作",
               "take part in 参加",
-              "cooperation 合作",
-              "overcome 克服"
+              "pull together 齐心协力",
+              "encourage 鼓励",
+              "instead of doing 而不是做……"
             ]
           }
         }
       ],
       "handout": {
-        "title": "作文《Growing Through Teamwork》满分攻略",
+        "title": "书面表达《Growing Through Teamwork》· 集体活动经历征文写作讲义",
         "corePoints": [
-          "审题：话题是“在团队合作中成长”，文体为校报英语投稿短文（记叙 + 感悟）；两个要点缺一不可：① 写一次参加集体活动的经历（运动会、合唱比赛、艺术节、拔河等）；② 谈这次经历带来的感悟与收获。时态：经历部分用一般过去时，感悟部分可用一般现在时或现在完成时。",
-          "结构：开头引用 Helen Keller 的名言点题，并交代活动（This term, I truly understood the power of teamwork through ...）→ 中间按“遇到困难 → 团队如何解决 → 最终结果”写经历 → 结尾写感悟与收获，呼应标题。",
-          "高分句型：As Helen Keller once said, ...；At first, ...；Instead of blaming each other, we ...；With our classmates cheering loudly, ...（with 复合结构）；This unforgettable experience taught me that ...；not only ... but also ...",
-          "范文亮点：dropped the baton → practiced passing the baton → handed off smoothly → won first place，写出“问题—努力—成功”的完整过程，细节具体；trust, patience and cooperation 三个名词并列概括收获；结尾 grow into a better person 呼应标题中的 Growing。",
-          "注意：不得出现真实的人名、校名；不要只写经历不写感悟，也不要只讲道理没有具体经历。"
+          "审题：为校英语报 Growing Through Teamwork 征文写短文；两个要求——① 写一次本学期和同学一起参加的集体活动经历；② 谈这次经历带来的感悟与收获。经历用一般过去时，道理用一般现在时；不得出现真实的人名、校名。",
+          "结构：标题 → 第 1 段交代活动（This term, our class took part in the tug-of-war at the school sports meeting.）→ 第 2 段写经历：困难 → 合作 → 结果 → 第 3 段写感悟 + 收获 + 名言收尾。",
+          "经历要有过程：At first, we kept losing in practice because we didn't pull at the same time.（困难）→ Our monitor gave the signal, and we pulled together.（合作）→ we held the rope tightly and won first place（结果）。",
+          "感悟与收获分两层：This experience taught me that a team is strong only when everyone works for the same goal.（感悟）；I also learned to encourage others instead of blaming them.（收获，与前文 blamed each other 呼应）。",
+          "高分句型：keep doing；because …；This experience taught me that …；only when …；learn to do … instead of doing …；Just as Helen Keller said, \"Together we can do so much.\""
         ],
         "vocabulary": [
           "teamwork 团队合作",
           "take part in 参加",
+          "tug-of-war 拔河比赛",
           "sports meeting 运动会",
-          "relay race 接力赛",
-          "baton 接力棒",
-          "at first 起初",
-          "instead of 而不是",
-          "encourage 鼓励",
-          "one another 互相",
-          "as fast as possible 尽可能快地",
+          "keep doing 一直做",
+          "at the same time 同时",
+          "blame 责怪",
+          "each other 互相",
+          "give the signal 发口令",
+          "pull together 一齐用力；齐心协力",
+          "tightly 紧紧地",
           "win first place 获得第一名",
-          "unforgettable 难忘的",
-          "cooperation 合作",
-          "overcome 克服",
-          "not only ... but also ... 不但……而且……"
+          "goal 目标",
+          "encourage 鼓励",
+          "instead of doing 而不是做……",
+          "just as … said 正如……所说"
         ],
-        "tips": "范文正文约 120 词，用来学习结构和句型；考场上控制在 100 词左右即可，可把训练过程压缩成一两句。引用名言后要马上联系自己的经历，避免空谈。"
+        "tips": "经历一定要写“困难 → 合作 → 结果”的过程，感悟和收获分开写、都从经历里得出。叙事统一用一般过去时，道理用一般现在时。全文控制在 90–110 词，范文 105 词。"
       }
     }
   ]

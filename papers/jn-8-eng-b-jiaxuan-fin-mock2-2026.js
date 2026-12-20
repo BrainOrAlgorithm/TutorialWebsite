@@ -6207,7 +6207,339 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头已给出，不计入总词数）",
       "passage": "假如你是李华，你将参加学校英语俱乐部举办的“实践 成长”主题演讲比赛。现请你就自己的一次经历完成一篇演讲稿，内容包括：1. 亲身经历；2. 实践感受；3. 成长愿景。\n注意：1. 词数 100 左右，开头已给出，不计入总词数；2. 文中请勿提及真实姓名、校名、地名等信息。\n开头已给出：Dear all, It's my great honor to share my special experience here.",
-      "modelEssay": "Dear all,\n    It's my great honor to share my special experience here.\n\nLast summer vacation, I joined a community volunteer team to help elderly neighbors learn how to use smartphones. At first, I felt nervous and didn't know how to explain things simply. However, by staying patient and drawing clear step-by-step guides, I successfully taught Grandma Wang to make video calls with her granddaughter. Seeing the bright smile on her face filled me with pride and warmth.\n\nThis hands-on practice taught me that real growth happens when we step out of textbooks and serve others. In the future, I will take part in more social activities to become a more responsible and helpful teenager. Thank you for listening!",
+      "modelEssay": "Dear all,\n    It's my great honor to share my special experience here.\n    Last summer, I helped old people learn to use smartphones at a community center. It was harder than I expected. They often forgot the steps, so I had to explain again and again. Then I wrote the steps on cards for them. A week later, an old man made a video call to his grandson by himself.\n    When I saw his big smile, I felt really proud. This experience taught me that patience is the key to helping others.\n    In the future, I'll take part in more activities like this and try to grow into a more patient and responsible person. Thank you for listening!",
+      "writingGuide": {
+        "task": {
+          "genre": "演讲稿 · 记叙 + 感悟：“实践 成长”主题演讲。本质是“一次实践经历 → 从中得到的感受 → 今后的成长目标”三段式",
+          "audience": "学校英语俱乐部演讲比赛的听众（同学和老师）。开头称呼 Dear all 已给出，结尾要用 Thank you for listening! 向听众致谢",
+          "person": "第一人称 I（讲自己的经历、感受和打算）；经历中的老人用第三人称 they / he",
+          "tense": "讲经历用一般过去时（helped, was, forgot, had to, wrote, made）；写当时的感受也用过去时（felt, taught），但 taught me that 后面讲的是普遍道理，用一般现在时（patience is the key …）；写愿景用一般将来时（I'll take part in …）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。开头（Dear all, / It's my great honor to share my special experience here.）已给出，不计入总词数；结尾 Thank you for listening! 是自己写的，计入。正文 105 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear all,",
+            "It's my great honor to share my special experience here."
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 亲身经历：时间、地点、做了什么",
+              "quote": "Last summer, I helped old people learn to use smartphones at a community center."
+            },
+            {
+              "point": "经历的过程：困难 → 办法 → 结果（让经历具体可信）",
+              "quote": [
+                "It was harder than I expected.",
+                "They often forgot the steps, so I had to explain again and again.",
+                "Then I wrote the steps on cards for them.",
+                "A week later, an old man made a video call to his grandson by himself."
+              ]
+            },
+            {
+              "point": "要点 2 · 实践感受：当时的情绪 + 明白的道理",
+              "quote": [
+                "When I saw his big smile, I felt really proud.",
+                "This experience taught me that patience is the key to helping others."
+              ]
+            },
+            {
+              "point": "要点 3 · 成长愿景：今后怎么做、想成为什么样的人",
+              "quote": "In the future, I'll take part in more activities like this and try to grow into a more patient and responsible person."
+            },
+            {
+              "point": "演讲稿结尾：向听众致谢",
+              "quote": "Thank you for listening!"
+            }
+          ],
+          "notes": [
+            "文体是演讲稿：称呼 Dear all, 和第一句已给出，不计入词数；结尾要加 Thank you for listening!（自己写的部分计入词数）。",
+            "三个要点有天然的时间顺序：经历（过去）→ 感受（从经历中来）→ 愿景（将来），时态也跟着变：过去时 → 过去时 / 现在时 → 将来时。",
+            "“亲身经历”要具体：什么时候、在哪儿、做什么，再写出困难、办法和结果，经历才真实、有画面。只写 I did some volunteer work last summer. 一句，要点就不充分。",
+            "“实践感受”要从经历里自然得出：经历中写了老人总忘步骤、我一遍遍讲解，感受就落在“耐心”上，前后呼应，不喊空口号。",
+            "题目要求“文中请勿提及真实姓名、校名、地名”：社区中心、老人都不写具体名称或名字，用 a community center、an old man 即可。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "开头（已给出）",
+            "content": "Dear all, / It's my great honor to share my special experience here.",
+            "purpose": "演讲的称呼和开场白，照抄，单独成段。"
+          },
+          {
+            "part": "第 2 段 · 亲身经历（5 句，约 57 词）",
+            "content": "时间、地点、事件 1 句 → 困难 2 句（比预想的难；老人总忘步骤）→ 办法 1 句（把步骤写在卡片上）→ 结果 1 句（一位老爷爷自己打通了视频电话）。",
+            "purpose": "完成要点 1。经历有起伏（难 → 想办法 → 成功），听众才愿意听下去，也为下一段的感受做好铺垫。"
+          },
+          {
+            "part": "第 3 段 · 实践感受（2 句，约 22 词）",
+            "content": "情绪：看到笑容感到自豪 → 道理：耐心是帮助别人的关键。",
+            "purpose": "完成要点 2。先写“感受到什么”，再写“明白了什么”，由浅入深。"
+          },
+          {
+            "part": "第 4 段 · 成长愿景 + 致谢（2 句，约 26 词）",
+            "content": "今后参加更多这样的活动，成长为更有耐心、更有责任心的人 → Thank you for listening!",
+            "purpose": "完成要点 3，扣住“实践 成长”的主题；以致谢结束演讲。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接上开头，一句话交代经历：什么时候、在哪儿、做什么",
+            "detail": "开场白说“分享一次特别的经历”，下一句就要直接讲是什么经历。Last summer（时间）, I helped old people learn to use smartphones（事件）at a community center（地点）. help sb. do sth. 帮助某人做某事，learn 用原形；learn to use 学习使用。讲过去的事，用一般过去时 helped。地点只写 a community center，不写具体名称，遵守“勿提及地名”的要求。",
+            "write": "Last summer, I helped old people learn to use smartphones at a community center.",
+            "why": "时间、地点、事件一句交代清楚，开门见山；选“教老人用智能手机”这件小事，真实可信，也很有“实践”的味道。"
+          },
+          {
+            "title": "写困难：比较级 + so，写出“不容易”",
+            "detail": "经历要有起伏，先写困难。第一句用比较级概括：It was harder than I expected.（比我预想的难）。第二句写具体的难处，并用 so 连接结果：They often forgot the steps, so I had to explain again and again. forget 的过去式是 forgot；have to 的过去式是 had to；again and again 写出“一遍又一遍”，为后面的“耐心”埋下伏笔。",
+            "write": [
+              "It was harder than I expected.",
+              "They often forgot the steps, so I had to explain again and again."
+            ],
+            "why": "先概括、再具体，困难写得真实；“一遍又一遍”的细节和后文的感受“耐心”前后呼应。"
+          },
+          {
+            "title": "写办法和结果：经历的转折和高潮",
+            "detail": "用 Then 引出解决办法：I wrote the steps on cards for them.（write-wrote，把步骤写在卡片上，方便老人随时看）。再用 A week later 推进时间，写出最打动人的结果：an old man made a video call to his grandson by himself。make a video call to sb. 给某人打视频电话；by himself 靠他自己——一个细节就说明“教会了”。",
+            "write": [
+              "Then I wrote the steps on cards for them.",
+              "A week later, an old man made a video call to his grandson by himself."
+            ],
+            "why": "“想办法 → 成功”让经历有完整的起承转合；by himself 这个细节比 I taught them well. 更有说服力。"
+          },
+          {
+            "title": "写实践感受：先情绪，后道理",
+            "detail": "第三段写要点 2。先写情绪：When I saw his big smile, I felt really proud.（when 引导时间状语从句；proud 自豪的）。再写道理：This experience taught me that patience is the key to helping others. teach sb. that … 使某人懂得……；the key to 中的 to 是介词，后面用动名词 helping。注意 taught 是过去式，而 that 从句讲的是普遍道理，用一般现在时 is。",
+            "write": [
+              "When I saw his big smile, I felt really proud.",
+              "This experience taught me that patience is the key to helping others."
+            ],
+            "why": "情绪 + 道理两层，感受完整；“耐心”正好对应经历里“一遍又一遍地讲解”，感悟从故事中自然得出，不是贴标签。"
+          },
+          {
+            "title": "写成长愿景，用致谢结束演讲",
+            "detail": "第四段写要点 3，时态换成一般将来时：In the future, I'll take part in more activities like this（参加更多这样的实践活动）and try to grow into a more patient and responsible person（努力成长为更有耐心、更有责任心的人）。grow into 成长为，正好扣住主题中的“成长”；patient 呼应上一段的 patience。最后一句 Thank you for listening! 是演讲稿的标准结尾。",
+            "write": [
+              "In the future, I'll take part in more activities like this and try to grow into a more patient and responsible person.",
+              "Thank you for listening!"
+            ],
+            "why": "愿景既有行动（take part in more activities）又有目标（a more patient and responsible person），紧扣“实践 成长”；致谢让演讲稿格式完整。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 三个要点：经历（第 2 段）、感受（第 3 段）、愿景（第 4 段）是否都能指出对应句；② 时态：经历全用过去时（helped, was, forgot, had to, wrote, made），愿景用将来时（I'll）；③ 结构：help sb. do sth.、the key to doing、by himself；④ 没有出现真实姓名、校名、地名；⑤ 正文 105 词（已给出的开头不计入），在 90–110 词之间。",
+            "why": "演讲稿最容易出错的是时态混乱和漏写致谢，逐项核对，确保第一档。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，有一定的句式变化；上下文连贯；格式得体，达到写作目的。本文经历、感受、愿景三段对应三个要点，语言没有错误。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 亲身经历：去年夏天在社区中心教老人用智能手机，写出了困难（总忘步骤）、办法（写卡片）和结果（老爷爷自己打通视频电话）；要点 2 实践感受：自豪 + 明白“耐心是帮助别人的关键”；要点 3 成长愿景：参加更多这样的活动，成长为更有耐心、更有责任心的人。紧扣“实践 成长”主题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "时态随内容变化：一般过去时讲经历，taught me that patience is … 中主句过去时、从句一般现在时，愿景用 I'll。句式有变化：比较级 harder than I expected、so 结果分句、when 时间状语从句、that 宾语从句。搭配准确：help sb. do sth.、have to、again and again、make a video call to sb.、by himself、the key to helping others、grow into。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "经历 → 感受 → 愿景，层层推进；段内用 Then、A week later 推进时间；patience 和 patient 前后呼应，让感受和愿景紧扣经历。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼和开场白与题目一致，结尾 Thank you for listening! 符合演讲稿格式；语言口语化、亲切，适合当众演讲。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 105 词（已给出的开头不计入），符合“100 词左右”；没有出现真实姓名、校名、地名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Last summer, I help old people learn to use smartphones.",
+            "right": "Last summer, I helped old people learn to use smartphones.",
+            "why": "讲过去的经历要用一般过去时，Last summer 是明显的过去时间标志。"
+          },
+          {
+            "wrong": "It was more hard than I expected.",
+            "right": "It was harder than I expected.",
+            "why": "hard 是单音节形容词，比较级直接加 -er：harder。"
+          },
+          {
+            "wrong": "The old man made a video call to his grandson by him.",
+            "right": "The old man made a video call to his grandson by himself.",
+            "why": "by oneself 意为“独自；靠自己”，要用反身代词 himself。"
+          },
+          {
+            "wrong": "Patience is the key to help others.",
+            "right": "Patience is the key to helping others.",
+            "why": "the key to 中的 to 是介词，后面接名词或动名词。"
+          },
+          {
+            "wrong": "I helped Grandma Wang learn to use her phone.",
+            "right": "I helped old people learn to use smartphones. / an old man",
+            "why": "题目要求文中勿提及真实姓名；用 old people、an old man 这类泛称最稳妥。"
+          },
+          {
+            "wrong": "愿景写完就结束，没有向听众致谢",
+            "right": "最后加上 Thank you for listening!",
+            "why": "这是演讲稿，结尾致谢是基本格式，漏写会影响“格式得体”。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "honor",
+            "pos": "n.",
+            "zh": "荣幸；光荣",
+            "note": "It's my honor to do sth. 做某事是我的荣幸",
+            "inEssay": "It's my great honor",
+            "inEssayZh": "我非常荣幸"
+          },
+          {
+            "w": "help sb. do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "note": "= help sb. to do sth.",
+            "inEssay": "helped old people learn to use smartphones",
+            "inEssayZh": "帮助老人们学习使用智能手机"
+          },
+          {
+            "w": "community center",
+            "pos": "phr.",
+            "zh": "社区中心",
+            "inEssay": "at a community center",
+            "inEssayZh": "在一个社区中心"
+          },
+          {
+            "w": "than I expected",
+            "pos": "phr.",
+            "zh": "比我预想的……",
+            "note": "前面用形容词比较级",
+            "inEssay": "harder than I expected",
+            "inEssayZh": "比我预想的要难"
+          },
+          {
+            "w": "have to",
+            "pos": "phr.",
+            "zh": "不得不",
+            "note": "过去式 had to",
+            "inEssay": "I had to explain again and again",
+            "inEssayZh": "我不得不一遍又一遍地讲解"
+          },
+          {
+            "w": "again and again",
+            "pos": "phr.",
+            "zh": "一次又一次；反复地",
+            "inEssay": "explain again and again",
+            "inEssayZh": "一遍又一遍地讲解"
+          },
+          {
+            "w": "make a video call to sb.",
+            "pos": "phr.",
+            "zh": "给某人打视频电话",
+            "inEssay": "made a video call to his grandson",
+            "inEssayZh": "给他的孙子打了视频电话"
+          },
+          {
+            "w": "by oneself",
+            "pos": "phr.",
+            "zh": "独自；靠自己",
+            "note": "= on one's own",
+            "inEssay": "by himself",
+            "inEssayZh": "靠他自己"
+          },
+          {
+            "w": "proud",
+            "pos": "adj.",
+            "zh": "自豪的",
+            "note": "be proud of 为……感到自豪",
+            "inEssay": "I felt really proud",
+            "inEssayZh": "我感到非常自豪"
+          },
+          {
+            "w": "patience",
+            "pos": "n.",
+            "zh": "耐心",
+            "note": "patient adj. 有耐心的",
+            "inEssay": "patience is the key",
+            "inEssayZh": "耐心是关键"
+          },
+          {
+            "w": "the key to doing sth.",
+            "pos": "phr.",
+            "zh": "做某事的关键",
+            "note": "to 是介词",
+            "inEssay": "the key to helping others",
+            "inEssayZh": "帮助别人的关键"
+          },
+          {
+            "w": "take part in",
+            "pos": "phr.",
+            "zh": "参加（活动）",
+            "inEssay": "take part in more activities like this",
+            "inEssayZh": "参加更多这样的活动"
+          },
+          {
+            "w": "grow into",
+            "pos": "phr.",
+            "zh": "成长为",
+            "inEssay": "grow into a more patient and responsible person",
+            "inEssayZh": "成长为一个更有耐心、更有责任心的人"
+          },
+          {
+            "w": "responsible",
+            "pos": "adj.",
+            "zh": "有责任心的",
+            "inEssay": "responsible person",
+            "inEssayZh": "有责任心的人"
+          },
+          {
+            "w": "thank you for doing sth.",
+            "pos": "phr.",
+            "zh": "感谢你（们）做某事",
+            "inEssay": "Thank you for listening!",
+            "inEssayZh": "谢谢大家的聆听！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "It was harder than I expected.",
+            "zh": "这件事比我预想的要难。",
+            "pattern": "It was + 比较级 + than I expected.",
+            "note": "叙事中写“出乎意料”的转折，短而有力。迁移：The test was easier than I expected."
+          },
+          {
+            "en": "They often forgot the steps, so I had to explain again and again.",
+            "zh": "他们常常忘记操作步骤，所以我不得不一遍又一遍地讲解。",
+            "pattern": "…, so I had to do sth. again and again.",
+            "note": "so 连接原因和结果，写困难时很常用。迁移：It rained heavily, so we had to stay at home."
+          },
+          {
+            "en": "A week later, an old man made a video call to his grandson by himself.",
+            "zh": "一周后，一位老爷爷自己给孙子打通了视频电话。",
+            "pattern": "A week later, sb. did sth. by himself / herself.",
+            "note": "用一个具体结果收束经历，by oneself 点出“学会了”。迁移：Two days later, my little brother rode the bike by himself."
+          },
+          {
+            "en": "This experience taught me that patience is the key to helping others.",
+            "zh": "这次经历让我明白，耐心是帮助别人的关键。",
+            "pattern": "This experience taught me that … is the key to doing sth.",
+            "note": "感悟段万能句；注意 to 后接动名词。迁移：This experience taught me that hard work is the key to success."
+          },
+          {
+            "en": "In the future, I'll take part in more activities like this and try to grow into a more patient and responsible person.",
+            "zh": "将来，我会参加更多这样的活动，努力成长为一个更有耐心、更有责任心的人。",
+            "pattern": "In the future, I'll do … and try to grow into a more … person.",
+            "note": "愿景句：行动 + 目标。迁移：In the future, I'll read more books and try to grow into a more knowledgeable person."
+          }
+        ],
+        "officialNote": "原参考范文用了 Grandma Wang 这一人名称呼，而题目要求“文中请勿提及真实姓名”，阅卷时无法判断名字是否真实，存在风险。本范文用 old people、an old man 泛称，经历写出“困难 → 办法 → 结果”，感受和愿景都与经历呼应，正文 105 词。",
+        "wordCount": "正文 105 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -6216,14 +6548,14 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 1,
+          "para": 2,
           "en": "It's my great honor to share my special experience here.",
-          "zh": "我非常荣幸能在这里和大家分享我的一段特别经历。",
+          "zh": "我非常荣幸能在这里和大家分享我的一次特别经历。",
           "words": [
             {
-              "w": "It's one's honor to do sth",
+              "w": "It's my honor to do sth.",
               "pos": "phr.",
-              "zh": "做某事是某人的荣幸"
+              "zh": "做某事是我的荣幸"
             },
             {
               "w": "share",
@@ -6231,181 +6563,160 @@ window.JINAN_PAPERS.push({
               "zh": "分享"
             },
             {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的"
+            },
+            {
               "w": "experience",
               "pos": "n.",
-              "zh": "经历"
+              "zh": "经历（可数）"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "Last summer vacation, I joined a community volunteer team to help elderly neighbors learn how to use smartphones.",
-          "zh": "去年暑假，我加入了一支社区志愿者团队，帮助年长的邻居们学习如何使用智能手机。",
+          "para": 3,
+          "en": "Last summer, I helped old people learn to use smartphones at a community center.",
+          "zh": "去年夏天，我在一个社区中心帮助老人们学习使用智能手机。",
           "words": [
             {
-              "w": "join",
-              "pos": "v.",
-              "zh": "加入（组织、团体）"
-            },
-            {
-              "w": "community",
-              "pos": "n.",
-              "zh": "社区"
-            },
-            {
-              "w": "volunteer",
-              "pos": "n.",
-              "zh": "志愿者"
-            },
-            {
-              "w": "elderly",
-              "pos": "adj.",
-              "zh": "年长的；上了年纪的"
-            },
-            {
-              "w": "neighbor",
-              "pos": "n.",
-              "zh": "邻居"
+              "w": "help sb. do sth.",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
             },
             {
               "w": "smartphone",
               "pos": "n.",
               "zh": "智能手机"
+            },
+            {
+              "w": "community center",
+              "pos": "phr.",
+              "zh": "社区中心"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "At first, I felt nervous and didn't know how to explain things simply.",
-          "zh": "起初，我很紧张，不知道该怎样把事情讲得简单易懂。",
+          "para": 3,
+          "en": "It was harder than I expected.",
+          "zh": "这件事比我预想的要难。",
           "words": [
             {
-              "w": "at first",
-              "pos": "phr.",
-              "zh": "起初"
+              "w": "expect",
+              "pos": "v.",
+              "zh": "预料；预期"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They often forgot the steps, so I had to explain again and again.",
+          "zh": "他们常常忘记操作步骤，所以我不得不一遍又一遍地讲解。",
+          "words": [
+            {
+              "w": "step",
+              "pos": "n.",
+              "zh": "步骤"
             },
             {
-              "w": "nervous",
-              "pos": "adj.",
-              "zh": "紧张的"
+              "w": "have to",
+              "pos": "phr.",
+              "zh": "不得不（had to 是过去式）"
             },
             {
               "w": "explain",
               "pos": "v.",
-              "zh": "解释；说明"
+              "zh": "解释；讲解"
             },
             {
-              "w": "simply",
-              "pos": "adv.",
-              "zh": "简单地；简明地"
+              "w": "again and again",
+              "pos": "phr.",
+              "zh": "一次又一次；反复地"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "However, by staying patient and drawing clear step-by-step guides, I successfully taught Grandma Wang to make video calls with her granddaughter.",
-          "zh": "然而，通过保持耐心、画出清晰的分步指南，我成功地教会了王奶奶给她的孙女打视频电话。",
+          "para": 3,
+          "en": "Then I wrote the steps on cards for them.",
+          "zh": "后来，我把步骤写在卡片上给他们。",
           "words": [
             {
-              "w": "by doing sth",
-              "pos": "phr.",
-              "zh": "通过做某事"
-            },
-            {
-              "w": "patient",
-              "pos": "adj.",
-              "zh": "耐心的"
-            },
-            {
-              "w": "step-by-step",
-              "pos": "adj.",
-              "zh": "逐步的；分步的"
-            },
-            {
-              "w": "guide",
+              "w": "card",
               "pos": "n.",
-              "zh": "指南"
-            },
+              "zh": "卡片"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "A week later, an old man made a video call to his grandson by himself.",
+          "zh": "一周后，一位老爷爷自己给孙子打通了视频电话。",
+          "words": [
             {
               "w": "make a video call",
               "pos": "phr.",
               "zh": "打视频电话"
             },
             {
-              "w": "granddaughter",
+              "w": "grandson",
               "pos": "n.",
-              "zh": "孙女；外孙女"
+              "zh": "孙子；外孙"
+            },
+            {
+              "w": "by oneself",
+              "pos": "phr.",
+              "zh": "独自；靠自己"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "Seeing the bright smile on her face filled me with pride and warmth.",
-          "zh": "看到她脸上灿烂的笑容，我的心中充满了自豪和温暖。",
+          "para": 4,
+          "en": "When I saw his big smile, I felt really proud.",
+          "zh": "看到他灿烂的笑容，我感到非常自豪。",
           "words": [
             {
-              "w": "bright",
+              "w": "smile",
+              "pos": "n.",
+              "zh": "笑容；微笑"
+            },
+            {
+              "w": "proud",
               "pos": "adj.",
-              "zh": "灿烂的；明亮的"
-            },
-            {
-              "w": "fill sb with sth",
-              "pos": "phr.",
-              "zh": "使某人充满（某种情感）"
-            },
-            {
-              "w": "pride",
-              "pos": "n.",
-              "zh": "自豪；骄傲"
-            },
-            {
-              "w": "warmth",
-              "pos": "n.",
-              "zh": "温暖"
+              "zh": "自豪的"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "This hands-on practice taught me that real growth happens when we step out of textbooks and serve others.",
-          "zh": "这次亲身实践让我明白：当我们走出课本、服务他人时，真正的成长才会发生。",
+          "para": 4,
+          "en": "This experience taught me that patience is the key to helping others.",
+          "zh": "这次经历让我明白，耐心是帮助别人的关键。",
           "words": [
             {
-              "w": "hands-on",
-              "pos": "adj.",
-              "zh": "亲身实践的；动手的"
-            },
-            {
-              "w": "practice",
-              "pos": "n.",
-              "zh": "实践"
-            },
-            {
-              "w": "growth",
-              "pos": "n.",
-              "zh": "成长"
-            },
-            {
-              "w": "step out of",
+              "w": "teach sb. that ...",
               "pos": "phr.",
-              "zh": "走出"
+              "zh": "使某人懂得……"
             },
             {
-              "w": "serve",
-              "pos": "v.",
-              "zh": "为……服务"
+              "w": "patience",
+              "pos": "n.",
+              "zh": "耐心"
+            },
+            {
+              "w": "the key to doing sth.",
+              "pos": "phr.",
+              "zh": "做某事的关键（to 是介词）"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "In the future, I will take part in more social activities to become a more responsible and helpful teenager.",
-          "zh": "将来，我会参加更多的社会活动，努力成为一名更有责任心、更乐于助人的青少年。",
+          "para": 5,
+          "en": "In the future, I'll take part in more activities like this and try to grow into a more patient and responsible person.",
+          "zh": "将来，我会参加更多这样的活动，努力成长为一个更有耐心、更有责任心的人。",
           "words": [
             {
               "w": "in the future",
               "pos": "phr.",
-              "zh": "将来"
+              "zh": "将来；今后"
             },
             {
               "w": "take part in",
@@ -6413,36 +6724,36 @@ window.JINAN_PAPERS.push({
               "zh": "参加"
             },
             {
-              "w": "social",
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
+            },
+            {
+              "w": "grow into",
+              "pos": "phr.",
+              "zh": "成长为"
+            },
+            {
+              "w": "patient",
               "pos": "adj.",
-              "zh": "社会的"
+              "zh": "有耐心的"
             },
             {
               "w": "responsible",
               "pos": "adj.",
               "zh": "有责任心的"
-            },
-            {
-              "w": "helpful",
-              "pos": "adj.",
-              "zh": "乐于助人的；有帮助的"
-            },
-            {
-              "w": "teenager",
-              "pos": "n.",
-              "zh": "青少年"
             }
           ]
         },
         {
-          "para": 3,
+          "para": 5,
           "en": "Thank you for listening!",
           "zh": "谢谢大家的聆听！",
           "words": [
             {
-              "w": "thank sb for doing sth",
+              "w": "thank you for doing sth.",
               "pos": "phr.",
-              "zh": "因某事感谢某人"
+              "zh": "感谢你（们）做某事"
             }
           ]
         }
@@ -6451,37 +6762,38 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "假如你是李华，你将参加学校英语俱乐部举办的“实践 成长”主题演讲比赛。现请你就自己的一次经历完成一篇演讲稿，内容包括：1. 亲身经历；2. 实践感受；3. 成长愿景。\n注意：1. 词数 100 左右，开头已给出，不计入总词数；2. 文中请勿提及真实姓名、校名、地名等信息。\n开头已给出：Dear all, It's my great honor to share my special experience here.",
-          "answer": "Dear all,\n    It's my great honor to share my special experience here.\n\nLast summer vacation, I joined a community volunteer team to help elderly neighbors learn how to use smartphones. At first, I felt nervous and didn't know how to explain things simply. However, by staying patient and drawing clear step-by-step guides, I successfully taught Grandma Wang to make video calls with her granddaughter. Seeing the bright smile on her face filled me with pride and warmth.\n\nThis hands-on practice taught me that real growth happens when we step out of textbooks and serve others. In the future, I will take part in more social activities to become a more responsible and helpful teenager. Thank you for listening!",
+          "answer": "Dear all,\n    It's my great honor to share my special experience here.\n    Last summer, I helped old people learn to use smartphones at a community center. It was harder than I expected. They often forgot the steps, so I had to explain again and again. Then I wrote the steps on cards for them. A week later, an old man made a video call to his grandson by himself.\n    When I saw his big smile, I felt really proud. This experience taught me that patience is the key to helping others.\n    In the future, I'll take part in more activities like this and try to grow into a more patient and responsible person. Thank you for listening!",
           "score": 25
         }
       ],
       "handout": {
-        "title": "“实践 成长”演讲稿 · 审题、结构与高分句型",
+        "title": "书面表达《“实践 成长”主题演讲稿》满分攻略",
         "corePoints": [
-          "审题要点：① 文体是演讲稿——开头已给出 Dear all, It's my great honor to share ...，结尾要有 Thank you for listening! 之类的致谢语；② 三个内容要点缺一不可：亲身经历（时间、地点、做了什么）→ 实践感受（心情变化、收获）→ 成长愿景（今后打算成为怎样的人）；③ 时态：经历用一般过去时，感悟用一般现在时，愿景用一般将来时；④ 不出现真实的姓名、校名、地名。",
-          "三段式结构：第一段（接给出的开头）讲经历——Last summer vacation, I joined ... to help ...；第二段写感受——At first, I felt nervous ... However, by doing ..., I successfully ...；第三段写成长与愿景——This practice taught me that ... In the future, I will ...，最后 Thank you for listening!",
-          "经历要有“困难—解决—结果”的小起伏：At first, I felt nervous（困难）→ by staying patient and drawing clear guides（方法）→ successfully taught Grandma Wang to make video calls（结果），比平铺直叙更能打动评卷老师。",
-          "高分句型：It's my great honor to ...；help sb (to) do sth / learn how to do sth；by doing sth 通过做某事；Seeing ... filled me with pride and warmth（动名词作主语）；... taught me that real growth happens when ...；take part in ... to become a more responsible and helpful teenager。",
-          "范文亮点：话题贴近生活（教老人用智能手机，体现“实践”与“服务他人”）；用 At first ... However ... 呈现心理变化；结尾把个人经历上升到“走出课本、服务他人才是真正的成长”，紧扣“实践 成长”主题。"
+          "审题：演讲稿，开头 Dear all, It's my great honor to share my special experience here. 已给出，不计入词数；第一人称；三个要点：① 亲身经历；② 实践感受；③ 成长愿景。结尾加 Thank you for listening!",
+          "结构：经历（过去时）→ 感受（自豪 + 明白的道理）→ 愿景（将来时）+ 致谢。经历要写出“困难 → 办法 → 结果”。",
+          "范文经历：Last summer, I helped old people learn to use smartphones at a community center. It was harder than I expected. … Then I wrote the steps on cards for them. A week later, an old man made a video call to his grandson by himself.",
+          "感受与愿景：When I saw his big smile, I felt really proud. This experience taught me that patience is the key to helping others. / In the future, I'll take part in more activities like this and try to grow into a more patient and responsible person.",
+          "易错点：经历全用过去时；比较级 harder；by himself；the key to doing；不提真实姓名、校名、地名（不要写 Grandma Wang 这类称呼）。"
         ],
         "vocabulary": [
           "honor 荣幸",
-          "share 分享",
-          "community 社区",
-          "volunteer 志愿者",
-          "elderly 年长的",
+          "experience 经历",
+          "help sb. do sth. 帮助某人做某事",
           "smartphone 智能手机",
-          "nervous 紧张的",
-          "patient 耐心的",
-          "step-by-step 分步的",
+          "community center 社区中心",
+          "expect 预料",
+          "have to 不得不",
+          "again and again 一次又一次",
           "make a video call 打视频电话",
-          "fill ... with ... 使充满",
-          "hands-on 亲身实践的",
-          "growth 成长",
+          "by oneself 靠自己",
+          "proud 自豪的",
+          "patience 耐心",
+          "the key to doing 做某事的关键",
           "take part in 参加",
+          "grow into 成长为",
           "responsible 有责任心的"
         ],
-        "tips": "范文正文约 106 词（不含开头），符合“100 词左右”的要求。也可以写其他实践经历，如做家务、参加社会调查、学校劳动课等，但三个要点都要写到；文中人名可用 Grandma Wang 这类泛称，不写真实姓名和校名。"
+        "tips": "演讲稿三段式：经历要具体（时间、地点、困难、办法、结果），感受要从经历中来，愿景要扣住“成长”。本范文正文 105 词（开头不计入），最后别忘了 Thank you for listening!"
       }
     }
   ]

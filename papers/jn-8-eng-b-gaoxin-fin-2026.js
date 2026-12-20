@@ -6186,51 +6186,422 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 写一封应聘邮件，词数 100 左右",
       "passage": "假如你是李华，山东省图书馆暑期要招募“一日志愿者”为小朋友讲名家名篇。请你根据以下提示，写一封邮件应聘。\n要点提示：\n1. 个人基本信息和能力简介。\n2. 你要分享的书籍或作者及理由。\n3. 你对于志愿服务的看法。\n要求：\n1. 词数 100 左右；\n2. 作文必须包含所有要点，可适当发挥；\n3. 作文中不得出现真实的人名、校名等相关信息。\n\nDear Sir/Madam,\n____________________________________________\nYours sincerely,\nLi Hua",
-      "modelEssay": "Dear Sir/Madam,\n\nI'm Li Hua, an eighth-grade student who loves reading very much. I am writing to apply to be a one-day volunteer at Shandong Provincial Library this summer. I am outgoing, patient with children, and good at telling stories clearly.\n\nIf chosen, I would like to share The Old Man and the Sea by Ernest Hemingway. The brave old fisherman never gives up when facing huge difficulties, which can teach young readers the value of courage and persistence.\n\nIn my opinion, volunteering is a meaningful way to help others while improving ourselves. I hope to get the chance to share the joy of reading with kids.\n\nYours sincerely,\nLi Hua",
+      "modelEssay": "Dear Sir/Madam,\n    I'm Li Hua, a Grade 8 student who loves reading. I'm writing to apply to be a one-day volunteer at your library this summer. I'm outgoing, patient with children and good at telling stories.\n    If I'm chosen, I'd like to share Journey to the West, a famous Chinese classic. The Monkey King in it is brave and clever, so kids will love him. More importantly, he never gives up when he is in trouble. Kids can learn a lot from him.\n    In my opinion, volunteering is meaningful. It not only helps others but also helps us grow. I hope to get the chance.\nYours sincerely,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 应聘邮件（自荐信）：写给山东省图书馆，申请暑期“一日志愿者”。本质是回答四个问题——我是谁、我能做什么、我打算给小朋友讲什么书（为什么）、我怎么看志愿服务",
+          "audience": "山东省图书馆负责招募志愿者的工作人员。不知道对方姓名，所以称呼用 Dear Sir/Madam；写信的目的是让对方相信你能胜任“给小朋友讲名家名篇”这项工作，从而录用你",
+          "person": "第一人称 I 为主（介绍自己、表达愿望、谈看法）；介绍书中人物用第三人称 he；对收信的图书馆说话用 your（at your library）",
+          "tense": "介绍自己、讲书中人物的品质、谈看法都用一般现在时（I'm, loves, is, never gives up, helps）；说打算用 would like to / will（I'd like to share …, kids will love him）；If I'm chosen 是条件状语从句，从句用一般现在时，主句用 I'd like to",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。称呼 Dear Sir/Madam, 和落款 Yours sincerely, / Li Hua 是题目印好的，按书信作文惯例不计入：正文 103 词（连称呼、落款一起算也只有 110 词，仍在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Sir/Madam,",
+            "Yours sincerely,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "要点 1（上）· 个人基本信息：姓名、年级、爱好",
+              "quote": "I'm Li Hua, a Grade 8 student who loves reading."
+            },
+            {
+              "point": "写信目的：应聘暑期“一日志愿者”（应聘邮件开头必须交代）",
+              "quote": "I'm writing to apply to be a one-day volunteer at your library this summer."
+            },
+            {
+              "point": "要点 1（下）· 能力简介：性格 + 特长，紧扣“给小朋友讲故事”",
+              "quote": "I'm outgoing, patient with children and good at telling stories."
+            },
+            {
+              "point": "要点 2（上）· 要分享的书籍（名家名篇）",
+              "quote": "If I'm chosen, I'd like to share Journey to the West, a famous Chinese classic."
+            },
+            {
+              "point": "要点 2（下）· 分享的理由：孩子爱听 + 能学到好品质",
+              "quote": [
+                "The Monkey King in it is brave and clever, so kids will love him.",
+                "More importantly, he never gives up when he is in trouble.",
+                "Kids can learn a lot from him."
+              ]
+            },
+            {
+              "point": "要点 3 · 对志愿服务的看法：观点 + 原因",
+              "quote": [
+                "In my opinion, volunteering is meaningful.",
+                "It not only helps others but also helps us grow."
+              ]
+            },
+            {
+              "point": "结尾 · 表达希望得到机会（应聘信的礼貌收尾）",
+              "quote": "I hope to get the chance."
+            }
+          ],
+          "notes": [
+            "格式：称呼 Dear Sir/Madam, 和落款 Yours sincerely, / Li Hua 照抄，中间的正文全部自己写。正文第一件事是交代“我是谁、我写信干什么”。",
+            "看清岗位：志愿者的工作是“为小朋友讲名家名篇”。所以能力要写与此有关的（对孩子有耐心、会讲故事），选书也要选孩子听得懂、爱听的名著。",
+            "要点 2 是“书籍或作者 + 理由”，理由不能省，而且最好写两层：孩子为什么爱听 + 孩子能学到什么。",
+            "要点 3 是“看法”：要有观点（volunteering is meaningful），还要有原因（helps others, helps us grow），只写一句 I like volunteering. 不算把看法说清楚。",
+            "“不得出现真实的人名、校名”：自己只能叫 Li Hua，不写学校名称；书名《西游记》、书中人物美猴王属于作品信息，可以正常写。",
+            "书名中的实词首字母大写：Journey to the West（介词 to、冠词 the 小写）。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼（已给出）",
+            "content": "Dear Sir/Madam,",
+            "purpose": "不知道收信人姓名时的正式称呼，照抄即可。"
+          },
+          {
+            "part": "第 1 段 · 我是谁、来干什么、能做什么（3 句，约 34 词）",
+            "content": "姓名 + 年级 + 爱好 1 句 → 写信目的 1 句（I'm writing to apply to be …）→ 能力 1 句（三项能力并列）。",
+            "purpose": "完成要点 1，同时开门见山说明来意：应聘信要让对方第一眼就知道你是谁、你要应聘什么。"
+          },
+          {
+            "part": "第 2 段 · 我要讲什么书、为什么（4 句，约 47 词）",
+            "content": "If I'm chosen … 引出书名 → 理由一：人物勇敢聪明，孩子爱听 → 理由二（More importantly）：遇到困难从不放弃 → 孩子能学到很多。",
+            "purpose": "完成要点 2，这是全文最长的一段；理由由浅入深，先说“有趣”，再说“有益”。"
+          },
+          {
+            "part": "第 3 段 · 我对志愿服务的看法 + 结尾（3 句，约 22 词）",
+            "content": "观点（In my opinion, volunteering is meaningful.）→ 原因（not only … but also …）→ 希望得到机会。",
+            "purpose": "完成要点 3，再以一句愿望礼貌收尾。"
+          },
+          {
+            "part": "落款（已给出）",
+            "content": "Yours sincerely, / Li Hua",
+            "purpose": "正式书信的结束语和署名，照抄。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句：自我介绍，把姓名、年级、爱好放进一句话",
+            "detail": "称呼已经给出，正文从“我是谁”写起。题目要求介绍“个人基本信息”，最基本的是姓名和年级。用同位语 a Grade 8 student 说明身份，再用定语从句 who loves reading 补上爱好——三个信息一句话说完。选“爱读书”这个爱好是有讲究的：岗位是讲名家名篇，爱读书正好说明你适合。注意 who 指代 student（单数），从句谓语用 loves；Grade 8 的 G 大写。",
+            "write": "I'm Li Hua, a Grade 8 student who loves reading.",
+            "why": "一句话交代三项基本信息，而且“爱读书”与应聘岗位直接相关，信息有用不啰嗦；定语从句是八年级应掌握的句式。"
+          },
+          {
+            "title": "第二句：说明写信目的——应聘“一日志愿者”",
+            "detail": "应聘信、申请信的固定开头是 I'm writing to …（我写信是为了……）。“申请做某事”用 apply to do sth.，所以是 apply to be a one-day volunteer；如果后面接名词，则用 apply for（apply for the job）。“一日志愿者”中的 one-day 带连字符，作定语。信是写给图书馆的，用 at your library（贵馆）比重复馆名更自然，也不会拼错；this summer 对应题目的“暑期”。",
+            "write": "I'm writing to apply to be a one-day volunteer at your library this summer.",
+            "why": "目的句是应聘信的核心，放在开头第二句，阅卷老师立刻能确认文体对、任务对。"
+          },
+          {
+            "title": "写能力：三项能力并列，全部扣住“给小朋友讲故事”",
+            "detail": "先想岗位需要什么：面对小朋友，要开朗（outgoing）、有耐心（patient with children）；要讲名篇，得会讲故事（good at telling stories）。三项能力用 I'm A, B and C 并列作表语，一句话写完。注意两个固定搭配：be patient with sb.（对某人有耐心，介词用 with），be good at doing sth.（at 是介词，后面用动名词 telling）。与岗位无关的能力（如 I'm good at playing basketball.）不要写。",
+            "write": "I'm outgoing, patient with children and good at telling stories.",
+            "why": "能力和岗位一一对应，说服力强，“能力简介”这一要点写得准；并列结构让一句话信息量大，句式也有变化。"
+          },
+          {
+            "title": "第二段开头：用 If 条件句引出要分享的书",
+            "detail": "第二段换话题，用 If I'm chosen（如果我被选中）开头，既接住上一段的“应聘”，又自然引出“我打算做什么”。be chosen 是被动语态（choose-chose-chosen），不能写成 If I chose。主句 I'd like to share …（I'd = I would）语气委婉。书名 Journey to the West 后面加同位语 a famous Chinese classic（一部著名的中国古典名著），直接点明它就是题目说的“名家名篇”。",
+            "write": "If I'm chosen, I'd like to share Journey to the West, a famous Chinese classic.",
+            "why": "条件句 + 同位语，句式有层次；同位语一出，阅卷老师就知道所选的书符合“名家名篇”，“书籍”这一要点清楚到位。"
+          },
+          {
+            "title": "写理由：两层理由，先“有趣”后“有益”",
+            "detail": "理由一从听众出发——小朋友会不会喜欢：The Monkey King in it is brave and clever, so kids will love him.（in it 指“书中的”，so 连接因果）。理由二用 More importantly（更重要的是）提升一层：he never gives up when he is in trouble，when 引导时间状语从句，一般现在时表示人物一贯的品质。最后一句 Kids can learn a lot from him. 把理由落到“对孩子有什么好处”上，正好回应“为小朋友讲”的目的。",
+            "write": [
+              "The Monkey King in it is brave and clever, so kids will love him.",
+              "More importantly, he never gives up when he is in trouble.",
+              "Kids can learn a lot from him."
+            ],
+            "why": "“有趣 + 有教育意义”两层理由，比只写 It's very interesting. 充实得多；More importantly 让两层理由有递进，“理由”这一要点写得清楚、充分。"
+          },
+          {
+            "title": "第三段：谈看法——观点 + 原因",
+            "detail": "用 In my opinion 引出自己的看法，先给观点：volunteering is meaningful。volunteering 是动名词作主语，指“做志愿者这件事”，不能写成 Volunteer is …（volunteer 是“志愿者”这个人）。再用 not only … but also … 说原因：It not only helps others but also helps us grow.（帮助别人，也让自己成长）。两个谓语 helps 都是第三人称单数，结构前后对称；help sb. do sth. 中 grow 用原形。",
+            "write": [
+              "In my opinion, volunteering is meaningful.",
+              "It not only helps others but also helps us grow."
+            ],
+            "why": "有观点、有原因，才是完整的“看法”；not only … but also … 是八年级重点句型，用在这里自然不生硬。"
+          },
+          {
+            "title": "结尾：一句愿望，接上落款",
+            "detail": "应聘信的最后一句要表达期望：I hope to get the chance.（hope to do sth. 希望做某事），简短而真诚。然后照抄题目给出的 Yours sincerely, 和 Li Hua，各占一行。",
+            "write": "I hope to get the chance.",
+            "why": "礼貌收尾，语气得体，书信结构完整。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 要点：基本信息与能力（第 1 段）、书和理由（第 2 段）、看法（第 3 段）是否都能指出对应的句子；② 语法：a student who loves，It not only helps … but also helps …，he never gives up，If I'm chosen 的被动语态；③ 书名大小写 Journey to the West；④ 没有出现真实校名，自称只用 Li Hua；⑤ 正文 103 词，在 90–110 词之间。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数合适，最后一步把这五项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，有一定的句式变化；上下文连贯；格式和语气得体，达到写作目的。本文三个要点分段完成，每段都能指出对应的句子，语言没有错误。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 写了姓名、年级、爱好（S1）和三项能力（S3）；要点 2 写了书名（Journey to the West）和两层理由（勇敢聪明、孩子爱听；遇到困难从不放弃、孩子能学到很多）；要点 3 写了观点和原因。能力和选书都扣住“为小朋友讲名家名篇”这一岗位，切题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "句式有变化又都在八年级范围内：定语从句（a Grade 8 student who loves reading）、表语并列（outgoing, patient with children and good at telling stories）、条件状语从句 + 被动语态（If I'm chosen）、同位语（a famous Chinese classic）、when 时间状语从句、not only … but also …。固定搭配用得准：apply to do、be patient with、be good at doing、give up、be in trouble、learn from。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段分别对应三个要点：我是谁、能做什么 → 讲什么书、为什么 → 怎么看志愿服务。段内用 If I'm chosen、so、More importantly、In my opinion 衔接，层次清楚，没有跳跃。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼 Dear Sir/Madam, 和落款 Yours sincerely, / Li Hua 与题目一致；开头用应聘信标准句 I'm writing to apply to be …，结尾 I hope to get the chance. 礼貌得体，符合写给陌生机构的正式语气。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 103 词（称呼、落款不计入），符合“100 词左右”；全文只出现 Li Hua，没有真实校名；书名实词首字母大写。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm writing to apply for be a one-day volunteer.",
+            "right": "I'm writing to apply to be a one-day volunteer.",
+            "why": "“申请做某事”是 apply to do sth.；apply for 后面接名词，如 apply for the job。"
+          },
+          {
+            "wrong": "I'm patient to children and good at tell stories.",
+            "right": "I'm patient with children and good at telling stories.",
+            "why": "固定搭配 be patient with sb.（对某人有耐心）；be good at 中的 at 是介词，后接动名词 telling。"
+          },
+          {
+            "wrong": "If I chose, I'd like to share journey to the west.",
+            "right": "If I'm chosen, I'd like to share Journey to the West.",
+            "why": "“被选中”是被动语态 be chosen；书名中的实词首字母要大写。"
+          },
+          {
+            "wrong": "I like Journey to the West. It is very interesting.",
+            "right": "The Monkey King in it is brave and clever, so kids will love him. More importantly, he never gives up when he is in trouble.",
+            "why": "理由太空泛，等于没说。要说清楚孩子为什么爱听、能学到什么，“理由”这一要点才算完成。"
+          },
+          {
+            "wrong": "Volunteer is meaningful.",
+            "right": "Volunteering is meaningful.",
+            "why": "volunteer 是“志愿者”（人）；说“做志愿者这件事”要用动名词 volunteering 作主语。"
+          },
+          {
+            "wrong": "写自己的真实姓名或学校（如 I'm Wang Hao from … Middle School.）",
+            "right": "I'm Li Hua, a Grade 8 student who loves reading.",
+            "why": "题目明确要求不得出现真实的人名、校名；自称用 Li Hua，身份写年级即可。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "apply to do sth.",
+            "pos": "phr.",
+            "zh": "申请做某事",
+            "note": "apply for + 名词：apply for the job",
+            "inEssay": "apply to be a one-day volunteer",
+            "inEssayZh": "申请当一名“一日志愿者”"
+          },
+          {
+            "w": "volunteer",
+            "pos": "n.",
+            "zh": "志愿者",
+            "note": "volunteering n. 志愿服务；volunteer v. 自愿做",
+            "inEssay": "a one-day volunteer",
+            "inEssayZh": "一名“一日志愿者”"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的；开朗的",
+            "inEssay": "I'm outgoing",
+            "inEssayZh": "我性格外向"
+          },
+          {
+            "w": "be patient with sb.",
+            "pos": "phr.",
+            "zh": "对某人有耐心",
+            "note": "patience n. 耐心",
+            "inEssay": "patient with children",
+            "inEssayZh": "对孩子有耐心"
+          },
+          {
+            "w": "be good at doing sth.",
+            "pos": "phr.",
+            "zh": "擅长做某事",
+            "note": "= do well in doing sth.",
+            "inEssay": "good at telling stories",
+            "inEssayZh": "擅长讲故事"
+          },
+          {
+            "w": "be chosen",
+            "pos": "phr.",
+            "zh": "被选中",
+            "note": "choose-chose-chosen",
+            "inEssay": "If I'm chosen",
+            "inEssayZh": "如果我被选中"
+          },
+          {
+            "w": "would like to do sth.",
+            "pos": "phr.",
+            "zh": "想要做某事",
+            "note": "I'd = I would",
+            "inEssay": "I'd like to share Journey to the West",
+            "inEssayZh": "我想分享《西游记》"
+          },
+          {
+            "w": "classic",
+            "pos": "n.",
+            "zh": "经典作品；名著",
+            "note": "classic adj. 经典的",
+            "inEssay": "a famous Chinese classic",
+            "inEssayZh": "一部著名的中国古典名著"
+          },
+          {
+            "w": "brave",
+            "pos": "adj.",
+            "zh": "勇敢的",
+            "note": "bravely adv.",
+            "inEssay": "brave and clever",
+            "inEssayZh": "勇敢又聪明"
+          },
+          {
+            "w": "more importantly",
+            "pos": "phr.",
+            "zh": "更重要的是",
+            "note": "引出更重要的一层理由",
+            "inEssay": "More importantly,",
+            "inEssayZh": "更重要的是，"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "he never gives up",
+            "inEssayZh": "他从不放弃"
+          },
+          {
+            "w": "be in trouble",
+            "pos": "phr.",
+            "zh": "遇到麻烦；处于困境",
+            "inEssay": "when he is in trouble",
+            "inEssayZh": "当他遇到困难时"
+          },
+          {
+            "w": "learn from sb.",
+            "pos": "phr.",
+            "zh": "向某人学习",
+            "inEssay": "learn a lot from him",
+            "inEssayZh": "从他身上学到很多东西"
+          },
+          {
+            "w": "in my opinion",
+            "pos": "phr.",
+            "zh": "在我看来",
+            "note": "= I think …",
+            "inEssay": "In my opinion,",
+            "inEssayZh": "在我看来，"
+          },
+          {
+            "w": "meaningful",
+            "pos": "adj.",
+            "zh": "有意义的",
+            "note": "meaning n. 意义",
+            "inEssay": "volunteering is meaningful",
+            "inEssayZh": "做志愿者是很有意义的"
+          },
+          {
+            "w": "not only ... but also ...",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "not only helps others but also helps us grow",
+            "inEssayZh": "不仅能帮助别人，还能让我们自己成长"
+          },
+          {
+            "w": "hope to do sth.",
+            "pos": "phr.",
+            "zh": "希望做某事",
+            "note": "不能说 hope sb. to do sth.",
+            "inEssay": "I hope to get the chance.",
+            "inEssayZh": "我希望能得到这个机会。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm Li Hua, a Grade 8 student who loves reading.",
+            "zh": "我叫李华，是一名热爱阅读的八年级学生。",
+            "pattern": "I'm + 名字, a / an + 身份 + who + 动词（三单）…（同位语 + 定语从句）",
+            "note": "自我介绍的高效写法，一句话交代姓名、身份和特点。迁移：I'm Li Hua, a student who is good at drawing."
+          },
+          {
+            "en": "I'm writing to apply to be a one-day volunteer at your library this summer.",
+            "zh": "我写信是想申请今年暑假到贵馆当一名“一日志愿者”。",
+            "pattern": "I'm writing to apply to be / for …",
+            "note": "应聘信、申请信的标准开头，第二句就点明目的。迁移：I'm writing to apply for the job of a tour guide."
+          },
+          {
+            "en": "I'm outgoing, patient with children and good at telling stories.",
+            "zh": "我性格外向，对孩子有耐心，而且擅长讲故事。",
+            "pattern": "I'm A, B and C.（形容词 / 形容词短语并列作表语）",
+            "note": "介绍能力时把几项并列，一句顶三句。迁移：She is kind, helpful and good at drawing."
+          },
+          {
+            "en": "If I'm chosen, I'd like to share Journey to the West, a famous Chinese classic.",
+            "zh": "如果我被选中，我想分享一部著名的中国古典名著——《西游记》。",
+            "pattern": "If I'm chosen, I'd like to do …",
+            "note": "应聘信说打算的万能句，被动语态 be chosen 别写错。迁移：If I'm chosen, I'll try my best to help the visitors."
+          },
+          {
+            "en": "It not only helps others but also helps us grow.",
+            "zh": "它不仅能帮助别人，还能让我们自己成长。",
+            "pattern": "It not only does A but also does B.",
+            "note": "not only … but also … 连接两个并列的谓语，形式要对称。迁移：Reading not only opens our eyes but also makes us happy."
+          }
+        ],
+        "officialNote": "原参考范文分享的是《老人与海》（The Old Man and the Sea），对“志愿服务的看法”只写了一句（In my opinion, volunteering is a meaningful way to help others while improving ourselves.）。本范文改选更贴近小朋友的《西游记》，理由写成“孩子爱听 + 能学到好品质”两层，看法写成“观点 + 原因”两句，句式控制在八年级范围内，正文 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "en": "Dear Sir/Madam,",
-          "zh": "尊敬的先生 / 女士：",
-          "words": [
-            {
-              "w": "Dear Sir/Madam",
-              "pos": "phr.",
-              "zh": "尊敬的先生 / 女士（书信称呼）"
-            }
-          ]
+          "zh": "尊敬的先生／女士：",
+          "words": []
         },
         {
           "para": 2,
-          "en": "I'm Li Hua, an eighth-grade student who loves reading very much.",
-          "zh": "我叫李华，是一名非常热爱阅读的八年级学生。",
+          "en": "I'm Li Hua, a Grade 8 student who loves reading.",
+          "zh": "我叫李华，是一名热爱阅读的八年级学生。",
           "words": [
             {
-              "w": "eighth-grade",
-              "pos": "adj.",
-              "zh": "八年级的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I am writing to apply to be a one-day volunteer at Shandong Provincial Library this summer.",
-          "zh": "我写信是想申请今年暑假到山东省图书馆当一名“一日志愿者”。",
-          "words": [
-            {
-              "w": "I am writing to ...",
-              "pos": "phr.",
-              "zh": "我写信是为了……（书信开头常用语）"
+              "w": "grade",
+              "pos": "n.",
+              "zh": "年级（Grade 8 八年级）"
             },
+            {
+              "w": "reading",
+              "pos": "n.",
+              "zh": "阅读"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I'm writing to apply to be a one-day volunteer at your library this summer.",
+          "zh": "我写信是想申请今年暑假到贵馆当一名“一日志愿者”。",
+          "words": [
             {
               "w": "apply to do sth.",
               "pos": "phr.",
               "zh": "申请做某事"
             },
             {
-              "w": "provincial",
+              "w": "one-day",
               "pos": "adj.",
-              "zh": "省的；省级的"
+              "zh": "为期一天的"
+            },
+            {
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
             },
             {
               "w": "library",
@@ -6241,18 +6612,18 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I am outgoing, patient with children, and good at telling stories clearly.",
-          "zh": "我性格外向，对孩子有耐心，而且擅长把故事讲得清楚明白。",
+          "en": "I'm outgoing, patient with children and good at telling stories.",
+          "zh": "我性格外向，对孩子有耐心，而且擅长讲故事。",
           "words": [
             {
               "w": "outgoing",
               "pos": "adj.",
-              "zh": "外向的"
+              "zh": "外向的；开朗的"
             },
             {
-              "w": "be patient with",
+              "w": "be patient with sb.",
               "pos": "phr.",
-              "zh": "对……有耐心"
+              "zh": "对某人有耐心"
             },
             {
               "w": "be good at doing sth.",
@@ -6263,35 +6634,67 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "If chosen, I would like to share The Old Man and the Sea by Ernest Hemingway.",
-          "zh": "如果被选中，我想分享欧内斯特·海明威的《老人与海》。",
+          "en": "If I'm chosen, I'd like to share Journey to the West, a famous Chinese classic.",
+          "zh": "如果我被选中，我想分享一部著名的中国古典名著——《西游记》。",
           "words": [
             {
-              "w": "If chosen",
-              "pos": "phr.",
-              "zh": "如果被选中（= If I am chosen）"
+              "w": "choose",
+              "pos": "v.",
+              "zh": "选择（choose-chose-chosen；be chosen 被选中）"
             },
             {
-              "w": "would like to do sth.",
+              "w": "I'd like to do sth.",
               "pos": "phr.",
-              "zh": "想要做某事"
+              "zh": "我想要做某事（I'd = I would；would like to do sth.）"
             },
             {
               "w": "share",
               "pos": "v.",
               "zh": "分享"
+            },
+            {
+              "w": "Journey to the West",
+              "pos": "phr.",
+              "zh": "《西游记》"
+            },
+            {
+              "w": "classic",
+              "pos": "n.",
+              "zh": "经典作品；名著"
             }
           ]
         },
         {
           "para": 3,
-          "en": "The brave old fisherman never gives up when facing huge difficulties, which can teach young readers the value of courage and persistence.",
-          "zh": "那位勇敢的老渔夫在面对巨大困难时从不放弃，这能让小读者们懂得勇气和坚持的可贵。",
+          "en": "The Monkey King in it is brave and clever, so kids will love him.",
+          "zh": "书中的美猴王勇敢又聪明，孩子们一定会喜欢他。",
           "words": [
             {
-              "w": "fisherman",
-              "pos": "n.",
-              "zh": "渔夫"
+              "w": "the Monkey King",
+              "pos": "phr.",
+              "zh": "美猴王（孙悟空）"
+            },
+            {
+              "w": "brave",
+              "pos": "adj.",
+              "zh": "勇敢的"
+            },
+            {
+              "w": "clever",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "More importantly, he never gives up when he is in trouble.",
+          "zh": "更重要的是，他遇到困难时从不放弃。",
+          "words": [
+            {
+              "w": "more importantly",
+              "pos": "phr.",
+              "zh": "更重要的是"
             },
             {
               "w": "give up",
@@ -6299,36 +6702,28 @@ window.JINAN_PAPERS.push({
               "zh": "放弃"
             },
             {
-              "w": "face",
-              "pos": "v.",
-              "zh": "面对"
-            },
+              "w": "be in trouble",
+              "pos": "phr.",
+              "zh": "处于困境；遇到麻烦"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Kids can learn a lot from him.",
+          "zh": "孩子们可以从他身上学到很多东西。",
+          "words": [
             {
-              "w": "huge",
-              "pos": "adj.",
-              "zh": "巨大的"
-            },
-            {
-              "w": "value",
-              "pos": "n.",
-              "zh": "价值；重要性"
-            },
-            {
-              "w": "courage",
-              "pos": "n.",
-              "zh": "勇气"
-            },
-            {
-              "w": "persistence",
-              "pos": "n.",
-              "zh": "坚持；毅力"
+              "w": "learn from sb.",
+              "pos": "phr.",
+              "zh": "向某人学习"
             }
           ]
         },
         {
           "para": 4,
-          "en": "In my opinion, volunteering is a meaningful way to help others while improving ourselves.",
-          "zh": "在我看来，做志愿者是一种既能帮助他人、又能提升自我的有意义的方式。",
+          "en": "In my opinion, volunteering is meaningful.",
+          "zh": "在我看来，做志愿者是很有意义的。",
           "words": [
             {
               "w": "in my opinion",
@@ -6336,41 +6731,48 @@ window.JINAN_PAPERS.push({
               "zh": "在我看来"
             },
             {
+              "w": "volunteering",
+              "pos": "n.",
+              "zh": "志愿服务；做志愿者"
+            },
+            {
               "w": "meaningful",
               "pos": "adj.",
               "zh": "有意义的"
-            },
-            {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "同时；在……的时候"
-            },
-            {
-              "w": "improve oneself",
-              "pos": "phr.",
-              "zh": "提升自我"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I hope to get the chance to share the joy of reading with kids.",
-          "zh": "我希望能有机会和孩子们分享阅读的乐趣。",
+          "en": "It not only helps others but also helps us grow.",
+          "zh": "它不仅能帮助别人，还能让我们自己成长。",
           "words": [
             {
-              "w": "get the chance to do sth.",
+              "w": "not only ... but also ...",
               "pos": "phr.",
-              "zh": "获得做某事的机会"
+              "zh": "不仅……而且……"
             },
             {
-              "w": "share sth. with sb.",
+              "w": "grow",
+              "pos": "v.",
+              "zh": "成长"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I hope to get the chance.",
+          "zh": "我希望能得到这个机会。",
+          "words": [
+            {
+              "w": "hope to do sth.",
               "pos": "phr.",
-              "zh": "与某人分享某物"
+              "zh": "希望做某事"
             },
             {
-              "w": "joy",
+              "w": "chance",
               "pos": "n.",
-              "zh": "快乐；乐趣"
+              "zh": "机会"
             }
           ]
         },
@@ -6378,54 +6780,53 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "en": "Yours sincerely,",
           "zh": "您真诚的，",
-          "words": [
-            {
-              "w": "Yours sincerely",
-              "pos": "phr.",
-              "zh": "您真诚的（书信结尾敬语）"
-            }
-          ]
+          "words": []
         },
         {
-          "para": 5,
+          "para": 6,
           "en": "Li Hua",
-          "zh": "李华"
+          "zh": "李华",
+          "words": []
         }
       ],
       "questions": [
         {
           "id": "81",
           "stem": "假如你是李华，山东省图书馆暑期要招募“一日志愿者”为小朋友讲名家名篇。请你根据以下提示，写一封邮件应聘。\n要点提示：\n1. 个人基本信息和能力简介。\n2. 你要分享的书籍或作者及理由。\n3. 你对于志愿服务的看法。\n要求：\n1. 词数 100 左右；\n2. 作文必须包含所有要点，可适当发挥；\n3. 作文中不得出现真实的人名、校名等相关信息。\n\nDear Sir/Madam,\n____________________________________________\nYours sincerely,\nLi Hua",
-          "answer": "Dear Sir/Madam,\n\nI'm Li Hua, an eighth-grade student who loves reading very much. I am writing to apply to be a one-day volunteer at Shandong Provincial Library this summer. I am outgoing, patient with children, and good at telling stories clearly.\n\nIf chosen, I would like to share The Old Man and the Sea by Ernest Hemingway. The brave old fisherman never gives up when facing huge difficulties, which can teach young readers the value of courage and persistence.\n\nIn my opinion, volunteering is a meaningful way to help others while improving ourselves. I hope to get the chance to share the joy of reading with kids.\n\nYours sincerely,\nLi Hua",
+          "answer": "Dear Sir/Madam,\n    I'm Li Hua, a Grade 8 student who loves reading. I'm writing to apply to be a one-day volunteer at your library this summer. I'm outgoing, patient with children and good at telling stories.\n    If I'm chosen, I'd like to share Journey to the West, a famous Chinese classic. The Monkey King in it is brave and clever, so kids will love him. More importantly, he never gives up when he is in trouble. Kids can learn a lot from him.\n    In my opinion, volunteering is meaningful. It not only helps others but also helps us grow. I hope to get the chance.\nYours sincerely,\nLi Hua",
           "score": 25
         }
       ],
       "handout": {
         "title": "书面表达《应聘山东省图书馆“一日志愿者”》满分攻略",
         "corePoints": [
-          "审题：文体是应聘邮件（书信格式，开头 Dear Sir/Madam，结尾 Yours sincerely, Li Hua 已给出）；以第一人称为主；时态以一般现在时为主，谈打算用 would like to / hope to。",
-          "三个要点缺一不可：① 个人基本信息和能力（年级、爱好、性格、特长）；② 要分享的书籍或作者及理由（书名 + 作者 + 主要人物或内容 + 能带给小朋友什么）；③ 对志愿服务的看法（意义 + 期待）。",
-          "结构：开头段说明身份和写信目的（I'm ... I am writing to apply to be ...）→ 中间段介绍要分享的书和理由（If chosen, I would like to share ...）→ 结尾段谈看法并表达希望（In my opinion, ... I hope to ...）。",
-          "高分句型：I am writing to apply to be ...；I am outgoing, patient with children, and good at ...；If chosen, I would like to ...；..., which can teach young readers ...；volunteering is a meaningful way to ... while ...",
-          "范文亮点：If chosen 省略句、which 引导的非限制性定语从句、while improving ourselves 等结构让句子简洁有层次；能力描写紧扣“给小朋友讲名著”（patient with children / good at telling stories）。"
+          "审题：应聘邮件（书信格式），称呼 Dear Sir/Madam, 和落款 Yours sincerely, / Li Hua 已给出；第一人称；介绍自己、谈看法用一般现在时，说打算用 would like to。岗位是“为小朋友讲名家名篇”，能力和选书都要扣住它。",
+          "三个要点缺一不可：① 个人基本信息和能力（I'm Li Hua, a Grade 8 student who loves reading. / I'm outgoing, patient with children and good at telling stories.）；② 要分享的书和理由（Journey to the West + 人物勇敢聪明、孩子爱听 + 遇到困难从不放弃）；③ 对志愿服务的看法（观点 + 原因）。",
+          "结构：第 1 段 我是谁 + 写信目的（I'm writing to apply to be a one-day volunteer at your library this summer.）+ 能力 → 第 2 段 If I'm chosen, I'd like to share … + 两层理由 → 第 3 段 In my opinion, volunteering is meaningful. It not only helps others but also helps us grow. I hope to get the chance.",
+          "高分句型：定语从句 a student who loves reading；表语并列 I'm A, B and C；If I'm chosen, I'd like to …（被动语态）；同位语 Journey to the West, a famous Chinese classic；More importantly, …；It not only … but also …。",
+          "易错点：apply to do / apply for sth.；be patient with；be good at doing；被选中是 be chosen；volunteering（做志愿者）≠ volunteer（志愿者）；书名实词首字母大写。"
         ],
         "vocabulary": [
-          "apply to do 申请做",
+          "apply to do 申请做某事",
           "volunteer 志愿者",
           "outgoing 外向的",
           "be patient with 对……有耐心",
-          "be good at 擅长",
-          "would like to do 想要做",
-          "share ... with ... 与……分享",
+          "be good at doing 擅长做某事",
+          "be chosen 被选中",
+          "would like to do 想要做某事",
+          "share 分享",
+          "classic 经典作品；名著",
+          "brave 勇敢的",
+          "clever 聪明的",
+          "more importantly 更重要的是",
           "give up 放弃",
-          "difficulty 困难",
-          "courage 勇气",
-          "persistence 坚持",
-          "meaningful 有意义的",
+          "be in trouble 遇到困难",
+          "learn from 向……学习",
           "in my opinion 在我看来",
-          "the joy of reading 阅读的乐趣"
+          "meaningful 有意义的",
+          "not only … but also … 不仅……而且……"
         ],
-        "tips": "范文正文约 107 词，符合“100 词左右”的要求。题目要求不得出现真实的人名、校名，指的是不能写自己的真实姓名和学校，署名用 Li Hua；书名和作者（如海明威）是作品信息，可以正常写。书名中的实词首字母要大写。"
+        "tips": "应聘信要“先说目的，再摆能力，最后表态”。本范文正文 103 词（称呼、落款不计入），符合“100 词左右”。“不得出现真实的人名、校名”指的是写信人自己的信息：自称 Li Hua，不写学校；书名、书中人物可以正常写。"
       }
     }
   ]

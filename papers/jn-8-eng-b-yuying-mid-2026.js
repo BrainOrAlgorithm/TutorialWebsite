@@ -6054,7 +6054,345 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 根据信件内容写一封回信，词数80—100",
       "passage": "假定你是李华。你的美国笔友Peter来信倾诉烦恼并寻求帮助。请认真阅读信件，根据信件内容写一封回信。\n\nDear Li Hua,\nHow's it going?\nI'm upset these days. Last week, we had a volleyball match. Because of my mistake, our team lost the game. I'm really sorry about letting everybody down. I really don't know how to stay positive now.\nBy the way, my family plans to visit China. Are there any great natural wonders in China? Could you choose one place for us and tell me why it is worth visiting?\nYours,\nPeter\n\n要求：1. 词数80—100词；2. 内容充实、行文连贯；3. 不得出现真实的人名校名。",
-      "modelEssay": "Dear Peter,\n\nI'm sorry to hear that you're feeling down, but please don't be too hard on yourself. Everyone makes mistakes in sports, and what matters most is learning from them. Talk openly with your teammates and practice harder together—I'm sure you'll shine in the next match!\n\nAs for natural wonders in China, I strongly recommend Mount Huangshan in Anhui Province. It is famous for its uniquely shaped pine trees, strange rocks, and amazing seas of clouds. Watching the sunrise on the mountain top is truly unforgettable. I hope your family will have a wonderful trip!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Peter,\n    I'm sorry to hear about your volleyball match. Don't be too hard on yourself. Everyone makes mistakes. To stay positive, learn from the mistake instead of blaming yourself. Practice more with your teammates, and you'll play better next time.\n    As for your trip, I think Mount Tai is worth visiting. It is one of the most famous natural wonders in China, with beautiful views and a long history. The sunrise from the top is amazing. Besides, it is near my hometown, so I can show you around.\n    Looking forward to seeing you!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 书信（回信）：本质是“回答来信中的两个问题”——① 安慰 Peter 并告诉他怎样保持积极；② 推荐一处中国的自然奇观并说明值得去的理由",
+          "audience": "美国笔友 Peter——他因为自己失误导致排球队输了比赛而难过，不知道怎样保持积极；他的家人还计划来中国，想让你推荐一个自然景点",
+          "person": "第二人称 you 对 Peter 说话（安慰、建议）；第一人称 I 表达自己的看法和推荐（I think …, I can show you around）；介绍景点用第三人称 it",
+          "tense": "以一般现在时为主：安慰和建议（Don't be …, learn from …）、介绍景点（It is …, The sunrise … is amazing）都用一般现在时；对未来的鼓励用一般将来时（you'll play better next time）",
+          "wordLimit": "词数 80–100，这是硬性区间。题目没有给出开头、结尾，称呼 Dear Peter, 和落款 Yours, / Li Hua 也一起计入：全文 97 词；不算称呼和落款，正文 92 词，两种算法都在范围内",
+          "limit": [
+            80,
+            100
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "回应来信：对比赛失利表示难过，安慰 Peter 不要过分自责",
+              "quote": [
+                "I'm sorry to hear about your volleyball match.",
+                "Don't be too hard on yourself.",
+                "Everyone makes mistakes."
+              ]
+            },
+            {
+              "point": "回答问题 ①：怎样保持积极（从失误中学习、和队友多练习）",
+              "quote": [
+                "To stay positive, learn from the mistake instead of blaming yourself.",
+                "Practice more with your teammates, and you'll play better next time."
+              ]
+            },
+            {
+              "point": "回答问题 ②：选一处中国的自然奇观推荐给 Peter 一家",
+              "quote": "As for your trip, I think Mount Tai is worth visiting."
+            },
+            {
+              "point": "说明值得去的理由（著名的自然奇观、风景美、历史久；山顶日出；离我家乡近、可以当向导）",
+              "quote": [
+                "It is one of the most famous natural wonders in China, with beautiful views and a long history.",
+                "The sunrise from the top is amazing.",
+                "Besides, it is near my hometown, so I can show you around."
+              ]
+            },
+            {
+              "point": "结尾：期待见面 + 落款",
+              "quote": "Looking forward to seeing you!"
+            }
+          ],
+          "notes": [
+            "先读懂来信：Peter 有两件事——前半封信是烦恼（因自己失误输了排球赛，觉得让大家失望了，不知道怎样保持积极）；By the way 之后是请求（家人要来中国，请你选一个自然奇观并说明为什么值得去）。回信要两件事都回答，顺序和来信一致。",
+            "“如何保持积极”要给出具体做法，不能只说 Don't be sad. Cheer up!——范文用 To stay positive, … 直接回答他的问题。",
+            "第二个问题有三个小点：是否有自然奇观、选一个地方、说明为什么值得去。“选一个”就只写一个地方，理由写两三条。",
+            "词数 80–100 是硬性区间，两件事各写一段，每段 40–50 词左右最合适。",
+            "回信署名用 Li Hua，不得出现真实的人名、校名；景点名（Mount Tai）不属于禁止范围。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼",
+            "content": "Dear Peter, 单独一行。",
+            "purpose": "书信格式。"
+          },
+          {
+            "part": "第 1 段 · 安慰 + 怎样保持积极（5 句，约 39 词）",
+            "content": "表示难过 → 别太自责 → 人人都会犯错 → To stay positive, … 从失误中学习 → 和队友多练，下次会更好。",
+            "purpose": "回答来信的第一件事：先安慰情绪，再给出保持积极的具体办法。"
+          },
+          {
+            "part": "第 2 段 · 推荐自然奇观（4 句，约 48 词）",
+            "content": "As for your trip 转入第二件事，推荐泰山 → 理由 ①：最著名的自然奇观之一，风景美、历史久 → 理由 ②：山顶日出 → 理由 ③：离我家乡近，我可以当向导。",
+            "purpose": "回答来信的第二件事：一个地方 + 三条理由，正好回答 why it is worth visiting。"
+          },
+          {
+            "part": "第 3 段 · 结尾 + 落款",
+            "content": "Looking forward to seeing you! / Yours, / Li Hua",
+            "purpose": "接着“我可以带你们参观”自然收尾，书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "先回应烦恼：表示难过，劝他别太自责",
+            "detail": "回信先回应对方最在意的事。I'm sorry to hear about your volleyball match.——be sorry to hear about + 名词，表示“听到……很难过”。接着针对 Peter 的自责（I'm really sorry about letting everybody down）劝他：Don't be too hard on yourself.（别对自己太苛刻——be hard on oneself 是固定说法）。再用一句简短的道理安慰：Everyone makes mistakes.（everyone 作主语，谓语用三单 makes）。",
+            "write": [
+              "I'm sorry to hear about your volleyball match.",
+              "Don't be too hard on yourself.",
+              "Everyone makes mistakes."
+            ],
+            "why": "先共情、再安慰，回信语气体贴；三句都是短句，干脆有力，与来信内容一一对应。"
+          },
+          {
+            "title": "直接回答“怎样保持积极”：给出两个具体做法",
+            "detail": "Peter 说 I really don't know how to stay positive now，所以用他的原话开头：To stay positive, learn from the mistake instead of blaming yourself.——To stay positive 是不定式表目的（“要想保持积极”），后面接祈使句给出做法；instead of doing 用“不要做什么”衬托“该做什么”。再给一个行动建议：Practice more with your teammates, and you'll play better next time.——“祈使句 + and + 将来时”表示“这样做，就会……”，既是建议也是鼓励。",
+            "write": [
+              "To stay positive, learn from the mistake instead of blaming yourself.",
+              "Practice more with your teammates, and you'll play better next time."
+            ],
+            "why": "用对方的原话 stay positive 作答，阅卷老师一眼就能看出“问题 ① 已回答”；两条做法一条调整心态、一条付诸行动，具体可行。"
+          },
+          {
+            "title": "转入第二个问题：用 As for 过渡，明确推荐一个地方",
+            "detail": "用 As for your trip（至于你们的旅行）从安慰自然过渡到旅行话题，不显得突兀。题目要求“选一个地方”，就只推荐一个：I think Mount Tai is worth visiting.——be worth doing（值得做），worth 后面接动名词 visiting，直接呼应来信中的 why it is worth visiting。泰山就在济南附近，写自己熟悉的地方，理由才写得具体。",
+            "write": "As for your trip, I think Mount Tai is worth visiting.",
+            "why": "过渡自然，推荐明确；be worth doing 是对来信用词的精准回应。"
+          },
+          {
+            "title": "理由 ①：用最高级说明“它是自然奇观”",
+            "detail": "第一条理由回答 Peter 的 Are there any great natural wonders in China?：It is one of the most famous natural wonders in China——“one of the + 最高级 + 名词复数”（最……之一），natural wonders 要用复数。再用 with 短语补充特点：with beautiful views and a long history（风景优美、历史悠久）。这一句正好用到本单元的最高级。",
+            "write": "It is one of the most famous natural wonders in China, with beautiful views and a long history.",
+            "why": "一句话既回答了“有没有自然奇观”，又给出了理由；one of the most … 结构准确。"
+          },
+          {
+            "title": "理由 ② ③：最有代表性的景象 + 我能帮上的忙",
+            "detail": "理由 ② 写最有代表性的景象：The sunrise from the top is amazing.（山顶的日出令人惊叹——amazing 形容事物“令人惊叹的”）。理由 ③ 从朋友的角度写：Besides, it is near my hometown, so I can show you around.——Besides 表示“此外”，so 引出结果；show sb. around 意为“带某人参观”。这一条让推荐更有人情味，也为结尾“期待见面”做好铺垫。",
+            "write": [
+              "The sunrise from the top is amazing.",
+              "Besides, it is near my hometown, so I can show you around."
+            ],
+            "why": "三条理由层层递进：是什么（自然奇观）→ 看什么（日出）→ 为什么选它（离我近、我能陪你们），说服力强。"
+          },
+          {
+            "title": "结尾 + 落款",
+            "detail": "接着“我可以带你们参观”，结尾写 Looking forward to seeing you!（期待和你见面！）——look forward to 中的 to 是介词，后接动名词 seeing。最后另起两行写落款 Yours, 和 Li Hua。",
+            "write": "Looking forward to seeing you!",
+            "why": "结尾与上文自然衔接，书信格式完整。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 要点：安慰 + 怎样保持积极（两条做法）、推荐一个地方 + 三条理由，来信的两件事都回答了；② 时态：一般现在时为主，you'll play better 用将来时；③ 细节：be worth visiting、one of the most famous natural wonders（复数）、Everyone makes、looking forward to seeing；④ 词数：全文 97 词（不算称呼落款 92 词），在 80–100 词之间；⑤ 格式：称呼、落款齐全，署名 Li Hua，没有真实的人名、校名。",
+            "why": "80–100 词是硬性区间，超出或不足都会扣分；五项逐一核对，确保不在细节上失分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，内容充实；语法结构和词汇准确、恰当；行文连贯；格式正确，完全达到写作目的。本文把来信中的两件事都回答完整，语言无错误，书信格式规范。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "问题 ①：先安慰（Don't be too hard on yourself. Everyone makes mistakes.），再用 To stay positive, … 给出两条做法；问题 ②：推荐一个地方 Mount Tai，并给出三条理由（著名的自然奇观、风景美历史久；山顶日出；离我家乡近、可以当向导）。每一点都能在来信中找到对应的问题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。be sorry to hear about、be hard on oneself、不定式表目的（To stay positive）、instead of doing、祈使句 + and + 将来时、As for、be worth doing、one of the most + 名词复数、with 短语、Besides … so …、show sb. around、look forward to doing，结构多样，难度适合八年级。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "两件事各成一段，顺序与来信一致；As for your trip 完成话题转换；第二段的 show you around 与结尾 Looking forward to seeing you! 前后衔接。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、正文、结束语、落款齐全；语气像朋友一样体贴、热情：先共情再建议，推荐时主动提出 I can show you around。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 97 词（不算称呼落款 92 词），在 80–100 词的硬性区间内；署名 Li Hua，没有真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Don't be sad. Cheer up! You are the best.",
+            "right": "To stay positive, learn from the mistake instead of blaming yourself. Practice more with your teammates, and you'll play better next time.",
+            "why": "Peter 问的是“怎样保持积极”，只喊口号没有做法，等于没回答问题。"
+          },
+          {
+            "wrong": "I think Mount Tai is worth to visit.",
+            "right": "I think Mount Tai is worth visiting.",
+            "why": "be worth 后面接动名词 doing，不接不定式。"
+          },
+          {
+            "wrong": "It is one of the most famous natural wonder in China.",
+            "right": "It is one of the most famous natural wonders in China.",
+            "why": "“one of the + 最高级 + 名词复数”，wonder 要用复数。"
+          },
+          {
+            "wrong": "Everyone make mistakes.",
+            "right": "Everyone makes mistakes.",
+            "why": "everyone 作主语，谓语用第三人称单数。"
+          },
+          {
+            "wrong": "You can visit Mount Tai, the West Lake and Guilin.",
+            "right": "只推荐一个地方：I think Mount Tai is worth visiting.",
+            "why": "来信说 Could you choose one place for us，推荐多个地方不符合要求，也挤占了写理由的字数。"
+          },
+          {
+            "wrong": "Looking forward to see you!",
+            "right": "Looking forward to seeing you!",
+            "why": "look forward to 中的 to 是介词，后面接动名词。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "be sorry to hear about",
+            "pos": "phr.",
+            "zh": "听到……感到难过",
+            "note": "be sorry to hear that + 从句",
+            "inEssay": "I'm sorry to hear about your volleyball match.",
+            "inEssayZh": "听说了你们排球比赛的事，我很难过。"
+          },
+          {
+            "w": "be hard on oneself",
+            "pos": "phr.",
+            "zh": "对自己苛刻；过分自责",
+            "inEssay": "Don't be too hard on yourself.",
+            "inEssayZh": "别对自己太苛刻。"
+          },
+          {
+            "w": "make mistakes",
+            "pos": "phr.",
+            "zh": "犯错误",
+            "inEssay": "Everyone makes mistakes.",
+            "inEssayZh": "每个人都会犯错。"
+          },
+          {
+            "w": "stay positive",
+            "pos": "phr.",
+            "zh": "保持积极乐观",
+            "inEssay": "To stay positive",
+            "inEssayZh": "要想保持积极"
+          },
+          {
+            "w": "learn from",
+            "pos": "phr.",
+            "zh": "从……中学习、吸取教训",
+            "inEssay": "learn from the mistake",
+            "inEssayZh": "从这次失误中吸取教训"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "而不是做某事",
+            "inEssay": "instead of blaming yourself",
+            "inEssayZh": "而不是一味责怪自己"
+          },
+          {
+            "w": "teammate",
+            "pos": "n.",
+            "zh": "队友",
+            "inEssay": "Practice more with your teammates",
+            "inEssayZh": "和队友们多练习"
+          },
+          {
+            "w": "as for",
+            "pos": "phr.",
+            "zh": "至于；关于",
+            "note": "用来转换话题",
+            "inEssay": "As for your trip",
+            "inEssayZh": "至于你们的旅行"
+          },
+          {
+            "w": "be worth doing",
+            "pos": "phr.",
+            "zh": "值得做",
+            "inEssay": "Mount Tai is worth visiting",
+            "inEssayZh": "泰山很值得一去"
+          },
+          {
+            "w": "one of the most + adj. + n.（复数）",
+            "pos": "phr.",
+            "zh": "最……的……之一",
+            "inEssay": "one of the most famous natural wonders in China",
+            "inEssayZh": "中国最著名的自然奇观之一"
+          },
+          {
+            "w": "natural wonder",
+            "pos": "phr.",
+            "zh": "自然奇观",
+            "inEssay": "natural wonders",
+            "inEssayZh": "自然奇观"
+          },
+          {
+            "w": "view",
+            "pos": "n.",
+            "zh": "风景；景色",
+            "inEssay": "with beautiful views and a long history",
+            "inEssayZh": "风景优美，历史悠久"
+          },
+          {
+            "w": "sunrise",
+            "pos": "n.",
+            "zh": "日出",
+            "note": "sunset 日落",
+            "inEssay": "The sunrise from the top is amazing.",
+            "inEssayZh": "在山顶看到的日出美极了。"
+          },
+          {
+            "w": "hometown",
+            "pos": "n.",
+            "zh": "家乡",
+            "inEssay": "it is near my hometown",
+            "inEssayZh": "它离我的家乡很近"
+          },
+          {
+            "w": "show sb. around",
+            "pos": "phr.",
+            "zh": "带某人参观",
+            "inEssay": "I can show you around",
+            "inEssayZh": "我可以带你们四处看看"
+          },
+          {
+            "w": "look forward to doing sth.",
+            "pos": "phr.",
+            "zh": "期待做某事",
+            "inEssay": "Looking forward to seeing you!",
+            "inEssayZh": "期待和你见面！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "To stay positive, learn from the mistake instead of blaming yourself.",
+            "zh": "要保持积极，就要从这次失误中吸取教训，而不是一味责怪自己。",
+            "pattern": "To do sth., do A instead of doing B.",
+            "note": "不定式开头说明目的，后面用祈使句给办法；用来回答“怎样才能……”的问题。迁移：To make more friends, try to talk to others instead of staying alone."
+          },
+          {
+            "en": "Practice more with your teammates, and you'll play better next time.",
+            "zh": "和队友们多练习，下次你一定会打得更好。",
+            "pattern": "祈使句, and + 主语 + will do",
+            "note": "“这样做，就会……”，建议里带着鼓励。迁移：Read for half an hour every day, and you'll improve your English."
+          },
+          {
+            "en": "As for your trip, I think Mount Tai is worth visiting.",
+            "zh": "至于你们的旅行，我觉得泰山很值得一去。",
+            "pattern": "As for …, I think sth. is worth doing.",
+            "note": "As for 转换话题，be worth doing 给出推荐。迁移：As for the book, I think it is worth reading twice."
+          },
+          {
+            "en": "It is one of the most famous natural wonders in China, with beautiful views and a long history.",
+            "zh": "它是中国最著名的自然奇观之一，风景优美，历史悠久。",
+            "pattern": "It is one of the most + adj. + 名词复数, with …",
+            "note": "最高级 + with 短语，一句话写出地位和特点。迁移：The Yangtze River is one of the longest rivers in the world, with lots of beautiful places along it."
+          },
+          {
+            "en": "Besides, it is near my hometown, so I can show you around.",
+            "zh": "而且，泰山离我的家乡很近，我可以带你们四处看看。",
+            "pattern": "Besides, …, so I can …",
+            "note": "Besides 追加理由，so 引出结果；推荐类书信常用。迁移：Besides, the museum is free, so we can visit it any time."
+          }
+        ],
+        "officialNote": "原参考范文连称呼、落款共 100 词，正好处在 80–100 词的上限。本范文全文 97 词：第一段用 To stay positive, … 直接回答 Peter “不知道怎样保持积极”的问题；第二段只推荐一个地方（泰山），从“著名的自然奇观、风景与历史”“山顶日出”“离家乡近、可以当向导”三方面说明值得去的理由。",
+        "wordCount": "全文 97 词"
+      },
       "translation": [
         {
           "para": 1,
@@ -6064,52 +6402,86 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm sorry to hear that you're feeling down, but please don't be too hard on yourself.",
-          "zh": "听说你最近情绪低落，我很难过，但请不要对自己太苛刻。",
+          "en": "I'm sorry to hear about your volleyball match.",
+          "zh": "听说了你们排球比赛的事，我很难过。",
           "words": [
             {
-              "w": "feel down",
+              "w": "be sorry to hear about",
               "pos": "phr.",
-              "zh": "情绪低落"
+              "zh": "听到……感到难过"
             },
             {
-              "w": "be hard on oneself",
-              "pos": "phr.",
-              "zh": "对自己苛刻"
+              "w": "volleyball",
+              "pos": "n.",
+              "zh": "排球"
+            },
+            {
+              "w": "match",
+              "pos": "n.",
+              "zh": "比赛"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Everyone makes mistakes in sports, and what matters most is learning from them.",
-          "zh": "每个人在运动中都会犯错，最重要的是从错误中吸取教训。",
+          "en": "Don't be too hard on yourself.",
+          "zh": "别对自己太苛刻。",
+          "words": [
+            {
+              "w": "be hard on oneself",
+              "pos": "phr.",
+              "zh": "对自己苛刻；过分自责"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Everyone makes mistakes.",
+          "zh": "每个人都会犯错。",
           "words": [
             {
               "w": "make mistakes",
               "pos": "phr.",
-              "zh": "犯错"
-            },
-            {
-              "w": "matter",
-              "pos": "v.",
-              "zh": "要紧；有关系"
-            },
-            {
-              "w": "learn from",
-              "pos": "phr.",
-              "zh": "从……中学习"
+              "zh": "犯错误"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Talk openly with your teammates and practice harder together—I'm sure you'll shine in the next match!",
-          "zh": "和你的队友们坦诚地谈一谈，一起更加努力地训练——我相信你会在下一场比赛中大放异彩！",
+          "en": "To stay positive, learn from the mistake instead of blaming yourself.",
+          "zh": "要保持积极，就要从这次失误中吸取教训，而不是一味责怪自己。",
           "words": [
             {
-              "w": "openly",
-              "pos": "adv.",
-              "zh": "坦率地；公开地"
+              "w": "stay positive",
+              "pos": "phr.",
+              "zh": "保持积极乐观"
+            },
+            {
+              "w": "learn from",
+              "pos": "phr.",
+              "zh": "从……中学习、吸取教训"
+            },
+            {
+              "w": "instead of doing sth.",
+              "pos": "phr.",
+              "zh": "而不是做某事"
+            },
+            {
+              "w": "blame",
+              "pos": "v.",
+              "zh": "责怪"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Practice more with your teammates, and you'll play better next time.",
+          "zh": "和队友们多练习，下次你一定会打得更好。",
+          "words": [
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
             },
             {
               "w": "teammate",
@@ -6117,70 +6489,65 @@ window.JINAN_PAPERS.push({
               "zh": "队友"
             },
             {
-              "w": "shine",
-              "pos": "v.",
-              "zh": "表现出色；发光"
+              "w": "next time",
+              "pos": "phr.",
+              "zh": "下一次"
             }
           ]
         },
         {
           "para": 3,
-          "en": "As for natural wonders in China, I strongly recommend Mount Huangshan in Anhui Province.",
-          "zh": "至于中国的自然奇观，我强烈推荐安徽省的黄山。",
+          "en": "As for your trip, I think Mount Tai is worth visiting.",
+          "zh": "至于你们的旅行，我觉得泰山很值得一去。",
           "words": [
             {
               "w": "as for",
               "pos": "phr.",
-              "zh": "至于"
+              "zh": "至于；关于"
+            },
+            {
+              "w": "trip",
+              "pos": "n.",
+              "zh": "旅行"
+            },
+            {
+              "w": "be worth doing",
+              "pos": "phr.",
+              "zh": "值得做"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It is one of the most famous natural wonders in China, with beautiful views and a long history.",
+          "zh": "它是中国最著名的自然奇观之一，风景优美，历史悠久。",
+          "words": [
+            {
+              "w": "one of the most + adj. + n.（复数）",
+              "pos": "phr.",
+              "zh": "最……的……之一"
             },
             {
               "w": "natural wonder",
-              "pos": "n.",
+              "pos": "phr.",
               "zh": "自然奇观"
             },
             {
-              "w": "recommend",
-              "pos": "v.",
-              "zh": "推荐"
+              "w": "view",
+              "pos": "n.",
+              "zh": "风景；景色"
             },
             {
-              "w": "province",
+              "w": "history",
               "pos": "n.",
-              "zh": "省"
+              "zh": "历史"
             }
           ]
         },
         {
           "para": 3,
-          "en": "It is famous for its uniquely shaped pine trees, strange rocks, and amazing seas of clouds.",
-          "zh": "它以形态独特的松树、奇特的岩石和壮观的云海而闻名。",
-          "words": [
-            {
-              "w": "be famous for",
-              "pos": "phr.",
-              "zh": "因……而闻名"
-            },
-            {
-              "w": "uniquely",
-              "pos": "adv.",
-              "zh": "独特地"
-            },
-            {
-              "w": "pine tree",
-              "pos": "n.",
-              "zh": "松树"
-            },
-            {
-              "w": "a sea of clouds",
-              "pos": "phr.",
-              "zh": "云海"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Watching the sunrise on the mountain top is truly unforgettable.",
-          "zh": "在山顶上看日出真是令人难忘。",
+          "en": "The sunrise from the top is amazing.",
+          "zh": "在山顶看到的日出美极了。",
           "words": [
             {
               "w": "sunrise",
@@ -6188,32 +6555,59 @@ window.JINAN_PAPERS.push({
               "zh": "日出"
             },
             {
-              "w": "unforgettable",
+              "w": "top",
+              "pos": "n.",
+              "zh": "顶部；山顶"
+            },
+            {
+              "w": "amazing",
               "pos": "adj.",
-              "zh": "难忘的"
+              "zh": "令人惊叹的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I hope your family will have a wonderful trip!",
-          "zh": "祝你们一家旅途愉快！",
+          "en": "Besides, it is near my hometown, so I can show you around.",
+          "zh": "而且，泰山离我的家乡很近，我可以带你们四处看看。",
           "words": [
             {
-              "w": "trip",
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外；而且"
+            },
+            {
+              "w": "hometown",
               "pos": "n.",
-              "zh": "旅行"
+              "zh": "家乡"
+            },
+            {
+              "w": "show sb. around",
+              "pos": "phr.",
+              "zh": "带某人参观"
             }
           ]
         },
         {
           "para": 4,
+          "en": "Looking forward to seeing you!",
+          "zh": "期待和你见面！",
+          "words": [
+            {
+              "w": "look forward to doing sth.",
+              "pos": "phr.",
+              "zh": "期待做某事"
+            }
+          ]
+        },
+        {
+          "para": 5,
           "en": "Yours,",
           "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 4,
+          "para": 6,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -6223,36 +6617,37 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "假定你是李华。你的美国笔友Peter来信倾诉烦恼并寻求帮助。请认真阅读信件，根据信件内容写一封回信。\n\nDear Li Hua,\nHow's it going?\nI'm upset these days. Last week, we had a volleyball match. Because of my mistake, our team lost the game. I'm really sorry about letting everybody down. I really don't know how to stay positive now.\nBy the way, my family plans to visit China. Are there any great natural wonders in China? Could you choose one place for us and tell me why it is worth visiting?\nYours,\nPeter\n\n要求：1. 词数80—100词；2. 内容充实、行文连贯；3. 不得出现真实的人名校名。",
-          "answer": "Dear Peter,\n\nI'm sorry to hear that you're feeling down, but please don't be too hard on yourself. Everyone makes mistakes in sports, and what matters most is learning from them. Talk openly with your teammates and practice harder together—I'm sure you'll shine in the next match!\n\nAs for natural wonders in China, I strongly recommend Mount Huangshan in Anhui Province. It is famous for its uniquely shaped pine trees, strange rocks, and amazing seas of clouds. Watching the sunrise on the mountain top is truly unforgettable. I hope your family will have a wonderful trip!\n\nYours,\nLi Hua",
+          "answer": "Dear Peter,\n    I'm sorry to hear about your volleyball match. Don't be too hard on yourself. Everyone makes mistakes. To stay positive, learn from the mistake instead of blaming yourself. Practice more with your teammates, and you'll play better next time.\n    As for your trip, I think Mount Tai is worth visiting. It is one of the most famous natural wonders in China, with beautiful views and a long history. The sunrise from the top is amazing. Besides, it is near my hometown, so I can show you around.\n    Looking forward to seeing you!\nYours,\nLi Hua",
           "score": 25
         }
       ],
       "handout": {
-        "title": "作文《给笔友 Peter 的回信》· 书信写作满分攻略",
+        "title": "书面表达《给 Peter 的回信：保持积极 + 推荐自然奇观》· 满分写作讲义",
         "corePoints": [
-          "审题要点：这是一封回信，以第一人称、一般现在时为主；两个任务缺一不可：① 安慰 Peter，就“如何保持积极”给出建议；② 推荐中国的一处自然奇观，并说明值得去的理由。",
-          "结构：称呼 Dear Peter, → 第一段表示同情 + 2～3 条建议 → 第二段推荐景点 + 理由（特色、体验）→ 祝愿 → 结束语 Yours, + 署名 Li Hua。",
-          "高分句型（安慰与建议）：I'm sorry to hear that ... / Please don't be too hard on yourself. / Everyone makes mistakes, and what matters most is ... / Talk openly with ... / I'm sure you'll ...",
-          "高分句型（推荐景点）：As for ..., I strongly recommend ... / It is famous for ... / Watching the sunrise ... is truly unforgettable. / I hope your family will have a wonderful trip!",
-          "范文亮点：what 引导的主语从句（what matters most）、动名词作主语（Watching the sunrise ...）、be famous for 后并列三个特点，用 As for 自然过渡到第二个话题。"
+          "审题：以李华的身份给美国笔友 Peter 回信；来信两件事都要回答——① 他因自己失误输了排球赛、不知道怎样保持积极；② 他的家人要来中国，请你选一个自然奇观并说明为什么值得去。词数 80–100（硬性），不得出现真实的人名、校名。",
+          "结构：称呼 → 第 1 段安慰 + 怎样保持积极 → 第 2 段 As for your trip … 推荐一个地方 + 理由 → Looking forward to seeing you! → 落款。",
+          "回答问题 ①：I'm sorry to hear about your volleyball match. Don't be too hard on yourself. Everyone makes mistakes. To stay positive, learn from the mistake instead of blaming yourself.",
+          "回答问题 ②：I think Mount Tai is worth visiting. It is one of the most famous natural wonders in China, with beautiful views and a long history. The sunrise from the top is amazing.",
+          "高分句型：To stay positive, …（不定式表目的）；instead of doing；祈使句 + and + will；As for …；be worth doing；one of the most + 名词复数；show sb. around；look forward to doing。"
         ],
         "vocabulary": [
-          "feel down 情绪低落",
+          "be sorry to hear about 听到……难过",
           "be hard on oneself 对自己苛刻",
           "make mistakes 犯错",
-          "learn from 从……中学习",
-          "teammate 队友",
           "stay positive 保持积极",
+          "learn from 从……中学习",
+          "instead of doing 而不是做……",
+          "teammate 队友",
+          "as for 至于",
+          "be worth doing 值得做",
           "natural wonder 自然奇观",
-          "recommend 推荐",
-          "be famous for 因……而闻名",
-          "pine tree 松树",
-          "sea of clouds 云海",
+          "view 风景",
           "sunrise 日出",
-          "unforgettable 难忘的",
-          "be worth doing 值得做"
+          "hometown 家乡",
+          "show sb. around 带某人参观",
+          "look forward to doing 期待做某事"
         ],
-        "tips": "词数控制在 80—100 词（范文约 95 词）；两个任务各写一段，第二段用 As for ... 过渡；也可以推荐桂林山水、九寨沟、泰山等其他自然景观，但一定要写出具体理由（为什么值得去）；文中不要出现真实的人名和校名。"
+        "tips": "来信的两个问题按顺序各写一段：先安慰再给办法，再推荐一个地方并写两三条理由。80–100 词是硬性区间，范文连称呼落款 97 词。"
       }
     }
   ]

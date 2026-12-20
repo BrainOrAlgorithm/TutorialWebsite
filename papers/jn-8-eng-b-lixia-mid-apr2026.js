@@ -6803,143 +6803,578 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 以“Ways to Recharge”为题，词数不少于100词",
       "visualId": "lx_g8b_mid_apr2026_recharge",
       "passage": "嘿，同学们！一转眼，咱们的初中生活已经悄悄走过一半啦。在这个阳光正好、微风不燥的春夏交替之际，你有没有想过给自己充充电、加满油，让接下来的日子走得更稳、更远、更精彩？请以“Ways to Recharge”为题，用英语写一篇文章，讲述你是如何为自己赋能的。\n要求：\n1. 谈谈你目前的生活和学习状况；\n2. 请参照图片内容，至少选择两种赋能的方法进行阐述；\n3. 可适当发挥，使行文流畅；\n4. 词数不少于 100 词，不得出现真实的人名、校名。",
-      "modelEssay": "Ways to Recharge\n\nTime flies, and half of my junior high school life has already passed. Lately, with more homework and exams, I sometimes feel tired and stressed. To keep moving forward happily, I have found two wonderful ways to recharge myself.\n\nFirst, I like to be close to nature. Every weekend, I take a walk around Daming Lake or climb Qianfo Mountain with my parents. Breathing fresh air and admiring green trees always calm my mind and fill me with fresh energy. Second, developing hobbies works like magic for me. Practicing calligraphy for twenty minutes after finishing homework helps me forget my worries and become more patient.\n\nRecharging myself properly makes me stronger and more confident for the second half of junior high school!",
+      "modelEssay": "Ways to Recharge\n    Time flies! Half of my junior high school life has passed. Now I have more homework and exams but less time to relax, so I often feel tired and stressed. Just like a phone, I need to recharge. Here are my two ways.\n    First, I connect with people around me. When I have problems, I talk with my parents or friends. They always listen patiently and give me useful advice. After a good talk, I feel much more relaxed.\n    Second, I try to be close to nature. On weekends, I often go hiking with my family. The fresh air and beautiful flowers always fill me with energy.\n    With my \"battery\" fully charged, I'm ready for the second half of junior high school!",
+      "writingGuide": {
+        "task": {
+          "genre": "说明性短文（话题作文）：本质是“我的现状 + 我用哪两种方法给自己充电（做法 + 效果）”",
+          "audience": "同龄的初二同学——题目以“嘿，同学们”的口吻发起，文章要让同学们觉得这些方法真实、可学",
+          "person": "第一人称 I / my：讲的是“我”的现状和“我”的方法",
+          "tense": "以一般现在时为主：现状（I have more homework …, I often feel …）和方法（I connect with …, I talk with …）都是现在的情况和经常性的做法；“初中生活已经过去一半”用现在完成时 has passed，强调到现在为止的结果",
+          "wordLimit": "词数不少于 100 词，本范文按 100–130 词把握。题目给定的标题 Ways to Recharge 不计入：正文 122 词（连标题也只有 125 词）",
+          "limit": [
+            100,
+            130
+          ],
+          "given": [
+            "Ways to Recharge"
+          ],
+          "points": [
+            {
+              "point": "要求 1 · 目前的学习和生活状况（初中过半；作业考试多、放松时间少；常感疲惫、有压力）",
+              "quote": [
+                "Time flies!",
+                "Half of my junior high school life has passed.",
+                "Now I have more homework and exams but less time to relax, so I often feel tired and stressed."
+              ]
+            },
+            {
+              "point": "由现状引出“充电”，点明要写两种方法",
+              "quote": [
+                "Just like a phone, I need to recharge.",
+                "Here are my two ways."
+              ]
+            },
+            {
+              "point": "要求 2 · 方法 ①（图中 connect with people around）：和父母朋友交流 + 效果",
+              "quote": [
+                "First, I connect with people around me.",
+                "When I have problems, I talk with my parents or friends.",
+                "They always listen patiently and give me useful advice.",
+                "After a good talk, I feel much more relaxed."
+              ]
+            },
+            {
+              "point": "要求 2 · 方法 ②（图中 be close to nature）：周末和家人远足 + 效果",
+              "quote": [
+                "Second, I try to be close to nature.",
+                "On weekends, I often go hiking with my family.",
+                "The fresh air and beautiful flowers always fill me with energy."
+              ]
+            },
+            {
+              "point": "要求 3 · 适当发挥：用“电池充满电”的比喻收尾，迎接初中下半程",
+              "quote": "With my \"battery\" fully charged, I'm ready for the second half of junior high school!"
+            }
+          ],
+          "notes": [
+            "图中电池上标了四种方法：build positive emotions、connect with people around、be close to nature、develop hobbies，还有省略号（…，表示也可以写别的方法）。要求是“至少选择两种”，范文选了 connect with people around 和 be close to nature，并直接用了图中的说法。",
+            "要求 1“谈谈你目前的生活和学习状况”最容易漏写或写得太空。要写具体：学习上作业、考试变多，生活上放松时间变少，结果是常常感到 tired and stressed——这样后面“需要充电”才有理由。",
+            "每种方法都要写成“做法 + 效果”：只写 I connect with people around me. 一句，等于只抄了图中的短语，要点不充分。",
+            "题目给定了标题 Ways to Recharge，照抄在第一行，不要改动。",
+            "不得出现真实的人名、校名：提到的人用 my parents、my friends、my family 即可。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "Ways to Recharge，照抄。",
+            "purpose": "题目规定的标题，不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 现状 + 引出主题（5 句，约 43 词）",
+            "content": "时间过得快、初中过半 → 作业考试多、放松少，常感疲惫有压力 → 像手机一样需要充电 → Here are my two ways.",
+            "purpose": "完成要求 1；用“手机充电”的比喻自然引出主题，最后一句像路标，预告下面写两种方法。"
+          },
+          {
+            "part": "第 2 段 · 方法 ①：connect with people around（4 句，约 36 词）",
+            "content": "First 总起 → 遇到问题和父母朋友聊 → 他们耐心听、给建议 → 聊完轻松多了（效果）。",
+            "purpose": "完成要求 2 的第一种方法，“做法 + 效果”写完整。"
+          },
+          {
+            "part": "第 3 段 · 方法 ②：be close to nature（3 句，约 28 词）",
+            "content": "Second 总起 → 周末和家人远足 → 新鲜空气和花朵让我充满活力（效果）。",
+            "purpose": "完成要求 2 的第二种方法，与第 2 段结构平行。"
+          },
+          {
+            "part": "第 4 段 · 结尾（1 句，约 15 词）",
+            "content": "With my \"battery\" fully charged, I'm ready for …",
+            "purpose": "呼应第 1 段的比喻和图中的电池，积极收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄标题，用“时间过得快”开头，交代初中过半",
+            "detail": "第一行照抄题目给的标题 Ways to Recharge。正文开头先回应题目里“初中生活已经悄悄走过一半”：Time flies!（时间过得真快！）是写时间流逝最常用的感叹句；Half of my junior high school life has passed. 用现在完成时，表示“到现在为止已经过去了一半”，比一般过去时更准确。",
+            "write": [
+              "Time flies!",
+              "Half of my junior high school life has passed."
+            ],
+            "why": "开头紧扣题目的情境，两句短句干脆利落；现在完成时用得准确，体现时态功底。"
+          },
+          {
+            "title": "要求 1：用一个比较结构写清“学习 + 生活”的现状",
+            "detail": "题目要谈“生活和学习状况”，两方面都要有。学习：more homework and exams（作业和考试更多）；生活：less time to relax（放松的时间更少）——用 more … but less … 的比较结构把“多”和“少”放在一起对比，一句话写出两方面。再用 so 引出结果：I often feel tired and stressed（常常感到又累又有压力）。注意 less 修饰不可数名词 time；stressed 是“人感到有压力的”。",
+            "write": "Now I have more homework and exams but less time to relax, so I often feel tired and stressed.",
+            "why": "要求 1 写得具体、全面（学习、生活、感受都有），而且这句的 tired and stressed 正是后文“需要充电”的理由，逻辑通顺。"
+          },
+          {
+            "title": "用比喻引出主题，并预告“两种方法”",
+            "detail": "题目叫 Ways to Recharge，图里画的是一块电池，所以用比喻过渡最自然：Just like a phone, I need to recharge.（就像手机一样，我也需要充电）。紧接着写 Here are my two ways.——明确告诉读者下面写两种方法，正好满足“至少两种”的要求，也让文章结构一目了然。",
+            "write": [
+              "Just like a phone, I need to recharge.",
+              "Here are my two ways."
+            ],
+            "why": "比喻生动又紧扣图片；预告句让阅卷老师马上知道下文的结构，是“结构清晰”的加分点。"
+          },
+          {
+            "title": "方法 ①：connect with people around——做法 + 效果",
+            "detail": "用 First 开头，直接用图中的短语 connect with people around（me）点明第一种方法。接着写具体做法：When I have problems, I talk with my parents or friends.（when 引导时间状语从句）；再写对方的反应 They always listen patiently and give me useful advice.（patiently 是副词，修饰 listen；advice 不可数）；最后写效果 After a good talk, I feel much more relaxed.（much 修饰比较级 more relaxed，表示“……得多”）。",
+            "write": [
+              "First, I connect with people around me.",
+              "When I have problems, I talk with my parents or friends.",
+              "They always listen patiently and give me useful advice.",
+              "After a good talk, I feel much more relaxed."
+            ],
+            "why": "方法有总起、有做法、有效果，层次完整；when 从句、副词修饰动词、much + 比较级都是八年级重点语法。"
+          },
+          {
+            "title": "方法 ②：be close to nature——和方法 ① 结构平行",
+            "detail": "用 Second 开头，I try to be close to nature.（我尽量亲近大自然）同样直接用图中的说法，try to do 表示“尽力去做”。做法写得具体：On weekends, I often go hiking with my family.（周末和家人去远足，go hiking 是 go doing 结构）。效果：The fresh air and beautiful flowers always fill me with energy.——主语是两个名词并列，fill sb. with sth.（使某人充满……）正好呼应“充电”的主题：电量满了，人也充满了活力。",
+            "write": [
+              "Second, I try to be close to nature.",
+              "On weekends, I often go hiking with my family.",
+              "The fresh air and beautiful flowers always fill me with energy."
+            ],
+            "why": "两种方法用同样的“总起 + 做法 + 效果”结构，First / Second 衔接，平行整齐；fill me with energy 与主题“充电”呼应。"
+          },
+          {
+            "title": "用比喻收尾：电池充满，迎接下半程",
+            "detail": "结尾回到开头的比喻和图里的电池：With my \"battery\" fully charged, I'm ready for the second half of junior high school!——with + 名词 + 过去分词（with my battery fully charged）表示“电池被充满的状态”；battery 加引号，表示这里是比喻；the second half of junior high school 呼应第一段的 Half of my junior high school life has passed，首尾呼应。",
+            "write": "With my \"battery\" fully charged, I'm ready for the second half of junior high school!",
+            "why": "这就是题目说的“可适当发挥，使行文流畅”：一句话收束全文，比喻贯穿首尾，积极向上。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 要点：现状（学习 + 生活 + 感受）写到了，方法至少两种（connect with people around、be close to nature），每种都有效果；② 时态：现状和方法用一般现在时，has passed 用现在完成时；③ 细节：less time（不可数用 less）、much more relaxed、advice 不加 s、fill me with energy；④ 词数：正文 122 词（不含标题），满足“不少于 100 词”；⑤ 标题照抄 Ways to Recharge，没有出现真实的人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，自查把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有要点；语法结构和词汇准确、丰富；上下文连贯；完全达到写作目的。本文现状具体、两种方法都写了做法和效果、结尾有发挥，逐条对得上。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要求 1：more homework and exams but less time to relax, so I often feel tired and stressed，学习、生活、感受三方面都有。要求 2：参照图片选了 connect with people around 和 be close to nature 两种方法，每种都有“做法 + 效果”（I feel much more relaxed / fill me with energy）。要求 3：用电池比喻首尾呼应，行文流畅。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。现在完成时（has passed）、比较结构（more … but less …）、so 引出结果、when 状语从句、much + 比较级（much more relaxed）、fill sb. with sth.、with 复合结构（With my \"battery\" fully charged）分布自然；图中短语 connect with people around、be close to nature 用得准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：现状 → 方法 ① → 方法 ② → 结尾。预告句 Here are my two ways. 统领下文，First / Second 平行展开；“手机充电”的比喻从第一段贯穿到最后一句，全文浑然一体。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "以第一人称讲自己的真实做法，语气积极、亲切，适合与同龄人分享；标题与题目要求完全一致。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 122 词（不含标题），满足“不少于 100 词”；提到的人只有 my parents、my friends、my family，没有真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Half of my junior high school life passed.",
+            "right": "Half of my junior high school life has passed.",
+            "why": "“已经过去一半，现在正处在中间”强调对现在的影响，用现在完成时 has passed。"
+          },
+          {
+            "wrong": "Now I have more homework and fewer time to relax.",
+            "right": "Now I have more homework and exams but less time to relax.",
+            "why": "time 是不可数名词，“更少的”用 less；fewer 修饰可数名词复数。"
+          },
+          {
+            "wrong": "First, I connect with people around me.（写完这一句就直接写下一种方法）",
+            "right": "First, I connect with people around me. When I have problems, I talk with … After a good talk, I feel much more relaxed.",
+            "why": "只抄图中的短语不算“阐述”；每种方法都要写具体做法和效果，否则要点不充分。"
+          },
+          {
+            "wrong": "They always listen patient and give me some useful advices.",
+            "right": "They always listen patiently and give me useful advice.",
+            "why": "修饰动词 listen 用副词 patiently；advice 不可数，没有复数形式。"
+          },
+          {
+            "wrong": "After a good talk, I feel very more relaxed.",
+            "right": "After a good talk, I feel much more relaxed.",
+            "why": "修饰比较级用 much / a lot / even，不能用 very。"
+          },
+          {
+            "wrong": "The fresh air and beautiful flowers always fills me with energy.",
+            "right": "The fresh air and beautiful flowers always fill me with energy.",
+            "why": "主语是 and 连接的两个名词，谓语用复数 fill。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "recharge",
+            "pos": "v.",
+            "zh": "（给自己）充电；恢复精力",
+            "inEssay": "I need to recharge",
+            "inEssayZh": "我需要充电"
+          },
+          {
+            "w": "time flies",
+            "pos": "phr.",
+            "zh": "时光飞逝",
+            "inEssay": "Time flies!",
+            "inEssayZh": "时间过得真快！"
+          },
+          {
+            "w": "junior high school",
+            "pos": "phr.",
+            "zh": "初中",
+            "inEssay": "Half of my junior high school life has passed.",
+            "inEssayZh": "我的初中生活已经过去一半了。"
+          },
+          {
+            "w": "less",
+            "pos": "adj.",
+            "zh": "更少的（修饰不可数名词）",
+            "note": "little → less → least；可数名词用 fewer",
+            "inEssay": "less time to relax",
+            "inEssayZh": "放松的时间更少"
+          },
+          {
+            "w": "stressed",
+            "pos": "adj.",
+            "zh": "感到有压力的；紧张的",
+            "note": "stress n. 压力；stressful adj. 令人有压力的",
+            "inEssay": "I often feel tired and stressed",
+            "inEssayZh": "我常常感到又累又有压力"
+          },
+          {
+            "w": "just like",
+            "pos": "phr.",
+            "zh": "就像……一样",
+            "inEssay": "Just like a phone",
+            "inEssayZh": "就像手机一样"
+          },
+          {
+            "w": "connect with",
+            "pos": "phr.",
+            "zh": "与……联系、交流",
+            "inEssay": "I connect with people around me",
+            "inEssayZh": "我和身边的人多交流"
+          },
+          {
+            "w": "patiently",
+            "pos": "adv.",
+            "zh": "耐心地",
+            "note": "patient adj. 耐心的",
+            "inEssay": "listen patiently",
+            "inEssayZh": "耐心地听"
+          },
+          {
+            "w": "useful advice",
+            "pos": "phr.",
+            "zh": "有用的建议",
+            "note": "advice 不可数",
+            "inEssay": "give me useful advice",
+            "inEssayZh": "给我有用的建议"
+          },
+          {
+            "w": "relaxed",
+            "pos": "adj.",
+            "zh": "感到放松的；轻松的",
+            "note": "much more relaxed：much 修饰比较级",
+            "inEssay": "I feel much more relaxed",
+            "inEssayZh": "我感觉轻松多了"
+          },
+          {
+            "w": "be close to nature",
+            "pos": "phr.",
+            "zh": "亲近大自然",
+            "inEssay": "I try to be close to nature",
+            "inEssayZh": "我尽量亲近大自然"
+          },
+          {
+            "w": "go hiking",
+            "pos": "phr.",
+            "zh": "去远足；去徒步",
+            "inEssay": "I often go hiking with my family",
+            "inEssayZh": "我常常和家人一起去远足"
+          },
+          {
+            "w": "fill sb. with sth.",
+            "pos": "phr.",
+            "zh": "使某人充满……",
+            "note": "be filled with = be full of 充满",
+            "inEssay": "fill me with energy",
+            "inEssayZh": "让我充满活力"
+          },
+          {
+            "w": "battery",
+            "pos": "n.",
+            "zh": "电池",
+            "inEssay": "my \"battery\"",
+            "inEssayZh": "我的“电池”"
+          },
+          {
+            "w": "fully charged",
+            "pos": "phr.",
+            "zh": "充满电的",
+            "inEssay": "fully charged",
+            "inEssayZh": "（被）充满了电"
+          },
+          {
+            "w": "be ready for",
+            "pos": "phr.",
+            "zh": "为……做好准备",
+            "note": "be ready to do sth. 准备好做某事",
+            "inEssay": "I'm ready for the second half of junior high school",
+            "inEssayZh": "我已经准备好迎接初中生活的下半程"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Now I have more homework and exams but less time to relax, so I often feel tired and stressed.",
+            "zh": "现在我的作业和考试更多了，放松的时间却更少了，所以我常常感到又累又有压力。",
+            "pattern": "I have more … but less …, so I …",
+            "note": "more / less 对比写现状，so 引出结果，一句话写清“情况 + 感受”。迁移：Now I have more friends but less free time, so I plan my time carefully."
+          },
+          {
+            "en": "Just like a phone, I need to recharge.",
+            "zh": "就像手机一样，我也需要充电。",
+            "pattern": "Just like …, I …（比喻过渡）",
+            "note": "用一个贴切的比喻引出主题，文章立刻生动起来。迁移：Just like a tree, we need sunshine to grow."
+          },
+          {
+            "en": "After a good talk, I feel much more relaxed.",
+            "zh": "好好聊过之后，我就感觉轻松多了。",
+            "pattern": "After …, I feel much more + adj.",
+            "note": "写方法的“效果”句，much 修饰比较级。迁移：After a short walk, I feel much more energetic."
+          },
+          {
+            "en": "The fresh air and beautiful flowers always fill me with energy.",
+            "zh": "清新的空气和美丽的花朵总能让我充满活力。",
+            "pattern": "sth. fill(s) sb. with energy / joy / hope",
+            "note": "写效果的地道说法，比 make me happy 更有画面感。迁移：The good news filled us with joy."
+          },
+          {
+            "en": "With my \"battery\" fully charged, I'm ready for the second half of junior high school!",
+            "zh": "我的“电池”充满了电，我已经准备好迎接初中生活的下半程了！",
+            "pattern": "With + 名词 + 过去分词, 主句",
+            "note": "with 复合结构写“在……的状态下”，适合积极收尾。迁移：With my homework finished, I went out to play basketball."
+          }
+        ],
+        "officialNote": "原参考范文正文 122 词，字数符合要求，选用了图中的 be close to nature 和 develop hobbies 两种方法；首段写作 Lately, with more homework and exams, I sometimes feel …，lately 一般与现在完成时连用。本范文重写全文：现状用 more … but less … 写清学习和生活两方面，改选 connect with people around 和 be close to nature 两种方法，每种都写“做法 + 效果”，并用“手机充电”的比喻贯穿首尾，与图中的电池呼应；正文 122 词。",
+        "wordCount": "正文 122 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "Ways to Recharge",
           "zh": "为自己充电的方法",
           "words": [
+            {
+              "w": "way",
+              "pos": "n.",
+              "zh": "方法；方式"
+            },
             {
               "w": "recharge",
               "pos": "v.",
               "zh": "（给自己）充电；恢复精力"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "Time flies, and half of my junior high school life has already passed.",
-          "zh": "时光飞逝，我的初中生活已经过去了一半。",
+          "en": "Time flies!",
+          "zh": "时间过得真快！",
           "words": [
             {
-              "w": "Time flies.",
+              "w": "time flies",
               "pos": "phr.",
-              "zh": "时光飞逝。"
-            },
-            {
-              "w": "half of",
-              "pos": "phr.",
-              "zh": "……的一半"
-            },
-            {
-              "w": "junior high school",
-              "pos": "phr.",
-              "zh": "初中"
+              "zh": "时光飞逝"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Lately, with more homework and exams, I sometimes feel tired and stressed.",
-          "zh": "最近，随着作业和考试越来越多，我有时会感到疲惫，压力也很大。",
+          "en": "Half of my junior high school life has passed.",
+          "zh": "我的初中生活已经过去一半了。",
           "words": [
             {
-              "w": "lately",
-              "pos": "adv.",
-              "zh": "最近；近来"
+              "w": "half",
+              "pos": "n.",
+              "zh": "一半"
             },
+            {
+              "w": "junior high school",
+              "pos": "phr.",
+              "zh": "初中"
+            },
+            {
+              "w": "pass",
+              "pos": "v.",
+              "zh": "（时间）过去"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Now I have more homework and exams but less time to relax, so I often feel tired and stressed.",
+          "zh": "现在我的作业和考试更多了，放松的时间却更少了，所以我常常感到又累又有压力。",
+          "words": [
             {
               "w": "exam",
               "pos": "n.",
               "zh": "考试"
             },
             {
-              "w": "tired",
+              "w": "less",
               "pos": "adj.",
-              "zh": "疲倦的；累的"
+              "zh": "更少的（little 的比较级）"
             },
             {
               "w": "stressed",
               "pos": "adj.",
-              "zh": "有压力的；焦虑的"
+              "zh": "感到有压力的；紧张的"
             }
           ]
         },
         {
           "para": 2,
-          "en": "To keep moving forward happily, I have found two wonderful ways to recharge myself.",
-          "zh": "为了快乐地继续前行，我找到了两种为自己充电的好方法。",
+          "en": "Just like a phone, I need to recharge.",
+          "zh": "就像手机一样，我也需要充电。",
           "words": [
             {
-              "w": "keep doing sth",
+              "w": "just like",
               "pos": "phr.",
-              "zh": "继续做某事"
+              "zh": "就像……一样"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Here are my two ways.",
+          "zh": "下面是我的两种方法。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "First, I connect with people around me.",
+          "zh": "第一，我和身边的人多交流。",
+          "words": [
+            {
+              "w": "connect with",
+              "pos": "phr.",
+              "zh": "与……联系、交流"
             },
             {
-              "w": "move forward",
-              "pos": "phr.",
-              "zh": "前进"
-            },
-            {
-              "w": "recharge oneself",
-              "pos": "phr.",
-              "zh": "给自己充电；让自己恢复精力"
+              "w": "around",
+              "pos": "prep.",
+              "zh": "在……周围"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, I like to be close to nature.",
-          "zh": "首先，我喜欢亲近大自然。",
+          "en": "When I have problems, I talk with my parents or friends.",
+          "zh": "遇到问题时，我会和父母或朋友聊一聊。",
           "words": [
             {
-              "w": "be close to nature",
+              "w": "problem",
+              "pos": "n.",
+              "zh": "问题；难题"
+            },
+            {
+              "w": "talk with sb.",
               "pos": "phr.",
-              "zh": "亲近大自然"
+              "zh": "和某人交谈"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Every weekend, I take a walk around Daming Lake or climb Qianfo Mountain with my parents.",
-          "zh": "每个周末，我都会和父母一起绕着大明湖散步，或者去爬千佛山。",
+          "en": "They always listen patiently and give me useful advice.",
+          "zh": "他们总是耐心地听我说，并给我有用的建议。",
           "words": [
             {
-              "w": "take a walk",
-              "pos": "phr.",
-              "zh": "散步"
+              "w": "patiently",
+              "pos": "adv.",
+              "zh": "耐心地"
             },
             {
-              "w": "climb",
-              "pos": "v.",
-              "zh": "爬；攀登"
+              "w": "useful",
+              "pos": "adj.",
+              "zh": "有用的"
+            },
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议（不可数）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Breathing fresh air and admiring green trees always calm my mind and fill me with fresh energy.",
-          "zh": "呼吸新鲜空气、欣赏绿树，总能让我的内心平静下来，并让我充满新的活力。",
+          "en": "After a good talk, I feel much more relaxed.",
+          "zh": "好好聊过之后，我就感觉轻松多了。",
           "words": [
             {
-              "w": "breathe",
-              "pos": "v.",
-              "zh": "呼吸"
+              "w": "relaxed",
+              "pos": "adj.",
+              "zh": "感到放松的；轻松的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, I try to be close to nature.",
+          "zh": "第二，我尽量亲近大自然。",
+          "words": [
+            {
+              "w": "try to do sth.",
+              "pos": "phr.",
+              "zh": "尽力做某事"
             },
             {
-              "w": "admire",
-              "pos": "v.",
-              "zh": "欣赏；钦佩"
+              "w": "be close to",
+              "pos": "phr.",
+              "zh": "接近；亲近"
             },
             {
-              "w": "calm",
-              "pos": "v.",
-              "zh": "使平静"
+              "w": "nature",
+              "pos": "n.",
+              "zh": "大自然"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "On weekends, I often go hiking with my family.",
+          "zh": "周末，我常常和家人一起去远足。",
+          "words": [
+            {
+              "w": "on weekends",
+              "pos": "phr.",
+              "zh": "在周末"
             },
             {
-              "w": "fill sb with sth",
+              "w": "go hiking",
+              "pos": "phr.",
+              "zh": "去远足；去徒步"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The fresh air and beautiful flowers always fill me with energy.",
+          "zh": "清新的空气和美丽的花朵总能让我充满活力。",
+          "words": [
+            {
+              "w": "fresh",
+              "pos": "adj.",
+              "zh": "新鲜的；清新的"
+            },
+            {
+              "w": "fill sb. with sth.",
               "pos": "phr.",
               "zh": "使某人充满……"
             },
@@ -6951,68 +7386,29 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "Second, developing hobbies works like magic for me.",
-          "zh": "其次，培养兴趣爱好对我来说就像魔法一样有效。",
+          "para": 5,
+          "en": "With my \"battery\" fully charged, I'm ready for the second half of junior high school!",
+          "zh": "我的“电池”充满了电，我已经准备好迎接初中生活的下半程了！",
           "words": [
             {
-              "w": "develop",
-              "pos": "v.",
-              "zh": "培养；发展"
-            },
-            {
-              "w": "hobby",
+              "w": "battery",
               "pos": "n.",
-              "zh": "爱好（复数 hobbies）"
+              "zh": "电池"
             },
             {
-              "w": "work like magic",
-              "pos": "phr.",
-              "zh": "像魔法一样奏效"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Practicing calligraphy for twenty minutes after finishing homework helps me forget my worries and become more patient.",
-          "zh": "写完作业后练二十分钟书法，能帮我忘掉烦恼，变得更有耐心。",
-          "words": [
-            {
-              "w": "calligraphy",
-              "pos": "n.",
-              "zh": "书法"
-            },
-            {
-              "w": "finish doing sth",
-              "pos": "phr.",
-              "zh": "做完某事"
-            },
-            {
-              "w": "worry",
-              "pos": "n.",
-              "zh": "烦恼；担忧"
-            },
-            {
-              "w": "patient",
-              "pos": "adj.",
-              "zh": "有耐心的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Recharging myself properly makes me stronger and more confident for the second half of junior high school!",
-          "zh": "恰当地给自己充电，让我更有力量、更加自信地迎接初中生活的后半程！",
-          "words": [
-            {
-              "w": "properly",
+              "w": "fully",
               "pos": "adv.",
-              "zh": "恰当地；正确地"
+              "zh": "完全地；充分地"
             },
             {
-              "w": "confident",
-              "pos": "adj.",
-              "zh": "自信的"
+              "w": "charge",
+              "pos": "v.",
+              "zh": "充电"
+            },
+            {
+              "w": "be ready for",
+              "pos": "phr.",
+              "zh": "为……做好准备"
             }
           ]
         }
@@ -7021,50 +7417,51 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "嘿，同学们！一转眼，咱们的初中生活已经悄悄走过一半啦。在这个阳光正好、微风不燥的春夏交替之际，你有没有想过给自己充充电、加满油，让接下来的日子走得更稳、更远、更精彩？请以“Ways to Recharge”为题，用英语写一篇文章，讲述你是如何为自己赋能的。\n要求：\n1. 谈谈你目前的生活和学习状况；\n2. 请参照图片内容，至少选择两种赋能的方法进行阐述；\n3. 可适当发挥，使行文流畅；\n4. 词数不少于 100 词，不得出现真实的人名、校名。",
-          "answer": "Ways to Recharge\n\nTime flies, and half of my junior high school life has already passed. Lately, with more homework and exams, I sometimes feel tired and stressed. To keep moving forward happily, I have found two wonderful ways to recharge myself.\n\nFirst, I like to be close to nature. Every weekend, I take a walk around Daming Lake or climb Qianfo Mountain with my parents. Breathing fresh air and admiring green trees always calm my mind and fill me with fresh energy. Second, developing hobbies works like magic for me. Practicing calligraphy for twenty minutes after finishing homework helps me forget my worries and become more patient.\n\nRecharging myself properly makes me stronger and more confident for the second half of junior high school!",
+          "answer": "Ways to Recharge\n    Time flies! Half of my junior high school life has passed. Now I have more homework and exams but less time to relax, so I often feel tired and stressed. Just like a phone, I need to recharge. Here are my two ways.\n    First, I connect with people around me. When I have problems, I talk with my parents or friends. They always listen patiently and give me useful advice. After a good talk, I feel much more relaxed.\n    Second, I try to be close to nature. On weekends, I often go hiking with my family. The fresh air and beautiful flowers always fill me with energy.\n    With my \"battery\" fully charged, I'm ready for the second half of junior high school!",
           "score": 25,
-          "knowledgePoint": "书面表达 · 话题作文（Ways to Recharge 为自己充电）",
-          "analysis": "**① 审题**：话题是“Ways to Recharge”（为自己充电、赋能的方法），以第一人称写作，时态以一般现在时为主（谈现状、习惯和方法），“已经过去一半”“已经找到方法”用现在完成时。三项要求：谈目前的生活和学习状况；参照图片至少选择两种方法（build positive emotions / connect with people around / be close to nature / develop hobbies / …）并展开；不少于 100 词，不出现真实的人名、校名。\n**② 结构**：三段式——第一段写现状并引出主题（Time flies ... I sometimes feel tired and stressed ... I have found two wonderful ways ...）；第二段写两种方法，每种都写“具体做法 + 带来的效果”（First, ... Second, ...）；第三段总结升华（Recharging myself properly makes me stronger and more confident ...）。\n**③ 高分句型**：Time flies, and ... has already passed. / With more homework and exams, ... / To keep moving forward happily, I have found ... / ... always calm my mind and fill me with fresh energy. / ... works like magic for me. / 动名词短语作主语：Practicing calligraphy for twenty minutes ... helps me ...\n**④ 范文亮点**：选用了图片中的 be close to nature 和 develop hobbies 两种方法，结合大明湖、千佛山等本地元素，内容具体可信；每种方法都写出了效果（calm my mind / become more patient）；首段的 tired and stressed 与结尾的 stronger and more confident 前后呼应。范文约 125 词，符合字数要求。\n官方参考答案：见本题范文（Ways to Recharge）。",
+          "knowledgePoint": "书面表达 · 看图话题作文（Ways to Recharge 为自己充电）",
+          "analysis": "**① 审题**：以 Ways to Recharge 为题，第一人称，一般现在时为主（“初中已过一半”用现在完成时 has passed）。三项要求：谈目前的生活和学习状况；参照图片至少选两种方法（build positive emotions / connect with people around / be close to nature / develop hobbies / …）并阐述；可适当发挥。不少于 100 词，不出现真实的人名、校名。\n**② 要点**：现状——初中过半，作业考试多、放松时间少，常感疲惫有压力；方法 ①——connect with people around：遇到问题和父母朋友聊，他们耐心听、给建议，聊完轻松多了；方法 ②——be close to nature：周末和家人远足，清新空气和花朵让我充满活力。\n**③ 结构**：现状 + 比喻引出主题（Just like a phone, I need to recharge.）→ First → Second → With my \"battery\" fully charged, … 收尾。\n**④ 语言**：more homework and exams but less time to relax, so …；much more relaxed；fill me with energy；with 复合结构。范文正文 122 词。",
           "handout": {
-            "core": "现状 → 两种方法（做法 + 效果）→ 总结升华，三段式结构。",
-            "trap": "不要漏写“目前的生活和学习状况”；不要只罗列方法而不写效果；不得出现真实的人名、校名。",
+            "core": "现状 → 两种方法（做法 + 效果）→ 比喻收尾，四段式结构。",
+            "trap": "不要漏写“目前的生活和学习状况”；方法不能只抄图中短语，要写做法和效果；不得出现真实的人名、校名。",
             "vocab": [
               "recharge v. 充电；恢复精力",
-              "be close to nature 亲近自然",
-              "develop hobbies 培养爱好",
-              "build positive emotions 建立积极情绪",
-              "connect with people around 与身边的人交流"
+              "connect with people around 与身边的人交流",
+              "be close to nature 亲近大自然",
+              "fill sb. with energy 使某人充满活力",
+              "be ready for 为……做好准备"
             ]
           }
         }
       ],
       "handout": {
-        "title": "作文《Ways to Recharge》 · 满分攻略",
+        "title": "书面表达《Ways to Recharge》· 看图选方法话题作文写作讲义",
         "corePoints": [
-          "审题要点：三项内容缺一不可——① 目前的生活和学习状况；② 参照图片至少选择两种充电方法（build positive emotions / connect with people around / be close to nature / develop hobbies / …）并展开；③ 可适当发挥，词数不少于 100，不出现真实的人名、校名。",
-          "结构：三段式——现状引入（Time flies ... I sometimes feel tired and stressed ...）→ 两种方法，每种写“具体做法 + 带来的效果”（First, ... Second, ...）→ 总结升华（Recharging myself ... makes me stronger and more confident ...）。",
-          "时态：谈现状、习惯和方法用一般现在时；“已经过去一半”“已经找到方法”用现在完成时（has already passed / have found）。",
-          "高分句型：Time flies, and ... / With more homework and exams, ... / To keep moving forward ..., I have found ... / ... calm my mind and fill me with fresh energy / ... works like magic for me / 动名词作主语 Practicing calligraphy ... helps me ...",
-          "图片中另外两种方法的可用表达：build positive emotions（write down three good things every day 每天写下三件好事；smile at difficulties 微笑面对困难）；connect with people around（chat with my parents 和父母聊天；share my feelings with friends 和朋友分享感受）。"
+          "审题：以 Ways to Recharge 为题写短文，第一人称，一般现在时为主（has passed 用现在完成时）。三项要求：① 谈目前的生活和学习状况；② 参照图片至少选两种充电方法进行阐述；③ 可适当发挥；词数不少于 100，不得出现真实人名、校名。",
+          "图中的方法：build positive emotions、connect with people around、be close to nature、develop hobbies（还有省略号，可写别的）。范文选了 connect with people around 和 be close to nature。",
+          "结构：现状 + 引出主题（Just like a phone, I need to recharge. Here are my two ways.）→ First：方法 ①（做法 + 效果）→ Second：方法 ②（做法 + 效果）→ 比喻收尾（With my \"battery\" fully charged, …）。",
+          "现状要写具体：Now I have more homework and exams but less time to relax, so I often feel tired and stressed.——学习、生活、感受一句写全。",
+          "高分句型：has passed（现在完成时）；more … but less …；When I have problems, …；I feel much more relaxed；fill me with energy；With + 名词 + 过去分词。"
         ],
         "vocabulary": [
           "recharge 充电；恢复精力",
+          "time flies 时光飞逝",
           "junior high school 初中",
-          "stressed 有压力的",
-          "move forward 前进",
-          "be close to nature 亲近自然",
-          "breathe fresh air 呼吸新鲜空气",
-          "admire 欣赏",
-          "calm one's mind 使内心平静",
-          "energy 精力；活力",
-          "develop hobbies 培养爱好",
-          "calligraphy 书法",
-          "patient 有耐心的",
-          "positive emotions 积极情绪",
-          "connect with 与……联系",
-          "confident 自信的"
+          "less 更少的（不可数）",
+          "stressed 感到有压力的",
+          "just like 就像",
+          "connect with 与……交流",
+          "patiently 耐心地",
+          "useful advice 有用的建议",
+          "relaxed 感到放松的",
+          "be close to nature 亲近大自然",
+          "go hiking 去远足",
+          "fill sb. with sth. 使某人充满",
+          "energy 活力",
+          "battery 电池",
+          "be ready for 为……做好准备"
         ],
-        "tips": "范文约 125 词，可借鉴其结构和句型；考场上每种方法写 2–3 句（做法 + 效果）即可，不要罗列四五种方法而每种只写一句。文中不要出现真实的人名和校名。"
+        "tips": "现状别漏写；方法至少两种，每种都写“做法 + 效果”，最好直接用图中的短语点明方法；First / Second 平行展开。标题照抄 Ways to Recharge（不计入词数），正文不少于 100 词，范文正文 122 词。"
       }
     }
   ]

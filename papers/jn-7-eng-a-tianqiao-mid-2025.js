@@ -5439,24 +5439,392 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 80词左右（开头和结尾已给出，不计入总词数）",
       "passage": "假如你是李华，与学校合作的一所英国学校代表团于下周到中国，其中一名叫 Wendy 的学生即将寄宿到你的家庭。请你向 Wendy 写一封电子邮件介绍你自己和你的家庭情况，可以进行适当发挥。80 词左右，开头和结尾都已给出，不计入总词数。\n\nDear Wendy,\nI'm so glad that you will come to China and live with my family. Let me tell you something about my family and me.\n____________________________________________________\nYours,\nLi Hua",
-      "modelEssay": "Dear Wendy, I’m so glad that you will come to China and live with my family. Let me tell you something about my family and me. I’m Li Hua, a 13-year-old student who loves reading and playing basketball. There are four people in my family: my parents, my younger sister and me. My father is a teacher and my mother works as a doctor. They are both friendly and enjoy cooking Chinese dishes. My sister is 10 and likes drawing. We have a spare room ready for you. I can show you around our school and city if you like. We’re all excited to meet you! Yours, Li Hua",
+      "modelEssay": "Dear Wendy,\n    I'm so glad that you will come to China and live with my family. Let me tell you something about my family and me.\n    I'm Li Hua. I'm 12 years old and I'm in Grade 7. I'm friendly and I like making friends. My hobbies are reading and playing ping-pong.\n    There are four people in my family: my parents, my little brother and me. My father is a doctor, and my mother is an English teacher. My brother is only six. He is cute and likes playing with toy cars.\n    We have a nice room ready for you. We can't wait to see you!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（自我介绍 + 家庭介绍）：写给即将住进你家的英国交换生 Wendy，本质是“我是谁 + 我家有谁”，再加一两句欢迎的话",
+          "audience": "英国学校代表团的学生 Wendy——她下周来中国，要寄宿在你家。她还不认识你，所以写信的目的是让她提前了解你和你的家人，并感受到你家的欢迎",
+          "person": "第一人称为主：介绍自己用 I，介绍家人用 my father / my mother / my brother，再转成第三人称 he；对 Wendy 说话用 you",
+          "tense": "全文用一般现在时：介绍姓名、年龄、性格、爱好、职业都是“现在的情况”（I'm, is, like, likes, have）；给出的开头里 you will come 是一般将来时，那是题目原句，照抄即可",
+          "wordLimit": "80 词左右，“左右”按 72–88 词把握。开头（Dear Wendy, 和两句开场白）和结尾（Yours, Li Hua）已给出，不计入总词数；本范文正文 80 词",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [
+            "Dear Wendy,",
+            "I'm so glad that you will come to China and live with my family.",
+            "Let me tell you something about my family and me.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 介绍自己：姓名、年龄、年级",
+              "quote": [
+                "I'm Li Hua.",
+                "I'm 12 years old and I'm in Grade 7."
+              ]
+            },
+            {
+              "point": "要点 1（续）· 介绍自己：性格和爱好",
+              "quote": [
+                "I'm friendly and I like making friends.",
+                "My hobbies are reading and playing ping-pong."
+              ]
+            },
+            {
+              "point": "要点 2 · 介绍家庭情况：家里有几口人、都有谁",
+              "quote": "There are four people in my family: my parents, my little brother and me."
+            },
+            {
+              "point": "要点 2（续）· 家人的具体情况：父母的职业，弟弟的年龄、特点和爱好",
+              "quote": [
+                "My father is a doctor, and my mother is an English teacher.",
+                "My brother is only six.",
+                "He is cute and likes playing with toy cars."
+              ]
+            },
+            {
+              "point": "适当发挥 · 欢迎 Wendy：房间已准备好、盼望见面",
+              "quote": [
+                "We have a nice room ready for you.",
+                "We can't wait to see you!"
+              ]
+            }
+          ],
+          "notes": [
+            "题目给的开头已经说了 Let me tell you something about my family and me.，所以正文的任务非常明确：先介绍 me，再介绍 my family，两部分都不能少。",
+            "开头和结尾必须一字不差地照抄（Dear Wendy, … Yours, / Li Hua），而且不计入 80 词；正文只算你自己写的部分。",
+            "你是“李华”，写自己的名字就用 Li Hua，不要换成自己的真名。",
+            "“可以进行适当发挥”指在两个要点之外加一两句合情合理的话，例如为 Wendy 准备好了房间、盼望见到她；不要扯到别的话题（如介绍城市、学校）而挤掉家庭介绍。",
+            "七年级上册重在“句子写对”：be 动词（I'm / He is / There are）、第三人称单数（likes）、冠词（a doctor, an English teacher）是阅卷老师最先看的地方。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "开头 · 称呼 + 两句开场白（已给出）",
+            "content": "Dear Wendy, I'm so glad that … Let me tell you something about my family and me. 照抄。",
+            "purpose": "书信格式和写信目的题目已经替你写好，照抄后正文直接进入介绍。"
+          },
+          {
+            "part": "第 2 段 · 介绍自己（4 句，约 26 词）",
+            "content": "姓名 → 年龄、年级 → 性格 → 爱好。",
+            "purpose": "完成要点 1；先“我是谁”，再“我是什么样的人、喜欢什么”，由浅入深。"
+          },
+          {
+            "part": "第 3 段 · 介绍家人（4 句，约 40 词）",
+            "content": "总说：There are four people in my family: … → 分说：爸爸、妈妈的职业 → 弟弟的年龄 → 弟弟的特点和爱好。",
+            "purpose": "完成要点 2；“先总后分”，Wendy 一读就知道你家有谁、每个人是什么样。"
+          },
+          {
+            "part": "第 4 段 · 欢迎（2 句，约 14 词）",
+            "content": "房间已经准备好 → 盼望见到她。",
+            "purpose": "“适当发挥”：回应开头的 live with my family，让邮件有始有终、语气热情。"
+          },
+          {
+            "part": "落款（已给出）",
+            "content": "Yours, / Li Hua 分两行照抄。",
+            "purpose": "书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄开头，然后第一句就说“我是谁”",
+            "detail": "开头最后一句是 Let me tell you something about my family and me.，按“先 me 后 family”的顺序，正文先介绍自己。第一句最简单也最清楚：I'm Li Hua.——题目让你“假如你是李华”，名字就写 Li Hua。第二句交代年龄和年级：年龄用“数字 + years old”，年级用 in Grade 7（Grade 大写，数字放后面）；两个短句用 and 连成一句，读起来更连贯。",
+            "write": [
+              "I'm Li Hua.",
+              "I'm 12 years old and I'm in Grade 7."
+            ],
+            "why": "姓名、年龄、年级是自我介绍最基本的三项信息，一句话交代清楚，要点 1 一开头就落地。"
+          },
+          {
+            "title": "再写性格和爱好：让 Wendy 知道你是个什么样的人",
+            "detail": "只写名字和年龄太单薄，再加“性格 + 爱好”两句。性格用形容词 friendly（友好的），后面接 I like making friends（喜欢交朋友），对一个要住进你家的新朋友来说最贴切。爱好用 My hobbies are …：hobbies 是复数，所以 be 动词用 are，后面并列两个动名词 reading and playing ping-pong。like 后面也用 doing 形式：like making friends。",
+            "write": [
+              "I'm friendly and I like making friends.",
+              "My hobbies are reading and playing ping-pong."
+            ],
+            "why": "性格和爱好让自我介绍“有血有肉”；like doing、My hobbies are doing … 都是七年级的核心句型，用对了就是亮点。"
+          },
+          {
+            "title": "介绍家人先“总说”：There be 句型 + 冒号列举",
+            "detail": "转到第二个要点时，先用一句话说清“家里几口人、都有谁”：There are four people in my family。people 是复数，所以用 There are 而不是 There is，更不能写成 There have。后面用冒号把成员一一列出：my parents, my little brother and me，最后两个之间用 and，“我”放最后并用宾格 me。",
+            "write": "There are four people in my family: my parents, my little brother and me.",
+            "why": "“先总后分”是介绍家庭最清楚的写法；There be + 冒号列举，一句话把家庭结构交代完，阅卷老师一眼就能找到要点 2。"
+          },
+          {
+            "title": "分说父母：两个职业用 and 连成一个并列句",
+            "detail": "接着说父母是做什么的。“某人是一名……”= 主语 + is + a / an + 职业名词，冠词不能漏：a doctor；English 以元音音素开头，所以是 an English teacher。两个结构相同的短句用逗号 + and 连起来，比写成两个孤零零的短句更紧凑。",
+            "write": "My father is a doctor, and my mother is an English teacher.",
+            "why": "职业是介绍家人最常见、最具体的信息；并列句让语言更连贯，冠词 a / an 用对体现基本功。"
+          },
+          {
+            "title": "写弟弟：年龄 + 特点 + 爱好，注意第三人称单数",
+            "detail": "最后介绍弟弟。先说年龄 My brother is only six.（only 突出“还很小”），再用 He 接着写：is cute（很可爱）and likes playing with toy cars（喜欢玩玩具汽车）。主语 he 是第三人称单数，like 必须加 -s 变成 likes；like 后面用动名词 playing；“玩玩具”要说 play with toys，with 不能丢。",
+            "write": [
+              "My brother is only six.",
+              "He is cute and likes playing with toy cars."
+            ],
+            "why": "弟弟的年龄、性格、爱好都写到了，家庭介绍具体生动；likes playing with 一处体现三单和 like doing 两个考点，写对就是加分项。"
+          },
+          {
+            "title": "适当发挥：告诉 Wendy 房间准备好了，再表达期待",
+            "detail": "Wendy 是要来“住在我家”的，所以最贴心的发挥就是告诉她：We have a nice room ready for you.（have sth. ready for sb. 为某人准备好某物）。最后一句用 We can't wait to see you!（我们迫不及待想见到你）收尾，语气热情，也正好接上落款。这两句只占约 14 词，不会挤掉前面的要点。",
+            "write": [
+              "We have a nice room ready for you.",
+              "We can't wait to see you!"
+            ],
+            "why": "结尾回应开头的 live with my family，邮件首尾呼应、语气友好，完成了“欢迎新朋友”的写作目的。"
+          },
+          {
+            "title": "接上落款，交卷前五项自查",
+            "detail": "落款 Yours, 和 Li Hua 分两行照抄。最后逐项检查：① 两个要点是否都写了（自己：姓名、年龄、年级、性格、爱好；家人：人数、成员、职业、弟弟的情况）；② 一般现在时和 be 动词是否用对（I'm, There are, My hobbies are, He is）；③ 第三人称单数 likes 有没有漏 -s；④ 冠词 a doctor / an English teacher；⑤ 正文 80 词，在 72–88 词之间，开头结尾不计入。",
+            "why": "七年级的满分作文 = 要点齐全 + 句子正确 + 格式规范，最后一步把这三点逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，基本没有错误，并能使用较丰富的词汇和句型；行文连贯；格式正确，达到写作目的。本文每一条都做到了，见下面几条。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "严格按开头的 my family and me 展开：自己写了 5 项信息（Li Hua、12 years old、in Grade 7、friendly、reading and playing ping-pong），家人写了人数、成员、父母职业、弟弟的年龄和爱好；“适当发挥”只加了房间和期待两句，紧扣“Wendy 要住进我家”这一情境。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法和拼写错误。七年级上册的核心句型都用上了而且用对了：be 动词（I'm / He is）、There are … : …（冒号列举）、like doing（like making friends / likes playing with）、My hobbies are doing …、a / an + 职业（a doctor, an English teacher）、have sth. ready for sb.、can't wait to do sth.。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段层次清楚：开头（已给）→ 我 → 我的家人 → 欢迎。家人部分“先总后分”（There are four people … → father / mother → brother → He …）；and 连接并列句，代词 He 承接 My brother，句子之间衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开场白、落款与题目完全一致，正文分段、每段首行缩进，符合电子邮件格式。对新朋友说话语气亲切：I like making friends、We have a nice room ready for you、We can't wait to see you!"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 80 词（不含已给出的开头和结尾），正好在“80 词左右”的中间；用题目给定的名字 Li Hua；大小写（Grade 7、English、Wendy）和标点（冒号、逗号、感叹号）都规范。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "There have four people in my family.",
+            "right": "There are four people in my family.",
+            "why": "“某处有……”用 There be 句型，不能用 have；people 是复数，be 动词用 are。"
+          },
+          {
+            "wrong": "I am 12 year old.",
+            "right": "I'm 12 years old.",
+            "why": "12 大于 1，year 要用复数 years；“……岁”的固定说法是“数字 + years old”。"
+          },
+          {
+            "wrong": "My brother like play with toy cars.",
+            "right": "My brother likes playing with toy cars.",
+            "why": "主语 My brother 是第三人称单数，一般现在时动词加 -s；like 后面接动名词 doing（或 to do）。"
+          },
+          {
+            "wrong": "My father is doctor, my mother is a English teacher.",
+            "right": "My father is a doctor, and my mother is an English teacher.",
+            "why": "职业名词是可数名词，单数前要加冠词；English 以元音音素开头，用 an；两个完整句子之间要用 and 连接，不能只用逗号。"
+          },
+          {
+            "wrong": "I like read books and play ping-pong.",
+            "right": "I like reading and playing ping-pong.",
+            "why": "like 后面接动词要用 doing（或 to do），并列的两个动作形式要一致。"
+          },
+          {
+            "wrong": "只写家人，自己只写一句 I'm Li Hua.",
+            "right": "自己写姓名、年龄、年级、性格、爱好，家人写成员、职业、特点",
+            "why": "题目要求“介绍你自己和你的家庭情况”，开头也说了 my family and me，两个要点都要写充分，漏写或太简略都会降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "... years old",
+            "pos": "phr.",
+            "zh": "……岁",
+            "note": "大于 1 用复数 years：I'm 12 years old.",
+            "inEssay": "I'm 12 years old",
+            "inEssayZh": "我今年 12 岁"
+          },
+          {
+            "w": "be in Grade 7",
+            "pos": "phr.",
+            "zh": "在七年级；上七年级",
+            "note": "Grade 大写，数字在后；对比 Class 3, Grade 7 七年级三班",
+            "inEssay": "I'm in Grade 7",
+            "inEssayZh": "我上七年级"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的",
+            "note": "be friendly to sb. 对某人友好",
+            "inEssay": "I'm friendly",
+            "inEssayZh": "我待人友好"
+          },
+          {
+            "w": "make friends",
+            "pos": "phr.",
+            "zh": "交朋友",
+            "note": "make friends with sb. 和某人交朋友",
+            "inEssay": "I like making friends",
+            "inEssayZh": "我喜欢交朋友"
+          },
+          {
+            "w": "hobby",
+            "pos": "n.",
+            "zh": "爱好",
+            "note": "复数 hobbies；My hobby is … / My hobbies are …",
+            "inEssay": "My hobbies are reading and playing ping-pong.",
+            "inEssayZh": "我的爱好是读书和打乒乓球。"
+          },
+          {
+            "w": "play ping-pong",
+            "pos": "phr.",
+            "zh": "打乒乓球",
+            "note": "球类前不加 the：play basketball / play soccer",
+            "inEssay": "playing ping-pong",
+            "inEssayZh": "打乒乓球"
+          },
+          {
+            "w": "There are ... people in my family.",
+            "pos": "phr.",
+            "zh": "我家有……口人。",
+            "inEssay": "There are four people in my family",
+            "inEssayZh": "我家有四口人"
+          },
+          {
+            "w": "parents",
+            "pos": "n.",
+            "zh": "父母",
+            "note": "单数 parent 指父亲或母亲",
+            "inEssay": "my parents",
+            "inEssayZh": "我的爸爸妈妈"
+          },
+          {
+            "w": "little brother",
+            "pos": "phr.",
+            "zh": "弟弟",
+            "note": "= younger brother；姐姐 older sister",
+            "inEssay": "my little brother",
+            "inEssayZh": "我的弟弟"
+          },
+          {
+            "w": "doctor",
+            "pos": "n.",
+            "zh": "医生",
+            "inEssay": "My father is a doctor",
+            "inEssayZh": "我爸爸是一名医生"
+          },
+          {
+            "w": "an English teacher",
+            "pos": "phr.",
+            "zh": "一名英语老师",
+            "note": "English 以元音音素开头，前面用 an",
+            "inEssay": "my mother is an English teacher",
+            "inEssayZh": "我妈妈是一名英语老师"
+          },
+          {
+            "w": "only",
+            "pos": "adv.",
+            "zh": "只；仅仅",
+            "inEssay": "My brother is only six.",
+            "inEssayZh": "我弟弟只有六岁。"
+          },
+          {
+            "w": "cute",
+            "pos": "adj.",
+            "zh": "可爱的",
+            "inEssay": "He is cute",
+            "inEssayZh": "他很可爱"
+          },
+          {
+            "w": "like doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "note": "主语三单时用 likes",
+            "inEssay": "likes playing with toy cars",
+            "inEssayZh": "喜欢玩玩具汽车"
+          },
+          {
+            "w": "play with",
+            "pos": "phr.",
+            "zh": "玩（某物）；和……一起玩",
+            "inEssay": "playing with toy cars",
+            "inEssayZh": "玩玩具汽车"
+          },
+          {
+            "w": "have sth. ready for sb.",
+            "pos": "phr.",
+            "zh": "为某人准备好某物",
+            "note": "ready adj. 准备好的；be ready for 为……做好准备",
+            "inEssay": "We have a nice room ready for you.",
+            "inEssayZh": "我们已经为你准备好了一个漂亮的房间。"
+          },
+          {
+            "w": "can't wait to do sth.",
+            "pos": "phr.",
+            "zh": "迫不及待地要做某事",
+            "inEssay": "We can't wait to see you!",
+            "inEssayZh": "我们都盼着早点见到你！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm 12 years old and I'm in Grade 7.",
+            "zh": "我今年 12 岁，上七年级。",
+            "pattern": "I'm + 数字 + years old and I'm in Grade + 数字.",
+            "note": "自我介绍的第二句：年龄 + 年级一句说完。迁移：I'm 13 years old and I'm in Class 2, Grade 7."
+          },
+          {
+            "en": "My hobbies are reading and playing ping-pong.",
+            "zh": "我的爱好是读书和打乒乓球。",
+            "pattern": "My hobbies are doing A and doing B.",
+            "note": "两个爱好用复数 hobbies + are，一个爱好用 My hobby is doing …。迁移：My hobby is drawing pictures."
+          },
+          {
+            "en": "There are four people in my family: my parents, my little brother and me.",
+            "zh": "我家有四口人：我的爸爸妈妈、我的弟弟和我。",
+            "pattern": "There are + 数字 + people in my family: A, B and me.",
+            "note": "介绍家庭的万能开头句，冒号后面列出成员，“我”放最后用 me。迁移：There are three people in my family: my father, my mother and me."
+          },
+          {
+            "en": "My father is a doctor, and my mother is an English teacher.",
+            "zh": "我爸爸是一名医生，我妈妈是一名英语老师。",
+            "pattern": "A is a / an + 职业, and B is a / an + 职业.",
+            "note": "两个结构相同的短句用 and 合成并列句，更紧凑。迁移：My aunt is a nurse, and my uncle is a policeman."
+          },
+          {
+            "en": "He is cute and likes playing with toy cars.",
+            "zh": "他很可爱，喜欢玩玩具汽车。",
+            "pattern": "He / She is + 形容词 + and likes doing …",
+            "note": "一句话写出一个人的特点和爱好，注意三单 likes。迁移：She is kind and likes helping others."
+          },
+          {
+            "en": "We have a nice room ready for you.",
+            "zh": "我们已经为你准备好了一个漂亮的房间。",
+            "pattern": "We have + 名词 + ready for you.",
+            "note": "欢迎客人时很地道的一句话。迁移：We have some Chinese food ready for you."
+          }
+        ],
+        "officialNote": "原卷官方例文正文 80 词，内容完整，但称呼、正文、落款连成了一段，没有按书信格式分行分段。本范文按电子邮件格式分段（称呼、开场白、自我介绍、家人、欢迎、落款），自我介绍补充了年级和性格，句型以七年级上册所学的 be 动词、There be、like doing 为主，便于同学模仿。",
+        "wordCount": "正文 80 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "en": "Dear Wendy,",
           "zh": "亲爱的 Wendy：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的（用于书信称呼）"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
-          "en": "I’m so glad that you will come to China and live with my family.",
-          "zh": "我很高兴你要来中国，并且住在我家。",
+          "en": "I'm so glad that you will come to China and live with my family.",
+          "zh": "听说你要来中国，还要住在我家，我真是太高兴了。",
           "words": [
             {
               "w": "glad",
@@ -5476,166 +5844,179 @@ window.JINAN_PAPERS.push({
           "zh": "让我给你介绍一下我的家人和我自己吧。",
           "words": [
             {
-              "w": "tell sb sth",
+              "w": "let sb. do sth.",
               "pos": "phr.",
-              "zh": "告诉某人某事"
+              "zh": "让某人做某事"
+            },
+            {
+              "w": "tell sb. about sth.",
+              "pos": "phr.",
+              "zh": "告诉某人关于某事的情况"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "I’m Li Hua, a 13-year-old student who loves reading and playing basketball.",
-          "zh": "我叫李华，是一名 13 岁的学生，喜欢阅读和打篮球。",
-          "words": [
-            {
-              "w": "13-year-old",
-              "pos": "adj.",
-              "zh": "13 岁的"
-            },
-            {
-              "w": "who",
-              "pos": "pron.",
-              "zh": "（引导定语从句，指人）"
-            },
-            {
-              "w": "play basketball",
-              "pos": "phr.",
-              "zh": "打篮球"
-            }
-          ]
+          "para": 3,
+          "en": "I'm Li Hua.",
+          "zh": "我叫李华。",
+          "words": []
         },
         {
-          "para": 2,
-          "en": "There are four people in my family: my parents, my younger sister and me.",
-          "zh": "我家有四口人：我的父母、我的妹妹和我。",
+          "para": 3,
+          "en": "I'm 12 years old and I'm in Grade 7.",
+          "zh": "我今年 12 岁，上七年级。",
           "words": [
             {
-              "w": "parent",
+              "w": "... years old",
+              "pos": "phr.",
+              "zh": "……岁"
+            },
+            {
+              "w": "grade",
               "pos": "n.",
-              "zh": "父亲；母亲（parents 父母）"
-            },
-            {
-              "w": "younger sister",
-              "pos": "phr.",
-              "zh": "妹妹"
+              "zh": "年级（in Grade 7 在七年级）"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "My father is a teacher and my mother works as a doctor.",
-          "zh": "我爸爸是一名老师，我妈妈是一名医生。",
+          "para": 3,
+          "en": "I'm friendly and I like making friends.",
+          "zh": "我待人友好，喜欢交朋友。",
           "words": [
-            {
-              "w": "work as",
-              "pos": "phr.",
-              "zh": "担任；做……工作"
-            },
-            {
-              "w": "doctor",
-              "pos": "n.",
-              "zh": "医生"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "They are both friendly and enjoy cooking Chinese dishes.",
-          "zh": "他们俩都很友好，而且都喜欢做中国菜。",
-          "words": [
-            {
-              "w": "both",
-              "pos": "adv.",
-              "zh": "两者都"
-            },
             {
               "w": "friendly",
               "pos": "adj.",
               "zh": "友好的"
             },
             {
-              "w": "enjoy doing sth",
+              "w": "make friends",
               "pos": "phr.",
-              "zh": "喜欢做某事"
-            },
-            {
-              "w": "dish",
-              "pos": "n.",
-              "zh": "菜肴（复数 dishes）"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "My sister is 10 and likes drawing.",
-          "zh": "我妹妹 10 岁，喜欢画画。",
-          "words": [
-            {
-              "w": "drawing",
-              "pos": "n.",
-              "zh": "画画；绘画"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "We have a spare room ready for you.",
-          "zh": "我们已经为你准备好了一间空房间。",
-          "words": [
-            {
-              "w": "spare",
-              "pos": "adj.",
-              "zh": "空余的；备用的"
-            },
-            {
-              "w": "ready",
-              "pos": "adj.",
-              "zh": "准备好的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I can show you around our school and city if you like.",
-          "zh": "如果你愿意，我可以带你参观我们的学校和城市。",
-          "words": [
-            {
-              "w": "show sb around",
-              "pos": "phr.",
-              "zh": "带某人参观"
-            },
-            {
-              "w": "city",
-              "pos": "n.",
-              "zh": "城市"
-            },
-            {
-              "w": "if you like",
-              "pos": "phr.",
-              "zh": "如果你愿意"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "We’re all excited to meet you!",
-          "zh": "我们都很期待见到你！",
-          "words": [
-            {
-              "w": "be excited to do sth",
-              "pos": "phr.",
-              "zh": "做某事很兴奋；很期待做某事"
+              "zh": "交朋友"
             }
           ]
         },
         {
           "para": 3,
+          "en": "My hobbies are reading and playing ping-pong.",
+          "zh": "我的爱好是读书和打乒乓球。",
+          "words": [
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好（复数 hobbies）"
+            },
+            {
+              "w": "ping-pong",
+              "pos": "n.",
+              "zh": "乒乓球"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "There are four people in my family: my parents, my little brother and me.",
+          "zh": "我家有四口人：我的爸爸妈妈、我的弟弟和我。",
+          "words": [
+            {
+              "w": "people",
+              "pos": "n.",
+              "zh": "人；人们（这里指家里的人口）"
+            },
+            {
+              "w": "parent",
+              "pos": "n.",
+              "zh": "父亲；母亲（parents 父母）"
+            },
+            {
+              "w": "little brother",
+              "pos": "phr.",
+              "zh": "弟弟"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "My father is a doctor, and my mother is an English teacher.",
+          "zh": "我爸爸是一名医生，我妈妈是一名英语老师。",
+          "words": [
+            {
+              "w": "doctor",
+              "pos": "n.",
+              "zh": "医生"
+            },
+            {
+              "w": "English teacher",
+              "pos": "phr.",
+              "zh": "英语老师"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "My brother is only six.",
+          "zh": "我弟弟只有六岁。",
+          "words": [
+            {
+              "w": "only",
+              "pos": "adv.",
+              "zh": "只；仅仅"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He is cute and likes playing with toy cars.",
+          "zh": "他很可爱，喜欢玩玩具汽车。",
+          "words": [
+            {
+              "w": "cute",
+              "pos": "adj.",
+              "zh": "可爱的"
+            },
+            {
+              "w": "play with",
+              "pos": "phr.",
+              "zh": "玩（某物）；和……一起玩"
+            },
+            {
+              "w": "toy",
+              "pos": "n.",
+              "zh": "玩具（toy car 玩具汽车）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "We have a nice room ready for you.",
+          "zh": "我们已经为你准备好了一个漂亮的房间。",
+          "words": [
+            {
+              "w": "ready",
+              "pos": "adj.",
+              "zh": "准备好的（have sth. ready for sb. 为某人准备好某物）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "We can't wait to see you!",
+          "zh": "我们都盼着早点见到你！",
+          "words": [
+            {
+              "w": "can't wait to do sth.",
+              "pos": "phr.",
+              "zh": "迫不及待地要做某事"
+            }
+          ]
+        },
+        {
+          "para": 6,
           "en": "Yours,",
           "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 3,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -5645,46 +6026,49 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "假如你是李华，与学校合作的一所英国学校代表团于下周到中国，其中一名叫 Wendy 的学生即将寄宿到你的家庭。请你向 Wendy 写一封电子邮件介绍你自己和你的家庭情况，可以进行适当发挥。80 词左右，开头和结尾都已给出，不计入总词数。\n\nDear Wendy,\nI'm so glad that you will come to China and live with my family. Let me tell you something about my family and me.\n____________________________________________________\nYours,\nLi Hua",
-          "answer": "Dear Wendy, I’m so glad that you will come to China and live with my family. Let me tell you something about my family and me. I’m Li Hua, a 13-year-old student who loves reading and playing basketball. There are four people in my family: my parents, my younger sister and me. My father is a teacher and my mother works as a doctor. They are both friendly and enjoy cooking Chinese dishes. My sister is 10 and likes drawing. We have a spare room ready for you. I can show you around our school and city if you like. We’re all excited to meet you! Yours, Li Hua",
+          "answer": "Dear Wendy,\n    I'm so glad that you will come to China and live with my family. Let me tell you something about my family and me.\n    I'm Li Hua. I'm 12 years old and I'm in Grade 7. I'm friendly and I like making friends. My hobbies are reading and playing ping-pong.\n    There are four people in my family: my parents, my little brother and me. My father is a doctor, and my mother is an English teacher. My brother is only six. He is cute and likes playing with toy cars.\n    We have a nice room ready for you. We can't wait to see you!\nYours,\nLi Hua",
           "score": 25,
           "knowledgePoint": "书面表达 · 电子邮件（介绍自己和家人）",
-          "analysis": "**① 审题**：文体是给 Wendy 的电子邮件，开头和结尾已给出；人称以第一人称为主，时态以一般现在时为主；要点两个：介绍自己 + 介绍家庭情况，可以适当发挥（如欢迎她、为她准备房间、带她参观）。\n**② 结构**：开头（已给）→ 自我介绍（姓名、年龄、爱好）→ 家庭成员（人数、职业、性格、爱好）→ 欢迎与安排（房间、带她参观）→ 结尾（已给）。\n**③ 范文亮点**：“I’m Li Hua, a 13-year-old student who loves reading and playing basketball.”一句写清姓名、年龄、爱好；“There are four people in my family: ...”用冒号列举成员；“works as”“are both friendly”“enjoy cooking”“show you around ... if you like”“We’re all excited to meet you!”表达丰富，结尾呼应开头的 glad。\n官方参考答案：见范文（官方例文）。",
+          "analysis": "**① 审题**：给寄宿生 Wendy 写电子邮件，开头和结尾已给出，不计入 80 词；第一人称，一般现在时；要点两个：介绍自己 + 介绍家庭情况，可适当发挥。\n**② 要点**：自己——姓名、年龄、年级、性格、爱好（I'm Li Hua. I'm 12 years old and I'm in Grade 7. …）；家人——人数和成员（There are four people in my family: …）、父母职业（a doctor / an English teacher）、弟弟的年龄和爱好（He is cute and likes playing with toy cars.）；发挥——房间已备好、盼望见面。\n**③ 结构**：开头（已给）→ 我 → 我的家人（先总后分）→ 欢迎 → 落款（已给）。\n**④ 语言**：There are 不能写成 There have；12 years old；a doctor / an English teacher；三单 likes；like 后接 doing。\n满分范文正文 80 词，见本题“满分参考范文”与“满分写作思路”。",
           "handout": {
-            "core": "介绍自己（姓名、年龄、爱好）+ 介绍家人（人数、职业、性格、爱好）+ 欢迎。",
-            "trap": "第三人称单数动词要加 -s（My sister likes drawing.）；my parents 后用 are。",
+            "core": "介绍自己（姓名、年龄、年级、性格、爱好）+ 介绍家人（先用 There are … 总说，再分说职业和爱好）+ 欢迎。",
+            "trap": "There are 不写成 There have；三单加 -s（He likes playing …）；a doctor / an English teacher 冠词别漏。",
             "vocab": [
-              "There are ... people in my family. 我家有……口人。",
-              "work as 担任；做……工作",
-              "enjoy doing 喜欢做某事",
-              "show sb around 带某人参观"
+              "There are four people in my family. 我家有四口人。",
+              "be in Grade 7 上七年级",
+              "My hobbies are … 我的爱好是……",
+              "have sth. ready for sb. 为某人准备好某物"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《给 Wendy 的一封邮件》· 介绍自己和家人",
+        "title": "书面表达《给 Wendy 的一封邮件》· 介绍自己和家人写作讲义",
         "corePoints": [
-          "审题：文体是电子邮件（开头、结尾已给出）；人称以第一人称为主，时态以一般现在时为主；内容两部分：介绍自己 + 介绍家庭情况，可适当发挥（如欢迎、准备房间、带她参观）。",
-          "结构：开头（已给）→ 自我介绍（姓名、年龄、爱好）→ 家庭成员（人数、职业、性格、爱好）→ 欢迎与安排（房间、带她参观）→ 结尾（已给）。",
-          "高分句型：I’m ..., a 13-year-old student who loves ...；There are four people in my family: ...；My mother works as a doctor.；They are both friendly and enjoy cooking ...；I can show you around ... if you like.；We’re all excited to meet you!",
-          "范文亮点：用同位语 + who 从句把自我介绍合成一句；冒号列举家庭成员；both、enjoy doing、work as 等表达丰富；结尾的期待呼应开头的 glad。",
-          "常见错误：第三人称单数漏 -s（My sister likes drawing.）；my parents 后的 be 动词用 are；There be 与后面的名词保持一致。"
+          "审题：文体是写给寄宿生 Wendy 的电子邮件，开头（Dear Wendy, … Let me tell you something about my family and me.）和结尾（Yours, / Li Hua）已给出，照抄且不计入词数；人称以第一人称为主，时态用一般现在时；两个要点：介绍自己 + 介绍家庭情况，可适当发挥（如房间已备好、盼望见面）。",
+          "结构：开头（已给）→ 介绍自己（I'm Li Hua. → 年龄、年级 → 性格 → 爱好）→ 介绍家人（There are four people in my family: … → 父母职业 → 弟弟的年龄和爱好）→ 欢迎（We have a nice room ready for you. We can't wait to see you!）→ 落款（已给）。",
+          "范文要点句：I'm 12 years old and I'm in Grade 7.；My hobbies are reading and playing ping-pong.；There are four people in my family: my parents, my little brother and me.；My father is a doctor, and my mother is an English teacher.；He is cute and likes playing with toy cars.",
+          "高分细节：There are（不是 There have）；12 years old（years 用复数）；a doctor / an English teacher（冠词别漏、a 与 an 别混）；He likes playing（三单加 -s，like 后接 doing）。",
+          "介绍家人“先总后分”：先用 There be 一句说清人数和成员，再一个一个说；说到某个人时，第二句改用代词 He / She 接着写，行文更连贯。"
         ],
         "vocabulary": [
-          "be glad that 很高兴……",
-          "live with 和……住在一起",
-          "13-year-old 13 岁的",
-          "parents 父母",
-          "younger sister 妹妹",
-          "work as 担任；做……工作",
+          "... years old ……岁",
+          "be in Grade 7 上七年级",
           "friendly 友好的",
-          "enjoy doing 喜欢做某事",
-          "Chinese dishes 中国菜",
-          "spare room 空房间",
-          "show sb around 带某人参观",
-          "be excited to do 对做某事感到兴奋"
+          "make friends 交朋友",
+          "hobby 爱好（复数 hobbies）",
+          "play ping-pong 打乒乓球",
+          "parents 父母",
+          "little brother 弟弟",
+          "doctor 医生",
+          "an English teacher 一名英语老师",
+          "cute 可爱的",
+          "like doing 喜欢做某事",
+          "play with 玩（某物）",
+          "have sth. ready for sb. 为某人准备好某物",
+          "can't wait to do 迫不及待地做某事"
         ],
-        "tips": "80 词左右，不含已给出的开头和结尾。七年级上册写作重在句子正确：先保证主谓一致、be 动词和第三人称单数正确，再加 1—2 个亮点句。"
+        "tips": "80 词左右（72–88 词），开头和结尾不计入，本范文正文 80 词。七年级上册写作先保证句子正确：be 动词、There are、三单 likes、冠词 a / an；再用 and、so 把短句连起来，加一两句欢迎的话，就是一篇满分邮件。"
       }
     }
   ]

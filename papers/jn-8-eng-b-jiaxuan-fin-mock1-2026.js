@@ -6113,21 +6113,376 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头和结尾已给出，不计入总词数）",
       "passage": "假定你是李华，你在网上得知会展中心将在 7 月举办一场国际文化博览会，正在招募英语志愿者。请你给会展中心负责外事工作的 Mr. White 写一封英文自荐信，内容包括：1. 擅长英语；2. 善于沟通；3. 有相关经历。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：博览会 exposition；申请 apply to\n开头已给出：Dear Mr. White, I'm writing to apply to be a volunteer for the coming exposition. ...... 结尾已给出：I'm looking forward to your reply. Yours, Li Hua",
-      "modelEssay": "Dear Mr. White,\n    I'm writing to apply to be a volunteer for the coming exposition.\n    I'm a middle school student and will graduate this June. I like English and I learn it quite well. I won first prize in the school English speech competition held last year. Besides, I'm outgoing, helpful and good at communicating with others. Last summer, I worked as a volunteer in a museum. I helped the foreign visitors to know more about China and learn a lot about Chinese culture, such as Chinese art, music and so on. I did a good job.\n    If I get the chance, I promise I will offer the best service. Wish the international culture exposition a great success. I'm looking forward to your reply.\nYours,\nLi Hua",
+      "modelEssay": "Dear Mr. White,\n    I'm writing to apply to be a volunteer for the coming exposition.\n    First, I'm good at English. I have learned it for eight years and can speak it fluently. Last year, I won first prize in an English speech competition.\n    Second, I'm outgoing and good at communicating with others. When I talk with people, I always listen carefully and express my ideas clearly.\n    What's more, I have some related experience. Last summer, I worked as a volunteer guide in a museum for two weeks. I showed foreign visitors around and introduced Chinese culture to them in English. Many of them thanked me for my help.\n    I'm sure I can do the job well if I get the chance. I'm looking forward to your reply.\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 自荐信：申请当国际文化博览会的英语志愿者。本质是用事实证明“我能胜任”——英语好、会沟通、有经验",
+          "audience": "会展中心负责外事工作的 Mr. White。他要挑选能用英语接待外国来宾的志愿者，所以每一项能力都要有事实支撑，才能说服他",
+          "person": "第一人称 I（介绍自己的能力和经历）；对收信人说话用 your（your reply）",
+          "tense": "说现在的能力用一般现在时（I'm good at …, I always listen …）；“学了八年英语”用现在完成时（have learned … for eight years）；讲去年的获奖和去年夏天的志愿经历用一般过去时（won, worked, showed, introduced, thanked）；结尾表信心用一般现在时 + if 条件句（I'm sure I can … if I get …）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。开头（Dear Mr. White, / I'm writing to apply to be a volunteer for the coming exposition.）和结尾（I'm looking forward to your reply. / Yours, / Li Hua）已给出，不计入总词数：正文 106 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Mr. White,",
+            "I'm writing to apply to be a volunteer for the coming exposition.",
+            "I'm looking forward to your reply.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 擅长英语：亮出能力 + 学习年限和水平 + 获奖证明",
+              "quote": [
+                "First, I'm good at English.",
+                "I have learned it for eight years and can speak it fluently.",
+                "Last year, I won first prize in an English speech competition."
+              ]
+            },
+            {
+              "point": "要点 2 · 善于沟通：性格外向、善于沟通 + 具体表现（认真倾听、清楚表达）",
+              "quote": [
+                "Second, I'm outgoing and good at communicating with others.",
+                "When I talk with people, I always listen carefully and express my ideas clearly."
+              ]
+            },
+            {
+              "point": "要点 3 · 有相关经历：去年夏天当博物馆志愿讲解员，用英语向外国游客介绍中国文化",
+              "quote": [
+                "What's more, I have some related experience.",
+                "Last summer, I worked as a volunteer guide in a museum for two weeks.",
+                "I showed foreign visitors around and introduced Chinese culture to them in English.",
+                "Many of them thanked me for my help."
+              ]
+            },
+            {
+              "point": "结尾 · 表达信心（后接已给出的结尾句）",
+              "quote": "I'm sure I can do the job well if I get the chance."
+            }
+          ],
+          "notes": [
+            "开头句和结尾句都已给出，且不计入词数。正文写在两句之间：三个要点各成一段，用 First / Second / What's more 标出顺序，最后一句表达信心，再接已给出的 I'm looking forward to your reply.",
+            "三个要点都是“能力 / 经历”，光说不够，要有证据：擅长英语 → 学了多久、说得怎样、获过什么奖；善于沟通 → 交谈时具体怎么做；相关经历 → 什么时候、在哪儿、做了什么、结果如何。",
+            "“相关经历”要真正相关：与“英语 + 外国来宾 + 文化”有关的志愿经历最有说服力，比如在博物馆用英语给外国游客介绍中国文化。",
+            "参考词汇：exposition（博览会）在开头句中已经用到；apply to（申请）的用法是 apply to do / apply to be，正文不必再重复。",
+            "不得出现真实的人名、校名：博物馆、比赛都不写具体名称；写信人就是 Li Hua，身份信息要符合八年级学生的实际。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "开头（已给出）",
+            "content": "Dear Mr. White, / I'm writing to apply to be a volunteer for the coming exposition.",
+            "purpose": "称呼 + 写信目的，照抄，单独成段。"
+          },
+          {
+            "part": "第 2 段 · 要点 1：擅长英语（3 句，约 28 词）",
+            "content": "First 亮出能力 → 现在完成时说学了八年、能流利地说 → 去年英语演讲比赛获一等奖。",
+            "purpose": "先观点、后证据，用年限和获奖两个事实证明“英语好”。"
+          },
+          {
+            "part": "第 3 段 · 要点 2：善于沟通（2 句，约 23 词）",
+            "content": "Second 概括（outgoing, good at communicating）→ When 从句写具体表现（认真倾听、清楚表达）。",
+            "purpose": "把“善于沟通”落到具体行为上，避免空喊口号。"
+          },
+          {
+            "part": "第 4 段 · 要点 3：相关经历（4 句，约 42 词）",
+            "content": "What's more 引出 → 时间、地点、身份（去年夏天、博物馆、志愿讲解员）→ 具体做了什么（带外国游客参观、用英语介绍中国文化）→ 结果（很多人感谢我）。",
+            "purpose": "经历与博览会的工作高度相似，是最有说服力的一段，所以写得最详细。"
+          },
+          {
+            "part": "第 5 段 · 结尾（自写 1 句 + 已给出 1 句）",
+            "content": "I'm sure I can do the job well if I get the chance. + I'm looking forward to your reply.",
+            "purpose": "表达信心，自然接上给出的结尾；落款 Yours, / Li Hua 照抄。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接上开头，第一段亮出第一项优势：擅长英语",
+            "detail": "开头句已经说明了“我要申请当志愿者”，正文直接进入“我为什么合适”。三个要点各写一段，用 First 开始第一段，先用一句短句亮出观点：I'm good at English.（be good at + 名词）。短句开头，观点鲜明，阅卷老师一眼就能找到要点 1。",
+            "write": "First, I'm good at English.",
+            "why": "观点句短而清楚，要点一目了然；First 为后面的 Second、What's more 搭好框架。"
+          },
+          {
+            "title": "用两个事实证明“英语好”：学习年限 + 比赛获奖",
+            "detail": "只说 I'm good at English. 太单薄，要拿出证据。第一个事实：学了多久、水平怎样——“学了八年（到现在还在学）”用现在完成时 have learned … for eight years（for + 时间段），并列谓语 can speak it fluently 说明能流利交流；it 指 English，避免重复。第二个事实：获奖——Last year 是过去的时间，用一般过去时 won（win-won-won）；win first prize 获得一等奖。",
+            "write": [
+              "I have learned it for eight years and can speak it fluently.",
+              "Last year, I won first prize in an English speech competition."
+            ],
+            "why": "“观点 + 两个证据”，说服力强；现在完成时和一般过去时各用其所，时态准确。"
+          },
+          {
+            "title": "要点 2：善于沟通——先概括，再写具体怎么做",
+            "detail": "用 Second 开启第二段。先概括：I'm outgoing and good at communicating with others.（at 后接动名词 communicating；communicate with sb. 与某人沟通）。再用 When 引导的时间状语从句写具体表现：When I talk with people, I always listen carefully and express my ideas clearly. 沟通 = 会听 + 会说，两个并列谓语 listen carefully 和 express my ideas clearly 正好说全；副词 carefully、clearly 修饰动词。",
+            "write": [
+              "Second, I'm outgoing and good at communicating with others.",
+              "When I talk with people, I always listen carefully and express my ideas clearly."
+            ],
+            "why": "把“善于沟通”落到“认真听、说清楚”两个具体行为上，比空说 I'm good at communicating. 更可信；when 从句也让句式有变化。"
+          },
+          {
+            "title": "要点 3：用 What's more 引出相关经历，交代时间、地点、身份",
+            "detail": "What's more（而且、此外）比再用 Third 更自然，也有递进的意味。先用 I have some related experience. 一句点题（related 相关的，正对题目的“相关经历”；experience 表“经验”时不可数）。接着交代经历的基本信息：Last summer（时间）, I worked as a volunteer guide（身份，work as 担任）in a museum（地点）for two weeks（时长）。讲过去的事，用一般过去时 worked。",
+            "write": [
+              "What's more, I have some related experience.",
+              "Last summer, I worked as a volunteer guide in a museum for two weeks."
+            ],
+            "why": "先点题再展开，阅卷老师立刻知道这是要点 3；时间、地点、身份三要素齐全，经历显得真实。"
+          },
+          {
+            "title": "写清做了什么、结果怎样——让经历和博览会的工作对上号",
+            "detail": "这一句是全文最有说服力的地方：I showed foreign visitors around（show sb. around 带某人参观）and introduced Chinese culture to them in English（introduce sth. to sb. 向某人介绍某事物）。“外国游客 + 用英语 + 介绍中国文化”，正是国际文化博览会英语志愿者要做的事。最后用结果收束：Many of them thanked me for my help.（thank sb. for sth.）。",
+            "write": [
+              "I showed foreign visitors around and introduced Chinese culture to them in English.",
+              "Many of them thanked me for my help."
+            ],
+            "why": "经历和应聘岗位高度对应，再加上一个结果，Mr. White 读到这里就会相信你能胜任；短语 show sb. around、introduce sth. to sb.、thank sb. for sth. 都用得准确。"
+          },
+          {
+            "title": "结尾表达信心，接上已给出的结尾",
+            "detail": "最后一段先自写一句表达信心：I'm sure I can do the job well if I get the chance.（be sure 确信；if 条件状语从句用一般现在时 get）。然后照抄已给出的 I'm looking forward to your reply.，以及落款 Yours, / Li Hua。两句放在同一段，语意连贯：先表信心，再盼回复。",
+            "write": "I'm sure I can do the job well if I get the chance.",
+            "why": "自荐信以“信心 + 期待”收尾，礼貌得体；自写句和给出的结尾句自然衔接。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 三个要点是否各有一段、都有事实支撑（英语：八年 + 一等奖；沟通：倾听 + 表达；经历：博物馆志愿讲解员）；② 时态：have learned … for eight years，won、worked、showed、introduced、thanked；③ 搭配：be good at doing、communicate with、show sb. around、introduce sth. to sb.、thank sb. for sth.；④ 博物馆、比赛没有写具体名称，没有真实人名、校名；⑤ 正文 106 词（开头、结尾不计入），在 90–110 词之间。",
+            "why": "自荐信最怕“只有口号没有证据”和时态混乱，最后逐项核对，确保第一档。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，句式有变化；上下文连贯；格式和语气得体，达到写作目的。本文三个要点各成一段，每段都“观点 + 事实”，语言没有错误。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 擅长英语：I'm good at English. + 学了八年、能流利地说 + 英语演讲比赛一等奖；要点 2 善于沟通：outgoing and good at communicating with others + 认真倾听、清楚表达；要点 3 相关经历：去年夏天在博物馆当志愿讲解员，用英语向外国游客介绍中国文化。经历和国际文化博览会的工作高度对应，切题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "时态丰富而准确：一般现在时（I'm good at …）、现在完成时（have learned it for eight years）、一般过去时（won, worked, showed, introduced, thanked）。句式有变化：When 时间状语从句、if 条件状语从句、并列谓语（listen carefully and express my ideas clearly）。搭配地道：be good at doing、communicate with、work as、show sb. around、introduce sth. to sb.、thank sb. for sth.。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "First → Second → What's more 三段递进，每段开头一句点出要点，后面用事实展开；结尾 I'm sure … 自然接上给出的 I'm looking forward to your reply.。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头句、结尾句、落款与题目完全一致；全文语气谦和自信，符合写给外事负责人的正式自荐信。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 106 词（开头、结尾不计入），符合“100 词左右”；没有出现真实的人名、校名和具体场馆名称。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I good at English. / I'm good at speak English.",
+            "right": "I'm good at English. / I'm good at speaking English.",
+            "why": "be good at 不能漏掉 be 动词；at 是介词，后接名词或动名词。"
+          },
+          {
+            "wrong": "I have learned English since eight years.",
+            "right": "I have learned it for eight years.",
+            "why": "for + 时间段（for eight years），since + 时间点（since 2018）。"
+          },
+          {
+            "wrong": "Last year, I win first prize in an English speech competition.",
+            "right": "Last year, I won first prize in an English speech competition.",
+            "why": "Last year 表示过去，用一般过去时；win 的过去式是 won。"
+          },
+          {
+            "wrong": "I have some relative experience.",
+            "right": "I have some related experience.",
+            "why": "“相关的”是 related；relative 作名词是“亲戚”，作形容词是“相对的”。experience 表“经验”时不可数，不加 s。"
+          },
+          {
+            "wrong": "I introduced them Chinese culture.",
+            "right": "I introduced Chinese culture to them.",
+            "why": "introduce sth. to sb. 向某人介绍某事物，不能用双宾语 introduce sb. sth.。"
+          },
+          {
+            "wrong": "I'm good at English. I'm good at communicating. I have some experience.（三句就结束）",
+            "right": "每个要点后面都加事实：学了八年、获一等奖；认真倾听、清楚表达；博物馆志愿讲解员的经历",
+            "why": "只喊口号没有证据，内容单薄、字数也不够，达不到第一档“要点充分”的要求。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "apply to do sth.",
+            "pos": "phr.",
+            "zh": "申请做某事",
+            "note": "apply for + 名词",
+            "inEssay": "apply to be a volunteer",
+            "inEssayZh": "申请成为一名志愿者"
+          },
+          {
+            "w": "exposition",
+            "pos": "n.",
+            "zh": "博览会",
+            "note": "参考词汇；= expo",
+            "inEssay": "the coming exposition",
+            "inEssayZh": "即将举办的博览会"
+          },
+          {
+            "w": "be good at",
+            "pos": "phr.",
+            "zh": "擅长……",
+            "note": "后接名词或动名词",
+            "inEssay": "I'm good at English.",
+            "inEssayZh": "我擅长英语。"
+          },
+          {
+            "w": "fluently",
+            "pos": "adv.",
+            "zh": "流利地",
+            "note": "fluent adj. 流利的",
+            "inEssay": "speak it fluently",
+            "inEssayZh": "能流利地说英语"
+          },
+          {
+            "w": "win first prize",
+            "pos": "phr.",
+            "zh": "获得一等奖",
+            "note": "win-won-won",
+            "inEssay": "I won first prize",
+            "inEssayZh": "我获得了一等奖"
+          },
+          {
+            "w": "speech competition",
+            "pos": "phr.",
+            "zh": "演讲比赛",
+            "inEssay": "an English speech competition",
+            "inEssayZh": "一次英语演讲比赛"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的；开朗的",
+            "inEssay": "I'm outgoing",
+            "inEssayZh": "我性格外向"
+          },
+          {
+            "w": "communicate with sb.",
+            "pos": "phr.",
+            "zh": "与某人沟通、交流",
+            "note": "communication n. 沟通",
+            "inEssay": "good at communicating with others",
+            "inEssayZh": "善于与人沟通"
+          },
+          {
+            "w": "express",
+            "pos": "v.",
+            "zh": "表达",
+            "note": "express oneself 表达自己的想法",
+            "inEssay": "express my ideas clearly",
+            "inEssayZh": "清楚地表达我的想法"
+          },
+          {
+            "w": "what's more",
+            "pos": "phr.",
+            "zh": "而且；此外",
+            "note": "= besides，表递进",
+            "inEssay": "What's more,",
+            "inEssayZh": "此外，"
+          },
+          {
+            "w": "related",
+            "pos": "adj.",
+            "zh": "相关的",
+            "note": "be related to 与……有关",
+            "inEssay": "some related experience",
+            "inEssayZh": "一些相关的经验"
+          },
+          {
+            "w": "work as",
+            "pos": "phr.",
+            "zh": "担任；以……身份工作",
+            "inEssay": "worked as a volunteer guide",
+            "inEssayZh": "当志愿讲解员"
+          },
+          {
+            "w": "show sb. around",
+            "pos": "phr.",
+            "zh": "带某人参观",
+            "inEssay": "showed foreign visitors around",
+            "inEssayZh": "带外国游客参观"
+          },
+          {
+            "w": "introduce sth. to sb.",
+            "pos": "phr.",
+            "zh": "向某人介绍某事物",
+            "inEssay": "introduced Chinese culture to them",
+            "inEssayZh": "向他们介绍中国文化"
+          },
+          {
+            "w": "thank sb. for sth.",
+            "pos": "phr.",
+            "zh": "因某事感谢某人",
+            "inEssay": "thanked me for my help",
+            "inEssayZh": "感谢我的帮助"
+          },
+          {
+            "w": "be sure",
+            "pos": "phr.",
+            "zh": "确信；肯定",
+            "note": "I'm sure (that) + 从句",
+            "inEssay": "I'm sure I can do the job well",
+            "inEssayZh": "我相信自己能把这份工作做好"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I have learned it for eight years and can speak it fluently.",
+            "zh": "我已经学了八年英语，能说一口流利的英语。",
+            "pattern": "I have done … for + 时间段 and can …",
+            "note": "现在完成时 + for 说明“做了多久”，再用 can 说明“达到什么水平”，证明能力很有力。迁移：I have played the piano for five years and can play many songs."
+          },
+          {
+            "en": "Second, I'm outgoing and good at communicating with others.",
+            "zh": "第二，我性格外向，善于与人沟通。",
+            "pattern": "I'm + adj. and good at doing …",
+            "note": "形容性格 + 擅长做某事，介绍能力的常用句。迁移：I'm patient and good at looking after children."
+          },
+          {
+            "en": "When I talk with people, I always listen carefully and express my ideas clearly.",
+            "zh": "和别人交谈时，我总是认真倾听，并清楚地表达自己的想法。",
+            "pattern": "When I …, I always do A and do B.",
+            "note": "用 when 从句把抽象的能力变成具体的行为。迁移：When my classmates have problems, I always listen to them and try to help."
+          },
+          {
+            "en": "I showed foreign visitors around and introduced Chinese culture to them in English.",
+            "zh": "我带外国游客参观，并用英语向他们介绍中国文化。",
+            "pattern": "show sb. around + introduce sth. to sb.",
+            "note": "写志愿、导游类经历的高频句。迁移：I showed my new classmate around and introduced our school to him."
+          },
+          {
+            "en": "I'm sure I can do the job well if I get the chance.",
+            "zh": "如果能得到这个机会，我相信自己一定能把这份工作做好。",
+            "pattern": "I'm sure I can … if I get the chance.",
+            "note": "自荐信、申请信结尾表决心的万能句。迁移：I'm sure I can be a good helper if I get the chance."
+          }
+        ],
+        "officialNote": "原参考范文写到 will graduate this June（今年六月毕业），与八年级学生的身份不符；Wish the international culture exposition a great success. 一句缺少主语。本范文三个要点各成一段，每段都用事实支撑，正文 106 词（开头、结尾不计入）。",
+        "wordCount": "正文 106 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "en": "Dear Mr. White,",
-          "zh": "亲爱的 White 先生：",
+          "zh": "尊敬的怀特先生：",
           "words": []
         },
         {
           "para": 2,
           "en": "I'm writing to apply to be a volunteer for the coming exposition.",
-          "zh": "我写信是想申请成为即将举办的博览会的志愿者。",
+          "zh": "我写信是想申请成为即将举办的博览会的一名志愿者。",
           "words": [
             {
-              "w": "apply to do sth",
+              "w": "apply to do sth.",
               "pos": "phr.",
               "zh": "申请做某事"
             },
@@ -6150,42 +6505,42 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I'm a middle school student and will graduate this June.",
-          "zh": "我是一名中学生，今年六月就要毕业了。",
+          "en": "First, I'm good at English.",
+          "zh": "第一，我擅长英语。",
           "words": [
             {
-              "w": "middle school",
+              "w": "be good at",
               "pos": "phr.",
-              "zh": "中学"
+              "zh": "擅长……"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I have learned it for eight years and can speak it fluently.",
+          "zh": "我已经学了八年英语，能说一口流利的英语。",
+          "words": [
+            {
+              "w": "for + 时间段",
+              "pos": "phr.",
+              "zh": "（持续）……之久，常与现在完成时连用"
             },
             {
-              "w": "graduate",
-              "pos": "v.",
-              "zh": "毕业"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I like English and I learn it quite well.",
-          "zh": "我喜欢英语，而且学得相当好。",
-          "words": [
-            {
-              "w": "quite",
+              "w": "fluently",
               "pos": "adv.",
-              "zh": "相当；十分"
+              "zh": "流利地"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I won first prize in the school English speech competition held last year.",
-          "zh": "在去年举办的学校英语演讲比赛中，我获得了一等奖。",
+          "en": "Last year, I won first prize in an English speech competition.",
+          "zh": "去年，我在一次英语演讲比赛中获得了一等奖。",
           "words": [
             {
               "w": "win first prize",
               "pos": "phr.",
-              "zh": "获得一等奖"
+              "zh": "获得一等奖（win-won-won）"
             },
             {
               "w": "speech",
@@ -6196,55 +6551,84 @@ window.JINAN_PAPERS.push({
               "w": "competition",
               "pos": "n.",
               "zh": "比赛；竞赛"
-            },
-            {
-              "w": "hold",
-              "pos": "v.",
-              "zh": "举办（hold-held-held）"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Besides, I'm outgoing, helpful and good at communicating with others.",
-          "zh": "此外，我性格外向，乐于助人，善于与人沟通。",
+          "para": 4,
+          "en": "Second, I'm outgoing and good at communicating with others.",
+          "zh": "第二，我性格外向，善于与人沟通。",
           "words": [
-            {
-              "w": "besides",
-              "pos": "adv.",
-              "zh": "此外"
-            },
             {
               "w": "outgoing",
               "pos": "adj.",
-              "zh": "外向的"
+              "zh": "外向的；开朗的"
             },
             {
-              "w": "helpful",
-              "pos": "adj.",
-              "zh": "乐于助人的"
-            },
-            {
-              "w": "be good at",
+              "w": "communicate with sb.",
               "pos": "phr.",
-              "zh": "擅长"
-            },
-            {
-              "w": "communicate with",
-              "pos": "phr.",
-              "zh": "与……交流"
+              "zh": "与某人沟通、交流"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Last summer, I worked as a volunteer in a museum.",
-          "zh": "去年夏天，我在一家博物馆做过志愿者。",
+          "para": 4,
+          "en": "When I talk with people, I always listen carefully and express my ideas clearly.",
+          "zh": "和别人交谈时，我总是认真倾听，并清楚地表达自己的想法。",
+          "words": [
+            {
+              "w": "listen carefully",
+              "pos": "phr.",
+              "zh": "认真地听"
+            },
+            {
+              "w": "express",
+              "pos": "v.",
+              "zh": "表达"
+            },
+            {
+              "w": "clearly",
+              "pos": "adv.",
+              "zh": "清楚地"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "What's more, I have some related experience.",
+          "zh": "此外，我还有一些相关的经验。",
+          "words": [
+            {
+              "w": "what's more",
+              "pos": "phr.",
+              "zh": "而且；此外"
+            },
+            {
+              "w": "related",
+              "pos": "adj.",
+              "zh": "相关的"
+            },
+            {
+              "w": "experience",
+              "pos": "n.",
+              "zh": "经验（不可数）；经历（可数）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Last summer, I worked as a volunteer guide in a museum for two weeks.",
+          "zh": "去年夏天，我在一家博物馆当了两周的志愿讲解员。",
           "words": [
             {
               "w": "work as",
               "pos": "phr.",
-              "zh": "担任；做……工作"
+              "zh": "担任；以……身份工作"
+            },
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "导游；讲解员"
             },
             {
               "w": "museum",
@@ -6254,14 +6638,14 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "I helped the foreign visitors to know more about China and learn a lot about Chinese culture, such as Chinese art, music and so on.",
-          "zh": "我帮助外国游客更多地了解中国，学到很多关于中国文化的知识，比如中国的艺术、音乐等等。",
+          "para": 5,
+          "en": "I showed foreign visitors around and introduced Chinese culture to them in English.",
+          "zh": "我带外国游客参观，并用英语向他们介绍中国文化。",
           "words": [
             {
-              "w": "help sb. (to) do sth",
+              "w": "show sb. around",
               "pos": "phr.",
-              "zh": "帮助某人做某事"
+              "zh": "带某人参观"
             },
             {
               "w": "foreign",
@@ -6271,83 +6655,51 @@ window.JINAN_PAPERS.push({
             {
               "w": "visitor",
               "pos": "n.",
-              "zh": "游客；参观者"
+              "zh": "参观者；游客"
             },
             {
-              "w": "such as",
+              "w": "introduce sth. to sb.",
               "pos": "phr.",
-              "zh": "例如"
+              "zh": "向某人介绍某事物"
             },
             {
-              "w": "and so on",
-              "pos": "phr.",
-              "zh": "等等"
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "I did a good job.",
-          "zh": "我做得很好。",
+          "para": 5,
+          "en": "Many of them thanked me for my help.",
+          "zh": "他们中很多人都感谢了我的帮助。",
           "words": [
             {
-              "w": "do a good job",
+              "w": "thank sb. for sth.",
               "pos": "phr.",
-              "zh": "干得好"
+              "zh": "因某事感谢某人"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "If I get the chance, I promise I will offer the best service.",
-          "zh": "如果我能得到这次机会，我保证会提供最好的服务。",
+          "para": 6,
+          "en": "I'm sure I can do the job well if I get the chance.",
+          "zh": "如果能得到这个机会，我相信自己一定能把这份工作做好。",
           "words": [
+            {
+              "w": "be sure",
+              "pos": "phr.",
+              "zh": "确信；肯定"
+            },
             {
               "w": "chance",
               "pos": "n.",
               "zh": "机会"
-            },
-            {
-              "w": "promise",
-              "pos": "v.",
-              "zh": "保证；承诺"
-            },
-            {
-              "w": "offer",
-              "pos": "v.",
-              "zh": "提供"
-            },
-            {
-              "w": "service",
-              "pos": "n.",
-              "zh": "服务"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Wish the international culture exposition a great success.",
-          "zh": "预祝国际文化博览会取得圆满成功。",
-          "words": [
-            {
-              "w": "wish sb./sth. sth.",
-              "pos": "phr.",
-              "zh": "祝愿……"
-            },
-            {
-              "w": "international",
-              "pos": "adj.",
-              "zh": "国际的"
-            },
-            {
-              "w": "success",
-              "pos": "n.",
-              "zh": "成功"
-            }
-          ]
-        },
-        {
-          "para": 4,
+          "para": 6,
           "en": "I'm looking forward to your reply.",
           "zh": "期待您的回复。",
           "words": [
@@ -6359,18 +6711,18 @@ window.JINAN_PAPERS.push({
             {
               "w": "reply",
               "pos": "n.",
-              "zh": "回复；答复"
+              "zh": "回复；回信"
             }
           ]
         },
         {
-          "para": 5,
+          "para": 7,
           "en": "Yours,",
-          "zh": "您真诚的，",
+          "zh": "此致敬礼！",
           "words": []
         },
         {
-          "para": 5,
+          "para": 8,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -6380,35 +6732,39 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "假定你是李华，你在网上得知会展中心将在 7 月举办一场国际文化博览会，正在招募英语志愿者。请你给会展中心负责外事工作的 Mr. White 写一封英文自荐信，内容包括：1. 擅长英语；2. 善于沟通；3. 有相关经历。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：博览会 exposition；申请 apply to\n开头已给出：Dear Mr. White, I'm writing to apply to be a volunteer for the coming exposition. ...... 结尾已给出：I'm looking forward to your reply. Yours, Li Hua",
-          "answer": "Dear Mr. White,\n    I'm writing to apply to be a volunteer for the coming exposition.\n    I'm a middle school student and will graduate this June. I like English and I learn it quite well. I won first prize in the school English speech competition held last year. Besides, I'm outgoing, helpful and good at communicating with others. Last summer, I worked as a volunteer in a museum. I helped the foreign visitors to know more about China and learn a lot about Chinese culture, such as Chinese art, music and so on. I did a good job.\n    If I get the chance, I promise I will offer the best service. Wish the international culture exposition a great success. I'm looking forward to your reply.\nYours,\nLi Hua",
+          "answer": "Dear Mr. White,\n    I'm writing to apply to be a volunteer for the coming exposition.\n    First, I'm good at English. I have learned it for eight years and can speak it fluently. Last year, I won first prize in an English speech competition.\n    Second, I'm outgoing and good at communicating with others. When I talk with people, I always listen carefully and express my ideas clearly.\n    What's more, I have some related experience. Last summer, I worked as a volunteer guide in a museum for two weeks. I showed foreign visitors around and introduced Chinese culture to them in English. Many of them thanked me for my help.\n    I'm sure I can do the job well if I get the chance. I'm looking forward to your reply.\nYours,\nLi Hua",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《志愿者自荐信》· 审题、结构与高分句型",
+        "title": "书面表达《博览会英语志愿者自荐信》满分攻略",
         "corePoints": [
-          "审题：文体是自荐信（申请信），写给负责外事工作的 Mr. White；以第一人称 I 为主，介绍自己用一般现在时，讲过去的经历用一般过去时。三个要点缺一不可：① 擅长英语；② 善于沟通；③ 有相关经历。",
-          "结构：开头（已给出，说明写信目的）→ 主体（个人情况 + 英语能力 + 沟通能力 + 志愿经历，用 Besides、Last summer 等衔接）→ 结尾（表决心、送祝愿，接已给出的 I'm looking forward to your reply.）。",
-          "范文亮点：用获奖事实证明英语好（won first prize in the school English speech competition held last year）；一句话写全性格优势（outgoing, helpful and good at communicating with others）；用去年夏天在博物馆做志愿者的经历回应要点 3，并用 such as ... and so on 补充细节。",
-          "高分句型：I'm writing to apply to be ... / I'm good at communicating with others. / Besides, ... / I worked as a volunteer in ... / If I get the chance, I promise I will ... / I'm looking forward to your reply.",
-          "注意：开头和结尾已给出，不计入词数，主体部分控制在 100 词左右；文中不得出现真实的姓名、校名，落款用 Li Hua。"
+          "审题：自荐信（书信格式），写给会展中心负责外事工作的 Mr. White；开头 I'm writing to apply to be a volunteer for the coming exposition. 和结尾 I'm looking forward to your reply. 已给出，不计入词数；第一人称。",
+          "三个要点各成一段，每段“观点 + 事实”：① 擅长英语（I have learned it for eight years and can speak it fluently. / Last year, I won first prize in an English speech competition.）；② 善于沟通（When I talk with people, I always listen carefully and express my ideas clearly.）；③ 相关经历（Last summer, I worked as a volunteer guide in a museum … I showed foreign visitors around and introduced Chinese culture to them in English.）。",
+          "结构：First → Second → What's more 三段递进 → 结尾 I'm sure I can do the job well if I get the chance. 再接给出的结尾句。",
+          "时态：现在的能力用一般现在时；“学了八年”用现在完成时 + for；去年的获奖、去年夏天的经历用一般过去时（won, worked, showed, introduced, thanked）。",
+          "易错点：be good at doing；for + 时间段 / since + 时间点；related experience（不是 relative）；introduce sth. to sb.；thank sb. for sth.。"
         ],
         "vocabulary": [
-          "apply to do 申请做",
-          "volunteer 志愿者",
           "exposition 博览会",
-          "graduate 毕业",
-          "speech competition 演讲比赛",
+          "apply to do 申请做某事",
+          "be good at 擅长",
+          "fluently 流利地",
           "win first prize 获得一等奖",
+          "speech competition 演讲比赛",
           "outgoing 外向的",
-          "helpful 乐于助人的",
-          "communicate with 与……交流",
-          "foreign visitors 外国游客",
-          "offer the best service 提供最好的服务",
-          "look forward to 期待",
-          "reply 回复"
+          "communicate with 与……沟通",
+          "express 表达",
+          "what's more 此外",
+          "related 相关的",
+          "experience 经验；经历",
+          "work as 担任",
+          "show sb. around 带某人参观",
+          "introduce sth. to sb. 向某人介绍某事物",
+          "thank sb. for sth. 因某事感谢某人",
+          "be sure 确信"
         ],
-        "tips": "自荐信要“用事实说话”：每个要点最好配一个具体的例子（比赛获奖、志愿经历），比只说“I'm good at English”更有说服力；结尾表决心（I promise ...）能给阅卷老师留下好印象。"
+        "tips": "自荐信最怕只喊口号：每说一项能力，都要跟一个事实（多久、获奖、具体做法、具体经历）。本范文正文 106 词（开头、结尾不计入），符合“100 词左右”。博物馆、比赛都不写具体名称，不出现真实人名、校名。"
       }
     }
   ]

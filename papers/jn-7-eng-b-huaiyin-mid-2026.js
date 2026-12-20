@@ -4791,7 +4791,380 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头、结尾已给出，不计入总词数）",
       "passage": "刘教授将要来你校做一场关于如何选择经典阅读的讲座。假如你是学生会主席，请发表一份告全体同学书。内容包括：\n1. 讲座时间：五月十五日下午2:00-4:00\n2. 讲座地点：学校礼堂\n3. 听讲座时同学们需要遵守的规则（至少四条）\n4. 读经典的好处并倡议同学们多读经典作品\n注意：1. 词数100左右，开头、结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear students,\nWe are very excited that Professor Liu will come to our school to give a lecture (讲座) on how to choose classic (经典的) reading.\n____________________________________________________\nThe Students' Union",
-      "modelEssay": "Dear students,\nWe are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading. It will be held in our school hall from 2:00 p.m. to 4:00 p.m. on May 15th.\nTo make the lecture enjoyable for everyone, please follow these rules. First, arrive on time and don't be late. Second, keep quiet and listen carefully during the lecture. Third, turn off your mobile phones so we won't disturb others. Fourth, don't eat, drink, or litter in the hall—please keep it clean.\nReading classics opens our minds, improves our writing skills, and helps us learn wisdom from history. Let's pick up great books and enjoy reading together!\nThe Students' Union",
+      "modelEssay": "Dear students,\n    We are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading. The lecture will be from 2:00 p.m. to 4:00 p.m. on May 15th in our school hall. Everyone is welcome!\n    Here are some rules for the lecture. First, we must arrive on time. Second, we must keep quiet and listen carefully. Third, we can't use mobile phones in the hall. Fourth, we can't eat or drink there, and we have to keep the hall clean.\n    Classic books are like wise teachers. They can open our minds, improve our writing and teach us how to be better people. Let's read more classics and make good books our friends!\nThe Students' Union",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 告全体同学书（通知 + 倡议）：以学生会的名义发布，本质是“通知讲座安排 + 宣布听讲规则 + 倡议多读经典”三件事",
+          "audience": "全体同学。学生会主席发布这封信，目的是让大家知道讲座的时间、地点和纪律要求，并号召大家多读经典",
+          "person": "以学生会身份对同学说话：规则用 we must / we can't / we have to（把自己也包括在内，语气平等）；倡议用 Let's …；讲经典书籍时用第三人称 they",
+          "tense": "讲座安排用一般将来时（will come, will be）；规则用一般现在时 + 情态动词（must, can't, have to）；读经典的好处用一般现在时（are, can open）；倡议用 Let's + 动词原形",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。开头（Dear students, 和第一句）、结尾（The Students' Union）已给出，不计入总词数；本范文正文 101 词（这是网站计词器的结果，它把 2:00 p.m. 记作 4 个词；按“一个时间、一个 p.m. 各算一词”的人工习惯计也有 97 词，都在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear students,",
+            "We are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading.",
+            "The Students' Union"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 讲座时间：五月十五日下午 2:00–4:00",
+              "quote": "from 2:00 p.m. to 4:00 p.m. on May 15th"
+            },
+            {
+              "point": "要点 2 · 讲座地点：学校礼堂",
+              "quote": "in our school hall"
+            },
+            {
+              "point": "要点 3 · 听讲座时要遵守的规则（至少四条）",
+              "quote": [
+                "Here are some rules for the lecture.",
+                "First, we must arrive on time.",
+                "Second, we must keep quiet and listen carefully.",
+                "Third, we can't use mobile phones in the hall.",
+                "Fourth, we can't eat or drink there, and we have to keep the hall clean."
+              ]
+            },
+            {
+              "point": "要点 4（上）· 读经典的好处",
+              "quote": [
+                "Classic books are like wise teachers.",
+                "They can open our minds, improve our writing and teach us how to be better people."
+              ]
+            },
+            {
+              "point": "要点 4（下）· 倡议同学们多读经典作品",
+              "quote": "Let's read more classics and make good books our friends!"
+            }
+          ],
+          "notes": [
+            "开头给出的句子里有中文注释“(讲座)”“(经典的)”，抄写时去掉注释，只抄英文：… to give a lecture on how to choose classic reading.",
+            "时间、地点必须和题目完全一致：五月十五日 → on May 15th；下午 2:00–4:00 → from 2:00 p.m. to 4:00 p.m.；学校礼堂 → our school hall。数字写错就等于漏点。",
+            "规则“至少四条”：少一条就扣要点分。最稳妥的办法是用 First / Second / Third / Fourth 标号，一条一句，阅卷老师数得清清楚楚。",
+            "规则要贴合“听讲座”这个场景：准时、安静认真听、不用手机、不吃喝保持整洁——不要写成“上课不迟到”“按时交作业”之类与讲座无关的校规。",
+            "要点 4 有两层：先说读经典的好处，再发出倡议（Let's …）；只写好处不倡议、或只喊口号不说好处，都算没写全。",
+            "不得出现真实的人名、校名：题目给的 Professor Liu 照用即可，学校就说 our school。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "开头 · 称呼 + 第一句（已给出）",
+            "content": "Dear students, We are very excited that Professor Liu will come … 照抄（去掉中文注释）。",
+            "purpose": "交代讲座主题和主讲人，正文接着补时间地点。"
+          },
+          {
+            "part": "第 1 段后半 · 时间和地点（2 句，约 24 词）",
+            "content": "一句写清时间 + 地点 → Everyone is welcome!",
+            "purpose": "完成要点 1、2；紧接在给出的开头后面，信息集中，读者一眼看到。"
+          },
+          {
+            "part": "第 2 段 · 听讲规则（5 句，约 45 词）",
+            "content": "总起句 Here are some rules for the lecture. → First / Second / Third / Fourth 四条规则，每条一句。",
+            "purpose": "完成要点 3，这是全文最长的一段；序数词标号让“至少四条”一目了然。"
+          },
+          {
+            "part": "第 3 段 · 好处 + 倡议（3 句，约 32 词）",
+            "content": "比喻（经典像睿智的老师）→ 三个好处（开阔思维、提高写作、教我们做更好的人）→ Let's … 倡议。",
+            "purpose": "完成要点 4；先讲道理再号召，倡议才有说服力。"
+          },
+          {
+            "part": "落款（已给出）",
+            "content": "The Students' Union 照抄。",
+            "purpose": "以学生会名义发布，格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄开头，紧接着用一句话写清时间和地点",
+            "detail": "给出的开头只说了“谁来、讲什么”，正文第一句马上补上“什么时候、在哪里”。主语用 The lecture，讲座在将来举行，用一般将来时 will be；时间段用 from 2:00 p.m. to 4:00 p.m.（p.m. 表示下午），日期前用介词 on：on May 15th；地点 in our school hall。英语里时间状语的顺序一般是“小单位在前、大单位在后”：先钟点，再日期。",
+            "write": "The lecture will be from 2:00 p.m. to 4:00 p.m. on May 15th in our school hall.",
+            "why": "要点 1、2 在一句话里精准落地，数字与题目完全一致；from … to … 和 on + 日期是这类通知的必考细节。"
+          },
+          {
+            "title": "加一句欢迎，语气热情",
+            "detail": "通知时间地点之后，加一句简短的 Everyone is welcome!（欢迎大家参加！）。这是通知类文章常用的一句话，只有 3 个词，却让告全体同学书显得热情、有号召力，也自然地结束第一段。",
+            "write": "Everyone is welcome!",
+            "why": "适当增加细节，使行文连贯；感叹句让通知不再干巴巴。"
+          },
+          {
+            "title": "规则段先写总起句，再按序号一条一条列",
+            "detail": "第二段写要点 3。先用总起句 Here are some rules for the lecture.（下面是讲座的几条规则）告诉读者“接下来是规则”；rules 是复数，所以用 Here are。然后用 First / Second / Third / Fourth 四个序数词标号，每条一句，阅卷老师能清楚数出“四条”。",
+            "write": "Here are some rules for the lecture.",
+            "why": "总起句 + 序号是写“规则、建议、措施”类要点最清楚的结构，保证“至少四条”这一硬性要求一目了然。"
+          },
+          {
+            "title": "规则一、二：用 must 写“必须做的事”",
+            "detail": "七年级下册刚学过谈论规则的 must / can't / have to，这里正好用上。第一条：First, we must arrive on time.（必须准时到场）；第二条：Second, we must keep quiet and listen carefully.（保持安静、认真听讲）。must 是情态动词，后面直接跟动词原形，不加 to；keep quiet 是“保持安静”，listen carefully 用副词修饰动词。",
+            "write": [
+              "First, we must arrive on time.",
+              "Second, we must keep quiet and listen carefully."
+            ],
+            "why": "两条规则都是听讲座最重要的纪律，句子短而准确；主语用 we，学生会把自己也算在内，语气更平等。"
+          },
+          {
+            "title": "规则三、四：用 can't 写“不能做的事”，用 have to 补充要求",
+            "detail": "第三条：Third, we can't use mobile phones in the hall.（礼堂里不能用手机）；第四条：Fourth, we can't eat or drink there, and we have to keep the hall clean.——前半句说“不能吃喝”（否定句中并列用 or，不用 and），后半句用 have to 说“必须保持礼堂干净”。keep the hall clean 是“keep + 宾语 + 形容词”结构，clean 是形容词，不能写成 cleanly。there 指代上一句的 in the hall，避免重复。",
+            "write": [
+              "Third, we can't use mobile phones in the hall.",
+              "Fourth, we can't eat or drink there, and we have to keep the hall clean."
+            ],
+            "why": "must / can't / have to 三种表达交替使用，四条规则句式不单调；第四条用 and 连接一否一肯两个要求，信息丰富而紧凑。"
+          },
+          {
+            "title": "写读经典的好处：先打比方，再列三个好处",
+            "detail": "第三段写要点 4。先用一个比方点题：Classic books are like wise teachers.（经典书籍就像睿智的老师）——be like 是“像……”。接着用 They（= classic books）连写三个好处：open our minds（开阔思维）、improve our writing（提高写作水平）、teach us how to be better people（教我们如何成为更好的人）。三个动词短语并列，前两个用逗号隔开，最后一个前用 and；can 后面都用动词原形。",
+            "write": [
+              "Classic books are like wise teachers.",
+              "They can open our minds, improve our writing and teach us how to be better people."
+            ],
+            "why": "比喻 + 三个并列的好处，从知识到能力再到做人，层层递进，好处写得具体充分，不是空泛的“读书很好”。"
+          },
+          {
+            "title": "用 Let's … 发出倡议，结束全文",
+            "detail": "要点 4 的后半是“倡议”。倡议最常用、最有号召力的句型就是 Let's + 动词原形：Let's read more classics（让我们多读经典）。再加上 and make good books our friends（和好书交朋友），make + 宾语 + 名词表示“使……成为……”。用感叹号结尾，语气有感染力，后面接给出的落款 The Students' Union。",
+            "write": "Let's read more classics and make good books our friends!",
+            "why": "倡议明确落在“多读经典”上，与讲座主题首尾呼应；Let's 句型是倡议书的标准结尾。"
+          },
+          {
+            "title": "全文五项自查",
+            "detail": "交卷前逐项检查：① 四个要点是否齐全——时间、地点、至少四条规则、好处 + 倡议；② 时间地点是否和题目一致（from 2:00 p.m. to 4:00 p.m. on May 15th, in our school hall）；③ 情态动词 must / can't 和 have to 后面是否都是动词原形；④ 开头照抄时有没有去掉中文注释，落款 The Students' Union 有没有写；⑤ 正文 101 词，在 90–110 词之间。",
+            "why": "这类通知 + 倡议的作文，信息准确、要点齐全最重要，逐项核对才能保证不丢分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，包含所有内容要点；语言准确，使用较丰富的词汇和句型；行文连贯；格式和语气符合要求，达到写作目的。本文逐条做到，具体见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "时间（from 2:00 p.m. to 4:00 p.m. on May 15th）、地点（in our school hall）与题目完全一致；规则正好四条，用 First / Second / Third / Fourth 标号，全部贴合“听讲座”的场景；读经典的好处写了三点，最后用 Let's read more classics … 发出倡议。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法和拼写错误。七年级下册谈论规则的 must / can't / have to 全部用上且用对；还有 from … to …、Here are …、be like、teach sb. how to do sth.、keep + 宾语 + 形容词、make + 宾语 + 名词、Let's do 等句型，三个动词短语并列（open … improve … teach …）。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段分别对应“讲座安排—听讲规则—读经典的倡议”。规则段有总起句和序数词；好处段先比喻后展开，最后倡议；there 指代 in the hall、They 指代 Classic books，句与句之间衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头句、落款与题目一致（开头去掉了中文注释）。以学生会身份对全体同学说话，用 we must / we can't 把自己也包括在内，语气平等；Everyone is welcome! 和 Let's … 让通知热情、有号召力。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 101 词（不含已给出的开头和落款），正是“100 词左右”的中间值；没有出现真实人名和校名，只用题目给出的 Professor Liu；日期 May 15th、时间 2:00 p.m. 的书写规范。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "The lecture is at May 15th, 2:00 p.m. to 4:00 p.m.",
+            "right": "The lecture will be from 2:00 p.m. to 4:00 p.m. on May 15th.",
+            "why": "具体日期前用 on，不用 at；时间段用 from … to …；讲座还没举行，用一般将来时 will be。"
+          },
+          {
+            "wrong": "First, we must to arrive on time.",
+            "right": "First, we must arrive on time.",
+            "why": "must 是情态动词，后面直接跟动词原形，不加 to（have to 才带 to）。"
+          },
+          {
+            "wrong": "We can't eat and drink in the hall.",
+            "right": "We can't eat or drink in the hall.",
+            "why": "否定句中并列两个动作用 or 连接。"
+          },
+          {
+            "wrong": "We have to keep the hall cleanly.",
+            "right": "We have to keep the hall clean.",
+            "why": "keep + 宾语 + 形容词，表示“使……保持某种状态”，clean 是形容词，不能用副词 cleanly。"
+          },
+          {
+            "wrong": "Don't be late. Don't talk. Don't use phones.（只写三条）",
+            "right": "First … Second … Third … Fourth …（写满四条并标号）",
+            "why": "题目要求“至少四条”规则，少写一条就是漏点；标上序号能让阅卷老师一眼数清。"
+          },
+          {
+            "wrong": "Let's to read more classics.",
+            "right": "Let's read more classics.",
+            "why": "Let's 后面直接跟动词原形。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "give a lecture on ...",
+            "pos": "phr.",
+            "zh": "做关于……的讲座",
+            "note": "lecture n. 讲座；listen to a lecture 听讲座",
+            "inEssay": "give a lecture on how to choose classic reading",
+            "inEssayZh": "做一场关于如何选择经典读物的讲座"
+          },
+          {
+            "w": "from ... to ...",
+            "pos": "phr.",
+            "zh": "从……到……",
+            "note": "时间段：from 8:00 a.m. to 11:00 a.m.",
+            "inEssay": "from 2:00 p.m. to 4:00 p.m.",
+            "inEssayZh": "从下午 2:00 到 4:00"
+          },
+          {
+            "w": "on May 15th",
+            "pos": "phr.",
+            "zh": "在 5 月 15 日",
+            "note": "具体某一天前用 on；月份前用 in：in May",
+            "inEssay": "on May 15th",
+            "inEssayZh": "在 5 月 15 日"
+          },
+          {
+            "w": "school hall",
+            "pos": "phr.",
+            "zh": "学校礼堂",
+            "inEssay": "in our school hall",
+            "inEssayZh": "在我校礼堂"
+          },
+          {
+            "w": "welcome",
+            "pos": "adj.",
+            "zh": "受欢迎的",
+            "note": "You're welcome. 不客气",
+            "inEssay": "Everyone is welcome!",
+            "inEssayZh": "欢迎大家参加！"
+          },
+          {
+            "w": "rule",
+            "pos": "n.",
+            "zh": "规则；规定",
+            "note": "follow / obey the rules 遵守规则",
+            "inEssay": "Here are some rules for the lecture.",
+            "inEssayZh": "下面是听讲座时要遵守的几条规则。"
+          },
+          {
+            "w": "arrive on time",
+            "pos": "phr.",
+            "zh": "准时到达",
+            "note": "on time 准时；in time 及时",
+            "inEssay": "we must arrive on time",
+            "inEssayZh": "我们必须准时到场"
+          },
+          {
+            "w": "keep quiet",
+            "pos": "phr.",
+            "zh": "保持安静",
+            "inEssay": "keep quiet",
+            "inEssayZh": "保持安静"
+          },
+          {
+            "w": "listen carefully",
+            "pos": "phr.",
+            "zh": "认真听",
+            "note": "carefully adv. 仔细地；careful adj. 仔细的",
+            "inEssay": "listen carefully",
+            "inEssayZh": "认真听讲"
+          },
+          {
+            "w": "mobile phone",
+            "pos": "phr.",
+            "zh": "手机",
+            "inEssay": "we can't use mobile phones in the hall",
+            "inEssayZh": "我们在礼堂里不能使用手机"
+          },
+          {
+            "w": "have to",
+            "pos": "phr.",
+            "zh": "必须；不得不",
+            "note": "have to 后接动词原形；主语三单用 has to",
+            "inEssay": "we have to keep the hall clean",
+            "inEssayZh": "我们必须保持礼堂干净"
+          },
+          {
+            "w": "keep sth. clean",
+            "pos": "phr.",
+            "zh": "保持某物干净",
+            "note": "keep + 宾语 + 形容词",
+            "inEssay": "keep the hall clean",
+            "inEssayZh": "保持礼堂干净"
+          },
+          {
+            "w": "be like",
+            "pos": "phr.",
+            "zh": "像……一样",
+            "inEssay": "Classic books are like wise teachers.",
+            "inEssayZh": "经典书籍就像睿智的老师。"
+          },
+          {
+            "w": "wise",
+            "pos": "adj.",
+            "zh": "睿智的；聪明的",
+            "inEssay": "wise teachers",
+            "inEssayZh": "睿智的老师"
+          },
+          {
+            "w": "open one's mind",
+            "pos": "phr.",
+            "zh": "开阔某人的思维（眼界）",
+            "inEssay": "open our minds",
+            "inEssayZh": "开阔我们的思维"
+          },
+          {
+            "w": "improve",
+            "pos": "v.",
+            "zh": "提高；改进",
+            "note": "improve one's English 提高英语水平",
+            "inEssay": "improve our writing",
+            "inEssayZh": "提高我们的写作水平"
+          },
+          {
+            "w": "teach sb. how to do sth.",
+            "pos": "phr.",
+            "zh": "教某人如何做某事",
+            "inEssay": "teach us how to be better people",
+            "inEssayZh": "教我们如何成为更好的人"
+          },
+          {
+            "w": "classic",
+            "pos": "n.",
+            "zh": "经典作品",
+            "note": "也可作形容词“经典的”：classic books",
+            "inEssay": "Let's read more classics",
+            "inEssayZh": "让我们多读经典"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "The lecture will be from 2:00 p.m. to 4:00 p.m. on May 15th in our school hall.",
+            "zh": "讲座将于 5 月 15 日下午 2:00 至 4:00 在我校礼堂举行。",
+            "pattern": "The + 活动 + will be from + 时间 to + 时间 + on + 日期 + in / at + 地点.",
+            "note": "通知类作文交代时间地点的万能句。迁移：The sports meeting will be from 8:00 a.m. to 5:00 p.m. on October 20th on the playground."
+          },
+          {
+            "en": "Here are some rules for the lecture.",
+            "zh": "下面是听讲座时要遵守的几条规则。",
+            "pattern": "Here are some rules / tips for …",
+            "note": "列规则、建议前的总起句，后面接 First / Second / … 迁移：Here are some tips for learning English."
+          },
+          {
+            "en": "Fourth, we can't eat or drink there, and we have to keep the hall clean.",
+            "zh": "第四，我们不能在那里吃东西或喝饮料，而且必须保持礼堂干净。",
+            "pattern": "We can't do A or B, and we have to …",
+            "note": "一否一肯，把“不能做”和“必须做”放在一句里。迁移：We can't run or shout in the hallways, and we have to be quiet."
+          },
+          {
+            "en": "They can open our minds, improve our writing and teach us how to be better people.",
+            "zh": "它们能开阔我们的思维，提高我们的写作水平，还能教我们如何成为更好的人。",
+            "pattern": "They can do A, do B and do C.",
+            "note": "三个动词短语并列，写“好处”既具体又有气势。迁移：Sports can make us strong, help us relax and teach us how to work with others."
+          },
+          {
+            "en": "Let's read more classics and make good books our friends!",
+            "zh": "让我们多读经典，和好书交朋友吧！",
+            "pattern": "Let's do … and make … our friends!",
+            "note": "倡议书的结尾句，Let's 后接动词原形。迁移：Let's go outside more and make sports our friends!"
+          }
+        ],
+        "officialNote": "原卷参考范文正文 99 词，要点齐全，但时间地点用了九年级才系统学习的被动语态 will be held。本范文改用七年级下册所学的 must / can't / have to 写规则，四条规则一条一句并标号，时间、地点一句写清，正文 101 词，便于同学模仿。",
+        "wordCount": "正文 101 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -4802,12 +5175,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading.",
-          "zh": "刘教授将来我校做一场关于如何选择经典读物的讲座，我们对此感到非常兴奋。",
+          "zh": "刘教授将来我校做一场关于如何选择经典读物的讲座，我们对此感到非常激动。",
           "words": [
             {
               "w": "excited",
               "pos": "adj.",
-              "zh": "兴奋的；激动的"
+              "zh": "激动的；兴奋的"
             },
             {
               "w": "professor",
@@ -4815,9 +5188,9 @@ window.JINAN_PAPERS.push({
               "zh": "教授"
             },
             {
-              "w": "give a lecture",
+              "w": "give a lecture on ...",
               "pos": "phr.",
-              "zh": "做讲座"
+              "zh": "做关于……的讲座"
             },
             {
               "w": "classic",
@@ -4828,53 +5201,60 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It will be held in our school hall from 2:00 p.m. to 4:00 p.m. on May 15th.",
+          "en": "The lecture will be from 2:00 p.m. to 4:00 p.m. on May 15th in our school hall.",
           "zh": "讲座将于 5 月 15 日下午 2:00 至 4:00 在我校礼堂举行。",
           "words": [
             {
-              "w": "be held",
-              "pos": "phr.",
-              "zh": "被举行（hold 的被动形式）"
-            },
-            {
-              "w": "hall",
+              "w": "lecture",
               "pos": "n.",
-              "zh": "礼堂；大厅"
+              "zh": "讲座"
             },
             {
               "w": "from ... to ...",
               "pos": "phr.",
               "zh": "从……到……"
+            },
+            {
+              "w": "hall",
+              "pos": "n.",
+              "zh": "礼堂；大厅（school hall 学校礼堂）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Everyone is welcome!",
+          "zh": "欢迎大家参加！",
+          "words": [
+            {
+              "w": "welcome",
+              "pos": "adj.",
+              "zh": "受欢迎的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "To make the lecture enjoyable for everyone, please follow these rules.",
-          "zh": "为了让每个人都能享受这场讲座，请大家遵守以下规则。",
+          "en": "Here are some rules for the lecture.",
+          "zh": "下面是听讲座时要遵守的几条规则。",
           "words": [
-            {
-              "w": "enjoyable",
-              "pos": "adj.",
-              "zh": "令人愉快的"
-            },
-            {
-              "w": "follow",
-              "pos": "v.",
-              "zh": "遵守；遵循"
-            },
             {
               "w": "rule",
               "pos": "n.",
-              "zh": "规则"
+              "zh": "规则；规定"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, arrive on time and don't be late.",
-          "zh": "第一，准时到场，不要迟到。",
+          "en": "First, we must arrive on time.",
+          "zh": "第一，我们必须准时到场。",
           "words": [
+            {
+              "w": "must",
+              "pos": "v.",
+              "zh": "必须（情态动词，后接动词原形）"
+            },
             {
               "w": "arrive",
               "pos": "v.",
@@ -4884,18 +5264,13 @@ window.JINAN_PAPERS.push({
               "w": "on time",
               "pos": "phr.",
               "zh": "准时"
-            },
-            {
-              "w": "be late",
-              "pos": "phr.",
-              "zh": "迟到"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Second, keep quiet and listen carefully during the lecture.",
-          "zh": "第二，讲座期间保持安静，认真聆听。",
+          "en": "Second, we must keep quiet and listen carefully.",
+          "zh": "第二，我们必须保持安静，认真听讲。",
           "words": [
             {
               "w": "keep quiet",
@@ -4903,43 +5278,33 @@ window.JINAN_PAPERS.push({
               "zh": "保持安静"
             },
             {
-              "w": "during",
-              "pos": "prep.",
-              "zh": "在……期间"
+              "w": "carefully",
+              "pos": "adv.",
+              "zh": "仔细地；认真地"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Third, turn off your mobile phones so we won't disturb others.",
-          "zh": "第三，请关闭手机，以免打扰他人。",
+          "en": "Third, we can't use mobile phones in the hall.",
+          "zh": "第三，我们在礼堂里不能使用手机。",
           "words": [
-            {
-              "w": "turn off",
-              "pos": "phr.",
-              "zh": "关掉"
-            },
             {
               "w": "mobile phone",
               "pos": "phr.",
               "zh": "手机"
-            },
-            {
-              "w": "disturb",
-              "pos": "v.",
-              "zh": "打扰"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Fourth, don't eat, drink, or litter in the hall—please keep it clean.",
-          "zh": "第四，不要在礼堂里吃东西、喝饮料或乱扔垃圾——请保持礼堂整洁。",
+          "en": "Fourth, we can't eat or drink there, and we have to keep the hall clean.",
+          "zh": "第四，我们不能在那里吃东西或喝饮料，而且必须保持礼堂干净。",
           "words": [
             {
-              "w": "litter",
-              "pos": "v.",
-              "zh": "乱扔垃圾"
+              "w": "have to",
+              "pos": "phr.",
+              "zh": "必须；不得不"
             },
             {
               "w": "keep sth. clean",
@@ -4950,50 +5315,67 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Reading classics opens our minds, improves our writing skills, and helps us learn wisdom from history.",
-          "zh": "阅读经典能开阔我们的思维，提高我们的写作能力，还能帮助我们从历史中汲取智慧。",
+          "en": "Classic books are like wise teachers.",
+          "zh": "经典书籍就像睿智的老师。",
           "words": [
             {
-              "w": "classic",
-              "pos": "n.",
-              "zh": "经典作品"
-            },
-            {
-              "w": "open one's mind",
+              "w": "be like",
               "pos": "phr.",
-              "zh": "开阔某人的思维 / 眼界"
+              "zh": "像……一样"
             },
             {
-              "w": "improve",
-              "pos": "v.",
-              "zh": "提高；改善"
-            },
-            {
-              "w": "skill",
-              "pos": "n.",
-              "zh": "技能"
-            },
-            {
-              "w": "wisdom",
-              "pos": "n.",
-              "zh": "智慧"
+              "w": "wise",
+              "pos": "adj.",
+              "zh": "睿智的；聪明的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Let's pick up great books and enjoy reading together!",
-          "zh": "让我们拿起好书，一起享受阅读吧！",
+          "en": "They can open our minds, improve our writing and teach us how to be better people.",
+          "zh": "它们能开阔我们的思维，提高我们的写作水平，还能教我们如何成为更好的人。",
           "words": [
             {
-              "w": "pick up",
+              "w": "open one's mind",
               "pos": "phr.",
-              "zh": "拿起"
+              "zh": "开阔某人的思维（眼界）"
             },
             {
-              "w": "enjoy doing sth.",
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改进"
+            },
+            {
+              "w": "writing",
+              "pos": "n.",
+              "zh": "写作"
+            },
+            {
+              "w": "teach sb. how to do sth.",
               "pos": "phr.",
-              "zh": "享受 / 喜欢做某事"
+              "zh": "教某人如何做某事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's read more classics and make good books our friends!",
+          "zh": "让我们多读经典，和好书交朋友吧！",
+          "words": [
+            {
+              "w": "let's do sth.",
+              "pos": "phr.",
+              "zh": "让我们做某事吧"
+            },
+            {
+              "w": "classic",
+              "pos": "n.",
+              "zh": "经典作品（复数 classics）"
+            },
+            {
+              "w": "make ... our friends",
+              "pos": "phr.",
+              "zh": "让……成为我们的朋友"
             }
           ]
         },
@@ -5014,37 +5396,52 @@ window.JINAN_PAPERS.push({
         {
           "id": "77",
           "stem": "刘教授将要来你校做一场关于如何选择经典阅读的讲座。假如你是学生会主席，请发表一份告全体同学书。内容包括：\n1. 讲座时间：五月十五日下午2:00-4:00\n2. 讲座地点：学校礼堂\n3. 听讲座时同学们需要遵守的规则（至少四条）\n4. 读经典的好处并倡议同学们多读经典作品\n注意：1. 词数100左右，开头、结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear students,\nWe are very excited that Professor Liu will come to our school to give a lecture (讲座) on how to choose classic (经典的) reading.\n____________________________________________________\nThe Students' Union",
-          "answer": "Dear students,\nWe are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading. It will be held in our school hall from 2:00 p.m. to 4:00 p.m. on May 15th.\nTo make the lecture enjoyable for everyone, please follow these rules. First, arrive on time and don't be late. Second, keep quiet and listen carefully during the lecture. Third, turn off your mobile phones so we won't disturb others. Fourth, don't eat, drink, or litter in the hall—please keep it clean.\nReading classics opens our minds, improves our writing skills, and helps us learn wisdom from history. Let's pick up great books and enjoy reading together!\nThe Students' Union",
-          "score": 25
+          "answer": "Dear students,\n    We are very excited that Professor Liu will come to our school to give a lecture on how to choose classic reading. The lecture will be from 2:00 p.m. to 4:00 p.m. on May 15th in our school hall. Everyone is welcome!\n    Here are some rules for the lecture. First, we must arrive on time. Second, we must keep quiet and listen carefully. Third, we can't use mobile phones in the hall. Fourth, we can't eat or drink there, and we have to keep the hall clean.\n    Classic books are like wise teachers. They can open our minds, improve our writing and teach us how to be better people. Let's read more classics and make good books our friends!\nThe Students' Union",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 告全体同学书（讲座通知 + 听讲规则 + 读经典倡议）",
+          "analysis": "**① 审题**：以学生会名义写告全体同学书，开头和落款已给出（抄写时去掉中文注释），100 词左右；讲座安排用一般将来时，规则用 must / can't / have to，好处用一般现在时，倡议用 Let's …。\n**② 要点**：① 时间：from 2:00 p.m. to 4:00 p.m. on May 15th；② 地点：in our school hall；③ 至少四条规则：准时到场、保持安静认真听、不用手机、不吃喝并保持整洁；④ 读经典的好处（开阔思维、提高写作、教我们做更好的人）+ 倡议（Let's read more classics …）。\n**③ 结构**：时间地点 → 规则（总起句 + 四条标号）→ 好处 + 倡议 → 落款。\n**④ 语言**：日期用 on；must 后不加 to；否定句并列用 or；keep the hall clean。\n满分范文正文 101 词，见本题“满分参考范文”与“满分写作思路”。",
+          "handout": {
+            "core": "时间地点一句写清 → 四条规则用 First / Second / Third / Fourth 标号 → 讲好处再用 Let's … 倡议。",
+            "trap": "规则少于四条就漏点；must 后不加 to；日期前用 on；开头抄写时去掉中文注释。",
+            "vocab": [
+              "give a lecture on 做关于……的讲座",
+              "arrive on time 准时到达",
+              "keep quiet 保持安静",
+              "have to 必须",
+              "open one's mind 开阔思维"
+            ]
+          }
         }
       ],
       "handout": {
-        "title": "书面表达《经典阅读讲座告全体同学书》满分攻略",
+        "title": "书面表达《经典阅读讲座 · 告全体同学书》写作讲义",
         "corePoints": [
-          "审题：以学生会的名义写“告全体同学书”，开头和落款已给出；四个要点缺一不可——讲座时间（5 月 15 日下午 2:00–4:00）、地点（学校礼堂）、至少四条听讲规则、读经典的好处并倡议多读经典。",
-          "时态与人称：讲座安排用一般将来时（It will be held ...）；规则用祈使句（arrive on time / don't be late）；好处用一般现在时；面向全体同学，多用 you / we / let's。",
-          "结构：第一段承接开头，补充时间和地点；第二段 To make the lecture enjoyable ..., please follow these rules. + First / Second / Third / Fourth 四条规则；第三段写读经典的好处，并用 Let's ... 发出倡议。",
-          "高分句型：It will be held in ... from ... to ... on ...；To make ... enjoyable for everyone, please ...；turn off your mobile phones so (that) we won't disturb others；Reading classics opens our minds, improves ..., and helps us ...；Let's pick up great books and enjoy reading together!",
-          "范文亮点：不定式 To make ... 作目的状语自然引出规则；四条规则用序数词串联，肯定与否定祈使句搭配（arrive on time and don't be late）；用三个并列谓语（opens / improves / helps）概括读经典的好处。"
+          "审题：以学生会名义写告全体同学书，开头（Dear students, + 第一句）和落款（The Students' Union）已给出，照抄时去掉“(讲座)”“(经典的)”两个中文注释；四个要点：时间（5 月 15 日下午 2:00–4:00）、地点（学校礼堂）、至少四条听讲规则、读经典的好处并倡议多读经典。",
+          "时态与句型：讲座安排用一般将来时（The lecture will be …）；规则用 must / can't / have to（七年级下册谈规则的核心句型）；好处用一般现在时（Classic books are like …, They can …）；倡议用 Let's + 动词原形。",
+          "结构：时间地点一句写清（The lecture will be from 2:00 p.m. to 4:00 p.m. on May 15th in our school hall.）→ 规则段 Here are some rules for the lecture. + First / Second / Third / Fourth → 好处 + 倡议（Classic books are like wise teachers. … Let's read more classics and make good books our friends!）。",
+          "四条规则（范文）：First, we must arrive on time. / Second, we must keep quiet and listen carefully. / Third, we can't use mobile phones in the hall. / Fourth, we can't eat or drink there, and we have to keep the hall clean.",
+          "细节分：on May 15th（日期用 on）；from … to …；must / can't 后接动词原形；否定句并列用 or；keep the hall clean（clean 是形容词）；Let's read（不加 to）。"
         ],
         "vocabulary": [
           "lecture 讲座",
-          "give a lecture 做讲座",
+          "give a lecture on 做关于……的讲座",
           "classic 经典作品；经典的",
-          "be held 被举行",
+          "from ... to ... 从……到……",
           "school hall 学校礼堂",
-          "follow the rules 遵守规则",
-          "on time 准时",
+          "welcome 受欢迎的",
+          "rule 规则",
+          "arrive on time 准时到达",
           "keep quiet 保持安静",
-          "turn off 关掉",
-          "disturb 打扰",
-          "litter 乱扔垃圾",
-          "open one's mind 开阔眼界",
-          "improve 提高",
-          "wisdom 智慧",
-          "pick up 拿起"
+          "listen carefully 认真听",
+          "mobile phone 手机",
+          "have to 必须",
+          "keep sth. clean 保持某物干净",
+          "be like 像……",
+          "wise 睿智的",
+          "open one's mind 开阔思维",
+          "improve 提高"
         ],
-        "tips": "日期前用 on（on May 15th），时间段用 from ... to ...；规则至少写四条，可用 First / Second / Third / Fourth 或 Firstly / Also / Besides / Finally 串联；文中不要出现真实的人名、校名，落款保留 The Students' Union。"
+        "tips": "规则至少四条，用 First / Second / Third / Fourth 标号最稳妥；时间、地点数字与题目逐一核对。词数 100 左右（90–110 词），开头和落款不计入，本范文正文 101 词；文中不要出现真实的人名、校名。"
       }
     }
   ]

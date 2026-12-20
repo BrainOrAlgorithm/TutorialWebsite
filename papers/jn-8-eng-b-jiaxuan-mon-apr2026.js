@@ -5841,7 +5841,352 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分（内容分20分，卷面分5分）· 词数100左右",
       "passage": "成长中你可曾有过一种深刻情绪（如开心、难过、紧张等）？请以“Emotions in my growth”为题，讲述一下引发这种情绪的具体事例，并谈谈你从中学到的东西或带来的改变。\n注意：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Emotions in my growth\n\nGrowing up is filled with different emotions, and nervousness once taught me an unforgettable lesson.\n\nLast term, I was chosen to give an English speech in front of the whole school. Before stepping onto the stage, my hands were shaking and my heart beat so fast that I almost forgot my words. Seeing my anxiety, my teacher smiled and reminded me to take a deep breath and focus on sharing my message rather than being perfect. Gathering my courage, I finished the speech smoothly and won warm applause.\n\nThis experience taught me that nervousness is not a weakness. When we face it bravely and prepare well, it can push us to grow stronger and more confident.",
+      "modelEssay": "Emotions in my growth\n    Nervousness is an emotion I will never forget.\n    Last term, I gave an English speech in front of the whole school. The night before, I was so nervous that I couldn't fall asleep. On the stage, my hands were shaking and my mind went blank. Then I saw my teacher smiling at me. I took a deep breath and started slowly. To my surprise, I finished it without any mistakes, and everyone clapped for me.\n    From this experience, I've learned that being nervous is normal. If we stay calm and believe in ourselves, we can do better than we think. Now I'm more confident than before.",
+      "writingGuide": {
+        "task": {
+          "genre": "记叙文 · 话题作文：以 Emotions in my growth 为题，写一件引发深刻情绪的具体事例，再谈收获或改变（记叙 + 感悟）",
+          "audience": "读者（阅卷老师）。目的是用一个真实、具体的故事讲清“一种情绪”，并让读者看到这件事让你学到了什么、改变了什么",
+          "person": "第一人称 I（讲自己的经历和变化）；谈道理时换成 we（If we stay calm …），表示人人适用",
+          "tense": "叙述事例用一般过去时（gave, was, couldn't, went, saw, took, started, finished, clapped），描写当时正在发生的状态用过去进行时（my hands were shaking）；写收获用现在完成时 I've learned，道理用一般现在时（is, stay, can do）；写现在的变化用一般现在时（Now I'm …）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。标题 Emotions in my growth 是题目给定的，不计入：正文 106 词（连标题一起算也只有 110 词，仍在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Emotions in my growth"
+          ],
+          "points": [
+            {
+              "point": "点明一种深刻的情绪：紧张",
+              "quote": "Nervousness is an emotion I will never forget."
+            },
+            {
+              "point": "具体事例 · 起因：上学期在全校面前做英语演讲",
+              "quote": "Last term, I gave an English speech in front of the whole school."
+            },
+            {
+              "point": "具体事例 · 情绪的表现：前一晚睡不着，台上手发抖、脑子空白",
+              "quote": [
+                "The night before, I was so nervous that I couldn't fall asleep.",
+                "On the stage, my hands were shaking and my mind went blank."
+              ]
+            },
+            {
+              "point": "具体事例 · 转折与结果：老师的微笑、深呼吸、顺利讲完赢得掌声",
+              "quote": [
+                "Then I saw my teacher smiling at me.",
+                "I took a deep breath and started slowly.",
+                "To my surprise, I finished it without any mistakes, and everyone clapped for me."
+              ]
+            },
+            {
+              "point": "从中学到的东西：紧张很正常，保持冷静、相信自己就能做得更好",
+              "quote": [
+                "From this experience, I've learned that being nervous is normal.",
+                "If we stay calm and believe in ourselves, we can do better than we think."
+              ]
+            },
+            {
+              "point": "带来的改变：比以前更自信",
+              "quote": "Now I'm more confident than before."
+            }
+          ],
+          "notes": [
+            "标题已给出：照抄 Emotions in my growth（与题目完全一致），不计入词数。",
+            "只写一种情绪、一件事。题目举了“开心、难过、紧张”等例子，任选其一即可；选最容易写出细节的那一种，不要每种都写一句。",
+            "“具体事例”要有细节：什么时候、什么场合、情绪怎样表现出来（睡不着、手发抖、脑子空白）、怎么转折、结果如何。没有细节的事例只能算“提到”，不算“讲述”。",
+            "收获要从事例中自然得出：事例里是“深吸一口气、慢慢开始，结果讲得很好”，收获就落在“紧张很正常，冷静 + 相信自己就能做好”；再用一句话写出变化（更自信了），“学到的东西或带来的改变”都写到。",
+            "不得出现真实的人名、校名：老师写 my teacher，学校写 the whole school。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "Emotions in my growth",
+            "purpose": "照抄题目给定的标题。"
+          },
+          {
+            "part": "第 1 段 · 点明情绪（1 句，8 词）",
+            "content": "Nervousness is an emotion I will never forget.",
+            "purpose": "开门见山，一句话说清写的是哪种情绪，并用 never forget 说明它“深刻”。"
+          },
+          {
+            "part": "第 2 段 · 具体事例（6 句，约 67 词）",
+            "content": "起因 1 句（全校英语演讲）→ 紧张的表现 2 句（前一晚 + 台上）→ 转折 2 句（老师的微笑、深呼吸）→ 结果 1 句（顺利讲完、掌声）。",
+            "purpose": "全文重点。按时间顺序写，情绪先“紧”后“松”，故事有起伏。"
+          },
+          {
+            "part": "第 3 段 · 收获与改变（3 句，约 31 词）",
+            "content": "学到的道理 2 句（紧张很正常；冷静 + 相信自己就能做得更好）→ 现在的变化 1 句（更自信）。",
+            "purpose": "完成“学到的东西或带来的改变”，两方面都写到，与事例前后呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头一句点明情绪，说明它为什么“深刻”",
+            "detail": "题目问的是“成长中一种深刻的情绪”，第一句就直接回答：Nervousness is an emotion I will never forget.（紧张是一种我永远不会忘记的情绪）。emotion 后面是省略了 that 的定语从句 I will never forget，用 never forget 说明这种情绪印象深刻，正好扣住题目的“深刻”。nervousness 是名词（nervous 的名词形式），作主语。",
+            "write": "Nervousness is an emotion I will never forget.",
+            "why": "一句话亮出情绪，读者马上知道全文写什么；定语从句让开头简洁又不单调。"
+          },
+          {
+            "title": "交代事例的起因：什么时候、什么事、什么场合",
+            "detail": "第二段开始讲故事，第一句交代背景：Last term（时间）, I gave an English speech（事件，give a speech 做演讲，过去式 gave）in front of the whole school（场合，在全校面前）。“全校面前”这个场合本身就解释了为什么会紧张，为后面做铺垫。",
+            "write": "Last term, I gave an English speech in front of the whole school.",
+            "why": "时间、事件、场合一句交代清楚；选“全校演讲”这件事，紧张来得自然、真实。"
+          },
+          {
+            "title": "写紧张：用 so … that 和身体反应把情绪写得“看得见”",
+            "detail": "情绪不能只写 I was very nervous.，要写出它的表现。第一句写演讲前：The night before, I was so nervous that I couldn't fall asleep.（so + 形容词 + that 从句，紧张到睡不着；主句是过去时，从句也用过去时 couldn't）。第二句写台上：my hands were shaking（过去进行时，写当时正在发抖的状态）and my mind went blank（go blank 脑子一片空白，过去式 went）。一个写心理，一个写身体，紧张就具体了。",
+            "write": [
+              "The night before, I was so nervous that I couldn't fall asleep.",
+              "On the stage, my hands were shaking and my mind went blank."
+            ],
+            "why": "用细节代替形容词，情绪“看得见”；so … that、过去进行时都是八年级的重点结构，用得自然。"
+          },
+          {
+            "title": "写转折：老师的微笑和一次深呼吸",
+            "detail": "故事要有转折。用 Then 引出转机：I saw my teacher smiling at me.（see sb. doing sth. 看见某人正在做某事；smile at sb. 对某人微笑）。再写自己的反应：I took a deep breath and started slowly.（take a deep breath 深吸一口气）。两句都很短，节奏放慢，正好对应“平静下来”的过程。",
+            "write": [
+              "Then I saw my teacher smiling at me.",
+              "I took a deep breath and started slowly."
+            ],
+            "why": "转折让情绪由“紧”到“松”，故事有起伏；短句节奏和内容相配，读起来真实。"
+          },
+          {
+            "title": "写结果：意外的成功",
+            "detail": "用 To my surprise（令我惊喜的是）引出结果，说明这个结果超出了自己的预料：I finished it without any mistakes（it 指 speech；without any mistakes 一个错误也没有），and everyone clapped for me（clap for sb. 为某人鼓掌；clap 的过去式双写 p 加 -ed：clapped）。",
+            "write": "To my surprise, I finished it without any mistakes, and everyone clapped for me.",
+            "why": "结果和前面的紧张形成对比，故事完整；To my surprise 让叙事有感情色彩。"
+          },
+          {
+            "title": "写收获和改变：道理 + 变化",
+            "detail": "第三段完成题目的最后一个要求。先用 From this experience, I've learned that …（现在完成时，学到的东西到现在仍然有用）说出第一层收获：being nervous is normal（动名词短语 being nervous 作主语）。第二层用 If 条件句讲道理：If we stay calm and believe in ourselves, we can do better than we think.——这正是故事里发生的事（深呼吸 = stay calm，结果好于预期 = do better than we think）。最后一句写变化：Now I'm more confident than before.（比较级 more confident than）。",
+            "write": [
+              "From this experience, I've learned that being nervous is normal.",
+              "If we stay calm and believe in ourselves, we can do better than we think.",
+              "Now I'm more confident than before."
+            ],
+            "why": "收获从故事里自然得出，不是空喊口号；“学到的东西”和“带来的改变”两方面都写到，要点充分。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 只写了一种情绪（紧张）、一件事（全校英语演讲）；② 事例有细节、有转折、有结果；③ 时态：事例全用过去时（gave, was, couldn't, were shaking, went, saw, took, started, finished, clapped），收获用 I've learned 和一般现在时；④ 搭配：so … that、see sb. doing、smile at、to one's surprise、clap for、believe in oneself；⑤ 正文 106 词（标题不计入），没有真实人名、校名。",
+            "why": "记叙文最常见的失分是情绪写不具体、时态混乱和收获空洞，逐项核对，确保第一档。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，有一定的句式变化；上下文连贯；达到写作目的。本文情绪、事例、收获、改变四方面齐全，语言没有错误。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "开头点明情绪 Nervousness；事例有起因（全校英语演讲）、表现（睡不着、手发抖、脑子空白）、转折（老师的微笑、深呼吸）和结果（没有失误、全场鼓掌）；收获写了“紧张很正常、冷静和自信就能做得更好”，改变写了“比以前更自信”。题目要求的“具体事例”和“学到的东西或带来的改变”都完成了。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "结构有变化：省略 that 的定语从句（an emotion I will never forget）、so … that …、过去进行时（my hands were shaking）、see sb. doing sth.、To my surprise、动名词作主语（being nervous is normal）、if 条件句、比较级（better than we think, more confident than before）。词汇具体：fall asleep, go blank, take a deep breath, clap for。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：点明情绪 → 讲述事例 → 收获与改变。事例按时间顺序推进（Last term → The night before → On the stage → Then → To my surprise），收获段用 From this experience 承上启下，Now 收尾点出变化。"
+          },
+          {
+            "aspect": "文体 · 格式",
+            "detail": "标题与题目完全一致；记叙为主、感悟为辅，叙事用过去时、感悟用现在时，文体特征鲜明。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 106 词（标题不计入），符合“100 词左右”；老师、学校都用泛称，没有真实的人名和校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I was very nervous so that I can't fall asleep.",
+            "right": "I was so nervous that I couldn't fall asleep.",
+            "why": "“如此……以至于……”是 so + 形容词 + that；so that 是“以便”。主句过去时，从句也要用过去时 couldn't。"
+          },
+          {
+            "wrong": "I felt nervousness.",
+            "right": "I felt nervous. / Nervousness is an emotion I will never forget.",
+            "why": "feel 是系动词，后接形容词 nervous；nervousness 是名词，可以作主语。"
+          },
+          {
+            "wrong": "I saw my teacher smile to me.",
+            "right": "I saw my teacher smiling at me.",
+            "why": "“对某人微笑”是 smile at sb.；see sb. doing 表示看见某人正在做某事，更贴合当时的画面。"
+          },
+          {
+            "wrong": "To my surprised, I finished it without any mistake.",
+            "right": "To my surprise, I finished it without any mistakes.",
+            "why": "to one's surprise 中 surprise 是名词；without any 后面接可数名词复数 mistakes。"
+          },
+          {
+            "wrong": "Everyone claped for me.",
+            "right": "Everyone clapped for me.",
+            "why": "clap 是“辅音 + 元音 + 辅音”结尾的重读闭音节词，过去式双写 p 再加 -ed。"
+          },
+          {
+            "wrong": "开心、难过、紧张各写一两句，没有具体的事",
+            "right": "只选“紧张”一种情绪，围绕“全校英语演讲”一件事写细节",
+            "why": "题目要求“讲述引发这种情绪的具体事例”；面面俱到就写不具体，会被判内容空洞。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "emotion",
+            "pos": "n.",
+            "zh": "情绪；情感",
+            "inEssay": "an emotion I will never forget",
+            "inEssayZh": "一种我永远不会忘记的情绪"
+          },
+          {
+            "w": "nervousness",
+            "pos": "n.",
+            "zh": "紧张",
+            "note": "nervous adj. 紧张的",
+            "inEssay": "Nervousness is an emotion",
+            "inEssayZh": "紧张是一种情绪"
+          },
+          {
+            "w": "give a speech",
+            "pos": "phr.",
+            "zh": "做演讲",
+            "note": "give-gave-given",
+            "inEssay": "I gave an English speech",
+            "inEssayZh": "我做了一次英语演讲"
+          },
+          {
+            "w": "in front of",
+            "pos": "phr.",
+            "zh": "在……前面",
+            "inEssay": "in front of the whole school",
+            "inEssayZh": "在全校师生面前"
+          },
+          {
+            "w": "so ... that ...",
+            "pos": "phr.",
+            "zh": "如此……以至于……",
+            "inEssay": "so nervous that I couldn't fall asleep",
+            "inEssayZh": "紧张得睡不着觉"
+          },
+          {
+            "w": "fall asleep",
+            "pos": "phr.",
+            "zh": "入睡；睡着",
+            "inEssay": "I couldn't fall asleep",
+            "inEssayZh": "我睡不着觉"
+          },
+          {
+            "w": "shake",
+            "pos": "v.",
+            "zh": "发抖；颤抖",
+            "note": "shake-shook-shaken",
+            "inEssay": "my hands were shaking",
+            "inEssayZh": "我的双手不停地发抖"
+          },
+          {
+            "w": "go blank",
+            "pos": "phr.",
+            "zh": "（头脑）变得一片空白",
+            "inEssay": "my mind went blank",
+            "inEssayZh": "我的脑子一片空白"
+          },
+          {
+            "w": "smile at sb.",
+            "pos": "phr.",
+            "zh": "对某人微笑",
+            "inEssay": "my teacher smiling at me",
+            "inEssayZh": "老师正对着我微笑"
+          },
+          {
+            "w": "take a deep breath",
+            "pos": "phr.",
+            "zh": "深吸一口气",
+            "inEssay": "I took a deep breath",
+            "inEssayZh": "我深吸了一口气"
+          },
+          {
+            "w": "to one's surprise",
+            "pos": "phr.",
+            "zh": "令某人惊讶（惊喜）的是",
+            "inEssay": "To my surprise,",
+            "inEssayZh": "令我惊喜的是，"
+          },
+          {
+            "w": "clap for sb.",
+            "pos": "phr.",
+            "zh": "为某人鼓掌",
+            "note": "过去式 clapped",
+            "inEssay": "everyone clapped for me",
+            "inEssayZh": "大家都为我鼓掌"
+          },
+          {
+            "w": "normal",
+            "pos": "adj.",
+            "zh": "正常的",
+            "inEssay": "being nervous is normal",
+            "inEssayZh": "紧张是很正常的"
+          },
+          {
+            "w": "stay calm",
+            "pos": "phr.",
+            "zh": "保持冷静",
+            "inEssay": "If we stay calm",
+            "inEssayZh": "只要我们保持冷静"
+          },
+          {
+            "w": "believe in oneself",
+            "pos": "phr.",
+            "zh": "相信自己",
+            "inEssay": "believe in ourselves",
+            "inEssayZh": "相信我们自己"
+          },
+          {
+            "w": "confident",
+            "pos": "adj.",
+            "zh": "自信的",
+            "note": "confidence n. 自信",
+            "inEssay": "more confident than before",
+            "inEssayZh": "比以前更自信"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "The night before, I was so nervous that I couldn't fall asleep.",
+            "zh": "演讲前一天晚上，我紧张得睡不着觉。",
+            "pattern": "sb. was so + adj. that sb. couldn't …",
+            "note": "写情绪“强烈到什么程度”的最常用句型。迁移：I was so excited that I couldn't say a word."
+          },
+          {
+            "en": "On the stage, my hands were shaking and my mind went blank.",
+            "zh": "站在台上，我的双手不停地发抖，脑子里一片空白。",
+            "pattern": "my hands were shaking and my mind went blank",
+            "note": "用身体反应写紧张，比 I was very nervous. 生动得多。迁移：My heart was beating fast and my face turned red."
+          },
+          {
+            "en": "Then I saw my teacher smiling at me.",
+            "zh": "就在这时，我看到老师正对着我微笑。",
+            "pattern": "I saw sb. doing sth.",
+            "note": "see sb. doing 写“看到正在发生的一幕”，常用于故事转折。迁移：I saw my mother waiting for me at the school gate."
+          },
+          {
+            "en": "To my surprise, I finished it without any mistakes, and everyone clapped for me.",
+            "zh": "令我惊喜的是，我一个错误也没出就讲完了，大家都为我鼓掌。",
+            "pattern": "To my surprise, …",
+            "note": "引出出乎意料的结果，让叙事有感情色彩。迁移：To my surprise, I won first prize."
+          },
+          {
+            "en": "If we stay calm and believe in ourselves, we can do better than we think.",
+            "zh": "只要我们保持冷静、相信自己，就能做得比自己想象的更好。",
+            "pattern": "If we …, we can do better than we think.",
+            "note": "感悟段的升华句，主句和从句都用一般现在时讲普遍道理。迁移：If we work hard, we can go further than we think."
+          }
+        ],
+        "officialNote": "原参考范文正文（不含标题）116 词，超出“100 词左右”的范围。本范文同样写“英语演讲时的紧张”，事例按“起因 → 紧张的表现 → 转折 → 结果”展开，收获和改变两方面都写到，句式控制在八年级范围内，正文 106 词。",
+        "wordCount": "正文 106 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -5863,35 +6208,25 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Growing up is filled with different emotions, and nervousness once taught me an unforgettable lesson.",
-          "zh": "成长的过程中充满了各种各样的情绪，而紧张曾经给我上了难忘的一课。",
+          "en": "Nervousness is an emotion I will never forget.",
+          "zh": "紧张是一种我永远不会忘记的情绪。",
           "words": [
-            {
-              "w": "grow up",
-              "pos": "phr.",
-              "zh": "长大；成长"
-            },
-            {
-              "w": "be filled with",
-              "pos": "phr.",
-              "zh": "充满"
-            },
             {
               "w": "nervousness",
               "pos": "n.",
-              "zh": "紧张"
+              "zh": "紧张（nervous adj. 紧张的）"
             },
             {
-              "w": "unforgettable",
-              "pos": "adj.",
-              "zh": "难忘的"
+              "w": "forget",
+              "pos": "v.",
+              "zh": "忘记"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last term, I was chosen to give an English speech in front of the whole school.",
-          "zh": "上学期，我被选中在全校师生面前做一次英语演讲。",
+          "en": "Last term, I gave an English speech in front of the whole school.",
+          "zh": "上学期，我在全校师生面前做了一次英语演讲。",
           "words": [
             {
               "w": "term",
@@ -5899,32 +6234,54 @@ window.JINAN_PAPERS.push({
               "zh": "学期"
             },
             {
-              "w": "choose",
-              "pos": "v.",
-              "zh": "选择；挑选（choose-chose-chosen）"
-            },
-            {
               "w": "give a speech",
               "pos": "phr.",
-              "zh": "发表演讲"
+              "zh": "做演讲（give-gave-given）"
             },
             {
               "w": "in front of",
               "pos": "phr.",
               "zh": "在……前面"
+            },
+            {
+              "w": "whole",
+              "pos": "adj.",
+              "zh": "整个的；全部的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Before stepping onto the stage, my hands were shaking and my heart beat so fast that I almost forgot my words.",
-          "zh": "走上舞台之前，我的双手在发抖，心跳得飞快，几乎忘了要说的话。",
+          "en": "The night before, I was so nervous that I couldn't fall asleep.",
+          "zh": "演讲前一天晚上，我紧张得睡不着觉。",
           "words": [
             {
-              "w": "step onto",
+              "w": "the night before",
               "pos": "phr.",
-              "zh": "走上"
+              "zh": "前一天晚上"
             },
+            {
+              "w": "so ... that ...",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            },
+            {
+              "w": "nervous",
+              "pos": "adj.",
+              "zh": "紧张的"
+            },
+            {
+              "w": "fall asleep",
+              "pos": "phr.",
+              "zh": "入睡；睡着"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "On the stage, my hands were shaking and my mind went blank.",
+          "zh": "站在台上，我的双手不停地发抖，脑子里一片空白。",
+          "words": [
             {
               "w": "stage",
               "pos": "n.",
@@ -5936,70 +6293,82 @@ window.JINAN_PAPERS.push({
               "zh": "发抖；颤抖"
             },
             {
-              "w": "beat",
-              "pos": "v.",
-              "zh": "（心脏）跳动"
+              "w": "mind",
+              "pos": "n.",
+              "zh": "头脑"
+            },
+            {
+              "w": "go blank",
+              "pos": "phr.",
+              "zh": "（头脑）变得一片空白（go-went-gone）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Seeing my anxiety, my teacher smiled and reminded me to take a deep breath and focus on sharing my message rather than being perfect.",
-          "zh": "看到我很焦虑，老师微笑着提醒我深吸一口气，把注意力放在传达自己想表达的内容上，而不是追求完美。",
+          "en": "Then I saw my teacher smiling at me.",
+          "zh": "就在这时，我看到老师正对着我微笑。",
           "words": [
             {
-              "w": "anxiety",
-              "pos": "n.",
-              "zh": "焦虑"
+              "w": "see sb. doing sth.",
+              "pos": "phr.",
+              "zh": "看见某人正在做某事"
             },
             {
-              "w": "remind sb to do sth",
+              "w": "smile at sb.",
               "pos": "phr.",
-              "zh": "提醒某人做某事"
-            },
+              "zh": "对某人微笑"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I took a deep breath and started slowly.",
+          "zh": "我深吸一口气，慢慢地开始了演讲。",
+          "words": [
             {
               "w": "take a deep breath",
               "pos": "phr.",
               "zh": "深吸一口气"
             },
             {
-              "w": "focus on",
-              "pos": "phr.",
-              "zh": "专注于"
-            },
-            {
-              "w": "rather than",
-              "pos": "phr.",
-              "zh": "而不是"
+              "w": "slowly",
+              "pos": "adv.",
+              "zh": "慢慢地"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Gathering my courage, I finished the speech smoothly and won warm applause.",
-          "zh": "我鼓起勇气，顺利地完成了演讲，赢得了热烈的掌声。",
+          "en": "To my surprise, I finished it without any mistakes, and everyone clapped for me.",
+          "zh": "令我惊喜的是，我一个错误也没出就讲完了，大家都为我鼓掌。",
           "words": [
             {
-              "w": "gather one's courage",
+              "w": "to one's surprise",
               "pos": "phr.",
-              "zh": "鼓起勇气"
+              "zh": "令某人惊讶（惊喜）的是"
             },
             {
-              "w": "smoothly",
-              "pos": "adv.",
-              "zh": "顺利地"
+              "w": "without",
+              "pos": "prep.",
+              "zh": "没有"
             },
             {
-              "w": "applause",
+              "w": "mistake",
               "pos": "n.",
-              "zh": "掌声"
+              "zh": "错误"
+            },
+            {
+              "w": "clap for sb.",
+              "pos": "phr.",
+              "zh": "为某人鼓掌"
             }
           ]
         },
         {
           "para": 4,
-          "en": "This experience taught me that nervousness is not a weakness.",
-          "zh": "这次经历让我明白，紧张并不是一种弱点。",
+          "en": "From this experience, I've learned that being nervous is normal.",
+          "zh": "从这次经历中，我明白了紧张是很正常的。",
           "words": [
             {
               "w": "experience",
@@ -6007,27 +6376,39 @@ window.JINAN_PAPERS.push({
               "zh": "经历"
             },
             {
-              "w": "weakness",
-              "pos": "n.",
-              "zh": "弱点"
+              "w": "normal",
+              "pos": "adj.",
+              "zh": "正常的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "When we face it bravely and prepare well, it can push us to grow stronger and more confident.",
-          "zh": "当我们勇敢地面对它、做好充分的准备时，它就能推动我们变得更强大、更自信。",
+          "en": "If we stay calm and believe in ourselves, we can do better than we think.",
+          "zh": "只要我们保持冷静、相信自己，就能做得比自己想象的更好。",
           "words": [
             {
-              "w": "face",
-              "pos": "v.",
-              "zh": "面对"
+              "w": "stay calm",
+              "pos": "phr.",
+              "zh": "保持冷静"
             },
             {
-              "w": "push sb to do sth",
+              "w": "believe in oneself",
               "pos": "phr.",
-              "zh": "推动某人做某事"
+              "zh": "相信自己"
             },
+            {
+              "w": "do better than",
+              "pos": "phr.",
+              "zh": "比……做得更好"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now I'm more confident than before.",
+          "zh": "现在，我比以前更自信了。",
+          "words": [
             {
               "w": "confident",
               "pos": "adj.",
@@ -6040,37 +6421,38 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "成长中你可曾有过一种深刻情绪（如开心、难过、紧张等）？请以“Emotions in my growth”为题，讲述一下引发这种情绪的具体事例，并谈谈你从中学到的东西或带来的改变。\n注意：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Emotions in my growth\n\nGrowing up is filled with different emotions, and nervousness once taught me an unforgettable lesson.\n\nLast term, I was chosen to give an English speech in front of the whole school. Before stepping onto the stage, my hands were shaking and my heart beat so fast that I almost forgot my words. Seeing my anxiety, my teacher smiled and reminded me to take a deep breath and focus on sharing my message rather than being perfect. Gathering my courage, I finished the speech smoothly and won warm applause.\n\nThis experience taught me that nervousness is not a weakness. When we face it bravely and prepare well, it can push us to grow stronger and more confident.",
+          "answer": "Emotions in my growth\n    Nervousness is an emotion I will never forget.\n    Last term, I gave an English speech in front of the whole school. The night before, I was so nervous that I couldn't fall asleep. On the stage, my hands were shaking and my mind went blank. Then I saw my teacher smiling at me. I took a deep breath and started slowly. To my surprise, I finished it without any mistakes, and everyone clapped for me.\n    From this experience, I've learned that being nervous is normal. If we stay calm and believe in ourselves, we can do better than we think. Now I'm more confident than before.",
           "score": 25
         }
       ],
       "handout": {
-        "title": "作文《Emotions in my growth》· 审题、结构与范文亮点",
+        "title": "书面表达《Emotions in my growth》满分攻略",
         "corePoints": [
-          "审题要点：① 选定一种深刻的情绪（开心、难过、紧张等，只写一种更集中）；② 讲清引发这种情绪的具体事例（时间、场合、经过）；③ 写出从中学到的东西或带来的改变。以第一人称为主，事例部分用一般过去时，感悟部分用一般现在时。",
-          "三段式结构：开头点题（成长中充满各种情绪，其中一种给我上了一课）→ 中间叙事（Last term ... 紧张的表现 → 老师的鼓励 → 鼓起勇气完成）→ 结尾感悟（This experience taught me that ...）。",
-          "高分句型：be filled with ...；so ... that ...；remind sb to do sth；focus on doing ... rather than ...；This experience taught me that ...；When we ..., it can push us to ...。",
-          "范文亮点：用 my hands were shaking、my heart beat so fast 等细节写出紧张；用 Seeing my anxiety、Gathering my courage 等现在分词短语使句子简洁连贯；结尾把“紧张”升华为成长的动力，与开头的 unforgettable lesson 呼应。",
-          "注意：词数 100 左右（范文约 115 词）；不得出现真实的人名、校名；可以适当增加细节，使行文连贯。"
+          "审题：以 Emotions in my growth 为题（标题照抄，不计入词数），写成长中一种深刻的情绪；内容两部分：① 引发这种情绪的具体事例；② 从中学到的东西或带来的改变。第一人称，事例用一般过去时，收获用现在完成时和一般现在时。",
+          "只选一种情绪、一件事：范文选“紧张”——上学期在全校面前做英语演讲。",
+          "事例四步走：起因（Last term, I gave an English speech in front of the whole school.）→ 表现（I was so nervous that I couldn't fall asleep. / my hands were shaking and my mind went blank）→ 转折（I saw my teacher smiling at me. I took a deep breath …）→ 结果（To my surprise, I finished it without any mistakes …）。",
+          "收获和改变：From this experience, I've learned that being nervous is normal. If we stay calm and believe in ourselves, we can do better than we think. Now I'm more confident than before.",
+          "易错点：so … that（不是 so that）；feel nervous（形容词）；smile at sb.；to one's surprise；clapped 双写 p；事例全用过去时。"
         ],
         "vocabulary": [
-          "emotion 情绪；情感",
-          "growth 成长",
+          "emotion 情绪",
           "nervousness 紧张",
-          "unforgettable 难忘的",
-          "give a speech 发表演讲",
+          "give a speech 做演讲",
           "in front of 在……前面",
+          "so … that … 如此……以至于……",
+          "fall asleep 入睡",
           "shake 发抖",
-          "anxiety 焦虑",
-          "remind sb to do sth 提醒某人做某事",
+          "go blank 变得一片空白",
+          "smile at 对……微笑",
           "take a deep breath 深吸一口气",
-          "focus on 专注于",
-          "gather one's courage 鼓起勇气",
-          "applause 掌声",
-          "weakness 弱点",
+          "to one's surprise 令某人惊讶的是",
+          "clap for 为……鼓掌",
+          "normal 正常的",
+          "stay calm 保持冷静",
+          "believe in oneself 相信自己",
           "confident 自信的"
         ],
-        "tips": "情绪类作文要“有事例、有细节、有变化”：写出情绪最强烈时的身体反应和心理活动，再写转折和收获；结尾的感悟要与开头呼应，避免空喊口号。"
+        "tips": "写情绪要“看得见”：用睡不着、手发抖、脑子空白这些细节代替 very nervous。本范文正文 106 词（标题不计入），符合“100 词左右”；老师、学校都用泛称，不出现真实人名、校名。"
       }
     }
   ]

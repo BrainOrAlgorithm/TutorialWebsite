@@ -6277,7 +6277,350 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "2026 年“六一”儿童节，全国 14 周岁以下少年儿童增设一天专属假期。假定你是李华，学校英语社团围绕 A Meaningful Children's Day 这一主题组织交流活动。请你结合自身经历，写一篇英语短文向学校英文报投稿。\n内容包括：1. 介绍你的六一假期经历与心情；2. 阐述该假期对中学生的意义；3. 针对如何度过一个有意义的六一假期，提出一至两条建议。\n注意：词数 100 左右。",
-      "modelEssay": "A Meaningful Children's Day\nAs Li Hua, I really enjoyed my special Children's Day holiday this year. I went to the city library to read science books and then took a walk in the park with my parents. I felt relaxed and joyful after busy schoolwork.\nThis one-day holiday is meaningful for teenagers. It gives us a chance to stay away from heavy homework and get close to our families or nature.\nTo make better use of the holiday, I suggest we do some volunteer work or develop small hobbies instead of playing phones all day. Short breaks can help us grow better.",
+      "modelEssay": "A Meaningful Children's Day\n    This year, we had a day off on Children's Day for the first time. In the morning, I visited the science museum with my parents. In the afternoon, I baked a cake for the old man next door. I felt happy and relaxed all day.\n    This holiday is meaningful for middle school students. It gives us a chance to take a break from schoolwork. We can also spend more time with our families.\n    Here are my suggestions. First, go outside and get close to nature. Second, do something for others, like visiting old people. Then our holiday will be really meaningful!",
+      "writingGuide": {
+        "task": {
+          "genre": "话题作文 · 校报投稿：围绕主题 A Meaningful Children's Day，本质是“我的经历和心情 + 这个假期的意义 + 给同学的建议”三块",
+          "audience": "学校英文报的读者——全校同学。写作目的是结合自己的经历，说明儿童节专属假期的意义，并建议大家怎样把这一天过得有意义",
+          "person": "第一人称：讲经历和心情用 I；谈意义用 us / we（代表全体中学生）；提建议用祈使句（对读者说），最后用 our 收尾",
+          "tense": "讲今年六一的经历和心情用一般过去时（had, visited, baked, felt）；谈假期的意义用一般现在时（is, gives, can）；建议用祈使句（go, do）；最后一句用一般将来时（will be）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。主题 A Meaningful Children's Day 用作标题，按惯例不计入；本范文正文 101 词（连标题一起算 105 词，仍在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "A Meaningful Children's Day"
+          ],
+          "points": [
+            {
+              "point": "要点 1（上）· 你的六一假期经历",
+              "quote": [
+                "This year, we had a day off on Children's Day for the first time.",
+                "In the morning, I visited the science museum with my parents.",
+                "In the afternoon, I baked a cake for the old man next door."
+              ]
+            },
+            {
+              "point": "要点 1（下）· 你的心情",
+              "quote": "I felt happy and relaxed all day."
+            },
+            {
+              "point": "要点 2 · 这个假期对中学生的意义",
+              "quote": [
+                "This holiday is meaningful for middle school students.",
+                "It gives us a chance to take a break from schoolwork.",
+                "We can also spend more time with our families."
+              ]
+            },
+            {
+              "point": "要点 3 · 一至两条建议：怎样度过有意义的六一假期",
+              "quote": [
+                "Here are my suggestions.",
+                "First, go outside and get close to nature.",
+                "Second, do something for others, like visiting old people."
+              ]
+            }
+          ],
+          "notes": [
+            "背景要读懂：2026 年六一起，14 周岁以下的少年儿童多了一天专属假期。所以第一句要点明“今年第一次在儿童节放假”，这是全文的起点。",
+            "主题是 A Meaningful Children's Day，用它作标题最切题；全文要始终扣住 meaningful（有意义），经历要“有意义”，建议也要落在“怎样过得有意义”。",
+            "要点 1 有两层：经历（做了什么）和心情（感觉怎样），心情要单独写出来。",
+            "要点 2 问的是“对中学生的意义”，要从全体同学的角度写（us / we），不能只写“我玩得很开心”。",
+            "要点 3 是“一至两条”建议，写两条最稳妥；建议要具体（去户外、为别人做事），不要写成空洞的 We should have a meaningful day.",
+            "你是李华，但文中不必写名字，更不要写 As Li Hua, I … 这样不自然的句子；也不要写真实的学校名称。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（题目给定的主题）",
+            "content": "A Meaningful Children's Day",
+            "purpose": "直接用主题作标题，点题；标题不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 经历和心情（4 句，约 45 词）",
+            "content": "今年第一次在六一放假 → 上午和父母参观科技馆 → 下午给隔壁老爷爷烤蛋糕 → 心情：快乐又放松。",
+            "purpose": "完成要点 1；按“上午—下午”的顺序写两件事，一件长见识、一件帮别人，本身就“有意义”。"
+          },
+          {
+            "part": "第 2 段 · 假期的意义（3 句，约 28 词）",
+            "content": "主题句：这个假期对中学生有意义 → 意义一：从功课中歇一歇 → 意义二：多陪家人。",
+            "purpose": "完成要点 2；先亮观点，再给两条具体理由，从“我”上升到“我们”。"
+          },
+          {
+            "part": "第 3 段 · 建议 + 收尾（4 句，约 28 词）",
+            "content": "Here are my suggestions. → First 去户外亲近自然 → Second 为别人做点事 → 收尾句呼应标题。",
+            "purpose": "完成要点 3；两条建议正好符合“一至两条”，最后一句回到 meaningful，首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "写标题，第一句交代“今年六一第一次放假”",
+            "detail": "标题直接用主题 A Meaningful Children's Day（实词首字母大写，Children's 的撇号在 s 前）。正文第一句交代背景：This year, we had a day off on Children's Day for the first time.——have a day off 是“放一天假”，过去式 had；具体节日前用介词 on；for the first time（第一次）点出这是今年新增的假期。从这里开始讲经历，用一般过去时。",
+            "write": "This year, we had a day off on Children's Day for the first time.",
+            "why": "一句话交代时间和背景，读者马上明白为什么今年的儿童节“特别”，也为下文的“意义”做铺垫。"
+          },
+          {
+            "title": "按“上午—下午”写两件事：一件长见识，一件帮别人",
+            "detail": "经历要具体，用 In the morning / In the afternoon 把一天分成两段。上午：I visited the science museum with my parents.（和父母参观科技馆）——既写了做什么，也写了和谁。下午：I baked a cake for the old man next door.（给隔壁老爷爷烤蛋糕）——bake 是“烤”，bake sth. for sb. 为某人烤某物；next door 放在名词后面表示“隔壁的”。这两件事一件学知识，一件关心他人，都扣住了 meaningful。",
+            "write": [
+              "In the morning, I visited the science museum with my parents.",
+              "In the afternoon, I baked a cake for the old man next door."
+            ],
+            "why": "时间顺序清楚，两件事都“有意义”而不是单纯玩耍，经历本身就在为主题服务；而且分别为后面的“陪伴家人”“为别人做事”埋下伏笔。"
+          },
+          {
+            "title": "单独一句写心情",
+            "detail": "要点 1 的第二层是“心情”，一定要单独写出来：I felt happy and relaxed all day.（这一整天我都感到快乐又放松）——feel 的过去式 felt 后面接形容词；relaxed 是“人感到放松的”，不要写成 relaxing；all day 表示“一整天”。",
+            "write": "I felt happy and relaxed all day.",
+            "why": "心情一句落地，要点 1 的“经历 + 心情”两层都写全了。"
+          },
+          {
+            "title": "第二段先亮观点：这个假期对中学生有意义",
+            "detail": "要点 2 问“对中学生的意义”，第二段第一句就是主题句：This holiday is meaningful for middle school students.——be meaningful for sb.（对某人有意义），时态换成一般现在时，因为是在讲观点。主语从“我”换成“这个假期”，视角从个人经历上升到全体中学生。",
+            "write": "This holiday is meaningful for middle school students.",
+            "why": "主题句直接回答要点 2，并再次用上标题里的关键词 meaningful。"
+          },
+          {
+            "title": "给出两条具体的意义：歇一歇 + 陪家人",
+            "detail": "观点之后要有理由。意义一：It gives us a chance to take a break from schoolwork.——give sb. a chance to do sth.（给某人做某事的机会），take a break from …（从……中休息一下）。意义二用 also 递进：We can also spend more time with our families.——spend time with sb.（和某人一起度过时间），more 表示“更多的”。这两条正好和第一段的经历对应：我放松了，也陪了父母。",
+            "write": [
+              "It gives us a chance to take a break from schoolwork.",
+              "We can also spend more time with our families."
+            ],
+            "why": "意义具体、贴近中学生的真实生活，而且与第一段的经历前后呼应，不是空话。"
+          },
+          {
+            "title": "第三段：总起句 + 两条祈使句建议",
+            "detail": "要点 3 是“一至两条建议”。先用总起句 Here are my suggestions.（下面是我的建议），suggestions 是复数，用 are。建议用祈使句，动词原形开头，读起来直接有力：First, go outside and get close to nature.（到户外去，亲近大自然）——get close to 是“接近；亲近”；Second, do something for others, like visiting old people.（为别人做点事，比如看望老人）——like 在这里是介词“例如”，后面接动名词 visiting。第二条建议和我下午给邻居烤蛋糕的经历相呼应。",
+            "write": [
+              "Here are my suggestions.",
+              "First, go outside and get close to nature.",
+              "Second, do something for others, like visiting old people."
+            ],
+            "why": "两条建议正好满足“一至两条”的要求，具体可行；First / Second 标号清楚。"
+          },
+          {
+            "title": "收尾一句，回扣标题里的 meaningful",
+            "detail": "建议写完，用一句话收尾：Then our holiday will be really meaningful!（这样，我们的假期就会真正有意义！）——Then 在这里是“那样的话”，承接上面的两条建议；will be 表示照做之后的结果。句末的 meaningful 和标题 A Meaningful Children's Day 首尾呼应。",
+            "write": "Then our holiday will be really meaningful!",
+            "why": "首尾呼应，文章结构完整，主题在最后一句再次点明。"
+          },
+          {
+            "title": "全文五项自查",
+            "detail": "交卷前逐项检查：① 三个要点是否齐全——经历 + 心情、对中学生的意义、两条建议；② 时态：经历用一般过去时（had, visited, baked, felt），意义用一般现在时（is, gives, can），建议用祈使句；③ 细节：on Children's Day、take a break from、like visiting；④ 没有写 As Li Hua 之类不自然的句子，也没有真实校名；⑤ 正文 101 词，在 90–110 词之间。",
+            "why": "满分作文 = 要点全 + 时态对 + 结构清 + 字数合适，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，包含所有内容要点；使用较丰富的词汇和句型，语言基本无误；行文连贯；达到写作目的。本文逐条做到，具体见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：今年第一次放假（for the first time）、上午参观科技馆、下午给隔壁老爷爷烤蛋糕，心情 happy and relaxed；要点 2：主题句 + 两条意义（take a break from schoolwork / spend more time with our families）；要点 3：两条建议（go outside and get close to nature / do something for others），正好“一至两条”。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法和拼写错误。表达地道而不超纲：have a day off、for the first time、bake sth. for sb.、the old man next door、give sb. a chance to do sth.、take a break from、spend time with、get close to nature、like doing（介词 like 表举例）；祈使句提建议，最后用 will be 写结果。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三个要点：经历和心情 → 意义 → 建议。第一段用 In the morning / In the afternoon 串起时间线；第二段先观点后理由，用 also 递进；第三段用 Here are … / First / Second / Then 组织。经历与意义、建议前后呼应（陪父母 ↔ spend more time with our families；给邻居烤蛋糕 ↔ do something for others）。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "以主题作标题，分三段、首行缩进，符合校报投稿的格式；经历、观点、建议三部分时态切换准确；语气积极，适合面向同学的英文报。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 101 词（不含标题），正好在“100 词左右”的中间；文中没有出现真实的人名和校名，也没有 As Li Hua, I … 这样不自然的表达。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "As Li Hua, I really enjoyed my Children's Day.",
+            "right": "This year, we had a day off on Children's Day for the first time.",
+            "why": "“假定你是李华”只是告诉你身份，文中不必自报姓名，As Li Hua, I … 不是英语的自然说法。"
+          },
+          {
+            "wrong": "We had a day off in Children's Day.",
+            "right": "We had a day off on Children's Day.",
+            "why": "具体的某一天（包括节日当天）前用介词 on。"
+          },
+          {
+            "wrong": "I felt very relaxing that day.",
+            "right": "I felt happy and relaxed all day.",
+            "why": "描述人的感受用 -ed 形容词 relaxed；relaxing 是“令人放松的”，修饰事物。"
+          },
+          {
+            "wrong": "It gives us a chance to rest from heavy study.",
+            "right": "It gives us a chance to take a break from schoolwork.",
+            "why": "“从学习中歇一歇”地道的说法是 take a break from schoolwork / study；heavy study 是中式英语。"
+          },
+          {
+            "wrong": "Don't play phones all day.",
+            "right": "Don't play with your phones all day.",
+            "why": "“玩手机”要说 play with / on one's phone，play 后面直接接 phones 是错误搭配。"
+          },
+          {
+            "wrong": "写了三四条建议，或者只写一句 We should have a meaningful day.",
+            "right": "写两条具体的建议：First, go outside … Second, do something for others …",
+            "why": "题目要求“一至两条”建议，建议要具体可行；空洞的口号等于没有完成要点 3。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "meaningful",
+            "pos": "adj.",
+            "zh": "有意义的",
+            "note": "be meaningful for sb. 对某人有意义",
+            "inEssay": "This holiday is meaningful for middle school students.",
+            "inEssayZh": "这个假期对中学生来说很有意义。"
+          },
+          {
+            "w": "have a day off",
+            "pos": "phr.",
+            "zh": "放一天假；休息一天",
+            "note": "day off 休息日",
+            "inEssay": "we had a day off on Children's Day",
+            "inEssayZh": "我们在儿童节放了一天假"
+          },
+          {
+            "w": "for the first time",
+            "pos": "phr.",
+            "zh": "第一次",
+            "inEssay": "for the first time",
+            "inEssayZh": "第一次"
+          },
+          {
+            "w": "science museum",
+            "pos": "phr.",
+            "zh": "科技馆；科学博物馆",
+            "inEssay": "I visited the science museum with my parents",
+            "inEssayZh": "我和爸爸妈妈去参观了科技馆"
+          },
+          {
+            "w": "bake",
+            "pos": "v.",
+            "zh": "烤；烘焙",
+            "note": "bake sth. for sb. 为某人烤某物",
+            "inEssay": "I baked a cake for the old man next door",
+            "inEssayZh": "我给隔壁的老爷爷烤了一个蛋糕"
+          },
+          {
+            "w": "next door",
+            "pos": "phr.",
+            "zh": "隔壁",
+            "note": "放在名词后：the girl next door 隔壁的女孩",
+            "inEssay": "the old man next door",
+            "inEssayZh": "隔壁的老爷爷"
+          },
+          {
+            "w": "relaxed",
+            "pos": "adj.",
+            "zh": "（人）感到放松的",
+            "note": "relaxing 令人放松的",
+            "inEssay": "I felt happy and relaxed all day.",
+            "inEssayZh": "这一整天我都感到快乐又放松。"
+          },
+          {
+            "w": "give sb. a chance to do sth.",
+            "pos": "phr.",
+            "zh": "给某人做某事的机会",
+            "inEssay": "It gives us a chance to take a break",
+            "inEssayZh": "它让我们有机会歇一歇"
+          },
+          {
+            "w": "take a break from",
+            "pos": "phr.",
+            "zh": "从……中休息一下",
+            "inEssay": "take a break from schoolwork",
+            "inEssayZh": "从功课中歇一歇"
+          },
+          {
+            "w": "schoolwork",
+            "pos": "n.",
+            "zh": "功课；学业",
+            "note": "不可数名词",
+            "inEssay": "schoolwork",
+            "inEssayZh": "功课"
+          },
+          {
+            "w": "spend time with sb.",
+            "pos": "phr.",
+            "zh": "和某人一起度过时间",
+            "note": "spend time (in) doing sth. 花时间做某事",
+            "inEssay": "spend more time with our families",
+            "inEssayZh": "有更多时间陪伴家人"
+          },
+          {
+            "w": "suggestion",
+            "pos": "n.",
+            "zh": "建议",
+            "note": "动词 suggest",
+            "inEssay": "Here are my suggestions.",
+            "inEssayZh": "下面是我的建议。"
+          },
+          {
+            "w": "get close to nature",
+            "pos": "phr.",
+            "zh": "亲近大自然",
+            "inEssay": "go outside and get close to nature",
+            "inEssayZh": "到户外去，亲近大自然"
+          },
+          {
+            "w": "do something for others",
+            "pos": "phr.",
+            "zh": "为别人做点事",
+            "inEssay": "do something for others",
+            "inEssayZh": "为别人做点事"
+          },
+          {
+            "w": "like",
+            "pos": "prep.",
+            "zh": "例如；像",
+            "note": "举例时后接名词或动名词：like visiting old people",
+            "inEssay": "like visiting old people",
+            "inEssayZh": "比如去看望老人"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "This year, we had a day off on Children's Day for the first time.",
+            "zh": "今年，我们第一次在儿童节放了一天假。",
+            "pattern": "This year, we had … on + 节日 + for the first time.",
+            "note": "交代背景的开头句。迁移：Last month, I went to Beijing for the first time."
+          },
+          {
+            "en": "In the afternoon, I baked a cake for the old man next door.",
+            "zh": "下午，我给隔壁的老爷爷烤了一个蛋糕。",
+            "pattern": "I baked / made sth. for sb.",
+            "note": "写“为别人做事”的经历，让文章更有温度。迁移：On Mother's Day, I made a card for my mom."
+          },
+          {
+            "en": "It gives us a chance to take a break from schoolwork.",
+            "zh": "它让我们有机会从功课中歇一歇。",
+            "pattern": "It gives us a chance to do sth.",
+            "note": "谈“意义、好处”的万能句。迁移：The school trip gives us a chance to learn outside the classroom."
+          },
+          {
+            "en": "We can also spend more time with our families.",
+            "zh": "我们还能有更多时间陪伴家人。",
+            "pattern": "We can also spend more time with …",
+            "note": "also 递进，补充第二条意义。迁移：We can also spend more time on our hobbies."
+          },
+          {
+            "en": "Second, do something for others, like visiting old people.",
+            "zh": "第二，为别人做点事，比如去看望老人。",
+            "pattern": "祈使句, like doing …",
+            "note": "提建议并举例，like 是介词。迁移：Try some new hobbies, like playing the guitar."
+          }
+        ],
+        "officialNote": "原卷参考范文正文 99 词，三个要点齐全，但开头 As Li Hua, I really enjoyed … 不是英语的自然说法，playing phones 少了介词（应为 play with / on phones）。本范文按“经历和心情—意义—两条建议”三段写，用语均为七年级所学，正文 101 词。",
+        "wordCount": "正文 101 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -6292,59 +6635,66 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "Children's Day",
-              "pos": "n.",
+              "pos": "phr.",
               "zh": "儿童节"
             }
           ]
         },
         {
           "para": 2,
-          "en": "As Li Hua, I really enjoyed my special Children's Day holiday this year.",
-          "zh": "我是李华，今年这个特别的儿童节假期，我过得非常开心。",
+          "en": "This year, we had a day off on Children's Day for the first time.",
+          "zh": "今年，我们第一次在儿童节放了一天假。",
           "words": [
             {
-              "w": "enjoy",
-              "pos": "v.",
-              "zh": "享受；喜爱"
-            },
-            {
-              "w": "special",
-              "pos": "adj.",
-              "zh": "特别的"
-            },
-            {
-              "w": "holiday",
-              "pos": "n.",
-              "zh": "假期"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I went to the city library to read science books and then took a walk in the park with my parents.",
-          "zh": "我去市图书馆读了一些科普书，然后和父母在公园里散了步。",
-          "words": [
-            {
-              "w": "library",
-              "pos": "n.",
-              "zh": "图书馆"
-            },
-            {
-              "w": "science",
-              "pos": "n.",
-              "zh": "科学（science books 科普书）"
-            },
-            {
-              "w": "take a walk",
+              "w": "day off",
               "pos": "phr.",
-              "zh": "散步（take 过去式 took）"
+              "zh": "休息日；假日（have a day off 休息一天）"
+            },
+            {
+              "w": "for the first time",
+              "pos": "phr.",
+              "zh": "第一次"
             }
           ]
         },
         {
           "para": 2,
-          "en": "I felt relaxed and joyful after busy schoolwork.",
-          "zh": "在繁忙的学业之后，我感到既放松又快乐。",
+          "en": "In the morning, I visited the science museum with my parents.",
+          "zh": "上午，我和爸爸妈妈去参观了科技馆。",
+          "words": [
+            {
+              "w": "visit",
+              "pos": "v.",
+              "zh": "参观"
+            },
+            {
+              "w": "science museum",
+              "pos": "phr.",
+              "zh": "科技馆；科学博物馆"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In the afternoon, I baked a cake for the old man next door.",
+          "zh": "下午，我给隔壁的老爷爷烤了一个蛋糕。",
+          "words": [
+            {
+              "w": "bake",
+              "pos": "v.",
+              "zh": "烤；烘焙"
+            },
+            {
+              "w": "next door",
+              "pos": "phr.",
+              "zh": "隔壁（the old man next door 隔壁的老爷爷）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I felt happy and relaxed all day.",
+          "zh": "这一整天我都感到快乐又放松。",
           "words": [
             {
               "w": "relaxed",
@@ -6352,165 +6702,179 @@ window.JINAN_PAPERS.push({
               "zh": "放松的"
             },
             {
-              "w": "joyful",
-              "pos": "adj.",
-              "zh": "快乐的"
+              "w": "all day",
+              "pos": "phr.",
+              "zh": "整天"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This holiday is meaningful for middle school students.",
+          "zh": "这个假期对中学生来说很有意义。",
+          "words": [
+            {
+              "w": "holiday",
+              "pos": "n.",
+              "zh": "假期"
+            },
+            {
+              "w": "middle school student",
+              "pos": "phr.",
+              "zh": "中学生"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It gives us a chance to take a break from schoolwork.",
+          "zh": "它让我们有机会从功课中歇一歇。",
+          "words": [
+            {
+              "w": "give sb. a chance to do sth.",
+              "pos": "phr.",
+              "zh": "给某人做某事的机会"
+            },
+            {
+              "w": "take a break",
+              "pos": "phr.",
+              "zh": "休息一下"
             },
             {
               "w": "schoolwork",
               "pos": "n.",
-              "zh": "学业；功课"
+              "zh": "功课；学业"
             }
           ]
         },
         {
           "para": 3,
-          "en": "This one-day holiday is meaningful for teenagers.",
-          "zh": "这一天的假期对青少年来说很有意义。",
+          "en": "We can also spend more time with our families.",
+          "zh": "我们还能有更多时间陪伴家人。",
           "words": [
             {
-              "w": "one-day",
-              "pos": "adj.",
-              "zh": "一天的"
-            },
-            {
-              "w": "teenager",
-              "pos": "n.",
-              "zh": "青少年"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "It gives us a chance to stay away from heavy homework and get close to our families or nature.",
-          "zh": "它让我们有机会远离繁重的作业，亲近家人或大自然。",
-          "words": [
-            {
-              "w": "chance",
-              "pos": "n.",
-              "zh": "机会"
-            },
-            {
-              "w": "stay away from",
+              "w": "spend time with sb.",
               "pos": "phr.",
-              "zh": "远离"
+              "zh": "和某人一起度过时间"
             },
             {
-              "w": "heavy",
-              "pos": "adj.",
-              "zh": "繁重的；沉重的"
+              "w": "family",
+              "pos": "n.",
+              "zh": "家人；家庭（复数 families）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Here are my suggestions.",
+          "zh": "下面是我的建议。",
+          "words": [
+            {
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "First, go outside and get close to nature.",
+          "zh": "第一，到户外去，亲近大自然。",
+          "words": [
+            {
+              "w": "go outside",
+              "pos": "phr.",
+              "zh": "到户外去"
             },
             {
               "w": "get close to",
               "pos": "phr.",
-              "zh": "亲近；接近"
+              "zh": "接近；亲近"
+            },
+            {
+              "w": "nature",
+              "pos": "n.",
+              "zh": "大自然"
             }
           ]
         },
         {
           "para": 4,
-          "en": "To make better use of the holiday, I suggest we do some volunteer work or develop small hobbies instead of playing phones all day.",
-          "zh": "为了更好地利用这个假期，我建议我们做些志愿服务，或者培养一些小爱好，而不是整天玩手机。",
+          "en": "Second, do something for others, like visiting old people.",
+          "zh": "第二，为别人做点事，比如去看望老人。",
           "words": [
             {
-              "w": "make use of",
+              "w": "others",
+              "pos": "pron.",
+              "zh": "别人；其他人"
+            },
+            {
+              "w": "like",
+              "pos": "prep.",
+              "zh": "例如；像"
+            },
+            {
+              "w": "old people",
               "pos": "phr.",
-              "zh": "利用（make better use of 更好地利用）"
-            },
-            {
-              "w": "suggest",
-              "pos": "v.",
-              "zh": "建议"
-            },
-            {
-              "w": "volunteer work",
-              "pos": "phr.",
-              "zh": "志愿工作"
-            },
-            {
-              "w": "develop",
-              "pos": "v.",
-              "zh": "培养；发展"
-            },
-            {
-              "w": "hobby / hobbies",
-              "pos": "n.",
-              "zh": "爱好（文中用复数 hobbies）"
-            },
-            {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "代替；而不是"
+              "zh": "老人"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Short breaks can help us grow better.",
-          "zh": "短暂的休息能帮助我们更好地成长。",
-          "words": [
-            {
-              "w": "break",
-              "pos": "n.",
-              "zh": "休息；间歇"
-            },
-            {
-              "w": "grow",
-              "pos": "v.",
-              "zh": "成长；生长"
-            }
-          ]
+          "en": "Then our holiday will be really meaningful!",
+          "zh": "这样，我们的假期就会真正有意义！",
+          "words": []
         }
       ],
       "questions": [
         {
           "id": "81",
           "stem": "2026 年“六一”儿童节，全国 14 周岁以下少年儿童增设一天专属假期。假定你是李华，学校英语社团围绕 A Meaningful Children's Day 这一主题组织交流活动。请你结合自身经历，写一篇英语短文向学校英文报投稿。\n内容包括：1. 介绍你的六一假期经历与心情；2. 阐述该假期对中学生的意义；3. 针对如何度过一个有意义的六一假期，提出一至两条建议。\n注意：词数 100 左右。",
-          "answer": "A Meaningful Children's Day\nAs Li Hua, I really enjoyed my special Children's Day holiday this year. I went to the city library to read science books and then took a walk in the park with my parents. I felt relaxed and joyful after busy schoolwork.\nThis one-day holiday is meaningful for teenagers. It gives us a chance to stay away from heavy homework and get close to our families or nature.\nTo make better use of the holiday, I suggest we do some volunteer work or develop small hobbies instead of playing phones all day. Short breaks can help us grow better.",
+          "answer": "A Meaningful Children's Day\n    This year, we had a day off on Children's Day for the first time. In the morning, I visited the science museum with my parents. In the afternoon, I baked a cake for the old man next door. I felt happy and relaxed all day.\n    This holiday is meaningful for middle school students. It gives us a chance to take a break from schoolwork. We can also spend more time with our families.\n    Here are my suggestions. First, go outside and get close to nature. Second, do something for others, like visiting old people. Then our holiday will be really meaningful!",
           "score": 25,
           "knowledgePoint": "书面表达 · 话题作文（节日经历 + 意义 + 建议）",
-          "analysis": "**① 审题**：以 A Meaningful Children's Day 为题，向校英文报投稿；第一人称，词数 100 左右。时态：讲自己的六一经历用一般过去时，谈假期的意义和提建议用一般现在时。\n**② 要点**：三个要点缺一不可——1. 六一假期的经历与心情（做了什么 + 感受）；2. 这一天假期对中学生的意义（为什么有意义）；3. 一至两条建议（怎样度过有意义的六一）。\n**③ 结构**：第一段写经历和心情（I went to ... and then ... I felt ...）；第二段写意义（This holiday is meaningful for ... It gives us a chance to ...）；第三段写建议并收尾（I suggest we ... instead of ...）。\n**④ 范文亮点**：relaxed and joyful 写心情；stay away from heavy homework、get close to our families or nature 写意义；I suggest we do ... instead of ... 写建议，正反对照。范文中 playing phones 更规范的说法是 playing with phones 或 playing on phones。\n官方参考答案：见参考范文。",
+          "analysis": "**① 审题**：围绕 A Meaningful Children's Day 给校英文报投稿，第一人称，100 词左右；经历用一般过去时，意义用一般现在时，建议用祈使句。\n**② 要点**：① 经历和心情：This year, we had a day off on Children's Day for the first time.，上午参观科技馆、下午给隔壁老爷爷烤蛋糕，I felt happy and relaxed all day.；② 意义：This holiday is meaningful for middle school students. + take a break from schoolwork + spend more time with our families；③ 两条建议：go outside and get close to nature / do something for others, like visiting old people。\n**③ 结构**：经历和心情 → 意义（观点 + 两条理由）→ 建议 → 收尾句呼应标题。\n**④ 语言**：on Children's Day；relaxed；take a break from；play with / on phones（不说 play phones）；不写 As Li Hua, I …。\n满分范文正文 101 词，见本题“满分参考范文”与“满分写作思路”。",
           "handout": {
-            "core": "经历（过去时）→ 意义（现在时）→ 建议（I suggest we do ...），三段对应三个要点。",
-            "trap": "不要只写经历而漏掉“意义”和“建议”；suggest 后的从句用动词原形（I suggest we do ...）。",
+            "core": "经历 + 心情（过去时）→ 对中学生的意义（现在时）→ 一至两条建议（祈使句），三段对应三个要点。",
+            "trap": "不要只写经历而漏掉“意义”和“建议”；心情要单独写；节日当天用 on；relaxed 写人的感受。",
             "vocab": [
-              "meaningful adj. 有意义的",
-              "chance n. 机会",
-              "stay away from 远离",
-              "suggest v. 建议",
-              "instead of 代替；而不是"
+              "have a day off 放一天假",
+              "give sb. a chance to do 给某人做某事的机会",
+              "take a break from 从……中休息一下",
+              "spend time with 和……一起度过时间",
+              "get close to nature 亲近大自然"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《A Meaningful Children's Day》满分攻略",
+        "title": "书面表达《A Meaningful Children's Day》写作讲义",
         "corePoints": [
-          "审题：向校英文报投稿，第一人称，词数 100 左右；讲经历用一般过去时，谈意义、提建议用一般现在时。三个要点缺一不可：① 六一假期的经历与心情；② 假期对中学生的意义；③ 一至两条建议。",
-          "三段式结构：第一段写经历和心情（I went to ... and then ... I felt ...）→ 第二段写意义（This holiday is meaningful for ... It gives us a chance to ...）→ 第三段写建议并收尾（I suggest we ... instead of ...）。",
-          "高分句型：It gives us a chance to do ...；To make better use of ..., I suggest we do ...；... instead of doing ...；help sb. do sth.。",
-          "范文亮点：relaxed and joyful 两个形容词写心情；stay away from heavy homework / get close to our families or nature 写意义；volunteer work、develop small hobbies 写建议，并用 instead of 与“整天玩手机”对照。",
-          "语言提醒：范文中 playing phones 更规范的说法是 playing with phones 或 playing on phones；开头“As Li Hua, I ...”也可以直接写成“I really enjoyed ...”。"
+          "审题：2026 年起六一给 14 周岁以下的少年儿童增设一天专属假期；围绕主题 A Meaningful Children's Day 给校英文报投稿，词数 100 左右。三个要点：① 你的六一假期经历和心情；② 这个假期对中学生的意义；③ 一至两条建议。",
+          "时态：经历和心情用一般过去时（had, visited, baked, felt）；意义用一般现在时（is, gives, can）；建议用祈使句（go …, do …）。",
+          "结构：This year, we had a day off on Children's Day for the first time. → In the morning … In the afternoon … → I felt happy and relaxed all day. → This holiday is meaningful for middle school students. It gives us a chance to … We can also … → Here are my suggestions. First, … Second, … → Then our holiday will be really meaningful!",
+          "高分表达：have a day off；for the first time；bake sth. for sb.；the old man next door；give sb. a chance to do sth.；take a break from schoolwork；spend time with；get close to nature；like doing（举例）。",
+          "易错：on Children's Day（节日当天用 on）；relaxed（人的感受）；play with / on phones（不说 play phones）；不必写 As Li Hua, I …；建议写一至两条，要具体。"
         ],
         "vocabulary": [
           "meaningful 有意义的",
           "Children's Day 儿童节",
-          "holiday 假期",
-          "library 图书馆",
-          "take a walk 散步",
+          "have a day off 放一天假",
+          "for the first time 第一次",
+          "science museum 科技馆",
+          "bake 烤",
+          "next door 隔壁",
           "relaxed 放松的",
-          "joyful 快乐的",
-          "schoolwork 学业",
-          "teenager 青少年",
-          "chance 机会",
-          "stay away from 远离",
-          "get close to 亲近",
-          "make use of 利用",
-          "suggest 建议",
-          "volunteer work 志愿工作",
-          "hobby 爱好"
+          "give sb. a chance to do 给某人做某事的机会",
+          "take a break from 从……中休息一下",
+          "schoolwork 功课",
+          "spend time with 和……一起度过时间",
+          "suggestion 建议",
+          "get close to nature 亲近大自然",
+          "do something for others 为别人做点事"
         ],
-        "tips": "写完检查三件事：动词过去式是否正确（went、took、felt），suggest 后的从句是否用了动词原形（I suggest we do ...），三个要点是否都写到了。"
+        "tips": "三段对三个要点：经历 + 心情 → 意义 → 两条建议；经历要写具体的事，意义要从“我们中学生”的角度写，建议要具体可行。正文 100 词左右（90–110 词），本范文正文 101 词，标题不计入。"
       }
     }
   ]

@@ -4575,33 +4575,33 @@ window.JINAN_PAPERS.push({
       "title": "七、书面表达 · New Year, New Me",
       "type": "writing",
       "instruction": "崭新的 2026 年即将到来，请以 \"New Year, New Me\" 为题，写一篇英语作文（词数120左右），分享你的新年决心、制定这些决心的原因以及你打算如何坚持下去。",
-      "modelEssay": "New Year, New Me\n\nThe brand-new year 2026 is coming soon. It's a great time to make resolutions and plans for a better me.\n\nFirst, I want to improve my English grades this year. English is very important, and good grades can help me have more chances in the future. To achieve this, I plan to read English stories every day and listen to English tapes. I'll also do more grammar exercises.\n\nSecond, I decide to develop a healthy habit. I'll get up early and run in the park every morning. Eating more vegetables and less junk food is on my list too. A healthy body can make me study better.\n\nWhat's more, I want to help my family more. I'll do some housework like cleaning the room and washing the dishes. It can make my family happy.\n\nI believe if I stick to these resolutions, I'll become a better person in 2026. I'm really looking forward to the new year!",
+      "modelEssay": "New Year, New Me\n    A brand-new year is coming. It's a good time to make some resolutions for a better me.\n    First, I'm going to improve my English. It is my weakest subject, and I want to talk freely with foreign friends one day. So I'll read an English story and learn five new words every day.\n    Second, I'm going to exercise more. I often feel tired in class because I seldom exercise. I plan to run for half an hour after school every day.\n    To stick to these resolutions, I'll write them on a card and put it on my desk. Every Sunday, I'll check how well I've done.\n    I believe that if I keep going, I'll see a new me at the end of 2026!",
       "handout": {
-        "title": "书面表达《New Year, New Me》· 审题、结构与范文亮点",
+        "title": "书面表达《New Year, New Me》· 决心—原因—坚持 写作讲义",
         "corePoints": [
-          "审题要点：话题是新年决心，三项内容缺一不可——① 你的新年决心（What）；② 制定这些决心的原因（Why）；③ 打算怎样坚持下去（How）。写打算用一般将来时（will / be going to / plan to），说原因多用一般现在时；词数 120 左右，题目已给出。",
-          "结构：开头段点题（新年即将到来，是定下决心的好时机）→ 主体段用 First / Second / What's more 写两到三个决心，每个决心按“决心 + 原因 + 行动”展开 → 结尾段表态（只要坚持就会变得更好，期待新的一年）。",
-          "高分句型：It's a great time to do ...；To achieve this, I plan to ...；Eating more vegetables and less junk food is on my list too.（动名词短语作主语，谓语用单数）；I believe if I stick to these resolutions, I'll ...（if 条件状语从句，主将从现）。",
-          "范文亮点：brand-new、make resolutions、improve my English grades、develop a healthy habit、What's more、stick to、look forward to 等词块使用自然；三个决心分别涉及学习、健康和家庭，内容具体，每个决心都写了原因和做法。",
-          "补足“如何坚持”：范文对“怎样坚持下去”只在结尾一句带过，考场上可以再加一两句具体办法，如 I'll write my plans on a card and check them every night. / I'll ask my parents to remind me when I want to give up."
+          "审题三要点：① 新年决心；② 制定这些决心的原因；③ 打算如何坚持下去。题目 New Year, New Me 已给出；第一人称；以一般将来时为主；词数 120 左右。",
+          "结构：开头点题（A brand-new year is coming. It's a good time to make some resolutions for a better me.）→ 决心一（决心 + 原因 + 做法）→ 决心二（同样三层）→ 坚持的办法 → 结尾表信心。",
+          "每条决心写三句：First, I'm going to improve my English.（决心）→ It is my weakest subject, and I want to talk freely with foreign friends one day.（原因）→ So I'll read an English story and learn five new words every day.（做法）。",
+          "“如何坚持”要写成办法：To stick to these resolutions, I'll write them on a card and put it on my desk. Every Sunday, I'll check how well I've done.",
+          "高分句型：It's a good time to …；be going to / plan to；because 原因状语从句；To do …, I'll …；I believe that if I keep going, I'll …（主将从现）。"
         ],
         "vocabulary": [
           "brand-new 崭新的",
-          "resolution n. 决心",
-          "make resolutions 下定决心",
-          "improve v. 提高",
-          "grade n. 成绩",
-          "chance n. 机会",
-          "achieve v. 实现",
-          "grammar n. 语法",
-          "develop a healthy habit 养成健康的习惯",
-          "junk food 垃圾食品",
-          "housework n. 家务",
-          "what's more 此外",
+          "make a resolution 下决心",
+          "be going to 打算",
+          "improve 提高",
+          "weakest 最弱的",
+          "freely 自如地",
+          "foreign 外国的",
+          "seldom 很少",
+          "plan to do 计划做",
+          "half an hour 半小时",
           "stick to 坚持",
-          "look forward to 期待"
+          "check 检查",
+          "keep going 坚持下去",
+          "at the end of 在……末尾"
         ],
-        "tips": "范文约 150 词，供学习结构和句型；考场上控制在 120 词左右，可适当删减细节。范文中的“Second, I decide to develop a healthy habit.”改为“I have decided to develop ...”更地道。文中不要出现真实的姓名、校名。"
+        "tips": "决心写两条就够，每条都要有原因和具体做法（带上数字更可信），再单独写坚持的办法。注意 be going to / will 后接动词原形，if 从句用一般现在时。全文 108–132 词为宜（本范文 127 词）。"
       },
       "subtitle": "满分25分 · 词数120左右",
       "translation": [
@@ -4614,8 +4614,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The brand-new year 2026 is coming soon.",
-          "zh": "崭新的 2026 年就要到来了。",
+          "en": "A brand-new year is coming.",
+          "zh": "崭新的一年就要到来了。",
           "words": [
             {
               "w": "brand-new",
@@ -4626,202 +4626,161 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It's a great time to make resolutions and plans for a better me.",
-          "zh": "这是为成为更好的自己而下定决心、制订计划的好时机。",
+          "en": "It's a good time to make some resolutions for a better me.",
+          "zh": "这是一个为了更好的自己定下几个新年决心的好时机。",
           "words": [
             {
-              "w": "make resolutions",
+              "w": "make a resolution",
               "pos": "phr.",
-              "zh": "下定决心"
+              "zh": "下决心；定目标"
             },
             {
-              "w": "plan",
-              "pos": "n.",
-              "zh": "计划"
+              "w": "better",
+              "pos": "adj.",
+              "zh": "更好的（good 的比较级）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, I want to improve my English grades this year.",
-          "zh": "首先，今年我想提高自己的英语成绩。",
+          "en": "First, I'm going to improve my English.",
+          "zh": "第一，我打算提高我的英语水平。",
           "words": [
+            {
+              "w": "be going to do",
+              "pos": "phr.",
+              "zh": "打算做；将要做"
+            },
             {
               "w": "improve",
               "pos": "v.",
               "zh": "提高；改善"
-            },
-            {
-              "w": "grade",
-              "pos": "n.",
-              "zh": "成绩；分数"
             }
           ]
         },
         {
           "para": 3,
-          "en": "English is very important, and good grades can help me have more chances in the future.",
-          "zh": "英语非常重要，而且好成绩能让我将来拥有更多的机会。",
+          "en": "It is my weakest subject, and I want to talk freely with foreign friends one day.",
+          "zh": "英语是我最薄弱的科目，而且我希望有一天能和外国朋友自如地交谈。",
           "words": [
             {
-              "w": "help sb do sth",
-              "pos": "phr.",
-              "zh": "帮助某人做某事"
+              "w": "weak",
+              "pos": "adj.",
+              "zh": "弱的；差的（最高级 weakest）"
             },
             {
-              "w": "chance",
+              "w": "subject",
               "pos": "n.",
-              "zh": "机会"
+              "zh": "科目"
+            },
+            {
+              "w": "freely",
+              "pos": "adv.",
+              "zh": "自由地；自如地"
+            },
+            {
+              "w": "foreign",
+              "pos": "adj.",
+              "zh": "外国的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "To achieve this, I plan to read English stories every day and listen to English tapes.",
-          "zh": "为了实现这个目标，我打算每天读英语故事、听英语磁带。",
+          "en": "So I'll read an English story and learn five new words every day.",
+          "zh": "所以我每天都会读一篇英语故事，学五个新单词。",
           "words": [
             {
-              "w": "achieve",
+              "w": "story",
+              "pos": "n.",
+              "zh": "故事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, I'm going to exercise more.",
+          "zh": "第二，我打算多锻炼身体。",
+          "words": [
+            {
+              "w": "exercise",
               "pos": "v.",
-              "zh": "实现；达到"
+              "zh": "锻炼；运动"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I often feel tired in class because I seldom exercise.",
+          "zh": "我上课时常常感到疲倦，因为我很少锻炼。",
+          "words": [
+            {
+              "w": "tired",
+              "pos": "adj.",
+              "zh": "疲倦的；累的"
             },
             {
-              "w": "plan to do sth",
+              "w": "seldom",
+              "pos": "adv.",
+              "zh": "很少；不常"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I plan to run for half an hour after school every day.",
+          "zh": "我计划每天放学后跑半小时步。",
+          "words": [
+            {
+              "w": "plan to do sth.",
               "pos": "phr.",
               "zh": "计划做某事"
             },
             {
-              "w": "tape",
-              "pos": "n.",
-              "zh": "磁带"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I'll also do more grammar exercises.",
-          "zh": "我还会多做语法练习。",
-          "words": [
-            {
-              "w": "grammar",
-              "pos": "n.",
-              "zh": "语法"
-            },
-            {
-              "w": "exercise",
-              "pos": "n.",
-              "zh": "练习"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Second, I decide to develop a healthy habit.",
-          "zh": "其次，我决定养成一个健康的习惯。",
-          "words": [
-            {
-              "w": "decide to do sth",
+              "w": "half an hour",
               "pos": "phr.",
-              "zh": "决定做某事"
-            },
-            {
-              "w": "develop a habit",
-              "pos": "phr.",
-              "zh": "养成习惯"
-            },
-            {
-              "w": "healthy",
-              "pos": "adj.",
-              "zh": "健康的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "I'll get up early and run in the park every morning.",
-          "zh": "我每天早上都会早起，去公园跑步。",
-          "words": [
-            {
-              "w": "get up",
-              "pos": "phr.",
-              "zh": "起床"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Eating more vegetables and less junk food is on my list too.",
-          "zh": "多吃蔬菜、少吃垃圾食品也在我的清单上。",
-          "words": [
-            {
-              "w": "junk food",
-              "pos": "phr.",
-              "zh": "垃圾食品"
-            },
-            {
-              "w": "list",
-              "pos": "n.",
-              "zh": "清单；名单"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "A healthy body can make me study better.",
-          "zh": "健康的身体能让我学习得更好。",
-          "words": [
-            {
-              "w": "make sb do sth",
-              "pos": "phr.",
-              "zh": "使某人做某事"
+              "zh": "半小时"
             }
           ]
         },
         {
           "para": 5,
-          "en": "What's more, I want to help my family more.",
-          "zh": "此外，我想更多地帮助家人。",
+          "en": "To stick to these resolutions, I'll write them on a card and put it on my desk.",
+          "zh": "为了坚持这些决心，我会把它们写在一张卡片上，放在我的书桌上。",
           "words": [
             {
-              "w": "what's more",
+              "w": "stick to",
               "pos": "phr.",
-              "zh": "此外；而且"
-            }
-          ]
-        },
-        {
-          "para": 5,
-          "en": "I'll do some housework like cleaning the room and washing the dishes.",
-          "zh": "我会做一些家务，比如打扫房间、洗碗。",
-          "words": [
-            {
-              "w": "housework",
-              "pos": "n.",
-              "zh": "家务"
+              "zh": "坚持；遵守"
             },
             {
-              "w": "wash the dishes",
-              "pos": "phr.",
-              "zh": "洗碗"
+              "w": "resolution",
+              "pos": "n.",
+              "zh": "决心；决定"
+            },
+            {
+              "w": "card",
+              "pos": "n.",
+              "zh": "卡片"
             }
           ]
         },
         {
           "para": 5,
-          "en": "It can make my family happy.",
-          "zh": "这样能让我的家人开心。",
+          "en": "Every Sunday, I'll check how well I've done.",
+          "zh": "每个星期天，我都会检查自己做得怎么样。",
           "words": [
             {
-              "w": "make sb + adj.",
-              "pos": "phr.",
-              "zh": "使某人……"
+              "w": "check",
+              "pos": "v.",
+              "zh": "检查；核对"
             }
           ]
         },
         {
           "para": 6,
-          "en": "I believe if I stick to these resolutions, I'll become a better person in 2026.",
-          "zh": "我相信，只要我坚持这些决心，我在 2026 年就会成为一个更好的人。",
+          "en": "I believe that if I keep going, I'll see a new me at the end of 2026!",
+          "zh": "我相信，只要我坚持下去，到 2026 年底我就会看到一个全新的自己！",
           "words": [
             {
               "w": "believe",
@@ -4829,30 +4788,344 @@ window.JINAN_PAPERS.push({
               "zh": "相信"
             },
             {
-              "w": "stick to",
+              "w": "keep going",
               "pos": "phr.",
-              "zh": "坚持"
+              "zh": "坚持下去；继续努力"
             },
             {
-              "w": "resolution",
-              "pos": "n.",
-              "zh": "决心"
-            }
-          ]
-        },
-        {
-          "para": 6,
-          "en": "I'm really looking forward to the new year!",
-          "zh": "我真的很期待新的一年！",
-          "words": [
-            {
-              "w": "look forward to",
+              "w": "at the end of",
               "pos": "phr.",
-              "zh": "期待；盼望"
+              "zh": "在……末尾"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "记叙 + 说明的短文 · 新年计划（题目 New Year, New Me 已给出）：本质是“我的新年决心是什么 → 为什么定这些决心 → 怎样坚持下去”",
+          "audience": "老师和同学（一篇分享新年决心的短文），语气真诚、积极",
+          "person": "第一人称（I / me），写的是自己的决心和计划",
+          "tense": "以一般将来时为主（I'm going to, I'll, I plan to）写决心和做法；说原因、说现状用一般现在时（It is my weakest subject, I often feel tired）；结尾 if 条件句“主将从现”（if I keep going, I'll see …）；Every Sunday, I'll check how well I've done 中从句用现在完成时，表示“到那时已经做到的程度”",
+          "wordLimit": "词数 120 左右，按 108–132 词把握。题目没有说标题是否计入，本文按最严格的算法连标题一起数：全文 127 词（不含标题 123 词）",
+          "limit": [
+            108,
+            132
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "分享你的新年决心",
+              "quote": [
+                "First, I'm going to improve my English.",
+                "Second, I'm going to exercise more."
+              ]
+            },
+            {
+              "point": "制定这些决心的原因",
+              "quote": [
+                "It is my weakest subject, and I want to talk freely with foreign friends one day.",
+                "I often feel tired in class because I seldom exercise."
+              ]
+            },
+            {
+              "point": "你打算如何坚持下去（具体做法 + 坚持的办法）",
+              "quote": [
+                "So I'll read an English story and learn five new words every day.",
+                "I plan to run for half an hour after school every day.",
+                "To stick to these resolutions, I'll write them on a card and put it on my desk.",
+                "Every Sunday, I'll check how well I've done."
+              ]
+            }
+          ],
+          "notes": [
+            "三个要点：决心、原因、如何坚持。最常见的失分是只罗列决心（I will study hard. I will eat healthy food. …），不写原因和做法。",
+            "“如何坚持下去”不只是“我每天读英语”这样的做法，还可以写“用什么办法让自己不半途而废”——本文用“把决心写在卡片上放在书桌上”“每周日检查一次”，比空喊 I will never give up 具体得多。",
+            "决心写两条最合适：120 词左右的篇幅，每条决心写“决心 + 原因 + 做法”三句，再用一段写坚持的办法，正好。写三四条反而每条都写不透。",
+            "决心要具体、可检查：improve my English → read an English story and learn five new words every day；exercise more → run for half an hour after school every day。数字让计划真实可信。",
+            "题目 New Year, New Me 要首尾呼应：开头 for a better me，结尾 I'll see a new me at the end of 2026!"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（2 句）",
+            "content": "新的一年要来了 → 是为了更好的自己定决心的好时机。",
+            "purpose": "点题；for a better me 呼应题目里的 New Me。"
+          },
+          {
+            "part": "第 2 段 · 决心一：提高英语（3 句）",
+            "content": "决心（First, I'm going to improve my English.）→ 原因（最弱的科目 + 想和外国朋友自如交谈）→ 做法（每天读一篇英语故事、学五个新单词）。",
+            "purpose": "一条决心写全“决心—原因—做法”三层，要点一目了然。"
+          },
+          {
+            "part": "第 3 段 · 决心二：多锻炼（3 句）",
+            "content": "决心（Second, I'm going to exercise more.）→ 原因（上课常感到累，因为很少锻炼）→ 做法（每天放学后跑半小时）。",
+            "purpose": "和第 2 段结构平行，First / Second 让层次清楚。"
+          },
+          {
+            "part": "第 4 段 · 怎样坚持下去（2 句）",
+            "content": "把决心写在卡片上、放在书桌上 → 每周日检查完成情况。",
+            "purpose": "单独完成要点 3“如何坚持下去”，给出两个具体可行的办法。"
+          },
+          {
+            "part": "第 5 段 · 结尾（1 句）",
+            "content": "I believe that if I keep going, I'll see a new me at the end of 2026!",
+            "purpose": "表达信心，并用 a new me 呼应题目，首尾圆合。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头两句：点出“新年”和“新的我”",
+            "detail": "题目是 New Year, New Me，开头就把这两个关键词带出来。第一句写“新年”：A brand-new year is coming.——brand-new 是“崭新的”，中间有连字符；be coming 用现在进行时表示“即将到来”。第二句写“定决心、为了更好的我”：It's a good time to make some resolutions for a better me.——It's a good time to do … 是“是做……的好时机”；make a resolution 是“下决心”，这里有几条决心，所以用复数 resolutions；a better me 是“一个更好的我”，呼应题目里的 New Me。",
+            "write": [
+              "A brand-new year is coming.",
+              "It's a good time to make some resolutions for a better me."
+            ],
+            "why": "两句话就把“新年 + 定决心 + 新的我”交代清楚，开头紧扣题目，干净利落。"
+          },
+          {
+            "title": "决心一：先说决心，再说为什么",
+            "detail": "用 First 开始第一条：First, I'm going to improve my English.——be going to do 表示“打算做”，是写计划最常用的结构。紧接着说原因：It is my weakest subject, and I want to talk freely with foreign friends one day.——两个原因用 and 连接：一个是“现状”（最弱的科目，weak 的最高级 weakest），一个是“愿望”（想和外国朋友自如地交谈，freely 是副词，修饰 talk）。one day 表示“将来有一天”。",
+            "write": [
+              "First, I'm going to improve my English.",
+              "It is my weakest subject, and I want to talk freely with foreign friends one day."
+            ],
+            "why": "原因有“现状”也有“目标”，让决心显得必要又真实；要点 2“原因”在这里有了第一处对应句。"
+          },
+          {
+            "title": "决心一的做法：具体到每天做什么",
+            "detail": "原因说完，用 So 引出做法：So I'll read an English story and learn five new words every day.——will 表示将来要做的事；read an English story（English 以元音音素开头，前面用 an）和 learn five new words 两个动作并列；every day 是“每天”，两个词分开写（everyday 连写是形容词“日常的”）。数字 five 让计划具体、可检查。",
+            "write": "So I'll read an English story and learn five new words every day.",
+            "why": "做法具体到“每天、读什么、学几个”，不是空喊 I will study harder，这正是“如何坚持”的第一层。"
+          },
+          {
+            "title": "决心二：结构和第一条平行",
+            "detail": "用 Second 开始第二条，结构和上一段一样“决心—原因—做法”，读者一看就懂。决心：Second, I'm going to exercise more.；原因：I often feel tired in class because I seldom exercise.——because 引导原因状语从句，seldom 是“很少”，表示频率，放在实义动词 exercise 前面；做法：I plan to run for half an hour after school every day.——plan to do sth. 是“计划做某事”，half an hour 是“半小时”。换用 I plan to …，避免和上文的 I'll 重复。",
+            "write": [
+              "Second, I'm going to exercise more.",
+              "I often feel tired in class because I seldom exercise.",
+              "I plan to run for half an hour after school every day."
+            ],
+            "why": "两条决心结构平行，层次清楚；原因用 because 从句写得明明白白，做法同样具体到时间和频率。"
+          },
+          {
+            "title": "单独一段写“怎样坚持下去”",
+            "detail": "题目第三个要点是“你打算如何坚持下去”，单独成段最醒目。用不定式表目的开头：To stick to these resolutions, …（为了坚持这些决心）——stick to 是“坚持；遵守”，后面接名词。第一个办法：I'll write them on a card and put it on my desk.（them 指决心，it 指卡片，每天都能看到）；第二个办法：Every Sunday, I'll check how well I've done.——how well I've done 是宾语从句，意思是“自己做得怎么样”。",
+            "write": [
+              "To stick to these resolutions, I'll write them on a card and put it on my desk.",
+              "Every Sunday, I'll check how well I've done."
+            ],
+            "why": "两个办法具体可行（看得见的提醒 + 定期检查），把“如何坚持”写成了真正能照着做的方法。"
+          },
+          {
+            "title": "结尾表信心，呼应题目",
+            "detail": "最后一句用 I believe that … 表达信心，里面套一个 if 条件句：if I keep going, I'll see a new me at the end of 2026!——if 从句用一般现在时 keep，主句用一般将来时 I'll see，这就是“主将从现”；keep going 是“坚持下去”；a new me 和题目 New Me 首尾呼应；at the end of 2026 是“到 2026 年底”。",
+            "write": "I believe that if I keep going, I'll see a new me at the end of 2026!",
+            "why": "结尾既有信心又回扣题目，读者读完印象深刻；“主将从现”的 if 条件句是八年级的重点语法。"
+          },
+          {
+            "title": "全文自查：要点、语法、词数",
+            "detail": "交卷前逐项检查：① 每条决心是否都有原因和做法，“如何坚持”是否单独写清；② be going to / will / plan to 后面是否都用动词原形（improve, exercise, read, run, write, check）；③ if 从句用一般现在时 keep，不写 will keep；④ freely（副词）、weakest（最高级）、every day（分开写）拼写正确；⑤ 词数：全文 127 词（不含标题 123 词），在 108–132 之间。",
+            "why": "把三个要点和几个高频语法点逐一核对，就能保证要点满分、语言零失误。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇准确、丰富；上下文连贯；完全达到写作目的。本文决心、原因、如何坚持三个要点都有明确的对应句，逐条对照如下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "两条决心（improve my English / exercise more）各有原因（It is my weakest subject …；I often feel tired in class because I seldom exercise.）和具体做法（read an English story and learn five new words every day；run for half an hour after school every day）；第 4 段专门写坚持的办法（写在卡片上放在书桌上、每周日检查）。开头 a better me、结尾 a new me 紧扣题目。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "没有语法和拼写错误。表示计划的结构有变化：I'm going to、I'll、I plan to；用了 It's a good time to do …、最高级 weakest、副词 freely、because 原因状语从句、不定式表目的 To stick to …、宾语从句 how well I've done、I believe that + if 条件句（主将从现）。词汇 brand-new、resolution、stick to、keep going 用得准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "五段式：开头 → 决心一 → 决心二 → 坚持的办法 → 结尾。First、Second 标出两条决心，两段结构平行；So 引出做法，To stick to these resolutions 引出坚持的办法，段与段之间衔接清楚。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "第一人称，语气真诚、积极向上；题目 New Year, New Me 原样保留，结尾 I'll see a new me at the end of 2026! 首尾呼应。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 127 词（含标题；不含标题 123 词），符合“120 词左右”。每个句子都在完成要点，没有凑字的空话。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "First, I'm going to improving my English.",
+            "right": "First, I'm going to improve my English.",
+            "why": "be going to 后面接动词原形。"
+          },
+          {
+            "wrong": "It's a good time to make resolution.",
+            "right": "It's a good time to make some resolutions.",
+            "why": "resolution 是可数名词，“定几个决心”用复数，单数要加冠词 a。"
+          },
+          {
+            "wrong": "I want to talk with foreign friends free.",
+            "right": "I want to talk freely with foreign friends.",
+            "why": "修饰动词 talk 要用副词 freely；free 是形容词。"
+          },
+          {
+            "wrong": "I often feel tired in class because of I seldom exercise.",
+            "right": "I often feel tired in class because I seldom exercise.",
+            "why": "because 后接句子，because of 后接名词或代词。"
+          },
+          {
+            "wrong": "I believe that if I will keep going, I will see a new me.",
+            "right": "I believe that if I keep going, I'll see a new me …",
+            "why": "if 引导条件状语从句，主句用一般将来时，从句用一般现在时（主将从现）。"
+          },
+          {
+            "wrong": "只写 I will study hard. I will exercise more. I will help my parents. …",
+            "right": "每条决心写“决心 + 原因 + 做法”，再单独写怎样坚持",
+            "why": "题目要求写原因和如何坚持，只罗列决心等于漏掉两个要点，会降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "brand-new",
+            "pos": "adj.",
+            "zh": "崭新的；全新的",
+            "inEssay": "A brand-new year is coming.",
+            "inEssayZh": "崭新的一年就要到来了。"
+          },
+          {
+            "w": "It's a good time to do …",
+            "pos": "phr.",
+            "zh": "是做……的好时机",
+            "inEssay": "It's a good time to make some resolutions",
+            "inEssayZh": "这是一个定下几个决心的好时机"
+          },
+          {
+            "w": "make a resolution",
+            "pos": "phr.",
+            "zh": "下决心；定目标",
+            "note": "New Year's resolution 新年决心",
+            "inEssay": "make some resolutions for a better me",
+            "inEssayZh": "为了更好的自己定下几个决心"
+          },
+          {
+            "w": "be going to do",
+            "pos": "phr.",
+            "zh": "打算做某事",
+            "inEssay": "I'm going to improve my English",
+            "inEssayZh": "我打算提高我的英语水平"
+          },
+          {
+            "w": "improve",
+            "pos": "v.",
+            "zh": "提高；改善",
+            "inEssay": "improve my English",
+            "inEssayZh": "提高我的英语水平"
+          },
+          {
+            "w": "weakest",
+            "pos": "adj.",
+            "zh": "最弱的（weak 的最高级）",
+            "inEssay": "It is my weakest subject",
+            "inEssayZh": "它是我最薄弱的科目"
+          },
+          {
+            "w": "freely",
+            "pos": "adv.",
+            "zh": "自由地；自如地",
+            "note": "形容词 free",
+            "inEssay": "talk freely with foreign friends",
+            "inEssayZh": "和外国朋友自如地交谈"
+          },
+          {
+            "w": "one day",
+            "pos": "phr.",
+            "zh": "（将来）有一天",
+            "inEssay": "one day",
+            "inEssayZh": "有一天"
+          },
+          {
+            "w": "seldom",
+            "pos": "adv.",
+            "zh": "很少；不常",
+            "note": "频率副词，放在实义动词前",
+            "inEssay": "because I seldom exercise",
+            "inEssayZh": "因为我很少锻炼"
+          },
+          {
+            "w": "plan to do sth.",
+            "pos": "phr.",
+            "zh": "计划做某事",
+            "inEssay": "I plan to run for half an hour after school every day.",
+            "inEssayZh": "我计划每天放学后跑半小时步。"
+          },
+          {
+            "w": "stick to",
+            "pos": "phr.",
+            "zh": "坚持；遵守",
+            "note": "后接名词或 doing",
+            "inEssay": "To stick to these resolutions",
+            "inEssayZh": "为了坚持这些决心"
+          },
+          {
+            "w": "write … on …",
+            "pos": "phr.",
+            "zh": "把……写在……上",
+            "inEssay": "write them on a card",
+            "inEssayZh": "把它们写在一张卡片上"
+          },
+          {
+            "w": "check",
+            "pos": "v.",
+            "zh": "检查；核对",
+            "inEssay": "I'll check how well I've done",
+            "inEssayZh": "我会检查自己做得怎么样"
+          },
+          {
+            "w": "keep going",
+            "pos": "phr.",
+            "zh": "坚持下去；继续努力",
+            "inEssay": "if I keep going",
+            "inEssayZh": "只要我坚持下去"
+          },
+          {
+            "w": "at the end of",
+            "pos": "phr.",
+            "zh": "在……末尾；到……底",
+            "inEssay": "at the end of 2026",
+            "inEssayZh": "到 2026 年底"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "It's a good time to make some resolutions for a better me.",
+            "zh": "这是一个为了更好的自己定下几个新年决心的好时机。",
+            "pattern": "It's a good time to do … for …",
+            "note": "新年计划、学期计划的开头句。迁移：The new term is a good time to make a study plan."
+          },
+          {
+            "en": "It is my weakest subject, and I want to talk freely with foreign friends one day.",
+            "zh": "英语是我最薄弱的科目，而且我希望有一天能和外国朋友自如地交谈。",
+            "pattern": "It is my + 最高级 + n., and I want to …",
+            "note": "写原因时“现状 + 愿望”并列，理由更充分。迁移：It is my favorite sport, and I want to join the school team one day."
+          },
+          {
+            "en": "To stick to these resolutions, I'll write them on a card and put it on my desk.",
+            "zh": "为了坚持这些决心，我会把它们写在一张卡片上，放在我的书桌上。",
+            "pattern": "To do …, I'll …",
+            "note": "不定式放句首表目的，写“怎么做到”的好句式。迁移：To keep healthy, I'll go to bed before ten every night."
+          },
+          {
+            "en": "I believe that if I keep going, I'll see a new me at the end of 2026!",
+            "zh": "我相信，只要我坚持下去，到 2026 年底我就会看到一个全新的自己！",
+            "pattern": "I believe that if I …, I'll …",
+            "note": "结尾表决心的万能句，注意 if 从句“主将从现”。迁移：I believe that if I work hard, I'll make great progress."
+          }
+        ],
+        "officialNote": "原参考范文全文 161 词（不含标题 157 词），明显超出“120 词左右”的要求，而且三条决心之后没有专门写“如何坚持下去”。本范文全文 127 词，两条决心各写“决心—原因—做法”，并单独用一段写坚持的办法。",
+        "wordCount": "全文 127 词"
+      }
     }
   ]
 });

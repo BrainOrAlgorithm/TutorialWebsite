@@ -6152,10 +6152,373 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数120词左右",
       "passage": "学校英语社团正在开展英语好书读书分享活动，请你用英语写一篇读书报告，向社团成员推荐一本触动过你的好书。\n内容包括：\n1. 书籍基本信息：书名，作者，类型，简单的大众评价；\n2. 主要人物及核心故事情节；\n3. 你的阅读感悟，阅读体验及推荐理由。\n4. 词数 120 词左右，条理清晰，语句通顺，可适当增加细节使行文连贯。",
-      "modelEssay": "A Book Report on The Little Prince\n\nI would like to recommend a touching classic fairy tale called The Little Prince, written by the French writer Antoine de Saint-Exupéry. Translated into hundreds of languages, it is loved by readers of all ages around the world.\n\nThe story follows a young prince who leaves his tiny planet and his beloved rose to explore the universe. On his journey, he meets strange grown-ups and finally arrives on Earth, where a wise fox teaches him the true meaning of love and friendship—\"What is essential is invisible to the eye.\"\n\nReading this book felt like having a quiet, warm talk with my own heart. It reminded me to cherish the people who care for me and never lose a child's curiosity. I strongly recommend it to everyone in our club!",
+      "modelEssay": "A Book Report on The Little Prince\n    I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry. It is popular with readers of all ages.\n    The story is about a little prince who leaves his tiny planet and his rose to visit other planets. On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.\n    This book has touched me deeply. It reminds me to care about the people around me. I have read it three times, and I find something new every time. It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 读书报告（向社团成员推荐一本书）：本质是“把一本书介绍清楚 + 讲明它为什么值得读”",
+          "audience": "学校英语社团的成员——在读书分享活动上，你要让同学们听完就想找这本书来读",
+          "person": "以第一人称为主（I would like to recommend …, This book has touched me …）；介绍书和情节时用第三人称（It, The story, a little prince, he）；最后向社团成员发出推荐",
+          "tense": "介绍书的信息、复述情节都用一般现在时（is, leaves, becomes, teaches）——书里的内容是“一直如此”的事实；写自己的阅读经历用现在完成时（has touched, have read it three times），正是本单元的核心时态；推荐理由用一般现在时",
+          "wordLimit": "120 词左右，按 108–132 词把握。题目没有给出标题、开头或结尾，本文自拟的标题（7 词）也计入：全文约 125 词",
+          "limit": [
+            108,
+            132
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "书籍基本信息 ①：书名、类型、作者",
+              "quote": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry."
+            },
+            {
+              "point": "书籍基本信息 ②：简单的大众评价",
+              "quote": "It is popular with readers of all ages."
+            },
+            {
+              "point": "主要人物及核心故事情节",
+              "quote": [
+                "The story is about a little prince who leaves his tiny planet and his rose to visit other planets.",
+                "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart."
+              ]
+            },
+            {
+              "point": "阅读感悟",
+              "quote": [
+                "This book has touched me deeply.",
+                "It reminds me to care about the people around me."
+              ]
+            },
+            {
+              "point": "阅读体验",
+              "quote": "I have read it three times, and I find something new every time."
+            },
+            {
+              "point": "推荐理由（并向社团成员推荐）",
+              "quote": "It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!"
+            }
+          ],
+          "notes": [
+            "第 1 项“基本信息”里有四个小点：书名、作者、类型、大众评价，一个都不能少。范文第一句用同位语一口气交代书名、类型和作者，第二句专写大众评价。",
+            "第 2 项只要“主要人物 + 核心情节”，不是复述全书：写清主人公是谁、做了什么、最关键的转折（遇到狐狸、明白道理）即可，两句足够。",
+            "第 3 项其实是三件事：阅读感悟（书让你明白了什么）、阅读体验（读了几遍、读的时候什么感觉）、推荐理由（别人为什么也该读）。只写一句 I like it very much，三件事都没写到。",
+            "选一本自己真正熟悉的书：作者、类型这些事实信息必须写对。拿不准作者全名，宁可换一本更有把握的书（如 Journey to the West, a Chinese classic novel by Wu Cheng'en）。",
+            "英文书名每个实词首字母大写：The Little Prince；不能用中文书名号《》，手写时可以在书名下画线。",
+            "本卷是八下 Unit 7 单元测试，情境运用第 76 题就有 Yes, I've read it twice! 作文里自然地用上现在完成时（has touched, have read it three times），正好体现本单元所学。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题",
+            "content": "A Book Report on The Little Prince（7 词）。",
+            "purpose": "读书报告有标题更规范，文体和书名一眼可见。"
+          },
+          {
+            "part": "第 1 段 · 书的基本信息（2 句）",
+            "content": "书名 + 类型 + 作者（1 句，同位语）→ 大众评价（1 句）。",
+            "purpose": "完成要点 1；第一句就亮出要推荐的书，开门见山。"
+          },
+          {
+            "part": "第 2 段 · 主要人物与核心情节（2 句）",
+            "content": "主人公是谁、为什么离开家（who 定语从句）→ 在地球上遇到狐狸、明白最重要的道理（宾语从句）。",
+            "purpose": "完成要点 2；只抓“出发—相遇—明白道理”这条主线，为第 3 段的感悟埋下伏笔。"
+          },
+          {
+            "part": "第 3 段 · 感悟、体验与推荐（4 句）",
+            "content": "被触动 → 它提醒我关心身边的人（感悟）→ 读了三遍、每次都有新发现（体验）→ 好读又有智慧，所以强烈推荐（理由 + 推荐）。",
+            "purpose": "完成要点 3 的三个小点，顺序与题目一致；最后一句落到“推荐给社团的每个人”，回应写作目的。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "定书、拟标题：选一本自己读过、信息写得准的书",
+            "detail": "动笔前先问自己三件事：这本书的作者和类型我能写对吗？情节能用两句话讲完吗？它哪里触动了我？《小王子》三样都满足：作者是法国作家圣-埃克苏佩里，类型是童话，情节主线清楚，书里的道理又容易写成感悟。标题用读书报告最常见的格式 A Book Report on + 书名，书名中每个实词首字母大写。",
+            "write": "A Book Report on The Little Prince",
+            "why": "标题同时点明文体和书名，阅卷老师一眼就能确认“切题”。"
+          },
+          {
+            "title": "第一句：用同位语把书名、类型、作者“打包”",
+            "detail": "要点 1 的书名、类型、作者如果各写一句（The book's name is … It is a fairy tale. The writer is …），会显得啰嗦。把类型和作者做成书名的同位语：The Little Prince, a famous fairy tale by the French writer …，逗号后面的部分就是对书名的说明。by 在这里表示“由……所写”，比 written by 更简洁。句首用 I would like to recommend …，第一句就点明“推荐”这个写作目的。",
+            "write": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
+            "why": "一句话完成三个小点，信息集中又不堆砌；recommend 直接回应题目“推荐一本好书”。"
+          },
+          {
+            "title": "补一句大众评价：be popular with + 人",
+            "detail": "题目要的是“简单的大众评价”，一句就够，但必须是“别人怎么看”，而不是“我喜欢”。be popular with readers of all ages（受各个年龄段读者的喜爱）既说明这本书受欢迎，又说明它老少皆宜，为最后“推荐给社团的每个人”做好铺垫。注意 popular 后面用介词 with（也可以用 among），不能用 by。",
+            "write": "It is popular with readers of all ages.",
+            "why": "大众评价单独成句，阅卷老师能直接对上这个小点；短句收尾，第一段干净利落。"
+          },
+          {
+            "title": "情节第一句：用 who 定语从句介绍主人公和故事的起点",
+            "detail": "复述书、电影的情节习惯用一般现在时。The story is about … 是讲情节最顺手的开头；再用 who 引导的定语从句修饰 a little prince，一句话同时交代“主要人物”和“他做了什么”：离开自己小小的星球和他的玫瑰，去拜访别的星球。玫瑰也是书里的重要角色，在这里顺带写出。to visit other planets 是不定式表目的，说明他为什么离开。",
+            "write": "The story is about a little prince who leaves his tiny planet and his rose to visit other planets.",
+            "why": "定语从句是八年级能驾驭的复杂句，用在介绍人物时自然不生硬；“主要人物 + 情节起点”一句完成。"
+          },
+          {
+            "title": "情节第二句：写最关键的相遇和道理——宾语从句 + 情态动词被动",
+            "detail": "全书最核心的情节，是狐狸成为小王子的朋友，并告诉他那句名言。用 becomes his friend and teaches him that … 两个并列谓语把“相遇”和“学到道理”连起来；that 引导宾语从句，交代教了什么。名言的意思是“最重要的东西用眼睛看不见，只有用心才能看见”，写成 the most important things can only be seen with the heart：can be seen 是情态动词的被动语态，only 放在 can 后面，强调“只有……才能”。",
+            "write": "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.",
+            "why": "情节停在“明白道理”这一点上，既讲清了核心情节，又自然过渡到第 3 段的感悟；最高级 the most important 也是八年级的重点结构。"
+          },
+          {
+            "title": "写感悟：先说“被触动”，再说“明白了什么”",
+            "detail": "题目说的是“推荐一本触动过你的好书”，所以第三段第一句直接回应：This book has touched me deeply.（现在完成时：被触动发生在过去，影响一直延续到现在）。第二句写感悟，用 remind sb. to do sth.（提醒某人做某事）：It reminds me to care about the people around me. 这句感悟紧扣情节——小王子从狐狸那里懂得了珍惜朋友和玫瑰，我也要关心身边的人，所以不是空喊口号。",
+            "write": [
+              "This book has touched me deeply.",
+              "It reminds me to care about the people around me."
+            ],
+            "why": "感悟从故事中来，与第 2 段狐狸教的道理前后呼应，阅卷老师能看到清楚的逻辑线。"
+          },
+          {
+            "title": "写阅读体验：现在完成时 + 次数",
+            "detail": "阅读体验最具体、最可信的写法是“读了几遍、每次有什么收获”。I have read it three times 用现在完成时表示“到现在为止已经读了三遍”——这正是本单元的核心句型。注意：次数 three times 前面不加 for，也不能和 last year、ago 这类过去时间连用。后半句 and I find something new every time 说明这本书“越读越有味道”，自然引出下一句的推荐理由。",
+            "write": "I have read it three times, and I find something new every time.",
+            "why": "用具体的次数代替空泛的 It is very interesting，体验真实可信；本单元的重点时态用得恰到好处。"
+          },
+          {
+            "title": "推荐理由 + 推荐：but 转折，so 收尾",
+            "detail": "推荐理由要说“别人读了能得到什么”：好读（easy to read，八年级同学读起来不吃力）而且有智慧（full of wisdom，能读出道理）。用 but 把“简单”和“深刻”对比起来，再用 so 引出结论：I strongly recommend it to everyone in our club! recommend sth. to sb. 是固定用法，不能写成 recommend you it。最后落到 everyone in our club，回到“向社团成员推荐”的写作目的。",
+            "write": "It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!",
+            "why": "理由具体（好读 + 有智慧），结论明确，与第一句 I would like to recommend … 首尾呼应，完全达到写作目的。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 要点：书名、类型、作者、大众评价、人物情节、感悟、体验、推荐理由，八个小点逐一打钩；② 时态：情节用一般现在时（leaves, becomes, teaches），个人经历用现在完成时（has touched, have read），不要把情节写成 left、taught 又和现在时混用；③ 字数：全文约 125 词（含标题），在 108–132 词之间；④ 书名大小写 The Little Prince，作者名拼写正确；⑤ 介词搭配：popular with、care about、recommend it to、full of。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数合适，最后一步就是把这五项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，有一定的句式和词汇变化；行文连贯；格式和语气恰当，完全达到写作目的（让社团成员愿意读这本书）。下面几条逐项对照。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "题目三项内容共八个小点，范文一一对应：书名、类型、作者（第 1 句）；大众评价（It is popular with readers of all ages.）；人物与情节（第 2 段两句）；感悟（has touched me deeply / reminds me to care about …）；体验（I have read it three times …）；推荐理由（easy to read but full of wisdom）。情节只讲主线，没有大段复述。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式有变化，又都在八年级能力范围内：同位语（The Little Prince, a famous fairy tale by …）、who 引导的定语从句、that 引导的宾语从句、情态动词被动（can only be seen）、最高级（the most important）、现在完成时（has touched, have read）、remind sb. to do sth.、but / so 连接的并列句。用词准确：tiny planet, wise fox, full of wisdom。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段分别对应题目三项内容，顺序与题目一致：书的信息 → 人物情节 → 感悟、体验与推荐。The story is about …, On the Earth, This book …, so … 等衔接自然；第 2 段狐狸教的道理与第 3 段的感悟前后呼应；首句 I would like to recommend 与末句 I strongly recommend 首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "读书报告有标题，书名实词首字母大写；面向社团同学，语气真诚热情，结尾用感叹句发出推荐。时态分工清楚：介绍书和情节用一般现在时，个人阅读经历用现在完成时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文约 125 词（含 7 词的标题），符合“120 词左右”；书名、作者、类型和情节等事实信息准确。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "The story was about a little prince. He left his planet and met a fox. The fox teaches him …",
+            "right": "The story is about a little prince who leaves his planet … The fox teaches him …",
+            "why": "复述书的情节习惯用一般现在时，并且全段统一；过去时和现在时来回跳是这类作文最常见的扣分点。"
+          },
+          {
+            "wrong": "I have read it for three times. / I have read it three times last year.",
+            "right": "I have read it three times.",
+            "why": "次数前不加 for；现在完成时不能和 last year、ago 等表示过去某个时间的词连用。"
+          },
+          {
+            "wrong": "I strongly recommend you this book.",
+            "right": "I strongly recommend this book to you. / I strongly recommend it to everyone in our club.",
+            "why": "recommend 不能直接带双宾语，要用 recommend sth. to sb.。"
+          },
+          {
+            "wrong": "It is popular by readers of all ages.",
+            "right": "It is popular with readers of all ages.",
+            "why": "“受某人欢迎”是 be popular with / among sb.；by 是被动语态里引出动作执行者的，不和 popular 搭配。"
+          },
+          {
+            "wrong": "I want to recommend 《the little prince》.",
+            "right": "I would like to recommend The Little Prince.",
+            "why": "英文里不用中文书名号，书名中每个实词首字母大写；手写时可以在书名下画线。"
+          },
+          {
+            "wrong": "第三段只写：I like this book very much. I hope you will like it.",
+            "right": "感悟（It reminds me to care about …）+ 体验（I have read it three times …）+ 理由（It is easy to read but full of wisdom …）",
+            "why": "题目第 3 项包含感悟、体验、推荐理由三个小点，只写“喜欢”会被判要点不全，直接降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "book report",
+            "pos": "phr.",
+            "zh": "读书报告",
+            "inEssay": "A Book Report on The Little Prince",
+            "inEssayZh": "《小王子》读书报告"
+          },
+          {
+            "w": "recommend",
+            "pos": "v.",
+            "zh": "推荐",
+            "note": "recommend sth. to sb. 向某人推荐某物",
+            "inEssay": "I would like to recommend The Little Prince",
+            "inEssayZh": "我想推荐《小王子》"
+          },
+          {
+            "w": "fairy tale",
+            "pos": "phr.",
+            "zh": "童话",
+            "inEssay": "a famous fairy tale",
+            "inEssayZh": "一部著名的童话"
+          },
+          {
+            "w": "writer",
+            "pos": "n.",
+            "zh": "作家；作者",
+            "inEssay": "the French writer",
+            "inEssayZh": "法国作家"
+          },
+          {
+            "w": "be popular with",
+            "pos": "phr.",
+            "zh": "受……欢迎",
+            "note": "= be popular among",
+            "inEssay": "It is popular with readers of all ages.",
+            "inEssayZh": "它深受各个年龄段读者的喜爱。"
+          },
+          {
+            "w": "of all ages",
+            "pos": "phr.",
+            "zh": "各个年龄段的",
+            "inEssay": "readers of all ages",
+            "inEssayZh": "各个年龄段的读者"
+          },
+          {
+            "w": "be about",
+            "pos": "phr.",
+            "zh": "关于；讲的是",
+            "inEssay": "The story is about a little prince",
+            "inEssayZh": "故事讲的是一位小王子"
+          },
+          {
+            "w": "tiny",
+            "pos": "adj.",
+            "zh": "极小的",
+            "note": "比 small 更小",
+            "inEssay": "his tiny planet",
+            "inEssayZh": "他小小的星球"
+          },
+          {
+            "w": "planet",
+            "pos": "n.",
+            "zh": "行星；星球",
+            "inEssay": "to visit other planets",
+            "inEssayZh": "去拜访别的星球"
+          },
+          {
+            "w": "wise",
+            "pos": "adj.",
+            "zh": "睿智的；聪明的",
+            "note": "名词 wisdom 智慧",
+            "inEssay": "a wise fox",
+            "inEssayZh": "一只睿智的狐狸"
+          },
+          {
+            "w": "become one's friend",
+            "pos": "phr.",
+            "zh": "成为某人的朋友",
+            "note": "= make friends with sb.",
+            "inEssay": "becomes his friend",
+            "inEssayZh": "成了他的朋友"
+          },
+          {
+            "w": "with the heart",
+            "pos": "phr.",
+            "zh": "用心",
+            "inEssay": "can only be seen with the heart",
+            "inEssayZh": "只有用心才能看见"
+          },
+          {
+            "w": "touch",
+            "pos": "v.",
+            "zh": "触动；感动",
+            "note": "touching adj. 感人的",
+            "inEssay": "This book has touched me deeply.",
+            "inEssayZh": "这本书深深地触动了我。"
+          },
+          {
+            "w": "remind sb. to do sth.",
+            "pos": "phr.",
+            "zh": "提醒某人做某事",
+            "inEssay": "It reminds me to care about the people around me.",
+            "inEssayZh": "它提醒我要关心身边的人。"
+          },
+          {
+            "w": "care about",
+            "pos": "phr.",
+            "zh": "关心；在乎",
+            "inEssay": "care about the people around me",
+            "inEssayZh": "关心身边的人"
+          },
+          {
+            "w": "three times",
+            "pos": "phr.",
+            "zh": "三次；三遍",
+            "note": "once, twice, three times …",
+            "inEssay": "I have read it three times",
+            "inEssayZh": "我已经读了三遍"
+          },
+          {
+            "w": "be full of",
+            "pos": "phr.",
+            "zh": "充满",
+            "note": "后接名词：full of wisdom，不说 full of wise",
+            "inEssay": "full of wisdom",
+            "inEssayZh": "充满智慧"
+          },
+          {
+            "w": "strongly",
+            "pos": "adv.",
+            "zh": "强烈地",
+            "inEssay": "I strongly recommend it to everyone in our club!",
+            "inEssayZh": "我强烈推荐我们社团的每一个人都读一读！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
+            "zh": "我想推荐《小王子》，这是法国作家安托万·德·圣-埃克苏佩里写的一部著名童话。",
+            "pattern": "I would like to recommend + 书名, a/an + 类型 + by + 作者.（同位语）",
+            "note": "同位语一句交代书名、类型和作者，是读书报告最省字的开头。迁移：I would like to recommend Journey to the West, a Chinese classic novel by Wu Cheng'en."
+          },
+          {
+            "en": "The story is about a little prince who leaves his tiny planet and his rose to visit other planets.",
+            "zh": "故事讲的是一位小王子，他离开了自己小小的星球和他的玫瑰，去拜访别的星球。",
+            "pattern": "The story is about + 人物 + who + 动词（一般现在时）…",
+            "note": "用定语从句同时交代人物和情节。迁移：The story is about a man who lives alone on an island for many years."
+          },
+          {
+            "en": "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.",
+            "zh": "在地球上，一只睿智的狐狸成了他的朋友，并告诉他：最重要的东西只有用心才能看见。",
+            "pattern": "… teaches sb. that + 句子；… can only be done …（情态动词被动）",
+            "note": "teach sb. that … 引出书中的道理。迁移：This book teaches us that success can only be achieved by hard work."
+          },
+          {
+            "en": "I have read it three times, and I find something new every time.",
+            "zh": "我已经读了三遍，每一遍都有新的发现。",
+            "pattern": "I have read it + 次数, and …（现在完成时）",
+            "note": "用具体次数写阅读体验，比 It is interesting 更真实。迁移：I have watched the film twice, and I cry every time."
+          },
+          {
+            "en": "It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!",
+            "zh": "它读起来很轻松，却充满智慧，所以我强烈推荐我们社团的每一个人都读一读！",
+            "pattern": "It is + adj. + to read but full of …, so I strongly recommend it to …",
+            "note": "先给理由，再用 so 引出推荐。迁移：It is short but full of fun, so I strongly recommend it to all my friends."
+          }
+        ],
+        "officialNote": "原参考范文全文 137 词（含标题），超出“120 词左右”的范围；文中用了过去分词短语作状语（Translated into …）、where 引导的非限制性定语从句和名词性从句（What is essential …）等超出八年级常规的结构；第三段写了阅读体验和感悟，没有单独写出推荐理由。本范文仍推荐《小王子》，全文约 125 词，用同位语、定语从句、现在完成时等八年级能驾驭的句式写成，并把感悟、体验、推荐理由逐一写明。",
+        "wordCount": "全文 126 词"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "A Book Report on The Little Prince",
           "zh": "《小王子》读书报告",
           "words": [
@@ -6164,13 +6527,12 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "读书报告"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "I would like to recommend a touching classic fairy tale called The Little Prince, written by the French writer Antoine de Saint-Exupéry.",
-          "zh": "我想推荐一部感人的经典童话——《小王子》，它的作者是法国作家安托万·德·圣埃克苏佩里。",
+          "en": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
+          "zh": "我想推荐《小王子》，这是法国作家安托万·德·圣-埃克苏佩里写的一部著名童话。",
           "words": [
             {
               "w": "recommend",
@@ -6178,63 +6540,58 @@ window.JINAN_PAPERS.push({
               "zh": "推荐"
             },
             {
-              "w": "touching",
-              "pos": "adj.",
-              "zh": "感人的"
-            },
-            {
-              "w": "classic",
-              "pos": "adj.",
-              "zh": "经典的"
-            },
-            {
               "w": "fairy tale",
               "pos": "phr.",
-              "zh": "童话（故事）"
+              "zh": "童话"
             },
             {
               "w": "French",
               "pos": "adj.",
               "zh": "法国的"
+            },
+            {
+              "w": "writer",
+              "pos": "n.",
+              "zh": "作家"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Translated into hundreds of languages, it is loved by readers of all ages around the world.",
-          "zh": "这本书已被译成数百种语言，深受世界各地各个年龄段读者的喜爱。",
+          "en": "It is popular with readers of all ages.",
+          "zh": "它深受各个年龄段读者的喜爱。",
           "words": [
             {
-              "w": "be translated into",
+              "w": "be popular with",
               "pos": "phr.",
-              "zh": "被翻译成"
+              "zh": "受……欢迎"
             },
             {
-              "w": "hundreds of",
-              "pos": "phr.",
-              "zh": "数以百计的；几百"
+              "w": "reader",
+              "pos": "n.",
+              "zh": "读者"
             },
             {
               "w": "of all ages",
               "pos": "phr.",
               "zh": "各个年龄段的"
-            },
-            {
-              "w": "around the world",
-              "pos": "phr.",
-              "zh": "在全世界"
             }
           ]
         },
         {
           "para": 3,
-          "en": "The story follows a young prince who leaves his tiny planet and his beloved rose to explore the universe.",
-          "zh": "故事讲述了一位小王子离开自己小小的星球和心爱的玫瑰，去探索宇宙。",
+          "en": "The story is about a little prince who leaves his tiny planet and his rose to visit other planets.",
+          "zh": "故事讲的是一位小王子，他离开了自己小小的星球和他的玫瑰，去拜访别的星球。",
           "words": [
             {
-              "w": "follow",
-              "pos": "v.",
-              "zh": "（故事）讲述；围绕……展开"
+              "w": "be about",
+              "pos": "phr.",
+              "zh": "关于；讲的是"
+            },
+            {
+              "w": "prince",
+              "pos": "n.",
+              "zh": "王子"
             },
             {
               "w": "tiny",
@@ -6247,36 +6604,21 @@ window.JINAN_PAPERS.push({
               "zh": "行星；星球"
             },
             {
-              "w": "beloved",
-              "pos": "adj.",
-              "zh": "心爱的"
-            },
-            {
-              "w": "explore",
-              "pos": "v.",
-              "zh": "探索"
-            },
-            {
-              "w": "universe",
+              "w": "rose",
               "pos": "n.",
-              "zh": "宇宙"
+              "zh": "玫瑰"
             }
           ]
         },
         {
           "para": 3,
-          "en": "On his journey, he meets strange grown-ups and finally arrives on Earth, where a wise fox teaches him the true meaning of love and friendship—\"What is essential is invisible to the eye.\"",
-          "zh": "在旅途中，他遇到了一些奇怪的大人，最后来到了地球；在那里，一只睿智的狐狸教会了他爱与友谊的真正含义——“真正重要的东西，用眼睛是看不见的。”",
+          "en": "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.",
+          "zh": "在地球上，一只睿智的狐狸成了他的朋友，并告诉他：最重要的东西只有用心才能看见。",
           "words": [
             {
-              "w": "journey",
+              "w": "the Earth",
               "pos": "n.",
-              "zh": "旅程"
-            },
-            {
-              "w": "grown-up",
-              "pos": "n.",
-              "zh": "成年人；大人"
+              "zh": "地球"
             },
             {
               "w": "wise",
@@ -6284,75 +6626,82 @@ window.JINAN_PAPERS.push({
               "zh": "睿智的；聪明的"
             },
             {
-              "w": "meaning",
+              "w": "fox",
               "pos": "n.",
-              "zh": "意义；含义"
+              "zh": "狐狸"
             },
             {
-              "w": "essential",
-              "pos": "adj.",
-              "zh": "本质的；极其重要的"
-            },
-            {
-              "w": "invisible",
-              "pos": "adj.",
-              "zh": "看不见的"
+              "w": "teach sb. that ...",
+              "pos": "phr.",
+              "zh": "教导某人……；让某人明白……"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Reading this book felt like having a quiet, warm talk with my own heart.",
-          "zh": "读这本书，就像在和自己的内心进行一场安静而温暖的对话。",
+          "en": "This book has touched me deeply.",
+          "zh": "这本书深深地触动了我。",
           "words": [
             {
-              "w": "feel like doing sth",
-              "pos": "phr.",
-              "zh": "感觉像在做某事"
+              "w": "touch",
+              "pos": "v.",
+              "zh": "触动；感动"
             },
             {
-              "w": "have a talk with",
-              "pos": "phr.",
-              "zh": "与……交谈"
+              "w": "deeply",
+              "pos": "adv.",
+              "zh": "深深地"
             }
           ]
         },
         {
           "para": 4,
-          "en": "It reminded me to cherish the people who care for me and never lose a child's curiosity.",
-          "zh": "它提醒我要珍惜关心我的人，并且永远不要失去孩子般的好奇心。",
+          "en": "It reminds me to care about the people around me.",
+          "zh": "它提醒我要关心身边的人。",
           "words": [
             {
-              "w": "remind sb to do sth",
+              "w": "remind sb. to do sth.",
               "pos": "phr.",
               "zh": "提醒某人做某事"
             },
             {
-              "w": "cherish",
-              "pos": "v.",
-              "zh": "珍惜"
-            },
-            {
-              "w": "care for",
+              "w": "care about",
               "pos": "phr.",
-              "zh": "关心；照顾"
-            },
-            {
-              "w": "curiosity",
-              "pos": "n.",
-              "zh": "好奇心"
+              "zh": "关心；在乎"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I strongly recommend it to everyone in our club!",
-          "zh": "我强烈推荐社团里的每一个人都读一读这本书！",
+          "en": "I have read it three times, and I find something new every time.",
+          "zh": "我已经读了三遍，每一遍都有新的发现。",
           "words": [
             {
-              "w": "recommend sth to sb",
+              "w": "three times",
               "pos": "phr.",
-              "zh": "向某人推荐某物"
+              "zh": "三次；三遍"
+            },
+            {
+              "w": "every time",
+              "pos": "phr.",
+              "zh": "每一次"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!",
+          "zh": "它读起来很轻松，却充满智慧，所以我强烈推荐我们社团的每一个人都读一读！",
+          "words": [
+            {
+              "w": "be full of",
+              "pos": "phr.",
+              "zh": "充满"
+            },
+            {
+              "w": "wisdom",
+              "pos": "n.",
+              "zh": "智慧"
             },
             {
               "w": "strongly",
@@ -6371,38 +6720,51 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "学校英语社团正在开展英语好书读书分享活动，请你用英语写一篇读书报告，向社团成员推荐一本触动过你的好书。\n内容包括：\n1. 书籍基本信息：书名，作者，类型，简单的大众评价；\n2. 主要人物及核心故事情节；\n3. 你的阅读感悟，阅读体验及推荐理由。\n4. 词数 120 词左右，条理清晰，语句通顺，可适当增加细节使行文连贯。",
-          "answer": "A Book Report on The Little Prince\n\nI would like to recommend a touching classic fairy tale called The Little Prince, written by the French writer Antoine de Saint-Exupéry. Translated into hundreds of languages, it is loved by readers of all ages around the world.\n\nThe story follows a young prince who leaves his tiny planet and his beloved rose to explore the universe. On his journey, he meets strange grown-ups and finally arrives on Earth, where a wise fox teaches him the true meaning of love and friendship—\"What is essential is invisible to the eye.\"\n\nReading this book felt like having a quiet, warm talk with my own heart. It reminded me to cherish the people who care for me and never lose a child's curiosity. I strongly recommend it to everyone in our club!",
-          "score": 25
+          "answer": "A Book Report on The Little Prince\n    I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry. It is popular with readers of all ages.\n    The story is about a little prince who leaves his tiny planet and his rose to visit other planets. On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.\n    This book has touched me deeply. It reminds me to care about the people around me. I have read it three times, and I find something new every time. It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 读书报告（推荐一本触动你的好书）",
+          "analysis": "**① 审题**：向英语社团成员推荐一本书，文体是读书报告；三项内容：书的基本信息（书名、作者、类型、大众评价）、主要人物及核心情节、阅读感悟 + 阅读体验 + 推荐理由；120 词左右。\n**② 要点**：同位语一句交代书名、类型、作者，再用 be popular with 写大众评价；The story is about … who … 加一句核心情节；感悟（has touched me / reminds me to …）、体验（I have read it three times …）、理由（easy to read but full of wisdom）缺一不可。\n**③ 结构**：标题 → 书的信息 → 人物情节 → 感悟、体验与推荐，三段对应三项内容。\n**④ 语言**：情节用一般现在时，阅读经历用现在完成时；recommend sth. to sb.、be popular with、be full of 等搭配要准确。范文全文约 125 词。",
+          "handout": {
+            "core": "八个小点列提纲：书名、作者、类型、评价 → 人物、情节 → 感悟、体验、理由。",
+            "trap": "漏写大众评价或推荐理由、情节时态过去时与现在时混用、recommend you this book 等搭配错误，都会失分。",
+            "vocab": [
+              "recommend sth. to sb. 向某人推荐某物",
+              "fairy tale 童话",
+              "be popular with 受……欢迎",
+              "remind sb. to do sth. 提醒某人做某事",
+              "be full of 充满"
+            ]
+          }
         }
       ],
       "handout": {
-        "title": "读书报告作文《推荐一本触动你的好书》满分攻略",
+        "title": "书面表达 · 读书报告《推荐一本触动你的好书》写作讲义",
         "corePoints": [
-          "审题：文体是读书报告（book report），目的是向英语社团成员推荐一本书；三项内容缺一不可：① 书籍基本信息（书名、作者、类型、简单的大众评价）；② 主要人物及核心故事情节；③ 阅读感悟、阅读体验和推荐理由。以第一人称为主，介绍书和情节用一般现在时，写自己的阅读经历可用一般过去时。",
-          "结构：三段式——第一段“推荐 + 基本信息”（I would like to recommend ... called ..., written by ... It is loved by ...）；第二段“人物 + 情节”（The story follows ... On his journey, ...）；第三段“感悟 + 推荐”（Reading this book felt like ... It reminded me to ... I strongly recommend it to ...）。",
-          "高分句型：... called The Little Prince, written by ...（过去分词短语作后置定语）；Translated into hundreds of languages, it is loved by ...（过去分词短语作状语 + 被动语态）；The story follows a young prince who ...（who 引导的定语从句）；... arrives on Earth, where a wise fox teaches him ...（where 引导的定语从句）；Reading this book felt like ...（动名词作主语）；It reminded me to cherish ...（remind sb to do sth）。",
-          "范文亮点：第一段一句话交代书名、类型（classic fairy tale）、作者及国籍，第二句用“被译成数百种语言、深受各年龄段读者喜爱”完成“大众评价”；第二段引用书中名句“What is essential is invisible to the eye.”增加文采；第三段把感悟落到“珍惜关心自己的人、保持童心”，最后向社团成员发出推荐，与开头呼应。",
-          "可替换的书目与表达：Journey to the West（a Chinese classic novel）、Robinson Crusoe（an adventure novel）、The Three-Body Problem（a science fiction novel）；评价可用 It won the Hugo Award. / It is popular among teenagers.；感悟可用 It taught me that ... / I learned that we should never give up."
+          "审题：文体是读书报告，读者是英语社团成员，目的是推荐一本书。三项内容共八个小点：① 书名、作者、类型、大众评价；② 主要人物及核心情节；③ 阅读感悟、阅读体验、推荐理由。120 词左右（108–132）。",
+          "时态：介绍书和复述情节用一般现在时（The story is about …, he leaves …, the fox teaches him …）；写自己的阅读经历用现在完成时（This book has touched me deeply. I have read it three times.）。",
+          "结构：三段对应三项内容——书的信息（2 句）→ 人物情节（2 句）→ 感悟、体验与推荐（4 句），标题 A Book Report on + 书名。",
+          "范文关键句：I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.（同位语交代书名、类型、作者）；The story is about a little prince who leaves his tiny planet and his rose to visit other planets.；It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!",
+          "高分句型：同位语；who 定语从句；teach sb. that …；can only be seen；I have read it three times；remind sb. to do sth.；recommend sth. to sb.。"
         ],
         "vocabulary": [
           "book report 读书报告",
-          "recommend 推荐",
-          "classic 经典的",
+          "recommend sth. to sb. 向某人推荐某物",
           "fairy tale 童话",
-          "be translated into 被翻译成",
-          "readers of all ages 各个年龄段的读者",
-          "follow （故事）讲述",
-          "beloved 心爱的",
-          "explore 探索",
-          "universe 宇宙",
-          "journey 旅程",
-          "essential 本质的；极其重要的",
-          "invisible 看不见的",
-          "remind sb to do sth 提醒某人做某事",
-          "cherish 珍惜",
-          "curiosity 好奇心"
+          "be popular with 受……欢迎",
+          "of all ages 各个年龄段的",
+          "be about 关于；讲的是",
+          "tiny 极小的",
+          "planet 星球",
+          "wise 睿智的",
+          "become one's friend 成为某人的朋友",
+          "touch 触动；感动",
+          "remind sb. to do sth. 提醒某人做某事",
+          "care about 关心",
+          "three times 三遍",
+          "be full of 充满",
+          "wisdom 智慧"
         ],
-        "tips": "范文正文约 130 词，符合“120 词左右”的要求；动笔前先列提纲，确保三项内容都写到；情节只写主要人物和一两个关键情节，不要大段复述；结尾一定要回到“推荐”，点明向社团成员推荐这本书。"
+        "tips": "动笔前先把八个小点列成提纲再写，最容易漏的是“大众评价”和“推荐理由”。情节只写主线两句，不要复述全书；情节用一般现在时，阅读经历用现在完成时。书名实词首字母大写，不用中文书名号。全文 120 词左右。"
       }
     }
   ]

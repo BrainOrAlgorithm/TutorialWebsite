@@ -4603,60 +4603,55 @@ window.JINAN_PAPERS.push({
           "id": "81",
           "stem": "假设你是李华，你的英国笔友 Helen 想了解你的家庭情况。请用英语给她写一封邮件，内容包括：\n1. 介绍家庭成员的外貌和性格；\n2. 介绍他们的爱好，以及你们经常一起做的活动。\n\n注意：1. 词数：80左右，开头结尾已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear Helen,\n    How are you? I'm writing to tell you something about my family.\n    __________________________________________________________________\n    I hope to hear from you soon. Best wishes!\n                                                                    Yours,\n                                                                    Li Hua",
           "score": 25,
-          "knowledgePoint": "应用文写作 · 电子邮件（介绍家庭成员与共同活动）",
-          "sampleAnswer": "Dear Helen,\n    How are you? I'm writing to tell you something about my family.\n    There are three people in my family: my father, my mother and me. My father is tall and handsome. He is very funny and often makes us laugh. He loves playing basketball after work. My mother is slim with long black hair. She is kind and patient, and she enjoys cooking delicious food and gardening.\n    On weekends, we often go hiking in the park or watch movies together at home. Sometimes we play ping-pong together too. I have a warm and happy family, and I love them very much.\n    I hope to hear from you soon. Best wishes!\n                                                                    Yours,\n                                                                    Li Hua",
-          "analysis": "**① 审题**：给英国笔友 Helen 写电子邮件介绍家庭。要点两条：家庭成员的外貌和性格；他们的爱好以及全家经常一起做的活动。以一般现在时为主，词数 80 左右。\n**② 结构**：开头已给出 → 总述家庭有几口人 → 逐个介绍成员的外貌、性格、爱好 → 写全家一起做的活动 → 一句话总结感情 → 结尾已给出。\n**③ 语言**：外貌 tall and handsome / slim with long black hair；性格 funny / kind and patient；爱好 love / enjoy doing sth.；活动 On weekends, we often ...；注意第三人称单数动词加 -s。\n**④ 检查**：要点是否齐全，动词形式是否正确，有没有出现真实的人名、校名。",
+          "knowledgePoint": "书面表达 · 电子邮件（介绍家庭成员的外貌、性格、爱好与家庭活动）",
+          "sampleAnswer": "Dear Helen,\n    How are you? I'm writing to tell you something about my family.\n    There are three people in my family: my father, my mother and me. My father is tall and strong. He is outgoing and often makes us laugh. My mother has long hair and a sweet smile. She is kind and patient.\n    My father likes playing basketball, and my mother loves reading and growing flowers. After dinner, we often take a walk in the park together. On weekends, we sometimes go hiking or watch movies at home. I love my family very much.\n    I hope to hear from you soon. Best wishes!\nYours,\nLi Hua",
+          "analysis": "**① 审题**：给英国笔友 Helen 写电子邮件介绍家庭；开头和结尾已给出，不计入词数；正文 80 词左右；介绍家人用第三人称单数，全文一般现在时；不得出现真实的人名、校名。\n**② 要点**：要点 1 = 家庭成员的外貌和性格；要点 2 = 他们的爱好以及你们经常一起做的活动。四个小点都要有对应句。\n**③ 结构**：总说三口人 → 爸爸、妈妈各写外貌和性格 → 一句写两人的爱好 → After dinner, we often take a walk in the park together. / On weekends, we sometimes go hiking or watch movies at home. → I love my family very much.\n**④ 语言**：He is outgoing and often makes us laugh.（性格词 + 具体表现）；My mother has long hair and a sweet smile.（have 写外貌）；likes / loves doing；注意三单和 make sb. do。范文正文 82 词。",
           "handout": {
-            "core": "总述家庭 → 成员外貌 / 性格 / 爱好 → 共同活动 → 总结感情。",
-            "trap": "漏写“性格”或“共同活动”会扣要点分；第三人称单数动词要加 s。",
+            "core": "两段写两个要点：外貌 + 性格 → 爱好 + 一起做的活动。",
+            "trap": "漏写性格或“一起做的活动”会扣要点分；三单 has / makes / likes / loves 不能错，hair 不加 s。",
             "vocab": [
-              "tall and handsome 高大英俊",
-              "kind and patient 善良有耐心",
+              "outgoing 外向的",
               "make sb. laugh 逗某人笑",
-              "on weekends 在周末"
+              "kind and patient 善良又有耐心",
+              "take a walk 散步",
+              "go hiking 去远足"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达 给笔友介绍家庭 · 电子邮件满分攻略",
+        "title": "书面表达 · 给笔友 Helen 写邮件介绍家庭",
         "corePoints": [
-          "审题要点：文体是电子邮件，开头和结尾已给出；内容两点缺一不可：① 家庭成员的外貌和性格；② 他们的爱好，以及全家经常一起做的活动。时态以一般现在时为主，人称以第一人称为主。",
-          "结构：总述家庭成员（There are ... people in my family: ...）→ 逐个介绍成员（外貌 → 性格 → 爱好）→ 全家一起做的活动（On weekends, we often ...）→ 总结对家人的感情（I have a warm and happy family ...）。",
-          "高分句型：There are three people in my family: ... / He is very funny and often makes us laugh. / She is slim with long black hair. / She enjoys cooking delicious food. / On weekends, we often go hiking ... or watch movies together at home.",
-          "范文亮点：用 tall and handsome、slim with long black hair 写外貌，用 funny、kind and patient 写性格，用 loves playing、enjoys cooking 写爱好；Sometimes ... too 补充活动，结尾一句点明对家人的感情。",
-          "语法检查：主语是 he / she 时谓语动词加 -s（makes、loves、enjoys）；love / enjoy 后面接动词 -ing 形式；make sb. laugh 中 laugh 用原形。"
+          "审题：电子邮件，开头 How are you? I'm writing to tell you something about my family. 和结尾 I hope to hear from you soon. Best wishes! 已给出，不计入词数；正文 80 词左右；介绍家人用第三人称单数，全文一般现在时；不得出现真实的人名、校名。",
+          "两个要点、四个小点：① 家庭成员的外貌 + 性格；② 他们的爱好 + 你们经常一起做的活动。按题目顺序分两段写，每个小点都要有对应的句子。",
+          "结构：There are three people in my family: … → 爸爸（外貌 + 性格）→ 妈妈（外貌 + 性格）→ 爸妈的爱好（一句）→ After dinner … / On weekends … → I love my family very much. → 给出的结尾。",
+          "范文要点句：He is outgoing and often makes us laugh. / My mother has long hair and a sweet smile. / My father likes playing basketball, and my mother loves reading and growing flowers. / After dinner, we often take a walk in the park together.",
+          "得分细节：三单 has / makes / likes / loves；make sb. do 用原形；hair 不可数；like / love + doing；go hiking 不加 to；often、sometimes 放在实义动词前。"
         ],
         "vocabulary": [
-          "tall and handsome 高大英俊",
-          "funny 有趣的",
+          "tall and strong 又高又壮",
+          "outgoing 外向的",
           "make sb. laugh 逗某人笑",
-          "after work 下班后",
-          "slim 苗条的",
-          "long black hair 乌黑的长发",
-          "kind 善良的",
-          "patient 有耐心的",
-          "enjoy doing sth. 喜欢做某事",
-          "delicious 美味的",
-          "gardening 园艺",
+          "have long hair 留着长发",
+          "a sweet smile 甜甜的笑容",
+          "kind and patient 善良又有耐心",
+          "like / love doing 喜欢做某事",
+          "grow flowers 养花",
+          "after dinner 晚饭后",
+          "take a walk 散步",
           "on weekends 在周末",
-          "go hiking 去徒步",
+          "go hiking 去远足",
+          "watch movies 看电影",
           "hear from sb. 收到某人的来信"
         ],
-        "tips": "词数控制在 80 词左右（开头和结尾不计入）；不要出现真实的人名、校名；写完检查是否每位家庭成员都写到了外貌、性格和爱好，是否写了全家一起做的活动。"
+        "tips": "先列四个小点再动笔：外貌、性格、爱好、一起做的活动，每个小点写一两句；写人物性格时在形容词后面加一个具体表现（often makes us laugh），文章更生动。写完检查三单和字数（正文 72–88 词）。"
       },
       "translation": [
         {
           "para": 1,
           "en": "Dear Helen,",
           "zh": "亲爱的 Helen：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
@@ -4670,9 +4665,14 @@ window.JINAN_PAPERS.push({
           "zh": "我写信是想跟你讲讲我家的情况。",
           "words": [
             {
-              "w": "tell sb. about sth.",
+              "w": "write",
+              "pos": "v.",
+              "zh": "写（信）"
+            },
+            {
+              "w": "tell sb. something about …",
               "pos": "phr.",
-              "zh": "告诉某人关于某事"
+              "zh": "告诉某人关于……的一些情况"
             }
           ]
         },
@@ -4684,14 +4684,19 @@ window.JINAN_PAPERS.push({
             {
               "w": "there be",
               "pos": "phr.",
-              "zh": "有（某处存在某物）"
+              "zh": "有；存在"
+            },
+            {
+              "w": "people",
+              "pos": "n.",
+              "zh": "人；人们"
             }
           ]
         },
         {
           "para": 3,
-          "en": "My father is tall and handsome.",
-          "zh": "我爸爸又高又帅。",
+          "en": "My father is tall and strong.",
+          "zh": "我爸爸又高又壮。",
           "words": [
             {
               "w": "tall",
@@ -4699,99 +4704,121 @@ window.JINAN_PAPERS.push({
               "zh": "高的"
             },
             {
-              "w": "handsome",
+              "w": "strong",
               "pos": "adj.",
-              "zh": "英俊的"
+              "zh": "强壮的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "He is very funny and often makes us laugh.",
-          "zh": "他很风趣，常常逗得我们哈哈大笑。",
+          "en": "He is outgoing and often makes us laugh.",
+          "zh": "他性格外向，常常逗得我们哈哈大笑。",
           "words": [
             {
-              "w": "funny",
+              "w": "outgoing",
               "pos": "adj.",
-              "zh": "有趣的；滑稽的"
+              "zh": "外向的；开朗的"
             },
             {
               "w": "make sb. laugh",
               "pos": "phr.",
-              "zh": "逗某人笑"
+              "zh": "逗某人笑；使某人发笑"
             }
           ]
         },
         {
           "para": 3,
-          "en": "He loves playing basketball after work.",
-          "zh": "他下班后喜欢打篮球。",
+          "en": "My mother has long hair and a sweet smile.",
+          "zh": "我妈妈留着长发，笑容很甜。",
           "words": [
             {
-              "w": "love doing sth.",
-              "pos": "phr.",
-              "zh": "喜欢做某事"
+              "w": "hair",
+              "pos": "n.",
+              "zh": "头发"
             },
             {
-              "w": "after work",
-              "pos": "phr.",
-              "zh": "下班后"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "My mother is slim with long black hair.",
-          "zh": "我妈妈身材苗条，留着一头乌黑的长发。",
-          "words": [
-            {
-              "w": "slim",
+              "w": "sweet",
               "pos": "adj.",
-              "zh": "苗条的"
+              "zh": "甜美的"
             },
             {
-              "w": "long black hair",
-              "pos": "phr.",
-              "zh": "乌黑的长发"
+              "w": "smile",
+              "pos": "n.",
+              "zh": "微笑；笑容"
             }
           ]
         },
         {
           "para": 3,
-          "en": "She is kind and patient, and she enjoys cooking delicious food and gardening.",
-          "zh": "她善良又有耐心，喜欢做美味的饭菜，也喜欢养花种草。",
+          "en": "She is kind and patient.",
+          "zh": "她善良又有耐心。",
           "words": [
             {
               "w": "kind",
               "pos": "adj.",
-              "zh": "善良的"
+              "zh": "善良的；和蔼的"
             },
             {
               "w": "patient",
               "pos": "adj.",
               "zh": "有耐心的"
-            },
-            {
-              "w": "enjoy doing sth.",
-              "pos": "phr.",
-              "zh": "喜欢做某事"
-            },
-            {
-              "w": "delicious",
-              "pos": "adj.",
-              "zh": "美味的"
-            },
-            {
-              "w": "gardening",
-              "pos": "n.",
-              "zh": "园艺；养花种草"
             }
           ]
         },
         {
           "para": 4,
-          "en": "On weekends, we often go hiking in the park or watch movies together at home.",
-          "zh": "周末，我们常常去公园徒步，或者一起在家看电影。",
+          "en": "My father likes playing basketball, and my mother loves reading and growing flowers.",
+          "zh": "爸爸喜欢打篮球，妈妈喜欢读书和养花。",
+          "words": [
+            {
+              "w": "like doing sth.",
+              "pos": "phr.",
+              "zh": "喜欢做某事"
+            },
+            {
+              "w": "basketball",
+              "pos": "n.",
+              "zh": "篮球"
+            },
+            {
+              "w": "love doing sth.",
+              "pos": "phr.",
+              "zh": "喜爱做某事"
+            },
+            {
+              "w": "grow",
+              "pos": "v.",
+              "zh": "种植；养（花草）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "After dinner, we often take a walk in the park together.",
+          "zh": "晚饭后，我们常常一起去公园散步。",
+          "words": [
+            {
+              "w": "after dinner",
+              "pos": "phr.",
+              "zh": "晚饭后"
+            },
+            {
+              "w": "take a walk",
+              "pos": "phr.",
+              "zh": "散步"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "On weekends, we sometimes go hiking or watch movies at home.",
+          "zh": "周末我们有时去远足，有时在家看电影。",
           "words": [
             {
               "w": "on weekends",
@@ -4801,7 +4828,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "go hiking",
               "pos": "phr.",
-              "zh": "去徒步；去远足"
+              "zh": "去远足；去徒步"
             },
             {
               "w": "watch movies",
@@ -4812,30 +4839,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Sometimes we play ping-pong together too.",
-          "zh": "有时我们也一起打乒乓球。",
+          "en": "I love my family very much.",
+          "zh": "我非常爱我的家人。",
           "words": [
             {
-              "w": "sometimes",
-              "pos": "adv.",
-              "zh": "有时"
-            },
-            {
-              "w": "ping-pong",
-              "pos": "n.",
-              "zh": "乒乓球"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "I have a warm and happy family, and I love them very much.",
-          "zh": "我有一个温暖幸福的家庭，我非常爱他们。",
-          "words": [
-            {
-              "w": "warm",
-              "pos": "adj.",
-              "zh": "温暖的"
+              "w": "very much",
+              "pos": "phr.",
+              "zh": "非常；很"
             }
           ]
         },
@@ -4845,14 +4855,14 @@ window.JINAN_PAPERS.push({
           "zh": "盼望早日收到你的回信。",
           "words": [
             {
+              "w": "hope to do sth.",
+              "pos": "phr.",
+              "zh": "希望做某事"
+            },
+            {
               "w": "hear from sb.",
               "pos": "phr.",
               "zh": "收到某人的来信"
-            },
-            {
-              "w": "soon",
-              "pos": "adv.",
-              "zh": "很快；不久"
             }
           ]
         },
@@ -4875,12 +4885,363 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（给笔友介绍家庭）：本质是“家人的外貌和性格 + 爱好和家庭活动”两部分，装在邮件格式里",
+          "audience": "英国笔友 Helen——她想了解你的家庭情况",
+          "person": "介绍爸爸、妈妈用第三人称单数（he / she）；说全家一起做的活动用 we；开头、结尾对 Helen 说话用 you",
+          "tense": "全文用一般现在时：介绍的是家人现在的样子和平时的习惯（is, has, makes, likes, loves, take, go, watch）；he / she 作主语时 has、makes、likes、loves 要用三单形式",
+          "wordLimit": "词数 80 左右，开头和结尾已给出，不计入总词数；“左右”按 72–88 词把握：本文正文 82 词",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [
+            "Dear Helen,",
+            "How are you? I'm writing to tell you something about my family.",
+            "I hope to hear from you soon. Best wishes!",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "总说家庭成员（引出下文）",
+              "quote": "There are three people in my family: my father, my mother and me."
+            },
+            {
+              "point": "要点 1：家庭成员的外貌",
+              "quote": [
+                "My father is tall and strong.",
+                "My mother has long hair and a sweet smile."
+              ]
+            },
+            {
+              "point": "要点 1：家庭成员的性格",
+              "quote": [
+                "He is outgoing and often makes us laugh.",
+                "She is kind and patient."
+              ]
+            },
+            {
+              "point": "要点 2：他们的爱好",
+              "quote": "My father likes playing basketball, and my mother loves reading and growing flowers."
+            },
+            {
+              "point": "要点 2：你们经常一起做的活动",
+              "quote": [
+                "After dinner, we often take a walk in the park together.",
+                "On weekends, we sometimes go hiking or watch movies at home."
+              ]
+            },
+            {
+              "point": "收束：表达对家人的感情",
+              "quote": "I love my family very much."
+            }
+          ],
+          "notes": [
+            "两个要点各含两个小点：要点 1 =“外貌”+“性格”，要点 2 =“他们的爱好”+“你们经常一起做的活动”。四个小点都要写到，而且每位家人的外貌、性格、爱好都要有。",
+            "按题目顺序分两段写最清楚：第一段写外貌和性格，第二段写爱好和一起做的活动。",
+            "开头 How are you? I'm writing to tell you something about my family. 和结尾 I hope to hear from you soon. Best wishes! 已给出，照抄即可，不要重复写，也不计入词数。",
+            "“不得出现真实的人名、校名”：家人用 my father / my mother 称呼，署名用题目给的 Li Hua。",
+            "“可以适当增加细节”：可以补一两个让人物更具体的细节（如 often makes us laugh、after dinner），但不要扯到学校、朋友等与家庭无关的内容。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（已给出）",
+            "content": "How are you? I'm writing to tell you something about my family.",
+            "purpose": "问候 + 说明写信目的，照抄即可。"
+          },
+          {
+            "part": "第 2 段 · 要点 1：外貌和性格（5 句）",
+            "content": "总说三口人 → 爸爸的外貌 → 爸爸的性格 → 妈妈的外貌 → 妈妈的性格。",
+            "purpose": "先总后分；每人“外貌一句 + 性格一句”，与要点 1 一一对应。"
+          },
+          {
+            "part": "第 3 段 · 要点 2：爱好和一起做的活动（4 句）",
+            "content": "一句写爸妈两人的爱好 → 晚饭后常做的事 → 周末有时做的事 → 一句表达对家人的爱。",
+            "purpose": "爱好一句带过两个人，把篇幅留给“一起做的活动”；最后一句收束全文。"
+          },
+          {
+            "part": "第 4 段 · 结尾（已给出）",
+            "content": "I hope to hear from you soon. Best wishes! 和落款 Yours, / Li Hua 照抄。",
+            "purpose": "邮件格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接开头：总说家里有三口人",
+            "detail": "开头两句已经给出，正文第一句先用 there be 句型总说家庭成员：There are three people in my family: my father, my mother and me.——three people 是复数，用 are；冒号后面列出成员，自己放在最后，并用宾格 me。这一句写完，Helen 就知道下面要介绍谁。",
+            "write": "There are three people in my family: my father, my mother and me.",
+            "why": "先总说后分说，条理清楚，也自然接上了开头的 something about my family。"
+          },
+          {
+            "title": "要点 1（爸爸）：外貌一句，性格一句",
+            "detail": "外貌：My father is tall and strong.（又高又壮），用 be + 形容词描写身材。性格：He is outgoing and often makes us laugh.——outgoing（外向的、开朗的）是性格词；只说 outgoing 有点空，再加一个具体表现 often makes us laugh（常常逗我们笑），性格就“看得见”了。make sb. do sth. 中的 laugh 用原形；主语 He 是三单，makes 加 -s；often 放在实义动词 makes 前面。",
+            "write": [
+              "My father is tall and strong.",
+              "He is outgoing and often makes us laugh."
+            ],
+            "why": "“性格词 + 具体表现”是写人物性格的好办法，比只写一个形容词更生动，也正是题目允许的“适当增加细节”。"
+          },
+          {
+            "title": "要点 1（妈妈）：换一个句型写外貌",
+            "detail": "外貌这次用 have 句型：My mother has long hair and a sweet smile.（妈妈留着长发，笑容很甜）——主语是三单，用 has；hair 表示头发时不可数，不加 s；smile 在这里是名词“笑容”，前面要加 a。性格：She is kind and patient.（善良又有耐心），两个形容词用 and 连接。",
+            "write": [
+              "My mother has long hair and a sweet smile.",
+              "She is kind and patient."
+            ],
+            "why": "爸爸用 is + 形容词，妈妈用 has + 名词，句型有变化；两人的外貌、性格都写到，要点 1 完成。"
+          },
+          {
+            "title": "要点 2（爱好）：一句并列句写两个人",
+            "detail": "另起一段写要点 2。先写“他们的爱好”，用 and 把两个分句连起来，一句同时写爸爸和妈妈：My father likes playing basketball, and my mother loves reading and growing flowers.——likes / loves 后面都接 -ing；两个主语都是三单，动词都加 -s；play basketball 中球类前不加 the；grow flowers 是“养花”。",
+            "write": "My father likes playing basketball, and my mother loves reading and growing flowers.",
+            "why": "一句并列句交代两个人的爱好，紧凑不啰嗦，在 80 词以内把要点写全，省下篇幅写家庭活动。"
+          },
+          {
+            "title": "要点 2（一起做的活动）：用两个时间状语写出“经常一起做”",
+            "detail": "题目问的是“你们经常一起做的活动”，主语换成 we。用两个时间状语分别写：After dinner, we often take a walk in the park together.（晚饭后常一起去公园散步）——take a walk 散步，together 点明“一起”；On weekends, we sometimes go hiking or watch movies at home.（周末有时去远足或在家看电影）——go hiking 去远足，or 连接两项活动。often（经常）和 sometimes（有时）都放在实义动词前，频率说得清清楚楚。",
+            "write": [
+              "After dinner, we often take a walk in the park together.",
+              "On weekends, we sometimes go hiking or watch movies at home."
+            ],
+            "why": "“晚饭后 + 周末”两个时间点，把家庭活动写得具体、有画面感；频度副词一个 often、一个 sometimes，用词有变化。"
+          },
+          {
+            "title": "收束：一句话表达对家人的感情",
+            "detail": "介绍完家人和活动，用一句简单真诚的话收尾：I love my family very much.——very much 放在句末修饰 love。这句话把前面的内容收拢起来，后面接给出的结尾 I hope to hear from you soon. Best wishes! 就很自然。",
+            "write": "I love my family very much.",
+            "why": "有总起、有收束，文章首尾完整；情感真诚，不喊空洞的口号。"
+          },
+          {
+            "title": "自查：四个小点 + 三单 + 字数",
+            "detail": "① 四个小点逐一打钩：外貌（tall and strong / long hair and a sweet smile）、性格（outgoing / kind and patient）、爱好（basketball / reading and growing flowers）、一起做的活动（take a walk / go hiking or watch movies）；② he / she 后面的动词：is, makes, has, likes, loves；③ make us laugh 中 laugh 用原形，a sweet smile 不能漏 a；④ 正文 82 词，在 72–88 词之间；⑤ 没有出现真实的人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数够，最后逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，句式有一定变化；行文连贯；格式规范，达到写作目的。本题满分 25 分，对照下面几条，本文全部做到。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "两个要点、四个小点一一对应：外貌（tall and strong / long hair and a sweet smile）、性格（outgoing and often makes us laugh / kind and patient）、爱好（likes playing basketball / loves reading and growing flowers）、一起做的活动（take a walk in the park together / go hiking or watch movies at home）。增加的细节（often makes us laugh、after dinner）让家人形象更具体，没有偏离主题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误；there be、be + 形容词、have + 名词、make sb. do、like / love doing、频度副词 often / sometimes 都用得准确。表达有变化：is tall and strong → has long hair and a sweet smile；likes → loves；often → sometimes。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "两段正文分别对应题目的两个要点：第 2 段先总说三口人，再按“爸爸 → 妈妈”写外貌和性格；第 3 段先写爱好，再写“晚饭后—周末”的家庭活动，最后用 I love my family very much. 收束。and、or、together 和时间状语让句子衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "邮件格式与题目一致：称呼、给出的开头和结尾、落款原样保留；全文一般现在时，对笔友语气亲切自然。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 82 词，符合“80 词左右”（开头、结尾不计入）；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "He is outgoing and often make us laughing.",
+            "right": "He is outgoing and often makes us laugh.",
+            "why": "主语 He 是三单，makes 加 -s；make sb. do sth. 中 do 用动词原形。"
+          },
+          {
+            "wrong": "My mother is long hair.",
+            "right": "My mother has long hair.",
+            "why": "“留着长发”是“拥有”，用 have / has；be 动词后面不能直接接 long hair 来描写外貌。"
+          },
+          {
+            "wrong": "She has long hairs and a sweet smile.",
+            "right": "She has long hair and a sweet smile.",
+            "why": "hair 表示头发总称时不可数，不加 s。"
+          },
+          {
+            "wrong": "My father likes play basketball.",
+            "right": "My father likes playing basketball.",
+            "why": "like 后面接 doing（或 to do），不能直接接动词原形。"
+          },
+          {
+            "wrong": "On weekends, we sometimes go to hiking.",
+            "right": "On weekends, we sometimes go hiking.",
+            "why": "go hiking / go shopping / go swimming 是固定说法，中间不加 to。"
+          },
+          {
+            "wrong": "只写了家人的外貌和爱好，没写性格或一起做的活动",
+            "right": "外貌、性格、爱好、一起做的活动四个小点逐一写到",
+            "why": "每个小点都是采分点，漏一个就进不了第一档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "there be",
+            "pos": "phr.",
+            "zh": "有；存在",
+            "note": "复数主语用 There are …",
+            "inEssay": "There are three people in my family",
+            "inEssayZh": "我家有三口人"
+          },
+          {
+            "w": "tall and strong",
+            "pos": "phr.",
+            "zh": "又高又壮",
+            "inEssay": "My father is tall and strong.",
+            "inEssayZh": "我爸爸又高又壮。"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的；开朗的",
+            "note": "反义词 quiet / shy",
+            "inEssay": "He is outgoing",
+            "inEssayZh": "他性格外向"
+          },
+          {
+            "w": "make sb. laugh",
+            "pos": "phr.",
+            "zh": "逗某人笑；使某人发笑",
+            "note": "make sb. do sth. 让某人做某事，do 用原形",
+            "inEssay": "often makes us laugh",
+            "inEssayZh": "常常逗得我们哈哈大笑"
+          },
+          {
+            "w": "have long hair",
+            "pos": "phr.",
+            "zh": "留着长发",
+            "note": "hair 不可数；三单用 has",
+            "inEssay": "My mother has long hair",
+            "inEssayZh": "我妈妈留着长发"
+          },
+          {
+            "w": "smile",
+            "pos": "n.",
+            "zh": "微笑；笑容",
+            "note": "也可作动词：smile at sb. 对某人微笑",
+            "inEssay": "a sweet smile",
+            "inEssayZh": "甜甜的笑容"
+          },
+          {
+            "w": "kind and patient",
+            "pos": "phr.",
+            "zh": "善良又有耐心",
+            "note": "patient 作名词是“病人”",
+            "inEssay": "She is kind and patient.",
+            "inEssayZh": "她善良又有耐心。"
+          },
+          {
+            "w": "like doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "inEssay": "My father likes playing basketball",
+            "inEssayZh": "我爸爸喜欢打篮球"
+          },
+          {
+            "w": "love doing sth.",
+            "pos": "phr.",
+            "zh": "喜爱做某事",
+            "inEssay": "my mother loves reading",
+            "inEssayZh": "我妈妈喜欢读书"
+          },
+          {
+            "w": "grow flowers",
+            "pos": "phr.",
+            "zh": "养花；种花",
+            "inEssay": "growing flowers",
+            "inEssayZh": "养花"
+          },
+          {
+            "w": "after dinner",
+            "pos": "phr.",
+            "zh": "晚饭后",
+            "inEssay": "After dinner",
+            "inEssayZh": "晚饭后"
+          },
+          {
+            "w": "take a walk",
+            "pos": "phr.",
+            "zh": "散步",
+            "note": "= go for a walk",
+            "inEssay": "take a walk in the park together",
+            "inEssayZh": "一起去公园散步"
+          },
+          {
+            "w": "on weekends",
+            "pos": "phr.",
+            "zh": "在周末",
+            "inEssay": "On weekends",
+            "inEssayZh": "在周末"
+          },
+          {
+            "w": "go hiking",
+            "pos": "phr.",
+            "zh": "去远足；去徒步",
+            "note": "go + doing：go swimming / go shopping",
+            "inEssay": "go hiking",
+            "inEssayZh": "去远足"
+          },
+          {
+            "w": "watch movies",
+            "pos": "phr.",
+            "zh": "看电影",
+            "inEssay": "watch movies at home",
+            "inEssayZh": "在家看电影"
+          },
+          {
+            "w": "hear from sb.",
+            "pos": "phr.",
+            "zh": "收到某人的来信",
+            "inEssay": "I hope to hear from you soon.",
+            "inEssayZh": "盼望早日收到你的回信。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "He is outgoing and often makes us laugh.",
+            "zh": "他性格外向，常常逗得我们哈哈大笑。",
+            "pattern": "sb. is + 性格形容词 + and often + 具体表现",
+            "note": "性格词后面跟一个具体表现，人物立刻生动起来。迁移：My sister is helpful and often helps me with my homework."
+          },
+          {
+            "en": "My mother has long hair and a sweet smile.",
+            "zh": "我妈妈留着长发，笑容很甜。",
+            "pattern": "sb. has + 外貌特征 + and + a / an + 形容词 + 名词",
+            "note": "用 have 句型写外貌，三单用 has。迁移：My brother has short hair and a round face."
+          },
+          {
+            "en": "My father likes playing basketball, and my mother loves reading and growing flowers.",
+            "zh": "爸爸喜欢打篮球，妈妈喜欢读书和养花。",
+            "pattern": "A likes doing …, and B loves doing …",
+            "note": "一句并列句写两个人的爱好，节省篇幅。迁移：My sister likes dancing, and my brother loves playing football."
+          },
+          {
+            "en": "After dinner, we often take a walk in the park together.",
+            "zh": "晚饭后，我们常常一起去公园散步。",
+            "pattern": "时间状语, we often do sth. together.",
+            "note": "写“全家经常一起做的事”。迁移：On Sundays, we often visit my grandparents together."
+          },
+          {
+            "en": "On weekends, we sometimes go hiking or watch movies at home.",
+            "zh": "周末我们有时去远足，有时在家看电影。",
+            "pattern": "On weekends, we sometimes do A or do B.",
+            "note": "or 连接两种选择。迁移：After school, I sometimes play ping-pong or read books in the library."
+          }
+        ],
+        "officialNote": "原参考范文正文 89 词，略超出“80 词左右”（72–88 词）的范围，且用了 slim、gardening 等七年级上学期较少见的词。本范文按题目两个要点分两段写——先写外貌和性格，再写爱好和一起做的活动，正文 82 词。",
+        "wordCount": "正文 82 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Dear Helen,\n    How are you? I'm writing to tell you something about my family.\n    There are three people in my family: my father, my mother and me. My father is tall and strong. He is outgoing and often makes us laugh. My mother has long hair and a sweet smile. She is kind and patient.\n    My father likes playing basketball, and my mother loves reading and growing flowers. After dinner, we often take a walk in the park together. On weekends, we sometimes go hiking or watch movies at home. I love my family very much.\n    I hope to hear from you soon. Best wishes!\nYours,\nLi Hua"
     }
   ],
   "summary": "2026年11月济南市槐荫区七年级上学期期中英语真题：阅读理解 4 篇、阅读五选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

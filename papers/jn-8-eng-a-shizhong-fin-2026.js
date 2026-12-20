@@ -6301,12 +6301,350 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 以“My Memory Dish”为题，词数100左右",
       "passage": "假如你是李华，学校要举办“国际学生美食文化节”，来自不同国家的交换生们将分享他们的传统美食和背后的故事。作为活动组织者之一，请你以“My Memory Dish”为题，用英语写一篇短文，向外国小伙伴们介绍一道对你有特殊意义的菜肴（食物），用于学校活动的英文宣传册。\n内容包括：\n1. 描述一道你家的特色菜（食物）；\n2. 解释这道菜（食物）带给你什么样的回忆或感受；\n3. 说明这道菜（食物）对你的重要意义。\n写作要求：1. 文中应包括所给内容要点，可适当发挥，使文章连贯；2. 文中不得出现考生的真实姓名、校名等信息；3. 词数100左右，题目已给出，不计入总词数。",
-      "modelEssay": "My Memory Dish\n\nWhenever I think of a special dish in my family, my grandmother's handmade dumplings always come to mind. They have thin wrappers and juicy pork-and-cabbage fillings, and they taste wonderfully fresh when served hot with a little vinegar.\n\nThis dish brings back my warmest childhood memories. Every Spring Festival Eve, my whole family sits around the kitchen table making dumplings together. Grandma patiently taught me how to roll the dough and pinch the edges while telling funny stories about my father's childhood. The kitchen was always filled with steam and laughter.\n\nTo me, dumplings are much more than delicious food. They stand for family reunion, patience, and deep love that keeps our hearts closely connected.",
+      "modelEssay": "My Memory Dish\n    My memory dish is my grandma's tomato and egg noodles. The noodles are soft, and the soup tastes sweet and sour. With red tomatoes and yellow eggs, the whole bowl looks colorful.\n    This dish brings back a warm memory. When I was eight, I had a high fever and couldn't eat anything. Grandma cooked a bowl of these noodles for me. After eating them, I felt much better and deeply loved.\n    To me, this dish is more than food. It is the taste of home and love. Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
+      "writingGuide": {
+        "task": {
+          "genre": "说明 + 记叙的短文 · 活动宣传册稿件（题目 My Memory Dish 已给出）：本质是“这道菜是什么样的 → 它让我想起什么 → 它对我意味着什么”",
+          "audience": "参加“国际学生美食文化节”的外国交换生——他们不了解中国家常菜，所以介绍要具体、好懂",
+          "person": "第一人称（I / me / my），介绍的是自己家的菜和自己的回忆",
+          "tense": "三段三种用法：描述这道菜用一般现在时（is, are, tastes, looks）；讲回忆里的事用一般过去时（was, had, couldn't, cooked, felt）；说意义用一般现在时，最后一句“正在学做”用现在进行时（I'm learning）",
+          "wordLimit": "词数 100 左右，按 90–110 词把握；题目 My Memory Dish 已给出，不计入总词数。本文正文 104 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My Memory Dish"
+          ],
+          "points": [
+            {
+              "point": "描述一道你家的特色菜（食物）",
+              "quote": [
+                "My memory dish is my grandma's tomato and egg noodles.",
+                "The noodles are soft, and the soup tastes sweet and sour.",
+                "With red tomatoes and yellow eggs, the whole bowl looks colorful."
+              ]
+            },
+            {
+              "point": "解释这道菜带给你的回忆或感受",
+              "quote": [
+                "This dish brings back a warm memory.",
+                "When I was eight, I had a high fever and couldn't eat anything.",
+                "Grandma cooked a bowl of these noodles for me.",
+                "After eating them, I felt much better and deeply loved."
+              ]
+            },
+            {
+              "point": "说明这道菜对你的重要意义",
+              "quote": [
+                "To me, this dish is more than food.",
+                "It is the taste of home and love.",
+                "Now I'm learning to cook it myself, so that one day I can make it for Grandma."
+              ]
+            }
+          ],
+          "notes": [
+            "三个要点分三段写最清楚：菜是什么样（描述）→ 想起什么（回忆和感受）→ 意味着什么（意义）。最常见的失分是第一段写了一大堆“好吃”，回忆和意义各一句草草带过。",
+            "读者是外国同学：描述要写他们“看得见、尝得到”的东西——面软、汤酸甜、红色的西红柿和黄色的鸡蛋，比一句 It's very delicious. 有用得多。",
+            "选一道简单的家常菜就好：西红柿鸡蛋面用的都是学过的词（tomato, egg, noodles, soup），不容易写错；不必挑选复杂的名菜。",
+            "时态要分清：描述菜用一般现在时，讲回忆用一般过去时，不要在讲回忆时突然跳回现在时。",
+            "题目要求不得出现真实姓名、校名：家人用 Grandma 称呼即可。题目已给出，不计入词数。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 描述这道菜（3 句，约 32 词）",
+            "content": "菜名（奶奶做的西红柿鸡蛋面）→ 口感和味道（面软、汤酸甜）→ 颜色（红西红柿、黄鸡蛋，整碗色彩缤纷）。",
+            "purpose": "完成要点 1。从名字、口感、味道到样子，让没吃过的外国同学也能想象出这碗面。"
+          },
+          {
+            "part": "第 2 段 · 回忆与感受（4 句，约 39 词）",
+            "content": "过渡句（这道菜唤起一段温暖的回忆）→ 八岁发高烧吃不下饭 → 奶奶给我煮了这碗面 → 吃完好多了，也感到被深深地爱着。",
+            "purpose": "完成要点 2。一件具体的小事，有起因、经过、结果，最后落到感受上。"
+          },
+          {
+            "part": "第 3 段 · 重要意义（3 句，约 33 词）",
+            "content": "不只是食物 → 是家和爱的味道 → 现在我在学做这道面，将来做给奶奶吃。",
+            "purpose": "完成要点 3。意义由回忆自然引出，最后一句把“被爱”变成“去爱”，升华而不空洞。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句直接点出这道菜",
+            "detail": "题目是 My Memory Dish，第一句就回答“是哪道菜”：My memory dish is my grandma's tomato and egg noodles.——my grandma's（奶奶的）说明这是家里人做的菜，正好对应“你家的特色菜”；tomato and egg noodles 是“西红柿鸡蛋面”，noodles 用复数。用一般现在时，因为是在介绍。",
+            "write": "My memory dish is my grandma's tomato and egg noodles.",
+            "why": "开门见山，题目里的 memory dish 原样接住，读者第一句就知道要介绍什么。"
+          },
+          {
+            "title": "写口感和味道：两个短分句",
+            "detail": "外国同学没吃过这碗面，要告诉他们“吃起来怎么样”。用 and 连接两个分句：The noodles are soft, and the soup tastes sweet and sour.——noodles 是复数，be 动词用 are；taste 在这里是系动词“尝起来”，后面接形容词 sweet and sour（酸甜的），不能用副词 sweetly。",
+            "write": "The noodles are soft, and the soup tastes sweet and sour.",
+            "why": "面和汤分别描写，具体可感；系动词 + 形容词的用法准确。"
+          },
+          {
+            "title": "写颜色：用 with 短语带出食材",
+            "detail": "再写“看起来怎么样”：With red tomatoes and yellow eggs, the whole bowl looks colorful.——with 短语放在句首，说明“有了红西红柿和黄鸡蛋”，主句 the whole bowl looks colorful（整碗面看起来色彩缤纷）中 look 也是系动词，后接形容词。tomato 的复数是 tomatoes，加 -es。这样第一段从味道写到颜色，描述就完整了。",
+            "write": "With red tomatoes and yellow eggs, the whole bowl looks colorful.",
+            "why": "颜色词 red、yellow 让画面一下子出来；用 the whole bowl 作主语，避免了 It 指代不清（noodles 是复数）。"
+          },
+          {
+            "title": "过渡到回忆，讲清一件具体的小事",
+            "detail": "第 2 段先用一句过渡：This dish brings back a warm memory.——bring back 是“唤起（回忆）”，主语 this dish 是第三人称单数，所以用 brings。接着讲事情的起因：When I was eight, I had a high fever and couldn't eat anything.——when 引导时间状语从句；have a fever 是“发烧”，“高烧”用 a high fever；couldn't eat anything 表示“什么都吃不下”。从这里开始全部用一般过去时。",
+            "write": [
+              "This dish brings back a warm memory.",
+              "When I was eight, I had a high fever and couldn't eat anything."
+            ],
+            "why": "过渡句让第 1 段和第 2 段衔接自然；回忆有具体时间（八岁）和具体情境（发高烧），真实可信。"
+          },
+          {
+            "title": "写奶奶做了什么，再落到感受上",
+            "detail": "经过一句：Grandma cooked a bowl of these noodles for me.——cook sth. for sb. 是“给某人做……”，a bowl of 是“一碗”。结果和感受一句：After eating them, I felt much better and deeply loved.——after 是介词，后面接动名词 eating；them 指 these noodles；felt 后面并列两个表语：much better（好多了，身体上的）和 deeply loved（深深被爱着，心里的）。",
+            "write": [
+              "Grandma cooked a bowl of these noodles for me.",
+              "After eating them, I felt much better and deeply loved."
+            ],
+            "why": "感受写了“身体好转 + 心里温暖”两层，要点 2 的“回忆或感受”两方面都写到了。"
+          },
+          {
+            "title": "写意义：从“食物”升到“家和爱”",
+            "detail": "第 3 段完成要点 3。先用对比句：To me, this dish is more than food.——more than 是“不只是”，food 在这里是不可数名词，前面不加 a。再说它是什么：It is the taste of home and love.（它是家的味道，也是爱的味道）。the taste of home 是很地道的说法，taste 在这里是名词“味道”。",
+            "write": [
+              "To me, this dish is more than food.",
+              "It is the taste of home and love."
+            ],
+            "why": "more than food → the taste of home and love，从具体的菜升华到抽象的情感，层次清楚，与上一段的回忆紧密相连。"
+          },
+          {
+            "title": "最后一句：把“被爱”变成“去爱”",
+            "detail": "意义不能只停在“我被爱着”，再进一步写这道菜让我想做什么：Now I'm learning to cook it myself, so that one day I can make it for Grandma.——现在进行时 I'm learning 表示“现在正在学”；learn to do 是“学做某事”；myself 强调“亲手”；so that 引导目的状语从句（为的是……），从句里用 can。cook 和 make 换着用，避免重复。",
+            "write": "Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
+            "why": "结尾有行动、有温度：小时候奶奶为我做，将来我为奶奶做，意义升华得自然而感人。"
+          },
+          {
+            "title": "全文自查：要点、时态、单复数、词数",
+            "detail": "交卷前逐项检查：① 三段是否分别对应描述、回忆和感受、意义三个要点；② 时态：描述和意义用一般现在时，回忆用一般过去时（was, had, couldn't, cooked, felt）；③ 单复数：noodles are、tomatoes、the soup tastes、this dish brings；④ 系动词后接形容词：tastes sweet and sour、looks colorful；⑤ 正文 104 词（题目不计），在 90–110 之间；没有出现真实姓名、校名。",
+            "why": "这篇作文的易错点集中在时态切换和单复数上，逐项核对就能保证语言零失误。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇准确、丰富；上下文连贯；完全达到写作目的。本文三段对应三个要点，逐条对照如下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：菜名、口感、味道、颜色都写到（soft / sweet and sour / red tomatoes and yellow eggs / colorful）；要点 2：一件具体的回忆（八岁发高烧，奶奶煮面）和两层感受（much better and deeply loved）；要点 3：意义（more than food / the taste of home and love）和由此而来的行动（learning to cook it … for Grandma）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "没有语法和拼写错误。系动词 + 形容词（tastes sweet and sour, looks colorful）、with 短语、bring back、when 时间状语从句、have a fever、after doing、felt + 两个并列表语、more than、the taste of …、现在进行时 I'm learning、so that 目的状语从句，结构丰富而自然。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：描述 → 回忆 → 意义。第 2 段用过渡句 This dish brings back a warm memory. 承上启下；第 3 段用 To me 引出个人意义；最后一句“将来做给奶奶吃”回应第 2 段“奶奶做给我吃”，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "为宣传册写给外国同学：描述具体、好懂，语气亲切真诚；题目 My Memory Dish 原样保留；家人用 Grandma 称呼，没有真实姓名、校名。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 104 词（题目不计），符合“100 词左右”；描述用一般现在时、回忆用一般过去时，时态清楚统一。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "The noodles is soft and the soup tastes sweetly.",
+            "right": "The noodles are soft, and the soup tastes sweet and sour.",
+            "why": "noodles 是复数，用 are；taste 作系动词“尝起来”，后接形容词，不用副词。"
+          },
+          {
+            "wrong": "When I was eight, I have a high fever and can't eat anything.",
+            "right": "When I was eight, I had a high fever and couldn't eat anything.",
+            "why": "讲过去的回忆要用一般过去时，全段统一；“发烧”是 have a fever。"
+          },
+          {
+            "wrong": "After eat them, I felt much better.",
+            "right": "After eating them, I felt much better …",
+            "why": "after 作介词时后接动名词 eating（也可以写 After I ate them）。"
+          },
+          {
+            "wrong": "This dish is more than a food.",
+            "right": "To me, this dish is more than food.",
+            "why": "food 泛指“食物”时是不可数名词，前面不加 a。"
+          },
+          {
+            "wrong": "I'm learning to cook it so that one day I can making it for Grandma.",
+            "right": "… so that one day I can make it for Grandma.",
+            "why": "情态动词 can 后面接动词原形。"
+          },
+          {
+            "wrong": "第一段写满“It's very delicious. I like it very much. …”，回忆和意义各一句带过",
+            "right": "三段各管一个要点：描述（口感、味道、颜色）→ 回忆和感受 → 意义",
+            "why": "题目有三个要点，只写“好吃”而回忆、意义写得单薄，会被判要点不充分而降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "memory dish",
+            "pos": "phr.",
+            "zh": "记忆中的那道菜；有回忆的菜",
+            "inEssay": "My memory dish is my grandma's tomato and egg noodles.",
+            "inEssayZh": "我的记忆之味是奶奶做的西红柿鸡蛋面。"
+          },
+          {
+            "w": "tomato and egg noodles",
+            "pos": "phr.",
+            "zh": "西红柿鸡蛋面",
+            "note": "tomato 复数 tomatoes",
+            "inEssay": "tomato and egg noodles",
+            "inEssayZh": "西红柿鸡蛋面"
+          },
+          {
+            "w": "taste + adj.",
+            "pos": "phr.",
+            "zh": "尝起来……",
+            "note": "系动词，后接形容词",
+            "inEssay": "the soup tastes sweet and sour",
+            "inEssayZh": "汤汁尝起来酸酸甜甜"
+          },
+          {
+            "w": "sweet and sour",
+            "pos": "phr.",
+            "zh": "酸甜的",
+            "inEssay": "sweet and sour",
+            "inEssayZh": "酸酸甜甜"
+          },
+          {
+            "w": "look + adj.",
+            "pos": "phr.",
+            "zh": "看起来……",
+            "inEssay": "the whole bowl looks colorful",
+            "inEssayZh": "整碗面看起来色彩缤纷"
+          },
+          {
+            "w": "colorful",
+            "pos": "adj.",
+            "zh": "色彩丰富的；五颜六色的",
+            "note": "英式拼写 colourful",
+            "inEssay": "looks colorful",
+            "inEssayZh": "看起来色彩缤纷"
+          },
+          {
+            "w": "bring back",
+            "pos": "phr.",
+            "zh": "唤起（回忆）；使回想起",
+            "inEssay": "This dish brings back a warm memory.",
+            "inEssayZh": "这道菜总能唤起一段温暖的回忆。"
+          },
+          {
+            "w": "have a fever",
+            "pos": "phr.",
+            "zh": "发烧",
+            "note": "have a high fever 发高烧",
+            "inEssay": "I had a high fever",
+            "inEssayZh": "我发了高烧"
+          },
+          {
+            "w": "cook sth. for sb.",
+            "pos": "phr.",
+            "zh": "给某人做（饭菜）",
+            "inEssay": "Grandma cooked a bowl of these noodles for me.",
+            "inEssayZh": "奶奶给我煮了一碗这样的面。"
+          },
+          {
+            "w": "a bowl of",
+            "pos": "phr.",
+            "zh": "一碗……",
+            "inEssay": "a bowl of these noodles",
+            "inEssayZh": "一碗这样的面"
+          },
+          {
+            "w": "after doing",
+            "pos": "phr.",
+            "zh": "做完……之后",
+            "inEssay": "After eating them",
+            "inEssayZh": "吃完面之后"
+          },
+          {
+            "w": "much better",
+            "pos": "phr.",
+            "zh": "好得多",
+            "note": "much 修饰比较级",
+            "inEssay": "I felt much better",
+            "inEssayZh": "我感觉好多了"
+          },
+          {
+            "w": "more than",
+            "pos": "phr.",
+            "zh": "不只是；不仅仅",
+            "inEssay": "this dish is more than food",
+            "inEssayZh": "这道菜不只是食物"
+          },
+          {
+            "w": "the taste of home",
+            "pos": "phr.",
+            "zh": "家的味道",
+            "inEssay": "It is the taste of home and love.",
+            "inEssayZh": "它是家的味道，也是爱的味道。"
+          },
+          {
+            "w": "learn to do sth.",
+            "pos": "phr.",
+            "zh": "学习做某事",
+            "inEssay": "I'm learning to cook it myself",
+            "inEssayZh": "我正在学着自己做这道面"
+          },
+          {
+            "w": "so that",
+            "pos": "conj.",
+            "zh": "以便；为的是",
+            "note": "引导目的状语从句，从句常用 can / could",
+            "inEssay": "so that one day I can make it for Grandma",
+            "inEssayZh": "为的是有一天能亲手做给奶奶吃"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "The noodles are soft, and the soup tastes sweet and sour.",
+            "zh": "面条软软的，汤汁酸酸甜甜。",
+            "pattern": "A is + adj., and B tastes + adj.",
+            "note": "描写食物“口感 + 味道”，系动词后接形容词。迁移：The dumplings are juicy, and the sauce tastes a little spicy."
+          },
+          {
+            "en": "With red tomatoes and yellow eggs, the whole bowl looks colorful.",
+            "zh": "红红的西红柿配上黄黄的鸡蛋，整碗面看起来色彩缤纷。",
+            "pattern": "With + 名词短语, 主语 + looks + adj.",
+            "note": "用 with 短语交代原因或伴随的东西，再写整体效果。迁移：With green leaves and pink flowers, the garden looks beautiful."
+          },
+          {
+            "en": "After eating them, I felt much better and deeply loved.",
+            "zh": "吃完面，我感觉好多了，也深深感受到了被爱。",
+            "pattern": "After doing …, I felt + adj. + and + adj.",
+            "note": "感受写两层（身体 + 心里）更饱满。迁移：After talking with my mom, I felt relaxed and much happier."
+          },
+          {
+            "en": "To me, this dish is more than food.",
+            "zh": "对我来说，这道菜不只是食物。",
+            "pattern": "To me, A is more than B.",
+            "note": "由物到情的升华句。迁移：To me, this old photo is more than a picture."
+          },
+          {
+            "en": "Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
+            "zh": "现在我正在学着自己做这道面，为的是有一天能亲手做给奶奶吃。",
+            "pattern": "…, so that one day I can …",
+            "note": "so that 引导目的状语从句，让结尾有行动、有温度。迁移：I practice English every day, so that one day I can travel around the world."
+          }
+        ],
+        "officialNote": "原参考范文正文 115 词，超出“100 词左右”的要求，且回忆部分一般现在时（sits）和一般过去时（taught, was）混用。本范文正文 104 词，描述用一般现在时、回忆用一般过去时，三段分别对应三个要点。",
+        "wordCount": "正文 104 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "My Memory Dish",
-          "zh": "我记忆中的那道菜",
+          "zh": "我的记忆之味",
           "words": [
             {
               "w": "memory",
@@ -6318,65 +6656,44 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "一道菜；菜肴"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "Whenever I think of a special dish in my family, my grandmother's handmade dumplings always come to mind.",
-          "zh": "每当我想起家里的一道特色菜，奶奶亲手包的饺子总会浮现在我的脑海中。",
+          "en": "My memory dish is my grandma's tomato and egg noodles.",
+          "zh": "我的记忆之味是奶奶做的西红柿鸡蛋面。",
           "words": [
             {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当；无论何时"
-            },
-            {
-              "w": "think of",
-              "pos": "phr.",
-              "zh": "想起；想到"
-            },
-            {
-              "w": "handmade",
-              "pos": "adj.",
-              "zh": "手工制作的"
-            },
-            {
-              "w": "dumpling",
+              "w": "grandma",
               "pos": "n.",
-              "zh": "饺子"
+              "zh": "奶奶；外婆"
             },
             {
-              "w": "come to mind",
-              "pos": "phr.",
-              "zh": "浮现在脑海中"
+              "w": "tomato",
+              "pos": "n.",
+              "zh": "西红柿（复数 tomatoes）"
+            },
+            {
+              "w": "noodle",
+              "pos": "n.",
+              "zh": "面条（常用复数 noodles）"
             }
           ]
         },
         {
           "para": 2,
-          "en": "They have thin wrappers and juicy pork-and-cabbage fillings, and they taste wonderfully fresh when served hot with a little vinegar.",
-          "zh": "饺子皮薄，猪肉白菜馅多汁，趁热蘸一点醋吃，味道格外鲜美。",
+          "en": "The noodles are soft, and the soup tastes sweet and sour.",
+          "zh": "面条软软的，汤汁酸酸甜甜。",
           "words": [
             {
-              "w": "thin",
+              "w": "soft",
               "pos": "adj.",
-              "zh": "薄的"
+              "zh": "软的"
             },
             {
-              "w": "wrapper",
+              "w": "soup",
               "pos": "n.",
-              "zh": "（饺子）皮；包装纸"
-            },
-            {
-              "w": "juicy",
-              "pos": "adj.",
-              "zh": "多汁的"
-            },
-            {
-              "w": "filling",
-              "pos": "n.",
-              "zh": "馅"
+              "zh": "汤"
             },
             {
               "w": "taste",
@@ -6384,21 +6701,38 @@ window.JINAN_PAPERS.push({
               "zh": "尝起来"
             },
             {
-              "w": "serve",
-              "pos": "v.",
-              "zh": "端上（饭菜）"
+              "w": "sweet and sour",
+              "pos": "phr.",
+              "zh": "酸甜的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "With red tomatoes and yellow eggs, the whole bowl looks colorful.",
+          "zh": "红红的西红柿配上黄黄的鸡蛋，整碗面看起来色彩缤纷。",
+          "words": [
+            {
+              "w": "whole",
+              "pos": "adj.",
+              "zh": "整个的；全部的"
             },
             {
-              "w": "vinegar",
+              "w": "bowl",
               "pos": "n.",
-              "zh": "醋"
+              "zh": "碗"
+            },
+            {
+              "w": "colorful",
+              "pos": "adj.",
+              "zh": "色彩丰富的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "This dish brings back my warmest childhood memories.",
-          "zh": "这道菜唤起了我童年最温暖的回忆。",
+          "en": "This dish brings back a warm memory.",
+          "zh": "这道菜总能唤起一段温暖的回忆。",
           "words": [
             {
               "w": "bring back",
@@ -6406,144 +6740,111 @@ window.JINAN_PAPERS.push({
               "zh": "使回想起；唤起"
             },
             {
-              "w": "childhood",
-              "pos": "n.",
-              "zh": "童年"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Every Spring Festival Eve, my whole family sits around the kitchen table making dumplings together.",
-          "zh": "每年除夕，我们全家人都围坐在厨房的餐桌旁一起包饺子。",
-          "words": [
-            {
-              "w": "Spring Festival Eve",
-              "pos": "phr.",
-              "zh": "除夕"
-            },
-            {
-              "w": "whole",
+              "w": "warm",
               "pos": "adj.",
-              "zh": "全部的；整个的"
-            },
-            {
-              "w": "sit around",
-              "pos": "phr.",
-              "zh": "围坐在……周围"
-            },
-            {
-              "w": "kitchen",
-              "pos": "n.",
-              "zh": "厨房"
+              "zh": "温暖的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Grandma patiently taught me how to roll the dough and pinch the edges while telling funny stories about my father's childhood.",
-          "zh": "奶奶一边耐心地教我怎样擀面皮、捏饺子边，一边给我讲爸爸小时候的趣事。",
+          "en": "When I was eight, I had a high fever and couldn't eat anything.",
+          "zh": "我八岁那年，发了高烧，什么都吃不下。",
           "words": [
             {
-              "w": "patiently",
+              "w": "have a fever",
+              "pos": "phr.",
+              "zh": "发烧"
+            },
+            {
+              "w": "high",
+              "pos": "adj.",
+              "zh": "（温度）高的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Grandma cooked a bowl of these noodles for me.",
+          "zh": "奶奶给我煮了一碗这样的面。",
+          "words": [
+            {
+              "w": "cook",
+              "pos": "v.",
+              "zh": "烹调；做（饭菜）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After eating them, I felt much better and deeply loved.",
+          "zh": "吃完面，我感觉好多了，也深深感受到了被爱。",
+          "words": [
+            {
+              "w": "much better",
+              "pos": "phr.",
+              "zh": "好得多"
+            },
+            {
+              "w": "deeply",
               "pos": "adv.",
-              "zh": "耐心地"
+              "zh": "深深地"
             },
             {
-              "w": "roll",
-              "pos": "v.",
-              "zh": "擀；滚"
-            },
-            {
-              "w": "dough",
-              "pos": "n.",
-              "zh": "面团"
-            },
-            {
-              "w": "pinch",
-              "pos": "v.",
-              "zh": "捏"
-            },
-            {
-              "w": "edge",
-              "pos": "n.",
-              "zh": "边；边缘"
-            },
-            {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "在……的同时"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "The kitchen was always filled with steam and laughter.",
-          "zh": "厨房里总是充满了热气和欢笑。",
-          "words": [
-            {
-              "w": "be filled with",
-              "pos": "phr.",
-              "zh": "充满"
-            },
-            {
-              "w": "steam",
-              "pos": "n.",
-              "zh": "蒸汽；热气"
-            },
-            {
-              "w": "laughter",
-              "pos": "n.",
-              "zh": "笑声"
+              "w": "loved",
+              "pos": "adj.",
+              "zh": "被爱的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "To me, dumplings are much more than delicious food.",
-          "zh": "对我来说，饺子远不只是美味的食物。",
+          "en": "To me, this dish is more than food.",
+          "zh": "对我来说，这道菜不只是食物。",
           "words": [
             {
               "w": "more than",
               "pos": "phr.",
-              "zh": "不只是；不仅仅"
-            },
-            {
-              "w": "delicious",
-              "pos": "adj.",
-              "zh": "美味的"
+              "zh": "不只是；超过"
             }
           ]
         },
         {
           "para": 4,
-          "en": "They stand for family reunion, patience, and deep love that keeps our hearts closely connected.",
-          "zh": "它们代表着家人团聚、耐心，还有让我们的心紧紧相连的深厚的爱。",
+          "en": "It is the taste of home and love.",
+          "zh": "它是家的味道，也是爱的味道。",
           "words": [
             {
-              "w": "stand for",
+              "w": "taste",
+              "pos": "n.",
+              "zh": "味道"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
+          "zh": "现在我正在学着自己做这道面，为的是有一天能亲手做给奶奶吃。",
+          "words": [
+            {
+              "w": "learn to do sth.",
               "pos": "phr.",
-              "zh": "代表；象征"
+              "zh": "学习做某事"
             },
             {
-              "w": "reunion",
-              "pos": "n.",
-              "zh": "团聚；重聚"
+              "w": "myself",
+              "pos": "pron.",
+              "zh": "我自己；亲自"
             },
             {
-              "w": "patience",
-              "pos": "n.",
-              "zh": "耐心"
+              "w": "so that",
+              "pos": "conj.",
+              "zh": "以便；为了"
             },
             {
-              "w": "closely",
-              "pos": "adv.",
-              "zh": "紧密地"
-            },
-            {
-              "w": "connected",
-              "pos": "adj.",
-              "zh": "相连的；有联系的"
+              "w": "one day",
+              "pos": "phr.",
+              "zh": "（将来）有一天"
             }
           ]
         }
@@ -6552,36 +6853,48 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "假如你是李华，学校要举办“国际学生美食文化节”，来自不同国家的交换生们将分享他们的传统美食和背后的故事。作为活动组织者之一，请你以“My Memory Dish”为题，用英语写一篇短文，向外国小伙伴们介绍一道对你有特殊意义的菜肴（食物），用于学校活动的英文宣传册。\n内容包括：\n1. 描述一道你家的特色菜（食物）；\n2. 解释这道菜（食物）带给你什么样的回忆或感受；\n3. 说明这道菜（食物）对你的重要意义。\n写作要求：1. 文中应包括所给内容要点，可适当发挥，使文章连贯；2. 文中不得出现考生的真实姓名、校名等信息；3. 词数100左右，题目已给出，不计入总词数。",
-          "answer": "My Memory Dish\n\nWhenever I think of a special dish in my family, my grandmother's handmade dumplings always come to mind. They have thin wrappers and juicy pork-and-cabbage fillings, and they taste wonderfully fresh when served hot with a little vinegar.\n\nThis dish brings back my warmest childhood memories. Every Spring Festival Eve, my whole family sits around the kitchen table making dumplings together. Grandma patiently taught me how to roll the dough and pinch the edges while telling funny stories about my father's childhood. The kitchen was always filled with steam and laughter.\n\nTo me, dumplings are much more than delicious food. They stand for family reunion, patience, and deep love that keeps our hearts closely connected.",
-          "score": 25
+          "answer": "My Memory Dish\n    My memory dish is my grandma's tomato and egg noodles. The noodles are soft, and the soup tastes sweet and sour. With red tomatoes and yellow eggs, the whole bowl looks colorful.\n    This dish brings back a warm memory. When I was eight, I had a high fever and couldn't eat anything. Grandma cooked a bowl of these noodles for me. After eating them, I felt much better and deeply loved.\n    To me, this dish is more than food. It is the taste of home and love. Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 介绍性短文（我的记忆之味：描述—回忆—意义）",
+          "analysis": "**① 审题**：为国际学生美食文化节的英文宣传册写稿，读者是外国交换生；题目 My Memory Dish 已给出，不计入词数；第一人称；描述用一般现在时、回忆用一般过去时；词数 100 左右；不得出现真实姓名、校名。\n**② 要点**：1. 描述一道家里的特色菜——奶奶的西红柿鸡蛋面：面软、汤酸甜、红西红柿配黄鸡蛋；2. 回忆或感受——八岁发高烧吃不下饭，奶奶煮了这碗面，吃完感觉好多了，也深深感到被爱；3. 重要意义——不只是食物，是家和爱的味道；现在学做，将来做给奶奶吃。\n**③ 结构**：三段对应三个要点，第 2 段用 This dish brings back a warm memory. 过渡，第 3 段用 To me, this dish is more than food. 升华。\n**④ 语言**：tastes sweet and sour、looks colorful（系动词 + 形容词）；With red tomatoes and yellow eggs, …；When I was eight, …；After eating them, I felt much better and deeply loved.；so that one day I can …。范文正文 104 词。",
+          "handout": {
+            "core": "三段写三个要点：菜是什么样 → 让我想起什么 → 对我意味着什么。",
+            "trap": "只写 delicious 而不写具体描述、回忆和意义各一句带过，会丢要点分；回忆部分要统一用一般过去时。",
+            "vocab": [
+              "taste + adj. 尝起来……",
+              "bring back 唤起（回忆）",
+              "more than 不只是",
+              "so that 以便"
+            ]
+          }
         }
       ],
       "handout": {
         "title": "书面表达《My Memory Dish》满分攻略",
         "corePoints": [
-          "审题：这是为“国际学生美食文化节”英文宣传册写的介绍性短文，读者是外国交换生；以第一人称为主，介绍食物用一般现在时，回忆往事时可以用一般过去时。",
-          "三个要点缺一不可：① 描述一道家里的特色菜（名称、外观、口味、怎么吃）；② 这道菜带来的回忆或感受（和谁、在什么时候、发生了什么）；③ 这道菜对你的重要意义（它代表什么、为什么重要）。",
-          "三段式结构：第一段点题并描述这道菜（Whenever I think of ..., ... always come to mind.）→ 第二段写回忆（This dish brings back ... Every Spring Festival Eve, ...）→ 第三段升华意义（To me, ... are much more than ... They stand for ...）。",
-          "高分句型：Whenever I think of ..., ... always come(s) to mind.；taste wonderfully fresh when served hot；bring back my warmest childhood memories；patiently taught me how to ... while ...；be filled with steam and laughter；be much more than ...；stand for family reunion。",
-          "范文亮点：用 thin wrappers、juicy fillings、a little vinegar 等具体细节写出食物的样子和味道；用“奶奶教我擀皮捏边、讲爸爸小时候的故事”这一场景写回忆；结尾由食物上升到团聚与亲情，点明意义。"
+          "审题：为“国际学生美食文化节”英文宣传册写稿，读者是外国交换生；题目 My Memory Dish 已给出，不计入词数；第一人称；词数 100 左右；不写真实姓名、校名。",
+          "三个要点分三段：① 描述家里的特色菜（菜名、口感、味道、颜色）；② 这道菜带来的回忆或感受（一件具体的小事 + 感受）；③ 这道菜对你的重要意义。",
+          "范文思路：奶奶的西红柿鸡蛋面 → 面软、汤酸甜、红黄相间 → 八岁发高烧，奶奶给我煮面，吃完好多了也感到被爱 → 不只是食物，是家和爱的味道 → 现在学做，将来做给奶奶吃。",
+          "时态：描述菜和说意义用一般现在时（is, tastes, looks），讲回忆用一般过去时（was, had, cooked, felt），不要混用。",
+          "高分句型：The soup tastes sweet and sour.；With red tomatoes and yellow eggs, the whole bowl looks colorful.；This dish brings back a warm memory.；After eating them, I felt much better and deeply loved.；To me, this dish is more than food.；…, so that one day I can make it for Grandma."
         ],
         "vocabulary": [
-          "dish 菜肴",
-          "memory 回忆",
-          "handmade 手工制作的",
-          "dumpling 饺子",
-          "filling 馅",
-          "taste 尝起来",
-          "bring back 使回想起",
-          "childhood 童年",
-          "Spring Festival Eve 除夕",
-          "patiently 耐心地",
-          "be filled with 充满",
-          "laughter 笑声",
-          "stand for 代表",
-          "reunion 团聚"
+          "memory dish 记忆中的菜",
+          "tomato and egg noodles 西红柿鸡蛋面",
+          "soft 软的",
+          "sweet and sour 酸甜的",
+          "colorful 色彩丰富的",
+          "bowl 碗",
+          "bring back 唤起（回忆）",
+          "have a fever 发烧",
+          "cook sth. for sb. 给某人做饭",
+          "a bowl of 一碗",
+          "much better 好得多",
+          "more than 不只是",
+          "the taste of home 家的味道",
+          "so that 以便"
         ],
-        "tips": "范文约 115 词，用于学习句型和结构；考场上要控制在 100 词左右，三个要点各写 2–3 句即可。也可以换成自己熟悉的食物（如 noodles、tangyuan、mooncakes），但一定要写清“菜是什么样—有什么回忆—为什么重要”。文中不要出现真实的人名、校名。"
+        "tips": "描述要写外国同学“看得见、尝得到”的东西，不要只写 delicious；回忆要有具体的时间和情境；意义最好落到一个行动上。正文 90–110 词为宜（本范文 104 词），描述和回忆的时态分清。"
       }
     }
   ]

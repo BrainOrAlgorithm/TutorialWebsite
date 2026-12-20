@@ -4730,57 +4730,50 @@ window.JINAN_PAPERS.push({
       "title": "七、书面表达 · 邀请加拿大朋友 Jim 来济南过春节（满分25分）",
       "type": "writing",
       "instruction": "假如你是华荣。春节即将到来，你想邀请你的加拿大朋友 Jim 来济南和你一起过春节，请你给他写个邮件（词数90左右，开头结尾已给出）：\n1. 介绍过春节的意义；\n2. 春节期间你们在济南的一些活动计划。\n提示词：lantern show 灯展；lion dances 舞狮；traditional 传统的\n开头：Dear Jim, How is everything going? The Spring Festival is coming.   结尾：Yours, Hua Rong",
-      "modelEssay": "Dear Jim,\n\nHow is everything going? The Spring Festival is coming. I am writing to invite you to celebrate this wonderful holiday with my family in Jinan.\n\nThe Spring Festival is the most important traditional festival in China. It is a special time for family reunion, good wishes, and saying goodbye to the old year.\n\nDuring your stay in Jinan, we have exciting plans! On New Year's Eve, we will make dumplings together and watch the Spring Festival Gala. During the holiday, I will take you to Baotu Spring to enjoy the famous lantern show and watch lively lion dances. We can also walk around Daming Lake and taste delicious local food.\n\nI'm sure you will have a great time here. I'm looking forward to your reply!\n\nYours,\nHua Rong",
+      "modelEssay": "Dear Jim,\n    How is everything going? The Spring Festival is coming. I'm writing to invite you to spend it with my family in Jinan.\n    The Spring Festival is the most important traditional festival in China. It is a time for family reunion and good wishes for the new year.\n    I've made some plans for us. On New Year's Eve, we'll make dumplings and watch the Spring Festival Gala. Then I'll take you to Baotu Spring Park to enjoy the lantern show. We can also watch lion dances in the streets.\n    I'm sure you'll have a great time. Looking forward to your reply!\nYours,\nHua Rong",
       "handout": {
-        "title": "书面表达 · 邀请 Jim 来济南过春节（邀请邮件）审题、结构与高分句型",
+        "title": "书面表达 · 邀请 Jim 来济南过春节（邀请邮件）写作讲义",
         "corePoints": [
-          "审题要点：① 文体是给加拿大朋友 Jim 的邮件（邀请信），开头“Dear Jim, How is everything going? The Spring Festival is coming.”和结尾“Yours, Hua Rong”已给出；② 要点一：介绍过春节的意义；③ 要点二：春节期间你们在济南的活动计划；④ 尽量用上提示词 lantern show、lion dances、traditional；⑤ 词数 90 左右。",
-          "时态：介绍春节的意义用一般现在时（The Spring Festival is ... / It is a special time for ...）；活动计划用一般将来时（will / be going to）和 can。",
-          "结构：开头（问候 + 春节将至 + 写信目的 I am writing to invite you to ...）→ 意义（最重要的传统节日、家人团聚、辞旧迎新）→ 计划（按时间写：除夕包饺子、看春晚；假期去趵突泉看灯展和舞狮；逛大明湖、尝美食）→ 结尾（相信你会玩得开心 + 期待回复）。",
-          "高分句型：I am writing to invite you to ...；It is a special time for ...；During your stay in Jinan, ...；On New Year's Eve, we will ...；I will take you to ... to ...；I'm sure you will have a great time here.；I'm looking forward to your reply.",
-          "范文亮点：三个提示词全部用上（traditional festival、lantern show、lion dances）；融入济南特色（Baotu Spring 趵突泉、Daming Lake 大明湖）；用 On New Year's Eve / During the holiday 按时间顺序安排活动，条理清楚。"
+          "审题要点：你是华荣，给加拿大朋友 Jim 写邀请邮件；开头（Dear Jim, How is everything going? The Spring Festival is coming.）和结尾（Yours, Hua Rong）已给出；两个要点——介绍过春节的意义、春节期间在济南的活动计划；提示词 traditional、lantern show、lion dances 都要用上；词数 90 左右。",
+          "结构：接着开头写目的（I'm writing to invite you to spend it with my family in Jinan.）→ 春节的意义 → 活动计划 → 期待回复。",
+          "“意义”和“活动”分开写：意义——The Spring Festival is the most important traditional festival in China. It is a time for family reunion and good wishes for the new year.；活动——On New Year's Eve, we'll make dumplings and watch the Spring Festival Gala. Then I'll take you to Baotu Spring Park to enjoy the lantern show. We can also watch lion dances in the streets.",
+          "时态：介绍意义用一般现在时，说明计划用 will / can；I've made some plans for us. 用现在完成时。",
+          "高分句型：I'm writing to invite you to …；the most important traditional festival；It is a time for …；I'll take you to … to …；I'm sure you'll have a great time.；Looking forward to your reply!"
         ],
         "vocabulary": [
-          "invite sb. to do 邀请某人做某事",
-          "celebrate 庆祝",
+          "invite sb. to do 邀请某人做",
+          "spend 度过",
           "traditional 传统的",
-          "festival 节日",
           "family reunion 家人团聚",
-          "good wishes 美好祝愿",
-          "say goodbye to 告别",
+          "good wishes 祝福",
+          "make plans 制订计划",
           "New Year's Eve 除夕",
           "make dumplings 包饺子",
-          "the Spring Festival Gala 春节联欢晚会",
-          "lantern show 灯展；灯会",
+          "Spring Festival Gala 春节联欢晚会",
+          "take sb. to 带某人去",
+          "lantern show 灯展",
           "lion dance 舞狮",
-          "lively 热闹的",
-          "local food 当地美食",
+          "have a great time 玩得开心",
           "look forward to 期待"
         ],
-        "tips": "范文除去题目给出的开头和结尾约 115 词，超过了“90 左右”的要求，适合用来学习句型和结构；考场上可以把第二段压缩成一句（如去掉 good wishes 部分），或删去“We can also walk around Daming Lake ...”一句来控制字数。邮件中只写给出的署名 Hua Rong，不要写真实姓名和学校。"
+        "tips": "邀请信第一句就亮明目的；“意义”不要写成“活动”；三个提示词都要出现且用对（traditional 是形容词）。落款是 Hua Rong。自己写的部分 81–99 词为宜（本范文 91 词）。"
       },
       "translation": [
         {
           "para": 1,
           "en": "Dear Jim,",
           "zh": "亲爱的 Jim：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的（书信称呼）"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
           "en": "How is everything going?",
-          "zh": "一切都还好吗？",
+          "zh": "近来一切都好吗？",
           "words": [
             {
-              "w": "How is everything going?",
-              "pos": "phr.",
-              "zh": "一切都好吗？（问候语）"
+              "w": "everything",
+              "pos": "pron.",
+              "zh": "一切；每件事"
             }
           ]
         },
@@ -4790,31 +4783,26 @@ window.JINAN_PAPERS.push({
           "zh": "春节就要到了。",
           "words": [
             {
-              "w": "the Spring Festival",
-              "pos": "n.",
+              "w": "Spring Festival",
+              "pos": "phr.",
               "zh": "春节"
             }
           ]
         },
         {
           "para": 2,
-          "en": "I am writing to invite you to celebrate this wonderful holiday with my family in Jinan.",
-          "zh": "我写信是想邀请你来济南，和我的家人一起庆祝这个美好的节日。",
+          "en": "I'm writing to invite you to spend it with my family in Jinan.",
+          "zh": "我写信是想邀请你来济南，和我的家人一起过春节。",
           "words": [
             {
-              "w": "invite sb. to do",
+              "w": "invite sb. to do sth.",
               "pos": "phr.",
               "zh": "邀请某人做某事"
             },
             {
-              "w": "celebrate",
+              "w": "spend",
               "pos": "v.",
-              "zh": "庆祝"
-            },
-            {
-              "w": "holiday",
-              "pos": "n.",
-              "zh": "节日；假日"
+              "zh": "度过（时间、节日）"
             }
           ]
         },
@@ -4842,138 +4830,98 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It is a special time for family reunion, good wishes, and saying goodbye to the old year.",
-          "zh": "这是家人团聚、互致美好祝愿、辞别旧岁的特别时刻。",
+          "en": "It is a time for family reunion and good wishes for the new year.",
+          "zh": "它是家人团聚、互致新年祝福的时刻。",
           "words": [
-            {
-              "w": "special",
-              "pos": "adj.",
-              "zh": "特别的"
-            },
             {
               "w": "reunion",
               "pos": "n.",
-              "zh": "团聚；团圆"
+              "zh": "团聚；重聚"
             },
             {
               "w": "wish",
               "pos": "n.",
-              "zh": "祝愿"
-            },
-            {
-              "w": "say goodbye to",
-              "pos": "phr.",
-              "zh": "告别；辞别"
+              "zh": "祝愿；祝福"
             }
           ]
         },
         {
           "para": 4,
-          "en": "During your stay in Jinan, we have exciting plans!",
-          "zh": "你在济南期间，我们安排了很多精彩的活动！",
+          "en": "I've made some plans for us.",
+          "zh": "我已经为我们做好了一些计划。",
           "words": [
             {
-              "w": "during",
-              "pos": "prep.",
-              "zh": "在……期间"
-            },
-            {
-              "w": "stay",
-              "pos": "n.",
-              "zh": "逗留；停留"
-            },
-            {
-              "w": "plan",
-              "pos": "n.",
-              "zh": "计划"
+              "w": "make plans",
+              "pos": "phr.",
+              "zh": "制订计划"
             }
           ]
         },
         {
           "para": 4,
-          "en": "On New Year's Eve, we will make dumplings together and watch the Spring Festival Gala.",
-          "zh": "除夕夜，我们会一起包饺子、看春晚。",
+          "en": "On New Year's Eve, we'll make dumplings and watch the Spring Festival Gala.",
+          "zh": "除夕夜，我们会包饺子，看春节联欢晚会。",
           "words": [
             {
               "w": "New Year's Eve",
-              "pos": "n.",
-              "zh": "除夕"
-            },
-            {
-              "w": "make dumplings",
               "pos": "phr.",
-              "zh": "包饺子"
+              "zh": "除夕；新年前夜"
             },
             {
-              "w": "the Spring Festival Gala",
+              "w": "dumpling",
               "pos": "n.",
+              "zh": "饺子"
+            },
+            {
+              "w": "Spring Festival Gala",
+              "pos": "phr.",
               "zh": "春节联欢晚会"
             }
           ]
         },
         {
           "para": 4,
-          "en": "During the holiday, I will take you to Baotu Spring to enjoy the famous lantern show and watch lively lion dances.",
-          "zh": "假期里，我会带你去趵突泉欣赏著名的花灯展，观看热闹的舞狮表演。",
+          "en": "Then I'll take you to Baotu Spring Park to enjoy the lantern show.",
+          "zh": "然后我会带你去趵突泉公园欣赏灯展。",
           "words": [
             {
-              "w": "take sb. to ...",
+              "w": "take sb. to …",
               "pos": "phr.",
               "zh": "带某人去……"
             },
             {
-              "w": "famous",
-              "pos": "adj.",
-              "zh": "著名的"
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "欣赏；享受"
             },
             {
               "w": "lantern show",
-              "pos": "n.",
-              "zh": "灯展；灯会"
-            },
-            {
-              "w": "lively",
-              "pos": "adj.",
-              "zh": "热闹的；充满活力的"
-            },
-            {
-              "w": "lion dance",
-              "pos": "n.",
-              "zh": "舞狮"
+              "pos": "phr.",
+              "zh": "灯展"
             }
           ]
         },
         {
           "para": 4,
-          "en": "We can also walk around Daming Lake and taste delicious local food.",
-          "zh": "我们还可以去大明湖边转一转，品尝美味的当地美食。",
+          "en": "We can also watch lion dances in the streets.",
+          "zh": "我们还可以在街上看舞狮表演。",
           "words": [
             {
-              "w": "walk around",
+              "w": "lion dance",
               "pos": "phr.",
-              "zh": "四处走走；绕着……走"
-            },
-            {
-              "w": "taste",
-              "pos": "v.",
-              "zh": "品尝"
-            },
-            {
-              "w": "local",
-              "pos": "adj.",
-              "zh": "当地的"
+              "zh": "舞狮"
             }
           ]
         },
         {
           "para": 5,
-          "en": "I'm sure you will have a great time here.",
-          "zh": "我相信你在这里一定会玩得很开心。",
+          "en": "I'm sure you'll have a great time.",
+          "zh": "我相信你一定会玩得很开心。",
           "words": [
             {
               "w": "be sure",
               "pos": "phr.",
-              "zh": "确信"
+              "zh": "确信；肯定"
             },
             {
               "w": "have a great time",
@@ -4984,8 +4932,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I'm looking forward to your reply!",
-          "zh": "期待你的回信！",
+          "en": "Looking forward to your reply!",
+          "zh": "期待你的回复！",
           "words": [
             {
               "w": "look forward to",
@@ -5002,16 +4950,344 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Yours,",
-          "zh": "你的朋友",
+          "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Hua Rong",
           "zh": "华荣",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 邀请邮件：本质是“发出邀请 + 介绍春节的意义 + 说明在济南的活动安排”，装在书信格式里",
+          "audience": "加拿大朋友 Jim——他不了解中国春节，所以要用他看得懂的话讲清“春节意味着什么”，再告诉他来了以后做什么",
+          "person": "第一人称（I / we）写我的邀请和我们的安排；对 Jim 说话用 you；介绍春节用第三人称（The Spring Festival … It is …）",
+          "tense": "介绍春节的意义用一般现在时（is）；说明活动计划用一般将来时（we'll, I'll）和情态动词 can；I've made some plans 用现在完成时，表示计划已经做好",
+          "wordLimit": "词数 90 左右，开头（Dear Jim, How is everything going? The Spring Festival is coming.）和结尾（Yours, Hua Rong）已给出，按惯例不计入词数；“左右”按 81–99 词把握，本文自己写的部分 91 词",
+          "limit": [
+            81,
+            99
+          ],
+          "given": [
+            "Dear Jim,",
+            "How is everything going? The Spring Festival is coming.",
+            "Yours,",
+            "Hua Rong"
+          ],
+          "points": [
+            {
+              "point": "写信目的：邀请 Jim 来济南和你一起过春节",
+              "quote": "I'm writing to invite you to spend it with my family in Jinan."
+            },
+            {
+              "point": "要点 1：介绍过春节的意义",
+              "quote": [
+                "The Spring Festival is the most important traditional festival in China.",
+                "It is a time for family reunion and good wishes for the new year."
+              ]
+            },
+            {
+              "point": "要点 2：春节期间你们在济南的活动计划",
+              "quote": [
+                "I've made some plans for us.",
+                "On New Year's Eve, we'll make dumplings and watch the Spring Festival Gala.",
+                "Then I'll take you to Baotu Spring Park to enjoy the lantern show.",
+                "We can also watch lion dances in the streets."
+              ]
+            }
+          ],
+          "notes": [
+            "开头已经写到 The Spring Festival is coming.，下一句就要亮明写信目的——邀请。邀请信最忌讳绕了半天才说出邀请。",
+            "三个提示词 traditional、lantern show、lion dances 都要用上，而且要用对：traditional 是形容词（traditional festival），lantern show 和 lion dances 放进活动计划里。",
+            "“意义”不是“活动”：要点 1 要说春节对中国人意味着什么（最重要的传统节日、家人团聚、新年祝福），不要一上来就写吃饺子、放鞭炮。",
+            "活动计划要写“在济南”：趵突泉公园的灯展是济南春节最有名的活动，写进去既具体又有地方特色。",
+            "落款是 Hua Rong（题目给定的名字），不是 Li Hua；称呼和落款照抄题目。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 问候 + 写信目的（问候已给出）",
+            "content": "接在给出的 How is everything going? The Spring Festival is coming. 后面，用一句话发出邀请。",
+            "purpose": "开门见山，第一时间说清“我写信是为了邀请你”。"
+          },
+          {
+            "part": "第 2 段 · 春节的意义（2 句，约 25 词）",
+            "content": "地位：中国最重要的传统节日 → 意义：家人团聚、互致新年祝福。",
+            "purpose": "完成要点 1；用上提示词 traditional。先讲意义，Jim 才明白为什么值得来。"
+          },
+          {
+            "part": "第 3 段 · 在济南的活动计划（4 句，约 41 词）",
+            "content": "总起一句（I've made some plans for us.）→ 除夕：包饺子、看春晚 → 然后：去趵突泉公园看灯展 → 还可以：上街看舞狮。",
+            "purpose": "完成要点 2；用 On New Year's Eve / Then / also 按时间顺序排列，用上提示词 lantern show、lion dances。"
+          },
+          {
+            "part": "第 4 段 · 结尾（2 句）+ 落款（已给出）",
+            "content": "I'm sure you'll have a great time. → Looking forward to your reply! → Yours, / Hua Rong",
+            "purpose": "表达信心、期待回复，邀请信的标准收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接上给出的开头，立刻说明写信目的",
+            "detail": "给出的开头是问候 + “春节就要到了”。顺着这个话题，第一句自己写的话就要亮明目的：I'm writing to invite you to spend it with my family in Jinan.——I'm writing to … 是书信说明目的的标准开头；invite sb. to do sth. 是“邀请某人做某事”；spend 后面接节日或时间，it 指上一句的 the Spring Festival，避免重复。题目要求的“来济南”“和你一起过春节”都在这一句里。",
+            "write": "I'm writing to invite you to spend it with my family in Jinan.",
+            "why": "目的句紧跟开头，读者第一段就知道这是邀请信；一句话包含“邀请谁、做什么、在哪、和谁”，信息完整。"
+          },
+          {
+            "title": "要点 1 第一句：说出春节的地位，用上 traditional",
+            "detail": "Jim 是加拿大人，对春节不熟悉，所以先说它在中国人心中的地位：The Spring Festival is the most important traditional festival in China.——形容词最高级 the most important；提示词 traditional 是形容词“传统的”，放在 festival 前面作定语，不能写成名词 tradition。这句话用一般现在时，因为说的是事实。",
+            "write": "The Spring Festival is the most important traditional festival in China.",
+            "why": "最高级一下子点出春节的分量，也自然地用上了第一个提示词。"
+          },
+          {
+            "title": "要点 1 第二句：说出春节的意义",
+            "detail": "“意义”要回答“过春节对中国人意味着什么”。最核心的两点是团圆和祝福：It is a time for family reunion and good wishes for the new year.——a time for … 表示“……的时刻”；family reunion 是“家人团聚”；good wishes for the new year 是“新年祝福”。注意这里写的是意义，不是活动，吃饺子、看灯展留到下一段。",
+            "write": "It is a time for family reunion and good wishes for the new year.",
+            "why": "用一句话讲清“团圆 + 祝福”这两层意义，简洁准确，要点 1 完整落实。"
+          },
+          {
+            "title": "要点 2：先总起，再写除夕的安排",
+            "detail": "第 3 段先用一句总起：I've made some plans for us.（我已经为我们做好了一些计划）——现在完成时表示“计划已经做好”，让 Jim 觉得被认真对待。然后按时间写第一项：On New Year's Eve, we'll make dumplings and watch the Spring Festival Gala.——具体某一天前面用介词 on；New Year's Eve 是“除夕”；用 will 表示将来的安排，will 后接动词原形 make、watch。",
+            "write": [
+              "I've made some plans for us.",
+              "On New Year's Eve, we'll make dumplings and watch the Spring Festival Gala."
+            ],
+            "why": "总起句让段落结构清晰；除夕包饺子、看春晚是最有代表性的春节活动，外国朋友一听就有画面。"
+          },
+          {
+            "title": "写在济南的特色活动：灯展和舞狮",
+            "detail": "要点 2 强调“在济南”，所以安排济南最有名的春节活动——趵突泉公园灯展：Then I'll take you to Baotu Spring Park to enjoy the lantern show.——take sb. to … 是“带某人去……”，to enjoy 是不定式表示目的（去做什么）；用上提示词 lantern show。再用 also 补充一项：We can also watch lion dances in the streets.——用上提示词 lion dances（复数，表示一场场舞狮表演）。can 表示“可以”，语气比 will 灵活，给 Jim 留出选择。",
+            "write": [
+              "Then I'll take you to Baotu Spring Park to enjoy the lantern show.",
+              "We can also watch lion dances in the streets."
+            ],
+            "why": "活动有济南特色（Baotu Spring Park），三个提示词全部用对；Then、also 让活动按顺序排开，层次清楚。"
+          },
+          {
+            "title": "用信心和期待收尾，接上落款",
+            "detail": "邀请信的结尾要做两件事：让对方觉得“来了一定开心”，并请对方回复。I'm sure you'll have a great time.——be sure 后接宾语从句，have a great time 是“玩得开心”。Looking forward to your reply! 是 I'm looking forward to your reply 的省略说法，书信结尾非常常用，to 后接名词 reply。然后接给出的落款 Yours, / Hua Rong。",
+            "write": [
+              "I'm sure you'll have a great time.",
+              "Looking forward to your reply!"
+            ],
+            "why": "结尾简短热情，既表达信心又期待回复，是标准的邀请信收尾。"
+          },
+          {
+            "title": "全文自查：目的、要点、提示词、词数、落款",
+            "detail": "交卷前逐项检查：① 第一段有没有写明邀请（I'm writing to invite you …）；② 要点 1 写的是“意义”（最重要的传统节日、团聚和祝福），要点 2 写的是“在济南的活动”；③ traditional、lantern show、lion dances 三个提示词是否都用上且用对；④ 时态：意义用一般现在时，计划用 will / can；⑤ 自己写的部分 91 词，在 81–99 之间；⑥ 落款是 Hua Rong。",
+            "why": "邀请信的满分标准是“目的明确、要点齐全、提示词用对、格式完整”，逐项落实就不会丢分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇准确、丰富；上下文连贯；格式正确，完全达到写作目的。本文目的、两个要点、三个提示词全部落实，逐条对照如下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "写信目的（I'm writing to invite you to spend it with my family in Jinan.）开门见山；要点 1 用两句讲清春节的地位和意义（the most important traditional festival / a time for family reunion and good wishes for the new year）；要点 2 写了四项在济南的安排：包饺子、看春晚、去趵突泉公园看灯展、上街看舞狮。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "没有语法和拼写错误。用了 I'm writing to …、invite sb. to do sth.、形容词最高级 the most important、a time for …、现在完成时 I've made、将来时 will、take sb. to … to do …（不定式表目的）、I'm sure + 宾语从句、have a great time。提示词 traditional（形容词作定语）、lantern show、lion dances 全部用对。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：目的 → 意义 → 计划 → 结尾。第 3 段先用 I've made some plans for us. 总起，再用 On New Year's Eve、Then、also 按时间排列活动，层次清楚；第 1 段用 it 指代上一句的 the Spring Festival，衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼 Dear Jim,、给出的开头、落款 Yours, / Hua Rong 与题目完全一致；语气热情真诚，符合邀请朋友的场合；对外国朋友介绍春节，用的都是他容易理解的说法。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "自己写的部分 91 词，符合“90 词左右”（给出的开头、结尾不计）。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm writing to invite you come to Jinan.",
+            "right": "I'm writing to invite you to spend it with my family in Jinan.",
+            "why": "invite sb. to do sth.，不定式符号 to 不能漏。"
+          },
+          {
+            "wrong": "The Spring Festival is the most important tradition festival in China.",
+            "right": "… the most important traditional festival in China.",
+            "why": "修饰名词 festival 要用形容词 traditional；tradition 是名词“传统”。"
+          },
+          {
+            "wrong": "In New Year's Eve, we will making dumplings.",
+            "right": "On New Year's Eve, we'll make dumplings.",
+            "why": "具体某一天（某个节日当天、除夕）前面用介词 on；will 后面接动词原形 make。"
+          },
+          {
+            "wrong": "We will watch lion dance and see the lantern.",
+            "right": "We can also watch lion dances … / enjoy the lantern show",
+            "why": "提示词要原样用对：lion dances（复数）、lantern show（灯展），不要随意改成 lantern（灯笼）。"
+          },
+          {
+            "wrong": "第二段写“春节我们吃饺子、放鞭炮”当作“意义”",
+            "right": "It is a time for family reunion and good wishes for the new year.",
+            "why": "要点 1 问的是“意义”（团聚、祝福、辞旧迎新），活动属于要点 2，混在一起等于漏了一个要点。"
+          },
+          {
+            "wrong": "Yours, Li Hua",
+            "right": "Yours, Hua Rong",
+            "why": "本题给定的身份是华荣，落款必须照抄题目，写错会影响格式分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "invite sb. to do sth.",
+            "pos": "phr.",
+            "zh": "邀请某人做某事",
+            "note": "invitation n. 邀请",
+            "inEssay": "I'm writing to invite you to spend it with my family",
+            "inEssayZh": "我写信是想邀请你和我的家人一起过春节"
+          },
+          {
+            "w": "spend",
+            "pos": "v.",
+            "zh": "度过（时间、节日）",
+            "inEssay": "spend it with my family in Jinan",
+            "inEssayZh": "在济南和我的家人一起度过（春节）"
+          },
+          {
+            "w": "the most important",
+            "pos": "phr.",
+            "zh": "最重要的",
+            "note": "多音节形容词的最高级：the most + 原级",
+            "inEssay": "the most important traditional festival in China",
+            "inEssayZh": "中国最重要的传统节日"
+          },
+          {
+            "w": "traditional",
+            "pos": "adj.",
+            "zh": "传统的",
+            "note": "名词 tradition",
+            "inEssay": "traditional festival",
+            "inEssayZh": "传统节日"
+          },
+          {
+            "w": "a time for …",
+            "pos": "phr.",
+            "zh": "……的时刻",
+            "inEssay": "It is a time for family reunion",
+            "inEssayZh": "它是家人团聚的时刻"
+          },
+          {
+            "w": "family reunion",
+            "pos": "phr.",
+            "zh": "家人团聚；团圆",
+            "inEssay": "family reunion",
+            "inEssayZh": "家人团聚"
+          },
+          {
+            "w": "good wishes",
+            "pos": "phr.",
+            "zh": "祝福；美好的祝愿",
+            "inEssay": "good wishes for the new year",
+            "inEssayZh": "新年祝福"
+          },
+          {
+            "w": "make plans",
+            "pos": "phr.",
+            "zh": "制订计划",
+            "inEssay": "I've made some plans for us.",
+            "inEssayZh": "我已经为我们做好了一些计划。"
+          },
+          {
+            "w": "New Year's Eve",
+            "pos": "phr.",
+            "zh": "除夕",
+            "note": "具体某天前用 on",
+            "inEssay": "On New Year's Eve",
+            "inEssayZh": "在除夕夜"
+          },
+          {
+            "w": "make dumplings",
+            "pos": "phr.",
+            "zh": "包饺子",
+            "inEssay": "we'll make dumplings",
+            "inEssayZh": "我们会包饺子"
+          },
+          {
+            "w": "Spring Festival Gala",
+            "pos": "phr.",
+            "zh": "春节联欢晚会",
+            "inEssay": "watch the Spring Festival Gala",
+            "inEssayZh": "看春节联欢晚会"
+          },
+          {
+            "w": "take sb. to …",
+            "pos": "phr.",
+            "zh": "带某人去……",
+            "inEssay": "I'll take you to Baotu Spring Park",
+            "inEssayZh": "我会带你去趵突泉公园"
+          },
+          {
+            "w": "lantern show",
+            "pos": "phr.",
+            "zh": "灯展",
+            "inEssay": "to enjoy the lantern show",
+            "inEssayZh": "去欣赏灯展"
+          },
+          {
+            "w": "lion dance",
+            "pos": "phr.",
+            "zh": "舞狮",
+            "inEssay": "watch lion dances in the streets",
+            "inEssayZh": "在街上看舞狮表演"
+          },
+          {
+            "w": "have a great time",
+            "pos": "phr.",
+            "zh": "玩得很开心",
+            "note": "= have fun / enjoy oneself",
+            "inEssay": "you'll have a great time",
+            "inEssayZh": "你一定会玩得很开心"
+          },
+          {
+            "w": "look forward to",
+            "pos": "phr.",
+            "zh": "期待；盼望",
+            "note": "to 是介词，后接名词或 doing",
+            "inEssay": "Looking forward to your reply!",
+            "inEssayZh": "期待你的回复！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm writing to invite you to spend it with my family in Jinan.",
+            "zh": "我写信是想邀请你来济南，和我的家人一起过春节。",
+            "pattern": "I'm writing to invite you to do … with … in …",
+            "note": "邀请信的开门句，目的一句写清。迁移：I'm writing to invite you to join our English party next Friday."
+          },
+          {
+            "en": "The Spring Festival is the most important traditional festival in China.",
+            "zh": "春节是中国最重要的传统节日。",
+            "pattern": "A is the most + adj. + n. + in …",
+            "note": "介绍节日、地方、人物的地位。迁移：Mid-Autumn Festival is one of the most important traditional festivals in China."
+          },
+          {
+            "en": "It is a time for family reunion and good wishes for the new year.",
+            "zh": "它是家人团聚、互致新年祝福的时刻。",
+            "pattern": "It is a time for …",
+            "note": "介绍节日“意义”的好句式。迁移：Mid-Autumn Festival is a time for family members to enjoy the moon together."
+          },
+          {
+            "en": "Then I'll take you to Baotu Spring Park to enjoy the lantern show.",
+            "zh": "然后我会带你去趵突泉公园欣赏灯展。",
+            "pattern": "I'll take you to + 地点 + to do …",
+            "note": "安排活动时说清“去哪 + 去做什么”。迁移：I'll take you to Daming Lake to go boating."
+          }
+        ],
+        "officialNote": "原参考范文自己写的部分约 116 词，超出“90 词左右”的要求。本范文保留“邀请—意义—济南活动安排”的思路，把正文压缩到 91 词，意义和活动分段写清，三个提示词全部用上。",
+        "wordCount": "正文 91 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

@@ -5766,7 +5766,378 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数80–100（开头、结尾已给出，不计入总词数）",
       "passage": "假定你是李华，你的英国笔友 Peter 打算今年暑假来济南游玩，请你给他写一封邮件，内容需包含以下全部要点：\n1. 推荐一处本地景点，并从夏日气候、自然风光、特色活动两方面说明推荐理由；\n2. 分享一次你游览该景点的亲身经历，写明你的所见与内心感受；\n3. 结合你的游玩体验，给 Peter 提出 1—2 条实用出行建议。\n要求：词数 80–100 词；开头、结尾已给出（Dear Peter, I'm so glad to hear that you're planning to visit Jinan this summer. ... Yours, Li Hua），不计入总词数；禁止出现真实人名、学校名称。",
-      "modelEssay": "Dear Peter,\n\n    I'm so glad to hear that you're planning to visit Jinan this summer. I strongly recommend Daming Lake to you. Although summer in Jinan is quite hot, the gentle breeze by the lake feels cool and refreshing. Green willows and pink lotus flowers make the view like a painting, and you can also take a boat ride there.\n\n    Last July, I visited Daming Lake with my parents. We watched bright lotuses blooming on the water and took many wonderful photos. I felt so relaxed and proud of my hometown.\n\n    Here are two tips for you: bring an umbrella for the strong sunshine, and visit in the early morning or late afternoon when it is cooler. Looking forward to your visit!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Peter,\n    I'm so glad to hear that you're planning to visit Jinan this summer. I'd like to recommend Daming Lake to you. Jinan is hot in summer, but it's cool by the lake. Green willows and pink lotus flowers make it beautiful. You can also take a boat on the lake.\n    Last July, I went there with my parents. We saw lotus flowers everywhere and took many photos. I felt relaxed and proud of my hometown.\n    Here are two tips for you. First, bring a hat because the sun is strong. Second, go there early in the morning. It isn't so hot then. See you soon!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（推荐景点 + 分享经历 + 出行建议）：写给要来济南旅游的英国笔友 Peter，本质是“推荐哪里、为什么 → 我去过，看到了什么、感觉怎样 → 你去的时候要注意什么”",
+          "audience": "英国笔友 Peter——他今年暑假要来济南玩。写信的目的是帮他选一个好去处，并让他玩得顺利",
+          "person": "第一人称 I / we 讲自己的推荐和经历；第二人称 you 对 Peter 说话（You can …、给他提建议）",
+          "tense": "推荐和理由用一般现在时（It's hot …, it's cool …, make it …, You can …）；游览经历用一般过去时（went, saw, took, felt）；建议用祈使句（bring …, go …）",
+          "wordLimit": "词数 80–100 词。开头（Dear Peter, I'm so glad to hear that you're planning to visit Jinan this summer.）和结尾（Yours, / Li Hua）已给出，不计入总词数；本范文正文 92 词",
+          "limit": [
+            80,
+            100
+          ],
+          "given": [
+            "Dear Peter,",
+            "I'm so glad to hear that you're planning to visit Jinan this summer.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 推荐一处本地景点",
+              "quote": "I'd like to recommend Daming Lake to you."
+            },
+            {
+              "point": "要点 1（续）· 理由一：夏日气候",
+              "quote": "Jinan is hot in summer, but it's cool by the lake."
+            },
+            {
+              "point": "要点 1（续）· 理由二：自然风光",
+              "quote": "Green willows and pink lotus flowers make it beautiful."
+            },
+            {
+              "point": "要点 1（续）· 理由三：特色活动",
+              "quote": "You can also take a boat on the lake."
+            },
+            {
+              "point": "要点 2 · 一次亲身游览经历：所见",
+              "quote": [
+                "Last July, I went there with my parents.",
+                "We saw lotus flowers everywhere and took many photos."
+              ]
+            },
+            {
+              "point": "要点 2（续）· 内心感受",
+              "quote": "I felt relaxed and proud of my hometown."
+            },
+            {
+              "point": "要点 3 · 1–2 条实用出行建议",
+              "quote": [
+                "Here are two tips for you.",
+                "First, bring a hat because the sun is strong.",
+                "Second, go there early in the morning.",
+                "It isn't so hot then."
+              ]
+            }
+          ],
+          "notes": [
+            "要点 1 的原文是“从夏日气候、自然风光、特色活动两方面说明推荐理由”——列了三项却写“两方面”，题目表述有出入。最稳妥的做法是三项都写到，每项一句，无论按哪种理解都不会漏点。",
+            "推荐理由要扣住“夏天”：Peter 是暑假来，所以气候一句要写“济南夏天热，但湖边凉快”，这正是推荐它的理由。",
+            "要点 2 必须是“一次”具体的经历：写清什么时候、和谁去（Last July, … with my parents），看到了什么（lotus flowers everywhere），感受如何（relaxed and proud）。",
+            "建议要“实用”且“结合你的游玩体验”：你去时太阳很晒，所以建议带帽子；早上不那么热，所以建议清晨去。不要写“注意安全”这类空话。",
+            "禁止出现真实人名、学校名称：景点名（Daming Lake）可以写，同行的人用 my parents，不写名字。",
+            "词数是“80–100 词”，上限是硬性的：正文超过 100 词就不符合要求，宁可删去修饰语，也不要超字数。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "开头 · 称呼 + 第一句（已给出）",
+            "content": "Dear Peter, I'm so glad to hear that … 照抄。",
+            "purpose": "回应 Peter 要来济南的消息，正文直接进入推荐。"
+          },
+          {
+            "part": "第 1 段后半 · 推荐 + 三个理由（4 句，约 37 词）",
+            "content": "推荐大明湖 → 气候：天热但湖边凉快 → 风光：绿柳、荷花 → 活动：湖上划船。",
+            "purpose": "完成要点 1；一句一个理由，阅卷老师能逐项对上题目要求的“气候、风光、活动”。"
+          },
+          {
+            "part": "第 2 段 · 亲身经历（3 句，约 25 词）",
+            "content": "什么时候、和谁去 → 看到了什么、做了什么 → 感受。",
+            "purpose": "完成要点 2；用一般过去时讲一次真实的游览，“所见”和“感受”分句写。"
+          },
+          {
+            "part": "第 3 段 · 出行建议 + 收尾（5 句，约 30 词）",
+            "content": "Here are two tips for you. → First 带帽子（原因）→ Second 清晨去（原因）→ See you soon!",
+            "purpose": "完成要点 3；建议来自第 2 段的亲身体验，每条都附上理由，最后一句亲切收尾。"
+          },
+          {
+            "part": "落款（已给出）",
+            "content": "Yours, / Li Hua 分两行照抄。",
+            "purpose": "书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接上开头，第一句就亮出推荐的景点",
+            "detail": "开头已经说了“听说你要来济南”，下一句马上给出推荐：I'd like to recommend Daming Lake to you.（我想向你推荐大明湖）。I'd like to do 比 I want to 更礼貌；recommend sth. to sb. 是“向某人推荐某物”，to you 不能丢。景点名每个词首字母大写：Daming Lake。",
+            "write": "I'd like to recommend Daming Lake to you.",
+            "why": "推荐对象开门见山，要点 1 的“推荐一处景点”一句落地，后面的理由都有了中心。"
+          },
+          {
+            "title": "理由一·夏日气候：用 but 写出“热”与“凉”的对比",
+            "detail": "Peter 是暑假来，气候这条理由就要扣住“夏天”：Jinan is hot in summer（济南夏天热）, but it's cool by the lake（但湖边凉快）。用 but 把“城里热”和“湖边凉”对比起来，推荐的理由就出来了。by 在这里是“在……旁边”，by the lake 就是“湖边”。",
+            "write": "Jinan is hot in summer, but it's cool by the lake.",
+            "why": "对比让理由有说服力：正因为夏天热，才更值得去凉快的湖边。"
+          },
+          {
+            "title": "理由二·自然风光：写具体的景物",
+            "detail": "风光不要只写 It's beautiful.，要写出“美在哪里”。大明湖夏天最有代表性的是柳树和荷花：Green willows and pink lotus flowers（绿柳、粉荷），再用 make it beautiful（使它很美）收住。make + 宾语 + 形容词表示“使……怎么样”；it 指代上文的 the lake。",
+            "write": "Green willows and pink lotus flowers make it beautiful.",
+            "why": "颜色词 green / pink + 具体景物 willows / lotus flowers，画面感强，“自然风光”这条理由写得具体。"
+          },
+          {
+            "title": "理由三·特色活动：用 You can … 直接对 Peter 说",
+            "detail": "第三条理由写能玩什么：You can also take a boat on the lake.（你还可以在湖上划船）。用 You can … 直接对 Peter 说，像在帮他安排行程；also 表示“另外还有”，把三个理由串成一组。",
+            "write": "You can also take a boat on the lake.",
+            "why": "气候、风光、活动三项理由一句一项，与题目逐一对应，即使题目“两方面”的说法有出入，也不会漏点。"
+          },
+          {
+            "title": "第二段：交代一次亲身经历——时间、同伴、所见",
+            "detail": "要点 2 要写“一次”经历，所以先交代时间和同伴：Last July, I went there with my parents.（去年七月，我和父母去了那里），时态换成一般过去时。接着写“所见”：We saw lotus flowers everywhere（看到到处都是荷花）and took many photos（还拍了很多照片）。see 和 take 都是不规则动词，过去式是 saw、took；everywhere 放在宾语后面作地点状语。",
+            "write": [
+              "Last July, I went there with my parents.",
+              "We saw lotus flowers everywhere and took many photos."
+            ],
+            "why": "时间、同伴、所见一一写到，而且“荷花”与上一段的风光相呼应，证明推荐理由是真实的。"
+          },
+          {
+            "title": "写内心感受：两个形容词，一个落到“家乡”",
+            "detail": "感受用 feel 的过去式 felt + 形容词：I felt relaxed（感到放松）and proud of my hometown（并为家乡感到自豪）。relaxed 是“人感到放松”，不能写成 relaxing；be proud of 是“为……自豪”，of 不能丢。“为家乡自豪”让感受更深一层，也符合给外国朋友介绍家乡的语境。",
+            "write": "I felt relaxed and proud of my hometown.",
+            "why": "“内心感受”单独成句，既有当时的感觉（relaxed），又有更深的情感（proud of my hometown）。"
+          },
+          {
+            "title": "第三段：总起句 + 两条建议，每条都说明原因",
+            "detail": "先用总起句 Here are two tips for you.（给你两条建议），tips 是复数，所以用 are。建议用祈使句（动词原形开头）：First, bring a hat because the sun is strong.——because 说明原因；Second, go there early in the morning.（清晨去），再补一句原因 It isn't so hot then.（那时候没那么热），then 指“那个时候”。两条建议都来自第二段的游玩体验：夏天太阳晒、白天热。",
+            "write": [
+              "Here are two tips for you.",
+              "First, bring a hat because the sun is strong.",
+              "Second, go there early in the morning.",
+              "It isn't so hot then."
+            ],
+            "why": "建议具体、实用，并且有理由，正好满足题目“结合你的游玩体验、提出实用建议”的要求。"
+          },
+          {
+            "title": "用一句问候收尾，再接上落款",
+            "detail": "建议写完后，用 See you soon!（很快就能见到你啦！）收尾——Peter 马上要来济南，这句话亲切自然，也让邮件不至于停在建议上显得突兀。之后接给出的 Yours, / Li Hua。",
+            "write": "See you soon!",
+            "why": "书信结尾有问候，语气友好，邮件有始有终。"
+          },
+          {
+            "title": "全文五项自查",
+            "detail": "交卷前逐项检查：① 三个要点是否齐全——推荐 + 气候、风光、活动三个理由；一次经历的所见和感受；两条建议；② 时态：推荐用一般现在时，经历用一般过去时（went, saw, took, felt），建议用祈使句；③ recommend … to you、proud of、because 等小词没有漏；④ 没有真实人名、校名；⑤ 正文 92 词，在 80–100 词之间，没有超过上限。",
+            "why": "这篇的风险点是要点多、上限严，最后一步逐项核对，确保“要点全、时态对、不超字数”。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；使用较丰富的词汇和句型，语言基本无误；行文连贯；格式正确，达到写作目的。本文逐条做到，具体见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "推荐理由把题目列出的气候（hot in summer, but … cool by the lake）、风光（green willows and pink lotus flowers）、活动（take a boat）三项都写到了；经历写了时间同伴（Last July … with my parents）、所见（lotus flowers everywhere）和感受（relaxed and proud of my hometown）；建议两条，各附原因。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法和拼写错误。句型丰富又不超纲：I'd like to recommend … to you、but 表对比、make it beautiful（make + 宾语 + 形容词）、You can also …、一般过去时叙事（went, saw, took, felt）、be proud of、Here are two tips for you、祈使句 + because 说明原因。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三个要点：推荐与理由 → 亲身经历 → 建议。第一段用 but、also 串起三个理由；第二段的“荷花”呼应第一段的风光；第三段的建议来自第二段的体验，用 First / Second 标号，层层相扣。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头句、落款与题目一致，正文分三段；对笔友语气热情友好：I'd like to recommend … to you、You can also …、See you soon!"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 92 词（不含已给出的开头和落款），在 80–100 词之内且留有余地；同行的人用 my parents，没有出现真实人名和校名；景点名 Daming Lake 大写规范。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I recommend you Daming Lake.",
+            "right": "I'd like to recommend Daming Lake to you.",
+            "why": "recommend 不接双宾语，要用 recommend sth. to sb.（向某人推荐某物）。"
+          },
+          {
+            "wrong": "Last July, I go there with my parents and see many lotus.",
+            "right": "Last July, I went there with my parents. We saw lotus flowers everywhere.",
+            "why": "讲过去的经历要用一般过去时（went, saw）；lotus 一般说 lotus flowers，复数要体现出来。"
+          },
+          {
+            "wrong": "I felt relaxing and proud for my hometown.",
+            "right": "I felt relaxed and proud of my hometown.",
+            "why": "形容人的感受用 -ed 形式 relaxed；“为……自豪”是 be proud of，介词用 of。"
+          },
+          {
+            "wrong": "You should bring a hat. Because the sun is strong.",
+            "right": "First, bring a hat because the sun is strong.",
+            "why": "because 引导的从句不能单独成句，要和主句连在一起。"
+          },
+          {
+            "wrong": "只写 Daming Lake is very beautiful. 一个理由",
+            "right": "气候、风光、活动三个理由一句一项写全",
+            "why": "题目明确要求从夏日气候、自然风光、特色活动等方面说明理由，理由写得少就是漏点。"
+          },
+          {
+            "wrong": "正文写到 110 多词",
+            "right": "控制在 80–100 词，每个要点写一两句",
+            "why": "“80–100 词”的上限是硬性要求，超出会影响档次；要点多的题目更要惜字如金，删去可有可无的修饰语。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "would like to do sth.",
+            "pos": "phr.",
+            "zh": "想要做某事",
+            "note": "I'd = I would，比 I want to 更礼貌",
+            "inEssay": "I'd like to recommend Daming Lake to you.",
+            "inEssayZh": "我想向你推荐大明湖。"
+          },
+          {
+            "w": "recommend sth. to sb.",
+            "pos": "phr.",
+            "zh": "向某人推荐某物",
+            "note": "不能说 recommend sb. sth.",
+            "inEssay": "recommend Daming Lake to you",
+            "inEssayZh": "向你推荐大明湖"
+          },
+          {
+            "w": "cool",
+            "pos": "adj.",
+            "zh": "凉爽的",
+            "note": "也可表示“酷的；很棒的”",
+            "inEssay": "it's cool by the lake",
+            "inEssayZh": "湖边很凉爽"
+          },
+          {
+            "w": "by the lake",
+            "pos": "phr.",
+            "zh": "在湖边",
+            "note": "by prep. 在……旁边",
+            "inEssay": "by the lake",
+            "inEssayZh": "在湖边"
+          },
+          {
+            "w": "willow",
+            "pos": "n.",
+            "zh": "柳树",
+            "inEssay": "Green willows",
+            "inEssayZh": "绿色的柳树"
+          },
+          {
+            "w": "lotus flower",
+            "pos": "phr.",
+            "zh": "荷花",
+            "inEssay": "pink lotus flowers",
+            "inEssayZh": "粉色的荷花"
+          },
+          {
+            "w": "make sth. + adj.",
+            "pos": "phr.",
+            "zh": "使某物……",
+            "note": "make + 宾语 + 形容词：make me happy",
+            "inEssay": "make it beautiful",
+            "inEssayZh": "让那里很美"
+          },
+          {
+            "w": "take a boat",
+            "pos": "phr.",
+            "zh": "乘船；坐船游览",
+            "note": "= take a boat ride",
+            "inEssay": "You can also take a boat on the lake.",
+            "inEssayZh": "你还可以在湖上划船游览。"
+          },
+          {
+            "w": "everywhere",
+            "pos": "adv.",
+            "zh": "到处",
+            "inEssay": "We saw lotus flowers everywhere",
+            "inEssayZh": "我们看到到处都是荷花"
+          },
+          {
+            "w": "take photos",
+            "pos": "phr.",
+            "zh": "拍照",
+            "note": "过去式 took photos；= take pictures",
+            "inEssay": "took many photos",
+            "inEssayZh": "拍了很多照片"
+          },
+          {
+            "w": "relaxed",
+            "pos": "adj.",
+            "zh": "（人）感到放松的",
+            "note": "relaxing 令人放松的（修饰事物）",
+            "inEssay": "I felt relaxed",
+            "inEssayZh": "我感到很放松"
+          },
+          {
+            "w": "be proud of",
+            "pos": "phr.",
+            "zh": "为……感到自豪",
+            "inEssay": "proud of my hometown",
+            "inEssayZh": "为我的家乡感到自豪"
+          },
+          {
+            "w": "hometown",
+            "pos": "n.",
+            "zh": "家乡",
+            "inEssay": "my hometown",
+            "inEssayZh": "我的家乡"
+          },
+          {
+            "w": "tip",
+            "pos": "n.",
+            "zh": "建议；提示",
+            "note": "Here are some tips for … 给……的几条建议",
+            "inEssay": "Here are two tips for you.",
+            "inEssayZh": "给你两条建议。"
+          },
+          {
+            "w": "strong",
+            "pos": "adj.",
+            "zh": "（阳光）强烈的",
+            "note": "the sun is strong 阳光很强",
+            "inEssay": "the sun is strong",
+            "inEssayZh": "阳光很强"
+          },
+          {
+            "w": "early in the morning",
+            "pos": "phr.",
+            "zh": "一大早；清晨",
+            "inEssay": "go there early in the morning",
+            "inEssayZh": "清晨去那里"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'd like to recommend Daming Lake to you.",
+            "zh": "我想向你推荐大明湖。",
+            "pattern": "I'd like to recommend + 地点 / 事物 + to you.",
+            "note": "推荐类书信的开门句。迁移：I'd like to recommend this book to you."
+          },
+          {
+            "en": "Jinan is hot in summer, but it's cool by the lake.",
+            "zh": "济南的夏天很热，但湖边很凉爽。",
+            "pattern": "地点 + is + 形容词 + in + 季节, but it's + 形容词 + by / in …",
+            "note": "用 but 对比写气候，突出推荐理由。迁移：Harbin is very cold in winter, but it's warm and cozy in the ice hotels."
+          },
+          {
+            "en": "Green willows and pink lotus flowers make it beautiful.",
+            "zh": "绿色的柳树和粉色的荷花让那里很美。",
+            "pattern": "A and B make it + 形容词.",
+            "note": "make + 宾语 + 形容词，写风景很好用。迁移：Tall trees and clean air make the park really nice."
+          },
+          {
+            "en": "I felt relaxed and proud of my hometown.",
+            "zh": "我感到很放松，也为我的家乡感到自豪。",
+            "pattern": "I felt + 形容词 and proud of …",
+            "note": "写感受的句子，relaxed / excited 等 -ed 形容词描述人的感受。迁移：I felt excited and proud of our team."
+          },
+          {
+            "en": "First, bring a hat because the sun is strong.",
+            "zh": "第一，带一顶帽子，因为那里阳光很强。",
+            "pattern": "First, + 祈使句 + because + 原因.",
+            "note": "提建议时附上原因，建议才“实用”。迁移：Second, wear comfortable shoes because you will walk a lot."
+          }
+        ],
+        "officialNote": "原卷参考范文正文 107 词（不含已给出的开头和落款），超出“80–100 词”的上限。本范文同样推荐大明湖，三个推荐理由（气候、风光、活动）一句一项，经历和两条建议各附原因，正文控制在 92 词。",
+        "wordCount": "正文 92 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -5780,12 +6151,12 @@ window.JINAN_PAPERS.push({
           "zh": "听说你打算今年夏天来济南游玩，我非常高兴。",
           "words": [
             {
-              "w": "be glad to do sth",
+              "w": "be glad to do sth.",
               "pos": "phr.",
               "zh": "很高兴做某事"
             },
             {
-              "w": "plan to do sth",
+              "w": "plan to do sth.",
               "pos": "phr.",
               "zh": "计划做某事"
             }
@@ -5793,52 +6164,47 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I strongly recommend Daming Lake to you.",
-          "zh": "我强烈向你推荐大明湖。",
+          "en": "I'd like to recommend Daming Lake to you.",
+          "zh": "我想向你推荐大明湖。",
           "words": [
             {
-              "w": "strongly",
-              "pos": "adv.",
-              "zh": "强烈地"
+              "w": "I'd like to do sth.",
+              "pos": "phr.",
+              "zh": "我想要做某事（I'd = I would；would like to do sth. 想要做某事）"
             },
             {
-              "w": "recommend sth to sb",
+              "w": "recommend sth. to sb.",
               "pos": "phr.",
               "zh": "向某人推荐某物"
+            },
+            {
+              "w": "lake",
+              "pos": "n.",
+              "zh": "湖"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Although summer in Jinan is quite hot, the gentle breeze by the lake feels cool and refreshing.",
-          "zh": "虽然济南的夏天相当炎热，但湖边轻柔的微风让人感到凉爽宜人、神清气爽。",
+          "en": "Jinan is hot in summer, but it's cool by the lake.",
+          "zh": "济南的夏天很热，但湖边很凉爽。",
           "words": [
             {
-              "w": "although",
-              "pos": "conj.",
-              "zh": "虽然；尽管"
-            },
-            {
-              "w": "gentle",
+              "w": "cool",
               "pos": "adj.",
-              "zh": "轻柔的；温和的"
+              "zh": "凉爽的"
             },
             {
-              "w": "breeze",
-              "pos": "n.",
-              "zh": "微风"
-            },
-            {
-              "w": "refreshing",
-              "pos": "adj.",
-              "zh": "令人神清气爽的"
+              "w": "by",
+              "pos": "prep.",
+              "zh": "在……旁边"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Green willows and pink lotus flowers make the view like a painting, and you can also take a boat ride there.",
-          "zh": "绿柳和粉色的荷花让那里的景色宛如一幅画，你还可以在那里乘船游湖。",
+          "en": "Green willows and pink lotus flowers make it beautiful.",
+          "zh": "绿色的柳树和粉色的荷花让那里很美。",
           "words": [
             {
               "w": "willow",
@@ -5848,58 +6214,60 @@ window.JINAN_PAPERS.push({
             {
               "w": "lotus",
               "pos": "n.",
-              "zh": "荷花；莲"
+              "zh": "荷花；莲（lotus flower 荷花）"
             },
             {
-              "w": "view",
+              "w": "make sth. + adj.",
+              "pos": "phr.",
+              "zh": "使某物……"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You can also take a boat on the lake.",
+          "zh": "你还可以在湖上划船游览。",
+          "words": [
+            {
+              "w": "take a boat",
+              "pos": "phr.",
+              "zh": "乘船；坐船游览"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Last July, I went there with my parents.",
+          "zh": "去年七月，我和父母一起去了那里。",
+          "words": [
+            {
+              "w": "July",
               "pos": "n.",
-              "zh": "景色；风景"
-            },
-            {
-              "w": "take a boat ride",
-              "pos": "phr.",
-              "zh": "乘船游览"
+              "zh": "七月"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last July, I visited Daming Lake with my parents.",
-          "zh": "去年七月，我和父母一起游览了大明湖。",
+          "en": "We saw lotus flowers everywhere and took many photos.",
+          "zh": "我们看到到处都是荷花，还拍了很多照片。",
           "words": [
             {
-              "w": "visit",
-              "pos": "v.",
-              "zh": "参观；游览"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "We watched bright lotuses blooming on the water and took many wonderful photos.",
-          "zh": "我们看到鲜艳的荷花在水面上绽放，还拍了许多很棒的照片。",
-          "words": [
-            {
-              "w": "watch sth doing",
-              "pos": "phr.",
-              "zh": "观看某物正在……"
-            },
-            {
-              "w": "bloom",
-              "pos": "v.",
-              "zh": "开花；绽放"
+              "w": "everywhere",
+              "pos": "adv.",
+              "zh": "到处"
             },
             {
               "w": "take photos",
               "pos": "phr.",
-              "zh": "拍照"
+              "zh": "拍照（took 是 take 的过去式）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I felt so relaxed and proud of my hometown.",
-          "zh": "我感到非常放松，也为我的家乡感到自豪。",
+          "en": "I felt relaxed and proud of my hometown.",
+          "zh": "我感到很放松，也为我的家乡感到自豪。",
           "words": [
             {
               "w": "relaxed",
@@ -5920,40 +6288,66 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Here are two tips for you: bring an umbrella for the strong sunshine, and visit in the early morning or late afternoon when it is cooler.",
-          "zh": "给你两条建议：带一把伞来遮挡强烈的阳光；另外，在清晨或傍晚天气较凉爽的时候去游览。",
+          "en": "Here are two tips for you.",
+          "zh": "给你两条建议。",
           "words": [
             {
               "w": "tip",
               "pos": "n.",
               "zh": "建议；提示"
-            },
-            {
-              "w": "umbrella",
-              "pos": "n.",
-              "zh": "伞"
-            },
-            {
-              "w": "sunshine",
-              "pos": "n.",
-              "zh": "阳光"
-            },
-            {
-              "w": "early morning",
-              "pos": "phr.",
-              "zh": "清晨"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Looking forward to your visit!",
-          "zh": "期待你的到来！",
+          "en": "First, bring a hat because the sun is strong.",
+          "zh": "第一，带一顶帽子，因为那里阳光很强。",
           "words": [
             {
-              "w": "look forward to",
+              "w": "hat",
+              "pos": "n.",
+              "zh": "帽子"
+            },
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "强烈的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, go there early in the morning.",
+          "zh": "第二，清晨去那里。",
+          "words": [
+            {
+              "w": "early in the morning",
               "pos": "phr.",
-              "zh": "期待；盼望"
+              "zh": "一大早；清晨"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It isn't so hot then.",
+          "zh": "那时候没那么热。",
+          "words": [
+            {
+              "w": "then",
+              "pos": "adv.",
+              "zh": "那时"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "See you soon!",
+          "zh": "很快就能见到你啦！",
+          "words": [
+            {
+              "w": "See you soon!",
+              "pos": "phr.",
+              "zh": "回头见；很快就能见到你"
             }
           ]
         },
@@ -5964,7 +6358,7 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 5,
+          "para": 6,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -5974,49 +6368,49 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "假定你是李华，你的英国笔友 Peter 打算今年暑假来济南游玩，请你给他写一封邮件，内容需包含以下全部要点：\n1. 推荐一处本地景点，并从夏日气候、自然风光、特色活动两方面说明推荐理由；\n2. 分享一次你游览该景点的亲身经历，写明你的所见与内心感受；\n3. 结合你的游玩体验，给 Peter 提出 1—2 条实用出行建议。\n要求：词数 80–100 词；开头、结尾已给出（Dear Peter, I'm so glad to hear that you're planning to visit Jinan this summer. ... Yours, Li Hua），不计入总词数；禁止出现真实人名、学校名称。",
-          "answer": "Dear Peter,\n\n    I'm so glad to hear that you're planning to visit Jinan this summer. I strongly recommend Daming Lake to you. Although summer in Jinan is quite hot, the gentle breeze by the lake feels cool and refreshing. Green willows and pink lotus flowers make the view like a painting, and you can also take a boat ride there.\n\n    Last July, I visited Daming Lake with my parents. We watched bright lotuses blooming on the water and took many wonderful photos. I felt so relaxed and proud of my hometown.\n\n    Here are two tips for you: bring an umbrella for the strong sunshine, and visit in the early morning or late afternoon when it is cooler. Looking forward to your visit!\n\nYours,\nLi Hua",
+          "answer": "Dear Peter,\n    I'm so glad to hear that you're planning to visit Jinan this summer. I'd like to recommend Daming Lake to you. Jinan is hot in summer, but it's cool by the lake. Green willows and pink lotus flowers make it beautiful. You can also take a boat on the lake.\n    Last July, I went there with my parents. We saw lotus flowers everywhere and took many photos. I felt relaxed and proud of my hometown.\n    Here are two tips for you. First, bring a hat because the sun is strong. Second, go there early in the morning. It isn't so hot then. See you soon!\nYours,\nLi Hua",
           "score": 25,
-          "knowledgePoint": "书面表达 · 书信（推荐景点 + 亲身经历 + 出行建议）",
-          "analysis": "**① 审题**：体裁是给英国笔友 Peter 的邮件，人称用第一人称 I 和第二人称 you；推荐与理由用一般现在时，游览经历用一般过去时，建议用祈使句。开头句和结尾 Yours, Li Hua 已给出，不计入 80–100 词。\n**② 要点**：① 推荐一处济南景点，并从夏日气候、自然风光、特色活动等方面说明理由（原题列出三项却写“两方面”，范文三项都写到了）；② 分享一次游览经历：看到了什么、有什么感受；③ 给 Peter 1–2 条实用的出行建议。\n**③ 结构**：第一段推荐 + 理由 → 第二段亲身经历 → 第三段建议 + 期待来访。范文用 Although 写“天热但湖边凉爽”，用 make the view like a painting 写风光，用 take a boat ride 写活动；经历部分用 watched ... blooming、felt relaxed and proud；建议部分用 Here are two tips for you: bring ..., and visit ... when it is cooler.\n**④ 检查**：要点是否齐全、时态是否正确（visited、took、felt）、有没有出现真实人名和校名、词数是否在 80–100 之间。",
+          "knowledgePoint": "书面表达 · 电子邮件（推荐景点 + 亲身经历 + 出行建议）",
+          "analysis": "**① 审题**：给英国笔友 Peter 写邮件，开头和结尾已给出，不计入 80–100 词；推荐和理由用一般现在时，经历用一般过去时，建议用祈使句。\n**② 要点**：① 推荐景点（I'd like to recommend Daming Lake to you.）并说明理由——原题列出夏日气候、自然风光、特色活动三项却写“两方面”，范文三项都写到（cool by the lake / green willows and pink lotus flowers / take a boat）；② 一次游览经历：Last July … with my parents，所见 lotus flowers everywhere，感受 relaxed and proud of my hometown；③ 两条建议：带帽子（阳光强）、清晨去（不那么热）。\n**③ 结构**：推荐 + 理由 → 经历 → 建议 → See you soon!\n**④ 检查**：recommend sth. to sb.；过去式 went、saw、took、felt；because 从句不单独成句；正文不超过 100 词（范文 92 词）。",
           "handout": {
-            "core": "推荐（现在时）→ 经历（过去时）→ 建议（祈使句），三段写全三个要点。",
-            "trap": "经历部分一定要用一般过去时；建议部分祈使句用动词原形。",
+            "core": "推荐（现在时）→ 经历（过去时）→ 建议（祈使句 + 原因），三段写全三个要点。",
+            "trap": "理由要把气候、风光、活动都写到；经历用一般过去时；正文不能超过 100 词。",
             "vocab": [
-              "recommend 推荐",
-              "take a boat ride 乘船游览",
+              "recommend sth. to sb. 向某人推荐某物",
+              "take a boat 乘船游览",
               "be proud of 为……自豪",
-              "look forward to 期待"
+              "Here are two tips for you. 给你两条建议。"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《向笔友 Peter 推荐济南暑期景点》满分攻略",
+        "title": "书面表达《向笔友 Peter 推荐济南暑期景点》写作讲义",
         "corePoints": [
-          "审题：书信（邮件）体裁，第一人称，写给英国笔友 Peter。推荐景点和说明理由用一般现在时，讲自己的游览经历用一般过去时，提建议用祈使句或 You should / You'd better ...。三个要点缺一不可：① 推荐一处景点并说明理由；② 分享一次游览经历（所见 + 感受）；③ 给出 1–2 条出行建议。",
-          "审题提醒：要点 1 列出了“夏日气候、自然风光、特色活动”三项，却写“两方面”，原题表述有歧义；范文三项都写到了，考场上至少写两项，最好三项都写，以免漏点。",
-          "三段式结构：第一段推荐 + 理由（I strongly recommend ... Although ..., ... You can also ...）→ 第二段经历（Last July, I visited ... We watched ... I felt ...）→ 第三段建议并收尾（Here are two tips for you: ... Looking forward to your visit!）。",
-          "高分句型：I strongly recommend sth. to you.；Although summer in Jinan is quite hot, ...（让步状语从句）；make the view like a painting；watch sth. doing；Here are two tips for you: ...；visit ... when it is cooler（时间状语从句）。",
-          "范文亮点：用 gentle breeze、cool and refreshing 写气候，用 green willows、pink lotus flowers 写风光，用 take a boat ride 写活动；感受用 relaxed and proud of my hometown，真实自然。"
+          "审题：给英国笔友 Peter 写邮件，开头（Dear Peter, I'm so glad to hear that you're planning to visit Jinan this summer.）和结尾（Yours, / Li Hua）已给出，不计入；词数 80–100，上限是硬性的。三个要点：① 推荐一处景点并说明理由；② 一次游览经历（所见 + 感受）；③ 1–2 条实用建议。",
+          "要点 1 原题写“从夏日气候、自然风光、特色活动两方面”，列了三项却说“两方面”；稳妥起见三项都写，每项一句：Jinan is hot in summer, but it's cool by the lake. / Green willows and pink lotus flowers make it beautiful. / You can also take a boat on the lake.",
+          "时态：推荐和理由用一般现在时，经历用一般过去时（went, saw, took, felt），建议用祈使句（bring …, go …）。",
+          "结构：推荐 + 三个理由 → 经历（Last July, I went there with my parents. We saw … I felt relaxed and proud of my hometown.）→ 建议（Here are two tips for you. First, … because … Second, …）→ See you soon!",
+          "细节分：recommend sth. to sb.（不说 recommend sb. sth.）；relaxed（人感到放松）；be proud of；because 从句不能单独成句；建议要结合体验并说明原因。"
         ],
         "vocabulary": [
-          "recommend 推荐",
-          "strongly 强烈地",
-          "gentle breeze 和风；微风",
-          "refreshing 令人神清气爽的",
+          "recommend sth. to sb. 向某人推荐某物",
+          "would like to do 想要做某事",
+          "cool 凉爽的",
+          "by the lake 在湖边",
           "willow 柳树",
-          "lotus 荷花",
-          "view 景色",
-          "take a boat ride 乘船游览",
-          "bloom 开花",
+          "lotus flower 荷花",
+          "take a boat 乘船游览",
+          "everywhere 到处",
+          "take photos 拍照",
           "relaxed 放松的",
           "be proud of 为……自豪",
           "hometown 家乡",
-          "tip 建议；提示",
-          "sunshine 阳光",
-          "look forward to 期待"
+          "tip 建议",
+          "strong（阳光）强烈的",
+          "early in the morning 清晨"
         ],
-        "tips": "范文正文（不含已给出的开头句和 Yours, Li Hua）约 107 词，略多于 100 词，考场上可以删去 strongly、many wonderful 等修饰语，或把第二段的两句合并，控制在 80–100 词；景点也可以换成趵突泉、千佛山等。文中不要出现真实的人名和校名；写完检查过去式（visited、watched、took、felt）和建议部分祈使句的动词原形（bring、visit）。"
+        "tips": "要点多、上限严：每个理由、每条建议写一句就够，不要堆砌修饰语。本范文正文 92 词（80–100 词）；景点也可以换成趵突泉、千佛山，框架不变。写完检查过去式 went / saw / took / felt 和祈使句的动词原形。"
       }
     }
   ]

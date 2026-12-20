@@ -4864,52 +4864,40 @@ window.JINAN_PAPERS.push({
       "title": "十、书面表达第二节 · 作文（满分25分）",
       "type": "writing",
       "instruction": "假定你是李华，升入九年级之后，你的学习状态有了很大变化，请介绍自己在学习上的转变。\n内容包括：\n1. 谈谈你在学习态度上的转变；\n2. 分享你良好的学习习惯或方法；\n3. 倡议大家争做主动的学习者。\n\n注意：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等信息。",
-      "modelEssay": "How I Have Changed in Learning\n\nSince I entered Grade Nine, my learning state has changed greatly, and I am really proud of my progress.\n\nIn the past, I used to be a passive learner. I only did my homework because teachers and parents asked me to, and I was always afraid of making mistakes. However, now I realize that study is for my own future. I face difficulties bravely and enjoy discovering new knowledge.\n\nTo improve my efficiency, I have developed several good learning habits. First, I listen carefully and take organized notes in class, and I review them every evening. Second, I keep a mistake notebook to reflect on my weak points. Besides, I often discuss hard problems with my classmates in study groups.\n\nAs Grade Nine students, let's take charge of our own learning and become active learners. If we keep trying with good methods, we will surely achieve our dreams!",
+      "modelEssay": "    Since I entered Grade Nine, my attitude towards learning has changed a lot. I used to study only because my parents and teachers asked me to. Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.\n    I have also formed some good habits. First, I preview lessons before class and take careful notes in class. Second, I keep a mistake notebook, which I review every weekend. Besides, I often discuss hard problems with my classmates.\n    Let's take charge of our own learning and become active learners! The more actively we learn, the more progress we will make.",
       "handout": {
         "title": "书面表达 · 我在学习上的转变 · 写作讲义",
         "corePoints": [
-          "审题：以李华的身份（第一人称）介绍升入九年级后自己在学习上的转变，三个要点缺一不可：① 学习态度的转变；② 良好的学习习惯或方法；③ 倡议大家争做主动的学习者。词数 100 左右，不出现真实的人名、校名。",
-          "结构（开头 + 三个要点各一段）：开头点题（Since I entered Grade Nine, my learning state has changed greatly）→ 态度转变（In the past, I used to ... However, now I realize ...）→ 习惯方法（First ... Second ... Besides ...）→ 倡议（As Grade Nine students, let's ... If we ..., we will ...）。",
-          "时态要分层：写过去用 used to / 一般过去时（I used to be、I was always afraid of），写现在的认识用一般现在时（now I realize），写已经养成的习惯用现在完成时（I have developed），写结果用一般将来时（we will surely achieve）。",
-          "高分句型：I used to be a passive learner. / Now I realize that study is for my own future. / To improve my efficiency, I have developed several good learning habits. / Let's take charge of our own learning and become active learners. / If we keep trying with good methods, we will surely achieve our dreams!",
-          "范文亮点：passive learner 与 active learners 首尾呼应；First / Second / Besides 让方法层次清楚；方法具体可信（认真听讲、记笔记、每晚复习、错题本、小组讨论）。"
+          "审题：以李华的身份介绍升入九年级后自己在学习上的转变；三个要点：① 学习态度的转变；② 良好的学习习惯或方法；③ 倡议大家争做主动的学习者；100 词左右；不出现真实的人名、校名。",
+          "结构：三段对应三个要点——态度转变（总述 → 过去 used to → 现在 Now I realize …）→ 方法（First / Second / Besides）→ 倡议（Let's … become active learners! + 理由）。",
+          "时态：Since I entered Grade Nine, … has changed（since + 现在完成时）；过去用 used to do；现在的做法用一般现在时；已养成的习惯用 have formed；倡议用 Let's，结果用 will。",
+          "范文关键句：I used to study only because my parents and teachers asked me to. / Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely. / Let's take charge of our own learning and become active learners!",
+          "高分句型：since + 现在完成时；used to do；realize that …；…, which I review every weekend；The more actively we learn, the more progress we will make."
         ],
         "vocabulary": [
-          "learning state 学习状态",
-          "passive / active learner 被动 / 主动的学习者",
-          "be afraid of making mistakes 害怕犯错",
+          "attitude towards 对……的态度",
+          "used to do 过去常常做",
+          "realize 意识到",
+          "responsibility 责任",
+          "actively 主动地",
           "face difficulties bravely 勇敢面对困难",
-          "efficiency 效率",
-          "develop good habits 养成好习惯",
+          "form a habit 养成习惯",
+          "preview 预习",
           "take notes 记笔记",
-          "review 复习",
           "mistake notebook 错题本",
-          "reflect on 反思",
-          "weak point 薄弱环节",
-          "study group 学习小组",
-          "take charge of 掌控；负责",
-          "achieve one's dream 实现梦想"
+          "review 复习",
+          "discuss sth. with sb. 和某人讨论某事",
+          "take charge of 掌管；负责",
+          "active learner 主动的学习者",
+          "make progress 取得进步"
         ],
-        "tips": "范文正文约 150 词，用来积累句型和结构；考场上写到 100 词左右即可，可以把第三段的方法压缩成两条。三个要点各写成一段，倡议句用 let's 或 We should，结尾表达信心；文中不要出现真实的人名和校名。"
+        "tips": "态度转变一定要有“过去 vs 现在”的对比；方法写两三条具体行动即可；倡议要换成 we / let's，并用上 active learners。全文 100 词左右（90–110）。"
       },
       "translation": [
         {
           "para": 1,
-          "en": "How I Have Changed in Learning",
-          "zh": "我在学习上的转变",
-          "words": [
-            {
-              "w": "change",
-              "pos": "v.",
-              "zh": "改变；变化"
-            }
-          ],
-          "heading": true
-        },
-        {
-          "para": 2,
-          "en": "Since I entered Grade Nine, my learning state has changed greatly, and I am really proud of my progress.",
-          "zh": "自从升入九年级，我的学习状态发生了很大的变化，我真为自己的进步感到骄傲。",
+          "en": "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+          "zh": "自从升入九年级，我对学习的态度发生了很大的变化。",
           "words": [
             {
               "w": "enter",
@@ -4917,83 +4905,54 @@ window.JINAN_PAPERS.push({
               "zh": "进入；升入"
             },
             {
-              "w": "state",
+              "w": "attitude",
               "pos": "n.",
-              "zh": "状态"
+              "zh": "态度"
             },
             {
-              "w": "be proud of",
-              "pos": "phr.",
-              "zh": "为……感到骄傲"
-            },
-            {
-              "w": "progress",
-              "pos": "n.",
-              "zh": "进步"
+              "w": "towards",
+              "pos": "prep.",
+              "zh": "对于；关于"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "In the past, I used to be a passive learner.",
-          "zh": "过去，我是一个被动的学习者。",
+          "para": 1,
+          "en": "I used to study only because my parents and teachers asked me to.",
+          "zh": "以前，我只是因为父母和老师要求才去学习。",
           "words": [
             {
-              "w": "in the past",
+              "w": "used to",
               "pos": "phr.",
-              "zh": "过去；从前"
+              "zh": "过去常常（现在不再）"
             },
             {
-              "w": "passive",
-              "pos": "adj.",
-              "zh": "被动的"
-            },
-            {
-              "w": "learner",
-              "pos": "n.",
-              "zh": "学习者"
+              "w": "ask sb. to do sth.",
+              "pos": "phr.",
+              "zh": "要求某人做某事"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "I only did my homework because teachers and parents asked me to, and I was always afraid of making mistakes.",
-          "zh": "我只是因为老师和父母要求才去做作业，而且总是害怕犯错。",
-          "words": [
-            {
-              "w": "be afraid of doing sth",
-              "pos": "phr.",
-              "zh": "害怕做某事"
-            },
-            {
-              "w": "make mistakes",
-              "pos": "phr.",
-              "zh": "犯错误"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "However, now I realize that study is for my own future.",
-          "zh": "然而，现在我意识到学习是为了我自己的未来。",
+          "para": 1,
+          "en": "Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.",
+          "zh": "现在我意识到学习是我自己的责任，所以我主动学习，勇敢地面对困难。",
           "words": [
             {
               "w": "realize",
               "pos": "v.",
-              "zh": "意识到；认识到"
+              "zh": "意识到"
             },
             {
-              "w": "future",
+              "w": "responsibility",
               "pos": "n.",
-              "zh": "未来"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I face difficulties bravely and enjoy discovering new knowledge.",
-          "zh": "我勇敢地面对困难，并享受探索新知识的过程。",
-          "words": [
+              "zh": "责任"
+            },
+            {
+              "w": "actively",
+              "pos": "adv.",
+              "zh": "主动地；积极地"
+            },
             {
               "w": "face",
               "pos": "v.",
@@ -5005,53 +4964,65 @@ window.JINAN_PAPERS.push({
               "zh": "困难"
             },
             {
-              "w": "discover",
-              "pos": "v.",
-              "zh": "发现；探索"
-            },
-            {
-              "w": "knowledge",
-              "pos": "n.",
-              "zh": "知识"
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "To improve my efficiency, I have developed several good learning habits.",
-          "zh": "为了提高学习效率，我养成了几个良好的学习习惯。",
+          "para": 2,
+          "en": "I have also formed some good habits.",
+          "zh": "我还养成了一些好习惯。",
           "words": [
             {
-              "w": "improve",
+              "w": "form",
               "pos": "v.",
-              "zh": "提高；改进"
+              "zh": "养成；形成"
             },
             {
-              "w": "efficiency",
+              "w": "habit",
               "pos": "n.",
-              "zh": "效率"
-            },
-            {
-              "w": "develop a habit",
-              "pos": "phr.",
-              "zh": "养成习惯"
+              "zh": "习惯"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "First, I listen carefully and take organized notes in class, and I review them every evening.",
-          "zh": "首先，我上课认真听讲，记条理清晰的笔记，并且每天晚上复习这些笔记。",
+          "para": 2,
+          "en": "First, I preview lessons before class and take careful notes in class.",
+          "zh": "第一，我课前预习，课上认真记笔记。",
           "words": [
             {
-              "w": "organized",
-              "pos": "adj.",
-              "zh": "有条理的"
+              "w": "preview",
+              "pos": "v.",
+              "zh": "预习"
             },
             {
               "w": "take notes",
               "pos": "phr.",
               "zh": "记笔记"
+            },
+            {
+              "w": "careful",
+              "pos": "adj.",
+              "zh": "仔细的；认真的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Second, I keep a mistake notebook, which I review every weekend.",
+          "zh": "第二，我准备了一个错题本，每个周末都拿出来复习。",
+          "words": [
+            {
+              "w": "keep",
+              "pos": "v.",
+              "zh": "备有；记（本子）"
+            },
+            {
+              "w": "mistake notebook",
+              "pos": "phr.",
+              "zh": "错题本"
             },
             {
               "w": "review",
@@ -5061,31 +5032,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "Second, I keep a mistake notebook to reflect on my weak points.",
-          "zh": "其次，我准备了一本错题本，用来反思自己的薄弱环节。",
-          "words": [
-            {
-              "w": "mistake notebook",
-              "pos": "phr.",
-              "zh": "错题本"
-            },
-            {
-              "w": "reflect on",
-              "pos": "phr.",
-              "zh": "反思"
-            },
-            {
-              "w": "weak point",
-              "pos": "phr.",
-              "zh": "弱点；薄弱环节"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Besides, I often discuss hard problems with my classmates in study groups.",
-          "zh": "此外，我经常在学习小组里和同学们讨论难题。",
+          "para": 2,
+          "en": "Besides, I often discuss hard problems with my classmates.",
+          "zh": "此外，我经常和同学们讨论难题。",
           "words": [
             {
               "w": "besides",
@@ -5093,62 +5042,388 @@ window.JINAN_PAPERS.push({
               "zh": "此外；而且"
             },
             {
-              "w": "discuss ... with ...",
-              "pos": "phr.",
-              "zh": "和……讨论……"
-            },
-            {
-              "w": "study group",
-              "pos": "phr.",
-              "zh": "学习小组"
+              "w": "discuss",
+              "pos": "v.",
+              "zh": "讨论"
             }
           ]
         },
         {
-          "para": 5,
-          "en": "As Grade Nine students, let's take charge of our own learning and become active learners.",
-          "zh": "作为九年级学生，让我们掌控自己的学习，做主动的学习者吧。",
+          "para": 3,
+          "en": "Let's take charge of our own learning and become active learners!",
+          "zh": "让我们掌控自己的学习，争做主动的学习者吧！",
           "words": [
             {
               "w": "take charge of",
               "pos": "phr.",
-              "zh": "负责；掌控"
+              "zh": "掌管；负责"
             },
             {
               "w": "active",
               "pos": "adj.",
               "zh": "主动的；积极的"
+            },
+            {
+              "w": "learner",
+              "pos": "n.",
+              "zh": "学习者"
             }
           ]
         },
         {
-          "para": 5,
-          "en": "If we keep trying with good methods, we will surely achieve our dreams!",
-          "zh": "只要我们用好的方法坚持努力，就一定能实现梦想！",
+          "para": 3,
+          "en": "The more actively we learn, the more progress we will make.",
+          "zh": "我们学得越主动，取得的进步就越大。",
           "words": [
             {
-              "w": "keep doing sth",
+              "w": "the more ..., the more ...",
               "pos": "phr.",
-              "zh": "坚持做某事"
+              "zh": "越……就越……"
             },
             {
-              "w": "method",
-              "pos": "n.",
-              "zh": "方法"
-            },
-            {
-              "w": "surely",
-              "pos": "adv.",
-              "zh": "一定；必定"
-            },
-            {
-              "w": "achieve",
-              "pos": "v.",
-              "zh": "实现"
+              "w": "make progress",
+              "pos": "phr.",
+              "zh": "取得进步"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "短文 · 介绍个人转变 + 发出倡议：本质是“过去与现在的对比 + 具体做法 + 号召大家”，写给同龄的同学看",
+          "audience": "同年级的同学——介绍自己的转变，是为了最后号召大家一起做主动的学习者",
+          "person": "以第一人称 I（李华）介绍自己的转变和习惯；倡议部分换成 we / let's，把读者拉进来",
+          "tense": "开头总述用现在完成时（has changed）；过去的状态用 used to do，现在的认识和做法用一般现在时（realize, study, face, preview, keep）；已经养成的习惯用现在完成时（have formed）；倡议用祈使句 Let's …，结果用一般将来时（will make）",
+          "wordLimit": "100 词左右，按 90–110 词把握。题目没有给出标题和开头，也没要求写标题，本文直接写正文，全文 104 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "谈谈你在学习态度上的转变（过去 → 现在）",
+              "quote": [
+                "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+                "I used to study only because my parents and teachers asked me to.",
+                "Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely."
+              ]
+            },
+            {
+              "point": "分享你良好的学习习惯或方法",
+              "quote": [
+                "I have also formed some good habits.",
+                "First, I preview lessons before class and take careful notes in class.",
+                "Second, I keep a mistake notebook, which I review every weekend.",
+                "Besides, I often discuss hard problems with my classmates."
+              ]
+            },
+            {
+              "point": "倡议大家争做主动的学习者",
+              "quote": [
+                "Let's take charge of our own learning and become active learners!",
+                "The more actively we learn, the more progress we will make."
+              ]
+            }
+          ],
+          "notes": [
+            "题目没有给标题和开头，也没要求写标题，可以直接写正文；三个要点正好分三段。",
+            "第 1 点写的是“态度”的转变，不是成绩的变化：要有“过去 → 现在”的对比（I used to … / Now I realize …），只写 I study hard now 看不出转变。",
+            "第 2 点“习惯或方法”要具体到行动：预习、记笔记、错题本、讨论难题等，用 First / Second / Besides 列出来；两三条就够，不要写成长清单。",
+            "第 3 点是“倡议”：人称从 I 换成 we，用 Let's … 或 We should …，并且要用上题目里的关键词“主动的学习者”（active learners）。",
+            "以李华的身份写，不得出现真实的人名、校名：写 my teachers、my classmates 即可。",
+            "九年级满分作文可以用一两个高级结构（宾语从句、which 引导的定语从句、the more …, the more …），放在合适的位置，自然不生硬。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 态度的转变（3 句，约 43 词）",
+            "content": "总述：升入九年级后学习态度变化很大（现在完成时）→ 过去：只因父母老师要求才学（used to）→ 现在：意识到学习是自己的责任，主动学、勇敢面对困难。",
+            "purpose": "完成要点 1；“过去—现在”对比鲜明，转变一目了然。"
+          },
+          {
+            "part": "第 2 段 · 好习惯与方法（4 句，约 39 词）",
+            "content": "总起句 → First 预习 + 记笔记 → Second 错题本、每周复习 → Besides 和同学讨论难题。",
+            "purpose": "完成要点 2；序数词列点，层次清楚，每条都是可以照着做的具体行动。"
+          },
+          {
+            "part": "第 3 段 · 倡议（2 句，约 22 词）",
+            "content": "Let's take charge of our own learning and become active learners! → The more actively we learn, the more progress we will make.",
+            "purpose": "完成要点 3；号召 + 理由，人称换成 we，结尾有力。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句总述：Since + 过去时，主句用现在完成时",
+            "detail": "题目说“升入九年级之后，你的学习状态有了很大变化”，第一句就把这层意思写出来，并点出要谈的是“态度”：Since I entered Grade Nine, my attitude towards learning has changed a lot. since 引导的从句用一般过去时（entered），主句用现在完成时（has changed），表示从那时起到现在的变化。enter 是及物动词，直接接 Grade Nine；attitude towards learning（对学习的态度）紧扣要点 1。",
+            "write": "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+            "why": "开门见山点题；since + 现在完成时是九年级必须掌握的时态搭配，用得自然。"
+          },
+          {
+            "title": "写过去：used to do 写“以前的我”",
+            "detail": "转变要有对比，先写过去：I used to study only because my parents and teachers asked me to. used to do 表示“过去常常（现在不再）”，一个结构就暗示了“现在已经变了”。because 引出原因：只是因为父母和老师要求；句末的 asked me to 省略了 study，避免重复。only 放在 because 前，强调“仅仅因为”，写出被动学习的状态。",
+            "write": "I used to study only because my parents and teachers asked me to.",
+            "why": "用 used to 写过去，与下一句的 Now 形成鲜明对比，阅卷老师一眼看出“转变”。"
+          },
+          {
+            "title": "写现在：realize that + 宾语从句，再用 so 引出行动",
+            "detail": "Now 一转，写现在的认识：Now I realize that learning is my own responsibility.（that 引导宾语从句，从句用一般现在时，因为这是我现在的认识）。认识变了，行动也变了，用 so 接结果：so I study actively and face difficulties bravely. actively（主动地）对应题目的“主动学习者”，bravely 修饰 face difficulties，两个副词都放在动词短语后面。",
+            "write": "Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.",
+            "why": "“认识 + 行动”两层都写到，态度转变具体可信；宾语从句是九年级的重点结构。"
+          },
+          {
+            "title": "写习惯 ①：总起句 + First",
+            "detail": "第 2 段先用一句总起：I have also formed some good habits.（form a habit 养成习惯，现在完成时表示“已经养成”；also 承接上一段）。然后用 First 写第一条：I preview lessons before class and take careful notes in class. preview（预习）和 take notes（记笔记）一前一后，课前、课上两个环节都写到；careful 是形容词，修饰名词 notes。",
+            "write": [
+              "I have also formed some good habits.",
+              "First, I preview lessons before class and take careful notes in class."
+            ],
+            "why": "总起句让段落中心清楚；方法具体到动作，读者可以照着做。"
+          },
+          {
+            "title": "写习惯 ②：Second 用 which 定语从句，Besides 收尾",
+            "detail": "第二条写错题本：Second, I keep a mistake notebook, which I review every weekend. keep a notebook 意为“备有一个本子”；逗号后的 which 引导非限制性定语从句，补充说明这个本子怎么用（每个周末复习），一句话说清两件事。第三条用 Besides（此外）：I often discuss hard problems with my classmates.（discuss sth. with sb. 和某人讨论某事，discuss 后面直接接宾语，不加 about）。",
+            "write": [
+              "Second, I keep a mistake notebook, which I review every weekend.",
+              "Besides, I often discuss hard problems with my classmates."
+            ],
+            "why": "First / Second / Besides 层次分明；which 定语从句是恰到好处的高级结构，不显堆砌。"
+          },
+          {
+            "title": "倡议：人称换成 we，用 Let's 号召",
+            "detail": "第 3 段面向全体同学，人称从 I 换成 we：Let's take charge of our own learning and become active learners! take charge of（掌控、负责）呼应第 1 段的 my own responsibility；become active learners 直接用上题目的关键词“主动的学习者”。Let's 后面接动词原形，两个动作 take 和 become 用 and 并列。",
+            "write": "Let's take charge of our own learning and become active learners!",
+            "why": "号召明确、关键词到位，完成要点 3；感叹号增强号召的语气。"
+          },
+          {
+            "title": "结尾：the more …, the more … 给出理由",
+            "detail": "最后一句告诉大家“为什么要主动学习”：The more actively we learn, the more progress we will make. “the + 比较级 …, the + 比较级 …”表示“越……就越……”。前半句修饰动词 learn，所以用副词 actively 的比较级 more actively；后半句 progress 是不可数名词，用 more progress，make progress 是固定搭配（取得进步）。",
+            "write": "The more actively we learn, the more progress we will make.",
+            "why": "九年级的经典高级句型用在结尾，既给出理由又收束全文，读来有力。"
+          },
+          {
+            "title": "交卷前自查",
+            "detail": "① 要点：态度转变（过去 vs 现在）、三条学习习惯、倡议，三段都有；② 时态：since 从句一般过去时 + 主句现在完成时，used to do，现在的做法一般现在时；③ 字数：全文 104 词；④ 词形：responsibility（名词）、actively / bravely（副词）、careful notes（形容词修饰名词）、progress 不可数；⑤ 没有出现真实的人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数合适，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇丰富、准确；上下文连贯；完全达到写作目的（介绍转变并号召大家做主动的学习者）。下面几条逐项对照。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点各成一段：态度转变（used to study only because … → Now I realize that learning is my own responsibility …）；三条具体方法（预习和记笔记、错题本、讨论难题）；倡议（Let's … become active learners!）。题目的关键词 active learners 原样出现。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。九年级的结构分布合理：since + 现在完成时、used to do、that 引导的宾语从句、which 引导的非限制性定语从句、Let's 祈使句、the more …, the more …。用词准确：attitude towards learning, my own responsibility, face difficulties bravely, preview lessons, take careful notes, take charge of。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：转变 → 方法 → 倡议。段内用 Now、so、also、First、Second、Besides 衔接；第 3 段的 take charge of our own learning 呼应第 1 段的 my own responsibility，active learners 呼应 study actively，前后贯通。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "介绍自己时用第一人称 I，倡议时换成 we / let's，语气由叙述转为号召，符合“介绍 + 倡议”的写作目的。时态层次清楚：过去用 used to，现在用一般现在时，变化用现在完成时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 104 词，符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Since I entered Grade Nine, my attitude towards learning changed a lot.",
+            "right": "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+            "why": "since 引导过去的时间点，主句要用现在完成时。"
+          },
+          {
+            "wrong": "I used to studying only because my parents asked me to.",
+            "right": "I used to study only because my parents asked me to.",
+            "why": "used to do 表示“过去常常”；be used to doing 才是“习惯于做某事”，两者不能混。"
+          },
+          {
+            "wrong": "Now I realize that learning is my own responsible.",
+            "right": "Now I realize that learning is my own responsibility.",
+            "why": "my own 后面要接名词 responsibility；responsible 是形容词（be responsible for）。"
+          },
+          {
+            "wrong": "I take notes careful in class.",
+            "right": "I take careful notes in class. / I take notes carefully in class.",
+            "why": "形容词修饰名词（careful notes），副词修饰动词（take notes carefully）。"
+          },
+          {
+            "wrong": "The more active we learn, the more progresses we will make.",
+            "right": "The more actively we learn, the more progress we will make.",
+            "why": "修饰动词 learn 要用副词 actively；progress 是不可数名词，没有复数。"
+          },
+          {
+            "wrong": "倡议只写一句：We should study hard.",
+            "right": "Let's take charge of our own learning and become active learners!",
+            "why": "要点 3 要求倡议“争做主动的学习者”，不点出 active learners，倡议就不切题。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "enter",
+            "pos": "v.",
+            "zh": "进入；升入",
+            "note": "及物动词，不说 enter into Grade Nine",
+            "inEssay": "Since I entered Grade Nine",
+            "inEssayZh": "自从我升入九年级"
+          },
+          {
+            "w": "attitude",
+            "pos": "n.",
+            "zh": "态度",
+            "note": "attitude towards / to sth. 对……的态度",
+            "inEssay": "my attitude towards learning",
+            "inEssayZh": "我对学习的态度"
+          },
+          {
+            "w": "used to do",
+            "pos": "phr.",
+            "zh": "过去常常做（现在不再）",
+            "note": "be used to doing 习惯于做某事",
+            "inEssay": "I used to study only because my parents and teachers asked me to",
+            "inEssayZh": "以前我只是因为父母和老师要求才去学习"
+          },
+          {
+            "w": "realize",
+            "pos": "v.",
+            "zh": "意识到",
+            "inEssay": "Now I realize that learning is my own responsibility",
+            "inEssayZh": "现在我意识到学习是我自己的责任"
+          },
+          {
+            "w": "responsibility",
+            "pos": "n.",
+            "zh": "责任",
+            "note": "形容词 responsible：be responsible for",
+            "inEssay": "my own responsibility",
+            "inEssayZh": "我自己的责任"
+          },
+          {
+            "w": "actively",
+            "pos": "adv.",
+            "zh": "主动地；积极地",
+            "note": "形容词 active",
+            "inEssay": "I study actively",
+            "inEssayZh": "我主动学习"
+          },
+          {
+            "w": "face difficulties",
+            "pos": "phr.",
+            "zh": "面对困难",
+            "inEssay": "face difficulties bravely",
+            "inEssayZh": "勇敢地面对困难"
+          },
+          {
+            "w": "form a habit",
+            "pos": "phr.",
+            "zh": "养成习惯",
+            "note": "= develop a habit",
+            "inEssay": "I have also formed some good habits",
+            "inEssayZh": "我还养成了一些好习惯"
+          },
+          {
+            "w": "preview",
+            "pos": "v.",
+            "zh": "预习",
+            "note": "review 复习",
+            "inEssay": "I preview lessons before class",
+            "inEssayZh": "我课前预习"
+          },
+          {
+            "w": "take notes",
+            "pos": "phr.",
+            "zh": "记笔记",
+            "inEssay": "take careful notes in class",
+            "inEssayZh": "课上认真记笔记"
+          },
+          {
+            "w": "mistake notebook",
+            "pos": "phr.",
+            "zh": "错题本",
+            "inEssay": "I keep a mistake notebook",
+            "inEssayZh": "我准备了一个错题本"
+          },
+          {
+            "w": "review",
+            "pos": "v.",
+            "zh": "复习",
+            "inEssay": "which I review every weekend",
+            "inEssayZh": "我每个周末都会复习它"
+          },
+          {
+            "w": "discuss sth. with sb.",
+            "pos": "phr.",
+            "zh": "和某人讨论某事",
+            "note": "discuss 是及物动词，不加 about",
+            "inEssay": "discuss hard problems with my classmates",
+            "inEssayZh": "和同学们讨论难题"
+          },
+          {
+            "w": "take charge of",
+            "pos": "phr.",
+            "zh": "掌管；负责",
+            "inEssay": "take charge of our own learning",
+            "inEssayZh": "掌控我们自己的学习"
+          },
+          {
+            "w": "active learner",
+            "pos": "phr.",
+            "zh": "主动的学习者",
+            "note": "反义：passive learner 被动的学习者",
+            "inEssay": "become active learners",
+            "inEssayZh": "争做主动的学习者"
+          },
+          {
+            "w": "make progress",
+            "pos": "phr.",
+            "zh": "取得进步",
+            "note": "progress 不可数",
+            "inEssay": "the more progress we will make",
+            "inEssayZh": "取得的进步就越大"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+            "zh": "自从升入九年级，我对学习的态度发生了很大的变化。",
+            "pattern": "Since + 一般过去时从句, 主句（现在完成时）",
+            "note": "写“变化”类作文的开头句。迁移：Since I joined the school basketball team, I have become much healthier."
+          },
+          {
+            "en": "I used to study only because my parents and teachers asked me to. Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.",
+            "zh": "以前，我只是因为父母和老师要求才去学习。现在我意识到学习是我自己的责任，所以我主动学习，勇敢地面对困难。",
+            "pattern": "I used to … Now I realize that …, so I …",
+            "note": "used to 写过去，Now 写现在，对比出转变。迁移：I used to stay up late playing games. Now I realize that sleep is important, so I go to bed before ten."
+          },
+          {
+            "en": "Second, I keep a mistake notebook, which I review every weekend.",
+            "zh": "第二，我准备了一个错题本，每个周末都拿出来复习。",
+            "pattern": "…, which + 主语 + 谓语 …（which 引导非限制性定语从句）",
+            "note": "在介绍方法时补充说明“怎么用”。迁移：I have a small word book, which I read every morning."
+          },
+          {
+            "en": "Let's take charge of our own learning and become active learners!",
+            "zh": "让我们掌控自己的学习，争做主动的学习者吧！",
+            "pattern": "Let's + 动词原形 … and become …!",
+            "note": "倡议类结尾的标准句式，要用上题目的关键词。迁移：Let's protect the environment and become green citizens!"
+          },
+          {
+            "en": "The more actively we learn, the more progress we will make.",
+            "zh": "我们学得越主动，取得的进步就越大。",
+            "pattern": "The + 比较级 …, the + 比较级 …",
+            "note": "给倡议加一个理由，结尾有力。迁移：The harder we work, the better results we will get."
+          }
+        ],
+        "officialNote": "原参考范文全文 154 词（含标题），超出“100 词左右”。本范文保留原文“被动学习 → 主动学习”的思路以及预习、记笔记、错题本、小组讨论等方法，全文 104 词，三个要点各成一段。",
+        "wordCount": "全文 104 词"
+      }
     }
   ]
 });

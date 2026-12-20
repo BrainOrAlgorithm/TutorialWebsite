@@ -4991,18 +4991,19 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "经历使我们成长。一场旅行，一次家务劳动，一项活动，一个访问——我们都能在不同的经历中提升自我。请以“A Sweet Memory”为题分享一下你的难忘经历。\n注意：1. 词数 100 左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nA Sweet Memory\n    Experience makes us grow. I still keep one sweet memory deep in my heart.",
-          "answer": "A Sweet Memory\n\nExperience makes us grow. I still keep one sweet memory deep in my heart.\n\nLast Mother's Day, I decided to cook dinner for my mother all by myself for the first time. At first, I felt quite nervous while washing vegetables and frying eggs. I even burned my first tomato-and-egg dish! However, instead of giving up, I calmly tried again and finally made a warm bowl of noodles and a delicious plate of vegetables.\n\nWhen Mum came home and tasted the meal, her eyes lit up with a bright smile. \"This is the sweetest dinner I have ever had!\" she said softly. That evening taught me how hard parents work for us every day and made me more independent and grateful. I will treasure this sweet memory forever.",
+          "answer": "A Sweet Memory\n    Experience makes us grow. I still keep one sweet memory deep in my heart.\n    Last Mother's Day, I cooked dinner for my mother for the first time. At first, everything went wrong. I put in too much salt and even burned the eggs. However, I didn't give up. I watched a cooking video and tried again carefully. Finally, a bowl of hot tomato and egg noodles was ready.\n    When Mum tasted the noodles, she gave me a sweet smile and said, \"They're the best I've ever had!\" This experience made me understand how hard my parents work. Now I often help them with the housework.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 记叙文（难忘的成长经历）",
-          "analysis": "**① 审题**：题目给出“经历使我们成长”，要以 A Sweet Memory 为题，写一次难忘的经历，并写出这次经历让自己有了怎样的成长；开头两句已给出，要接着往下写。要求 100 词左右，不出现真实的人名、校名。\n**② 选材**：可以写一场旅行、一次家务劳动、一项活动或一次参观访问。选一件具体的小事（例如第一次独立给妈妈做饭），比泛泛地写很多事更容易写出细节和感受。\n**③ 结构**：开头（已给出）→ 经过：时间 + 事件 + 遇到的困难 + 怎样克服（At first ... However, instead of giving up ... finally ...）→ 结尾：别人的反应 + 自己的收获，呼应 Experience makes us grow。\n**④ 语言**：叙述经过用一般过去时；写收获可用 taught me how ...、made me more ... 等句型；结尾用一般将来时表达决心（I will treasure ...）。范文用 I even burned my first tomato-and-egg dish! 写波折，用 her eyes lit up with a bright smile 写妈妈的反应，用 how hard parents work for us every day 点明收获。",
+          "knowledgePoint": "书面表达 · 命题记叙文（A Sweet Memory：难忘的成长经历）",
+          "analysis": "**① 审题**：以 A Sweet Memory 为题分享一次难忘的经历，标题和开头两句已给出；开头的 sweet 和 grow 是两个必须落实的关键词；不出现真实人名、校名；100 词左右。\n**② 要点**：选一件具体的事（范文：去年母亲节第一次给妈妈做饭）→ 困难（盐放多了、鸡蛋炒煳了）→ 不放弃、看视频再试 → 做好一碗面 → 妈妈甜甜一笑并夸奖（sweet）→ 明白父母辛苦、现在常帮忙做家务（grow）。\n**③ 结构**：开头（给出）→ 经过（At first … However … Finally …）→ 甜蜜与成长。\n**④ 语言**：经过用一般过去时，结尾回到一般现在时；made me understand how hard my parents work、the best I've ever had、help sb. with sth. 等句型。范文全文 108 词，自己写的部分 91 词。",
           "handout": {
-            "core": "选一件具体的小事，写清“困难 → 克服 → 收获”。",
-            "trap": "只叙述经过而不写成长收获，就扣不住开头的 Experience makes us grow。",
+            "core": "一件事写完整：困难 → 克服 → 成功 → 甜蜜的瞬间 → 成长收获。",
+            "trap": "罗列多件事、只写经过不写成长、时态在过去时和现在时之间乱跳，都会失分。",
             "vocab": [
-              "experience 经历",
-              "memory 回忆",
-              "independent 独立的",
-              "grateful 感激的"
+              "for the first time 第一次",
+              "go wrong 出错",
+              "give up 放弃",
+              "make sb. do sth. 使某人做某事",
+              "help sb. with sth. 帮助某人做某事"
             ]
           }
         }
@@ -5010,43 +5011,50 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "书面表达《A Sweet Memory》· 成长经历记叙文写作讲义",
         "corePoints": [
-          "审题：话题是“经历使我们成长”，要写一次难忘的经历（一场旅行、一次家务劳动、一项活动或一次访问都可以），并写出从中获得的成长；开头两句已给出，要自然地接着写。",
-          "结构：开头（已给出，点明有一段甜蜜的回忆）→ 经过（时间、事件、遇到的困难、怎样克服）→ 结尾（别人的反应、自己的感受与收获，呼应 Experience makes us grow）。",
-          "时态：叙述经历用一般过去时（decided、felt、tried）；写感悟可用一般现在时，表达决心用一般将来时（I will treasure ...）。",
-          "高分句型：decide to do sth. for the first time / At first, ... However, instead of giving up, ... finally ... / This is the sweetest ... I have ever had! / ... taught me how hard ... / ... made me more independent and grateful。",
-          "范文亮点：用 I even burned my first tomato-and-egg dish! 写出波折，用 her eyes lit up with a bright smile 写妈妈的反应，用 how hard parents work for us 点明收获，细节具体、情感自然。"
+          "审题：以 A Sweet Memory 为题写一次难忘的经历（旅行、家务劳动、活动、访问任选一类），标题和开头两句已给出；开头的两个关键词 sweet（甜蜜）和 grow（成长）都要在后文落实；不写真实的人名、校名；100 词左右。",
+          "结构：开头（已给出）→ 经过：时间事件 → 困难 → 不放弃、想办法 → 成功（At first … However … Finally …）→ 甜蜜的瞬间 + 成长收获，呼应 Experience makes us grow。",
+          "时态：经过用一般过去时（cooked, went, burned, didn't give up, tried）；结尾写现在的自己用一般现在时（Now I often help them …）。",
+          "范文关键句：At first, everything went wrong. I put in too much salt and even burned the eggs. / When Mum tasted the noodles, she gave me a sweet smile and said, \"They're the best I've ever had!\" / This experience made me understand how hard my parents work.",
+          "高分句型：when 时间状语从句；直接引语；the best … I've ever had；make sb. do sth.；how 引导的宾语从句；help sb. with sth.。"
         ],
         "vocabulary": [
           "experience 经历",
           "memory 回忆",
-          "all by oneself 独自地",
+          "deep in one's heart 在内心深处",
           "for the first time 第一次",
-          "nervous 紧张的",
+          "at first 起初",
+          "go wrong 出错",
+          "put in 放进",
+          "too much 太多（不可数）",
           "burn 烧焦",
-          "instead of 代替；而不是",
           "give up 放弃",
-          "calmly 冷静地",
+          "a bowl of 一碗",
           "taste 品尝",
-          "light up （眼睛、脸）发亮",
-          "independent 独立的",
-          "grateful 感激的",
-          "treasure 珍藏；珍惜"
+          "give sb. a smile 对某人微笑",
+          "make sb. do sth. 使某人做某事",
+          "help sb. with sth. 帮助某人做某事",
+          "housework 家务"
         ],
-        "tips": "范文连同给出的开头约 130 词，考场上写到 100 词左右即可。选一件真实、具体的小事来写，比泛泛地写好几件事更容易写出细节；文中不要出现真实的人名和校名。"
+        "tips": "只写一件事，写出“困难 → 克服 → 成功 → 收获”；“甜”和“成长”两个关键词都要落到句子上。题目没说给出的开头不计入，自己写 90 词左右即可，全文不超过 110 词。经过统一用一般过去时。"
       },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "A Sweet Memory",
           "zh": "一段甜蜜的回忆",
           "words": [
+            {
+              "w": "sweet",
+              "pos": "adj.",
+              "zh": "甜蜜的；甜的"
+            },
             {
               "w": "memory",
               "pos": "n.",
               "zh": "回忆；记忆"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
@@ -5056,14 +5064,19 @@ window.JINAN_PAPERS.push({
             {
               "w": "experience",
               "pos": "n.",
-              "zh": "经历；经验"
+              "zh": "经历；阅历"
+            },
+            {
+              "w": "grow",
+              "pos": "v.",
+              "zh": "成长；长大"
             }
           ]
         },
         {
           "para": 2,
           "en": "I still keep one sweet memory deep in my heart.",
-          "zh": "我的心底至今珍藏着一段甜蜜的回忆。",
+          "zh": "我至今仍把一段甜蜜的回忆珍藏在心底。",
           "words": [
             {
               "w": "keep",
@@ -5079,8 +5092,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Last Mother's Day, I decided to cook dinner for my mother all by myself for the first time.",
-          "zh": "去年母亲节，我决定第一次完全靠自己给妈妈做一顿晚饭。",
+          "en": "Last Mother's Day, I cooked dinner for my mother for the first time.",
+          "zh": "去年母亲节，我第一次给妈妈做了晚饭。",
           "words": [
             {
               "w": "Mother's Day",
@@ -5088,9 +5101,9 @@ window.JINAN_PAPERS.push({
               "zh": "母亲节"
             },
             {
-              "w": "all by oneself",
-              "pos": "phr.",
-              "zh": "完全靠自己；独自"
+              "w": "cook",
+              "pos": "v.",
+              "zh": "做饭；烹调"
             },
             {
               "w": "for the first time",
@@ -5101,8 +5114,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "At first, I felt quite nervous while washing vegetables and frying eggs.",
-          "zh": "一开始，我在洗菜、炒鸡蛋的时候感到很紧张。",
+          "en": "At first, everything went wrong.",
+          "zh": "一开始，一切都不顺利。",
           "words": [
             {
               "w": "at first",
@@ -5110,53 +5123,77 @@ window.JINAN_PAPERS.push({
               "zh": "起初；一开始"
             },
             {
-              "w": "nervous",
-              "pos": "adj.",
-              "zh": "紧张的"
-            },
-            {
-              "w": "fry",
-              "pos": "v.",
-              "zh": "油煎；炒"
+              "w": "go wrong",
+              "pos": "phr.",
+              "zh": "出错；不顺利"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I even burned my first tomato-and-egg dish!",
-          "zh": "我甚至把做的第一盘西红柿炒鸡蛋烧煳了！",
+          "en": "I put in too much salt and even burned the eggs.",
+          "zh": "我放了太多盐，甚至把鸡蛋炒煳了。",
           "words": [
+            {
+              "w": "put in",
+              "pos": "phr.",
+              "zh": "放进；加入"
+            },
+            {
+              "w": "salt",
+              "pos": "n.",
+              "zh": "盐"
+            },
             {
               "w": "burn",
               "pos": "v.",
               "zh": "烧焦；烧煳"
-            },
-            {
-              "w": "dish",
-              "pos": "n.",
-              "zh": "一道菜；盘子"
             }
           ]
         },
         {
           "para": 3,
-          "en": "However, instead of giving up, I calmly tried again and finally made a warm bowl of noodles and a delicious plate of vegetables.",
-          "zh": "然而，我没有放弃，而是冷静地又试了一次，最后做出了一碗热乎乎的面条和一盘美味的蔬菜。",
+          "en": "However, I didn't give up.",
+          "zh": "然而，我没有放弃。",
           "words": [
             {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "代替；而不是"
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
             },
             {
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I watched a cooking video and tried again carefully.",
+          "zh": "我看了一个教做饭的视频，又仔细地试了一次。",
+          "words": [
+            {
+              "w": "video",
+              "pos": "n.",
+              "zh": "视频；录像"
             },
             {
-              "w": "calmly",
+              "w": "carefully",
               "pos": "adv.",
-              "zh": "冷静地；平静地"
+              "zh": "仔细地；小心地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Finally, a bowl of hot tomato and egg noodles was ready.",
+          "zh": "最后，一碗热腾腾的西红柿鸡蛋面终于做好了。",
+          "words": [
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "最后；终于"
             },
             {
               "w": "a bowl of",
@@ -5164,81 +5201,407 @@ window.JINAN_PAPERS.push({
               "zh": "一碗"
             },
             {
-              "w": "a plate of",
-              "pos": "phr.",
-              "zh": "一盘"
+              "w": "noodle",
+              "pos": "n.",
+              "zh": "面条（常用复数 noodles）"
+            },
+            {
+              "w": "ready",
+              "pos": "adj.",
+              "zh": "准备好的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "When Mum came home and tasted the meal, her eyes lit up with a bright smile.",
-          "zh": "妈妈回到家尝了尝饭菜，眼里闪着灿烂的笑意。",
+          "en": "When Mum tasted the noodles, she gave me a sweet smile and said, \"They're the best I've ever had!\"",
+          "zh": "妈妈尝了尝面条，冲我甜甜地一笑，说：“这是我吃过的最好吃的面条！”",
           "words": [
             {
               "w": "taste",
               "pos": "v.",
-              "zh": "品尝"
+              "zh": "品尝；尝"
             },
             {
-              "w": "light up",
+              "w": "smile",
+              "pos": "n.",
+              "zh": "微笑"
+            },
+            {
+              "w": "ever",
+              "pos": "adv.",
+              "zh": "曾经"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This experience made me understand how hard my parents work.",
+          "zh": "这次经历让我明白了父母有多辛苦。",
+          "words": [
+            {
+              "w": "make sb. do sth.",
               "pos": "phr.",
-              "zh": "（眼睛、脸）发亮"
+              "zh": "使某人做某事"
             },
             {
-              "w": "bright",
-              "pos": "adj.",
-              "zh": "明亮的；灿烂的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "\"This is the sweetest dinner I have ever had!\" she said softly.",
-          "zh": "“这是我吃过的最甜蜜的晚餐！”她轻声说。",
-          "words": [
-            {
-              "w": "softly",
-              "pos": "adv.",
-              "zh": "轻柔地；轻声地"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "That evening taught me how hard parents work for us every day and made me more independent and grateful.",
-          "zh": "那个晚上让我懂得了父母每天为我们付出了多少辛劳，也让我变得更加独立、更懂得感恩。",
-          "words": [
-            {
-              "w": "independent",
-              "pos": "adj.",
-              "zh": "独立的"
-            },
-            {
-              "w": "grateful",
-              "pos": "adj.",
-              "zh": "感激的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "I will treasure this sweet memory forever.",
-          "zh": "我会永远珍藏这段甜蜜的回忆。",
-          "words": [
-            {
-              "w": "treasure",
+              "w": "understand",
               "pos": "v.",
-              "zh": "珍藏；珍惜"
+              "zh": "理解；明白"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now I often help them with the housework.",
+          "zh": "现在我经常帮他们做家务。",
+          "words": [
+            {
+              "w": "help sb. with sth.",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
             },
             {
-              "w": "forever",
-              "pos": "adv.",
-              "zh": "永远"
+              "w": "housework",
+              "pos": "n.",
+              "zh": "家务活"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "记叙文 · 命题作文（成长经历）：用一件具体的小事，讲清“经历了什么 + 这次经历让我怎样成长”",
+          "audience": "和同龄人分享自己的成长故事——要让读者看到这段回忆“甜”在哪里、自己“长”在哪里",
+          "person": "第一人称 I：写的是自己的亲身经历",
+          "tense": "讲经历用一般过去时（cooked, went, put, burned, didn't give up, watched, tried, was, tasted, gave, said, made）；给出的开头和最后一句写现在的状态，用一般现在时（keep, often help）；妈妈说的话是直接引语，按说话时的语气用 They're … I've ever had（现在时 + 现在完成时）",
+          "wordLimit": "100 词左右，按 90–110 词把握。题目没有说明标题和开头不计入，稳妥起见按全文计：全文 108 词（含题目给出的标题和开头共 17 词）；只算自己写的部分是 91 词，两种算法都在 90–110 之间",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "承接开头，交代这段经历：什么时候、做了什么（从旅行、家务劳动、活动、访问中选“家务劳动”）",
+              "quote": "Last Mother's Day, I cooked dinner for my mother for the first time."
+            },
+            {
+              "point": "经过 ①：遇到困难",
+              "quote": [
+                "At first, everything went wrong.",
+                "I put in too much salt and even burned the eggs."
+              ]
+            },
+            {
+              "point": "经过 ②：不放弃，想办法，终于成功",
+              "quote": [
+                "However, I didn't give up.",
+                "I watched a cooking video and tried again carefully.",
+                "Finally, a bowl of hot tomato and egg noodles was ready."
+              ]
+            },
+            {
+              "point": "“甜蜜”的瞬间：妈妈的反应（扣标题 A Sweet Memory）",
+              "quote": "When Mum tasted the noodles, she gave me a sweet smile and said, \"They're the best I've ever had!\""
+            },
+            {
+              "point": "这次经历带来的成长（扣开头 Experience makes us grow）",
+              "quote": [
+                "This experience made me understand how hard my parents work.",
+                "Now I often help them with the housework."
+              ]
+            }
+          ],
+          "notes": [
+            "标题 A Sweet Memory 和开头两句是给出的，要照抄，从第三句开始接着写。开头说的是 one sweet memory，所以全文只写“一件”事，不要罗列好几件。",
+            "题目列了四类经历（旅行、家务劳动、活动、访问），任选一类，再具体到一件自己真正做过、写得出细节的小事，比如第一次给妈妈做饭。",
+            "开头第一句 Experience makes us grow 是全文的中心：结尾一定要写出这次经历让你在哪方面成长了（懂得父母辛苦、开始主动做家务），否则就偏离题意。",
+            "标题里的 sweet 要落到实处：故事里要有让人觉得“甜”的瞬间，范文写的是妈妈尝了面条后甜甜的一笑和夸奖。",
+            "不得出现真实的人名、校名：写 my mother / Mum 即可，不写妈妈的名字，也不写自己的学校。",
+            "题目没有说给出的开头不计入词数，所以要控制总长：自己写 90 词左右，加上给出的 17 词，全文不超过 110 词。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段 · 开头（已给出）",
+            "content": "照抄 A Sweet Memory 和两句开头：经历使我们成长；我心底一直珍藏着一段甜蜜的回忆。",
+            "purpose": "定下全文的两个关键词：sweet（甜）和 grow（成长），后文都围绕它们写。"
+          },
+          {
+            "part": "第 2 段 · 经过（6 句，约 54 词）",
+            "content": "时间 + 事件（1 句）→ 困难（2 句）→ 不放弃、想办法（2 句）→ 成功（1 句）。",
+            "purpose": "有波折才有故事；用 At first → However → Finally 串起时间线，层次清楚。"
+          },
+          {
+            "part": "第 3 段 · 甜蜜与成长（3 句，约 37 词）",
+            "content": "妈妈的反应（甜蜜的瞬间）→ 我明白了什么 → 现在我怎么做。",
+            "purpose": "先写“甜”，再写“长”，分别回应标题和开头第一句。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄标题和开头，圈出两个关键词",
+            "detail": "标题 A Sweet Memory 和开头两句是题目给的，一字不差地抄下来（实词首字母大写，句末句号）。读开头时圈出两个关键词：sweet 告诉你这段回忆是“甜”的，要写出让人开心、温暖的瞬间；grow 告诉你最后必须写出“成长”。接下来的每一句，都围绕这两个词来写。",
+            "write": [
+              "A Sweet Memory",
+              "Experience makes us grow.",
+              "I still keep one sweet memory deep in my heart."
+            ],
+            "why": "格式完整；开头给出的中心不跑偏，后文的“甜”和“成长”都从这里来。"
+          },
+          {
+            "title": "第一句：交代时间和事件——选“第一次给妈妈做饭”",
+            "detail": "题目给的四类经历里选“家务劳动”，再具体到一件事：去年母亲节，第一次给妈妈做晚饭。Last Mother's Day 交代时间（节日名称首字母大写，撇号在 s 前面）；for the first time 点出“第一次”——第一次做饭往往会出状况，故事就有了波折。从这一句起，叙述全部用一般过去时。",
+            "write": "Last Mother's Day, I cooked dinner for my mother for the first time.",
+            "why": "时间、人物、事件一句交代清楚，与开头的 one sweet memory 无缝衔接。"
+          },
+          {
+            "title": "写困难：先概括，再举细节",
+            "detail": "先用一句短句概括“一开始全乱套了”：At first, everything went wrong.（go wrong 出错，went 是 go 的过去式）。再用具体细节证明：I put in too much salt and even burned the eggs. put in 是“放进去”；salt 不可数，所以用 too much；even（甚至）把更糟糕的情况推出来。burn 的过去式写 burned 或 burnt 都对。",
+            "write": [
+              "At first, everything went wrong.",
+              "I put in too much salt and even burned the eggs."
+            ],
+            "why": "“概括 + 细节”让困难看得见，比只写 It was difficult for me 生动得多。"
+          },
+          {
+            "title": "写克服：However 转折 + 具体办法",
+            "detail": "用 However 一转：I didn't give up.（没有放弃）。光说“不放弃”还不够，还要写出“怎么做的”：I watched a cooking video and tried again carefully. 看视频学做法是同学们真实会用的办法；carefully 和上一句的“放多了盐、炒煳了鸡蛋”形成对比，说明这一次学会了细心。",
+            "write": [
+              "However, I didn't give up.",
+              "I watched a cooking video and tried again carefully."
+            ],
+            "why": "转折让故事有起伏；具体办法本身就是“成长”的过程，为结尾埋下伏笔。"
+          },
+          {
+            "title": "写成功：用 Finally 收住经过",
+            "detail": "Finally, a bowl of hot tomato and egg noodles was ready. Finally 与前面的 At first、However 连成一条清楚的时间线。a bowl of（一碗）后接 noodles，hot 写出“热腾腾”；西红柿鸡蛋面是家常饭，真实可信，也和上一句“炒鸡蛋”对得上。",
+            "write": "Finally, a bowl of hot tomato and egg noodles was ready.",
+            "why": "经过部分“开始—转折—结果”完整，阅卷老师读起来很顺。"
+          },
+          {
+            "title": "写“甜”：妈妈的表情和话",
+            "detail": "标题叫 A Sweet Memory，“甜”就落在妈妈尝面条的那一刻。When Mum tasted the noodles 是 when 引导的时间状语从句；she gave me a sweet smile（冲我甜甜地一笑）直接用上标题里的 sweet；再用直接引语写妈妈的话：\"They're the best I've ever had!\" 最高级 + I've ever had 是“我吃过的最……的”的固定说法。注意 said 后面的逗号、引号和感叹号的位置。",
+            "write": "When Mum tasted the noodles, she gave me a sweet smile and said, \"They're the best I've ever had!\"",
+            "why": "表情和对话让场面活起来；sweet 一词与标题呼应，“甜蜜”的主题一目了然。"
+          },
+          {
+            "title": "写成长：明白了什么 + 现在怎么做",
+            "detail": "回应开头 Experience makes us grow。先写认识上的成长：This experience made me understand how hard my parents work.——make sb. do sth.（使某人做某事），do 前不带 to；how hard my parents work 是宾语从句，用陈述语序，说的是一直如此的事实，所以用一般现在时。再写行动上的改变：Now I often help them with the housework.（help sb. with sth.）。时态从过去回到现在，说明“现在的我”已经不一样了。",
+            "write": [
+              "This experience made me understand how hard my parents work.",
+              "Now I often help them with the housework."
+            ],
+            "why": "成长既有“懂得”又有“做到”，具体可信，紧扣开头的中心句，结尾干净有力。"
+          },
+          {
+            "title": "交卷前自查",
+            "detail": "① 内容：时间事件、困难、克服、成功、妈妈的反应、成长，六处都有句子对应；② 时态：经过部分全用一般过去时（went, put, burned, didn't give up, watched, tried, was, tasted, gave, said, made），最后一句才回到现在时；③ 字数：全文 108 词，自己写的部分 91 词；④ 标点：Mother's 的撇号，直接引语的引号；⑤ 没有出现真实的人名、校名。",
+            "why": "满分作文 = 内容全 + 语言准 + 结构清 + 格式对 + 字数合适，最后一步就是逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，内容充实、紧扣主题；语言准确，句式和词汇有一定变化；行文连贯、层次清楚。下面几条逐项对照。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "开头给出的两个关键词都落实了：sweet——妈妈尝面条后甜甜的一笑和夸奖；grow——明白父母的辛苦、现在经常帮忙做家务。经过部分有起因、困难、转折、结果，一件事写完整，没有罗列多件事。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式在八年级范围内又有变化：when 引导的时间状语从句、直接引语、最高级 + 现在完成时（the best I've ever had）、make sb. do sth.、how 引导的宾语从句、help sb. with sth.；短句（At first, everything went wrong. / However, I didn't give up.）与长句交替，节奏好。用词准确：put in too much salt, burned the eggs, a bowl of hot … noodles。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段：开头（给出）→ 经过 → 甜蜜与成长。At first → However → Finally → When … 串起时间线；结尾 This experience … 回扣开头 Experience makes us grow，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题和开头照抄无误；记叙文用第一人称，经过用一般过去时，结尾回到一般现在时；语言朴实真诚，符合八年级学生的口吻。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 108 词（含给出的 17 词），自己写的部分 91 词，两种算法都在“100 词左右”的范围内；只写 my mother / Mum，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Last Mother's Day, I cook dinner for my mother. At first, everything goes wrong.",
+            "right": "Last Mother's Day, I cooked dinner for my mother. At first, everything went wrong.",
+            "why": "讲过去的经历用一般过去时，全段统一；go 的过去式是 went。"
+          },
+          {
+            "wrong": "I put too many salt in the eggs.",
+            "right": "I put in too much salt.",
+            "why": "salt 是不可数名词，用 too much 修饰；too many 只接可数名词复数。"
+          },
+          {
+            "wrong": "This experience made me to understand how hard my parents work.",
+            "right": "This experience made me understand how hard my parents work.",
+            "why": "make sb. do sth. 中的 do 不带 to。"
+          },
+          {
+            "wrong": "It made me understand how hard do my parents work.",
+            "right": "It made me understand how hard my parents work.",
+            "why": "宾语从句用陈述语序（主语 + 谓语），不用疑问语序。"
+          },
+          {
+            "wrong": "Last summer I climbed Mount Tai. I also cooked dinner and visited a museum …",
+            "right": "只写一件事，写出困难、经过、甜蜜的瞬间和收获",
+            "why": "开头说的是 one sweet memory；罗列几件事，每件都写不深，也写不出“成长”。"
+          },
+          {
+            "wrong": "结尾只写：I was very happy.",
+            "right": "This experience made me understand how hard my parents work. Now I often help them with the housework.",
+            "why": "没写成长就没有回应开头的 Experience makes us grow，属于中心要点缺失。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "experience",
+            "pos": "n.",
+            "zh": "经历；阅历",
+            "note": "泛指“经历”不可数（Experience makes us grow.）；指“一次经历”可数（this experience）",
+            "inEssay": "This experience",
+            "inEssayZh": "这次经历"
+          },
+          {
+            "w": "memory",
+            "pos": "n.",
+            "zh": "回忆；记忆",
+            "inEssay": "one sweet memory",
+            "inEssayZh": "一段甜蜜的回忆"
+          },
+          {
+            "w": "deep in one's heart",
+            "pos": "phr.",
+            "zh": "在内心深处",
+            "inEssay": "deep in my heart",
+            "inEssayZh": "在我的心底"
+          },
+          {
+            "w": "for the first time",
+            "pos": "phr.",
+            "zh": "第一次",
+            "inEssay": "I cooked dinner for my mother for the first time",
+            "inEssayZh": "我第一次给妈妈做了晚饭"
+          },
+          {
+            "w": "at first",
+            "pos": "phr.",
+            "zh": "起初；一开始",
+            "note": "常与 However / Finally 连用，写出前后变化",
+            "inEssay": "At first, everything went wrong.",
+            "inEssayZh": "一开始，一切都不顺利。"
+          },
+          {
+            "w": "go wrong",
+            "pos": "phr.",
+            "zh": "出错；不顺利",
+            "inEssay": "everything went wrong",
+            "inEssayZh": "一切都不顺利"
+          },
+          {
+            "w": "put in",
+            "pos": "phr.",
+            "zh": "放进；加入",
+            "inEssay": "I put in too much salt",
+            "inEssayZh": "我放了太多盐"
+          },
+          {
+            "w": "too much",
+            "pos": "phr.",
+            "zh": "太多（修饰不可数名词）",
+            "note": "too many + 可数名词复数",
+            "inEssay": "too much salt",
+            "inEssayZh": "太多盐"
+          },
+          {
+            "w": "burn",
+            "pos": "v.",
+            "zh": "烧焦；烧煳",
+            "note": "过去式 burned / burnt",
+            "inEssay": "even burned the eggs",
+            "inEssayZh": "甚至把鸡蛋炒煳了"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "I didn't give up",
+            "inEssayZh": "我没有放弃"
+          },
+          {
+            "w": "a bowl of",
+            "pos": "phr.",
+            "zh": "一碗",
+            "inEssay": "a bowl of hot tomato and egg noodles",
+            "inEssayZh": "一碗热腾腾的西红柿鸡蛋面"
+          },
+          {
+            "w": "taste",
+            "pos": "v.",
+            "zh": "品尝；尝",
+            "inEssay": "When Mum tasted the noodles",
+            "inEssayZh": "妈妈尝了尝面条时"
+          },
+          {
+            "w": "give sb. a smile",
+            "pos": "phr.",
+            "zh": "对某人微笑",
+            "inEssay": "she gave me a sweet smile",
+            "inEssayZh": "她冲我甜甜地一笑"
+          },
+          {
+            "w": "make sb. do sth.",
+            "pos": "phr.",
+            "zh": "使某人做某事",
+            "inEssay": "This experience made me understand how hard my parents work.",
+            "inEssayZh": "这次经历让我明白了父母有多辛苦。"
+          },
+          {
+            "w": "help sb. with sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "note": "housework 不可数",
+            "inEssay": "help them with the housework",
+            "inEssayZh": "帮他们做家务"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "At first, everything went wrong. I put in too much salt and even burned the eggs.",
+            "zh": "一开始，一切都不顺利。我放了太多盐，甚至把鸡蛋炒煳了。",
+            "pattern": "At first, everything went wrong. + 具体细节（too much …, even …）",
+            "note": "先概括、再举细节，困难写得具体。迁移：At first, everything went wrong. I lost my way and even missed the last bus."
+          },
+          {
+            "en": "However, I didn't give up. I watched a cooking video and tried again carefully.",
+            "zh": "然而，我没有放弃。我看了一个教做饭的视频，又仔细地试了一次。",
+            "pattern": "However, I didn't give up. + 具体办法",
+            "note": "转折之后一定要写“怎么做”。迁移：However, I didn't give up. I asked my teacher for help and practised every day."
+          },
+          {
+            "en": "When Mum tasted the noodles, she gave me a sweet smile and said, \"They're the best I've ever had!\"",
+            "zh": "妈妈尝了尝面条，冲我甜甜地一笑，说：“这是我吃过的最好吃的面条！”",
+            "pattern": "When …, sb. gave me a … smile and said, \"It's / They're the best … I've ever …!\"",
+            "note": "表情 + 直接引语写人物反应。迁移：When Grandma opened the gift, she gave me a big smile and said, \"It's the best present I've ever got!\""
+          },
+          {
+            "en": "This experience made me understand how hard my parents work.",
+            "zh": "这次经历让我明白了父母有多辛苦。",
+            "pattern": "This experience made me understand + how / what 引导的宾语从句",
+            "note": "成长类作文的点题句，宾语从句用陈述语序。迁移：This trip made me understand how beautiful our hometown is."
+          }
+        ],
+        "officialNote": "原参考范文全文 131 词（含题目给出的 17 词），自己写的部分 114 词，超出“100 词左右”；文中把西红柿炒鸡蛋烧煳后“又试了一次”，接着写的却是做出了一碗面条和一盘青菜，前后衔接不够紧。本范文保留“第一次给妈妈做饭”的选材，全文 108 词，困难、克服、成功、甜蜜、成长一线贯穿。",
+        "wordCount": "全文 108 词"
+      },
+      "modelEssay": "A Sweet Memory\n    Experience makes us grow. I still keep one sweet memory deep in my heart.\n    Last Mother's Day, I cooked dinner for my mother for the first time. At first, everything went wrong. I put in too much salt and even burned the eggs. However, I didn't give up. I watched a cooking video and tried again carefully. Finally, a bowl of hot tomato and egg noodles was ready.\n    When Mum tasted the noodles, she gave me a sweet smile and said, \"They're the best I've ever had!\" This experience made me understand how hard my parents work. Now I often help them with the housework."
     }
   ],
   "summary": "2026年11月济南市槐荫区八年级上学期期中英语真题：阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

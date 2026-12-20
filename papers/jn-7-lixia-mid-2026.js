@@ -5379,60 +5379,56 @@ window.JINAN_PAPERS.push({
           "visual": "g7-lx-mindmap",
           "score": 25,
           "knowledgePoint": "书面表达 · 导图提示类书信（个人信息 + 校园生活）",
-          "sampleAnswer": "Dear Peter,\n    Welcome to our school. I'm Li Hua. I'm 13 years old and I'm in Class 2, Grade 7. I have many hobbies, such as playing basketball and reading science books. I also have a good friend named Tom. He is friendly and funny, and we often help each other with our lessons.\n    Our school life is really colorful and interesting. My school has a modern library, a big teaching building and a large sports field. My favorite school activity is the autumn sports meeting, because I can cheer for my classmates and take part in running races. I also love our English club where we sing songs and share stories.\n    I hope you will enjoy your life in China.\n                                                                    Yours,\n                                                                    Li Hua",
-          "analysis": "**① 审题**：书信类应用文。写给英国友好学校的结对伙伴 Peter，在他出发前介绍自己的个人情况和校园生活；以第一人称、一般现在时为主；开头“Welcome to our school. I'm Li Hua.”和结尾“I hope you will enjoy your life in China.”已经给出，不要重复或遗漏。\n**② 要点**：按导图逐项落实——个人信息：年龄 13 岁（I'm 13 years old）、班级七年级 2 班（I'm in Class 2, Grade 7）、爱好（I have many hobbies, such as ...）、好朋友（I have a good friend named ...）；校园生活：最喜欢的活动（My favorite school activity is ..., because ...）。\n**③ 结构**：第 1 段接在 I'm Li Hua. 之后写个人信息的四个要点；第 2 段写校园生活，先总体评价，再重点写最喜欢的活动及理由；最后用所给的结尾句收尾，并写好署名。\n**④ 加分点**：用 such as 列举爱好、用 named 介绍朋友、用 because 说明喜欢的理由；适当增加细节（朋友的性格、活动中做什么），使行文连贯；注意不要出现真实的人名和校名。",
+          "sampleAnswer": "Dear Peter,\n    Welcome to our school. I'm Li Hua. I'm 13 years old, and I'm in Class 2, Grade 7. I have many hobbies, such as reading and playing basketball. My best friend is my deskmate. He is outgoing and helpful. We often play basketball together after school, and he always helps me with my maths.\n    Our school life is busy but interesting. My favourite school activity is the English Corner. Every Friday afternoon, we sing English songs, play games and talk with each other in English. It's really fun, and I can learn a lot there. You can come and join us!\n    I hope you will enjoy your life in China.\nYours,\nLi Hua",
+          "analysis": "**① 审题**：给即将来我校交流的英国结对伙伴 Peter 写欢迎信，开头 Welcome to our school. I'm Li Hua. 和结尾 I hope you will enjoy your life in China. 已给出；第一人称、一般现在时；100 词左右；不得出现真实的人名、校名。\n**② 要点**：按导图逐项落实——个人信息：年龄 13 岁（I'm 13 years old）、班级（I'm in Class 2, Grade 7）、爱好（I have many hobbies, such as …）、好朋友（My best friend is my deskmate. + 性格 + 一起做的事）；校园生活：最喜欢的活动（My favourite school activity is the English Corner. + 时间、内容、理由）。\n**③ 结构**：第 1 段接在 I'm Li Hua. 后面写个人信息四个小点；第 2 段先总说校园生活，再重点写最喜欢的活动，最后邀请 Peter 参加（You can come and join us!），接给出的结尾。\n**④ 语言**：Class 2, Grade 7 先班级后年级；such as 后接 -ing；help sb. with sth.；favourite 前不加 most。范文自己写的部分 94 词。",
           "handout": {
-            "core": "导图五要点：13 years old + Class 2, Grade 7 + hobbies + a good friend + favorite school activity。",
-            "trap": "“七年级 2 班”要写成 Class 2, Grade 7（班级在前、年级在后，首字母大写）；不要漏写“好朋友”这一要点。",
+            "core": "导图五要点：13 years old + Class 2, Grade 7 + hobbies + best friend + favourite school activity。",
+            "trap": "“七年级 2 班”写成 Class 2, Grade 7；开头已有名字，不要再写 My name is …；“最喜欢的活动”要写出时间、内容和理由。",
             "vocab": [
               "Class 2, Grade 7 七年级 2 班",
               "hobby n. 爱好",
-              "such as 例如",
-              "cheer for 为……加油",
-              "take part in 参加"
+              "such as 比如",
+              "help sb. with sth. 在某方面帮助某人",
+              "English Corner 英语角"
             ]
           }
         }
       ],
       "handout": {
-        "title": "作文《给结对伙伴 Peter 的信》· 审题与范文讲义",
+        "title": "作文 · 依导图给结对伙伴 Peter 写欢迎信",
         "corePoints": [
-          "审题要点：文体是书信（Dear Peter, ... Yours, Li Hua），开头“Welcome to our school. I'm Li Hua.”和结尾“I hope you will enjoy your life in China.”已经给出；用第一人称，以一般现在时为主；文中不得出现真实的人名、校名。",
-          "导图五个要点一个都不能漏：年龄 13 岁、班级七年级 2 班、爱好、好朋友、最喜欢的校园活动。",
-          "结构：第 1 段接在 I'm Li Hua. 后面写个人信息（年龄、班级、爱好、好朋友）；第 2 段写校园生活，重点写最喜欢的活动和理由；最后用所给的结尾句收尾。",
-          "高分句型：I'm 13 years old and I'm in Class 2, Grade 7. / I have many hobbies, such as ... / I also have a good friend named ... / we often help each other with ... / My favorite school activity is ..., because I can ... / I also love our ... club where we ...",
-          "范文亮点：Class 2, Grade 7 写法规范（班级在前、年级在后，首字母大写）；用 friendly and funny 描写朋友、用 colorful and interesting 概括校园生活；cheer for、take part in 等运动会词块让“最喜欢的活动”有具体内容。"
+          "审题：书信，开头 Welcome to our school. I'm Li Hua. 和结尾 I hope you will enjoy your life in China. 已给出；第一人称、一般现在时；100 词左右；不得出现真实的人名、校名。",
+          "导图五个小点：个人信息——年龄 13、班级七年级 2 班、爱好、好朋友；校园生活——最喜欢的活动。五点都要有对应句，“最喜欢的活动”要写得最充实。",
+          "结构：第 1 段（接 I'm Li Hua.）年龄班级 → 爱好 → 好朋友（是谁、性格、一起做什么）；第 2 段 校园生活总起 → 最喜欢的活动 → 时间和内容 → 喜欢的理由 → 邀请 Peter 参加；接给出的结尾。",
+          "范文要点句：I'm 13 years old, and I'm in Class 2, Grade 7. / I have many hobbies, such as reading and playing basketball. / My best friend is my deskmate. / My favourite school activity is the English Corner. / Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+          "得分细节：Class 2, Grade 7（先班级后年级、首字母大写）；hobbies；such as 后接 -ing；he helps（三单）；favourite 前不加 most；开头已有名字，不要再写 My name is …。"
         ],
         "vocabulary": [
-          "welcome to 欢迎来到",
+          "… years old ……岁",
           "Class 2, Grade 7 七年级 2 班",
-          "hobby 爱好",
-          "such as 例如",
-          "named 名叫……的",
-          "friendly 友好的",
-          "help each other with 在……方面互相帮助",
-          "colorful 丰富多彩的",
-          "modern 现代化的",
-          "teaching building 教学楼",
-          "sports meeting 运动会",
-          "cheer for 为……加油",
-          "take part in 参加",
-          "club 俱乐部；社团"
+          "hobby 爱好（复数 hobbies）",
+          "such as 比如",
+          "best friend 最好的朋友",
+          "deskmate 同桌",
+          "outgoing 开朗的",
+          "helpful 乐于助人的",
+          "after school 放学后",
+          "help sb. with sth. 在某方面帮助某人",
+          "school life 校园生活",
+          "favourite 最喜欢的",
+          "activity 活动",
+          "English Corner 英语角",
+          "talk with each other 互相交谈",
+          "learn a lot 学到很多"
         ],
-        "tips": "范文全文约 120 词（含所给的开头句和结尾句），与“100 词左右”的要求相当。考场上先确保导图中的五个要点都写到，再加细节；学校设施等次要内容可以压缩，把篇幅留给“最喜欢的活动”及理由。"
+        "tips": "照着导图逐项打钩：13 → Class 2, Grade 7 → hobbies → best friend → favourite activity。好朋友写“是谁 + 性格 + 一起做的事”三句，最喜欢的活动写“时间 + 内容 + 理由”。最后邀请 Peter 一起参加，再接给出的结尾。自己写的部分控制在 90–110 词。"
       },
       "translation": [
         {
           "para": 1,
           "en": "Dear Peter,",
           "zh": "亲爱的 Peter：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
@@ -5440,9 +5436,9 @@ window.JINAN_PAPERS.push({
           "zh": "欢迎来到我们学校。",
           "words": [
             {
-              "w": "welcome to",
+              "w": "welcome to …",
               "pos": "phr.",
-              "zh": "欢迎来到"
+              "zh": "欢迎来到……"
             }
           ]
         },
@@ -5454,81 +5450,103 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm 13 years old and I'm in Class 2, Grade 7.",
+          "en": "I'm 13 years old, and I'm in Class 2, Grade 7.",
           "zh": "我今年 13 岁，在七年级 2 班。",
           "words": [
             {
-              "w": "class",
-              "pos": "n.",
-              "zh": "班级"
+              "w": "… years old",
+              "pos": "phr.",
+              "zh": "……岁"
             },
             {
-              "w": "grade",
-              "pos": "n.",
-              "zh": "年级"
+              "w": "Class 2, Grade 7",
+              "pos": "phr.",
+              "zh": "七年级 2 班"
             }
           ]
         },
         {
           "para": 2,
-          "en": "I have many hobbies, such as playing basketball and reading science books.",
-          "zh": "我有很多爱好，比如打篮球和读科学书。",
+          "en": "I have many hobbies, such as reading and playing basketball.",
+          "zh": "我有很多爱好，比如读书和打篮球。",
           "words": [
             {
               "w": "hobby",
               "pos": "n.",
-              "zh": "爱好"
+              "zh": "爱好（复数 hobbies）"
             },
             {
               "w": "such as",
               "pos": "phr.",
-              "zh": "例如；比如"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I also have a good friend named Tom.",
-          "zh": "我还有一个好朋友，名叫 Tom。",
-          "words": [
-            {
-              "w": "named",
-              "pos": "adj.",
-              "zh": "名叫……的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "He is friendly and funny, and we often help each other with our lessons.",
-          "zh": "他友好又风趣，我们经常在功课上互相帮助。",
-          "words": [
-            {
-              "w": "friendly",
-              "pos": "adj.",
-              "zh": "友好的"
+              "zh": "比如；例如"
             },
             {
-              "w": "funny",
-              "pos": "adj.",
-              "zh": "有趣的；滑稽的"
-            },
-            {
-              "w": "help each other with",
+              "w": "play basketball",
               "pos": "phr.",
-              "zh": "在……方面互相帮助"
+              "zh": "打篮球"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "My best friend is my deskmate.",
+          "zh": "我最好的朋友是我的同桌。",
+          "words": [
+            {
+              "w": "best friend",
+              "pos": "phr.",
+              "zh": "最好的朋友"
             },
             {
-              "w": "lesson",
+              "w": "deskmate",
               "pos": "n.",
-              "zh": "功课；课"
+              "zh": "同桌"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He is outgoing and helpful.",
+          "zh": "他性格开朗，又乐于助人。",
+          "words": [
+            {
+              "w": "outgoing",
+              "pos": "adj.",
+              "zh": "外向的；开朗的"
+            },
+            {
+              "w": "helpful",
+              "pos": "adj.",
+              "zh": "乐于助人的；有帮助的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We often play basketball together after school, and he always helps me with my maths.",
+          "zh": "放学后我们经常一起打篮球，他还总是帮我学数学。",
+          "words": [
+            {
+              "w": "after school",
+              "pos": "phr.",
+              "zh": "放学后"
+            },
+            {
+              "w": "help sb. with sth.",
+              "pos": "phr.",
+              "zh": "在某方面帮助某人"
+            },
+            {
+              "w": "maths",
+              "pos": "n.",
+              "zh": "数学"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Our school life is really colorful and interesting.",
-          "zh": "我们的校园生活真的丰富多彩、很有趣。",
+          "en": "Our school life is busy but interesting.",
+          "zh": "我们的校园生活忙碌而有趣。",
           "words": [
             {
               "w": "school life",
@@ -5536,80 +5554,92 @@ window.JINAN_PAPERS.push({
               "zh": "校园生活"
             },
             {
-              "w": "colorful",
+              "w": "busy",
               "pos": "adj.",
-              "zh": "丰富多彩的"
+              "zh": "忙碌的"
+            },
+            {
+              "w": "interesting",
+              "pos": "adj.",
+              "zh": "有趣的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "My school has a modern library, a big teaching building and a large sports field.",
-          "zh": "我们学校有一座现代化的图书馆、一栋大教学楼和一个大运动场。",
+          "en": "My favourite school activity is the English Corner.",
+          "zh": "我最喜欢的校园活动是英语角。",
           "words": [
             {
-              "w": "modern",
-              "pos": "adj.",
-              "zh": "现代化的"
-            },
-            {
-              "w": "teaching building",
-              "pos": "phr.",
-              "zh": "教学楼"
-            },
-            {
-              "w": "sports field",
-              "pos": "phr.",
-              "zh": "运动场；体育场"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "My favorite school activity is the autumn sports meeting, because I can cheer for my classmates and take part in running races.",
-          "zh": "我最喜欢的校园活动是秋季运动会，因为我可以为同学们加油，还能参加赛跑比赛。",
-          "words": [
-            {
-              "w": "favorite",
+              "w": "favourite",
               "pos": "adj.",
               "zh": "最喜欢的"
             },
             {
-              "w": "autumn",
+              "w": "activity",
               "pos": "n.",
-              "zh": "秋天"
+              "zh": "活动"
             },
             {
-              "w": "cheer for",
+              "w": "English Corner",
               "pos": "phr.",
-              "zh": "为……加油"
-            },
-            {
-              "w": "take part in",
-              "pos": "phr.",
-              "zh": "参加"
-            },
-            {
-              "w": "race",
-              "pos": "n.",
-              "zh": "赛跑；比赛"
+              "zh": "英语角"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I also love our English club where we sing songs and share stories.",
-          "zh": "我也很喜欢我们的英语俱乐部，我们在那里唱歌、分享故事。",
+          "en": "Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+          "zh": "每周五下午，我们唱英文歌、做游戏，还用英语互相交谈。",
           "words": [
             {
-              "w": "club",
+              "w": "afternoon",
               "pos": "n.",
-              "zh": "俱乐部；社团"
+              "zh": "下午"
             },
             {
-              "w": "share",
+              "w": "talk with sb.",
+              "pos": "phr.",
+              "zh": "和某人交谈"
+            },
+            {
+              "w": "each other",
+              "pos": "phr.",
+              "zh": "互相"
+            },
+            {
+              "w": "in English",
+              "pos": "phr.",
+              "zh": "用英语"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It's really fun, and I can learn a lot there.",
+          "zh": "英语角真的很好玩，我在那儿能学到很多东西。",
+          "words": [
+            {
+              "w": "fun",
+              "pos": "adj.",
+              "zh": "有趣的；好玩的"
+            },
+            {
+              "w": "learn a lot",
+              "pos": "phr.",
+              "zh": "学到很多"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You can come and join us!",
+          "zh": "你也可以来参加！",
+          "words": [
+            {
+              "w": "join",
               "pos": "v.",
-              "zh": "分享"
+              "zh": "加入；参加"
             }
           ]
         },
@@ -5619,9 +5649,19 @@ window.JINAN_PAPERS.push({
           "zh": "希望你在中国生活愉快。",
           "words": [
             {
+              "w": "hope",
+              "pos": "v.",
+              "zh": "希望"
+            },
+            {
               "w": "enjoy",
               "pos": "v.",
               "zh": "享受；喜爱"
+            },
+            {
+              "w": "life",
+              "pos": "n.",
+              "zh": "生活"
             }
           ]
         },
@@ -5637,7 +5677,367 @@ window.JINAN_PAPERS.push({
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 书信（依导图写欢迎信）：本质是“个人信息四项 + 校园生活（最喜欢的活动）”，装在书信格式里",
+          "audience": "英国友好学校的结对伙伴 Peter——他即将来我校交流，出发前想先了解你和你的校园生活",
+          "person": "第一人称（I / my / we / our）介绍自己和学校；介绍好朋友用第三人称单数 he；对 Peter 说话用 you",
+          "tense": "全文以一般现在时为主：个人信息、爱好、平时的活动都是现在的情况和习惯（am, have, is, play, helps, sing, talk）；给出的结尾 I hope you will enjoy … 用 will 表示将来",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。题目没有写明给出的部分是否计入，按书信作文的惯例，印好的称呼、开头两句、结尾句和落款不计入：本文自己写的部分 94 词（连同给出的部分全文 115 词）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Peter,",
+            "Welcome to our school. I'm Li Hua.",
+            "I hope you will enjoy your life in China.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "个人信息 · 年龄：13 岁",
+              "quote": "I'm 13 years old"
+            },
+            {
+              "point": "个人信息 · 班级：七年级 2 班",
+              "quote": "I'm in Class 2, Grade 7."
+            },
+            {
+              "point": "个人信息 · 爱好",
+              "quote": "I have many hobbies, such as reading and playing basketball."
+            },
+            {
+              "point": "个人信息 · 好朋友（是谁、性格、一起做什么）",
+              "quote": [
+                "My best friend is my deskmate.",
+                "He is outgoing and helpful.",
+                "We often play basketball together after school, and he always helps me with my maths."
+              ]
+            },
+            {
+              "point": "校园生活 · 总体印象（引出下文）",
+              "quote": "Our school life is busy but interesting."
+            },
+            {
+              "point": "校园生活 · 最喜欢的活动（是什么、做什么、为什么喜欢）",
+              "quote": [
+                "My favourite school activity is the English Corner.",
+                "Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+                "It's really fun, and I can learn a lot there."
+              ]
+            },
+            {
+              "point": "邀请 Peter 参加，衔接给出的结尾",
+              "quote": "You can come and join us!"
+            }
+          ],
+          "notes": [
+            "导图有两大分支、五个小点：个人信息（年龄 13、班级七年级 2 班、爱好、好朋友）+ 校园生活（最喜欢的活动）。五个小点都要有对应的句子，“好朋友……”后面的省略号提示可以展开写。",
+            "年龄和班级是导图给定的信息，必须照写：13 years old；Class 2, Grade 7——英语先说班级、后说年级，Class 和 Grade 首字母大写。",
+            "“最喜欢的活动”是校园生活分支唯一的要点，篇幅应该最多：说清是什么活动、什么时候、做什么、为什么喜欢。",
+            "开头 Welcome to our school. I'm Li Hua. 和结尾 I hope you will enjoy your life in China. 已给出：开头后面直接接年龄，不要再写 My name is Li Hua；结尾前可以邀请 Peter 一起参加活动，自然过渡到祝愿。",
+            "不得出现真实的人名、校名：介绍好朋友可以不写名字（my best friend / my deskmate），学校就说 our school。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 个人信息（开头两句已给出，自己写 5 句）",
+            "content": "年龄 + 班级（一句）→ 爱好 → 好朋友是谁 → 好朋友的性格 → 我们一起做什么。",
+            "purpose": "把导图“个人信息”分支的四个小点按顺序写完；好朋友写三句，把“……”展开。"
+          },
+          {
+            "part": "第 2 段 · 校园生活（5 句）",
+            "content": "总说校园生活 → 最喜欢的活动是英语角 → 每周五下午做什么 → 为什么喜欢 → 邀请 Peter 参加。",
+            "purpose": "先总后分，重点写“最喜欢的活动”；英语角和来自英国的 Peter 关系最密切，邀请他参加顺理成章。"
+          },
+          {
+            "part": "第 3 段 · 结尾（已给出）",
+            "content": "I hope you will enjoy your life in China. 和落款 Yours, / Li Hua 照抄。",
+            "purpose": "书信格式完整，祝愿接在邀请后面很自然。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接在 I'm Li Hua. 后面：年龄和班级一句写完",
+            "detail": "开头已经给出 Welcome to our school. I'm Li Hua.，名字介绍过了，下一句直接写导图上的两项硬信息：I'm 13 years old, and I'm in Class 2, Grade 7.。“13 岁”是 13 years old；“在七年级 2 班”要说 in Class 2, Grade 7——英语先说班级、后说年级，Class 和 Grade 首字母大写，中间用逗号。用 and 把两个分句连成一句，读起来不零碎。",
+            "write": "I'm 13 years old, and I'm in Class 2, Grade 7.",
+            "why": "导图给定的两个数字信息一个不错——这是阅卷时最先核对的两个点。"
+          },
+          {
+            "title": "爱好：先总说，再用 such as 举例",
+            "detail": "导图只写了“爱好”，具体写什么由你定。先总说再举例：I have many hobbies, such as reading and playing basketball.——hobby 的复数是 hobbies（辅音字母 + y 结尾，变 y 为 i 加 es）；such as 用来列举，后面的例子是动作时用 -ing 形式（reading, playing basketball）。打篮球这个爱好，下一部分写好朋友时还会用到。",
+            "write": "I have many hobbies, such as reading and playing basketball.",
+            "why": "such as 让爱好具体；篮球为后面“和好朋友一起打篮球”埋下伏笔。"
+          },
+          {
+            "title": "好朋友：是谁 → 什么性格 → 一起做什么",
+            "detail": "导图写的是“好朋友……”，省略号提示可以展开。第一句说是谁：My best friend is my deskmate.——不用写真实姓名，用“同桌”交代身份最自然。第二句写性格：He is outgoing and helpful.（开朗又乐于助人）。第三句用具体的事证明：We often play basketball together after school, and he always helps me with my maths.——play basketball together 接上前面的爱好；help sb. with sth.（在某方面帮助某人）正好印证了 helpful；主语 he 是三单，helps 加 -s；often、always 都放在实义动词前。",
+            "write": [
+              "My best friend is my deskmate.",
+              "He is outgoing and helpful.",
+              "We often play basketball together after school, and he always helps me with my maths."
+            ],
+            "why": "“身份 → 性格 → 事例”三句一组，好朋友的形象立了起来，也避开了真实姓名。"
+          },
+          {
+            "title": "校园生活：先总说一句，再点出最喜欢的活动",
+            "detail": "第二段写导图的另一个分支“校园生活”。先用一句总起：Our school life is busy but interesting.（忙碌而有趣），but 连接两个意思相对的形容词。紧接着点出要点：My favourite school activity is the English Corner.——favourite 意思就是“最喜欢的”，本身已含最高级，前面不能再加 most。选英语角，是因为 Peter 来自英国，这个活动和他关系最密切。",
+            "write": [
+              "Our school life is busy but interesting.",
+              "My favourite school activity is the English Corner."
+            ],
+            "why": "总起句给出整体印象，主题句直接回答导图的“最喜欢的活动”，阅卷老师一眼就能找到要点。"
+          },
+          {
+            "title": "展开活动：什么时候、做什么、为什么喜欢",
+            "detail": "只说“最喜欢英语角”太单薄，要把活动写具体。时间 + 内容：Every Friday afternoon, we sing English songs, play games and talk with each other in English.——三个动词短语并列，前两个用逗号隔开，最后一个前加 and；talk with each other（互相交谈），in English（用英语）。再说为什么喜欢：It's really fun, and I can learn a lot there.——fun（好玩）和 learn a lot（学到很多）两个理由一句说完。",
+            "write": [
+              "Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+              "It's really fun, and I can learn a lot there."
+            ],
+            "why": "时间、内容、理由三方面写足，“最喜欢的活动”成为全文最充实的部分，正是题目说的“适当增加细节，使行文连贯”。"
+          },
+          {
+            "title": "邀请 Peter，接上给出的结尾",
+            "detail": "这封信是写给即将来交流的 Peter 的，最后发出邀请：You can come and join us!（你也可以来参加！）——come and join 两个动词用 and 连接。这句话一说，后面接给出的结尾 I hope you will enjoy your life in China. 就非常顺：先邀请，再祝愿。",
+            "write": "You can come and join us!",
+            "why": "回应“欢迎信”的写作目的，让结尾的祝愿有了着落，全文首尾呼应。"
+          },
+          {
+            "title": "自查：导图五点 + 细节 + 字数",
+            "detail": "① 导图五个小点逐一打钩：13 years old、Class 2, Grade 7、hobbies、best friend、favourite school activity；② Class 2, Grade 7 的顺序和大小写；③ hobbies 的拼写，such as 后面用 -ing；④ he helps 的三单；⑤ favourite 前不加 most；⑥ 自己写的部分 94 词，在 90–110 词之间；⑦ 没有出现真实的人名、校名。",
+            "why": "导图作文的得分关键是“点点落实”，自查时按导图逐项核对最可靠。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖导图所有要点；语言准确，有一定变化；行文连贯；格式规范，达到写作目的。本题满分 25 分，对照下面几条，本文全部做到。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "导图五个小点全部有对应句：年龄（I'm 13 years old）、班级（Class 2, Grade 7）、爱好（such as reading and playing basketball）、好朋友（My best friend is my deskmate. 及性格、事例两句）、最喜欢的活动（the English Corner，并写出时间、内容和喜欢的理由）。结尾邀请 Peter 参加，切合“欢迎信”的目的。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误，全部是七年级所学结构，又有变化：such as 举例、help sb. with sth.、talk with each other、but 连接的对比、and 连接的并列句；三个动词短语并列（sing English songs, play games and talk …）；频度副词 often / always 位置准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "两段正文分别对应导图两大分支：第 1 段按“年龄班级 → 爱好 → 好朋友”写个人信息，第 2 段按“总体印象 → 最喜欢的活动 → 具体内容 → 理由 → 邀请”写校园生活。爱好里的篮球和好朋友一起打篮球相呼应，英语角和来自英国的 Peter 相呼应，衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "书信格式与题目一致：称呼、给出的开头两句和结尾句原样保留，落款 Yours, / Li Hua；对远道而来的伙伴语气热情友好。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "自己写的部分 94 词，符合“100 词左右”（给出的称呼、开头、结尾和落款按惯例不计入，全部算上 115 词）；好朋友用 my best friend / my deskmate 称呼，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm in Grade 7, Class 2.",
+            "right": "I'm in Class 2, Grade 7.",
+            "why": "英语表达班级和年级时先说班级、后说年级，Class 和 Grade 首字母大写。"
+          },
+          {
+            "wrong": "I have many hobbys, such as read and play basketball.",
+            "right": "I have many hobbies, such as reading and playing basketball.",
+            "why": "hobby 的复数是 hobbies；such as 后面列举动作要用 -ing 形式。"
+          },
+          {
+            "wrong": "My most favourite school activity is the English Corner.",
+            "right": "My favourite school activity is the English Corner.",
+            "why": "favourite 本身就是“最喜欢的”，前面不能再加 most。"
+          },
+          {
+            "wrong": "Welcome to our school. I'm Li Hua. My name is Li Hua and I'm 13.",
+            "right": "Welcome to our school. I'm Li Hua. I'm 13 years old, and I'm in Class 2, Grade 7.",
+            "why": "给出的开头已经介绍了名字，不要重复；直接接导图上的年龄和班级。"
+          },
+          {
+            "wrong": "He help me with my maths.",
+            "right": "He always helps me with my maths.",
+            "why": "主语 He 是三单，helps 加 -s；help sb. with sth. 表示“在某方面帮助某人”。"
+          },
+          {
+            "wrong": "My best friend is Wang Lei. We study at Huaxin Middle School.",
+            "right": "My best friend is my deskmate.",
+            "why": "题目要求不得出现真实的人名、校名；用 my best friend / my deskmate 交代身份即可。"
+          },
+          {
+            "wrong": "My favourite school activity is the English Corner.（写完这一句就结束）",
+            "right": "再写出时间、内容和喜欢的理由：Every Friday afternoon, we … It's really fun, and …",
+            "why": "“校园生活”分支只有这一个要点，只写一句内容单薄，难进第一档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "… years old",
+            "pos": "phr.",
+            "zh": "……岁",
+            "inEssay": "I'm 13 years old",
+            "inEssayZh": "我今年 13 岁"
+          },
+          {
+            "w": "Class 2, Grade 7",
+            "pos": "phr.",
+            "zh": "七年级 2 班",
+            "note": "先班级后年级，首字母大写",
+            "inEssay": "I'm in Class 2, Grade 7.",
+            "inEssayZh": "我在七年级 2 班。"
+          },
+          {
+            "w": "hobby",
+            "pos": "n.",
+            "zh": "爱好",
+            "note": "复数 hobbies",
+            "inEssay": "I have many hobbies",
+            "inEssayZh": "我有很多爱好"
+          },
+          {
+            "w": "such as",
+            "pos": "phr.",
+            "zh": "比如；例如",
+            "note": "用来列举，后接名词或 -ing",
+            "inEssay": "such as reading and playing basketball",
+            "inEssayZh": "比如读书和打篮球"
+          },
+          {
+            "w": "best friend",
+            "pos": "phr.",
+            "zh": "最好的朋友",
+            "inEssay": "My best friend is my deskmate.",
+            "inEssayZh": "我最好的朋友是我的同桌。"
+          },
+          {
+            "w": "deskmate",
+            "pos": "n.",
+            "zh": "同桌",
+            "inEssay": "my deskmate",
+            "inEssayZh": "我的同桌"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的；开朗的",
+            "inEssay": "He is outgoing",
+            "inEssayZh": "他性格开朗"
+          },
+          {
+            "w": "helpful",
+            "pos": "adj.",
+            "zh": "乐于助人的；有帮助的",
+            "inEssay": "outgoing and helpful",
+            "inEssayZh": "开朗又乐于助人"
+          },
+          {
+            "w": "after school",
+            "pos": "phr.",
+            "zh": "放学后",
+            "inEssay": "play basketball together after school",
+            "inEssayZh": "放学后一起打篮球"
+          },
+          {
+            "w": "help sb. with sth.",
+            "pos": "phr.",
+            "zh": "在某方面帮助某人",
+            "note": "= help sb. (to) do sth.",
+            "inEssay": "he always helps me with my maths",
+            "inEssayZh": "他总是帮我学数学"
+          },
+          {
+            "w": "school life",
+            "pos": "phr.",
+            "zh": "校园生活",
+            "inEssay": "Our school life is busy but interesting.",
+            "inEssayZh": "我们的校园生活忙碌而有趣。"
+          },
+          {
+            "w": "favourite",
+            "pos": "adj.",
+            "zh": "最喜欢的",
+            "note": "美式拼写 favorite；前面不加 most",
+            "inEssay": "My favourite school activity",
+            "inEssayZh": "我最喜欢的校园活动"
+          },
+          {
+            "w": "activity",
+            "pos": "n.",
+            "zh": "活动",
+            "note": "复数 activities",
+            "inEssay": "school activity",
+            "inEssayZh": "校园活动"
+          },
+          {
+            "w": "English Corner",
+            "pos": "phr.",
+            "zh": "英语角",
+            "inEssay": "the English Corner",
+            "inEssayZh": "英语角"
+          },
+          {
+            "w": "talk with each other",
+            "pos": "phr.",
+            "zh": "互相交谈",
+            "inEssay": "talk with each other in English",
+            "inEssayZh": "用英语互相交谈"
+          },
+          {
+            "w": "learn a lot",
+            "pos": "phr.",
+            "zh": "学到很多",
+            "inEssay": "I can learn a lot there",
+            "inEssayZh": "我在那儿能学到很多东西"
+          },
+          {
+            "w": "come and join",
+            "pos": "phr.",
+            "zh": "来参加；来加入",
+            "inEssay": "You can come and join us!",
+            "inEssayZh": "你也可以来参加！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm 13 years old, and I'm in Class 2, Grade 7.",
+            "zh": "我今年 13 岁，在七年级 2 班。",
+            "pattern": "I'm + 年龄 + years old, and I'm in Class + 数字, Grade + 数字.",
+            "note": "个人信息一句写完。迁移：I'm 12 years old, and I'm in Class 5, Grade 7."
+          },
+          {
+            "en": "I have many hobbies, such as reading and playing basketball.",
+            "zh": "我有很多爱好，比如读书和打篮球。",
+            "pattern": "I have many …, such as A and B.",
+            "note": "先总说再举例。迁移：There are many clubs in our school, such as the music club and the art club."
+          },
+          {
+            "en": "We often play basketball together after school, and he always helps me with my maths.",
+            "zh": "放学后我们经常一起打篮球，他还总是帮我学数学。",
+            "pattern": "We often do … together, and he always helps me with …",
+            "note": "用具体的事写朋友，比只写性格词更生动。迁移：We often go to the library together, and she always helps me with my English."
+          },
+          {
+            "en": "Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+            "zh": "每周五下午，我们唱英文歌、做游戏，还用英语互相交谈。",
+            "pattern": "时间, we do A, do B and do C.",
+            "note": "三个动作并列，把活动写具体。迁移：On Sundays, we clean the room, cook dinner and watch TV together."
+          },
+          {
+            "en": "It's really fun, and I can learn a lot there.",
+            "zh": "英语角真的很好玩，我在那儿能学到很多东西。",
+            "pattern": "It's really fun, and I can …",
+            "note": "一句说出喜欢的两个理由。迁移：The music club is really fun, and I can sing with my friends there."
+          }
+        ],
+        "officialNote": "原参考范文自己写的部分 103 词，连同给出的部分全文 124 词，比“100 词左右”明显偏长；文中 our English club where we sing songs and share stories（关系副词 where 引导的定语从句）、a good friend named Tom（过去分词作定语）超出七年级所学，还用一句介绍图书馆、教学楼和操场，这不在导图要点之内。本范文严格按导图五个小点写，全部用七年级所学句型，自己写的部分 94 词（全文 115 词）。",
+        "wordCount": "正文 94 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Dear Peter,\n    Welcome to our school. I'm Li Hua. I'm 13 years old, and I'm in Class 2, Grade 7. I have many hobbies, such as reading and playing basketball. My best friend is my deskmate. He is outgoing and helpful. We often play basketball together after school, and he always helps me with my maths.\n    Our school life is busy but interesting. My favourite school activity is the English Corner. Every Friday afternoon, we sing English songs, play games and talk with each other in English. It's really fun, and I can learn a lot there. You can come and join us!\n    I hope you will enjoy your life in China.\nYours,\nLi Hua"
     }
   ],
   "summary": "2026年11月济南市历下区七年级上学期期中英语真题：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

@@ -6186,7 +6186,379 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 围绕 Stay Positive 主题向学校英文报投稿，词数 100 左右",
       "passage": "2026 年 5 月是全国学生心理健康宣传月，主题为“培育学生积极心理品质，全面推进健康学校建设”，倡导青少年学会调节情绪、保持乐观心态。假定你是李华，学校英语社团围绕 Stay Positive 主题开展交流活动，请你结合自身经历，写一篇短文，向学校英文报投稿。\n内容包括：\n1. 阐述积极心态对青少年成长的重要性；\n2. 讲述一段曾经让你产生负面情绪的生活经历；\n3. 介绍一至两种你常用的情绪调节方式（如运动、阅读、听音乐等）。\n注意：\n1. 词数 100 左右；\n2. 可适当加入细节，使内容充实、行文连贯；\n3. 不得出现真实姓名、校名等相关信息。",
-      "modelEssay": "Stay Positive\n\nKeeping a positive attitude is very important for teenagers. It not only helps us stay healthy in mind, but also gives us the courage to overcome difficulties in study and daily life.\n\nLast term, I failed an important math exam even though I had studied hard. I felt really upset and even doubted myself for several days. Luckily, I decided to cheer myself up instead of giving in to sadness.\n\nWhenever negative feelings come, I usually go jogging in the park or listen to relaxing music. Running clears my mind and brings back my energy, while music calms my heart. By managing our emotions wisely, we can always smile at life and grow stronger.",
+      "modelEssay": "Stay Positive\n    A positive attitude is important for teenagers' growth. It helps us face difficulties bravely and keeps us healthy and happy.\n    Last term, I failed an important math test. I felt so upset that I didn't want to talk to anyone. I even began to doubt myself.\n    Luckily, I have two ways to cheer myself up. First, I often go running, because sports help me forget my worries. Second, I listen to light music, which calms me down quickly. They worked that time, too. Soon I felt better and went over my mistakes.\n    If we stay positive, we will grow stronger. Let's smile at life every day!",
+      "writingGuide": {
+        "task": {
+          "genre": "议论 + 记叙（校报投稿短文）：本质是“讲道理（积极心态为什么重要）+ 讲自己的一次经历 + 介绍自己常用的调节方法”",
+          "audience": "学校英文报的读者——全校同学。文章要让同龄人觉得真实、有用，读完愿意学着调节情绪",
+          "person": "第一人称：讲道理时用 we / us（代表青少年），讲经历和方法时用 I / me",
+          "tense": "讲道理用一般现在时（is, helps, keeps）；讲那次经历用一般过去时（failed, felt, didn't want, began）；介绍“常用的”调节方式用一般现在时加频度副词（I often go running, I listen to …）；回到那次经历的结果又用一般过去时（They worked that time, Soon I felt better）；结尾的号召用 if 条件句 + 将来时和 Let's",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。原题没有给出标题和开头；范文以主题 Stay Positive 作标题，标题的 2 个词也计入：全文 108 词；不算标题，正文 106 词，两种算法都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "要点 1 · 积极心态对青少年成长的重要性",
+              "quote": [
+                "A positive attitude is important for teenagers' growth.",
+                "It helps us face difficulties bravely and keeps us healthy and happy."
+              ]
+            },
+            {
+              "point": "要点 2 · 一段让我产生负面情绪的经历（数学测验不及格 → 难过、不想说话、怀疑自己）",
+              "quote": [
+                "Last term, I failed an important math test.",
+                "I felt so upset that I didn't want to talk to anyone.",
+                "I even began to doubt myself."
+              ]
+            },
+            {
+              "point": "要点 3 · 常用的情绪调节方式 ①：跑步（运动）",
+              "quote": [
+                "Luckily, I have two ways to cheer myself up.",
+                "First, I often go running, because sports help me forget my worries."
+              ]
+            },
+            {
+              "point": "要点 3 · 常用的情绪调节方式 ②：听轻音乐",
+              "quote": "Second, I listen to light music, which calms me down quickly."
+            },
+            {
+              "point": "适当加入细节：方法在那次经历中也起了作用，我走出了负面情绪",
+              "quote": [
+                "They worked that time, too.",
+                "Soon I felt better and went over my mistakes."
+              ]
+            },
+            {
+              "point": "结尾：点题并号召大家保持积极",
+              "quote": [
+                "If we stay positive, we will grow stronger.",
+                "Let's smile at life every day!"
+              ]
+            }
+          ],
+          "notes": [
+            "三个要点的顺序就是文章的顺序：先讲道理（重要性），再讲经历（负面情绪），最后讲方法（调节方式）。",
+            "要点 2 的重点是“负面情绪”：不只写发生了什么（failed a math test），还要写出当时的情绪和表现（upset、不想说话、怀疑自己），否则要点不充分。",
+            "要点 3 是“你常用的”方式，用一般现在时 + often / usually 写习惯；题目举例“运动、阅读、听音乐”，选一至两种即可，每种都要写出它为什么有用。",
+            "全文有两种时态交替：道理和习惯用一般现在时，那次经历用一般过去时。切换时要有时间标志（Last term, that time），读者才不会乱。",
+            "假定你是李华，但这是向校报投稿的短文，不是书信，不需要称呼和落款；文中不得出现真实姓名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题",
+            "content": "Stay Positive（直接用活动主题作标题）。",
+            "purpose": "一眼扣题；投稿短文有标题更规范。"
+          },
+          {
+            "part": "第 1 段 · 要点 1：重要性（2 句，约 20 词）",
+            "content": "观点句（A positive attitude is important for teenagers' growth.）→ 两个理由（勇敢面对困难；保持健康快乐）。",
+            "purpose": "开门见山亮出观点，完成要点 1。"
+          },
+          {
+            "part": "第 2 段 · 要点 2：负面情绪的经历（3 句，约 26 词）",
+            "content": "事件（数学测验不及格）→ 情绪（so upset that …）→ 更深的表现（even began to doubt myself）。",
+            "purpose": "用一般过去时讲一次真实的经历，把负面情绪写具体。"
+          },
+          {
+            "part": "第 3 段 · 要点 3：调节方式（5 句，约 45 词）",
+            "content": "总起（two ways to cheer myself up）→ 方法 ① 跑步 + 理由 → 方法 ② 轻音乐 + 效果 → 回到那次经历：方法奏效、走出低谷。",
+            "purpose": "完成要点 3，并让第 2 段的经历有一个结果，三段连成一个整体。"
+          },
+          {
+            "part": "第 4 段 · 结尾（2 句，约 14 词）",
+            "content": "If we stay positive, we will grow stronger. → Let's smile at life every day!",
+            "purpose": "回扣主题 Stay Positive 和第 1 段的“成长”，向读者发出号召。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "定标题，开门见山写出观点：积极心态很重要",
+            "detail": "用活动主题 Stay Positive 作标题。第一段完成要点 1，先给观点：A positive attitude is important for teenagers' growth.——直接用题目里的“对青少年成长的重要性”，teenagers' 是复数名词的所有格，撇号在 s 后面。观点后面紧跟理由，否则只是一句口号。",
+            "write": [
+              "Stay Positive",
+              "A positive attitude is important for teenagers' growth."
+            ],
+            "why": "观点句与题目要点 1 一一对应，阅卷老师一眼就能找到；标题扣题。"
+          },
+          {
+            "title": "用一句话给出两个理由：help sb. do + keep sb. + adj.",
+            "detail": "理由写“积极心态能为我们做什么”：It helps us face difficulties bravely（帮助我们勇敢地面对困难——help sb. do sth.，do 用原形；bravely 修饰 face）and keeps us healthy and happy（让我们保持健康快乐——keep sb. + 形容词）。两个谓语 helps、keeps 并列，都加 -s，因为主语 It 指 a positive attitude。",
+            "write": "It helps us face difficulties bravely and keeps us healthy and happy.",
+            "why": "一句话两个理由，既充实又不啰嗦；help sb. do、keep sb. + adj. 都是八年级高频结构。"
+          },
+          {
+            "title": "要点 2：讲经历，把负面情绪写具体",
+            "detail": "换成一般过去时，用 Last term 点明时间。先写事件：I failed an important math test.（fail 作及物动词，“考试不及格”）。再写情绪：I felt so upset that I didn't want to talk to anyone.——so + 形容词 + that 从句，表示“难过到……的程度”，比 I was very sad. 具体得多。最后用 even 加深一层：I even began to doubt myself.（我甚至开始怀疑自己）。三句由事件到情绪、再到内心，层层递进。",
+            "write": [
+              "Last term, I failed an important math test.",
+              "I felt so upset that I didn't want to talk to anyone.",
+              "I even began to doubt myself."
+            ],
+            "why": "负面情绪写得具体可感，要点 2 充分；so … that … 结果状语从句是本学段的重点句型。"
+          },
+          {
+            "title": "要点 3：总起句 + 方法 ① 跑步",
+            "detail": "用 Luckily 一词完成情绪的转折，再写总起句 I have two ways to cheer myself up.——回到一般现在时，因为介绍的是“常用的”方法；cheer oneself up 意思是“让自己振作起来”。方法 ①：First, I often go running（often 表示经常这样做），because sports help me forget my worries.——because 说明这个方法为什么有用。",
+            "write": [
+              "Luckily, I have two ways to cheer myself up.",
+              "First, I often go running, because sports help me forget my worries."
+            ],
+            "why": "总起句让段落结构一目了然；方法后面紧跟理由，不是简单罗列。"
+          },
+          {
+            "title": "方法 ②：听轻音乐，用定语从句写效果",
+            "detail": "Second, I listen to light music, which calms me down quickly.——which 引导非限制性定语从句，指代前面的 light music，补充说明它的效果；calm sb. down 是“使某人平静下来”，代词 me 放在中间。题目举的例子里有“听音乐”，直接选用最稳妥。",
+            "write": "Second, I listen to light music, which calms me down quickly.",
+            "why": "第二种方法也写出了效果；which 定语从句让句子更紧凑，是语言上的亮点。"
+          },
+          {
+            "title": "回到那次经历：方法奏效，走出负面情绪",
+            "detail": "题目要求“适当加入细节，使内容充实、行文连贯”。介绍完方法，用两句把它和第 2 段的经历连起来：They worked that time, too.（那一次它们也奏效了——work 在这里是“起作用”；that time 是时间标志，提示时态切回一般过去时）。Soon I felt better and went over my mistakes.（很快我就好多了，还认真分析了错题——go over 意为“仔细检查、复习”）。这样经历有了结局，也说明积极心态让人“面对困难”，呼应第 1 段。",
+            "write": [
+              "They worked that time, too.",
+              "Soon I felt better and went over my mistakes."
+            ],
+            "why": "经历有始有终，三个要点连成一个完整的故事；时间标志让时态切换清清楚楚。"
+          },
+          {
+            "title": "结尾：点题 + 号召",
+            "detail": "用 if 条件句收束道理：If we stay positive, we will grow stronger.——if 从句用一般现在时，主句用一般将来时（主将从现）；stay positive 回扣标题，grow stronger 回扣第 1 段的 growth。最后用 Let's smile at life every day! 向读者发出号召，校报文章以积极的口吻结尾。",
+            "write": [
+              "If we stay positive, we will grow stronger.",
+              "Let's smile at life every day!"
+            ],
+            "why": "首尾呼应、点明主题；if 条件句“主将从现”用得准确，号召句让文章有感染力。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 要点：重要性（两个理由）、负面情绪经历（事件 + 情绪）、调节方式（两种，各有理由或效果）都写到了；② 时态：道理和习惯用一般现在时，经历用一般过去时，切换处有 Last term、that time；③ 细节：teenagers' 的撇号、help sb. do、calm me down、fail 的用法；④ 词数：全文 108 词（不算标题 106 词），在 90–110 词之间；⑤ 规范：没有称呼和落款，没有真实姓名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 字数够，自查把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有要点；语法结构和词汇准确、恰当；上下文连贯；完全达到写作目的。本文三个要点各成一段、语言无错误、时态切换清楚，逐条对得上。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：观点 + 两个理由（face difficulties bravely, keeps us healthy and happy）；要点 2：数学测验不及格，写出了 so upset that I didn't want to talk to anyone 和 even began to doubt myself 两层负面情绪；要点 3：跑步、听轻音乐两种常用方式，各带理由或效果。还加了“方法奏效、走出低谷”的细节，内容充实。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。help sb. do、keep sb. + adj.、so … that …、begin to do、because 原因状语从句、which 非限制性定语从句、calm sb. down、go over、if 条件句（主将从现）、Let's do 都用得自然，符合八年级水平又有亮点。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段：观点 → 经历 → 方法 → 号召。Luckily 完成情绪转折，First / Second 列方法，They worked that time, too. 把方法和经历连起来；结尾 stay positive、grow stronger 回扣标题和第 1 段。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "校报投稿短文：有标题，不用称呼和落款；讲道理简短有力，讲经历真诚，结尾号召积极向上，适合同龄读者。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 108 词（不算标题 106 词），符合“100 词左右”；文中没有真实姓名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "A positive attitude is important for teenager's growth.",
+            "right": "A positive attitude is important for teenagers' growth.",
+            "why": "“青少年们的”是复数名词所有格，撇号放在 s 后面：teenagers'。"
+          },
+          {
+            "wrong": "It helps us to face difficulties brave and keep us healthy.",
+            "right": "It helps us face difficulties bravely and keeps us healthy and happy.",
+            "why": "修饰动词 face 用副词 bravely；keeps 与 helps 并列，主语是 It，都要加 -s。"
+          },
+          {
+            "wrong": "Last term, I don't pass an important math test. I feel very sad.",
+            "right": "Last term, I failed an important math test. I felt so upset that I didn't want to talk to anyone.",
+            "why": "Last term 是过去时间，讲经历用一般过去时；用 so … that … 把情绪写具体，比 very sad 更充分。"
+          },
+          {
+            "wrong": "Second, I listen to light music, it calms me down quickly.",
+            "right": "Second, I listen to light music, which calms me down quickly.",
+            "why": "两个完整句子不能只用逗号连接；用 which 引导定语从句，或者改成 and it calms me down。"
+          },
+          {
+            "wrong": "If we will stay positive, we will grow stronger.",
+            "right": "If we stay positive, we will grow stronger.",
+            "why": "if 条件句“主将从现”：从句用一般现在时，主句用一般将来时。"
+          },
+          {
+            "wrong": "Dear editor, … Yours, Li Hua",
+            "right": "直接用标题 Stay Positive 开始正文，不写称呼和落款",
+            "why": "这是向校报投稿的短文，不是书信；加上书信格式反而文体不符，还白白占用字数。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "stay positive",
+            "pos": "phr.",
+            "zh": "保持积极乐观",
+            "inEssay": "If we stay positive",
+            "inEssayZh": "如果我们保持积极"
+          },
+          {
+            "w": "attitude",
+            "pos": "n.",
+            "zh": "态度；心态",
+            "note": "a positive attitude 积极的心态",
+            "inEssay": "A positive attitude is important",
+            "inEssayZh": "积极的心态很重要"
+          },
+          {
+            "w": "teenager",
+            "pos": "n.",
+            "zh": "青少年",
+            "note": "复数所有格 teenagers'",
+            "inEssay": "teenagers' growth",
+            "inEssayZh": "青少年的成长"
+          },
+          {
+            "w": "face difficulties",
+            "pos": "phr.",
+            "zh": "面对困难",
+            "inEssay": "It helps us face difficulties bravely",
+            "inEssayZh": "它帮助我们勇敢地面对困难"
+          },
+          {
+            "w": "keep sb. + adj.",
+            "pos": "phr.",
+            "zh": "使某人保持某种状态",
+            "inEssay": "keeps us healthy and happy",
+            "inEssayZh": "让我们保持健康快乐"
+          },
+          {
+            "w": "fail",
+            "pos": "v.",
+            "zh": "（考试）不及格；失败",
+            "note": "fail a test = not pass a test；failure n. 失败",
+            "inEssay": "I failed an important math test",
+            "inEssayZh": "我一次重要的数学测验没及格"
+          },
+          {
+            "w": "so ... that ...",
+            "pos": "phr.",
+            "zh": "如此……以至于……",
+            "inEssay": "I felt so upset that I didn't want to talk to anyone",
+            "inEssayZh": "我难过极了，跟谁都不想说话"
+          },
+          {
+            "w": "upset",
+            "pos": "adj.",
+            "zh": "难过的；心烦的",
+            "inEssay": "so upset",
+            "inEssayZh": "非常难过"
+          },
+          {
+            "w": "doubt",
+            "pos": "v.",
+            "zh": "怀疑",
+            "inEssay": "I even began to doubt myself",
+            "inEssayZh": "我甚至开始怀疑自己"
+          },
+          {
+            "w": "luckily",
+            "pos": "adv.",
+            "zh": "幸运地",
+            "inEssay": "Luckily, I have two ways",
+            "inEssayZh": "幸运的是，我有两种方法"
+          },
+          {
+            "w": "cheer oneself up",
+            "pos": "phr.",
+            "zh": "让自己振作起来",
+            "inEssay": "to cheer myself up",
+            "inEssayZh": "让自己振作起来"
+          },
+          {
+            "w": "forget one's worries",
+            "pos": "phr.",
+            "zh": "忘掉烦恼",
+            "inEssay": "sports help me forget my worries",
+            "inEssayZh": "运动能帮我忘掉烦恼"
+          },
+          {
+            "w": "light music",
+            "pos": "phr.",
+            "zh": "轻音乐",
+            "inEssay": "I listen to light music",
+            "inEssayZh": "我听轻音乐"
+          },
+          {
+            "w": "calm sb. down",
+            "pos": "phr.",
+            "zh": "使某人平静下来",
+            "note": "代词放中间：calm me down",
+            "inEssay": "which calms me down quickly",
+            "inEssayZh": "它能让我很快平静下来"
+          },
+          {
+            "w": "work",
+            "pos": "v.",
+            "zh": "起作用；奏效",
+            "inEssay": "They worked that time, too.",
+            "inEssayZh": "那一次，这两种方法同样奏效了。"
+          },
+          {
+            "w": "go over",
+            "pos": "phr.",
+            "zh": "仔细检查；复习",
+            "inEssay": "went over my mistakes",
+            "inEssayZh": "认真分析了自己的错题"
+          },
+          {
+            "w": "smile at life",
+            "pos": "phr.",
+            "zh": "微笑面对生活",
+            "inEssay": "Let's smile at life every day!",
+            "inEssayZh": "让我们每天都微笑面对生活吧！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "It helps us face difficulties bravely and keeps us healthy and happy.",
+            "zh": "它帮助我们勇敢地面对困难，并让我们保持身心健康、快乐。",
+            "pattern": "sth. helps sb. do … and keeps sb. + adj.",
+            "note": "一句话给出两个理由，写“重要性”最省字。迁移：Reading helps us learn more and keeps us curious."
+          },
+          {
+            "en": "I felt so upset that I didn't want to talk to anyone.",
+            "zh": "我难过极了，跟谁都不想说话。",
+            "pattern": "sb. felt so + adj. that + 结果",
+            "note": "写情绪的程度比 very 更生动。迁移：I was so excited that I couldn't fall asleep."
+          },
+          {
+            "en": "First, I often go running, because sports help me forget my worries.",
+            "zh": "第一，我常常去跑步，因为运动能帮我忘掉烦恼。",
+            "pattern": "First, I often …, because …",
+            "note": "介绍方法时紧跟理由，方法才有说服力。迁移：First, I often read books, because they take me to a new world."
+          },
+          {
+            "en": "Second, I listen to light music, which calms me down quickly.",
+            "zh": "第二，我会听轻音乐，它能让我很快平静下来。",
+            "pattern": "…, which + 谓语（非限制性定语从句补充效果）",
+            "note": "which 指代前面的名词，补充说明它的作用。迁移：I keep a diary, which helps me understand my feelings."
+          },
+          {
+            "en": "If we stay positive, we will grow stronger.",
+            "zh": "如果我们保持积极，就会变得更加强大。",
+            "pattern": "If + 一般现在时, 主语 + will do（主将从现）",
+            "note": "议论文结尾点题的常用句。迁移：If we work hard, we will make our dreams come true."
+          }
+        ],
+        "officialNote": "原参考范文全文 116 词（不算标题 114 词），超出“100 词左右”的要求。本范文全文 108 词：三个要点各成一段，负面情绪写出 so upset that … 和 doubt myself 两层，调节方式写成“常用的”一般现在时，并用 They worked that time, too. 把方法和经历连起来。",
+        "wordCount": "全文 108 词"
+      },
       "translation": [
         {
           "para": 1,
@@ -6208,8 +6580,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Keeping a positive attitude is very important for teenagers.",
-          "zh": "保持积极的心态对青少年来说非常重要。",
+          "en": "A positive attitude is important for teenagers' growth.",
+          "zh": "积极的心态对青少年的成长很重要。",
           "words": [
             {
               "w": "attitude",
@@ -6220,40 +6592,50 @@ window.JINAN_PAPERS.push({
               "w": "teenager",
               "pos": "n.",
               "zh": "青少年"
+            },
+            {
+              "w": "growth",
+              "pos": "n.",
+              "zh": "成长"
             }
           ]
         },
         {
           "para": 2,
-          "en": "It not only helps us stay healthy in mind, but also gives us the courage to overcome difficulties in study and daily life.",
-          "zh": "它不仅能帮助我们保持心理健康，还能给予我们克服学习和日常生活中各种困难的勇气。",
+          "en": "It helps us face difficulties bravely and keeps us healthy and happy.",
+          "zh": "它帮助我们勇敢地面对困难，并让我们保持身心健康、快乐。",
           "words": [
             {
-              "w": "not only ... but also ...",
+              "w": "help sb. do sth.",
               "pos": "phr.",
-              "zh": "不仅……而且……"
+              "zh": "帮助某人做某事"
             },
             {
-              "w": "courage",
-              "pos": "n.",
-              "zh": "勇气"
-            },
-            {
-              "w": "overcome",
+              "w": "face",
               "pos": "v.",
-              "zh": "克服"
+              "zh": "面对"
             },
             {
-              "w": "daily life",
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            },
+            {
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
+            },
+            {
+              "w": "keep sb. + adj.",
               "pos": "phr.",
-              "zh": "日常生活"
+              "zh": "使某人保持某种状态"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last term, I failed an important math exam even though I had studied hard.",
-          "zh": "上学期，尽管我学习很努力，但还是在一次重要的数学考试中没有及格。",
+          "en": "Last term, I failed an important math test.",
+          "zh": "上学期，我一次重要的数学测验没及格。",
           "words": [
             {
               "w": "term",
@@ -6264,132 +6646,150 @@ window.JINAN_PAPERS.push({
               "w": "fail",
               "pos": "v.",
               "zh": "（考试）不及格；失败"
-            },
-            {
-              "w": "even though",
-              "pos": "phr.",
-              "zh": "尽管；即使"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I felt really upset and even doubted myself for several days.",
-          "zh": "我感到非常沮丧，甚至好几天都在怀疑自己。",
+          "en": "I felt so upset that I didn't want to talk to anyone.",
+          "zh": "我难过极了，跟谁都不想说话。",
           "words": [
+            {
+              "w": "so ... that ...",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            },
             {
               "w": "upset",
               "pos": "adj.",
-              "zh": "心烦的；沮丧的"
+              "zh": "难过的；心烦的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I even began to doubt myself.",
+          "zh": "我甚至开始怀疑自己。",
+          "words": [
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至"
             },
             {
               "w": "doubt",
               "pos": "v.",
               "zh": "怀疑"
-            },
-            {
-              "w": "several",
-              "pos": "adj.",
-              "zh": "几个；数个"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Luckily, I decided to cheer myself up instead of giving in to sadness.",
-          "zh": "幸运的是，我决定让自己振作起来，而不是向悲伤屈服。",
-          "words": [
-            {
-              "w": "cheer sb. up",
-              "pos": "phr.",
-              "zh": "使某人振作起来"
-            },
-            {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "而不是；代替"
-            },
-            {
-              "w": "give in to",
-              "pos": "phr.",
-              "zh": "向……屈服"
-            },
-            {
-              "w": "sadness",
-              "pos": "n.",
-              "zh": "悲伤"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Whenever negative feelings come, I usually go jogging in the park or listen to relaxing music.",
-          "zh": "每当负面情绪来临时，我通常会去公园慢跑，或者听一些舒缓的音乐。",
+          "en": "Luckily, I have two ways to cheer myself up.",
+          "zh": "幸运的是，我有两种让自己振作起来的方法。",
           "words": [
             {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当；无论何时"
-            },
-            {
-              "w": "negative",
-              "pos": "adj.",
-              "zh": "消极的；负面的"
-            },
-            {
-              "w": "go jogging",
-              "pos": "phr.",
-              "zh": "去慢跑"
-            },
-            {
-              "w": "relaxing",
-              "pos": "adj.",
-              "zh": "令人放松的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Running clears my mind and brings back my energy, while music calms my heart.",
-          "zh": "跑步能让我头脑清醒、恢复精力，而音乐能让我的内心平静下来。",
-          "words": [
-            {
-              "w": "clear one's mind",
-              "pos": "phr.",
-              "zh": "使头脑清醒"
-            },
-            {
-              "w": "bring back",
-              "pos": "phr.",
-              "zh": "恢复；带回"
-            },
-            {
-              "w": "calm",
-              "pos": "v.",
-              "zh": "使平静"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "By managing our emotions wisely, we can always smile at life and grow stronger.",
-          "zh": "通过明智地管理自己的情绪，我们就能始终笑对生活，变得更加强大。",
-          "words": [
-            {
-              "w": "manage",
-              "pos": "v.",
-              "zh": "管理；控制"
-            },
-            {
-              "w": "emotion",
-              "pos": "n.",
-              "zh": "情绪；情感"
-            },
-            {
-              "w": "wisely",
+              "w": "luckily",
               "pos": "adv.",
-              "zh": "明智地"
+              "zh": "幸运地"
             },
+            {
+              "w": "cheer oneself up",
+              "pos": "phr.",
+              "zh": "让自己振作起来"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "First, I often go running, because sports help me forget my worries.",
+          "zh": "第一，我常常去跑步，因为运动能帮我忘掉烦恼。",
+          "words": [
+            {
+              "w": "go running",
+              "pos": "phr.",
+              "zh": "去跑步"
+            },
+            {
+              "w": "forget",
+              "pos": "v.",
+              "zh": "忘记"
+            },
+            {
+              "w": "worries",
+              "pos": "n.",
+              "zh": "烦恼（worry 的复数）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, I listen to light music, which calms me down quickly.",
+          "zh": "第二，我会听轻音乐，它能让我很快平静下来。",
+          "words": [
+            {
+              "w": "light music",
+              "pos": "phr.",
+              "zh": "轻音乐"
+            },
+            {
+              "w": "calm sb. down",
+              "pos": "phr.",
+              "zh": "使某人平静下来"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They worked that time, too.",
+          "zh": "那一次，这两种方法同样奏效了。",
+          "words": [
+            {
+              "w": "work",
+              "pos": "v.",
+              "zh": "起作用；奏效"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Soon I felt better and went over my mistakes.",
+          "zh": "很快我就感觉好多了，并认真分析了自己的错题。",
+          "words": [
+            {
+              "w": "feel better",
+              "pos": "phr.",
+              "zh": "感觉好些"
+            },
+            {
+              "w": "go over",
+              "pos": "phr.",
+              "zh": "仔细检查；复习"
+            },
+            {
+              "w": "mistake",
+              "pos": "n.",
+              "zh": "错误"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "If we stay positive, we will grow stronger.",
+          "zh": "如果我们保持积极，就会变得更加强大。",
+          "words": [
+            {
+              "w": "grow stronger",
+              "pos": "phr.",
+              "zh": "变得更强大"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Let's smile at life every day!",
+          "zh": "让我们每天都微笑面对生活吧！",
+          "words": [
             {
               "w": "smile at",
               "pos": "phr.",
@@ -6402,37 +6802,37 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "2026 年 5 月是全国学生心理健康宣传月，主题为“培育学生积极心理品质，全面推进健康学校建设”，倡导青少年学会调节情绪、保持乐观心态。假定你是李华，学校英语社团围绕 Stay Positive 主题开展交流活动，请你结合自身经历，写一篇短文，向学校英文报投稿。\n内容包括：\n1. 阐述积极心态对青少年成长的重要性；\n2. 讲述一段曾经让你产生负面情绪的生活经历；\n3. 介绍一至两种你常用的情绪调节方式（如运动、阅读、听音乐等）。\n注意：\n1. 词数 100 左右；\n2. 可适当加入细节，使内容充实、行文连贯；\n3. 不得出现真实姓名、校名等相关信息。",
-          "answer": "Stay Positive\n\nKeeping a positive attitude is very important for teenagers. It not only helps us stay healthy in mind, but also gives us the courage to overcome difficulties in study and daily life.\n\nLast term, I failed an important math exam even though I had studied hard. I felt really upset and even doubted myself for several days. Luckily, I decided to cheer myself up instead of giving in to sadness.\n\nWhenever negative feelings come, I usually go jogging in the park or listen to relaxing music. Running clears my mind and brings back my energy, while music calms my heart. By managing our emotions wisely, we can always smile at life and grow stronger.",
+          "answer": "Stay Positive\n    A positive attitude is important for teenagers' growth. It helps us face difficulties bravely and keeps us healthy and happy.\n    Last term, I failed an important math test. I felt so upset that I didn't want to talk to anyone. I even began to doubt myself.\n    Luckily, I have two ways to cheer myself up. First, I often go running, because sports help me forget my worries. Second, I listen to light music, which calms me down quickly. They worked that time, too. Soon I felt better and went over my mistakes.\n    If we stay positive, we will grow stronger. Let's smile at life every day!",
           "score": 25
         }
       ],
       "handout": {
-        "title": "作文《Stay Positive》· 审题、结构与高分句型",
+        "title": "书面表达《Stay Positive》· 校报投稿短文写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 阐述积极心态对青少年成长的重要性；② 讲述一段曾让你产生负面情绪的亲身经历；③ 介绍一至两种常用的情绪调节方式（如运动、阅读、听音乐）。文体是投给校英文报的短文，用第一人称，不出现真实姓名和校名。",
-          "时态安排：第一段讲道理用一般现在时；第二段讲经历用一般过去时（必要时用过去完成时 had studied 表示“之前已经”）；第三段讲常用方法又回到一般现在时。",
-          "三段式结构：重要性（Keeping a positive attitude is very important for teenagers. It not only ... but also ...）→ 经历（Last term, I failed ... even though ... I felt upset ... Luckily, I decided to ...）→ 方法与总结（Whenever negative feelings come, I usually ... By managing our emotions wisely, we can ...）。",
-          "亮点句型：not only ... but also ...；give sb. the courage to do sth.；even though ...；cheer oneself up instead of giving in to sadness；Whenever ..., I usually ...；..., while ...（对比两种方法的作用）；By doing ..., we can ...。",
-          "范文亮点：经历部分写出了“失败 → 沮丧 → 振作”的情绪变化，与第三段的调节方法自然衔接；结尾 grow stronger 呼应主题 Stay Positive。"
+          "审题：围绕 Stay Positive 向校英文报投稿，第一人称；三个要点依次写——① 积极心态对青少年成长的重要性；② 一段让你产生负面情绪的经历；③ 一至两种常用的情绪调节方式。可适当加细节，不得出现真实姓名、校名；不是书信，不写称呼落款。",
+          "时态：道理和常用方法用一般现在时；那次经历用一般过去时（Last term, I failed …）；切换时用时间标志（Last term, that time）。",
+          "重要性写“观点 + 理由”：A positive attitude is important for teenagers' growth. It helps us face difficulties bravely and keeps us healthy and happy.",
+          "经历写出情绪：I felt so upset that I didn't want to talk to anyone. I even began to doubt myself.；方法写出理由和效果：First, I often go running, because … Second, I listen to light music, which calms me down quickly.",
+          "结尾点题：If we stay positive, we will grow stronger. Let's smile at life every day!"
         ],
         "vocabulary": [
-          "positive attitude 积极的心态",
+          "stay positive 保持积极",
+          "attitude 态度；心态",
           "teenager 青少年",
-          "courage 勇气",
-          "overcome difficulties 克服困难",
-          "fail an exam 考试不及格",
-          "upset 沮丧的",
-          "doubt oneself 怀疑自己",
+          "growth 成长",
+          "face difficulties 面对困难",
+          "bravely 勇敢地",
+          "fail 不及格",
+          "so … that … 如此……以至于",
+          "upset 难过的",
+          "doubt 怀疑",
           "cheer oneself up 让自己振作",
-          "give in to 向……屈服",
-          "negative feelings 负面情绪",
-          "go jogging 去慢跑",
-          "relaxing music 舒缓的音乐",
-          "clear one's mind 使头脑清醒",
-          "manage one's emotions 管理情绪",
-          "smile at life 笑对生活"
+          "light music 轻音乐",
+          "calm sb. down 使某人平静",
+          "go over 仔细检查",
+          "smile at life 微笑面对生活"
         ],
-        "tips": "范文正文约 114 词，符合“100 词左右”的要求。写经历时要具体（时间、事件、当时的感受），但控制在三四句以内；调节方法写一至两种即可，每种方法最好说明它为什么有效（如 Running clears my mind）。文中不要出现真实的人名和校名。"
+        "tips": "三个要点按顺序各写一段，经历要写出“负面情绪”，方法要写出“为什么有用”。道理、习惯用一般现在时，经历用一般过去时。全文控制在 90–110 词，范文 108 词。"
       }
     }
   ]

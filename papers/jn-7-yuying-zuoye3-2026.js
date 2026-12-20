@@ -4682,16 +4682,16 @@ window.JINAN_PAPERS.push({
           "id": "81",
           "stem": "假设你是李华。你校即将举办“国际友好校园开放日”(International School Open Day)，你被安排担任英国访校学生 Peter 的校园向导 (student guide)。Peter 在来信中说，他十分期待这次参观，也想提前了解你在济南的校园生活——包括你自己、你的家人和你的学校。\n请你以邮件的形式，给 Peter 写一段介绍：先以向导身份做简单的自我介绍，再带他“云参观”你的学校，并自然地聊一聊你的家人。\n\n【内容要点】\n1. 以向导身份做简要自我介绍（姓名、年龄、家乡、班级）；\n2. 介绍学校的主要场所（如图书馆、操场、教学楼等）；\n3. 介绍家庭成员及父母（性格、爱好）；\n4. 表达对他的欢迎之意与期待见面之情。\n\n【注意】1. 词数 80–100（开头结尾已给出，不计入词数）；2. 可适当增加细节，以使行文连贯；3. 不得出现真实姓名和校名。\n\nDear Peter,\n    I'm glad to be your student guide on our School Open Day. ______________\n    _____________________________________________________________________\n    __________________________ I'll be happy to show you around when you arrive!\n                                                                    Yours,\n                                                                    Li Hua",
           "score": 25,
-          "knowledgePoint": "书面表达 · 邮件（自我介绍 + 校园介绍 + 家庭介绍 + 欢迎期待）",
-          "sampleAnswer": "Dear Peter,\n    I'm glad to be your student guide on our School Open Day. Let me introduce myself first. I'm Li Hua, a 13-year-old student from Jinan, and I'm in Class 1, Grade 7.\n    Our school is modern and beautiful. The tall teaching building is in the middle of the campus. On the left is our quiet library full of great books, and on the right is a large sports field where we raise the flag and play basketball.\n    I also have a warm family of three. My father is funny and loves playing Chinese chess, while my mother is kind and enjoys cooking delicious food. Warmly welcome to Jinan, and I'm really looking forward to meeting you soon! I'll be happy to show you around when you arrive!\n                                                                    Yours,\n                                                                    Li Hua",
-          "analysis": "**① 审题**：文体是写给英国学生 Peter 的邮件，“我”的身份是校园开放日的学生向导；人称以第一人称 I / we 为主，时态以一般现在时为主，表达期待时用 I'm looking forward to ... / I'll ...；开头句和结尾句已给出，不计入词数。\n**② 要点**：四个要点缺一不可——1. 自我介绍（姓名、年龄、家乡、班级）；2. 学校主要场所（图书馆、操场、教学楼等）；3. 家庭成员及父母的性格、爱好；4. 欢迎之意与期待见面之情。\n**③ 结构**：已给出的向导开头句 → 自我介绍（Let me introduce myself first. I'm Li Hua, a 13-year-old student from Jinan ...）→ 带 Peter“云参观”学校，用 in the middle of / on the left / on the right 串起教学楼、图书馆、运动场 → 介绍家人（a warm family of three，爸爸 funny + Chinese chess，妈妈 kind + cooking）→ 欢迎与期待（I'm really looking forward to meeting you soon!）→ 已给出的结尾句。\n**④ 亮点与提醒**：方位倒装句 On the left is our quiet library ...；where 引导的定语从句 a large sports field where we raise the flag and play basketball；while 连接父母两人的对比。范文中 Warmly welcome to Jinan 是中式表达，自己写作时可改为 You are warmly welcome to Jinan. 或 Welcome to Jinan!。\n完整参考范文及逐句译文见本节范文部分。",
+          "knowledgePoint": "书面表达 · 邮件（向导自我介绍 + 介绍学校 + 介绍家人 + 欢迎期待）",
+          "sampleAnswer": "Dear Peter,\n    I'm glad to be your student guide on our School Open Day. Let me introduce myself first. I'm Li Hua, a 13-year-old student from Jinan. I'm in Class 3, Grade 7.\n    Our school is big and beautiful. The teaching building is in the middle. Next to it, there is a library with lots of interesting books. We often play football on the big sports field in front of them.\n    There are three people in my family: my parents and me. My father is kind and likes playing chess. My mother is friendly and loves cooking.\n    Welcome to our school! I'm looking forward to meeting you. I'll be happy to show you around when you arrive!\nYours,\nLi Hua",
+          "analysis": "**① 审题**：以学生向导的身份给英国访校学生 Peter 写邮件；第一人称为主，全文一般现在时；开头句、结尾句已给出，不计入词数；词数 80–100；不写真实姓名和校名。\n**② 要点**：1. 自我介绍——姓名、年龄、家乡、班级（I'm Li Hua, a 13-year-old student from Jinan. I'm in Class 3, Grade 7.）；2. 学校主要场所——教学楼、图书馆、操场；3. 家庭成员及父母的性格、爱好；4. 欢迎与期待见面。\n**③ 结构**：开头句 → 自我介绍 → “云参观”学校（以教学楼为中心，用 next to、in front of 带出图书馆和操场）→ 家人（my parents and me；父母各一句“性格 + 爱好”）→ Welcome to our school! I'm looking forward to meeting you. → 结尾句。\n**④ 语言**：there be 句型、方位短语、like / love doing、look forward to doing；注意 likes / loves 的第三人称单数。范文自己写的部分 93 词。",
           "handout": {
-            "core": "四个要点逐一落实：自我介绍 → 学校场所 → 家人性格爱好 → 欢迎期待。",
-            "trap": "不要漏写家乡和班级，也不要漏写父母的性格和爱好；词数控制在 80–100 词。",
+            "core": "四个要点逐一落实：自我介绍（四小项）→ 学校场所（教学楼、图书馆、操场）→ 家人及父母性格爱好 → 欢迎期待。",
+            "trap": "漏写家乡、班级或父母的爱好会丢要点分；Warmly welcome to … 是中式英语，改用 Welcome to our school!",
             "vocab": [
-              "student guide 学生向导",
-              "in the middle of 在……中间",
-              "a family of three 三口之家",
+              "13-year-old 13 岁的",
+              "next to 在……旁边",
+              "in front of 在……前面",
               "look forward to doing 期待做某事"
             ]
           }
@@ -4700,42 +4700,36 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "书面表达 · 校园开放日向导邮件写作讲义",
         "corePoints": [
-          "审题要点：身份是学生向导（student guide），对象是英国学生 Peter，文体是邮件（开头和结尾已给出），四个内容要点——自我介绍（姓名、年龄、家乡、班级）/ 学校主要场所 / 家人及父母的性格与爱好 / 欢迎与期待见面，词数 80–100。",
-          "结构：已给出的开头句 → 自我介绍 → 带 Peter“云参观”学校 → 介绍家人 → 表达欢迎与期待 → 已给出的结尾句。每部分第一句点明话题，如 Let me introduce myself first. / Our school is modern and beautiful. / I also have a warm family of three.",
-          "高分句型：I'm ..., a 13-year-old student from Jinan.；The teaching building is in the middle of the campus.；On the left is ..., and on the right is ...；My father is ... and loves doing ..., while my mother is ... and enjoys doing ...；I'm really looking forward to meeting you soon!",
-          "范文亮点：用 in the middle of / on the left / on the right 把场所串成一条参观路线；用 full of great books、where we raise the flag and play basketball 给场所加细节；用 while 对比父母的性格和爱好。",
-          "语言提醒：范文中 Warmly welcome to Jinan 是中式表达，可以改为 You are warmly welcome to Jinan. 或直接写 Welcome to Jinan!；年龄作定语写成 a 13-year-old student（year 用单数，加连字符）。"
+          "审题要点：身份是学生向导（student guide），读者是英国访校学生 Peter，文体是邮件；开头句 I'm glad to be your student guide … 和结尾句 I'll be happy to show you around when you arrive! 已给出，不计入词数；四个要点——自我介绍（姓名、年龄、家乡、班级）/ 学校主要场所 / 家人及父母的性格与爱好 / 欢迎与期待见面；词数 80–100；不写真实姓名和校名。",
+          "结构：给出的开头句 → 自我介绍（Let me introduce myself first. I'm Li Hua, a 13-year-old student from Jinan. I'm in Class 3, Grade 7.）→ 带 Peter“云参观”学校 → 介绍家人 → 欢迎与期待 → 给出的结尾句。",
+          "介绍学校用方位短语串成参观路线：Our school is big and beautiful. The teaching building is in the middle. Next to it, there is a library with lots of interesting books. We often play football on the big sports field in front of them.",
+          "介绍父母用“性格 + 爱好”一句写全：My father is kind and likes playing chess. My mother is friendly and loves cooking.（第三人称单数加 -s，like / love 后接 doing）",
+          "欢迎与期待：Welcome to our school! I'm looking forward to meeting you.（不要写 Warmly welcome to …；look forward to 后接 doing）"
         ],
         "vocabulary": [
           "student guide 学生向导",
-          "open day 开放日",
           "introduce myself 做自我介绍",
-          "campus 校园",
+          "13-year-old 13 岁的",
+          "Class 3, Grade 7 七年级三班",
           "teaching building 教学楼",
-          "in the middle of 在……中间",
+          "in the middle 在中间",
+          "next to 在……旁边",
           "library 图书馆",
-          "sports field 运动场",
-          "raise the flag 升旗",
-          "a family of three 三口之家",
-          "Chinese chess 中国象棋",
-          "delicious 美味的",
+          "sports field 操场",
+          "in front of 在……前面",
+          "play chess 下棋",
+          "friendly 友好的",
           "look forward to doing 期待做某事",
           "show sb. around 带某人参观"
         ],
-        "tips": "范文正文（不含已给出的首尾句）约 105 词，考场上注意控制在 80–100 词。写完后对照四个要点逐条打勾，再检查第三人称单数（loves / enjoys）、名词单复数和标点；不要写真实姓名和校名。"
+        "tips": "四个要点逐条打勾，自我介绍的四个小项（姓名、年龄、家乡、班级）和父母的“性格 + 爱好”最容易漏写。写完检查第三人称单数（likes / loves）和 doing 形式；自己写的部分控制在 80–100 词（本范文 93 词）。"
       },
       "translation": [
         {
           "para": 1,
           "en": "Dear Peter,",
           "zh": "亲爱的 Peter：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的（用于信件开头）"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
@@ -4773,24 +4767,26 @@ window.JINAN_PAPERS.push({
               "w": "myself",
               "pos": "pron.",
               "zh": "我自己"
-            },
-            {
-              "w": "first",
-              "pos": "adv.",
-              "zh": "首先；先"
             }
           ]
         },
         {
           "para": 2,
-          "en": "I'm Li Hua, a 13-year-old student from Jinan, and I'm in Class 1, Grade 7.",
-          "zh": "我叫李华，是一名来自济南的 13 岁学生，在七年级一班。",
+          "en": "I'm Li Hua, a 13-year-old student from Jinan.",
+          "zh": "我叫李华，是一名来自济南的 13 岁学生。",
           "words": [
             {
               "w": "13-year-old",
               "pos": "adj.",
               "zh": "13 岁的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I'm in Class 3, Grade 7.",
+          "zh": "我在七年级三班。",
+          "words": [
             {
               "w": "class",
               "pos": "n.",
@@ -4805,20 +4801,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Our school is modern and beautiful.",
-          "zh": "我们的学校既现代又美丽。",
+          "en": "Our school is big and beautiful.",
+          "zh": "我们的学校又大又漂亮。",
           "words": [
             {
-              "w": "modern",
+              "w": "beautiful",
               "pos": "adj.",
-              "zh": "现代的；现代化的"
+              "zh": "美丽的；漂亮的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "The tall teaching building is in the middle of the campus.",
-          "zh": "高高的教学楼坐落在校园中央。",
+          "en": "The teaching building is in the middle.",
+          "zh": "教学楼在（校园的）中间。",
           "words": [
             {
               "w": "teaching building",
@@ -4826,119 +4822,135 @@ window.JINAN_PAPERS.push({
               "zh": "教学楼"
             },
             {
-              "w": "in the middle of",
+              "w": "in the middle",
               "pos": "phr.",
-              "zh": "在……中间"
-            },
-            {
-              "w": "campus",
-              "pos": "n.",
-              "zh": "校园"
+              "zh": "在中间"
             }
           ]
         },
         {
           "para": 3,
-          "en": "On the left is our quiet library full of great books, and on the right is a large sports field where we raise the flag and play basketball.",
-          "zh": "左边是我们安静的图书馆，里面满是好书；右边是一个大运动场，我们在那里升旗、打篮球。",
+          "en": "Next to it, there is a library with lots of interesting books.",
+          "zh": "它的旁边有一座图书馆，里面有很多有趣的书。",
           "words": [
             {
-              "w": "quiet",
-              "pos": "adj.",
-              "zh": "安静的"
+              "w": "next to",
+              "pos": "phr.",
+              "zh": "在……旁边"
             },
             {
-              "w": "full of",
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            },
+            {
+              "w": "lots of",
               "pos": "phr.",
-              "zh": "充满……的"
+              "zh": "许多；大量"
+            },
+            {
+              "w": "interesting",
+              "pos": "adj.",
+              "zh": "有趣的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We often play football on the big sports field in front of them.",
+          "zh": "我们经常在它们前面的大操场上踢足球。",
+          "words": [
+            {
+              "w": "often",
+              "pos": "adv.",
+              "zh": "经常"
             },
             {
               "w": "sports field",
               "pos": "phr.",
-              "zh": "运动场"
+              "zh": "操场；运动场"
             },
             {
-              "w": "raise the flag",
+              "w": "in front of",
               "pos": "phr.",
-              "zh": "升旗"
+              "zh": "在……前面"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I also have a warm family of three.",
-          "zh": "我还有一个温暖的三口之家。",
+          "en": "There are three people in my family: my parents and me.",
+          "zh": "我家有三口人：我的父母和我。",
           "words": [
             {
-              "w": "warm",
-              "pos": "adj.",
-              "zh": "温暖的"
-            },
-            {
-              "w": "a family of three",
-              "pos": "phr.",
-              "zh": "三口之家"
+              "w": "parent",
+              "pos": "n.",
+              "zh": "父亲或母亲（parents 父母）"
             }
           ]
         },
         {
           "para": 4,
-          "en": "My father is funny and loves playing Chinese chess, while my mother is kind and enjoys cooking delicious food.",
-          "zh": "我爸爸很风趣，喜欢下中国象棋；而我妈妈很和蔼，喜欢做美味的饭菜。",
+          "en": "My father is kind and likes playing chess.",
+          "zh": "我爸爸很和善，喜欢下棋。",
           "words": [
             {
-              "w": "funny",
+              "w": "kind",
               "pos": "adj.",
-              "zh": "风趣的；滑稽的"
+              "zh": "和蔼的；友好的"
             },
             {
-              "w": "Chinese chess",
+              "w": "play chess",
               "pos": "phr.",
-              "zh": "中国象棋"
-            },
-            {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "而；然而（表对比）"
-            },
-            {
-              "w": "enjoy doing sth.",
-              "pos": "phr.",
-              "zh": "喜欢做某事"
-            },
-            {
-              "w": "delicious",
-              "pos": "adj.",
-              "zh": "美味的"
+              "zh": "下棋"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Warmly welcome to Jinan, and I'm really looking forward to meeting you soon!",
-          "zh": "热烈欢迎你来济南，我真的很期待早日见到你！",
+          "en": "My mother is friendly and loves cooking.",
+          "zh": "我妈妈很友好，热爱做饭。",
           "words": [
             {
-              "w": "warmly",
-              "pos": "adv.",
-              "zh": "热情地；热烈地"
+              "w": "friendly",
+              "pos": "adj.",
+              "zh": "友好的；和善的"
             },
+            {
+              "w": "cook",
+              "pos": "v.",
+              "zh": "做饭；烹调"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Welcome to our school!",
+          "zh": "欢迎来我们学校！",
+          "words": [
+            {
+              "w": "welcome to",
+              "pos": "phr.",
+              "zh": "欢迎来到……"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I'm looking forward to meeting you.",
+          "zh": "我很期待和你见面。",
+          "words": [
             {
               "w": "look forward to doing sth.",
               "pos": "phr.",
               "zh": "期待做某事"
-            },
-            {
-              "w": "soon",
-              "pos": "adv.",
-              "zh": "很快；不久"
             }
           ]
         },
         {
-          "para": 4,
+          "para": 5,
           "en": "I'll be happy to show you around when you arrive!",
-          "zh": "等你到了，我会很乐意带你四处参观！",
+          "zh": "你到了以后，我会很乐意带你四处参观！",
           "words": [
             {
               "w": "show sb. around",
@@ -4953,18 +4965,400 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 5,
+          "para": 6,
           "en": "Yours,",
           "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 5,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（以学生向导身份给英国访校学生写介绍信）：本质是“自我介绍 + 介绍学校 + 介绍家人 + 欢迎期待”四块内容，装在书信格式里",
+          "audience": "英国访校学生 Peter——他即将参加我们的“国际友好校园开放日”，来信说想提前了解“你”、你的家人和你的学校；你是他的校园向导",
+          "person": "以第一人称 I / we 为主（介绍自己、我们的学校）；介绍爸爸妈妈用第三人称单数（My father … likes / My mother … loves）；对 Peter 说话用 you",
+          "tense": "全文用一般现在时：自我介绍、学校布局、家人的性格爱好都是现在的事实；表达期待用现在进行时 I'm looking forward to …；给出的结尾 I'll be happy to … 用一般将来时",
+          "wordLimit": "词数 80–100，开头句 I'm glad to be … 和结尾句 I'll be happy to … 以及称呼、落款都已给出，不计入词数，只数中间自己写的部分",
+          "limit": [
+            80,
+            100
+          ],
+          "given": [
+            "Dear Peter,",
+            "I'm glad to be your student guide on our School Open Day.",
+            "I'll be happy to show you around when you arrive!",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "以向导身份做简要自我介绍：姓名、年龄、家乡、班级四项都要有",
+              "quote": [
+                "Let me introduce myself first.",
+                "I'm Li Hua, a 13-year-old student from Jinan.",
+                "I'm in Class 3, Grade 7."
+              ]
+            },
+            {
+              "point": "介绍学校的主要场所（教学楼、图书馆、操场）",
+              "quote": [
+                "Our school is big and beautiful.",
+                "The teaching building is in the middle.",
+                "Next to it, there is a library with lots of interesting books.",
+                "We often play football on the big sports field in front of them."
+              ]
+            },
+            {
+              "point": "介绍家庭成员及父母的性格、爱好",
+              "quote": [
+                "There are three people in my family: my parents and me.",
+                "My father is kind and likes playing chess.",
+                "My mother is friendly and loves cooking."
+              ]
+            },
+            {
+              "point": "表达对 Peter 的欢迎之意与期待见面之情",
+              "quote": [
+                "Welcome to our school!",
+                "I'm looking forward to meeting you."
+              ]
+            }
+          ],
+          "notes": [
+            "要点 1 有四个小项：姓名（Li Hua）、年龄（13-year-old）、家乡（from Jinan）、班级（Class 3, Grade 7），一个都不能少，这是最容易漏分的地方。",
+            "要点 3 要写两层：先交代家里有哪些人，再写父母的性格（kind / friendly）和爱好（likes playing chess / loves cooking）——只写“我家有三口人”不算完成。",
+            "题目要求“不得出现真实姓名和校名”：自己的名字用题目给的 Li Hua，学校只说 our school，不要写出真实校名；班级号可以自拟。",
+            "开头句和结尾句已给出，要原样保留，不计入词数；中间自己写的部分控制在 80–100 词，本文 93 词。",
+            "读者是英国学生：用他熟悉的 football（英式英语里指足球），欢迎语用地道的 Welcome to our school!，不要写 Warmly welcome to … 这种中式说法。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头 + 自我介绍（开头句已给出）",
+            "content": "接在给出的开头句后面：过渡句 Let me introduce myself first. → 姓名、年龄、家乡一句 → 班级一句。共 3 句。",
+            "purpose": "完成要点 1。开头句已经说明了“我是你的向导”，紧接着介绍自己，顺理成章。"
+          },
+          {
+            "part": "第 2 段 · 带 Peter“云参观”学校（约 38 词）",
+            "content": "总述一句（学校又大又漂亮）→ 教学楼在中间 → 旁边是图书馆（加细节：书多）→ 前面是大操场（加细节：我们常在那儿踢足球）。共 4 句。",
+            "purpose": "完成要点 2。用 in the middle / next to / in front of 把三个场所按位置串成一条参观路线，像向导在现场讲解。"
+          },
+          {
+            "part": "第 3 段 · 介绍家人（约 26 词）",
+            "content": "家里有几口人 → 爸爸的性格 + 爱好 → 妈妈的性格 + 爱好。共 3 句。",
+            "purpose": "完成要点 3。“性格 + 爱好”放在同一句里写，父母各一句，结构整齐、要点一目了然。"
+          },
+          {
+            "part": "第 4 段 · 欢迎与期待 + 结尾（结尾句已给出）",
+            "content": "欢迎一句 → 期待见面一句 → 接上给出的结尾句 I'll be happy to show you around when you arrive!",
+            "purpose": "完成要点 4，并与给出的结尾自然衔接：先欢迎、再期待、最后说到时候带你参观。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接着给出的开头句，用一句过渡引出自我介绍",
+            "detail": "题目给的开头句 I'm glad to be your student guide on our School Open Day. 已经说明了“我是你的向导”。下一步要做的是要点 1“自我介绍”，所以先用一句 Let me introduce myself first.（先让我介绍一下自己）作过渡。introduce myself 是七年级上册 Starter / Unit 1 就学过的表达，let me 后面接动词原形 introduce。这句话只有 5 个词，却让读者一眼看出“下面是要点 1”。",
+            "write": "Let me introduce myself first.",
+            "why": "过渡句让“开头—自我介绍”衔接自然，阅卷老师能清楚地看到要点 1 从这里开始。"
+          },
+          {
+            "title": "自我介绍：姓名、年龄、家乡、班级，两句写全",
+            "detail": "题目括号里明确列出了“姓名、年龄、家乡、班级”四项。第一句把前三项合在一起：I'm Li Hua, a 13-year-old student from Jinan.——逗号后面的 a 13-year-old student from Jinan 是对 Li Hua 的补充说明。13-year-old 是用连字符连起来的形容词，放在名词 student 前面，所以 year 不加 s；如果不放心，也可以写成 I'm 13 years old.。第二句单独写班级：I'm in Class 3, Grade 7.，英语里先说小单位“班”、再说大单位“年级”，Class、Grade 首字母大写，中间用逗号。",
+            "write": [
+              "I'm Li Hua, a 13-year-old student from Jinan.",
+              "I'm in Class 3, Grade 7."
+            ],
+            "why": "四个小项一项不漏，而且只用两句话，简洁清楚——这正是“简要自我介绍”的要求。"
+          },
+          {
+            "title": "介绍学校：先总说一句，再说教学楼的位置",
+            "detail": "第 2 段带 Peter“云参观”。向导讲解一般先给整体印象：Our school is big and beautiful.（我们的学校又大又漂亮），这是本段的主题句。然后从最中心的建筑说起：The teaching building is in the middle.——teaching building 就是“教学楼”，in the middle 表示“在（校园的）中间”。前一句刚说了 our school，所以这里不用再重复 of the school，读者也明白是校园的中间。",
+            "write": [
+              "Our school is big and beautiful.",
+              "The teaching building is in the middle."
+            ],
+            "why": "先总后分，读者心里先有一个整体画面；以教学楼为中心，后面的场所就都能“以它为参照”来定位。"
+          },
+          {
+            "title": "接着用方位介词带出图书馆和操场，每个场所加一个小细节",
+            "detail": "以教学楼为参照：图书馆在它旁边，用 there be 句型 Next to it, there is a library …（它旁边有一座图书馆），it 指教学楼；再用 with lots of interesting books 补充“里面有很多有趣的书”，让图书馆不只是一个名称。操场写成我们在那里做什么：We often play football on the big sports field in front of them.——on the sports field（在操场上，介词用 on），in front of them 说明操场在教学楼和图书馆的前面（them 指这两座楼）。play football 不加 the，球类运动前不用冠词。",
+            "write": [
+              "Next to it, there is a library with lots of interesting books.",
+              "We often play football on the big sports field in front of them."
+            ],
+            "why": "题目点名的三个场所（教学楼、图书馆、操场）全部写到，而且位置清楚、有细节，用上了七年级 Unit 3 的核心方位短语 next to / in front of，正是“云参观”的效果。"
+          },
+          {
+            "title": "介绍家人：先说家里有哪些人",
+            "detail": "第 3 段转到要点 3。先交代家庭成员：There are three people in my family: my parents and me.——there be 句型说“有几口人”，人数是复数，所以用 There are；冒号后面具体列出是谁。注意 parents 是复数“父母”；“我”在句子末尾作宾语用 me，不用 I。",
+            "write": "There are three people in my family: my parents and me.",
+            "why": "要点 3 是“家庭成员及父母”，先把成员交代清楚，下面再分别写父母，层次分明。"
+          },
+          {
+            "title": "父母各一句：性格 + 爱好，注意第三人称单数",
+            "detail": "题目要求写父母的“性格、爱好”。每人一句，用同一个结构：主语 + is + 性格形容词 + and + likes / loves doing。爸爸：My father is kind and likes playing chess.（和善、喜欢下棋）；妈妈：My mother is friendly and loves cooking.（友好、热爱做饭）。两个易错点：① 主语是 my father / my mother（第三人称单数），一般现在时动词要加 -s：likes、loves；② like / love 后面接动词的 -ing 形式：playing、cooking。两句换用 likes 和 loves，避免重复。",
+            "write": [
+              "My father is kind and likes playing chess.",
+              "My mother is friendly and loves cooking."
+            ],
+            "why": "性格和爱好在同一句里一次写全，父母两句结构整齐，阅卷老师一眼就能找到这两个小项。"
+          },
+          {
+            "title": "表达欢迎和期待，再接上给出的结尾句",
+            "detail": "要点 4 有两层意思：欢迎 + 期待见面。欢迎用最地道的一句 Welcome to our school!（Peter 要来的正是我们学校的开放日）；期待用 I'm looking forward to meeting you.——look forward to 里的 to 是介词，后面接动词的 -ing 形式 meeting，不能写成 to meet。这两句之后正好接上给出的结尾 I'll be happy to show you around when you arrive!（你到了我带你参观），意思连贯。",
+            "write": [
+              "Welcome to our school!",
+              "I'm looking forward to meeting you."
+            ],
+            "why": "欢迎、期待两层意思各一句，清清楚楚；和给出的结尾句前后呼应，信的结尾完整而热情。"
+          },
+          {
+            "title": "全文自查：要点、三单、词数、格式",
+            "detail": "交卷前逐项检查：① 四个要点是否都有对应句——自我介绍四小项（姓名、年龄、家乡、班级）、三个场所、父母的性格和爱好、欢迎和期待；② 第三人称单数：likes、loves 有没有加 -s；③ like / love / look forward to 后面是不是 doing；④ 自己写的部分是否在 80–100 词之间（本文 93 词）；⑤ 没有出现真实姓名和校名；称呼 Dear Peter, 和落款 Yours, / Li Hua 与题目一致。",
+            "why": "七年级作文拿满分靠的是“要点全 + 不出错”，最后一遍检查就是把这两条落实到每一句。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档（最高档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇运用准确、恰当；行文连贯，格式正确；完全达到写作目的。下面几条逐一对照，本文都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "四个要点逐一落实，而且每个要点里的小项也写全了：自我介绍有姓名（Li Hua）、年龄（13-year-old）、家乡（from Jinan）、班级（Class 3, Grade 7）；学校写了教学楼、图书馆、操场三个场所；家人先交代 my parents and me，再写父母各自的性格（kind / friendly）和爱好（playing chess / cooking）；结尾 Welcome to our school! 和 I'm looking forward to meeting you. 表达了欢迎和期待。"
+          },
+          {
+            "aspect": "语言 · 准确而恰当",
+            "detail": "全文没有语法和拼写错误，用的都是七年级学过的结构：there be 句型（there is a library / There are three people）、方位短语（in the middle, next to, in front of）、like / love doing、look forward to doing，以及 a 13-year-old student 这样的复合形容词。第三人称单数 likes、loves 全部正确，play football 不加冠词，on the sports field 介词用对。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段对应四个要点，每段第一句就点明话题（Let me introduce myself first. / Our school is big and beautiful. / There are three people in my family …）。介绍学校时以教学楼为中心，用 next to it、in front of them 依次带出图书馆和操场，像一条参观路线；结尾先欢迎、再期待，最后自然接上给出的结尾句。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼 Dear Peter,、给出的开头句和结尾句、落款 Yours, / Li Hua 与题目完全一致，书信格式完整。以向导身份说话，语气热情友好；用 football、Welcome to our school! 这些英国读者熟悉的地道说法。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "自己写的部分 93 词，在 80–100 词之内（开头句、结尾句、称呼和落款不计）。名字用题目给定的 Li Hua，学校只称 our school，没有出现真实姓名和校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm 13 year old. / I'm a 13-years-old student.",
+            "right": "I'm 13 years old. / I'm a 13-year-old student.",
+            "why": "单独说年龄用 13 years old（year 加 s）；用连字符连成形容词放在名词前时，year 不加 s：a 13-year-old student。"
+          },
+          {
+            "wrong": "I'm in Grade 7 Class 3. / I'm in class 3, grade 7.",
+            "right": "I'm in Class 3, Grade 7.",
+            "why": "英语先说小单位（班）再说大单位（年级）；Class、Grade 后接数字时首字母大写，中间用逗号隔开。"
+          },
+          {
+            "wrong": "My father is kind and like play chess.",
+            "right": "My father is kind and likes playing chess.",
+            "why": "主语 my father 是第三人称单数，一般现在时动词加 -s；like 后面接动词的 -ing 形式（like doing）。"
+          },
+          {
+            "wrong": "Next to it, there has a library.",
+            "right": "Next to it, there is a library.",
+            "why": "表示“某处有某物”用 there be 句型，不能写成 there has / there have。"
+          },
+          {
+            "wrong": "Warmly welcome to Jinan! / Welcome you to our school!",
+            "right": "Welcome to our school!",
+            "why": "这两种都是中式英语。欢迎某人来某地，地道的说法就是 Welcome to + 地点!，也可以说 You are welcome to visit our school.。"
+          },
+          {
+            "wrong": "I'm looking forward to meet you.",
+            "right": "I'm looking forward to meeting you.",
+            "why": "look forward to 中的 to 是介词，后面接名词或动词的 -ing 形式。"
+          },
+          {
+            "wrong": "只写 There are three people in my family. 就结束第 3 段",
+            "right": "接着写父母各自的性格和爱好：My father is kind and likes playing chess. My mother is friendly and loves cooking.",
+            "why": "要点 3 明确要求写“父母（性格、爱好）”，漏写会被扣要点分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "introduce oneself",
+            "pos": "phr.",
+            "zh": "做自我介绍",
+            "note": "let me 后接动词原形：Let me introduce myself.",
+            "inEssay": "Let me introduce myself first.",
+            "inEssayZh": "先让我做个自我介绍吧。"
+          },
+          {
+            "w": "…-year-old",
+            "pos": "adj.",
+            "zh": "……岁的",
+            "note": "作定语时 year 不加 s：a 13-year-old student；单说年龄用 13 years old",
+            "inEssay": "a 13-year-old student from Jinan",
+            "inEssayZh": "一名来自济南的 13 岁学生"
+          },
+          {
+            "w": "Class 3, Grade 7",
+            "pos": "phr.",
+            "zh": "七年级三班",
+            "note": "先班后年级，首字母大写",
+            "inEssay": "I'm in Class 3, Grade 7.",
+            "inEssayZh": "我在七年级三班。"
+          },
+          {
+            "w": "teaching building",
+            "pos": "phr.",
+            "zh": "教学楼",
+            "inEssay": "The teaching building is in the middle.",
+            "inEssayZh": "教学楼在中间。"
+          },
+          {
+            "w": "in the middle (of)",
+            "pos": "phr.",
+            "zh": "在（……的）中间",
+            "inEssay": "is in the middle",
+            "inEssayZh": "在中间"
+          },
+          {
+            "w": "next to",
+            "pos": "phr.",
+            "zh": "在……旁边；紧挨着",
+            "inEssay": "Next to it, there is a library",
+            "inEssayZh": "它的旁边有一座图书馆"
+          },
+          {
+            "w": "lots of",
+            "pos": "phr.",
+            "zh": "许多",
+            "note": "= a lot of，可数、不可数名词都能修饰",
+            "inEssay": "lots of interesting books",
+            "inEssayZh": "很多有趣的书"
+          },
+          {
+            "w": "sports field",
+            "pos": "phr.",
+            "zh": "操场；运动场",
+            "note": "在操场上用介词 on：on the sports field",
+            "inEssay": "on the big sports field",
+            "inEssayZh": "在大操场上"
+          },
+          {
+            "w": "in front of",
+            "pos": "phr.",
+            "zh": "在……前面",
+            "inEssay": "in front of them",
+            "inEssayZh": "在它们前面"
+          },
+          {
+            "w": "play football",
+            "pos": "phr.",
+            "zh": "踢足球",
+            "note": "球类运动前不加 the",
+            "inEssay": "We often play football",
+            "inEssayZh": "我们经常踢足球"
+          },
+          {
+            "w": "parents",
+            "pos": "n.",
+            "zh": "父母（parent 的复数）",
+            "inEssay": "my parents and me",
+            "inEssayZh": "我的父母和我"
+          },
+          {
+            "w": "kind",
+            "pos": "adj.",
+            "zh": "和蔼的；友好的",
+            "inEssay": "My father is kind",
+            "inEssayZh": "我爸爸很和善"
+          },
+          {
+            "w": "like doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "note": "主语是第三人称单数时用 likes",
+            "inEssay": "likes playing chess",
+            "inEssayZh": "喜欢下棋"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的；和善的",
+            "note": "以 -ly 结尾，但它是形容词",
+            "inEssay": "My mother is friendly",
+            "inEssayZh": "我妈妈很友好"
+          },
+          {
+            "w": "love doing sth.",
+            "pos": "phr.",
+            "zh": "热爱做某事",
+            "inEssay": "loves cooking",
+            "inEssayZh": "热爱做饭"
+          },
+          {
+            "w": "welcome to …",
+            "pos": "phr.",
+            "zh": "欢迎来到……",
+            "inEssay": "Welcome to our school!",
+            "inEssayZh": "欢迎来我们学校！"
+          },
+          {
+            "w": "look forward to doing sth.",
+            "pos": "phr.",
+            "zh": "期待做某事",
+            "note": "to 是介词，后接 doing",
+            "inEssay": "I'm looking forward to meeting you.",
+            "inEssayZh": "我很期待和你见面。"
+          },
+          {
+            "w": "show sb. around",
+            "pos": "phr.",
+            "zh": "带某人四处参观",
+            "inEssay": "show you around",
+            "inEssayZh": "带你四处参观"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm Li Hua, a 13-year-old student from Jinan.",
+            "zh": "我叫李华，是一名来自济南的 13 岁学生。",
+            "pattern": "I'm + 名字, a + 数字-year-old + student + from + 地方.",
+            "note": "一句话说清姓名、年龄、家乡，自我介绍的万能开头。迁移：I'm Tom, a 12-year-old boy from London."
+          },
+          {
+            "en": "Next to it, there is a library with lots of interesting books.",
+            "zh": "它的旁边有一座图书馆，里面有很多有趣的书。",
+            "pattern": "方位短语, there is / are + 名词 + with …",
+            "note": "先说位置再说“有什么”，with 短语补充细节。迁移：Behind the classroom building, there is a garden with many beautiful flowers."
+          },
+          {
+            "en": "We often play football on the big sports field in front of them.",
+            "zh": "我们经常在它们前面的大操场上踢足球。",
+            "pattern": "We often + 活动 + on / in + 地点 + 方位短语.",
+            "note": "介绍场所时顺带说“我们在那里做什么”，地点就“活”了。迁移：We often read books in the library next to our classroom."
+          },
+          {
+            "en": "My father is kind and likes playing chess.",
+            "zh": "我爸爸很和善，喜欢下棋。",
+            "pattern": "主语 + is + 性格形容词 + and + likes / loves doing …",
+            "note": "性格和爱好一句写全，介绍家人、朋友、老师都能用。迁移：My best friend is outgoing and loves singing."
+          },
+          {
+            "en": "I'm looking forward to meeting you.",
+            "zh": "我很期待和你见面。",
+            "pattern": "I'm looking forward to doing …",
+            "note": "书信结尾表达期待的固定句，to 后面接 doing。迁移：I'm looking forward to hearing from you."
+          }
+        ],
+        "officialNote": "原参考范文自己写的部分约 105 词，超出 80–100 词的要求，其中 Warmly welcome to Jinan 是中式表达。本范文保留“自我介绍—校园—家人—欢迎”的顺序，把自己写的部分控制在 93 词，欢迎语改为地道的 Welcome to our school!，并让四个要点的每个小项都有对应句。",
+        "wordCount": "正文 93 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Dear Peter,\n    I'm glad to be your student guide on our School Open Day. Let me introduce myself first. I'm Li Hua, a 13-year-old student from Jinan. I'm in Class 3, Grade 7.\n    Our school is big and beautiful. The teaching building is in the middle. Next to it, there is a library with lots of interesting books. We often play football on the big sports field in front of them.\n    There are three people in my family: my parents and me. My father is kind and likes playing chess. My mother is friendly and loves cooking.\n    Welcome to our school! I'm looking forward to meeting you. I'll be happy to show you around when you arrive!\nYours,\nLi Hua"
     }
   ],
   "summary": "2026年10月济南育英教育集团七年级上学期期中作业卷（三）英语：阅读理解 3 篇、阅读七选五、标题匹配、补全对话、完形填空、词汇语法填空、情景运用、书面表达，共 59 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

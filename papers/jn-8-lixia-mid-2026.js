@@ -5878,47 +5878,50 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "法国作家罗曼·罗兰曾说过：“有了朋友，生命才显出它全部的价值。”假定你是李华，学校英语社团正举办以“Words for Friendship”为主题的故事分享会。作为社团成员，请你用英语写一篇发言稿，分享你与朋友之间的故事以及对友谊的感悟。\n内容包括：1. 简要概括你心目中的友谊；2. 讲述你与朋友之间的故事；3. 谈谈友谊带给你们的改变。\n注意：1. 词数100词左右，开头已给出，不计入总词数；2. 可适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n\nDear teachers and classmates,\n    I am Li Hua. It's my great honor to share my ideas and story about friendship here.",
-          "answer": "Dear teachers and classmates,\n\nI am Li Hua. It's my great honor to share my ideas and story about friendship here. In my eyes, true friendship is like a warm light that guides us through dark days and helps us bring out the best in each other.\n\nLast term, I failed an important math test and felt deeply upset. My best friend, Lin, noticed my sadness at once. Instead of just comforting me, she patiently went through every mistake with me after school and shared her study notes. Every afternoon, we encouraged each other and practiced together.\n\nThanks to this precious friendship, both of us have changed for the better. I not only improved my math grades but also became much more confident, while Lin learned how to explain ideas more clearly. True friends really make our lives brighter and fuller!\n\nThank you for listening!",
+          "answer": "Dear teachers and classmates,\n    I am Li Hua. It's my great honor to share my ideas and story about friendship here. In my eyes, friendship means helping each other and growing together.\n    Last term, I failed a maths test and felt very upset. My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\" After that, she helped me with maths every afternoon. She was weak in English, so I helped her practise speaking in return.\n    Now both of us are doing much better in our studies. I am more confident in maths, and she is no longer afraid to speak English in class. We are also closer than ever before. True friends make us better people.\n    Thank you for listening!",
           "score": 25,
-          "knowledgePoint": "书面表达 · 发言稿（友谊主题：观点 + 故事 + 双方的改变）",
-          "analysis": "**① 审题**：体裁是发言稿（称呼和自我介绍已给出，结尾要致谢）；主题是 Words for Friendship（友谊）；人称用第一人称。三个要点：1. 简要概括心目中的友谊；2. 讲述与朋友之间的故事；3. 谈谈友谊带给“你们”的改变——注意是双方，不只是自己。\n**② 时态与结构**：谈看法用一般现在时，讲故事用一般过去时，谈改变可用现在完成时。范文结构：第一段在给出的开头后加一句观点（要点 1）；第二段讲故事（要点 2）：上学期数学考试失利 → 朋友林耐心讲错题、分享笔记 → 每天下午互相鼓励、一起练习；第三段写改变（要点 3）：我的成绩和自信都提高了，林也学会了更清楚地讲解，再用一句总结；最后 Thank you for listening! 结束发言。\n**③ 范文亮点**：比喻句 true friendship is like a warm light that guides us through dark days（含定语从句）；短语 bring out the best in each other、instead of doing、go through、thanks to、change for the better；关联词 not only ... but also ... 和 while（表对比），把“双方的改变”写得清清楚楚。\n**④ 注意事项**：开头不计入词数，正文 100 词左右即可（范文正文约 120 词，可以适当删减故事细节）；不要出现真实的人名、校名；书写工整，句首大写、句末加标点。",
+          "knowledgePoint": "书面表达 · 发言稿（友谊观点 + 友谊故事 + 双方的改变）",
+          "analysis": "**① 审题**：李华在英语社团“Words for Friendship”故事分享会上发言；称呼和开场白已给出，不计入词数；三个要点：概括心目中的友谊、讲与朋友的故事、谈友谊带给你们（双方）的改变；不写真实人名、校名；100 词左右。\n**② 要点**：观点——friendship means helping each other and growing together；故事——数学考砸后朋友鼓励并每天帮我补习，她英语弱，我帮她练口语；改变——两人学习都进步，我更自信，她敢开口，关系更亲密。\n**③ 结构**：开场 + 观点 → 故事 → 改变 → Thank you for listening!\n**④ 语言**：故事用一般过去时，观点和改变用一般现在时；直接引语、so … in return、比较级 closer than ever before、no longer。范文自己写的部分 105 词。",
           "handout": {
-            "core": "观点（比喻句）→ 故事（一般过去时，细节具体）→ 双方的改变（both of us / while）→ 致谢。",
-            "trap": "要点 3 问的是友谊带给“你们”的改变，只写自己的变化会丢要点分。",
+            "core": "观点 1 句 + 互相帮助的故事 + 双方的改变，三段对三点。",
+            "trap": "只写自己的改变、给朋友编名字、故事时态用成现在时，都会失分。",
             "vocab": [
-              "bring out the best in sb. 激发某人最好的一面",
-              "precious 珍贵的",
-              "change for the better 变得更好"
+              "in one's eyes 在某人看来",
+              "help sb. with sth. 在某方面帮助某人",
+              "in return 作为回报",
+              "no longer 不再",
+              "than ever before 比以往任何时候都"
             ]
           }
         }
       ],
       "handout": {
-        "title": "作文 · Words for Friendship 发言稿 · 满分攻略",
+        "title": "书面表达 · 发言稿《Words for Friendship》写作讲义",
         "corePoints": [
-          "审题：体裁是发言稿（开头称呼 Dear teachers and classmates 已给出，结尾用 Thank you for listening! 致谢）；三个要点：心目中的友谊 → 我与朋友的故事 → 友谊带给“我们双方”的改变，缺一不可。",
-          "时态：谈看法用一般现在时（true friendship is like ...）；讲故事用一般过去时（failed / noticed / went through）；谈变化可用现在完成时（have changed for the better）或一般过去时。",
-          "结构：开头（已给）+ 一句观点 → 故事（起因—朋友怎么做—一起努力）→ 双方的改变 + 总结句 → 致谢。",
-          "高分句型：... is like a warm light that guides us through dark days（比喻 + 定语从句）；Instead of just doing ..., she ...；Thanks to ..., both of us have changed for the better.；not only ... but also ...；..., while ...（对比双方的变化）。",
-          "范文亮点：比喻开篇点题；故事细节具体（耐心讲错题、分享笔记、每天下午一起练习）；用 both of us 和 while 写出两个人的变化，紧扣要点 3 中的“你们”。"
+          "审题：以李华的身份在英语社团故事分享会上发言；称呼和开场白已给出，不计入词数；三个要点：① 简要概括你心目中的友谊；② 你与朋友之间的故事；③ 友谊带给你们（双方）的改变；不写真实的人名、校名；100 词左右。",
+          "结构：开场（给出）+ 观点 1 句 → 故事（起因 → 朋友的话 → 互相帮助）→ 改变（双方进步 → 我更自信、她敢开口 → 更亲密 → 点题）→ Thank you for listening!",
+          "时态：故事用一般过去时（failed, felt, sat, said, helped）；观点和改变用一般现在时（means, are doing, am, is）。",
+          "范文关键句：In my eyes, friendship means helping each other and growing together. / She was weak in English, so I helped her practise speaking in return. / I am more confident in maths, and she is no longer afraid to speak English in class.",
+          "高分句型：mean doing sth.；直接引语（Don't worry. Let's work on it together.）；so … in return；比较级 much better / more confident / closer than ever before；no longer；make us better people。"
         ],
         "vocabulary": [
-          "friendship 友谊",
-          "honor 荣幸",
-          "in my eyes 在我看来",
-          "guide 引导",
-          "bring out the best in sb. 激发某人最好的一面",
+          "in one's eyes 在某人看来",
+          "mean doing sth. 意味着做某事",
+          "each other 互相",
           "fail a test 考试不及格",
-          "comfort 安慰",
-          "patiently 耐心地",
-          "go through 仔细查看；逐一过一遍",
-          "encourage each other 互相鼓励",
-          "thanks to 多亏；由于",
-          "precious 珍贵的",
-          "change for the better 变得更好",
-          "confident 自信的"
+          "upset 难过的",
+          "beside 在……旁边",
+          "work on 致力于",
+          "help sb. with sth. 在某方面帮助某人",
+          "be weak in 在……方面薄弱",
+          "in return 作为回报",
+          "practise doing 练习做",
+          "do better in 在……方面做得更好",
+          "confident 自信的",
+          "no longer 不再",
+          "than ever before 比以往任何时候都"
         ],
-        "tips": "开头一段已给出，不计入词数；范文正文约 120 词，考场上写到 100 词左右即可，可以把故事部分压缩成三四句。全文不要出现真实的人名、校名。"
+        "tips": "第 3 点的“你们”指双方，你和朋友的改变都要写；朋友只称 my best friend / she，不编名字。开场白已给出，直接写观点；结尾用 Thank you for listening! 致谢。自己写的部分 100 词左右（90–110）。"
       },
       "translation": [
         {
@@ -5936,7 +5939,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's my great honor to share my ideas and story about friendship here.",
-          "zh": "我很荣幸能在这里分享我对友谊的看法以及我的友谊故事。",
+          "zh": "很荣幸能在这里和大家分享我对友谊的看法和我的友谊故事。",
           "words": [
             {
               "w": "honor",
@@ -5957,35 +5960,30 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In my eyes, true friendship is like a warm light that guides us through dark days and helps us bring out the best in each other.",
-          "zh": "在我看来，真正的友谊就像一束温暖的光，引领我们走过黑暗的日子，帮助我们激发出彼此身上最好的一面。",
+          "en": "In my eyes, friendship means helping each other and growing together.",
+          "zh": "在我看来，友谊就是互相帮助、共同成长。",
           "words": [
             {
-              "w": "in my eyes",
+              "w": "in one's eyes",
               "pos": "phr.",
-              "zh": "在我看来"
+              "zh": "在某人看来"
             },
             {
-              "w": "guide",
+              "w": "mean",
               "pos": "v.",
-              "zh": "引导；指引"
-            },
-            {
-              "w": "bring out the best in sb",
-              "pos": "phr.",
-              "zh": "激发出某人最好的一面"
+              "zh": "意味着；就是"
             },
             {
               "w": "each other",
               "pos": "phr.",
-              "zh": "彼此；互相"
+              "zh": "互相"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last term, I failed an important math test and felt deeply upset.",
-          "zh": "上学期，我一次重要的数学考试没有及格，心里非常难过。",
+          "en": "Last term, I failed a maths test and felt very upset.",
+          "zh": "上学期，我数学考试没及格，心里非常难过。",
           "words": [
             {
               "w": "term",
@@ -5995,154 +5993,146 @@ window.JINAN_PAPERS.push({
             {
               "w": "fail",
               "pos": "v.",
-              "zh": "（考试）不及格；失败"
+              "zh": "（考试）不及格"
             },
             {
-              "w": "deeply",
-              "pos": "adv.",
-              "zh": "深深地；非常"
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "难过的；心烦的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "My best friend, Lin, noticed my sadness at once.",
-          "zh": "我最好的朋友林立刻察觉到了我的难过。",
+          "en": "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
+          "zh": "我最好的朋友在我身边坐下，对我说：“别担心，我们一起来攻克它。”",
           "words": [
             {
-              "w": "notice",
+              "w": "beside",
+              "pos": "prep.",
+              "zh": "在……旁边"
+            },
+            {
+              "w": "worry",
               "pos": "v.",
-              "zh": "注意到；察觉"
+              "zh": "担心"
             },
             {
-              "w": "sadness",
-              "pos": "n.",
-              "zh": "难过；悲伤"
-            },
-            {
-              "w": "at once",
+              "w": "work on",
               "pos": "phr.",
-              "zh": "立刻"
+              "zh": "致力于；努力改进"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Instead of just comforting me, she patiently went through every mistake with me after school and shared her study notes.",
-          "zh": "她没有只是安慰我，而是放学后耐心地陪我把每一道错题都过了一遍，还把她的学习笔记分享给了我。",
+          "en": "After that, she helped me with maths every afternoon.",
+          "zh": "从那以后，她每天下午都帮我补数学。",
           "words": [
             {
-              "w": "instead of",
+              "w": "after that",
               "pos": "phr.",
-              "zh": "而不是；代替"
+              "zh": "从那以后"
             },
             {
-              "w": "comfort",
-              "pos": "v.",
-              "zh": "安慰"
-            },
-            {
-              "w": "patiently",
-              "pos": "adv.",
-              "zh": "耐心地"
-            },
-            {
-              "w": "go through",
+              "w": "help sb. with sth.",
               "pos": "phr.",
-              "zh": "仔细查看；逐一过一遍"
-            },
-            {
-              "w": "note",
-              "pos": "n.",
-              "zh": "笔记"
+              "zh": "在某方面帮助某人"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Every afternoon, we encouraged each other and practiced together.",
-          "zh": "每天下午，我们都互相鼓励，一起练习。",
+          "en": "She was weak in English, so I helped her practise speaking in return.",
+          "zh": "她英语比较薄弱，于是作为回报，我帮她练习说英语。",
           "words": [
             {
-              "w": "encourage",
-              "pos": "v.",
-              "zh": "鼓励"
+              "w": "be weak in",
+              "pos": "phr.",
+              "zh": "在……方面薄弱"
             },
             {
-              "w": "practice",
+              "w": "practise",
               "pos": "v.",
               "zh": "练习"
+            },
+            {
+              "w": "in return",
+              "pos": "phr.",
+              "zh": "作为回报"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Thanks to this precious friendship, both of us have changed for the better.",
-          "zh": "多亏了这段珍贵的友谊，我们俩都变得更好了。",
+          "en": "Now both of us are doing much better in our studies.",
+          "zh": "现在，我们俩的学习都进步了很多。",
           "words": [
             {
-              "w": "thanks to",
+              "w": "both of us",
               "pos": "phr.",
-              "zh": "多亏；由于"
+              "zh": "我们俩都"
             },
             {
-              "w": "precious",
-              "pos": "adj.",
-              "zh": "珍贵的"
+              "w": "do better in",
+              "pos": "phr.",
+              "zh": "在……方面做得更好"
             },
             {
-              "w": "change for the better",
-              "pos": "phr.",
-              "zh": "向好的方向转变；变得更好"
+              "w": "study",
+              "pos": "n.",
+              "zh": "学习（studies 学业）"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I not only improved my math grades but also became much more confident, while Lin learned how to explain ideas more clearly.",
-          "zh": "我不仅提高了数学成绩，还变得自信多了；而林也学会了如何把思路讲解得更清楚。",
+          "en": "I am more confident in maths, and she is no longer afraid to speak English in class.",
+          "zh": "我对数学更有信心了，她也不再害怕在课堂上说英语了。",
           "words": [
-            {
-              "w": "not only ... but also ...",
-              "pos": "phr.",
-              "zh": "不仅……而且……"
-            },
-            {
-              "w": "improve",
-              "pos": "v.",
-              "zh": "提高；改善"
-            },
             {
               "w": "confident",
               "pos": "adj.",
-              "zh": "自信的"
+              "zh": "自信的；有信心的"
             },
             {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "而；然而（表对比）"
+              "w": "no longer",
+              "pos": "phr.",
+              "zh": "不再"
             },
             {
-              "w": "explain",
-              "pos": "v.",
-              "zh": "解释；讲解"
+              "w": "be afraid to do sth.",
+              "pos": "phr.",
+              "zh": "害怕做某事"
             }
           ]
         },
         {
           "para": 4,
-          "en": "True friends really make our lives brighter and fuller!",
-          "zh": "真正的朋友确实让我们的生活更加明亮、更加充实！",
+          "en": "We are also closer than ever before.",
+          "zh": "我们的关系也比以往任何时候都更亲密了。",
           "words": [
             {
-              "w": "bright",
+              "w": "close",
               "pos": "adj.",
-              "zh": "明亮的；光明的"
+              "zh": "亲密的（比较级 closer）"
             },
             {
-              "w": "full",
+              "w": "than ever before",
+              "pos": "phr.",
+              "zh": "比以往任何时候都"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "True friends make us better people.",
+          "zh": "真正的朋友会让我们成为更好的人。",
+          "words": [
+            {
+              "w": "true",
               "pos": "adj.",
-              "zh": "充实的；满的"
+              "zh": "真正的"
             }
           ]
         },
@@ -6152,13 +6142,361 @@ window.JINAN_PAPERS.push({
           "zh": "谢谢大家的聆听！",
           "words": [
             {
-              "w": "thank you for doing sth",
+              "w": "thank sb. for doing sth.",
               "pos": "phr.",
-              "zh": "感谢你做某事"
+              "zh": "因做某事而感谢某人"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 发言稿（友谊故事分享会）：本质是“一句观点 + 一个故事 + 一段改变”，用面对全体师生讲话的口吻写",
+          "audience": "英语社团“Words for Friendship”故事分享会上的老师和同学——听众要听到你怎么看友谊、发生过什么、友谊让你们变成了什么样",
+          "person": "第一人称：讲观点和故事用 I / my，讲双方的变化用 we / both of us；朋友用 my best friend / she 称呼；结束语面向听众",
+          "tense": "概括友谊、谈现在的改变、结尾的道理用一般现在时（means, are doing, am, is, make）；讲故事用一般过去时（failed, felt, sat, said, helped, was）；朋友的原话用直接引语，保留祈使句 Don't worry. Let's …",
+          "wordLimit": "100 词左右，开头已给出，不计入总词数；按 90–110 词把握。本文自己写的部分（含结束语 Thank you for listening!）105 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear teachers and classmates,",
+            "I am Li Hua. It's my great honor to share my ideas and story about friendship here."
+          ],
+          "points": [
+            {
+              "point": "简要概括你心目中的友谊",
+              "quote": "In my eyes, friendship means helping each other and growing together."
+            },
+            {
+              "point": "讲述你与朋友之间的故事（起因 → 朋友怎么做 → 互相帮助）",
+              "quote": [
+                "Last term, I failed a maths test and felt very upset.",
+                "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
+                "After that, she helped me with maths every afternoon.",
+                "She was weak in English, so I helped her practise speaking in return."
+              ]
+            },
+            {
+              "point": "谈谈友谊带给你们（双方）的改变",
+              "quote": [
+                "Now both of us are doing much better in our studies.",
+                "I am more confident in maths, and she is no longer afraid to speak English in class.",
+                "We are also closer than ever before.",
+                "True friends make us better people."
+              ]
+            },
+            {
+              "point": "格式：发言稿结束语，向听众致谢",
+              "quote": "Thank you for listening!"
+            }
+          ],
+          "notes": [
+            "身份是李华，称呼和开场白已经给出，照抄后直接写第 1 个要点；不要再写 I am very glad to stand here … 之类重复开场的话，白白占用词数。",
+            "三个要点的顺序就是发言稿的结构：观点（1 句）→ 故事（主体，4 句左右）→ 改变（3–4 句）。",
+            "第 3 点问的是“带给你们的改变”——“你们”指你和朋友双方，只写自己的变化会被判要点不全。",
+            "不得出现真实的人名、校名：朋友就称 my best friend / she，不要编一个像真名的名字（如 Wang Fang、Lin）。",
+            "题目开头引用的罗曼·罗兰名言只是背景，不必硬译进文章；用简单准确的英文说清自己对友谊的理解即可。",
+            "发言稿要有听众意识：结尾用 Thank you for listening! 致谢；语气真诚、口语化，但不随意。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 称呼 + 开场（已给出）+ 观点（1 句）",
+            "content": "照抄 Dear teachers and classmates, 和开场两句，紧接一句：In my eyes, friendship means helping each other and growing together.",
+            "purpose": "完成要点 1；“互相帮助、共同成长”同时为下面的故事和改变定下线索。"
+          },
+          {
+            "part": "第 2 段 · 故事（4 句，约 50 词）",
+            "content": "我数学考砸了很难过 → 朋友坐到身边鼓励我（直接引语）→ 她每天下午帮我补数学 → 她英语弱，我帮她练口语作为回报。",
+            "purpose": "完成要点 2；故事本身就是“互相帮助”，与观点句对应。"
+          },
+          {
+            "part": "第 3 段 · 改变（4 句，约 41 词）",
+            "content": "双方学习都进步了 → 我更有信心、她敢开口说英语（一人一句）→ 关系更亲密 → 点题：真正的朋友让我们变得更好。",
+            "purpose": "完成要点 3；“你们”双方的改变都写到，最后一句回扣“共同成长”。"
+          },
+          {
+            "part": "第 4 段 · 结束语",
+            "content": "Thank you for listening!",
+            "purpose": "发言稿格式完整，礼貌收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄开头，紧接一句话亮出你心中的友谊",
+            "detail": "称呼和开场白是给出的，原样照抄（称呼后用逗号）。第 1 个要点只要“简要概括”，一句话就够：In my eyes, friendship means helping each other and growing together. in my eyes（在我看来）引出观点；mean doing sth. 表示“意味着……”，helping 和 growing 两个动名词并列，句子工整。这句话埋下两条线索——“互相帮助”由故事来证明，“共同成长”由改变来证明。",
+            "write": "In my eyes, friendship means helping each other and growing together.",
+            "why": "观点一句到位，又给全文定下了结构，阅卷老师读到这里就能预期后面写什么。"
+          },
+          {
+            "title": "故事起因：一句交代“我遇到了什么困难”",
+            "detail": "讲故事从一般现在时切换到一般过去时。起因要真实、具体：Last term, I failed a maths test and felt very upset. fail 在这里是“考试不及格”，fail a test；felt very upset 写出心情。时间状语 Last term 放句首，一下子把听众带进故事。",
+            "write": "Last term, I failed a maths test and felt very upset.",
+            "why": "困难具体，后面“朋友帮我”才有分量；时间、事件、心情一句交代清楚。"
+          },
+          {
+            "title": "朋友的反应：用直接引语写出那句暖心的话",
+            "detail": "朋友做了什么、说了什么，是故事最打动人的地方。sat down beside me 是动作（beside 在……旁边，不要写成 besides）；said 后面用逗号和引号，直接写原话：\"Don't worry. Let's work on it together.\" Don't worry 是安慰，Let's work on it together 是行动的约定——work on 表示“致力于、努力解决”，it 指数学这门难题。",
+            "write": "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
+            "why": "直接引语让人物“开口说话”，听众能感到朋友的温暖；Let's … together 又呼应了观点里的 together。"
+          },
+          {
+            "title": "互相帮助：她帮我，我也帮她",
+            "detail": "观点说的是 helping each other，所以帮助必须是双向的。先写她帮我：After that, she helped me with maths every afternoon.（help sb. with sth.，every afternoon 说明坚持）。再写我帮她：She was weak in English, so I helped her practise speaking in return. be weak in 表示“在……方面薄弱”；so 引出结果；help sb. (to) do sth.，这里省略 to；in return（作为回报）点明是“互相”。",
+            "write": [
+              "After that, she helped me with maths every afternoon.",
+              "She was weak in English, so I helped her practise speaking in return."
+            ],
+            "why": "双向帮助把“互相帮助”写实了，也为第 3 点“你们双方的改变”做好铺垫。"
+          },
+          {
+            "title": "改变 ①：双方都进步——一人一句，用比较级",
+            "detail": "回到一般现在时谈现在的变化。先总说：Now both of us are doing much better in our studies.（both of us 点明是两个人；do better in 是 do well in 的比较级，much 修饰比较级）。再分说，一人一句：I am more confident in maths（我对数学更有信心），and she is no longer afraid to speak English in class（她不再害怕在课上说英语）。no longer 意为“不再”，be afraid to do sth. 害怕做某事。",
+            "write": [
+              "Now both of us are doing much better in our studies.",
+              "I am more confident in maths, and she is no longer afraid to speak English in class."
+            ],
+            "why": "“总—分”两句把双方的改变都写到，紧扣题目里的“你们”；比较级正是八上的重点语法。"
+          },
+          {
+            "title": "改变 ②：关系更近，再用一句话点题",
+            "detail": "友谊带来的改变不只在学习上，还在感情上：We are also closer than ever before.（close 的比较级是 closer，不能再加 more；than ever before 比以往任何时候都）。最后一句点题：True friends make us better people. make sb. + 名词作宾补，意为“使某人成为……”，回扣开头的 growing together。",
+            "write": [
+              "We are also closer than ever before.",
+              "True friends make us better people."
+            ],
+            "why": "从学习到感情，改变写得全面；点题句短而有力，首尾呼应。"
+          },
+          {
+            "title": "结束语：礼貌致谢",
+            "detail": "发言稿结尾要向听众致谢，单独成段：Thank you for listening! 也可以写 Thanks for listening!，都比 That's all. 更得体。",
+            "write": "Thank you for listening!",
+            "why": "发言稿格式完整，有始有终。"
+          },
+          {
+            "title": "交卷前自查",
+            "detail": "① 要点：观点、故事、双方的改变三项齐全，“改变”里既有我也有她；② 时态：故事全用一般过去时（failed, felt, sat, said, helped, was），观点和改变用一般现在时；③ 字数：自己写的部分 105 词（不含给出的开头）；④ 没有出现真实的人名、校名；⑤ 标点：直接引语的逗号和引号，Don't、Let's 的撇号。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数合适，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语言准确，有一定的句式和词汇变化；行文连贯；格式与语气符合发言稿，完全达到写作目的。下面几条逐项对照。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点各成一段：观点（friendship means helping each other and growing together）→ 故事（考试失利、朋友鼓励、互相补习）→ 改变（双方学习进步、我更自信、她敢开口、关系更近）。第 3 点写的是“你们”双方的改变，没有只写自己。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式在八年级范围内有变化：动名词作宾语（means helping … and growing …）、直接引语、祈使句（Don't worry. Let's …）、so 引导结果、比较级（much better, more confident, closer than ever before）、no longer、make us better people。搭配准确：fail a test, help sb. with sth., be weak in, in return, be afraid to do sth.。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "观点句里的“互相帮助”由第 2 段证明，“共同成长”由第 3 段证明，全文一条线。段内用 Last term → After that → Now 推进时间，用 so、in return、also 衔接；末句 True friends make us better people 回扣开头。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼和开场白照抄，结尾 Thank you for listening! 单独成段，发言稿格式完整；面对师生，语气真诚亲切。时态分工清楚：故事用一般过去时，观点和改变用一般现在时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "自己写的部分 105 词（不含给出的开头），符合“100 词左右”；朋友只用 my best friend / she 称呼，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My best friend Wang Fang always helps me …",
+            "right": "My best friend … she …",
+            "why": "题目要求不得出现真实的人名；编一个像真名的名字，阅卷时无法判断真假，有被扣分的风险。"
+          },
+          {
+            "wrong": "Last term, I fail a maths test and feel very upset.",
+            "right": "Last term, I failed a maths test and felt very upset.",
+            "why": "讲过去发生的故事用一般过去时；feel 的过去式是 felt。"
+          },
+          {
+            "wrong": "Now I am better at maths.（只写自己的变化）",
+            "right": "Now both of us are doing much better … I am more confident in maths, and she is no longer afraid to speak English in class.",
+            "why": "第 3 点问的是“带给你们的改变”，要写双方；只写自己算要点不全。"
+          },
+          {
+            "wrong": "We are more closer than before.",
+            "right": "We are closer than ever before.",
+            "why": "close 的比较级是 closer，前面不能再加 more。"
+          },
+          {
+            "wrong": "She was afraid of speak English in class.",
+            "right": "She was afraid to speak English in class. / She was afraid of speaking English in class.",
+            "why": "be afraid to do sth. 或 be afraid of doing sth.；of 是介词，后面要接动名词。"
+          },
+          {
+            "wrong": "I am very happy to stand here. Today I want to talk about friendship. …（重复开场）",
+            "right": "照抄开头后直接写观点：In my eyes, friendship means …",
+            "why": "开场白已给出，再重复一遍既浪费词数，又让要点 1 迟迟不出现。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "in one's eyes",
+            "pos": "phr.",
+            "zh": "在某人看来",
+            "note": "= in my opinion / to me",
+            "inEssay": "In my eyes",
+            "inEssayZh": "在我看来"
+          },
+          {
+            "w": "mean doing sth.",
+            "pos": "phr.",
+            "zh": "意味着做某事",
+            "note": "mean to do sth. 打算做某事",
+            "inEssay": "friendship means helping each other and growing together",
+            "inEssayZh": "友谊就是互相帮助、共同成长"
+          },
+          {
+            "w": "each other",
+            "pos": "phr.",
+            "zh": "互相",
+            "inEssay": "helping each other",
+            "inEssayZh": "互相帮助"
+          },
+          {
+            "w": "fail",
+            "pos": "v.",
+            "zh": "（考试）不及格；失败",
+            "note": "fail a test / an exam",
+            "inEssay": "I failed a maths test",
+            "inEssayZh": "我数学考试没及格"
+          },
+          {
+            "w": "upset",
+            "pos": "adj.",
+            "zh": "难过的；心烦的",
+            "inEssay": "felt very upset",
+            "inEssayZh": "心里非常难过"
+          },
+          {
+            "w": "beside",
+            "pos": "prep.",
+            "zh": "在……旁边",
+            "note": "besides 除……之外（还有）",
+            "inEssay": "sat down beside me",
+            "inEssayZh": "在我身边坐下"
+          },
+          {
+            "w": "work on",
+            "pos": "phr.",
+            "zh": "致力于；努力解决",
+            "inEssay": "Let's work on it together.",
+            "inEssayZh": "我们一起来攻克它。"
+          },
+          {
+            "w": "help sb. with sth.",
+            "pos": "phr.",
+            "zh": "在某方面帮助某人",
+            "inEssay": "she helped me with maths",
+            "inEssayZh": "她帮我补数学"
+          },
+          {
+            "w": "be weak in",
+            "pos": "phr.",
+            "zh": "在……方面薄弱",
+            "note": "反义：be good at",
+            "inEssay": "She was weak in English",
+            "inEssayZh": "她英语比较薄弱"
+          },
+          {
+            "w": "in return",
+            "pos": "phr.",
+            "zh": "作为回报",
+            "inEssay": "I helped her practise speaking in return",
+            "inEssayZh": "作为回报，我帮她练习说英语"
+          },
+          {
+            "w": "practise doing sth.",
+            "pos": "phr.",
+            "zh": "练习做某事",
+            "note": "美式拼写 practice",
+            "inEssay": "practise speaking",
+            "inEssayZh": "练习说（英语）"
+          },
+          {
+            "w": "do better in",
+            "pos": "phr.",
+            "zh": "在……方面做得更好",
+            "note": "do well in 的比较级",
+            "inEssay": "doing much better in our studies",
+            "inEssayZh": "学习进步了很多"
+          },
+          {
+            "w": "confident",
+            "pos": "adj.",
+            "zh": "自信的；有信心的",
+            "note": "名词 confidence",
+            "inEssay": "I am more confident in maths",
+            "inEssayZh": "我对数学更有信心了"
+          },
+          {
+            "w": "no longer",
+            "pos": "phr.",
+            "zh": "不再",
+            "inEssay": "she is no longer afraid to speak English in class",
+            "inEssayZh": "她不再害怕在课堂上说英语了"
+          },
+          {
+            "w": "than ever before",
+            "pos": "phr.",
+            "zh": "比以往任何时候都",
+            "inEssay": "closer than ever before",
+            "inEssayZh": "比以往任何时候都更亲密"
+          },
+          {
+            "w": "thank sb. for doing sth.",
+            "pos": "phr.",
+            "zh": "因做某事而感谢某人",
+            "inEssay": "Thank you for listening!",
+            "inEssayZh": "谢谢大家的聆听！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "In my eyes, friendship means helping each other and growing together.",
+            "zh": "在我看来，友谊就是互相帮助、共同成长。",
+            "pattern": "In my eyes, A means doing … and doing …",
+            "note": "一句话给概念下定义，适合观点类开头。迁移：In my eyes, success means doing your best and never giving up."
+          },
+          {
+            "en": "My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\"",
+            "zh": "我最好的朋友在我身边坐下，对我说：“别担心，我们一起来攻克它。”",
+            "pattern": "sb. + 动作 + and said, \"Don't worry. Let's …\"",
+            "note": "动作 + 直接引语写人物，比 She helped me 生动。迁移：My mum held my hand and said, \"Don't be afraid. Let's try again.\""
+          },
+          {
+            "en": "She was weak in English, so I helped her practise speaking in return.",
+            "zh": "她英语比较薄弱，于是作为回报，我帮她练习说英语。",
+            "pattern": "sb. was weak in …, so I helped sb. do sth. in return.",
+            "note": "写“互相帮助”的关键句，in return 点明双向。迁移：He was weak in maths, so I helped him with it in return."
+          },
+          {
+            "en": "I am more confident in maths, and she is no longer afraid to speak English in class.",
+            "zh": "我对数学更有信心了，她也不再害怕在课堂上说英语了。",
+            "pattern": "I am more + adj. in …, and she is no longer …",
+            "note": "写双方的改变一人一句，比较级 + no longer 对比前后。迁移：I am more patient now, and he is no longer late for class."
+          },
+          {
+            "en": "True friends make us better people.",
+            "zh": "真正的朋友会让我们成为更好的人。",
+            "pattern": "make sb. + 名词 / 形容词（宾语补足语）",
+            "note": "短句点题，适合放在发言稿或作文的最后一句。迁移：Good books make us wiser."
+          }
+        ],
+        "officialNote": "原参考范文自己写的部分（不含给出的开头）125 词，超出“100 词左右”；文中用 Lin 称呼朋友，而题目要求不得出现真实的人名，阅卷时无法判断名字是否真实。本范文用 my best friend / she 称呼朋友，自己写的部分 105 词，观点、故事、双方的改变各成一段。",
+        "wordCount": "正文 105 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Dear teachers and classmates,\n    I am Li Hua. It's my great honor to share my ideas and story about friendship here. In my eyes, friendship means helping each other and growing together.\n    Last term, I failed a maths test and felt very upset. My best friend sat down beside me and said, \"Don't worry. Let's work on it together.\" After that, she helped me with maths every afternoon. She was weak in English, so I helped her practise speaking in return.\n    Now both of us are doing much better in our studies. I am more confident in maths, and she is no longer afraid to speak English in class. We are also closer than ever before. True friends make us better people.\n    Thank you for listening!"
     }
   ],
   "summary": "2026年11月济南市历下区八年级上学期期中英语真题（含官方答案）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

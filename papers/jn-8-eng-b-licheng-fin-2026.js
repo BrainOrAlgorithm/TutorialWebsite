@@ -6059,21 +6059,370 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头、结尾已给出，不计入总词数）",
       "passage": "假定你是李华，你的英国笔友 Tom 想来你校参加防震科普志愿社团（Earthquake Prevention Public Welfare Volunteer Association）活动。请你根据提示内容，给 Tom 写一封英文回信，介绍相关情况。\n内容：\n1. 社团所科普的防震基本知识（2–3 条）；\n2. 志愿者的主要工作；\n3. 你参加该社团后的收获。\n\n要求：\n1. 词数：100 词左右，开头、结尾已给出，不计入总词数；\n2. 条理清晰，行文连贯，可适当增加细节，不得出现真实校名、人名；\n\nDear Tom,\nI'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association. ________________________\nYours,\nLi Hua",
-      "modelEssay": "Dear Tom,\n\nI'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association. Let me share some details with you.\n\nFirst, our club teaches practical earthquake safety tips. If an earthquake happens indoors, stay calm, hide under a sturdy desk, and protect your head and neck. Never take the lift, and stay away from windows or tall shelves. When outdoors, move quickly to an open space away from buildings and power lines.\n\nAs volunteers, we design safety posters, give short speeches to younger students, and organize regular emergency drills in our school and nearby communities.\n\nSince joining the club, I have not only mastered life-saving skills, but also improved my teamwork and communication abilities. I truly look forward to working with you!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Tom,\n    I'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association. Let me tell you something about it.\n    Our association teaches people what to do in an earthquake. First, stay calm. Second, if you are indoors, hide under a strong desk and protect your head. Don't take the lift. Third, if you are outdoors, go to an open area and keep away from tall buildings.\n    As volunteers, we make posters, give talks in the community, and help our school hold earthquake drills.\n    Since I joined the association, I have learned a lot. Now I know how to protect myself and others, and I have become braver and more helpful. I hope you can join us soon!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 书信（回信）：给英国笔友 Tom 介绍学校的防震科普志愿社团——教大家什么、志愿者做什么、我有什么收获",
+          "audience": "英国笔友 Tom。他想来参加这个社团，所以回信要把社团的情况讲清楚，并欢迎他加入",
+          "person": "第一人称 I / we（我、我们社团）；讲防震知识时直接对 Tom 说，用祈使句和 you（if you are indoors …）",
+          "tense": "介绍社团和志愿者的工作用一般现在时（teaches, make, give, help）；防震知识用祈使句（stay, hide, protect, Don't take, go, keep away）；收获用现在完成时（have learned, have become），since 从句用一般过去时（joined）；Now I know 用一般现在时",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。开头（Dear Tom, / I'm glad to hear … Association.）和结尾（Yours, / Li Hua）已给出，不计入总词数：正文 105 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Tom,",
+            "I'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "过渡：接上已给出的开头句，引出介绍",
+              "quote": "Let me tell you something about it."
+            },
+            {
+              "point": "要点 1 · 社团所科普的防震基本知识（3 条：保持冷静；室内躲到结实的桌下、护住头部、不乘电梯；户外到空旷处、远离高楼）",
+              "quote": [
+                "Our association teaches people what to do in an earthquake.",
+                "First, stay calm.",
+                "Second, if you are indoors, hide under a strong desk and protect your head.",
+                "Don't take the lift.",
+                "Third, if you are outdoors, go to an open area and keep away from tall buildings."
+              ]
+            },
+            {
+              "point": "要点 2 · 志愿者的主要工作（制作海报、社区讲座、协助学校开展地震演练）",
+              "quote": "As volunteers, we make posters, give talks in the community, and help our school hold earthquake drills."
+            },
+            {
+              "point": "要点 3 · 参加社团后的收获（学会保护自己和他人，更勇敢、更乐于助人）",
+              "quote": [
+                "Since I joined the association, I have learned a lot.",
+                "Now I know how to protect myself and others, and I have become braver and more helpful."
+              ]
+            },
+            {
+              "point": "结尾：欢迎 Tom 加入",
+              "quote": "I hope you can join us soon!"
+            }
+          ],
+          "notes": [
+            "开头句和结尾都已给出，不计入词数。开头句停在社团名称后面，接着写一句过渡（Let me tell you something about it.），自然引出下文。",
+            "要点 1 明确要求 2–3 条防震知识：写满 3 条，用 First / Second / Third 标清楚，阅卷老师一条一条数得出来；只写一条会丢要点分。",
+            "防震知识用祈使句（Stay calm. / Don't take the lift.）写，像真正的安全提示，简洁有力；条件用 if you are indoors / outdoors 区分场景。",
+            "收获用现在完成时 + since：Since I joined the association, I have learned a lot.——since 从句用一般过去时，主句用现在完成时。",
+            "社团全称很长，开头句已经写过，正文用 our association / the association 指代即可，不必重复。",
+            "不得出现真实校名、人名：our school、the community 这样的泛称就够了。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（已给出）+ 过渡（1 句）",
+            "content": "Dear Tom, / I'm glad to hear that you want to join … Association. + Let me tell you something about it.",
+            "purpose": "回应 Tom 想加入社团的来信，一句过渡引出介绍。"
+          },
+          {
+            "part": "第 2 段 · 要点 1：防震知识（5 句，约 47 词）",
+            "content": "总起 1 句（社团教大家地震时怎么做）→ First 保持冷静 → Second 室内：躲到结实的桌下、护住头部；不乘电梯 → Third 户外：到空旷处、远离高楼。",
+            "purpose": "先总后分，3 条知识用序数词标出，条理清晰，满足“2–3 条”的要求。"
+          },
+          {
+            "part": "第 3 段 · 要点 2：志愿者的主要工作（1 句，约 17 词）",
+            "content": "As volunteers, we make posters, give talks in the community, and help our school hold earthquake drills.",
+            "purpose": "三项工作并列成一句，紧凑完整。"
+          },
+          {
+            "part": "第 4 段 · 要点 3：收获 + 欢迎加入（3 句，约 34 词）",
+            "content": "Since I joined the association, I have learned a lot. → 知识上：知道如何保护自己和他人；品质上：更勇敢、更乐于助人 → I hope you can join us soon!",
+            "purpose": "收获分“学到的本领”和“个人的变化”两层；最后欢迎 Tom，呼应开头。"
+          },
+          {
+            "part": "落款（已给出）",
+            "content": "Yours, / Li Hua",
+            "purpose": "照抄。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接上开头，用一句过渡引出介绍",
+            "detail": "开头句已经回应了 Tom 想加入社团，但还没有进入正题。补一句 Let me tell you something about it.（let sb. do sth. 让某人做某事；it 指这个社团），告诉 Tom“下面我来介绍”，自然过渡到正文。这一句和已给出的开头句放在同一段。",
+            "write": "Let me tell you something about it.",
+            "why": "过渡句让开头和正文衔接自然，书信语气亲切。"
+          },
+          {
+            "title": "要点 1 先总起：社团教大家什么",
+            "detail": "第二段写防震知识，先用一句总起：Our association teaches people what to do in an earthquake.（teach sb. sth. 教某人某事；what to do 是“疑问词 + 不定式”，意思是“该做什么”）。社团全称很长，用 Our association 指代即可。这句总起说明下面三条都是“地震时该怎么做”。",
+            "write": "Our association teaches people what to do in an earthquake.",
+            "why": "先总后分，读者一看就知道下面要讲什么；what to do 结构简洁地道。"
+          },
+          {
+            "title": "三条防震知识：序数词标号 + 祈使句",
+            "detail": "按“通用 → 室内 → 户外”的顺序写 3 条：First, stay calm.（最基本的一条，任何场景都适用）。Second, if you are indoors, hide under a strong desk and protect your head. Don't take the lift.（if 条件句交代场景，主句是祈使句；indoors 是副词，前面不加 in；否定祈使句 Don't + 动词原形）。Third, if you are outdoors, go to an open area and keep away from tall buildings.（keep away from 远离，from 不能漏）。祈使句就是安全提示的语气，直接、有力。",
+            "write": [
+              "First, stay calm.",
+              "Second, if you are indoors, hide under a strong desk and protect your head.",
+              "Don't take the lift.",
+              "Third, if you are outdoors, go to an open area and keep away from tall buildings."
+            ],
+            "why": "First / Second / Third 让 3 条知识一目了然，正好满足“2–3 条”的要求；室内、户外两个场景都照顾到，内容实用准确。"
+          },
+          {
+            "title": "要点 2：志愿者的主要工作——三个动作并列",
+            "detail": "第三段用 As volunteers（作为志愿者）开头，直接点明说的是“志愿者的工作”。三项工作用并列谓语一口气写完：make posters（制作海报）、give talks in the community（在社区做讲座）、help our school hold earthquake drills（协助学校开展地震演练，help sb. do sth.，hold 用原形）。三项之间用逗号，最后一项前加 and。",
+            "write": "As volunteers, we make posters, give talks in the community, and help our school hold earthquake drills.",
+            "why": "一句话写清三项主要工作，紧凑完整；As volunteers 让这一要点非常醒目。"
+          },
+          {
+            "title": "要点 3：收获——现在完成时 + since，分两层写",
+            "detail": "第四段写收获。先概括：Since I joined the association, I have learned a lot.（since 引导时间状语从句，从句用一般过去时 joined，主句用现在完成时 have learned）。再分两层写具体收获：本领上，Now I know how to protect myself and others（how to do 如何做）；品质上，I have become braver and more helpful（比较级 braver、more helpful 写出“变化”）。",
+            "write": [
+              "Since I joined the association, I have learned a lot.",
+              "Now I know how to protect myself and others, and I have become braver and more helpful."
+            ],
+            "why": "先概括后具体，收获既有“学会了什么”也有“变成了什么样的人”，充实可信；since + 现在完成时是八年级下册的重点语法，用得准确。"
+          },
+          {
+            "title": "结尾：欢迎 Tom 加入，接上落款",
+            "detail": "最后一句回到 Tom 身上：I hope you can join us soon!（hope + 从句），表达欢迎和期待，与开头“你想加入”首尾呼应。然后照抄 Yours, / Li Hua。",
+            "write": "I hope you can join us soon!",
+            "why": "首尾呼应，书信结构完整，语气热情友好。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 三个要点：防震知识（3 条）、志愿者工作、收获是否都有；② 祈使句用动词原形（stay, hide, protect, take, go, keep），否定用 Don't；③ indoors / outdoors 前不加 in，keep away from 的 from 没漏；④ Since I joined …, I have learned …，时态正确；⑤ 正文 105 词（开头、结尾不计入），没有真实校名、人名。",
+            "why": "这篇最容易丢分的是防震知识条数不够和 since 句的时态，逐项核对，确保第一档。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，有一定的句式变化；上下文连贯；格式得体，达到写作目的。本文三个要点各成一段，防震知识写满 3 条，语言没有错误。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：总起句 + 3 条防震知识（stay calm；室内 hide under a strong desk and protect your head、Don't take the lift；户外 go to an open area and keep away from tall buildings）；要点 2：make posters, give talks in the community, help our school hold earthquake drills；要点 3：know how to protect myself and others、become braver and more helpful。结尾欢迎 Tom 加入，回应他的来信。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "句式有变化：what to do / how to do（疑问词 + 不定式）、if 条件句 + 祈使句、否定祈使句 Don't …、并列谓语（make …, give …, and help …）、since 时间状语从句 + 现在完成时、比较级 braver / more helpful。短语准确：stay calm、keep away from、give a talk、hold earthquake drills、help sb. do sth.。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "过渡句 → 防震知识 → 志愿者工作 → 收获 → 欢迎，层次分明。防震知识用 First / Second / Third 排序，第三段用 As volunteers 点题，第四段 Since … 和 Now … 前后衔接。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头句、落款与题目一致；正文用 our association 指代社团全称；对笔友语气亲切，结尾 I hope you can join us soon! 热情自然。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 105 词（开头、结尾不计入），符合“100 词左右”；用 our school、the community 泛称，没有真实校名和人名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "If you are in indoors, hide under a desk.",
+            "right": "If you are indoors, hide under a strong desk.",
+            "why": "indoors、outdoors 是副词，本身就是“在室内 / 在户外”，前面不能再加 in。"
+          },
+          {
+            "wrong": "Don't to take the lift. / Not take the lift.",
+            "right": "Don't take the lift.",
+            "why": "否定祈使句是 Don't + 动词原形。"
+          },
+          {
+            "wrong": "Go to an open area and keep away tall buildings.",
+            "right": "Go to an open area and keep away from tall buildings.",
+            "why": "“远离”是 keep away from，from 不能漏。"
+          },
+          {
+            "wrong": "Since I joined the association, I learned a lot.",
+            "right": "Since I joined the association, I have learned a lot.",
+            "why": "since 引导的时间状语从句表示“自从……以来”，主句要用现在完成时。"
+          },
+          {
+            "wrong": "Since I have joined the association, I have learned a lot.",
+            "right": "Since I joined the association, I have learned a lot.",
+            "why": "since 从句说的是过去某个时间点发生的动作，用一般过去时。"
+          },
+          {
+            "wrong": "防震知识只写一条：Hide under a desk.",
+            "right": "写满 2–3 条，并用 First / Second / Third 标出",
+            "why": "题目明确要求 2–3 条，只写一条要点不完整，会被扣分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "association",
+            "pos": "n.",
+            "zh": "协会；社团",
+            "inEssay": "Our association",
+            "inEssayZh": "我们社团"
+          },
+          {
+            "w": "teach sb. what to do",
+            "pos": "phr.",
+            "zh": "教某人该做什么",
+            "note": "疑问词 + 不定式",
+            "inEssay": "teaches people what to do in an earthquake",
+            "inEssayZh": "教大家发生地震时该怎么做"
+          },
+          {
+            "w": "earthquake",
+            "pos": "n.",
+            "zh": "地震",
+            "inEssay": "in an earthquake",
+            "inEssayZh": "发生地震时"
+          },
+          {
+            "w": "stay calm",
+            "pos": "phr.",
+            "zh": "保持冷静",
+            "inEssay": "First, stay calm.",
+            "inEssayZh": "第一，保持冷静。"
+          },
+          {
+            "w": "indoors",
+            "pos": "adv.",
+            "zh": "在室内",
+            "note": "反义词 outdoors 在户外；前面不加 in",
+            "inEssay": "if you are indoors",
+            "inEssayZh": "如果你在室内"
+          },
+          {
+            "w": "hide",
+            "pos": "v.",
+            "zh": "躲藏",
+            "note": "hide-hid-hidden",
+            "inEssay": "hide under a strong desk",
+            "inEssayZh": "躲到结实的桌子下面"
+          },
+          {
+            "w": "protect",
+            "pos": "v.",
+            "zh": "保护",
+            "note": "protect … from … 保护……免受……",
+            "inEssay": "protect your head",
+            "inEssayZh": "护住你的头部"
+          },
+          {
+            "w": "take the lift",
+            "pos": "phr.",
+            "zh": "乘电梯",
+            "note": "lift 英式，elevator 美式",
+            "inEssay": "Don't take the lift.",
+            "inEssayZh": "不要乘电梯。"
+          },
+          {
+            "w": "open area",
+            "pos": "phr.",
+            "zh": "空旷的地方",
+            "inEssay": "go to an open area",
+            "inEssayZh": "到空旷的地方去"
+          },
+          {
+            "w": "keep away from",
+            "pos": "phr.",
+            "zh": "远离",
+            "inEssay": "keep away from tall buildings",
+            "inEssayZh": "远离高楼"
+          },
+          {
+            "w": "poster",
+            "pos": "n.",
+            "zh": "海报",
+            "inEssay": "we make posters",
+            "inEssayZh": "我们制作海报"
+          },
+          {
+            "w": "give a talk",
+            "pos": "phr.",
+            "zh": "做讲座；做报告",
+            "inEssay": "give talks in the community",
+            "inEssayZh": "在社区里做讲座"
+          },
+          {
+            "w": "hold a drill",
+            "pos": "phr.",
+            "zh": "开展演练",
+            "note": "drill n. 演练；演习",
+            "inEssay": "help our school hold earthquake drills",
+            "inEssayZh": "协助学校开展地震演练"
+          },
+          {
+            "w": "since",
+            "pos": "conj.",
+            "zh": "自从……以来",
+            "note": "主句用现在完成时，从句用一般过去时",
+            "inEssay": "Since I joined the association",
+            "inEssayZh": "自从我加入社团以来"
+          },
+          {
+            "w": "how to do sth.",
+            "pos": "phr.",
+            "zh": "如何做某事",
+            "inEssay": "how to protect myself and others",
+            "inEssayZh": "如何保护自己和他人"
+          },
+          {
+            "w": "helpful",
+            "pos": "adj.",
+            "zh": "乐于助人的；有帮助的",
+            "inEssay": "braver and more helpful",
+            "inEssayZh": "更勇敢、更乐于助人"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Our association teaches people what to do in an earthquake.",
+            "zh": "我们社团教大家发生地震时该怎么做。",
+            "pattern": "teach sb. what to do / how to do …",
+            "note": "“疑问词 + 不定式”作宾语，简洁地道。迁移：Our teacher teaches us how to learn English well."
+          },
+          {
+            "en": "Second, if you are indoors, hide under a strong desk and protect your head.",
+            "zh": "第二，如果你在室内，要躲到结实的桌子下面，并护住头部。",
+            "pattern": "If you are …, do A and do B.（if 条件句 + 祈使句）",
+            "note": "写安全提示、注意事项的标准句式。迁移：If you get lost, stay where you are and call your parents."
+          },
+          {
+            "en": "As volunteers, we make posters, give talks in the community, and help our school hold earthquake drills.",
+            "zh": "作为志愿者，我们制作海报，在社区里做讲座，还协助学校开展地震演练。",
+            "pattern": "As + 身份, we do A, do B, and do C.",
+            "note": "一句话列出几项工作，紧凑完整。迁移：As monitors, we clean the classroom, help our classmates, and organize class meetings."
+          },
+          {
+            "en": "Since I joined the association, I have learned a lot.",
+            "zh": "自从加入社团以来，我学到了很多。",
+            "pattern": "Since + 一般过去时, 主句现在完成时.",
+            "note": "写“收获、变化”的必备句型。迁移：Since I came to this school, I have made many new friends."
+          },
+          {
+            "en": "Now I know how to protect myself and others, and I have become braver and more helpful.",
+            "zh": "现在我知道该如何保护自己和他人，而且变得更勇敢、更乐于助人了。",
+            "pattern": "Now I know how to …, and I have become + 比较级.",
+            "note": "收获分两层：学会的本领 + 自身的变化。迁移：Now I know how to cook, and I have become more independent."
+          }
+        ],
+        "officialNote": "原参考范文正文（不含已给出的开头句和落款）109 词，接近“100 词左右”的上限；防震知识列了室内、室外多项。本范文把防震知识精选为 3 条并用 First / Second / Third 标出，志愿者工作并列成一句，收获分“本领 + 品质”两层，正文 105 词。",
+        "wordCount": "正文 105 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "en": "Dear Tom,",
-          "zh": "亲爱的 Tom：",
+          "zh": "亲爱的汤姆：",
           "words": []
         },
         {
           "para": 2,
           "en": "I'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association.",
-          "zh": "听说你想加入我们的防震科普志愿社团（防震公益志愿者协会），我很高兴。",
+          "zh": "很高兴听说你想加入我们的防震科普志愿社团。",
           "words": [
             {
-              "w": "be glad to do",
+              "w": "be glad to do sth.",
               "pos": "phr.",
               "zh": "很高兴做某事"
             },
@@ -6090,17 +6439,12 @@ window.JINAN_PAPERS.push({
             {
               "w": "prevention",
               "pos": "n.",
-              "zh": "预防；防止"
+              "zh": "预防"
             },
             {
               "w": "public welfare",
               "pos": "phr.",
               "zh": "公益"
-            },
-            {
-              "w": "volunteer",
-              "pos": "n.",
-              "zh": "志愿者"
             },
             {
               "w": "association",
@@ -6111,52 +6455,49 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Let me share some details with you.",
-          "zh": "让我和你分享一些具体情况吧。",
+          "en": "Let me tell you something about it.",
+          "zh": "让我给你介绍一下这个社团吧。",
           "words": [
             {
-              "w": "share ... with",
+              "w": "let sb. do sth.",
               "pos": "phr.",
-              "zh": "与……分享"
-            },
-            {
-              "w": "detail",
-              "pos": "n.",
-              "zh": "细节；详情"
+              "zh": "让某人做某事"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, our club teaches practical earthquake safety tips.",
-          "zh": "首先，我们社团传授实用的地震安全要点。",
+          "en": "Our association teaches people what to do in an earthquake.",
+          "zh": "我们社团教大家发生地震时该怎么做。",
           "words": [
             {
-              "w": "club",
-              "pos": "n.",
-              "zh": "社团；俱乐部"
+              "w": "teach sb. sth.",
+              "pos": "phr.",
+              "zh": "教某人某事"
             },
             {
-              "w": "practical",
-              "pos": "adj.",
-              "zh": "实用的"
-            },
-            {
-              "w": "safety",
-              "pos": "n.",
-              "zh": "安全"
-            },
-            {
-              "w": "tip",
-              "pos": "n.",
-              "zh": "提示；小建议"
+              "w": "what to do",
+              "pos": "phr.",
+              "zh": "该做什么（疑问词 + 不定式）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "If an earthquake happens indoors, stay calm, hide under a sturdy desk, and protect your head and neck.",
-          "zh": "如果在室内遇到地震，要保持冷静，躲到结实的桌子下面，并护住头部和颈部。",
+          "en": "First, stay calm.",
+          "zh": "第一，保持冷静。",
+          "words": [
+            {
+              "w": "stay calm",
+              "pos": "phr.",
+              "zh": "保持冷静"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Second, if you are indoors, hide under a strong desk and protect your head.",
+          "zh": "第二，如果你在室内，要躲到结实的桌子下面，并护住头部。",
           "words": [
             {
               "w": "indoors",
@@ -6164,12 +6505,12 @@ window.JINAN_PAPERS.push({
               "zh": "在室内"
             },
             {
-              "w": "stay calm",
-              "pos": "phr.",
-              "zh": "保持冷静"
+              "w": "hide",
+              "pos": "v.",
+              "zh": "躲藏（hide-hid-hidden）"
             },
             {
-              "w": "sturdy",
+              "w": "strong",
               "pos": "adj.",
               "zh": "结实的；坚固的"
             },
@@ -6177,40 +6518,30 @@ window.JINAN_PAPERS.push({
               "w": "protect",
               "pos": "v.",
               "zh": "保护"
-            },
-            {
-              "w": "neck",
-              "pos": "n.",
-              "zh": "脖子；颈部"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Never take the lift, and stay away from windows or tall shelves.",
-          "zh": "千万不要乘电梯，要远离窗户和高大的架子。",
+          "en": "Don't take the lift.",
+          "zh": "不要乘电梯。",
           "words": [
+            {
+              "w": "take",
+              "pos": "v.",
+              "zh": "乘坐（交通工具）"
+            },
             {
               "w": "lift",
               "pos": "n.",
-              "zh": "电梯"
-            },
-            {
-              "w": "stay away from",
-              "pos": "phr.",
-              "zh": "远离"
-            },
-            {
-              "w": "shelf",
-              "pos": "n.",
-              "zh": "架子（复数 shelves）"
+              "zh": "电梯（英式；美式为 elevator）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "When outdoors, move quickly to an open space away from buildings and power lines.",
-          "zh": "如果在室外，要迅速转移到远离建筑物和电线的空旷地带。",
+          "en": "Third, if you are outdoors, go to an open area and keep away from tall buildings.",
+          "zh": "第三，如果你在户外，要到空旷的地方去，远离高楼。",
           "words": [
             {
               "w": "outdoors",
@@ -6218,31 +6549,26 @@ window.JINAN_PAPERS.push({
               "zh": "在户外"
             },
             {
-              "w": "open space",
+              "w": "open area",
               "pos": "phr.",
-              "zh": "空地；开阔地带"
+              "zh": "空旷的地方"
             },
             {
-              "w": "away from",
+              "w": "keep away from",
               "pos": "phr.",
               "zh": "远离"
-            },
-            {
-              "w": "power line",
-              "pos": "phr.",
-              "zh": "电线；输电线"
             }
           ]
         },
         {
           "para": 4,
-          "en": "As volunteers, we design safety posters, give short speeches to younger students, and organize regular emergency drills in our school and nearby communities.",
-          "zh": "作为志愿者，我们设计安全宣传海报，给低年级的同学做简短的演讲，还在学校和附近社区定期组织应急演练。",
+          "en": "As volunteers, we make posters, give talks in the community, and help our school hold earthquake drills.",
+          "zh": "作为志愿者，我们制作海报，在社区里做讲座，还协助学校开展地震演练。",
           "words": [
             {
-              "w": "design",
-              "pos": "v.",
-              "zh": "设计"
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
             },
             {
               "w": "poster",
@@ -6250,78 +6576,70 @@ window.JINAN_PAPERS.push({
               "zh": "海报"
             },
             {
-              "w": "give a speech",
+              "w": "give a talk",
               "pos": "phr.",
-              "zh": "发表演讲"
-            },
-            {
-              "w": "organize",
-              "pos": "v.",
-              "zh": "组织"
-            },
-            {
-              "w": "regular",
-              "pos": "adj.",
-              "zh": "定期的；有规律的"
-            },
-            {
-              "w": "emergency drill",
-              "pos": "phr.",
-              "zh": "应急演练"
+              "zh": "做讲座；做报告"
             },
             {
               "w": "community",
               "pos": "n.",
               "zh": "社区"
-            }
-          ]
-        },
-        {
-          "para": 5,
-          "en": "Since joining the club, I have not only mastered life-saving skills, but also improved my teamwork and communication abilities.",
-          "zh": "加入社团以来，我不仅掌握了救生技能，还提高了团队合作能力和沟通能力。",
-          "words": [
+            },
             {
-              "w": "master",
+              "w": "hold",
               "pos": "v.",
-              "zh": "掌握"
+              "zh": "举行；开展"
             },
             {
-              "w": "life-saving",
-              "pos": "adj.",
-              "zh": "救生的；救命的"
-            },
-            {
-              "w": "teamwork",
+              "w": "drill",
               "pos": "n.",
-              "zh": "团队合作"
-            },
-            {
-              "w": "communication",
-              "pos": "n.",
-              "zh": "交流；沟通"
-            },
-            {
-              "w": "ability",
-              "pos": "n.",
-              "zh": "能力"
+              "zh": "演练；演习"
             }
           ]
         },
         {
           "para": 5,
-          "en": "I truly look forward to working with you!",
-          "zh": "我真心期待和你一起做志愿工作！",
+          "en": "Since I joined the association, I have learned a lot.",
+          "zh": "自从加入社团以来，我学到了很多。",
           "words": [
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真诚地；真正地"
+              "w": "since",
+              "pos": "conj.",
+              "zh": "自从……以来（主句常用现在完成时）"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Now I know how to protect myself and others, and I have become braver and more helpful.",
+          "zh": "现在我知道该如何保护自己和他人，而且变得更勇敢、更乐于助人了。",
+          "words": [
+            {
+              "w": "how to do sth.",
+              "pos": "phr.",
+              "zh": "如何做某事"
             },
             {
-              "w": "look forward to doing",
-              "pos": "phr.",
-              "zh": "期待做某事"
+              "w": "brave",
+              "pos": "adj.",
+              "zh": "勇敢的（比较级 braver）"
+            },
+            {
+              "w": "helpful",
+              "pos": "adj.",
+              "zh": "乐于助人的；有帮助的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I hope you can join us soon!",
+          "zh": "希望你能早日加入我们！",
+          "words": [
+            {
+              "w": "hope",
+              "pos": "v.",
+              "zh": "希望"
             }
           ]
         },
@@ -6332,7 +6650,7 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -6342,18 +6660,18 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "假定你是李华，你的英国笔友 Tom 想来你校参加防震科普志愿社团（Earthquake Prevention Public Welfare Volunteer Association）活动。请你根据提示内容，给 Tom 写一封英文回信，介绍相关情况。\n内容：\n1. 社团所科普的防震基本知识（2–3 条）；\n2. 志愿者的主要工作；\n3. 你参加该社团后的收获。\n\n要求：\n1. 词数：100 词左右，开头、结尾已给出，不计入总词数；\n2. 条理清晰，行文连贯，可适当增加细节，不得出现真实校名、人名；\n\nDear Tom,\nI'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association. ________________________\nYours,\nLi Hua",
-          "answer": "Dear Tom,\n\nI'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association. Let me share some details with you.\n\nFirst, our club teaches practical earthquake safety tips. If an earthquake happens indoors, stay calm, hide under a sturdy desk, and protect your head and neck. Never take the lift, and stay away from windows or tall shelves. When outdoors, move quickly to an open space away from buildings and power lines.\n\nAs volunteers, we design safety posters, give short speeches to younger students, and organize regular emergency drills in our school and nearby communities.\n\nSince joining the club, I have not only mastered life-saving skills, but also improved my teamwork and communication abilities. I truly look forward to working with you!\n\nYours,\nLi Hua",
+          "answer": "Dear Tom,\n    I'm glad to hear that you want to join our Earthquake Prevention Public Welfare Volunteer Association. Let me tell you something about it.\n    Our association teaches people what to do in an earthquake. First, stay calm. Second, if you are indoors, hide under a strong desk and protect your head. Don't take the lift. Third, if you are outdoors, go to an open area and keep away from tall buildings.\n    As volunteers, we make posters, give talks in the community, and help our school hold earthquake drills.\n    Since I joined the association, I have learned a lot. Now I know how to protect myself and others, and I have become braver and more helpful. I hope you can join us soon!\nYours,\nLi Hua",
           "score": 25,
           "knowledgePoint": "书面表达 · 书信（防震知识 + 志愿工作 + 个人收获）",
-          "analysis": "**① 审题**：体裁是给英国笔友 Tom 的回信，人称用第一人称 I / we 和第二人称 you；介绍防震知识和志愿者的工作用一般现在时，讲自己参加社团后的收获用现在完成时（Since joining the club, I have ...）。开头句和结尾 Yours, Li Hua 已给出，不计入 100 词左右的词数。\n**② 要点**：① 社团所科普的防震基本知识 2–3 条（如室内保持冷静、躲到结实的桌下、护住头颈、不乘电梯、远离窗户；室外跑到空旷处、远离建筑和电线）；② 志愿者的主要工作（如设计安全海报、给低年级同学做讲座、组织应急演练）；③ 自己参加社团后的收获（如掌握救生技能、提高团队合作和沟通能力）。\n**③ 结构**：开头句后接过渡句 Let me share some details with you. → 第二段写防震知识（First, ... If an earthquake happens indoors, ... Never ... When outdoors, ...）→ 第三段写志愿工作（As volunteers, we design ..., give ..., and organize ...）→ 第四段写收获并表达期待（Since joining the club, I have not only ..., but also ... I truly look forward to working with you!）。\n**④ 检查**：三个要点是否齐全；防震知识是否写够 2–3 条；时态是否正确（have mastered、have improved）；祈使句是否用动词原形（stay、hide、protect）；有没有出现真实的人名和校名；词数是否在 100 词左右。",
+          "analysis": "**① 审题**：体裁是给英国笔友 Tom 的回信，人称用第一人称 I / we，讲防震知识时对 Tom 用祈使句和 you；介绍社团和志愿工作用一般现在时，收获用现在完成时（Since I joined the association, I have learned a lot.）。开头句和结尾 Yours, Li Hua 已给出，不计入 100 词左右的词数。\n**② 要点**：① 防震基本知识 2–3 条（First, stay calm.；Second, if you are indoors, hide under a strong desk and protect your head. Don't take the lift.；Third, if you are outdoors, go to an open area and keep away from tall buildings.）；② 志愿者的主要工作（make posters, give talks in the community, help our school hold earthquake drills）；③ 收获（know how to protect myself and others；become braver and more helpful）。\n**③ 结构**：开头句后接过渡句 Let me tell you something about it. → 第二段防震知识（总起 + First / Second / Third）→ 第三段 As volunteers, we … → 第四段 Since I joined …, I have learned a lot. … I hope you can join us soon!\n**④ 检查**：防震知识是否写够 2–3 条；祈使句用动词原形、否定用 Don't；indoors / outdoors 前不加 in；since 句时态是否正确；有没有真实的人名和校名；正文约 105 词。",
           "handout": {
-            "core": "三段主体：防震知识（祈使句）→ 志愿工作（As volunteers, we ...）→ 收获（Since ..., I have not only ... but also ...）。",
-            "trap": "要点 1 要求写 2–3 条防震知识，只写一条会丢要点分；收获部分要用现在完成时。",
+            "core": "三段主体：防震知识（First / Second / Third + 祈使句）→ 志愿工作（As volunteers, we …）→ 收获（Since …, I have …）。",
+            "trap": "要点 1 要求写 2–3 条防震知识，只写一条会丢要点分；since 从句用一般过去时，主句用现在完成时。",
             "vocab": [
               "earthquake n. 地震",
               "stay calm 保持冷静",
-              "emergency drill 应急演练",
-              "look forward to doing 期待做某事"
+              "keep away from 远离",
+              "earthquake drill 地震演练"
             ]
           }
         }
@@ -6361,32 +6679,33 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "书面表达《给笔友 Tom 介绍防震科普志愿社团》满分攻略",
         "corePoints": [
-          "审题：书信体，写给英国笔友 Tom 的回信，第一人称；介绍防震知识和志愿工作用一般现在时，讲自己的收获用现在完成时（Since joining the club, I have ...）。三个要点缺一不可：① 社团所科普的防震基本知识 2–3 条；② 志愿者的主要工作；③ 自己参加社团后的收获。",
-          "结构：开头句已给出，接一句过渡（Let me share some details with you.）→ 第二段防震知识（First, ... If ..., ... Never ... When outdoors, ...）→ 第三段志愿工作（As volunteers, we ...）→ 第四段收获 + 期待（Since joining the club, I have not only ... but also ... I truly look forward to working with you!）。",
-          "防震知识词块：stay calm 保持冷静；hide under a sturdy desk 躲到结实的桌子下面；protect your head and neck 保护头部和颈部；never take the lift 不要乘电梯；stay away from windows 远离窗户；move to an open space 转移到空旷地带；away from buildings and power lines 远离建筑物和电线。",
-          "高分句型：If an earthquake happens indoors, ...（条件状语从句 + 祈使句）；When outdoors, ...（省略句，= When you are outdoors）；As volunteers, we ...；Since joining the club, I have not only mastered ..., but also improved ...；I truly look forward to working with you!",
-          "志愿工作词块：design safety posters 设计安全海报；give short speeches to younger students 给低年级学生做简短演讲；organize regular emergency drills 定期组织应急演练；nearby communities 附近社区。"
+          "审题：书信体，写给英国笔友 Tom 的回信，第一人称；开头句（I'm glad to hear that you want to join our … Association.）和落款已给出，不计入词数。三个要点：① 社团所科普的防震基本知识 2–3 条；② 志愿者的主要工作；③ 参加社团后的收获。",
+          "结构：过渡句 Let me tell you something about it. → 第二段防震知识（Our association teaches people what to do in an earthquake. + First / Second / Third）→ 第三段志愿工作（As volunteers, we …）→ 第四段收获 + 欢迎（Since I joined the association, I have learned a lot. … I hope you can join us soon!）。",
+          "防震知识（祈使句）：First, stay calm.；Second, if you are indoors, hide under a strong desk and protect your head. Don't take the lift.；Third, if you are outdoors, go to an open area and keep away from tall buildings.",
+          "志愿工作与收获：make posters, give talks in the community, help our school hold earthquake drills；Now I know how to protect myself and others, and I have become braver and more helpful.",
+          "易错点：indoors / outdoors 前不加 in；Don't + 动词原形；keep away from；since 从句用过去时、主句用现在完成时。"
         ],
         "vocabulary": [
           "earthquake 地震",
           "prevention 预防",
-          "volunteer 志愿者",
           "association 协会；社团",
-          "practical 实用的",
-          "safety tip 安全提示",
+          "what to do 该做什么",
+          "stay calm 保持冷静",
           "indoors 在室内",
-          "sturdy 结实的；坚固的",
-          "lift 电梯",
+          "hide 躲藏",
+          "protect 保护",
+          "take the lift 乘电梯",
           "outdoors 在户外",
-          "power line 电线",
+          "open area 空旷的地方",
+          "keep away from 远离",
           "poster 海报",
-          "emergency drill 应急演练",
+          "give a talk 做讲座",
           "community 社区",
-          "master 掌握",
-          "teamwork 团队合作",
-          "look forward to doing 期待做某事"
+          "drill 演练",
+          "since 自从",
+          "helpful 乐于助人的"
         ],
-        "tips": "范文正文（不含已给出的开头句和结尾 Yours, Li Hua）约 109 词，符合“100 词左右”的要求。考场上防震知识写 2–3 条即可，不必面面俱到；写完检查祈使句用动词原形（stay、hide、protect、move），收获部分用现在完成时（have mastered、have improved），文中不要出现真实的人名和校名。"
+        "tips": "防震知识一定要写够 2–3 条，用 First / Second / Third 标清楚；收获用现在完成时。本范文正文 105 词（开头句和落款不计入），符合“100 词左右”；文中不要出现真实的人名和校名。"
       }
     }
   ]

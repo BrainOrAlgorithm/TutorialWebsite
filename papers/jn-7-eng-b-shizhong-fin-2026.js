@@ -5118,15 +5118,357 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数80左右",
       "passage": "某中学生英文网站正在开展以“我的课外活动”为主题的征文活动。假定你是李华，请你用英文写一篇短文投稿，介绍你在课外时间喜欢做的一项活动。内容包括：你喜欢的课外活动是什么；你通常在什么时间、什么地点进行这项活动；你为什么喜欢这项活动；分享你的一次活动经历及感受。\n注意：词数80左右，开头已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "My Favourite After-School Activity\n\n    My favourite after-school activity is playing badminton. I usually play it with my classmates on the school sports field from 5:00 p.m. to 5:45 p.m. every Tuesday and Thursday.\n\n    I love badminton because it helps me keep fit and relax after a busy day of classes. Last Friday, our class held a small badminton match. Although I fell behind at first, I never gave up and finally won a close game with my partner's encouragement. I felt so proud and happy!\n\n    Playing badminton brings me both health and true friendship.",
+      "modelEssay": "My Favorite After-School Activity\n    My favorite after-school activity is playing table tennis. I usually play it with my friends in the school gym after school on Tuesdays and Thursdays.\n    I love it because it's exciting. It also helps me keep fit and relax after a busy day.\n    Last month, I took part in a table tennis match at school. I lost the first game, but I didn't give up. My friends cheered for me, and I won in the end. I felt really proud!",
+      "writingGuide": {
+        "task": {
+          "genre": "说明 + 记叙短文 · 网站征文投稿：主题“我的课外活动”。本质是“介绍一项活动（是什么、何时何地、为什么喜欢）+ 讲一次经历和感受”",
+          "audience": "中学生英文网站的读者——和你同龄的中学生。写作目的是让他们了解你喜欢的课外活动，并通过一次真实经历感受到这项活动的乐趣",
+          "person": "第一人称 I：介绍自己的活动、喜欢的原因、经历和感受都用 I；朋友用 my friends",
+          "tense": "介绍活动和喜欢的原因用一般现在时（is, play, love, helps）——这是平时的习惯和看法；分享经历和感受用一般过去时（took part in, lost, didn't give up, cheered, won, felt）",
+          "wordLimit": "词数 80 左右，“左右”按 72–88 词把握。题目注明“开头已给出，不计入总词数”，但本卷题面并没有印出所给的开头（原卷信息缺失）。因此本范文自拟标题，并把标题和正文一起控制在 72–88 词以内：全文 84 词（其中正文 80 词），无论标题算不算，都符合要求",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "要点 1 · 你喜欢的课外活动是什么",
+              "quote": "My favorite after-school activity is playing table tennis."
+            },
+            {
+              "point": "要点 2 · 通常在什么时间、什么地点进行（和谁一起）",
+              "quote": "I usually play it with my friends in the school gym after school on Tuesdays and Thursdays."
+            },
+            {
+              "point": "要点 3 · 为什么喜欢这项活动",
+              "quote": [
+                "I love it because it's exciting.",
+                "It also helps me keep fit and relax after a busy day."
+              ]
+            },
+            {
+              "point": "要点 4（上）· 分享一次活动经历",
+              "quote": [
+                "Last month, I took part in a table tennis match at school.",
+                "I lost the first game, but I didn't give up.",
+                "My friends cheered for me, and I won in the end."
+              ]
+            },
+            {
+              "point": "要点 4（下）· 这次经历的感受",
+              "quote": "I felt really proud!"
+            }
+          ],
+          "notes": [
+            "四个要点缺一不可，而且第 2 点是“时间 + 地点”两项：after school on Tuesdays and Thursdays（时间）、in the school gym（地点），都要写出来。",
+            "只介绍“一项”活动，不要把打球、画画、弹琴都写进去，否则每项都写不深，还会超字数。",
+            "第 4 点要写“一次”具体经历：什么时候（Last month）、发生了什么（输了一局、没放弃、最后赢了），再写感受，不能只写 I often play it with my friends. 这种平常的情况。",
+            "时态要切换：介绍习惯和原因用一般现在时，讲那一次经历用一般过去时。",
+            "不得出现真实的人名、校名：朋友就说 my friends，学校就说 at school / the school gym。",
+            "题目说“开头已给出”，但题面没有印出开头；考场上如果卷面印了开头，照抄开头、正文写 80 词左右即可，本范文的结构不变。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（自拟）",
+            "content": "My Favorite After-School Activity",
+            "purpose": "征文投稿要有标题，直接点明主题“我最喜欢的课外活动”。"
+          },
+          {
+            "part": "第 1 段 · 活动是什么 + 时间地点（2 句，约 25 词）",
+            "content": "My favorite after-school activity is … → 和谁、在哪里、什么时候。",
+            "purpose": "完成要点 1、2；第一句开门见山点题，第二句把“何时何地”一次说清。"
+          },
+          {
+            "part": "第 2 段 · 为什么喜欢（2 句，约 18 词）",
+            "content": "因为刺激有趣 → 还能保持健康、放松。",
+            "purpose": "完成要点 3；两个层次的理由：好玩 + 有好处。"
+          },
+          {
+            "part": "第 3 段 · 一次经历 + 感受（4 句，约 37 词）",
+            "content": "上个月参加比赛 → 输了第一局但没放弃 → 朋友加油，最后赢了 → 感到很自豪。",
+            "purpose": "完成要点 4；经历有起伏（先输后赢），感受自然而然地出来，是全文最生动的部分。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "定标题，第一句开门见山说出活动",
+            "detail": "先拟一个直接点题的标题 My Favorite After-School Activity（实词首字母大写，after-school 中间有连字符）。正文第一句回答要点 1：My favorite after-school activity is playing table tennis.——主语是 activity（单数），所以用 is；“打乒乓球”是一件事，用动名词 playing table tennis 作表语。球类前不加 the。",
+            "write": "My favorite after-school activity is playing table tennis.",
+            "why": "第一句就点明“是什么”，与标题呼应，阅卷老师立刻知道全文要写哪项活动。"
+          },
+          {
+            "title": "一句话交代“和谁、在哪里、什么时候”",
+            "detail": "要点 2 问“通常在什么时间、什么地点”。“通常”用频度副词 usually，放在实义动词 play 前面；it 指代 table tennis，避免重复。地点 in the school gym（学校体育馆），时间 after school on Tuesdays and Thursdays（每周二、周四放学后）——星期前用 on，加 -s 表示“每逢”。顺带加上 with my friends，交代和谁一起，为第三段“朋友加油”埋下伏笔。",
+            "write": "I usually play it with my friends in the school gym after school on Tuesdays and Thursdays.",
+            "why": "时间、地点、同伴一句写全，要点 2 的两项都能找到对应的词；一般现在时 + usually 准确表达“习惯”。"
+          },
+          {
+            "title": "写原因：先说“好玩”，再说“有好处”",
+            "detail": "要点 3 问“为什么喜欢”。第一层理由用 because 引出：I love it because it's exciting.（它很刺激）——exciting 形容“事物令人兴奋”。第二层用 also 递进：It also helps me keep fit and relax after a busy day.——help sb. do sth.（帮助某人做某事），keep fit（保持健康）和 relax（放松）两个动词原形用 and 并列。",
+            "write": [
+              "I love it because it's exciting.",
+              "It also helps me keep fit and relax after a busy day."
+            ],
+            "why": "理由有两层（有趣 + 健身放松），比只写 Because it's interesting. 充实；because、also 让句子衔接紧密。"
+          },
+          {
+            "title": "第三段：用一般过去时讲“一次”经历的开头",
+            "detail": "要点 4 要分享“一次”经历，所以先给出具体时间 Last month，时态切换成一般过去时：I took part in a table tennis match at school.（我在学校参加了一场乒乓球比赛）。take part in 是“参加（活动、比赛）”，过去式 took part in。",
+            "write": "Last month, I took part in a table tennis match at school.",
+            "why": "具体的时间和事件让经历“真实可感”，与第一段的“平时习惯”清楚地区分开。"
+          },
+          {
+            "title": "写经历的起伏：先输一局，再写不放弃",
+            "detail": "故事要有起伏才动人。先写困难：I lost the first game（我输了第一局）——lose 的过去式是 lost；再用 but 转折：but I didn't give up（但我没有放弃）。didn't 后面用动词原形 give up。",
+            "write": "I lost the first game, but I didn't give up.",
+            "why": "but 一转，人物的坚持就出来了，经历不再是平铺直叙。"
+          },
+          {
+            "title": "写转机和结果：朋友加油，最后赢了",
+            "detail": "接着写转机：My friends cheered for me（朋友们为我加油）——呼应第一段的 with my friends；结果：and I won in the end（最后我赢了），win 的过去式是 won，in the end 表示“最后”。两个分句用 and 连接，先因后果。",
+            "write": "My friends cheered for me, and I won in the end.",
+            "why": "“输—不放弃—加油—赢”的过程完整，前后照应（my friends），叙事连贯。"
+          },
+          {
+            "title": "一句话写感受，干脆收尾",
+            "detail": "经历写完，用一句感受收尾：I felt really proud!（我感到非常自豪！）——feel 的过去式是 felt，后面接形容词 proud；really 加强语气，感叹号表达激动的心情。“自豪”正是从“没放弃、最后赢了”中自然得出的。",
+            "write": "I felt really proud!",
+            "why": "感受单独成句，要点 4 的“感受”清清楚楚；一句收尾，不拖沓，也不超字数。"
+          },
+          {
+            "title": "全文五项自查",
+            "detail": "交卷前逐项检查：① 四个要点是否齐全——活动、时间地点、原因、一次经历及感受；② 时态：介绍习惯用一般现在时（is, play, love, helps），经历用一般过去时（took, lost, didn't give up, cheered, won, felt）；③ 不规则过去式 took、lost、won、felt 拼写正确；④ 没有真实人名、校名；⑤ 全文 84 词（正文 80 词），在 72–88 词之间。",
+            "why": "满分作文 = 要点全 + 时态对 + 结构清 + 字数合适，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，包含所有内容要点；语言准确，使用较丰富的词汇和句型；行文连贯；达到写作目的。本文逐条做到，具体见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：playing table tennis；要点 2：in the school gym（地点）+ after school on Tuesdays and Thursdays（时间），还交代了 with my friends；要点 3：exciting + keep fit and relax 两层理由；要点 4：Last month 的一场比赛（输一局—不放弃—赢下比赛）+ 感受 I felt really proud!"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法和拼写错误。七年级下册的核心表达用得准确：动名词作表语（is playing table tennis）、频度副词 usually、on Tuesdays、because / also / but / and 连接、help sb. do sth.、keep fit、take part in、give up、cheer for、in the end；不规则过去式 took、lost、won、felt 全部正确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应四个要点：是什么 + 何时何地 → 为什么 → 一次经历和感受。第一段的 with my friends 与第三段的 My friends cheered for me 前后呼应；经历段用 but 写出转折，用 and 写出结果，起伏清楚。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "作为征文投稿，有标题、分段、首行缩进；介绍部分用一般现在时，经历部分用一般过去时，切换准确；语言朴实真诚，适合同龄读者。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 84 词（正文 80 词），符合“80 词左右”；题面虽注明“开头已给出”却未印出开头，本范文把标题和正文一起控制在范围内，怎么计算都不超标；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My favorite after-school activity is play table tennis.",
+            "right": "My favorite after-school activity is playing table tennis.",
+            "why": "is 后面作表语的“活动”要用动名词 playing，不能直接用动词原形 play。"
+          },
+          {
+            "wrong": "I usually play the table tennis in Tuesday and Thursday.",
+            "right": "I usually play table tennis on Tuesdays and Thursdays.",
+            "why": "球类运动前不加 the；星期前用介词 on，加 -s 表示“每逢星期几”。"
+          },
+          {
+            "wrong": "It helps me to keep fit and relaxing.",
+            "right": "It helps me keep fit and relax.",
+            "why": "help sb. (to) do sth. 中两个并列动作形式要一致，都用动词原形。"
+          },
+          {
+            "wrong": "Last month, I take part in a match and win.",
+            "right": "Last month, I took part in a match and won.",
+            "why": "讲某一次过去的经历要用一般过去时；take、win 是不规则动词，过去式是 took、won。"
+          },
+          {
+            "wrong": "I lost the first game, but I didn't gave up.",
+            "right": "I lost the first game, but I didn't give up.",
+            "why": "didn't 后面用动词原形 give up，不能再用过去式。"
+          },
+          {
+            "wrong": "同时介绍打球、画画、弹琴三项活动",
+            "right": "只写一项活动，把时间地点、原因、经历写具体",
+            "why": "题目要求介绍“一项”活动；写多项既跑题又容易超字数，每项都只能一笔带过。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "favorite",
+            "pos": "adj.",
+            "zh": "最喜欢的",
+            "note": "英式拼写 favourite",
+            "inEssay": "My favorite after-school activity",
+            "inEssayZh": "我最喜欢的课外活动"
+          },
+          {
+            "w": "after-school activity",
+            "pos": "phr.",
+            "zh": "课外活动",
+            "inEssay": "after-school activity",
+            "inEssayZh": "课外活动"
+          },
+          {
+            "w": "play table tennis",
+            "pos": "phr.",
+            "zh": "打乒乓球",
+            "note": "= play ping-pong；球类前不加 the",
+            "inEssay": "playing table tennis",
+            "inEssayZh": "打乒乓球"
+          },
+          {
+            "w": "usually",
+            "pos": "adv.",
+            "zh": "通常",
+            "note": "频度副词放在实义动词前、be 动词后",
+            "inEssay": "I usually play it",
+            "inEssayZh": "我通常打乒乓球"
+          },
+          {
+            "w": "gym",
+            "pos": "n.",
+            "zh": "体育馆；健身房",
+            "inEssay": "in the school gym",
+            "inEssayZh": "在学校体育馆"
+          },
+          {
+            "w": "after school",
+            "pos": "phr.",
+            "zh": "放学后",
+            "inEssay": "after school on Tuesdays and Thursdays",
+            "inEssayZh": "每周二和周四放学后"
+          },
+          {
+            "w": "exciting",
+            "pos": "adj.",
+            "zh": "令人兴奋的；刺激的",
+            "note": "excited（人）感到兴奋的",
+            "inEssay": "it's exciting",
+            "inEssayZh": "它很刺激"
+          },
+          {
+            "w": "help sb. do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "note": "= help sb. to do sth.",
+            "inEssay": "helps me keep fit and relax",
+            "inEssayZh": "帮助我保持健康、放松下来"
+          },
+          {
+            "w": "keep fit",
+            "pos": "phr.",
+            "zh": "保持健康",
+            "inEssay": "keep fit",
+            "inEssayZh": "保持健康"
+          },
+          {
+            "w": "relax",
+            "pos": "v.",
+            "zh": "放松",
+            "inEssay": "relax after a busy day",
+            "inEssayZh": "在忙碌的一天之后放松下来"
+          },
+          {
+            "w": "take part in",
+            "pos": "phr.",
+            "zh": "参加（活动、比赛）",
+            "note": "过去式 took part in",
+            "inEssay": "I took part in a table tennis match",
+            "inEssayZh": "我参加了一场乒乓球比赛"
+          },
+          {
+            "w": "lose",
+            "pos": "v.",
+            "zh": "输掉",
+            "note": "lose – lost – lost；反义词 win – won – won",
+            "inEssay": "I lost the first game",
+            "inEssayZh": "我输掉了第一局"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "I didn't give up",
+            "inEssayZh": "我没有放弃"
+          },
+          {
+            "w": "cheer for sb.",
+            "pos": "phr.",
+            "zh": "为某人加油、欢呼",
+            "inEssay": "My friends cheered for me",
+            "inEssayZh": "朋友们为我加油"
+          },
+          {
+            "w": "in the end",
+            "pos": "phr.",
+            "zh": "最后；终于",
+            "note": "= at last / finally",
+            "inEssay": "I won in the end",
+            "inEssayZh": "最后我赢了"
+          },
+          {
+            "w": "proud",
+            "pos": "adj.",
+            "zh": "自豪的",
+            "note": "be proud of 为……自豪",
+            "inEssay": "I felt really proud!",
+            "inEssayZh": "我感到非常自豪！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "My favorite after-school activity is playing table tennis.",
+            "zh": "我最喜欢的课外活动是打乒乓球。",
+            "pattern": "My favorite … is doing sth.",
+            "note": "介绍爱好的开门句，is 后用动名词。迁移：My favorite hobby is drawing pictures."
+          },
+          {
+            "en": "I usually play it with my friends in the school gym after school on Tuesdays and Thursdays.",
+            "zh": "每周二和周四放学后，我通常和朋友们在学校体育馆打乒乓球。",
+            "pattern": "I usually do sth. with sb. + 地点 + 时间.",
+            "note": "英语里一般“地点在前、时间在后”。迁移：I usually swim with my cousin in the city pool on Saturday mornings."
+          },
+          {
+            "en": "It also helps me keep fit and relax after a busy day.",
+            "zh": "它还能帮助我保持健康，并在忙碌的一天之后放松下来。",
+            "pattern": "It also helps me do A and do B.",
+            "note": "写“好处 / 原因”的常用句。迁移：Reading also helps me learn more and relax."
+          },
+          {
+            "en": "I lost the first game, but I didn't give up.",
+            "zh": "我输掉了第一局，但我没有放弃。",
+            "pattern": "…, but I didn't give up.",
+            "note": "写经历中的转折，突出坚持。迁移：The homework was hard, but I didn't give up."
+          },
+          {
+            "en": "My friends cheered for me, and I won in the end.",
+            "zh": "朋友们为我加油，最后我赢了。",
+            "pattern": "Sb. cheered for me, and I … in the end.",
+            "note": "写经历的结果。迁移：My parents cheered for me, and I finished the race in the end."
+          }
+        ],
+        "officialNote": "原卷参考范文正文 94 词（不含标题），超出“80 词左右”。本范文全文 84 词（正文 80 词），四个要点一段一层，经历部分写出“输一局—不放弃—赢下比赛”的起伏。另：题目注明“开头已给出，不计入总词数”，但题面没有印出所给的开头，本范文按无开头处理。",
+        "wordCount": "全文 84 词"
+      },
       "translation": [
         {
           "para": 1,
-          "en": "My Favourite After-School Activity",
+          "heading": true,
+          "en": "My Favorite After-School Activity",
           "zh": "我最喜欢的课外活动",
           "words": [
             {
-              "w": "favourite",
+              "w": "favorite",
               "pos": "adj.",
               "zh": "最喜欢的"
             },
@@ -5140,50 +5482,71 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "活动"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "My favourite after-school activity is playing badminton.",
-          "zh": "我最喜欢的课外活动是打羽毛球。",
+          "en": "My favorite after-school activity is playing table tennis.",
+          "zh": "我最喜欢的课外活动是打乒乓球。",
           "words": [
             {
-              "w": "play badminton",
-              "pos": "phr.",
-              "zh": "打羽毛球"
+              "w": "table tennis",
+              "pos": "n.",
+              "zh": "乒乓球（play table tennis 打乒乓球）"
             }
           ]
         },
         {
           "para": 2,
-          "en": "I usually play it with my classmates on the school sports field from 5:00 p.m. to 5:45 p.m. every Tuesday and Thursday.",
-          "zh": "每周二和周四下午 5:00 到 5:45，我通常和同学们在学校运动场上打羽毛球。",
+          "en": "I usually play it with my friends in the school gym after school on Tuesdays and Thursdays.",
+          "zh": "每周二和周四放学后，我通常和朋友们在学校体育馆打乒乓球。",
           "words": [
             {
-              "w": "classmate",
+              "w": "usually",
+              "pos": "adv.",
+              "zh": "通常"
+            },
+            {
+              "w": "gym",
               "pos": "n.",
-              "zh": "同学"
+              "zh": "体育馆；健身房"
             },
             {
-              "w": "sports field",
+              "w": "after school",
               "pos": "phr.",
-              "zh": "运动场"
+              "zh": "放学后"
             },
             {
-              "w": "from ... to ...",
-              "pos": "phr.",
-              "zh": "从……到……"
+              "w": "Tuesday",
+              "pos": "n.",
+              "zh": "星期二（on Tuesdays 每逢周二）"
+            },
+            {
+              "w": "Thursday",
+              "pos": "n.",
+              "zh": "星期四"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I love badminton because it helps me keep fit and relax after a busy day of classes.",
-          "zh": "我喜欢羽毛球，因为它能帮助我保持健康，也能让我在忙碌了一天的课程之后放松下来。",
+          "en": "I love it because it's exciting.",
+          "zh": "我喜欢它，因为它很刺激。",
           "words": [
             {
-              "w": "help sb do sth",
+              "w": "exciting",
+              "pos": "adj.",
+              "zh": "令人兴奋的；刺激的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It also helps me keep fit and relax after a busy day.",
+          "zh": "它还能帮助我保持健康，并在忙碌的一天之后放松下来。",
+          "words": [
+            {
+              "w": "help sb. do sth.",
               "pos": "phr.",
               "zh": "帮助某人做某事"
             },
@@ -5196,18 +5559,23 @@ window.JINAN_PAPERS.push({
               "w": "relax",
               "pos": "v.",
               "zh": "放松"
+            },
+            {
+              "w": "busy",
+              "pos": "adj.",
+              "zh": "忙碌的"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Last Friday, our class held a small badminton match.",
-          "zh": "上周五，我们班举行了一场小型羽毛球比赛。",
+          "para": 4,
+          "en": "Last month, I took part in a table tennis match at school.",
+          "zh": "上个月，我在学校参加了一场乒乓球比赛。",
           "words": [
             {
-              "w": "hold",
-              "pos": "v.",
-              "zh": "举行（过去式 held）"
+              "w": "take part in",
+              "pos": "phr.",
+              "zh": "参加（took 是 take 的过去式）"
             },
             {
               "w": "match",
@@ -5217,78 +5585,58 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "Although I fell behind at first, I never gave up and finally won a close game with my partner's encouragement.",
-          "zh": "虽然我一开始落后了，但我始终没有放弃，最后在搭档的鼓励下赢下了一场比分胶着的比赛。",
+          "para": 4,
+          "en": "I lost the first game, but I didn't give up.",
+          "zh": "我输掉了第一局，但我没有放弃。",
           "words": [
             {
-              "w": "although",
-              "pos": "conj.",
-              "zh": "虽然；尽管"
+              "w": "lose",
+              "pos": "v.",
+              "zh": "输掉（过去式 lost）"
             },
             {
-              "w": "fall behind",
-              "pos": "phr.",
-              "zh": "落后"
-            },
-            {
-              "w": "at first",
-              "pos": "phr.",
-              "zh": "起初；一开始"
+              "w": "game",
+              "pos": "n.",
+              "zh": "（比赛中的）一局"
             },
             {
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
-            },
-            {
-              "w": "close",
-              "pos": "adj.",
-              "zh": "（比赛）势均力敌的；比分接近的"
-            },
-            {
-              "w": "encouragement",
-              "pos": "n.",
-              "zh": "鼓励"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I felt so proud and happy!",
-          "zh": "我感到非常自豪，也非常开心！",
-          "words": [
-            {
-              "w": "proud",
-              "pos": "adj.",
-              "zh": "自豪的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Playing badminton brings me both health and true friendship.",
-          "zh": "打羽毛球既给我带来了健康，也带来了真挚的友谊。",
+          "en": "My friends cheered for me, and I won in the end.",
+          "zh": "朋友们为我加油，最后我赢了。",
           "words": [
             {
-              "w": "bring sb sth",
+              "w": "cheer for sb.",
               "pos": "phr.",
-              "zh": "给某人带来某物"
+              "zh": "为某人加油、欢呼"
             },
             {
-              "w": "both ... and ...",
+              "w": "win",
+              "pos": "v.",
+              "zh": "赢（过去式 won）"
+            },
+            {
+              "w": "in the end",
               "pos": "phr.",
-              "zh": "……和……都；既……又……"
-            },
+              "zh": "最后；终于"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I felt really proud!",
+          "zh": "我感到非常自豪！",
+          "words": [
             {
-              "w": "health",
-              "pos": "n.",
-              "zh": "健康"
-            },
-            {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
+              "w": "proud",
+              "pos": "adj.",
+              "zh": "自豪的"
             }
           ]
         }
@@ -5297,34 +5645,51 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "某中学生英文网站正在开展以“我的课外活动”为主题的征文活动。假定你是李华，请你用英文写一篇短文投稿，介绍你在课外时间喜欢做的一项活动。内容包括：你喜欢的课外活动是什么；你通常在什么时间、什么地点进行这项活动；你为什么喜欢这项活动；分享你的一次活动经历及感受。\n注意：词数80左右，开头已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-          "answer": "My Favourite After-School Activity\n\n    My favourite after-school activity is playing badminton. I usually play it with my classmates on the school sports field from 5:00 p.m. to 5:45 p.m. every Tuesday and Thursday.\n\n    I love badminton because it helps me keep fit and relax after a busy day of classes. Last Friday, our class held a small badminton match. Although I fell behind at first, I never gave up and finally won a close game with my partner's encouragement. I felt so proud and happy!\n\n    Playing badminton brings me both health and true friendship.",
-          "score": 25
+          "answer": "My Favorite After-School Activity\n    My favorite after-school activity is playing table tennis. I usually play it with my friends in the school gym after school on Tuesdays and Thursdays.\n    I love it because it's exciting. It also helps me keep fit and relax after a busy day.\n    Last month, I took part in a table tennis match at school. I lost the first game, but I didn't give up. My friends cheered for me, and I won in the end. I felt really proud!",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 征文短文（我的课外活动：介绍 + 一次经历）",
+          "analysis": "**① 审题**：给中学生英文网站投稿，介绍一项课外活动；第一人称，介绍用一般现在时，经历用一般过去时；80 词左右，不得出现真实人名、校名（题目注明“开头已给出”，但题面未印出开头）。\n**② 要点**：① 活动：playing table tennis；② 时间地点：in the school gym after school on Tuesdays and Thursdays；③ 原因：exciting，helps me keep fit and relax；④ 一次经历：Last month … took part in a table tennis match … lost the first game, but … didn't give up … won in the end，感受：I felt really proud!\n**③ 结构**：是什么 + 何时何地 → 为什么 → 一次经历 + 感受。\n**④ 语言**：is playing（动名词作表语）；on Tuesdays；help sb. do sth.；didn't 后用原形；took、lost、won、felt。\n满分范文全文 84 词，见本题“满分参考范文”与“满分写作思路”。",
+          "handout": {
+            "core": "活动是什么 → 何时何地 → 为什么喜欢 → 一次经历（有起伏）+ 感受。",
+            "trap": "只写一项活动；时间、地点都要写；经历用一般过去时，didn't 后用动词原形。",
+            "vocab": [
+              "after-school activity 课外活动",
+              "keep fit 保持健康",
+              "take part in 参加",
+              "give up 放弃",
+              "cheer for 为……加油"
+            ]
+          }
         }
       ],
       "handout": {
-        "title": "书面表达《我的课外活动》· 审题、结构与范文亮点",
+        "title": "书面表达《我的课外活动》· 网站征文写作讲义",
         "corePoints": [
-          "审题要点：四个内容点缺一不可——① 喜欢的课外活动是什么；② 通常在什么时间、什么地点进行；③ 为什么喜欢；④ 分享一次活动经历及感受。人称用第一人称；介绍习惯和喜好用一般现在时，第 ④ 点的经历用一般过去时。",
-          "结构：开头点题（My favourite after-school activity is ...）→ 时间、地点（with my classmates on the school sports field from ... to ... every Tuesday and Thursday）→ 原因（because it helps me keep fit and relax）→ 一次经历 + 感受（Last Friday, ... I felt so proud and happy!）→ 结尾总结（Playing badminton brings me both health and true friendship.）。",
-          "高分句型：My favourite ... is doing ...；from ... to ... every ...；it helps me keep fit and relax；Although I fell behind at first, I never gave up and finally ...；with my partner's encouragement；bring me both A and B。",
-          "范文亮点：时间、地点、频率交代具体；用 Although 引导的让步状语从句写出比赛的起伏；never gave up、finally won 体现过程；结尾 both health and true friendship 回扣全文、升华感受。",
-          "注意：不得出现真实的人名、校名；题目说明“开头已给出，不计入总词数”，正文控制在 80 词左右（范文正文约 90 词）。"
+          "审题：给中学生英文网站投稿，主题“我的课外活动”，只介绍“一项”活动；第一人称；四个要点：① 活动是什么；② 通常在什么时间、什么地点；③ 为什么喜欢；④ 一次活动经历及感受。词数 80 左右；不得出现真实人名、校名。题目注明“开头已给出”，但本卷题面未印出开头。",
+          "时态：介绍习惯和原因用一般现在时（My favorite … is playing …, I usually play …, It helps me …）；讲“一次”经历用一般过去时（took part in, lost, didn't give up, cheered, won, felt）。",
+          "结构：My favorite after-school activity is playing table tennis. → I usually play it with my friends in the school gym after school on Tuesdays and Thursdays. → I love it because … It also helps me keep fit and relax … → Last month, I took part in … I lost the first game, but I didn't give up. … I felt really proud!",
+          "高分句型：is doing（动名词作表语）；usually + 动词；help sb. do sth.；…, but I didn't give up.；Sb. cheered for me, and I … in the end.",
+          "细节分：球类前不加 the；on Tuesdays（星期前用 on）；help me keep fit and relax（并列动词原形）；didn't 后用原形；不规则过去式 took / lost / won / felt。"
         ],
         "vocabulary": [
+          "favorite 最喜欢的",
           "after-school activity 课外活动",
-          "favourite 最喜欢的",
-          "badminton 羽毛球",
-          "sports field 运动场",
+          "play table tennis 打乒乓球",
+          "usually 通常",
+          "gym 体育馆",
+          "after school 放学后",
+          "exciting 令人兴奋的",
+          "help sb. do sth. 帮助某人做某事",
           "keep fit 保持健康",
           "relax 放松",
-          "hold a match 举行比赛",
-          "fall behind 落后",
+          "take part in 参加",
+          "lose 输（lost）",
           "give up 放弃",
-          "encouragement 鼓励",
-          "proud 自豪的",
-          "friendship 友谊"
+          "cheer for 为……加油",
+          "in the end 最后",
+          "proud 自豪的"
         ],
-        "tips": "动笔前先列出四个要点，写完逐条打勾检查；写经历用一般过去时（held、fell、gave、won、felt），写习惯和喜好用一般现在时（play、love、helps）。"
+        "tips": "动笔前先列四个要点，写完逐条打勾；经历要写“一次”具体的事，有起伏、有感受。本范文全文 84 词（正文 80 词），在 72–88 词之间；活动可以换成跑步、画画、弹钢琴等，框架不变。"
       }
     }
   ]

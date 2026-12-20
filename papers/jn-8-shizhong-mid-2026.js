@@ -5785,47 +5785,50 @@ window.JINAN_PAPERS.push({
           "stem": "假设你是 Peter，中秋国庆期间你来到济南，与笔友李华及家人度过美好时光。请根据以下 8 幅图片，以 Peter 的口吻写一篇旅行日志，记录图片中的小美好及你的感受。\n要求：\n1. 文中应包括所给图片的内容要点，可适当发挥，使文章连贯；\n2. 文中不得出现考生的真实姓名、校名等信息；\n3. 词数 100 左右，开头已给出，不计入总词数。\n\nOctober 6th, Sunny\nDear Diary,\n    I just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!",
           "visual": "g8-sz-writing-8panels",
           "wideVisual": true,
-          "answer": "October 6th, Sunny\nDear Diary,\n\nI just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!\n\nWhen I arrived at the station, Li Hua and his father gave me a warm welcome. At home, they treated me to a delicious Chinese dinner. During the holiday, I played Chinese chess happily with Li Hua's grandparents and even learned how to make mooncakes with his mum! We also took a relaxing walk around a scenic lake in Jinan, admiring the bridges and pavilions, and picked fresh fruit together in an autumn orchard.\n\nWhen it was time to leave, they all saw me off warmly at the door. Back home tonight, looking at our smiling photos on the wall, I feel truly touched. Jinan's beauty and their kindness will stay in my heart forever!",
+          "answer": "October 6th, Sunny\nDear Diary,\n    I just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!\n    When I arrived, Li Hua and his dad met me with flowers. That evening, his family treated me to a big dinner, and I felt at home. The next day, I watched his grandpa play Chinese chess with his dad. Then his mum taught us how to make mooncakes. It was great fun!\n    We also visited Baotu Spring and watched the water bubbling up. Later, we picked fresh fruit in an orchard.\n    When I left, Li Hua's family saw me off at the door. Now I'm looking at our photos and writing my diary. These happy moments will stay in my heart forever.",
           "score": 25,
-          "knowledgePoint": "看图写作 · 8 图串联的旅行日记",
-          "analysis": "**① 审题**：体裁是日记（旅行日志），以 Peter 的口吻用第一人称写；日期是 October 6th，假期已经结束，记叙假期经历用一般过去时，抒发此刻的感受用一般现在时；开头已给出，不计入词数，正文 100 词左右。\n**② 图片要点**：图①到站，李华和爸爸挥手、捧花迎接；图②和李华一家围坐吃饭；图③和李华的家人一起下棋；图④和李华妈妈、李华一起动手做食物（结合中秋节可写做月饼）；图⑤在湖边赏景（小桥、亭子）；图⑥在果园用篮子采摘水果；图⑦离开时在门口挥手告别；图⑧回家后在书桌前写日记，墙上贴着照片。\n**③ 结构**：开头（已给）→ 按时间顺序把 8 幅图合并为几个场景：迎接与家宴（①②）→ 节日体验（③④）→ 户外游玩（⑤⑥）→ 送别与回味（⑦⑧）→ 结尾一句抒情点题。\n**④ 语言**：用 When I arrived at ...、During the holiday、We also ...、When it was time to leave ... 等时间衔接语串联；积累 give sb. a warm welcome、treat sb. to sth.、learn how to make mooncakes、see sb. off 等短语；用现在分词短语（admiring ...、looking at ...）丰富句式。\n**结论**：范文按“抵达—家宴—下棋做月饼—游湖采摘—告别—回味”展开，覆盖全部 8 幅图，并以 Jinan's beauty and their kindness will stay in my heart forever! 收尾抒情。",
+          "knowledgePoint": "书面表达 · 看图写日记（8 图串联叙事 + 感受）",
+          "analysis": "**① 审题**：以 Peter 的口吻写旅行日记，日期、天气、称呼和开头两句已给出，不计入词数；要写出 8 幅图里的“小美好”和自己的感受；100 词左右。\n**② 看图列要点**：① 李华和爸爸捧花来接；② 家宴；③ 爷爷和李华爸爸下中国象棋，Peter 在旁观看；④ 李华妈妈教做月饼；⑤ 游趵突泉，看三股泉水上涌；⑥ 果园摘水果；⑦ 一家人在门口送别；⑧ 此刻看着照片写日记。\n**③ 结构**：在李华家（①—④）→ 外出游玩（⑤⑥）→ 告别与回味（⑦⑧），感受穿插其中，结尾点题。\n**④ 语言**：记叙用一般过去时，图⑧用现在进行时，结尾用一般将来时；treat sb. to sth.、watch sb. do sth.、teach sb. how to do sth.、see sb. off。范文自己写的部分 103 词。",
           "handout": {
-            "core": "8 图合并成 4 个场景：迎接与家宴（①②）→ 下棋、做月饼（③④）→ 游湖、采摘（⑤⑥）→ 告别与回味（⑦⑧）；过去时叙事，现在时抒情。",
-            "trap": "漏掉任何一幅图的要点都会扣分，写完后对照 ①–⑧ 逐一核对；避免“一图一句”的流水账。",
+            "core": "8 幅图一图一句按顺序写，感受穿插在叙事中，结尾一句点题。",
+            "trap": "漏写某幅图、把图③写成自己下棋、把图⑤写成游湖，或把已发生的事写成现在时，都会失分。",
             "vocab": [
-              "give sb. a warm welcome 热烈欢迎某人",
-              "treat sb. to sth. 用……款待某人",
-              "make mooncakes 做月饼",
-              "see sb. off 为某人送行",
-              "orchard n. 果园"
+              "treat sb. to sth. 用某物款待某人",
+              "feel at home 感觉像在家一样",
+              "watch sb. do sth. 观看某人做某事",
+              "teach sb. how to do sth. 教某人怎样做某事",
+              "see sb. off 为某人送行"
             ]
           }
         }
       ],
       "handout": {
-        "title": "看图写作 · 济南节日之旅日记 · 写作讲义",
+        "title": "看图写作 · 济南中秋国庆之旅日记 · 写作讲义",
         "corePoints": [
-          "审题要点：日记体，第一人称（Peter）；按 8 幅图写出“抵达—家宴—下棋—做月饼—游湖—采摘—告别—写日记回味”，并写出自己的感受。",
-          "结构：日期、天气 + Dear Diary + 开头句（已给出）→ 正文按时间顺序合并成 3–4 个场景 → 结尾一两句抒情。",
-          "时态：记叙假期经历用一般过去时（arrived, treated, played, learned, took, picked, saw ... off）；写此刻的感受用一般现在时（I feel truly touched），对未来的感慨用 will（will stay in my heart forever）。",
-          "高分句型：give sb. a warm welcome；treat sb. to sth.；learn how to do sth.；take a relaxing walk around ...；现在分词作伴随（admiring the bridges and pavilions / looking at our smiling photos）；When it was time to leave, ...",
-          "范文亮点：用 During the holiday、also、When ... 等衔接语把 8 幅图压缩成连贯的段落；结尾 Jinan's beauty and their kindness will stay in my heart forever! 点题升华。"
+          "审题：以 Peter 的口吻写旅行日记，日期、天气、Dear Diary 和开头两句已给出，不计入词数；按 8 幅图写出在济南的“小美好”并写出感受；100 词左右；不写真实姓名、校名。",
+          "看图要点：① 李华和爸爸捧花来接 → ② 家宴 → ③ 看爷爷和李华爸爸下中国象棋 → ④ 李华妈妈教做月饼 → ⑤ 游趵突泉看泉水上涌 → ⑥ 果园摘水果 → ⑦ 门口送别 → ⑧ 此刻看照片写日记。注意图③下棋的不是 Peter。",
+          "结构：在李华家（①—④）→ 外出游玩（⑤⑥）→ 告别与回味（⑦⑧）；时间衔接 When I arrived → That evening → The next day → Then → also → Later → When I left → Now。",
+          "时态：已经发生的事用一般过去时（met, treated, watched, taught, visited, picked, saw）；图⑧用现在进行时；结尾抒情用一般将来时。",
+          "高分句型：treat sb. to sth. + I felt at home；watch sb. do sth.；teach sb. how to do sth.；see sb. off；These happy moments will stay in my heart forever."
         ],
         "vocabulary": [
-          "pen pal 笔友",
-          "unforgettable adj. 难忘的",
-          "give sb. a warm welcome 热烈欢迎某人",
-          "treat sb. to sth. 用……款待某人",
+          "arrive 到达",
+          "treat sb. to sth. 用某物款待某人",
+          "feel at home 感觉像在家一样",
+          "watch sb. do sth. 观看某人做某事",
           "Chinese chess 中国象棋",
-          "mooncake n. 月饼",
-          "scenic adj. 风景优美的",
-          "pavilion n. 亭子",
-          "orchard n. 果园",
+          "teach sb. how to do sth. 教某人怎样做某事",
+          "mooncake 月饼",
+          "great fun 非常有趣的事",
+          "spring 泉",
+          "bubble up 涌出",
+          "pick 摘",
+          "orchard 果园",
           "see sb. off 为某人送行",
-          "touched adj. 感动的",
-          "kindness n. 善意"
+          "moment 时刻",
+          "stay in one's heart forever 永远留在心里"
         ],
-        "tips": "范文正文约 115 词，考场上控制在 100 词左右即可；写完后对照 8 幅图逐一核对要点。文中不要出现真实的姓名和校名。"
+        "tips": "8 幅图“一图一句”，按顺序写，写完对照图片逐幅打钩；先看清人物再动笔（图③是爷爷和李华爸爸下棋）。感受穿插在叙事里（I felt at home / It was great fun!），结尾再点题。自己写的部分 100 词左右（90–110）。"
       },
       "translation": [
         {
@@ -5838,11 +5841,10 @@ window.JINAN_PAPERS.push({
               "pos": "adj.",
               "zh": "晴朗的"
             }
-          ],
-          "heading": true
+          ]
         },
         {
-          "para": 1,
+          "para": 2,
           "en": "Dear Diary,",
           "zh": "亲爱的日记：",
           "words": [
@@ -5854,17 +5856,17 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
+          "para": 3,
           "en": "I just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family.",
-          "zh": "我刚刚和笔友李华及他的家人在济南一起度过了国庆节和中秋节。",
+          "zh": "我刚刚和笔友李华一家在济南度过了国庆节和中秋节。",
           "words": [
             {
               "w": "spend",
               "pos": "v.",
-              "zh": "度过（spend-spent）"
+              "zh": "度过（过去式 spent）"
             },
             {
-              "w": "National Day",
+              "w": "the National Day",
               "pos": "phr.",
               "zh": "国庆节"
             },
@@ -5881,9 +5883,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
+          "para": 3,
           "en": "It was an unforgettable experience!",
-          "zh": "那是一次难忘的经历！",
+          "zh": "这是一次难忘的经历！",
           "words": [
             {
               "w": "unforgettable",
@@ -5898,63 +5900,70 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "When I arrived at the station, Li Hua and his father gave me a warm welcome.",
-          "zh": "我到达车站时，李华和他爸爸热情地欢迎了我。",
+          "para": 4,
+          "en": "When I arrived, Li Hua and his dad met me with flowers.",
+          "zh": "我到的时候，李华和他爸爸捧着鲜花来接我。",
           "words": [
             {
-              "w": "arrive at",
-              "pos": "phr.",
-              "zh": "到达（小地点）"
+              "w": "arrive",
+              "pos": "v.",
+              "zh": "到达"
             },
             {
-              "w": "station",
-              "pos": "n.",
-              "zh": "车站"
-            },
-            {
-              "w": "give sb. a warm welcome",
-              "pos": "phr.",
-              "zh": "热烈欢迎某人"
+              "w": "meet",
+              "pos": "v.",
+              "zh": "迎接；接（人）"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "At home, they treated me to a delicious Chinese dinner.",
-          "zh": "到家后，他们请我吃了一顿美味的中式晚餐。",
+          "para": 4,
+          "en": "That evening, his family treated me to a big dinner, and I felt at home.",
+          "zh": "那天晚上，他们一家请我吃了一顿丰盛的晚饭，我感觉就像在自己家一样。",
           "words": [
             {
               "w": "treat sb. to sth.",
               "pos": "phr.",
-              "zh": "用……款待某人"
+              "zh": "用某物款待某人"
             },
             {
-              "w": "delicious",
-              "pos": "adj.",
-              "zh": "美味的"
+              "w": "feel at home",
+              "pos": "phr.",
+              "zh": "感到宾至如归；像在家一样自在"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "During the holiday, I played Chinese chess happily with Li Hua's grandparents and even learned how to make mooncakes with his mum!",
-          "zh": "假期里，我和李华的爷爷奶奶开开心心地下中国象棋，甚至还跟着他妈妈学会了做月饼！",
+          "para": 4,
+          "en": "The next day, I watched his grandpa play Chinese chess with his dad.",
+          "zh": "第二天，我看李华的爷爷和他爸爸下中国象棋。",
           "words": [
+            {
+              "w": "the next day",
+              "pos": "phr.",
+              "zh": "第二天"
+            },
+            {
+              "w": "watch sb. do sth.",
+              "pos": "phr.",
+              "zh": "观看某人做某事"
+            },
             {
               "w": "Chinese chess",
               "pos": "phr.",
               "zh": "中国象棋"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Then his mum taught us how to make mooncakes.",
+          "zh": "接着，他妈妈教我们做月饼。",
+          "words": [
             {
-              "w": "grandparent",
-              "pos": "n.",
-              "zh": "（外）祖父；（外）祖母"
-            },
-            {
-              "w": "learn how to do sth.",
+              "w": "teach sb. how to do sth.",
               "pos": "phr.",
-              "zh": "学习如何做某事"
+              "zh": "教某人怎样做某事"
             },
             {
               "w": "mooncake",
@@ -5964,34 +5973,58 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "We also took a relaxing walk around a scenic lake in Jinan, admiring the bridges and pavilions, and picked fresh fruit together in an autumn orchard.",
-          "zh": "我们还绕着济南一处风景优美的湖悠闲地散步，欣赏湖上的小桥和亭子；还一起在秋天的果园里采摘新鲜的水果。",
+          "para": 4,
+          "en": "It was great fun!",
+          "zh": "真是太有意思了！",
           "words": [
             {
-              "w": "take a walk",
+              "w": "great fun",
               "pos": "phr.",
-              "zh": "散步"
-            },
+              "zh": "非常有趣的事"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "We also visited Baotu Spring and watched the water bubbling up.",
+          "zh": "我们还游览了趵突泉，看泉水咕嘟咕嘟地往上涌。",
+          "words": [
             {
-              "w": "relaxing",
-              "pos": "adj.",
-              "zh": "令人放松的"
-            },
-            {
-              "w": "scenic",
-              "pos": "adj.",
-              "zh": "风景优美的"
-            },
-            {
-              "w": "admire",
+              "w": "visit",
               "pos": "v.",
-              "zh": "欣赏；钦佩"
+              "zh": "游览；参观"
             },
             {
-              "w": "pavilion",
+              "w": "spring",
               "pos": "n.",
-              "zh": "亭子"
+              "zh": "泉；泉水"
+            },
+            {
+              "w": "bubble up",
+              "pos": "phr.",
+              "zh": "冒泡；（泉水）涌出"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Later, we picked fresh fruit in an orchard.",
+          "zh": "后来，我们在果园里摘了新鲜的水果。",
+          "words": [
+            {
+              "w": "later",
+              "pos": "adv.",
+              "zh": "后来"
+            },
+            {
+              "w": "pick",
+              "pos": "v.",
+              "zh": "摘；采"
+            },
+            {
+              "w": "fresh",
+              "pos": "adj.",
+              "zh": "新鲜的"
             },
             {
               "w": "orchard",
@@ -6001,58 +6034,43 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "When it was time to leave, they all saw me off warmly at the door.",
-          "zh": "到了该离开的时候，他们全家都在门口热情地为我送行。",
+          "para": 6,
+          "en": "When I left, Li Hua's family saw me off at the door.",
+          "zh": "我离开的时候，李华一家在门口为我送行。",
           "words": [
-            {
-              "w": "It's time to do sth.",
-              "pos": "phr.",
-              "zh": "到了做某事的时候"
-            },
             {
               "w": "see sb. off",
               "pos": "phr.",
-              "zh": "为某人送行（see-saw）"
-            },
-            {
-              "w": "warmly",
-              "pos": "adv.",
-              "zh": "热情地"
+              "zh": "为某人送行"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Back home tonight, looking at our smiling photos on the wall, I feel truly touched.",
-          "zh": "今晚回到家，看着墙上我们的笑脸合影，我真的非常感动。",
+          "para": 6,
+          "en": "Now I'm looking at our photos and writing my diary.",
+          "zh": "此刻，我正看着我们的合影写日记。",
           "words": [
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；确实"
-            },
-            {
-              "w": "touched",
-              "pos": "adj.",
-              "zh": "感动的"
+              "w": "photo",
+              "pos": "n.",
+              "zh": "照片"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Jinan's beauty and their kindness will stay in my heart forever!",
-          "zh": "济南的美景和他们的善意将永远留在我心里！",
+          "para": 6,
+          "en": "These happy moments will stay in my heart forever.",
+          "zh": "这些快乐的时光将永远留在我的心里。",
           "words": [
             {
-              "w": "beauty",
+              "w": "moment",
               "pos": "n.",
-              "zh": "美；美景"
+              "zh": "时刻；瞬间"
             },
             {
-              "w": "kindness",
-              "pos": "n.",
-              "zh": "善意；好心"
+              "w": "stay in one's heart",
+              "pos": "phr.",
+              "zh": "留在某人心里"
             },
             {
               "w": "forever",
@@ -6061,7 +6079,371 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "日记（旅行日志）· 看图记叙 + 感受：本质是“按 8 幅图把一次旅行讲完整 + 穿插写出自己的感受”",
+          "audience": "写给自己的日记（Dear Diary）——记录在济南的“小美好”，语气自然、真诚",
+          "person": "以 Peter 的口吻用第一人称（I / we）；Li Hua 是笔友，his dad / his mum / his grandpa 指李华的家人",
+          "tense": "记录假期里已经发生的事用一般过去时（arrived, met, treated, felt, watched, taught, visited, picked, saw）；图⑧是“此刻正在写日记”，用现在进行时（I'm looking at … and writing …）；最后的感受用一般将来时（will stay … forever）",
+          "wordLimit": "100 词左右，开头已给出，不计入总词数；按 90–110 词把握。本文自己写的部分 103 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "October 6th, Sunny",
+            "Dear Diary,",
+            "I just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!"
+          ],
+          "points": [
+            {
+              "point": "图①：到达济南，李华和爸爸捧着鲜花来接我",
+              "quote": "When I arrived, Li Hua and his dad met me with flowers."
+            },
+            {
+              "point": "图②：李华一家请我吃丰盛的晚饭",
+              "quote": "That evening, his family treated me to a big dinner"
+            },
+            {
+              "point": "图③：看李华的爷爷和爸爸下中国象棋",
+              "quote": "The next day, I watched his grandpa play Chinese chess with his dad."
+            },
+            {
+              "point": "图④：李华妈妈教我们做月饼",
+              "quote": "Then his mum taught us how to make mooncakes."
+            },
+            {
+              "point": "图⑤：游览趵突泉，看泉水上涌",
+              "quote": "We also visited Baotu Spring and watched the water bubbling up."
+            },
+            {
+              "point": "图⑥：在果园里摘新鲜水果",
+              "quote": "Later, we picked fresh fruit in an orchard."
+            },
+            {
+              "point": "图⑦：离开时，一家人在门口为我送行",
+              "quote": "When I left, Li Hua's family saw me off at the door."
+            },
+            {
+              "point": "图⑧：此刻看着合影写日记",
+              "quote": "Now I'm looking at our photos and writing my diary."
+            },
+            {
+              "point": "我的感受（穿插在叙事中 + 结尾点题）",
+              "quote": [
+                "and I felt at home",
+                "It was great fun!",
+                "These happy moments will stay in my heart forever."
+              ]
+            }
+          ],
+          "notes": [
+            "日期、天气、Dear Diary 和开头两句已经给出，照抄，不计入词数；从第三句开始按图①→⑧的顺序写，每幅图至少一句。",
+            "100 词左右写 8 幅图，平均每幅只有十来个词，所以要“一句一图”：每句只写图中最主要的人物和动作，不展开无关细节。",
+            "看清每幅图：① 大厅里 Peter 拖着行李箱，李华捧着花、李华爸爸挥手；② 四人围坐在饭桌旁，满桌饭菜；③ 下棋的是李华的爷爷和爸爸，Peter、李华、妈妈和奶奶在旁边看；④ Peter、李华和妈妈围在桌边动手做东西，结合中秋节写做月饼；⑤ 泉池里三股泉水翻涌，远处是石拱桥，右上角是亭子——这是趵突泉；⑥ 果园里提着篮子摘水果；⑦ Peter 拖着行李箱，李华一家在门口挥手送别；⑧ 夜里台灯下写日记，墙上贴着照片，桌上摆着两人的合影。",
+            "题目要求写“小美好及你的感受”：感受不要只放在最后一句，可以像范文那样穿插在叙事里（I felt at home / It was great fun!），结尾再用一句点题。",
+            "以 Peter 的身份写，用题目给的 Peter、Li Hua 即可，不得出现考生的真实姓名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "日期、天气 + 称呼 + 开头（已给出）",
+            "content": "照抄 October 6th, Sunny / Dear Diary, 和开头两句。",
+            "purpose": "日记格式完整；开头已交代了时间、地点、人物和总体感受（unforgettable）。"
+          },
+          {
+            "part": "第 2 段 · 在李华家（图①—④，5 句，约 53 词）",
+            "content": "来接我 → 家宴 + 感受 → 看下棋 → 学做月饼 + 感受。",
+            "purpose": "前四幅图都发生在到达和家里，合成一段；用 When I arrived → That evening → The next day → Then 推进时间。"
+          },
+          {
+            "part": "第 3 段 · 外出游玩（图⑤⑥，2 句，约 19 词）",
+            "content": "游趵突泉看泉水 → 去果园摘水果。",
+            "purpose": "地点从家里换到户外，另起一段；用 also、Later 衔接。"
+          },
+          {
+            "part": "第 4 段 · 告别与回味（图⑦⑧，3 句，约 31 词）",
+            "content": "门口送别 → 此刻看照片写日记 → 点题抒情。",
+            "purpose": "时间从“离开”回到“现在”，时态随之从过去时转到现在进行时和将来时，最后一句收束全文。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄开头，第一句写图①：到达与迎接",
+            "detail": "先把日期、天气、Dear Diary 和开头两句照抄下来。开头已经说了“在济南度过假期”，所以图①直接写到达：When I arrived, Li Hua and his dad met me with flowers. 不必再写 in Jinan，避免重复。meet 在这里是“迎接、接（人）”，过去式 met；with flowers 对应图中李华手里的花束。从这一句开始，记叙一律用一般过去时。",
+            "write": "When I arrived, Li Hua and his dad met me with flowers.",
+            "why": "一句话写清“谁、来接我、带着花”，与图①一一对应，开篇简洁。"
+          },
+          {
+            "title": "图②：家宴——事件 + 感受一句完成",
+            "detail": "图②是一家人围坐吃饭。treat sb. to sth.（用某物款待某人）比 they gave me dinner 地道得多；a big dinner 对应满桌饭菜。后半句 and I felt at home（感觉像在自己家一样）顺势写出感受——这正是题目要的“小美好”。That evening 交代时间，接上一句的到达。",
+            "write": "That evening, his family treated me to a big dinner, and I felt at home.",
+            "why": "叙事和感受放在一句里，既省字又完成了“写感受”的要求。"
+          },
+          {
+            "title": "图③：看清谁在下棋——用 watch sb. do sth.",
+            "detail": "图③很容易写错：下棋的是李华的爷爷和爸爸，Peter 站在后面看。所以用 watch sb. do sth.（观看某人做某事，do 不带 to）：I watched his grandpa play Chinese chess with his dad. his 都指李华，读者不会混淆。The next day 推进时间，Chinese chess（中国象棋）两个词首字母都大写。",
+            "write": "The next day, I watched his grandpa play Chinese chess with his dad.",
+            "why": "人物和动作与图片完全一致；watch sb. do sth. 是八年级的常用结构，用得自然。"
+          },
+          {
+            "title": "图④：学做月饼——teach sb. how to do sth. + 一句感受",
+            "detail": "图④是 Peter、李华和妈妈围坐在桌边动手做东西，结合中秋节写做月饼。用 teach sb. how to do sth.（教某人怎样做某事）：Then his mum taught us how to make mooncakes.（teach 的过去式是 taught；us 指李华和我）。再用一个短句写感受：It was great fun!（fun 不可数，不说 a great fun）。",
+            "write": [
+              "Then his mum taught us how to make mooncakes.",
+              "It was great fun!"
+            ],
+            "why": "中秋节的传统习俗是这篇日记的亮点；短句抒情，节奏轻快。"
+          },
+          {
+            "title": "图⑤⑥：外出游玩——另起一段，用 also、Later 衔接",
+            "detail": "地点从家里换到户外，另起一段。图⑤泉池里三股泉水翻涌，旁边有石拱桥和亭子，是济南的趵突泉（Baotu Spring，专有名词首字母大写）：We also visited Baotu Spring and watched the water bubbling up. watch sth. doing 表示“看着……正在……”，bubble up 写出泉水往上涌的样子。图⑥写果园摘水果：Later, we picked fresh fruit in an orchard.（fruit 泛指水果时不可数；orchard 果园）。",
+            "write": [
+              "We also visited Baotu Spring and watched the water bubbling up.",
+              "Later, we picked fresh fruit in an orchard."
+            ],
+            "why": "两幅图各一句，地点、动作准确；“泉城”的特色景观让日记更有济南味道。"
+          },
+          {
+            "title": "图⑦：告别——see sb. off",
+            "detail": "图⑦是 Peter 拖着行李箱离开，李华一家在门口挥手。用 see sb. off（为某人送行）：When I left, Li Hua's family saw me off at the door. 宾语是代词 me，要放在 see 和 off 中间，不能说 saw off me。When I left 与开头的 When I arrived 前后呼应，一来一去。",
+            "write": "When I left, Li Hua's family saw me off at the door.",
+            "why": "短语地道，且与第一句形成“迎接—送别”的呼应，结构完整。"
+          },
+          {
+            "title": "图⑧ + 结尾：时态回到“现在”，一句点题",
+            "detail": "图⑧是 Peter 晚上在台灯下写日记，桌上、墙上都是照片——这就是“此刻”，所以用现在进行时：Now I'm looking at our photos and writing my diary. 最后用一般将来时抒情点题：These happy moments will stay in my heart forever. happy moments 呼应题目里的“小美好”，stay in my heart forever 表达“永远珍藏”。",
+            "write": [
+              "Now I'm looking at our photos and writing my diary.",
+              "These happy moments will stay in my heart forever."
+            ],
+            "why": "时态随时间自然切换（过去 → 现在 → 将来），结尾感受真挚，与开头的 unforgettable experience 首尾呼应。"
+          },
+          {
+            "title": "交卷前对照图片逐一打钩",
+            "detail": "① 图①—⑧ 各有一句：met me with flowers / treated me to a big dinner / watched … play Chinese chess / taught us how to make mooncakes / visited Baotu Spring / picked fresh fruit / saw me off / writing my diary；② 人物没写错：下棋的是爷爷和爸爸，教做月饼的是妈妈；③ 时态：记叙用一般过去时，图⑧用现在进行时；④ 字数：自己写的部分 103 词；⑤ 拼写：mooncakes、orchard、Chinese chess、Baotu Spring 大小写。",
+            "why": "看图作文漏一幅图就少一个要点，最后一步对照图片逐幅核对。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，包含所有图片要点；语言准确，有一定的句式和词汇变化；行文连贯；格式正确，完全达到写作目的。下面几条逐项对照。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "8 幅图各对应一句，人物和动作与图片一致：图③写的是“我看爷爷和李华爸爸下棋”，图⑤写的是趵突泉的泉水上涌。题目要的“感受”写了三处：I felt at home、It was great fun!、These happy moments will stay in my heart forever."
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式在八年级范围内又有变化：when 引导的时间状语从句（When I arrived / When I left）、watch sb. do sth. 与 watch sth. doing、teach sb. how to do sth.、treat sb. to sth.、see sb. off、现在进行时、一般将来时。短语地道：feel at home, great fun, bubble up, stay in my heart forever。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "按“在李华家（①—④）→ 外出游玩（⑤⑥）→ 告别与回味（⑦⑧）”分成三段；When I arrived → That evening → The next day → Then → also → Later → When I left → Now 一路推进时间，读起来像一条线。首句 When I arrived 与 When I left 呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "日期、天气、Dear Diary 和开头照抄；以 Peter 的口吻写，第一人称贯穿全文；日记语气自然亲切。时态随时间切换：已发生的事用一般过去时，此刻用现在进行时，结尾用一般将来时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "自己写的部分 103 词（不含给出的开头），符合“100 词左右”；只用题目给的 Peter、Li Hua，没有出现真实姓名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I played Chinese chess with Li Hua's grandparents.",
+            "right": "I watched his grandpa play Chinese chess with his dad.",
+            "why": "图③里下棋的是爷爷和李华爸爸，Peter 站在后面看；看图作文的人物和动作必须与图一致。"
+          },
+          {
+            "wrong": "We took a walk around a big lake.",
+            "right": "We also visited Baotu Spring and watched the water bubbling up.",
+            "why": "图⑤是泉池里三股泉水翻涌，旁边有石拱桥和亭子，是趵突泉而不是湖。"
+          },
+          {
+            "wrong": "I watched his grandpa to play Chinese chess.",
+            "right": "I watched his grandpa play Chinese chess.",
+            "why": "watch sb. do sth. 中的 do 不带 to；强调“正在进行”时用 watch sb. doing sth.。"
+          },
+          {
+            "wrong": "His mum taught us how make mooncakes.",
+            "right": "His mum taught us how to make mooncakes.",
+            "why": "“疑问词 + 不定式”作宾语，how 后面要有 to。"
+          },
+          {
+            "wrong": "When I left, Li Hua's family saw off me at the door.",
+            "right": "When I left, Li Hua's family saw me off at the door.",
+            "why": "see off 的宾语是代词时，必须放在 see 和 off 中间。"
+          },
+          {
+            "wrong": "When I arrive, Li Hua meets me. Then we eat a big dinner …",
+            "right": "When I arrived, Li Hua and his dad met me … his family treated me to a big dinner …",
+            "why": "日记记录已经发生的事用一般过去时；只有图⑧“此刻正在写日记”才用现在进行时。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "arrive",
+            "pos": "v.",
+            "zh": "到达",
+            "note": "arrive in + 大地方；arrive at + 小地方",
+            "inEssay": "When I arrived",
+            "inEssayZh": "我到的时候"
+          },
+          {
+            "w": "meet",
+            "pos": "v.",
+            "zh": "迎接；接（人）",
+            "note": "过去式 met",
+            "inEssay": "met me with flowers",
+            "inEssayZh": "捧着鲜花来接我"
+          },
+          {
+            "w": "treat sb. to sth.",
+            "pos": "phr.",
+            "zh": "用某物款待某人",
+            "inEssay": "his family treated me to a big dinner",
+            "inEssayZh": "他们一家请我吃了一顿丰盛的晚饭"
+          },
+          {
+            "w": "feel at home",
+            "pos": "phr.",
+            "zh": "感觉像在家一样自在",
+            "note": "Make yourself at home. 别客气，就像在自己家一样。",
+            "inEssay": "I felt at home",
+            "inEssayZh": "我感觉就像在自己家一样"
+          },
+          {
+            "w": "watch sb. do sth.",
+            "pos": "phr.",
+            "zh": "观看某人做某事",
+            "note": "watch sb. doing sth. 看某人正在做某事",
+            "inEssay": "I watched his grandpa play Chinese chess with his dad",
+            "inEssayZh": "我看李华的爷爷和他爸爸下中国象棋"
+          },
+          {
+            "w": "Chinese chess",
+            "pos": "phr.",
+            "zh": "中国象棋",
+            "note": "下棋用 play chess，不加冠词",
+            "inEssay": "play Chinese chess",
+            "inEssayZh": "下中国象棋"
+          },
+          {
+            "w": "teach sb. how to do sth.",
+            "pos": "phr.",
+            "zh": "教某人怎样做某事",
+            "note": "teach 的过去式 taught",
+            "inEssay": "his mum taught us how to make mooncakes",
+            "inEssayZh": "他妈妈教我们做月饼"
+          },
+          {
+            "w": "mooncake",
+            "pos": "n.",
+            "zh": "月饼",
+            "inEssay": "make mooncakes",
+            "inEssayZh": "做月饼"
+          },
+          {
+            "w": "great fun",
+            "pos": "phr.",
+            "zh": "非常有趣的事",
+            "note": "fun 不可数，不说 a great fun",
+            "inEssay": "It was great fun!",
+            "inEssayZh": "真是太有意思了！"
+          },
+          {
+            "w": "spring",
+            "pos": "n.",
+            "zh": "泉；泉水",
+            "note": "spring 还有“春天”的意思；济南被称为“泉城” the City of Springs",
+            "inEssay": "visited Baotu Spring",
+            "inEssayZh": "游览了趵突泉"
+          },
+          {
+            "w": "bubble up",
+            "pos": "phr.",
+            "zh": "冒泡；（泉水）涌出",
+            "inEssay": "watched the water bubbling up",
+            "inEssayZh": "看泉水往上涌"
+          },
+          {
+            "w": "pick",
+            "pos": "v.",
+            "zh": "摘；采",
+            "note": "pick apples 摘苹果",
+            "inEssay": "picked fresh fruit",
+            "inEssayZh": "摘了新鲜的水果"
+          },
+          {
+            "w": "orchard",
+            "pos": "n.",
+            "zh": "果园",
+            "inEssay": "in an orchard",
+            "inEssayZh": "在果园里"
+          },
+          {
+            "w": "see sb. off",
+            "pos": "phr.",
+            "zh": "为某人送行",
+            "note": "代词作宾语放中间：see me off",
+            "inEssay": "Li Hua's family saw me off at the door",
+            "inEssayZh": "李华一家在门口为我送行"
+          },
+          {
+            "w": "moment",
+            "pos": "n.",
+            "zh": "时刻；瞬间",
+            "inEssay": "These happy moments",
+            "inEssayZh": "这些快乐的时光"
+          },
+          {
+            "w": "stay in one's heart forever",
+            "pos": "phr.",
+            "zh": "永远留在某人心里",
+            "inEssay": "will stay in my heart forever",
+            "inEssayZh": "将永远留在我的心里"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "That evening, his family treated me to a big dinner, and I felt at home.",
+            "zh": "那天晚上，他们一家请我吃了一顿丰盛的晚饭，我感觉就像在自己家一样。",
+            "pattern": "sb. treated me to …, and I felt at home.",
+            "note": "叙事 + 感受一句完成，做客类作文的万能句。迁移：My aunt treated us to delicious dumplings, and we all felt at home."
+          },
+          {
+            "en": "The next day, I watched his grandpa play Chinese chess with his dad.",
+            "zh": "第二天，我看李华的爷爷和他爸爸下中国象棋。",
+            "pattern": "I watched sb. do sth.（看某人做某事）",
+            "note": "看图作文里“我在一旁看”的情景就用它。迁移：I watched my grandpa practise Tai Chi in the park."
+          },
+          {
+            "en": "Then his mum taught us how to make mooncakes.",
+            "zh": "接着，他妈妈教我们做月饼。",
+            "pattern": "sb. taught us how to do sth.",
+            "note": "写学习传统习俗、手艺最常用。迁移：My grandma taught me how to make dumplings during the Spring Festival."
+          },
+          {
+            "en": "When I left, Li Hua's family saw me off at the door.",
+            "zh": "我离开的时候，李华一家在门口为我送行。",
+            "pattern": "When I left, sb. saw me off at …",
+            "note": "与开头的 When I arrived 呼应，写“来—去”。迁移：When I left for the city, my parents saw me off at the station."
+          },
+          {
+            "en": "These happy moments will stay in my heart forever.",
+            "zh": "这些快乐的时光将永远留在我的心里。",
+            "pattern": "These … moments will stay in my heart forever.",
+            "note": "日记、游记、经历类作文的结尾点题句。迁移：The days with my classmates will stay in my heart forever."
+          }
+        ],
+        "officialNote": "原参考范文自己写的部分 115 词，超出“100 词左右”；图③写成了 Peter 和李华的爷爷奶奶下象棋（图中是爷爷和李华爸爸对弈，Peter 在一旁观看），图⑤写成了环湖散步（图中是三股泉水翻涌的泉池，即趵突泉）。本范文按图①→⑧逐一对应，人物和动作与图片一致，自己写的部分 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "October 6th, Sunny\nDear Diary,\n    I just spent the National Day and Mid-Autumn Festival in Jinan with my pen pal Li Hua and his family. It was an unforgettable experience!\n    When I arrived, Li Hua and his dad met me with flowers. That evening, his family treated me to a big dinner, and I felt at home. The next day, I watched his grandpa play Chinese chess with his dad. Then his mum taught us how to make mooncakes. It was great fun!\n    We also visited Baotu Spring and watched the water bubbling up. Later, we picked fresh fruit in an orchard.\n    When I left, Li Hua's family saw me off at the door. Now I'm looking at our photos and writing my diary. These happy moments will stay in my heart forever."
     }
   ],
   "summary": "2026年11月济南市市中区八年级上学期期中英语真题（含官方答案）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、选词填空、阅读填空、情景运用、书面表达，共 65 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

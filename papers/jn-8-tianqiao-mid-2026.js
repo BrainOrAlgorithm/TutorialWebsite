@@ -5432,48 +5432,50 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "学校英语专栏正在举办主题征文活动。请你以 Friends Help Us Grow 为题，写一篇英语短文投稿。\n内容包括：\n1. 对比你与朋友在性格、爱好等方面的相同点或不同点；\n2. 记叙一段他/她陪伴你、助力你成长的难忘经历；\n3. 分享你的交友观，阐述你心中好朋友的标准。\n注意：1. 词数 100 左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等个人信息。",
-          "answer": "Friends Help Us Grow\n\nMy best friend is Amy, and we have grown a lot together. In some ways, we are similar—both of us love reading and listening to music. However, we are also different: Amy is much more outgoing and braver than me, while I am quieter and more careful.\n\nLast year, I was afraid to join an English speech contest. Amy encouraged me to try and practiced with me every afternoon. She taught me how to smile and speak clearly. Thanks to her support, I stood on the stage confidently and won a prize!\n\nIn my opinion, a true friend doesn't have to be the same as you. What matters most is that good friends care about, trust, and inspire each other to become better people.",
+          "answer": "Friends Help Us Grow\n    My best friend and I both love reading, and we often share books. However, we are different in personality. She is more outgoing than me, while I am quieter and more careful.\n    Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others. She encouraged me and practised with me every day. In the end, I won second prize and became more confident.\n    In my opinion, a good friend doesn't have to be the same as you. A good friend should believe in you and help you grow, just like mine.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 人物对比 + 成长经历 + 交友观",
-          "analysis": "**① 审题**：以 Friends Help Us Grow 为题写征文，第一人称。三个要点：对比自己和朋友在性格、爱好上的异同；记叙一段朋友帮助自己成长的难忘经历；谈交友观和好朋友的标准。时态：介绍朋友、谈看法用一般现在时，叙述经历用一般过去时。\n**② 结构**：范文三段对应三个要点：第一段先说相同点（both of us love reading and listening to music），再用 However 转到不同点（Amy is much more outgoing and braver than me, while I am quieter and more careful）；第二段写去年不敢参加英语演讲比赛，Amy 鼓励并陪练，最后自信获奖；第三段用 In my opinion 引出交友观。\n**③ 亮点**：比较级 much more outgoing、braver、quieter 写性格差异；while 表对比；encourage sb. to do、teach sb. how to do、Thanks to her support 写清朋友的帮助；doesn't have to be the same as you 和主语从句 What matters most is that ... 让观点更有层次。\n**④ 注意**：三个要点缺一不可；词数 100 左右（范文约 125 词，可适当压缩）；不得出现真实的人名、校名。",
+          "knowledgePoint": "书面表达 · 话题作文（朋友对比 + 成长经历 + 交友观）",
+          "analysis": "**① 审题**：以 Friends Help Us Grow 为题为校英语专栏写短文；三个要点：对比你与朋友的相同点或不同点、记叙一段朋友助你成长的经历、分享交友观和好朋友的标准；不写真实人名、校名；100 词左右。\n**② 要点**：对比——都爱读书，她更外向，我更文静细心；经历——想参加英语演讲比赛却太害羞，她鼓励我、每天陪我练，最后我获二等奖、更自信；观点——好朋友不必和你一样，但应相信你、帮你成长。\n**③ 结构**：三段对应三个要点，第 3 段回应前两段并回扣标题。\n**④ 语言**：比较级 + while、too … to …、doesn't have to、should；对比和观点用一般现在时，经历用一般过去时。范文全文 105 词。",
           "handout": {
-            "core": "三段对应三个要点：对比异同（比较级 + while）→ 一件具体经历（一般过去时）→ 交友观（In my opinion ...）。",
-            "trap": "只写朋友有多好、没有对比异同或没有交友标准，会因缺要点丢分；叙述经历时不要忘记用过去时。",
+            "core": "对比（用比较级）+ 一件具体的事（写出成长）+ 交友观与标准，三段对三点。",
+            "trap": "比较级形式写错、经历时态混乱、只写交友观不写标准、给朋友编名字，都会失分。",
             "vocab": [
-              "outgoing adj. 外向的",
-              "encourage sb. to do 鼓励某人做",
-              "thanks to 多亏",
-              "inspire v. 激励"
+              "outgoing 外向的",
+              "be different in 在……方面不同",
+              "too … to … 太……而不能……",
+              "don't have to 不必",
+              "believe in 信任"
             ]
           }
         }
       ],
       "handout": {
-        "title": "作文 Friends Help Us Grow · 审题、结构与范文亮点",
+        "title": "书面表达《Friends Help Us Grow》· 对比 + 经历 + 交友观写作讲义",
         "corePoints": [
-          "审题要点：三个内容缺一不可——① 对比你和朋友在性格、爱好等方面的相同点或不同点；② 记叙一段朋友陪伴你、帮助你成长的难忘经历；③ 分享你的交友观，说明你心中好朋友的标准。人称以第一人称为主。",
-          "结构：第一段介绍朋友并对比异同（一般现在时 + 比较级）→ 第二段讲一件具体的事（一般过去时：遇到困难 → 朋友怎么帮 → 结果）→ 第三段谈交友观（In my opinion ...，一般现在时）。",
-          "高分句型：both of us love ...；Amy is much more outgoing and braver than me, while I am ...；encouraged me to try；Thanks to her support, ...；a true friend doesn't have to be the same as you；What matters most is that ...。",
-          "范文亮点：用比较级写出性格差异，用 while 构成对比；事例写清“不敢参赛 → 朋友鼓励陪练 → 自信获奖”的过程，用 Thanks to 点出朋友的作用；结尾用 care about, trust, and inspire 三个动词概括好朋友的标准，呼应题目 Friends Help Us Grow。"
+          "审题：为校英语专栏写征文，标题 Friends Help Us Grow 已给出；三个要点：① 你与朋友在性格、爱好等方面的相同点或不同点；② 一段朋友陪伴你、助力你成长的难忘经历；③ 你的交友观和好朋友的标准；100 词左右；不写真实的人名、校名。",
+          "结构：三段对应三个要点——对比（同 → However → 异）→ 经历（起因 → 朋友怎么帮 → 成长）→ 观点（不必相同 → 应相信你、帮你成长）。",
+          "时态：对比和观点用一般现在时；经历用一般过去时（wanted, was, encouraged, practised, won, became）。",
+          "范文关键句：She is more outgoing than me, while I am quieter and more careful. / Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others. / A good friend should believe in you and help you grow, just like mine.",
+          "高分句型：比较级 + while 对比；too … to …；In the end, I won … and became more confident.；doesn't have to；should … and help you grow。"
         ],
         "vocabulary": [
-          "similar 相似的",
-          "different 不同的",
+          "both 两者都",
+          "share 分享",
+          "be different in 在……方面不同",
+          "personality 性格",
           "outgoing 外向的",
-          "brave 勇敢的",
-          "careful 细心的",
-          "be afraid to do 不敢做",
+          "while 而（表对比）",
+          "quiet 文静的",
           "speech contest 演讲比赛",
-          "encourage sb. to do 鼓励某人做",
-          "thanks to 多亏",
-          "support 支持",
-          "confidently 自信地",
-          "in my opinion 在我看来",
-          "care about 关心",
-          "trust 信任",
-          "inspire 激励"
+          "too … to … 太……而不能……",
+          "in front of 在……前面",
+          "encourage 鼓励",
+          "win second prize 获得二等奖",
+          "confident 自信的",
+          "don't have to 不必",
+          "believe in 信任；相信"
         ],
-        "tips": "范文约 125 词，考场上控制在 100 词左右即可，可以压缩第二段的细节；时态要随内容切换：介绍朋友和谈看法用一般现在时，讲经历用一般过去时。文中不要出现真实的人名、校名，朋友名字用英文名代替。"
+        "tips": "对比至少写一个方面，用上比较级；经历要写成一件具体的事，并写出“成长”；交友观和好朋友的标准两句都要有。朋友只称 my best friend / she。全文 100 词左右（90–110）。"
       },
       "translation": [
         {
@@ -5485,63 +5487,58 @@ window.JINAN_PAPERS.push({
             {
               "w": "grow",
               "pos": "v.",
-              "zh": "成长；生长"
+              "zh": "成长；长大"
             }
           ]
         },
         {
           "para": 2,
-          "en": "My best friend is Amy, and we have grown a lot together.",
-          "zh": "我最好的朋友是 Amy，我们一起成长了很多。",
+          "en": "My best friend and I both love reading, and we often share books.",
+          "zh": "我最好的朋友和我都喜欢读书，我们还经常互相分享书。",
           "words": [
             {
-              "w": "best friend",
-              "pos": "phr.",
-              "zh": "最好的朋友"
+              "w": "both",
+              "pos": "adv.",
+              "zh": "两者都"
             },
             {
-              "w": "a lot",
-              "pos": "phr.",
-              "zh": "很多"
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享；共用"
             }
           ]
         },
         {
           "para": 2,
-          "en": "In some ways, we are similar—both of us love reading and listening to music.",
-          "zh": "在某些方面，我们很相似——我们俩都喜欢读书和听音乐。",
+          "en": "However, we are different in personality.",
+          "zh": "然而，我们的性格不一样。",
           "words": [
             {
-              "w": "in some ways",
-              "pos": "phr.",
-              "zh": "在某些方面"
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
             },
             {
-              "w": "similar",
-              "pos": "adj.",
-              "zh": "相似的"
+              "w": "be different in",
+              "pos": "phr.",
+              "zh": "在……方面不同"
             },
             {
-              "w": "both of us",
-              "pos": "phr.",
-              "zh": "我们俩都"
+              "w": "personality",
+              "pos": "n.",
+              "zh": "性格；个性"
             }
           ]
         },
         {
           "para": 2,
-          "en": "However, we are also different: Amy is much more outgoing and braver than me, while I am quieter and more careful.",
-          "zh": "不过，我们也有不同之处：Amy 比我外向得多，也更勇敢，而我更安静、更细心。",
+          "en": "She is more outgoing than me, while I am quieter and more careful.",
+          "zh": "她比我更外向，而我更文静、更细心。",
           "words": [
             {
               "w": "outgoing",
               "pos": "adj.",
-              "zh": "外向的；开朗的"
-            },
-            {
-              "w": "brave",
-              "pos": "adj.",
-              "zh": "勇敢的（braver 更勇敢的）"
+              "zh": "外向的；爱交际的"
             },
             {
               "w": "while",
@@ -5549,41 +5546,61 @@ window.JINAN_PAPERS.push({
               "zh": "而；然而（表对比）"
             },
             {
+              "w": "quiet",
+              "pos": "adj.",
+              "zh": "文静的；安静的"
+            },
+            {
               "w": "careful",
               "pos": "adj.",
-              "zh": "细心的；小心的"
+              "zh": "细心的；仔细的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last year, I was afraid to join an English speech contest.",
-          "zh": "去年，我不敢参加英语演讲比赛。",
+          "en": "Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others.",
+          "zh": "去年，我想参加一个英语演讲比赛，但我太害羞了，不敢在别人面前讲话。",
           "words": [
             {
-              "w": "be afraid to do sth.",
-              "pos": "phr.",
-              "zh": "不敢做某事；害怕做某事"
+              "w": "join",
+              "pos": "v.",
+              "zh": "参加；加入"
             },
             {
               "w": "speech contest",
               "pos": "phr.",
               "zh": "演讲比赛"
+            },
+            {
+              "w": "too ... to ...",
+              "pos": "phr.",
+              "zh": "太……而不能……"
+            },
+            {
+              "w": "shy",
+              "pos": "adj.",
+              "zh": "害羞的"
+            },
+            {
+              "w": "in front of",
+              "pos": "phr.",
+              "zh": "在……前面"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Amy encouraged me to try and practiced with me every afternoon.",
-          "zh": "Amy 鼓励我去试一试，并且每天下午都陪我练习。",
+          "en": "She encouraged me and practised with me every day.",
+          "zh": "她鼓励我，并且每天陪我练习。",
           "words": [
             {
-              "w": "encourage sb. to do sth.",
-              "pos": "phr.",
-              "zh": "鼓励某人做某事"
+              "w": "encourage",
+              "pos": "v.",
+              "zh": "鼓励"
             },
             {
-              "w": "practice",
+              "w": "practise",
               "pos": "v.",
               "zh": "练习"
             }
@@ -5591,57 +5608,30 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She taught me how to smile and speak clearly.",
-          "zh": "她教我如何面带微笑、清楚地说话。",
+          "en": "In the end, I won second prize and became more confident.",
+          "zh": "最后，我获得了二等奖，也变得更自信了。",
           "words": [
             {
-              "w": "teach sb. how to do sth.",
+              "w": "in the end",
               "pos": "phr.",
-              "zh": "教某人如何做某事"
+              "zh": "最后；终于"
             },
             {
-              "w": "clearly",
-              "pos": "adv.",
-              "zh": "清楚地"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Thanks to her support, I stood on the stage confidently and won a prize!",
-          "zh": "多亏了她的支持，我自信地站上了舞台，还获了奖！",
-          "words": [
-            {
-              "w": "thanks to",
-              "pos": "phr.",
-              "zh": "多亏；由于"
-            },
-            {
-              "w": "support",
+              "w": "prize",
               "pos": "n.",
-              "zh": "支持"
+              "zh": "奖；奖品（second prize 二等奖）"
             },
             {
-              "w": "stage",
-              "pos": "n.",
-              "zh": "舞台"
-            },
-            {
-              "w": "confidently",
-              "pos": "adv.",
-              "zh": "自信地"
-            },
-            {
-              "w": "win a prize",
-              "pos": "phr.",
-              "zh": "获奖"
+              "w": "confident",
+              "pos": "adj.",
+              "zh": "自信的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "In my opinion, a true friend doesn't have to be the same as you.",
-          "zh": "在我看来，真正的朋友不必和你一模一样。",
+          "en": "In my opinion, a good friend doesn't have to be the same as you.",
+          "zh": "在我看来，好朋友不一定要和你一样。",
           "words": [
             {
               "w": "in my opinion",
@@ -5651,43 +5641,373 @@ window.JINAN_PAPERS.push({
             {
               "w": "have to",
               "pos": "phr.",
-              "zh": "必须（doesn't have to 不必）"
+              "zh": "不得不（否定 doesn't have to 表示“不必”）"
             },
             {
               "w": "the same as",
               "pos": "phr.",
-              "zh": "和……一样"
+              "zh": "与……相同"
             }
           ]
         },
         {
           "para": 4,
-          "en": "What matters most is that good friends care about, trust, and inspire each other to become better people.",
-          "zh": "最重要的是，好朋友会彼此关心、互相信任、相互激励，一起成为更好的人。",
+          "en": "A good friend should believe in you and help you grow, just like mine.",
+          "zh": "好朋友应该相信你、帮助你成长，就像我的这位朋友一样。",
           "words": [
             {
-              "w": "matter",
-              "pos": "v.",
-              "zh": "要紧；有关系"
-            },
-            {
-              "w": "care about",
+              "w": "believe in",
               "pos": "phr.",
-              "zh": "关心"
-            },
-            {
-              "w": "trust",
-              "pos": "v.",
-              "zh": "信任"
-            },
-            {
-              "w": "inspire",
-              "pos": "v.",
-              "zh": "激励；鼓舞"
+              "zh": "信任；相信（某人的能力）"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "短文投稿（校英语专栏主题征文）· 记叙 + 议论：本质是“一组对比 + 一件事 + 一个观点”，三个要点各写一段",
+          "audience": "学校英语专栏的读者——全校同学；文章要让读者看到“朋友怎样帮你成长”",
+          "person": "第一人称 I 讲自己和朋友，用 she 指朋友（不写名字）；谈交友观时用 you 泛指读者，拉近距离",
+          "tense": "对比两人、谈交友观用一般现在时（love, are, is, doesn't have to, should）；回忆那段经历用一般过去时（wanted, was, encouraged, practised, won, became）",
+          "wordLimit": "100 词左右，按 90–110 词把握。题目给了标题，但没说标题是否计入：全文 105 词（含 4 词的标题），不算标题是 101 词，两种算法都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "对比 ①：爱好上的相同点",
+              "quote": "My best friend and I both love reading, and we often share books."
+            },
+            {
+              "point": "对比 ②：性格上的不同点",
+              "quote": [
+                "However, we are different in personality.",
+                "She is more outgoing than me, while I am quieter and more careful."
+              ]
+            },
+            {
+              "point": "一段朋友陪伴你、助力你成长的难忘经历",
+              "quote": [
+                "Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others.",
+                "She encouraged me and practised with me every day.",
+                "In the end, I won second prize and became more confident."
+              ]
+            },
+            {
+              "point": "你的交友观",
+              "quote": "In my opinion, a good friend doesn't have to be the same as you."
+            },
+            {
+              "point": "你心中好朋友的标准",
+              "quote": "A good friend should believe in you and help you grow, just like mine."
+            }
+          ],
+          "notes": [
+            "第 1 点要求对比“性格、爱好等方面的相同点或不同点”，写一个方面就算完成；范文同时写了爱好上的相同点（都爱读书）和性格上的不同点（她外向，我文静细心），对比更完整。",
+            "对比要用上比较级：more outgoing than me、quieter、more careful——这正是八上的核心语法。quiet 的比较级通常写 quieter。",
+            "第 2 点是“一段经历”，要写成一件具体的事：起因（我太害羞）→ 朋友怎么做（鼓励、每天陪练）→ 结果（获奖、更自信），“更自信”就是成长，呼应标题。",
+            "第 3 点有两部分：交友观（a good friend doesn't have to be the same as you）和好朋友的标准（should believe in you and help you grow），两句都要有。",
+            "不得出现真实的人名、校名：朋友用 my best friend / she 称呼，比赛写 an English speech contest，不写学校名称。",
+            "标题 Friends Help Us Grow 照抄（每个词首字母大写）；结尾最好回扣标题中的 grow。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "Friends Help Us Grow",
+            "purpose": "照抄标题，全文围绕“朋友 + 成长”来写。"
+          },
+          {
+            "part": "第 1 段 · 对比（3 句，约 32 词）",
+            "content": "相同点：都爱读书、常分享书 → However → 不同点：她更外向，我更文静细心。",
+            "purpose": "完成要点 1；先同后异，比较级集中出现。"
+          },
+          {
+            "part": "第 2 段 · 经历（3 句，约 41 词）",
+            "content": "想参加英语演讲比赛却太害羞 → 她鼓励我、每天陪我练 → 获得二等奖，变得更自信。",
+            "purpose": "完成要点 2；“起因—帮助—成长”完整，正好证明标题 Friends Help Us Grow。"
+          },
+          {
+            "part": "第 3 段 · 交友观（2 句，约 28 词）",
+            "content": "好朋友不必和你一样 → 好朋友应该相信你、帮你成长，就像我的朋友。",
+            "purpose": "完成要点 3；第一句回应第 1 段的“不同”，第二句回应第 2 段的经历和标题。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄标题，先给三段定好任务",
+            "detail": "标题 Friends Help Us Grow 照抄，每个词首字母大写。动笔前先定结构：题目三个要点正好是三段——第 1 段对比，第 2 段讲一件事，第 3 段谈观点。三段之间要有联系：第 1 段写出“我们不一样”，第 3 段就能说“好朋友不必一样”；第 2 段写“她帮我变自信”，第 3 段就能说“好朋友帮你成长”。",
+            "write": "Friends Help Us Grow",
+            "why": "先想清三段的内在联系，写出来的文章才不是三个要点的简单堆砌。"
+          },
+          {
+            "title": "第一句写相同点：both + 共同爱好",
+            "detail": "开门见山写相同点：My best friend and I both love reading, and we often share books. both（两者都）放在实义动词 love 前面；后半句 and we often share books 用一个具体细节证明“都爱读书”，比只写 We both like reading 更充实。朋友只称 my best friend，不写名字。",
+            "write": "My best friend and I both love reading, and we often share books.",
+            "why": "第一句就进入要点 1，简洁具体。"
+          },
+          {
+            "title": "写不同点：However 转折 + 比较级 + while 对比",
+            "detail": "用 However 由“同”转到“异”：However, we are different in personality.（be different in 在……方面不同）。再用比较级把差异写具体：She is more outgoing than me, while I am quieter and more careful. outgoing 是多音节词，比较级加 more；quiet 的比较级是 quieter；careful 的比较级是 more careful。while 在这里表示对比（“而”），把两个人放在同一句里比较。",
+            "write": [
+              "However, we are different in personality.",
+              "She is more outgoing than me, while I am quieter and more careful."
+            ],
+            "why": "一组比较级 + while 对比句，是八上对比类作文的高分写法；性格差异也为第 2 段“外向的她帮助害羞的我”埋下伏笔。"
+          },
+          {
+            "title": "经历的起因：用 too … to … 写出我的困难",
+            "detail": "第 2 段回忆过去，换用一般过去时。起因要写出“我需要帮助”：Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others. too … to …（太……而不能……）一句话写清“想参加却不敢”的矛盾；shy 正好对上第 1 段的 quieter。",
+            "write": "Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others.",
+            "why": "困难具体，和第 1 段的性格对比前后呼应，故事有了起点。"
+          },
+          {
+            "title": "朋友怎么帮 + 结果：写出“陪伴”和“成长”",
+            "detail": "题目要的是“陪伴你、助力你成长”，所以朋友的帮助要写出两层：encouraged me（鼓励，助力）和 practised with me every day（每天陪练，陪伴）。结果句写出成长：In the end, I won second prize and became more confident. win second prize（获得二等奖，名次前不加 the）；became more confident 是全段的落点——这就是 Friends Help Us Grow。",
+            "write": [
+              "She encouraged me and practised with me every day.",
+              "In the end, I won second prize and became more confident."
+            ],
+            "why": "“鼓励 + 陪练 + 变自信”三步把“陪伴”“助力”“成长”三个关键词都落实了。"
+          },
+          {
+            "title": "写交友观：doesn't have to（不必）",
+            "detail": "第 3 段回到一般现在时谈观点。In my opinion 引出看法：a good friend doesn't have to be the same as you.（好朋友不一定要和你一样）。don't / doesn't have to 表示“不必”，主语 a good friend 是第三人称单数，用 doesn't。这句话回应第 1 段——我们性格不同，却是最好的朋友。",
+            "write": "In my opinion, a good friend doesn't have to be the same as you.",
+            "why": "观点从自己的经历中得出，有说服力，不是空口号。"
+          },
+          {
+            "title": "写好朋友的标准，回扣标题",
+            "detail": "最后一句给出“标准”：A good friend should believe in you and help you grow. should 表示“应该”；believe in sb. 指“信任某人、相信某人能行”，正对应故事里朋友对我的鼓励；help you grow 回扣标题中的 grow。句末 just like mine（就像我的朋友一样，mine = my friend）把观点和故事连在一起。",
+            "write": "A good friend should believe in you and help you grow, just like mine.",
+            "why": "标准具体，又与故事、标题三处呼应，结尾收得紧。"
+          },
+          {
+            "title": "交卷前自查",
+            "detail": "① 要点：相同点、不同点、经历、交友观、好朋友的标准，五处都有句子；② 时态：第 1、3 段一般现在时，第 2 段一般过去时（wanted, was, encouraged, practised, won, became）；③ 比较级：more outgoing, quieter, more careful, more confident；④ 字数：全文 105 词；⑤ 没有出现真实的人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数合适，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语言准确，有一定的句式和词汇变化；行文连贯；完全达到写作目的（为专栏写一篇切题的征文）。下面几条逐项对照。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点各成一段：对比（都爱读书；她外向，我文静细心）→ 经历（太害羞不敢参赛 → 她鼓励、陪练 → 获奖并更自信）→ 交友观与标准（不必相同；应相信你、帮你成长）。每段都扣住标题 Friends Help Us Grow。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。八上重点结构自然出现：比较级（more outgoing than me, quieter, more careful, more confident）、while 表对比、too … to …、doesn't have to、should。搭配准确：be different in personality, win second prize, believe in sb., help sb. grow。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段之间环环相扣：第 1 段的“性格不同”引出第 2 段“外向的她帮助害羞的我”，第 3 段的“不必相同”“帮你成长”又分别回应前两段。However、while、In the end、In my opinion 等衔接自然；末句 help you grow 回扣标题。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄；征文用第一人称叙述、用 you 与读者交流，语气真诚。时态分工清楚：对比和观点用一般现在时，经历用一般过去时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 105 词（不算标题 101 词），符合“100 词左右”；朋友只用 my best friend / she 称呼，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "She is outgoinger than me.",
+            "right": "She is more outgoing than me.",
+            "why": "outgoing 是多音节词，比较级在前面加 more。"
+          },
+          {
+            "wrong": "I am more quiet and carefuler than her.",
+            "right": "I am quieter and more careful.",
+            "why": "quiet 的比较级通常写 quieter；careful 是多音节词，比较级是 more careful。"
+          },
+          {
+            "wrong": "I was so shy to speak in front of others.",
+            "right": "I was too shy to speak in front of others.",
+            "why": "“太……而不能……”是 too … to …；so 要和 that 从句搭配：so shy that I didn't dare to speak。"
+          },
+          {
+            "wrong": "She encouraged me and practise with me every day.",
+            "right": "She encouraged me and practised with me every day.",
+            "why": "and 连接的两个谓语时态要一致，讲过去的经历都用一般过去时。"
+          },
+          {
+            "wrong": "A good friend mustn't be the same as you.",
+            "right": "A good friend doesn't have to be the same as you.",
+            "why": "mustn't 表示“禁止”；“不必”要用 don't / doesn't have to 或 needn't。"
+          },
+          {
+            "wrong": "My best friend Amy is …",
+            "right": "My best friend … she …",
+            "why": "题目要求不得出现真实的人名；编一个名字，阅卷时无法判断真假，有被扣分的风险。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "both",
+            "pos": "adv.",
+            "zh": "两者都",
+            "note": "放在实义动词前、be 动词后",
+            "inEssay": "My best friend and I both love reading",
+            "inEssayZh": "我最好的朋友和我都喜欢读书"
+          },
+          {
+            "w": "share",
+            "pos": "v.",
+            "zh": "分享；共用",
+            "inEssay": "we often share books",
+            "inEssayZh": "我们经常互相分享书"
+          },
+          {
+            "w": "be different in",
+            "pos": "phr.",
+            "zh": "在……方面不同",
+            "note": "反义：be similar in",
+            "inEssay": "we are different in personality",
+            "inEssayZh": "我们的性格不一样"
+          },
+          {
+            "w": "personality",
+            "pos": "n.",
+            "zh": "性格；个性",
+            "inEssay": "different in personality",
+            "inEssayZh": "性格不一样"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的；爱交际的",
+            "note": "比较级 more outgoing",
+            "inEssay": "She is more outgoing than me",
+            "inEssayZh": "她比我更外向"
+          },
+          {
+            "w": "while",
+            "pos": "conj.",
+            "zh": "而；然而（表对比）",
+            "inEssay": "while I am quieter and more careful",
+            "inEssayZh": "而我更文静、更细心"
+          },
+          {
+            "w": "quiet",
+            "pos": "adj.",
+            "zh": "文静的；安静的",
+            "note": "比较级 quieter",
+            "inEssay": "quieter",
+            "inEssayZh": "更文静"
+          },
+          {
+            "w": "speech contest",
+            "pos": "phr.",
+            "zh": "演讲比赛",
+            "inEssay": "an English speech contest",
+            "inEssayZh": "一个英语演讲比赛"
+          },
+          {
+            "w": "too … to …",
+            "pos": "phr.",
+            "zh": "太……而不能……",
+            "inEssay": "I was too shy to speak in front of others",
+            "inEssayZh": "我太害羞了，不敢在别人面前讲话"
+          },
+          {
+            "w": "in front of",
+            "pos": "phr.",
+            "zh": "在……前面",
+            "inEssay": "in front of others",
+            "inEssayZh": "在别人面前"
+          },
+          {
+            "w": "encourage",
+            "pos": "v.",
+            "zh": "鼓励",
+            "note": "encourage sb. to do sth. 鼓励某人做某事",
+            "inEssay": "She encouraged me",
+            "inEssayZh": "她鼓励我"
+          },
+          {
+            "w": "practise with sb.",
+            "pos": "phr.",
+            "zh": "和某人一起练习",
+            "note": "美式拼写 practice",
+            "inEssay": "practised with me every day",
+            "inEssayZh": "每天陪我练习"
+          },
+          {
+            "w": "win second prize",
+            "pos": "phr.",
+            "zh": "获得二等奖",
+            "note": "win first / second / third prize，名次前一般不加 the",
+            "inEssay": "I won second prize",
+            "inEssayZh": "我获得了二等奖"
+          },
+          {
+            "w": "confident",
+            "pos": "adj.",
+            "zh": "自信的",
+            "note": "名词 confidence",
+            "inEssay": "became more confident",
+            "inEssayZh": "变得更自信了"
+          },
+          {
+            "w": "don't have to",
+            "pos": "phr.",
+            "zh": "不必",
+            "note": "主语是第三人称单数时用 doesn't have to",
+            "inEssay": "a good friend doesn't have to be the same as you",
+            "inEssayZh": "好朋友不一定要和你一样"
+          },
+          {
+            "w": "believe in",
+            "pos": "phr.",
+            "zh": "信任；相信（某人的能力）",
+            "note": "believe sb. 只表示相信某人说的话",
+            "inEssay": "believe in you",
+            "inEssayZh": "相信你"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "She is more outgoing than me, while I am quieter and more careful.",
+            "zh": "她比我更外向，而我更文静、更细心。",
+            "pattern": "A is + 比较级 + than me, while I am + 比较级 …",
+            "note": "while 把两人放进同一句对比，比较级一次用足。迁移：He is taller than me, while I am stronger and more hard-working."
+          },
+          {
+            "en": "Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others.",
+            "zh": "去年，我想参加一个英语演讲比赛，但我太害羞了，不敢在别人面前讲话。",
+            "pattern": "I wanted to …, but I was too + adj. + to do …",
+            "note": "写经历的起因：想做却做不到。迁移：I wanted to join the basketball team, but I was too short to play well."
+          },
+          {
+            "en": "In the end, I won second prize and became more confident.",
+            "zh": "最后，我获得了二等奖，也变得更自信了。",
+            "pattern": "In the end, I won … and became more + adj.",
+            "note": "结果 + 成长一句完成。迁移：In the end, I passed the test and became more interested in maths."
+          },
+          {
+            "en": "In my opinion, a good friend doesn't have to be the same as you.",
+            "zh": "在我看来，好朋友不一定要和你一样。",
+            "pattern": "In my opinion, a good friend doesn't have to …",
+            "note": "表达“不必”的观点句。迁移：In my opinion, a good friend doesn't have to be good at everything."
+          },
+          {
+            "en": "A good friend should believe in you and help you grow, just like mine.",
+            "zh": "好朋友应该相信你、帮助你成长，就像我的这位朋友一样。",
+            "pattern": "A good friend should … and help you …, just like mine.",
+            "note": "用“标准 + 回扣自己的朋友”收尾，观点和故事连成一体。迁移：A good teacher should listen to you and help you improve, just like mine."
+          }
+        ],
+        "officialNote": "原参考范文全文 129 词（含标题），超出“100 词左右”；文中用 Amy 称呼朋友，而题目要求不得出现真实的人名；末句 What matters most is that … 用了主语从句，超出八年级常规。本范文不给朋友起名字，全文 105 词，三个要点各成一段。",
+        "wordCount": "全文 105 词"
+      },
+      "modelEssay": "Friends Help Us Grow\n    My best friend and I both love reading, and we often share books. However, we are different in personality. She is more outgoing than me, while I am quieter and more careful.\n    Last year, I wanted to join an English speech contest, but I was too shy to speak in front of others. She encouraged me and practised with me every day. In the end, I won second prize and became more confident.\n    In my opinion, a good friend doesn't have to be the same as you. A good friend should believe in you and help you grow, just like mine."
     }
   ],
   "summary": "2026年11月济南市天桥区八年级上学期期中英语真题：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、汉译英、作文，共 65 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

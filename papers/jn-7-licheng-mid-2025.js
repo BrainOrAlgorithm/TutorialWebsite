@@ -4504,222 +4504,566 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "visualId": "g7-lc25-q65-room",
       "passage": "假设你叫李华，刚认识一位新笔友 Mike，他很想了解你的生活。请根据上方卧室图片内容（全家福四口合照、书架与书本、书桌与书包、桌下篮球、篮球海报、单人床、床尾夹克及床头灯和闹钟），写一封英语邮件，向他介绍自己的相关情况。\n\n注意：\n1. 词数 80 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Dear Mike,\n\nThank you for writing to me. My name is Li Hua, and I'm from China. I live with my parents and my younger brother. You can see our family photo on the wall in my room. I keep many books on the shelf because I love reading. I also enjoy basketball, and my basketball is under the desk. In my free time, I study or hang out with friends.\n\nThat's all about me. Hope to hear from you soon!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Mike,\n    How are you? Let me tell you about my life.\n    The family photo on my bedroom wall shows my parents, my little sister and me. I love reading, so there are many books in my bookcase. I do my homework at my desk every evening. I also like playing basketball. My basketball is under the desk, and there is a basketball poster on the wall. My alarm clock wakes me up at six every morning.\n    Write back soon!\nYours,\nLi Hua",
       "handout": {
-        "title": "看图作文 给笔友 Mike 介绍自己 · 审题与范文精讲",
+        "title": "看图作文 · 借卧室图片给新笔友 Mike 介绍自己的生活",
         "corePoints": [
-          "审题要点：文体是电子邮件（Dear Mike, … Yours, Li Hua）；人称以第一人称为主；时态用一般现在时；要求“根据图片”介绍自己的情况，约 80 词，不出现真实人名、校名。",
-          "读图找信息：墙上的全家福（四口之家）→ 介绍家人；书架上的书 → 爱好阅读；桌下的篮球和墙上的篮球海报 → 爱好篮球；书桌、书包 → 学习；床、夹克、台灯、闹钟可作为房间描写的补充细节。",
-          "结构三段：开头感谢来信并自我介绍（Thank you for writing to me. My name is…）→ 中间结合房间物品介绍家人、爱好和课余生活 → 结尾收束并期待回信（That's all about me. Hope to hear from you soon!）。",
-          "高分句型：I live with my parents and…；You can see … on the wall in my room.；I keep many books on the shelf because I love reading.；I also enjoy…, and my … is under the desk.；In my free time, I…",
-          "范文亮点：用“物品 + 方位介词”（on the wall / on the shelf / under the desk）把房间描写和个人介绍自然连在一起，并用 because 说明理由、用 also 递进，而不是机械罗列家具。"
+          "审题：看图写电子邮件，向新笔友 Mike 介绍自己的生活；第一人称、一般现在时；80 词左右；题目没有给出开头和结尾，称呼、落款要自己写全；不得出现真实的人名、校名，署名用 Li Hua。",
+          "读图找“生活线索”：全家福（四口人：爸爸、妈妈、男孩、比他小的女孩）→ 家人；书架和书 → 爱读书；书桌和书包 → 学习；桌下的篮球 + 墙上的篮球海报 → 爱打篮球；床头闹钟 → 作息。床、夹克、台灯可不写。",
+          "结构：Dear Mike, → How are you? Let me tell you about my life. → 按“墙上 → 书架 → 书桌 → 桌下 → 床头”逐一介绍 → Write back soon! → Yours, / Li Hua。",
+          "范文要点句：The family photo on my bedroom wall shows my parents, my little sister and me. / I love reading, so there are many books in my bookcase. / My basketball is under the desk, and there is a basketball poster on the wall. / My alarm clock wakes me up at six every morning.",
+          "得分细节：there be 的 is / are 看后面的名词；方位介词 on the wall / in my bookcase / at my desk / under the desk；wake me up 代词放中间；每写一样东西都要说出它和自己生活的联系，不要机械罗列家具。"
         ],
         "vocabulary": [
-          "thank you for doing sth. 谢谢你做某事",
-          "be from 来自",
-          "live with 和……一起住",
           "family photo 全家福",
           "on the wall 在墙上",
-          "shelf 书架",
-          "love reading 喜爱读书",
-          "enjoy 喜欢",
-          "under the desk 在书桌下面",
-          "in one's free time 在某人的空闲时间",
-          "hang out with 和……出去玩",
-          "hear from sb. 收到某人的来信"
+          "show 显示；展示",
+          "little sister 妹妹",
+          "love doing 喜爱做某事",
+          "bookcase 书架",
+          "do one's homework 做作业",
+          "at my desk 在书桌旁",
+          "play basketball 打篮球",
+          "under the desk 在桌子下面",
+          "poster 海报",
+          "alarm clock 闹钟",
+          "wake sb. up 叫醒某人",
+          "write back 回信"
         ],
-        "tips": "写之前先列出图中能用上的 3–4 个要点（家人、阅读、篮球、学习），每个要点写一两句并用上一个方位介词短语；写完检查第三人称单数、名词复数（books）和信件格式。不得使用真实姓名、校名，署名用题目给定的 Li Hua。"
+        "tips": "图中东西多、字数少：挑 4–5 样最能说明生活的物品，每样写一句“物品 + 位置 + 我的生活”。写完核对照片里的人数和人物（四口人，一男孩一女孩），检查 there be 的单复数和方位介词。全文控制在 72–88 词。"
       },
       "translation": [
         {
           "para": 1,
           "en": "Dear Mike,",
           "zh": "亲爱的 Mike：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的（用于信件开头）"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
-          "en": "Thank you for writing to me.",
-          "zh": "谢谢你给我写信。",
+          "en": "How are you?",
+          "zh": "你好吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Let me tell you about my life.",
+          "zh": "让我跟你说说我的生活吧。",
           "words": [
             {
-              "w": "thank you for doing sth",
+              "w": "let sb. do sth.",
               "pos": "phr.",
-              "zh": "谢谢你做某事"
+              "zh": "让某人做某事"
             },
             {
-              "w": "write to sb",
+              "w": "tell sb. about sth.",
               "pos": "phr.",
-              "zh": "给某人写信"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "My name is Li Hua, and I'm from China.",
-          "zh": "我叫李华，来自中国。",
-          "words": [
-            {
-              "w": "be from",
-              "pos": "phr.",
-              "zh": "来自"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I live with my parents and my younger brother.",
-          "zh": "我和父母还有弟弟住在一起。",
-          "words": [
-            {
-              "w": "live with",
-              "pos": "phr.",
-              "zh": "和……一起住"
+              "zh": "向某人讲述某事"
             },
             {
-              "w": "younger brother",
-              "pos": "phr.",
-              "zh": "弟弟"
+              "w": "life",
+              "pos": "n.",
+              "zh": "生活"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "You can see our family photo on the wall in my room.",
-          "zh": "在我房间的墙上，你可以看到我们的全家福。",
+          "para": 3,
+          "en": "The family photo on my bedroom wall shows my parents, my little sister and me.",
+          "zh": "我卧室墙上的全家福里有我的爸爸妈妈、妹妹和我。",
           "words": [
             {
               "w": "family photo",
               "pos": "phr.",
-              "zh": "全家福；家庭照"
+              "zh": "全家福"
             },
             {
-              "w": "on the wall",
+              "w": "bedroom",
+              "pos": "n.",
+              "zh": "卧室"
+            },
+            {
+              "w": "wall",
+              "pos": "n.",
+              "zh": "墙"
+            },
+            {
+              "w": "show",
+              "pos": "v.",
+              "zh": "显示；展示"
+            },
+            {
+              "w": "little sister",
               "pos": "phr.",
-              "zh": "在墙上"
+              "zh": "妹妹"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "I keep many books on the shelf because I love reading.",
-          "zh": "我在书架上放了很多书，因为我喜欢读书。",
+          "para": 3,
+          "en": "I love reading, so there are many books in my bookcase.",
+          "zh": "我爱读书，所以我的书架里有很多书。",
           "words": [
             {
-              "w": "keep",
-              "pos": "v.",
-              "zh": "存放；保存"
-            },
-            {
-              "w": "shelf",
-              "pos": "n.",
-              "zh": "架子；书架"
-            },
-            {
-              "w": "love doing sth",
+              "w": "love doing sth.",
               "pos": "phr.",
               "zh": "喜爱做某事"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I also enjoy basketball, and my basketball is under the desk.",
-          "zh": "我也喜欢篮球，我的篮球就放在书桌下面。",
-          "words": [
-            {
-              "w": "enjoy",
-              "pos": "v.",
-              "zh": "喜欢；享受"
             },
             {
-              "w": "basketball",
+              "w": "so",
+              "pos": "conj.",
+              "zh": "所以；因此"
+            },
+            {
+              "w": "bookcase",
               "pos": "n.",
-              "zh": "篮球（运动）；篮球（球）"
-            },
-            {
-              "w": "under the desk",
-              "pos": "phr.",
-              "zh": "在书桌下面"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "In my free time, I study or hang out with friends.",
-          "zh": "空闲时间里，我会学习，或者和朋友们出去玩。",
-          "words": [
-            {
-              "w": "in one's free time",
-              "pos": "phr.",
-              "zh": "在某人的空闲时间"
-            },
-            {
-              "w": "hang out with",
-              "pos": "phr.",
-              "zh": "和……出去玩；和……闲逛"
+              "zh": "书架；书柜"
             }
           ]
         },
         {
           "para": 3,
-          "en": "That's all about me.",
-          "zh": "这就是我的情况。",
+          "en": "I do my homework at my desk every evening.",
+          "zh": "我每天晚上都在书桌旁写作业。",
           "words": [
             {
-              "w": "That's all.",
+              "w": "do one's homework",
               "pos": "phr.",
-              "zh": "就这些。"
+              "zh": "做作业"
+            },
+            {
+              "w": "desk",
+              "pos": "n.",
+              "zh": "书桌；课桌"
+            },
+            {
+              "w": "evening",
+              "pos": "n.",
+              "zh": "晚上；傍晚"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Hope to hear from you soon!",
-          "zh": "盼望早日收到你的回信！",
+          "en": "I also like playing basketball.",
+          "zh": "我还喜欢打篮球。",
           "words": [
             {
-              "w": "hope to do sth",
-              "pos": "phr.",
-              "zh": "希望做某事"
-            },
-            {
-              "w": "hear from sb",
-              "pos": "phr.",
-              "zh": "收到某人的来信"
-            },
-            {
-              "w": "soon",
+              "w": "also",
               "pos": "adv.",
-              "zh": "不久；很快"
+              "zh": "也；还"
+            },
+            {
+              "w": "play basketball",
+              "pos": "phr.",
+              "zh": "打篮球"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My basketball is under the desk, and there is a basketball poster on the wall.",
+          "zh": "我的篮球就在书桌底下，墙上还贴着一张篮球海报。",
+          "words": [
+            {
+              "w": "under",
+              "pos": "prep.",
+              "zh": "在……下面"
+            },
+            {
+              "w": "poster",
+              "pos": "n.",
+              "zh": "海报"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My alarm clock wakes me up at six every morning.",
+          "zh": "每天早上六点，闹钟都会把我叫醒。",
+          "words": [
+            {
+              "w": "alarm clock",
+              "pos": "phr.",
+              "zh": "闹钟"
+            },
+            {
+              "w": "wake sb. up",
+              "pos": "phr.",
+              "zh": "叫醒某人"
             }
           ]
         },
         {
           "para": 4,
+          "en": "Write back soon!",
+          "zh": "快点给我回信哦！",
+          "words": [
+            {
+              "w": "write back",
+              "pos": "phr.",
+              "zh": "回信"
+            }
+          ]
+        },
+        {
+          "para": 5,
           "en": "Yours,",
           "zh": "你的朋友，",
-          "words": [
-            {
-              "w": "Yours,",
-              "pos": "phr.",
-              "zh": "（信尾署名前）你的朋友"
-            }
-          ]
+          "words": []
         },
         {
-          "para": 4,
+          "para": 6,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "看图作文 · 电子邮件（给新笔友介绍自己的生活）：本质是“借卧室里的东西说出我的家人、爱好、学习和作息”，装在邮件格式里",
+          "audience": "刚认识的新笔友 Mike——他很想了解你的生活",
+          "person": "第一人称（I / my）介绍自己；对 Mike 说话用 you",
+          "tense": "全文用一般现在时：家人、爱好、学习和作息都是现在的情况和习惯（shows, love, are, do, like, is, wakes）；主语是 The family photo / My alarm clock 这类单数名词时，动词加 -s",
+          "wordLimit": "词数 80 左右，“左右”按 72–88 词把握。题目没有给出开头和结尾，称呼 Dear Mike, 和落款 Yours, / Li Hua 也一并计入：全文 83 词（不算称呼和落款，正文 78 词，同样在范围内）",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "开头：回应“Mike 很想了解你的生活”",
+              "quote": "Let me tell you about my life."
+            },
+            {
+              "point": "图中墙上的全家福（四口人）→ 介绍家人",
+              "quote": "The family photo on my bedroom wall shows my parents, my little sister and me."
+            },
+            {
+              "point": "图中书架和书本 → 爱读书",
+              "quote": "I love reading, so there are many books in my bookcase."
+            },
+            {
+              "point": "图中书桌（和书包）→ 学习习惯",
+              "quote": "I do my homework at my desk every evening."
+            },
+            {
+              "point": "图中桌下的篮球 + 墙上的篮球海报 → 爱打篮球",
+              "quote": [
+                "I also like playing basketball.",
+                "My basketball is under the desk, and there is a basketball poster on the wall."
+              ]
+            },
+            {
+              "point": "图中床头的闹钟 → 作息",
+              "quote": "My alarm clock wakes me up at six every morning."
+            },
+            {
+              "point": "结尾：请 Mike 回信",
+              "quote": "Write back soon!"
+            }
+          ],
+          "notes": [
+            "这是看图写作：图片是“我”的卧室，要借房间里的东西说出“我”的生活——家人、爱好、学习、作息，而不是机械地罗列家具。",
+            "先看清全家福：照片里有四个人——爸爸、妈妈、一个男孩和一个比他小的女孩。范文以男孩的身份写（my parents, my little sister and me）；如果你把自己当作照片里的女孩，就写 my brother。关键是“四口人、一男孩一女孩”要和照片一致。",
+            "图中物品很多（全家福、书架、书桌、书包、篮球、篮球海报、床、夹克、台灯、闹钟），80 词写不下全部：挑最能说明“我的生活”的几样——全家福、书架、书桌、篮球和海报、闹钟；床、夹克、台灯可以不写。",
+            "用“物品 + 方位介词”把位置和生活连起来：on my bedroom wall、in my bookcase、at my desk、under the desk、on the wall。",
+            "题目没有给出开头和结尾，邮件格式要自己写全：Dear Mike, 开头，结尾请他回信，落款 Yours, / Li Hua；不得出现真实的人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼",
+            "content": "Dear Mike,",
+            "purpose": "邮件格式的第一行。"
+          },
+          {
+            "part": "第 1 段 · 开头（2 句）",
+            "content": "问候 How are you? → 说明要介绍自己的生活。",
+            "purpose": "回应“Mike 很想了解你的生活”，开门见山。"
+          },
+          {
+            "part": "第 2 段 · 主体：借房间介绍生活（6 句）",
+            "content": "全家福 → 家人；书架 → 爱读书；书桌 → 每晚写作业；篮球 + 海报 → 爱打篮球；闹钟 → 每天早起。按“墙上 → 书架 → 书桌 → 桌下 → 床头”的顺序写。",
+            "purpose": "每样东西对应生活的一个方面，既扣住图片，又完成“介绍自己”的任务。"
+          },
+          {
+            "part": "第 3 段 · 结尾（1 句）+ 落款",
+            "content": "Write back soon! → Yours, / Li Hua",
+            "purpose": "请 Mike 回信，邮件有来有往，格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头：称呼 + 问候 + 说明写信目的",
+            "detail": "Mike 是刚认识的笔友，他“很想了解你的生活”。称呼写 Dear Mike,；第一句用最常见的问候 How are you?；第二句直接说明写信目的：Let me tell you about my life.（让我跟你说说我的生活吧）——let sb. do sth. 中的 do 用原形；tell sb. about sth. 是“向某人讲述某事”。两句话就回应了 Mike 的愿望，接下来全文都围绕 my life 展开。",
+            "write": [
+              "Dear Mike,",
+              "How are you?",
+              "Let me tell you about my life."
+            ],
+            "why": "开头简短，直奔主题；阅卷老师一看就知道这封邮件要讲“我的生活”。"
+          },
+          {
+            "title": "全家福 → 家人：借照片介绍四口之家",
+            "detail": "从墙上的全家福写起，先介绍家人。主语是 The family photo on my bedroom wall——介词短语 on my bedroom wall 说明照片挂在哪儿；谓语用 shows（照片“照的是……”），主语 photo 是单数，shows 要加 -s。宾语列出照片里的四个人：my parents, my little sister and me，和图中的四口之家一一对应；把自己放在最后，并用宾格 me。照片里另一个孩子是比男孩小的女孩，所以写 my little sister（妹妹）。",
+            "write": "The family photo on my bedroom wall shows my parents, my little sister and me.",
+            "why": "一句话既描述了图片，又介绍了家人，还用上了方位介词，人物和图片完全一致。"
+          },
+          {
+            "title": "书架 → 爱读书：用 so 连接爱好和物品",
+            "detail": "满满一书架的书，说明“我”爱读书。用 so 连接因果：I love reading（原因），so there are many books in my bookcase（结果）。love 后面接 doing；“某处有某物”用 there be，books 是复数，用 there are；“在书架里”用 in my bookcase。",
+            "write": "I love reading, so there are many books in my bookcase.",
+            "why": "爱好和图中物品用 so 连起来，书不再是“家具清单”，而是“我”生活的一部分。"
+          },
+          {
+            "title": "书桌 → 学习习惯",
+            "detail": "书桌和桌上的书包说明“我”在这里学习。do my homework（做作业）是固定搭配；“在书桌旁”用 at my desk；every evening 放在句末，说明这是每天的习惯，所以用一般现在时 do。",
+            "write": "I do my homework at my desk every evening.",
+            "why": "一句话写出学习生活，every evening 让习惯具体可信。"
+          },
+          {
+            "title": "篮球 + 海报 → 爱打篮球：两样物品支撑一个爱好",
+            "detail": "桌子下面的篮球和墙上的篮球海报，说明“我”还喜欢打篮球。先说爱好：I also like playing basketball.——also 放在实义动词 like 前面，表示“除了读书，还……”；like doing；play basketball 中球类前不加 the。再用两个方位短语把图中两样东西都点到：My basketball is under the desk（球在桌子底下），and there is a basketball poster on the wall（墙上还贴着一张篮球海报）。前半句用“物品 + be + 地点”，后半句用 there be，句型有变化；海报贴在墙面上，用 on the wall。",
+            "write": [
+              "I also like playing basketball.",
+              "My basketball is under the desk, and there is a basketball poster on the wall."
+            ],
+            "why": "图片信息用得充分，under / on 两个方位介词准确，两种“表示位置”的句型轮换使用。"
+          },
+          {
+            "title": "闹钟 → 作息：补一个时间细节",
+            "detail": "床头的闹钟可以说明“我”的作息：每天早上六点起床。wake sb. up 是“叫醒某人”，宾语是代词 me 时必须放在 wake 和 up 中间：wakes me up；主语 My alarm clock 是三单，wakes 加 -s；at six 是增加的细节，让生活更具体。",
+            "write": "My alarm clock wakes me up at six every morning.",
+            "why": "从“物品”自然联想到“作息”，符合“可以适当增加细节”的要求。"
+          },
+          {
+            "title": "结尾：请 Mike 回信，写好落款",
+            "detail": "最后用一句祈使句请 Mike 回信：Write back soon!（快点回信哦！）——这是笔友信件最常用的结束语，语气亲切。另起一行写 Yours,，再下一行署名 Li Hua。",
+            "write": [
+              "Write back soon!",
+              "Yours,",
+              "Li Hua"
+            ],
+            "why": "邮件有来有往，格式完整，署名用题目给定的 Li Hua。"
+          },
+          {
+            "title": "自查：图片信息、方位介词、三单、字数",
+            "detail": "① 图片信息是否用上：全家福（四口人，有一个妹妹）、书架、书桌、篮球和海报、闹钟；② 方位介词：on my bedroom wall、in my bookcase、at my desk、under the desk、on the wall；③ 三单：shows、wakes；④ love / like 后面接 -ing；⑤ 全文 83 词，在 72–88 词之间；⑥ 没有出现真实的人名、校名。",
+            "why": "看图作文最怕“和图不一致”和“只列家具”，自查时重点核对这两点。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，充分利用图片信息；语言准确，有一定变化；行文连贯；格式规范，达到写作目的。本题满分 25 分，下面逐条对照，本文全部做到。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "图中最能说明“我的生活”的物品都用上了，而且每样东西都对应生活的一个方面：全家福 → 四口之家（my parents, my little sister and me）；书架 → 爱读书；书桌 → 每晚写作业；篮球和海报 → 爱打篮球；闹钟 → 每天六点起床。开头回应“Mike 想了解你的生活”，结尾请他回信。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误；there be（there are many books / there is a basketball poster）、so 连接的因果句、like / love doing、wake sb. up 都用得准确；方位介词 on / in / at / under 恰当；shows、wakes 三单无误。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头—主体—结尾三段清楚；主体按“墙上的照片 → 书架 → 书桌 → 桌下的篮球和墙上的海报 → 床头的闹钟”的顺序写，also、so、and 让句子衔接自然，不是机械罗列家具。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "邮件格式完整：Dear Mike, 称呼，How are you? 问候，Write back soon! 结束，Yours, / Li Hua 落款；对新笔友语气亲切自然。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 83 词（不算称呼和落款 78 词），符合“80 词左右”；署名用题目给定的 Li Hua，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "There is a bed, a desk, a bookcase, a lamp and a clock in my room.（整段只罗列家具）",
+            "right": "I love reading, so there are many books in my bookcase.",
+            "why": "题目要的是“介绍自己的情况”：每写一样东西，都要说出它和你生活的关系，单纯罗列家具不切题。"
+          },
+          {
+            "wrong": "There have many books in my bookcase.",
+            "right": "There are many books in my bookcase.",
+            "why": "“某处有某物”用 there be，不能用 there have；books 是复数，用 are。"
+          },
+          {
+            "wrong": "… and there is a basketball poster in the wall.",
+            "right": "… and there is a basketball poster on the wall.",
+            "why": "贴、挂在墙面上用 on the wall；in the wall 指“嵌在墙里”（如门窗）。"
+          },
+          {
+            "wrong": "My alarm clock wakes up me at six.",
+            "right": "My alarm clock wakes me up at six.",
+            "why": "wake up 的宾语是代词时，必须放在 wake 和 up 中间。"
+          },
+          {
+            "wrong": "I live with my parents and my younger brother.",
+            "right": "The family photo on my bedroom wall shows my parents, my little sister and me.",
+            "why": "看图作文要和图一致：照片里另一个孩子是比男孩小的女孩，写 younger brother 就和图片矛盾了。"
+          },
+          {
+            "wrong": "Yours, / 王小明",
+            "right": "Yours, / Li Hua",
+            "why": "题目要求不得出现真实的人名，署名用题目给定的 Li Hua。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "tell sb. about sth.",
+            "pos": "phr.",
+            "zh": "向某人讲述某事",
+            "note": "Let me … 让我……（后接动词原形）",
+            "inEssay": "Let me tell you about my life.",
+            "inEssayZh": "让我跟你说说我的生活吧。"
+          },
+          {
+            "w": "family photo",
+            "pos": "phr.",
+            "zh": "全家福",
+            "inEssay": "The family photo on my bedroom wall",
+            "inEssayZh": "我卧室墙上的全家福"
+          },
+          {
+            "w": "on the wall",
+            "pos": "phr.",
+            "zh": "在墙上",
+            "note": "贴、挂在墙面上用 on",
+            "inEssay": "on my bedroom wall",
+            "inEssayZh": "在我卧室的墙上"
+          },
+          {
+            "w": "show",
+            "pos": "v.",
+            "zh": "显示；展示",
+            "note": "照片 / 图片 shows …：照的是……",
+            "inEssay": "shows my parents, my little sister and me",
+            "inEssayZh": "照的是我的爸爸妈妈、妹妹和我"
+          },
+          {
+            "w": "little sister",
+            "pos": "phr.",
+            "zh": "妹妹",
+            "note": "= younger sister；姐姐 big / elder sister",
+            "inEssay": "my little sister",
+            "inEssayZh": "我的妹妹"
+          },
+          {
+            "w": "love doing sth.",
+            "pos": "phr.",
+            "zh": "喜爱做某事",
+            "inEssay": "I love reading",
+            "inEssayZh": "我爱读书"
+          },
+          {
+            "w": "so",
+            "pos": "conj.",
+            "zh": "所以；因此",
+            "note": "so 引出结果，不和 because 同时用",
+            "inEssay": "so there are many books in my bookcase",
+            "inEssayZh": "所以我的书架里有很多书"
+          },
+          {
+            "w": "bookcase",
+            "pos": "n.",
+            "zh": "书架；书柜",
+            "note": "“在书架里”用 in the bookcase",
+            "inEssay": "in my bookcase",
+            "inEssayZh": "在我的书架里"
+          },
+          {
+            "w": "do one's homework",
+            "pos": "phr.",
+            "zh": "做作业",
+            "inEssay": "I do my homework at my desk",
+            "inEssayZh": "我在书桌旁写作业"
+          },
+          {
+            "w": "every evening",
+            "pos": "phr.",
+            "zh": "每天晚上",
+            "note": "every + 时间，一般现在时的标志",
+            "inEssay": "every evening",
+            "inEssayZh": "每天晚上"
+          },
+          {
+            "w": "play basketball",
+            "pos": "phr.",
+            "zh": "打篮球",
+            "note": "球类前不加 the",
+            "inEssay": "I also like playing basketball.",
+            "inEssayZh": "我还喜欢打篮球。"
+          },
+          {
+            "w": "under the desk",
+            "pos": "phr.",
+            "zh": "在书桌下面",
+            "inEssay": "My basketball is under the desk",
+            "inEssayZh": "我的篮球在书桌底下"
+          },
+          {
+            "w": "poster",
+            "pos": "n.",
+            "zh": "海报",
+            "inEssay": "there is a basketball poster on the wall",
+            "inEssayZh": "墙上贴着一张篮球海报"
+          },
+          {
+            "w": "alarm clock",
+            "pos": "phr.",
+            "zh": "闹钟",
+            "inEssay": "My alarm clock",
+            "inEssayZh": "我的闹钟"
+          },
+          {
+            "w": "wake sb. up",
+            "pos": "phr.",
+            "zh": "叫醒某人",
+            "note": "代词放中间：wake me up",
+            "inEssay": "wakes me up at six every morning",
+            "inEssayZh": "每天早上六点把我叫醒"
+          },
+          {
+            "w": "write back",
+            "pos": "phr.",
+            "zh": "回信",
+            "inEssay": "Write back soon!",
+            "inEssayZh": "快点给我回信哦！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "The family photo on my bedroom wall shows my parents, my little sister and me.",
+            "zh": "我卧室墙上的全家福里有我的爸爸妈妈、妹妹和我。",
+            "pattern": "The + 物品 + 介词短语（位置）+ shows + 人物",
+            "note": "借物写人：从照片引出家人。迁移：The picture on my desk shows my best friend and me."
+          },
+          {
+            "en": "I love reading, so there are many books in my bookcase.",
+            "zh": "我爱读书，所以我的书架里有很多书。",
+            "pattern": "I love doing …, so there are / is … + 地点.",
+            "note": "用 so 把爱好和房间里的东西连起来。迁移：I love music, so there is a guitar next to my bed."
+          },
+          {
+            "en": "My basketball is under the desk, and there is a basketball poster on the wall.",
+            "zh": "我的篮球就在书桌底下，墙上还贴着一张篮球海报。",
+            "pattern": "物品 + be + 地点, and there is + 物品 + 地点.",
+            "note": "两种表示位置的句型连用，句式有变化。迁移：My schoolbag is on the chair, and there is a lamp on the desk."
+          },
+          {
+            "en": "My alarm clock wakes me up at six every morning.",
+            "zh": "每天早上六点，闹钟都会把我叫醒。",
+            "pattern": "sth. + wakes me up + at + 时间 + every morning.",
+            "note": "代词放在 wake 和 up 之间。迁移：My mother wakes me up at half past six every day."
+          }
+        ],
+        "officialNote": "原参考范文写的是 I live with my parents and my younger brother，而图中全家福里除了爸爸妈妈，是一个男孩和一个比他小的女孩；原文也没有用到篮球海报、闹钟等图片信息，段落之间空行而不缩进。本范文按图片内容逐项介绍：全家福（四口人）、书架、书桌、篮球和海报、闹钟，全文 83 词。",
+        "wordCount": "全文 83 词"
+      }
     }
   ]
 });

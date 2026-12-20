@@ -4775,33 +4775,33 @@ window.JINAN_PAPERS.push({
       "title": "七、书面表达 · Hello, 2026!（满分25分）",
       "type": "writing",
       "instruction": "岁末之际，“韧”字在“汉语盘点 2025”活动中当选年度国内字。于个人而言，“韧”是直面挫折时的不放弃，是遭遇困难时的不退缩。学校英语报正在举办以 \"Hello, 2026!\" 为题的征文活动，请你写一篇英语短文投稿（词数100左右）。\n内容包括：\n(1) 结合你过去一年的收获或不足，阐述对“韧”字的理解；\n(2) 说明个人新年决心，并阐明立下决心的原因以及你计划如何实现。",
-      "modelEssay": "Hello, 2026!\n\nThe word \"Ren\", which means resilience in English, was chosen as the Chinese Character of the Year in 2025. It means never giving up when facing difficulties. Looking back at my past year, I realize that resilience is what I lacked most. When I struggled with math problems or felt tired during sports, I often wanted to give up. But resilience teaches us to keep trying.\n\nIn 2026, I am going to be more resilient. I plan to improve my math and keep healthy because both a sharp mind and a strong body matter for my future. To achieve this, I will practice math every day and run for 30 minutes three times a week. Whenever I face challenges, I will remind myself: \"Don't stop!\"\n\nWith resilience as my guide, I believe I can turn my wishes into real actions and make progress step by step.",
+      "modelEssay": "Hello, 2026!\n    \"Ren\" was chosen as the Chinese character of the year for 2025. To me, it means never giving up when things get hard.\n    This year, math was my weak subject, and I wanted to give up. But I kept practicing and asked my teacher for help. Finally, my grades went up. Now I know that with \"Ren\", we can turn difficulties into progress.\n    In 2026, I'm going to exercise more because a strong body helps me study better. I'll run for half an hour every morning, even on cold days. Whenever I want to stop, I'll think of \"Ren\".\n    Hello, 2026! I'm ready!",
       "handout": {
         "title": "书面表达《Hello, 2026!》· 审题、结构与高分句型",
         "corePoints": [
-          "审题要点：① 结合自己过去一年的收获或不足，谈对“韧”的理解；② 写出个人新年决心；③ 说明立下决心的原因；④ 说明计划如何实现。四点缺一不可，词数 100 左右。",
-          "三段式结构：第一段点题并回顾 2025（“韧”当选年度字，意思是 never giving up when facing difficulties；结合自己的不足或收获）→ 第二段写 2026 的决心、原因和做法 → 第三段表决心、收尾。",
-          "“韧”的表达：resilience (n.) / resilient (adj.)；不会这两个词时，用 never give up、keep trying、not be afraid of difficulties 解释，同样能把意思说清楚。",
-          "高分句型：Looking back at my past year, I realize that ...；I plan to ... because ...；To achieve this, I will ...；Whenever I face challenges, I will remind myself ...；I believe I can turn my wishes into real actions.",
-          "范文亮点：which 引导的非限制性定语从句（The word \"Ren\", which means resilience in English, ...）、what 引导的表语从句（what I lacked most）、both ... and ...、step by step 首尾呼应“韧”的主题。"
+          "审题要点：① 结合自己过去一年的收获或不足，谈对“韧”的理解；② 写出个人新年决心；③ 说明立下决心的原因；④ 说明计划如何实现。四层缺一不可；词数 100 左右；文章写于 2025 年底，过去一年用 This year。",
+          "结构：点题与理解（\"Ren\" was chosen as … To me, it means never giving up when things get hard.）→ 过去一年的经历（数学薄弱想放弃 → 坚持练习、请教老师 → 成绩提高 → Now I know that with \"Ren\", we can turn difficulties into progress.）→ 新年决心、原因、做法 → Hello, 2026! I'm ready!",
+          "“韧”的表达：用拼音 \"Ren\" 加解释 never giving up when things get hard；不会 resilience 也完全能写清楚，还不会拼错。",
+          "时态分三块：经历用一般过去时（was, wanted, kept, asked, went up）；理解用一般现在时（means, know）；计划用一般将来时（I'm going to, I'll）。",
+          "高分句型：was chosen as；keep doing；ask sb. for help；Now I know that …；turn … into …；I'm going to … because …；Whenever I want to stop, I'll …"
         ],
         "vocabulary": [
-          "resilience 韧性",
-          "resilient 坚韧的；有韧性的",
+          "be chosen as 被选为",
+          "character 汉字",
           "give up 放弃",
-          "face difficulties 面对困难",
-          "look back at 回顾",
-          "realize 意识到",
-          "struggle with 与……斗争；为……发愁",
-          "keep trying 坚持尝试",
-          "improve 提高",
-          "achieve 实现",
-          "challenge 挑战",
-          "remind 提醒",
-          "make progress 取得进步",
-          "step by step 一步一步地"
+          "weak subject 弱科",
+          "keep doing 坚持做",
+          "ask sb. for help 向某人求助",
+          "go up 上升",
+          "turn … into … 把……变成……",
+          "difficulty 困难",
+          "progress 进步",
+          "be going to 打算",
+          "half an hour 半小时",
+          "whenever 每当",
+          "think of 想起"
         ],
-        "tips": "时态是得分关键：回顾过去一年用一般过去时（struggled, felt, wanted），新年决心用一般将来时或表计划的结构（am going to / will / plan to），谈对“韧”的理解用一般现在时。范文约 146 词，考场上可删去部分细节，控制在 100 词左右。"
+        "tips": "新年决心不要只写一句 I will study harder：决心、原因、做法各写一句，做法要具体（做什么、多久、多久一次）。让做法也体现“韧”（even on cold days），文章前后就呼应起来了。全文 90–110 词为宜（本范文 105 词）。"
       },
       "subtitle": "满分25分 · 词数100左右",
       "translation": [
@@ -4814,18 +4814,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The word \"Ren\", which means resilience in English, was chosen as the Chinese Character of the Year in 2025.",
-          "zh": "“韧”字在英语中意为 resilience（韧性），它在 2025 年被评选为年度汉字。",
+          "en": "\"Ren\" was chosen as the Chinese character of the year for 2025.",
+          "zh": "“韧”字当选了 2025 年的年度汉字。",
           "words": [
             {
-              "w": "resilience",
-              "pos": "n.",
-              "zh": "韧性；恢复力"
-            },
-            {
-              "w": "be chosen as",
-              "pos": "phr.",
-              "zh": "被选为"
+              "w": "choose",
+              "pos": "v.",
+              "zh": "选择；挑选（过去分词 chosen）"
             },
             {
               "w": "character",
@@ -4836,142 +4831,142 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It means never giving up when facing difficulties.",
-          "zh": "它的意思是在面对困难时永不放弃。",
+          "en": "To me, it means never giving up when things get hard.",
+          "zh": "在我看来，它的意思是事情变难的时候永不放弃。",
           "words": [
+            {
+              "w": "mean",
+              "pos": "v.",
+              "zh": "意思是；意味着"
+            },
             {
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This year, math was my weak subject, and I wanted to give up.",
+          "zh": "今年，数学是我的弱科，我曾经想过放弃。",
+          "words": [
+            {
+              "w": "weak",
+              "pos": "adj.",
+              "zh": "弱的；差的"
             },
             {
-              "w": "face",
-              "pos": "v.",
-              "zh": "面对"
-            },
-            {
-              "w": "difficulty",
+              "w": "subject",
               "pos": "n.",
-              "zh": "困难"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Looking back at my past year, I realize that resilience is what I lacked most.",
-          "zh": "回顾过去的一年，我意识到韧性正是我最缺少的东西。",
-          "words": [
-            {
-              "w": "look back at",
-              "pos": "phr.",
-              "zh": "回顾"
-            },
-            {
-              "w": "realize",
-              "pos": "v.",
-              "zh": "意识到"
-            },
-            {
-              "w": "lack",
-              "pos": "v.",
-              "zh": "缺少；缺乏"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "When I struggled with math problems or felt tired during sports, I often wanted to give up.",
-          "zh": "当我为数学难题苦苦挣扎，或者运动时感到疲惫时，我常常想要放弃。",
-          "words": [
-            {
-              "w": "struggle with",
-              "pos": "phr.",
-              "zh": "与……斗争；为……发愁"
-            },
-            {
-              "w": "tired",
-              "pos": "adj.",
-              "zh": "疲倦的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "But resilience teaches us to keep trying.",
-          "zh": "但韧性教会我们要坚持不懈地尝试。",
-          "words": [
-            {
-              "w": "keep trying",
-              "pos": "phr.",
-              "zh": "坚持尝试；不断努力"
+              "zh": "科目；学科"
             }
           ]
         },
         {
           "para": 3,
-          "en": "In 2026, I am going to be more resilient.",
-          "zh": "2026 年，我要变得更有韧性。",
+          "en": "But I kept practicing and asked my teacher for help.",
+          "zh": "但我坚持练习，还向老师寻求帮助。",
           "words": [
             {
-              "w": "resilient",
-              "pos": "adj.",
-              "zh": "坚韧的；有韧性的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I plan to improve my math and keep healthy because both a sharp mind and a strong body matter for my future.",
-          "zh": "我计划提高数学成绩并保持健康，因为敏捷的头脑和强健的身体对我的未来都很重要。",
-          "words": [
-            {
-              "w": "plan to do sth",
+              "w": "keep doing sth.",
               "pos": "phr.",
-              "zh": "计划做某事"
-            },
-            {
-              "w": "improve",
-              "pos": "v.",
-              "zh": "提高；改进"
-            },
-            {
-              "w": "keep healthy",
-              "pos": "phr.",
-              "zh": "保持健康"
-            },
-            {
-              "w": "sharp",
-              "pos": "adj.",
-              "zh": "敏锐的；敏捷的"
-            },
-            {
-              "w": "matter",
-              "pos": "v.",
-              "zh": "要紧；有关系"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "To achieve this, I will practice math every day and run for 30 minutes three times a week.",
-          "zh": "为了实现这个目标，我会每天练习数学，并且每周跑步三次，每次 30 分钟。",
-          "words": [
-            {
-              "w": "achieve",
-              "pos": "v.",
-              "zh": "实现；达到"
+              "zh": "坚持做某事；不断做某事"
             },
             {
               "w": "practice",
               "pos": "v.",
               "zh": "练习"
+            },
+            {
+              "w": "ask sb. for help",
+              "pos": "phr.",
+              "zh": "向某人求助"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Whenever I face challenges, I will remind myself: \"Don't stop!\"",
-          "zh": "每当遇到挑战时，我都会提醒自己：“别停下！”",
+          "en": "Finally, my grades went up.",
+          "zh": "最后，我的成绩提高了。",
+          "words": [
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "最后；终于"
+            },
+            {
+              "w": "go up",
+              "pos": "phr.",
+              "zh": "上升；提高"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Now I know that with \"Ren\", we can turn difficulties into progress.",
+          "zh": "现在我明白了：有了“韧”，我们就能把困难变成进步。",
+          "words": [
+            {
+              "w": "turn … into …",
+              "pos": "phr.",
+              "zh": "把……变成……"
+            },
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
+            },
+            {
+              "w": "progress",
+              "pos": "n.",
+              "zh": "进步"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In 2026, I'm going to exercise more because a strong body helps me study better.",
+          "zh": "2026 年，我打算多锻炼，因为强健的身体能帮我更好地学习。",
+          "words": [
+            {
+              "w": "be going to do",
+              "pos": "phr.",
+              "zh": "打算做；将要做"
+            },
+            {
+              "w": "exercise",
+              "pos": "v.",
+              "zh": "锻炼"
+            },
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "强壮的；强健的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I'll run for half an hour every morning, even on cold days.",
+          "zh": "我每天早上都要跑半小时步，即使是在寒冷的日子里。",
+          "words": [
+            {
+              "w": "half an hour",
+              "pos": "phr.",
+              "zh": "半小时"
+            },
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至；即使"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Whenever I want to stop, I'll think of \"Ren\".",
+          "zh": "每当我想停下来的时候，我就会想起“韧”。",
           "words": [
             {
               "w": "whenever",
@@ -4979,50 +4974,378 @@ window.JINAN_PAPERS.push({
               "zh": "每当；无论何时"
             },
             {
-              "w": "challenge",
-              "pos": "n.",
-              "zh": "挑战"
-            },
-            {
-              "w": "remind",
-              "pos": "v.",
-              "zh": "提醒"
+              "w": "think of",
+              "pos": "phr.",
+              "zh": "想起；想到"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "With resilience as my guide, I believe I can turn my wishes into real actions and make progress step by step.",
-          "zh": "以韧性为指引，我相信自己能把愿望变成实际行动，一步一步地取得进步。",
+          "para": 5,
+          "en": "Hello, 2026!",
+          "zh": "你好，2026！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I'm ready!",
+          "zh": "我准备好了！",
           "words": [
             {
-              "w": "guide",
-              "pos": "n.",
-              "zh": "指引；向导"
-            },
-            {
-              "w": "turn ... into ...",
-              "pos": "phr.",
-              "zh": "把……变成……"
-            },
-            {
-              "w": "action",
-              "pos": "n.",
-              "zh": "行动"
-            },
-            {
-              "w": "make progress",
-              "pos": "phr.",
-              "zh": "取得进步"
-            },
-            {
-              "w": "step by step",
-              "pos": "phr.",
-              "zh": "一步一步地；逐步地"
+              "w": "ready",
+              "pos": "adj.",
+              "zh": "准备好的"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "议论性记叙文 · 英语报征文（题目 Hello, 2026! 已给出）：本质是“回顾过去一年 + 展望新年”——先结合亲身经历谈对“韧”的理解，再写新年决心、原因和做法",
+          "audience": "学校英语报的读者——老师和同学；征文题目是 Hello, 2026!，写的是“告别 2025、迎接 2026”的心声",
+          "person": "第一人称（I / me），写自己的理解、经历和计划",
+          "tense": "三种时态各管一块：“韧”当选和过去一年的经历用一般过去时（was chosen, was, wanted, kept, asked, went up）；对“韧”的理解用一般现在时（it means, I know, we can）；新年决心和计划用一般将来时（I'm going to, I'll）",
+          "wordLimit": "词数 100 左右，按 90–110 词把握。题目没有说标题是否计入，本文按最严格的算法连标题一起数：全文 105 词（不含标题 103 词）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "（1）结合过去一年的不足与收获：数学薄弱、想过放弃 → 坚持练习、请教老师 → 成绩提高",
+              "quote": [
+                "This year, math was my weak subject, and I wanted to give up.",
+                "But I kept practicing and asked my teacher for help.",
+                "Finally, my grades went up."
+              ]
+            },
+            {
+              "point": "（1）阐述对“韧”字的理解",
+              "quote": [
+                "To me, it means never giving up when things get hard.",
+                "Now I know that with \"Ren\", we can turn difficulties into progress."
+              ]
+            },
+            {
+              "point": "（2）说明个人新年决心",
+              "quote": "In 2026, I'm going to exercise more"
+            },
+            {
+              "point": "（2）阐明立下决心的原因",
+              "quote": "because a strong body helps me study better"
+            },
+            {
+              "point": "（2）说明计划如何实现",
+              "quote": [
+                "I'll run for half an hour every morning, even on cold days.",
+                "Whenever I want to stop, I'll think of \"Ren\"."
+              ]
+            }
+          ],
+          "notes": [
+            "要点（1）要“结合经历”谈理解：不能只给“韧”下定义，必须写出过去一年里一件具体的事（不足或收获），再由这件事说出自己的理解。",
+            "要点（2）其实有三层：决心是什么、为什么定这个决心、打算怎么做。三层各有一句，阅卷时才能逐一找到。",
+            "注意写作时间：题目说“岁末之际”，文章写于 2025 年底，所以“过去一年”是 This year（2025），不能写成 Last year（那是 2024 年）。",
+            "“韧”不必用 resilience 这类生僻词（容易拼错），直接用拼音 \"Ren\" 加简单的解释 never giving up when things get hard，意思一样清楚，还和题目对“韧”的解释（直面挫折时的不放弃）完全吻合。",
+            "两大部分最好能前后呼应：新年决心本身就要体现“韧”——every morning, even on cold days 和 Whenever I want to stop, I'll think of \"Ren\" 就是把“韧”落实到行动上。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 点题 + 理解（2 句）",
+            "content": "“韧”当选年度汉字 → 在我看来它的意思是“事情变难时永不放弃”。",
+            "purpose": "交代写作背景，并先给出自己对“韧”的理解，引出下文的经历。"
+          },
+          {
+            "part": "第 2 段 · 结合过去一年的经历（4 句，约 40 词）",
+            "content": "不足：数学是弱科，想过放弃 → 转折：坚持练习、请教老师 → 收获：成绩提高 → 理解：有了“韧”，困难可以变成进步。",
+            "purpose": "完成要点（1）。一件小事按“困难—坚持—结果—感悟”写完整，理解是从经历中得出的，有说服力。"
+          },
+          {
+            "part": "第 3 段 · 新年决心、原因、做法（3 句，约 36 词）",
+            "content": "决心 + 原因一句（I'm going to exercise more because …）→ 具体做法（每天早上跑半小时，天冷也不停）→ 坚持的办法（想停下时就想起“韧”）。",
+            "purpose": "完成要点（2）的三层意思；做法本身就体现“韧”，和上文呼应。"
+          },
+          {
+            "part": "第 4 段 · 结尾（2 句）",
+            "content": "Hello, 2026! I'm ready!",
+            "purpose": "呼应题目 Hello, 2026!，以积极的态度收尾，干脆有力。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头交代背景：“韧”当选年度汉字",
+            "detail": "题目给的背景是“韧”在“汉语盘点 2025”中当选年度字。用一句被动语态交代：\"Ren\" was chosen as the Chinese character of the year for 2025.——be chosen as 是“被选为”，choose 的过去分词是 chosen；“韧”直接用拼音 \"Ren\" 并加引号，读者一看就懂。这句是背景，所以用一般过去时。",
+            "write": "\"Ren\" was chosen as the Chinese character of the year for 2025.",
+            "why": "开头一句点明征文的由来，切题；被动语态 was chosen as 用得准确，是八年级作文的加分点。"
+          },
+          {
+            "title": "紧接着说出“韧”对我意味着什么",
+            "detail": "题目要求“阐述对‘韧’字的理解”，而且强调“于个人而言”。所以用 To me（在我看来）开头，给“韧”一个自己的解释：it means never giving up when things get hard.——mean 后面接动名词 never giving up；when things get hard（当事情变难的时候）是简单易懂的说法，对应题目里的“直面挫折时的不放弃”。不用 resilience 这样的难词，避免拼写出错。",
+            "write": "To me, it means never giving up when things get hard.",
+            "why": "To me 体现“个人理解”；用学过的词把抽象的“韧”讲清楚，比堆砌生僻词更稳妥。"
+          },
+          {
+            "title": "结合过去一年：先写不足，再写怎么坚持",
+            "detail": "要点（1）要求“结合过去一年的收获或不足”。选一件最普通也最真实的事：数学薄弱。先写不足：This year, math was my weak subject, and I wanted to give up.——文章写在 2025 年底，过去一年就是 This year。再用 But 转折写坚持：But I kept practicing and asked my teacher for help.——keep doing 是“坚持做”，practice 后面加 -ing；ask sb. for help 是“向某人求助”。两个动作都用一般过去时。",
+            "write": [
+              "This year, math was my weak subject, and I wanted to give up.",
+              "But I kept practicing and asked my teacher for help."
+            ],
+            "why": "“想放弃—没放弃”的转折正是“韧”的体现，经历和主题严丝合缝；But 让句间逻辑一目了然。"
+          },
+          {
+            "title": "写收获，再由经历得出理解",
+            "detail": "坚持的结果一句话写清：Finally, my grades went up.（最后，我的成绩提高了）——go up 的过去式是 went up。接着把经历上升为理解：Now I know that with \"Ren\", we can turn difficulties into progress.——that 引导宾语从句；with \"Ren\" 是“有了韧劲”；turn … into … 是“把……变成……”。这里换成一般现在时，因为说的是自己现在明白的道理。",
+            "write": [
+              "Finally, my grades went up.",
+              "Now I know that with \"Ren\", we can turn difficulties into progress."
+            ],
+            "why": "“不足—坚持—收获—感悟”四步走完，要点（1）的“结合经历”和“阐述理解”都落到了实处。"
+          },
+          {
+            "title": "新年决心和原因：一句话写全",
+            "detail": "第 3 段开始写要点（2）。In 2026 点明时间，用 be going to 表示计划：I'm going to exercise more（我打算多锻炼）；紧接着用 because 说出原因：because a strong body helps me study better（强健的身体能帮我更好地学习）——help sb. do sth. 中 do 用原形 study；a strong body 前面的冠词 a 不能漏。决心和原因放在一句里，逻辑最紧。",
+            "write": "In 2026, I'm going to exercise more because a strong body helps me study better.",
+            "why": "决心、原因两层意思一句写全，用了 be going to 和 because 从句，清楚地对应要点（2）的前两层。"
+          },
+          {
+            "title": "写具体做法，并让做法体现“韧”",
+            "detail": "“计划如何实现”要具体到能照着做：I'll run for half an hour every morning, even on cold days.——说清做什么（run）、多久（half an hour）、多久一次（every morning）；even on cold days（即使在寒冷的日子里）写出坚持的决心。再加一句坚持的办法：Whenever I want to stop, I'll think of \"Ren\".——whenever 是“每当”，想停下时就想起“韧”。这句把新年决心和第一部分的“韧”连在一起，首尾呼应。",
+            "write": [
+              "I'll run for half an hour every morning, even on cold days.",
+              "Whenever I want to stop, I'll think of \"Ren\"."
+            ],
+            "why": "做法具体（时间、频率、条件都有），还用“韧”来督促自己，文章两大部分紧紧扣在一起。"
+          },
+          {
+            "title": "呼应题目收尾",
+            "detail": "题目是 Hello, 2026!，结尾再说一次 Hello, 2026! 并加一句 I'm ready!（我准备好了！），简短有力，表达迎接新年的积极态度，也让全文首尾呼应。",
+            "write": [
+              "Hello, 2026!",
+              "I'm ready!"
+            ],
+            "why": "结尾呼应标题，读者读完印象深刻；两句短句节奏明快，适合征文的语气。"
+          },
+          {
+            "title": "全文自查：要点、时态、时间词、词数",
+            "detail": "交卷前逐项检查：① 要点（1）有没有具体经历 + 理解，要点（2）有没有决心、原因、做法三层；② 时态：经历用过去时（was, wanted, kept, asked, went up），理解用现在时（means, know, can），计划用将来时（am going to, will）；③ 时间词：写于 2025 年底，过去一年用 This year；④ 词数：全文 105 词（不含标题 103 词），在 90–110 之间；⑤ 拼写：practicing、difficulties、progress、whenever。",
+            "why": "这篇作文时态最多、要点层次最多，最后一遍检查专门盯住这两项，才能保证满分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇准确、丰富；上下文连贯；完全达到写作目的。本文两大要点、五层意思都有明确的对应句，逐条对照如下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点（1）：有真实具体的经历（math was my weak subject → kept practicing → my grades went up），也有由经历得出的理解（it means never giving up …；with \"Ren\", we can turn difficulties into progress）。要点（2）：决心（exercise more）、原因（because a strong body helps me study better）、做法（run for half an hour every morning …；Whenever I want to stop, I'll think of \"Ren\"）三层齐全。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "没有语法和拼写错误。八年级重点结构自然分布：被动语态 was chosen as、动名词 never giving up、keep doing、ask sb. for help、宾语从句 Now I know that …、turn … into …、be going to、because 原因状语从句、help sb. do sth.、whenever 引导的状语从句。三种时态切换准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：点题与理解 → 过去一年的经历 → 新年决心 → 结尾。经历一段按“困难—坚持—结果—感悟”推进，用 But、Finally、Now 衔接；新年决心一段用 even on cold days 和 I'll think of \"Ren\" 回扣主题，两大部分前后呼应。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "征文题目 Hello, 2026! 与结尾 Hello, 2026! I'm ready! 首尾呼应；第一人称，语气真诚、积极向上，符合新年征文的写作目的。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 105 词（含标题；不含标题 103 词），符合“100 词左右”。用拼音 \"Ren\" 加解释，避开了生僻词，表达准确又稳妥。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Last year, math was my weak subject.",
+            "right": "This year, math was my weak subject.",
+            "why": "文章写于 2025 年岁末，“过去一年”就是 2025 年，用 This year；Last year 指的是 2024 年。"
+          },
+          {
+            "wrong": "\"Ren\" is chose as the Chinese character of the year.",
+            "right": "\"Ren\" was chosen as the Chinese character of the year for 2025.",
+            "why": "“被选为”用被动语态 be chosen as，choose 的过去分词是 chosen；评选已经结束，用一般过去时。"
+          },
+          {
+            "wrong": "But I kept practice and asked my teacher help.",
+            "right": "But I kept practicing and asked my teacher for help.",
+            "why": "keep 后面接动词的 -ing 形式；“向某人求助”是 ask sb. for help，for 不能漏。"
+          },
+          {
+            "wrong": "I'm going to exercise more because strong body can help me study better.",
+            "right": "I'm going to exercise more because a strong body helps me study better.",
+            "why": "body 是可数名词，单数前要加冠词 a。"
+          },
+          {
+            "wrong": "只写 In 2026, I will study harder. 一句就结束",
+            "right": "决心（exercise more）+ 原因（because …）+ 做法（run for half an hour every morning …）",
+            "why": "要点（2）明确要求写决心、原因、如何实现三层，只写决心会丢掉两层要点分。"
+          },
+          {
+            "wrong": "Ren means resilence. （拼错难词，且没有结合经历）",
+            "right": "To me, it means never giving up when things get hard. + 一件具体的经历",
+            "why": "用学过的简单词解释更稳妥；要点（1）要求结合过去一年的收获或不足来谈理解，只下定义不算完成。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "be chosen as",
+            "pos": "phr.",
+            "zh": "被选为",
+            "note": "choose—chose—chosen",
+            "inEssay": "\"Ren\" was chosen as the Chinese character of the year",
+            "inEssayZh": "“韧”当选了年度汉字"
+          },
+          {
+            "w": "character",
+            "pos": "n.",
+            "zh": "（汉）字；角色；性格",
+            "inEssay": "the Chinese character of the year",
+            "inEssayZh": "年度汉字"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "never give up 永不放弃",
+            "inEssay": "never giving up when things get hard",
+            "inEssayZh": "事情变难的时候永不放弃"
+          },
+          {
+            "w": "weak subject",
+            "pos": "phr.",
+            "zh": "弱科；薄弱科目",
+            "inEssay": "math was my weak subject",
+            "inEssayZh": "数学是我的弱科"
+          },
+          {
+            "w": "keep doing sth.",
+            "pos": "phr.",
+            "zh": "坚持做某事",
+            "inEssay": "I kept practicing",
+            "inEssayZh": "我坚持练习"
+          },
+          {
+            "w": "ask sb. for help",
+            "pos": "phr.",
+            "zh": "向某人求助",
+            "inEssay": "asked my teacher for help",
+            "inEssayZh": "向老师寻求帮助"
+          },
+          {
+            "w": "go up",
+            "pos": "phr.",
+            "zh": "上升；提高",
+            "note": "过去式 went up",
+            "inEssay": "my grades went up",
+            "inEssayZh": "我的成绩提高了"
+          },
+          {
+            "w": "turn … into …",
+            "pos": "phr.",
+            "zh": "把……变成……",
+            "inEssay": "turn difficulties into progress",
+            "inEssayZh": "把困难变成进步"
+          },
+          {
+            "w": "progress",
+            "pos": "n.",
+            "zh": "进步",
+            "note": "不可数名词；make progress 取得进步",
+            "inEssay": "into progress",
+            "inEssayZh": "变成进步"
+          },
+          {
+            "w": "be going to do",
+            "pos": "phr.",
+            "zh": "打算做某事",
+            "inEssay": "I'm going to exercise more",
+            "inEssayZh": "我打算多锻炼"
+          },
+          {
+            "w": "help sb. do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "inEssay": "a strong body helps me study better",
+            "inEssayZh": "强健的身体能帮我更好地学习"
+          },
+          {
+            "w": "half an hour",
+            "pos": "phr.",
+            "zh": "半小时",
+            "inEssay": "run for half an hour every morning",
+            "inEssayZh": "每天早上跑半小时"
+          },
+          {
+            "w": "even",
+            "pos": "adv.",
+            "zh": "甚至；即使",
+            "inEssay": "even on cold days",
+            "inEssayZh": "即使是在寒冷的日子里"
+          },
+          {
+            "w": "whenever",
+            "pos": "conj.",
+            "zh": "每当；无论何时",
+            "inEssay": "Whenever I want to stop",
+            "inEssayZh": "每当我想停下来的时候"
+          },
+          {
+            "w": "think of",
+            "pos": "phr.",
+            "zh": "想起；想到",
+            "inEssay": "I'll think of \"Ren\"",
+            "inEssayZh": "我就会想起“韧”"
+          },
+          {
+            "w": "ready",
+            "pos": "adj.",
+            "zh": "准备好的",
+            "note": "be ready for sth. / to do sth.",
+            "inEssay": "I'm ready!",
+            "inEssayZh": "我准备好了！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "To me, it means never giving up when things get hard.",
+            "zh": "在我看来，它的意思是事情变难的时候永不放弃。",
+            "pattern": "To me, it means doing …",
+            "note": "表达个人理解的开头，mean 后接动名词。迁移：To me, friendship means helping each other in hard times."
+          },
+          {
+            "en": "But I kept practicing and asked my teacher for help.",
+            "zh": "但我坚持练习，还向老师寻求帮助。",
+            "pattern": "But I kept doing … and asked sb. for help.",
+            "note": "写“遇到困难没有放弃”的转折句，最能体现坚持。迁移：But I kept trying and asked my classmates for advice."
+          },
+          {
+            "en": "Now I know that with \"Ren\", we can turn difficulties into progress.",
+            "zh": "现在我明白了：有了“韧”，我们就能把困难变成进步。",
+            "pattern": "Now I know that with …, we can turn A into B.",
+            "note": "由经历上升到道理的感悟句。迁移：Now I know that with hard work, we can turn dreams into reality."
+          },
+          {
+            "en": "In 2026, I'm going to exercise more because a strong body helps me study better.",
+            "zh": "2026 年，我打算多锻炼，因为强健的身体能帮我更好地学习。",
+            "pattern": "In + 年份, I'm going to do … because …",
+            "note": "决心和原因一句写全。迁移：In the new year, I'm going to read more because books open my mind."
+          },
+          {
+            "en": "Whenever I want to stop, I'll think of \"Ren\".",
+            "zh": "每当我想停下来的时候，我就会想起“韧”。",
+            "pattern": "Whenever I want to …, I'll …",
+            "note": "写“怎样坚持下去”的好句子。迁移：Whenever I feel tired, I'll remember my goal."
+          }
+        ],
+        "officialNote": "原参考范文全文 148 词（不含标题 146 词），明显超出“100 词左右”的要求，且用了 resilience 等超出八年级的词汇。本范文全文 105 词，保留“回顾不足—坚持—新年决心—原因—做法”的思路，用学过的词解释“韧”，并按题目的两个要点逐层写出对应句。",
+        "wordCount": "全文 105 词"
+      }
     }
   ]
 });

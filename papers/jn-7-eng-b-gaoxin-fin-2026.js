@@ -5412,10 +5412,382 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右 · 记叙一次研学旅行经历",
       "passage": "研学旅行是课堂的延伸，走进博物馆回望历史、踏入科技馆探秘科创、去往农场体验农耕、登临山野亲近自然……请以 An Unforgettable School Trip 为题，记录一次研学出游经历，向校报英文专栏投稿。\n要点：1. 你去了哪里 / 什么时候 / 和谁 / 怎么去的？2. 你做了什么？3. 你感觉如何，你从中得到了什么？\n写作要求：不得使用真实的姓名和学校名；词数：100 词左右。",
-      "modelEssay": "An Unforgettable School Trip\n\n    Last Friday, my classmates and I took a school bus to a sunny countryside farm for our spring study trip. It was truly an unforgettable experience.\n\n    When we arrived, a friendly farmer showed us around the vegetable fields and greenhouses. First, we learned how tomatoes and strawberries grow from tiny seeds. Then we worked in groups to water plants and pick fresh red strawberries. At noon, we shared delicious farm food together and talked happily under the trees.\n\n    Although I felt a little tired at the end of the day, my heart was full of joy. This trip taught me that farming is not easy and we should always treasure every grain of food.",
+      "modelEssay": "An Unforgettable School Trip\n    Last Friday, my classmates and I went on a school trip to a farm in the countryside. We took the school bus there with our teachers.\n    When we arrived, a kind farmer showed us around. First, he taught us how to plant tomatoes. Then we worked in groups to water the vegetables and pick strawberries. At noon, we had a delicious lunch on the farm.\n    I felt a little tired but very happy. This trip taught me that farming is not easy. Every grain of rice comes from the farmers' hard work, so we should never waste food. What an unforgettable trip!",
+      "writingGuide": {
+        "task": {
+          "genre": "记叙文 · 校报投稿：记录一次已经发生的研学旅行。本质是“一件事的经过（去哪、做什么）+ 感受和收获”",
+          "audience": "校报英文专栏的读者——全校同学。写作目的是把这次研学经历讲清楚，并分享自己从中学到的东西",
+          "person": "第一人称：叙事用 I / we（my classmates and I, we），写感受和收获用 I / me；写农民用第三人称 he",
+          "tense": "叙事和感受用一般过去时（went, took, arrived, showed, taught, worked, had, felt）；收获中讲“普遍道理”的部分用一般现在时（farming is not easy, every grain of rice comes from …, we should never waste food）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。标题 An Unforgettable School Trip 是题目给定的，按惯例不计入；本范文正文 102 词（连标题一起算也只有 106 词，仍在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "An Unforgettable School Trip"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 什么时候、去了哪里",
+              "quote": "Last Friday, my classmates and I went on a school trip to a farm in the countryside."
+            },
+            {
+              "point": "要点 1（续）· 和谁去、怎么去的",
+              "quote": [
+                "Last Friday, my classmates and I went on a school trip to a farm in the countryside.",
+                "We took the school bus there with our teachers."
+              ]
+            },
+            {
+              "point": "要点 2 · 你做了什么（按时间顺序写三四项活动）",
+              "quote": [
+                "When we arrived, a kind farmer showed us around.",
+                "First, he taught us how to plant tomatoes.",
+                "Then we worked in groups to water the vegetables and pick strawberries.",
+                "At noon, we had a delicious lunch on the farm."
+              ]
+            },
+            {
+              "point": "要点 3 · 你感觉如何",
+              "quote": "I felt a little tired but very happy."
+            },
+            {
+              "point": "要点 3（续）· 你从中得到了什么",
+              "quote": [
+                "This trip taught me that farming is not easy.",
+                "Every grain of rice comes from the farmers' hard work, so we should never waste food."
+              ]
+            }
+          ],
+          "notes": [
+            "题目要求“以 An Unforgettable School Trip 为题”，所以标题必须写，而且要和题目一模一样（每个实词首字母大写）。",
+            "要点 1 是一个“四合一”：when（Last Friday）、where（a farm in the countryside）、with whom（my classmates … our teachers）、how（took the school bus）。最容易漏的是“怎么去的”。",
+            "要点 3 也是两层：“感觉如何”和“得到了什么”要分开写，不能只写 I was very happy. 就结束。",
+            "题干列举了博物馆、科技馆、农场、山野几种研学地点，选一个你最熟悉、最有话可写的；本范文选农场（体验农耕），收获自然落在“种地不易、不浪费粮食”。",
+            "不得使用真实的姓名和学校名：同学、老师都用 my classmates / our teachers 来称呼，学校就说 our school 或干脆不提。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（题目给定）",
+            "content": "An Unforgettable School Trip，照抄。",
+            "purpose": "按题目要求点题，标题不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 交代旅行（2 句，约 26 词）",
+            "content": "时间 + 人物 + 地点 1 句 → 交通方式 + 同行的老师 1 句。",
+            "purpose": "完成要点 1：四个 W 两句写完，让读者马上知道“谁、什么时候、去哪、怎么去”。"
+          },
+          {
+            "part": "第 2 段 · 做了什么（4 句，约 39 词）",
+            "content": "到达后农民带我们参观 → First 学种西红柿 → Then 分组浇水、摘草莓 → At noon 在农场吃午餐。",
+            "purpose": "完成要点 2；用 When / First / Then / At noon 按时间顺序串起来，条理清楚，这是全文的主体。"
+          },
+          {
+            "part": "第 3 段 · 感受和收获（4 句，约 37 词）",
+            "content": "感受（累但开心）→ 收获（种地不容易）→ 道理（粒粒皆辛苦，不浪费食物）→ 感叹句呼应标题。",
+            "purpose": "完成要点 3；收获从“干农活”的经历里自然得出，最后一句 What an unforgettable trip! 与标题首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "写标题，第一句把“什么时候、和谁、去哪儿”交代清楚",
+            "detail": "先照抄标题。正文第一句就回答要点 1 的前三问：时间 Last Friday 放句首，后面加逗号；主语 my classmates and I（和别人并列时 I 放最后）；“去研学旅行”用 go on a school trip，过去式 went；地点 to a farm in the countryside（乡下的一个农场）。全文讲的是已经发生的事，从这一句开始统一用一般过去时。",
+            "write": "Last Friday, my classmates and I went on a school trip to a farm in the countryside.",
+            "why": "时间、人物、地点一句到位，读者马上进入情境；went on a school trip 紧扣标题里的 School Trip。"
+          },
+          {
+            "title": "补上“怎么去的”和同行的人",
+            "detail": "要点 1 还剩“怎么去的”。“乘坐校车”用 take the school bus，过去式 took；there 是副词，前面不加 to（不能写 to there）。再用 with our teachers 把同行的老师带出来——这样“和谁去”就写全了：同学 + 老师。",
+            "write": "We took the school bus there with our teachers.",
+            "why": "“怎么去的”是要点 1 中最容易漏的一项，单独一句写清，阅卷老师一眼就能找到。"
+          },
+          {
+            "title": "第二段开头：到达后有人带我们参观",
+            "detail": "第二段写“做了什么”。先用 When we arrived（我们到达时）过渡，交代农场里的第一件事：一位和蔼的农民带我们参观——show sb. around（带某人参观），过去式 showed。用 When 引导的时间状语从句开头，既交代了时间顺序，也避免了每句都以 We 开头。",
+            "write": "When we arrived, a kind farmer showed us around.",
+            "why": "活动从“到达”开始讲，时间线清楚；When 从句让句式有变化。"
+          },
+          {
+            "title": "用 First / Then 写两项农活",
+            "detail": "接下来按顺序写农场体验。First：他教我们种西红柿——teach sb. how to do sth.，teach 的过去式是 taught（不是 teached），tomato 的复数加 -es。Then：我们分组给蔬菜浇水、摘草莓——work in groups（分组），后面用不定式 to water … and pick … 说明分组去做什么；water 在这里是动词“浇水”。",
+            "write": [
+              "First, he taught us how to plant tomatoes.",
+              "Then we worked in groups to water the vegetables and pick strawberries."
+            ],
+            "why": "First / Then 让活动一项接一项，层次分明；taught us how to、work in groups to do 两个结构比“We planted tomatoes. We watered vegetables.”丰富得多。"
+          },
+          {
+            "title": "At noon 写午餐，活动部分收尾",
+            "detail": "第三个时间点：At noon（中午），我们在农场吃了一顿美味的午餐。“吃饭”用 have lunch，过去式 had；delicious 修饰 lunch，on the farm 交代地点。三四项活动写完就够了，不要把一天里的每件小事都写进去，以免超字数。",
+            "write": "At noon, we had a delicious lunch on the farm.",
+            "why": "活动部分按“到达—上午—中午”的时间线写完整，详略得当。"
+          },
+          {
+            "title": "写感受：先说“累”，再用 but 转到“开心”",
+            "detail": "第三段开始写要点 3。感受用 feel 的过去式 felt，后面接形容词：I felt a little tired（有点累）but very happy（但非常开心）。“累”和“开心”形成对比，用 but 连接两个形容词，比只写 I was happy. 更真实。注意 tired 是“人感到累”，不要写成 tiring；a little 修饰形容词，表示“有点儿”。",
+            "write": "I felt a little tired but very happy.",
+            "why": "“感觉如何”单独成句，对比式的感受真实自然，为下面的收获做铺垫。"
+          },
+          {
+            "title": "写收获：从农活里自然得出道理",
+            "detail": "“得到了什么”要和前面做的事挂钩：干了农活，才知道 farming is not easy（种地不容易）。This trip taught me that …（这次旅行让我明白……）是写收获的好句型，that 后面讲道理，用一般现在时。再进一步：Every grain of rice comes from the farmers' hard work（粒粒皆辛苦），so we should never waste food（所以我们永远不该浪费食物）——从“懂得”落到“行动”。farmers' 是复数名词的所有格，撇号在 s 后面。",
+            "write": [
+              "This trip taught me that farming is not easy.",
+              "Every grain of rice comes from the farmers' hard work, so we should never waste food."
+            ],
+            "why": "收获有“懂得道理 + 落到行动”两层，而且完全来自这次农场经历，不是空喊口号——这正是“研学”的意义。"
+          },
+          {
+            "title": "用感叹句收尾，呼应标题",
+            "detail": "最后一句用感叹句 What an unforgettable trip!（这真是一次难忘的旅行！）回扣标题里的 Unforgettable。What 引导的感叹句结构是 What + a / an + 形容词 + 名词！；unforgettable 以元音音素开头，所以用 an。",
+            "write": "What an unforgettable trip!",
+            "why": "首尾呼应，文章结构完整；感叹句也是七年级学过的亮点句式。"
+          },
+          {
+            "title": "全文五项自查",
+            "detail": "交卷前逐项检查：① 三个要点是否齐全——时间、地点、同伴、交通方式；做了什么；感受和收获；② 叙事动词是否都用了过去式（went, took, arrived, showed, taught, worked, had, felt），特别是不规则动词 took、taught、had、felt；③ 讲道理的句子用一般现在时（is, comes, should）；④ 没有出现真实的人名、校名；⑤ 正文 102 词，在 90–110 词之间，标题照抄。",
+            "why": "满分作文 = 要点全 + 时态对 + 结构清 + 字数够，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，包含所有内容要点；使用较丰富的词汇和语法结构，语言基本无误；行文连贯，表达清楚；达到写作目的。本文逐条做到，具体见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 的四个问题一个不少：Last Friday（时间）、a farm in the countryside（地点）、my classmates … our teachers（同伴）、took the school bus（交通方式）；要点 2 写了参观、种西红柿、浇水摘草莓、吃午餐四项活动；要点 3 既写了感受（a little tired but very happy），又写了收获（farming is not easy … never waste food）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法和拼写错误。不规则动词过去式用得准确（went, took, taught, had, felt）；句式有变化：When 时间状语从句、teach sb. how to do sth.、work in groups to do sth.（不定式表目的）、This trip taught me that …（宾语从句）、so 连接因果、What an … ! 感叹句。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段分别对应三个要点：去哪 → 做什么 → 感受与收获。第二段用 When we arrived, First, Then, At noon 串起时间线；第三段用 but、so 连接，最后用 What an unforgettable trip! 回扣标题，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题与题目完全一致；记叙文以一般过去时为主，讲道理时切换到一般现在时，切换有理有据；作为校报投稿，语言朴实真诚，适合同龄读者。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 102 词，正好落在“100 词左右”的中间；没有出现真实的姓名和校名（my classmates, our teachers, a kind farmer）；所有格 farmers'、复数 tomatoes / strawberries 拼写正确。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Last Friday, we go to a farm and plant tomatoes.",
+            "right": "Last Friday, we went to a farm and planted tomatoes.",
+            "why": "记叙已经发生的事要用一般过去时，有 Last Friday 这样的过去时间就更不能用原形。"
+          },
+          {
+            "wrong": "We went to there by school bus.",
+            "right": "We went there by school bus. / We took the school bus there.",
+            "why": "there 是副词，前面不能加 to；by bus 和 take the bus 两种说法都对，但不要混成 by the school bus。"
+          },
+          {
+            "wrong": "The farmer teached us how to plant tomatos.",
+            "right": "The farmer taught us how to plant tomatoes.",
+            "why": "teach 的过去式是不规则的 taught；tomato 的复数是 tomatoes。"
+          },
+          {
+            "wrong": "Although I felt tired, but I was very happy.",
+            "right": "I felt a little tired but very happy.",
+            "why": "although 和 but 不能在一个句子里同时使用，二选一。"
+          },
+          {
+            "wrong": "What a unforgettable trip!",
+            "right": "What an unforgettable trip!",
+            "why": "unforgettable 以元音音素开头，前面用 an。"
+          },
+          {
+            "wrong": "只写 I was very happy. 就结束全文",
+            "right": "感受 + 收获都要写：I felt … This trip taught me that …",
+            "why": "要点 3 有两层（感觉如何、得到了什么），只写感受等于漏掉一半要点，会被降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "unforgettable",
+            "pos": "adj.",
+            "zh": "难忘的",
+            "note": "un-（否定）+ forget + -able；动词 forget 忘记",
+            "inEssay": "What an unforgettable trip!",
+            "inEssayZh": "这真是一次难忘的旅行！"
+          },
+          {
+            "w": "go on a school trip",
+            "pos": "phr.",
+            "zh": "去研学旅行；参加学校组织的出游",
+            "note": "过去式 went on a school trip",
+            "inEssay": "went on a school trip to a farm",
+            "inEssayZh": "去一个农场进行了一次研学旅行"
+          },
+          {
+            "w": "countryside",
+            "pos": "n.",
+            "zh": "乡村；农村",
+            "note": "in the countryside 在乡下",
+            "inEssay": "a farm in the countryside",
+            "inEssayZh": "乡下的一个农场"
+          },
+          {
+            "w": "take the bus",
+            "pos": "phr.",
+            "zh": "乘坐公共汽车",
+            "note": "过去式 took；= go by bus",
+            "inEssay": "We took the school bus there",
+            "inEssayZh": "我们坐校车去了那里"
+          },
+          {
+            "w": "arrive",
+            "pos": "v.",
+            "zh": "到达",
+            "note": "arrive in / at + 地点；get to = arrive",
+            "inEssay": "When we arrived",
+            "inEssayZh": "我们一到"
+          },
+          {
+            "w": "show sb. around",
+            "pos": "phr.",
+            "zh": "带某人参观",
+            "note": "show sb. around + 地点：show us around the farm",
+            "inEssay": "a kind farmer showed us around",
+            "inEssayZh": "一位和蔼的农民带我们四处参观"
+          },
+          {
+            "w": "teach sb. how to do sth.",
+            "pos": "phr.",
+            "zh": "教某人怎样做某事",
+            "note": "teach – taught – taught",
+            "inEssay": "he taught us how to plant tomatoes",
+            "inEssayZh": "他教我们怎样种西红柿"
+          },
+          {
+            "w": "work in groups",
+            "pos": "phr.",
+            "zh": "分组活动；分组干活",
+            "inEssay": "we worked in groups",
+            "inEssayZh": "我们分组干活"
+          },
+          {
+            "w": "water",
+            "pos": "v.",
+            "zh": "给……浇水",
+            "note": "名词是“水”，动词是“浇水”",
+            "inEssay": "water the vegetables",
+            "inEssayZh": "给蔬菜浇水"
+          },
+          {
+            "w": "pick",
+            "pos": "v.",
+            "zh": "采；摘",
+            "note": "pick apples / strawberries",
+            "inEssay": "pick strawberries",
+            "inEssayZh": "摘草莓"
+          },
+          {
+            "w": "at noon",
+            "pos": "phr.",
+            "zh": "在中午",
+            "inEssay": "At noon",
+            "inEssayZh": "中午"
+          },
+          {
+            "w": "delicious",
+            "pos": "adj.",
+            "zh": "美味的；可口的",
+            "inEssay": "a delicious lunch",
+            "inEssayZh": "一顿美味的午餐"
+          },
+          {
+            "w": "a little",
+            "pos": "phr.",
+            "zh": "有点儿；稍微",
+            "note": "a little + 形容词：a little tired",
+            "inEssay": "I felt a little tired but very happy.",
+            "inEssayZh": "我觉得有点累，但非常开心。"
+          },
+          {
+            "w": "farming",
+            "pos": "n.",
+            "zh": "务农；种地",
+            "note": "动名词作主语，谓语用单数 is",
+            "inEssay": "farming is not easy",
+            "inEssayZh": "种地并不容易"
+          },
+          {
+            "w": "grain",
+            "pos": "n.",
+            "zh": "（谷物的）粒",
+            "note": "every grain of rice 每一粒米",
+            "inEssay": "Every grain of rice",
+            "inEssayZh": "每一粒米"
+          },
+          {
+            "w": "hard work",
+            "pos": "phr.",
+            "zh": "辛勤的劳动",
+            "inEssay": "the farmers' hard work",
+            "inEssayZh": "农民的辛勤劳动"
+          },
+          {
+            "w": "waste",
+            "pos": "v.",
+            "zh": "浪费",
+            "note": "waste food / time / water",
+            "inEssay": "we should never waste food",
+            "inEssayZh": "我们永远不应该浪费食物"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Last Friday, my classmates and I went on a school trip to a farm in the countryside.",
+            "zh": "上周五，我和同学们去乡下的一个农场进行了一次研学旅行。",
+            "pattern": "时间, sb. went on a school trip to + 地点.",
+            "note": "记叙文第一句把时间、人物、地点一次交代清楚。迁移：Last Sunday, my family and I went on a trip to the science museum."
+          },
+          {
+            "en": "First, he taught us how to plant tomatoes.",
+            "zh": "首先，他教我们怎样种西红柿。",
+            "pattern": "First, sb. taught us how to do sth.",
+            "note": "“疑问词 + 不定式”作宾语，写“学会了什么”特别好用。迁移：Then the guide taught us how to make paper by hand."
+          },
+          {
+            "en": "Then we worked in groups to water the vegetables and pick strawberries.",
+            "zh": "接着，我们分组给蔬菜浇水、摘草莓。",
+            "pattern": "We worked in groups to do A and do B.",
+            "note": "不定式 to do 说明“分组去做什么”。迁移：We worked in groups to clean the park and pick up rubbish."
+          },
+          {
+            "en": "This trip taught me that farming is not easy.",
+            "zh": "这次旅行让我明白了：种地并不容易。",
+            "pattern": "This trip taught me that + 道理（一般现在时）.",
+            "note": "写收获的万能句，that 后讲道理用一般现在时。迁移：This trip taught me that history is really interesting."
+          },
+          {
+            "en": "Every grain of rice comes from the farmers' hard work, so we should never waste food.",
+            "zh": "每一粒米都来自农民的辛勤劳动，所以我们永远不应该浪费食物。",
+            "pattern": "…, so we should never …",
+            "note": "由“道理”推出“行动”，so 连接因果。迁移：Water is very important, so we should never waste it."
+          },
+          {
+            "en": "What an unforgettable trip!",
+            "zh": "这真是一次难忘的旅行！",
+            "pattern": "What + a / an + 形容词 + 名词!",
+            "note": "感叹句收尾，呼应标题。迁移：What a wonderful day!"
+          }
+        ],
+        "officialNote": "原卷参考范文正文 114 词（不含标题），超出“100 词左右”；本范文保留农场研学的思路，正文控制在 102 词，同行的人写明同学和老师，句型以七年级下册所学的一般过去时、When 从句、First / Then 等为主。",
+        "wordCount": "正文 102 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "An Unforgettable School Trip",
           "zh": "一次难忘的研学旅行",
           "words": [
@@ -5429,23 +5801,22 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "学校组织的出游；研学旅行"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "Last Friday, my classmates and I took a school bus to a sunny countryside farm for our spring study trip.",
-          "zh": "上周五，我和同学们乘坐校车，前往一个阳光明媚的乡村农场，开始我们的春季研学旅行。",
+          "en": "Last Friday, my classmates and I went on a school trip to a farm in the countryside.",
+          "zh": "上周五，我和同学们去乡下的一个农场进行了一次研学旅行。",
           "words": [
             {
-              "w": "take a bus to ...",
-              "pos": "phr.",
-              "zh": "乘公共汽车去……"
+              "w": "classmate",
+              "pos": "n.",
+              "zh": "同学"
             },
             {
-              "w": "countryside",
-              "pos": "n.",
-              "zh": "乡村"
+              "w": "go on a trip",
+              "pos": "phr.",
+              "zh": "去旅行（went 是 go 的过去式）"
             },
             {
               "w": "farm",
@@ -5453,87 +5824,72 @@ window.JINAN_PAPERS.push({
               "zh": "农场"
             },
             {
-              "w": "study trip",
-              "pos": "phr.",
-              "zh": "研学旅行"
+              "w": "countryside",
+              "pos": "n.",
+              "zh": "乡村；农村"
             }
           ]
         },
         {
           "para": 2,
-          "en": "It was truly an unforgettable experience.",
-          "zh": "那真是一次难忘的经历。",
+          "en": "We took the school bus there with our teachers.",
+          "zh": "我们和老师们一起坐校车去了那里。",
           "words": [
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；确实"
-            },
-            {
-              "w": "experience",
-              "pos": "n.",
-              "zh": "经历"
+              "w": "take the bus",
+              "pos": "phr.",
+              "zh": "乘坐公共汽车（took 是 take 的过去式）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "When we arrived, a friendly farmer showed us around the vegetable fields and greenhouses.",
-          "zh": "我们到达后，一位友好的农民带我们参观了菜地和温室大棚。",
+          "en": "When we arrived, a kind farmer showed us around.",
+          "zh": "我们一到，一位和蔼的农民就带我们四处参观。",
           "words": [
             {
-              "w": "friendly",
-              "pos": "adj.",
-              "zh": "友好的"
+              "w": "arrive",
+              "pos": "v.",
+              "zh": "到达"
             },
             {
-              "w": "show sb around",
+              "w": "farmer",
+              "pos": "n.",
+              "zh": "农民"
+            },
+            {
+              "w": "show sb. around",
               "pos": "phr.",
               "zh": "带某人参观"
-            },
-            {
-              "w": "field",
-              "pos": "n.",
-              "zh": "田地"
-            },
-            {
-              "w": "greenhouse",
-              "pos": "n.",
-              "zh": "温室"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, we learned how tomatoes and strawberries grow from tiny seeds.",
-          "zh": "首先，我们了解了西红柿和草莓是怎样从小小的种子长大的。",
+          "en": "First, he taught us how to plant tomatoes.",
+          "zh": "首先，他教我们怎样种西红柿。",
           "words": [
+            {
+              "w": "teach sb. how to do sth.",
+              "pos": "phr.",
+              "zh": "教某人怎样做某事（taught 是 teach 的过去式）"
+            },
+            {
+              "w": "plant",
+              "pos": "v.",
+              "zh": "种植"
+            },
             {
               "w": "tomato",
               "pos": "n.",
               "zh": "西红柿（复数 tomatoes）"
-            },
-            {
-              "w": "strawberry",
-              "pos": "n.",
-              "zh": "草莓"
-            },
-            {
-              "w": "tiny",
-              "pos": "adj.",
-              "zh": "极小的"
-            },
-            {
-              "w": "seed",
-              "pos": "n.",
-              "zh": "种子"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Then we worked in groups to water plants and pick fresh red strawberries.",
-          "zh": "然后我们分组给植物浇水，还采摘了新鲜的红草莓。",
+          "en": "Then we worked in groups to water the vegetables and pick strawberries.",
+          "zh": "接着，我们分组给蔬菜浇水、摘草莓。",
           "words": [
             {
               "w": "in groups",
@@ -5546,21 +5902,26 @@ window.JINAN_PAPERS.push({
               "zh": "给……浇水"
             },
             {
-              "w": "pick",
-              "pos": "v.",
-              "zh": "采摘"
+              "w": "vegetable",
+              "pos": "n.",
+              "zh": "蔬菜"
             },
             {
-              "w": "fresh",
-              "pos": "adj.",
-              "zh": "新鲜的"
+              "w": "pick",
+              "pos": "v.",
+              "zh": "采；摘"
+            },
+            {
+              "w": "strawberry",
+              "pos": "n.",
+              "zh": "草莓（复数 strawberries）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "At noon, we shared delicious farm food together and talked happily under the trees.",
-          "zh": "中午，我们一起分享了美味的农家饭菜，在树下开心地聊天。",
+          "en": "At noon, we had a delicious lunch on the farm.",
+          "zh": "中午，我们在农场吃了一顿美味的午餐。",
           "words": [
             {
               "w": "at noon",
@@ -5568,106 +5929,118 @@ window.JINAN_PAPERS.push({
               "zh": "在中午"
             },
             {
-              "w": "share",
-              "pos": "v.",
-              "zh": "分享"
-            },
-            {
               "w": "delicious",
               "pos": "adj.",
-              "zh": "美味的"
+              "zh": "美味的；可口的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Although I felt a little tired at the end of the day, my heart was full of joy.",
-          "zh": "虽然一天结束时我感到有点累，但我的心里充满了快乐。",
+          "en": "I felt a little tired but very happy.",
+          "zh": "我觉得有点累，但非常开心。",
           "words": [
             {
-              "w": "although",
-              "pos": "conj.",
-              "zh": "虽然；尽管"
-            },
-            {
-              "w": "at the end of",
+              "w": "a little",
               "pos": "phr.",
-              "zh": "在……结束时"
+              "zh": "有点儿；稍微"
             },
             {
-              "w": "be full of",
-              "pos": "phr.",
-              "zh": "充满"
-            },
-            {
-              "w": "joy",
-              "pos": "n.",
-              "zh": "快乐；喜悦"
+              "w": "tired",
+              "pos": "adj.",
+              "zh": "累的；疲倦的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "This trip taught me that farming is not easy and we should always treasure every grain of food.",
-          "zh": "这次旅行让我懂得，种地并不容易，我们应该永远珍惜每一粒粮食。",
+          "en": "This trip taught me that farming is not easy.",
+          "zh": "这次旅行让我明白了：种地并不容易。",
           "words": [
-            {
-              "w": "teach",
-              "pos": "v.",
-              "zh": "教；使懂得（过去式 taught）"
-            },
             {
               "w": "farming",
               "pos": "n.",
-              "zh": "务农；农业"
-            },
-            {
-              "w": "treasure",
-              "pos": "v.",
-              "zh": "珍惜"
-            },
+              "zh": "务农；种地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Every grain of rice comes from the farmers' hard work, so we should never waste food.",
+          "zh": "每一粒米都来自农民的辛勤劳动，所以我们永远不应该浪费食物。",
+          "words": [
             {
               "w": "grain",
               "pos": "n.",
               "zh": "（谷物的）粒"
+            },
+            {
+              "w": "hard work",
+              "pos": "phr.",
+              "zh": "辛勤的劳动"
+            },
+            {
+              "w": "waste",
+              "pos": "v.",
+              "zh": "浪费"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "What an unforgettable trip!",
+          "zh": "这真是一次难忘的旅行！",
+          "words": []
         }
       ],
       "questions": [
         {
           "id": "81",
           "stem": "研学旅行是课堂的延伸，走进博物馆回望历史、踏入科技馆探秘科创、去往农场体验农耕、登临山野亲近自然……请以 An Unforgettable School Trip 为题，记录一次研学出游经历，向校报英文专栏投稿。\n要点：1. 你去了哪里 / 什么时候 / 和谁 / 怎么去的？2. 你做了什么？3. 你感觉如何，你从中得到了什么？\n写作要求：不得使用真实的姓名和学校名；词数：100 词左右。",
-          "answer": "An Unforgettable School Trip\n\n    Last Friday, my classmates and I took a school bus to a sunny countryside farm for our spring study trip. It was truly an unforgettable experience.\n\n    When we arrived, a friendly farmer showed us around the vegetable fields and greenhouses. First, we learned how tomatoes and strawberries grow from tiny seeds. Then we worked in groups to water plants and pick fresh red strawberries. At noon, we shared delicious farm food together and talked happily under the trees.\n\n    Although I felt a little tired at the end of the day, my heart was full of joy. This trip taught me that farming is not easy and we should always treasure every grain of food.",
-          "score": 25
+          "answer": "An Unforgettable School Trip\n    Last Friday, my classmates and I went on a school trip to a farm in the countryside. We took the school bus there with our teachers.\n    When we arrived, a kind farmer showed us around. First, he taught us how to plant tomatoes. Then we worked in groups to water the vegetables and pick strawberries. At noon, we had a delicious lunch on the farm.\n    I felt a little tired but very happy. This trip taught me that farming is not easy. Every grain of rice comes from the farmers' hard work, so we should never waste food. What an unforgettable trip!",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 记叙文（研学旅行经历 + 感受收获）",
+          "analysis": "**① 审题**：以 An Unforgettable School Trip 为题向校报投稿，记叙一次研学旅行；第一人称，叙事用一般过去时，讲道理用一般现在时；100 词左右，不得出现真实姓名和校名。\n**② 要点**：① 何时、何地、和谁、怎么去（Last Friday … a farm in the countryside … my classmates … our teachers … took the school bus）；② 做了什么（参观、种西红柿、浇水摘草莓、吃午餐）；③ 感受（a little tired but very happy）和收获（farming is not easy … never waste food）。\n**③ 结构**：交代旅行 → 按时间顺序写活动（When / First / Then / At noon）→ 感受与收获 → What an unforgettable trip! 呼应标题。\n**④ 语言**：不规则过去式 took、taught、had、felt；went there 不加 to；although 与 but 不连用。\n满分范文正文 102 词，见本题“满分参考范文”与“满分写作思路”。",
+          "handout": {
+            "core": "四个 W（何时、何地、和谁、怎么去）→ 按时间顺序写活动 → 感受 + 收获，三段对应三个要点。",
+            "trap": "叙事全用过去式（took, taught, felt）；“怎么去的”和“得到了什么”最容易漏。",
+            "vocab": [
+              "go on a school trip 去研学旅行",
+              "show sb. around 带某人参观",
+              "work in groups 分组活动",
+              "This trip taught me that … 这次旅行让我明白……"
+            ]
+          }
         }
       ],
       "handout": {
-        "title": "书面表达《An Unforgettable School Trip》满分攻略",
+        "title": "书面表达《An Unforgettable School Trip》· 研学记叙文写作讲义",
         "corePoints": [
-          "审题：文体是记叙文（校报投稿），记录一次已经发生的研学旅行，主体时态用一般过去时；三个要点缺一不可：① 地点、时间、同伴、交通方式；② 做了什么；③ 感受和收获。题目已给出，不得出现真实姓名和校名。",
-          "结构三段式：第一段交代时间、人物、地点和交通方式，并点题（It was truly an unforgettable experience.）→ 第二段按 First / Then / At noon 的顺序写 2–3 项活动 → 第三段写感受和收获，呼应标题。",
-          "高分句型：take a school bus to ... 乘校车去……；show us around ... 带我们参观……；learn how ... grow from ... 了解……怎样从……长成；work in groups to do ... 分组做……；Although ..., my heart was full of joy. 虽然……但心里充满快乐；This trip taught me that ... 这次旅行让我懂得……",
-          "范文亮点：时间顺序词（When we arrived, First, Then, At noon, at the end of the day）让行文清楚；感受“累但快乐”有对比；收获升华到“珍惜每一粒粮食”，紧扣“研学”主题。",
-          "可替换的研学地点词块：museum 博物馆（learn about history）、science museum 科技馆（try VR / robots）、mountain 山野（climb the mountain, enjoy nature）。"
+          "审题：以 An Unforgettable School Trip 为题，向校报英文专栏投稿；记叙一次已经发生的研学旅行，叙事用一般过去时，讲道理用一般现在时；三个要点：① 何时、何地、和谁、怎么去；② 做了什么；③ 感受和收获。不得使用真实的姓名和校名。",
+          "结构三段式：第 1 段两句写清四个 W（Last Friday, my classmates and I went on a school trip to a farm in the countryside. We took the school bus there with our teachers.）→ 第 2 段按 When we arrived / First / Then / At noon 写活动 → 第 3 段写感受（I felt a little tired but very happy.）和收获（This trip taught me that farming is not easy. …），最后 What an unforgettable trip! 呼应标题。",
+          "高分句型：show us around；teach sb. how to do sth.；work in groups to do sth.；This trip taught me that …；…, so we should never waste food.；What an unforgettable trip!",
+          "细节分：不规则过去式 went / took / taught / had / felt；went there（不加 to）；tomatoes、strawberries 的复数；farmers' 的撇号在 s 后；an unforgettable trip 用 an。",
+          "换地点也能用同一个框架：博物馆（learn about history, see old things）、科技馆（try VR, watch robots）、山野（climb the mountain, enjoy nature），收获要和你做的事挂钩。"
         ],
         "vocabulary": [
           "unforgettable 难忘的",
-          "study trip 研学旅行",
+          "go on a school trip 去研学旅行",
           "countryside 乡村",
-          "experience 经历",
-          "show sb around 带某人参观",
-          "greenhouse 温室",
-          "in groups 分组",
-          "water plants 给植物浇水",
-          "pick strawberries 摘草莓",
-          "share 分享",
-          "although 虽然",
-          "be full of joy 充满快乐",
-          "treasure 珍惜",
-          "grain 粒"
+          "take the bus 乘公共汽车",
+          "arrive 到达",
+          "show sb. around 带某人参观",
+          "teach sb. how to do 教某人怎样做",
+          "plant 种植",
+          "work in groups 分组活动",
+          "water 浇水",
+          "pick 摘",
+          "at noon 在中午",
+          "delicious 美味的",
+          "farming 务农",
+          "grain 粒",
+          "waste 浪费"
         ],
-        "tips": "写完后检查三点：① 三个要点是否都写到（尤其“怎么去的”和“得到了什么”）；② 动词过去式是否写对（took, showed, learned, taught, felt）；③ 词数在 100 左右，标题不计入词数。"
+        "tips": "写完对照三个要点逐条打勾，尤其别漏“怎么去的”和“得到了什么”；检查过去式（went, took, taught, had, felt）。词数 100 左右（90–110 词），标题不计入，本范文正文 102 词。"
       }
     }
   ]

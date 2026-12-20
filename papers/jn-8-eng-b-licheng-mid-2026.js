@@ -6077,7 +6077,381 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右 · 电子邮件",
       "passage": "假设你是李华，你的英国笔友 Mike 发来邮件，说他最近因为学业压力大，感到焦虑和疲惫，甚至对曾经热爱的篮球也失去了兴趣。请根据以下要点，给 Mike 回复一封电子邮件。\n要求：1. 分享你缓解压力的方法；2. 基于 Mike 的状况，提出你的建议。\n注意：词数 100 左右。开头已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Dear Mike,\n\nI'm sorry to hear that you've been feeling stressed and tired recently. Study pressure is common for us middle school students, so please don't be too hard on yourself.\n\nWhen I feel anxious, I usually listen to soft music or go for a 20-minute jog in the park, which clears my mind quickly. I also like talking to my parents or best friends about my worries.\n\nFor your situation, I suggest you pick up basketball again—even playing for half an hour after school can bring back joy and release stress. Besides, try making a realistic study timetable and taking short breaks every 45 minutes. Remember to get enough sleep every night.\n\nI believe things will get better soon. Looking forward to your good news!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Mike,\n    I'm sorry to hear that study pressure makes you anxious and tired. Don't worry. Let me tell you how I relax.\n    When I feel stressed, I usually go jogging after school. I also share my worries with my parents, and they always cheer me up.\n    Here is my advice. First, why not play basketball with your friends again? You used to love it, and it may make you happy again. Second, make a study plan and take a short break every hour. Finally, go to bed early, because enough sleep gives you energy.\n    I believe you'll feel better soon. Looking forward to your reply!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（回信）：本质是一封“安慰 + 分享经验 + 提建议”的劝慰信",
+          "audience": "英国笔友 Mike——他来信说学业压力大、焦虑又疲惫，连曾经热爱的篮球都没了兴趣。回信要让他感到被理解，并拿到能马上用起来的办法",
+          "person": "第一人称 I 讲自己的减压方法（I usually go jogging …）；第二人称 you 对 Mike 说话、提建议。建议用祈使句和 why not do …?，语气像好朋友在劝，而不是老师在训话",
+          "tense": "以一般现在时为主：Mike 现在的状况（study pressure makes you …）、我平时的习惯（usually go jogging, always cheer me up）、给他的建议（make a study plan）都用一般现在时；used to love 表示“过去很喜欢、现在不再”，正好写出“曾经热爱的篮球”；结尾的鼓励用一般将来时（you'll feel better）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。题目注明“开头已给出，不计入总词数”，但本站收录的原题没有印出所给的开头；按电子邮件格式，称呼 Dear Mike, 视为已给出部分，不计入。正文连同落款 Yours, / Li Hua 共 107 词，不算落款 104 词，都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Mike,"
+          ],
+          "points": [
+            {
+              "point": "开头：回应来信，点出 Mike 的状况（学业压力 → 焦虑、疲惫）并安慰他",
+              "quote": [
+                "I'm sorry to hear that study pressure makes you anxious and tired.",
+                "Don't worry."
+              ]
+            },
+            {
+              "point": "要求 1 · 分享我缓解压力的方法 ①：运动（慢跑）",
+              "quote": "When I feel stressed, I usually go jogging after school."
+            },
+            {
+              "point": "要求 1 · 分享我缓解压力的方法 ②：向父母倾诉",
+              "quote": "I also share my worries with my parents, and they always cheer me up."
+            },
+            {
+              "point": "要求 2 · 建议 ①（针对“对篮球失去兴趣”）：重新和朋友打篮球",
+              "quote": [
+                "First, why not play basketball with your friends again?",
+                "You used to love it, and it may make you happy again."
+              ]
+            },
+            {
+              "point": "要求 2 · 建议 ②（针对“学业压力大”）：制订学习计划、学习中定时休息",
+              "quote": "Second, make a study plan and take a short break every hour."
+            },
+            {
+              "point": "要求 2 · 建议 ③（针对“疲惫”）：早睡、保证睡眠",
+              "quote": "Finally, go to bed early, because enough sleep gives you energy."
+            },
+            {
+              "point": "结尾：鼓励 Mike，期待回信",
+              "quote": [
+                "I believe you'll feel better soon.",
+                "Looking forward to your reply!"
+              ]
+            }
+          ],
+          "notes": [
+            "两个要求缺一不可：要求 1 写“我”的方法（主语是 I），要求 2 写给 Mike 的建议（对象是 you）。只写建议不写自己的方法，或者两部分混在一起分不清，都容易被判要点不全。",
+            "建议必须“基于 Mike 的状况”：来信里有三个具体困扰——学业压力大、焦虑疲惫、对曾经热爱的篮球失去兴趣。最稳妥的写法是一个困扰对应一条建议，尤其不能漏掉“篮球”这个题目专门给出的细节。",
+            "原题注明“开头已给出，不计入总词数”，但本站收录的原题没有印出开头。写作时按书信格式：称呼 Dear Mike, 单独一行，正文分段，落款 Yours, 和 Li Hua 各占一行。",
+            "署名只能用 Li Hua；信里不要出现真实的人名、校名（如“我的同桌张某”“某某中学”），提到家人朋友就用 my parents、my friends。",
+            "词数只有 100 左右：方法写 2 种、建议写 3 条，每条一两句就够了。写得太多反而超字数——原参考范文正文就达到了 128 词。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼（视为已给出）",
+            "content": "Dear Mike, 单独一行，后面用逗号。",
+            "purpose": "电子邮件格式的第一步，不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 开头（3 句，约 20 词）",
+            "content": "复述 Mike 的困扰并表示难过（I'm sorry to hear that …）→ 安慰（Don't worry.）→ 过渡句引出“我的方法”（Let me tell you how I relax.）。",
+            "purpose": "回应来信，说明写信目的；过渡句像路标，告诉阅卷老师下一段写要求 1。"
+          },
+          {
+            "part": "第 2 段 · 要求 1：我的减压方法（2 句，约 24 词）",
+            "content": "方法 ① 慢跑（When I feel stressed, …）→ 方法 ② 向父母倾诉（I also share my worries …）。",
+            "purpose": "一动一静两种方法，主语都是 I，用一般现在时写习惯，和下一段给 Mike 的建议分得清清楚楚。"
+          },
+          {
+            "part": "第 3 段 · 要求 2：给 Mike 的建议（5 句，约 50 词）",
+            "content": "总起句 Here is my advice. → First：重新打篮球 + 理由 → Second：学习计划 + 定时休息 → Finally：早睡 + 理由。",
+            "purpose": "三条建议分别对准 Mike 的三个困扰，First / Second / Finally 让层次一目了然；这是全文最重的一段。"
+          },
+          {
+            "part": "第 4 段 · 结尾（2 句）+ 落款",
+            "content": "I believe you'll feel better soon. → Looking forward to your reply! → Yours, / Li Hua。",
+            "purpose": "鼓励对方、期待回信，与开头的 sorry to hear 首尾呼应；落款完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句：复述 Mike 的困扰，表示同情",
+            "detail": "回信的第一句要让对方知道“你的信我认真读了”。用回信万能开头 I'm sorry to hear that …，后面接一个从句，把来信里的关键信息浓缩进去：study pressure（学业压力，原因）makes you anxious and tired（让你焦虑又疲惫，结果）。make sb. + 形容词 是“使某人……”的复合宾语结构，一个简单句就把因果关系说清楚了，比写成 You have a lot of study pressure. You are anxious. You are tired. 三个短句紧凑得多。注意 study pressure 是不可数名词作主语，谓语要用 makes。",
+            "write": "I'm sorry to hear that study pressure makes you anxious and tired.",
+            "why": "开头直接点明写信缘由，并准确复述对方的困扰，阅卷老师第一眼就能确认“回信切题”；make sb. + adj. 是八年级常用的高分结构。"
+          },
+          {
+            "title": "安慰一句，再用过渡句引出“我的方法”",
+            "detail": "先用 Don't worry. 两个词安慰 Mike，语气亲切自然。接着写 Let me tell you how I relax.（我来告诉你我是怎么放松的）——how I relax 是宾语从句，必须用陈述语序“疑问词 + 主语 + 谓语”，不能写成 how do I relax。这一句的作用是承上启下：上面安慰完，下面就开始写要求 1。",
+            "write": [
+              "Don't worry.",
+              "Let me tell you how I relax."
+            ],
+            "why": "短句安慰 + 过渡句，段落之间衔接自然；宾语从句语序正确，是语言准确性的加分点。"
+          },
+          {
+            "title": "要求 1：写出我的两种减压方法——做法 + 效果",
+            "detail": "这一段的主语换成 I，用一般现在时加频度副词（usually, always）表示“我平时就是这样做的”。方法 ① 是运动：用 When I feel stressed, … 的时间状语从句交代“什么时候用这个方法”，主句 I usually go jogging after school 里的 go jogging 是 go doing（去做某项活动）结构。方法 ② 是倾诉：share my worries with my parents（把烦恼说给父母听），再用 and 连接效果 they always cheer me up（他们总能让我振作起来）。用 also 把两种方法串起来。",
+            "write": [
+              "When I feel stressed, I usually go jogging after school.",
+              "I also share my worries with my parents, and they always cheer me up."
+            ],
+            "why": "两种方法一动一静、具体可行，第二种还写出了效果，要求 1 写得完整充实；when 从句、并列句、短语 cheer sb. up 都用得自然。"
+          },
+          {
+            "title": "要求 2 的总起句 + 建议 ①：对准“对篮球失去兴趣”",
+            "detail": "先用 Here is my advice. 明确告诉读者“下面开始提建议”（advice 不可数，所以用 is）。第一条建议对准来信中最特别的细节——篮球。用 why not do …?（为什么不……呢？）委婉地提建议，why not 后面直接接动词原形；加上 with your friends，把打球变成和朋友一起的轻松活动，而不是又一项任务。紧跟一句理由：You used to love it（你以前很喜欢它——used to do 表示“过去常常、现在不再”，正好对应题目里的“曾经热爱”），and it may make you happy again（也许能让你重新快乐起来，又一次用到 make sb. + adj.）。",
+            "write": [
+              "Here is my advice.",
+              "First, why not play basketball with your friends again?",
+              "You used to love it, and it may make you happy again."
+            ],
+            "why": "建议紧扣“对篮球失去兴趣”这一题目细节，并且给出理由，这正是“基于 Mike 的状况”提建议；why not do 和 used to do 都是这一学段的重点句型。"
+          },
+          {
+            "title": "建议 ② ③：分别解决“学业压力大”和“疲惫”",
+            "detail": "第二条针对学业压力，用祈使句直接给出能马上照做的办法：make a study plan（制订学习计划）and take a short break every hour（每小时短暂休息一下），两个动作用 and 并列。第三条针对疲惫：go to bed early，再用 because 引出理由 enough sleep gives you energy（充足的睡眠给你精力），sleep 在这里是不可数名词，谓语用 gives。Second / Finally 接着上一条的 First，三条建议层次分明。",
+            "write": [
+              "Second, make a study plan and take a short break every hour.",
+              "Finally, go to bed early, because enough sleep gives you energy."
+            ],
+            "why": "三条建议各对准 Mike 的一个困扰，没有一句空话；建议后面带理由，说服力更强；序数词衔接让结构一目了然。"
+          },
+          {
+            "title": "结尾：鼓励 + 期待回信 + 落款",
+            "detail": "最后回到对 Mike 的情感支持：I believe (that) you'll feel better soon.——believe 后面接宾语从句，从句用一般将来时表达对未来的信心，feel better 中的 better 是 well（身体好）的比较级。再写书信常用结束语 Looking forward to your reply!（省略了 I'm，to 是介词，后接名词 reply）。最后另起两行写落款 Yours, 和 Li Hua。",
+            "write": [
+              "I believe you'll feel better soon.",
+              "Looking forward to your reply!"
+            ],
+            "why": "开头 sorry to hear，结尾 believe you'll feel better，情感首尾呼应；结束语和落款齐全，书信格式完整。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 要点：方法 2 种（go jogging、share my worries）、建议 3 条（basketball、study plan + break、go to bed early），篮球这个细节一定要写到；② 时态：习惯和建议用一般现在时，used to love 表示过去，结尾用将来时；③ 主谓一致：study pressure makes、enough sleep gives（不可数名词作主语用单数）；④ 词数：称呼以外正文 107 词（含落款），在 90–110 词之间；⑤ 格式和规范：称呼后用逗号，正文分段，落款两行；advice 没有写成 advices；没有出现真实的人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数够，最后一步把这五项逐一落实，避免低级失分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有要点；语法结构和词汇准确、恰当；上下文连贯；书信格式正确，完全达到写作目的。本文两个要求各成一段、语言无错误、格式完整，四条逐一对得上。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要求 1 写了两种方法（go jogging、share my worries with my parents），要求 2 写了三条建议，且分别对应 Mike 的三个困扰：对篮球失去兴趣 → why not play basketball with your friends again?；学业压力大 → make a study plan and take a short break every hour；疲惫 → go to bed early。开头还复述了 Mike 的处境，回信目的明确。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句型多样又不生硬：I'm sorry to hear that …（宾语从句）、make sb. + adj.（两次）、Let me tell you how I relax（宾语从句陈述语序）、When I feel stressed（时间状语从句）、why not do …?、used to do、because 原因状语从句、I believe you'll …。短语地道：go jogging, share … with …, cheer sb. up, take a short break, feel better。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：安慰 → 我的方法 → 给你的建议 → 鼓励。段与段之间有过渡句（Let me tell you how I relax. / Here is my advice.），段内用 also、First / Second / Finally、because 衔接，逻辑一环扣一环。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、正文、结束语、落款齐全；对笔友的语气亲切体贴：Don't worry.、why not …?、I believe you'll feel better soon. 都是朋友间的劝慰口吻，没有命令式的说教。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "称呼以外 107 词（含落款），符合“100 词左右”；署名只用 Li Hua，提到的人只有 my parents、my friends，没有真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm sorry to hear that study pressure make you anxious and tired.",
+            "right": "I'm sorry to hear that study pressure makes you anxious and tired.",
+            "why": "study pressure 是不可数名词，作主语时谓语用第三人称单数 makes；同理 enough sleep gives you energy。"
+          },
+          {
+            "wrong": "Why not to play basketball with your friends again?",
+            "right": "Why not play basketball with your friends again?",
+            "why": "why not 后面直接接动词原形，不加 to；也可以说 Why don't you play …?"
+          },
+          {
+            "wrong": "Here are some advices for you.",
+            "right": "Here is some advice for you. / Here is my advice.",
+            "why": "advice 是不可数名词，没有复数，谓语用 is；“一条建议”说 a piece of advice。"
+          },
+          {
+            "wrong": "You use to love basketball.",
+            "right": "You used to love basketball.",
+            "why": "“过去常常（现在不再）”只能用 used to do；be used to doing 是“习惯于做某事”，意思完全不同。"
+          },
+          {
+            "wrong": "Let me tell you how do I relax.",
+            "right": "Let me tell you how I relax.",
+            "why": "宾语从句要用陈述语序：疑问词 + 主语 + 谓语，不能保留疑问句的助动词 do。"
+          },
+          {
+            "wrong": "通篇只写 You should relax. You should sleep more. You should be happy.",
+            "right": "先写 I usually go jogging … I also share my worries …，再写给 Mike 的三条建议",
+            "why": "要求 1 是“分享你自己的方法”，主语应该是 I；只写建议就漏掉了一个要点。而且 You should … 连用三次，句式单调。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "be sorry to hear that ...",
+            "pos": "phr.",
+            "zh": "听到……很难过",
+            "note": "回信表示同情的万能开头",
+            "inEssay": "I'm sorry to hear that",
+            "inEssayZh": "听说……我很难过"
+          },
+          {
+            "w": "study pressure",
+            "pos": "phr.",
+            "zh": "学业压力",
+            "note": "be under pressure 处于压力之下",
+            "inEssay": "study pressure makes you anxious and tired",
+            "inEssayZh": "学业压力让你既焦虑又疲惫"
+          },
+          {
+            "w": "anxious",
+            "pos": "adj.",
+            "zh": "焦虑的；担忧的",
+            "note": "be anxious about … 为……担忧",
+            "inEssay": "anxious and tired",
+            "inEssayZh": "焦虑又疲惫"
+          },
+          {
+            "w": "relax",
+            "pos": "v.",
+            "zh": "放松",
+            "note": "relaxed adj. 感到放松的；relaxing adj. 令人放松的",
+            "inEssay": "how I relax",
+            "inEssayZh": "我是怎么放松的"
+          },
+          {
+            "w": "stressed",
+            "pos": "adj.",
+            "zh": "感到有压力的；紧张的",
+            "note": "stress n. 压力",
+            "inEssay": "When I feel stressed",
+            "inEssayZh": "当我感到压力大的时候"
+          },
+          {
+            "w": "go jogging",
+            "pos": "phr.",
+            "zh": "去慢跑",
+            "note": "go + doing：go swimming / go hiking",
+            "inEssay": "go jogging after school",
+            "inEssayZh": "放学后去慢跑"
+          },
+          {
+            "w": "share sth. with sb.",
+            "pos": "phr.",
+            "zh": "和某人分享某事",
+            "inEssay": "share my worries with my parents",
+            "inEssayZh": "把我的烦恼说给父母听"
+          },
+          {
+            "w": "cheer sb. up",
+            "pos": "phr.",
+            "zh": "使某人振作起来；使某人高兴起来",
+            "note": "代词放中间：cheer me up，不说 cheer up me",
+            "inEssay": "they always cheer me up",
+            "inEssayZh": "他们总能让我重新振作起来"
+          },
+          {
+            "w": "advice",
+            "pos": "n.",
+            "zh": "建议（不可数）",
+            "note": "a piece of advice 一条建议；advise v. 建议",
+            "inEssay": "Here is my advice.",
+            "inEssayZh": "下面是我的建议。"
+          },
+          {
+            "w": "why not do sth.?",
+            "pos": "phr.",
+            "zh": "为什么不做某事呢？（提建议）",
+            "note": "= Why don't you do sth.?",
+            "inEssay": "why not play basketball with your friends again?",
+            "inEssayZh": "为什么不再和朋友们一起打打篮球呢？"
+          },
+          {
+            "w": "used to do sth.",
+            "pos": "phr.",
+            "zh": "过去常常做某事（现在不再）",
+            "note": "区分 be used to doing sth. 习惯于做某事",
+            "inEssay": "You used to love it",
+            "inEssayZh": "你以前那么喜欢它"
+          },
+          {
+            "w": "make sb. + adj.",
+            "pos": "phr.",
+            "zh": "使某人……",
+            "inEssay": "it may make you happy again",
+            "inEssayZh": "它也许能让你重新快乐起来"
+          },
+          {
+            "w": "make a study plan",
+            "pos": "phr.",
+            "zh": "制订学习计划",
+            "inEssay": "make a study plan",
+            "inEssayZh": "制订一个学习计划"
+          },
+          {
+            "w": "take a break",
+            "pos": "phr.",
+            "zh": "休息一下",
+            "note": "take a short break 短暂休息",
+            "inEssay": "take a short break every hour",
+            "inEssayZh": "每小时短暂休息一下"
+          },
+          {
+            "w": "enough",
+            "pos": "adj.",
+            "zh": "足够的；充足的",
+            "note": "形容词 enough 放在名词前（enough sleep），副词 enough 放在形容词后（old enough）",
+            "inEssay": "enough sleep gives you energy",
+            "inEssayZh": "充足的睡眠能给你精力"
+          },
+          {
+            "w": "feel better",
+            "pos": "phr.",
+            "zh": "感觉好些；好起来",
+            "inEssay": "you'll feel better soon",
+            "inEssayZh": "你很快就会好起来"
+          },
+          {
+            "w": "look forward to",
+            "pos": "phr.",
+            "zh": "期待；盼望",
+            "note": "to 是介词，后接名词或动名词：look forward to hearing from you",
+            "inEssay": "Looking forward to your reply!",
+            "inEssayZh": "期待你的回信！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm sorry to hear that study pressure makes you anxious and tired.",
+            "zh": "听说学业压力让你既焦虑又疲惫，我很难过。",
+            "pattern": "I'm sorry to hear that + 从句（sth. makes sb. + adj.）",
+            "note": "回信表示同情的万能开头，从句里顺手复述对方的困扰。迁移：I'm sorry to hear that the bad weather made your trip boring."
+          },
+          {
+            "en": "Let me tell you how I relax.",
+            "zh": "我来告诉你我是怎么放松的吧。",
+            "pattern": "Let me tell you + 疑问词 + 主语 + 谓语（宾语从句）",
+            "note": "过渡句，用来引出下一段；从句用陈述语序。迁移：Let me tell you how I learn new words."
+          },
+          {
+            "en": "First, why not play basketball with your friends again?",
+            "zh": "第一，为什么不再和朋友们一起打打篮球呢？",
+            "pattern": "Why not do sth.?",
+            "note": "比 You should … 更委婉，适合朋友之间提建议。迁移：Why not join the school art club?"
+          },
+          {
+            "en": "You used to love it, and it may make you happy again.",
+            "zh": "你以前那么喜欢篮球，它也许能让你重新快乐起来。",
+            "pattern": "sb. used to do …, and sth. may make sb. + adj.",
+            "note": "used to do 写“过去如此、现在不再”，最适合写变化。迁移：I used to be shy, but now I enjoy speaking in class."
+          },
+          {
+            "en": "Finally, go to bed early, because enough sleep gives you energy.",
+            "zh": "最后，早点睡觉，因为充足的睡眠能给你精力。",
+            "pattern": "祈使句 + because + 理由",
+            "note": "建议后面跟一个理由，建议才有说服力。迁移：Drink more water, because it is good for your health."
+          }
+        ],
+        "officialNote": "原参考范文称呼以外共 128 词，明显超出“100 词左右”的要求。本范文压缩到 107 词（含落款）：先用两句写自己的两种减压方法，再用 First / Second / Finally 给出三条建议，分别对应 Mike 来信中的三个困扰（对篮球失去兴趣、学业压力大、疲惫）。",
+        "wordCount": "正文 107 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -6087,172 +6461,193 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm sorry to hear that you've been feeling stressed and tired recently.",
-          "zh": "听说你最近一直感到压力很大、很疲惫，我很难过。",
+          "en": "I'm sorry to hear that study pressure makes you anxious and tired.",
+          "zh": "听说学业压力让你既焦虑又疲惫，我很难过。",
           "words": [
             {
-              "w": "be sorry to hear that",
+              "w": "be sorry to hear that ...",
               "pos": "phr.",
               "zh": "听到……很难过"
             },
             {
-              "w": "stressed",
-              "pos": "adj.",
-              "zh": "有压力的；焦虑的"
+              "w": "study pressure",
+              "pos": "phr.",
+              "zh": "学业压力"
             },
             {
-              "w": "recently",
-              "pos": "adv.",
-              "zh": "最近"
+              "w": "anxious",
+              "pos": "adj.",
+              "zh": "焦虑的；担忧的"
+            },
+            {
+              "w": "tired",
+              "pos": "adj.",
+              "zh": "疲惫的；累的"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Study pressure is common for us middle school students, so please don't be too hard on yourself.",
-          "zh": "学习压力对我们中学生来说很常见，所以请不要对自己太苛刻。",
+          "en": "Don't worry.",
+          "zh": "别担心。",
           "words": [
-            {
-              "w": "pressure",
-              "pos": "n.",
-              "zh": "压力"
-            },
-            {
-              "w": "common",
-              "pos": "adj.",
-              "zh": "常见的；普遍的"
-            },
-            {
-              "w": "be hard on oneself",
-              "pos": "phr.",
-              "zh": "对自己苛刻"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "When I feel anxious, I usually listen to soft music or go for a 20-minute jog in the park, which clears my mind quickly.",
-          "zh": "我感到焦虑时，通常会听听轻柔的音乐，或者去公园慢跑 20 分钟，这能让我的头脑很快清醒过来。",
-          "words": [
-            {
-              "w": "anxious",
-              "pos": "adj.",
-              "zh": "焦虑的"
-            },
-            {
-              "w": "soft",
-              "pos": "adj.",
-              "zh": "轻柔的"
-            },
-            {
-              "w": "go for a jog",
-              "pos": "phr.",
-              "zh": "去慢跑"
-            },
-            {
-              "w": "clear one's mind",
-              "pos": "phr.",
-              "zh": "使头脑清醒"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I also like talking to my parents or best friends about my worries.",
-          "zh": "我也喜欢和父母或最好的朋友聊聊我的烦恼。",
-          "words": [
-            {
-              "w": "talk to sb about sth",
-              "pos": "phr.",
-              "zh": "和某人谈论某事"
-            },
             {
               "w": "worry",
-              "pos": "n.",
-              "zh": "烦恼；担忧"
+              "pos": "v.",
+              "zh": "担心"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "For your situation, I suggest you pick up basketball again—even playing for half an hour after school can bring back joy and release stress.",
-          "zh": "针对你的情况，我建议你重新打起篮球——哪怕放学后只打半个小时，也能找回快乐、释放压力。",
+          "para": 2,
+          "en": "Let me tell you how I relax.",
+          "zh": "我来告诉你我是怎么放松的吧。",
           "words": [
             {
-              "w": "situation",
-              "pos": "n.",
-              "zh": "情况；处境"
-            },
-            {
-              "w": "suggest",
+              "w": "relax",
               "pos": "v.",
-              "zh": "建议"
-            },
-            {
-              "w": "pick up",
-              "pos": "phr.",
-              "zh": "重新开始（某项爱好）"
-            },
-            {
-              "w": "bring back",
-              "pos": "phr.",
-              "zh": "找回；恢复"
-            },
-            {
-              "w": "release",
-              "pos": "v.",
-              "zh": "释放；缓解"
+              "zh": "放松"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Besides, try making a realistic study timetable and taking short breaks every 45 minutes.",
-          "zh": "此外，试着制订一份切实可行的学习时间表，并且每学习 45 分钟就短暂休息一下。",
+          "para": 3,
+          "en": "When I feel stressed, I usually go jogging after school.",
+          "zh": "我感到压力大的时候，通常会在放学后去慢跑。",
           "words": [
             {
-              "w": "besides",
-              "pos": "adv.",
-              "zh": "此外"
-            },
-            {
-              "w": "realistic",
+              "w": "stressed",
               "pos": "adj.",
-              "zh": "现实的；切实可行的"
+              "zh": "感到有压力的；紧张的"
             },
             {
-              "w": "timetable",
+              "w": "usually",
+              "pos": "adv.",
+              "zh": "通常"
+            },
+            {
+              "w": "go jogging",
+              "pos": "phr.",
+              "zh": "去慢跑"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I also share my worries with my parents, and they always cheer me up.",
+          "zh": "我还会把烦恼说给父母听，他们总能让我重新振作起来。",
+          "words": [
+            {
+              "w": "share sth. with sb.",
+              "pos": "phr.",
+              "zh": "和某人分享某事"
+            },
+            {
+              "w": "worries",
               "pos": "n.",
-              "zh": "时间表"
+              "zh": "烦恼；担忧（worry 的复数）"
+            },
+            {
+              "w": "cheer sb. up",
+              "pos": "phr.",
+              "zh": "使某人振作起来；使某人高兴起来"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Here is my advice.",
+          "zh": "下面是我的建议。",
+          "words": [
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议（不可数）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "First, why not play basketball with your friends again?",
+          "zh": "第一，为什么不再和朋友们一起打打篮球呢？",
+          "words": [
+            {
+              "w": "why not do sth.",
+              "pos": "phr.",
+              "zh": "为什么不做某事呢（提建议）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You used to love it, and it may make you happy again.",
+          "zh": "你以前那么喜欢篮球，它也许能让你重新快乐起来。",
+          "words": [
+            {
+              "w": "used to do sth.",
+              "pos": "phr.",
+              "zh": "过去常常做某事（现在不再）"
+            },
+            {
+              "w": "make sb. + adj.",
+              "pos": "phr.",
+              "zh": "使某人……"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, make a study plan and take a short break every hour.",
+          "zh": "第二，制订一个学习计划，并且每学习一小时就短暂休息一下。",
+          "words": [
+            {
+              "w": "make a plan",
+              "pos": "phr.",
+              "zh": "制订计划"
             },
             {
               "w": "take a break",
               "pos": "phr.",
               "zh": "休息一下"
+            },
+            {
+              "w": "every hour",
+              "pos": "phr.",
+              "zh": "每小时"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Remember to get enough sleep every night.",
-          "zh": "记得每晚都要保证充足的睡眠。",
+          "en": "Finally, go to bed early, because enough sleep gives you energy.",
+          "zh": "最后，早点睡觉，因为充足的睡眠能给你精力。",
           "words": [
             {
-              "w": "remember to do sth",
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "最后"
+            },
+            {
+              "w": "go to bed early",
               "pos": "phr.",
-              "zh": "记得去做某事"
+              "zh": "早睡"
             },
             {
               "w": "enough",
               "pos": "adj.",
-              "zh": "足够的"
+              "zh": "足够的；充足的"
+            },
+            {
+              "w": "energy",
+              "pos": "n.",
+              "zh": "精力；活力"
             }
           ]
         },
         {
           "para": 5,
-          "en": "I believe things will get better soon.",
-          "zh": "我相信情况很快就会好起来的。",
+          "en": "I believe you'll feel better soon.",
+          "zh": "我相信你很快就会好起来的。",
           "words": [
             {
               "w": "believe",
@@ -6260,21 +6655,26 @@ window.JINAN_PAPERS.push({
               "zh": "相信"
             },
             {
-              "w": "get better",
+              "w": "feel better",
               "pos": "phr.",
-              "zh": "好转"
+              "zh": "感觉好些"
             }
           ]
         },
         {
           "para": 5,
-          "en": "Looking forward to your good news!",
-          "zh": "期待你的好消息！",
+          "en": "Looking forward to your reply!",
+          "zh": "期待你的回信！",
           "words": [
             {
               "w": "look forward to",
               "pos": "phr.",
               "zh": "期待；盼望"
+            },
+            {
+              "w": "reply",
+              "pos": "n.",
+              "zh": "回复；回信"
             }
           ]
         },
@@ -6285,7 +6685,7 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -6295,37 +6695,38 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "假设你是李华，你的英国笔友 Mike 发来邮件，说他最近因为学业压力大，感到焦虑和疲惫，甚至对曾经热爱的篮球也失去了兴趣。请根据以下要点，给 Mike 回复一封电子邮件。\n要求：1. 分享你缓解压力的方法；2. 基于 Mike 的状况，提出你的建议。\n注意：词数 100 左右。开头已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-          "answer": "Dear Mike,\n\nI'm sorry to hear that you've been feeling stressed and tired recently. Study pressure is common for us middle school students, so please don't be too hard on yourself.\n\nWhen I feel anxious, I usually listen to soft music or go for a 20-minute jog in the park, which clears my mind quickly. I also like talking to my parents or best friends about my worries.\n\nFor your situation, I suggest you pick up basketball again—even playing for half an hour after school can bring back joy and release stress. Besides, try making a realistic study timetable and taking short breaks every 45 minutes. Remember to get enough sleep every night.\n\nI believe things will get better soon. Looking forward to your good news!\n\nYours,\nLi Hua",
+          "answer": "Dear Mike,\n    I'm sorry to hear that study pressure makes you anxious and tired. Don't worry. Let me tell you how I relax.\n    When I feel stressed, I usually go jogging after school. I also share my worries with my parents, and they always cheer me up.\n    Here is my advice. First, why not play basketball with your friends again? You used to love it, and it may make you happy again. Second, make a study plan and take a short break every hour. Finally, go to bed early, because enough sleep gives you energy.\n    I believe you'll feel better soon. Looking forward to your reply!\nYours,\nLi Hua",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《给 Mike 的回信：缓解学业压力》满分攻略",
+        "title": "书面表达《给 Mike 的回信：缓解学业压力》· 满分写作讲义",
         "corePoints": [
-          "审题：文体是电子邮件回信，以李华的身份写给英国笔友 Mike；以第一、二人称为主，时态以一般现在时为主（描述 Mike 最近的状况可用现在完成进行时 you've been feeling ...）。两个要点缺一不可：① 分享自己缓解压力的方法；② 针对 Mike 的情况（学业压力大、焦虑疲惫、对篮球失去兴趣）提出建议。",
-          "结构四段：开头表示同情、安慰（I'm sorry to hear that ...）→ 分享自己的方法（When I feel anxious, I usually ...）→ 针对性建议（For your situation, I suggest ... Besides, ... Remember to ...）→ 结尾鼓励、期待回信（I believe things will get better soon. Looking forward to your good news!）。",
-          "高分句型：I'm sorry to hear that ...；please don't be too hard on yourself；..., which clears my mind quickly（which 引导非限制性定语从句）；I suggest (that) you (should) do ...；try doing ...；Remember to do ...；Looking forward to ...",
-          "范文亮点：建议与 Mike 的三个问题一一对应——对篮球失去兴趣 → pick up basketball again；学业压力大 → make a realistic study timetable、take short breaks；疲惫 → get enough sleep。用 Besides、Remember to 自然衔接，层次清楚。",
-          "减压词块：listen to soft music 听轻音乐；go for a jog 去慢跑；talk to sb. about one's worries 向某人倾诉烦恼；release / reduce stress 释放 / 减轻压力；take short breaks 短暂休息；get enough sleep 保证充足睡眠。"
+          "审题：以李华的身份给英国笔友 Mike 回复电子邮件；两个要求缺一不可——① 分享“我”缓解压力的方法（主语 I）；② 基于 Mike 的状况提出建议（对象 you）。Mike 的状况有三点：学业压力大、焦虑疲惫、对曾经热爱的篮球失去兴趣。",
+          "结构：开头安慰（I'm sorry to hear that study pressure makes you anxious and tired. Don't worry.）→ 过渡（Let me tell you how I relax.）→ 我的两种方法 → 总起句 Here is my advice. → First / Second / Finally 三条建议 → 鼓励 + 期待回信。",
+          "建议要一一对应：对篮球失去兴趣 → First, why not play basketball with your friends again? You used to love it, and it may make you happy again.；学业压力大 → make a study plan and take a short break every hour；疲惫 → go to bed early, because enough sleep gives you energy。",
+          "时态：现状、习惯、建议都用一般现在时；used to love 写“曾经热爱”；结尾 I believe you'll feel better soon. 用将来时表达信心。",
+          "高分句型：I'm sorry to hear that …；make sb. + adj.；Let me tell you how I …（宾语从句陈述语序）；When I feel stressed, …；Why not do …?；used to do；祈使句 + because …。"
         ],
         "vocabulary": [
-          "stressed 有压力的",
+          "study pressure 学业压力",
           "anxious 焦虑的",
-          "pressure 压力",
-          "be hard on oneself 对自己苛刻",
-          "go for a jog 去慢跑",
-          "clear one's mind 使头脑清醒",
-          "worry 烦恼",
-          "situation 情况",
-          "suggest 建议",
-          "pick up 重新开始",
-          "release stress 释放压力",
-          "realistic 切实可行的",
-          "timetable 时间表",
+          "stressed 感到有压力的",
+          "relax 放松",
+          "go jogging 去慢跑",
+          "share sth. with sb. 和某人分享某事",
+          "cheer sb. up 使某人振作",
+          "advice 建议（不可数）",
+          "why not do 为什么不……",
+          "used to do 过去常常",
+          "make a study plan 制订学习计划",
           "take a break 休息一下",
+          "enough sleep 充足的睡眠",
+          "energy 精力",
+          "feel better 好起来",
           "look forward to 期待"
         ],
-        "tips": "范文正文约 125 词，用来学习结构和句型；考场上控制在 100 词左右即可，可以把第二段的方法和第三段的建议各压缩一两句。题目说明“开头已给出，不计入总词数”，但本卷未收录给出的开头，写作时直接按书信格式写称呼和正文即可。信中只能署名李华，不要出现真实的人名、校名。"
+        "tips": "先写“我”的方法，再写给 Mike 的建议，两部分分段写清楚；建议最好一条对应一个困扰，别漏掉“篮球”。原题注明开头已给出（本站原题未印出），按书信格式写称呼 Dear Mike, 和落款 Yours, / Li Hua。正文控制在 90–110 词，范文 107 词（含落款）。"
       }
     }
   ]

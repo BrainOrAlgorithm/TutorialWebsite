@@ -6185,10 +6185,380 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 根据思维导图写一篇不少于100词的短文：给出建议并陈述理由",
       "visualId": "eng8b_hy_fin_2026_essay",
       "passage": "假定你是李华，你校英语社团发起了关于“如何度过充实的暑假生活”的主题论坛活动。根据思维导图，用英语写一篇文章，内容包括：\n1、给出建议；\n2、陈述理由。\n注意：\n1. 包含以上要点，可适当发挥，语句通顺；\n2. 不少于 100 词；\n3. 文中不得出现真实人名和校名。",
-      "modelEssay": "A Meaningful Summer Holiday\n\nSummer holiday is coming! As middle school students, we should make good plans to spend it meaningfully. Here are my suggestions.\n\nFirst, for society, we can do volunteer work such as cleaning up parks or visiting the elderly. It not only helps people in need, but also teaches us responsibility. Second, at home, we should talk more with our parents and help with housework like cooking or sweeping the floor. Sharing chores shows our love and strengthens family ties. Finally, for self-improvement, it is great to take up a new hobby, read classic books, and exercise daily. Reading opens our minds, while sports keep us healthy and energetic.\n\nLet's take action and make this summer holiday colorful and unforgettable!",
+      "modelEssay": "A Meaningful Summer Holiday\n    The summer holiday is coming. How can we make it meaningful? Here are my suggestions.\n    First, we can do some volunteer work in our community, such as cleaning up parks or visiting old people. It helps others and teaches us to be responsible. Second, we should spend more time with our family. We can talk with our parents and help with housework. This makes our parents happy and brings our family closer. Finally, it's a good idea to improve ourselves. We can take up a new hobby and read a good book. A hobby makes life more colorful, and reading helps us learn more about the world.\n    Let's take action and make this summer holiday meaningful!",
+      "writingGuide": {
+        "task": {
+          "genre": "议论文 · 建议类短文（主题论坛发言文章）：按思维导图的三个板块提建议，每条建议都要说明理由",
+          "audience": "参加英语社团“如何度过充实的暑假生活”主题论坛的同学们；目的是给大家提出可行的建议，并说清楚为什么这样做",
+          "person": "第一人称复数 we（we can / we should / Let's），站在同学们中间说话，亲切而有号召力；开头 Here are my suggestions 用 my 表明是自己的建议",
+          "tense": "通篇一般现在时：提建议用情态动词 can / should 和 It's a good idea to …；说理由用一般现在时（It helps … / This makes … / A hobby makes …）；开头 is coming 用进行时表示“即将到来”；结尾 Let's … 是祈使句",
+          "wordLimit": "不少于 100 词，按 100–130 词把握（下限必须达到，也不必写得太长）。题目没有给出标题，范文用思维导图中心的主题 A Meaningful Summer Holiday 作标题，标题的 4 个词也计入：全文 120 词；不算标题，正文也有 116 词，两种算法都在要求之内",
+          "limit": [
+            100,
+            130
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "开头点题：暑假将至，怎样过得充实（引出建议）",
+              "quote": [
+                "The summer holiday is coming.",
+                "How can we make it meaningful?",
+                "Here are my suggestions."
+              ]
+            },
+            {
+              "point": "建议 1 · Society：做志愿工作（导图 Do volunteer work，补充两个例子）",
+              "quote": "First, we can do some volunteer work in our community, such as cleaning up parks or visiting old people."
+            },
+            {
+              "point": "理由 1：帮助他人，培养责任心",
+              "quote": "It helps others and teaches us to be responsible."
+            },
+            {
+              "point": "建议 2 · Home：多陪家人——和父母聊天（Talk with parents）、帮忙做家务（Help with housework）",
+              "quote": [
+                "Second, we should spend more time with our family.",
+                "We can talk with our parents and help with housework."
+              ]
+            },
+            {
+              "point": "理由 2：父母开心，家人更亲近",
+              "quote": "This makes our parents happy and brings our family closer."
+            },
+            {
+              "point": "建议 3 · Self-improvement：培养新爱好（Take up a hobby）、读一本好书（Read a good book）",
+              "quote": [
+                "Finally, it's a good idea to improve ourselves.",
+                "We can take up a new hobby and read a good book."
+              ]
+            },
+            {
+              "point": "理由 3：爱好让生活更丰富，阅读帮助了解世界",
+              "quote": "A hobby makes life more colorful, and reading helps us learn more about the world."
+            },
+            {
+              "point": "结尾号召，呼应标题 meaningful",
+              "quote": "Let's take action and make this summer holiday meaningful!"
+            }
+          ],
+          "notes": [
+            "先读懂思维导图：中心是 A Meaningful Summer Holiday，三个板块是 Society、Home、Self-improvement。三个板块都要写到，导图里的短语（Do volunteer work / Talk with parents / Help with housework / Take up a hobby / Read a good book）可以直接放进句子里用。",
+            "导图中的“2. …”“3. …”表示可以合理补充。补充要贴着板块写，例如在 Society 下补充 cleaning up parks or visiting old people，不要另起新话题。",
+            "题目有两个任务：① 给出建议；② 陈述理由。每条建议后面都要紧跟一句“为什么”，只罗列建议会丢掉“陈述理由”这一要点。",
+            "“不少于 100 词”是硬性下限：写完一定要数一数，105–125 词最稳妥。",
+            "这是论坛文章，读者是同学，人称用 we，语气亲切；文中不得出现真实的人名和校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题",
+            "content": "A Meaningful Summer Holiday（直接用思维导图中心的主题）",
+            "purpose": "标题和导图主题一致，一眼切题；结尾再用 meaningful 呼应。"
+          },
+          {
+            "part": "第 1 段 · 开头点题（3 句，约 15 词）",
+            "content": "暑假将至 → 设问：怎样过得有意义？→ 引出建议（Here are my suggestions.）。",
+            "purpose": "设问句把读者拉进话题，第三句直接过渡到正文，开头短而有力。"
+          },
+          {
+            "part": "第 2 段 · 主体：三方面建议 + 理由（8 句，约 92 词）",
+            "content": "First（Society）建议 1 句 + 理由 1 句 → Second（Home）建议 2 句 + 理由 1 句 → Finally（Self-improvement）建议 2 句 + 理由 1 句。",
+            "purpose": "完成“给出建议”和“陈述理由”两个任务；顺序与导图板块一致，每条建议都有理由跟着，阅卷老师逐条可查。"
+          },
+          {
+            "part": "第 3 段 · 结尾号召（1 句）",
+            "content": "Let's take action and make this summer holiday meaningful!",
+            "purpose": "论坛发言以号召收尾，用 meaningful 呼应标题，首尾闭合。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "定标题，用设问句开头点题",
+            "detail": "题目没有给标题，直接用思维导图中心的主题 A Meaningful Summer Holiday 作标题，实词首字母大写。开头三句各有分工：The summer holiday is coming.（进行时表示“即将到来”，引出话题）→ How can we make it meaningful?（设问，make it + 形容词，it 指暑假）→ Here are my suggestions.（引出下文）。开头不要长篇大论，15 个词左右就够。",
+            "write": [
+              "A Meaningful Summer Holiday",
+              "The summer holiday is coming.",
+              "How can we make it meaningful?",
+              "Here are my suggestions."
+            ],
+            "why": "标题和导图主题一致，开头设问又紧扣 meaningful，阅卷老师第一眼就确认“切题”；Here are my suggestions 让结构一目了然。"
+          },
+          {
+            "title": "建议一（Society）：志愿工作 + 两个具体例子",
+            "detail": "用 First 开始第一条建议，对应导图的 Society 板块。直接用导图短语 do volunteer work，加 in our community 点明是在社会上做事。再用 such as + 动名词举两个例子：cleaning up parks or visiting old people——这就是对导图“2. …”的合理补充。注意 work 表示“工作”时不可数，不能写 works；such as 后面接动名词 cleaning / visiting。",
+            "write": "First, we can do some volunteer work in our community, such as cleaning up parks or visiting old people.",
+            "why": "导图原词 + 具体例子，建议看得见、做得到；such as 举例是建议类短文让内容具体的常用手段。"
+          },
+          {
+            "title": "理由一：紧跟一句“为什么”",
+            "detail": "建议说完，马上说理由：It helps others and teaches us to be responsible. 理由分两层——对别人有好处（helps others），对自己也有好处（teaches us to be responsible）。teach sb. to do sth. 教某人做某事；responsible 有责任心的。It 指上一句的 volunteer work，所以谓语用三单 helps / teaches。",
+            "write": "It helps others and teaches us to be responsible.",
+            "why": "“建议 + 理由”紧挨着写，“陈述理由”这一要点在每个板块都能找到；理由兼顾他人和自己，有说服力。"
+          },
+          {
+            "title": "建议二（Home）：陪伴家人——把导图两个短语放进一句",
+            "detail": "用 Second 过渡到 Home 板块。先说总建议：we should spend more time with our family（spend time with sb. 花时间陪某人）；再说具体做法，导图的 Talk with parents 和 Help with housework 合成一句：We can talk with our parents and help with housework. 注意 help with sth.（帮忙做某事），不能写成 help housework。",
+            "write": [
+              "Second, we should spend more time with our family.",
+              "We can talk with our parents and help with housework."
+            ],
+            "why": "先总后分，建议既有方向又有做法；导图两个要点一句写完，紧凑不遗漏。"
+          },
+          {
+            "title": "理由二：用 make sb. + adj. 和 bring … closer 说明好处",
+            "detail": "这一板块的理由写给家人带来的好处：This makes our parents happy and brings our family closer. This 指代上一句的两件事（聊天、做家务）。make sb. happy（使某人开心）中 happy 是形容词，不能用副词 happily；bring … closer（使……更亲近）用比较级 closer，形象地说出“一家人更亲密”。",
+            "write": "This makes our parents happy and brings our family closer.",
+            "why": "理由具体可信；“make + 宾语 + 形容词”是八年级的重点结构，用在这里自然准确。"
+          },
+          {
+            "title": "建议三（Self-improvement）+ 理由：一项爱好、一本好书",
+            "detail": "用 Finally 引出最后一个板块。先用 it's a good idea to improve ourselves 点明方向（It's a good idea to do sth. 做某事是个好主意，换一种提建议的说法，避免句句都是 we can）；再用导图短语给出做法：take up a new hobby and read a good book。理由分别对应两件事：A hobby makes life more colorful（爱好让生活更丰富多彩，比较级 more colorful），and reading helps us learn more about the world（help sb. do sth.，learn 用原形）。",
+            "write": [
+              "Finally, it's a good idea to improve ourselves.",
+              "We can take up a new hobby and read a good book.",
+              "A hobby makes life more colorful, and reading helps us learn more about the world."
+            ],
+            "why": "建议句式有变化（can / should / It's a good idea to …）；两项做法各配一个理由，一一对应，逻辑严密。"
+          },
+          {
+            "title": "结尾：一句号召，呼应标题",
+            "detail": "论坛发言最后要号召大家行动：Let's take action and make this summer holiday meaningful! Let's 后面接动词原形（take、make），make this summer holiday meaningful 又一次用到“make + 宾语 + 形容词”，并用 meaningful 回扣标题和开头的设问。",
+            "write": "Let's take action and make this summer holiday meaningful!",
+            "why": "首尾呼应，结构完整；号召语气符合论坛发言的场合。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 导图三个板块是否都写到，每条建议后面是否都有理由（三处理由：It helps …；This makes …；A hobby makes …, and reading helps …）；② 不可数名词 work、housework 不加 s；③ 结构 make sb. + adj.、help sb. do sth.、teach sb. to do sth. 是否用对；④ 没有出现真实人名、校名；⑤ 词数：全文 120 词，达到“不少于 100 词”。",
+            "why": "建议类短文最容易丢的是“理由”和词数下限，最后逐条核对，确保不丢分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确，句式和词汇有一定变化；上下文连贯；达到写作目的。本文三个板块的建议和理由逐条对应，语言没有错误，词数达到要求。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "导图三个板块全部覆盖：Society（do some volunteer work）、Home（talk with our parents, help with housework）、Self-improvement（take up a new hobby, read a good book）；每个板块后面都有理由（teaches us to be responsible / brings our family closer / makes life more colorful, helps us learn more about the world）。“给出建议”“陈述理由”两个任务都完成了。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "提建议的句式有变化：we can、we should、it's a good idea to、Let's。结构用得准：make it meaningful、makes our parents happy（make + 宾语 + 形容词）、teaches us to be responsible、helps us learn、such as cleaning up parks or visiting old people；比较级 closer、more colorful 自然出现。不可数名词 work、housework 都没有加 s。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：设问开头 → 三方面建议 → 号召结尾。主体用 First、Second、Finally 排序，代词 It、This 指代上一句的建议，让理由和建议紧密相连；结尾 meaningful 呼应标题。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "论坛文章面向同学，人称用 we，语气亲切、有号召力；标题与导图主题一致。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 120 词（不算标题也有 116 词），达到“不少于 100 词”且不拖沓；没有出现真实的人名和校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "We can do some volunteer works.",
+            "right": "We can do some volunteer work.",
+            "why": "work 表示“工作”时是不可数名词，不加 s；works 是“作品”。housework 同样不可数。"
+          },
+          {
+            "wrong": "We can talk with our parents and help housework.",
+            "right": "We can talk with our parents and help with housework.",
+            "why": "“帮忙做家务”是 help with housework，或 help sb. with sth.（help our parents with housework）。"
+          },
+          {
+            "wrong": "This makes our parents happily.",
+            "right": "This makes our parents happy.",
+            "why": "make + 宾语 + 形容词（宾语补足语），说明宾语的状态，不能用副词。"
+          },
+          {
+            "wrong": "Reading helps us learning more about the world.",
+            "right": "Reading helps us learn more about the world.",
+            "why": "help sb. (to) do sth.，后面用动词原形或 to do，不用 -ing。"
+          },
+          {
+            "wrong": "We can do volunteer work. We can talk with our parents. We can read a good book.",
+            "right": "每条建议后面紧跟一句理由，如 It helps others and teaches us to be responsible.",
+            "why": "只罗列建议、不写理由，等于漏掉了题目的第二个任务“陈述理由”，会被判要点不全。"
+          },
+          {
+            "wrong": "全文只写了 85 词左右就结束",
+            "right": "三个板块各写“建议 + 理由”，加上开头和结尾，写到 105–125 词",
+            "why": "题目要求“不少于 100 词”，低于下限会被扣分；按导图三个板块展开就不愁字数。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "meaningful",
+            "pos": "adj.",
+            "zh": "有意义的",
+            "inEssay": "A Meaningful Summer Holiday",
+            "inEssayZh": "一个有意义的暑假"
+          },
+          {
+            "w": "make sth. + adj.",
+            "pos": "phr.",
+            "zh": "使某物（处于某种状态）",
+            "note": "形容词作宾语补足语",
+            "inEssay": "make it meaningful",
+            "inEssayZh": "让它（暑假）过得有意义"
+          },
+          {
+            "w": "suggestion",
+            "pos": "n.",
+            "zh": "建议",
+            "note": "可数名词；suggest v. 建议",
+            "inEssay": "Here are my suggestions.",
+            "inEssayZh": "下面是我的几条建议。"
+          },
+          {
+            "w": "volunteer work",
+            "pos": "phr.",
+            "zh": "志愿工作",
+            "note": "work 不可数，不加 s",
+            "inEssay": "do some volunteer work in our community",
+            "inEssayZh": "在社区里做些志愿工作"
+          },
+          {
+            "w": "such as",
+            "pos": "phr.",
+            "zh": "例如；比如",
+            "note": "后接名词或动名词，用来列举",
+            "inEssay": "such as cleaning up parks or visiting old people",
+            "inEssayZh": "比如打扫公园、看望老人"
+          },
+          {
+            "w": "clean up",
+            "pos": "phr.",
+            "zh": "打扫干净",
+            "inEssay": "cleaning up parks",
+            "inEssayZh": "打扫公园"
+          },
+          {
+            "w": "teach sb. to do sth.",
+            "pos": "phr.",
+            "zh": "教某人做某事",
+            "inEssay": "teaches us to be responsible",
+            "inEssayZh": "教会我们要有责任心"
+          },
+          {
+            "w": "responsible",
+            "pos": "adj.",
+            "zh": "有责任心的；负责任的",
+            "note": "be responsible for 对……负责",
+            "inEssay": "to be responsible",
+            "inEssayZh": "要有责任心"
+          },
+          {
+            "w": "spend time with sb.",
+            "pos": "phr.",
+            "zh": "花时间陪伴某人",
+            "note": "spend time (in) doing sth. 花时间做某事",
+            "inEssay": "spend more time with our family",
+            "inEssayZh": "多花些时间陪伴家人"
+          },
+          {
+            "w": "help with sth.",
+            "pos": "phr.",
+            "zh": "帮忙做某事",
+            "note": "help sb. with sth. 帮某人做某事",
+            "inEssay": "help with housework",
+            "inEssayZh": "帮忙做家务"
+          },
+          {
+            "w": "bring ... closer",
+            "pos": "phr.",
+            "zh": "使……更亲近",
+            "inEssay": "brings our family closer",
+            "inEssayZh": "让我们一家人更亲近"
+          },
+          {
+            "w": "It's a good idea to do sth.",
+            "pos": "phr.",
+            "zh": "做某事是个好主意",
+            "inEssay": "it's a good idea to improve ourselves",
+            "inEssayZh": "提升自己是个好主意"
+          },
+          {
+            "w": "improve oneself",
+            "pos": "phr.",
+            "zh": "提升自己",
+            "inEssay": "improve ourselves",
+            "inEssayZh": "提升我们自己"
+          },
+          {
+            "w": "take up",
+            "pos": "phr.",
+            "zh": "开始从事（某项爱好）",
+            "note": "take up a hobby 培养一项爱好",
+            "inEssay": "take up a new hobby",
+            "inEssayZh": "培养一项新的爱好"
+          },
+          {
+            "w": "colorful",
+            "pos": "adj.",
+            "zh": "丰富多彩的",
+            "inEssay": "makes life more colorful",
+            "inEssayZh": "让生活更加丰富多彩"
+          },
+          {
+            "w": "help sb. (to) do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "inEssay": "helps us learn more about the world",
+            "inEssayZh": "帮助我们更多地了解世界"
+          },
+          {
+            "w": "take action",
+            "pos": "phr.",
+            "zh": "采取行动",
+            "inEssay": "Let's take action",
+            "inEssayZh": "让我们行动起来"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "How can we make it meaningful?",
+            "zh": "我们怎样才能让它过得有意义呢？",
+            "pattern": "How can we make it + adj.?（设问开头）",
+            "note": "用设问句引出话题，比平铺直叙更吸引读者。迁移：How can we make our school more beautiful?"
+          },
+          {
+            "en": "First, we can do some volunteer work in our community, such as cleaning up parks or visiting old people.",
+            "zh": "第一，我们可以在社区里做些志愿工作，比如打扫公园、看望老人。",
+            "pattern": "We can do … , such as doing A or doing B.",
+            "note": "提建议后马上用 such as 举例，让建议具体可行。迁移：We can do some sports, such as running or playing basketball."
+          },
+          {
+            "en": "It helps others and teaches us to be responsible.",
+            "zh": "这既能帮助别人，又能教会我们要有责任心。",
+            "pattern": "It helps others and teaches us to do / be …",
+            "note": "一句话写出“对别人、对自己”两方面的好处，理由显得全面。迁移：Reading helps us relax and teaches us to think."
+          },
+          {
+            "en": "This makes our parents happy and brings our family closer.",
+            "zh": "这会让父母很开心，也会让我们一家人更亲近。",
+            "pattern": "This makes sb. + adj. and brings … closer.",
+            "note": "This 指代上一句的做法，理由和建议紧紧相连。迁移：Playing games together makes us happy and brings us closer."
+          },
+          {
+            "en": "A hobby makes life more colorful, and reading helps us learn more about the world.",
+            "zh": "爱好能让生活更加丰富多彩，阅读则能帮助我们更多地了解世界。",
+            "pattern": "A makes life more + adj., and B helps us do …",
+            "note": "两个分句各说一个理由，一一对应前面的两条建议。迁移：Sports make us stronger, and music helps us relax."
+          }
+        ],
+        "officialNote": "原参考范文 123 词，三个板块都写到了，但第三部分列了 take up a new hobby、read classic books、exercise daily 三项，理由只说到读书和运动（Reading opens our minds, while sports keep us healthy and energetic.），没有说到培养爱好。本范文每条建议后面都紧跟一句理由，做法直接用思维导图上的短语，句式控制在八年级范围内，全文 120 词。",
+        "wordCount": "全文 120 词"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "A Meaningful Summer Holiday",
           "zh": "一个有意义的暑假",
           "words": [
@@ -6202,46 +6572,36 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "暑假"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "Summer holiday is coming!",
-          "zh": "暑假就要到了！",
-          "words": []
-        },
-        {
-          "para": 2,
-          "en": "As middle school students, we should make good plans to spend it meaningfully.",
-          "zh": "作为中学生，我们应该好好规划，让暑假过得有意义。",
+          "en": "The summer holiday is coming.",
+          "zh": "暑假就要到了。",
           "words": [
             {
-              "w": "as",
-              "pos": "prep.",
-              "zh": "作为"
-            },
-            {
-              "w": "make plans",
+              "w": "be coming",
               "pos": "phr.",
-              "zh": "制订计划"
-            },
+              "zh": "就要到来（进行时表示即将发生）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "How can we make it meaningful?",
+          "zh": "我们怎样才能让它过得有意义呢？",
+          "words": [
             {
-              "w": "spend",
-              "pos": "v.",
-              "zh": "度过（时间）"
-            },
-            {
-              "w": "meaningfully",
-              "pos": "adv.",
-              "zh": "有意义地"
+              "w": "make sth. + adj.",
+              "pos": "phr.",
+              "zh": "使某物（处于某种状态）"
             }
           ]
         },
         {
           "para": 2,
           "en": "Here are my suggestions.",
-          "zh": "下面是我的建议。",
+          "zh": "下面是我的几条建议。",
           "words": [
             {
               "w": "suggestion",
@@ -6252,23 +6612,23 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "First, for society, we can do volunteer work such as cleaning up parks or visiting the elderly.",
-          "zh": "首先，在社会方面，我们可以做志愿工作，比如清扫公园或看望老人。",
+          "en": "First, we can do some volunteer work in our community, such as cleaning up parks or visiting old people.",
+          "zh": "第一，我们可以在社区里做些志愿工作，比如打扫公园、看望老人。",
           "words": [
-            {
-              "w": "society",
-              "pos": "n.",
-              "zh": "社会"
-            },
             {
               "w": "volunteer work",
               "pos": "phr.",
               "zh": "志愿工作"
             },
             {
+              "w": "community",
+              "pos": "n.",
+              "zh": "社区"
+            },
+            {
               "w": "such as",
               "pos": "phr.",
-              "zh": "例如"
+              "zh": "例如；比如"
             },
             {
               "w": "clean up",
@@ -6276,161 +6636,145 @@ window.JINAN_PAPERS.push({
               "zh": "打扫干净"
             },
             {
-              "w": "the elderly",
-              "pos": "phr.",
-              "zh": "老年人"
+              "w": "visit",
+              "pos": "v.",
+              "zh": "看望；拜访"
             }
           ]
         },
         {
           "para": 3,
-          "en": "It not only helps people in need, but also teaches us responsibility.",
-          "zh": "这不仅能帮助有需要的人，还能让我们学会承担责任。",
+          "en": "It helps others and teaches us to be responsible.",
+          "zh": "这既能帮助别人，又能教会我们要有责任心。",
           "words": [
             {
-              "w": "not only ... but also ...",
+              "w": "teach sb. to do sth.",
               "pos": "phr.",
-              "zh": "不仅……而且……"
+              "zh": "教某人做某事"
             },
             {
-              "w": "in need",
-              "pos": "phr.",
-              "zh": "有需要的；处于困境中的"
-            },
-            {
-              "w": "responsibility",
-              "pos": "n.",
-              "zh": "责任；责任感"
+              "w": "responsible",
+              "pos": "adj.",
+              "zh": "有责任心的；负责任的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Second, at home, we should talk more with our parents and help with housework like cooking or sweeping the floor.",
-          "zh": "其次，在家里，我们应该多和父母交流，并帮忙做家务，比如做饭或扫地。",
+          "en": "Second, we should spend more time with our family.",
+          "zh": "第二，我们应该多花些时间陪伴家人。",
           "words": [
             {
-              "w": "help with",
+              "w": "spend time with sb.",
               "pos": "phr.",
-              "zh": "帮忙做……"
+              "zh": "花时间陪伴某人"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We can talk with our parents and help with housework.",
+          "zh": "我们可以和父母聊聊天，帮忙做做家务。",
+          "words": [
+            {
+              "w": "talk with sb.",
+              "pos": "phr.",
+              "zh": "和某人交谈"
+            },
+            {
+              "w": "help with sth.",
+              "pos": "phr.",
+              "zh": "帮忙做某事"
             },
             {
               "w": "housework",
               "pos": "n.",
-              "zh": "家务"
-            },
-            {
-              "w": "sweep the floor",
-              "pos": "phr.",
-              "zh": "扫地"
+              "zh": "家务活"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Sharing chores shows our love and strengthens family ties.",
-          "zh": "分担家务能表达我们的爱，并让家人之间的感情更加深厚。",
+          "en": "This makes our parents happy and brings our family closer.",
+          "zh": "这会让父母很开心，也会让我们一家人更亲近。",
           "words": [
             {
-              "w": "share",
-              "pos": "v.",
-              "zh": "分担；分享"
-            },
-            {
-              "w": "chore",
-              "pos": "n.",
-              "zh": "家务杂事；琐事"
-            },
-            {
-              "w": "strengthen",
-              "pos": "v.",
-              "zh": "加强；增进"
-            },
-            {
-              "w": "family ties",
+              "w": "bring ... closer",
               "pos": "phr.",
-              "zh": "家庭纽带；亲情"
+              "zh": "使……更亲近"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Finally, for self-improvement, it is great to take up a new hobby, read classic books, and exercise daily.",
-          "zh": "最后，在自我提升方面，培养一项新爱好、阅读经典书籍、每天坚持锻炼都是很好的选择。",
+          "en": "Finally, it's a good idea to improve ourselves.",
+          "zh": "最后，提升自己也是个好主意。",
           "words": [
             {
-              "w": "self-improvement",
-              "pos": "n.",
-              "zh": "自我提升"
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "最后"
             },
+            {
+              "w": "It's a good idea to do sth.",
+              "pos": "phr.",
+              "zh": "做某事是个好主意"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改进（improve oneself 提升自己）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We can take up a new hobby and read a good book.",
+          "zh": "我们可以培养一项新的爱好，读一本好书。",
+          "words": [
             {
               "w": "take up",
               "pos": "phr.",
               "zh": "开始从事（某项爱好）"
             },
             {
-              "w": "classic",
-              "pos": "adj.",
-              "zh": "经典的"
-            },
-            {
-              "w": "exercise",
-              "pos": "v.",
-              "zh": "锻炼"
-            },
-            {
-              "w": "daily",
-              "pos": "adv.",
-              "zh": "每天"
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "业余爱好"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Reading opens our minds, while sports keep us healthy and energetic.",
-          "zh": "阅读能开阔我们的思维，而运动能让我们保持健康、精力充沛。",
+          "en": "A hobby makes life more colorful, and reading helps us learn more about the world.",
+          "zh": "爱好能让生活更加丰富多彩，阅读则能帮助我们更多地了解世界。",
           "words": [
-            {
-              "w": "open one's mind",
-              "pos": "phr.",
-              "zh": "开阔眼界；开阔思维"
-            },
-            {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "而（表对比）"
-            },
-            {
-              "w": "keep sb healthy",
-              "pos": "phr.",
-              "zh": "使某人保持健康"
-            },
-            {
-              "w": "energetic",
-              "pos": "adj.",
-              "zh": "精力充沛的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Let's take action and make this summer holiday colorful and unforgettable!",
-          "zh": "让我们行动起来，让这个暑假丰富多彩、难以忘怀吧！",
-          "words": [
-            {
-              "w": "take action",
-              "pos": "phr.",
-              "zh": "采取行动"
-            },
             {
               "w": "colorful",
               "pos": "adj.",
               "zh": "丰富多彩的"
             },
             {
-              "w": "unforgettable",
-              "pos": "adj.",
-              "zh": "难忘的"
+              "w": "help sb. (to) do sth.",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
+            },
+            {
+              "w": "learn about",
+              "pos": "phr.",
+              "zh": "了解"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's take action and make this summer holiday meaningful!",
+          "zh": "让我们行动起来，让这个暑假过得有意义吧！",
+          "words": [
+            {
+              "w": "take action",
+              "pos": "phr.",
+              "zh": "采取行动"
             }
           ]
         }
@@ -6439,17 +6783,18 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "假定你是李华，你校英语社团发起了关于“如何度过充实的暑假生活”的主题论坛活动。根据思维导图，用英语写一篇文章，内容包括：\n1、给出建议；\n2、陈述理由。\n注意：\n1. 包含以上要点，可适当发挥，语句通顺；\n2. 不少于 100 词；\n3. 文中不得出现真实人名和校名。",
-          "answer": "A Meaningful Summer Holiday\n\nSummer holiday is coming! As middle school students, we should make good plans to spend it meaningfully. Here are my suggestions.\n\nFirst, for society, we can do volunteer work such as cleaning up parks or visiting the elderly. It not only helps people in need, but also teaches us responsibility. Second, at home, we should talk more with our parents and help with housework like cooking or sweeping the floor. Sharing chores shows our love and strengthens family ties. Finally, for self-improvement, it is great to take up a new hobby, read classic books, and exercise daily. Reading opens our minds, while sports keep us healthy and energetic.\n\nLet's take action and make this summer holiday colorful and unforgettable!",
+          "answer": "A Meaningful Summer Holiday\n    The summer holiday is coming. How can we make it meaningful? Here are my suggestions.\n    First, we can do some volunteer work in our community, such as cleaning up parks or visiting old people. It helps others and teaches us to be responsible. Second, we should spend more time with our family. We can talk with our parents and help with housework. This makes our parents happy and brings our family closer. Finally, it's a good idea to improve ourselves. We can take up a new hobby and read a good book. A hobby makes life more colorful, and reading helps us learn more about the world.\n    Let's take action and make this summer holiday meaningful!",
           "score": 25,
-          "knowledgePoint": "书面表达 · 建议类短文（思维导图）",
-          "analysis": "**① 审题**：根据思维导图写“如何度过充实的暑假”，要给出建议并陈述理由；思维导图有 Society、Home、Self-improvement 三个板块，每个板块至少写一条建议并说明理由；不少于 100 词，不得出现真实人名、校名。\n**② 结构**：第一段点题，引出建议；第二段用 First / Second / Finally 依次写社会、家庭、自我提升三个方面，每条“建议 + 理由”；第三段发出号召，呼应标题。\n**③ 语言**：提建议用 We should / can ...、it is great to ...；说理由用 It not only ... but also ...、... shows our love、... keeps us healthy；举例用 such as / like。\n**④ 范文亮点**：三个方面与导图一一对应，每条建议都有理由；not only ... but also、while 等连接词使行文连贯；结尾 colorful and unforgettable 照应 meaningful。",
+          "knowledgePoint": "书面表达 · 建议类短文（思维导图：建议 + 理由）",
+          "analysis": "**① 审题**：根据思维导图写“如何度过充实的暑假”，任务是给出建议并陈述理由；导图有 Society、Home、Self-improvement 三个板块，每个板块都要写建议，并紧跟理由；人称用 we，一般现在时；不少于 100 词，不得出现真实人名、校名。\n**② 要点**：Society——do some volunteer work（such as cleaning up parks or visiting old people），理由 It helps others and teaches us to be responsible.；Home——talk with our parents and help with housework，理由 This makes our parents happy and brings our family closer.；Self-improvement——take up a new hobby and read a good book，理由 A hobby makes life more colorful, and reading helps us learn more about the world.\n**③ 结构**：标题 A Meaningful Summer Holiday → 设问开头 How can we make it meaningful? → First / Second / Finally 三段建议 + 理由 → 结尾 Let's take action and make this summer holiday meaningful!\n**④ 语言**：提建议用 we can / we should / it's a good idea to / Let's；注意 work、housework 不可数，make sb. + 形容词，help sb. do sth.。范文全文 120 词。",
           "handout": {
-            "core": "导图三板块 × （建议 + 理由）+ 开头结尾 = 完整的建议类短文。",
-            "trap": "只罗列建议、不写理由，会丢掉“陈述理由”这一要点分。",
+            "core": "导图三个板块 ×（建议 + 理由）+ 设问开头 + 号召结尾 = 完整的建议类短文。",
+            "trap": "只罗列建议、不写理由，会丢“陈述理由”这一要点；“不少于 100 词”是硬性下限。",
             "vocab": [
-              "meaningful adj. 有意义的",
-              "suggestion n. 建议",
-              "self-improvement n. 自我提升"
+              "volunteer work 志愿工作",
+              "help with housework 帮忙做家务",
+              "take up a hobby 培养一项爱好",
+              "make sb. + adj. 使某人……"
             ]
           }
         }
@@ -6457,30 +6802,30 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "书面表达《A Meaningful Summer Holiday》满分攻略",
         "corePoints": [
-          "审题要点：文体是论坛发言稿式的建议类短文；话题是“如何度过充实的暑假”；两项内容缺一不可——① 给出建议（思维导图三个方面：Society / Home / Self-improvement）；② 陈述理由（每条建议后跟一句“为什么”）；不少于 100 词，不得出现真实人名、校名。",
-          "思维导图要点：Society——Do volunteer work（可补充：visit the elderly、clean up parks）；Home——Talk with parents、Help with housework（可补充：cook for parents）；Self-improvement——Take up a hobby、Read a good book（可补充：exercise daily、learn a new skill）。导图中的“…”表示可以合理补充。",
-          "三段式结构：开头点题（Summer holiday is coming! ... Here are my suggestions.）→ 主体按 First / Second / Finally 写三方面的建议，每条“建议 + 理由”→ 结尾号召（Let's take action and make ...）。",
-          "高分句型：We should / can ...（提建议）；It not only ... but also ...（不仅……而且……）；such as / like（举例）；it is great to do ...；..., while ...（对比）；Let's ... and make ... + 形容词。",
-          "范文亮点：用 for society / at home / for self-improvement 三个短语对应导图三个板块，结构一目了然；每条建议后都有理由（teaches us responsibility、strengthens family ties、opens our minds）；结尾用 colorful and unforgettable 呼应标题 meaningful。"
+          "审题：论坛文章，话题是“如何度过充实的暑假”；两个任务缺一不可——① 给出建议（思维导图 Society / Home / Self-improvement 三个板块）；② 陈述理由（每条建议后跟一句“为什么”）。人称用 we，一般现在时，不少于 100 词，不得出现真实人名、校名。",
+          "导图要点直接入句：Society——do some volunteer work（补充 such as cleaning up parks or visiting old people）；Home——talk with our parents, help with housework；Self-improvement——take up a new hobby, read a good book。“…”表示可以合理补充。",
+          "结构：标题 A Meaningful Summer Holiday → 设问开头（The summer holiday is coming. How can we make it meaningful? Here are my suggestions.）→ First / Second / Finally 三方面“建议 + 理由” → Let's take action and make this summer holiday meaningful!",
+          "理由句（范文）：It helps others and teaches us to be responsible.；This makes our parents happy and brings our family closer.；A hobby makes life more colorful, and reading helps us learn more about the world.",
+          "易错点：work、housework 不可数；help with housework；make sb. + 形容词；help sb. do sth.；提建议的句式要有变化（can / should / It's a good idea to … / Let's …）。"
         ],
         "vocabulary": [
           "meaningful 有意义的",
           "suggestion 建议",
-          "society 社会",
           "volunteer work 志愿工作",
-          "the elderly 老年人",
-          "people in need 有需要的人",
-          "responsibility 责任感",
+          "community 社区",
+          "such as 例如",
+          "clean up 打扫干净",
+          "responsible 有责任心的",
+          "spend time with 花时间陪伴",
           "help with housework 帮忙做家务",
-          "chore 家务杂事",
-          "strengthen 增强",
-          "self-improvement 自我提升",
+          "bring … closer 使……更亲近",
+          "improve oneself 提升自己",
           "take up a hobby 培养一项爱好",
-          "classic 经典的",
-          "energetic 精力充沛的",
-          "unforgettable 难忘的"
+          "colorful 丰富多彩的",
+          "learn about 了解",
+          "take action 采取行动"
         ],
-        "tips": "范文约 120 词，结构可直接借鉴。考场上先列提纲：三方面各写一条建议 + 一句理由，再加开头和结尾，就能稳稳达到 100 词；写完检查动词时态（建议用一般现在时和 should / can）、主谓一致和拼写。"
+        "tips": "动笔前先按导图列提纲：三个板块各写一条“建议 + 理由”，再加开头和结尾，自然就能超过 100 词。本范文全文 120 词（含标题）。写完重点检查三处理由是否都在、不可数名词有没有加 s。"
       }
     }
   ]

@@ -5254,32 +5254,33 @@ window.JINAN_PAPERS.push({
       "title": "四、写作 · 第二节 书面表达（A Sweet Family Memory）",
       "type": "writing",
       "passage": "家是我们心灵的港湾，成长的摇篮。家庭生活中有许多值得珍藏的温暖瞬间：一起分担家务、一起外出旅行、一起装饰新家、一起共度佳节……你一定也有这样一段难忘的家庭小故事。学校英文校刊组织主题为“A Sweet Family Memory”的征文活动，请你写一篇英语短文，分享一段属于你的温暖家庭往事并谈谈你的感受，以及你对家的真谛的理解。\n\n【要求】\n1. 词数 80—100 词。\n2. 书写规范，内容充实，行文连贯，文中不能出现学校、姓名等真实信息。",
-      "modelEssay": "A Sweet Family Memory\n\n    Among all my family memories, the sweetest one was making dumplings together last Spring Festival Eve.\n\n    That evening, it was snowing outside, while our kitchen was warm and bright. My parents taught me how to roll dumpling wrappers and fill them with meat and vegetables. My first few dumplings looked funny and couldn't even stand up, which made everyone laugh happily. With their patient help, I finally made some neat ones. When we sat around the table enjoying the hot dumplings, I felt deeply loved.\n\n    That simple night taught me the true meaning of home: it is not just a house, but a warm harbor filled with love, laughter, and support.",
+      "modelEssay": "A Sweet Family Memory\n    My sweetest family memory is the big clean-up before last Spring Festival.\n    That day, Dad cleaned the windows, Mum washed the curtains, and I swept the floor. While we were working, Dad played our favourite songs, and we sang along. By evening, our home looked clean and bright. I was tired, but I felt happier than ever because we did it together.\n    This memory taught me the true meaning of home: it is not just a house, but a place where we share work and joy with the people we love.",
       "handout": {
         "title": "书面表达《A Sweet Family Memory》· 家庭回忆记叙文写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 分享一段温暖的家庭往事（时间、地点、人物、做了什么）；② 谈谈你的感受；③ 说说你对“家”的真谛的理解。人称用第一人称，叙事部分用一般过去时，感悟部分可用一般现在时。",
-          "三段式结构：第一段点题——用一句话交代是哪一段回忆（Among all my family memories, the sweetest one was ...）；第二段叙事——按时间顺序写 3–4 个细节，加一个小插曲让故事更生动；第三段感悟——由这件事升华到“家”的意义。",
-          "高分句型：Among all ..., the sweetest one was ...；it was snowing outside, while ...（while 表对比）；..., which made everyone laugh happily（which 引导非限制性定语从句）；With their patient help, I finally ...；taught me the true meaning of home: it is not just ..., but ...",
-          "范文亮点：用 snowing outside 与 warm and bright 形成冷暖对比烘托气氛；“饺子立不起来”的小插曲让叙事有画面感；I felt deeply loved 直接写感受；结尾 a warm harbor filled with love, laughter, and support 呼应题目中“心灵的港湾”。",
-          "可替换的素材：一起分担家务（do chores together）、一起外出旅行（go on a trip）、一起装饰新家（decorate our new home）、一起过节（celebrate the Mid-Autumn Festival）。"
+          "审题三要点，缺一不可：① 分享一段温暖的家庭往事；② 谈谈你的感受；③ 说说你对“家”的真谛的理解。第一人称；讲往事用一般过去时，谈“家是什么”用一般现在时；词数 80—100；不写真实姓名、校名。",
+          "三段式结构：点题一句（My sweetest family memory is the big clean-up before last Spring Festival.）→ 叙事 + 感受（分工干活 → 边干边唱 → 家变明亮 → I was tired, but I felt happier than ever because we did it together.）→ 感悟一句（This memory taught me the true meaning of home: …）。",
+          "选材要小而具体：题目举例“分担家务、外出旅行、装饰新家、共度佳节”，挑一件写出 2–3 个细节即可；加一个“有画面”的小细节（While we were working, Dad played our favourite songs, and we sang along.），故事立刻生动起来。",
+          "高分句型：While we were working, …（过去进行时作背景）；looked clean and bright（系动词 + 形容词）；happier than ever（比较级）；it is not just a house, but a place where we share work and joy with the people we love（定语从句）。",
+          "感悟要从故事里来：故事讲“一起劳动、一起快乐”，感悟就落在“家是和所爱的人分担劳动、分享快乐的地方”，前后呼应。"
         ],
         "vocabulary": [
           "memory 回忆",
-          "Spring Festival Eve 除夕",
-          "make dumplings 包饺子",
-          "roll dumpling wrappers 擀饺子皮",
-          "fill ... with 用……填满",
-          "patient 耐心的",
-          "neat 整齐的",
-          "sit around the table 围坐在桌旁",
-          "feel deeply loved 深深感受到被爱",
+          "clean-up 大扫除",
+          "clean the windows 擦窗户",
+          "curtain 窗帘",
+          "sweep the floor 扫地（swept）",
+          "while 当……的时候",
+          "sing along 跟着唱",
+          "bright 明亮的",
+          "tired 累的",
+          "than ever 比以往任何时候都",
+          "together 一起",
           "the true meaning of home 家的真谛",
-          "harbor 港湾",
-          "laughter 笑声",
-          "support 支持"
+          "share … with … 和……分担 / 分享",
+          "joy 快乐"
         ],
-        "tips": "这篇范文正文约 111 词，略超过 80—100 词的要求，适合用来学习结构和句型；考场上可删去“With their patient help, I finally made some neat ones.”一句（10 词），再把首句简化为“My sweetest family memory was making dumplings last Spring Festival Eve.”，全文就约 96 词。文中不要出现真实的姓名和校名。"
+        "tips": "三个要点各写出一句“能被指出来”的句子：往事、感受、对家的理解。叙事统一用一般过去时，注意不规则动词 swept、sang、felt、taught；全文控制在 80—100 词（本范文含标题 95 词）。"
       },
       "subtitle": "满分25分 · 词数 80—100",
       "translation": [
@@ -5287,8 +5288,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "A Sweet Family Memory",
-          "zh": "一段温馨甜蜜的家庭回忆",
+          "zh": "一段甜蜜的家庭回忆",
           "words": [
+            {
+              "w": "sweet",
+              "pos": "adj.",
+              "zh": "甜蜜的；美好的"
+            },
             {
               "w": "memory",
               "pos": "n.",
@@ -5298,45 +5304,69 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Among all my family memories, the sweetest one was making dumplings together last Spring Festival Eve.",
-          "zh": "在我所有的家庭回忆中，最甜蜜的一段是去年除夕夜我们一起包饺子。",
+          "en": "My sweetest family memory is the big clean-up before last Spring Festival.",
+          "zh": "我最甜蜜的家庭回忆，是去年春节前的那次大扫除。",
           "words": [
             {
-              "w": "among",
-              "pos": "prep.",
-              "zh": "在……之中"
-            },
-            {
-              "w": "sweet",
-              "pos": "adj.",
-              "zh": "甜蜜的；美好的"
-            },
-            {
-              "w": "dumpling",
+              "w": "clean-up",
               "pos": "n.",
-              "zh": "饺子"
+              "zh": "大扫除；清扫"
             },
             {
-              "w": "Spring Festival Eve",
+              "w": "Spring Festival",
               "pos": "phr.",
-              "zh": "除夕"
+              "zh": "春节"
             }
           ]
         },
         {
           "para": 3,
-          "en": "That evening, it was snowing outside, while our kitchen was warm and bright.",
-          "zh": "那天晚上，外面下着雪，而我们家的厨房里温暖又明亮。",
+          "en": "That day, Dad cleaned the windows, Mum washed the curtains, and I swept the floor.",
+          "zh": "那天，爸爸擦窗户，妈妈洗窗帘，我扫地。",
+          "words": [
+            {
+              "w": "curtain",
+              "pos": "n.",
+              "zh": "窗帘"
+            },
+            {
+              "w": "sweep",
+              "pos": "v.",
+              "zh": "扫；打扫（过去式 swept）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "While we were working, Dad played our favourite songs, and we sang along.",
+          "zh": "我们干活的时候，爸爸播放了我们最喜欢的歌，我们就跟着一起唱。",
           "words": [
             {
               "w": "while",
               "pos": "conj.",
-              "zh": "而；然而（表对比）"
+              "zh": "当……的时候；在……期间"
             },
             {
-              "w": "kitchen",
-              "pos": "n.",
-              "zh": "厨房"
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜爱的"
+            },
+            {
+              "w": "sing along",
+              "pos": "phr.",
+              "zh": "跟着唱"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "By evening, our home looked clean and bright.",
+          "zh": "到了傍晚，我们的家看起来又干净又明亮。",
+          "words": [
+            {
+              "w": "by evening",
+              "pos": "phr.",
+              "zh": "到傍晚时"
             },
             {
               "w": "bright",
@@ -5347,135 +5377,363 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My parents taught me how to roll dumpling wrappers and fill them with meat and vegetables.",
-          "zh": "爸爸妈妈教我怎样擀饺子皮，再往里面包上肉和蔬菜做的馅。",
+          "en": "I was tired, but I felt happier than ever because we did it together.",
+          "zh": "我虽然很累，却感到从未有过的快乐，因为这是我们一起完成的。",
           "words": [
             {
-              "w": "teach sb. how to do",
-              "pos": "phr.",
-              "zh": "教某人如何做"
-            },
-            {
-              "w": "roll",
-              "pos": "v.",
-              "zh": "擀；滚"
-            },
-            {
-              "w": "wrapper",
-              "pos": "n.",
-              "zh": "包装纸（dumpling wrapper 饺子皮）"
-            },
-            {
-              "w": "fill ... with",
-              "pos": "phr.",
-              "zh": "用……填满"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "My first few dumplings looked funny and couldn't even stand up, which made everyone laugh happily.",
-          "zh": "我包的头几个饺子样子很滑稽，甚至都立不起来，逗得大家开心地大笑。",
-          "words": [
-            {
-              "w": "funny",
+              "w": "tired",
               "pos": "adj.",
-              "zh": "滑稽的；好笑的"
+              "zh": "疲倦的；累的"
             },
             {
-              "w": "stand up",
+              "w": "than ever",
               "pos": "phr.",
-              "zh": "立起来；站起来"
+              "zh": "比以往任何时候都"
             },
             {
-              "w": "make sb. do",
-              "pos": "phr.",
-              "zh": "使某人做某事"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "With their patient help, I finally made some neat ones.",
-          "zh": "在他们耐心的帮助下，我终于包出了几个整整齐齐的饺子。",
-          "words": [
-            {
-              "w": "patient",
-              "pos": "adj.",
-              "zh": "耐心的"
-            },
-            {
-              "w": "finally",
+              "w": "together",
               "pos": "adv.",
-              "zh": "终于"
-            },
-            {
-              "w": "neat",
-              "pos": "adj.",
-              "zh": "整齐的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "When we sat around the table enjoying the hot dumplings, I felt deeply loved.",
-          "zh": "当我们围坐在桌旁享用热腾腾的饺子时，我深深地感受到了被爱。",
-          "words": [
-            {
-              "w": "sit around",
-              "pos": "phr.",
-              "zh": "围坐"
-            },
-            {
-              "w": "enjoy",
-              "pos": "v.",
-              "zh": "享用；享受"
-            },
-            {
-              "w": "deeply",
-              "pos": "adv.",
-              "zh": "深深地"
+              "zh": "一起"
             }
           ]
         },
         {
           "para": 4,
-          "en": "That simple night taught me the true meaning of home: it is not just a house, but a warm harbor filled with love, laughter, and support.",
-          "zh": "那个简单的夜晚让我懂得了家的真谛：家不只是一座房子，更是一个充满爱、欢笑和支持的温暖港湾。",
+          "en": "This memory taught me the true meaning of home: it is not just a house, but a place where we share work and joy with the people we love.",
+          "zh": "这段回忆让我懂得了家的真谛：家不只是一座房子，更是一个我们和所爱的人一起分担劳动、分享快乐的地方。",
           "words": [
             {
-              "w": "meaning",
-              "pos": "n.",
-              "zh": "意义"
+              "w": "teach",
+              "pos": "v.",
+              "zh": "使懂得；教（过去式 taught）"
             },
             {
-              "w": "not just ... but ...",
+              "w": "true meaning",
               "pos": "phr.",
-              "zh": "不仅仅是……而是……"
+              "zh": "真正的意义；真谛"
             },
             {
-              "w": "harbor",
-              "pos": "n.",
-              "zh": "港湾；港口"
-            },
-            {
-              "w": "be filled with",
+              "w": "not just … but …",
               "pos": "phr.",
-              "zh": "充满"
+              "zh": "不只是……而是……"
             },
             {
-              "w": "laughter",
-              "pos": "n.",
-              "zh": "笑声"
+              "w": "share",
+              "pos": "v.",
+              "zh": "分担；分享"
             },
             {
-              "w": "support",
+              "w": "joy",
               "pos": "n.",
-              "zh": "支持"
+              "zh": "快乐；喜悦"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "记叙文 · 校刊征文（家庭往事 + 感受 + 感悟）：本质是“讲一件温暖的小事，说出当时的感受，再由这件事想到家的意义”",
+          "audience": "学校英文校刊的读者——老师和同学们；征文主题是 A Sweet Family Memory，所以选材要“温暖、甜蜜”",
+          "person": "第一人称（I / we），讲的是自己家的事；爸爸妈妈用 Dad / Mum 称呼，不写真实姓名",
+          "tense": "讲往事用一般过去时（cleaned, washed, swept, played, sang, looked, felt），正在干活的背景用过去进行时（were working）；开头 My sweetest family memory is … 和结尾谈“家是什么”用一般现在时，因为回忆和道理都是现在仍然成立的",
+          "wordLimit": "词数 80—100。题目没有说标题是否计入，本文按最严格的算法连标题一起数：全文 95 词（不含标题 91 词），两种算法都在要求之内",
+          "limit": [
+            80,
+            100
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "分享一段属于你的温暖家庭往事",
+              "quote": [
+                "My sweetest family memory is the big clean-up before last Spring Festival.",
+                "That day, Dad cleaned the windows, Mum washed the curtains, and I swept the floor.",
+                "While we were working, Dad played our favourite songs, and we sang along.",
+                "By evening, our home looked clean and bright."
+              ]
+            },
+            {
+              "point": "谈谈你的感受",
+              "quote": "I was tired, but I felt happier than ever because we did it together."
+            },
+            {
+              "point": "你对家的真谛的理解",
+              "quote": "This memory taught me the true meaning of home: it is not just a house, but a place where we share work and joy with the people we love."
+            }
+          ],
+          "notes": [
+            "三个要点缺一不可：往事、感受、对家的真谛的理解。很多同学把故事写得很长，最后一句 I love my family. 草草收尾——“感受”和“理解”都没写清楚，会被判要点不全。",
+            "选材要小而具体：题目举的例子是“一起分担家务、一起外出旅行、一起装饰新家、一起共度佳节”。本文选“春节前全家大扫除”，正好同时用上了“分担家务”和“共度佳节”，又和八上 Unit 2 Home Sweet Home 的家务话题一致，词汇都是学过的。",
+            "词数 80—100，篇幅很紧：故事最多四五句，每句都要有用。本文按“一句点题 + 四句故事和感受 + 一句感悟”来分配。",
+            "文中不能出现学校、姓名等真实信息：家人用 Dad、Mum 称呼即可。",
+            "题目里“家是心灵的港湾”“家的真谛”是在提示你最后一段要升华，用 the true meaning of home 直接回应，读者一看就知道这是第三个要点。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头点题（1 句）",
+            "content": "用一句话说清“我最甜蜜的家庭回忆是什么”：去年春节前的大扫除。",
+            "purpose": "开门见山，紧扣征文主题 A Sweet Family Memory；sweetest 直接呼应标题里的 Sweet。"
+          },
+          {
+            "part": "第 2 段 · 讲往事 + 感受（4 句，约 50 词）",
+            "content": "分工干活（爸爸擦窗、妈妈洗窗帘、我扫地）→ 边干活边唱歌的温馨细节 → 结果：家变得干净明亮 → 感受：累，但比任何时候都快乐，因为是一起完成的。",
+            "purpose": "完成要点 1 和要点 2。故事按时间顺序推进；“一起唱歌”的细节让故事有画面、有温度；感受句紧跟在结果后面，水到渠成。"
+          },
+          {
+            "part": "第 3 段 · 对家的理解（1 句，约 30 词）",
+            "content": "This memory taught me the true meaning of home: 家不只是房子，而是和所爱的人一起分担劳动、分享快乐的地方。",
+            "purpose": "完成要点 3。share work and joy 正好对应故事里的“一起干活、一起唱歌”，感悟从故事里自然得出，不是空喊口号。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头一句点题：我最甜蜜的家庭回忆是什么",
+            "detail": "征文主题是 A Sweet Family Memory，开头就用最高级 sweetest 接住标题：My sweetest family memory is the big clean-up before last Spring Festival.（我最甜蜜的家庭回忆是去年春节前的那次大扫除。）clean-up 是名词“大扫除”，中间有连字符；动词短语是 clean up（不加连字符）。last Spring Festival 表示“去年春节”，前面不加 the。这一句只交代“是哪件事”，细节留给下一段。",
+            "write": "My sweetest family memory is the big clean-up before last Spring Festival.",
+            "why": "一句话点明事件和时间，切题、干脆；最高级 sweetest 与标题呼应，阅卷老师第一眼就知道“没跑题”。"
+          },
+          {
+            "title": "写分工：一句话写出三个人各做了什么",
+            "detail": "故事从“那天”开始，全部用一般过去时。大扫除的画面就是一家人分工合作，所以把三个人的动作并列在一句里：Dad cleaned the windows, Mum washed the curtains, and I swept the floor.——三个分句结构相同（谁 + 做了什么），最后一个前面加 and。sweep 的过去式是不规则的 swept，不能写成 sweeped。这一句同时体现了“一起分担家务”。",
+            "write": "That day, Dad cleaned the windows, Mum washed the curtains, and I swept the floor.",
+            "why": "并列结构一句写出“全家齐上阵”的画面，紧凑又清楚；用的都是八上 Unit 2 学过的家务短语。"
+          },
+          {
+            "title": "加一个温馨的小细节：边干活边唱歌",
+            "detail": "只写干活会像流水账，要加一个让人“看得见、听得见”的细节，故事才“甜”。用 while 引导时间状语从句：While we were working, …（我们正在干活的时候），从句用过去进行时表示“正在进行的背景”，主句 Dad played our favourite songs, and we sang along 用一般过去时表示“这时发生的事”。sing along 是“跟着唱”，sang 是 sing 的过去式。",
+            "write": "While we were working, Dad played our favourite songs, and we sang along.",
+            "why": "这个细节把“干家务”变成了“全家人的快乐时光”，正好扣住 sweet；while + 过去进行时是八年级的重点语法，用得自然。"
+          },
+          {
+            "title": "写结果和感受：家变亮了，我很累却很快乐",
+            "detail": "先用一句写劳动的结果：By evening, our home looked clean and bright.（到傍晚，家里又干净又明亮）——look 在这里是系动词“看起来”，后面接形容词 clean and bright。紧接着写第二个要点“感受”：I was tired, but I felt happier than ever because we did it together.——用 but 形成“累”和“快乐”的对比；happier than ever 是比较级 + than ever，意思是“比以往任何时候都快乐”；because 从句说明快乐的原因是“一起完成”，为下一段的感悟埋下伏笔。",
+            "write": [
+              "By evening, our home looked clean and bright.",
+              "I was tired, but I felt happier than ever because we did it together."
+            ],
+            "why": "感受写得具体：有对比（tired / happier）、有程度（than ever）、有原因（because we did it together），不是一句空洞的 I was happy.。"
+          },
+          {
+            "title": "升华：由这件事说出对“家的真谛”的理解",
+            "detail": "第三个要点要单独成段。用 This memory taught me the true meaning of home 直接回应题目里的“家的真谛”，冒号后面解释它是什么：it is not just a house, but a place where …（家不只是一座房子，而是一个……的地方）。where 引导定语从句修饰 place，where 在从句里作地点状语，不能换成 which；the people we love 是省略了关系词的定语从句（所爱的人）。share work and joy 对应故事里的“一起干活、一起唱歌”。",
+            "write": "This memory taught me the true meaning of home: it is not just a house, but a place where we share work and joy with the people we love.",
+            "why": "感悟紧扣故事：故事讲的是“一起劳动、一起快乐”，结论就落在“家是和所爱的人分担劳动、分享快乐的地方”，前后呼应，水到渠成。"
+          },
+          {
+            "title": "全文自查：三要点、时态、词数、真实信息",
+            "detail": "交卷前逐项检查：① 三个要点是否各有对应句——往事（第 1、2 段）、感受（I was tired, but I felt happier than ever …）、对家的理解（This memory taught me the true meaning of home …）；② 讲往事的句子是否都用了过去时（cleaned, washed, swept, were working, played, sang, looked, was, felt, did），不规则动词 swept、sang、felt、taught 拼对；③ 词数：全文 95 词（含标题），在 80—100 之间；④ 没有出现真实姓名和校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数合规；最后一步把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇准确、丰富；上下文连贯；完全达到写作目的。本文三个要点各有明确的对应句，语言无错误，结构清楚，逐条对照如下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "往事（春节前全家大扫除：分工、唱歌、家变亮）→ 感受（I was tired, but I felt happier than ever because we did it together.）→ 对家的真谛的理解（it is not just a house, but a place where we share work and joy with the people we love），三个要点一个不少。选材“分担家务 + 共度佳节”正是题目举的例子，温暖、具体，紧扣 Sweet 这个主题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "没有语法和拼写错误，不规则过去式 swept、sang、felt、taught 全部正确。八年级的重点结构用得自然：while + 过去进行时（While we were working）、系动词 look + 形容词（looked clean and bright）、比较级 happier than ever、because 原因状语从句、not just … but …、where 引导的定语从句和省略关系词的定语从句（the people we love）。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：点题 → 叙事和感受 → 感悟。叙事按时间推进（That day → While we were working → By evening），感受句里的 because we did it together 引出最后一段的 share work and joy，前后环环相扣。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "征文用第一人称，语气真诚温暖；标题与征文主题一致；家人用 Dad、Mum 称呼，没有出现真实信息。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 95 词（含标题；不含标题 91 词），符合 80—100 词的要求。篇幅虽短，但每一句都在完成要点，没有凑字的空话。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "That day, Dad cleans the windows and I sweep the floor.",
+            "right": "That day, Dad cleaned the windows, … and I swept the floor.",
+            "why": "讲过去发生的事要用一般过去时，全段统一；sweep 的过去式是不规则的 swept，不是 sweeped。"
+          },
+          {
+            "wrong": "When we working, Dad played music.",
+            "right": "While we were working, Dad played our favourite songs.",
+            "why": "表示“正在做某事的时候”，从句用过去进行时 were working，be 动词不能漏。"
+          },
+          {
+            "wrong": "I felt more happier than before.",
+            "right": "I felt happier than ever.",
+            "why": "happy 的比较级是 happier，前面不能再加 more；than ever 表示“比以往任何时候都”。"
+          },
+          {
+            "wrong": "Home is a place which we share work and joy.",
+            "right": "Home is a place where we share work and joy.",
+            "why": "从句 we share work and joy 不缺主语和宾语，缺的是地点状语，所以用关系副词 where（= in which），不能用 which。"
+          },
+          {
+            "wrong": "故事写了 80 多词，最后只用 I love my family. 结尾",
+            "right": "单独写出感受（I felt happier than ever because …）和对家的理解（the true meaning of home: …）",
+            "why": "题目有三个要点，“感受”和“对家的真谛的理解”缺一个就是要点不全，会被降档。"
+          },
+          {
+            "wrong": "My father Wang Jun and I … / I'm from Quanjing Middle School.",
+            "right": "Dad and I … / 不提校名",
+            "why": "题目明确要求文中不能出现学校、姓名等真实信息，用 Dad、Mum 称呼家人即可。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "memory",
+            "pos": "n.",
+            "zh": "回忆；记忆",
+            "note": "复数 memories；bring back memories 唤起回忆",
+            "inEssay": "My sweetest family memory",
+            "inEssayZh": "我最甜蜜的家庭回忆"
+          },
+          {
+            "w": "clean-up",
+            "pos": "n.",
+            "zh": "大扫除；清扫",
+            "note": "动词短语是 clean up（无连字符）",
+            "inEssay": "the big clean-up before last Spring Festival",
+            "inEssayZh": "去年春节前的那次大扫除"
+          },
+          {
+            "w": "clean the windows",
+            "pos": "phr.",
+            "zh": "擦窗户",
+            "inEssay": "Dad cleaned the windows",
+            "inEssayZh": "爸爸擦窗户"
+          },
+          {
+            "w": "curtain",
+            "pos": "n.",
+            "zh": "窗帘",
+            "inEssay": "Mum washed the curtains",
+            "inEssayZh": "妈妈洗窗帘"
+          },
+          {
+            "w": "sweep the floor",
+            "pos": "phr.",
+            "zh": "扫地",
+            "note": "sweep 过去式 swept",
+            "inEssay": "I swept the floor",
+            "inEssayZh": "我扫地"
+          },
+          {
+            "w": "while",
+            "pos": "conj.",
+            "zh": "当……的时候（常接进行时）",
+            "inEssay": "While we were working",
+            "inEssayZh": "我们干活的时候"
+          },
+          {
+            "w": "sing along",
+            "pos": "phr.",
+            "zh": "跟着唱",
+            "note": "sing 过去式 sang",
+            "inEssay": "we sang along",
+            "inEssayZh": "我们跟着一起唱"
+          },
+          {
+            "w": "by evening",
+            "pos": "phr.",
+            "zh": "到傍晚时",
+            "inEssay": "By evening, our home looked clean and bright.",
+            "inEssayZh": "到了傍晚，我们的家看起来又干净又明亮。"
+          },
+          {
+            "w": "look + adj.",
+            "pos": "phr.",
+            "zh": "看起来……",
+            "note": "look 作系动词，后接形容词",
+            "inEssay": "looked clean and bright",
+            "inEssayZh": "看起来又干净又明亮"
+          },
+          {
+            "w": "happier than ever",
+            "pos": "phr.",
+            "zh": "比以往任何时候都快乐",
+            "note": "比较级 + than ever",
+            "inEssay": "I felt happier than ever",
+            "inEssayZh": "我感到从未有过的快乐"
+          },
+          {
+            "w": "together",
+            "pos": "adv.",
+            "zh": "一起；共同",
+            "inEssay": "because we did it together",
+            "inEssayZh": "因为这是我们一起完成的"
+          },
+          {
+            "w": "teach sb. sth.",
+            "pos": "phr.",
+            "zh": "使某人懂得某事；教某人某事",
+            "note": "过去式 taught",
+            "inEssay": "This memory taught me the true meaning of home",
+            "inEssayZh": "这段回忆让我懂得了家的真谛"
+          },
+          {
+            "w": "the true meaning of …",
+            "pos": "phr.",
+            "zh": "……的真正意义；真谛",
+            "inEssay": "the true meaning of home",
+            "inEssayZh": "家的真谛"
+          },
+          {
+            "w": "not just … but …",
+            "pos": "phr.",
+            "zh": "不只是……而是……",
+            "inEssay": "it is not just a house, but a place",
+            "inEssayZh": "家不只是一座房子，更是一个地方"
+          },
+          {
+            "w": "share … with sb.",
+            "pos": "phr.",
+            "zh": "和某人分担 / 分享……",
+            "inEssay": "share work and joy with the people we love",
+            "inEssayZh": "和所爱的人一起分担劳动、分享快乐"
+          },
+          {
+            "w": "joy",
+            "pos": "n.",
+            "zh": "快乐；喜悦",
+            "inEssay": "work and joy",
+            "inEssayZh": "劳动和快乐"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "My sweetest family memory is the big clean-up before last Spring Festival.",
+            "zh": "我最甜蜜的家庭回忆，是去年春节前的那次大扫除。",
+            "pattern": "My + 最高级 + memory is …",
+            "note": "记叙文开头一句点题，最高级呼应题目。迁移：My happiest memory is the trip to Mount Tai with my grandparents."
+          },
+          {
+            "en": "While we were working, Dad played our favourite songs, and we sang along.",
+            "zh": "我们干活的时候，爸爸播放了我们最喜欢的歌，我们就跟着一起唱。",
+            "pattern": "While + 主语 + was / were doing …, 主句（一般过去时）",
+            "note": "用过去进行时写“正在进行的背景”，主句写“这时发生的事”，最适合加生动细节。迁移：While I was reading, my little brother fell asleep beside me."
+          },
+          {
+            "en": "I was tired, but I felt happier than ever because we did it together.",
+            "zh": "我虽然很累，却感到从未有过的快乐，因为这是我们一起完成的。",
+            "pattern": "I was …, but I felt + 比较级 + than ever because …",
+            "note": "对比 + 程度 + 原因，把感受写得具体。迁移：I was nervous, but I felt prouder than ever because I didn't give up."
+          },
+          {
+            "en": "This memory taught me the true meaning of home: it is not just a house, but a place where we share work and joy with the people we love.",
+            "zh": "这段回忆让我懂得了家的真谛：家不只是一座房子，更是一个我们和所爱的人一起分担劳动、分享快乐的地方。",
+            "pattern": "… taught me the true meaning of A: it is not just …, but a place where …",
+            "note": "由事到理的升华句，冒号后面下定义。迁移：The trip taught me the true meaning of friendship: it is not just playing together, but helping each other in hard times."
+          }
+        ],
+        "officialNote": "原参考范文（包饺子）全文 115 词（不含标题 111 词），超出 80—100 词的要求。本范文改写为“春节前全家大扫除”的故事，全文 95 词，按“往事—感受—对家的理解”三个要点各写出明确的对应句。",
+        "wordCount": "全文 95 词"
+      }
     }
   ]
 });
