@@ -513,6 +513,16 @@
     return v;
   }
 
+  function getDistrictList(item) {
+    if (item && Array.isArray(item.districts) && item.districts.length) {
+      return item.districts.map(normDistrict).filter(Boolean);
+    }
+    const raw = String((item && item.district) || "").trim();
+    if (!raw) return [];
+    const parts = raw.split(/[\/、&＆·，,]+/).map(normDistrict).filter(Boolean);
+    return parts.length ? parts : [normDistrict(raw)];
+  }
+
   function getPaperCategory(p) {
     const comb = `${p.title || ""} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
     if (/一模|二模|三模|中考|模拟|学业水平|适应/.test(comb)) return "mock";
@@ -590,8 +600,9 @@
       subjCnt[s] = (subjCnt[s] || 0) + 1;
       const g = normGrade(p.grade);
       gradeCnt[g] = (gradeCnt[g] || 0) + 1;
-      const d = normDistrict(p.district);
-      distCnt[d] = (distCnt[d] || 0) + 1;
+      getDistrictList(p).forEach((d) => {
+        distCnt[d] = (distCnt[d] || 0) + 1;
+      });
     });
 
     document.querySelectorAll("[data-cat-cnt]").forEach((node) => {
@@ -706,7 +717,7 @@
           return false;
         }
       }
-      if (state.pDistrict !== "all" && normDistrict(p.district) !== state.pDistrict) return false;
+      if (state.pDistrict !== "all" && !getDistrictList(p).includes(state.pDistrict)) return false;
       if (state.search.trim()) {
         const rawKw = state.search.trim().toLowerCase()
           .replace(/7年级/g, "七年级").replace(/8年级/g, "八年级").replace(/9年级/g, "九年级")
@@ -717,7 +728,8 @@
         const tagsText = Array.isArray(p.tags) ? p.tags.join(" ") : "";
         const baseInfo = `${p.title} ${p.shortTitle} ${p.schoolYear || ""} ${p.sourceOrg || ""} ${p.examDate || ""} ${p.examType || ""} ${p.grade} ${p.term} ${p.subject} ${p.district} ${p.year} ${p.summary} ${tagsText}`;
         // 自动补充常用简称别名（七上/七下/八上/八下/九上/九下/初一/初二/初三 + 去“区/县”简写 + 年月短格式），确保模糊/精准搜索 100% 命中
-        const distShort = String(p.district || "").replace(/[区县]$/, "");
+        const distShorts = getDistrictList(p).map((d) => d.replace(/[区县]$/, ""));
+        const distShort = distShorts[0] || "";
         const isLower = /[七八九]下|下学期|下册|（下）|\(下\)|(?:20)?2[456]\.0?[3456]|[3456]月|一模|二模|三模|中考|适应/.test(baseInfo);
         const isUpper = !isLower && /[七八九]上|上学期|上册|（上）|\(上\)|(?:20)?2[456]\.(0?9|10|11|12|0?1)|(9|10|11|12|1)月|期中|期末/.test(baseInfo);
         const gShort = p.grade === "七年级" ? "七" : p.grade === "八年级" ? "八" : p.grade === "九年级" ? "九" : p.grade;
@@ -737,16 +749,16 @@
           dateAliases.push(`${String(p.year).slice(-2)}年`);
         }
         const alias = [
-          distShort,
+          ...distShorts,
           cShort,
           semTag ? `${gShort}${semTag}` : "",
           semTag ? `${cShort}${semTag}` : "",
           semTag ? `${p.grade}${semTag}` : "",
-          semTag ? `${distShort}${gShort}${semTag}` : "",
-          `${distShort}${p.grade}`,
-          `${distShort}${p.subject}`,
+          ...distShorts.map((ds) => (semTag ? `${ds}${gShort}${semTag}` : "")),
+          ...distShorts.map((ds) => `${ds}${p.grade}`),
+          ...distShorts.map((ds) => `${ds}${p.subject}`),
           semTag ? `${gShort}${semTag}${p.subject}` : "",
-          `${p.year}${distShort}${gShort}${semTag}${p.subject}`,
+          ...distShorts.map((ds) => `${p.year}${ds}${gShort}${semTag}${p.subject}`),
           ...dateAliases
         ].filter(Boolean).join(" ");
         const hay = `${baseInfo} ${alias} ${secText}`.toLowerCase();
@@ -957,7 +969,7 @@
       if (state.qGrade !== "all" && q.grade !== state.qGrade) return false;
       if (state.qSubject !== "all" && q.subject !== state.qSubject) return false;
       if (state.qYear !== "all" && String(q.year) !== state.qYear) return false;
-      if (state.qDistrict !== "all" && q.district !== state.qDistrict) return false;
+      if (state.qDistrict !== "all" && !getDistrictList(q).includes(state.qDistrict)) return false;
       if (state.qDifficulty !== "all" && q.difficulty !== state.qDifficulty) return false;
       if (state.search.trim()) {
         const kw = state.search.trim().toLowerCase();

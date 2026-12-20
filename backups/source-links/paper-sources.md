@@ -292,3 +292,7 @@
 | 285 | `jn-9-phy-b-huaiyin-ym2-2025` | 物理 | 九年级 | 槐荫区 | 2025年5月济南市槐荫区九年级物理二模真题卷（槐荫&莱芜联考） | https://v.douyin.com/EY7N64vdf8Q/ (https://www.douyin.com/note/7503054508856905020) |
 | 286 | `jn-9-phy-b-tianqiao-ym2-2025` | 物理 | 九年级 | 天桥区 | 2025年5月济南市天桥区九年级物理二模真题卷 | https://v.douyin.com/YxSLkaBG_Xs/ (https://www.douyin.com/note/7504928900167355708) |
 | 287 | `jn-9-phy-b-licheng-ym2-2025` | 物理 | 九年级 | 历城区 | 2025年5月济南市历城区九年级物理二模真题卷 | https://v.douyin.com/UNBgCtRj3J8/ (https://www.douyin.com/note/7506679236402859323) |
+| 288 | `jn-9-phy-a-zhangqiu-fin-2026` | 物理 | 九年级 | 章丘区 | 2026年1月济南市章丘区九年级（上）期末物理真题卷（2025-2026学年） | https://v.douyin.com/AYPKMnE88V4/ (https://www.douyin.com/note/7720997626229213375) |
+| 289 | `jn-8-phy-a-tianqiao-mid-2025` | 物理 | 八年级 | 天桥区 | 2025年11月济南市天桥区八年级（上）期中物理真题卷（2025-2026学年） | https://v.douyin.com/dK_ZEkI4zII/ (https://www.douyin.com/note/7699694177919061248) |
+| 290 | `jn-8-phy-a-tianqiao-mid-2026` | 物理 | 八年级 | 天桥区 | 2026年11月济南市天桥区八年级（上）期中物理真题卷（2026-2027学年） | https://www.xiaohongshu.com/discovery/item/6ae9c771000000001e0167cd ｜ 2K 辅源：https://v.douyin.com/cQw47RbNOFg/ |
+| 291 | `jn-8-phy-b-zhangqiu-fin-2026` | 物理 | 八年级 | 章丘区 | 2026年6月济南市章丘区八年级（下）期末物理真题卷（2025-2026学年） | https://www.xiaohongshu.com/discovery/item/6a4664de0000000007010523 |

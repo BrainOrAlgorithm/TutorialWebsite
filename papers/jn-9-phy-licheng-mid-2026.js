@@ -1,8 +1,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   id: "jn-9-phy-licheng-mid-2026",
-  title: "2026年11月济南市历城区九年级上学期期中物理真题（含官方答案）",
-  shortTitle: "26.11历城九上期中物理",
+  title: "2026年11月济南市天桥区·历城区九年级上学期期中物理真题（含官方答案）",
+  shortTitle: "26.11天桥/历城九上期中物理",
   stage: "zhongkao",
   stageLabel: "济南中考 · 初中",
   grade: "九年级",
@@ -10,14 +10,15 @@ window.JINAN_PAPERS.push({
   subject: "物理",
   year: "2026",
   schoolYear: "2026—2027学年度第一学期（2026.11）",
-  district: "历城区",
-  sourceOrg: "济南市历城区教研室（九年级物理期中统考）",
-  examDate: "2026年11月 · 历城区九年级第一学期期中质量检测",
-  examType: "期中统考",
+  district: "天桥区/历城区",
+  districts: ["天桥区", "历城区"],
+  sourceOrg: "济南市天桥区·历城区教研室（九年级物理期中联考）",
+  examDate: "2026年11月 · 天桥区/历城区九年级第一学期期中质量检测",
+  examType: "期中联考统考",
   totalScore: 100,
   duration: 60,
   examTime: "60 分钟（满分 100 分）",
-  summary: "完整收录《2026—2027学年度第一学期济南市历城区九年级物理期中质量检测》全卷 26 题（单选10题 + 多选5题 + 填空作图计算与实验探究11题，满分100分，60分钟），含 22 幅 1:1 超清原卷配图与官方规范评分意见逐题精析。",
+  summary: "完整收录《2026—2027学年度第一学期济南市天桥区、历城区九年级物理期中联考质量检测》全卷 26 题（两区共用统考卷；单选10题 + 多选5题 + 填空作图计算与实验探究11题，满分100分，60分钟），含 22 幅 1:1 超清原卷配图与官方规范评分意见逐题精析。",
   sections: [
     {
       id: "sec-single",

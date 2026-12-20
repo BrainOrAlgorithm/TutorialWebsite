@@ -551,3 +551,9 @@
 - **#285 2025.5 槐荫区（&莱芜）九下物理二模（6页全卷+2页官方答案+26幅超清图）**：https://v.douyin.com/EY7N64vdf8Q/ (https://www.douyin.com/note/7503054508856905020)
 - **#286 2025.5 天桥区九下物理二模（8页全彩原卷+3页官方答案+28幅全彩图）**：https://v.douyin.com/YxSLkaBG_Xs/ (https://www.douyin.com/note/7504928900167355708)
 - **#287 2025.5 历城区九下物理二模（8页全卷+35幅超清图+逐题独立精析）**：https://v.douyin.com/UNBgCtRj3J8/ (https://www.douyin.com/note/7506679236402859323)
+### Batch 9 2026 全学年物理七区全满贯收官归档（#288–#291 + 天桥/历城九上期中双区联考标注）
+- **#288 2026.1 章丘区九上期末物理（达成2026.1九上期末物理7/7全满贯，27页全卷+24幅无手写超清图）**：https://v.douyin.com/AYPKMnE88V4/ (https://www.douyin.com/note/7720997626229213375)
+- **#289 2025.11 天桥区八上期中物理（2025-2026学年，4K 8页全彩无水印原卷+26幅超清图）**：https://v.douyin.com/dK_ZEkI4zII/ (https://www.douyin.com/note/7699694177919061248)
+- **#290 2026.11 天桥区八上期中物理（达成2026.11八上期中物理7/7全满贯，双源去水印26幅超清图+官方红字答案）**：https://www.xiaohongshu.com/discovery/item/6ae9c771000000001e0167cd ｜ 2K辅源：https://v.douyin.com/cQw47RbNOFg/ (https://www.douyin.com/note/7703832000596263142)
+- **#291 2026.6 章丘区八下期末物理（达成2026.6八下期末物理7/7全满贯，8页纯白原卷+39幅超清图）**：https://www.xiaohongshu.com/discovery/item/6a4664de0000000007010523
+- **双区联考升级**：jn-9-phy-licheng-mid-2026 更新为 **天桥区/历城区** 九上期中物理联考共用卷（达成 2026.11 九上期中物理 7/7 全满贯）；pp.js 升级支持多区联合筛选与搜索。

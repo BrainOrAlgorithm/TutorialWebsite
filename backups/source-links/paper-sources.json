@@ -1948,8 +1948,8 @@
         "year":  "2026",
         "grade":  "九年级",
         "subject":  "物理",
-        "district":  "历城区",
-        "title":  "2026年11月济南市历城区九年级上学期期中物理真题（含官方答案）",
+        "district":  "天桥区/历城区",
+        "title":  "2026年11月济南市天桥区·历城区九年级上学期期中物理真题（含官方答案）",
         "sources":  [
                         "https://xhslink.com/o/1pzOjHihLYM"
                     ],
@@ -3970,7 +3970,7 @@
         "title":  "2025年5月济南市槐荫区九年级物理二模真题卷（槐荫\u0026莱芜联考）",
         "subject":  "物理",
         "grade":  "九年级",
-        "district":  "槐荫区",
+        "district":  "槐荫区/莱芜区",
         "sourceType":  "douyin",
         "sourceUrls":  [
                            "https://v.douyin.com/EY7N64vdf8Q/",
@@ -4003,6 +4003,62 @@
         "sourceUrls":  [
                            "https://v.douyin.com/UNBgCtRj3J8/",
                            "https://www.douyin.com/note/7506679236402859323"
+                       ]
+    },
+    {
+        "index":  288,
+        "id":  "jn-9-phy-a-zhangqiu-fin-2026",
+        "file":  "papers/jn-9-phy-a-zhangqiu-fin-2026.js",
+        "title":  "2026年1月济南市章丘区九年级（上）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/AYPKMnE88V4/",
+                           "https://www.douyin.com/note/7720997626229213375"
+                       ]
+    },
+    {
+        "index":  289,
+        "id":  "jn-8-phy-a-tianqiao-mid-2025",
+        "file":  "papers/jn-8-phy-a-tianqiao-mid-2025.js",
+        "title":  "2025年11月济南市天桥区八年级（上）期中物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/dK_ZEkI4zII/",
+                           "https://www.douyin.com/note/7699694177919061248"
+                       ]
+    },
+    {
+        "index":  290,
+        "id":  "jn-8-phy-a-tianqiao-mid-2026",
+        "file":  "papers/jn-8-phy-a-tianqiao-mid-2026.js",
+        "title":  "2026年11月济南市天桥区八年级（上）期中物理真题卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "sourceType":  "xiaohongshu+douyin",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6ae9c771000000001e0167cd",
+                           "https://v.douyin.com/cQw47RbNOFg/",
+                           "https://www.douyin.com/note/7703832000596263142"
+                       ]
+    },
+    {
+        "index":  291,
+        "id":  "jn-8-phy-b-zhangqiu-fin-2026",
+        "file":  "papers/jn-8-phy-b-zhangqiu-fin-2026.js",
+        "title":  "2026年6月济南市章丘区八年级（下）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "章丘区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a4664de0000000007010523"
                        ]
     }
 ]
