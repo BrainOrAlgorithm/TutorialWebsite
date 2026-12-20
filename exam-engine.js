@@ -106,6 +106,125 @@
     return safe.replace(/\n/g, "<br>");
   }
 
+  // ==================== 数学逐题精解：KaTeX 公式 + 知识点 + 分步讲解 + 彩色辅助线图 ====================
+  // 文本中的 $…$ / $$…$$ 先输出为占位 <span class="mx">，插入页面后由 typesetMath 按需加载 KaTeX 排版。
+  function renderMathText(str) {
+    const s = String(str == null ? "" : str);
+    return s.split(/(\$\$[\s\S]+?\$\$|\$[^$]+?\$)/).map((part) => {
+      if (/^\$\$[\s\S]+\$\$$/.test(part)) {
+        const tex = part.slice(2, -2);
+        return `<span class="mx mx-display" data-tex="${escapeHTML(tex)}">${escapeHTML(tex)}</span>`;
+      }
+      if (/^\$[^$]+\$$/.test(part)) {
+        const tex = part.slice(1, -1);
+        return `<span class="mx" data-tex="${escapeHTML(tex)}">${escapeHTML(tex)}</span>`;
+      }
+      return escapeHTML(part).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
+    }).join("");
+  }
+
+  const KATEX_MACROS = { "\\cong": "\\mathrel{\\text{≌}}", "\\sim": "\\mathrel{\\backsim}" };
+  let katexLoading = null;
+  function loadKatex() {
+    if (window.katex) return Promise.resolve();
+    if (katexLoading) return katexLoading;
+    katexLoading = new Promise((resolve, reject) => {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = "vendor/katex/katex.min.css?v=0.16.47";
+      document.head.appendChild(link);
+      const sc = document.createElement("script");
+      sc.src = "vendor/katex/katex.min.js?v=0.16.47";
+      sc.onload = () => resolve();
+      sc.onerror = () => { katexLoading = null; reject(new Error("katex load failed")); };
+      document.head.appendChild(sc);
+    });
+    return katexLoading;
+  }
+  function typesetMath(root) {
+    const els = (root || document).querySelectorAll(".mx:not(.mx-done)");
+    if (!els.length) return;
+    loadKatex().then(() => {
+      els.forEach((el) => {
+        if (el.classList.contains("mx-done")) return;
+        try {
+          window.katex.render(el.getAttribute("data-tex") || "", el, {
+            throwOnError: false, strict: "ignore", displayMode: el.classList.contains("mx-display"), macros: { ...KATEX_MACROS }
+          });
+        } catch (e) { /* 保留原始文本 */ }
+        el.classList.add("mx-done");
+      });
+    }).catch(() => {});
+  }
+  let mxFrame = 0;
+  function scheduleTypeset() {
+    if (mxFrame) return;
+    mxFrame = requestAnimationFrame(() => { mxFrame = 0; typesetMath(document); });
+  }
+  if (typeof MutationObserver !== "undefined") {
+    new MutationObserver((muts) => {
+      for (const m of muts) {
+        for (const n of m.addedNodes) {
+          if (n.nodeType === 1 && ((n.classList && n.classList.contains("mx")) || (n.querySelector && n.querySelector(".mx:not(.mx-done)")))) {
+            scheduleTypeset();
+            return;
+          }
+        }
+      }
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+
+  function sanitizeSolutionSvg(svg) {
+    return String(svg || "")
+      .replace(/<script[\s\S]*?<\/script>/gi, "")
+      .replace(/<foreignObject[\s\S]*?<\/foreignObject>/gi, "")
+      .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi, "");
+  }
+
+  function renderMathSolutionHTML(q) {
+    const s = q && q.solution;
+    if (!s) return "";
+    const T = renderMathText;
+    const list = (arr) => (Array.isArray(arr) ? arr : []).filter(Boolean);
+    const kn = list(s.knowledge).map((k) => `
+      <li class="ms-kn"><span class="ms-kn-name">${T(k.name)}</span><span class="ms-kn-body">${T(k.content)}</span></li>`).join("");
+    const figs = list(s.figures).map((f) => `
+      <figure class="ms-fig">
+        <div class="ms-fig-svg">${sanitizeSolutionSvg(f.svg)}</div>
+        ${list(f.legend).length ? `<ul class="ms-legend">${list(f.legend).map((l) => `
+          <li><span class="ms-swatch ms-sw-${escapeHTML(l.style || "dash")}" style="--c:${escapeHTML(/^#[0-9a-f]{3,8}$/i.test(l.color || "") ? l.color : "#e11d48")}"></span><span>${T(l.label)}</span></li>`).join("")}
+        </ul>` : ""}
+        ${f.caption ? `<figcaption class="ms-fig-cap">${T(f.caption)}</figcaption>` : ""}
+      </figure>`).join("");
+    const opts = list(s.options).map((o) => `
+      <li class="ms-opt ${o.correct ? "is-right" : "is-wrong"}">
+        <span class="ms-opt-key">${escapeHTML(o.key)}</span>
+        <span class="ms-opt-mark">${o.correct ? "✓ 正确" : "✗ 错误"}</span>
+        <span class="ms-opt-why">${T(o.reason)}</span>
+      </li>`).join("");
+    const steps = list(s.steps).map((st, i) => `
+      <li class="ms-step">
+        <div class="ms-step-head"><span class="ms-step-no">${i + 1}</span><span class="ms-step-title">${T(st.title)}</span></div>
+        <div class="ms-step-work">${list(st.work).map((w) => `<div class="ms-line">${T(w)}</div>`).join("")}</div>
+        ${st.why ? `<div class="ms-step-why"><span class="ms-why-tag">为什么</span><span>${T(st.why)}</span></div>` : ""}
+      </li>`).join("");
+    const bullets = (arr) => `<ul class="ms-list">${list(arr).map((x) => `<li>${T(x)}</li>`).join("")}</ul>`;
+    return `
+      <div class="math-sol">
+        ${s.stemIssue ? `<div class="ms-note ms-note-stem"><strong>题目说明：</strong>${T(s.stemIssue)}</div>` : ""}
+        ${s.answerCheck === "official_wrong" && s.answerNote ? `<div class="ms-note ms-note-ans"><strong>答案勘误：</strong>${T(s.answerNote)}</div>` : ""}
+        ${kn ? `<section class="ms-sec ms-sec-kn"><h5 class="ms-h"><span class="ms-h-ic">知</span>涉及知识点</h5><ol class="ms-kns">${kn}</ol></section>` : ""}
+        ${s.idea ? `<section class="ms-sec ms-sec-idea"><h5 class="ms-h"><span class="ms-h-ic">思</span>解题思路</h5><p class="ms-p">${T(s.idea)}</p></section>` : ""}
+        ${figs ? `<section class="ms-sec ms-sec-fig"><h5 class="ms-h"><span class="ms-h-ic">图</span>解题图（彩色为新添辅助线 / 标记）</h5>${figs}</section>` : ""}
+        ${opts ? `<section class="ms-sec ms-sec-opts"><h5 class="ms-h"><span class="ms-h-ic">判</span>逐项判断</h5><ul class="ms-opts">${opts}</ul></section>` : ""}
+        ${steps ? `<section class="ms-sec ms-sec-steps"><h5 class="ms-h"><span class="ms-h-ic">解</span>详细步骤</h5><ol class="ms-steps">${steps}</ol></section>` : ""}
+        ${s.check ? `<section class="ms-sec ms-sec-check"><h5 class="ms-h"><span class="ms-h-ic">验</span>检验</h5><p class="ms-p">${T(s.check)}</p></section>` : ""}
+        ${list(s.scoring).length ? `<section class="ms-sec ms-sec-score"><h5 class="ms-h"><span class="ms-h-ic">分</span>官方评分要点</h5>${bullets(s.scoring)}</section>` : ""}
+        ${list(s.pitfalls).length ? `<section class="ms-sec ms-sec-pit"><h5 class="ms-h"><span class="ms-h-ic">!</span>易错点</h5>${bullets(s.pitfalls)}</section>` : ""}
+        ${s.summary ? `<section class="ms-sec ms-sec-sum"><h5 class="ms-h"><span class="ms-h-ic">结</span>方法总结</h5><p class="ms-p">${T(s.summary)}</p></section>` : ""}
+      </div>`;
+  }
+
   function qKey(secId, num) {
     return `${secId}__${num}`;
   }
@@ -1278,6 +1397,17 @@
   }
 
   // “word 释义”式的讲义词条拆成英文与中文
+  // 发音（本站录音优先，qc-audio.js）
+  function sayWordHTML(w, pos) {
+    const A = window.QCAudio;
+    return A && A.wordUrl(w, pos) ? A.wordBtnHTML(w, pos, "say-chip") : "";
+  }
+  function saySentHTML(en) {
+    const A = window.QCAudio;
+    const pid = engineState.paper && engineState.paper.id;
+    return A && pid && A.sentenceUrl(en, pid) ? A.sentenceBtnHTML(en, pid, "say-tr") : "";
+  }
+
   function vbSplitVocab(str) {
     const t = String(str || "").trim();
     const m = t.match(/^(.*?)(?:\s+((?:n|v|vt|vi|adj|adv|prep|conj|pron|num|phr|art|int|aux)\.(?:\s*[&/]\s*(?:n|v|adj|adv)\.)?))?\s*([\u3000-\u9fff（(【].*)$/);
@@ -1298,11 +1428,11 @@
       <div class="tr-para">
         ${g.items.map((item) => {
           const words = Array.isArray(item.words) && item.words.length
-            ? `<div class="tr-words">${item.words.map((w) => `<span class="tr-word"><b>${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}${vbBtnHTML(sec, w.w, w.pos, w.zh, item.en, item.zh)}</span>`).join("")}</div>`
+            ? `<div class="tr-words">${item.words.map((w) => `<span class="tr-word"><b>${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}${sayWordHTML(w.w, w.pos)}${vbBtnHTML(sec, w.w, w.pos, w.zh, item.en, item.zh)}</span>`).join("")}</div>`
             : "";
           return `
             <div class="tr-sent${item.heading ? " tr-heading" : ""}">
-              <div class="tr-en">${renderTransEnglish(item.en)}</div>
+              <div class="tr-en">${renderTransEnglish(item.en)}${saySentHTML(item.en)}</div>
               ${item.zh ? `<div class="tr-zh">${escapeHTML(item.zh)}</div>` : ""}
               ${words}
             </div>`;
@@ -1614,7 +1744,9 @@
               <span class="q-ans-label">${listenOnly ? "原卷答案" : "参考答案"}</span>
               ${res.pending
                 ? `<span class="q-ans-val q-ans-pending">⏳ 官方答案待补录</span>`
-                : `<span class="q-ans-val">${formatDisplayAnswer(q.answer)}</span>`}
+                : (q.solution && q.solution.answer
+                  ? `<span class="q-ans-val q-ans-math">${renderMathText(q.solution.answer)}</span>`
+                  : `<span class="q-ans-val">${formatDisplayAnswer(q.answer)}</span>`)}
               ${secGraded && !res.correct && !res.pending && q.mode !== "draw" ? `<span class="q-wrongbook-chip">已自动收录至错题本</span>` : ""}
             </div>
             ${res.pending && listenOnly ? `
@@ -1638,13 +1770,14 @@
                 </figure>
               </div>
             ` : ""}
-            ${q.analysis && !listenOnly ? `
+            ${q.solution && !listenOnly ? renderMathSolutionHTML(q) : ""}
+            ${q.analysis && !listenOnly && !q.solution ? `
               <div class="q-detail-row">
                 <span class="q-detail-tag tag-ana">逐题精析</span>
                 <p class="q-detail-text">${renderRichText(q.analysis)}</p>
               </div>
             ` : ""}
-            ${q.keyPoint && !listenOnly ? `
+            ${q.keyPoint && !listenOnly && !q.solution ? `
               <div class="q-detail-row q-keypoint-row">
                 <span class="q-detail-tag tag-kp">考点讲义</span>
                 <p class="q-detail-text">${renderRichText(q.keyPoint)}</p>
@@ -1933,7 +2066,7 @@
               const it = typeof v === "string" ? { w: v } : v;
               const useZh = it.inEssayZh || wgSentenceZh(sec, it.inEssay);
               const exItem = wgSentenceItem(sec, it.inEssay);
-              return `<tr><td><b>${escapeHTML(it.w || "")}</b>${it.pos ? ` <i>${escapeHTML(it.pos)}</i>` : ""}${vbBtnHTML(sec, it.w, it.pos, it.zh, exItem ? exItem.en : (it.inEssay || ""), exItem ? exItem.zh : (it.inEssayZh || ""))}</td><td>${wgText(it.zh || "")}${it.note ? `<div class="wg-vnote">${wgText(it.note)}</div>` : ""}</td><td><div class="wg-use-en">${wgText(it.inEssay || "")}</div>${useZh ? `<div class="wg-use-zh">${wgText(useZh)}</div>` : ""}</td></tr>`;
+              return `<tr><td><b>${escapeHTML(it.w || "")}</b>${it.pos ? ` <i>${escapeHTML(it.pos)}</i>` : ""}${sayWordHTML(it.w, it.pos)}${vbBtnHTML(sec, it.w, it.pos, it.zh, exItem ? exItem.en : (it.inEssay || ""), exItem ? exItem.zh : (it.inEssayZh || ""))}</td><td>${wgText(it.zh || "")}${it.note ? `<div class="wg-vnote">${wgText(it.note)}</div>` : ""}</td><td><div class="wg-use-en">${wgText(it.inEssay || "")}</div>${useZh ? `<div class="wg-use-zh">${wgText(useZh)}</div>` : ""}</td></tr>`;
             }).join("")}</tbody>
           </table></div>
         </section>`);

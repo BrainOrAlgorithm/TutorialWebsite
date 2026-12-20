@@ -383,7 +383,8 @@
     }
     const item = findExample(paper.id, secId, text, en);
     if (item) {
-      if (!en) en = cleanEn(item.en);
+      const itemEn = cleanEn(item.en);
+      if (!en || (en && normKey(itemEn).includes(normKey(en).slice(0, 40)))) en = itemEn;
       if (!enzh && normKey(cleanEn(item.en)).includes(normKey(en).slice(0, 40))) enzh = item.zh || "";
       const wd = (item.words || []).find((x) => lemmas(text).includes(normKey(x.w)));
       if (wd) { zh = wd.zh; pos = wd.pos || ""; }
@@ -468,6 +469,14 @@
 
   // ==================== 单词本页面 ====================
   function viewEl() { return document.getElementById("vocabView"); }
+  function sayWordHTML(e, cls) {
+    const A = window.QCAudio;
+    return A ? A.wordBtnHTML(e.w, e.pos, cls) : `<button type="button" class="vb-icon-btn" data-vb-speak="${esc(e.w)}" title="朗读">🔊</button>`;
+  }
+  function saySentHTML(x) {
+    const A = window.QCAudio;
+    return A && x && x.en ? A.sentenceBtnHTML(x.en, x.paperId, "vb-say-s") : "";
+  }
   function isViewVisible() { const v = viewEl(); return Boolean(v && !v.classList.contains("hidden")); }
   function openView() {
     const b = bridge();
@@ -492,7 +501,7 @@
     const more = e.examples.slice(1);
     const exHTML = (x) => `
       <div class="vb-ex">
-        ${x.en ? `<div class="vb-ex-en">${highlight(x.en, e.w)}</div>` : ""}
+        ${x.en ? `<div class="vb-ex-en">${highlight(x.en, e.w)}${saySentHTML(x)}</div>` : ""}
         ${x.zh ? `<div class="vb-ex-zh">${esc(x.zh)}</div>` : ""}
         ${x.wzh && x.wzh !== e.zh ? `<div class="vb-ex-wzh">本处释义：${esc(x.wzh)}</div>` : ""}
         ${x.paperId ? `<div class="vb-src"><span>来自：${esc(x.paperTitle || "")}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</span>
@@ -503,7 +512,7 @@
         <div class="vb-card-top">
           <div class="vb-word-line">
             <span class="vb-word">${esc(e.w)}</span>${e.pos ? `<span class="vb-pos">${esc(e.pos)}</span>` : ""}
-            <button type="button" class="vb-icon-btn" data-vb-speak="${esc(e.w)}" title="朗读" aria-label="朗读 ${esc(e.w)}">🔊</button>
+            ${sayWordHTML(e, "vb-say-word")}
             ${e.status === "known" ? `<span class="vb-tag vb-tag-ok">已掌握</span>` : e.wrong ? `<span class="vb-tag vb-tag-warn">不认识 ${e.wrong} 次</span>` : ""}
           </div>
           <div class="vb-card-actions">
@@ -721,17 +730,17 @@
       <div class="vb-rv-card">
         <div class="vb-rv-top"><span>${esc(book)} · 第 ${rv.i + 1} / ${rv.queue.length} 个</span><button type="button" class="vb-icon-btn" data-rv-close aria-label="关闭">✕</button></div>
         <div class="vb-rv-progress"><span style="width:${Math.round((rv.i / rv.queue.length) * 100)}%"></span></div>
-        <div class="vb-rv-word">${esc(e.w)} <button type="button" class="vb-icon-btn" data-rv-speak title="朗读">🔊</button></div>
+        <div class="vb-rv-word">${esc(e.w)} ${sayWordHTML(e, "vb-say-word vb-say-big")}</div>
         ${e.pos ? `<div class="vb-rv-pos">${esc(e.pos)}</div>` : ""}
         ${rv.show ? `
           <div class="vb-rv-mean">${esc(e.zh || "（未填写释义）")}</div>
-          ${x.en ? `<div class="vb-rv-ex">${highlight(x.en, e.w)}${x.zh ? `<div class="vb-ex-zh">${esc(x.zh)}</div>` : ""}</div>` : ""}
+          ${x.en ? `<div class="vb-rv-ex">${highlight(x.en, e.w)}${saySentHTML(x)}${x.zh ? `<div class="vb-ex-zh">${esc(x.zh)}</div>` : ""}</div>` : ""}
           ${x.paperTitle ? `<div class="vb-rv-src">来自：${esc(x.paperTitle)}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</div>` : ""}
           <div class="vb-rv-actions">
             <button type="button" class="btn btn-outline vb-rv-no" data-rv-no>不认识</button>
             <button type="button" class="btn btn-primary vb-rv-ok" data-rv-ok>认识</button>
           </div>` : `
-          ${x.en ? `<div class="vb-rv-ex vb-rv-hint">${highlight(x.en, e.w)}</div>` : ""}
+          ${x.en ? `<div class="vb-rv-ex vb-rv-hint">${highlight(x.en, e.w)}${saySentHTML(x)}</div>` : ""}
           <div class="vb-rv-actions"><button type="button" class="btn btn-primary" data-rv-show>想一想，再看释义</button></div>`}
         <div class="vb-rv-keys">快捷键：空格 = 看释义，← 不认识，→ 认识</div>
       </div>`;
@@ -752,7 +761,7 @@
     if (t.closest("[data-rv-show]")) { rv.show = true; drawReview(); return; }
     if (t.closest("[data-rv-ok]")) { mark(true); return; }
     if (t.closest("[data-rv-no]")) { mark(false); return; }
-    if (t.closest("[data-rv-speak]")) { const e = store.entries.find((x) => x.id === rv.queue[rv.i]); if (e) speak(e.w); return; }
+    if (t.closest("[data-rv-speak]")) { const e = store.entries.find((x) => x.id === rv.queue[rv.i]); if (e) { if (window.QCAudio) window.QCAudio.playWord(e.w, e.pos); else speak(e.w); } return; }
     if (t.closest("[data-rv-again]")) { openReview(rv.bookId, rv.no.slice()); }
   }
   document.addEventListener("keydown", (e) => {
