@@ -1,0 +1,4997 @@
+[
+ {
+  "kind": "w",
+  "key": "smart",
+  "text": "smart.",
+  "asr": "Next word, smart.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "machine",
+  "text": "machine.",
+  "asr": "Next word, machine.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "save-one-s-life",
+  "text": "save one's life.",
+  "asr": "Next word, save one's life.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "emergency",
+  "text": "emergency.",
+  "asr": "Next word, emergency.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "suddenly",
+  "text": "suddenly.",
+  "asr": "Next word. Suddenly.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "stop-doing-sth",
+  "text": "stop doing something.",
+  "asr": "Next word, stop doing something.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6768
+ },
+ {
+  "kind": "w",
+  "key": "beat",
+  "text": "beat.",
+  "asr": "Next word, beat.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "normally",
+  "text": "normally.",
+  "asr": "Next word. Normally.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "work",
+  "text": "work.",
+  "asr": "Next word, work.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "stick",
+  "text": "stick.",
+  "asr": "Next word, stick.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "sticky",
+  "text": "sticky.",
+  "asr": "Next word, sticky.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "pad",
+  "text": "pad.",
+  "asr": "Next word, pad.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "chest",
+  "text": "chest.",
+  "asr": "Next word, chest.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "place",
+  "text": "place.",
+  "asr": "Next word, place.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "upper",
+  "text": "upper.",
+  "asr": "Next word, upper.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2544
+ },
+ {
+  "kind": "w",
+  "key": "the-other",
+  "text": "the other.",
+  "asr": "Next word, the other.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "lower",
+  "text": "lower.",
+  "asr": "Next word, lower.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "connect-to",
+  "text": "connect something to something.",
+  "asr": "Next word, connect something to something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7728
+ },
+ {
+  "kind": "w",
+  "key": "touch",
+  "text": "touch.",
+  "asr": "Next word, touch.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "patient",
+  "text": "patient.",
+  "asr": "Next word, patient.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "wait-for",
+  "text": "wait for.",
+  "asr": "Next word. Wait for...",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "result",
+  "text": "result.",
+  "asr": "Next word. Result.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "examination",
+  "text": "examination.",
+  "asr": "Next word, examination.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "cpr",
+  "text": "CPR.",
+  "asr": "Next word, CPR.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "if-needed",
+  "text": "if needed.",
+  "asr": "Next word, if needed.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "follow",
+  "text": "follow.",
+  "asr": "Next word, follow.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "voice",
+  "text": "voice.",
+  "asr": "Next word, voice.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "instruction",
+  "text": "instruction.",
+  "asr": "Next word, instruction.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "press",
+  "text": "press.",
+  "asr": "Next word. Press.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "button",
+  "text": "button.",
+  "asr": "Next word, button.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "shock",
+  "text": "shock.",
+  "asr": "Next word, shock.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "exactly",
+  "text": "exactly.",
+  "asr": "Next word. Exactly.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "in-danger",
+  "text": "in danger.",
+  "asr": "Next word, in danger.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "electric",
+  "text": "electric.",
+  "asr": "Next word, electric.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "help-sb-do-sth",
+  "text": "help somebody do something.",
+  "asr": "Next word, help somebody do something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7224
+ },
+ {
+  "kind": "w",
+  "key": "public",
+  "text": "public.",
+  "asr": "Next word, public.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "shopping-center",
+  "text": "shopping center.",
+  "asr": "Next word, shopping center.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "gym",
+  "text": "gym.",
+  "asr": "Next word. Jim.",
+  "wer": 1.0,
+  "dur": 0.58,
+  "bytes": 2616
+ },
+ {
+  "kind": "w",
+  "key": "airport",
+  "text": "airport.",
+  "asr": "Next word, airport.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "clear",
+  "text": "clear.",
+  "asr": "Next word, clear.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "sign",
+  "text": "sign.",
+  "asr": "Next word. Sign.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "around",
+  "text": "around.",
+  "asr": "Next word. Around.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "send-sb-to-do-sth",
+  "text": "send somebody to do something.",
+  "asr": "Next word, send somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 8448
+ },
+ {
+  "kind": "w",
+  "key": "while",
+  "text": "while.",
+  "asr": "Next word, while.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "forget-to-do-sth",
+  "text": "forget to do something.",
+  "asr": "Next word. Forget to do something.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6792
+ },
+ {
+  "kind": "w",
+  "key": "call-for-help",
+  "text": "call something for help.",
+  "asr": "Next word, call something for help.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "simple",
+  "text": "simple.",
+  "asr": "Next word, simple.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "safe",
+  "text": "safe.",
+  "asr": "Next word, safe.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "lives",
+  "text": "lives.",
+  "asr": "Next word, lives.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "by-doing-sth",
+  "text": "by doing something.",
+  "asr": "Next word, by doing something.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "in-need",
+  "text": "in need.",
+  "asr": "Next word, in need.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "aed",
+  "text": "AED.",
+  "asr": "Next word, AED.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "sticky-pad",
+  "text": "sticky pad.",
+  "asr": "Next word, sticky pad.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "voice-instruction",
+  "text": "voice instruction.",
+  "asr": "Next word, voice instruction.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "electric-shock",
+  "text": "electric shock.",
+  "asr": "Next word, electric shock.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "public-place",
+  "text": "public place.",
+  "asr": "Next word, public place.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "used-to-do-sth",
+  "text": "used to do something.",
+  "asr": "Next word, used to do something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6552
+ },
+ {
+  "kind": "w",
+  "key": "dare-to-do-sth",
+  "text": "dare to do something.",
+  "asr": "Next word. Dare to do something.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 6096
+ },
+ {
+  "kind": "w",
+  "key": "express",
+  "text": "express.",
+  "asr": "Next word. Express.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "thought",
+  "text": "thought.",
+  "asr": "Next word, thought.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "agree-with",
+  "text": "agree with.",
+  "asr": "Next word, agree with.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "discuss",
+  "text": "discuss.",
+  "asr": "Next word, discuss.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "whether",
+  "text": "whether.",
+  "asr": "Next word, weather.",
+  "wer": 1.0,
+  "dur": 0.62,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "courage",
+  "text": "courage.",
+  "asr": "Next word, courage.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "speak-out",
+  "text": "speak out.",
+  "asr": "Next word, speak out.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "choose-to-do-sth",
+  "text": "choose to do something.",
+  "asr": "Next word, choose to do something.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6720
+ },
+ {
+  "kind": "w",
+  "key": "go-against",
+  "text": "go against.",
+  "asr": "Next word. Go against.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "will",
+  "text": "will.",
+  "asr": "Next word, will.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "uncomfortable",
+  "text": "uncomfortable.",
+  "asr": "Next word, uncomfortable.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "difficult",
+  "text": "difficult.",
+  "asr": "Next word, difficult.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "patiently",
+  "text": "patiently.",
+  "asr": "Next word, patiently.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "guess",
+  "text": "guess.",
+  "asr": "Next word, guess.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "be-afraid-of",
+  "text": "be afraid of.",
+  "asr": "Next word, be afraid of.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "different",
+  "text": "different.",
+  "asr": "Next word, different.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "hand",
+  "text": "hand.",
+  "asr": "Next word. Hand.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "famous",
+  "text": "famous.",
+  "asr": "Next word, famous.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "the-analects-of-confucius",
+  "text": "The Analects of Confucius.",
+  "asr": "Next word, the Analects of Confucius.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8592
+ },
+ {
+  "kind": "w",
+  "key": "mean",
+  "text": "mean.",
+  "asr": "Next word, mean.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "however",
+  "text": "however.",
+  "asr": "Next word, however.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "phrase",
+  "text": "phrase.",
+  "asr": "Next word, phrase.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "gentleman",
+  "text": "gentleman.",
+  "asr": "Next word, gentlemen.",
+  "wer": 1.0,
+  "dur": 0.73,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "peace",
+  "text": "peace.",
+  "asr": "Next word, peace.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "disagree",
+  "text": "disagree.",
+  "asr": "Next word, disagree.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "petty",
+  "text": "petty.",
+  "asr": "Next word, petty.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "achieve",
+  "text": "achieve.",
+  "asr": "Next word, achieve.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "harmony",
+  "text": "harmony.",
+  "asr": "Next word, harmony.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "blindly",
+  "text": "blindly.",
+  "asr": "Next word. Blindly.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "tell-the-truth",
+  "text": "tell the truth.",
+  "asr": "Next word. Tell the truth.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "bravely",
+  "text": "bravely.",
+  "asr": "Next word. Bravely.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "easily",
+  "text": "easily.",
+  "asr": "Next word, easily.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "explain",
+  "text": "explain.",
+  "asr": "Next word, explain.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "inspire",
+  "text": "inspire.",
+  "asr": "Next word. Inspire.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "realize",
+  "text": "realize.",
+  "asr": "Next word, realize.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "not-at-all",
+  "text": "not something at all.",
+  "asr": "Next word, not something at all.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "be-thankful-for",
+  "text": "be thankful for.",
+  "asr": "Next word, be thankful for.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "decide-to-do-sth",
+  "text": "decide to do something.",
+  "asr": "Next word, decide to do something.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6552
+ },
+ {
+  "kind": "w",
+  "key": "brave",
+  "text": "brave.",
+  "asr": "Next word. Brave.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "enough",
+  "text": "enough.",
+  "asr": "Next word, enough.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "from-then-on",
+  "text": "from then on.",
+  "asr": "Next word, from then on.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "no-longer",
+  "text": "no longer.",
+  "asr": "Next word, no longer.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "speak-one-s-mind",
+  "text": "speak one's mind.",
+  "asr": "Next word, speak one's mind.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5856
+ },
+ {
+  "kind": "w",
+  "key": "to-one-s-surprise",
+  "text": "to one's surprise.",
+  "asr": "Next word, to one's surprise.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "friendship",
+  "text": "friendship.",
+  "asr": "Next word, friendship.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "used-to-do",
+  "text": "used to do.",
+  "asr": "Next word, used to do.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "dare-to-do",
+  "text": "dare to do.",
+  "asr": "Next word, dare to do.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "go-against-one-s-will",
+  "text": "go against one's will.",
+  "asr": "Next word. Go against one's will.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6648
+ },
+ {
+  "kind": "w",
+  "key": "exchange-teacher",
+  "text": "exchange teacher.",
+  "asr": "Next word, exchange teacher.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "deeply",
+  "text": "deeply.",
+  "asr": "Next word, deeply.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "be-touched-by",
+  "text": "be touched by.",
+  "asr": "Next word, be touched by.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "desert",
+  "text": "desert.",
+  "asr": "Next word, desert.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "greening",
+  "text": "greening.",
+  "asr": "Next word, greening.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "raise",
+  "text": "raise.",
+  "asr": "Next word, raise.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "support",
+  "text": "support.",
+  "asr": "Next word, support.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "lose-contact",
+  "text": "lose contact.",
+  "asr": "Next word, lose contact.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "donation",
+  "text": "donation.",
+  "asr": "Next word, donation.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "finally",
+  "text": "finally.",
+  "asr": "Next word, finally.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "grow-into",
+  "text": "grow into.",
+  "asr": "Next word, grow into.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn into.",
+  "asr": "Next word, turn something into something.",
+  "wer": 1.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
+  "key": "thick",
+  "text": "thick.",
+  "asr": "Next word, thick.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "wild",
+  "text": "wild.",
+  "asr": "Next word, wild.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "sandstorm",
+  "text": "sandstorm.",
+  "asr": "Next word, sandstorm.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "control",
+  "text": "control.",
+  "asr": "Next word, control.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "miss",
+  "text": "miss.",
+  "asr": "Next word, miss.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "foreign",
+  "text": "foreign.",
+  "asr": "Next word, foreign.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "invite-sb-to-do-sth",
+  "text": "invite somebody to do something.",
+  "asr": "Next word, invite somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 9000
+ },
+ {
+  "kind": "w",
+  "key": "for-oneself",
+  "text": "for oneself.",
+  "asr": "Next word. For oneself.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "spread",
+  "text": "spread.",
+  "asr": "Next word, spread.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "online",
+  "text": "online.",
+  "asr": "Next word, online.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "a-drop-of",
+  "text": "a drop of.",
+  "asr": "Next word, a drop of.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "return",
+  "text": "return.",
+  "asr": "Next word. Return.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "single",
+  "text": "single.",
+  "asr": "Next word, single.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "give-back",
+  "text": "give back.",
+  "asr": "Next word, give back.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "with-one-s-help",
+  "text": "with one's help.",
+  "asr": "Next word, with one's help.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "video-call",
+  "text": "video call.",
+  "asr": "Next word, video call.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "within",
+  "text": "within.",
+  "asr": "Next word, within.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "kindness",
+  "text": "kindness.",
+  "asr": "Next word, kindness.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "create",
+  "text": "create.",
+  "asr": "Next word. Create.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "greatly",
+  "text": "greatly.",
+  "asr": "Next word. Greatly.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "culture",
+  "text": "culture.",
+  "asr": "Next word, culture.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "keep-doing-sth",
+  "text": "keep doing something.",
+  "asr": "Next word, keep doing something.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
+  "key": "gladly",
+  "text": "gladly.",
+  "asr": "Next word. Gladly.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "accept",
+  "text": "accept.",
+  "asr": "Next word, accept.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "invitation",
+  "text": "invitation.",
+  "asr": "Next word, invitation.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "in-person",
+  "text": "in person.",
+  "asr": "Next word, in person.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "moving",
+  "text": "moving.",
+  "asr": "Next word, moving.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "attract",
+  "text": "attract.",
+  "asr": "Next word, attract.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "wide",
+  "text": "wide.",
+  "asr": "Next word. Wide.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "attention",
+  "text": "attention.",
+  "asr": "Next word, attention.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "international",
+  "text": "international.",
+  "asr": "Next word, international.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "join",
+  "text": "join.",
+  "asr": "Next word, join.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "lasting",
+  "text": "lasting.",
+  "asr": "Next word, lasting.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "joint",
+  "text": "joint.",
+  "asr": "Next word, joint.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "effort",
+  "text": "effort.",
+  "asr": "Next word, effort.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "common",
+  "text": "common.",
+  "asr": "Next word, common.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "take-root",
+  "text": "take root.",
+  "asr": "Next word, take root.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "desert-greening",
+  "text": "desert greening.",
+  "asr": "Next word, desert greening.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "raise-money",
+  "text": "raise money.",
+  "asr": "Next word, raise money.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "attract-attention",
+  "text": "attract attention.",
+  "asr": "Next word, attract attention.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "joint-efforts",
+  "text": "joint efforts.",
+  "asr": "Next word, joint efforts.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "learner",
+  "text": "learner.",
+  "asr": "Next word, learner.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "composition",
+  "text": "composition.",
+  "asr": "Next word, composition.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "impress_v",
+  "text": "impress.",
+  "asr": "Next word, impress.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "show-off",
+  "text": "show off.",
+  "asr": "Next word, show off.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "vocabulary",
+  "text": "vocabulary.",
+  "asr": "Next word, vocabulary.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "grammar",
+  "text": "grammar.",
+  "asr": "Next word, grammar.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "wordy",
+  "text": "wordy.",
+  "asr": "Next word, wordy.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "unnecessarily",
+  "text": "unnecessarily.",
+  "asr": "Next word, unnecessarily.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "stop-sb-from-doing-sth",
+  "text": "stop somebody from doing something.",
+  "asr": "Next word, stop somebody from doing something.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 9624
+ },
+ {
+  "kind": "w",
+  "key": "meaning",
+  "text": "meaning.",
+  "asr": "Next word, meaning.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "well-written",
+  "text": "well-written.",
+  "asr": "Next word. Well written.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "serve-a-purpose",
+  "text": "serve a purpose.",
+  "asr": "Next word, serve a purpose.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "currently",
+  "text": "currently.",
+  "asr": "Next word. Currently.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "ongoing",
+  "text": "ongoing.",
+  "asr": "Next word, ongoing.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "debate",
+  "text": "debate.",
+  "asr": "Next word, debate.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "expert",
+  "text": "expert.",
+  "asr": "Next word, expert.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "argument",
+  "text": "argument.",
+  "asr": "Next word, argument.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "superhero",
+  "text": "superhero.",
+  "asr": "Next word, superhero.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "alone",
+  "text": "alone.",
+  "asr": "Next word, alone.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "interview",
+  "text": "interview.",
+  "asr": "Next word, interview.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "researcher",
+  "text": "researcher.",
+  "asr": "Next word, researcher.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "percent",
+  "text": "percent.",
+  "asr": "Next word, percent.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "confused",
+  "text": "confused.",
+  "asr": "Next word. Confused.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "once",
+  "text": "once.",
+  "asr": "Next word, once.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "what-if",
+  "text": "what if.",
+  "asr": "Next word, what if.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "rewrite_v",
+  "text": "rewrite.",
+  "asr": "Next word. Rewrite.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "direct",
+  "text": "direct.",
+  "asr": "Next word, direct.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "contrast-with",
+  "text": "contrast something with something.",
+  "asr": "Next word, contrast something with something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7872
+ },
+ {
+  "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word, much.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "main-point",
+  "text": "main point.",
+  "asr": "Next word, main point.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "tip",
+  "text": "tip.",
+  "asr": "Next word, tip.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2424
+ },
+ {
+  "kind": "w",
+  "key": "avoid",
+  "text": "avoid.",
+  "asr": "Next word, avoid.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "active-voice",
+  "text": "active voice.",
+  "asr": "Next word, active voice.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "passive-voice",
+  "text": "passive voice.",
+  "asr": "Next word, passive voice.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "instead-of",
+  "text": "instead of.",
+  "asr": "Next word. Instead of.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "as-a-matter-of-fact",
+  "text": "as a matter of fact.",
+  "asr": "Next word, as a matter of fact.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "in-fact",
+  "text": "in fact.",
+  "asr": "Next word, in fact.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "form",
+  "text": "form.",
+  "asr": "Next word, form.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "put-together",
+  "text": "put something together.",
+  "asr": "Next word. Put something together.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "possible",
+  "text": "possible.",
+  "asr": "Next word, possible.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "both-and",
+  "text": "both something and.",
+  "asr": "Next word. Both something end.",
+  "wer": 0.333,
+  "dur": 0.95,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "helpful",
+  "text": "helpful.",
+  "asr": "Next word, helpful.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "enjoyable",
+  "text": "enjoyable.",
+  "asr": "Next word, enjoyable.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "impress",
+  "text": "impress.",
+  "asr": "Next word, impress.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "stop-sb-from-doing",
+  "text": "stop somebody from doing.",
+  "asr": "Next word, stop somebody from doing.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7488
+ },
+ {
+  "kind": "w",
+  "key": "contrast-a-with-b",
+  "text": "contrast A with B.",
+  "asr": "Next word. Contrast A with B.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7248
+ },
+ {
+  "kind": "w",
+  "key": "active-passive-voice",
+  "text": "active.",
+  "asr": "Next word, active.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "around-the-world",
+  "text": "around the world.",
+  "asr": "Next word. Around the world.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "honour",
+  "text": "honour.",
+  "asr": "Next word, honor.",
+  "wer": 1.0,
+  "dur": 0.56,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "recognize",
+  "text": "recognize.",
+  "asr": "Next word, recognize.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "role",
+  "text": "role.",
+  "asr": "Next word, roll.",
+  "wer": 1.0,
+  "dur": 0.62,
+  "bytes": 2760
+ },
+ {
+  "kind": "w",
+  "key": "play-a-role",
+  "text": "play a role.",
+  "asr": "Next word. Play a role.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "celebrate",
+  "text": "celebrate.",
+  "asr": "Next word. Celebrate.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "way",
+  "text": "way.",
+  "asr": "Next word, way.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "meal",
+  "text": "meal.",
+  "asr": "Next word, meal.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "in-recent-years",
+  "text": "in recent years.",
+  "asr": "Next word in recent years.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "take-seriously",
+  "text": "take something seriously.",
+  "asr": "Next word. Take something seriously.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 7176
+ },
+ {
+  "kind": "w",
+  "key": "as-as",
+  "text": "as something as something.",
+  "asr": "Next word, as something is something.",
+  "wer": 0.25,
+  "dur": 1.17,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "depend-on",
+  "text": "depend on.",
+  "asr": "Next word, depend on.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "physical",
+  "text": "physical.",
+  "asr": "Next word, physical.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "emotional",
+  "text": "emotional.",
+  "asr": "Next word, emotional.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "what-s-more",
+  "text": "what's more.",
+  "asr": "Next word. What's more?",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "lesson",
+  "text": "lesson.",
+  "asr": "Next word. Lesson",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "set-a-good-example-for-sb",
+  "text": "set a good example for somebody.",
+  "asr": "Next word. Set a good example for somebody.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8952
+ },
+ {
+  "kind": "w",
+  "key": "make-a-difference-to",
+  "text": "make a difference to.",
+  "asr": "Next word. Make a difference too.",
+  "wer": 0.25,
+  "dur": 1.13,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "growth",
+  "text": "growth.",
+  "asr": "Next word, growth.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "hero",
+  "text": "hero.",
+  "asr": "Next word, hero.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "daughter",
+  "text": "daughter.",
+  "asr": "Next word, daughter.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "look-up-to",
+  "text": "look up to.",
+  "asr": "Next word. Look up to.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "inspiring",
+  "text": "inspiring.",
+  "asr": "Next word, inspiring.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "in-a-word",
+  "text": "in a word.",
+  "asr": "Next word, in a word.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "play-an-important-part-in",
+  "text": "play an important part in.",
+  "asr": "Next word. Play an important part in.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6720
+ },
+ {
+  "kind": "w",
+  "key": "shape",
+  "text": "shape.",
+  "asr": "Next word, shape.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "come-up-with",
+  "text": "come up with.",
+  "asr": "Next word. Come up with.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "give-up",
+  "text": "give up.",
+  "asr": "Next word, give up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "believe",
+  "text": "believe.",
+  "asr": "Next word, believe.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "national",
+  "text": "national.",
+  "asr": "Next word, national.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "holiday",
+  "text": "holiday.",
+  "asr": "Next word. Holiday.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "more-than",
+  "text": "more than.",
+  "asr": "Next word. More than.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "celebration",
+  "text": "celebration.",
+  "asr": "Next word, celebration.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "remember",
+  "text": "remember.",
+  "asr": "Next word, remember.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "think-about",
+  "text": "think about.",
+  "asr": "Next word. Think about.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "show",
+  "text": "show.",
+  "asr": "Next word, show.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "thanks",
+  "text": "thanks.",
+  "asr": "Next word. Thanks.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "set-a-good-example",
+  "text": "set a good example.",
+  "asr": "Next word. Set a good example.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 6192
+ },
+ {
+  "kind": "w",
+  "key": "make-a-difference",
+  "text": "make a difference.",
+  "asr": "Next word. Make a difference.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "national-holiday",
+  "text": "national holiday.",
+  "asr": "Next word, national holiday.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5736
+ },
+ {
+  "kind": "w",
+  "key": "space",
+  "text": "space.",
+  "asr": "Next word, space.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "technology",
+  "text": "technology.",
+  "asr": "Next word, technology.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "museum",
+  "text": "museum.",
+  "asr": "Next word, museum.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "develop",
+  "text": "develop.",
+  "asr": "Next word, develop.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "mission",
+  "text": "mission.",
+  "asr": "Next word, mission.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "over-the-years",
+  "text": "over the years.",
+  "asr": "Next word, over the years.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "astronaut",
+  "text": "astronaut.",
+  "asr": "Next word, astronaut.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "feel-proud-of",
+  "text": "feel proud of.",
+  "asr": "Next word, feel proud of.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "so-do-i",
+  "text": "So do I.",
+  "asr": "Next word. So do I.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "have-been-to",
+  "text": "have been to.",
+  "asr": "Next word. Have been two.",
+  "wer": 0.333,
+  "dur": 0.89,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "over",
+  "text": "over.",
+  "asr": "Next word. Over.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "travel",
+  "text": "travel.",
+  "asr": "Next word, travel.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "admire",
+  "text": "admire.",
+  "asr": "Next word, admire.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "the-first-to-do-sth",
+  "text": "the first something to do something.",
+  "asr": "Next word, the first something to do something.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8856
+ },
+ {
+  "kind": "w",
+  "key": "what-about-you",
+  "text": "What about you?",
+  "asr": "Next word, what about you?",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "favourite",
+  "text": "favourite.",
+  "asr": "Next word, favorite.",
+  "wer": 1.0,
+  "dur": 0.81,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "time",
+  "text": "time.",
+  "asr": "Next word. Time.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "in-the-future",
+  "text": "in the future.",
+  "asr": "Next word, in the future.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "impossible",
+  "text": "impossible.",
+  "asr": "Next word, impossible.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "nothing-is-impossible",
+  "text": "nothing is impossible.",
+  "asr": "Next word, nothing is impossible.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
+  "key": "space-technology",
+  "text": "space technology.",
+  "asr": "Next word, space technology.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6288
+ },
+ {
+  "kind": "w",
+  "key": "space-museum",
+  "text": "space museum.",
+  "asr": "Next word, space museum.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "space-mission",
+  "text": "space mission.",
+  "asr": "Next word, space mission.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "mysterious",
+  "text": "mysterious.",
+  "asr": "Next word, mysterious.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "called",
+  "text": "called.",
+  "asr": "Next word. Called.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "owner",
+  "text": "owner.",
+  "asr": "Next word, owner.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "exchange-a-for-b",
+  "text": "exchange A for B.",
+  "asr": "Next word. Exchange A for B.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6792
+ },
+ {
+  "kind": "w",
+  "key": "customer",
+  "text": "customer.",
+  "asr": "Next word, customer.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "named",
+  "text": "named.",
+  "asr": "Next word, named.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "be-curious-about",
+  "text": "be curious about.",
+  "asr": "Next word, be curious about.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "business",
+  "text": "business.",
+  "asr": "Next word, business.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "certainly",
+  "text": "certainly.",
+  "asr": "Next word. Certainly.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "period",
+  "text": "period.",
+  "asr": "Next word. Period.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "youth",
+  "text": "youth.",
+  "asr": "Next word, youth.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "without-a-second-thought",
+  "text": "without a second thought.",
+  "asr": "Next word, without a second thought.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "lonely",
+  "text": "lonely.",
+  "asr": "Next word, lonely.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "childhood",
+  "text": "childhood.",
+  "asr": "Next word, childhood.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "make-a-deal-with",
+  "text": "make a deal with.",
+  "asr": "Next word, make a deal with.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "deal",
+  "text": "deal.",
+  "asr": "Next word, deal.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "go-by",
+  "text": "go by.",
+  "asr": "Next word, go by.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "career",
+  "text": "career.",
+  "asr": "Next word, career.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "successful",
+  "text": "successful.",
+  "asr": "Next word, successful.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "be-filled-with",
+  "text": "be filled with.",
+  "asr": "Next word, be filled with.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "emptiness",
+  "text": "emptiness.",
+  "asr": "Next word, emptiness.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "look-through",
+  "text": "look through.",
+  "asr": "Next word. Look through.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "album",
+  "text": "album.",
+  "asr": "Next word, album.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "memory",
+  "text": "memory.",
+  "asr": "Next word. Memory.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "disappear",
+  "text": "disappear.",
+  "asr": "Next word. Disappear.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "image",
+  "text": "image.",
+  "asr": "Next word, image.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "unclear",
+  "text": "unclear.",
+  "asr": "Next word, unclear.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "valuable",
+  "text": "valuable.",
+  "asr": "Next word, valuable.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "independent",
+  "text": "independent.",
+  "asr": "Next word, independent.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "scared",
+  "text": "scared.",
+  "asr": "Next word, scared.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "rush",
+  "text": "rush.",
+  "asr": "Next word, rush.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "ask-sb-to-do-sth",
+  "text": "ask somebody to do something.",
+  "asr": "Next word, ask somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 8568
+ },
+ {
+  "kind": "w",
+  "key": "without-thinking-twice",
+  "text": "without thinking twice.",
+  "asr": "Next word, without thinking twice.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6696
+ },
+ {
+  "kind": "w",
+  "key": "although",
+  "text": "although.",
+  "asr": "Next word, although.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "achievement",
+  "text": "achievement.",
+  "asr": "Next word, achievement.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "regret",
+  "text": "regret.",
+  "asr": "Next word, regret.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "unexpected",
+  "text": "unexpected.",
+  "asr": "Next word, unexpected.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "recall_v",
+  "text": "recall.",
+  "asr": "Next word. Recall.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "clearly",
+  "text": "clearly.",
+  "asr": "Next word. Clearly.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "at-that-moment",
+  "text": "at that moment.",
+  "asr": "Next word, at that moment.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "a-sense-of",
+  "text": "a sense of.",
+  "asr": "Next word, a sense of.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "material",
+  "text": "material.",
+  "asr": "Next word, material.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "wealth",
+  "text": "wealth.",
+  "asr": "Next word, wealth.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "spend",
+  "text": "spend.",
+  "asr": "Next word, spend.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "trade-a-for-b",
+  "text": "trade A for B.",
+  "asr": "Next word, trade A for B.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "precious",
+  "text": "precious.",
+  "asr": "Next word, precious.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "short-term",
+  "text": "short-term.",
+  "asr": "Next word. Short term.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "make-a-deal",
+  "text": "make a deal.",
+  "asr": "Next word. Make a deal.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "recall",
+  "text": "recall.",
+  "asr": "Next word, recall.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "a-sense-of-peace",
+  "text": "a sense of peace.",
+  "asr": "Next word, a sense of peace.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "material-wealth",
+  "text": "material wealth.",
+  "asr": "Next word, material wealth.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "be-known-for",
+  "text": "be known for.",
+  "asr": "Next word. Be known for.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "robotics",
+  "text": "robotics.",
+  "asr": "Next word, robotics.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "be-born",
+  "text": "be born.",
+  "asr": "Next word, be born.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "poor",
+  "text": "poor.",
+  "asr": "Next word, pour.",
+  "wer": 1.0,
+  "dur": 0.58,
+  "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "dream",
+  "text": "dream.",
+  "asr": "Next word, dream.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "amaze",
+  "text": "amaze.",
+  "asr": "Next word, amaze.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "model",
+  "text": "model.",
+  "asr": "Next word, model.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "build",
+  "text": "build.",
+  "asr": "Next word, build.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "quality",
+  "text": "quality.",
+  "asr": "Next word, quality.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "scientist",
+  "text": "scientist.",
+  "asr": "Next word, scientist.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "master-s-degree",
+  "text": "master's degree.",
+  "asr": "Next word, master's degree.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "win-a-prize",
+  "text": "win a prize.",
+  "asr": "Next word, win a prize.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "invention",
+  "text": "invention.",
+  "asr": "Next word, invention.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "found",
+  "text": "found.",
+  "asr": "Next word, found.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "company",
+  "text": "company.",
+  "asr": "Next word, company.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "four-legged",
+  "text": "four-legged.",
+  "asr": "Next word, four-legged.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "robot",
+  "text": "robot.",
+  "asr": "Next word, robot.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "appear",
+  "text": "appear.",
+  "asr": "Next word, appear.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "spring-festival-gala",
+  "text": "Spring Festival Gala.",
+  "asr": "Next word, Spring Festival Gala.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7992
+ },
+ {
+  "kind": "w",
+  "key": "show-up",
+  "text": "show up.",
+  "asr": "Next word. Show up.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "winter-olympics",
+  "text": "Winter Olympics.",
+  "asr": "Next word, Winter Olympics.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "achieve-one-s-dream",
+  "text": "achieve one's dream.",
+  "asr": "Next word, achieve one's dream.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "of-great-importance",
+  "text": "of great importance.",
+  "asr": "Next word, of great importance.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6000
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn from.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "look-back-on",
+  "text": "look back on.",
+  "asr": "Next word, look back on.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "experience",
+  "text": "experience.",
+  "asr": "Next word, experience.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "share",
+  "text": "share.",
+  "asr": "Next word, share.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "social-media",
+  "text": "social media.",
+  "asr": "Next word, social media.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5424
+ },
+ {
+  "kind": "w",
+  "key": "as-a-result",
+  "text": "as a result.",
+  "asr": "Next word, as a result.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "know-about",
+  "text": "know about.",
+  "asr": "Next word, know about.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "over-the-past-few-years",
+  "text": "over the past few years.",
+  "asr": "Next word, over the past few years.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "make-progress",
+  "text": "make progress.",
+  "asr": "Next word, make progress.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "idol",
+  "text": "idol.",
+  "asr": "Next word, idle.",
+  "wer": 1.0,
+  "dur": 0.55,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "look-forward-to-doing-sth",
+  "text": "look forward to doing something.",
+  "asr": "Next word. Look forward to doing something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8112
+ },
+ {
+  "kind": "w",
+  "key": "climb-over",
+  "text": "climb over.",
+  "asr": "Next word, climb over.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "look-forward-to-doing",
+  "text": "look forward to doing.",
+  "asr": "Next word, look forward to doing.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "work-in-groups",
+  "text": "work in groups.",
+  "asr": "Next word, work in groups.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "study-for-a-test",
+  "text": "study for a test.",
+  "asr": "Next word, study for a test.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 6360
+ },
+ {
+  "kind": "w",
+  "key": "take-notes",
+  "text": "take notes.",
+  "asr": "Next word. Take notes.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "mind-map",
+  "text": "mind map.",
+  "asr": "Next word, mind map.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "improve-one-s-memory",
+  "text": "improve one's memory.",
+  "asr": "Next word. Improve one's memory.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6408
+ },
+ {
+  "kind": "w",
+  "key": "have-you-ever",
+  "text": "Have you ever?",
+  "asr": "Next word. Have you ever?",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "bare",
+  "text": "bare.",
+  "asr": "Next word, bear.",
+  "wer": 1.0,
+  "dur": 0.59,
+  "bytes": 2520
+ },
+ {
+  "kind": "w",
+  "key": "be-covered-with",
+  "text": "be covered with.",
+  "asr": "Next word, be covered with.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "hybrid-rice",
+  "text": "hybrid rice.",
+  "asr": "Next word, hybrid rice.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "be-known-as",
+  "text": "be known as.",
+  "asr": "Next word. Be known as...",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "enter",
+  "text": "enter.",
+  "asr": "Next word, enter.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "attitude",
+  "text": "attitude.",
+  "asr": "Next word, attitude.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "towards",
+  "text": "towards.",
+  "asr": "Next word, towards.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "used-to",
+  "text": "used to.",
+  "asr": "Next word. Use to.",
+  "wer": 0.5,
+  "dur": 0.82,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "responsibility",
+  "text": "responsibility.",
+  "asr": "Next word, responsibility.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6336
+ },
+ {
+  "kind": "w",
+  "key": "actively",
+  "text": "actively.",
+  "asr": "Next word. Actively.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "face",
+  "text": "face.",
+  "asr": "Next word, face.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "difficulty",
+  "text": "difficulty.",
+  "asr": "Next word, difficulty.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "habit",
+  "text": "habit.",
+  "asr": "Next word, habit.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "preview",
+  "text": "preview.",
+  "asr": "Next word, preview.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "careful",
+  "text": "careful.",
+  "asr": "Next word. Careful.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "keep",
+  "text": "keep.",
+  "asr": "Next word, keep.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2328
+ },
+ {
+  "kind": "w",
+  "key": "mistake-notebook",
+  "text": "mistake notebook.",
+  "asr": "Next word, mistake notebook.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "review",
+  "text": "review.",
+  "asr": "Next word. Review.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "besides",
+  "text": "besides.",
+  "asr": "Next word. Besides.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "take-charge-of",
+  "text": "take charge of.",
+  "asr": "Next word, take charge of.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "active",
+  "text": "active.",
+  "asr": "Next word, active.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "the-more-the-more",
+  "text": "the more ..., the more.",
+  "asr": "Next word, the mores, the more.",
+  "wer": 0.25,
+  "dur": 1.09,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "attitude-towards",
+  "text": "attitude towards.",
+  "asr": "Next word. Attitude towards.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "face-difficulties-bravely",
+  "text": "face difficulties bravely.",
+  "asr": "Next word, face difficulties bravely.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8592
+ },
+ {
+  "kind": "w",
+  "key": "form-a-habit",
+  "text": "form a habit.",
+  "asr": "Next word, form a habit.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "discuss-sth-with-sb",
+  "text": "discuss something with somebody.",
+  "asr": "Next word, discuss something with somebody.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7776
+ },
+ {
+  "kind": "w",
+  "key": "active-learner",
+  "text": "active learner.",
+  "asr": "Next word, active learner.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "face-difficulties",
+  "text": "face difficulties.",
+  "asr": "Next word, face difficulties.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6336
+ },
+ {
+  "kind": "s",
+  "key": "1b4a5b67",
+  "text": "An AED is a small, smart machine that can help save a person's life during a heart emergency.",
+  "asr": "An AED is a small, smart machine that can help save a person's life during a heart emergency.",
+  "wer": 0.0,
+  "dur": 6.13,
+  "bytes": 27648
+ },
+ {
+  "kind": "s",
+  "key": "ce6c0c48",
+  "text": "It is used when someone's heart suddenly stops beating normally.",
+  "asr": "It is used when someone's heart suddenly stops beating normally.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 16464
+ },
+ {
+  "kind": "s",
+  "key": "3686c21d",
+  "text": "How Does an AED Work?",
+  "asr": "How does an AED work?",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "cc33b796",
+  "text": "Stick two sticky pads on the person's chest.",
+  "asr": "Stick two sticky pads on the person's chest.",
+  "wer": 0.0,
+  "dur": 2.71,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "218f00ec",
+  "text": "Place one pad onto the upper-right chest.",
+  "asr": "Place one pad onto the upper right chest.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11952
+ },
+ {
+  "kind": "s",
+  "key": "e6b0867e",
+  "text": "Place the other onto the lower-left chest.",
+  "asr": "Place the other onto the lower left chest.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11976
+ },
+ {
+  "kind": "s",
+  "key": "939fc96a",
+  "text": "Connect the pads to the AED.",
+  "asr": "Connect the pads to the AED.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9048
+ },
+ {
+  "kind": "s",
+  "key": "0dd82347",
+  "text": "Don't touch the patient!",
+  "asr": "Don't touch the patient.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6792
+ },
+ {
+  "kind": "s",
+  "key": "0b23766a",
+  "text": "Wait for the result of the examination.",
+  "asr": "Wait for the result of the examination.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "fd6eea51",
+  "text": "Give CPR if needed.",
+  "asr": "Give CPR if needed.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7560
+ },
+ {
+  "kind": "s",
+  "key": "dfdc4f47",
+  "text": "Follow its voice instructions like \"Stand clear\" or \"Press the button to shock.\"",
+  "asr": "Follow its voice instructions like stand clear or press the button to shock.",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 21960
+ },
+ {
+  "kind": "s",
+  "key": "4c15eeec",
+  "text": "This tells you exactly what to do.",
+  "asr": "This tells you exactly what to do.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9696
+ },
+ {
+  "kind": "s",
+  "key": "696be005",
+  "text": "If the heart is in danger, press a button to give a safe electric shock.",
+  "asr": "If the heart is in danger, press a button to give a safe electric shock.",
+  "wer": 0.0,
+  "dur": 4.11,
+  "bytes": 18888
+ },
+ {
+  "kind": "s",
+  "key": "b0468dcb",
+  "text": "This can help the heart start beating normally again.",
+  "asr": "This can help the heart start beating normally again.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "45f2a414",
+  "text": "Where Can You Find AEDs?",
+  "asr": "Where can you find AEDs?",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "93c7784f",
+  "text": "You can find AEDs in many public places like schools, bus stations, shopping centers, gyms, and airports.",
+  "asr": "You can find AEDs in many public places like schools, bus stations, shopping centers, gyms, and airports.",
+  "wer": 0.0,
+  "dur": 7.28,
+  "bytes": 34032
+ },
+ {
+  "kind": "s",
+  "key": "8febec3d",
+  "text": "They are often in red or green boxes with a clear sign.",
+  "asr": "They are often in red or green boxes with a clear sign.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 16152
+ },
+ {
+  "kind": "s",
+  "key": "27573b6f",
+  "text": "If an AED is not around, send someone to get one and give CPR while waiting.",
+  "asr": "If an AED is not around, send someone to get one and give CPR while waiting.",
+  "wer": 0.0,
+  "dur": 5.2,
+  "bytes": 23592
+ },
+ {
+  "kind": "s",
+  "key": "db5ed8d0",
+  "text": "Don't forget to call 120 for help.",
+  "asr": "Don't forget to call 120 for help.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12336
+ },
+ {
+  "kind": "s",
+  "key": "611e4b6a",
+  "text": "AEDs are simple, safe, and can save lives.",
+  "asr": "AEDs are simple safe and can save lives.",
+  "wer": 0.0,
+  "dur": 3.05,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "d23abc19",
+  "text": "By learning what they are and where to find them, you can help someone in need.",
+  "asr": "By learning what they are and where to find them, you can help someone in need.",
+  "wer": 0.0,
+  "dur": 3.9,
+  "bytes": 19128
+ },
+ {
+  "kind": "s",
+  "key": "4d4e0deb",
+  "text": "Rick used to be a child who never dared to express his true thoughts.",
+  "asr": "Rick used to be a child who never dared to express his true thoughts.",
+  "wer": 0.0,
+  "dur": 4.15,
+  "bytes": 19584
+ },
+ {
+  "kind": "s",
+  "key": "3a3c8db8",
+  "text": "He always agreed with everything his friends said.",
+  "asr": "He always agreed with everything his friends said.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 14016
+ },
+ {
+  "kind": "s",
+  "key": "1f80a982",
+  "text": "One day, he and his friends were discussing whether middle school students should bring their phones to school.",
+  "asr": "One day, he and his friends were discussing whether middle school students should bring their phones to school.",
+  "wer": 0.0,
+  "dur": 5.7,
+  "bytes": 26712
+ },
+ {
+  "kind": "s",
+  "key": "551fe143",
+  "text": "His friends all thought they should, but Rick didn't agree.",
+  "asr": "His friends all thought they should, but Rick didn't agree.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "27f7cd14",
+  "text": "However, because he didn't have the courage to speak out his mind, he chose to agree with them.",
+  "asr": "However, because he didn't have the courage to speak out his mind, he chose to agree with them.",
+  "wer": 0.0,
+  "dur": 5.11,
+  "bytes": 24000
+ },
+ {
+  "kind": "s",
+  "key": "29d7126d",
+  "text": "But he knew that always going against his own will to agree with others made him feel very uncomfortable.",
+  "asr": "But he knew that always going against his own will, to agree with others, made him feel very uncomfortable.",
+  "wer": 0.0,
+  "dur": 6.32,
+  "bytes": 30384
+ },
+ {
+  "kind": "s",
+  "key": "2b9bbb45",
+  "text": "So he told his mum about this.",
+  "asr": "So he told his mom about this.",
+  "wer": 0.143,
+  "dur": 1.77,
+  "bytes": 8808
+ },
+ {
+  "kind": "s",
+  "key": "10cf5d48",
+  "text": "\"I just can't tell people what I really think or want. It's too difficult for me,\" said Rick.",
+  "asr": "I just can't tell people what I really think or want. It's too difficult for me,\" said Rick.",
+  "wer": 0.0,
+  "dur": 5.49,
+  "bytes": 24528
+ },
+ {
+  "kind": "s",
+  "key": "c27a7f4c",
+  "text": "\"You can't or you don't want to?\" Mum asked patiently.",
+  "asr": "You can't or you don't want to. Mum asked patiently.",
+  "wer": 0.0,
+  "dur": 3.15,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "d681f528",
+  "text": "\"I guess I don't want to. I'm afraid of being different,\" answered Rick.",
+  "asr": "I guess I don't want to. I'm afraid of being different,\" answered Rick.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 17640
+ },
+ {
+  "kind": "s",
+  "key": "7e013f0e",
+  "text": "His mum smiled and handed him a famous book, The Analects of Confucius.",
+  "asr": "His mum smiled and handed him a famous book, The Analects of Confucius.",
+  "wer": 0.0,
+  "dur": 4.57,
+  "bytes": 21504
+ },
+ {
+  "kind": "s",
+  "key": "f88f124e",
+  "text": "Rick knew the book but he didn't know what his mum meant.",
+  "asr": "Rick knew the book, but he didn't know what his mum meant.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 13056
+ },
+ {
+  "kind": "s",
+  "key": "d37fb102",
+  "text": "However, he started reading the book every night before bed.",
+  "asr": "However, he started reading the book every night before bed.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15984
+ },
+ {
+  "kind": "s",
+  "key": "11e6c2ed",
+  "text": "One day, he read the phrase, \"Gentlemen have peace but disagree; petty people agree but have no peace.\"",
+  "asr": "One day, he read the phrase, Gentlemen have peace but disagree, Petty people agree but have no peace.",
+  "wer": 0.0,
+  "dur": 6.44,
+  "bytes": 28968
+ },
+ {
+  "kind": "s",
+  "key": "a6a823c9",
+  "text": "He didn't understand it, so he asked his mum.",
+  "asr": "He didn't understand it, so he asked his mom.",
+  "wer": 0.111,
+  "dur": 2.55,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "cee23b22",
+  "text": "\"It means gentlemen achieve harmony, but they don't just blindly agree with others.",
+  "asr": "It means gentlemen achieve harmony, but they don't just blindly agree with others.",
+  "wer": 0.0,
+  "dur": 4.7,
+  "bytes": 22152
+ },
+ {
+  "kind": "s",
+  "key": "6cbbf026",
+  "text": "They have their own ideas, and they can tell the truth bravely.",
+  "asr": "They have their own ideas, and they can tell the truth bravely.",
+  "wer": 0.0,
+  "dur": 3.4,
+  "bytes": 16032
+ },
+ {
+  "kind": "s",
+  "key": "17446286",
+  "text": "Petty people agree easily, but they don't achieve true harmony in their hearts.\" His mum explained.",
+  "asr": "Petty people agree easily, but they don't achieve true harmony in their hearts. His mum explained.",
+  "wer": 0.0,
+  "dur": 5.59,
+  "bytes": 25560
+ },
+ {
+  "kind": "s",
+  "key": "9b7a384b",
+  "text": "Suddenly, Rick was inspired and realized that having different ideas was not a bad thing at all.",
+  "asr": "Suddenly, Rick was inspired and realized that having different ideas was not a bad thing at all.",
+  "wer": 0.0,
+  "dur": 5.99,
+  "bytes": 27792
+ },
+ {
+  "kind": "s",
+  "key": "ce9aa0a1",
+  "text": "He was very thankful for the book.",
+  "asr": "He was very thankful for the book.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9096
+ },
+ {
+  "kind": "s",
+  "key": "49e71773",
+  "text": "He decided to be brave enough to express his own thoughts.",
+  "asr": "He decided to be brave enough to express his own thoughts.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14904
+ },
+ {
+  "kind": "s",
+  "key": "e344a171",
+  "text": "He did as he said.",
+  "asr": "He did as he said.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 7080
+ },
+ {
+  "kind": "s",
+  "key": "131edc1b",
+  "text": "From then on, he was no longer afraid to speak his mind.",
+  "asr": "From then on, he was no longer afraid to speak his mind.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 15720
+ },
+ {
+  "kind": "s",
+  "key": "b48f2b91",
+  "text": "To his surprise, he found that the friendship had become even stronger!",
+  "asr": "To his surprise, he found that the friendship had become even stronger.",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 18840
+ },
+ {
+  "kind": "s",
+  "key": "ba22af4f",
+  "text": "Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening.",
+  "asr": "Back in 1999, an American exchange teacher, Ronald Sakolsky, was deeply touched by Yin Yuzhan's hard work on desert greening.",
+  "wer": 0.045,
+  "dur": 8.84,
+  "bytes": 40368
+ },
+ {
+  "kind": "s",
+  "key": "9bf0089b",
+  "text": "So he raised 5,000 dollars to support her work in the Mu Us Desert.",
+  "asr": "so he raised $5,000 to support her work in the Muos desert.",
+  "wer": 0.2,
+  "dur": 4.52,
+  "bytes": 21648
+ },
+ {
+  "kind": "s",
+  "key": "07d47eea",
+  "text": "The two lost contact after donation.",
+  "asr": "The two lost contact after donation.",
+  "wer": 0.0,
+  "dur": 2.39,
+  "bytes": 11640
+ },
+ {
+  "kind": "s",
+  "key": "74d7c7a2",
+  "text": "But Yin never forgot his help.",
+  "asr": "But Yin never forgot his help.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 9912
+ },
+ {
+  "kind": "s",
+  "key": "44e253d7",
+  "text": "Today, that 5,000-dollar donation has finally grown into over 50,000 trees.",
+  "asr": "Today, that $5,000 donation has finally grown into over 50,000 trees.",
+  "wer": 0.071,
+  "dur": 5.97,
+  "bytes": 28320
+ },
+ {
+  "kind": "s",
+  "key": "e78da932",
+  "text": "The desert has turned into thick woods, where wild animals come back and sandstorms are well controlled.",
+  "asr": "The desert has turned into thick woods, where wild animals come back and sandstorms are well controlled.",
+  "wer": 0.0,
+  "dur": 6.16,
+  "bytes": 28296
+ },
+ {
+  "kind": "s",
+  "key": "1f5d1b73",
+  "text": "Missing the kind foreign friend all the time, Yin made a public video and invited Sakolsky to see the forest for himself.",
+  "asr": "Missing the kind foreign friend all the time, Yin made a public video and invited Sakolsky to see the forest for himself.",
+  "wer": 0.0,
+  "dur": 7.49,
+  "bytes": 34320
+ },
+ {
+  "kind": "s",
+  "key": "241279bd",
+  "text": "The video spread quickly online.",
+  "asr": "The video spread quickly online.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "dae62a22",
+  "text": "An online user wrote, \"You give me a drop of water, I return a sea. You plant a single tree, I give back a spring.\"",
+  "asr": "An online user wrote, you give me a drop of water, I return a sea. You plant a single tree, I give back a spring.",
+  "wer": 0.0,
+  "dur": 7.25,
+  "bytes": 32232
+ },
+ {
+  "kind": "s",
+  "key": "5ae2e24b",
+  "text": "With people's help, they talked through a video call within 48 hours.",
+  "asr": "With people's help, they talked through a video call within 48 hours.",
+  "wer": 0.0,
+  "dur": 4.18,
+  "bytes": 19824
+ },
+ {
+  "kind": "s",
+  "key": "33e989ee",
+  "text": "Learning his small kindness created such great changes, Sakolsky felt greatly surprised and excited.",
+  "asr": "Learning his small kindness created such great changes, Sakolsky felt greatly surprised and excited.",
+  "wer": 0.0,
+  "dur": 6.26,
+  "bytes": 29160
+ },
+ {
+  "kind": "s",
+  "key": "2bfe0ba5",
+  "text": "Sakolsky has always loved Chinese culture and kept sharing what he learnt in China with his students after returning home.",
+  "asr": "Sakolsky has always loved Chinese culture and kept sharing what he learnt in China with his students after returning home.",
+  "wer": 0.0,
+  "dur": 7.28,
+  "bytes": 33744
+ },
+ {
+  "kind": "s",
+  "key": "49782abb",
+  "text": "He gladly accepted Yin's invitation and hoped to plant trees together in person.",
+  "asr": "He gladly accepted Yin's invitation and hoped to plant trees together in person.",
+  "wer": 0.0,
+  "dur": 5.02,
+  "bytes": 24744
+ },
+ {
+  "kind": "s",
+  "key": "d232d464",
+  "text": "This moving story attracts wide attention online.",
+  "asr": "This moving story attracts wide attention online.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 14160
+ },
+ {
+  "kind": "s",
+  "key": "f7c25956",
+  "text": "More international friends have joined the tree-planting activity to make the earth greener.",
+  "asr": "More international friends have joined the tree planting activity to make the Earth greener.",
+  "wer": 0.0,
+  "dur": 5.05,
+  "bytes": 24912
+ },
+ {
+  "kind": "s",
+  "key": "1b67dffc",
+  "text": "The lasting friendship and joint efforts fully show that all humans share one common home, and that kindness will always take root and grow strong.",
+  "asr": "The lasting friendship and joint efforts fully show that all humans share one common home, and that kindness will always take root and grow strong.",
+  "wer": 0.0,
+  "dur": 8.93,
+  "bytes": 40344
+ },
+ {
+  "kind": "s",
+  "key": "613e6dca",
+  "text": "Many English learners like to write long sentences in their compositions.",
+  "asr": "Many English learners like to write long sentences in their compositions.",
+  "wer": 0.0,
+  "dur": 4.5,
+  "bytes": 21408
+ },
+ {
+  "kind": "s",
+  "key": "0cf8d558",
+  "text": "They want to impress others by showing off their rich vocabulary and perfect grammar skills.",
+  "asr": "They want to impress others by showing off their rich vocabulary and perfect grammar skills.",
+  "wer": 0.0,
+  "dur": 5.64,
+  "bytes": 25920
+ },
+ {
+  "kind": "s",
+  "key": "8d8571cc",
+  "text": "But remember, \"wordy\" sentences, or sentences that are unnecessarily long, can stop readers from understanding their real meaning.",
+  "asr": "But remember, wordy sentences, or sentences that are unnecessarily long, can stop readers from understanding their real meaning.",
+  "wer": 0.0,
+  "dur": 8.17,
+  "bytes": 38160
+ },
+ {
+  "kind": "s",
+  "key": "5891d8d3",
+  "text": "In a well-written sentence, every word should serve a purpose and be in the right place.",
+  "asr": "In a well-written sentence, every word should serve a purpose and be in the right place.",
+  "wer": 0.0,
+  "dur": 4.81,
+  "bytes": 21984
+ },
+ {
+  "kind": "s",
+  "key": "fd4e24ed",
+  "text": "Let's look at an example of a wordy sentence: \"There is currently a lively, ongoing debate among many university teachers and other experts who study human nature, during which arguments are being presented about what it means that so many young people who live in our society today are so interested in stories about superheroes.\"",
+  "asr": "Let's look at an example of a wordy sentence. There is currently a lively, ongoing debate among many university teachers and other experts who study human nature, during which arguments are being presented about what it means that so many young people who live in our society today are so interested in stories about superheroes.",
+  "wer": 0.0,
+  "dur": 20.15,
+  "bytes": 92448
+ },
+ {
+  "kind": "s",
+  "key": "44833a8a",
+  "text": "Can you easily understand this 46-word sentence?",
+  "asr": "Can you easily understand this 46-word sentence?",
+  "wer": 0.0,
+  "dur": 3.16,
+  "bytes": 15480
+ },
+ {
+  "kind": "s",
+  "key": "5587bc0b",
+  "text": "Well, you're not alone if you can't.",
+  "asr": "Well, you're not alone if you can't.",
+  "wer": 0.0,
+  "dur": 1.76,
+  "bytes": 8976
+ },
+ {
+  "kind": "s",
+  "key": "66cbca1a",
+  "text": "In one interview, researchers found that only 25 percent of people could easily understand it.",
+  "asr": "In one interview, researchers found that only 25% of people could easily understand it.",
+  "wer": 0.0,
+  "dur": 5.83,
+  "bytes": 27840
+ },
+ {
+  "kind": "s",
+  "key": "7cc6513c",
+  "text": "Most readers felt confused after reading it once.",
+  "asr": "Most readers felt confused after reading at once.",
+  "wer": 0.125,
+  "dur": 2.99,
+  "bytes": 14808
+ },
+ {
+  "kind": "s",
+  "key": "41f39fb0",
+  "text": "What if we rewrite this sentence to be more direct?",
+  "asr": "What if we rewrite this sentence to be more direct?",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 13080
+ },
+ {
+  "kind": "s",
+  "key": "01efdcfc",
+  "text": "Now, contrast the 46-word sentence with this much simpler one: \"University teachers are discussing why young people like superhero stories.\"",
+  "asr": "Now, contrast the 46-word sentence with this much simpler one. University teachers are discussing why young people like superhero stories.",
+  "wer": 0.0,
+  "dur": 9.27,
+  "bytes": 42480
+ },
+ {
+  "kind": "s",
+  "key": "cca59e59",
+  "text": "See? It is much easier to understand and it still expresses exactly the same main point.",
+  "asr": "See, it is much easier to understand, and it still expresses exactly the same main point.",
+  "wer": 0.0,
+  "dur": 5.56,
+  "bytes": 26208
+ },
+ {
+  "kind": "s",
+  "key": "d0da8f1a",
+  "text": "Here are three useful tips to help you avoid wordy sentences in your writing.",
+  "asr": "Here are three useful tips to help you avoid wordy sentences in your writing.",
+  "wer": 0.0,
+  "dur": 4.61,
+  "bytes": 22200
+ },
+ {
+  "kind": "s",
+  "key": "5d1acc30",
+  "text": "Tip 1: Use active voice instead of passive voice.",
+  "asr": "Tip one, use active voice instead of passive voice.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "2c334750",
+  "text": "For example, say \"The family bought a new car.\" instead of \"A new car was bought by the family.\"",
+  "asr": "For example, say, the family bought a new car, instead of a new car was bought by the family.",
+  "wer": 0.0,
+  "dur": 5.71,
+  "bytes": 25776
+ },
+ {
+  "kind": "s",
+  "key": "18ab5116",
+  "text": "Tip 2: Avoid long, wordy phrases.",
+  "asr": "Tip 2, avoid long, wordy phrases.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "c5959a2f",
+  "text": "Instead of using the four-word phrase \"as a matter of fact\", just use the short form \"in fact\".",
+  "asr": "Instead of using the forward phrase, as a matter of fact, just use the short form in fact.",
+  "wer": 0.105,
+  "dur": 5.44,
+  "bytes": 25944
+ },
+ {
+  "kind": "s",
+  "key": "ff7a4853",
+  "text": "Tip 3: Put short sentences together when possible.",
+  "asr": "Tip 3, put short sentences together when possible.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 14856
+ },
+ {
+  "kind": "s",
+  "key": "5b86ae1f",
+  "text": "For example, instead of writing \"Ann likes the book, and her best friend Mary likes it too,\" say \"Both Ann and her best friend Mary like the book.\"",
+  "asr": "For example, instead of writing, Anne likes the book, and her best friend Mary likes it too. Say, both Anne and her best friend Mary like the book.",
+  "wer": 0.071,
+  "dur": 8.64,
+  "bytes": 38832
+ },
+ {
+  "kind": "s",
+  "key": "bc1ac694",
+  "text": "By following these simple but helpful tips, you can make your writing clearer and more enjoyable for your readers.",
+  "asr": "By following these simple but helpful tips, you can make your writing clearer and more enjoyable for your readers.",
+  "wer": 0.0,
+  "dur": 6.43,
+  "bytes": 29088
+ },
+ {
+  "kind": "s",
+  "key": "9d9a2dbd",
+  "text": "For many people around the world, the third Sunday in June is a day to honour their fathers.",
+  "asr": "For many people around the world, the third Sunday in June is a day to honor their fathers.",
+  "wer": 0.056,
+  "dur": 5.48,
+  "bytes": 25632
+ },
+ {
+  "kind": "s",
+  "key": "3dd06ec0",
+  "text": "It is Father's Day, a day to recognize the important role fathers play in the family.",
+  "asr": "It is Father's Day, a day to recognize the important role fathers play in the family.",
+  "wer": 0.0,
+  "dur": 5.12,
+  "bytes": 24552
+ },
+ {
+  "kind": "s",
+  "key": "862aaeda",
+  "text": "People celebrate it in many different and interesting ways.",
+  "asr": "People celebrate it in many different and interesting ways.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 16392
+ },
+ {
+  "kind": "s",
+  "key": "38967a86",
+  "text": "For example, some people give their fathers gifts, while others cook a special meal for them.",
+  "asr": "For example, some people give their father's gifts, while others cook a special meal for them.",
+  "wer": 0.0,
+  "dur": 5.01,
+  "bytes": 24336
+ },
+ {
+  "kind": "s",
+  "key": "f5ba10b5",
+  "text": "In recent years, more and more people have started to take Father's Day seriously.",
+  "asr": "In recent years, more and more people have started to take Father's Day seriously.",
+  "wer": 0.0,
+  "dur": 4.54,
+  "bytes": 21480
+ },
+ {
+  "kind": "s",
+  "key": "08975ef2",
+  "text": "Father is just as important to a child as mother is.",
+  "asr": "Father is just as important to a child as mother is.",
+  "wer": 0.0,
+  "dur": 3.28,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "ef19a6bf",
+  "text": "Children depend on their fathers for their physical and emotional health.",
+  "asr": "Children depend on their fathers for their physical and emotional health.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 19008
+ },
+ {
+  "kind": "s",
+  "key": "fbc9ac3e",
+  "text": "What's more, fathers teach children important lessons and set good examples for them.",
+  "asr": "What's more, fathers teach children important lessons and set good examples for them.",
+  "wer": 0.0,
+  "dur": 5.01,
+  "bytes": 23880
+ },
+ {
+  "kind": "s",
+  "key": "d373d3c6",
+  "text": "Fathers' love and care can make a big difference to children's growth.",
+  "asr": "Father's love and care can make a big difference to children's growth.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18624
+ },
+ {
+  "kind": "s",
+  "key": "134b1720",
+  "text": "Father is also a hero in his child's eyes.",
+  "asr": "Father is also a hero and his child dies.",
+  "wer": 0.333,
+  "dur": 2.49,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "f320613b",
+  "text": "For daughters, father is the first man they look up to.",
+  "asr": "For daughters, father is the first man they look up to.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14784
+ },
+ {
+  "kind": "s",
+  "key": "6233179e",
+  "text": "While for sons, father is an inspiring person and the strongest man in their lives.",
+  "asr": "While for sons, Father is an inspiring person and the strongest man in their lives.",
+  "wer": 0.0,
+  "dur": 4.99,
+  "bytes": 24072
+ },
+ {
+  "kind": "s",
+  "key": "23a91507",
+  "text": "In a word, fathers play an important part in shaping their children's lives.",
+  "asr": "In a word, fathers play an important part in shaping their children's lives.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20496
+ },
+ {
+  "kind": "s",
+  "key": "1172d6e8",
+  "text": "A woman came up with the idea of Father's Day.",
+  "asr": "A woman came up with the idea of Father's Day.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "d7e6eec8",
+  "text": "She wanted a special day to honour her father, who raised six children alone after his wife died.",
+  "asr": "She wanted a special day to honor her father, who raised six children alone after his wife died.",
+  "wer": 0.056,
+  "dur": 5.65,
+  "bytes": 26568
+ },
+ {
+  "kind": "s",
+  "key": "1b2acaeb",
+  "text": "Life was quite hard for the poor family, but her father never gave up.",
+  "asr": "Life was quite hard for the poor family, but her father never gave up.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 18624
+ },
+ {
+  "kind": "s",
+  "key": "f5ca7094",
+  "text": "She understood how much her father had done for them.",
+  "asr": "She understood how much her father had done for them.",
+  "wer": 0.0,
+  "dur": 2.71,
+  "bytes": 13368
+ },
+ {
+  "kind": "s",
+  "key": "c446c974",
+  "text": "She believed that fathers should also be honoured for their hard work and love.",
+  "asr": "She believed that fathers should also be honored for their hard work and love.",
+  "wer": 0.071,
+  "dur": 4.12,
+  "bytes": 20136
+ },
+ {
+  "kind": "s",
+  "key": "6c55ace0",
+  "text": "The first Father's Day was celebrated in 1910.",
+  "asr": "The first Father's Day was celebrated in 1910.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15960
+ },
+ {
+  "kind": "s",
+  "key": "46b40745",
+  "text": "Later, it became a national holiday in the United States.",
+  "asr": "Later, it became a national holiday in the United States.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 16104
+ },
+ {
+  "kind": "s",
+  "key": "8b5ca644",
+  "text": "People soon began to celebrate it in other countries, too.",
+  "asr": "People soon began to celebrate it in other countries, too.",
+  "wer": 0.0,
+  "dur": 3.32,
+  "bytes": 16152
+ },
+ {
+  "kind": "s",
+  "key": "670b5cf8",
+  "text": "Father's Day is more than a celebration.",
+  "asr": "Father's Day is more than a celebration.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12456
+ },
+ {
+  "kind": "s",
+  "key": "7dbc811d",
+  "text": "It is a day to remember the love and hard work fathers give, and to think about the role they play in our lives.",
+  "asr": "It is a day to remember the love and hard work fathers give, and to think about the role they play in our lives.",
+  "wer": 0.0,
+  "dur": 6.43,
+  "bytes": 31056
+ },
+ {
+  "kind": "s",
+  "key": "b776e0f2",
+  "text": "So it is important to show our love and thanks on that day.",
+  "asr": "So it is important to show our love, and thanks on that day.",
+  "wer": 0.0,
+  "dur": 3.41,
+  "bytes": 15624
+ },
+ {
+  "kind": "s",
+  "key": "02cf4adb",
+  "text": "(Wang Tao and Sun Lin are talking about China's space technology after school.).",
+  "asr": "Wang Tao and Sun Lin are talking about China's space technology after school.",
+  "wer": 0.0,
+  "dur": 4.52,
+  "bytes": 21888
+ },
+ {
+  "kind": "s",
+  "key": "d4377f54",
+  "text": "Wang Tao: Hey, Sun Lin. What did you do last weekend?",
+  "asr": "Wang Tao, hey, Sun Lien, what did you do last weekend?",
+  "wer": 0.091,
+  "dur": 3.65,
+  "bytes": 17040
+ },
+ {
+  "kind": "s",
+  "key": "f7c76c61",
+  "text": "Sun Lin: I visited the space museum. I've learned a lot about China's space technology there. It's developing so fast!",
+  "asr": "So when lean, I visited the space museum. I've learned a lot about China's space technology there. It's developing so fast.",
+  "wer": 0.15,
+  "dur": 7.52,
+  "bytes": 34656
+ },
+ {
+  "kind": "s",
+  "key": "665a2f0b",
+  "text": "Wang Tao: That's true. China has achieved a lot in space missions.",
+  "asr": "Wang Tao, that's true. China has achieved a lot in space missions.",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 19176
+ },
+ {
+  "kind": "s",
+  "key": "30994ed5",
+  "text": "Sun Lin: Over the years, researchers and astronauts have worked hard to achieve what we have today. They are our heroes.",
+  "asr": "Swen Lean, over the years, researchers and astronauts have worked hard to achieve what we have today. They are our heroes.",
+  "wer": 0.095,
+  "dur": 7.03,
+  "bytes": 32256
+ },
+ {
+  "kind": "s",
+  "key": "0ce122dd",
+  "text": "Wang Tao: I agree. And I feel proud of them and our country.",
+  "asr": "Wang Tao, I agree, and I feel proud of them and our country.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 16608
+ },
+ {
+  "kind": "s",
+  "key": "cb61c4cd",
+  "text": "Sun Lin: So do I. How many astronauts have been to space?",
+  "asr": "Swin lean, so do I how many astronauts have been to space.",
+  "wer": 0.167,
+  "dur": 3.41,
+  "bytes": 16776
+ },
+ {
+  "kind": "s",
+  "key": "de19b310",
+  "text": "Wang Tao: I know over 30 Chinese astronauts have travelled to space.",
+  "asr": "Wang Tao, I know over 30 Chinese astronauts have traveled to space.",
+  "wer": 0.083,
+  "dur": 4.41,
+  "bytes": 20640
+ },
+ {
+  "kind": "s",
+  "key": "3c70cba3",
+  "text": "Sun Lin: Who do you admire the most?",
+  "asr": "Swen Lean, who do you admire the most?",
+  "wer": 0.25,
+  "dur": 2.33,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "34eb8b06",
+  "text": "Wang Tao: I admire Liu Yang the most. She is the first Chinese woman to go into space. What about you?",
+  "asr": "Wang Tao, I admire Liu Yang the most. She is the first Chinese woman to go into space. What about you?",
+  "wer": 0.0,
+  "dur": 6.64,
+  "bytes": 30096
+ },
+ {
+  "kind": "s",
+  "key": "3aa5237b",
+  "text": "Sun Lin: Nie Haisheng is my favourite astronaut. He has been to space three times.",
+  "asr": "Sun Lin, Nia Haisheng is my favorite astronaut. He has been to space three times.",
+  "wer": 0.133,
+  "dur": 5.05,
+  "bytes": 23472
+ },
+ {
+  "kind": "s",
+  "key": "e7d38365",
+  "text": "Wang Tao: He is so great! Do you want to be an astronaut in the future?",
+  "asr": "Wang Tao, he is so great. Do you want to be an astronaut in the future?",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18384
+ },
+ {
+  "kind": "s",
+  "key": "98c11373",
+  "text": "Sun Lin: Yes, I do. I know it's really hard, but if I work hard, nothing is impossible.",
+  "asr": "Swen lean, yes, I do. I know it's really hard, but if I work hard, nothing is impossible.",
+  "wer": 0.111,
+  "dur": 5.67,
+  "bytes": 25704
+ },
+ {
+  "kind": "s",
+  "key": "209cf899",
+  "text": "There was a mysterious shop called \"Time Bank\".",
+  "asr": "There was a mysterious shop called Time Bank.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 10560
+ },
+ {
+  "kind": "s",
+  "key": "07d658d3",
+  "text": "The owner said that he could exchange something for time with customers.",
+  "asr": "The owner said that he could exchange something for time with customers.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 18336
+ },
+ {
+  "kind": "s",
+  "key": "3fac7a25",
+  "text": "One day, a young man named Tom walked into the shop, curious about the owner's business.",
+  "asr": "One day, a young man named Tom walked into the shop, curious about the owner's business.",
+  "wer": 0.0,
+  "dur": 5.3,
+  "bytes": 24000
+ },
+ {
+  "kind": "s",
+  "key": "0eae700c",
+  "text": "Tom asked, \"Can I exchange time for money?\"",
+  "asr": "Tom asked, can I exchange time for money?",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12528
+ },
+ {
+  "kind": "s",
+  "key": "5138ba6b",
+  "text": "The owner smiled and answered, \"Certainly, but you must give me a period of your youth.\"",
+  "asr": "The owner smiled and answered, certainly, but you must give me a period of your youth.",
+  "wer": 0.0,
+  "dur": 4.94,
+  "bytes": 23136
+ },
+ {
+  "kind": "s",
+  "key": "23ff8a2e",
+  "text": "Without a second thought, Tom decided to exchange his lonely childhood, those days with no friends but only books, for money.",
+  "asr": "Without a second thought, Tom decided to exchange his lonely childhood, those days with no friends but only books, for money.",
+  "wer": 0.0,
+  "dur": 7.7,
+  "bytes": 35640
+ },
+ {
+  "kind": "s",
+  "key": "cd6b3312",
+  "text": "After making the deal with the owner, Tom got much money.",
+  "asr": "After making the deal with the owner, Tom got much money.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15072
+ },
+ {
+  "kind": "s",
+  "key": "b6eda262",
+  "text": "Years went by, his career was more successful than before, but his life started to be filled with strange emptiness.",
+  "asr": "Years went by, his career was more successful than before, but his life started to be filled with strange emptiness.",
+  "wer": 0.0,
+  "dur": 6.96,
+  "bytes": 33096
+ },
+ {
+  "kind": "s",
+  "key": "e72c0e1c",
+  "text": "On a quiet night, as he looked through an old photo album, he realized all memories about his childhood had disappeared, even his own image in the photos was unclear.",
+  "asr": "On a quiet night, as he looked through an old photo album, he realized all memories about his childhood had disappeared. Even his own image in the photos was unclear.",
+  "wer": 0.0,
+  "dur": 10.23,
+  "bytes": 46848
+ },
+ {
+  "kind": "s",
+  "key": "903ae6db",
+  "text": "Suddenly, he understood the childhood he spent alone was such valuable time for him to learn to be independent and strong.",
+  "asr": "Suddenly, he understood the childhood he spent alone, was such valuable time for him to learn",
+  "wer": 0.238,
+  "dur": 7.48,
+  "bytes": 34704
+ },
+ {
+  "kind": "s",
+  "key": "0a10d033",
+  "text": "Scared, Tom rushed back to the \"Time Bank\" and asked the owner to stop the deal.",
+  "asr": "Scared, Tom rushed back to the time bank and asked the owner to stop the deal.",
+  "wer": 0.0,
+  "dur": 4.66,
+  "bytes": 21168
+ },
+ {
+  "kind": "s",
+  "key": "ec47e8d8",
+  "text": "The owner said, \"I can return your time, but you must give up everything you have now.\"",
+  "asr": "The owner said, I can return your time, but you must give up everything you have now.",
+  "wer": 0.0,
+  "dur": 4.83,
+  "bytes": 21864
+ },
+ {
+  "kind": "s",
+  "key": "0916d3d4",
+  "text": "He agreed without thinking twice.",
+  "asr": "He agreed without thinking twice.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "f3493cc5",
+  "text": "Although he lost all his money and the achievements of years of hard work, he didn't regret.",
+  "asr": "Although he lost all his money and the achievements of years of hard work, he didn't regret.",
+  "wer": 0.0,
+  "dur": 4.99,
+  "bytes": 23352
+ },
+ {
+  "kind": "s",
+  "key": "288629e4",
+  "text": "Then something unexpected happened.",
+  "asr": "then something unexpected happened.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "72f779d8",
+  "text": "He could recall his childhood clearly.",
+  "asr": "he could recall his childhood clearly.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 9864
+ },
+ {
+  "kind": "s",
+  "key": "952303eb",
+  "text": "At that moment, he felt a sense of peace.",
+  "asr": "At that moment, he felt a sense of peace.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "78eecbe1",
+  "text": "The most valuable things in life aren't material wealth, but the time we spend and the memories we keep.",
+  "asr": "The most valuable things in life aren't material wealth, but the time we spend and the memories we keep.",
+  "wer": 0.0,
+  "dur": 6.24,
+  "bytes": 28800
+ },
+ {
+  "kind": "s",
+  "key": "eda7559d",
+  "text": "Never trade our precious time for short-term wealth.",
+  "asr": "Never trade our precious time for short-term wealth.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13752
+ },
+ {
+  "kind": "s",
+  "key": "adc81098",
+  "text": "Wang Xingxing, a young man from Zhejiang, is known for his work in robotics.",
+  "asr": "Wang Xingxin, a young man from Zhejiang, is known for his work in robotics.",
+  "wer": 0.071,
+  "dur": 4.84,
+  "bytes": 22248
+ },
+ {
+  "kind": "s",
+  "key": "8a95fbc6",
+  "text": "He was born in a poor family in Yuyao.",
+  "asr": "He was born in a poor family in Yuyao.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "d110887b",
+  "text": "Although his family was not rich, he still had a big dream.",
+  "asr": "Although his family was not rich, he still had a big dream.",
+  "wer": 0.0,
+  "dur": 3.38,
+  "bytes": 16032
+ },
+ {
+  "kind": "s",
+  "key": "df25e556",
+  "text": "When he was a middle school student, he greatly amazed his teachers by using old things at home to build model cars and ships.",
+  "asr": "When he was a middle school student, he greatly amazed his teachers by using old things at home to build model cars and ships.",
+  "wer": 0.0,
+  "dur": 7.11,
+  "bytes": 33768
+ },
+ {
+  "kind": "s",
+  "key": "a366c04e",
+  "text": "He studied at Zhejiang Sci-Tech University, where he showed the qualities of a great scientist.",
+  "asr": "He studied at Zhejiang Cytec University, where he showed the qualities of a great scientist.",
+  "wer": 0.125,
+  "dur": 5.51,
+  "bytes": 26112
+ },
+ {
+  "kind": "s",
+  "key": "d8cdb68f",
+  "text": "In 2015, while studying for a master's degree at Shanghai University, he created the XDog and won a prize for it.",
+  "asr": "In 2015, while studying for a master's degree at Shanghai University, he created the x-dog and won a prize for it.",
+  "wer": 0.091,
+  "dur": 7.62,
+  "bytes": 36288
+ },
+ {
+  "kind": "s",
+  "key": "c4a94906",
+  "text": "His inventions are changing many people's lives.",
+  "asr": "His inventions are changing many people's lives.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 14520
+ },
+ {
+  "kind": "s",
+  "key": "4ce68074",
+  "text": "In 2016, Wang founded the Unitree Robotics Company.",
+  "asr": "In 2016, Wang founded the Unitary Robotics Company.",
+  "wer": 0.111,
+  "dur": 3.96,
+  "bytes": 18528
+ },
+ {
+  "kind": "s",
+  "key": "35c30670",
+  "text": "The company soon became famous.",
+  "asr": "The company soon became famous.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "3d70424a",
+  "text": "It won many prizes for making four-legged robots.",
+  "asr": "It won many prizes for making four-legged robots.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 15336
+ },
+ {
+  "kind": "s",
+  "key": "7cd6e5a2",
+  "text": "In 2021, its robot \"Benben\" appeared on the Spring Festival Gala, and a G1 robot also showed up at the Beijing Winter Olympics in 2022.",
+  "asr": "In 2021, its robot, Ben-Ben, appeared on the Spring Festival Gala, and a G1 robot also showed up at the Beijing Winter Olympics in 2022.",
+  "wer": 0.069,
+  "dur": 10.41,
+  "bytes": 46512
+ },
+ {
+  "kind": "s",
+  "key": "0d33891d",
+  "text": "Wang believes that young people can achieve their dreams if they never give up.",
+  "asr": "Wang believes that young people can achieve their dreams if they never give up.",
+  "wer": 0.0,
+  "dur": 4.52,
+  "bytes": 21192
+ },
+ {
+  "kind": "s",
+  "key": "aa64487c",
+  "text": "It is of great importance that young people should think carefully to learn from him as looking back on his hard experiences.",
+  "asr": "It is of great importance that young people should think carefully to learn from him as looking back on his hard experiences.",
+  "wer": 0.0,
+  "dur": 7.21,
+  "bytes": 33048
+ },
+ {
+  "kind": "s",
+  "key": "1a3093be",
+  "text": "In December 2024, his company made a video to show what the new robot dog B2-W could do.",
+  "asr": "In December 2024, his company made a video to show what the new robot DogB2W could do.",
+  "wer": 0.143,
+  "dur": 6.91,
+  "bytes": 31992
+ },
+ {
+  "kind": "s",
+  "key": "27d5673c",
+  "text": "Many famous people shared this video on social media.",
+  "asr": "Many famous people shared this video on social media.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 16296
+ },
+ {
+  "kind": "s",
+  "key": "55a6f1d1",
+  "text": "As a result, more people started to know about the robot dog and the company.",
+  "asr": "As a result, more people started to know about the robot dog and the company.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "8e0c4b25",
+  "text": "Over the past few years, Wang's company has made great progress.",
+  "asr": "Over the past few years, Wang's company has made great progress.",
+  "wer": 0.0,
+  "dur": 3.85,
+  "bytes": 18192
+ },
+ {
+  "kind": "s",
+  "key": "02a251ba",
+  "text": "Today, he is an idol to many people, and we are looking forward to seeing him climbing over a higher mountain.",
+  "asr": "Today, he is an idol to many people, and we are looking forward to seeing him climbing over a higher mountain.",
+  "wer": 0.0,
+  "dur": 6.33,
+  "bytes": 28968
+ },
+ {
+  "kind": "s",
+  "key": "8fc1ecca",
+  "text": "Since I entered Grade Nine, my attitude towards learning has changed a lot.",
+  "asr": "Since I entered grade 9, my attitude towards learning has changed a lot.",
+  "wer": 0.0,
+  "dur": 4.39,
+  "bytes": 21264
+ },
+ {
+  "kind": "s",
+  "key": "7b60e329",
+  "text": "I used to study only because my parents and teachers asked me to.",
+  "asr": "I used to study, only because my parents and teachers asked me to.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 17904
+ },
+ {
+  "kind": "s",
+  "key": "103dbee2",
+  "text": "Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.",
+  "asr": "Now I realize that learning is my own responsibility, so I study actively and face difficulties bravely.",
+  "wer": 0.0,
+  "dur": 6.88,
+  "bytes": 33312
+ },
+ {
+  "kind": "s",
+  "key": "0c494eb2",
+  "text": "I have also formed some good habits.",
+  "asr": "I have also formed some good habits.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 8976
+ },
+ {
+  "kind": "s",
+  "key": "9bdbf182",
+  "text": "First, I preview lessons before class and take careful notes in class.",
+  "asr": "First, I preview lessons before class and take careful notes in class.",
+  "wer": 0.0,
+  "dur": 4.49,
+  "bytes": 21144
+ },
+ {
+  "kind": "s",
+  "key": "4f9cce33",
+  "text": "Second, I keep a mistake notebook, which I review every weekend.",
+  "asr": "Second, I keep a mistake notebook, which I review every weekend.",
+  "wer": 0.0,
+  "dur": 3.89,
+  "bytes": 18288
+ },
+ {
+  "kind": "s",
+  "key": "f6fa81f8",
+  "text": "Besides, I often discuss hard problems with my classmates.",
+  "asr": "Besides, I often discuss hard problems with my classmates.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 17280
+ },
+ {
+  "kind": "s",
+  "key": "2259549b",
+  "text": "Let's take charge of our own learning and become active learners!",
+  "asr": "Let's take charge of our own learning and become active learners.",
+  "wer": 0.0,
+  "dur": 3.61,
+  "bytes": 17184
+ },
+ {
+  "kind": "s",
+  "key": "75f15f8f",
+  "text": "The more actively we learn, the more progress we will make.",
+  "asr": "The more actively we learn, the more progress we will make.",
+  "wer": 0.0,
+  "dur": 3.11,
+  "bytes": 14592
+ }
+]
