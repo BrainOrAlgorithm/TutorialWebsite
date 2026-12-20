@@ -1,0 +1,2000 @@
+[
+ {
+  "kind": "w",
+  "key": "castle",
+  "text": "castle.",
+  "asr": "Next word, castle.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "food",
+  "text": "food.",
+  "asr": "Next word, food.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "in-the-tree",
+  "text": "in the tree.",
+  "asr": "Next word, in the tree.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "fly-around",
+  "text": "fly around.",
+  "asr": "Next word, fly around.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "be-feel-proud-of",
+  "text": "be proud of.",
+  "asr": "Next word, be proud of.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "get-money-from",
+  "text": "get money from.",
+  "asr": "Next word, get money from.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "do-puzzles",
+  "text": "do puzzles.",
+  "asr": "Next word, do puzzles.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "keep-sth-healthy",
+  "text": "keep something healthy.",
+  "asr": "Next word, keep something healthy.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5856
+ },
+ {
+  "kind": "w",
+  "key": "music-show",
+  "text": "music show.",
+  "asr": "Next word, music show.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "bumper-car",
+  "text": "bumper car.",
+  "asr": "Next word, bumper car.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "bump-into",
+  "text": "bump into.",
+  "asr": "Next word, bump into.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "take-one-s-mind-off",
+  "text": "take one's mind off.",
+  "asr": "Next word, take one's mind off.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6480
+ },
+ {
+  "kind": "w",
+  "key": "be-well-prepared",
+  "text": "be well prepared.",
+  "asr": "Next word, be well prepared.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "it-s-easy-for-sb-to-do-sth",
+  "text": "it's easy for somebody to do something.",
+  "asr": "Next word, it's easy for somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 10152
+ },
+ {
+  "kind": "w",
+  "key": "smartly",
+  "text": "smartly.",
+  "asr": "Next word, smartly.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "emergency-call",
+  "text": "emergency call.",
+  "asr": "Next word, emergency call.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "battery-saver-mode",
+  "text": "battery saver mode.",
+  "asr": "Next word, battery saver mode.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "as-long-as-possible",
+  "text": "as long as possible.",
+  "asr": "Next word, as long as possible.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6456
+ },
+ {
+  "kind": "w",
+  "key": "boil",
+  "text": "boil.",
+  "asr": "Next word, boil.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "unable",
+  "text": "unable.",
+  "asr": "Next word, unable.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "dew",
+  "text": "dew.",
+  "asr": "Next word, do.",
+  "wer": 1.0,
+  "dur": 0.58,
+  "bytes": 2400
+ },
+ {
+  "kind": "w",
+  "key": "family-photo",
+  "text": "family photo.",
+  "asr": "Next word, family photo.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "in",
+  "text": "in.",
+  "asr": "Next word, in.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2328
+ },
+ {
+  "kind": "w",
+  "key": "t-shirt",
+  "text": "T-shirt.",
+  "asr": "Next word, T-shirt.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "father",
+  "text": "father.",
+  "asr": "Next word, father.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "woman",
+  "text": "woman.",
+  "asr": "Next word, woman.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "in-one-s-hand",
+  "text": "in one's hand.",
+  "asr": "Next word, in one's hand.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "every-day",
+  "text": "every day.",
+  "asr": "Next word, every day.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "march",
+  "text": "March.",
+  "asr": "Next word, March.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "t-shirt-n-t",
+  "text": "T-shirt n. T.",
+  "asr": "Next word, T-shirt and T.",
+  "wer": 0.25,
+  "dur": 1.03,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "look-pretty",
+  "text": "look pretty.",
+  "asr": "Next word. Look pretty.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "tennis-ball",
+  "text": "tennis ball.",
+  "asr": "Next word, tennis ball.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "on-a-bus",
+  "text": "on a bus.",
+  "asr": "Next word, on a bus.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-around",
+  "text": "take somebody around.",
+  "asr": "Next word, take somebody around.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6096
+ },
+ {
+  "kind": "w",
+  "key": "boat",
+  "text": "boat.",
+  "asr": "Next word, boat.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "have-a-happy-time",
+  "text": "have a happy time.",
+  "asr": "Next word. Have a happy time.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "68-year-old",
+  "text": "68-year-old.",
+  "asr": "Next word, 68-year-old.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 7224
+ },
+ {
+  "kind": "w",
+  "key": "get-sb-sth",
+  "text": "get somebody something.",
+  "asr": "Next word, get somebody something.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "lunch-time",
+  "text": "lunch time.",
+  "asr": "Next word, lunchtime.",
+  "wer": 1.0,
+  "dur": 0.93,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "68-year-old-adj-68",
+  "text": "68-year-old adj. 68.",
+  "asr": "Next word, 68-year-oldage, 68.",
+  "wer": 0.286,
+  "dur": 2.31,
+  "bytes": 11376
+ },
+ {
+  "kind": "w",
+  "key": "take-sth-to",
+  "text": "take something to.",
+  "asr": "Next word, take something too.",
+  "wer": 0.333,
+  "dur": 1.0,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "granddaughter",
+  "text": "granddaughter.",
+  "asr": "Next word, granddaughter.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "bookshelf",
+  "text": "bookshelf.",
+  "asr": "Next word, bookshelf.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "art-building",
+  "text": "art building.",
+  "asr": "Next word, art building.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "do-exercises",
+  "text": "do exercises.",
+  "asr": "Next word, do exercises.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6768
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-something-about",
+  "text": "tell somebody something about.",
+  "asr": "Next word, tell somebody something about.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "eye",
+  "text": "eye.",
+  "asr": "Next word, I.",
+  "wer": 1.0,
+  "dur": 0.51,
+  "bytes": 2328
+ },
+ {
+  "kind": "w",
+  "key": "tall-and-strong",
+  "text": "tall and strong.",
+  "asr": "Next word, tall and strong.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "have-long-hair",
+  "text": "have long hair.",
+  "asr": "Next word, have long hair.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "music-teacher",
+  "text": "music teacher.",
+  "asr": "Next word, music teacher.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "love-doing",
+  "text": "love doing.",
+  "asr": "Next word, love doing.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4200
+ },
+ {
+  "kind": "s",
+  "key": "ca9dcc9e",
+  "text": "Family Fun Day, A great day with fun activities for families!",
+  "asr": "Family Fun Day, a great day with fun activities for families.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 19032
+ },
+ {
+  "kind": "s",
+  "key": "f1509dcf",
+  "text": "Time: 11 am - 3 pm, Saturday, September 20.",
+  "asr": "Time 11 a.m. 3 p.m. Saturday, September 20.",
+  "wer": 0.0,
+  "dur": 4.14,
+  "bytes": 19152
+ },
+ {
+  "kind": "s",
+  "key": "ea6c8384",
+  "text": "Place: Lake Street, Sydney.",
+  "asr": "Place Lake Street, Sydney.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "e96380a6",
+  "text": "Activities:.",
+  "asr": "Activities",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5304
+ },
+ {
+  "kind": "s",
+  "key": "6648f300",
+  "text": "Jumping castle -- $2.",
+  "asr": "Jumping Castle $2",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "b5ba202c",
+  "text": "Face painting -- $2.",
+  "asr": "Face painting $2.",
+  "wer": 0.0,
+  "dur": 1.74,
+  "bytes": 8664
+ },
+ {
+  "kind": "s",
+  "key": "f4c19532",
+  "text": "Small animal farm -- $4.",
+  "asr": "Small Animal Farm, $4.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 10776
+ },
+ {
+  "kind": "s",
+  "key": "c68851f7",
+  "text": "Music from a band -- $1.",
+  "asr": "Music from a band $1.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 8928
+ },
+ {
+  "kind": "s",
+  "key": "663f3829",
+  "text": "Fun games -- $2.",
+  "asr": "Fun games, $2.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "d0bd67b1",
+  "text": "Price: $8 for a family to enjoy all the activities; $16 for food for one family.",
+  "asr": "Price, $8 for a family to enjoy all the activities, $16 for food for one family.",
+  "wer": 0.0,
+  "dur": 6.51,
+  "bytes": 30888
+ },
+ {
+  "kind": "s",
+  "key": "618f3e93",
+  "text": "Contact us: For more information, call Ms Black at 386-765.",
+  "asr": "Contact us. For more information, call MS Black at 380-6765.",
+  "wer": 0.059,
+  "dur": 5.99,
+  "bytes": 28176
+ },
+ {
+  "kind": "s",
+  "key": "761fd573",
+  "text": "Cathy and her parents live in the countryside in Canada.",
+  "asr": "Kathy and her parents live in the countryside in Canada.",
+  "wer": 0.1,
+  "dur": 3.33,
+  "bytes": 15576
+ },
+ {
+  "kind": "s",
+  "key": "c5b2a3ce",
+  "text": "They have a big house with a big garden.",
+  "asr": "They have a big house with a big garden.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 9840
+ },
+ {
+  "kind": "s",
+  "key": "bbb3a62e",
+  "text": "Their house is near a beautiful lake and there are many green trees and nice flowers.",
+  "asr": "Their house is near a beautiful lake, and there are many green trees and nice flowers.",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 23064
+ },
+ {
+  "kind": "s",
+  "key": "13cf0e64",
+  "text": "Near Cathy's window stands a big tree.",
+  "asr": "near Kathy's window stands a big tree.",
+  "wer": 0.143,
+  "dur": 2.23,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "c68b09a8",
+  "text": "In the tree, there are many big birds.",
+  "asr": "In the tree, there are many big birds.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "380f45c0",
+  "text": "Cathy enjoys watching these birds singing and flying around.",
+  "asr": "Kathy enjoys watching these birds, singing and flying around.",
+  "wer": 0.111,
+  "dur": 3.64,
+  "bytes": 17856
+ },
+ {
+  "kind": "s",
+  "key": "4a74f529",
+  "text": "But there is one problem.",
+  "asr": "But there is one problem.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7320
+ },
+ {
+  "kind": "s",
+  "key": "16fb71c2",
+  "text": "Every week one of the birds flies into the window and breaks it.",
+  "asr": "Every week one of the birds flies into the window and breaks it.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16656
+ },
+ {
+  "kind": "s",
+  "key": "c0140239",
+  "text": "Cathy has no idea what to do with this problem.",
+  "asr": "Kathy has no idea what to do with this problem.",
+  "wer": 0.1,
+  "dur": 2.86,
+  "bytes": 13752
+ },
+ {
+  "kind": "s",
+  "key": "153fa259",
+  "text": "\"My window is broken again,\" Cathy says to her father one day.",
+  "asr": "My window is broken again,\" Kathy says to her father one day.",
+  "wer": 0.083,
+  "dur": 3.66,
+  "bytes": 18024
+ },
+ {
+  "kind": "s",
+  "key": "0e165c92",
+  "text": "Her father comes to her bedroom and puts a piece of new glass in the window.",
+  "asr": "Her father comes to her bedroom and puts a piece of new glass in the window.",
+  "wer": 0.0,
+  "dur": 4.16,
+  "bytes": 19344
+ },
+ {
+  "kind": "s",
+  "key": "b172799c",
+  "text": "Cathy says to herself, \"What can I do to stop the birds from breaking my window?\"",
+  "asr": "Kathy says to herself, What can I do to stop the birds from breaking my window?",
+  "wer": 0.062,
+  "dur": 4.58,
+  "bytes": 21432
+ },
+ {
+  "kind": "s",
+  "key": "6d151668",
+  "text": "Then she has an idea.",
+  "asr": "Then she has an idea.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7056
+ },
+ {
+  "kind": "s",
+  "key": "0db35a26",
+  "text": "\"The birds like to fly into my window because they can't see it.\"",
+  "asr": "The birds like to fly into my window because they can't see it.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16584
+ },
+ {
+  "kind": "s",
+  "key": "1a8b41af",
+  "text": "Then she draws some pictures and puts them on her window.",
+  "asr": "Then she draws some pictures and puts them on her window.",
+  "wer": 0.0,
+  "dur": 3.12,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "6dfcbf58",
+  "text": "The birds can see the window now.",
+  "asr": "The birds can see the window now.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8784
+ },
+ {
+  "kind": "s",
+  "key": "0d502844",
+  "text": "They don't break her window from then on!",
+  "asr": "They don't break her window from then on.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9912
+ },
+ {
+  "kind": "s",
+  "key": "0d66dcc6",
+  "text": "Cathy's parents feel proud of their daughter.",
+  "asr": "Kathy's parents feel proud of their daughter.",
+  "wer": 0.143,
+  "dur": 2.19,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "e51dccee",
+  "text": "From this thing, Cathy learns to solve problems by using her own brain.",
+  "asr": "From this thing, Kathy learns to solve problems by using her own brain.",
+  "wer": 0.077,
+  "dur": 4.32,
+  "bytes": 19920
+ },
+ {
+  "kind": "s",
+  "key": "7f857faa",
+  "text": "A hobby is something that you do for fun.",
+  "asr": "A hobby is something that you do for fun.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "c744d572",
+  "text": "You do it when you have time, but you don't get money from doing it.",
+  "asr": "You do it when you have time, but you don't get money from doing it.",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 16728
+ },
+ {
+  "kind": "s",
+  "key": "479b2737",
+  "text": "Hobbies are fun, and they are also good for you.",
+  "asr": "Hobbies are fun, and they are also good for you.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "35976c03",
+  "text": "Do you know that people who do puzzles can live longer?",
+  "asr": "Do you know that people who do puzzles can live longer?",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "50c531f3",
+  "text": "They can also remember more.",
+  "asr": "They can also remember more.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8280
+ },
+ {
+  "kind": "s",
+  "key": "eb116191",
+  "text": "Even when they are old, they usually have good brains.",
+  "asr": "Even when they are old, they usually have good brains.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "adc1f5e0",
+  "text": "Watching interesting TV shows is great for your body.",
+  "asr": "Watching interesting TV shows is great for your body.",
+  "wer": 0.0,
+  "dur": 3.41,
+  "bytes": 16440
+ },
+ {
+  "kind": "s",
+  "key": "2f6e4a3b",
+  "text": "When you laugh for 15 minutes or more, it exercises your heart and keeps it healthy.",
+  "asr": "When you laugh for 15 minutes or more, it exercises your heart and keeps it healthy.",
+  "wer": 0.0,
+  "dur": 4.68,
+  "bytes": 22824
+ },
+ {
+  "kind": "s",
+  "key": "088626f1",
+  "text": "Going to music shows is also good for the mind.",
+  "asr": "Going to music shows is also good for the mind.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 14016
+ },
+ {
+  "kind": "s",
+  "key": "bc8bad48",
+  "text": "Listening to music can make your heart strong.",
+  "asr": "Listening to music can make your heart strong.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "5f313c89",
+  "text": "Children who play with building blocks are good at thinking.",
+  "asr": "Children who play with building blocks are good at thinking.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 13824
+ },
+ {
+  "kind": "s",
+  "key": "aba2b5cc",
+  "text": "They even talk and read better.",
+  "asr": "They even talk and read better.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "12e35b09",
+  "text": "Building blocks also makes them learn to use their hands to do small things well.",
+  "asr": "Building blocks also makes them learn to use their hands to do small things well.",
+  "wer": 0.0,
+  "dur": 4.71,
+  "bytes": 22416
+ },
+ {
+  "kind": "s",
+  "key": "8c4e9335",
+  "text": "Driving bumper cars can be healthy.",
+  "asr": "Driving bumper cars can be healthy.",
+  "wer": 0.0,
+  "dur": 2.08,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "5a6a8d5e",
+  "text": "Some children sometimes bump other children when they are unhappy.",
+  "asr": "Some children sometimes bump other children when they are unhappy.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18288
+ },
+ {
+  "kind": "s",
+  "key": "3603f82e",
+  "text": "It can be a lot of fun to stop others from bumping into your car.",
+  "asr": "It can be a lot of fun to stop others from bumping into your car.",
+  "wer": 0.0,
+  "dur": 3.52,
+  "bytes": 16776
+ },
+ {
+  "kind": "s",
+  "key": "d1b3030b",
+  "text": "Bumping others in a fun way can make unhappy children laugh.",
+  "asr": "Bumping others in a fun way can make unhappy children laugh.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 17472
+ },
+ {
+  "kind": "s",
+  "key": "dfe5f118",
+  "text": "Hobbies can bring a lot to us and make our life colorful.",
+  "asr": "Hobbies can bring a lot to us and make our life colorful.",
+  "wer": 0.0,
+  "dur": 3.27,
+  "bytes": 16344
+ },
+ {
+  "kind": "s",
+  "key": "75c789c9",
+  "text": "Let's enjoy our hobbies.",
+  "asr": "Let's enjoy our hobbies!",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7560
+ },
+ {
+  "kind": "s",
+  "key": "46056dca",
+  "text": "Music helps us exercise, but why?",
+  "asr": "Music helps us exercise, but why?",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 11520
+ },
+ {
+  "kind": "s",
+  "key": "87dc5fd4",
+  "text": "Experts say there are two main reasons.",
+  "asr": "Experts say there are two main reasons.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9624
+ },
+ {
+  "kind": "s",
+  "key": "35797973",
+  "text": "The first is easy: Music takes our minds off exercise.",
+  "asr": "The first is easy. Music takes our minds off exercise.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 17112
+ },
+ {
+  "kind": "s",
+  "key": "6bd0ea9e",
+  "text": "When we listen to our favorite songs, we think about the exercise less and notice the music more.",
+  "asr": "When we listen to our favorite songs, we think about the exercise less and notice the music more.",
+  "wer": 0.0,
+  "dur": 5.5,
+  "bytes": 26760
+ },
+ {
+  "kind": "s",
+  "key": "f9b0225b",
+  "text": "For example, after 20 minutes of running, our body may be tired.",
+  "asr": "For example, after 20 minutes of running, our body may be tired.",
+  "wer": 0.0,
+  "dur": 3.97,
+  "bytes": 19056
+ },
+ {
+  "kind": "s",
+  "key": "016be13c",
+  "text": "But we may not feel it because we are listening to music.",
+  "asr": "But we may not feel it, because we are listening to music.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "0542dbd9",
+  "text": "So we can exercise a little longer.",
+  "asr": "so we can exercise a little longer.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10752
+ },
+ {
+  "kind": "s",
+  "key": "fed8c7ea",
+  "text": "Music also makes us want to move.",
+  "asr": "Music also makes us want to move.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10272
+ },
+ {
+  "kind": "s",
+  "key": "6ec08b5b",
+  "text": "When we hear exciting music, we always start to move to the beat.",
+  "asr": "When we hear exciting music, we always start to move to the beat.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 16872
+ },
+ {
+  "kind": "s",
+  "key": "c05e36fb",
+  "text": "A fun song also makes us happy, giving us more energy.",
+  "asr": "A fun song also makes us happy, giving us more energy.",
+  "wer": 0.0,
+  "dur": 3.45,
+  "bytes": 16080
+ },
+ {
+  "kind": "s",
+  "key": "d599038f",
+  "text": "But the music shouldn't be too fast.",
+  "asr": "But the music shouldn't be too fast.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9528
+ },
+ {
+  "kind": "s",
+  "key": "9dc85a30",
+  "text": "Usually, songs with 120 to 140 beats every minute (BPM) are the best.",
+  "asr": "Usually, songs with 120 to 140 beats every minute, BPM, are the best.",
+  "wer": 0.0,
+  "dur": 6.62,
+  "bytes": 30336
+ },
+ {
+  "kind": "s",
+  "key": "afa7fab7",
+  "text": "But is that all?",
+  "asr": "But is that all?",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5256
+ },
+ {
+  "kind": "s",
+  "key": "f5a6884c",
+  "text": "Now, a new study by scientist Tom Fritz found something more.",
+  "asr": "Now, a new study by scientist Tom Fritz found something more.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 17064
+ },
+ {
+  "kind": "s",
+  "key": "e0b8455d",
+  "text": "He asked people to exercise in two ways: one time they exercised when listening to music, and the other time they exercised on special machines that let them make music when they moved.",
+  "asr": "He asked people to exercise in two ways. One time they exercised when listening to music, and the other time they exercised on special machines that let them make music when they moved.",
+  "wer": 0.0,
+  "dur": 11.59,
+  "bytes": 55176
+ },
+ {
+  "kind": "s",
+  "key": "11034950",
+  "text": "In the end, most people felt less tired when they made their own music.",
+  "asr": "In the end, most people felt less tired when they made their own music.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 19224
+ },
+ {
+  "kind": "s",
+  "key": "702973ea",
+  "text": "So, when you exercise and make music with others, it feels easier.",
+  "asr": "So when you exercise and make music with others, it feels easier.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 19704
+ },
+ {
+  "kind": "s",
+  "key": "02109f7c",
+  "text": "Fritz thinks it's because people could change it by themselves.",
+  "asr": "Fritz thinks it's because people could change it by themselves.",
+  "wer": 0.0,
+  "dur": 3.32,
+  "bytes": 15792
+ },
+ {
+  "kind": "s",
+  "key": "a8a08859",
+  "text": "They could create the beat themselves and make it go faster and slower.",
+  "asr": "they could create the beat themselves and make it go faster and slower.",
+  "wer": 0.0,
+  "dur": 3.7,
+  "bytes": 17880
+ },
+ {
+  "kind": "s",
+  "key": "66b5daba",
+  "text": "Also, it was a fun group activity.",
+  "asr": "Also, it was a fun group activity.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10536
+ },
+ {
+  "kind": "s",
+  "key": "42ac6aeb",
+  "text": "Making music together made exercise easier and nicer.",
+  "asr": "Making music together made exercise easier and nicer.",
+  "wer": 0.0,
+  "dur": 3.52,
+  "bytes": 17088
+ },
+ {
+  "kind": "s",
+  "key": "41cebc32",
+  "text": "What can you do if you are lost in a forest?",
+  "asr": "What can you do if you're lost in a forest?",
+  "wer": 0.182,
+  "dur": 2.21,
+  "bytes": 11328
+ },
+ {
+  "kind": "s",
+  "key": "0d15ecf5",
+  "text": "When you go into a forest, it is always a good idea to be well prepared.",
+  "asr": "When you go into a forest, it is always a good idea to be well prepared.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 19440
+ },
+ {
+  "kind": "s",
+  "key": "f9fe0909",
+  "text": "What if you get lost in a forest?",
+  "asr": "What if you get lost in a forest?",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9384
+ },
+ {
+  "kind": "s",
+  "key": "edd6c8d3",
+  "text": "Here are some ideas for you.",
+  "asr": "Here are some ideas for you.",
+  "wer": 0.0,
+  "dur": 1.52,
+  "bytes": 7488
+ },
+ {
+  "kind": "s",
+  "key": "3af2979c",
+  "text": "Stay in one place.",
+  "asr": "Stay in one place.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6624
+ },
+ {
+  "kind": "s",
+  "key": "d2ad473c",
+  "text": "If you are lost and don't have anything to direct your way, stay in one place.",
+  "asr": "If you are lost and don't have anything to direct your way, stay in one place.",
+  "wer": 0.0,
+  "dur": 4.37,
+  "bytes": 20712
+ },
+ {
+  "kind": "s",
+  "key": "eaf61c61",
+  "text": "Mark the place with branches or rocks.",
+  "asr": "Mark the place with branches or rocks.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "1c5718b5",
+  "text": "Then people will notice them.",
+  "asr": "then people will notice them.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8256
+ },
+ {
+  "kind": "s",
+  "key": "27077c8f",
+  "text": "And it's easier for people to find you.",
+  "asr": "and it's easier for people to find you.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "f2243c3d",
+  "text": "Use your phone smartly.",
+  "asr": "Use your phone smartly.",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 7296
+ },
+ {
+  "kind": "s",
+  "key": "19537571",
+  "text": "If you are lost in a forest, it may be difficult to get a signal on your phone.",
+  "asr": "If you are lost in a forest, it may be difficult to get a signal on your phone.",
+  "wer": 0.0,
+  "dur": 4.59,
+  "bytes": 22080
+ },
+ {
+  "kind": "s",
+  "key": "c2cddeaf",
+  "text": "Make an emergency call if it still works well.",
+  "asr": "Make an emergency call if it still works well.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "3a7a0149",
+  "text": "Put the phone on battery saver mode.",
+  "asr": "Put the phone on battery saver mode.",
+  "wer": 0.0,
+  "dur": 2.04,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "a397c95c",
+  "text": "This can keep battery power for as long as possible.",
+  "asr": "This can keep battery power for as long as possible.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "bae8cd90",
+  "text": "Find or make a shelter.",
+  "asr": "Find or make a shelter.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7848
+ },
+ {
+  "kind": "s",
+  "key": "8ef8fe19",
+  "text": "If you are lost, look for a shelter.",
+  "asr": "If you are lost, look for a shelter.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "6595ba7e",
+  "text": "It helps keep off sunshine or rain.",
+  "asr": "It helps keep off sunshine or rain.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "9ed1ebd5",
+  "text": "Or make one with leaves and branches.",
+  "asr": "or make one with leaves and branches.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "c4b761e8",
+  "text": "Be sure to keep your clothes dry and you can keep yourself warm.",
+  "asr": "Be sure to keep your clothes dry and you can keep yourself warm.",
+  "wer": 0.0,
+  "dur": 3.41,
+  "bytes": 15624
+ },
+ {
+  "kind": "s",
+  "key": "dba55a39",
+  "text": "Find water.",
+  "asr": "Find water.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 5064
+ },
+ {
+  "kind": "s",
+  "key": "ad12a870",
+  "text": "Water is very important for you.",
+  "asr": "Water is very important for you.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9360
+ },
+ {
+  "kind": "s",
+  "key": "ab7f6d89",
+  "text": "If you are able to make a fire in a clear place, boil water from a stream or river.",
+  "asr": "If you are able to make a fire in a clear place, boil water from a stream or river.",
+  "wer": 0.0,
+  "dur": 4.81,
+  "bytes": 22608
+ },
+ {
+  "kind": "s",
+  "key": "a22eea1d",
+  "text": "However, if you are unable to start a fire, drink the dew from leaves.",
+  "asr": "However, if you are unable to start a fire, drink the dew from leaves.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 19152
+ },
+ {
+  "kind": "s",
+  "key": "c1375077",
+  "text": "Bob: What's this, Jane?",
+  "asr": "Bob, what's this Jane?",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 6912
+ },
+ {
+  "kind": "s",
+  "key": "4a92edcb",
+  "text": "Jane: It's a photo, my family photo.",
+  "asr": "Jane, it's a photo, my family photo.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11448
+ },
+ {
+  "kind": "s",
+  "key": "91331a98",
+  "text": "Bob: Who's that man in a white T-shirt?",
+  "asr": "Bob, who's that man in a white t-shirt?",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 10896
+ },
+ {
+  "kind": "s",
+  "key": "63c568ac",
+  "text": "Jane: He's my father.",
+  "asr": "Jane, he's my father.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7272
+ },
+ {
+  "kind": "s",
+  "key": "a06aac92",
+  "text": "Bob: Is the woman your mother?",
+  "asr": "Bob is the woman your mother.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8784
+ },
+ {
+  "kind": "s",
+  "key": "ef88fd26",
+  "text": "Jane: No, she is my aunt.",
+  "asr": "Jane, no, she is my aunt.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8328
+ },
+ {
+  "kind": "s",
+  "key": "47215671",
+  "text": "Bob: She looks pretty. And what's in your hand?",
+  "asr": "Bob, she looks pretty, and what's in your hand?",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "f9ef697d",
+  "text": "Jane: It is a tennis ball.",
+  "asr": "Jane, it is a tennis ball.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8088
+ },
+ {
+  "kind": "s",
+  "key": "60f47393",
+  "text": "Bob: Do you like tennis?",
+  "asr": "Bob, do you like tennis?",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7200
+ },
+ {
+  "kind": "s",
+  "key": "4ef4e027",
+  "text": "Jane: Yes, I do. I play tennis every day.",
+  "asr": "Jane, yes, I do. I play tennis every day.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "642d0562",
+  "text": "Bob: Do you have a tennis game at school?",
+  "asr": "Bob, do you have a tennis game at school?",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 9840
+ },
+ {
+  "kind": "s",
+  "key": "e0ed4035",
+  "text": "Jane: Yes. Would you like to come and watch it? It's on March 15th.",
+  "asr": "Jane, yes. Would you like to come and watch it? It's on March 15th.",
+  "wer": 0.0,
+  "dur": 4.12,
+  "bytes": 18384
+ },
+ {
+  "kind": "s",
+  "key": "5f82a2c8",
+  "text": "Bob: Sure. I'd love to.",
+  "asr": "Bob, sure, I'd love to.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 7584
+ },
+ {
+  "kind": "s",
+  "key": "f90b6a80",
+  "text": "A · Visiting Grandparents' Farm.",
+  "asr": "of visiting grandparents' farm.",
+  "wer": 0.25,
+  "dur": 1.79,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "56c5226b",
+  "text": "It is Saturday.",
+  "asr": "It is Saturday.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5016
+ },
+ {
+  "kind": "s",
+  "key": "c1e561dd",
+  "text": "Sam and Lucy are on a red bus.",
+  "asr": "Sam and Lucy are on a red bus.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9528
+ },
+ {
+  "kind": "s",
+  "key": "6c9e7e68",
+  "text": "They are going to see their grandparents.",
+  "asr": "they are going to see their grandparents.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "f83fdc34",
+  "text": "Their grandparents live on the farm.",
+  "asr": "Their grandparents live on the farm.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 8928
+ },
+ {
+  "kind": "s",
+  "key": "0bb5aa6f",
+  "text": "They raise many kinds of animals.",
+  "asr": "They raise many kinds of animals.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9696
+ },
+ {
+  "kind": "s",
+  "key": "ca91cc05",
+  "text": "They have rabbits, ducks, pigs, sheep and horses.",
+  "asr": "They have rabbits, ducks, pigs, sheep, and horses.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13848
+ },
+ {
+  "kind": "s",
+  "key": "236f7ca2",
+  "text": "There are many flowers and trees there.",
+  "asr": "There are many flowers and trees there.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "4c90e54a",
+  "text": "Both Sam and Lucy love their grandparents.",
+  "asr": "Both Sam and Lucy love their grandparents.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "ed4b0d5e",
+  "text": "Lucy likes her grandma to take her around the farm.",
+  "asr": "Lucy likes her grandma to take her around the farm.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14040
+ },
+ {
+  "kind": "s",
+  "key": "5e83b6db",
+  "text": "Sam wants his grandfather to help him to make a boat.",
+  "asr": "Sam wants his grandfather to help him to make a boat.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "29ac6b99",
+  "text": "Grandfather is good at this.",
+  "asr": "Grandfather is good at this.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "556fdf21",
+  "text": "Their grandparents are old.",
+  "asr": "Their grandparents are old.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7320
+ },
+ {
+  "kind": "s",
+  "key": "2c407533",
+  "text": "They don't go out to work.",
+  "asr": "They don't go out to work.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 6744
+ },
+ {
+  "kind": "s",
+  "key": "95a47a27",
+  "text": "They like to work on their farm.",
+  "asr": "They like to work on their farm.",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8136
+ },
+ {
+  "kind": "s",
+  "key": "36445417",
+  "text": "Sam and Lucy often help them with the farm work.",
+  "asr": "Sam and Lucy often help them with the farm work.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "24e71392",
+  "text": "They help to feed animals and water the plants and flowers.",
+  "asr": "They help to feed animals and water the plants and flowers.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16776
+ },
+ {
+  "kind": "s",
+  "key": "145bfdfc",
+  "text": "Their grandma makes delicious food for them.",
+  "asr": "Their grandma makes delicious food for them.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "99608cd7",
+  "text": "They have a happy time together.",
+  "asr": "They have a happy time together.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "d12db125",
+  "text": "Chris Michaels is a 68-year-old man.",
+  "asr": "Chris Michaels is a 68-year-old man.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 13344
+ },
+ {
+  "kind": "s",
+  "key": "078dc608",
+  "text": "He can't see anything.",
+  "asr": "He can't see anything.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6432
+ },
+ {
+  "kind": "s",
+  "key": "1632efe0",
+  "text": "But he has a guide dog.",
+  "asr": "But he has a guide dog.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7344
+ },
+ {
+  "kind": "s",
+  "key": "f4809017",
+  "text": "It is called Miller, and it is four years old.",
+  "asr": "It is called Miller, and it is four years old.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "004a30f4",
+  "text": "It helps Chris Michaels do a lot of things.",
+  "asr": "It helps Chris Michaels do a lot of things.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "2892143e",
+  "text": "When Chris Michaels walks across a road, Miller makes him be safe.",
+  "asr": "When Chris Michaels walks across a road, Miller makes him be safe.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "57c0b77e",
+  "text": "Miller can even get Chris Michaels his shoes in the morning and buy food at lunch time.",
+  "asr": "Miller can even get Chris Michaels his shoes in the morning and buy food at lunchtime.",
+  "wer": 0.118,
+  "dur": 4.82,
+  "bytes": 22560
+ },
+ {
+  "kind": "s",
+  "key": "569853ea",
+  "text": "Chris Michaels grows some vegetables, and Miller helps him to sell them on the street.",
+  "asr": "Chris Michaels grows some vegetables, and Miller helps him to sell them on the street.",
+  "wer": 0.0,
+  "dur": 4.51,
+  "bytes": 21216
+ },
+ {
+  "kind": "s",
+  "key": "1eb4f119",
+  "text": "Miller goes with Chris Michaels everywhere.",
+  "asr": "Miller goes with Chris Michaels everywhere.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 12048
+ },
+ {
+  "kind": "s",
+  "key": "2a927360",
+  "text": "\"Miller is really my eyes when we are out,\" Chris Michaels says.",
+  "asr": "Miller is really my eyes when we are out, Chris Michaels says.",
+  "wer": 0.0,
+  "dur": 3.44,
+  "bytes": 16632
+ },
+ {
+  "kind": "s",
+  "key": "caaeb268",
+  "text": "\"He is a smart dog.",
+  "asr": "He is a smart dog.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6192
+ },
+ {
+  "kind": "s",
+  "key": "d93173da",
+  "text": "And I need it.",
+  "asr": "And I need it.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5136
+ },
+ {
+  "kind": "s",
+  "key": "cbf951e9",
+  "text": "He is not only my guide but also my best friend.",
+  "asr": "He is not only my guide, but also my best friend.",
+  "wer": 0.0,
+  "dur": 3.01,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "8c1e729d",
+  "text": "People often talk about him when we are out.\"",
+  "asr": "People often talk about him when we are out.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "1485274c",
+  "text": "A Hamburger for Grandma.",
+  "asr": "A hamburger for Grandma.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7728
+ },
+ {
+  "kind": "s",
+  "key": "740473a4",
+  "text": "A friend's daughter, Lucy, is eleven.",
+  "asr": "A friend's daughter, Lucy, is 11.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "5d24c601",
+  "text": "She lives in the countryside with her grandparents.",
+  "asr": "She lives in the countryside with her grandparents.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 13584
+ },
+ {
+  "kind": "s",
+  "key": "be0c5c07",
+  "text": "My friend and her husband are in Beijing.",
+  "asr": "My friend and her husband are in Beijing.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "b82a07a5",
+  "text": "Lucy doesn't have any sisters or brothers.",
+  "asr": "Lucy doesn't have any sisters or brothers.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 13224
+ },
+ {
+  "kind": "s",
+  "key": "e3ea0ad5",
+  "text": "Every morning, Lucy's grandmother, Ms Lin, takes breakfast to her room.",
+  "asr": "Every morning, Lucy's grandmother, Ms. Lean, takes breakfast to her room.",
+  "wer": 0.182,
+  "dur": 4.48,
+  "bytes": 20424
+ },
+ {
+  "kind": "s",
+  "key": "a3fdeccf",
+  "text": "She knows Lucy likes Beijing food very much.",
+  "asr": "She knows Lucy likes Beijing food very much.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 13344
+ },
+ {
+  "kind": "s",
+  "key": "aa462832",
+  "text": "Lucy loves her grandma and spends most of her time staying with her.",
+  "asr": "Lucy loves her grandma and spends most of her time staying with her.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 19176
+ },
+ {
+  "kind": "s",
+  "key": "a0d4c482",
+  "text": "And she really wants to do something to thank her.",
+  "asr": "and she really wants to do something to thank her.",
+  "wer": 0.0,
+  "dur": 2.39,
+  "bytes": 12384
+ },
+ {
+  "kind": "s",
+  "key": "e0ebc442",
+  "text": "One morning, Ms Lin takes breakfast to Lucy's room, but she can't find her granddaughter.",
+  "asr": "One morning, Ms. Lean takes breakfast to Lucy's room, but she can't find her granddaughter.",
+  "wer": 0.133,
+  "dur": 5.44,
+  "bytes": 24720
+ },
+ {
+  "kind": "s",
+  "key": "e7fe1e1d",
+  "text": "\"Lucy, where are you?\"",
+  "asr": "Lucy, where are you?",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6048
+ },
+ {
+  "kind": "s",
+  "key": "66c723b9",
+  "text": "\"I'm in the kitchen.\" Lucy says and takes a hamburger with some vegetables to her grandma.",
+  "asr": "I'm in the kitchen,\" Lucy says and takes a hamburger with some vegetables to her grandma.",
+  "wer": 0.0,
+  "dur": 5.26,
+  "bytes": 24000
+ },
+ {
+  "kind": "s",
+  "key": "6a8a8873",
+  "text": "\"Dear Grandma, thanks for your breakfast.",
+  "asr": "Dear Grandma, thanks for your breakfast.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "1cd91ed6",
+  "text": "And this hamburger is made for you.",
+  "asr": "and this hamburger is made for you.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "65257907",
+  "text": "It's good for your health.\"",
+  "asr": "It's good for your health.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6504
+ },
+ {
+  "kind": "s",
+  "key": "4a3a5d5c",
+  "text": "What a nice girl!",
+  "asr": "What a nice girl.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5640
+ },
+ {
+  "kind": "s",
+  "key": "58ae0b71",
+  "text": "Dear Peter.",
+  "asr": "Dear Peter,",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4104
+ },
+ {
+  "kind": "s",
+  "key": "0c61d404",
+  "text": "I'm glad to tell you something about my family.",
+  "asr": "I'm glad to tell you something about my family.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12024
+ },
+ {
+  "kind": "s",
+  "key": "f9485173",
+  "text": "There are three people in my family: my parents and me.",
+  "asr": "There are three people in my family, my parents and me.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 14160
+ },
+ {
+  "kind": "s",
+  "key": "bf24e980",
+  "text": "My father is 42 years old.",
+  "asr": "My father is 42 years old.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10440
+ },
+ {
+  "kind": "s",
+  "key": "6a4d1ecf",
+  "text": "He is tall and strong.",
+  "asr": "He is tall and strong.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 6984
+ },
+ {
+  "kind": "s",
+  "key": "39dc1a92",
+  "text": "He is kind and patient, so he is a good doctor.",
+  "asr": "He is kind and patient, so he is a good doctor.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14064
+ },
+ {
+  "kind": "s",
+  "key": "7e39e98b",
+  "text": "He likes playing Chinese chess.",
+  "asr": "He likes playing Chinese chess.",
+  "wer": 0.0,
+  "dur": 1.76,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "4b9eadc5",
+  "text": "My mother is 40 years old.",
+  "asr": "My mother is 40 years old.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "7e426e80",
+  "text": "She has long hair and big eyes.",
+  "asr": "She has long hair and big eyes.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9000
+ },
+ {
+  "kind": "s",
+  "key": "662f82c3",
+  "text": "She is friendly and funny.",
+  "asr": "She is friendly and funny.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 8088
+ },
+ {
+  "kind": "s",
+  "key": "75bfaed2",
+  "text": "She is a music teacher, and she loves singing.",
+  "asr": "She is a music teacher, and she loves singing.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "12ee2d1c",
+  "text": "On weekends, we often play ping-pong or go hiking together.",
+  "asr": "On weekends, we often play ping pong or go hiking together.",
+  "wer": 0.0,
+  "dur": 3.62,
+  "bytes": 17136
+ },
+ {
+  "kind": "s",
+  "key": "00874481",
+  "text": "You can join us!",
+  "asr": "You can join us.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5904
+ },
+ {
+  "kind": "s",
+  "key": "92b94392",
+  "text": "Hope to see you soon!",
+  "asr": "Hope to see you soon.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6384
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
