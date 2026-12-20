@@ -1,0 +1,2747 @@
+[
+ {
+  "kind": "w",
+  "key": "collect-coins",
+  "text": "collect coins.",
+  "asr": "Next word, collect coins.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "have-the-flu",
+  "text": "have the flu.",
+  "asr": "Next word, have the flu.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "x-ray-x",
+  "text": "X-ray X.",
+  "asr": "Next word. X-ray X.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "local-culture",
+  "text": "local culture.",
+  "asr": "Next word, local culture.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "destination",
+  "text": "destination.",
+  "asr": "Next word, destination.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "fourth-largest",
+  "text": "fourth-largest.",
+  "asr": "Next word, fourth largest.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "opening",
+  "text": "opening.",
+  "asr": "Next word, opening.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "team-building",
+  "text": "team building.",
+  "asr": "Next word, team building.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "setup",
+  "text": "setup.",
+  "asr": "Next word, setup.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "closing",
+  "text": "closing.",
+  "asr": "Next word, closing.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "grid",
+  "text": "grid.",
+  "asr": "Next word, grid.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "telescope",
+  "text": "telescope.",
+  "asr": "Next word, telescope.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "set-off-fireworks",
+  "text": "set off fireworks.",
+  "asr": "Next word, set off fireworks.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "most-of-all",
+  "text": "most of all.",
+  "asr": "Next word. Most of all.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "without-warning",
+  "text": "without warning.",
+  "asr": "Next word, without warning.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "split",
+  "text": "split.",
+  "asr": "Next word, split.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "squeak",
+  "text": "squeak.",
+  "asr": "Next word, squeak.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "squirrel",
+  "text": "squirrel.",
+  "asr": "Next word, squirrel.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "hop",
+  "text": "hop.",
+  "asr": "next word hop",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "hollow",
+  "text": "hollow.",
+  "asr": "Next word, hollow.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "press-against",
+  "text": "press against.",
+  "asr": "Next word. Press against.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "be-busy-in-doing-sth",
+  "text": "be busy in doing something.",
+  "asr": "Next word, be busy in doing something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7344
+ },
+ {
+  "kind": "w",
+  "key": "thank",
+  "text": "thank.",
+  "asr": "Next word, thank.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "not-because-but-because",
+  "text": "not because something but because.",
+  "asr": "Next word. Not because something, but because.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 8472
+ },
+ {
+  "kind": "w",
+  "key": "world-health-organization",
+  "text": "World Health Organization.",
+  "asr": "Next word, World Health Organization.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7680
+ },
+ {
+  "kind": "w",
+  "key": "make-life-difficult-for-sb",
+  "text": "make life difficult for somebody.",
+  "asr": "Next word, make life difficult for somebody.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 9288
+ },
+ {
+  "kind": "w",
+  "key": "spider",
+  "text": "spider.",
+  "asr": "Next word. Spider.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "vibration",
+  "text": "vibration.",
+  "asr": "Next word. Vibration.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "it-be-hard-for-sb-to-do-sth",
+  "text": "it be hard for somebody to do something.",
+  "asr": "Next word. It'd be hard for somebody to do something.",
+  "wer": 0.125,
+  "dur": 1.84,
+  "bytes": 9936
+ },
+ {
+  "kind": "w",
+  "key": "hang",
+  "text": "hang.",
+  "asr": "Next word, hang.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "block-out",
+  "text": "block out.",
+  "asr": "Next word, block out.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "headphones",
+  "text": "headphones.",
+  "asr": "Next word, headphones.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "led-by",
+  "text": "led by.",
+  "asr": "Next word, led by...",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "soundproofing",
+  "text": "soundproofing.",
+  "asr": "Next word, soundproofing.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "have-trouble-doing-sth",
+  "text": "have trouble doing something.",
+  "asr": "Next word, have trouble doing something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7656
+ },
+ {
+  "kind": "w",
+  "key": "be-based-on",
+  "text": "be based on.",
+  "asr": "Next word, be based on.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "conservatory",
+  "text": "conservatory.",
+  "asr": "Next word, conservatory.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "easy-to-tangle",
+  "text": "easy-to-tangle.",
+  "asr": "Next word, easy to tangle.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5424
+ },
+ {
+  "kind": "w",
+  "key": "get-sth-right",
+  "text": "get something right.",
+  "asr": "Next word. Get something right.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "this-is-the-fourth-time-that",
+  "text": "This is the fourth time that.",
+  "asr": "Next word. This is the fourth time that...",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7776
+ },
+ {
+  "kind": "w",
+  "key": "right-after",
+  "text": "right after.",
+  "asr": "Next word, right after.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "gala",
+  "text": "gala.",
+  "asr": "Next word, gala.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "poetic",
+  "text": "poetic.",
+  "asr": "Next word, poetic.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "turn-out-well",
+  "text": "turn out well.",
+  "asr": "Next word. Turn out well.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "be-famous-as",
+  "text": "be famous as.",
+  "asr": "Next word, be famous as...",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "leisure",
+  "text": "leisure.",
+  "asr": "Next word, leisure.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "pocket-park",
+  "text": "pocket park.",
+  "asr": "Next word, pocket park.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "outer",
+  "text": "outer.",
+  "asr": "Next word, outer.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "greenery",
+  "text": "greenery.",
+  "asr": "Next word, greenery.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "be-on-show",
+  "text": "be on show.",
+  "asr": "Next word, be on show.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "in-addition-to",
+  "text": "in addition to.",
+  "asr": "Next word, in addition to...",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "rainwater",
+  "text": "rainwater.",
+  "asr": "Next word, rainwater.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "become-a-reality",
+  "text": "become a reality.",
+  "asr": "Next word. Become a reality.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "what-s-wrong",
+  "text": "What's wrong?",
+  "asr": "Next word. What's wrong?",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "argue-with-sb",
+  "text": "argue with somebody.",
+  "asr": "Next word, argue with somebody.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5856
+ },
+ {
+  "kind": "w",
+  "key": "invitation-card",
+  "text": "invitation card.",
+  "asr": "Next word, invitation card.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6192
+ },
+ {
+  "kind": "w",
+  "key": "nice",
+  "text": "nice.",
+  "asr": "Next word. Nice.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "hurtful",
+  "text": "hurtful.",
+  "asr": "Next word, hurtful.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-up",
+  "text": "call somebody up.",
+  "asr": "Next word, call somebody up.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "on-the-phone",
+  "text": "on the phone.",
+  "asr": "Next word, on the phone.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "text-message",
+  "text": "text message.",
+  "asr": "Next word, text message.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "clear-the-air",
+  "text": "clear the air.",
+  "asr": "Next word, clear the air.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "i-hope-so",
+  "text": "I hope so.",
+  "asr": "Next word. I hope so.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "change-schools",
+  "text": "change schools.",
+  "asr": "Next word, change schools.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "step-into",
+  "text": "step into.",
+  "asr": "Next word. Step into.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "social-circle",
+  "text": "social circle.",
+  "asr": "Next word, social circle.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "mumble",
+  "text": "mumble.",
+  "asr": "Next word, mumble.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "in-a-low-voice",
+  "text": "in a low voice.",
+  "asr": "Next word, in a low voice.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "down",
+  "text": "down.",
+  "asr": "Next word. Down.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2760
+ },
+ {
+  "kind": "w",
+  "key": "pe",
+  "text": "PE.",
+  "asr": "Next word, PA.",
+  "wer": 1.0,
+  "dur": 0.67,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "hear-sb-sth-doing",
+  "text": "hear somebody doing.",
+  "asr": "Next word, hear somebody doing.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "turn-around",
+  "text": "turn around.",
+  "asr": "Next word. Turn around.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "fall-down",
+  "text": "fall down.",
+  "asr": "Next word, fall down.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "hallway",
+  "text": "hallway.",
+  "asr": "Next word, hallway.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "pass-out",
+  "text": "pass out.",
+  "asr": "Next word. Pass out.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "class-teacher",
+  "text": "class teacher.",
+  "asr": "Next word, class teacher.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "nurse-s-office",
+  "text": "nurse's office.",
+  "asr": "Next word, nurse's office.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "something-adj",
+  "text": "something.",
+  "asr": "Next word, something.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "crowd-around",
+  "text": "crowd around.",
+  "asr": "Next word, crowd around.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "worriedly",
+  "text": "worriedly.",
+  "asr": "Next word, worriedly.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "part-of",
+  "text": "part of.",
+  "asr": "Next word, part of.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "find-one-s-place",
+  "text": "find one's place.",
+  "asr": "Next word, find one's place.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "under-water",
+  "text": "under water.",
+  "asr": "Next word, underwater.",
+  "wer": 1.0,
+  "dur": 0.78,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "sweetheart",
+  "text": "sweetheart.",
+  "asr": "Next word, sweetheart.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "at-one-s-age",
+  "text": "at one's age.",
+  "asr": "Next word, at one's age.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "month",
+  "text": "month.",
+  "asr": "Next word, month.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "try-out-for",
+  "text": "try out for.",
+  "asr": "Next word, try out for.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "swim-team",
+  "text": "swim team.",
+  "asr": "Next word, swim team.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "make-the-team",
+  "text": "make the team.",
+  "asr": "Next word, make the team.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "feel-sick",
+  "text": "feel sick.",
+  "asr": "Next word, feel sick.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "take-one-s-temperature",
+  "text": "take one's temperature.",
+  "asr": "Next word, take one's temperature.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6456
+ },
+ {
+  "kind": "w",
+  "key": "mount-qomolangma",
+  "text": "Mount Qomolangma.",
+  "asr": "Next word, Mount Kamalangma.",
+  "wer": 0.5,
+  "dur": 1.04,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "do-yoga",
+  "text": "do yoga.",
+  "asr": "Next word, do yoga.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "mother-s-day",
+  "text": "Mother's Day.",
+  "asr": "Next word, Mother's Day.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "present-gift",
+  "text": "present.",
+  "asr": "Next word, present.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "recharge",
+  "text": "recharge.",
+  "asr": "Next word, recharge.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "time-flies",
+  "text": "time flies.",
+  "asr": "Next word, time flies.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "fill-sb-with-sth",
+  "text": "fill somebody with something.",
+  "asr": "Next word, fill somebody with something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7656
+ },
+ {
+  "kind": "w",
+  "key": "useful-advice",
+  "text": "useful advice.",
+  "asr": "Next word, useful advice.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "be-close-to-nature",
+  "text": "be close to nature.",
+  "asr": "Next word, be close to nature.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "fully-charged",
+  "text": "fully charged.",
+  "asr": "Next word, fully charged.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4896
+ },
+ {
+  "kind": "s",
+  "key": "52de021c",
+  "text": "Passage A · Tengger Desert Nature Camp.",
+  "asr": "Passage Etangar Desert Nature Camp.",
+  "wer": 0.333,
+  "dur": 2.31,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "8d2b5e02",
+  "text": "Destination: Tengger Desert, Ningxia.",
+  "asr": "Destination Tungar Deserting Shah",
+  "wer": 0.75,
+  "dur": 2.57,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "c530edf1",
+  "text": "Dates: May 1-5 / May 2-6.",
+  "asr": "dates May 1 5 slash May 2 6",
+  "wer": 0.143,
+  "dur": 2.5,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "a2fbcdb0",
+  "text": "For: Families with children 6+.",
+  "asr": "for families with children 6 plus.",
+  "wer": 0.2,
+  "dur": 2.37,
+  "bytes": 11784
+ },
+ {
+  "kind": "s",
+  "key": "b7c295ec",
+  "text": "Why the Desert?",
+  "asr": "Why the desert?",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5232
+ },
+ {
+  "kind": "s",
+  "key": "9e5a78f2",
+  "text": "China's fourth-largest desert.",
+  "asr": "China's fourth largest desert.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "b5ee7ee6",
+  "text": "It's not a dead place, it's a natural classroom!",
+  "asr": "It's not a dead place, it's a natural classroom.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13080
+ },
+ {
+  "kind": "s",
+  "key": "f0cb1a38",
+  "text": "In May, temperatures are pleasant, about 20 degrees Celsius during the day.",
+  "asr": "In May, temperatures are pleasant, about 20 degrees Celsius during the day.",
+  "wer": 0.0,
+  "dur": 4.48,
+  "bytes": 21696
+ },
+ {
+  "kind": "s",
+  "key": "c1849084",
+  "text": "Daily Learning Themes:.",
+  "asr": "daily learning themes.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 6768
+ },
+ {
+  "kind": "s",
+  "key": "afece85e",
+  "text": "Day 1: Arrive in Yinchuan, opening dinner (Team building, safety rules).",
+  "asr": "Day one, arrive in Yinchuan, opening dinner team building, safety rules.",
+  "wer": 0.0,
+  "dur": 4.57,
+  "bytes": 20232
+ },
+ {
+  "kind": "s",
+  "key": "db753114",
+  "text": "Day 2: 6-km hike to Moon Lake Camp (Desert plants and animals, tent setup).",
+  "asr": "Day 2 6KM Hike to Moon Lake Camp Desert Plants and Animals Tent Setup",
+  "wer": 0.133,
+  "dur": 5.2,
+  "bytes": 23448
+ },
+ {
+  "kind": "s",
+  "key": "49c70fe9",
+  "text": "Day 3: Visit Alxa SEE Nature Museum (Sand control technology).",
+  "asr": "Day three, visit Oaksas Sea Nature Museum, Sand Control Technology.",
+  "wer": 0.2,
+  "dur": 4.6,
+  "bytes": 21552
+ },
+ {
+  "kind": "s",
+  "key": "5997396d",
+  "text": "Day 4: Desert water collection (Ways to get clean water).",
+  "asr": "Day 4, Desert Water Collection, Ways to Get Clean Water",
+  "wer": 0.0,
+  "dur": 3.71,
+  "bytes": 17328
+ },
+ {
+  "kind": "s",
+  "key": "3e7beba6",
+  "text": "Day 5: The closing, awards (Memory sharing, return).",
+  "asr": "Day five, the closing awards memory sharing return.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 16200
+ },
+ {
+  "kind": "s",
+  "key": "655f7478",
+  "text": "Special Courses:.",
+  "asr": "Special Courses",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6192
+ },
+ {
+  "kind": "s",
+  "key": "59ef5b71",
+  "text": "Straw Grid Sand Control: Make straw grids and learn China's unique desert control technology.",
+  "asr": "straw grid sand control. Make straw grids and learn China's unique desert control technology.",
+  "wer": 0.0,
+  "dur": 6.07,
+  "bytes": 27120
+ },
+ {
+  "kind": "s",
+  "key": "38196979",
+  "text": "Desert Water Collection: Find water in terrible environments.",
+  "asr": "Desert Water Collection. Find water in terrible environments.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18072
+ },
+ {
+  "kind": "s",
+  "key": "1aa3bf6e",
+  "text": "Price: Adult: ¥4380/person . Child (no bed): ¥3780/person.",
+  "asr": "Price, adult, 4380 person. Child, no bed, 3780 person.",
+  "wer": 0.0,
+  "dur": 5.61,
+  "bytes": 26280
+ },
+ {
+  "kind": "s",
+  "key": "76ea0b8d",
+  "text": "Included: Medical support.",
+  "asr": "included medical support.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9144
+ },
+ {
+  "kind": "s",
+  "key": "aa508347",
+  "text": "Evening: Having a campfire party, setting off fireworks and seeing stars with telescopes.",
+  "asr": "Evening, having a campfire party, setting off fireworks and seeing stars with telescopes.",
+  "wer": 0.0,
+  "dur": 5.3,
+  "bytes": 24360
+ },
+ {
+  "kind": "s",
+  "key": "9ef15e7b",
+  "text": "Slogan: \"Measure the desert with your feet, explore the world with curiosity.\"",
+  "asr": "slogan measure the desert with your feet explore the world with curiosity",
+  "wer": 0.0,
+  "dur": 4.57,
+  "bytes": 21480
+ },
+ {
+  "kind": "s",
+  "key": "769675fb",
+  "text": "In a small hole lived a young rabbit named Pip.",
+  "asr": "In a small hole, lived a young rabbit named Pip.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 13368
+ },
+ {
+  "kind": "s",
+  "key": "a86a2825",
+  "text": "Pip was afraid of many things: foxes, wolves, loud noises.",
+  "asr": "Pip was afraid of many things — foxes, wolves, loud noises.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18768
+ },
+ {
+  "kind": "s",
+  "key": "4b9e4bfb",
+  "text": "But most of all, he feared storms.",
+  "asr": "But most of all, he feared storms.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "43a5928e",
+  "text": "When the sky turned gray and the wind began to blow, Pip would hide in the deepest part of his hole, shaking.",
+  "asr": "When the sky turned gray and the wind began to blow, Pip would hide in the deepest part of his hole, shaking.",
+  "wer": 0.0,
+  "dur": 6.13,
+  "bytes": 28440
+ },
+ {
+  "kind": "s",
+  "key": "ea47653d",
+  "text": "His mother would comfort him, \"The storm will pass. It always does.\"",
+  "asr": "His mother would comfort him, the storm will pass, it always does.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18576
+ },
+ {
+  "kind": "s",
+  "key": "5cb5555f",
+  "text": "One afternoon, Pip was far from home.",
+  "asr": "One afternoon, Pip was far from home.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "bc9d4b7a",
+  "text": "The sky was blue.",
+  "asr": "The sky was blue.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 5952
+ },
+ {
+  "kind": "s",
+  "key": "f035f754",
+  "text": "Everything was peaceful.",
+  "asr": "Everything was peaceful.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6888
+ },
+ {
+  "kind": "s",
+  "key": "b7af0ccb",
+  "text": "Then, without warning, the wind appeared.",
+  "asr": "Then, without warning, the wind appeared.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10368
+ },
+ {
+  "kind": "s",
+  "key": "7d506404",
+  "text": "The air grew heavy.",
+  "asr": "The air grew heavy.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 5688
+ },
+ {
+  "kind": "s",
+  "key": "35efc618",
+  "text": "Pip's ears went up.",
+  "asr": "Pip's ears went up.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6144
+ },
+ {
+  "kind": "s",
+  "key": "cdf4b9c0",
+  "text": "Storm was coming.",
+  "asr": "Storm was coming.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5928
+ },
+ {
+  "kind": "s",
+  "key": "43285d62",
+  "text": "He started running.",
+  "asr": "He started running.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6192
+ },
+ {
+  "kind": "s",
+  "key": "6249eb52",
+  "text": "But the storm was faster.",
+  "asr": "But the storm was faster.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7392
+ },
+ {
+  "kind": "s",
+  "key": "492e85a7",
+  "text": "Rain began to fall, first slow drops, then a flood.",
+  "asr": "Rain began to fall, first slow drops, then a flood.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "0a808957",
+  "text": "Lightning quickly split the sky.",
+  "asr": "Lightning quickly split the sky.",
+  "wer": 0.0,
+  "dur": 1.76,
+  "bytes": 8448
+ },
+ {
+  "kind": "s",
+  "key": "64edda40",
+  "text": "Pip froze.",
+  "asr": "PipFroze",
+  "wer": 1.0,
+  "dur": 0.97,
+  "bytes": 4752
+ },
+ {
+  "kind": "s",
+  "key": "6f68f623",
+  "text": "His legs wouldn't move.",
+  "asr": "His legs wouldn't move.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7800
+ },
+ {
+  "kind": "s",
+  "key": "69562cea",
+  "text": "Then he heard a small squeak.",
+  "asr": "Then he heard a small squeak.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7488
+ },
+ {
+  "kind": "s",
+  "key": "f099f85a",
+  "text": "He looked around and saw a baby squirrel, shaking under a leaf, alone and scared.",
+  "asr": "He looked around and saw a baby squirrel, shaking under a leaf, alone and scared.",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 21360
+ },
+ {
+  "kind": "s",
+  "key": "bfe4cf3f",
+  "text": "Pip's own fear was still there, but now there was something else too, a need to help.",
+  "asr": "Pip's own fear was still there, but now there was something else too, a need to help.",
+  "wer": 0.0,
+  "dur": 4.6,
+  "bytes": 21672
+ },
+ {
+  "kind": "s",
+  "key": "1b447da3",
+  "text": "He hopped to the squirrel.",
+  "asr": "He hopped to the squirrel.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6360
+ },
+ {
+  "kind": "s",
+  "key": "6ff0d322",
+  "text": "\"Follow me! I know a place!\"",
+  "asr": "Follow me, I know a place.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8496
+ },
+ {
+  "kind": "s",
+  "key": "8a771dfe",
+  "text": "Together, they ran.",
+  "asr": "Together they ran.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6240
+ },
+ {
+  "kind": "s",
+  "key": "4725e28d",
+  "text": "Pip led the squirrel to a hollow log he knew.",
+  "asr": "Pip led the squirrel to a hollow log he knew.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 11736
+ },
+ {
+  "kind": "s",
+  "key": "c39347f0",
+  "text": "They hid inside just as the rain poured down.",
+  "asr": "They hid inside just as the rain poured down.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12744
+ },
+ {
+  "kind": "s",
+  "key": "1616ff94",
+  "text": "For a long time, the squirrel pressed against him, shaking.",
+  "asr": "For a long time, the squirrel pressed against him, shaking.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "91dada76",
+  "text": "But Pip didn't shake anymore.",
+  "asr": "but Pip didn't shake anymore.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7776
+ },
+ {
+  "kind": "s",
+  "key": "961ed6f5",
+  "text": "He was too busy being brave for someone else.",
+  "asr": "He was too busy being brave for someone else.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12240
+ },
+ {
+  "kind": "s",
+  "key": "26092273",
+  "text": "When the storm passed and the sun came out, Pip led the squirrel back to its tree.",
+  "asr": "When the storm passed and the sun came out, PIP led the squirrel back to its tree.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 20400
+ },
+ {
+  "kind": "s",
+  "key": "43e2e6fb",
+  "text": "His mother thanked Pip again and again.",
+  "asr": "His mother thanked Pip again and again.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "1ce26cad",
+  "text": "Pip hopped home.",
+  "asr": "Pip-Hop tome",
+  "wer": 0.667,
+  "dur": 1.13,
+  "bytes": 5208
+ },
+ {
+  "kind": "s",
+  "key": "68f5cdc6",
+  "text": "His mother was waiting.",
+  "asr": "His mother was waiting.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7728
+ },
+ {
+  "kind": "s",
+  "key": "5b9d69ac",
+  "text": "\"I was so worried,\" she said.",
+  "asr": "I was so worried,\" she said.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8424
+ },
+ {
+  "kind": "s",
+  "key": "e6695236",
+  "text": "\"I'm okay,\" Pip said.",
+  "asr": "I'm okay, Pip said.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7272
+ },
+ {
+  "kind": "s",
+  "key": "c2f529f6",
+  "text": "And he was.",
+  "asr": "And he was.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4848
+ },
+ {
+  "kind": "s",
+  "key": "09b19bd9",
+  "text": "More than okay.",
+  "asr": "More than okay.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5352
+ },
+ {
+  "kind": "s",
+  "key": "6fe64950",
+  "text": "He had faced the storm.",
+  "asr": "he had faced the storm.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6528
+ },
+ {
+  "kind": "s",
+  "key": "15216b3f",
+  "text": "Not because he wasn't afraid, but because someone needed him to.",
+  "asr": "Not because he wasn't afraid, but because someone needed him too.",
+  "wer": 0.091,
+  "dur": 3.71,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "841a4e67",
+  "text": "City noise is everywhere in our life.",
+  "asr": "City noise is everywhere in our life.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "957b0cd3",
+  "text": "It never stops.",
+  "asr": "It never stops.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6168
+ },
+ {
+  "kind": "s",
+  "key": "773d998c",
+  "text": "World Health Organization says that loud noise, like that from traffic or tools, can be a very harmful type of pollution.",
+  "asr": "World Health Organization says that loud noise, like that from traffic or tools, can be a very harmful type of pollution.",
+  "wer": 0.0,
+  "dur": 7.51,
+  "bytes": 34992
+ },
+ {
+  "kind": "s",
+  "key": "42d2063e",
+  "text": "For example, it can make people feel more stressed, have trouble sleeping, and even cause heart problems.",
+  "asr": "For example, it can make people feel more stressed, have trouble sleeping, and even cause heart problems.",
+  "wer": 0.0,
+  "dur": 5.94,
+  "bytes": 27672
+ },
+ {
+  "kind": "s",
+  "key": "b5b35bd0",
+  "text": "From cars to clocks, city noise is also making life difficult for some animals, especially for spiders.",
+  "asr": "From cars to clocks, city noise is also making life difficult for some animals, especially for spiders.",
+  "wer": 0.0,
+  "dur": 6.65,
+  "bytes": 32088
+ },
+ {
+  "kind": "s",
+  "key": "52eed43c",
+  "text": "Spiders make special webs that are not very sticky.",
+  "asr": "Spiders make special webs that are not very sticky.",
+  "wer": 0.0,
+  "dur": 3.14,
+  "bytes": 15120
+ },
+ {
+  "kind": "s",
+  "key": "e035022c",
+  "text": "They wait in their webs for hunting.",
+  "asr": "They wait in their webs for hunting.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 8952
+ },
+ {
+  "kind": "s",
+  "key": "07edfe63",
+  "text": "Then, they quickly move to catch small insects.",
+  "asr": "Then, they quickly moved to catch small insects.",
+  "wer": 0.125,
+  "dur": 2.64,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "f2cd0b5f",
+  "text": "To do this, spiders need to feel the vibrations right away when insects touch their webs.",
+  "asr": "To do this, spiders need to feel the vibrations right away when insects touch their webs.",
+  "wer": 0.0,
+  "dur": 5.33,
+  "bytes": 25488
+ },
+ {
+  "kind": "s",
+  "key": "8f3fa151",
+  "text": "But their webs often stick to trees, rocks and buildings.",
+  "asr": "but their webs often stick to trees, rocks, and buildings.",
+  "wer": 0.0,
+  "dur": 3.41,
+  "bytes": 16320
+ },
+ {
+  "kind": "s",
+  "key": "88517217",
+  "text": "These objects are like highways for vibrations caused by environmental noise like traffic.",
+  "asr": "These objects are like highways for vibrations caused by environmental noise, like traffic.",
+  "wer": 0.0,
+  "dur": 5.34,
+  "bytes": 25128
+ },
+ {
+  "kind": "s",
+  "key": "76df5107",
+  "text": "If there's too much noise around, it can be hard for spiders to notice the tiny insects they want to catch.",
+  "asr": "If there's too much noise around, it can be hard for spiders to notice the tiny insects they want to catch.",
+  "wer": 0.0,
+  "dur": 6.14,
+  "bytes": 29472
+ },
+ {
+  "kind": "s",
+  "key": "4318e366",
+  "text": "But nature is full of surprises!",
+  "asr": "But nature is full of surprises.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "43502b0b",
+  "text": "Scientists found city spiders making changes in their webs.",
+  "asr": "Scientists found city spiders making changes in their webs.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "75653e5e",
+  "text": "The spiders solved the noise problem by creating greater webs with stronger silk and more connection points.",
+  "asr": "The spiders solve the noise problem by creating greater webs with stronger silk and more connection points.",
+  "wer": 0.059,
+  "dur": 6.47,
+  "bytes": 29184
+ },
+ {
+  "kind": "s",
+  "key": "8372d2ed",
+  "text": "It is just like how people hang thick curtains to block out traffic noise.",
+  "asr": "It is just like how people hang thick curtains to block out traffic noise.",
+  "wer": 0.0,
+  "dur": 4.35,
+  "bytes": 19992
+ },
+ {
+  "kind": "s",
+  "key": "82022b47",
+  "text": "Spiders just improved their webs instead!",
+  "asr": "spiders just improve their webs instead.",
+  "wer": 0.167,
+  "dur": 2.54,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "0560a26f",
+  "text": "These improvements of new webs act like natural noise-canceling headphones sending fewer vibrations to spiders.",
+  "asr": "These improvements of new webs act like natural noise-canceling headphones, sending fewer vibrations to spiders.",
+  "wer": 0.0,
+  "dur": 7.15,
+  "bytes": 34224
+ },
+ {
+  "kind": "s",
+  "key": "ef3cf06f",
+  "text": "As a result, spiders can better feel the importance of vibrations from insects.",
+  "asr": "As a result, spiders can better feel the importance of vibrations from insects.",
+  "wer": 0.0,
+  "dur": 4.95,
+  "bytes": 23352
+ },
+ {
+  "kind": "s",
+  "key": "0c555a60",
+  "text": "A team led by scientist Brandi Pessman at the University of Nebraska-Lincoln found out about this clever change.",
+  "asr": "A team led by scientist Brandi Pessman at the University of Nebraska-Lincoln found out about this clever change.",
+  "wer": 0.0,
+  "dur": 7.3,
+  "bytes": 33480
+ },
+ {
+  "kind": "s",
+  "key": "4c2e360f",
+  "text": "Their study helps us learn more about how animals deal with environmental noise.",
+  "asr": "Their study helps us learn more about how animals deal with environmental noise.",
+  "wer": 0.0,
+  "dur": 4.56,
+  "bytes": 21480
+ },
+ {
+  "kind": "s",
+  "key": "4ba9fe48",
+  "text": "It might inspire better soundproofing ideas for humans too!",
+  "asr": "It might inspire better soundproofing ideas for humans too.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 17496
+ },
+ {
+  "kind": "s",
+  "key": "8c10177c",
+  "text": "Good rain knows its time right; it falls when spring arrives.",
+  "asr": "Good rain knows its time right. It falls when spring arrives.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 17160
+ },
+ {
+  "kind": "s",
+  "key": "2f95a255",
+  "text": "The beautiful dance, Joyful Rain, based on ancient poems, has landed on the stage of the 2026 CCTV Spring Festival Gala.",
+  "asr": "The beautiful dance, Joyful Rain, based on ancient poems, has landed on the stage of the 2026 CCTV Spring Festival gala.",
+  "wer": 0.0,
+  "dur": 9.09,
+  "bytes": 41712
+ },
+ {
+  "kind": "s",
+  "key": "0694c520",
+  "text": "The dance is not a chance success.",
+  "asr": "The dance is not a chance success.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "6d6da531",
+  "text": "Instead, it's the careful work of teachers and students at Zhejiang Conservatory of Music.",
+  "asr": "Instead, it's the careful work of teachers and students at Jijiang Conservatory of Music.",
+  "wer": 0.071,
+  "dur": 5.6,
+  "bytes": 26208
+ },
+ {
+  "kind": "s",
+  "key": "bd53d898",
+  "text": "The idea comes from two old Chinese poems, Du Fu's Spring Night Joyful Rain and Wei Zhuang's Pusa Man.",
+  "asr": "The idea comes from two old Chinese poems, Du Fu's Spring Night Joyful Rain and Wei Zhuang's Posa Man.",
+  "wer": 0.053,
+  "dur": 6.79,
+  "bytes": 30864
+ },
+ {
+  "kind": "s",
+  "key": "687fca5d",
+  "text": "The most eye-catching part is the bamboo hats with bead curtains.",
+  "asr": "The most eye-catching part is the bamboo hats with bead curtains.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 17184
+ },
+ {
+  "kind": "s",
+  "key": "e754e047",
+  "text": "Each hat is 90 centimeters wide, 1.5 meters long, and weighs about 2.5 kilograms.",
+  "asr": "Each hat is 90 centimeters wide, 1.5 meters long, and weighs about 2.5 kilograms.",
+  "wer": 0.0,
+  "dur": 6.84,
+  "bytes": 31848
+ },
+ {
+  "kind": "s",
+  "key": "a94c466d",
+  "text": "At first, the heavy hats and easy-to-tangle curtains were the biggest challenges for the dancers.",
+  "asr": "At first, the heavy hats and easy-to-tangle curtains were the biggest challenges for the dancers.",
+  "wer": 0.0,
+  "dur": 5.79,
+  "bytes": 27000
+ },
+ {
+  "kind": "s",
+  "key": "dea9c988",
+  "text": "They had to practice for hours every day to control the hats well.",
+  "asr": "They had to practice for hours, every day, to control the hats well.",
+  "wer": 0.0,
+  "dur": 3.86,
+  "bytes": 18240
+ },
+ {
+  "kind": "s",
+  "key": "7d1b4a20",
+  "text": "They even practiced 10 hours a day to get every move right, until their bodies remembered the steps.",
+  "asr": "They even practiced 10 hours a day to get every move right, until their bodies remembered the steps.",
+  "wer": 0.0,
+  "dur": 5.67,
+  "bytes": 26376
+ },
+ {
+  "kind": "s",
+  "key": "d575f55d",
+  "text": "The costumes are beautiful and light.",
+  "asr": "The costumes are beautiful and light.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9792
+ },
+ {
+  "kind": "s",
+  "key": "6d0e915d",
+  "text": "The music uses the ruan and erhu to paint a lively spring scene.",
+  "asr": "The music uses the ryuan and her hu to paint a lively spring scene.",
+  "wer": 0.231,
+  "dur": 3.88,
+  "bytes": 18360
+ },
+ {
+  "kind": "s",
+  "key": "9a7b4213",
+  "text": "This is the fourth time that the dance team has appeared on the CCTV Spring Festival Gala.",
+  "asr": "This is the fourth time that the dance team has appeared on the CCTV Spring Festival gala.",
+  "wer": 0.0,
+  "dur": 5.61,
+  "bytes": 26568
+ },
+ {
+  "kind": "s",
+  "key": "dc1ced53",
+  "text": "Joyful Rain has shown the beauty of Chinese art to the world.",
+  "asr": "Joyful Rain has shown the beauty of Chinese art to the world.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16368
+ },
+ {
+  "kind": "s",
+  "key": "05425524",
+  "text": "The young dancers grow together, with older students helping younger ones practice and improve.",
+  "asr": "The young dancers grow together, with older students helping younger ones practice and improve.",
+  "wer": 0.0,
+  "dur": 5.53,
+  "bytes": 26088
+ },
+ {
+  "kind": "s",
+  "key": "4e2b3454",
+  "text": "The team also works hard to pass on their skills to younger students.",
+  "asr": "The team also works hard to pass on their skills to younger students.",
+  "wer": 0.0,
+  "dur": 4.03,
+  "bytes": 19368
+ },
+ {
+  "kind": "s",
+  "key": "66756a4b",
+  "text": "Through this dance, the team wants to show not just the beauty of rain, but also the deep culture and feelings that rain brings to Chinese people.",
+  "asr": "Through this dance, the team wants to show not just the beauty of rain, but also the deep culture and feelings that rain brings to Chinese people.",
+  "wer": 0.0,
+  "dur": 8.42,
+  "bytes": 38856
+ },
+ {
+  "kind": "s",
+  "key": "3e55cbbb",
+  "text": "Rain is not just water from the sky, it is also a sign of new life and hope.",
+  "asr": "Rain is not just water from the sky, it is also a sign of new life and hope.",
+  "wer": 0.0,
+  "dur": 4.78,
+  "bytes": 22680
+ },
+ {
+  "kind": "s",
+  "key": "aa36617d",
+  "text": "Meanwhile, right after the gala, we met the solar term \"Rain Water\".",
+  "asr": "Meanwhile, right after the gala, we met the solar term rainwater.",
+  "wer": 0.167,
+  "dur": 4.15,
+  "bytes": 19152
+ },
+ {
+  "kind": "s",
+  "key": "faec5262",
+  "text": "Old sayings say rain on this day means a lucky year.",
+  "asr": "Old sayings say rain on this day means a lucky year.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14712
+ },
+ {
+  "kind": "s",
+  "key": "4389ca64",
+  "text": "The dance and the solar term both carry the same meaning, hope.",
+  "asr": "The dance and the solar term both carry the same meaning—hope.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 15768
+ },
+ {
+  "kind": "s",
+  "key": "0be21c16",
+  "text": "The dance director said, the show is a poetic answer to people's emotional needs.",
+  "asr": "The dance director said, the show is a poetic answer to people's emotional needs.",
+  "wer": 0.0,
+  "dur": 4.89,
+  "bytes": 22800
+ },
+ {
+  "kind": "s",
+  "key": "820cb0c6",
+  "text": "It teaches us that beauty doesn't need to be loud, and growth has its own rhythm.",
+  "asr": "It teaches us that beauty doesn't need to be loud, and growth has its own rhythm.",
+  "wer": 0.0,
+  "dur": 4.41,
+  "bytes": 20736
+ },
+ {
+  "kind": "s",
+  "key": "91707727",
+  "text": "\"Joyful rain brings spring, and good things will happen.\"",
+  "asr": "Joyful rain brings spring, and good things will happen.",
+  "wer": 0.0,
+  "dur": 3.05,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "18a04be5",
+  "text": "May this \"rain\" from the stage fill our whole year and may all things turn out well.",
+  "asr": "May this rain from the stage fill our whole year, and may all things turn out well.",
+  "wer": 0.0,
+  "dur": 4.52,
+  "bytes": 21384
+ },
+ {
+  "kind": "s",
+  "key": "a6a5f2a6",
+  "text": "Jinan, famous as the City of Springs, has grown more popular because of plenty of leisure parks.",
+  "asr": "Genon, famous as the City of Springs, has grown more popular because of plenty of leisure parks.",
+  "wer": 0.059,
+  "dur": 6.26,
+  "bytes": 29496
+ },
+ {
+  "kind": "s",
+  "key": "9f99762b",
+  "text": "From \"pocket parks\" between communities to parks in the outer areas, the government keeps trying its best to make our city greener.",
+  "asr": "From pocket parks, between communities to parks in the outer areas, the government keeps trying its best to make our city greener.",
+  "wer": 0.0,
+  "dur": 7.54,
+  "bytes": 35544
+ },
+ {
+  "kind": "s",
+  "key": "9d8249f8",
+  "text": "In Jinan, there are 323 leisure parks for people to relax and play.",
+  "asr": "In Jinan, there are 323 leisure parks for people to relax and play.",
+  "wer": 0.0,
+  "dur": 5.07,
+  "bytes": 24384
+ },
+ {
+  "kind": "s",
+  "key": "50c86466",
+  "text": "These leisure parks open up forests, hills, rivers and lakes so that visitors can walk through nature and get closer to wildlife.",
+  "asr": "These leisure parks open up forests, hills, rivers, and lakes so that visitors can walk through nature and get closer to wildlife.",
+  "wer": 0.0,
+  "dur": 8.16,
+  "bytes": 37848
+ },
+ {
+  "kind": "s",
+  "key": "5d0caccf",
+  "text": "This year, our city will build more than 40 different kinds of parks.",
+  "asr": "This year, our city will build more than 40 different kinds of parks.",
+  "wer": 0.0,
+  "dur": 3.88,
+  "bytes": 17712
+ },
+ {
+  "kind": "s",
+  "key": "d73da52b",
+  "text": "More universities choose to \"open their gates\" and share their greenery.",
+  "asr": "More universities choose to open their gates and share their greenery.",
+  "wer": 0.0,
+  "dur": 3.91,
+  "bytes": 18552
+ },
+ {
+  "kind": "s",
+  "key": "de6f1ead",
+  "text": "A university has even opened its 800,000-square-meter green land to the public, which has turned into a new park for visitors to relax.",
+  "asr": "A university has even opened its 800,000-square-meter Greenland to the public, which has turned into a new park for visitors to relax.",
+  "wer": 0.074,
+  "dur": 9.02,
+  "bytes": 41976
+ },
+ {
+  "kind": "s",
+  "key": "614c33db",
+  "text": "Parks aren't just used for leisure in Jinan.",
+  "asr": "Parks aren't just used for leisure in G-Nan.",
+  "wer": 0.25,
+  "dur": 2.37,
+  "bytes": 11928
+ },
+ {
+  "kind": "s",
+  "key": "1aeffcbd",
+  "text": "For one thing, parks have become a place to spread intangible cultural heritage to the public.",
+  "asr": "For one thing, parks have become a place to spread intangible cultural heritage to the public.",
+  "wer": 0.0,
+  "dur": 5.22,
+  "bytes": 23832
+ },
+ {
+  "kind": "s",
+  "key": "e1b63fcb",
+  "text": "For example, Daming Lake has held several shows of Jinan's traditional Liuzi Opera for free.",
+  "asr": "For example, Damming Lake has held several shows of G-Nan's traditional Leodze opera for free.",
+  "wer": 0.267,
+  "dur": 5.93,
+  "bytes": 27816
+ },
+ {
+  "kind": "s",
+  "key": "963d60dd",
+  "text": "Shadow Puppetry is on show every day in Five Dragon Pool.",
+  "asr": "Shadow Puppetry is on show every day in Five Dragon Pool.",
+  "wer": 0.0,
+  "dur": 3.63,
+  "bytes": 16752
+ },
+ {
+  "kind": "s",
+  "key": "47d097fa",
+  "text": "For another, more people choose to go to the park for exercise.",
+  "asr": "For another, more people choose to go to the park for exercise.",
+  "wer": 0.0,
+  "dur": 3.52,
+  "bytes": 17400
+ },
+ {
+  "kind": "s",
+  "key": "b12b5bf9",
+  "text": "That's why so many parks in Jinan provide yards for playing ball games, and most of them often hold fitness activities.",
+  "asr": "That's why so many parks in Jinan provide yards for playing ball games, and most of them often hold fitness activities.",
+  "wer": 0.0,
+  "dur": 7.35,
+  "bytes": 33936
+ },
+ {
+  "kind": "s",
+  "key": "8b6435bf",
+  "text": "In addition to meeting people's needs, park designers also add environmental protection ideas.",
+  "asr": "In addition to meeting people's needs, park designers also add environmental protection ideas.",
+  "wer": 0.0,
+  "dur": 5.81,
+  "bytes": 27096
+ },
+ {
+  "kind": "s",
+  "key": "2193e029",
+  "text": "So parks can be good for the environment too.",
+  "asr": "so parks can be good for the environment too.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11544
+ },
+ {
+  "kind": "s",
+  "key": "6b4f80cc",
+  "text": "Take Huashan Wetland Park as an example.",
+  "asr": "Take Quashan Wetland Park as an example.",
+  "wer": 0.143,
+  "dur": 2.56,
+  "bytes": 11928
+ },
+ {
+  "kind": "s",
+  "key": "64ec36d6",
+  "text": "The park has reached carbon-neutral since 2019.",
+  "asr": "The park has reached carbon neutral since 2019.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 15120
+ },
+ {
+  "kind": "s",
+  "key": "1a264118",
+  "text": "It also fully reuses rainwater and creates green energy.",
+  "asr": "It also fully reuses rainwater and creates green energy.",
+  "wer": 0.0,
+  "dur": 3.73,
+  "bytes": 18192
+ },
+ {
+  "kind": "s",
+  "key": "5ec42748",
+  "text": "As Jinan becomes greener, \"the park city\" is becoming a reality.",
+  "asr": "As Jinan becomes greener, the Park City is becoming a reality.",
+  "wer": 0.0,
+  "dur": 4.14,
+  "bytes": 19440
+ },
+ {
+  "kind": "s",
+  "key": "dfe164c1",
+  "text": "It meets people's needs for a better living experience and makes the natural environment nicer everywhere.",
+  "asr": "It meets people's needs for a better living experience and makes the natural environment nicer everywhere.",
+  "wer": 0.0,
+  "dur": 6.14,
+  "bytes": 29352
+ },
+ {
+  "kind": "s",
+  "key": "af64a771",
+  "text": "Judy: Hi, Lisa! You look upset, what's wrong?",
+  "asr": "Judy, hi Lisa. You look upset, what's wrong?",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "98a27cd7",
+  "text": "Lisa: Well... I argued with my best friend, Ella.",
+  "asr": "Lisa Well, I argued with my best friend Ella.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 14328
+ },
+ {
+  "kind": "s",
+  "key": "6cedb724",
+  "text": "Judy: Sorry to hear that. What happened?",
+  "asr": "Judy, sorry to hear that. What happened?",
+  "wer": 0.0,
+  "dur": 2.39,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "ffda5e13",
+  "text": "Lisa: She had a birthday party at home but she didn't invite me.",
+  "asr": "Lisa, she had a birthday party at home, but she didn't invite me.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 17712
+ },
+ {
+  "kind": "s",
+  "key": "033156cf",
+  "text": "Judy: Did she invite other people?",
+  "asr": "Judy, did she invite other people?",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "d0a3e0cb",
+  "text": "Lisa: Yes. Everyone got the invitation card but I didn't! I don't know why.",
+  "asr": "Lisa yes, everyone got the invitation card, but I didn't I don't know why",
+  "wer": 0.0,
+  "dur": 5.01,
+  "bytes": 22416
+ },
+ {
+  "kind": "s",
+  "key": "d67e2fe8",
+  "text": "Judy: That isn't nice.",
+  "asr": "Judy, that isn't nice.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7728
+ },
+ {
+  "kind": "s",
+  "key": "d444d529",
+  "text": "Lisa: So, I was angry and said something hurtful to her. I feel awful now.",
+  "asr": "Lisa, so I was angry and said something hurtful to her. I feel awful now.",
+  "wer": 0.0,
+  "dur": 4.77,
+  "bytes": 21912
+ },
+ {
+  "kind": "s",
+  "key": "b80d208f",
+  "text": "Judy: I guess you should call her up. Maybe she just forgot to send the invitation card to you.",
+  "asr": "Judy, I guess you should call her up. Maybe she just forgot to send the invitation card to you.",
+  "wer": 0.0,
+  "dur": 5.32,
+  "bytes": 24552
+ },
+ {
+  "kind": "s",
+  "key": "2f256285",
+  "text": "Lisa: But I don't want to talk about it on the phone.",
+  "asr": "Lisa, but I don't want to talk about it on the phone.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "b90b1ca0",
+  "text": "Judy: You could send her a text message. You can show your emotion in the message.",
+  "asr": "Judy, you could send her a text message. You can show your emotion in the message.",
+  "wer": 0.0,
+  "dur": 4.49,
+  "bytes": 21336
+ },
+ {
+  "kind": "s",
+  "key": "38a6d10a",
+  "text": "Lisa: That sounds like a good idea. Thanks for your advice.",
+  "asr": "Lisa, that sounds like a good idea. Thanks for your advice.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 15960
+ },
+ {
+  "kind": "s",
+  "key": "857646f8",
+  "text": "Judy: No problem. I hope you can clear the air soon.",
+  "asr": "Judy, no problem. I hope you can clear the air soon.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "9564bbe4",
+  "text": "Lisa: Thank you. I hope so too.",
+  "asr": "Lisa, thank you, I hope so too.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "fd8d62b6",
+  "text": "Changing schools felt like stepping into an unknown world.",
+  "asr": "Changing schools felt like stepping into an unknown world.",
+  "wer": 0.0,
+  "dur": 3.05,
+  "bytes": 15240
+ },
+ {
+  "kind": "s",
+  "key": "cf25b217",
+  "text": "All my classmates had already got their own social circle, and I was just a quiet stranger standing alone.",
+  "asr": "All my classmates had already got their own social circle, and I was just a quiet stranger standing alone.",
+  "wer": 0.0,
+  "dur": 6.17,
+  "bytes": 29448
+ },
+ {
+  "kind": "s",
+  "key": "8140e7de",
+  "text": "As a shy boy, my hands, my legs always shook when I stood in front of the new class.",
+  "asr": "As a shy boy, my hands, my legs always shook when I stood in front of the new class.",
+  "wer": 0.0,
+  "dur": 5.06,
+  "bytes": 23088
+ },
+ {
+  "kind": "s",
+  "key": "e2a1c66f",
+  "text": "I could only mumble my name in a low voice, then rushed to my seat, with my face turning red from nervousness.",
+  "asr": "I could only mumble my name in a low voice, then rush to my seat, with my face turning red from nervousness.",
+  "wer": 0.045,
+  "dur": 6.64,
+  "bytes": 30744
+ },
+ {
+  "kind": "s",
+  "key": "d8fcf774",
+  "text": "Would classmates like me?",
+  "asr": "Would classmates like me?",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7272
+ },
+ {
+  "kind": "s",
+  "key": "9256a782",
+  "text": "At lunch time, I filled my water bottle by myself, walking slowly past groups of laughing and talking students.",
+  "asr": "At lunchtime, I filled my water bottle by myself, walking slowly past groups of laughing and talking students.",
+  "wer": 0.105,
+  "dur": 7.15,
+  "bytes": 32880
+ },
+ {
+  "kind": "s",
+  "key": "ff6a82f5",
+  "text": "I felt down and lonely.",
+  "asr": "I felt down and lonely.",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 7296
+ },
+ {
+  "kind": "s",
+  "key": "d3bfa144",
+  "text": "The first English class made me even more worried.",
+  "asr": "The first English class made me even more worried.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 14328
+ },
+ {
+  "kind": "s",
+  "key": "77401096",
+  "text": "The lessons here were a bit faster than before, and my classmates' pronunciation and grammar were much better than mine.",
+  "asr": "The lessons here were a bit faster than before, and my classmates' pronunciation and grammar were much better than mine.",
+  "wer": 0.0,
+  "dur": 7.07,
+  "bytes": 33000
+ },
+ {
+  "kind": "s",
+  "key": "0efbda65",
+  "text": "I sat with my head down, feeling upset and thinking that I would never be accepted by the class.",
+  "asr": "I sat with my head down, feeling upset and thinking that I would never be accepted by the class.",
+  "wer": 0.0,
+  "dur": 5.39,
+  "bytes": 24696
+ },
+ {
+  "kind": "s",
+  "key": "8415dc0c",
+  "text": "During PE class, quietly, I sat under a big tree, watching others play badminton.",
+  "asr": "During PE class, quietly, I sat under a big tree, watching others play badminton.",
+  "wer": 0.0,
+  "dur": 5.24,
+  "bytes": 24072
+ },
+ {
+  "kind": "s",
+  "key": "1872da2b",
+  "text": "Suddenly, I heard a very weak voice crying, \"Help!\"",
+  "asr": "Suddenly, I heard a very weak voice crying, Help.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 13704
+ },
+ {
+  "kind": "s",
+  "key": "eb7e5941",
+  "text": "I turned around quickly and saw a girl fall down in the hallway.",
+  "asr": "I turned around quickly and saw a girl fall down in the hallway.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16128
+ },
+ {
+  "kind": "s",
+  "key": "ca5a34e0",
+  "text": "She seemed to pass out.",
+  "asr": "She seemed to pass out.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 6984
+ },
+ {
+  "kind": "s",
+  "key": "84924f42",
+  "text": "Without thinking twice, I ran to her side at once and shouted loudly for the teacher.",
+  "asr": "Without thinking twice, I ran to her side at once and shouted loudly for the teacher.",
+  "wer": 0.0,
+  "dur": 4.93,
+  "bytes": 22704
+ },
+ {
+  "kind": "s",
+  "key": "ed13930e",
+  "text": "My class teacher rushed and carried her to the nurse's office carefully.",
+  "asr": "My class teacher rushed and carried her to the nurse's office carefully.",
+  "wer": 0.0,
+  "dur": 3.89,
+  "bytes": 19224
+ },
+ {
+  "kind": "s",
+  "key": "6229a832",
+  "text": "Luckily, the girl was fine after she rested for a while.",
+  "asr": "Luckily, the girl was fine after she rested for a while.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 16656
+ },
+ {
+  "kind": "s",
+  "key": "2e0aeec0",
+  "text": "When I returned to class, something warm and amazing happened.",
+  "asr": "When I returned to class, something warm and amazing happened.",
+  "wer": 0.0,
+  "dur": 3.61,
+  "bytes": 16896
+ },
+ {
+  "kind": "s",
+  "key": "424535e6",
+  "text": "My classmates crowded around me, asking about the girl worriedly.",
+  "asr": "My classmates crowded around me, asking about the girl worriedly.",
+  "wer": 0.0,
+  "dur": 3.76,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "333e5652",
+  "text": "Some said I was so brave, and one classmate even invited me to walk home together after school.",
+  "asr": "Some said I was so brave, and one classmate even invited me to walk home together after school.",
+  "wer": 0.0,
+  "dur": 5.79,
+  "bytes": 27408
+ },
+ {
+  "kind": "s",
+  "key": "4d847331",
+  "text": "My eyes lit up and I smiled widely.",
+  "asr": "My eyes lit up and I smiled widely.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "21eecd82",
+  "text": "At that moment, I truly felt part of the class.",
+  "asr": "At that moment, I truly felt part of the class.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "271aaf16",
+  "text": "I didn't need to pretend to be outgoing to fit in.",
+  "asr": "I didn't need to pretend to be outgoing to fit in.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "ee88c6b9",
+  "text": "Kindness and courage helped me find my place in this warm new school.",
+  "asr": "Kindness and courage help me find my place in this warm new school.",
+  "wer": 0.077,
+  "dur": 3.89,
+  "bytes": 18312
+ },
+ {
+  "kind": "s",
+  "key": "760d63f7",
+  "text": "Kelly Turner threw her backpack onto the sofa.",
+  "asr": "Kelly Turner threw her backpack onto the sofa.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "afee1122",
+  "text": "\"Mom! You signed me up for swimming lessons without asking me?\"",
+  "asr": "Mom, you signed me up for swimming lessons without asking me.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 17160
+ },
+ {
+  "kind": "s",
+  "key": "d9ab17b1",
+  "text": "\"Yes. You've been afraid of the water for too long. It's time to face it.\"",
+  "asr": "Yes, you've been afraid of the water for too long. It's time to face it.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 19248
+ },
+ {
+  "kind": "s",
+  "key": "a9ac52aa",
+  "text": "\"You know how uncomfortable I am in the pool! I can't even put my face under water!\"",
+  "asr": "You know how uncomfortable I am in the pool. I can't even put my face underwater.",
+  "wer": 0.118,
+  "dur": 4.44,
+  "bytes": 20496
+ },
+ {
+  "kind": "s",
+  "key": "84d6c4b4",
+  "text": "\"Sweetheart, I used to be afraid of trying new things too. But when I let go of my worries, I realized how silly my fears were.\"",
+  "asr": "Sweetheart, I used to be afraid of trying new things, too. But when I let go of my worries, I realized how silly my fears were.",
+  "wer": 0.0,
+  "dur": 7.5,
+  "bytes": 34440
+ },
+ {
+  "kind": "s",
+  "key": "36cf4b28",
+  "text": "Kelly thought for a long time.",
+  "asr": "Kelly thought for a long time.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 7800
+ },
+ {
+  "kind": "s",
+  "key": "516e9727",
+  "text": "\"Okay, Mom. I'll try.\"",
+  "asr": "Okay mom, I'll try.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 7080
+ },
+ {
+  "kind": "s",
+  "key": "4b16b746",
+  "text": "The first day was terrible.",
+  "asr": "The first day was terrible.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "d7b02258",
+  "text": "Kelly stood near the pool, scared.",
+  "asr": "Kelly stood near the pool, scared.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 8760
+ },
+ {
+  "kind": "s",
+  "key": "aa8730bb",
+  "text": "Coach Harry noticed.",
+  "asr": "Coach Harry noticed.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 7008
+ },
+ {
+  "kind": "s",
+  "key": "91cc772b",
+  "text": "He sat down next to her.",
+  "asr": "He sat down next to her.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 6960
+ },
+ {
+  "kind": "s",
+  "key": "dca0ee05",
+  "text": "\"I was exactly like you at your age. My mom didn't push me, she just sat there every day until I was ready. I'll sit with you too. Take all the time you need.\"",
+  "asr": "I was exactly like you at your age. My mom didn't push me, she just sat there every day until I was ready. I'll sit with you too. Take all the time you need.",
+  "wer": 0.0,
+  "dur": 9.51,
+  "bytes": 43704
+ },
+ {
+  "kind": "s",
+  "key": "ab9a5dfd",
+  "text": "Day by day, Coach Harry taught her how to swim.",
+  "asr": "Day by day, Coach Harry taught her how to swim.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "3ac54a23",
+  "text": "Slowly, Kelly started to enjoy the water.",
+  "asr": "Slowly, Kelly started to enjoy the water.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "2b47a092",
+  "text": "Four months passed.",
+  "asr": "Four months passed.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6432
+ },
+ {
+  "kind": "s",
+  "key": "cecc7a7b",
+  "text": "One afternoon, Kelly's mom came.",
+  "asr": "One afternoon, Kelly's mom came.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "91bcb45e",
+  "text": "She couldn't believe her eyes.",
+  "asr": "She couldn't believe her eyes.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7560
+ },
+ {
+  "kind": "s",
+  "key": "3a7878dd",
+  "text": "Kelly was swimming confidently and happily.",
+  "asr": "Kelly was swimming confidently and happily.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 11832
+ },
+ {
+  "kind": "s",
+  "key": "3f37de49",
+  "text": "Later, Kelly tried out for the school swim team.",
+  "asr": "Later, Kelly tried out for the school swim team.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "0ddc72fb",
+  "text": "She made it.",
+  "asr": "She made it.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4488
+ },
+ {
+  "kind": "s",
+  "key": "427f452e",
+  "text": "\"You were right, Mom,\" Kelly said.",
+  "asr": "You were right, Mom,\" Kelly said.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 8496
+ },
+ {
+  "kind": "s",
+  "key": "611ad414",
+  "text": "\"Pushing me to face my fear was the best thing you could do.",
+  "asr": "pushing me to face my fear was the best thing you could do.",
+  "wer": 0.0,
+  "dur": 3.31,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "8f85af62",
+  "text": "If I didn't listen to you, I would never make the team.",
+  "asr": "If I didn't listen to you, I would never make the team.",
+  "wer": 0.0,
+  "dur": 3.01,
+  "bytes": 14016
+ },
+ {
+  "kind": "s",
+  "key": "4f486215",
+  "text": "From now on, whenever I'm scared of something, I will remember your advice.\"",
+  "asr": "From now on, whenever I'm scared of something, I will remember your advice.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 20016
+ },
+ {
+  "kind": "s",
+  "key": "3a6b53ff",
+  "text": "Mrs. Turner smiled and hugged her daughter tight.",
+  "asr": "Mrs. Turner smiled and hugged her daughter tight.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "c44ff723",
+  "text": "Ways to Recharge.",
+  "asr": "Ways to recharge.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6192
+ },
+ {
+  "kind": "s",
+  "key": "39c8ee30",
+  "text": "Time flies!",
+  "asr": "Time flies.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4944
+ },
+ {
+  "kind": "s",
+  "key": "ebcc4212",
+  "text": "Half of my junior high school life has passed.",
+  "asr": "Half of my junior high school life has passed.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12840
+ },
+ {
+  "kind": "s",
+  "key": "2beaaf4b",
+  "text": "Now I have more homework and exams but less time to relax, so I often feel tired and stressed.",
+  "asr": "Now I have more homework and exams, but less time to relax, so I often feel tired and stressed.",
+  "wer": 0.0,
+  "dur": 6.17,
+  "bytes": 28704
+ },
+ {
+  "kind": "s",
+  "key": "9d24facc",
+  "text": "Just like a phone, I need to recharge.",
+  "asr": "Just like a phone, I need to recharge.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 10656
+ },
+ {
+  "kind": "s",
+  "key": "e9ddf2e5",
+  "text": "Here are my two ways.",
+  "asr": "Here are my two ways.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6672
+ },
+ {
+  "kind": "s",
+  "key": "211956fe",
+  "text": "First, I connect with people around me.",
+  "asr": "First, I connect with people around me.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "f0c1c47a",
+  "text": "When I have problems, I talk with my parents or friends.",
+  "asr": "When I have problems, I talk with my parents or friends.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 15024
+ },
+ {
+  "kind": "s",
+  "key": "13a6aafb",
+  "text": "They always listen patiently and give me useful advice.",
+  "asr": "They always listen patiently and give me useful advice.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 16320
+ },
+ {
+  "kind": "s",
+  "key": "1be6a697",
+  "text": "After a good talk, I feel much more relaxed.",
+  "asr": "After a good talk, I feel much more relaxed.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "cec20b07",
+  "text": "Second, I try to be close to nature.",
+  "asr": "Second, I try to be close to nature.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "c9754e03",
+  "text": "On weekends, I often go hiking with my family.",
+  "asr": "On weekends, I often go hiking with my family.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14256
+ },
+ {
+  "kind": "s",
+  "key": "7176b5a8",
+  "text": "The fresh air and beautiful flowers always fill me with energy.",
+  "asr": "The fresh air and beautiful flowers always fill me with energy.",
+  "wer": 0.0,
+  "dur": 3.63,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "1f1ae344",
+  "text": "With my \"battery\" fully charged, I'm ready for the second half of junior high school!",
+  "asr": "With my battery fully charged, I'm ready for the second half of junior high school.",
+  "wer": 0.0,
+  "dur": 4.75,
+  "bytes": 21936
+ }
+]
