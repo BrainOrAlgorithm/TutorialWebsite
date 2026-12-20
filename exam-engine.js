@@ -110,6 +110,43 @@
     safe = safe.replace(/&lt;sub&gt;([\s\S]*?)&lt;\/sub&gt;/gi, "<sub>$1</sub>");
     safe = safe.replace(/&lt;br\s*\/?&gt;/gi, "<br>");
     safe = safe.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    // 将 Markdown 管道表格块原生渲染为出版级边框 HTML 表格
+    if (safe.indexOf("|") !== -1) {
+      const lines = safe.split("\n");
+      const out = [];
+      let i = 0;
+      const isPipeRow = (ln) => /^\s*\|.+\|\s*$/.test(ln);
+      const isSepRow = (ln) => /^\s*\|[\s:\-|]+\|\s*$/.test(ln) && /-/.test(ln);
+      const parseCells = (ln) => ln.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+      while (i < lines.length) {
+        if (i + 1 < lines.length && isPipeRow(lines[i]) && isSepRow(lines[i + 1])) {
+          const headers = parseCells(lines[i]);
+          i += 2;
+          const bodyRows = [];
+          while (i < lines.length && isPipeRow(lines[i])) {
+            bodyRows.push(parseCells(lines[i]));
+            i++;
+          }
+          const ths = headers.map((h) => `<th style="border:1px solid #cbd5e1;background:#f8fafc;padding:6px 10px;text-align:center;font-weight:600;color:#0f172a;">${h}</th>`).join("");
+          const trs = bodyRows.map((row) => `<tr>${row.map((c) => `<td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:center;color:#1e293b;">${c}</td>`).join("")}</tr>`).join("");
+          out.push(`<div class="qc-md-table-wrap" style="overflow-x:auto;margin:10px 0;"><table class="qc-md-table" style="border-collapse:collapse;width:auto;min-width:60%;max-width:100%;font-size:0.92em;background:#ffffff;border:1.5px solid #94a3b8;"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
+        } else {
+          out.push(lines[i]);
+          i++;
+        }
+      }
+      // 保留非表格行间换行，表格块前后不插入多余 <br>
+      let merged = "";
+      for (let k = 0; k < out.length; k++) {
+        const cur = out[k];
+        const prev = k > 0 ? out[k - 1] : null;
+        if (k > 0 && !cur.startsWith('<div class="qc-md-table-wrap"') && !(prev && prev.startsWith('<div class="qc-md-table-wrap"'))) {
+          merged += "<br>";
+        }
+        merged += cur;
+      }
+      return merged;
+    }
     return safe.replace(/\n/g, "<br>");
   }
 

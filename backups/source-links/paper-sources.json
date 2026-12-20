@@ -3577,5 +3577,109 @@
                            "https://v.douyin.com/4bHKf7Kp3ps/",
                            "https://www.douyin.com/note/7328224602952355126"
                        ]
+    },
+    {
+        "index":  256,
+        "id":  "jn-8-phy-a-lixia-fin-2026",
+        "file":  "papers/jn-8-phy-a-lixia-fin-2026.js",
+        "title":  "2026年1月济南市历下区八年级（上）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "历下区",
+        "sourceType":  "xiaohongshu_pdf",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/file/7707206093112859011"
+                       ]
+    },
+    {
+        "index":  257,
+        "id":  "jn-8-phy-a-shizhong-fin-2026",
+        "file":  "papers/jn-8-phy-a-shizhong-fin-2026.js",
+        "title":  "2026年1月济南市市中区八年级（上）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "市中区",
+        "sourceType":  "user_uploaded_pdf",
+        "sourceUrls":  [
+                           "用户上传PDF: 济南市市中区2025-2026学年八年级上学期期末物理检测.pdf"
+                       ]
+    },
+    {
+        "index":  258,
+        "id":  "jn-8-phy-a-tianqiao-fin-2026",
+        "file":  "papers/jn-8-phy-a-tianqiao-fin-2026.js",
+        "title":  "2026年1月济南市天桥区八年级（上）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "sourceType":  "user_uploaded_pdf",
+        "sourceUrls":  [
+                           "用户上传PDF: 济南市天桥区2025-2026学年八年级上学期期末物理检测.pdf"
+                       ]
+    },
+    {
+        "index":  259,
+        "id":  "jn-8-phy-a-gaoxin-fin-2025",
+        "file":  "papers/jn-8-phy-a-gaoxin-fin-2025.js",
+        "title":  "2025年1月济南高新区八年级（上）期末物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "高新区",
+        "sourceType":  "user_uploaded_pdf",
+        "sourceUrls":  [
+                           "用户上传PDF: 高新区2024-2025学年第一学期期末学业水平测试八年级物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  260,
+        "id":  "jn-8-phy-a-gaoxin-mon2-2025",
+        "file":  "papers/jn-8-phy-a-gaoxin-mon2-2025.js",
+        "title":  "2025年12月济南高新区联考八年级（上）第二次月考物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "高新区",
+        "sourceType":  "xiaohongshu_pdf",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/file/7707194243267183118"
+                       ]
+    },
+    {
+        "index":  261,
+        "id":  "jn-8-phy-a-licheng-fin-2026",
+        "file":  "papers/jn-8-phy-a-licheng-fin-2026.js",
+        "title":  "2026年1月济南市历城区八年级（上）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "历城区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697c92b6000000002801eb91"
+                       ]
+    },
+    {
+        "index":  262,
+        "id":  "jn-8-phy-b-gaoxin-fin-2026",
+        "file":  "papers/jn-8-phy-b-gaoxin-fin-2026.js",
+        "title":  "2026年6月济南高新区八年级（下）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "高新区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a40c4a6000000000f01c771"
+                       ]
+    },
+    {
+        "index":  263,
+        "id":  "jn-8-phy-a-gaoxin-fin-2026",
+        "file":  "papers/jn-8-phy-a-gaoxin-fin-2026.js",
+        "title":  "2026年1月济南高新区八年级（上）期末物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "高新区",
+        "sourceType":  "user_uploaded_docx",
+        "sourceUrls":  [
+                           "用户上传ZIP: 山东省济南市高新区2025-2026学年八年级上学期期末考试物理试题.zip"
+                       ]
     }
 ]
