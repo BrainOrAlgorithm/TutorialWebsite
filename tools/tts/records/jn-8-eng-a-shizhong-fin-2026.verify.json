@@ -1,0 +1,2648 @@
+[
+ {
+  "kind": "w",
+  "key": "twice-a-week",
+  "text": "twice a week.",
+  "asr": "Next word, twice a week.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "go-climbing",
+  "text": "go climbing.",
+  "asr": "Next word, go climbing.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "camping-trip",
+  "text": "camping trip.",
+  "asr": "Next word, camping trip.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "soft-drink",
+  "text": "soft drink.",
+  "asr": "Next word, soft drink.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "turn-twelve",
+  "text": "turn twelve.",
+  "asr": "Next word. Turn 12.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "thirteen",
+  "text": "thirteen.",
+  "asr": "Next word. 13.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "australia",
+  "text": "Australia.",
+  "asr": "Next word, Australia.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "lawyer",
+  "text": "lawyer.",
+  "asr": "Next word, lawyer.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "hospital",
+  "text": "hospital.",
+  "asr": "Next word, hospital.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "singapore",
+  "text": "Singapore.",
+  "asr": "Next word, Singapore.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "family",
+  "text": "family.",
+  "asr": "Next word, family.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "parent",
+  "text": "parent.",
+  "asr": "Next word, parent.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "go-bike-riding",
+  "text": "go bike riding.",
+  "asr": "Next word, go bike riding.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "fifteen",
+  "text": "fifteen.",
+  "asr": "Next word, 15.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "country",
+  "text": "country.",
+  "asr": "Next word, country.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "nurse",
+  "text": "nurse.",
+  "asr": "Next word, nurse.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "write-letters-to-sb",
+  "text": "write letters to somebody.",
+  "asr": "Next word, write letters to somebody.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 8136
+ },
+ {
+  "kind": "w",
+  "key": "one-time",
+  "text": "one time.",
+  "asr": "Next word, one time.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "marker",
+  "text": "marker.",
+  "asr": "Next word. Marker",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "fold-in-half",
+  "text": "fold something in half.",
+  "asr": "Next word, fold something in half.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6912
+ },
+ {
+  "kind": "w",
+  "key": "front",
+  "text": "front.",
+  "asr": "Next word, front.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "color-in",
+  "text": "color in.",
+  "asr": "Next word, color in.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "wish-list",
+  "text": "wish list.",
+  "asr": "Next word, wishlist.",
+  "wer": 1.0,
+  "dur": 0.78,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "envelope",
+  "text": "envelope.",
+  "asr": "Next word. Envelope.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "a-lot-of-fun",
+  "text": "a lot of fun.",
+  "asr": "Next word, a lot of fun.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "doesn-t-have-to",
+  "text": "doesn't have to.",
+  "asr": "Next word doesn't have to.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-happy",
+  "text": "make somebody happy.",
+  "asr": "Next word, make somebody happy.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "pineapple",
+  "text": "pineapple.",
+  "asr": "Next word, pineapple.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "fake",
+  "text": "fake.",
+  "asr": "Next word, fake.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "intermittent-fasting",
+  "text": "intermittent fasting.",
+  "asr": "Next word. Intermittent fasting.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 6096
+ },
+ {
+  "kind": "w",
+  "key": "lose-weight",
+  "text": "lose weight.",
+  "asr": "Next word. Lose weight.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "make-sth-do",
+  "text": "make something do.",
+  "asr": "Next word, make something do.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "psychology",
+  "text": "psychology.",
+  "asr": "Next word, psychology.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "magician",
+  "text": "magician.",
+  "asr": "Next word, magician.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "jay",
+  "text": "jay.",
+  "asr": "Next word, J.",
+  "wer": 1.0,
+  "dur": 0.57,
+  "bytes": 2664
+ },
+ {
+  "kind": "w",
+  "key": "hair-loss",
+  "text": "hair loss.",
+  "asr": "Next word, hair loss.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "burger",
+  "text": "burger.",
+  "asr": "Next word. Burger.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "have-sth-do",
+  "text": "have something do.",
+  "asr": "Next word. Have something do.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "norway",
+  "text": "Norway.",
+  "asr": "Next word, Norway.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "fast-food",
+  "text": "fast-food.",
+  "asr": "Next word, fast food.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "capital",
+  "text": "capital.",
+  "asr": "Next word. Capital.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "take-a-boat",
+  "text": "take a boat.",
+  "asr": "Next word, take a boat.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "tens-of-thousands-of",
+  "text": "tens of thousands of.",
+  "asr": "Next word, tens of thousands of.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7320
+ },
+ {
+  "kind": "w",
+  "key": "delivery",
+  "text": "delivery.",
+  "asr": "Next word, delivery.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "takeaway",
+  "text": "takeaway.",
+  "asr": "Next word, take away.",
+  "wer": 2.0,
+  "dur": 0.72,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "have-no-choice",
+  "text": "have no choice.",
+  "asr": "Next word. Have no choice.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "deliver",
+  "text": "deliver.",
+  "asr": "Next word, deliver.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "expand",
+  "text": "expand.",
+  "asr": "Next word. Expand.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "northern-europe",
+  "text": "Northern Europe.",
+  "asr": "Next word, Northern Europe.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "north-america",
+  "text": "North America.",
+  "asr": "Next word, North America.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "sky",
+  "text": "sky.",
+  "asr": "Next word, sky.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "get-worried",
+  "text": "get worried.",
+  "asr": "Next word, get worried.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "have-a-lot-on-one-s-plate",
+  "text": "have a lot on one's plate.",
+  "asr": "Next word. Have a lot on one's plate.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7176
+ },
+ {
+  "kind": "w",
+  "key": "presentation",
+  "text": "presentation.",
+  "asr": "Next word, presentation.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "sort-into",
+  "text": "sort something into something.",
+  "asr": "Next word, sort something into something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7320
+ },
+ {
+  "kind": "w",
+  "key": "separate",
+  "text": "separate.",
+  "asr": "Next word, separate.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "look-nice",
+  "text": "look nice.",
+  "asr": "Next word, look nice.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "stay-positive",
+  "text": "stay positive.",
+  "asr": "Next word, stay positive.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "there-is-no-point-in-doing",
+  "text": "there is no point in doing.",
+  "asr": "Next word, there is no point in doing.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
+  "key": "motivational",
+  "text": "motivational.",
+  "asr": "Next word, motivational.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "hear-about",
+  "text": "hear about.",
+  "asr": "Next word. Hear about.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "how-about",
+  "text": "How about?",
+  "asr": "Next word. How about?",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "why-don-t-we",
+  "text": "Why don't we?",
+  "asr": "Next word. Why don't we?",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "shall-we",
+  "text": "Shall we?",
+  "asr": "Next word, shall we?",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "if-possible",
+  "text": "if possible.",
+  "asr": "Next word, if possible.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "good-for-you",
+  "text": "Good for you!",
+  "asr": "Next word, good for you.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "hold-an-activity",
+  "text": "hold an activity.",
+  "asr": "Next word. Hold an activity.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "rubbish-bag",
+  "text": "rubbish bag.",
+  "asr": "Next word, rubbish bag.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "milk-tea-shop",
+  "text": "milk-tea shop.",
+  "asr": "Next word, milk tea shop.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "quick",
+  "text": "quick.",
+  "asr": "Next word, quick.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "brown-sugar",
+  "text": "brown sugar.",
+  "asr": "Next word, brown sugar.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "when-doing",
+  "text": "when doing.",
+  "asr": "Next word, when doing.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "blank",
+  "text": "blank.",
+  "asr": "Next word. Blank.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "keep-safe",
+  "text": "keep something safe.",
+  "asr": "Next word. Keep something safe.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "sip",
+  "text": "sip.",
+  "asr": "Next word, sip.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2592
+ },
+ {
+  "kind": "w",
+  "key": "counter",
+  "text": "counter.",
+  "asr": "Next word, counter.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "take-a-photo-of",
+  "text": "take a photo of.",
+  "asr": "Next word, take a photo of.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "speak-to",
+  "text": "speak to.",
+  "asr": "Next word, speak to.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "badge",
+  "text": "badge.",
+  "asr": "Next word, badge.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "pull-out-of",
+  "text": "pull something out of something.",
+  "asr": "Next word, pull something out of something.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 7128
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-to-do",
+  "text": "tell somebody to do.",
+  "asr": "Next word, tell somebody to do.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "healthcare-worker",
+  "text": "healthcare worker.",
+  "asr": "Next word, healthcare worker.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "bubble-tea",
+  "text": "bubble tea.",
+  "asr": "Next word, bubble tea.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "sweetness",
+  "text": "sweetness.",
+  "asr": "Next word, sweetness.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "good",
+  "text": "good.",
+  "asr": "Next word. Good.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "a-sense-of-hope",
+  "text": "a sense of hope.",
+  "asr": "Next word, a sense of hope.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "pumpkin-pie",
+  "text": "pumpkin pie.",
+  "asr": "Next word, pumpkin pie.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "police",
+  "text": "police.",
+  "asr": "Next word. Police.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "chief",
+  "text": "chief.",
+  "asr": "Next word, chief.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-do",
+  "text": "make somebody do.",
+  "asr": "Next word, make somebody do.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "try-to-do",
+  "text": "try to do.",
+  "asr": "Next word, try to do.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "undercover",
+  "text": "undercover.",
+  "asr": "Next word. Undercover.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "first",
+  "text": "first.",
+  "asr": "Next word. First.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "let-sb-do",
+  "text": "let somebody do.",
+  "asr": "Next word. Let somebody do.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "huge-success",
+  "text": "huge success.",
+  "asr": "Next word, huge success.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "run-faster-than",
+  "text": "run faster than.",
+  "asr": "Next word, run faster than.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "half-a-cup-of",
+  "text": "half a cup of.",
+  "asr": "Next word, half a cup of.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "will-there-be",
+  "text": "Will there be?",
+  "asr": "Next word, will there be?",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "live-longer",
+  "text": "live longer.",
+  "asr": "Next word, live longer.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "play-badminton",
+  "text": "play badminton.",
+  "asr": "Next word, play badminton.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "grandma",
+  "text": "grandma.",
+  "asr": "Next word, Grandma.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "soup",
+  "text": "soup.",
+  "asr": "Next word, soup.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "sweet-and-sour",
+  "text": "sweet and sour.",
+  "asr": "Next word, sweet and sour.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 6000
+ },
+ {
+  "kind": "w",
+  "key": "have-a-fever",
+  "text": "have a fever.",
+  "asr": "Next word, have a fever.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "high",
+  "text": "high.",
+  "asr": "Next word. Hi.",
+  "wer": 1.0,
+  "dur": 0.59,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "much-better",
+  "text": "much better.",
+  "asr": "Next word, much better.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "myself",
+  "text": "myself.",
+  "asr": "Next word, myself.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "memory-dish",
+  "text": "memory dish.",
+  "asr": "Next word, memory dish.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "tomato-and-egg-noodles",
+  "text": "tomato and egg noodles.",
+  "asr": "Next word, tomato and egg noodles.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7920
+ },
+ {
+  "kind": "w",
+  "key": "cook-sth-for-sb",
+  "text": "cook something for somebody.",
+  "asr": "Next word, cook something for somebody.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
+  "key": "a-bowl-of",
+  "text": "a bowl of.",
+  "asr": "Next word, a boliv.",
+  "wer": 0.667,
+  "dur": 0.76,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "the-taste-of-home",
+  "text": "the taste of home.",
+  "asr": "Next word, the taste of home.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "taste-adj",
+  "text": "taste.",
+  "asr": "Next word, taste.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "after-doing",
+  "text": "after doing.",
+  "asr": "Next word, after doing.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4440
+ },
+ {
+  "kind": "s",
+  "key": "3b4293f6",
+  "text": "Forum.",
+  "asr": "Forum",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3456
+ },
+ {
+  "kind": "s",
+  "key": "53e0fca8",
+  "text": "Friends are important.",
+  "asr": "Friends are important.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7032
+ },
+ {
+  "kind": "s",
+  "key": "738edd3a",
+  "text": "With the Internet, we can even make friends with people from around the world easily.",
+  "asr": "With the internet, we can even make friends with people from around the world easily.",
+  "wer": 0.0,
+  "dur": 4.49,
+  "bytes": 21888
+ },
+ {
+  "kind": "s",
+  "key": "cd4d6943",
+  "text": "Would you like to make some foreign friends?",
+  "asr": "Would you like to make some foreign friends?",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 9936
+ },
+ {
+  "kind": "s",
+  "key": "8fc52075",
+  "text": "Read these posts.",
+  "asr": "Read these posts.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6120
+ },
+ {
+  "kind": "s",
+  "key": "b469bd3d",
+  "text": "Paul: Hello! My name is Paul and I'm thirteen years old.",
+  "asr": "Paul, hello. My name is Paul, and I'm 13 years old.",
+  "wer": 0.0,
+  "dur": 3.41,
+  "bytes": 16008
+ },
+ {
+  "kind": "s",
+  "key": "e3733feb",
+  "text": "I live in Australia.",
+  "asr": "I live in Australia.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6456
+ },
+ {
+  "kind": "s",
+  "key": "b4e3d308",
+  "text": "My father is a lawyer.",
+  "asr": "My father is a lawyer.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6960
+ },
+ {
+  "kind": "s",
+  "key": "14455f60",
+  "text": "My mother works in a hospital.",
+  "asr": "My mother works in a hospital.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9168
+ },
+ {
+  "kind": "s",
+  "key": "1e304842",
+  "text": "She takes care of the old people.",
+  "asr": "She takes care of the old people.",
+  "wer": 0.0,
+  "dur": 1.74,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "a3fd788a",
+  "text": "I love reading.",
+  "asr": "I love reading.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5064
+ },
+ {
+  "kind": "s",
+  "key": "610a504e",
+  "text": "There are about 200 books in my room.",
+  "asr": "There are about 200 books in my room.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 9624
+ },
+ {
+  "kind": "s",
+  "key": "03c263b4",
+  "text": "Do you want to be my friend?",
+  "asr": "Do you want to be my friend?",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6744
+ },
+ {
+  "kind": "s",
+  "key": "9417bbee",
+  "text": "Tom: I'm Tom.",
+  "asr": "Tom, I'm Tom.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6024
+ },
+ {
+  "kind": "s",
+  "key": "d9a27936",
+  "text": "I'm fourteen and I'm from Singapore.",
+  "asr": "I'm 14 and I'm from Singapore.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 9984
+ },
+ {
+  "kind": "s",
+  "key": "4595e5b5",
+  "text": "I have a big family.",
+  "asr": "I have a big family.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6312
+ },
+ {
+  "kind": "s",
+  "key": "4dbae63d",
+  "text": "My grandparents, my parents, my brother and I live together in a very big house.",
+  "asr": "My grandparents, my parents, my brother and I live together in a very big house.",
+  "wer": 0.0,
+  "dur": 4.8,
+  "bytes": 22296
+ },
+ {
+  "kind": "s",
+  "key": "ff26c111",
+  "text": "I like playing ping-pong and going bike riding.",
+  "asr": "I like playing ping pong and going bike riding.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "50f124da",
+  "text": "Emma: Hello, I'm Emma.",
+  "asr": "Emma, hello, I'm Emma.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "8bcc1adc",
+  "text": "I'm fifteen years old.",
+  "asr": "I'm 15 years old.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7320
+ },
+ {
+  "kind": "s",
+  "key": "3ee78162",
+  "text": "I live in the UK, but I'm on a study tour in China with three of my classmates these days.",
+  "asr": "I live in the UK, but I'm on a study tour in China with three of my classmates these days.",
+  "wer": 0.0,
+  "dur": 5.51,
+  "bytes": 25656
+ },
+ {
+  "kind": "s",
+  "key": "bf9a60aa",
+  "text": "Chinese people are friendly.",
+  "asr": "Chinese people are friendly.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8376
+ },
+ {
+  "kind": "s",
+  "key": "f254e141",
+  "text": "I really like the noodles here.",
+  "asr": "I really like the noodles here.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8520
+ },
+ {
+  "kind": "s",
+  "key": "52f6522e",
+  "text": "They are so delicious.",
+  "asr": "They are so delicious.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7608
+ },
+ {
+  "kind": "s",
+  "key": "5c05698d",
+  "text": "I'd like to have a Chinese friend.",
+  "asr": "I'd like to have a Chinese friend.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "36bd0626",
+  "text": "Li Yue: My name is Li Yue.",
+  "asr": "Liyue, my name is Liyue.",
+  "wer": 0.571,
+  "dur": 1.78,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "b4e9c47a",
+  "text": "I live in Shenzhen with my family.",
+  "asr": "I live in Shenzhen with my family.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "e7f6a612",
+  "text": "It is a big city in China.",
+  "asr": "It is a big city in China.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "e9eea0e7",
+  "text": "My mother is an English teacher.",
+  "asr": "My mother is an English teacher.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9144
+ },
+ {
+  "kind": "s",
+  "key": "3fe8e2a6",
+  "text": "With her help, I can speak English well.",
+  "asr": "With her help, I can speak English well.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "a98595c5",
+  "text": "If you are interested in China, I'd like to tell you a lot about my country.",
+  "asr": "If you are interested in China, I'd like to tell you a lot about my country.",
+  "wer": 0.0,
+  "dur": 4.42,
+  "bytes": 20208
+ },
+ {
+  "kind": "s",
+  "key": "a6b5b3f5",
+  "text": "Some of my family members, like my grandparents, don't live near me.",
+  "asr": "Some of my family members, like my grandparents, don't live near me.",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 17952
+ },
+ {
+  "kind": "s",
+  "key": "04b9f0f2",
+  "text": "During the winter holidays and some other vacations, my little sister and I will visit them with our parents.",
+  "asr": "During the winter holidays and some other vacations, my little sister and I will visit them with our parents.",
+  "wer": 0.0,
+  "dur": 6.13,
+  "bytes": 29136
+ },
+ {
+  "kind": "s",
+  "key": "32fb9708",
+  "text": "On other days, we often write letters to them.",
+  "asr": "On other days, we often write letters to them.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 13128
+ },
+ {
+  "kind": "s",
+  "key": "866ac132",
+  "text": "One time, we decided to make a special letter to send to our grandparents.",
+  "asr": "One time, we decided to make a special letter to send to our grandparents.",
+  "wer": 0.0,
+  "dur": 4.54,
+  "bytes": 21192
+ },
+ {
+  "kind": "s",
+  "key": "3fbfed10",
+  "text": "First, we took out lots of markers.",
+  "asr": "First, we took out lots of markers.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "dc016b0c",
+  "text": "We used paper and folded it in half.",
+  "asr": "We used paper and folded it in half.",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 10800
+ },
+ {
+  "kind": "s",
+  "key": "066a31e8",
+  "text": "Then, we drew a picture on the front.",
+  "asr": "Then, we drew a picture on the front.",
+  "wer": 0.0,
+  "dur": 2.08,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "793aecf3",
+  "text": "In the picture, we were making cookies with our grandparents.",
+  "asr": "In the picture, we were making cookies with our grandparents.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15672
+ },
+ {
+  "kind": "s",
+  "key": "03e28d60",
+  "text": "We colored it all in.",
+  "asr": "We colored it all in.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6360
+ },
+ {
+  "kind": "s",
+  "key": "e5d4481c",
+  "text": "On the inside, we wrote down our wish list for the next holiday, including making cookies for them.",
+  "asr": "On the inside, we wrote down our wish list for the next holiday, including making cookies for them.",
+  "wer": 0.0,
+  "dur": 5.53,
+  "bytes": 25776
+ },
+ {
+  "kind": "s",
+  "key": "9d6c27b6",
+  "text": "Another time, we wrote a letter to our cousin Peter and cut it up into large pieces.",
+  "asr": "Another time, we wrote a letter to our cousin Peter and cut it up into large pieces.",
+  "wer": 0.0,
+  "dur": 5.02,
+  "bytes": 23496
+ },
+ {
+  "kind": "s",
+  "key": "6f99a25b",
+  "text": "We included a note in the envelope.",
+  "asr": "We included a note in the envelope.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "99bd8e72",
+  "text": "The note explained that he should put the puzzle pieces together to read the letter.",
+  "asr": "The note explained that he should put the puzzle pieces together to read the letter.",
+  "wer": 0.0,
+  "dur": 4.25,
+  "bytes": 20304
+ },
+ {
+  "kind": "s",
+  "key": "3a556306",
+  "text": "It was a lot of fun!",
+  "asr": "It was a lot of fun.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "62a06b26",
+  "text": "Writing a letter is a special way to stay in touch with your family.",
+  "asr": "Writing a letter is a special way to stay in touch with your family.",
+  "wer": 0.0,
+  "dur": 3.78,
+  "bytes": 18192
+ },
+ {
+  "kind": "s",
+  "key": "8ce511ab",
+  "text": "The letter doesn't have to be perfect.",
+  "asr": "The letter doesn't have to be perfect.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "3180c84f",
+  "text": "Just write something and put it in the mailbox.",
+  "asr": "Just write something and put it in the mailbox.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 11928
+ },
+ {
+  "kind": "s",
+  "key": "afa394fc",
+  "text": "It will make your family members really happy!",
+  "asr": "It will make your family members really happy.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 12096
+ },
+ {
+  "kind": "s",
+  "key": "62e1c639",
+  "text": "The Pineapple Science Award.",
+  "asr": "the Pineapple Science Award.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "c909b4ef",
+  "text": "You may think science is serious, but not at the Pineapple Science Award!",
+  "asr": "You may think science is serious, but not at the Pineapple Science Award.",
+  "wer": 0.0,
+  "dur": 4.2,
+  "bytes": 19416
+ },
+ {
+  "kind": "s",
+  "key": "81064a06",
+  "text": "It honors interesting findings in science.",
+  "asr": "It honors interesting findings in science.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12336
+ },
+ {
+  "kind": "s",
+  "key": "12211048",
+  "text": "Zhejiang Science and Technology Museum started this award in 2012.",
+  "asr": "Jejuang Science and Technology Museum started this award in 2012.",
+  "wer": 0.091,
+  "dur": 4.81,
+  "bytes": 22992
+ },
+ {
+  "kind": "s",
+  "key": "f967aa1e",
+  "text": "This year, the winners came out on November 22.",
+  "asr": "This year, the winners came out on November 22.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "e26fec76",
+  "text": "We chose three to share with you.",
+  "asr": "We chose three to share with you.",
+  "wer": 0.0,
+  "dur": 1.74,
+  "bytes": 8784
+ },
+ {
+  "kind": "s",
+  "key": "b2d29333",
+  "text": "Biology award: When ants have others around, they work harder!",
+  "asr": "Biology Award. When ants have others around, they work harder.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17256
+ },
+ {
+  "kind": "s",
+  "key": "61a50e7a",
+  "text": "Scientists in Australia watched ants that make homes with leaves.",
+  "asr": "Scientists in Australia watched ants that make homes with leaves.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 18408
+ },
+ {
+  "kind": "s",
+  "key": "0f494ce3",
+  "text": "They used fake leaves with force sensors to see how strong the ants are when pulling leaves.",
+  "asr": "They used fake leaves with force sensors to see how strong the ants are when pulling leaves.",
+  "wer": 0.0,
+  "dur": 5.01,
+  "bytes": 24312
+ },
+ {
+  "kind": "s",
+  "key": "e7b755e5",
+  "text": "After checking over 30,000 ants, they found that ants pulled really hard, 103 times their body weight, when other ants were around.",
+  "asr": "After checking over 30,000 ants, they found that ants pulled really hard, 103 times their body weight, when other ants were around.",
+  "wer": 0.0,
+  "dur": 8.88,
+  "bytes": 41088
+ },
+ {
+  "kind": "s",
+  "key": "e8c73abd",
+  "text": "But when alone, they only pulled 60 times their weight.",
+  "asr": "But when alone, they only pulled 60 times their weight.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "730ff3df",
+  "text": "Medical award: Do you know what intermittent fasting is?",
+  "asr": "Medical award, do you know what intermittent fasting is?",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15240
+ },
+ {
+  "kind": "s",
+  "key": "987b1962",
+  "text": "It's when you eat for only eight hours a day and don't eat for the other 16 hours.",
+  "asr": "It's when you eat for only 8 hours a day, and don't eat for the other 16 hours.",
+  "wer": 0.0,
+  "dur": 4.77,
+  "bytes": 22824
+ },
+ {
+  "kind": "s",
+  "key": "cb6e9043",
+  "text": "Many people do it to lose weight.",
+  "asr": "Many people do it to lose weight.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9624
+ },
+ {
+  "kind": "s",
+  "key": "9d5996a7",
+  "text": "But scientists at Westlake University in China found that in mice, this kind of fasting can make special cells in hair roots die.",
+  "asr": "But scientists at Westlake University in China found that in mice, this kind of fasting can make special cells in hair roots die.",
+  "wer": 0.0,
+  "dur": 7.95,
+  "bytes": 37200
+ },
+ {
+  "kind": "s",
+  "key": "cfc69e26",
+  "text": "In other words, it will cause hair loss.",
+  "asr": "In other words, it will cause hair loss.",
+  "wer": 0.0,
+  "dur": 2.3,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "887be098",
+  "text": "Psychology award: Guessing which hand is hiding a coin is a very popular magical trick.",
+  "asr": "Psychology Award. Guessing which hand is hiding a coin is a very popular magical trick.",
+  "wer": 0.0,
+  "dur": 5.58,
+  "bytes": 24888
+ },
+ {
+  "kind": "s",
+  "key": "4b14c7e6",
+  "text": "If you can't guess right, the problem might be your hands.",
+  "asr": "If you can't guess right, the problem might be your hands.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 13368
+ },
+ {
+  "kind": "s",
+  "key": "03d4ee2f",
+  "text": "Scientists in Singapore asked magicians to do this trick for jays.",
+  "asr": "Scientists in Singapore ask magicians to do this trick for jays.",
+  "wer": 0.091,
+  "dur": 4.18,
+  "bytes": 19824
+ },
+ {
+  "kind": "s",
+  "key": "1abc2b68",
+  "text": "The jays only guessed wrong 30 percent of the time, while humans guessed wrong 75 percent.",
+  "asr": "The J's only guessed wrong 30% of the time, while humans guessed wrong 75%.",
+  "wer": 0.059,
+  "dur": 5.77,
+  "bytes": 27384
+ },
+ {
+  "kind": "s",
+  "key": "50d99212",
+  "text": "Why?",
+  "asr": "Why?",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2808
+ },
+ {
+  "kind": "s",
+  "key": "7f66b78f",
+  "text": "Magicians use hand movements to trick people, but jays don't have hands, so they can't be tricked, said the scientists.",
+  "asr": "Magicians use hand movements to trick people, but J's don't have hands, so they can't be tricked,\" said the scientists.",
+  "wer": 0.05,
+  "dur": 7.04,
+  "bytes": 32496
+ },
+ {
+  "kind": "s",
+  "key": "4a5845f4",
+  "text": "Imagine ordering your favourite burger and having it fly to your door.",
+  "asr": "Imagine ordering your favorite burger and having it fly to your door.",
+  "wer": 0.083,
+  "dur": 3.92,
+  "bytes": 17928
+ },
+ {
+  "kind": "s",
+  "key": "df32a2a9",
+  "text": "Well, that's exactly what's happening on an island in Sweden!",
+  "asr": "Well, that's exactly what's happening on an island in Sweden.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 16200
+ },
+ {
+  "kind": "s",
+  "key": "8e29ab6f",
+  "text": "A company from Norway, Aviant, is testing a new service: sending food by drone.",
+  "asr": "A company from Norway, Aviant, is testing a new service, sending food by drone.",
+  "wer": 0.0,
+  "dur": 5.16,
+  "bytes": 23976
+ },
+ {
+  "kind": "s",
+  "key": "74bd79de",
+  "text": "The drones bring hot, fresh burgers from a fast-food restaurant to people's homes on Värmdö island.",
+  "asr": "The drones bring hot, fresh burgers from a fast food restaurant to people's homes on Vamder Island.",
+  "wer": 0.111,
+  "dur": 5.97,
+  "bytes": 28392
+ },
+ {
+  "kind": "s",
+  "key": "083e33db",
+  "text": "This island is near Stockholm, the capital of Sweden, but it is not easy to get to quickly.",
+  "asr": "This island is near Stockholm, the capital of Sweden, but it is not easy to get to quickly.",
+  "wer": 0.0,
+  "dur": 5.53,
+  "bytes": 25584
+ },
+ {
+  "kind": "s",
+  "key": "651eb20b",
+  "text": "Especially in the long winter months, when it gets very cold and the sea freezes, the journey becomes even more challenging.",
+  "asr": "Especially in the long winter months, when it gets very cold and the sea freezes, the journey becomes even more challenging.",
+  "wer": 0.0,
+  "dur": 7.28,
+  "bytes": 33672
+ },
+ {
+  "kind": "s",
+  "key": "65ceb7ee",
+  "text": "You can drive or take a boat, but you can't cycle or walk there.",
+  "asr": "You can drive or take a boat, but you can't cycle or walk there.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "47faf65d",
+  "text": "And tens of thousands of people live there, with tens of thousands more coming to stay for the summer.",
+  "asr": "and tens of thousands of people live there, with tens of thousands more coming to stay for the summer.",
+  "wer": 0.0,
+  "dur": 5.43,
+  "bytes": 25992
+ },
+ {
+  "kind": "s",
+  "key": "453bc59c",
+  "text": "\"As you can see on the map, there are 87,000 people who cannot get a home delivery service,\" said an Aviant official.",
+  "asr": "As you can see on the map, there are 87,000 people who cannot get a home delivery service, said an avian official.",
+  "wer": 0.042,
+  "dur": 7.36,
+  "bytes": 33360
+ },
+ {
+  "kind": "s",
+  "key": "89805e2e",
+  "text": "\"They live in areas far from the city centre and would like to order takeaway food, but they have no choice.\"",
+  "asr": "They live in areas far from the city center and would like to order takeaway food, but they have no choice.",
+  "wer": 0.048,
+  "dur": 6.11,
+  "bytes": 28200
+ },
+ {
+  "kind": "s",
+  "key": "83cdb9c2",
+  "text": "Right now, this drone service is being tested.",
+  "asr": "Right now, this drone service is being tested.",
+  "wer": 0.0,
+  "dur": 2.7,
+  "bytes": 13080
+ },
+ {
+  "kind": "s",
+  "key": "e800151f",
+  "text": "They deliver only about 10 meals a week.",
+  "asr": "They deliver only about 10 meals a week.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "587b9685",
+  "text": "They can fly for 10 minutes and travel about 10 kilometers.",
+  "asr": "They can fly for 10 minutes and travel about 10 kilometers.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 17232
+ },
+ {
+  "kind": "s",
+  "key": "5469b4df",
+  "text": "People are excited to see drones bringing their food.",
+  "asr": "People are excited to see drones bringing their food.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "33e4bb07",
+  "text": "It's like a flying robot delivering dinner!",
+  "asr": "It's like a flying robot delivering dinner.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 11568
+ },
+ {
+  "kind": "s",
+  "key": "0b00d4f9",
+  "text": "The testing took three years.",
+  "asr": "The testing took three years.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8568
+ },
+ {
+  "kind": "s",
+  "key": "6d545910",
+  "text": "At first, the food arrived cold or wet!",
+  "asr": "At first, the food arrived cold or wet.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 12624
+ },
+ {
+  "kind": "s",
+  "key": "e6f0f6e7",
+  "text": "But now, even in the cold weather of Sweden and Norway, the food stays warm when it arrives.",
+  "asr": "But now, even in the cold weather of Sweden and Norway, the food stays warm when it arrives.",
+  "wer": 0.0,
+  "dur": 5.41,
+  "bytes": 25080
+ },
+ {
+  "kind": "s",
+  "key": "0ebfc546",
+  "text": "Aviant plans to expand the service next to an area in Norway.",
+  "asr": "Aviant plans to expand the service, next to an area in Norway.",
+  "wer": 0.0,
+  "dur": 3.92,
+  "bytes": 18960
+ },
+ {
+  "kind": "s",
+  "key": "795b7c70",
+  "text": "If everything goes well, they hope to use drones to deliver food in more places across Northern Europe, and maybe even in North America one day.",
+  "asr": "If everything goes well, they hope to use drones to deliver food in more places across Northern Europe, and maybe even in North America one day.",
+  "wer": 0.0,
+  "dur": 8.92,
+  "bytes": 41976
+ },
+ {
+  "kind": "s",
+  "key": "0461de72",
+  "text": "So, could your next meal come from the sky?",
+  "asr": "So, could your next meal come from the sky?",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "0facb196",
+  "text": "For some people, that future is already here!",
+  "asr": "For some people, that future is already here.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "c4666f74",
+  "text": "It's easy to get worried when you have a lot on your plate.",
+  "asr": "It's easy to get worried when you have a lot on your plate.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14232
+ },
+ {
+  "kind": "s",
+  "key": "ad8b422d",
+  "text": "By creating an organized to-do list, you can feel ready for anything in your life.",
+  "asr": "By creating an organized to-do list, you can feel ready for anything in your life.",
+  "wer": 0.0,
+  "dur": 4.79,
+  "bytes": 23088
+ },
+ {
+  "kind": "s",
+  "key": "1bf14da6",
+  "text": "Here are some tips for how to make a good to-do list.",
+  "asr": "Here are some tips for how to make a good to-do list.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "fc0d9016",
+  "text": "List all of your tasks.",
+  "asr": "List all of your tasks.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "46daf148",
+  "text": "These tasks include simple things like taking a shower and difficult ones like preparing a presentation for English class.",
+  "asr": "These tasks include simple things like taking a shower, and difficult ones like preparing a presentation for English class.",
+  "wer": 0.0,
+  "dur": 7.74,
+  "bytes": 35304
+ },
+ {
+  "kind": "s",
+  "key": "381a1f87",
+  "text": "Just write everything down.",
+  "asr": "Just write everything down.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 7824
+ },
+ {
+  "kind": "s",
+  "key": "4328f88c",
+  "text": "It will make sure you don't forget anything, and it will also help you clear your mind.",
+  "asr": "It will make sure you don't forget anything, and it will also help you clear your mind.",
+  "wer": 0.0,
+  "dur": 4.25,
+  "bytes": 20064
+ },
+ {
+  "kind": "s",
+  "key": "98814fea",
+  "text": "Sort your tasks into different types.",
+  "asr": "Sort your tasks into different types.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "69bea1be",
+  "text": "For example, you may have a to-do list for school and a to-do list for home.",
+  "asr": "For example, you may have a to-do list for school and a to-do list for home.",
+  "wer": 0.0,
+  "dur": 4.41,
+  "bytes": 20664
+ },
+ {
+  "kind": "s",
+  "key": "71088db1",
+  "text": "By creating separate lists, you can focus your attention and energy on one set of tasks at a time.",
+  "asr": "By creating separate lists, you can focus your attention and energy on one set of tasks at a time.",
+  "wer": 0.0,
+  "dur": 6.12,
+  "bytes": 29664
+ },
+ {
+  "kind": "s",
+  "key": "2e13cab0",
+  "text": "Make your list look nice.",
+  "asr": "Make your list look nice.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7320
+ },
+ {
+  "kind": "s",
+  "key": "84ef737c",
+  "text": "This might seem unimportant, but it can change the way you look at your to-do list.",
+  "asr": "This might seem unimportant, but it can change the way you look at your to-do list.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20856
+ },
+ {
+  "kind": "s",
+  "key": "26c01d88",
+  "text": "For example, you can write it in your favorite color.",
+  "asr": "For example, you can write it in your favorite color.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 14184
+ },
+ {
+  "kind": "s",
+  "key": "7e281bab",
+  "text": "Just create a list that encourages you to stay positive and get things done.",
+  "asr": "Just create a list that encourages you to stay positive and get things done.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "14a93011",
+  "text": "Place it where you can see it.",
+  "asr": "Place it where you can see it.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7176
+ },
+ {
+  "kind": "s",
+  "key": "9ec3c5ee",
+  "text": "There is no point in creating a list if you put it in a drawer and forget about it.",
+  "asr": "There is no point in creating a list if you put it in a drawer and forget about it.",
+  "wer": 0.0,
+  "dur": 4.47,
+  "bytes": 21264
+ },
+ {
+  "kind": "s",
+  "key": "5281dd0d",
+  "text": "Make sure you can see it very easily!",
+  "asr": "Make sure you can see it very easily.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9336
+ },
+ {
+  "kind": "s",
+  "key": "ff703f58",
+  "text": "Physically seeing a list of tasks you need to complete can light the motivational fire within you.",
+  "asr": "Physically seeing a list of tasks you need to complete can light the motivational fire within you.",
+  "wer": 0.0,
+  "dur": 5.53,
+  "bytes": 26664
+ },
+ {
+  "kind": "s",
+  "key": "c9301635",
+  "text": "Amy: Hi, Ken. Our community will hold an activity to clean up the park this Saturday. Did you hear about it?",
+  "asr": "Amy, hi Ken. Our community will hold an activity to clean up the park this Saturday. Did you hear about it?",
+  "wer": 0.0,
+  "dur": 6.55,
+  "bytes": 29664
+ },
+ {
+  "kind": "s",
+  "key": "b5c4c7ab",
+  "text": "Ken: Yes, I did. How about you?",
+  "asr": "Ken, yes I did. How about you?",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 9912
+ },
+ {
+  "kind": "s",
+  "key": "4b56e903",
+  "text": "Amy: Me too. I'm just thinking about what to prepare. Do you have any advice?",
+  "asr": "Amy, me too. I'm just thinking about what to prepare. Do you have any advice?",
+  "wer": 0.0,
+  "dur": 4.5,
+  "bytes": 20232
+ },
+ {
+  "kind": "s",
+  "key": "5994e682",
+  "text": "Ken: Well, we might need gloves and rubbish bags. Why don't we bring them?",
+  "asr": "Ken, well, we might need gloves and rubbish bags. Why don't we bring them?",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 18744
+ },
+ {
+  "kind": "s",
+  "key": "1593d213",
+  "text": "Amy: Good idea. Let's take some from home.",
+  "asr": "Amy, good idea. Let's take some from home.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12336
+ },
+ {
+  "kind": "s",
+  "key": "db92a982",
+  "text": "Ken: OK. Shall we go there by bike?",
+  "asr": "Ken, okay. Shall we go there by bike?",
+  "wer": 0.125,
+  "dur": 2.4,
+  "bytes": 10488
+ },
+ {
+  "kind": "s",
+  "key": "e8320876",
+  "text": "Amy: Oh, I'd love to.",
+  "asr": "Amy, oh, I'd love to.",
+  "wer": 0.0,
+  "dur": 1.74,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "684f0e59",
+  "text": "Ken: Great! It's green and healthy.",
+  "asr": "Ken Great, it's green and healthy.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10272
+ },
+ {
+  "kind": "s",
+  "key": "c2ff5597",
+  "text": "Amy: Right. By the way, I also plan to plant a tree there if possible.",
+  "asr": "Amy, right. By the way, I also plan to plant a tree there if possible.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 20232
+ },
+ {
+  "kind": "s",
+  "key": "d459f6f3",
+  "text": "Ken: Good for you! It's meaningful to make our neighborhood greener.",
+  "asr": "Ken, good for you. It's meaningful to make our neighborhood greener.",
+  "wer": 0.0,
+  "dur": 3.62,
+  "bytes": 16656
+ },
+ {
+  "kind": "s",
+  "key": "40fdcd48",
+  "text": "Amy: Will you bring your younger sister with us?",
+  "asr": "Amy, will you bring your younger sister with us?",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 12432
+ },
+ {
+  "kind": "s",
+  "key": "f1795b59",
+  "text": "Ken: Yeah, she wants to come. She likes nature a lot.",
+  "asr": "Ken, yeah, she wants to come. She likes nature a lot.",
+  "wer": 0.0,
+  "dur": 3.21,
+  "bytes": 14976
+ },
+ {
+  "kind": "s",
+  "key": "df928cf5",
+  "text": "Amy: Great! Let's meet at the park gate at 9 a.m.",
+  "asr": "Amy, great. Let's meet at the park gate at 9 a.m.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 15696
+ },
+ {
+  "kind": "s",
+  "key": "125e70c9",
+  "text": "Last Saturday, Lily, sixteen, helped at her aunt's small milk-tea shop.",
+  "asr": "Last Saturday, Lily, 16, helped at her aunt's small milk tea shop.",
+  "wer": 0.0,
+  "dur": 4.32,
+  "bytes": 19992
+ },
+ {
+  "kind": "s",
+  "key": "aeecc134",
+  "text": "It was close to the city hospital, so many nurses and doctors came in for a quick drink.",
+  "asr": "It was close to the city hospital. So many nurses and doctors came in for a quick drink.",
+  "wer": 0.0,
+  "dur": 4.98,
+  "bytes": 23808
+ },
+ {
+  "kind": "s",
+  "key": "abb7ff12",
+  "text": "At five o'clock a young nurse named Kate walked in, looking very tired.",
+  "asr": "At five o'clock, a young nurse named Kate walked in, looking very tired.",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 20136
+ },
+ {
+  "kind": "s",
+  "key": "19bc8b64",
+  "text": "She ordered a warm brown-sugar milk tea and sat at the corner table.",
+  "asr": "She ordered a warm brown sugar milk tea and sat at the corner table.",
+  "wer": 0.0,
+  "dur": 4.09,
+  "bytes": 18552
+ },
+ {
+  "kind": "s",
+  "key": "1fcbab75",
+  "text": "Lily saw Kate's eyes were red, as if she had been crying.",
+  "asr": "Lily saw Kate's eyes were red, as if she had been crying.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 15624
+ },
+ {
+  "kind": "s",
+  "key": "2697252a",
+  "text": "\"Kind words give people a sense of hope.\"",
+  "asr": "Kind words give people a sense of hope.",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "e71e699f",
+  "text": "Lily remembered what her aunt said when making the drink.",
+  "asr": "Lily remembered what her aunt said when making the drink.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "93c4ffd3",
+  "text": "She took a blank paper cup, wrote a short message with a red marker, and stuck it on the side: \"Thank you for keeping our city safe. Tomorrow will be kinder.\"",
+  "asr": "She took a blank paper cup, wrote a short message with a red marker, and stuck it on the side. Thank you for keeping our city safe. Tomorrow will be kinder.",
+  "wer": 0.0,
+  "dur": 9.09,
+  "bytes": 41160
+ },
+ {
+  "kind": "s",
+  "key": "38d636fb",
+  "text": "She drew a tiny smiling sun beside the words.",
+  "asr": "She drew a tiny smiling sun beside the words.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13248
+ },
+ {
+  "kind": "s",
+  "key": "cf629172",
+  "text": "Kate took the drink without noticing the note.",
+  "asr": "Kate took the drink without noticing the note.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11544
+ },
+ {
+  "kind": "s",
+  "key": "56a713a1",
+  "text": "After the first sip she saw the message.",
+  "asr": "After the first sip, she saw the message.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "09f4ca36",
+  "text": "Lily watched from behind the counter.",
+  "asr": "Lily watched from behind the counter.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "0be5ab22",
+  "text": "Kate's face changed slowly, surprise first, then a soft smile.",
+  "asr": "Kate's face changed slowly, surprise first, then a soft smile.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 17472
+ },
+ {
+  "kind": "s",
+  "key": "149e2d56",
+  "text": "She took a photo of the cup, finished the tea, and walked back to the counter.",
+  "asr": "She took a photo of the cup, finished the tea, and walked back to the counter.",
+  "wer": 0.0,
+  "dur": 4.19,
+  "bytes": 19344
+ },
+ {
+  "kind": "s",
+  "key": "f5b57ab0",
+  "text": "\"Can I speak to the girl who made this drink?\" she asked.",
+  "asr": "Can I speak to the girl who made this drink? She asked.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 14208
+ },
+ {
+  "kind": "s",
+  "key": "4e1064e5",
+  "text": "Lily stepped forward, a little afraid.",
+  "asr": "Lily stepped forward, a little afraid.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "e34d3e08",
+  "text": "Kate placed a hospital badge on the table.",
+  "asr": "Kate placed a hospital badge on the table.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11568
+ },
+ {
+  "kind": "s",
+  "key": "03ce7116",
+  "text": "\"I just finished a twelve-hour shift.",
+  "asr": "I just finished a 12 hour shift.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9912
+ },
+ {
+  "kind": "s",
+  "key": "365a1984",
+  "text": "Three patients died today.",
+  "asr": "Three patients died today.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 8088
+ },
+ {
+  "kind": "s",
+  "key": "539f5a78",
+  "text": "Your note felt like a warm hand pulling me out of cold water.",
+  "asr": "Your note felt like a warm hand pulling me out of cold water.",
+  "wer": 0.0,
+  "dur": 3.55,
+  "bytes": 16968
+ },
+ {
+  "kind": "s",
+  "key": "bcdb4213",
+  "text": "I will keep the cup on my desk to remember that strangers care.\"",
+  "asr": "I will keep the cup on my desk to remember that stranger's care.",
+  "wer": 0.0,
+  "dur": 3.45,
+  "bytes": 16320
+ },
+ {
+  "kind": "s",
+  "key": "f1ceccec",
+  "text": "Before leaving, Kate paid for two more drinks and told Lily to give them to the next healthcare workers who came in.",
+  "asr": "Before leaving, Kate paid for two more drinks and told Lily to give them to the next healthcare workers who came in.",
+  "wer": 0.0,
+  "dur": 6.45,
+  "bytes": 29592
+ },
+ {
+  "kind": "s",
+  "key": "ffda6c19",
+  "text": "She wrote on a piece of paper, \"Kindness is like bubble tea, sweetness spreads when you shake it.",
+  "asr": "She wrote on a piece of paper, Kindness is like bubble tea, Sweetness spreads when you shake it.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 24072
+ },
+ {
+  "kind": "s",
+  "key": "b9c7c8f3",
+  "text": "Trust the good you send out; it always comes back.\"",
+  "asr": "Trust the good you send out, it always comes back.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13008
+ },
+ {
+  "kind": "s",
+  "key": "2d7e7cb0",
+  "text": "For the rest of the evening Lily kept thinking about the note that went from her hand to a stranger's heart.",
+  "asr": "For the rest of the evening, Lily kept thinking about the note that went from her hand to a stranger's heart.",
+  "wer": 0.0,
+  "dur": 5.9,
+  "bytes": 27816
+ },
+ {
+  "kind": "s",
+  "key": "cca59d2a",
+  "text": "That night she wrote in her diary: \"If you want to help others, you don't need big plans.",
+  "asr": "That night, she wrote in her diary, if you want to help others, you don't need big plans.",
+  "wer": 0.0,
+  "dur": 4.77,
+  "bytes": 21336
+ },
+ {
+  "kind": "s",
+  "key": "3bc0a027",
+  "text": "A tiny note can make a big smile.\"",
+  "asr": "A tiny note can make a big smile.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "784f12c5",
+  "text": "In 2016, Disney's Zootopia was a huge success.",
+  "asr": "In 2016, Disney's Zootopia was a huge success.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17568
+ },
+ {
+  "kind": "s",
+  "key": "9bad2c11",
+  "text": "The movie showed a city full of talking animals and had a good message about teamwork.",
+  "asr": "The movie showed a city full of talking animals and had a good message about teamwork.",
+  "wer": 0.0,
+  "dur": 4.84,
+  "bytes": 22512
+ },
+ {
+  "kind": "s",
+  "key": "d7b18a2e",
+  "text": "Now, Zootopia 2 is coming with another exciting adventure!",
+  "asr": "Now, Zootopia 2 is coming with another exciting adventure.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 17928
+ },
+ {
+  "kind": "s",
+  "key": "39a4936d",
+  "text": "This time, Judy Hopps and Nick Wilde have a new challenge.",
+  "asr": "This time, Judy Hopps and Nick Wilder have a new challenge.",
+  "wer": 0.091,
+  "dur": 3.25,
+  "bytes": 14712
+ },
+ {
+  "kind": "s",
+  "key": "9bfc7a95",
+  "text": "The police partners find that their friendship isn't strong enough.",
+  "asr": "The police partners find that their friendship isn't strong enough.",
+  "wer": 0.0,
+  "dur": 3.52,
+  "bytes": 17112
+ },
+ {
+  "kind": "s",
+  "key": "fce95c95",
+  "text": "Their boss, Chief Bogo, makes them join a special program to fix their teamwork.",
+  "asr": "Their boss, Chief Bogo, makes them join a special program to fix their teamwork.",
+  "wer": 0.0,
+  "dur": 4.64,
+  "bytes": 21552
+ },
+ {
+  "kind": "s",
+  "key": "d8e5f7dc",
+  "text": "But then, something big happens.",
+  "asr": "But then, something big happens.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "38463606",
+  "text": "A snake comes to Zootopia and brings new danger.",
+  "asr": "A snake comes to Zootopia and brings new danger.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14520
+ },
+ {
+  "kind": "s",
+  "key": "dc59a5d4",
+  "text": "Judy and Nick try to solve the problem.",
+  "asr": "Judy and Nick try to solve the problem.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10776
+ },
+ {
+  "kind": "s",
+  "key": "aeb824e3",
+  "text": "Together, they go undercover to a new place.",
+  "asr": "Together, they go undercover to a new place.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "91174ed6",
+  "text": "There they meet new characters and face their biggest challenge.",
+  "asr": "There they meet new characters and face their biggest challenge.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 15792
+ },
+ {
+  "kind": "s",
+  "key": "fcbcb921",
+  "text": "Zootopia 2 is as fun and moving as the first movie.",
+  "asr": "Zootopia 2 is as fun and moving as the first movie.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 16008
+ },
+ {
+  "kind": "s",
+  "key": "31cf510b",
+  "text": "It shows how friends can learn to work together again.",
+  "asr": "It shows how friends can learn to work together again.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 14040
+ },
+ {
+  "kind": "s",
+  "key": "c7ab12c2",
+  "text": "Many people plan to watch this new movie.",
+  "asr": "Many people plan to watch this new movie.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11208
+ },
+ {
+  "kind": "s",
+  "key": "e511f46c",
+  "text": "A viewer from Guangzhou mentioned that the story let people feel warm and real.",
+  "asr": "A viewer from Guangzhou mentioned that the story let people feel warm and real.",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 21552
+ },
+ {
+  "kind": "s",
+  "key": "22daafe2",
+  "text": "\"I believe more young people will fall in love with it since it mixes laughter with thoughtful messages.\"",
+  "asr": "I believe more young people will fall in love with it, since it mixes laughter with thoughtful messages.",
+  "wer": 0.0,
+  "dur": 5.47,
+  "bytes": 26088
+ },
+ {
+  "kind": "s",
+  "key": "32262ebd",
+  "text": "So don't miss the wild ride!",
+  "asr": "So don't miss the wild ride.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 7944
+ },
+ {
+  "kind": "s",
+  "key": "bc500866",
+  "text": "My Memory Dish.",
+  "asr": "My Memory Dish",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6120
+ },
+ {
+  "kind": "s",
+  "key": "d3ef7e62",
+  "text": "My memory dish is my grandma's tomato and egg noodles.",
+  "asr": "My memory dish is my grandma's tomato and egg noodles.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 16872
+ },
+ {
+  "kind": "s",
+  "key": "015e0955",
+  "text": "The noodles are soft, and the soup tastes sweet and sour.",
+  "asr": "The noodles are soft, and the soup tastes sweet and sour.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15216
+ },
+ {
+  "kind": "s",
+  "key": "b7334fe3",
+  "text": "With red tomatoes and yellow eggs, the whole bowl looks colorful.",
+  "asr": "With red tomatoes and yellow eggs, the whole bowl looks colorful.",
+  "wer": 0.0,
+  "dur": 3.71,
+  "bytes": 17640
+ },
+ {
+  "kind": "s",
+  "key": "37a7f6ea",
+  "text": "This dish brings back a warm memory.",
+  "asr": "This dish brings back a warm memory.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 9912
+ },
+ {
+  "kind": "s",
+  "key": "99bbe1e4",
+  "text": "When I was eight, I had a high fever and couldn't eat anything.",
+  "asr": "When I was eight, I had a high fever and couldn't eat anything.",
+  "wer": 0.0,
+  "dur": 3.21,
+  "bytes": 15072
+ },
+ {
+  "kind": "s",
+  "key": "fc16c996",
+  "text": "Grandma cooked a bowl of these noodles for me.",
+  "asr": "Grandma cooked a bowl of these noodles for me.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "e7d8d410",
+  "text": "After eating them, I felt much better and deeply loved.",
+  "asr": "After eating them, I felt much better and deeply loved.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 14952
+ },
+ {
+  "kind": "s",
+  "key": "62be3420",
+  "text": "To me, this dish is more than food.",
+  "asr": "To me, this dish is more than food.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "fdfb612b",
+  "text": "It is the taste of home and love.",
+  "asr": "It is the taste of home and love.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9816
+ },
+ {
+  "kind": "s",
+  "key": "cfba511c",
+  "text": "Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
+  "asr": "Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
+  "wer": 0.0,
+  "dur": 4.58,
+  "bytes": 21504
+ }
+]
