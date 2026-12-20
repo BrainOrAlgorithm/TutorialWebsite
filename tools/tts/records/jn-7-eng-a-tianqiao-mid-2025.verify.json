@@ -1,0 +1,2018 @@
+[
+ {
+  "kind": "w",
+  "key": "rabbit",
+  "text": "rabbit.",
+  "asr": "Next word, rabbit.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "trousers",
+  "text": "trousers.",
+  "asr": "Next word, trousers.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "information-card",
+  "text": "information card.",
+  "asr": "Next word. Information card.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "friend",
+  "text": "friend.",
+  "asr": "Next word, friend.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "date-of-birth",
+  "text": "date of birth.",
+  "asr": "Next word, date of birth.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "from",
+  "text": "from.",
+  "asr": "Next word. From.",
+  "wer": 0.0,
+  "dur": 0.51,
+  "bytes": 2592
+ },
+ {
+  "kind": "w",
+  "key": "live-in",
+  "text": "live in.",
+  "asr": "Next word, live in.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "mum",
+  "text": "mum.",
+  "asr": "Next word, mum.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2616
+ },
+ {
+  "kind": "w",
+  "key": "dad",
+  "text": "dad.",
+  "asr": "Next word, dad.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "teacher",
+  "text": "teacher.",
+  "asr": "Next word, teacher.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "family-name",
+  "text": "family name.",
+  "asr": "Next word, family name.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "very-much",
+  "text": "very much.",
+  "asr": "Next word. Very much.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "labour-class",
+  "text": "labour class.",
+  "asr": "Next word, labor class.",
+  "wer": 0.5,
+  "dur": 1.02,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "also",
+  "text": "also.",
+  "asr": "Next word, also.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "hen",
+  "text": "hen.",
+  "asr": "Next word, hen.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "feed-sth-with-sth",
+  "text": "feed something with something.",
+  "asr": "Next word, feed something with something.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6816
+ },
+ {
+  "kind": "w",
+  "key": "make-a-house-for",
+  "text": "make a house for.",
+  "asr": "Next word, make a house for.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "sock",
+  "text": "sock.",
+  "asr": "Next word, sock.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "get-good-grades",
+  "text": "get good grades.",
+  "asr": "Next word. Get good grades.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "hat",
+  "text": "hat.",
+  "asr": "Next word. Hat",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "pen",
+  "text": "pen.",
+  "asr": "Next word, pen.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "go-home",
+  "text": "go home.",
+  "asr": "Next word. Go home.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "get-an-a",
+  "text": "get an A.",
+  "asr": "Next word. Get an A.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "give-sb-time-to-do-sth",
+  "text": "give somebody time to do something.",
+  "asr": "Next word. Give somebody time to do something.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8952
+ },
+ {
+  "kind": "w",
+  "key": "become-friends",
+  "text": "become friends.",
+  "asr": "Next word, become friends.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "go-to-the-movies",
+  "text": "go to the movies.",
+  "asr": "Next word, go to the movies.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "have-a-good-impression-of",
+  "text": "have a good impression of.",
+  "asr": "Next word, have a good impression of.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6936
+ },
+ {
+  "kind": "w",
+  "key": "often",
+  "text": "often.",
+  "asr": "Next word, often.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "make-sth-look-new",
+  "text": "make something look new.",
+  "asr": "Next word, make something look new.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "keep-adj",
+  "text": "keep +.",
+  "asr": "Next word, keep plus.",
+  "wer": 1.0,
+  "dur": 0.79,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "run-to",
+  "text": "run to.",
+  "asr": "Next word. Run to.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "put",
+  "text": "put.",
+  "asr": "Next word, put.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "thing",
+  "text": "thing.",
+  "asr": "Next word, thing.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "warm-welcome",
+  "text": "warm welcome.",
+  "asr": "Next word, warm welcome.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "how-are-you",
+  "text": "How are you?",
+  "asr": "Next word. How are you?",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "wow",
+  "text": "wow.",
+  "asr": "Next word, wow.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "brother",
+  "text": "brother.",
+  "asr": "Next word, brother.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "spell",
+  "text": "spell.",
+  "asr": "Next word, spell.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "have-a-good-day",
+  "text": "Have a good day!",
+  "asr": "Next word. Have a good day.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "the-smiths",
+  "text": "the Smiths.",
+  "asr": "Next word, the Smiths.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "son",
+  "text": "son.",
+  "asr": "Next word, sun.",
+  "wer": 1.0,
+  "dur": 0.58,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "afternoon",
+  "text": "afternoon.",
+  "asr": "Next word. Afternoon.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "finish-school",
+  "text": "finish school.",
+  "asr": "Next word, finish school.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "all",
+  "text": "all.",
+  "asr": "Next word, all.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2400
+ },
+ {
+  "kind": "w",
+  "key": "in-chinese",
+  "text": "in Chinese.",
+  "asr": "Next word, in Chinese.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "id-card",
+  "text": "ID card.",
+  "asr": "Next word, ID card.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "go-into",
+  "text": "go into.",
+  "asr": "Next word. Go into.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "have-classes",
+  "text": "have classes.",
+  "asr": "Next word. Have classes.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "on-the-desk",
+  "text": "on the desk.",
+  "asr": "Next word, on the desk.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "ms",
+  "text": "Ms.",
+  "asr": "Next word, Ms.",
+  "wer": 0.0,
+  "dur": 0.46,
+  "bytes": 2472
+ },
+ {
+  "kind": "w",
+  "key": "people",
+  "text": "people.",
+  "asr": "Next word, people.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2760
+ },
+ {
+  "kind": "w",
+  "key": "english-teacher",
+  "text": "English teacher.",
+  "asr": "Next word, English teacher.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "be-in-grade-7",
+  "text": "be in Grade 7.",
+  "asr": "Next word. Be in grade 7.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "an-english-teacher",
+  "text": "an English teacher.",
+  "asr": "Next word, an English teacher.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "have-sth-ready-for-sb",
+  "text": "have something ready for somebody.",
+  "asr": "Next word, have something ready for somebody.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 9024
+ },
+ {
+  "kind": "w",
+  "key": "there-are-people-in-my-family",
+  "text": "There are something people in my family.",
+  "asr": "Next word, there are something people in my family.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 8712
+ },
+ {
+  "kind": "s",
+  "key": "19341a18",
+  "text": "Dave White's Information Card.",
+  "asr": "Dave White's information card.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "e869742d",
+  "text": "Hello, boys and girls!",
+  "asr": "Hello, boys and girls.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "0327e59b",
+  "text": "I’m Dave White.",
+  "asr": "I'm Dave White.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5520
+ },
+ {
+  "kind": "s",
+  "key": "95cf99ab",
+  "text": "Here is my information card.",
+  "asr": "Here is my information card.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "03c263b4",
+  "text": "Do you want to be my friend?",
+  "asr": "Do you want to be my friend?",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6744
+ },
+ {
+  "kind": "s",
+  "key": "24d89d9f",
+  "text": "Name: Dave White.",
+  "asr": "Name, Dave White.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 6312
+ },
+ {
+  "kind": "s",
+  "key": "fd82ded1",
+  "text": "Date of birth: 2011-9-1.",
+  "asr": "Date of birth, 2011-91.",
+  "wer": 0.143,
+  "dur": 2.19,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "fed5604a",
+  "text": "From: London, England.",
+  "asr": "from London, England.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "80a024e0",
+  "text": "Now lives in: Beijing, China.",
+  "asr": "now lives in Beijing, China.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "25164b52",
+  "text": "School: Bright Hill School.",
+  "asr": "School Bright Hill School",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "85aee2fb",
+  "text": "Family: Mum: Jenny White Dad: Mike White.",
+  "asr": "Family, Mom, Jenny White Dad, Mike White.",
+  "wer": 0.143,
+  "dur": 2.67,
+  "bytes": 12432
+ },
+ {
+  "kind": "s",
+  "key": "6be924c9",
+  "text": "English teachers → Bright Hill School.",
+  "asr": "English teachers, Bright Hill School.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10296
+ },
+ {
+  "kind": "s",
+  "key": "6403e4b9",
+  "text": "I like: ping-pong, reading and drawing.",
+  "asr": "I like ping pong reading and drawing.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10440
+ },
+ {
+  "kind": "s",
+  "key": "b8b807d7",
+  "text": "Davewhite@163.com.",
+  "asr": "Dave White at 163, com.",
+  "wer": 0.5,
+  "dur": 2.7,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "86063b10",
+  "text": "I’m Kate.",
+  "asr": "I'm Kate.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4248
+ },
+ {
+  "kind": "s",
+  "key": "69cf6e68",
+  "text": "Welcome to our school farm.",
+  "asr": "Welcome to our school farm.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8160
+ },
+ {
+  "kind": "s",
+  "key": "a5b38570",
+  "text": "It’s big and cool.",
+  "asr": "It's big and cool.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 5712
+ },
+ {
+  "kind": "s",
+  "key": "da1c6cf5",
+  "text": "Look, this is the vegetable garden.",
+  "asr": "Look, this is the vegetable garden.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "623fdebd",
+  "text": "You can see carrots, tomatoes and potatoes.",
+  "asr": "You can see carrots, tomatoes, and potatoes.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "4f2129de",
+  "text": "I like tomatoes very much because they are big and juicy.",
+  "asr": "I like tomatoes very much because they are big and juicy.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 15528
+ },
+ {
+  "kind": "s",
+  "key": "b1aa1710",
+  "text": "In labour class, we are little farmers.",
+  "asr": "In labor class, we are little farmers.",
+  "wer": 0.143,
+  "dur": 2.19,
+  "bytes": 10776
+ },
+ {
+  "kind": "s",
+  "key": "8c79a78b",
+  "text": "We can water and pick the vegetables.",
+  "asr": "We can water and pick the vegetables.",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 10632
+ },
+ {
+  "kind": "s",
+  "key": "5d2d9417",
+  "text": "It’s fun.",
+  "asr": "It's fun.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3984
+ },
+ {
+  "kind": "s",
+  "key": "4e749f4e",
+  "text": "One tomato is two yuan.",
+  "asr": "One tomato is two yuan.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8568
+ },
+ {
+  "kind": "s",
+  "key": "ad9c52b8",
+  "text": "One potato is one yuan and one carrot is one yuan, too.",
+  "asr": "One potato is one yuan, and one carrot is one yuan, too.",
+  "wer": 0.0,
+  "dur": 3.88,
+  "bytes": 18312
+ },
+ {
+  "kind": "s",
+  "key": "4f77d539",
+  "text": "There are also many animals.",
+  "asr": "There are also many animals.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8088
+ },
+ {
+  "kind": "s",
+  "key": "baeaf4ef",
+  "text": "We have twelve rabbits, fifty hens, five cows and fifteen horses.",
+  "asr": "We have 12 rabbits, 50 hens, 5 cows, and 15 horses.",
+  "wer": 0.0,
+  "dur": 4.3,
+  "bytes": 20448
+ },
+ {
+  "kind": "s",
+  "key": "71a05b00",
+  "text": "We can feed rabbits with carrots.",
+  "asr": "We can feed rabbits with carrots.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "2947dbf6",
+  "text": "We can also milk the cows and make a house for the hens.",
+  "asr": "We can also milk the cows and make a house for the hens.",
+  "wer": 0.0,
+  "dur": 3.16,
+  "bytes": 15216
+ },
+ {
+  "kind": "s",
+  "key": "544e08be",
+  "text": "Then we can get fresh milk and eggs.",
+  "asr": "then we can get fresh milk and eggs.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "cb618fd4",
+  "text": "And we can ride horses in PE class.",
+  "asr": "and we can ride horses in PE class.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 11832
+ },
+ {
+  "kind": "s",
+  "key": "6048a692",
+  "text": "Our school farm is so cool and interesting!",
+  "asr": "Our school farm is so cool and interesting.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "d31583bf",
+  "text": "What’s your dream school farm like?",
+  "asr": "What's your dream school farm like?",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 8976
+ },
+ {
+  "kind": "s",
+  "key": "0f1e62d4",
+  "text": "Josh has a maths test today.",
+  "asr": "Josh has a maths test today.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "221baf29",
+  "text": "He gets up early in the morning.",
+  "asr": "He gets up early in the morning.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8448
+ },
+ {
+  "kind": "s",
+  "key": "f392cdf4",
+  "text": "He looks for his blue socks, but he can’t find them.",
+  "asr": "He looks for his blue socks, but he can't find them.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "bf7eb18e",
+  "text": "“Mum! Where are my blue socks?” asks Josh.",
+  "asr": "Mum, wear my blue socks, asks Josh.",
+  "wer": 0.25,
+  "dur": 2.6,
+  "bytes": 12216
+ },
+ {
+  "kind": "s",
+  "key": "c8e7bb2b",
+  "text": "“I washed them,” says Mum.",
+  "asr": "I wash them, says mom.",
+  "wer": 0.4,
+  "dur": 1.63,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "bda50173",
+  "text": "“They are wet.”.",
+  "asr": "They are wet.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4896
+ },
+ {
+  "kind": "s",
+  "key": "34de74a1",
+  "text": "“I have a maths test today, and I must wear them,” says Josh.",
+  "asr": "I have a maths test today, and I must wear them,\" says Josh.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "9a5da96e",
+  "text": "“Every time I wear them, I can get good grades in my test.”.",
+  "asr": "Every time I wear them, I can get good grades in my test.",
+  "wer": 0.0,
+  "dur": 3.43,
+  "bytes": 16272
+ },
+ {
+  "kind": "s",
+  "key": "7ef6647e",
+  "text": "“Don’t be silly,” says Mum.",
+  "asr": "Don't be silly, says mom.",
+  "wer": 0.2,
+  "dur": 1.68,
+  "bytes": 7728
+ },
+ {
+  "kind": "s",
+  "key": "bce24928",
+  "text": "“You work hard every day, and you will get good grades in your test.”.",
+  "asr": "You work hard every day, and you will get good grades in your test.",
+  "wer": 0.0,
+  "dur": 3.65,
+  "bytes": 17016
+ },
+ {
+  "kind": "s",
+  "key": "271d7b96",
+  "text": "At school, Josh finds his friends take their lucky things.",
+  "asr": "At school, Josh finds his friends take their lucky things.",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "28587efb",
+  "text": "Larry takes his yellow card.",
+  "asr": "Larry takes his yellow card.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "6e7c8952",
+  "text": "Roger wears his white hat.",
+  "asr": "Roger wears his white hat.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8568
+ },
+ {
+  "kind": "s",
+  "key": "ec1017e2",
+  "text": "Bob has his green pen.",
+  "asr": "Bob has his green pen.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7056
+ },
+ {
+  "kind": "s",
+  "key": "bd0495e5",
+  "text": "Josh is worried about his test.",
+  "asr": "Josh is worried about his test.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "7b08239b",
+  "text": "Now, it’s time for the test.",
+  "asr": "Now it's time for the test.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 8616
+ },
+ {
+  "kind": "s",
+  "key": "ca0e8ebf",
+  "text": "Josh answers all the questions.",
+  "asr": "Josh answers all the questions.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "f445c987",
+  "text": "Before Josh goes home, his teacher tells him that he gets an A in his test.",
+  "asr": "Before Josh goes home, his teacher tells him that he gets an A in his test.",
+  "wer": 0.0,
+  "dur": 4.65,
+  "bytes": 22152
+ },
+ {
+  "kind": "s",
+  "key": "c5440ed9",
+  "text": "Josh is so happy.",
+  "asr": "Josh is so happy.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6240
+ },
+ {
+  "kind": "s",
+  "key": "4b39f587",
+  "text": "He tells his mum about that.",
+  "asr": "He tells his mom about that.",
+  "wer": 0.167,
+  "dur": 1.64,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "809c855a",
+  "text": "Mum says, “The socks do not make you do well.",
+  "asr": "Mum says the socks do not make you do well.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "6e5d58d2",
+  "text": "Only you can make yourself do well.”.",
+  "asr": "Only you can make yourself do well.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "a17c0c4b",
+  "text": "Josh thinks his mum is right.",
+  "asr": "Josh thinks his mom is right.",
+  "wer": 0.167,
+  "dur": 1.67,
+  "bytes": 8592
+ },
+ {
+  "kind": "s",
+  "key": "78081096",
+  "text": "Do you want to make new friends?",
+  "asr": "Do you want to make new friends?",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7632
+ },
+ {
+  "kind": "s",
+  "key": "113c81c1",
+  "text": "How can you make good ones?",
+  "asr": "How can you make good ones?",
+  "wer": 0.0,
+  "dur": 1.43,
+  "bytes": 6936
+ },
+ {
+  "kind": "s",
+  "key": "5958a946",
+  "text": "The following ways may help you.",
+  "asr": "The following ways may help you.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8544
+ },
+ {
+  "kind": "s",
+  "key": "f57789e7",
+  "text": "Meet new people.",
+  "asr": "Meet new people.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5592
+ },
+ {
+  "kind": "s",
+  "key": "ac1fa616",
+  "text": "You can do new activities in your school.",
+  "asr": "You can do new activities in your school.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 10560
+ },
+ {
+  "kind": "s",
+  "key": "da15116c",
+  "text": "This gives you time to meet new people.",
+  "asr": "This gives you time to meet new people.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "61a1c0c9",
+  "text": "If you have the same hobby, you may become friends later on.",
+  "asr": "If you have the same hobby, you may become friends later on.",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15624
+ },
+ {
+  "kind": "s",
+  "key": "86c36435",
+  "text": "So try to talk with them and play with them in your free time.",
+  "asr": "So try to talk with them and play with them in your free time.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "9b42d00b",
+  "text": "Spend time with people.",
+  "asr": "Spend time with people.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 6624
+ },
+ {
+  "kind": "s",
+  "key": "2029c7a9",
+  "text": "To make friends, try to spend time with others.",
+  "asr": "To make friends, try to spend time with others.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "c6ea0d0d",
+  "text": "This gives you time to get to know each other.",
+  "asr": "This gives you time to get to know each other.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "1832a27f",
+  "text": "Plan time for something fun or interesting, such as going to the movies, going for a walk or having a meal together.",
+  "asr": "Plan time for something fun or interesting, such as going to the movies, going for a walk or having a meal together.",
+  "wer": 0.0,
+  "dur": 7.04,
+  "bytes": 32880
+ },
+ {
+  "kind": "s",
+  "key": "7c70b589",
+  "text": "Learn to listen.",
+  "asr": "Learn to listen.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5568
+ },
+ {
+  "kind": "s",
+  "key": "a88730cb",
+  "text": "When other people are speaking, listen to them carefully.",
+  "asr": "When other people are speaking, listen to them carefully.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14256
+ },
+ {
+  "kind": "s",
+  "key": "e561eb87",
+  "text": "Don’t stop them or make fun of them.",
+  "asr": "Don't stop them or make fun of them.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "ea331c03",
+  "text": "Then they may have a good impression of you.",
+  "asr": "then they may have a good impression of you.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10104
+ },
+ {
+  "kind": "s",
+  "key": "814f25cd",
+  "text": "This may give you a start of becoming friends.",
+  "asr": "This may give you a start of becoming friends.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 12072
+ },
+ {
+  "kind": "s",
+  "key": "86274e2b",
+  "text": "Althoughyou can’t change your home often, you can make your home look new.",
+  "asr": "All through you can't change your home often, you can make your home look new.",
+  "wer": 0.231,
+  "dur": 3.61,
+  "bytes": 16728
+ },
+ {
+  "kind": "s",
+  "key": "d7f1e4fa",
+  "text": "Here are some easy ways to help you have a “new” home.",
+  "asr": "Here are some easy ways to help you have a new home.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 13440
+ },
+ {
+  "kind": "s",
+  "key": "52c5cb6f",
+  "text": "Keep your home clean.",
+  "asr": "Keep your home clean.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 5760
+ },
+ {
+  "kind": "s",
+  "key": "93870696",
+  "text": "It is an easy way to make your home look new.",
+  "asr": "It is an easy way to make your home look new.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11424
+ },
+ {
+  "kind": "s",
+  "key": "0b6e6007",
+  "text": "Do you want a comfortablehome?",
+  "asr": "Do you want a comfortable home?",
+  "wer": 0.4,
+  "dur": 1.61,
+  "bytes": 7824
+ },
+ {
+  "kind": "s",
+  "key": "60b57386",
+  "text": "You need to clean it up first.",
+  "asr": "You need to clean it up first.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 8256
+ },
+ {
+  "kind": "s",
+  "key": "12b70b47",
+  "text": "Nobody wants to live in a dirty home.",
+  "asr": "Nobody wants to live in a dirty home.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10512
+ },
+ {
+  "kind": "s",
+  "key": "ac44fcb1",
+  "text": "Keep a petat home.",
+  "asr": "Keep a pet at home.",
+  "wer": 0.5,
+  "dur": 1.21,
+  "bytes": 5904
+ },
+ {
+  "kind": "s",
+  "key": "f6cff5f2",
+  "text": "You can keep a dog or a cat.",
+  "asr": "You can keep a dog or a cat.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8496
+ },
+ {
+  "kind": "s",
+  "key": "7d743aec",
+  "text": "Having a dog or a cat can make you happy and healthy.",
+  "asr": "Having a dog or a cat can make you happy and healthy.",
+  "wer": 0.0,
+  "dur": 3.26,
+  "bytes": 15336
+ },
+ {
+  "kind": "s",
+  "key": "baee9662",
+  "text": "When you arrive home, your dog or cat will give you a warm welcome.",
+  "asr": "When you arrive home, your dog or cat will give you a warm welcome.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 16968
+ },
+ {
+  "kind": "s",
+  "key": "d2dd9dbb",
+  "text": "It is very excited to see you.",
+  "asr": "It is very excited to see you.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "f565b6f6",
+  "text": "It often runs to you and goes around you happily.",
+  "asr": "It often runs to you and goes around you happily.",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 13920
+ },
+ {
+  "kind": "s",
+  "key": "f52bf560",
+  "text": "Put some plants and flowers in your home.",
+  "asr": "Put some plants and flowers in your home.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10632
+ },
+ {
+  "kind": "s",
+  "key": "aff617ca",
+  "text": "They can make your home beautiful.",
+  "asr": "They can make your home beautiful.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "52e8f652",
+  "text": "They can let you have freshair.",
+  "asr": "they can let you have fresh air.",
+  "wer": 0.333,
+  "dur": 1.62,
+  "bytes": 8040
+ },
+ {
+  "kind": "s",
+  "key": "53002ad9",
+  "text": "They can also make you feel happy.",
+  "asr": "They can also make you feel happy.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9552
+ },
+ {
+  "kind": "s",
+  "key": "069942b2",
+  "text": "Hang some photos or pictures on walls.",
+  "asr": "Hang some photos or pictures on walls.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "098d1e3f",
+  "text": "Why not hang photos of your family on your room wall?",
+  "asr": "Why not hang photos of your family on your room wall?",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13560
+ },
+ {
+  "kind": "s",
+  "key": "9b5a6903",
+  "text": "You can also hang pictures of animals and plants.",
+  "asr": "You can also hang pictures of animals and plants.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 13368
+ },
+ {
+  "kind": "s",
+  "key": "b4583c10",
+  "text": "These pictures can make your home warm and beautiful.",
+  "asr": "These pictures can make your home warm and beautiful.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 12984
+ },
+ {
+  "kind": "s",
+  "key": "a3a9b0a5",
+  "text": "Then you may think you have a “new” room.",
+  "asr": "then you may think you have a new room.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "e6d7eaa2",
+  "text": "E. Put some red things in your home.",
+  "asr": "you put some red things in your home.",
+  "wer": 0.125,
+  "dur": 1.8,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "13d27010",
+  "text": "F. You can ask your parents to buy a new home.",
+  "asr": "If you can ask your parents to buy a new home.",
+  "wer": 0.091,
+  "dur": 2.21,
+  "bytes": 10704
+ },
+ {
+  "kind": "s",
+  "key": "8a3af34d",
+  "text": "Cindy: Hi, Nick! How are you?",
+  "asr": "Cindy Hynek, how are you?",
+  "wer": 0.333,
+  "dur": 1.76,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "4f215a65",
+  "text": "Nick: Hi, Cindy! I’m OK. What about you?",
+  "asr": "Nick, hi Cindy, I'm okay. What about you?",
+  "wer": 0.125,
+  "dur": 2.66,
+  "bytes": 11784
+ },
+ {
+  "kind": "s",
+  "key": "68336627",
+  "text": "Cindy: I’m fine. Wow, what’s this?",
+  "asr": "Cindy, I'm fine. Wow, what's this?",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 10560
+ },
+ {
+  "kind": "s",
+  "key": "f0c33a0b",
+  "text": "Nick: It’s a photo of my family.",
+  "asr": "Nick, it's a photo of my family.",
+  "wer": 0.0,
+  "dur": 2.04,
+  "bytes": 9696
+ },
+ {
+  "kind": "s",
+  "key": "12e3d08b",
+  "text": "Cindy: Who is she?",
+  "asr": "Cindy, who is she?",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6312
+ },
+ {
+  "kind": "s",
+  "key": "f0a1b45e",
+  "text": "Nick: She is my little sister.",
+  "asr": "Nick, she is my little sister.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "9eed4aa9",
+  "text": "Cindy: She looks so cute. Look at that boy in red. Is he your brother?",
+  "asr": "Cindy, she looks so cute. Look at that boy in red. Is he your brother?",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 18816
+ },
+ {
+  "kind": "s",
+  "key": "fbf4bf01",
+  "text": "Nick: No, he isn’t. He’s my cousin.",
+  "asr": "Nick, no, he isn't. He's my cousin.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11280
+ },
+ {
+  "kind": "s",
+  "key": "56e1d3c7",
+  "text": "Cindy: Oh, I see. What’s his name?",
+  "asr": "Cindy O. I. C. What's his name?",
+  "wer": 0.286,
+  "dur": 2.25,
+  "bytes": 10248
+ },
+ {
+  "kind": "s",
+  "key": "383e3750",
+  "text": "Nick: He is Marcus.",
+  "asr": "Nick, he is Marcus.",
+  "wer": 0.0,
+  "dur": 1.52,
+  "bytes": 7248
+ },
+ {
+  "kind": "s",
+  "key": "4af813f1",
+  "text": "Cindy: Can you spell it?",
+  "asr": "Cindy, can you spell it?",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "c933c8c4",
+  "text": "Nick: OK, M-A-R-C-U-S.",
+  "asr": "Nick, OK, MARCUS.",
+  "wer": 0.75,
+  "dur": 1.93,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "035b13b0",
+  "text": "Cindy: Well, thanks. Have a good day!",
+  "asr": "Cindy, well thanks, have a good day.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 10800
+ },
+ {
+  "kind": "s",
+  "key": "d6191147",
+  "text": "Nick: You, too.",
+  "asr": "Nick, you too.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5712
+ },
+ {
+  "kind": "s",
+  "key": "770d92d1",
+  "text": "I’m Wei Hua.",
+  "asr": "I'm Weihua.",
+  "wer": 0.667,
+  "dur": 1.0,
+  "bytes": 4872
+ },
+ {
+  "kind": "s",
+  "key": "e303caf7",
+  "text": "I live in Beijing.",
+  "asr": "I live in Beijing.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 5760
+ },
+ {
+  "kind": "s",
+  "key": "30794de0",
+  "text": "The Smiths are my new neighbours.",
+  "asr": "The Smiths are my new neighbors.",
+  "wer": 0.167,
+  "dur": 1.71,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "59ca1d91",
+  "text": "Let me tell you something about them.",
+  "asr": "Let me tell you something about them.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "3e8c2919",
+  "text": "They just live next to my house.",
+  "asr": "They just live next to my house.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 9360
+ },
+ {
+  "kind": "s",
+  "key": "ca8d66e3",
+  "text": "They are from Canada.",
+  "asr": "They are from Canada.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6504
+ },
+ {
+  "kind": "s",
+  "key": "909165a1",
+  "text": "There are three members in their family.",
+  "asr": "There are three members in their family.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "ad24e1a2",
+  "text": "They’re Mr Smith, Mrs Smith and their son Bill.",
+  "asr": "They're Mr. Smith, Mrs. Smith and their son Bill.",
+  "wer": 0.222,
+  "dur": 2.85,
+  "bytes": 14448
+ },
+ {
+  "kind": "s",
+  "key": "947ee802",
+  "text": "Bill is my new classmate this year.",
+  "asr": "Bill is my new classmate this year.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "409a3f20",
+  "text": "We are both in Class 1.",
+  "asr": "We are both in Class 1.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "1f7b3330",
+  "text": "We have four classes in the morning and two in the afternoon.",
+  "asr": "We have four classes in the morning and two in the afternoon.",
+  "wer": 0.0,
+  "dur": 3.16,
+  "bytes": 14904
+ },
+ {
+  "kind": "s",
+  "key": "97d1c57a",
+  "text": "We finish school at four p.m.",
+  "asr": "We finished school at 4 p.m.",
+  "wer": 0.167,
+  "dur": 1.68,
+  "bytes": 8256
+ },
+ {
+  "kind": "s",
+  "key": "8d40ade4",
+  "text": "Bill really likes sports.",
+  "asr": "Bill really likes sports.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7416
+ },
+ {
+  "kind": "s",
+  "key": "5dc3976d",
+  "text": "He goes to the basketball club every weekend.",
+  "asr": "He goes to the basketball club every weekend.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "76b6f012",
+  "text": "Bill is good at English, so he always helps me with my English.",
+  "asr": "Bill is good at English, so he always helps me with my English.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "72b88e14",
+  "text": "But he doesn’t like math.",
+  "asr": "But he doesn't like math.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6960
+ },
+ {
+  "kind": "s",
+  "key": "d2c63d4f",
+  "text": "He thinks it is different from English.",
+  "asr": "He thinks it is different from English.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10752
+ },
+ {
+  "kind": "s",
+  "key": "e3b841a1",
+  "text": "He can play Chinese chess very well.",
+  "asr": "He can play Chinese chess very well.",
+  "wer": 0.0,
+  "dur": 2.04,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "e40fe20f",
+  "text": "He also loves Chinese food like Sichuan food, Xi’an food and Guangdong food.",
+  "asr": "He also loves Chinese food like Sichuan food, Xi'an food, and Guangdong food.",
+  "wer": 0.0,
+  "dur": 4.72,
+  "bytes": 22704
+ },
+ {
+  "kind": "s",
+  "key": "60a22e0e",
+  "text": "He says they are all delicious.",
+  "asr": "He says they are all delicious.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8832
+ },
+ {
+  "kind": "s",
+  "key": "3b8d5e9d",
+  "text": "The school dining hall is Bill’s favourite place because there are different kinds of delicious food.",
+  "asr": "The school dining hall is Bill's favorite place because there are different kinds of delicious food.",
+  "wer": 0.062,
+  "dur": 5.38,
+  "bytes": 25248
+ },
+ {
+  "kind": "s",
+  "key": "f134644d",
+  "text": "He loves the life very much in China.",
+  "asr": "He loves the life very much in China.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "6c876cfc",
+  "text": "And we have lots of fun together.",
+  "asr": "and we have lots of fun together.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 9024
+ },
+ {
+  "kind": "s",
+  "key": "5088d1dc",
+  "text": "I am happy to be with Bill every day.",
+  "asr": "I am happy to be with Bill every day.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10296
+ },
+ {
+  "kind": "s",
+  "key": "9101bb27",
+  "text": "My name is Jason Lee.",
+  "asr": "My name is Jason Lay.",
+  "wer": 0.2,
+  "dur": 1.49,
+  "bytes": 7632
+ },
+ {
+  "kind": "s",
+  "key": "c75381b9",
+  "text": "I have a good friend and his name is Fu Xing.",
+  "asr": "I have a good friend, and his name is Fushin.",
+  "wer": 0.182,
+  "dur": 2.63,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "ff364d43",
+  "text": "We are in the same school.",
+  "asr": "We are in the same school.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6768
+ },
+ {
+  "kind": "s",
+  "key": "d376a3c8",
+  "text": "Welcome to our school.",
+  "asr": "Welcome to our school.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6672
+ },
+ {
+  "kind": "s",
+  "key": "deb68c2f",
+  "text": "It is really beautiful and interesting.",
+  "asr": "It is really beautiful and interesting.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "19728e5a",
+  "text": "You can find a garden with many kinds of flowers in it.",
+  "asr": "You can find a garden with many kinds of flowers in it.",
+  "wer": 0.0,
+  "dur": 3.11,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "4f187de5",
+  "text": "Behind the garden is a library.",
+  "asr": "Behind the garden is a library.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "a0821328",
+  "text": "The library is not big.",
+  "asr": "The library is not big.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "a5e02200",
+  "text": "But it’s very nice.",
+  "asr": "but it's very nice.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6264
+ },
+ {
+  "kind": "s",
+  "key": "cbc77ef8",
+  "text": "There are about 6,000 books in it.",
+  "asr": "There are about 6,000 books in it.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "82f01124",
+  "text": "About 5,000 of them are in Chinese and about 1,000 are in English.",
+  "asr": "About 5,000 of them are in Chinese and about 1,000 are in English.",
+  "wer": 0.0,
+  "dur": 4.65,
+  "bytes": 21648
+ },
+ {
+  "kind": "s",
+  "key": "8d8f4275",
+  "text": "Miss Wang works in the library.",
+  "asr": "Ms. Wong works in the library.",
+  "wer": 0.333,
+  "dur": 1.88,
+  "bytes": 9360
+ },
+ {
+  "kind": "s",
+  "key": "c56d28b7",
+  "text": "There is a computer room in the library.",
+  "asr": "There is a computer room in the library.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10632
+ },
+ {
+  "kind": "s",
+  "key": "281bdeb6",
+  "text": "The students can use their ID cards to go into the computer room in the library.",
+  "asr": "The students can use their ID cards to go into the computer room in the library.",
+  "wer": 0.0,
+  "dur": 4.69,
+  "bytes": 22584
+ },
+ {
+  "kind": "s",
+  "key": "b92caa51",
+  "text": "We have classes in the computer room too.",
+  "asr": "We have classes in the computer room too.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11640
+ },
+ {
+  "kind": "s",
+  "key": "ea79a04e",
+  "text": "The library is my favorite place.",
+  "asr": "The library is my favorite place.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 10320
+ },
+ {
+  "kind": "s",
+  "key": "5730c863",
+  "text": "My classroom is on the first floor in the classroom building.",
+  "asr": "My classroom is on the first floor in the classroom building.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 15672
+ },
+ {
+  "kind": "s",
+  "key": "7f2917fb",
+  "text": "Would you like to come to my school?",
+  "asr": "Would you like to come to my school?",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "a00f90fc",
+  "text": "Dear Wendy.",
+  "asr": "Dear Wendy",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4968
+ },
+ {
+  "kind": "s",
+  "key": "952f88a5",
+  "text": "I'm so glad that you will come to China and live with my family.",
+  "asr": "I'm so glad that you will come to China and live with my family.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 16656
+ },
+ {
+  "kind": "s",
+  "key": "cda27fda",
+  "text": "Let me tell you something about my family and me.",
+  "asr": "Let me tell you something about my family and me.",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 11904
+ },
+ {
+  "kind": "s",
+  "key": "7e699705",
+  "text": "I'm Li Hua.",
+  "asr": "I'm Li Hua.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4704
+ },
+ {
+  "kind": "s",
+  "key": "3e756533",
+  "text": "I'm 12 years old and I'm in Grade 7.",
+  "asr": "I'm 12 years old, and I'm in grade 7.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12552
+ },
+ {
+  "kind": "s",
+  "key": "b8e0c1ce",
+  "text": "I'm friendly and I like making friends.",
+  "asr": "I'm friendly, and I like making friends.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "32ccb8f7",
+  "text": "My hobbies are reading and playing ping-pong.",
+  "asr": "My hobbies are reading and playing ping pong.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11016
+ },
+ {
+  "kind": "s",
+  "key": "99363995",
+  "text": "There are four people in my family: my parents, my little brother and me.",
+  "asr": "There are four people in my family. My parents, my little brother and me.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 18048
+ },
+ {
+  "kind": "s",
+  "key": "f2170d5c",
+  "text": "My father is a doctor, and my mother is an English teacher.",
+  "asr": "My father is a doctor, and my mother is an English teacher.",
+  "wer": 0.0,
+  "dur": 3.31,
+  "bytes": 15504
+ },
+ {
+  "kind": "s",
+  "key": "c6443d47",
+  "text": "My brother is only six.",
+  "asr": "My brother is only six.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "86dd2ffd",
+  "text": "He is cute and likes playing with toy cars.",
+  "asr": "He is cute and likes playing with toy cars.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 11784
+ },
+ {
+  "kind": "s",
+  "key": "e893119d",
+  "text": "We have a nice room ready for you.",
+  "asr": "We have a nice room ready for you.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "f6a14459",
+  "text": "We can't wait to see you!",
+  "asr": "We can't wait to see you.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 6648
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
