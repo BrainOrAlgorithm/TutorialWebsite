@@ -1,0 +1,1820 @@
+[
+ {
+  "kind": "w",
+  "key": "let-s",
+  "text": "let's.",
+  "asr": "Next word. Let's.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "china",
+  "text": "China.",
+  "asr": "Next word, China.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "here-s-for-you",
+  "text": "Here's something for you.",
+  "asr": "Next word, here's something for you.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "money",
+  "text": "money.",
+  "asr": "Next word, money.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "key-to-the-door",
+  "text": "key to the door.",
+  "asr": "Next word, key to the door.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "host-family",
+  "text": "host family.",
+  "asr": "Next word, host family.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "do-homework",
+  "text": "do homework.",
+  "asr": "Next word, do homework.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "homesick",
+  "text": "homesick.",
+  "asr": "Next word, homesick.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "don-t-at-all",
+  "text": "don't something at all.",
+  "asr": "Next word, don't something at all.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "the-same-age-as",
+  "text": "the same age as.",
+  "asr": "Next word, the same age as...",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "person",
+  "text": "person.",
+  "asr": "Next word, person.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "talk-a-lot",
+  "text": "talk a lot.",
+  "asr": "Next word. Talk a lot.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "see-sb-do-sth",
+  "text": "see somebody do something.",
+  "asr": "Next word, see somebody do something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7656
+ },
+ {
+  "kind": "w",
+  "key": "meet-new-friends",
+  "text": "meet new friends.",
+  "asr": "Next word, meet new friends.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "in-hospital",
+  "text": "in hospital.",
+  "asr": "Next word, in hospital.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "rely-on",
+  "text": "rely on.",
+  "asr": "Next word, rely on.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "gossip",
+  "text": "gossip.",
+  "asr": "Next word, gossip.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "bad",
+  "text": "bad.",
+  "asr": "Next word, bad.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "do-all-the-talking",
+  "text": "do all the talking.",
+  "asr": "Next word, do all the talking.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "be-sorry-for",
+  "text": "be sorry for.",
+  "asr": "Next word, be sorry for.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "take-the-advice",
+  "text": "take the advice.",
+  "asr": "Next word, take the advice.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "model-plane",
+  "text": "model plane.",
+  "asr": "Next word, model plane.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "black",
+  "text": "black.",
+  "asr": "Next word, black.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "white",
+  "text": "white.",
+  "asr": "Next word, white.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "i-m-fine-thank-you",
+  "text": "I'm fine, thank you.",
+  "asr": "Next word, I'm fine. Thank you",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "what-color-is-it",
+  "text": "What color is it?",
+  "asr": "Next word. What color is it?",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "grandpa",
+  "text": "grandpa.",
+  "asr": "Next word, grandpa.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "the-most-adj",
+  "text": "the most.",
+  "asr": "Next word, the most.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "by-the-river",
+  "text": "by the river.",
+  "asr": "Next word, by the river.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "lost-and-found",
+  "text": "Lost and Found.",
+  "asr": "Next word, lost and found.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "yellow",
+  "text": "yellow.",
+  "asr": "Next word, yellow.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "a-friend-of",
+  "text": "a friend of.",
+  "asr": "Next word, a friend of.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "nice-to-meet-you-too",
+  "text": "Nice to meet you, too.",
+  "asr": "Next word. Nice to meet you too.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "help",
+  "text": "help.",
+  "asr": "Next word. Help.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2664
+ },
+ {
+  "kind": "w",
+  "key": "sports",
+  "text": "sports.",
+  "asr": "Next word, sports.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "like-enjoy-doing",
+  "text": "like.",
+  "asr": "Next word, like.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "need-help",
+  "text": "need help.",
+  "asr": "Next word. Need help?",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "support-one-s-hobby",
+  "text": "support one's hobby.",
+  "asr": "Next word, support one's hobby.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "play-with-sb",
+  "text": "play something with somebody.",
+  "asr": "Next word. Play something with somebody.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6696
+ },
+ {
+  "kind": "s",
+  "key": "2a3104c9",
+  "text": "A · Mike's Four Good Friends.",
+  "asr": "a mike's four good friends.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7008
+ },
+ {
+  "kind": "s",
+  "key": "b782ef93",
+  "text": "Mike Lee is a student in DME Middle School.",
+  "asr": "Mike Lee is a student in DME Middle School.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12528
+ },
+ {
+  "kind": "s",
+  "key": "3da10a30",
+  "text": "He is in Class 2304, Grade 7.",
+  "asr": "He is in Class 2304, Grade 7.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14280
+ },
+ {
+  "kind": "s",
+  "key": "bfbc81ad",
+  "text": "He has four good friends in this school.",
+  "asr": "He has four good friends in this school.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "1287ed3b",
+  "text": "Let's meet them.",
+  "asr": "Let's meet them.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5184
+ },
+ {
+  "kind": "s",
+  "key": "c7c3a48f",
+  "text": "Teddy Butler, Age: 13 . Class: 2304 . Phone number: 6358927 . From: the UK.",
+  "asr": "Teddy Butler, age 13, class 2304, phone number 6,358,927, from the U.K.",
+  "wer": 0.75,
+  "dur": 10.58,
+  "bytes": 47136
+ },
+ {
+  "kind": "s",
+  "key": "9848406b",
+  "text": "Leo Burns, Age: 12 . Class: 2311 . Phone number: 6745352 . From: Canada.",
+  "asr": "Leo Burns Age, 12, Class 2311, phone number 6745352, from Canada.",
+  "wer": 0.0,
+  "dur": 10.47,
+  "bytes": 47328
+ },
+ {
+  "kind": "s",
+  "key": "2d93e097",
+  "text": "Bernadette Cooper, Age: 13 . Class: 2306 . Phone number: 6346564 . From: the US.",
+  "asr": "Bernadette Cooper, age 13, class 2306, phone number 6,346,564, from the U.S.",
+  "wer": 0.75,
+  "dur": 11.08,
+  "bytes": 49104
+ },
+ {
+  "kind": "s",
+  "key": "dbebe7d8",
+  "text": "Gregg Burns, Age: 14 . Class: 2305 . Phone number: 6745382 . From: China.",
+  "asr": "Greg Burns, age, 14, Class 2305, phone number 6745382, from China.",
+  "wer": 0.067,
+  "dur": 10.2,
+  "bytes": 47040
+ },
+ {
+  "kind": "s",
+  "key": "602420bd",
+  "text": "Rose loves drawing, but she doesn't have pens or pencils.",
+  "asr": "Rose loves drawing, but she doesn't have pens or pencils.",
+  "wer": 0.0,
+  "dur": 3.4,
+  "bytes": 15768
+ },
+ {
+  "kind": "s",
+  "key": "5a2c480e",
+  "text": "She draws pictures on the ground.",
+  "asr": "She draws pictures on the ground.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 8880
+ },
+ {
+  "kind": "s",
+  "key": "c5c88a80",
+  "text": "An old woman sees Rose drawing and says, \"Hello! Here's a pen for you.\"",
+  "asr": "An old woman sees Rose drawing and says, hello, here's a pen for you.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20472
+ },
+ {
+  "kind": "s",
+  "key": "54ef13b6",
+  "text": "\"Thank you!\" says Rose.",
+  "asr": "Thank you, says Rose.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 7824
+ },
+ {
+  "kind": "s",
+  "key": "fc7f08af",
+  "text": "She is very happy.",
+  "asr": "She is very happy.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6456
+ },
+ {
+  "kind": "s",
+  "key": "41e6af09",
+  "text": "She draws a dog first.",
+  "asr": "She draws a dog first.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7752
+ },
+ {
+  "kind": "s",
+  "key": "003b6361",
+  "text": "The dog runs to her!",
+  "asr": "The dog runs to her.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6720
+ },
+ {
+  "kind": "s",
+  "key": "85c62d3c",
+  "text": "\"Wow!\" she says. \"A magic pen!\"",
+  "asr": "Wow, she says, a magic pen.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "47e5a26e",
+  "text": "Rose draws pictures for poor people with the pen.",
+  "asr": "Rose draws pictures for poor people with a pen.",
+  "wer": 0.111,
+  "dur": 2.68,
+  "bytes": 12960
+ },
+ {
+  "kind": "s",
+  "key": "1607e509",
+  "text": "She draws a toy for a little boy, a notebook for a teacher, and a quilt for an old man.",
+  "asr": "She draws a toy for a little boy, a notebook for a teacher, and a quilt for an old man.",
+  "wer": 0.0,
+  "dur": 5.05,
+  "bytes": 22920
+ },
+ {
+  "kind": "s",
+  "key": "47934b42",
+  "text": "The king hears about the magic pen and asks Rose to draw money for him.",
+  "asr": "The king hears about the magic pen and asks Rose to draw money for him.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 19896
+ },
+ {
+  "kind": "s",
+  "key": "5b97f934",
+  "text": "\"No. You have money,\" says Rose.",
+  "asr": "No, you have money, says Rose.",
+  "wer": 0.167,
+  "dur": 2.03,
+  "bytes": 9912
+ },
+ {
+  "kind": "s",
+  "key": "54344c01",
+  "text": "The king is angry and puts her in a room.",
+  "asr": "The king is angry and puts her in a room.",
+  "wer": 0.0,
+  "dur": 2.3,
+  "bytes": 10656
+ },
+ {
+  "kind": "s",
+  "key": "815ca1cd",
+  "text": "But Rose draws a key to the door and a horse to help her leave.",
+  "asr": "But Rose draws a key to the door and a horse to help her leave.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 17328
+ },
+ {
+  "kind": "s",
+  "key": "dec5e92c",
+  "text": "The king can't catch her.",
+  "asr": "The king can't catch her.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 6624
+ },
+ {
+  "kind": "s",
+  "key": "06f7c197",
+  "text": "Today, Rose only uses her magic pen to help poor people.",
+  "asr": "Today, Rose only uses her magic pen to help poor people.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 16320
+ },
+ {
+  "kind": "s",
+  "key": "0143a3aa",
+  "text": "Hello, my name is Linda.",
+  "asr": "Hello, my name is LeanDah.",
+  "wer": 0.2,
+  "dur": 1.62,
+  "bytes": 8136
+ },
+ {
+  "kind": "s",
+  "key": "c2f82831",
+  "text": "I am from America, but now I am a student in Beijing.",
+  "asr": "I am from America, but now I am a student in Beijing.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15792
+ },
+ {
+  "kind": "s",
+  "key": "710985c5",
+  "text": "I am in Class 5, Grade 7 at Sunshine Middle School.",
+  "asr": "I am in Class 5, Grade 7 at Sunshine Middle School.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "db2dd8ac",
+  "text": "I live with a Chinese host family.",
+  "asr": "I live with a Chinese host family.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "ab6d9804",
+  "text": "The family has four people: Mr. Zhang, Mrs. Wang, their daughter Yang Yang and me.",
+  "asr": "The family has four people, Mr. Zhang, Mrs. Wang, their daughter Yang Yang and me.",
+  "wer": 0.0,
+  "dur": 4.97,
+  "bytes": 22056
+ },
+ {
+  "kind": "s",
+  "key": "63a233dc",
+  "text": "They are all very nice to me.",
+  "asr": "They are all very nice to me.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7728
+ },
+ {
+  "kind": "s",
+  "key": "f120418e",
+  "text": "Mrs. Wang is an English teacher in my school.",
+  "asr": "Mrs. Wong is an English teacher in my school.",
+  "wer": 0.111,
+  "dur": 2.58,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "c796abd5",
+  "text": "She is very kind.",
+  "asr": "She is very kind.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6096
+ },
+ {
+  "kind": "s",
+  "key": "732a6b52",
+  "text": "She often helps me with my Chinese.",
+  "asr": "She often helps me with my Chinese.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "ab8d2537",
+  "text": "Mr. Zhang is a bus driver.",
+  "asr": "Mr. Zhong is a bus driver.",
+  "wer": 0.167,
+  "dur": 1.99,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "ef5a4c80",
+  "text": "He is very funny.",
+  "asr": "He is very funny.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6264
+ },
+ {
+  "kind": "s",
+  "key": "4ec1615b",
+  "text": "He sometimes takes us to the park on weekends.",
+  "asr": "He sometimes takes us to the park on weekends.",
+  "wer": 0.0,
+  "dur": 2.64,
+  "bytes": 13392
+ },
+ {
+  "kind": "s",
+  "key": "a5e0a6ce",
+  "text": "Yang Yang is 12, the same age as me.",
+  "asr": "Yang Yang is 12, the same age as me.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "2a5fa771",
+  "text": "We are in the same class, too.",
+  "asr": "We are in the same class, too.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 8088
+ },
+ {
+  "kind": "s",
+  "key": "e1887c19",
+  "text": "We are good friends.",
+  "asr": "We are good friends.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6120
+ },
+ {
+  "kind": "s",
+  "key": "42dea426",
+  "text": "We often do homework together after school.",
+  "asr": "We often do homework together after school.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 12000
+ },
+ {
+  "kind": "s",
+  "key": "525a19e3",
+  "text": "Their house is not very big, but it is warm and clean.",
+  "asr": "Their house is not very big, but it is warm and clean.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 15576
+ },
+ {
+  "kind": "s",
+  "key": "6114336e",
+  "text": "My room is next to Yang Yang's.",
+  "asr": "My room is next to Yang Yang's.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9528
+ },
+ {
+  "kind": "s",
+  "key": "1d4c9db3",
+  "text": "We also have a small garden here.",
+  "asr": "We also have a small garden here.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 9096
+ },
+ {
+  "kind": "s",
+  "key": "ef4c37af",
+  "text": "Many beautiful flowers are in it.",
+  "asr": "Many beautiful flowers are in it.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9720
+ },
+ {
+  "kind": "s",
+  "key": "4435a236",
+  "text": "I love my host family.",
+  "asr": "I love my host family.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8280
+ },
+ {
+  "kind": "s",
+  "key": "f30f93e1",
+  "text": "I am very happy in China and I don't feel homesick at all.",
+  "asr": "I am very happy in China, and I don't feel homesick at all.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15576
+ },
+ {
+  "kind": "s",
+  "key": "6249cdd2",
+  "text": "\"Are you an 'i-person' or an 'e-person'?\"",
+  "asr": "Are you an I person or an E person?",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "5f6d7737",
+  "text": "Many young people online talk about this question these days.",
+  "asr": "Many young people online talk about this question these days.",
+  "wer": 0.0,
+  "dur": 3.43,
+  "bytes": 16680
+ },
+ {
+  "kind": "s",
+  "key": "49e17fdb",
+  "text": "It's part of a popular personality test called MBTI.",
+  "asr": "It's part of a popular personality test called MBTI.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17520
+ },
+ {
+  "kind": "s",
+  "key": "4ee79b3d",
+  "text": "The MBTI test puts people into 16 personality types, like INFJ, INTP, ESTP and ESFJ.",
+  "asr": "The MBTI test puts people into 16 personality types, like INFJ, INTP, ESTP, and ESFJ.",
+  "wer": 0.0,
+  "dur": 8.44,
+  "bytes": 38928
+ },
+ {
+  "kind": "s",
+  "key": "3993ff11",
+  "text": "The first letter is \"I\" or \"E\".",
+  "asr": "The first letter is I or E.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 9240
+ },
+ {
+  "kind": "s",
+  "key": "f5cc4ec2",
+  "text": "People are either \"I\" (they are usually quiet) or \"E\" (they are usually outgoing).",
+  "asr": "People are either I, they are usually quiet, or E, they are usually outgoing.",
+  "wer": 0.0,
+  "dur": 4.61,
+  "bytes": 20616
+ },
+ {
+  "kind": "s",
+  "key": "d42d416a",
+  "text": "But sometimes an \"i-person\" looks outgoing.",
+  "asr": "But sometimes an I-person looks outgoing.",
+  "wer": 0.0,
+  "dur": 2.37,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "0cedbeda",
+  "text": "For example, an \"i-person\" may talk a lot with friends who are quieter than him or her.",
+  "asr": "For example, an I person may talk a lot with friends who are quieter than him or her.",
+  "wer": 0.0,
+  "dur": 5.19,
+  "bytes": 23952
+ },
+ {
+  "kind": "s",
+  "key": "b14e59ee",
+  "text": "Many young people think it's interesting to use MBTI results to talk about someone's personality.",
+  "asr": "Many young people think it's interesting to use MBTI results to talk about someone's personality.",
+  "wer": 0.0,
+  "dur": 6.17,
+  "bytes": 28800
+ },
+ {
+  "kind": "s",
+  "key": "0e8bf6d1",
+  "text": "I usually believe the results, but one day, I was surprised to see my sister Lucy make a study plan for the summer holiday.",
+  "asr": "I usually believe the results, but one day, I was surprised to see my sister Lucy make a study plan for the summer holiday.",
+  "wer": 0.0,
+  "dur": 7.58,
+  "bytes": 35232
+ },
+ {
+  "kind": "s",
+  "key": "206cc938",
+  "text": "According to the test, she is a \"p-person\".",
+  "asr": "According to the test, she is a pee person.",
+  "wer": 0.111,
+  "dur": 2.54,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "8e33141d",
+  "text": "\"P-persons\" usually don't like to make plans.",
+  "asr": "P-persons usually don't like to make plans.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 13440
+ },
+ {
+  "kind": "s",
+  "key": "495374b9",
+  "text": "\"I thought you were a 'p-person',\" I said.",
+  "asr": "I thought you were a pee person,\" I said.",
+  "wer": 0.111,
+  "dur": 2.26,
+  "bytes": 10536
+ },
+ {
+  "kind": "s",
+  "key": "3e261180",
+  "text": "\"Why do I need to listen to what the personality test tells me?",
+  "asr": "Why do I need to listen to what the personality test tells me?",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 17400
+ },
+ {
+  "kind": "s",
+  "key": "573f09ad",
+  "text": "It's just for fun,\" she answered.",
+  "asr": "It's just for fun, she answered.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 9840
+ },
+ {
+  "kind": "s",
+  "key": "39113ffd",
+  "text": "Yes, she was right.",
+  "asr": "Yes, she was right.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 5976
+ },
+ {
+  "kind": "s",
+  "key": "1b4e332e",
+  "text": "The test was just for fun, why should I take the result seriously?",
+  "asr": "The test was just for fun, why should I take the result seriously?",
+  "wer": 0.0,
+  "dur": 3.83,
+  "bytes": 18600
+ },
+ {
+  "kind": "s",
+  "key": "fd701a08",
+  "text": "Maybe the MBTI personality test tells you something about a person.",
+  "asr": "Maybe the MBTI personality test tells you something about a person.",
+  "wer": 0.0,
+  "dur": 4.47,
+  "bytes": 22080
+ },
+ {
+  "kind": "s",
+  "key": "2253a317",
+  "text": "And it can also be a thing to talk about when you meet new friends.",
+  "asr": "And it can also be a thing to talk about when you meet new friends.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "5ca8eea1",
+  "text": "However, the four letters don't tell you everything about a person.",
+  "asr": "However, the four letters don't tell you everything about a person.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17808
+ },
+ {
+  "kind": "s",
+  "key": "f042f203",
+  "text": "Don't let MBTI results tell you who you are.",
+  "asr": "Don't let MBTI results tell you who you are.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12696
+ },
+ {
+  "kind": "s",
+  "key": "94311c13",
+  "text": "How to Be a Good Friend.",
+  "asr": "How to be a good friend.",
+  "wer": 0.0,
+  "dur": 1.43,
+  "bytes": 6768
+ },
+ {
+  "kind": "s",
+  "key": "b8b02240",
+  "text": "True friendships are very important.",
+  "asr": "True friendships are very important.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9720
+ },
+ {
+  "kind": "s",
+  "key": "8354e1af",
+  "text": "They make us much happier.",
+  "asr": "They make us much happier.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7080
+ },
+ {
+  "kind": "s",
+  "key": "29626eaa",
+  "text": "However, it's not always easy to be a good friend.",
+  "asr": "However, it's not always easy to be a good friend.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13800
+ },
+ {
+  "kind": "s",
+  "key": "bbfff3ed",
+  "text": "Here are some ways to help.",
+  "asr": "Here are some ways to help.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7128
+ },
+ {
+  "kind": "s",
+  "key": "1258e763",
+  "text": "Be there when they need you.",
+  "asr": "Be there when they need you.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7008
+ },
+ {
+  "kind": "s",
+  "key": "d61f340b",
+  "text": "If your friend is in need, give them a hand.",
+  "asr": "If your friend is in need, give them a hand.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "25b52bab",
+  "text": "For example, if your friend is in hospital, go and visit.",
+  "asr": "For example, if your friend is in hospital, go and visit.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16872
+ },
+ {
+  "kind": "s",
+  "key": "f44b1ec8",
+  "text": "Let your friends know they can rely on you.",
+  "asr": "Let your friends know they can rely on you.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11400
+ },
+ {
+  "kind": "s",
+  "key": "178e3e62",
+  "text": "If they're true friends, you'll be able to rely on them, too.",
+  "asr": "If they're true friends, you'll be able to rely on them too.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15528
+ },
+ {
+  "kind": "s",
+  "key": "380e0158",
+  "text": "Don't gossip.",
+  "asr": "Don't gossip.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5136
+ },
+ {
+  "kind": "s",
+  "key": "a883b114",
+  "text": "If your friend tells you a secret, don't tell anyone else.",
+  "asr": "If your friend tells you a secret, don't tell anyone else.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 13512
+ },
+ {
+  "kind": "s",
+  "key": "71e95991",
+  "text": "Also, don't talk something bad about your friend.",
+  "asr": "Also, don't talk something bad about your friend.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "995f12fe",
+  "text": "Be a good listener.",
+  "asr": "Be a good listener.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 5880
+ },
+ {
+  "kind": "s",
+  "key": "dbce752a",
+  "text": "Don't do all the talking.",
+  "asr": "Don't do all the talking.",
+  "wer": 0.0,
+  "dur": 1.43,
+  "bytes": 7032
+ },
+ {
+  "kind": "s",
+  "key": "4e7a8377",
+  "text": "Listen carefully to what your friend says.",
+  "asr": "Listen carefully to what your friend says.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "ecf55471",
+  "text": "Let your friends know you care what they think.",
+  "asr": "Let your friends know you care what they think.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10800
+ },
+ {
+  "kind": "s",
+  "key": "f508e894",
+  "text": "Learn to forgive.",
+  "asr": "Learn to forgive.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 5904
+ },
+ {
+  "kind": "s",
+  "key": "f9280352",
+  "text": "You should be able to forgive your friends if they did something that hurt you.",
+  "asr": "You should be able to forgive your friends if they did something that hurt you.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 18096
+ },
+ {
+  "kind": "s",
+  "key": "8ff71f38",
+  "text": "First, let them know how you feel.",
+  "asr": "First, let them know how you feel.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "dd850b09",
+  "text": "If your friends are sorry for what they did, you should forgive them.",
+  "asr": "If your friends are sorry for what they did, you should forgive them.",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "b63b48f9",
+  "text": "After all, everyone may make mistakes.",
+  "asr": "After all, everyone may make mistakes.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "c36965a6",
+  "text": "If you take the advice above, you'll have many friends and live happily.",
+  "asr": "If you take the advice above, you'll have many friends and live happily.",
+  "wer": 0.0,
+  "dur": 3.84,
+  "bytes": 18576
+ },
+ {
+  "kind": "s",
+  "key": "34547e4c",
+  "text": "Completing the Dialogue · Lost Model Plane.",
+  "asr": "Completing the dialogue, lost model plane.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "7203c56a",
+  "text": "Eric: Hi, Helen!",
+  "asr": "Eric Heitelen",
+  "wer": 0.667,
+  "dur": 1.36,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "78e2e907",
+  "text": "Helen: Hi, Eric.",
+  "asr": "Tellin's Hi Eric.",
+  "wer": 0.333,
+  "dur": 1.35,
+  "bytes": 6408
+ },
+ {
+  "kind": "s",
+  "key": "1dc120e8",
+  "text": "Eric: How are you?",
+  "asr": "Eric, how are you?",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 5688
+ },
+ {
+  "kind": "s",
+  "key": "aa68b8dd",
+  "text": "Helen: I'm fine, thank you.",
+  "asr": "Helen, I'm fine, thank you.",
+  "wer": 0.0,
+  "dur": 1.74,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "f6b86a01",
+  "text": "Eric: What's in your bag?",
+  "asr": "Eric, what's in your bag?",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7272
+ },
+ {
+  "kind": "s",
+  "key": "a2312bbd",
+  "text": "Helen: It's a model plane. I found it in the school library.",
+  "asr": "Helen, it's a model plane. I found it in the school library.",
+  "wer": 0.0,
+  "dur": 3.63,
+  "bytes": 16632
+ },
+ {
+  "kind": "s",
+  "key": "6c845e05",
+  "text": "Eric: What color is it?",
+  "asr": "Eric, what color is it?",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "92d67a2b",
+  "text": "Helen: It's black and white.",
+  "asr": "Helen, it's black and white.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8112
+ },
+ {
+  "kind": "s",
+  "key": "b7ba2d51",
+  "text": "Eric: Wow! It's my model plane. I lost it in the school library. Thank you very much.",
+  "asr": "Eric, wow, it's my model plane. I lost it in the school library. Thank you very much.",
+  "wer": 0.0,
+  "dur": 5.19,
+  "bytes": 23352
+ },
+ {
+  "kind": "s",
+  "key": "c0ceb6d4",
+  "text": "Helen: You're welcome.",
+  "asr": "Helen, you're welcome.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 6744
+ },
+ {
+  "kind": "s",
+  "key": "3285db5e",
+  "text": "A · Tom's Grandpa's Farm.",
+  "asr": "at Tom's Grandpa's Farm.",
+  "wer": 0.25,
+  "dur": 1.7,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "9d633ddf",
+  "text": "Tom is a 12-year-old boy.",
+  "asr": "Tom is a 12-year-old boy.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "aaf110dc",
+  "text": "Every weekend, he goes to his grandpa's farm.",
+  "asr": "Every weekend, he goes to his grandpa's farm.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14400
+ },
+ {
+  "kind": "s",
+  "key": "5c692336",
+  "text": "It's not a big farm, but Tom thinks it's the most interesting place in the world.",
+  "asr": "It's not a big farm, but Tom thinks it's the most interesting place in the world.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 20352
+ },
+ {
+  "kind": "s",
+  "key": "a18d11f9",
+  "text": "His grandpa lives there alone, so Tom likes to help him with farm work.",
+  "asr": "His grandpa lives there alone, so Tom likes to help him with farm work.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 19632
+ },
+ {
+  "kind": "s",
+  "key": "f06d449f",
+  "text": "Grandpa has many lovely animals on the farm.",
+  "asr": "Grandpa has many lovely animals on the farm.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 13488
+ },
+ {
+  "kind": "s",
+  "key": "df4f6cd1",
+  "text": "There are two chickens, three ducks and a small sheep.",
+  "asr": "There are two chickens, three ducks, and a small sheep.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13008
+ },
+ {
+  "kind": "s",
+  "key": "2b5ebd34",
+  "text": "Every Saturday morning, Tom helps grandpa feed them.",
+  "asr": "Every Saturday morning, Tom helps Grandpa feed them.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 14952
+ },
+ {
+  "kind": "s",
+  "key": "197695f4",
+  "text": "He gives fresh grass to the sheep and some corn to the chickens.",
+  "asr": "He gives fresh grass to the sheep and some corn to the chickens.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 16680
+ },
+ {
+  "kind": "s",
+  "key": "a2215690",
+  "text": "The sheep is very friendly.",
+  "asr": "The sheep is very friendly.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7704
+ },
+ {
+  "kind": "s",
+  "key": "34175d72",
+  "text": "Tom calls it \"Snow\" because its wool is white.",
+  "asr": "Tom calls it snow because its wool is white.",
+  "wer": 0.0,
+  "dur": 2.71,
+  "bytes": 12888
+ },
+ {
+  "kind": "s",
+  "key": "d5736327",
+  "text": "Next to the animal yard, there's a small garden.",
+  "asr": "Next to the animal yard, there's a small garden.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 13224
+ },
+ {
+  "kind": "s",
+  "key": "9712a6a8",
+  "text": "Grandpa grows some vegetables there, like tomatoes and carrots.",
+  "asr": "Grandpa grows some vegetables there, like tomatoes and carrots.",
+  "wer": 0.0,
+  "dur": 3.62,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "4ccc9a7e",
+  "text": "In summer, the tomatoes turn red.",
+  "asr": "In summer, the tomatoes turn red.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "aab525a5",
+  "text": "Tom loves to pick them and eat them.",
+  "asr": "Tom loves to pick them and eat them.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9840
+ },
+ {
+  "kind": "s",
+  "key": "79daa046",
+  "text": "Sometimes, he puts some carrots in his pocket to feed Snow.",
+  "asr": "Sometimes, he put some carrots in his pocket to feed snow.",
+  "wer": 0.091,
+  "dur": 3.38,
+  "bytes": 16224
+ },
+ {
+  "kind": "s",
+  "key": "b388dd33",
+  "text": "Snow likes carrots very much.",
+  "asr": "Snow likes carrots very much.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "302afbbe",
+  "text": "Near the farm, there's a clear river.",
+  "asr": "Near the farm, there's a clear river.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10272
+ },
+ {
+  "kind": "s",
+  "key": "9774dd0e",
+  "text": "After finishing farm work, Tom and grandpa often sit by the river to rest.",
+  "asr": "After finishing farm work, Tom and Grandpa often sit by the river to rest.",
+  "wer": 0.0,
+  "dur": 4.83,
+  "bytes": 22248
+ },
+ {
+  "kind": "s",
+  "key": "2e57f849",
+  "text": "After a day of farm work, Tom feels a little tired but happy.",
+  "asr": "After a day of farm work, Tom feels a little tired but happy.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "f03ff0cf",
+  "text": "B · The Lost and Found Box.",
+  "asr": "Be the lost and found box.",
+  "wer": 0.167,
+  "dur": 1.78,
+  "bytes": 8376
+ },
+ {
+  "kind": "s",
+  "key": "f5e67bd1",
+  "text": "Hello, everyone!",
+  "asr": "Hello, everyone.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 5808
+ },
+ {
+  "kind": "s",
+  "key": "51eaa31f",
+  "text": "I'm a Lost and Found box, and I am in the library of No. 8 Middle School.",
+  "asr": "I'm a lost and found box, and I am in the library of number 8 middle school.",
+  "wer": 0.0,
+  "dur": 4.64,
+  "bytes": 21744
+ },
+ {
+  "kind": "s",
+  "key": "39f65bc2",
+  "text": "There are a lot of lost things in my body.",
+  "asr": "There are a lot of lost things in my body.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 10440
+ },
+ {
+  "kind": "s",
+  "key": "8b9bb2ff",
+  "text": "Ms Wu is a worker in the library.",
+  "asr": "Ms. Wu is a worker in the library.",
+  "wer": 0.125,
+  "dur": 2.41,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "21808869",
+  "text": "Teachers and students can come to the library and ask her for their lost things.",
+  "asr": "Teachers and students can come to the library and ask her for their lost things.",
+  "wer": 0.0,
+  "dur": 4.5,
+  "bytes": 21816
+ },
+ {
+  "kind": "s",
+  "key": "ce343eb5",
+  "text": "Look!",
+  "asr": "Look.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3312
+ },
+ {
+  "kind": "s",
+  "key": "5ce54e3f",
+  "text": "A cap is in me.",
+  "asr": "A cap is in me.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5784
+ },
+ {
+  "kind": "s",
+  "key": "ba8cc85f",
+  "text": "Some letters are on the cap, G-R-E-E-N.",
+  "asr": "Some letters are on the cap, GREN.",
+  "wer": 0.455,
+  "dur": 2.41,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "40ef86d5",
+  "text": "Anna finds it in the school library this morning.",
+  "asr": "Anna finds it in the school library this morning.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "8a474f73",
+  "text": "A bag is in me too.",
+  "asr": "A bag is in me too.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "7c425da7",
+  "text": "A school ID card is in the bag.",
+  "asr": "A school ID card is in the bag.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9480
+ },
+ {
+  "kind": "s",
+  "key": "1043c571",
+  "text": "A name, Alice, is on the card.",
+  "asr": "A name Alice is on the card.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9144
+ },
+ {
+  "kind": "s",
+  "key": "5593bea4",
+  "text": "You can also see her telephone number on the card.",
+  "asr": "You can also see her telephone number on the card.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "76d33e08",
+  "text": "Can you help me find her?",
+  "asr": "Can you help me find her?",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6792
+ },
+ {
+  "kind": "s",
+  "key": "fb2b2c1a",
+  "text": "Who lost a box?",
+  "asr": "Who lost a box?",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5976
+ },
+ {
+  "kind": "s",
+  "key": "45ac042b",
+  "text": "Its colour is yellow.",
+  "asr": "Its color is yellow.",
+  "wer": 0.25,
+  "dur": 1.4,
+  "bytes": 6888
+ },
+ {
+  "kind": "s",
+  "key": "f4eb6afc",
+  "text": "Three notebooks, two keys and a baseball are in the box.",
+  "asr": "Three notebooks, two keys, and a baseball are in the box.",
+  "wer": 0.0,
+  "dur": 3.29,
+  "bytes": 15072
+ },
+ {
+  "kind": "s",
+  "key": "b191826b",
+  "text": "But there is no name on the box.",
+  "asr": "but there is no name on the box.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "5a0fc645",
+  "text": "Who is its owner?",
+  "asr": "Who is its owner?",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5856
+ },
+ {
+  "kind": "s",
+  "key": "15bf05eb",
+  "text": "I'm a friend of the students.",
+  "asr": "I'm a friend of the students.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7656
+ },
+ {
+  "kind": "s",
+  "key": "baa22506",
+  "text": "I want to do something good for them.",
+  "asr": "I want to do something good for them.",
+  "wer": 0.0,
+  "dur": 1.74,
+  "bytes": 9000
+ },
+ {
+  "kind": "s",
+  "key": "1f203b66",
+  "text": "There is a phone number on my body.",
+  "asr": "There is a phone number on my body.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "1047ab92",
+  "text": "It's Ms Wu's.",
+  "asr": "It's MSWOOS.",
+  "wer": 0.667,
+  "dur": 1.24,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "19849b6c",
+  "text": "You can call Ms Wu.",
+  "asr": "You can call MSWU.",
+  "wer": 0.4,
+  "dur": 1.45,
+  "bytes": 7704
+ },
+ {
+  "kind": "s",
+  "key": "10905d2c",
+  "text": "We're always here.",
+  "asr": "We're always here.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5520
+ },
+ {
+  "kind": "s",
+  "key": "03443f6b",
+  "text": "Have a nice day. Bye.",
+  "asr": "Have a nice day. Bye.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 7224
+ },
+ {
+  "kind": "s",
+  "key": "3c8751b9",
+  "text": "Welcome to our class!",
+  "asr": "Welcome to our class.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 6816
+ },
+ {
+  "kind": "s",
+  "key": "30566c38",
+  "text": "Today I want to tell you about my family and me.",
+  "asr": "Today, I want to tell you about my family and me.",
+  "wer": 0.0,
+  "dur": 2.79,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "b5cf0724",
+  "text": "I love sports, and I'm good at playing ping-pong.",
+  "asr": "I love sports, and I'm good at playing ping pong.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12048
+ },
+ {
+  "kind": "s",
+  "key": "0741dbef",
+  "text": "There are three people in my family.",
+  "asr": "There are three people in my family.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "0f80bc25",
+  "text": "My father is a doctor.",
+  "asr": "My father is a doctor.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7416
+ },
+ {
+  "kind": "s",
+  "key": "58837b64",
+  "text": "He likes running every morning.",
+  "asr": "He likes running every morning.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 8784
+ },
+ {
+  "kind": "s",
+  "key": "e9eea0e7",
+  "text": "My mother is an English teacher.",
+  "asr": "My mother is an English teacher.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9144
+ },
+ {
+  "kind": "s",
+  "key": "b554ad64",
+  "text": "She enjoys reading in her free time.",
+  "asr": "She enjoys reading in her free time.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "b24a2204",
+  "text": "My parents always support my hobby.",
+  "asr": "My parents always support my hobby.",
+  "wer": 0.0,
+  "dur": 2.08,
+  "bytes": 9816
+ },
+ {
+  "kind": "s",
+  "key": "a96a0578",
+  "text": "My father often plays ping-pong with me on weekends.",
+  "asr": "My father often plays ping pong with me on weekends.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 13992
+ },
+ {
+  "kind": "s",
+  "key": "804865ca",
+  "text": "My mother sometimes watches my games and cheers for me.",
+  "asr": "My mother sometimes watches my games and cheers for me.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15768
+ },
+ {
+  "kind": "s",
+  "key": "47015683",
+  "text": "If you need any help, just come to me.",
+  "asr": "If you need any help, just come to me.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "fc586364",
+  "text": "I hope we can be good friends soon.",
+  "asr": "I hope we can be good friends soon.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 8952
+ },
+ {
+  "kind": "s",
+  "key": "fd18b61b",
+  "text": "Thank you!",
+  "asr": "Thank you.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3888
+ }
+]
