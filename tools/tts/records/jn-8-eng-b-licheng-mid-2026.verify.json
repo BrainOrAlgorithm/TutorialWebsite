@@ -1,0 +1,2441 @@
+[
+ {
+  "kind": "w",
+  "key": "get-enough-exercise",
+  "text": "get enough exercise.",
+  "asr": "Next word, get enough exercise.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6936
+ },
+ {
+  "kind": "w",
+  "key": "tell-a-lie",
+  "text": "tell a lie.",
+  "asr": "Next word, tell a lie.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "get-an-x-ray",
+  "text": "get an X-ray.",
+  "asr": "Next word. Get an x-ray.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "winter-vacation",
+  "text": "winter vacation.",
+  "asr": "Next word, winter vacation.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "feed-chickens",
+  "text": "feed chickens.",
+  "asr": "Next word, feed chickens.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "pick-vegetables",
+  "text": "pick vegetables.",
+  "asr": "Next word, pick vegetables.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "take-photos-of",
+  "text": "take photos of.",
+  "asr": "Next word, take photos of.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "student-id-card",
+  "text": "student ID card.",
+  "asr": "Next word, student ID card.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6936
+ },
+ {
+  "kind": "w",
+  "key": "bite",
+  "text": "bite.",
+  "asr": "Next word, bite.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "venom",
+  "text": "venom.",
+  "asr": "Next word, venom.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "keep-still",
+  "text": "keep something still.",
+  "asr": "Next word, keep something still.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5904
+ },
+ {
+  "kind": "w",
+  "key": "hit-sb-in-the-eyes",
+  "text": "hit somebody in the eyes.",
+  "asr": "Next word. Hit somebody in the eyes.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 7560
+ },
+ {
+  "kind": "w",
+  "key": "go-after",
+  "text": "go after.",
+  "asr": "Next word. Go after.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "hit-back",
+  "text": "hit back.",
+  "asr": "Next word. Hit back.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "it-s-best-not-to-do-sth",
+  "text": "It's best not to do something.",
+  "asr": "Next word. It's best not to do something.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 8112
+ },
+ {
+  "kind": "w",
+  "key": "play-dead",
+  "text": "play dead.",
+  "asr": "Next word. Play dead.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "keep-calm",
+  "text": "keep calm.",
+  "asr": "Next word, keep calm.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "with-any-luck",
+  "text": "with any luck.",
+  "asr": "Next word, with any luck.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "go-down",
+  "text": "go down.",
+  "asr": "Next word. Go down.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "window",
+  "text": "window.",
+  "asr": "Next word, window.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "it-s-better-to-do-than",
+  "text": "It's better to do something than.",
+  "asr": "Next word. It's better to do something then.",
+  "wer": 0.167,
+  "dur": 1.5,
+  "bytes": 7680
+ },
+ {
+  "kind": "w",
+  "key": "telephone",
+  "text": "telephone.",
+  "asr": "Next word, telephone.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "keep-stay-calm",
+  "text": "keep.",
+  "asr": "Next word, keep.",
+  "wer": 0.0,
+  "dur": 0.52,
+  "bytes": 2352
+ },
+ {
+  "kind": "w",
+  "key": "bill",
+  "text": "bill.",
+  "asr": "Next word, bill.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2472
+ },
+ {
+  "kind": "w",
+  "key": "shout-at",
+  "text": "shout at.",
+  "asr": "Next word. Shout at.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "argue-with-sb-over-sth",
+  "text": "argue with somebody over something.",
+  "asr": "Next word, argue with somebody over something.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 9432
+ },
+ {
+  "kind": "w",
+  "key": "send-sb-away",
+  "text": "send somebody away.",
+  "asr": "Next word, send somebody away.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "without-a-word",
+  "text": "without a word.",
+  "asr": "Next word. Without a word.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "asleep",
+  "text": "asleep.",
+  "asr": "Next word, asleep.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "in-hand",
+  "text": "in hand.",
+  "asr": "Next word, in hand.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "turn-out",
+  "text": "turn out.",
+  "asr": "Next word. Turn out.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "weigh-sb-down",
+  "text": "weigh somebody down.",
+  "asr": "Next word, weigh somebody down.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "hopelessly",
+  "text": "hopelessly.",
+  "asr": "Next word, hopelessly.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "stepping-stone",
+  "text": "stepping stone.",
+  "asr": "Next word, stepping stone.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "way-out",
+  "text": "way out.",
+  "asr": "Next word. Way out.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "vanish",
+  "text": "vanish.",
+  "asr": "Next word. Vanish.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "run-a-business",
+  "text": "run a business.",
+  "asr": "Next word, run a business.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "make-a-living",
+  "text": "make a living.",
+  "asr": "Next word, make a living.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "make-a-mistake",
+  "text": "make a mistake.",
+  "asr": "Next word, make a mistake.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "all-over-again",
+  "text": "all over again.",
+  "asr": "Next word, all over again.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "animation",
+  "text": "animation.",
+  "asr": "Next word, animation.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "bring-new-life-to",
+  "text": "bring new life to.",
+  "asr": "Next word, bring new life to.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "injured",
+  "text": "injured.",
+  "asr": "Next word, injured.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "brazil",
+  "text": "Brazil.",
+  "asr": "Next word, Brazil.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "man-made",
+  "text": "man-made.",
+  "asr": "Next word, man-made.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "three-dimensional",
+  "text": "three-dimensional.",
+  "asr": "Next word, three-dimensional.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "canadian",
+  "text": "Canadian.",
+  "asr": "Next word, Canadian.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "printer",
+  "text": "printer.",
+  "asr": "Next word, printer.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "tortoise",
+  "text": "tortoise.",
+  "asr": "Next word, tortoise.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "after-that",
+  "text": "after that.",
+  "asr": "Next word. After that.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "be-attached-to",
+  "text": "be attached to.",
+  "asr": "Next word. Be attached to.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "animal-lover",
+  "text": "animal lover.",
+  "asr": "Next word, animal lover.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "road-trip",
+  "text": "road trip.",
+  "asr": "Next word, road trip.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "tire",
+  "text": "tire.",
+  "asr": "Next word, tire.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "groove",
+  "text": "groove.",
+  "asr": "Next word. Groove.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "pass-over",
+  "text": "pass over.",
+  "asr": "Next word, pass over.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "denmark",
+  "text": "Denmark.",
+  "asr": "Next word, Denmark.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "incoming",
+  "text": "incoming.",
+  "asr": "Next word, incoming.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "hungary",
+  "text": "Hungary.",
+  "asr": "Next word, hungry.",
+  "wer": 1.0,
+  "dur": 0.72,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "in-honor-of",
+  "text": "in honor of.",
+  "asr": "Next word, in honor of.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "lead-singer",
+  "text": "lead singer.",
+  "asr": "Next word, lead singer.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "band",
+  "text": "band.",
+  "asr": "Next word, band.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "pass-away",
+  "text": "pass away.",
+  "asr": "Next word, pass away.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "second",
+  "text": "second.",
+  "asr": "Next word. Second.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "indonesia",
+  "text": "Indonesia.",
+  "asr": "Next word, Indonesia.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "keep-sb-awake",
+  "text": "keep somebody awake.",
+  "asr": "Next word. Keep somebody awake.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "traffic-accident",
+  "text": "traffic accident.",
+  "asr": "Next word, traffic accident.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "what-s-the-matter-with-sb",
+  "text": "What's the matter with somebody?",
+  "asr": "Next word, what's the matter with somebody?",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7392
+ },
+ {
+  "kind": "w",
+  "key": "be-sorry-to-hear-that",
+  "text": "be sorry to hear that.",
+  "asr": "Next word. Be sorry to hear that.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "see-a-doctor",
+  "text": "see a doctor.",
+  "asr": "Next word. See a doctor.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "do-with",
+  "text": "do with.",
+  "asr": "Next word, do with.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "what-s-the-matter-with-you",
+  "text": "What's the matter with you?",
+  "asr": "Next word, what's the matter with you?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "look-terrible",
+  "text": "look terrible.",
+  "asr": "Next word, look terrible.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "cut-one-s-finger",
+  "text": "cut one's finger.",
+  "asr": "Next word, cut one's finger.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "i-m-sorry-to-hear-that",
+  "text": "I'm sorry to hear that.",
+  "asr": "Next word. I'm sorry to hear that.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "put-some-medicine-on",
+  "text": "put some medicine on.",
+  "asr": "Next word, put some medicine on.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "feel-well",
+  "text": "feel well.",
+  "asr": "Next word, feel well.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "leave-sb-alone",
+  "text": "leave somebody alone.",
+  "asr": "Next word, leave somebody alone.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6360
+ },
+ {
+  "kind": "w",
+  "key": "for-one-thing-for-another",
+  "text": "for one thing ..., for another.",
+  "asr": "Next word. For one thing, for another.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7728
+ },
+ {
+  "kind": "w",
+  "key": "plane-ticket",
+  "text": "plane ticket.",
+  "asr": "Next word, plane ticket.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "bring-sb-back",
+  "text": "bring somebody back.",
+  "asr": "Next word, bring somebody back.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "go-out",
+  "text": "go out.",
+  "asr": "Next word. Go out.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "take-a-taxi",
+  "text": "take a taxi.",
+  "asr": "Next word, take a taxi.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "keep-it-a-secret-from-sb",
+  "text": "keep it a secret from somebody.",
+  "asr": "Next word. Keep it a secret from somebody.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 8592
+ },
+ {
+  "kind": "w",
+  "key": "get-off",
+  "text": "get off.",
+  "asr": "Next word, get off.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "couldn-t-help-doing-sth",
+  "text": "couldn't help doing something.",
+  "asr": "Next word, couldn't help doing something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6816
+ },
+ {
+  "kind": "w",
+  "key": "keep-it-a-secret",
+  "text": "keep it a secret.",
+  "asr": "Next word. Keep it a secret.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "first-name",
+  "text": "first name.",
+  "asr": "Next word. First name.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "some-kind-of",
+  "text": "some kind of.",
+  "asr": "Next word, some kind of.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "unanswered",
+  "text": "unanswered.",
+  "asr": "Next word, unanswered.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "count-toward",
+  "text": "count toward.",
+  "asr": "Next word. Count toward.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "be-worth-sth",
+  "text": "be worth something.",
+  "asr": "Next word. Be worth something.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "cleaner",
+  "text": "cleaner.",
+  "asr": "Next word, cleaner.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "introduce-oneself-to-sb",
+  "text": "introduce oneself to somebody.",
+  "asr": "Next word. Introduce oneself to somebody.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 9144
+ },
+ {
+  "kind": "w",
+  "key": "introduce-oneself",
+  "text": "introduce oneself.",
+  "asr": "Next word. Introduce oneself.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6384
+ },
+ {
+  "kind": "w",
+  "key": "forgive",
+  "text": "forgive.",
+  "asr": "Next word. Forgive.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "need-to-do",
+  "text": "need to do.",
+  "asr": "Next word. Need to do.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "the-longest",
+  "text": "the longest.",
+  "asr": "Next word, the longest.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "in-the-world",
+  "text": "in the world.",
+  "asr": "Next word in the world.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "help-sb",
+  "text": "help somebody.",
+  "asr": "Next word, help somebody.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "remain-in-one-s-mind",
+  "text": "remain in one's mind.",
+  "asr": "Next word, remain in one's mind.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "study-pressure",
+  "text": "study pressure.",
+  "asr": "Next word, study pressure.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "anxious",
+  "text": "anxious.",
+  "asr": "Next word, anxious.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "worries",
+  "text": "worries.",
+  "asr": "Next word, worries.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "every-hour",
+  "text": "every hour.",
+  "asr": "Next word, every hour.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "go-to-bed-early",
+  "text": "go to bed early.",
+  "asr": "Next word, go to bed early.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "make-a-study-plan",
+  "text": "make a study plan.",
+  "asr": "Next word, make a study plan.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "enough-sleep",
+  "text": "enough sleep.",
+  "asr": "Next word, enough sleep.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4128
+ },
+ {
+  "kind": "s",
+  "key": "cb700b75",
+  "text": "You never know when accidents will happen.",
+  "asr": "You never know when accidents will happen.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11520
+ },
+ {
+  "kind": "s",
+  "key": "0e9017cd",
+  "text": "It's important to be ready.",
+  "asr": "It's important to be ready.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 7824
+ },
+ {
+  "kind": "s",
+  "key": "4923a101",
+  "text": "Here are some survival skills for you when you are in trouble.",
+  "asr": "Here are some survival skills for you when you are in trouble.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 15264
+ },
+ {
+  "kind": "s",
+  "key": "3a5488fc",
+  "text": "You are bitten by a snake.",
+  "asr": "You are bitten by a snake.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7128
+ },
+ {
+  "kind": "s",
+  "key": "2a9ff6bc",
+  "text": "Call 120 for help right away.",
+  "asr": "Call 120 for help right away.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 12240
+ },
+ {
+  "kind": "s",
+  "key": "9129461b",
+  "text": "Don't try to get the venom out with your mouth.",
+  "asr": "Don't try to get the venom out with your mouth.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "71df2b42",
+  "text": "While waiting for help, wash the bite with water.",
+  "asr": "While waiting for help, wash the bite with water.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "bcbce81c",
+  "text": "Keep the bitten area still and lower than the heart.",
+  "asr": "Keep the bitten area still and lower than the heart.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12552
+ },
+ {
+  "kind": "s",
+  "key": "e72f2e4a",
+  "text": "You are in water with a shark.",
+  "asr": "You are in water with a shark.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "e3e5938e",
+  "text": "When it's attacking you, hit it in the eyes.",
+  "asr": "When it's attacking you, hit it in the eyes.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 10536
+ },
+ {
+  "kind": "s",
+  "key": "c8242a6a",
+  "text": "A shark isn't interested in going after food that hits back, so it will probably swim away.",
+  "asr": "A shark isn't interested in going after food that hits back, so it will probably swim away.",
+  "wer": 0.0,
+  "dur": 5.27,
+  "bytes": 24720
+ },
+ {
+  "kind": "s",
+  "key": "4db5d506",
+  "text": "It's best not to swim alone far from the beach.",
+  "asr": "It's best not to swim alone far from the beach.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "c0fb94b0",
+  "text": "You are face to face with a bear.",
+  "asr": "You are face to face with a bear.",
+  "wer": 0.0,
+  "dur": 1.76,
+  "bytes": 9096
+ },
+ {
+  "kind": "s",
+  "key": "e58c8f5c",
+  "text": "Don't run away.",
+  "asr": "Don't run away.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5088
+ },
+ {
+  "kind": "s",
+  "key": "195c993d",
+  "text": "The bear will go after you.",
+  "asr": "The bear will go after you.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6864
+ },
+ {
+  "kind": "s",
+  "key": "fbd7b1fc",
+  "text": "Lie down and play dead.",
+  "asr": "Lie down and play dead.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 6984
+ },
+ {
+  "kind": "s",
+  "key": "09c01ebd",
+  "text": "The bear might come over and check you.",
+  "asr": "the bear might come over and check you.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8376
+ },
+ {
+  "kind": "s",
+  "key": "d14b9d7f",
+  "text": "Keep calm.",
+  "asr": "Keep calm.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 3912
+ },
+ {
+  "kind": "s",
+  "key": "45ba3af6",
+  "text": "With any luck, it will lose interest and leave.",
+  "asr": "With any luck, it will lose interest and leave.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "828a399d",
+  "text": "Your car is going down in the water.",
+  "asr": "Your car is going down in the water.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "a1e6f1c3",
+  "text": "First, open the windows.",
+  "asr": "First, open the windows.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8376
+ },
+ {
+  "kind": "s",
+  "key": "b27ccfbf",
+  "text": "Then open the doors and get out of the car quickly.",
+  "asr": "Then open the doors and get out of the car quickly.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 13104
+ },
+ {
+  "kind": "s",
+  "key": "63f58d4f",
+  "text": "If you can't open the windows, try to break them.",
+  "asr": "If you can't open the windows, try to break them.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "cbf717c7",
+  "text": "Stay calm.",
+  "asr": "Stay calm.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4128
+ },
+ {
+  "kind": "s",
+  "key": "1358ddf3",
+  "text": "You are in a storm.",
+  "asr": "You are in a storm.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5904
+ },
+ {
+  "kind": "s",
+  "key": "d65e55a1",
+  "text": "Don't stay in high places or open ground.",
+  "asr": "Don't stay in high places or open ground.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 11976
+ },
+ {
+  "kind": "s",
+  "key": "012e8c0e",
+  "text": "Don't stand under a tree.",
+  "asr": "Don't stand under a tree.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 6888
+ },
+ {
+  "kind": "s",
+  "key": "c99f5342",
+  "text": "It's better to stand inside a large building than a small one.",
+  "asr": "It's better to stand inside a large building than a small one.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16368
+ },
+ {
+  "kind": "s",
+  "key": "0af7e1de",
+  "text": "Don't pick up a telephone.",
+  "asr": "Don't pick up a telephone.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7152
+ },
+ {
+  "kind": "s",
+  "key": "2b3b5d36",
+  "text": "A father worked hard to pay for his family's needs.",
+  "asr": "A father worked hard to pay for his family's needs.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "d31cd0ed",
+  "text": "The pressure of working, paying bills and hosting visiting friends made him feel like he was carrying a heavy bag on his back.",
+  "asr": "The pressure of working, paying bills, and hosting visiting friends made him feel like he was carrying a heavy bag on his back.",
+  "wer": 0.0,
+  "dur": 7.3,
+  "bytes": 33864
+ },
+ {
+  "kind": "s",
+  "key": "f9f0830f",
+  "text": "Over time, he became angry easily, shouting at his son and arguing with his wife over small things.",
+  "asr": "Over time, he became angry easily, shouting at his son and arguing with his wife over small things.",
+  "wer": 0.0,
+  "dur": 6.22,
+  "bytes": 29160
+ },
+ {
+  "kind": "s",
+  "key": "f802df83",
+  "text": "One evening, the son came up to him with a notebook, \"Dad, can you help me with my schoolwork?\"",
+  "asr": "One evening, the son came up to him with a notebook. Dad, can you help me with my schoolwork?",
+  "wer": 0.0,
+  "dur": 5.28,
+  "bytes": 23496
+ },
+ {
+  "kind": "s",
+  "key": "5c8253ee",
+  "text": "Already stressed, the father sent the boy away.",
+  "asr": "Already stressed, the father sent the boy away.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12696
+ },
+ {
+  "kind": "s",
+  "key": "798982ad",
+  "text": "Without a word, his son left.",
+  "asr": "Without a word, his son left.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9096
+ },
+ {
+  "kind": "s",
+  "key": "96bd2e94",
+  "text": "Later, when the father felt a little better, he went to the child's room, finding the boy asleep with homework in hand.",
+  "asr": "Later, when the father felt a little better, he went to the child's room, finding the boy asleep with homework in hand.",
+  "wer": 0.0,
+  "dur": 6.35,
+  "bytes": 30192
+ },
+ {
+  "kind": "s",
+  "key": "b5c6a407",
+  "text": "He carefully took the notebook and put it down.",
+  "asr": "He carefully took the notebook and put it down.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "d05fb337",
+  "text": "His eyes fell on the notebook:.",
+  "asr": "His eyes fell on the notebook.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "d0311b5d",
+  "text": "Things that don't seem good at first will turn out to be good later.",
+  "asr": "Things that don't seem good at first will turn out to be good later.",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "1ff576c8",
+  "text": "I'm thankful for exams because after them, we get summer holidays.",
+  "asr": "I'm thankful for exams because after them, we get summer holidays.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 19176
+ },
+ {
+  "kind": "s",
+  "key": "b4e0d0b1",
+  "text": "I'm thankful for medicine because it helps me get better.",
+  "asr": "I'm thankful for medicine because it helps me get better.",
+  "wer": 0.0,
+  "dur": 3.15,
+  "bytes": 15312
+ },
+ {
+  "kind": "s",
+  "key": "d3a4203f",
+  "text": "I'm thankful for my dad.",
+  "asr": "I'm thankful for my dad.",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 7656
+ },
+ {
+  "kind": "s",
+  "key": "ee33ad56",
+  "text": "He makes me sad sometimes, but he hugs me and plays with me often.",
+  "asr": "He makes me sad sometimes, but he hugs me and plays with me often.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 19896
+ },
+ {
+  "kind": "s",
+  "key": "a68b8e4b",
+  "text": "Tears filled the father's eyes.",
+  "asr": "Tears filled the father's eyes.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 9624
+ },
+ {
+  "kind": "s",
+  "key": "6157e2f6",
+  "text": "For the first time, he saw his life differently:.",
+  "asr": "For the first time, he saw his life differently.",
+  "wer": 0.0,
+  "dur": 2.7,
+  "bytes": 13056
+ },
+ {
+  "kind": "s",
+  "key": "9b2d51e4",
+  "text": "\"Paying bills means we have a house.",
+  "asr": "Paying bills means we have a house.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 9552
+ },
+ {
+  "kind": "s",
+  "key": "aaf100bf",
+  "text": "Friends visiting means we are not alone.",
+  "asr": "Friends visiting means we are not alone.",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 12048
+ },
+ {
+  "kind": "s",
+  "key": "0fba6806",
+  "text": "Working hard means I can live better.\"",
+  "asr": "Working hard means I can live better.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10704
+ },
+ {
+  "kind": "s",
+  "key": "f7fac673",
+  "text": "He kissed his son and said softly, \"Sorry.\"",
+  "asr": "He kissed his son and said softly, sorry.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "c7b53480",
+  "text": "The moonlight went through the window, covering them in a gentle glow.",
+  "asr": "The moonlight went through the window, covering them in a gentle glow.",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 16944
+ },
+ {
+  "kind": "s",
+  "key": "c0bd7e51",
+  "text": "The problems we face in life will continue to weigh us down when we see them hopelessly.",
+  "asr": "The problems we face in life will continue to weigh us down when we see them hopelessly.",
+  "wer": 0.0,
+  "dur": 5.09,
+  "bytes": 23928
+ },
+ {
+  "kind": "s",
+  "key": "cca26482",
+  "text": "But a hopeful mind will turn them into stepping stones, and we can always find ways out.",
+  "asr": "But a hopeful mind will turn them into stepping stones, and we can always find ways out.",
+  "wer": 0.0,
+  "dur": 4.89,
+  "bytes": 23280
+ },
+ {
+  "kind": "s",
+  "key": "0e6bdee1",
+  "text": "Dough figurine making is a traditional Chinese art.",
+  "asr": "Dou Figurine Making is a traditional Chinese art.",
+  "wer": 0.125,
+  "dur": 3.31,
+  "bytes": 15408
+ },
+ {
+  "kind": "s",
+  "key": "9127650b",
+  "text": "It has a history of about 2,000 years in China.",
+  "asr": "It has a history of about 2,000 years in China.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "b5ed4803",
+  "text": "Though some people said it might vanish, dough figurine makers are still working very hard to stop it from dying.",
+  "asr": "though some people said it might vanish. Doe figurine makers are still working very hard to stop it from dying.",
+  "wer": 0.05,
+  "dur": 6.5,
+  "bytes": 30168
+ },
+ {
+  "kind": "s",
+  "key": "b10f10b4",
+  "text": "Peng Xiaoping is a great dough figurine making artist.",
+  "asr": "Peng Xiaoping is a great doe figurine making artist.",
+  "wer": 0.111,
+  "dur": 3.41,
+  "bytes": 16128
+ },
+ {
+  "kind": "s",
+  "key": "88fdcce9",
+  "text": "He also teaches students about traditional art.",
+  "asr": "He also teaches students about traditional art.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13464
+ },
+ {
+  "kind": "s",
+  "key": "d0b6ce2e",
+  "text": "\"I pass on not only the skills, but also the experience of running a business.\" he said.",
+  "asr": "I pass on not only the skills, but also the experience of running a business,\" he said.",
+  "wer": 0.0,
+  "dur": 5.45,
+  "bytes": 25248
+ },
+ {
+  "kind": "s",
+  "key": "69f9c536",
+  "text": "\"If I only teach them how to make the figurines, my students won't be able to make a living from it, and it will not be possible to pass on the traditional art to more people.\"",
+  "asr": "If I only teach them how to make the figurines, my students won't be able to make a living from it, and it will not be possible to pass on the traditional art to more people.",
+  "wer": 0.0,
+  "dur": 9.43,
+  "bytes": 43872
+ },
+ {
+  "kind": "s",
+  "key": "8c31aeac",
+  "text": "Many young people are interested in this traditional art, but they're facing many difficulties.",
+  "asr": "Many young people are interested in this traditional art, but they're facing many difficulties.",
+  "wer": 0.0,
+  "dur": 5.22,
+  "bytes": 25080
+ },
+ {
+  "kind": "s",
+  "key": "a3519b92",
+  "text": "There are few professional classes teaching students about this art.",
+  "asr": "There are few professional classes teaching students about this art.",
+  "wer": 0.0,
+  "dur": 3.61,
+  "bytes": 17424
+ },
+ {
+  "kind": "s",
+  "key": "35360fbb",
+  "text": "Also, because of the materials, if dough figurine makers make any mistake, they have to do it all over again.",
+  "asr": "Also, because of the materials, if dough figurine makers make any mistake, they have to do it all over again.",
+  "wer": 0.0,
+  "dur": 6.75,
+  "bytes": 31512
+ },
+ {
+  "kind": "s",
+  "key": "267a5064",
+  "text": "Peng believes he can teach young people in a new way.",
+  "asr": "Peng believes he can teach young people in a new way.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 13272
+ },
+ {
+  "kind": "s",
+  "key": "4ddc0c25",
+  "text": "\"One of my friends is studying animation design at university, so I'm thinking about bringing animation and dough figurines together.",
+  "asr": "One of my friends is studying animation design at university, so I'm thinking about bringing animation and dough figurines together.",
+  "wer": 0.0,
+  "dur": 8.14,
+  "bytes": 39000
+ },
+ {
+  "kind": "s",
+  "key": "130812a1",
+  "text": "Making dough figurine cartoons would be an exciting way to pass on the art to young people.\" he said.",
+  "asr": "Making dough figurine cartoons would be an exciting way to pass on the art to young people,\" he said.",
+  "wer": 0.0,
+  "dur": 6.19,
+  "bytes": 28248
+ },
+ {
+  "kind": "s",
+  "key": "78b616d7",
+  "text": "We are excited about the future of traditional art as dough figurine makers in China continue to look for ways to bring new life to their practice.",
+  "asr": "We are excited about the future of traditional art as dough figurine makers in China continue to look for ways to bring new life to their practice.",
+  "wer": 0.0,
+  "dur": 8.64,
+  "bytes": 41304
+ },
+ {
+  "kind": "s",
+  "key": "e10fc6f3",
+  "text": "Sometimes animals are so badly injured that common medicine cannot help them.",
+  "asr": "Sometimes animals are so badly injured that common medicine cannot help them",
+  "wer": 0.0,
+  "dur": 4.89,
+  "bytes": 23568
+ },
+ {
+  "kind": "s",
+  "key": "ab1b8c2a",
+  "text": "However, animal lovers can still come to save them.",
+  "asr": "However, animal lovers can still come to save them.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 14328
+ },
+ {
+  "kind": "s",
+  "key": "29d2bbf6",
+  "text": "In Brazil, a group of them use their knowledge of medicine and computer technology to create man-made body parts for those injured animals.",
+  "asr": "In Brazil, a group of them use their knowledge of medicine and computer technology to create man-made body parts for those injured animals.",
+  "wer": 0.0,
+  "dur": 8.69,
+  "bytes": 39504
+ },
+ {
+  "kind": "s",
+  "key": "abf819d0",
+  "text": "The technology is called three-dimensional (3D) printing, which can create all kinds of objects from a cup to a toy truck.",
+  "asr": "The technology is called three-dimensional 3D printing, which can create all kinds of objects from a cup to a toy truck.",
+  "wer": 0.0,
+  "dur": 7.59,
+  "bytes": 34416
+ },
+ {
+  "kind": "s",
+  "key": "75d061dd",
+  "text": "It takes a lot of plastic.",
+  "asr": "It takes a lot of plastic.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8040
+ },
+ {
+  "kind": "s",
+  "key": "11d53ffe",
+  "text": "Now, a Canadian company has solved this problem.",
+  "asr": "Now, a Canadian company has solved this problem.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "490018d2",
+  "text": "It has invented the ProtoCycler, which can turn waste plastic, such as bottles, into plastic that can be used in a 3D printer.",
+  "asr": "It has invented the Protocycler, which can turn waste plastic, such as bottles, into plastic that can be used in a 3D printer.",
+  "wer": 0.0,
+  "dur": 8.35,
+  "bytes": 38736
+ },
+ {
+  "kind": "s",
+  "key": "6542666e",
+  "text": "Last year, the Brazil team used 3D printing to help a poor tortoise, Freddy.",
+  "asr": "Last year, the Brazil team used 3D printing to help a poor tortoise, Freddy.",
+  "wer": 0.0,
+  "dur": 4.68,
+  "bytes": 22248
+ },
+ {
+  "kind": "s",
+  "key": "b4da9c3e",
+  "text": "A forest fire had burned 85% of her shell, the hardest part of her back.",
+  "asr": "A forest fire had burned 85% of her shell, the hardest part of her back.",
+  "wer": 0.0,
+  "dur": 5.01,
+  "bytes": 23256
+ },
+ {
+  "kind": "s",
+  "key": "63b9e98f",
+  "text": "In other words, her shell was nearly gone.",
+  "asr": "In other words, her shell was nearly gone.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "9300c809",
+  "text": "The whole team worked together to give her another chance at life.",
+  "asr": "The whole team worked together to give her another chance at life.",
+  "wer": 0.0,
+  "dur": 3.65,
+  "bytes": 17136
+ },
+ {
+  "kind": "s",
+  "key": "acc5d841",
+  "text": "First, they took photos of Freddy and of a healthy tortoise with a complete shell.",
+  "asr": "First, they took photos of Freddy and of a healthy tortoise with a complete shell.",
+  "wer": 0.0,
+  "dur": 4.56,
+  "bytes": 21648
+ },
+ {
+  "kind": "s",
+  "key": "17e7cf0f",
+  "text": "Then, they used a computer program to design a new shell that would fit her exactly.",
+  "asr": "Then, they used a computer program to design a new shell that would fit her exactly.",
+  "wer": 0.0,
+  "dur": 5.3,
+  "bytes": 23376
+ },
+ {
+  "kind": "s",
+  "key": "09ddf01a",
+  "text": "A 3D printer created the new plastic shell.",
+  "asr": "A 3D printer created the new plastic shell.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13344
+ },
+ {
+  "kind": "s",
+  "key": "c4497608",
+  "text": "After that, the finished shell was attached to Freddy's body.",
+  "asr": "After that, the finished shell was attached to Freddie's body.",
+  "wer": 0.1,
+  "dur": 3.16,
+  "bytes": 15768
+ },
+ {
+  "kind": "s",
+  "key": "fe448749",
+  "text": "The new shell fit well, but the white plastic did not have a natural look.",
+  "asr": "The new shell fit well, but the white plastic did not have a natural look.",
+  "wer": 0.0,
+  "dur": 4.15,
+  "bytes": 19008
+ },
+ {
+  "kind": "s",
+  "key": "fedd7c8b",
+  "text": "Later, an artist painted the shell so that it looked like a real one.",
+  "asr": "Later, an artist painted the shell so that it looked like a real one.",
+  "wer": 0.0,
+  "dur": 3.89,
+  "bytes": 18072
+ },
+ {
+  "kind": "s",
+  "key": "273f5f86",
+  "text": "The results were very fantastic.",
+  "asr": "The results were very fantastic.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9888
+ },
+ {
+  "kind": "s",
+  "key": "2ba0288e",
+  "text": "Freddy now lives with the people who helped save her life.",
+  "asr": "Freddie Now lives with the people who helped save her life.",
+  "wer": 0.091,
+  "dur": 2.92,
+  "bytes": 14064
+ },
+ {
+  "kind": "s",
+  "key": "bde18899",
+  "text": "Many people love to listen to music while driving.",
+  "asr": "Many people love to listen to music while driving.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14616
+ },
+ {
+  "kind": "s",
+  "key": "20e0061d",
+  "text": "Thanks to the musical roads around the world, drivers now don't need to turn the radio on.",
+  "asr": "Thanks to the musical roads around the world, drivers now don't need to turn the radio on.",
+  "wer": 0.0,
+  "dur": 5.08,
+  "bytes": 24936
+ },
+ {
+  "kind": "s",
+  "key": "a02604a4",
+  "text": "However, they can enjoy music while taking road trips.",
+  "asr": "However, they can enjoy music while taking road trips.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "453a1304",
+  "text": "A musical road can create music when a car's tires go over grooves on the road.",
+  "asr": "A musical road can create music when a car's tires go over grooves on the road.",
+  "wer": 0.0,
+  "dur": 4.8,
+  "bytes": 23160
+ },
+ {
+  "kind": "s",
+  "key": "7dde876a",
+  "text": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+  "asr": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 22848
+ },
+ {
+  "kind": "s",
+  "key": "dd0dbc21",
+  "text": "Signs often tell drivers the right speed.",
+  "asr": "Signs often tell drivers the right speed.",
+  "wer": 0.0,
+  "dur": 2.46,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "72fae4cc",
+  "text": "The first musical road appeared in Gylling, Denmark, in 1995.",
+  "asr": "The first musical road appeared in Gilling, Denmark, in 1995.",
+  "wer": 0.083,
+  "dur": 4.66,
+  "bytes": 21648
+ },
+ {
+  "kind": "s",
+  "key": "067e6938",
+  "text": "Since the mid-1990, musical roads have appeared in many different countries.",
+  "asr": "Since the mid-1990s, musical roads have appeared in many different countries.",
+  "wer": 0.077,
+  "dur": 4.73,
+  "bytes": 21888
+ },
+ {
+  "kind": "s",
+  "key": "95fbe3aa",
+  "text": "For example, there are many musical roads in China.",
+  "asr": "For example, there are many musical roads in China.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14592
+ },
+ {
+  "kind": "s",
+  "key": "5f3bc04f",
+  "text": "To remind drivers of the incoming music, people mark all the roads with colored musical notes.",
+  "asr": "To remind drivers of the incoming music, people mark all the roads with colored musical notes.",
+  "wer": 0.0,
+  "dur": 5.81,
+  "bytes": 27024
+ },
+ {
+  "kind": "s",
+  "key": "6d4f9b51",
+  "text": "Drivers can decide whether to go over the grooves or not because they are set on the side of the road.",
+  "asr": "Drivers can decide whether to go over the grooves or not because they are set on the side of the road.",
+  "wer": 0.0,
+  "dur": 5.86,
+  "bytes": 27624
+ },
+ {
+  "kind": "s",
+  "key": "7e163ccf",
+  "text": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers, Laszlo Bodi.",
+  "asr": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers, Laszlo Badi.",
+  "wer": 0.05,
+  "dur": 7.25,
+  "bytes": 34176
+ },
+ {
+  "kind": "s",
+  "key": "ca2cd3f2",
+  "text": "Bodi was the lead singer for the band.",
+  "asr": "Bodhi was the lead singer for the band.",
+  "wer": 0.125,
+  "dur": 2.26,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "59586d21",
+  "text": "Formed in 1990, the group is still active today.",
+  "asr": "Formed in 1990, the group is still active today.",
+  "wer": 0.0,
+  "dur": 3.31,
+  "bytes": 15936
+ },
+ {
+  "kind": "s",
+  "key": "1307ce3d",
+  "text": "Sadly, Bodi passed away in 2013.",
+  "asr": "Sadly, body passed away in 2013.",
+  "wer": 0.143,
+  "dur": 2.71,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "95335021",
+  "text": "But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".",
+  "asr": "But people still remember him, as there's a road where drivers can hear 30 seconds of the song, Road 67.",
+  "wer": 0.0,
+  "dur": 6.7,
+  "bytes": 31440
+ },
+ {
+  "kind": "s",
+  "key": "8b321695",
+  "text": "Musical roads also help ensure the safety of drivers.",
+  "asr": "Musical roads also help ensure the safety of drivers.",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 16896
+ },
+ {
+  "kind": "s",
+  "key": "9fdae6dc",
+  "text": "In Indonesia, a road plays the first six notes of \"Happy Birthday\".",
+  "asr": "In Indonesia, a road plays the first six notes of Happy Birthday.",
+  "wer": 0.0,
+  "dur": 4.12,
+  "bytes": 19848
+ },
+ {
+  "kind": "s",
+  "key": "97402096",
+  "text": "The fifth note is a little out of tune, though.",
+  "asr": "The fifth note is a little out of tune, though.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11640
+ },
+ {
+  "kind": "s",
+  "key": "17af78e9",
+  "text": "This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents.",
+  "asr": "This mistake keeps drivers awake, and it has reduced the number of traffic accidents.",
+  "wer": 0.0,
+  "dur": 5.18,
+  "bytes": 24000
+ },
+ {
+  "kind": "s",
+  "key": "f0965383",
+  "text": "Such is the role of music and musical roads.",
+  "asr": "such is the role of music and musical roads.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "3ac7a0f2",
+  "text": "Rachel: Hi, Peter! You look terrible! What's the matter with you?",
+  "asr": "Rachel. Hi Peter. You look terrible. What's the matter with you?",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16488
+ },
+ {
+  "kind": "s",
+  "key": "a9238ea8",
+  "text": "Peter: Hi, Rachel! I cut my finger yesterday.",
+  "asr": "Peter, hi Rachel. I cut my finger yesterday.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 13872
+ },
+ {
+  "kind": "s",
+  "key": "a78f9dd6",
+  "text": "Rachel: I am sorry to hear that. You should be more careful.",
+  "asr": "Rachel, I am sorry to hear that. You should be more careful.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 15984
+ },
+ {
+  "kind": "s",
+  "key": "a3462cde",
+  "text": "Peter: That's true.",
+  "asr": "Peter, that's true.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6432
+ },
+ {
+  "kind": "s",
+  "key": "78a5a0da",
+  "text": "Rachel: Did you see a doctor?",
+  "asr": "Rachel, did you see a doctor?",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "196e259c",
+  "text": "Peter: Yes, I did. My father drove me to see the doctor.",
+  "asr": "Peter, yes, I did. My father drove me to see the doctor.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 16776
+ },
+ {
+  "kind": "s",
+  "key": "927a09fc",
+  "text": "Rachel: What did the doctor do with the cut?",
+  "asr": "Rachel, what did the doctor do with the cut?",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "66cead37",
+  "text": "Peter: He washed the cut and put some medicine on it.",
+  "asr": "Peter, he washed the cut and put some medicine on it.",
+  "wer": 0.0,
+  "dur": 2.78,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "723670df",
+  "text": "Rachel: Don't touch the water and you will be better soon.",
+  "asr": "Rachel, don't touch the water, and you will be better soon.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14616
+ },
+ {
+  "kind": "s",
+  "key": "16e139c1",
+  "text": "Peter: OK, I will. Thank you.",
+  "asr": "Peter, okay, I will. Thank you.",
+  "wer": 0.167,
+  "dur": 1.93,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "61aa46ed",
+  "text": "Rachel: You're welcome.",
+  "asr": "Rachel you're welcome",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7248
+ },
+ {
+  "kind": "s",
+  "key": "52ef85bf",
+  "text": "Li Qiushuang's parents went to work in Fujian over 20 years ago.",
+  "asr": "Li Kie-shuang's parents went to work in Fujian over 20 years ago.",
+  "wer": 0.167,
+  "dur": 4.35,
+  "bytes": 20352
+ },
+ {
+  "kind": "s",
+  "key": "0094b6b5",
+  "text": "Every year before the Spring Festival, they would go back to Chongqing together.",
+  "asr": "Every year before the Spring Festival, they would go back to Chongqing together.",
+  "wer": 0.0,
+  "dur": 4.24,
+  "bytes": 20016
+ },
+ {
+  "kind": "s",
+  "key": "fddd5f53",
+  "text": "This year, however, Li's grandma wasn't feeling well.",
+  "asr": "This year, however, Lee's grandma wasn't feeling well.",
+  "wer": 0.125,
+  "dur": 3.18,
+  "bytes": 14184
+ },
+ {
+  "kind": "s",
+  "key": "0d6c1464",
+  "text": "Li's father went home early to look after her, leaving Li's mother alone in Fujian.",
+  "asr": "Lee's father went home early to look after her, leaving Lee's mother alone in Fujian.",
+  "wer": 0.133,
+  "dur": 4.9,
+  "bytes": 23352
+ },
+ {
+  "kind": "s",
+  "key": "92cb1338",
+  "text": "In a video call, Li's mother said she wouldn't come home for the holiday.",
+  "asr": "In a video call, Lee's mother said she wouldn't come home for the holiday.",
+  "wer": 0.071,
+  "dur": 3.82,
+  "bytes": 18144
+ },
+ {
+  "kind": "s",
+  "key": "7bb917ec",
+  "text": "For one thing, she wanted to make more money; and for another, it was difficult for her to go back to Chongqing by herself.",
+  "asr": "For one thing, she wanted to make more money, and for another, it was difficult for her to go back to Chongqing by herself.",
+  "wer": 0.0,
+  "dur": 6.82,
+  "bytes": 31368
+ },
+ {
+  "kind": "s",
+  "key": "614233af",
+  "text": "After hearing her mother's words, Li bought a plane ticket to Fujian.",
+  "asr": "After hearing her mother's words, Lee bought a plane ticket to Fujian.",
+  "wer": 0.083,
+  "dur": 3.9,
+  "bytes": 18168
+ },
+ {
+  "kind": "s",
+  "key": "18c0485e",
+  "text": "She planned to bring her mother back home.",
+  "asr": "She planned to bring her mother back home.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "1d7799f4",
+  "text": "\"My mother hardly ever goes out.",
+  "asr": "My mother hardly ever goes out.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9384
+ },
+ {
+  "kind": "s",
+  "key": "fdcf7ef9",
+  "text": "She doesn't even know how to take a taxi or a bus.",
+  "asr": "She doesn't even know how to take a taxi or a bus.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 13584
+ },
+ {
+  "kind": "s",
+  "key": "dd5dd0d3",
+  "text": "As her daughter, how could I let her spend the Spring Festival alone in another place?",
+  "asr": "As her daughter, how could I let her spend the spring festival alone in another place?",
+  "wer": 0.0,
+  "dur": 4.59,
+  "bytes": 22776
+ },
+ {
+  "kind": "s",
+  "key": "6ef82732",
+  "text": "How sad she would be!\" Li said.",
+  "asr": "How sad she would be, Lee said.",
+  "wer": 0.143,
+  "dur": 1.9,
+  "bytes": 8544
+ },
+ {
+  "kind": "s",
+  "key": "4e393fc2",
+  "text": "Li kept it a secret from her mother, hoping to surprise her.",
+  "asr": "Lee kept it a secret from her mother, hoping to surprise her.",
+  "wer": 0.083,
+  "dur": 3.39,
+  "bytes": 15552
+ },
+ {
+  "kind": "s",
+  "key": "2de8d0c9",
+  "text": "On the evening of February 9, 2026, Li got off the plane and went to her mother's home in Fujian.",
+  "asr": "On the evening of February 9, 2026, Lee got off the plane and went to her mother's home in Fujian.",
+  "wer": 0.045,
+  "dur": 6.72,
+  "bytes": 31608
+ },
+ {
+  "kind": "s",
+  "key": "5b02ea3b",
+  "text": "Standing quietly outside, Li made a video call and she found her mother was eating dinner.",
+  "asr": "Standing quietly outside, Lee made a video call and she found her mother was eating dinner.",
+  "wer": 0.062,
+  "dur": 5.23,
+  "bytes": 24408
+ },
+ {
+  "kind": "s",
+  "key": "67cb4344",
+  "text": "After hanging up the phone, she knocked on the door.",
+  "asr": "After hanging up the phone, she knocked on the door.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 13008
+ },
+ {
+  "kind": "s",
+  "key": "2302aba6",
+  "text": "When her mother opened the door, she first looked surprised and then couldn't help laughing.",
+  "asr": "When her mother opened the door, she first looked surprised and then couldn't help laughing.",
+  "wer": 0.0,
+  "dur": 4.59,
+  "bytes": 21552
+ },
+ {
+  "kind": "s",
+  "key": "6ff53610",
+  "text": "A teacher gave his students a test.",
+  "asr": "A teacher gave his students a test.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "5d0d9510",
+  "text": "Most of the students finished all the questions without much effort until they all read the last one.",
+  "asr": "Most of the students finished all the questions without much effort until they all read the last one.",
+  "wer": 0.0,
+  "dur": 5.79,
+  "bytes": 27528
+ },
+ {
+  "kind": "s",
+  "key": "e4c61611",
+  "text": "It was \"What is the first name of the woman who cleans the school?\"",
+  "asr": "It was, what is the first name of the woman who cleans the school?",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 17016
+ },
+ {
+  "kind": "s",
+  "key": "c2e06a6f",
+  "text": "All of the students thought that was some kind of joke.",
+  "asr": "All of the students thought that was some kind of joke.",
+  "wer": 0.0,
+  "dur": 2.7,
+  "bytes": 12744
+ },
+ {
+  "kind": "s",
+  "key": "a502a395",
+  "text": "They had all seen the cleaning woman many times during each day at school, but no one knew her name.",
+  "asr": "They had all seen the cleaning woman many times during each day at school, but no one knew her name.",
+  "wer": 0.0,
+  "dur": 5.29,
+  "bytes": 23952
+ },
+ {
+  "kind": "s",
+  "key": "419c29f3",
+  "text": "So all the students handed in the test papers, leaving the last question unanswered.",
+  "asr": "So all the students handed in the test papers, leaving the last question unanswered.",
+  "wer": 0.0,
+  "dur": 4.89,
+  "bytes": 23784
+ },
+ {
+  "kind": "s",
+  "key": "247d6ebe",
+  "text": "Just before the class ended, one of the students asked quietly if the last question would count toward the results of the test.",
+  "asr": "Just before the class ended, one of the students asked quietly if the last question would count toward the results of the test. Thanks for watching!",
+  "wer": 0.13,
+  "dur": 7.04,
+  "bytes": 33192
+ },
+ {
+  "kind": "s",
+  "key": "8a1bc425",
+  "text": "\"Of course\", said the teacher.",
+  "asr": "Of course, said the teacher.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "9c7dccd5",
+  "text": "Just a few seconds later, the teacher went on, \"In our lives, you meet many people every day and they are important, so they each are worth your attention and care, even if all you do is smile and say Hello\".",
+  "asr": "Just a few seconds later, the teacher went on. In our lives, you meet many people every day and they are important, so they each are worth your attention and care, even if all you do is smile and say hello.",
+  "wer": 0.0,
+  "dur": 12.49,
+  "bytes": 56568
+ },
+ {
+  "kind": "s",
+  "key": "cf1b70eb",
+  "text": "All the students realized its importance.",
+  "asr": "All the students realized its importance.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11712
+ },
+ {
+  "kind": "s",
+  "key": "40fc449f",
+  "text": "Over the following days, each of the students tried to find out the name of the cleaner.",
+  "asr": "Over the following days, each of the students tried to find out the name of the cleaner.",
+  "wer": 0.0,
+  "dur": 4.36,
+  "bytes": 20880
+ },
+ {
+  "kind": "s",
+  "key": "0593d5a7",
+  "text": "They all learned that cleaner's name was Dorothy.",
+  "asr": "They all learned that Cleaner's name was Dorothy.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "b6c96ea6",
+  "text": "Everyone introduced themselves to the cleaner carefully.",
+  "asr": "Everyone introduced themselves to the cleaner carefully.",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "e8807090",
+  "text": "And they will never forget the lesson that their teacher gave them.",
+  "asr": "and they will never forget the lesson that their teacher gave them.",
+  "wer": 0.0,
+  "dur": 3.4,
+  "bytes": 16272
+ },
+ {
+  "kind": "s",
+  "key": "08b11a9f",
+  "text": "Dear Mike.",
+  "asr": "Dear Mike",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4200
+ },
+ {
+  "kind": "s",
+  "key": "83d8abeb",
+  "text": "I'm sorry to hear that study pressure makes you anxious and tired.",
+  "asr": "I'm sorry to hear that study pressure makes you anxious and tired.",
+  "wer": 0.0,
+  "dur": 3.74,
+  "bytes": 18264
+ },
+ {
+  "kind": "s",
+  "key": "0f085c26",
+  "text": "Don't worry.",
+  "asr": "Don't worry.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4056
+ },
+ {
+  "kind": "s",
+  "key": "0ae17d9b",
+  "text": "Let me tell you how I relax.",
+  "asr": "Let me tell you how I relax.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8520
+ },
+ {
+  "kind": "s",
+  "key": "34a50a60",
+  "text": "When I feel stressed, I usually go jogging after school.",
+  "asr": "When I feel stressed, I usually go jogging after school.",
+  "wer": 0.0,
+  "dur": 3.26,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "e00f836a",
+  "text": "I also share my worries with my parents, and they always cheer me up.",
+  "asr": "I also share my worries with my parents, and they always cheer me up.",
+  "wer": 0.0,
+  "dur": 3.9,
+  "bytes": 18168
+ },
+ {
+  "kind": "s",
+  "key": "5c2668e3",
+  "text": "Here is my advice.",
+  "asr": "Here is my advice.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6840
+ },
+ {
+  "kind": "s",
+  "key": "34eb1464",
+  "text": "First, why not play basketball with your friends again?",
+  "asr": "First, why not play basketball with your friends again?",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "1a662c93",
+  "text": "You used to love it, and it may make you happy again.",
+  "asr": "You used to love it, and it may make you happy again.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13584
+ },
+ {
+  "kind": "s",
+  "key": "40d68129",
+  "text": "Second, make a study plan and take a short break every hour.",
+  "asr": "Second, make a study plan and take a short break every hour.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "b17230db",
+  "text": "Finally, go to bed early, because enough sleep gives you energy.",
+  "asr": "Finally, go to bed early, because enough sleep gives you energy.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 17544
+ },
+ {
+  "kind": "s",
+  "key": "7308718d",
+  "text": "I believe you'll feel better soon.",
+  "asr": "I believe you'll feel better soon.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "32b936d6",
+  "text": "Looking forward to your reply!",
+  "asr": "Looking forward to your reply.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
