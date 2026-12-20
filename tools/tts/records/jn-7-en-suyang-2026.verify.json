@@ -1,0 +1,1883 @@
+[
+ {
+  "kind": "w",
+  "key": "international-day-of-families",
+  "text": "International Day of Families.",
+  "asr": "Next word, International Day of Families.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8928
+ },
+ {
+  "kind": "w",
+  "key": "lunch",
+  "text": "lunch.",
+  "asr": "Next word, lunch.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "for-each-one",
+  "text": "for each one.",
+  "asr": "Next word, for each one.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "magic-show",
+  "text": "magic show.",
+  "asr": "Next word, magic show.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "face-painting",
+  "text": "face painting.",
+  "asr": "Next word, face painting.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "wednesday",
+  "text": "Wednesday.",
+  "asr": "Next word. Wednesday.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "street",
+  "text": "street.",
+  "asr": "Next word, street.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "bank-account",
+  "text": "bank account.",
+  "asr": "Next word, bank account.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "wait-until",
+  "text": "wait until.",
+  "asr": "Next word. Wait until.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "zoo",
+  "text": "zoo.",
+  "asr": "Next word, zoo.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2616
+ },
+ {
+  "kind": "w",
+  "key": "south-china-tiger",
+  "text": "South China Tiger.",
+  "asr": "Next word, South China tiger.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "long-ago",
+  "text": "long ago.",
+  "asr": "Next word, long ago.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "fur",
+  "text": "fur.",
+  "asr": "Next word, fur.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "stripe",
+  "text": "stripe.",
+  "asr": "Next word, Stripe.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "hunter",
+  "text": "hunter.",
+  "asr": "Next word, hunter.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "big-cat",
+  "text": "big cat.",
+  "asr": "Next word, big cat.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "january",
+  "text": "January.",
+  "asr": "Next word, January.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "candy",
+  "text": "candy.",
+  "asr": "Next word, candy.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "gold-ingot",
+  "text": "gold ingot.",
+  "asr": "Next word, gold ingot.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "play-cards",
+  "text": "play cards.",
+  "asr": "Next word, play cards.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "strike",
+  "text": "strike.",
+  "asr": "Next word, strike.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "healthily",
+  "text": "healthily.",
+  "asr": "Next word, healthily.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "cup",
+  "text": "cup.",
+  "asr": "Next word, cup.",
+  "wer": 0.0,
+  "dur": 0.49,
+  "bytes": 2232
+ },
+ {
+  "kind": "w",
+  "key": "get-rid-of",
+  "text": "get rid of.",
+  "asr": "Next word. Get rid of.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-about-sth",
+  "text": "tell somebody about something.",
+  "asr": "Next word, tell somebody about something.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 7488
+ },
+ {
+  "kind": "w",
+  "key": "call-the-police",
+  "text": "call the police.",
+  "asr": "Next word, call the police.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "go-for-a-walk",
+  "text": "go for a walk.",
+  "asr": "Next word, go for a walk.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "make-a-list",
+  "text": "make a list.",
+  "asr": "Next word, make a list.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "spend-money-in-doing-sth",
+  "text": "spend money in doing something.",
+  "asr": "Next word, spend money in doing something.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8112
+ },
+ {
+  "kind": "w",
+  "key": "can-i-help-you",
+  "text": "Can I help you?",
+  "asr": "Next word, can I help you?",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "how-much-is-it",
+  "text": "How much is it?",
+  "asr": "Next word. How much is it?",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "i-ll-take-it",
+  "text": "I'll take it.",
+  "asr": "Next word. I'll take it.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "pencil-box",
+  "text": "pencil box.",
+  "asr": "Next word, pencil box.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "over-there",
+  "text": "over there.",
+  "asr": "Next word. Over there.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "twelve",
+  "text": "twelve.",
+  "asr": "Next word, 12.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "twenty-seven",
+  "text": "twenty-seven.",
+  "asr": "Next word, 27.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "here-is",
+  "text": "Here is.",
+  "asr": "Next word. Here is.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "have-a-nice-day",
+  "text": "Have a nice day!",
+  "asr": "Next word, have a nice day.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "get-a-surprise",
+  "text": "get a surprise.",
+  "asr": "Next word. Get a surprise.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "sandwich",
+  "text": "sandwich.",
+  "asr": "Next word, sandwich.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "start-to-do-sth",
+  "text": "start to do something.",
+  "asr": "Next word, start to do something.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "bag",
+  "text": "bag.",
+  "asr": "Next word, bag.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "be-happy-for-sb",
+  "text": "be happy for somebody.",
+  "asr": "Next word, be happy for somebody.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "of-all",
+  "text": "of all.",
+  "asr": "Next word, of all.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "start-to-do",
+  "text": "start to do.",
+  "asr": "Next word. Start to do.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "raise-the-flag",
+  "text": "raise the flag.",
+  "asr": "Next word, raise the flag.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "make-a-wish",
+  "text": "make a wish.",
+  "asr": "Next word, make a wish.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "yogurt",
+  "text": "yogurt.",
+  "asr": "Next word, yogurt.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "one-s-own",
+  "text": "one's own.",
+  "asr": "Next word, one zone.",
+  "wer": 1.0,
+  "dur": 0.77,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "close-friend",
+  "text": "close friend.",
+  "asr": "Next word, close friend.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "fifth",
+  "text": "fifth.",
+  "asr": "Next word, fifth.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "panda",
+  "text": "panda.",
+  "asr": "Next word, panda.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "be-from-come-from",
+  "text": "be from.",
+  "asr": "Next word, be from.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2760
+ },
+ {
+  "kind": "w",
+  "key": "years-old",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "birthday",
+  "text": "birthday.",
+  "asr": "Next word, birthday.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "little-sister",
+  "text": "little sister.",
+  "asr": "Next word, little sister.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "after-class",
+  "text": "after class.",
+  "asr": "Next word, after class.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "have-trouble-with-sth",
+  "text": "have trouble with something.",
+  "asr": "Next word, have trouble with something.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6888
+ },
+ {
+  "kind": "w",
+  "key": "favorite-subject",
+  "text": "favorite subject.",
+  "asr": "Next word. Favorite subject.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "have-trouble-with",
+  "text": "have trouble with.",
+  "asr": "Next word, have trouble with.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "there-are-people-in-one-s-family",
+  "text": "There are something people in one's family.",
+  "asr": "Next word, there are something people in one's family.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 9048
+ },
+ {
+  "kind": "w",
+  "key": "the-robot-club",
+  "text": "the Robot Club.",
+  "asr": "Next word, the Robot Club.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4896
+ },
+ {
+  "kind": "s",
+  "key": "45db5a9a",
+  "text": "Families are important to all of us, so we have the International Day of Families.",
+  "asr": "Families are important to all of us, so we have the International Day of Families.",
+  "wer": 0.0,
+  "dur": 4.88,
+  "bytes": 23088
+ },
+ {
+  "kind": "s",
+  "key": "b8e56bf9",
+  "text": "Every year, many people celebrate the day with their family on 15th May.",
+  "asr": "Every year, many people celebrate the day with their family on 15th May.",
+  "wer": 0.0,
+  "dur": 4.6,
+  "bytes": 21504
+ },
+ {
+  "kind": "s",
+  "key": "b37d4db5",
+  "text": "Do you want to have fun with your family on that day?",
+  "asr": "Do you want to have fun with your family on that day?",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 12624
+ },
+ {
+  "kind": "s",
+  "key": "940fe56e",
+  "text": "OZCF Family Day Fun!, May 15th, International Day of Families.",
+  "asr": "OZCF Family Day Fun, May 15th, International Day of Families.",
+  "wer": 0.0,
+  "dur": 4.88,
+  "bytes": 22032
+ },
+ {
+  "kind": "s",
+  "key": "e96380a6",
+  "text": "Activities:.",
+  "asr": "Activities",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5304
+ },
+ {
+  "kind": "s",
+  "key": "95a6e6f1",
+  "text": "ten a.m. to eleven fifty a.m. Talk show about how to be a good parent.",
+  "asr": "10 a.m. to 11.50 a.m. talk show about how to be a good parent.",
+  "wer": 0.0,
+  "dur": 4.52,
+  "bytes": 20520
+ },
+ {
+  "kind": "s",
+  "key": "ec22c8b6",
+  "text": "twelve o'clock to twelve fifty Lunch ($3 for each one).",
+  "asr": "twelve o'clock to twelve fifty lunch three dollars for each one",
+  "wer": 0.1,
+  "dur": 3.75,
+  "bytes": 17856
+ },
+ {
+  "kind": "s",
+  "key": "eea2dbb3",
+  "text": "one thirty p.m. to four p.m. Magic show / Face painting / Fun sports game (Free for all people!).",
+  "asr": "1 30 p.m. to 4 p.m. magic show face painting slash fun sports game free for all people",
+  "wer": 0.059,
+  "dur": 6.81,
+  "bytes": 30504
+ },
+ {
+  "kind": "s",
+  "key": "a71bb52b",
+  "text": "Fun for your family!",
+  "asr": "Fun for your family.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6864
+ },
+ {
+  "kind": "s",
+  "key": "b51972f4",
+  "text": "TEL: 415-578 . Email: Clubozcf@gmail.com.",
+  "asr": "TEL 415-578, email klubosk.gmail.com.",
+  "wer": 0.083,
+  "dur": 5.49,
+  "bytes": 24576
+ },
+ {
+  "kind": "s",
+  "key": "5240501c",
+  "text": "When: Wednesday, 15th May, ten a.m. to four p.m.",
+  "asr": "When? Wednesday, 15th May, 10 a.m. to 4 p.m.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "f11c48a1",
+  "text": "Where: In the OZCF hall, 316 Main Street.",
+  "asr": "Where in the OZCF Hall, 316 Main Street?",
+  "wer": 0.0,
+  "dur": 3.85,
+  "bytes": 18264
+ },
+ {
+  "kind": "s",
+  "key": "68c14053",
+  "text": "There is a magic bank account for everyone.",
+  "asr": "There is a magic bank account for everyone.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11592
+ },
+ {
+  "kind": "s",
+  "key": "f4f0ae73",
+  "text": "Every day, $86,400 is put into your account.",
+  "asr": "Every day, $86,400 is put into your account.",
+  "wer": 0.0,
+  "dur": 4.42,
+  "bytes": 20160
+ },
+ {
+  "kind": "s",
+  "key": "f7f48535",
+  "text": "But the account doesn't keep the money all the time.",
+  "asr": "But the account doesn't keep the money all the time.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "04f6e376",
+  "text": "In fact, you'll lose all the money if you don't use it in a day.",
+  "asr": "In fact, you'll lose all the money if you don't use it in a day.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "bc31b0e6",
+  "text": "All of us have an account like this.",
+  "asr": "All of us have an account like this.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "be4642fd",
+  "text": "It is time.",
+  "asr": "It is time.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4752
+ },
+ {
+  "kind": "s",
+  "key": "c7ec8a55",
+  "text": "Every day, you have 86,400 seconds to spend.",
+  "asr": "Every day, you have 86,400 seconds to spend.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 18072
+ },
+ {
+  "kind": "s",
+  "key": "89ec41f3",
+  "text": "But at the end of the day, those seconds are lost and a new day begins.",
+  "asr": "But at the end of the day, those seconds are lost and a new day begins.",
+  "wer": 0.0,
+  "dur": 3.83,
+  "bytes": 18192
+ },
+ {
+  "kind": "s",
+  "key": "9e7f1197",
+  "text": "You can't use more time than you are given.",
+  "asr": "You can't use more time than you are given.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10776
+ },
+ {
+  "kind": "s",
+  "key": "01f363ff",
+  "text": "Every day, your account starts fresh.",
+  "asr": "Every day, your account starts fresh.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10680
+ },
+ {
+  "kind": "s",
+  "key": "cf2b96d7",
+  "text": "That's why you have to make every day useful.",
+  "asr": "That's why you have to make every day useful.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 11568
+ },
+ {
+  "kind": "s",
+  "key": "e1cd2d05",
+  "text": "Do something fun.",
+  "asr": "Do something fun.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5616
+ },
+ {
+  "kind": "s",
+  "key": "7383983c",
+  "text": "Do something difficult.",
+  "asr": "Do something difficult.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 6768
+ },
+ {
+  "kind": "s",
+  "key": "1d7d3c60",
+  "text": "Do something interesting.",
+  "asr": "Do something interesting.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7800
+ },
+ {
+  "kind": "s",
+  "key": "2d99bfcc",
+  "text": "Do something kind.",
+  "asr": "Do something kind.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6144
+ },
+ {
+  "kind": "s",
+  "key": "102aa468",
+  "text": "The important thing is to know how useful your time is.",
+  "asr": "The important thing is to know how useful your time is.",
+  "wer": 0.0,
+  "dur": 3.12,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "4a15796d",
+  "text": "One day, you'll get to the end of your life and you will not have any time left to use at all.",
+  "asr": "One day, you'll get to the end of your life, and you will not have any time left to use at all.",
+  "wer": 0.0,
+  "dur": 4.92,
+  "bytes": 23352
+ },
+ {
+  "kind": "s",
+  "key": "13f1193c",
+  "text": "When you look back on your life then, what do you want to remember?",
+  "asr": "When you look back on your life then, what do you want to remember?",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "2e06a6e0",
+  "text": "Don't wait until your \"bank\" closes.",
+  "asr": "Don't wait until your bank closes.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "97f36630",
+  "text": "Spend your time wisely and you'll have a colorful life.",
+  "asr": "Spend your time wisely, and you'll have a colorful life.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "78f6cc47",
+  "text": "Have you ever seen a tiger?",
+  "asr": "Have you ever seen a tiger?",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "9898e216",
+  "text": "Most of us see them in zoos.",
+  "asr": "Most of us see them in zoos.",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8808
+ },
+ {
+  "kind": "s",
+  "key": "11207fd3",
+  "text": "But there is one kind of tiger you might never see, the South China Tiger.",
+  "asr": "But there is one kind of tiger you might never see, the South China Tiger.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 19392
+ },
+ {
+  "kind": "s",
+  "key": "93ac367f",
+  "text": "It is one of the most endangered animals in the world.",
+  "asr": "It is one of the most endangered animals in the world.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 14712
+ },
+ {
+  "kind": "s",
+  "key": "7bd1e505",
+  "text": "\"Endangered\" means there are very, very few of them left alive in the wild.",
+  "asr": "Endangered means there are very, very few of them left alive in the wild.",
+  "wer": 0.0,
+  "dur": 4.25,
+  "bytes": 20304
+ },
+ {
+  "kind": "s",
+  "key": "9174cd36",
+  "text": "Long ago, thousands of these beautiful tigers lived in the mountains and forests of south China.",
+  "asr": "Long ago, thousands of these beautiful tigers lived in the mountains and forests of South China.",
+  "wer": 0.0,
+  "dur": 5.76,
+  "bytes": 27984
+ },
+ {
+  "kind": "s",
+  "key": "a0027846",
+  "text": "They had bright orange fur with dark black stripes.",
+  "asr": "They had bright orange fur with dark black stripes.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 11976
+ },
+ {
+  "kind": "s",
+  "key": "af0de242",
+  "text": "They were strong and skilled hunters.",
+  "asr": "They were strong and skilled hunters.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "b639009a",
+  "text": "But now, scientists think there are almost no South China Tigers living freely in nature.",
+  "asr": "But now, scientists think there are almost no South China Tigers living freely in nature.",
+  "wer": 0.0,
+  "dur": 5.06,
+  "bytes": 24264
+ },
+ {
+  "kind": "s",
+  "key": "ec18301d",
+  "text": "What happened?",
+  "asr": "What happened?",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4728
+ },
+ {
+  "kind": "s",
+  "key": "450d62e0",
+  "text": "First, people cut down many forests to build farms and cities.",
+  "asr": "First, people cut down many forests to build farms and cities.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17496
+ },
+ {
+  "kind": "s",
+  "key": "81d1bce9",
+  "text": "This destroyed the tigers' habitat, the natural place where an animal lives.",
+  "asr": "This destroyed the tiger's habitat, the natural place where an animal lives.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 21336
+ },
+ {
+  "kind": "s",
+  "key": "24a1fb02",
+  "text": "Without a forest, tigers lose their home and their food.",
+  "asr": "Without a forest, tigers lose their home and their food.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 16320
+ },
+ {
+  "kind": "s",
+  "key": "4435324a",
+  "text": "Second, some people hunted tigers for their fur or for medicine.",
+  "asr": "Second, some people hunted tigers for their fur or for medicine.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18504
+ },
+ {
+  "kind": "s",
+  "key": "5376a3c4",
+  "text": "This made the number of tigers drop quickly.",
+  "asr": "This made the number of tigers drop quickly.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 11448
+ },
+ {
+  "kind": "s",
+  "key": "b3e86061",
+  "text": "Is there any hope for the South China Tiger?",
+  "asr": "Is there any hope for the South China Tiger?",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 10968
+ },
+ {
+  "kind": "s",
+  "key": "dc811cc3",
+  "text": "Yes!",
+  "asr": "Yes.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3384
+ },
+ {
+  "kind": "s",
+  "key": "cf2adbf4",
+  "text": "China is trying very hard to save them.",
+  "asr": "China is trying very hard to save them.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "705a9552",
+  "text": "Special places called reserves are built.",
+  "asr": "Special places called reserves are built.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11952
+ },
+ {
+  "kind": "s",
+  "key": "e012995c",
+  "text": "A reserve is a protected area where animals can live safely.",
+  "asr": "A reserve is a protected area where animals can live safely.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 17736
+ },
+ {
+  "kind": "s",
+  "key": "2743ecce",
+  "text": "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again.",
+  "asr": "Some tigers live in zoos, and scientists hope to teach their babies how to live in the wild again.",
+  "wer": 0.0,
+  "dur": 5.37,
+  "bytes": 25632
+ },
+ {
+  "kind": "s",
+  "key": "3b32ce25",
+  "text": "It is a difficult plan, but people are working on it.",
+  "asr": "It is a difficult plan, but people are working on it.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "be72897e",
+  "text": "We must remember: Every animal is important in our world.",
+  "asr": "We must remember, every animal is important in our world.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 16824
+ },
+ {
+  "kind": "s",
+  "key": "efa9c431",
+  "text": "Losing the South China Tiger would not just mean losing a big cat.",
+  "asr": "Losing the South China tiger would not just mean losing a big cat.",
+  "wer": 0.0,
+  "dur": 3.92,
+  "bytes": 18672
+ },
+ {
+  "kind": "s",
+  "key": "0d660c36",
+  "text": "It would mean losing a part of China's natural beauty forever.",
+  "asr": "It would mean losing a part of China's natural beauty forever.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "1d2dabc6",
+  "text": "Protecting them is protecting our future.",
+  "asr": "Protecting them is protecting our future.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "5a8f1edb",
+  "text": "The Spring Festival is the most important festival in China.",
+  "asr": "The Spring Festival is the most important festival in China.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 17208
+ },
+ {
+  "kind": "s",
+  "key": "e84b2b7b",
+  "text": "It is a time for family members to get together.",
+  "asr": "It is a time for family members to get together.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "37a98c12",
+  "text": "It usually comes in January or February.",
+  "asr": "It usually comes in January or February.",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 13104
+ },
+ {
+  "kind": "s",
+  "key": "a324dea6",
+  "text": "Before the Spring Festival, people are busy preparing for it.",
+  "asr": "Before the Spring Festival, people are busy preparing for it.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16416
+ },
+ {
+  "kind": "s",
+  "key": "7dbf89c8",
+  "text": "Cleaning the house is a traditional activity.",
+  "asr": "Cleaning the house is a traditional activity.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "06c565de",
+  "text": "People believe that cleaning can sweep away bad luck and bring good luck for the new year.",
+  "asr": "People believe that cleaning can sweep away bad luck and bring good luck for the new year.",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 22464
+ },
+ {
+  "kind": "s",
+  "key": "4b3551fe",
+  "text": "They also buy new clothes for themselves and their family.",
+  "asr": "They also buy new clothes for themselves and their family.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "38db0e62",
+  "text": "They also buy a lot of food, such as meat, fruit, candy and dumplings.",
+  "asr": "They also buy a lot of food, such as meat, fruit, candy, and dumplings.",
+  "wer": 0.0,
+  "dur": 4.41,
+  "bytes": 20328
+ },
+ {
+  "kind": "s",
+  "key": "09bd09af",
+  "text": "On New Year's Eve, all family members get together to have a big dinner.",
+  "asr": "On New Year's Eve, all family members get together to have a big dinner.",
+  "wer": 0.0,
+  "dur": 4.05,
+  "bytes": 19584
+ },
+ {
+  "kind": "s",
+  "key": "8af2cdd9",
+  "text": "Everyone enjoys the dinner and talks about their plans for the new year.",
+  "asr": "Everyone enjoys the dinner and talks about their plans for the new year.",
+  "wer": 0.0,
+  "dur": 3.92,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "75207f08",
+  "text": "Dumplings are the most popular food on this day.",
+  "asr": "Dumplings are the most popular food on this day.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "19ef33a7",
+  "text": "They look like gold ingots, which symbolize wealth.",
+  "asr": "They look like gold ingots, which symbolize wealth.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "a51e53f5",
+  "text": "After dinner, people watch the Spring Festival Gala on TV or play cards together.",
+  "asr": "After dinner, people watch the Spring Festival Gala on TV or play cards together.",
+  "wer": 0.0,
+  "dur": 5.33,
+  "bytes": 25152
+ },
+ {
+  "kind": "s",
+  "key": "d3618478",
+  "text": "People usually stay up late to welcome the new year.",
+  "asr": "People usually stay up late to welcome the new year.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "6aa9fe0d",
+  "text": "When the clock strikes twelve, people set off fireworks to welcome the new year.",
+  "asr": "When the clock strikes 12, people set off fireworks to welcome the new year.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 20472
+ },
+ {
+  "kind": "s",
+  "key": "07b1f65f",
+  "text": "On the first day of the Spring Festival, people wear new clothes and visit their relatives and friends.",
+  "asr": "On the first day of the Spring Festival, people wear new clothes and visit their relatives and friends.",
+  "wer": 0.0,
+  "dur": 5.57,
+  "bytes": 26280
+ },
+ {
+  "kind": "s",
+  "key": "8d287d43",
+  "text": "People greet each other and wish good luck for the new year.",
+  "asr": "People greet each other and wish good luck for the new year.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14544
+ },
+ {
+  "kind": "s",
+  "key": "157139d5",
+  "text": "Children are very happy because they can get red envelopes with money from their elders.",
+  "asr": "Children are very happy because they can get red envelopes with money from their elders.",
+  "wer": 0.0,
+  "dur": 5.02,
+  "bytes": 23688
+ },
+ {
+  "kind": "s",
+  "key": "8db1baa9",
+  "text": "The Spring Festival is a time for family reunion and celebration.",
+  "asr": "The Spring Festival is a time for family reunion and celebration.",
+  "wer": 0.0,
+  "dur": 4.21,
+  "bytes": 19680
+ },
+ {
+  "kind": "s",
+  "key": "a79b2f5b",
+  "text": "It is a part of Chinese culture that we should treasure.",
+  "asr": "It is a part of Chinese culture that we should treasure.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "f607c9c3",
+  "text": "Drink healthily.",
+  "asr": "Drink healthily.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5160
+ },
+ {
+  "kind": "s",
+  "key": "6a4cfa46",
+  "text": "Drinking enough water is very important.",
+  "asr": "Drinking enough water is very important.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "2fdeb5ad",
+  "text": "We should drink 6 to 8 cups of water a day.",
+  "asr": "We should drink 6 to 8 cups of water a day.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "e9f2b3be",
+  "text": "It helps our body get rid of waste.",
+  "asr": "It helps our body get rid of waste.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "c624d245",
+  "text": "We shouldn't drink too much cola or juice because they have too much sugar.",
+  "asr": "We shouldn't drink too much cola or juice because they have too much sugar.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "7ddcdb28",
+  "text": "Reading, A Wonderful Hobby.",
+  "asr": "reading a wonderful hobby.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "e81a4422",
+  "text": "Reading is a great hobby for all kinds of people.",
+  "asr": "Reading is a great hobby for all kinds of people.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 13104
+ },
+ {
+  "kind": "s",
+  "key": "ab964825",
+  "text": "You can read books anywhere, at home, in the library, or even on the bus.",
+  "asr": "You can read books anywhere, at home, in the library, or even on the bus.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 18960
+ },
+ {
+  "kind": "s",
+  "key": "3c47f871",
+  "text": "Reading can help you learn new words and know more about the world.",
+  "asr": "Reading can help you learn new words and know more about the world.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16224
+ },
+ {
+  "kind": "s",
+  "key": "44a5c2c6",
+  "text": "Some people say reading is like talking with a wise person.",
+  "asr": "Some people say reading is like talking with a wise person.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "d24510ed",
+  "text": "It can make you smarter and happier.",
+  "asr": "It can make you smarter and happier.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "da648611",
+  "text": "Keep us safe.",
+  "asr": "Keep us safe.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4848
+ },
+ {
+  "kind": "s",
+  "key": "1e03d0e4",
+  "text": "We shouldn't open the door for others if we are alone at home.",
+  "asr": "We shouldn't open the door for others if we are alone at home.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 15552
+ },
+ {
+  "kind": "s",
+  "key": "b186a583",
+  "text": "If your friends from the Internet ask us to meet, we shouldn't meet them alone.",
+  "asr": "If your friends from the internet ask us to meet, we shouldn't meet them alone.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 19104
+ },
+ {
+  "kind": "s",
+  "key": "2d978dc4",
+  "text": "We should tell our parents about that.",
+  "asr": "We should tell our parents about that.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "abeb46a9",
+  "text": "If we are in danger, don't forget to call the police.",
+  "asr": "If we are in danger, don't forget to call the police.",
+  "wer": 0.0,
+  "dur": 3.01,
+  "bytes": 13992
+ },
+ {
+  "kind": "s",
+  "key": "517c5d5c",
+  "text": "My Pet Dog.",
+  "asr": "My pet dog.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5232
+ },
+ {
+  "kind": "s",
+  "key": "acf88998",
+  "text": "I have a pet dog.",
+  "asr": "I have a pet dog.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 5784
+ },
+ {
+  "kind": "s",
+  "key": "acc272fa",
+  "text": "Its name is Lucky.",
+  "asr": "Its name is Lucky.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6720
+ },
+ {
+  "kind": "s",
+  "key": "43e12a6e",
+  "text": "It has brown fur and big eyes.",
+  "asr": "It has brown fur and big eyes.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "916fef8c",
+  "text": "It likes to play with a ball and go for a walk with me every evening.",
+  "asr": "It likes to play with a ball and go for a walk with me every evening.",
+  "wer": 0.0,
+  "dur": 3.71,
+  "bytes": 17592
+ },
+ {
+  "kind": "s",
+  "key": "c2891b69",
+  "text": "Use our money wisely.",
+  "asr": "Use our money wisely.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7080
+ },
+ {
+  "kind": "s",
+  "key": "98adb0ed",
+  "text": "We often get a little money from our parents.",
+  "asr": "We often get a little money from our parents.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "1430544f",
+  "text": "We may spend it without thinking about how to use it.",
+  "asr": "We may spend it without thinking about how to use it.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13800
+ },
+ {
+  "kind": "s",
+  "key": "f2fc9c7d",
+  "text": "We can make a list of the things we want to buy, and plan how to spend the money carefully.",
+  "asr": "We can make a list of the things we want to buy and plan how to spend the money carefully.",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 22464
+ },
+ {
+  "kind": "s",
+  "key": "509f827b",
+  "text": "Don't spend too much money buying useless things.",
+  "asr": "Don't spend too much money buying useless things.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 12336
+ },
+ {
+  "kind": "s",
+  "key": "e9a41f10",
+  "text": "S: Good morning! Can I help you?",
+  "asr": "Good morning. Can I help you?",
+  "wer": 0.143,
+  "dur": 1.91,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "cc24a0c0",
+  "text": "L: Yes, please. I'm looking for a schoolbag. Do you have any schoolbags?",
+  "asr": "L. Yes, please. I'm looking for a school bag. Do you have any school bags?",
+  "wer": 0.308,
+  "dur": 3.98,
+  "bytes": 18480
+ },
+ {
+  "kind": "s",
+  "key": "36fadf56",
+  "text": "S: Sure. We have many kinds. This blue one is very popular.",
+  "asr": "As sure, we have many kinds. This blue one is very popular.",
+  "wer": 0.083,
+  "dur": 3.92,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "18485c6a",
+  "text": "L: It looks nice. How much is it?",
+  "asr": "L it looks nice, how much is it?",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 10488
+ },
+ {
+  "kind": "s",
+  "key": "b18ae4a3",
+  "text": "S: It's fifteen yuan.",
+  "asr": "S. It's 15 yuan.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 7944
+ },
+ {
+  "kind": "s",
+  "key": "5fcb15b9",
+  "text": "L: That's OK. I'll take it. Do you sell pencil boxes? I need one for school.",
+  "asr": "L, that's okay. I'll take it. Do you sell pencil boxes? I need one for school.",
+  "wer": 0.062,
+  "dur": 4.78,
+  "bytes": 21768
+ },
+ {
+  "kind": "s",
+  "key": "f59df752",
+  "text": "S: Yes. They are over there. What color do you like?",
+  "asr": "S. Yes, they are over there. What color do you like?",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13536
+ },
+ {
+  "kind": "s",
+  "key": "6a32c4e7",
+  "text": "L: I like green. What's the price of it?",
+  "asr": "L. I like green. What's the price of it?",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "9a8e985c",
+  "text": "S: It's twelve yuan for one.",
+  "asr": "S. It's 12 yuan for 1.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "11b5e744",
+  "text": "L: Great. I want a green pencil box and this blue schoolbag.",
+  "asr": "L. Great. I want a green pencil box in this blue school bag.",
+  "wer": 0.25,
+  "dur": 3.89,
+  "bytes": 17640
+ },
+ {
+  "kind": "s",
+  "key": "1bd1c8e8",
+  "text": "S: OK. That's twenty-seven yuan in total.",
+  "asr": "S, okay. That's 27 yuan in total.",
+  "wer": 0.125,
+  "dur": 3.19,
+  "bytes": 14232
+ },
+ {
+  "kind": "s",
+  "key": "2c9246f5",
+  "text": "L: Thank you. Here is thirty yuan.",
+  "asr": "Elle, thank you. Here's 30 you want.",
+  "wer": 0.714,
+  "dur": 2.15,
+  "bytes": 10344
+ },
+ {
+  "kind": "s",
+  "key": "398b9eeb",
+  "text": "S: Thanks. Here is your change. Have a nice day!",
+  "asr": "S. Thanks. Here's your change. Have a nice day.",
+  "wer": 0.2,
+  "dur": 2.7,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "606cf37d",
+  "text": "Today, Lily gets up early in the morning.",
+  "asr": "Today, Lily gets up early in the morning.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "de533518",
+  "text": "She is very excited because it's her birthday.",
+  "asr": "She is very excited because it's her birthday.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12888
+ },
+ {
+  "kind": "s",
+  "key": "a7219f20",
+  "text": "This year, she wants to do something special.",
+  "asr": "This year, she wants to do something special.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 11808
+ },
+ {
+  "kind": "s",
+  "key": "54ccab47",
+  "text": "At breakfast, Lily says, \"Mum, I don't want any gifts today. I want to help others.\"",
+  "asr": "At breakfast, Lily says, Mom, I don't want any gifts today. I want to help others.",
+  "wer": 0.062,
+  "dur": 5.0,
+  "bytes": 23256
+ },
+ {
+  "kind": "s",
+  "key": "4dfeee78",
+  "text": "Her mum gets a surprise and says, \"Oh, really? That's a great idea! What do you want to do?\"",
+  "asr": "Her mom gets a surprise and says, oh, really? That's a great idea. What do you want to do?",
+  "wer": 0.053,
+  "dur": 5.51,
+  "bytes": 24816
+ },
+ {
+  "kind": "s",
+  "key": "ceadf643",
+  "text": "Lily thinks for a while.",
+  "asr": "Lily thanks for a while.",
+  "wer": 0.2,
+  "dur": 1.45,
+  "bytes": 6960
+ },
+ {
+  "kind": "s",
+  "key": "5177560f",
+  "text": "\"Let's make sandwiches and share them with people in need.\"",
+  "asr": "Let's make sandwiches and share them with people in need.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14688
+ },
+ {
+  "kind": "s",
+  "key": "168221e9",
+  "text": "After breakfast, Lily and her mum start to work.",
+  "asr": "After breakfast, Lily and her mom start to work.",
+  "wer": 0.111,
+  "dur": 2.87,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "cdf55a9c",
+  "text": "They make beef and fish sandwiches and then put them in bags.",
+  "asr": "They make beef and fish sandwiches, and then put them in bags.",
+  "wer": 0.0,
+  "dur": 3.44,
+  "bytes": 16368
+ },
+ {
+  "kind": "s",
+  "key": "6a2d32bb",
+  "text": "When they finish, Lily says, \"Let's go to the park.\"",
+  "asr": "When they finish, Lilly says, let's go to the park.",
+  "wer": 0.1,
+  "dur": 2.84,
+  "bytes": 14160
+ },
+ {
+  "kind": "s",
+  "key": "29533dc3",
+  "text": "At the park, they find some people sitting on the benches.",
+  "asr": "At the park, they find some people sitting on the benches.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 14064
+ },
+ {
+  "kind": "s",
+  "key": "09e9a6fa",
+  "text": "\"Would you like to have some food?\" Lily asks, taking out the bags.",
+  "asr": "Would you like to have some food? Lily asks, taking out the bags.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 17808
+ },
+ {
+  "kind": "s",
+  "key": "c7284bbf",
+  "text": "Many people smile and thank her.",
+  "asr": "Many people smile and thank her.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 8904
+ },
+ {
+  "kind": "s",
+  "key": "3514ae5a",
+  "text": "\"You're so kind. Thanks!\" one man says, taking a sandwich.",
+  "asr": "You're so kind, thanks,\" one man says, taking a sandwich.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17136
+ },
+ {
+  "kind": "s",
+  "key": "fd8b2392",
+  "text": "Lily feels good when she sees the happy faces.",
+  "asr": "Lily feels good when she sees the happy faces.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "a85cc678",
+  "text": "After giving away all the sandwiches, she says to her mum, \"This is the best birthday ever!\"",
+  "asr": "After giving away all the sandwiches, she says to her mom, this is the best birthday ever.",
+  "wer": 0.059,
+  "dur": 5.62,
+  "bytes": 26064
+ },
+ {
+  "kind": "s",
+  "key": "0ac6818f",
+  "text": "Her mum gives her a big hug.",
+  "asr": "Her mom gives her a big hug.",
+  "wer": 0.143,
+  "dur": 1.73,
+  "bytes": 8376
+ },
+ {
+  "kind": "s",
+  "key": "2d686246",
+  "text": "\"You do something meaningful today, Lily. I'm really happy for you.\"",
+  "asr": "You do something meaningful today, Lily. I'm really happy for you.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16464
+ },
+ {
+  "kind": "s",
+  "key": "100f97a5",
+  "text": "She thinks sharing is the best gift of all.",
+  "asr": "She thinks sharing is the best gift of all.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "ded1aace",
+  "text": "Lily is also very happy.",
+  "asr": "Lily is also very happy.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 8928
+ },
+ {
+  "kind": "s",
+  "key": "2e1c0e4e",
+  "text": "My Shining Classmate.",
+  "asr": "My shining classmate.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7080
+ },
+ {
+  "kind": "s",
+  "key": "c3a78ae5",
+  "text": "I'd like to introduce my best friend Lin Tao.",
+  "asr": "I'd like to introduce my best friend Lean Tao.",
+  "wer": 0.111,
+  "dur": 2.45,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "1a036ec4",
+  "text": "He is 13 years old, and his birthday is on May 12th.",
+  "asr": "He is 13 years old, and his birthday is on May 12th.",
+  "wer": 0.0,
+  "dur": 3.65,
+  "bytes": 17160
+ },
+ {
+  "kind": "s",
+  "key": "77a88e67",
+  "text": "There are four people in his family: his parents, his little sister and him.",
+  "asr": "There are four people in his family, his parents, his little sister, and him.",
+  "wer": 0.0,
+  "dur": 4.38,
+  "bytes": 20496
+ },
+ {
+  "kind": "s",
+  "key": "f7dab643",
+  "text": "At school, his favorite subject is math because he thinks solving problems is fun.",
+  "asr": "At school, his favorite subject is math because he thinks solving problems is fun.",
+  "wer": 0.0,
+  "dur": 5.03,
+  "bytes": 23424
+ },
+ {
+  "kind": "s",
+  "key": "fdb6756d",
+  "text": "His favorite teacher is our math teacher because her classes are lively.",
+  "asr": "His favorite teacher is our math teacher because her classes are lively.",
+  "wer": 0.0,
+  "dur": 4.11,
+  "bytes": 19824
+ },
+ {
+  "kind": "s",
+  "key": "02774fac",
+  "text": "After class, he often makes robots in the Robot Club.",
+  "asr": "After class, he often makes robots in the robot club.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15360
+ },
+ {
+  "kind": "s",
+  "key": "62b83d7b",
+  "text": "What I admire most about him is that he is always ready to help others.",
+  "asr": "What I admire most about him is that he is always ready to help others.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20376
+ },
+ {
+  "kind": "s",
+  "key": "dbb23b47",
+  "text": "When we have trouble with our homework, he explains the problems to us patiently.",
+  "asr": "When we have trouble with our homework, he explains the problems to us patiently.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 20088
+ },
+ {
+  "kind": "s",
+  "key": "70845ffa",
+  "text": "He is really a shining classmate!",
+  "asr": "He is really a shining classmate.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9504
+ }
+]
