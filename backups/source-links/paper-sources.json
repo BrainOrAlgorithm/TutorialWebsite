@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "index":  1,
         "file":  "papers/jn-10-jinan-oct-2026.js",
@@ -3281,5 +3281,71 @@
                         "https://www.xiaohongshu.com/discovery/item/68d1f29c000000000e0335c6"
                     ],
         "sourceSummary":  "https://www.xiaohongshu.com/discovery/item/68d1f29c000000000e0335c6"
+    },
+    {
+        "index":  234,
+        "id":  "jn-9-eng-a-zhangqiu-fin-2026",
+        "file":  "papers/jn-9-eng-a-zhangqiu-fin-2026.js",
+        "title":  "2026年1月济南市章丘区九年级上学期期末英语真题（含官方答案详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "sourceType":  "uploaded_pdf",
+        "sourceUrls":  [
+                           "backups/uploaded-originals/2026.1_济南市章丘区九年级期末英语试卷.pdf"
+                       ]
+    },
+    {
+        "index":  235,
+        "id":  "jn-9-eng-a-lixia-fin-2026",
+        "file":  "papers/jn-9-eng-a-lixia-fin-2026.js",
+        "title":  "2026年1月济南市历下区九年级上学期期末英语真题（含官方参考答案与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697f3447000000000b0113af"
+                       ]
+    },
+    {
+        "index":  236,
+        "id":  "jn-9-eng-a-tianqiao-mid-2025",
+        "file":  "papers/jn-9-eng-a-tianqiao-mid-2025.js",
+        "title":  "2025年11月济南市天桥区九年级上学期期中英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69184bbc0000000007031df3"
+                       ]
+    },
+    {
+        "index":  237,
+        "id":  "jn-9-eng-a-zhangqiu-mid-2026",
+        "file":  "papers/jn-9-eng-a-zhangqiu-mid-2026.js",
+        "title":  "2026年11月济南市章丘区九年级上学期期中英语真题（含官方参考答案与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af6af7f0000000024030c76"
+                       ]
+    },
+    {
+        "index":  238,
+        "id":  "jn-9-eng-a-shandong-fin-2026",
+        "file":  "papers/jn-9-eng-a-shandong-fin-2026.js",
+        "title":  "2026年1月山东省统考九年级上学期期末英语真题（含官方参考答案与名师详解）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "省市联考",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/wBziDTjv1DU/",
+                           "https://www.douyin.com/note/7600771732676947822"
+                       ]
     }
 ]

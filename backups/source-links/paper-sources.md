@@ -1,7 +1,7 @@
-# 泉城题库 PRO · 全站 233 套真题原始来源链接备份总表
+# 泉城题库 PRO · 全站 238 套真题原始来源链接备份总表
 
 - 更新时间：2026-12-19 10:35:49
-- 收录套卷总数：**233 套**（其中精准逐卷映射链接：**219 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
+- 收录套卷总数：**238 套**（其中精准逐卷映射链接：**219 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
 
 | # | 年份 | 年级 | 学科 | 区县 | 试卷名称 | 试卷文件 | 原始来源链接 / 出处 |
 |---:|:---:|:---:|:---:|:---:|---|---|---|
@@ -238,3 +238,8 @@
 | 231 | 2026 | 九年级 | 英语 | 高新区 | 2026年4月济南高新区九年级中考一模英语真题（含官方参考答案与1:1超清插图） | `papers/jn-9-eng-b-gaoxin-ym1-2026.js` | https://www.xiaohongshu.com/discovery/item/69d8a6b9000000002302487e |
 | 232 | 2026 | 九年级 | 英语 | 市中区 | 2026年5月济南市市中区九年级中考二模英语真题（含官方参考答案与1:1超清插图） | `papers/jn-9-eng-b-shizhong-ym2-2026.js` | https://www.xiaohongshu.com/discovery/item/6a1954f300000000070200c2 |
 | 233 | 2025 | 九年级 | 英语 | 济南市统考 | 2025年济南市中考英语官方真题（含官方参考答案、1:1超清插图与名师精讲） | `papers/jn-9-zhongkao-eng-2025.js` | https://www.xiaohongshu.com/discovery/item/68d1f29c000000000e0335c6 |
+| 234 | `jn-9-eng-a-zhangqiu-fin-2026` | 英语 | 九年级 | 章丘区 | 2026年1月济南市章丘区九年级上学期期末英语真题 | 用户上传原版PDF（已备份至 backups/uploaded-originals/2026.1_济南市章丘区九年级期末英语试卷.pdf） |
+| 235 | `jn-9-eng-a-lixia-fin-2026` | 英语 | 九年级 | 历下区 | 2026年1月济南市历下区九年级上学期期末英语真题 | https://www.xiaohongshu.com/discovery/item/697f3447000000000b0113af |
+| 236 | `jn-9-eng-a-tianqiao-mid-2025` | 英语 | 九年级 | 天桥区 | 2025年11月济南市天桥区九年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/69184bbc0000000007031df3 |
+| 237 | `jn-9-eng-a-zhangqiu-mid-2026` | 英语 | 九年级 | 章丘区 | 2026年11月济南市章丘区九年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/6af6af7f0000000024030c76 |
+| 238 | `jn-9-eng-a-shandong-fin-2026` | 英语 | 九年级 | 省市联考 | 2026年1月山东省统考九年级上学期期末英语真题 | https://v.douyin.com/wBziDTjv1DU/ (https://www.douyin.com/note/7600771732676947822) |

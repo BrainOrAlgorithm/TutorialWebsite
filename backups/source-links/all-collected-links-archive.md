@@ -470,3 +470,10 @@
 466. [2026-12-20] 2026年4月济南高新区九年级中考一模英语真题 | https://www.xiaohongshu.com/discovery/item/69d8a6b9000000002302487e
 467. [2026-12-20] 2026年5月济南市市中区九年级中考二模英语真题 | https://www.xiaohongshu.com/discovery/item/6a1954f300000000070200c2
 468. [2026-12-20] 2025年济南市中考英语官方真题 | https://www.xiaohongshu.com/discovery/item/68d1f29c000000000e0335c6
+### 2026-12-20 批次二（#234–#238 英语九上期末/期中 + 章丘八下期末同卷核验）
+- **#234 2026.1 章丘区九上期末英语**：用户上传完整 20 页原版 PDF（含全解析与 5 图）→ 已归档至 ackups/uploaded-originals/2026.1_济南市章丘区九年级期末英语试卷.pdf
+- **#235 2026.1 历下区九上期末英语**：https://www.xiaohongshu.com/discovery/item/697f3447000000000b0113af
+- **#236 2025.11 天桥区九上期中英语**：https://www.xiaohongshu.com/discovery/item/69184bbc0000000007031df3
+- **#237 2026.11 章丘区九上期中英语**：https://www.xiaohongshu.com/discovery/item/6af6af7f0000000024030c76
+- **#238 2026.1 山东统考九上期末英语**：https://v.douyin.com/wBziDTjv1DU/ (https://www.douyin.com/note/7600771732676947822)
+- **同卷核验（2026.6 章丘区八下期末英语 = 与已收录 jn-8-eng-b-gaoxin-fin-2026 100% 同卷）**：https://v.douyin.com/JceMdc-7Jy4/ (https://www.douyin.com/note/7657501680372894666)
