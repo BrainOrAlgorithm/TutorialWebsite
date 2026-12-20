@@ -493,3 +493,16 @@
   - 2026.6 历城七下期末英语（= jn-7-eng-b-licheng-fin-2026）：https://www.xiaohongshu.com/discovery/item/6a4673d100000000060345e9
   - 2026.4 育英八下期中英语（= jn-8-eng-b-yuying-mid-2026）：https://www.xiaohongshu.com/discovery/item/6a00906a0000000037036b4b
   - 2026.1 章丘八上期末英语（= jn-8-zhangqiu-2026）：https://www.xiaohongshu.com/discovery/item/6963e19f000000000a03ccf7
+
+### Batch 4 新增归档（#249–#255：高新五校英语 + 6 套数学真题，解锁数学四项七区大满贯）
+- **#249 2025.12 高新区五校联考九上英语**：https://v.douyin.com/7ZKqFOoF2xY/ (https://www.douyin.com/note/7714969171108449576)
+- **#250 2026.4 高新区九下数学一模（达成2025+2026数学一二模28/28全满贯）**：https://www.xiaohongshu.com/discovery/item/69e2db5f000000001d01db95
+- **#251 2026.1 章丘区八上期末数学（达成2026.1八上期末数学7/7满贯）**：https://www.xiaohongshu.com/discovery/item/6b053ab1000000002a01aeac
+- **#252 2026.11 章丘区八上期中数学（双源互校，达成2026.11八上期中数学7/7满贯）**：https://www.xiaohongshu.com/discovery/item/6af9b3db0000000024030526 ; https://www.xiaohongshu.com/discovery/item/6af5b3e9000000002a02e472
+- **#253 2024.1 章丘区九上期末数学（含官方答案）**：https://v.douyin.com/0LCDVYtZ5-A/ (https://www.douyin.com/note/7330260108364074291)
+- **#254 2026.6 章丘区八下期末数学（含官方答案，达成2026.6八下期末数学7/7满贯）**：https://v.douyin.com/lDfhsxUgnIc/ (https://www.douyin.com/note/7665310424091340986)
+- **#255 2024.1 章丘区八上期末数学（含官方答案）**：https://v.douyin.com/4bHKf7Kp3ps/ (https://www.douyin.com/note/7328224602952355126)
+- **非济南真题 / 排重跳过（归档留痕，未入库）**：
+  - 陕西·西安高新一中2026秋九上第二次月考英语（120分陕西制，非济南150分制）：上传PDF 26秋高新一中九年级第二次月考.pdf & 抖音 https://v.douyin.com/a-YeU9xbgGM/
+  - 2026.11 章丘八上期中物理（与库内 jn-8-phy-a-zhangqiu-mid-2026 完全同卷）：https://v.douyin.com/VTe4Jb8mF7Q/ (https://www.douyin.com/note/7707602186246935739)
+  - 2026.1 章丘八上期末英语（与库内 jn-8-zhangqiu-2026 完全同卷且缺Q80）：https://v.douyin.com/rzjWF1AdYBQ/ (https://www.douyin.com/note/7717217461958921499)

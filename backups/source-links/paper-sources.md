@@ -1,7 +1,7 @@
-# 泉城题库 PRO · 全站 248 套真题原始来源链接备份总表
+# 泉城题库 PRO · 全站 255 套真题原始来源链接备份总表
 
-- 更新时间：2026-12-19 10:35:49
-- 收录套卷总数：**248 套**（其中精准逐卷映射链接：**219 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
+- 更新时间：2026-12-20 08:46:00
+- 收录套卷总数：**255 套**（其中精准逐卷映射链接：**226 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
 
 | # | 年份 | 年级 | 学科 | 区县 | 试卷名称 | 试卷文件 | 原始来源链接 / 出处 |
 |---:|:---:|:---:|:---:|:---:|---|---|---|
@@ -253,3 +253,10 @@
 | 246 | `jn-8-eng-a-licheng-mid-2026` | 英语 | 八年级 | 历城区 | 2026年11月济南市历城区八年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/6af400d0000000001603c792 |
 | 247 | `jn-8-eng-a-gaoxin-mid-2026` | 英语 | 八年级 | 高新区 | 2026年11月济南高新区八年级上学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/6aeb3a24000000001a017916 |
 | 248 | `jn-8-eng-b-huaiyin-mid-2026` | 英语 | 八年级 | 槐荫区 | 2026年4月济南市槐荫区八年级下学期期中英语真题 | https://www.xiaohongshu.com/discovery/item/69eff07700000000230058d7 |
+| 249 | jn-9-eng-a-gaoxin-5school-2025 | 英语 | 九年级 | 高新区 | 2025年12月济南高新区五校联考九年级上学期英语真题 | https://v.douyin.com/7ZKqFOoF2xY/ (https://www.douyin.com/note/7714969171108449576) |
+| 250 | jn-9-math-b-gaoxin-ym1-2026 | 数学 | 九年级 | 高新区 | 2026年4月济南高新区九年级数学一模（学考模拟测试）真题卷 | https://www.xiaohongshu.com/discovery/item/69e2db5f000000001d01db95 |
+| 251 | jn-8-math-a-zhangqiu-fin-2026 | 数学 | 八年级 | 章丘区 | 2026年1月济南市章丘区八年级（上）期末数学真题卷 | https://www.xiaohongshu.com/discovery/item/6b053ab1000000002a01aeac |
+| 252 | jn-8-math-a-zhangqiu-mid-2026 | 数学 | 八年级 | 章丘区 | 2026年11月济南市章丘区八年级（上）期中数学真题卷 | https://www.xiaohongshu.com/discovery/item/6af9b3db0000000024030526 ; https://www.xiaohongshu.com/discovery/item/6af5b3e9000000002a02e472 |
+| 253 | jn-9-math-a-zhangqiu-fin-2024 | 数学 | 九年级 | 章丘区 | 2024年1月济南市章丘区九年级（上）期末数学真题卷（含官方参考答案） | https://v.douyin.com/0LCDVYtZ5-A/ (https://www.douyin.com/note/7330260108364074291) |
+| 254 | jn-8-math-b-zhangqiu-fin-2026 | 数学 | 八年级 | 章丘区 | 2026年6月济南市章丘区八年级（下）期末数学真题卷（含官方参考答案） | https://v.douyin.com/lDfhsxUgnIc/ (https://www.douyin.com/note/7665310424091340986) |
+| 255 | jn-8-math-a-zhangqiu-fin-2024 | 数学 | 八年级 | 章丘区 | 2024年1月济南市章丘区八年级（上）期末数学真题卷（含官方参考答案） | https://v.douyin.com/4bHKf7Kp3ps/ (https://www.douyin.com/note/7328224602952355126) |
