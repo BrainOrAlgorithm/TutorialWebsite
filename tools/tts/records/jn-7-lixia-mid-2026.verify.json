@@ -1,0 +1,2117 @@
+[
+ {
+  "kind": "w",
+  "key": "climbing",
+  "text": "climbing.",
+  "asr": "Next word, climbing.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "swimming-pool",
+  "text": "swimming pool.",
+  "asr": "Next word, swimming pool.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "seven-year-old",
+  "text": "seven-year-old.",
+  "asr": "Next word, seven-year-old.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "wish-sb-well",
+  "text": "wish somebody well.",
+  "asr": "Next word. Wish somebody well.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "hedge",
+  "text": "hedge.",
+  "asr": "Next word, hedge.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "cheese",
+  "text": "cheese.",
+  "asr": "Next word, cheese.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "it-takes-time-to-do-sth",
+  "text": "it takes time to do something.",
+  "asr": "Next word. It takes time to do something.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8280
+ },
+ {
+  "kind": "w",
+  "key": "teeth",
+  "text": "teeth.",
+  "asr": "Next word. Teeth.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "laugh-at-a-joke",
+  "text": "laugh at a joke.",
+  "asr": "Next word, laugh at a joke.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "get-hot",
+  "text": "get hot.",
+  "asr": "Next word, get hot.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "feel-close-to",
+  "text": "feel close to.",
+  "asr": "Next word, feel close to.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "anthropomorphism",
+  "text": "anthropomorphism.",
+  "asr": "Next word, anthropomorphism.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6048
+ },
+ {
+  "kind": "w",
+  "key": "people-like",
+  "text": "people-like.",
+  "asr": "Next word, people like.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "misunderstand",
+  "text": "misunderstand.",
+  "asr": "Next word, misunderstand.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "monkey",
+  "text": "monkey.",
+  "asr": "Next word, monkey.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "bias",
+  "text": "bias.",
+  "asr": "Next word, bias.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "a-part-of",
+  "text": "a part of.",
+  "asr": "Next word, a part of.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "too-few",
+  "text": "too few.",
+  "asr": "Next word, too few.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "origin",
+  "text": "origin.",
+  "asr": "Next word, origin.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "be-important-to",
+  "text": "be important to.",
+  "asr": "Next word. Be important, too.",
+  "wer": 0.333,
+  "dur": 1.11,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "the-chinese",
+  "text": "the Chinese.",
+  "asr": "Next word, the Chinese.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "unesco",
+  "text": "UNESCO.",
+  "asr": "Next word, UNESCO.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "given-name",
+  "text": "given name.",
+  "asr": "Next word, give a name.",
+  "wer": 1.0,
+  "dur": 0.84,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "sounds-good",
+  "text": "Sounds good.",
+  "asr": "Next word, sounds good.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "eleven",
+  "text": "eleven.",
+  "asr": "Next word, 11.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "so-much",
+  "text": "so much.",
+  "asr": "Next word, so much.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "child",
+  "text": "child.",
+  "asr": "Next word, child.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "open-one-s-eyes",
+  "text": "open one's eyes.",
+  "asr": "Next word, open one's eyes.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "go-out-of",
+  "text": "go out of.",
+  "asr": "Next word. Go out of.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "it-doesn-t-matter",
+  "text": "It doesn't matter.",
+  "asr": "Next word. It doesn't matter.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "herself",
+  "text": "herself.",
+  "asr": "Next word, herself.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "class-2-grade-7",
+  "text": "Class 2, Grade 7.",
+  "asr": "Next word. Class 2, grade 7.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7248
+ },
+ {
+  "kind": "w",
+  "key": "best-friend",
+  "text": "best friend.",
+  "asr": "Next word, best friend.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "english-corner",
+  "text": "English Corner.",
+  "asr": "Next word, English corner.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "talk-with-each-other",
+  "text": "talk with each other.",
+  "asr": "Next word, talk with each other.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "come-and-join",
+  "text": "come and join.",
+  "asr": "Next word, come and join.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4224
+ },
+ {
+  "kind": "s",
+  "key": "fe7f3396",
+  "text": "City Park Activity Centre.",
+  "asr": "City Park Activity Center.",
+  "wer": 0.25,
+  "dur": 1.68,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "aa245d04",
+  "text": "Come and enjoy sports, make new friends and relax yourself!",
+  "asr": "Come and enjoy sports, make new friends and relax yourself.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 16536
+ },
+ {
+  "kind": "s",
+  "key": "d262c5b0",
+  "text": "We have many kinds of activities for you in our centre!",
+  "asr": "We have many kinds of activities for you in our center.",
+  "wer": 0.091,
+  "dur": 2.8,
+  "bytes": 14184
+ },
+ {
+  "kind": "s",
+  "key": "f1fbadaa",
+  "text": "Activities: basketball, football, baseball, swimming, climbing.",
+  "asr": "Activities, basketball, football, baseball, swimming, climbing.",
+  "wer": 0.0,
+  "dur": 3.89,
+  "bytes": 17736
+ },
+ {
+  "kind": "s",
+  "key": "3f0069cb",
+  "text": "Places: sports hall, climbing wall, swimming pool, baseball field, football ground.",
+  "asr": "Places, Sports Hall, Climbing Wall, Swimming Pool, Baseball Field, Football Ground",
+  "wer": 0.0,
+  "dur": 4.97,
+  "bytes": 22536
+ },
+ {
+  "kind": "s",
+  "key": "f1e48c44",
+  "text": "Time: Tuesday to Sunday (from nine a.m. to five thirty p.m.).",
+  "asr": "Time Tuesday to Sunday from 9 a.m. to 5 30 p.m.",
+  "wer": 0.0,
+  "dur": 4.25,
+  "bytes": 19728
+ },
+ {
+  "kind": "s",
+  "key": "124dc5e2",
+  "text": "Prices: children under 8: free . aged 8 to 60: ¥20 / person . aged over 60: ¥10 / person.",
+  "asr": "Prices, children under 8, free, aged 8 to 60, 20-slash-person, aged over 60, 10-slash-person.",
+  "wer": 0.125,
+  "dur": 7.8,
+  "bytes": 36048
+ },
+ {
+  "kind": "s",
+  "key": "f46efde8",
+  "text": "Children under 8 need a parent to help with sports.",
+  "asr": "Children under 8 need a parent to help with sports.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "3eb35165",
+  "text": "You can buy food and drinks in the centre.",
+  "asr": "You can buy food and drinks in the center.",
+  "wer": 0.111,
+  "dur": 2.38,
+  "bytes": 11640
+ },
+ {
+  "kind": "s",
+  "key": "c151968a",
+  "text": "Remember to wear swimming caps before swimming.",
+  "asr": "Remember to wear swimming caps before swimming.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 13248
+ },
+ {
+  "kind": "s",
+  "key": "71af3d49",
+  "text": "Workers can help you with climbing.",
+  "asr": "Workers can help you with climbing.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "fce5fcd0",
+  "text": "Please call us at 8675-2341 if you want to know more information.",
+  "asr": "Please call us at 86-7523-41 if you want to know more information.",
+  "wer": 0.304,
+  "dur": 5.95,
+  "bytes": 27528
+ },
+ {
+  "kind": "s",
+  "key": "726e8953",
+  "text": "Khalai and Her Plant Friends.",
+  "asr": "Kalei and her plant friends.",
+  "wer": 0.2,
+  "dur": 1.65,
+  "bytes": 8208
+ },
+ {
+  "kind": "s",
+  "key": "a3571719",
+  "text": "This is Khalai, a seven-year-old African girl.",
+  "asr": "This is Kalei, a seven-year-old African girl.",
+  "wer": 0.111,
+  "dur": 2.95,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "abcc63c2",
+  "text": "Her name means \"the good one\" in Lubukusu.",
+  "asr": "Her name means the good one in Lubyukusu.",
+  "wer": 0.125,
+  "dur": 2.61,
+  "bytes": 12432
+ },
+ {
+  "kind": "s",
+  "key": "c141ce9b",
+  "text": "Khalai loves all plants.",
+  "asr": "Kale loves all plants.",
+  "wer": 0.25,
+  "dur": 1.55,
+  "bytes": 7728
+ },
+ {
+  "kind": "s",
+  "key": "e85492f0",
+  "text": "She always talks to them and wishes them well.",
+  "asr": "She always talks to them and wishes them well.",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 12504
+ },
+ {
+  "kind": "s",
+  "key": "c06b46cf",
+  "text": "Khalai gets up and talks to the orange tree.",
+  "asr": "Kalei gets up and talks to the orange tree.",
+  "wer": 0.111,
+  "dur": 2.31,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "f5cb5462",
+  "text": "\"Please, orange tree, grow big and give us lots of oranges.\"",
+  "asr": "Please, Orange Tree, grow big and give us lots of oranges.",
+  "wer": 0.0,
+  "dur": 3.7,
+  "bytes": 17088
+ },
+ {
+  "kind": "s",
+  "key": "b925bde3",
+  "text": "Khalai always walks to school.",
+  "asr": "Kalei always walks to school.",
+  "wer": 0.2,
+  "dur": 1.78,
+  "bytes": 9144
+ },
+ {
+  "kind": "s",
+  "key": "d18c3fc3",
+  "text": "On the way she talks to the grass.",
+  "asr": "on the way she talks to the grass.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "7fdf3671",
+  "text": "\"Please grass, grow greener and don't dry up.\"",
+  "asr": "Please grass, grow greener, and don't dry up.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "973a5870",
+  "text": "Khalai passes wild flowers.",
+  "asr": "Kalei passes wild flowers.",
+  "wer": 0.25,
+  "dur": 1.81,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "7766b618",
+  "text": "\"Please flowers, keep blooming so I can put you in my hair.\"",
+  "asr": "Please flowers, keep blooming so I can put you in my hair.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14184
+ },
+ {
+  "kind": "s",
+  "key": "17d47ffc",
+  "text": "At school, Khalai talks to the tree in the middle of the yard.",
+  "asr": "At school, Kalei talks to the tree in the middle of the yard.",
+  "wer": 0.077,
+  "dur": 3.23,
+  "bytes": 15312
+ },
+ {
+  "kind": "s",
+  "key": "179a8825",
+  "text": "\"Please tree, grow big and tall so we can read under you.\"",
+  "asr": "Please tree, grow big and tall so we can read under you.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "f248c53c",
+  "text": "Khalai talks to the hedge in her school.",
+  "asr": "Kalei talks to the hedge in her school.",
+  "wer": 0.125,
+  "dur": 1.92,
+  "bytes": 9840
+ },
+ {
+  "kind": "s",
+  "key": "350eaa88",
+  "text": "\"Please grow strong and stop bad people from coming in.\"",
+  "asr": "Please grow strong and stop bad people from coming in.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "01a20ff8",
+  "text": "Khalai passes a banana tree on her way home.",
+  "asr": "Kalei passes a banana tree on her way home.",
+  "wer": 0.111,
+  "dur": 2.63,
+  "bytes": 12432
+ },
+ {
+  "kind": "s",
+  "key": "0d330681",
+  "text": "\"Please, banana tree, give us many bananas this year,\" she says.",
+  "asr": "Please, Banana Tree, give us many bananas this year,\" she says.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 19224
+ },
+ {
+  "kind": "s",
+  "key": "ca8cc9ff",
+  "text": "\"Then I can share them with my little brothers.\"",
+  "asr": "then I can share them with my little brothers.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11664
+ },
+ {
+  "kind": "s",
+  "key": "8f476186",
+  "text": "When Khalai gets home from school, she visits the orange tree again.",
+  "asr": "When Kalei gets home from school, she visits the orange tree again.",
+  "wer": 0.083,
+  "dur": 3.77,
+  "bytes": 17328
+ },
+ {
+  "kind": "s",
+  "key": "ba1b9ee4",
+  "text": "\"Are your oranges ready to eat yet?\" asks Khalai.",
+  "asr": "Are your oranges ready to eat yet? Asks Kali.",
+  "wer": 0.111,
+  "dur": 2.72,
+  "bytes": 12792
+ },
+ {
+  "kind": "s",
+  "key": "6e1c16fc",
+  "text": "\"The oranges are still green,\" says Khalai.",
+  "asr": "The oranges are still green, says Kalai.",
+  "wer": 0.143,
+  "dur": 2.44,
+  "bytes": 11280
+ },
+ {
+  "kind": "s",
+  "key": "ded20999",
+  "text": "\"I will see you tomorrow, orange tree,\" says Khalai.",
+  "asr": "I will see you tomorrow, Orange Tree, says Kalai.",
+  "wer": 0.111,
+  "dur": 2.88,
+  "bytes": 13104
+ },
+ {
+  "kind": "s",
+  "key": "6a278d39",
+  "text": "\"Perhaps then you will have sweet oranges for me!\"",
+  "asr": "Perhaps then you will have sweet oranges for me.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11520
+ },
+ {
+  "kind": "s",
+  "key": "759582df",
+  "text": "Khalai's mother laughs and asks, \"Do you think the plants can really hear you, my child?\"",
+  "asr": "Khali's mother laughs and asks, do you think the plants can really hear you, my child?",
+  "wer": 0.062,
+  "dur": 4.56,
+  "bytes": 22248
+ },
+ {
+  "kind": "s",
+  "key": "fce741f3",
+  "text": "\"I don't know, Mama,\" says Khalai.",
+  "asr": "I don't know, Mama, says Kalei.",
+  "wer": 0.167,
+  "dur": 1.88,
+  "bytes": 8520
+ },
+ {
+  "kind": "s",
+  "key": "eb8380c7",
+  "text": "\"But plants are our friends.",
+  "asr": "But plants are our friends.",
+  "wer": 0.0,
+  "dur": 1.43,
+  "bytes": 7056
+ },
+ {
+  "kind": "s",
+  "key": "7c36ea62",
+  "text": "If we are kind to them, they grow well.",
+  "asr": "If we are kind to them, they grow well.",
+  "wer": 0.0,
+  "dur": 2.04,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "1ad07aef",
+  "text": "We look after them, and they give us fruit and beauty.",
+  "asr": "We look after them, and they give us fruit and beauty.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "8502df69",
+  "text": "We grow up together.\"",
+  "asr": "We grow up together.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6864
+ },
+ {
+  "kind": "s",
+  "key": "a2793150",
+  "text": "Khalai knows that love and good wishes help all living things grow.",
+  "asr": "Kali knows that love and good wishes help all living things grow.",
+  "wer": 0.083,
+  "dur": 4.01,
+  "bytes": 19416
+ },
+ {
+  "kind": "s",
+  "key": "2d50b0f7",
+  "text": "When we take a photo, we often say a funny word.",
+  "asr": "When we take a photo, we often say a funny word.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "2c922cfe",
+  "text": "In English, people say \"Cheese!\"",
+  "asr": "In English, people say cheese.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "cd65f2ae",
+  "text": "In China, people say \"Qie zi!\"",
+  "asr": "In China, people say chia zai.",
+  "wer": 0.333,
+  "dur": 2.05,
+  "bytes": 9792
+ },
+ {
+  "kind": "s",
+  "key": "fa450963",
+  "text": "Why do we say food words when we smile?",
+  "asr": "Why do we say food words when we smile?",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "60fe327b",
+  "text": "The answer is in your mouth.",
+  "asr": "The answer is in your mouth.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "8372c43c",
+  "text": "When you say \"cheese\", you will open your mouth, and your teeth will show.",
+  "asr": "When you say cheese, you will open your mouth and your teeth will show.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "740705c3",
+  "text": "This is very close to a real smile.",
+  "asr": "This is very close to real smile.",
+  "wer": 0.125,
+  "dur": 2.01,
+  "bytes": 10224
+ },
+ {
+  "kind": "s",
+  "key": "9ee33257",
+  "text": "\"Qie zi\" does the same thing.",
+  "asr": "Chiezai does the same thing.",
+  "wer": 0.333,
+  "dur": 1.77,
+  "bytes": 8496
+ },
+ {
+  "kind": "s",
+  "key": "a20916bf",
+  "text": "So the word is not really about food.",
+  "asr": "So the word is not really about food.",
+  "wer": 0.0,
+  "dur": 2.03,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "3cfd4253",
+  "text": "It is only a small trick for the face, but it works.",
+  "asr": "It is only a small trick for the face, but it works.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13392
+ },
+ {
+  "kind": "s",
+  "key": "c4b2fce0",
+  "text": "But the word is not the only trick.",
+  "asr": "But the word is not the only trick.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9768
+ },
+ {
+  "kind": "s",
+  "key": "1220220f",
+  "text": "If someone says \"One, two, three\" and then waits, your smile may become hard and strange.",
+  "asr": "If someone says one, two, three, and then waits, your smile may become hard and strange.",
+  "wer": 0.0,
+  "dur": 5.18,
+  "bytes": 23904
+ },
+ {
+  "kind": "s",
+  "key": "df65ab4b",
+  "text": "A better way is to talk to the person before the photo.",
+  "asr": "A better way is to talk to the person before the photo.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 15192
+ },
+ {
+  "kind": "s",
+  "key": "4ff8376b",
+  "text": "When you laugh at a joke, the photo catches a real smile.",
+  "asr": "When you laugh at a joke, the photo catches a real smile.",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 15720
+ },
+ {
+  "kind": "s",
+  "key": "aa50d0b3",
+  "text": "Remember: a real smile does not last for a long time, so be ready to take the photo at once.",
+  "asr": "Remember, a real smile does not last for a long time, so be ready to take the photo at once.",
+  "wer": 0.0,
+  "dur": 5.8,
+  "bytes": 26472
+ },
+ {
+  "kind": "s",
+  "key": "e0550052",
+  "text": "Talk first, laugh first, and then take the photo.",
+  "asr": "Talk first, laugh first, and then take the photo.",
+  "wer": 0.0,
+  "dur": 2.78,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "2111e933",
+  "text": "Also, a smiling photo is not the only good photo.",
+  "asr": "Also, a smiling photo is not the only good photo.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 15864
+ },
+ {
+  "kind": "s",
+  "key": "0efca2bb",
+  "text": "Look at the old photos in your grandparents' home.",
+  "asr": "Look at the old photos in your grandparents' home.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12456
+ },
+ {
+  "kind": "s",
+  "key": "32745997",
+  "text": "Many people in them look serious and sit very still.",
+  "asr": "Many people in them look serious and sit very still.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14184
+ },
+ {
+  "kind": "s",
+  "key": "c4e71560",
+  "text": "For them, a photo is something big and important, so they want to look serious.",
+  "asr": "For them, a photo is something big and important, so they want to look serious.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 21024
+ },
+ {
+  "kind": "s",
+  "key": "ebfbe6c3",
+  "text": "It could also take a long time for people to take photos at that time.",
+  "asr": "It could also take a long time for people to take photos at that time.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 19128
+ },
+ {
+  "kind": "s",
+  "key": "37cf8a1d",
+  "text": "But now our phones take a photo quickly, so we can take fifty and choose the best one.",
+  "asr": "But now our phones take a photo quickly, so we can take 50 and choose the best one.",
+  "wer": 0.0,
+  "dur": 4.88,
+  "bytes": 23472
+ },
+ {
+  "kind": "s",
+  "key": "04a21670",
+  "text": "So next time, you can say \"Cheese!\", or you can just think of something funny.",
+  "asr": "So next time you can say cheese, or you can just think of something funny.",
+  "wer": 0.0,
+  "dur": 4.18,
+  "bytes": 19440
+ },
+ {
+  "kind": "s",
+  "key": "b0fdf1f6",
+  "text": "A photo with a real feeling is always a good photo.",
+  "asr": "A photo with a real feeling is always a good photo.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15912
+ },
+ {
+  "kind": "s",
+  "key": "411d5064",
+  "text": "When you look at it years later, you will smile again.",
+  "asr": "When you look at it years later, you will smile again.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 14040
+ },
+ {
+  "kind": "s",
+  "key": "2cc171a0",
+  "text": "Nowadays, many posts about cute animals get hot on the Internet quickly.",
+  "asr": "Nowadays, many posts about cute animals get hot on the internet quickly.",
+  "wer": 0.0,
+  "dur": 4.53,
+  "bytes": 21048
+ },
+ {
+  "kind": "s",
+  "key": "52940bd2",
+  "text": "People feel close to these animals because of their happy looks.",
+  "asr": "People feel close to these animals because of their happy looks.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "2636262f",
+  "text": "They love watching little cats play or small dogs run.",
+  "asr": "They love watching little cats play, or small dogs run.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 15408
+ },
+ {
+  "kind": "s",
+  "key": "bd060478",
+  "text": "But animal scientists say sometimes animals look happy, but they may feel worried or angry.",
+  "asr": "But animal scientists say sometimes animals look happy, but they may feel worried or angry.",
+  "wer": 0.0,
+  "dur": 5.61,
+  "bytes": 25656
+ },
+ {
+  "kind": "s",
+  "key": "617feedc",
+  "text": "We cannot tell their feelings only by what we see.",
+  "asr": "We cannot tell their feelings only by what we see.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12960
+ },
+ {
+  "kind": "s",
+  "key": "4c66dd52",
+  "text": "The main reason for this is anthropomorphism.",
+  "asr": "The main reason for this is anthropomorphism.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "20e3e127",
+  "text": "It means we see animals' actions just like people's actions.",
+  "asr": "It means we see animals' actions just like people's actions.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 18672
+ },
+ {
+  "kind": "s",
+  "key": "9fd3cfc9",
+  "text": "Long ago, people thought this was not good.",
+  "asr": "Long ago, people thought this was not good.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 11592
+ },
+ {
+  "kind": "s",
+  "key": "adf56f86",
+  "text": "They said it was wrong to think animals feel just like us.",
+  "asr": "They said it was wrong to think animals feel just like us.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 15216
+ },
+ {
+  "kind": "s",
+  "key": "d2122854",
+  "text": "But now many scientists have new ideas.",
+  "asr": "But now many scientists have new ideas.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "29b814b1",
+  "text": "They believe animals can have real feelings, and some of these \"people-like\" ideas about animals are true.",
+  "asr": "They believe animals can have real feelings, and some of these, people like, ideas about animals are true.",
+  "wer": 0.0,
+  "dur": 6.5,
+  "bytes": 29400
+ },
+ {
+  "kind": "s",
+  "key": "09ea1e30",
+  "text": "We cannot answer this question with a simple yes or no.",
+  "asr": "We cannot answer this question with a simple yes or no.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15864
+ },
+ {
+  "kind": "s",
+  "key": "6cc3b473",
+  "text": "We need to think carefully.",
+  "asr": "We need to think carefully.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "ab1b6c6d",
+  "text": "If we know animals have their own feelings, we can find the real problem of anthropomorphism.",
+  "asr": "If we know animals have their own feelings, we can find the real problem of anthropomorphism.",
+  "wer": 0.0,
+  "dur": 5.61,
+  "bytes": 26520
+ },
+ {
+  "kind": "s",
+  "key": "e78caa7f",
+  "text": "The problem is not whether animals have feelings.",
+  "asr": "The problem is not whether animals have feelings.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "c82ee3a0",
+  "text": "It is that we sometimes misunderstand their true feelings.",
+  "asr": "It is that we sometimes misunderstand their true feelings.",
+  "wer": 0.0,
+  "dur": 3.21,
+  "bytes": 15672
+ },
+ {
+  "kind": "s",
+  "key": "a18853ea",
+  "text": "People can easily understand each other.",
+  "asr": "people can easily understand each other.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "272c2e1b",
+  "text": "It works well when we talk with people.",
+  "asr": "It works well when we talk with people.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "264427ce",
+  "text": "But it may not work for animals.",
+  "asr": "but it may not work for animals.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 8832
+ },
+ {
+  "kind": "s",
+  "key": "6607ac17",
+  "text": "For example, many people think a monkey's big smile means it is happy.",
+  "asr": "For example, many people think a monkey's big smile means it is happy.",
+  "wer": 0.0,
+  "dur": 4.05,
+  "bytes": 19176
+ },
+ {
+  "kind": "s",
+  "key": "ad40b829",
+  "text": "In fact, this look usually shows worry.",
+  "asr": "In fact, this look usually shows worry.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "325c70b3",
+  "text": "The monkey feels not safe and wants to keep away from danger.",
+  "asr": "The monkey feels not safe and wants to keep away from danger.",
+  "wer": 0.0,
+  "dur": 3.45,
+  "bytes": 16416
+ },
+ {
+  "kind": "s",
+  "key": "acbdc3d5",
+  "text": "This is our bias, and we hardly find it in daily life.",
+  "asr": "This is our bias, and we hardly find it in daily life.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15504
+ },
+ {
+  "kind": "s",
+  "key": "07aa7ae1",
+  "text": "We need to study anthropomorphism in a scientific way.",
+  "asr": "We need to study anthropomorphism in a scientific way.",
+  "wer": 0.0,
+  "dur": 3.59,
+  "bytes": 17064
+ },
+ {
+  "kind": "s",
+  "key": "5df87390",
+  "text": "We should not only talk about if animals have people's feelings.",
+  "asr": "We should not only talk about if animals have people's feelings.",
+  "wer": 0.0,
+  "dur": 3.31,
+  "bytes": 16032
+ },
+ {
+  "kind": "s",
+  "key": "bd433585",
+  "text": "We need to find why we easily read animals in our own way.",
+  "asr": "We need to find why we easily red animals in our own way.",
+  "wer": 0.077,
+  "dur": 3.44,
+  "bytes": 16704
+ },
+ {
+  "kind": "s",
+  "key": "4e425683",
+  "text": "This is the best way for us to truly know animals' real feelings.",
+  "asr": "This is the best way for us to truly know animals' real feelings.",
+  "wer": 0.0,
+  "dur": 3.84,
+  "bytes": 18600
+ },
+ {
+  "kind": "s",
+  "key": "f32d4dee",
+  "text": "When Chinese people meet for the first time, they often ask, \"May I know your family name, please?\"",
+  "asr": "When Chinese people meet for the first time, they often ask, may I know your family name please?",
+  "wer": 0.0,
+  "dur": 5.67,
+  "bytes": 26640
+ },
+ {
+  "kind": "s",
+  "key": "11f87257",
+  "text": "They are not just words before a person's name.",
+  "asr": "They are not just words before a person's name.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 13008
+ },
+ {
+  "kind": "s",
+  "key": "ac647d45",
+  "text": "They are a part of Chinese ways of lives.",
+  "asr": "They are a part of Chinese ways of lives.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 11544
+ },
+ {
+  "kind": "s",
+  "key": "edc32ff7",
+  "text": "They also help us learn about Chinese history.",
+  "asr": "They also help us learn about Chinese history.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 13416
+ },
+ {
+  "kind": "s",
+  "key": "324e736f",
+  "text": "Chinese people usually talk about a famous old book.",
+  "asr": "Chinese people usually talk about a famous old book.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15120
+ },
+ {
+  "kind": "s",
+  "key": "2ab230e1",
+  "text": "It is called Baijiaxing and it tells us about Chinese family names.",
+  "asr": "It is called Bai Jiaxing, and it tells us about Chinese family names.",
+  "wer": 0.167,
+  "dur": 4.16,
+  "bytes": 19152
+ },
+ {
+  "kind": "s",
+  "key": "e6d66635",
+  "text": "People wrote it about 1,000 years ago.",
+  "asr": "People wrote it about 1,000 years ago.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 12096
+ },
+ {
+  "kind": "s",
+  "key": "abc790cd",
+  "text": "At that time, it had more than 400 common family names.",
+  "asr": "At that time, it had more than 400 common family names.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 17808
+ },
+ {
+  "kind": "s",
+  "key": "c45c2bd8",
+  "text": "But now, there are at least 5,662 Chinese family names.",
+  "asr": "But now, there are at least 5,662 Chinese family names.",
+  "wer": 0.0,
+  "dur": 4.96,
+  "bytes": 22920
+ },
+ {
+  "kind": "s",
+  "key": "b1125fc5",
+  "text": "Among them, 3,484 are one-character names, 2,032 are two-character names, and 146 are three-character names.",
+  "asr": "Among them, 3,484 are one-character names, 2,032 are two-character names, and 146 are three-character names.",
+  "wer": 0.0,
+  "dur": 10.47,
+  "bytes": 47664
+ },
+ {
+  "kind": "s",
+  "key": "ebb9c2ab",
+  "text": "But it's hard to see three-character names, for there are too few.",
+  "asr": "But it's hard to see three character names, for there are too few.",
+  "wer": 0.0,
+  "dur": 3.38,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "f633e19a",
+  "text": "Chinese family names have a history of more than 4,000 years.",
+  "asr": "Chinese family names have a history of more than 4,000 years.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 20208
+ },
+ {
+  "kind": "s",
+  "key": "fb35b561",
+  "text": "They have changed in the history.",
+  "asr": "They have changed in the history.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8880
+ },
+ {
+  "kind": "s",
+  "key": "cb2b7a05",
+  "text": "It is not easy to know where they all came from.",
+  "asr": "It is not easy to know where they all came from.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "b877e7c3",
+  "text": "Sometimes, one family name has many origins.",
+  "asr": "Sometimes, one family name has many origins.",
+  "wer": 0.0,
+  "dur": 3.11,
+  "bytes": 15264
+ },
+ {
+  "kind": "s",
+  "key": "1e971f89",
+  "text": "Sometimes, lots of names come from the same origin.",
+  "asr": "Sometimes, lots of names come from the same origin.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14808
+ },
+ {
+  "kind": "s",
+  "key": "12421d95",
+  "text": "Chinese family names have a long history.",
+  "asr": "Chinese family names have a long history.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12288
+ },
+ {
+  "kind": "s",
+  "key": "4f081a0a",
+  "text": "Family names are very important to the Chinese.",
+  "asr": "Family names are very important to the Chinese.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "b80c2919",
+  "text": "They are also an important part of Chinese traditions.",
+  "asr": "They are also an important part of Chinese traditions.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "3b271028",
+  "text": "Scientists want to put Chinese family names into UNESCO's Memory, a world program.",
+  "asr": "Scientists want to put Chinese family names into UNESCO's memory, a world program.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 25008
+ },
+ {
+  "kind": "s",
+  "key": "b6be72c3",
+  "text": "They hope more people all over the world can learn about Chinese family names and their origins.",
+  "asr": "They hope more people all over the world can learn about Chinese family names and their origins.",
+  "wer": 0.0,
+  "dur": 5.59,
+  "bytes": 25416
+ },
+ {
+  "kind": "s",
+  "key": "8abdb3fa",
+  "text": "A. Many kids like to talk about their given names.",
+  "asr": "A many kids like to talk about their given names.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "1f22e3f4",
+  "text": "F. We can find many interesting stories in our family trees.",
+  "asr": "F we can find many interesting stories in our family trees.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 17904
+ },
+ {
+  "kind": "s",
+  "key": "c743dc48",
+  "text": "Tom and Amy at the School Sports Meeting.",
+  "asr": "Tom and Amy at the school sports meeting.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11352
+ },
+ {
+  "kind": "s",
+  "key": "15464198",
+  "text": "Tom: Hi, Amy! Come and look! Our school sports meeting is going on.",
+  "asr": "Tom, hi Amy, come and look. Our school sports meeting is going on.",
+  "wer": 0.0,
+  "dur": 4.15,
+  "bytes": 19056
+ },
+ {
+  "kind": "s",
+  "key": "32169dea",
+  "text": "Amy: Wow! It's so busy here. Who is that boy?",
+  "asr": "Amy, wow, it's so busy here. Who is that boy?",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 13824
+ },
+ {
+  "kind": "s",
+  "key": "183140c1",
+  "text": "Tom: He is my classmate, Jack. He will jump in the sports meeting.",
+  "asr": "Tom, he is my classmate Jack. He will jump in the sports meeting.",
+  "wer": 0.0,
+  "dur": 3.85,
+  "bytes": 18168
+ },
+ {
+  "kind": "s",
+  "key": "70fc62ca",
+  "text": "Amy: Cool! Is he good at jumping?",
+  "asr": "Amy, cool. Is he good at jumping?",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "b98abb5a",
+  "text": "Tom: Yes, he is. He likes jumping.",
+  "asr": "Tom, yes he is, he likes jumping.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10536
+ },
+ {
+  "kind": "s",
+  "key": "f6c21770",
+  "text": "Amy: What time is the meeting?",
+  "asr": "Amy, what time is the meeting?",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 9360
+ },
+ {
+  "kind": "s",
+  "key": "9deb6ab9",
+  "text": "Tom: It begins at nine thirty. We can watch it together.",
+  "asr": "Tom, it begins at 9.30. We can watch it together.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "9143a464",
+  "text": "Amy: Great! Where can we put our schoolbags?",
+  "asr": "Amy, great. Where can we put our school bags?",
+  "wer": 0.25,
+  "dur": 2.74,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "3de3c57a",
+  "text": "Tom: There are some lockers. We can put our bags there.",
+  "asr": "Tom, there are some lockers. We can put our bags there.",
+  "wer": 0.0,
+  "dur": 3.11,
+  "bytes": 14976
+ },
+ {
+  "kind": "s",
+  "key": "8959ab19",
+  "text": "Amy: Sounds good.",
+  "asr": "Amy sounds good.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7128
+ },
+ {
+  "kind": "s",
+  "key": "5758e6a2",
+  "text": "Tom: OK. Let's go and watch.",
+  "asr": "Tom, okay. Let's go and watch.",
+  "wer": 0.167,
+  "dur": 2.28,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "fedbe60d",
+  "text": "A good book is like a good friend.",
+  "asr": "A good book is like a good friend.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9144
+ },
+ {
+  "kind": "s",
+  "key": "8f495bd6",
+  "text": "I love reading in my free time.",
+  "asr": "I love reading in my free time.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "b4133d51",
+  "text": "My name is Mary.",
+  "asr": "My name is Mary.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6408
+ },
+ {
+  "kind": "s",
+  "key": "77fb5d9d",
+  "text": "I am a student in a middle school.",
+  "asr": "I am a student in a middle school.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "11d8357a",
+  "text": "I am eleven years old.",
+  "asr": "I am 11 years old.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "54e58a2c",
+  "text": "I want to tell you why I like reading books so much.",
+  "asr": "I want to tell you why I like reading books so much.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "2b638b77",
+  "text": "I think we can find answers to our questions from different books.",
+  "asr": "I think we can find answers to our questions from different books.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 16944
+ },
+ {
+  "kind": "s",
+  "key": "4fe5622c",
+  "text": "I know a nice book.",
+  "asr": "I know a nice book.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "902badd3",
+  "text": "Its name is The Stories for the Kids.",
+  "asr": "Its name is the Stories for the Kids.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10848
+ },
+ {
+  "kind": "s",
+  "key": "e17f6b79",
+  "text": "The book has many stories for young children.",
+  "asr": "The book has many stories for young children.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 11568
+ },
+ {
+  "kind": "s",
+  "key": "99e86869",
+  "text": "They are nice and they can tell you many useful things.",
+  "asr": "They are nice, and they can tell you many useful things.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "8b7793a7",
+  "text": "I often read it before I go to bed.",
+  "asr": "I often read it before I go to bed.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "7ddc42be",
+  "text": "It is very good and I like it so much.",
+  "asr": "It is very good, and I like it so much.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11424
+ },
+ {
+  "kind": "s",
+  "key": "10093d63",
+  "text": "I like science books, too.",
+  "asr": "I like science books, too.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7416
+ },
+ {
+  "kind": "s",
+  "key": "1ff3be73",
+  "text": "They are like my science teachers.",
+  "asr": "They are like my science teachers.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 9072
+ },
+ {
+  "kind": "s",
+  "key": "d6713aea",
+  "text": "I can learn a lot.",
+  "asr": "I can learn a lot.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6288
+ },
+ {
+  "kind": "s",
+  "key": "e392d4fb",
+  "text": "I once read a book and it tells me when the cat eats fish.",
+  "asr": "I once read a book, and it tells me when the cat eats fish.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 15312
+ },
+ {
+  "kind": "s",
+  "key": "708e47af",
+  "text": "When you go to another city by bus, it may take a long time.",
+  "asr": "When you go to another city by bus, it may take a long time.",
+  "wer": 0.0,
+  "dur": 3.55,
+  "bytes": 16968
+ },
+ {
+  "kind": "s",
+  "key": "c427a713",
+  "text": "It doesn't matter.",
+  "asr": "It doesn't matter.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5256
+ },
+ {
+  "kind": "s",
+  "key": "25dfba83",
+  "text": "You can read storybooks.",
+  "asr": "You can read storybooks.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "02202bb0",
+  "text": "There is a lot of fun in the stories.",
+  "asr": "There is a lot of fun in the stories.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "1d6973db",
+  "text": "It can make your trip great.",
+  "asr": "It can make your trip great.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7080
+ },
+ {
+  "kind": "s",
+  "key": "c00bca0a",
+  "text": "Reading also helps me open my eyes.",
+  "asr": "Reading also helps me open my eyes.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 11256
+ },
+ {
+  "kind": "s",
+  "key": "5dc2bb5a",
+  "text": "It helps me know more about the world.",
+  "asr": "It helps me know more about the world.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "4fe01f2b",
+  "text": "Sometimes I read books in the library after school.",
+  "asr": "Sometimes, I read books in the library after school.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "8af4b822",
+  "text": "There are all kinds of books here.",
+  "asr": "There are all kinds of books here.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "2fa99ca2",
+  "text": "My teacher always says reading is helpful.",
+  "asr": "My teacher always says reading is helpful.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 12000
+ },
+ {
+  "kind": "s",
+  "key": "d196fa56",
+  "text": "I often read books for half an hour every day.",
+  "asr": "I often read books for half an hour every day.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "5f6f77c3",
+  "text": "My mom buys new books for me as my birthday gift.",
+  "asr": "My mom buys new books for me as my birthday gift.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14328
+ },
+ {
+  "kind": "s",
+  "key": "e36daf30",
+  "text": "I feel really happy when I get them.",
+  "asr": "I feel really happy when I get them.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "d2f13db5",
+  "text": "I think books are my best friends.",
+  "asr": "I think books are my best friends.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 8880
+ },
+ {
+  "kind": "s",
+  "key": "4c9bd6b7",
+  "text": "I hope more students can start reading.",
+  "asr": "I hope more students can start reading.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10704
+ },
+ {
+  "kind": "s",
+  "key": "abe09103",
+  "text": "When you read, you can go to many new places.",
+  "asr": "When you read, you can go to many new places.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "60ec2278",
+  "text": "You don't need to go out of your home.",
+  "asr": "You don't need to go out of your home.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7776
+ },
+ {
+  "kind": "s",
+  "key": "d117109e",
+  "text": "Books bring me great joy, so I want to keep reading every day.",
+  "asr": "Books bring me great joy, so I want to keep reading every day.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16560
+ },
+ {
+  "kind": "s",
+  "key": "8a79cb64",
+  "text": "Small Help Is Great Love.",
+  "asr": "Small help is great love.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 7656
+ },
+ {
+  "kind": "s",
+  "key": "5ca5da40",
+  "text": "Mrs. White is an old woman.",
+  "asr": "Mrs. White is an old woman.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 8832
+ },
+ {
+  "kind": "s",
+  "key": "d138b0bc",
+  "text": "She lives with her little cat on a quiet street.",
+  "asr": "She lives with her little cat on a quiet street.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "94d808cf",
+  "text": "There is a small food shop near her home.",
+  "asr": "There's a small food shop near her home.",
+  "wer": 0.222,
+  "dur": 2.09,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "64962733",
+  "text": "Every morning, she goes to the shop and gets one free piece of bread.",
+  "asr": "Every morning, she goes to the shop and gets one free piece of bread.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 18648
+ },
+ {
+  "kind": "s",
+  "key": "999a01ad",
+  "text": "The shop owner is a kind man and always gives her the bread with a smile.",
+  "asr": "The shop owner is a kind man and always gives her the bread with a smile.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 19464
+ },
+ {
+  "kind": "s",
+  "key": "4eec6491",
+  "text": "People on the street see this every day.",
+  "asr": "People on the street see this every day.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "68571694",
+  "text": "Some talk about it when they meet.",
+  "asr": "Some talk about it when they meet.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 8568
+ },
+ {
+  "kind": "s",
+  "key": "6879353b",
+  "text": "They all think Mrs. White is poor, but they are wrong.",
+  "asr": "They all think Mrs. White is poor, but they are wrong.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "9b59b341",
+  "text": "One morning, a young girl follows Mrs. White.",
+  "asr": "One morning, a young girl follows Mrs. White.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13512
+ },
+ {
+  "kind": "s",
+  "key": "196fee78",
+  "text": "She finds the old woman never eats the bread herself.",
+  "asr": "She finds the old woman never eats the bread herself.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15456
+ },
+ {
+  "kind": "s",
+  "key": "705cbb14",
+  "text": "She walks to a small park and gives the bread to three little cats.",
+  "asr": "She walks to a small park and gives the bread to three little cats.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16584
+ },
+ {
+  "kind": "s",
+  "key": "6685d057",
+  "text": "When people hear about the story, they all feel very warm.",
+  "asr": "When people hear about the story, they all feel very warm.",
+  "wer": 0.0,
+  "dur": 3.21,
+  "bytes": 14592
+ },
+ {
+  "kind": "s",
+  "key": "079bf7f6",
+  "text": "Many people spend much time with the cats every week.",
+  "asr": "Many people spend much time with the cats every week.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 14184
+ },
+ {
+  "kind": "s",
+  "key": "2ef04ae1",
+  "text": "They bring food to the park and look after them well.",
+  "asr": "They bring food to the park and look after them well.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 12840
+ },
+ {
+  "kind": "s",
+  "key": "b930623e",
+  "text": "Small help is great love.",
+  "asr": "Small help is great love.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 7968
+ },
+ {
+  "kind": "s",
+  "key": "cfaeb170",
+  "text": "Everyone can do a little thing for others in everyday life.",
+  "asr": "Everyone can do a little thing for others in everyday life.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 16584
+ },
+ {
+  "kind": "s",
+  "key": "f2225304",
+  "text": "It is nice for us to make the world full of love.",
+  "asr": "It is nice for us to make the world full of love.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "58ae0b71",
+  "text": "Dear Peter.",
+  "asr": "Dear Peter,",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4104
+ },
+ {
+  "kind": "s",
+  "key": "d376a3c8",
+  "text": "Welcome to our school.",
+  "asr": "Welcome to our school.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6672
+ },
+ {
+  "kind": "s",
+  "key": "7e699705",
+  "text": "I'm Li Hua.",
+  "asr": "I'm Li Hua.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4704
+ },
+ {
+  "kind": "s",
+  "key": "0fd2fe74",
+  "text": "I'm 13 years old, and I'm in Class 2, Grade 7.",
+  "asr": "I'm 13 years old, and I'm in Class II, Grade 7.",
+  "wer": 0.091,
+  "dur": 3.45,
+  "bytes": 16104
+ },
+ {
+  "kind": "s",
+  "key": "2027ca6e",
+  "text": "I have many hobbies, such as reading and playing basketball.",
+  "asr": "I have many hobbies, such as reading and playing basketball.",
+  "wer": 0.0,
+  "dur": 3.45,
+  "bytes": 16680
+ },
+ {
+  "kind": "s",
+  "key": "d7a1f79d",
+  "text": "My best friend is my deskmate.",
+  "asr": "My best friend is my deskmate.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9096
+ },
+ {
+  "kind": "s",
+  "key": "b3631623",
+  "text": "He is outgoing and helpful.",
+  "asr": "He is outgoing and helpful.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8208
+ },
+ {
+  "kind": "s",
+  "key": "4b76ca7e",
+  "text": "We often play basketball together after school, and he always helps me with my maths.",
+  "asr": "We often play basketball together after school, and he always helps me with my maths.",
+  "wer": 0.0,
+  "dur": 4.96,
+  "bytes": 23856
+ },
+ {
+  "kind": "s",
+  "key": "525dbf6b",
+  "text": "Our school life is busy but interesting.",
+  "asr": "Our school life is busy, but interesting.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11808
+ },
+ {
+  "kind": "s",
+  "key": "7b873afd",
+  "text": "My favourite school activity is the English Corner.",
+  "asr": "My favorite school activity is the English Corner.",
+  "wer": 0.125,
+  "dur": 2.92,
+  "bytes": 13824
+ },
+ {
+  "kind": "s",
+  "key": "7a5fa98e",
+  "text": "Every Friday afternoon, we sing English songs, play games and talk with each other in English.",
+  "asr": "Every Friday afternoon, we sing English songs, play games, and talk with each other in English.",
+  "wer": 0.0,
+  "dur": 5.74,
+  "bytes": 26664
+ },
+ {
+  "kind": "s",
+  "key": "2798ccde",
+  "text": "It's really fun, and I can learn a lot there.",
+  "asr": "It's really fun, and I can learn a lot there.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 11568
+ },
+ {
+  "kind": "s",
+  "key": "c4c2efbe",
+  "text": "You can come and join us!",
+  "asr": "You can come and join us.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "62659235",
+  "text": "I hope you will enjoy your life in China.",
+  "asr": "I hope you will enjoy your life in China.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9984
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
