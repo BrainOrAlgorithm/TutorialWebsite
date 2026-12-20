@@ -1,0 +1,2306 @@
+[
+ {
+  "kind": "w",
+  "key": "have-a-cold",
+  "text": "have a cold.",
+  "asr": "Next word. Have a cold.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "backache",
+  "text": "backache.",
+  "asr": "Next word. Backache.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "consultation",
+  "text": "consultation.",
+  "asr": "Next word, consultation.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "account",
+  "text": "account.",
+  "asr": "next word account",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "log-in",
+  "text": "log in.",
+  "asr": "Next word, log in.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "audio",
+  "text": "audio.",
+  "asr": "Next word, audio.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "set-a-time",
+  "text": "set a time.",
+  "asr": "Next word, set a time.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "prescription",
+  "text": "prescription.",
+  "asr": "Next word, prescription.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "say-goodbye",
+  "text": "say goodbye.",
+  "asr": "Next word. Say goodbye.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "create-an-account",
+  "text": "create an account.",
+  "asr": "Next word, create an account.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "personal-information",
+  "text": "personal information.",
+  "asr": "Next word, personal information.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 7080
+ },
+ {
+  "kind": "w",
+  "key": "audio-call",
+  "text": "audio call.",
+  "asr": "Next word, audio call.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "sport",
+  "text": "sport.",
+  "asr": "Next word, sport.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "hockey",
+  "text": "hockey.",
+  "asr": "Next word, hockey.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "tennis",
+  "text": "tennis.",
+  "asr": "Next word, tennis.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "thursday",
+  "text": "Thursday.",
+  "asr": "Next word, Thursday.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "usa",
+  "text": "USA.",
+  "asr": "Next word, USA.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "at-the-weekend",
+  "text": "at the weekend.",
+  "asr": "Next word, at the weekend.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "keyboard",
+  "text": "keyboard.",
+  "asr": "Next word, keyboard.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "argentina",
+  "text": "Argentina.",
+  "asr": "Next word, Argentina.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "football",
+  "text": "football.",
+  "asr": "Next word, football.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "on-tv",
+  "text": "on TV.",
+  "asr": "Next word on TV.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "brush-up-on",
+  "text": "brush up on.",
+  "asr": "Next word, brush up on.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "brazilian",
+  "text": "Brazilian.",
+  "asr": "Next word, Brazilian.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "uk",
+  "text": "UK.",
+  "asr": "Next word, UK.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "teenage",
+  "text": "teenage.",
+  "asr": "Next word. Teenage.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "unloved",
+  "text": "unloved.",
+  "asr": "Next word. Unloved.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "openly",
+  "text": "openly.",
+  "asr": "Next word, openly.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "or",
+  "text": "or.",
+  "asr": "next word, or",
+  "wer": 0.0,
+  "dur": 0.48,
+  "bytes": 2016
+ },
+ {
+  "kind": "w",
+  "key": "get-worse",
+  "text": "get worse.",
+  "asr": "Next word. Get worse.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "calmly",
+  "text": "calmly.",
+  "asr": "Next word, calmly.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "acceptable",
+  "text": "acceptable.",
+  "asr": "Next word. Acceptable.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "get-one-s-own-way",
+  "text": "get one's own way.",
+  "asr": "Next word, get one's own way.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "fall-out",
+  "text": "fall out.",
+  "asr": "Next word, fall out.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "middle-ground",
+  "text": "middle ground.",
+  "asr": "Next word, middle ground.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "coral",
+  "text": "coral.",
+  "asr": "Next word, coral.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "rounded",
+  "text": "rounded.",
+  "asr": "Next word, rounded.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "be-rich-in",
+  "text": "be rich in.",
+  "asr": "Next word, be rich in.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "mineral",
+  "text": "mineral.",
+  "asr": "Next word, mineral.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "nutrient",
+  "text": "nutrient.",
+  "asr": "Next word, nutrient.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "be-basic-to",
+  "text": "be basic to.",
+  "asr": "Next word. Be basic too.",
+  "wer": 0.333,
+  "dur": 1.0,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "be-made-up-of",
+  "text": "be made up of.",
+  "asr": "Next word, be made up of.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "cactus",
+  "text": "cactus.",
+  "asr": "Next word, cactus.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "be-different-in",
+  "text": "be different in.",
+  "asr": "Next word, be different in.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "formation",
+  "text": "formation.",
+  "asr": "Next word, formation.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "marine",
+  "text": "marine.",
+  "asr": "Next word, Marine.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "disagree-with",
+  "text": "disagree with.",
+  "asr": "Next word, disagree with.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "unhelpful",
+  "text": "unhelpful.",
+  "asr": "Next word, unhelpful.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "in-the-right-way",
+  "text": "in the right way.",
+  "asr": "Next word, in the right way.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "on-one-s-mind",
+  "text": "on one's mind.",
+  "asr": "Next word on one's mind.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "would-like-sb-to-do-sth",
+  "text": "would like somebody to do something.",
+  "asr": "Next word, would like somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8856
+ },
+ {
+  "kind": "w",
+  "key": "if-i-were",
+  "text": "if I were.",
+  "asr": "Next word, if I were.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "be-there-for-sb",
+  "text": "be there for somebody.",
+  "asr": "Next word. Be there for somebody.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "ask-for-advice",
+  "text": "ask for advice.",
+  "asr": "Next word, ask for advice.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "for-sure",
+  "text": "for sure.",
+  "asr": "Next word, for sure.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "move-off",
+  "text": "move something off.",
+  "asr": "Next word, move something off.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5424
+ },
+ {
+  "kind": "w",
+  "key": "it-s-better-to-do-sth",
+  "text": "it's better to do something.",
+  "asr": "Next word, it's better to do something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6984
+ },
+ {
+  "kind": "w",
+  "key": "12-year-old",
+  "text": "12-year-old.",
+  "asr": "Next word, 12-year-old.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "notice-sb-sth-doing",
+  "text": "notice somebody doing.",
+  "asr": "Next word, notice somebody doing.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6456
+ },
+ {
+  "kind": "w",
+  "key": "waist",
+  "text": "waist.",
+  "asr": "Next word, waste.",
+  "wer": 1.0,
+  "dur": 0.69,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "as-hard-as-one-could",
+  "text": "as hard as one could.",
+  "asr": "Next word. As hard as one could.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6408
+ },
+ {
+  "kind": "w",
+  "key": "it-wasn-t-long-before",
+  "text": "it wasn't long before.",
+  "asr": "Next word, it wasn't long before.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "be-free-to-do",
+  "text": "be free to do.",
+  "asr": "Next word, be free to do.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "heimlich-maneuver",
+  "text": "Heimlich Maneuver.",
+  "asr": "Next word, Heimlich maneuver.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "suffering",
+  "text": "suffering.",
+  "asr": "Next word, suffering.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "in-real-life",
+  "text": "in real life.",
+  "asr": "Next word, in real life.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "be-determined-to-do",
+  "text": "be determined to do.",
+  "asr": "Next word, be determined to do.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "drive-back",
+  "text": "drive back.",
+  "asr": "Next word, drive back.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "fall-off",
+  "text": "fall off.",
+  "asr": "Next word, fall off.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "see-the-dentist",
+  "text": "see the dentist.",
+  "asr": "Next word. See the dentist.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 6072
+ },
+ {
+  "kind": "w",
+  "key": "qingming-festival",
+  "text": "Qingming Festival.",
+  "asr": "Next word, Qingming Festival.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "than-usual",
+  "text": "than usual.",
+  "asr": "Next word, then usual.",
+  "wer": 0.5,
+  "dur": 0.86,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "educator",
+  "text": "educator.",
+  "asr": "Next word, educator.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "advise",
+  "text": "advise.",
+  "asr": "Next word, advise.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "inspire-sb-to-do",
+  "text": "inspire somebody to do.",
+  "asr": "Next word, inspire somebody to do.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
+  "key": "step-outside",
+  "text": "step outside.",
+  "asr": "Next word, step outside.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "public-transport",
+  "text": "public transport.",
+  "asr": "Next word, public transport.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5904
+ },
+ {
+  "kind": "w",
+  "key": "bamboo-shoot",
+  "text": "bamboo shoot.",
+  "asr": "Next word, bamboo shoot.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "never-until",
+  "text": "never something until.",
+  "asr": "Next word, never something until.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6984
+ },
+ {
+  "kind": "w",
+  "key": "physical-and-mental-health",
+  "text": "physical and mental health.",
+  "asr": "Next word, physical and mental health.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7824
+ },
+ {
+  "kind": "w",
+  "key": "do-calligraphy",
+  "text": "do calligraphy.",
+  "asr": "Next word, do calligraphy.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "get-into-a-fight",
+  "text": "get into a fight.",
+  "asr": "Next word, get into a fight.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "write-to-sb",
+  "text": "write to somebody.",
+  "asr": "Next word. Write to somebody.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "should",
+  "text": "should.",
+  "asr": "Next word, should.",
+  "wer": 0.0,
+  "dur": 0.54,
+  "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "be-sorry-to-hear-about",
+  "text": "be sorry to hear about.",
+  "asr": "Next word. Be sorry to hear about.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
+  "key": "be-hard-on-oneself",
+  "text": "be hard on oneself.",
+  "asr": "Next word. Be hard on oneself.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5640
+ },
+ {
+  "kind": "s",
+  "key": "abae6514",
+  "text": "As a fast and great way, the online medical consultation is coming into people's lives, more and more people are choosing to use mobile phones for online consultation.",
+  "asr": "As a fast and great way, the online medical consultation is coming into people's lives. More and more people are choosing to use mobile phones for online consultation.",
+  "wer": 0.0,
+  "dur": 10.51,
+  "bytes": 48432
+ },
+ {
+  "kind": "s",
+  "key": "a29a7ccd",
+  "text": "Here are the steps.",
+  "asr": "Here are the steps.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5664
+ },
+ {
+  "kind": "s",
+  "key": "bcfbf659",
+  "text": "Open the app.",
+  "asr": "Open the app.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4800
+ },
+ {
+  "kind": "s",
+  "key": "cbd1154c",
+  "text": "Create an account (if you don't have one).",
+  "asr": "Create an account if you don't have one.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 10440
+ },
+ {
+  "kind": "s",
+  "key": "14632ca8",
+  "text": "Log in (if you have one).",
+  "asr": "Log in if you have one.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "826ac67c",
+  "text": "Fill in your personal information.",
+  "asr": "Fill in your personal information.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 10248
+ },
+ {
+  "kind": "s",
+  "key": "d5c41246",
+  "text": "Choose a doctor.",
+  "asr": "Choose a doctor.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5232
+ },
+ {
+  "kind": "s",
+  "key": "0628ec61",
+  "text": "Choose the way of consultation, video call, audio call, or text message.",
+  "asr": "Choose the way of consultation, video call, audio call, or text message.",
+  "wer": 0.0,
+  "dur": 4.66,
+  "bytes": 21576
+ },
+ {
+  "kind": "s",
+  "key": "ecae656a",
+  "text": "Pay for the consultation.",
+  "asr": "Pay for the consultation.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "e90da4f1",
+  "text": "Set a time to talk to the doctor.",
+  "asr": "Set a time to talk to the doctor.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "a0ebb678",
+  "text": "Wait for the doctor and prepare for it (Get your questions ready, like if you have a sore throat or a cough.).",
+  "asr": "Wait for the doctor and prepare for it. Get your questions ready, like if you have a sore throat or a cough.",
+  "wer": 0.0,
+  "dur": 5.79,
+  "bytes": 26904
+ },
+ {
+  "kind": "s",
+  "key": "19d00462",
+  "text": "Talk to the doctor.",
+  "asr": "Talk to the doctor.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6000
+ },
+ {
+  "kind": "s",
+  "key": "cea223de",
+  "text": "Get the prescription or advice.",
+  "asr": "Get the prescription or advice.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 8952
+ },
+ {
+  "kind": "s",
+  "key": "87ac0883",
+  "text": "Say goodbye and thanks.",
+  "asr": "Say goodbye and thanks.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 6888
+ },
+ {
+  "kind": "s",
+  "key": "66dfef99",
+  "text": "Hey everyone!",
+  "asr": "Hey, everyone.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4752
+ },
+ {
+  "kind": "s",
+  "key": "b91ebf90",
+  "text": "I was just talking with my friends about how we all spend our free time, and we each had our own \"perfect plan\".",
+  "asr": "I was just talking with my friends about how we all spend our free time, and we each had our own, perfect plan.",
+  "wer": 0.0,
+  "dur": 6.51,
+  "bytes": 30360
+ },
+ {
+  "kind": "s",
+  "key": "4c042890",
+  "text": "How about you?",
+  "asr": "How about you?",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 4992
+ },
+ {
+  "kind": "s",
+  "key": "5539a043",
+  "text": "Please share with us!",
+  "asr": "Please share with us.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "3e233bbd",
+  "text": "Sally, Australia.",
+  "asr": "Sallie Australia.",
+  "wer": 0.5,
+  "dur": 1.25,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "e39a3b13",
+  "text": "I love sports.",
+  "asr": "I love sports.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5880
+ },
+ {
+  "kind": "s",
+  "key": "759cacee",
+  "text": "I play hockey, tennis and basketball.",
+  "asr": "I play hockey, tennis, and basketball.",
+  "wer": 0.0,
+  "dur": 2.39,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "35fef297",
+  "text": "My favourite sport is hockey.",
+  "asr": "My favorite sport is hockey.",
+  "wer": 0.2,
+  "dur": 1.74,
+  "bytes": 8280
+ },
+ {
+  "kind": "s",
+  "key": "5d7dd8aa",
+  "text": "I play in a girls' team at the hockey club.",
+  "asr": "I play in a girl's team at the hockey club.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "ec14334d",
+  "text": "We practice on Mondays and Thursdays, and we play matches on Saturdays or Sundays.",
+  "asr": "We practice on Mondays and Thursdays, and we play matches on Saturdays or Sundays.",
+  "wer": 0.0,
+  "dur": 5.41,
+  "bytes": 26016
+ },
+ {
+  "kind": "s",
+  "key": "1fa8dcc4",
+  "text": "Justin, USA.",
+  "asr": "Justin, USA.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 6936
+ },
+ {
+  "kind": "s",
+  "key": "22449a6a",
+  "text": "I play music at the weekend.",
+  "asr": "I play music at the weekend.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "3943744a",
+  "text": "I love music!",
+  "asr": "I love music.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5760
+ },
+ {
+  "kind": "s",
+  "key": "db8d447b",
+  "text": "I play the keyboards and the guitar.",
+  "asr": "I play the keyboards and the guitar.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "1719eccb",
+  "text": "I listen to music every day when I walk the dog.",
+  "asr": "I listen to music every day when I walk the dog.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 13584
+ },
+ {
+  "kind": "s",
+  "key": "e7635123",
+  "text": "I dream of having a band one day.",
+  "asr": "I dream of having a band one day.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9816
+ },
+ {
+  "kind": "s",
+  "key": "e90a8074",
+  "text": "Alejo, Argentina.",
+  "asr": "Allajaw, Argentina.",
+  "wer": 0.5,
+  "dur": 1.45,
+  "bytes": 7248
+ },
+ {
+  "kind": "s",
+  "key": "d01eacbc",
+  "text": "I play football at the weekend.",
+  "asr": "I play football at the weekend.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "0b15149d",
+  "text": "It's my favourite sport.",
+  "asr": "It's my favorite sport.",
+  "wer": 0.25,
+  "dur": 1.5,
+  "bytes": 7248
+ },
+ {
+  "kind": "s",
+  "key": "a9c4859a",
+  "text": "I go to the club at nine o'clock on Saturdays.",
+  "asr": "I go to the club at 9 o'clock on Saturdays.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "76fccda7",
+  "text": "Then I practice and stay at the club all day.",
+  "asr": "then I practice and stay at the club all day.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12000
+ },
+ {
+  "kind": "s",
+  "key": "c55f6203",
+  "text": "I have many friends and they are kind.",
+  "asr": "I have many friends and they are kind.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9168
+ },
+ {
+  "kind": "s",
+  "key": "1e3e3ec6",
+  "text": "I watch football matches on TV on weekdays.",
+  "asr": "I watch football matches on TV on weekdays.",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "b5e4f932",
+  "text": "Thiago, Brazil.",
+  "asr": "Thiago, Brazil.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6360
+ },
+ {
+  "kind": "s",
+  "key": "987360b3",
+  "text": "I love cooking!",
+  "asr": "I love cooking.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5448
+ },
+ {
+  "kind": "s",
+  "key": "66059865",
+  "text": "In my free time, I love trying new recipes and brushing up on my cooking skills.",
+  "asr": "In my free time, I love trying new recipes and brushing up on my cooking skills.",
+  "wer": 0.0,
+  "dur": 5.04,
+  "bytes": 22848
+ },
+ {
+  "kind": "s",
+  "key": "789e160e",
+  "text": "After school, I especially enjoy making Brazilian food for my family.",
+  "asr": "After school, I especially enjoy making Brazilian food for my family.",
+  "wer": 0.0,
+  "dur": 4.36,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "7011a47d",
+  "text": "Sarah, UK.",
+  "asr": "Sarah, UK",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 4992
+ },
+ {
+  "kind": "s",
+  "key": "710769b2",
+  "text": "When I'm free on cold winter days, I read.",
+  "asr": "When I'm free on cold winter days, I read.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 12288
+ },
+ {
+  "kind": "s",
+  "key": "24eb5fd8",
+  "text": "On sunny days, I ride my bike.",
+  "asr": "On sunny days, I ride my bike.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "5ba8a953",
+  "text": "I go to a park near my home and I meet friends there.",
+  "asr": "I go to a park near my home, and I meet friends there.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14064
+ },
+ {
+  "kind": "s",
+  "key": "0f984076",
+  "text": "We all ride our bikes.",
+  "asr": "We all ride our bikes.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 6744
+ },
+ {
+  "kind": "s",
+  "key": "7915614d",
+  "text": "It's great fun!",
+  "asr": "It's great fun.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5376
+ },
+ {
+  "kind": "s",
+  "key": "17f61b59",
+  "text": "Conflict is a part of life, especially with friends and family during our teenage years.",
+  "asr": "Conflict is a part of life, especially with friends and family during our teenage years.",
+  "wer": 0.0,
+  "dur": 5.34,
+  "bytes": 24960
+ },
+ {
+  "kind": "s",
+  "key": "75df0962",
+  "text": "It can make us feel uncomfortable, lonely, or even unloved.",
+  "asr": "It can make us feel uncomfortable, lonely, or even unloved.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 17760
+ },
+ {
+  "kind": "s",
+  "key": "be913ada",
+  "text": "If we don't deal with conflict well, it can hurt our relationship.",
+  "asr": "If we don't deal with conflict well, it can hurt our relationship.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17568
+ },
+ {
+  "kind": "s",
+  "key": "696d33ac",
+  "text": "However, if we work together to solve the problem in a healthy way, it can make our relationship stronger.",
+  "asr": "However, if we work together to solve the problem in a healthy way, it can make our relationship stronger.",
+  "wer": 0.0,
+  "dur": 6.14,
+  "bytes": 28800
+ },
+ {
+  "kind": "s",
+  "key": "7f496479",
+  "text": "Here are some useful ways.",
+  "asr": "Here are some useful ways.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "ebf2987b",
+  "text": "When conflict comes, it's best to talk about it openly.",
+  "asr": "When conflict comes, it's best to talk about it openly.",
+  "wer": 0.0,
+  "dur": 3.28,
+  "bytes": 15336
+ },
+ {
+  "kind": "s",
+  "key": "fa8d5e33",
+  "text": "Or things will only get worse, especially if both sides feel angry but don't say anything.",
+  "asr": "Or things will only get worse, especially if both sides feel angry but don't say anything.",
+  "wer": 0.0,
+  "dur": 5.57,
+  "bytes": 25464
+ },
+ {
+  "kind": "s",
+  "key": "206a39d9",
+  "text": "Remember that conflict can never be solved by shouting.",
+  "asr": "Remember that conflict can never be solved by shouting.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15552
+ },
+ {
+  "kind": "s",
+  "key": "f4fcadd6",
+  "text": "Instead, find a good time to talk calmly with the other person.",
+  "asr": "Instead, find a good time to talk calmly with the other person.",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "ccd4b4e8",
+  "text": "This helps start a conversation rather than an argument.",
+  "asr": "This helps start a conversation rather than an argument.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 15648
+ },
+ {
+  "kind": "s",
+  "key": "64db37e6",
+  "text": "When you're describing how you feel or saying what you'd like to happen, you want the other person to listen to you.",
+  "asr": "When you're describing how you feel or saying what you'd like to happen, you want the other person to listen to you.",
+  "wer": 0.0,
+  "dur": 5.83,
+  "bytes": 27888
+ },
+ {
+  "kind": "s",
+  "key": "5c238b7a",
+  "text": "In the same way, when the other person is talking, it's important not to interrupt but to pay attention to the other person, or you'll never understand his or her thoughts.",
+  "asr": "In the same way, when the other person is talking, it's important not to interrupt, but to pay attention to the other person, or you'll never understand his or her thoughts.",
+  "wer": 0.0,
+  "dur": 10.1,
+  "bytes": 47040
+ },
+ {
+  "kind": "s",
+  "key": "35a78d27",
+  "text": "You should also notice the other person's feelings, even if you feel very differently.",
+  "asr": "You should also notice the other person's feelings, even if you feel very differently.",
+  "wer": 0.0,
+  "dur": 4.72,
+  "bytes": 23184
+ },
+ {
+  "kind": "s",
+  "key": "403b2f40",
+  "text": "Dealing with conflict isn't about one person winning and the other losing.",
+  "asr": "Dealing with conflict isn't about one person winning and the other losing.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 20808
+ },
+ {
+  "kind": "s",
+  "key": "68cb44f5",
+  "text": "It's about finding a solution that's acceptable to both sides.",
+  "asr": "It's about finding a solution that's acceptable to both sides.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17400
+ },
+ {
+  "kind": "s",
+  "key": "daf2df44",
+  "text": "If you both stick to getting your own way completely, either the conflict will continue or you'll end up falling out.",
+  "asr": "If you both stick to getting your own way completely, either the conflict will continue or you'll end up falling out.",
+  "wer": 0.0,
+  "dur": 6.44,
+  "bytes": 29808
+ },
+ {
+  "kind": "s",
+  "key": "411f4dd1",
+  "text": "Instead, work together to find a middle ground.",
+  "asr": "Instead, work together to find a middle ground.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13440
+ },
+ {
+  "kind": "s",
+  "key": "1c9aa15d",
+  "text": "This way will help you solve problems positively.",
+  "asr": "This way will help you solve problems positively.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 12888
+ },
+ {
+  "kind": "s",
+  "key": "90324fa9",
+  "text": "Sand, whether it's on the beach or in the desert, seems simple and the same.",
+  "asr": "Sand, whether it's on the beach or in the desert, seems simple and the same.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 18912
+ },
+ {
+  "kind": "s",
+  "key": "a71d76a1",
+  "text": "But in fact, there are many differences between the two types of sand.",
+  "asr": "But in fact, there are many differences between the two types of sand.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 18000
+ },
+ {
+  "kind": "s",
+  "key": "60638022",
+  "text": "Let's explore these differences and learn about them.",
+  "asr": "Let's explore these differences and learn about them.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13392
+ },
+ {
+  "kind": "s",
+  "key": "87fe7516",
+  "text": "Beach sand is usually made of small pieces of shells, coral, and other sea animals and plants.",
+  "asr": "Beach sand is usually made of small pieces of shells, coral, and other sea animals and plants.",
+  "wer": 0.0,
+  "dur": 6.0,
+  "bytes": 28152
+ },
+ {
+  "kind": "s",
+  "key": "c007a7d7",
+  "text": "Over time, waves and the running water break these larger pieces into smaller ones, which then form the sand we see on beaches.",
+  "asr": "Over time, waves in the running water break these larger pieces into smaller ones, which then form the sand we see on beaches.",
+  "wer": 0.043,
+  "dur": 7.78,
+  "bytes": 36000
+ },
+ {
+  "kind": "s",
+  "key": "0d5aec60",
+  "text": "Beach sand is often smooth and rounded, giving people a pleasant feeling.",
+  "asr": "Beach sand is often smooth and rounded, giving people a pleasant feeling.",
+  "wer": 0.0,
+  "dur": 4.14,
+  "bytes": 19512
+ },
+ {
+  "kind": "s",
+  "key": "ad696989",
+  "text": "It's also rich in minerals and nutrients that come from the ocean and land around it.",
+  "asr": "It's also rich in minerals and nutrients that come from the ocean and land around it.",
+  "wer": 0.0,
+  "dur": 5.09,
+  "bytes": 24048
+ },
+ {
+  "kind": "s",
+  "key": "8793474e",
+  "text": "Because of the minerals, beach sand can support many kinds of sea life.",
+  "asr": "Because of the minerals, beach sand can support many kinds of sea life.",
+  "wer": 0.0,
+  "dur": 4.01,
+  "bytes": 19440
+ },
+ {
+  "kind": "s",
+  "key": "144b3f3c",
+  "text": "These small animals live on the beach, feeding on natural matter.",
+  "asr": "These small animals live on the beach, feeding on natural matter.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 18096
+ },
+ {
+  "kind": "s",
+  "key": "54b73c6e",
+  "text": "They are basic to the health of beach ecosystems.",
+  "asr": "They are basic to the health of beach ecosystems.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "76ad92ea",
+  "text": "Desert sand, on the other hand, is made up of tiny pieces of rock and stone that have been broken down by wind.",
+  "asr": "Desert sand, on the other hand, is made up of tiny pieces of rock and stone that have been broken down by wind.",
+  "wer": 0.0,
+  "dur": 6.75,
+  "bytes": 30840
+ },
+ {
+  "kind": "s",
+  "key": "280fc1fb",
+  "text": "It's usually dry and not smooth, with sharp parts that can be uncomfortable to touch.",
+  "asr": "It's usually dry and not smooth, with sharp parts that can be uncomfortable to touch.",
+  "wer": 0.0,
+  "dur": 5.0,
+  "bytes": 23232
+ },
+ {
+  "kind": "s",
+  "key": "8f18f3eb",
+  "text": "Desert sand is short of the minerals and nutrients found in beach sand, making the desert a much harder environment for life to live in.",
+  "asr": "Desert sand is short of the minerals and nutrients found in beach sand, making the desert a much harder environment for life to live in.",
+  "wer": 0.0,
+  "dur": 8.19,
+  "bytes": 38184
+ },
+ {
+  "kind": "s",
+  "key": "1d2ac649",
+  "text": "Because of the hard environment, some plants and animals have special body structures for living in deserts.",
+  "asr": "Because of the hard environment, some plants and animals have special body structures for living in deserts.",
+  "wer": 0.0,
+  "dur": 6.25,
+  "bytes": 29352
+ },
+ {
+  "kind": "s",
+  "key": "ab5feb5b",
+  "text": "For example, cactuses have developed thick leaves to store water, while animals like camels have developed to store water in their bodies.",
+  "asr": "For example, cactuses have developed thick leaves to store water, while animals like camels have developed to store water in their bodies.",
+  "wer": 0.0,
+  "dur": 8.28,
+  "bytes": 38400
+ },
+ {
+  "kind": "s",
+  "key": "e15892cf",
+  "text": "Beach sand and desert sand are different in their formation, shapes, and the environment they are in.",
+  "asr": "Beach sand and desert sand are different in their formation, shapes, and the environment they are in.",
+  "wer": 0.0,
+  "dur": 5.92,
+  "bytes": 26352
+ },
+ {
+  "kind": "s",
+  "key": "6994c1e2",
+  "text": "Beach sand is rich in minerals and nutrients, supporting different kinds of marine life, while desert sand is dry and poor, with few plants and animals able to live there.",
+  "asr": "Beach sand is rich in minerals and nutrients, supporting different kinds of marine life, while desert sand is dry and poor, with few plants and animals able to live there.",
+  "wer": 0.0,
+  "dur": 10.91,
+  "bytes": 50448
+ },
+ {
+  "kind": "s",
+  "key": "932b2f59",
+  "text": "Understanding these differences can help enjoy the unique beauty of each type of sand.",
+  "asr": "Understanding these differences can help enjoy the unique beauty of each type of sand.",
+  "wer": 0.0,
+  "dur": 5.12,
+  "bytes": 24648
+ },
+ {
+  "kind": "s",
+  "key": "368d2e6f",
+  "text": "What to Do When a Friend Asks for Advice.",
+  "asr": "What to do when a friend asks for advice.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "12883de5",
+  "text": "\"What do you think I should do?\" your friend asks, sitting beside you and waiting for an answer.",
+  "asr": "What do you think I should do? Your friend asks, sitting beside you and waiting for an answer.",
+  "wer": 0.0,
+  "dur": 4.91,
+  "bytes": 23472
+ },
+ {
+  "kind": "s",
+  "key": "78b1c525",
+  "text": "This is not an easy situation.",
+  "asr": "This is not an easy situation.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "f4d19150",
+  "text": "If you say something your friend disagrees with or something unhelpful, you might feel that you have let her down.",
+  "asr": "If you say something your friend disagrees with or something unhelpful, you might feel that you have let her down.",
+  "wer": 0.0,
+  "dur": 6.02,
+  "bytes": 29256
+ },
+ {
+  "kind": "s",
+  "key": "677695e9",
+  "text": "It's natural to want to give a solution when someone comes to you with a problem.",
+  "asr": "It's natural to want to give a solution when someone comes to you with a problem.",
+  "wer": 0.0,
+  "dur": 4.3,
+  "bytes": 20544
+ },
+ {
+  "kind": "s",
+  "key": "6ae8523b",
+  "text": "It's also easy to just say, \"Everything will be OK.\"",
+  "asr": "It's also easy to just say, everything will be okay.",
+  "wer": 0.1,
+  "dur": 3.29,
+  "bytes": 15600
+ },
+ {
+  "kind": "s",
+  "key": "b13c22b1",
+  "text": "This is not really helpful to your friend.",
+  "asr": "This is not really helpful to your friend.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10680
+ },
+ {
+  "kind": "s",
+  "key": "60eeec82",
+  "text": "But we often say that just because we feel we need to say something.",
+  "asr": "But we often say that just because we feel we need to say something.",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 18720
+ },
+ {
+  "kind": "s",
+  "key": "9909912e",
+  "text": "We are happy that our friend came to us for help, even if we don't really think we can help.",
+  "asr": "We are happy that our friend came to us for help, even if we don't really think we can help.",
+  "wer": 0.0,
+  "dur": 4.69,
+  "bytes": 21912
+ },
+ {
+  "kind": "s",
+  "key": "11bbdce3",
+  "text": "So is it always a good idea to give advice?",
+  "asr": "So is it always a good idea to give advice?",
+  "wer": 0.0,
+  "dur": 2.51,
+  "bytes": 12336
+ },
+ {
+  "kind": "s",
+  "key": "d9a30b70",
+  "text": "The answer is yes, but we should do it in the right way.",
+  "asr": "The answer is yes, but we should do it in the right way.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14688
+ },
+ {
+  "kind": "s",
+  "key": "2079d575",
+  "text": "In fact, friends often just want someone to listen.",
+  "asr": "In fact, friends often just want someone to listen.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 14904
+ },
+ {
+  "kind": "s",
+  "key": "40245b9e",
+  "text": "Try to find out whether they are really asking for advice, or just want to talk about what is on their mind.",
+  "asr": "Try to find out whether they are really asking for advice or just want to talk about what is on their mind.",
+  "wer": 0.0,
+  "dur": 5.71,
+  "bytes": 26880
+ },
+ {
+  "kind": "s",
+  "key": "6a3f2d19",
+  "text": "Sometimes talking alone can make people feel better.",
+  "asr": "Sometimes talking alone can make people feel better.",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 15024
+ },
+ {
+  "kind": "s",
+  "key": "a44975fb",
+  "text": "After listening, you can ask, \"Would you like me to give you some advice?\"",
+  "asr": "After listening, you can ask, would you like me to give you some advice?",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 19008
+ },
+ {
+  "kind": "s",
+  "key": "76194698",
+  "text": "It is also important to be honest.",
+  "asr": "It is also important to be honest.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "0554086c",
+  "text": "If you can't think of a way to solve your friend's problem, just say so.",
+  "asr": "If you can't think of a way to solve your friend's problem, just say so.",
+  "wer": 0.0,
+  "dur": 3.61,
+  "bytes": 16968
+ },
+ {
+  "kind": "s",
+  "key": "305a0637",
+  "text": "Your friend will not be upset.",
+  "asr": "Your friend will not be upset.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 8616
+ },
+ {
+  "kind": "s",
+  "key": "0daa67ff",
+  "text": "You can still listen carefully and try to put yourself in her shoes.",
+  "asr": "You can still listen carefully and try to put yourself in her shoes.",
+  "wer": 0.0,
+  "dur": 3.62,
+  "bytes": 17424
+ },
+ {
+  "kind": "s",
+  "key": "cbbb68cf",
+  "text": "Then you can go away and try to think of something helpful.",
+  "asr": "Then you can go away and try to think of something helpful.",
+  "wer": 0.0,
+  "dur": 3.16,
+  "bytes": 14760
+ },
+ {
+  "kind": "s",
+  "key": "5ccea1c3",
+  "text": "You can ask yourself \"What would I do if I were in that situation?\"",
+  "asr": "You can ask yourself, what would I do if I were in that situation?",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 17256
+ },
+ {
+  "kind": "s",
+  "key": "35fa3101",
+  "text": "Later you can go back to your friend with some helpful ideas.",
+  "asr": "Later you can go back to your friend with some helpful ideas.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "9982822f",
+  "text": "Sometimes a problem does not go away quickly.",
+  "asr": "Sometimes, a problem does not go away quickly.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 13248
+ },
+ {
+  "kind": "s",
+  "key": "b79695e9",
+  "text": "It is hard to listen to your friend repeat the same thing, but you cannot help.",
+  "asr": "It is hard to listen to your friend repeat the same thing, but you cannot help.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 18264
+ },
+ {
+  "kind": "s",
+  "key": "216d899f",
+  "text": "However, your friend will be thankful if you just let her \"talk it out\".",
+  "asr": "However, your friend will be thankful if you just let her talk it out.",
+  "wer": 0.0,
+  "dur": 3.83,
+  "bytes": 17904
+ },
+ {
+  "kind": "s",
+  "key": "2e3df7e4",
+  "text": "Just being there for her may be all you need to do.",
+  "asr": "Just being there for her may be all you need to do.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 11784
+ },
+ {
+  "kind": "s",
+  "key": "f84af955",
+  "text": "A: Hey, Mat. You look worried. What's the matter?",
+  "asr": "Hey, hey Matt, you look worried. What's the matter?",
+  "wer": 0.222,
+  "dur": 2.72,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "399478d2",
+  "text": "B: I just read the article about the typhoon in the magazine.",
+  "asr": "B, I just read the article about the typhoon in the magazine.",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16176
+ },
+ {
+  "kind": "s",
+  "key": "6dc5cf8d",
+  "text": "A: Really? When did it happen?",
+  "asr": "A really? When did it happen?",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "372d6afc",
+  "text": "B: It landed at 9 o'clock on July 23rd.",
+  "asr": "B. It landed at 9 o'clock on July 23rd.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 15240
+ },
+ {
+  "kind": "s",
+  "key": "05ec7d83",
+  "text": "A: Was it very serious?",
+  "asr": "A. Was it very serious?",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "b18aa184",
+  "text": "B: Not very serious for most people. Many people were well-prepared. But one family got hurt badly.",
+  "asr": "Be not very serious for most people. Many people were well prepared, but one family got hurt badly.",
+  "wer": 0.056,
+  "dur": 6.22,
+  "bytes": 28104
+ },
+ {
+  "kind": "s",
+  "key": "9908356d",
+  "text": "A: I'm sorry to hear that. What was the family doing during the typhoon?",
+  "asr": "A. I'm sorry to hear that. What was the family doing during the typhoon?",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 19872
+ },
+ {
+  "kind": "s",
+  "key": "60e1de38",
+  "text": "B: They were driving home from their relatives' house.",
+  "asr": "B. They were driving home from their relative's house.",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 14112
+ },
+ {
+  "kind": "s",
+  "key": "5dc0cdb2",
+  "text": "A: Oh, no! It's too dangerous to travel during a typhoon.",
+  "asr": "A. Oh no. It's too dangerous to travel during a typhoon.",
+  "wer": 0.091,
+  "dur": 3.76,
+  "bytes": 17592
+ },
+ {
+  "kind": "s",
+  "key": "6355658b",
+  "text": "B: You are right. And the typhoon was worse than they expected.",
+  "asr": "B, you are right, and the typhoon was worse than they expected.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 17352
+ },
+ {
+  "kind": "s",
+  "key": "ecb4bf8d",
+  "text": "A: That's really bad. We need to prepare something before the typhoon comes.",
+  "asr": "A. That's really bad. We need to prepare something before the typhoon comes.",
+  "wer": 0.0,
+  "dur": 4.24,
+  "bytes": 19944
+ },
+ {
+  "kind": "s",
+  "key": "928e40c4",
+  "text": "B: That's for sure. We could cover our windows and move our things off the floor.",
+  "asr": "B, that's for sure. We could cover our windows and move our things off the floor.",
+  "wer": 0.0,
+  "dur": 4.55,
+  "bytes": 21360
+ },
+ {
+  "kind": "s",
+  "key": "b50b7fb0",
+  "text": "A: That's good! And it's better to stay inside during the typhoon.",
+  "asr": "A, that's good, and it's better to stay inside during the typhoon.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 17112
+ },
+ {
+  "kind": "s",
+  "key": "b2473515",
+  "text": "Maya Miller is a 12-year-old girl from New York.",
+  "asr": "Maya Miller is a 12-year-old girl from New York.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "89668104",
+  "text": "That day, during lunch in the school dining hall, she noticed something unexpected happening.",
+  "asr": "That day, during lunch in the school dining hall, she noticed something unexpected happening.",
+  "wer": 0.0,
+  "dur": 5.02,
+  "bytes": 22872
+ },
+ {
+  "kind": "s",
+  "key": "3a592ba1",
+  "text": "Her friend Nancy held a hand to her own throat without a word.",
+  "asr": "Her friend Nancy held a hand to her own throat without a word.",
+  "wer": 0.0,
+  "dur": 3.65,
+  "bytes": 16824
+ },
+ {
+  "kind": "s",
+  "key": "0ef4f3db",
+  "text": "Her face quickly turned red, then blue.",
+  "asr": "Her face quickly turned red, then blue.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "3242265c",
+  "text": "Though Nancy was unable to speak, Maya knew she was having trouble breathing.",
+  "asr": "Though Nancy was unable to speak, Maya knew she was having trouble breathing.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20112
+ },
+ {
+  "kind": "s",
+  "key": "2e29c451",
+  "text": "Right away, Maya jumped from her seat and stood behind Nancy.",
+  "asr": "Right away, Maya jumped from her seat and stood behind Nancy.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "a52b0c17",
+  "text": "She pushed Nancy a bit forward, put her arms around Nancy's waist, and then pressed as hard as she could.",
+  "asr": "She pushed Nancy a bit forward, put her arms around Nancy's waist, and then pressed as hard as she could.",
+  "wer": 0.0,
+  "dur": 6.34,
+  "bytes": 29544
+ },
+ {
+  "kind": "s",
+  "key": "730ce2e6",
+  "text": "It wasn't long before a piece of hot dog came out of Nancy's throat.",
+  "asr": "It wasn't long before a piece of hot dog came out of Nancy's throat.",
+  "wer": 0.0,
+  "dur": 3.87,
+  "bytes": 17976
+ },
+ {
+  "kind": "s",
+  "key": "f216f5d5",
+  "text": "Thanks to her quick action, Nancy was free to breathe again.",
+  "asr": "Thanks to her quick action, Nancy was free to breathe again.",
+  "wer": 0.0,
+  "dur": 3.38,
+  "bytes": 16296
+ },
+ {
+  "kind": "s",
+  "key": "f1e9d849",
+  "text": "\"I didn't really think about it, I just did it,\" said Maya.",
+  "asr": "I didn't really think about it, I just did it,\" said Maya.",
+  "wer": 0.0,
+  "dur": 3.11,
+  "bytes": 14520
+ },
+ {
+  "kind": "s",
+  "key": "9a8fdffa",
+  "text": "\"I wasn't scared at all, and I knew that I had to do something fast, so I did.\"",
+  "asr": "I wasn't scared at all, and I knew that I had to do something fast, so I did.",
+  "wer": 0.0,
+  "dur": 4.4,
+  "bytes": 21048
+ },
+ {
+  "kind": "s",
+  "key": "3dd666a8",
+  "text": "And she did it just right.",
+  "asr": "and she did it just right.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7368
+ },
+ {
+  "kind": "s",
+  "key": "d0afb631",
+  "text": "Most surprisingly, Maya had just learned the Heimlich Maneuver for less than 24 hours!",
+  "asr": "Most surprisingly, Maya had just learned the Heimlich maneuver for less than 24 hours.",
+  "wer": 0.0,
+  "dur": 5.4,
+  "bytes": 25800
+ },
+ {
+  "kind": "s",
+  "key": "f8ff6aee",
+  "text": "She often took part in a \"Kids at Home\" safety class.",
+  "asr": "She often took part in a kids-at-home safety class.",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 14520
+ },
+ {
+  "kind": "s",
+  "key": "c1e54f45",
+  "text": "At the class, she and other children learned basic first aid and practiced how to help each other.",
+  "asr": "At the class, she and other children learned basic first aid and practiced how to help each other.",
+  "wer": 0.0,
+  "dur": 5.37,
+  "bytes": 24768
+ },
+ {
+  "kind": "s",
+  "key": "bb8a0f04",
+  "text": "Maya was a really fast learner!",
+  "asr": "Maya was a really fast learner.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 10224
+ },
+ {
+  "kind": "s",
+  "key": "5da7961c",
+  "text": "She used what she'd learnt and stopped her friend's suffering in real life.",
+  "asr": "She used what she'd learned and stopped her friends suffering in real life.",
+  "wer": 0.077,
+  "dur": 3.95,
+  "bytes": 18840
+ },
+ {
+  "kind": "s",
+  "key": "521ce1ac",
+  "text": "A few days later, Maya was given an award by the head teacher Ms. Clark.",
+  "asr": "A few days later, Maya was given an award by the head teacher Ms. Clark.",
+  "wer": 0.0,
+  "dur": 4.29,
+  "bytes": 19608
+ },
+ {
+  "kind": "s",
+  "key": "c7f923fa",
+  "text": "\"We take pride in Maya for her action in such a difficult situation.",
+  "asr": "We take pride in Maya for her action in such a difficult situation.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 18936
+ },
+ {
+  "kind": "s",
+  "key": "21068f4e",
+  "text": "And she dealt with the problem very well.\"",
+  "asr": "and she dealt with the problem very well.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 10560
+ },
+ {
+  "kind": "s",
+  "key": "5c2116e8",
+  "text": "Maya also gave students some advice: try to stay calm when accidents happen and learn first aid so that we can think of solutions quickly.",
+  "asr": "Maya also gave students some advice. Try to stay calm when accidents happen and learn first aid so that we can think of solutions quickly.",
+  "wer": 0.0,
+  "dur": 8.36,
+  "bytes": 38952
+ },
+ {
+  "kind": "s",
+  "key": "d1ce387e",
+  "text": "Maya was also excited to get a personal tour of a hospital because she dreamed of becoming a doctor.",
+  "asr": "Maya was also excited to get a personal tour of a hospital because she dreamed of becoming a doctor.",
+  "wer": 0.0,
+  "dur": 5.86,
+  "bytes": 27984
+ },
+ {
+  "kind": "s",
+  "key": "fa02ad58",
+  "text": "\"I am determined to help more people,\" she said.",
+  "asr": "I am determined to help more people,\" she said.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12072
+ },
+ {
+  "kind": "s",
+  "key": "b4737503",
+  "text": "\"That would be cool to work in a hospital.\"",
+  "asr": "That would be cool to work in a hospital.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10584
+ },
+ {
+  "kind": "s",
+  "key": "ac88fbe8",
+  "text": "Hangzhou first introduced the spring break for primary and middle school students in 2004, and it has developed into a national plan this year.",
+  "asr": "Hangzhou first introduced the spring break for primary and middle school students in 2004, and it has developed into a national plan this year.",
+  "wer": 0.0,
+  "dur": 9.04,
+  "bytes": 42144
+ },
+ {
+  "kind": "s",
+  "key": "b54dfdc1",
+  "text": "Instead of being a local test, it is now a widely popular plan in many places.",
+  "asr": "Instead of being a local test, it is now a widely popular plan in many places.",
+  "wer": 0.0,
+  "dur": 5.14,
+  "bytes": 24120
+ },
+ {
+  "kind": "s",
+  "key": "160c50d8",
+  "text": "Spring break dates are different across the country, usually lasting two or three days.",
+  "asr": "Spring break dates are different across the country, usually lasting two or three days.",
+  "wer": 0.0,
+  "dur": 4.97,
+  "bytes": 23448
+ },
+ {
+  "kind": "s",
+  "key": "0b5c9d09",
+  "text": "In many places, it is connected with the Qingming Festival holiday to give students a longer rest than usual.",
+  "asr": "In many places, it is connected with the Qingming Festival holiday to give students a longer rest than usual.",
+  "wer": 0.0,
+  "dur": 6.9,
+  "bytes": 32496
+ },
+ {
+  "kind": "s",
+  "key": "fef4c79c",
+  "text": "Educators advise that it's important for schools not to give homework during the break, allowing teenagers to get close to nature freely.",
+  "asr": "Educators advise that it's important for schools not to give homework during the break, allowing teenagers to get close to nature freely.",
+  "wer": 0.0,
+  "dur": 8.19,
+  "bytes": 38592
+ },
+ {
+  "kind": "s",
+  "key": "8eb50fba",
+  "text": "They believe that staying away from heavy homework is good for students' physical and mental health.",
+  "asr": "They believe that staying away from heavy homework is good for students' physical and mental health.",
+  "wer": 0.0,
+  "dur": 5.32,
+  "bytes": 25032
+ },
+ {
+  "kind": "s",
+  "key": "0f4fb942",
+  "text": "To inspire students to step outside, many places also provide special things, including free tickets and public transport.",
+  "asr": "To inspire students to step outside, many places also provide special things, including free tickets and public transport.",
+  "wer": 0.0,
+  "dur": 7.94,
+  "bytes": 36456
+ },
+ {
+  "kind": "s",
+  "key": "a657105f",
+  "text": "Visitors can also enjoy different wonderful spring-time activities.",
+  "asr": "Visitors can also enjoy different wonderful springtime activities.",
+  "wer": 0.222,
+  "dur": 4.31,
+  "bytes": 20520
+ },
+ {
+  "kind": "s",
+  "key": "0a81e750",
+  "text": "For example, they can experience digging bamboo shoots in a Sichuan forest or hiking among green tea plants at Mengding Mountain.",
+  "asr": "For example, they can experience digging bamboo shoots in a Sichuan forest or hiking among green tea plants at Mengding Mountain.",
+  "wer": 0.0,
+  "dur": 8.11,
+  "bytes": 36792
+ },
+ {
+  "kind": "s",
+  "key": "09503139",
+  "text": "While reducing stress, the holiday holds deep educational meanings.",
+  "asr": "While reducing stress, the holiday holds deep educational meanings.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 18960
+ },
+ {
+  "kind": "s",
+  "key": "755f789d",
+  "text": "After all, students will never know how wonderful the world is until they experience it themselves.",
+  "asr": "After all, students will never know how wonderful the world is until they experience it themselves.",
+  "wer": 0.0,
+  "dur": 5.94,
+  "bytes": 27168
+ },
+ {
+  "kind": "s",
+  "key": "58ae0b71",
+  "text": "Dear Peter.",
+  "asr": "Dear Peter,",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4104
+ },
+ {
+  "kind": "s",
+  "key": "82dd35a3",
+  "text": "I'm sorry to hear about your volleyball match.",
+  "asr": "I'm sorry to hear about your volleyball match.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11400
+ },
+ {
+  "kind": "s",
+  "key": "ce6e73bf",
+  "text": "Don't be too hard on yourself.",
+  "asr": "Don't be too hard on yourself.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7632
+ },
+ {
+  "kind": "s",
+  "key": "4d4c4a76",
+  "text": "Everyone makes mistakes.",
+  "asr": "Everyone makes mistakes.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7560
+ },
+ {
+  "kind": "s",
+  "key": "5390e8bd",
+  "text": "To stay positive, learn from the mistake instead of blaming yourself.",
+  "asr": "To stay positive, learn from the mistake instead of blaming yourself.",
+  "wer": 0.0,
+  "dur": 3.87,
+  "bytes": 19104
+ },
+ {
+  "kind": "s",
+  "key": "2567eeb4",
+  "text": "Practice more with your teammates, and you'll play better next time.",
+  "asr": "Practice more with your teammates and you'll play better next time.",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16488
+ },
+ {
+  "kind": "s",
+  "key": "2e8c41b5",
+  "text": "As for your trip, I think Mount Tai is worth visiting.",
+  "asr": "As for your trip, I think Mount Thai is worth visiting.",
+  "wer": 0.091,
+  "dur": 3.09,
+  "bytes": 14616
+ },
+ {
+  "kind": "s",
+  "key": "410edaf6",
+  "text": "It is one of the most famous natural wonders in China, with beautiful views and a long history.",
+  "asr": "It is one of the most famous natural wonders in China, with beautiful views and a long history.",
+  "wer": 0.0,
+  "dur": 5.69,
+  "bytes": 27984
+ },
+ {
+  "kind": "s",
+  "key": "7df11aae",
+  "text": "The sunrise from the top is amazing.",
+  "asr": "The sunrise from the top is amazing.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10152
+ },
+ {
+  "kind": "s",
+  "key": "5ea49bfc",
+  "text": "Besides, it is near my hometown, so I can show you around.",
+  "asr": "Besides, it is near my hometown, so I can show you around.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16416
+ },
+ {
+  "kind": "s",
+  "key": "fb096f0d",
+  "text": "Looking forward to seeing you!",
+  "asr": "Looking forward to seeing you!",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7752
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
