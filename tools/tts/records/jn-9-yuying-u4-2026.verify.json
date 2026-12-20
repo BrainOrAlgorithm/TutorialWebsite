@@ -1,0 +1,2549 @@
+[
+ {
+  "kind": "w",
+  "key": "write-out",
+  "text": "write out.",
+  "asr": "Next word. Write out.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "keep-in-one-s-mind",
+  "text": "keep something in one's mind.",
+  "asr": "Next word, keep something in one's mind.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7152
+ },
+ {
+  "kind": "w",
+  "key": "formula",
+  "text": "formula.",
+  "asr": "Next word, formula.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "go-to-sleep",
+  "text": "go to sleep.",
+  "asr": "Next word, go to sleep.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "it-s-a-good-idea-to-do-sth",
+  "text": "it's a good idea to do something.",
+  "asr": "Next word. It's a good idea to do something.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 8784
+ },
+ {
+  "kind": "w",
+  "key": "have-a-discussion-about",
+  "text": "have a discussion about.",
+  "asr": "Next word, have a discussion about.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "be-certain-to-do-sth",
+  "text": "be certain to do something.",
+  "asr": "Next word, be certain to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6336
+ },
+ {
+  "kind": "w",
+  "key": "paradise",
+  "text": "paradise.",
+  "asr": "Next word, paradise.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "smell-like",
+  "text": "smell like.",
+  "asr": "Next word, smell like.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "brightest",
+  "text": "brightest.",
+  "asr": "Next word. Brightest.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "bamboo-pole",
+  "text": "bamboo pole.",
+  "asr": "Next word, bamboo pole.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "good-job",
+  "text": "Good job!",
+  "asr": "Next word. Good job.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "stay-with",
+  "text": "stay with.",
+  "asr": "Next word, stay with.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "collage",
+  "text": "collage.",
+  "asr": "Next word, collage.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "make-a-comeback",
+  "text": "make a comeback.",
+  "asr": "Next word. Make a comeback.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "cut-out-of",
+  "text": "cut something out of something.",
+  "asr": "Next word, cut something out of something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7344
+ },
+ {
+  "kind": "w",
+  "key": "a-pair-of-scissors",
+  "text": "a pair of scissors.",
+  "asr": "Next word, a pair of scissors.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "cheap",
+  "text": "cheap.",
+  "asr": "Next word, cheap.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2544
+ },
+ {
+  "kind": "w",
+  "key": "thrift-store",
+  "text": "thrift store.",
+  "asr": "Next word, thrift store.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "junk-mail",
+  "text": "junk mail.",
+  "asr": "Next word, junk mail.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "packaging",
+  "text": "packaging.",
+  "asr": "Next word. Packaging.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "ready-to-go",
+  "text": "ready to go.",
+  "asr": "Next word, ready to go.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "consider-doing-sth",
+  "text": "consider doing something.",
+  "asr": "Next word. Consider doing something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 7104
+ },
+ {
+  "kind": "w",
+  "key": "get-ideas-from",
+  "text": "get ideas from.",
+  "asr": "Next word, get ideas from.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "map-out",
+  "text": "map out.",
+  "asr": "Next word. Map out.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "fluid",
+  "text": "fluid.",
+  "asr": "Next word, fluid.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "move-around",
+  "text": "move around.",
+  "asr": "Next word, move around.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "get-it-right",
+  "text": "get it right.",
+  "asr": "Next word. Get it right.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "follow-one-s-heart",
+  "text": "follow one's heart.",
+  "asr": "Next word, follow one's heart.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "work-of-art",
+  "text": "work of art.",
+  "asr": "Next word, work of art.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "less-about-more-about",
+  "text": "less about something more about something.",
+  "asr": "Next word. Less about something more about something.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 10056
+ },
+ {
+  "kind": "w",
+  "key": "perfection",
+  "text": "perfection.",
+  "asr": "Next word, perfection.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "self-expression",
+  "text": "self-expression.",
+  "asr": "Next word, self-expression.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5976
+ },
+ {
+  "kind": "w",
+  "key": "as-much-as",
+  "text": "as much as.",
+  "asr": "Next word, as much as...",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-sth-sth",
+  "text": "call somebody something.",
+  "asr": "Next word, call somebody something.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "large-amounts-of",
+  "text": "large amounts of.",
+  "asr": "Next word, large amounts of.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5736
+ },
+ {
+  "kind": "w",
+  "key": "give-out",
+  "text": "give out.",
+  "asr": "Next word, give out.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "deadly",
+  "text": "deadly.",
+  "asr": "Next word, deadly.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "air-conditioner",
+  "text": "air conditioner.",
+  "asr": "Next word, air conditioner.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "prevent-from-doing-sth",
+  "text": "prevent something from doing something.",
+  "asr": "Next word, prevent something from doing something.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 9048
+ },
+ {
+  "kind": "w",
+  "key": "transpiration",
+  "text": "transpiration.",
+  "asr": "Next word, transpiration.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "a-bit-of",
+  "text": "a bit of.",
+  "asr": "Next word, a bit of.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "reflective",
+  "text": "reflective.",
+  "asr": "Next word, reflective.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "greenhouse-gas",
+  "text": "greenhouse gas.",
+  "asr": "Next word, greenhouse gas.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "warming",
+  "text": "warming.",
+  "asr": "Next word, warming.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "protein",
+  "text": "protein.",
+  "asr": "Next word. Protein.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "sugary",
+  "text": "sugary.",
+  "asr": "Next word, sugary.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "milk-chocolate",
+  "text": "milk chocolate.",
+  "asr": "Next word, milk chocolate.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "oily",
+  "text": "oily.",
+  "asr": "Next word, oily.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "dark-chocolate",
+  "text": "dark chocolate.",
+  "asr": "Next word, dark chocolate.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "vitamin",
+  "text": "vitamin.",
+  "asr": "Next word, vitamin.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "surprisingly",
+  "text": "surprisingly.",
+  "asr": "Next word, surprisingly.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "meditate",
+  "text": "meditate.",
+  "asr": "Next word, meditate.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "crossword",
+  "text": "crossword.",
+  "asr": "Next word, crossword.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "junior-high",
+  "text": "junior high.",
+  "asr": "Next word, junior high.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "bring-sb-sth",
+  "text": "bring somebody something.",
+  "asr": "Next word, bring somebody something.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6648
+ },
+ {
+  "kind": "w",
+  "key": "have-trouble-in-doing-sth",
+  "text": "have trouble in doing something.",
+  "asr": "Next word. Have trouble in doing something.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 8184
+ },
+ {
+  "kind": "w",
+  "key": "the-secret-to",
+  "text": "the secret to.",
+  "asr": "Next word, the secret to.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "like-best",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "maths",
+  "text": "maths.",
+  "asr": "Next word, Maths.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "have-trouble",
+  "text": "have trouble.",
+  "asr": "Next word. Have trouble.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "chinese-american",
+  "text": "Chinese American.",
+  "asr": "Next word, Chinese-American.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "catch-the-attention-of",
+  "text": "catch the attention of.",
+  "asr": "Next word, catch the attention of.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6360
+ },
+ {
+  "kind": "w",
+  "key": "the-whole-world",
+  "text": "the whole world.",
+  "asr": "Next word, the whole world.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "be-born-in",
+  "text": "be born in.",
+  "asr": "Next word, be born in.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "graduate-from",
+  "text": "graduate from.",
+  "asr": "Next word, graduate from.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "degree",
+  "text": "degree.",
+  "asr": "Next word, degree.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "computer-science",
+  "text": "computer science.",
+  "asr": "Next word, computer science.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "intend-to-do-sth",
+  "text": "intend to do something.",
+  "asr": "Next word. Intend to do something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6744
+ },
+ {
+  "kind": "w",
+  "key": "online-star",
+  "text": "online star.",
+  "asr": "Next word, online star.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "come-to-mind",
+  "text": "come to mind.",
+  "asr": "Next word. Come to mind.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "notice-sb-doing-sth",
+  "text": "notice somebody doing something.",
+  "asr": "Next word. Notice somebody doing something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8304
+ },
+ {
+  "kind": "w",
+  "key": "chopsticks",
+  "text": "chopsticks.",
+  "asr": "Next word. Chopsticks.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "appeal",
+  "text": "appeal.",
+  "asr": "Next word, appeal.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "spring-festival",
+  "text": "Spring Festival.",
+  "asr": "Next word, Spring Festival.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 6072
+ },
+ {
+  "kind": "w",
+  "key": "accidentally",
+  "text": "accidentally.",
+  "asr": "Next word, accidentally.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "daughter-in-law",
+  "text": "daughter-in-law.",
+  "asr": "Next word, daughter-in-law.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "red-envelope",
+  "text": "red envelope.",
+  "asr": "Next word, red envelope.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "openness",
+  "text": "openness.",
+  "asr": "Next word, openness.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "intend-to-do",
+  "text": "intend to do.",
+  "asr": "Next word, intend to do.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "fade",
+  "text": "fade.",
+  "asr": "Next word. Fade.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "stand-by-sb",
+  "text": "stand by somebody.",
+  "asr": "Next word, stand by somebody.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6936
+ },
+ {
+  "kind": "w",
+  "key": "stumble",
+  "text": "stumble.",
+  "asr": "Next word, stumble.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "make-preparations",
+  "text": "make preparations.",
+  "asr": "Next word, make preparations.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "script",
+  "text": "script.",
+  "asr": "Next word. Script.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "semi-final",
+  "text": "semi-final.",
+  "asr": "Next word, semi-final.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "get-sth-mixed-up",
+  "text": "get something mixed up.",
+  "asr": "Next word, get something mixed up.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6000
+ },
+ {
+  "kind": "w",
+  "key": "deliver-a-speech",
+  "text": "deliver a speech.",
+  "asr": "Next word, deliver a speech.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "off-topic",
+  "text": "off-topic.",
+  "asr": "Next word. Off topic.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "overwhelming",
+  "text": "overwhelming.",
+  "asr": "Next word, overwhelming.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "refuse-to-do-sth",
+  "text": "refuse to do something.",
+  "asr": "Next word. Refuse to do something.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "setback",
+  "text": "setback.",
+  "asr": "Next word, set back.",
+  "wer": 2.0,
+  "dur": 0.78,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "drown-in",
+  "text": "drown in.",
+  "asr": "Next word. Drown in.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "pointless",
+  "text": "pointless.",
+  "asr": "Next word, pointless.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "keep-sth-in-mind",
+  "text": "keep something in mind.",
+  "asr": "Next word, keep something in mind.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6000
+ },
+ {
+  "kind": "w",
+  "key": "to-this-day",
+  "text": "to this day.",
+  "asr": "Next word, to this day.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "hold-sb-up",
+  "text": "hold somebody up.",
+  "asr": "Next word, hold somebody up.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "fall-apart",
+  "text": "fall apart.",
+  "asr": "Next word, fall apart.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "mix-up",
+  "text": "mix up.",
+  "asr": "Next word, mix up.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "confuse-a-with-b",
+  "text": "confuse A with B.",
+  "asr": "Next word. Confuse A with B.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "chicken",
+  "text": "chicken.",
+  "asr": "Next word, chicken.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "attend-a-lecture",
+  "text": "attend a lecture.",
+  "asr": "Next word, attend a lecture.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "forgetful",
+  "text": "forgetful.",
+  "asr": "Next word, forgetful.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "write-it-down",
+  "text": "write it down.",
+  "asr": "Next word. Write it down.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "walk-straight",
+  "text": "walk straight.",
+  "asr": "Next word, walk straight.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "school-hall",
+  "text": "school hall.",
+  "asr": "Next word, school hall.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "soon-after",
+  "text": "soon after.",
+  "asr": "Next word, soon after.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "unit",
+  "text": "unit.",
+  "asr": "Next word, unit.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "easy",
+  "text": "easy.",
+  "asr": "Next word. Easy.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "potential",
+  "text": "potential.",
+  "asr": "Next word, potential.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "poor-memory",
+  "text": "poor memory.",
+  "asr": "Next word, poor memory.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "soon-after-doing",
+  "text": "soon after doing.",
+  "asr": "Next word, soon after doing.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5688
+ },
+ {
+  "kind": "s",
+  "key": "8c231afb",
+  "text": "No one remembers everything.",
+  "asr": "No one remembers everything.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "150b5e62",
+  "text": "Luckily, we don't usually have to.",
+  "asr": "Luckily, we don't usually have to.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9792
+ },
+ {
+  "kind": "s",
+  "key": "33ed9244",
+  "text": "But everyone can improve their memory if they want to.",
+  "asr": "But everyone can improve their memory if they want to.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "7fb06375",
+  "text": "Here is some advice.",
+  "asr": "Here is some advice.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6312
+ },
+ {
+  "kind": "s",
+  "key": "7980f670",
+  "text": "Try to use new information immediately.",
+  "asr": "Try to use new information immediately.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "05d333be",
+  "text": "For example, if you meet someone who says \"Hi, I'm Carlos\", don't just say \"Hello\".",
+  "asr": "For example, if you meet someone who says, hi, I'm Carlos, don't just say hello.",
+  "wer": 0.0,
+  "dur": 4.65,
+  "bytes": 21672
+ },
+ {
+  "kind": "s",
+  "key": "bf9caa2b",
+  "text": "Repeat the person's name.",
+  "asr": "Repeat the person's name.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "119ef50c",
+  "text": "Say \" ▲ \".",
+  "asr": "Say.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 2952
+ },
+ {
+  "kind": "s",
+  "key": "28719724",
+  "text": "Break a big number into smaller parts.",
+  "asr": "break a big number into smaller parts.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10680
+ },
+ {
+  "kind": "s",
+  "key": "439d0cc8",
+  "text": "For example, it's hard to memorize 109244153.",
+  "asr": "For example, it's hard to memorize 109,240,4,153.",
+  "wer": 1.857,
+  "dur": 6.79,
+  "bytes": 31872
+ },
+ {
+  "kind": "s",
+  "key": "4880696d",
+  "text": "But if you break it into three parts, 109/244/153, it becomes easier.",
+  "asr": "But if you break it into three parts, 109,244,153, it becomes easier.",
+  "wer": 0.045,
+  "dur": 6.22,
+  "bytes": 29520
+ },
+ {
+  "kind": "s",
+  "key": "1fd7cf32",
+  "text": "Write out what you need to remember over and over again.",
+  "asr": "Write out what you need to remember over and over again.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14520
+ },
+ {
+  "kind": "s",
+  "key": "aa1838a5",
+  "text": "This will help you keep it in your mind longer, especially for memorizing formulas or facts.",
+  "asr": "This will help you keep it in your mind longer, especially for memorizing formulas or facts.",
+  "wer": 0.0,
+  "dur": 5.5,
+  "bytes": 25272
+ },
+ {
+  "kind": "s",
+  "key": "507042f0",
+  "text": "Always review information.",
+  "asr": "Always review information.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8448
+ },
+ {
+  "kind": "s",
+  "key": "8b96a020",
+  "text": "For example, before you go to sleep, it's a good idea to review the things you learned that day.",
+  "asr": "For example, before you go to sleep, it's a good idea to review the things you learned that day.",
+  "wer": 0.0,
+  "dur": 5.38,
+  "bytes": 25152
+ },
+ {
+  "kind": "s",
+  "key": "9d489f52",
+  "text": "Discuss with a friend.",
+  "asr": "Discuss with a friend.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6936
+ },
+ {
+  "kind": "s",
+  "key": "c41a494f",
+  "text": "It is always easier to remember things through discussions.",
+  "asr": "It is always easier to remember things through discussions.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15360
+ },
+ {
+  "kind": "s",
+  "key": "b4f32ef4",
+  "text": "You can have a discussion about what's right and what's wrong, and it will lead to the right answer.",
+  "asr": "You can have a discussion about what's right and what's wrong, and it will lead to the right answer.",
+  "wer": 0.0,
+  "dur": 4.88,
+  "bytes": 23304
+ },
+ {
+  "kind": "s",
+  "key": "64a8c1b7",
+  "text": "All of the suggestions are helpful.",
+  "asr": "All of the suggestions are helpful.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9744
+ },
+ {
+  "kind": "s",
+  "key": "ec97c7b4",
+  "text": "If you follow them, you are certain to improve your memory.",
+  "asr": "If you follow them, you are certain to improve your memory.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "b699a154",
+  "text": "The small river behind my grandmother's house was my childhood paradise.",
+  "asr": "The small river behind my grandmother's house was my childhood paradise.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20328
+ },
+ {
+  "kind": "s",
+  "key": "7983fe8f",
+  "text": "Every day after school, my friends and I would play by its clear water.",
+  "asr": "Every day after school, my friends and I would play by its clear water.",
+  "wer": 0.0,
+  "dur": 3.91,
+  "bytes": 18360
+ },
+ {
+  "kind": "s",
+  "key": "1000c3bc",
+  "text": "We loved watching small fish swim near the shore and listening to birds sing in the trees.",
+  "asr": "We loved watching small fish swim near the shore and listening to birds sing in the trees.",
+  "wer": 0.0,
+  "dur": 5.26,
+  "bytes": 24600
+ },
+ {
+  "kind": "s",
+  "key": "70c463e6",
+  "text": "The river smelled like wet earth and green grass, a smell I can still remember when I close my eyes.",
+  "asr": "The river smelled like wet earth and green grass, a smell I can still remember when I close my eyes.",
+  "wer": 0.0,
+  "dur": 6.07,
+  "bytes": 28800
+ },
+ {
+  "kind": "s",
+  "key": "4770a235",
+  "text": "One special memory shines brightest.",
+  "asr": "One special memory shines brightest.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "7855c321",
+  "text": "On my tenth birthday, Grandpa taught me to fish just using a bamboo pole and some bread.",
+  "asr": "On my tenth birthday, Grandpa taught me to fish just using a bamboo pole and some bread.",
+  "wer": 0.0,
+  "dur": 5.48,
+  "bytes": 24504
+ },
+ {
+  "kind": "s",
+  "key": "8252504c",
+  "text": "The sun was warm on our backs as we waited quietly.",
+  "asr": "The sun was warm on our backs as we waited quietly.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 14952
+ },
+ {
+  "kind": "s",
+  "key": "6026f7aa",
+  "text": "When I caught my first fish, Grandpa smiled and said, \"Good job!\"",
+  "asr": "When I caught my first fish, Grandpa smiled and said, good job.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 17880
+ },
+ {
+  "kind": "s",
+  "key": "bd958d6f",
+  "text": "That night, we let the fish go back into the water.",
+  "asr": "That night, we let the fish go back into the water.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13128
+ },
+ {
+  "kind": "s",
+  "key": "febb1816",
+  "text": "Now my hometown has changed greatly.",
+  "asr": "Now my hometown has changed greatly.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10512
+ },
+ {
+  "kind": "s",
+  "key": "85fc4d36",
+  "text": "The small and old road is gone.",
+  "asr": "The small and old road is gone.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "3972aa2a",
+  "text": "There are completely wide and new roads.",
+  "asr": "There are completely wide and new roads.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10128
+ },
+ {
+  "kind": "s",
+  "key": "b09e88db",
+  "text": "Standing by the roads are many tall buildings.",
+  "asr": "Standing by the roads are many tall buildings.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "3b3b9be5",
+  "text": "It is quite different from the hometown in the past.",
+  "asr": "It is quite different from the hometown in the past.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "57dff8bd",
+  "text": "I feel a little upset, but when I recall my childhood days, I still feel happy and warm.",
+  "asr": "I feel a little upset, but when I recall my childhood days, I still feel happy and warm.",
+  "wer": 0.0,
+  "dur": 5.4,
+  "bytes": 24072
+ },
+ {
+  "kind": "s",
+  "key": "11ffac1e",
+  "text": "I always think of what my grandpa taught me: Life keeps changing like this river, but happy memories stay with us forever.",
+  "asr": "I always think of what my grandpa taught me. Life keeps changing like this river, but happy memories stay with us forever.",
+  "wer": 0.0,
+  "dur": 7.28,
+  "bytes": 33192
+ },
+ {
+  "kind": "s",
+  "key": "1a3b549b",
+  "text": "When I feel sad or worried, I think of those sunny afternoons by the water.",
+  "asr": "When I feel sad or worried, I think of those sunny afternoons by the water.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 21192
+ },
+ {
+  "kind": "s",
+  "key": "17c82e18",
+  "text": "The river reminds me to be thankful for the past but keep looking forward to the future.",
+  "asr": "The river reminds me to be thankful for the past, but keep looking forward to the future.",
+  "wer": 0.0,
+  "dur": 4.95,
+  "bytes": 23328
+ },
+ {
+  "kind": "s",
+  "key": "bd6b00ed",
+  "text": "Do you like DIY?",
+  "asr": "Do you like DIY?",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6072
+ },
+ {
+  "kind": "s",
+  "key": "1d3a2751",
+  "text": "Have you ever tried magazine collaging?",
+  "asr": "Have you ever tried magazine collaging?",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "0629a530",
+  "text": "There's a reason why it is making a big comeback.",
+  "asr": "There's a reason why it is making a big comeback.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 13056
+ },
+ {
+  "kind": "s",
+  "key": "f7dbd590",
+  "text": "It provides an easy way to relax and make something by hand while staying away from phones and computers.",
+  "asr": "It provides an easy way to relax and make something by hand while staying away from phones and computers.",
+  "wer": 0.0,
+  "dur": 6.48,
+  "bytes": 29976
+ },
+ {
+  "kind": "s",
+  "key": "6857aa47",
+  "text": "This art form, including cutting pictures out of magazines and putting them onto a piece of paper, is full of fun.",
+  "asr": "This art form, including cutting pictures out of magazines and putting them onto a piece of paper, is full of fun.",
+  "wer": 0.0,
+  "dur": 6.87,
+  "bytes": 31080
+ },
+ {
+  "kind": "s",
+  "key": "5cef8eed",
+  "text": "One of the best things about magazine collaging is how easy it is to start.",
+  "asr": "One of the best things about magazine collaging is how easy it is to start.",
+  "wer": 0.0,
+  "dur": 4.49,
+  "bytes": 20976
+ },
+ {
+  "kind": "s",
+  "key": "5b128028",
+  "text": "Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
+  "asr": "Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
+  "wer": 0.0,
+  "dur": 8.71,
+  "bytes": 40104
+ },
+ {
+  "kind": "s",
+  "key": "9d72d4e8",
+  "text": "Magazines are surely necessary materials for this hobby.",
+  "asr": "Magazines are surely necessary materials for this hobby.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 17328
+ },
+ {
+  "kind": "s",
+  "key": "b0f86b53",
+  "text": "If you don't have magazines at home, find cheap or free ones at thrift stores.",
+  "asr": "If you don't have magazines at home, find cheap or free ones at thrift stores.",
+  "wer": 0.0,
+  "dur": 4.42,
+  "bytes": 20880
+ },
+ {
+  "kind": "s",
+  "key": "c95a2918",
+  "text": "You can also use junk mail, stamps, and even packaging.",
+  "asr": "You can also use junk mail, stamps, and even packaging.",
+  "wer": 0.0,
+  "dur": 3.44,
+  "bytes": 16344
+ },
+ {
+  "kind": "s",
+  "key": "ff7352ee",
+  "text": "\"These things can make your works more personalized,\" says Ms. Drewett, a professional collage artist.",
+  "asr": "These things can make your works more personalized, says Ms. Druitt, a professional collage artist.",
+  "wer": 0.067,
+  "dur": 5.79,
+  "bytes": 27336
+ },
+ {
+  "kind": "s",
+  "key": "00a98328",
+  "text": "Once you have materials ready to go, it's time to start cutting.",
+  "asr": "Once you have materials ready to go, it's time to start cutting.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16824
+ },
+ {
+  "kind": "s",
+  "key": "1a73d49a",
+  "text": "What you need to do is to cut out all the pictures that interest you.",
+  "asr": "What you need to do is to cut out all the pictures that interest you.",
+  "wer": 0.0,
+  "dur": 3.62,
+  "bytes": 17640
+ },
+ {
+  "kind": "s",
+  "key": "4c637538",
+  "text": "Then consider having a theme to plan your pictures.",
+  "asr": "Then consider having a theme to plan your pictures.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 14016
+ },
+ {
+  "kind": "s",
+  "key": "6749ad88",
+  "text": "Drewett says, \"We explore all kinds of themes.",
+  "asr": "Druitt says, we explore all kinds of themes.",
+  "wer": 0.125,
+  "dur": 2.81,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "86874c5c",
+  "text": "Sometimes we focus on flowers for fun.",
+  "asr": "Sometimes, we focus on flowers for fun.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 13080
+ },
+ {
+  "kind": "s",
+  "key": "1fd526c3",
+  "text": "Other times we talk about our daily life.",
+  "asr": "Other times, we talk about our daily life.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "2b062141",
+  "text": "We also get ideas from art history.\"",
+  "asr": "We also get ideas from art history.",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 11160
+ },
+ {
+  "kind": "s",
+  "key": "283a7b52",
+  "text": "When the pictures are well prepared, map them out on your paper.",
+  "asr": "When the pictures are well prepared, map them out on your paper.",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 15864
+ },
+ {
+  "kind": "s",
+  "key": "b87aeb95",
+  "text": "This is a fluid process and you might move things around several times.",
+  "asr": "This is a fluid process, and you might move things around several times.",
+  "wer": 0.0,
+  "dur": 4.06,
+  "bytes": 19152
+ },
+ {
+  "kind": "s",
+  "key": "43eafe86",
+  "text": "\"I go back to my work again and again.",
+  "asr": "I go back to my work again and again.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 9864
+ },
+ {
+  "kind": "s",
+  "key": "4a9358b2",
+  "text": "It may take a few tries to get it right.",
+  "asr": "It may take a few tries to get it right.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "77338f1f",
+  "text": "Just follow your heart and enjoy yourself,\" as Drewett shares.",
+  "asr": "Just follow your heart and enjoy yourself, as Druitt shares.",
+  "wer": 0.1,
+  "dur": 3.3,
+  "bytes": 15936
+ },
+ {
+  "kind": "s",
+  "key": "32a7e211",
+  "text": "Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
+  "asr": "Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
+  "wer": 0.0,
+  "dur": 6.45,
+  "bytes": 29784
+ },
+ {
+  "kind": "s",
+  "key": "71040a21",
+  "text": "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression.",
+  "asr": "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression.",
+  "wer": 0.0,
+  "dur": 6.69,
+  "bytes": 30768
+ },
+ {
+  "kind": "s",
+  "key": "65bda345",
+  "text": "The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination.",
+  "asr": "The beauty of this hobby is that anyone can create their own works with just a few materials and an active imagination.",
+  "wer": 0.0,
+  "dur": 7.19,
+  "bytes": 33432
+ },
+ {
+  "kind": "s",
+  "key": "7ec35820",
+  "text": "Trees and the Urban Heat Island Effect.",
+  "asr": "Trees and the Urban Heat Island Effect.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11424
+ },
+ {
+  "kind": "s",
+  "key": "cb497015",
+  "text": "On a hot summer afternoon, cities and towns are usually hotter than the nearby countryside areas.",
+  "asr": "On a hot summer afternoon, cities and towns are usually hotter than the nearby countryside areas.",
+  "wer": 0.0,
+  "dur": 6.2,
+  "bytes": 29136
+ },
+ {
+  "kind": "s",
+  "key": "3d66b577",
+  "text": "This is not just a feeling.",
+  "asr": "This is not just a feeling.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "ddd2a866",
+  "text": "Some cities can be as much as 7 degrees Celsius hotter.",
+  "asr": "Some cities can be as much as 7 degrees Celsius hotter.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 16992
+ },
+ {
+  "kind": "s",
+  "key": "21516f22",
+  "text": "Scientists call this the \"urban heat island\" effect.",
+  "asr": "Scientists call this the urban heat island effect.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "8aac3190",
+  "text": "This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat from sunlight during the day.",
+  "asr": "This effect is closely connected with the materials used in city buildings, which usually take in large amounts of heat from sunlight during the day.",
+  "wer": 0.0,
+  "dur": 8.72,
+  "bytes": 40512
+ },
+ {
+  "kind": "s",
+  "key": "ee460cbf",
+  "text": "Instead of cooling quickly after sunset, these materials slowly give out the stored heat back into the air.",
+  "asr": "Instead of cooling quickly after sunset, these materials slowly give out the stored heat back into the air.",
+  "wer": 0.0,
+  "dur": 6.03,
+  "bytes": 28584
+ },
+ {
+  "kind": "s",
+  "key": "40d6700f",
+  "text": "As a result, cities remain warm for a lot longer.",
+  "asr": "As a result, cities remain warm for a lot longer.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "3cc47eb2",
+  "text": "In certain situations, high temperatures can even be deadly.",
+  "asr": "In certain situations, high temperatures can even be deadly.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 18240
+ },
+ {
+  "kind": "s",
+  "key": "709cff79",
+  "text": "To cut urban heat, many cities have turned to trees, which work like natural air conditioners in two main ways: First, they provide shade, preventing streets and buildings from heating up too much.",
+  "asr": "To cut urban heat, many cities have turned to trees, which work like natural air conditioners in two main ways. First, they provide shade, preventing streets and buildings from heating up too much.",
+  "wer": 0.0,
+  "dur": 12.21,
+  "bytes": 56520
+ },
+ {
+  "kind": "s",
+  "key": "ef10e713",
+  "text": "Second, trees cool the air through a process called transpiration, water inside the leaves enters the air, lowering temperatures nearby.",
+  "asr": "Second, trees cool the air through a process called transpiration. Water inside the leaves enters the air, lowering temperatures nearby.",
+  "wer": 0.0,
+  "dur": 8.29,
+  "bytes": 38784
+ },
+ {
+  "kind": "s",
+  "key": "fc7ae3c1",
+  "text": "To understand how effective trees really are, researchers studied air temperature and tree cover data from nearly 9,000 cities and the findings were surprising.",
+  "asr": "To understand how effective trees really are, researchers studied air temperature and tree-covered data from nearly 9,000 cities, and the findings were surprising.",
+  "wer": 0.04,
+  "dur": 10.09,
+  "bytes": 47160
+ },
+ {
+  "kind": "s",
+  "key": "3d8848b4",
+  "text": "Trees reduce the \"urban heat island\" effect by almost 50% all over the world.",
+  "asr": "Trees reduce the urban heat island, effect by almost 50% all over the world.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 25248
+ },
+ {
+  "kind": "s",
+  "key": "cc0d5071",
+  "text": "Since cities are usually 1~3 degrees Celsius hotter than nearby countryside areas, trees can lower temperatures by about 0.5~1.5 degrees Celsius in many places, which can have an influence on city heat during the long hot summer.",
+  "asr": "Since cities are usually 1 tilde 3 degrees celsius hotter than nearby countryside areas, trees can lower temperatures by about zero, 5 tilde 1, 5 degrees celsius in many places, which can have an influence on city heat during the long hot summer.",
+  "wer": 0.049,
+  "dur": 17.22,
+  "bytes": 79152
+ },
+ {
+  "kind": "s",
+  "key": "afd736ec",
+  "text": "However, scientists warn that planting trees alone cannot completely solve the problem.",
+  "asr": "However, scientists warn that planting trees alone cannot completely solve the problem.",
+  "wer": 0.0,
+  "dur": 5.36,
+  "bytes": 25248
+ },
+ {
+  "kind": "s",
+  "key": "d994af28",
+  "text": "Even with large planting projects, urban trees may cut down only a bit of heat by the middle of this century.",
+  "asr": "Even with large planting projects, urban trees may cut down only a bit of heat by the middle of this century.",
+  "wer": 0.0,
+  "dur": 6.61,
+  "bytes": 30408
+ },
+ {
+  "kind": "s",
+  "key": "e5c21111",
+  "text": "Because of this, experts believe cities need more solutions.",
+  "asr": "Because of this, experts believe cities need more solutions.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 17256
+ },
+ {
+  "kind": "s",
+  "key": "258da17a",
+  "text": "For example, reflective building materials can help.",
+  "asr": "For example, reflective building materials can help.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14208
+ },
+ {
+  "kind": "s",
+  "key": "768a5eef",
+  "text": "At the same time, ways of cutting greenhouse gas remain necessary.",
+  "asr": "At the same time, ways of cutting greenhouse gas remain necessary.",
+  "wer": 0.0,
+  "dur": 4.29,
+  "bytes": 19896
+ },
+ {
+  "kind": "s",
+  "key": "db321c85",
+  "text": "Trees are powerful and valuable.",
+  "asr": "Trees are powerful and valuable.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9360
+ },
+ {
+  "kind": "s",
+  "key": "f2160fec",
+  "text": "They cool cities, improve air quality and make urban life more comfortable.",
+  "asr": "They cool cities, improve air quality, and make urban life more comfortable.",
+  "wer": 0.0,
+  "dur": 4.38,
+  "bytes": 20328
+ },
+ {
+  "kind": "s",
+  "key": "0ab5afb1",
+  "text": "But in a warming world, they work best as part of a larger plan rather than as the only answer.",
+  "asr": "But in a warming world, they work best as part of a larger plan rather than as the only answer.",
+  "wer": 0.0,
+  "dur": 5.69,
+  "bytes": 27312
+ },
+ {
+  "kind": "s",
+  "key": "07b98fac",
+  "text": "Five Tips to Improve Your Memory.",
+  "asr": "5 tips to improve your memory.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9792
+ },
+ {
+  "kind": "s",
+  "key": "dc1bc6c0",
+  "text": "Most of us know that our brains become smaller in size as we get older, but did you know that diet and lifestyle have an effect on how well our brains work?",
+  "asr": "Most of us know that our brains become smaller in size as we get older, but did you know that diet and lifestyle have an effect on how well our brains work?",
+  "wer": 0.0,
+  "dur": 9.2,
+  "bytes": 42720
+ },
+ {
+  "kind": "s",
+  "key": "79fdb40d",
+  "text": "Research shows that eating lots of fruit, vegetables and proteins improves memory.",
+  "asr": "Research shows that eating lots of fruit, vegetables, and proteins improves memory.",
+  "wer": 0.0,
+  "dur": 5.09,
+  "bytes": 23520
+ },
+ {
+  "kind": "s",
+  "key": "e13e846e",
+  "text": "Try to avoid sugary foods such as cakes and milk chocolate.",
+  "asr": "Try to avoid sugary foods such as cakes and milk chocolate.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17232
+ },
+ {
+  "kind": "s",
+  "key": "57b44485",
+  "text": "Eating oily fish or dark chocolate (with over 70% cocoa) and taking vitamin D3 can also help make your memory stronger.",
+  "asr": "Eating oily fish or dark chocolate with over 70% cocoa and taking vitamin D3 can also help make your memory stronger.",
+  "wer": 0.0,
+  "dur": 8.78,
+  "bytes": 39840
+ },
+ {
+  "kind": "s",
+  "key": "542ed03c",
+  "text": "The role of exercise is really important too.",
+  "asr": "The role of exercise is really important too.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13800
+ },
+ {
+  "kind": "s",
+  "key": "17d42ce6",
+  "text": "A 2011 study showed that regular exercise actually increased brain size.",
+  "asr": "A 2011 study showed that regular exercise actually increased brain size.",
+  "wer": 0.0,
+  "dur": 5.38,
+  "bytes": 25992
+ },
+ {
+  "kind": "s",
+  "key": "8d8c65f6",
+  "text": "Another study found that exercise improved memory in some older people; surprisingly, it found that one single training period had the same effect on memory as a regular, long exercise period!",
+  "asr": "Another study found that exercise improved memory in some older people. Surprisingly, it found that one single training period had the same effect on memory as a regular, long exercise period.",
+  "wer": 0.0,
+  "dur": 13.27,
+  "bytes": 59856
+ },
+ {
+  "kind": "s",
+  "key": "e4bd983b",
+  "text": "One study found that eight weeks of short, daily meditation improved memory.",
+  "asr": "One study found that eight weeks of short, daily meditation, improved memory.",
+  "wer": 0.0,
+  "dur": 4.75,
+  "bytes": 22080
+ },
+ {
+  "kind": "s",
+  "key": "1bc04f0f",
+  "text": "Other ways to relax can also improve our short-term memory.",
+  "asr": "Other ways to relax can also improve our short-term memory.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17664
+ },
+ {
+  "kind": "s",
+  "key": "bfae7651",
+  "text": "Try taking 5 to 10 minutes of your day to meditate or listen to music.",
+  "asr": "Try taking five to ten minutes of your day to meditate or listen to music.",
+  "wer": 0.0,
+  "dur": 4.69,
+  "bytes": 21840
+ },
+ {
+  "kind": "s",
+  "key": "c26f19f7",
+  "text": "Or even just take a shower!",
+  "asr": "or even just take a shower.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7872
+ },
+ {
+  "kind": "s",
+  "key": "5242d85e",
+  "text": "Experts say that age reduces our ability to learn, but sleep can help.",
+  "asr": "Experts say that age reduces our ability to learn, but sleep can help.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 19824
+ },
+ {
+  "kind": "s",
+  "key": "9ed0989b",
+  "text": "For your brain to work well, 7 to 9 hours of sleep is necessary.",
+  "asr": "For your brain to work well, seven to nine hours of sleep is necessary.",
+  "wer": 0.0,
+  "dur": 4.25,
+  "bytes": 20400
+ },
+ {
+  "kind": "s",
+  "key": "54ac4de9",
+  "text": "A 2019 study found that students learned things better before and after a short sleep!",
+  "asr": "A 2019 study found that students learned things better before and after a short sleep.",
+  "wer": 0.0,
+  "dur": 5.38,
+  "bytes": 25584
+ },
+ {
+  "kind": "s",
+  "key": "fb7fa4bb",
+  "text": "To keep your brain in good condition, you need to use it.",
+  "asr": "To keep your brain in good condition, you need to use it.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "45a9559e",
+  "text": "Try to memorize information like phone numbers and addresses rather than put the information in your phone.",
+  "asr": "Try to memorize information like phone numbers and addresses rather than put the information in your phone.",
+  "wer": 0.0,
+  "dur": 6.53,
+  "bytes": 31128
+ },
+ {
+  "kind": "s",
+  "key": "ef90c90b",
+  "text": "You could also learn a language or do brain training like crosswords.",
+  "asr": "You could also learn a language or do brain training like crosswords.",
+  "wer": 0.0,
+  "dur": 3.91,
+  "bytes": 18336
+ },
+ {
+  "kind": "s",
+  "key": "774ea08d",
+  "text": "Junior High Memories and Favorite Teachers.",
+  "asr": "junior high memories, and favorite teachers.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "b476c53b",
+  "text": "A: Hi, Alice. You look upset. What's the matter?",
+  "asr": "A. Hi, Alice. You look upset. What's the matter?",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "fe1b5d3f",
+  "text": "B: Hi, Eric. The junior high school will be over soon, you know.",
+  "asr": "Be high, Eric. The junior high school will be over soon, you know.",
+  "wer": 0.154,
+  "dur": 3.68,
+  "bytes": 16824
+ },
+ {
+  "kind": "s",
+  "key": "9b7294dc",
+  "text": "A: That's true, Alice. How do you like your school life?",
+  "asr": "A. That's true, Alice. How do you like your school life?",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "68ca6645",
+  "text": "B: Wonderful! It has brought me a lot of good memories.",
+  "asr": "Be wonderful. It has brought me a lot of good memories.",
+  "wer": 0.091,
+  "dur": 3.29,
+  "bytes": 15408
+ },
+ {
+  "kind": "s",
+  "key": "4c6b015e",
+  "text": "A: Really? Would you like to tell me something about your special memories?",
+  "asr": "A. Really. Would you like to tell me something about your special memories?",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 18984
+ },
+ {
+  "kind": "s",
+  "key": "17813881",
+  "text": "B: Yes, I'd love to. I remember that I had trouble learning English in Grade Seven. I was so worried that I felt unhappy every day.",
+  "asr": "B. Yes, I'd love to. I remember that I had trouble learning English in grade seven. I was so worried that I felt unhappy every day.",
+  "wer": 0.0,
+  "dur": 8.78,
+  "bytes": 40080
+ },
+ {
+  "kind": "s",
+  "key": "f642e9f8",
+  "text": "A: It was exactly a problem! Then how did you solve this problem in the end?",
+  "asr": "A, it was exactly a problem. Then how did you solve this problem in the end?",
+  "wer": 0.0,
+  "dur": 4.71,
+  "bytes": 21480
+ },
+ {
+  "kind": "s",
+  "key": "ccdc8e82",
+  "text": "B: Mr King gave me much help. Thanks to his help, I found the secret to English learning. I am so thankful. What about you? Who is your favourite teacher?",
+  "asr": "B. Mr. King gave me much help. Thanks to his help, I found the secret to English learning. I am so thankful. What about you? Who is your favorite teacher?",
+  "wer": 0.067,
+  "dur": 9.64,
+  "bytes": 42816
+ },
+ {
+  "kind": "s",
+  "key": "c464db43",
+  "text": "A: Well, I like my maths teacher best.",
+  "asr": "A. Will I like my maths teacher best?",
+  "wer": 0.125,
+  "dur": 2.4,
+  "bytes": 11544
+ },
+ {
+  "kind": "s",
+  "key": "28c4b618",
+  "text": "B: Who is your maths teacher?",
+  "asr": "Be who is your maths teacher.",
+  "wer": 0.167,
+  "dur": 1.75,
+  "bytes": 8544
+ },
+ {
+  "kind": "s",
+  "key": "48521997",
+  "text": "A: Mr Chen.",
+  "asr": "A. Mr. Chen.",
+  "wer": 0.333,
+  "dur": 1.29,
+  "bytes": 6240
+ },
+ {
+  "kind": "s",
+  "key": "d3022931",
+  "text": "B: Why do you like him?",
+  "asr": "B. Why do you like him?",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 6888
+ },
+ {
+  "kind": "s",
+  "key": "d0944968",
+  "text": "A: He can always make his classes easy and interesting, so we all like his classes very much.",
+  "asr": "A. He can always make his classes easy and interesting. So we all like his classes very much.",
+  "wer": 0.0,
+  "dur": 5.92,
+  "bytes": 28512
+ },
+ {
+  "kind": "s",
+  "key": "7a216fd6",
+  "text": "B: That's why you are so good at maths, I guess.",
+  "asr": "B, that's why you are so good at maths, I guess.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 12960
+ },
+ {
+  "kind": "s",
+  "key": "800f2eae",
+  "text": "A: Of course. He is a perfect teacher in my heart.",
+  "asr": "A, of course. He is a perfect teacher in my heart.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "1fde8273",
+  "text": "Sherry Zhu and \"Becoming Chinese\"",
+  "asr": "Sherry Ju, and Becoming Chinese.",
+  "wer": 0.2,
+  "dur": 2.2,
+  "bytes": 10488
+ },
+ {
+  "kind": "s",
+  "key": "97344bb3",
+  "text": "Sherry Zhu is a Chinese American girl.",
+  "asr": "Sherry Ju is a Chinese-American girl.",
+  "wer": 0.143,
+  "dur": 2.54,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "249ec009",
+  "text": "She has caught the attention of the whole world with her TikTok video series \"Becoming Chinese\".",
+  "asr": "She has caught the attention of the whole world with her TikTok video series, Becoming Chinese.",
+  "wer": 0.0,
+  "dur": 5.33,
+  "bytes": 24672
+ },
+ {
+  "kind": "s",
+  "key": "9ffafa33",
+  "text": "Born in New Jersey, Sherry is now working in New York.",
+  "asr": "Born in New Jersey, Sherry is now working in New York.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14784
+ },
+ {
+  "kind": "s",
+  "key": "7bf61486",
+  "text": "She graduated from Johns Hopkins University with degrees in computer science and math.",
+  "asr": "She graduated from Johns Hopkins University with degrees in computer science and math.",
+  "wer": 0.0,
+  "dur": 5.68,
+  "bytes": 27336
+ },
+ {
+  "kind": "s",
+  "key": "f8d17f9d",
+  "text": "Later, she began to share videos about Chinese culture and unexpectedly became popular.",
+  "asr": "Later, she began to share videos about Chinese culture and unexpectedly became popular.",
+  "wer": 0.0,
+  "dur": 5.72,
+  "bytes": 26400
+ },
+ {
+  "kind": "s",
+  "key": "02d258d3",
+  "text": "\"My videos were never planned ahead,\" Sherry said.",
+  "asr": "My videos were never planned ahead,\" Sherry said.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 13704
+ },
+ {
+  "kind": "s",
+  "key": "755d40ae",
+  "text": "\"I never really intended to be an online star.",
+  "asr": "I never really intended to be an online star.",
+  "wer": 0.0,
+  "dur": 2.7,
+  "bytes": 13272
+ },
+ {
+  "kind": "s",
+  "key": "7ec2163a",
+  "text": "I just filmed whatever came to mind.\"",
+  "asr": "I just filmed whatever came to mind.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10392
+ },
+ {
+  "kind": "s",
+  "key": "ad9debbb",
+  "text": "Actually, the idea behind \"Becoming Chinese\" is simple and playful.",
+  "asr": "Actually, the idea behind becoming Chinese is simple and playful.",
+  "wer": 0.0,
+  "dur": 4.34,
+  "bytes": 19392
+ },
+ {
+  "kind": "s",
+  "key": "4fc46210",
+  "text": "Whenever Sherry noticed her friends using chopsticks, or drinking hot water, she'd joke: \"You're becoming Chinese.\"",
+  "asr": "Whenever Sheri noticed her friends using chopsticks or drinking hot water, she'd joke. You're becoming Chinese.",
+  "wer": 0.062,
+  "dur": 6.69,
+  "bytes": 30984
+ },
+ {
+  "kind": "s",
+  "key": "6e8e0c48",
+  "text": "\"That was just humor I shared with my friends,\" Sherry explained.",
+  "asr": "That was just humor I shared with my friends,\" Sherry explained.",
+  "wer": 0.0,
+  "dur": 3.5,
+  "bytes": 16968
+ },
+ {
+  "kind": "s",
+  "key": "c9882a73",
+  "text": "\"One day, I posted it online.",
+  "asr": "One day, I posted it online.",
+  "wer": 0.0,
+  "dur": 2.04,
+  "bytes": 9696
+ },
+ {
+  "kind": "s",
+  "key": "e1f1703b",
+  "text": "And it went viral soon.",
+  "asr": "And it went viral soon.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6768
+ },
+ {
+  "kind": "s",
+  "key": "cb9f660d",
+  "text": "In fact, I didn't expect it at all.\"",
+  "asr": "In fact, I didn't expect it at all.",
+  "wer": 0.0,
+  "dur": 2.03,
+  "bytes": 10128
+ },
+ {
+  "kind": "s",
+  "key": "fc6bdf85",
+  "text": "Sherry believed the appeal lies in everyday life.",
+  "asr": "Sherry believed the appeal lies in everyday life.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 14112
+ },
+ {
+  "kind": "s",
+  "key": "5462e840",
+  "text": "\"There's a shock at first,\" she said.",
+  "asr": "There's a shock at first, she said.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9744
+ },
+ {
+  "kind": "s",
+  "key": "72b67cb9",
+  "text": "\"In the US, people don't usually drink hot water.",
+  "asr": "In the U.S., people don't usually drink hot water.",
+  "wer": 0.222,
+  "dur": 3.06,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "ab7102d0",
+  "text": "These small daily habits are different.",
+  "asr": "These small daily habits are different.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 9936
+ },
+ {
+  "kind": "s",
+  "key": "99c5e94b",
+  "text": "And that makes people curious and interested.\"",
+  "asr": "And that makes people curious and interested.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "1018b586",
+  "text": "After she became popular, what moved Sherry most was a message from a stranger.",
+  "asr": "After she became popular, what moved Sherry most was a message from a stranger.",
+  "wer": 0.0,
+  "dur": 4.75,
+  "bytes": 22680
+ },
+ {
+  "kind": "s",
+  "key": "df077630",
+  "text": "Before the Spring Festival, a foreign lady accidentally saw her video and sent Sherry a special message.",
+  "asr": "Before the Spring Festival, a foreign lady accidentally saw her video and sent Sheri a special message.",
+  "wer": 0.059,
+  "dur": 6.37,
+  "bytes": 29520
+ },
+ {
+  "kind": "s",
+  "key": "b263119d",
+  "text": "She said that her daughter-in-law was Chinese and would soon have a baby.",
+  "asr": "She said that her daughter-in-law was Chinese and would soon have a baby.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 17880
+ },
+ {
+  "kind": "s",
+  "key": "46279006",
+  "text": "She wanted to send her a red envelope to show her best wishes.",
+  "asr": "She wanted to send her a red envelope to show her best wishes.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "759ef833",
+  "text": "However, she didn't know how much money to put inside.",
+  "asr": "However, she didn't know how much money to put inside.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "650fc738",
+  "text": "So she decided to ask Sherry for help.",
+  "asr": "so she decided to ask Sherry for help.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "caf06d6a",
+  "text": "This story made Sherry realize that \"Becoming Chinese\" was not only an online topic, but a bridge that helps people understand each other and get closer.",
+  "asr": "This story made Sherry realize that becoming Chinese was not only an online topic, but a bridge that helps people understand each other and get closer.",
+  "wer": 0.0,
+  "dur": 9.43,
+  "bytes": 43560
+ },
+ {
+  "kind": "s",
+  "key": "246f9e0c",
+  "text": "With social media and technology making the world more connected, Sherry sees growing openness toward Chinese culture.",
+  "asr": "With social media and technology making the world more connected, Sherry sees growing openness toward Chinese culture.",
+  "wer": 0.0,
+  "dur": 7.14,
+  "bytes": 33264
+ },
+ {
+  "kind": "s",
+  "key": "3a60ef34",
+  "text": "\"With technology and information sharing, people have more conversations.",
+  "asr": "With technology and information sharing, people have more conversations.",
+  "wer": 0.0,
+  "dur": 4.2,
+  "bytes": 20520
+ },
+ {
+  "kind": "s",
+  "key": "04fe3526",
+  "text": "With more communication comes interest, and then understanding and respect,\" she added.",
+  "asr": "With more communication comes interest, and then understanding and respect,\" she added.",
+  "wer": 0.0,
+  "dur": 5.19,
+  "bytes": 25392
+ },
+ {
+  "kind": "s",
+  "key": "b4837fb4",
+  "text": "Mom's Warmest Support After a Setback.",
+  "asr": "Mom's warmest support after a setback.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 11256
+ },
+ {
+  "kind": "s",
+  "key": "93d4673a",
+  "text": "Looking back on my 17 years of life, the warmest memory that never fades is about my mum, who has always stood by me through every stumble of my growth.",
+  "asr": "Looking back on my seventeen years of life, the warmest memory that never fades is about my mom, who has always stood by me through every stumble of my growth.",
+  "wer": 0.033,
+  "dur": 9.5,
+  "bytes": 43512
+ },
+ {
+  "kind": "s",
+  "key": "d0420423",
+  "text": "When I was in Grade 8, I signed up for a national English speech contest, for which I had made careful preparations, reciting my script hundreds of times over three months.",
+  "asr": "When I was in grade 8, I signed up for a National English Speech Contest, for which I had made careful preparations, reciting my script hundreds of times over three months.",
+  "wer": 0.0,
+  "dur": 10.25,
+  "bytes": 47976
+ },
+ {
+  "kind": "s",
+  "key": "d7d9bcc6",
+  "text": "But on the contest day, I got the semi-final and final speech themes mixed up.",
+  "asr": "But on the contest day, I got the semi-final and final speech themes mixed up.",
+  "wer": 0.0,
+  "dur": 4.56,
+  "bytes": 21552
+ },
+ {
+  "kind": "s",
+  "key": "3e498ff1",
+  "text": "I delivered a completely off-topic speech in front of all the judges and the audience.",
+  "asr": "I delivered a completely off-topic speech in front of all the judges and the audience.",
+  "wer": 0.0,
+  "dur": 4.87,
+  "bytes": 23616
+ },
+ {
+  "kind": "s",
+  "key": "50eae20a",
+  "text": "I rushed off the stage with overwhelming sadness and refused to talk to anyone on the way home.",
+  "asr": "I rushed off the stage with overwhelming sadness and refused to talk to anyone on the way home.",
+  "wer": 0.0,
+  "dur": 5.77,
+  "bytes": 27672
+ },
+ {
+  "kind": "s",
+  "key": "8cabc972",
+  "text": "That night, Mum didn't blame me at all.",
+  "asr": "That night, Mom didn't blame me at all.",
+  "wer": 0.125,
+  "dur": 2.03,
+  "bytes": 10224
+ },
+ {
+  "kind": "s",
+  "key": "e7b045cb",
+  "text": "She held my cold hands and discussed how I could face this setback bravely instead of drowning in pointless self-doubt.",
+  "asr": "She held my cold hands and discussed how I could face this setback bravely instead of drowning in pointless self-doubt.",
+  "wer": 0.0,
+  "dur": 7.06,
+  "bytes": 32280
+ },
+ {
+  "kind": "s",
+  "key": "8c6672e9",
+  "text": "She told me that every mistake is a valuable lesson for growth, and the most effective way to learn is to accept failure bravely, a sentence I still keep in mind to this day.",
+  "asr": "She told me that every mistake is a valuable lesson for growth, and the most effective way to learn is to accept failure bravely, a sentence I still keep in mind to this day.",
+  "wer": 0.0,
+  "dur": 10.55,
+  "bytes": 49296
+ },
+ {
+  "kind": "s",
+  "key": "4f6293e8",
+  "text": "At that moment, I was too moved to say a word, but I understood deeply that Mum's love is never about my perfect win, but about holding me up gently when I fall apart.",
+  "asr": "At that moment I was too moved to say a word, but I understood deeply that Mum's love is never about my perfect win, but about holding me up gently when I fall apart.",
+  "wer": 0.0,
+  "dur": 10.39,
+  "bytes": 47352
+ },
+ {
+  "kind": "s",
+  "key": "3d8a29d1",
+  "text": "My Ways to Improve Memory.",
+  "asr": "My ways to improve memory.",
+  "wer": 0.0,
+  "dur": 1.76,
+  "bytes": 8880
+ },
+ {
+  "kind": "s",
+  "key": "ee15d5e2",
+  "text": "I used to have a poor memory.",
+  "asr": "I used to have a poor memory.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "e719eab6",
+  "text": "I often forgot new words soon after learning them, which made me nervous before exams.",
+  "asr": "I often forgot new words soon after learning them, which made me nervous before exams.",
+  "wer": 0.0,
+  "dur": 5.02,
+  "bytes": 24072
+ },
+ {
+  "kind": "s",
+  "key": "4bf603c6",
+  "text": "Luckily, I have found two ways that really work.",
+  "asr": "Luckily, I have found two ways that really work.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "f8b73fa1",
+  "text": "First, I draw mind maps.",
+  "asr": "First, I draw mine maps.",
+  "wer": 0.2,
+  "dur": 1.76,
+  "bytes": 8568
+ },
+ {
+  "kind": "s",
+  "key": "f539ca42",
+  "text": "I put the key points of each unit into a map with pictures and colors, so they are easier to remember.",
+  "asr": "I put the key points of each unit into a map with pictures and colors, so they are easier to remember.",
+  "wer": 0.0,
+  "dur": 5.77,
+  "bytes": 26880
+ },
+ {
+  "kind": "s",
+  "key": "ffb5c26b",
+  "text": "Second, I review regularly.",
+  "asr": "Second, I review regularly.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "37a98fcb",
+  "text": "I go over what I've learned before bed and again the next morning.",
+  "asr": "I go over what I've learned before bed, and again the next morning.",
+  "wer": 0.0,
+  "dur": 3.75,
+  "bytes": 17616
+ },
+ {
+  "kind": "s",
+  "key": "c1bd31d3",
+  "text": "Now I can remember things much better.",
+  "asr": "Now I can remember things much better.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11352
+ },
+ {
+  "kind": "s",
+  "key": "f1db46fb",
+  "text": "Our brains have great potential.",
+  "asr": "Our brains have great potential.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 8520
+ },
+ {
+  "kind": "s",
+  "key": "62082b22",
+  "text": "Let's find the right ways to train our memory and make full use of our brains!",
+  "asr": "Let's find the right ways to train our memory and make full use of our brains.",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 19992
+ }
+]
