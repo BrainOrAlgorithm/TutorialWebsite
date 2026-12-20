@@ -713,6 +713,13 @@ window.JINAN_PAPERS.push({
               "pos": "adj.",
               "zh": "传统的"
             }
+          ],
+          "grammar": [
+            {
+              "g": "There be 句型",
+              "part": "There are many fun events",
+              "note": "There be 表示“有……”，be 的单复数由后面紧跟的名词决定：events 是复数，所以用 are。后面的 like 是介词，意为“比如”，用来列举。"
+            }
           ]
         },
         {
@@ -735,6 +742,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "冒险；探险"
             }
+          ],
+          "grammar": [
+            {
+              "g": "让步状语从句·whether…or",
+              "part": "Whether you like swimming, technology, or adventures",
+              "note": "whether … or … 放在句首引导让步状语从句，意为“无论……还是……”，后面接主句 there's something for everyone。注意与 whether 意为“是否”、引导宾语从句的用法区分。"
+            },
+            {
+              "g": "动名词·作宾语",
+              "part": "like swimming",
+              "note": "swimming 是动名词，和名词 technology、adventures 并列作 like 的宾语。like doing 多表示一贯的爱好，like to do 多指某一次想做的事。"
+            }
           ]
         },
         {
@@ -746,6 +765,18 @@ window.JINAN_PAPERS.push({
               "w": "exciting",
               "pos": "adj.",
               "zh": "令人兴奋的；精彩的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "祈使句·Let's do",
+              "part": "Let's learn more",
+              "note": "Let's = Let us，后接动词原形 learn，用来提出建议，意为“让我们……吧”。"
+            },
+            {
+              "g": "形容词·-ing 形容词",
+              "part": "these exciting events",
+              "note": "exciting 修饰事物，意为“令人激动的”；描述人自己的感受要用 excited，如 I'm excited about the events。"
             }
           ]
         },
@@ -1311,6 +1342,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "书房"
             }
+          ],
+          "grammar": [
+            {
+              "g": "复合宾语·find sb. doing",
+              "part": "found him practising calligraphy",
+              "note": "find + 宾语 + 现在分词，现在分词 practising … 作宾语补足语，表示“发现某人正在做某事”。him 是宾格，practising 是他主动在做的动作。"
+            }
           ]
         },
         {
@@ -1328,6 +1366,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "毛笔；刷子"
             }
+          ],
+          "grammar": [
+            {
+              "g": "固定句型·Would you like to do",
+              "part": "Would you like to learn?",
+              "note": "Would you like to do sth.? 用来礼貌地询问对方是否想做某事，would like 后接不定式。肯定回答常说 Yes, I'd love to.。"
+            },
+            {
+              "g": "现在分词·伴随状语",
+              "part": "handing me a brush",
+              "note": "现在分词短语 handing me a brush 作伴随状语，表示一边问一边递笔；逻辑主语是 he，是主动关系，所以用 -ing。hand sb. sth. 是双宾语结构。"
+            }
           ]
         },
         {
@@ -1339,6 +1389,18 @@ window.JINAN_PAPERS.push({
               "w": "nod",
               "pos": "v.",
               "zh": "点头"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "现在分词·伴随状语",
+              "part": "thinking it would be easy",
+              "note": "现在分词短语 thinking … 作伴随状语，说明我点头时心里在想什么，逻辑主语是 I。"
+            },
+            {
+              "g": "过去将来时",
+              "part": "it would be easy",
+              "note": "it would be easy 是 thinking 后省略 that 的宾语从句。当时还没开始学，从过去的角度看“将来会怎样”，所以用过去将来时 would + 动词原形。"
             }
           ]
         },
@@ -1379,6 +1441,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "头脑；心灵"
             }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·疑问词 + 不定式",
+              "part": "showed me how to hold the brush straight and easily",
+              "note": "show sb. sth. 是双宾语结构：me 是间接宾语，“疑问词 how + 不定式”相当于一个名词，作直接宾语，意为“怎样握笔”，也可以说 how I should hold the brush。"
+            }
           ]
         },
         {
@@ -1418,6 +1487,18 @@ window.JINAN_PAPERS.push({
               "pos": "adj.",
               "zh": "心烦的；沮丧的"
             }
+          ],
+          "grammar": [
+            {
+              "g": "现在分词·结果状语",
+              "part": "making me feel upset",
+              "note": "现在分词短语 making … 放在句末，说明前面“笔画又抖又乱”带来的结果，意思相当于 which made me feel upset。"
+            },
+            {
+              "g": "使役动词·make sb. do",
+              "part": "me feel upset",
+              "note": "make + 宾语 + 动词原形（不带 to），意为“使某人……”；feel 是系动词，后接形容词 upset。"
+            }
           ]
         },
         {
@@ -1429,6 +1510,18 @@ window.JINAN_PAPERS.push({
               "w": "teach sb to do sth",
               "pos": "phr.",
               "zh": "教某人做某事"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "复合宾语·teach sb. to do",
+              "part": "taught me to write",
+              "note": "teach sb. to do sth. 意为“教某人做某事”，不定式 to write 作宾语补足语。teach 是不规则动词：teach-taught-taught。"
+            },
+            {
+              "g": "定语从句·which",
+              "part": "which has eight basic strokes",
+              "note": "which 引导非限制性定语从句（前有逗号），补充说明“永”字；which 指物，在从句中作主语，先行词是单数，所以谓语用 has。"
             }
           ]
         },
@@ -1447,6 +1540,13 @@ window.JINAN_PAPERS.push({
               "pos": "adv.",
               "zh": "最终；终于"
             }
+          ],
+          "grammar": [
+            {
+              "g": "定语从句·that",
+              "part": "one that looked right",
+              "note": "that 引导定语从句，修饰代词 one（这里指一个字）；that 在从句中作主语，不能省略。looked 是系动词，后接形容词 right。"
+            }
           ]
         },
         {
@@ -1458,6 +1558,13 @@ window.JINAN_PAPERS.push({
               "w": "more than",
               "pos": "phr.",
               "zh": "不只是；超过"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "比较级·more than",
+              "part": "more than writing",
+              "note": "more 是 much 的比较级，作 learning 的宾语，字面意思是“学到的比写字更多”，也就是“不只是写字”。than 后的 writing 是动名词。"
             }
           ]
         },
@@ -1480,6 +1587,18 @@ window.JINAN_PAPERS.push({
               "w": "focused",
               "pos": "adj.",
               "zh": "专注的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "时间状语从句·as",
+              "part": "As days passed",
+              "note": "as 引导时间状语从句，意为“随着……”，表示两件事一起变化：日子一天天过去，我也越来越平静。"
+            },
+            {
+              "g": "比较级·-er 与 more",
+              "part": "calmer and more focused",
+              "note": "felt 是系动词，后接形容词比较级作表语。calm 是单音节词，加 -er 变 calmer；focused 这类以 -ed 结尾的形容词，要在前面加 more。"
             }
           ]
         },
@@ -1510,6 +1629,18 @@ window.JINAN_PAPERS.push({
               "pos": "adj.",
               "zh": "完美的"
             }
+          ],
+          "grammar": [
+            {
+              "g": "省略句·though + 形容词",
+              "part": "Though not perfect",
+              "note": "完整形式是 Though they were not perfect。让步状语从句的主语和主句主语（the lines）相同、且含 be 动词时，可以省略主语和 be。注意 though 不能和 but 连用。"
+            },
+            {
+              "g": "比较级·much 修饰",
+              "part": "much better",
+              "note": "much 修饰比较级，表示“……得多”；better 是 good 的比较级。修饰比较级不能用 very。"
+            }
           ]
         },
         {
@@ -1521,6 +1652,18 @@ window.JINAN_PAPERS.push({
               "w": "get home",
               "pos": "phr.",
               "zh": "到家"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "现在完成时",
+              "part": "has taught you well",
+              "note": "has + 过去分词构成现在完成时，强调过去“教”的动作对现在的结果：你现在已经写得不错了。"
+            },
+            {
+              "g": "时间状语从句·when",
+              "part": "When I got home",
+              "note": "when 引导时间状语从句，说明爸爸说话的时间。get home 中 home 是副词，前面不加 to。"
             }
           ]
         },
@@ -1549,6 +1692,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "速度"
             }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·客观道理",
+              "part": "that real strength comes from a cool head, not speed",
+              "note": "that 引导宾语从句，作 teaching me 的直接宾语（teach sb. that …）。从句讲的是普遍道理，所以虽然全句讲过去的事，从句仍用一般现在时 comes。"
+            }
           ]
         },
         {
@@ -1565,6 +1715,13 @@ window.JINAN_PAPERS.push({
               "w": "understand",
               "pos": "v.",
               "zh": "理解；了解"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·作后置定语",
+              "part": "a way to understand myself better",
+              "note": "不定式 to understand … 放在名词 way 后面作定语，a way to do sth. 意为“做某事的方式”。“了解”的对象是我自己，所以用反身代词 myself。"
             }
           ]
         }
@@ -1829,6 +1986,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "气候变化"
             }
+          ],
+          "grammar": [
+            {
+              "g": "主谓一致·everyone",
+              "part": "Everyone knows",
+              "note": "everyone 是不定代词，作主语时谓语动词用第三人称单数，所以是 knows，不是 know。"
+            },
+            {
+              "g": "宾语从句·that",
+              "part": "that forests help fight climate change",
+              "note": "that 引导宾语从句，作 knows 的宾语，从句用陈述语序。help fight = help (to) fight，help 后的不定式可以省略 to。"
+            }
           ]
         },
         {
@@ -1855,6 +2024,13 @@ window.JINAN_PAPERS.push({
               "w": "square kilometer",
               "pos": "phr.",
               "zh": "平方公里"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·时态",
+              "part": "shows that the world lost 300,000 square kilometers of forests in 2024",
+              "note": "that 引导宾语从句作 shows 的宾语。主句是一般现在时时，从句按实际情况选时态：in 2024 是过去的时间，所以用一般过去时 lost。"
             }
           ]
         },
@@ -1899,6 +2075,13 @@ window.JINAN_PAPERS.push({
               "w": "loss",
               "pos": "n.",
               "zh": "损失；丧失"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "最高级",
+              "part": "the biggest cause",
+              "note": "big 的最高级是 biggest（双写 g 再加 -est），前面要加 the。the biggest cause of … 意为“……的最大原因”。"
             }
           ]
         },
@@ -1968,6 +2151,13 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "蔓延；传播"
             }
+          ],
+          "grammar": [
+            {
+              "g": "一般过去时·不规则动词",
+              "part": "broke out and spread",
+              "note": "break out（爆发）没有被动语态，过去式是 broke out；spread 的过去式和原形相同，这里的 spread 与 broke 并列，也是过去式。"
+            }
           ]
         },
         {
@@ -2007,6 +2197,13 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "导致；造成"
             }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·省略 that",
+              "part": "fires caused 66% of its forest loss",
+              "note": "这是省略 that 的宾语从句，作 meant 的宾语。主句 meant 是过去时，从句说的也是过去的事，用过去时 caused。"
+            }
           ]
         },
         {
@@ -2023,6 +2220,18 @@ window.JINAN_PAPERS.push({
               "w": "farming",
               "pos": "n.",
               "zh": "农业；耕种"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "最高级·序数词 + 最高级",
+              "part": "The second biggest cause",
+              "note": "“the + 序数词 + 最高级”表示“第几大/第几……”，如 the second biggest（第二大）、the third longest（第三长）。"
+            },
+            {
+              "g": "动名词·作表语",
+              "part": "clearing land for farming",
+              "note": "clearing land 是动名词短语作表语，说明第二大原因是“开垦土地”这件事；这里 was 是系动词，不是过去进行时。for farming 中的 farming 也是动名词，作介词宾语。"
             }
           ]
         },
@@ -2046,6 +2255,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "砍倒；砍伐"
             }
+          ],
+          "grammar": [
+            {
+              "g": "原因状语从句·as",
+              "part": "As people need more farmland",
+              "note": "as 在这里引导原因状语从句，意为“由于、因为”，常放在句首，语气比 because 弱。"
+            },
+            {
+              "g": "动名词·keep doing",
+              "part": "keep cutting down forests",
+              "note": "keep doing sth. 意为“不断地做某事”，keep 后接动名词。cut down 的宾语是代词时要放中间：cut them down。"
+            }
           ]
         },
         {
@@ -2062,6 +2283,18 @@ window.JINAN_PAPERS.push({
               "w": "worldwide",
               "pos": "adv.",
               "zh": "在全世界"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "过去分词·作后置定语",
+              "part": "forest cleared for farming",
+              "note": "过去分词短语 cleared for farming 放在 forest 后面作定语，相当于 which was cleared for farming，表示森林是“被砍伐”的。"
+            },
+            {
+              "g": "介词·by 表示幅度",
+              "part": "increased by 14%",
+              "note": "increase by + 数字 表示“增加了……”（增加的幅度）；increase to + 数字 表示“增加到……”。主语中心词是 the area，所以句意是“面积增加了”。"
             }
           ]
         },
@@ -2084,6 +2317,18 @@ window.JINAN_PAPERS.push({
               "w": "developing country",
               "pos": "phr.",
               "zh": "发展中国家"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "比较级·more + 形容词",
+              "part": "more severe",
+              "note": "severe 的比较级通常用 more severe，这里暗含与其他国家相比，情况更严重。"
+            },
+            {
+              "g": "现在分词·作定语",
+              "part": "developing countries",
+              "note": "developing 是现在分词作前置定语，developing countries 指“发展中国家”（正在发展的）；developed countries 是“发达国家”（已经发展起来的）。"
             }
           ]
         },
@@ -2108,6 +2353,13 @@ window.JINAN_PAPERS.push({
               "w": "without doubt",
               "pos": "phr.",
               "zh": "毫无疑问"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "被动语态·含情态动词",
+              "part": "something must be done",
+              "note": "含情态动词的被动语态：情态动词 + be + 过去分词。something 是“被做”的对象，所以用 must be done，意为“必须采取行动”。"
             }
           ]
         },
@@ -2136,6 +2388,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "企业；商业"
             }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·作宾补",
+              "part": "call on governments, businesses and people to work together",
+              "note": "call on sb. to do sth. 意为“号召/呼吁某人做某事”，不定式 to work together 作宾语补足语。"
+            },
+            {
+              "g": "时间状语从句·before",
+              "part": "before it is too late",
+              "note": "before 引导时间状语从句，before it is too late 意为“趁还不太晚”。时间状语从句表示将来的事时用一般现在时 is。"
+            }
           ]
         },
         {
@@ -2152,6 +2416,18 @@ window.JINAN_PAPERS.push({
               "w": "set a good example",
               "pos": "phr.",
               "zh": "树立好榜样"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "固定句型·It seems that",
+              "part": "It seems that",
+              "note": "It seems that + 从句 意为“看起来……”，it 不指代具体事物。类似的说法有 sb./sth. seems to do。"
+            },
+            {
+              "g": "现在完成时",
+              "part": "has set a good example",
+              "note": "has + 过去分词构成现在完成时，强调“已经树立了好榜样”这一结果。set 的过去式、过去分词都是 set。"
             }
           ]
         },
@@ -2174,6 +2450,13 @@ window.JINAN_PAPERS.push({
               "w": "increase",
               "pos": "n.",
               "zh": "增长；增加"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "最高级·among 表范围",
+              "part": "the biggest increase in forest area among all countries",
+              "note": "最高级后常用 among 或 in 表示比较范围：among 后接同类的人或物（all countries），in 后接地点或集体（in the world）。"
             }
           ]
         },
@@ -2202,6 +2485,13 @@ window.JINAN_PAPERS.push({
               "pos": "adv.",
               "zh": "几乎；将近"
             }
+          ],
+          "grammar": [
+            {
+              "g": "构词法·复合形容词",
+              "part": "newly-planted",
+              "note": "newly-planted 是“副词 + 过去分词”构成的复合形容词，修饰 trees，意为“新种下的”；用 planted 是因为树是“被种”的。"
+            }
           ]
         },
         {
@@ -2218,6 +2508,13 @@ window.JINAN_PAPERS.push({
               "w": "planet",
               "pos": "n.",
               "zh": "星球；行星"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "条件状语从句·主将从现",
+              "part": "If more countries start to take action like China, the earth will become",
+              "note": "if 引导条件状语从句，主句用一般将来时 will become，从句用一般现在时 start 表示将来，即“主将从现”。"
             }
           ]
         }
@@ -2505,6 +2802,23 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "旨在；目的是"
             }
+          ],
+          "grammar": [
+            {
+              "g": "时间状语从句·a day after",
+              "part": "A day after an international research team said",
+              "note": "after 引导时间状语从句，前面的 a day 表示相隔的时间，意为“在……之后的第二天”。全句主干是 the country's National Health Commission announced a major new plan。"
+            },
+            {
+              "g": "宾语从句·省略 that",
+              "part": "China could be home to as many as 630 million overweight and obese (肥胖的) people by 2050",
+              "note": "said 后是省略 that 的宾语从句；could 在这里表示“可能”。as many as + 数字 意为“多达……”，强调数目大。"
+            },
+            {
+              "g": "过去分词·作后置定语",
+              "part": "aimed at helping people live healthier lives",
+              "note": "过去分词短语 aimed at … 放在 plan 后面作定语，说明计划的目的；介词 at 后接动名词 helping，help people live 是 help sb. (to) do。"
+            }
           ]
         },
         {
@@ -2532,6 +2846,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "诊所；门诊"
             }
+          ],
+          "grammar": [
+            {
+              "g": "过去分词·作状语",
+              "part": "Announced by NHC director Lei Haichao",
+              "note": "过去分词短语放在句首作状语，它的逻辑主语是主句主语 the plan：计划是“被宣布的”，表示被动，所以用过去分词 announced。"
+            }
           ]
         },
         {
@@ -2553,6 +2874,13 @@ window.JINAN_PAPERS.push({
               "w": "lose weight",
               "pos": "phr.",
               "zh": "减肥；减重"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·作宾语",
+              "part": "aim to help patients lose weight",
+              "note": "aim to do sth. 意为“旨在/目的是做某事”，不定式 to help … 作 aim 的宾语。help patients lose weight 是 help sb. (to) do，to 可省略。"
             }
           ]
         },
@@ -2591,6 +2919,23 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "过更健康的生活（lead a ... life 过……的生活）"
             }
+          ],
+          "grammar": [
+            {
+              "g": "固定句型·provide sth. for sb.",
+              "part": "provide a nice environment and platform (平台) for people",
+              "note": "provide sth. for sb. = provide sb. with sth.，意为“为某人提供某物”，注意两种结构所用的介词不同。"
+            },
+            {
+              "g": "定语从句·who",
+              "part": "people who struggle with weight problems",
+              "note": "who 引导定语从句，修饰先行词 people；who 指人，在从句中作主语，先行词是复数，所以谓语用 struggle。"
+            },
+            {
+              "g": "现在分词·结果状语",
+              "part": "helping them better manage their weight and lead healthier lives",
+              "note": "现在分词短语 helping … 放在句末，说明门诊提供环境和平台所带来的结果；help them manage … and lead … 中省略了 to。"
+            }
           ]
         },
         {
@@ -2623,6 +2968,23 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "锻炼；运动"
             }
+          ],
+          "grammar": [
+            {
+              "g": "现在完成时·over the past…",
+              "part": "has long been a problem in China over the past 40 years",
+              "note": "over the past 40 years 表示从过去一直持续到现在的一段时间，所以用现在完成时 has been；long 放在 has 后面，意为“长期以来”。"
+            },
+            {
+              "g": "原因状语从句·as",
+              "part": "as people eat more high-fat and high-sugar food, depend on cars instead of walking and exercise less",
+              "note": "as 在这里引导原因状语从句，说明肥胖问题的原因；从句里 eat、depend on、exercise 是三个并列的谓语。"
+            },
+            {
+              "g": "介词·instead of doing",
+              "part": "instead of walking",
+              "note": "instead of 意为“代替；而不是”，是介词短语，后接名词或动名词，所以用 walking。副词 instead 则单独使用，常放在句首或句末。"
+            }
           ]
         },
         {
@@ -2645,6 +3007,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "一代（人）"
             }
+          ],
+          "grammar": [
+            {
+              "g": "主谓一致·the number of",
+              "part": "The number of overweight men",
+              "note": "the number of + 复数名词 意为“……的数量”，中心词是 number，作主语时谓语用单数；a number of + 复数名词 意为“许多”，谓语用复数。本句 doubled 是过去式，看不出单复数。"
+            }
           ]
         },
         {
@@ -2666,6 +3035,13 @@ window.JINAN_PAPERS.push({
               "w": "stay up late",
               "pos": "phr.",
               "zh": "熬夜"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "使役动词·make sb. do",
+              "part": "makes many people stay up late and have no time for sports",
+              "note": "make + 宾语 + 动词原形（不带 to），意为“使某人做某事”，stay up late 和 have no time 是并列的宾语补足语。主语 life 是单数，谓语用 makes。"
             }
           ]
         },
@@ -2699,6 +3075,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "血压"
             }
+          ],
+          "grammar": [
+            {
+              "g": "现在完成时",
+              "part": "have linked",
+              "note": "have + 过去分词构成现在完成时，表示研究到现在为止已经得出的结论。link A with B 意为“把 A 和 B 联系起来”。"
+            },
+            {
+              "g": "过去分词·作定语",
+              "part": "increased risk",
+              "note": "过去分词 increased 放在名词前作定语，意为“增加了的”，increased risk 即“升高的风险”。"
+            }
           ]
         },
         {
@@ -2721,6 +3109,18 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "判断；分辨"
             }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·目的状语",
+              "part": "use the body mass index (BMI) to tell",
+              "note": "use sth. to do sth. 意为“用某物来做某事”，不定式 to tell … 作目的状语。"
+            },
+            {
+              "g": "宾语从句·if",
+              "part": "if someone is obese",
+              "note": "if 意为“是否”，引导宾语从句作 tell（判断）的宾语，从句用陈述语序 someone is。这里的 if 不是“如果”。"
+            }
           ]
         },
         {
@@ -2737,6 +3137,18 @@ window.JINAN_PAPERS.push({
               "w": "while",
               "pos": "conj.",
               "zh": "而（表示对比）"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "被动语态·一般现在时",
+              "part": "is considered as overweight",
+              "note": "be considered (as) … 是被动语态，意为“被认为是……”，对应主动形式 consider sth. (as) …。主语 a BMI 是单数，用 is。"
+            },
+            {
+              "g": "连词·while 表对比",
+              "part": "while obesity is considered as a BMI more than 28",
+              "note": "while 在这里不是“当……时”，而是“而，然而”，连接前后两个形成对比的分句。"
             }
           ]
         },
@@ -2759,6 +3171,18 @@ window.JINAN_PAPERS.push({
               "w": "kilogram",
               "pos": "n.",
               "zh": "千克；公斤"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "定语从句·who",
+              "part": "a person who is 175 centimeters tall",
+              "note": "who 引导定语从句修饰 a person，在从句中作主语。“数字 + 单位 + tall”表示身高，类似的有 … years old、… meters long。"
+            },
+            {
+              "g": "被动语态·含情态动词",
+              "part": "would be considered overweight",
+              "note": "情态动词 + be + 过去分词构成被动语态。sb. be considered + 形容词 意为“某人被认为……”，对应主动形式 consider sb. + 形容词。"
             }
           ]
         },
@@ -2786,6 +3210,18 @@ window.JINAN_PAPERS.push({
               "w": "demand",
               "pos": "n.",
               "zh": "需求"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "There be 句型",
+              "part": "there is a strong demand for weight management clinics",
+              "note": "There be 表示“有……”，be 与后面紧跟的名词 a strong demand 保持一致，用 is；句首的 in cities … 是地点状语。"
+            },
+            {
+              "g": "倒装句·said + 主语",
+              "part": "said one expert",
+              "note": "直接引语放在前面时，后面的“主语 + said”可以倒装成 said one expert；但主语是代词时一般不倒装，只说 he said。"
             }
           ]
         },
@@ -2831,6 +3267,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "出现；露面"
             }
+          ],
+          "grammar": [
+            {
+              "g": "助动词 do 强调谓语",
+              "part": "did come",
+              "note": "did + 动词原形用来强调谓语，意为“确实来过”；现在时用 do/does + 动词原形，过去时用 did。这里与后面的 didn't show up 形成对比。"
+            },
+            {
+              "g": "主谓一致·one of",
+              "part": "One of the doctors",
+              "note": "one of + 复数名词 意为“……之一”，名词要用复数 doctors；作主语时中心词是 one，谓语用单数，如 One of the doctors is …。"
+            }
           ]
         },
         {
@@ -2862,6 +3310,18 @@ window.JINAN_PAPERS.push({
               "w": "education",
               "pos": "n.",
               "zh": "教育"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "现在完成时",
+              "part": "has always been",
+              "note": "has always been 是现在完成时，表示从过去到现在一直如此；always 放在 has 和过去分词之间。"
+            },
+            {
+              "g": "定语从句·which",
+              "part": "which may require further public education",
+              "note": "which 引导非限制性定语从句，补充说明前面提到的这个难题，which 在从句中作主语；may 表示推测“可能”。"
             }
           ]
         }
@@ -3166,6 +3626,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "谚语"
             }
+          ],
+          "grammar": [
+            {
+              "g": "主谓一致·every",
+              "part": "Every culture has its own proverbs",
+              "note": "every + 单数名词作主语，谓语用单数 has。its 是 it 的物主代词，指“它的”；不要和 it's（= it is）混淆。"
+            }
           ]
         },
         {
@@ -3187,6 +3654,18 @@ window.JINAN_PAPERS.push({
               "w": "from generation to generation",
               "pos": "phr.",
               "zh": "一代一代地"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "定语从句·that",
+              "part": "short sayings about life that are passed on from generation to generation",
+              "note": "that 引导定语从句，修饰的是 sayings（不是 life），that 在从句中作主语；先行词 sayings 是复数，所以从句谓语用 are。"
+            },
+            {
+              "g": "被动语态·一般现在时",
+              "part": "are passed on",
+              "note": "are passed on 是一般现在时的被动语态（am/is/are + 过去分词），谚语是“被流传下来”的。from generation to generation 意为“一代代地”。"
             }
           ]
         },
@@ -3215,6 +3694,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "经验"
             }
+          ],
+          "grammar": [
+            {
+              "g": "数词·hundreds of",
+              "part": "tens, hundreds, even thousands of years",
+              "note": "hundred、thousand 前有具体数字时不加 -s，如 two hundred years；表示“成百上千”这类不确定的数目时，用 hundreds of、thousands of。"
+            },
+            {
+              "g": "定语从句·who",
+              "part": "the people who use them",
+              "note": "who 引导定语从句修饰 people，who 在从句中作主语；them 指 proverbs。"
+            }
           ]
         },
         {
@@ -3237,6 +3728,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "做决定"
             }
+          ],
+          "grammar": [
+            {
+              "g": "原因状语从句·because",
+              "part": "Because proverbs give sound advice",
+              "note": "because 引导原因状语从句，放在句首时后面用逗号与主句隔开。because 和 so 不能在同一句中连用。"
+            },
+            {
+              "g": "可数名词与不可数名词·advice",
+              "part": "sound advice",
+              "note": "advice 是不可数名词，不能说 an advice 或 advices；表示“一条建议”要说 a piece of advice。"
+            }
           ]
         },
         {
@@ -3253,6 +3756,13 @@ window.JINAN_PAPERS.push({
               "w": "regret",
               "pos": "n.",
               "zh": "后悔；遗憾"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "同位语",
+              "part": "The Chinese proverb \"One step in the wrong direction can cause a thousand years of regret.\"",
+              "note": "引号里的谚语是 The Chinese proverb 的同位语，说明具体是哪句谚语。这一整块作主语，谓语是 is，主干是 The proverb … is a good example。"
             }
           ]
         },
@@ -3286,6 +3796,23 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "后果"
             }
+          ],
+          "grammar": [
+            {
+              "g": "定语从句·who",
+              "part": "Anyone who's about to make a decision in a rush",
+              "note": "who 引导定语从句修饰 anyone，who's = who is；be about to do 意为“即将、正要做某事”。anyone 是单数，所以用 who's。"
+            },
+            {
+              "g": "介词·without + 动名词",
+              "part": "without weighing the pros and cons first",
+              "note": "without 是介词，后接动名词 weighing，意为“没有（先）……”。介词后的动词要用 -ing 形式。"
+            },
+            {
+              "g": "被动语态·一般现在时",
+              "part": "is warned of",
+              "note": "全句主干是 Anyone … is warned of …：主语是“被提醒”的一方，所以用被动语态；warn sb. of sth. 的被动形式是 sb. be warned of sth.。"
+            }
           ]
         },
         {
@@ -3302,6 +3829,13 @@ window.JINAN_PAPERS.push({
               "w": "meaning",
               "pos": "n.",
               "zh": "意思；含义"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·seem to do",
+              "part": "seem to have different meanings",
+              "note": "seem to do sth. 意为“似乎/看起来……”，seem 后接不定式；can 在这里表示“有时可能”。"
             }
           ]
         },
@@ -3325,6 +3859,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "苔藓"
             }
+          ],
+          "grammar": [
+            {
+              "g": "现在分词·作定语",
+              "part": "A rolling stone",
+              "note": "现在分词 rolling 放在名词前作定语，表示主动、正在进行：“滚动着的石头”。"
+            }
           ]
         },
         {
@@ -3342,6 +3883,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "安定下来"
             }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·that",
+              "part": "Some think that the proverb is a warning",
+              "note": "that 引导宾语从句作 think 的宾语。Some 是不定代词，指 some people，与下文 Others think … 呼应，表示“有些人……，另一些人……”。"
+            },
+            {
+              "g": "定语从句·who",
+              "part": "people who keep moving and never settle down",
+              "note": "who 引导定语从句修饰 people，在从句中作主语；keep moving 中 keep 后接动名词，表示“不停地移动”。"
+            }
           ]
         },
         {
@@ -3353,6 +3906,18 @@ window.JINAN_PAPERS.push({
               "w": "achieve",
               "pos": "v.",
               "zh": "实现；取得（成就）"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "现在完成时·否定式",
+              "part": "haven't achieved anything",
+              "note": "现在完成时的否定式 haven't + 过去分词，表示到现在为止什么成就都没有取得；not … anything 相当于 nothing。"
+            },
+            {
+              "g": "宾语从句·省略 that",
+              "part": "it means they haven't achieved anything",
+              "note": "means 后是省略 that 的宾语从句，作 means 的宾语。"
             }
           ]
         },
@@ -3376,6 +3941,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "岩石；石头"
             }
+          ],
+          "grammar": [
+            {
+              "g": "不定代词·some…others",
+              "part": "Others think",
+              "note": "others = other people，与上文的 Some think 搭配：some … others … 表示“一些人……，另一些人……”。"
+            },
+            {
+              "g": "条件状语从句·主将从现",
+              "part": "if you don't move and change with the times, you'll become",
+              "note": "if 引导条件状语从句，主句用一般将来时 you'll (= you will) become，从句用一般现在时 don't move and change 表示将来。"
+            }
           ]
         },
         {
@@ -3392,6 +3969,13 @@ window.JINAN_PAPERS.push({
               "w": "across",
               "pos": "prep.",
               "zh": "跨越；在……各处"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·that",
+              "part": "find that there are similar proverbs across cultures",
+              "note": "that 引导宾语从句作 find 的宾语；从句是 There be 句型，用陈述语序 there are，proverbs 是复数，用 are。"
             }
           ]
         },
@@ -3414,6 +3998,23 @@ window.JINAN_PAPERS.push({
               "w": "common sense",
               "pos": "phr.",
               "zh": "常识"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "表语从句·this is because",
+              "part": "this is because proverbs have traveled and have been translated from one language to another",
+              "note": "this is because … 中，because 引导的从句作 is 的表语，说明原因：“这是因为……”。后面的 it's because … 也是同样的结构。"
+            },
+            {
+              "g": "被动语态·现在完成时",
+              "part": "have been translated",
+              "note": "现在完成时的被动语态：have/has been + 过去分词。谚语是“被翻译”的，所以用被动。"
+            },
+            {
+              "g": "副词·maybe 与 may be",
+              "part": "Maybe",
+              "note": "maybe 是副词，意为“也许”，常放在句首；may be 是“情态动词 + be”，在句中作谓语，如 This may be true。"
             }
           ]
         },
@@ -3442,6 +4043,18 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "出现"
             }
+          ],
+          "grammar": [
+            {
+              "g": "形容词·短语作后置定语",
+              "part": "An expression similar to",
+              "note": "形容词短语 similar to … 放在名词 expression 后面作定语，意为“与……相似的说法”。主语中心词是 expression，所以谓语用单数 appears。"
+            },
+            {
+              "g": "宾语从句·what",
+              "part": "what you give",
+              "note": "what you give 是宾语从句，作 get 的宾语；what 相当于 the thing(s) that，在从句中作 give 的宾语。"
+            }
           ]
         },
         {
@@ -3464,6 +4077,18 @@ window.JINAN_PAPERS.push({
               "pos": "adj.",
               "zh": "平静的"
             }
+          ],
+          "grammar": [
+            {
+              "g": "定语从句·where",
+              "part": "where crocodiles are common",
+              "note": "where 引导非限制性定语从句，修饰地名 Malaysia；where 相当于 in Malaysia，在从句中作地点状语。专有名词后的定语从句用非限制性的，前面加逗号。"
+            },
+            {
+              "g": "祈使句·否定",
+              "part": "Don't think there are no crocodiles",
+              "note": "否定祈使句用 Don't + 动词原形，表示劝告“不要……”；think 后是省略 that 的宾语从句 there are no crocodiles。"
+            }
           ]
         },
         {
@@ -3475,6 +4100,13 @@ window.JINAN_PAPERS.push({
               "w": "whatever",
               "pos": "pron.",
               "zh": "无论什么"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "让步状语从句·whatever",
+              "part": "Whatever advice they give",
+              "note": "whatever 引导让步状语从句，意为“无论什么”，相当于 no matter what；这里 whatever 修饰名词 advice。"
             }
           ]
         },
@@ -3502,6 +4134,23 @@ window.JINAN_PAPERS.push({
               "w": "human nature",
               "pos": "phr.",
               "zh": "人性"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·that",
+              "part": "teach us that",
+              "note": "teach sb. that … 中，that 引导宾语从句，作 teach 的直接宾语；从句讲的是普遍道理，用一般现在时。"
+            },
+            {
+              "g": "让步状语从句·although",
+              "part": "although societies are changing and becoming more developed every day",
+              "note": "although 引导让步状语从句，意为“尽管”，不能和 but 连用。从句用现在进行时 are changing and becoming，表示正在发生的变化。"
+            },
+            {
+              "g": "定语从句·that",
+              "part": "some basic facts about life and human nature that'll never change",
+              "note": "that'll = that will，that 引导定语从句修饰 some basic facts about life and human nature，在从句中作主语。"
             }
           ]
         }
@@ -3642,6 +4291,13 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "怎么了？"
             }
+          ],
+          "grammar": [
+            {
+              "g": "系动词·look + 形容词",
+              "part": "You look tired",
+              "note": "look 在这里是系动词，意为“看起来”，后接形容词 tired 作表语，不能接副词。"
+            }
           ]
         },
         {
@@ -3665,6 +4321,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "忙于做某事"
             }
+          ],
+          "grammar": [
+            {
+              "g": "省略句·Sorry to hear that",
+              "part": "Sorry to hear that",
+              "note": "这是省略句，完整形式是 I'm sorry to hear that；不定式 to hear that 说明感到难过的原因。"
+            },
+            {
+              "g": "固定句型·be busy doing",
+              "part": "What are you busy doing?",
+              "note": "be busy doing sth. 意为“忙于做某事”，busy 后接动名词；问对方在忙什么就说 What are you busy doing?"
+            }
           ]
         },
         {
@@ -3687,6 +4355,18 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "通过（考试）"
             }
+          ],
+          "grammar": [
+            {
+              "g": "现在进行时",
+              "part": "I'm preparing for an important exam",
+              "note": "现在进行时 am/is/are + 现在分词，表示现阶段正在做的事。important 以元音音素开头，前面用 an。"
+            },
+            {
+              "g": "宾语从句·I'm afraid (that)",
+              "part": "I'm afraid I can't pass it",
+              "note": "I'm afraid (that) + 从句 意为“恐怕……”，that 常省略，用来委婉地说出不好的情况。"
+            }
           ]
         },
         {
@@ -3703,6 +4383,13 @@ window.JINAN_PAPERS.push({
               "w": "relax",
               "pos": "v.",
               "zh": "放松"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "情态动词·should 表建议",
+              "part": "you should try to relax",
+              "note": "should 意为“应该”，常用来给别人提建议，后接动词原形。try to do 意为“努力/设法做某事”，try doing 意为“试着做某事（看看效果）”。"
             }
           ]
         },
@@ -3728,6 +4415,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "你为什么不……？（表建议）"
             }
+          ],
+          "grammar": [
+            {
+              "g": "固定句型·Why don't you…?",
+              "part": "Why don't you listen to some music?",
+              "note": "Why don't you do …? 用来提建议，意为“你为什么不……呢？”，相当于 Why not do …?（why not 后直接接动词原形）。"
+            },
+            {
+              "g": "复合宾语·help sb. do",
+              "part": "help you feel better",
+              "note": "help sb. (to) do sth. 意为“帮助某人做某事”，to 可以省略；feel better 中 better 是比较级，意为“感觉好些”。"
+            }
           ]
         },
         {
@@ -3744,6 +4443,18 @@ window.JINAN_PAPERS.push({
               "w": "else",
               "pos": "adv.",
               "zh": "其他的；别的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "副词·else",
+              "part": "What else",
+              "note": "else 意为“别的、其他的”，放在疑问词（what、who 等）或不定代词（something、anything 等）之后。"
+            },
+            {
+              "g": "动词不定式·目的状语",
+              "part": "to relax",
+              "note": "不定式 to relax 作目的状语，说明做这些事是“为了放松”。"
             }
           ]
         },
@@ -3774,6 +4485,18 @@ window.JINAN_PAPERS.push({
               "pos": "prep.",
               "zh": "在……旁边"
             }
+          ],
+          "grammar": [
+            {
+              "g": "系动词·sound + 形容词",
+              "part": "That sounds good",
+              "note": "sound 是系动词，意为“听起来”，后接形容词 good，不能用副词 well。"
+            },
+            {
+              "g": "宾语从句·省略 that",
+              "part": "I think the new park by the river is a nice place",
+              "note": "I think 后是省略 that 的宾语从句；从句中 by the river 是介词短语作后置定语，修饰 park。"
+            }
           ]
         },
         {
@@ -3797,6 +4520,13 @@ window.JINAN_PAPERS.push({
               "w": "I'd love to ...",
               "pos": "phr.",
               "zh": "我很愿意……（= I would love to ...）"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "固定句型·would love to do",
+              "part": "I'd love to go with you",
+              "note": "I'd = I would，would love to do sth. 意为“很愿意做某事”，比 want to do 更礼貌；接受邀请时也常说 I'd love to.。"
             }
           ]
         }
@@ -4078,6 +4808,18 @@ window.JINAN_PAPERS.push({
               "pos": "adj.",
               "zh": "环境的"
             }
+          ],
+          "grammar": [
+            {
+              "g": "复合宾语·want sb. to do",
+              "part": "wanted people to pay attention to environmental problems",
+              "note": "want sb. to do sth. 意为“想让某人做某事”，不定式 to pay … 作宾语补足语。pay attention to 中 to 是介词，后接名词或动名词。"
+            },
+            {
+              "g": "构词法·-al",
+              "part": "environmental",
+              "note": "environment（名词）加后缀 -al 变成形容词 environmental（环境的），修饰名词 problems。"
+            }
           ]
         },
         {
@@ -4099,6 +4841,18 @@ window.JINAN_PAPERS.push({
               "w": "in poor condition",
               "pos": "phr.",
               "zh": "状况很差"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "介词·as",
+              "part": "As a boy",
+              "note": "as 在这里是介词，后接名词，意为“作为；在……时候”，As a boy 相当于 When he was a boy。"
+            },
+            {
+              "g": "宾语从句·时态",
+              "part": "he learned the Earth is in poor condition",
+              "note": "learned 后是省略 that 的宾语从句。主句是过去时，从句却用一般现在时 is，因为“地球状况不好”是到现在仍然存在的事实。"
             }
           ]
         },
@@ -4122,6 +4876,13 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "上升（rise-rose-risen）"
             }
+          ],
+          "grammar": [
+            {
+              "g": "现在完成时",
+              "part": "has risen",
+              "note": "during the past 100 years 表示到现在为止的一段时间，用现在完成时 has + 过去分词。rise 是不及物动词：rise-rose-risen；raise（举起、提高）是及物动词。"
+            }
           ]
         },
         {
@@ -4143,6 +4904,13 @@ window.JINAN_PAPERS.push({
               "w": "from bad to worse",
               "pos": "phr.",
               "zh": "越来越糟"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "比较级·from bad to worse",
+              "part": "from bad to worse",
+              "note": "worse 是 bad 的比较级（bad-worse-worst），from bad to worse 意为“每况愈下、越来越糟”。主语中心词是 influence，所以用 is。"
             }
           ]
         },
@@ -4183,6 +4951,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "冰川"
             }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·目的状语",
+              "part": "to draw people's attention to the melting glaciers",
+              "note": "不定式 to draw … 作目的状语，说明他去北极游泳的目的；draw one's attention to sth. 意为“引起某人对某事的注意”。"
+            },
+            {
+              "g": "现在分词·作定语",
+              "part": "the melting glaciers",
+              "note": "现在分词 melting 作前置定语，表示“正在融化的”冰川，表主动和进行。"
+            }
           ]
         },
         {
@@ -4204,6 +4984,18 @@ window.JINAN_PAPERS.push({
               "w": "last",
               "pos": "adj.",
               "zh": "最后的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "结果状语从句·so…that",
+              "part": "so painful that",
+              "note": "so + 形容词 + that 从句，意为“如此……以至于……”，that 引导结果状语从句。so 修饰形容词或副词，such 修饰名词。"
+            },
+            {
+              "g": "过去将来时",
+              "part": "would be",
+              "note": "主句 said 是过去时，从句表示从过去的角度看将来的事，所以用过去将来时 would + 动词原形。"
             }
           ]
         },
@@ -4227,13 +5019,37 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "决定做某事"
             }
+          ],
+          "grammar": [
+            {
+              "g": "时间状语从句·when",
+              "part": "when he heard about a lake in the Himalayas",
+              "note": "when 引导时间状语从句，说明他做出决定的时间；主句是 he decided to swim …。"
+            },
+            {
+              "g": "定语从句·which",
+              "part": "which was formed by melting glaciers",
+              "note": "which 引导非限制性定语从句，补充说明 a lake，在从句中作主语。从句用一般过去时的被动语态 was formed：湖是由冰川融水“形成的”。"
+            },
+            {
+              "g": "动词不定式·作宾语",
+              "part": "decided to swim in cold water again",
+              "note": "decide to do sth. 意为“决定做某事”，不定式作 decided 的宾语，不说 decide doing。"
+            }
           ]
         },
         {
           "para": 2,
           "en": "It was difficult to swim in the lake.",
           "zh": "在那个湖里游泳很困难。",
-          "words": []
+          "words": [],
+          "grammar": [
+            {
+              "g": "it 作形式主语",
+              "part": "It was difficult to swim in the lake",
+              "note": "it 是形式主语，真正的主语是不定式 to swim in the lake。It is + 形容词 + to do sth. 意为“做某事是……的”。"
+            }
+          ]
         },
         {
           "para": 2,
@@ -4249,6 +5065,18 @@ window.JINAN_PAPERS.push({
               "w": "breathe",
               "pos": "v.",
               "zh": "呼吸"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "结果状语从句·so…that",
+              "part": "so thin that",
+              "note": "so + 形容词 + that 从句表示“如此……以至于……”：空气太稀薄，结果是很难呼吸。"
+            },
+            {
+              "g": "it 作形式主语",
+              "part": "it was hard to breathe",
+              "note": "从句中 it 是形式主语，真正的主语是不定式 to breathe。"
             }
           ]
         },
@@ -4266,6 +5094,18 @@ window.JINAN_PAPERS.push({
               "w": "experience",
               "pos": "n.",
               "zh": "经历"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "动名词·作介词宾语",
+              "part": "After doing that successfully",
+              "note": "after 在这里是介词，后接动名词 doing；successfully 是副词，修饰 doing。也可以说 After he did that successfully。"
+            },
+            {
+              "g": "可数名词与不可数名词·experience",
+              "part": "his experiences",
+              "note": "experience 表示“经历”时是可数名词，可用复数 experiences；表示“经验”时是不可数名词。"
             }
           ]
         },
@@ -4288,6 +5128,23 @@ window.JINAN_PAPERS.push({
               "w": "nearby",
               "pos": "adj.",
               "zh": "附近的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·并列的 that",
+              "part": "that glaciers in the Himalayas are disappearing … and that there's less water",
+              "note": "两个 that 从句都作 know 的宾语，由 and 连接。第一个 that 可以省略，但 and 后面的 that 一般不能省略。"
+            },
+            {
+              "g": "介词·because of",
+              "part": "because of global warming",
+              "note": "because of 是介词短语，后接名词或代词；because 是连词，后接从句。"
+            },
+            {
+              "g": "比较级·less + 不可数名词",
+              "part": "less water",
+              "note": "less 是 little 的比较级，修饰不可数名词 water；修饰可数名词复数要用 fewer。"
             }
           ]
         },
@@ -4318,6 +5175,18 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "意识到"
             }
+          ],
+          "grammar": [
+            {
+              "g": "可数名词与不可数名词·harm",
+              "part": "do a lot of harm to the Earth",
+              "note": "do harm to sth. 意为“对……有害”；harm 是不可数名词，所以用 a lot of harm，不说 many harms。"
+            },
+            {
+              "g": "动名词·作介词宾语",
+              "part": "without realizing it",
+              "note": "without 是介词，后接动名词 realizing，意为“没有意识到”。"
+            }
           ]
         },
         {
@@ -4340,6 +5209,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "未来"
             }
+          ],
+          "grammar": [
+            {
+              "g": "条件状语从句·if",
+              "part": "if we change the way we live, we can enjoy a bright future",
+              "note": "整个部分是 learn 后 that 宾语从句的内容，其中 if 引导条件状语从句，从句用一般现在时 change，主句用 can + 动词原形。"
+            },
+            {
+              "g": "定语从句·省略关系词",
+              "part": "the way we live",
+              "note": "we live 是定语从句修饰 the way，省略了 that 或 in which，the way we live 意为“我们的生活方式”。"
+            }
           ]
         },
         {
@@ -4361,6 +5242,18 @@ window.JINAN_PAPERS.push({
               "w": "lifestyle",
               "pos": "n.",
               "zh": "生活方式"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "介词·by doing",
+              "part": "By keeping a simple lifestyle",
+              "note": "第 65 空：by doing sth. 意为“通过做某事”，表示方式；by 是介词，后面的动词用动名词 keeping。For、To、On 都不能表示“通过……方式”。"
+            },
+            {
+              "g": "复合宾语·make + 宾语 + 形容词",
+              "part": "make the world better",
+              "note": "make + 宾语 + 形容词，形容词作宾语补足语；better 是 good 的比较级，make the world better 意为“使世界变得更好”。"
             }
           ]
         }
@@ -5030,6 +5923,13 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "困难"
             }
+          ],
+          "grammar": [
+            {
+              "g": "不定代词·everyone",
+              "part": "Everyone will meet difficulties in his or her life",
+              "note": "everyone 指每个人，语法上是单数，所以后面用 his or her life 来指代（口语中也常用 their）。"
+            }
           ]
         },
         {
@@ -5057,6 +5957,13 @@ window.JINAN_PAPERS.push({
               "pos": "adj.",
               "zh": "担心的"
             }
+          ],
+          "grammar": [
+            {
+              "g": "形容词·-ed 形容词",
+              "part": "felt very worried",
+              "note": "第 66 空：felt 是系动词，后接形容词作表语；主语是人，表示人自己的感受用 -ed 形容词 worried（担心的），worrying 意为“令人担忧的”，多修饰事物。"
+            }
           ]
         },
         {
@@ -5068,6 +5975,18 @@ window.JINAN_PAPERS.push({
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "原因状语从句·because",
+              "part": "because I thought I was not good enough",
+              "note": "第 67 空：后半句“我觉得自己不够好”是“想放弃”的原因，用 because 引导原因状语从句。"
+            },
+            {
+              "g": "副词·enough 后置",
+              "part": "good enough",
+              "note": "enough 修饰形容词或副词时放在它们后面：good enough，不说 enough good；修饰名词时一般放在前面：enough time。"
             }
           ]
         },
@@ -5091,6 +6010,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "尽力做某事"
             }
+          ],
+          "grammar": [
+            {
+              "g": "动词不定式·否定式",
+              "part": "try my best not to give up",
+              "note": "第 68 空：try one's best to do sth. 意为“尽力做某事”；不定式的否定式是 not to do，not 放在 to 前面，所以填 not to give。"
+            },
+            {
+              "g": "同位语从句·that",
+              "part": "a strong feeling that I should try my best not to give up",
+              "note": "that 引导同位语从句，说明 feeling 的具体内容（是什么样的感觉）；that 在从句中不作任何成分，去掉 that 后从句仍然完整。"
+            }
           ]
         },
         {
@@ -5108,6 +6039,23 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "解决"
             }
+          ],
+          "grammar": [
+            {
+              "g": "反身代词",
+              "part": "told myself",
+              "note": "第 69 空：“告诉”的对象就是主语 I 自己，宾语和主语指同一个人时用反身代词，me → myself。"
+            },
+            {
+              "g": "动名词·作主语",
+              "part": "giving up was not the way",
+              "note": "动名词短语 giving up 在 that 宾语从句里作主语，动名词作主语时谓语用单数 was。"
+            },
+            {
+              "g": "动词不定式·作后置定语",
+              "part": "the way to solve problems",
+              "note": "不定式 to solve problems 作后置定语修饰 the way，the way to do sth. 意为“做某事的方法”。"
+            }
           ]
         },
         {
@@ -5124,6 +6072,18 @@ window.JINAN_PAPERS.push({
               "w": "plan",
               "pos": "n.",
               "zh": "计划"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "冠词·a",
+              "part": "a careful plan",
+              "note": "第 70 空：plan 是单数可数名词，这里泛指“一个”计划，用不定冠词；careful 以辅音音素开头，用 a 不用 an。"
+            },
+            {
+              "g": "比较级·harder than",
+              "part": "harder than before",
+              "note": "hard 在这里是副词，意为“努力地”，比较级是 harder；than before 意为“比以前”。注意 hardly 意为“几乎不”，不是 hard 的副词形式。"
             }
           ]
         },
@@ -5152,6 +6112,23 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "逃跑；逃避"
             }
+          ],
+          "grammar": [
+            {
+              "g": "一般过去时·不规则动词",
+              "part": "dealt with",
+              "note": "第 71 空：全文讲的是去年的经历，从句也用了过去式 met，所以用一般过去时；deal 是不规则动词，deal-dealt-dealt。"
+            },
+            {
+              "g": "时间状语从句·every time",
+              "part": "Every time I met difficult problems",
+              "note": "every time 在这里作连词用，引导时间状语从句，意为“每次……”。"
+            },
+            {
+              "g": "介词·instead of doing",
+              "part": "instead of running away",
+              "note": "instead of 是介词短语，后接动名词 running away，意为“而不是逃避”。"
+            }
           ]
         },
         {
@@ -5173,6 +6150,18 @@ window.JINAN_PAPERS.push({
               "w": "practice",
               "pos": "v.",
               "zh": "练习"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "介词·ask sb. for sth.",
+              "part": "asking my teachers and classmates for advice",
+              "note": "第 72 空：ask sb. for sth. 意为“向某人要/请求某物”，ask sb. for advice 即“向某人征求建议”。"
+            },
+            {
+              "g": "动名词·keep doing",
+              "part": "kept asking",
+              "note": "keep doing sth. 意为“一直/不断做某事”，keep 后接动名词；keep 的过去式是 kept。"
             }
           ]
         },
@@ -5206,6 +6195,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "前进"
             }
+          ],
+          "grammar": [
+            {
+              "g": "词性转换·fail → failure",
+              "part": "my fear of failure",
+              "note": "第 73 空：介词 of 后要接名词或动名词，fail 是动词，名词形式是 failure；fear of failure 意为“对失败的恐惧”。"
+            },
+            {
+              "g": "it 作形式主语",
+              "part": "It was not easy to get over my mistakes and my fear of failure",
+              "note": "it 是形式主语，真正的主语是不定式短语 to get over …；get over 意为“克服”。"
+            }
           ]
         },
         {
@@ -5228,6 +6229,13 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "提高；改善"
             }
+          ],
+          "grammar": [
+            {
+              "g": "副词·修饰整个句子",
+              "part": "Surprisingly",
+              "note": "第 74 空：放在句首、用逗号隔开、修饰整个句子来表达说话人的态度，要用副词；surprising → surprisingly，句首首字母大写。"
+            }
           ]
         },
         {
@@ -5244,6 +6252,18 @@ window.JINAN_PAPERS.push({
               "w": "impossible",
               "pos": "adj.",
               "zh": "不可能的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "双重否定",
+              "part": "nothing is impossible",
+              "note": "nothing（没有什么）和 impossible（不可能的）两个否定连用，构成双重否定，表达肯定的意思：一切都是可能的。"
+            },
+            {
+              "g": "宾语从句·that",
+              "part": "learned that nothing is impossible if I never give up",
+              "note": "that 引导宾语从句作 learned 的宾语。主句是过去时，但从句讲的是普遍道理，用一般现在时 is；从句里还有 if 引导的条件状语从句。"
             }
           ]
         },
@@ -5267,6 +6287,18 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "毅力；坚持不懈"
             }
+          ],
+          "grammar": [
+            {
+              "g": "现在完成时",
+              "part": "has taught",
+              "note": "has + 过去分词构成现在完成时，表示过去的经历对现在的影响：到现在我已经懂得了坚持的重要性。"
+            },
+            {
+              "g": "双宾语结构",
+              "part": "taught me the importance of perseverance",
+              "note": "teach sb. sth. 是双宾语结构：me 是间接宾语（人），the importance of perseverance 是直接宾语（物）。"
+            }
           ]
         },
         {
@@ -5284,13 +6316,37 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "信任；相信"
             }
+          ],
+          "grammar": [
+            {
+              "g": "让步状语从句·no matter what",
+              "part": "No matter what difficulties we meet",
+              "note": "no matter what 引导让步状语从句，意为“无论什么”，相当于 whatever；这里 what 修饰名词 difficulties。"
+            },
+            {
+              "g": "反身代词",
+              "part": "believe in ourselves",
+              "note": "believe in oneself 意为“相信自己”，主语是 we，反身代词用 ourselves。"
+            }
           ]
         },
         {
           "para": 2,
           "en": "I hope that everyone can face challenges bravely and keep trying.",
           "zh": "我希望每个人都能勇敢地面对挑战，并不断努力。",
-          "words": []
+          "words": [],
+          "grammar": [
+            {
+              "g": "宾语从句·hope that",
+              "part": "I hope that everyone can face challenges bravely and keep trying",
+              "note": "hope 后可接 that 宾语从句或不定式（hope to do），但不能说 hope sb. to do，所以“希望每个人能……”要用从句。"
+            },
+            {
+              "g": "动名词·keep doing",
+              "part": "keep trying",
+              "note": "keep 后接动名词 trying，表示“不断努力”；keep 和 face 并列，都跟在情态动词 can 后面，用原形。"
+            }
+          ]
         },
         {
           "para": 2,
@@ -5311,6 +6367,18 @@ window.JINAN_PAPERS.push({
               "w": "better and better",
               "pos": "phr.",
               "zh": "越来越好"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "条件状语从句·as long as",
+              "part": "As long as we hold on to our dreams, we will become",
+              "note": "第 75 空：as long as（只要）引导条件状语从句，遵循“主将从现”：从句 hold on to 用一般现在时，主句用一般将来时 will become。"
+            },
+            {
+              "g": "比较级·比较级 and 比较级",
+              "part": "better and better",
+              "note": "“比较级 + and + 比较级”表示“越来越……”；多音节形容词用 more and more + 原级，如 more and more beautiful。"
             }
           ]
         }
@@ -6221,6 +7289,18 @@ window.JINAN_PAPERS.push({
               "pos": "v.",
               "zh": "忘记"
             }
+          ],
+          "grammar": [
+            {
+              "g": "定语从句·省略关系词",
+              "part": "an emotion I will never forget",
+              "note": "I will never forget 是定语从句，修饰 emotion，省略了作 forget 宾语的关系代词 that/which。关系代词在从句中作宾语时可以省略。"
+            },
+            {
+              "g": "构词法·-ness",
+              "part": "Nervousness",
+              "note": "nervous（形容词）加后缀 -ness 变成名词 nervousness（紧张），作句子的主语。"
+            }
           ]
         },
         {
@@ -6275,6 +7355,13 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "入睡；睡着"
             }
+          ],
+          "grammar": [
+            {
+              "g": "结果状语从句·so…that",
+              "part": "so nervous that I couldn't fall asleep",
+              "note": "so + 形容词 + that 从句表示“如此……以至于……”，作文中描写情绪很实用；本句也可改为 I was too nervous to fall asleep。"
+            }
           ]
         },
         {
@@ -6302,6 +7389,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "（头脑）变得一片空白（go-went-gone）"
             }
+          ],
+          "grammar": [
+            {
+              "g": "过去进行时",
+              "part": "my hands were shaking",
+              "note": "过去进行时 was/were + 现在分词，描写当时正在发生的情景，让记叙更生动。"
+            },
+            {
+              "g": "系动词·go + 形容词",
+              "part": "my mind went blank",
+              "note": "go 在这里是系动词，意为“变得”，后接形容词 blank 作表语；go blank 指脑子“一片空白”，类似的有 go bad（变质）。"
+            }
           ]
         },
         {
@@ -6318,6 +7417,13 @@ window.JINAN_PAPERS.push({
               "w": "smile at sb.",
               "pos": "phr.",
               "zh": "对某人微笑"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "感官动词·see sb. doing",
+              "part": "saw my teacher smiling at me",
+              "note": "see sb. doing sth. 表示看到某人正在做某事（动作正在进行）；see sb. do sth. 表示看到动作的全过程。"
             }
           ]
         },
@@ -6363,6 +7469,18 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "为某人鼓掌"
             }
+          ],
+          "grammar": [
+            {
+              "g": "固定句型·to one's surprise",
+              "part": "To my surprise",
+              "note": "to one's surprise 意为“令某人惊讶的是”，放在句首作状语，作文中常用来引出意想不到的结果。"
+            },
+            {
+              "g": "介词·without + any",
+              "part": "without any mistakes",
+              "note": "without 本身含有否定意义，后面用 any 而不用 some，without any mistakes 意为“一个错误也没有”。"
+            }
           ]
         },
         {
@@ -6379,6 +7497,18 @@ window.JINAN_PAPERS.push({
               "w": "normal",
               "pos": "adj.",
               "zh": "正常的"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "宾语从句·that",
+              "part": "I've learned that",
+              "note": "I've learned that … 用现在完成时表示经历带来的收获，that 引导宾语从句作 learned 的宾语，作文结尾常用来点明道理。"
+            },
+            {
+              "g": "动名词·作主语",
+              "part": "being nervous is normal",
+              "note": "动名词短语 being nervous 在从句中作主语，表示“紧张这件事”，谓语用单数 is。"
             }
           ]
         },
@@ -6401,6 +7531,18 @@ window.JINAN_PAPERS.push({
               "w": "do better than",
               "pos": "phr.",
               "zh": "比……做得更好"
+            }
+          ],
+          "grammar": [
+            {
+              "g": "条件状语从句·if",
+              "part": "If we stay calm and believe in ourselves",
+              "note": "if 引导条件状语从句，从句用一般现在时，主句用情态动词 can + 动词原形。stay 是系动词，stay calm 意为“保持冷静”。"
+            },
+            {
+              "g": "比较状语从句·than",
+              "part": "better than we think",
+              "note": "than we think 是比较状语从句；better 在这里是副词 well 的比较级，修饰 do，do better than we think 意为“做得比我们想象的好”。"
             }
           ]
         },
