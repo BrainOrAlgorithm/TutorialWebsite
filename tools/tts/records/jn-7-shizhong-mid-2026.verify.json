@@ -1,0 +1,1712 @@
+[
+ {
+  "kind": "w",
+  "key": "have-a-talk-with",
+  "text": "have a talk with.",
+  "asr": "Next word, have a talk with.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "sports-game",
+  "text": "sports game.",
+  "asr": "Next word, sports game.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "yours-sincerely",
+  "text": "Yours sincerely.",
+  "asr": "Next word. Yours sincerely.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "headteacher",
+  "text": "headteacher.",
+  "asr": "Next word, head teacher.",
+  "wer": 2.0,
+  "dur": 0.84,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "a-long-line-of",
+  "text": "a long line of.",
+  "asr": "Next word, a long line of...",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5904
+ },
+ {
+  "kind": "w",
+  "key": "factory-made",
+  "text": "factory-made.",
+  "asr": "Next word, factory made.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "roast",
+  "text": "roast.",
+  "asr": "Next word, roast.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "follow-others",
+  "text": "follow others.",
+  "asr": "Next word, follow others.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "hour",
+  "text": "hour.",
+  "asr": "Next word, hour.",
+  "wer": 0.0,
+  "dur": 0.52,
+  "bytes": 2376
+ },
+ {
+  "kind": "w",
+  "key": "train-ticket",
+  "text": "train ticket.",
+  "asr": "Next word, train ticket.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "dream-about",
+  "text": "dream about.",
+  "asr": "Next word, dream about.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "travel-around-the-world",
+  "text": "travel around the world.",
+  "asr": "Next word, travel around the world.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6720
+ },
+ {
+  "kind": "w",
+  "key": "water-dispenser",
+  "text": "water dispenser.",
+  "asr": "Next word, water dispenser.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "in-need-of",
+  "text": "in need of.",
+  "asr": "Next word, in need of.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "at-night",
+  "text": "at night.",
+  "asr": "Next word. At night.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "go-for-a-bike-ride",
+  "text": "go for a bike ride.",
+  "asr": "Next word, go for a bike ride.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "mountain-bike",
+  "text": "mountain bike.",
+  "asr": "Next word, mountain bike.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "chinese-music",
+  "text": "Chinese music.",
+  "asr": "Next word, Chinese music.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "play-ball-games",
+  "text": "play ball games.",
+  "asr": "Next word. Play ball games.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "waste-paper",
+  "text": "waste paper.",
+  "asr": "Next word, waste paper.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "find-the-way",
+  "text": "find the way.",
+  "asr": "Next word, find the way.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "out-of-school",
+  "text": "out of school.",
+  "asr": "Next word, out of school.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "make-new-friends",
+  "text": "make new friends.",
+  "asr": "Next word, make new friends.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "on-the-second-floor",
+  "text": "on the second floor.",
+  "asr": "Next word, on the second floor.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "sing",
+  "text": "sing.",
+  "asr": "Next word. Sing.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "lend-sb-sth",
+  "text": "lend somebody something.",
+  "asr": "Next word, lend somebody something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6816
+ },
+ {
+  "kind": "w",
+  "key": "be-lucky-to-do-sth",
+  "text": "be lucky to do something.",
+  "asr": "Next word, be lucky to do something.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 7176
+ },
+ {
+  "kind": "w",
+  "key": "have-sb-as",
+  "text": "have somebody as.",
+  "asr": "Next word, have somebody as",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 6288
+ },
+ {
+  "kind": "w",
+  "key": "tall-and-thin",
+  "text": "tall and thin.",
+  "asr": "Next word, tall and thin.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "with-long-hair",
+  "text": "with long hair.",
+  "asr": "Next word, with long hair.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "kind-and-helpful",
+  "text": "kind and helpful.",
+  "asr": "Next word, kind and helpful.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "be-lucky-to-do",
+  "text": "be lucky to do.",
+  "asr": "Next word, be lucky to do.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4896
+ },
+ {
+  "kind": "s",
+  "key": "0c22bacc",
+  "text": "Take Your Family to School Day 2026.",
+  "asr": "Take your family to school day 2026.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 14016
+ },
+ {
+  "kind": "s",
+  "key": "cf15fe0c",
+  "text": "Dear Parents.",
+  "asr": "Dear Parents,",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4584
+ },
+ {
+  "kind": "s",
+  "key": "423df783",
+  "text": "Welcome to our School Day!",
+  "asr": "Welcome to our school day.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7848
+ },
+ {
+  "kind": "s",
+  "key": "4271e249",
+  "text": "It's a very special day for all of us.",
+  "asr": "It's a very special day for all of us.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 10440
+ },
+ {
+  "kind": "s",
+  "key": "a29602b5",
+  "text": "You can spend time with your children at school and see what they're learning and how they spend their day.",
+  "asr": "You can spend time with your children at school and see what they're learning and how they spend their day.",
+  "wer": 0.0,
+  "dur": 5.23,
+  "bytes": 24432
+ },
+ {
+  "kind": "s",
+  "key": "92496b7f",
+  "text": "Here are some great activities:.",
+  "asr": "Here are some great activities.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8928
+ },
+ {
+  "kind": "s",
+  "key": "680b153a",
+  "text": "eight thirty a.m. ~ nine twenty a.m. Visit the library and the science building.",
+  "asr": "8.30 a.m., 9.20 a.m., visit the library and the science building.",
+  "wer": 0.0,
+  "dur": 4.74,
+  "bytes": 21840
+ },
+ {
+  "kind": "s",
+  "key": "c27763d7",
+  "text": "nine thirty a.m. ~ eleven a.m. Have classes with your children.",
+  "asr": "9.30 a.m. 11 a.m. have classes with your children.",
+  "wer": 0.0,
+  "dur": 4.13,
+  "bytes": 19248
+ },
+ {
+  "kind": "s",
+  "key": "2edc2655",
+  "text": "eleven thirty a.m. ~ twelve thirty p.m. Have lunch in the dining hall.",
+  "asr": "11.30 a.m. 12.30 p.m. have lunch in the dining hall.",
+  "wer": 0.0,
+  "dur": 4.42,
+  "bytes": 20376
+ },
+ {
+  "kind": "s",
+  "key": "9ccc7aa6",
+  "text": "one p.m. ~ one forty-five p.m. Have a talk with your children's teachers.",
+  "asr": "1 p.m. 145 p.m. Have a talk with your children's teachers.",
+  "wer": 0.077,
+  "dur": 4.67,
+  "bytes": 21720
+ },
+ {
+  "kind": "s",
+  "key": "29c1e2de",
+  "text": "two p.m. ~ four p.m. Play family sports games in the playground.",
+  "asr": "2 p.m. 4 p.m. Play. Family sports games in the playground.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 19656
+ },
+ {
+  "kind": "s",
+  "key": "06c6e812",
+  "text": "We are happy to see you here.",
+  "asr": "We are happy to see you here.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7296
+ },
+ {
+  "kind": "s",
+  "key": "cfccfb01",
+  "text": "If you want to know more, please call 552-336.",
+  "asr": "If you want to know more, please call 550-2336.",
+  "wer": 0.062,
+  "dur": 4.3,
+  "bytes": 20232
+ },
+ {
+  "kind": "s",
+  "key": "6918157d",
+  "text": "Yours sincerely.",
+  "asr": "Yours sincerely.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 5856
+ },
+ {
+  "kind": "s",
+  "key": "80f4b1fd",
+  "text": "Mr Müller.",
+  "asr": "Mr. Mueller.",
+  "wer": 1.0,
+  "dur": 1.07,
+  "bytes": 5544
+ },
+ {
+  "kind": "s",
+  "key": "8e11bee1",
+  "text": "Headteacher, Sunshine Middle School.",
+  "asr": "Head Teacher, Sunshine Middle School.",
+  "wer": 0.5,
+  "dur": 2.07,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "901ac5b6",
+  "text": "The Super-Long Egg Tart.",
+  "asr": "the super long egg tart.",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 7320
+ },
+ {
+  "kind": "s",
+  "key": "a806403e",
+  "text": "These days, a new snack becomes popular online.",
+  "asr": "These days, a new snack becomes popular online.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 13968
+ },
+ {
+  "kind": "s",
+  "key": "9ed3dd3e",
+  "text": "It is an egg tart, but about 60 centimeters long, much longer than usual.",
+  "asr": "It is an egg tart, but about 60 centimeters long, much longer than usual.",
+  "wer": 0.0,
+  "dur": 4.81,
+  "bytes": 22224
+ },
+ {
+  "kind": "s",
+  "key": "32627e00",
+  "text": "People call it the \"super-long egg tart\".",
+  "asr": "People call it the super long egg tart.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10296
+ },
+ {
+  "kind": "s",
+  "key": "2cf6a21f",
+  "text": "One Saturday, my friend Lily and I go to see it.",
+  "asr": "One Saturday, my friend Lily and I go to see it.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "c5821dee",
+  "text": "We find a long line of people waiting.",
+  "asr": "We find a long line of people waiting.",
+  "wer": 0.0,
+  "dur": 2.13,
+  "bytes": 10800
+ },
+ {
+  "kind": "s",
+  "key": "2f7f07f0",
+  "text": "\"Why are they so excited?\" I ask.",
+  "asr": "Why are they so excited? I ask.",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "00c51629",
+  "text": "Lily smiles, \"Most of them buy it for photos and sharing online, not just for eating.\"",
+  "asr": "Lily smiles. Most of them buy it for photos and sharing online, not just for eating.",
+  "wer": 0.0,
+  "dur": 5.32,
+  "bytes": 25008
+ },
+ {
+  "kind": "s",
+  "key": "634c2391",
+  "text": "I feel surprised.",
+  "asr": "I feel surprised.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6336
+ },
+ {
+  "kind": "s",
+  "key": "e2bd5ff9",
+  "text": "Does it taste better?",
+  "asr": "Does it taste better?",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6024
+ },
+ {
+  "kind": "s",
+  "key": "d53c8cc4",
+  "text": "We buy one and share it, but we can't eat it all because it's too large.",
+  "asr": "We buy one and share it, but we can't eat it all because it's too large.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 16776
+ },
+ {
+  "kind": "s",
+  "key": "1ef189f7",
+  "text": "I ask Doubao and learn that this big tart is factory-made.",
+  "asr": "I ask Dao Bao and learn that this big tart is factory made.",
+  "wer": 0.167,
+  "dur": 3.51,
+  "bytes": 16200
+ },
+ {
+  "kind": "s",
+  "key": "21efc50d",
+  "text": "Shops only roast and sell it.",
+  "asr": "Shops only roast and sell it.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 8832
+ },
+ {
+  "kind": "s",
+  "key": "45bf2b1c",
+  "text": "It is just like the small egg tart, not a new taste, just a bigger size.",
+  "asr": "It is just like the small egg tart, not a new taste, just a bigger size.",
+  "wer": 0.0,
+  "dur": 4.25,
+  "bytes": 20064
+ },
+ {
+  "kind": "s",
+  "key": "1ca3e52f",
+  "text": "At last, a question comes to my mind.",
+  "asr": "At last, a question comes to my mind.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11520
+ },
+ {
+  "kind": "s",
+  "key": "8297dc5a",
+  "text": "Is \"big\" always good?",
+  "asr": "is big, always good.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7416
+ },
+ {
+  "kind": "s",
+  "key": "f059ee68",
+  "text": "I think it's up to you.",
+  "asr": "I think it's up to you.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6672
+ },
+ {
+  "kind": "s",
+  "key": "f9dd78c6",
+  "text": "If a big family gets together, it will be fun because everyone can share it.",
+  "asr": "If a big family gets together, it will be fun because everyone can share it.",
+  "wer": 0.0,
+  "dur": 4.29,
+  "bytes": 20136
+ },
+ {
+  "kind": "s",
+  "key": "457d433c",
+  "text": "If only one or two people buy it, that may make food waste.",
+  "asr": "If only one or two people buy it, that may make food waste.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 15672
+ },
+ {
+  "kind": "s",
+  "key": "a5a5a484",
+  "text": "Everything has two sides.",
+  "asr": "Everything has two sides.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "5f5ebaf4",
+  "text": "So before we follow others, we should think more.",
+  "asr": "So before we follow others, we should think more.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 12984
+ },
+ {
+  "kind": "s",
+  "key": "2bd6dd3f",
+  "text": "Do we really need it?",
+  "asr": "Do we really need it?",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "aab7c190",
+  "text": "Family Questionnaire.",
+  "asr": "Family Questionnaire.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6840
+ },
+ {
+  "kind": "s",
+  "key": "3903f59b",
+  "text": "What are you?",
+  "asr": "What are you?",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 3816
+ },
+ {
+  "kind": "s",
+  "key": "01bd8410",
+  "text": "Mr White: A policeman.",
+  "asr": "Mr. White, a policeman.",
+  "wer": 0.25,
+  "dur": 1.81,
+  "bytes": 8592
+ },
+ {
+  "kind": "s",
+  "key": "e10dc089",
+  "text": "Mrs White: A math teacher.",
+  "asr": "Mrs. White, a math teacher.",
+  "wer": 0.2,
+  "dur": 1.88,
+  "bytes": 9288
+ },
+ {
+  "kind": "s",
+  "key": "67ca9a14",
+  "text": "Peter: A middle school student.",
+  "asr": "Peter, a middle school student.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "d9b31c0e",
+  "text": "Annie: A primary school student.",
+  "asr": "Anya, a primary school student.",
+  "wer": 0.2,
+  "dur": 2.11,
+  "bytes": 9888
+ },
+ {
+  "kind": "s",
+  "key": "b5921efc",
+  "text": "How long do you spend on the computer every day?",
+  "asr": "How long do you spend on the computer every day?",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "04f4f8bb",
+  "text": "Mr White: About 1.5 hours.",
+  "asr": "Mr. White, about 1.5 hours.",
+  "wer": 0.167,
+  "dur": 2.56,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "c0ae8840",
+  "text": "Mrs White: About an hour.",
+  "asr": "Mrs. White, about an hour.",
+  "wer": 0.2,
+  "dur": 1.79,
+  "bytes": 8424
+ },
+ {
+  "kind": "s",
+  "key": "729382d0",
+  "text": "Peter: About half an hour.",
+  "asr": "Peter, about half an hour.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 7728
+ },
+ {
+  "kind": "s",
+  "key": "22ede5db",
+  "text": "Annie: About ten minutes.",
+  "asr": "Anya, about 10 minutes.",
+  "wer": 0.25,
+  "dur": 1.71,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "694455b5",
+  "text": "What do you usually do on the computer?",
+  "asr": "What do you usually do on the computer?",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 10464
+ },
+ {
+  "kind": "s",
+  "key": "27d4b2d9",
+  "text": "Mr White: Work, read e-mails, buy train tickets.",
+  "asr": "Mr. White, work, read emails by train tickets.",
+  "wer": 0.444,
+  "dur": 3.36,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "557015ec",
+  "text": "Mrs White: Take classes, do some shopping.",
+  "asr": "Mrs. White, take classes, do some shopping.",
+  "wer": 0.143,
+  "dur": 2.66,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "c263320a",
+  "text": "Peter: Play games, talk to friends.",
+  "asr": "Peter, play games, talk to friends.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10272
+ },
+ {
+  "kind": "s",
+  "key": "a25eef4f",
+  "text": "Annie: Listen to music.",
+  "asr": "Anya, listen to music.",
+  "wer": 0.25,
+  "dur": 1.74,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "b4824ee4",
+  "text": "What do you think of the computer? Why?",
+  "asr": "What do you think of the computer? Why?",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "f452a27f",
+  "text": "Mr White: It's really useful. I need it for my work.",
+  "asr": "Mr. White, it's really useful. I need it for my work.",
+  "wer": 0.091,
+  "dur": 3.17,
+  "bytes": 14976
+ },
+ {
+  "kind": "s",
+  "key": "4a4607fa",
+  "text": "Mrs White: It's quite helpful. I can shop for clothes easily on it.",
+  "asr": "Mrs. White, it's quite helpful. I can shop for clothes easily on it.",
+  "wer": 0.077,
+  "dur": 4.17,
+  "bytes": 19104
+ },
+ {
+  "kind": "s",
+  "key": "9cfb9f28",
+  "text": "Peter: It's great because I like playing games on it.",
+  "asr": "Peter, it's great because I like playing games on it.",
+  "wer": 0.0,
+  "dur": 2.85,
+  "bytes": 13056
+ },
+ {
+  "kind": "s",
+  "key": "31d929ed",
+  "text": "Annie: Hmm, just OK. But no one plays with me when they are on it.",
+  "asr": "Anya whom just okay, but no one plays with me when they are on it",
+  "wer": 0.2,
+  "dur": 4.08,
+  "bytes": 19368
+ },
+ {
+  "kind": "s",
+  "key": "b1c1f5c3",
+  "text": "Desks, chairs, blackboards...",
+  "asr": "Desks, chairs, blackboards.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9000
+ },
+ {
+  "kind": "s",
+  "key": "3ac3c481",
+  "text": "What else is there in our classroom?",
+  "asr": "What else is there in our classroom?",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "903b4007",
+  "text": "Well, our classroom is more than desks!",
+  "asr": "Well, our classroom is more than desks.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10320
+ },
+ {
+  "kind": "s",
+  "key": "9125dcea",
+  "text": "As the monitor of Class 3, I will show you around!",
+  "asr": "As the monitor of Class 3, I will show you around.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 14424
+ },
+ {
+  "kind": "s",
+  "key": "126cb866",
+  "text": "Lockers.",
+  "asr": "Lockers",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4344
+ },
+ {
+  "kind": "s",
+  "key": "d0881dfb",
+  "text": "We have lockers at the back of our classroom.",
+  "asr": "We have lockers at the back of our classroom.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 11568
+ },
+ {
+  "kind": "s",
+  "key": "fcfb7423",
+  "text": "We can put our bags, clothes, books, and other school things there.",
+  "asr": "We can put our bags, clothes, books, and other school things there.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 17328
+ },
+ {
+  "kind": "s",
+  "key": "f83be0c5",
+  "text": "But we can't keep food or drinks in them.",
+  "asr": "But we can't keep food or drinks in them.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10536
+ },
+ {
+  "kind": "s",
+  "key": "ea989a03",
+  "text": "Each of us gets a locker with a key.",
+  "asr": "Each of us gets a locker with a key.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 9816
+ },
+ {
+  "kind": "s",
+  "key": "cb9d0a2a",
+  "text": "We clean them every Friday afternoon.",
+  "asr": "We clean them every Friday afternoon.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "9841898a",
+  "text": "The world map.",
+  "asr": "The World Map",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5592
+ },
+ {
+  "kind": "s",
+  "key": "1d858a08",
+  "text": "We have a large world map on the back wall.",
+  "asr": "We have a large world map on the back wall.",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "c04e483a",
+  "text": "It's like a window to our planet!",
+  "asr": "It's like a window to our planet.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "2c00cf15",
+  "text": "Ms Li often uses it to show us the locations of different countries, so we know where each country is on the map.",
+  "asr": "MS Lee often uses it to show us the locations of different countries, so we know where each country is on the map.",
+  "wer": 0.043,
+  "dur": 6.75,
+  "bytes": 32304
+ },
+ {
+  "kind": "s",
+  "key": "97ab71a6",
+  "text": "Every time I look at the map, I dream about travelling around the world someday.",
+  "asr": "Every time I look at the map, I dream about traveling around the world someday.",
+  "wer": 0.067,
+  "dur": 4.4,
+  "bytes": 20832
+ },
+ {
+  "kind": "s",
+  "key": "7a37295f",
+  "text": "The photo wall.",
+  "asr": "the photo wall.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 4992
+ },
+ {
+  "kind": "s",
+  "key": "c840d754",
+  "text": "Next to the world map is our photo wall.",
+  "asr": "Next to the world map is our photo wall.",
+  "wer": 0.0,
+  "dur": 2.46,
+  "bytes": 11808
+ },
+ {
+  "kind": "s",
+  "key": "0eef8e41",
+  "text": "We put up our photos from school activities.",
+  "asr": "We put up our photos from school activities.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 12528
+ },
+ {
+  "kind": "s",
+  "key": "80768bb3",
+  "text": "Every time we look at our faces in the photos, we feel really happy.",
+  "asr": "Every time we look at our faces in the photos, we feel really happy.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 20232
+ },
+ {
+  "kind": "s",
+  "key": "e12e4b9d",
+  "text": "It makes our class feel like a family, and that's why it's my favourite part of our classroom!",
+  "asr": "It makes our class feel like a family, and that's why it's my favorite part of our classroom.",
+  "wer": 0.056,
+  "dur": 4.83,
+  "bytes": 22896
+ },
+ {
+  "kind": "s",
+  "key": "608509d9",
+  "text": "The water dispenser.",
+  "asr": "The water dispenser.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6456
+ },
+ {
+  "kind": "s",
+  "key": "73f28caa",
+  "text": "The water dispenser stands in the corner.",
+  "asr": "The water dispenser stands in the corner.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "0ef34125",
+  "text": "It has two buttons, blue for cold water and red for hot water.",
+  "asr": "It has two buttons, blue for cold water and red for hot water.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 17904
+ },
+ {
+  "kind": "s",
+  "key": "f95227d1",
+  "text": "After P.E. class, the water dispenser gets busy because everyone is in need of water.",
+  "asr": "After PE class, the water dispenser gets busy because everyone is in need of water.",
+  "wer": 0.125,
+  "dur": 5.37,
+  "bytes": 24888
+ },
+ {
+  "kind": "s",
+  "key": "1145f2f6",
+  "text": "On cold days, we use the hot water to make warm drinks like milk tea.",
+  "asr": "On cold days, we use the hot water to make warm drinks like milk tea.",
+  "wer": 0.0,
+  "dur": 4.34,
+  "bytes": 19344
+ },
+ {
+  "kind": "s",
+  "key": "67128cbe",
+  "text": "It's really useful and helps us stay healthy.",
+  "asr": "It's really useful and helps us stay healthy.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12552
+ },
+ {
+  "kind": "s",
+  "key": "0ce02037",
+  "text": "Autumn is beautiful and full of colors.",
+  "asr": "Autumn is beautiful and full of colors.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11160
+ },
+ {
+  "kind": "s",
+  "key": "ecb1d16f",
+  "text": "In autumn, the weather gets cooler and the air is fresher.",
+  "asr": "In autumn, the weather gets cooler and the air is fresher.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 14784
+ },
+ {
+  "kind": "s",
+  "key": "f527ad61",
+  "text": "Children like to play outdoors.",
+  "asr": "Children like to play outdoors.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9240
+ },
+ {
+  "kind": "s",
+  "key": "9123146f",
+  "text": "What do kids do in different countries?",
+  "asr": "What do kids do in different countries?",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10848
+ },
+ {
+  "kind": "s",
+  "key": "0ceb7046",
+  "text": "Let's have a look.",
+  "asr": "Let's have a look.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5328
+ },
+ {
+  "kind": "s",
+  "key": "176e3810",
+  "text": "In China, students often go on a trip to enjoy the changing seasons.",
+  "asr": "In China, students often go on a trip to enjoy the changing seasons.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 19704
+ },
+ {
+  "kind": "s",
+  "key": "697a4a5a",
+  "text": "They like the autumn holiday not just for fun.",
+  "asr": "They like the autumn holiday, not just for fun.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "c8e1aa7b",
+  "text": "It's a good time for them to learn about nature.",
+  "asr": "It's a good time for them to learn about nature.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "3de124b3",
+  "text": "Usually they go to parks or go to places like forests, mountains or rivers to learn more outside of school.",
+  "asr": "Usually they go to parks or go to places like forests, mountains, or rivers to learn more outside of school.",
+  "wer": 0.0,
+  "dur": 6.52,
+  "bytes": 30936
+ },
+ {
+  "kind": "s",
+  "key": "3146759b",
+  "text": "In the UK, school kids often go camping with their parents or classmates.",
+  "asr": "In the UK, school kids often go camping with their parents or classmates.",
+  "wer": 0.0,
+  "dur": 4.3,
+  "bytes": 19584
+ },
+ {
+  "kind": "s",
+  "key": "be1b2c24",
+  "text": "They usually have a party at night.",
+  "asr": "They usually have a party at night.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9288
+ },
+ {
+  "kind": "s",
+  "key": "cc959454",
+  "text": "They cook food and talk freely over a fire.",
+  "asr": "They cook food and talk freely over a fire.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "349af1d3",
+  "text": "Children in the USA like to go for a bike ride at this time of year, mostly on weekends.",
+  "asr": "Children in the USA like to go for a bike ride at this time of year, mostly on weekends.",
+  "wer": 0.0,
+  "dur": 5.52,
+  "bytes": 25656
+ },
+ {
+  "kind": "s",
+  "key": "d133f06a",
+  "text": "Taking a mountain bike ride gives them much fun.",
+  "asr": "Taking a mountain bike ride gives them much fun.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "0ff446e3",
+  "text": "Kids also jump into the leaf pile to see the colourful leaves fly all around and make leaf showers to have fun.",
+  "asr": "Kids also jump into the leaf pile to see the colorful leaves fly all around and make leaf showers to have fun.",
+  "wer": 0.045,
+  "dur": 6.93,
+  "bytes": 31968
+ },
+ {
+  "kind": "s",
+  "key": "538ecd6c",
+  "text": "These outdoor activities bring people closer.",
+  "asr": "These outdoor activities bring people closer.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "e8deb783",
+  "text": "They share joy and happiness and their relationships become stronger.",
+  "asr": "They share joy and happiness, and their relationships become stronger.",
+  "wer": 0.0,
+  "dur": 4.01,
+  "bytes": 19080
+ },
+ {
+  "kind": "s",
+  "key": "5cebfb6c",
+  "text": "Autumn gives them happy memories.",
+  "asr": "Autumn gives them happy memories.",
+  "wer": 0.0,
+  "dur": 1.86,
+  "bytes": 9168
+ },
+ {
+  "kind": "s",
+  "key": "029fc84b",
+  "text": "Welcome to Our AI Classroom.",
+  "asr": "Welcome to our AI classroom.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9384
+ },
+ {
+  "kind": "s",
+  "key": "849e916a",
+  "text": "Mr Lee: Welcome to our AI Classroom. First, look at these smart computers here.",
+  "asr": "Mr. Lee, welcome to our AI classroom. First, look at these smart computers here.",
+  "wer": 0.071,
+  "dur": 5.44,
+  "bytes": 24552
+ },
+ {
+  "kind": "s",
+  "key": "f0ddc273",
+  "text": "Michael: Wow! They look so cool!",
+  "asr": "Michael, wow, they look so cool.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 8808
+ },
+ {
+  "kind": "s",
+  "key": "19ff09e7",
+  "text": "Mr Lee: And we can use these AI computers to learn in class.",
+  "asr": "Mr. Lee, and we can use these AI computers to learn in class.",
+  "wer": 0.077,
+  "dur": 3.99,
+  "bytes": 19296
+ },
+ {
+  "kind": "s",
+  "key": "62288ded",
+  "text": "Michael: Are they for all students?",
+  "asr": "Michael, are they for all students?",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "5a6b0b1c",
+  "text": "Mr Lee: Sure, they are for everyone. And we can have English conversations with AI.",
+  "asr": "Mr. Lee, sure they are for everyone, and we can have English conversations with AI.",
+  "wer": 0.067,
+  "dur": 5.32,
+  "bytes": 25224
+ },
+ {
+  "kind": "s",
+  "key": "f3662411",
+  "text": "Michael: Sounds great! What's that, Mr Lee?",
+  "asr": "Michael sounds great. What's that, Mr. Lee?",
+  "wer": 0.143,
+  "dur": 2.68,
+  "bytes": 13032
+ },
+ {
+  "kind": "s",
+  "key": "3b130e7b",
+  "text": "Mr Lee: It's a smart whiteboard. We can write and play word games on it.",
+  "asr": "Mr. Lee, it's a smart whiteboard. We can write and play word games on it.",
+  "wer": 0.067,
+  "dur": 4.62,
+  "bytes": 20856
+ },
+ {
+  "kind": "s",
+  "key": "37b26c83",
+  "text": "Michael: Wow, can I try it?",
+  "asr": "Michael, how can I try it?",
+  "wer": 0.167,
+  "dur": 1.8,
+  "bytes": 8376
+ },
+ {
+  "kind": "s",
+  "key": "98373a2c",
+  "text": "Mr Lee: Of course you can!",
+  "asr": "Mr. Lee, of course you can.",
+  "wer": 0.167,
+  "dur": 1.95,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "78b9631b",
+  "text": "Michael: We all really love it.",
+  "asr": "Michael, we all really love it.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8976
+ },
+ {
+  "kind": "s",
+  "key": "598ae87e",
+  "text": "Mr Lee: I'm glad you like it. Hope we can have a good time together!",
+  "asr": "Mr. Lee, I'm glad you like it. Hope we can have a good time together.",
+  "wer": 0.067,
+  "dur": 4.11,
+  "bytes": 19368
+ },
+ {
+  "kind": "s",
+  "key": "e4846537",
+  "text": "Michael: I can't wait.",
+  "asr": "Michael, I can't wait.",
+  "wer": 0.0,
+  "dur": 1.52,
+  "bytes": 7248
+ },
+ {
+  "kind": "s",
+  "key": "6dd0fb85",
+  "text": "\"0531 Teen Maker\" in Xinglong Park, Jinan.",
+  "asr": "531 Teen Maker, in Xinglong Park, Jinan.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 15504
+ },
+ {
+  "kind": "s",
+  "key": "c763ffaf",
+  "text": "In 2026, there is an interesting art show in Xinglong Park, in Shizhong District, Jinan.",
+  "asr": "In 2026, there is an interesting art show in Xinglong Park in Shujong District, Jinan.",
+  "wer": 0.059,
+  "dur": 6.23,
+  "bytes": 28872
+ },
+ {
+  "kind": "s",
+  "key": "a139ac68",
+  "text": "It is called \"0531 Teen Maker\".",
+  "asr": "It is called 531 Teen Maker.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12384
+ },
+ {
+  "kind": "s",
+  "key": "006d30cd",
+  "text": "There are many kinds of activities you can enjoy.",
+  "asr": "There are many kinds of activities you can enjoy.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "f255684f",
+  "text": "Students from different schools come to join it.",
+  "asr": "Students from different schools come to join it.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 12144
+ },
+ {
+  "kind": "s",
+  "key": "178cfe14",
+  "text": "They show over 30 art works.",
+  "asr": "They show over 30 artworks.",
+  "wer": 0.333,
+  "dur": 1.9,
+  "bytes": 9072
+ },
+ {
+  "kind": "s",
+  "key": "4819e88d",
+  "text": "They use old boxes and waste paper to tell people stories about saving the earth.",
+  "asr": "They use old boxes and waste paper to tell people stories about saving the Earth.",
+  "wer": 0.0,
+  "dur": 5.06,
+  "bytes": 23376
+ },
+ {
+  "kind": "s",
+  "key": "c4b29f3c",
+  "text": "To make these beautiful works, some students spend a lot of time practising after school.",
+  "asr": "To make these beautiful works, some students spend a lot of time practicing after school.",
+  "wer": 0.067,
+  "dur": 4.99,
+  "bytes": 23520
+ },
+ {
+  "kind": "s",
+  "key": "ab32c9a6",
+  "text": "There is also a grass music festival.",
+  "asr": "There is also a grass music festival.",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "843239ea",
+  "text": "Students sing, dance and put on flash shows.",
+  "asr": "Students sing, dance, and put on flash shows.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12480
+ },
+ {
+  "kind": "s",
+  "key": "f406470b",
+  "text": "A small market nearby is full of people, and they can buy fresh orange juice, paper-cuttings, and even old toys.",
+  "asr": "A small market nearby is full of people, and they can buy fresh orange juice, paper cuttings, and even old toys.",
+  "wer": 0.0,
+  "dur": 6.99,
+  "bytes": 31488
+ },
+ {
+  "kind": "s",
+  "key": "4fddeca5",
+  "text": "Some students work as volunteers.",
+  "asr": "Some students work as volunteers.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10728
+ },
+ {
+  "kind": "s",
+  "key": "1a3f281a",
+  "text": "They help the visitors find the way and do the cleaning work.",
+  "asr": "They help the visitors find the way and do the cleaning work.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 14784
+ },
+ {
+  "kind": "s",
+  "key": "c68811a4",
+  "text": "They feel tired but happy.",
+  "asr": "They feel tired but happy.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8160
+ },
+ {
+  "kind": "s",
+  "key": "2d586ce3",
+  "text": "Most importantly, they learn that helping makes the world a warmer place.",
+  "asr": "Most importantly, they learned that helping makes the world a warmer place.",
+  "wer": 0.083,
+  "dur": 4.17,
+  "bytes": 19440
+ },
+ {
+  "kind": "s",
+  "key": "ffe344a7",
+  "text": "Students find this activity is not only an art show.",
+  "asr": "Students find this activity is not only an art show.",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 15000
+ },
+ {
+  "kind": "s",
+  "key": "994d2d4a",
+  "text": "They learn to talk with people and make new friends out of school.",
+  "asr": "They learn to talk with people and make new friends out of school.",
+  "wer": 0.0,
+  "dur": 3.28,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "49d1a5db",
+  "text": "It is a great way of growing.",
+  "asr": "It is a great way of growing.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7752
+ },
+ {
+  "kind": "s",
+  "key": "9acc41bb",
+  "text": "My Bedroom.",
+  "asr": "My bedroom.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4584
+ },
+ {
+  "kind": "s",
+  "key": "33bc1bef",
+  "text": "This is my bedroom.",
+  "asr": "This is my bedroom.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6144
+ },
+ {
+  "kind": "s",
+  "key": "c811b834",
+  "text": "There is an orange bed, a bookcase and a long desk in it.",
+  "asr": "There is an orange bed, a bookcase, and a long desk in it.",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 15696
+ },
+ {
+  "kind": "s",
+  "key": "c11543f3",
+  "text": "My schoolbag is under the desk.",
+  "asr": "My school bag is under the desk.",
+  "wer": 0.333,
+  "dur": 1.87,
+  "bytes": 9048
+ },
+ {
+  "kind": "s",
+  "key": "59f80b9b",
+  "text": "There are many school things in it.",
+  "asr": "There are many school things in it.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 8232
+ },
+ {
+  "kind": "s",
+  "key": "a9d1ee5a",
+  "text": "A blue bottle and some books are on the desk.",
+  "asr": "a blue bottle, and some books are on the desk.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11448
+ },
+ {
+  "kind": "s",
+  "key": "f69b9be9",
+  "text": "I use the bottle to drink water every day.",
+  "asr": "I use the bottle to drink water every day.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 11784
+ },
+ {
+  "kind": "s",
+  "key": "e1a4d3bb",
+  "text": "After school I don't like watching TV, but I like reading.",
+  "asr": "After school, I don't like watching TV, but I like reading.",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 15744
+ },
+ {
+  "kind": "s",
+  "key": "a7543156",
+  "text": "So I often read books in my room.",
+  "asr": "so I often read books in my room.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9168
+ },
+ {
+  "kind": "s",
+  "key": "586cbce7",
+  "text": "Who is my favorite character in the book?",
+  "asr": "Who is my favorite character in the book?",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 10512
+ },
+ {
+  "kind": "s",
+  "key": "0fd161f0",
+  "text": "Haha, Harry Potter, of course!",
+  "asr": "Haha, Harry Potter of course.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8928
+ },
+ {
+  "kind": "s",
+  "key": "8069d82d",
+  "text": "Look, a picture of Harry Potter is on the wall!",
+  "asr": "Look, a picture of Harry Potter is on the wall.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12288
+ },
+ {
+  "kind": "s",
+  "key": "95a24e65",
+  "text": "I like it very much.",
+  "asr": "I like it very much.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6408
+ },
+ {
+  "kind": "s",
+  "key": "1a3ab149",
+  "text": "My Deskmate, My Friend.",
+  "asr": "My deskmate, my friend.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7512
+ },
+ {
+  "kind": "s",
+  "key": "1617f2d0",
+  "text": "My deskmate is Lucy.",
+  "asr": "My deskmate is Lucy.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7848
+ },
+ {
+  "kind": "s",
+  "key": "984a4df1",
+  "text": "She is 12 years old.",
+  "asr": "She is 12 years old.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "00e4a983",
+  "text": "She is tall and thin, with long hair and big eyes.",
+  "asr": "She is tall and thin, with long hair and big eyes.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14112
+ },
+ {
+  "kind": "s",
+  "key": "3aa9b0e5",
+  "text": "Her favourite colour is blue.",
+  "asr": "Her favorite color is blue.",
+  "wer": 0.4,
+  "dur": 1.6,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "6f5bc19b",
+  "text": "Her favourite thing is a blue pencil box with a cat on it.",
+  "asr": "Her favorite thing is a blue pencil box with a cat on it.",
+  "wer": 0.077,
+  "dur": 3.23,
+  "bytes": 15216
+ },
+ {
+  "kind": "s",
+  "key": "49a97230",
+  "text": "In her free time, she likes drawing and singing.",
+  "asr": "In her free time, she likes drawing and singing.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12216
+ },
+ {
+  "kind": "s",
+  "key": "e90753d7",
+  "text": "She is really good at drawing animals.",
+  "asr": "She is really good at drawing animals.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10176
+ },
+ {
+  "kind": "s",
+  "key": "f2782393",
+  "text": "Lucy is kind and helpful.",
+  "asr": "Lucy is kind and helpful.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "645bcede",
+  "text": "She often lends me her eraser.",
+  "asr": "She often lends me her eraser.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9528
+ },
+ {
+  "kind": "s",
+  "key": "e479e72e",
+  "text": "I'm lucky to have her as my deskmate and friend!",
+  "asr": "I'm lucky to have her as my deskmate and friend.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 12984
+ }
+]
