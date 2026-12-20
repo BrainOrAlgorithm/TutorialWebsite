@@ -1,7 +1,7 @@
-﻿# 泉城题库 PRO · 全站 229 套真题原始来源链接备份总表
+# 泉城题库 PRO · 全站 233 套真题原始来源链接备份总表
 
 - 更新时间：2026-12-19 10:35:49
-- 收录套卷总数：**229 套**（其中精准逐卷映射链接：**215 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
+- 收录套卷总数：**233 套**（其中精准逐卷映射链接：**219 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
 
 | # | 年份 | 年级 | 学科 | 区县 | 试卷名称 | 试卷文件 | 原始来源链接 / 出处 |
 |---:|:---:|:---:|:---:|:---:|---|---|---|
@@ -234,4 +234,7 @@
 | 227 | 2026 | 八年级 | 物理 | 章丘区 | 2026年1月济南市章丘区八年级（上）期末物理真题卷（2025-2026学年） | `papers/jn-8-phy-a-zhangqiu-fin-2026.js` | https://xhslink.com/o/11sli9K7zLe ; https://www.xiaohongshu.com/explore/697d78cf000000000e03c3e8 |
 | 228 | 2026 | 八年级 | 物理 | 章丘区 | 2026年11月济南市章丘区八年级（上）期中物理真题卷（2026-2027学年） | `papers/jn-8-phy-a-zhangqiu-mid-2026.js` | https://v.douyin.com/aFwhpKB2uhQ/ |
 | 229 | 2026 | 九年级 | 英语 | 济南市统考 | 2022–2026济南中考英语情景运用五年真题 + 2026各区一模汇编（70题全配图精析） | `papers/jn-9-zk-sit-2026.js` | https://xhslink.com/o/1EqVRMoOI37 |
-
+| 230 | 2026 | 九年级 | 英语 | 历城区 | 2026年4月济南市历城区九年级中考一模英语真题（含官方参考答案与1:1超清插图） | `papers/jn-9-eng-b-licheng-ym1-2026.js` | https://www.xiaohongshu.com/discovery/item/69f1cca9000000001f0064a5 |
+| 231 | 2026 | 九年级 | 英语 | 高新区 | 2026年4月济南高新区九年级中考一模英语真题（含官方参考答案与1:1超清插图） | `papers/jn-9-eng-b-gaoxin-ym1-2026.js` | https://www.xiaohongshu.com/discovery/item/69d8a6b9000000002302487e |
+| 232 | 2026 | 九年级 | 英语 | 市中区 | 2026年5月济南市市中区九年级中考二模英语真题（含官方参考答案与1:1超清插图） | `papers/jn-9-eng-b-shizhong-ym2-2026.js` | https://www.xiaohongshu.com/discovery/item/6a1954f300000000070200c2 |
+| 233 | 2025 | 九年级 | 英语 | 济南市统考 | 2025年济南市中考英语官方真题（含官方参考答案、1:1超清插图与名师精讲） | `papers/jn-9-zhongkao-eng-2025.js` | https://www.xiaohongshu.com/discovery/item/68d1f29c000000000e0335c6 |

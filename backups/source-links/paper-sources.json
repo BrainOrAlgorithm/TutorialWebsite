@@ -3225,5 +3225,61 @@
                         "https://xhslink.com/o/1EqVRMoOI37"
                     ],
         "sourceSummary":  "https://xhslink.com/o/1EqVRMoOI37"
+    },
+    {
+        "index":  230,
+        "file":  "papers/jn-9-eng-b-licheng-ym1-2026.js",
+        "id":  "jn-9-eng-b-licheng-ym1-2026",
+        "year":  "2026",
+        "grade":  "九年级",
+        "subject":  "英语",
+        "district":  "历城区",
+        "title":  "2026年4月济南市历城区九年级中考一模英语真题（含官方参考答案与1:1超清插图）",
+        "sources":  [
+                        "https://www.xiaohongshu.com/discovery/item/69f1cca9000000001f0064a5"
+                    ],
+        "sourceSummary":  "https://www.xiaohongshu.com/discovery/item/69f1cca9000000001f0064a5"
+    },
+    {
+        "index":  231,
+        "file":  "papers/jn-9-eng-b-gaoxin-ym1-2026.js",
+        "id":  "jn-9-eng-b-gaoxin-ym1-2026",
+        "year":  "2026",
+        "grade":  "九年级",
+        "subject":  "英语",
+        "district":  "高新区",
+        "title":  "2026年4月济南高新区九年级中考一模英语真题（含官方参考答案与1:1超清插图）",
+        "sources":  [
+                        "https://www.xiaohongshu.com/discovery/item/69d8a6b9000000002302487e"
+                    ],
+        "sourceSummary":  "https://www.xiaohongshu.com/discovery/item/69d8a6b9000000002302487e"
+    },
+    {
+        "index":  232,
+        "file":  "papers/jn-9-eng-b-shizhong-ym2-2026.js",
+        "id":  "jn-9-eng-b-shizhong-ym2-2026",
+        "year":  "2026",
+        "grade":  "九年级",
+        "subject":  "英语",
+        "district":  "市中区",
+        "title":  "2026年5月济南市市中区九年级中考二模英语真题（含官方参考答案与1:1超清插图）",
+        "sources":  [
+                        "https://www.xiaohongshu.com/discovery/item/6a1954f300000000070200c2"
+                    ],
+        "sourceSummary":  "https://www.xiaohongshu.com/discovery/item/6a1954f300000000070200c2"
+    },
+    {
+        "index":  233,
+        "file":  "papers/jn-9-zhongkao-eng-2025.js",
+        "id":  "jn-9-zhongkao-eng-2025",
+        "year":  "2025",
+        "grade":  "九年级",
+        "subject":  "英语",
+        "district":  "济南市统考",
+        "title":  "2025年济南市中考英语官方真题（含官方参考答案、1:1超清插图与名师精讲）",
+        "sources":  [
+                        "https://www.xiaohongshu.com/discovery/item/68d1f29c000000000e0335c6"
+                    ],
+        "sourceSummary":  "https://www.xiaohongshu.com/discovery/item/68d1f29c000000000e0335c6"
     }
 ]
