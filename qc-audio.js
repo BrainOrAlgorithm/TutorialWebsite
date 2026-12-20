@@ -57,16 +57,65 @@
 
   // —— 播放 ——
   let cur = null, curBtn = null;
+  let seq = null;                                       // 整篇连读：{ items, i, audio, opts, timer }
   function setBtn(btn) {
     if (curBtn) curBtn.classList.remove("is-playing");
     curBtn = btn || null;
     if (curBtn) curBtn.classList.add("is-playing");
   }
+  function stopSequence() {
+    if (!seq) return;
+    const s = seq; seq = null;
+    clearTimeout(s.timer);
+    try { s.audio.pause(); } catch (e) { /* ignore */ }
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* ignore */ }
+    if (s.opts && s.opts.onStop) { try { s.opts.onStop(); } catch (e) { /* ignore */ } }
+  }
   function stop() {
+    stopSequence();
     if (cur) { try { cur.pause(); } catch (e) { /* ignore */ } cur = null; }
     try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* ignore */ }
     setBtn(null);
   }
+  // items: [{ url, text, gap }]（url 为空时用浏览器朗读 text）；opts: { onIndex(i, n), onStop() }
+  // 同一个 <audio> 元素依次换源播放：手机浏览器只要第一下是用户点击，后面的句子就能接着自动播放。
+  function playSequence(items, opts) {
+    stop();
+    const list = (items || []).filter((x) => x && (x.url || x.text));
+    if (!list.length) return false;
+    const audio = new Audio();
+    audio.preload = "auto";
+    const s = { items: list, i: -1, audio, opts: opts || {}, timer: 0 };
+    seq = s;
+    const next = () => {
+      if (seq !== s) return;
+      s.i += 1;
+      if (s.i >= list.length) { stopSequence(); return; }
+      const it = list[s.i];
+      if (s.opts.onIndex) { try { s.opts.onIndex(s.i, list.length); } catch (e) { /* ignore */ } }
+      const after = () => { if (seq === s) s.timer = setTimeout(next, it.gap == null ? 120 : it.gap); };
+      const viaSpeech = () => {
+        try {
+          if (!window.speechSynthesis) { after(); return; }
+          const u = new SpeechSynthesisUtterance(String(it.text || "").replace(/\bsth\.?/g, "something").replace(/\bsb\.?/g, "somebody"));
+          u.lang = "en-US"; u.rate = 0.9;
+          u.onend = u.onerror = after;
+          window.speechSynthesis.speak(u);
+        } catch (e) { after(); }
+      };
+      if (!it.url) { viaSpeech(); return; }
+      audio.onended = after;
+      audio.onerror = () => { if (seq === s) viaSpeech(); };
+      audio.src = it.url;
+      const p = audio.play();
+      if (p && p.catch) p.catch(() => { if (seq === s) viaSpeech(); });
+      const nx = list[s.i + 1];                         // 预取下一句，减少句间停顿
+      if (nx && nx.url) { try { fetch(nx.url).catch(() => {}); } catch (e) { /* ignore */ } }
+    };
+    next();
+    return true;
+  }
+  function sequenceActive() { return Boolean(seq); }
   function speakFallback(text, btn) {
     try {
       if (!window.speechSynthesis) return;
@@ -110,5 +159,5 @@
     else playSentence(b.getAttribute("data-say-s"), b.getAttribute("data-say-p"), b);
   }, true);
 
-  window.QCAudio = { wordUrl, sentenceUrl, playWord, playSentence, stop, wordBtnHTML, sentenceBtnHTML, cleanEn, fnv8, normSentence, slug };
+  window.QCAudio = { wordUrl, sentenceUrl, playWord, playSentence, playSequence, stopSequence, sequenceActive, stop, wordBtnHTML, sentenceBtnHTML, cleanEn, fnv8, normSentence, slug };
 })();

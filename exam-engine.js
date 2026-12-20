@@ -50,6 +50,7 @@
     collapsedHandouts: new Set(),
     peekedHandouts: new Set(),
     speakingKey: null,
+    readAll: null,
     speechRate: 0.95,
     elapsedSec: 0,
     timerRunning: false,
@@ -1297,10 +1298,13 @@
 
   // ==================== 英文原文与范文语音朗读 ====================
   function stopSpeech() {
+    engineState.readAll = null;
+    if (window.QCAudio && window.QCAudio.sequenceActive && window.QCAudio.sequenceActive()) window.QCAudio.stopSequence();
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
     engineState.speakingKey = null;
+    document.querySelectorAll(".tr-sent.is-reading").forEach((el) => el.classList.remove("is-reading"));
     document.querySelectorAll("[data-speak-key]").forEach((btn) => {
       btn.textContent = btn.dataset.speakLabel || "朗读";
       btn.classList.remove("active");
@@ -1337,8 +1341,8 @@
         btnEl.classList.add("active");
       }
     };
-    utter.onend = () => stopSpeech();
-    utter.onerror = () => stopSpeech();
+    utter.onend = () => { if (engineState.speakingKey === key) stopSpeech(); };
+    utter.onerror = () => { if (engineState.speakingKey === key) stopSpeech(); };
     window.speechSynthesis.speak(utter);
   }
 
@@ -1415,29 +1419,152 @@
     return { w: m[1].trim(), pos: (m[2] || "").trim(), zh: (m[3] || "").trim() };
   }
 
-  function renderTranslationHTML(sec) {
-    const paras = [];
+  // 逐句语法点（translation[*].grammar：[{ g: "定语从句·where", part, note }]）
+  function renderGrammarHTML(item) {
+    const G = Array.isArray(item.grammar) ? item.grammar : [];
+    if (!G.length) return "";
+    return `<div class="tr-gram">${G.map((p) => {
+      const parts = String(p.g || "").split("·");
+      const name = parts[0].trim(), sub = parts.slice(1).join("·").trim();
+      return `<div class="tr-g"><span class="tr-g-tag">${escapeHTML(name)}${sub ? `<em>${escapeHTML(sub)}</em>` : ""}</span><span class="tr-g-part">${escapeHTML(p.part || "")}</span><span class="tr-g-note">${escapeHTML(p.note || "")}</span></div>`;
+    }).join("")}</div>`;
+  }
+
+  function renderGrammarSummaryHTML(sec) {
+    const map = new Map();
+    let idx = 0, total = 0;
     sec.translation.forEach((item) => {
       if (!item || !item.en) return;
+      const i = idx++;
+      (Array.isArray(item.grammar) ? item.grammar : []).forEach((p) => {
+        const name = String(p.g || "").split("·")[0].trim();
+        if (!name) return;
+        if (!map.has(name)) map.set(name, []);
+        map.get(name).push({ i, part: p.part || "" });
+        total++;
+      });
+    });
+    if (!map.size) return "";
+    const rows = [...map.entries()].sort((a, b) => b[1].length - a[1].length);
+    return `
+      <details class="tr-gram-sum">
+        <summary>本篇语法汇总 · ${map.size} 类语法点，共 ${total} 处<span class="tr-gs-hint">点句子可跳回原句</span></summary>
+        <div class="tr-gs-list">${rows.map(([name, arr]) => `
+          <div class="tr-gs-row"><span class="tr-g-tag">${escapeHTML(name)}</span><span class="tr-gs-count">${arr.length} 处</span>
+            <span class="tr-gs-parts">${arr.map((x) => `<button type="button" class="tr-gs-jump" data-gram-jump="${escapeHTML(sec.id)}|${x.i}">${escapeHTML(x.part)}</button>`).join("")}</span></div>`).join("")}
+        </div>
+      </details>`;
+  }
+
+  function sectionHasGrammar(sec) {
+    return hasTranslation(sec) && sec.translation.some((t) => t && Array.isArray(t.grammar) && t.grammar.length);
+  }
+
+  function renderTranslationHTML(sec) {
+    const paras = [];
+    let idx = 0;
+    sec.translation.forEach((item) => {
+      if (!item || !item.en) return;
+      const entry = { item, i: idx++ };
       const last = paras[paras.length - 1];
       const p = item.para == null ? (last ? last.para : 0) : item.para;
-      if (!last || last.para !== p) paras.push({ para: p, items: [item] });
-      else last.items.push(item);
+      if (!last || last.para !== p) paras.push({ para: p, items: [entry] });
+      else last.items.push(entry);
     });
     return paras.map((g) => `
       <div class="tr-para">
-        ${g.items.map((item) => {
+        ${g.items.map(({ item, i }) => {
           const words = Array.isArray(item.words) && item.words.length
             ? `<div class="tr-words">${item.words.map((w) => `<span class="tr-word"><b>${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}${sayWordHTML(w.w, w.pos)}${vbBtnHTML(sec, w.w, w.pos, w.zh, item.en, item.zh)}</span>`).join("")}</div>`
             : "";
           return `
-            <div class="tr-sent${item.heading ? " tr-heading" : ""}">
+            <div class="tr-sent${item.heading ? " tr-heading" : ""}" data-tr-sec="${escapeHTML(sec.id)}" data-tr-i="${i}">
               <div class="tr-en">${renderTransEnglish(item.en)}${saySentHTML(item.en)}</div>
               ${item.zh ? `<div class="tr-zh">${escapeHTML(item.zh)}</div>` : ""}
+              ${renderGrammarHTML(item)}
               ${words}
             </div>`;
         }).join("")}
-      </div>`).join("");
+      </div>`).join("") + renderGrammarSummaryHTML(sec);
+  }
+
+  // ==================== 整篇连读（本站录音逐句连续播放，当前句高亮） ====================
+  function readAllItems(sec) {
+    const A = window.QCAudio;
+    const pid = engineState.paper && engineState.paper.id;
+    if (!A || !A.playSequence || !pid || !hasTranslation(sec)) return null;
+    const list = sec.translation.filter((t) => t && t.en);
+    let recorded = 0;
+    const items = list.map((t, k) => {
+      const url = A.sentenceUrl(t.en, pid);
+      if (url) recorded++;
+      const nx = list[k + 1];
+      const newPara = nx && nx.para != null && t.para != null && nx.para !== t.para;
+      return { url, text: A.cleanEn(t.en), gap: t.heading || newPara ? 600 : 160 };
+    });
+    return recorded ? items : null;
+  }
+
+  function readAllBtnHTML(sec, secIdx) {
+    if (!isSectionUnlocked(secIdx) || !readAllItems(sec)) return "";
+    const key = `readall_${sec.id}`;
+    const spoiler = sec.type !== "writing" && sectionHasBlanks(sec) && !isSectionGraded(sec.id) && !engineState.showAllHandouts;
+    const label = spoiler ? "整篇连读（含答案）" : "整篇连读";
+    const on = engineState.speakingKey === key;
+    return `<button type="button" class="btn btn-outline btn-xs read-all-btn ${on ? "active" : ""}" data-read-all="${escapeHTML(sec.id)}" data-speak-key="${escapeHTML(key)}" data-speak-label="${label}" title="用本站录音从第一句连续读到最后一句，当前句在逐句翻译中高亮">${on ? "⏹ 停止连读" : label}</button>`;
+  }
+
+  function grammarToggleHTML(sec) {
+    if (!sectionHasGrammar(sec)) return "";
+    const on = engineState.prefs.showGrammar !== false;
+    return `<button type="button" class="btn btn-outline btn-xs gram-toggle ${on ? "active" : ""}" data-toggle-gram="1" title="显示或隐藏每句下面的语法点">${on ? "语法点 ✓" : "语法点"}</button>`;
+  }
+
+  function inViewport(el) {
+    const r = el.getBoundingClientRect();
+    return r.bottom > 60 && r.top < (window.innerHeight || document.documentElement.clientHeight) - 40;
+  }
+
+  function updateReadAllUI(scroll) {
+    const ra = engineState.readAll;
+    document.querySelectorAll("[data-read-all]").forEach((btn) => {
+      const on = ra && btn.dataset.speakKey === ra.key;
+      btn.textContent = on ? `⏹ 停止连读 ${ra.i + 1}/${ra.n}` : (btn.dataset.speakLabel || "整篇连读");
+      btn.classList.toggle("active", Boolean(on));
+    });
+    const prev = document.querySelector(".tr-sent.is-reading");
+    const wasVisible = prev ? inViewport(prev) : false;
+    document.querySelectorAll(".tr-sent.is-reading").forEach((el) => el.classList.remove("is-reading"));
+    if (!ra) return;
+    const el = [...document.querySelectorAll(".tr-sent[data-tr-i]")].find((x) => x.dataset.trSec === ra.secId && x.dataset.trI === String(ra.i));
+    if (!el) return;
+    el.classList.add("is-reading");
+    if (scroll && (ra.i === 0 || wasVisible) && !inViewport(el)) el.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+
+  function startReadAll(secId, btn) {
+    const sec = (engineState.paper && engineState.paper.sections || []).find((x) => x.id === secId);
+    const key = btn.dataset.speakKey;
+    if (engineState.speakingKey === key) { stopSpeech(); updateReadAllUI(); return; }
+    stopSpeech();
+    const items = sec && readAllItems(sec);
+    if (!items) return;
+    engineState.speakingKey = key;
+    engineState.readAll = { key, secId, i: 0, n: items.length };
+    updateReadAllUI(true);
+    window.QCAudio.playSequence(items, {
+      onIndex: (i, n) => {
+        if (!engineState.readAll || engineState.readAll.key !== key) return;
+        engineState.readAll.i = i; engineState.readAll.n = n;
+        updateReadAllUI(true);
+      },
+      onStop: () => {
+        if (!engineState.readAll || engineState.readAll.key !== key) return;
+        engineState.readAll = null;
+        if (engineState.speakingKey === key) engineState.speakingKey = null;
+        updateReadAllUI();
+      },
+    });
   }
 
   function renderTransToggleHTML(sec, secIdx, on) {
@@ -1462,6 +1589,8 @@
           <span class="passage-bar-label">${imgTransOn ? "图中文字 · 逐句对照翻译" : "图片阅读材料"}</span>
           <div class="passage-bar-actions">
             ${renderTransToggleHTML(sec, secIdx, imgTransOn)}
+            ${imgTransOn ? grammarToggleHTML(sec) : ""}
+            ${readAllBtnHTML(sec, secIdx)}
           </div>
         </div>
         ${imgTransOn
@@ -1523,13 +1652,14 @@
           <span class="passage-bar-label">${transOn ? "原文 · 逐句对照翻译" : "原文精读材料"}</span>
           <div class="passage-bar-actions">
             ${renderTransToggleHTML(sec, secIdx, transOn)}
-            <button
+            ${transOn ? grammarToggleHTML(sec) : ""}
+            ${readAllBtnHTML(sec, secIdx) || `<button
               type="button"
               class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
               data-speak-key="${escapeHTML(speakKey)}"
               data-speak-passage="${escapeHTML(sec.id)}"
               data-speak-label="听读原文"
-            >${isSpeaking ? "⏹ 停止朗读" : "听读原文"}</button>
+            >${isSpeaking ? "⏹ 停止朗读" : "听读原文"}</button>`}
           </div>
         </div>
         ${bodyHTML}
@@ -2140,14 +2270,14 @@
           <div class="model-essay-card">
             <div class="model-essay-head">
               <span>满分参考范文（Model Essay）${sec.writingGuide && sec.writingGuide.wordCount ? `<span class="model-essay-wc">${escapeHTML(String(sec.writingGuide.wordCount))}</span>` : ""}</span>
-              <span class="model-essay-actions">${essayTrBtn}
-              <button
+              <span class="model-essay-actions">${essayTrBtn}${essayTrOn ? grammarToggleHTML(sec) : ""}
+              ${readAllBtnHTML(sec, 0) || `<button
                 type="button"
                 class="btn btn-outline btn-xs ${isSpeaking ? "active" : ""}"
                 data-speak-key="${escapeHTML(speakKey)}"
                 data-speak-essay="${escapeHTML(sec.id)}"
                 data-speak-label="朗读范文"
-              >${isSpeaking ? "⏹ 停止朗读" : "朗读范文"}</button></span>
+              >${isSpeaking ? "⏹ 停止朗读" : "朗读范文"}</button>`}</span>
             </div>
             ${essayTrOn
               ? `<div class="model-essay-body exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
@@ -2652,6 +2782,8 @@
 
     bindExamWorkspaceEvents(root);
     if (engineState.zoomSpotlight) applyZoomSpotlight();
+    root.classList.toggle("hide-gram", engineState.prefs.showGrammar === false);
+    if (engineState.readAll) updateReadAllUI();
   }
 
   // ==================== 跳转与事件绑定 ====================
@@ -2981,6 +3113,31 @@
         engineState.answers[key] = val;
         savePaperProgress();
         renderExamWorkspace();
+        return;
+      }
+
+      const readAllBtn = e.target.closest("[data-read-all]");
+      if (readAllBtn) {
+        startReadAll(readAllBtn.dataset.readAll, readAllBtn);
+        return;
+      }
+
+      const gramToggle = e.target.closest("[data-toggle-gram]");
+      if (gramToggle) {
+        engineState.prefs.showGrammar = engineState.prefs.showGrammar === false;
+        savePrefs();
+        renderExamWorkspace();
+        return;
+      }
+
+      const gramJump = e.target.closest("[data-gram-jump]");
+      if (gramJump) {
+        const [sid, si] = String(gramJump.dataset.gramJump).split("|");
+        const el = [...root.querySelectorAll(".tr-sent[data-tr-i]")].find((x) => x.dataset.trSec === sid && x.dataset.trI === si);
+        if (el) {
+          el.scrollIntoView({ block: "center", behavior: "smooth" });
+          el.classList.remove("vb-flash"); void el.offsetWidth; el.classList.add("vb-flash");
+        }
         return;
       }
 

@@ -1359,3 +1359,62 @@ body .exam-workspace[data-theme="dark"] .say-btn.is-playing { background: #3b6fd
 /* 解题图可点击放大（手机端页面禁止双指缩放，靠这个看清细节） */
 .math-sol .ms-fig-svg[data-zoom-sol] { cursor: zoom-in; position: relative; }
 .math-sol .ms-fig-svg[data-zoom-sol]::after { content: "点击放大"; position: absolute; right: 4px; bottom: 4px; font-size: 11px; line-height: 1.5; color: #64748b; background: rgba(255,255,255,.88); border: 1px solid #e2e8f0; border-radius: 6px; padding: 0 6px; pointer-events: none; }
+
+/* =========================================================================
+   逐句语法点 + 本篇语法汇总 + 整篇连读高亮
+   ========================================================================= */
+body .exam-passage-bilingual .tr-gram { display: grid; gap: 4px; margin-top: 6px; }
+body .exam-passage-bilingual .tr-g {
+  font-size: 0.8em; line-height: 1.7; color: var(--ew-text2);
+  background: var(--gold-light, #fdf8ec); border: 1px solid var(--gold-border, #f1e2bd);
+  border-left: 3px solid var(--gold, #b7791f); border-radius: 6px; padding: 4px 10px;
+  font-family: var(--font-sans, inherit);
+}
+body .tr-g-tag {
+  display: inline-block; margin-right: 6px; font-weight: 700; color: var(--gold-dark, #975a16); white-space: nowrap;
+}
+body .tr-g-tag em { font-style: normal; font-weight: 600; margin-left: 1px; }
+body .tr-g-tag em::before { content: "·"; margin: 0 2px; }
+body .exam-passage-bilingual .tr-g-part {
+  display: inline; margin-right: 6px; padding: 0 5px; border-radius: 4px;
+  background: rgba(183, 121, 31, 0.13); color: var(--ew-text); font-style: italic;
+  font-family: var(--font-serif, Georgia, "Times New Roman", serif);
+}
+body .exam-passage-bilingual .tr-g-note { display: inline; }
+body .hide-gram .tr-gram { display: none; }
+body .hide-gram .tr-gram-sum { display: none; }
+body .gram-toggle.active { background: var(--gold-light, #fdf8ec); color: var(--gold-dark, #975a16); border-color: var(--gold-border, #f1e2bd); }
+
+body .tr-gram-sum {
+  margin-top: 16px; border: 1px solid var(--gold-border, #f1e2bd); border-radius: 10px;
+  background: var(--gold-light, #fdf8ec); font-family: var(--font-sans, inherit); font-size: 0.86em;
+}
+body .tr-gram-sum > summary {
+  cursor: pointer; padding: 9px 14px; font-weight: 700; color: var(--gold-dark, #975a16); list-style: revert;
+}
+body .tr-gram-sum .tr-gs-hint { margin-left: 10px; font-weight: 400; font-size: 0.88em; color: var(--text-muted, #6b7280); }
+body .tr-gs-list { padding: 2px 14px 12px; display: grid; gap: 8px; }
+body .tr-gs-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+body .tr-gs-count { color: var(--text-muted, #6b7280); font-size: 0.9em; white-space: nowrap; }
+body .tr-gs-parts { display: flex; flex-wrap: wrap; gap: 4px 6px; flex-basis: 100%; }
+body .tr-gs-jump {
+  border: 1px solid var(--gold-border, #f1e2bd); background: #fff; color: var(--ew-text, #16191f);
+  border-radius: 6px; padding: 1px 8px; font: italic 0.92em/1.6 var(--font-serif, Georgia, serif); cursor: pointer;
+  max-width: 100%; text-align: left;
+}
+body .tr-gs-jump:hover { border-color: var(--gold, #b7791f); background: var(--gold-light, #fdf8ec); }
+
+body .exam-passage-bilingual .tr-sent { transition: background-color .25s, box-shadow .25s; border-radius: 8px; }
+body .exam-passage-bilingual .tr-sent.is-reading {
+  background: var(--primary-light, #eef3fc); box-shadow: 0 0 0 6px var(--primary-light, #eef3fc);
+}
+body .exam-passage-bilingual .tr-sent.is-reading .tr-en { color: var(--primary, #0b4cc2); }
+body .read-all-btn.active { background: var(--primary, #0b4cc2); color: #fff; border-color: var(--primary, #0b4cc2); }
+
+body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-g { background: rgba(183, 121, 31, 0.10); border-color: rgba(241, 226, 189, 0.22); border-left-color: #d69e2e; }
+body .exam-workspace[data-theme="dark"] .tr-g-tag, body .exam-workspace[data-theme="dark"] .tr-gram-sum > summary { color: #f0c36a; }
+body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-g-part { background: rgba(240, 195, 106, 0.16); }
+body .exam-workspace[data-theme="dark"] .tr-gram-sum { background: rgba(183, 121, 31, 0.08); border-color: rgba(241, 226, 189, 0.22); }
+body .exam-workspace[data-theme="dark"] .tr-gs-jump { background: transparent; border-color: rgba(241, 226, 189, 0.3); }
+body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-sent.is-reading { background: rgba(59, 111, 216, 0.18); box-shadow: 0 0 0 6px rgba(59, 111, 216, 0.18); }
+body .exam-workspace[data-theme="dark"] .exam-passage-bilingual .tr-sent.is-reading .tr-en { color: #9cc0ff; }
