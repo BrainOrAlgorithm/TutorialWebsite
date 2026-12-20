@@ -1725,6 +1725,12 @@
   setImg(['g8-sz-q85'], 'assets/exams/eng8a-sz-mid-2026/q85.png', 'Hands rolling Beijing Roast Duck with pancakes', 240);
   setImg(['g8-sz-writing-8panels'], 'assets/exams/eng8a-sz-mid-2026/writing_8panels.png', 'Eight comic panels of Peters Mid-Autumn and National Day trip to Jinan', 580);
 
+  // 2025-2026 章丘区八年级上学期期末英语 · 阅读 C 第 33 题四幅文盘示意图（原卷原图）
+  setImg(['en8-zq-q33-a'], 'assets/exams/en8-zq-fin-2026/q33_a.png', 'Picture A: a bowl labelled hot water sitting in a tray labelled food', 170);
+  setImg(['en8-zq-q33-b'], 'assets/exams/en8-zq-fin-2026/q33_b.png', 'Picture B: two stacked plates, food on the upper plate and hot water in the space below', 170);
+  setImg(['en8-zq-q33-c'], 'assets/exams/en8-zq-fin-2026/q33_c.png', 'Picture C: one plate divided into two parts, food on one side and hot water on the other', 170);
+  setImg(['en8-zq-q33-d'], 'assets/exams/en8-zq-fin-2026/q33_d.png', 'Picture D: a bowl labelled food sitting in a tray labelled hot water', 170);
+
   // 2026.10 济南育英教育集团七年级上学期英语 Unit 3 单元测试 (1:1 超清原图 15/15：Q25校园布局4图 + Q35篇章结构4图 + 补全对话校园地图 + Q81-85情景运用5图 + 作文提纲卡片)
   setImg(['en7-yy-u3-q25-a'], 'assets/exams/en7-yy-u3-2026/q25_a.png', 'Campus layout A: library, music room, three computer rooms, gym', 165);
   setImg(['en7-yy-u3-q25-b'], 'assets/exams/en7-yy-u3-2026/q25_b.png', 'Campus layout B: art room, gym, dining hall, three computer rooms', 165);

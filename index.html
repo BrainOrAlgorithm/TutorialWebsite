@@ -14,7 +14,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@latest/700.css" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web@latest/style.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web@latest/style.css" /></noscript>
-  <link rel="stylesheet" href="styles.css?v=brand16" />
+  <link rel="stylesheet" href="styles.css?v=brand17" />
+  <link rel="stylesheet" href="redesign.css?v=12" />
 </head>
 <body>
   <!-- 顶部主导航栏 -->
@@ -51,6 +52,17 @@
           </span>
           <span>错题本</span>
           <span class="badge-count badge-danger hidden" id="wrongCountBadge">0</span>
+        </button>
+        <button class="nav-tab" data-view="vocab" id="navVocabBtn">
+          <span class="nav-ico-wrap nav-ico-blue" aria-hidden="true">
+            <svg class="nav-tab-svg" viewBox="0 0 24 24" fill="none">
+              <rect x="4.5" y="3" width="15" height="18" rx="2.4" fill="#dbeafe" stroke="#0b4cc2" stroke-width="1.8"/>
+              <path d="M8.2 3v18" stroke="#60a5fa" stroke-width="1.6"/>
+              <path d="M11 9h5.5M11 12.5h4.5M11 16h3.5" stroke="#0b4cc2" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span>单词本</span>
+          <span class="badge-count hidden" id="vocabCountBadge">0</span>
         </button>
         <button class="nav-tab" data-view="questions">
           <span class="nav-ico-wrap nav-ico-indigo" aria-hidden="true">
@@ -103,6 +115,10 @@
     <button class="mobile-stage-btn" data-view="wrongbook">
       <svg class="m-nav-svg m-nav-rose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 3v18"/><path d="M11.5 9.5l3.5 3.5M15 9.5l-3.5 3.5"/></svg>
       <span>错题</span><span class="m-cnt m-cnt-rose" id="mobileWrongCount"></span>
+    </button>
+    <button class="mobile-stage-btn" data-view="vocab">
+      <svg class="m-nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 3v18"/><path d="M11.5 9h4.5M11.5 12.5h3.5"/></svg>
+      <span>单词</span><span class="m-cnt" id="mobileVocabCount"></span>
     </button>
     <button class="mobile-stage-btn" data-view="questions">
       <svg class="m-nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
@@ -413,7 +429,7 @@
           <section class="paper-grid" id="paperGrid"></section>
 
           <div class="empty-state hidden" id="pEmptyState">
-            <div class="empty-icon">📝</div>
+            <div class="empty-icon"></div>
             <h3>暂无匹配的真题套卷</h3>
             <p>已完整收录济南核心七区与市统考的数学、物理、英语、语文等 233 套全真试卷与超清配图，试试放宽区县或年份筛选条件。</p>
             <button class="btn btn-primary" id="pEmptyResetBtn">查看全部套卷</button>
@@ -460,7 +476,7 @@
       <section class="wrongbook-list" id="wrongbookList"></section>
 
       <div class="empty-state hidden" id="wbEmptyState">
-        <div class="empty-icon">🌟</div>
+        <div class="empty-icon"></div>
         <h3>错题本目前干干净净！</h3>
         <p>前往「真题套卷」在线刷题并点击交卷或「核对本大题」，所有错题会自动连同原卷配图和名师解析归集到这里。</p>
         <button type="button" class="btn btn-primary" id="wbGoPracticeBtn">立即去刷 2026 真题 →</button>
@@ -568,7 +584,7 @@
       <section class="question-grid" id="questionGrid"></section>
 
       <div class="empty-state hidden" id="emptyState">
-        <div class="empty-icon">📚</div>
+        <div class="empty-icon"></div>
         <h3>暂无匹配的题目</h3>
         <p>试试切换年级、学科或清空搜索关键词，后续也将持续补录更多济南真题。</p>
         <button class="btn btn-primary" id="emptyResetBtn">查看全部题目</button>
@@ -651,7 +667,7 @@
       <section class="textbook-grid" id="textbookGrid"></section>
 
       <div class="empty-state hidden" id="tbEmptyState">
-        <div class="empty-icon">📖</div>
+        <div class="empty-icon"></div>
         <h3>暂无匹配的电子教材</h3>
         <p>可以切换年级、学科或版本查看，后续将陆续补全济南市各年级全套教材。</p>
         <button class="btn btn-primary" id="tbEmptyResetBtn">查看全部教材</button>
@@ -662,7 +678,7 @@
     <div id="favoritesView" class="hidden">
       <div class="fav-section">
         <div class="fav-section-header">
-          <h2>📝 我收藏的真题套卷与讲义</h2>
+          <h2>我收藏的真题套卷与讲义</h2>
           <span class="fav-sub-count" id="favPCountText">0 套</span>
         </div>
         <section class="paper-grid" id="favPaperGrid"></section>
@@ -671,7 +687,7 @@
 
       <div class="fav-section">
         <div class="fav-section-header">
-          <h2>📖 我收藏的电子教材</h2>
+          <h2>我收藏的电子教材</h2>
           <span class="fav-sub-count" id="favTbCountText">0 册</span>
         </div>
         <section class="textbook-grid" id="favTextbookGrid"></section>
@@ -680,13 +696,16 @@
 
       <div class="fav-section">
         <div class="fav-section-header">
-          <h2>🔍 我收藏的精选单题</h2>
+          <h2>我收藏的精选单题</h2>
           <span class="fav-sub-count" id="favQCountText">0 题</span>
         </div>
         <section class="question-grid" id="favQuestionGrid"></section>
         <div class="empty-state-mini hidden" id="favQEmpty">暂无收藏试题，去「单题精选」标记重点或压轴题吧。</div>
       </div>
     </div>
+
+    <!-- ==================== 视图：单词本 ==================== -->
+    <div id="vocabView" class="hidden"></div>
   </main>
 
   <!-- 旗舰级在线刷题与专属讲义全屏工作台 -->
@@ -716,7 +735,7 @@
 
         <div class="answer-section" id="answerSection">
           <div class="answer-locked" id="answerLocked">
-            <div class="lock-icon">🔒</div>
+            <div class="lock-icon"></div>
             <h4>手机号登录 · 注册后查看完整答案与名师解析</h4>
             <p>快速验证手机号即可免费解锁全科答案、名师讲义、教材全部章节及个人收藏功能。</p>
             <button class="btn btn-primary" id="unlockLoginBtn">立即手机号登录 · 注册</button>
@@ -734,7 +753,7 @@
       <div class="modal-footer">
         <button class="btn btn-outline" id="modalFavBtn">☆ 收藏本题</button>
         <div class="modal-footer-right">
-          <button class="btn btn-outline hidden" id="modalGotoPaperBtn">📝 进入原卷刷题</button>
+          <button class="btn btn-outline hidden" id="modalGotoPaperBtn">进入原卷刷题</button>
           <button class="btn btn-primary" id="modalDoneBtn">关闭</button>
         </div>
       </div>
@@ -792,7 +811,7 @@
             <div class="chapter-meta" id="chapterMeta"></div>
 
             <div class="answer-locked hidden" id="chapterLocked">
-              <div class="lock-icon">🔒</div>
+              <div class="lock-icon"></div>
               <h4>登录后解锁全册教材阅读与在线听读</h4>
               <p>第一章支持免费试读试听，使用手机号登录后即可解锁整册全部单元课文与核心知识点笔记。</p>
               <button class="btn btn-primary" id="chapterUnlockBtn">立即手机号登录 / 注册</button>
@@ -802,7 +821,7 @@
               <article class="chapter-text" id="chapterText"></article>
 
               <div class="chapter-notes" id="chapterNotesBox">
-                <div class="chapter-notes-title">📌 本课核心知识点 / 学习要点</div>
+                <div class="chapter-notes-title">本课核心知识点 / 学习要点</div>
                 <div class="chapter-notes-body" id="chapterNotes"></div>
               </div>
             </div>
@@ -817,14 +836,14 @@
     <div class="modal-card modal-md">
       <div class="modal-header">
         <div>
-          <h3 id="exportModalTitle">📥 印刷级试卷与讲义导出中心</h3>
+          <h3 id="exportModalTitle">印刷级试卷与讲义导出中心</h3>
           <p class="export-modal-sub" id="exportModalSubtitle"></p>
         </div>
         <button class="modal-close" id="closeExportModal" aria-label="关闭">&times;</button>
       </div>
       <div class="modal-body export-options-list">
         <button type="button" class="export-opt-card" data-export-mode="blank">
-          <span class="export-opt-icon">📄</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>标准印刷原卷版（Word .doc）</strong>
             <p>仿济南统考正规卷头与总分评分表、规范表格对齐选项、自动嵌入 2x 高清 PNG 配图与作文答题线，可直接 A4 打印考试。</p>
@@ -833,7 +852,7 @@
         </button>
 
         <button type="button" class="export-opt-card" data-export-mode="full">
-          <span class="export-opt-icon">📘</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>名师精析与讲义版（Word .doc）</strong>
             <p>包含全部原卷与高清配图，每题附【参考答案】【逐题精析】【核心考点】，每大题附专属名师讲义与高分范文。</p>
@@ -842,7 +861,7 @@
         </button>
 
         <button type="button" class="export-opt-card hidden" id="exportWrongBtn" data-export-mode="wrong">
-          <span class="export-opt-icon">🎯</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>本卷专属错题巩固版（Word .doc）</strong>
             <p>仅导出本次作答错误或未作答的题目，附你的作答对比、原卷高清插图、逐题精析与考点讲义。</p>
@@ -851,7 +870,7 @@
         </button>
 
         <button type="button" class="export-opt-card" data-export-mode="print">
-          <span class="export-opt-icon">🖨️</span>
+          <span class="export-opt-icon"></span>
           <div class="export-opt-info">
             <strong>直接打印 / 另存为高清 PDF</strong>
             <p>自动隐藏页面按钮与导航栏，保留清晰矢量插图与当前展开的解析讲义，支持浏览器一键导出 PDF。</p>
@@ -950,83 +969,83 @@
 
   <script src="data.js"></script>
   <script src="textbooks.js"></script>
-  <script src="papers/jn-10-jinan-oct-2026.js"></script>
-  <script src="papers/jn-7-eng-a-huaiyin-mid-2025.js"></script>
-  <script src="papers/jn-7-eng-a-jinan-fin-2025.js"></script>
-  <script src="papers/jn-7-eng-a-lixia-mid-2025.js"></script>
-  <script src="papers/jn-7-eng-a-shizhong-mid-2025.js"></script>
-  <script src="papers/jn-7-eng-a-tianqiao-mid-2025.js"></script>
-  <script src="papers/jn-7-eng-b-gaoxin-fin-2026.js"></script>
+  <script src="papers/jn-10-jinan-oct-2026.js?v=a7"></script>
+  <script src="papers/jn-7-eng-a-huaiyin-mid-2025.js?v=a5"></script>
+  <script src="papers/jn-7-eng-a-jinan-fin-2025.js?v=a5"></script>
+  <script src="papers/jn-7-eng-a-lixia-mid-2025.js?v=a5"></script>
+  <script src="papers/jn-7-eng-a-shizhong-mid-2025.js?v=a6"></script>
+  <script src="papers/jn-7-eng-a-tianqiao-mid-2025.js?v=a5"></script>
+  <script src="papers/jn-7-eng-b-gaoxin-fin-2026.js?v=a5"></script>
   <script src="papers/jn-7-eng-b-huaiyin-fin-2026.js"></script>
-  <script src="papers/jn-7-eng-b-huaiyin-mid-2026.js"></script>
-  <script src="papers/jn-7-eng-b-licheng-fin-2026.js"></script>
-  <script src="papers/jn-7-eng-b-shizhong-fin-2026.js"></script>
-  <script src="papers/jn-7-eng-b-tianqiao-fin-2026.js"></script>
-  <script src="papers/jn-7-en-yuying-u3-2026.js"></script>
-  <script src="papers/jn-7-gaoxin-mid-2025.js"></script>
-  <script src="papers/jn-7-gaoxin-mid-2026.js"></script>
-  <script src="papers/jn-7-homework-2026.js"></script>
-  <script src="papers/jn-7-huaiyin-2026.js"></script>
-  <script src="papers/jn-7-huaiyin-mid-2026.js"></script>
-  <script src="papers/jn-7-licheng-mid-2025.js"></script>
-  <script src="papers/jn-7-lixia-mid-2026.js"></script>
+  <script src="papers/jn-7-eng-b-huaiyin-mid-2026.js?v=a5"></script>
+  <script src="papers/jn-7-eng-b-licheng-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-7-eng-b-shizhong-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-7-eng-b-tianqiao-fin-2026.js?v=a6"></script>
+  <script src="papers/jn-7-en-yuying-u3-2026.js?v=a4"></script>
+  <script src="papers/jn-7-gaoxin-mid-2025.js?v=a4"></script>
+  <script src="papers/jn-7-gaoxin-mid-2026.js?v=a4"></script>
+  <script src="papers/jn-7-homework-2026.js?v=a3"></script>
+  <script src="papers/jn-7-huaiyin-2026.js?v=a3"></script>
+  <script src="papers/jn-7-huaiyin-mid-2026.js?v=a4"></script>
+  <script src="papers/jn-7-licheng-mid-2025.js?v=a4"></script>
+  <script src="papers/jn-7-lixia-mid-2026.js?v=a5"></script>
   <script src="papers/jn-7-math-b-gaoxin-fin-2026.js"></script>
   <script src="papers/jn-7-math-b-huaiyin-fin-2026.js"></script>
   <script src="papers/jn-7-math-b-lixia-fin-2025.js"></script>
   <script src="papers/jn-7-math-b-lixia-fin-2026.js"></script>
   <script src="papers/jn-7-math-b-shizhong-fin-2026.js"></script>
   <script src="papers/jn-7-math-lixia-fin-2026.js"></script>
-  <script src="papers/jn-7-shizhong-mid-2026.js"></script>
-  <script src="papers/jn-7-suyang-2026.js"></script>
-  <script src="papers/jn-7-tianqiao-2026.js"></script>
-  <script src="papers/jn-7-tongkao-2026.js"></script>
-  <script src="papers/jn-7-yuying-zuoye3-2026.js"></script>
+  <script src="papers/jn-7-shizhong-mid-2026.js?v=a4"></script>
+  <script src="papers/jn-7-suyang-2026.js?v=a3"></script>
+  <script src="papers/jn-7-tianqiao-2026.js?v=a3"></script>
+  <script src="papers/jn-7-tongkao-2026.js?v=a3"></script>
+  <script src="papers/jn-7-yuying-zuoye3-2026.js?v=a4"></script>
   <script src="papers/jn-8-bio-lixia-ym1-2026.js"></script>
   <script src="papers/jn-8-cn-huaiyin-mid-2026.js"></script>
-  <script src="papers/jn-8-eng-a-shizhong-fin-2026.js"></script>
-  <script src="papers/jn-8-eng-b-gaoxin-fin-2026.js"></script>
-  <script src="papers/jn-8-eng-b-huaiyin-fin-2026.js"></script>
-  <script src="papers/jn-8-eng-b-jiaxuan-fin-mock1-2026.js"></script>
-  <script src="papers/jn-8-eng-b-jiaxuan-fin-mock2-2026.js"></script>
-  <script src="papers/jn-8-eng-b-jiaxuan-mon-apr2026.js"></script>
-  <script src="papers/jn-8-eng-b-licheng-fin-2026.js"></script>
-  <script src="papers/jn-8-eng-b-licheng-mid-2026.js"></script>
-  <script src="papers/jn-8-eng-b-lixia-fin-2026.js"></script>
-  <script src="papers/jn-8-eng-b-lixia-mid-apr2026.js"></script>
-  <script src="papers/jn-8-eng-b-shizhong-fin-2026.js"></script>
-  <script src="papers/jn-8-eng-b-tianqiao-fin-2026.js"></script>
-  <script src="papers/jn-8-eng-b-yuying-mid-2026.js"></script>
-  <script src="papers/jn-8-eng-b-yuying-u7-2026.js"></script>
-  <script src="papers/jn-8-en-quanjing-oct-2026.js"></script>
+  <script src="papers/jn-8-eng-a-shizhong-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-gaoxin-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-huaiyin-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-jiaxuan-fin-mock1-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-jiaxuan-fin-mock2-2026.js?v=a6"></script>
+  <script src="papers/jn-8-eng-b-jiaxuan-mon-apr2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-licheng-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-licheng-mid-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-lixia-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-lixia-mid-apr2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-shizhong-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-8-eng-b-tianqiao-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-yuying-mid-2026.js?v=a5"></script>
+  <script src="papers/jn-8-eng-b-yuying-u7-2026.js?v=a5"></script>
+  <script src="papers/jn-8-en-quanjing-oct-2026.js?v=a4"></script>
   <script src="papers/jn-8-geo-lixia-ym2-2026.js"></script>
-  <script src="papers/jn-8-huaiyin-mid-2026.js"></script>
-  <script src="papers/jn-8-lixia-mid-2026.js"></script>
-  <script src="papers/jn-8-math-a-huaiyin-mid-2026.js"></script>
+  <script src="papers/jn-8-huaiyin-mid-2026.js?v=a4"></script>
+  <script src="papers/jn-8-lixia-mid-2026.js?v=a4"></script>
+  <script src="papers/jn-8-math-a-huaiyin-mid-2026.js?v=a1"></script>
   <script src="papers/jn-8-math-a-lixia-fin-2026.js"></script>
   <script src="papers/jn-8-math-a-tianqiao-fin-2026.js"></script>
   <script src="papers/jn-8-math-a-shizhong-fin-2026.js"></script>
-  <script src="papers/jn-8-math-a-gaoxin-mid-2026.js"></script>
+  <script src="papers/jn-8-math-a-gaoxin-mid-2026.js?v=a1"></script>
   <script src="papers/jn-8-math-a-shizhong-mid-2026.js"></script>
-  <script src="papers/jn-8-math-a-huaiyin-fin-2026.js"></script>
-  <script src="papers/jn-8-math-a-licheng-mid-2025.js"></script>
+  <script src="papers/jn-8-math-a-huaiyin-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-8-math-a-licheng-mid-2025.js?v=a1"></script>
   <script src="papers/jn-8-math-b-changqing-fin-2025.js"></script>
   <script src="papers/jn-8-math-b-shizhong-fin-2025.js"></script>
   <script src="papers/jn-7-math-a-gaoxin-fin-2026.js"></script>
   <script src="papers/jn-7-math-a-gaoxin-mid-2026.js"></script>
-  <script src="papers/jn-9-math-b-licheng-ym2-2026.js"></script>
-  <script src="papers/jn-9-math-b-changqing-ym2-2026.js"></script>
-  <script src="papers/jn-9-math-b-tianqiao-ym2-2026.js"></script>
-  <script src="papers/jn-9-math-b-zhangqiu-ym2-2026.js"></script>
-  <script src="papers/jn-9-math-a-huaiyin-fin-2026.js"></script>
-  <script src="papers/jn-9-math-a-licheng-dec-2025.js"></script>
-  <script src="papers/jn-9-math-a-gaoxin-mid-2025.js"></script>
+  <script src="papers/jn-9-math-b-licheng-ym2-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-changqing-ym2-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-tianqiao-ym2-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-zhangqiu-ym2-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-huaiyin-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-licheng-dec-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-gaoxin-mid-2025.js?v=a1"></script>
   <script src="papers/jn-7-math-a-lixia-mid-2025.js"></script>
-  <script src="papers/jn-7-math-a-licheng-mid-2025.js"></script>
+  <script src="papers/jn-7-math-a-licheng-mid-2025.js?v=a1"></script>
   <script src="papers/jn-7-math-a-huaiyin-mid-2025.js"></script>
-  <script src="papers/jn-7-math-a-huaiyin-fin-2026.js"></script>
+  <script src="papers/jn-7-math-a-huaiyin-fin-2026.js?v=a2"></script>
   <script src="papers/jn-7-math-a-tianqiao-fin-2026.js"></script>
-  <script src="papers/jn-9-math-a-shizhong-mid-2025.js"></script>
-  <script src="papers/jn-9-math-a-tianqiao-mid-2025.js"></script>
+  <script src="papers/jn-9-math-a-shizhong-mid-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-tianqiao-mid-2025.js?v=a1"></script>
   <script src="papers/jn-7-math-a-shizhong-fin-2025.js"></script>
   <script src="papers/jn-7-math-b-tianqiao-fin-2025.js"></script>
   <script src="papers/jn-7-math-a-shizhong-mid-2025.js"></script>
@@ -1038,54 +1057,54 @@
   <script src="papers/jn-8-phy-huaiyin-mid-2026.js"></script>
   <script src="papers/jn-8-phy-licheng-mid-2026.js"></script>
   <script src="papers/jn-8-phy-lixia-mid-2026.js"></script>
-  <script src="papers/jn-8-shizhong-mid-2026.js"></script>
-  <script src="papers/jn-8-tianqiao-2026.js"></script>
-  <script src="papers/jn-8-tianqiao-mid-2026.js"></script>
-  <script src="papers/jn-8-tongkao-2026.js"></script>
-  <script src="papers/jn-8-zhangqiu-2026.js"></script>
+  <script src="papers/jn-8-shizhong-mid-2026.js?v=a4"></script>
+  <script src="papers/jn-8-tianqiao-2026.js?v=a4"></script>
+  <script src="papers/jn-8-tianqiao-mid-2026.js?v=a4"></script>
+  <script src="papers/jn-8-tongkao-2026.js?v=a3"></script>
+  <script src="papers/jn-8-zhangqiu-2026.js?v=a4"></script>
   <script src="papers/jn-9-chem-shizhong-8school-2026.js"></script>
   <script src="papers/jn-9-chi-b-huaiyin-mock1-2025.js"></script>
   <script src="papers/jn-9-chi-b-laiwu-mock1-2026.js"></script>
   <script src="papers/jn-9-cn-lixia-ym2-2026.js"></script>
   <script src="papers/jn-9-cn-tianqiao-2026.js"></script>
-  <script src="papers/jn-9-eng-a-dongchengyijia-2026.js"></script>
-  <script src="papers/jn-9-eng-a-huaiyin-fin-2026.js"></script>
-  <script src="papers/jn-9-eng-a-licheng-fin-2026.js"></script>
-  <script src="papers/jn-9-eng-a-shizhong-fin-2026.js"></script>
-  <script src="papers/jn-9-eng-a-sz-mid-2025.js"></script>
-  <script src="papers/jn-9-eng-a-tianqiao-fin-2026.js"></script>
-  <script src="papers/jn-9-eng-b-gaoxin-mock2-2026.js"></script>
-  <script src="papers/jn-9-eng-b-huaiyin-mock1-apr2026.js"></script>
-  <script src="papers/jn-9-eng-b-huaiyin-mock2-2026.js"></script>
-  <script src="papers/jn-9-eng-b-jiyang-mock2-2026.js"></script>
-  <script src="papers/jn-9-eng-b-licheng-mock2-2025.js"></script>
-  <script src="papers/jn-9-eng-b-licheng-mock2-2026.js"></script>
-  <script src="papers/jn-9-eng-b-lixia-mock2-2026.js"></script>
-  <script src="papers/jn-9-eng-b-lixia-mock2-apr2026.js"></script>
-  <script src="papers/jn-9-eng-b-shanghe-mock2-2026.js"></script>
-  <script src="papers/jn-9-eng-b-tianqiao-mock1-apr2026.js"></script>
-  <script src="papers/jn-9-eng-b-tianqiao-mock2-2026.js"></script>
-  <script src="papers/jn-9-eng-b-tianqiao-mock3-2026.js"></script>
-  <script src="papers/jn-9-eng-b-zhangqiu-mock1-apr2026.js"></script>
-  <script src="papers/jn-9-eng-b-zhangqiu-mock2-2026.js"></script>
-  <script src="papers/jn-9-en-yuying-mock1-2026.js"></script>
-  <script src="papers/jn-9-en-zhangqiu-oct-2026.js"></script>
-  <script src="papers/jn-9-gaoxin-2026.js"></script>
+  <script src="papers/jn-9-eng-a-dongchengyijia-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-a-huaiyin-fin-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-a-licheng-fin-2026.js?v=a5"></script>
+  <script src="papers/jn-9-eng-a-shizhong-fin-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-a-sz-mid-2025.js?v=a4"></script>
+  <script src="papers/jn-9-eng-a-tianqiao-fin-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-gaoxin-mock2-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-huaiyin-mock1-apr2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-huaiyin-mock2-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-jiyang-mock2-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-licheng-mock2-2025.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-licheng-mock2-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-lixia-mock2-2026.js?v=a7"></script>
+  <script src="papers/jn-9-eng-b-lixia-mock2-apr2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-shanghe-mock2-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-tianqiao-mock1-apr2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-tianqiao-mock2-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-tianqiao-mock3-2026.js?v=a4"></script>
+  <script src="papers/jn-9-eng-b-zhangqiu-mock1-apr2026.js?v=a5"></script>
+  <script src="papers/jn-9-eng-b-zhangqiu-mock2-2026.js?v=a5"></script>
+  <script src="papers/jn-9-en-yuying-mock1-2026.js?v=a5"></script>
+  <script src="papers/jn-9-en-zhangqiu-oct-2026.js?v=a5"></script>
+  <script src="papers/jn-9-gaoxin-2026.js?v=a3"></script>
   <script src="papers/jn-9-his-huaiyin-ym1-2025.js"></script>
-  <script src="papers/jn-9-huaiyin-2026.js"></script>
-  <script src="papers/jn-9-licheng-2026.js"></script>
-  <script src="papers/jn-9-lixia-2026.js"></script>
-  <script src="papers/jn-9-lixia-ym1-2026.js"></script>
-  <script src="papers/jn-9-math-b-huaiyin-ym1-2026.js"></script>
-  <script src="papers/jn-9-math-b-huaiyin-ym2-2026.js"></script>
-  <script src="papers/jn-9-math-b-laiwu-mock1-2026.js"></script>
-  <script src="papers/jn-9-math-b-licheng-mock1-2025.js"></script>
-  <script src="papers/jn-9-math-lixia-fin-2026.js"></script>
-  <script src="papers/jn-9-math-lixia-mid-2026.js"></script>
-  <script src="papers/jn-9-math-lixia-ym1-2026.js"></script>
-  <script src="papers/jn-9-math-lixia-ym2-2026.js"></script>
-  <script src="papers/jn-9-math-shizhong-ym1-2026.js"></script>
-  <script src="papers/jn-9-mokao-sit-2026.js"></script>
+  <script src="papers/jn-9-huaiyin-2026.js?v=a5"></script>
+  <script src="papers/jn-9-licheng-2026.js?v=a2"></script>
+  <script src="papers/jn-9-lixia-2026.js?v=a2"></script>
+  <script src="papers/jn-9-lixia-ym1-2026.js?v=a3"></script>
+  <script src="papers/jn-9-math-b-huaiyin-ym1-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-huaiyin-ym2-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-laiwu-mock1-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-licheng-mock1-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-lixia-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-lixia-mid-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-lixia-ym1-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-lixia-ym2-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-shizhong-ym1-2026.js?v=a1"></script>
+  <script src="papers/jn-9-mokao-sit-2026.js?v=a1"></script>
   <script src="papers/jn-9-phy-gaoxin-mid-2026.js"></script>
   <script src="papers/jn-9-phy-huaiyin-mid-2026.js"></script>
   <script src="papers/jn-9-phy-licheng-mid-2026.js"></script>
@@ -1095,14 +1114,14 @@
   <script src="papers/jn-9-phy-shizhong-2026.js"></script>
   <script src="papers/jn-9-phy-shizhong-ym1-2026.js"></script>
   <script src="papers/jn-9-phy-zhangqiu-mid-2026.js"></script>
-  <script src="papers/jn-9-shizhong-2026.js"></script>
-  <script src="papers/jn-9-shizhong-ym1-2026.js"></script>
-  <script src="papers/jn-9-yijia-2026.js"></script>
-  <script src="papers/jn-9-yuying-u3-2026.js"></script>
-  <script src="papers/jn-9-yuying-u4-2026.js"></script>
-  <script src="papers/jn-9-yuying-u8-2026.js"></script>
-  <script src="papers/jn-9-zhongkao-2026.js"></script>
-  <script src="papers/jn-9-zhongkao-math-2026.js"></script>
+  <script src="papers/jn-9-shizhong-2026.js?v=a5"></script>
+  <script src="papers/jn-9-shizhong-ym1-2026.js?v=a2"></script>
+  <script src="papers/jn-9-yijia-2026.js?v=a4"></script>
+  <script src="papers/jn-9-yuying-u3-2026.js?v=a2"></script>
+  <script src="papers/jn-9-yuying-u4-2026.js?v=a2"></script>
+  <script src="papers/jn-9-yuying-u8-2026.js?v=a2"></script>
+  <script src="papers/jn-9-zhongkao-2026.js?v=a7"></script>
+  <script src="papers/jn-9-zhongkao-math-2026.js?v=a1"></script>
   <script src="papers/jn-9-zhongkao-phy-2026.js"></script>
   <script src="papers/jn-9-zhongkao-phy-2024.js"></script>
   <script src="papers/jn-9-zhongkao-phy-2023.js"></script>
@@ -1110,24 +1129,24 @@
   <script src="papers/jn-9-zhongkao-phy-2021.js"></script>
   <script src="papers/jn-9-zhongkao-phy-2020.js"></script>
   <script src="papers/jn-9-zhongkao-phy-2019.js"></script>
-  <script src="papers/jn-9-math-b-licheng-ym1-2026.js"></script>
-  <script src="papers/jn-9-math-a-huaiyin-mid-2025.js"></script>
-  <script src="papers/jn-9-zhongkao-math-2025.js"></script>
-  <script src="papers/jn-8-math-a-licheng-mid-2026.js"></script>
+  <script src="papers/jn-9-math-b-licheng-ym1-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-huaiyin-mid-2025.js?v=a1"></script>
+  <script src="papers/jn-9-zhongkao-math-2025.js?v=a1"></script>
+  <script src="papers/jn-8-math-a-licheng-mid-2026.js?v=a1"></script>
   <script src="papers/jn-8-math-a-tianqiao-mid-2026.js"></script>
-  <script src="papers/jn-9-zhongkao-math-2024.js"></script>
+  <script src="papers/jn-9-zhongkao-math-2024.js?v=a1"></script>
   <script src="papers/jn-8-math-b-tianqiao-fin-2026.js"></script>
-  <script src="papers/jn-8-math-a-licheng-fin-2026.js"></script>
-  <script src="papers/jn-8-math-a-huaiyin-mid-2025.js"></script>
-  <script src="papers/jn-9-math-b-zhangqiu-ym1-2026.js"></script>
-  <script src="papers/jn-9-math-a-licheng-fin-2026.js"></script>
-  <script src="papers/jn-9-math-a-gaoxin-dec-2026.js"></script>
-  <script src="papers/jn-9-math-b-tianqiao-ym1-2026.js"></script>
+  <script src="papers/jn-8-math-a-licheng-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-8-math-a-huaiyin-mid-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-zhangqiu-ym1-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-licheng-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-gaoxin-dec-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-tianqiao-ym1-2026.js?v=a1"></script>
   <script src="papers/jn-8-math-b-shizhong-fin-2026.js"></script>
-  <script src="papers/jn-9-math-a-gaoxin-fin-2026.js"></script>
-  <script src="papers/jn-9-math-b-shizhong-ym2-2026.js"></script>
-  <script src="papers/jn-8-math-a-lixia-mid-2026.js"></script>
-  <script src="papers/jn-8-math-a-gaoxin-fin-2026.js"></script>
+  <script src="papers/jn-9-math-a-gaoxin-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-shizhong-ym2-2026.js?v=a1"></script>
+  <script src="papers/jn-8-math-a-lixia-mid-2026.js?v=a1"></script>
+  <script src="papers/jn-8-math-a-gaoxin-fin-2026.js?v=a1"></script>
   <script src="papers/jn-9-phy-a-shizhong-fin-2026.js"></script>
   <script src="papers/jn-8-math-b-licheng-fin-2026.js"></script>
   <script src="papers/jn-8-phy-b-shizhong-fin-2026.js"></script>
@@ -1135,7 +1154,7 @@
   <script src="papers/jn-8-phy-b-huaiyin-fin-2026.js"></script>
   <script src="papers/jn-8-phy-a-huaiyin-fin-2026.js"></script>
   <script src="papers/jn-8-phy-b-lixia-fin-2026.js"></script>
-  <script src="papers/jn-9-math-b-gaoxin-ym2-2026.js"></script>
+  <script src="papers/jn-9-math-b-gaoxin-ym2-2026.js?v=a1"></script>
   <script src="papers/jn-8-math-b-gaoxin-fin-2026.js"></script>
   <script src="papers/jn-8-math-b-tianqiao-fin-2025.js"></script>
   <script src="papers/jn-9-phy-b-huaiyin-ym1-2026.js"></script>
@@ -1150,30 +1169,30 @@
   <script src="papers/jn-9-phy-a-lixia-fin-2026.js"></script>
   <script src="papers/jn-9-phy-a-huaiyin-fin-2026.js"></script>
   <script src="papers/jn-9-phy-b-gaoxin-ym2-2026.js"></script>
-  <script src="papers/jn-8-math-b-lixia-fin-2026.js"></script>
-  <script src="papers/jn-9-math-a-tianqiao-fin-2026.js"></script>
+  <script src="papers/jn-8-math-b-lixia-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-tianqiao-fin-2026.js?v=a1"></script>
   <script src="papers/jn-9-phy-a-licheng-fin-2026.js"></script>
-  <script src="papers/jn-9-math-a-shizhong-fin-2026.js"></script>
-  <script src="papers/jn-9-math-a-licheng-mid-2025.js"></script>
+  <script src="papers/jn-9-math-a-shizhong-fin-2026.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-licheng-mid-2025.js?v=a1"></script>
   <script src="papers/jn-8-math-b-lixia-mid-2026.js"></script>
   <script src="papers/jn-8-math-b-huaiyin-mid-2026.js"></script>
   <script src="papers/jn-8-math-b-lixia-fin-2025.js"></script>
   <script src="papers/jn-8-math-b-gaoxin-fin-2024.js"></script>
   <script src="papers/jn-8-math-b-licheng-fin-2025.js"></script>
-  <script src="papers/jn-9-math-b-shizhong-ym2-2025.js"></script>
-  <script src="papers/jn-9-math-b-shizhong-ym1-2025.js"></script>
-  <script src="papers/jn-9-math-b-lixia-ym1-2025.js"></script>
-  <script src="papers/jn-9-math-b-lixia-ym2-2025.js"></script>
-  <script src="papers/jn-9-math-b-huaiyin-ym1-2025.js"></script>
-  <script src="papers/jn-9-math-b-huaiyin-ym2-2025.js"></script>
-  <script src="papers/jn-9-math-b-licheng-ym2-2025.js"></script>
-  <script src="papers/jn-9-math-b-gaoxin-ym2-2025.js"></script>
-  <script src="papers/jn-9-math-b-gaoxin-ym1-2025.js"></script>
-  <script src="papers/jn-9-math-b-tianqiao-ym1-2025.js"></script>
-  <script src="papers/jn-9-math-b-tianqiao-ym2-2025.js"></script>
-  <script src="papers/jn-9-math-b-zhangqiu-ym1-2025.js"></script>
-  <script src="papers/jn-9-math-b-zhangqiu-ym2-2025.js"></script>
-  <script src="papers/jn-9-math-a-zhangqiu-mid-2025.js"></script>
+  <script src="papers/jn-9-math-b-shizhong-ym2-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-shizhong-ym1-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-lixia-ym1-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-lixia-ym2-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-huaiyin-ym1-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-huaiyin-ym2-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-licheng-ym2-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-gaoxin-ym2-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-gaoxin-ym1-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-tianqiao-ym1-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-tianqiao-ym2-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-zhangqiu-ym1-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-b-zhangqiu-ym2-2025.js?v=a1"></script>
+  <script src="papers/jn-9-math-a-zhangqiu-mid-2025.js?v=a1"></script>
   <script src="papers/jn-9-phy-b-zhangqiu-ym1-2026.js"></script>
   <script src="papers/jn-9-phy-b-zhangqiu-ym2-2026.js"></script>
   <script src="papers/jn-8-phy-a-zhangqiu-fin-2026.js"></script>
@@ -1182,14 +1201,17 @@
   <script src="papers/jn-9-eng-b-gaoxin-ym1-2026.js"></script>
   <script src="papers/jn-9-eng-b-shizhong-ym2-2026.js"></script>
   <script src="papers/jn-9-zhongkao-eng-2025.js"></script>
-  <script src="papers/jn-9-zk-sit-2026.js"></script>
+  <script src="papers/jn-9-zk-sit-2026.js?v=a1"></script>
   <script src="illustrations-g7.js"></script>
   <script src="illustrations-g8.js"></script>
   <script src="illustrations-g9.js"></script>
   <script src="illustrations-phy9.js"></script>
   <script src="illustrations-zk-sit.js"></script>
-  <script src="illustrations-hd-overrides.js?v=uhd8"></script>
-  <script src="exam-engine.js?v=uhd10"></script>
-  <script src="app.js?v=brand14"></script>
+  <script src="illustrations-hd-overrides.js?v=uhd9"></script>
+  <script src="audio/manifest.js?v=1"></script>
+  <script src="qc-audio.js?v=2"></script>
+  <script src="vocab-book.js?v=3"></script>
+  <script src="exam-engine.js?v=uhd25"></script>
+  <script src="app.js?v=brand16"></script>
 </body>
 </html>
