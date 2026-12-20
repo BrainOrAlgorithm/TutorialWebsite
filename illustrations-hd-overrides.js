@@ -4841,4 +4841,50 @@
   setImg('phy8a_zq_mid_26_q25', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q25.png', '第25题图：“水瓶琴”8只相同玻璃瓶从左到右装水量依次增多示意图');
   setImg('phy8a_zq_mid_26_q26', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q26.png', '第26题图：甲图探究平面镜成像特点玻璃板与蜡烛A/B装置；乙图宠物狗照镜子沿MN截半平移示意图');
   setImg('phy8a_zq_mid_26_q27', 'assets/hd-diagrams/phy8a_zq_mid_26/phy8a_zq_mid_26_q27.png', '第27题图：图1（太空水球与放大镜看字）及图2（甲测焦距50→60cm、乙光具座蜡烛20cm/透镜50cm/光屏65cm）');
-})();
+
+  // === #230 2026年4月济南市历城区九年级中考一模英语真题（10幅1:1原卷超清配图） ===
+  setImg('eng9b_lc_ym1_26_read_b', 'assets/exams/eng9b-lc-ym1-2026/read_b_poster.png', '阅读理解B篇海报：World Water Day 2026', 540);
+  setImg('eng9b_lc_ym1_26_q34_a',  'assets/exams/eng9b-lc-ym1-2026/q34_a.png',        '第34题选项A篇章结构图', 150);
+  setImg('eng9b_lc_ym1_26_q34_b',  'assets/exams/eng9b-lc-ym1-2026/q34_b.png',        '第34题选项B篇章结构图', 150);
+  setImg('eng9b_lc_ym1_26_q34_c',  'assets/exams/eng9b-lc-ym1-2026/q34_c.png',        '第34题选项C篇章结构图', 150);
+  setImg('eng9b_lc_ym1_26_q34_d',  'assets/exams/eng9b-lc-ym1-2026/q34_d.png',        '第34题选项D篇章结构图', 150);
+  setImg('eng9b_lc_ym1_26_q76',    'assets/exams/eng9b-lc-ym1-2026/q76.png',          '第76题情景运用配图', 230);
+  setImg('eng9b_lc_ym1_26_q77',    'assets/exams/eng9b-lc-ym1-2026/q77.png',          '第77题情景运用配图', 230);
+  setImg('eng9b_lc_ym1_26_q78',    'assets/exams/eng9b-lc-ym1-2026/q78.png',          '第78题情景运用配图', 230);
+  setImg('eng9b_lc_ym1_26_q79',    'assets/exams/eng9b-lc-ym1-2026/q79.png',          '第79题情景运用配图', 230);
+  setImg('eng9b_lc_ym1_26_q80',    'assets/exams/eng9b-lc-ym1-2026/q80.png',          '第80题情景运用配图', 230);
+
+  // === #231 2026年4月济南高新区九年级中考一模英语真题（15幅1:1原卷超清配图） ===
+  setImg('eng9b_gx_ym1_26_read_b', 'assets/exams/eng9b-gx-ym1-2026/read_b.png', '阅读理解B篇原卷插图', 220);
+  setImg('eng9b_gx_ym1_26_q31_a',  'assets/exams/eng9b-gx-ym1-2026/q31_a.png',  '第31题选项A原卷插图', 140);
+  setImg('eng9b_gx_ym1_26_q31_b',  'assets/exams/eng9b-gx-ym1-2026/q31_b.png',  '第31题选项B原卷插图', 140);
+  setImg('eng9b_gx_ym1_26_q31_c',  'assets/exams/eng9b-gx-ym1-2026/q31_c.png',  '第31题选项C原卷插图', 140);
+  setImg('eng9b_gx_ym1_26_q31_d',  'assets/exams/eng9b-gx-ym1-2026/q31_d.png',  '第31题选项D原卷插图', 140);
+  setImg('eng9b_gx_ym1_26_read_d', 'assets/exams/eng9b-gx-ym1-2026/read_d.png', '阅读理解D篇原卷插图', 200);
+  setImg('eng9b_gx_ym1_26_q37_a',  'assets/exams/eng9b-gx-ym1-2026/q37_a.png',  '第37题选项A原卷示意图', 160);
+  setImg('eng9b_gx_ym1_26_q37_b',  'assets/exams/eng9b-gx-ym1-2026/q37_b.png',  '第37题选项B原卷示意图', 160);
+  setImg('eng9b_gx_ym1_26_q37_c',  'assets/exams/eng9b-gx-ym1-2026/q37_c.png',  '第37题选项C原卷示意图', 160);
+  setImg('eng9b_gx_ym1_26_q37_d',  'assets/exams/eng9b-gx-ym1-2026/q37_d.png',  '第37题选项D原卷示意图', 160);
+  setImg('eng9b_gx_ym1_26_q76',    'assets/exams/eng9b-gx-ym1-2026/q76.png',    '第76题情景运用配图', 240);
+  setImg('eng9b_gx_ym1_26_q77',    'assets/exams/eng9b-gx-ym1-2026/q77.png',    '第77题情景运用配图', 240);
+  setImg('eng9b_gx_ym1_26_q78',    'assets/exams/eng9b-gx-ym1-2026/q78.png',    '第78题情景运用配图', 240);
+  setImg('eng9b_gx_ym1_26_q79',    'assets/exams/eng9b-gx-ym1-2026/q79.png',    '第79题情景运用配图', 240);
+  setImg('eng9b_gx_ym1_26_q80',    'assets/exams/eng9b-gx-ym1-2026/q80.png',    '第80题情景运用配图', 240);
+
+  // === #232 2026年5月济南市市中区九年级中考二模英语真题（7幅1:1原卷超清配图） ===
+  setImg('eng9b_sz_ym2_26_read_a', 'assets/exams/eng9b-sz-ym2-2026/read_a.png', '阅读A篇：四种教室座位排列方式示意图', 560);
+  setImg('eng9b_sz_ym2_26_read_d', 'assets/exams/eng9b-sz-ym2-2026/read_d.png', '阅读D篇：蒲公英形态插图', 240);
+  setImg('eng9b_sz_ym2_26_q76',    'assets/exams/eng9b-sz-ym2-2026/q76.png',    '第76题情景运用配图', 240);
+  setImg('eng9b_sz_ym2_26_q77',    'assets/exams/eng9b-sz-ym2-2026/q77.png',    '第77题情景运用配图', 240);
+  setImg('eng9b_sz_ym2_26_q78',    'assets/exams/eng9b-sz-ym2-2026/q78.png',    '第78题情景运用配图', 240);
+  setImg('eng9b_sz_ym2_26_q79',    'assets/exams/eng9b-sz-ym2-2026/q79.png',    '第79题情景运用配图', 240);
+  setImg('eng9b_sz_ym2_26_q80',    'assets/exams/eng9b-sz-ym2-2026/q80.png',    '第80题情景运用配图', 260);
+
+  // === #233 2025年济南市中考英语官方真题（7幅1:1原卷超清配图） ===
+  setImg('eng9_zk_25_read_a',          'assets/exams/eng9-zk-2025/read_a.png',          '阅读理解A篇：How to Look Your Best 图文表', 560);
+  setImg('eng9_zk_25_q76',             'assets/exams/eng9-zk-2025/q76.png',             '第76题情景运用配图', 240);
+  setImg('eng9_zk_25_q77',             'assets/exams/eng9-zk-2025/q77.png',             '第77题情景运用配图', 240);
+  setImg('eng9_zk_25_q78',             'assets/exams/eng9-zk-2025/q78.png',             '第78题情景运用配图', 240);
+  setImg('eng9_zk_25_q79',             'assets/exams/eng9-zk-2025/q79.png',             '第79题情景运用配图', 240);
+  setImg('eng9_zk_25_q80',             'assets/exams/eng9-zk-2025/q80.png',             '第80题情景运用配图', 240);
+  setImg('eng9_zk_25_writing_mindmap', 'assets/exams/eng9-zk-2025/writing_mindmap.png', '作文思维导图：Teenage Sports', 520);})();

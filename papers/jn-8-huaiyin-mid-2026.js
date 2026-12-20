@@ -257,7 +257,7 @@ window.JINAN_PAPERS.push({
         "①Travel is like a box of chocolates. You won't know what you're going to get, especially when you choose a blind box travel.",
         "②Earlier this year, the blind box travel became very popular among young people in China. What is a blind box travel? If you don't like to make plans and you are interested in unknown travels, you may choose to buy a blind box plane ticket at a low price, usually 100 or 200 yuan. Then you will receive some places to choose. They can be busy cities, quiet beaches, or mountain villages. But these places are usually less popular ones. Once you pick a place, send your personal information to the airline (航空公司). Then you can start your journey.",
         "③Mr Cheng, in his 30s, doesn't like making plans. He says, \"I'd like to try the blind box travel. It's really difficult to decide which place to go, and the plane tickets are not cheap. If I choose the blind box travel, I can choose from some places which are not so well-known at a low cost.\"",
-        "④Unlike Cheng, 22-year-old Sun is not sure of the blind box travel. \"I like to plan in advance (提前). Getting everything ready makes me not anxious. I really don't like the feeling of losing control (控制),\" says Mrs Sun.",
+        "④Unlike Cheng, 22-year-old Sun is not sure of the blind box travel. \"I like to plan in advance (提前). Getting everything ready makes me not <u>anxious</u>. I really don't like the feeling of losing control (控制),\" says Mrs Sun.",
         "⑤It's like a surprise—you never know where you'll end up with a blind box ticket. It could be the place you want to go, or it may not be. Would you like to give it a try?"
       ],
       questions: [
