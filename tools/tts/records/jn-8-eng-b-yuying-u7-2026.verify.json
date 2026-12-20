@@ -1,0 +1,2459 @@
+[
+ {
+  "kind": "w",
+  "key": "pop-music",
+  "text": "pop music.",
+  "asr": "Next word, pop music.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "action-movie",
+  "text": "action movie.",
+  "asr": "Next word, action movie.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "violin",
+  "text": "violin.",
+  "asr": "Next word, violin.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "touching",
+  "text": "touching.",
+  "asr": "Next word, touching.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "princess",
+  "text": "princess.",
+  "asr": "Next word, princess.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "struggle-to-do-sth",
+  "text": "struggle to do something.",
+  "asr": "Next word, struggle to do something.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7416
+ },
+ {
+  "kind": "w",
+  "key": "adapt-to",
+  "text": "adapt to.",
+  "asr": "Next word, adapt to.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "audio-tape",
+  "text": "audio tape.",
+  "asr": "Next word, audio tape.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "ageless",
+  "text": "ageless.",
+  "asr": "Next word, ageless.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "landmark",
+  "text": "landmark.",
+  "asr": "Next word. Landmark.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "civil-war",
+  "text": "civil war.",
+  "asr": "Next word, civil war.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "slave",
+  "text": "slave.",
+  "asr": "Next word, slave.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "orphan",
+  "text": "orphan.",
+  "asr": "Next word, orphan.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "revive",
+  "text": "revive.",
+  "asr": "Next word. Revive.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "via",
+  "text": "via.",
+  "asr": "Next word, Viya.",
+  "wer": 1.0,
+  "dur": 0.64,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "struggle",
+  "text": "struggle.",
+  "asr": "Next word, struggle.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "tape",
+  "text": "tape.",
+  "asr": "Next word, tape.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2520
+ },
+ {
+  "kind": "w",
+  "key": "enrich",
+  "text": "enrich.",
+  "asr": "Next word. Enrich.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "keep-a-habit",
+  "text": "keep a habit.",
+  "asr": "Next word, keep a habit.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "online-game",
+  "text": "online game.",
+  "asr": "Next word, online game.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "learn-lessons-from",
+  "text": "learn lessons from.",
+  "asr": "Next word, learn lessons from.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "open-one-s-eyes-to",
+  "text": "open one's eyes to.",
+  "asr": "Next word, open one's eyes too.",
+  "wer": 0.25,
+  "dur": 1.29,
+  "bytes": 6504
+ },
+ {
+  "kind": "w",
+  "key": "a-waste-of-time",
+  "text": "a waste of time.",
+  "asr": "Next word, a waste of time.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "investment",
+  "text": "investment.",
+  "asr": "Next word, investment.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "the-west",
+  "text": "the West.",
+  "asr": "Next word, the West.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "word-for-word",
+  "text": "word for word.",
+  "asr": "Next word, word for word.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "rating",
+  "text": "rating.",
+  "asr": "Next word, rating.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "be-equipped-with",
+  "text": "be equipped with.",
+  "asr": "Next word, be equipped with.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "approve",
+  "text": "approve.",
+  "asr": "Next word, approve.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "era",
+  "text": "era.",
+  "asr": "Next word, era.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "self-driving",
+  "text": "self-driving.",
+  "asr": "Next word, self-driving.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "autonomous",
+  "text": "autonomous.",
+  "asr": "Next word. Autonomous.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "conditional",
+  "text": "conditional.",
+  "asr": "Next word, conditional.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "automation",
+  "text": "automation.",
+  "asr": "Next word, automation.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "obstacle",
+  "text": "obstacle.",
+  "asr": "Next word, obstacle.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "stay-ready-to-do-sth",
+  "text": "stay ready to do something.",
+  "asr": "Next word. Stay ready to do something.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 8592
+ },
+ {
+  "kind": "w",
+  "key": "take-back",
+  "text": "take back.",
+  "asr": "Next word, take back.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "approval",
+  "text": "approval.",
+  "asr": "Next word, approval.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "significant",
+  "text": "significant.",
+  "asr": "Next word, significant.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "milestone",
+  "text": "milestone.",
+  "asr": "Next word. Milestone.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "commercial",
+  "text": "commercial.",
+  "asr": "Next word, commercial.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "on-the-market",
+  "text": "on the market.",
+  "asr": "Next word on the market.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "for-instance",
+  "text": "for instance.",
+  "asr": "Next word, for instance.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "drift",
+  "text": "drift.",
+  "asr": "Next word, drift.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "lane",
+  "text": "lane.",
+  "asr": "Next word. Lane.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "collision",
+  "text": "collision.",
+  "asr": "Next word, collision.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "at-all-times",
+  "text": "at all times.",
+  "asr": "Next word, at all times.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "take-control",
+  "text": "take control.",
+  "asr": "Next word, take control.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "trial",
+  "text": "trial.",
+  "asr": "Next word, trial.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "get-lost-in",
+  "text": "get lost in.",
+  "asr": "Next word, get lost in.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "make-a-change",
+  "text": "make a change.",
+  "asr": "Next word, make a change.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "take-an-interest-in",
+  "text": "take an interest in.",
+  "asr": "Next word, take an interest in.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "never-until",
+  "text": "never something until.",
+  "asr": "Next word, never something until.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6984
+ },
+ {
+  "kind": "w",
+  "key": "been-to-have-been-to",
+  "text": "been to have been to.",
+  "asr": "Next word, been to have been to.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "school-things",
+  "text": "school things.",
+  "asr": "Next word, school things.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "live-a-hard-life",
+  "text": "live a hard life.",
+  "asr": "Next word, live a hard life.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "mid-term-exam",
+  "text": "mid-term exam.",
+  "asr": "Next word, midterm exam.",
+  "wer": 0.667,
+  "dur": 1.19,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "congratulation",
+  "text": "congratulation.",
+  "asr": "Next word, congratulation.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5736
+ },
+ {
+  "kind": "w",
+  "key": "have-little-interest-in",
+  "text": "have little interest in.",
+  "asr": "Next word, have little interest in.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
+  "key": "follow-one-s-advice",
+  "text": "follow one's advice.",
+  "asr": "Next word, follow one's advice.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6504
+ },
+ {
+  "kind": "w",
+  "key": "give-sth-a-try",
+  "text": "give something a try.",
+  "asr": "Next word. Give something a try.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 6000
+ },
+ {
+  "kind": "w",
+  "key": "go-to-sea",
+  "text": "go to sea.",
+  "asr": "Next word. Go to C.",
+  "wer": 0.333,
+  "dur": 0.68,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "lose-hope",
+  "text": "lose hope.",
+  "asr": "Next word, lose hope.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "protect-sb-from-sth",
+  "text": "protect somebody from something.",
+  "asr": "Next word, protect somebody from something.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 8568
+ },
+ {
+  "kind": "w",
+  "key": "anyone-else",
+  "text": "anyone else.",
+  "asr": "Next word. Anyone else?",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "save-sb-from",
+  "text": "save somebody from.",
+  "asr": "Next word, save somebody from.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
+  "key": "call-sb",
+  "text": "call somebody +.",
+  "asr": "Next word, call somebody plus.",
+  "wer": 0.5,
+  "dur": 1.11,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "passing",
+  "text": "passing.",
+  "asr": "Next word, passing.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "keep-sth-in-one-s-heart",
+  "text": "keep something in one's heart.",
+  "asr": "Next word. Keep something in one's heart.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "develop-good-habits",
+  "text": "develop good habits.",
+  "asr": "Next word, develop good habits.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "the-best-version-of-oneself",
+  "text": "the best version of oneself.",
+  "asr": "Next word The best version of oneself",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8472
+ },
+ {
+  "kind": "w",
+  "key": "main-character",
+  "text": "main character.",
+  "asr": "Next word, main character.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "introduction",
+  "text": "introduction.",
+  "asr": "Next word, introduction.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "feed-oneself",
+  "text": "feed oneself.",
+  "asr": "Next word, feed oneself.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "get-to-one-s-feet",
+  "text": "get to one's feet.",
+  "asr": "Next word. Get to one's feet.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "on-one-s-way-back",
+  "text": "on one's way back.",
+  "asr": "Next word, on one's way back.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "wish-to-do-sth",
+  "text": "wish to do something.",
+  "asr": "Next word, wish to do something.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6336
+ },
+ {
+  "kind": "w",
+  "key": "lose-one-s-life",
+  "text": "lose one's life.",
+  "asr": "Next word, lose one's life.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "angel",
+  "text": "angel.",
+  "asr": "Next word, angel.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "the-little-prince",
+  "text": "The Little Prince.",
+  "asr": "Next word, the little prince.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "the-three-body-problem",
+  "text": "The Three-Body Problem.",
+  "asr": "Next word, the three-body problem.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "book-report",
+  "text": "book report.",
+  "asr": "Next word, Book Report.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "fairy-tale",
+  "text": "fairy tale.",
+  "asr": "Next word, fairy tale.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "of-all-ages",
+  "text": "of all ages.",
+  "asr": "Next word, of all ages.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "the-earth",
+  "text": "the Earth.",
+  "asr": "Next word, the Earth.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "three-times",
+  "text": "three times.",
+  "asr": "Next word, three times.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "recommend-sth-to-sb",
+  "text": "recommend something to somebody.",
+  "asr": "Next word, recommend something to somebody.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8688
+ },
+ {
+  "kind": "w",
+  "key": "become-one-s-friend",
+  "text": "become one's friend.",
+  "asr": "Next word, become one's friend.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "with-the-heart",
+  "text": "with the heart.",
+  "asr": "Next word, with the heart.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4152
+ },
+ {
+  "kind": "s",
+  "key": "4364b61d",
+  "text": "Passage A · Classical English Novels.",
+  "asr": "Passage a classical English novels",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11424
+ },
+ {
+  "kind": "s",
+  "key": "b0bdb985",
+  "text": "Here are some classical English novels.",
+  "asr": "Here are some classical English novels.",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 11520
+ },
+ {
+  "kind": "s",
+  "key": "d3a13f8f",
+  "text": "Which would you like to read first?",
+  "asr": "Which would you like to read first?",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 9144
+ },
+ {
+  "kind": "s",
+  "key": "4743c270",
+  "text": "A LITTLE PRINCESS Writer: Frances Hodgson Burnett.",
+  "asr": "A Little Princess Writer, Frances Hodgson Burnet.",
+  "wer": 0.143,
+  "dur": 3.01,
+  "bytes": 14376
+ },
+ {
+  "kind": "s",
+  "key": "bce3f8a5",
+  "text": "¥ 18 (online).",
+  "asr": "YEN18 online.",
+  "wer": 0.5,
+  "dur": 1.6,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "11da1d90",
+  "text": "Rich Sara loses all after her father's death and struggles to adapt to poor life, with her tough personality helping her overcome difficulties.",
+  "asr": "Rich Sara loses all after her father's death and struggles to adapt to poor life, with her tough personality helping her overcome difficulties.",
+  "wer": 0.0,
+  "dur": 9.18,
+  "bytes": 42504
+ },
+ {
+  "kind": "s",
+  "key": "19804bf8",
+  "text": "It includes 4 audio tapes for kids.",
+  "asr": "It includes four audio tapes for kids.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 10656
+ },
+ {
+  "kind": "s",
+  "key": "b23b2eb1",
+  "text": "PETER PAN Writer: J.M Barrie.",
+  "asr": "Peter Pan Rider, J.M. Barry.",
+  "wer": 0.333,
+  "dur": 2.22,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "d41920bb",
+  "text": "¥ 15 (in bookstores) ¥ 12 (online).",
+  "asr": "YEN15 in bookstores, YEN12 online.",
+  "wer": 0.4,
+  "dur": 3.09,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "7c384e45",
+  "text": "An imaginative adventure tale about three kids' wonderful trips in Never-Never Land with the ageless boy Peter Pan, with 2 tapes included.",
+  "asr": "An imaginative adventure tale about three kids' wonderful trips in Never Never Land with the ageless boy Peter Pan, with two tapes included.",
+  "wer": 0.0,
+  "dur": 8.94,
+  "bytes": 41712
+ },
+ {
+  "kind": "s",
+  "key": "a9fc4d87",
+  "text": "UNCLE TOM'S CABIN Writer: Harriet Beecher Stowe.",
+  "asr": "Uncle Thomas' cabin rider, Harriet Beecher Stowe.",
+  "wer": 0.286,
+  "dur": 3.17,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "3658527f",
+  "text": "¥ 20 (in bookstores) ¥ 16 (online).",
+  "asr": "Yen 20 in bookstores, 16 online.",
+  "wer": 0.2,
+  "dur": 3.12,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "44e913e2",
+  "text": "A landmark American Civil War novel focusing on conflicts between free and slave states, selling over 300,000 copies in its first year after 1852 release.",
+  "asr": "a landmark American Civil War novel focusing on conflicts between free and slave states, selling over 300,000 copies in its first year after 1852 release.",
+  "wer": 0.0,
+  "dur": 11.92,
+  "bytes": 54504
+ },
+ {
+  "kind": "s",
+  "key": "b29dedfe",
+  "text": "THE SECRET GARDEN Writer: Frances Hodgson Burnett.",
+  "asr": "The Secret Garden writer, Frances Hodgson Burnet.",
+  "wer": 0.143,
+  "dur": 3.15,
+  "bytes": 14688
+ },
+ {
+  "kind": "s",
+  "key": "dfe49999",
+  "text": "¥ 35 (in bookstores) ¥ 30 (online).",
+  "asr": "Yen 35 in bookstores, 30 online.",
+  "wer": 0.167,
+  "dur": 3.1,
+  "bytes": 14808
+ },
+ {
+  "kind": "s",
+  "key": "8329aaf5",
+  "text": "Sick orphan Mary explores her uncle's house bravely and a locked garden, reviving the house and hidden garden via hope, friendship and nature.",
+  "asr": "Sick Orphan Mary explores her uncle's house bravely and a locked garden, reviving the house and hidden garden via hope, friendship, and nature.",
+  "wer": 0.0,
+  "dur": 8.52,
+  "bytes": 39168
+ },
+ {
+  "kind": "s",
+  "key": "ed1ae0b7",
+  "text": "Reading is one of the best habits a person can develop.",
+  "asr": "Reading is one of the best habits a person can develop.",
+  "wer": 0.0,
+  "dur": 3.31,
+  "bytes": 15888
+ },
+ {
+  "kind": "s",
+  "key": "7d346319",
+  "text": "It is like a key that opens the door to a whole new world.",
+  "asr": "It is like a key that opens the door to a whole new world.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 15192
+ },
+ {
+  "kind": "s",
+  "key": "56218789",
+  "text": "For middle school students, reading not only improves their language skills, but also enriches their knowledge and shapes their personality.",
+  "asr": "For middle school students, reading not only improves their language skills, but also enriches their knowledge and shapes their personality.",
+  "wer": 0.0,
+  "dur": 8.22,
+  "bytes": 38064
+ },
+ {
+  "kind": "s",
+  "key": "5a763186",
+  "text": "However, many teenagers spend too much time on phones and computer games, and they hardly have time to read books.",
+  "asr": "However, many teenagers spend too much time on phones and computer games, and they hardly have time to read books.",
+  "wer": 0.0,
+  "dur": 6.69,
+  "bytes": 31464
+ },
+ {
+  "kind": "s",
+  "key": "c9e8d58e",
+  "text": "A recent survey was done among 500 eighth-grade students in our city.",
+  "asr": "A recent survey was done among 508th grade students in our city.",
+  "wer": 0.071,
+  "dur": 4.28,
+  "bytes": 20928
+ },
+ {
+  "kind": "s",
+  "key": "91038065",
+  "text": "The result shows that only 35% of students keep a weekly reading habit.",
+  "asr": "The result shows that only 35% of students keep a weekly reading habit.",
+  "wer": 0.0,
+  "dur": 5.18,
+  "bytes": 24552
+ },
+ {
+  "kind": "s",
+  "key": "89abebfc",
+  "text": "About 40% of students read books only when their teachers ask them to do homework.",
+  "asr": "About 40% of students read books only when their teachers ask them to do homework.",
+  "wer": 0.0,
+  "dur": 5.14,
+  "bytes": 24936
+ },
+ {
+  "kind": "s",
+  "key": "de25f0a0",
+  "text": "The rest of the students almost never read extra books after school.",
+  "asr": "The rest of the students almost never read extra books after school.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 19776
+ },
+ {
+  "kind": "s",
+  "key": "df151c08",
+  "text": "Most students said they had no time for reading because of too much schoolwork.",
+  "asr": "Most students said they had no time for reading because of too much schoolwork.",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 19104
+ },
+ {
+  "kind": "s",
+  "key": "e01b4d5e",
+  "text": "Some others thought reading was boring and playing online games was much more fun.",
+  "asr": "Some others thought reading was boring, and playing online games was much more fun.",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 22728
+ },
+ {
+  "kind": "s",
+  "key": "eb941085",
+  "text": "In fact, reading can help us relax after busy study.",
+  "asr": "In fact, reading can help us relax after busy study.",
+  "wer": 0.0,
+  "dur": 3.46,
+  "bytes": 16824
+ },
+ {
+  "kind": "s",
+  "key": "b655866e",
+  "text": "When you read a storybook, you can forget your stress and troubles for a while.",
+  "asr": "When you read a storybook, you can forget your stress and troubles for a while.",
+  "wer": 0.0,
+  "dur": 3.99,
+  "bytes": 18888
+ },
+ {
+  "kind": "s",
+  "key": "5fa74fa7",
+  "text": "Reading history books lets us know more about the past and learn lessons from history.",
+  "asr": "Reading history books lets us know more about the past and learn lessons from history.",
+  "wer": 0.0,
+  "dur": 4.95,
+  "bytes": 23712
+ },
+ {
+  "kind": "s",
+  "key": "a3815886",
+  "text": "Reading science books opens our eyes to the magic of nature and technology.",
+  "asr": "Reading science books opens our eyes to the magic of nature and technology.",
+  "wer": 0.0,
+  "dur": 4.61,
+  "bytes": 22296
+ },
+ {
+  "kind": "s",
+  "key": "928b60c2",
+  "text": "What's more, reading can improve our writing ability.",
+  "asr": "What's more, reading can improve our writing ability.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 14208
+ },
+ {
+  "kind": "s",
+  "key": "aec823c4",
+  "text": "The more we read, the better we can write articles.",
+  "asr": "The more we read, the better we can write articles.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 13512
+ },
+ {
+  "kind": "s",
+  "key": "049df652",
+  "text": "Parents and teachers should guide teenagers to form good reading habits.",
+  "asr": "Parents and teachers should guide teenagers to form good reading habits.",
+  "wer": 0.0,
+  "dur": 4.16,
+  "bytes": 19392
+ },
+ {
+  "kind": "s",
+  "key": "c9c95bd9",
+  "text": "Schools can set up reading corners and hold reading sharing activities every month.",
+  "asr": "Schools can set up reading corners and hold reading sharing activities every month.",
+  "wer": 0.0,
+  "dur": 4.92,
+  "bytes": 23688
+ },
+ {
+  "kind": "s",
+  "key": "2804f87b",
+  "text": "Parents can set a good example by reading with their children at home every evening.",
+  "asr": "Parents can set a good example by reading with their children at home every evening.",
+  "wer": 0.0,
+  "dur": 4.84,
+  "bytes": 22560
+ },
+ {
+  "kind": "s",
+  "key": "f5b88eea",
+  "text": "Choosing interesting books that students like is also a good way to make them fall in love with reading.",
+  "asr": "Choosing interesting books that students like is also a good way to make them fall in love with reading.",
+  "wer": 0.0,
+  "dur": 5.7,
+  "bytes": 27192
+ },
+ {
+  "kind": "s",
+  "key": "0c2f1996",
+  "text": "Never think reading is a waste of time.",
+  "asr": "Never think reading is a waste of time.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "a4479132",
+  "text": "It is the most valuable investment in our life.",
+  "asr": "It is the most valuable investment in our life.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 14400
+ },
+ {
+  "kind": "s",
+  "key": "cf1c7f86",
+  "text": "Chinese culture is becoming more and more popular in the world.",
+  "asr": "Chinese culture is becoming more and more popular in the world.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 17112
+ },
+ {
+  "kind": "s",
+  "key": "5c3c0876",
+  "text": "Translation plays an important role.",
+  "asr": "Translation plays an important role.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 10944
+ },
+ {
+  "kind": "s",
+  "key": "93e73362",
+  "text": "Here are two Chinese books and one Chinese movie.",
+  "asr": "Here are two Chinese books and one Chinese movie.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "169292ee",
+  "text": "They are all popular in the West.",
+  "asr": "They are all popular in the West.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 8664
+ },
+ {
+  "kind": "s",
+  "key": "7dcca2c0",
+  "text": "The Three-Body Problem.",
+  "asr": "The three-body problem.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 6864
+ },
+ {
+  "kind": "s",
+  "key": "77da79d4",
+  "text": "The Three-Body Problem, as the most well-known work of Chinese science fiction, won the Hugo Award.",
+  "asr": "The three-body problem, as the most well-known work of Chinese science fiction, won the Huga Award.",
+  "wer": 0.056,
+  "dur": 5.93,
+  "bytes": 27240
+ },
+ {
+  "kind": "s",
+  "key": "e1092a93",
+  "text": "Its translator, Ken Liu, helped it become popular.",
+  "asr": "Its translator, Ken Leo, helped it become popular.",
+  "wer": 0.125,
+  "dur": 3.36,
+  "bytes": 15480
+ },
+ {
+  "kind": "s",
+  "key": "275172ca",
+  "text": "Ken Liu can speak both Chinese and English.",
+  "asr": "Ken Liu can speak both Chinese and English.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12696
+ },
+ {
+  "kind": "s",
+  "key": "ef59c43a",
+  "text": "That made him the best person to translate the story.",
+  "asr": "That made him the best person to translate the story.",
+  "wer": 0.0,
+  "dur": 2.71,
+  "bytes": 13248
+ },
+ {
+  "kind": "s",
+  "key": "25072a68",
+  "text": "Ken Liu didn't translate the book word for word.",
+  "asr": "Ken Leo didn't translate the book word for word.",
+  "wer": 0.111,
+  "dur": 2.63,
+  "bytes": 12624
+ },
+ {
+  "kind": "s",
+  "key": "7c82046b",
+  "text": "Instead, he tried to make it easier for English readers to understand.",
+  "asr": "Instead, he tried to make it easier for English readers to understand.",
+  "wer": 0.0,
+  "dur": 3.89,
+  "bytes": 19152
+ },
+ {
+  "kind": "s",
+  "key": "3c6954bc",
+  "text": "Foreign readers like the English version.",
+  "asr": "foreign readers like the English version.",
+  "wer": 0.0,
+  "dur": 2.3,
+  "bytes": 11664
+ },
+ {
+  "kind": "s",
+  "key": "d566f146",
+  "text": "Many English speakers have become fans of Liu Cixin, the writer of the book.",
+  "asr": "Many English speakers have become fans of Lyotse Shin, the writer of the book.",
+  "wer": 0.143,
+  "dur": 4.61,
+  "bytes": 22008
+ },
+ {
+  "kind": "s",
+  "key": "965343e8",
+  "text": "Ne Zha.",
+  "asr": "Naja",
+  "wer": 1.0,
+  "dur": 0.82,
+  "bytes": 3744
+ },
+ {
+  "kind": "s",
+  "key": "946b28ee",
+  "text": "The American translator Jeremiah Willhite translated the film.",
+  "asr": "The American translator, Jeremiah Wilhite, translated the film.",
+  "wer": 0.125,
+  "dur": 4.11,
+  "bytes": 18792
+ },
+ {
+  "kind": "s",
+  "key": "6fa8f4e0",
+  "text": "He learned Chinese while in college and is a big fan of Chinese culture.",
+  "asr": "He learned Chinese while in college and is a big fan of Chinese culture.",
+  "wer": 0.0,
+  "dur": 4.35,
+  "bytes": 20592
+ },
+ {
+  "kind": "s",
+  "key": "ab1342bf",
+  "text": "He has read many classic Chinese books, such as Tao Te Ching.",
+  "asr": "He has read many classic Chinese books, such as Tao Te Ching.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 17616
+ },
+ {
+  "kind": "s",
+  "key": "5465106e",
+  "text": "His work has helped English speakers enjoy the movie.",
+  "asr": "His work has helped English speakers enjoy the movie.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 14520
+ },
+ {
+  "kind": "s",
+  "key": "eb2a53b6",
+  "text": "On the movie review website RottenTomatoes, Ne Zha has a rating of 88 percent.",
+  "asr": "On the movie review website Rot Tomatoes, Naja has a rating of 88%.",
+  "wer": 0.2,
+  "dur": 5.06,
+  "bytes": 24000
+ },
+ {
+  "kind": "s",
+  "key": "f1512d7e",
+  "text": "Legends of the Condor Heroes.",
+  "asr": "Legends of the Condor Heroes.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "55310cc7",
+  "text": "The British translator Anna Holmwood began to learn Chinese at 21.",
+  "asr": "The British translator Anna Homewood began to learn Chinese at 21.",
+  "wer": 0.083,
+  "dur": 4.43,
+  "bytes": 20832
+ },
+ {
+  "kind": "s",
+  "key": "21e671cb",
+  "text": "When she read Jin Yong's work Legends of the Condor Heroes, she loved the stories and characters in the book.",
+  "asr": "When she read Jin Yang's work, Legends of the Condor Heroes, she loved the stories and characters in the book.",
+  "wer": 0.05,
+  "dur": 6.43,
+  "bytes": 30216
+ },
+ {
+  "kind": "s",
+  "key": "020fe776",
+  "text": "She wanted to bring the book to more people.",
+  "asr": "She wanted to bring the book to more people.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 10152
+ },
+ {
+  "kind": "s",
+  "key": "c766d0ff",
+  "text": "Many phrases in the book are hard to translate.",
+  "asr": "Many phrases in the book are hard to translate.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13200
+ },
+ {
+  "kind": "s",
+  "key": "c0bccb11",
+  "text": "But Holmwood made them easy to understand and natural.",
+  "asr": "But Homewood made them easy to understand and natural.",
+  "wer": 0.111,
+  "dur": 3.11,
+  "bytes": 14880
+ },
+ {
+  "kind": "s",
+  "key": "0edfc9d3",
+  "text": "The English book came out in the UK in 2018.",
+  "asr": "The English book came out in the UK in 2018.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14256
+ },
+ {
+  "kind": "s",
+  "key": "dd15784f",
+  "text": "On December 15th, China's Ministry of Industry and Information Technology announced some exciting news.",
+  "asr": "On December 15, China's Ministry of Industry and Information Technology announced some exciting news.",
+  "wer": 0.071,
+  "dur": 6.87,
+  "bytes": 32424
+ },
+ {
+  "kind": "s",
+  "key": "b9df90a9",
+  "text": "Two new car models, developed by Chinese companies and equipped with Level 3 (L3) autonomous driving technology, have been approved for road use.",
+  "asr": "Two new car models, developed by Chinese companies and equipped with Level 3 L3 autonomous driving technology, have been approved for road use.",
+  "wer": 0.0,
+  "dur": 9.6,
+  "bytes": 44928
+ },
+ {
+  "kind": "s",
+  "key": "d55b241a",
+  "text": "This is a key step for China's smart car industry.",
+  "asr": "This is a key step for China's smart car industry.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 13704
+ },
+ {
+  "kind": "s",
+  "key": "eade3a3b",
+  "text": "It pushes the country closer to the era of practical self-driving travel.",
+  "asr": "It pushes the country closer to the era of practical self-driving travel.",
+  "wer": 0.0,
+  "dur": 4.51,
+  "bytes": 21024
+ },
+ {
+  "kind": "s",
+  "key": "b185ceb2",
+  "text": "What is L3 autonomous driving?",
+  "asr": "What is L3 autonomous driving?",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "3b9447d1",
+  "text": "It is also called \"conditional automation\".",
+  "asr": "It is also called conditional automation.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12744
+ },
+ {
+  "kind": "s",
+  "key": "516c0b17",
+  "text": "This means the car can complete most driving tasks in specific situations.",
+  "asr": "This means the car can complete most driving tasks in specific situations.",
+  "wer": 0.0,
+  "dur": 4.7,
+  "bytes": 22728
+ },
+ {
+  "kind": "s",
+  "key": "cc87967c",
+  "text": "On highways or fast city roads, the car can drive by itself.",
+  "asr": "On highways or fast city roads, the car can drive by itself.",
+  "wer": 0.0,
+  "dur": 3.84,
+  "bytes": 18000
+ },
+ {
+  "kind": "s",
+  "key": "a2b12e9e",
+  "text": "It can handle steering, speeding up, slowing down, and even avoiding small obstacles.",
+  "asr": "It can handle steering, speeding up, slowing down, and even avoiding small obstacles.",
+  "wer": 0.0,
+  "dur": 5.08,
+  "bytes": 23376
+ },
+ {
+  "kind": "s",
+  "key": "f4fee402",
+  "text": "The driver does not need to watch the road all the time.",
+  "asr": "The driver does not need to watch the road all the time.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 14856
+ },
+ {
+  "kind": "s",
+  "key": "d0788aa0",
+  "text": "However, he or she must stay ready to take over.",
+  "asr": "However, he or she must stay ready to take over.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13536
+ },
+ {
+  "kind": "s",
+  "key": "bfe33b8b",
+  "text": "For example, if an animal suddenly crosses the road, the car will warn the driver.",
+  "asr": "For example, if an animal suddenly crosses the road, the car will warn the driver.",
+  "wer": 0.0,
+  "dur": 5.02,
+  "bytes": 22848
+ },
+ {
+  "kind": "s",
+  "key": "665e502b",
+  "text": "The driver then has 10 seconds to take back control.",
+  "asr": "The driver then has 10 seconds to take back control.",
+  "wer": 0.0,
+  "dur": 3.26,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "a64c74f2",
+  "text": "This approval is a significant milestone for the commercial use of autonomous driving technology in China.",
+  "asr": "This approval is a significant milestone for the commercial use of autonomous driving technology in China.",
+  "wer": 0.0,
+  "dur": 6.7,
+  "bytes": 31176
+ },
+ {
+  "kind": "s",
+  "key": "b7a1d5d6",
+  "text": "Before this, most smart cars on the market had Level 2 (L2) driving assistance systems.",
+  "asr": "Before this, most smart cars on the market had level 2, L2, driving assistance systems.",
+  "wer": 0.0,
+  "dur": 5.77,
+  "bytes": 26016
+ },
+ {
+  "kind": "s",
+  "key": "3d3d5533",
+  "text": "These systems could only provide basic help.",
+  "asr": "These systems could only provide basic help.",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "56cb02ed",
+  "text": "For instance, they can warn the driver if the car drifts out of its lane, or automatically brake to avoid collisions.",
+  "asr": "For instance, they can warn the driver if the car drifts out of its lane or automatically brake to avoid collisions.",
+  "wer": 0.0,
+  "dur": 6.96,
+  "bytes": 32160
+ },
+ {
+  "kind": "s",
+  "key": "6f954c11",
+  "text": "But the driver still needed to control the car at all times.",
+  "asr": "But the driver still needed to control the car at all times.",
+  "wer": 0.0,
+  "dur": 3.32,
+  "bytes": 16080
+ },
+ {
+  "kind": "s",
+  "key": "8130e049",
+  "text": "Now, L3 cars can take full control in specific areas.",
+  "asr": "Now, L3 cars can take full control in specific areas.",
+  "wer": 0.0,
+  "dur": 3.88,
+  "bytes": 18624
+ },
+ {
+  "kind": "s",
+  "key": "e4fa2a92",
+  "text": "This means China has officially entered the stage of \"conditional self-driving\" commercial trials.",
+  "asr": "This means China has officially entered the stage of conditional self-driving, commercial trials.",
+  "wer": 0.0,
+  "dur": 5.71,
+  "bytes": 26952
+ },
+ {
+  "kind": "s",
+  "key": "7debca5a",
+  "text": "It also shows that China's smart car technology is now among the world's leading levels.",
+  "asr": "It also shows that China's smart car technology is now among the world's leading levels.",
+  "wer": 0.0,
+  "dur": 5.51,
+  "bytes": 25104
+ },
+ {
+  "kind": "s",
+  "key": "4538990f",
+  "text": "Experts say L3 technology can make driving safer, since most car accidents are caused by human mistakes.",
+  "asr": "Experts say L3 technology can make driving safer, since most car accidents are caused by human mistakes.",
+  "wer": 0.0,
+  "dur": 7.04,
+  "bytes": 32928
+ },
+ {
+  "kind": "s",
+  "key": "f5c4d57a",
+  "text": "But we should remember that L3 is not \"full self-driving\".",
+  "asr": "But we should remember that L3 is not full self-driving.",
+  "wer": 0.0,
+  "dur": 3.52,
+  "bytes": 16992
+ },
+ {
+  "kind": "s",
+  "key": "a6c1c606",
+  "text": "The driver must always be ready to take control!",
+  "asr": "The driver must always be ready to take control.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13320
+ },
+ {
+  "kind": "s",
+  "key": "9f6ae028",
+  "text": "As the technology improves, self-driving cars may one day make our trips more convenient and safe, changing the way people travel in the future.",
+  "asr": "As the technology improves, self-driving cars may one day make our trips more convenient and safe, changing the way people travel in the future.",
+  "wer": 0.0,
+  "dur": 8.73,
+  "bytes": 41400
+ },
+ {
+  "kind": "s",
+  "key": "3884360c",
+  "text": "Reading is a lifelong journey.",
+  "asr": "Reading is a lifelong journey.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8856
+ },
+ {
+  "kind": "s",
+  "key": "f23ec72d",
+  "text": "Put yourself into a world of books and get lost in another world, but where do you start?",
+  "asr": "Put yourself into a world of books and get lost in another world, but where do you start?",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 22968
+ },
+ {
+  "kind": "s",
+  "key": "6c96f46e",
+  "text": "Here are some tips to pick a great book.",
+  "asr": "Here are some tips to pick a great book.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9576
+ },
+ {
+  "kind": "s",
+  "key": "2fcc826d",
+  "text": "Ask a librarian for help.",
+  "asr": "Ask a librarian for help.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "3d706d04",
+  "text": "The best people to answer your questions are librarians!",
+  "asr": "The best people to answer your questions are librarians.",
+  "wer": 0.0,
+  "dur": 3.14,
+  "bytes": 15384
+ },
+ {
+  "kind": "s",
+  "key": "b2ecb6d0",
+  "text": "They are cool book brains who know the books well.",
+  "asr": "They are cool book brains who know the books well.",
+  "wer": 0.0,
+  "dur": 2.46,
+  "bytes": 11832
+ },
+ {
+  "kind": "s",
+  "key": "3fbb82d7",
+  "text": "If you tell a librarian what you have read before and what you liked or disliked about it, they will suggest some possible books for you to try.",
+  "asr": "If you tell a librarian what you have read before and what you liked or disliked about it, they will suggest some possible books for you to try.",
+  "wer": 0.0,
+  "dur": 7.89,
+  "bytes": 37008
+ },
+ {
+  "kind": "s",
+  "key": "9f658406",
+  "text": "Make a change.",
+  "asr": "Make a change.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5160
+ },
+ {
+  "kind": "s",
+  "key": "4624c5a2",
+  "text": "Step out of your usual reading style.",
+  "asr": "Step out of your usual reading style.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 10248
+ },
+ {
+  "kind": "s",
+  "key": "bd0ca432",
+  "text": "You may get used to reading history books or you just take an interest in science fiction.",
+  "asr": "You may get used to reading history books, or you just take an interest in science fiction.",
+  "wer": 0.0,
+  "dur": 4.75,
+  "bytes": 23232
+ },
+ {
+  "kind": "s",
+  "key": "52d605fd",
+  "text": "What about the books about culture?",
+  "asr": "What about the books about culture?",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8496
+ },
+ {
+  "kind": "s",
+  "key": "4f315b2a",
+  "text": "You'll never know until you try.",
+  "asr": "You'll never know until you try.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "0c0dbe0f",
+  "text": "Give a new style a chance and you may enter a whole new world of reading.",
+  "asr": "Give a new style a chance, and you may enter a whole new world of reading.",
+  "wer": 0.0,
+  "dur": 3.76,
+  "bytes": 18144
+ },
+ {
+  "kind": "s",
+  "key": "0d97b356",
+  "text": "Read reviews.",
+  "asr": "Red Reviews",
+  "wer": 0.5,
+  "dur": 1.1,
+  "bytes": 5616
+ },
+ {
+  "kind": "s",
+  "key": "7d95990c",
+  "text": "Book reviews can help you decide if a book is for you.",
+  "asr": "Book reviews can help you decide if a book is for you.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14568
+ },
+ {
+  "kind": "s",
+  "key": "acd34cac",
+  "text": "There are usually short reviews on the covers of books.",
+  "asr": "There are usually short reviews on the covers of books.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "d9960c2d",
+  "text": "You can also read reviews online.",
+  "asr": "You can also read reviews online.",
+  "wer": 0.0,
+  "dur": 2.04,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "5e241a64",
+  "text": "Some websites provide book advice from writers, parents and teachers.",
+  "asr": "Some websites provide book advice from writers, parents, and teachers.",
+  "wer": 0.0,
+  "dur": 4.16,
+  "bytes": 19680
+ },
+ {
+  "kind": "s",
+  "key": "1625d5dc",
+  "text": "Some people's ideas about the books are very interesting.",
+  "asr": "Some people's ideas about the books are very interesting.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 15648
+ },
+ {
+  "kind": "s",
+  "key": "811be20e",
+  "text": "Their ideas may help you get the right pick.",
+  "asr": "Their ideas may help you get the right pick.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 10920
+ },
+ {
+  "kind": "s",
+  "key": "86c05f7b",
+  "text": "Challenge yourself.",
+  "asr": "Challenge yourself.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6144
+ },
+ {
+  "kind": "s",
+  "key": "d3e2f935",
+  "text": "Reading something comfortable might be your first choice.",
+  "asr": "reading something comfortable might be your first choice.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 14136
+ },
+ {
+  "kind": "s",
+  "key": "12a4cdb4",
+  "text": "But why not challenge yourself to read something more difficult?",
+  "asr": "But why not challenge yourself to read something more difficult?",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 15408
+ },
+ {
+  "kind": "s",
+  "key": "b0306941",
+  "text": "It is a good way of pushing yourself to improve your reading skills.",
+  "asr": "It is a good way of pushing yourself to improve your reading skills.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "83d67cfc",
+  "text": "Mike: Hello, Tom!",
+  "asr": "Mike, hello, Tom.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "8c2879c0",
+  "text": "Tom: Mike! I haven't seen you for a long time. Where have you been?",
+  "asr": "Tom, Mike, I haven't seen you for a long time. Where have you been?",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 16152
+ },
+ {
+  "kind": "s",
+  "key": "7c3dde21",
+  "text": "Mike: I've been to the countryside.",
+  "asr": "Mike, I've been to the countryside.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "9c1be533",
+  "text": "Tom: How long have you been there?",
+  "asr": "Tom, how long have you been there?",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9120
+ },
+ {
+  "kind": "s",
+  "key": "1acd2f15",
+  "text": "Mike: For a week.",
+  "asr": "Mike for a week.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 5736
+ },
+ {
+  "kind": "s",
+  "key": "960a65cb",
+  "text": "Tom: For what?",
+  "asr": "Tom, for what?",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6072
+ },
+ {
+  "kind": "s",
+  "key": "db8ea73e",
+  "text": "Mike: For the \"hand-in-hand\" activity. We gave some money and school things to the children there to help them go to school.",
+  "asr": "Mike, for the hand-in-hand activity. We gave some money and school things to the children there to help them go to school.",
+  "wer": 0.0,
+  "dur": 7.26,
+  "bytes": 32592
+ },
+ {
+  "kind": "s",
+  "key": "945aaab1",
+  "text": "Tom: Good job! What else did you do?",
+  "asr": "Tom, good job. What else did you do?",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10104
+ },
+ {
+  "kind": "s",
+  "key": "55fb0cf1",
+  "text": "Mike: We lived together with the children in their homes and made friends with them.",
+  "asr": "Mike, we lived together with the children in their homes and made friends with them.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 21240
+ },
+ {
+  "kind": "s",
+  "key": "277b65a9",
+  "text": "Tom: Great! What do you think of their life and study?",
+  "asr": "Tom, great. What do you think of their life and study?",
+  "wer": 0.0,
+  "dur": 3.11,
+  "bytes": 14160
+ },
+ {
+  "kind": "s",
+  "key": "8151cf47",
+  "text": "Mike: Though they live a hard life, they study very hard. By the way, what's going on in your school?",
+  "asr": "Mike, though they live a hard life, they study very hard. By the way, what's going on in your school?",
+  "wer": 0.0,
+  "dur": 5.33,
+  "bytes": 25104
+ },
+ {
+  "kind": "s",
+  "key": "8efb74a7",
+  "text": "Tom: We just had our mid-term exams in our school, and I have passed it.",
+  "asr": "Tom, we just had our midterm exams in our school, and I have passed it.",
+  "wer": 0.125,
+  "dur": 4.09,
+  "bytes": 19032
+ },
+ {
+  "kind": "s",
+  "key": "0b04aa2f",
+  "text": "Mike: Congratulations!",
+  "asr": "Mike, congratulations.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "ffa2185e",
+  "text": "Tom: Thank you.",
+  "asr": "Tom, thank you.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 5640
+ },
+ {
+  "kind": "s",
+  "key": "b422f299",
+  "text": "Last year, my English teacher asked us to read the classic novel Robinson Crusoe.",
+  "asr": "Last year, my English teacher asked us to read the classic novel Robinson Crusoe.",
+  "wer": 0.0,
+  "dur": 4.8,
+  "bytes": 22560
+ },
+ {
+  "kind": "s",
+  "key": "33a34d84",
+  "text": "At first, I thought it was just a common story for kids, and I had little interest in it.",
+  "asr": "At first, I thought it was just a common story for kids, and I had little interest in it.",
+  "wer": 0.0,
+  "dur": 4.91,
+  "bytes": 23448
+ },
+ {
+  "kind": "s",
+  "key": "a8660a1c",
+  "text": "I always loved short stories and funny videos, so a long novel seemed boring and tiring.",
+  "asr": "I always loved short stories and funny videos, so a long novel seemed boring and tiring.",
+  "wer": 0.0,
+  "dur": 5.56,
+  "bytes": 26616
+ },
+ {
+  "kind": "s",
+  "key": "63612fca",
+  "text": "But my teacher smiled and said, \"This book will change your mind.",
+  "asr": "But my teacher smiled and said, this book will change your mind.",
+  "wer": 0.0,
+  "dur": 3.61,
+  "bytes": 17232
+ },
+ {
+  "kind": "s",
+  "key": "17cb0817",
+  "text": "It's not just a story, but a lesson about life and courage.\"",
+  "asr": "It's not just a story, but a lesson about life and courage.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16368
+ },
+ {
+  "kind": "s",
+  "key": "39babb1b",
+  "text": "I decided to follow her advice and gave the book a try.",
+  "asr": "I decided to follow her advice and gave the book a try.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 15792
+ },
+ {
+  "kind": "s",
+  "key": "fcb72c53",
+  "text": "On the first night, I planned to read only ten pages, but I was so attracted that I couldn't put it down.",
+  "asr": "On the first night, I planned to read only ten pages, but I was so attracted that I couldn't put it down.",
+  "wer": 0.0,
+  "dur": 6.07,
+  "bytes": 28200
+ },
+ {
+  "kind": "s",
+  "key": "fd5f0221",
+  "text": "The writer told the story of Robinson Crusoe, a young man who loved adventures and wanted to see the most beautiful places in the world.",
+  "asr": "The writer told the story of Robinson Crusoe, a young man who loved adventures and wanted to see the most beautiful places in the world.",
+  "wer": 0.0,
+  "dur": 8.18,
+  "bytes": 38184
+ },
+ {
+  "kind": "s",
+  "key": "8bdf03d3",
+  "text": "He left his comfortable home and went to sea with a big dream.",
+  "asr": "He left his comfortable home and went to sea with a big dream.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 16152
+ },
+ {
+  "kind": "s",
+  "key": "1b50f6b9",
+  "text": "Unluckily, a strong storm destroyed his ship, and all the other sailors died.",
+  "asr": "Unluckily, a strong storm destroyed his ship, and all the other sailors died.",
+  "wer": 0.0,
+  "dur": 4.53,
+  "bytes": 21648
+ },
+ {
+  "kind": "s",
+  "key": "2f85fd07",
+  "text": "He was the only person alive and was washed up on a small, lonely island with no houses, no people, and not much food.",
+  "asr": "He was the only person alive and was washed up on a small, lonely island with no houses, no people, and not much food.",
+  "wer": 0.0,
+  "dur": 7.8,
+  "bytes": 36288
+ },
+ {
+  "kind": "s",
+  "key": "71e185bb",
+  "text": "Life on the island was more difficult than he could imagine.",
+  "asr": "Life on the island was more difficult than he could imagine.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "bf0f5c4d",
+  "text": "He had to face hunger, illness, bad weather, and even wild animals.",
+  "asr": "He had to face hunger, illness, bad weather, and even wild animals.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "e8fc8069",
+  "text": "But he never lost hope.",
+  "asr": "But he never lost hope.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7200
+ },
+ {
+  "kind": "s",
+  "key": "fb4b8480",
+  "text": "Every morning, he got up early to look for food.",
+  "asr": "Every morning, he got up early to look for food.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "efcbd28c",
+  "text": "He learned to grow corn, make tools and build a strong house to protect himself from danger.",
+  "asr": "He learned to grow corn, make tools, and build a strong house to protect himself from danger.",
+  "wer": 0.0,
+  "dur": 5.55,
+  "bytes": 25440
+ },
+ {
+  "kind": "s",
+  "key": "571beb1b",
+  "text": "He wrote diaries every day to drive away from loneliness and record his hard life.",
+  "asr": "He wrote diaries every day to drive away from loneliness and record his hard life.",
+  "wer": 0.0,
+  "dur": 4.88,
+  "bytes": 23832
+ },
+ {
+  "kind": "s",
+  "key": "d1f8939e",
+  "text": "What touched me most was his strong mind.",
+  "asr": "What touched me most was his strong mind.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "bc6ab001",
+  "text": "He worked harder than anyone else to improve his life.",
+  "asr": "He worked harder than anyone else to improve his life.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 14760
+ },
+ {
+  "kind": "s",
+  "key": "56aea0d1",
+  "text": "He never gave up even in the most dangerous situation.",
+  "asr": "He never gave up even in the most dangerous situation.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 15264
+ },
+ {
+  "kind": "s",
+  "key": "474b03f2",
+  "text": "Several years later, he saved a man from some bad men and called him Friday.",
+  "asr": "Several years later, he saved a man from some bad men and called him Friday.",
+  "wer": 0.0,
+  "dur": 4.56,
+  "bytes": 21504
+ },
+ {
+  "kind": "s",
+  "key": "1e09c7d7",
+  "text": "They became close friends and helped each other.",
+  "asr": "They became close friends and helped each other.",
+  "wer": 0.0,
+  "dur": 2.59,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "d7893f4d",
+  "text": "Finally, a passing ship saved them and took them back home.",
+  "asr": "Finally, a passing ship saved them and took them back home.",
+  "wer": 0.0,
+  "dur": 3.28,
+  "bytes": 15216
+ },
+ {
+  "kind": "s",
+  "key": "e8fb436f",
+  "text": "This book has become one of my favorite books in my life.",
+  "asr": "This book has become one of my favorite books in my life.",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "f88e5d6b",
+  "text": "It tells us that life is full of difficulties, but we must be brave enough to face them.",
+  "asr": "It tells us that life is full of difficulties, but we must be brave enough to face them.",
+  "wer": 0.0,
+  "dur": 5.08,
+  "bytes": 24528
+ },
+ {
+  "kind": "s",
+  "key": "9b7a3b24",
+  "text": "I will keep this lesson deep in my heart.",
+  "asr": "I will keep this lesson deep in my heart.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "60a0a184",
+  "text": "I hope more teenagers can develop good reading habits and enjoy the fun of great books.",
+  "asr": "I hope more teenagers can develop good reading habits and enjoy the fun of great books.",
+  "wer": 0.0,
+  "dur": 5.15,
+  "bytes": 23976
+ },
+ {
+  "kind": "s",
+  "key": "69366b85",
+  "text": "Thanks to this book, I will keep trying to become the best version of myself.",
+  "asr": "Thanks to this book, I will keep trying to become the best version of myself.",
+  "wer": 0.0,
+  "dur": 4.21,
+  "bytes": 20040
+ },
+ {
+  "kind": "s",
+  "key": "e5e482db",
+  "text": "The Happy Prince is the main character from Oscar Wilde's famous story The Happy Prince.",
+  "asr": "The Happy Prince is the main character from Oscar Wilde's famous story, The Happy Prince.",
+  "wer": 0.0,
+  "dur": 5.46,
+  "bytes": 25152
+ },
+ {
+  "kind": "s",
+  "key": "d52ebf67",
+  "text": "Here is an introduction of him.",
+  "asr": "Here is an introduction of him.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9288
+ },
+ {
+  "kind": "s",
+  "key": "51d27bbf",
+  "text": "The prince was not a real prince.",
+  "asr": "The prince was not a real prince.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "23a55278",
+  "text": "In fact, he was a statue.",
+  "asr": "In fact, he was a statue.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8160
+ },
+ {
+  "kind": "s",
+  "key": "76a5b7af",
+  "text": "People covered his body with gold and expensive stones years ago.",
+  "asr": "People covered his body with gold and expensive stones years ago.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 19392
+ },
+ {
+  "kind": "s",
+  "key": "e654b5dd",
+  "text": "Since then, he has stood in a small town.",
+  "asr": "Since then, he has stood in a small town.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10800
+ },
+ {
+  "kind": "s",
+  "key": "8e99dd7f",
+  "text": "People called him the Happy Prince because there was a smile on his face.",
+  "asr": "People called him the Happy Prince because there was a smile on his face.",
+  "wer": 0.0,
+  "dur": 3.87,
+  "bytes": 18312
+ },
+ {
+  "kind": "s",
+  "key": "de7e5ba5",
+  "text": "However, gradually, the prince could not smile any more.",
+  "asr": "However, gradually, the prince could not smile anymore.",
+  "wer": 0.222,
+  "dur": 3.15,
+  "bytes": 14448
+ },
+ {
+  "kind": "s",
+  "key": "37b59786",
+  "text": "Most people in the town were so poor and day by day they couldn't even feed themselves at all.",
+  "asr": "Most people in the town were so poor and day by day, they couldn't even feed themselves at all.",
+  "wer": 0.0,
+  "dur": 5.26,
+  "bytes": 24600
+ },
+ {
+  "kind": "s",
+  "key": "0e0091b5",
+  "text": "The prince was very sad and decided to help them.",
+  "asr": "The prince was very sad and decided to help them.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 14856
+ },
+ {
+  "kind": "s",
+  "key": "84abb2cc",
+  "text": "The prince wanted to get to his feet, but he couldn't.",
+  "asr": "The prince wanted to get to his feet, but he couldn't.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "ff78f562",
+  "text": "A little bird helped him give away his gold to the poor.",
+  "asr": "A little bird helped him give away his gold to the poor.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14376
+ },
+ {
+  "kind": "s",
+  "key": "6501e0ec",
+  "text": "The bird was on his way back to his home when the prince stopped him and stated the situation to him.",
+  "asr": "The bird was on his way back to his home when the prince stopped him and stated the situation to him.",
+  "wer": 0.0,
+  "dur": 5.65,
+  "bytes": 26280
+ },
+ {
+  "kind": "s",
+  "key": "5213099c",
+  "text": "The bird chose to stay, as the prince was so kind.",
+  "asr": "The bird chose to stay, as the prince was so kind.",
+  "wer": 0.0,
+  "dur": 2.96,
+  "bytes": 13680
+ },
+ {
+  "kind": "s",
+  "key": "060db18b",
+  "text": "He still wished to go home but now it was too late.",
+  "asr": "He still wished to go home, but now it was too late.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "b1f5e67d",
+  "text": "The cold weather killed him.",
+  "asr": "The cold weather killed him.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "d14ab9bc",
+  "text": "The bird lost its life while helping poor people.",
+  "asr": "The bird lost its life while helping poor people.",
+  "wer": 0.0,
+  "dur": 2.71,
+  "bytes": 12456
+ },
+ {
+  "kind": "s",
+  "key": "3d9c8b84",
+  "text": "Its death broke the prince's heart into two halves and he doubted his own life.",
+  "asr": "Its death broke the prince's heart into two halves, and he doubted his own life.",
+  "wer": 0.0,
+  "dur": 4.4,
+  "bytes": 20496
+ },
+ {
+  "kind": "s",
+  "key": "7de24d2c",
+  "text": "However, when spring came, an angel visited the town and chose them as the two most valuable things on earth.",
+  "asr": "However, when spring came, an angel visited the town and chose them as the two most valuable things on Earth.",
+  "wer": 0.0,
+  "dur": 6.71,
+  "bytes": 31272
+ },
+ {
+  "kind": "s",
+  "key": "278c0d60",
+  "text": "At last, they could live in a garden of gold for long.",
+  "asr": "At last, they could live in a garden of gold for long.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 13872
+ },
+ {
+  "kind": "s",
+  "key": "75060204",
+  "text": "A Book Report on The Little Prince.",
+  "asr": "A book report on The Little Prince.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8448
+ },
+ {
+  "kind": "s",
+  "key": "a3e03bad",
+  "text": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
+  "asr": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
+  "wer": 0.0,
+  "dur": 6.59,
+  "bytes": 29856
+ },
+ {
+  "kind": "s",
+  "key": "4cc7a99d",
+  "text": "It is popular with readers of all ages.",
+  "asr": "It is popular with readers of all ages.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "8e5fdf03",
+  "text": "The story is about a little prince who leaves his tiny planet and his rose to visit other planets.",
+  "asr": "The story is about a little prince who leaves his tiny planet and his rose to visit other planets.",
+  "wer": 0.0,
+  "dur": 6.0,
+  "bytes": 27888
+ },
+ {
+  "kind": "s",
+  "key": "4066fd52",
+  "text": "On the Earth, a wise fox becomes his friend and teaches him that the most important things can only be seen with the heart.",
+  "asr": "On the earth, a wise fox becomes his friend, and teaches him that the most important things can only be seen with the heart.",
+  "wer": 0.0,
+  "dur": 7.0,
+  "bytes": 32088
+ },
+ {
+  "kind": "s",
+  "key": "5332cfdb",
+  "text": "This book has touched me deeply.",
+  "asr": "This book has touched me deeply.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "0ff489a0",
+  "text": "It reminds me to care about the people around me.",
+  "asr": "It reminds me to care about the people around me.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "ac6ac0f0",
+  "text": "I have read it three times, and I find something new every time.",
+  "asr": "I have read it three times, and I find something new every time.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 16752
+ },
+ {
+  "kind": "s",
+  "key": "ec405d27",
+  "text": "It is easy to read but full of wisdom, so I strongly recommend it to everyone in our club!",
+  "asr": "It is easy to read, but full of wisdom, so I strongly recommend it to everyone in our club.",
+  "wer": 0.0,
+  "dur": 5.4,
+  "bytes": 25416
+ }
+]
