@@ -1,0 +1,342 @@
+# 泉城题库 · 英语发音生成说明（从头到尾）
+
+网站上所有自制的英语发音（单词发音、例句朗读、整篇连读）都由本目录的脚本生成。
+本文写给以后接手的人或其他 AI：**照着本文一步一步做，就能生成和网站上同一个声音、同样格式的音频；
+在符合第 2 节要求的机器上，生成结果和原版逐字节完全相同（一个比特都不差）。**
+
+> 一句话：开源朗读模型 **Kokoro-82M**（固定版本 `f3ff357…`），音色 **af_heart**（美式英语女声），
+> 语速 **0.95**，每段音频用**固定随机种子**、**固定 2 个线程**、**CPU 指令集限定 AVX2** 生成，
+> 输出 **24 kHz 单声道 MP3（LAME VBR 质量 8）**；生成后用 **Whisper** 语音识别逐词校对。
+> 生成任何要上网站的音频之前，必须先跑 `selftest.py` 并看到 `SELFTEST PASSED`。
+
+---
+
+## 目录
+
+1. [这套发音是怎么来的（参数总表）](#1-这套发音是怎么来的参数总表)
+2. [需要什么样的机器](#2-需要什么样的机器)
+3. [从零安装（逐条命令）](#3-从零安装逐条命令)
+4. [自检：确认能生成一模一样的音频](#4-自检确认能生成一模一样的音频)
+5. [给一套试卷生成发音并校对](#5-给一套试卷生成发音并校对)
+6. [为什么能做到逐字节相同（原理和实验）](#6-为什么能做到逐字节相同原理和实验)
+7. [自检没通过怎么办](#7-自检没通过怎么办)
+8. [批量生成](#8-批量生成)
+9. [文件命名规则，以及网站怎样找到音频](#9-文件命名规则以及网站怎样找到音频)
+10. [上线到网站](#10-上线到网站)
+11. [文字是怎样变成朗读内容的（全部处理规则）](#11-文字是怎样变成朗读内容的全部处理规则)
+12. [铁律与已有音频的说明](#12-铁律与已有音频的说明)
+13. [本目录文件清单](#13-本目录文件清单)
+
+---
+
+## 1. 这套发音是怎么来的（参数总表）
+
+| 项目 | 取值 | 在哪里定的 |
+|---|---|---|
+| 朗读模型 | Kokoro-82M（开源，Hugging Face：`hexgrad/Kokoro-82M`） | `gen_audio.py` 的 `MODEL_REPO` |
+| 模型版本 | Hugging Face 提交号 `f3ff3571791e39611d31c381e3a41a3af07b4987` | `MODEL_REVISION` |
+| 模型文件 | `kokoro-v1_0.pth`（327,212,226 字节）、`config.json`（2,351 字节） | `MODEL_FILES`（带 sha256，见下） |
+| 音色 | `af_heart`（美式英语女声），文件 `voices/af_heart.pt`（523,425 字节） | `VOICE` |
+| 口音 | 美式英语（Kokoro 的 `lang_code="a"`） | `KPipeline(lang_code="a")` |
+| 语速 | 单词 0.95，句子 0.95 | `SPEED_WORD`、`SPEED_SENT` |
+| 采样率 / 声道 | 24,000 Hz，单声道 | `SR` |
+| 编码 | MP3，ffmpeg 调用 LAME 3.100，VBR `-q:a 8`，不写任何标签信息 | `encode_mp3()` |
+| 随机种子 | 每段音频一个固定种子 = FNV-1a 32 位哈希（`"w:"`/`"s:"` + 文件名键） | `clip_seed()` |
+| 线程数 | 固定 2 个 | `THREADS = 2` |
+| CPU 指令集 | 限定 AVX2（`ATEN_CPU_CAPABILITY=avx2`、`MKL_CBWR=AVX2,STRICT`、`ONEDNN_MAX_CPU_ISA=AVX2`） | `gen_audio.py` 开头 |
+| 注音 | misaki 0.9.4（Kokoro 自带的英语注音）+ spaCy `en_core_web_sm` 3.7.1；查不到的词用 espeak-ng 兜底 | `requirements.lock.txt` |
+| 中文人名 | 按英语母语者读拼音的方式注音（`pinyin.py`） | 第 11 节 |
+| 校对模型 | faster-whisper `small.en`（`Systran/faster-whisper-small.en`，提交号 `d1d751a5f8271d482d14ca55d9e2deeebbae577f`） | `verify.py` |
+
+模型文件的 sha256（脚本每次运行都会核对，不一致就直接停止）：
+
+```
+5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f  config.json
+496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4  kokoro-v1_0.pth
+0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff  voices/af_heart.pt
+```
+
+模型不放在仓库里（主文件 327 MB，超过 GitHub 单文件 100 MB 的上限）。脚本第一次运行时会按上面的
+**固定提交号**从 Hugging Face 自动下载，并逐字节核对 sha256。所以即使模型作者以后更新了仓库，
+这里下载到的也永远是同一份文件。不需要显卡，不需要任何账号或密钥，免费。
+
+## 2. 需要什么样的机器
+
+要**逐字节相同**，下面每一条都要满足（参考机器的实际情况写在括号里）：
+
+| 要求 | 说明 |
+|---|---|
+| CPU 架构 x86-64，支持 AVX2 | 2013 年以后的大多数 Intel、2015 年以后的大多数 AMD 处理器都支持。Linux 上 `grep -o avx2 /proc/cpuinfo` 有输出即可。（参考机：Intel Xeon 2.30 GHz，4 核） |
+| 操作系统 Ubuntu 24.04 | 为了拿到同一版本的 ffmpeg。（参考机：Ubuntu 24.04.5 LTS） |
+| ffmpeg `7:6.1.1-3ubuntu5`，libmp3lame `3.100` | Ubuntu 24.04 自带的版本，`apt-get install ffmpeg` 即可；`ffmpeg -version` 第一行应是 `ffmpeg version 6.1.1-3ubuntu5` |
+| Python 3.12.x | 参考机 3.12.3 |
+| Node.js | 只用来读取试卷文件，版本不影响结果（参考机 v22） |
+| 磁盘 | 约 2 GB（Python 依赖约 1.6 GB，模型约 330 MB） |
+
+不满足时，例如**苹果 M 系列芯片、ARM 服务器**，算出来的数字很可能有极小差别（听不出来，但字节不同；未实测），
+自检会不通过。这种情况请换一台 x86-64 的 Linux 机器或云服务器来生成。
+
+## 3. 从零安装（逐条命令）
+
+以下命令都在**仓库根目录**执行。
+
+**第 1 步：装系统工具**
+
+```bash
+sudo apt-get update && sudo apt-get install -y ffmpeg nodejs curl
+```
+
+**第 2 步：装 uv（Python 包管理工具，参考环境用的是 uv 0.11.32）**
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+**第 3 步：建独立的 Python 环境**（放在 `tools/tts/.venv`，已被 `.gitignore` 忽略，不会提交）
+
+```bash
+uv venv --python 3.12 tools/tts/.venv
+```
+
+**第 4 步：按锁定清单原样安装全部依赖**（100 个包，每个都锁定到具体版本）
+
+```bash
+uv pip install --python tools/tts/.venv/bin/python --no-deps --index-strategy unsafe-best-match -r tools/tts/requirements.lock.txt
+```
+
+- `--no-deps`：只装清单上的包，一个不多一个不少。不加的话 uv 会多装 `spacy-curated-transformers`，
+  它和这里的 torch 不兼容。
+- `--index-strategy unsafe-best-match`：torch 要从 PyTorch 官方的 CPU 版源下载（清单第一行已写好地址），
+  其余包从 PyPI 下载，这个参数让 uv 同时使用两个源。
+- spaCy 英语模型 `en_core_web_sm 3.7.1` 从 GitHub 官方发布页下载，清单里带了 sha256 校验。
+
+**第 5 步：自检**（第一次运行会自动下载约 330 MB 的模型）
+
+```bash
+tools/tts/.venv/bin/python tools/tts/selftest.py
+```
+
+看到 `SELFTEST PASSED` 才算装好。第 3～5 步已在 2026-12-20 实测：全新建的环境、重新下载的模型，自检逐字节通过。
+
+## 4. 自检：确认能生成一模一样的音频
+
+`selftest.py` 做三件事：
+
+1. 检查环境：CPU 架构和 AVX2、Python 版本、关键依赖的版本（和锁定清单对比）、ffmpeg 版本。
+2. 用 `gen_audio.py` 把 `selftest/paper.js` 里的测试内容生成到一个临时文件夹（不会碰网站的 `audio/`）：
+   3 个句子、5 个单词/短语。内容覆盖普通句子、中文人名（Ms. Li、Wang Fang）、时间 7:30 a.m.、
+   温度 25℃、单位 3 km、短语 take part in、同形异音词 record（名词/动词各一个文件），以及 accept、competition。
+3. 计算每个 MP3 的 sha256，和 `selftest/expected.json`（在参考机上生成的标准答案）逐个对比。
+
+全部一致就输出 `SELFTEST PASSED`，说明这台机器生成的音频和原版逐字节相同，可以放心生成。
+**不要**为了让自检通过而重写 `expected.json`（`--write-expected` 只供维护者在参考机上使用）。
+自检不通过说明环境有差别，见第 7 节。
+
+## 5. 给一套试卷生成发音并校对
+
+试卷 id 就是网站里试卷的 `id`，例如 `jn-9-zhongkao-2026`（试卷文件在 `papers/`）。
+
+**第 1 步：生成**
+
+```bash
+tools/tts/.venv/bin/python tools/tts/gen_audio.py jn-9-zhongkao-2026
+```
+
+- 单词/短语来自试卷的逐句翻译生词表（`translation[].words`）、讲义词汇表（`handout.vocabulary`）、
+  作文重点词汇（`writingGuide.keyVocab`）；句子来自逐句翻译的英文原句（`translation[].en`）。
+  这一步由 `extract.js` 完成。
+- 单词写到 `audio/w/`（所有试卷共用，已有的不会重复生成）；句子写到 `audio/s/<试卷id>/`。
+- 每段音频具体读了什么（朗读文本 + 音标）记录在 `tools/tts/records/<试卷id>.items.json`，要随音频一起提交。
+- **已经存在的 MP3 不会被覆盖。** 只想补生成文字有变化的片段，用 `--changed`（加 `--dry` 只列出不生成）。
+- 速度参考：一套试卷约 300 段音频，在 4 核机器上 8～12 分钟。
+
+**第 2 步：校对**
+
+```bash
+tools/tts/.venv/bin/python tools/tts/verify.py jn-9-zhongkao-2026
+```
+
+- 用 Whisper `small.en` 把每段音频转写成文字，和原文逐词对比，结果写到 `records/<试卷id>.verify.json`。
+- 只要有一个词对不上，就会打印一行：`s wer=0.08 | 原文 | ASR: 识别结果`。
+- 对比前两边都会统一写法：数字转英文、`Mr.` 转 `mister`、去掉标点等。
+- 单个单词会在前面拼一段同一声音的 “Next word.”（`carrier_next_word.f32`），
+  因为孤立的一个词连人都容易听错，这样识别更稳。
+- 单词片段所有试卷共用，每个只校对一次，校对过的记在 `records/verified_words.txt`。
+
+**第 3 步：人工处理打印出来的行**
+
+识别结果和原文不一致，**不一定**是读错了，也可能是识别模型听错，或者同音词。
+处理方法：逐条用耳朵听对应的 MP3。
+
+- 确实读错了：改 `gen_audio.py` 里的文字处理规则（第 11 节），删掉那个 MP3，再运行第 1 步重新生成，
+  然后重新校对。
+- 读得没错：不用处理。
+
+规则改了以后，**所有**音频（包括自检）都可能受影响：改完必须重新生成 `selftest/expected.json`，
+并在提交说明里写清楚。
+
+## 6. 为什么能做到逐字节相同（原理和实验）
+
+Kokoro 的声码器在生成声音时会加入一点**随机噪声**和**随机初相位**（源码 `kokoro/istftnet.py`
+里的 `torch.rand` / `torch.randn_like`）。所以同一句话不做任何处理连生成两次，波形就不一样：
+听起来是同一个声音，但文件不同。
+
+2026-12-20 在参考机上的实测（同一句话，比较生成的原始波形）：
+
+| 条件 | 两次结果是否完全相同 |
+|---|---|
+| 不固定种子 | **不同**（最大采样点差 0.10～0.20） |
+| 固定种子，2 线程，连跑两次（两个独立进程） | **完全相同** |
+| 固定种子，但线程数分别为 1、2、4 | 三者互不相同 |
+| 固定种子，但 CPU 指令集用 AVX-512 和限定 AVX2 | 二者不同 |
+
+因此 `gen_audio.py` 做了下面几件事，缺一不可：
+
+1. **每段音频一个固定种子**：`torch.manual_seed(clip_seed(kind, key))`，种子由这段音频自己的文件名键算出。
+   所以单独重生成某一段，结果也和整套一起生成时完全一样，和生成顺序无关。
+2. **固定 2 个线程**：`THREADS = 2`，不读外部设置。多线程累加的顺序不同，浮点结果就会差一点点。
+3. **限定 AVX2 指令集**：在导入 numpy/torch 之前设置 `ATEN_CPU_CAPABILITY=avx2`、`MKL_CBWR=AVX2,STRICT`、
+   `ONEDNN_MAX_CPU_ISA=AVX2`。这样不管机器支不支持 AVX-512，走的都是同一套 AVX2 计算路径。
+4. **固定模型文件**：按提交号下载，逐字节核对 sha256。
+5. **固定全部依赖版本**：`requirements.lock.txt`，`--no-deps` 原样安装。注音（misaki、spaCy、espeak-ng）
+   的版本也锁死了，读音判断不会变。
+6. **固定编码器**：ffmpeg 6.1.1-3ubuntu5 + LAME 3.100，参数固定，不写任何标签信息。
+
+## 7. 自检没通过怎么办
+
+按顺序检查：
+
+1. `selftest.py` 第 1 部分打印的 FAIL 行：依赖版本、Python 版本、ffmpeg 版本不对的，按第 3 节重装。
+2. 是不是 x86-64 + AVX2 的 CPU（苹果 M 系列、ARM 不行）。
+3. 有没有改过 `gen_audio.py`、`pinyin.py`、`extract.js`，或 `selftest/paper.js`。
+4. 模型文件 sha256 不对时脚本会直接报 `MODEL FILE MISMATCH`：删掉 Hugging Face 缓存
+   （默认在 `~/.cache/huggingface/hub/models--hexgrad--Kokoro-82M`）重新下载。
+
+仍然不通过：**不要用这台机器给网站生成音频。** 换一台满足第 2 节的机器（例如 Ubuntu 24.04 的 x86-64 云服务器）。
+
+## 8. 批量生成
+
+把要做的试卷 id 一行一个写进文本文件（`#` 开头的行会被跳过），然后：
+
+```bash
+tools/tts/run_all.sh ids.txt
+```
+
+会依次对每套试卷执行“生成 → 校对”，日志在 `tools/tts/logs/`（不提交）。每套试卷完成后打印一行：
+新生成了多少段，有多少段需要人工听。已经校对过、并且之后没再生成的试卷会自动跳过。
+
+## 9. 文件命名规则，以及网站怎样找到音频
+
+网站播放发音的代码是仓库根目录的 `qc-audio.js`，它和 `gen_audio.py` 用**完全相同**的规则算文件名。
+两边必须一起改。
+
+**句子** → `audio/s/<试卷id>/<8位十六进制>.mp3`
+
+1. 取逐句翻译里的英文原句，先清理网站的标记：`[[编号|文字]]` 换成文字，去掉 `<u>`、`</u>` 和 `**`，
+   连续空白合成一个空格，去掉首尾空白（`extract.js` 的 `cleanEn` = `qc-audio.js` 的 `cleanEn`）。
+2. 规范化：弯引号 `’‘` 换成 `'`，`“”` 换成 `"`，空白再合并一次（`norm_sentence` = `normSentence`）。
+3. 对结果的 UTF-8 字节做 **FNV-1a 32 位哈希**（初值 `0x811C9DC5`，乘数 `0x01000193`），
+   写成 8 位小写十六进制，就是文件名。
+
+**单词/短语** → `audio/w/<slug>.mp3`
+
+- slug：转小写，弯撇号换直撇号，非字母数字的连续字符换成 `-`，去掉首尾 `-`，最多 80 个字符。
+  例如 `take part in` → `take-part-in.mp3`。
+- **同形异音词**：单个词且词性是名词/动词/形容词时，脚本分别在 “the …”/“to …”/“very …” 后面注一次音。
+  如果和默认读音不同，就另存为 `<slug>_n` / `_v` / `_adj`。例如 record 的动词读音存为 `record_v.mp3`。
+  网站播放时先找带词性的文件，没有再找不带词性的。
+
+**清单** `audio/manifest.js`
+
+```js
+window.QC_AUDIO = {"w":"单词键1 单词键2 …","s":{"试卷id":"句子键1 句子键2 …"}};
+```
+
+网站只播放清单里有的文件，不在清单里的退回浏览器自带朗读。清单由 `build_manifest.py` 生成，不要手改。
+`index.html` 引用清单时带版本号 `audio/manifest.js?v=N`，每次更新清单都要把 N 加 1，否则浏览器会用旧缓存。
+
+## 10. 上线到网站
+
+1. 生成并校对完（第 5 或第 8 节），处理完所有需要人工听的行。
+2. 重建清单：
+
+   ```bash
+   tools/tts/.venv/bin/python tools/tts/build_manifest.py
+   ```
+
+   原清单里的条目一个不丢，再加上校对通过的新单词（`verified_words.txt`）和有 `.verify.json` 的试卷的全部句子。
+3. 把 `index.html` 里的 `audio/manifest.js?v=N` 加 1。
+4. 一起提交并推送：`audio/`（新 MP3 和 `manifest.js`）、`index.html`、`tools/tts/records/`。
+5. 网站由 `gh-pages` 分支发布：把同样的 `audio/` 和 `index.html` 同步到 `gh-pages` 分支并推送，网站才会更新。
+
+## 11. 文字是怎样变成朗读内容的（全部处理规则）
+
+以下规则全部在 `gen_audio.py` 里。改任何一条都会改变生成结果，见第 5 节末尾。
+
+**句子**（`speech_text_sentence`）
+
+- 删掉括号里的中文注释，例如 `participant (参与者)` → `participant`。
+- `【标题】` → `标题.`。
+- 去掉句首的列表编号，例如 `2. Sign up…` 不读 “two”。去掉 •●★ 等符号，`|` 换成句号。
+- 数字范围 `2–4` → `2 to 4`；`a.m.-` → `a.m. to`。
+- 温度：`25℃` / `25°C` → `25 degrees Celsius`，`°F` → `degrees Fahrenheit`，单独的 `°` → `degrees`。
+- 时间：`7:30` → `seven thirty`，`8:05` → `eight oh five`，`9:00` → `nine o'clock`（带 a.m./p.m. 时不加 o'clock）。
+- 单位：`km kg cm mm ml m g mph km/h` 读全称，例如 `3 km` → `3 kilometers`。
+- 破折号换成逗号停顿，`&` → `and`，删掉剩下的中文字符和下划线空格（`____`），末尾没有标点的补句号。
+
+**单词/短语**（`speech_text_word`）
+
+- `sb.` → somebody，`sth.` → something，`sb.'s` → somebody's。
+- 结尾的 `+ n.` / `+ doing` 之类的说明去掉。
+- 省略号占位：在冠词后或结尾时去掉，在中间时读作 something。
+- `A/B` 二选一时只读第一个；去掉括号。
+
+**读音修正**（`phonemize`）
+
+- **中文人名、地名**按英语母语者读拼音的方式注音（`pinyin.py`，最多 3 个音节，最后一个音节重读）。
+  只在下面几种情况才用拼音读法：
+  - 英语词典里查不到的大写词；
+  - `Mr./Mrs./Ms./Miss/Dr.` 后面的常见姓氏（例如 Ms. Li）；
+  - “姓 + 大写拼音名”连在一起（例如 Wang Fang）；
+  - 后面跟 Dynasty 的词（例如 Tang Dynasty）。
+- `Hong Kong`、`tai chi` 用英语里的固定读法，不按拼音读。
+- `accept` 系列词的开头读清楚的 /æk/，让学生和 except /ɪk/ 区分开。
+
+**单词的特殊生成方式**（`synth_word`）
+
+单独念一个词时，模型容易出现不自然的情况：词首词尾有气声、face 听成 vase、since 念成 “sinsa”。
+所以每个词都放在一句引导语后面一起念：“Say the word. <单词>.”。然后用模型自己给出的音素时间戳，
+找到两句之间最安静的位置切开，只保留单词部分。
+
+**裁剪和淡入淡出**（`trim`）
+
+- 以 −45 dB（相对本段最大音量）为界，去掉首尾静音。
+- 单词前留 0.06 秒、后留 0.10 秒；句子前留 0.05 秒、后留 0.15 秒。
+- 首尾各做 8 毫秒淡入淡出，避免爆音。
+
+## 12. 铁律与已有音频的说明
+
+1. **已有的 MP3 永远不重新生成、不覆盖。** 网站上的文件就是原版。`gen_audio.py` 默认跳过已存在的文件，不要随便加 `--force`。
+2. 生成任何要上网站的音频前，先跑 `selftest.py`，必须 `SELFTEST PASSED`。
+3. 不换模型、不换音色、不改语速和任何参数。要改，必须先得到网站负责人同意。
+4. **2026-12-20 加入“固定种子 + 固定线程 + AVX2”之前**生成的音频，是用旧方法生成的。包括网站上已有的
+   中考 2026 那套 180 句和 450 个单词，以及当天生成、还没上线的几套七年级、十年级试卷的音频。它们用的是同一个模型、同一个音色、同样的语速和规则，
+   **听起来是同一个声音**，但无法逐字节重新生成出来。所以它们作为原版永久保存在仓库里，按第 1 条永远不重新生成。
+   从加入固定种子起，新生成的每一段都可以在任何满足第 2 节的机器上逐字节重现。
+
+## 13. 本目录文件清单
+
+| 文件 | 作用 |
+|---|---|
+| `README.md` | 本说明 |
+| `gen_audio.py` | 生成单词和句子音频（全部参数和规则都在这里） |
+| `verify.py` | 用 Whisper 转写校对 |
+| `extract.js` | 从 `papers/<试卷>.js` 取出要读的句子和单词 |
+| `pinyin.py` | 中文拼音 → 英语式读音 |
+| `build_manifest.py` | 重建 `audio/manifest.js` |
+| `run_all.sh` | 批量“生成 → 校对” |
+| `selftest.py`、`selftest/paper.js`、`selftest/expected.json` | 逐字节自检 |
+| `requirements.lock.txt` | 全部 Python 依赖的锁定版本 |
+| `carrier_next_word.f32` | 校对单词时拼在前面的 “Next word.”（同一音色，16 kHz float32，只用于校对，不影响生成结果） |
+| `records/` | 每套试卷的生成记录（`*.items.json`）和校对结果（`*.verify.json`、`verified_words.txt`），随音频一起提交 |
+| `.venv/`、`logs/` | 本机环境和日志，不提交 |

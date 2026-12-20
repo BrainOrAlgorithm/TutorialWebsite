@@ -4893,4 +4893,37 @@
   setImg('eng9_zk_25_q78',             'assets/exams/eng9-zk-2025/q78.png',             '第78题情景运用配图', 240);
   setImg('eng9_zk_25_q79',             'assets/exams/eng9-zk-2025/q79.png',             '第79题情景运用配图', 240);
   setImg('eng9_zk_25_q80',             'assets/exams/eng9-zk-2025/q80.png',             '第80题情景运用配图', 240);
-  setImg('eng9_zk_25_writing_mindmap', 'assets/exams/eng9-zk-2025/writing_mindmap.png', '作文思维导图：Teenage Sports', 520);})();
+  setImg('eng9_zk_25_writing_mindmap', 'assets/exams/eng9-zk-2025/writing_mindmap.png', '作文思维导图：Teenage Sports', 520);
+  // === #234 2026年1月济南市章丘区九年级上学期期末英语真题（5幅1:1原卷超清配图） ===
+  setImg('eng9a_zq_fin_26_q76', 'assets/exams/eng9a-zq-fin-2026/q76.png', '第76题图');
+  setImg('eng9a_zq_fin_26_q77', 'assets/exams/eng9a-zq-fin-2026/q77.png', '第77题图');
+  setImg('eng9a_zq_fin_26_q78', 'assets/exams/eng9a-zq-fin-2026/q78.png', '第78题图');
+  setImg('eng9a_zq_fin_26_q79', 'assets/exams/eng9a-zq-fin-2026/q79.png', '第79题图');
+  setImg('eng9a_zq_fin_26_q80', 'assets/exams/eng9a-zq-fin-2026/q80.png', '第80题图');
+  // === #235 2026年1月济南市历下区九年级上学期期末英语真题（5幅1:1原卷超清配图） ===
+  setImg('eng9a_lx_fin_26_q76', 'assets/exams/eng9a-lx-fin-2026/q76.png', '第76题图');
+  setImg('eng9a_lx_fin_26_q77', 'assets/exams/eng9a-lx-fin-2026/q77.png', '第77题图');
+  setImg('eng9a_lx_fin_26_q78', 'assets/exams/eng9a-lx-fin-2026/q78.png', '第78题图');
+  setImg('eng9a_lx_fin_26_q79', 'assets/exams/eng9a-lx-fin-2026/q79.png', '第79题图');
+  setImg('eng9a_lx_fin_26_q80', 'assets/exams/eng9a-lx-fin-2026/q80.png', '第80题图');
+  // === #236 2025年11月济南市天桥区九年级上学期期中英语真题（6幅1:1原卷超清配图） ===
+  setImg('eng9a_tq_mid_25_read_a', 'assets/exams/eng9a-tq-mid-2025/read_a.png', '阅读理解A篇：Chinese Culture Lessons 课程表海报', 560);
+  setImg('eng9a_tq_mid_25_q76',    'assets/exams/eng9a-tq-mid-2025/q76.png',    '第76题情景运用配图', 230);
+  setImg('eng9a_tq_mid_25_q77',    'assets/exams/eng9a-tq-mid-2025/q77.png',    '第77题情景运用配图', 230);
+  setImg('eng9a_tq_mid_25_q78',    'assets/exams/eng9a-tq-mid-2025/q78.png',    '第78题情景运用配图', 230);
+  setImg('eng9a_tq_mid_25_q79',    'assets/exams/eng9a-tq-mid-2025/q79.png',    '第79题情景运用配图', 230);
+  setImg('eng9a_tq_mid_25_q80',    'assets/exams/eng9a-tq-mid-2025/q80.png',    '第80题情景运用配图', 230);
+  // === #237 2026年11月济南市章丘区九年级上学期期中英语真题（7幅1:1原卷超清插图） ===
+  setImg('eng9a_zq_mid_26_read_a', 'assets/exams/eng9a-zq-mid-2026/read_a.png', '阅读A篇：Future Inventors Challenge 活动公告表', 560);
+  setImg('eng9a_zq_mid_26_q76', 'assets/exams/eng9a-zq-mid-2026/q76.png', '第76题图', 240);
+  setImg('eng9a_zq_mid_26_q77', 'assets/exams/eng9a-zq-mid-2026/q77.png', '第77题图', 240);
+  setImg('eng9a_zq_mid_26_q78', 'assets/exams/eng9a-zq-mid-2026/q78.png', '第78题图', 240);
+  setImg('eng9a_zq_mid_26_q79', 'assets/exams/eng9a-zq-mid-2026/q79.png', '第79题图', 240);
+  setImg('eng9a_zq_mid_26_q80', 'assets/exams/eng9a-zq-mid-2026/q80.png', '第80题图', 240);
+  setImg('eng9a_zq_mid_26_writing_pie', 'assets/exams/eng9a-zq-mid-2026/writing_pie.png', '作文调查饼状图：The most effective ways to boost your memory', 520);
+  // === #238 2026年1月山东省统考九年级上学期期末英语真题（4幅1:1原卷超清配图） ===
+  setImg('eng9a_sd_fin_26_read_a', 'assets/exams/eng9a-sd-fin-2026/read_a.png', '阅读理解A篇：The Teen Oracle 青少年建议网站论坛原卷配图', 560);
+  setImg('eng9a_sd_fin_26_q30_a',  'assets/exams/eng9a-sd-fin-2026/q30_a.png',  '第30题选项A原卷插图', 160);
+  setImg('eng9a_sd_fin_26_q30_b',  'assets/exams/eng9a-sd-fin-2026/q30_b.png',  '第30题选项B原卷插图', 160);
+  setImg('eng9a_sd_fin_26_q30_c',  'assets/exams/eng9a-sd-fin-2026/q30_c.png',  '第30题选项C原卷插图', 160);
+})();
