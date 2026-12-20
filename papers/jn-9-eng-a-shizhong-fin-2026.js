@@ -1102,6 +1102,13 @@ window.JINAN_PAPERS.push({
               "spot n. 名额；位置",
               "by prep. 不迟于"
             ]
+          },
+          "stemZh": "人们可以在什么时候给 Anna 打电话报名参加这个课程？",
+          "optionsZh": {
+            "A": "周六下午 5:00。",
+            "B": "周六下午 6:30。",
+            "C": "周日下午 2:00。",
+            "D": "周日下午 4:30。"
           }
         },
         {
@@ -1138,6 +1145,13 @@ window.JINAN_PAPERS.push({
               "available adj. 可获得的",
               "room number 房号"
             ]
+          },
+          "stemZh": "关于这个社区润唇膏课程，我们知道什么？",
+          "optionsZh": {
+            "A": "课程持续 30 分钟。",
+            "B": "超过 30 人可以参加这个课程。",
+            "C": "它只面向本社区的居民。",
+            "D": "想参加的人需要付费。"
           }
         },
         {
@@ -1173,6 +1187,13 @@ window.JINAN_PAPERS.push({
               "dryness n. 干燥",
               "work well on 对……有效"
             ]
+          },
+          "stemZh": "关于自制润唇膏，短文告诉了我们什么？",
+          "optionsZh": {
+            "A": "它只是做给家人用的。",
+            "B": "它比商店买的味道更好。",
+            "C": "在家制作它只需要不到 30 分钟。",
+            "D": "它能很好地解决冬季嘴唇干燥的问题。"
           }
         },
         {
@@ -1210,7 +1231,8 @@ window.JINAN_PAPERS.push({
               "pour v. 倒",
               "cool v. 冷却"
             ]
-          }
+          },
+          "stemZh": "制作蜂蜜润唇膏的正确顺序是哪一项？"
         },
         {
           "id": "25",
@@ -1245,6 +1267,13 @@ window.JINAN_PAPERS.push({
               "purpose n. 目的",
               "join v. 参加"
             ]
+          },
+          "stemZh": "作者写这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了解释冬天嘴唇干燥的原因。",
+            "B": "为了鼓励人们参加这个社区课程。",
+            "C": "为了介绍制作蜂蜜润唇膏的历史。",
+            "D": "为了把自制润唇膏和商店买的进行比较。"
           }
         }
       ],
@@ -1730,7 +1759,8 @@ window.JINAN_PAPERS.push({
               "palace n. 宫殿",
               "weigh v. 称重"
             ]
-          }
+          },
+          "stemZh": "故事中主要事件的正确顺序是什么？\n① 大象在皇宫里被展示出来。\n② 旅行者带着一个大箱子来到中国。\n③ 男孩讲出了他的办法，大家测出了重量。\n④ 皇帝让大臣们称出大象的重量。"
         },
         {
           "id": "27",
@@ -1765,6 +1795,13 @@ window.JINAN_PAPERS.push({
               "sand n. 沙子",
               "instead of 代替"
             ]
+          },
+          "stemZh": "除了石头，还可以把什么放到船上？",
+          "optionsZh": {
+            "A": "水。",
+            "B": "另一头大象。",
+            "C": "一个更大的箱子。",
+            "D": "沙子或大米。"
           }
         },
         {
@@ -1800,6 +1837,13 @@ window.JINAN_PAPERS.push({
               "mark n. 记号",
               "weight n. 重量"
             ]
+          },
+          "stemZh": "男孩遵循了什么科学原理？",
+          "optionsZh": {
+            "A": "把大型动物放在船上是不安全的。",
+            "B": "船承载的重量越大，就会沉得越深。",
+            "C": "大象比普通的石头重得多。",
+            "D": "船足够结实，能承载一头重重的大象。"
           }
         },
         {
@@ -1835,6 +1879,13 @@ window.JINAN_PAPERS.push({
               "directly adv. 直接地",
               "solve v. 解决"
             ]
+          },
+          "stemZh": "故事中的“大象”在现实生活中象征着什么？",
+          "optionsZh": {
+            "A": "一种帮我们搬运重物的有用工具。",
+            "B": "一种又大又重、难以移动的动物。",
+            "C": "一个难以直接解决的大问题。",
+            "D": "一份来自远方的珍贵礼物。"
           }
         },
         {
@@ -1870,6 +1921,13 @@ window.JINAN_PAPERS.push({
               "wisdom n. 智慧",
               "treasure n. 财富"
             ]
+          },
+          "stemZh": "哪句俗语最能体现这个故事的主旨？",
+          "optionsZh": {
+            "A": "跳出思维定式。",
+            "B": "人多好办事。",
+            "C": "熟能生巧。",
+            "D": "行动胜于言语。"
           }
         }
       ],
@@ -2500,6 +2558,13 @@ window.JINAN_PAPERS.push({
               "once a month 每月一次",
               "term n. 学期"
             ]
+          },
+          "stemZh": "“校园脑力游戏”多久举办一次？",
+          "optionsZh": {
+            "A": "一天一次。",
+            "B": "一周两次。",
+            "C": "一个月一次。",
+            "D": "一学期两次。"
           }
         },
         {
@@ -2535,6 +2600,13 @@ window.JINAN_PAPERS.push({
               "humanity n. 人类",
               "ancestor n. 祖先"
             ]
+          },
+          "stemZh": "Richard 的发明能让人们做什么？",
+          "optionsZh": {
+            "A": "驾驶一架太阳能飞机。",
+            "B": "和生活在未来的人交谈。",
+            "C": "让恐龙复活。",
+            "D": "轻松找到任何问题的答案。"
           }
         },
         {
@@ -2571,6 +2643,13 @@ window.JINAN_PAPERS.push({
               "upset adj. 难过的",
               "worried adj. 担心的"
             ]
+          },
+          "stemZh": "哪项发明对人们的情绪有帮助？",
+          "optionsZh": {
+            "A": "早晨机器人。",
+            "B": "时光机。",
+            "C": "飞行汽车。",
+            "D": "心情镜。"
           }
         },
         {
@@ -2606,6 +2685,13 @@ window.JINAN_PAPERS.push({
               "focus on 关注",
               "be used to doing 习惯于做某事"
             ]
+          },
+          "stemZh": "这四名学生有什么共同之处？",
+          "optionsZh": {
+            "A": "他们都关心作业和睡眠。",
+            "B": "他们都专注于保护环境。",
+            "C": "他们都习惯在课堂上制作机器人。",
+            "D": "他们都用新的方法解决日常问题。"
           }
         },
         {
@@ -2641,6 +2727,13 @@ window.JINAN_PAPERS.push({
               "website n. 网站",
               "Student Union 学生会"
             ]
+          },
+          "stemZh": "这篇短文可能选自哪里？",
+          "optionsZh": {
+            "A": "学校网站。",
+            "B": "一本科学杂志。",
+            "C": "一封邀请信。",
+            "D": "一份校报。"
           }
         }
       ],
@@ -3177,6 +3270,13 @@ window.JINAN_PAPERS.push({
               "believable adj. 可信的",
               "fair adj. 公平的"
             ]
+          },
+          "stemZh": "研究人员为什么选择来自不同年级和学校的学生？",
+          "optionsZh": {
+            "A": "为了让这项研究获得更多支持。",
+            "B": "为了让结果可信、公平。",
+            "C": "为了让更多人对这项研究感兴趣。",
+            "D": "为了比较阅读水平不同的学生。"
           }
         },
         {
@@ -3213,7 +3313,8 @@ window.JINAN_PAPERS.push({
               "daily adj. 每天的",
               "WPM (words per minute) 每分钟词数"
             ]
-          }
+          },
+          "stemZh": "下列哪一项能体现 WPM（每分钟阅读词数）与每日屏幕时间之间的关系？"
         },
         {
           "id": "38",
@@ -3248,6 +3349,13 @@ window.JINAN_PAPERS.push({
               "fast-paced adj. 快节奏的",
               "weaken v. 削弱"
             ]
+          },
+          "stemZh": "为什么长时间看屏幕会减慢阅读速度？",
+          "optionsZh": {
+            "A": "它让人们习惯于简短、快速的信息。",
+            "B": "它让人们回避阅读又长又难的文本。",
+            "C": "它在深入理解视频上占用了大量时间。",
+            "D": "它让人们对看短视频失去兴趣。"
           }
         },
         {
@@ -3283,6 +3391,13 @@ window.JINAN_PAPERS.push({
               "present v. 介绍；呈现",
               "explore v. 探究"
             ]
+          },
+          "stemZh": "作者是如何组织这篇短文的？",
+          "optionsZh": {
+            "A": "通过讲述一个故事并解释一条规律。",
+            "B": "通过介绍一种工具并描述它的用途。",
+            "C": "通过提出一个问题并介绍一项研究。",
+            "D": "通过比较两个事物并展示结果。"
           }
         },
         {
@@ -3318,6 +3433,13 @@ window.JINAN_PAPERS.push({
               "proper adj. 合适的",
               "guide v. 引导"
             ]
+          },
+          "stemZh": "作者接下来可能会谈论什么？",
+          "optionsZh": {
+            "A": "适合学生的电子设备类型。",
+            "B": "平衡线上与线下阅读的方法。",
+            "C": "电子书和纸质书之间的区别。",
+            "D": "合理安排屏幕时间与阅读时间的计划实例。"
           }
         }
       ],
@@ -3359,31 +3481,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "The show at the Games is meaningful."
+          "text": "The show at the Games is meaningful.",
+          "zh": "在运动会上的这次展示很有意义。"
         },
         {
           "key": "B",
-          "text": "Wang began to pass the sport on years ago."
+          "text": "Wang began to pass the sport on years ago.",
+          "zh": "Wang 多年前就开始传承这项运动了。"
         },
         {
           "key": "C",
-          "text": "The big moment arrived on August 6th, 2025."
+          "text": "The big moment arrived on August 6th, 2025.",
+          "zh": "重要的时刻在 2025 年 8 月 6 日到来了。"
         },
         {
           "key": "D",
-          "text": "The stick for buda is made of wood or bamboo."
+          "text": "The stick for buda is made of wood or bamboo.",
+          "zh": "步打球的球杖是用木头或竹子做的。"
         },
         {
           "key": "E",
-          "text": "She believes Buda Ball will belong to everyone one day."
+          "text": "She believes Buda Ball will belong to everyone one day.",
+          "zh": "她相信，总有一天步打球会属于每一个人。"
         },
         {
           "key": "F",
-          "text": "People in her hometown are good at playing Buda Ball."
+          "text": "People in her hometown are good at playing Buda Ball.",
+          "zh": "她家乡的人都擅长打步打球。"
         },
         {
           "key": "G",
-          "text": "Their quick, smooth movements had the crowd cheering."
+          "text": "Their quick, smooth movements had the crowd cheering.",
+          "zh": "他们敏捷、流畅的动作让观众欢呼起来。"
         }
       ],
       "translation": [
@@ -3871,7 +4000,8 @@ window.JINAN_PAPERS.push({
               "show up 亮相；出现",
               "the World Games 世界运动会"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 41 空的最佳句子：______ 步打球亮相了在成都举办的世界运动会。"
         },
         {
           "id": "42",
@@ -3889,7 +4019,8 @@ window.JINAN_PAPERS.push({
               "crowd n. 观众；人群",
               "cheer v. 欢呼"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 42 空的最佳句子：表演者们身穿色彩鲜艳的唐代风格服装，展示了步打球的玩法。______"
         },
         {
           "id": "43",
@@ -3906,7 +4037,8 @@ window.JINAN_PAPERS.push({
               "with pride 自豪地",
               "inheritor n. 传承人"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 43 空的最佳句子：“______ 我们希望和全世界更多的人分享这项运动。”她说。"
         },
         {
           "id": "44",
@@ -3923,7 +4055,8 @@ window.JINAN_PAPERS.push({
               "at that time 那时",
               "die out 消失"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 44 空的最佳句子：______ 那时候，几乎没有人知道步打球。"
         },
         {
           "id": "45",
@@ -3940,7 +4073,8 @@ window.JINAN_PAPERS.push({
               "one day （将来）总有一天",
               "beginning n. 开始"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 45 空的最佳句子：“世运会的舞台只是一个开始。”Wang 笑着说。______"
         }
       ],
       "handout": {
@@ -4195,6 +4329,13 @@ window.JINAN_PAPERS.push({
               "amazing adj. 令人惊叹的",
               "show n. 展览"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Mike：嗨，Li Wei！我刚在“旧物新用”展览上看到了你做的台灯。______",
+          "optionsZh": {
+            "A": "它持续了一天！",
+            "B": "它看起来真棒！",
+            "C": "它在网上展出了！",
+            "D": "它一定是你最喜欢的！"
           }
         },
         {
@@ -4230,6 +4371,13 @@ window.JINAN_PAPERS.push({
               "plastic adj. 塑料的",
               "mainly adv. 主要地"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Mike：______ / Li Wei：主要是一些旧塑料瓶和一盏小灯。",
+          "optionsZh": {
+            "A": "它是用什么做的？",
+            "B": "它花了多长时间？",
+            "C": "是谁为你做的？",
+            "D": "你是怎么做的？"
           }
         },
         {
@@ -4265,6 +4413,13 @@ window.JINAN_PAPERS.push({
               "difficult adj. 困难的",
               "at first 起初"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Mike：明白了！______ / Li Wei：是啊，一开始并不容易。",
+          "optionsZh": {
+            "A": "摸它安全吗？",
+            "B": "这是你自己的主意吗？",
+            "C": "听起来挺难的。",
+            "D": "别对自己太苛刻。"
           }
         },
         {
@@ -4300,6 +4455,13 @@ window.JINAN_PAPERS.push({
               "keep trying 坚持尝试",
               "finish v. 完成"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Mike：你一直坚持尝试，真了不起。______ / Li Wei：我特别自豪！",
+          "optionsZh": {
+            "A": "你为什么做台灯？",
+            "B": "你用多少个瓶子？",
+            "C": "你从哪里弄到的瓶子？",
+            "D": "做完的时候你感觉怎么样？"
           }
         },
         {
@@ -4335,6 +4497,13 @@ window.JINAN_PAPERS.push({
               "together adv. 一起",
               "reuse v. 重复利用"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Li Wei：当然！______ / Mike：好主意！能和你一起做，我真的很兴奋！",
+          "optionsZh": {
+            "A": "分享是有意义的。",
+            "B": "买个新的更容易。",
+            "C": "为什么不用拉链呢？",
+            "D": "下次我们一起试试吧！"
           }
         }
       ],
@@ -4944,6 +5113,13 @@ window.JINAN_PAPERS.push({
               "shake v. 发抖",
               "excited adj. 兴奋的"
             ]
+          },
+          "stemZh": "第 51 空：到新学校的第一天，我站在教室外面，双手发抖，感到______。",
+          "optionsZh": {
+            "A": "兴奋的",
+            "B": "自豪的",
+            "C": "高兴的",
+            "D": "紧张的"
           }
         },
         {
@@ -4979,6 +5155,13 @@ window.JINAN_PAPERS.push({
               "anyone pron. 任何人",
               "alone adv. 独自"
             ]
+          },
+          "stemZh": "第 52 空：后来我独自坐在后排，难过得没法对______说一句话。",
+          "optionsZh": {
+            "A": "某人",
+            "B": "任何人（多用于否定句、疑问句）",
+            "C": "每个人",
+            "D": "没有人"
           }
         },
         {
@@ -5014,6 +5197,13 @@ window.JINAN_PAPERS.push({
               "joy n. 快乐",
               "pick at 没胃口地吃"
             ]
+          },
+          "stemZh": "第 53 空：午饭时，我独自在角落里吃饭，______乐趣地拨弄着饭菜。",
+          "optionsZh": {
+            "A": "没有",
+            "B": "除……之外",
+            "C": "反对；倚靠",
+            "D": "直到"
           }
         },
         {
@@ -5049,6 +5239,13 @@ window.JINAN_PAPERS.push({
               "whether conj. 是否",
               "fit in 融入"
             ]
+          },
+          "stemZh": "第 54 空：孤独压得我喘不过气，我开始怀疑______自己能融入（新环境）。",
+          "optionsZh": {
+            "A": "在哪里",
+            "B": "谁",
+            "C": "是否",
+            "D": "如何；怎样"
           }
         },
         {
@@ -5084,6 +5281,13 @@ window.JINAN_PAPERS.push({
               "regularly adv. 定期地",
               "project n. 课题作业"
             ]
+          },
+          "stemZh": "第 55 空：……种一株植物，定期给它浇水，并______它三个月来的变化。",
+          "optionsZh": {
+            "A": "记录",
+            "B": "想象",
+            "C": "比较",
+            "D": "控制"
           }
         },
         {
@@ -5119,6 +5323,13 @@ window.JINAN_PAPERS.push({
               "easily adv. 容易地",
               "forget v. 忘记"
             ]
+          },
+          "stemZh": "第 56 空：我选了它，因为我觉得它就像我自己：______，很容易被遗忘。",
+          "optionsZh": {
+            "A": "外向的",
+            "B": "普通的；常见的",
+            "C": "有创造力的",
+            "D": "奇怪的；陌生的"
           }
         },
         {
@@ -5154,6 +5365,13 @@ window.JINAN_PAPERS.push({
               "hardly adv. 几乎不",
               "politely adv. 礼貌地"
             ]
+          },
+          "stemZh": "第 57 空：每天傍晚，我都______给它浇水。",
+          "optionsZh": {
+            "A": "几乎不",
+            "B": "容易地；轻易地",
+            "C": "礼貌地",
+            "D": "仔细地；细心地"
           }
         },
         {
@@ -5189,6 +5407,13 @@ window.JINAN_PAPERS.push({
               "heavy adj. 沉重的",
               "day by day 一天天地"
             ]
+          },
+          "stemZh": "第 58 空：我的______一天比一天沉重。",
+          "optionsZh": {
+            "A": "疼痛",
+            "B": "选择",
+            "C": "心；内心",
+            "D": "任务"
           }
         },
         {
@@ -5224,6 +5449,13 @@ window.JINAN_PAPERS.push({
               "notebook n. 笔记本",
               "be afraid of 害怕"
             ]
+          },
+          "stemZh": "第 59 空：我把花盆挪到了角落里——甚至______在笔记本上记录，因为害怕写下“没有变化”这样的字句。",
+          "optionsZh": {
+            "A": "停止（stop 的过去式）",
+            "B": "开始（begin 的过去式）",
+            "C": "喜欢；享受（enjoy 的过去式）",
+            "D": "完成（finish 的过去式）"
           }
         },
         {
@@ -5259,6 +5491,13 @@ window.JINAN_PAPERS.push({
               "shoot n. 嫩芽",
               "tiny adj. 极小的"
             ]
+          },
+          "stemZh": "第 60 空：后来，在一个______星期六，我发现了一棵小小的绿色嫩芽。",
+          "optionsZh": {
+            "A": "晴朗的",
+            "B": "下雪的",
+            "C": "刮风的",
+            "D": "下雨的"
           }
         },
         {
@@ -5294,6 +5533,13 @@ window.JINAN_PAPERS.push({
               "break through 冲破",
               "strong adj. 强壮的"
             ]
+          },
+          "stemZh": "第 61 空：这场大雨曾帮助它破土而出，现在又在帮助它长得______。",
+          "optionsZh": {
+            "A": "更糟（bad 的比较级）",
+            "B": "更强壮（strong 的比较级）",
+            "C": "更深（deep 的比较级）",
+            "D": "更小（small 的比较级）"
           }
         },
         {
@@ -5329,6 +5575,13 @@ window.JINAN_PAPERS.push({
               "sunlight n. 阳光",
               "slowly adv. 慢慢地"
             ]
+          },
+          "stemZh": "第 62 空：即使我挪动了花盆，它也会慢慢地______回去朝向阳光。",
+          "optionsZh": {
+            "A": "转动；转向（turn 的过去式）",
+            "B": "带来（bring 的过去式）",
+            "C": "推（push 的过去式）",
+            "D": "攀爬（climb 的过去式）"
           }
         },
         {
@@ -5364,6 +5617,13 @@ window.JINAN_PAPERS.push({
               "beside prep. 在……旁边",
               "sunshine n. 阳光"
             ]
+          },
+          "stemZh": "第 63 空：每天早上我都把花盆放到窗边，______它能晒到更多的阳光。",
+          "optionsZh": {
+            "A": "一……就……",
+            "B": "即使；尽管",
+            "C": "以便；为了",
+            "D": "到……的时候"
           }
         },
         {
@@ -5399,6 +5659,13 @@ window.JINAN_PAPERS.push({
               "shine v. 发光",
               "soft adj. 柔软的"
             ]
+          },
+          "stemZh": "第 64 空：那朵花小小的、软软的，______却闪闪发光。",
+          "optionsZh": {
+            "A": "完美的",
+            "B": "死的；枯死的",
+            "C": "自由的；免费的",
+            "D": "朴素的；简单的"
           }
         },
         {
@@ -5434,6 +5701,13 @@ window.JINAN_PAPERS.push({
               "secret n. 秘诀",
               "growth n. 成长"
             ]
+          },
+          "stemZh": "第 65 空：我懂得了：______是成长的秘诀。",
+          "optionsZh": {
+            "A": "压力",
+            "B": "风险",
+            "C": "希望",
+            "D": "训练"
           }
         }
       ],
@@ -6427,10 +6701,368 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100—120（开头已给出，不计入总词数）",
       "visualId": "sz_g9a_fin_2026_survey",
       "passage": "假如你是李华，下图是你校对200名学生进行问卷调查的结果。请你根据图示信息和要求，以“How do the students solve their problems?”为题，写一篇英语短文，并在下周的英语主题班会上发言。\n写作要求：\n1. 短文须包含上图所有信息，可适当发挥，使文章连贯；\n2. 文中不得出现考生的真实姓名、校名等信息；\n3. 词数100—120，开头已给出，不计入总词数。\n\nGood morning, everyone! I'm Li Hua. Last week our school gave a questionnaire to 200 students. The question was: \"When you meet a problem, what do you usually do?\" Here are the results.",
-      "modelEssay": "How do the students solve their problems?\n\nGood morning, everyone! I'm Li Hua. Last week our school gave a questionnaire to 200 students. The question was: \"When you meet a problem, what do you usually do?\" Here are the results.\n\nMore than half of the students (52%) choose to solve their problems by talking to their friends, because peers understand each other easily. About 22% prefer asking their teachers or parents for help. Besides, 17% of them try to deal with difficulties by themselves, while the remaining 9% turn to other ways such as searching online or reading books.\n\nIn my opinion, combining independent thinking with asking for advice works best. Last month, I struggled with my English writing. First, I analyzed my mistakes carefully on my own, and then I asked my teacher for suggestions. Soon my writing improved a lot. I hope everyone can face problems bravely and find the right way to solve them!",
+      "modelEssay": "How do the students solve their problems?\n    Good morning, everyone! I'm Li Hua. Last week our school gave a questionnaire to 200 students. The question was: \"When you meet a problem, what do you usually do?\" Here are the results.\n    More than half of the students (52%) solve their problems by talking to their friends. Another 22% ask their teachers or parents for help, while 17% deal with problems by themselves. The remaining 9% try other ways, such as searching online.\n    In my opinion, we should first try to solve problems by ourselves and then ask for help if necessary. Last month, I couldn't work out a difficult math problem even after trying for an hour. So I asked my teacher for help, and she explained it to me patiently. Finally, I not only understood it but also learned a useful method.\n    Let's face our problems bravely and find the right ways to solve them. Thank you!",
+      "writingGuide": {
+        "task": {
+          "genre": "演讲稿（班会发言）· 图表类说明文 + 谈看法：先把调查结果说清楚，再谈自己的想法并举一个亲身事例",
+          "audience": "英语主题班会上的全班同学——要让大家听明白调查结果，并从你的想法中得到启发",
+          "person": "介绍调查结果用第三人称（the students, they）；谈想法和事例用第一人称（I / we）；结尾用 Let's 号召全体听众",
+          "tense": "介绍调查结果用一般现在时（solve, ask, deal with, try），因为是学生们“通常怎么做”；讲亲身事例用一般过去时（couldn't, asked, explained, understood, learned）；观点和号召用一般现在时、祈使句",
+          "wordLimit": "词数 100—120，标题和开头（Good morning, everyone! … Here are the results.）已给出，不计入总词数",
+          "limit": [
+            100,
+            120
+          ],
+          "given": [
+            "How do the students solve their problems?",
+            "Good morning, everyone! I'm Li Hua. Last week our school gave a questionnaire to 200 students. The question was: \"When you meet a problem, what do you usually do?\" Here are the results."
+          ],
+          "points": [
+            {
+              "point": "图示信息①：52% 的学生通过和朋友交谈解决问题",
+              "quote": "More than half of the students (52%) solve their problems by talking to their friends."
+            },
+            {
+              "point": "图示信息②：22% 的学生向老师或父母求助",
+              "quote": "Another 22% ask their teachers or parents for help"
+            },
+            {
+              "point": "图示信息③：17% 的学生靠自己解决",
+              "quote": "while 17% deal with problems by themselves"
+            },
+            {
+              "point": "图示信息④：9% 的学生用其他方式",
+              "quote": "The remaining 9% try other ways, such as searching online."
+            },
+            {
+              "point": "图示信息⑤ your idea：你的想法",
+              "quote": "In my opinion, we should first try to solve problems by ourselves and then ask for help if necessary."
+            },
+            {
+              "point": "图示信息⑤ your idea：支撑想法的亲身事例",
+              "quote": [
+                "Last month, I couldn't work out a difficult math problem even after trying for an hour.",
+                "So I asked my teacher for help, and she explained it to me patiently.",
+                "Finally, I not only understood it but also learned a useful method."
+              ]
+            },
+            {
+              "point": "发言稿收尾：号召 + 致谢（演讲稿文体需要）",
+              "quote": [
+                "Let's face our problems bravely and find the right ways to solve them.",
+                "Thank you!"
+              ]
+            }
+          ],
+          "notes": [
+            "“短文须包含上图所有信息”：四个百分比和 your idea 一个都不能少；数据必须与图一致（52%、22%、17%、9%），不要写成 about 22% 之类的近似说法。",
+            "your idea 后面的括号写着“你的想法及事例”：既要有观点，又要有一个具体的例子，只写一句 I think talking to friends is good. 要点不全。",
+            "这是班会发言稿：开头已给出问候和背景，正文写完后要有一个面向听众的结尾（Let's … Thank you!）。",
+            "主语是“百分之多少的学生”时谓语用复数（52% of the students solve …）；同一个动词不要反复用，solve / ask / deal with / try 轮换。",
+            "文中不得出现真实姓名、校名，发言人就用题目给定的 Li Hua。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段 · 开头（已给出）",
+            "content": "标题和 Good morning, everyone! … Here are the results. 照抄，不计词数。",
+            "purpose": "交代发言人、调查对象和问题；Here are the results. 正好引出下一段的数据。"
+          },
+          {
+            "part": "第 2 段 · 调查结果（3 句，约 40 词）",
+            "content": "按比例从高到低：52% 和朋友交谈 → 22% 向老师或父母求助、17% 靠自己（合成一句对比）→ 9% 其他方式（举例）。",
+            "purpose": "完成“包含上图所有信息”的要求；从高到低排列，听众最容易跟上。"
+          },
+          {
+            "part": "第 3 段 · 我的想法 + 事例（4 句，约 55 词）",
+            "content": "观点 1 句（先自己想，必要时再求助）→ 事例 3 句（自己试了一小时没解出 → 向老师求助 → 弄懂了并学到方法）。",
+            "purpose": "完成 your idea（想法及事例）；事例的经过和观点一一对应，有说服力。"
+          },
+          {
+            "part": "第 4 段 · 结尾（2 句）",
+            "content": "Let's 号召大家勇敢面对问题 + Thank you!",
+            "purpose": "符合班会发言稿的文体，首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "读图排序，从比例最高的一项写起",
+            "detail": "动笔前先把图中四个比例从高到低排好：52%（talking to their friends）→ 22%（asking their teachers or parents for help）→ 17%（by themselves）→ 9%（other ways），最后是 your idea。开头最后一句 Here are the results. 已经把听众引到数据上，所以正文第一句直接写最大的一项。52% 超过一半，用 More than half of the students 更生动，括号里保留准确数据；方式用 by doing（by talking to their friends），和图中的说法完全一致。主语是 students，谓语用复数 solve。",
+            "write": "More than half of the students (52%) solve their problems by talking to their friends.",
+            "why": "数据准确、句子自然；“超过一半 + 括号数据”既有概括又有精确数字，是图表作文的常用写法。"
+          },
+          {
+            "title": "22% 和 17% 合成一句：Another … , while …",
+            "detail": "如果每个数据都写成 “… % of the students …” 会显得单调。22% 是“另外一部分人”，用 Another 22% 开头，接 ask their teachers or parents for help（ask sb. for help 向某人求助）；17% 和它形成对比——一部分人找别人帮忙，另一部分人靠自己——所以用 while（而）连接，后半句 deal with problems by themselves 换用 deal with，避免与上一句的 solve 重复。",
+            "write": "Another 22% ask their teachers or parents for help, while 17% deal with problems by themselves.",
+            "why": "一句话交代两组数据，while 体现对比关系，句式有变化，用词不重复。"
+          },
+          {
+            "title": "最后的 9%：The remaining + such as 举例",
+            "detail": "9% 是最后剩下的一组，用 The remaining 9%（剩下的 9%）既准确又能体现“列举结束”。图中只写了 other ways，可以用 such as searching online 举一个常见的例子，让“其他方式”不再空洞——这属于题目允许的“适当发挥”，但不改变数据。",
+            "write": "The remaining 9% try other ways, such as searching online.",
+            "why": "四项数据全部覆盖，没有遗漏；举例让信息更具体。"
+          },
+          {
+            "title": "亮出 your idea：观点要明确，并和数据呼应",
+            "detail": "数据说完要转入自己的看法，用 In my opinion 明确转换。观点要能和调查结果联系起来：既不只靠自己，也不一遇到问题就找人，而是“先自己试，必要时再求助”。用 first … and then … 写出先后顺序，if necessary（必要时）三个词就把条件说清楚。",
+            "write": "In my opinion, we should first try to solve problems by ourselves and then ask for help if necessary.",
+            "why": "观点清楚、有分寸，而且为下面的事例定好了“先自己想、再求助”的线索。"
+          },
+          {
+            "title": "事例第一步：先写“自己试过但没成功”",
+            "detail": "事例必须证明观点，所以按观点的顺序来写。第一句交代时间和难题：Last month, I couldn't work out a difficult math problem。work out 是“解出（题目）”；even after trying for an hour 说明“我确实先自己努力了一个小时”，正对应观点里的 first try to solve problems by ourselves。讲经历用一般过去时，couldn't 是 can't 的过去式。",
+            "write": "Last month, I couldn't work out a difficult math problem even after trying for an hour.",
+            "why": "时间、事件、努力程度一句交代清楚；even after doing 强调“试过了仍然不行”，为下一句求助做好铺垫。"
+          },
+          {
+            "title": "事例第二步：再写“求助”和“收获”",
+            "detail": "So 承接上一句的结果：自己解不出，于是向老师求助（asked my teacher for help），对应观点里的 ask for help if necessary。老师怎么帮的也写出来：she explained it to me patiently（explain sth. to sb. 给某人讲解某事）。最后用 not only … but also … 写收获：不仅弄懂了这道题，还学到了一个有用的方法——说明“先思考再求助”收获更大，事例和观点完全闭合。",
+            "write": [
+              "So I asked my teacher for help, and she explained it to me patiently.",
+              "Finally, I not only understood it but also learned a useful method."
+            ],
+            "why": "事例有经过、有结果，三句话层层推进；not only … but also … 让收获有两层，语言也更丰富。"
+          },
+          {
+            "title": "发言稿结尾：Let's 号召 + Thank you!",
+            "detail": "班会发言要对听众说话，用 Let's（让我们）发出号召：face our problems bravely（勇敢面对问题）and find the right ways to solve them（找到解决问题的正确方法），回扣题目中的 solve their problems。最后加一句 Thank you! 结束发言。",
+            "write": [
+              "Let's face our problems bravely and find the right ways to solve them.",
+              "Thank you!"
+            ],
+            "why": "结尾面向听众、回扣主题，符合演讲稿的文体要求，首尾呼应。"
+          },
+          {
+            "title": "全文自查：数据、事例、时态、字数",
+            "detail": "交卷前逐项检查：① 四个百分比和图一致，一个不少；② your idea 有观点、有事例；③ 时态：调查结果用一般现在时，事例用一般过去时（couldn't, asked, explained, understood, learned）；④ 主谓一致：52% of the students / Another 22% / 17% / The remaining 9% 后都用复数谓语；⑤ 正文 117 词（标题和开头不计），在 100—120 词之间；⑥ 拼写：themselves, ourselves, necessary, patiently, method。",
+            "why": "满分作文 = 信息全 + 语言准 + 结构顺 + 文体对 + 字数够，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，包含图示全部信息；语言准确、丰富；上下文连贯；完全达到写作目的。本文数据与图完全一致，your idea 有观点有事例，下面逐条对应。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "图中五项信息全部覆盖：52%（by talking to their friends）、22%（ask their teachers or parents for help）、17%（by themselves）、9%（other ways, such as searching online），以及 your idea——观点（first try … then ask for help if necessary）+ 事例（自己试了一小时 → 向老师求助 → 弄懂并学到方法）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。数据表达有变化：More than half of the students (52%)、Another 22%、while 17%、The remaining 9%；动词轮换：solve、ask … for help、deal with、try。句式有层次：by doing 方式状语、while 表对比、first … and then …、even after doing、not only … but also …、Let's 祈使句。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "数据段按比例从高到低排列；观点段“观点 → 事例”，事例的“先自己试、再求助”与观点一一对应；In my opinion、Last month、So、Finally 等衔接词让段落内部环环相扣。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题、开头照抄；班会发言稿语气亲切，结尾用 Let's 号召全班并致谢，符合演讲稿文体。时态切换有理有据：结果用一般现在时，经历用一般过去时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 117 词（标题和开头不计），符合 100—120 词；只出现题目给定的 Li Hua，没有真实姓名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "52% students solve their problems by talking to friends.",
+            "right": "52% of the students solve their problems by talking to their friends.",
+            "why": "百分数后面要用 of 连接名词：百分数 + of + 名词。"
+          },
+          {
+            "wrong": "More than half of the students solves their problems …",
+            "right": "More than half of the students solve their problems …",
+            "why": "“分数 / 百分数 + of + 名词”作主语，谓语跟着 of 后面的名词走；students 是复数，谓语用 solve。"
+          },
+          {
+            "wrong": "22% ask help for their teachers or parents.",
+            "right": "Another 22% ask their teachers or parents for help.",
+            "why": "固定搭配是 ask sb. for help（向某人求助），人放在 ask 后面。"
+          },
+          {
+            "wrong": "17% deal with problems by theirselves.",
+            "right": "17% deal with problems by themselves.",
+            "why": "they 的反身代词是 themselves，没有 theirselves 这个词。"
+          },
+          {
+            "wrong": "Last month, I can't work out a difficult math problem.",
+            "right": "Last month, I couldn't work out a difficult math problem.",
+            "why": "讲已经发生的事例要用一般过去时，can't 要改成 couldn't。"
+          },
+          {
+            "wrong": "只写 I think talking to friends is a good way. 就结束",
+            "right": "观点 + 事例：In my opinion, … Last month, I … So I … Finally, I …",
+            "why": "图中 your idea 标注的是“你的想法及事例”，缺少事例就少了一个要点，也缺乏说服力。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "more than half of",
+            "pos": "phr.",
+            "zh": "超过一半的",
+            "inEssay": "More than half of the students (52%)",
+            "inEssayZh": "超过一半的学生（52%）"
+          },
+          {
+            "w": "solve",
+            "pos": "v.",
+            "zh": "解决",
+            "note": "solve a problem 解决问题",
+            "inEssay": "solve their problems by talking to their friends",
+            "inEssayZh": "通过和朋友交谈来解决他们的问题"
+          },
+          {
+            "w": "another",
+            "pos": "adj.",
+            "zh": "另外的；又一",
+            "note": "Another + 百分数：另有……",
+            "inEssay": "Another 22%",
+            "inEssayZh": "另有 22%（的学生）"
+          },
+          {
+            "w": "ask sb. for help",
+            "pos": "phr.",
+            "zh": "向某人求助",
+            "inEssay": "ask their teachers or parents for help",
+            "inEssayZh": "向他们的老师或父母求助"
+          },
+          {
+            "w": "while",
+            "pos": "conj.",
+            "zh": "而；然而（表示对比）",
+            "inEssay": "while 17% deal with problems by themselves",
+            "inEssayZh": "而 17% 的学生靠自己处理问题"
+          },
+          {
+            "w": "deal with",
+            "pos": "phr.",
+            "zh": "处理；应对",
+            "note": "过去式 dealt with",
+            "inEssay": "deal with problems",
+            "inEssayZh": "处理问题"
+          },
+          {
+            "w": "by oneself",
+            "pos": "phr.",
+            "zh": "靠自己；独自",
+            "note": "by themselves / by ourselves",
+            "inEssay": "by themselves",
+            "inEssayZh": "靠他们自己"
+          },
+          {
+            "w": "remaining",
+            "pos": "adj.",
+            "zh": "剩下的；其余的",
+            "inEssay": "The remaining 9%",
+            "inEssayZh": "剩下的 9%"
+          },
+          {
+            "w": "such as",
+            "pos": "phr.",
+            "zh": "例如；比如",
+            "inEssay": "such as searching online",
+            "inEssayZh": "比如上网搜索"
+          },
+          {
+            "w": "in my opinion",
+            "pos": "phr.",
+            "zh": "在我看来",
+            "inEssay": "In my opinion,",
+            "inEssayZh": "在我看来，"
+          },
+          {
+            "w": "if necessary",
+            "pos": "phr.",
+            "zh": "如果有必要的话",
+            "inEssay": "ask for help if necessary",
+            "inEssayZh": "必要时寻求帮助"
+          },
+          {
+            "w": "work out",
+            "pos": "phr.",
+            "zh": "解出；算出",
+            "inEssay": "I couldn't work out a difficult math problem",
+            "inEssayZh": "我解不出一道很难的数学题"
+          },
+          {
+            "w": "even after doing",
+            "pos": "phr.",
+            "zh": "即使在做了……之后",
+            "inEssay": "even after trying for an hour",
+            "inEssayZh": "即使试了一个小时之后"
+          },
+          {
+            "w": "explain sth. to sb.",
+            "pos": "phr.",
+            "zh": "向某人解释、讲解某事",
+            "inEssay": "she explained it to me patiently",
+            "inEssayZh": "她耐心地给我讲解了这道题"
+          },
+          {
+            "w": "not only … but also …",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "not only understood it … but also learned a useful method",
+            "inEssayZh": "不仅弄懂了这道题，还学到了一个有用的方法"
+          },
+          {
+            "w": "method",
+            "pos": "n.",
+            "zh": "方法",
+            "note": "= way",
+            "inEssay": "a useful method",
+            "inEssayZh": "一个有用的方法"
+          },
+          {
+            "w": "face",
+            "pos": "v.",
+            "zh": "面对",
+            "note": "bravely adv. 勇敢地",
+            "inEssay": "Let's face our problems bravely",
+            "inEssayZh": "让我们勇敢地面对问题"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "More than half of the students (52%) solve their problems by talking to their friends.",
+            "zh": "超过一半的学生（52%）通过和朋友交谈来解决问题。",
+            "pattern": "More than half of the students (百分数) + 谓语（复数）+ by doing …",
+            "note": "图表作文写最大的一项时，用“超过一半 / 大多数 + 括号数据”，既概括又准确。迁移：More than half of the students (60%) go to school by bike."
+          },
+          {
+            "en": "Another 22% ask their teachers or parents for help, while 17% deal with problems by themselves.",
+            "zh": "另有 22% 的学生向老师或父母求助，而 17% 的学生靠自己处理问题。",
+            "pattern": "Another A% do …, while B% do …",
+            "note": "while 连接两组形成对比的数据，一句顶两句。迁移：Another 30% like reading, while 10% prefer playing games."
+          },
+          {
+            "en": "In my opinion, we should first try to solve problems by ourselves and then ask for help if necessary.",
+            "zh": "在我看来，我们应该先试着自己解决问题，必要时再向别人求助。",
+            "pattern": "In my opinion, we should first do A and then do B if necessary.",
+            "note": "first … and then … 写出先后顺序，if necessary 交代条件，观点有分寸。迁移：In my opinion, we should first finish our homework and then play games if there is time."
+          },
+          {
+            "en": "Last month, I couldn't work out a difficult math problem even after trying for an hour.",
+            "zh": "上个月，有一道很难的数学题，我花了一个小时也没能解出来。",
+            "pattern": "… couldn't do sth. even after doing …",
+            "note": "even after doing 强调“努力过仍然不行”，写事例中的困难特别有力。迁移：I couldn't fall asleep even after counting sheep for an hour."
+          },
+          {
+            "en": "Finally, I not only understood it but also learned a useful method.",
+            "zh": "最后，我不仅弄懂了这道题，还学到了一个有用的方法。",
+            "pattern": "主语 + not only did A but also did B",
+            "note": "写事例的收获时用两层递进，结尾更有分量。迁移：I not only finished the work but also made a new friend."
+          }
+        ],
+        "officialNote": "原参考范文正文 116 词，图示信息齐全；其中把 22% 写成 About 22%，与图中的确切数据不一致，并用了 turn to other ways（turn to 后面通常接求助的对象，如 turn to sb. for help）。本范文数据与图示完全一致，your idea 部分按“观点 → 先自己尝试、再向老师求助的亲身事例”展开，正文 117 词。",
+        "wordCount": "正文 117 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "How do the students solve their problems?",
           "zh": "学生们是如何解决自己的问题的？",
           "words": [
@@ -6444,8 +7076,7 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "问题；难题"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
@@ -6468,11 +7099,6 @@ window.JINAN_PAPERS.push({
               "w": "questionnaire",
               "pos": "n.",
               "zh": "调查问卷"
-            },
-            {
-              "w": "give a questionnaire to sb",
-              "pos": "phr.",
-              "zh": "对某人进行问卷调查"
             }
           ]
         },
@@ -6485,11 +7111,6 @@ window.JINAN_PAPERS.push({
               "w": "meet a problem",
               "pos": "phr.",
               "zh": "遇到问题"
-            },
-            {
-              "w": "usually",
-              "pos": "adv.",
-              "zh": "通常"
             }
           ]
         },
@@ -6507,8 +7128,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "More than half of the students (52%) choose to solve their problems by talking to their friends, because peers understand each other easily.",
-          "zh": "超过一半的学生（52%）选择通过和朋友交谈来解决问题，因为同龄人之间很容易相互理解。",
+          "en": "More than half of the students (52%) solve their problems by talking to their friends.",
+          "zh": "超过一半的学生（52%）通过和朋友交谈来解决问题。",
           "words": [
             {
               "w": "more than half of",
@@ -6516,53 +7137,36 @@ window.JINAN_PAPERS.push({
               "zh": "超过一半的"
             },
             {
-              "w": "choose to do",
-              "pos": "phr.",
-              "zh": "选择做某事"
-            },
-            {
               "w": "by doing",
               "pos": "phr.",
-              "zh": "通过做某事"
+              "zh": "通过做某事（表示方式）"
             },
             {
-              "w": "peer",
-              "pos": "n.",
-              "zh": "同龄人；同伴"
-            },
-            {
-              "w": "each other",
-              "pos": "pron.",
-              "zh": "互相"
+              "w": "talk to",
+              "pos": "phr.",
+              "zh": "和……交谈"
             }
           ]
         },
         {
           "para": 3,
-          "en": "About 22% prefer asking their teachers or parents for help.",
-          "zh": "大约 22% 的学生更愿意向老师或父母求助。",
+          "en": "Another 22% ask their teachers or parents for help, while 17% deal with problems by themselves.",
+          "zh": "另有 22% 的学生向老师或父母求助，而 17% 的学生靠自己处理问题。",
           "words": [
             {
-              "w": "prefer doing",
-              "pos": "phr.",
-              "zh": "更喜欢做某事"
+              "w": "another",
+              "pos": "adj.",
+              "zh": "另外的；又一"
             },
             {
-              "w": "ask sb for help",
+              "w": "ask sb. for help",
               "pos": "phr.",
               "zh": "向某人求助"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Besides, 17% of them try to deal with difficulties by themselves, while the remaining 9% turn to other ways such as searching online or reading books.",
-          "zh": "此外，17% 的学生尝试靠自己应对困难，而剩下的 9% 则求助于其他方式，比如上网搜索或读书。",
-          "words": [
+            },
             {
-              "w": "besides",
-              "pos": "adv.",
-              "zh": "此外；而且"
+              "w": "while",
+              "pos": "conj.",
+              "zh": "而；然而（表示对比）"
             },
             {
               "w": "deal with",
@@ -6570,41 +7174,38 @@ window.JINAN_PAPERS.push({
               "zh": "处理；应对"
             },
             {
-              "w": "difficulty",
-              "pos": "n.",
-              "zh": "困难"
-            },
-            {
               "w": "by oneself",
               "pos": "phr.",
-              "zh": "独自；靠自己"
-            },
-            {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "而（表对比）"
-            },
+              "zh": "靠自己；独自"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The remaining 9% try other ways, such as searching online.",
+          "zh": "剩下 9% 的学生会尝试其他方法，比如上网搜索。",
+          "words": [
             {
               "w": "remaining",
               "pos": "adj.",
               "zh": "剩下的；其余的"
             },
             {
-              "w": "turn to",
-              "pos": "phr.",
-              "zh": "求助于；转向"
-            },
-            {
               "w": "such as",
               "pos": "phr.",
-              "zh": "例如"
+              "zh": "例如；比如"
+            },
+            {
+              "w": "search",
+              "pos": "v.",
+              "zh": "搜索；搜寻"
             }
           ]
         },
         {
           "para": 4,
-          "en": "In my opinion, combining independent thinking with asking for advice works best.",
-          "zh": "在我看来，把独立思考和征求意见结合起来效果最好。",
+          "en": "In my opinion, we should first try to solve problems by ourselves and then ask for help if necessary.",
+          "zh": "在我看来，我们应该先试着自己解决问题，必要时再向别人求助。",
           "words": [
             {
               "w": "in my opinion",
@@ -6612,82 +7213,77 @@ window.JINAN_PAPERS.push({
               "zh": "在我看来"
             },
             {
-              "w": "combine ... with ...",
+              "w": "if necessary",
               "pos": "phr.",
-              "zh": "把……与……结合起来"
+              "zh": "如果有必要的话"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Last month, I couldn't work out a difficult math problem even after trying for an hour.",
+          "zh": "上个月，有一道很难的数学题，我花了一个小时也没能解出来。",
+          "words": [
+            {
+              "w": "work out",
+              "pos": "phr.",
+              "zh": "解出；算出"
             },
             {
-              "w": "independent",
+              "w": "difficult",
               "pos": "adj.",
-              "zh": "独立的"
+              "zh": "困难的"
             },
             {
-              "w": "advice",
-              "pos": "n.",
-              "zh": "建议；意见"
-            },
-            {
-              "w": "work",
-              "pos": "v.",
-              "zh": "起作用；奏效"
+              "w": "even",
+              "pos": "adv.",
+              "zh": "甚至；即使"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Last month, I struggled with my English writing.",
-          "zh": "上个月，我在英语写作上遇到了困难。",
+          "en": "So I asked my teacher for help, and she explained it to me patiently.",
+          "zh": "于是我向老师求助，她耐心地给我讲解了这道题。",
           "words": [
             {
-              "w": "struggle with",
+              "w": "explain",
+              "pos": "v.",
+              "zh": "解释；讲解"
+            },
+            {
+              "w": "patiently",
+              "pos": "adv.",
+              "zh": "耐心地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Finally, I not only understood it but also learned a useful method.",
+          "zh": "最后，我不仅弄懂了这道题，还学到了一个有用的方法。",
+          "words": [
+            {
+              "w": "not only ... but also ...",
               "pos": "phr.",
-              "zh": "艰难应对；在……方面遇到困难"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "First, I analyzed my mistakes carefully on my own, and then I asked my teacher for suggestions.",
-          "zh": "首先，我自己仔细分析了错误，然后向老师征求了建议。",
-          "words": [
-            {
-              "w": "analyze",
-              "pos": "v.",
-              "zh": "分析"
+              "zh": "不仅……而且……"
             },
             {
-              "w": "mistake",
+              "w": "useful",
+              "pos": "adj.",
+              "zh": "有用的"
+            },
+            {
+              "w": "method",
               "pos": "n.",
-              "zh": "错误"
-            },
-            {
-              "w": "on one's own",
-              "pos": "phr.",
-              "zh": "独自；靠自己"
-            },
-            {
-              "w": "suggestion",
-              "pos": "n.",
-              "zh": "建议"
+              "zh": "方法"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Soon my writing improved a lot.",
-          "zh": "很快，我的写作水平就提高了很多。",
-          "words": [
-            {
-              "w": "improve",
-              "pos": "v.",
-              "zh": "提高；改善"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "I hope everyone can face problems bravely and find the right way to solve them!",
-          "zh": "希望大家都能勇敢地面对问题，并找到解决问题的正确方法！",
+          "para": 5,
+          "en": "Let's face our problems bravely and find the right ways to solve them.",
+          "zh": "让我们勇敢地面对问题，找到解决问题的正确方法吧。",
           "words": [
             {
               "w": "face",
@@ -6698,50 +7294,53 @@ window.JINAN_PAPERS.push({
               "w": "bravely",
               "pos": "adv.",
               "zh": "勇敢地"
-            },
-            {
-              "w": "the right way to do sth",
-              "pos": "phr.",
-              "zh": "做某事的正确方法"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Thank you!",
+          "zh": "谢谢大家！",
+          "words": []
         }
       ],
       "questions": [
         {
           "id": "81",
           "stem": "假如你是李华，下图是你校对200名学生进行问卷调查的结果。请你根据图示信息和要求，以“How do the students solve their problems?”为题，写一篇英语短文，并在下周的英语主题班会上发言。\n写作要求：\n1. 短文须包含上图所有信息，可适当发挥，使文章连贯；\n2. 文中不得出现考生的真实姓名、校名等信息；\n3. 词数100—120，开头已给出，不计入总词数。\n\nGood morning, everyone! I'm Li Hua. Last week our school gave a questionnaire to 200 students. The question was: \"When you meet a problem, what do you usually do?\" Here are the results.",
-          "answer": "How do the students solve their problems?\n\nGood morning, everyone! I'm Li Hua. Last week our school gave a questionnaire to 200 students. The question was: \"When you meet a problem, what do you usually do?\" Here are the results.\n\nMore than half of the students (52%) choose to solve their problems by talking to their friends, because peers understand each other easily. About 22% prefer asking their teachers or parents for help. Besides, 17% of them try to deal with difficulties by themselves, while the remaining 9% turn to other ways such as searching online or reading books.\n\nIn my opinion, combining independent thinking with asking for advice works best. Last month, I struggled with my English writing. First, I analyzed my mistakes carefully on my own, and then I asked my teacher for suggestions. Soon my writing improved a lot. I hope everyone can face problems bravely and find the right way to solve them!",
+          "answer": "How do the students solve their problems?\n    Good morning, everyone! I'm Li Hua. Last week our school gave a questionnaire to 200 students. The question was: \"When you meet a problem, what do you usually do?\" Here are the results.\n    More than half of the students (52%) solve their problems by talking to their friends. Another 22% ask their teachers or parents for help, while 17% deal with problems by themselves. The remaining 9% try other ways, such as searching online.\n    In my opinion, we should first try to solve problems by ourselves and then ask for help if necessary. Last month, I couldn't work out a difficult math problem even after trying for an hour. So I asked my teacher for help, and she explained it to me patiently. Finally, I not only understood it but also learned a useful method.\n    Let's face our problems bravely and find the right ways to solve them. Thank you!",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《How do the students solve their problems?》· 审题、结构与范文亮点",
+        "title": "书面表达《How do the students solve their problems?》· 审题、结构与满分范文",
         "corePoints": [
-          "审题要点：这是一篇根据调查结果写的班会发言稿，图中五项信息缺一不可——52% 和朋友交谈、22% 向老师或父母求助、17% 自己解决、9% 其他方式，以及 your idea（你的想法及事例）。介绍调查结果用一般现在时，叙述亲身事例用一般过去时。",
-          "结构：开头已给出（问候 + 调查背景 + Here are the results.）→ 第二段按比例从高到低介绍四种方式 → 第三段写自己的观点，并用一次亲身经历作论据 → 结尾发出号召。",
-          "数据表达句型：More than half of the students (52%) choose to ...；About 22% prefer doing ...；Besides, 17% of them try to ...；while the remaining 9% turn to ...。用 choose / prefer / try / turn to 轮换，避免重复 solve。",
-          "范文亮点：because peers understand each other easily 给出原因；such as searching online or reading books 把 other ways 具体化；combining independent thinking with asking for advice works best 观点鲜明；First ..., and then ... Soon ... 叙述事例条理清楚；结尾 I hope everyone can ... 回扣发言稿语境。",
-          "注意：文中不得出现真实姓名、校名（用题目给定的 Li Hua）；开头不计入词数，正文控制在 100—120 词（范文正文约 117 词）。"
+          "审题：这是根据调查结果写的班会发言稿，图中五项信息缺一不可——52% 和朋友交谈、22% 向老师或父母求助、17% 靠自己、9% 其他方式，以及 your idea（你的想法及事例）。标题和开头已给出，不计入词数，正文 100—120 词。",
+          "结构：开头（已给出，以 Here are the results. 结束）→ 第二段按比例从高到低介绍四组数据 → 第三段写自己的观点 + 一个亲身事例 → 结尾 Let's … Thank you!",
+          "数据句型：More than half of the students (52%) solve their problems by talking to their friends.；Another 22% ask their teachers or parents for help, while 17% deal with problems by themselves.；The remaining 9% try other ways, such as searching online.",
+          "观点和事例要对应：In my opinion, we should first try to solve problems by ourselves and then ask for help if necessary. → 自己试了一小时没解出（couldn't work out … even after trying for an hour）→ 向老师求助 → not only understood it but also learned a useful method。",
+          "时态与主谓一致：调查结果用一般现在时，事例用一般过去时；“百分数 + of + 复数名词”作主语，谓语用复数。"
         ],
         "vocabulary": [
           "questionnaire 调查问卷",
           "result 结果",
           "more than half of 超过一半的",
-          "peer 同龄人",
-          "prefer doing 更喜欢做",
-          "ask sb for help 向某人求助",
-          "deal with 处理；应对",
+          "solve 解决",
+          "ask sb. for help 向某人求助",
+          "while 而（表对比）",
+          "deal with 处理",
           "by oneself 靠自己",
           "remaining 剩下的",
-          "turn to 求助于",
           "such as 例如",
           "in my opinion 在我看来",
-          "combine ... with ... 把……与……结合",
-          "independent 独立的",
-          "struggle with 艰难应对"
+          "if necessary 必要时",
+          "work out 解出",
+          "explain 讲解",
+          "method 方法",
+          "face 面对",
+          "bravely 勇敢地"
         ],
-        "tips": "百分比可以写成 52% 或 fifty-two percent，主语是 students 时谓语用复数；写完数据后一定要写 your idea，最好配一个简短的亲身事例，这是这篇作文拉开分差的地方。"
+        "tips": "数据必须和图一致，不要随意加 about；solve / ask / deal with / try 轮换使用，避免重复。your idea 一定要配一个简短的亲身事例，这是这篇作文拉开分差的地方。"
       }
     }
   ]

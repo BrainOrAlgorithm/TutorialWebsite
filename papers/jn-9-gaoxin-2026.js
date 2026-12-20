@@ -73,6 +73,13 @@ window.JINAN_PAPERS.push({
               "be welcome to do sth 欢迎做某事",
               "explore v. 探索"
             ]
+          },
+          "stemZh": "谁可以参加这次中国艺术探索活动？",
+          "optionsZh": {
+            "A": "一名 12 岁的中学生。",
+            "B": "一名 19 岁的大学生。",
+            "C": "一名 8 岁的小学生。",
+            "D": "一位 25 岁的年轻教师。"
           }
         },
         {
@@ -108,6 +115,13 @@ window.JINAN_PAPERS.push({
               "lively figure 生动的形象",
               "work n. 作品"
             ]
+          },
+          "stemZh": "你可以怎样处理自己的中国面塑作品？",
+          "optionsZh": {
+            "A": "把它们留在教室里。",
+            "B": "把它们交给老师。",
+            "C": "下课后把它们带回家。",
+            "D": "在活动中把它们卖掉。"
           }
         },
         {
@@ -143,6 +157,13 @@ window.JINAN_PAPERS.push({
               "rice paper 宣纸",
               "taste v. 品尝"
             ]
+          },
+          "stemZh": "如果你想用热糖画一幅画，你应该选择哪节课？",
+          "optionsZh": {
+            "A": "9:00—10:30 的课。",
+            "B": "14:00—15:30 的课。",
+            "C": "10:45—12:00 的课。",
+            "D": "三节课中的任何一节。"
           }
         },
         {
@@ -178,6 +199,13 @@ window.JINAN_PAPERS.push({
               "both ... and ... 既……又……",
               "language n. 语言"
             ]
+          },
+          "stemZh": "这次活动需要什么样的志愿者？",
+          "optionsZh": {
+            "A": "擅长烹饪的志愿者。",
+            "B": "会教绘画的志愿者。",
+            "C": "会说两种语言的志愿者。",
+            "D": "住在少年宫附近的志愿者。"
           }
         },
         {
@@ -213,6 +241,13 @@ window.JINAN_PAPERS.push({
               "traditional adj. 传统的",
               "art n. 艺术"
             ]
+          },
+          "stemZh": "我们可能会在学校网站的哪个栏目读到这篇文章？",
+          "optionsZh": {
+            "A": "体育。",
+            "B": "人物。",
+            "C": "文化。",
+            "D": "科学。"
           }
         }
       ],
@@ -628,6 +663,13 @@ window.JINAN_PAPERS.push({
               "afford v. 买得起",
               "station master 站长"
             ]
+          },
+          "stemZh": "妈妈生病时，Peter、Roberta 和 Phyllis 是如何设法寻求帮助的？",
+          "optionsZh": {
+            "A": "通过去见站长。",
+            "B": "通过在车站等他们的爸爸。",
+            "C": "通过寻找一位更高明的医生。",
+            "D": "通过给那位老绅士写信。"
           }
         },
         {
@@ -663,6 +705,13 @@ window.JINAN_PAPERS.push({
               "pocket n. 口袋",
               "newspaper n. 报纸"
             ]
+          },
+          "stemZh": "第 6 段中画线词 it 指的是什么？",
+          "optionsZh": {
+            "A": "那则通知。",
+            "B": "那封信。",
+            "C": "那笔钱。",
+            "D": "那份报纸。"
           }
         },
         {
@@ -698,6 +747,13 @@ window.JINAN_PAPERS.push({
               "stranger n. 陌生人",
               "secret n. 秘密"
             ]
+          },
+          "stemZh": "关于这些东西，老绅士让孩子们怎么做？",
+          "optionsZh": {
+            "A": "尽快把钱还给他。",
+            "B": "告诉他们的妈妈，这些东西是一位朋友送的。",
+            "C": "永远对整件事保密。",
+            "D": "把这些东西交给站长。"
           }
         },
         {
@@ -733,6 +789,13 @@ window.JINAN_PAPERS.push({
               "trust v. 信任",
               "cure v. 治愈"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "孩子们的善良治好了他们生病的妈妈。",
+            "B": "孩子们因为信任一位陌生人而得到了他的帮助。",
+            "C": "孩子们在妈妈康复后把钱还给了老绅士。",
+            "D": "老绅士帮助孩子们，是因为他认识他们的爸爸。"
           }
         },
         {
@@ -769,6 +832,13 @@ window.JINAN_PAPERS.push({
               "careless adj. 粗心的",
               "strict adj. 严格的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述这位老绅士？",
+          "optionsZh": {
+            "A": "聪明而安静的。",
+            "B": "风趣而粗心的。",
+            "C": "勇敢而严格的。",
+            "D": "善良而热心的。"
           }
         }
       ],
@@ -1235,6 +1305,13 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "prefer doing sth 更喜欢做某事"
             ]
+          },
+          "stemZh": "作者是如何开始这篇文章的？",
+          "optionsZh": {
+            "A": "通过列举一些数字。",
+            "B": "通过提出一些问题。",
+            "C": "通过讲不同的笑话。",
+            "D": "通过对比不同的事实。"
           }
         },
         {
@@ -1270,6 +1347,13 @@ window.JINAN_PAPERS.push({
               "plant v. 种植",
               "Mars n. 火星"
             ]
+          },
+          "stemZh": "下列哪一项不是体现中国人“种菜基因”的事实？",
+          "optionsZh": {
+            "A": "中国人有丰富的务农经验。",
+            "B": "中国人已经在火星上种了土豆。",
+            "C": "中国士兵在岛礁上收获了 750 千克蔬菜。",
+            "D": "耶鲁大学的中国家长把长满杂草的荒地变成了菜地。"
           }
         },
         {
@@ -1309,7 +1393,8 @@ window.JINAN_PAPERS.push({
               "paragraph n. 段落",
               "with the development of 随着……的发展"
             ]
-          }
+          },
+          "stemZh": "这篇短文的正确结构是哪一项？（①=第 1 段，②=第 2 段，……）"
         },
         {
           "id": "34",
@@ -1344,6 +1429,13 @@ window.JINAN_PAPERS.push({
               "title n. 标题",
               "skill n. 技能"
             ]
+          },
+          "stemZh": "这篇文章合适的标题是什么？",
+          "optionsZh": {
+            "A": "“种菜基因”走向全球",
+            "B": "中国人的种植技能",
+            "C": "沙滩上的新鲜蔬菜",
+            "D": "中国工人在非洲生活得更好"
           }
         },
         {
@@ -1379,6 +1471,13 @@ window.JINAN_PAPERS.push({
               "proud adj. 自豪的",
               "kind-hearted adj. 善良的"
             ]
+          },
+          "stemZh": "作者在这篇文章中使用了什么语气？",
+          "optionsZh": {
+            "A": "礼貌的。",
+            "B": "自豪的。",
+            "C": "悲伤的。",
+            "D": "厌倦的。"
           }
         }
       ],
@@ -1834,6 +1933,13 @@ window.JINAN_PAPERS.push({
               "seafloor n. 海底",
               "remaining adj. 剩下的"
             ]
+          },
+          "stemZh": "第 1 段中为什么列出了一些数字？",
+          "optionsZh": {
+            "A": "为了介绍海洋有多重要。",
+            "B": "为了讨论为什么海洋动物还没有被发现。",
+            "C": "为了说明海洋覆盖了地球上很大的面积。",
+            "D": "为了表明我们对海洋只有很少的了解。"
           }
         },
         {
@@ -1869,6 +1975,13 @@ window.JINAN_PAPERS.push({
               "mark out 标出；画出",
               "secret n. 秘密"
             ]
+          },
+          "stemZh": "画线词“mapped”是什么意思？",
+          "optionsZh": {
+            "A": "标出；绘出",
+            "B": "寻找",
+            "C": "加速",
+            "D": "切碎"
           }
         },
         {
@@ -1904,6 +2017,13 @@ window.JINAN_PAPERS.push({
               "species n. 物种",
               "sea level 海平面"
             ]
+          },
+          "stemZh": "是什么让科学家改变了对深海的看法？",
+          "optionsZh": {
+            "A": "第一艘可驾驶的潜水艇建于 1620 年。",
+            "B": "人们在比他们原先认为的深得多的地方发现了生命。",
+            "C": "一台挖掘机器测绘了 80% 的海底。",
+            "D": "十年内发现了大约 4700 种新的陆地物种。"
           }
         },
         {
@@ -1939,6 +2059,13 @@ window.JINAN_PAPERS.push({
               "technology n. 技术",
               "freezing adj. 极冷的"
             ]
+          },
+          "stemZh": "从这篇文章中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "海底将在不久的将来被完全测绘出来。",
+            "B": "借助更好的技术，人们将会发现更多的海洋动物。",
+            "C": "由于困难重重，人们将停止探索深海。",
+            "D": "深海越深的地方越温暖。"
           }
         },
         {
@@ -1975,6 +2102,13 @@ window.JINAN_PAPERS.push({
               "climate change 气候变化",
               "depend on 取决于"
             ]
+          },
+          "stemZh": "这篇文章的主旨大意是什么？",
+          "optionsZh": {
+            "A": "卫星被广泛用于海洋探索。",
+            "B": "深海里的环境非常恶劣。",
+            "C": "深海探索很困难，但对人类很重要。",
+            "D": "许多未知的海洋动物正等待被发现。"
           }
         }
       ],
@@ -2372,31 +2506,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "We had to learn rules."
+          "text": "We had to learn rules.",
+          "zh": "我们必须学习规则。"
         },
         {
           "key": "B",
-          "text": "We don't speak at the same time."
+          "text": "We don't speak at the same time.",
+          "zh": "我们不会同时说话。"
         },
         {
           "key": "C",
-          "text": "Some people are always cutting in."
+          "text": "Some people are always cutting in.",
+          "zh": "有些人总是插话。"
         },
         {
           "key": "D",
-          "text": "Turn-taking doesn't come naturally."
+          "text": "Turn-taking doesn't come naturally.",
+          "zh": "轮流说话并不是与生俱来的。"
         },
         {
           "key": "E",
-          "text": "Everyone has got something to say about it."
+          "text": "Everyone has got something to say about it.",
+          "zh": "每个人对此都有话要说。"
         },
         {
           "key": "F",
-          "text": "None of these could happen without language."
+          "text": "None of these could happen without language.",
+          "zh": "没有语言，这些事情都不可能发生。"
         },
         {
           "key": "G",
-          "text": "We have learned all the sounds in our language."
+          "text": "We have learned all the sounds in our language.",
+          "zh": "我们已经学会了我们语言中所有的发音。"
         }
       ],
       "questions": [
@@ -2986,6 +3127,12 @@ window.JINAN_PAPERS.push({
               "Guess what? 你猜怎么着？",
               "spacewalk n. 太空行走"
             ]
+          },
+          "optionsZh": {
+            "A": "你在做什么？",
+            "B": "怎么了？",
+            "C": "你今天好吗？",
+            "D": "你今天有空吗？"
           }
         },
         {
@@ -3021,6 +3168,12 @@ window.JINAN_PAPERS.push({
               "hero n. 英雄",
               "amazing adj. 令人惊叹的"
             ]
+          },
+          "optionsZh": {
+            "A": "你为什么钦佩她呢？",
+            "B": "你是什么时候看的？",
+            "C": "她在哪里工作？",
+            "D": "她将会待多久？"
           }
         },
         {
@@ -3056,6 +3209,12 @@ window.JINAN_PAPERS.push({
               "not yet 还没有",
               "online adv. 在网上"
             ]
+          },
+          "optionsZh": {
+            "A": "你见过她本人吗？",
+            "B": "她喜欢太空食品吗？",
+            "C": "你听说过她吗？",
+            "D": "你知道她吃什么吗？"
           }
         },
         {
@@ -3091,6 +3250,12 @@ window.JINAN_PAPERS.push({
               "run out of 用完；耗尽",
               "power n. 电；电力"
             ]
+          },
+          "optionsZh": {
+            "A": "恐怕不行。",
+            "B": "我很乐意。",
+            "C": "这不要紧。",
+            "D": "没关系。"
           }
         },
         {
@@ -3126,6 +3291,12 @@ window.JINAN_PAPERS.push({
               "be late 迟到",
               "shall we ...? 我们……好吗？"
             ]
+          },
+          "optionsZh": {
+            "A": "谁会和我们一起去？",
+            "B": "我们怎么去那里？",
+            "C": "我们什么时候在哪儿见面？",
+            "D": "为什么不问问我们的老师呢？"
           }
         }
       ],
@@ -3390,6 +3561,13 @@ window.JINAN_PAPERS.push({
               "class play 班级舞台剧",
               "join in 参加"
             ]
+          },
+          "stemZh": "第 51 空：“这确实是展示你们______的好方法。”Lopez 老师说。",
+          "optionsZh": {
+            "A": "奖品（prize 的复数）",
+            "B": "能力（ability 的复数）",
+            "C": "结果（result 的复数）",
+            "D": "感受；感情（feeling 的复数）"
           }
         },
         {
@@ -3425,6 +3603,13 @@ window.JINAN_PAPERS.push({
               "perform v. 表演",
               "audience n. 观众"
             ]
+          },
+          "stemZh": "第 52 空：我开始______。我不想表演——尤其不想在观众面前表演！",
+          "optionsZh": {
+            "A": "练习",
+            "B": "分享",
+            "C": "移动；搬家",
+            "D": "担心"
           }
         },
         {
@@ -3460,6 +3645,13 @@ window.JINAN_PAPERS.push({
               "patiently adv. 耐心地",
               "Is something the matter? 出什么事了吗？"
             ]
+          },
+          "stemZh": "第 53 空：那天我回到家后，妈妈______问道：“Dion，你看起来有点不开心。出什么事了吗？”",
+          "optionsZh": {
+            "A": "冷淡地",
+            "B": "勇敢地",
+            "C": "轻柔地；温和地",
+            "D": "生气地"
           }
         },
         {
@@ -3495,6 +3687,13 @@ window.JINAN_PAPERS.push({
               "understand v. 理解",
               "something else 别的事情"
             ]
+          },
+          "stemZh": "第 54 空：我把舞台剧的事告诉了妈妈，她理解我的______。",
+          "optionsZh": {
+            "A": "难题；问题",
+            "B": "梦想",
+            "C": "错误",
+            "D": "承诺；诺言"
           }
         },
         {
@@ -3530,6 +3729,13 @@ window.JINAN_PAPERS.push({
               "ending n. 结局",
               "laugh at 因……而发笑"
             ]
+          },
+          "stemZh": "第 55 空：我给妈妈讲______的时候，她耐心地听着。",
+          "optionsZh": {
+            "A": "指导",
+            "B": "故事；（剧的）情节",
+            "C": "原因；理由",
+            "D": "选择"
           }
         },
         {
@@ -3565,6 +3771,13 @@ window.JINAN_PAPERS.push({
               "point to 指向",
               "painting n. 画；绘画作品"
             ]
+          },
+          "stemZh": "第 56 空：“______你画的这些画。”妈妈一边指着我房间的墙一边说。",
+          "optionsZh": {
+            "A": "看",
+            "B": "寻找",
+            "C": "分发；发出",
+            "D": "赠送；捐赠"
           }
         },
         {
@@ -3600,6 +3813,13 @@ window.JINAN_PAPERS.push({
               "scenery n. 舞台布景",
               "so conj. 所以"
             ]
+          },
+          "stemZh": "第 57 空：“你擅长画画，______也许你可以来画舞台布景。”",
+          "optionsZh": {
+            "A": "但是",
+            "B": "所以；因此",
+            "C": "如果；是否",
+            "D": "因为；当……时"
           }
         },
         {
@@ -3635,6 +3855,13 @@ window.JINAN_PAPERS.push({
               "in one's mind 在某人脑海中",
               "for a minute 一会儿"
             ]
+          },
+          "stemZh": "第 58 空：很快，我的脑海中就有了一个关于自己要做什么的______。",
+          "optionsZh": {
+            "A": "规则",
+            "B": "测试",
+            "C": "画面；图画",
+            "D": "课；教训"
           }
         },
         {
@@ -3670,6 +3897,13 @@ window.JINAN_PAPERS.push({
               "get to 到达",
               "manage to do sth 设法做成某事"
             ]
+          },
+          "stemZh": "第 59 空：第二天，我不能______到学校去告诉 Lopez 老师，我想为这部剧绘制舞台布景。",
+          "optionsZh": {
+            "A": "设法做到；管理",
+            "B": "同意",
+            "C": "拒绝",
+            "D": "等待"
           }
         },
         {
@@ -3705,6 +3939,13 @@ window.JINAN_PAPERS.push({
               "reply v. 回答",
               "do a great job 干得很出色"
             ]
+          },
+          "stemZh": "第 60 空：“Dion，这个主意多么______啊！”她回答说。",
+          "optionsZh": {
+            "A": "最近的",
+            "B": "奇怪的",
+            "C": "极好的；精彩的",
+            "D": "疯狂的；荒唐的"
           }
         },
         {
@@ -3740,6 +3981,13 @@ window.JINAN_PAPERS.push({
               "side n. 侧面；旁边",
               "stage n. 舞台"
             ]
+          },
+          "stemZh": "第 61 空：班级舞台剧演出的那天晚上，我在舞台一侧______了演出。",
+          "optionsZh": {
+            "A": "开始（start 的过去式）",
+            "B": "学习（learn 的过去式）",
+            "C": "写（write 的过去式）",
+            "D": "观看（watch 的过去式）"
           }
         },
         {
@@ -3775,6 +4023,13 @@ window.JINAN_PAPERS.push({
               "so ... that ... 如此……以至于……",
               "be busy with 忙于"
             ]
+          },
+          "stemZh": "第 62 空：舞台看起来棒极了，我对自己所做的一切工作都非常______。",
+          "optionsZh": {
+            "A": "满意的；高兴的",
+            "B": "厌倦的",
+            "C": "忙碌的",
+            "D": "耐心的"
           }
         },
         {
@@ -3810,6 +4065,13 @@ window.JINAN_PAPERS.push({
               "onto prep. 到……上",
               "backstage adv. 在后台"
             ]
+          },
+          "stemZh": "第 63 空：我______Lopez 老师走上了舞台。",
+          "optionsZh": {
+            "A": "派遣；送（send 的过去式）",
+            "B": "邀请（invite 的过去式）",
+            "C": "推（push 的过去式）",
+            "D": "跟随（follow 的过去式）"
           }
         },
         {
@@ -3845,6 +4107,13 @@ window.JINAN_PAPERS.push({
               "cheer v. 欢呼",
               "loudly adv. 大声地"
             ]
+          },
+          "stemZh": "第 64 空：她指了指舞台布景，观众们大声地鼓掌并______。",
+          "optionsZh": {
+            "A": "欢呼（cheer 的过去式）",
+            "B": "报道；报告（report 的过去式）",
+            "C": "回答（answer 的过去式）",
+            "D": "唱歌（sing 的过去式）"
           }
         },
         {
@@ -3880,6 +4149,13 @@ window.JINAN_PAPERS.push({
               "on stage 在舞台上",
               "effective adj. 有效的"
             ]
+          },
+          "stemZh": "第 65 空：我想，看到我站在舞台上，她感到很______。",
+          "optionsZh": {
+            "A": "有效的",
+            "B": "紧张的",
+            "C": "自豪的",
+            "D": "疲倦的"
           }
         }
       ],
@@ -5285,194 +5561,109 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "“工欲善其事，必先利其器。”学习亦是如此，掌握好的方法与策略，是提高效率的关键。学校微信公众号英语专栏正在开展 Smart Learning, Better Me 征文活动。请用英文写一篇短文为该专栏投稿。\n内容包括：\n1. 介绍你常用的至少两种学习方法；\n2. 说明这样做的理由。\n注意：1. 词数 100 词左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Smart Learning, Better Me\n\nAs the saying goes, \"Good tools are prerequisites to the successful execution of a job.\" In my opinion, smart learning methods are the key to improving our study efficiency and becoming better learners.\n\nFirst, I always draw mind maps after finishing each unit. By connecting key points together visually, I can understand difficult knowledge more clearly and remember it for a much longer time. Second, I keep a mistake notebook for every subject. Whenever I make a mistake, I write down both the right answer and the reason behind it. Reviewing this notebook before exams helps me avoid repeating the same errors and saves a lot of time.\n\nAll in all, working hard is important, but learning smartly makes our efforts pay off twice as much. Let's find the methods that suit us best and grow into better selves!",
+          "answer": "Smart Learning, Better Me\n    Good tools help workers do a better job, and good methods help us learn better. Here are two methods I often use.\n    First, I keep a mistake notebook. Whenever I get a question wrong, I write down the correct answer and the reason for the mistake. Reviewing it before exams helps me avoid making the same mistakes again.\n    Second, I read English aloud every morning. It improves my pronunciation and helps me remember new words more easily. It also makes me more confident when I speak English.\n    With these smart methods, I'm becoming a better learner day by day.",
           "score": 25,
           "knowledgePoint": "书面表达 · 学习方法介绍（方法 + 理由）",
-          "analysis": "**① 审题**：为学校微信公众号英语专栏 Smart Learning, Better Me 征文投稿；用第一人称，以一般现在时为主；两个必写要点：介绍至少两种自己常用的学习方法，并说明这样做的理由；100 词左右，不得出现真实的人名、校名。\n**② 谋篇**：三段式——开头引出话题（可呼应“工欲善其事，必先利其器”，点明好方法是提高效率的关键）→ 主体用 First / Second 分别写两种方法，每种方法后紧跟理由或效果（By doing ..., I can ... / ... helps me ...）→ 结尾总结，回扣题目 Better Me。\n**③ 语言**：用 by doing sth 说明方式，用 whenever 引导时间状语从句，用 help sb (to) do、avoid doing、the key to doing sth 等句型说明理由；First、Second、All in all 等连接词使行文连贯。\n**④ 范文亮点**：范文写了画思维导图（draw mind maps）和建错题本（keep a mistake notebook）两种方法，每种都说明了理由（理解更清楚、记得更久；避免重复犯错、节省时间），要点齐全；结尾“Let's find the methods that suit us best and grow into better selves!”呼应题目。范文正文约 140 词，考场上可适当精简到 100 词左右。",
+          "analysis": "**① 审题**：为学校微信公众号英语专栏 Smart Learning, Better Me 征文投稿；第一人称，以一般现在时为主。两个必写要点：介绍至少两种自己常用的学习方法，并说明这样做的理由；100 词左右，不得出现真实的人名、校名。\n**② 谋篇**：开头用类比呼应“工欲善其事，必先利其器”（Good tools help workers do a better job, and good methods help us learn better.）并预告两种方法 → 方法一：错题本（Whenever I get a question wrong, I write down …），理由：Reviewing it before exams helps me avoid making the same mistakes again. → 方法二：每天早上大声朗读英语，理由：改善发音、更容易记单词、说英语更自信 → 结尾 With these smart methods, I'm becoming a better learner day by day. 回扣 Better Me。\n**③ 语言**：whenever 时间状语从句、get … wrong、动名词作主语、avoid doing、read aloud、make sb. + 形容词、省略 that 的定语从句（two methods I often use）；First、Second、also 使行文连贯。\n**④ 词数**：本题满分范文全文 103 词（含标题），符合“100 词左右”。",
           "handout": {
-            "core": "方法一（First, ...）+ 理由 → 方法二（Second, ...）+ 理由 → 总结回扣 Better Me。",
-            "trap": "不要只罗列五六种方法而不写理由；“说明理由”是必写要点，每种方法都要有原因或效果。",
+            "core": "方法一（First, …）+ 理由 → 方法二（Second, …）+ 理由 → 总结回扣 Better Me。",
+            "trap": "不要只罗列五六种方法而不写理由；“说明理由”是必写要点，每种方法后都要紧跟原因或效果。",
             "vocab": [
-              "mind map 思维导图",
               "mistake notebook 错题本",
-              "efficiency 效率",
-              "avoid doing sth 避免做某事",
-              "pay off 得到回报"
+              "read aloud 朗读",
+              "avoid doing 避免做",
+              "pronunciation 发音",
+              "confident 自信的"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《Smart Learning, Better Me》· 学习方法类作文讲义",
+        "title": "书面表达《Smart Learning, Better Me》· 学习方法类作文满分讲义",
         "corePoints": [
-          "审题要点：征文投稿，第一人称、一般现在时为主；必写两点——至少两种常用学习方法 + 这样做的理由；100 词左右；不出现真实人名、校名。",
-          "结构：开头引出话题（好方法是提高效率的关键）→ 主体 First / Second 写两种方法，每种方法紧跟理由或效果 → 结尾总结并回扣 Better Me。",
-          "高分句型：As the saying goes, ... / In my opinion, ... is the key to doing ... / By doing ..., I can ... / Whenever I ..., I ... / Doing ... helps me avoid ... / All in all, ... / Let's ...",
-          "可选的学习方法词块：draw mind maps 画思维导图；keep a mistake notebook 建错题本；make word cards 做单词卡；read aloud 大声朗读；take notes 记笔记；make a study plan 制订学习计划；review regularly 定期复习；ask teachers for help 向老师请教。",
-          "范文亮点：两种方法都配有具体理由（理解更清楚、记得更久；避免重复犯错、节省时间），用 By connecting ...、Whenever ...、Reviewing ... helps me ... 等句型，结尾 grow into better selves 呼应题目。"
+          "审题两要点，缺一不可：① 介绍你常用的至少两种学习方法；② 说明这样做的理由——每种方法后面都要紧跟理由或效果。征文投稿，第一人称，一般现在时为主；100 词左右；不出现真实人名、校名。",
+          "结构：开头用类比呼应“工欲善其事，必先利其器”（Good tools help workers do a better job, and good methods help us learn better. Here are two methods I often use.）→ 方法一 + 理由（First, I keep a mistake notebook. … helps me avoid making the same mistakes again.）→ 方法二 + 理由（Second, I read English aloud every morning. It improves … It also makes me …）→ 结尾回扣 Better Me。",
+          "每种方法都按“做法 → 理由”写：做法具体（记什么、什么时候做），理由实在（避免再犯错、改善发音、记单词、更自信）。",
+          "高分句型：Whenever I …, I …；Reviewing it before exams helps me avoid making …；It also makes me more confident when …；With these smart methods, I'm becoming a better learner day by day.",
+          "可替换的方法词块：take notes 记笔记；make word cards 做单词卡；make a study plan 制订学习计划；ask teachers for help 向老师请教；learn in groups 小组学习。"
         ],
         "vocabulary": [
           "method 方法",
-          "efficiency 效率",
-          "the key to doing sth 做某事的关键",
-          "mind map 思维导图",
-          "connect 连接；联系",
-          "key point 要点",
+          "tool 工具",
           "mistake notebook 错题本",
-          "subject 学科",
           "whenever 每当",
+          "get … wrong 做错",
           "write down 写下",
+          "the reason for ……的原因",
           "review 复习",
-          "avoid doing sth 避免做某事",
-          "all in all 总之",
-          "pay off 得到回报",
-          "suit 适合"
+          "avoid doing 避免做",
+          "read aloud 朗读",
+          "improve 提高；改善",
+          "pronunciation 发音",
+          "confident 自信的",
+          "learner 学习者",
+          "day by day 一天天地"
         ],
-        "tips": "范文正文约 140 词，用于学习结构和句型；考场上控制在 100 词左右，每种方法写清“做法 + 理由”即可。开头的谚语可以换成更简单的主题句，例如 Good learning methods can help us learn better."
+        "tips": "写两种方法、讲透理由比罗列五六种方法更好。开头不必硬译名言，一个简单的类比就能呼应题目。全文以 90–110 词为宜（本范文含标题 103 词）；不出现真实的人名、校名。"
       },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "Smart Learning, Better Me",
-          "zh": "聪明学习，更好的我",
+          "zh": "聪明学习，成就更好的自己",
           "words": [
             {
               "w": "smart",
               "pos": "adj.",
               "zh": "聪明的；明智的"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "As the saying goes, \"Good tools are prerequisites to the successful execution of a job.\"",
-          "zh": "俗话说：“工欲善其事，必先利其器。”",
+          "en": "Good tools help workers do a better job, and good methods help us learn better.",
+          "zh": "好的工具能帮助工人把活干得更好，好的方法也能帮助我们学得更好。",
           "words": [
-            {
-              "w": "as the saying goes",
-              "pos": "phr.",
-              "zh": "正如俗话所说"
-            },
             {
               "w": "tool",
               "pos": "n.",
               "zh": "工具"
             },
             {
-              "w": "prerequisite",
+              "w": "worker",
               "pos": "n.",
-              "zh": "前提；先决条件"
-            },
-            {
-              "w": "execution",
-              "pos": "n.",
-              "zh": "执行；完成"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "In my opinion, smart learning methods are the key to improving our study efficiency and becoming better learners.",
-          "zh": "在我看来，聪明的学习方法是提高学习效率、成为更好的学习者的关键。",
-          "words": [
-            {
-              "w": "in my opinion",
-              "pos": "phr.",
-              "zh": "在我看来"
+              "zh": "工人"
             },
             {
               "w": "method",
               "pos": "n.",
               "zh": "方法"
-            },
-            {
-              "w": "the key to doing sth",
-              "pos": "phr.",
-              "zh": "做某事的关键"
-            },
-            {
-              "w": "efficiency",
-              "pos": "n.",
-              "zh": "效率"
-            },
-            {
-              "w": "learner",
-              "pos": "n.",
-              "zh": "学习者"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "First, I always draw mind maps after finishing each unit.",
-          "zh": "首先，我每学完一个单元，总会画思维导图。",
-          "words": [
-            {
-              "w": "mind map",
-              "pos": "phr.",
-              "zh": "思维导图"
-            },
-            {
-              "w": "finish doing sth",
-              "pos": "phr.",
-              "zh": "完成某事"
-            },
-            {
-              "w": "unit",
-              "pos": "n.",
-              "zh": "单元"
-            }
-          ]
+          "para": 2,
+          "en": "Here are two methods I often use.",
+          "zh": "下面是我常用的两种方法。",
+          "words": []
         },
         {
           "para": 3,
-          "en": "By connecting key points together visually, I can understand difficult knowledge more clearly and remember it for a much longer time.",
-          "zh": "通过把要点直观地联系在一起，我能更清楚地理解难懂的知识，并且记得更久。",
-          "words": [
-            {
-              "w": "by doing sth",
-              "pos": "phr.",
-              "zh": "通过做某事"
-            },
-            {
-              "w": "connect",
-              "pos": "v.",
-              "zh": "连接；联系"
-            },
-            {
-              "w": "key point",
-              "pos": "phr.",
-              "zh": "要点；重点"
-            },
-            {
-              "w": "visually",
-              "pos": "adv.",
-              "zh": "直观地；视觉上"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Second, I keep a mistake notebook for every subject.",
-          "zh": "其次，我为每门学科都准备了一个错题本。",
+          "en": "First, I keep a mistake notebook.",
+          "zh": "第一，我准备了一个错题本。",
           "words": [
             {
               "w": "mistake notebook",
-              "pos": "phr.",
-              "zh": "错题本"
-            },
-            {
-              "w": "subject",
               "pos": "n.",
-              "zh": "学科；科目"
+              "zh": "错题本"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Whenever I make a mistake, I write down both the right answer and the reason behind it.",
-          "zh": "每当我做错题时，我都会把正确答案和出错的原因都写下来。",
+          "en": "Whenever I get a question wrong, I write down the correct answer and the reason for the mistake.",
+          "zh": "每当我做错一道题，我就把正确答案和出错的原因写下来。",
           "words": [
             {
               "w": "whenever",
@@ -5480,9 +5671,9 @@ window.JINAN_PAPERS.push({
               "zh": "每当；无论何时"
             },
             {
-              "w": "make a mistake",
+              "w": "get … wrong",
               "pos": "phr.",
-              "zh": "犯错"
+              "zh": "把……弄错；做错"
             },
             {
               "w": "write down",
@@ -5490,16 +5681,21 @@ window.JINAN_PAPERS.push({
               "zh": "写下；记下"
             },
             {
+              "w": "correct",
+              "pos": "adj.",
+              "zh": "正确的"
+            },
+            {
               "w": "reason",
               "pos": "n.",
-              "zh": "原因"
+              "zh": "原因；理由"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Reviewing this notebook before exams helps me avoid repeating the same errors and saves a lot of time.",
-          "zh": "考试前复习这个错题本，能帮助我避免重复犯同样的错误，还能节省很多时间。",
+          "en": "Reviewing it before exams helps me avoid making the same mistakes again.",
+          "zh": "考试前复习错题本，能帮我避免再犯同样的错误。",
           "words": [
             {
               "w": "review",
@@ -5507,62 +5703,435 @@ window.JINAN_PAPERS.push({
               "zh": "复习"
             },
             {
-              "w": "avoid doing sth",
+              "w": "avoid doing sth.",
               "pos": "phr.",
               "zh": "避免做某事"
             },
             {
-              "w": "repeat",
-              "pos": "v.",
-              "zh": "重复"
-            },
-            {
-              "w": "error",
-              "pos": "n.",
-              "zh": "错误"
+              "w": "make mistakes",
+              "pos": "phr.",
+              "zh": "犯错误"
             }
           ]
         },
         {
           "para": 4,
-          "en": "All in all, working hard is important, but learning smartly makes our efforts pay off twice as much.",
-          "zh": "总之，努力学习固然重要，但聪明地学习能让我们的努力得到加倍的回报。",
+          "en": "Second, I read English aloud every morning.",
+          "zh": "第二，我每天早上大声朗读英语。",
           "words": [
             {
-              "w": "all in all",
+              "w": "read aloud",
               "pos": "phr.",
-              "zh": "总之"
-            },
-            {
-              "w": "effort",
-              "pos": "n.",
-              "zh": "努力"
-            },
-            {
-              "w": "pay off",
-              "pos": "phr.",
-              "zh": "得到回报；取得成功"
+              "zh": "朗读；出声地读"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Let's find the methods that suit us best and grow into better selves!",
-          "zh": "让我们找到最适合自己的方法，成长为更好的自己吧！",
+          "en": "It improves my pronunciation and helps me remember new words more easily.",
+          "zh": "这能改善我的发音，还能帮我更轻松地记住新单词。",
           "words": [
             {
-              "w": "suit",
+              "w": "improve",
               "pos": "v.",
-              "zh": "适合"
+              "zh": "提高；改善"
             },
             {
-              "w": "grow into",
+              "w": "pronunciation",
+              "pos": "n.",
+              "zh": "发音"
+            },
+            {
+              "w": "easily",
+              "pos": "adv.",
+              "zh": "容易地；轻松地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It also makes me more confident when I speak English.",
+          "zh": "它还让我在说英语时更加自信。",
+          "words": [
+            {
+              "w": "make sb. + adj.",
               "pos": "phr.",
-              "zh": "成长为"
+              "zh": "使某人……"
+            },
+            {
+              "w": "confident",
+              "pos": "adj.",
+              "zh": "自信的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "With these smart methods, I'm becoming a better learner day by day.",
+          "zh": "有了这些聪明的学习方法，我正一天天成为更好的学习者。",
+          "words": [
+            {
+              "w": "learner",
+              "pos": "n.",
+              "zh": "学习者"
+            },
+            {
+              "w": "day by day",
+              "pos": "phr.",
+              "zh": "一天天地；逐日"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "征文投稿（说明 + 议论）· 介绍学习方法并说明理由：本质是“方法一 + 理由，方法二 + 理由”，前面引出话题，后面总结",
+          "audience": "学校微信公众号英语专栏 Smart Learning, Better Me 的读者——同学们。所以方法要具体、实用，别人读完能照着做",
+          "person": "第一人称（I / my）介绍自己常用的方法；开头讲普遍道理时用 us",
+          "tense": "通篇一般现在时：介绍经常使用的方法（keep, write down, read）和它们的作用（helps, improves, makes）都是习惯和规律；结尾用现在进行时 I'm becoming 配合 day by day，表示“正在一天天变好”",
+          "wordLimit": "100 词左右，“左右”按 90–110 词把握。原题没有给出标题，范文以征文名称 Smart Learning, Better Me 作标题，标题的 4 个词也计入：全文 103 词；不算标题，正文 99 词，两种算法都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "引出话题：呼应“工欲善其事，必先利其器”，点出要介绍的两种常用方法",
+              "quote": [
+                "Good tools help workers do a better job, and good methods help us learn better.",
+                "Here are two methods I often use."
+              ]
+            },
+            {
+              "point": "要点 1 · 方法①：建错题本（是什么 + 具体怎么做）",
+              "quote": [
+                "First, I keep a mistake notebook.",
+                "Whenever I get a question wrong, I write down the correct answer and the reason for the mistake."
+              ]
+            },
+            {
+              "point": "要点 2 · 方法①的理由",
+              "quote": "Reviewing it before exams helps me avoid making the same mistakes again."
+            },
+            {
+              "point": "要点 1 · 方法②：每天早上大声朗读英语",
+              "quote": "Second, I read English aloud every morning."
+            },
+            {
+              "point": "要点 2 · 方法②的理由（两条）",
+              "quote": [
+                "It improves my pronunciation and helps me remember new words more easily.",
+                "It also makes me more confident when I speak English."
+              ]
+            }
+          ],
+          "notes": [
+            "题目要求介绍“你常用的至少两种”学习方法：用一般现在时加 often / whenever / every morning 写成习惯，并用 First / Second 标清楚。",
+            "要点 2“说明这样做的理由”最容易漏：每种方法后面都要紧跟理由或效果（helps me avoid …；improves …；makes me …），不能只罗列方法。",
+            "两种方法最好不同类型：一种是复习巩固（错题本），一种是朗读表达（大声读英语），内容不重复，理由也不会雷同。",
+            "开头可以呼应题目引语“工欲善其事，必先利其器”，但不必硬译名言：用一个简单的类比 Good tools help workers …, and good methods help us … 就能把意思说清楚。",
+            "原题没有给标题，可以用征文名称 Smart Learning, Better Me 作标题，结尾回扣 Better Me。",
+            "不得出现真实的人名、校名等相关信息。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段 · 引出话题（2 句，约 20 词）",
+            "content": "类比句（好工具帮工人，好方法帮我们）→ 过渡句（下面是我常用的两种方法）。",
+            "purpose": "呼应题目引语“工欲善其事，必先利其器”，开门见山引出“方法”，并预告下文有两种方法。"
+          },
+          {
+            "part": "第 2 段 · 方法一：错题本（3 句，约 35 词）",
+            "content": "方法（First, I keep a mistake notebook.）→ 具体做法（每次做错题都记答案和原因）→ 理由（考前复习，避免再犯）。",
+            "purpose": "完成要点 1、2 的第一组：“做法 → 理由”的顺序，读者可以照着做。"
+          },
+          {
+            "part": "第 3 段 · 方法二：大声朗读（3 句，约 30 词）",
+            "content": "方法（Second, I read English aloud every morning.）→ 理由一（发音、记单词）→ 理由二（说英语更自信）。",
+            "purpose": "完成要点 1、2 的第二组；两个理由让说明更充分，也和第一段的句式错开。"
+          },
+          {
+            "part": "第 4 段 · 结尾（1 句）",
+            "content": "With these smart methods, I'm becoming a better learner day by day.",
+            "purpose": "总结两种方法，smart 和 better learner 回扣标题 Smart Learning, Better Me。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "写标题和开头：用类比呼应“工欲善其事，必先利其器”",
+            "detail": "标题用征文名称 Smart Learning, Better Me。开头要呼应题目的引语，但“工欲善其事，必先利其器”很难直译，硬背生僻译文反而容易出错。换成一个简单的类比：Good tools help workers do a better job, and good methods help us learn better.——两个 help sb. do sth. 并列，前半句讲“器”（工具），后半句讲学习方法，意思完全对上，而且用的都是熟词。",
+            "write": [
+              "Smart Learning, Better Me",
+              "Good tools help workers do a better job, and good methods help us learn better."
+            ],
+            "why": "开头呼应题目引语，点明“好方法是提高效率的关键”；句子简单准确，不会因为硬译名言而丢分。"
+          },
+          {
+            "title": "一句过渡，预告“下面介绍两种方法”",
+            "detail": "Here are two methods I often use.——Here are + 复数名词；I often use 是省略了关系代词 that 的定语从句，修饰 methods；often 点出“常用”，正好对应题目的“你常用的”。阅卷老师读到这里就知道：下面会有两种方法。",
+            "write": "Here are two methods I often use.",
+            "why": "过渡清楚，紧扣“常用的至少两种学习方法”这一要求。"
+          },
+          {
+            "title": "方法一：先说“是什么”，再说“具体怎么做”",
+            "detail": "First, I keep a mistake notebook.——keep a notebook 意为“记一个本子、准备一个本子”，mistake notebook 就是“错题本”。紧接着写具体做法：Whenever I get a question wrong, I write down the correct answer and the reason for the mistake.——whenever（每当）引导时间状语从句，说明这是一贯的习惯；get a question wrong 意为“做错一道题”；write down 的宾语有两样：正确答案 + 出错的原因。",
+            "write": [
+              "First, I keep a mistake notebook.",
+              "Whenever I get a question wrong, I write down the correct answer and the reason for the mistake."
+            ],
+            "why": "方法具体到“记什么”，读者可以照着做；whenever 从句是九年级常用的得分结构。"
+          },
+          {
+            "title": "方法一的理由：用动名词作主语说出效果",
+            "detail": "题目要求“说明这样做的理由”，所以方法后面必须紧跟理由：Reviewing it before exams helps me avoid making the same mistakes again.——动名词短语 Reviewing it before exams 作主语，谓语用单数 helps；help sb. do sth.；avoid doing sth.（避免做某事），avoid 后面接动名词 making。理由很实在：考前复习错题本，就不会再犯同样的错误。",
+            "write": "Reviewing it before exams helps me avoid making the same mistakes again.",
+            "why": "理由紧跟方法，要点 2 落到实处；动名词作主语 + avoid doing 让语言更丰富。"
+          },
+          {
+            "title": "方法二：大声朗读，并给出两个理由",
+            "detail": "第二种方法换一个类型：Second, I read English aloud every morning.——read aloud 意为“朗读”（aloud 是副词“出声地”）；every morning 写出“常用”。理由一：It improves my pronunciation and helps me remember new words more easily.——It 指“每天早上大声朗读”这件事；improves 和 helps 两个谓语并列，第三人称单数都加 -s。理由二：It also makes me more confident when I speak English.——make sb. + 形容词（使某人……），when 从句说明在什么场合更自信。",
+            "write": [
+              "Second, I read English aloud every morning.",
+              "It improves my pronunciation and helps me remember new words more easily.",
+              "It also makes me more confident when I speak English."
+            ],
+            "why": "方法二配了两个理由（发音和记单词 + 自信），说明更充分，也避免两段句式雷同；also 让两个理由衔接自然。"
+          },
+          {
+            "title": "结尾一句：总结两种方法，回扣标题",
+            "detail": "With these smart methods, I'm becoming a better learner day by day.——With these smart methods 总结上文的两种方法，smart 呼应标题的 Smart Learning；现在进行时 I'm becoming 配合 day by day（一天天地），表示“正在不断进步”；a better learner 呼应标题的 Better Me。",
+            "write": "With these smart methods, I'm becoming a better learner day by day.",
+            "why": "首尾呼应，主题再次突出；一句收尾，干脆不拖沓。"
+          },
+          {
+            "title": "交卷前全文自查",
+            "detail": "逐项检查：① 要点——两种常用方法（错题本、大声朗读）是否都有，各自是否都跟着理由；② 时态——介绍方法用一般现在时，第三人称单数 helps、improves、makes 的 -s 没有漏；③ 词数——全文 103 词（含标题），在 90–110 词之间；④ 拼写——whenever、correct、pronunciation（不是 pronounciation）、confident、learner；⑤ 没有出现真实的人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，最后一步把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇运用准确，有一定的丰富性；上下文连贯；完全达到写作目的。下面逐条对照，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "两个要点都有明确的句子对应：方法（First, I keep a mistake notebook. / Second, I read English aloud every morning.，满足“至少两种”）；理由（方法一：helps me avoid making the same mistakes again；方法二：improves my pronunciation、helps me remember new words、makes me more confident）。开头呼应题目引语，结尾回扣 Better Me，完全切题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构丰富而自然：help sb. do sth.、省略 that 的定语从句（two methods I often use）、whenever 时间状语从句、get … wrong、动名词作主语（Reviewing it before exams helps …）、avoid doing、make sb. + 形容词、when 从句、现在进行时 + day by day。用词准确：mistake notebook、write down、read aloud、pronunciation、confident、learner。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段：引出话题 → 方法一 + 理由 → 方法二 + 理由 → 总结。First / Second 分层；每种方法都按“做法 → 理由”的顺序写；Here are two methods … 承上启下，With these smart methods … 总结全文。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "投稿短文，有标题；第一人称介绍自己的真实做法，具体、可模仿；语气积极，切合 Smart Learning, Better Me 的主题。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 103 词（含标题；不算标题 99 词），符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I use many methods, such as taking notes, reading aloud, making word cards, keeping a mistake notebook and asking teachers for help.",
+            "right": "First, I keep a mistake notebook. … Reviewing it before exams helps me avoid making the same mistakes again.",
+            "why": "题目要求“说明这样做的理由”，罗列五六种方法却不讲理由，等于漏掉第 2 个要点；写两种、讲透更好。"
+          },
+          {
+            "wrong": "Reviewing it before exams help me avoid to make the same mistakes.",
+            "right": "Reviewing it before exams helps me avoid making the same mistakes again.",
+            "why": "动名词短语作主语，谓语用单数 helps；avoid 后面接动名词 doing，不接不定式。"
+          },
+          {
+            "wrong": "I read English loudly every morning.",
+            "right": "I read English aloud every morning.",
+            "why": "read aloud（出声朗读）是固定搭配；loudly 强调“声音很大、吵闹”。"
+          },
+          {
+            "wrong": "It makes me more confidence when I speak English.",
+            "right": "It also makes me more confident when I speak English.",
+            "why": "make sb. + 形容词；confident 是形容词“自信的”，confidence 是名词“信心”。"
+          },
+          {
+            "wrong": "Every time I make a mistake, I will write down it.",
+            "right": "Whenever I get a question wrong, I write down the correct answer and the reason for the mistake.",
+            "why": "介绍习惯用一般现在时，不用 will；write down 的宾语是代词时要放中间（write it down）。"
+          },
+          {
+            "wrong": "As the saying goes, \"Good tools are prerequisites to the successful execution of a job.\"",
+            "right": "Good tools help workers do a better job, and good methods help us learn better.",
+            "why": "名言硬译容易出错、又占词数；用九年级熟悉的词说一个类比，意思一样清楚。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "smart",
+            "pos": "adj.",
+            "zh": "聪明的；明智的",
+            "inEssay": "With these smart methods",
+            "inEssayZh": "有了这些聪明的学习方法"
+          },
+          {
+            "w": "tool",
+            "pos": "n.",
+            "zh": "工具",
+            "inEssay": "Good tools help workers do a better job",
+            "inEssayZh": "好的工具能帮助工人把活干得更好"
+          },
+          {
+            "w": "method",
+            "pos": "n.",
+            "zh": "方法",
+            "note": "a method of doing sth. 做某事的方法",
+            "inEssay": "Here are two methods I often use.",
+            "inEssayZh": "下面是我常用的两种方法。"
+          },
+          {
+            "w": "mistake notebook",
+            "pos": "n.",
+            "zh": "错题本",
+            "note": "keep a mistake notebook 准备一个错题本",
+            "inEssay": "I keep a mistake notebook",
+            "inEssayZh": "我准备了一个错题本"
+          },
+          {
+            "w": "whenever",
+            "pos": "conj.",
+            "zh": "每当；无论何时",
+            "inEssay": "Whenever I get a question wrong",
+            "inEssayZh": "每当我做错一道题"
+          },
+          {
+            "w": "get … wrong",
+            "pos": "phr.",
+            "zh": "把……弄错；做错",
+            "note": "get … right 做对",
+            "inEssay": "get a question wrong",
+            "inEssayZh": "做错一道题"
+          },
+          {
+            "w": "write down",
+            "pos": "phr.",
+            "zh": "写下；记下",
+            "note": "宾语是代词时放中间：write it down",
+            "inEssay": "I write down the correct answer",
+            "inEssayZh": "我把正确答案写下来"
+          },
+          {
+            "w": "the reason for …",
+            "pos": "phr.",
+            "zh": "……的原因",
+            "inEssay": "the reason for the mistake",
+            "inEssayZh": "出错的原因"
+          },
+          {
+            "w": "review",
+            "pos": "v.",
+            "zh": "复习",
+            "inEssay": "Reviewing it before exams",
+            "inEssayZh": "考试前复习错题本"
+          },
+          {
+            "w": "avoid doing sth.",
+            "pos": "phr.",
+            "zh": "避免做某事",
+            "inEssay": "avoid making the same mistakes again",
+            "inEssayZh": "避免再犯同样的错误"
+          },
+          {
+            "w": "read aloud",
+            "pos": "phr.",
+            "zh": "朗读；出声地读",
+            "note": "aloud 出声地；loudly 大声地（强调响）",
+            "inEssay": "I read English aloud every morning.",
+            "inEssayZh": "我每天早上大声朗读英语。"
+          },
+          {
+            "w": "improve",
+            "pos": "v.",
+            "zh": "提高；改善",
+            "inEssay": "It improves my pronunciation",
+            "inEssayZh": "这能改善我的发音"
+          },
+          {
+            "w": "pronunciation",
+            "pos": "n.",
+            "zh": "发音",
+            "note": "pronounce v. 发音（注意两词拼写不同）",
+            "inEssay": "my pronunciation",
+            "inEssayZh": "我的发音"
+          },
+          {
+            "w": "make sb. + adj.",
+            "pos": "phr.",
+            "zh": "使某人……",
+            "inEssay": "It also makes me more confident",
+            "inEssayZh": "它还让我更加自信"
+          },
+          {
+            "w": "confident",
+            "pos": "adj.",
+            "zh": "自信的",
+            "note": "confidence n. 信心",
+            "inEssay": "more confident when I speak English",
+            "inEssayZh": "在说英语时更加自信"
+          },
+          {
+            "w": "learner",
+            "pos": "n.",
+            "zh": "学习者",
+            "inEssay": "a better learner",
+            "inEssayZh": "更好的学习者"
+          },
+          {
+            "w": "day by day",
+            "pos": "phr.",
+            "zh": "一天天地；逐日",
+            "inEssay": "I'm becoming a better learner day by day",
+            "inEssayZh": "我正一天天成为更好的学习者"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Good tools help workers do a better job, and good methods help us learn better.",
+            "zh": "好的工具能帮助工人把活干得更好，好的方法也能帮助我们学得更好。",
+            "pattern": "A help sb. do …, and B help sb. do …（类比句）",
+            "note": "用类比引出话题，既呼应谚语又不必硬译。迁移：Good food keeps our bodies healthy, and good books keep our minds rich."
+          },
+          {
+            "en": "Whenever I get a question wrong, I write down the correct answer and the reason for the mistake.",
+            "zh": "每当我做错一道题，我就把正确答案和出错的原因写下来。",
+            "pattern": "Whenever …, I …（介绍习惯做法）",
+            "note": "whenever 强调“每次都这样”，写学习习惯很合适。迁移：Whenever I meet a new word, I look it up in the dictionary."
+          },
+          {
+            "en": "Reviewing it before exams helps me avoid making the same mistakes again.",
+            "zh": "考试前复习错题本，能帮我避免再犯同样的错误。",
+            "pattern": "Doing … helps me avoid doing …（动名词作主语）",
+            "note": "说明做法的好处。迁移：Getting up early helps me avoid being late for school."
+          },
+          {
+            "en": "It also makes me more confident when I speak English.",
+            "zh": "它还让我在说英语时更加自信。",
+            "pattern": "It (also) makes me + 形容词比较级 + when …",
+            "note": "补充第二个理由。迁移：Running every day makes me more energetic in class."
+          },
+          {
+            "en": "With these smart methods, I'm becoming a better learner day by day.",
+            "zh": "有了这些聪明的学习方法，我正一天天成为更好的学习者。",
+            "pattern": "With …, I'm becoming … day by day.",
+            "note": "结尾总结并回扣标题。迁移：With my teacher's help, I'm becoming more confident day by day."
+          }
+        ],
+        "officialNote": "原参考范文全文（含标题）143 词，明显超出“100 词左右”的要求（按 90–110 词把握）；开头引用的谚语译文含 prerequisite、execution 等课标外词汇。本范文写错题本、大声朗读两种方法，每种方法后都紧跟理由，开头用一个简单的类比呼应“工欲善其事，必先利其器”，全文 103 词（含标题）。",
+        "wordCount": "全文 103 词"
+      },
+      "modelEssay": "Smart Learning, Better Me\n    Good tools help workers do a better job, and good methods help us learn better. Here are two methods I often use.\n    First, I keep a mistake notebook. Whenever I get a question wrong, I write down the correct answer and the reason for the mistake. Reviewing it before exams helps me avoid making the same mistakes again.\n    Second, I read English aloud every morning. It improves my pronunciation and helps me remember new words more easily. It also makes me more confident when I speak English.\n    With these smart methods, I'm becoming a better learner day by day."
     }
   ],
   "summary": "2026年11月济南高新区九年级上学期期中英语真题：阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、情景运用、写作，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

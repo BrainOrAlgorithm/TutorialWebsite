@@ -1107,6 +1107,13 @@ window.JINAN_PAPERS.push({
               "green v. 使变绿；绿化",
               "community n. 社区"
             ]
+          },
+          "stemZh": "今年社区有机水果节的主题是什么？",
+          "optionsZh": {
+            "A": "让我们的城市更绿",
+            "B": "从我们的园子到你手中",
+            "C": "社区种子银行",
+            "D": "好水果，更好的地球"
           }
         },
         {
@@ -1143,7 +1150,8 @@ window.JINAN_PAPERS.push({
               "berry n. 浆果",
               "strawberry n. 草莓"
             ]
-          }
+          },
+          "stemZh": "如果你想尝一尝多汁的草莓，什么时间去可以？"
         },
         {
           "id": "23",
@@ -1179,6 +1187,13 @@ window.JINAN_PAPERS.push({
               "no added sugar 不额外加糖",
               "reusable adj. 可重复使用的"
             ]
+          },
+          "stemZh": "Mary 对山景水果公司很感兴趣，原因可能是什么？",
+          "optionsZh": {
+            "A": "她想要那个可重复使用的杯子。",
+            "B": "她爱吃甜食。",
+            "C": "她喜欢尝试不同的东西。",
+            "D": "她更喜欢天然食品。"
           }
         },
         {
@@ -1215,6 +1230,13 @@ window.JINAN_PAPERS.push({
               "parking space 停车位",
               "available adj. 可获得的；可用的"
             ]
+          },
+          "stemZh": "水果节为什么鼓励“绿色出行”？",
+          "optionsZh": {
+            "A": "因为它便宜得多。",
+            "B": "因为它能节省时间。",
+            "C": "因为没有停车位。",
+            "D": "因为它更方便。"
           }
         },
         {
@@ -1251,6 +1273,13 @@ window.JINAN_PAPERS.push({
               "notice board 布告栏",
               "trade fair 交易会"
             ]
+          },
+          "stemZh": "你最有可能在哪里读到这篇短文？",
+          "optionsZh": {
+            "A": "在社区海报或网站上。",
+            "B": "在一个销售有机食品的购物网站上。",
+            "C": "在一本关于健康与饮食的杂志上。",
+            "D": "在学校布告栏上一则关于交易会的告示里。"
           }
         }
       ],
@@ -1623,6 +1652,13 @@ window.JINAN_PAPERS.push({
               "state n. 州",
               "pass a law 通过法律"
             ]
+          },
+          "stemZh": "哪个州是最近一个禁止使用手机的州？",
+          "optionsZh": {
+            "A": "佛罗里达州。",
+            "B": "印第安纳州。",
+            "C": "俄亥俄州。",
+            "D": "弗吉尼亚州。"
           }
         },
         {
@@ -1658,6 +1694,13 @@ window.JINAN_PAPERS.push({
               "three quarters 四分之三",
               "on average 平均"
             ]
+          },
+          "stemZh": "在第 3 段中，作者是如何展示学生使用手机的情况的？",
+          "optionsZh": {
+            "A": "通过列举数字。",
+            "B": "通过提出问题。",
+            "C": "通过给出理由。",
+            "D": "通过比较差异。"
           }
         },
         {
@@ -1693,6 +1736,13 @@ window.JINAN_PAPERS.push({
               "serious adj. 严重的",
               "allow v. 允许"
             ]
+          },
+          "stemZh": "关于美国高中的手机使用情况，文中的研究表明了什么？",
+          "optionsZh": {
+            "A": "只有少数学生带手机到学校。",
+            "B": "上课期间使用手机是个大问题。",
+            "C": "大多数老师允许在课堂上使用手机。",
+            "D": "学生每天花在手机上的时间不到 20 分钟。"
           }
         },
         {
@@ -1728,7 +1778,8 @@ window.JINAN_PAPERS.push({
               "remove v. 拿走；移开",
               "take measures 采取措施"
             ]
-          }
+          },
+          "stemZh": "画线词 measure 的意思可能是什么？"
         },
         {
           "id": "30",
@@ -1763,6 +1814,13 @@ window.JINAN_PAPERS.push({
               "culture n. 文化",
               "nature n. 自然"
             ]
+          },
+          "stemZh": "你可能会在杂志的哪个版块读到这篇短文？",
+          "optionsZh": {
+            "A": "体育。",
+            "B": "自然。",
+            "C": "教育。",
+            "D": "文化。"
           }
         }
       ],
@@ -2277,6 +2335,13 @@ window.JINAN_PAPERS.push({
               "interactive adj. 互动的",
               "high-tech adj. 高科技的"
             ]
+          },
+          "stemZh": "博物馆为什么会成为青少年的“互动式游乐场”？",
+          "optionsZh": {
+            "A": "它们提供更多的展品。",
+            "B": "它们使用高科技工具。",
+            "C": "它们投入了更多的钱。",
+            "D": "它们提供更多的任务。"
           }
         },
         {
@@ -2312,6 +2377,13 @@ window.JINAN_PAPERS.push({
               "normal adj. 普通的",
               "exhibit n. 展品；展览"
             ]
+          },
+          "stemZh": "从画线句中我们可以知道什么？",
+          "optionsZh": {
+            "A": "互动式展览对青少年来说非常有趣。",
+            "B": "普通展览不受欢迎。",
+            "C": "青少年非常喜欢时空穿越展。",
+            "D": "青少年想让金龙飞起来。"
           }
         },
         {
@@ -2348,6 +2420,13 @@ window.JINAN_PAPERS.push({
               "fossil n. 化石",
               "microscope n. 显微镜"
             ]
+          },
+          "stemZh": "如果 Li Hua 是个历史迷，并且喜欢动手实践的活动，他可以去哪个博物馆？",
+          "optionsZh": {
+            "A": "西安博物院",
+            "B": "上海博物馆",
+            "C": "Huantan VR 博物馆",
+            "D": "一家数字艺术博物馆"
           }
         },
         {
@@ -2384,6 +2463,13 @@ window.JINAN_PAPERS.push({
               "design v. 设计",
               "designer n. 设计者"
             ]
+          },
+          "stemZh": "在第 2—4 段中，青少年的角色有什么不同？",
+          "optionsZh": {
+            "A": "学习者 → 发明者 → 分享者",
+            "B": "倾听者 → 玩家 → 领导者",
+            "C": "观看者 → 帮助者 → 策划者",
+            "D": "参观者 → 实践者 → 设计者"
           }
         },
         {
@@ -2419,6 +2505,13 @@ window.JINAN_PAPERS.push({
               "win v. 赢得",
               "shape v. 塑造"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "假日里的博物馆热",
+            "B": "科技塑造未来文化",
+            "C": "数字博物馆赢得青少年的青睐",
+            "D": "青少年更喜欢博物馆了"
           }
         }
       ],
@@ -2998,6 +3091,13 @@ window.JINAN_PAPERS.push({
               "take lessons from 从……中吸取教训",
               "mistake n. 错误"
             ]
+          },
+          "stemZh": "墨菲定律的主要观点是什么？",
+          "optionsZh": {
+            "A": "如果一个错了，全部都会错。",
+            "B": "人应该吸取过去的教训。",
+            "C": "一个小错误可能会变得越来越大。",
+            "D": "如果任何事有可能出错，它就一定会出错。"
           }
         },
         {
@@ -3033,6 +3133,13 @@ window.JINAN_PAPERS.push({
               "pay attention to 注意",
               "mess n. 混乱；脏乱"
             ]
+          },
+          "stemZh": "根据短文，为什么墨菲定律让人觉得如此正确？",
+          "optionsZh": {
+            "A": "世界正变得越来越混乱。",
+            "B": "我们在生活中总是很倒霉。",
+            "C": "它是一个众所周知的科学事实。",
+            "D": "我们更关注糟糕的结果。"
           }
         },
         {
@@ -3068,6 +3175,13 @@ window.JINAN_PAPERS.push({
               "chance n. 可能性；机会",
               "seldom adv. 很少"
             ]
+          },
+          "stemZh": "扔吐司的研究发现了什么？",
+          "optionsZh": {
+            "A": "吐司总是黄油面朝上着地。",
+            "B": "吐司黄油面朝下着地的概率是 50%。",
+            "C": "吐司很少黄油面朝下着地。",
+            "D": "吐司常常意外地黄油面朝上着地。"
           }
         },
         {
@@ -3104,6 +3218,13 @@ window.JINAN_PAPERS.push({
               "double-check v. 反复检查",
               "Plan B 备用方案"
             ]
+          },
+          "stemZh": "墨菲定律如何对我们有帮助？",
+          "optionsZh": {
+            "A": "它能给我们带来好运和成功。",
+            "B": "它引导我们认识到生活是不公平的。",
+            "C": "它提醒我们为问题做好准备。",
+            "D": "它告诉我们要避免所有的问题。"
           }
         },
         {
@@ -3139,6 +3260,13 @@ window.JINAN_PAPERS.push({
               "move on 继续前进",
               "daily life 日常生活"
             ]
+          },
+          "stemZh": "作者接下来可能会告诉我们什么？",
+          "optionsZh": {
+            "A": "日常生活中更多的例子。",
+            "B": "一些名人的观点。",
+            "C": "更多关于事实的科学研究。",
+            "D": "犯错之后的建议。"
           }
         }
       ],
@@ -3180,31 +3308,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "The path will disappear."
+          "text": "The path will disappear.",
+          "zh": "这条小路会消失。"
         },
         {
           "key": "B",
-          "text": "The other factor is sleeping."
+          "text": "The other factor is sleeping.",
+          "zh": "另一个因素是睡眠。"
         },
         {
           "key": "C",
-          "text": "Brain science is an amazing kind of life science."
+          "text": "Brain science is an amazing kind of life science.",
+          "zh": "脑科学是一门神奇的生命科学。"
         },
         {
           "key": "D",
-          "text": "Instead, if you use more, the roads then will be clear."
+          "text": "Instead, if you use more, the roads then will be clear.",
+          "zh": "相反，如果你用得更多，那么这些道路就会变得清晰。"
         },
         {
           "key": "E",
-          "text": "It's a physical process that changes your brain's structure."
+          "text": "It's a physical process that changes your brain's structure.",
+          "zh": "它是一个改变你大脑结构的物理过程。"
         },
         {
           "key": "F",
-          "text": "It requires you to put all your attention on what you're learning."
+          "text": "It requires you to put all your attention on what you're learning.",
+          "zh": "它要求你把全部注意力都放在正在学习的内容上。"
         },
         {
           "key": "G",
-          "text": "There's a special term scientists use to describe brain change."
+          "text": "There's a special term scientists use to describe brain change.",
+          "zh": "科学家们用一个专门的术语来描述大脑的变化。"
         }
       ],
       "translation": [
@@ -4087,6 +4222,13 @@ window.JINAN_PAPERS.push({
               "amazing adj. 令人惊叹的",
               "unforgettable adj. 难忘的"
             ]
+          },
+          "stemZh": "第 46 空：Bill：______ 春节庙会是最难忘的。",
+          "optionsZh": {
+            "A": "那里的人很友好。",
+            "B": "它棒极了，令人惊叹。",
+            "C": "天气又冷风又大。",
+            "D": "去那里很方便。"
           }
         },
         {
@@ -4122,6 +4264,13 @@ window.JINAN_PAPERS.push({
               "celebrate v. 庆祝",
               "tradition n. 传统"
             ]
+          },
+          "stemZh": "第 47 空：Paul：______ / Bill：是为了庆祝春节！",
+          "optionsZh": {
+            "A": "庙会在哪里举办？",
+            "B": "庙会是什么时候举办的？",
+            "C": "它为什么特别？",
+            "D": "庙会是为了什么而办的？"
           }
         },
         {
@@ -4158,6 +4307,13 @@ window.JINAN_PAPERS.push({
               "lion dance 舞狮",
               "handcraft n. 手工艺品"
             ]
+          },
+          "stemZh": "第 48 空：Paul：我明白了。______ / Bill：没错。猜灯谜……都吸引了我。",
+          "optionsZh": {
+            "A": "但我不喜欢拥挤的地方。",
+            "B": "我以前从没听说过它。",
+            "C": "你确实很喜爱中国文化。",
+            "D": "票很难买。"
           }
         },
         {
@@ -4194,6 +4350,13 @@ window.JINAN_PAPERS.push({
               "catch one's eye 引起注意",
               "zodiac n. 生肖"
             ]
+          },
+          "stemZh": "第 49 空：Paul：……真的吸引了我的目光。______ / Bill：是的，有。",
+          "optionsZh": {
+            "A": "它背后有故事吗？",
+            "B": "你拍照了吗？",
+            "C": "表演者们演了一个故事吗？",
+            "D": "那是一个传统故事吗？"
           }
         },
         {
@@ -4229,6 +4392,13 @@ window.JINAN_PAPERS.push({
               "my pleasure 不客气",
               "never mind 没关系"
             ]
+          },
+          "stemZh": "第 50 空：Paul：你能再跟我多讲一点吗？ / Bill：______ 它主要讲的是……",
+          "optionsZh": {
+            "A": "很乐意。（答应别人的请求）",
+            "B": "不客气。（回应别人的感谢）",
+            "C": "没关系。",
+            "D": "不要紧；别在意。"
           }
         }
       ],
@@ -4799,6 +4969,13 @@ window.JINAN_PAPERS.push({
               "finger n. 手指",
               "key n. 琴键"
             ]
+          },
+          "stemZh": "第 51 空：他的手指______足球时那么得心应手，一到钢琴琴键上却全都不听使唤了。",
+          "optionsZh": {
+            "A": "在……里面",
+            "B": "在……上",
+            "C": "通过；在……旁边",
+            "D": "在（某处、某时）"
           }
         },
         {
@@ -4834,6 +5011,13 @@ window.JINAN_PAPERS.push({
               "nervous adj. 紧张的",
               "place v. 放置"
             ]
+          },
+          "stemZh": "第 52 空：Everett 夫人并没有______。",
+          "optionsZh": {
+            "A": "高兴的",
+            "B": "紧张的",
+            "C": "生气的",
+            "D": "兴奋的"
           }
         },
         {
@@ -4869,6 +5053,13 @@ window.JINAN_PAPERS.push({
               "nod v. 点头",
               "terrible adj. 糟糕的"
             ]
+          },
+          "stemZh": "第 53 空：Noah ______头。“可它听起来太糟糕了。”",
+          "optionsZh": {
+            "A": "摇（shake 的过去式）",
+            "B": "点（头）（nod 的过去式）",
+            "C": "举起；抬起（raise 的过去式）",
+            "D": "握住；拿着（hold 的过去式）"
           }
         },
         {
@@ -4904,6 +5095,13 @@ window.JINAN_PAPERS.push({
               "note n. 笔记",
               "worn adj. 用旧的"
             ]
+          },
+          "stemZh": "第 54 空：她打开一本旧旧的笔记本，里面写满了她自己的______笔记。",
+          "optionsZh": {
+            "A": "课堂；班级",
+            "B": "音乐",
+            "C": "练习",
+            "D": "演出；表演"
           }
         },
         {
@@ -4939,6 +5137,13 @@ window.JINAN_PAPERS.push({
               "missing adj. 遗漏的",
               "be full of 充满"
             ]
+          },
+          "stemZh": "第 55 空：早期的笔记上满是红色的批改：这里有地方______，那里又漏了点什么。",
+          "optionsZh": {
+            "A": "错误的",
+            "B": "正确的",
+            "C": "容易的",
+            "D": "困难的"
           }
         },
         {
@@ -4974,6 +5179,13 @@ window.JINAN_PAPERS.push({
               "point to 指向",
               "correction n. 批改"
             ]
+          },
+          "stemZh": "第 56 空：“看到这个了吗？”她指着那一页。“那天我______。”",
+          "optionsZh": {
+            "A": "摔倒（fall 的过去式）",
+            "B": "输；丢失（lose 的过去式）",
+            "C": "赢（win 的过去式）",
+            "D": "哭（cry 的过去式）"
           }
         },
         {
@@ -5009,6 +5221,13 @@ window.JINAN_PAPERS.push({
               "be marked with 被标上",
               "star n. 星；星号"
             ]
+          },
+          "stemZh": "第 57 空：她翻到了______曲子被标上一颗星的地方。",
+          "optionsZh": {
+            "A": "相同的",
+            "B": "不同的",
+            "C": "新的",
+            "D": "旧的"
           }
         },
         {
@@ -5044,6 +5263,13 @@ window.JINAN_PAPERS.push({
               "terrible adj. 糟糕的",
               "before adv. 以前；之前"
             ]
+          },
+          "stemZh": "第 58 空：“美并不在那颗星本身——而在于所有这些______出现的糟糕的笔记页。”",
+          "optionsZh": {
+            "A": "在……之后；后来",
+            "B": "下一个；接下来",
+            "C": "在……之前；以前",
+            "D": "在……之内"
           }
         },
         {
@@ -5079,6 +5305,13 @@ window.JINAN_PAPERS.push({
               "put down 放下",
               "bring back 带回"
             ]
+          },
+          "stemZh": "第 59 空：Noah ______那本笔记本，然后是自己的练习本。",
+          "optionsZh": {
+            "A": "带回来；归还",
+            "B": "放下",
+            "C": "指着",
+            "D": "浏览；翻看"
           }
         },
         {
@@ -5114,6 +5347,13 @@ window.JINAN_PAPERS.push({
               "focus on 集中于",
               "part n. 部分"
             ]
+          },
+          "stemZh": "第 60 空：他集中精力，只______这两个部分。",
+          "optionsZh": {
+            "A": "选择（choose 的过去式）",
+            "B": "重复；反复练习（repeat 的过去式）",
+            "C": "理解（understand 的过去式）",
+            "D": "改变（change 的过去式）"
           }
         },
         {
@@ -5149,6 +5389,13 @@ window.JINAN_PAPERS.push({
               "goal n. 进球",
               "finally adv. 终于"
             ]
+          },
+          "stemZh": "第 61 空：他的手指终于找到了正确的琴键，______这份满足感比任何一次足球进球带来的都更深。",
+          "optionsZh": {
+            "A": "而且；和",
+            "B": "但是",
+            "C": "所以",
+            "D": "或者；否则"
           }
         },
         {
@@ -5184,6 +5431,13 @@ window.JINAN_PAPERS.push({
               "progress n. 进步",
               "without stopping 不停顿地"
             ]
+          },
+          "stemZh": "第 62 空：那天他终究还是没有得到______。",
+          "optionsZh": {
+            "A": "巧克力",
+            "B": "笔记本",
+            "C": "琴键；钥匙",
+            "D": "星星；星形标记"
           }
         },
         {
@@ -5219,6 +5473,13 @@ window.JINAN_PAPERS.push({
               "phrase n. 乐句",
               "smile v. 微笑"
             ]
+          },
+          "stemZh": "第 63 空：第二周，当他______弹出那个乐句时，Everett 夫人笑了。",
+          "optionsZh": {
+            "A": "直接地",
+            "B": "正确地",
+            "C": "快速地",
+            "D": "简单地；仅仅"
           }
         },
         {
@@ -5254,6 +5515,13 @@ window.JINAN_PAPERS.push({
               "its pron. 它的",
               "give sb./sth. time 给……时间"
             ]
+          },
+          "stemZh": "第 64 空：你只是需要给它一些时间，让它找到______出路。",
+          "optionsZh": {
+            "A": "她的",
+            "B": "他的",
+            "C": "它的",
+            "D": "你的；你们的"
           }
         },
         {
@@ -5290,6 +5558,13 @@ window.JINAN_PAPERS.push({
               "stick with 坚持",
               "patience n. 耐心"
             ]
+          },
+          "stemZh": "第 65 空：所以，犯错并不要紧——______的是改正错误，并耐心坚持，最终获得成功……",
+          "optionsZh": {
+            "A": "重要；有价值（count 的第三人称单数）",
+            "B": "发生（happen 的第三人称单数）",
+            "C": "意思是；意味着（mean 的第三人称单数）",
+            "D": "适合（fit 的第三人称单数）"
           }
         }
       ],
@@ -6165,11 +6440,352 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 写一封投稿邮件，词数100左右（开头和结尾已给出，不计入总词数）",
       "passage": "某科技公司计划推出一款面向12–15岁中国学生的课后英语伴学App，现面向中学生征集“金点子”。假如你是李华，请用英语给该公司写一封邮件投稿，介绍你的设计构想。\n内容包括：\n1. app的名称；\n2. app推广创意口号（≤10 词）；\n3. 核心功能（写1–2个最打动人的场景）；\n4. 竞争优势（用数据或对比，突出其优势）。\n写作要求：1. 文中应包括所给内容要点，可适当发挥，使文章连贯；2. 文中不得出现考生的真实姓名、校名等信息；3. 词数100左右，开头结尾已给出，不计入总词数。",
-      "modelEssay": "Dear sir,\n\nHere is my design for the new app. I'd like to name it \"TalkMate\", with the creative slogan \"Speak with Joy, Grow Every Day!\"\n\nIt focuses on two touching after-school scenarios for 12-to-15-year-old Chinese students. First, its \"AI Speaking Buddy\" chats with students about daily topics like hobbies or campus life and gives gentle pronunciation tips immediately. Second, \"Smart Mistake Lab\" scans homework errors and turns them into 5-minute fun mini-games so students review happily before bed.\n\nCompared with traditional apps that only offer boring word lists, TalkMate cuts daily review time by 40% while keeping 85% of students active every week. It truly makes after-school English learning effortless and engaging.\n\nI hope my ideas will be valuable.\n\nYours truly,\nLi Hua",
+      "modelEssay": "Dear Sir,\n    Here is my design for the new app. I'd like to call it \"English Buddy\", and its slogan is \"Learn Happily, Speak Confidently!\"\n    It has two main functions. When students are too shy to speak English, its AI buddy chats with them about school life and corrects their pronunciation patiently. After they finish their homework, it turns their mistakes into five-minute games, so they can review in a fun way.\n    Compared with other apps, English Buddy lets students really use English instead of just reciting word lists. Besides, it costs only 10 yuan a month, half the price of most similar apps.\n    I hope my ideas will be valuable.\nYours truly,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 投稿邮件（介绍 App 设计构想）：本质是一份简短的“产品方案”——名称、口号、功能场景、竞争优势四块，装在书信格式里",
+          "audience": "征集“金点子”的科技公司——要让对方一眼看到你的 App 叫什么、有什么亮点、凭什么比别人好",
+          "person": "第一人称 I / my 介绍自己的构想；介绍 App 时用第三人称 it / English Buddy",
+          "tense": "一般现在时为主：介绍 App 的名称、功能和优势（chats, corrects, turns, lets, costs），把设计当作已经存在的产品来描述，读起来更直观；首句、末句已给出",
+          "wordLimit": "词数 100 左右，开头和结尾已给出，不计入总词数；“左右”按 90–110 词把握。原卷数据中没有印出所给的开头和结尾，本范文按试卷参考范文的书信框架处理：称呼、首句 Here is my design for the new app.、末句 I hope my ideas will be valuable. 和落款视为已给出部分。正文 94 词；即使把首句、末句也计入，也只有 109 词，仍在要求之内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Sir,",
+            "Here is my design for the new app.",
+            "I hope my ideas will be valuable.",
+            "Yours truly,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "要点 1：App 的名称",
+              "quote": "I'd like to call it \"English Buddy\""
+            },
+            {
+              "point": "要点 2：推广创意口号（不超过 10 个词，本文 4 个词）",
+              "quote": "its slogan is \"Learn Happily, Speak Confidently!\""
+            },
+            {
+              "point": "要点 3：核心功能 · 场景①（不敢开口时，AI 伙伴陪聊并纠正发音）",
+              "quote": [
+                "It has two main functions.",
+                "When students are too shy to speak English, its AI buddy chats with them about school life and corrects their pronunciation patiently."
+              ]
+            },
+            {
+              "point": "要点 3：核心功能 · 场景②（作业错题变成五分钟小游戏）",
+              "quote": "After they finish their homework, it turns their mistakes into five-minute games, so they can review in a fun way."
+            },
+            {
+              "point": "要点 4：竞争优势 · 对比（真正用英语，而不只是背单词表）",
+              "quote": "Compared with other apps, English Buddy lets students really use English instead of just reciting word lists."
+            },
+            {
+              "point": "要点 4：竞争优势 · 数据（每月 10 元，同类 App 价格的一半）",
+              "quote": "Besides, it costs only 10 yuan a month, half the price of most similar apps."
+            }
+          ],
+          "notes": [
+            "口号限定“≤10 词”：越短越好记，本文 Learn Happily, Speak Confidently! 只有 4 个词；口号的每个实词首字母大写。",
+            "核心功能要写成“场景”：谁（学生）、什么时候（不敢开口时 / 做完作业后）、App 做什么、有什么效果，不能只列功能名称。",
+            "竞争优势题目点名要“用数据或对比”：本文两样都用——Compared with other apps …（对比）+ 10 yuan a month, half the price …（数据）。",
+            "用户是 12–15 岁的中国学生，场景要贴近初中生的真实烦恼（不敢说英语、错题多），数据要合理可信。",
+            "不得出现真实姓名、校名，落款用题目给定的 Li Hua；邮件的称呼和落款格式要完整。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 第 1 段 · 开头（2 句）",
+            "content": "已给出的首句 Here is my design for the new app. → 自己写 1 句：名称 + 口号。",
+            "purpose": "开门见山完成要点 1、2，对方读第一段就知道 App 叫什么、主打什么。"
+          },
+          {
+            "part": "第 2 段 · 核心功能（3 句，约 47 词）",
+            "content": "总起句 It has two main functions. → 场景①（不敢开口 → AI 伙伴陪聊、纠音）→ 场景②（做完作业 → 错题变五分钟游戏）。",
+            "purpose": "完成要点 3；总起句让两个场景层次分明，每个场景都写出“什么时候、做什么、效果如何”。"
+          },
+          {
+            "part": "第 3 段 · 竞争优势（2 句，约 32 词）",
+            "content": "对比 1 句（Compared with other apps …）→ 数据 1 句（10 yuan a month, half the price …）。",
+            "purpose": "完成要点 4，按题目要求同时用上对比和数据。"
+          },
+          {
+            "part": "第 4 段 · 结尾 + 落款（已给出）",
+            "content": "I hope my ideas will be valuable. / Yours truly, / Li Hua",
+            "purpose": "书信格式完整，礼貌收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接上首句，用一句话交代名称和口号",
+            "detail": "给出的首句只说“这是我的设计”，紧接着就该告诉对方 App 叫什么。名字要短、好记、能体现“伴学”：Buddy 是“伙伴”，English Buddy 就是“英语伙伴”。用 I'd like to call it …（我想把它叫作……）比 Its name is … 更像在“提方案”。同一句用 and 接上口号：its slogan is \"Learn Happily, Speak Confidently!\"——两个“动词 + 副词”并列，节奏整齐，只有 4 个词，远低于 10 词的上限。",
+            "write": "I'd like to call it \"English Buddy\", and its slogan is \"Learn Happily, Speak Confidently!\"",
+            "why": "一句话同时完成要点 1、2，信息集中；口号短小、对仗、有感染力，符合“推广创意口号”的要求。"
+          },
+          {
+            "title": "功能段先写总起句",
+            "detail": "题目要求写 1–2 个场景，本文写两个。先用一个短句 It has two main functions. 告诉读者下面有两点，相当于给这一段装了一个“目录”。It 指上一段的 English Buddy。",
+            "write": "It has two main functions.",
+            "why": "总起句让段落层次一目了然，阅卷老师能迅速找到“核心功能”这个要点。"
+          },
+          {
+            "title": "场景①：从“不敢开口”这个痛点写起",
+            "detail": "最打动人的场景，一定是用户最真实的烦恼。很多初中生不是不会说英语，而是不敢说，所以用 When students are too shy to speak English（too … to … 太……而不能……）把场景立起来。主句写 App 怎么帮：its AI buddy chats with them about school life（陪他们聊校园生活）and corrects their pronunciation patiently（耐心纠正发音）。chats 和 corrects 两个动词并列，主语是单数 buddy，都要加 -s。",
+            "write": "When students are too shy to speak English, its AI buddy chats with them about school life and corrects their pronunciation patiently.",
+            "why": "场景具体（什么时候、谁、做什么），而且抓住了 12–15 岁学生的真实需求，最能“打动”征集方。"
+          },
+          {
+            "title": "场景②：写课后复习，用 turn … into … 写出“变化”",
+            "detail": "第二个场景放在作业之后：After they finish their homework。App 的做法用 turn … into …（把……变成……）：把枯燥的错题变成 five-minute games（五分钟的小游戏；复合形容词 five-minute 中 minute 不加 s）。最后用 so 引出效果：so they can review in a fun way（这样就能在乐趣中复习）。",
+            "write": "After they finish their homework, it turns their mistakes into five-minute games, so they can review in a fun way.",
+            "why": "“错题变游戏”画面感强，so 把功能和效果连成因果，第二个场景同样完整。"
+          },
+          {
+            "title": "竞争优势①：用 Compared with … 做对比",
+            "detail": "题目要求“用数据或对比”。先做对比：Compared with other apps（与其他 App 相比；过去分词短语作状语，不能写成 Compare with），English Buddy lets students really use English（let sb. do sth.，do 前不加 to），再用 instead of just reciting word lists 点出别的 App 的不足——只让学生背单词表。一句话里“我的长处”和“别人的短处”同时出现，对比鲜明。",
+            "write": "Compared with other apps, English Buddy lets students really use English instead of just reciting word lists.",
+            "why": "对比紧扣前面的两个场景（真正开口说、在游戏中复习），优势不是空喊口号。"
+          },
+          {
+            "title": "竞争优势②：再用价格数据补一刀",
+            "detail": "光有对比还不够有说服力，再加一组具体数据：it costs only 10 yuan a month（每月只需 10 元；cost 的主语是物）。后面用同位语 half the price of most similar apps（是大多数同类 App 价格的一半）进一步对比。注意语序是 half the price，half 放在 the 前面。Besides 承接上一句，表示“另外一个优势”。",
+            "write": "Besides, it costs only 10 yuan a month, half the price of most similar apps.",
+            "why": "数据 + 对比双重支撑，完全满足“用数据或对比突出优势”的要求；数据合理可信。"
+          },
+          {
+            "title": "接上给出的结尾，全文自查",
+            "detail": "给出的末句 I hope my ideas will be valuable. 接在优势之后，礼貌收尾，再写 Yours truly, 和 Li Hua。交卷前逐项检查：① 名称、口号、两个场景、对比和数据，六处一一对应四个要点；② 口号 4 个词，没有超过 10 个；③ 主谓一致：its AI buddy chats … and corrects …, it turns …, it costs …；④ let / make 后面的动词不带 to；⑤ 正文 94 词，在 90–110 词之间；⑥ 拼写：pronunciation、confidently、similar、patiently。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语言准确、丰富；行文连贯；格式规范，达到写作目的。本文四个要点都有明确的对应句，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "名称（I'd like to call it \"English Buddy\"）、口号（\"Learn Happily, Speak Confidently!\"，4 个词）、两个功能场景（不敢开口时 AI 伙伴陪聊纠音；做完作业后错题变五分钟游戏）、竞争优势（Compared with other apps … 的对比 + 10 yuan a month, half the price … 的数据），四个要点一个不漏，而且都围绕“12–15 岁学生课后学英语”展开。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式多样：When 引导的时间状语从句、too … to …、turn … into …、so 引出结果、Compared with … 过去分词短语作状语、let sb. do sth.、instead of doing、同位语 half the price of …。用词都是初中课标词汇，准确而不堆砌。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头（名称 + 口号）→ 功能（总起句 + 两个场景）→ 优势（对比 + 数据）→ 结尾，层次清楚；It has two main functions 总起、Besides 递进、Compared with 转入对比，衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、首句、末句、落款齐全，符合投稿邮件格式；对公司语气礼貌、自信（I'd like to …, I hope …）。介绍产品用一般现在时，清楚直观。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 94 词（开头、结尾不计），符合“100 词左右”；口号不超过 10 个词；只出现题目给定的 Li Hua，没有真实姓名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Our slogan is \"If you use this app every day, your English will get better and better.\"",
+            "right": "Its slogan is \"Learn Happily, Speak Confidently!\"",
+            "why": "题目规定口号不超过 10 个词，这句有 14 个词；口号要短小、对仗、好记。"
+          },
+          {
+            "wrong": "It can make students to speak English bravely.",
+            "right": "It can make students speak English bravely. / It lets students really use English.",
+            "why": "make / let sb. do sth. 中的 do 前面不带 to。"
+          },
+          {
+            "wrong": "Compare with other apps, English Buddy is better.",
+            "right": "Compared with other apps, English Buddy lets students really use English …",
+            "why": "“与……相比”放句首要用过去分词短语 Compared with；而且要说清楚好在哪里，不能只写 is better。"
+          },
+          {
+            "wrong": "Students are so shy to speak English.",
+            "right": "Students are too shy to speak English.",
+            "why": "“太……而不能……”是 too … to …；so 要和 that 从句搭配：so shy that they don't dare to speak。"
+          },
+          {
+            "wrong": "It costs only 10 yuan a month, the half price of other apps.",
+            "right": "It costs only 10 yuan a month, half the price of most similar apps.",
+            "why": "“……价格的一半”语序是 half the price of …，half 放在 the 前面。"
+          },
+          {
+            "wrong": "竞争优势只写 It is very interesting and useful.",
+            "right": "用对比 + 数据：Compared with other apps, … Besides, it costs only 10 yuan a month, half the price of …",
+            "why": "题目明确要求“用数据或对比”，只用形容词夸奖等于漏写要点 4。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "call",
+            "pos": "v.",
+            "zh": "把……叫作；称呼",
+            "note": "call sb./sth. + 名称",
+            "inEssay": "I'd like to call it \"English Buddy\"",
+            "inEssayZh": "我想把它叫作“English Buddy”"
+          },
+          {
+            "w": "slogan",
+            "pos": "n.",
+            "zh": "口号；标语",
+            "inEssay": "its slogan is",
+            "inEssayZh": "它的口号是"
+          },
+          {
+            "w": "confidently",
+            "pos": "adv.",
+            "zh": "自信地",
+            "note": "confident adj. 自信的",
+            "inEssay": "Speak Confidently!",
+            "inEssayZh": "自信开口！"
+          },
+          {
+            "w": "function",
+            "pos": "n.",
+            "zh": "功能",
+            "inEssay": "It has two main functions.",
+            "inEssayZh": "它有两大主要功能。"
+          },
+          {
+            "w": "too … to …",
+            "pos": "phr.",
+            "zh": "太……而不能……",
+            "inEssay": "too shy to speak English",
+            "inEssayZh": "太害羞而不敢说英语"
+          },
+          {
+            "w": "chat with sb. about sth.",
+            "pos": "phr.",
+            "zh": "和某人聊某事",
+            "inEssay": "chats with them about school life",
+            "inEssayZh": "和他们聊校园生活"
+          },
+          {
+            "w": "correct",
+            "pos": "v.",
+            "zh": "纠正；改正",
+            "note": "也作 adj. 正确的",
+            "inEssay": "corrects their pronunciation patiently",
+            "inEssayZh": "耐心地纠正他们的发音"
+          },
+          {
+            "w": "pronunciation",
+            "pos": "n.",
+            "zh": "发音",
+            "note": "动词 pronounce",
+            "inEssay": "their pronunciation",
+            "inEssayZh": "他们的发音"
+          },
+          {
+            "w": "turn … into …",
+            "pos": "phr.",
+            "zh": "把……变成……",
+            "inEssay": "turns their mistakes into five-minute games",
+            "inEssayZh": "把他们的错题变成五分钟的小游戏"
+          },
+          {
+            "w": "five-minute",
+            "pos": "adj.",
+            "zh": "五分钟的",
+            "note": "复合形容词，minute 不加 s",
+            "inEssay": "five-minute games",
+            "inEssayZh": "五分钟的小游戏"
+          },
+          {
+            "w": "review",
+            "pos": "v.",
+            "zh": "复习",
+            "inEssay": "so they can review in a fun way",
+            "inEssayZh": "这样他们就能在乐趣中复习"
+          },
+          {
+            "w": "compared with",
+            "pos": "phr.",
+            "zh": "与……相比",
+            "inEssay": "Compared with other apps",
+            "inEssayZh": "与其他 App 相比"
+          },
+          {
+            "w": "instead of doing",
+            "pos": "phr.",
+            "zh": "而不是做……",
+            "inEssay": "instead of just reciting word lists",
+            "inEssayZh": "而不只是背单词表"
+          },
+          {
+            "w": "recite",
+            "pos": "v.",
+            "zh": "背诵",
+            "inEssay": "reciting word lists",
+            "inEssayZh": "背单词表"
+          },
+          {
+            "w": "cost",
+            "pos": "v.",
+            "zh": "花费；价钱为",
+            "note": "主语是物：sth. costs (sb.) + 钱",
+            "inEssay": "it costs only 10 yuan a month",
+            "inEssayZh": "它每月只需 10 元"
+          },
+          {
+            "w": "half the price of",
+            "pos": "phr.",
+            "zh": "……价格的一半",
+            "inEssay": "half the price of most similar apps",
+            "inEssayZh": "大多数同类 App 价格的一半"
+          },
+          {
+            "w": "similar",
+            "pos": "adj.",
+            "zh": "相似的；同类的",
+            "note": "be similar to 与……相似",
+            "inEssay": "most similar apps",
+            "inEssayZh": "大多数同类 App"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'd like to call it \"English Buddy\", and its slogan is \"Learn Happily, Speak Confidently!\"",
+            "zh": "我想把它叫作“English Buddy”（英语伙伴），它的口号是“快乐学习，自信开口！”",
+            "pattern": "I'd like to call it A, and its slogan is \"B\".",
+            "note": "一句话交代名称和口号，介绍活动、社团、产品时都能用。迁移：I'd like to call our club \"Green Hands\", and its slogan is \"Small Actions, Big Changes!\""
+          },
+          {
+            "en": "When students are too shy to speak English, its AI buddy chats with them about school life and corrects their pronunciation patiently.",
+            "zh": "当学生因为太害羞而不敢说英语时，它的 AI 伙伴会和他们聊聊校园生活，并耐心地纠正他们的发音。",
+            "pattern": "When sb. is too … to do …, 主语 + does A and does B.",
+            "note": "先写“遇到什么困难”，再写“怎么帮”，这就是一个完整的场景。迁移：When I am too tired to study, I listen to music for ten minutes."
+          },
+          {
+            "en": "After they finish their homework, it turns their mistakes into five-minute games, so they can review in a fun way.",
+            "zh": "学生做完作业后，它会把他们的错题变成五分钟的小游戏，这样他们就能在乐趣中复习。",
+            "pattern": "After …, it turns A into B, so …",
+            "note": "turn … into … 写“变化”，so 写结果。迁移：Our class turned the empty corner into a reading area, so we can read during breaks."
+          },
+          {
+            "en": "Compared with other apps, English Buddy lets students really use English instead of just reciting word lists.",
+            "zh": "与其他 App 相比，English Buddy 能让学生真正用上英语，而不只是背单词表。",
+            "pattern": "Compared with …, A lets sb. do … instead of doing …",
+            "note": "对比时把“我的长处”和“别人的不足”放在同一句里，优势最鲜明。迁移：Compared with watching TV, reading lets us think instead of just receiving information."
+          },
+          {
+            "en": "Besides, it costs only 10 yuan a month, half the price of most similar apps.",
+            "zh": "此外，它每月只需 10 元，是大多数同类 App 价格的一半。",
+            "pattern": "It costs only + 钱 + a month, half the price of …",
+            "note": "用具体数字说话，比 very cheap 有说服力。迁移：The bike costs only 200 yuan, half the price of a new one."
+          }
+        ],
+        "officialNote": "原参考范文正文 103 词，四个要点齐全；其中 touching（感人的）与“最打动人（最吸引人）的场景”意思不符，scenario、effortless、engaging 等词也超出初中课标词汇。本范文改用初中常用词，从“不敢开口”“错题复习”两个真实场景写核心功能，竞争优势同时用对比和价格数据；称呼按书信规范写作 Dear Sir,。原卷数据未印出题目给出的开头和结尾，本范文沿用原参考范文的首句和末句作为已给出部分。",
+        "wordCount": "正文 94 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
-          "en": "Dear sir,",
+          "en": "Dear Sir,",
           "zh": "尊敬的先生：",
           "words": []
         },
@@ -6187,23 +6803,18 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'd like to name it \"TalkMate\", with the creative slogan \"Speak with Joy, Grow Every Day!\"",
-          "zh": "我想把它命名为“TalkMate”（聊伴），它的创意口号是“快乐开口，天天成长！”",
+          "en": "I'd like to call it \"English Buddy\", and its slogan is \"Learn Happily, Speak Confidently!\"",
+          "zh": "我想把它叫作“English Buddy”（英语伙伴），它的口号是“快乐学习，自信开口！”",
           "words": [
             {
-              "w": "I'd like to do sth.",
-              "pos": "phr.",
-              "zh": "我想要做某事（I'd = I would）"
-            },
-            {
-              "w": "name",
+              "w": "call",
               "pos": "v.",
-              "zh": "给……命名"
+              "zh": "把……叫作；称呼"
             },
             {
-              "w": "creative",
-              "pos": "adj.",
-              "zh": "有创意的"
+              "w": "buddy",
+              "pos": "n.",
+              "zh": "伙伴；好朋友"
             },
             {
               "w": "slogan",
@@ -6211,48 +6822,43 @@ window.JINAN_PAPERS.push({
               "zh": "口号；标语"
             },
             {
-              "w": "joy",
-              "pos": "n.",
-              "zh": "快乐；喜悦"
+              "w": "confidently",
+              "pos": "adv.",
+              "zh": "自信地"
             }
           ]
         },
         {
           "para": 3,
-          "en": "It focuses on two touching after-school scenarios for 12-to-15-year-old Chinese students.",
-          "zh": "它聚焦于 12 至 15 岁中国学生课后生活中两个打动人心的场景。",
+          "en": "It has two main functions.",
+          "zh": "它有两大主要功能。",
           "words": [
             {
-              "w": "focus on",
+              "w": "main",
+              "pos": "adj.",
+              "zh": "主要的"
+            },
+            {
+              "w": "function",
+              "pos": "n.",
+              "zh": "功能"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When students are too shy to speak English, its AI buddy chats with them about school life and corrects their pronunciation patiently.",
+          "zh": "当学生因为太害羞而不敢说英语时，它的 AI 伙伴会和他们聊聊校园生活，并耐心地纠正他们的发音。",
+          "words": [
+            {
+              "w": "too ... to ...",
               "pos": "phr.",
-              "zh": "集中于；聚焦于"
+              "zh": "太……而不能……"
             },
             {
-              "w": "touching",
+              "w": "shy",
               "pos": "adj.",
-              "zh": "感人的；打动人心的"
-            },
-            {
-              "w": "after-school",
-              "pos": "adj.",
-              "zh": "课后的；放学后的"
-            },
-            {
-              "w": "scenario",
-              "pos": "n.",
-              "zh": "场景；情景"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "First, its \"AI Speaking Buddy\" chats with students about daily topics like hobbies or campus life and gives gentle pronunciation tips immediately.",
-          "zh": "第一，它的“AI 口语伙伴”会和学生聊爱好、校园生活等日常话题，并即时给出温和的发音建议。",
-          "words": [
-            {
-              "w": "buddy",
-              "pos": "n.",
-              "zh": "伙伴；好朋友"
+              "zh": "害羞的"
             },
             {
               "w": "chat with",
@@ -6260,14 +6866,9 @@ window.JINAN_PAPERS.push({
               "zh": "和……聊天"
             },
             {
-              "w": "topic",
-              "pos": "n.",
-              "zh": "话题"
-            },
-            {
-              "w": "campus",
-              "pos": "n.",
-              "zh": "校园"
+              "w": "correct",
+              "pos": "v.",
+              "zh": "纠正；改正"
             },
             {
               "w": "pronunciation",
@@ -6275,43 +6876,43 @@ window.JINAN_PAPERS.push({
               "zh": "发音"
             },
             {
-              "w": "immediately",
+              "w": "patiently",
               "pos": "adv.",
-              "zh": "立即；马上"
+              "zh": "耐心地"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Second, \"Smart Mistake Lab\" scans homework errors and turns them into 5-minute fun mini-games so students review happily before bed.",
-          "zh": "第二，“智能错题实验室”会扫描作业中的错误，并把它们变成 5 分钟的趣味小游戏，让学生在睡前开开心心地复习。",
+          "en": "After they finish their homework, it turns their mistakes into five-minute games, so they can review in a fun way.",
+          "zh": "学生做完作业后，它会把他们的错题变成五分钟的小游戏，这样他们就能在乐趣中复习。",
           "words": [
-            {
-              "w": "scan",
-              "pos": "v.",
-              "zh": "扫描"
-            },
-            {
-              "w": "error",
-              "pos": "n.",
-              "zh": "错误"
-            },
             {
               "w": "turn ... into ...",
               "pos": "phr.",
               "zh": "把……变成……"
             },
             {
+              "w": "mistake",
+              "pos": "n.",
+              "zh": "错误"
+            },
+            {
               "w": "review",
               "pos": "v.",
               "zh": "复习"
+            },
+            {
+              "w": "in a fun way",
+              "pos": "phr.",
+              "zh": "以有趣的方式"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Compared with traditional apps that only offer boring word lists, TalkMate cuts daily review time by 40% while keeping 85% of students active every week.",
-          "zh": "与那些只提供枯燥单词表的传统 App 相比，TalkMate 能把每天的复习时间缩短 40%，同时让 85% 的学生每周都保持活跃。",
+          "en": "Compared with other apps, English Buddy lets students really use English instead of just reciting word lists.",
+          "zh": "与其他 App 相比，English Buddy 能让学生真正用上英语，而不只是背单词表。",
           "words": [
             {
               "w": "compared with",
@@ -6319,53 +6920,48 @@ window.JINAN_PAPERS.push({
               "zh": "与……相比"
             },
             {
-              "w": "traditional",
-              "pos": "adj.",
-              "zh": "传统的"
-            },
-            {
-              "w": "offer",
-              "pos": "v.",
-              "zh": "提供"
-            },
-            {
-              "w": "cut ... by ...",
+              "w": "instead of",
               "pos": "phr.",
-              "zh": "把……减少（幅度）"
+              "zh": "代替；而不是"
             },
             {
-              "w": "active",
-              "pos": "adj.",
-              "zh": "活跃的；积极的"
+              "w": "recite",
+              "pos": "v.",
+              "zh": "背诵"
             }
           ]
         },
         {
           "para": 4,
-          "en": "It truly makes after-school English learning effortless and engaging.",
-          "zh": "它真正让课后英语学习变得轻松又有吸引力。",
+          "en": "Besides, it costs only 10 yuan a month, half the price of most similar apps.",
+          "zh": "此外，它每月只需 10 元，是大多数同类 App 价格的一半。",
           "words": [
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；确实"
+              "w": "cost",
+              "pos": "v.",
+              "zh": "花费；价钱为"
             },
             {
-              "w": "effortless",
-              "pos": "adj.",
-              "zh": "不费力的；轻松的"
+              "w": "half",
+              "pos": "n.",
+              "zh": "一半"
             },
             {
-              "w": "engaging",
+              "w": "price",
+              "pos": "n.",
+              "zh": "价格"
+            },
+            {
+              "w": "similar",
               "pos": "adj.",
-              "zh": "吸引人的；有趣的"
+              "zh": "相似的；同类的"
             }
           ]
         },
         {
           "para": 5,
           "en": "I hope my ideas will be valuable.",
-          "zh": "希望我的想法能对贵公司有价值。",
+          "zh": "希望我的想法对贵公司有价值。",
           "words": [
             {
               "w": "valuable",
@@ -6391,18 +6987,18 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "某科技公司计划推出一款面向12–15岁中国学生的课后英语伴学App，现面向中学生征集“金点子”。假如你是李华，请用英语给该公司写一封邮件投稿，介绍你的设计构想。\n内容包括：\n1. app的名称；\n2. app推广创意口号（≤10 词）；\n3. 核心功能（写1–2个最打动人的场景）；\n4. 竞争优势（用数据或对比，突出其优势）。\n写作要求：1. 文中应包括所给内容要点，可适当发挥，使文章连贯；2. 文中不得出现考生的真实姓名、校名等信息；3. 词数100左右，开头结尾已给出，不计入总词数。",
-          "answer": "Dear sir,\n\nHere is my design for the new app. I'd like to name it \"TalkMate\", with the creative slogan \"Speak with Joy, Grow Every Day!\"\n\nIt focuses on two touching after-school scenarios for 12-to-15-year-old Chinese students. First, its \"AI Speaking Buddy\" chats with students about daily topics like hobbies or campus life and gives gentle pronunciation tips immediately. Second, \"Smart Mistake Lab\" scans homework errors and turns them into 5-minute fun mini-games so students review happily before bed.\n\nCompared with traditional apps that only offer boring word lists, TalkMate cuts daily review time by 40% while keeping 85% of students active every week. It truly makes after-school English learning effortless and engaging.\n\nI hope my ideas will be valuable.\n\nYours truly,\nLi Hua",
+          "answer": "Dear Sir,\n    Here is my design for the new app. I'd like to call it \"English Buddy\", and its slogan is \"Learn Happily, Speak Confidently!\"\n    It has two main functions. When students are too shy to speak English, its AI buddy chats with them about school life and corrects their pronunciation patiently. After they finish their homework, it turns their mistakes into five-minute games, so they can review in a fun way.\n    Compared with other apps, English Buddy lets students really use English instead of just reciting word lists. Besides, it costs only 10 yuan a month, half the price of most similar apps.\n    I hope my ideas will be valuable.\nYours truly,\nLi Hua",
           "score": 25,
           "knowledgePoint": "书面表达 · 投稿邮件（课后英语伴学 App 设计构想）",
-          "analysis": "**① 审题**：文体是写给科技公司的投稿邮件，用第一人称，时态以一般现在时为主。四个要点缺一不可：① App 的名称；② 推广创意口号（不超过 10 个词）；③ 核心功能，写 1–2 个最打动人的使用场景；④ 竞争优势，要用数据或对比来突出。\n**② 结构**：开头一段说明来意，并给出名称和口号（Here is my design ... I'd like to name it \"TalkMate\", with the creative slogan ...）；第二段用 First / Second 写两个功能场景（AI 口语伙伴陪聊并即时纠正发音；智能错题实验室把错题变成 5 分钟小游戏）；第三段用 Compared with ... 写竞争优势并给出数据（复习时间缩短 40%，85% 的学生每周保持活跃）；最后用 I hope my ideas will be valuable. 收尾。\n**③ 范文亮点**：口号“Speak with Joy, Grow Every Day!”只有 6 个词，押住“快乐”和“成长”两个关键词；场景写得具体（谁用、聊什么、什么时候复习）；优势同时用了对比（traditional apps that only offer boring word lists）和数据（by 40%、85%）；句型多样：I'd like to name it ...、It focuses on ...、turn ... into ...、Compared with ..., ...、make + 宾语 + 形容词（makes ... effortless and engaging）。\n**④ 注意事项**：口号控制在 10 个词以内；数据要合理；邮件开头和结尾已给出，不计入词数，正文控制在 100 词左右；文中不要出现真实姓名和校名，署名用李华。",
+          "analysis": "**① 审题**：写给科技公司的投稿邮件，第一人称，介绍 App 用一般现在时；开头和结尾已给出，不计入词数，正文 100 词左右；不得出现真实姓名、校名。\n**② 要点**：① 名称（English Buddy）；② 口号，不超过 10 个词（Learn Happily, Speak Confidently!）；③ 核心功能，写 1–2 个场景（不敢开口时 AI 伙伴陪聊并纠正发音；做完作业后错题变成五分钟小游戏）；④ 竞争优势，用对比和数据（Compared with other apps …；10 yuan a month, half the price of most similar apps）。\n**③ 结构**：名称 + 口号 → 总起句 + 两个场景 → 对比 + 数据 → 结尾。\n**④ 语言**：I'd like to call it …；When students are too shy to …；turn … into …, so …；Compared with …, … lets students … instead of …；half the price of …。",
           "handout": {
-            "core": "名称 + 口号 → 两个场景（First / Second）→ 对比 + 数据写优势 → 表达希望。",
-            "trap": "口号超过 10 个词、优势只写形容词而没有数据或对比，都会丢要点分。",
+            "core": "名称 + 口号 → 两个场景 → 对比 + 数据写优势 → 结尾。",
+            "trap": "口号超过 10 个词、优势只写 interesting / useful 而没有对比或数据，都会丢要点分。",
             "vocab": [
               "slogan n. 口号",
-              "scenario n. 场景",
+              "function n. 功能",
               "compared with 与……相比",
-              "effortless adj. 轻松的"
+              "half the price of ……价格的一半"
             ]
           }
         }
@@ -6410,30 +7006,32 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "书面表达《课后英语伴学 App 设计构想》满分攻略",
         "corePoints": [
-          "审题：文体是投稿邮件，第一人称，时态以一般现在时为主；四个要点缺一不可：① App 名称；② 推广口号（不超过 10 个词）；③ 核心功能，写 1–2 个最打动人的使用场景；④ 竞争优势，用数据或对比来突出。",
-          "结构：开头说明来意并给出名称和口号（Here is my design ... I'd like to name it ..., with the creative slogan ...）→ 中间用 First / Second 写两个功能场景 → 用 Compared with ... 写优势并给出数据 → 结尾表达希望（I hope my ideas will be valuable.）。",
-          "场景要具体：写清谁在用、什么时候用、怎么用、有什么效果（AI Speaking Buddy 陪学生聊日常话题并即时纠正发音；Smart Mistake Lab 把作业错题变成 5 分钟小游戏，睡前开心复习）。",
-          "优势要有数据或对比：Compared with traditional apps that only offer boring word lists, TalkMate cuts daily review time by 40% while keeping 85% of students active every week.",
-          "高分句型：I'd like to name it ...；It focuses on ...；turn ... into ...；Compared with ..., ...；cut ... by 40%；make + 宾语 + 形容词（makes learning effortless and engaging）。"
+          "审题：文体是给科技公司的投稿邮件，第一人称，介绍 App 用一般现在时；四个要点缺一不可：① App 名称；② 推广口号（不超过 10 个词）；③ 核心功能，写 1–2 个最打动人的场景；④ 竞争优势，用数据或对比来突出。开头和结尾已给出，不计入词数。",
+          "结构：首句（已给出）+ 名称和口号（I'd like to call it \"English Buddy\", and its slogan is \"Learn Happily, Speak Confidently!\"）→ 总起句 It has two main functions. + 两个场景 → 对比 + 数据写优势 → 末句（已给出）。",
+          "场景要写清“什么时候、App 做什么、效果如何”：When students are too shy to speak English, its AI buddy chats with them … and corrects their pronunciation patiently.；After they finish their homework, it turns their mistakes into five-minute games, so they can review in a fun way.",
+          "优势用对比 + 数据：Compared with other apps, English Buddy lets students really use English instead of just reciting word lists. Besides, it costs only 10 yuan a month, half the price of most similar apps.",
+          "易错点：let / make sb. do 不带 to；Compared with 不能写成 Compare with；half the price of（half 在 the 前）；five-minute 中 minute 不加 s。"
         ],
         "vocabulary": [
           "design 设计",
+          "call 把……叫作",
           "slogan 口号",
-          "creative 有创意的",
-          "focus on 聚焦于",
-          "scenario 场景",
-          "chat with 与……聊天",
+          "confidently 自信地",
+          "function 功能",
+          "too … to … 太……而不能……",
+          "chat with 和……聊天",
+          "correct 纠正",
           "pronunciation 发音",
-          "immediately 立即",
-          "scan 扫描",
-          "turn ... into ... 把……变成……",
+          "turn … into … 把……变成……",
           "review 复习",
           "compared with 与……相比",
-          "traditional 传统的",
-          "effortless 轻松的",
-          "engaging 吸引人的"
+          "instead of doing 而不是做……",
+          "recite 背诵",
+          "cost 花费",
+          "half the price of ……价格的一半",
+          "similar 同类的"
         ],
-        "tips": "范文正文约 110 词，用来学习结构和句型；口号要控制在 10 个词以内，数据要合理；邮件开头和结尾已给出，不计入词数；文中不要出现真实姓名和校名。"
+        "tips": "口号越短越好记（本文 4 个词），场景要贴近初中生的真实烦恼，优势一定要有数据或对比。正文 90–110 词（开头、结尾不计），落款用 Li Hua，不出现真实姓名和校名。"
       }
     }
   ]

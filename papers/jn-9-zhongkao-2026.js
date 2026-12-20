@@ -682,6 +682,13 @@ window.JINAN_PAPERS.push({
               "nervous 紧张的",
               "strictness 严格"
             ]
+          },
+          "stemZh": "接到 Miller 女士的电话时，这位母亲起初感觉如何？",
+          "optionsZh": {
+            "A": "紧张的。",
+            "B": "生气的。",
+            "C": "温暖的。",
+            "D": "高兴的。"
           }
         },
         {
@@ -718,6 +725,13 @@ window.JINAN_PAPERS.push({
               "in trouble 惹上麻烦",
               "win praise 赢得表扬"
             ]
+          },
+          "stemZh": "在通话中，Miller 女士为什么轻轻地笑了？",
+          "optionsZh": {
+            "A": "为了找乐子。",
+            "B": "为了感谢这位母亲。",
+            "C": "为了开个玩笑。",
+            "D": "为了让这位母亲宽心、高兴起来。"
           }
         },
         {
@@ -754,6 +768,13 @@ window.JINAN_PAPERS.push({
               "refer to 指的是",
               "spilled 散落的"
             ]
+          },
+          "stemZh": "第 2 段中画线词 She 指的是下列哪一项？",
+          "optionsZh": {
+            "A": "Brian 的母亲。",
+            "B": "Miller 女士。",
+            "C": "White 老师。",
+            "D": "Vivian（人名）。"
           }
         },
         {
@@ -790,6 +811,13 @@ window.JINAN_PAPERS.push({
               "classmate 同学",
               "clean up 收拾；清理"
             ]
+          },
+          "stemZh": "Brian 为什么得到了学校发的证书？",
+          "optionsZh": {
+            "A": "他在一次考试中取得了好成绩。",
+            "B": "他帮了另一位同学一把。",
+            "C": "他在一场足球比赛中表现出色。",
+            "D": "他按时完成了作业。"
           }
         },
         {
@@ -826,6 +854,13 @@ window.JINAN_PAPERS.push({
               "responsibility 责任心",
               "strengthen 加强"
             ]
+          },
+          "stemZh": "通过这个项目，学生们可能会学到什么？",
+          "optionsZh": {
+            "A": "知识就是力量。",
+            "B": "熟能生巧。",
+            "C": "品格非常重要。",
+            "D": "活到老，学到老。"
           }
         }
       ],
@@ -1353,6 +1388,13 @@ window.JINAN_PAPERS.push({
               "enjoyable 有乐趣的",
               "require 需要"
             ]
+          },
+          "stemZh": "为什么拼贴画又流行起来了？",
+          "optionsZh": {
+            "A": "它令人放松又充满乐趣。",
+            "B": "它需要专门的训练。",
+            "C": "它既有用又有挑战性。",
+            "D": "它需要昂贵的材料。"
           }
         },
         {
@@ -1389,6 +1431,13 @@ window.JINAN_PAPERS.push({
               "move around 挪来挪去",
               "several times 好几次"
             ]
+          },
+          "stemZh": "第 5 段中画线词 fluid 是什么意思？",
+          "optionsZh": {
+            "A": "无聊的。",
+            "B": "自然的。",
+            "C": "变化的。",
+            "D": "奇怪的。"
           }
         },
         {
@@ -1425,7 +1474,8 @@ window.JINAN_PAPERS.push({
               "map out 排布；规划",
               "glue 胶水；用胶水粘"
             ]
-          }
+          },
+          "stemZh": "根据文章，制作拼贴画的正确顺序是什么？\n①确定一个主题。　②把图片粘到纸上。　③在纸上排布图片。　④剪下图片。　⑤准备好杂志。"
         },
         {
           "id": "34",
@@ -1461,6 +1511,13 @@ window.JINAN_PAPERS.push({
               "active 活跃的",
               "create 创作"
             ]
+          },
+          "stemZh": "关于拼贴画，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "它全都与日常生活有关。",
+            "B": "它几乎不需要想象力。",
+            "C": "电脑能帮上很大的忙。",
+            "D": "任何人都可以把它当作一项爱好。"
           }
         },
         {
@@ -1497,6 +1554,13 @@ window.JINAN_PAPERS.push({
               "simple 简单的",
               "discovery 发现"
             ]
+          },
+          "stemZh": "下列哪一项可以作为本文的合适标题？",
+          "optionsZh": {
+            "A": "一种简单的艺术形式",
+            "B": "一项重大发现",
+            "C": "一本特别的杂志",
+            "D": "一幅美丽的画"
           }
         }
       ],
@@ -2106,6 +2170,13 @@ window.JINAN_PAPERS.push({
               "take in 吸收",
               "give out 释放"
             ]
+          },
+          "stemZh": "是什么让城市比乡村地区更热？",
+          "optionsZh": {
+            "A": "水污染。",
+            "B": "城市建筑。",
+            "C": "强烈的阳光。",
+            "D": "废弃材料。"
           }
         },
         {
@@ -2142,6 +2213,13 @@ window.JINAN_PAPERS.push({
               "transpiration 蒸腾作用",
               "lower 降低"
             ]
+          },
+          "stemZh": "关于树木，第 3 段主要讲了什么？",
+          "optionsZh": {
+            "A": "它们如何减少温室气体。",
+            "B": "它们如何净化城市空气。",
+            "C": "它们如何给附近区域降温。",
+            "D": "它们如何保护环境。"
           }
         },
         {
@@ -2178,6 +2256,13 @@ window.JINAN_PAPERS.push({
               "finding 研究结果",
               "influence 影响"
             ]
+          },
+          "stemZh": "作者为什么在第 4 段中列出数字？",
+          "optionsZh": {
+            "A": "为了收集树木覆盖的数据。",
+            "B": "为了说明树木的影响。",
+            "C": "为了赞扬研究人员的辛勤工作。",
+            "D": "为了对这种效应作出预测。"
           }
         },
         {
@@ -2214,6 +2299,13 @@ window.JINAN_PAPERS.push({
               "rather than 而不是",
               "reflective 反光的"
             ]
+          },
+          "stemZh": "作者在最后两段中表达了什么观点？",
+          "optionsZh": {
+            "A": "需要更多的方案来减少热量。",
+            "B": "树木有助于解决所有问题。",
+            "C": "专家们已经做了足够的研究。",
+            "D": "绿地将会大大增加。"
           }
         },
         {
@@ -2250,6 +2342,13 @@ window.JINAN_PAPERS.push({
               "custom 风俗；习俗",
               "technology 科技"
             ]
+          },
+          "stemZh": "这篇文章可能选自网站的哪个栏目？",
+          "optionsZh": {
+            "A": "旅游。",
+            "B": "科技。",
+            "C": "风俗。",
+            "D": "环境。"
           }
         }
       ],
@@ -3552,6 +3651,12 @@ window.JINAN_PAPERS.push({
               "Could you ...? 你能……吗？（礼貌请求）",
               "system 系统"
             ]
+          },
+          "optionsZh": {
+            "A": "您能帮帮我吗？",
+            "B": "您喜欢读书吗？",
+            "C": "您能告诉我为什么吗？",
+            "D": "您有书吗？"
           }
         },
         {
@@ -3587,6 +3692,12 @@ window.JINAN_PAPERS.push({
               "self-service 自助的",
               "scan 扫描"
             ]
+          },
+          "optionsZh": {
+            "A": "这台机器是新的吗？",
+            "B": "它是怎么操作的？",
+            "C": "您喜欢这个系统吗？",
+            "D": "它长什么样子？"
           }
         },
         {
@@ -3623,6 +3734,12 @@ window.JINAN_PAPERS.push({
               "right here 就在这里",
               "convenient 方便的"
             ]
+          },
+          "optionsZh": {
+            "A": "我首先需要你的帮助。",
+            "B": "尽可能快地读。",
+            "C": "只要把你的书放在这里就行。",
+            "D": "你必须自己保管它。"
           }
         },
         {
@@ -3658,6 +3775,12 @@ window.JINAN_PAPERS.push({
               "by the way 顺便问一下",
               "How come? 怎么会？为什么？"
             ]
+          },
+          "optionsZh": {
+            "A": "怎么会这样？",
+            "B": "当然可以。",
+            "C": "不行；没门儿。",
+            "D": "那又怎样？"
           }
         },
         {
@@ -3693,6 +3816,12 @@ window.JINAN_PAPERS.push({
               "message 消息",
               "perfect 完美的；极好的"
             ]
+          },
+          "optionsZh": {
+            "A": "我只是开玩笑的。",
+            "B": "那太糟糕了。",
+            "C": "我确实同意你的看法。",
+            "D": "这真的很有帮助！"
           }
         }
       ],
@@ -3995,6 +4124,7 @@ window.JINAN_PAPERS.push({
               "on one's own 独自"
             ]
           },
+          "stemZh": "第 51 空：对我来说，每个角落似乎都藏着一个______。",
           "optionsZh": {
             "A": "照相机",
             "B": "惊喜；意外的事",
@@ -4036,6 +4166,7 @@ window.JINAN_PAPERS.push({
               "at that time 那时"
             ]
           },
+          "stemZh": "第 52 空：那时候，______比独自度过时光更好。",
           "optionsZh": {
             "A": "某事；某物",
             "B": "任何事；任何东西",
@@ -4077,6 +4208,7 @@ window.JINAN_PAPERS.push({
               "university 大学"
             ]
           },
+          "stemZh": "第 53 空：但我上大学以后，情况______了。",
           "optionsZh": {
             "A": "改变（change 的过去式）",
             "B": "工作；起作用（work 的过去式）",
@@ -4118,6 +4250,7 @@ window.JINAN_PAPERS.push({
               "be full of 充满"
             ]
           },
+          "stemZh": "第 54 空：我的生活变得满是人和______，因为总有社团会议、体育比赛和集体聚餐。",
           "optionsZh": {
             "A": "课；班级（class 的复数）",
             "B": "目标（goal 的复数）",
@@ -4159,6 +4292,7 @@ window.JINAN_PAPERS.push({
               "be busy doing 忙于做……"
             ]
           },
+          "stemZh": "第 55 空：我身边的每个人似乎都忙着交朋友、建立人脉，______我开始怀疑是否每时每刻都应该和别人一起度过。",
           "optionsZh": {
             "A": "所以；因此",
             "B": "但是",
@@ -4199,6 +4333,13 @@ window.JINAN_PAPERS.push({
               "grow 增长",
               "uneasy 不安的"
             ]
+          },
+          "stemZh": "第 56 空：与此同时，学习______在不断增加。",
+          "optionsZh": {
+            "A": "空间",
+            "B": "压力",
+            "C": "力量；能力",
+            "D": "兴趣"
           }
         },
         {
@@ -4234,6 +4375,13 @@ window.JINAN_PAPERS.push({
               "future 未来",
               "exam 考试"
             ]
+          },
+          "stemZh": "第 57 空：有考试，也有______未来的担忧。",
+          "optionsZh": {
+            "A": "通过；在……旁边；被",
+            "B": "在……上；关于",
+            "C": "关于",
+            "D": "在……里"
           }
         },
         {
@@ -4269,6 +4417,13 @@ window.JINAN_PAPERS.push({
               "join in 参加（活动）",
               "in order to 为了"
             ]
+          },
+          "stemZh": "第 58 空：为了避免独自面对这些不安的情绪，我______参加了一些自己并不真正感兴趣的活动。",
+          "optionsZh": {
+            "A": "很少；不常",
+            "B": "只；仅仅",
+            "C": "从不",
+            "D": "甚至"
           }
         },
         {
@@ -4304,6 +4459,13 @@ window.JINAN_PAPERS.push({
               "deep inside 在内心深处",
               "hear from 收到……的消息"
             ]
+          },
+          "stemZh": "第 59 空：但我并没有______它，因为我以为和别人待在一起会让我更快乐。",
+          "optionsZh": {
+            "A": "在意；关心",
+            "B": "寻找",
+            "C": "收到……的来信",
+            "D": "属于"
           }
         },
         {
@@ -4340,6 +4502,13 @@ window.JINAN_PAPERS.push({
               "for a while 一会儿",
               "go on business 出差"
             ]
+          },
+          "stemZh": "第 60 空：白天我忙于工作，而每天晚上我都______享受着听音乐、读书，或者只是看一会儿星星的时光。",
+          "optionsZh": {
+            "A": "清楚地",
+            "B": "自由地；无拘无束地",
+            "C": "明智地",
+            "D": "直接地"
           }
         },
         {
@@ -4375,6 +4544,13 @@ window.JINAN_PAPERS.push({
               "suddenly 突然",
               "regret 后悔"
             ]
+          },
+          "stemZh": "第 61 空：我突然______，这是我上大学以来第一次独自度过自己的时光。",
+          "optionsZh": {
+            "A": "后悔（regret 的过去式）",
+            "B": "猜测（guess 的过去式）",
+            "C": "怀疑（doubt 的过去式）",
+            "D": "意识到（realize 的过去式）"
           }
         },
         {
@@ -4410,6 +4586,13 @@ window.JINAN_PAPERS.push({
               "lonely 孤独的",
               "instead 相反"
             ]
+          },
+          "stemZh": "第 62 空：我的经历让我明白，独处并不意味着______。",
+          "optionsZh": {
+            "A": "疲倦的",
+            "B": "孤独的；寂寞的",
+            "C": "强壮的；坚强的",
+            "D": "友好的"
           }
         },
         {
@@ -4445,6 +4628,13 @@ window.JINAN_PAPERS.push({
               "understand 理解；了解",
               "deep inside 在内心深处"
             ]
+          },
+          "stemZh": "第 63 空：相反，它给了我们一个倾听自己的______、更好地了解自己的机会。",
+          "optionsZh": {
+            "A": "内心；心（heart 的复数）",
+            "B": "结果（result 的复数）",
+            "C": "记忆；回忆（memory 的复数）",
+            "D": "原因；理由（reason 的复数）"
           }
         },
         {
@@ -4480,6 +4670,13 @@ window.JINAN_PAPERS.push({
               "belief 信念",
               "greet 问候"
             ]
+          },
+          "stemZh": "第 64 空：现在我依然______朋友和家人，但“成为我真正想成为的人”这一信念引领我……",
+          "optionsZh": {
+            "A": "问候；跟……打招呼",
+            "B": "建议；劝告",
+            "C": "珍视；重视",
+            "D": "救；节省"
           }
         },
         {
@@ -4515,6 +4712,13 @@ window.JINAN_PAPERS.push({
               "courage 勇气",
               "confidence 自信"
             ]
+          },
+          "stemZh": "第 65 空：……“成为我真正想成为的人”这一信念，引领我找到了______、勇气和自信。",
+          "optionsZh": {
+            "A": "责任；义务",
+            "B": "平静；和平",
+            "C": "运气",
+            "D": "名声；名气"
           }
         }
       ],

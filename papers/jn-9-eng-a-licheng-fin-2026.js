@@ -1005,6 +1005,13 @@ window.JINAN_PAPERS.push({
               "another city 另一座城市",
               "cook v. 做饭 n. 厨师"
             ]
+          },
+          "stemZh": "奶奶为什么每天照顾 Lily？",
+          "optionsZh": {
+            "A": "因为奶奶是一名厨师。",
+            "B": "因为奶奶无事可做。",
+            "C": "因为 Lily 喜欢美味的食物。",
+            "D": "因为 Lily 的父母在另一座城市工作。"
           }
         },
         {
@@ -1040,6 +1047,13 @@ window.JINAN_PAPERS.push({
               "by oneself 独自；靠自己",
               "recipe n. 食谱"
             ]
+          },
+          "stemZh": "奶奶生病时，Lily 做了什么？",
+          "optionsZh": {
+            "A": "她让父母回来。",
+            "B": "她从商店买了甜米糕。",
+            "C": "她哭了，不知道该怎么办。",
+            "D": "她试着为奶奶做甜米糕。"
           }
         },
         {
@@ -1075,6 +1089,13 @@ window.JINAN_PAPERS.push({
               "happily adv. 高兴地",
               "grow up 长大"
             ]
+          },
+          "stemZh": "奶奶尝到 Lily 做的米糕时感觉如何？",
+          "optionsZh": {
+            "A": "高兴。",
+            "B": "担心。",
+            "C": "厌倦。",
+            "D": "惊讶。"
           }
         },
         {
@@ -1110,6 +1131,13 @@ window.JINAN_PAPERS.push({
               "many kinds of 许多种",
               "make sure 确保"
             ]
+          },
+          "stemZh": "Lily 成功做出米糕后，发生了什么？",
+          "optionsZh": {
+            "A": "她永远不再做饭了。",
+            "B": "她把米糕送给了朋友们。",
+            "C": "她向父母求助。",
+            "D": "她学会了做很多种饭菜。"
           }
         },
         {
@@ -1145,6 +1173,13 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "each other 彼此"
             ]
+          },
+          "stemZh": "我们可以从这个故事中了解到什么？",
+          "optionsZh": {
+            "A": "做甜米糕很容易。",
+            "B": "爱能让人成长。",
+            "C": "奶奶总是照顾孩子们。",
+            "D": "孩子们应该自己做饭。"
           }
         }
       ],
@@ -1524,6 +1559,13 @@ window.JINAN_PAPERS.push({
               "primary school 小学",
               "college n. 大学；学院"
             ]
+          },
+          "stemZh": "谁可以参加这次中国艺术探究活动？",
+          "optionsZh": {
+            "A": "一位 25 岁的年轻老师。",
+            "B": "一名 8 岁的小学生。",
+            "C": "一名 19 岁的大学生。",
+            "D": "一名 12 岁的中学生。"
           }
         },
         {
@@ -1559,6 +1601,13 @@ window.JINAN_PAPERS.push({
               "work n. 作品",
               "taste v. 品尝"
             ]
+          },
+          "stemZh": "你可以用你的面塑作品做什么？",
+          "optionsZh": {
+            "A": "把它们留在教室里。",
+            "B": "把它们送给老师们。",
+            "C": "把它们带回家品尝。",
+            "D": "在活动上把它们卖掉。"
           }
         },
         {
@@ -1594,6 +1643,13 @@ window.JINAN_PAPERS.push({
               "material n. 材料",
               "rice grass 稻草"
             ]
+          },
+          "stemZh": "糖画课上用什么材料来创作作品？",
+          "optionsZh": {
+            "A": "热糖。",
+            "B": "彩色面团。",
+            "C": "稻草。",
+            "D": "纸。"
           }
         },
         {
@@ -1629,6 +1685,13 @@ window.JINAN_PAPERS.push({
               "e-mail v. 发电子邮件",
               "call v. 召集；打电话"
             ]
+          },
+          "stemZh": "你可以通过________获取更多信息。",
+          "optionsZh": {
+            "A": "打电话",
+            "B": "发电子邮件",
+            "C": "去办公室",
+            "D": "在网上留言"
           }
         },
         {
@@ -1664,6 +1727,13 @@ window.JINAN_PAPERS.push({
               "reach v. 接触到；到达",
               "professional adj. 专业的"
             ]
+          },
+          "stemZh": "关于这次中国艺术探究活动，可以推断出什么？",
+          "optionsZh": {
+            "A": "它要求人们先接受专业的艺术训练。",
+            "B": "它旨在把外国文化介绍到中国。",
+            "C": "它让学生们能轻松接触到中国传统艺术。",
+            "D": "它教学生出售手工制品来赚钱。"
           }
         }
       ],
@@ -2091,6 +2161,13 @@ window.JINAN_PAPERS.push({
               "remind sb to do sth 提醒某人做某事",
               "the public 公众"
             ]
+          },
+          "stemZh": "这只机器狗对公众有什么影响？",
+          "optionsZh": {
+            "A": "它吸引了很多人来泰山。",
+            "B": "它提醒人们保护环境。",
+            "C": "它帮助人们了解科技。",
+            "D": "它经常伤到泰山上的游客。"
           }
         },
         {
@@ -2126,6 +2203,13 @@ window.JINAN_PAPERS.push({
               "experience n. 经验",
               "solution n. 解决办法"
             ]
+          },
+          "stemZh": "是什么让泰山文化旅游集团物业公司决定使用机器狗？",
+          "optionsZh": {
+            "A": "机器狗收集垃圾的能力。",
+            "B": "使用机器狗要便宜得多。",
+            "C": "其他景区使用类似技术的经验。",
+            "D": "该公司与总部位于杭州的宇树科技的合作关系。"
           }
         },
         {
@@ -2162,7 +2246,8 @@ window.JINAN_PAPERS.push({
               "battery life 电池续航时间",
               "up to 多达"
             ]
-          }
+          },
+          "stemZh": "下列哪些是这只机器狗具备的能力？\na. 它能爬山。\nb. 它能避免自己被石头挡住。\nc. 它能工作 6 小时以上。\nd. 它能负重 120 千克。"
         },
         {
           "id": "34",
@@ -2198,6 +2283,13 @@ window.JINAN_PAPERS.push({
               "stage n. 阶段",
               "as soon as possible 尽快"
             ]
+          },
+          "stemZh": "从最后一段我们可以推断出什么？",
+          "optionsZh": {
+            "A": "这只机器狗不能在台阶上行走。",
+            "B": "该公司将把这种机器人投入到其他地方使用。",
+            "C": "这只机器狗能成功攀登泰山。",
+            "D": "这只机器狗救过一些人的命。"
           }
         },
         {
@@ -2233,6 +2325,13 @@ window.JINAN_PAPERS.push({
               "invention n. 发明",
               "litter n. 垃圾"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "在景区使用机器狗收集垃圾。",
+            "B": "在山东发明的一只机器狗。",
+            "C": "利用科技改善游客的体验。",
+            "D": "泰山环境保护的重要性。"
           }
         }
       ],
@@ -2930,6 +3029,13 @@ window.JINAN_PAPERS.push({
               "curiosity n. 好奇心",
               "purpose n. 目的"
             ]
+          },
+          "stemZh": "第 1 段的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了说明小孩子可能会忧虑。",
+            "B": "为了解释父母为什么喜欢孩子。",
+            "C": "为了说明天生的好奇心很早就出现了。",
+            "D": "为了列举孩子们最常问的问题。"
           }
         },
         {
@@ -2965,6 +3071,13 @@ window.JINAN_PAPERS.push({
               "social media 社交媒体",
               "grown-up n. 成年人"
             ]
+          },
+          "stemZh": "下列哪一项不是文中给出的人们长大后失去好奇心的原因？",
+          "optionsZh": {
+            "A": "社交媒体上的快餐式信息。",
+            "B": "缺少值得了解的有趣事物。",
+            "C": "学业和家规带来的压力。",
+            "D": "认为好奇心对成年人没有帮助的观念。"
           }
         },
         {
@@ -3000,6 +3113,13 @@ window.JINAN_PAPERS.push({
               "refer to 指代",
               "purposeful adj. 有目的的"
             ]
+          },
+          "stemZh": "第 4 段中画线词 It 指的是“________”。",
+          "optionsZh": {
+            "A": "童年时的好奇心",
+            "B": "求知欲（智力上的好奇心）",
+            "C": "一种强烈的愿望",
+            "D": "一部手机"
           }
         },
         {
@@ -3035,6 +3155,13 @@ window.JINAN_PAPERS.push({
               "problem n. 问题",
               "advice n. 建议"
             ]
+          },
+          "stemZh": "下列哪一项体现了这篇短文的结构？",
+          "optionsZh": {
+            "A": "举例 ①→问题 ②→解释 ③④⑤→建议 ⑥",
+            "B": "讨论 ①②→意义 ③→举例 ④→解决办法 ⑤⑥",
+            "C": "事实 ①→问题 ②③→意义 ④⑤→建议 ⑥",
+            "D": "提问 ①→论证 ②③④→结果 ⑤→结尾 ⑥"
           }
         },
         {
@@ -3070,6 +3197,13 @@ window.JINAN_PAPERS.push({
               "key n. 关键",
               "intellectual curiosity 求知欲"
             ]
+          },
+          "stemZh": "下列哪一项是这篇短文的最佳标题？",
+          "optionsZh": {
+            "A": "培养一个好奇的孩子：家长指南",
+            "B": "童年的好奇心：理解它的重要性",
+            "C": "求知欲：成长的关键",
+            "D": "好奇心：童年与成年的差异"
           }
         }
       ],
@@ -3111,31 +3245,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "This will help you stay healthy."
+          "text": "This will help you stay healthy.",
+          "zh": "这会帮助你保持健康。"
         },
         {
           "key": "B",
-          "text": "However, there are ways to solve this problem."
+          "text": "However, there are ways to solve this problem.",
+          "zh": "不过，有一些办法可以解决这个问题。"
         },
         {
           "key": "C",
-          "text": "Listening to music can help some people concentrate."
+          "text": "Listening to music can help some people concentrate.",
+          "zh": "听音乐能帮助一些人集中注意力。"
         },
         {
           "key": "D",
-          "text": "It is also important to take breaks during your studying."
+          "text": "It is also important to take breaks during your studying.",
+          "zh": "在学习过程中休息一下也很重要。"
         },
         {
           "key": "E",
-          "text": "A healthy body and mind are the basics of good concentration."
+          "text": "A healthy body and mind are the basics of good concentration.",
+          "zh": "健康的身体和头脑是良好专注力的基础。"
         },
         {
           "key": "F",
-          "text": "You should also avoid things that might take your attention away."
+          "text": "You should also avoid things that might take your attention away.",
+          "zh": "你还应该避开那些可能分散你注意力的东西。"
         },
         {
           "key": "G",
-          "text": "Having a goal makes your study more purposeful and manageable."
+          "text": "Having a goal makes your study more purposeful and manageable.",
+          "zh": "有了目标，你的学习会更有目的性，也更容易把控。"
         }
       ],
       "translation": [
@@ -3938,6 +4079,13 @@ window.JINAN_PAPERS.push({
               "How is it going? 近况如何？",
               "go well 进展顺利"
             ]
+          },
+          "stemZh": "补全第 46 处对话：A：嗨，Maria！好久不见。______",
+          "optionsZh": {
+            "A": "天气怎么样？",
+            "B": "最近怎么样？",
+            "C": "你当时在做什么？",
+            "D": "你为什么这么匆忙？"
           }
         },
         {
@@ -3973,6 +4121,12 @@ window.JINAN_PAPERS.push({
               "prepare for 为……做准备",
               "review v. 复习"
             ]
+          },
+          "optionsZh": {
+            "A": "你在忙什么？",
+            "B": "你什么时候有空？",
+            "C": "你的学校在哪里？",
+            "D": "谁在帮助你学习？"
           }
         },
         {
@@ -4008,6 +4162,13 @@ window.JINAN_PAPERS.push({
               "recently adv. 最近",
               "I'm afraid not. 恐怕不。"
             ]
+          },
+          "stemZh": "补全第 48 处对话：B：______ 我每天都做运动。",
+          "optionsZh": {
+            "A": "是的，我有。",
+            "B": "恐怕没有。",
+            "C": "不，我没有。",
+            "D": "那太难了。"
           }
         },
         {
@@ -4043,6 +4204,13 @@ window.JINAN_PAPERS.push({
               "lifelong adj. 终身的",
               "keep doing sth 坚持做某事"
             ]
+          },
+          "stemZh": "补全第 49 处对话：A：锻炼是一项终身的活动。______",
+          "optionsZh": {
+            "A": "锻炼是浪费时间。",
+            "B": "考试会很难。",
+            "C": "我们应该坚持锻炼。",
+            "D": "也许我们没有时间"
           }
         },
         {
@@ -4078,6 +4246,12 @@ window.JINAN_PAPERS.push({
               "I'd like to. 我愿意。",
               "free adj. 有空的"
             ]
+          },
+          "optionsZh": {
+            "A": "你喜欢打篮球吗？",
+            "B": "你明天有空吗？",
+            "C": "我可以借你的篮球吗？",
+            "D": "你愿意和我一起打篮球吗？"
           }
         }
       ],
@@ -4481,6 +4655,13 @@ window.JINAN_PAPERS.push({
               "wallet n. 钱包",
               "parking lot 停车场"
             ]
+          },
+          "stemZh": "第 51 空：……Jordan 和 Harper 两个女孩正和妈妈 Jane 在沃尔玛，这时她们______停车场里有一个钱包。",
+          "optionsZh": {
+            "A": "注意到（notice 的过去式）",
+            "B": "离开；留下（leave 的过去式）",
+            "C": "丢失（lose 的过去式）",
+            "D": "搜寻（search 的过去式）"
           }
         },
         {
@@ -4516,6 +4697,13 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "look up 查阅"
             ]
+          },
+          "stemZh": "第 52 空：姐妹中的 Harper 瞪大了眼睛，跑过去把它______（与 up 搭配）。",
+          "optionsZh": {
+            "A": "给（give up 放弃）",
+            "B": "看（look up 查阅；抬头看）",
+            "C": "结束（end up 最终处于）",
+            "D": "捡；拾（pick up 捡起）"
           }
         },
         {
@@ -4551,6 +4739,13 @@ window.JINAN_PAPERS.push({
               "thief n. 小偷",
               "steal v. 偷"
             ]
+          },
+          "stemZh": "第 53 空：Harper 紧紧地攥着钱包，______她想确保没有“小偷”能把它偷走。",
+          "optionsZh": {
+            "A": "在……之后",
+            "B": "虽然",
+            "C": "因为",
+            "D": "如果"
           }
         },
         {
@@ -4586,6 +4781,13 @@ window.JINAN_PAPERS.push({
               "security n. 保安部门",
               "in hopes of 怀着……的希望"
             ]
+          },
+          "stemZh": "第 54 空：姐妹俩和 Jane 去找了保安部门，希望能找到______，但没能找到。",
+          "optionsZh": {
+            "A": "钱包",
+            "B": "主人；失主",
+            "C": "原因",
+            "D": "男孩"
           }
         },
         {
@@ -4621,6 +4823,13 @@ window.JINAN_PAPERS.push({
               "in the end 最后",
               "as required 按照要求"
             ]
+          },
+          "stemZh": "第 55 空：最后，她们带着极大的______回了家，并按要求把钱包和自己的电话号码留在了保安部门。",
+          "optionsZh": {
+            "A": "小心；照顾",
+            "B": "遗憾；懊悔",
+            "C": "困难",
+            "D": "勇气"
           }
         },
         {
@@ -4656,6 +4865,13 @@ window.JINAN_PAPERS.push({
               "realize v. 意识到",
               "coat n. 外套"
             ]
+          },
+          "stemZh": "第 56 空：第二天，姐妹俩和妈妈______了失主 Lesa Stricklan 打来的电话……",
+          "optionsZh": {
+            "A": "讨论（discuss 的过去式）",
+            "B": "期待；预料（expect 的过去式）",
+            "C": "拒绝（refuse 的过去式）",
+            "D": "收到；接到（receive 的过去式）"
           }
         },
         {
@@ -4691,6 +4907,13 @@ window.JINAN_PAPERS.push({
               "missing adj. 丢失的",
               "realize v. 意识到"
             ]
+          },
+          "stemZh": "第 57 空：……这时她意识到自己的钱包______了（gone ______）。",
+          "optionsZh": {
+            "A": "购物（go shopping 去购物）",
+            "B": "游泳（go swimming 去游泳）",
+            "C": "丢失的；不见的（go missing 丢失）",
+            "D": "移动；搬家（move 的 -ing 形式）"
           }
         },
         {
@@ -4726,6 +4949,13 @@ window.JINAN_PAPERS.push({
               "sleepy adj. 困倦的",
               "afraid adj. 害怕的"
             ]
+          },
+          "stemZh": "第 58 空：有人把钱包交了上去，Lesa 非常______。",
+          "optionsZh": {
+            "A": "高兴的",
+            "B": "难过的",
+            "C": "困倦的",
+            "D": "害怕的"
           }
         },
         {
@@ -4761,6 +4991,13 @@ window.JINAN_PAPERS.push({
               "thanks n. 感谢",
               "gift n. 礼物"
             ]
+          },
+          "stemZh": "第 59 空：她来看望姐妹俩和 Jane，向她们表达______，还送给她们一些礼物。",
+          "optionsZh": {
+            "A": "悲伤",
+            "B": "建议",
+            "C": "感谢；谢意",
+            "D": "观点；看法"
           }
         },
         {
@@ -4796,6 +5033,13 @@ window.JINAN_PAPERS.push({
               "build up 建立",
               "moved adj. 感动的"
             ]
+          },
+          "stemZh": "第 60 空：她们的所作所为深深打动了 Lesa，她和她们建立起了一种特殊的______。",
+          "optionsZh": {
+            "A": "联系；纽带",
+            "B": "规则",
+            "C": "队；团队",
+            "D": "学校"
           }
         },
         {
@@ -4831,6 +5075,13 @@ window.JINAN_PAPERS.push({
               "protect v. 保护",
               "more than 不只是"
             ]
+          },
+          "stemZh": "第 61 空：……怀着一颗善良的心，果断地守护______的东西，她们所做的远不止归还一个钱包。",
+          "optionsZh": {
+            "A": "旧的；老的",
+            "B": "年轻的",
+            "C": "好的；美好的",
+            "D": "坏的"
           }
         },
         {
@@ -4866,6 +5117,13 @@ window.JINAN_PAPERS.push({
               "honesty n. 诚实",
               "lesson n. 一课；教训"
             ]
+          },
+          "stemZh": "第 62 空：______，这两个女孩给我们上了一堂关于诚实的美好一课。",
+          "optionsZh": {
+            "A": "礼貌地",
+            "B": "显然；清楚地",
+            "C": "仔细地",
+            "D": "便宜地"
           }
         },
         {
@@ -4901,6 +5159,13 @@ window.JINAN_PAPERS.push({
               "warm v. 使温暖",
               "question v. 质疑"
             ]
+          },
+          "stemZh": "第 63 空：她们这个小小的善举______了世界。",
+          "optionsZh": {
+            "A": "测试；检验（test 的过去式）",
+            "B": "询问；质疑（question 的过去式）",
+            "C": "打破（break 的过去式）",
+            "D": "使温暖（warm 的过去式）"
           }
         },
         {
@@ -4936,6 +5201,13 @@ window.JINAN_PAPERS.push({
               "last v. 持续",
               "lifetime n. 一生"
             ]
+          },
+          "stemZh": "第 64 空：最后，她们也得到了一点小小的东西（something ______）：一位新奶奶，以及……",
+          "optionsZh": {
+            "A": "正确的；右边",
+            "B": "剩下的；左边",
+            "C": "前面；正面",
+            "D": "回来；返回（get something back 得到回报）"
           }
         },
         {
@@ -4971,6 +5243,13 @@ window.JINAN_PAPERS.push({
               "doubt n. 怀疑",
               "fame n. 名声"
             ]
+          },
+          "stemZh": "第 65 空：……一位新奶奶，以及一颗充满______的心，它将伴随她们一生。",
+          "optionsZh": {
+            "A": "爱",
+            "B": "梦想",
+            "C": "怀疑",
+            "D": "名声；名气"
           }
         }
       ],
@@ -5909,7 +6188,354 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右",
       "visualId": "lc_g9a_fin_2026_life_skills",
       "passage": "你校英语报社正在举行以“My Life Skills”为主题的英语征文活动。请你根据以下要求，用英语写一篇短文参与投稿。\n内容包括：\n1. 陈述你已较好具备的1-3项生活技能（见图）；\n2. 你上述的生活技能对你有什么影响。\n注意：1. 词数100左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：efficiency 效率  benefit 使……受益",
-      "modelEssay": "My Life Skills\n\nLife skills play a vital role in our daily growth. Among various skills, I am especially good at managing time and communicating with others.\n\nFirst, I always make a clear to-do list every morning and finish the most important tasks first. This habit greatly improves my study efficiency and leaves me enough time to exercise and keep healthy. Second, I have learned to listen patiently and express my ideas politely when working with classmates.\n\nThese life skills benefit me a lot. Not only have they helped me become more independent and confident, but they have also brought me closer friendships and a happier school life.",
+      "modelEssay": "My Life Skills\n    I have learned many life skills, and I am especially good at managing time and communicating with others.\n    To manage my time well, I make a to-do list every evening and start with the most important tasks. This habit has greatly improved my study efficiency, so I always have time for sports and reading.\n    When communicating with others, I listen patiently and express my ideas politely. As a result, I get along well with my classmates and have made many good friends.\n    These skills benefit me a lot. They not only make my school life easier but also help me become more independent and confident.",
+      "writingGuide": {
+        "task": {
+          "genre": "说明性短文 · 征文投稿（介绍自己的生活技能及其影响）：本质是“我擅长什么 + 具体怎么做 + 带来了什么好处”",
+          "audience": "学校英语报社的征文栏目，读者是全校同学——要让他们看得清你会什么、怎么做到的、有什么收获",
+          "person": "第一人称 I / my 为主：写的是“我自己”的技能；总结影响时用 they 指代这些技能",
+          "tense": "一般现在时为主（make, start, listen, express, benefit），写日常做法和现在的状态；“已经学会、已经带来的效果”用现在完成时（have learned, has greatly improved, have made）",
+          "wordLimit": "词数 100 左右，题目 My Life Skills 已给出，不计入词数；“左右”按 90–110 词把握",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My Life Skills"
+          ],
+          "points": [
+            {
+              "point": "要点 1：陈述自己已较好具备的生活技能（从图中选 2 项：Managing Time、Communicating with Others）",
+              "quote": "I have learned many life skills, and I am especially good at managing time and communicating with others."
+            },
+            {
+              "point": "技能①“管理时间”：具体怎么做",
+              "quote": "To manage my time well, I make a to-do list every evening and start with the most important tasks."
+            },
+            {
+              "point": "要点 2 · 影响①：学习效率提高，有时间运动和读书（用上参考词汇 efficiency）",
+              "quote": "This habit has greatly improved my study efficiency, so I always have time for sports and reading."
+            },
+            {
+              "point": "技能②“与他人沟通”：具体怎么做",
+              "quote": "When communicating with others, I listen patiently and express my ideas politely."
+            },
+            {
+              "point": "要点 2 · 影响②：与同学相处融洽，交到许多朋友",
+              "quote": "As a result, I get along well with my classmates and have made many good friends."
+            },
+            {
+              "point": "要点 2 · 总体影响：受益匪浅，更独立、更自信（用上参考词汇 benefit）",
+              "quote": [
+                "These skills benefit me a lot.",
+                "They not only make my school life easier but also help me become more independent and confident."
+              ]
+            }
+          ],
+          "notes": [
+            "技能限定 1–3 项：图中有 Keeping Healthy、Managing Time、Communicating with Others、Staying Safe、Solving Problems 和“…”，不要全部罗列；选 2 项、每项写出“做法 + 效果”，比蜻蜓点水地写 5 项更容易进第一档。",
+            "“已较好具备”的意思是你“已经会、而且做得好”：要用具体做法证明（make a to-do list、listen patiently），不能只说 I can manage time.",
+            "第 2 个要点“影响”是独立的要点：每项技能后写一句效果，结尾再总写一句影响，阅卷老师一眼就能找到。",
+            "参考词汇要用对词性：efficiency 是名词（study efficiency 学习效率），benefit 在这里作及物动词（benefit me 使我受益）。",
+            "题目已给出，照抄 My Life Skills 作标题；文中不得出现真实的人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "My Life Skills，照抄，不计入词数。",
+            "purpose": "征文格式完整。"
+          },
+          {
+            "part": "第 1 段 · 开头点题（1 句）",
+            "content": "先总说“学会了很多生活技能”，再用 especially 点出最擅长的两项：管理时间、与人沟通。",
+            "purpose": "开门见山完成要点 1，同时告诉读者下面两段分别写什么。"
+          },
+          {
+            "part": "第 2 段 · 技能①管理时间（2 句）",
+            "content": "做法 1 句（列待办清单、先做最重要的事）→ 效果 1 句（学习效率提高，有时间运动和读书）。",
+            "purpose": "用具体做法证明“已较好具备”，效果句同时用上参考词汇 efficiency。"
+          },
+          {
+            "part": "第 3 段 · 技能②与人沟通（2 句）",
+            "content": "做法 1 句（耐心倾听、礼貌表达）→ 效果 1 句（与同学相处融洽、交到朋友）。",
+            "purpose": "与第 2 段结构平行，读起来整齐；效果句继续落实要点 2。"
+          },
+          {
+            "part": "第 4 段 · 总结影响（2 句）",
+            "content": "总说受益（benefit）→ not only … but also … 写出对校园生活和个人成长的影响。",
+            "purpose": "把要点 2 收拢成一段，首尾呼应，结构完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头一句：先总说，再点出最擅长的两项技能",
+            "detail": "第一步先从图中选技能。五项里，“管理时间”和“与人沟通”最容易写出具体做法和看得见的效果，所以选这两项。开头不用绕弯子：前半句 I have learned many life skills 总说“学会了很多”，用现在完成时表示“已经掌握”；后半句用 especially（尤其）把范围缩小到两项。be good at 后面要接动名词，所以写 managing time 和 communicating with others，两个 -ing 形式并列，整齐好读。",
+            "write": "I have learned many life skills, and I am especially good at managing time and communicating with others.",
+            "why": "一句话完成要点 1，而且直接用了图中技能的说法，阅卷老师第一眼就能确认切题；“总—分”式的开头也为后面两段定好了顺序。"
+          },
+          {
+            "title": "技能①“怎么做”：用不定式写目的，用两个具体动作写做法",
+            "detail": "“已较好具备”要靠做法来证明。中文想法是“为了管好时间，我每晚列清单、先做最重要的事”。把目的放在句首：To manage my time well,（不定式作目的状语）；主句用两个并列的具体动作：make a to-do list every evening 和 start with the most important tasks。用一般现在时，因为这是每天的习惯。注意 to-do list 中间有两个连字符。",
+            "write": "To manage my time well, I make a to-do list every evening and start with the most important tasks.",
+            "why": "动作具体、可信，读者能照着学；To do …, 主句 的句式也比 I can manage time well. 高出一个层次。"
+          },
+          {
+            "title": "技能①“有什么效果”：用上参考词汇 efficiency",
+            "detail": "写完做法马上写效果，这就是要点 2 的第一处落点。用 This habit 指代上一句的做法，衔接自然；“已经提高了”用现在完成时 has greatly improved，greatly 修饰动词表示“大大地”。参考词汇 efficiency 是名词，study efficiency 就是“学习效率”。再用 so 引出更具体的好处：I always have time for sports and reading，让“效率高”落到看得见的结果上。",
+            "write": "This habit has greatly improved my study efficiency, so I always have time for sports and reading.",
+            "why": "参考词汇用得准确；现在完成时 + so 的因果链条清楚，效果说得具体，不是空话。"
+          },
+          {
+            "title": "技能②“怎么做”：When doing …，写出沟通时的两个好做法",
+            "detail": "第二项技能与第一项结构平行：先做法、后效果。用 When communicating with others（连词 when + 现在分词，主语和主句的 I 一致）开头，点明这一段讲“沟通”；主句写两个动作：listen patiently（耐心倾听）和 express my ideas politely（礼貌表达自己的想法）。两个副词 patiently、politely 放在动词短语后面，正好说明“怎么沟通”。",
+            "write": "When communicating with others, I listen patiently and express my ideas politely.",
+            "why": "When doing 结构简洁、地道，是九年级应掌握的句式；“听 + 说”两个方面写全了“沟通”，内容充实。"
+          },
+          {
+            "title": "技能②“有什么效果”：As a result 引出人际收获",
+            "detail": "沟通好带来的直接结果是人际关系好。用 As a result（因此）承接上一句；get along well with my classmates 写“与同学相处融洽”，have made many good friends 用现在完成时写“已经交到很多朋友”。这句和第 2 段的效果句一样，都是要点 2 的具体内容。",
+            "write": "As a result, I get along well with my classmates and have made many good friends.",
+            "why": "因果衔接词让段落内部连贯；get along well with、make friends 都是课本高频短语，用得自然准确。"
+          },
+          {
+            "title": "结尾段：用 benefit 总说影响，再用 not only … but also … 展开",
+            "detail": "最后一段把要点 2 收拢。先用参考词汇写一个短句：These skills benefit me a lot.（benefit 作及物动词，主语是“技能”，宾语是“我”）。再用 not only … but also … 从两个层面写影响：make my school life easier（对生活：更轻松），help me become more independent and confident（对成长：更独立、更自信）。make + 宾语 + 形容词、help sb. do sth. 两个结构并列，前后都是动词原形，保持平行。",
+            "write": [
+              "These skills benefit me a lot.",
+              "They not only make my school life easier but also help me become more independent and confident."
+            ],
+            "why": "短句 + 长句搭配，节奏好；两个参考词汇全部用上且用对；影响从“生活”上升到“成长”，结尾有分量。"
+          },
+          {
+            "title": "全文自查：要点、参考词汇、时态、字数",
+            "detail": "交卷前逐项检查：① 技能控制在 2 项，每项都有“做法 + 效果”；② 结尾段单独写了总体影响；③ efficiency（名词）、benefit（动词）都用上且词性正确；④ 时态：日常做法用一般现在时，已有的效果用现在完成时（have learned, has improved, have made）；⑤ 正文 105 词（标题不计），在 90–110 词之间；⑥ 拼写：to-do、efficiency、patiently、politely、independent、confident。",
+            "why": "第一档要求内容完整、语言准确、结构清楚、字数达标，最后一步把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语法结构和词汇准确、丰富；行文连贯、衔接自然；格式和字数符合要求。本文两个要点都写到，并且每项技能都有做法和效果，下面逐条对应。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：开头点明两项技能 managing time 和 communicating with others，都是图中的技能，数量在 1–3 项之内。要点 2：每项技能后各有一句效果（study efficiency、get along well with my classmates），结尾段再总写影响（benefit me a lot; easier, more independent and confident），“影响”写得清清楚楚。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式有变化：不定式作目的状语（To manage my time well, …）、When doing 结构（When communicating with others, …）、现在完成时写效果（has greatly improved, have made）、not only … but also …、make + 宾语 + 形容词、help sb. do sth.。参考词汇 efficiency、benefit 用得准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "总—分—总四段式：点题 → 技能① → 技能② → 总结影响。第 2、3 段都是“做法 + 效果”两句，结构平行；This habit、As a result、These skills、They 等指代和衔接词让句与句之间没有跳跃。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄 My Life Skills；征文用第一人称，语气真诚、积极，适合在学校英语报上发表。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 105 词（标题不计），符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My life skills are keeping healthy, managing time, communicating with others, staying safe and solving problems.",
+            "right": "I am especially good at managing time and communicating with others.",
+            "why": "题目要求 1–3 项，把图中技能全部罗列既不符合要求，也没有篇幅写做法和影响。"
+          },
+          {
+            "wrong": "I am good at manage time.",
+            "right": "I am good at managing time.",
+            "why": "be good at 中的 at 是介词，后面接动名词 doing。"
+          },
+          {
+            "wrong": "This habit improves my study efficient.",
+            "right": "This habit has greatly improved my study efficiency.",
+            "why": "efficiency 是名词“效率”，efficient 是形容词“高效的”；improve 后面要接名词作宾语。"
+          },
+          {
+            "wrong": "I benefit these skills a lot.",
+            "right": "These skills benefit me a lot. / I benefit a lot from these skills.",
+            "why": "benefit 作及物动词时，主语是“带来好处的事物”；人作主语时要用 benefit from sth.（从……中受益）。"
+          },
+          {
+            "wrong": "Manage time well can help me a lot.",
+            "right": "Managing time well helps me a lot.",
+            "why": "动词短语作主语要用动名词（或不定式），谓语动词用单数。"
+          },
+          {
+            "wrong": "只写 I can manage time. I can communicate with others. 就结束",
+            "right": "每项技能写“做法 + 效果”，结尾再写 These skills benefit me a lot. …",
+            "why": "没有具体做法就证明不了“已较好具备”，漏写“影响”会直接丢掉第 2 个要点。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "life skill",
+            "pos": "n.",
+            "zh": "生活技能",
+            "inEssay": "I have learned many life skills",
+            "inEssayZh": "我已经掌握了许多生活技能"
+          },
+          {
+            "w": "be good at doing sth.",
+            "pos": "phr.",
+            "zh": "擅长做某事",
+            "note": "= do well in doing sth.",
+            "inEssay": "I am especially good at managing time",
+            "inEssayZh": "我尤其擅长管理时间"
+          },
+          {
+            "w": "communicate with",
+            "pos": "phr.",
+            "zh": "与……沟通、交流",
+            "note": "名词 communication",
+            "inEssay": "communicating with others",
+            "inEssayZh": "与他人沟通"
+          },
+          {
+            "w": "manage",
+            "pos": "v.",
+            "zh": "管理；安排",
+            "inEssay": "To manage my time well",
+            "inEssayZh": "为了管理好我的时间"
+          },
+          {
+            "w": "to-do list",
+            "pos": "n.",
+            "zh": "待办事项清单",
+            "inEssay": "make a to-do list every evening",
+            "inEssayZh": "每天晚上列一张待办事项清单"
+          },
+          {
+            "w": "start with",
+            "pos": "phr.",
+            "zh": "从……开始",
+            "inEssay": "start with the most important tasks",
+            "inEssayZh": "先从最重要的任务做起"
+          },
+          {
+            "w": "habit",
+            "pos": "n.",
+            "zh": "习惯",
+            "note": "a good habit of doing sth.",
+            "inEssay": "This habit has greatly improved",
+            "inEssayZh": "这个习惯大大提高了"
+          },
+          {
+            "w": "improve",
+            "pos": "v.",
+            "zh": "提高；改善",
+            "inEssay": "greatly improved my study efficiency",
+            "inEssayZh": "大大提高了我的学习效率"
+          },
+          {
+            "w": "efficiency",
+            "pos": "n.",
+            "zh": "效率",
+            "note": "参考词汇；形容词 efficient 高效的",
+            "inEssay": "my study efficiency",
+            "inEssayZh": "我的学习效率"
+          },
+          {
+            "w": "patiently",
+            "pos": "adv.",
+            "zh": "耐心地",
+            "note": "patient adj. 耐心的",
+            "inEssay": "I listen patiently",
+            "inEssayZh": "我耐心地倾听"
+          },
+          {
+            "w": "express",
+            "pos": "v.",
+            "zh": "表达",
+            "inEssay": "express my ideas politely",
+            "inEssayZh": "礼貌地表达我的想法"
+          },
+          {
+            "w": "as a result",
+            "pos": "phr.",
+            "zh": "因此；结果",
+            "inEssay": "As a result,",
+            "inEssayZh": "因此，"
+          },
+          {
+            "w": "get along well with",
+            "pos": "phr.",
+            "zh": "与……相处融洽",
+            "note": "= get on well with",
+            "inEssay": "I get along well with my classmates",
+            "inEssayZh": "我和同学们相处得很好"
+          },
+          {
+            "w": "make friends",
+            "pos": "phr.",
+            "zh": "交朋友",
+            "note": "made 是 make 的过去分词",
+            "inEssay": "have made many good friends",
+            "inEssayZh": "交到了许多好朋友"
+          },
+          {
+            "w": "benefit",
+            "pos": "v.",
+            "zh": "使受益；对……有好处",
+            "note": "参考词汇；benefit from 从……中受益",
+            "inEssay": "These skills benefit me a lot.",
+            "inEssayZh": "这些技能让我受益匪浅。"
+          },
+          {
+            "w": "not only … but also …",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "not only make my school life easier … but also help me become",
+            "inEssayZh": "不仅让我的校园生活更轻松，还帮助我变得"
+          },
+          {
+            "w": "independent",
+            "pos": "adj.",
+            "zh": "独立的；自主的",
+            "note": "常与 confident（自信的）连用",
+            "inEssay": "more independent and confident",
+            "inEssayZh": "更加独立、更加自信"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I have learned many life skills, and I am especially good at managing time and communicating with others.",
+            "zh": "我已经掌握了许多生活技能，其中尤其擅长管理时间和与人沟通。",
+            "pattern": "I have learned many …, and I am especially good at doing A and doing B.",
+            "note": "开头点题句：先总说，再用 especially 聚焦。迁移：I have tried many sports, and I am especially good at swimming and running."
+          },
+          {
+            "en": "To manage my time well, I make a to-do list every evening and start with the most important tasks.",
+            "zh": "为了管理好时间，我每天晚上都会列一张待办事项清单，并且先从最重要的任务做起。",
+            "pattern": "To do sth., I …（不定式放句首作目的状语）",
+            "note": "先说目的再说做法，介绍方法时非常好用。迁移：To keep healthy, I exercise for half an hour every day."
+          },
+          {
+            "en": "This habit has greatly improved my study efficiency, so I always have time for sports and reading.",
+            "zh": "这个习惯大大提高了我的学习效率，所以我总有时间去运动和读书。",
+            "pattern": "This habit has greatly improved …, so …",
+            "note": "现在完成时写“已经产生的效果”，so 再引出具体好处。迁移：Reading has greatly improved my writing, so I am no longer afraid of compositions."
+          },
+          {
+            "en": "When communicating with others, I listen patiently and express my ideas politely.",
+            "zh": "与人沟通时，我会耐心地倾听，并礼貌地表达自己的想法。",
+            "pattern": "When doing sth., 主句（when + 现在分词，主语与主句一致）",
+            "note": "迁移：When reading, I always take notes."
+          },
+          {
+            "en": "They not only make my school life easier but also help me become more independent and confident.",
+            "zh": "它们不仅让我的校园生活更轻松，还帮助我变得更加独立、更加自信。",
+            "pattern": "… not only make sth. + adj. but also help sb. do sth.",
+            "note": "not only 和 but also 后面接相同形式（这里都是动词原形），写“影响”时可以从生活和成长两个层面展开。迁移：Sports not only make me stronger but also help me make friends."
+          }
+        ],
+        "officialNote": "原参考范文也选写了“管理时间”和“与他人沟通”，正文 105 词，要点齐全；本范文保留这一思路，改为两项技能各写“做法 + 效果”两句、结尾单独总结影响，使第 2 个要点“影响”层次更清楚，同时避免了原文 First … finish the most important tasks first 的用词重复。",
+        "wordCount": "正文 105 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -5926,46 +6552,9 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Life skills play a vital role in our daily growth.",
-          "zh": "生活技能在我们的日常成长中起着至关重要的作用。",
+          "en": "I have learned many life skills, and I am especially good at managing time and communicating with others.",
+          "zh": "我已经掌握了许多生活技能，其中尤其擅长管理时间和与人沟通。",
           "words": [
-            {
-              "w": "play a vital role in",
-              "pos": "phr.",
-              "zh": "在……中起至关重要的作用"
-            },
-            {
-              "w": "vital",
-              "pos": "adj.",
-              "zh": "至关重要的"
-            },
-            {
-              "w": "daily",
-              "pos": "adj.",
-              "zh": "日常的"
-            },
-            {
-              "w": "growth",
-              "pos": "n.",
-              "zh": "成长"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Among various skills, I am especially good at managing time and communicating with others.",
-          "zh": "在各种技能中，我尤其擅长管理时间和与他人沟通。",
-          "words": [
-            {
-              "w": "among",
-              "pos": "prep.",
-              "zh": "在……之中"
-            },
-            {
-              "w": "various",
-              "pos": "adj.",
-              "zh": "各种各样的"
-            },
             {
               "w": "especially",
               "pos": "adv.",
@@ -5984,19 +6573,24 @@ window.JINAN_PAPERS.push({
             {
               "w": "communicate with",
               "pos": "phr.",
-              "zh": "与……沟通"
+              "zh": "与……沟通；与……交流"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, I always make a clear to-do list every morning and finish the most important tasks first.",
-          "zh": "首先，我每天早上都会列一份清晰的待办事项清单，并先完成最重要的任务。",
+          "en": "To manage my time well, I make a to-do list every evening and start with the most important tasks.",
+          "zh": "为了管理好时间，我每天晚上都会列一张待办事项清单，并且先从最重要的任务做起。",
           "words": [
             {
               "w": "to-do list",
               "pos": "n.",
               "zh": "待办事项清单"
+            },
+            {
+              "w": "start with",
+              "pos": "phr.",
+              "zh": "从……开始"
             },
             {
               "w": "task",
@@ -6007,8 +6601,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "This habit greatly improves my study efficiency and leaves me enough time to exercise and keep healthy.",
-          "zh": "这个习惯大大提高了我的学习效率，也让我有足够的时间锻炼身体、保持健康。",
+          "en": "This habit has greatly improved my study efficiency, so I always have time for sports and reading.",
+          "zh": "这个习惯大大提高了我的学习效率，所以我总有时间去运动和读书。",
           "words": [
             {
               "w": "habit",
@@ -6021,32 +6615,22 @@ window.JINAN_PAPERS.push({
               "zh": "大大地；非常"
             },
             {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改善"
+            },
+            {
               "w": "efficiency",
               "pos": "n.",
               "zh": "效率"
-            },
-            {
-              "w": "leave sb sth",
-              "pos": "phr.",
-              "zh": "给某人留下某物"
-            },
-            {
-              "w": "keep healthy",
-              "pos": "phr.",
-              "zh": "保持健康"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Second, I have learned to listen patiently and express my ideas politely when working with classmates.",
-          "zh": "其次，我已经学会在和同学合作时耐心倾听，并礼貌地表达自己的想法。",
+          "para": 4,
+          "en": "When communicating with others, I listen patiently and express my ideas politely.",
+          "zh": "与人沟通时，我会耐心地倾听，并礼貌地表达自己的想法。",
           "words": [
-            {
-              "w": "learn to do sth",
-              "pos": "phr.",
-              "zh": "学会做某事"
-            },
             {
               "w": "patiently",
               "pos": "adv.",
@@ -6061,60 +6645,62 @@ window.JINAN_PAPERS.push({
               "w": "politely",
               "pos": "adv.",
               "zh": "礼貌地"
-            },
-            {
-              "w": "work with",
-              "pos": "phr.",
-              "zh": "与……合作"
             }
           ]
         },
         {
           "para": 4,
-          "en": "These life skills benefit me a lot.",
-          "zh": "这些生活技能让我受益匪浅。",
+          "en": "As a result, I get along well with my classmates and have made many good friends.",
+          "zh": "因此，我和同学们相处得很好，还交到了许多好朋友。",
+          "words": [
+            {
+              "w": "as a result",
+              "pos": "phr.",
+              "zh": "因此；结果"
+            },
+            {
+              "w": "get along well with",
+              "pos": "phr.",
+              "zh": "与……相处融洽"
+            },
+            {
+              "w": "make friends",
+              "pos": "phr.",
+              "zh": "交朋友"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "These skills benefit me a lot.",
+          "zh": "这些技能让我受益匪浅。",
           "words": [
             {
               "w": "benefit",
               "pos": "v.",
-              "zh": "使受益"
+              "zh": "使受益；对……有好处"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Not only have they helped me become more independent and confident, but they have also brought me closer friendships and a happier school life.",
-          "zh": "它们不仅帮助我变得更加独立和自信，还给我带来了更亲密的友谊和更快乐的校园生活。",
+          "para": 5,
+          "en": "They not only make my school life easier but also help me become more independent and confident.",
+          "zh": "它们不仅让我的校园生活更轻松，还帮助我变得更加独立、更加自信。",
           "words": [
             {
               "w": "not only ... but also ...",
               "pos": "phr.",
-              "zh": "不仅……而且……（not only 置于句首时，前半句部分倒装）"
+              "zh": "不仅……而且……"
             },
             {
               "w": "independent",
               "pos": "adj.",
-              "zh": "独立的"
+              "zh": "独立的；自主的"
             },
             {
               "w": "confident",
               "pos": "adj.",
               "zh": "自信的"
-            },
-            {
-              "w": "bring sb sth",
-              "pos": "phr.",
-              "zh": "给某人带来某物"
-            },
-            {
-              "w": "close",
-              "pos": "adj.",
-              "zh": "亲密的"
-            },
-            {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
             }
           ]
         }
@@ -6123,18 +6709,18 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "你校英语报社正在举行以“My Life Skills”为主题的英语征文活动。请你根据以下要求，用英语写一篇短文参与投稿。\n内容包括：\n1. 陈述你已较好具备的1-3项生活技能（见图）；\n2. 你上述的生活技能对你有什么影响。\n注意：1. 词数100左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇：efficiency 效率  benefit 使……受益",
-          "answer": "My Life Skills\n\nLife skills play a vital role in our daily growth. Among various skills, I am especially good at managing time and communicating with others.\n\nFirst, I always make a clear to-do list every morning and finish the most important tasks first. This habit greatly improves my study efficiency and leaves me enough time to exercise and keep healthy. Second, I have learned to listen patiently and express my ideas politely when working with classmates.\n\nThese life skills benefit me a lot. Not only have they helped me become more independent and confident, but they have also brought me closer friendships and a happier school life.",
+          "answer": "My Life Skills\n    I have learned many life skills, and I am especially good at managing time and communicating with others.\n    To manage my time well, I make a to-do list every evening and start with the most important tasks. This habit has greatly improved my study efficiency, so I always have time for sports and reading.\n    When communicating with others, I listen patiently and express my ideas politely. As a result, I get along well with my classmates and have made many good friends.\n    These skills benefit me a lot. They not only make my school life easier but also help me become more independent and confident.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 话题作文（我的生活技能及其影响）",
-          "analysis": "**① 审题**：英语报社征文，题目“My Life Skills”已给出；人称用第一人称 I；介绍自己具备的技能和它们的影响用一般现在时，表示“已经学会”可用现在完成时（I have learned to ...）。词数 100 左右，不得出现真实人名、校名。\n**② 要点**：① 陈述自己已较好具备的 1–3 项生活技能，可从图中的保持健康、管理时间、与他人沟通、保持安全、解决问题中选择，每项最好配一个具体做法；② 说明这些技能对自己的影响（学习、健康、性格、人际关系等方面）。参考词汇 efficiency、benefit 最好用上。\n**③ 结构**：第一段点题，说明生活技能很重要并点出自己擅长的技能；第二段用 First / Second 分述两项技能的具体做法和直接效果；第三段总结这些技能带来的影响。\n**④ 范文亮点**：开头 play a vital role in 点题；Among various skills, I am especially good at ... 引出两项技能；This habit greatly improves my study efficiency and leaves me enough time to ... 用上了 efficiency；结尾 These life skills benefit me a lot. 用上了 benefit，并用 Not only have they helped me ..., but they have also ... 的倒装句总结影响，句式有变化。",
+          "knowledgePoint": "书面表达 · 征文（我的生活技能及其影响）",
+          "analysis": "**① 审题**：英语报社征文，标题 My Life Skills 已给出；第一人称；日常做法用一般现在时，已经取得的效果用现在完成时。词数 100 左右，不得出现真实人名、校名。\n**② 要点**：① 陈述 1–3 项已较好具备的生活技能（范文选图中的 managing time 和 communicating with others）；② 这些技能的影响（学习效率提高、与同学相处融洽，总体上更独立、更自信）。参考词汇 efficiency、benefit 要用上。\n**③ 结构**：开头一句点题 → 技能①“做法 + 效果” → 技能②“做法 + 效果” → 结尾总写影响。\n**④ 语言**：To manage my time well, …（目的状语）；This habit has greatly improved my study efficiency, so …；When communicating with others, …；As a result, …；These skills benefit me a lot.；They not only make my school life easier but also help me become more independent and confident.",
           "handout": {
-            "core": "技能（1–3 项，各配具体做法）+ 影响，两个要点写全；用上 efficiency 和 benefit。",
-            "trap": "只罗列技能名称而不写具体做法和影响，会丢掉“影响”这一要点分。",
+            "core": "技能选 2 项，每项写“做法 + 效果”，结尾总写影响；用上 efficiency（名词）和 benefit（动词）。",
+            "trap": "把图中技能全部罗列、只说 I can … 而没有做法和影响，会丢掉要点分。",
             "vocab": [
               "life skill 生活技能",
               "efficiency n. 效率",
               "benefit v. 使受益",
-              "independent adj. 独立的"
+              "get along well with 与……相处融洽"
             ]
           }
         }
@@ -6142,29 +6728,32 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "九上期末书面表达《My Life Skills》满分攻略",
         "corePoints": [
-          "审题：话题是“我的生活技能”，两个要点缺一不可：① 陈述自己已较好具备的 1–3 项生活技能（可从图中 Keeping Healthy 保持健康、Managing Time 管理时间、Communicating with Others 与他人沟通、Staying Safe 保持安全、Solving Problems 解决问题中选，也可以写图中“…”代表的其他技能）；② 这些技能对你的影响。时态以一般现在时为主，“已经学会”可用现在完成时。",
-          "三段式结构：开头点题（Life skills play a vital role in ... I am especially good at ...）→ 主体分述技能（First, ... Second, ...，每项技能写一个具体做法和效果）→ 结尾写影响（These life skills benefit me a lot. Not only ..., but ...）。",
-          "用好参考词汇：efficiency（效率）→ improve my study efficiency；benefit（使受益）→ These life skills benefit me a lot.",
-          "亮点句型：play a vital role in；Among various skills, I am especially good at ...；This habit greatly improves ... and leaves me enough time to ...；I have learned to ...；Not only have they helped me ..., but they have also brought me ...（not only 置于句首的部分倒装）。",
-          "细节：不得出现真实的人名、校名；技能控制在 1–3 项，每项写清“怎么做 + 有什么效果”，比罗列更多技能更容易得高分。"
+          "审题：英语报社征文，标题 My Life Skills 已给出；两个要点缺一不可：① 陈述自己已较好具备的 1–3 项生活技能（从图中 Keeping Healthy、Managing Time、Communicating with Others、Staying Safe、Solving Problems 等中选）；② 这些技能对你的影响。用第一人称，日常做法用一般现在时，“已经学会、已经带来的效果”用现在完成时。",
+          "结构：开头点题（I have learned many life skills, and I am especially good at managing time and communicating with others.）→ 技能①：做法 + 效果 → 技能②：做法 + 效果 → 结尾总写影响。",
+          "每项技能两句：做法句（To manage my time well, I make a to-do list every evening and start with the most important tasks.）+ 效果句（This habit has greatly improved my study efficiency, so I always have time for sports and reading.）。",
+          "参考词汇用对词性：efficiency 是名词（my study efficiency）；benefit 作及物动词（These skills benefit me a lot.），人作主语时用 benefit from。",
+          "高分句型：To do …, I …（目的状语）；When communicating with others, …；As a result, …；They not only make my school life easier but also help me become more independent and confident."
         ],
         "vocabulary": [
           "life skill 生活技能",
-          "play a vital role in 在……中起重要作用",
-          "various 各种各样的",
-          "manage time 管理时间",
+          "be good at doing 擅长做某事",
           "communicate with 与……沟通",
+          "manage 管理",
           "to-do list 待办事项清单",
+          "start with 从……开始",
+          "improve 提高",
           "efficiency 效率",
           "patiently 耐心地",
           "express 表达",
           "politely 礼貌地",
+          "as a result 因此",
+          "get along well with 与……相处融洽",
+          "make friends 交朋友",
           "benefit 使受益",
           "independent 独立的",
-          "confident 自信的",
-          "friendship 友谊"
+          "confident 自信的"
         ],
-        "tips": "官方范文约 100 词，选写了“管理时间”和“与他人沟通”两项技能，每项都有具体做法和效果，结尾用 Not only ... but ... 倒装句总结影响。考场上可以沿用这个框架，换成自己真正擅长的技能，例如保持健康（keep a balanced diet, exercise regularly）、解决问题（stay calm, ask for help）等。"
+        "tips": "技能选 2 项最合适，每项都写“怎么做 + 有什么效果”，结尾再单独总结影响，这样两个要点都清清楚楚。正文 90–110 词（标题不计），不要出现真实的人名、校名。"
       }
     }
   ]

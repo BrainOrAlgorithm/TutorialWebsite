@@ -72,6 +72,13 @@ window.JINAN_PAPERS.push({
               "task n. 任务",
               "at a time 每次；一次"
             ]
+          },
+          "stemZh": "谁的原则是先做最难的事？",
+          "optionsZh": {
+            "A": "Tom（人名）。",
+            "B": "Emma（人名）。",
+            "C": "Sarah（人名）。",
+            "D": "Leo（人名）。"
           }
         },
         {
@@ -107,6 +114,13 @@ window.JINAN_PAPERS.push({
               "make a deal with 与……约定",
               "put away 收起来；放好"
             ]
+          },
+          "stemZh": "Emma 学习时决定怎么做？",
+          "optionsZh": {
+            "A": "她看短视频。",
+            "B": "她列一张任务清单。",
+            "C": "她把手机收起来。",
+            "D": "她短暂地休息一下。"
           }
         },
         {
@@ -146,7 +160,8 @@ window.JINAN_PAPERS.push({
               "lie on the sofa 躺在沙发上",
               "put off 推迟；拖延"
             ]
-          }
+          },
+          "stemZh": "下列哪幅图展示的是“沙发土豆”？"
         },
         {
           "id": "24",
@@ -181,6 +196,13 @@ window.JINAN_PAPERS.push({
               "to-do list 待办清单",
               "break ... into ... 把……分成……"
             ]
+          },
+          "stemZh": "下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "Tom 是一名 12 岁的男学生。",
+            "B": "Sarah 现在的空闲时间更少了。",
+            "C": "Leo 把大任务拆分成小步骤。",
+            "D": "Emma 在写作业之前玩游戏。"
           }
         },
         {
@@ -216,6 +238,13 @@ window.JINAN_PAPERS.push({
               "share v. 分享",
               "tip n. 窍门；小建议"
             ]
+          },
+          "stemZh": "你可能会在哪里找到这些信息？",
+          "optionsZh": {
+            "A": "在一本旅游指南中。",
+            "B": "在一本科学教科书中。",
+            "C": "在一本烹饪书中。",
+            "D": "在一个网上讨论中。"
           }
         }
       ],
@@ -678,6 +707,13 @@ window.JINAN_PAPERS.push({
               "farming tool 农具",
               "hometown n. 家乡"
             ]
+          },
+          "stemZh": "王发为什么用竹背篓背他的网球拍？",
+          "optionsZh": {
+            "A": "这个背篓是他教练送的礼物。",
+            "B": "他想展示自己的家乡。",
+            "C": "这个背篓能装更多的球拍。",
+            "D": "他发现这个背篓很容易买到。"
           }
         },
         {
@@ -713,6 +749,13 @@ window.JINAN_PAPERS.push({
               "physical strength 体力",
               "swing v. 挥动（swung）"
             ]
+          },
+          "stemZh": "第 3 段中画线词“demanding”是什么意思？",
+          "optionsZh": {
+            "A": "艰苦的；困难的",
+            "B": "令人放松的",
+            "C": "受欢迎的",
+            "D": "安全的"
           }
         },
         {
@@ -748,6 +791,13 @@ window.JINAN_PAPERS.push({
               "train v. 训练",
               "distance n. 距离"
             ]
+          },
+          "stemZh": "关于王发在俱乐部的训练，我们可以知道什么？",
+          "optionsZh": {
+            "A": "他每天只练习跑步。",
+            "B": "他在晚上 6:30 开始训练。",
+            "C": "他每天训练六个多小时。",
+            "D": "他在训练中没有遇到任何困难。"
           }
         },
         {
@@ -783,6 +833,13 @@ window.JINAN_PAPERS.push({
               "unfamiliar adj. 陌生的",
               "education n. 教育"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "王发在网球比赛之前就得到了这个背篓。",
+            "B": "王发的父母为他的网球课花了很多钱。",
+            "C": "网球给王发带来了朋友和更好的教育。",
+            "D": "王发在自己的村子里自学网球。"
           }
         },
         {
@@ -818,6 +875,13 @@ window.JINAN_PAPERS.push({
               "roots n. 根；出身",
               "set one's sights on 把目标定在"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是哪一项？",
+          "optionsZh": {
+            "A": "竹背篓里的网球梦",
+            "B": "广州的一场热门网球赛",
+            "C": "成为优秀网球运动员的方法",
+            "D": "为乡村孩子提供的免费训练"
           }
         }
       ],
@@ -1264,6 +1328,13 @@ window.JINAN_PAPERS.push({
               "technique n. 技巧",
               "produce v. 发出；产生"
             ]
+          },
+          "stemZh": "呼麦（khoomei）是什么？",
+          "optionsZh": {
+            "A": "一种特殊的演唱方式。",
+            "B": "一首著名的蒙古歌曲。",
+            "C": "一种草原动物。",
+            "D": "一种传统乐器。"
           }
         },
         {
@@ -1299,6 +1370,13 @@ window.JINAN_PAPERS.push({
               "reflect v. 反映",
               "cultural identity 文化认同"
             ]
+          },
+          "stemZh": "关于呼麦，我们可以推断出什么？",
+          "optionsZh": {
+            "A": "它源于蒙古的城市生活。",
+            "B": "它的声音从大自然中获得灵感。",
+            "C": "比起草原，它更喜欢河流。",
+            "D": "它与文化毫无关系。"
           }
         },
         {
@@ -1334,6 +1412,13 @@ window.JINAN_PAPERS.push({
               "draw attention to 引起对……的关注",
               "pass on 传承"
             ]
+          },
+          "stemZh": "联合国教科文组织的认可带来了什么结果？",
+          "optionsZh": {
+            "A": "它阻止了人们学习呼麦。",
+            "B": "它创造了许多新的现代音乐风格。",
+            "C": "它让更多的人注意到了喉音唱法。",
+            "D": "它把呼麦变成了一首流行的电影歌曲。"
           }
         },
         {
@@ -1369,6 +1454,13 @@ window.JINAN_PAPERS.push({
               "reach v. 到达；接触到",
               "for example 例如"
             ]
+          },
+          "stemZh": "作者为什么提到中国电影《哪吒2》？",
+          "optionsZh": {
+            "A": "为了暗示电影胜过现场音乐会。",
+            "B": "为了证明呼麦对人们来说很难学。",
+            "C": "为了解释联合国教科文组织为什么保护这项传统。",
+            "D": "为了表明呼麦已经接触到了更广泛的观众。"
           }
         },
         {
@@ -1404,6 +1496,13 @@ window.JINAN_PAPERS.push({
               "connect with 与……建立联系",
               "hopeful adj. 充满希望的"
             ]
+          },
+          "stemZh": "作者对呼麦的未来持什么态度？",
+          "optionsZh": {
+            "A": "担忧的。",
+            "B": "充满希望的。",
+            "C": "怀疑的。",
+            "D": "惊讶的。"
           }
         }
       ],
@@ -1886,6 +1985,13 @@ window.JINAN_PAPERS.push({
               "familiar adj. 熟悉的",
               "stage fright 怯场"
             ]
+          },
+          "stemZh": "作者为什么在第 1 段中使用画线的句子？",
+          "optionsZh": {
+            "A": "为了向演讲者表达作者的担忧。",
+            "B": "为了自然地引出怯场这一话题。",
+            "C": "为了说明演讲时感到紧张的危害。",
+            "D": "为了问学生一些关于日常生活的问题。"
           }
         },
         {
@@ -1921,6 +2027,13 @@ window.JINAN_PAPERS.push({
               "judge v. 评判（n. judgment）",
               "visual aids 视觉辅助材料"
             ]
+          },
+          "stemZh": "第 2 段主要讲了什么？",
+          "optionsZh": {
+            "A": "学生在课堂上感到紧张的原因。",
+            "B": "各种实用的公众演讲技巧。",
+            "C": "如何准备清晰的图片和简单的视频。",
+            "D": "一种不再担心别人评判的方法。"
           }
         },
         {
@@ -1956,7 +2069,8 @@ window.JINAN_PAPERS.push({
               "make eye contact with 与……眼神交流",
               "gesture n. 手势"
             ]
-          }
+          },
+          "stemZh": "根据短文，哪些方法可以帮助学生减轻怯场？①关注演讲内容；②提前去演讲场地；③避免看观众；④使用恰当的手部动作。"
         },
         {
           "id": "39",
@@ -1991,6 +2105,13 @@ window.JINAN_PAPERS.push({
               "calm v. 使平静",
               "praise sb. for sth. 因某事表扬某人"
             ]
+          },
+          "stemZh": "演讲前，我们可以做什么来控制自己的恐惧？",
+          "optionsZh": {
+            "A": "尽量避开难度大的演讲任务。",
+            "B": "多想想自己的外表和声音。",
+            "C": "为自己敢于面对恐惧而表扬自己。",
+            "D": "做几次深呼吸让自己平静下来。"
           }
         },
         {
@@ -2026,6 +2147,13 @@ window.JINAN_PAPERS.push({
               "master v. 掌握",
               "cause n. 原因"
             ]
+          },
+          "stemZh": "整篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "教学生如何做完美的演讲。",
+            "B": "鼓励学生多练习说话。",
+            "C": "解释怯场的原因和解决方法。",
+            "D": "表明怯场在学生中有多普遍。"
           }
         }
       ],
@@ -2678,31 +2806,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "In fact, it does not make anyone uglier."
+          "text": "In fact, it does not make anyone uglier.",
+          "zh": "事实上，它并不会让任何人变丑。"
         },
         {
           "key": "B",
-          "text": "Confidence comes from accepting who we truly are."
+          "text": "Confidence comes from accepting who we truly are.",
+          "zh": "自信来自接纳真实的自己。"
         },
         {
           "key": "C",
-          "text": "They even avoid having their photos taken by others."
+          "text": "They even avoid having their photos taken by others.",
+          "zh": "他们甚至避免让别人给自己拍照。"
         },
         {
           "key": "D",
-          "text": "But this habit has slowly changed how we see beauty."
+          "text": "But this habit has slowly changed how we see beauty.",
+          "zh": "但这个习惯已经慢慢改变了我们看待美的方式。"
         },
         {
           "key": "E",
-          "text": "Many people spend lots of time taking photos outside."
+          "text": "Many people spend lots of time taking photos outside.",
+          "zh": "许多人花大量时间在户外拍照。"
         },
         {
           "key": "F",
-          "text": "When the lighting is right, our skin can actually look attractive."
+          "text": "When the lighting is right, our skin can actually look attractive.",
+          "zh": "光线合适的时候，我们的皮肤其实可以看起来很有吸引力。"
         },
         {
           "key": "G",
-          "text": "We can use filters for fun, but we shouldn't treat them as our idea of beauty."
+          "text": "We can use filters for fun, but we shouldn't treat them as our idea of beauty.",
+          "zh": "我们可以为了好玩而用滤镜，但不应该把它们当作我们心中美的标准。"
         }
       ],
       "questions": [
@@ -3401,6 +3536,13 @@ window.JINAN_PAPERS.push({
               "boring adj. 无聊的",
               "not as ... as ... 不如……"
             ]
+          },
+          "stemZh": "选出第 46 空的最佳答案（Benjamin：奶奶，您总是讲起您过去的日子。______）：",
+          "optionsZh": {
+            "A": "那时的生活和现在一样吗？",
+            "B": "他过去玩得开心吗？",
+            "C": "她走路去上学吗？",
+            "D": "您有很多空闲时间吗？"
           }
         },
         {
@@ -3435,6 +3577,13 @@ window.JINAN_PAPERS.push({
               "walk to school 步行上学",
               "then adv. 那时"
             ]
+          },
+          "stemZh": "选出第 47 空的最佳答案（Benjamin：听起来很简单。______）：",
+          "optionsZh": {
+            "A": "您的书包是什么颜色的？",
+            "B": "那时候学生们是怎么去上学的？",
+            "C": "您的英语书在哪里？",
+            "D": "您每天早上几点起床？"
           }
         },
         {
@@ -3470,6 +3619,12 @@ window.JINAN_PAPERS.push({
               "home-made adj. 家里做的",
               "convenient adj. 方便的"
             ]
+          },
+          "optionsZh": {
+            "A": "那吃的方面呢？",
+            "B": "您什么时候吃饭？",
+            "C": "您在哪里吃饭？",
+            "D": "谁做饭？"
           }
         },
         {
@@ -3504,6 +3659,13 @@ window.JINAN_PAPERS.push({
               "kill time 消磨时间",
               "free time 空闲时间"
             ]
+          },
+          "stemZh": "选出第 49 空的最佳答案（Benjamin：我明白了。______）：",
+          "optionsZh": {
+            "A": "谁教孩子们英语？",
+            "B": "孩子们那时什么时候出去玩？",
+            "C": "孩子们那时在哪里做运动？",
+            "D": "以前孩子们空闲的时候都做些什么？"
           }
         },
         {
@@ -3538,6 +3700,13 @@ window.JINAN_PAPERS.push({
               "thanks for doing sth. 感谢做某事",
               "learn ... from ... 从……中学到"
             ]
+          },
+          "stemZh": "选出第 50 空的最佳答案（Benjamin：哇，奶奶，听了您的话，我学到了很多！______）：",
+          "optionsZh": {
+            "A": "帮你妈妈做家务。",
+            "B": "在我们的美术课上请保持安静。",
+            "C": "谢谢您跟我讲了这么多。",
+            "D": "每天早上大声朗读英语。"
           }
         }
       ],
@@ -3835,6 +4004,13 @@ window.JINAN_PAPERS.push({
               "unhappy adj. 不高兴的",
               "sigh n. 叹气"
             ]
+          },
+          "stemZh": "第 51 空：Tom 对这个主意感到______。",
+          "optionsZh": {
+            "A": "兴奋的",
+            "B": "不高兴的",
+            "C": "好奇的",
+            "D": "紧张的"
           }
         },
         {
@@ -3869,6 +4045,13 @@ window.JINAN_PAPERS.push({
               "excitement n. 兴奋；刺激",
               "gardening n. 园艺"
             ]
+          },
+          "stemZh": "第 52 空：在他看来，园艺全是苦差事——和______的兴奋刺激完全不同。",
+          "optionsZh": {
+            "A": "排球",
+            "B": "篮球",
+            "C": "足球",
+            "D": "网球"
           }
         },
         {
@@ -3903,6 +4086,13 @@ window.JINAN_PAPERS.push({
               "agree to do sth. 同意做某事",
               "with a sigh 叹了口气"
             ]
+          },
+          "stemZh": "第 53 空：Tom 叹了口气，______开始干活。",
+          "optionsZh": {
+            "A": "同意（agree 的过去式）",
+            "B": "建议；劝告（advise 的过去式）",
+            "C": "主动提出；提供（offer 的过去式）",
+            "D": "微笑（smile 的过去式）"
           }
         },
         {
@@ -3937,6 +4127,13 @@ window.JINAN_PAPERS.push({
               "carelessly adv. 粗心地",
               "get back to 回到"
             ]
+          },
+          "stemZh": "第 54 空：Tom 干活很______，只想赶快干完，好回去玩他的足球。",
+          "optionsZh": {
+            "A": "明亮地；欢快地",
+            "B": "缓慢地",
+            "C": "开心地",
+            "D": "粗心地；马虎地"
           }
         },
         {
@@ -3972,6 +4169,13 @@ window.JINAN_PAPERS.push({
               "drop v. 丢下",
               "water v. 浇水"
             ]
+          },
+          "stemZh": "第 55 空：他把坑挖得太深，______多加思考就把种子丢了进去，还常常忘记给它们浇水。",
+          "optionsZh": {
+            "A": "穿过；通过",
+            "B": "没有；不带",
+            "C": "在……上",
+            "D": "……的"
           }
         },
         {
@@ -4006,6 +4210,13 @@ window.JINAN_PAPERS.push({
               "disappointed adj. 失望的",
               "give up 放弃"
             ]
+          },
+          "stemZh": "第 56 空：他感到______，准备放弃了。",
+          "optionsZh": {
+            "A": "兴奋的",
+            "B": "平衡的；均衡的",
+            "C": "害怕的",
+            "D": "失望的"
           }
         },
         {
@@ -4040,6 +4251,13 @@ window.JINAN_PAPERS.push({
               "low spirits 情绪低落",
               "notice v. 注意到"
             ]
+          },
+          "stemZh": "第 57 空：妈妈注意到了他低落的______。",
+          "optionsZh": {
+            "A": "梦想（dream 的复数）",
+            "B": "情绪；精神（spirit 的复数）",
+            "C": "计划（plan 的复数）",
+            "D": "兴趣（interest 的复数）"
           }
         },
         {
@@ -4074,6 +4292,13 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓励",
               "decide to do sth. 决定做某事"
             ]
+          },
+          "stemZh": "第 58 空：受到妈妈话语的鼓励，Tom ______再试一次。",
+          "optionsZh": {
+            "A": "拒绝（refuse 的过去式）",
+            "B": "决定（decide 的过去式）",
+            "C": "假装（pretend 的过去式）",
+            "D": "失败；未能（fail 的过去式）"
           }
         },
         {
@@ -4109,6 +4334,13 @@ window.JINAN_PAPERS.push({
               "packet n. 小包；包装袋",
               "shallow adj. 浅的"
             ]
+          },
+          "stemZh": "第 59 空：这一次，他仔细阅读了种子包装袋上的______。",
+          "optionsZh": {
+            "A": "发明（invention 的复数）",
+            "B": "收藏品；收集（collection 的复数）",
+            "C": "讨论（discussion 的复数）",
+            "D": "说明；指示（instruction 的复数）"
           }
         },
         {
@@ -4143,6 +4375,13 @@ window.JINAN_PAPERS.push({
               "exactly adv. 完全；恰好",
               "care for 照料"
             ]
+          },
+          "stemZh": "第 60 空：Tom 完全照着它所______的去做，慢慢地，照料这些花盆成了他每天早上的一件事。",
+          "optionsZh": {
+            "A": "（文字）写着；说（say 的过去式）",
+            "B": "写（write 的过去式）",
+            "C": "说（某种语言）；讲话（speak 的过去式）",
+            "D": "谈话；交谈（talk 的过去式）"
           }
         },
         {
@@ -4177,6 +4416,13 @@ window.JINAN_PAPERS.push({
               "sprout n. 嫩芽",
               "come out of 从……出来"
             ]
+          },
+          "stemZh": "第 61 空：后来，在一个晴朗的早晨，他看到一株绿色的小嫩芽正从土里______。",
+          "optionsZh": {
+            "A": "出来；长出（come out 的 -ing 形式）",
+            "B": "扑灭；伸出（put out 的 -ing 形式）",
+            "C": "分发；发出（give out 的 -ing 形式）",
+            "D": "分发（hand out 的 -ing 形式）"
           }
         },
         {
@@ -4211,6 +4457,13 @@ window.JINAN_PAPERS.push({
               "joy n. 喜悦",
               "with surprise 惊讶地"
             ]
+          },
+          "stemZh": "第 62 空：Tom 带着惊讶和______看着。",
+          "optionsZh": {
+            "A": "痛苦",
+            "B": "恐惧",
+            "C": "喜悦",
+            "D": "愤怒"
           }
         },
         {
@@ -4245,6 +4498,13 @@ window.JINAN_PAPERS.push({
               "patience n. 耐心",
               "patient adj. 有耐心的"
             ]
+          },
+          "stemZh": "第 63 空：“你瞧，”妈妈微笑着说，“______会带来好的结果。”",
+          "optionsZh": {
+            "A": "运气",
+            "B": "金钱",
+            "C": "勇气",
+            "D": "耐心"
           }
         },
         {
@@ -4280,6 +4540,13 @@ window.JINAN_PAPERS.push({
               "at once 立刻",
               "pay off 得到回报"
             ]
+          },
+          "stemZh": "第 64 空：______你不能马上看到变化，你的努力总有一天会得到回报。",
+          "optionsZh": {
+            "A": "但是",
+            "B": "尽管；虽然",
+            "C": "因为",
+            "D": "然而"
           }
         },
         {
@@ -4314,6 +4581,13 @@ window.JINAN_PAPERS.push({
               "plant v. 种植；（比喻）使深植",
               "personal growth 个人成长"
             ]
+          },
+          "stemZh": "第 65 空：这个道理如今已深深地______在了他的心里。",
+          "optionsZh": {
+            "A": "扔（throw 的过去分词）",
+            "B": "偷（steal 的过去分词）",
+            "C": "种植；植入（plant 的过去分词）",
+            "D": "找到；发现（find 的过去分词）"
           }
         }
       ],
@@ -5909,19 +6183,19 @@ window.JINAN_PAPERS.push({
         {
           "id": "86",
           "stem": "现在学校越来越重视学生的体育锻炼，体育老师在我们成长中起到重要作用。本校公众号正在面向同学们征集题为“Changes Brought to Me by My P.E. Teacher”的英文短文，请你根据以下提示写一篇短文投稿。\n内容要点：\n1. 在体育老师的帮助下，你发生的改变（至少两条，可包括运动能力、意志品质或是和运动相关的生活习惯等）；\n2. 谈谈你对这些改变的感受。\n写作要求：1. 短文必须包含所要求的要点，可适当拓展；2. 不得出现真实姓名、学校等个人信息；3. 词数：100—120（标题已给出，不计入总词数）。",
-          "answer": "Changes Brought to Me by My P.E. Teacher\n\nAs schools pay more attention to physical exercise, my P.E. teacher, Mr. Zhang, has played a huge role in my growth and brought great changes to me.\n\nFirst, my physical ability has improved a lot. I used to hate the 800-meter run and always fell behind. However, Mr. Zhang patiently taught me how to breathe properly and pace myself. With his daily encouragement, I can now finish the race easily and even enjoy jogging every morning. Second, I have become much stronger in mind. Whenever I felt too tired to move on, he always reminded me never to give up. Now I face difficult schoolwork with the same courage and persistence.\n\nI feel truly grateful and proud of these changes. Thanks to my P.E. teacher, I am not only healthier than before, but also more confident to face any challenge in life.",
+          "answer": "Changes Brought to Me by My P.E. Teacher\n    My P.E. teacher has brought great changes to me.\n    First, I have become much stronger. I used to get out of breath after running only 400 meters. My teacher taught me how to breathe properly and encouraged me to run farther every day. Now I can finish the 800-meter race easily, and I even go jogging every morning.\n    Second, I have learned never to give up. Whenever I wanted to stop, he would shout, \"Keep going!\" Now I face difficulties in my studies with the same spirit.\n    I'm proud of these changes and thankful to my teacher. He has taught me that sports build not only a strong body but also a strong mind.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 成长变化类记叙（今昔对比 + 感受）",
-          "analysis": "**① 审题**：题目给定标题 Changes Brought to Me by My P.E. Teacher；要写两部分内容：在体育老师帮助下自己的改变（至少两条，可涉及运动能力、意志品质、与运动相关的生活习惯）+ 对这些改变的感受；不出现真实姓名、学校，正文 100—120 词。\n**② 结构**：第 1 段点题——学校重视体育锻炼，体育老师对我的成长影响很大；第 2 段用 First / Second 写两条改变，每条写清“以前 → 老师的帮助 → 现在”；第 3 段写感受并总结。\n**③ 时态与句型**：过去的状况用 used to do 或一般过去时（I used to hate the 800-meter run and always fell behind）；变化结果用现在完成时（has improved / have become）；现在的状态和感受用一般现在时。可用 With his daily encouragement, ...、Whenever ..., he reminded me never to ...、not only ... but also ...、Thanks to ... 等句型提升表达。\n**④ 范文亮点**：改变一写运动能力（从害怕 800 米跑到轻松跑完、爱上晨跑），改变二写意志品质（从想放弃到不轻言放弃，并迁移到学习中），两条改变类型不同、要点齐全；结尾用 grateful、proud、confident 表达感受，与标题呼应。注意范文正文约 140 词，考场上要压缩到 100—120 词。",
+          "knowledgePoint": "书面表达 · 成长变化类短文（今昔对比 + 感受）",
+          "analysis": "**① 审题**：标题已给出（不计词数）；写在体育老师帮助下自己的改变（至少两条，可选运动能力、意志品质、与运动相关的生活习惯）+ 对这些改变的感受；不出现真实姓名、学校；正文 100—120 词。\n**② 要点**：改变一写运动能力——以前跑 400 米就喘，老师教呼吸、鼓励多跑，现在轻松跑完 800 米并坚持晨跑；改变二写意志品质——学会永不放弃，每次想停老师都喊 \"Keep going!\"，现在用同样的精神面对学习困难；感受写自豪、感激，并总结“运动强身体也强意志”。\n**③ 结构**：点题一句 → 改变一 → 改变二 → 感受，每条改变按“结果—以前—帮助—现在”展开。\n**④ 语言**：used to do 与 Now 对比；现在完成时写变化（have become / have learned）；teach sb. how to do、encourage sb. to do、Whenever …, he would …、not only … but also …。范文正文 115 词。",
           "handout": {
-            "core": "两条不同类型的改变（运动能力 + 意志品质 / 生活习惯），每条都写“以前—现在”的对比和老师的作用，最后写感受。",
-            "trap": "只写一条改变、只写老师怎样而不写自己的变化、出现真实姓名或超出字数，都会失分。",
+            "core": "两条不同方面的改变（运动能力 + 意志品质），每条都写“以前—老师的帮助—现在”，最后写明感受。",
+            "trap": "只介绍老师不写自己的变化、只写一条改变、漏写感受、出现老师姓名或超出 120 词，都会失分。",
             "vocab": [
               "used to do 过去常常做",
-              "fall behind 落后",
-              "persistence n. 毅力",
-              "grateful adj. 感激的",
-              "thanks to 多亏"
+              "get out of breath 上气不接下气",
+              "encourage sb. to do 鼓励某人做",
+              "give up 放弃",
+              "be thankful to sb. 感激某人"
             ]
           }
         }
@@ -5929,30 +6203,30 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "作文《Changes Brought to Me by My P.E. Teacher》· 审题、结构与高分句型",
         "corePoints": [
-          "审题要点：① 投给校公众号的短文，标题已给出，不计入词数；② 要点一：在体育老师帮助下自己发生的改变，至少两条（可以是运动能力、意志品质，或与运动相关的生活习惯）；③ 要点二：谈对这些改变的感受；④ 不得出现真实姓名、学校；⑤ 词数 100—120。",
-          "时态：写过去的状况用一般过去时或 used to do；写变化的结果用现在完成时（has improved / have become）；写现在的状态和感受用一般现在时。",
-          "结构：开头点题（学校重视体育锻炼，体育老师对我影响很大）→ 主体用 First / Second 写两条改变，每条按“以前怎样 → 老师怎么帮 → 现在怎样”展开 → 结尾写感受（grateful / proud / confident）。",
-          "高分句型：As schools pay more attention to ...；play a huge role in ...；I used to ... and always ...；With his daily encouragement, ...；Whenever I felt too tired to ..., he reminded me never to ...；not only ... but also ...；Thanks to ..., ...",
-          "范文亮点：两条改变分属“运动能力”（800 米跑、晨跑习惯）和“意志品质”（不轻易放弃）两个方面，并把体育精神迁移到学习上（face difficult schoolwork with the same courage）；used to 与 now 形成今昔对比，结尾的感受句与标题 Changes 呼应。"
+          "审题要点：① 投给校公众号的短文，标题已给出，照抄且不计入词数；② 要点一：在体育老师帮助下自己的改变，至少两条（运动能力、意志品质、和运动相关的生活习惯任选，最好分属不同方面）；③ 要点二：谈对这些改变的感受；④ 不得出现真实姓名、学校；⑤ 词数 100—120。",
+          "结构：一句点题（My P.E. teacher has brought great changes to me.）→ 改变一（运动能力）→ 改变二（意志品质）→ 感受（自豪、感激 + 认识）。每条改变都按“结果—以前—老师怎么帮—现在”四步写。",
+          "时态：以前的情况用 used to do / 一般过去时；变化的结果用现在完成时（have become, have learned）；现在的状态和感受用一般现在时。",
+          "范文对应句：改变一 I used to get out of breath after running only 400 meters. … Now I can finish the 800-meter race easily；改变二 Second, I have learned never to give up. Whenever I wanted to stop, he would shout, \"Keep going!\"；感受 I'm proud of these changes and thankful to my teacher.",
+          "高分句型：used to do … / Now …（今昔对比）；teach sb. how to do + encourage sb. to do；Whenever …, sb. would …；sb. has taught me that … not only … but also …。"
         ],
         "vocabulary": [
-          "pay attention to 重视；注意",
-          "physical exercise 体育锻炼",
-          "play a role in 在……中起作用",
-          "physical ability 身体素质；运动能力",
-          "fall behind 落后",
-          "breathe 呼吸",
-          "pace oneself 掌握节奏",
-          "encouragement 鼓励",
-          "jog 慢跑",
-          "remind sb. to do 提醒某人做",
+          "bring changes to sb. 给某人带来变化",
+          "used to do 过去常常做",
+          "get out of breath 上气不接下气",
+          "breathe v. 呼吸",
+          "properly 正确地",
+          "encourage sb. to do 鼓励某人做",
+          "go jogging 去慢跑",
+          "learn never to do 学会永不做",
           "give up 放弃",
-          "courage 勇气",
-          "persistence 毅力",
-          "grateful 感激的",
-          "confident 自信的"
+          "whenever 每当",
+          "face difficulties 面对困难",
+          "spirit 精神",
+          "be proud of 为……自豪",
+          "be thankful to sb. 感激某人",
+          "not only … but also … 不仅……而且……"
         ],
-        "tips": "这篇范文正文约 140 词，超过了 100—120 词的要求，适合用来学习句型和结构；考场上可以删去一两处细节（如 and pace myself、and even enjoy jogging every morning）来控制字数。范文中的 Mr. Zhang 只是虚构的称呼，考场上直接写 my P.E. teacher 更稳妥，避免出现真实姓名。"
+        "tips": "写的是“我”的变化，主语多用 I；每条改变都要写出老师的具体帮助。两条改变选不同方面（身体 + 意志），感受要出现 proud / thankful 这样的感受词。不写老师姓名，正文控制在 100—120 词（标题不计），110 词左右最稳。"
       },
       "translation": [
         {
@@ -5967,97 +6241,72 @@ window.JINAN_PAPERS.push({
               "zh": "变化；改变"
             },
             {
-              "w": "bring",
-              "pos": "v.",
-              "zh": "带来（bring-brought-brought）"
-            },
-            {
               "w": "P.E.",
               "pos": "n.",
-              "zh": "体育（课）"
+              "zh": "体育（课）（= physical education）"
             }
           ]
         },
         {
           "para": 2,
-          "en": "As schools pay more attention to physical exercise, my P.E. teacher, Mr. Zhang, has played a huge role in my growth and brought great changes to me.",
-          "zh": "随着学校越来越重视体育锻炼，我的体育老师张老师在我的成长中发挥了巨大的作用，给我带来了很大的改变。",
+          "en": "My P.E. teacher has brought great changes to me.",
+          "zh": "我的体育老师给我带来了很大的改变。",
           "words": [
             {
-              "w": "pay attention to",
+              "w": "bring changes to sb.",
               "pos": "phr.",
-              "zh": "重视；注意"
-            },
-            {
-              "w": "physical exercise",
-              "pos": "phr.",
-              "zh": "体育锻炼"
-            },
-            {
-              "w": "play a role in",
-              "pos": "phr.",
-              "zh": "在……中发挥作用"
-            },
-            {
-              "w": "huge",
-              "pos": "adj.",
-              "zh": "巨大的"
-            },
-            {
-              "w": "growth",
-              "pos": "n.",
-              "zh": "成长"
+              "zh": "给某人带来变化（bring-brought-brought）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, my physical ability has improved a lot.",
-          "zh": "首先，我的身体素质提高了很多。",
+          "en": "First, I have become much stronger.",
+          "zh": "首先，我的身体变得强壮多了。",
           "words": [
             {
-              "w": "physical ability",
-              "pos": "phr.",
-              "zh": "身体素质；运动能力"
-            },
-            {
-              "w": "improve",
+              "w": "become",
               "pos": "v.",
-              "zh": "提高；改善"
+              "zh": "变得；成为（become-became-become）"
+            },
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "强壮的；坚强的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I used to hate the 800-meter run and always fell behind.",
-          "zh": "我以前很讨厌 800 米跑，总是落在后面。",
+          "en": "I used to get out of breath after running only 400 meters.",
+          "zh": "以前我只跑 400 米就会上气不接下气。",
           "words": [
             {
               "w": "used to do",
               "pos": "phr.",
-              "zh": "过去常常做"
+              "zh": "过去常常做；以前是……"
             },
             {
-              "w": "hate",
-              "pos": "v.",
-              "zh": "讨厌"
-            },
-            {
-              "w": "fall behind",
+              "w": "get out of breath",
               "pos": "phr.",
-              "zh": "落后（fall-fell-fallen）"
+              "zh": "上气不接下气；喘不过气"
+            },
+            {
+              "w": "meter",
+              "pos": "n.",
+              "zh": "米"
             }
           ]
         },
         {
           "para": 3,
-          "en": "However, Mr. Zhang patiently taught me how to breathe properly and pace myself.",
-          "zh": "然而，张老师耐心地教我如何正确地呼吸、如何把握自己的节奏。",
+          "en": "My teacher taught me how to breathe properly and encouraged me to run farther every day.",
+          "zh": "老师教我如何正确地呼吸，并鼓励我每天都多跑一点。",
           "words": [
             {
-              "w": "patiently",
-              "pos": "adv.",
-              "zh": "耐心地"
+              "w": "teach sb. how to do",
+              "pos": "phr.",
+              "zh": "教某人如何做（teach-taught-taught）"
             },
             {
               "w": "breathe",
@@ -6070,26 +6319,26 @@ window.JINAN_PAPERS.push({
               "zh": "正确地；恰当地"
             },
             {
-              "w": "pace oneself",
+              "w": "encourage sb. to do",
               "pos": "phr.",
-              "zh": "掌握（自己的）节奏"
+              "zh": "鼓励某人做某事"
+            },
+            {
+              "w": "farther",
+              "pos": "adv.",
+              "zh": "更远地（far 的比较级）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "With his daily encouragement, I can now finish the race easily and even enjoy jogging every morning.",
-          "zh": "在他每天的鼓励下，我现在能轻松跑完全程，甚至喜欢上了每天早上慢跑。",
+          "en": "Now I can finish the 800-meter race easily, and I even go jogging every morning.",
+          "zh": "现在我能轻松跑完 800 米，甚至每天早上都去慢跑。",
           "words": [
             {
-              "w": "daily",
-              "pos": "adj.",
-              "zh": "每天的"
-            },
-            {
-              "w": "encouragement",
-              "pos": "n.",
-              "zh": "鼓励"
+              "w": "finish",
+              "pos": "v.",
+              "zh": "完成；跑完"
             },
             {
               "w": "race",
@@ -6097,48 +6346,21 @@ window.JINAN_PAPERS.push({
               "zh": "赛跑"
             },
             {
-              "w": "jog",
-              "pos": "v.",
-              "zh": "慢跑"
+              "w": "go jogging",
+              "pos": "phr.",
+              "zh": "去慢跑"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Second, I have become much stronger in mind.",
-          "zh": "其次，我的意志变得坚强多了。",
+          "para": 4,
+          "en": "Second, I have learned never to give up.",
+          "zh": "其次，我学会了永不放弃。",
           "words": [
             {
-              "w": "strong in mind",
+              "w": "learn to do",
               "pos": "phr.",
-              "zh": "意志坚强"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Whenever I felt too tired to move on, he always reminded me never to give up.",
-          "zh": "每当我累得坚持不下去的时候，他总是提醒我永远不要放弃。",
-          "words": [
-            {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当"
-            },
-            {
-              "w": "too ... to ...",
-              "pos": "phr.",
-              "zh": "太……而不能……"
-            },
-            {
-              "w": "move on",
-              "pos": "phr.",
-              "zh": "继续前进"
-            },
-            {
-              "w": "remind sb to do sth",
-              "pos": "phr.",
-              "zh": "提醒某人做某事"
+              "zh": "学会做某事（否定：learn never / not to do）"
             },
             {
               "w": "give up",
@@ -6148,9 +6370,31 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "Now I face difficult schoolwork with the same courage and persistence.",
-          "zh": "现在，我也带着同样的勇气和毅力去面对困难的功课。",
+          "para": 4,
+          "en": "Whenever I wanted to stop, he would shout, \"Keep going!\"",
+          "zh": "每当我想停下来的时候，他总会大声喊：“坚持住！”",
+          "words": [
+            {
+              "w": "whenever",
+              "pos": "conj.",
+              "zh": "每当；无论何时"
+            },
+            {
+              "w": "shout",
+              "pos": "v.",
+              "zh": "大声喊；呼喊"
+            },
+            {
+              "w": "keep doing",
+              "pos": "phr.",
+              "zh": "继续做；坚持做（Keep going! 坚持住！）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now I face difficulties in my studies with the same spirit.",
+          "zh": "现在，我也用同样的精神去面对学习中的困难。",
           "words": [
             {
               "w": "face",
@@ -6158,72 +6402,429 @@ window.JINAN_PAPERS.push({
               "zh": "面对"
             },
             {
-              "w": "courage",
+              "w": "difficulty",
               "pos": "n.",
-              "zh": "勇气"
+              "zh": "困难"
             },
             {
-              "w": "persistence",
+              "w": "spirit",
               "pos": "n.",
-              "zh": "毅力；坚持"
+              "zh": "精神；勇气"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "I feel truly grateful and proud of these changes.",
-          "zh": "对于这些改变，我感到由衷的感激和自豪。",
+          "para": 5,
+          "en": "I'm proud of these changes and thankful to my teacher.",
+          "zh": "我为这些改变感到自豪，也很感激我的老师。",
           "words": [
-            {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；由衷地"
-            },
-            {
-              "w": "grateful",
-              "pos": "adj.",
-              "zh": "感激的"
-            },
             {
               "w": "be proud of",
               "pos": "phr.",
               "zh": "为……感到自豪"
+            },
+            {
+              "w": "be thankful to sb.",
+              "pos": "phr.",
+              "zh": "感激某人"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Thanks to my P.E. teacher, I am not only healthier than before, but also more confident to face any challenge in life.",
-          "zh": "多亏了我的体育老师，我不仅比以前更健康了，而且更有信心面对生活中的任何挑战。",
+          "para": 5,
+          "en": "He has taught me that sports build not only a strong body but also a strong mind.",
+          "zh": "他让我懂得：运动不仅能强健体魄，还能磨炼意志。",
           "words": [
-            {
-              "w": "thanks to",
-              "pos": "phr.",
-              "zh": "多亏；由于"
-            },
             {
               "w": "not only ... but also ...",
               "pos": "phr.",
               "zh": "不仅……而且……"
             },
             {
-              "w": "healthy",
-              "pos": "adj.",
-              "zh": "健康的"
+              "w": "build",
+              "pos": "v.",
+              "zh": "建立；增强（体魄、意志）"
             },
             {
-              "w": "confident",
-              "pos": "adj.",
-              "zh": "自信的"
-            },
-            {
-              "w": "challenge",
+              "w": "mind",
               "pos": "n.",
-              "zh": "挑战"
+              "zh": "头脑；意志"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "说明性记叙文 · 校公众号投稿短文（写“我的成长变化”）：本质是“今昔对比讲变化 + 谈感受”，标题已给出",
+          "audience": "学校公众号的读者——全校同学和老师；投稿目的是分享体育老师怎样帮助自己成长",
+          "person": "第一人称（I / me / my）写自己的变化和感受；写老师的帮助用第三人称（my teacher / he）",
+          "tense": "写以前的情况和老师当时的做法用 used to do 和一般过去时（used to get, taught, encouraged, wanted, would shout）；写“变化的结果”用现在完成时（has brought, have become, have learned, has taught）；写现在的状态和感受用一般现在时（can finish, go jogging, face, I'm proud）",
+          "wordLimit": "词数 100—120，标题已给出，不计入总词数。这是硬性区间，正文写到 110 词上下最稳妥",
+          "limit": [
+            100,
+            120
+          ],
+          "given": [
+            "Changes Brought to Me by My P.E. Teacher"
+          ],
+          "points": [
+            {
+              "point": "开头点题：体育老师给我带来了很大的改变（呼应标题）",
+              "quote": "My P.E. teacher has brought great changes to me."
+            },
+            {
+              "point": "要点 1 · 改变一（运动能力，顺带生活习惯）：以前 → 老师怎么帮 → 现在",
+              "quote": [
+                "First, I have become much stronger.",
+                "I used to get out of breath after running only 400 meters.",
+                "My teacher taught me how to breathe properly and encouraged me to run farther every day.",
+                "Now I can finish the 800-meter race easily, and I even go jogging every morning."
+              ]
+            },
+            {
+              "point": "要点 1 · 改变二（意志品质）：学会永不放弃，并迁移到学习中",
+              "quote": [
+                "Second, I have learned never to give up.",
+                "Whenever I wanted to stop, he would shout, \"Keep going!\"",
+                "Now I face difficulties in my studies with the same spirit."
+              ]
+            },
+            {
+              "point": "“在体育老师的帮助下”：每条改变都写出老师具体做了什么",
+              "quote": [
+                "My teacher taught me how to breathe properly and encouraged me to run farther every day.",
+                "he would shout, \"Keep going!\""
+              ]
+            },
+            {
+              "point": "要点 2 · 谈对这些改变的感受（自豪、感激 + 认识）",
+              "quote": [
+                "I'm proud of these changes and thankful to my teacher.",
+                "He has taught me that sports build not only a strong body but also a strong mind."
+              ]
+            }
+          ],
+          "notes": [
+            "标题 Changes Brought to Me by My P.E. Teacher 已给出，照抄在第一行，不计入词数；P.E. 两个字母后面都有点。",
+            "“至少两条”改变，而且最好分属题目列出的不同方面（运动能力、意志品质、生活习惯），两条写成同一类（如“跑得快了”“跳得远了”）显得单薄。",
+            "“在体育老师的帮助下”是改变的前提：每条改变都要写出老师做了什么（教呼吸方法、鼓励多跑、喊“坚持住”），否则就成了“我自己变了”，偏离题意。",
+            "写的是“我”的变化，主角是 I，不要把文章写成“我的体育老师是个怎样的人”。",
+            "不得出现真实姓名、学校：直接称 my P.E. teacher / he，不写 Mr. Zhang 之类的姓名，也不写校名。",
+            "感受要明确写出来（proud、thankful 等），不能只写变化不写感受，那样就漏了要点 2。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "照抄 Changes Brought to Me by My P.E. Teacher。",
+            "purpose": "格式完整；标题不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 开头（1 句，10 词）",
+            "content": "一句话点题：体育老师给我带来了很大的改变。",
+            "purpose": "brought great changes to me 直接呼应标题，开门见山。"
+          },
+          {
+            "part": "第 2 段 · 改变一：运动能力（4 句，约 50 词）",
+            "content": "主题句（变强壮了）→ 以前（跑 400 米就喘）→ 老师的帮助（教呼吸、鼓励多跑）→ 现在（轻松跑完 800 米，还养成晨跑习惯）。",
+            "purpose": "“以前—帮助—现在”三步把一条改变写完整，数字前后对比，进步看得见。"
+          },
+          {
+            "part": "第 3 段 · 改变二：意志品质（3 句，约 30 词）",
+            "content": "主题句（学会永不放弃）→ 老师的帮助（每次想停，他喊“坚持住”）→ 拓展（把这种精神用到学习上）。",
+            "purpose": "第二条与第一条分属“身体”和“意志”两个方面，内容不重复；迁移到学习是题目允许的“适当拓展”。"
+          },
+          {
+            "part": "第 4 段 · 感受（2 句，约 27 词）",
+            "content": "感受（自豪 + 感激）→ 认识（运动强身体，也强意志）。",
+            "purpose": "完成要点 2；最后一句用 not only … but also … 把两条改变收拢，首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄标题，第一段一句话点题",
+            "detail": "标题已给出，照抄在第一行，不计入词数。开头不用绕弯子，一句话说出全文中心：体育老师给我带来了很大的改变。brought great changes to me 正好是标题 Changes Brought to Me 的主动说法，读者一看就知道文章紧扣题目。用现在完成时 has brought，表示这些改变从过去一直影响到现在。称呼老师只写 My P.E. teacher，不写姓名。",
+            "write": "My P.E. teacher has brought great changes to me.",
+            "why": "中心句开门见山、紧扣标题，阅卷老师第一眼就能确认“切题”；不出现姓名，遵守写作要求 2。"
+          },
+          {
+            "title": "改变一的主题句：先亮出“变成了什么样”",
+            "detail": "每条改变都先用一句主题句说清结果，再展开细节，这样层次最清楚。第一条选题目提示的“运动能力”：用 First 标出第一条，用现在完成时 have become 强调“已经变了、现在就是这样”；much 修饰比较级 stronger（强壮得多）。",
+            "write": "First, I have become much stronger.",
+            "why": "主题句让改变一目了然，阅卷老师能直接指出“这是第一条改变”。"
+          },
+          {
+            "title": "写“以前”和“老师怎么帮”：used to 对比 + 两个动词结构",
+            "detail": "先用 used to do 写过去的情况：I used to get out of breath after running only 400 meters.（get out of breath 上气不接下气；only 400 米就喘，说明以前很弱）。接着写老师的帮助，而且帮助要“对症”：喘不上气，就教呼吸——taught me how to breathe properly；体力差，就鼓励每天多跑一点——encouraged me to run farther every day。teach sb. how to do 和 encourage sb. to do 是两个常用动词结构，都用一般过去时，因为是过去发生的事。注意动词 breathe（呼吸）结尾有 e，名词才是 breath。",
+            "write": [
+              "I used to get out of breath after running only 400 meters.",
+              "My teacher taught me how to breathe properly and encouraged me to run farther every day."
+            ],
+            "why": "题目要求写“在体育老师的帮助下”发生的改变，这一句就是“帮助”的证据；过去的困难和老师的方法一一对应，逻辑严密。"
+          },
+          {
+            "title": "写“现在”：数字对比 + 顺带写出生活习惯",
+            "detail": "用 Now 一转，写现在的结果：Now I can finish the 800-meter race easily. 从“400 米就喘”到“800 米轻松跑完”，两个数字前后对照，进步一目了然。再加一个分句 and I even go jogging every morning，把题目提示的“和运动相关的生活习惯”也带了进来；even（甚至）写出进步超出预期。800-meter 带连字符作定语，meter 不加 s。",
+            "write": "Now I can finish the 800-meter race easily, and I even go jogging every morning.",
+            "why": "“以前—帮助—现在”三步走完，一条改变就写得具体完整；生活习惯一笔带过，内容更丰满，又不额外占用一段。"
+          },
+          {
+            "title": "改变二：意志品质——用一个场景写出老师的鼓励",
+            "detail": "Second 引出第二条改变，选和第一条不同的方面：第一条写身体，第二条写意志——学会永不放弃。learn to do 的否定形式是 learn never to do（never 放在 to 前面）。然后用一个具体场景写老师的帮助：Whenever I wanted to stop, he would shout, \"Keep going!\" whenever 引导时间状语从句，意思是“每当”；would 表示过去反复发生的动作；直接引语 \"Keep going!\" 让老师的形象一下子鲜活起来。",
+            "write": [
+              "Second, I have learned never to give up.",
+              "Whenever I wanted to stop, he would shout, \"Keep going!\""
+            ],
+            "why": "两条改变分属“身体”和“意志”，覆盖面广而不重复；一句直接引语胜过空泛的 he helped me a lot。"
+          },
+          {
+            "title": "适当拓展：把操场上的精神带到学习中",
+            "detail": "题目说“可适当拓展”。最自然的拓展就是：这种不放弃的精神不只在跑道上有用，在学习上也一样。Now I face difficulties in my studies with the same spirit. 用 Now 与前面的 Whenever I wanted to stop 形成今昔对比；the same spirit 指的就是上一句“坚持住、不放弃”的精神，前后紧扣。",
+            "write": "Now I face difficulties in my studies with the same spirit.",
+            "why": "拓展紧扣第二条改变，不另起话题；让“意志品质”的改变有了实实在在的表现。"
+          },
+          {
+            "title": "写感受：情感词 + 认识，两句收尾",
+            "detail": "要点 2 是“谈谈你对这些改变的感受”，所以必须出现明确的感受词：I'm proud of these changes and thankful to my teacher.（自豪 + 感激）。注意两个形容词搭配的介词不同：be proud of sth.，be thankful to sb.。最后一句把感受上升为认识：He has taught me that sports build not only a strong body but also a strong mind. not only … but also … 把两条改变（强健的身体、坚强的意志）收拢在一句里，和第 2、3 段一一对应，也和开头的 changes 首尾呼应。",
+            "write": [
+              "I'm proud of these changes and thankful to my teacher.",
+              "He has taught me that sports build not only a strong body but also a strong mind."
+            ],
+            "why": "感受写得明确，要点 2 拿全分；结尾句总结全文，不是空喊口号。"
+          },
+          {
+            "title": "全文自查（交卷前逐项核对）",
+            "detail": "① 要点：两条改变（运动能力 + 意志品质）、每条都有老师的帮助、感受，全部写到；② 时态：以前用 used to 和一般过去时（taught, encouraged, wanted, would shout），变化结果用现在完成时（has brought, have become, have learned, has taught），现在状态和感受用一般现在时；③ 词数：正文 115 词（标题不计），在 100—120 之间；④ 没有出现姓名、校名；⑤ 拼写和标点：breathe 是动词，800-meter 有连字符，P.E. 两个点，直接引语 \"Keep going!\" 的感叹号在引号里面。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数合规，最后一步把这五项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全且有适当拓展；语言准确，句式和词汇有变化；上下文连贯；格式正确，完全达到写作目的。本文逐条做到，见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "两条改变分属题目列出的不同方面：运动能力（I have become much stronger，从 400 米就喘到轻松跑完 800 米，并养成晨跑习惯）和意志品质（I have learned never to give up）；每条都写出了老师的具体帮助（taught me how to breathe properly、encouraged me to run farther、he would shout, \"Keep going!\"）；感受明确（proud、thankful）。拓展（把这种精神用到学习上）紧扣第二条改变，没有跑题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。九年级的重点结构自然分布：used to do 写过去、现在完成时写变化（have become, have learned, has taught）、teach sb. how to do、encourage sb. to do、learn never to do、whenever 引导的状语从句、would 表示过去的习惯、直接引语、宾语从句（taught me that …）、not only … but also …。短语地道：get out of breath、go jogging、give up、be proud of、be thankful to。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：点题 → 改变一 → 改变二 → 感受。每条改变都按“结果—以前—帮助—现在”展开；First / Second 标出层次，Now 两次出现形成今昔对比；结尾 not only a strong body but also a strong mind 同时照应第 2 段（身体）和第 3 段（意志）。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄在第一行；投稿短文语气真诚自然，以第一人称讲自己的经历；人称和时态切换都有依据。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 115 词（标题不计），在 100—120 词的硬性区间内；全文只称 my P.E. teacher / he，没有出现真实姓名和学校。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My P.E. teacher is tall and kind. He is good at basketball and he teaches very well.",
+            "right": "First, I have become much stronger. … My teacher taught me how to breathe properly.",
+            "why": "题目要写的是“我”的改变，不是介绍老师。主语应多用 I，老师只作为“帮助者”出现。"
+          },
+          {
+            "wrong": "I used to running slowly, but now I am used to run fast.",
+            "right": "I used to get out of breath …; now I can finish the 800-meter race easily.",
+            "why": "used to do（过去常常）后接动词原形；be used to doing（习惯于）后接动名词，两者不要混用。"
+          },
+          {
+            "wrong": "I have became much stronger.",
+            "right": "I have become much stronger.",
+            "why": "现在完成时用 have + 过去分词；become 的过去分词还是 become，became 是过去式。"
+          },
+          {
+            "wrong": "He taught me how to breath properly.",
+            "right": "He taught me how to breathe properly.",
+            "why": "breath 是名词（呼吸的气息），breathe 才是动词“呼吸”；how to 后面要接动词原形。"
+          },
+          {
+            "wrong": "I can finish the 800 meters race easily.",
+            "right": "I can finish the 800-meter race easily.",
+            "why": "数词 + 名词作定语时用连字符连接，名词用单数：an 800-meter race。"
+          },
+          {
+            "wrong": "I'm very proud for these changes and thankful for my teacher.",
+            "right": "I'm proud of these changes and thankful to my teacher.",
+            "why": "be proud of sth.（为……自豪）；感谢“某人”用 be thankful to sb.，感谢“某事”才用 be thankful for sth.。"
+          },
+          {
+            "wrong": "My P.E. teacher Mr. Zhang helped me a lot.",
+            "right": "My P.E. teacher helped me a lot.",
+            "why": "写作要求 2 明确规定不得出现真实姓名，直接写 my P.E. teacher / he 最安全。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "bring changes to sb.",
+            "pos": "phr.",
+            "zh": "给某人带来变化",
+            "note": "bring-brought-brought；被动：Changes are brought to me.",
+            "inEssay": "has brought great changes to me",
+            "inEssayZh": "给我带来了很大的改变"
+          },
+          {
+            "w": "become",
+            "pos": "v.",
+            "zh": "变得",
+            "note": "become-became-become；后接形容词或比较级",
+            "inEssay": "I have become much stronger",
+            "inEssayZh": "我的身体变得强壮多了"
+          },
+          {
+            "w": "used to do",
+            "pos": "phr.",
+            "zh": "过去常常做；以前是……",
+            "note": "区分 be used to doing 习惯于做",
+            "inEssay": "I used to get out of breath",
+            "inEssayZh": "我以前会上气不接下气"
+          },
+          {
+            "w": "get out of breath",
+            "pos": "phr.",
+            "zh": "上气不接下气；喘不过气",
+            "inEssay": "get out of breath after running only 400 meters",
+            "inEssayZh": "只跑 400 米就喘不过气"
+          },
+          {
+            "w": "teach sb. how to do",
+            "pos": "phr.",
+            "zh": "教某人如何做",
+            "note": "teach-taught-taught",
+            "inEssay": "taught me how to breathe properly",
+            "inEssayZh": "教我如何正确地呼吸"
+          },
+          {
+            "w": "breathe",
+            "pos": "v.",
+            "zh": "呼吸",
+            "note": "名词 breath；get out of breath 上气不接下气",
+            "inEssay": "how to breathe properly",
+            "inEssayZh": "如何正确地呼吸"
+          },
+          {
+            "w": "encourage sb. to do",
+            "pos": "phr.",
+            "zh": "鼓励某人做某事",
+            "note": "名词 encouragement",
+            "inEssay": "encouraged me to run farther every day",
+            "inEssayZh": "鼓励我每天都多跑一点"
+          },
+          {
+            "w": "go jogging",
+            "pos": "phr.",
+            "zh": "去慢跑",
+            "note": "同类：go swimming / go hiking",
+            "inEssay": "I even go jogging every morning",
+            "inEssayZh": "我甚至每天早上都去慢跑"
+          },
+          {
+            "w": "learn never to do",
+            "pos": "phr.",
+            "zh": "学会永远不做某事",
+            "note": "learn to do 的否定，never / not 放在 to 前面",
+            "inEssay": "I have learned never to give up",
+            "inEssayZh": "我学会了永不放弃"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "never to give up",
+            "inEssayZh": "永不放弃"
+          },
+          {
+            "w": "whenever",
+            "pos": "conj.",
+            "zh": "每当；无论何时",
+            "inEssay": "Whenever I wanted to stop",
+            "inEssayZh": "每当我想停下来的时候"
+          },
+          {
+            "w": "keep doing",
+            "pos": "phr.",
+            "zh": "坚持做；继续做",
+            "note": "Keep going! 坚持住！",
+            "inEssay": "\"Keep going!\"",
+            "inEssayZh": "“坚持住！”"
+          },
+          {
+            "w": "face difficulties",
+            "pos": "phr.",
+            "zh": "面对困难",
+            "inEssay": "face difficulties in my studies",
+            "inEssayZh": "面对学习中的困难"
+          },
+          {
+            "w": "spirit",
+            "pos": "n.",
+            "zh": "精神",
+            "note": "team spirit 团队精神",
+            "inEssay": "with the same spirit",
+            "inEssayZh": "用同样的精神"
+          },
+          {
+            "w": "be proud of",
+            "pos": "phr.",
+            "zh": "为……感到自豪",
+            "note": "= take pride in",
+            "inEssay": "I'm proud of these changes",
+            "inEssayZh": "我为这些改变感到自豪"
+          },
+          {
+            "w": "be thankful to sb.",
+            "pos": "phr.",
+            "zh": "感激某人",
+            "note": "be thankful for sth. 为某事而感激",
+            "inEssay": "thankful to my teacher",
+            "inEssayZh": "感激我的老师"
+          },
+          {
+            "w": "not only … but also …",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "not only a strong body but also a strong mind",
+            "inEssayZh": "不仅能强健体魄，还能磨炼意志"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I used to get out of breath after running only 400 meters.",
+            "zh": "以前我只跑 400 米就会上气不接下气。",
+            "pattern": "sb. used to do …（以前常常……）→ Now sb. can …（今昔对比）",
+            "note": "写“变化”类作文的核心句型：先用 used to 写过去，再用 Now 写现在，变化自然就出来了。迁移：I used to be shy in class. Now I often put up my hand to answer questions."
+          },
+          {
+            "en": "My teacher taught me how to breathe properly and encouraged me to run farther every day.",
+            "zh": "老师教我如何正确地呼吸，并鼓励我每天都多跑一点。",
+            "pattern": "sb. taught me how to do … and encouraged me to do …",
+            "note": "两个“动词 + 宾语 + 不定式”结构连用，把“帮助”写具体。迁移：My mother taught me how to cook and encouraged me to help with housework."
+          },
+          {
+            "en": "Whenever I wanted to stop, he would shout, \"Keep going!\"",
+            "zh": "每当我想停下来的时候，他总会大声喊：“坚持住！”",
+            "pattern": "Whenever + 从句（过去时）, sb. would do …",
+            "note": "whenever 表示“每当”，would 表示过去反复出现的动作，适合写“某人总是怎样帮我”。迁移：Whenever I felt nervous, my friend would say, \"You can do it!\""
+          },
+          {
+            "en": "He has taught me that sports build not only a strong body but also a strong mind.",
+            "zh": "他让我懂得：运动不仅能强健体魄，还能磨炼意志。",
+            "pattern": "sb. has taught me that … not only A but also B",
+            "note": "宾语从句 + not only … but also …，适合作“感受/收获”段的结尾句。迁移：Reading has taught me that books bring us not only knowledge but also happiness."
+          }
+        ],
+        "officialNote": "原参考范文正文 144 词（标题不计），超出 100—120 词的要求，并用 Mr. Zhang 称呼老师，与“不得出现真实姓名”的要求有冲突。本范文保留“运动能力 + 意志品质”两条改变的思路，统一称 my P.E. teacher / he，并把正文控制在 115 词。",
+        "wordCount": "正文 115 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Changes Brought to Me by My P.E. Teacher\n    My P.E. teacher has brought great changes to me.\n    First, I have become much stronger. I used to get out of breath after running only 400 meters. My teacher taught me how to breathe properly and encouraged me to run farther every day. Now I can finish the 800-meter race easily, and I even go jogging every morning.\n    Second, I have learned never to give up. Whenever I wanted to stop, he would shout, \"Keep going!\" Now I face difficulties in my studies with the same spirit.\n    I'm proud of these changes and thankful to my teacher. He has taught me that sports build not only a strong body but also a strong mind."
     }
   ],
   "summary": "2026年11月济南市历城区九年级上学期期中英语真题：阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、汉译英、作文，共 65 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

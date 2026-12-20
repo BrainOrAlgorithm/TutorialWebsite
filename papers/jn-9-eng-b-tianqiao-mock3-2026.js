@@ -670,6 +670,13 @@ window.JINAN_PAPERS.push({
               "perch n. 栖木",
               "toy n. 玩具"
             ]
+          },
+          "stemZh": "鸟需要几种东西？",
+          "optionsZh": {
+            "A": "三种。",
+            "B": "四种。",
+            "C": "五种。",
+            "D": "六种。"
           }
         },
         {
@@ -705,6 +712,13 @@ window.JINAN_PAPERS.push({
               "keep ... busy 使……忙碌",
               "chew on 啃；咀嚼"
             ]
+          },
+          "stemZh": "鹦鹉为什么需要玩具？",
+          "optionsZh": {
+            "A": "用来吸引其他鸟。",
+            "B": "用来让笼子变漂亮。",
+            "C": "用来带着飞和躺在上面。",
+            "D": "用来玩耍和啃咬。"
           }
         },
         {
@@ -740,6 +754,13 @@ window.JINAN_PAPERS.push({
               "clean v. 清洁",
               "every day 每天"
             ]
+          },
+          "stemZh": "人们应该多久清理一次鸟笼？",
+          "optionsZh": {
+            "A": "每天。",
+            "B": "每周。",
+            "C": "每月。",
+            "D": "每周两次。"
           }
         },
         {
@@ -776,6 +797,13 @@ window.JINAN_PAPERS.push({
               "feather n. 羽毛",
               "mess n. 杂乱；脏乱"
             ]
+          },
+          "stemZh": "关于健康的鸟，我们从短文中可以知道什么？",
+          "optionsZh": {
+            "A": "它只吃种子来保持健康。",
+            "B": "它整天安静地在笼子里睡觉。",
+            "C": "它有明亮的眼睛和有光泽的羽毛。",
+            "D": "它喜欢在家里弄得一团糟。"
           }
         },
         {
@@ -812,6 +840,13 @@ window.JINAN_PAPERS.push({
               "look after 照顾",
               "travel guide 旅游指南"
             ]
+          },
+          "stemZh": "这篇短文可能选自哪里？",
+          "optionsZh": {
+            "A": "一本历史课本。",
+            "B": "一本宠物杂志。",
+            "C": "一份体育报纸。",
+            "D": "一本旅游指南。"
           }
         }
       ],
@@ -1214,6 +1249,13 @@ window.JINAN_PAPERS.push({
               "holiday n. 假期",
               "service area 服务区"
             ]
+          },
+          "stemZh": "春节假期后作者去了哪里？",
+          "optionsZh": {
+            "A": "去天津。",
+            "B": "去北京。",
+            "C": "回他的家乡。",
+            "D": "去一个服务区。"
           }
         },
         {
@@ -1250,6 +1292,13 @@ window.JINAN_PAPERS.push({
               "condiment n. 调味品",
               "local farm 当地农场"
             ]
+          },
+          "stemZh": "作者的父母在后备箱里装了什么？",
+          "optionsZh": {
+            "A": "各种各样的食物。",
+            "B": "一袋袋五颜六色的衣服。",
+            "C": "当地的玩具和书。",
+            "D": "来自北京的蔬菜。"
           }
         },
         {
@@ -1285,6 +1334,13 @@ window.JINAN_PAPERS.push({
               "explain v. 解释",
               "care n. 关心；关爱"
             ]
+          },
+          "stemZh": "小浩为什么随身带着蔬菜？",
+          "optionsZh": {
+            "A": "它们更便宜。",
+            "B": "它们很难买到。",
+            "C": "它们更好吃。",
+            "D": "它们承载着他家人的关爱。"
           }
         },
         {
@@ -1320,6 +1376,13 @@ window.JINAN_PAPERS.push({
               "thankful adj. 感激的",
               "couldn't help but do 禁不住做"
             ]
+          },
+          "stemZh": "作者开着后备箱装满东西的车返程时感觉如何？",
+          "optionsZh": {
+            "A": "特别的。",
+            "B": "感激的。",
+            "C": "紧张的。",
+            "D": "小心的。"
           }
         },
         {
@@ -1356,6 +1419,13 @@ window.JINAN_PAPERS.push({
               "sign n. 标志；象征",
               "comfort n. 安慰"
             ]
+          },
+          "stemZh": "关于“后备箱塞满大赛”，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "它只在某些省份流行。",
+            "B": "它是由年轻人发起的一种新潮流。",
+            "C": "它体现了中国家庭中的爱。",
+            "D": "它会导致高速公路上的交通问题。"
           }
         }
       ],
@@ -1795,6 +1865,13 @@ window.JINAN_PAPERS.push({
               "improper adj. 不恰当的",
               "habit n. 习惯"
             ]
+          },
+          "stemZh": "是什么导致手机电池随着时间推移越来越不好用？",
+          "optionsZh": {
+            "A": "不恰当的充电习惯。",
+            "B": "手机用户太多。",
+            "C": "人们忙碌的日常生活。",
+            "D": "长时间使用手机。"
           }
         },
         {
@@ -1831,6 +1908,13 @@ window.JINAN_PAPERS.push({
               "rule n. 规定；规则",
               "groundbreaking adj. 开创性的"
             ]
+          },
+          "stemZh": "第 2 段主要讲了什么？",
+          "optionsZh": {
+            "A": "智能手机的普及。",
+            "B": "锂离子电池的历史。",
+            "C": "锂离子电池与充电次数。",
+            "D": "电池垃圾以及相关的新规定。"
           }
         },
         {
@@ -1866,6 +1950,13 @@ window.JINAN_PAPERS.push({
               "keep ... healthy 使……保持健康",
               "charger n. 充电器"
             ]
+          },
+          "stemZh": "文中提到了几种保持手机电池健康的方法？",
+          "optionsZh": {
+            "A": "三种。",
+            "B": "四种。",
+            "C": "五种。",
+            "D": "六种。"
           }
         },
         {
@@ -1902,6 +1993,13 @@ window.JINAN_PAPERS.push({
               "quilt n. 被子",
               "wear out 磨损；耗尽"
             ]
+          },
+          "stemZh": "哪种做法对手机电池有好处？",
+          "optionsZh": {
+            "A": "总是把手机充到 100%。",
+            "B": "边充电边使用手机。",
+            "C": "让电池电量保持在 20% 到 80% 之间。",
+            "D": "充电时把手机放在被子下面。"
           }
         },
         {
@@ -1937,6 +2035,13 @@ window.JINAN_PAPERS.push({
               "make a big difference 产生很大影响",
               "title n. 标题"
             ]
+          },
+          "stemZh": "这篇短文合适的标题是什么？",
+          "optionsZh": {
+            "A": "手机的发展",
+            "B": "智能手机电池的历史",
+            "C": "如何选择更好的手机充电器",
+            "D": "如何让你的手机电池更耐用"
           }
         }
       ],
@@ -2477,6 +2582,13 @@ window.JINAN_PAPERS.push({
               "vulgar adj. 庸俗的；俗气的",
               "indeed adv. 确实"
             ]
+          },
+          "stemZh": "电动三轮车为什么在农村受欢迎？",
+          "optionsZh": {
+            "A": "它在路上能跑得很快。",
+            "B": "它看起来漂亮，而且容易驾驶。",
+            "C": "它对环境有好处。",
+            "D": "它价格便宜，质量又好。"
           }
         },
         {
@@ -2513,6 +2625,13 @@ window.JINAN_PAPERS.push({
               "video blogger 视频博主",
               "link n. 链接"
             ]
+          },
+          "stemZh": "第 2 段的目的是什么？",
+          "optionsZh": {
+            "A": "介绍一位视频博主的个人故事。",
+            "B": "说明电动三轮车在国外很受欢迎。",
+            "C": "解释如何在网上购买电动三轮车。",
+            "D": "证明外国人不喜欢中国产品。"
           }
         },
         {
@@ -2548,6 +2667,13 @@ window.JINAN_PAPERS.push({
               "license plate 车牌；牌照",
               "control v. 控制；管控"
             ]
+          },
+          "stemZh": "下列哪一项最能解释第 3 段中画线词“restricted”的意思？",
+          "optionsZh": {
+            "A": "被订购的。",
+            "B": "被接受的。",
+            "C": "被控制的。",
+            "D": "被生产的。"
           }
         },
         {
@@ -2584,6 +2710,13 @@ window.JINAN_PAPERS.push({
               "cost-effective adj. 划算的",
               "narrow adj. 狭窄的"
             ]
+          },
+          "stemZh": "关于三轮车，我们可以从短文中了解到什么？",
+          "optionsZh": {
+            "A": "三轮车非常适合外国用户。",
+            "B": "电动三轮车在国外以低价出售。",
+            "C": "短视频是其海外销量增长的主要原因。",
+            "D": "欧洲城市为电动三轮车修建了宽阔的道路。"
           }
         },
         {
@@ -2620,6 +2753,13 @@ window.JINAN_PAPERS.push({
               "advantage n. 优点；优势",
               "welcome adj. 受欢迎的"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "描述如何驾驶三轮车。",
+            "B": "介绍三轮车的优点。",
+            "C": "一位视频博主帮助销售中国产品。",
+            "D": "中国电动三轮车在海外受欢迎。"
           }
         }
       ],
@@ -2661,31 +2801,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Posing for professional photos."
+          "text": "Posing for professional photos.",
+          "zh": "为专业照片摆姿势。"
         },
         {
           "key": "B",
-          "text": "Take several deep breaths to relax."
+          "text": "Take several deep breaths to relax.",
+          "zh": "做几次深呼吸来放松一下。"
         },
         {
           "key": "C",
-          "text": "Don't just recreate the same shoot all the time."
+          "text": "Don't just recreate the same shoot all the time.",
+          "zh": "不要总是重复拍同样的画面。"
         },
         {
           "key": "D",
-          "text": "Good light is not necessary for beautiful photos."
+          "text": "Good light is not necessary for beautiful photos.",
+          "zh": "拍出漂亮的照片并不需要好的光线。"
         },
         {
           "key": "E",
-          "text": "Here are some tips for taking professional photos."
+          "text": "Here are some tips for taking professional photos.",
+          "zh": "下面是拍专业照片的一些小窍门。"
         },
         {
           "key": "F",
-          "text": "Then, look up into the camera, and lift your eyebrows lightly."
+          "text": "Then, look up into the camera, and lift your eyebrows lightly.",
+          "zh": "然后，抬眼看向镜头，并微微扬起眉毛。"
         },
         {
           "key": "G",
-          "text": "Get out and explore what inspires you during your photo shoot."
+          "text": "Get out and explore what inspires you during your photo shoot.",
+          "zh": "走出去，在拍摄过程中探索那些能给你带来灵感的事物。"
         }
       ],
       "translation": [
@@ -3200,7 +3347,8 @@ window.JINAN_PAPERS.push({
               "relax v. 放松",
               "nervous adj. 紧张的"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 42 空的最佳选项（段首，后接“如果你在镜头前感到紧张……”）："
         },
         {
           "id": "43",
@@ -3218,7 +3366,8 @@ window.JINAN_PAPERS.push({
               "eyebrow n. 眉毛",
               "wide-eyed adj. 睁大眼睛的"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 43 空的最佳选项（段中，前接举相机的动作，后接“这会让你……”）："
         },
         {
           "id": "44",
@@ -3236,7 +3385,8 @@ window.JINAN_PAPERS.push({
               "a wide variety of 各种各样的",
               "background n. 背景"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 44 空的最佳选项（段中，后接“相反，……”）："
         },
         {
           "id": "45",
@@ -3491,6 +3641,13 @@ window.JINAN_PAPERS.push({
               "evening class 晚间班",
               "Chinese painting 中国画"
             ]
+          },
+          "stemZh": "第 46 空：李先生：太好了！______ ／ Linda：中国画课。我非常喜欢中国画。",
+          "optionsZh": {
+            "A": "你遇见了谁？",
+            "B": "你想上哪一门？",
+            "C": "你多久锻炼一次？",
+            "D": "你什么时候回来的？"
           }
         },
         {
@@ -3526,6 +3683,13 @@ window.JINAN_PAPERS.push({
               "form n. 表格",
               "foreigner n. 外国人"
             ]
+          },
+          "stemZh": "第 47 空：李先生：是的。很多外国人都喜欢中国画。______ ／ Linda：好的。我叫 Linda Green。",
+          "optionsZh": {
+            "A": "现在我们来填一下表吧。",
+            "B": "你可以看场电影。",
+            "C": "外面又冷又下雪。",
+            "D": "我们大家都是好朋友。"
           }
         },
         {
@@ -3561,6 +3725,13 @@ window.JINAN_PAPERS.push({
               "America n. 美国",
               "work and live 工作和生活"
             ]
+          },
+          "stemZh": "第 48 空：李先生：______ ／ Linda：我来自美国，不过我现在在中国工作和生活。",
+          "optionsZh": {
+            "A": "你在那里做了什么？",
+            "B": "你是怎么去那里的？",
+            "C": "你是哪里人？",
+            "D": "你觉得这次旅行怎么样？"
           }
         },
         {
@@ -3596,6 +3767,13 @@ window.JINAN_PAPERS.push({
               "road n. 路；马路",
               "sure adv. 当然"
             ]
+          },
+          "stemZh": "第 49 空：李先生：那很好。______ ／ Linda：当然。是长安路 58 号。",
+          "optionsZh": {
+            "A": "你去过北京吗？",
+            "B": "书店现在开门吗？",
+            "C": "你喜欢到处旅行吗？",
+            "D": "你能告诉我你的地址吗？"
           }
         },
         {
@@ -3631,6 +3809,13 @@ window.JINAN_PAPERS.push({
               "on sale 打折出售",
               "I'm afraid not. 恐怕不行。"
             ]
+          },
+          "stemZh": "第 50 空：李先生：那么，你的电话号码是多少？ ／ Linda：______",
+          "optionsZh": {
+            "A": "它正在打折出售。",
+            "B": "那太糟糕了。",
+            "C": "是 6254-9957。",
+            "D": "恐怕不行。"
           }
         }
       ],
@@ -4090,6 +4275,13 @@ window.JINAN_PAPERS.push({
               "wait for 等待",
               "chance n. 机会"
             ]
+          },
+          "stemZh": "第 51 空：Luke 穿着他的篮球服，坐在椅子上______着上场的机会。",
+          "optionsZh": {
+            "A": "等待（wait 的 -ing 形式）",
+            "B": "休息（rest 的 -ing 形式）",
+            "C": "跑（run 的 -ing 形式）",
+            "D": "唱歌（sing 的 -ing 形式）"
           }
         },
         {
@@ -4125,6 +4317,13 @@ window.JINAN_PAPERS.push({
               "until prep. 直到",
               "ask sb. to do sth. 让某人做某事"
             ]
+          },
+          "stemZh": "第 52 空：……但直到上周之前，______叫他上场。",
+          "optionsZh": {
+            "A": "某人；有人",
+            "B": "任何人",
+            "C": "没有人",
+            "D": "每个人"
           }
         },
         {
@@ -4160,6 +4359,13 @@ window.JINAN_PAPERS.push({
               "get hurt 受伤",
               "coach n. 教练"
             ]
+          },
+          "stemZh": "第 53 空：他对 Luke 会受伤这件事感到______。",
+          "optionsZh": {
+            "A": "害怕的；担心的",
+            "B": "高兴的",
+            "C": "惊讶的",
+            "D": "兴奋的"
           }
         },
         {
@@ -4195,6 +4401,13 @@ window.JINAN_PAPERS.push({
               "glasses n. 眼镜",
               "see v. 看见"
             ]
+          },
+          "stemZh": "第 54 空：这是因为对 Luke 来说，______东西有些困难——即使戴着眼镜也是如此。",
+          "optionsZh": {
+            "A": "讲述；分辨",
+            "B": "看见",
+            "C": "听见",
+            "D": "感觉"
           }
         },
         {
@@ -4230,6 +4443,13 @@ window.JINAN_PAPERS.push({
               "try one's best 尽力",
               "hoop n. 篮筐"
             ]
+          },
+          "stemZh": "第 55 空：______他尽力去看篮筐……，要做好这件事对他来说并不容易。",
+          "optionsZh": {
+            "A": "如果",
+            "B": "因为；当……时；正如",
+            "C": "因为",
+            "D": "虽然；尽管"
           }
         },
         {
@@ -4265,6 +4485,13 @@ window.JINAN_PAPERS.push({
               "corner n. 角；角落",
               "glasses n. 眼镜"
             ]
+          },
+          "stemZh": "第 56 空：……通过把视线集中在他的______的右边角……",
+          "optionsZh": {
+            "A": "鞋（shoe 的复数）",
+            "B": "眼镜",
+            "C": "手套（glove 的复数）",
+            "D": "围巾（scarf 的复数）"
           }
         },
         {
@@ -4300,6 +4527,13 @@ window.JINAN_PAPERS.push({
               "final adj. 最后的",
               "Senior Night 毕业班之夜"
             ]
+          },
+          "stemZh": "第 57 空：……Luke 的教练在比赛的最后一分钟______叫他上场了。",
+          "optionsZh": {
+            "A": "终于；最后",
+            "B": "简单地；仅仅",
+            "C": "完全地",
+            "D": "自然地"
           }
         },
         {
@@ -4335,6 +4569,13 @@ window.JINAN_PAPERS.push({
               "warm welcome 热烈欢迎",
               "crowd n. 人群"
             ]
+          },
+          "stemZh": "第 58 空：______早已起立，给予他热烈的欢迎，Luke 站到了自己的位置上……",
+          "optionsZh": {
+            "A": "裁判（judge 的复数）",
+            "B": "歌手（singer 的复数）",
+            "C": "教练（coach 的复数）",
+            "D": "观众；观看者（watcher 的复数）"
           }
         },
         {
@@ -4370,6 +4611,13 @@ window.JINAN_PAPERS.push({
               "get into position 就位",
               "put away 收起"
             ]
+          },
+          "stemZh": "第 59 空：……Luke 被人群______着，站到了自己的位置上。",
+          "optionsZh": {
+            "A": "收起；把……放好（put away 的过去分词）",
+            "B": "寻找；搜寻（search for 的过去分词）",
+            "C": "使振奋；为……加油鼓劲（cheer up 的过去分词）",
+            "D": "赠送；泄露（give away 的过去分词）"
           }
         },
         {
@@ -4405,6 +4653,13 @@ window.JINAN_PAPERS.push({
               "be for 赞成；支持",
               "head coach 主教练"
             ]
+          },
+          "stemZh": "第 60 空：如果有给他的机会，我会______好好利用它。",
+          "optionsZh": {
+            "A": "拒绝",
+            "B": "避免",
+            "C": "后悔",
+            "D": "想要"
           }
         },
         {
@@ -4440,6 +4695,13 @@ window.JINAN_PAPERS.push({
               "pass v. 传（球）",
               "once conj. 一……就……"
             ]
+          },
+          "stemZh": "第 61 空：比赛一恢复，Luke 的一名______就把球传给了他。",
+          "optionsZh": {
+            "A": "同学（classmate 的复数）",
+            "B": "朋友（friend 的复数）",
+            "C": "队友（teammate 的复数）",
+            "D": "亲戚（relative 的复数）"
           }
         },
         {
@@ -4475,6 +4737,13 @@ window.JINAN_PAPERS.push({
               "practice doing 练习做某事",
               "shoot hoops 投篮"
             ]
+          },
+          "stemZh": "第 62 空：虽然他一直在练习投篮，______他上三年级……",
+          "optionsZh": {
+            "A": "当……时；然而",
+            "B": "自从",
+            "C": "直到",
+            "D": "在……之前"
           }
         },
         {
@@ -4510,6 +4779,13 @@ window.JINAN_PAPERS.push({
               "the first time 第一次",
               "team n. 队"
             ]
+          },
+          "stemZh": "第 63 空：……这是他第一次______他的高中篮球队出手投篮。",
+          "optionsZh": {
+            "A": "在……上",
+            "B": "在（某地或某时）",
+            "C": "为；代表",
+            "D": "从；来自"
           }
         },
         {
@@ -4545,6 +4821,13 @@ window.JINAN_PAPERS.push({
               "net n. 网",
               "rim n. 篮筐边缘"
             ]
+          },
+          "stemZh": "第 64 空：在观众们的等待中，Luke ______了球。",
+          "optionsZh": {
+            "A": "得到（get 的过去式）",
+            "B": "投（篮）；射（shoot 的过去式）",
+            "C": "踢（kick 的过去式）",
+            "D": "掉落；扔下（drop 的过去式）"
           }
         },
         {
@@ -4580,6 +4863,13 @@ window.JINAN_PAPERS.push({
               "jump v. 跳",
               "the whole crowd 全场观众"
             ]
+          },
+          "stemZh": "第 65 空：“全场的人都在______。他们都疯狂了。”",
+          "optionsZh": {
+            "A": "躲藏（hide 的 -ing 形式）",
+            "B": "离开（leave 的 -ing 形式）",
+            "C": "跳跃（jump 的 -ing 形式）",
+            "D": "练习（practice 的 -ing 形式）"
           }
         }
       ],
@@ -5392,12 +5682,368 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "假定你是九年级学生李华，你的初中三年校园生活即将结束。校英语报现面向全体毕业生开设“毕业心语”专栏，请你用英语写一篇短文投稿，内容包括：1. 简述初中校园生活对你学习与成长的意义；2. 描述一件令你印象深刻的校园往事，并谈谈你的感受；3. 提出一至两条面向学弟学妹关于学习与生活的建议。\n注意：词数 100 词左右；不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "My three-year junior high school life is coming to an end. It has meant so much to me—not only has it enriched my knowledge, but it has also taught me how to stay brave, independent, and thankful.\n\n    One unforgettable memory was the 800-metre race at our sports meeting in Grade 8. Halfway through, I felt exhausted and wanted to give up. Hearing my classmates shouting my name and cheering beside the track, I found fresh strength and crossed the finish line. At that moment, I truly felt the warmth of teamwork and friendship.\n\n    To our younger schoolmates: make good use of every day, listen carefully in class, and never be afraid of asking for help. Also, keep exercising and enjoy the precious time with your teachers and friends!",
+      "modelEssay": "    My junior high school life is coming to an end. These three years have meant a lot to me. I have not only gained knowledge but also grown more confident.\n    One thing I will never forget is the singing competition in Grade 8. At first, our class often sang out of tune. However, we practiced together after school every day and finally won first prize. I felt so proud. At that moment, I truly understood the power of teamwork.\n    Here is some advice for younger students. Never be afraid to ask questions in class. Also, take exercise every day and enjoy your school life!",
+      "writingGuide": {
+        "task": {
+          "genre": "短文投稿（校英语报“毕业心语”专栏）· 议论 + 记叙：谈意义（议）→ 讲一件往事并谈感受（叙）→ 给学弟学妹提建议（议）",
+          "audience": "校英语报的读者，特别是学弟学妹——所以最后一部分要直接对他们说话，建议要实在、可做到",
+          "person": "以第一人称为主（I / our class）讲自己的三年和往事；最后一段对学弟学妹提建议，用祈使句（Never be afraid … / take exercise …）",
+          "tense": "三段三种时态：第 1 段谈意义用现在进行时（is coming to an end）和现在完成时（have meant / have gained / grown），因为三年的影响一直延续到现在；第 2 段讲往事用一般过去时（sang, practiced, won, felt, understood）；第 3 段提建议用祈使句",
+          "wordLimit": "100 词左右，“左右”按 90–110 词把握；题目没有给出标题和开头，全文都计入：本文 104 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "要点 1：初中校园生活对“学习”与“成长”的意义",
+              "quote": [
+                "My junior high school life is coming to an end.",
+                "These three years have meant a lot to me.",
+                "I have not only gained knowledge but also grown more confident."
+              ]
+            },
+            {
+              "point": "要点 2（往事）：一件印象深刻的校园往事——困难、努力、结果",
+              "quote": [
+                "One thing I will never forget is the singing competition in Grade 8.",
+                "At first, our class often sang out of tune.",
+                "However, we practiced together after school every day and finally won first prize."
+              ]
+            },
+            {
+              "point": "要点 2（感受）：心情 + 由这件事得到的认识",
+              "quote": [
+                "I felt so proud.",
+                "At that moment, I truly understood the power of teamwork."
+              ]
+            },
+            {
+              "point": "要点 3 · 建议①（关于学习）",
+              "quote": [
+                "Here is some advice for younger students.",
+                "Never be afraid to ask questions in class."
+              ]
+            },
+            {
+              "point": "要点 3 · 建议②（关于生活）",
+              "quote": "Also, take exercise every day and enjoy your school life!"
+            }
+          ],
+          "notes": [
+            "要点 1 的“意义”要同时照顾“学习”和“成长”：gained knowledge 对应学习，grown more confident 对应成长；只写其中一个方面，要点就不完整。",
+            "要点 2 是“一件事 + 感受”：事情要有起因、经过、结果（本文：起初唱跑调 → 每天一起练 → 得一等奖），感受要单独写出来（I felt so proud. / I truly understood …），不能只叙事不抒情。",
+            "要点 3 的对象是“学弟学妹”，内容要“关于学习与生活”：本文一条学习（课堂上大胆提问），一条生活（每天锻炼、享受校园生活），两个方面都照顾到。",
+            "三段时态各不相同（现在完成时 / 一般过去时 / 祈使句），动笔前先想清楚，写完逐段检查一遍。",
+            "不得出现真实的人名、校名：比赛只写 the singing competition，集体写 our class，老师、同学都不写名字。",
+            "100 词要装下三个要点，往事部分最容易写长：只保留“困难—努力—结果”三步，每步一句，留出词数写感受和建议。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 点题 + 意义（3 句，约 30 词）",
+            "content": "即将毕业 → 这三年意义重大 → not only … but also … 说出学习和成长两方面的收获。",
+            "purpose": "第一句交代“毕业”的情境，紧接着直接回答要点 1，开门见山。"
+          },
+          {
+            "part": "第 2 段 · 一件往事 + 感受（5 句，约 50 词）",
+            "content": "点出事件（八年级歌唱比赛）→ 困难（唱跑调）→ 努力（每天放学后一起练）→ 结果（一等奖）→ 感受（自豪 + 懂得团队合作的力量）。",
+            "purpose": "往事有起伏才“印象深刻”；感受从故事中自然得出，前后呼应。"
+          },
+          {
+            "part": "第 3 段 · 给学弟学妹的建议（3 句，约 25 词）",
+            "content": "总起句 → 学习建议 → 生活建议（带一句祝愿）。",
+            "purpose": "完成要点 3，一条学习、一条生活，不重不漏；以感叹句收尾，语气温暖。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句点出“毕业”的情境",
+            "detail": "题目的背景是“初中三年校园生活即将结束”，第一句就把它说出来：My junior high school life is coming to an end.——come to an end 意为“结束”，用现在进行时 is coming 表示“即将、快要”。这一句只有 10 个词，却同时完成了“点题”和“引出下文”两件事。",
+            "write": "My junior high school life is coming to an end.",
+            "why": "开门见山，紧扣“毕业心语”专栏的主题，读者一读就知道文章的写作背景。"
+          },
+          {
+            "title": "用现在完成时谈意义，not only … but also … 一句说出“学习”和“成长”",
+            "detail": "“对我意义重大”是 mean a lot to sb.；三年的影响一直延续到现在，所以用现在完成时 have meant。接着把意义说具体：学习方面 gained knowledge（收获了知识），成长方面 grown more confident（变得更自信）。用 not only … but also … 把两方面并列，正好对上题目“学习与成长”两个关键词。注意 have 后面两个动词都要用过去分词：gained、grown（grow—grew—grown）。",
+            "write": [
+              "These three years have meant a lot to me.",
+              "I have not only gained knowledge but also grown more confident."
+            ],
+            "why": "要点 1 的两个方面一句落实；现在完成时 + not only … but also … 是九年级的重点语言项目，用得自然不生硬。"
+          },
+          {
+            "title": "第二段用定语从句引出往事，先交代“什么事、什么时候”",
+            "detail": "用 One thing I will never forget is …（我永远不会忘记的一件事是……）开头——I will never forget 是省略了关系代词 that 的定语从句，修饰 One thing，比 I remember a thing. 有力得多，也直接回应了题目的“印象深刻”。事件选“八年级的歌唱比赛”，时间 in Grade 8 交代清楚（Grade 8 首字母大写）。",
+            "write": "One thing I will never forget is the singing competition in Grade 8.",
+            "why": "主题句一出，读者就知道这一段讲什么；定语从句是本段的语言亮点。"
+          },
+          {
+            "title": "写出“困难 → 努力 → 结果”，故事才有起伏",
+            "detail": "印象深刻的事一定有转折。先写困难：At first, our class often sang out of tune.（起初我们班唱歌经常跑调，out of tune 意为“跑调”）。再用 However 转折，一句写完努力和结果：we practiced together after school every day and finally won first prize.——together 为后面的“团队合作”埋下伏笔；win first prize 意为“获得一等奖”。整段用一般过去时：sang（sing 的过去式）、practiced、won（win 的过去式）。",
+            "write": [
+              "At first, our class often sang out of tune.",
+              "However, we practiced together after school every day and finally won first prize."
+            ],
+            "why": "At first → However → finally 三个衔接词把故事讲得有起有伏，两句就完成叙事，不拖沓。"
+          },
+          {
+            "title": "写感受：先写心情，再写懂得的道理",
+            "detail": "要点 2 还要求“谈谈你的感受”。先用一个短句写心情：I felt so proud.——短句有力，so 加强语气。再写由这件事得到的认识：At that moment, I truly understood the power of teamwork.——At that moment 指得奖的那一刻；the power of teamwork（团队合作的力量）与上文的 practiced together 呼应，感受是从故事里自然“长”出来的，不是贴标签。",
+            "write": [
+              "I felt so proud.",
+              "At that moment, I truly understood the power of teamwork."
+            ],
+            "why": "心情 + 认识两层，感受写得具体；与故事情节严丝合缝，要点 2 完整拿下。"
+          },
+          {
+            "title": "给学弟学妹提建议：一条关于学习，一条关于生活",
+            "detail": "先用 Here is some advice for younger students. 总起——advice 是不可数名词，所以用 is 和 some，不能写 an advice / advices；younger students 就是“学弟学妹”。学习建议：Never be afraid to ask questions in class.（be afraid to do sth. 害怕做某事；Never 开头的否定祈使句，语气恳切）。生活建议：Also, take exercise every day and enjoy your school life!——锻炼身体 + 享受校园生活，用感叹号收尾，带着学长的祝福。",
+            "write": [
+              "Here is some advice for younger students.",
+              "Never be afraid to ask questions in class.",
+              "Also, take exercise every day and enjoy your school life!"
+            ],
+            "why": "题目要求“一至两条、关于学习与生活”，本文两条正好各对应一个方面；祈使句直接对学弟学妹说话，符合投稿的交际目的。"
+          },
+          {
+            "title": "交卷前全文自查",
+            "detail": "逐项检查：① 三个要点——意义（学习 + 成长）、往事 + 感受、学习和生活两条建议，是否都有对应句子；② 时态——第 1 段现在完成时（have meant / have gained / grown），第 2 段一般过去时（sang / practiced / won / felt / understood），第 3 段祈使句；③ 词数——全文 104 词，在 90–110 词之间；④ 拼写——knowledge、confident、competition、practiced、teamwork、exercise；⑤ 没有出现真实人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，最后一步把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇运用准确，有一定的丰富性；上下文连贯；完全达到写作目的。下面逐条对照，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点都能指出对应句子：意义（第 1 段，not only gained knowledge 对应学习，but also grown more confident 对应成长）；往事与感受（第 2 段：歌唱比赛的困难、努力、结果，加上 I felt so proud. 和 I truly understood the power of teamwork.）；建议（第 3 段：一条学习、一条生活）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。时态运用准确：现在进行时表将来（is coming to an end）、现在完成时（have meant / have gained / grown）、一般过去时、祈使句。结构有亮点：not only … but also …、省略 that 的定语从句（One thing I will never forget is …）、否定祈使句（Never be afraid to …）。词块地道：come to an end、mean a lot to、sing out of tune、win first prize、the power of teamwork、take exercise。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式，一段一个要点。段首都有主题句（… is coming to an end. / One thing I will never forget is … / Here is some advice …）；叙事用 At first → However → finally → At that moment 推进，建议用 Also 衔接，层次清楚。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "符合校报投稿的特点：回顾真诚，感受具体，对学弟学妹说话亲切（Never be afraid … / enjoy your school life!），积极向上的毕业心声。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 104 词，符合“100 词左右”；没有出现真实的人名、校名（只写 our class、the singing competition、younger students）。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My junior high school life will end soon, it means a lot to me.",
+            "right": "My junior high school life is coming to an end. These three years have meant a lot to me.",
+            "why": "两个完整的句子不能只用逗号连接；三年的影响延续到现在，用现在完成时 have meant 更准确。"
+          },
+          {
+            "wrong": "I have not only learned knowledge but also grew up.",
+            "right": "I have not only gained knowledge but also grown more confident.",
+            "why": "have 后面并列的两个动词都要用过去分词（grow—grew—grown）；“学到知识”说 gain knowledge 或 learn a lot，learn knowledge 不地道。"
+          },
+          {
+            "wrong": "At first, our class often sing out of tune. However, we practice together and win first prize.",
+            "right": "At first, our class often sang out of tune. However, we practiced together after school every day and finally won first prize.",
+            "why": "讲往事要用一般过去时：sing → sang，practice → practiced，win → won。"
+          },
+          {
+            "wrong": "However, we practiced together and finally won first prize.（就此结束这一段）",
+            "right": "… finally won first prize. I felt so proud. At that moment, I truly understood the power of teamwork.",
+            "why": "要点 2 包括“谈谈你的感受”，只叙事不谈感受等于漏写半个要点。"
+          },
+          {
+            "wrong": "Here are some advices for younger students.",
+            "right": "Here is some advice for younger students.",
+            "why": "advice 是不可数名词，没有复数形式，谓语用单数 is；“一条建议”是 a piece of advice。"
+          },
+          {
+            "wrong": "Never be afraid of ask questions in class.",
+            "right": "Never be afraid to ask questions in class. / Never be afraid of asking questions in class.",
+            "why": "be afraid to do sth. 或 be afraid of doing sth.；of 是介词，后面不能直接接动词原形。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "junior high school",
+            "pos": "phr.",
+            "zh": "初中",
+            "note": "senior high school 高中",
+            "inEssay": "My junior high school life",
+            "inEssayZh": "我的初中生活"
+          },
+          {
+            "w": "come to an end",
+            "pos": "phr.",
+            "zh": "结束；告终",
+            "inEssay": "is coming to an end",
+            "inEssayZh": "即将结束"
+          },
+          {
+            "w": "mean a lot to sb.",
+            "pos": "phr.",
+            "zh": "对某人意义重大",
+            "note": "mean—meant—meant",
+            "inEssay": "These three years have meant a lot to me.",
+            "inEssayZh": "这三年对我来说意义重大。"
+          },
+          {
+            "w": "not only … but also …",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "I have not only gained knowledge but also grown more confident.",
+            "inEssayZh": "我不仅收获了知识，还变得更加自信了。"
+          },
+          {
+            "w": "gain knowledge",
+            "pos": "phr.",
+            "zh": "获得知识；收获知识",
+            "inEssay": "gained knowledge",
+            "inEssayZh": "收获了知识"
+          },
+          {
+            "w": "confident",
+            "pos": "adj.",
+            "zh": "自信的",
+            "note": "confidence n. 信心",
+            "inEssay": "grown more confident",
+            "inEssayZh": "变得更加自信"
+          },
+          {
+            "w": "competition",
+            "pos": "n.",
+            "zh": "比赛；竞赛",
+            "note": "compete v. 竞争；比赛",
+            "inEssay": "the singing competition in Grade 8",
+            "inEssayZh": "八年级时的歌唱比赛"
+          },
+          {
+            "w": "at first",
+            "pos": "phr.",
+            "zh": "起初；起先",
+            "inEssay": "At first, our class often sang out of tune.",
+            "inEssayZh": "起初，我们班唱歌经常跑调。"
+          },
+          {
+            "w": "out of tune",
+            "pos": "phr.",
+            "zh": "跑调；走调",
+            "note": "sing out of tune 唱跑调",
+            "inEssay": "sang out of tune",
+            "inEssayZh": "唱跑调"
+          },
+          {
+            "w": "practice",
+            "pos": "v.",
+            "zh": "练习",
+            "note": "practice doing sth. 练习做某事",
+            "inEssay": "we practiced together after school every day",
+            "inEssayZh": "我们每天放学后都一起练习"
+          },
+          {
+            "w": "win first prize",
+            "pos": "phr.",
+            "zh": "获得一等奖",
+            "note": "win—won—won；second prize 二等奖",
+            "inEssay": "finally won first prize",
+            "inEssayZh": "最终获得了一等奖"
+          },
+          {
+            "w": "proud",
+            "pos": "adj.",
+            "zh": "自豪的；骄傲的",
+            "note": "be proud of 为……感到自豪",
+            "inEssay": "I felt so proud.",
+            "inEssayZh": "我感到无比自豪。"
+          },
+          {
+            "w": "at that moment",
+            "pos": "phr.",
+            "zh": "在那一刻",
+            "inEssay": "At that moment, I truly understood",
+            "inEssayZh": "就在那一刻，我真正懂得了"
+          },
+          {
+            "w": "the power of teamwork",
+            "pos": "phr.",
+            "zh": "团队合作的力量",
+            "note": "teamwork n. 团队合作",
+            "inEssay": "the power of teamwork",
+            "inEssayZh": "团队合作的力量"
+          },
+          {
+            "w": "advice",
+            "pos": "n.",
+            "zh": "建议（不可数）",
+            "note": "a piece of advice 一条建议；advise v. 建议",
+            "inEssay": "Here is some advice for younger students.",
+            "inEssayZh": "给学弟学妹们提一些建议。"
+          },
+          {
+            "w": "be afraid to do sth.",
+            "pos": "phr.",
+            "zh": "害怕做某事",
+            "note": "= be afraid of doing sth.",
+            "inEssay": "Never be afraid to ask questions in class.",
+            "inEssayZh": "永远不要害怕在课堂上提问。"
+          },
+          {
+            "w": "take exercise",
+            "pos": "phr.",
+            "zh": "锻炼身体",
+            "note": "= do exercise / exercise",
+            "inEssay": "take exercise every day",
+            "inEssayZh": "每天锻炼身体"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "My junior high school life is coming to an end.",
+            "zh": "我的初中生活即将结束。",
+            "pattern": "… is coming to an end.（现在进行时表示即将发生）",
+            "note": "写毕业、假期结束、活动结束的万能开头。迁移：The summer holiday is coming to an end."
+          },
+          {
+            "en": "I have not only gained knowledge but also grown more confident.",
+            "zh": "我不仅收获了知识，还变得更加自信了。",
+            "pattern": "I have not only done A but also done B.",
+            "note": "一句说出两方面的收获，适合“意义 / 收获”类要点。迁移：I have not only made many friends but also learned to help others."
+          },
+          {
+            "en": "One thing I will never forget is the singing competition in Grade 8.",
+            "zh": "有一件事我永远不会忘记，那就是八年级时的歌唱比赛。",
+            "pattern": "One thing I will never forget is …（省略 that 的定语从句）",
+            "note": "记叙往事的开头句，直接点出“印象深刻”。迁移：One thing I will never forget is my first trip to Beijing."
+          },
+          {
+            "en": "At that moment, I truly understood the power of teamwork.",
+            "zh": "就在那一刻，我真正懂得了团队合作的力量。",
+            "pattern": "At that moment, I truly understood …",
+            "note": "叙事后点出感悟的过渡句。迁移：At that moment, I truly understood the meaning of friendship."
+          },
+          {
+            "en": "Never be afraid to ask questions in class.",
+            "zh": "永远不要害怕在课堂上提问。",
+            "pattern": "Never be afraid to do …（否定祈使句）",
+            "note": "提建议、鼓励别人时语气恳切。迁移：Never be afraid to make mistakes when you speak English."
+          }
+        ],
+        "officialNote": "原卷参考范文全文 129 词，超出“100 词左右”的要求（按 90–110 词把握）。本范文同样按“意义 → 往事与感受 → 建议”三段展开，往事写的是八年级的班级歌唱比赛，只保留“困难—努力—结果”三步，全文 104 词。",
+        "wordCount": "全文 104 词"
+      },
       "translation": [
         {
           "para": 1,
-          "en": "My three-year junior high school life is coming to an end.",
-          "zh": "我三年的初中生活即将结束。",
+          "en": "My junior high school life is coming to an end.",
+          "zh": "我的初中生活即将结束。",
           "words": [
             {
               "w": "junior high school",
@@ -5407,29 +6053,36 @@ window.JINAN_PAPERS.push({
             {
               "w": "come to an end",
               "pos": "phr.",
-              "zh": "结束"
+              "zh": "结束；告终"
             }
           ]
         },
         {
           "para": 1,
-          "en": "It has meant so much to me—not only has it enriched my knowledge, but it has also taught me how to stay brave, independent, and thankful.",
-          "zh": "它对我来说意义重大——它不仅丰富了我的知识，还教会了我如何保持勇敢、独立和感恩。",
+          "en": "These three years have meant a lot to me.",
+          "zh": "这三年对我来说意义重大。",
           "words": [
             {
-              "w": "mean so much to sb",
+              "w": "mean a lot to sb.",
               "pos": "phr.",
-              "zh": "对某人意义重大（mean-meant-meant）"
+              "zh": "对某人意义重大"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I have not only gained knowledge but also grown more confident.",
+          "zh": "我不仅收获了知识，还变得更加自信了。",
+          "words": [
+            {
+              "w": "not only … but also …",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
             },
             {
-              "w": "not only ... but also ...",
-              "pos": "phr.",
-              "zh": "不仅……而且……（not only 置于句首时部分倒装）"
-            },
-            {
-              "w": "enrich",
+              "w": "gain",
               "pos": "v.",
-              "zh": "丰富；使充实"
+              "zh": "获得；收获"
             },
             {
               "w": "knowledge",
@@ -5437,102 +6090,89 @@ window.JINAN_PAPERS.push({
               "zh": "知识"
             },
             {
-              "w": "independent",
+              "w": "confident",
               "pos": "adj.",
-              "zh": "独立的"
-            },
-            {
-              "w": "thankful",
-              "pos": "adj.",
-              "zh": "感恩的；感激的"
+              "zh": "自信的"
             }
           ]
         },
         {
           "para": 2,
-          "en": "One unforgettable memory was the 800-metre race at our sports meeting in Grade 8.",
-          "zh": "一段难忘的回忆是八年级运动会上的 800 米赛跑。",
+          "en": "One thing I will never forget is the singing competition in Grade 8.",
+          "zh": "有一件事我永远不会忘记，那就是八年级时的歌唱比赛。",
           "words": [
             {
-              "w": "unforgettable",
-              "pos": "adj.",
-              "zh": "难忘的"
-            },
-            {
-              "w": "memory",
-              "pos": "n.",
-              "zh": "记忆；回忆"
-            },
-            {
-              "w": "race",
-              "pos": "n.",
-              "zh": "赛跑；比赛"
-            },
-            {
-              "w": "sports meeting",
-              "pos": "phr.",
-              "zh": "运动会"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Halfway through, I felt exhausted and wanted to give up.",
-          "zh": "跑到一半时，我感到筋疲力尽，想要放弃。",
-          "words": [
-            {
-              "w": "halfway through",
-              "pos": "phr.",
-              "zh": "进行到一半时"
-            },
-            {
-              "w": "exhausted",
-              "pos": "adj.",
-              "zh": "筋疲力尽的"
-            },
-            {
-              "w": "give up",
-              "pos": "phr.",
-              "zh": "放弃"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Hearing my classmates shouting my name and cheering beside the track, I found fresh strength and crossed the finish line.",
-          "zh": "听到同学们在跑道边喊着我的名字为我加油，我又有了新的力量，冲过了终点线。",
-          "words": [
-            {
-              "w": "hear sb doing",
-              "pos": "phr.",
-              "zh": "听到某人正在做某事"
-            },
-            {
-              "w": "cheer",
+              "w": "forget",
               "pos": "v.",
-              "zh": "欢呼；加油"
+              "zh": "忘记"
             },
             {
-              "w": "track",
+              "w": "competition",
               "pos": "n.",
-              "zh": "跑道"
-            },
-            {
-              "w": "strength",
-              "pos": "n.",
-              "zh": "力量；体力"
-            },
-            {
-              "w": "finish line",
-              "pos": "phr.",
-              "zh": "终点线"
+              "zh": "比赛；竞赛"
             }
           ]
         },
         {
           "para": 2,
-          "en": "At that moment, I truly felt the warmth of teamwork and friendship.",
-          "zh": "那一刻，我真切地感受到了团队合作与友谊的温暖。",
+          "en": "At first, our class often sang out of tune.",
+          "zh": "起初，我们班唱歌经常跑调。",
+          "words": [
+            {
+              "w": "at first",
+              "pos": "phr.",
+              "zh": "起初；起先"
+            },
+            {
+              "w": "out of tune",
+              "pos": "phr.",
+              "zh": "跑调；走调"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "However, we practiced together after school every day and finally won first prize.",
+          "zh": "然而，我们每天放学后都一起练习，最终获得了一等奖。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而；但是"
+            },
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
+            },
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "最终；终于"
+            },
+            {
+              "w": "win first prize",
+              "pos": "phr.",
+              "zh": "获得一等奖"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I felt so proud.",
+          "zh": "我感到无比自豪。",
+          "words": [
+            {
+              "w": "proud",
+              "pos": "adj.",
+              "zh": "自豪的；骄傲的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At that moment, I truly understood the power of teamwork.",
+          "zh": "就在那一刻，我真正懂得了团队合作的力量。",
           "words": [
             {
               "w": "at that moment",
@@ -5542,66 +6182,58 @@ window.JINAN_PAPERS.push({
             {
               "w": "truly",
               "pos": "adv.",
-              "zh": "真正地；真切地"
+              "zh": "真正地"
             },
             {
-              "w": "warmth",
+              "w": "power",
               "pos": "n.",
-              "zh": "温暖"
+              "zh": "力量"
             },
             {
               "w": "teamwork",
               "pos": "n.",
               "zh": "团队合作"
-            },
-            {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
             }
           ]
         },
         {
           "para": 3,
-          "en": "To our younger schoolmates: make good use of every day, listen carefully in class, and never be afraid of asking for help.",
-          "zh": "致学弟学妹们：要好好利用每一天，上课认真听讲，永远不要害怕向别人求助。",
+          "en": "Here is some advice for younger students.",
+          "zh": "给学弟学妹们提一些建议。",
           "words": [
             {
-              "w": "schoolmate",
+              "w": "advice",
               "pos": "n.",
-              "zh": "同学；校友"
-            },
+              "zh": "建议（不可数）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Never be afraid to ask questions in class.",
+          "zh": "永远不要害怕在课堂上提问。",
+          "words": [
             {
-              "w": "make good use of",
-              "pos": "phr.",
-              "zh": "好好利用"
-            },
-            {
-              "w": "be afraid of doing",
+              "w": "be afraid to do sth.",
               "pos": "phr.",
               "zh": "害怕做某事"
-            },
-            {
-              "w": "ask for help",
-              "pos": "phr.",
-              "zh": "求助"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Also, keep exercising and enjoy the precious time with your teachers and friends!",
-          "zh": "此外，要坚持锻炼，享受与老师和朋友们在一起的宝贵时光！",
+          "en": "Also, take exercise every day and enjoy your school life!",
+          "zh": "另外，每天都要锻炼身体，好好享受你们的校园生活！",
           "words": [
             {
-              "w": "keep doing",
+              "w": "take exercise",
               "pos": "phr.",
-              "zh": "坚持做某事"
+              "zh": "锻炼身体"
             },
             {
-              "w": "precious",
-              "pos": "adj.",
-              "zh": "宝贵的；珍贵的"
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "享受；喜爱"
             }
           ]
         }
@@ -5610,37 +6242,37 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "假定你是九年级学生李华，你的初中三年校园生活即将结束。校英语报现面向全体毕业生开设“毕业心语”专栏，请你用英语写一篇短文投稿，内容包括：1. 简述初中校园生活对你学习与成长的意义；2. 描述一件令你印象深刻的校园往事，并谈谈你的感受；3. 提出一至两条面向学弟学妹关于学习与生活的建议。\n注意：词数 100 词左右；不得出现真实的人名、校名等相关信息。",
-          "answer": "My three-year junior high school life is coming to an end. It has meant so much to me—not only has it enriched my knowledge, but it has also taught me how to stay brave, independent, and thankful.\n\n    One unforgettable memory was the 800-metre race at our sports meeting in Grade 8. Halfway through, I felt exhausted and wanted to give up. Hearing my classmates shouting my name and cheering beside the track, I found fresh strength and crossed the finish line. At that moment, I truly felt the warmth of teamwork and friendship.\n\n    To our younger schoolmates: make good use of every day, listen carefully in class, and never be afraid of asking for help. Also, keep exercising and enjoy the precious time with your teachers and friends!",
+          "answer": "    My junior high school life is coming to an end. These three years have meant a lot to me. I have not only gained knowledge but also grown more confident.\n    One thing I will never forget is the singing competition in Grade 8. At first, our class often sang out of tune. However, we practiced together after school every day and finally won first prize. I felt so proud. At that moment, I truly understood the power of teamwork.\n    Here is some advice for younger students. Never be afraid to ask questions in class. Also, take exercise every day and enjoy your school life!",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达“毕业心语”· 审题、结构与范文亮点",
+        "title": "书面表达“毕业心语”校报投稿 · 满分写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 简述初中校园生活对学习与成长的意义；② 描述一件印象深刻的校园往事，并谈感受；③ 给学弟学妹提一至两条学习与生活方面的建议。文体是校报投稿短文，以第一人称为主，第三部分面向读者，可用祈使句或 you。",
-          "三段式结构：第一段点题 + 意义（My three-year junior high school life is coming to an end. It has meant so much to me ...）→ 第二段往事 + 感受（时间场合 → 遇到困难 → 转折 → 结果 → At that moment, I truly felt ...）→ 第三段建议（To our younger schoolmates: make good use of ..., never be afraid of ...）。",
-          "时态要分清：谈意义用现在完成时（has meant / has enriched / has taught），讲往事用一般过去时（felt / wanted / found / crossed），提建议用祈使句。",
-          "范文亮点句型：not only has it enriched my knowledge, but it has also taught me ...（not only 置于句首，前半句部分倒装）；Halfway through, I felt exhausted and wanted to give up.；Hearing my classmates shouting my name ..., I found fresh strength ...（现在分词短语作状语）；At that moment, I truly felt the warmth of teamwork and friendship.",
-          "其他可写的往事素材：一次考试失利后的坚持、老师的一次鼓励、班级合唱比赛、志愿服务活动；感受词块：feel proud / moved / thankful，learn the importance of ...，realize that ..."
+          "审题三要点，缺一不可：① 简述初中校园生活对“学习”和“成长”的意义（两方面都要写到）；② 描述一件印象深刻的校园往事，并谈感受；③ 给学弟学妹提一至两条关于学习与生活的建议。",
+          "三段式结构：第 1 段点题 + 意义（My junior high school life is coming to an end. These three years have meant a lot to me. I have not only gained knowledge but also grown more confident.）→ 第 2 段往事 + 感受（困难 → 努力 → 结果 → I felt so proud. / I truly understood …）→ 第 3 段建议（Here is some advice for younger students. Never be afraid to … Also, …）。",
+          "时态要分清：谈意义用现在完成时（have meant / have gained / grown），讲往事用一般过去时（sang / practiced / won / felt / understood），提建议用祈使句。",
+          "往事只写三步：起初的困难（At first, …）→ 怎样努力（However, we …）→ 结果（finally won first prize）；感受要单独写出来，并和故事呼应（practiced together → the power of teamwork）。",
+          "高分句型：not only … but also …；One thing I will never forget is …；At that moment, I truly understood …；Never be afraid to …"
         ],
         "vocabulary": [
           "come to an end 结束",
-          "mean a lot to sb 对某人意义重大",
-          "enrich 丰富",
-          "independent 独立的",
-          "thankful 感恩的",
-          "unforgettable 难忘的",
-          "sports meeting 运动会",
-          "exhausted 筋疲力尽的",
-          "give up 放弃",
-          "strength 力量",
-          "finish line 终点线",
+          "mean a lot to sb. 对某人意义重大",
+          "gain knowledge 获得知识",
+          "confident 自信的",
+          "competition 比赛",
+          "at first 起初",
+          "out of tune 跑调",
+          "practice 练习",
+          "win first prize 获得一等奖",
+          "proud 自豪的",
+          "at that moment 在那一刻",
           "teamwork 团队合作",
-          "make good use of 好好利用",
-          "be afraid of 害怕",
-          "precious 宝贵的"
+          "advice 建议（不可数）",
+          "be afraid to do sth. 害怕做某事",
+          "take exercise 锻炼身体"
         ],
-        "tips": "范文约 130 词，用于学习结构和句型；考场上要控制在 100 词左右，可以把第二段的往事压缩成三四句，第三段只写一两条建议。文中不要出现真实的人名、校名。"
+        "tips": "100 词要装下三个要点，往事部分最容易写长，每一步只写一句；建议一条学习、一条生活。全文以 90–110 词为宜（本范文 104 词），不出现真实的人名、校名。"
       }
     }
   ]

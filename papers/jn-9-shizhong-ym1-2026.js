@@ -70,7 +70,8 @@ window.JINAN_PAPERS.push({
               "carriage n. 车厢",
               "regular adj. 普通的；常规的"
             ]
-          }
+          },
+          "stemZh": "齐鲁 1 号停靠多少个车站？"
         },
         {
           "id": "22",
@@ -106,6 +107,13 @@ window.JINAN_PAPERS.push({
               "local adj. 当地的",
               "a taste of 品尝；体验"
             ]
+          },
+          "stemZh": "餐车有什么特色？",
+          "optionsZh": {
+            "A": "它有 666 个乘客座位。",
+            "B": "它被漆成了蓝紫色。",
+            "C": "它让人品尝到当地美食。",
+            "D": "它只在用餐时间开放。"
           }
         },
         {
@@ -142,6 +150,13 @@ window.JINAN_PAPERS.push({
               "scenic spot 景点",
               "discount n. 折扣"
             ]
+          },
+          "stemZh": "乘客在火车上可以体验什么？",
+          "optionsZh": {
+            "A": "观看最新的电影。",
+            "B": "一整天都舒舒服服地睡觉。",
+            "C": "打折购买东西。",
+            "D": "欣赏当地的文化和风景。"
           }
         },
         {
@@ -178,6 +193,13 @@ window.JINAN_PAPERS.push({
               "anti-slip adj. 防滑的",
               "entertainment n. 娱乐"
             ]
+          },
+          "stemZh": "“乘客心声”部分向我们表明了什么？",
+          "optionsZh": {
+            "A": "这列火车适合不同年龄段的人。",
+            "B": "老年人可以免费乘坐这列火车。",
+            "C": "孩子们不喜欢文化表演。",
+            "D": "年轻乘客更喜欢慢旅行。"
           }
         },
         {
@@ -214,6 +236,13 @@ window.JINAN_PAPERS.push({
               "detail n. 细节",
               "compare ... with ... 把……与……比较"
             ]
+          },
+          "stemZh": "作者是如何介绍齐鲁 1 号的？",
+          "optionsZh": {
+            "A": "通过解释建造它的原因。",
+            "B": "通过给出基本事实和细节。",
+            "C": "通过把它和普通列车作比较。",
+            "D": "通过讲述一位乘客的故事。"
           }
         }
       ],
@@ -723,7 +752,8 @@ window.JINAN_PAPERS.push({
               "say goodbye to 向……道别",
               "find it hard to do sth 觉得做某事很难"
             ]
-          }
+          },
+          "stemZh": "根据第 1 段，哪幅图最能体现作者的感受？"
         },
         {
           "id": "27",
@@ -759,6 +789,13 @@ window.JINAN_PAPERS.push({
               "fall out of 从……掉下来",
               "earn v. 赢得；（因……）得到"
             ]
+          },
+          "stemZh": "Owen 的伤疤是怎么来的？",
+          "optionsZh": {
+            "A": "他出了一次自行车事故。",
+            "B": "他从树上摔了下来。",
+            "C": "他遭遇了一场火灾。",
+            "D": "他生来就有。"
           }
         },
         {
@@ -795,6 +832,13 @@ window.JINAN_PAPERS.push({
               "blind adj. 失明的",
               "guide v. 引导；指导"
             ]
+          },
+          "stemZh": "从文中我们可以了解到关于作者的什么信息？",
+          "optionsZh": {
+            "A": "他在学校里总是感到孤独。",
+            "B": "他忘记了朋友们的名字。",
+            "C": "他真心期待自己的新生活。",
+            "D": "他在一所盲人学校上学。"
           }
         },
         {
@@ -830,6 +874,13 @@ window.JINAN_PAPERS.push({
               "for the first time 第一次",
               "so + 助动词/情态动词 + 主语 ……也一样"
             ]
+          },
+          "stemZh": "最后一段中画线词 they 指的是什么？",
+          "optionsZh": {
+            "A": "那些名字。",
+            "B": "我的朋友们。",
+            "C": "我的老师们。",
+            "D": "那些凸点。"
           }
         },
         {
@@ -866,6 +917,13 @@ window.JINAN_PAPERS.push({
               "laugh lines 笑纹",
               "mainly adv. 主要地"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "善意是可以被感受到的，而不只是被看见。",
+            "B": "朋友应该永远在一起。",
+            "C": "好的记忆力需要认真练习。",
+            "D": "毕业充满了泪水和欢笑。"
           }
         }
       ],
@@ -1479,6 +1537,13 @@ window.JINAN_PAPERS.push({
               "compete in 参加……比赛",
               "martial arts 武术"
             ]
+          },
+          "stemZh": "第 1 段的主要目的是什么？",
+          "optionsZh": {
+            "A": "列出机器人运动会的所有比赛项目。",
+            "B": "描述这些机器人的样子。",
+            "C": "介绍在中国举办的机器人运动会。",
+            "D": "预测机器人技术的未来。"
           }
         },
         {
@@ -1515,6 +1580,13 @@ window.JINAN_PAPERS.push({
               "data n. 数据",
               "improve v. 改进；提高"
             ]
+          },
+          "stemZh": "中国的“寓教于乐”策略带来了什么优势？",
+          "optionsZh": {
+            "A": "它让机器人变得更加智能。",
+            "B": "它更加专注于工厂机器人。",
+            "C": "它有助于收集有用的性能数据。",
+            "D": "它减少了对机器人零部件的需求。"
           }
         },
         {
@@ -1551,6 +1623,13 @@ window.JINAN_PAPERS.push({
               "control v. 控制",
               "reprogram v. 重新编程"
             ]
+          },
+          "stemZh": "这项新的国家标准为什么很重要？",
+          "optionsZh": {
+            "A": "它让所有机器人看起来都一样。",
+            "B": "它让不同的机器人可以共用软件。",
+            "C": "它阻止外国机器人进入中国。",
+            "D": "它增加了机器人的生产成本。"
           }
         },
         {
@@ -1587,6 +1666,13 @@ window.JINAN_PAPERS.push({
               "uncertain adj. 不确定的",
               "for now 目前；暂时"
             ]
+          },
+          "stemZh": "作者如何看待中国在机器人领域的未来？",
+          "optionsZh": {
+            "A": "前景光明的。",
+            "B": "停滞不前的。",
+            "C": "有教育意义的。",
+            "D": "不确定的。"
           }
         },
         {
@@ -1622,6 +1708,13 @@ window.JINAN_PAPERS.push({
               "science fiction 科幻小说",
               "section n. （报纸的）版面；栏目"
             ]
+          },
+          "stemZh": "我们可能会在报纸的哪个版块读到这篇文章？",
+          "optionsZh": {
+            "A": "娱乐。",
+            "B": "教育。",
+            "C": "科幻。",
+            "D": "科技。"
           }
         }
       ],
@@ -2330,7 +2423,8 @@ window.JINAN_PAPERS.push({
               "record v. 录制；记录",
               "by hand 用手；手工"
             ]
-          }
+          },
+          "stemZh": "这项研究的主要方法有哪些？①使用一种特殊装置（PUC）来录制和研究鸟鸣声。②人工统计不同地区鸟鸣声的数量。③研究眼睛较大的鸟类和在黑暗处筑巢的鸟类。④把鸟鸣的时间与光污染数据进行比较。"
         },
         {
           "id": "37",
@@ -2366,6 +2460,13 @@ window.JINAN_PAPERS.push({
               "activity n. 活动",
               "daily adj. 日常的"
             ]
+          },
+          "stemZh": "科学家可以用来自 Bird Weather 的数据做什么？",
+          "optionsZh": {
+            "A": "他们可以改变鸟类的睡眠习惯。",
+            "B": "他们可以确定鸟类会飞多远。",
+            "C": "他们可以了解鸟类的日常活动。",
+            "D": "他们可以建造更多的户外教育中心。"
           }
         },
         {
@@ -2402,6 +2503,13 @@ window.JINAN_PAPERS.push({
               "streetlight n. 路灯",
               "natural adj. 自然的"
             ]
+          },
+          "stemZh": "第 6 段中画线词“artificial”可能是什么意思？",
+          "optionsZh": {
+            "A": "人造的。",
+            "B": "自然的。",
+            "C": "五颜六色的。",
+            "D": "令人惊叹的。"
           }
         },
         {
@@ -2437,6 +2545,13 @@ window.JINAN_PAPERS.push({
               "result n. 结果",
               "stay up 熬夜；不睡觉"
             ]
+          },
+          "stemZh": "第 7 段告诉了我们什么？",
+          "optionsZh": {
+            "A": "科学家们是如何担心鸟类的。",
+            "B": "这项最新研究的主要发现或结果。",
+            "C": "减少光污染危害的解决办法。",
+            "D": "鸟类喜欢在清晨唱歌这一事实。"
           }
         },
         {
@@ -2473,6 +2588,13 @@ window.JINAN_PAPERS.push({
               "nest v. 筑巢",
               "downtown adj. 市中心的"
             ]
+          },
+          "stemZh": "这篇文章合适的标题可以是什么？",
+          "optionsZh": {
+            "A": "光污染如何改变鸟类的睡眠",
+            "B": "为什么有些鸟在黑暗处筑巢",
+            "C": "为什么鸟类在市中心唱得更久",
+            "D": "新装置如何帮助研究鸟类"
           }
         }
       ],
@@ -2968,31 +3090,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It is not a passing fashion."
+          "text": "It is not a passing fashion.",
+          "zh": "这不是一时的潮流。"
         },
         {
           "key": "B",
-          "text": "The saying has spread rapidly online."
+          "text": "The saying has spread rapidly online.",
+          "zh": "这句话在网上迅速传播开来。"
         },
         {
           "key": "C",
-          "text": "They do these things to lower their stress slowly."
+          "text": "They do these things to lower their stress slowly.",
+          "zh": "他们做这些事是为了慢慢减轻自己的压力。"
         },
         {
           "key": "D",
-          "text": "So it helps balance self-love and a sense of duty."
+          "text": "So it helps balance self-love and a sense of duty.",
+          "zh": "所以它有助于平衡自爱与责任感。"
         },
         {
           "key": "E",
-          "text": "They repeat these actions to make their life busier."
+          "text": "They repeat these actions to make their life busier.",
+          "zh": "他们重复这些行为是为了让自己的生活更忙碌。"
         },
         {
           "key": "F",
-          "text": "In this way, it guides teenagers to face challenges bravely."
+          "text": "In this way, it guides teenagers to face challenges bravely.",
+          "zh": "就这样，它引导青少年勇敢地面对挑战。"
         },
         {
           "key": "G",
-          "text": "Why does this simple saying win young people's hearts?"
+          "text": "Why does this simple saying win young people's hearts?",
+          "zh": "为什么这句简单的话能赢得年轻人的心呢？"
         }
       ],
       "questions": [
@@ -3622,6 +3751,13 @@ window.JINAN_PAPERS.push({
               "auto show 车展",
               "on weekends 在周末"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Michael 问 William 去不去车展，William 回答“当然！______”",
+          "optionsZh": {
+            "A": "它是从哪里来的？",
+            "B": "它什么时候举办？",
+            "C": "它持续了多长时间？",
+            "D": "你会和谁一起去？"
           }
         },
         {
@@ -3658,6 +3794,13 @@ window.JINAN_PAPERS.push({
               "shiny adj. 闪亮的",
               "modern adj. 现代的"
             ]
+          },
+          "stemZh": "补全第 47 处对话：William：“我喜欢最新的科技和炫酷的汽车外观。______”",
+          "optionsZh": {
+            "A": "那里有什么特别的？",
+            "B": "你的爱好是什么？",
+            "C": "你觉得汽车怎么样？",
+            "D": "你的车是什么样的？"
           }
         },
         {
@@ -3694,6 +3837,13 @@ window.JINAN_PAPERS.push({
               "voice order 语音指令",
               "screen n. 屏幕"
             ]
+          },
+          "stemZh": "补全第 48 处对话：William：“哇！听起来太棒了！______”",
+          "optionsZh": {
+            "A": "它们都来自济南吗？",
+            "B": "你擅长开车吗？",
+            "C": "有什么高科技的东西吗？",
+            "D": "车里有人吗？"
           }
         },
         {
@@ -3730,6 +3880,13 @@ window.JINAN_PAPERS.push({
               "style n. 款式；风格",
               "does + 动词原形 确实……（强调）"
             ]
+          },
+          "stemZh": "补全第 49 处对话：William：“太神奇了！______我真想亲眼去看看那些炫酷的款式，亲身体验一下高科技。”",
+          "optionsZh": {
+            "A": "汽车买起来很贵。",
+            "B": "今天是个晴朗温暖的日子。",
+            "C": "我一点也不喜欢新事物。",
+            "D": "科技确实让生活更便利。"
           }
         },
         {
@@ -3765,6 +3922,13 @@ window.JINAN_PAPERS.push({
               "subway station 地铁站",
               "Just right for me. 正合我意。"
             ]
+          },
+          "stemZh": "补全第 50 处对话：William：“下周六我们在地铁站碰面怎么样？”Michael：“______到时见！”",
+          "optionsZh": {
+            "A": "正合我意。",
+            "B": "我不这么认为。",
+            "C": "不客气。",
+            "D": "听到这个消息我很难过。"
           }
         }
       ],
@@ -4095,6 +4259,13 @@ window.JINAN_PAPERS.push({
               "dusty adj. 落满灰尘的",
               "photo n. 照片"
             ]
+          },
+          "stemZh": "第 51 空：箱子里装着一个旧的______。",
+          "optionsZh": {
+            "A": "照片",
+            "B": "书",
+            "C": "便条；笔记",
+            "D": "纸；文件"
           }
         },
         {
@@ -4130,6 +4301,13 @@ window.JINAN_PAPERS.push({
               "thousands of 成千上万的",
               "butterfly n. 蝴蝶"
             ]
+          },
+          "stemZh": "第 52 空：照片上，一位年轻女子站在一个美丽的______旁边，成千上万只蝴蝶在水面上方的空中翩翩起舞。",
+          "optionsZh": {
+            "A": "小山",
+            "B": "树",
+            "C": "湖",
+            "D": "院子"
           }
         },
         {
@@ -4165,6 +4343,13 @@ window.JINAN_PAPERS.push({
               "favorite adj. 最喜爱的",
               "as a girl 当她还是个女孩时"
             ]
+          },
+          "stemZh": "第 53 空：“Clara 姑婆在帝王蝶湖，1925 年 6 月。她______想离开。”",
+          "optionsZh": {
+            "A": "总是",
+            "B": "有时",
+            "C": "经常",
+            "D": "从不"
           }
         },
         {
@@ -4200,6 +4385,13 @@ window.JINAN_PAPERS.push({
               "great-aunt n. 姑婆；姨婆",
               "argue v. 争论"
             ]
+          },
+          "stemZh": "第 54 空：“Clara 是我的姑婆，”妈妈______，“这座房子是她小时候最喜欢的地方。”",
+          "optionsZh": {
+            "A": "问（ask 的过去式）",
+            "B": "解释（explain 的过去式）",
+            "C": "承诺（promise 的过去式）",
+            "D": "争论（argue 的过去式）"
           }
         },
         {
@@ -4234,6 +4426,13 @@ window.JINAN_PAPERS.push({
               "hear of 听说",
               "real adj. 真实的"
             ]
+          },
+          "stemZh": "第 55 空：______我从没听说过帝王蝶湖。也许它根本就不存在。",
+          "optionsZh": {
+            "A": "虽然；尽管",
+            "B": "所以",
+            "C": "但是",
+            "D": "和；而且"
           }
         },
         {
@@ -4269,6 +4468,13 @@ window.JINAN_PAPERS.push({
               "believe v. 相信",
               "doubt v. 怀疑"
             ]
+          },
+          "stemZh": "第 56 空：然而，Lily 选择______它是真实存在的。",
+          "optionsZh": {
+            "A": "相信",
+            "B": "怀疑",
+            "C": "猜测",
+            "D": "希望；但愿"
           }
         },
         {
@@ -4304,6 +4510,13 @@ window.JINAN_PAPERS.push({
               "appear v. 出现",
               "anywhere adv. 任何地方"
             ]
+          },
+          "stemZh": "第 57 空：但是______被找到。任何地方都没有出现过一个叫帝王蝶湖的湖。",
+          "optionsZh": {
+            "A": "一切；所有事物",
+            "B": "任何事物",
+            "C": "某事；某物",
+            "D": "没有什么；没有东西"
           }
         },
         {
@@ -4339,6 +4552,13 @@ window.JINAN_PAPERS.push({
               "be about to do 即将做",
               "give up 放弃"
             ]
+          },
+          "stemZh": "第 58 空：一天下午，Lily 坐在后院里，手里拿着那张照片，感到______，正打算放弃。",
+          "optionsZh": {
+            "A": "失望的",
+            "B": "尴尬的",
+            "C": "感兴趣的",
+            "D": "放松的"
           }
         },
         {
@@ -4375,6 +4595,13 @@ window.JINAN_PAPERS.push({
               "winding adj. 弯弯曲曲的",
               "branch n. 树枝"
             ]
+          },
+          "stemZh": "第 59 空：她______照片的背景，注意到了一样东西：湖的对岸立着一棵大橡树，树枝弯弯曲曲。",
+          "optionsZh": {
+            "A": "去（go to 的过去式）",
+            "B": "打扫；清理（clean up 的过去式）",
+            "C": "盯着看；凝视（stare at 的过去式）",
+            "D": "顺便拜访（drop in 的过去式）"
           }
         },
         {
@@ -4410,6 +4637,13 @@ window.JINAN_PAPERS.push({
               "look like 看起来像",
               "oak tree 橡树"
             ]
+          },
+          "stemZh": "第 60 空：它看起来______像他们自家院子里的那棵老橡树。",
+          "optionsZh": {
+            "A": "大部分地；主要地",
+            "B": "完全地；确切地",
+            "C": "简单地；仅仅",
+            "D": "只；仅仅"
           }
         },
         {
@@ -4445,6 +4679,13 @@ window.JINAN_PAPERS.push({
               "sweep through 席卷（sweep-swept-swept）",
               "pour v. （雨）倾盆而下"
             ]
+          },
+          "stemZh": "第 61 空：那天晚上，一场______暴风雨席卷了小镇。",
+          "optionsZh": {
+            "A": "快速的",
+            "B": "黑暗的",
+            "C": "寒冷的",
+            "D": "强烈的；猛烈的"
           }
         },
         {
@@ -4479,6 +4720,13 @@ window.JINAN_PAPERS.push({
               "hundreds of 数以百计的",
               "monarch butterfly 帝王蝶"
             ]
+          },
+          "stemZh": "第 62 空：就像那张老照片里一样，在水面上方______的，是数百只帝王蝶。",
+          "optionsZh": {
+            "A": "闪光（flash 的 -ing 形式）",
+            "B": "跳舞；飞舞（dance 的 -ing 形式）",
+            "C": "照耀；发光（shine 的 -ing 形式）",
+            "D": "隐藏（hide 的 -ing 形式）"
           }
         },
         {
@@ -4513,6 +4761,13 @@ window.JINAN_PAPERS.push({
               "say to oneself 自言自语",
               "all along 一直；始终"
             ]
+          },
+          "stemZh": "第 63 空：“帝王蝶湖，”Lily 对______说。",
+          "optionsZh": {
+            "A": "我自己",
+            "B": "它自己",
+            "C": "他自己",
+            "D": "她自己"
           }
         },
         {
@@ -4548,6 +4803,13 @@ window.JINAN_PAPERS.push({
               "spring n. 泉水",
               "surface n. 表面；地面"
             ]
+          },
+          "stemZh": "第 64 空：这个湖只在大雨过后才会出现，那时地下泉水会______到地面上。",
+          "optionsZh": {
+            "A": "打破（break 的过去式）",
+            "B": "推（push 的过去式）",
+            "C": "上升；升起（rise 的过去式）",
+            "D": "落下（fall 的过去式）"
           }
         },
         {
@@ -4582,6 +4844,13 @@ window.JINAN_PAPERS.push({
               "for + 时间段 持续……",
               "almost adv. 几乎；将近"
             ]
+          },
+          "stemZh": "第 65 空：它已经等待被人再次发现______将近一百年了。",
+          "optionsZh": {
+            "A": "在……之前",
+            "B": "（表示一段时间）长达",
+            "C": "在……之后",
+            "D": "在……里；在……之内"
           }
         }
       ],
@@ -5950,34 +6219,32 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右",
       "type": "writing",
       "passage": "假定你是李华，你校积极倡导“行走的课堂”理念，组织学生参与了从校内延伸到校外的各类社会实践活动。你的英国笔友 Mike 对你校组织开展的社会实践活动很感兴趣，请你用英语给他写一封电子邮件，分享你的一次或几次经历，并阐述这些“行走的课堂”如何让你收获了成长。\n\n内容包括：\n1. 经历描述；\n2. 核心收获；\n3. 成长感悟。\n\n参考词汇：social practice activity 社会实践活动\n\nDear Mike,\n    How's everything going? I'm so happy to receive your letter and know that you're interested in _____________________________________________________________________\n    Looking forward to your stories about your school life too! Hope to hear from you soon.\n                                                                    Yours,\n                                                                    Li Hua",
-      "modelEssay": "Dear Mike,\n\n    How's everything going? I'm so happy to receive your letter and know that you're interested in our school's \"Walking Classroom\" social practice activities. I'd love to share one of my most unforgettable experiences with you.\n\n    Last autumn, our class visited a local ecological farm outside the city. Instead of sitting in front of textbooks, we worked side by side with farmers—harvesting fresh vegetables, learning how modern drip irrigation saves water, and cooking a simple lunch together over an outdoor stove.\n\n    This hands-on experience taught me far more than I expected. Not only did I gain practical life skills and learn to cooperate closely with my teammates, but I also developed a deeper respect for farmers' hard work and the value of every grain of food.\n\n    Through these \"Walking Classrooms\", I truly realize that real growth happens when we step outside, connect book knowledge with the real world, and learn by doing.\n\n    Looking forward to your stories about your school life too! Hope to hear from you soon.\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Mike,\n    How's everything going? I'm so happy to receive your letter and know that you're interested in our social practice activities, which we call \"walking classrooms\".\n    Last term, our class spent a day on a farm. The farmers showed us how to plant vegetables. Working in groups, we dug holes and planted cabbages for hours. Although we were tired, nobody gave up.\n    From this activity, I gained some farming skills and learned to work as a team. More importantly, I understood how hard farmers work, so now I never waste food.\n    These walking classrooms have helped me grow. I've realized that the world is a bigger classroom, where we can learn what books can't teach us.\n    Looking forward to your stories about your school life too! Hope to hear from you soon.\nYours,\nLi Hua",
       "handout": {
-        "title": "书面表达《“行走的课堂”社会实践分享》· 审题与范文精讲",
+        "title": "书面表达《“行走的课堂”社会实践》· 邮件写作讲义",
         "corePoints": [
-          "审题要点：给英国笔友 Mike 写电子邮件，以第一人称为主；开头已给出“... know that you're interested in”，要直接接名词短语（如 our school's \"Walking Classroom\" social practice activities.），不能另起一句让介词 in 悬空；结尾已给出，不要重复。",
-          "三个要点缺一不可：① 经历描述——写一两次具体的校外实践（时间、地点、做了什么）；② 核心收获——学到了什么技能、懂得了什么道理；③ 成长感悟——点题“行走的课堂”让你怎样成长。",
-          "结构：接写开头句 + 引出经历（I'd love to share ...）→ 经历段（3 个左右具体动作）→ 收获段（Not only ... but also ...）→ 感悟段（点题）→ 给定结尾。",
-          "时态：经历和收获用一般过去时（visited / worked / taught / developed）；感悟用一般现在时（realize / happens）。",
-          "高分句型：Instead of doing ..., we ...；This hands-on experience taught me far more than I expected.；Not only did I ..., but I also ...（部分倒装）；I truly realize that real growth happens when we ...",
-          "范文亮点：用破折号带出三个并列的 -ing 动作（harvesting / learning / cooking），画面具体；收获段从技能写到态度（respect for farmers' hard work）；结尾用 connect book knowledge with the real world、learn by doing 呼应“行走的课堂”。"
+          "审题要点：① 给英国笔友 Mike 回邮件，称呼、开头、结尾、落款已给出；② 开头句停在 you're interested in，要直接接名词短语（our social practice activities）；③ 三个要点：经历描述 + 核心收获 + 成长感悟；④ 参考词汇 social practice activity；⑤ 100 词左右，不写真实人名、校名。",
+          "结构：补全开头句（顺带解释“行走的课堂”）→ 经历段（时间地点 → 农民示范 → 分组挖坑种菜 → 累也不放弃）→ 收获段（技能 + 团队合作 → 体会农民辛苦、不浪费粮食）→ 感悟段（行走的课堂帮助我成长；世界是更大的课堂）→ 给出的结尾。",
+          "时态：经历用一般过去时（spent, showed, dug, planted, gave up）；现在的习惯用一般现在时（now I never waste food）；感悟用现在完成时（have helped, I've realized）。",
+          "范文关键句：… you're interested in our social practice activities, which we call \"walking classrooms\".；Working in groups, we dug holes and planted cabbages for hours.；I've realized that the world is a bigger classroom, where we can learn what books can't teach us.",
+          "高分句型：which 非限制性定语从句；show sb. how to do；现在分词作状语；Although …（不加 but）；More importantly, …；宾语从句 how hard farmers work / what books can't teach us。"
         ],
         "vocabulary": [
           "social practice activity 社会实践活动",
-          "unforgettable 难忘的",
-          "ecological farm 生态农场",
-          "instead of 代替；而不是",
-          "side by side 并肩",
-          "harvest 收获；采收",
-          "hands-on 亲身实践的",
-          "practical 实用的",
-          "cooperate with 与……合作",
-          "respect for 对……的尊重",
-          "connect ... with ... 把……与……联系起来",
-          "learn by doing 在做中学",
-          "step outside 走出去",
-          "look forward to 期待"
+          "call A B 把 A 叫作 B",
+          "spend a day 度过一天",
+          "show sb. how to do 示范如何做",
+          "in groups 分组",
+          "dig-dug 挖",
+          "although 虽然",
+          "give up 放弃",
+          "gain skills 获得技能",
+          "work as a team 团队合作",
+          "more importantly 更重要的是",
+          "waste food 浪费粮食",
+          "realize 认识到"
         ],
-        "tips": "范文自己写的部分约 135 词（全文含给定开头、结尾约 170 词），用于学习结构和句型；考场上要控制在 100 词左右，可把经历段的三个动作保留两个、收获段只写一两点。文中不要出现真实的姓名和校名，署名用 Li Hua。"
+        "tips": "经历选一次写具体，收获要能在经历里找到来源，感悟要回扣“行走的课堂”。开头句别让介词 in 悬空；结尾已给出，不要重复写。正文 100 词左右（给出部分不计）。"
       },
       "translation": [
         {
@@ -5989,19 +6256,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "How's everything going?",
-          "zh": "近来一切都好吗？",
-          "words": [
-            {
-              "w": "How's everything going?",
-              "pos": "phr.",
-              "zh": "一切都好吗？（问候语）"
-            }
-          ]
+          "zh": "一切都好吗？",
+          "words": []
         },
         {
           "para": 2,
-          "en": "I'm so happy to receive your letter and know that you're interested in our school's \"Walking Classroom\" social practice activities.",
-          "zh": "很高兴收到你的来信，并得知你对我们学校的“行走的课堂”社会实践活动很感兴趣。",
+          "en": "I'm so happy to receive your letter and know that you're interested in our social practice activities, which we call \"walking classrooms\".",
+          "zh": "收到你的来信、知道你对我们的社会实践活动感兴趣，我非常高兴——我们把这些活动叫作“行走的课堂”。",
           "words": [
             {
               "w": "receive",
@@ -6017,50 +6278,28 @@ window.JINAN_PAPERS.push({
               "w": "social practice activity",
               "pos": "phr.",
               "zh": "社会实践活动"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I'd love to share one of my most unforgettable experiences with you.",
-          "zh": "我很乐意和你分享我最难忘的一次经历。",
-          "words": [
-            {
-              "w": "I'd love to do sth",
-              "pos": "phr.",
-              "zh": "我很乐意做某事"
             },
             {
-              "w": "share ... with ...",
-              "pos": "phr.",
-              "zh": "与……分享……"
-            },
-            {
-              "w": "unforgettable",
-              "pos": "adj.",
-              "zh": "难忘的"
-            },
-            {
-              "w": "experience",
-              "pos": "n.",
-              "zh": "经历"
+              "w": "call",
+              "pos": "v.",
+              "zh": "把……叫作"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last autumn, our class visited a local ecological farm outside the city.",
-          "zh": "去年秋天，我们班参观了城外一家当地的生态农场。",
+          "en": "Last term, our class spent a day on a farm.",
+          "zh": "上学期，我们班在一个农场里度过了一天。",
           "words": [
             {
-              "w": "local",
-              "pos": "adj.",
-              "zh": "当地的"
+              "w": "term",
+              "pos": "n.",
+              "zh": "学期"
             },
             {
-              "w": "ecological",
-              "pos": "adj.",
-              "zh": "生态的"
+              "w": "spend",
+              "pos": "v.",
+              "zh": "度过（spend-spent-spent）"
             },
             {
               "w": "farm",
@@ -6071,104 +6310,135 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Instead of sitting in front of textbooks, we worked side by side with farmers—harvesting fresh vegetables, learning how modern drip irrigation saves water, and cooking a simple lunch together over an outdoor stove.",
-          "zh": "我们没有坐在课本前，而是和农民们并肩劳动——采收新鲜的蔬菜，了解现代滴灌技术如何节约用水，还一起在户外的炉灶上做了一顿简单的午饭。",
+          "en": "The farmers showed us how to plant vegetables.",
+          "zh": "农民们教我们怎样种菜。",
           "words": [
             {
-              "w": "instead of",
+              "w": "show sb. how to do",
               "pos": "phr.",
-              "zh": "代替；而不是"
+              "zh": "给某人示范如何做"
             },
             {
-              "w": "side by side",
-              "pos": "phr.",
-              "zh": "并肩地"
-            },
-            {
-              "w": "harvest",
+              "w": "plant",
               "pos": "v.",
-              "zh": "收获；采收"
-            },
+              "zh": "种植"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Working in groups, we dug holes and planted cabbages for hours.",
+          "zh": "我们分组干活，挖坑、栽白菜，一干就是好几个小时。",
+          "words": [
             {
-              "w": "drip irrigation",
+              "w": "in groups",
               "pos": "phr.",
-              "zh": "滴灌"
+              "zh": "分组；成组地"
             },
             {
-              "w": "save",
+              "w": "dig",
               "pos": "v.",
-              "zh": "节约"
+              "zh": "挖（dig-dug-dug）"
             },
             {
-              "w": "stove",
+              "w": "hole",
               "pos": "n.",
-              "zh": "炉子；炉灶"
+              "zh": "坑；洞"
+            },
+            {
+              "w": "cabbage",
+              "pos": "n.",
+              "zh": "卷心菜；白菜"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "This hands-on experience taught me far more than I expected.",
-          "zh": "这次亲身实践的经历教会我的东西，远远超出了我的预期。",
+          "para": 3,
+          "en": "Although we were tired, nobody gave up.",
+          "zh": "虽然很累，但没有一个人放弃。",
           "words": [
             {
-              "w": "hands-on",
+              "w": "although",
+              "pos": "conj.",
+              "zh": "虽然；尽管"
+            },
+            {
+              "w": "tired",
               "pos": "adj.",
-              "zh": "亲身实践的；动手的"
+              "zh": "累的；疲倦的"
             },
             {
-              "w": "far more than",
-              "pos": "phr.",
-              "zh": "远远多于"
-            },
-            {
-              "w": "expect",
-              "pos": "v.",
-              "zh": "预料；期待"
+              "w": "nobody",
+              "pos": "pron.",
+              "zh": "没有人"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Not only did I gain practical life skills and learn to cooperate closely with my teammates, but I also developed a deeper respect for farmers' hard work and the value of every grain of food.",
-          "zh": "我不仅学到了实用的生活技能，学会了与队友密切合作，而且对农民的辛勤劳动和每一粒粮食的价值都有了更深的敬意。",
+          "en": "From this activity, I gained some farming skills and learned to work as a team.",
+          "zh": "通过这次活动，我掌握了一些种地的本领，也学会了团队合作。",
           "words": [
-            {
-              "w": "not only ... but also",
-              "pos": "phr.",
-              "zh": "不仅……而且……（Not only 位于句首时前半句部分倒装）"
-            },
             {
               "w": "gain",
               "pos": "v.",
-              "zh": "获得"
+              "zh": "获得；赢得"
             },
             {
-              "w": "practical",
-              "pos": "adj.",
-              "zh": "实用的"
-            },
-            {
-              "w": "cooperate with",
-              "pos": "phr.",
-              "zh": "与……合作"
-            },
-            {
-              "w": "respect for",
-              "pos": "phr.",
-              "zh": "对……的尊重"
-            },
-            {
-              "w": "grain",
+              "w": "skill",
               "pos": "n.",
-              "zh": "谷粒；（一）粒"
+              "zh": "技能；本领"
+            },
+            {
+              "w": "work as a team",
+              "pos": "phr.",
+              "zh": "团队合作；协作"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "More importantly, I understood how hard farmers work, so now I never waste food.",
+          "zh": "更重要的是，我体会到了农民劳作有多辛苦，所以现在我从不浪费粮食。",
+          "words": [
+            {
+              "w": "more importantly",
+              "pos": "phr.",
+              "zh": "更重要的是"
+            },
+            {
+              "w": "understand",
+              "pos": "v.",
+              "zh": "理解；明白（understand-understood-understood）"
+            },
+            {
+              "w": "waste",
+              "pos": "v.",
+              "zh": "浪费"
             }
           ]
         },
         {
           "para": 5,
-          "en": "Through these \"Walking Classrooms\", I truly realize that real growth happens when we step outside, connect book knowledge with the real world, and learn by doing.",
-          "zh": "通过这些“行走的课堂”，我真正认识到：当我们走出教室，把书本知识与真实世界联系起来，在实践中学习时，真正的成长就发生了。",
+          "en": "These walking classrooms have helped me grow.",
+          "zh": "这些“行走的课堂”帮助我成长了。",
+          "words": [
+            {
+              "w": "help sb. do",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
+            },
+            {
+              "w": "grow",
+              "pos": "v.",
+              "zh": "成长"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I've realized that the world is a bigger classroom, where we can learn what books can't teach us.",
+          "zh": "我认识到，世界是一个更大的课堂，在那里我们能学到书本教不了的东西。",
           "words": [
             {
               "w": "realize",
@@ -6176,24 +6446,9 @@ window.JINAN_PAPERS.push({
               "zh": "认识到；意识到"
             },
             {
-              "w": "growth",
+              "w": "classroom",
               "pos": "n.",
-              "zh": "成长"
-            },
-            {
-              "w": "step outside",
-              "pos": "phr.",
-              "zh": "走出去"
-            },
-            {
-              "w": "connect ... with ...",
-              "pos": "phr.",
-              "zh": "把……与……联系起来"
-            },
-            {
-              "w": "learn by doing",
-              "pos": "phr.",
-              "zh": "在做中学"
+              "zh": "教室；课堂"
             }
           ]
         },
@@ -6212,7 +6467,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Hope to hear from you soon.",
-          "zh": "盼早日回信。",
+          "zh": "希望早日收到你的回信。",
           "words": [
             {
               "w": "hear from",
@@ -6228,12 +6483,346 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 7,
+          "para": 8,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（回复笔友，分享社会实践经历）：本质是“一段经历 + 收获 + 感悟”，装在邮件格式里",
+          "audience": "英国笔友 Mike——他对我们学校的社会实践活动（“行走的课堂”）很感兴趣，来信询问",
+          "person": "第一人称（I / we / our）讲自己和同学的经历；开头、结尾对 Mike 说话用 you",
+          "tense": "经历描述用一般过去时（spent, showed, dug, planted, were, gave up）；收获里“学到了”也用一般过去时（gained, learned, understood），落到现在的习惯用一般现在时（now I never waste food）；感悟用现在完成时 + 一般现在时（have helped, I've realized; the world is …）",
+          "wordLimit": "100 词左右，按 90—110 词把握；称呼、开头、结尾和落款是题目给出的，不计入。开头句停在 interested in，补全它的部分要计入。正文 99 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Mike,",
+            "How's everything going? I'm so happy to receive your letter and know that you're interested in",
+            "Looking forward to your stories about your school life too! Hope to hear from you soon.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "补全开头句：interested in 后面接名词短语，点明 Mike 关心的是我们的社会实践活动（“行走的课堂”）",
+              "quote": "our social practice activities, which we call \"walking classrooms\"."
+            },
+            {
+              "point": "要点 1 · 经历描述：什么时候、去哪儿、做了什么",
+              "quote": [
+                "Last term, our class spent a day on a farm.",
+                "The farmers showed us how to plant vegetables.",
+                "Working in groups, we dug holes and planted cabbages for hours.",
+                "Although we were tired, nobody gave up."
+              ]
+            },
+            {
+              "point": "要点 2 · 核心收获：学到的本领 + 懂得的道理",
+              "quote": [
+                "From this activity, I gained some farming skills and learned to work as a team.",
+                "More importantly, I understood how hard farmers work, so now I never waste food."
+              ]
+            },
+            {
+              "point": "要点 3 · 成长感悟：“行走的课堂”怎样让我成长",
+              "quote": [
+                "These walking classrooms have helped me grow.",
+                "I've realized that the world is a bigger classroom, where we can learn what books can't teach us."
+              ]
+            }
+          ],
+          "notes": [
+            "开头句已给出，最后停在 you're interested in——介词 in 后面必须直接接名词短语（our social practice activities），不能另起一句，否则 in 后面就“悬空”了。补全的部分计入词数。",
+            "参考词汇 social practice activity 要用上，而且用在最自然的位置：补全开头句时直接写 our social practice activities（复数，泛指学校组织的各类活动）。",
+            "“行走的课堂”是中国学校的说法，Mike 不一定懂：可以用定语从句顺带解释——which we call \"walking classrooms\"，再用具体经历让他明白“走出校门去学习”是什么意思。",
+            "三个要点层层递进、各写各的：经历（做了什么）→ 收获（学到了什么）→ 感悟（这类课堂怎样让我成长），不要把收获和感悟混成一句空话。",
+            "经历选一次写具体（时间、地点、动作）比几次都蜻蜓点水更好；题目允许“一次或几次”。",
+            "结尾已给出，正文写完感悟就直接接 Looking forward to …，不要再自己写一遍结束语；不写真实的人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 开头（已给出大半）",
+            "content": "照抄 Dear Mike, / How's everything going? …，在 interested in 后补全：our social practice activities, which we call \"walking classrooms\".",
+            "purpose": "回应来信：Mike 问的就是这些活动；用定语从句把“行走的课堂”这个说法介绍给他。"
+          },
+          {
+            "part": "第 2 段 · 经历描述（4 句，约 36 词）",
+            "content": "时间地点（上学期去农场）→ 农民示范 → 我们分组挖坑种白菜 → 很累但没人放弃。",
+            "purpose": "完成要点 1；按事情发生的顺序写，动作具体，最后一句为下文的收获埋下伏笔。"
+          },
+          {
+            "part": "第 3 段 · 核心收获（2 句，约 29 词）",
+            "content": "本领（种地技能 + 团队合作）→ 更重要的道理（体会农民辛苦，从此不浪费粮食）。",
+            "purpose": "完成要点 2；用 More importantly 分出层次，从“学会做事”上升到“懂得道理”。"
+          },
+          {
+            "part": "第 4 段 · 成长感悟（2 句，约 25 词）",
+            "content": "点题（这些行走的课堂帮助我成长）→ 认识（世界是更大的课堂，能学到书本教不了的东西）。",
+            "purpose": "完成要点 3；回扣“行走的课堂”，回答题目“如何让你收获了成长”。"
+          },
+          {
+            "part": "结尾 + 落款（已给出）",
+            "content": "照抄 Looking forward to … Hope to hear from you soon. / Yours, / Li Hua。",
+            "purpose": "邮件格式完整，接在感悟后面自然收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "补全开头句：interested in + 名词短语，顺带解释“行走的课堂”",
+            "detail": "给出的开头停在 you're interested in，in 是介词，后面只能接名词或名词短语。最自然的接法就是用上参考词汇：our social practice activities（我们的社会实践活动，用复数泛指学校组织的各类活动）。Mike 是英国人，不知道“行走的课堂”是什么，所以用非限制性定语从句补一句：which we call \"walking classrooms\"（call A B 把 A 叫作 B，这里 A 就是关系代词 which）。一句话既回应了来信，又引出了全文的关键词。",
+            "write": "our social practice activities, which we call \"walking classrooms\".",
+            "why": "开头句语法完整、紧扣来信；参考词汇用得自然；“walking classrooms”在开头出现，结尾感悟再呼应它，首尾一线。"
+          },
+          {
+            "title": "经历描述（上）：先交代时间、地点，再写示范",
+            "detail": "要点 1 是经历描述，选一次具体的经历写透。第一句交代时间和地点：Last term, our class spent a day on a farm.（spend 的过去式 spent；“在农场”用 on a farm）。第二句写谁教我们：The farmers showed us how to plant vegetables. show sb. how to do 是“给某人示范怎样做”，比 taught us 更有画面感。整段讲已经发生的事，一律用一般过去时。",
+            "write": [
+              "Last term, our class spent a day on a farm.",
+              "The farmers showed us how to plant vegetables."
+            ],
+            "why": "时间、地点、人物一句话交代清楚，读者马上进入情境；“农民示范”体现了“行走的课堂”——课堂搬到了田里，老师换成了农民。"
+          },
+          {
+            "title": "经历描述（下）：写具体动作，再写一个细节",
+            "detail": "接着写我们自己怎么做：Working in groups, we dug holes and planted cabbages for hours. 现在分词短语 Working in groups 作状语，逻辑主语就是 we；dug（dig 的过去式）和 planted 两个具体动作，for hours 写出时间之长、活儿之累。再用一句让步状语从句写细节：Although we were tired, nobody gave up. 注意 although 和 but 不能同时用。这一句为下一段的“团队合作”和“体会辛苦”做铺垫。",
+            "write": [
+              "Working in groups, we dug holes and planted cabbages for hours.",
+              "Although we were tired, nobody gave up."
+            ],
+            "why": "动作具体（挖坑、栽菜）、细节真实（很累、没人放弃），经历描述有画面；分词作状语、让步状语从句是九年级的加分结构。"
+          },
+          {
+            "title": "核心收获：先写本领，再写道理",
+            "detail": "要点 2“核心收获”分两层。第一层是看得见的本领：From this activity, I gained some farming skills and learned to work as a team.（gain skills 获得技能；learn to do 学会做某事；work as a team 团队协作，对应上一段的 Working in groups）。第二层用 More importantly（更重要的是）引出懂得的道理：I understood how hard farmers work——how hard … 是宾语从句，用陈述语序；再用 so 引出它带来的变化：now I never waste food，从“懂得”落到“行动”。",
+            "write": [
+              "From this activity, I gained some farming skills and learned to work as a team.",
+              "More importantly, I understood how hard farmers work, so now I never waste food."
+            ],
+            "why": "收获从“技能”到“品质”层层递进，而且每一条都能在经历里找到来源（分组干活 → 团队合作；累了一整天 → 体会农民辛苦），不是空话。"
+          },
+          {
+            "title": "成长感悟：点题“行走的课堂”，回答“如何让你成长”",
+            "detail": "要点 3 要回到题目的关键词。第一句点题：These walking classrooms have helped me grow.（现在完成时，表示到现在为止的影响；help sb. do 中 do 用原形）。第二句写认识：I've realized that the world is a bigger classroom, where we can learn what books can't teach us. that 引导宾语从句；where 引导非限制性定语从句修饰 classroom；what books can't teach us 是宾语从句（书本教不了的东西）。把“世界”比作“更大的课堂”，正好呼应开头的 walking classrooms。",
+            "write": [
+              "These walking classrooms have helped me grow.",
+              "I've realized that the world is a bigger classroom, where we can learn what books can't teach us."
+            ],
+            "why": "感悟紧扣题目“这些行走的课堂如何让你收获了成长”，并与开头首尾呼应；一句里用了三种从句，但读起来自然，不是堆砌。"
+          },
+          {
+            "title": "接上给出的结尾，全文自查",
+            "detail": "感悟写完，直接接题目给出的结尾 Looking forward to your stories about your school life too! Hope to hear from you soon. 和落款。交卷前检查：① 开头句 interested in 后接的是名词短语；② 三个要点（经历、收获、感悟）各有对应段落；③ 时态：经历用过去时（spent, showed, dug, planted, gave up），感悟用现在完成时和一般现在时；④ 词数：正文 99 词，在 90—110 之间；⑤ 拼写：dug、cabbages、although、realized；没有真实的人名、校名。",
+            "why": "开头补全、三个要点、时态、词数、格式五项都过关，才是满分作文。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全；语言准确，句式和词汇有变化；行文连贯；格式正确，完全达到写作目的（让 Mike 了解我们的社会实践和我的成长）。本文逐条做到，见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "开头句补全为 our social practice activities, which we call \"walking classrooms\"，直接回应来信。三个要点各成一段：经历（上学期去农场，农民示范，我们分组挖坑种白菜，累了也没人放弃）；收获（种地技能 + 团队合作，体会农民辛苦、从此不浪费粮食）；感悟（这些行走的课堂帮助我成长，世界是更大的课堂）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构有变化：非限制性定语从句（which we call …；where we can learn …）、show sb. how to do、现在分词作状语（Working in groups）、although 让步状语从句、宾语从句（how hard farmers work；that the world is …；what books can't teach us）、so 引导结果、现在完成时（have helped, I've realized）。参考词汇 social practice activity 用得自然。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "经历 → 收获 → 感悟，一段一个要点。From this activity 承上启下；More importantly 分出收获的层次；These walking classrooms 回扣开头，a bigger classroom 与 walking classrooms 首尾呼应。收获的每一条都能在经历里找到来源。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头、结尾、落款与题目完全一致；写给笔友的语气自然亲切；对“行走的课堂”这个中国说法做了解释，照顾到外国读者。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 99 词（给出的称呼、开头、结尾、落款不计），符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "… you're interested in. I want to tell you about our activities.",
+            "right": "… you're interested in our social practice activities, which we call \"walking classrooms\".",
+            "why": "开头句停在介词 in，必须直接接名词短语把句子补完整；另起一句会让 in 后面缺宾语。"
+          },
+          {
+            "wrong": "Last term, our class spend a day on a farm and dig holes.",
+            "right": "Last term, our class spent a day on a farm. … we dug holes",
+            "why": "讲过去的经历用一般过去时；spend → spent，dig → dug 都是不规则变化。"
+          },
+          {
+            "wrong": "Although we were tired, but nobody gave up.",
+            "right": "Although we were tired, nobody gave up.",
+            "why": "although 和 but 不能在同一个句子里连用，二者只用其一。"
+          },
+          {
+            "wrong": "I understood how hard do farmers work.",
+            "right": "I understood how hard farmers work.",
+            "why": "宾语从句要用陈述语序（主语 + 谓语），不能用疑问语序。"
+          },
+          {
+            "wrong": "These activities make me grow up and I learn a lot.",
+            "right": "These walking classrooms have helped me grow. I've realized that the world is a bigger classroom …",
+            "why": "感悟不能只有一句空泛的 I learn a lot，要说清“怎样成长、认识到了什么”；到现在为止的影响用现在完成时。"
+          },
+          {
+            "wrong": "We learned many knowledges on the farm.",
+            "right": "I gained some farming skills and learned to work as a team.",
+            "why": "knowledge 是不可数名词，不加 s；与其笼统说“学到知识”，不如写出具体的技能和品质。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "social practice activity",
+            "pos": "phr.",
+            "zh": "社会实践活动",
+            "note": "参考词汇；泛指时用复数 activities",
+            "inEssay": "our social practice activities",
+            "inEssayZh": "我们的社会实践活动"
+          },
+          {
+            "w": "call A B",
+            "pos": "phr.",
+            "zh": "把 A 叫作 B",
+            "inEssay": "which we call \"walking classrooms\"",
+            "inEssayZh": "我们把它们叫作“行走的课堂”"
+          },
+          {
+            "w": "spend",
+            "pos": "v.",
+            "zh": "度过（时间）",
+            "note": "spend-spent-spent；spend time (in) doing sth.",
+            "inEssay": "our class spent a day on a farm",
+            "inEssayZh": "我们班在一个农场里度过了一天"
+          },
+          {
+            "w": "show sb. how to do",
+            "pos": "phr.",
+            "zh": "给某人示范如何做",
+            "inEssay": "The farmers showed us how to plant vegetables.",
+            "inEssayZh": "农民们教我们怎样种菜。"
+          },
+          {
+            "w": "in groups",
+            "pos": "phr.",
+            "zh": "分组；成组地",
+            "inEssay": "Working in groups",
+            "inEssayZh": "我们分组干活"
+          },
+          {
+            "w": "dig",
+            "pos": "v.",
+            "zh": "挖",
+            "note": "dig-dug-dug",
+            "inEssay": "we dug holes",
+            "inEssayZh": "我们挖坑"
+          },
+          {
+            "w": "although",
+            "pos": "conj.",
+            "zh": "虽然；尽管",
+            "note": "不与 but 连用",
+            "inEssay": "Although we were tired",
+            "inEssayZh": "虽然我们很累"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "inEssay": "nobody gave up",
+            "inEssayZh": "没有一个人放弃"
+          },
+          {
+            "w": "gain",
+            "pos": "v.",
+            "zh": "获得",
+            "note": "gain skills / experience / knowledge",
+            "inEssay": "I gained some farming skills",
+            "inEssayZh": "我掌握了一些种地的本领"
+          },
+          {
+            "w": "work as a team",
+            "pos": "phr.",
+            "zh": "团队合作；协作",
+            "note": "teamwork n. 团队合作",
+            "inEssay": "learned to work as a team",
+            "inEssayZh": "学会了团队合作"
+          },
+          {
+            "w": "more importantly",
+            "pos": "phr.",
+            "zh": "更重要的是",
+            "inEssay": "More importantly, I understood how hard farmers work",
+            "inEssayZh": "更重要的是，我体会到了农民劳作有多辛苦"
+          },
+          {
+            "w": "waste",
+            "pos": "v.",
+            "zh": "浪费",
+            "note": "也可作名词：a waste of time",
+            "inEssay": "now I never waste food",
+            "inEssayZh": "现在我从不浪费粮食"
+          },
+          {
+            "w": "help sb. do",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "inEssay": "have helped me grow",
+            "inEssayZh": "帮助我成长了"
+          },
+          {
+            "w": "realize",
+            "pos": "v.",
+            "zh": "认识到；意识到",
+            "inEssay": "I've realized that the world is a bigger classroom",
+            "inEssayZh": "我认识到世界是一个更大的课堂"
+          },
+          {
+            "w": "what books can't teach us",
+            "pos": "phr.",
+            "zh": "书本教不了我们的东西",
+            "note": "what 引导的宾语从句",
+            "inEssay": "learn what books can't teach us",
+            "inEssayZh": "学到书本教不了的东西"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm so happy to receive your letter and know that you're interested in our social practice activities, which we call \"walking classrooms\".",
+            "zh": "收到你的来信、知道你对我们的社会实践活动感兴趣，我非常高兴——我们把这些活动叫作“行走的课堂”。",
+            "pattern": "… be interested in + 名词短语, which we call \"…\".",
+            "note": "补全开头时，介词后直接接名词短语；用 which 从句介绍一个外国人不熟悉的中国说法。迁移：We have a special festival, which we call \"the Double Ninth Festival\"."
+          },
+          {
+            "en": "Working in groups, we dug holes and planted cabbages for hours.",
+            "zh": "我们分组干活，挖坑、栽白菜，一干就是好几个小时。",
+            "pattern": "Doing …, 主语 + 动作 1 and 动作 2 + for hours.",
+            "note": "现在分词作状语写“以什么方式做”，后面跟两个具体动作。迁移：Working together, we cleaned the whole classroom in ten minutes."
+          },
+          {
+            "en": "More importantly, I understood how hard farmers work, so now I never waste food.",
+            "zh": "更重要的是，我体会到了农民劳作有多辛苦，所以现在我从不浪费粮食。",
+            "pattern": "More importantly, I understood how + adj. + 主语 + 谓语, so now I …",
+            "note": "收获段的升华句：从“懂得”落到“行动”。迁移：More importantly, I understood how hard my parents work, so now I often help with housework."
+          },
+          {
+            "en": "I've realized that the world is a bigger classroom, where we can learn what books can't teach us.",
+            "zh": "我认识到，世界是一个更大的课堂，在那里我们能学到书本教不了的东西。",
+            "pattern": "I've realized that A is …, where we can learn what …",
+            "note": "宾语从句 + 定语从句 + what 从句，适合作感悟段的结尾句。迁移：I've realized that the library is a treasure house, where we can find answers to all kinds of questions."
+          }
+        ],
+        "officialNote": "原参考范文正文 136 词（给出的开头、结尾、称呼、落款不计），超出“100 词左右”的要求。本范文保留“去农场劳动”的经历，把经历、收获、感悟各写成一段，正文 99 词，并用定语从句向 Mike 解释了“行走的课堂”这个说法。",
+        "wordCount": "正文 99 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

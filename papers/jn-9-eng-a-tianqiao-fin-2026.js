@@ -1016,6 +1016,13 @@ window.JINAN_PAPERS.push({
               "critter n. 动物；小生物（口语）",
               "ice skates 溜冰鞋"
             ]
+          },
+          "stemZh": "戏剧《冰上小动物》（Critters on Ice!）讲的是什么？",
+          "optionsZh": {
+            "A": "动物和溜冰鞋。",
+            "B": "学生们的戏剧老师。",
+            "C": "体育运动和有趣的游戏。",
+            "D": "动物们的冬季生活。"
           }
         },
         {
@@ -1051,6 +1058,13 @@ window.JINAN_PAPERS.push({
               "writer n. 作者；编剧",
               "drama n. 戏剧"
             ]
+          },
+          "stemZh": "这部戏剧的导演是谁？",
+          "optionsZh": {
+            "A": "Richard（人名）。",
+            "B": "Flora（人名）。",
+            "C": "Ann Core（人名）。",
+            "D": "James（人名）。"
           }
         },
         {
@@ -1086,6 +1100,13 @@ window.JINAN_PAPERS.push({
               "background n. 背景",
               "prepare v. 准备"
             ]
+          },
+          "stemZh": "布景设计组负责做什么？",
+          "optionsZh": {
+            "A": "控制绿色和蓝色的灯光。",
+            "B": "检查每一句台词是否都能被听清。",
+            "C": "在舞台上指导演员。",
+            "D": "准备背景和物品。"
           }
         },
         {
@@ -1121,6 +1142,13 @@ window.JINAN_PAPERS.push({
               "gym n. 体育馆",
               "post v. 张贴；公布"
             ]
+          },
+          "stemZh": "试镜将在什么时候举行？",
+          "optionsZh": {
+            "A": "5 月 26 日。",
+            "B": "5 月 27 日。",
+            "C": "6 月 6 日。",
+            "D": "6 月 7 日。"
           }
         },
         {
@@ -1156,6 +1184,13 @@ window.JINAN_PAPERS.push({
               "chance n. 机会",
               "miss v. 错过"
             ]
+          },
+          "stemZh": "这篇材料最可能选自哪里？",
+          "optionsZh": {
+            "A": "一本故事书。",
+            "B": "一则学校通知。",
+            "C": "一篇新闻报道。",
+            "D": "一本旅游指南。"
           }
         }
       ],
@@ -1677,6 +1712,13 @@ window.JINAN_PAPERS.push({
               "hide v. 隐藏",
               "birthmark n. 胎记"
             ]
+          },
+          "stemZh": "Sally 起初为什么留长发？",
+          "optionsZh": {
+            "A": "为了看起来更漂亮。",
+            "B": "为了遮住胎记。",
+            "C": "为了遵守校规。",
+            "D": "为了交新朋友。"
           }
         },
         {
@@ -1712,6 +1754,13 @@ window.JINAN_PAPERS.push({
               "instead of 代替；而不是",
               "study v. 仔细察看"
             ]
+          },
+          "stemZh": "Maddie 第一次见到 Sally 时做了什么？",
+          "optionsZh": {
+            "A": "她做了自我介绍。",
+            "B": "她很快把目光移开了。",
+            "C": "她和 Sally 一起回了家。",
+            "D": "她称赞了 Sally 的胎记。"
           }
         },
         {
@@ -1747,6 +1796,13 @@ window.JINAN_PAPERS.push({
               "turn sunny 放晴",
               "warm adj. 温暖的"
             ]
+          },
+          "stemZh": "听了 Maddie 的话后，Sally 感觉如何？",
+          "optionsZh": {
+            "A": "难过。",
+            "B": "生气。",
+            "C": "温暖。",
+            "D": "平静。"
           }
         },
         {
@@ -1782,6 +1838,13 @@ window.JINAN_PAPERS.push({
               "draw v. 画",
               "to one's surprise 令某人惊讶的是"
             ]
+          },
+          "stemZh": "Maddie 做了什么来表达她对 Sally 胎记的喜爱？",
+          "optionsZh": {
+            "A": "她送给 Sally 一朵红玫瑰。",
+            "B": "她和 Sally 交了朋友。",
+            "C": "她遮住了自己的胎记。",
+            "D": "她在自己脸上画了一朵红玫瑰。"
           }
         },
         {
@@ -1817,6 +1880,13 @@ window.JINAN_PAPERS.push({
               "I am what I am 我就是我",
               "special adj. 特别的"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "每个人都有胎记。",
+            "B": "和朋友分享你的秘密。",
+            "C": "我们应该接纳真实的自己。",
+            "D": "我们应该挑战自我。"
           }
         }
       ],
@@ -2309,6 +2379,13 @@ window.JINAN_PAPERS.push({
               "protect v. 保护",
               "common adj. 共同的"
             ]
+          },
+          "stemZh": "第 29 个世界湿地日的主题是什么？",
+          "optionsZh": {
+            "A": "拯救海洋和湖泊，守护我们的未来。",
+            "B": "保护湿地，守护我们共同的未来。",
+            "C": "保护湿地野生动物，守护我们的未来。",
+            "D": "减少碳污染，守护我们共享的未来。"
           }
         },
         {
@@ -2344,6 +2421,13 @@ window.JINAN_PAPERS.push({
               "along with 与……一起",
               "major adj. 主要的"
             ]
+          },
+          "stemZh": "地球的三大生态系统是什么？",
+          "optionsZh": {
+            "A": "海洋、湿地、森林。",
+            "B": "森林、湿地、沙漠。",
+            "C": "河流、湖泊、湿地。",
+            "D": "湿地、农田、海洋。"
           }
         },
         {
@@ -2379,6 +2463,13 @@ window.JINAN_PAPERS.push({
               "sink v. 下沉",
               "return v. 返回；回到"
             ]
+          },
+          "stemZh": "第 4 段中画线词 it 指的是什么？",
+          "optionsZh": {
+            "A": "泥。",
+            "B": "空气。",
+            "C": "水。",
+            "D": "碳。"
           }
         },
         {
@@ -2414,7 +2505,8 @@ window.JINAN_PAPERS.push({
               "role n. 作用；角色",
               "importance n. 重要性"
             ]
-          }
+          },
+          "stemZh": "文中提到了哪些内容？\n① 湿地的类型。\n② 温室效应的成因。\n③ 湿地的作用。\n④ 湿地的重要性。\n⑤ 不同种类的土壤。"
         },
         {
           "id": "35",
@@ -2449,6 +2541,13 @@ window.JINAN_PAPERS.push({
               "unfortunately adv. 不幸地",
               "pollution n. 污染"
             ]
+          },
+          "stemZh": "我们可以从短文中了解到什么？",
+          "optionsZh": {
+            "A": "湿地得到了很好的保护。",
+            "B": "人们应该保护湿地。",
+            "C": "森林消失的速度比湿地快。",
+            "D": "湿地的消失主要是由人类造成的。"
           }
         }
       ],
@@ -2964,6 +3063,13 @@ window.JINAN_PAPERS.push({
               "example n. 例子",
               "realize v. 意识到"
             ]
+          },
+          "stemZh": "第 1 段是如何展开的？",
+          "optionsZh": {
+            "A": "通过提出问题。",
+            "B": "通过列举数字。",
+            "C": "通过举例子。",
+            "D": "通过进行比较。"
           }
         },
         {
@@ -2999,6 +3105,13 @@ window.JINAN_PAPERS.push({
               "preference n. 偏好；喜好",
               "find out 查明；发现"
             ]
+          },
+          "stemZh": "第 2 段中画线词 unveil 是什么意思？",
+          "optionsZh": {
+            "A": "发现；查明。",
+            "B": "收起；放好。",
+            "C": "照顾。",
+            "D": "放弃。"
           }
         },
         {
@@ -3034,6 +3147,13 @@ window.JINAN_PAPERS.push({
               "stick to 坚持；局限于",
               "unlock v. 解锁"
             ]
+          },
+          "stemZh": "作者为什么在第 4 段提到“你妈妈的手机”？",
+          "optionsZh": {
+            "A": "为了解释“信息茧房”这一概念。",
+            "B": "为了建议我们应该分享信息。",
+            "C": "为了说明妈妈们都有一些共同点。",
+            "D": "为了说明我们对妈妈的生活一无所知。"
           }
         },
         {
@@ -3069,6 +3189,13 @@ window.JINAN_PAPERS.push({
               "another pron. 另一个",
               "emotional adj. 情绪化的"
             ]
+          },
+          "stemZh": "文中提到了多少个短视频让人变笨的原因？",
+          "optionsZh": {
+            "A": "一个。",
+            "B": "两个。",
+            "C": "三个。",
+            "D": "四个。"
           }
         },
         {
@@ -3104,6 +3231,13 @@ window.JINAN_PAPERS.push({
               "harm n. 危害",
               "bit by bit 一点一点地"
             ]
+          },
+          "stemZh": "下列哪一项可以作为这篇短文的合适标题？",
+          "optionsZh": {
+            "A": "放松自己的方法",
+            "B": "手机用户的喜好",
+            "C": "短视频应用的兴起",
+            "D": "短视频的隐藏危害"
           }
         }
       ],
@@ -3147,31 +3281,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "They can also help you sleep better at night."
+          "text": "They can also help you sleep better at night.",
+          "zh": "它们还能帮助你晚上睡得更好。"
         },
         {
           "key": "B",
-          "text": "Second, sharing your feelings is a useful method."
+          "text": "Second, sharing your feelings is a useful method.",
+          "zh": "第二，分享你的感受是一个有用的方法。"
         },
         {
           "key": "C",
-          "text": "So how can we deal with stress in a healthy way?"
+          "text": "So how can we deal with stress in a healthy way?",
+          "zh": "那么，我们怎样才能以健康的方式应对压力呢？"
         },
         {
           "key": "D",
-          "text": "Don't wait until the last minute to finish your tasks."
+          "text": "Don't wait until the last minute to finish your tasks.",
+          "zh": "不要等到最后一刻才去完成你的任务。"
         },
         {
           "key": "E",
-          "text": "It's important to learn how CO₂ is produced by humans."
+          "text": "It's important to learn how CO₂ is produced by humans.",
+          "zh": "了解人类是如何产生二氧化碳的很重要。"
         },
         {
           "key": "F",
-          "text": "Spending time on hobbies can make your life more colorful."
+          "text": "Spending time on hobbies can make your life more colorful.",
+          "zh": "把时间花在爱好上，能让你的生活更加丰富多彩。"
         },
         {
           "key": "G",
-          "text": "Keeping a balanced diet is necessary for both body and mind."
+          "text": "Keeping a balanced diet is necessary for both body and mind.",
+          "zh": "保持均衡的饮食对身体和心理都是必要的。"
         }
       ],
       "translation": [
@@ -3904,6 +4045,12 @@ window.JINAN_PAPERS.push({
               "ink painting 水墨画",
               "popular adj. 受欢迎的"
             ]
+          },
+          "optionsZh": {
+            "A": "不客气。",
+            "B": "我无法忍受它。",
+            "C": "它看起来真不错。",
+            "D": "它太贵了。"
           }
         },
         {
@@ -3939,6 +4086,12 @@ window.JINAN_PAPERS.push({
               "stand for 代表；象征",
               "peony n. 牡丹"
             ]
+          },
+          "optionsZh": {
+            "A": "它们有什么特别的寓意吗？",
+            "B": "你喜欢画它们吗？",
+            "C": "你是自学画画的吗？",
+            "D": "你能把牡丹画得很好吗？"
           }
         },
         {
@@ -3974,6 +4127,12 @@ window.JINAN_PAPERS.push({
               "local adj. 当地的",
               "artist n. 艺术家；画家"
             ]
+          },
+          "optionsZh": {
+            "A": "这幅画是谁创作的？",
+            "B": "你拥有它多久了？",
+            "C": "这幅画多少钱？",
+            "D": "你是什么时候得到它的？"
           }
         },
         {
@@ -4009,6 +4168,12 @@ window.JINAN_PAPERS.push({
               "Don't mention it. 不用谢。",
               "boring adj. 无聊的"
             ]
+          },
+          "optionsZh": {
+            "A": "别客气；不用谢。",
+            "B": "你真幸运！",
+            "C": "我不这么认为。",
+            "D": "那很无聊。"
           }
         },
         {
@@ -4044,6 +4209,12 @@ window.JINAN_PAPERS.push({
               "art market 艺术品市场",
               "take sb to sp 带某人去某地"
             ]
+          },
+          "optionsZh": {
+            "A": "这幅画是新的吗？",
+            "B": "你想把它卖掉吗？",
+            "C": "你会把它送给我吗？",
+            "D": "我们能去那个艺术品市场看看吗？"
           }
         }
       ],
@@ -4493,6 +4664,13 @@ window.JINAN_PAPERS.push({
               "primary school 小学",
               "reach v. 到达"
             ]
+          },
+          "stemZh": "第 51 空：有一天，我______一位年轻女士的来信，多年前她和我在同一所小学读书。",
+          "optionsZh": {
+            "A": "收到（receive 的过去式）",
+            "B": "寄；发送（send 的过去式）",
+            "C": "写（write 的过去式）",
+            "D": "忘记（forget 的过去式）"
           }
         },
         {
@@ -4528,6 +4706,13 @@ window.JINAN_PAPERS.push({
               "health n. 健康",
               "laugh at 嘲笑"
             ]
+          },
+          "stemZh": "第 52 空：由于健康问题，她看起来______，经常被人嘲笑。",
+          "optionsZh": {
+            "A": "活跃的；积极的",
+            "B": "极好的；精彩的",
+            "C": "不同的；与众不同的",
+            "D": "满意的"
           }
         },
         {
@@ -4563,6 +4748,13 @@ window.JINAN_PAPERS.push({
               "lonely adj. 孤独的",
               "angry adj. 生气的"
             ]
+          },
+          "stemZh": "第 53 空：她感到害怕、难过和______。",
+          "optionsZh": {
+            "A": "生气的",
+            "B": "孤独的",
+            "C": "兴奋的",
+            "D": "勇敢的"
           }
         },
         {
@@ -4598,6 +4790,13 @@ window.JINAN_PAPERS.push({
               "in pairs 成对地；两人一组",
               "field trip 实地参观"
             ]
+          },
+          "stemZh": "第 54 空：他们让我们两人一组走，并且______手。",
+          "optionsZh": {
+            "A": "打；击",
+            "B": "触摸",
+            "C": "拿；取",
+            "D": "握住；牵（hold hands 手拉手）"
           }
         },
         {
@@ -4633,6 +4832,13 @@ window.JINAN_PAPERS.push({
               "suddenly adv. 突然",
               "refuse v. 拒绝"
             ]
+          },
+          "stemZh": "第 55 空：没有人愿意牵她的手。但突然间，我______。",
+          "optionsZh": {
+            "A": "拒绝（refuse 的过去式）",
+            "B": "自愿；主动提出（volunteer 的过去式）",
+            "C": "继续（continue 的过去式）",
+            "D": "承诺（promise 的过去式）"
           }
         },
         {
@@ -4668,6 +4874,13 @@ window.JINAN_PAPERS.push({
               "deep inside 在内心深处",
               "pride n. 骄傲"
             ]
+          },
+          "stemZh": "第 56 空：我想，是我内心深处的某种东西打开了我的眼睛，让我看到了她的______。",
+          "optionsZh": {
+            "A": "惊讶",
+            "B": "自豪；骄傲",
+            "C": "疲惫",
+            "D": "悲伤"
           }
         },
         {
@@ -4703,6 +4916,13 @@ window.JINAN_PAPERS.push({
               "post office 邮局",
               "and back 再回来"
             ]
+          },
+          "stemZh": "第 57 空：我牵着她的手，一路______邮局再回来，一直和她聊天。",
+          "optionsZh": {
+            "A": "到；向",
+            "B": "在……里面",
+            "C": "……的",
+            "D": "从；来自"
           }
         },
         {
@@ -4738,6 +4958,13 @@ window.JINAN_PAPERS.push({
               "show v. 表现出",
               "honesty n. 诚实"
             ]
+          },
+          "stemZh": "第 58 空：她在信中写道，我对她表现出的______让她的学校生活变得更美好了。",
+          "optionsZh": {
+            "A": "诚实",
+            "B": "信息",
+            "C": "善良；善意",
+            "D": "自信"
           }
         },
         {
@@ -4773,6 +5000,13 @@ window.JINAN_PAPERS.push({
               "lose touch 失去联系",
               "put off 推迟"
             ]
+          },
+          "stemZh": "第 59 空：那一年她家______，我们便失去了联系，直到她的信寄到我手里。",
+          "optionsZh": {
+            "A": "出现；到场（turn up 的过去式）",
+            "B": "推迟（put off 的过去式）",
+            "C": "搬走（move away 的过去式）",
+            "D": "放弃（give up 的过去式）"
           }
         },
         {
@@ -4808,6 +5042,13 @@ window.JINAN_PAPERS.push({
               "the ups and downs 起起落落",
               "each other 互相"
             ]
+          },
+          "stemZh": "第 60 空：此后我们互相写信，______彼此生活中的起起落落。",
+          "optionsZh": {
+            "A": "去分享",
+            "B": "去询问",
+            "C": "去展示",
+            "D": "去隐藏"
           }
         },
         {
@@ -4843,6 +5084,13 @@ window.JINAN_PAPERS.push({
               "life-long adj. 终身的",
               "take one's life 夺去某人的生命"
             ]
+          },
+          "stemZh": "第 61 空：______，几年后，她那伴随一生的健康问题夺走了她的生命。",
+          "optionsZh": {
+            "A": "幸运的是",
+            "B": "突然",
+            "C": "令人难过的是；遗憾地",
+            "D": "高兴地；幸运的是"
           }
         },
         {
@@ -4878,6 +5126,13 @@ window.JINAN_PAPERS.push({
               "light up 照亮",
               "an act of kindness 一个善举"
             ]
+          },
+          "stemZh": "第 62 空：据说，一个善举就能______一个人的生活，并照亮整个世界。",
+          "optionsZh": {
+            "A": "交换",
+            "B": "改变",
+            "C": "判断；评判",
+            "D": "警告"
           }
         },
         {
@@ -4913,6 +5168,13 @@ window.JINAN_PAPERS.push({
               "get a letter 收到信",
               "true adj. 真实的"
             ]
+          },
+          "stemZh": "第 63 空：______收到那封信，我知道这是真的。",
+          "optionsZh": {
+            "A": "在……之后",
+            "B": "在……之前",
+            "C": "除非",
+            "D": "通过；到……为止"
           }
         },
         {
@@ -4948,6 +5210,13 @@ window.JINAN_PAPERS.push({
               "expensive adj. 昂贵的",
               "power n. 力量"
             ]
+          },
+          "stemZh": "第 64 空：每一个善举都是______的。而且每一个善举都有改变一个人生活的力量。",
+          "optionsZh": {
+            "A": "昂贵的",
+            "B": "宝贵的；有价值的",
+            "C": "常见的；普通的",
+            "D": "可能的"
           }
         },
         {
@@ -4983,6 +5252,13 @@ window.JINAN_PAPERS.push({
               "thankful adj. 感激的",
               "be kind to 对……友善"
             ]
+          },
+          "stemZh": "第 65 空：我很感激自己曾有______善待一个悲伤的小女孩。",
+          "optionsZh": {
+            "A": "计划",
+            "B": "责任；义务",
+            "C": "感觉；意识",
+            "D": "机会"
           }
         }
       ],
@@ -5766,7 +6042,368 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "假定你是李华，你的英国笔友 Tom 在网上关注到一个有趣的现象：喝热水、吃火锅(hot pot)、学养生(八段锦 baduanjin，中医 traditional Chinese medicine，饮食均衡 a balanced diet...)等充满中国特色的生活方式，正受到全球年轻人的喜爱。中国式日常里的生活哲学被越来越多人认可，“在 2026 年做中国人很酷”也成为不少人的心声。Tom 对此兴趣浓厚，特意写信向你了解。请你用英语给 Tom 写一封电子邮件。内容包括：\n1. 分享你和家人的至少两项中国式日常生活习惯，简要说明其意义；\n2. 给出两条养成健康生活方式的具体建议。\n\n注意：\n(1) 词数 100 左右。\n(2) 可以适当增加细节，以使行文连贯；\n(3) 不得出现真实的人名、校名等相关信息。\n\nDear Tom,\nI'm glad to know that you're interested in the Chinese lifestyle. ________________________\nYours,\nLi Hua",
-      "modelEssay": "Dear Tom,\n\nI'm glad to know that you're interested in the Chinese lifestyle. In my family, we keep several simple yet meaningful habits every day. First, we always drink warm water or light tea instead of iced drinks, which helps protect our stomachs and keeps us energetic. Second, my parents and I often practice baduanjin together in the morning. This gentle traditional exercise helps us stretch our bodies, calm our minds, and stay close as a family.\n\nIf you'd like to build a healthier lifestyle, I have two suggestions for you. First, keep a balanced diet with more fresh vegetables and warm home-cooked meals. Second, go to bed early and try taking a short walk or doing baduanjin for fifteen minutes daily.\n\nI hope you will enjoy trying these healthy habits!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Tom,\n    I'm glad to know that you're interested in the Chinese lifestyle. Let me share two Chinese habits of my family.\n    First, we drink warm water instead of iced drinks, even in summer. It is good for our stomachs and keeps us healthy. Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning. It not only makes us stronger but also helps us relax.\n    Here are two suggestions for a healthier lifestyle. One is to keep a balanced diet with more vegetables and fruit. The other is to go to bed early and get enough sleep.\n    I'm sure you'll enjoy the Chinese way of life!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（回复笔友，介绍中国式生活习惯 + 提出健康建议）：本质是“介绍 + 建议”两块内容，装在书信格式里",
+          "audience": "英国笔友 Tom——他对“中国式生活方式”感兴趣，来信想了解；所以要讲清你家具体怎么做、为什么这样做，再给他可以照着做的建议",
+          "person": "介绍习惯用第一人称 we / my grandparents and I（题目要求写“你和家人”）；提建议时面向 Tom，用 One is to … / The other is to … 给出做法",
+          "tense": "全文一般现在时：介绍的是每天都有的习惯（drink, practice），说明意义和提建议讲的是常理（is good for, keeps, makes）",
+          "wordLimit": "词数 100 左右，“左右”按 90–110 词把握。题目印出了称呼、首句和落款，按书信作文的惯例不计入词数。正文 96 词；即使把首句的 11 个词也算进去，共 107 词，仍在要求之内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Tom,",
+            "I'm glad to know that you're interested in the Chinese lifestyle.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "过渡：承接已给出的首句，引出“我家的中国式习惯”",
+              "quote": "Let me share two Chinese habits of my family."
+            },
+            {
+              "point": "要点 1 · 习惯①：喝温水不喝冰饮",
+              "quote": "First, we drink warm water instead of iced drinks, even in summer."
+            },
+            {
+              "point": "要点 1 · 习惯①的意义：对胃好、保持健康",
+              "quote": "It is good for our stomachs and keeps us healthy."
+            },
+            {
+              "point": "要点 1 · 习惯②：和祖父母一起练八段锦",
+              "quote": "Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning."
+            },
+            {
+              "point": "要点 1 · 习惯②的意义：强身 + 放松",
+              "quote": "It not only makes us stronger but also helps us relax."
+            },
+            {
+              "point": "要点 2 · 建议①：保持均衡饮食（a balanced diet）",
+              "quote": [
+                "Here are two suggestions for a healthier lifestyle.",
+                "One is to keep a balanced diet with more vegetables and fruit."
+              ]
+            },
+            {
+              "point": "要点 2 · 建议②：早睡、睡足",
+              "quote": "The other is to go to bed early and get enough sleep."
+            },
+            {
+              "point": "结尾：回应 Tom 的兴趣",
+              "quote": "I'm sure you'll enjoy the Chinese way of life!"
+            }
+          ],
+          "notes": [
+            "习惯必须是“你和家人”的：用 we、my grandparents and I 作主语，不能只写“中国人喜欢……”。",
+            "“至少两项”习惯，每项都要“简要说明其意义”——意义漏写是这篇作文最常见的失分点。",
+            "题目给的英文要照用：baduanjin、a balanced diet、hot pot、traditional Chinese medicine；Tom 是英国人，baduanjin 后面用同位语 a traditional Chinese exercise 解释一下，他才看得懂。",
+            "建议要“两条”而且“具体”：One is to … The other is to … 各写一条可操作的做法，不要写 You should be healthy. 这样的空话。",
+            "首句接着横线写，不要重复首句的意思；称呼 Dear Tom, 和落款 Yours, Li Hua 照抄，不得出现真实的人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 第 1 段 · 开头",
+            "content": "已给出的首句 + 自己写 1 句过渡：Let me share two Chinese habits of my family.",
+            "purpose": "回应 Tom 的兴趣，并预告下面要讲“两个习惯”。"
+          },
+          {
+            "part": "第 2 段 · 习惯 + 意义（4 句，约 46 词）",
+            "content": "习惯①（喝温水）→ 意义 → 习惯②（练八段锦）→ 意义。First / Second 分层，每个习惯后紧跟一句意义。",
+            "purpose": "完成要点 1；“习惯 + 意义”成对出现，阅卷老师一眼就能找到。"
+          },
+          {
+            "part": "第 3 段 · 两条建议（3 句，约 32 词）",
+            "content": "总起句（Here are two suggestions …）→ 建议①均衡饮食 → 建议②早睡睡足。",
+            "purpose": "完成要点 2；用 One is to … The other is to … 与上一段的 First / Second 区分开，句式不重复。"
+          },
+          {
+            "part": "第 4 段 · 结尾 + 落款",
+            "content": "I'm sure you'll enjoy the Chinese way of life! + Yours, Li Hua（已给出）",
+            "purpose": "回扣 Tom 对中国生活方式的兴趣，书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接上首句，写一句过渡",
+            "detail": "首句已经说了“很高兴你对中国生活方式感兴趣”，横线处第一句就要把话题引到“我家”：Let me share two Chinese habits of my family.（让我和你分享我家的两个中国式习惯）。Let me do 语气亲切，适合写给笔友；two 先告诉 Tom 要讲几个，下面用 First / Second 展开就顺理成章。",
+            "write": "Let me share two Chinese habits of my family.",
+            "why": "过渡自然，又点明了“你和家人”“中国式习惯”两个关键词，切题。"
+          },
+          {
+            "title": "习惯①：喝温水——用 instead of 写出“中国特色”",
+            "detail": "题目提示里第一个就是“喝热水”。中国人和西方人的差别正在于：我们喝温水，而不是冰饮。用 instead of 把两者放在一起对比：we drink warm water instead of iced drinks（iced 冰镇的）；再加 even in summer（即使在夏天），一下就写出了这个习惯的“坚持”和特色。主语用 we，表示全家都这样做。",
+            "write": "First, we drink warm water instead of iced drinks, even in summer.",
+            "why": "对比让 Tom 立刻明白这个习惯特别在哪里；even in summer 是让内容更具体的小细节。"
+          },
+          {
+            "title": "紧跟一句写习惯①的意义",
+            "detail": "题目要求“简要说明其意义”，所以每个习惯后面紧跟一句意义。It 指代“喝温水”这件事：It is good for our stomachs（对胃有好处；be good for 对……有益）and keeps us healthy（keep + 宾语 + 形容词，让我们保持健康）。两个谓语 is 和 keeps 用 and 并列，主语都是 It，keeps 要加 -s。",
+            "write": "It is good for our stomachs and keeps us healthy.",
+            "why": "意义说得具体（对胃好），不是空泛的 It's good.；简单句写准确，比硬凑长句更稳。"
+          },
+          {
+            "title": "习惯②：练八段锦——用同位语给外国朋友解释",
+            "detail": "第二个习惯选题目里的八段锦（baduanjin），而且写清是“我和家人”一起做：my grandparents and I（把 I 放在最后，这是英语的礼貌习惯）。Tom 不知道 baduanjin 是什么，所以紧跟一个同位语 a traditional Chinese exercise（一种中国传统健身运动），两边用逗号隔开。时间状语 every morning 放在句末，说明这是每天的习惯。",
+            "write": "Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning.",
+            "why": "同位语解释中国特色事物，是“向外国朋友介绍中国文化”类作文的加分写法；主语直接体现“和家人”，紧扣要求。"
+          },
+          {
+            "title": "习惯②的意义：not only … but also … 写两层好处",
+            "detail": "八段锦既锻炼身体，又让人心情平静，用 not only … but also … 把两层意义放进一句：makes us stronger（make + 宾语 + 形容词比较级，让我们更强壮）和 helps us relax（help sb. do sth.，让我们放松）。前后都是“动词 + us + …”结构，整齐平行。",
+            "write": "It not only makes us stronger but also helps us relax.",
+            "why": "意义有身体、心理两个层面，内容充实；not only … but also … 是九年级的亮点句式，用得自然。"
+          },
+          {
+            "title": "转入建议：先总起，再用 One … The other … 分述",
+            "detail": "第二个要点是“两条养成健康生活方式的具体建议”。先用总起句 Here are two suggestions for a healthier lifestyle.（Here are + 复数名词，be 动词用 are）。两条建议用 One is to … The other is to …（两者中“一个……另一个……”），不定式作表语，和上一段的 First / Second 区分开。建议①用题目给的词组 keep a balanced diet，再用 with more vegetables and fruit 说清“怎么均衡”；建议②go to bed early and get enough sleep 同样具体可操作。",
+            "write": [
+              "Here are two suggestions for a healthier lifestyle.",
+              "One is to keep a balanced diet with more vegetables and fruit.",
+              "The other is to go to bed early and get enough sleep."
+            ],
+            "why": "两条建议数量准确、内容具体，读者可以直接照着做；总起句 + 分述，层次清楚。"
+          },
+          {
+            "title": "结尾一句回应 Tom 的兴趣，接上落款",
+            "detail": "Tom 是因为对中国生活方式感兴趣才来信的，结尾就回到这一点：I'm sure you'll enjoy the Chinese way of life!（我相信你会喜欢中国式生活方式的！）。I'm sure + 从句表达信心，语气热情。最后照抄落款 Yours, / Li Hua。",
+            "write": "I'm sure you'll enjoy the Chinese way of life!",
+            "why": "首尾呼应，书信语气亲切，格式完整。"
+          },
+          {
+            "title": "全文自查：要点、意义、时态、字数",
+            "detail": "交卷前逐项检查：① 两个习惯都是“我和家人”的，每个后面都有一句意义；② 建议正好两条，而且具体；③ 全文一般现在时，第三人称单数加 -s（It keeps / It makes / It helps）；④ 正文 96 词，在 90–110 词之间；⑤ 拼写：stomachs、traditional、practice、balanced、vegetables、suggestions；⑥ 称呼和落款照抄，没有真实人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确、丰富；行文连贯；格式正确，完全达到写作目的。本文两个要点、六处具体内容（两个习惯、两个意义、两条建议）都有对应句，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：两项“我和家人”的中国式习惯——喝温水（we drink warm water instead of iced drinks）、和祖父母练八段锦（my grandparents and I practice baduanjin），每项后都有意义句（good for our stomachs; makes us stronger, helps us relax）。要点 2：两条具体建议——keep a balanced diet with more vegetables and fruit、go to bed early and get enough sleep。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。亮点结构自然分布：instead of 对比、同位语（baduanjin, a traditional Chinese exercise）、not only … but also …、make + 宾语 + 比较级、help sb. do sth.、One is to … The other is to …、I'm sure + 从句。题目给的 baduanjin、a balanced diet 用得准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "过渡句预告“两个习惯” → First / Second 分述习惯，每个习惯后紧跟意义 → Here are two suggestions 总起建议，One / The other 分述 → 结尾回应 Tom 的兴趣。衔接词不重复，层次清楚。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、首句、落款与题目一致，电子邮件格式完整；对笔友语气亲切自然（Let me share …, I'm sure you'll …）。介绍习惯、说明道理统一用一般现在时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 96 词（称呼、首句、落款不计），符合“100 词左右”；只写“我和爷爷奶奶”，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Chinese people like drinking hot water.",
+            "right": "First, we drink warm water instead of iced drinks, even in summer.",
+            "why": "题目要求分享“你和家人”的习惯，主语要用 we / my family / my grandparents and I，不能泛泛地写“中国人”。"
+          },
+          {
+            "wrong": "We drink warm water every day.（后面没有下文）",
+            "right": "… It is good for our stomachs and keeps us healthy.",
+            "why": "要点 1 包括“简要说明其意义”，只写习惯不写意义等于漏掉半个要点。"
+          },
+          {
+            "wrong": "We drink warm water instead of drink iced drinks.",
+            "right": "We drink warm water instead of iced drinks.",
+            "why": "instead of 是介词短语，后面接名词或动名词，不能接动词原形。"
+          },
+          {
+            "wrong": "Here is two suggestions. One is keep a balance diet.",
+            "right": "Here are two suggestions. One is to keep a balanced diet.",
+            "why": "Here be 后的主语是复数 suggestions，用 are；表语用不定式 to keep；“均衡的”是 balanced。"
+          },
+          {
+            "wrong": "You should be healthy and happy every day.",
+            "right": "The other is to go to bed early and get enough sleep.",
+            "why": "题目要的是“具体建议”，要写出可以照着做的动作，空泛的祝愿不算建议。"
+          },
+          {
+            "wrong": "I and my grandparents practice baduanjin every morning.",
+            "right": "My grandparents and I practice baduanjin every morning.",
+            "why": "几个人并列作主语时，英语习惯把 I 放在最后，表示礼貌。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "share",
+            "pos": "v.",
+            "zh": "分享",
+            "note": "share sth. with sb.",
+            "inEssay": "Let me share two Chinese habits",
+            "inEssayZh": "让我来分享两个中国式习惯"
+          },
+          {
+            "w": "habit",
+            "pos": "n.",
+            "zh": "习惯",
+            "inEssay": "two Chinese habits of my family",
+            "inEssayZh": "我们家的两个中国式习惯"
+          },
+          {
+            "w": "instead of",
+            "pos": "phr.",
+            "zh": "代替；而不是",
+            "note": "后接名词或动名词",
+            "inEssay": "warm water instead of iced drinks",
+            "inEssayZh": "温水而不是冰饮"
+          },
+          {
+            "w": "iced",
+            "pos": "adj.",
+            "zh": "加冰的；冰镇的",
+            "inEssay": "iced drinks",
+            "inEssayZh": "冰饮"
+          },
+          {
+            "w": "even",
+            "pos": "adv.",
+            "zh": "甚至；即使",
+            "inEssay": "even in summer",
+            "inEssayZh": "即使在夏天"
+          },
+          {
+            "w": "be good for",
+            "pos": "phr.",
+            "zh": "对……有益",
+            "note": "反义 be bad for",
+            "inEssay": "It is good for our stomachs",
+            "inEssayZh": "它对我们的胃有好处"
+          },
+          {
+            "w": "keep sb. healthy",
+            "pos": "phr.",
+            "zh": "使某人保持健康",
+            "note": "keep + 宾语 + 形容词",
+            "inEssay": "keeps us healthy",
+            "inEssayZh": "让我们保持健康"
+          },
+          {
+            "w": "practice",
+            "pos": "v.",
+            "zh": "练习；从事（某项运动）",
+            "inEssay": "practice baduanjin",
+            "inEssayZh": "练八段锦"
+          },
+          {
+            "w": "traditional",
+            "pos": "adj.",
+            "zh": "传统的",
+            "note": "tradition n. 传统",
+            "inEssay": "a traditional Chinese exercise",
+            "inEssayZh": "一种中国传统健身运动"
+          },
+          {
+            "w": "not only … but also …",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "not only makes us stronger … but also helps us relax",
+            "inEssayZh": "不仅让我们更强壮，还能帮助我们放松"
+          },
+          {
+            "w": "relax",
+            "pos": "v.",
+            "zh": "放松",
+            "note": "help sb. (to) do sth.",
+            "inEssay": "helps us relax",
+            "inEssayZh": "帮助我们放松"
+          },
+          {
+            "w": "suggestion",
+            "pos": "n.",
+            "zh": "建议",
+            "note": "可数名词；suggest v.",
+            "inEssay": "two suggestions for a healthier lifestyle",
+            "inEssayZh": "关于更健康生活方式的两条建议"
+          },
+          {
+            "w": "one … the other …",
+            "pos": "phr.",
+            "zh": "（两者中）一个……另一个……",
+            "inEssay": "One is to keep … The other is to go to bed early",
+            "inEssayZh": "一是保持……二是早点睡觉"
+          },
+          {
+            "w": "keep a balanced diet",
+            "pos": "phr.",
+            "zh": "保持均衡的饮食",
+            "note": "diet 饮食",
+            "inEssay": "keep a balanced diet",
+            "inEssayZh": "保持均衡的饮食"
+          },
+          {
+            "w": "get enough sleep",
+            "pos": "phr.",
+            "zh": "保证充足的睡眠",
+            "note": "sleep 作名词不可数",
+            "inEssay": "get enough sleep",
+            "inEssayZh": "保证充足的睡眠"
+          },
+          {
+            "w": "be sure (that) …",
+            "pos": "phr.",
+            "zh": "确信……；相信……",
+            "inEssay": "I'm sure you'll enjoy",
+            "inEssayZh": "我相信你会喜欢"
+          },
+          {
+            "w": "way of life",
+            "pos": "phr.",
+            "zh": "生活方式",
+            "note": "= lifestyle",
+            "inEssay": "the Chinese way of life",
+            "inEssayZh": "中国式的生活方式"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "First, we drink warm water instead of iced drinks, even in summer.",
+            "zh": "第一，我们喝温水而不喝冰饮，即使在夏天也是如此。",
+            "pattern": "We do A instead of B, even …",
+            "note": "instead of 对比出“中国特色”，even 强调坚持。迁移：We walk to school instead of taking the bus, even on rainy days."
+          },
+          {
+            "en": "Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning.",
+            "zh": "第二，我和爷爷奶奶每天早上都练八段锦，这是一种中国传统健身运动。",
+            "pattern": "主语 + 动词 + 中国特色事物, a traditional Chinese …（同位语解释）, + 时间",
+            "note": "给外国人介绍中国文化时，在拼音词后加同位语解释。迁移：We eat zongzi, a traditional Chinese food, at the Dragon Boat Festival."
+          },
+          {
+            "en": "It not only makes us stronger but also helps us relax.",
+            "zh": "它不仅让我们的身体更强壮，还能帮助我们放松身心。",
+            "pattern": "It not only makes sb. + 比较级 but also helps sb. do sth.",
+            "note": "说明“意义”时写两层好处，内容更充实。迁移：Reading not only makes us wiser but also helps us relax."
+          },
+          {
+            "en": "One is to keep a balanced diet with more vegetables and fruit.",
+            "zh": "一是保持均衡的饮食，多吃蔬菜和水果。",
+            "pattern": "One is to do … The other is to do …",
+            "note": "列两条建议、两个原因时使用，比 First / Second 更紧凑。迁移：I have two dreams. One is to be a doctor. The other is to travel around the world."
+          },
+          {
+            "en": "I'm sure you'll enjoy the Chinese way of life!",
+            "zh": "我相信你会喜欢上中国式的生活方式的！",
+            "pattern": "I'm sure (that) + 从句",
+            "note": "书信结尾表达信心和祝愿。迁移：I'm sure you'll have a good time in Jinan!"
+          }
+        ],
+        "officialNote": "原参考范文正文 118 词（不含称呼、已给出的首句和落款），超出“100 词左右”；第二条建议里同时写了早睡和每天散步或练八段锦两件事，两条建议的界限不够清楚。本范文正文 96 词，两个习惯各配一句意义，两条建议用 One is to … The other is to … 分开写，各自具体可操作。",
+        "wordCount": "正文 96 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -5777,7 +6414,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'm glad to know that you're interested in the Chinese lifestyle.",
-          "zh": "得知你对中国人的生活方式感兴趣，我很高兴。",
+          "zh": "很高兴得知你对中国人的生活方式感兴趣。",
           "words": [
             {
               "w": "be interested in",
@@ -5793,23 +6430,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In my family, we keep several simple yet meaningful habits every day.",
-          "zh": "在我家，我们每天都保持着几个简单却很有意义的习惯。",
+          "en": "Let me share two Chinese habits of my family.",
+          "zh": "让我来和你分享我们家的两个中国式生活习惯吧。",
           "words": [
             {
-              "w": "several",
-              "pos": "adj.",
-              "zh": "几个；若干"
-            },
-            {
-              "w": "yet",
-              "pos": "conj.",
-              "zh": "然而；但是"
-            },
-            {
-              "w": "meaningful",
-              "pos": "adj.",
-              "zh": "有意义的"
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
             },
             {
               "w": "habit",
@@ -5819,14 +6446,14 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "First, we always drink warm water or light tea instead of iced drinks, which helps protect our stomachs and keeps us energetic.",
-          "zh": "第一，我们总是喝温水或淡茶，而不喝冰饮，这有助于保护我们的肠胃，让我们精力充沛。",
+          "para": 3,
+          "en": "First, we drink warm water instead of iced drinks, even in summer.",
+          "zh": "第一，我们喝温水而不喝冰饮，即使在夏天也是如此。",
           "words": [
             {
-              "w": "light",
+              "w": "warm",
               "pos": "adj.",
-              "zh": "（茶）淡的"
+              "zh": "温暖的；温热的"
             },
             {
               "w": "instead of",
@@ -5837,50 +6464,45 @@ window.JINAN_PAPERS.push({
               "w": "iced",
               "pos": "adj.",
               "zh": "加冰的；冰镇的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It is good for our stomachs and keeps us healthy.",
+          "zh": "这对我们的胃有好处，能让我们保持健康。",
+          "words": [
             {
-              "w": "protect",
-              "pos": "v.",
-              "zh": "保护"
+              "w": "be good for",
+              "pos": "phr.",
+              "zh": "对……有益"
             },
             {
               "w": "stomach",
               "pos": "n.",
-              "zh": "胃；肚子"
+              "zh": "胃"
             },
             {
-              "w": "energetic",
-              "pos": "adj.",
-              "zh": "精力充沛的"
+              "w": "keep sb. healthy",
+              "pos": "phr.",
+              "zh": "使某人保持健康"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "Second, my parents and I often practice baduanjin together in the morning.",
-          "zh": "第二，我和爸爸妈妈早上经常一起练八段锦。",
+          "para": 3,
+          "en": "Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning.",
+          "zh": "第二，我和爷爷奶奶每天早上都练八段锦，这是一种中国传统健身运动。",
           "words": [
+            {
+              "w": "grandparent",
+              "pos": "n.",
+              "zh": "（外）祖父；（外）祖母"
+            },
             {
               "w": "practice",
               "pos": "v.",
-              "zh": "练习"
-            },
-            {
-              "w": "together",
-              "pos": "adv.",
-              "zh": "一起"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "This gentle traditional exercise helps us stretch our bodies, calm our minds, and stay close as a family.",
-          "zh": "这项柔和的传统运动帮助我们舒展身体、平静心情，也让我们一家人更加亲密。",
-          "words": [
-            {
-              "w": "gentle",
-              "pos": "adj.",
-              "zh": "温和的；柔和的"
+              "zh": "练习；从事（某项运动）"
             },
             {
               "w": "traditional",
@@ -5888,123 +6510,125 @@ window.JINAN_PAPERS.push({
               "zh": "传统的"
             },
             {
-              "w": "stretch",
-              "pos": "v.",
-              "zh": "伸展"
-            },
-            {
-              "w": "calm",
-              "pos": "v.",
-              "zh": "使平静"
-            },
-            {
-              "w": "stay close",
-              "pos": "phr.",
-              "zh": "保持亲密"
+              "w": "exercise",
+              "pos": "n.",
+              "zh": "运动；锻炼"
             }
           ]
         },
         {
           "para": 3,
-          "en": "If you'd like to build a healthier lifestyle, I have two suggestions for you.",
-          "zh": "如果你想养成更健康的生活方式，我有两条建议给你。",
+          "en": "It not only makes us stronger but also helps us relax.",
+          "zh": "它不仅让我们的身体更强壮，还能帮助我们放松身心。",
           "words": [
             {
-              "w": "build",
+              "w": "not only ... but also ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "强壮的"
+            },
+            {
+              "w": "relax",
               "pos": "v.",
-              "zh": "建立；养成"
+              "zh": "放松"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Here are two suggestions for a healthier lifestyle.",
+          "zh": "关于更健康的生活方式，我给你两条建议。",
+          "words": [
+            {
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议"
             },
             {
               "w": "healthy",
               "pos": "adj.",
               "zh": "健康的（比较级 healthier）"
-            },
-            {
-              "w": "suggestion",
-              "pos": "n.",
-              "zh": "建议"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "First, keep a balanced diet with more fresh vegetables and warm home-cooked meals.",
-          "zh": "第一，保持均衡的饮食，多吃新鲜蔬菜和热乎乎的家常饭菜。",
+          "para": 4,
+          "en": "One is to keep a balanced diet with more vegetables and fruit.",
+          "zh": "一是保持均衡的饮食，多吃蔬菜和水果。",
           "words": [
             {
-              "w": "a balanced diet",
-              "pos": "phr.",
-              "zh": "均衡的饮食"
+              "w": "balanced",
+              "pos": "adj.",
+              "zh": "均衡的；平衡的"
             },
             {
-              "w": "fresh",
-              "pos": "adj.",
-              "zh": "新鲜的"
+              "w": "diet",
+              "pos": "n.",
+              "zh": "饮食"
             },
             {
               "w": "vegetable",
               "pos": "n.",
               "zh": "蔬菜"
-            },
-            {
-              "w": "home-cooked",
-              "pos": "adj.",
-              "zh": "家里做的"
-            },
-            {
-              "w": "meal",
-              "pos": "n.",
-              "zh": "一餐；饭菜"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Second, go to bed early and try taking a short walk or doing baduanjin for fifteen minutes daily.",
-          "zh": "第二，早点睡觉，并试着每天花十五分钟散散步或者练练八段锦。",
+          "para": 4,
+          "en": "The other is to go to bed early and get enough sleep.",
+          "zh": "二是早点睡觉，保证充足的睡眠。",
           "words": [
+            {
+              "w": "one ... the other ...",
+              "pos": "phr.",
+              "zh": "（两者中）一个……另一个……"
+            },
             {
               "w": "go to bed",
               "pos": "phr.",
               "zh": "上床睡觉"
             },
             {
-              "w": "try doing sth",
-              "pos": "phr.",
-              "zh": "尝试做某事"
+              "w": "enough",
+              "pos": "adj.",
+              "zh": "足够的；充足的"
             },
             {
-              "w": "take a walk",
-              "pos": "phr.",
-              "zh": "散步"
-            },
-            {
-              "w": "daily",
-              "pos": "adv.",
-              "zh": "每天"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "I hope you will enjoy trying these healthy habits!",
-          "zh": "希望你会喜欢尝试这些健康的习惯！",
-          "words": [
-            {
-              "w": "enjoy doing sth",
-              "pos": "phr.",
-              "zh": "喜欢做某事"
+              "w": "sleep",
+              "pos": "n.",
+              "zh": "睡眠"
             }
           ]
         },
         {
           "para": 5,
+          "en": "I'm sure you'll enjoy the Chinese way of life!",
+          "zh": "我相信你会喜欢上中国式的生活方式的！",
+          "words": [
+            {
+              "w": "be sure",
+              "pos": "phr.",
+              "zh": "确信；相信"
+            },
+            {
+              "w": "way of life",
+              "pos": "phr.",
+              "zh": "生活方式"
+            }
+          ]
+        },
+        {
+          "para": 6,
           "en": "Yours,",
           "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 5,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -6014,13 +6638,13 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "假定你是李华，你的英国笔友 Tom 在网上关注到一个有趣的现象：喝热水、吃火锅(hot pot)、学养生(八段锦 baduanjin，中医 traditional Chinese medicine，饮食均衡 a balanced diet...)等充满中国特色的生活方式，正受到全球年轻人的喜爱。中国式日常里的生活哲学被越来越多人认可，“在 2026 年做中国人很酷”也成为不少人的心声。Tom 对此兴趣浓厚，特意写信向你了解。请你用英语给 Tom 写一封电子邮件。内容包括：\n1. 分享你和家人的至少两项中国式日常生活习惯，简要说明其意义；\n2. 给出两条养成健康生活方式的具体建议。\n\n注意：\n(1) 词数 100 左右。\n(2) 可以适当增加细节，以使行文连贯；\n(3) 不得出现真实的人名、校名等相关信息。\n\nDear Tom,\nI'm glad to know that you're interested in the Chinese lifestyle. ________________________\nYours,\nLi Hua",
-          "answer": "Dear Tom,\n\nI'm glad to know that you're interested in the Chinese lifestyle. In my family, we keep several simple yet meaningful habits every day. First, we always drink warm water or light tea instead of iced drinks, which helps protect our stomachs and keeps us energetic. Second, my parents and I often practice baduanjin together in the morning. This gentle traditional exercise helps us stretch our bodies, calm our minds, and stay close as a family.\n\nIf you'd like to build a healthier lifestyle, I have two suggestions for you. First, keep a balanced diet with more fresh vegetables and warm home-cooked meals. Second, go to bed early and try taking a short walk or doing baduanjin for fifteen minutes daily.\n\nI hope you will enjoy trying these healthy habits!\n\nYours,\nLi Hua",
+          "answer": "Dear Tom,\n    I'm glad to know that you're interested in the Chinese lifestyle. Let me share two Chinese habits of my family.\n    First, we drink warm water instead of iced drinks, even in summer. It is good for our stomachs and keeps us healthy. Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning. It not only makes us stronger but also helps us relax.\n    Here are two suggestions for a healthier lifestyle. One is to keep a balanced diet with more vegetables and fruit. The other is to go to bed early and get enough sleep.\n    I'm sure you'll enjoy the Chinese way of life!\nYours,\nLi Hua",
           "score": 25,
           "knowledgePoint": "书面表达 · 电子邮件（介绍中国式生活习惯 + 提出健康建议）",
-          "analysis": "**① 审题**：文体是给英国笔友 Tom 的电子邮件，开头句“I'm glad to know that you're interested in the Chinese lifestyle.”和落款“Yours, Li Hua”已给出；以第一人称为主，介绍习惯用一般现在时。要点两条，缺一不可：① 至少两项“你和家人”的中国式日常生活习惯，并简要说明其意义；② 两条养成健康生活方式的具体建议。\n**② 结构**：第一段承接开头句，总起“我家有一些简单而有意义的习惯”；第二部分用 First / Second 介绍两项习惯（喝温水或淡茶、一起练八段锦），每项后面说明意义（保护肠胃、精力充沛；舒展身体、平静心情、增进亲情）；第三段用 If you'd like to build a healthier lifestyle, I have two suggestions for you. 引出两条建议（均衡饮食、早睡并每天散步或练八段锦）；最后一句表达祝愿。\n**③ 语言**：instead of 表对比，which helps ... and keeps ... 用非限制性定语从句说明意义，help sb do sth 连用三个并列动词，try doing sth 提建议；First / Second 两次使用，层次清楚。\n范文约 130 词，考场上可适当压缩到 100 词左右。",
+          "analysis": "**① 审题**：给英国笔友 Tom 的电子邮件，称呼、首句和落款已给出；第一人称，全文一般现在时；词数 100 左右，不得出现真实人名、校名。\n**② 要点**：① 至少两项“你和家人”的中国式习惯 + 意义（喝温水不喝冰饮——对胃好；和爷爷奶奶每天练八段锦——强身又放松）；② 两条具体的健康建议（保持均衡饮食、早睡睡足）。\n**③ 结构**：首句 + 过渡句 → First / Second 写习惯和意义 → Here are two suggestions … One is to … The other is to … → I'm sure you'll enjoy the Chinese way of life!\n**④ 语言**：instead of 对比；同位语 baduanjin, a traditional Chinese exercise；not only makes us stronger but also helps us relax；One is to … The other is to …。",
           "handout": {
-            "core": "两项习惯 + 意义，两条建议，一项都不能少。",
-            "trap": "习惯要写“你和家人”的，不能只写自己；建议要具体，不能只写 be healthy。",
+            "core": "两项“我和家人”的习惯 + 各自意义，两条具体建议，一项都不能少。",
+            "trap": "主语写成泛泛的 Chinese people、习惯后面漏写意义、建议只写 be healthy，都会丢要点分。",
             "vocab": [
               "lifestyle n. 生活方式",
               "a balanced diet 均衡的饮食",
@@ -6033,29 +6657,30 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "书面表达《给笔友介绍中国式健康生活》满分攻略",
         "corePoints": [
-          "审题要点：文体是电子邮件（开头 Dear Tom 和结尾 Yours, Li Hua 已给出）；人称以第一人称为主，介绍习惯用一般现在时；两个要点缺一不可：① 至少两项“你和家人”的中国式日常生活习惯 + 简要说明其意义；② 两条养成健康生活方式的具体建议。",
-          "结构：第一段承接已给出的开头句，总起“我家有一些简单而有意义的习惯”；第二部分用 First / Second 介绍两项习惯，每项后用 which helps ... / This ... helps us ... 说明意义；第三段用 If you'd like to ..., I have two suggestions for you. 引出两条建议；最后一句表达祝愿。",
-          "高分句型：... instead of ...（而不是）；which helps protect our stomachs and keeps us energetic（非限制性定语从句说明意义）；help sb do sth；If you'd like to build a healthier lifestyle, ...；try doing sth；I hope you will enjoy ...。",
-          "范文亮点：习惯选材紧扣题目提示（喝热水、八段锦），意义写得具体（保护肠胃、精力充沛、舒展身体、平静心情、增进亲情）；建议可操作（多吃新鲜蔬菜和家常菜、早睡、每天散步或练八段锦十五分钟）。",
-          "可替换素材：eat hot pot with family 一家人吃火锅（热闹团圆、增进感情）；traditional Chinese medicine 中医；get up early and go to bed early 早睡早起；take a walk after dinner 饭后散步。"
+          "审题：给英国笔友 Tom 的电子邮件，称呼、首句（I'm glad to know that you're interested in the Chinese lifestyle.）和落款已给出；全文一般现在时。两个要点缺一不可：① 至少两项“你和家人”的中国式日常习惯 + 简要说明意义；② 两条养成健康生活方式的具体建议。",
+          "结构：首句 + 过渡（Let me share two Chinese habits of my family.）→ First 习惯① + 意义 → Second 习惯② + 意义 → Here are two suggestions … One is to … The other is to … → 结尾 I'm sure you'll enjoy the Chinese way of life!",
+          "习惯 + 意义成对写：First, we drink warm water instead of iced drinks, even in summer. It is good for our stomachs and keeps us healthy. / Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning. It not only makes us stronger but also helps us relax.",
+          "建议要具体：One is to keep a balanced diet with more vegetables and fruit. The other is to go to bed early and get enough sleep.",
+          "易错点：习惯的主语要是“我和家人”；instead of 后接名词或动名词；Here are two suggestions；a balanced diet；My grandparents and I（I 放最后）。"
         ],
         "vocabulary": [
           "lifestyle 生活方式",
+          "share 分享",
           "habit 习惯",
-          "meaningful 有意义的",
-          "light tea 淡茶",
+          "instead of 而不是",
           "iced drink 冰饮",
-          "protect one's stomach 保护肠胃",
-          "energetic 精力充沛的",
+          "be good for 对……有益",
+          "stomach 胃",
+          "practice 练习",
           "baduanjin 八段锦",
-          "stretch 伸展",
-          "calm one's mind 使内心平静",
-          "a balanced diet 均衡的饮食",
-          "home-cooked meal 家常饭菜",
+          "traditional 传统的",
+          "relax 放松",
           "suggestion 建议",
-          "hot pot 火锅"
+          "a balanced diet 均衡的饮食",
+          "get enough sleep 保证充足的睡眠",
+          "way of life 生活方式"
         ],
-        "tips": "范文约 130 词，供学习结构与句型；考场上控制在 100 词左右，可把每项习惯的意义压缩成一个 which 从句。baduanjin 等词直接使用题目给出的写法；文中不要出现真实的人名、校名。"
+        "tips": "每个习惯后面都要紧跟一句意义，建议正好两条且具体。正文 90–110 词为宜（称呼、首句、落款不计）；baduanjin 等词照用题目给的写法，不要出现真实的人名、校名。"
       }
     }
   ]

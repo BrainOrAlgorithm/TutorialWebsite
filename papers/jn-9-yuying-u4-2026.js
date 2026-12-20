@@ -73,6 +73,13 @@ window.JINAN_PAPERS.push({
               "advice 建议（不可数）",
               "immediately 立刻"
             ]
+          },
+          "stemZh": "短文中提到了多少条建议？",
+          "optionsZh": {
+            "A": "一条。",
+            "B": "三条。",
+            "C": "五条。",
+            "D": "六条。"
           }
         },
         {
@@ -108,6 +115,13 @@ window.JINAN_PAPERS.push({
               "information 信息",
               "immediately 立刻；马上"
             ]
+          },
+          "stemZh": "第 2 段中“▲”处应填入哪一项？",
+          "optionsZh": {
+            "A": "你好，Carlos。",
+            "B": "你好！（初次见面时的问候）",
+            "C": "你好，我是 Sophia。",
+            "D": "很高兴见到你。"
           }
         },
         {
@@ -143,6 +157,13 @@ window.JINAN_PAPERS.push({
               "break ... into ... 把……分成……",
               "part 部分"
             ]
+          },
+          "stemZh": "根据短文，我们怎样才能更容易地记住一个大数字？",
+          "optionsZh": {
+            "A": "通过把它存进电脑里。",
+            "B": "通过和朋友讨论它。",
+            "C": "通过把它拆分成几个小部分。",
+            "D": "通过在睡觉前复习它。"
           }
         },
         {
@@ -179,6 +200,13 @@ window.JINAN_PAPERS.push({
               "through 通过",
               "fall asleep 入睡"
             ]
+          },
+          "stemZh": "我们可以从这篇短文中了解到什么？",
+          "optionsZh": {
+            "A": "公式能帮助我们快速学东西。",
+            "B": "复习信息能帮助我们入睡。",
+            "C": "人类可以借助电脑提高记忆力。",
+            "D": "和朋友讨论能帮助我们记住东西。"
           }
         },
         {
@@ -215,6 +243,13 @@ window.JINAN_PAPERS.push({
               "advice 建议",
               "improve 提高"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了帮助我们记住所有的事情。",
+            "B": "为了告诉我们为什么我们容易忘事。",
+            "C": "为了向我们展示电脑是如何记住东西的。",
+            "D": "为了向我们提供关于如何提高记忆力的建议。"
           }
         }
       ],
@@ -592,6 +627,13 @@ window.JINAN_PAPERS.push({
               "childhood 童年",
               "shore 岸边"
             ]
+          },
+          "stemZh": "第一段中画线词 paradise 是什么意思？",
+          "optionsZh": {
+            "A": "一个非常快乐的地方。",
+            "B": "一个危险的地方。",
+            "C": "一栋教学楼。",
+            "D": "一种鱼。"
           }
         },
         {
@@ -627,6 +669,13 @@ window.JINAN_PAPERS.push({
               "let sb do sth 让某人（某物）做某事",
               "fish tank 鱼缸"
             ]
+          },
+          "stemZh": "作者和爷爷是怎样处理他们钓到的鱼的？",
+          "optionsZh": {
+            "A": "他们把它做成了晚饭。",
+            "B": "他们把它放进了鱼缸里。",
+            "C": "他们把它放回了河里。",
+            "D": "他们把它送给了邻居。"
           }
         },
         {
@@ -662,6 +711,13 @@ window.JINAN_PAPERS.push({
               "recall 回想起",
               "accept 接受"
             ]
+          },
+          "stemZh": "作者对家乡的变化可能有什么感受？",
+          "optionsZh": {
+            "A": "他对所有的变化都很生气。",
+            "B": "他对新建的高楼很满意。",
+            "C": "他有些失落，但接受了这些变化。",
+            "D": "他不在乎这些变化。"
           }
         },
         {
@@ -697,6 +753,13 @@ window.JINAN_PAPERS.push({
               "keep doing sth 不断做某事",
               "forever 永远"
             ]
+          },
+          "stemZh": "作者从爷爷那里学到了什么？",
+          "optionsZh": {
+            "A": "忘掉过去。",
+            "B": "生活总是一成不变的。",
+            "C": "对过去心怀感恩。",
+            "D": "生活就像他家乡的新建筑一样。"
           }
         },
         {
@@ -732,6 +795,13 @@ window.JINAN_PAPERS.push({
               "memory 记忆",
               "forever 永远"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "钓鱼是一项需要学习的重要技能。",
+            "B": "童年的回忆会永远伴随着我们。",
+            "C": "城市不应该建在河流附近。",
+            "D": "祖父母比父母更有智慧。"
           }
         }
       ],
@@ -1149,6 +1219,13 @@ window.JINAN_PAPERS.push({
               "enjoyable 有乐趣的",
               "require 需要"
             ]
+          },
+          "stemZh": "为什么拼贴画又流行起来了？",
+          "optionsZh": {
+            "A": "它令人放松又充满乐趣。",
+            "B": "它需要专门的训练。",
+            "C": "它既有用又有挑战性。",
+            "D": "它需要昂贵的材料。"
           }
         },
         {
@@ -1185,6 +1262,13 @@ window.JINAN_PAPERS.push({
               "move around 挪来挪去",
               "several times 好几次"
             ]
+          },
+          "stemZh": "第 5 段中画线词 fluid 是什么意思？",
+          "optionsZh": {
+            "A": "无聊的。",
+            "B": "自然的。",
+            "C": "变化的。",
+            "D": "奇怪的。"
           }
         },
         {
@@ -1221,7 +1305,8 @@ window.JINAN_PAPERS.push({
               "map out 排布；规划",
               "glue 胶水；用胶水粘"
             ]
-          }
+          },
+          "stemZh": "根据文章，制作拼贴画的正确顺序是什么？\n①确定一个主题。　②把图片粘到纸上。　③在纸上排布图片。\n④剪下图片。　⑤准备好杂志。"
         },
         {
           "id": "34",
@@ -1257,6 +1342,13 @@ window.JINAN_PAPERS.push({
               "active 活跃的",
               "create 创作"
             ]
+          },
+          "stemZh": "关于拼贴画，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "它全都与日常生活有关。",
+            "B": "它几乎不需要想象力。",
+            "C": "电脑能帮上很大的忙。",
+            "D": "任何人都可以把它当作一项爱好。"
           }
         },
         {
@@ -1293,6 +1385,13 @@ window.JINAN_PAPERS.push({
               "simple 简单的",
               "discovery 发现"
             ]
+          },
+          "stemZh": "下列哪一项可以作为本文的合适标题？",
+          "optionsZh": {
+            "A": "一种简单的艺术形式",
+            "B": "一项重大发现",
+            "C": "一本特别的杂志",
+            "D": "一幅美丽的画"
           }
         }
       ],
@@ -1902,6 +2001,13 @@ window.JINAN_PAPERS.push({
               "take in 吸收",
               "give out 释放"
             ]
+          },
+          "stemZh": "是什么让城市比乡村地区更热？",
+          "optionsZh": {
+            "A": "水污染。",
+            "B": "城市建筑。",
+            "C": "强烈的阳光。",
+            "D": "废弃材料。"
           }
         },
         {
@@ -1938,6 +2044,13 @@ window.JINAN_PAPERS.push({
               "transpiration 蒸腾作用",
               "lower 降低"
             ]
+          },
+          "stemZh": "关于树木，第 3 段主要讲了什么？",
+          "optionsZh": {
+            "A": "它们如何减少温室气体。",
+            "B": "它们如何净化城市空气。",
+            "C": "它们如何给附近区域降温。",
+            "D": "它们如何保护环境。"
           }
         },
         {
@@ -1974,6 +2087,13 @@ window.JINAN_PAPERS.push({
               "influence 影响",
               "prediction 预测"
             ]
+          },
+          "stemZh": "作者为什么在第 4 段中列出数字？",
+          "optionsZh": {
+            "A": "为了收集树木覆盖的数据。",
+            "B": "为了说明树木的影响。",
+            "C": "为了赞扬研究人员的辛勤工作。",
+            "D": "为了对这种效应作出预测。"
           }
         },
         {
@@ -2010,6 +2130,13 @@ window.JINAN_PAPERS.push({
               "greenhouse gas 温室气体",
               "rather than 而不是"
             ]
+          },
+          "stemZh": "作者在最后两段中表达了什么观点？",
+          "optionsZh": {
+            "A": "需要更多的方案来减少热量。",
+            "B": "树木有助于解决所有问题。",
+            "C": "专家们已经做了足够的研究。",
+            "D": "绿地将会大大增加。"
           }
         },
         {
@@ -2046,6 +2173,13 @@ window.JINAN_PAPERS.push({
               "custom 风俗；习惯",
               "section （网站、报纸的）栏目"
             ]
+          },
+          "stemZh": "这篇文章可能选自网站的哪个栏目？",
+          "optionsZh": {
+            "A": "旅游。",
+            "B": "科技。",
+            "C": "风俗。",
+            "D": "环境。"
           }
         }
       ],
@@ -2593,31 +2727,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Or even just take a shower!"
+          "text": "Or even just take a shower!",
+          "zh": "或者甚至只是洗个澡！"
         },
         {
           "key": "B",
-          "text": "It's important to keep a healthy body."
+          "text": "It's important to keep a healthy body.",
+          "zh": "保持身体健康很重要。"
         },
         {
           "key": "C",
-          "text": "The role of exercise is really important too."
+          "text": "The role of exercise is really important too.",
+          "zh": "锻炼的作用也非常重要。"
         },
         {
           "key": "D",
-          "text": "Use your phone to help you memorize things."
+          "text": "Use your phone to help you memorize things.",
+          "zh": "用你的手机帮你记东西。"
         },
         {
           "key": "E",
-          "text": "To keep your brain in good condition, you need to use it."
+          "text": "To keep your brain in good condition, you need to use it.",
+          "zh": "要让你的大脑保持良好的状态，你就需要使用它。"
         },
         {
           "key": "F",
-          "text": "Try to avoid sugary foods such as cakes and milk chocolate."
+          "text": "Try to avoid sugary foods such as cakes and milk chocolate.",
+          "zh": "尽量避免吃蛋糕、牛奶巧克力之类的含糖食物。"
         },
         {
           "key": "G",
-          "text": "For your brain to work well, 7—9 hours of sleep is necessary."
+          "text": "For your brain to work well, 7—9 hours of sleep is necessary.",
+          "zh": "要让大脑良好地运转，7～9 小时的睡眠是必不可少的。"
         }
       ],
       "questions": [
@@ -3164,6 +3305,13 @@ window.JINAN_PAPERS.push({
               "school life 学校生活",
               "be over 结束"
             ]
+          },
+          "stemZh": "补全第 46 处对话：A：确实如此，Alice。______",
+          "optionsZh": {
+            "A": "你打算搬到哪里去？",
+            "B": "你在这里多久了？",
+            "C": "你觉得你的学校生活怎么样？",
+            "D": "我能为你做些什么？"
           }
         },
         {
@@ -3199,6 +3347,13 @@ window.JINAN_PAPERS.push({
               "so ... that ... 如此……以至于……",
               "worried 担心的"
             ]
+          },
+          "stemZh": "补全第 47 处对话：B：……我记得七年级时我学英语很吃力。______",
+          "optionsZh": {
+            "A": "我非常担心，以至于每天都不开心。",
+            "B": "听到这个消息我真的很难过。",
+            "C": "我的英语总能取得好成绩。",
+            "D": "我的英语进步了很多。"
           }
         },
         {
@@ -3234,6 +3389,13 @@ window.JINAN_PAPERS.push({
               "the secret to ……的秘诀",
               "solve 解决"
             ]
+          },
+          "stemZh": "补全第 48 处对话：B：______多亏了他的帮助，我找到了学好英语的秘诀。",
+          "optionsZh": {
+            "A": "我认为学英语很容易。",
+            "B": "King 老师给了我很多帮助。",
+            "C": "我可以自学。",
+            "D": "我每天都非常努力。"
           }
         },
         {
@@ -3269,6 +3431,13 @@ window.JINAN_PAPERS.push({
               "interesting 有趣的",
               "make sth adj. 使某物……"
             ]
+          },
+          "stemZh": "补全第 49 处对话：A：陈老师。B：______",
+          "optionsZh": {
+            "A": "你为什么喜欢他？",
+            "B": "你最喜欢的科目是什么？",
+            "C": "你是怎么知道的？",
+            "D": "你觉得她怎么样？"
           }
         },
         {
@@ -3304,6 +3473,13 @@ window.JINAN_PAPERS.push({
               "That's why ... 这就是……的原因",
               "perfect 完美的"
             ]
+          },
+          "stemZh": "补全第 50 处对话：B：我猜，这就是你数学这么好的原因吧。A：______他是我心目中完美的老师。",
+          "optionsZh": {
+            "A": "没关系。",
+            "B": "没问题。",
+            "C": "我不确定。",
+            "D": "当然了。"
           }
         }
       ],
@@ -3650,6 +3826,13 @@ window.JINAN_PAPERS.push({
               "catch the attention of 引起……的注意",
               "series 系列"
             ]
+          },
+          "stemZh": "第 51 空：她凭借自己的 TikTok 系列视频“Becoming Chinese”获得了全世界的______。",
+          "optionsZh": {
+            "A": "机会",
+            "B": "信任",
+            "C": "意义；意思",
+            "D": "注意；关注"
           }
         },
         {
@@ -3685,6 +3868,13 @@ window.JINAN_PAPERS.push({
               "degree 学位",
               "computer science 计算机科学"
             ]
+          },
+          "stemZh": "第 52 空：她从约翰斯·霍普金斯大学______，获得了计算机科学和数学学位。",
+          "optionsZh": {
+            "A": "阻止（prevent 的过去式）",
+            "B": "毕业（graduate 的过去式）",
+            "C": "听说；听到（hear 的过去式）",
+            "D": "借（borrow 的过去式）"
           }
         },
         {
@@ -3720,6 +3910,13 @@ window.JINAN_PAPERS.push({
               "expect 预料",
               "share 分享"
             ]
+          },
+          "stemZh": "第 53 空：后来，她开始分享有关中国文化的视频，并______走红了。",
+          "optionsZh": {
+            "A": "严肃地；认真地",
+            "B": "特别地；专门地",
+            "C": "出乎意料地",
+            "D": "仔细地；小心地"
           }
         },
         {
@@ -3755,6 +3952,13 @@ window.JINAN_PAPERS.push({
               "online star 网红",
               "film 拍摄"
             ]
+          },
+          "stemZh": "第 54 空：“我从来没有真正______成为网红。",
+          "optionsZh": {
+            "A": "记得（remember 的过去式）",
+            "B": "打算；想要（intend 的过去式）",
+            "C": "同意（agree 的过去式）",
+            "D": "拒绝（refuse 的过去式）"
           }
         },
         {
@@ -3790,6 +3994,13 @@ window.JINAN_PAPERS.push({
               "joke 开玩笑",
               "behind 在……背后"
             ]
+          },
+          "stemZh": "第 55 空：实际上，“Becoming Chinese”背后的点子既简单又______。",
+          "optionsZh": {
+            "A": "无聊的",
+            "B": "幸运的",
+            "C": "好玩的；爱开玩笑的",
+            "D": "温暖的"
           }
         },
         {
@@ -3825,6 +4036,13 @@ window.JINAN_PAPERS.push({
               "share 分享",
               "explain 解释"
             ]
+          },
+          "stemZh": "第 56 空：“那只是我和朋友们分享的______，”Sherry 解释说。",
+          "optionsZh": {
+            "A": "和平；平静",
+            "B": "幽默",
+            "C": "关心；照顾",
+            "D": "勇气"
           }
         },
         {
@@ -3860,6 +4078,13 @@ window.JINAN_PAPERS.push({
               "online 在网上",
               "go viral 走红"
             ]
+          },
+          "stemZh": "第 57 空：“有一天，我在网上______了它。",
+          "optionsZh": {
+            "A": "离开；留下（leave 的过去式）",
+            "B": "回答（answer 的过去式）",
+            "C": "发布；张贴（post 的过去式）",
+            "D": "接受（accept 的过去式）"
           }
         },
         {
@@ -3895,6 +4120,13 @@ window.JINAN_PAPERS.push({
               "hobby 爱好",
               "daily 日常的"
             ]
+          },
+          "stemZh": "第 58 空：这些日常的小______是不一样的。",
+          "optionsZh": {
+            "A": "习惯（habit 的复数）",
+            "B": "爱好（hobby 的复数）",
+            "C": "秘密（secret 的复数）",
+            "D": "技能（skill 的复数）"
           }
         },
         {
@@ -3930,6 +4162,13 @@ window.JINAN_PAPERS.push({
               "interested 感兴趣的",
               "make sb adj. 使某人……"
             ]
+          },
+          "stemZh": "第 59 空：这就让人们感到______，并产生了兴趣。”",
+          "optionsZh": {
+            "A": "担心的",
+            "B": "好奇的",
+            "C": "兴奋的",
+            "D": "满意的"
           }
         },
         {
@@ -3965,6 +4204,13 @@ window.JINAN_PAPERS.push({
               "accidentally 偶然地",
               "move 使感动"
             ]
+          },
+          "stemZh": "第 60 空：她走红之后，最让 Sherry 感动的是一位______发来的消息。",
+          "optionsZh": {
+            "A": "客人；嘉宾",
+            "B": "邻居",
+            "C": "伙伴；搭档",
+            "D": "陌生人"
           }
         },
         {
@@ -4000,6 +4246,13 @@ window.JINAN_PAPERS.push({
               "red envelope 红包",
               "Spring Festival 春节"
             ]
+          },
+          "stemZh": "第 61 空：她想给儿媳送一个红包，来表达她最好的______。",
+          "optionsZh": {
+            "A": "赞扬；表扬",
+            "B": "祝愿；祝福（wish 的复数）",
+            "C": "天赋；才能",
+            "D": "主意；想法（idea 的复数）"
           }
         },
         {
@@ -4035,6 +4288,13 @@ window.JINAN_PAPERS.push({
               "ask sb for help 向某人求助",
               "however 然而"
             ]
+          },
+          "stemZh": "第 62 空：于是她______向 Sherry 求助。",
+          "optionsZh": {
+            "A": "忘记（forget 的过去式）",
+            "B": "承诺；答应（promise 的过去式）",
+            "C": "决定（decide 的过去式）",
+            "D": "失败；未能（fail 的过去式）"
           }
         },
         {
@@ -4070,6 +4330,13 @@ window.JINAN_PAPERS.push({
               "topic 话题",
               "bridge 桥梁"
             ]
+          },
+          "stemZh": "第 63 空：……“Becoming Chinese”不仅是一个网络话题，______是一座帮助人们相互理解、拉近彼此距离的桥梁。",
+          "optionsZh": {
+            "A": "而且（not only … but … 不仅……而且……）；但是",
+            "B": "虽然；尽管",
+            "C": "所以；因此",
+            "D": "直到"
           }
         },
         {
@@ -4105,6 +4372,13 @@ window.JINAN_PAPERS.push({
               "social media 社交媒体",
               "openness 开放；包容"
             ]
+          },
+          "stemZh": "第 64 空：随着社交媒体和科技让世界变得更加______，Sherry 看到人们对中国文化越来越开放。",
+          "optionsZh": {
+            "A": "分开的；分离的",
+            "B": "相互连接的；有联系的",
+            "C": "被污染的",
+            "D": "拥挤的"
           }
         },
         {
@@ -4140,6 +4414,13 @@ window.JINAN_PAPERS.push({
               "communication 交流",
               "respect 尊重"
             ]
+          },
+          "stemZh": "第 65 空：“有了科技和信息共享，人们有了更多的______。",
+          "optionsZh": {
+            "A": "计划（plan 的复数）",
+            "B": "优势；好处（advantage 的复数）",
+            "C": "课；教训（lesson 的复数）",
+            "D": "交谈；对话（conversation 的复数）"
           }
         }
       ],
@@ -5534,49 +5815,49 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "很多同学在学习中会遇到记忆方面的困扰。校英文报正在举办征文活动，请你以 My Ways to Improve Memory 为题投稿。\n内容要点包括：\n1. 自身曾面临的记忆困境；\n2. 提升记忆力的个人实践方法（至少两种）；\n3. 呼吁大家开发大脑潜能。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名、校名。",
-          "answer": "My Ways to Improve Memory\n\nLike many students, I used to struggle with a poor memory. I often forgot English words and historical dates right before exams, which made me really anxious.\n\nFortunately, I have found two practical methods that work wonders for me. First, I connect new information with vivid stories or mind maps. Turning boring facts into colorful pictures makes them much easier to recall. Second, I review what I have learned regularly—especially for ten minutes before bed—and make sure I get 8 hours of quality sleep every night, as rest helps our brains organize memories.\n\nOur brains have amazing potential! Let's try smart memory strategies and unlock our brain power together!",
+          "answer": "My Ways to Improve Memory\n    I used to have a poor memory. I often forgot new words soon after learning them, which made me nervous before exams.\n    Luckily, I have found two ways that really work. First, I draw mind maps. I put the key points of each unit into a map with pictures and colors, so they are easier to remember. Second, I review regularly. I go over what I've learned before bed and again the next morning. Now I can remember things much better.\n    Our brains have great potential. Let's find the right ways to train our memory and make full use of our brains!",
           "score": 25,
           "knowledgePoint": "书面表达 · 话题作文（记忆困境 + 方法 + 呼吁）",
-          "analysis": "**① 审题**：题目 My Ways to Improve Memory（我提高记忆力的方法），为校英文报征文；内容三要点：① 自身曾面临的记忆困境；② 提升记忆力的个人实践方法（至少两种）；③ 呼吁大家开发大脑潜能。以第一人称为主，写过去的困境用一般过去时或 used to，写方法用一般现在时，呼吁用 Let's ...。词数 100 左右，不出现真实人名、校名。\n**② 结构**：第一段写困境：Like many students, I used to struggle with a poor memory. + 具体表现（考试前忘记单词和历史年代）+ 感受（anxious）。第二段写方法：Fortunately, I have found two practical methods ...，用 First / Second 分条写出两种方法，并说明它们为什么有效。第三段写呼吁：Our brains have amazing potential! Let's ...\n**③ 范文亮点**：used to struggle with、which 引导的非限制性定语从句、work wonders、动名词作主语（Turning boring facts into colorful pictures makes them much easier to recall）、宾语从句 what I have learned、make sure、as 引导的原因状语从句；方法可以化用本卷材料：阅读 A 篇的“睡前复习”、七选五的“充足睡眠”“多用大脑”。\n**④ 注意**：方法至少写两种并写清楚具体做法；结尾的呼吁句不能漏；范文约 110 词，考场上控制在 100 词左右。",
+          "analysis": "**① 审题**：校英文报征文，标题 My Ways to Improve Memory 已给出；三个要点：自身曾面临的记忆困境、至少两种亲身实践的提升方法、呼吁大家开发大脑潜能；100 词左右，不写真实人名、校名。\n**② 要点**：困境——以前记性差，新单词学完不久就忘，考前紧张；方法一——画思维导图，把每单元要点配上图画和颜色；方法二——定期复习，睡前一遍、第二天早上再一遍；效果——现在记得好多了；呼吁——大脑潜能巨大，Let's 找到正确方法、充分利用大脑。\n**③ 结构**：困境 → 方法（First / Second）→ 呼吁，三段对应三个要点。\n**④ 语言**：used to do 与 Now 对比；which 指代整句；ways that really work；what I've learned；make full use of；Let's …!。范文正文 102 词。",
           "handout": {
-            "core": "三段式：困境（used to struggle with ...）→ 两种方法（First ... Second ... + 原因）→ 呼吁（Let's ...）。",
-            "trap": "方法至少写两种并写具体；时态要分清：困境用过去时，方法用现在时；结尾别忘了呼吁句。",
+            "core": "困境（used to）→ 两种亲身实践的方法（做法 + 效果）→ 面向大家的呼吁（Let's …，扣住 potential）。",
+            "trap": "把“个人方法”写成对别人的建议、方法只有名称没有做法、漏写呼吁，都会失分。",
             "vocab": [
-              "struggle with 为……苦恼",
-              "work wonders 产生奇效",
-              "potential 潜能",
-              "unlock 释放；解锁"
+              "used to do 过去常常做",
+              "mind map 思维导图",
+              "go over 复习",
+              "potential n. 潜能",
+              "make full use of 充分利用"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达 · My Ways to Improve Memory 写作指导",
+        "title": "作文《My Ways to Improve Memory》· 审题、结构与高分句型",
         "corePoints": [
-          "审题要点：话题作文（校英文报征文），三个要点缺一不可——① 自身曾面临的记忆困境；② 提升记忆力的个人实践方法（至少两种）；③ 呼吁大家开发大脑潜能。以第一人称为主，词数 100 左右，文中不出现真实人名、校名。",
-          "时态：写过去的困境用一般过去时或 used to do；写现在坚持的方法用一般现在时（也可用现在完成时 I have found ...）；呼吁用 Let's ... / We should ... 。",
-          "结构：三段式。第一段困境（Like many students, I used to struggle with ... + 具体表现 + 感受）→ 第二段方法（Fortunately, I have found two practical methods ... First, ... Second, ...，每种方法后用一句话说明为什么有效）→ 第三段呼吁（Our brains have amazing potential! Let's ...）。",
-          "高分句型：used to struggle with（过去曾苦恼于）；which made me really anxious（which 引导非限制性定语从句）；work wonders（产生奇效）；动名词作主语 Turning ... into ... makes them much easier to recall；make sure + 从句；as 引导原因状语从句。",
-          "范文亮点：方法具体可操作（联想故事、思维导图、睡前十分钟复习、保证 8 小时睡眠），还能化用本卷材料——阅读 A 篇的“睡前复习”、七选五的“7～9 小时睡眠”“多用大脑”。"
+          "审题要点：① 校英文报征文，标题 My Ways to Improve Memory 已给出（不计词数）；② 三个要点：自身曾面临的记忆困境 + 至少两种亲身实践的方法 + 呼吁大家开发大脑潜能；③ 100 词左右，不写真实人名、校名。",
+          "结构：困境（I used to have a poor memory. 学了就忘，考前紧张）→ 方法（Luckily, I have found two ways that really work. First 画思维导图；Second 定期复习）→ 效果（Now I can remember things much better.）→ 呼吁（Our brains have great potential. Let's …!）。",
+          "时态：困境用 used to / 一般过去时；方法是现在的习惯，用一般现在时；呼吁用 Let's + 动词原形。",
+          "范文关键句：I often forgot new words soon after learning them, which made me nervous before exams.；I put the key points of each unit into a map with pictures and colors, so they are easier to remember.；Let's find the right ways to train our memory and make full use of our brains!",
+          "高分句型：used to do；which 指代整句；ways that really work；what I've learned；Let's do … and do …!"
         ],
         "vocabulary": [
-          "used to do 过去常常",
-          "struggle with 为……苦恼",
+          "used to do 过去常常做",
           "poor memory 记性差",
-          "anxious 焦虑的",
-          "practical 实用的",
-          "method 方法",
-          "work wonders 产生奇效",
-          "connect ... with ... 把……与……联系起来",
-          "vivid 生动的",
+          "soon after doing 在……之后不久",
+          "nervous 紧张的",
+          "luckily 幸运地",
+          "work 奏效",
           "mind map 思维导图",
-          "recall 回想起",
+          "key point 要点",
           "review 复习",
-          "make sure 确保",
+          "regularly 定期地",
+          "go over 复习",
           "potential 潜能",
-          "strategy 策略"
+          "train 训练",
+          "make full use of 充分利用"
         ],
-        "tips": "范文约 110 词，考场上控制在 100 词左右即可；两种方法一定要写具体（怎么做 + 为什么有用），结尾不要漏掉呼吁句。"
+        "tips": "方法要写“我自己怎么做”（I draw / I review），每种方法都配一句做法或效果；困境用 used to 写，结尾用 Now 呼应，今昔对比就出来了。呼吁要面向大家（Let's …），扣住 potential。正文 100 词左右（标题不计）。"
       },
       "translation": [
         {
@@ -5594,23 +5875,23 @@ window.JINAN_PAPERS.push({
               "w": "improve",
               "pos": "v.",
               "zh": "提高；改善"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "记忆力；记忆"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Like many students, I used to struggle with a poor memory.",
-          "zh": "和许多同学一样，我过去也曾为记性差而苦恼。",
+          "en": "I used to have a poor memory.",
+          "zh": "我以前记性很差。",
           "words": [
             {
-              "w": "used to do sth",
+              "w": "used to do",
               "pos": "phr.",
-              "zh": "过去常常（做某事）"
-            },
-            {
-              "w": "struggle with",
-              "pos": "phr.",
-              "zh": "为……而苦恼；努力应付"
+              "zh": "过去常常做；以前是……"
             },
             {
               "w": "poor",
@@ -5621,111 +5902,101 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I often forgot English words and historical dates right before exams, which made me really anxious.",
-          "zh": "我常常一到考试前就忘了英语单词和历史年代，这让我非常焦虑。",
+          "en": "I often forgot new words soon after learning them, which made me nervous before exams.",
+          "zh": "新单词常常是刚学完不久就忘了，这让我一到考试前就很紧张。",
           "words": [
             {
-              "w": "historical",
-              "pos": "adj.",
-              "zh": "历史的"
+              "w": "forget",
+              "pos": "v.",
+              "zh": "忘记（forget-forgot-forgotten）"
             },
             {
-              "w": "date",
-              "pos": "n.",
-              "zh": "日期；年代"
-            },
-            {
-              "w": "right before",
+              "w": "soon after",
               "pos": "phr.",
-              "zh": "就在……之前"
+              "zh": "在……之后不久"
             },
             {
-              "w": "anxious",
+              "w": "nervous",
               "pos": "adj.",
-              "zh": "焦虑的"
+              "zh": "紧张的；焦虑的"
+            },
+            {
+              "w": "exam",
+              "pos": "n.",
+              "zh": "考试"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Fortunately, I have found two practical methods that work wonders for me.",
-          "zh": "幸运的是，我找到了两种对我非常有效的实用方法。",
+          "en": "Luckily, I have found two ways that really work.",
+          "zh": "幸运的是，我找到了两个真正管用的方法。",
           "words": [
             {
-              "w": "fortunately",
+              "w": "luckily",
               "pos": "adv.",
               "zh": "幸运地"
             },
             {
-              "w": "practical",
-              "pos": "adj.",
-              "zh": "实用的"
+              "w": "find",
+              "pos": "v.",
+              "zh": "找到；发现（find-found-found）"
             },
             {
-              "w": "method",
-              "pos": "n.",
-              "zh": "方法"
-            },
-            {
-              "w": "work wonders",
-              "pos": "phr.",
-              "zh": "产生奇效"
+              "w": "work",
+              "pos": "v.",
+              "zh": "奏效；管用"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, I connect new information with vivid stories or mind maps.",
-          "zh": "第一，我把新知识和生动的故事或思维导图联系起来。",
+          "en": "First, I draw mind maps.",
+          "zh": "第一，我画思维导图。",
           "words": [
             {
-              "w": "connect ... with ...",
-              "pos": "phr.",
-              "zh": "把……与……联系起来"
-            },
-            {
-              "w": "vivid",
-              "pos": "adj.",
-              "zh": "生动的"
+              "w": "draw",
+              "pos": "v.",
+              "zh": "画"
             },
             {
               "w": "mind map",
-              "pos": "n.",
+              "pos": "phr.",
               "zh": "思维导图"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Turning boring facts into colorful pictures makes them much easier to recall.",
-          "zh": "把枯燥的知识点变成色彩丰富的图画，能让它们更容易被回想起来。",
+          "en": "I put the key points of each unit into a map with pictures and colors, so they are easier to remember.",
+          "zh": "我把每个单元的要点配上图画和颜色放进一张导图里，这样就更容易记住了。",
           "words": [
             {
-              "w": "turn ... into ...",
+              "w": "put … into …",
               "pos": "phr.",
-              "zh": "把……变成……"
+              "zh": "把……放进……"
             },
             {
-              "w": "boring",
+              "w": "key point",
+              "pos": "phr.",
+              "zh": "要点；重点"
+            },
+            {
+              "w": "unit",
+              "pos": "n.",
+              "zh": "单元"
+            },
+            {
+              "w": "easy",
               "pos": "adj.",
-              "zh": "无聊的；枯燥的"
-            },
-            {
-              "w": "colorful",
-              "pos": "adj.",
-              "zh": "色彩丰富的"
-            },
-            {
-              "w": "recall",
-              "pos": "v.",
-              "zh": "回想起"
+              "zh": "容易的（比较级 easier）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Second, I review what I have learned regularly—especially for ten minutes before bed—and make sure I get 8 hours of quality sleep every night, as rest helps our brains organize memories.",
-          "zh": "第二，我会定期复习学过的内容——尤其是睡前花十分钟复习——并且保证每晚有 8 小时的优质睡眠，因为休息能帮助大脑整理记忆。",
+          "en": "Second, I review regularly.",
+          "zh": "第二，我定期复习。",
           "words": [
             {
               "w": "review",
@@ -5736,38 +6007,47 @@ window.JINAN_PAPERS.push({
               "w": "regularly",
               "pos": "adv.",
               "zh": "定期地；有规律地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I go over what I've learned before bed and again the next morning.",
+          "zh": "睡觉前我把学过的内容过一遍，第二天早上再过一遍。",
+          "words": [
             {
-              "w": "make sure",
+              "w": "go over",
               "pos": "phr.",
-              "zh": "确保"
+              "zh": "复习；仔细检查"
             },
             {
-              "w": "quality",
-              "pos": "adj.",
-              "zh": "优质的"
-            },
-            {
-              "w": "as",
-              "pos": "conj.",
-              "zh": "因为"
-            },
-            {
-              "w": "organize",
+              "w": "learn",
               "pos": "v.",
-              "zh": "整理；组织"
+              "zh": "学习；学会"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Now I can remember things much better.",
+          "zh": "现在我的记性好多了。",
+          "words": [
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "记住"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Our brains have amazing potential!",
-          "zh": "我们的大脑拥有惊人的潜能！",
+          "en": "Our brains have great potential.",
+          "zh": "我们的大脑有巨大的潜能。",
           "words": [
             {
-              "w": "amazing",
-              "pos": "adj.",
-              "zh": "惊人的；了不起的"
+              "w": "brain",
+              "pos": "n.",
+              "zh": "大脑"
             },
             {
               "w": "potential",
@@ -5778,27 +6058,356 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Let's try smart memory strategies and unlock our brain power together!",
-          "zh": "让我们一起尝试聪明的记忆策略，共同释放大脑的力量吧！",
+          "en": "Let's find the right ways to train our memory and make full use of our brains!",
+          "zh": "让我们找到正确的方法来训练记忆力，充分利用我们的大脑吧！",
           "words": [
             {
-              "w": "strategy",
-              "pos": "n.",
-              "zh": "策略"
-            },
-            {
-              "w": "unlock",
+              "w": "train",
               "pos": "v.",
-              "zh": "解锁；释放（潜能）"
+              "zh": "训练"
             },
             {
-              "w": "brain power",
-              "pos": "n.",
-              "zh": "脑力"
+              "w": "make full use of",
+              "pos": "phr.",
+              "zh": "充分利用"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "议论性记叙文 · 校英文报征文（经验分享）：本质是“以前的问题 + 我的方法 + 向大家呼吁”，标题已给出",
+          "audience": "校英文报的读者——全校同学，很多人也有记不住东西的烦恼；投稿目的是分享自己的方法、鼓励大家",
+          "person": "第一人称 I 写自己的困境和方法；最后呼吁用 Let's（我们大家），把读者拉进来",
+          "tense": "过去的困境用 used to do 和一般过去时（used to have, forgot, made）；找到方法用现在完成时（have found）；方法是现在的习惯，用一般现在时（draw, put, review, go over）；呼吁用 Let's + 动词原形",
+          "wordLimit": "100 词左右，按 90—110 词把握；标题 My Ways to Improve Memory 是题目给出的，不计入。正文 102 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My Ways to Improve Memory"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 自身曾面临的记忆困境（是什么 + 带来的影响）",
+              "quote": [
+                "I used to have a poor memory.",
+                "I often forgot new words soon after learning them, which made me nervous before exams."
+              ]
+            },
+            {
+              "point": "要点 2 · 方法一：画思维导图（做法 + 为什么有效）",
+              "quote": [
+                "First, I draw mind maps.",
+                "I put the key points of each unit into a map with pictures and colors, so they are easier to remember."
+              ]
+            },
+            {
+              "point": "要点 2 · 方法二：定期复习（具体什么时候复习）+ 效果",
+              "quote": [
+                "Second, I review regularly.",
+                "I go over what I've learned before bed and again the next morning.",
+                "Now I can remember things much better."
+              ]
+            },
+            {
+              "point": "要点 3 · 呼吁大家开发大脑潜能",
+              "quote": [
+                "Our brains have great potential.",
+                "Let's find the right ways to train our memory and make full use of our brains!"
+              ]
+            }
+          ],
+          "notes": [
+            "标题 My Ways to Improve Memory 已给出，照抄在第一行，不计入词数。",
+            "三个要点的顺序就是文章的顺序：过去的困境 → 现在的方法 → 向大家呼吁，正好写成三段。",
+            "要点 1 是“自身曾面临的”困境——已经过去的事，用 used to do 或一般过去时，写出具体表现（学了就忘、考前紧张），不要只写一句 My memory is bad。",
+            "要点 2 “至少两种”而且是“个人实践”过的方法：用 I draw / I review 这样的一般现在时写自己的习惯，每种方法都要有具体做法，最好再说一句为什么有效。",
+            "要点 3 是“呼吁大家”：要面向读者，用 Let's … 或 We should …，并扣住“开发大脑潜能”（potential）。",
+            "不得出现真实人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "照抄 My Ways to Improve Memory。",
+            "purpose": "格式完整；标题不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 困境（2 句，约 22 词）",
+            "content": "以前记性差 → 具体表现（学了就忘）+ 影响（考前紧张）。",
+            "purpose": "完成要点 1；used to 一开头就交代“这是过去的事”，为下一段的改变做铺垫。"
+          },
+          {
+            "part": "第 2 段 · 方法（6 句，约 59 词）",
+            "content": "过渡句（找到两个管用的方法）→ First 画思维导图（怎么画 + 为什么好记）→ Second 定期复习（睡前一遍、第二天早上再一遍）→ 效果（现在记得好多了）。",
+            "purpose": "完成要点 2；两种方法各有做法和理由，最后一句效果回扣第 1 段的困境。"
+          },
+          {
+            "part": "第 3 段 · 呼吁（2 句，约 21 词）",
+            "content": "大脑有巨大潜能 → Let's 找到正确方法训练记忆、充分利用大脑。",
+            "purpose": "完成要点 3；从“我”转到“我们”，征文结尾有号召力。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄标题，用 used to 写出过去的困境",
+            "detail": "标题照抄在第一行。第一段写要点 1“自身曾面临的记忆困境”。开头一句用 used to do（以前常常／以前是）：I used to have a poor memory. 一个 used to 就告诉读者“这是过去的我”，现在已经不一样了——这正是全文的线索。poor memory 是“记性差”的地道说法。",
+            "write": "I used to have a poor memory.",
+            "why": "used to 是九年级的重点句型，用它写“过去的困境”最贴切，也为后文“现在的变化”埋下伏笔。"
+          },
+          {
+            "title": "写困境的具体表现和影响：which 指代前一句",
+            "detail": "光说“记性差”太空，要写出具体表现：I often forgot new words soon after learning them（新单词刚学完不久就忘了；soon after doing 在……之后不久）。再用 which 引导非限制性定语从句写影响：which made me nervous before exams——which 指代前面“学了就忘”这整件事；make sb. + 形容词 表示“使某人……”。困境已经过去，动词用一般过去时（forgot, made）。",
+            "write": "I often forgot new words soon after learning them, which made me nervous before exams.",
+            "why": "表现 + 影响，困境写得具体真实，读者容易产生共鸣；which 指代整句是九年级的加分结构。"
+          },
+          {
+            "title": "过渡句：引出“两个管用的方法”",
+            "detail": "第二段用 Luckily（幸运的是）一转，从困境过渡到方法：Luckily, I have found two ways that really work. 现在完成时 have found 表示“已经找到、现在还在用”；that really work 是定语从句修饰 ways，work 在这里是“奏效、管用”。two ways 先告诉读者下面有两种方法，正好满足“至少两种”。",
+            "write": "Luckily, I have found two ways that really work.",
+            "why": "一句话承上启下，段落之间不跳跃；读者一看就知道下面分两点。"
+          },
+          {
+            "title": "方法一：画思维导图——写做法，再写为什么好记",
+            "detail": "First, I draw mind maps. 先用一个短句亮出方法。接着写具体怎么画：I put the key points of each unit into a map with pictures and colors（把每单元的要点配上图画和颜色放进一张图里；put … into … 把……放进……）。最后用 so 说明效果：so they are easier to remember（这样就更容易记住）。方法是现在一直在做的事，用一般现在时。",
+            "write": [
+              "First, I draw mind maps.",
+              "I put the key points of each unit into a map with pictures and colors, so they are easier to remember."
+            ],
+            "why": "“短句亮方法 + 长句写做法和效果”，层次清楚；“个人实践”的味道很足，不是空泛的建议。"
+          },
+          {
+            "title": "方法二：定期复习——把“什么时候复习”写具体",
+            "detail": "Second, I review regularly. 同样先用短句亮出方法（regularly 定期地，副词修饰 review）。“定期”要落到具体时间才可信：I go over what I've learned before bed and again the next morning.（go over 复习；what I've learned 是宾语从句，“我学过的东西”；睡前一遍、第二天早上再一遍）。最后一句写效果：Now I can remember things much better. much 修饰比较级 better，Now 与第 1 段的 used to 形成今昔对比。",
+            "write": [
+              "Second, I review regularly.",
+              "I go over what I've learned before bed and again the next morning.",
+              "Now I can remember things much better."
+            ],
+            "why": "两种方法结构一致、内容不重复（一个管“怎么记”，一个管“怎么复习”）；效果句回扣困境，首尾呼应。"
+          },
+          {
+            "title": "呼吁：从“我”转向“我们”，扣住“大脑潜能”",
+            "detail": "要点 3 是“呼吁大家开发大脑潜能”。先给一个理由：Our brains have great potential.（potential 潜能，正好对应题目“大脑潜能”）。再用 Let's 发出号召：Let's find the right ways to train our memory and make full use of our brains! Let's 后面接动词原形 find 和 make；make full use of（充分利用）表达“开发潜能”；感叹号让号召更有力量。",
+            "write": [
+              "Our brains have great potential.",
+              "Let's find the right ways to train our memory and make full use of our brains!"
+            ],
+            "why": "呼吁面向全体读者、紧扣题目要求的“开发大脑潜能”，征文结尾有感召力。"
+          },
+          {
+            "title": "全文自查（交卷前逐项核对）",
+            "detail": "① 三个要点：过去的困境、两种方法（都有做法）、呼吁，全部写到；② 时态：困境用 used to 和过去时（forgot, made），方法用一般现在时，have found 用现在完成时，呼吁用 Let's + 原形；③ 词数：正文 102 词（标题不计），在 90—110 之间；④ 没有出现真实人名、校名；⑤ 拼写：forgot、regularly、potential、colors；mind maps 用复数。",
+            "why": "满分作文 = 要点全 + 时态准 + 结构清 + 字数合规，最后逐项确认。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全；语言准确，句式和词汇有变化；行文连贯；完全达到写作目的（分享方法、号召大家）。本文逐条做到，见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：困境具体（新单词学完不久就忘，考前紧张）；要点 2：两种亲身实践的方法，各有做法和理由（画思维导图——要点配图画和颜色更好记；定期复习——睡前一遍、第二天早上再一遍），并写出效果；要点 3：呼吁大家找到正确的方法、充分利用大脑的潜能。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构有变化：used to do、which 引导非限制性定语从句（指代整句）、soon after doing、现在完成时（have found）、定语从句（ways that really work）、so 引导结果、宾语从句（what I've learned）、比较级（easier, much better）、Let's 祈使句。短语地道：poor memory、mind map、key points、go over、make full use of。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "困境 → 方法 → 呼吁三段，与题目要点顺序一致。Luckily 由困境转到方法；First / Second 分出两种方法；Now I can remember things much better 与开头 I used to have a poor memory 形成今昔对比；呼吁由 I 转为 Let's。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄；征文以亲身经历说话，真诚可信；结尾面向读者发出号召，符合校报征文的写作目的。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 102 词（标题不计），符合“100 词左右”；没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I used to having a poor memory.",
+            "right": "I used to have a poor memory.",
+            "why": "used to do（以前常常）后接动词原形；be used to doing 才是“习惯于做”。"
+          },
+          {
+            "wrong": "I often forget new words, it made me nervous before exams.",
+            "right": "I often forgot new words soon after learning them, which made me nervous before exams.",
+            "why": "过去的困境用过去时；两个句子不能只用逗号连接，用 which 引导非限制性定语从句（或 and this …）。"
+          },
+          {
+            "wrong": "First, you should draw mind maps.",
+            "right": "First, I draw mind maps.",
+            "why": "题目要的是“个人实践方法”，用 I 写自己的做法，而不是对别人提建议。"
+          },
+          {
+            "wrong": "I review regular. / I go over what have I learned.",
+            "right": "I review regularly. / I go over what I've learned.",
+            "why": "修饰动词用副词 regularly；宾语从句用陈述语序（主语在前）。"
+          },
+          {
+            "wrong": "Let's to find the right ways and makes full use of our brains.",
+            "right": "Let's find the right ways to train our memory and make full use of our brains!",
+            "why": "Let's 后接动词原形，并列的两个动词都用原形。"
+          },
+          {
+            "wrong": "只写一种方法，或只写方法名称不写做法",
+            "right": "两种方法，每种都写“做法 + 为什么有效”",
+            "why": "要点 2 要求“至少两种”而且是“个人实践”过的，只有名称没有做法，内容就不充实。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "used to do",
+            "pos": "phr.",
+            "zh": "过去常常做；以前是……",
+            "note": "区分 be used to doing 习惯于做",
+            "inEssay": "I used to have a poor memory.",
+            "inEssayZh": "我以前记性很差。"
+          },
+          {
+            "w": "poor memory",
+            "pos": "phr.",
+            "zh": "记性差",
+            "note": "反义：good memory",
+            "inEssay": "a poor memory",
+            "inEssayZh": "很差的记性"
+          },
+          {
+            "w": "soon after doing",
+            "pos": "phr.",
+            "zh": "在做……之后不久",
+            "inEssay": "soon after learning them",
+            "inEssayZh": "刚学完不久"
+          },
+          {
+            "w": "make sb. + adj.",
+            "pos": "phr.",
+            "zh": "使某人……",
+            "inEssay": "which made me nervous before exams",
+            "inEssayZh": "这让我一到考试前就很紧张"
+          },
+          {
+            "w": "nervous",
+            "pos": "adj.",
+            "zh": "紧张的；焦虑的",
+            "inEssay": "nervous before exams",
+            "inEssayZh": "考试前很紧张"
+          },
+          {
+            "w": "luckily",
+            "pos": "adv.",
+            "zh": "幸运地",
+            "note": "形容词 lucky",
+            "inEssay": "Luckily, I have found two ways",
+            "inEssayZh": "幸运的是，我找到了两个方法"
+          },
+          {
+            "w": "work",
+            "pos": "v.",
+            "zh": "奏效；管用",
+            "inEssay": "two ways that really work",
+            "inEssayZh": "两个真正管用的方法"
+          },
+          {
+            "w": "mind map",
+            "pos": "phr.",
+            "zh": "思维导图",
+            "inEssay": "I draw mind maps",
+            "inEssayZh": "我画思维导图"
+          },
+          {
+            "w": "key point",
+            "pos": "phr.",
+            "zh": "要点；重点",
+            "inEssay": "the key points of each unit",
+            "inEssayZh": "每个单元的要点"
+          },
+          {
+            "w": "review",
+            "pos": "v.",
+            "zh": "复习",
+            "inEssay": "I review regularly",
+            "inEssayZh": "我定期复习"
+          },
+          {
+            "w": "regularly",
+            "pos": "adv.",
+            "zh": "定期地；有规律地",
+            "note": "形容词 regular",
+            "inEssay": "review regularly",
+            "inEssayZh": "定期复习"
+          },
+          {
+            "w": "go over",
+            "pos": "phr.",
+            "zh": "复习；仔细检查",
+            "inEssay": "I go over what I've learned before bed",
+            "inEssayZh": "睡觉前我把学过的内容过一遍"
+          },
+          {
+            "w": "potential",
+            "pos": "n.",
+            "zh": "潜能；潜力",
+            "inEssay": "Our brains have great potential.",
+            "inEssayZh": "我们的大脑有巨大的潜能。"
+          },
+          {
+            "w": "train",
+            "pos": "v.",
+            "zh": "训练",
+            "inEssay": "train our memory",
+            "inEssayZh": "训练我们的记忆力"
+          },
+          {
+            "w": "make full use of",
+            "pos": "phr.",
+            "zh": "充分利用",
+            "inEssay": "make full use of our brains",
+            "inEssayZh": "充分利用我们的大脑"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I often forgot new words soon after learning them, which made me nervous before exams.",
+            "zh": "新单词常常是刚学完不久就忘了，这让我一到考试前就很紧张。",
+            "pattern": "…, which made me + adj. …（which 指代前面整句）",
+            "note": "写“问题 + 带来的影响”的好句型。迁移：I often stayed up late, which made me sleepy in class."
+          },
+          {
+            "en": "Luckily, I have found two ways that really work.",
+            "zh": "幸运的是，我找到了两个真正管用的方法。",
+            "pattern": "Luckily, I have found + 数词 + ways that really work.",
+            "note": "从“问题”过渡到“方法”的万能过渡句，同时预告下文分几点。迁移：Luckily, I have found three ways that help me relax."
+          },
+          {
+            "en": "I put the key points of each unit into a map with pictures and colors, so they are easier to remember.",
+            "zh": "我把每个单元的要点配上图画和颜色放进一张导图里，这样就更容易记住了。",
+            "pattern": "I put A into B with …, so they are easier to …",
+            "note": "写方法时“做法 + 效果”一句说完。迁移：I write new words on cards with pictures, so they are easier to remember."
+          },
+          {
+            "en": "I go over what I've learned before bed and again the next morning.",
+            "zh": "睡觉前我把学过的内容过一遍，第二天早上再过一遍。",
+            "pattern": "I go over what I've learned + 时间 1 + and again + 时间 2.",
+            "note": "what 引导宾语从句，陈述语序；时间写具体，方法才可信。迁移：I go over my notes after class and again at the weekend."
+          },
+          {
+            "en": "Let's find the right ways to train our memory and make full use of our brains!",
+            "zh": "让我们找到正确的方法来训练记忆力，充分利用我们的大脑吧！",
+            "pattern": "Let's do … and do …!",
+            "note": "征文、倡议类作文的结尾号召句。迁移：Let's take action now and make our school greener!"
+          }
+        ],
+        "officialNote": "原参考范文正文 111 词（标题不计），略超“100 词左右”的范围。本范文同样写两种方法，把“画思维导图”和“定期复习”各写成“做法 + 效果”，并用 used to 与 Now 形成今昔对比，正文 102 词。",
+        "wordCount": "正文 102 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "My Ways to Improve Memory\n    I used to have a poor memory. I often forgot new words soon after learning them, which made me nervous before exams.\n    Luckily, I have found two ways that really work. First, I draw mind maps. I put the key points of each unit into a map with pictures and colors, so they are easier to remember. Second, I review regularly. I go over what I've learned before bed and again the next morning. Now I can remember things much better.\n    Our brains have great potential. Let's find the right ways to train our memory and make full use of our brains!"
     }
   ],
   "summary": "济南育英中学九年级上册英语 U4 单元检测：阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

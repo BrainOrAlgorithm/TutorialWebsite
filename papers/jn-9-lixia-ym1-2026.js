@@ -67,7 +67,8 @@ window.JINAN_PAPERS.push({
               "couple n. 夫妇；一对",
               "adult n. 成年人"
             ]
-          }
+          },
+          "stemZh": "一对年轻的本地夫妇买门票应该付多少钱？"
         },
         {
           "id": "22",
@@ -102,6 +103,13 @@ window.JINAN_PAPERS.push({
               "weekend n. 周末",
               "be closed 关闭；不营业"
             ]
+          },
+          "stemZh": "人们可以在什么时候参观这座博物馆？",
+          "optionsZh": {
+            "A": "周一上午 9:00。",
+            "B": "周二下午 2:00。",
+            "C": "周六上午 7:00。",
+            "D": "周四下午 6:00。"
           }
         },
         {
@@ -138,6 +146,13 @@ window.JINAN_PAPERS.push({
               "charging station 充电站",
               "in advance 提前"
             ]
+          },
+          "stemZh": "下列哪一项是不被允许的？",
+          "optionsZh": {
+            "A": "在网上预订门票。",
+            "B": "免费带一个 2 岁的孩子参观。",
+            "C": "把车停在停车场的任意车位上。",
+            "D": "使用电动汽车充电站。"
           }
         },
         {
@@ -174,6 +189,13 @@ window.JINAN_PAPERS.push({
               "except prep. 除……之外",
               "agreement n. 同意；许可"
             ]
+          },
+          "stemZh": "关于拍照有什么规定？",
+          "optionsZh": {
+            "A": "不准使用手持相机。",
+            "B": "避免使用闪光灯。",
+            "C": "不要拍任何视频。",
+            "D": "可以随意出售照片。"
           }
         },
         {
@@ -209,6 +231,13 @@ window.JINAN_PAPERS.push({
               "ensure v. 确保",
               "detail n. 细节"
             ]
+          },
+          "stemZh": "这篇文章可能选自哪里？",
+          "optionsZh": {
+            "A": "一本旅游指南。",
+            "B": "一份体育报纸。",
+            "C": "一本故事书。",
+            "D": "一本时尚杂志。"
           }
         }
       ],
@@ -719,6 +748,13 @@ window.JINAN_PAPERS.push({
               "tale n. 故事",
               "sailor n. 水手"
             ]
+          },
+          "stemZh": "Emma 的爱好是什么？",
+          "optionsZh": {
+            "A": "和水手们聊天。",
+            "B": "写短篇故事。",
+            "C": "在海里游泳。",
+            "D": "和她的姨妈一起烘焙。"
           }
         },
         {
@@ -755,6 +791,13 @@ window.JINAN_PAPERS.push({
               "dare v. 敢于",
               "hand in 上交"
             ]
+          },
+          "stemZh": "Emma 为什么感到有压力？",
+          "optionsZh": {
+            "A": "她害怕被人嘲笑。",
+            "B": "她没有写完她的故事。",
+            "C": "她错过了比赛。",
+            "D": "她对写作没有任何想法。"
           }
         },
         {
@@ -790,6 +833,13 @@ window.JINAN_PAPERS.push({
               "make up one's mind 下定决心",
               "instead of 而不是"
             ]
+          },
+          "stemZh": "Emma 对姨妈的话有什么感受？",
+          "optionsZh": {
+            "A": "紧张的。",
+            "B": "受到鼓舞的。",
+            "C": "失望的。",
+            "D": "自豪的。"
           }
         },
         {
@@ -825,6 +875,13 @@ window.JINAN_PAPERS.push({
               "warmth n. 温暖",
               "although conj. 虽然"
             ]
+          },
+          "stemZh": "Emma 交上她的故事之后，发生了什么？",
+          "optionsZh": {
+            "A": "她后来放弃了写作。",
+            "B": "她在比赛中获得了一等奖。",
+            "C": "她成了一名著名作家。",
+            "D": "她的故事打动了许多读者。"
           }
         },
         {
@@ -860,6 +917,13 @@ window.JINAN_PAPERS.push({
               "meaning n. 含义；意义",
               "perfect adj. 完美的"
             ]
+          },
+          "stemZh": "这篇文章合适的标题可以是什么？",
+          "optionsZh": {
+            "A": "一个沿海小镇",
+            "B": "一场故事写作比赛",
+            "C": "Emma 对写作的热爱",
+            "D": "成功的真正含义"
           }
         }
       ],
@@ -1326,6 +1390,13 @@ window.JINAN_PAPERS.push({
               "predator n. 捕食者；天敌",
               "tropical adj. 热带的"
             ]
+          },
+          "stemZh": "繁殖地为什么对座头鲸很重要？",
+          "optionsZh": {
+            "A": "那里有大量的食物。",
+            "B": "它们能帮助座头鲸游得更快。",
+            "C": "那里安全又温暖。",
+            "D": "它们是寒冷的海域。"
           }
         },
         {
@@ -1361,6 +1432,13 @@ window.JINAN_PAPERS.push({
               "proper adj. 适当的",
               "stay healthy 保持健康"
             ]
+          },
+          "stemZh": "适宜的温度对座头鲸有什么影响？",
+          "optionsZh": {
+            "A": "它引导它们回到海洋。",
+            "B": "它教会它们保护自己。",
+            "C": "它让它们能移动得更快。",
+            "D": "它帮助它们快速、健康地成长。"
           }
         },
         {
@@ -1396,6 +1474,13 @@ window.JINAN_PAPERS.push({
               "project n. 项目",
               "collect data 收集数据"
             ]
+          },
+          "stemZh": "第 3 段主要讲了什么？",
+          "optionsZh": {
+            "A": "科学家是如何开展关于座头鲸的研究的。",
+            "B": "人们应该什么时候开始使用清洁能源。",
+            "C": "计算机能做些什么来保护座头鲸。",
+            "D": "海洋温度为什么变得越来越高。"
           }
         },
         {
@@ -1431,6 +1516,13 @@ window.JINAN_PAPERS.push({
               "serious adj. 严峻的；严重的",
               "hopeless adj. 没有希望的"
             ]
+          },
+          "stemZh": "作者如何看待座头鲸的未来？",
+          "optionsZh": {
+            "A": "明朗的。",
+            "B": "严峻的。",
+            "C": "令人愉快的。",
+            "D": "毫无希望的。"
           }
         },
         {
@@ -1466,6 +1558,13 @@ window.JINAN_PAPERS.push({
               "protect v. 保护",
               "save v. 拯救"
             ]
+          },
+          "stemZh": "接下来的文字可能会写什么？",
+          "optionsZh": {
+            "A": "拯救座头鲸的方法。",
+            "B": "座头鲸的历史。",
+            "C": "座头鲸的生活区域。",
+            "D": "座头鲸的饮食习惯。"
           }
         }
       ],
@@ -1978,6 +2077,13 @@ window.JINAN_PAPERS.push({
               "scene n. 场景",
               "dine v. 用餐"
             ]
+          },
+          "stemZh": "作者是如何开始这篇文章的？",
+          "optionsZh": {
+            "A": "通过讲一个故事。",
+            "B": "通过提出一个问题。",
+            "C": "通过展示一个事实。",
+            "D": "通过描述一个场景。"
           }
         },
         {
@@ -2013,6 +2119,13 @@ window.JINAN_PAPERS.push({
               "survey n. 调查",
               "downhill adv. 走下坡路"
             ]
+          },
+          "stemZh": "第 2 段中画线词“peaked”是什么意思？",
+          "optionsZh": {
+            "A": "开始了。",
+            "B": "达到顶点了。",
+            "C": "保持了。",
+            "D": "改变了。"
           }
         },
         {
@@ -2048,6 +2161,13 @@ window.JINAN_PAPERS.push({
               "get used to 习惯于",
               "pleasure n. 快乐"
             ]
+          },
+          "stemZh": "从第 3 段中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "假期的感受会持续很久。",
+            "B": "很难再回到日常生活中。",
+            "C": "短途旅行带来更多快乐。",
+            "D": "长途旅行常常令人疲惫。"
           }
         },
         {
@@ -2083,6 +2203,13 @@ window.JINAN_PAPERS.push({
               "cut up 切开；拆分",
               "in one go 一口气；一次性"
             ]
+          },
+          "stemZh": "根据作者的观点，我们应该如何处理令人不快的任务？",
+          "optionsZh": {
+            "A": "在做的过程中休息一下。",
+            "B": "把它们分成小部分。",
+            "C": "一口气把它们全部完成。",
+            "D": "尽可能地推迟去做。"
           }
         },
         {
@@ -2118,6 +2245,13 @@ window.JINAN_PAPERS.push({
               "react v. 反应",
               "be mindful of 留意；注意"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "日常生活中习惯化的科学原理。",
+            "B": "对抗习惯化的方法。",
+            "C": "人们在生活中感到更快乐的原因。",
+            "D": "一项关于人们假期感受的研究。"
           }
         }
       ],
@@ -2769,31 +2903,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Most of them are aged from six to twelve."
+          "text": "Most of them are aged from six to twelve.",
+          "zh": "他们中的大多数年龄在 6 到 12 岁之间。"
         },
         {
           "key": "B",
-          "text": "A number of Chinese students are learning Russian."
+          "text": "A number of Chinese students are learning Russian.",
+          "zh": "许多中国学生正在学习俄语。"
         },
         {
           "key": "C",
-          "text": "Shopping here is the first choice for many Russians."
+          "text": "Shopping here is the first choice for many Russians.",
+          "zh": "在这里购物是许多俄罗斯人的首选。"
         },
         {
           "key": "D",
-          "text": "Her hometown is only a river away from Heihe, China."
+          "text": "Her hometown is only a river away from Heihe, China.",
+          "zh": "她的家乡和中国黑河只隔着一条河。"
         },
         {
           "key": "E",
-          "text": "It improves the friendship between Chinese and Russian youth."
+          "text": "It improves the friendship between Chinese and Russian youth.",
+          "zh": "它增进了中俄青少年之间的友谊。"
         },
         {
           "key": "F",
-          "text": "To support families like hers, the school has made many efforts."
+          "text": "To support families like hers, the school has made many efforts.",
+          "zh": "为了支持像她家这样的家庭，学校做了很多努力。"
         },
         {
           "key": "G",
-          "text": "Russia supports more and more families in choosing cross-border education."
+          "text": "Russia supports more and more families in choosing cross-border education.",
+          "zh": "俄罗斯支持越来越多的家庭选择跨境教育。"
         }
       ],
       "questions": [
@@ -3429,6 +3570,13 @@ window.JINAN_PAPERS.push({
               "traditional adj. 传统的",
               "calligraphy n. 书法"
             ]
+          },
+          "stemZh": "补全第 46 处对话（Jane：真的吗？______）：",
+          "optionsZh": {
+            "A": "你现在在哪里？",
+            "B": "一切进展得怎么样？",
+            "C": "最精彩的部分是什么？",
+            "D": "你什么时候回来？"
           }
         },
         {
@@ -3464,6 +3612,13 @@ window.JINAN_PAPERS.push({
               "character n. 汉字",
               "try v. 尝试"
             ]
+          },
+          "stemZh": "补全第 47 处对话（Paul：……它的意思是好运和幸福。______我做了一些，贴在了窗户上。）：",
+          "optionsZh": {
+            "A": "我还尝试了剪纸。",
+            "B": "我的中文变得更好了。",
+            "C": "我交了许多新朋友。",
+            "D": "我经常去书店。"
           }
         },
         {
@@ -3499,6 +3654,13 @@ window.JINAN_PAPERS.push({
               "require v. 需要",
               "patience n. 耐心"
             ]
+          },
+          "stemZh": "补全第 48 处对话（Jane：太棒了！______）：",
+          "optionsZh": {
+            "A": "你能给我一些建议吗？",
+            "B": "你喜欢学中文吗？",
+            "C": "你愿意加入我们吗？",
+            "D": "学这些难吗？"
           }
         },
         {
@@ -3534,6 +3696,13 @@ window.JINAN_PAPERS.push({
               "valuable adj. 珍贵的",
               "cultural treasure 文化瑰宝"
             ]
+          },
+          "stemZh": "补全第 49 处对话（Paul：……书法刚劲有力，剪纸灵动可爱。______）：",
+          "optionsZh": {
+            "A": "它们太无聊了，我们学不下去。",
+            "B": "它们与我们的国家毫无关系。",
+            "C": "它们让我为自己感到自豪。",
+            "D": "它们展现了中国文化之美。"
           }
         },
         {
@@ -3569,6 +3738,13 @@ window.JINAN_PAPERS.push({
               "charming adj. 迷人的",
               "I'm afraid I can't. 恐怕不行"
             ]
+          },
+          "stemZh": "补全第 50 处对话（Paul：______中国文化如此迷人，……）：",
+          "optionsZh": {
+            "A": "我不这么认为。",
+            "B": "我完全同意。",
+            "C": "恐怕我不能。",
+            "D": "我不介意。"
           }
         }
       ],
@@ -3900,6 +4076,13 @@ window.JINAN_PAPERS.push({
               "admire v. 钦佩",
               "cheerfully adv. 高兴地"
             ]
+          },
+          "stemZh": "第 51 空：每当他骑着那辆旧自行车沿街经过时，孩子们总会挥手，高高兴兴地______他。",
+          "optionsZh": {
+            "A": "加入",
+            "B": "推",
+            "C": "向……打招呼；问候",
+            "D": "教"
           }
         },
         {
@@ -3935,6 +4118,13 @@ window.JINAN_PAPERS.push({
               "upright adj. 挺直的",
               "as ... as 和……一样"
             ]
+          },
+          "stemZh": "第 52 空：……骑车时，他的双腿和一个______只有他一半的年轻人一样有力。",
+          "optionsZh": {
+            "A": "大小；尺寸",
+            "B": "年龄",
+            "C": "水平；级别",
+            "D": "速度"
           }
         },
         {
@@ -3970,6 +4160,13 @@ window.JINAN_PAPERS.push({
               "title n. 称号",
               "nothing ... more than 没有什么比……更"
             ]
+          },
+          "stemZh": "第 53 空：他以这个称号为荣，______没有什么比自行车更让他喜爱的了。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是",
+            "C": "除非",
+            "D": "因为"
           }
         },
         {
@@ -4005,6 +4202,13 @@ window.JINAN_PAPERS.push({
               "expert n. 专家",
               "kind of 有点儿；可以说"
             ]
+          },
+          "stemZh": "第 54 空：他对自行车的了解很______，这让他称得上是个专家。",
+          "optionsZh": {
+            "A": "广泛的；广博的",
+            "B": "基础的",
+            "C": "简单的",
+            "D": "贫乏的；差的"
           }
         },
         {
@@ -4040,6 +4244,13 @@ window.JINAN_PAPERS.push({
               "make time for 为……腾出时间",
               "spare time 业余时间"
             ]
+          },
+          "stemZh": "第 55 空：他有一份不错的工作，但他仍然______挤出时间，投入到自己对自行车的热爱中。",
+          "optionsZh": {
+            "A": "计划（plan 的三单形式）",
+            "B": "失败；未能（fail 的三单形式）",
+            "C": "拒绝（refuse 的三单形式）",
+            "D": "设法做到（manage 的三单形式）"
           }
         },
         {
@@ -4075,6 +4286,13 @@ window.JINAN_PAPERS.push({
               "workshop n. 作坊；车间",
               "in need 有需要的"
             ]
+          },
+          "stemZh": "第 56 空：周末，你会在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人______自行车。",
+          "optionsZh": {
+            "A": "骑（ride 的三单形式）",
+            "B": "展示（show 的三单形式）",
+            "C": "移动；搬动（move 的三单形式）",
+            "D": "修理（fix 的三单形式）"
           }
         },
         {
@@ -4110,6 +4328,13 @@ window.JINAN_PAPERS.push({
               "accept v. 接受",
               "service n. 服务"
             ]
+          },
+          "stemZh": "第 57 空：王大爷从不为他的修理______收取报酬。",
+          "optionsZh": {
+            "A": "兴趣；利息",
+            "B": "精力；能量",
+            "C": "服务",
+            "D": "生意；事务"
           }
         },
         {
@@ -4145,6 +4370,13 @@ window.JINAN_PAPERS.push({
               "instead adv. 相反；反而",
               "more than enough 绰绰有余"
             ]
+          },
+          "stemZh": "第 58 空：相反，他告诉人们，______修理他们的自行车的巨大快乐就已经足够了。",
+          "optionsZh": {
+            "A": "离开；脱离",
+            "B": "从；来自",
+            "C": "在……上方",
+            "D": "反对；靠着"
           }
         },
         {
@@ -4180,6 +4412,13 @@ window.JINAN_PAPERS.push({
               "over the years 这些年来",
               "seventies n. 七十多岁"
             ]
+          },
+          "stemZh": "第 59 空：如今已七十好几的王大爷，这些年来见证了许多______。",
+          "optionsZh": {
+            "A": "步骤；台阶（step 的复数）",
+            "B": "变化（change 的复数）",
+            "C": "选择（choice 的复数）",
+            "D": "地方（place 的复数）"
           }
         },
         {
@@ -4215,6 +4454,13 @@ window.JINAN_PAPERS.push({
               "far from 远非；根本不",
               "common adj. 普通的"
             ]
+          },
+          "stemZh": "第 60 空：他小时候，自行车很贵，对普通人来说似乎远非______。",
+          "optionsZh": {
+            "A": "必要的",
+            "B": "方便的",
+            "C": "可获得的；买得到的",
+            "D": "有趣的"
           }
         },
         {
@@ -4250,6 +4496,13 @@ window.JINAN_PAPERS.push({
               "own v. 拥有",
               "himself pron. 他自己"
             ]
+          },
+          "stemZh": "第 61 空：他只能梦想着有一天______也能拥有一辆。",
+          "optionsZh": {
+            "A": "她自己",
+            "B": "他自己",
+            "C": "我们自己",
+            "D": "他们自己"
           }
         },
         {
@@ -4285,6 +4538,13 @@ window.JINAN_PAPERS.push({
               "listen to 听",
               "appear v. 出现；似乎"
             ]
+          },
+          "stemZh": "第 62 空：“没错，”王大爷常常对______来听他讲故事的孩子们说。",
+          "optionsZh": {
+            "A": "学习",
+            "B": "笑",
+            "C": "聚集",
+            "D": "出现"
           }
         },
         {
@@ -4320,6 +4580,13 @@ window.JINAN_PAPERS.push({
               "wealth n. 财富",
               "raise a family 养家"
             ]
+          },
+          "stemZh": "第 63 空：我遇到我妻子的时候，她问我的第一件事就是我______有自行车。",
+          "optionsZh": {
+            "A": "什么时候",
+            "B": "为什么",
+            "C": "怎样",
+            "D": "是否"
           }
         },
         {
@@ -4355,6 +4622,13 @@ window.JINAN_PAPERS.push({
               "think about 思考；考虑",
               "machine n. 机器"
             ]
+          },
+          "stemZh": "第 64 空：如今，孩子们骑自行车时，很少______这台简单机器背后的历史。",
+          "optionsZh": {
+            "A": "等待",
+            "B": "寻找",
+            "C": "考虑；思考",
+            "D": "担心"
           }
         },
         {
@@ -4390,6 +4664,13 @@ window.JINAN_PAPERS.push({
               "wonder v. 想知道；好奇",
               "invent v. 发明"
             ]
+          },
+          "stemZh": "第 65 空：大多数孩子从未______想过自行车是怎么发明的……",
+          "optionsZh": {
+            "A": "真正地",
+            "B": "最后；终于",
+            "C": "快速地",
+            "D": "突然地"
           }
         }
       ],
@@ -5758,295 +6039,59 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "visualId": "g9-lx-ym1-mindmap",
       "passage": "假定你是李华，学校英语杂志社将承办以 **Step into Spring** 为主题的春游日活动，现向全体学生征集活动方案。请你根据上方思维导图选择两项活动，并写一篇英语文章投稿。\n\n内容包括：\n1. 推荐活动及理由；\n2. 活动具体安排。\n\n注意：\n1. 词数 100 左右；\n2. 可适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等信息。\n\nDear Sir or Madam,\n__________________________________________________________________\n                                                                    Yours,\n                                                                    Li Hua",
-      "modelEssay": "Dear Sir or Madam,\n\nI am excited to hear about the \"Step into Spring\" activity and would like to share my plan with you. I recommend two wonderful activities: going hiking and having a picnic.\n\nFirst, going hiking allows us to breathe fresh spring air, admire blooming flowers along the mountain trails, and build up our bodies after busy school days. Second, having a picnic on the grass gives classmates a warm chance to share homemade food, chat freely, and strengthen our friendships.\n\nHere is my detailed schedule. We can meet at the school gate at 8:00 a.m. and take a bus to the city forest park. From 9:00 to 11:30, we will hike up the hill in small groups while taking photos of nature. At noon, we can enjoy a pleasant picnic together and play relaxing group games. Remember to collect all litter before heading back at 3:00 p.m.\n\nI hope my ideas will be helpful for a memorable spring outing!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Sir or Madam,\n    I'd like to recommend going hiking and having a picnic for our \"Step into Spring\" outing.\n    Hiking helps us keep fit and enjoy the beauty of spring. A picnic gives us a chance to share food and chat, which brings us closer.\n    Here is the plan. We'll meet at the school gate at 8 a.m. and take a bus to a nearby hill. After a two-hour hike, we'll have a picnic on the grass. Everyone can bring some food to share. Before leaving, we'll clean up the place. We'll return to school at 3 p.m.\n    I hope you'll like my plan.\nYours,\nLi Hua",
       "handout": {
-        "title": "书面表达《Step into Spring》春游活动方案 · 写作讲义",
+        "title": "书面表达《Step into Spring》春游活动方案 · 投稿信写作讲义",
         "corePoints": [
-          "审题：这是投给学校英语杂志社的活动方案，用书信格式（Dear Sir or Madam, 开头，Yours, / Li Hua 结尾）；内容两点缺一不可：① 从思维导图（have a picnic 野餐 / go hiking 徒步 / fly kites 放风筝 / admire flowers 赏花 / ……）中选两项活动推荐，并分别说明理由；② 写出活动的具体安排。",
-          "结构：开头点题，直接说出推荐的两项活动（I recommend two wonderful activities: ...）→ 中间用 First / Second 分别写理由 → 再按时间顺序写安排（8:00 a.m. 校门口集合、坐车 → 9:00–11:30 分组徒步 → At noon 野餐、游戏 → 3:00 p.m. 返回）→ 结尾表达希望。",
-          "理由写具体：身体方面（breathe fresh spring air、build up our bodies）、心情方面（admire blooming flowers）、人际方面（share homemade food、strengthen our friendships）。",
-          "高分句型：allow sb. to do sth. / give sb. a chance to do sth. / Here is my detailed schedule. / We will ... while doing ... / Remember to ... before ... / I hope my ideas will be helpful for ...",
-          "范文亮点：时间、地点、交通、分组、环保细节（collect all litter）一应俱全，让“具体安排”这一要点真正落到实处。"
+          "审题要点：① 给校英语杂志社写投稿信，称呼 Dear Sir or Madam, 和落款 Yours, / Li Hua 已给出；② 从思维导图（have a picnic / go hiking / fly kites / admire flowers / ……）中只选两项；③ 内容两点：推荐活动及理由 + 活动具体安排；④ 不写真实人名、校名；⑤ 100 词左右。",
+          "结构：第一句直接推荐两项活动 → 两项活动各一句理由 → Here is the plan. 引出安排，按时间顺序写集合、交通、活动、准备、收尾、返回 → 一句礼貌结尾。",
+          "时态：理由用一般现在时（helps, gives）；安排是将来的事，用 will（We'll meet / we'll have / We'll return）。",
+          "范文关键句：I'd like to recommend going hiking and having a picnic for our \"Step into Spring\" outing.；A picnic gives us a chance to share food and chat, which brings us closer.；After a two-hour hike, we'll have a picnic on the grass.",
+          "高分句型：recommend doing；help sb. do；give sb. a chance to do；非限制性定语从句 which …；Before doing …；复合形容词 two-hour。"
         ],
         "vocabulary": [
-          "recommend 推荐",
+          "recommend doing 推荐做某事",
           "go hiking 去徒步",
           "have a picnic 野餐",
-          "fly kites 放风筝",
-          "admire flowers 赏花",
-          "breathe 呼吸",
-          "blooming 盛开的",
-          "build up one's body 强身健体",
-          "homemade 自制的",
-          "strengthen friendships 增进友谊",
-          "detailed schedule 详细日程",
-          "head back 返回",
-          "litter 垃圾",
-          "memorable 难忘的",
-          "spring outing 春游"
+          "outing 出游",
+          "keep fit 强身健体",
+          "beauty 美景",
+          "give sb. a chance to do 给某人做……的机会",
+          "share 分享",
+          "take a bus to 乘公交车去",
+          "nearby 附近的",
+          "two-hour 两小时的",
+          "clean up 打扫干净",
+          "return to 回到"
         ],
-        "tips": "范文正文约 150 词，用来学习结构和句型；考场上要控制在 100 词左右，可以把两条理由各压缩成一句。注意只选两项活动，文中不得出现真实的人名和校名。"
+        "tips": "选两项能接在一起的活动（如先徒步后野餐），安排就能按一条时间线写完。理由要具体、两项各不相同；安排至少写清时间、地点、交通、活动顺序和返回时间。正文 100 词左右（称呼、落款不计）。"
       },
       "translation": [
         {
           "para": 1,
           "en": "Dear Sir or Madam,",
           "zh": "尊敬的先生或女士：",
-          "words": [
-            {
-              "w": "madam",
-              "pos": "n.",
-              "zh": "女士"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
-          "en": "I am excited to hear about the \"Step into Spring\" activity and would like to share my plan with you.",
-          "zh": "听说了“走进春天”活动，我非常兴奋，想和您分享我的方案。",
+          "en": "I'd like to recommend going hiking and having a picnic for our \"Step into Spring\" outing.",
+          "zh": "我想为我们以“走进春天”为主题的春游推荐两项活动：徒步和野餐。",
           "words": [
             {
-              "w": "be excited to do sth",
+              "w": "recommend doing",
               "pos": "phr.",
-              "zh": "对做某事感到兴奋"
-            },
-            {
-              "w": "hear about",
-              "pos": "phr.",
-              "zh": "听说"
-            },
-            {
-              "w": "would like to do sth",
-              "pos": "phr.",
-              "zh": "想要做某事"
-            },
-            {
-              "w": "share sth with sb",
-              "pos": "phr.",
-              "zh": "和某人分享某物"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I recommend two wonderful activities: going hiking and having a picnic.",
-          "zh": "我推荐两项很棒的活动：徒步和野餐。",
-          "words": [
-            {
-              "w": "recommend",
-              "pos": "v.",
-              "zh": "推荐"
+              "zh": "推荐做某事"
             },
             {
               "w": "go hiking",
               "pos": "phr.",
-              "zh": "去徒步"
+              "zh": "去徒步；去远足"
             },
             {
               "w": "have a picnic",
               "pos": "phr.",
               "zh": "野餐"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "First, going hiking allows us to breathe fresh spring air, admire blooming flowers along the mountain trails, and build up our bodies after busy school days.",
-          "zh": "首先，徒步能让我们呼吸春天的新鲜空气，欣赏山间小路两旁盛开的花朵，还能在忙碌的学习生活之后强身健体。",
-          "words": [
-            {
-              "w": "allow sb to do sth",
-              "pos": "phr.",
-              "zh": "允许（使）某人做某事"
-            },
-            {
-              "w": "breathe",
-              "pos": "v.",
-              "zh": "呼吸"
-            },
-            {
-              "w": "admire",
-              "pos": "v.",
-              "zh": "欣赏"
-            },
-            {
-              "w": "blooming",
-              "pos": "adj.",
-              "zh": "盛开的"
-            },
-            {
-              "w": "trail",
-              "pos": "n.",
-              "zh": "小径；小路"
-            },
-            {
-              "w": "build up",
-              "pos": "phr.",
-              "zh": "增强（体质）"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Second, having a picnic on the grass gives classmates a warm chance to share homemade food, chat freely, and strengthen our friendships.",
-          "zh": "其次，在草地上野餐能给同学们一个温馨的机会，分享自制的食物，无拘无束地聊天，增进彼此的友谊。",
-          "words": [
-            {
-              "w": "chance",
-              "pos": "n.",
-              "zh": "机会"
-            },
-            {
-              "w": "homemade",
-              "pos": "adj.",
-              "zh": "自制的；家里做的"
-            },
-            {
-              "w": "freely",
-              "pos": "adv.",
-              "zh": "自由地；无拘无束地"
-            },
-            {
-              "w": "strengthen",
-              "pos": "v.",
-              "zh": "加强；增进"
-            },
-            {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Here is my detailed schedule.",
-          "zh": "下面是我的详细日程安排。",
-          "words": [
-            {
-              "w": "detailed",
-              "pos": "adj.",
-              "zh": "详细的"
-            },
-            {
-              "w": "schedule",
-              "pos": "n.",
-              "zh": "日程安排；时间表"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "We can meet at the school gate at 8:00 a.m. and take a bus to the city forest park.",
-          "zh": "我们可以上午 8 点在校门口集合，然后坐公交车去城市森林公园。",
-          "words": [
-            {
-              "w": "meet",
-              "pos": "v.",
-              "zh": "集合；会面"
-            },
-            {
-              "w": "school gate",
-              "pos": "phr.",
-              "zh": "校门"
-            },
-            {
-              "w": "take a bus",
-              "pos": "phr.",
-              "zh": "坐公交车"
-            },
-            {
-              "w": "forest",
-              "pos": "n.",
-              "zh": "森林"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "From 9:00 to 11:30, we will hike up the hill in small groups while taking photos of nature.",
-          "zh": "9 点到 11 点半，我们分成小组徒步登山，同时拍下大自然的照片。",
-          "words": [
-            {
-              "w": "hike",
-              "pos": "v.",
-              "zh": "徒步；远足"
-            },
-            {
-              "w": "in groups",
-              "pos": "phr.",
-              "zh": "分组；成群地"
-            },
-            {
-              "w": "take photos of",
-              "pos": "phr.",
-              "zh": "给……拍照"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "At noon, we can enjoy a pleasant picnic together and play relaxing group games.",
-          "zh": "中午，我们可以一起享受一顿愉快的野餐，再玩一些轻松的集体游戏。",
-          "words": [
-            {
-              "w": "at noon",
-              "pos": "phr.",
-              "zh": "在中午"
-            },
-            {
-              "w": "pleasant",
-              "pos": "adj.",
-              "zh": "令人愉快的"
-            },
-            {
-              "w": "relaxing",
-              "pos": "adj.",
-              "zh": "令人放松的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Remember to collect all litter before heading back at 3:00 p.m.",
-          "zh": "记得在下午 3 点返程前把所有垃圾都收拾好。",
-          "words": [
-            {
-              "w": "remember to do sth",
-              "pos": "phr.",
-              "zh": "记得要做某事"
-            },
-            {
-              "w": "collect",
-              "pos": "v.",
-              "zh": "收集；收拾"
-            },
-            {
-              "w": "litter",
-              "pos": "n.",
-              "zh": "垃圾；废弃物"
-            },
-            {
-              "w": "head back",
-              "pos": "phr.",
-              "zh": "返回；往回走"
-            }
-          ]
-        },
-        {
-          "para": 5,
-          "en": "I hope my ideas will be helpful for a memorable spring outing!",
-          "zh": "希望我的想法能对一次难忘的春游有所帮助！",
-          "words": [
-            {
-              "w": "helpful",
-              "pos": "adj.",
-              "zh": "有帮助的"
-            },
-            {
-              "w": "memorable",
-              "pos": "adj.",
-              "zh": "难忘的"
             },
             {
               "w": "outing",
@@ -6056,18 +6101,520 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 6,
-          "en": "Yours,",
-          "zh": "您真诚的，",
-          "words": []
+          "para": 3,
+          "en": "Hiking helps us keep fit and enjoy the beauty of spring.",
+          "zh": "徒步能帮助我们强身健体，还能让我们欣赏春天的美景。",
+          "words": [
+            {
+              "w": "keep fit",
+              "pos": "phr.",
+              "zh": "保持健康；强身健体"
+            },
+            {
+              "w": "beauty",
+              "pos": "n.",
+              "zh": "美；美景"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "A picnic gives us a chance to share food and chat, which brings us closer.",
+          "zh": "野餐让我们有机会分享食物、聊聊天，这会拉近我们彼此的距离。",
+          "words": [
+            {
+              "w": "give sb. a chance to do",
+              "pos": "phr.",
+              "zh": "给某人做某事的机会"
+            },
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            },
+            {
+              "w": "chat",
+              "pos": "v.",
+              "zh": "聊天"
+            },
+            {
+              "w": "bring sb. closer",
+              "pos": "phr.",
+              "zh": "使某人关系更亲近"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Here is the plan.",
+          "zh": "具体安排如下。",
+          "words": [
+            {
+              "w": "plan",
+              "pos": "n.",
+              "zh": "计划；方案"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We'll meet at the school gate at 8 a.m. and take a bus to a nearby hill.",
+          "zh": "我们早上 8 点在校门口集合，然后坐公交车去附近的一座小山。",
+          "words": [
+            {
+              "w": "school gate",
+              "pos": "phr.",
+              "zh": "校门口"
+            },
+            {
+              "w": "take a bus to …",
+              "pos": "phr.",
+              "zh": "乘公交车去……"
+            },
+            {
+              "w": "nearby",
+              "pos": "adj.",
+              "zh": "附近的"
+            },
+            {
+              "w": "hill",
+              "pos": "n.",
+              "zh": "小山"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "After a two-hour hike, we'll have a picnic on the grass.",
+          "zh": "徒步两个小时以后，我们在草地上野餐。",
+          "words": [
+            {
+              "w": "two-hour",
+              "pos": "adj.",
+              "zh": "两小时的"
+            },
+            {
+              "w": "hike",
+              "pos": "n.",
+              "zh": "徒步；远足"
+            },
+            {
+              "w": "grass",
+              "pos": "n.",
+              "zh": "草地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Everyone can bring some food to share.",
+          "zh": "每个人都可以带些食物来分享。",
+          "words": [
+            {
+              "w": "bring",
+              "pos": "v.",
+              "zh": "带来"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Before leaving, we'll clean up the place.",
+          "zh": "离开之前，我们会把场地打扫干净。",
+          "words": [
+            {
+              "w": "before doing",
+              "pos": "phr.",
+              "zh": "在做……之前"
+            },
+            {
+              "w": "clean up",
+              "pos": "phr.",
+              "zh": "打扫干净"
+            },
+            {
+              "w": "place",
+              "pos": "n.",
+              "zh": "地方；场地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We'll return to school at 3 p.m.",
+          "zh": "我们下午 3 点返回学校。",
+          "words": [
+            {
+              "w": "return to",
+              "pos": "phr.",
+              "zh": "返回；回到"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I hope you'll like my plan.",
+          "zh": "希望你们会喜欢我的方案。",
+          "words": [
+            {
+              "w": "hope",
+              "pos": "v.",
+              "zh": "希望"
+            }
+          ]
         },
         {
           "para": 6,
+          "en": "Yours,",
+          "zh": "敬上，",
+          "words": []
+        },
+        {
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 投稿信（春游活动方案）：给校英语杂志社写信，推荐两项活动并说明理由，再给出具体安排",
+          "audience": "校英语杂志社的编辑老师（Sir or Madam）——杂志社承办“Step into Spring”春游日，正在向全体学生征集方案",
+          "person": "第一人称为主：I 推荐、I hope；写安排时用 we（我们全体参加春游的同学）；写理由时用 us（徒步、野餐对“我们”的好处）",
+          "tense": "推荐和理由用一般现在时（helps, gives, brings）；具体安排是还没发生的事，用一般将来时 will（We'll meet / we'll have / We'll return）；I'd like to … 表示委婉的愿望",
+          "wordLimit": "100 词左右，按 90—110 词把握。称呼 Dear Sir or Madam, 和落款 Yours, / Li Hua 是题目给出的，不计入；正文 103 词（连称呼、落款也只有 110 词，同样在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Sir or Madam,",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 推荐活动：从思维导图中选定两项（go hiking + have a picnic）",
+              "quote": "I'd like to recommend going hiking and having a picnic for our \"Step into Spring\" outing."
+            },
+            {
+              "point": "要点 1 · 理由：两项活动各说一条具体理由",
+              "quote": [
+                "Hiking helps us keep fit and enjoy the beauty of spring.",
+                "A picnic gives us a chance to share food and chat, which brings us closer."
+              ]
+            },
+            {
+              "point": "要点 2 · 具体安排：集合时间地点、交通",
+              "quote": "We'll meet at the school gate at 8 a.m. and take a bus to a nearby hill."
+            },
+            {
+              "point": "要点 2 · 具体安排：活动顺序（先徒步、后野餐）和准备（带食物分享）",
+              "quote": [
+                "After a two-hour hike, we'll have a picnic on the grass.",
+                "Everyone can bring some food to share."
+              ]
+            },
+            {
+              "point": "要点 2 · 具体安排：收尾（清理场地）和返回时间",
+              "quote": [
+                "Before leaving, we'll clean up the place.",
+                "We'll return to school at 3 p.m."
+              ]
+            }
+          ],
+          "notes": [
+            "思维导图给了 have a picnic（野餐）、go hiking（徒步）、fly kites（放风筝）、admire flowers（赏花）和“……其他”，题目要求“选择两项”——只写两项，不多也不少，而且要说清是哪两项。",
+            "要点 1 是“推荐活动 + 理由”，两项活动都要有理由；要点 2 是“具体安排”，至少写清时间、地点、怎么去、先做什么后做什么、什么时候回来。",
+            "选两项能自然衔接的活动更好写安排：先徒步、再野餐，一条时间线就能写完；如果选两项互不相干的活动，安排会显得零散。",
+            "书信格式：称呼 Dear Sir or Madam, 和落款 Yours, / Li Hua 照抄，不要改动；正文分段写。",
+            "不得出现真实的人名、校名：在 the school gate 集合即可，不写具体校名；去的地方用 a nearby hill 这样的说法。",
+            "安排是将来的事，用 will / We'll，不要写成过去时。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼（已给出）",
+            "content": "Dear Sir or Madam,",
+            "purpose": "书信格式；写给不知姓名的编辑老师。"
+          },
+          {
+            "part": "第 1 段 · 开门见山（1 句）",
+            "content": "直接说出推荐的两项活动：going hiking and having a picnic，并点明是为 \"Step into Spring\" 春游推荐的。",
+            "purpose": "完成要点 1 的“推荐活动”；编辑一读就知道你选了哪两项。"
+          },
+          {
+            "part": "第 2 段 · 理由（2 句）",
+            "content": "徒步：强身健体 + 欣赏春景；野餐：分享食物、聊天 + 拉近关系。",
+            "purpose": "完成要点 1 的“理由”；两句结构平行（Hiking helps … / A picnic gives …），一项一句，清楚对称。"
+          },
+          {
+            "part": "第 3 段 · 具体安排（6 句，约 55 词）",
+            "content": "提示句 Here is the plan. → 8 点校门口集合、坐车去附近小山 → 徒步两小时后草地野餐 → 每人带食物分享 → 离开前清理场地 → 下午 3 点返校。",
+            "purpose": "完成要点 2；按时间顺序一条线写下来，时间、地点、交通、活动、准备、返回一应俱全。"
+          },
+          {
+            "part": "第 4 段 · 结尾（1 句）+ 落款（已给出）",
+            "content": "I hope you'll like my plan. 然后照抄 Yours, / Li Hua。",
+            "purpose": "投稿信礼貌收尾，格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句就亮出选择：推荐哪两项活动",
+            "detail": "投稿信不用寒暄太多，第一句直接说出你的推荐：I'd like to recommend going hiking and having a picnic for our \"Step into Spring\" outing. recommend 后面接动名词（recommend doing），所以写 going hiking 和 having a picnic；I'd like to … 比 I want to … 更礼貌，适合写给编辑老师。for our \"Step into Spring\" outing 点明是为这次主题春游推荐的，主题名照题目写在引号里，每个实词首字母大写。",
+            "write": "I'd like to recommend going hiking and having a picnic for our \"Step into Spring\" outing.",
+            "why": "开门见山，要点 1 中“推荐的两项活动”一句话写清；用词礼貌，符合投稿信的语气。"
+          },
+          {
+            "title": "写理由：两项活动各一句，结构平行",
+            "detail": "理由要具体，不能只说 It is interesting。徒步的好处从身体和心情两方面写：Hiking helps us keep fit and enjoy the beauty of spring.（help sb. do sth.，do 用原形；enjoy the beauty of spring 正好扣住 Step into Spring 的主题）。野餐的好处从人际方面写：A picnic gives us a chance to share food and chat, which brings us closer. give sb. a chance to do 表示“给某人做……的机会”；which 引导非限制性定语从句，指代前面“分享食物、聊天”这件事。两句都以活动作主语，结构平行，读者一眼就能对上“哪项活动—什么理由”。",
+            "write": [
+              "Hiking helps us keep fit and enjoy the beauty of spring.",
+              "A picnic gives us a chance to share food and chat, which brings us closer."
+            ],
+            "why": "两项活动各有理由、理由各不相同（身体与春景 / 友谊），要点 1 完整；非限制性定语从句是九年级的加分结构，用得自然。"
+          },
+          {
+            "title": "用一句提示语转入安排，先写集合和交通",
+            "detail": "Here is the plan. 一句短短的提示，告诉读者下面是要点 2“具体安排”。安排按时间顺序写，第一件事是集合和出发：We'll meet at the school gate at 8 a.m. and take a bus to a nearby hill. 安排是将来的事，用 will（We'll）；一句话里交代了时间（8 a.m.）、集合地点（the school gate）、交通方式（take a bus）和目的地（a nearby hill）。地点不写具体校名或景点名。",
+            "write": [
+              "Here is the plan.",
+              "We'll meet at the school gate at 8 a.m. and take a bus to a nearby hill."
+            ],
+            "why": "提示句让段落层次分明；第一句安排就把“何时、何地、怎么去”交代清楚。"
+          },
+          {
+            "title": "把两项活动排进时间线：先徒步，后野餐",
+            "detail": "After a two-hour hike, we'll have a picnic on the grass. 用 After 短语把两项活动先后连起来——上午徒步、中午野餐，安排顺理成章。two-hour 是带连字符的形容词，hour 不加 s；这里的 hike 是名词（一次徒步）。接着补一个准备事项：Everyone can bring some food to share.（to share 是不定式作后置定语，“用来分享的食物”），呼应第 2 段“分享食物”的理由。",
+            "write": [
+              "After a two-hour hike, we'll have a picnic on the grass.",
+              "Everyone can bring some food to share."
+            ],
+            "why": "两项推荐活动都落实到具体时间里，安排和理由前后呼应，方案显得可行、周到。"
+          },
+          {
+            "title": "收尾安排：清理场地、返回时间",
+            "detail": "一份完整的方案要有“收尾”：Before leaving, we'll clean up the place.（before 是介词，后面接动名词 leaving；clean up 打扫干净）——体现文明出游，是很好的“适当增加的细节”。最后写返回时间：We'll return to school at 3 p.m. return to 本身就是“回到”，不要再加 back。",
+            "write": [
+              "Before leaving, we'll clean up the place.",
+              "We'll return to school at 3 p.m."
+            ],
+            "why": "从出发到返回首尾完整，安排要点写足；清理场地的细节让方案更有责任感。"
+          },
+          {
+            "title": "礼貌结尾，照抄落款",
+            "detail": "最后一句表达希望：I hope you'll like my plan. 简短、礼貌，与开头的 I'd like to recommend 相呼应。然后照抄题目给出的 Yours, 和 Li Hua，各占一行。",
+            "write": "I hope you'll like my plan.",
+            "why": "投稿信有始有终，格式完整，语气得体。"
+          },
+          {
+            "title": "全文自查（交卷前逐项核对）",
+            "detail": "① 是否正好选了两项活动，并且两项都有理由；② 安排是否写清了时间、地点、交通、活动顺序和返回；③ 时态：理由用一般现在时（helps, gives, brings），安排用 will；④ 词数：正文 103 词，在 90—110 之间；⑤ 格式：称呼、落款与题目一致；⑥ 细节：recommend doing、help us keep、two-hour、Before leaving、8 a.m. / 3 p.m. 的写法。",
+            "why": "应用文满分 = 要点齐全 + 格式规范 + 语言准确 + 字数合规，最后一步逐项确认。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全；语言准确，句式和词汇有变化；行文连贯；格式和语气恰当，完全达到写作目的（让杂志社看懂并采纳你的方案）。本文逐条做到，见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：第一句写明两项活动（going hiking and having a picnic），第 2 段两项活动各一条理由（keep fit and enjoy the beauty of spring / share food and chat, which brings us closer）。要点 2：集合时间地点（8 a.m., the school gate）、交通（take a bus to a nearby hill）、活动顺序（After a two-hour hike, we'll have a picnic）、准备（bring some food to share）、收尾（clean up the place）、返回（3 p.m.），一应俱全。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构有变化：recommend doing、help sb. do、give sb. a chance to do、非限制性定语从句（which brings us closer）、不定式作后置定语（food to share）、介词 + 动名词（Before leaving）、复合形容词（two-hour）、一般将来时。短语地道：keep fit、have a picnic、take a bus to、clean up、return to。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "推荐 → 理由 → 安排 → 结尾，一段一个任务。理由两句结构平行；安排用 Here is the plan. 引出，再按时间顺序（8 a.m. → After a two-hour hike → Before leaving → 3 p.m.）一条线写下来；“带食物分享”呼应理由里的“分享食物”。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、落款与题目完全一致；I'd like to recommend …、I hope you'll like my plan. 礼貌得体，符合写给编辑老师的投稿信。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 103 词（称呼、落款不计），符合“100 词左右”；没有出现真实的人名、校名和具体景点名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I recommend to go hiking and have a picnic.",
+            "right": "I'd like to recommend going hiking and having a picnic.",
+            "why": "recommend 后接动名词：recommend doing sth.，不说 recommend to do。"
+          },
+          {
+            "wrong": "Hiking can help us keeping fit.",
+            "right": "Hiking helps us keep fit.",
+            "why": "help sb. (to) do sth.，to 可以省略，但不能用 doing。"
+          },
+          {
+            "wrong": "We met at the school gate at 8 a.m. and took a bus.",
+            "right": "We'll meet at the school gate at 8 a.m. and take a bus.",
+            "why": "方案是对未来的安排，要用一般将来时，不能写成过去时。"
+          },
+          {
+            "wrong": "After a two hours hike, we'll have a picnic.",
+            "right": "After a two-hour hike, we'll have a picnic.",
+            "why": "数词 + 名词作定语时用连字符，名词用单数：a two-hour hike。"
+          },
+          {
+            "wrong": "Before leave, we'll clean up the place.",
+            "right": "Before leaving, we'll clean up the place.",
+            "why": "before 在这里是介词，后面接动名词 leaving。"
+          },
+          {
+            "wrong": "We'll return back to school at 3 p.m.",
+            "right": "We'll return to school at 3 p.m.",
+            "why": "return 本身就是“回来”，再加 back 就重复了；也可以说 come back to school。"
+          },
+          {
+            "wrong": "推荐了三四项活动，或只写理由不写安排",
+            "right": "只选两项（going hiking and having a picnic），理由和安排都写",
+            "why": "题目要求“选择两项活动”，内容包括理由和具体安排两点，多选或漏写都不符合要求。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "recommend doing",
+            "pos": "phr.",
+            "zh": "推荐做某事",
+            "note": "recommend sth. to sb. 向某人推荐某物",
+            "inEssay": "I'd like to recommend going hiking and having a picnic",
+            "inEssayZh": "我想推荐徒步和野餐两项活动"
+          },
+          {
+            "w": "go hiking",
+            "pos": "phr.",
+            "zh": "去徒步；去远足",
+            "note": "hike 作名词：a two-hour hike",
+            "inEssay": "going hiking",
+            "inEssayZh": "去徒步"
+          },
+          {
+            "w": "have a picnic",
+            "pos": "phr.",
+            "zh": "野餐",
+            "inEssay": "we'll have a picnic on the grass",
+            "inEssayZh": "我们会在草地上野餐"
+          },
+          {
+            "w": "outing",
+            "pos": "n.",
+            "zh": "出游；远足",
+            "note": "spring outing 春游",
+            "inEssay": "our \"Step into Spring\" outing",
+            "inEssayZh": "我们以“走进春天”为主题的春游"
+          },
+          {
+            "w": "keep fit",
+            "pos": "phr.",
+            "zh": "保持健康；强身健体",
+            "inEssay": "Hiking helps us keep fit",
+            "inEssayZh": "徒步能帮助我们强身健体"
+          },
+          {
+            "w": "beauty",
+            "pos": "n.",
+            "zh": "美；美景",
+            "note": "形容词 beautiful",
+            "inEssay": "enjoy the beauty of spring",
+            "inEssayZh": "欣赏春天的美景"
+          },
+          {
+            "w": "give sb. a chance to do",
+            "pos": "phr.",
+            "zh": "给某人做某事的机会",
+            "inEssay": "gives us a chance to share food and chat",
+            "inEssayZh": "让我们有机会分享食物、聊聊天"
+          },
+          {
+            "w": "bring sb. closer",
+            "pos": "phr.",
+            "zh": "使某人关系更亲近",
+            "inEssay": "which brings us closer",
+            "inEssayZh": "这会拉近我们彼此的距离"
+          },
+          {
+            "w": "take a bus to …",
+            "pos": "phr.",
+            "zh": "乘公交车去……",
+            "note": "= go to … by bus",
+            "inEssay": "take a bus to a nearby hill",
+            "inEssayZh": "坐公交车去附近的一座小山"
+          },
+          {
+            "w": "nearby",
+            "pos": "adj.",
+            "zh": "附近的",
+            "note": "可放在名词前或后：a nearby hill / a hill nearby",
+            "inEssay": "a nearby hill",
+            "inEssayZh": "附近的一座小山"
+          },
+          {
+            "w": "two-hour",
+            "pos": "adj.",
+            "zh": "两小时的",
+            "note": "复合形容词，hour 不加 s",
+            "inEssay": "After a two-hour hike",
+            "inEssayZh": "徒步两个小时以后"
+          },
+          {
+            "w": "share",
+            "pos": "v.",
+            "zh": "分享",
+            "note": "share sth. with sb.",
+            "inEssay": "bring some food to share",
+            "inEssayZh": "带些食物来分享"
+          },
+          {
+            "w": "clean up",
+            "pos": "phr.",
+            "zh": "打扫干净",
+            "inEssay": "we'll clean up the place",
+            "inEssayZh": "我们会把场地打扫干净"
+          },
+          {
+            "w": "return to",
+            "pos": "phr.",
+            "zh": "返回；回到",
+            "note": "不说 return back",
+            "inEssay": "We'll return to school at 3 p.m.",
+            "inEssayZh": "我们下午 3 点返回学校。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'd like to recommend going hiking and having a picnic for our \"Step into Spring\" outing.",
+            "zh": "我想为我们以“走进春天”为主题的春游推荐两项活动：徒步和野餐。",
+            "pattern": "I'd like to recommend doing A and doing B for …",
+            "note": "推荐信、方案类作文的开头句，一句话交代“推荐什么、为了什么”。迁移：I'd like to recommend reading English stories for our English Week."
+          },
+          {
+            "en": "A picnic gives us a chance to share food and chat, which brings us closer.",
+            "zh": "野餐让我们有机会分享食物、聊聊天，这会拉近我们彼此的距离。",
+            "pattern": "A gives us a chance to do …, which …",
+            "note": "give sb. a chance to do 写好处；which 引导的非限制性定语从句补充结果。迁移：The club gives us a chance to make new friends, which makes school life more colorful."
+          },
+          {
+            "en": "After a two-hour hike, we'll have a picnic on the grass.",
+            "zh": "徒步两个小时以后，我们在草地上野餐。",
+            "pattern": "After a + 数词-名词（单数）+ 名词, 主句（将来时）",
+            "note": "复合形容词 + After 短语，把活动排进时间线。迁移：After a three-day trip, we will be back on Sunday evening."
+          },
+          {
+            "en": "Before leaving, we'll clean up the place.",
+            "zh": "离开之前，我们会把场地打扫干净。",
+            "pattern": "Before doing …, we'll …",
+            "note": "介词 before / after 后接动名词；写活动安排时用来交代先后顺序。迁移：Before going home, we'll turn off all the lights."
+          }
+        ],
+        "officialNote": "原参考范文正文 164 词（称呼、落款不计），远超“100 词左右”的要求。本范文保留“徒步 + 野餐”的选择，把理由和安排压缩、按时间顺序重写，正文 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

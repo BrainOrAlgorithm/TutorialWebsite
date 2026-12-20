@@ -986,6 +986,13 @@ window.JINAN_PAPERS.push({
               "look after 照顾；爱护",
               "special adj. 特别的"
             ]
+          },
+          "stemZh": "根据短文，我们必须爱护什么？",
+          "optionsZh": {
+            "A": "塑料。",
+            "B": "森林。",
+            "C": "土壤。",
+            "D": "这颗星球。"
           }
         },
         {
@@ -1022,6 +1029,13 @@ window.JINAN_PAPERS.push({
               "ocean n. 海洋",
               "river n. 河流"
             ]
+          },
+          "stemZh": "被扔掉的塑料最终去了哪里？",
+          "optionsZh": {
+            "A": "在城市和城镇里。",
+            "B": "在海洋和河流里。",
+            "C": "在沙漠和田野里。",
+            "D": "在农场和花园里。"
           }
         },
         {
@@ -1058,6 +1072,13 @@ window.JINAN_PAPERS.push({
               "bottle n. 瓶子",
               "say no to 拒绝"
             ]
+          },
+          "stemZh": "我们可以用几种方法帮助终结塑料污染？",
+          "optionsZh": {
+            "A": "三种。",
+            "B": "四种。",
+            "C": "五种。",
+            "D": "六种。"
           }
         },
         {
@@ -1094,6 +1115,13 @@ window.JINAN_PAPERS.push({
               "order n. 秩序",
               "believe v. 相信"
             ]
+          },
+          "stemZh": "下列哪一项适合填在 ____▲____ 处？",
+          "optionsZh": {
+            "A": "没有规矩，就没有秩序！",
+            "B": "眼见为实。",
+            "C": "熟能生巧。",
+            "D": "小改变，大帮助！"
           }
         },
         {
@@ -1130,6 +1158,13 @@ window.JINAN_PAPERS.push({
               "interview n. 采访",
               "magazine n. 杂志"
             ]
+          },
+          "stemZh": "我们可能在杂志的哪个栏目读到这篇短文？",
+          "optionsZh": {
+            "A": "艺术。",
+            "B": "体育。",
+            "C": "环境。",
+            "D": "访谈。"
           }
         }
       ],
@@ -1586,6 +1621,13 @@ window.JINAN_PAPERS.push({
               "get hurt 受伤",
               "vegetable garden 菜园"
             ]
+          },
+          "stemZh": "这块大石头在菜园里带来了什么问题？",
+          "optionsZh": {
+            "A": "它让菜园又脏又难看。",
+            "B": "它常常让人绊倒、受伤。",
+            "C": "它总是让孩子们迷路。",
+            "D": "它妨碍了蔬菜生长。"
           }
         },
         {
@@ -1622,6 +1664,13 @@ window.JINAN_PAPERS.push({
               "no way 不行；没门儿",
               "remind sb of 使某人想起"
             ]
+          },
+          "stemZh": "女孩的父亲为什么没能把石头搬走？",
+          "optionsZh": {
+            "A": "它教会了他要小心。",
+            "B": "它让他想起了他的父亲。",
+            "C": "他认为它太大了。",
+            "D": "他没有足够的工具。"
           }
         },
         {
@@ -1658,6 +1707,13 @@ window.JINAN_PAPERS.push({
               "dig out 挖出",
               "pour v. 倒；浇"
             ]
+          },
+          "stemZh": "女孩是怎样把石头弄走的？",
+          "optionsZh": {
+            "A": "她请父亲帮她。",
+            "B": "她把土弄软，然后把它挖了出来。",
+            "C": "她把石头打成了碎块。",
+            "D": "她和朋友们一起把石头搬走了。"
           }
         },
         {
@@ -1694,6 +1750,13 @@ window.JINAN_PAPERS.push({
               "lazy adj. 懒惰的",
               "decide v. 决定"
             ]
+          },
+          "stemZh": "下列哪一项最能描述这个女儿？",
+          "optionsZh": {
+            "A": "聪明又勇敢。",
+            "B": "友好但疯狂。",
+            "C": "安静又善良。",
+            "D": "严肃但懒惰。"
           }
         },
         {
@@ -1730,6 +1793,13 @@ window.JINAN_PAPERS.push({
               "pay off 取得成功；有回报",
               "stubborn adj. 顽固的"
             ]
+          },
+          "stemZh": "我们可以从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "努力总会有回报。",
+            "B": "不要在小事上浪费时间。",
+            "C": "我们应该听取别人的建议。",
+            "D": "不要让担忧阻止我们去尝试。"
           }
         }
       ],
@@ -2270,6 +2340,13 @@ window.JINAN_PAPERS.push({
               "taste n. 爱好；品味",
               "interest n. 兴趣"
             ]
+          },
+          "stemZh": "Wu Hongbo 为什么对这份 AI 旅行计划感到吃惊？",
+          "optionsZh": {
+            "A": "因为它降低了他的旅行费用。",
+            "B": "因为它完全符合他的兴趣。",
+            "C": "因为它缩短了他的旅行时间。",
+            "D": "因为它涵盖了所有的热门景点。"
           }
         },
         {
@@ -2306,6 +2383,13 @@ window.JINAN_PAPERS.push({
               "martial arts 武术",
               "alongside prep. 与……一起"
             ]
+          },
+          "stemZh": "第 2 段中画线词“that”指的是什么？",
+          "optionsZh": {
+            "A": "一份为期一周的旅行计划。",
+            "B": "武侠小说。",
+            "C": "去雁门关游览。",
+            "D": "使用这款 AI 应用。"
           }
         },
         {
@@ -2342,6 +2426,13 @@ window.JINAN_PAPERS.push({
               "wisdom n. 智慧",
               "style n. 风格"
             ]
+          },
+          "stemZh": "马蜂窝是如何训练它的 AI 向导的？",
+          "optionsZh": {
+            "A": "通过收集游客的评价。",
+            "B": "通过邀请旅游专家帮忙。",
+            "C": "通过研究历史旅游数据。",
+            "D": "通过借助当地人的智慧。"
           }
         },
         {
@@ -2378,6 +2469,13 @@ window.JINAN_PAPERS.push({
               "enrich v. 使丰富",
               "compete with 与……竞争"
             ]
+          },
+          "stemZh": "Li Xinjian 对 AI 导游有什么看法？",
+          "optionsZh": {
+            "A": "它们丰富了游客的体验。",
+            "B": "它们大大降低了旅行风险。",
+            "C": "它们与人工导游相互竞争。",
+            "D": "它们使名胜古迹受到欢迎。"
           }
         },
         {
@@ -2414,6 +2512,13 @@ window.JINAN_PAPERS.push({
               "chatbot n. 聊天机器人",
               "travel planning 旅行规划"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "如何在日常生活中使用 AI 聊天机器人。",
+            "B": "旅行中去哪里找 AI 聊天机器人。",
+            "C": "AI 旅行计划在社交媒体上很受欢迎。",
+            "D": "AI 让旅行变得更轻松、更个性化。"
           }
         }
       ],
@@ -2905,6 +3010,13 @@ window.JINAN_PAPERS.push({
               "adult n. 成年人",
               "nearly adv. 将近"
             ]
+          },
+          "stemZh": "关于 UCL 的这项研究，我们知道些什么？",
+          "optionsZh": {
+            "A": "它在伦敦持续了不到一年。",
+            "B": "它向 5 万名成年人收集了信息。",
+            "C": "它表明人们在周五晚上感觉最差。",
+            "D": "它研究了 100 万名成年人的情绪变化。"
           }
         },
         {
@@ -2941,6 +3053,13 @@ window.JINAN_PAPERS.push({
               "lowest point 最低点",
               "midnight n. 午夜"
             ]
+          },
+          "stemZh": "第 2 段中画线词“decreased”是什么意思？",
+          "optionsZh": {
+            "A": "消失了。",
+            "B": "失败了。",
+            "C": "过去了；通过了。",
+            "D": "下降了。"
           }
         },
         {
@@ -2977,6 +3096,13 @@ window.JINAN_PAPERS.push({
               "influence v. 影响",
               "hormone n. 激素"
             ]
+          },
+          "stemZh": "第 3 段主要讲了什么？",
+          "optionsZh": {
+            "A": "社交活动如何改善人们的健康。",
+            "B": "为什么皮质醇这种激素能控制情绪。",
+            "C": "是什么影响了人们的情绪变化。",
+            "D": "研究人员如何开展关于情绪的研究。"
           }
         },
         {
@@ -3013,6 +3139,13 @@ window.JINAN_PAPERS.push({
               "daily routine 日常作息",
               "weekday n. 工作日"
             ]
+          },
+          "stemZh": "作者是如何展开第 4 段的？",
+          "optionsZh": {
+            "A": "通过列举数字。",
+            "B": "通过举例子。",
+            "C": "通过提出问题。",
+            "D": "通过讲故事。"
           }
         },
         {
@@ -3049,6 +3182,13 @@ window.JINAN_PAPERS.push({
               "influence v. 影响",
               "season n. 季节"
             ]
+          },
+          "stemZh": "这篇短文合适的标题是什么？",
+          "optionsZh": {
+            "A": "起床迎朝阳：为什么早晨让你更快乐",
+            "B": "快乐的日子：工作日如何影响我们的感受",
+            "C": "温暖的季节：为什么我们在春天感觉更好",
+            "D": "夜晚的烦恼：如何每天都睡个好觉"
           }
         }
       ],
@@ -3091,31 +3231,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Second, remember an important rule—use it or lose it."
+          "text": "Second, remember an important rule—use it or lose it.",
+          "zh": "第二，记住一条重要的规则——用进废退（不用就会忘）。"
         },
         {
           "key": "B",
-          "text": "Many students find it hard to remember short-term information."
+          "text": "Many students find it hard to remember short-term information.",
+          "zh": "许多学生觉得很难记住短期信息。"
         },
         {
           "key": "C",
-          "text": "Sleeping well plays an important role in improving your memory."
+          "text": "Sleeping well plays an important role in improving your memory.",
+          "zh": "睡好觉对提高记忆力起着重要的作用。"
         },
         {
           "key": "D",
-          "text": "You can also review by discussing with others or by teaching others."
+          "text": "You can also review by discussing with others or by teaching others.",
+          "zh": "你也可以通过和别人讨论或教别人来复习。"
         },
         {
           "key": "E",
-          "text": "For example, listening to recorded information can be very effective."
+          "text": "For example, listening to recorded information can be very effective.",
+          "zh": "例如，听录下来的信息会非常有效。"
         },
         {
           "key": "F",
-          "text": "Many students often fail to get enough rest during the daytime and feel tired."
+          "text": "Many students often fail to get enough rest during the daytime and feel tired.",
+          "zh": "许多学生白天常常得不到足够的休息，感到很疲倦。"
         },
         {
           "key": "G",
-          "text": "There are two main kinds of memory: short-term memory and long-term memory."
+          "text": "There are two main kinds of memory: short-term memory and long-term memory.",
+          "zh": "记忆主要有两种：短期记忆和长期记忆。"
         }
       ],
       "translation": [
@@ -4050,6 +4197,12 @@ window.JINAN_PAPERS.push({
               "hear of 听说",
               "favorite adj. 最喜欢的"
             ]
+          },
+          "optionsZh": {
+            "A": "他是一位科学家。",
+            "B": "我最喜欢跑步。",
+            "C": "我敬佩我的爷爷。",
+            "D": "我最喜欢的人是墨子。"
           }
         },
         {
@@ -4085,6 +4238,12 @@ window.JINAN_PAPERS.push({
               "more than 多于；超过",
               "inspiring adj. 鼓舞人心的"
             ]
+          },
+          "optionsZh": {
+            "A": "他做过什么？",
+            "B": "他生活在什么年代？",
+            "C": "他出生在哪里？",
+            "D": "你为什么敬佩他？"
           }
         },
         {
@@ -4120,6 +4279,12 @@ window.JINAN_PAPERS.push({
               "live on 继续存在；流传",
               "kindness n. 善意；仁慈"
             ]
+          },
+          "optionsZh": {
+            "A": "他的核心思想是什么？",
+            "B": "他有什么好的想法吗？",
+            "C": "他是如何帮助人们的？",
+            "D": "他的生活是什么样的？"
           }
         },
         {
@@ -4155,6 +4320,12 @@ window.JINAN_PAPERS.push({
               "inventor n. 发明者",
               "kite n. 风筝"
             ]
+          },
+          "optionsZh": {
+            "A": "你猜怎么着？",
+            "B": "一切都还好吗？",
+            "C": "还有别的吗？",
+            "D": "你在开玩笑吗？"
           }
         },
         {
@@ -4190,6 +4361,12 @@ window.JINAN_PAPERS.push({
               "You're welcome. 不客气",
               "That's a deal. 一言为定"
             ]
+          },
+          "optionsZh": {
+            "A": "我不知道。",
+            "B": "我同意你的看法。",
+            "C": "一言为定。",
+            "D": "不客气。"
           }
         }
       ],
@@ -4723,6 +4900,13 @@ window.JINAN_PAPERS.push({
               "exactly adv. 正是；恰好",
               "shape v. 塑造"
             ]
+          },
+          "stemZh": "第 51 空：这正是______在我身上的事。",
+          "optionsZh": {
+            "A": "发生（happen 的过去式）",
+            "B": "同意（agree 的过去式）",
+            "C": "回答；答复（reply 的过去式）",
+            "D": "带领；导致（lead 的过去式）"
           }
         },
         {
@@ -4758,6 +4942,13 @@ window.JINAN_PAPERS.push({
               "stray adj. 流浪的",
               "unpredictable adj. 难以捉摸的"
             ]
+          },
+          "stemZh": "第 52 空：……我会穿过马路去______流浪动物。",
+          "optionsZh": {
+            "A": "避开；避免",
+            "B": "遇见；见面",
+            "C": "停止；阻止",
+            "D": "拒绝"
           }
         },
         {
@@ -4794,6 +4985,13 @@ window.JINAN_PAPERS.push({
               "suggest v. 建议",
               "shelter n. 收容所"
             ]
+          },
+          "stemZh": "第 53 空：……我一点也不知道该做什么，______我最好的朋友建议去当地的动物收容所……",
+          "optionsZh": {
+            "A": "在……之后",
+            "B": "直到……（才）",
+            "C": "除非；如果不",
+            "D": "当……时；然而"
           }
         },
         {
@@ -4829,6 +5027,13 @@ window.JINAN_PAPERS.push({
               "as well as 和……一样好",
               "however adv. 然而"
             ]
+          },
+          "stemZh": "第 54 空：然而，事情______得并不像我想的那么顺利。",
+          "optionsZh": {
+            "A": "拿；花费（时间）",
+            "B": "得到；变得",
+            "C": "花费（金钱）",
+            "D": "进展；去"
           }
         },
         {
@@ -4864,6 +5069,13 @@ window.JINAN_PAPERS.push({
               "energetic adj. 精力充沛的",
               "puppy n. 小狗"
             ]
+          },
+          "stemZh": "第 55 空：第一天，一只小小的、精力充沛的小狗突然冲我______叫起来。",
+          "optionsZh": {
+            "A": "难过地",
+            "B": "安静地",
+            "C": "大声地",
+            "D": "礼貌地"
           }
         },
         {
@@ -4899,6 +5111,13 @@ window.JINAN_PAPERS.push({
               "knock over 撞翻",
               "bowl n. 碗"
             ]
+          },
+          "stemZh": "第 56 空：我______地往后一跳，撞翻了一碗水。",
+          "optionsZh": {
+            "A": "沉默；寂静（in silence 默默地）",
+            "B": "和平；平静（in peace 平静地）",
+            "C": "恐惧；害怕（in fear 惊恐地）",
+            "D": "愤怒（in anger 愤怒地）"
           }
         },
         {
@@ -4934,6 +5153,13 @@ window.JINAN_PAPERS.push({
               "patiently adv. 耐心地",
               "gently adv. 轻轻地"
             ]
+          },
+          "stemZh": "第 57 空：她耐心地教我轻声说话、轻轻地______我的手，并且慢慢地移动。",
+          "optionsZh": {
+            "A": "处理；应对",
+            "B": "伸出",
+            "C": "指着",
+            "D": "赠送；捐赠"
           }
         },
         {
@@ -4969,6 +5195,13 @@ window.JINAN_PAPERS.push({
               "brave adj. 勇敢的",
               "get + 比较级 变得更……"
             ]
+          },
+          "stemZh": "第 58 空：渐渐地，我变得______了。",
+          "optionsZh": {
+            "A": "更勇敢的（brave 的比较级）",
+            "B": "更虚弱的（weak 的比较级）",
+            "C": "更快的（fast 的比较级）",
+            "D": "年纪更大的（old 的比较级）"
           }
         },
         {
@@ -5005,6 +5238,13 @@ window.JINAN_PAPERS.push({
               "kitten n. 小猫",
               "cage n. 笼子"
             ]
+          },
+          "stemZh": "第 59 空：……遛那些______想要的老狗，还……打扫它们的笼子……",
+          "optionsZh": {
+            "A": "每个人",
+            "B": "任何人",
+            "C": "某人",
+            "D": "没有人"
           }
         },
         {
@@ -5040,6 +5280,13 @@ window.JINAN_PAPERS.push({
               "paw n. 爪子",
               "broken adj. 受伤的；骨折的"
             ]
+          },
+          "stemZh": "第 60 空：一周后，我遇到了一只小黑猫，它______一只受了伤的爪子。",
+          "optionsZh": {
+            "A": "在……里；穿着",
+            "B": "带有；有",
+            "C": "在……上",
+            "D": "通过；在……旁边"
           }
         },
         {
@@ -5076,6 +5323,13 @@ window.JINAN_PAPERS.push({
               "hide v. 躲藏（hid, hidden）",
               "treat n. 零食；款待"
             ]
+          },
+          "stemZh": "第 61 空：它很害羞，躲在______里，但我每天都安静地坐在它身边……",
+          "optionsZh": {
+            "A": "墙",
+            "B": "门",
+            "C": "角落",
+            "D": "窗户"
           }
         },
         {
@@ -5111,6 +5365,13 @@ window.JINAN_PAPERS.push({
               "lap n. （坐着时的）大腿部",
               "climb v. 爬"
             ]
+          },
+          "stemZh": "第 62 空：……它终于爬上了我的腿，发出呼噜声，这深深地打动了我的______。",
+          "optionsZh": {
+            "A": "脸",
+            "B": "心",
+            "C": "手",
+            "D": "后背"
           }
         },
         {
@@ -5146,6 +5407,13 @@ window.JINAN_PAPERS.push({
               "moment n. 时刻",
               "realize v. 意识到"
             ]
+          },
+          "stemZh": "第 63 空：那一刻______了一切。",
+          "optionsZh": {
+            "A": "警告（warn 的过去式）",
+            "B": "结束（end 的过去式）",
+            "C": "握着；举行（hold 的过去式）",
+            "D": "改变（change 的过去式）"
           }
         },
         {
@@ -5181,6 +5449,13 @@ window.JINAN_PAPERS.push({
               "finish v. 完成",
               "afraid adj. 害怕的"
             ]
+          },
+          "stemZh": "第 64 空：等我______社区服务的时候，我已经不再害怕了。",
+          "optionsZh": {
+            "A": "开始（start 的过去式）",
+            "B": "提供；主动提出（offer 的过去式）",
+            "C": "完成（finish 的过去式）",
+            "D": "继续（continue 的过去式）"
           }
         },
         {
@@ -5216,6 +5491,13 @@ window.JINAN_PAPERS.push({
               "patience n. 耐心",
               "truly adv. 真正地"
             ]
+          },
+          "stemZh": "第 65 空：在收容所做志愿者让我懂得了______能够真正地改变生命——无论是它们的生命，还是我的。",
+          "optionsZh": {
+            "A": "善良；善意",
+            "B": "弱点；虚弱",
+            "C": "黑暗",
+            "D": "幸福；快乐"
           }
         }
       ],
@@ -5954,34 +6236,363 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "书香润泉城，阅读伴成长。假设你是李华，你所在社区的泉城书房(Quancheng Study)即将举行开放日活动，请写信邀请英国交换生 Peter 参加。内容包括：\n1. 发出邀请；\n2. 时间：4 月 23 日；地点：社区的泉城书房；\n3. 具体活动安排（如好书推荐、作家签名、亲子共读、传统工艺体验等）。\n注意：1. 词数：100 词左右；2. 可适当增加细节，使行文连贯流畅；3. 文中不得出现真实人名、校名及相关个人信息。\n相关词汇：推荐 recommend; 亲笔签名 autograph",
-      "modelEssay": "Dear Peter,\n\n    Knowing that you love reading and Chinese culture, I am writing to invite you to the Open Day at our community Quancheng Study on April 23rd, which is also World Book Day.\n\n    A wide range of wonderful activities will be held there from 9:00 a.m. to 4:00 p.m. First, local readers will recommend great books and share their reading notes. Second, a famous writer will give a short talk and offer autographs to fans. In addition, families can enjoy parent-child reading together, and you can also experience traditional Chinese crafts like making paper bookmarks.\n\n    It will surely be a relaxing and meaningful day. I really hope you can come. Looking forward to your reply!\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Peter,\n    I'm writing to invite you to the Open Day at the Quancheng Study in our community. It will be held on April 23rd, which is also World Book Day.\n    Many interesting activities are planned. In the morning, some readers will recommend their favorite books. Then a famous writer will give a talk and sign autographs for us. In the afternoon, parents and children can enjoy reading together. Since you love Chinese culture, you can also experience traditional crafts such as paper cutting.\n    I'm sure you'll have a great time. I really hope you can come. Looking forward to your reply!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 邀请信：向英国交换生 Peter 发出邀请，并把活动的时间、地点和具体安排交代清楚",
+          "audience": "英国交换生 Peter——一位外国朋友。写信的目的是让他“愿意来、知道哪天来、知道到哪里来、知道来了能做什么”",
+          "person": "第一人称（I）写自己的邀请和期待；对 Peter 说话用第二人称（you）；介绍活动时用第三人称（some readers / a famous writer / parents and children）",
+          "tense": "发出邀请用现在进行时（I'm writing to …）；活动还没有举行，时间和安排用一般将来时（will be held, will recommend, will give）和情态动词 can（can enjoy, can experience）；表达希望用一般现在时（I really hope …）",
+          "wordLimit": "100 词左右，“左右”按 90–110 词把握。题目没有给出开头和结尾，所以称呼 Dear Peter, 和落款 Yours, Li Hua 也一起计入：本文全文 105 词；即使不算称呼和落款，正文也正好 100 词，两种算法都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "要点 1：发出邀请（开头邀请，结尾再邀请一次）",
+              "quote": [
+                "I'm writing to invite you to the Open Day",
+                "I really hope you can come."
+              ]
+            },
+            {
+              "point": "要点 2（时间）：4 月 23 日",
+              "quote": "It will be held on April 23rd, which is also World Book Day."
+            },
+            {
+              "point": "要点 2（地点）：社区的泉城书房",
+              "quote": "at the Quancheng Study in our community."
+            },
+            {
+              "point": "要点 3 · 活动①：好书推荐",
+              "quote": "In the morning, some readers will recommend their favorite books."
+            },
+            {
+              "point": "要点 3 · 活动②：作家签名",
+              "quote": "Then a famous writer will give a talk and sign autographs for us."
+            },
+            {
+              "point": "要点 3 · 活动③：亲子共读",
+              "quote": "In the afternoon, parents and children can enjoy reading together."
+            },
+            {
+              "point": "要点 3 · 活动④：传统工艺体验",
+              "quote": "Since you love Chinese culture, you can also experience traditional crafts such as paper cutting."
+            }
+          ],
+          "notes": [
+            "这是一封信：称呼 Dear Peter, 顶格写、后面用逗号；结尾 Yours, 和署名各占一行。题目说“假设你是李华”，署名只能写 Li Hua。",
+            "时间、地点必须写准：4 月 23 日写作 April 23rd（或 April 23），具体某一天前用介词 on；地点是“社区的泉城书房”，不是学校图书馆，写 the Quancheng Study in our community。",
+            "活动安排题目用“如……等”列了四项，至少要写三项，而且每项都要写具体；本文四项都写到，每项一句，按“上午 → 接着 → 下午”的时间顺序排列。",
+            "相关词汇要用上、用对：recommend（推荐）后面直接接书——recommend their favorite books；autograph（亲笔签名）是名词，和 sign 搭配——sign autographs for us。",
+            "不得出现真实人名、校名及个人信息：作家只写 a famous writer，不写真名；也不要编具体的门牌地址、电话号码。",
+            "可适当增加细节：4 月 23 日正好是世界读书日（World Book Day），这个真实细节最能呼应“书香润泉城，阅读伴成长”；“剪纸”是“传统工艺”的具体例子。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 第 1 段 · 开头（2 句）",
+            "content": "Dear Peter, → 第 1 句发出邀请并点明地点 → 第 2 句交代时间，顺带点出世界读书日。",
+            "purpose": "邀请信开门见山：Peter 读完前两句就知道“邀请我做什么、在哪里、哪一天”，要点 1、2 一次落实。"
+          },
+          {
+            "part": "第 2 段 · 主体：活动安排（5 句，约 50 词）",
+            "content": "总起句 → 上午：好书推荐 → 接着：作家讲座、签名 → 下午：亲子共读 → 传统工艺体验（联系 Peter 喜欢中国文化）。",
+            "purpose": "用 In the morning / Then / In the afternoon 把四项活动排成一条时间线，像一份真实的日程表，条理一目了然。"
+          },
+          {
+            "part": "第 3 段 · 结尾（3 句）+ 落款",
+            "content": "相信你会玩得开心 → 再次邀请 → 期待回信 → Yours, / Li Hua。",
+            "purpose": "首尾呼应地再发一次邀请，并请对方回复，真正达到“邀请”的写作目的；落款让书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "写称呼，第一句就发出邀请，并点明地点",
+            "detail": "邀请信最忌讳绕弯子。称呼写 Dear Peter,（后面是逗号）。第一句用书信最常用的开头 I'm writing to … 直接说明写信目的；“邀请某人参加某活动”是 invite sb. to + 活动，所以写 invite you to the Open Day。地点紧跟在活动后面，用 at 引出：at the Quancheng Study in our community——Quancheng Study 是专有名称，两个词首字母都大写；in our community 对应题目里的“你所在社区的”。",
+            "write": [
+              "Dear Peter,",
+              "I'm writing to invite you to the Open Day at the Quancheng Study in our community."
+            ],
+            "why": "要点 1“发出邀请”和要点 2 中的“地点”一句同时落实，阅卷老师读第一句就能确认“切题”。"
+          },
+          {
+            "title": "第二句交代时间，用 which 从句补一个有分量的细节",
+            "detail": "时间是题目规定的要点，单独成句才醒目。活动是“被举行”的，而且还没发生，所以用一般将来时的被动语态 will be held；具体某一天前用介词 on：on April 23rd。4 月 23 日恰好是世界读书日，用非限制性定语从句 , which is also World Book Day 补充说明，which 指前面的 April 23rd。这个细节属于题目允许的“适当增加细节”，又紧扣“书香润泉城，阅读伴成长”的主题。",
+            "write": "It will be held on April 23rd, which is also World Book Day.",
+            "why": "时间要点准确醒目；将来时被动语态 + 非限制性定语从句是九年级的重点结构，用在这里自然、不堆砌。"
+          },
+          {
+            "title": "主体先写总起句，再从“好书推荐”开始按时间顺序写",
+            "detail": "第二段专门写“具体活动安排”。先用短句 Many interesting activities are planned. 总起（are planned 是一般现在时的被动语态，意思是“已经安排好了”），读者马上知道下面要介绍活动。接着按一天的时间顺序展开，第一项放在上午：In the morning, some readers will recommend their favorite books.——题目给的参考词汇 recommend 直接带宾语 books，表示“推荐书”。",
+            "write": [
+              "Many interesting activities are planned.",
+              "In the morning, some readers will recommend their favorite books."
+            ],
+            "why": "总起句让段落层次清楚；参考词汇 recommend 用法准确；时间状语 In the morning 为后面的 Then、In the afternoon 搭好了框架。"
+          },
+          {
+            "title": "“作家签名”：用 give a talk 和 sign autographs 两个固定搭配",
+            "detail": "只写“作家会签名”略显单薄，先加一个合理细节：作家先做一场讲座 give a talk，再签名。用 Then 承接上午的活动。“签名”用题目给的 autograph——它在这里是名词“亲笔签名”，和动词 sign 搭配成 sign autographs，for us 表示“为我们”。不能写成 autograph for us。作家不写真名，只说 a famous writer，遵守“不得出现真实人名”的要求。",
+            "write": "Then a famous writer will give a talk and sign autographs for us.",
+            "why": "两个动词短语并列（will give … and sign …），信息具体又不啰嗦；参考词汇 autograph 用得地道。"
+          },
+          {
+            "title": "“亲子共读”和“传统工艺体验”：把最后一项和 Peter 的兴趣联系起来",
+            "detail": "“亲子共读”就是父母和孩子一起读书：parents and children can enjoy reading together，enjoy 后面接动名词 reading；下午的活动是自由参加的，用 can 表示“可以”。最后一项“传统工艺体验”对外国朋友最有吸引力，所以先用 Since you love Chinese culture（既然你热爱中国文化）把活动和 Peter 本人联系起来；experience 在这里作动词“体验”，正好对应题目的“体验”；再用 such as paper cutting 举一个具体例子，also 表示“还可以”。",
+            "write": [
+              "In the afternoon, parents and children can enjoy reading together.",
+              "Since you love Chinese culture, you can also experience traditional crafts such as paper cutting."
+            ],
+            "why": "题目列出的四项活动全部写到，每项都具体；Since 从句让邀请“因人而写”，读起来真诚、有说服力。"
+          },
+          {
+            "title": "结尾三句：表达信心 → 再次邀请 → 期待回信，最后写落款",
+            "detail": "邀请信的结尾要完成三件事：让对方相信这一天会很开心——I'm sure you'll have a great time.；再表达一次邀请——I really hope you can come.（really 加强语气，显得真诚）；请对方回复——Looking forward to your reply!。最后另起一行写 Yours,，再另起一行署名 Li Hua。",
+            "write": [
+              "I'm sure you'll have a great time.",
+              "I really hope you can come.",
+              "Looking forward to your reply!",
+              "Yours,",
+              "Li Hua"
+            ],
+            "why": "开头邀请、结尾再邀请，首尾呼应，写作目的完整达成；结束语和署名齐全，书信格式没有漏洞。"
+          },
+          {
+            "title": "交卷前全文自查",
+            "detail": "逐项检查：① 要点——邀请、时间（April 23rd）、地点（the Quancheng Study in our community）、四项活动是否都有对应句子；② 时态——活动安排全部用 will 或 can，没有混进过去时；③ 词数——全文 105 词，在 90–110 词之间；④ 格式——称呼后用逗号，Yours, 和 Li Hua 各占一行；⑤ 拼写和大小写——Open Day、Quancheng Study、World Book Day 首字母大写，autographs 是复数，23rd 不要写成 23th。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数够，最后一步把这五项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，内容要点齐全；语法结构和词汇运用准确、恰当，有一定的丰富性；上下文连贯；格式正确，完全达到写作目的。下面逐条对照，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点都能指出对应句子：邀请（第 1 句 I'm writing to invite you … 和结尾 I really hope you can come.）、时间和地点（第 1、2 句）、活动安排（第 2 段 5 句，题目列出的好书推荐、作家签名、亲子共读、传统工艺体验四项全部写到）。增加的细节——World Book Day、作家讲座、剪纸——都服务于“阅读与文化”的主题，没有跑题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构有层次又不堆砌：将来时被动语态（will be held）、一般现在时被动语态（are planned）、非限制性定语从句（which is also World Book Day）、Since 引导的原因状语从句、动名词作宾语（enjoy reading）。搭配地道：invite sb. to、give a talk、sign autographs、experience traditional crafts、have a great time、look forward to。参考词汇 recommend、autograph 都用上而且用对。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：邀请 + 时间地点 → 活动安排 → 再邀请 + 期待回信。第二段用 In the morning → Then → In the afternoon 串成时间线，Since … also … 把最后一项活动和 Peter 的兴趣连起来，句与句之间衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、正文、结束语、署名齐全，署名是题目指定的 Li Hua；对外国朋友语气热情、真诚（I'm sure you'll … / I really hope …），符合邀请信的交际目的。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 105 词（不算称呼和落款也有 100 词），符合“100 词左右”；没有出现真实人名、校名和个人信息，作家只写 a famous writer。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm writing to invite you come to the Open Day.",
+            "right": "I'm writing to invite you to the Open Day. / I'm writing to invite you to come to the Open Day.",
+            "why": "invite sb. to + 名词（活动），或 invite sb. to do sth.；invite 后面不能直接跟动词原形。"
+          },
+          {
+            "wrong": "The Open Day will hold on April 23rd.",
+            "right": "The Open Day will be held on April 23rd.",
+            "why": "开放日是“被举行”的，要用被动语态 be held；hold 的主语只能是举办者（We will hold …）。"
+          },
+          {
+            "wrong": "It will be held in April 23rd.",
+            "right": "It will be held on April 23rd.",
+            "why": "具体到某一天用 on；in 只用于月份、年份（in April, in 2026）。"
+          },
+          {
+            "wrong": "A famous writer will autograph for us.",
+            "right": "A famous writer will sign autographs for us.",
+            "why": "题目给的 autograph 在这里是名词“亲笔签名”，固定搭配是 sign autographs；即使当动词用也要带宾语（autograph a book），不能说 autograph for us。"
+          },
+          {
+            "wrong": "In the morning, some readers recommended their favorite books.",
+            "right": "In the morning, some readers will recommend their favorite books.",
+            "why": "开放日还没举行，介绍活动安排要用一般将来时（或 can），不能用一般过去时。"
+          },
+          {
+            "wrong": "The activity will be held in our school library.",
+            "right": "It will be held at the Quancheng Study in our community.",
+            "why": "地点是题目规定的“社区的泉城书房”，写错地点等于漏掉要点；也不要写出真实的学校名称。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "invite sb. to sth.",
+            "pos": "phr.",
+            "zh": "邀请某人参加某活动",
+            "note": "invite sb. to do sth. 邀请某人做某事；名词 invitation 邀请",
+            "inEssay": "invite you to the Open Day",
+            "inEssayZh": "邀请你参加开放日活动"
+          },
+          {
+            "w": "community",
+            "pos": "n.",
+            "zh": "社区",
+            "inEssay": "the Quancheng Study in our community",
+            "inEssayZh": "我们社区的泉城书房"
+          },
+          {
+            "w": "be held",
+            "pos": "phr.",
+            "zh": "被举行；举办",
+            "note": "hold—held—held；活动作主语时用被动",
+            "inEssay": "It will be held on April 23rd",
+            "inEssayZh": "它将在 4 月 23 日举行"
+          },
+          {
+            "w": "World Book Day",
+            "pos": "phr.",
+            "zh": "世界读书日（每年 4 月 23 日）",
+            "inEssay": "which is also World Book Day",
+            "inEssayZh": "这一天也是世界读书日"
+          },
+          {
+            "w": "activity",
+            "pos": "n.",
+            "zh": "活动",
+            "note": "复数 activities",
+            "inEssay": "Many interesting activities are planned.",
+            "inEssayZh": "我们安排了许多有趣的活动。"
+          },
+          {
+            "w": "recommend",
+            "pos": "v.",
+            "zh": "推荐",
+            "note": "recommend sth. to sb. 向某人推荐某物",
+            "inEssay": "recommend their favorite books",
+            "inEssayZh": "推荐他们最喜爱的书"
+          },
+          {
+            "w": "give a talk",
+            "pos": "phr.",
+            "zh": "做讲座；做报告",
+            "inEssay": "a famous writer will give a talk",
+            "inEssayZh": "一位著名作家会做一场讲座"
+          },
+          {
+            "w": "sign autographs",
+            "pos": "phr.",
+            "zh": "签名（为别人签亲笔名）",
+            "note": "autograph n. 亲笔签名；sign v. 签名",
+            "inEssay": "sign autographs for us",
+            "inEssayZh": "为我们签名"
+          },
+          {
+            "w": "enjoy doing sth.",
+            "pos": "phr.",
+            "zh": "享受做某事的乐趣；喜爱做某事",
+            "note": "enjoy 后接动名词，不接不定式",
+            "inEssay": "parents and children can enjoy reading together",
+            "inEssayZh": "父母和孩子们可以一起享受阅读的乐趣"
+          },
+          {
+            "w": "since",
+            "pos": "conj.",
+            "zh": "既然；因为",
+            "note": "引出对方已知的原因，常放句首",
+            "inEssay": "Since you love Chinese culture",
+            "inEssayZh": "既然你热爱中国文化"
+          },
+          {
+            "w": "experience",
+            "pos": "v.",
+            "zh": "体验；经历",
+            "note": "作名词：经历（可数）、经验（不可数）",
+            "inEssay": "experience traditional crafts",
+            "inEssayZh": "体验传统手工艺"
+          },
+          {
+            "w": "such as",
+            "pos": "phr.",
+            "zh": "例如；比如",
+            "note": "后面直接接名词举例",
+            "inEssay": "traditional crafts such as paper cutting",
+            "inEssayZh": "剪纸等传统手工艺"
+          },
+          {
+            "w": "be sure (that) …",
+            "pos": "phr.",
+            "zh": "确信……；肯定……",
+            "inEssay": "I'm sure you'll have a great time.",
+            "inEssayZh": "我相信你一定会玩得很开心。"
+          },
+          {
+            "w": "have a great time",
+            "pos": "phr.",
+            "zh": "玩得开心；过得愉快",
+            "note": "= have fun / enjoy oneself",
+            "inEssay": "have a great time",
+            "inEssayZh": "玩得很开心"
+          },
+          {
+            "w": "look forward to",
+            "pos": "phr.",
+            "zh": "期待；盼望",
+            "note": "to 是介词，后接名词或动名词",
+            "inEssay": "Looking forward to your reply!",
+            "inEssayZh": "期待你的回信！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm writing to invite you to the Open Day at the Quancheng Study in our community.",
+            "zh": "我写信是想邀请你来参加我们社区泉城书房的开放日活动。",
+            "pattern": "I'm writing to invite you to + 活动 + at + 地点.",
+            "note": "邀请信第一句的标准写法：目的、活动、地点一句说完。迁移：I'm writing to invite you to our English Festival in the school hall."
+          },
+          {
+            "en": "It will be held on April 23rd, which is also World Book Day.",
+            "zh": "活动将在 4 月 23 日举行，这一天也正好是世界读书日。",
+            "pattern": "活动 + will be held + on 日期, which is (also) …（将来时被动 + 非限制性定语从句）",
+            "note": "交代活动时间时顺便补一句它的意义。迁移：The party will be held on June 1st, which is also Children's Day."
+          },
+          {
+            "en": "Then a famous writer will give a talk and sign autographs for us.",
+            "zh": "接着，一位著名作家会做一场讲座，并为我们签名。",
+            "pattern": "Then + 主语 + will do A and do B.",
+            "note": "一句写两个连续动作，介绍活动安排紧凑清楚。迁移：Then the students will sing songs and perform a short play."
+          },
+          {
+            "en": "Since you love Chinese culture, you can also experience traditional crafts such as paper cutting.",
+            "zh": "既然你热爱中国文化，你还可以体验剪纸等传统手工艺。",
+            "pattern": "Since you …, you can also … such as …",
+            "note": "把活动和对方的兴趣联系起来，邀请更有说服力。迁移：Since you like sports, you can also join the basketball match."
+          },
+          {
+            "en": "I'm sure you'll have a great time.",
+            "zh": "我相信你一定会玩得很开心。",
+            "pattern": "I'm sure (that) + 句子.",
+            "note": "邀请信、建议信结尾表达信心的常用句。迁移：I'm sure you'll love Chinese food."
+          }
+        ],
+        "officialNote": "原卷参考范文全文 123 词，超出“100 词左右”的要求（按 90–110 词把握）。本范文保留了“4 月 23 日恰逢世界读书日”这一细节，把四项活动按上午 → 下午的顺序各写一句，全文 105 词，并用上题目给出的 recommend 和 autograph。",
+        "wordCount": "全文 105 词"
+      },
       "translation": [
         {
           "para": 1,
           "en": "Dear Peter,",
           "zh": "亲爱的 Peter：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的（用于信件称呼）"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
-          "en": "Knowing that you love reading and Chinese culture, I am writing to invite you to the Open Day at our community Quancheng Study on April 23rd, which is also World Book Day.",
-          "zh": "得知你热爱阅读和中国文化，我写信邀请你参加 4 月 23 日在我们社区泉城书房举办的开放日活动，那天正好也是世界读书日。",
+          "en": "I'm writing to invite you to the Open Day at the Quancheng Study in our community.",
+          "zh": "我写信是想邀请你来参加我们社区泉城书房的开放日活动。",
           "words": [
             {
-              "w": "culture",
-              "pos": "n.",
-              "zh": "文化"
-            },
-            {
-              "w": "invite sb to ...",
+              "w": "invite sb. to sth.",
               "pos": "phr.",
-              "zh": "邀请某人参加……"
+              "zh": "邀请某人参加某活动"
             },
             {
               "w": "Open Day",
@@ -5992,6 +6603,18 @@ window.JINAN_PAPERS.push({
               "w": "community",
               "pos": "n.",
               "zh": "社区"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It will be held on April 23rd, which is also World Book Day.",
+          "zh": "活动将在 4 月 23 日举行，这一天也正好是世界读书日。",
+          "words": [
+            {
+              "w": "hold",
+              "pos": "v.",
+              "zh": "举行；举办（be held 被举行）"
             },
             {
               "w": "World Book Day",
@@ -6002,57 +6625,42 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A wide range of wonderful activities will be held there from 9:00 a.m. to 4:00 p.m.",
-          "zh": "从上午 9 点到下午 4 点，那里将举办各种各样精彩的活动。",
+          "en": "Many interesting activities are planned.",
+          "zh": "我们安排了许多有趣的活动。",
           "words": [
-            {
-              "w": "a wide range of",
-              "pos": "phr.",
-              "zh": "各种各样的；范围广泛的"
-            },
             {
               "w": "activity",
               "pos": "n.",
               "zh": "活动"
             },
             {
-              "w": "be held",
-              "pos": "phr.",
-              "zh": "被举行；举办"
+              "w": "plan",
+              "pos": "v.",
+              "zh": "计划；安排"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, local readers will recommend great books and share their reading notes.",
-          "zh": "首先，本地的读者们会推荐好书，并分享他们的读书笔记。",
+          "en": "In the morning, some readers will recommend their favorite books.",
+          "zh": "上午，一些读者会推荐他们最喜爱的书。",
           "words": [
-            {
-              "w": "local",
-              "pos": "adj.",
-              "zh": "本地的；当地的"
-            },
             {
               "w": "recommend",
               "pos": "v.",
               "zh": "推荐"
             },
             {
-              "w": "share",
-              "pos": "v.",
-              "zh": "分享"
-            },
-            {
-              "w": "reading notes",
-              "pos": "phr.",
-              "zh": "读书笔记"
+              "w": "favorite",
+              "pos": "adj.",
+              "zh": "最喜爱的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Second, a famous writer will give a short talk and offer autographs to fans.",
-          "zh": "其次，一位著名作家将做一个简短的讲座，并为读者签名。",
+          "en": "Then a famous writer will give a talk and sign autographs for us.",
+          "zh": "接着，一位著名作家会做一场讲座，并为我们签名。",
           "words": [
             {
               "w": "famous",
@@ -6065,36 +6673,43 @@ window.JINAN_PAPERS.push({
               "zh": "做讲座；做报告"
             },
             {
-              "w": "offer",
+              "w": "sign",
               "pos": "v.",
-              "zh": "提供"
+              "zh": "签名；签字"
             },
             {
               "w": "autograph",
               "pos": "n.",
               "zh": "亲笔签名"
-            },
-            {
-              "w": "fan",
-              "pos": "n.",
-              "zh": "迷；粉丝"
             }
           ]
         },
         {
           "para": 3,
-          "en": "In addition, families can enjoy parent-child reading together, and you can also experience traditional Chinese crafts like making paper bookmarks.",
-          "zh": "此外，一家人可以一起享受亲子共读的乐趣，你还可以体验中国传统手工艺，比如制作纸质书签。",
+          "en": "In the afternoon, parents and children can enjoy reading together.",
+          "zh": "下午，父母和孩子们可以一起享受亲子阅读的乐趣。",
           "words": [
             {
-              "w": "in addition",
+              "w": "enjoy doing sth.",
               "pos": "phr.",
-              "zh": "此外；另外"
+              "zh": "享受做某事的乐趣；喜爱做某事"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Since you love Chinese culture, you can also experience traditional crafts such as paper cutting.",
+          "zh": "既然你热爱中国文化，你还可以体验剪纸等传统手工艺。",
+          "words": [
+            {
+              "w": "since",
+              "pos": "conj.",
+              "zh": "既然；因为"
             },
             {
-              "w": "parent-child",
-              "pos": "adj.",
-              "zh": "亲子的"
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
             },
             {
               "w": "experience",
@@ -6112,31 +6727,31 @@ window.JINAN_PAPERS.push({
               "zh": "手艺；工艺"
             },
             {
-              "w": "bookmark",
-              "pos": "n.",
-              "zh": "书签"
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如；比如"
+            },
+            {
+              "w": "paper cutting",
+              "pos": "phr.",
+              "zh": "剪纸"
             }
           ]
         },
         {
           "para": 4,
-          "en": "It will surely be a relaxing and meaningful day.",
-          "zh": "这一定会是轻松而又有意义的一天。",
+          "en": "I'm sure you'll have a great time.",
+          "zh": "我相信你一定会玩得很开心。",
           "words": [
             {
-              "w": "surely",
-              "pos": "adv.",
-              "zh": "一定；必定"
+              "w": "be sure",
+              "pos": "phr.",
+              "zh": "确信；肯定"
             },
             {
-              "w": "relaxing",
-              "pos": "adj.",
-              "zh": "令人放松的"
-            },
-            {
-              "w": "meaningful",
-              "pos": "adj.",
-              "zh": "有意义的"
+              "w": "have a great time",
+              "pos": "phr.",
+              "zh": "玩得开心；过得愉快"
             }
           ]
         },
@@ -6149,7 +6764,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Looking forward to your reply!",
-          "zh": "期待你的回复！",
+          "zh": "期待你的回信！",
           "words": [
             {
               "w": "look forward to",
@@ -6159,18 +6774,18 @@ window.JINAN_PAPERS.push({
             {
               "w": "reply",
               "pos": "n.",
-              "zh": "回复；答复"
+              "zh": "回复；回信"
             }
           ]
         },
         {
           "para": 5,
           "en": "Yours,",
-          "zh": "你的朋友（信尾客套语）",
+          "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 5,
+          "para": 6,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -6180,38 +6795,38 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "书香润泉城，阅读伴成长。假设你是李华，你所在社区的泉城书房(Quancheng Study)即将举行开放日活动，请写信邀请英国交换生 Peter 参加。内容包括：\n1. 发出邀请；\n2. 时间：4 月 23 日；地点：社区的泉城书房；\n3. 具体活动安排（如好书推荐、作家签名、亲子共读、传统工艺体验等）。\n注意：1. 词数：100 词左右；2. 可适当增加细节，使行文连贯流畅；3. 文中不得出现真实人名、校名及相关个人信息。\n相关词汇：推荐 recommend; 亲笔签名 autograph",
-          "answer": "Dear Peter,\n\n    Knowing that you love reading and Chinese culture, I am writing to invite you to the Open Day at our community Quancheng Study on April 23rd, which is also World Book Day.\n\n    A wide range of wonderful activities will be held there from 9:00 a.m. to 4:00 p.m. First, local readers will recommend great books and share their reading notes. Second, a famous writer will give a short talk and offer autographs to fans. In addition, families can enjoy parent-child reading together, and you can also experience traditional Chinese crafts like making paper bookmarks.\n\n    It will surely be a relaxing and meaningful day. I really hope you can come. Looking forward to your reply!\n\nYours,\nLi Hua",
+          "answer": "Dear Peter,\n    I'm writing to invite you to the Open Day at the Quancheng Study in our community. It will be held on April 23rd, which is also World Book Day.\n    Many interesting activities are planned. In the morning, some readers will recommend their favorite books. Then a famous writer will give a talk and sign autographs for us. In the afternoon, parents and children can enjoy reading together. Since you love Chinese culture, you can also experience traditional crafts such as paper cutting.\n    I'm sure you'll have a great time. I really hope you can come. Looking forward to your reply!\nYours,\nLi Hua",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《邀请 Peter 参加泉城书房开放日》满分攻略",
+        "title": "书面表达《邀请 Peter 参加泉城书房开放日》· 邀请信满分写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 发出邀请（I am writing to invite you to ...）；② 时间（4 月 23 日）和地点（社区的泉城书房 Quancheng Study）；③ 具体活动安排（好书推荐、作家签名、亲子共读、传统工艺体验等），选三四项写具体。",
-          "书信格式：称呼 Dear Peter, → 正文三段 → 结束语 Yours, → 署名 Li Hua；活动安排用一般将来时（will / will be held），其余以一般现在时为主。",
-          "三段式结构：第一段说明写信目的，点明时间、地点（Knowing that you love ..., I am writing to invite you to ...）→ 第二段用 First / Second / In addition 介绍活动安排 → 第三段表达期待（It will surely be ... I really hope you can come. Looking forward to your reply!）。",
-          "亮点句型：Knowing that ...（现在分词短语作状语）；..., which is also World Book Day（非限制性定语从句）；A wide range of wonderful activities will be held ...（将来时被动语态）；offer autographs to fans；experience traditional Chinese crafts like making paper bookmarks。",
-          "范文亮点：把 4 月 23 日与“世界读书日”联系起来，呼应“书香润泉城”的主题；First / Second / In addition 让活动安排条理清楚；准确使用题目给出的 recommend（推荐）和 autograph（亲笔签名）。"
+          "审题三要点，缺一不可：① 发出邀请；② 时间（4 月 23 日）和地点（社区的泉城书房 the Quancheng Study in our community）；③ 具体活动安排（好书推荐、作家签名、亲子共读、传统工艺体验等）。文体是书信：称呼 Dear Peter, 和落款 Yours, / Li Hua 不能少。",
+          "结构：第 1 段发出邀请并交代时间、地点（I'm writing to invite you to the Open Day at … It will be held on April 23rd, which is also World Book Day.）→ 第 2 段按时间顺序写活动（In the morning … Then … In the afternoon … Since you love Chinese culture, you can also …）→ 第 3 段再次邀请、期待回信。",
+          "时态：活动还没发生，介绍安排用一般将来时（will be held / will recommend / will give）或 can（can enjoy / can experience），不要写成过去时。",
+          "参考词汇要用对：recommend their favorite books（推荐书）；sign autographs for us（签名，autograph 是名词“亲笔签名”）。",
+          "高分句型：将来时被动 It will be held on …；非限制性定语从句 …, which is also World Book Day；Since you love …, you can also … such as …；I'm sure you'll have a great time."
         ],
         "vocabulary": [
-          "invite sb to ... 邀请某人参加……",
+          "invite sb. to sth. 邀请某人参加某活动",
           "Open Day 开放日",
           "community 社区",
-          "World Book Day 世界读书日",
-          "a wide range of 各种各样的",
           "be held 被举行",
+          "World Book Day 世界读书日",
+          "activity 活动",
           "recommend 推荐",
-          "reading notes 读书笔记",
           "give a talk 做讲座",
+          "sign autographs 签名",
           "autograph 亲笔签名",
-          "parent-child reading 亲子共读",
-          "experience 体验",
-          "traditional crafts 传统工艺",
-          "bookmark 书签",
-          "meaningful 有意义的",
+          "enjoy doing sth. 享受做某事的乐趣",
+          "experience v. 体验",
+          "traditional crafts 传统手工艺",
+          "paper cutting 剪纸",
+          "have a great time 玩得开心",
           "look forward to 期待"
         ],
-        "tips": "范文正文约 115 词，紧扣三个要点；考场上活动安排写三四项即可，每项一句，避免写成流水账。信中不要出现真实的人名和校名，结尾别忘了写 Yours, 和署名 Li Hua。"
+        "tips": "邀请信只做三件事：开头一句说清“邀请你参加什么、在哪里”，再一句交代时间；中间按时间顺序写活动，每项一句；结尾再邀请一次并期待回信。全文以 90–110 词为宜（本范文 105 词）；作家不写真实姓名，署名只写 Li Hua。"
       }
     }
   ]

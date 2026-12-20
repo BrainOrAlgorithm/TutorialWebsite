@@ -1027,6 +1027,13 @@ window.JINAN_PAPERS.push({
               "proper adj. 合适的",
               "stylish adj. 时尚的"
             ]
+          },
+          "stemZh": "关于这本电子词典，我们知道些什么？",
+          "optionsZh": {
+            "A": "它色彩丰富，很漂亮。",
+            "B": "它的屏幕尺寸合适。",
+            "C": "它不能放进口袋里。",
+            "D": "它不需要用电。"
           }
         },
         {
@@ -1063,6 +1070,13 @@ window.JINAN_PAPERS.push({
               "pronounce v. 发音",
               "passage n. 短文"
             ]
+          },
+          "stemZh": "学生们可以用这本电子词典做什么？",
+          "optionsZh": {
+            "A": "看英语视频。",
+            "B": "学习新的英语单词。",
+            "C": "阅读中文文章。",
+            "D": "听英语歌曲。"
           }
         },
         {
@@ -1099,6 +1113,13 @@ window.JINAN_PAPERS.push({
               "direct sunlight 阳光直射",
               "overcharge v. 过度充电"
             ]
+          },
+          "stemZh": "学生们怎样妥善保管这本电子词典？",
+          "optionsZh": {
+            "A": "把它长时间放在阳光下。",
+            "B": "一直把它放在保护套里。",
+            "C": "用指定的工具充电。",
+            "D": "整夜给它充电。"
           }
         },
         {
@@ -1135,6 +1156,13 @@ window.JINAN_PAPERS.push({
               "hotline n. 热线",
               "ask sb for help 向某人求助"
             ]
+          },
+          "stemZh": "电子词典坏了，学生们应该怎么处理？",
+          "optionsZh": {
+            "A": "自己把它打开。",
+            "B": "向同学求助。",
+            "C": "把它当作废品扔掉。",
+            "D": "拨打服务电话。"
           }
         },
         {
@@ -1170,6 +1198,13 @@ window.JINAN_PAPERS.push({
               "advertisement n. 广告",
               "basic detail 基本信息"
             ]
+          },
+          "stemZh": "这是一篇什么类型的文本？",
+          "optionsZh": {
+            "A": "一则广告。",
+            "B": "一封信。",
+            "C": "使用说明。",
+            "D": "新闻。"
           }
         }
       ],
@@ -1565,6 +1600,13 @@ window.JINAN_PAPERS.push({
               "crop n. 庄稼",
               "bank n. 河岸"
             ]
+          },
+          "stemZh": "起初河流为什么感到骄傲？",
+          "optionsZh": {
+            "A": "它又深又安静。",
+            "B": "它能做更多的事情。",
+            "C": "它藏在一位农夫的院子里。",
+            "D": "它给水井供水。"
           }
         },
         {
@@ -1600,7 +1642,8 @@ window.JINAN_PAPERS.push({
               "a drop of 一滴",
               "dry up 干涸"
             ]
-          }
+          },
+          "stemZh": "第 2 段中画线词“drought”是什么意思？"
         },
         {
           "id": "28",
@@ -1635,6 +1678,13 @@ window.JINAN_PAPERS.push({
               "from far and wide 从四面八方",
               "valuable adj. 珍贵的"
             ]
+          },
+          "stemZh": "在那个炎热的夏天，水井怎么样了？",
+          "optionsZh": {
+            "A": "它为更多的人提供了水。",
+            "B": "它把水送进了河里。",
+            "C": "它的水完全干涸了。",
+            "D": "它变得更深、更宽了。"
           }
         },
         {
@@ -1671,6 +1721,13 @@ window.JINAN_PAPERS.push({
               "used to do 过去常常做",
               "realize v. 意识到"
             ]
+          },
+          "stemZh": "最后河流感觉如何？",
+          "optionsZh": {
+            "A": "后悔的。",
+            "B": "骄傲的。",
+            "C": "兴奋的。",
+            "D": "难过的。"
           }
         },
         {
@@ -1707,6 +1764,13 @@ window.JINAN_PAPERS.push({
               "show off 炫耀",
               "do one's best 尽力"
             ]
+          },
+          "stemZh": "这个故事主要告诉我们什么？",
+          "optionsZh": {
+            "A": "我们应该更多地炫耀自己的能力。",
+            "B": "价值来自于实干，而不是空谈。",
+            "C": "河流比水井更重要。",
+            "D": "恶劣的天气对河流有害。"
           }
         }
       ],
@@ -2276,6 +2340,13 @@ window.JINAN_PAPERS.push({
               "graceful adj. 优雅的",
               "be all about 关键在于"
             ]
+          },
+          "stemZh": "关于第 2 段中的“sprezzatura”，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "它是一种化难为易的风格。",
+            "B": "它是意大利人当中流行的一种生活方式。",
+            "C": "它要求人们提高社交技能。",
+            "D": "它只被用来形容《蒙娜丽莎》。"
           }
         },
         {
@@ -2312,6 +2383,13 @@ window.JINAN_PAPERS.push({
               "musician n. 音乐家",
               "describe v. 描述"
             ]
+          },
+          "stemZh": "根据短文，最早开始用“cool”表示“时髦的”的是谁？",
+          "optionsZh": {
+            "A": "16 世纪的意大利艺术家。",
+            "B": "非裔美国爵士乐音乐家。",
+            "C": "被称为“垮掉的一代”和“嬉皮士”的群体。",
+            "D": "推销产品的商人。"
           }
         },
         {
@@ -2348,6 +2426,13 @@ window.JINAN_PAPERS.push({
               "trend n. 潮流",
               "acceptable adj. 可接受的"
             ]
+          },
+          "stemZh": "根据短文，2026 年酷的人可能会做什么？",
+          "optionsZh": {
+            "A": "一直打破规则。",
+            "B": "努力达到标准。",
+            "C": "提高别人的社会地位。",
+            "D": "让新事物变得能被人接受。"
           }
         },
         {
@@ -2384,6 +2469,13 @@ window.JINAN_PAPERS.push({
               "advantage n. 好处",
               "admire v. 钦佩"
             ]
+          },
+          "stemZh": "作者如何看待“酷”？",
+          "optionsZh": {
+            "A": "支持的。",
+            "B": "怀疑的。",
+            "C": "反对的。",
+            "D": "不感兴趣的。"
           }
         },
         {
@@ -2419,6 +2511,13 @@ window.JINAN_PAPERS.push({
               "meaning n. 含义",
               "secret n. 秘诀"
             ]
+          },
+          "stemZh": "这篇短文合适的标题是什么？",
+          "optionsZh": {
+            "A": "成为酷人的秘诀",
+            "B": "爵士乐文化与表示“酷”的词语",
+            "C": "“酷”的历史与含义",
+            "D": "《蒙娜丽莎》的酷故事"
           }
         }
       ],
@@ -3063,6 +3162,13 @@ window.JINAN_PAPERS.push({
               "deal with 应对",
               "limit v. 限制"
             ]
+          },
+          "stemZh": "为什么一些著名城市在讨论这样的规定？",
+          "optionsZh": {
+            "A": "为了解决过度旅游的问题。",
+            "B": "为了快速发展当地经济。",
+            "C": "为了在城市里创造更多新的就业岗位。",
+            "D": "为了吸引更多外国游客。"
           }
         },
         {
@@ -3099,6 +3205,13 @@ window.JINAN_PAPERS.push({
               "learn from 向……学习；借鉴",
               "be worth doing 值得做"
             ]
+          },
+          "stemZh": "我们可以从第 2 段了解到什么？",
+          "optionsZh": {
+            "A": "旅游业将成为全世界最大的产业。",
+            "B": "旅游业对经济和就业市场没那么重要。",
+            "C": "旅游业发展迅速的国家值得借鉴。",
+            "D": "更多国家很快将对外国游客关上大门。"
           }
         },
         {
@@ -3135,6 +3248,13 @@ window.JINAN_PAPERS.push({
               "the Milky Way 银河",
               "star-filled adj. 繁星满天的"
             ]
+          },
+          "stemZh": "如果你去纳米比亚旅游，你最有可能体验到什么？",
+          "optionsZh": {
+            "A": "现代化的机场和严格的签证规定。",
+            "B": "宁静的大自然和壮丽的满天星空。",
+            "C": "拥挤的公园和令人惊叹的野生动物。",
+            "D": "免费的酒店和美味的当地食物。"
           }
         },
         {
@@ -3171,6 +3291,13 @@ window.JINAN_PAPERS.push({
               "reserve n. 保护区",
               "private view 独享的视野"
             ]
+          },
+          "stemZh": "根据 Joanna Reeve 的说法，纳米比亚为什么适合观赏野生动物？",
+          "optionsZh": {
+            "A": "它有许多新的旅游设施。",
+            "B": "它有最便宜却最好的航空公司。",
+            "C": "它有更多种类的野生动物。",
+            "D": "它游客更少，保护区却更多。"
           }
         },
         {
@@ -3207,6 +3334,13 @@ window.JINAN_PAPERS.push({
               "environmentally friendly 环保的",
               "proper adj. 恰当的"
             ]
+          },
+          "stemZh": "这篇短文主要告诉我们什么？",
+          "optionsZh": {
+            "A": "旅游业值得投入更多资金。",
+            "B": "纳米比亚以恰当的方式发展旅游业。",
+            "C": "旅游业给纳米比亚既带来了财富，也带来了麻烦。",
+            "D": "其他非洲国家应该效仿纳米比亚的做法。"
           }
         }
       ],
@@ -3248,31 +3382,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Everyone needs to learn from successful people."
+          "text": "Everyone needs to learn from successful people.",
+          "zh": "每个人都需要向成功人士学习。"
         },
         {
           "key": "B",
-          "text": "Learn to accept \"good\" instead of always requiring \"perfect\"."
+          "text": "Learn to accept \"good\" instead of always requiring \"perfect\".",
+          "zh": "学会接受“好”，而不是总要求“完美”。"
         },
         {
           "key": "C",
-          "text": "The key difference is how people look at progress and mistakes."
+          "text": "The key difference is how people look at progress and mistakes.",
+          "zh": "关键的区别在于人们如何看待进步和错误。"
         },
         {
           "key": "D",
-          "text": "So why do parents push teenagers so hard in study and daily life?"
+          "text": "So why do parents push teenagers so hard in study and daily life?",
+          "zh": "那么，为什么父母在学习和日常生活中把青少年逼得这么紧呢？"
         },
         {
           "key": "E",
-          "text": "Perfectionism can also hurt their confidence when facing problems."
+          "text": "Perfectionism can also hurt their confidence when facing problems.",
+          "zh": "完美主义还会在他们面对问题时损害他们的自信。"
         },
         {
           "key": "F",
-          "text": "They are taught that perfect performances make them popular and respected."
+          "text": "They are taught that perfect performances make them popular and respected.",
+          "zh": "他们被教导说，完美的表现会让自己受欢迎、受尊重。"
         },
         {
           "key": "G",
-          "text": "This fixed way of thinking easily leads to high levels of stress and nervousness."
+          "text": "This fixed way of thinking easily leads to high levels of stress and nervousness.",
+          "zh": "这种僵化的思维方式很容易导致高度的压力和紧张。"
         }
       ],
       "translation": [
@@ -4221,6 +4362,13 @@ window.JINAN_PAPERS.push({
               "book club 读书俱乐部",
               "member n. 会员"
             ]
+          },
+          "stemZh": "第 46 处：Kitty：______ 你是会员，对吧？会员们必须读多少本书？",
+          "optionsZh": {
+            "A": "我想加入一个新的俱乐部。",
+            "B": "我想加入读书俱乐部。",
+            "C": "我更喜欢游泳俱乐部。",
+            "D": "我不喜欢写作俱乐部。"
           }
         },
         {
@@ -4256,6 +4404,13 @@ window.JINAN_PAPERS.push({
               "take part in 参加",
               "discussion n. 讨论"
             ]
+          },
+          "stemZh": "第 47 处：Kitty：好的，我明白了。______\nNora：嗯，每个人都必须参加我们的讨论。",
+          "optionsZh": {
+            "A": "还有什么别的规定吗？",
+            "B": "你们在哪里举办活动？",
+            "C": "你们教别人阅读吗？",
+            "D": "你们读完书后需要写东西吗？"
           }
         },
         {
@@ -4291,6 +4446,13 @@ window.JINAN_PAPERS.push({
               "worry v. 担心",
               "in front of 在……前面"
             ]
+          },
+          "stemZh": "第 48 处：Nora：______ 在我们的讨论中你不必说太多。",
+          "optionsZh": {
+            "A": "别担心。",
+            "B": "真酷。",
+            "C": "对不起。",
+            "D": "打扰一下。"
           }
         },
         {
@@ -4326,6 +4488,13 @@ window.JINAN_PAPERS.push({
               "take turns doing 轮流做",
               "page n. 页"
             ]
+          },
+          "stemZh": "第 49 处：Kitty：听起来还不错。______\nNora：我们大家轮流选书。",
+          "optionsZh": {
+            "A": "你为什么喜欢阅读？",
+            "B": "你们在哪里借书？",
+            "C": "你们有多少本书？",
+            "D": "你们怎么选书？"
           }
         },
         {
@@ -4361,6 +4530,13 @@ window.JINAN_PAPERS.push({
               "take one's time 慢慢来",
               "best wishes 最美好的祝愿"
             ]
+          },
+          "stemZh": "第 50 处：Kitty：我想再考虑考虑。\nNora：好的！______",
+          "optionsZh": {
+            "A": "慢慢来，不着急。",
+            "B": "我就买它了。",
+            "C": "听起来太好了。",
+            "D": "最美好的祝愿。"
           }
         }
       ],
@@ -4852,6 +5028,13 @@ window.JINAN_PAPERS.push({
               "novel n. 长篇小说",
               "short story 短篇小说"
             ]
+          },
+          "stemZh": "第 51 空：我做出了一个改变人生的决定：我想写______。",
+          "optionsZh": {
+            "A": "小说（fiction 的复数）",
+            "B": "日记（diary 的复数）",
+            "C": "新闻",
+            "D": "戏剧；剧本（drama 的复数）"
           }
         },
         {
@@ -4887,6 +5070,13 @@ window.JINAN_PAPERS.push({
               "after a long day at work 工作了一整天之后",
               "tired adj. 疲惫的"
             ]
+          },
+          "stemZh": "第 52 空：我曾努力在晚上回家时写作，那是在单位忙了漫长的一天______",
+          "optionsZh": {
+            "A": "当……时；作为；因为",
+            "B": "在……之后",
+            "C": "为了；（表示时长）达",
+            "D": "在……之前"
           }
         },
         {
@@ -4922,6 +5112,13 @@ window.JINAN_PAPERS.push({
               "leave one's job 辞职",
               "quit v. 辞去"
             ]
+          },
+          "stemZh": "第 53 空：最后，我下定决心______我的工作。",
+          "optionsZh": {
+            "A": "保持；保留",
+            "B": "讨厌",
+            "C": "重视；珍视",
+            "D": "离开；辞去"
           }
         },
         {
@@ -4957,6 +5154,13 @@ window.JINAN_PAPERS.push({
               "hold sb to sth 使某人遵守",
               "strictly adv. 严格地"
             ]
+          },
+          "stemZh": "第 54 空：早上 7 点半，我在厨房的餐桌前坐下，定下了一个______，并严格要求自己遵守它。",
+          "optionsZh": {
+            "A": "决心；决定",
+            "B": "错误",
+            "C": "记录；纪录",
+            "D": "差别；不同"
           }
         },
         {
@@ -4992,6 +5196,13 @@ window.JINAN_PAPERS.push({
               "refresh v. 使恢复精力",
               "break n. 休息"
             ]
+          },
+          "stemZh": "第 55 空：然后我会在地板上躺 20 分钟，来______我疲惫的大脑，让思绪焕然一新。",
+          "optionsZh": {
+            "A": "训练",
+            "B": "放松",
+            "C": "改正；纠正",
+            "D": "面对"
           }
         },
         {
@@ -5027,6 +5238,13 @@ window.JINAN_PAPERS.push({
               "kitchen table 厨房餐桌",
               "shelf n. 架子"
             ]
+          },
+          "stemZh": "第 56 空：短暂休息之后，我会回到我的______前，再写上几个小时。",
+          "optionsZh": {
+            "A": "沙发",
+            "B": "桌子",
+            "C": "家",
+            "D": "架子"
           }
         },
         {
@@ -5062,6 +5280,13 @@ window.JINAN_PAPERS.push({
               "full-time adj. 全职的",
               "short story 短篇小说"
             ]
+          },
+          "stemZh": "第 57 空：在成为全职作家的第一年里，我______卖出了两篇短篇小说。",
+          "optionsZh": {
+            "A": "想要（want 的过去式）",
+            "B": "提出；主动提供（offer 的过去式）",
+            "C": "未能；失败（fail 的过去式）",
+            "D": "设法做成（manage 的过去式；manage to do 设法做成某事）"
           }
         },
         {
@@ -5098,6 +5323,13 @@ window.JINAN_PAPERS.push({
               "put away 收起来",
               "drawer n. 抽屉"
             ]
+          },
+          "stemZh": "第 58 空：后来我花了好几年时间写一部长篇小说，但我对它很______，所以最后把它收进了抽屉里。",
+          "optionsZh": {
+            "A": "忙碌的",
+            "B": "有耐心的",
+            "C": "高兴的",
+            "D": "失望的"
           }
         },
         {
@@ -5133,6 +5365,13 @@ window.JINAN_PAPERS.push({
               "go on to do 接着做",
               "receive v. 获得"
             ]
+          },
+          "stemZh": "第 59 空：______，我的第二部小说《比利·林恩的中场战事》最终出版了……",
+          "optionsZh": {
+            "A": "幸运地",
+            "B": "清楚地；显然",
+            "C": "逐渐地",
+            "D": "通常；一般地"
           }
         },
         {
@@ -5169,6 +5408,13 @@ window.JINAN_PAPERS.push({
               "in reality 实际上",
               "sudden adj. 突然的"
             ]
+          },
+          "stemZh": "第 60 空：我的成功听起来也许像一个典型的“一夜成名”的故事，但实际上它远非______。",
+          "optionsZh": {
+            "A": "危险",
+            "B": "财富",
+            "C": "突然的",
+            "D": "怀疑"
           }
         },
         {
@@ -5204,6 +5450,13 @@ window.JINAN_PAPERS.push({
               "at least 至少",
               "quit v. 辞职"
             ]
+          },
+          "stemZh": "第 61 空：辞职以后，我每发表一篇小说，都至少被______过 30 次。",
+          "optionsZh": {
+            "A": "拒绝（refuse 的过去分词）",
+            "B": "欺骗（cheat 的过去分词）",
+            "C": "接受（accept 的过去分词）",
+            "D": "表扬（praise 的过去分词）"
           }
         },
         {
@@ -5239,6 +5492,13 @@ window.JINAN_PAPERS.push({
               "complete v. 完成",
               "hide v. 藏（hide-hid-hidden）"
             ]
+          },
+          "stemZh": "第 62 空：被我藏进抽屉的那部小说______了我整整四年才写完。",
+          "optionsZh": {
+            "A": "推（push 的过去分词）",
+            "B": "花费（时间）；拿（take 的过去分词）",
+            "C": "花费（金钱等）（cost 的过去分词）",
+            "D": "浪费（waste 的过去分词）"
           }
         },
         {
@@ -5274,6 +5534,13 @@ window.JINAN_PAPERS.push({
               "first adv. 第一次；首先",
               "real adj. 真正的"
             ]
+          },
+          "stemZh": "第 63 空：我真正的突破出现在我______坐在厨房餐桌前写作的 18 年之后。",
+          "optionsZh": {
+            "A": "经常",
+            "B": "再次；又",
+            "C": "第一次；首先",
+            "D": "一次；曾经"
           }
         },
         {
@@ -5309,6 +5576,13 @@ window.JINAN_PAPERS.push({
               "by heart 熟记",
               "by mistake 错误地"
             ]
+          },
+          "stemZh": "第 64 空：真正的成功从来都不是靠______得来的。",
+          "optionsZh": {
+            "A": "心（by heart 凭记忆）",
+            "B": "错误（by mistake 错误地）",
+            "C": "手（by hand 手工）",
+            "D": "机会；运气（by chance 偶然）"
           }
         },
         {
@@ -5344,6 +5618,13 @@ window.JINAN_PAPERS.push({
               "be born with 天生具有",
               "give up 放弃"
             ]
+          },
+          "stemZh": "第 65 空：有时候天赋并不是你与生俱来的东西，______ 是经过 20 年默默努力、永不放弃之后才显现出来的了不起的东西。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是；而是",
+            "C": "和；而且",
+            "D": "或者；否则"
           }
         }
       ],
@@ -6260,10 +6541,343 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "2026 年全国两会及政府多部门联合提出，要以社会主义核心价值观为根本，建设文明家庭、实施科学家教、传承优良家风，厚植爱国爱家的家国情怀。学校英语杂志社积极响应号召，开设专栏面向全体学生约稿，诚邀你以“My Family Values”为题撰写一篇英语短文。\n内容包括：\n1. 简要描述一则你家传承的优良家风，如孝亲敬老、勤俭节约、诚实守信、爱国爱家等；\n2. 分享一件你在家中践行家风的具体经历或故事；\n3. 谈谈你对建设文明家庭、传承优良家风的看法。\n要求：1. 词数 100 左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "My Family Values\n\nGood family values are like a lighthouse guiding us through life. In my family, the most important value passed down from my grandparents is respecting the elderly and caring for one another.\n\nLast winter, my grandmother caught a bad cold while my parents were away on business. Remembering what my parents always taught me, I stayed by her side after school, cooked warm porridge for her, and reminded her to take medicine on time. Seeing her bright smile when she recovered filled my heart with warmth and pride.\n\nIn my opinion, building a civilized family starts with small daily actions. Passing down fine family values not only brings harmony to our homes, but also passes kindness and positive energy to our whole society.",
+      "modelEssay": "My Family Values\n    Honesty is the most important value in my family, and it has been passed down for three generations.\n    Last year, I broke my father's favorite cup by accident. I was afraid and wanted to blame it on our cat. But I remembered that honesty comes first in my family, so I told my father the truth. To my surprise, instead of blaming me, he praised me for my courage. Since then, I have always been honest with others.\n    In my opinion, good family values are the root of a civilized family. As teenagers, we should not only follow them but also pass them down.",
+      "writingGuide": {
+        "task": {
+          "genre": "话题作文 · 校英语杂志专栏约稿：本质是“家风是什么 + 我怎样践行 + 我怎么看”的三段式短文",
+          "audience": "学校英语杂志的读者（全校师生）。专栏响应“建设文明家庭、传承优良家风”的号召，要写出自己家真实、具体的家风故事",
+          "person": "第一人称（I / my family / we）：写的是我家的家风、我的经历和我的看法",
+          "tense": "介绍家风、谈看法用一般现在时（is, comes first, are, should）；“家风已传承三代”用现在完成时的被动语态（has been passed down）；讲经历用一般过去时（broke, was, wanted, remembered, told, praised）；“从那以后一直诚实”用现在完成时（have always been）",
+          "wordLimit": "词数 100 左右，按 90–110 词把握。题目规定的标题 My Family Values 不计入词数；正文 104 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My Family Values"
+          ],
+          "points": [
+            {
+              "point": "要点 1：简要描述一则你家传承的优良家风（本文选“诚实守信”）",
+              "quote": "Honesty is the most important value in my family, and it has been passed down for three generations."
+            },
+            {
+              "point": "要点 2：分享一件你在家中践行家风的具体经历",
+              "quote": [
+                "Last year, I broke my father's favorite cup by accident.",
+                "I was afraid and wanted to blame it on our cat.",
+                "But I remembered that honesty comes first in my family, so I told my father the truth.",
+                "To my surprise, instead of blaming me, he praised me for my courage.",
+                "Since then, I have always been honest with others."
+              ]
+            },
+            {
+              "point": "要点 3：谈谈你对建设文明家庭、传承优良家风的看法",
+              "quote": [
+                "In my opinion, good family values are the root of a civilized family.",
+                "As teenagers, we should not only follow them but also pass them down."
+              ]
+            }
+          ],
+          "notes": [
+            "以 My Family Values 为题：标题照抄题目给的英文，单独占一行。",
+            "要点 1 只要求“简要描述一则”家风：从孝亲敬老、勤俭节约、诚实守信、爱国爱家中选一个最好写故事的，一句话说清“是什么、传了多久”即可，不要几种家风都堆上去。",
+            "要点 2 要“具体”：时间、发生了什么、当时怎么想、我怎么做、结果如何。故事必须发生在家中、体现所选的家风——选了诚实，就写一件“差点撒谎、最终说了实话”的事。",
+            "要点 3 要同时回应两个关键词：“建设文明家庭”（good family values are the root of a civilized family）和“传承优良家风”（not only follow them but also pass them down）。",
+            "题目开头的背景（两会、社会主义核心价值观）不需要翻译进文章；把自己家的家风故事写具体，就是对专栏最好的回应。",
+            "不得出现真实的人名、校名：家人用 my father 等称呼即可。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 我家的家风（1 句）",
+            "content": "Honesty is the most important value in my family, and it has been passed down for three generations.",
+            "purpose": "完成要点 1：开门见山点明家风是“诚实”，并用 passed down for three generations 写出“传承”。"
+          },
+          {
+            "part": "第 2 段 · 践行家风的经历（5 句，约 60 词）",
+            "content": "起因（不小心打碎爸爸最喜欢的杯子）→ 冲突（害怕，想赖给猫）→ 选择（想起家风，说了实话）→ 结果（爸爸没有责备，反而表扬我的勇气）→ 影响（从那以后一直诚实待人）。",
+            "purpose": "完成要点 2；“想撒谎 ↔ 说实话”的冲突让家风真正“起作用”，故事有起伏、有结果、有影响。"
+          },
+          {
+            "part": "第 3 段 · 我的看法（2 句）",
+            "content": "In my opinion, good family values are the root of a civilized family.（文明家庭）→ As teenagers, we should not only follow them but also pass them down.（传承家风）",
+            "purpose": "完成要点 3，两句分别回应“建设文明家庭”和“传承优良家风”两个关键词，由自家的故事上升到普遍的道理。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：一句话点明家风，并写出“传承”",
+            "detail": "要点 1 只要“简要描述”，所以一句话解决：Honesty is the most important value in my family（诚实是我家最重要的家风）。再用 and 接上 it has been passed down for three generations——pass down 是“传承”，家风是“被传下来的”，所以用被动语态；“已经传了三代”从过去延续到现在，用现在完成时，合起来就是 has been passed down。for three generations 给出具体的“三代”，让“传承”看得见。",
+            "write": "Honesty is the most important value in my family, and it has been passed down for three generations.",
+            "why": "一句话交代“是什么 + 传承”，开门见山，切题；现在完成时的被动语态是九年级的语言亮点。"
+          },
+          {
+            "title": "第二步：交代事情——时间 + 一个意外",
+            "detail": "经历要从“什么时候、发生了什么”写起。Last year 交代时间；I broke my father's favorite cup（我打碎了爸爸最喜欢的杯子）是事件；by accident（不小心）说明不是故意的，为后面“要不要说实话”的冲突做铺垫。break 的过去式是 broke。从这一句起，故事统一用一般过去时。",
+            "write": "Last year, I broke my father's favorite cup by accident.",
+            "why": "事件小而具体，发生在家里，正好对应“在家中践行家风”。"
+          },
+          {
+            "title": "第三步：写出内心的冲突——差点撒谎",
+            "detail": "故事要有起伏，先写“想做错的事”：I was afraid and wanted to blame it on our cat.（我很害怕，想把这事赖到猫身上）。blame sth. on sb. 是“把某事归咎于某人”。这一句写出了真实的心理，读者会好奇“我”最后怎么做。",
+            "write": "I was afraid and wanted to blame it on our cat.",
+            "why": "有了“想撒谎”的冲突，后面“说实话”才显得可贵，家风的作用也才写得出来。"
+          },
+          {
+            "title": "第四步：写出选择——让家风真正“起作用”",
+            "detail": "用 But 转折：I remembered that honesty comes first in my family（我想起在我们家诚实永远放在第一位），that 引导宾语从句，从句里说的是一直不变的家风，可以用一般现在时 comes first。再用 so 引出行动：I told my father the truth。这一句把第 1 段的家风和故事扣在一起——不是“偶然说了实话”，而是“因为家风才说实话”。",
+            "write": "But I remembered that honesty comes first in my family, so I told my father the truth.",
+            "why": "这是全文的关键句：家风影响了“我”的选择，正是要点 2“践行家风”的核心。"
+          },
+          {
+            "title": "第五步：写结果和影响——表扬 + 长期的改变",
+            "detail": "结果用一个意外：To my surprise, instead of blaming me, he praised me for my courage.——instead of 后面接动名词 blaming，praise sb. for sth. 是“因某事表扬某人”，表扬的是“说实话的勇气”。最后写影响：Since then, I have always been honest with others.——since then 配现在完成时，表示从那时一直到现在。",
+            "write": [
+              "To my surprise, instead of blaming me, he praised me for my courage.",
+              "Since then, I have always been honest with others."
+            ],
+            "why": "故事有结果、有影响：一次说实话变成了长期的习惯，“践行家风”写得完整。"
+          },
+          {
+            "title": "第六步：谈看法——同时回应“文明家庭”和“传承家风”",
+            "detail": "要点 3 有两个关键词。第一句用 In my opinion 表态，回应“建设文明家庭”：good family values are the root of a civilized family（良好的家风是文明家庭的根基），root 是“根”，比喻形象。第二句回应“传承优良家风”：As teenagers, we should not only follow them but also pass them down.——not only … but also … 连接两个并列的动词原形 follow 和 pass，them 指 family values。从“我家”上升到“我们青少年”，结尾有高度。",
+            "write": [
+              "In my opinion, good family values are the root of a civilized family.",
+              "As teenagers, we should not only follow them but also pass them down."
+            ],
+            "why": "两句话精准回应要点 3 的两个关键词，观点从故事中自然得出，结尾简洁有力。"
+          },
+          {
+            "title": "第七步：交卷前五项自查",
+            "detail": "① 要点：家风（诚实，传承三代）、经历（打碎杯子 → 想撒谎 → 说实话 → 被表扬 → 一直诚实）、看法（文明家庭 + 传承家风）三项都有；② 时态：家风和看法用一般现在时，经历用一般过去时（broke, told, praised），has been passed down 和 have always been 用现在完成时；③ 词数：正文 104 词（标题不计入）；④ 没有真实人名、校名；⑤ 细节：family values 主语用复数谓语 are，instead of blaming，not only follow … but also pass …。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，自查把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；应用了较丰富的语法结构和词汇且准确；上下文连贯，衔接自然；完全达到写作目的。本文三个要点各成一段，故事具体，观点紧扣题目关键词。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 一句点明家风（Honesty …）并写出传承（passed down for three generations）；要点 2 用一件在家里打碎杯子的小事，写出“想撒谎 → 想起家风 → 说实话 → 被表扬 → 一直诚实”的完整过程；要点 3 两句分别回应“文明家庭”（the root of a civilized family）和“传承家风”（not only follow them but also pass them down）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "现在完成时的被动语态（has been passed down）、宾语从句（remembered that honesty comes first …）、instead of doing、praise sb. for sth.、since then + 现在完成时、not only … but also …；短语地道：by accident、blame it on、come first、tell the truth、to my surprise、in my opinion。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三个要点：家风 → 经历 → 看法。第 2 段用 Last year、But、so、To my surprise、Since then 串起故事；第 2 段中的 honesty comes first in my family 回扣第 1 段，第 3 段从“我家”上升到“我们青少年”，层层推进。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "以题目规定的 My Family Values 为标题；作为杂志专栏短文，语气真诚、平实；时态切换有依据：家风和看法用一般现在时，经历用一般过去时，延续至今的用现在完成时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 104 词（标题不计入），符合“100 左右”；家人只用 my father 称呼，没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Honesty is the most important value in my family, and it has passed down for three generations.",
+            "right": "… and it has been passed down for three generations.",
+            "why": "家风是“被传承”的，要用被动语态；持续到现在用现在完成时，合起来是 has been passed down。"
+          },
+          {
+            "wrong": "Last year, I break my father's favorite cup by accident.",
+            "right": "Last year, I broke my father's favorite cup by accident.",
+            "why": "讲过去的经历用一般过去时，break 的过去式是 broke。"
+          },
+          {
+            "wrong": "I wanted to blame our cat on it.",
+            "right": "I wanted to blame it on our cat. / I wanted to blame our cat for it.",
+            "why": "blame sth. on sb.（把某事推到某人身上）或 blame sb. for sth.（因某事责怪某人），两种搭配不能混用。"
+          },
+          {
+            "wrong": "To my surprise, instead of blame me, he praised me.",
+            "right": "To my surprise, instead of blaming me, he praised me for my courage.",
+            "why": "instead of 中的 of 是介词，后接动名词 blaming。"
+          },
+          {
+            "wrong": "Since then, I am always honest with others.",
+            "right": "Since then, I have always been honest with others.",
+            "why": "since then（从那以后）表示从过去持续到现在，要用现在完成时。"
+          },
+          {
+            "wrong": "As teenagers, we should not only follow them but also passing them down.",
+            "right": "As teenagers, we should not only follow them but also pass them down.",
+            "why": "not only … but also … 连接的成分要平行：should 后面两个都是动词原形 follow 和 pass。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "family values",
+            "pos": "phr.",
+            "zh": "家风；家庭价值观",
+            "note": "作主语时谓语用复数",
+            "inEssay": "good family values are the root of a civilized family",
+            "inEssayZh": "良好的家风是文明家庭的根基"
+          },
+          {
+            "w": "honesty",
+            "pos": "n.",
+            "zh": "诚实",
+            "note": "形容词 honest；以元音音素开头：an honest boy",
+            "inEssay": "Honesty is the most important value in my family",
+            "inEssayZh": "诚实是我家最重要的家风"
+          },
+          {
+            "w": "pass down",
+            "pos": "phr.",
+            "zh": "传承；把……传下去",
+            "inEssay": "it has been passed down for three generations",
+            "inEssayZh": "它已经传承了三代人"
+          },
+          {
+            "w": "generation",
+            "pos": "n.",
+            "zh": "代；一代人",
+            "inEssay": "for three generations",
+            "inEssayZh": "（传承了）三代人"
+          },
+          {
+            "w": "by accident",
+            "pos": "phr.",
+            "zh": "不小心；偶然",
+            "note": "反义 on purpose 故意",
+            "inEssay": "I broke my father's favorite cup by accident",
+            "inEssayZh": "我不小心打碎了爸爸最喜欢的杯子"
+          },
+          {
+            "w": "blame sth. on sb.",
+            "pos": "phr.",
+            "zh": "把某事归咎于某人",
+            "note": "= blame sb. for sth.",
+            "inEssay": "blame it on our cat",
+            "inEssayZh": "把这件事赖到我们家的猫身上"
+          },
+          {
+            "w": "come first",
+            "pos": "phr.",
+            "zh": "放在首位；最重要",
+            "inEssay": "honesty comes first in my family",
+            "inEssayZh": "在我们家诚实永远放在第一位"
+          },
+          {
+            "w": "tell sb. the truth",
+            "pos": "phr.",
+            "zh": "对某人说实话",
+            "inEssay": "I told my father the truth",
+            "inEssayZh": "我把实情告诉了爸爸"
+          },
+          {
+            "w": "to one's surprise",
+            "pos": "phr.",
+            "zh": "令某人惊讶的是",
+            "inEssay": "To my surprise",
+            "inEssayZh": "令我惊讶的是"
+          },
+          {
+            "w": "instead of doing sth.",
+            "pos": "phr.",
+            "zh": "没有做某事，而是……",
+            "inEssay": "instead of blaming me",
+            "inEssayZh": "没有责备我（反而……）"
+          },
+          {
+            "w": "praise sb. for sth.",
+            "pos": "phr.",
+            "zh": "因某事表扬某人",
+            "inEssay": "he praised me for my courage",
+            "inEssayZh": "他表扬了我的勇气"
+          },
+          {
+            "w": "since then",
+            "pos": "phr.",
+            "zh": "从那以后",
+            "note": "常与现在完成时连用",
+            "inEssay": "Since then, I have always been honest with others",
+            "inEssayZh": "从那以后，我待人一直很诚实"
+          },
+          {
+            "w": "be honest with sb.",
+            "pos": "phr.",
+            "zh": "对某人诚实",
+            "inEssay": "honest with others",
+            "inEssayZh": "对别人诚实"
+          },
+          {
+            "w": "in my opinion",
+            "pos": "phr.",
+            "zh": "在我看来",
+            "inEssay": "In my opinion",
+            "inEssayZh": "在我看来"
+          },
+          {
+            "w": "the root of …",
+            "pos": "phr.",
+            "zh": "……的根基；……的根源",
+            "inEssay": "the root of a civilized family",
+            "inEssayZh": "文明家庭的根基"
+          },
+          {
+            "w": "civilized",
+            "pos": "adj.",
+            "zh": "文明的",
+            "note": "civilized family 文明家庭",
+            "inEssay": "a civilized family",
+            "inEssayZh": "文明家庭"
+          },
+          {
+            "w": "not only … but also …",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "not only follow them but also pass them down",
+            "inEssayZh": "不仅要遵循家风，还要把它传承下去"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Honesty is the most important value in my family, and it has been passed down for three generations.",
+            "zh": "诚实是我家最重要的家风，它已经传承了三代人。",
+            "pattern": "… is the most important value in my family, and it has been passed down for …",
+            "note": "一句话点明家风 + 传承，适合家风、传统类话题的开头。迁移：Saving is a fine tradition in my family, and it has been passed down for generations."
+          },
+          {
+            "en": "But I remembered that honesty comes first in my family, so I told my father the truth.",
+            "zh": "但我想起在我们家诚实永远放在第一位，于是我把实情告诉了爸爸。",
+            "pattern": "But I remembered that …, so I …",
+            "note": "写“想起某个道理而改变做法”，让价值观在故事中起作用。迁移：But I remembered that a promise is a promise, so I went to help him."
+          },
+          {
+            "en": "To my surprise, instead of blaming me, he praised me for my courage.",
+            "zh": "令我惊讶的是，爸爸没有责备我，反而表扬了我的勇气。",
+            "pattern": "To my surprise, instead of doing A, sb. did B.",
+            "note": "用“意外 + 对比”写故事结果，有起伏。迁移：To my surprise, instead of going home, she stayed to help me."
+          },
+          {
+            "en": "In my opinion, good family values are the root of a civilized family.",
+            "zh": "在我看来，良好的家风是文明家庭的根基。",
+            "pattern": "In my opinion, A is / are the root of B.",
+            "note": "用 the root of 打比方表达观点，简洁有分量。迁移：In my opinion, hard work is the root of success."
+          },
+          {
+            "en": "As teenagers, we should not only follow them but also pass them down.",
+            "zh": "作为青少年，我们不仅要遵循家风，还要把它传承下去。",
+            "pattern": "As teenagers, we should not only do A but also do B.",
+            "note": "号召式结尾，not only … but also … 后成分要平行。迁移：As teenagers, we should not only study hard but also take care of our health."
+          }
+        ],
+        "officialNote": "原卷参考范文全文 126 词（标题外 123 词），超出“100 左右”的要求。本范文改写为“诚实守信”这一家风，用一件在家里打碎杯子后说实话的小事来体现，三个要点各成一段，正文 104 词。",
+        "wordCount": "正文 104 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "My Family Values",
           "zh": "我家的家风",
           "words": [
@@ -6272,153 +6886,144 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "家风；家庭价值观"
             }
-          ],
-          "heading": true
-        },
-        {
-          "para": 2,
-          "en": "Good family values are like a lighthouse guiding us through life.",
-          "zh": "良好的家风就像一座灯塔，指引我们走过人生之路。",
-          "words": [
-            {
-              "w": "be like",
-              "pos": "phr.",
-              "zh": "像……一样"
-            },
-            {
-              "w": "lighthouse",
-              "pos": "n.",
-              "zh": "灯塔"
-            },
-            {
-              "w": "guide",
-              "pos": "v.",
-              "zh": "指引；引导"
-            }
           ]
         },
         {
           "para": 2,
-          "en": "In my family, the most important value passed down from my grandparents is respecting the elderly and caring for one another.",
-          "zh": "在我家，从祖父母那一辈传下来的最重要的家风，就是尊敬老人、彼此关爱。",
+          "en": "Honesty is the most important value in my family, and it has been passed down for three generations.",
+          "zh": "诚实是我家最重要的家风，它已经传承了三代人。",
           "words": [
+            {
+              "w": "honesty",
+              "pos": "n.",
+              "zh": "诚实"
+            },
             {
               "w": "pass down",
               "pos": "phr.",
-              "zh": "（把传统等）传下来；传承"
+              "zh": "传承；把……传下去"
             },
             {
-              "w": "respect",
-              "pos": "v.",
-              "zh": "尊敬"
-            },
-            {
-              "w": "the elderly",
-              "pos": "phr.",
-              "zh": "老年人"
-            },
-            {
-              "w": "care for",
-              "pos": "phr.",
-              "zh": "关心；照顾"
-            },
-            {
-              "w": "one another",
-              "pos": "phr.",
-              "zh": "互相"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Last winter, my grandmother caught a bad cold while my parents were away on business.",
-          "zh": "去年冬天，我父母出差在外的时候，奶奶得了重感冒。",
-          "words": [
-            {
-              "w": "catch a bad cold",
-              "pos": "phr.",
-              "zh": "患重感冒（catch-caught-caught）"
-            },
-            {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "当……时"
-            },
-            {
-              "w": "be away on business",
-              "pos": "phr.",
-              "zh": "出差在外"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Remembering what my parents always taught me, I stayed by her side after school, cooked warm porridge for her, and reminded her to take medicine on time.",
-          "zh": "我记着父母一直以来对我的教导，放学后守在她身边，给她熬热乎乎的粥，还提醒她按时吃药。",
-          "words": [
-            {
-              "w": "stay by one's side",
-              "pos": "phr.",
-              "zh": "陪在某人身边"
-            },
-            {
-              "w": "porridge",
+              "w": "generation",
               "pos": "n.",
-              "zh": "粥"
-            },
-            {
-              "w": "remind sb to do sth",
-              "pos": "phr.",
-              "zh": "提醒某人做某事"
-            },
-            {
-              "w": "take medicine",
-              "pos": "phr.",
-              "zh": "吃药"
-            },
-            {
-              "w": "on time",
-              "pos": "phr.",
-              "zh": "按时"
+              "zh": "代；一代人"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Seeing her bright smile when she recovered filled my heart with warmth and pride.",
-          "zh": "看到她康复时灿烂的笑容，我的心里充满了温暖和自豪。",
+          "en": "Last year, I broke my father's favorite cup by accident.",
+          "zh": "去年，我不小心打碎了爸爸最喜欢的杯子。",
           "words": [
             {
-              "w": "bright",
+              "w": "break",
+              "pos": "v.",
+              "zh": "打破；打碎（过去式 broke）"
+            },
+            {
+              "w": "favorite",
               "pos": "adj.",
-              "zh": "灿烂的；明亮的"
+              "zh": "最喜欢的"
             },
             {
-              "w": "recover",
-              "pos": "v.",
-              "zh": "康复"
-            },
-            {
-              "w": "fill ... with ...",
+              "w": "by accident",
               "pos": "phr.",
-              "zh": "使……充满……"
+              "zh": "不小心；偶然"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I was afraid and wanted to blame it on our cat.",
+          "zh": "我很害怕，想把这件事赖到我们家的猫身上。",
+          "words": [
+            {
+              "w": "afraid",
+              "pos": "adj.",
+              "zh": "害怕的"
             },
             {
-              "w": "warmth",
-              "pos": "n.",
-              "zh": "温暖"
+              "w": "blame sth. on sb.",
+              "pos": "phr.",
+              "zh": "把某事归咎于某人"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But I remembered that honesty comes first in my family, so I told my father the truth.",
+          "zh": "但我想起在我们家诚实永远放在第一位，于是我把实情告诉了爸爸。",
+          "words": [
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "想起；记得"
             },
             {
-              "w": "pride",
+              "w": "come first",
+              "pos": "phr.",
+              "zh": "放在首位；最重要"
+            },
+            {
+              "w": "tell sb. the truth",
+              "pos": "phr.",
+              "zh": "对某人说实话"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "To my surprise, instead of blaming me, he praised me for my courage.",
+          "zh": "令我惊讶的是，爸爸没有责备我，反而表扬了我的勇气。",
+          "words": [
+            {
+              "w": "to one's surprise",
+              "pos": "phr.",
+              "zh": "令某人惊讶的是"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "blame",
+              "pos": "v.",
+              "zh": "责备；责怪"
+            },
+            {
+              "w": "praise sb. for sth.",
+              "pos": "phr.",
+              "zh": "因某事表扬某人"
+            },
+            {
+              "w": "courage",
               "pos": "n.",
-              "zh": "自豪"
+              "zh": "勇气"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Since then, I have always been honest with others.",
+          "zh": "从那以后，我待人一直很诚实。",
+          "words": [
+            {
+              "w": "since then",
+              "pos": "phr.",
+              "zh": "从那以后"
+            },
+            {
+              "w": "be honest with sb.",
+              "pos": "phr.",
+              "zh": "对某人诚实"
             }
           ]
         },
         {
           "para": 4,
-          "en": "In my opinion, building a civilized family starts with small daily actions.",
-          "zh": "在我看来，建设文明家庭要从日常的小事做起。",
+          "en": "In my opinion, good family values are the root of a civilized family.",
+          "zh": "在我看来，良好的家风是文明家庭的根基。",
           "words": [
             {
               "w": "in my opinion",
@@ -6426,31 +7031,26 @@ window.JINAN_PAPERS.push({
               "zh": "在我看来"
             },
             {
+              "w": "root",
+              "pos": "n.",
+              "zh": "根；根基"
+            },
+            {
               "w": "civilized",
               "pos": "adj.",
               "zh": "文明的"
-            },
-            {
-              "w": "start with",
-              "pos": "phr.",
-              "zh": "从……开始"
-            },
-            {
-              "w": "action",
-              "pos": "n.",
-              "zh": "行动"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Passing down fine family values not only brings harmony to our homes, but also passes kindness and positive energy to our whole society.",
-          "zh": "传承优良家风不仅能给我们的家庭带来和睦，还能把善意和正能量传递给整个社会。",
+          "en": "As teenagers, we should not only follow them but also pass them down.",
+          "zh": "作为青少年，我们不仅要遵循家风，还要把它传承下去。",
           "words": [
             {
-              "w": "fine",
-              "pos": "adj.",
-              "zh": "优良的；美好的"
+              "w": "teenager",
+              "pos": "n.",
+              "zh": "青少年"
             },
             {
               "w": "not only ... but also ...",
@@ -6458,19 +7058,9 @@ window.JINAN_PAPERS.push({
               "zh": "不仅……而且……"
             },
             {
-              "w": "harmony",
-              "pos": "n.",
-              "zh": "和谐；和睦"
-            },
-            {
-              "w": "positive energy",
-              "pos": "phr.",
-              "zh": "正能量"
-            },
-            {
-              "w": "society",
-              "pos": "n.",
-              "zh": "社会"
+              "w": "follow",
+              "pos": "v.",
+              "zh": "遵循；遵守"
             }
           ]
         }
@@ -6479,48 +7069,52 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "2026 年全国两会及政府多部门联合提出，要以社会主义核心价值观为根本，建设文明家庭、实施科学家教、传承优良家风，厚植爱国爱家的家国情怀。学校英语杂志社积极响应号召，开设专栏面向全体学生约稿，诚邀你以“My Family Values”为题撰写一篇英语短文。\n内容包括：\n1. 简要描述一则你家传承的优良家风，如孝亲敬老、勤俭节约、诚实守信、爱国爱家等；\n2. 分享一件你在家中践行家风的具体经历或故事；\n3. 谈谈你对建设文明家庭、传承优良家风的看法。\n要求：1. 词数 100 左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "My Family Values\n\nGood family values are like a lighthouse guiding us through life. In my family, the most important value passed down from my grandparents is respecting the elderly and caring for one another.\n\nLast winter, my grandmother caught a bad cold while my parents were away on business. Remembering what my parents always taught me, I stayed by her side after school, cooked warm porridge for her, and reminded her to take medicine on time. Seeing her bright smile when she recovered filled my heart with warmth and pride.\n\nIn my opinion, building a civilized family starts with small daily actions. Passing down fine family values not only brings harmony to our homes, but also passes kindness and positive energy to our whole society.",
+          "answer": "My Family Values\n    Honesty is the most important value in my family, and it has been passed down for three generations.\n    Last year, I broke my father's favorite cup by accident. I was afraid and wanted to blame it on our cat. But I remembered that honesty comes first in my family, so I told my father the truth. To my surprise, instead of blaming me, he praised me for my courage. Since then, I have always been honest with others.\n    In my opinion, good family values are the root of a civilized family. As teenagers, we should not only follow them but also pass them down.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 话题作文（家风：孝亲敬老）",
-          "analysis": "**① 审题**：以 My Family Values 为题写约 100 词的短文，三个要点缺一不可：描述一则家风、分享一件践行家风的具体经历、谈对建设文明家庭和传承家风的看法；不得出现真实人名、校名。\n**② 结构**：第一段用比喻点题，说明我家的家风是“尊老、互爱”（一般现在时）；第二段讲去年冬天照顾生病的奶奶（一般过去时，三个并列动作 stayed / cooked / reminded，结尾写感受）；第三段用 In my opinion 表达看法，用 not only ... but also ... 由家庭升华到社会。\n**③ 亮点**：比喻开头 like a lighthouse guiding us through life；过去分词短语作定语 passed down from my grandparents；现在分词作状语 Remembering what my parents always taught me；动名词短语作主语 Seeing her bright smile ... filled my heart with warmth and pride。\n官方范文见本节“范文”，全文约 125 词，可供学习结构与句型。",
+          "knowledgePoint": "书面表达 · 话题作文（家风：诚实守信）",
+          "analysis": "**① 审题**：以 My Family Values 为题给校英语杂志写约 100 词的短文，三个要点缺一不可：描述一则家风、分享一件在家中践行家风的具体经历、谈对建设文明家庭和传承家风的看法；不得出现真实人名、校名。\n**② 要点**：家风——诚实，已传承三代；经历——不小心打碎爸爸的杯子，想赖给猫，想起家风后说了实话，爸爸反而表扬了我的勇气，从此一直诚实待人；看法——良好家风是文明家庭的根基，青少年要遵循并传承家风。\n**③ 结构**：第一段一句点明家风（一般现在时 + has been passed down）；第二段讲经历（一般过去时，冲突 → 选择 → 结果 → 影响）；第三段用 In my opinion 表达看法，用 not only … but also … 收尾。\n**④ 语言**：has been passed down（现在完成时被动）；remembered that …（宾语从句）；instead of blaming me；praise sb. for sth.；since then + 现在完成时。范文正文 104 词。",
           "handout": {
-            "core": "三段式：家风是什么 → 一件具体的事 → 我的看法。",
-            "trap": "第二段写经历要用一般过去时，注意 catch-caught、teach-taught 等不规则动词。",
+            "core": "三段式：家风是什么 → 一件践行家风的具体经历 → 对文明家庭和传承家风的看法。",
+            "trap": "经历要用一般过去时（break → broke）；since then 要配现在完成时；故事必须体现所选的家风。",
             "vocab": [
               "family values 家风",
               "pass down 传承",
-              "respect the elderly 尊敬老人",
+              "tell the truth 说实话",
               "civilized family 文明家庭"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《My Family Values》满分攻略",
+        "title": "书面表达《My Family Values》· 家风话题写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 简要描述一则你家传承的家风（孝亲敬老、勤俭节约、诚实守信、爱国爱家等任选其一）；② 分享一件你在家中践行这一家风的具体经历；③ 谈谈你对建设文明家庭、传承优良家风的看法。",
-          "三段式结构：第一段点题——比喻开头 + 我家的家风是什么；第二段讲故事——时间、起因、我做了什么（三个动作并列）、结果与感受；第三段谈看法——In my opinion ... + not only ... but also ...，由家庭升华到社会。",
-          "时态：介绍家风、发表看法用一般现在时；讲具体经历用一般过去时（caught / stayed / cooked / reminded），注意不规则动词 catch-caught、teach-taught。",
-          "高分句型：Good family values are like a lighthouse guiding us through life.（比喻 + 现在分词短语作定语）/ the most important value passed down from my grandparents（过去分词短语作后置定语）/ Remembering what my parents always taught me, I ...（现在分词作状语 + what 引导宾语从句）/ Seeing her bright smile ... filled my heart with warmth and pride.（动名词短语作主语）/ not only ... but also ...。",
-          "家风话题词块：respect the elderly 尊敬老人；care for one another 互相关爱；be honest and keep promises 诚实守信；save money and food 勤俭节约；love our country and family 爱国爱家；pass down 传承；civilized family 文明家庭；positive energy 正能量。"
+          "审题：给学校英语杂志专栏投稿，以 My Family Values 为题。三个要点缺一不可：① 简要描述一则你家传承的优良家风；② 分享一件你在家中践行家风的具体经历；③ 谈谈你对建设文明家庭、传承优良家风的看法。不得出现真实的人名、校名。",
+          "三段式结构：家风（Honesty is the most important value in my family, and it has been passed down for three generations.）→ 经历（打碎杯子 → 想赖给猫 → 想起家风说实话 → 爸爸表扬我的勇气 → 从此一直诚实）→ 看法（good family values are the root of a civilized family；we should not only follow them but also pass them down）。",
+          "时态：家风和看法用一般现在时；经历用一般过去时（broke, wanted, remembered, told, praised）；“传承至今”用 has been passed down，“从那以后一直”用 have always been。",
+          "经历要有冲突才动人：先写“想撒谎”（wanted to blame it on our cat），再写“家风起作用”（But I remembered that honesty comes first in my family, so I told my father the truth.）。",
+          "家风话题词块：respect the elderly 孝亲敬老；save money and food 勤俭节约；be honest and keep promises 诚实守信；love our country and family 爱国爱家；pass down 传承；civilized family 文明家庭。"
         ],
         "vocabulary": [
           "family values 家风",
-          "lighthouse 灯塔",
+          "honesty 诚实",
           "pass down 传承",
-          "respect the elderly 尊敬老人",
-          "care for one another 互相关爱",
-          "be away on business 出差",
-          "porridge 粥",
-          "remind sb to do 提醒某人做",
-          "take medicine 吃药",
-          "recover 康复",
+          "generation 代",
+          "by accident 不小心",
+          "blame sth. on sb. 把某事归咎于某人",
+          "come first 放在首位",
+          "tell sb. the truth 对某人说实话",
+          "to one's surprise 令某人惊讶的是",
+          "instead of doing 没有做……而是",
+          "praise sb. for sth. 因某事表扬某人",
+          "courage 勇气",
+          "since then 从那以后",
+          "be honest with sb. 对某人诚实",
+          "in my opinion 在我看来",
+          "the root of ……的根基",
           "civilized 文明的",
-          "harmony 和睦；和谐",
-          "positive energy 正能量",
-          "in my opinion 在我看来"
+          "teenager 青少年"
         ],
-        "tips": "范文约 125 词，可以学习它的结构和句型；考场上控制在 100 词左右（例如把第二段的三个动作压缩为两个）。经历要具体（时间、人物、做了什么、感受），看法要扣住“文明家庭、传承家风”；文中不要出现真实的人名和校名。"
+        "tips": "只选一种家风来写，故事要和这种家风一一对应（写诚实就写说实话的事）。要点 3 要同时回应“文明家庭”和“传承家风”两个关键词。正文以 90–110 词为宜（标题不计入）。"
       }
     }
   ]

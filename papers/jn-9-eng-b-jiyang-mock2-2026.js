@@ -988,6 +988,13 @@ window.JINAN_PAPERS.push({
               "drive sb crazy 使某人发疯",
               "catch one's attention 引起某人注意"
             ]
+          },
+          "stemZh": "作者为什么在开头使用一个问句？",
+          "optionsZh": {
+            "A": "为了讲一个有趣的故事",
+            "B": "为了吸引读者的注意",
+            "C": "为了寻求帮助",
+            "D": "为了下达命令"
           }
         },
         {
@@ -1023,6 +1030,13 @@ window.JINAN_PAPERS.push({
               "over prep. 超过",
               "less than 少于"
             ]
+          },
+          "stemZh": "薄荷油活动将持续多长时间？",
+          "optionsZh": {
+            "A": "不到两个小时",
+            "B": "两个多小时",
+            "C": "三个小时",
+            "D": "四个小时"
           }
         },
         {
@@ -1058,6 +1072,13 @@ window.JINAN_PAPERS.push({
               "limited adj. 有限的",
               "seat n. 座位；名额"
             ]
+          },
+          "stemZh": "作者为什么说“先到先得”？",
+          "optionsZh": {
+            "A": "座位有限。",
+            "B": "地点很远。",
+            "C": "工具很贵。",
+            "D": "时间很短。"
           }
         },
         {
@@ -1095,7 +1116,8 @@ window.JINAN_PAPERS.push({
               "pour v. 倒",
               "mixture n. 混合物"
             ]
-          }
+          },
+          "stemZh": "这些步骤的正确顺序是什么？"
         },
         {
           "id": "25",
@@ -1130,6 +1152,13 @@ window.JINAN_PAPERS.push({
               "community n. 社区",
               "notice board 布告栏"
             ]
+          },
+          "stemZh": "你可以在哪里看到这篇文字？",
+          "optionsZh": {
+            "A": "在社区公告栏上。",
+            "B": "在一份科学报告中。",
+            "C": "在一本烹饪杂志上。",
+            "D": "在一本旅游指南中。"
           }
         }
       ],
@@ -1638,6 +1667,13 @@ window.JINAN_PAPERS.push({
               "watch v. 观察",
               "rainy adj. 下雨的"
             ]
+          },
+          "stemZh": "Ella 老师让作者做什么？",
+          "optionsZh": {
+            "A": "观察一条河。",
+            "B": "洗袜子。",
+            "C": "去游泳。",
+            "D": "享受晴朗的日子。"
           }
         },
         {
@@ -1673,6 +1709,13 @@ window.JINAN_PAPERS.push({
               "amazed adj. 感到惊奇的",
               "produce v. 产生"
             ]
+          },
+          "stemZh": "作者发现那些绿色小球时有什么感受？",
+          "optionsZh": {
+            "A": "无聊。",
+            "B": "惊奇。",
+            "C": "自豪。",
+            "D": "担心。"
           }
         },
         {
@@ -1708,6 +1751,13 @@ window.JINAN_PAPERS.push({
               "along the way 一路上",
               "dig (dug) v. 挖"
             ]
+          },
+          "stemZh": "Ella 老师和她的学生们为什么要做一个模型？",
+          "optionsZh": {
+            "A": "为了挖到更多的水。",
+            "B": "为了从河里收集沙子。",
+            "C": "为了让水流得慢一些。",
+            "D": "为了了解河流的变化。"
           }
         },
         {
@@ -1743,6 +1793,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "nature n. 大自然"
             ]
+          },
+          "stemZh": "作者从这次夏令营中学到了什么？",
+          "optionsZh": {
+            "A": "河流对森林很重要。",
+            "B": "这是和同学们一起学习的好方式。",
+            "C": "探索大自然是有意义的。",
+            "D": "观察比做模型更好。"
           }
         },
         {
@@ -1779,6 +1836,13 @@ window.JINAN_PAPERS.push({
               "outside n. 外侧",
               "inside n. 内侧"
             ]
+          },
+          "stemZh": "我们可以从文中推断出什么？",
+          "optionsZh": {
+            "A": "作者自始至终都不喜欢这次夏令营。",
+            "B": "作者开始喜欢上探索大自然了。",
+            "C": "团藻只能生活在干燥的地方。",
+            "D": "在河流弯道处，水在内侧流得更快。"
           }
         }
       ],
@@ -2269,6 +2333,13 @@ window.JINAN_PAPERS.push({
               "inability n. 无能力",
               "childhood n. 童年"
             ]
+          },
+          "stemZh": "“childhood amnesia”指的是什么？",
+          "optionsZh": {
+            "A": "无法回忆起幼儿时期的经历。",
+            "B": "儿童在形成记忆方面存在的困难。",
+            "C": "对早期记忆真实性的担忧。",
+            "D": "童年时期记忆力变差。"
           }
         },
         {
@@ -2305,6 +2376,13 @@ window.JINAN_PAPERS.push({
               "brain n. 大脑",
               "chemical n. 化学物质"
             ]
+          },
+          "stemZh": "画线词“hippocampus”是什么意思？",
+          "optionsZh": {
+            "A": "一项科学实验的名称。",
+            "B": "人类大脑的一个部位。",
+            "C": "一种特殊的药物。",
+            "D": "一种化学物质。"
           }
         },
         {
@@ -2341,6 +2419,13 @@ window.JINAN_PAPERS.push({
               "difference n. 差异",
               "cultural adj. 文化的"
             ]
+          },
+          "stemZh": "是什么导致人们最早记忆出现的年龄各不相同？",
+          "optionsZh": {
+            "A": "不同的文化背景",
+            "B": "不同的大脑大小",
+            "C": "不同的生活习惯",
+            "D": "不同的学习能力"
           }
         },
         {
@@ -2377,6 +2462,13 @@ window.JINAN_PAPERS.push({
               "event n. 事件",
               "as early as 早在"
             ]
+          },
+          "stemZh": "为什么毛利人在很小的时候就能拥有最初的记忆？",
+          "optionsZh": {
+            "A": "他们更以自我为中心。",
+            "B": "他们的文化重视关于过去事件的故事。",
+            "C": "他们的社会关系更简单。",
+            "D": "他们的大脑比别人发育得快。"
           }
         },
         {
@@ -2412,6 +2504,13 @@ window.JINAN_PAPERS.push({
               "amnesia n. 失忆症",
               "hidden adj. 隐藏的"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "改善童年记忆的方法",
+            "B": "童年失忆症背后的秘密",
+            "C": "不同文化之间的差异",
+            "D": "人类大脑中隐藏的记忆"
           }
         }
       ],
@@ -2929,6 +3028,13 @@ window.JINAN_PAPERS.push({
               "northern adj. 北方的",
               "snowfall n. 降雪"
             ]
+          },
+          "stemZh": "哪一个问题有助于我们了解第 2 段的内容？",
+          "optionsZh": {
+            "A": "森林处于危险之中吗？",
+            "B": "什么是雪林？",
+            "C": "许多动物生活在哪里？",
+            "D": "我们怎样才能保护森林？"
           }
         },
         {
@@ -2965,6 +3071,13 @@ window.JINAN_PAPERS.push({
               "species n. 物种",
               "up to 多达"
             ]
+          },
+          "stemZh": "第 3 段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "美国有很多鸟。",
+            "B": "有 500 种鸟生活在加拿大。",
+            "C": "雪林是动物的家园。",
+            "D": "雪林里的天气很冷。"
           }
         },
         {
@@ -3001,6 +3114,13 @@ window.JINAN_PAPERS.push({
               "risk n. 风险",
               "global warming 全球变暖"
             ]
+          },
+          "stemZh": "下列哪一项是雪林面临的危险？",
+          "optionsZh": {
+            "A": "太多的鸟生活在那里。",
+            "B": "全球变暖引发的火灾。",
+            "C": "当地人种植更多的树。",
+            "D": "寒冷而漫长的冬季。"
           }
         },
         {
@@ -3037,7 +3157,8 @@ window.JINAN_PAPERS.push({
               "replant v. 重新种植",
               "reduce v. 减少"
             ]
-          }
+          },
+          "stemZh": "将来我们应该如何保护雪林？\n① 任何树木都将不允许被砍伐。  ② 我们应该尽可能少地砍伐树木。\n③ 应该把雪林划为保护区。  ④ 我们应该植树来减少不良影响。"
         },
         {
           "id": "40",
@@ -3073,6 +3194,13 @@ window.JINAN_PAPERS.push({
               "at risk 处于危险中",
               "mark v. 纪念"
             ]
+          },
+          "stemZh": "这篇短文的目的是什么？",
+          "optionsZh": {
+            "A": "讲述雪林的重要性。",
+            "B": "讲述雪林光明的未来。",
+            "C": "展示保护野生动物的方法。",
+            "D": "展示不同动物的生活方式。"
           }
         }
       ],
@@ -3114,31 +3242,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "This could lead to unnecessary fear."
+          "text": "This could lead to unnecessary fear.",
+          "zh": "这可能会导致不必要的恐惧。"
         },
         {
           "key": "B",
-          "text": "Notice what you see, hear and feel around."
+          "text": "Notice what you see, hear and feel around.",
+          "zh": "留意你在周围看到的、听到的和感受到的一切。"
         },
         {
           "key": "C",
-          "text": "It's normal to pay close attention to our physical condition."
+          "text": "It's normal to pay close attention to our physical condition.",
+          "zh": "密切关注自己的身体状况是很正常的。"
         },
         {
           "key": "D",
-          "text": "Another effective way is to power up our brain with good sleep."
+          "text": "Another effective way is to power up our brain with good sleep.",
+          "zh": "另一个有效的方法是用良好的睡眠为我们的大脑充电。"
         },
         {
           "key": "E",
-          "text": "We need to use them without doing harm to our mental health."
+          "text": "We need to use them without doing harm to our mental health.",
+          "zh": "我们需要在使用它们的同时，不损害自己的心理健康。"
         },
         {
           "key": "F",
-          "text": "Most people believe wearable data is completely correct and useful."
+          "text": "Most people believe wearable data is completely correct and useful.",
+          "zh": "大多数人认为可穿戴设备的数据完全正确且有用。"
         },
         {
           "key": "G",
-          "text": "Then what can we do to deal with the stress caused by these tools?"
+          "text": "Then what can we do to deal with the stress caused by these tools?",
+          "zh": "那么，我们能做些什么来应对这些设备带来的压力呢？"
         }
       ],
       "translation": [
@@ -4007,6 +4142,13 @@ window.JINAN_PAPERS.push({
               "How often 多久一次",
               "be tired of 对……厌倦"
             ]
+          },
+          "stemZh": "第 46 空：Tom：______（Bill 答：三遍了。每次读，我总能学到一些新东西。）",
+          "optionsZh": {
+            "A": "你读过多少遍了？",
+            "B": "你以前多久读一次它？",
+            "C": "你为它付了多少钱？",
+            "D": "你有多少本书？"
           }
         },
         {
@@ -4042,6 +4184,13 @@ window.JINAN_PAPERS.push({
               "writer n. 作家",
               "main character 主人公"
             ]
+          },
+          "stemZh": "第 47 空：Tom：真的吗？______（Bill 答：马克·吐温。我认为他是位伟大的作家。）",
+          "optionsZh": {
+            "A": "谁把这本书借给你的？",
+            "B": "主人公是谁？",
+            "C": "这本书是谁写的？",
+            "D": "谁把这本书介绍给你的？"
           }
         },
         {
@@ -4077,6 +4226,13 @@ window.JINAN_PAPERS.push({
               "favorite adj. 最喜爱的",
               "foreign adj. 外国的"
             ]
+          },
+          "stemZh": "第 48 空：Bill：马克·吐温。我认为他是位伟大的作家。______（Tom 答：他也是我最喜欢的外国作家。）",
+          "optionsZh": {
+            "A": "你喜欢马克·吐温吗？",
+            "B": "你觉得马克·吐温怎么样？",
+            "C": "你觉得这本书怎么样？",
+            "D": "你知道哪些外国作家吗？"
           }
         },
         {
@@ -4112,6 +4268,13 @@ window.JINAN_PAPERS.push({
               "for long 很久",
               "meaningless adj. 无意义的"
             ]
+          },
+          "stemZh": "第 49 空：Tom：______我很久没见过这样的小说了。他的小说对今天的人们依然有意义。",
+          "optionsZh": {
+            "A": "它很无聊。",
+            "B": "它毫无意义。",
+            "C": "它没有用。",
+            "D": "它太棒了。"
           }
         },
         {
@@ -4147,6 +4310,13 @@ window.JINAN_PAPERS.push({
               "kilometer n. 千米；公里",
               "convenient adj. 方便的"
             ]
+          },
+          "stemZh": "第 50 空：Tom：哦，我不知道它在哪儿。______（Bill 答：不。离我们学校只有大约 1.5 公里。）",
+          "optionsZh": {
+            "A": "它在我们学校附近吗？",
+            "B": "它离我们学校远吗？",
+            "C": "我可以坐地铁去那儿吗？",
+            "D": "去那儿要花很长时间吗？"
           }
         }
       ],
@@ -4762,6 +4932,13 @@ window.JINAN_PAPERS.push({
               "break the silence 打破沉默",
               "bench n. 长椅"
             ]
+          },
+          "stemZh": "第 51 空：然后，Emma 打破了______。",
+          "optionsZh": {
+            "A": "记录；纪录",
+            "B": "沉默；寂静",
+            "C": "规则",
+            "D": "承诺；诺言"
           }
         },
         {
@@ -4797,6 +4974,13 @@ window.JINAN_PAPERS.push({
               "have no idea 不知道",
               "totally adv. 完全地"
             ]
+          },
+          "stemZh": "第 52 空：Lisa 完全摸不着头脑，带着______问道：“你是什么意思？”",
+          "optionsZh": {
+            "A": "怀疑；疑惑",
+            "B": "宽慰；如释重负",
+            "C": "快乐；幸福",
+            "D": "愤怒"
           }
         },
         {
@@ -4832,6 +5016,13 @@ window.JINAN_PAPERS.push({
               "repeat v. 重复",
               "task n. 任务"
             ]
+          },
+          "stemZh": "第 53 空：这感觉……很______，就好像我们只是在完成任务。",
+          "optionsZh": {
+            "A": "令人放松的",
+            "B": "令人惊讶的",
+            "C": "无聊的；令人厌倦的",
+            "D": "令人兴奋的"
           }
         },
         {
@@ -4867,6 +5058,13 @@ window.JINAN_PAPERS.push({
               "purpose n. 目的；意义",
               "thoughtfully adv. 若有所思地"
             ]
+          },
+          "stemZh": "第 54 空：可______背后难道就没有更大的东西吗？",
+          "optionsZh": {
+            "A": "它",
+            "B": "我（宾格）",
+            "C": "她（宾格）",
+            "D": "他（宾格）"
           }
         },
         {
@@ -4902,6 +5100,13 @@ window.JINAN_PAPERS.push({
               "jog v. 慢跑",
               "guy n. 家伙；小伙子"
             ]
+          },
+          "stemZh": "第 55 空：接着，Lisa ______一个正开心地慢跑经过的男人。",
+          "optionsZh": {
+            "A": "谈话；说话（talk 的过去式）",
+            "B": "写（write 的过去式）",
+            "C": "粘贴；坚持（stick 的过去式）",
+            "D": "指；指向（point 的过去式）"
           }
         },
         {
@@ -4937,6 +5142,13 @@ window.JINAN_PAPERS.push({
               "happily adv. 开心地",
               "itself pron. 本身"
             ]
+          },
+          "stemZh": "第 56 空：他在跑步，可他在______。",
+          "optionsZh": {
+            "A": "微笑（smile 的 -ing 形式）",
+            "B": "喊叫（shout 的 -ing 形式）",
+            "C": "哭（cry 的 -ing 形式）",
+            "D": "睡觉（sleep 的 -ing 形式）"
           }
         },
         {
@@ -4972,6 +5184,13 @@ window.JINAN_PAPERS.push({
               "perspective n. 角度；视角",
               "eyebrow n. 眉毛"
             ]
+          },
+          "stemZh": "第 57 空：“______。”Lisa 说。",
+          "optionsZh": {
+            "A": "简单地；仅仅",
+            "B": "通常；正常地",
+            "C": "最后；终于",
+            "D": "确切地；（答语）正是如此"
           }
         },
         {
@@ -5007,6 +5226,13 @@ window.JINAN_PAPERS.push({
               "find meaning in 从……中找到意义",
               "if conj. 如果"
             ]
+          },
+          "stemZh": "第 58 空：小事也可以很重要，______我们能从中找到意义。",
+          "optionsZh": {
+            "A": "直到……为止",
+            "B": "如果",
+            "C": "所以",
+            "D": "虽然；尽管"
           }
         },
         {
@@ -5042,6 +5268,13 @@ window.JINAN_PAPERS.push({
               "towards prep. 朝着；向着",
               "goal n. 目标"
             ]
+          },
+          "stemZh": "第 59 空：也许它是______一个更大目标的一步。",
+          "optionsZh": {
+            "A": "在",
+            "B": "在……里",
+            "C": "在……之后",
+            "D": "朝着；向着"
           }
         },
         {
@@ -5077,6 +5310,13 @@ window.JINAN_PAPERS.push({
               "unimportant adj. 不重要的",
               "gradually adv. 逐渐地"
             ]
+          },
+          "stemZh": "第 60 空：每一块拼图可能看起来很______或者无关紧要，但渐渐地，它们被拼在一起，就构成了某种有意义的东西。",
+          "optionsZh": {
+            "A": "色彩鲜艳的",
+            "B": "小的",
+            "C": "丑陋的",
+            "D": "重的"
           }
         },
         {
@@ -5112,6 +5352,13 @@ window.JINAN_PAPERS.push({
               "see the bigger picture 着眼全局",
               "be up to sb 取决于某人"
             ]
+          },
+          "stemZh": "第 61 空：能否看到更大的______，取决于我们自己。",
+          "optionsZh": {
+            "A": "任务",
+            "B": "图画；全局（see the bigger picture 着眼全局）",
+            "C": "问题",
+            "D": "数字"
           }
         },
         {
@@ -5147,6 +5394,13 @@ window.JINAN_PAPERS.push({
               "slowly adv. 慢慢地",
               "impatiently adv. 不耐烦地"
             ]
+          },
+          "stemZh": "第 62 空：Emma ______地点了点头。",
+          "optionsZh": {
+            "A": "慢慢地",
+            "B": "直接地",
+            "C": "不耐烦地",
+            "D": "紧张地"
           }
         },
         {
@@ -5182,6 +5436,13 @@ window.JINAN_PAPERS.push({
               "look up 查阅",
               "look after 照顾"
             ]
+          },
+          "stemZh": "第 63 空：当你改变______事物的方式时，……",
+          "optionsZh": {
+            "A": "查阅；抬头看",
+            "B": "照顾",
+            "C": "看起来像",
+            "D": "看；看待"
           }
         },
         {
@@ -5217,6 +5478,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "even adv. 甚至；即使"
             ]
+          },
+          "stemZh": "第 64 空：……即使是______的事情也能变得有意义。",
+          "optionsZh": {
+            "A": "特别的",
+            "B": "奇怪的",
+            "C": "普通的；常见的",
+            "D": "困难的"
           }
         },
         {
@@ -5252,6 +5520,13 @@ window.JINAN_PAPERS.push({
               "look around 环顾四周",
               "get it 明白；懂了"
             ]
+          },
+          "stemZh": "第 65 空：Emma 环顾四周，她的眼睛渐渐变得______。",
+          "optionsZh": {
+            "A": "更大的；更宽的（wide 的比较级）",
+            "B": "更湿的（wet 的比较级）",
+            "C": "更明亮的（bright 的比较级）",
+            "D": "更沉重的（heavy 的比较级）"
           }
         }
       ],
@@ -6072,7 +6347,363 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右（开头已给出，不计入总词数）",
       "visualId": "eng9b_jy_mock2_2026_q81_mindmap",
       "passage": "为了传承与弘扬中华优秀传统文化，学校将开展校园诗词大赛。假设你是李华，你的交换生朋友 David 对此活动很感兴趣。请你结合以下图示，用英语给他写一封电子邮件，邀请他参加这次活动并给他一些建议。\nTime: July 10th, 2026 | Place: the school hall | Suggestions: read poems, watch videos, stay calm and confident | Benefits: exercise your memory, learn Chinese culture...\n注意：词数 100 词左右，开头已给出，不计入总词数。\n\nDear David,\n    Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.",
-      "modelEssay": "Dear David,\n\n    Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.\n\n    The competition will be held in the school hall on July 10th, 2026. Taking part in it brings many benefits. Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.\n\n    Here are some useful suggestions for your preparation. First, read classic Chinese poems aloud every day and understand the stories behind them. Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm. Most importantly, stay calm and confident on stage!\n\n    I'm looking forward to seeing you shine there.\n\nYours,\nLi Hua",
+      "modelEssay": "Dear David,\n    Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.\n    The competition will be held in the school hall on July 10th, 2026. Taking part in it brings many benefits. Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.\n    Here are some useful suggestions for your preparation. First, read classic Chinese poems aloud every day and understand the stories behind them. Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm. Most importantly, stay calm and confident on stage!\n    I'm looking forward to seeing you shine there.\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（邀请信 + 建议信）：本质是“发出邀请 + 介绍活动 + 给出建议”，装在电子邮件格式里",
+          "audience": "交换生朋友 David——他对校园诗词大赛很感兴趣；写信的目的有两个：邀请他参加，并告诉他怎样准备",
+          "person": "写信人用第一人称 I，对 David 说话用第二人称 you（邀请他、给他建议）；介绍比赛本身用第三人称（The competition … / it）",
+          "tense": "比赛还没举行，介绍时间地点用一般将来时的被动语态（will be held）；说参赛的好处用一般现在时（brings, offers）和 can；提建议用祈使句（read …, stay …）和 you can …；结尾表达期待用现在进行时（I'm looking forward to …）",
+          "wordLimit": "词数 100 词左右，按 90–110 词把握。开头（Dear David, 和 Knowing that … join us.）已给出，不计入总词数；正文共 107 词（其中按电子邮件格式补写的落款 Yours, / Li Hua 占 3 词，不算落款也有 104 词），都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear David,",
+            "Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us."
+          ],
+          "points": [
+            {
+              "point": "图示 Time：比赛时间 July 10th, 2026",
+              "quote": "on July 10th, 2026"
+            },
+            {
+              "point": "图示 Place：比赛地点 the school hall",
+              "quote": "in the school hall"
+            },
+            {
+              "point": "图示 Benefits：锻炼记忆力、了解中国文化，以及“…”处可补充的好处（结识同好）",
+              "quote": [
+                "Taking part in it brings many benefits.",
+                "Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby."
+              ]
+            },
+            {
+              "point": "图示 Suggestions ①：读诗（read poems）",
+              "quote": "First, read classic Chinese poems aloud every day and understand the stories behind them."
+            },
+            {
+              "point": "图示 Suggestions ②：看视频（watch videos）",
+              "quote": "Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm."
+            },
+            {
+              "point": "图示 Suggestions ③：保持冷静和自信（stay calm and confident）",
+              "quote": "Most importantly, stay calm and confident on stage!"
+            },
+            {
+              "point": "写作目的：邀请他参加（开头已发出邀请，结尾再次表达期待）",
+              "quote": "I'm looking forward to seeing you shine there."
+            }
+          ],
+          "notes": [
+            "开头已给出，而且已经发出了邀请（I'm writing to invite you to join us.），正文不必再重复 invite，直接接着交代比赛的时间和地点。",
+            "图示四块信息一条都不能漏：Time、Place、Suggestions（三条）、Benefits（两条 + “…”）。Benefits 后面的“…”表示可以自己补充，范文补了“结识有共同爱好的新朋友”。",
+            "安排顺序：图里是 Time → Place → Suggestions → Benefits，但题目的任务是“邀请他参加 + 给他建议”。好处回答的是“为什么要来”，属于邀请的一部分，所以紧跟在时间地点之后；建议回答的是“怎么准备”，放在后面——正好对应题目的两项任务。",
+            "日期和地点的介词：具体某一天用 on（on July 10th, 2026），在礼堂里用 in（in the school hall）。",
+            "建议不能只照抄图中的 read poems / watch videos，要写出具体做法和目的：每天出声朗读、了解诗背后的故事；看节目视频来改进发音和节奏。",
+            "电子邮件要有落款：题目只给了开头，结尾按格式补上 Yours, / Li Hua（假设你是李华），不能写自己的真实姓名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（已给出）",
+            "content": "Dear David, / Knowing that you are interested in …, I'm writing to invite you to join us. 照抄。",
+            "purpose": "说明写信缘由并发出邀请，正文从下一段开始写。"
+          },
+          {
+            "part": "第 2 段 · 比赛信息 + 参赛好处（3 句，约 50 词）",
+            "content": "时间地点 1 句（will be held）→ 总起句 Taking part in it brings many benefits. → Not only … but also … 一句写出三条好处（记忆力、中国文化、新朋友）。",
+            "purpose": "完成图示中 Time、Place、Benefits 三块；先说“何时何地”，再说“为什么值得来”，邀请才有说服力。"
+          },
+          {
+            "part": "第 3 段 · 备赛建议（4 句，约 45 词）",
+            "content": "总起句 Here are some useful suggestions for your preparation. → First（读诗）→ Second（看视频）→ Most importantly（冷静自信）。",
+            "purpose": "完成第二项任务“给他建议”；序数词让三条建议一目了然，最后一条用 Most importantly 突出。"
+          },
+          {
+            "part": "第 4 段 · 结尾 + 落款（1 句 + 2 行）",
+            "content": "I'm looking forward to seeing you shine there. / Yours, / Li Hua",
+            "purpose": "再次表达期待，与开头的邀请首尾呼应；落款让电子邮件格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：接住给出的开头，第一句交代时间和地点",
+            "detail": "开头已经说了“我写信邀请你参加”，David 接下来最想知道的就是“什么时候、在哪里”。用被动语态 The competition will be held …（比赛将被举行）最自然：比赛是“被举办”的，而且还没发生，所以用 will be held。地点 in the school hall、时间 on July 10th, 2026 都直接来自图示，介词一个用 in、一个用 on，不能混。",
+            "write": "The competition will be held in the school hall on July 10th, 2026.",
+            "why": "一句话拿下图示中 Time 和 Place 两个要点；will be held 是介绍活动的标准句型。"
+          },
+          {
+            "title": "第二步：用一句总起句引出“参赛的好处”",
+            "detail": "在罗列好处之前，先用一句短句总起：Taking part in it brings many benefits.（参加它会带来很多好处）。动名词短语 Taking part in it 作主语，谓语动词用单数 brings。这一句起到“路标”的作用，阅卷老师一看就知道下面要讲图示中的 Benefits。",
+            "write": "Taking part in it brings many benefits.",
+            "why": "总起句让段落层次分明；动名词作主语是九年级常考的语法点。"
+          },
+          {
+            "title": "第三步：用 Not only 倒装句把三条好处写进一句",
+            "detail": "图示给了两条好处：exercise your memory 和 learn Chinese culture，后面还有“…”可以自己补。范文用 Not only can it …, but it also … 把它们串起来：not only 放在句首时，前半句要部分倒装（can 提到主语 it 前面）。后半句 offers a wonderful chance to learn more about rich Chinese culture and make new friends … 一个 chance to do 带出两件事，其中 make new friends who share the same hobby 就是补写的第三条好处，who 引导定语从句修饰 friends。",
+            "write": "Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.",
+            "why": "图示好处全部写到，还把“…”补得合情合理；倒装句和定语从句是第一档作文的语言亮点。"
+          },
+          {
+            "title": "第四步：用总起句 + First 写第一条建议",
+            "detail": "转入第二项任务“给建议”，同样先总起：Here are some useful suggestions for your preparation.（here are + 复数名词）。第一条对应图示 read poems，但不能只写 read poems，要写出具体做法：read classic Chinese poems aloud every day（每天出声朗读经典诗词）和 understand the stories behind them（了解诗背后的故事）——这对外国学生理解中国诗词特别有用。用祈使句直接给建议，语气亲切。aloud 是“出声地”，不要写成 loudly（吵闹地）。",
+            "write": [
+              "Here are some useful suggestions for your preparation.",
+              "First, read classic Chinese poems aloud every day and understand the stories behind them."
+            ],
+            "why": "总起句 + 序数词，结构清楚；建议具体可行，体现“建议”的价值。"
+          },
+          {
+            "title": "第五步：第二条建议写出“看什么”和“为什么看”",
+            "detail": "图示第二条是 watch videos。范文换成 you can … 的句式，避免三条都用祈使句显得单调：you can watch poetry TV shows or videos online（可以在网上看诗词节目或视频），再用不定式 to improve your pronunciation and rhythm 说明目的——外国学生读中文诗，最需要改进的就是发音和节奏。",
+            "write": "Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm.",
+            "why": "不定式表目的，让建议“有理由”；句式有变化，语言更丰富。"
+          },
+          {
+            "title": "第六步：把最重要的一条放在最后，用 Most importantly 突出",
+            "detail": "图示第三条是 stay calm and confident，这是上台比赛时最关键的心态，所以用 Most importantly 引出，放在建议的最后。stay 是系动词，后接形容词 calm and confident；on stage 指“在台上”。句末用感叹号，带出鼓励的语气。",
+            "write": "Most importantly, stay calm and confident on stage!",
+            "why": "First → Second → Most importantly，层层推进，重点突出；图示三条建议全部覆盖。"
+          },
+          {
+            "title": "第七步：结尾表达期待，并补上落款",
+            "detail": "结尾回到邀请：I'm looking forward to seeing you shine there.（我期待看到你在赛场上大放光彩）。look forward to 中的 to 是介词，后面要接动名词 seeing；see sb. do sth. 中 shine 用原形。题目只给了开头，电子邮件的落款要自己补：Yours, 单独一行，下一行写 Li Hua。",
+            "write": [
+              "I'm looking forward to seeing you shine there.",
+              "Yours,",
+              "Li Hua"
+            ],
+            "why": "结尾与开头的邀请首尾呼应，并带着鼓励；落款让邮件格式完整。"
+          },
+          {
+            "title": "第八步：交卷前对照图示逐项自查",
+            "detail": "① 图示信息：Time（on July 10th, 2026）、Place（in the school hall）、Benefits（memory、Chinese culture、new friends）、Suggestions（read、watch、stay calm and confident）是否一条不落；② 语法：will be held、Taking part in it brings、Not only can it …、look forward to seeing；③ 词数：正文 107 词（不含给出的开头，含落款），在 90–110 词之间；④ 格式：称呼后用逗号，落款 Yours, 和 Li Hua 各占一行；⑤ 拼写：competition、pronunciation、rhythm、confident。",
+            "why": "图示类作文最怕漏点，最后一步逐项对照，确保要点齐全、语言无误。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；应用了较丰富的语法结构和词汇且准确；上下文连贯，衔接自然；完全达到写作目的。本文图示信息全部覆盖，邀请和建议两项任务都完成得很充分。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "时间地点一句写全；好处写了三条（exercise your memory、learn more about rich Chinese culture，再补充 make new friends who share the same hobby）；建议三条各有具体做法和目的（read … aloud every day、watch … to improve your pronunciation and rhythm、stay calm and confident on stage）；结尾 I'm looking forward to seeing you shine there. 回扣邀请。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "被动语态（will be held）、动名词作主语（Taking part in it brings …）、not only 句首部分倒装（Not only can it …, but it also …）、定语从句（friends who share the same hobby）、不定式表目的（to improve …）、look forward to doing、see sb. do sth.（seeing you shine）。词汇准确：classic、aloud、pronunciation、rhythm、confident、on stage。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段式：邀请（给出）→ 比赛信息与好处 → 建议 → 期待。两个总起句（Taking part in it brings many benefits. / Here are some useful suggestions for your preparation.）分别领起“好处”和“建议”；First / Second / Most importantly 串起三条建议，层次分明。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "电子邮件格式完整：称呼、给出的开头一字不改，落款 Yours, / Li Hua 各占一行；对朋友语气热情友好，建议用祈使句和 you can，亲切而不生硬。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 107 词（不含题目给出的开头，含落款），符合“100 词左右”；署名用题目给定的 Li Hua，没有出现其他真实人名或校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "The competition will hold in the school hall.",
+            "right": "The competition will be held in the school hall.",
+            "why": "比赛是“被举行”，要用被动语态 will be held；will hold 的主语应该是举办者（Our school will hold …）。"
+          },
+          {
+            "wrong": "The competition will be held in July 10th, 2026.",
+            "right": "The competition will be held on July 10th, 2026.",
+            "why": "具体到某一天用 on；只说月份或年份才用 in（in July / in 2026）。"
+          },
+          {
+            "wrong": "Not only it can exercise your memory, but also it offers a chance …",
+            "right": "Not only can it exercise your memory, but it also offers a chance …",
+            "why": "not only 放在句首，前半句要部分倒装（情态动词 can 提到主语前）；后半句不倒装，also 放在主语之后、实义动词之前。"
+          },
+          {
+            "wrong": "Take part in it brings many benefits.",
+            "right": "Taking part in it brings many benefits.",
+            "why": "动词短语作主语要用动名词形式 Taking part in it，谓语动词用单数 brings。"
+          },
+          {
+            "wrong": "First, you should read Chinese poems loudly every day.",
+            "right": "First, read classic Chinese poems aloud every day.",
+            "why": "“出声朗读”是 read aloud；loudly 是“大声地、吵闹地”，与朗读诗词的语境不符。"
+          },
+          {
+            "wrong": "I'm looking forward to see you shine there.",
+            "right": "I'm looking forward to seeing you shine there.",
+            "why": "look forward to 中的 to 是介词，后接动名词 seeing；see sb. do sth. 中 shine 用原形。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "be interested in",
+            "pos": "phr.",
+            "zh": "对……感兴趣",
+            "inEssay": "you are interested in our school Chinese Poetry Competition",
+            "inEssayZh": "你对我们学校的中华诗词大赛感兴趣"
+          },
+          {
+            "w": "invite sb. to do sth.",
+            "pos": "phr.",
+            "zh": "邀请某人做某事",
+            "inEssay": "invite you to join us",
+            "inEssayZh": "邀请你来参加"
+          },
+          {
+            "w": "be held",
+            "pos": "phr.",
+            "zh": "被举行",
+            "note": "hold—held—held",
+            "inEssay": "will be held in the school hall",
+            "inEssayZh": "将在学校礼堂举行"
+          },
+          {
+            "w": "take part in",
+            "pos": "phr.",
+            "zh": "参加（活动）",
+            "note": "= join in",
+            "inEssay": "Taking part in it",
+            "inEssayZh": "参加这次比赛"
+          },
+          {
+            "w": "benefit",
+            "pos": "n.",
+            "zh": "好处；益处",
+            "inEssay": "brings many benefits",
+            "inEssayZh": "带来许多好处"
+          },
+          {
+            "w": "exercise one's memory",
+            "pos": "phr.",
+            "zh": "锻炼某人的记忆力",
+            "inEssay": "exercise your memory",
+            "inEssayZh": "锻炼你的记忆力"
+          },
+          {
+            "w": "offer a chance to do sth.",
+            "pos": "phr.",
+            "zh": "提供做某事的机会",
+            "inEssay": "offers a wonderful chance to learn more about rich Chinese culture",
+            "inEssayZh": "提供了一个绝佳的机会，让你更多地了解丰富的中国文化"
+          },
+          {
+            "w": "share the same hobby",
+            "pos": "phr.",
+            "zh": "有共同的爱好",
+            "inEssay": "make new friends who share the same hobby",
+            "inEssayZh": "结识有共同爱好的新朋友"
+          },
+          {
+            "w": "suggestion",
+            "pos": "n.",
+            "zh": "建议",
+            "note": "可数名词；advice 不可数",
+            "inEssay": "some useful suggestions for your preparation",
+            "inEssayZh": "一些对你备赛有用的建议"
+          },
+          {
+            "w": "classic",
+            "pos": "adj.",
+            "zh": "经典的",
+            "inEssay": "read classic Chinese poems aloud",
+            "inEssayZh": "出声朗读中国经典诗词"
+          },
+          {
+            "w": "aloud",
+            "pos": "adv.",
+            "zh": "出声地",
+            "note": "read aloud 朗读；loudly 大声地（吵闹）",
+            "inEssay": "read classic Chinese poems aloud every day",
+            "inEssayZh": "每天出声朗读中国经典诗词"
+          },
+          {
+            "w": "behind",
+            "pos": "prep.",
+            "zh": "在……背后",
+            "inEssay": "the stories behind them",
+            "inEssayZh": "诗词背后的故事"
+          },
+          {
+            "w": "improve",
+            "pos": "v.",
+            "zh": "改进；提高",
+            "inEssay": "to improve your pronunciation and rhythm",
+            "inEssayZh": "来改进你的发音和节奏感"
+          },
+          {
+            "w": "pronunciation",
+            "pos": "n.",
+            "zh": "发音",
+            "note": "动词 pronounce",
+            "inEssay": "your pronunciation and rhythm",
+            "inEssayZh": "你的发音和节奏感"
+          },
+          {
+            "w": "most importantly",
+            "pos": "phr.",
+            "zh": "最重要的是",
+            "inEssay": "Most importantly",
+            "inEssayZh": "最重要的是"
+          },
+          {
+            "w": "stay calm and confident",
+            "pos": "phr.",
+            "zh": "保持冷静和自信",
+            "note": "stay 作系动词，后接形容词",
+            "inEssay": "stay calm and confident on stage",
+            "inEssayZh": "在台上保持冷静和自信"
+          },
+          {
+            "w": "look forward to doing sth.",
+            "pos": "phr.",
+            "zh": "期待做某事",
+            "note": "to 是介词",
+            "inEssay": "I'm looking forward to seeing you shine there",
+            "inEssayZh": "我期待着看到你在赛场上大放光彩"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "The competition will be held in the school hall on July 10th, 2026.",
+            "zh": "比赛将于 2026 年 7 月 10 日在学校礼堂举行。",
+            "pattern": "活动 + will be held + in / at + 地点 + on + 日期",
+            "note": "介绍活动时间地点的标准句。迁移：The sports meeting will be held on the playground on May 20th."
+          },
+          {
+            "en": "Taking part in it brings many benefits.",
+            "zh": "参加这次比赛会给你带来许多好处。",
+            "pattern": "Doing sth. brings / does … （动名词作主语，谓语用单数）",
+            "note": "放在罗列好处之前作总起句。迁移：Reading English every day helps you a lot."
+          },
+          {
+            "en": "Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.",
+            "zh": "它不仅能锻炼你的记忆力，还提供了一个绝佳的机会，让你更多地了解丰富的中国文化，并结识有共同爱好的新朋友。",
+            "pattern": "Not only + 助动词 / 情态动词 + 主语 + 动词原形 …, but 主语 also …",
+            "note": "not only 置于句首，前半句部分倒装，是写“好处”时的高分句。迁移：Not only does sport make us strong, but it also teaches us teamwork."
+          },
+          {
+            "en": "Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm.",
+            "zh": "第二，你可以在网上看诗词类电视节目或视频，来改进你的发音和节奏感。",
+            "pattern": "You can do sth. to do sth.（不定式表目的）",
+            "note": "给建议时顺带说明目的，建议更有说服力。迁移：You can keep a diary in English to improve your writing."
+          },
+          {
+            "en": "I'm looking forward to seeing you shine there.",
+            "zh": "我期待着看到你在赛场上大放光彩。",
+            "pattern": "I'm looking forward to doing sth.（see sb. do sth.）",
+            "note": "邀请信、回信的结尾句，to 后接动名词。迁移：I'm looking forward to hearing from you soon."
+          }
+        ],
+        "officialNote": "原卷参考范文已满足满分要求：图示信息全部覆盖，正文 107 词（不含给出的开头，含落款），语言准确，格式完整。本站逐字保留原范文，只把段落之间的空行改为首行缩进的分段格式。",
+        "wordCount": "正文 107 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -6083,7 +6714,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.",
-          "zh": "得知你对我们学校的中华诗词大赛很感兴趣，我写信邀请你加入我们。",
+          "zh": "得知你对我们学校的中华诗词大赛很感兴趣，我写信邀请你来参加。",
           "words": [
             {
               "w": "be interested in",
@@ -6101,7 +6732,7 @@ window.JINAN_PAPERS.push({
               "zh": "比赛；竞赛"
             },
             {
-              "w": "invite sb to do sth",
+              "w": "invite sb. to do sth.",
               "pos": "phr.",
               "zh": "邀请某人做某事"
             }
@@ -6115,7 +6746,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "be held",
               "pos": "phr.",
-              "zh": "被举行"
+              "zh": "被举行（hold 的被动语态）"
             },
             {
               "w": "hall",
@@ -6127,12 +6758,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Taking part in it brings many benefits.",
-          "zh": "参加这次比赛会给你带来很多好处。",
+          "zh": "参加这次比赛会给你带来许多好处。",
           "words": [
             {
               "w": "take part in",
               "pos": "phr.",
-              "zh": "参加"
+              "zh": "参加（活动）"
             },
             {
               "w": "bring",
@@ -6164,7 +6795,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "memory",
               "pos": "n.",
-              "zh": "记忆力；记忆"
+              "zh": "记忆力"
             },
             {
               "w": "offer",
@@ -6177,9 +6808,19 @@ window.JINAN_PAPERS.push({
               "zh": "机会"
             },
             {
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
+            },
+            {
               "w": "share",
               "pos": "v.",
               "zh": "共有；分享"
+            },
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好"
             }
           ]
         },
@@ -6208,22 +6849,22 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "First, read classic Chinese poems aloud every day and understand the stories behind them.",
-          "zh": "第一，每天大声朗读中国古典诗词，并理解它们背后的故事。",
+          "zh": "第一，每天出声朗读中国经典诗词，并了解诗词背后的故事。",
           "words": [
             {
               "w": "classic",
               "pos": "adj.",
-              "zh": "经典的；古典的"
+              "zh": "经典的"
             },
             {
               "w": "poem",
               "pos": "n.",
-              "zh": "诗；诗歌"
+              "zh": "诗；诗篇"
             },
             {
               "w": "aloud",
               "pos": "adv.",
-              "zh": "大声地；出声地"
+              "zh": "出声地；大声地"
             },
             {
               "w": "behind",
@@ -6235,12 +6876,22 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm.",
-          "zh": "第二，你可以在网上看一些诗词类电视节目或视频，来改进你的发音和节奏感。",
+          "zh": "第二，你可以在网上看诗词类电视节目或视频，来改进你的发音和节奏感。",
           "words": [
+            {
+              "w": "show",
+              "pos": "n.",
+              "zh": "节目；演出"
+            },
+            {
+              "w": "online",
+              "pos": "adv.",
+              "zh": "在网上"
+            },
             {
               "w": "improve",
               "pos": "v.",
-              "zh": "提高；改进"
+              "zh": "改进；提高"
             },
             {
               "w": "pronunciation",
@@ -6265,9 +6916,14 @@ window.JINAN_PAPERS.push({
               "zh": "最重要的是"
             },
             {
-              "w": "stay calm",
-              "pos": "phr.",
-              "zh": "保持冷静"
+              "w": "stay",
+              "pos": "v.",
+              "zh": "保持（某种状态）"
+            },
+            {
+              "w": "calm",
+              "pos": "adj.",
+              "zh": "冷静的；镇静的"
             },
             {
               "w": "confident",
@@ -6284,17 +6940,17 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I'm looking forward to seeing you shine there.",
-          "zh": "期待看到你在比赛中大放光彩。",
+          "zh": "我期待着看到你在赛场上大放光彩。",
           "words": [
             {
-              "w": "look forward to doing sth",
+              "w": "look forward to doing sth.",
               "pos": "phr.",
               "zh": "期待做某事"
             },
             {
               "w": "shine",
               "pos": "v.",
-              "zh": "发光；（表现）出色"
+              "zh": "发光；表现出色"
             }
           ]
         },
@@ -6305,7 +6961,7 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -6315,37 +6971,41 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "为了传承与弘扬中华优秀传统文化，学校将开展校园诗词大赛。假设你是李华，你的交换生朋友 David 对此活动很感兴趣。请你结合以下图示，用英语给他写一封电子邮件，邀请他参加这次活动并给他一些建议。\nTime: July 10th, 2026 | Place: the school hall | Suggestions: read poems, watch videos, stay calm and confident | Benefits: exercise your memory, learn Chinese culture...\n注意：词数 100 词左右，开头已给出，不计入总词数。\n\nDear David,\n    Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.",
-          "answer": "Dear David,\n\n    Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.\n\n    The competition will be held in the school hall on July 10th, 2026. Taking part in it brings many benefits. Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.\n\n    Here are some useful suggestions for your preparation. First, read classic Chinese poems aloud every day and understand the stories behind them. Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm. Most importantly, stay calm and confident on stage!\n\n    I'm looking forward to seeing you shine there.\n\nYours,\nLi Hua",
+          "answer": "Dear David,\n    Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.\n    The competition will be held in the school hall on July 10th, 2026. Taking part in it brings many benefits. Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.\n    Here are some useful suggestions for your preparation. First, read classic Chinese poems aloud every day and understand the stories behind them. Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm. Most importantly, stay calm and confident on stage!\n    I'm looking forward to seeing you shine there.\nYours,\nLi Hua",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《邀请 David 参加校园诗词大赛》满分攻略",
+        "title": "书面表达《邀请 David 参加校园诗词大赛》· 邀请 + 建议邮件写作讲义",
         "corePoints": [
-          "审题要点：文体是电子邮件（书信格式，称呼和开头一句已给出）；人称以第一、二人称为主（I / you）；时态以一般将来时（介绍比赛安排）和一般现在时（介绍好处、提建议）为主；四个要点缺一不可——时间 July 10th, 2026、地点 the school hall、建议（read poems / watch videos / stay calm and confident）、好处（exercise your memory / learn Chinese culture / ……可适当补充）。",
-          "结构：第一段（已给出）表明写信目的——邀请；第二段交代时间、地点并说明参赛的好处；第三段提出备赛建议（First / Second / Most importantly）；第四段表达期待；最后署名。",
-          "高分句型：The competition will be held in ... on ...（被动语态）；Not only can it ..., but it also ...（not only 置于句首，部分倒装）；offer a wonderful chance to ...；make new friends who share the same hobby（定语从句）；Here are some useful suggestions for ...；I'm looking forward to seeing you shine there。",
-          "范文亮点：用 First / Second / Most importantly 串起三条建议，层次清楚；在 learn Chinese culture 之后补充 make new friends，把图中的“……”写具体；每条建议都写出具体做法（read aloud every day、watch poetry TV shows to improve pronunciation and rhythm），而不是简单照抄提示词。",
-          "易错提醒：be interested in；invite sb to do sth；look forward to doing（to 是介词）；July 10th 前用介词 on，school hall 前用介词 in。"
+          "审题：给交换生朋友 David 写电子邮件，称呼和开头一句已给出（已发出邀请），不计入词数。两项任务：邀请他参加诗词大赛 + 给他一些建议。图示四块信息全部要写：Time（July 10th, 2026）、Place（the school hall）、Benefits（exercise your memory、learn Chinese culture、“…”可补充）、Suggestions（read poems、watch videos、stay calm and confident）。",
+          "结构：开头（给出，邀请）→ 第 2 段：时间地点（The competition will be held in the school hall on July 10th, 2026.）+ 好处（Taking part in it brings many benefits. Not only can it …, but it also …）→ 第 3 段：建议（Here are some useful suggestions … First … Second … Most importantly …）→ 结尾（I'm looking forward to seeing you shine there.）+ 落款 Yours, / Li Hua。",
+          "时态：比赛还没举行，用 will be held；好处用一般现在时和 can；建议用祈使句或 you can；结尾用 I'm looking forward to doing。",
+          "高分句型：will be held（被动语态）；Taking part in it brings …（动名词作主语）；Not only can it …, but it also …（not only 句首部分倒装）；friends who share the same hobby（定语从句）；to improve …（不定式表目的）。",
+          "建议要具体：不只照抄 read poems / watch videos，而是写出做法和目的——read classic Chinese poems aloud every day and understand the stories behind them；watch … online to improve your pronunciation and rhythm。"
         ],
         "vocabulary": [
           "poetry 诗歌（总称）",
           "poem 诗",
           "competition 比赛",
+          "invite sb. to do sth. 邀请某人做某事",
           "be held 被举行",
           "hall 礼堂",
           "take part in 参加",
           "benefit 好处",
           "exercise one's memory 锻炼记忆力",
-          "offer a chance 提供机会",
+          "offer a chance to do 提供做……的机会",
           "share the same hobby 有共同的爱好",
           "suggestion 建议",
           "classic 经典的",
+          "aloud 出声地",
           "pronunciation 发音",
+          "rhythm 节奏",
           "stay calm and confident 保持冷静和自信",
+          "on stage 在台上",
           "look forward to doing 期待做某事"
         ],
-        "tips": "范文正文（不含已给出的开头）约 105 词，符合“100 词左右”的要求；注意书信格式：称呼后用逗号，结尾 Yours, 另起一行署名 Li Hua；写完对照四个要点逐一检查，不要遗漏时间、地点、建议或好处。"
+        "tips": "图示类作文先把图中信息逐条列出，写完再逐条打勾：时间、地点、三条建议、两条好处（“…”可补一条）。介词别混：on July 10th, 2026，in the school hall。正文（不含给出的开头）以 90–110 词为宜；落款 Yours, 和 Li Hua 各占一行。"
       }
     }
   ]

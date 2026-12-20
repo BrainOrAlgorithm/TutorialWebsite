@@ -1016,6 +1016,13 @@ window.JINAN_PAPERS.push({
               "special adj. 专门的；特殊的",
               "term n. 学期"
             ]
+          },
+          "stemZh": "学生们把手机放在哪里？",
+          "optionsZh": {
+            "A": "在他们的书包里。",
+            "B": "在老师的桌子上。",
+            "C": "在专用储物柜里。",
+            "D": "在家里。"
           }
         },
         {
@@ -1051,6 +1058,13 @@ window.JINAN_PAPERS.push({
               "get ... back 取回",
               "during prep. 在……期间"
             ]
+          },
+          "stemZh": "中午学生们可以用多长时间手机？",
+          "optionsZh": {
+            "A": "二十分钟。",
+            "B": "三十分钟。",
+            "C": "四十分钟。",
+            "D": "五十分钟。"
           }
         },
         {
@@ -1086,6 +1100,13 @@ window.JINAN_PAPERS.push({
               "yellow adj. 黄色的",
               "blue adj. 蓝色的"
             ]
+          },
+          "stemZh": "储物柜是什么颜色的？",
+          "optionsZh": {
+            "A": "黄色和蓝色。",
+            "B": "白色和黄色。",
+            "C": "蓝色和黑色。",
+            "D": "绿色和白色。"
           }
         },
         {
@@ -1122,6 +1143,13 @@ window.JINAN_PAPERS.push({
               "helpful adj. 有帮助的",
               "unfair adj. 不公平的"
             ]
+          },
+          "stemZh": "李敏现在如何看待这条规定？",
+          "optionsZh": {
+            "A": "它很无聊。",
+            "B": "它很有帮助。",
+            "C": "它很严格。",
+            "D": "它不公平。"
           }
         },
         {
@@ -1157,6 +1185,13 @@ window.JINAN_PAPERS.push({
               "between classes 课间",
               "instead adv. 代替；反而"
             ]
+          },
+          "stemZh": "张涛以前在课间做什么？",
+          "optionsZh": {
+            "A": "他看书。",
+            "B": "他做运动。",
+            "C": "他用手机玩游戏。",
+            "D": "他和朋友聊天。"
           }
         }
       ],
@@ -1608,6 +1643,13 @@ window.JINAN_PAPERS.push({
               "storm n. 暴风雨",
               "news n. 新闻；消息"
             ]
+          },
+          "stemZh": "作者是从哪里了解到飓风是什么的？",
+          "optionsZh": {
+            "A": "从他的手机上。",
+            "B": "从报纸上。",
+            "C": "从他父亲那里。",
+            "D": "从电脑上。"
           }
         },
         {
@@ -1643,6 +1685,13 @@ window.JINAN_PAPERS.push({
               "visitor n. 游客；来访者",
               "stay v. 停留；待"
             ]
+          },
+          "stemZh": "作者是在哪里度过那一夜的？",
+          "optionsZh": {
+            "A": "在音乐厅里。",
+            "B": "在餐厅里。",
+            "C": "在他父亲的房间里。",
+            "D": "在那名工作人员的房间里。"
           }
         },
         {
@@ -1679,6 +1728,13 @@ window.JINAN_PAPERS.push({
               "so ... that ... 如此……以至于……",
               "hold v. 握住；抓住"
             ]
+          },
+          "stemZh": "第 3 段中画线词“startled”是什么意思？",
+          "optionsZh": {
+            "A": "高兴的。",
+            "B": "害怕的。",
+            "C": "无聊的。",
+            "D": "兴奋的。"
           }
         },
         {
@@ -1715,6 +1771,13 @@ window.JINAN_PAPERS.push({
               "worried adj. 担心的",
               "safe adj. 安全的"
             ]
+          },
+          "stemZh": "文中作者的心情是如何变化的？",
+          "optionsZh": {
+            "A": "兴奋→担心→害怕→高兴。",
+            "B": "担心→兴奋→高兴→害怕。",
+            "C": "害怕→兴奋→担心→高兴。",
+            "D": "高兴→兴奋→担心→害怕。"
           }
         },
         {
@@ -1750,6 +1813,13 @@ window.JINAN_PAPERS.push({
               "title n. 标题",
               "a piece of news 一条消息"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "一位友善的旅馆工作人员",
+            "B": "一则坏消息",
+            "C": "参观一家特别的旅馆",
+            "D": "经历一场飓风"
           }
         }
       ],
@@ -2125,6 +2195,13 @@ window.JINAN_PAPERS.push({
               "watch for 留意",
               "warm heart 温暖的心"
             ]
+          },
+          "stemZh": "根据第 2 段，“长颈鹿”是什么样的人？",
+          "optionsZh": {
+            "A": "脖子长的人。",
+            "B": "有很多钱的人。",
+            "C": "有一颗温暖的心的人。",
+            "D": "对长颈鹿非常感兴趣的人。"
           }
         },
         {
@@ -2160,6 +2237,13 @@ window.JINAN_PAPERS.push({
               "honor v. 表彰",
               "group n. 团体；组织"
             ]
+          },
+          "stemZh": "“长颈鹿计划”是做什么的？",
+          "optionsZh": {
+            "A": "帮助穷人。",
+            "B": "保护濒危的长颈鹿。",
+            "C": "表彰世界各地的“长颈鹿”。",
+            "D": "教人们喂长颈鹿。"
           }
         },
         {
@@ -2195,6 +2279,13 @@ window.JINAN_PAPERS.push({
               "support v. 支持；帮助",
               "keep warm 保暖；取暖"
             ]
+          },
+          "stemZh": "从第 3 段我们可以了解到关于 Claude 和 Louise 的什么信息？",
+          "optionsZh": {
+            "A": "他们太富有了，不用工作。",
+            "B": "他们在找住的地方。",
+            "C": "他们帮助了无家可归的人。",
+            "D": "他们买了一座非常大的房子。"
           }
         },
         {
@@ -2231,6 +2322,13 @@ window.JINAN_PAPERS.push({
               "set up 建立；创办",
               "youth n. 青年人（总称）"
             ]
+          },
+          "stemZh": "人们为什么称 Hankins 和 Pearson 为“长颈鹿”？",
+          "optionsZh": {
+            "A": "因为他们从事一些危险的工作。",
+            "B": "因为他们工作努力，并且攒了很多钱。",
+            "C": "因为他们为一些无家可归的人找到了住处。",
+            "D": "因为他们为年轻人创办了一个学习中心。"
           }
         },
         {
@@ -2267,7 +2365,8 @@ window.JINAN_PAPERS.push({
               "paragraph n. 段落",
               "example n. 例子"
             ]
-          }
+          },
+          "stemZh": "下列哪一项最能体现这篇短文的结构？"
         }
       ],
       "handout": {
@@ -2804,6 +2903,13 @@ window.JINAN_PAPERS.push({
               "study n. 研究",
               "organize v. 组织；安排"
             ]
+          },
+          "stemZh": "作者是如何组织这篇短文的？",
+          "optionsZh": {
+            "A": "通过讲述一个故事并解释一条规律。",
+            "B": "通过介绍一种工具并描述它的用途。",
+            "C": "通过描述一个场景并介绍一项研究。",
+            "D": "通过找出两个事物之间的相似之处。"
           }
         },
         {
@@ -2839,6 +2945,13 @@ window.JINAN_PAPERS.push({
               "energy n. 能量",
               "research n. 研究"
             ]
+          },
+          "stemZh": "根据 George 的研究，鱼为什么成群游动？",
+          "optionsZh": {
+            "A": "因为那是完美的时机。",
+            "B": "因为这样能减少能量消耗。",
+            "C": "因为成群游动很常见。",
+            "D": "因为这样它们很容易一起转弯和散开。"
           }
         },
         {
@@ -2875,6 +2988,13 @@ window.JINAN_PAPERS.push({
               "current n. 水流",
               "measure v. 测量"
             ]
+          },
+          "stemZh": "研究人员是如何控制鱼的游速的？",
+          "optionsZh": {
+            "A": "他们加大了水流。",
+            "B": "他们控制了氧气。",
+            "C": "他们控制了水流的速度。",
+            "D": "他们让水流慢了下来。"
           }
         },
         {
@@ -2911,6 +3031,13 @@ window.JINAN_PAPERS.push({
               "recover v. 恢复",
               "alone adv. 单独地"
             ]
+          },
+          "stemZh": "与成群游动的鱼相比，单独游动的鱼________。",
+          "optionsZh": {
+            "A": "可能消耗更少的氧气",
+            "B": "可能需要更少的时间来恢复",
+            "C": "可能更容易喘过气来",
+            "D": "可能消耗更多的氧气"
           }
         },
         {
@@ -2947,6 +3074,13 @@ window.JINAN_PAPERS.push({
               "poster n. 海报",
               "science n. 科学"
             ]
+          },
+          "stemZh": "这篇短文最有可能选自哪里？",
+          "optionsZh": {
+            "A": "旅游指南",
+            "B": "时尚杂志",
+            "C": "电影海报",
+            "D": "科学报纸"
           }
         }
       ],
@@ -2988,31 +3122,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "We should turn off the tap when we brush our teeth."
+          "text": "We should turn off the tap when we brush our teeth.",
+          "zh": "刷牙时我们应该关掉水龙头。"
         },
         {
           "key": "B",
-          "text": "It not only affects our health but also harms the earth."
+          "text": "It not only affects our health but also harms the earth.",
+          "zh": "它不仅影响我们的健康，还危害地球。"
         },
         {
           "key": "C",
-          "text": "We can start with small things around us."
+          "text": "We can start with small things around us.",
+          "zh": "我们可以从身边的小事做起。"
         },
         {
           "key": "D",
-          "text": "Many people are trying their best to protect the environment."
+          "text": "Many people are trying their best to protect the environment.",
+          "zh": "许多人正在尽最大努力保护环境。"
         },
         {
           "key": "E",
-          "text": "Using plastic products is good for our daily life."
+          "text": "Using plastic products is good for our daily life.",
+          "zh": "使用塑料制品对我们的日常生活有好处。"
         },
         {
           "key": "F",
-          "text": "Energy is very important for our daily life."
+          "text": "Energy is very important for our daily life.",
+          "zh": "能源对我们的日常生活非常重要。"
         },
         {
           "key": "G",
-          "text": "Reducing the use of plastic is a good start."
+          "text": "Reducing the use of plastic is a good start.",
+          "zh": "减少塑料的使用是一个良好的开端。"
         }
       ],
       "translation": [
@@ -3682,6 +3823,13 @@ window.JINAN_PAPERS.push({
               "club n. 俱乐部",
               "helpful adj. 有帮助的"
             ]
+          },
+          "stemZh": "第 46 空：Tom：是的，我加入了。______",
+          "optionsZh": {
+            "A": "它真的很有趣，也很有帮助。",
+            "B": "我一点也不喜欢英语。",
+            "C": "我是和我最好的朋友一起加入的。",
+            "D": "这个俱乐部非常拥挤。"
           }
         },
         {
@@ -3717,6 +3865,13 @@ window.JINAN_PAPERS.push({
               "together adv. 一起",
               "video n. 视频"
             ]
+          },
+          "stemZh": "第 47 空：Tom：我们每天下午练习说英语。______ 有时我们也看英语短视频。",
+          "optionsZh": {
+            "A": "我们从不说汉语。",
+            "B": "我们经常一起读英语书。",
+            "C": "我英语说得不好。",
+            "D": "加入这个俱乐部很难。"
           }
         },
         {
@@ -3752,6 +3907,13 @@ window.JINAN_PAPERS.push({
               "be open to 对……开放",
               "sign up 报名"
             ]
+          },
+          "stemZh": "第 48 空：Lucy：听起来很棒！______",
+          "optionsZh": {
+            "A": "我也能加入这个俱乐部吗？",
+            "B": "它要花多少钱？",
+            "C": "俱乐部的指导老师是谁？",
+            "D": "你是什么时候加入的？"
           }
         },
         {
@@ -3787,6 +3949,13 @@ window.JINAN_PAPERS.push({
               "perfect adj. 完美的；太好了",
               "Monday to Friday 周一到周五"
             ]
+          },
+          "stemZh": "第 49 空：Lucy：太好了！______",
+          "optionsZh": {
+            "A": "你们在哪里碰面？",
+            "B": "你们什么时候碰面？",
+            "C": "你们怎么去那里？",
+            "D": "那里有多少人？"
           }
         },
         {
@@ -3822,6 +3991,13 @@ window.JINAN_PAPERS.push({
               "have a good time 过得愉快",
               "I'm afraid ... 恐怕……"
             ]
+          },
+          "stemZh": "第 50 空：Lucy：太感谢你了！______",
+          "optionsZh": {
+            "A": "恐怕我去不了。",
+            "B": "我会准时去的。",
+            "C": "我明天没有时间。",
+            "D": "对我来说太晚了。"
           }
         }
       ],
@@ -4417,6 +4593,13 @@ window.JINAN_PAPERS.push({
               "experiment n. 实验",
               "leave a mark 留下印记"
             ]
+          },
+          "stemZh": "第 51 空：那是一段难忘的______，在我心中留下了深深的印记。",
+          "optionsZh": {
+            "A": "经历；经验",
+            "B": "实验",
+            "C": "事故；意外",
+            "D": "事件；活动"
           }
         },
         {
@@ -4452,6 +4635,13 @@ window.JINAN_PAPERS.push({
               "set off 出发",
               "reach v. 到达"
             ]
+          },
+          "stemZh": "第 52 空：一大早，我们在校门口______，然后乘大巴出发了。",
+          "optionsZh": {
+            "A": "得到；到达（get 的过去式）",
+            "B": "到达（reach 的过去式）",
+            "C": "去（go 的过去式）",
+            "D": "见面；集合（meet 的过去式）"
           }
         },
         {
@@ -4487,6 +4677,13 @@ window.JINAN_PAPERS.push({
               "float v. 飘浮",
               "bright adj. 明亮的"
             ]
+          },
+          "stemZh": "第 53 空：……天空湛蓝明亮，白云______飘浮。",
+          "optionsZh": {
+            "A": "轻轻地；温柔地",
+            "B": "快速地",
+            "C": "仔细地；小心地",
+            "D": "严肃地；严重地"
           }
         },
         {
@@ -4522,6 +4719,13 @@ window.JINAN_PAPERS.push({
               "chat v. 聊天",
               "than expected 比预想的"
             ]
+          },
+          "stemZh": "第 54 空：……让两个小时的车程显得比预想的______得多。",
+          "optionsZh": {
+            "A": "更长的（long 的比较级）",
+            "B": "更慢的（slow 的比较级）",
+            "C": "更短的（short 的比较级）",
+            "D": "更快的（fast 的比较级）"
           }
         },
         {
@@ -4557,6 +4761,13 @@ window.JINAN_PAPERS.push({
               "grand adj. 壮丽的",
               "foot n. （山）脚；底部"
             ]
+          },
+          "stemZh": "第 55 空：当我们终于到达长城脚下时，一幅壮观的景象进入了______。",
+          "optionsZh": {
+            "A": "头脑；心思（come into mind 浮现在脑海）",
+            "B": "视野；景象（come into sight 映入眼帘）",
+            "C": "使用（come into use 开始使用）",
+            "D": "效果；影响（come into effect 生效）"
           }
         },
         {
@@ -4592,6 +4803,13 @@ window.JINAN_PAPERS.push({
               "beauty n. 美",
               "grandeur n. 壮丽"
             ]
+          },
+          "stemZh": "第 56 空：站在那里，我被它的美丽与壮丽深深地______。",
+          "optionsZh": {
+            "A": "失望的",
+            "B": "被打动的；印象深刻的",
+            "C": "感到厌烦的",
+            "D": "困惑的"
           }
         },
         {
@@ -4627,6 +4845,13 @@ window.JINAN_PAPERS.push({
               "dragon n. 龙",
               "through prep. 穿过"
             ]
+          },
+          "stemZh": "第 57 空：它看起来就像一条巨龙，在青山之间______穿行。",
+          "optionsZh": {
+            "A": "行走（walk 的 -ing 形式）",
+            "B": "坐（sit 的 -ing 形式）",
+            "C": "蜿蜒；盘绕（wind 的 -ing 形式）",
+            "D": "躺（lie 的 -ing 形式）"
           }
         },
         {
@@ -4663,6 +4888,13 @@ window.JINAN_PAPERS.push({
               "give away 赠送",
               "give out 分发；耗尽"
             ]
+          },
+          "stemZh": "第 58 空：……我的双腿变得沉重，我想______。",
+          "optionsZh": {
+            "A": "放弃",
+            "B": "屈服；让步",
+            "C": "赠送；泄露",
+            "D": "分发；耗尽"
           }
         },
         {
@@ -4698,6 +4930,13 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓励",
               "support n. 支持"
             ]
+          },
+          "stemZh": "第 59 空：就在这时，______同桌走在我身旁，用支持的话语鼓励我。",
+          "optionsZh": {
+            "A": "我的",
+            "B": "他的",
+            "C": "她的",
+            "D": "我们的"
           }
         },
         {
@@ -4733,6 +4972,13 @@ window.JINAN_PAPERS.push({
               "view n. 景色",
               "simply adv. 简直"
             ]
+          },
+          "stemZh": "第 60 空：当我们登上顶端时，眼前的景色简直______。",
+          "optionsZh": {
+            "A": "糟糕的；可怕的",
+            "B": "平常的；通常的",
+            "C": "令人惊叹的",
+            "D": "普通的；常见的"
           }
         },
         {
@@ -4769,6 +5015,13 @@ window.JINAN_PAPERS.push({
               "custom n. 风俗",
               "tradition n. 传统"
             ]
+          },
+          "stemZh": "第 61 空：老师给我们讲了长城悠久的______——……",
+          "optionsZh": {
+            "A": "文化",
+            "B": "历史",
+            "C": "习俗；风俗",
+            "D": "传统"
           }
         },
         {
@@ -4804,6 +5057,13 @@ window.JINAN_PAPERS.push({
               "foreign adj. 外国的",
               "enemy n. 敌人"
             ]
+          },
+          "stemZh": "第 62 空：……它建于两千多年前，用来保卫国家______外来的敌人。",
+          "optionsZh": {
+            "A": "在……旁边",
+            "B": "反对；抵御；防备",
+            "C": "为了；对于",
+            "D": "和；用"
           }
         },
         {
@@ -4839,6 +5099,13 @@ window.JINAN_PAPERS.push({
               "snack n. 零食",
               "each other 互相"
             ]
+          },
+          "stemZh": "第 63 空：旅途中，我们______零食，还互相讲有趣的故事。",
+          "optionsZh": {
+            "A": "藏（hide 的过去式）",
+            "B": "卖（sell 的过去式）",
+            "C": "分享（share 的过去式）",
+            "D": "保存；保持（keep 的过去式）"
           }
         },
         {
@@ -4874,6 +5141,13 @@ window.JINAN_PAPERS.push({
               "be filled with 充满",
               "joy n. 喜悦"
             ]
+          },
+          "stemZh": "第 64 空：______下山后我们都很累，我们的心里充满了喜悦。",
+          "optionsZh": {
+            "A": "但是",
+            "B": "虽然；尽管",
+            "C": "然而",
+            "D": "因为"
           }
         },
         {
@@ -4909,6 +5183,13 @@ window.JINAN_PAPERS.push({
               "perseverance n. 坚持不懈",
               "lead ... to success 带来成功"
             ]
+          },
+          "stemZh": "第 65 空：这次旅行不仅让我______了长城的雄伟之美，还让我明白了……",
+          "optionsZh": {
+            "A": "观看",
+            "B": "错过；想念",
+            "C": "忘记",
+            "D": "欣赏；享受"
           }
         }
       ],
@@ -5675,13 +5956,361 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右",
       "visualId": "eng9b_zq26_mindmap",
       "passage": "近年来，青少年身心健康问题备受关注。为鼓励大家克服困难，健康成长，学校英语社团发起了“积极面对，做阳光少年”的主题论坛活动。请你根据自身实际，结合思维导图，描述一到两种你遇到的问题，分享自己的应对方法。用英语写一篇文章，参与论坛讨论。\n内容包括：\n1. 遇到的问题；\n2. 解决方案；\n3. 经验建议。\n注意：\n1. 词数 100 词左右，题目已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实人名、校名等相关信息。\n参考词汇：positive 积极的\n\nStay Positive and Be a Sunny Teenager",
-      "modelEssay": "Stay Positive and Be a Sunny Teenager\n\n    As teenagers, it is completely normal to face challenges while growing up. Last term, I suffered from heavy academic pressure and spent too much time on my phone at night, which made me feel tired and stressed.\n\n    To deal with these problems, I took practical action. First, I made a clear daily study plan and broke big goals into small, manageable tasks. Whenever I felt nervous, I went jogging for twenty minutes to relax my mind. Second, I handed my phone to my parents before doing homework so that I could stay focused and get enough sleep.\n\n    From this experience, I have learned that problems are stepping stones to growth. If we communicate openly with our family and keep a positive attitude, we can overcome difficulties and grow into happy, sunny teenagers.",
+      "modelEssay": "Stay Positive and Be a Sunny Teenager\n    Everyone faces problems while growing up. I used to depend too much on my phone. I often played games late at night, so I felt sleepy in class and my grades dropped.\n    My parents helped me make a plan. I gave them my phone before doing homework and only played games on weekends. Instead, I spent more time reading and running. Soon I got enough sleep, and my grades went up.\n    I have learned that every problem can be solved if we face it bravely. When you are in trouble, talk to your parents or teachers. Stay positive, and you will be a sunny teenager!",
+      "writingGuide": {
+        "task": {
+          "genre": "论坛发言 · 话题作文（记叙 + 议论）：用自己的真实经历“问题 → 办法 → 收获”参与“积极面对，做阳光少年”的讨论",
+          "audience": "学校英语社团主题论坛的同学——同龄人。所以经历要真实可信，最后的建议要直接说给同学听",
+          "person": "以第一人称（I / my）讲自己的经历；提建议时直接对同学说话，用 you 和祈使句",
+          "tense": "讲过去遇到的问题和解决办法用一般过去时（used to depend, played, felt, dropped, helped, gave, spent, got, went up）；收获用现在完成时（I have learned that …）；道理和建议用一般现在时、祈使句（can be solved / talk to … / Stay positive …）",
+          "wordLimit": "100 词左右，“左右”按 90–110 词把握。标题已给出，不计入总词数：本文正文 105 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Stay Positive and Be a Sunny Teenager"
+          ],
+          "points": [
+            {
+              "point": "要点 1：遇到的问题（思维导图中的“网络电子设备依赖”）及其影响",
+              "quote": [
+                "Everyone faces problems while growing up.",
+                "I used to depend too much on my phone.",
+                "I often played games late at night, so I felt sleepy in class and my grades dropped."
+              ]
+            },
+            {
+              "point": "要点 2：解决方案（具体做法 + 效果）",
+              "quote": [
+                "My parents helped me make a plan.",
+                "I gave them my phone before doing homework and only played games on weekends.",
+                "Instead, I spent more time reading and running.",
+                "Soon I got enough sleep, and my grades went up."
+              ]
+            },
+            {
+              "point": "要点 3（经验）：从这次经历中得到的认识",
+              "quote": "I have learned that every problem can be solved if we face it bravely."
+            },
+            {
+              "point": "要点 3（建议）：给同龄人的建议，并用参考词汇点题",
+              "quote": [
+                "When you are in trouble, talk to your parents or teachers.",
+                "Stay positive, and you will be a sunny teenager!"
+              ]
+            }
+          ],
+          "notes": [
+            "标题已给出，原样抄在第一行（每个实词首字母大写），不计入词数。",
+            "思维导图给了四类问题：academic pressure（学业压力）、peer relationships（同伴关系）、family communication（家庭沟通）、internet dependency（网络电子设备依赖）。题目要求“一到两种”，100 词只写一种并写透最稳；本文选“依赖手机”，并让父母参与解决，顺带体现了“家庭沟通”。",
+            "问题要写出“影响”（上课犯困、成绩下降），解决方案才有针对性；方案要具体可操作（写作业前交出手机、只在周末玩），还要写出效果（睡眠充足、成绩回升）。",
+            "要点 3“经验建议”有两层：自己的收获（I have learned that …）+ 给同学的建议（talk to … / Stay positive …），两层都要写。",
+            "参考词汇 positive 要用上，最好用在结尾点题：Stay positive, and you will be a sunny teenager!",
+            "文章用于论坛讨论，语气要积极向上；不得出现真实人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段 · 遇到的问题（3 句，约 30 词）",
+            "content": "总起（每个人成长中都会遇到问题）→ 我的问题（太依赖手机）→ 具体表现和影响（深夜玩游戏 → 上课犯困、成绩下降）。",
+            "purpose": "完成要点 1；写出影响，下文的办法才有针对性。"
+          },
+          {
+            "part": "第 2 段 · 解决方案（4 句，约 40 词）",
+            "content": "父母帮我订计划 → 具体做法（写作业前交手机、只在周末玩）→ 用读书和跑步代替游戏 → 效果（睡够了、成绩回升）。",
+            "purpose": "完成要点 2；“做法 + 效果”让方案真实可信。"
+          },
+          {
+            "part": "第 3 段 · 经验与建议（3 句，约 35 词）",
+            "content": "收获（勇敢面对，问题都能解决）→ 建议（向父母、老师倾诉）→ 号召（保持积极，做阳光少年）。",
+            "purpose": "完成要点 3，并用参考词汇 positive 回扣标题，首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "抄好标题，用一句总起引出话题",
+            "detail": "标题 Stay Positive and Be a Sunny Teenager 已给出，原样写在第一行（不计入词数）。正文第一句先说一个普遍现象：Everyone faces problems while growing up.——face 作动词“面对、面临”；Everyone 是单数，所以用 faces；while growing up 是 while we are growing up 的省略。这一句把“青少年成长中的问题”这个大话题自然地引向下面“我自己的问题”。",
+            "write": "Everyone faces problems while growing up.",
+            "why": "有了总起句，开头不突兀；论坛发言先说“大家都会遇到”，同学们更容易产生共鸣。"
+          },
+          {
+            "title": "写清问题：是什么 + 有什么影响",
+            "detail": "从思维导图中选 internet dependency（网络电子设备依赖），换成具体、真实的说法：I used to depend too much on my phone.——used to do 表示“过去常常（现在已经不这样了）”，暗示问题后来解决了；depend on 依赖，too much 太多。再写具体表现和后果：I often played games late at night, so I felt sleepy in class and my grades dropped.——so 连接因果，felt sleepy 和 grades dropped 两个后果说明问题的严重性。",
+            "write": [
+              "I used to depend too much on my phone.",
+              "I often played games late at night, so I felt sleepy in class and my grades dropped."
+            ],
+            "why": "问题具体、有后果，要点 1 写得清清楚楚；used to 为下文“已经改变”埋下伏笔。"
+          },
+          {
+            "title": "写解决方案：谁来帮我、具体怎么做",
+            "detail": "第二段先说怎样开始解决：My parents helped me make a plan.——help sb. do sth.；把父母写进来，既真实，又呼应思维导图里的“家庭沟通”。接着写计划的具体内容：I gave them my phone before doing homework and only played games on weekends.——give sb. sth. 双宾语；before 是介词，后接动名词 doing；only … on weekends 说明不是完全不玩，而是有节制地玩，显得真实可行。",
+            "write": [
+              "My parents helped me make a plan.",
+              "I gave them my phone before doing homework and only played games on weekends."
+            ],
+            "why": "方案具体到“什么时候交手机、什么时候能玩”，可操作，比 I stopped playing games. 这样的空话可信得多。"
+          },
+          {
+            "title": "写替代做法和效果，让方案有始有终",
+            "detail": "少玩手机以后，时间用来做什么？Instead, I spent more time reading and running.——Instead 承接上句（不玩游戏，而是……）；spend time doing sth. 花时间做某事。再写效果：Soon I got enough sleep, and my grades went up.——和第一段的 felt sleepy、grades dropped 一一对应（犯困 → 睡够了，成绩下降 → 成绩回升），前后呼应。",
+            "write": [
+              "Instead, I spent more time reading and running.",
+              "Soon I got enough sleep, and my grades went up."
+            ],
+            "why": "有替代做法、有效果，解决方案完整；前后对应让文章结构紧凑。"
+          },
+          {
+            "title": "写经验：用宾语从句总结收获",
+            "detail": "要点 3 的第一层是“经验”：I have learned that every problem can be solved if we face it bravely.——现在完成时 have learned 表示“（经过这件事）已经明白了”；that 引导宾语从句；can be solved 是含情态动词的被动语态（问题是“被解决”的）；if 条件从句说明前提“勇敢面对”。这一句把个人经历上升为大家都适用的道理。",
+            "write": "I have learned that every problem can be solved if we face it bravely.",
+            "why": "从“我的故事”升华到“大家的道理”，感悟自然；宾语从句 + 被动语态 + 条件从句，语言层次高而不生硬。"
+          },
+          {
+            "title": "写建议并点题：直接对同学说话",
+            "detail": "第二层是“建议”：When you are in trouble, talk to your parents or teachers.——when 时间状语从句 + 祈使句，be in trouble 意为“遇到麻烦”；“向父母老师倾诉”正好和自己的经历（父母帮我订计划）对应。最后用参考词汇 positive 收尾：Stay positive, and you will be a sunny teenager!——“祈使句 + and + 一般将来时”表示“只要……就会……”，sunny teenager 回扣标题。",
+            "write": [
+              "When you are in trouble, talk to your parents or teachers.",
+              "Stay positive, and you will be a sunny teenager!"
+            ],
+            "why": "建议来自亲身经历，有说服力；结尾用上参考词汇并呼应标题，首尾圆满。"
+          },
+          {
+            "title": "交卷前全文自查",
+            "detail": "逐项检查：① 三个要点——问题（依赖手机 + 影响）、解决方案（订计划 + 具体做法 + 效果）、经验和建议是否都有对应句子；② 时态——经历部分一般过去时（played, felt, dropped, gave, spent, got, went up），收获用现在完成时，建议用祈使句；③ 词数——正文 105 词（标题不计），在 90–110 词之间；④ 拼写——sleepy、grades、weekends、bravely、positive、teenager；⑤ 没有出现真实人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，最后一步把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇运用准确，有一定的丰富性；上下文连贯；完全达到写作目的。下面逐条对照，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点都能指出对应句子：问题（依赖手机，以及“上课犯困、成绩下降”的影响）；解决方案（父母帮忙订计划、写作业前交手机、只在周末玩、用读书和跑步代替，并写出效果）；经验（I have learned that …）和建议（talk to your parents or teachers / Stay positive …）。题目要求“一到两种问题”，本文写一种并写透，没有泛泛而谈。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构丰富而自然：used to do、so 引出结果、help sb. do、give sb. sth.、before doing、spend time doing、宾语从句 + 含情态动词的被动语态（every problem can be solved）+ if 条件从句、when 时间状语从句、“祈使句 + and + 将来时”。词块地道：depend on、late at night、feel sleepy、grades drop / go up、make a plan、be in trouble、stay positive。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三个要点：问题 → 方案 → 经验与建议。前后呼应紧密：第一段 felt sleepy / grades dropped ↔ 第二段 got enough sleep / grades went up；第二段“父母帮我订计划”↔ 第三段 talk to your parents；结尾 sunny teenager ↔ 标题。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "符合论坛发言的特点：第一人称讲亲身经历，真实可信；最后直接对同学说话；语气积极向上，切合“积极面对，做阳光少年”的主题。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "标题照抄、不计入，正文 105 词，符合“100 词左右”；参考词汇 positive 用在结尾点题；没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I used to depending on my phone too much.",
+            "right": "I used to depend too much on my phone.",
+            "why": "used to do sth.（过去常常做）后接动词原形；be used to doing 是“习惯于做”，意思不同。"
+          },
+          {
+            "wrong": "I often played games in late night, so that I felt sleepy in class.",
+            "right": "I often played games late at night, so I felt sleepy in class.",
+            "why": "“深夜”是 late at night；表示结果用 so，so that 表示目的（为了……）。"
+          },
+          {
+            "wrong": "My parents helped me making a plan.",
+            "right": "My parents helped me make a plan.",
+            "why": "help sb. (to) do sth.，help 后面接动词原形或不定式。"
+          },
+          {
+            "wrong": "Instead, I spent more time to read and run.",
+            "right": "Instead, I spent more time reading and running.",
+            "why": "spend time (in) doing sth.，spend 后面不接不定式。"
+          },
+          {
+            "wrong": "Every problem can solve if we face it bravely.",
+            "right": "Every problem can be solved if we face it bravely.",
+            "why": "问题是“被解决”的，要用被动语态 can be solved。"
+          },
+          {
+            "wrong": "写完问题和办法，最后只说一句 Now I am happy.",
+            "right": "I have learned that … + When you are in trouble, … Stay positive, …",
+            "why": "要点 3“经验建议”要写出自己的收获和给同学的建议，只说心情等于漏写要点。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "positive",
+            "pos": "adj.",
+            "zh": "积极的；乐观的",
+            "note": "stay positive 保持积极；反义词 negative",
+            "inEssay": "Stay positive",
+            "inEssayZh": "保持积极的心态"
+          },
+          {
+            "w": "face",
+            "pos": "v.",
+            "zh": "面对；面临",
+            "note": "face problems / difficulties",
+            "inEssay": "Everyone faces problems while growing up.",
+            "inEssayZh": "每个人在成长过程中都会遇到问题。"
+          },
+          {
+            "w": "grow up",
+            "pos": "phr.",
+            "zh": "成长；长大",
+            "inEssay": "while growing up",
+            "inEssayZh": "在成长的过程中"
+          },
+          {
+            "w": "used to do sth.",
+            "pos": "phr.",
+            "zh": "过去常常做某事（现在不了）",
+            "note": "区别 be used to doing 习惯于做某事",
+            "inEssay": "I used to depend too much on my phone.",
+            "inEssayZh": "我过去太依赖手机了。"
+          },
+          {
+            "w": "depend on",
+            "pos": "phr.",
+            "zh": "依赖；依靠",
+            "note": "dependency n. 依赖",
+            "inEssay": "depend too much on my phone",
+            "inEssayZh": "太依赖手机"
+          },
+          {
+            "w": "late at night",
+            "pos": "phr.",
+            "zh": "深夜",
+            "inEssay": "played games late at night",
+            "inEssayZh": "玩游戏玩到深夜"
+          },
+          {
+            "w": "sleepy",
+            "pos": "adj.",
+            "zh": "困倦的；想睡的",
+            "inEssay": "I felt sleepy in class",
+            "inEssayZh": "我上课时总犯困"
+          },
+          {
+            "w": "grade",
+            "pos": "n.",
+            "zh": "成绩；分数",
+            "note": "grades drop / go up 成绩下降 / 提高",
+            "inEssay": "my grades dropped",
+            "inEssayZh": "我的成绩下降了"
+          },
+          {
+            "w": "make a plan",
+            "pos": "phr.",
+            "zh": "制订计划",
+            "inEssay": "My parents helped me make a plan.",
+            "inEssayZh": "父母帮我制订了一个计划。"
+          },
+          {
+            "w": "on weekends",
+            "pos": "phr.",
+            "zh": "在周末",
+            "inEssay": "only played games on weekends",
+            "inEssayZh": "只在周末玩游戏"
+          },
+          {
+            "w": "instead",
+            "pos": "adv.",
+            "zh": "代替；反而",
+            "note": "instead of doing sth. 代替做某事",
+            "inEssay": "Instead, I spent more time reading and running.",
+            "inEssayZh": "取而代之的是，我花更多的时间去读书和跑步。"
+          },
+          {
+            "w": "spend time doing sth.",
+            "pos": "phr.",
+            "zh": "花时间做某事",
+            "inEssay": "spent more time reading and running",
+            "inEssayZh": "花更多的时间去读书和跑步"
+          },
+          {
+            "w": "go up",
+            "pos": "phr.",
+            "zh": "上升；提高",
+            "note": "go—went—gone",
+            "inEssay": "my grades went up",
+            "inEssayZh": "我的成绩提高了"
+          },
+          {
+            "w": "solve",
+            "pos": "v.",
+            "zh": "解决",
+            "note": "solve a problem；被动 be solved",
+            "inEssay": "every problem can be solved",
+            "inEssayZh": "每个问题都能得到解决"
+          },
+          {
+            "w": "bravely",
+            "pos": "adv.",
+            "zh": "勇敢地",
+            "note": "brave adj. 勇敢的",
+            "inEssay": "if we face it bravely",
+            "inEssayZh": "只要我们勇敢面对"
+          },
+          {
+            "w": "be in trouble",
+            "pos": "phr.",
+            "zh": "处于困境；遇到麻烦",
+            "inEssay": "When you are in trouble",
+            "inEssayZh": "当你遇到麻烦时"
+          },
+          {
+            "w": "sunny teenager",
+            "pos": "phr.",
+            "zh": "阳光少年",
+            "inEssay": "you will be a sunny teenager",
+            "inEssayZh": "你就会成为一名阳光少年"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I used to depend too much on my phone.",
+            "zh": "我过去太依赖手机了。",
+            "pattern": "I used to do …",
+            "note": "写“过去的问题 / 习惯”，暗示现在已经改变，最适合“问题—解决”类作文开头。迁移：I used to be afraid of speaking in public."
+          },
+          {
+            "en": "I often played games late at night, so I felt sleepy in class and my grades dropped.",
+            "zh": "我常常玩游戏玩到深夜，所以上课时总犯困，成绩也下降了。",
+            "pattern": "原因, so + 结果 1 and 结果 2.",
+            "note": "把问题的后果写具体。迁移：I didn't get along with my classmates, so I felt lonely and didn't want to talk."
+          },
+          {
+            "en": "I have learned that every problem can be solved if we face it bravely.",
+            "zh": "我明白了：只要我们勇敢面对，每个问题都能得到解决。",
+            "pattern": "I have learned that + 句子（can be done + if 条件句）",
+            "note": "感悟句万能模板。迁移：I have learned that nothing is impossible if we keep trying."
+          },
+          {
+            "en": "When you are in trouble, talk to your parents or teachers.",
+            "zh": "遇到麻烦时，去和父母或老师谈一谈吧。",
+            "pattern": "When you …, do …（时间状语从句 + 祈使句）",
+            "note": "提建议时先说情境再说做法，建议更有针对性。迁移：When you feel stressed, go out and take a walk."
+          },
+          {
+            "en": "Stay positive, and you will be a sunny teenager!",
+            "zh": "保持积极的心态，你就会成为一名阳光少年！",
+            "pattern": "祈使句 + and + 主语 + will …（只要……就会……）",
+            "note": "结尾号召句，顺势回扣标题。迁移：Work hard, and you will make great progress."
+          }
+        ],
+        "officialNote": "原卷参考范文正文 132 词（标题不计），超出“100 词左右”的要求（按 90–110 词把握）。本范文只写思维导图中的一种问题（网络电子设备依赖），按“问题 → 解决方案 → 经验与建议”三段展开，正文 105 词。",
+        "wordCount": "正文 105 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "heading": true,
           "en": "Stay Positive and Be a Sunny Teenager",
-          "zh": "保持积极，做阳光少年",
+          "zh": "保持积极心态，做阳光少年",
           "words": [
             {
               "w": "positive",
@@ -5691,7 +6320,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "sunny",
               "pos": "adj.",
-              "zh": "开朗的；阳光的"
+              "zh": "阳光的；开朗的"
             },
             {
               "w": "teenager",
@@ -5702,28 +6331,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "As teenagers, it is completely normal to face challenges while growing up.",
-          "zh": "作为青少年，在成长过程中遇到挑战是再正常不过的事。",
+          "en": "Everyone faces problems while growing up.",
+          "zh": "每个人在成长过程中都会遇到问题。",
           "words": [
-            {
-              "w": "completely",
-              "pos": "adv.",
-              "zh": "完全地"
-            },
-            {
-              "w": "normal",
-              "pos": "adj.",
-              "zh": "正常的"
-            },
             {
               "w": "face",
               "pos": "v.",
               "zh": "面对；面临"
-            },
-            {
-              "w": "challenge",
-              "pos": "n.",
-              "zh": "挑战"
             },
             {
               "w": "grow up",
@@ -5734,190 +6348,154 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Last term, I suffered from heavy academic pressure and spent too much time on my phone at night, which made me feel tired and stressed.",
-          "zh": "上学期，我承受着沉重的学业压力，晚上又在手机上花了太多时间，这让我感到既疲惫又焦虑。",
+          "en": "I used to depend too much on my phone.",
+          "zh": "我过去太依赖手机了。",
           "words": [
             {
-              "w": "suffer from",
+              "w": "used to do sth.",
               "pos": "phr.",
-              "zh": "遭受；受……之苦"
+              "zh": "过去常常做某事（现在不了）"
             },
             {
-              "w": "academic",
+              "w": "depend on",
+              "pos": "phr.",
+              "zh": "依赖；依靠"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I often played games late at night, so I felt sleepy in class and my grades dropped.",
+          "zh": "我常常玩游戏玩到深夜，所以上课时总犯困，成绩也下降了。",
+          "words": [
+            {
+              "w": "late at night",
+              "pos": "phr.",
+              "zh": "深夜"
+            },
+            {
+              "w": "sleepy",
               "pos": "adj.",
-              "zh": "学业的；学术的"
+              "zh": "困倦的；想睡的"
             },
             {
-              "w": "pressure",
+              "w": "grade",
               "pos": "n.",
-              "zh": "压力"
+              "zh": "成绩；分数"
             },
             {
-              "w": "spend time on sth",
-              "pos": "phr.",
-              "zh": "在某事上花时间"
-            },
-            {
-              "w": "stressed",
-              "pos": "adj.",
-              "zh": "焦虑的；有压力的"
+              "w": "drop",
+              "pos": "v.",
+              "zh": "下降；落下"
             }
           ]
         },
         {
           "para": 3,
-          "en": "To deal with these problems, I took practical action.",
-          "zh": "为了解决这些问题，我采取了切实可行的行动。",
+          "en": "My parents helped me make a plan.",
+          "zh": "父母帮我制订了一个计划。",
           "words": [
             {
-              "w": "deal with",
+              "w": "make a plan",
               "pos": "phr.",
-              "zh": "处理；应对"
-            },
-            {
-              "w": "practical",
-              "pos": "adj.",
-              "zh": "切实可行的；实际的"
-            },
-            {
-              "w": "take action",
-              "pos": "phr.",
-              "zh": "采取行动"
+              "zh": "制订计划"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, I made a clear daily study plan and broke big goals into small, manageable tasks.",
-          "zh": "首先，我制订了清晰的每日学习计划，把大目标分解成一个个容易完成的小任务。",
+          "en": "I gave them my phone before doing homework and only played games on weekends.",
+          "zh": "写作业之前我把手机交给他们，而且只在周末玩游戏。",
           "words": [
             {
-              "w": "daily",
-              "pos": "adj.",
-              "zh": "每天的；日常的"
-            },
-            {
-              "w": "break ... into ...",
-              "pos": "phr.",
-              "zh": "把……分解成……"
-            },
-            {
-              "w": "goal",
+              "w": "homework",
               "pos": "n.",
-              "zh": "目标"
+              "zh": "家庭作业"
             },
             {
-              "w": "manageable",
-              "pos": "adj.",
-              "zh": "易于处理的；可完成的"
+              "w": "on weekends",
+              "pos": "phr.",
+              "zh": "在周末"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Whenever I felt nervous, I went jogging for twenty minutes to relax my mind.",
-          "zh": "每当感到紧张时，我就去慢跑二十分钟来放松心情。",
+          "en": "Instead, I spent more time reading and running.",
+          "zh": "取而代之的是，我花更多的时间去读书和跑步。",
           "words": [
             {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当；无论何时"
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "代替；反而"
             },
             {
-              "w": "nervous",
-              "pos": "adj.",
-              "zh": "紧张的"
-            },
-            {
-              "w": "go jogging",
+              "w": "spend time doing sth.",
               "pos": "phr.",
-              "zh": "去慢跑"
-            },
-            {
-              "w": "relax",
-              "pos": "v.",
-              "zh": "使放松"
+              "zh": "花时间做某事"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Second, I handed my phone to my parents before doing homework so that I could stay focused and get enough sleep.",
-          "zh": "其次，写作业前我把手机交给父母，这样我就能保持专注，并且保证充足的睡眠。",
+          "en": "Soon I got enough sleep, and my grades went up.",
+          "zh": "很快，我的睡眠充足了，成绩也提高了。",
           "words": [
-            {
-              "w": "hand",
-              "pos": "v.",
-              "zh": "交给；递"
-            },
-            {
-              "w": "so that",
-              "pos": "conj.",
-              "zh": "以便；为了"
-            },
-            {
-              "w": "stay focused",
-              "pos": "phr.",
-              "zh": "保持专注"
-            },
             {
               "w": "enough",
               "pos": "adj.",
-              "zh": "足够的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "From this experience, I have learned that problems are stepping stones to growth.",
-          "zh": "从这段经历中我明白了：问题是成长的垫脚石。",
-          "words": [
-            {
-              "w": "experience",
-              "pos": "n.",
-              "zh": "经历"
+              "zh": "足够的；充足的"
             },
             {
-              "w": "stepping stone",
-              "pos": "n.",
-              "zh": "垫脚石；（通往成功的）阶梯"
-            },
-            {
-              "w": "growth",
-              "pos": "n.",
-              "zh": "成长"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "If we communicate openly with our family and keep a positive attitude, we can overcome difficulties and grow into happy, sunny teenagers.",
-          "zh": "如果我们与家人坦诚沟通，并保持积极的心态，就能克服困难，成长为快乐、阳光的青少年。",
-          "words": [
-            {
-              "w": "communicate",
-              "pos": "v.",
-              "zh": "沟通；交流"
-            },
-            {
-              "w": "openly",
-              "pos": "adv.",
-              "zh": "坦率地；公开地"
-            },
-            {
-              "w": "attitude",
-              "pos": "n.",
-              "zh": "态度；心态"
-            },
-            {
-              "w": "overcome",
-              "pos": "v.",
-              "zh": "克服"
-            },
-            {
-              "w": "grow into",
+              "w": "go up",
               "pos": "phr.",
-              "zh": "成长为"
+              "zh": "上升；提高"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I have learned that every problem can be solved if we face it bravely.",
+          "zh": "我明白了：只要我们勇敢面对，每个问题都能得到解决。",
+          "words": [
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            },
+            {
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When you are in trouble, talk to your parents or teachers.",
+          "zh": "遇到麻烦时，去和父母或老师谈一谈吧。",
+          "words": [
+            {
+              "w": "be in trouble",
+              "pos": "phr.",
+              "zh": "处于困境；遇到麻烦"
+            },
+            {
+              "w": "talk to sb.",
+              "pos": "phr.",
+              "zh": "和某人交谈"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Stay positive, and you will be a sunny teenager!",
+          "zh": "保持积极的心态，你就会成为一名阳光少年！",
+          "words": [
+            {
+              "w": "stay",
+              "pos": "v.",
+              "zh": "保持（某种状态）"
             }
           ]
         }
@@ -5926,36 +6504,37 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "近年来，青少年身心健康问题备受关注。为鼓励大家克服困难，健康成长，学校英语社团发起了“积极面对，做阳光少年”的主题论坛活动。请你根据自身实际，结合思维导图，描述一到两种你遇到的问题，分享自己的应对方法。用英语写一篇文章，参与论坛讨论。\n内容包括：\n1. 遇到的问题；\n2. 解决方案；\n3. 经验建议。\n注意：\n1. 词数 100 词左右，题目已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实人名、校名等相关信息。\n参考词汇：positive 积极的\n\nStay Positive and Be a Sunny Teenager",
-          "answer": "Stay Positive and Be a Sunny Teenager\n\n    As teenagers, it is completely normal to face challenges while growing up. Last term, I suffered from heavy academic pressure and spent too much time on my phone at night, which made me feel tired and stressed.\n\n    To deal with these problems, I took practical action. First, I made a clear daily study plan and broke big goals into small, manageable tasks. Whenever I felt nervous, I went jogging for twenty minutes to relax my mind. Second, I handed my phone to my parents before doing homework so that I could stay focused and get enough sleep.\n\n    From this experience, I have learned that problems are stepping stones to growth. If we communicate openly with our family and keep a positive attitude, we can overcome difficulties and grow into happy, sunny teenagers.",
+          "answer": "Stay Positive and Be a Sunny Teenager\n    Everyone faces problems while growing up. I used to depend too much on my phone. I often played games late at night, so I felt sleepy in class and my grades dropped.\n    My parents helped me make a plan. I gave them my phone before doing homework and only played games on weekends. Instead, I spent more time reading and running. Soon I got enough sleep, and my grades went up.\n    I have learned that every problem can be solved if we face it bravely. When you are in trouble, talk to your parents or teachers. Stay positive, and you will be a sunny teenager!",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《Stay Positive and Be a Sunny Teenager》满分攻略",
+        "title": "书面表达《Stay Positive and Be a Sunny Teenager》· 满分写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 遇到的问题（结合思维导图 Teenage Problems：academic pressure 学业压力、peer relationships 同伴关系、family communication 家庭沟通、internet dependency 网络电子设备依赖，写一到两种）；② 解决方案（具体、可操作）；③ 经验建议（从经历中得到的感悟和给同龄人的建议）。",
-          "三段式结构：第一段点题并说明问题（As teenagers, it is normal to face challenges ... Last term, I suffered from ...）→ 第二段写解决办法（To deal with these problems, ... First, ... Second, ...）→ 第三段写收获与建议（From this experience, I have learned that ... If we ..., we can ...）。",
-          "人称与时态：用第一人称讲述亲身经历，遇到的问题和采取的做法用一般过去时，感悟用现在完成时 I have learned that ...，建议用一般现在时或情态动词 can / should。",
-          "亮点句型：suffer from heavy academic pressure / which made me feel tired and stressed（非限制性定语从句）/ break big goals into small, manageable tasks / Whenever I felt nervous, ... / so that I could stay focused / problems are stepping stones to growth。",
-          "文体与要求：文章用于论坛讨论，语气积极向上；词数 100 左右，标题已给出，不计入词数；文中不得出现真实的人名、校名。"
+          "审题三要点，缺一不可：① 遇到的问题（结合思维导图 Teenage Problems：academic pressure 学业压力、peer relationships 同伴关系、family communication 家庭沟通、internet dependency 网络电子设备依赖，写一到两种）；② 解决方案（具体、可操作，并写出效果）；③ 经验建议（自己的收获 + 给同学的建议）。",
+          "三段式结构：第 1 段写问题和影响（Everyone faces problems while growing up. I used to depend too much on my phone. … so I felt sleepy in class and my grades dropped.）→ 第 2 段写办法和效果（My parents helped me make a plan. … Soon I got enough sleep, and my grades went up.）→ 第 3 段写经验和建议（I have learned that … When you are in trouble, … Stay positive, and …!）。",
+          "人称与时态：第一人称讲亲身经历；问题和办法用一般过去时，收获用现在完成时 I have learned that …，建议用祈使句。",
+          "前后呼应是亮点：犯困 → 睡够了，成绩下降 → 成绩回升；父母帮我订计划 → 建议同学 talk to your parents；结尾 sunny teenager 回扣标题。",
+          "高分句型：I used to do …；…, so … and …；I have learned that every problem can be solved if …；When you …, do …；Stay positive, and you will …!"
         ],
         "vocabulary": [
-          "teenager 青少年",
-          "challenge 挑战",
-          "academic pressure 学业压力",
-          "suffer from 遭受",
-          "stressed 焦虑的",
-          "deal with 处理；应对",
-          "take action 采取行动",
-          "manageable 易处理的",
-          "relax 放松",
-          "stay focused 保持专注",
-          "communicate 沟通",
           "positive 积极的",
-          "attitude 态度",
-          "overcome 克服"
+          "face problems 面对问题",
+          "grow up 成长",
+          "used to do 过去常常做",
+          "depend on 依赖",
+          "late at night 深夜",
+          "sleepy 困倦的",
+          "grade 成绩",
+          "make a plan 制订计划",
+          "instead 代替；反而",
+          "spend time doing 花时间做某事",
+          "go up 上升；提高",
+          "solve 解决",
+          "bravely 勇敢地",
+          "be in trouble 遇到麻烦"
         ],
-        "tips": "范文约 130 词，用于学习结构和句型；考场上应控制在 100 词左右，可以只写一种问题，把解决办法写具体。也可以选择同伴关系、家庭沟通等其他问题，套用“问题—办法—收获”的结构，例如 I had a quarrel with my best friend ... / I seldom talked with my parents ...。"
+        "tips": "100 词只写一种问题并写透最稳：问题写出影响，办法写具体并写出效果，经验和建议各一两句。标题已给出、不计入词数，正文以 90–110 词为宜（本范文 105 词）；不出现真实的人名、校名。"
       }
     }
   ]

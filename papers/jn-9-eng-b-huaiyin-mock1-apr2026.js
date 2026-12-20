@@ -1074,6 +1074,13 @@ window.JINAN_PAPERS.push({
               "product n. 产品",
               "information n. 信息"
             ]
+          },
+          "stemZh": "“产品信息”中提到了多少个方面？",
+          "optionsZh": {
+            "A": "三个。",
+            "B": "六个。",
+            "C": "七个。",
+            "D": "九个。"
           }
         },
         {
@@ -1110,6 +1117,13 @@ window.JINAN_PAPERS.push({
               "food-grade 食品级的",
               "harmful adj. 有害的"
             ]
+          },
+          "stemZh": "这款水杯是用什么材料制成的？",
+          "optionsZh": {
+            "A": "塑料。",
+            "B": "玻璃。",
+            "C": "金属。",
+            "D": "纸。"
           }
         },
         {
@@ -1146,6 +1160,13 @@ window.JINAN_PAPERS.push({
               "soft adj. 柔软的",
               "hard adj. 硬的"
             ]
+          },
+          "stemZh": "从“清洗方法”中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "温水适合用来清洗。",
+            "B": "用硬毛刷清洗它。",
+            "C": "它不能用手洗。",
+            "D": "用热水清洗它。"
           }
         },
         {
@@ -1181,6 +1202,13 @@ window.JINAN_PAPERS.push({
               "do harm to 对……有害",
               "replace v. 替换；更换"
             ]
+          },
+          "stemZh": "为什么应该每 6 个月更换一次水杯？",
+          "optionsZh": {
+            "A": "为了避免火灾。",
+            "B": "为了省钱。",
+            "C": "为了保持它干净。",
+            "D": "为了身体健康。"
           }
         },
         {
@@ -1216,6 +1244,13 @@ window.JINAN_PAPERS.push({
               "be perfect for 非常适合",
               "children n. 孩子们（child 的复数）"
             ]
+          },
+          "stemZh": "这篇文字可能是写给谁看的？",
+          "optionsZh": {
+            "A": "青少年。",
+            "B": "家长。",
+            "C": "科学家。",
+            "D": "学生。"
           }
         }
       ],
@@ -1646,6 +1681,13 @@ window.JINAN_PAPERS.push({
               "project n. 项目；任务",
               "newspaper n. 报纸"
             ]
+          },
+          "stemZh": "Bartlett 老师想让全班同学做什么？",
+          "optionsZh": {
+            "A": "创建一个项目。",
+            "B": "学习团队合作。",
+            "C": "制作一份报纸。",
+            "D": "写下朋友的名字。"
           }
         },
         {
@@ -1681,6 +1723,13 @@ window.JINAN_PAPERS.push({
               "turn cold 变冷（心凉了）",
               "unexpected adj. 出乎意料的"
             ]
+          },
+          "stemZh": "听到分组名单时，Karina 有什么感受？",
+          "optionsZh": {
+            "A": "震惊但开心。",
+            "B": "惊讶又难过。",
+            "C": "紧张但兴奋。",
+            "D": "生气又失望。"
           }
         },
         {
@@ -1717,6 +1766,13 @@ window.JINAN_PAPERS.push({
               "in a new way 以新的方式",
               "growth n. 成长"
             ]
+          },
+          "stemZh": "关于 Bartlett 老师，我们可以从文中推断出什么？",
+          "optionsZh": {
+            "A": "她关心每个学生的成长。",
+            "B": "她不在乎 Karina 的感受。",
+            "C": "她经常更换学生的小组成员。",
+            "D": "她只关注这项任务的结果。"
           }
         },
         {
@@ -1753,6 +1809,13 @@ window.JINAN_PAPERS.push({
               "stranger n. 陌生人",
               "in a new light 以新的眼光"
             ]
+          },
+          "stemZh": "我们可以从这篇文章中学到什么？",
+          "optionsZh": {
+            "A": "熟能生巧。",
+            "B": "朋友易失难得。",
+            "C": "人多好办事。",
+            "D": "不要以貌取人。"
           }
         },
         {
@@ -1788,6 +1851,13 @@ window.JINAN_PAPERS.push({
               "review n. 评论",
               "research paper 研究论文"
             ]
+          },
+          "stemZh": "这篇文章可能选自哪里？",
+          "optionsZh": {
+            "A": "一本旅游指南。",
+            "B": "一篇影评。",
+            "C": "一本故事书。",
+            "D": "一篇研究论文。"
           }
         }
       ],
@@ -2332,6 +2402,13 @@ window.JINAN_PAPERS.push({
               "take part in 参加",
               "live adj. 现场的"
             ]
+          },
+          "stemZh": "K7041 次列车上的乘客有什么新体验？",
+          "optionsZh": {
+            "A": "去更远的北方旅行。",
+            "B": "用手机娱乐。",
+            "C": "穿传统服饰。",
+            "D": "参与现场表演。"
           }
         },
         {
@@ -2367,6 +2444,13 @@ window.JINAN_PAPERS.push({
               "promote v. 促进；推广",
               "hold one's attention 吸引某人的注意"
             ]
+          },
+          "stemZh": "第 2 段中画线词“platform”是什么意思？",
+          "optionsZh": {
+            "A": "一块供人站立的板子。",
+            "B": "一种用来实现某种目的的工具。",
+            "C": "火车停靠的地方。",
+            "D": "一个交流的机会。"
           }
         },
         {
@@ -2402,6 +2486,13 @@ window.JINAN_PAPERS.push({
               "solution n. 解决办法",
               "QR code 二维码"
             ]
+          },
+          "stemZh": "第 5 段讲了什么？",
+          "optionsZh": {
+            "A": "原因和结果。",
+            "B": "未来和梦想。",
+            "C": "问题和解决办法。",
+            "D": "优势和影响。"
           }
         },
         {
@@ -2437,6 +2528,13 @@ window.JINAN_PAPERS.push({
               "online adj. 在线的",
               "keep ... alive 使……保持活力"
             ]
+          },
+          "stemZh": "关于非遗列车的未来，我们可以从文中推断出什么？",
+          "optionsZh": {
+            "A": "它们将成为推广非遗的唯一途径。",
+            "B": "它们将取代传统的博物馆。",
+            "C": "它们将因为空间狭小而被停运。",
+            "D": "它们将利用科技来解决问题。"
           }
         },
         {
@@ -2472,6 +2570,13 @@ window.JINAN_PAPERS.push({
               "heritage n. 遗产",
               "in service 在运行中；在使用中"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "火车助力传播中国文化遗产",
+            "B": "中国在非遗列车上为地方艺术家提供帮助",
+            "C": "中国各地投入运行的非遗列车越来越多",
+            "D": "火车乘客分享中国各地不同的地方文化"
           }
         }
       ],
@@ -2960,6 +3065,13 @@ window.JINAN_PAPERS.push({
               "migrate v. 迁徙",
               "background n. 背景"
             ]
+          },
+          "stemZh": "作者是如何引出话题的？",
+          "optionsZh": {
+            "A": "通过讲故事。",
+            "B": "通过作比较。",
+            "C": "通过提出问题。",
+            "D": "通过介绍背景。"
           }
         },
         {
@@ -2996,6 +3108,13 @@ window.JINAN_PAPERS.push({
               "migration n. 迁徙",
               "connectivity n. 连通性"
             ]
+          },
+          "stemZh": "MiCO 是什么？",
+          "optionsZh": {
+            "A": "一幅迁徙路线图。",
+            "B": "一份关于气候变化的报告。",
+            "C": "一幅海洋动物栖息地分布图。",
+            "D": "一份关于寻找海洋动物的数据。"
           }
         },
         {
@@ -3032,6 +3151,13 @@ window.JINAN_PAPERS.push({
               "turtle n. 海龟",
               "lay eggs 产卵"
             ]
+          },
+          "stemZh": "作者为什么举绿海龟的例子？",
+          "optionsZh": {
+            "A": "为了分享保护海洋动物的方法。",
+            "B": "为了解释海洋动物迁徙的原因。",
+            "C": "为了说明跨国合作的重要性。",
+            "D": "为了证明捕捞迁徙动物的危害。"
           }
         },
         {
@@ -3068,6 +3194,13 @@ window.JINAN_PAPERS.push({
               "the Arctic Ocean 北冰洋",
               "law n. 法律"
             ]
+          },
+          "stemZh": "下列哪一项可能是 MiCO 收集的数据？",
+          "optionsZh": {
+            "A": "已经制定了 10 多部关于保护海洋动物的法律。",
+            "B": "地球上生活的大象主要有 3 种。",
+            "C": "灰鲸从北冰洋游到墨西哥，行程约 16000 千米。",
+            "D": "有 1 万多名游客参观南非的鲸鲨栖息地。"
           }
         },
         {
@@ -3104,6 +3237,13 @@ window.JINAN_PAPERS.push({
               "system n. 系统",
               "one-third 三分之一"
             ]
+          },
+          "stemZh": "从最后一句话中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "MiCO 系统已经做得很完美了。",
+            "B": "MiCO 还有多得多的工作要做。",
+            "C": "海洋连通性太难研究了。",
+            "D": "科学家需要建立更多像 MiCO 这样的系统。"
           }
         }
       ],
@@ -3144,31 +3284,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Many people still focus only on studying or working."
+          "text": "Many people still focus only on studying or working.",
+          "zh": "许多人仍然只专注于学习或工作。"
         },
         {
           "key": "B",
-          "text": "It is always better to exercise with a friend than alone."
+          "text": "It is always better to exercise with a friend than alone.",
+          "zh": "和朋友一起锻炼总是比独自锻炼更好。"
         },
         {
           "key": "C",
-          "text": "What matters most is how long you can keep exercising."
+          "text": "What matters most is how long you can keep exercising.",
+          "zh": "最重要的是你能坚持锻炼多长时间。"
         },
         {
           "key": "D",
-          "text": "However, people are not always able to stay active all year round."
+          "text": "However, people are not always able to stay active all year round.",
+          "zh": "然而，人们并不总是能一年到头都保持活跃。"
         },
         {
           "key": "E",
-          "text": "Doing more physical activities clearly helps improve our happiness."
+          "text": "Doing more physical activities clearly helps improve our happiness.",
+          "zh": "多参加体育活动显然有助于提升我们的幸福感。"
         },
         {
           "key": "F",
-          "text": "So when it comes to getting the most out of exercise, what you choose really matters."
+          "text": "So when it comes to getting the most out of exercise, what you choose really matters.",
+          "zh": "所以，说到要让锻炼发挥最大的效果，你选择什么真的很重要。"
         },
         {
           "key": "G",
-          "text": "It's not simply that I enjoy these activities but also that they really help clear my mind."
+          "text": "It's not simply that I enjoy these activities but also that they really help clear my mind.",
+          "zh": "这不仅仅是因为我喜欢这些活动，更是因为它们确实能帮我理清思绪。"
         }
       ],
       "translation": [
@@ -4069,6 +4216,13 @@ window.JINAN_PAPERS.push({
               "How was ...? ……怎么样？",
               "wonderful adj. 精彩的；极好的"
             ]
+          },
+          "stemZh": "补全第 46 处对话：\nAlice：我听说你去参加了一次研学旅行。______\n李雷：棒极了。",
+          "optionsZh": {
+            "A": "怎么样？",
+            "B": "它有多远？",
+            "C": "你做了些什么？",
+            "D": "你什么时候去的？"
           }
         },
         {
@@ -4105,6 +4259,13 @@ window.JINAN_PAPERS.push({
               "mirror n. 镜子",
               "symbol n. 象征"
             ]
+          },
+          "stemZh": "补全第 47 处对话：\nAlice：你去哪儿了？\n李雷：______那里有一面大约 1000 年前的古镜，至今依然闪闪发亮。",
+          "optionsZh": {
+            "A": "我看了京剧。",
+            "B": "我沿着河边骑了自行车。",
+            "C": "我看望了我的祖父母。",
+            "D": "我去了历史博物馆。"
           }
         },
         {
@@ -4140,6 +4301,13 @@ window.JINAN_PAPERS.push({
               "can't stand 无法忍受",
               "It doesn't matter. 没关系。"
             ]
+          },
+          "stemZh": "补全第 48 处对话：\n李雷：……它是当时文化的象征，展现了古人有多么聪明。\nAlice：______还有别的吗？",
+          "optionsZh": {
+            "A": "太糟糕了。",
+            "B": "太神奇了。",
+            "C": "我受不了它。",
+            "D": "没关系。"
           }
         },
         {
@@ -4175,6 +4343,13 @@ window.JINAN_PAPERS.push({
               "share v. 分享",
               "in groups 分组地"
             ]
+          },
+          "stemZh": "补全第 49 处对话：\nAlice：哦，我明白了。______\n李雷：是的，我和老师、同学们一起去的，我们还分组分享了各自学到的东西。",
+          "optionsZh": {
+            "A": "你玩得开心吗？",
+            "B": "你和谁一起去的？",
+            "C": "你是和别人一起去的吗？",
+            "D": "你学到了什么？"
           }
         },
         {
@@ -4210,6 +4385,13 @@ window.JINAN_PAPERS.push({
               "You are welcome. 不客气。",
               "I can't agree more. 我完全同意。"
             ]
+          },
+          "stemZh": "补全第 50 处对话：\nAlice：听起来很有意思！我希望有空的时候也能去那里看看。______\n李雷：不客气。",
+          "optionsZh": {
+            "A": "我们算了吧。",
+            "B": "我不这么认为。",
+            "C": "我完全同意。",
+            "D": "谢谢你的分享。"
           }
         }
       ],
@@ -4758,6 +4940,13 @@ window.JINAN_PAPERS.push({
               "ahead of 在……前面",
               "non-stop adv. 不停地"
             ]
+          },
+          "stemZh": "第 51 空：走在我前面的年轻______彼此之间说个不停。",
+          "optionsZh": {
+            "A": "女士",
+            "B": "男人",
+            "C": "夫妇；一对",
+            "D": "群；组"
           }
         },
         {
@@ -4793,6 +4982,13 @@ window.JINAN_PAPERS.push({
               "all the time 一直；始终",
               "silent adj. 沉默的"
             ]
+          },
+          "stemZh": "第 52 空：一直是妻子在说话，______丈夫始终保持沉默。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是；而",
+            "C": "因为（表补充说明）",
+            "D": "因为"
           }
         },
         {
@@ -4828,6 +5024,13 @@ window.JINAN_PAPERS.push({
               "noise n. 噪音",
               "move on 继续往前走"
             ]
+          },
+          "stemZh": "第 53 空：他们的吵闹声让我感到______，于是我往前走开了。",
+          "optionsZh": {
+            "A": "高兴的；满意的",
+            "B": "感动的",
+            "C": "心烦的；苦恼的",
+            "D": "惊讶的"
           }
         },
         {
@@ -4863,6 +5066,13 @@ window.JINAN_PAPERS.push({
               "enjoy v. 欣赏；享受",
               "several adj. 几个"
             ]
+          },
+          "stemZh": "第 54 空：在______画作的时候，我又碰到了他们好几次。",
+          "optionsZh": {
+            "A": "画（draw 的 -ing 形式）",
+            "B": "阅读（read 的 -ing 形式）",
+            "C": "购买（buy 的 -ing 形式）",
+            "D": "欣赏；享受（enjoy 的 -ing 形式）"
           }
         },
         {
@@ -4898,6 +5108,13 @@ window.JINAN_PAPERS.push({
               "move away 走开",
               "hear sb doing sth 听见某人正在做某事"
             ]
+          },
+          "stemZh": "第 55 空：每次听到她在跟丈夫说话，我都______走开。",
+          "optionsZh": {
+            "A": "迅速地；快地",
+            "B": "慢慢地",
+            "C": "高兴地",
+            "D": "小心地；仔细地"
           }
         },
         {
@@ -4933,6 +5150,13 @@ window.JINAN_PAPERS.push({
               "pocket n. 口袋",
               "something white 某个白色的东西（形容词后置）"
             ]
+          },
+          "stemZh": "第 56 空：在离开之前，那个男人______他的口袋里掏出了一样白色的东西。",
+          "optionsZh": {
+            "A": "到；向",
+            "B": "进入；到……里面",
+            "C": "出去；在外",
+            "D": "从"
           }
         },
         {
@@ -4968,6 +5192,13 @@ window.JINAN_PAPERS.push({
               "blind adj. 失明的",
               "at such a young age 在这么年轻的时候"
             ]
+          },
+          "stemZh": "第 57 空：“如果我们在这么年轻的时候就失明了，我们大多数人都会______。”",
+          "optionsZh": {
+            "A": "摔倒；倒下",
+            "B": "放弃",
+            "C": "减肥；减轻体重",
+            "D": "赠送；捐赠"
           }
         },
         {
@@ -5003,6 +5234,13 @@ window.JINAN_PAPERS.push({
               "as before 像以前一样",
               "change v. 改变"
             ]
+          },
+          "stemZh": "第 58 空：可他许下承诺：自己的生活不会______。",
+          "optionsZh": {
+            "A": "改变",
+            "B": "开始",
+            "C": "结束",
+            "D": "发生"
           }
         },
         {
@@ -5038,6 +5276,13 @@ window.JINAN_PAPERS.push({
               "art show 画展",
               "come in 进来"
             ]
+          },
+          "stemZh": "第 59 空：所以，他和妻子还像以前一样，______有新的画展就会来看。",
+          "optionsZh": {
+            "A": "无论什么",
+            "B": "无论如何；然而",
+            "C": "无论何时；每当",
+            "D": "无论谁"
           }
         },
         {
@@ -5073,6 +5318,13 @@ window.JINAN_PAPERS.push({
               "polite adj. 有礼貌的",
               "a lot 很多"
             ]
+          },
+          "stemZh": "第 60 空：“看不见？你______。他看到的东西多着呢。”",
+          "optionsZh": {
+            "A": "正确的；对的",
+            "B": "错误的；错的",
+            "C": "善良的；友好的",
+            "D": "礼貌的"
           }
         },
         {
@@ -5108,6 +5360,13 @@ window.JINAN_PAPERS.push({
               "in one's head 在脑海里",
               "so (that) 以便；这样"
             ]
+          },
+          "stemZh": "第 61 空：“他的妻子______这些画作，这样他就能在脑海里看到它们。”",
+          "optionsZh": {
+            "A": "描述；描绘（describe 的三单形式）",
+            "B": "画；绘制（draw 的三单形式）",
+            "C": "收集（collect 的三单形式）",
+            "D": "卖；出售（sell 的三单形式）"
           }
         },
         {
@@ -5143,6 +5402,13 @@ window.JINAN_PAPERS.push({
               "courage n. 勇气",
               "sight n. 视力"
             ]
+          },
+          "stemZh": "第 62 空：……我看到了一位年轻妻子向一个失去视力的人描述画作的______……",
+          "optionsZh": {
+            "A": "成功",
+            "B": "愤怒",
+            "C": "耐心",
+            "D": "担忧；担心"
           }
         },
         {
@@ -5178,6 +5444,13 @@ window.JINAN_PAPERS.push({
               "true love 真爱",
               "teach sb sth 教某人某事"
             ]
+          },
+          "stemZh": "第 63 空：他们让我懂得了真爱真正______什么。",
+          "optionsZh": {
+            "A": "意味着；意思是（mean 的三单形式）",
+            "B": "拿；花费（时间）（take 的三单形式）",
+            "C": "花费（spend 的三单形式）",
+            "D": "花费（金钱）（cost 的三单形式）"
           }
         },
         {
@@ -5213,6 +5486,13 @@ window.JINAN_PAPERS.push({
               "each other 互相",
               "no matter what 无论什么"
             ]
+          },
+          "stemZh": "第 64 空：真爱关乎耐心、理解，以及无论发生什么都______彼此。",
+          "optionsZh": {
+            "A": "离开（leave 的 -ing 形式）",
+            "B": "支持（support 的 -ing 形式）",
+            "C": "拒绝（refuse 的 -ing 形式）",
+            "D": "怀疑（doubt 的 -ing 形式）"
           }
         },
         {
@@ -5249,6 +5529,13 @@ window.JINAN_PAPERS.push({
               "gain v. 获得",
               "quiet adj. 安静的"
             ]
+          },
+          "stemZh": "第 65 空：那天我原本期待着对这些艺术作品进行一次______的观赏——然而我收获的东西要深刻得多。",
+          "optionsZh": {
+            "A": "清楚的；清晰的",
+            "B": "美好的；令人愉快的",
+            "C": "近距离的；仔细的",
+            "D": "安静的；宁静的"
           }
         }
       ],
@@ -6054,118 +6341,427 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "每个人都是独一无二的。悦纳自己，才能在成长中变得更加自信、更加优秀。请以“I Love Myself”为题，从性格、爱好、生活习惯等方面，结合实例，写一篇短文向校刊英语专栏投稿，谈谈你眼中的自己。\n内容包括：\n1. 认知自我；\n2. 阐明缘由；\n3. 规划未来。\n注意：1. 词数 100 左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "I Love Myself\n\nEveryone is unique in this world, and I have learned to truly love who I am. I am an outgoing and optimistic ninth-grader who enjoys reading and playing basketball.\n\nI love myself mainly for my positive habits and never-give-up spirit. For example, I stick to running for twenty minutes every morning, which keeps me full of energy for study. Last term, I failed a math exam and felt really down. Instead of losing heart, I carefully analyzed my mistakes, asked my teacher for advice, and finally made great progress. This experience showed me that I am brave enough to face challenges.\n\nIn the future, I plan to read more classic books and develop better time-management skills. By accepting both my strengths and weaknesses, I believe I will grow into a more confident and better person.",
+      "modelEssay": "I Love Myself\n    Everyone is unique, and so am I. I am an outgoing and helpful student. I love reading and playing basketball, and I have a good habit of running every morning.\n    I love myself because I can help others and keep improving myself. Last term, a classmate of mine fell behind in math, so I helped him after school every day. Seeing his grades improve, I felt really proud. Besides, running keeps me energetic, so I can study better.\n    In the future, I will keep my good habits and work hard for my dream high school. I believe I will grow into a better person.",
+      "writingGuide": {
+        "task": {
+          "genre": "记叙 + 说明类短文 · 校刊英语专栏投稿（谈谈你眼中的自己）：本质是“我是什么样的人 + 我为什么爱自己（有实例）+ 我要成为什么样的人”",
+          "audience": "校刊英语专栏的读者——同学和老师；要写出一个真实、具体、积极的“我”，而不是一串空洞的形容词",
+          "person": "第一人称 I / my / myself 贯穿全文，写的是“我眼中的自己”",
+          "tense": "认知自我、阐明缘由用一般现在时（am, love, have, keeps）；实例是已经发生的事，用一般过去时（fell, helped, felt）；规划未来用一般将来时（will keep, will work, will grow）",
+          "wordLimit": "词数 100 左右，题目 I Love Myself 已给出，不计入词数；“左右”按 90–110 词把握",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "I Love Myself"
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 认知自我：独一无二的我",
+              "quote": "Everyone is unique, and so am I."
+            },
+            {
+              "point": "要点 1 · 认知自我：性格（外向、乐于助人）",
+              "quote": "I am an outgoing and helpful student."
+            },
+            {
+              "point": "要点 1 · 认知自我：爱好（读书、打篮球）和生活习惯（每天晨跑）",
+              "quote": "I love reading and playing basketball, and I have a good habit of running every morning."
+            },
+            {
+              "point": "要点 2 · 阐明缘由：能帮助别人、能不断提升自己",
+              "quote": "I love myself because I can help others and keep improving myself."
+            },
+            {
+              "point": "要点 2 · 实例①：上学期每天放学后帮同学补数学，看到他进步很自豪",
+              "quote": [
+                "Last term, a classmate of mine fell behind in math, so I helped him after school every day.",
+                "Seeing his grades improve, I felt really proud."
+              ]
+            },
+            {
+              "point": "要点 2 · 实例②：晨跑让我精力充沛、学得更好",
+              "quote": "Besides, running keeps me energetic, so I can study better."
+            },
+            {
+              "point": "要点 3 · 规划未来：保持好习惯，为理想的高中努力，成长为更好的人",
+              "quote": [
+                "In the future, I will keep my good habits and work hard for my dream high school.",
+                "I believe I will grow into a better person."
+              ]
+            }
+          ],
+          "notes": [
+            "题目点明“从性格、爱好、生活习惯等方面”认知自我——三个方面最好都写到，本文第 1 段正好各写一处：outgoing and helpful / reading and basketball / running every morning。",
+            "“结合实例”是硬要求：阐明缘由时要有一件具体的事（时间、人物、经过、感受），只堆形容词进不了第一档。",
+            "第 1 段写到的性格和习惯，第 2 段要用实例来证明（helpful → 帮同学；running → 精力充沛），前后呼应，文章才连贯。",
+            "时态要随内容变：现在的我用一般现在时，实例用一般过去时，未来规划用一般将来时。",
+            "标题照抄 I Love Myself；实例中的同学不要写真实姓名，用 a classmate of mine 即可。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "I Love Myself，照抄，不计入词数。",
+            "purpose": "格式完整。"
+          },
+          {
+            "part": "第 1 段 · 认知自我（3 句，约 30 词）",
+            "content": "独一无二（so am I）→ 性格 → 爱好 + 习惯。",
+            "purpose": "完成要点 1，按题目提示的“性格、爱好、生活习惯”依次写，为下文的实例埋下伏笔。"
+          },
+          {
+            "part": "第 2 段 · 阐明缘由（4 句，约 48 词）",
+            "content": "总起句（因为我能帮助别人、能不断提升自己）→ 实例①帮同学 + 感受 → 实例②晨跑带来的好处。",
+            "purpose": "完成要点 2；总起句的两个理由，分别由后面的两个实例来证明。"
+          },
+          {
+            "part": "第 3 段 · 规划未来（2 句，约 26 词）",
+            "content": "具体打算（保持好习惯、为理想的高中努力）→ 信心（成长为更好的人）。",
+            "purpose": "完成要点 3；九年级学生的规划落在“考上理想的高中”，真实具体。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开头一句：用 so am I 点题",
+            "detail": "题目一开始就说“每个人都是独一无二的”，开头直接用这个意思：Everyone is unique（每个人都独一无二），再接 and so am I（我也一样）。so + be / 助动词 + 主语 表示“……也是如此”，前一句谓语是 is，这里对应 I 用 am。短短 7 个词，既点题又有句式亮点。",
+            "write": "Everyone is unique, and so am I.",
+            "why": "开头简洁有力，和题目“悦纳自己”的主旨一致；so am I 是课本重点句型，用得准确。"
+          },
+          {
+            "title": "认知自我：按“性格 → 爱好 → 习惯”依次介绍",
+            "detail": "题目提示从性格、爱好、生活习惯等方面写。性格一句：I am an outgoing and helpful student.（外向、乐于助人；an 是因为 outgoing 以元音开头）。爱好和习惯合成一句：I love reading and playing basketball（love doing），and I have a good habit of running every morning（have a good habit of doing，of 后接动名词）。这里写到的 helpful 和 running，下一段都会用实例来证明。",
+            "write": [
+              "I am an outgoing and helpful student.",
+              "I love reading and playing basketball, and I have a good habit of running every morning."
+            ],
+            "why": "三个方面都写到，信息具体；而且为下文的实例埋好了伏笔，结构更紧凑。"
+          },
+          {
+            "title": "阐明缘由：先用一句话给出两个理由",
+            "detail": "第二段开头直接回答“为什么爱自己”：I love myself because I can help others and keep improving myself.——两个理由：能帮助别人（对应上一段的 helpful）、能不断提升自己（对应上一段的好习惯）。keep doing 表示“不断地做”，improve myself 是“提升自己”。总起句先说理由，后面的实例就有了方向。",
+            "write": "I love myself because I can help others and keep improving myself.",
+            "why": "缘由明确，并且和第 1 段的性格、习惯一一对应，文章前后连贯。"
+          },
+          {
+            "title": "实例①：帮同学补数学——时间、经过、感受写全",
+            "detail": "题目要求“结合实例”。第一个实例证明 help others：Last term（时间）, a classmate of mine（双重所有格，“我的一位同学”，不用真实姓名）fell behind in math（数学落后了；fall 的过去式 fell）, so I helped him after school every day（每天放学后帮他）。紧接着写结果和感受：Seeing his grades improve, I felt really proud.——现在分词 Seeing 作状语，逻辑主语就是 I；see sb./sth. do 表示看到动作的全过程。实例是过去的事，全部用一般过去时。",
+            "write": [
+              "Last term, a classmate of mine fell behind in math, so I helped him after school every day.",
+              "Seeing his grades improve, I felt really proud."
+            ],
+            "why": "实例有时间、人物、经过、结果和感受，真实可信；分词作状语让语言更有层次。"
+          },
+          {
+            "title": "实例②：晨跑带来的进步",
+            "detail": "第二个理由是“不断提升自己”，用第 1 段的晨跑习惯来证明：Besides（此外）, running keeps me energetic（keep + 宾语 + 形容词，让我精力充沛）, so I can study better（所以学得更好）。running 作主语是动名词，谓语 keeps 加 -s。这里又回到一般现在时，因为说的是一直存在的好处。",
+            "write": "Besides, running keeps me energetic, so I can study better.",
+            "why": "第二个理由也有支撑，而且呼应开头的习惯，段落内部和段落之间都连贯。"
+          },
+          {
+            "title": "规划未来：具体打算 + 信心",
+            "detail": "第三个要点是“规划未来”，用一般将来时。打算要具体，不要只写 I will be better.：I will keep my good habits（保持好习惯）and work hard for my dream high school（为理想的高中努力，九年级学生最真实的目标；will 后面两个动词原形并列）。最后一句表达信心：I believe I will grow into a better person.（grow into 成长为），回扣题目“变得更加优秀”。",
+            "write": [
+              "In the future, I will keep my good habits and work hard for my dream high school.",
+              "I believe I will grow into a better person."
+            ],
+            "why": "规划具体可信，结尾积极向上，与标题 I Love Myself 首尾呼应。"
+          },
+          {
+            "title": "全文自查：要点、实例、时态、字数",
+            "detail": "交卷前逐项检查：① 认知自我写了性格、爱好、习惯三个方面；② 阐明缘由有总起句，有两个实例支撑；③ 规划未来有具体打算；④ 时态：现在的我用一般现在时，上学期的事用一般过去时（fell, helped, felt），未来用 will；⑤ 正文 104 词（标题不计），在 90–110 词之间；⑥ 没有真实人名、校名；⑦ 拼写：unique、outgoing、energetic、believe。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 格式对 + 字数够，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确、丰富；行文连贯；完全达到写作目的。本文三个要点各成一段，阐明缘由时有具体实例，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 认知自我：性格（outgoing and helpful）、爱好（reading and playing basketball）、习惯（running every morning）三方面都写到。要点 2 阐明缘由：总起句给出两个理由，实例①上学期帮同学补数学、看到他进步很自豪，实例②晨跑让我精力充沛、学得更好。要点 3 规划未来：保持好习惯、为理想的高中努力、成长为更好的人。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式多样：so am I、have a good habit of doing、keep doing、双重所有格 a classmate of mine、现在分词作状语（Seeing his grades improve, …）、see sth. do、keep + 宾语 + 形容词、so 引出结果、will 引导的规划、I believe + 宾语从句。词汇贴切：unique、outgoing、helpful、fall behind、energetic、grow into。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段分别对应三个要点，层次分明；第 1 段的 helpful 和 running 在第 2 段由实例证明，第 3 段的 keep my good habits 又回扣前文，全文前后呼应。Last term、Besides、In the future 等衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄 I Love Myself；第一人称，语气真诚、积极，适合校刊英语专栏。时态随内容切换：现在的我用一般现在时，实例用一般过去时，规划用一般将来时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 104 词（标题不计），符合“100 词左右”；实例中的同学用 a classmate of mine 指代，没有真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Everyone is unique, and so do I.",
+            "right": "Everyone is unique, and so am I.",
+            "why": "“我也是”要和前句谓语保持一致：前句是 be 动词 is，所以用 so am I。"
+          },
+          {
+            "wrong": "I have a good habit of run every morning.",
+            "right": "I have a good habit of running every morning.",
+            "why": "of 是介词，后面接动名词。"
+          },
+          {
+            "wrong": "I am kind. I am helpful. I am clever. So I love myself.",
+            "right": "I love myself because I can help others … Last term, a classmate of mine fell behind in math, so I helped him …",
+            "why": "题目要求“结合实例”，只堆形容词没有事例，内容空洞，进不了第一档。"
+          },
+          {
+            "wrong": "Last term, my classmate falls behind in math, so I help him.",
+            "right": "Last term, a classmate of mine fell behind in math, so I helped him …",
+            "why": "Last term 是过去的时间，实例要用一般过去时；fall 的过去式是 fell。"
+          },
+          {
+            "wrong": "See his grades improve, I felt really proud.",
+            "right": "Seeing his grades improve, I felt really proud.",
+            "why": "句首表伴随、原因的动作要用现在分词 Seeing，它的逻辑主语是主句的 I。"
+          },
+          {
+            "wrong": "In the future, I will keep my good habits and working hard.",
+            "right": "In the future, I will keep my good habits and work hard for my dream high school.",
+            "why": "will 后面并列的两个动词都用原形。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "unique",
+            "pos": "adj.",
+            "zh": "独一无二的；独特的",
+            "note": "前面用 a：a unique person",
+            "inEssay": "Everyone is unique",
+            "inEssayZh": "每个人都是独一无二的"
+          },
+          {
+            "w": "so am I",
+            "pos": "phr.",
+            "zh": "我也是",
+            "note": "So + be / 助动词 + 主语",
+            "inEssay": "and so am I",
+            "inEssayZh": "我也一样"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的；爱交际的",
+            "inEssay": "an outgoing and helpful student",
+            "inEssayZh": "一个性格外向、乐于助人的学生"
+          },
+          {
+            "w": "helpful",
+            "pos": "adj.",
+            "zh": "乐于助人的；有帮助的",
+            "inEssay": "helpful student",
+            "inEssayZh": "乐于助人的学生"
+          },
+          {
+            "w": "have a good habit of doing",
+            "pos": "phr.",
+            "zh": "有做某事的好习惯",
+            "inEssay": "I have a good habit of running every morning",
+            "inEssayZh": "我有每天早上跑步的好习惯"
+          },
+          {
+            "w": "keep doing",
+            "pos": "phr.",
+            "zh": "不断做某事；坚持做某事",
+            "inEssay": "keep improving myself",
+            "inEssayZh": "不断提升自己"
+          },
+          {
+            "w": "a classmate of mine",
+            "pos": "phr.",
+            "zh": "我的一位同学",
+            "note": "双重所有格：a friend of mine",
+            "inEssay": "a classmate of mine",
+            "inEssayZh": "我的一位同学"
+          },
+          {
+            "w": "fall behind",
+            "pos": "phr.",
+            "zh": "落后",
+            "note": "过去式 fell behind",
+            "inEssay": "fell behind in math",
+            "inEssayZh": "数学成绩落后了"
+          },
+          {
+            "w": "after school",
+            "pos": "phr.",
+            "zh": "放学后",
+            "inEssay": "I helped him after school every day",
+            "inEssayZh": "我每天放学后都帮他"
+          },
+          {
+            "w": "see sth. do",
+            "pos": "phr.",
+            "zh": "看到某事发生（全过程）",
+            "inEssay": "Seeing his grades improve",
+            "inEssayZh": "看到他的成绩提高了"
+          },
+          {
+            "w": "proud",
+            "pos": "adj.",
+            "zh": "自豪的；骄傲的",
+            "note": "be proud of 为……感到自豪",
+            "inEssay": "I felt really proud",
+            "inEssayZh": "我感到非常自豪"
+          },
+          {
+            "w": "energetic",
+            "pos": "adj.",
+            "zh": "精力充沛的",
+            "note": "energy n. 精力",
+            "inEssay": "running keeps me energetic",
+            "inEssayZh": "跑步让我精力充沛"
+          },
+          {
+            "w": "in the future",
+            "pos": "phr.",
+            "zh": "将来；今后",
+            "inEssay": "In the future,",
+            "inEssayZh": "将来，"
+          },
+          {
+            "w": "work hard for",
+            "pos": "phr.",
+            "zh": "为……而努力",
+            "inEssay": "work hard for my dream high school",
+            "inEssayZh": "为考上理想的高中而努力"
+          },
+          {
+            "w": "believe",
+            "pos": "v.",
+            "zh": "相信",
+            "inEssay": "I believe I will grow",
+            "inEssayZh": "我相信自己会成长"
+          },
+          {
+            "w": "grow into",
+            "pos": "phr.",
+            "zh": "成长为；长成",
+            "inEssay": "grow into a better person",
+            "inEssayZh": "成长为一个更好的人"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Everyone is unique, and so am I.",
+            "zh": "每个人都是独一无二的，我也一样。",
+            "pattern": "…, and so + be / 助动词 + 主语.",
+            "note": "表示“……也是如此”，助动词要和前句谓语对应。迁移：My father likes reading, and so does my mother."
+          },
+          {
+            "en": "I love reading and playing basketball, and I have a good habit of running every morning.",
+            "zh": "我喜欢读书和打篮球，还养成了每天早上跑步的好习惯。",
+            "pattern": "I love doing A and doing B, and I have a good habit of doing C.",
+            "note": "一句话介绍爱好和习惯，介绍自己时非常好用。迁移：I love drawing and singing, and I have a good habit of keeping a diary."
+          },
+          {
+            "en": "I love myself because I can help others and keep improving myself.",
+            "zh": "我爱自己，因为我能帮助别人，也能不断提升自己。",
+            "pattern": "I love … because I can do A and keep doing B.",
+            "note": "先用一句话给出两个理由，后面再用实例逐一证明。迁移：I love my school because I can learn a lot and keep making friends here."
+          },
+          {
+            "en": "Seeing his grades improve, I felt really proud.",
+            "zh": "看到他的成绩提高了，我感到非常自豪。",
+            "pattern": "Seeing sth. do, I felt …（现在分词作状语）",
+            "note": "实例的结尾写感受，用分词开头更紧凑；分词的逻辑主语要和主句主语一致。迁移：Hearing the good news, we all jumped with joy."
+          },
+          {
+            "en": "In the future, I will keep my good habits and work hard for my dream high school.",
+            "zh": "将来，我会保持这些好习惯，并为考上理想的高中而努力。",
+            "pattern": "In the future, I will do A and do B.",
+            "note": "规划未来要具体，写出能做到的行动。迁移：In the future, I will read more books and learn to play the piano."
+          }
+        ],
+        "officialNote": "原参考范文正文 135 词（标题不计），明显超出“100 词左右”。本范文正文 104 词，按“认知自我（性格、爱好、习惯）→ 阐明缘由（帮同学补数学、晨跑带来进步两个实例）→ 规划未来”三段展开，第 1 段写到的性格和习惯在第 2 段都有实例证明。",
+        "wordCount": "正文 104 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "heading": true,
           "en": "I Love Myself",
           "zh": "我爱我自己",
-          "words": [
-            {
-              "w": "myself",
-              "pos": "pron.",
-              "zh": "我自己"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
-          "en": "Everyone is unique in this world, and I have learned to truly love who I am.",
-          "zh": "在这个世界上，每个人都是独一无二的，而我已经学会了真心地爱真实的自己。",
+          "en": "Everyone is unique, and so am I.",
+          "zh": "每个人都是独一无二的，我也一样。",
           "words": [
             {
               "w": "unique",
               "pos": "adj.",
-              "zh": "独一无二的"
+              "zh": "独一无二的；独特的"
             },
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；真心地"
-            },
-            {
-              "w": "who I am",
+              "w": "so am I",
               "pos": "phr.",
-              "zh": "真实的自己；我是谁"
+              "zh": "我也是（so + be / 助动词 + 主语）"
             }
           ]
         },
         {
           "para": 2,
-          "en": "I am an outgoing and optimistic ninth-grader who enjoys reading and playing basketball.",
-          "zh": "我是一名性格外向、乐观的九年级学生，喜欢读书和打篮球。",
+          "en": "I am an outgoing and helpful student.",
+          "zh": "我是一个性格外向、乐于助人的学生。",
           "words": [
             {
               "w": "outgoing",
               "pos": "adj.",
-              "zh": "外向的；开朗的"
+              "zh": "外向的；爱交际的"
             },
             {
-              "w": "optimistic",
+              "w": "helpful",
               "pos": "adj.",
-              "zh": "乐观的"
-            },
-            {
-              "w": "ninth-grader",
-              "pos": "n.",
-              "zh": "九年级学生"
+              "zh": "乐于助人的；有帮助的"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "I love myself mainly for my positive habits and never-give-up spirit.",
-          "zh": "我爱自己，主要是因为我有积极的生活习惯和永不放弃的精神。",
+          "para": 2,
+          "en": "I love reading and playing basketball, and I have a good habit of running every morning.",
+          "zh": "我喜欢读书和打篮球，还养成了每天早上跑步的好习惯。",
           "words": [
             {
-              "w": "mainly",
-              "pos": "adv.",
-              "zh": "主要地"
-            },
-            {
-              "w": "positive",
-              "pos": "adj.",
-              "zh": "积极的；正面的"
-            },
-            {
-              "w": "never-give-up",
-              "pos": "adj.",
-              "zh": "永不放弃的"
-            },
-            {
-              "w": "spirit",
-              "pos": "n.",
-              "zh": "精神"
+              "w": "have a good habit of doing",
+              "pos": "phr.",
+              "zh": "有做某事的好习惯"
             }
           ]
         },
         {
           "para": 3,
-          "en": "For example, I stick to running for twenty minutes every morning, which keeps me full of energy for study.",
-          "zh": "例如，我坚持每天早上跑步二十分钟，这让我能精力充沛地投入学习。",
+          "en": "I love myself because I can help others and keep improving myself.",
+          "zh": "我爱自己，因为我能帮助别人，也能不断提升自己。",
           "words": [
             {
-              "w": "stick to (doing) sth",
+              "w": "keep doing",
               "pos": "phr.",
-              "zh": "坚持（做）某事"
+              "zh": "不断做某事；坚持做某事"
             },
             {
-              "w": "keep sb + adj.",
-              "pos": "phr.",
-              "zh": "使某人保持某种状态"
-            },
-            {
-              "w": "be full of energy",
-              "pos": "phr.",
-              "zh": "精力充沛"
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；改进"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Last term, I failed a math exam and felt really down.",
-          "zh": "上学期，我数学考试没及格，感到非常沮丧。",
+          "en": "Last term, a classmate of mine fell behind in math, so I helped him after school every day.",
+          "zh": "上学期，我的一位同学数学成绩落后了，于是我每天放学后都帮他补习。",
           "words": [
             {
               "w": "term",
@@ -6173,122 +6769,92 @@ window.JINAN_PAPERS.push({
               "zh": "学期"
             },
             {
-              "w": "down",
-              "pos": "adj.",
-              "zh": "沮丧的；情绪低落的"
+              "w": "a classmate of mine",
+              "pos": "phr.",
+              "zh": "我的一位同学"
+            },
+            {
+              "w": "fall behind",
+              "pos": "phr.",
+              "zh": "落后"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Instead of losing heart, I carefully analyzed my mistakes, asked my teacher for advice, and finally made great progress.",
-          "zh": "我没有灰心丧气，而是认真分析自己的错误，向老师请教，最终取得了很大的进步。",
+          "en": "Seeing his grades improve, I felt really proud.",
+          "zh": "看到他的成绩提高了，我感到非常自豪。",
           "words": [
             {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "而不是；代替"
+              "w": "grade",
+              "pos": "n.",
+              "zh": "成绩；分数"
             },
             {
-              "w": "lose heart",
-              "pos": "phr.",
-              "zh": "灰心；泄气"
-            },
-            {
-              "w": "analyze",
-              "pos": "v.",
-              "zh": "分析"
-            },
-            {
-              "w": "ask sb for advice",
-              "pos": "phr.",
-              "zh": "向某人征求建议"
-            },
-            {
-              "w": "make progress",
-              "pos": "phr.",
-              "zh": "取得进步"
+              "w": "proud",
+              "pos": "adj.",
+              "zh": "自豪的；骄傲的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "This experience showed me that I am brave enough to face challenges.",
-          "zh": "这次经历让我明白，我有足够的勇气去面对挑战。",
+          "en": "Besides, running keeps me energetic, so I can study better.",
+          "zh": "此外，跑步让我精力充沛，所以我能学得更好。",
           "words": [
             {
-              "w": "experience",
-              "pos": "n.",
-              "zh": "经历"
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外；而且"
             },
             {
-              "w": "brave",
-              "pos": "adj.",
-              "zh": "勇敢的"
-            },
-            {
-              "w": "challenge",
-              "pos": "n.",
-              "zh": "挑战"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "In the future, I plan to read more classic books and develop better time-management skills.",
-          "zh": "将来，我计划多读经典书籍，并培养更好的时间管理能力。",
-          "words": [
-            {
-              "w": "plan to do sth",
+              "w": "keep sb. + adj.",
               "pos": "phr.",
-              "zh": "计划做某事"
+              "zh": "使某人保持某种状态"
             },
             {
-              "w": "classic",
+              "w": "energetic",
               "pos": "adj.",
-              "zh": "经典的"
-            },
-            {
-              "w": "develop",
-              "pos": "v.",
-              "zh": "培养；发展"
-            },
-            {
-              "w": "time-management",
-              "pos": "n.",
-              "zh": "时间管理"
-            },
-            {
-              "w": "skill",
-              "pos": "n.",
-              "zh": "技能；能力"
+              "zh": "精力充沛的"
             }
           ]
         },
         {
           "para": 4,
-          "en": "By accepting both my strengths and weaknesses, I believe I will grow into a more confident and better person.",
-          "zh": "通过接纳自己的优点和缺点，我相信我会成长为一个更自信、更优秀的人。",
+          "en": "In the future, I will keep my good habits and work hard for my dream high school.",
+          "zh": "将来，我会保持这些好习惯，并为考上理想的高中而努力。",
           "words": [
             {
-              "w": "accept",
+              "w": "in the future",
+              "pos": "phr.",
+              "zh": "将来；今后"
+            },
+            {
+              "w": "work hard for",
+              "pos": "phr.",
+              "zh": "为……而努力"
+            },
+            {
+              "w": "dream",
+              "pos": "n.",
+              "zh": "梦想（作定语：理想的）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I believe I will grow into a better person.",
+          "zh": "我相信自己会成长为一个更好的人。",
+          "words": [
+            {
+              "w": "believe",
               "pos": "v.",
-              "zh": "接受；接纳"
-            },
-            {
-              "w": "strength",
-              "pos": "n.",
-              "zh": "优点；长处"
-            },
-            {
-              "w": "weakness",
-              "pos": "n.",
-              "zh": "缺点；弱点"
+              "zh": "相信"
             },
             {
               "w": "grow into",
               "pos": "phr.",
-              "zh": "成长为"
+              "zh": "成长为；长成"
             }
           ]
         }
@@ -6297,36 +6863,37 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "每个人都是独一无二的。悦纳自己，才能在成长中变得更加自信、更加优秀。请以“I Love Myself”为题，从性格、爱好、生活习惯等方面，结合实例，写一篇短文向校刊英语专栏投稿，谈谈你眼中的自己。\n内容包括：\n1. 认知自我；\n2. 阐明缘由；\n3. 规划未来。\n注意：1. 词数 100 左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "I Love Myself\n\nEveryone is unique in this world, and I have learned to truly love who I am. I am an outgoing and optimistic ninth-grader who enjoys reading and playing basketball.\n\nI love myself mainly for my positive habits and never-give-up spirit. For example, I stick to running for twenty minutes every morning, which keeps me full of energy for study. Last term, I failed a math exam and felt really down. Instead of losing heart, I carefully analyzed my mistakes, asked my teacher for advice, and finally made great progress. This experience showed me that I am brave enough to face challenges.\n\nIn the future, I plan to read more classic books and develop better time-management skills. By accepting both my strengths and weaknesses, I believe I will grow into a more confident and better person.",
+          "answer": "I Love Myself\n    Everyone is unique, and so am I. I am an outgoing and helpful student. I love reading and playing basketball, and I have a good habit of running every morning.\n    I love myself because I can help others and keep improving myself. Last term, a classmate of mine fell behind in math, so I helped him after school every day. Seeing his grades improve, I felt really proud. Besides, running keeps me energetic, so I can study better.\n    In the future, I will keep my good habits and work hard for my dream high school. I believe I will grow into a better person.",
           "score": 25
         }
       ],
       "handout": {
-        "title": "一模作文《I Love Myself》满分攻略",
+        "title": "书面表达《I Love Myself》满分攻略",
         "corePoints": [
-          "审题三要点，缺一不可：① 认知自我（我是怎样的人：性格、爱好、生活习惯）；② 阐明缘由（为什么爱自己，要结合实例）；③ 规划未来（今后打算怎样做）。",
-          "三段式结构：第一段点题并介绍自己（Everyone is unique ... I am an outgoing and optimistic ...）→ 第二段写理由并举例（I love myself mainly for ... For example, ... Last term, ...）→ 第三段写规划并升华（In the future, I plan to ... By accepting ..., I believe ...）。",
-          "实例要具体：坚持每天晨跑 20 分钟（体现“积极的习惯”）；数学考试失利后不灰心，分析错误、请教老师、取得进步（体现“永不放弃的精神”）——一个习惯、一段经历，分别支撑两个理由。",
-          "亮点句型：I have learned to truly love who I am. / I stick to doing ..., which keeps me ... / Instead of losing heart, I ... / This experience showed me that I am brave enough to ... / By accepting both my strengths and weaknesses, I believe I will grow into ...",
-          "时态要分清：介绍自己用一般现在时，讲经历用一般过去时，谈规划用 plan to do 或一般将来时；文中不要出现真实的人名、校名。"
+          "审题：校刊英语专栏投稿，标题 I Love Myself 已给出；三个要点：① 认知自我（从性格、爱好、生活习惯等方面）；② 阐明缘由（必须结合实例）；③ 规划未来。第一人称，100 词左右。",
+          "结构：第 1 段认知自我（Everyone is unique, and so am I. 性格 → 爱好 → 习惯）→ 第 2 段阐明缘由（总起句 + 两个实例）→ 第 3 段规划未来（具体打算 + 信心）。",
+          "缘由要有实例：I love myself because I can help others and keep improving myself. → Last term, a classmate of mine fell behind in math, so I helped him after school every day. Seeing his grades improve, I felt really proud. → Besides, running keeps me energetic, so I can study better.",
+          "时态随内容切换：现在的我用一般现在时，实例用一般过去时（fell, helped, felt），规划用一般将来时（will keep, will work）。",
+          "高分句型：so am I；have a good habit of doing；keep doing；Seeing …, I felt …；keep + 宾语 + 形容词；I believe I will grow into a better person."
         ],
         "vocabulary": [
           "unique 独一无二的",
+          "so am I 我也是",
           "outgoing 外向的",
-          "optimistic 乐观的",
-          "positive 积极的",
-          "never-give-up spirit 永不放弃的精神",
-          "stick to doing 坚持做",
-          "be full of energy 精力充沛",
-          "lose heart 灰心",
-          "analyze 分析",
-          "make progress 取得进步",
-          "challenge 挑战",
-          "strength 优点",
-          "weakness 缺点",
+          "helpful 乐于助人的",
+          "have a good habit of doing 有做某事的好习惯",
+          "keep doing 不断做某事",
+          "improve 提高",
+          "a classmate of mine 我的一位同学",
+          "fall behind 落后",
+          "proud 自豪的",
+          "energetic 精力充沛的",
+          "in the future 将来",
+          "work hard for 为……而努力",
+          "believe 相信",
           "grow into 成长为"
         ],
-        "tips": "范文约 135 词，用于学习结构和句型；考场上控制在 100 词左右即可，可以把第二段的两个例子保留一个。“悦纳自己”既可以写优点，也可以写如何接纳缺点，结尾升华到“更自信、更优秀”与题目导语呼应。"
+        "tips": "第 1 段写到的性格和习惯，第 2 段要用实例来证明，前后呼应最容易拿高分。正文 90–110 词（标题不计），实例中的人物不要写真实姓名。"
       }
     }
   ]

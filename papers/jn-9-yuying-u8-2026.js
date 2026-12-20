@@ -73,6 +73,13 @@ window.JINAN_PAPERS.push({
               "softball 垒球",
               "while conj. 而（表对比）"
             ]
+          },
+          "stemZh": "垒球第一次作为奖牌项目出现在奥运会上是在什么时候？",
+          "optionsZh": {
+            "A": "在 1908 年。",
+            "B": "在 1992 年。",
+            "C": "在 1996 年。",
+            "D": "在 2008 年。"
           }
         },
         {
@@ -108,6 +115,13 @@ window.JINAN_PAPERS.push({
               "billion 十亿",
               "worldwide adv. 在全世界"
             ]
+          },
+          "stemZh": "关于板球，我们知道什么？",
+          "optionsZh": {
+            "A": "它在全世界一直很受欢迎。",
+            "B": "它和美式橄榄球很相似。",
+            "C": "它在奥运会上是只有男子参加的项目。",
+            "D": "每队有 6 名队员。"
           }
         },
         {
@@ -148,7 +162,8 @@ window.JINAN_PAPERS.push({
               "take turns doing sth. 轮流做某事",
               "against prep. 对着"
             ]
-          }
+          },
+          "stemZh": "下列哪幅图最能描述壁球？"
         },
         {
           "id": "24",
@@ -183,7 +198,8 @@ window.JINAN_PAPERS.push({
               "be new to 对……来说是新的",
               "finally adv. 终于"
             ]
-          }
+          },
+          "stemZh": "哪些运动将在 2028 年首次在奥运会上进行比赛？\n①腰旗橄榄球　②棒球　③长曲棍球　④壁球"
         },
         {
           "id": "25",
@@ -218,6 +234,13 @@ window.JINAN_PAPERS.push({
               "provide information about 提供关于……的信息",
               "call on 号召"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了鼓励学生参加不同的运动。",
+            "B": "为了号召人们参加奥运会。",
+            "C": "为了让我们早早为 2028 年奥运会做准备。",
+            "D": "为了提供有关 2028 年奥运会上一些运动项目的信息。"
           }
         }
       ],
@@ -611,7 +634,8 @@ window.JINAN_PAPERS.push({
               "metre 米",
               "look like 看起来像"
             ]
-          }
+          },
+          "stemZh": "下列哪个机器人赢得了这场人形机器人赛跑？"
         },
         {
           "id": "27",
@@ -646,6 +670,13 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "differently adv. 不同地"
             ]
+          },
+          "stemZh": "作者展开第二段的主要方式是什么？",
+          "optionsZh": {
+            "A": "通过说明机器人为什么参加比赛。",
+            "B": "通过列举人们为帮助机器人做了什么。",
+            "C": "通过谈论获奖的机器人。",
+            "D": "通过展示机器人和人跑步的不同之处。"
           }
         },
         {
@@ -681,6 +712,13 @@ window.JINAN_PAPERS.push({
               "battery 电池",
               "run out of 用完"
             ]
+          },
+          "stemZh": "为什么在比赛中一些机器人需要有人陪着它们走？",
+          "optionsZh": {
+            "A": "因为一些机器人跑得太快了。",
+            "B": "因为一些机器人容易累。",
+            "C": "因为一些机器人想和人类说话。",
+            "D": "因为一些机器人需要帮助来保持平衡。"
           }
         },
         {
@@ -716,6 +754,13 @@ window.JINAN_PAPERS.push({
               "improvement 改进",
               "technical support 技术支持"
             ]
+          },
+          "stemZh": "从这场比赛中，我们可以推断出关于机器人的什么信息？",
+          "optionsZh": {
+            "A": "它们很快将在马拉松比赛中取代人类跑者。",
+            "B": "它们在今后的比赛中不需要任何人类协助。",
+            "C": "它们的电池续航时间足以应对所有长距离比赛。",
+            "D": "它们的长距离跑步能力仍然需要技术支持。"
           }
         },
         {
@@ -751,6 +796,13 @@ window.JINAN_PAPERS.push({
               "a big step forward 向前迈出的一大步",
               "VS (versus) 对抗"
             ]
+          },
+          "stemZh": "哪一项可以作为这篇短文的最佳标题？",
+          "optionsZh": {
+            "A": "如何让机器人跑得更快",
+            "B": "天工 Ultra——半程马拉松冠军",
+            "C": "一场特别的半程马拉松：机器人对决人类",
+            "D": "中国机器人技术存在的问题"
           }
         }
       ],
@@ -1136,6 +1188,13 @@ window.JINAN_PAPERS.push({
               "creature 生物",
               "chapter 章"
             ]
+          },
+          "stemZh": "《地心游记》（To the Centre of the Earth）可能是______。",
+          "optionsZh": {
+            "A": "一篇科学文章",
+            "B": "一部冒险小说",
+            "C": "一本旅行日记",
+            "D": "一本历史教科书"
           }
         },
         {
@@ -1171,6 +1230,13 @@ window.JINAN_PAPERS.push({
               "hold sb. back 拉住某人",
               "dizzy 头晕的"
             ]
+          },
+          "stemZh": "在这段节选的开头，Hans 为什么抓住了 Axel 的胳膊？",
+          "optionsZh": {
+            "A": "Axel 差点掉进洞里。",
+            "B": "Axel 想探索这座火山。",
+            "C": "教授让他拦住 Axel。",
+            "D": "Hans 以为 Axel 看到了一种奇怪的生物。"
           }
         },
         {
@@ -1206,6 +1272,13 @@ window.JINAN_PAPERS.push({
               "non-fragile 不易碎的",
               "simply adv. 干脆；仅仅"
             ]
+          },
+          "stemZh": "Lidenbrock 教授是怎样把不易碎的物品送下去的？",
+          "optionsZh": {
+            "A": "他小心翼翼地把它们带了下去。",
+            "B": "他让 Hans 搬运它们。",
+            "C": "他把它们装进一个袋子扔进了洞里。",
+            "D": "他把它们留在了火山顶上。"
           }
         },
         {
@@ -1241,6 +1314,13 @@ window.JINAN_PAPERS.push({
               "handle problems 处理问题",
               "at once 立刻"
             ]
+          },
+          "stemZh": "下列哪一项最能说明 Lidenbrock 教授处理问题的方式？",
+          "optionsZh": {
+            "A": "他花好几个小时仔细研究地图。",
+            "B": "他仔细检查每一个小细节。",
+            "C": "他迅速做出决定并立即行动。",
+            "D": "他让 Hans 决定几乎所有的事情。"
           }
         },
         {
@@ -1278,6 +1358,13 @@ window.JINAN_PAPERS.push({
               "character 人物",
               "edge 边缘"
             ]
+          },
+          "stemZh": "下列哪一项最恰当地把每个对话气泡与最合适的人物对应起来？",
+          "optionsZh": {
+            "A": "Axel（人名）；Hans（人名）；Lidenbrock 教授",
+            "B": "Lidenbrock 教授；Axel（人名）；Hans（人名）",
+            "C": "Hans（人名）；Axel（人名）；Lidenbrock 教授",
+            "D": "Lidenbrock 教授；Hans（人名）；Axel（人名）"
           }
         }
       ],
@@ -1784,6 +1871,13 @@ window.JINAN_PAPERS.push({
               "grazing 放牧",
               "raise v. 饲养"
             ]
+          },
+          "stemZh": "什么是光伏放牧？",
+          "optionsZh": {
+            "A": "保护太阳能农场上的太阳能板。",
+            "B": "减少照到太阳能板上的阳光。",
+            "C": "在太阳能农场上用机器割草。",
+            "D": "在太阳能农场的太阳能板下养羊。"
           }
         },
         {
@@ -1819,7 +1913,8 @@ window.JINAN_PAPERS.push({
               "reduce 减少",
               "care for 爱护"
             ]
-          }
+          },
+          "stemZh": "下列哪些被提到是光伏放牧的好处？\n①减少空气污染。　②给农民带来更多收入。\n③为当地学校提供绿色能源。　④教育孩子们保护环境。"
         },
         {
           "id": "38",
@@ -1854,6 +1949,13 @@ window.JINAN_PAPERS.push({
               "harm 伤害",
               "keep ... away 使……远离"
             ]
+          },
+          "stemZh": "为什么实行光伏放牧很困难？",
+          "optionsZh": {
+            "A": "羊在农场里到处乱跑。",
+            "B": "危险的动物会来伤害羊。",
+            "C": "围栏很容易被羊挪动。",
+            "D": "草生长的速度比羊吃草的速度慢。"
           }
         },
         {
@@ -1889,6 +1991,13 @@ window.JINAN_PAPERS.push({
               "high-tech 高科技的",
               "manage 管理"
             ]
+          },
+          "stemZh": "作者接下来最有可能谈论什么？",
+          "optionsZh": {
+            "A": "我们如何用燃油驱动的机器割草。",
+            "B": "我们应该在太阳能农场上饲养哪些动物。",
+            "C": "人们在光伏放牧中应该使用哪些新技术。",
+            "D": "在太阳能农场上用羊能为我们节省多少钱。"
           }
         },
         {
@@ -1924,6 +2033,13 @@ window.JINAN_PAPERS.push({
               "benefit 好处",
               "challenge 挑战"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "羊比燃油驱动的机器更好。",
+            "B": "太阳能农场越来越受欢迎。",
+            "C": "如何在农场里保证羊的安全。",
+            "D": "在太阳能农场上利用羊的好处和挑战。"
           }
         }
       ],
@@ -2430,31 +2546,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "The goal is to hit the ball over the net to the other side."
+          "text": "The goal is to hit the ball over the net to the other side.",
+          "zh": "比赛的目标是把球打过网，打到对方场地。"
         },
         {
           "key": "B",
-          "text": "This accessibility (可达性) extends to where you can play."
+          "text": "This accessibility (可达性) extends to where you can play.",
+          "zh": "这种容易参与的特点也延伸到了打球的地点上。"
         },
         {
           "key": "C",
-          "text": "Pickleball suits serious athletes and weekend players alike."
+          "text": "Pickleball suits serious athletes and weekend players alike.",
+          "zh": "匹克球既适合专业运动员，也适合周末休闲玩家。"
         },
         {
           "key": "D",
-          "text": "The tools required are special but easy to buy in sports stores."
+          "text": "The tools required are special but easy to buy in sports stores.",
+          "zh": "所需的器材很特别，但在体育用品商店很容易买到。"
         },
         {
           "key": "E",
-          "text": "Experienced players use spin shots to gain an advantage during a game."
+          "text": "Experienced players use spin shots to gain an advantage during a game.",
+          "zh": "有经验的球员在比赛中会用旋转球来取得优势。"
         },
         {
           "key": "F",
-          "text": "No wonder the sport is becoming a favourite for those who enjoy socializing."
+          "text": "No wonder the sport is becoming a favourite for those who enjoy socializing.",
+          "zh": "难怪这项运动正成为喜欢社交的人们的最爱。"
         },
         {
           "key": "G",
-          "text": "By 2025, pickleball was played by over 36 million people around the world."
+          "text": "By 2025, pickleball was played by over 36 million people around the world.",
+          "zh": "到 2025 年，全世界已有超过 3600 万人在打匹克球。"
         }
       ],
       "questions": [
@@ -3153,6 +3276,12 @@ window.JINAN_PAPERS.push({
               "sports meet 运动会",
               "exciting adj. 精彩的；令人兴奋的"
             ]
+          },
+          "optionsZh": {
+            "A": "还没有，不过我会去看的。",
+            "B": "不，我没有。（回答 Did you…? 的否定答语）",
+            "C": "是的。（回答 Do you…? 的肯定答语）",
+            "D": "是的，我看了。（回答 Have you…? 的肯定答语）"
           }
         },
         {
@@ -3188,6 +3317,12 @@ window.JINAN_PAPERS.push({
               "pass the baton 传递接力棒",
               "smoothly adv. 流畅地"
             ]
+          },
+          "optionsZh": {
+            "A": "接力赛。",
+            "B": "跳远。",
+            "C": "跳高。",
+            "D": "100 米赛跑。"
           }
         },
         {
@@ -3223,6 +3358,12 @@ window.JINAN_PAPERS.push({
               "team spirit 团队精神",
               "agree 同意"
             ]
+          },
+          "optionsZh": {
+            "A": "我不喜欢团体运动。",
+            "B": "看比赛很无聊。",
+            "C": "跑步对我来说太累了。",
+            "D": "看到大家齐心协力，真的很棒。"
           }
         },
         {
@@ -3257,6 +3398,12 @@ window.JINAN_PAPERS.push({
               "cheer for 为……加油",
               "be proud of 为……感到骄傲"
             ]
+          },
+          "optionsZh": {
+            "A": "你参加比赛了吗？",
+            "B": "你喜欢每天跑步吗？",
+            "C": "你的同学们为运动员们加油了吗？",
+            "D": "比赛有裁判吗？"
           }
         },
         {
@@ -3292,6 +3439,12 @@ window.JINAN_PAPERS.push({
               "bring together 使团结",
               "believe 相信"
             ]
+          },
+          "optionsZh": {
+            "A": "体育运动只关乎输赢。",
+            "B": "我相信体育不仅仅是一场比赛。",
+            "C": "赢是最重要的。",
+            "D": "我认为我们应该多做运动。"
           }
         }
       ],
@@ -3547,6 +3700,13 @@ window.JINAN_PAPERS.push({
               "clean up 打扫干净",
               "museum n. 博物馆"
             ]
+          },
+          "stemZh": "第 51 空：“Karen，别在网上玩了。把地下室打扫干净，然后我们去______，”Karen 的妈妈喊道。",
+          "optionsZh": {
+            "A": "海滩",
+            "B": "市场",
+            "C": "花园",
+            "D": "博物馆"
           }
         },
         {
@@ -3582,6 +3742,13 @@ window.JINAN_PAPERS.push({
               "drawing program 绘图软件",
               "in all 总共"
             ]
+          },
+          "stemZh": "第 52 空：Karen 并不觉得自己是在玩。______，她正在用绘图软件画画。",
+          "optionsZh": {
+            "A": "总共；总之",
+            "B": "事实上；实际上",
+            "C": "起初",
+            "D": "例如"
           }
         },
         {
@@ -3617,6 +3784,13 @@ window.JINAN_PAPERS.push({
               "rectangle n. 长方形",
               "layer n. 层"
             ]
+          },
+          "stemZh": "第 53 空：在其中一个箱子里，Karen 发现了一幅______画。",
+          "optionsZh": {
+            "A": "现代的",
+            "B": "奇怪的",
+            "C": "著名的",
+            "D": "昂贵的"
           }
         },
         {
@@ -3651,6 +3825,13 @@ window.JINAN_PAPERS.push({
               "paint v. 画",
               "painting n. 画"
             ]
+          },
+          "stemZh": "第 54 空：谁画了______？为什么那里会有个长方形？",
+          "optionsZh": {
+            "A": "它",
+            "B": "他们；它们（宾格）",
+            "C": "我（宾格）",
+            "D": "我们（宾格）"
           }
         },
         {
@@ -3686,6 +3867,13 @@ window.JINAN_PAPERS.push({
               "a crowd of 一群",
               "called adj. 名叫……的"
             ]
+          },
+          "stemZh": "第 55 空：在博物馆里，有一件名为 Shevegen Sands 的______。",
+          "optionsZh": {
+            "A": "海报",
+            "B": "模型",
+            "C": "照片",
+            "D": "画；绘画作品"
           }
         },
         {
@@ -3721,6 +3909,13 @@ window.JINAN_PAPERS.push({
               "a crowd of 一群",
               "look at 看着"
             ]
+          },
+          "stemZh": "第 56 空：人们一直想知道，画中的一群人______都望着空无一物的地方。",
+          "optionsZh": {
+            "A": "在哪里",
+            "B": "为什么",
+            "C": "怎样；如何",
+            "D": "什么时候"
           }
         },
         {
@@ -3756,6 +3951,13 @@ window.JINAN_PAPERS.push({
               "discover v. 发现",
               "whale n. 鲸"
             ]
+          },
+          "stemZh": "第 57 空：后来有一天，一位研究人员______了这幅画。",
+          "optionsZh": {
+            "A": "打破；弄坏（break 的过去式）",
+            "B": "偷（steal 的过去式）",
+            "C": "掉落；使落下（drop 的过去式）",
+            "D": "清理；打扫（clean 的过去式）"
           }
         },
         {
@@ -3791,6 +3993,13 @@ window.JINAN_PAPERS.push({
               "hide v. 隐藏（hide-hid-hidden）",
               "wash up 冲上岸"
             ]
+          },
+          "stemZh": "第 58 空：这头鲸已经被藏在______下面 140 年了！",
+          "optionsZh": {
+            "A": "沙子",
+            "B": "水",
+            "C": "纸",
+            "D": "颜料；油漆"
           }
         },
         {
@@ -3826,6 +4035,13 @@ window.JINAN_PAPERS.push({
               "come alive 变得鲜活",
               "artist n. 画家；艺术家"
             ]
+          },
+          "stemZh": "第 59 空：……因为它们展示了画家在作画过程中是怎样改变他们的______的。",
+          "optionsZh": {
+            "A": "主意；想法（mind 的复数）",
+            "B": "爱好（hobby 的复数）",
+            "C": "梦想（dream 的复数）",
+            "D": "选择（choice 的复数）"
           }
         },
         {
@@ -3861,6 +4077,13 @@ window.JINAN_PAPERS.push({
               "point to 指向",
               "look for 寻找"
             ]
+          },
+          "stemZh": "第 60 空：她正______那个黑色的长方形。它下面是不是也藏着什么东西呢？",
+          "optionsZh": {
+            "A": "寻找",
+            "B": "想着；考虑",
+            "C": "谈论",
+            "D": "指向"
           }
         },
         {
@@ -3896,6 +4119,13 @@ window.JINAN_PAPERS.push({
               "carefully adv. 小心地",
               "secretly adv. 秘密地"
             ]
+          },
+          "stemZh": "第 61 空：Karen 一到家，就开始______清理那幅画。",
+          "optionsZh": {
+            "A": "安静地；悄悄地",
+            "B": "秘密地；偷偷地",
+            "C": "仔细地；小心地",
+            "D": "勇敢地"
           }
         },
         {
@@ -3930,6 +4160,13 @@ window.JINAN_PAPERS.push({
               "disappointed adj. 失望的",
               "be gone 消失了"
             ]
+          },
+          "stemZh": "第 62 空：很快长方形就不见了，可是它下面什么也没有。Karen 看上去很______。",
+          "optionsZh": {
+            "A": "生气的",
+            "B": "紧张的",
+            "C": "担心的",
+            "D": "失望的"
           }
         },
         {
@@ -3965,6 +4202,13 @@ window.JINAN_PAPERS.push({
               "ask sb. to do sth. 让某人做某事",
               "in the place where ... 在……的地方"
             ]
+          },
+          "stemZh": "第 63 空：她让 Karen 在画上原来长方形所在的地方画些______东西。",
+          "optionsZh": {
+            "A": "新的",
+            "B": "有用的",
+            "C": "不同的",
+            "D": "明亮的；鲜艳的"
           }
         },
         {
@@ -4000,6 +4244,13 @@ window.JINAN_PAPERS.push({
               "the rest of ……的其余部分",
               "work on 从事；创作"
             ]
+          },
+          "stemZh": "第 64 空：Karen ______了这个任务，用暑假剩下的时间来画这幅画。",
+          "optionsZh": {
+            "A": "失去；丢失（lose 的过去式）",
+            "B": "保持；保留（keep 的过去式）",
+            "C": "接受；拿（take 的过去式）",
+            "D": "发现；找到（find 的过去式）"
           }
         },
         {
@@ -4035,6 +4286,13 @@ window.JINAN_PAPERS.push({
               "make history 创造历史",
               "be by sb. 由某人创作"
             ]
+          },
+          "stemZh": "第 65 空：“现在这幅画出自两位______之手了！你创造了历史！”",
+          "optionsZh": {
+            "A": "工人（worker 的复数）",
+            "B": "艺术家；画家（artist 的复数）",
+            "C": "导演；主管（director 的复数）",
+            "D": "设计师（designer 的复数）"
           }
         }
       ],
@@ -5312,52 +5570,55 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "你校英文报社正在举办以 My Olympic Hero 为主题的征文活动。奥运会不只是胜负比拼，奥运英雄也不一定是摘得金牌的选手。许多没有站上领奖台的运动员，同样用行动诠释动人的奥运精神。请你向校英文报社投稿，介绍一位你心中的奥运英雄，内容包括：\n1. 简单介绍这位奥运英雄的故事；\n2. 结合人物经历，写出你对奥运精神的理解；\n3. 谈谈这种体育精神对青少年成长的意义。\n要求：词数 100 左右；语句通顺，语法正确，行文连贯；文中不得出现真实人名、校名。",
-          "answer": "My Olympic Hero\n\nWhen people talk about Olympic heroes, they often think of gold medal winners. However, my Olympic hero is Oksana Chusovitina, a legendary gymnast who has competed in eight Olympic Games.\n\nAlthough she did not stand on the podium in her later Games, she never gave up her dream. Even in her forties, she kept training hard every single day, first to raise money for her sick son, and later simply out of pure love for gymnastics. Her courage and persistence touched millions of people worldwide.\n\nFrom her story, I deeply understand that the true Olympic spirit is not just about winning medals. It is about challenging ourselves, sticking to our dreams, and showing respect for the sport. For us teenagers, this spirit is truly meaningful. Whenever we face difficulties in our studies or daily life, it encourages us to stay strong, work hard, and become better versions of ourselves.",
+          "answer": "My Olympic Hero\n    My Olympic hero is not a gold medal winner but a British runner.\n    At the 1992 Olympics, he was running in the 400-meter semi-final. Suddenly, he hurt his leg and fell. Instead of giving up, he stood up and moved on. Then his father rushed onto the track, and they finished the race together as the crowd cheered.\n    He didn't win the race, but he won everyone's respect. To me, the Olympic spirit is not only about winning, but also about fighting to the end.\n    This spirit is important for teenagers' growth. It teaches us to face difficulties bravely and never stop trying.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 人物介绍 + 精神感悟（My Olympic Hero）",
-          "analysis": "**① 审题**：文体是给校英文报的投稿，介绍“我心中的奥运英雄”。题目特别强调“奥运英雄也不一定是摘得金牌的选手”，选材时最好选一位没有站上领奖台、却用坚持和勇气打动人的运动员。三个要点：① 简单介绍英雄的故事；② 结合人物经历谈对奥运精神的理解；③ 谈这种体育精神对青少年成长的意义，缺一不可。\n**② 结构**：三段式。第一段破题：人们常想到金牌得主，而我的英雄是……；第二段讲事迹，以一般过去时为主（Although ..., she never gave up ...）；第三段先提炼奥运精神（not just about winning medals. It is about ...），再联系青少年（For us teenagers, ... Whenever we face difficulties, ...）。\n**③ 语言**：时态——讲经历用一般过去时，“参加过八届奥运会”用现在完成时，谈精神和意义用一般现在时；句型——定语从句（a legendary gymnast who has competed in ...）、让步状语从句（Although ...）、keep doing、out of pure love for、not just about ... It is about ...；连接词——However、Although、Even、first ... later ...、Whenever。\n**④ 范文分析**：范文选了一位参加过八届奥运会的体操运动员，用“后来没站上领奖台却从未放弃”紧扣“英雄不一定是金牌得主”；第二段用四十多岁仍每天训练、先为儿子筹钱后出于热爱等细节支撑；第三段把精神概括为挑战自我、坚持梦想、尊重运动三点，再落到学习和生活中的困难，三个要点全部覆盖。范文约 150 词，考场上应压缩到 100 词左右。",
+          "knowledgePoint": "书面表达 · 人物介绍类征文（英雄故事 + 精神理解 + 成长意义）",
+          "analysis": "**① 审题**：校英文报征文 My Olympic Hero；三个要点：简单介绍英雄的故事、结合人物经历写对奥运精神的理解、这种精神对青少年成长的意义；题目提示英雄不一定是金牌得主；不得出现真实人名、校名；100 词左右。\n**② 要点**：英雄——一名没拿金牌的英国赛跑运动员（不写姓名）；故事——1992 年奥运会 400 米半决赛中受伤摔倒，没有放弃，站起来继续，父亲冲上跑道陪他跑完，全场欢呼；理解——他输了比赛却赢得尊敬，奥运精神不仅关乎输赢，更在于坚持到底；意义——教会我们勇敢面对困难、永不停止努力。\n**③ 结构**：亮出英雄 → 故事 → 理解 → 意义，四段。\n**④ 语言**：not … but …；Instead of doing；as the crowd cheered；He didn't win …, but he won …；not only about … but also about …；teach sb. to do。范文正文 103 词。",
           "handout": {
-            "core": "破题（not just gold medal winners）→ 事迹（一般过去时）→ 精神 + 对青少年的意义（一般现在时）。",
-            "trap": "只写“他得了很多金牌”就偏离了题意；第 3 个要点（对青少年成长的意义）最容易漏写。",
+            "core": "选一位没拿金牌却打动人的运动员：讲清一个感人情节 → 从故事提炼奥运精神 → 落到青少年成长。",
+            "trap": "写出运动员真名、故事写得太长挤掉后两个要点、理解脱离故事空喊口号，都会失分。",
             "vocab": [
-              "stand on the podium 站上领奖台",
-              "persistence 毅力",
-              "out of pure love for 出于对……的纯粹热爱",
-              "stick to one's dream 坚持梦想"
+              "instead of doing 没有做……而是",
+              "respect n. 尊敬",
+              "fight to the end 坚持到底",
+              "spirit n. 精神",
+              "growth n. 成长"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达 My Olympic Hero · 审题、结构与高分句型",
+        "title": "作文《My Olympic Hero》· 审题、结构与高分句型",
         "corePoints": [
-          "审题：三个要点——① 简单介绍奥运英雄的故事；② 结合人物经历写出对奥运精神的理解；③ 谈这种体育精神对青少年成长的意义。题目强调“奥运英雄不一定是金牌得主”，选材时选没站上领奖台、却用行动打动人的运动员最切题。",
-          "结构：第一段破题（When people talk about ..., they often think of ... However, my Olympic hero is ...）→ 第二段讲故事（一般过去时为主：Although ..., she never gave up ...）→ 第三段谈理解和意义（一般现在时：the true Olympic spirit is not just about ... It is about ... For us teenagers, ...）。",
-          "高分句型：a legendary gymnast who has competed in eight Olympic Games（定语从句 + 现在完成时）；Although ..., ...（让步）；keep doing sth.；out of pure love for ...；not just about ... It is about ...；Whenever we face difficulties, it encourages us to ...",
-          "范文亮点：用“人们常想到……然而……”的对比开头直接扣题；事迹有具体细节（八届奥运会、四十多岁仍每天训练、为儿子筹钱）；把精神概括为挑战自我、坚持梦想、尊重运动三点，再落到青少年的学习与生活。",
-          "注意：要求中“不得出现真实人名、校名”主要指考生本人和学校的信息；写公众人物时要保证事实准确，如果担心，也可以用 a gymnast from Uzbekistan、this athlete 等说法指代。"
+          "审题要点：① 校英文报征文，主题 My Olympic Hero 作标题；② 三个要点：简单介绍英雄的故事 + 结合人物经历写对奥运精神的理解 + 这种精神对青少年成长的意义；③ 题目提示英雄“不一定是金牌得主”；④ 文中不得出现真实人名、校名——用国籍、项目、赛事介绍人物；⑤ 100 词左右。",
+          "结构：亮出英雄（not a gold medal winner but a British runner）→ 故事（1992 年奥运会 400 米半决赛，受伤摔倒，站起来继续，父亲冲上跑道陪他跑完，全场欢呼）→ 理解（输了比赛，赢得尊敬；奥运精神在于坚持到底）→ 意义（勇敢面对困难，永不停止努力）。",
+          "时态：故事用一般过去时（was running 写当时正在比赛）；理解和意义用一般现在时。",
+          "范文关键句：Instead of giving up, he stood up and moved on.；He didn't win the race, but he won everyone's respect.；To me, the Olympic spirit is not only about winning, but also about fighting to the end.",
+          "高分句型：not … but …；Instead of doing；as 引导的时间状语从句；win 的对比句；not only about … but also about …；teach sb. to do。"
         ],
         "vocabulary": [
-          "hero 英雄",
-          "legendary 传奇的",
-          "gymnast 体操运动员",
-          "compete 参赛",
-          "podium 领奖台",
+          "gold medal winner 金牌得主",
+          "the Olympics 奥运会",
+          "semi-final 半决赛",
+          "hurt-hurt 使受伤",
+          "instead of doing 没有做……而是",
           "give up 放弃",
-          "courage 勇气",
-          "persistence 毅力",
-          "Olympic spirit 奥林匹克精神",
-          "challenge oneself 挑战自我",
-          "stick to 坚持",
-          "show respect for 尊重",
-          "meaningful 有意义的",
-          "a better version of oneself 更好的自己"
+          "move on 继续前进",
+          "rush onto 冲上",
+          "cheer 欢呼",
+          "respect 尊敬",
+          "spirit 精神",
+          "fight to the end 坚持到底",
+          "teenager 青少年",
+          "growth 成长",
+          "bravely 勇敢地"
         ],
-        "tips": "范文约 150 词，结构和句型可以学习；考场上要控制在 100 词左右，可以把第二段的事迹压缩成两三句。人物事实要准确，不熟悉的细节宁可不写。"
+        "tips": "故事“简单介绍”即可，抓住最感人的一两个情节；理解要从故事里提炼，意义要落到“我们青少年”。介绍真实的运动员时不写名字，用国籍、项目、赛事交代。正文 100 词左右（标题不计）。"
       },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "My Olympic Hero",
           "zh": "我心中的奥运英雄",
           "words": [
@@ -5371,23 +5632,17 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "英雄"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "When people talk about Olympic heroes, they often think of gold medal winners.",
-          "zh": "当人们谈起奥运英雄时，往往会想到金牌得主。",
+          "en": "My Olympic hero is not a gold medal winner but a British runner.",
+          "zh": "我心中的奥运英雄不是金牌得主，而是一名英国赛跑运动员。",
           "words": [
             {
-              "w": "talk about",
+              "w": "not … but …",
               "pos": "phr.",
-              "zh": "谈论"
-            },
-            {
-              "w": "think of",
-              "pos": "phr.",
-              "zh": "想到"
+              "zh": "不是……而是……"
             },
             {
               "w": "gold medal",
@@ -5398,170 +5653,145 @@ window.JINAN_PAPERS.push({
               "w": "winner",
               "pos": "n.",
               "zh": "获胜者；得主"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "However, my Olympic hero is Oksana Chusovitina, a legendary gymnast who has competed in eight Olympic Games.",
-          "zh": "然而，我心中的奥运英雄是奥克萨娜·丘索维金娜——一位参加过八届奥运会的传奇体操运动员。",
-          "words": [
+            },
             {
-              "w": "legendary",
+              "w": "British",
               "pos": "adj.",
-              "zh": "传奇的"
-            },
-            {
-              "w": "gymnast",
-              "pos": "n.",
-              "zh": "体操运动员"
-            },
-            {
-              "w": "compete",
-              "pos": "v.",
-              "zh": "参加比赛；竞争"
+              "zh": "英国的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Although she did not stand on the podium in her later Games, she never gave up her dream.",
-          "zh": "虽然在后来的几届奥运会上她没能站上领奖台，但她从未放弃自己的梦想。",
+          "en": "At the 1992 Olympics, he was running in the 400-meter semi-final.",
+          "zh": "在 1992 年的奥运会上，他正在参加 400 米半决赛。",
           "words": [
             {
-              "w": "although",
-              "pos": "conj.",
-              "zh": "虽然"
+              "w": "the Olympics",
+              "pos": "phr.",
+              "zh": "奥运会（= the Olympic Games）"
             },
             {
-              "w": "podium",
+              "w": "semi-final",
               "pos": "n.",
-              "zh": "领奖台"
+              "zh": "半决赛"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Suddenly, he hurt his leg and fell.",
+          "zh": "突然，他腿部受伤，摔倒在地。",
+          "words": [
+            {
+              "w": "suddenly",
+              "pos": "adv.",
+              "zh": "突然"
+            },
+            {
+              "w": "hurt",
+              "pos": "v.",
+              "zh": "使受伤（hurt-hurt-hurt）"
+            },
+            {
+              "w": "fall",
+              "pos": "v.",
+              "zh": "摔倒（fall-fell-fallen）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Instead of giving up, he stood up and moved on.",
+          "zh": "他没有放弃，而是站起来继续向前。",
+          "words": [
+            {
+              "w": "instead of doing",
+              "pos": "phr.",
+              "zh": "没有做……而是；代替做……"
             },
             {
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
+            },
+            {
+              "w": "move on",
+              "pos": "phr.",
+              "zh": "继续前进"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Even in her forties, she kept training hard every single day, first to raise money for her sick son, and later simply out of pure love for gymnastics.",
-          "zh": "即使到了四十多岁，她依然每天坚持刻苦训练，起初是为了给生病的儿子筹钱治病，后来则纯粹是出于对体操的热爱。",
+          "en": "Then his father rushed onto the track, and they finished the race together as the crowd cheered.",
+          "zh": "接着，他的父亲冲上跑道，父子俩在观众的欢呼声中一起跑完了比赛。",
           "words": [
             {
-              "w": "in one's forties",
-              "pos": "phr.",
-              "zh": "在某人四十多岁时"
-            },
-            {
-              "w": "keep doing sth",
-              "pos": "phr.",
-              "zh": "坚持做某事"
-            },
-            {
-              "w": "raise money",
-              "pos": "phr.",
-              "zh": "筹钱；募捐"
-            },
-            {
-              "w": "out of",
-              "pos": "phr.",
-              "zh": "出于（某种原因、感情）"
-            },
-            {
-              "w": "pure",
-              "pos": "adj.",
-              "zh": "纯粹的"
-            },
-            {
-              "w": "gymnastics",
-              "pos": "n.",
-              "zh": "体操"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Her courage and persistence touched millions of people worldwide.",
-          "zh": "她的勇气和毅力感动了全世界数以百万计的人。",
-          "words": [
-            {
-              "w": "courage",
-              "pos": "n.",
-              "zh": "勇气"
-            },
-            {
-              "w": "persistence",
-              "pos": "n.",
-              "zh": "毅力；坚持不懈"
-            },
-            {
-              "w": "touch",
+              "w": "rush",
               "pos": "v.",
-              "zh": "感动"
+              "zh": "冲；奔"
             },
             {
-              "w": "millions of",
-              "pos": "phr.",
-              "zh": "数以百万计的"
+              "w": "track",
+              "pos": "n.",
+              "zh": "跑道"
             },
             {
-              "w": "worldwide",
-              "pos": "adv.",
-              "zh": "在全世界"
+              "w": "crowd",
+              "pos": "n.",
+              "zh": "人群；观众"
+            },
+            {
+              "w": "cheer",
+              "pos": "v.",
+              "zh": "欢呼；喝彩"
             }
           ]
         },
         {
           "para": 4,
-          "en": "From her story, I deeply understand that the true Olympic spirit is not just about winning medals.",
-          "zh": "从她的故事中，我深深地懂得，真正的奥林匹克精神不只是赢得奖牌。",
+          "en": "He didn't win the race, but he won everyone's respect.",
+          "zh": "他没有赢得比赛，却赢得了所有人的尊敬。",
           "words": [
             {
-              "w": "deeply",
-              "pos": "adv.",
-              "zh": "深深地"
+              "w": "win",
+              "pos": "v.",
+              "zh": "赢得（win-won-won）"
             },
+            {
+              "w": "respect",
+              "pos": "n.",
+              "zh": "尊敬；敬意"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "To me, the Olympic spirit is not only about winning, but also about fighting to the end.",
+          "zh": "在我看来，奥运精神不仅关乎输赢，更在于坚持到底。",
+          "words": [
             {
               "w": "spirit",
               "pos": "n.",
               "zh": "精神"
             },
             {
-              "w": "medal",
-              "pos": "n.",
-              "zh": "奖牌"
+              "w": "not only … but also …",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "fight to the end",
+              "pos": "phr.",
+              "zh": "坚持到底；奋战到底"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "It is about challenging ourselves, sticking to our dreams, and showing respect for the sport.",
-          "zh": "它关乎挑战自我、坚持梦想，以及对这项运动的尊重。",
-          "words": [
-            {
-              "w": "challenge",
-              "pos": "v.",
-              "zh": "挑战"
-            },
-            {
-              "w": "stick to",
-              "pos": "phr.",
-              "zh": "坚持"
-            },
-            {
-              "w": "show respect for",
-              "pos": "phr.",
-              "zh": "对……表示尊重"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "For us teenagers, this spirit is truly meaningful.",
-          "zh": "对我们青少年来说，这种精神真的意义重大。",
+          "para": 5,
+          "en": "This spirit is important for teenagers' growth.",
+          "zh": "这种精神对青少年的成长很重要。",
           "words": [
             {
               "w": "teenager",
@@ -5569,26 +5799,21 @@ window.JINAN_PAPERS.push({
               "zh": "青少年"
             },
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；确实"
-            },
-            {
-              "w": "meaningful",
-              "pos": "adj.",
-              "zh": "有意义的"
+              "w": "growth",
+              "pos": "n.",
+              "zh": "成长"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Whenever we face difficulties in our studies or daily life, it encourages us to stay strong, work hard, and become better versions of ourselves.",
-          "zh": "每当我们在学习或日常生活中遇到困难时，它都会激励我们保持坚强、努力奋斗，成为更好的自己。",
+          "para": 5,
+          "en": "It teaches us to face difficulties bravely and never stop trying.",
+          "zh": "它教会我们勇敢地面对困难，永不停止努力。",
           "words": [
             {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当"
+              "w": "teach sb. to do",
+              "pos": "phr.",
+              "zh": "教某人做某事"
             },
             {
               "w": "face",
@@ -5596,28 +5821,351 @@ window.JINAN_PAPERS.push({
               "zh": "面对"
             },
             {
-              "w": "difficulty",
-              "pos": "n.",
-              "zh": "困难"
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
             },
             {
-              "w": "daily life",
+              "w": "never stop doing",
               "pos": "phr.",
-              "zh": "日常生活"
-            },
-            {
-              "w": "encourage sb to do sth",
-              "pos": "phr.",
-              "zh": "鼓励某人做某事"
-            },
-            {
-              "w": "version",
-              "pos": "n.",
-              "zh": "版本（better versions of ourselves 更好的自己）"
+              "zh": "从不停止做某事"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "记叙 + 议论 · 校英文报征文（介绍人物）：本质是“讲一个英雄的小故事 + 谈对奥运精神的理解 + 谈对青少年的意义”，主题 My Olympic Hero 作标题",
+          "audience": "校英文报的读者——全校同学；题目特意提醒“奥运英雄不一定是金牌得主”，希望你写一位用行动诠释奥运精神的运动员",
+          "person": "第一人称 my / me 表明“我心中的”英雄和“我的理解”；讲英雄的故事用第三人称 he；谈对青少年的意义用 us（我们青少年）",
+          "tense": "讲英雄的故事用一般过去时（was running, hurt, fell, stood, rushed, finished, cheered）；谈理解和意义用一般现在时（is, teaches），因为讲的是道理",
+          "wordLimit": "100 词左右，按 90—110 词把握；标题 My Olympic Hero 是题目给出的主题，不计入。正文 103 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My Olympic Hero"
+          ],
+          "points": [
+            {
+              "point": "开头：亮出我心中的奥运英雄——不是金牌得主（呼应题目提示）",
+              "quote": "My Olympic hero is not a gold medal winner but a British runner."
+            },
+            {
+              "point": "要点 1 · 简单介绍英雄的故事（时间、比赛 → 受伤摔倒 → 站起来继续 → 父亲帮他跑完）",
+              "quote": [
+                "At the 1992 Olympics, he was running in the 400-meter semi-final.",
+                "Suddenly, he hurt his leg and fell.",
+                "Instead of giving up, he stood up and moved on.",
+                "Then his father rushed onto the track, and they finished the race together as the crowd cheered."
+              ]
+            },
+            {
+              "point": "要点 2 · 结合人物经历，写出对奥运精神的理解",
+              "quote": [
+                "He didn't win the race, but he won everyone's respect.",
+                "To me, the Olympic spirit is not only about winning, but also about fighting to the end."
+              ]
+            },
+            {
+              "point": "要点 3 · 这种精神对青少年成长的意义",
+              "quote": [
+                "This spirit is important for teenagers' growth.",
+                "It teaches us to face difficulties bravely and never stop trying."
+              ]
+            }
+          ],
+          "notes": [
+            "题目说得很清楚：奥运英雄“不一定是摘得金牌的选手”，“许多没有站上领奖台的运动员”同样诠释了奥运精神——选一位没拿奖牌、却打动人心的运动员，最切题。",
+            "文中不得出现真实人名：介绍真实的运动员时，不写他的名字，用国籍和项目（a British runner）、时间和比赛（the 1992 Olympics, the 400-meter semi-final）来交代，同样清楚。",
+            "故事是真实的事，细节不能编错：范文写的是 1992 年奥运会男子 400 米半决赛中，一名英国选手腿部受伤摔倒，站起来继续向前，他的父亲冲进跑道陪他跑完全程，全场观众起立欢呼。",
+            "要点 2 要“结合人物经历”：先从故事里提炼（He didn't win the race, but he won everyone's respect.），再说出自己的理解，不要脱离故事空谈奥运精神。",
+            "要点 3 落到“青少年成长”：说清这种精神能让我们在学习和生活中怎样做。",
+            "“简单介绍”故事：抓住最感人的情节讲清楚即可，不必写运动员的全部经历，否则会超字数、挤掉后两个要点。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "照抄 My Olympic Hero。",
+            "purpose": "征文主题即标题，不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 亮出英雄（1 句）",
+            "content": "我心中的奥运英雄不是金牌得主，而是一名英国赛跑运动员。",
+            "purpose": "用 not … but … 呼应题目“英雄不一定是金牌得主”，开门见山，制造悬念。"
+          },
+          {
+            "part": "第 2 段 · 英雄的故事（4 句，约 45 词）",
+            "content": "1992 年奥运会 400 米半决赛 → 突然受伤摔倒 → 没有放弃，站起来继续 → 父亲冲上跑道，父子一起跑完，全场欢呼。",
+            "purpose": "完成要点 1；按事情发展顺序“简单介绍”，抓住最感人的情节。"
+          },
+          {
+            "part": "第 3 段 · 我对奥运精神的理解（2 句，约 27 词）",
+            "content": "从故事提炼（输了比赛，赢得尊敬）→ 我的理解（奥运精神不仅关乎输赢，更在于坚持到底）。",
+            "purpose": "完成要点 2；“结合人物经历”，观点从故事里自然长出来。"
+          },
+          {
+            "part": "第 4 段 · 对青少年成长的意义（2 句，约 18 词）",
+            "content": "这种精神对青少年的成长很重要 → 它教会我们勇敢面对困难、永不停止努力。",
+            "purpose": "完成要点 3；从“他”落到“我们”，回应征文的读者。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄标题，第一句用 not … but … 亮出英雄",
+            "detail": "标题 My Olympic Hero 照抄。第一句要回应题目的提示“奥运英雄不一定是摘得金牌的选手”，所以用 not … but …（不是……而是……）：My Olympic hero is not a gold medal winner but a British runner. 不能出现真实人名，就用国籍 + 项目（a British runner）来介绍，既遵守要求，又让读者好奇：他为什么是英雄？",
+            "write": "My Olympic hero is not a gold medal winner but a British runner.",
+            "why": "一句话亮明人物、扣住题意，并制造悬念，自然引出下面的故事。"
+          },
+          {
+            "title": "交代背景：什么时候、什么比赛",
+            "detail": "要点 1“简单介绍故事”，先交代背景：At the 1992 Olympics, he was running in the 400-meter semi-final. 用过去进行时 was running 写“当时正在比赛”，为下一句的“突然受伤”做铺垫（正在跑的时候突然出事）。400-meter 带连字符作定语，meter 不加 s；semi-final 是“半决赛”。",
+            "write": "At the 1992 Olympics, he was running in the 400-meter semi-final.",
+            "why": "时间、赛事一句交代清楚，故事有了可信的背景；过去进行时 + 一般过去时的搭配体现时态功底。"
+          },
+          {
+            "title": "写转折：受伤摔倒 → 不放弃",
+            "detail": "Suddenly 引出意外：Suddenly, he hurt his leg and fell.（hurt 的过去式还是 hurt；fall 的过去式是 fell）。接着写最打动人的选择：Instead of giving up, he stood up and moved on. instead of doing 把“本可以做的事”（放弃）和“实际做的事”（站起来继续）对比起来，人物的品质一下子就立住了。",
+            "write": [
+              "Suddenly, he hurt his leg and fell.",
+              "Instead of giving up, he stood up and moved on."
+            ],
+            "why": "两句写出故事的转折和高潮；Instead of doing 是写人物选择最有力的句型。"
+          },
+          {
+            "title": "写结局：父亲冲上跑道，全场欢呼",
+            "detail": "Then his father rushed onto the track, and they finished the race together as the crowd cheered. 两个分句用 and 连接：先写父亲冲上跑道（rush onto 冲上），再写父子一起跑完比赛；as the crowd cheered 是 as 引导的时间状语从句（在观众的欢呼声中），把现场气氛一并写出。全段四句都用一般过去时。",
+            "write": "Then his father rushed onto the track, and they finished the race together as the crowd cheered.",
+            "why": "故事有始有终，结尾画面感人；一句话里用了并列句和状语从句，语言紧凑。"
+          },
+          {
+            "title": "结合故事谈理解：先对比，再下定义",
+            "detail": "要点 2 要求“结合人物经历”。第一句从故事里提炼：He didn't win the race, but he won everyone's respect. 同一个动词 win 前后对照（没赢比赛，却赢得尊敬），短而有力。第二句说出自己的理解：To me, the Olympic spirit is not only about winning, but also about fighting to the end. To me（在我看来）表明是个人理解；not only … but also … 先承认输赢重要，再强调“坚持到底”——正好对应故事里“受伤后仍站起来跑完”。",
+            "write": [
+              "He didn't win the race, but he won everyone's respect.",
+              "To me, the Olympic spirit is not only about winning, but also about fighting to the end."
+            ],
+            "why": "观点紧扣故事，不是空喊口号；win 的对比句和 not only … but also … 都是公认的亮点句。"
+          },
+          {
+            "title": "落到青少年成长：从“他”转到“我们”",
+            "detail": "要点 3 谈这种精神对青少年成长的意义。第一句点明：This spirit is important for teenagers' growth.（teenagers' 是复数名词的所有格，撇号在 s 后面）。第二句说清具体怎么帮助我们：It teaches us to face difficulties bravely and never stop trying.（teach sb. to do 教某人做某事；never stop doing 永不停止做某事）。“永不停止努力”呼应故事里“站起来继续向前”，全文首尾一线。",
+            "write": [
+              "This spirit is important for teenagers' growth.",
+              "It teaches us to face difficulties bravely and never stop trying."
+            ],
+            "why": "意义写得具体（勇敢面对困难、永不停止努力），并和故事、理解前后呼应，三个要点环环相扣。"
+          },
+          {
+            "title": "全文自查（交卷前逐项核对）",
+            "detail": "① 三个要点：故事、对奥运精神的理解（结合经历）、对青少年成长的意义，各成一段；② 没有出现真实人名、校名；③ 时态：故事用过去时（was running, hurt, fell, stood, moved, rushed, finished, cheered, didn't win, won），理解和意义用一般现在时；④ 词数：正文 103 词（标题不计），在 90—110 之间；⑤ 拼写和标点：400-meter、semi-final、everyone's、teenagers' 的撇号位置。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 遵守写作要求，最后逐项确认。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全；语言准确，句式和词汇有变化；行文连贯；完全达到写作目的（让读者认识一位奥运英雄并理解奥运精神）。本文逐条做到，见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "选的英雄正是题目提示的“没有站上领奖台”的运动员；故事交代了时间、赛事、受伤、坚持、父亲相助、全场欢呼；对奥运精神的理解从故事中提炼（He didn't win the race, but he won everyone's respect.）；对青少年的意义写得具体（face difficulties bravely and never stop trying）。三个要点各成一段，无一遗漏。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构有变化：not … but …、过去进行时与一般过去时搭配、Instead of doing、并列句 + as 引导的状语从句、win 的对比句、not only … but also …、teach sb. to do、never stop doing。用词准确：semi-final、rush onto the track、respect、fight to the end、bravely。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "亮出英雄 → 讲故事 → 谈理解 → 谈意义，四段层层推进。Suddenly、Instead of、Then 串起故事；To me 引出个人理解；This spirit 承上启下；结尾 never stop trying 呼应故事中的 stood up and moved on。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题照抄；征文以讲故事打动人、以观点启发人，语气真诚；人称从 he 到 me 再到 us，过渡自然。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 103 词（标题不计），符合“100 词左右”；全文没有出现真实人名、校名，用国籍、项目和赛事来介绍人物。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My Olympic hero is ×××, the famous runner …（直接写出运动员的真名）",
+            "right": "My Olympic hero is not a gold medal winner but a British runner.",
+            "why": "写作要求规定“文中不得出现真实人名”；用国籍、项目、赛事介绍人物，同样清楚。"
+          },
+          {
+            "wrong": "My Olympic hero is a gold medal winner. He won many gold medals.",
+            "right": "My Olympic hero is not a gold medal winner but a British runner.",
+            "why": "题目特意提示“奥运英雄不一定是摘得金牌的选手”，只写金牌和胜利，就偏离了题目想讨论的奥运精神。"
+          },
+          {
+            "wrong": "Suddenly, he hurted his leg and falled down.",
+            "right": "Suddenly, he hurt his leg and fell.",
+            "why": "hurt 的过去式还是 hurt；fall 的过去式是 fell，都是不规则变化。"
+          },
+          {
+            "wrong": "Instead of give up, he stood up and moved on.",
+            "right": "Instead of giving up, he stood up and moved on.",
+            "why": "instead of 是介词短语，后面接动名词 doing。"
+          },
+          {
+            "wrong": "The Olympic spirit is not only about winning, but also fight to the end.",
+            "right": "the Olympic spirit is not only about winning, but also about fighting to the end",
+            "why": "not only … but also … 连接的两部分要结构一致：about winning 对 about fighting。"
+          },
+          {
+            "wrong": "This spirit is important for teenager's growth.",
+            "right": "This spirit is important for teenagers' growth.",
+            "why": "泛指青少年用复数 teenagers，复数名词以 s 结尾，所有格只加撇号：teenagers'。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "not … but …",
+            "pos": "phr.",
+            "zh": "不是……而是……",
+            "inEssay": "not a gold medal winner but a British runner",
+            "inEssayZh": "不是金牌得主，而是一名英国赛跑运动员"
+          },
+          {
+            "w": "gold medal winner",
+            "pos": "phr.",
+            "zh": "金牌得主",
+            "inEssay": "a gold medal winner",
+            "inEssayZh": "金牌得主"
+          },
+          {
+            "w": "the Olympics",
+            "pos": "phr.",
+            "zh": "奥运会",
+            "note": "= the Olympic Games",
+            "inEssay": "At the 1992 Olympics",
+            "inEssayZh": "在 1992 年的奥运会上"
+          },
+          {
+            "w": "semi-final",
+            "pos": "n.",
+            "zh": "半决赛",
+            "note": "final 决赛",
+            "inEssay": "the 400-meter semi-final",
+            "inEssayZh": "400 米半决赛"
+          },
+          {
+            "w": "hurt",
+            "pos": "v.",
+            "zh": "使受伤",
+            "note": "hurt-hurt-hurt",
+            "inEssay": "he hurt his leg and fell",
+            "inEssayZh": "他腿部受伤，摔倒在地"
+          },
+          {
+            "w": "instead of doing",
+            "pos": "phr.",
+            "zh": "没有做……而是",
+            "inEssay": "Instead of giving up",
+            "inEssayZh": "他没有放弃"
+          },
+          {
+            "w": "move on",
+            "pos": "phr.",
+            "zh": "继续前进",
+            "inEssay": "he stood up and moved on",
+            "inEssayZh": "他站起来继续向前"
+          },
+          {
+            "w": "rush onto",
+            "pos": "phr.",
+            "zh": "冲上……",
+            "inEssay": "his father rushed onto the track",
+            "inEssayZh": "他的父亲冲上跑道"
+          },
+          {
+            "w": "cheer",
+            "pos": "v.",
+            "zh": "欢呼；喝彩",
+            "note": "cheer for sb. 为某人加油",
+            "inEssay": "as the crowd cheered",
+            "inEssayZh": "在观众的欢呼声中"
+          },
+          {
+            "w": "win one's respect",
+            "pos": "phr.",
+            "zh": "赢得某人的尊敬",
+            "inEssay": "he won everyone's respect",
+            "inEssayZh": "他赢得了所有人的尊敬"
+          },
+          {
+            "w": "spirit",
+            "pos": "n.",
+            "zh": "精神",
+            "note": "the Olympic spirit 奥运精神",
+            "inEssay": "the Olympic spirit",
+            "inEssayZh": "奥运精神"
+          },
+          {
+            "w": "fight to the end",
+            "pos": "phr.",
+            "zh": "坚持到底；奋战到底",
+            "inEssay": "fighting to the end",
+            "inEssayZh": "坚持到底"
+          },
+          {
+            "w": "growth",
+            "pos": "n.",
+            "zh": "成长",
+            "note": "动词 grow",
+            "inEssay": "teenagers' growth",
+            "inEssayZh": "青少年的成长"
+          },
+          {
+            "w": "face difficulties bravely",
+            "pos": "phr.",
+            "zh": "勇敢地面对困难",
+            "inEssay": "face difficulties bravely",
+            "inEssayZh": "勇敢地面对困难"
+          },
+          {
+            "w": "never stop doing",
+            "pos": "phr.",
+            "zh": "永不停止做某事",
+            "note": "stop to do 停下来去做另一件事",
+            "inEssay": "never stop trying",
+            "inEssayZh": "永不停止努力"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "My Olympic hero is not a gold medal winner but a British runner.",
+            "zh": "我心中的奥运英雄不是金牌得主，而是一名英国赛跑运动员。",
+            "pattern": "My … is not A but B.",
+            "note": "开头用 not … but … 打破常规印象，马上吸引读者。迁移：My hero is not a famous star but an ordinary bus driver."
+          },
+          {
+            "en": "Instead of giving up, he stood up and moved on.",
+            "zh": "他没有放弃，而是站起来继续向前。",
+            "pattern": "Instead of doing …, sb. did …",
+            "note": "用“没做什么”衬托“做了什么”，写人物品质特别有力。迁移：Instead of complaining, she tried again and again."
+          },
+          {
+            "en": "He didn't win the race, but he won everyone's respect.",
+            "zh": "他没有赢得比赛，却赢得了所有人的尊敬。",
+            "pattern": "sb. didn't win A, but sb. won B.",
+            "note": "同一个动词前后对照，简短有力，适合作“提炼故事意义”的句子。迁移：She didn't get first place, but she got a lot of friends."
+          },
+          {
+            "en": "To me, the Olympic spirit is not only about winning, but also about fighting to the end.",
+            "zh": "在我看来，奥运精神不仅关乎输赢，更在于坚持到底。",
+            "pattern": "To me, … is not only about A, but also about B.",
+            "note": "给一个概念下“自己的定义”，about 后面的两部分结构一致。迁移：To me, friendship is not only about having fun together, but also about helping each other."
+          }
+        ],
+        "officialNote": "原参考范文正文 149 词（标题不计），远超“100 词左右”的要求，并且写出了运动员的真实姓名，与“文中不得出现真实人名”的要求有冲突。本范文改写另一位没有站上领奖台的运动员（1992 年奥运会 400 米半决赛中受伤后坚持跑完的英国选手），不写姓名，正文 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "My Olympic Hero\n    My Olympic hero is not a gold medal winner but a British runner.\n    At the 1992 Olympics, he was running in the 400-meter semi-final. Suddenly, he hurt his leg and fell. Instead of giving up, he stood up and moved on. Then his father rushed onto the track, and they finished the race together as the crowd cheered.\n    He didn't win the race, but he won everyone's respect. To me, the Olympic spirit is not only about winning, but also about fighting to the end.\n    This spirit is important for teenagers' growth. It teaches us to face difficulties bravely and never stop trying."
     }
   ],
   "summary": "济南育英中学九年级上册英语 U8 单元检测：阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

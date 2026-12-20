@@ -1096,6 +1096,13 @@ window.JINAN_PAPERS.push({
               "a.m. 上午",
               "p.m. 下午"
             ]
+          },
+          "stemZh": "你可以在什么时候上这门中国书法课？",
+          "optionsZh": {
+            "A": "8 月 18 日上午 9:00。",
+            "B": "7 月 17 日上午 10:00。",
+            "C": "8 月 21 日下午 2:00。",
+            "D": "8 月 19 日下午 2:00。"
           }
         },
         {
@@ -1131,7 +1138,8 @@ window.JINAN_PAPERS.push({
               "early bird 早鸟（提前报名者）",
               "book v. 预订"
             ]
-          }
+          },
+          "stemZh": "Alice 打算 8 月 5 日和她的朋友一起预订这门课程。她们应该付多少钱？"
         },
         {
           "id": "23",
@@ -1166,6 +1174,13 @@ window.JINAN_PAPERS.push({
               "pre-order v. 预订",
               "artwork n. 艺术品"
             ]
+          },
+          "stemZh": "关于这门中国书法课程，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "纸张必须预订。",
+            "B": "它是“艺术月”活动的一部分。",
+            "C": "它只教小孩子。",
+            "D": "它是关于创作艺术作品的。"
           }
         },
         {
@@ -1201,6 +1216,13 @@ window.JINAN_PAPERS.push({
               "handwriting n. 书写；笔迹",
               "step-by-step adj. 逐步的"
             ]
+          },
+          "stemZh": "起初，Anika 对这门课程有什么想法？",
+          "optionsZh": {
+            "A": "这是一门相当容易又令人放松的课程。",
+            "B": "这可能会是一次愉快的经历。",
+            "C": "要有一手好字才能开始学。",
+            "D": "它为学生提供一步一步的指导。"
           }
         },
         {
@@ -1236,6 +1258,13 @@ window.JINAN_PAPERS.push({
               "invite v. 邀请",
               "poster n. 海报"
             ]
+          },
+          "stemZh": "这张海报的主要目的是什么？",
+          "optionsZh": {
+            "A": "邀请人们参加这门书法课程。",
+            "B": "介绍中国书法的书写工具。",
+            "C": "说明写一手漂亮字的重要性。",
+            "D": "增进人们对传统艺术的了解。"
           }
         }
       ],
@@ -1666,6 +1695,13 @@ window.JINAN_PAPERS.push({
               "by hand 亲手；手工",
               "collection n. 收藏品"
             ]
+          },
+          "stemZh": "为什么那只彩色的风筝对 Emily 来说很珍贵？",
+          "optionsZh": {
+            "A": "因为它相当昂贵。",
+            "B": "因为它是蝴蝶形状的。",
+            "C": "因为它是她爸爸送给她的。",
+            "D": "因为它是她唯一的一只风筝。"
           }
         },
         {
@@ -1702,6 +1738,13 @@ window.JINAN_PAPERS.push({
               "create v. 创造",
               "memory n. 回忆"
             ]
+          },
+          "stemZh": "Emily 是如何摆脱悲伤情绪的？",
+          "optionsZh": {
+            "A": "通过自己动手做一只风筝。",
+            "B": "通过买一只漂亮的风筝。",
+            "C": "通过找到丢失的风筝。",
+            "D": "通过创造新的回忆。"
           }
         },
         {
@@ -1738,6 +1781,13 @@ window.JINAN_PAPERS.push({
               "relieved adj. 释然的",
               "peaceful adj. 平静的"
             ]
+          },
+          "stemZh": "在这个故事中，Emily 的心情是如何变化的？",
+          "optionsZh": {
+            "A": "快乐—低落—兴奋。",
+            "B": "快乐—低落—平静。",
+            "C": "惊讶—担心—镇定。",
+            "D": "难过—后悔—快乐。"
           }
         },
         {
@@ -1773,6 +1823,13 @@ window.JINAN_PAPERS.push({
               "connection n. 联系",
               "physical object 有形的物体"
             ]
+          },
+          "stemZh": "我们可以从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "我们失去东西后不应该难过。",
+            "B": "和家人一起放风筝是令人愉快的。",
+            "C": "我们几乎找不到丢失的风筝。",
+            "D": "我们应该珍惜快乐的家庭时光。"
           }
         },
         {
@@ -1808,6 +1865,13 @@ window.JINAN_PAPERS.push({
               "lesson n. 教训；一课",
               "lead to 导致；带来"
             ]
+          },
+          "stemZh": "这篇短文最合适的标题是什么？",
+          "optionsZh": {
+            "A": "一只漂亮的风筝",
+            "B": "学会放下的一课",
+            "C": "幸福的一家",
+            "D": "风筝收藏"
           }
         }
       ],
@@ -2272,6 +2336,13 @@ window.JINAN_PAPERS.push({
               "carry out an operation 做手术",
               "expectation n. 期望"
             ]
+          },
+          "stemZh": "在第 2 段中，作者用这两个例子来说明什么？",
+          "optionsZh": {
+            "A": "运动员应该成为完美主义者。",
+            "B": "完美主义对人有害。",
+            "C": "完美主义可能带来好的结果。",
+            "D": "只有完美主义者才能成功。"
           }
         },
         {
@@ -2307,6 +2378,13 @@ window.JINAN_PAPERS.push({
               "criticize v. 批评",
               "strict adj. 严格的"
             ]
+          },
+          "stemZh": "哪一项是第二种完美主义的例子？",
+          "optionsZh": {
+            "A": "Tony 认为，如果他做得完美，他妈妈就会高兴。",
+            "B": "Danny 希望他的女儿能把每件事都做得完美。",
+            "C": "Jenny 总是希望自己在每件事上都能表现出色。",
+            "D": "Paul 对自己期望很高，而且总是做到最好。"
           }
         },
         {
@@ -2342,6 +2420,13 @@ window.JINAN_PAPERS.push({
               "accept v. 接受；接纳",
               "on the other hand 另一方面"
             ]
+          },
+          "stemZh": "我们怎样才能减少对完美的追求？",
+          "optionsZh": {
+            "A": "通过做各种各样的运动。",
+            "B": "通过学会接纳自己。",
+            "C": "通过不停地批评别人。",
+            "D": "通过少喝酒、健康饮食。"
           }
         },
         {
@@ -2377,6 +2462,13 @@ window.JINAN_PAPERS.push({
               "harmful adj. 有害的",
               "lead to 导致"
             ]
+          },
+          "stemZh": "画线词“pernicious”可能是什么意思？",
+          "optionsZh": {
+            "A": "常见的。",
+            "B": "积极的；活跃的。",
+            "C": "宝贵的。",
+            "D": "有害的。"
           }
         },
         {
@@ -2412,6 +2504,13 @@ window.JINAN_PAPERS.push({
               "each coin has two sides 凡事都有两面性",
               "effect n. 影响"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "完美主义有两面性",
+            "B": "三种不同类型的完美主义",
+            "C": "完美主义很重要",
+            "D": "每个人都需要成为完美主义者"
           }
         }
       ],
@@ -2885,6 +2984,13 @@ window.JINAN_PAPERS.push({
               "effort n. 努力；力气",
               "avoid v. 避免"
             ]
+          },
+          "stemZh": "根据第 2 段，人们为什么更喜欢重复出现的事物？",
+          "optionsZh": {
+            "A": "因为它们能帮助人们更好地理解。",
+            "B": "因为它们通常会带来好的结果。",
+            "C": "因为它们看起来更安全，而且需要花费的精力更少。",
+            "D": "因为人们喜欢对它们进行深入思考。"
           }
         },
         {
@@ -2920,6 +3026,13 @@ window.JINAN_PAPERS.push({
               "disordered adj. 杂乱的",
               "even though 尽管"
             ]
+          },
+          "stemZh": "在 Zajonc 的研究中，是什么导致了人们对某些图形的偏爱？",
+          "optionsZh": {
+            "A": "人们对这些图形的第一感觉。",
+            "B": "这些图形出现的顺序。",
+            "C": "个人在艺术和审美方面的品味。",
+            "D": "人们看到这些图形的次数。"
           }
         },
         {
@@ -2957,7 +3070,8 @@ window.JINAN_PAPERS.push({
               "preference n. 偏爱",
               "get mad 恼火"
             ]
-          }
+          },
+          "stemZh": "根据短文，下列哪一幅图表最能体现“单纯曝光效应”？"
         },
         {
           "id": "39",
@@ -2993,6 +3107,13 @@ window.JINAN_PAPERS.push({
               "influence n. 影响",
               "realize v. 意识到"
             ]
+          },
+          "stemZh": "最后一段的目的是什么？",
+          "optionsZh": {
+            "A": "质疑广告行业。",
+            "B": "建议政府禁止广告。",
+            "C": "介绍一个最新的研究课题。",
+            "D": "提醒人们认识到广告的影响。"
           }
         },
         {
@@ -3028,6 +3149,13 @@ window.JINAN_PAPERS.push({
               "discoverer n. 发现者",
               "science n. 科学"
             ]
+          },
+          "stemZh": "你可以在杂志的哪个栏目中找到这篇文章？",
+          "optionsZh": {
+            "A": "生活方式。",
+            "B": "科学。",
+            "C": "商业。",
+            "D": "教育。"
           }
         }
       ],
@@ -3069,31 +3197,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "But it may lead to a better understanding of the problem."
+          "text": "But it may lead to a better understanding of the problem.",
+          "zh": "但它可能会让人更好地理解这个问题。"
         },
         {
           "key": "B",
-          "text": "That is why students should solve problems by themselves."
+          "text": "That is why students should solve problems by themselves.",
+          "zh": "这就是为什么学生应该自己解决问题。"
         },
         {
           "key": "C",
-          "text": "It can also change how we see both ourselves and others."
+          "text": "It can also change how we see both ourselves and others.",
+          "zh": "它还能改变我们看待自己和他人的方式。"
         },
         {
           "key": "D",
-          "text": "These good values play an important role in students' lives."
+          "text": "These good values play an important role in students' lives.",
+          "zh": "这些美好的品质在学生的生活中起着重要作用。"
         },
         {
           "key": "E",
-          "text": "They must also avoid sounding unfriendly or too sure of themselves."
+          "text": "They must also avoid sounding unfriendly or too sure of themselves.",
+          "zh": "他们还必须避免让自己听起来不友好或过于自以为是。"
         },
         {
           "key": "F",
-          "text": "Real friends should always agree with each other completely."
+          "text": "Real friends should always agree with each other completely.",
+          "zh": "真正的朋友应该总是彼此完全意见一致。"
         },
         {
           "key": "G",
-          "text": "Instead, they sometimes make it possible for us to face them honestly."
+          "text": "Instead, they sometimes make it possible for us to face them honestly.",
+          "zh": "相反，他们有时会让我们能够坦诚地面对这些问题。"
         }
       ],
       "translation": [
@@ -3929,6 +4064,12 @@ window.JINAN_PAPERS.push({
               "labor n. 劳动",
               "can't stand 无法忍受"
             ]
+          },
+          "optionsZh": {
+            "A": "太酷了。",
+            "B": "不客气。",
+            "C": "我受不了它。",
+            "D": "别在意它。"
           }
         },
         {
@@ -3964,6 +4105,12 @@ window.JINAN_PAPERS.push({
               "plant vegetables 种菜",
               "milk the cows 挤牛奶"
             ]
+          },
+          "optionsZh": {
+            "A": "你可以待在学校里。",
+            "B": "它们只面向成年人。",
+            "C": "我们要去一个农场。",
+            "D": "你可以向他求助。"
           }
         },
         {
@@ -3999,6 +4146,12 @@ window.JINAN_PAPERS.push({
               "environmental protection 环境保护",
               "turn ... into ... 把……变成……"
             ]
+          },
+          "optionsZh": {
+            "A": "你们要和谁一起去？",
+            "B": "你们什么时候去？",
+            "C": "你们为什么要去那里？",
+            "D": "你们还要做些什么？"
           }
         },
         {
@@ -4034,6 +4187,12 @@ window.JINAN_PAPERS.push({
               "join v. 加入",
               "school gate 校门"
             ]
+          },
+          "optionsZh": {
+            "A": "你喜欢这个项目吗？",
+            "B": "我可以加入你们吗？",
+            "C": "你们多久参加一次？",
+            "D": "我能为它做些什么？"
           }
         },
         {
@@ -4069,6 +4228,12 @@ window.JINAN_PAPERS.push({
               "see you then 到时候见",
               "I have no idea. 我不知道。"
             ]
+          },
+          "optionsZh": {
+            "A": "到时候见。",
+            "B": "我不知道。",
+            "C": "没关系。",
+            "D": "我不这么认为。"
           }
         }
       ],
@@ -4543,6 +4708,13 @@ window.JINAN_PAPERS.push({
               "present n. 礼物",
               "diamond n. 钻石"
             ]
+          },
+          "stemZh": "第 51 空：我所有的朋友都收到了很棒的______：钻石、手表，或者其他特别的东西。",
+          "optionsZh": {
+            "A": "蛋糕（cake 的复数）",
+            "B": "花（flower 的复数）",
+            "C": "礼物（present 的复数）",
+            "D": "信（letter 的复数）"
           }
         },
         {
@@ -4579,6 +4751,13 @@ window.JINAN_PAPERS.push({
               "prepare v. 准备",
               "surprise n. 惊喜"
             ]
+          },
+          "stemZh": "第 52 空：我在想，我的家人______为我准备了惊喜。",
+          "optionsZh": {
+            "A": "是否",
+            "B": "什么",
+            "C": "哪里；在哪里",
+            "D": "为什么"
           }
         },
         {
@@ -4614,6 +4793,13 @@ window.JINAN_PAPERS.push({
               "dresser set 梳妆盒",
               "own v. 拥有"
             ]
+          },
+          "stemZh": "第 53 空：就是 Schiller 先生店里那个我一直______的梳妆盒！",
+          "optionsZh": {
+            "A": "携带；搬运（carry 的过去式）",
+            "B": "欣赏；喜爱（admire 的过去式）",
+            "C": "拥有（own 的过去式）",
+            "D": "收集（collect 的过去式）"
           }
         },
         {
@@ -4649,6 +4835,13 @@ window.JINAN_PAPERS.push({
               "lend v. 借出",
               "return v. 归还"
             ]
+          },
+          "stemZh": "第 54 空：第二天早上，我把我那漂亮的梳妆盒______给我的姐妹 Christine。",
+          "optionsZh": {
+            "A": "借给（lend 的过去式）",
+            "B": "反映；反射（reflect 的过去式）",
+            "C": "归还；返回（return 的过去式）",
+            "D": "给……看；展示（show 的过去式）"
           }
         },
         {
@@ -4684,6 +4877,13 @@ window.JINAN_PAPERS.push({
               "point at 指着",
               "look up 查阅；抬头看"
             ]
+          },
+          "stemZh": "第 55 空：她______我，说：“这么说，你得到了想要的东西。……”",
+          "optionsZh": {
+            "A": "指着（point at 的过去式）",
+            "B": "同意（agree with 的过去式）",
+            "C": "看着（look at 的过去式）",
+            "D": "抬头看；查阅（look up 的过去式）"
           }
         },
         {
@@ -4719,6 +4919,13 @@ window.JINAN_PAPERS.push({
               "brooch n. 胸针",
               "silver adj. 银的"
             ]
+          },
+          "stemZh": "第 56 空：那可是她妈妈______她的唯一的东西啊！",
+          "optionsZh": {
+            "A": "留给；离开（leave 的过去式）",
+            "B": "提醒（remind 的过去式）",
+            "C": "想念；错过（miss 的过去式）",
+            "D": "教（teach 的过去式）"
           }
         },
         {
@@ -4754,6 +4961,13 @@ window.JINAN_PAPERS.push({
               "shoulder n. 肩膀",
               "gently adv. 轻轻地"
             ]
+          },
+          "stemZh": "第 57 空：这时我哭了起来，爸爸轻轻地______我的肩膀。",
+          "optionsZh": {
+            "A": "推（push 的过去式）",
+            "B": "摇动；握（手）（shake 的过去式）",
+            "C": "打；敲打（beat 的过去式）",
+            "D": "触摸；轻抚（touch 的过去式）"
           }
         },
         {
@@ -4789,6 +5003,13 @@ window.JINAN_PAPERS.push({
               "more than 多于；胜过",
               "excitement n. 兴奋"
             ]
+          },
+          "stemZh": "第 58 空：“比起那枚胸针，妈妈更希望你______。”",
+          "optionsZh": {
+            "A": "细心的；小心的",
+            "B": "开心的；快乐的",
+            "C": "自信的",
+            "D": "勇敢的"
           }
         },
         {
@@ -4824,6 +5045,13 @@ window.JINAN_PAPERS.push({
               "on one's way to 在去……的路上",
               "think of 想到"
             ]
+          },
+          "stemZh": "第 59 空：……我想到，对妈妈来说，请 Schiller 先生收下胸针来抵账是多么______的一件事。",
+          "optionsZh": {
+            "A": "安全的",
+            "B": "重要的",
+            "C": "困难的；艰难的",
+            "D": "顺利的；光滑的"
           }
         },
         {
@@ -4859,6 +5087,13 @@ window.JINAN_PAPERS.push({
               "carefully adv. 仔细地",
               "repair v. 修理"
             ]
+          },
+          "stemZh": "第 60 空：Schiller 先生仔细地______了梳妆盒。",
+          "optionsZh": {
+            "A": "修理（repair 的过去式）",
+            "B": "检查（check 的过去式）",
+            "C": "制作（make 的过去式）",
+            "D": "粉刷；绘画（paint 的过去式）"
           }
         },
         {
@@ -4894,6 +5129,13 @@ window.JINAN_PAPERS.push({
               "vacation n. 假期",
               "bravely adv. 勇敢地"
             ]
+          },
+          "stemZh": "第 61 空：……我暑假里每一个______日子都会来给他干活。",
+          "optionsZh": {
+            "A": "晴朗的",
+            "B": "幸运的",
+            "C": "特别的",
+            "D": "单个的；（every single 强调）每一个"
           }
         },
         {
@@ -4929,6 +5171,13 @@ window.JINAN_PAPERS.push({
               "kindly adv. 好心地",
               "agree v. 同意"
             ]
+          },
+          "stemZh": "第 62 空：这件事并不像我______的那么难。",
+          "optionsZh": {
+            "A": "认为；想（think 的过去式）",
+            "B": "证明（prove 的过去式）",
+            "C": "要求；需要（require 的过去式）",
+            "D": "希望；但愿（wish 的过去式）"
           }
         },
         {
@@ -4964,6 +5213,13 @@ window.JINAN_PAPERS.push({
               "not only ... but (also) ... 不仅……而且……",
               "hobby n. 爱好"
             ]
+          },
+          "stemZh": "第 63 空：我离开商店时，不仅带着妈妈的胸针，还带着一个明天就开始的______。",
+          "optionsZh": {
+            "A": "微笑",
+            "B": "旅行",
+            "C": "爱好",
+            "D": "工作"
           }
         },
         {
@@ -4999,6 +5255,13 @@ window.JINAN_PAPERS.push({
               "nervous adj. 紧张的",
               "childish adj. 幼稚的"
             ]
+          },
+          "stemZh": "第 64 空：我感到非常______。",
+          "optionsZh": {
+            "A": "迷茫的；迷路的",
+            "B": "疲倦的；累的",
+            "C": "自豪的；骄傲的",
+            "D": "紧张的"
           }
         },
         {
@@ -5034,6 +5297,13 @@ window.JINAN_PAPERS.push({
               "childish adj. 幼稚的",
               "silly adj. 傻的；可笑的"
             ]
+          },
+          "stemZh": "第 65 空：那个梳妆盒似乎______变成了一件幼稚又可笑的东西。",
+          "optionsZh": {
+            "A": "最近",
+            "B": "突然；一下子",
+            "C": "高度地；非常",
+            "D": "恰当地；正确地"
           }
         }
       ],
@@ -5921,17 +6191,389 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "在你的学习生活中，越来越多的作业可以在智能手机或者平板电脑上完成。假设你是李华，你校校报“学生交流栏目”正在征集短文，话题是“学生是否有必要用电子设备完成作业 (Is it necessary for students to use electronic devices for homework?)”。请你写一篇短文投稿给校报栏目组阐述你的观点。\n内容提示：\n1. 你的观点；\n2. 理由（至少2个）；\n3. 相应建议。\n要求：1. 词数 100 词左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Is it necessary for students to use electronic devices for homework? In my opinion, using them properly can be helpful, though we shouldn't rely on them too much.\n\nFirst, smartphones and tablets make learning more convenient. Students can look up new words, watch short teaching videos, and hand in homework quickly. Second, online apps give instant feedback, which helps us find and correct mistakes in time.\n\nHowever, staring at screens too long harms our eyesight, and games or messages can easily distract us. Therefore, I suggest using electronic devices only when necessary and setting a clear time limit each day. Parents and teachers can also guide us to build healthy study habits.",
+      "modelEssay": "    Nowadays, more and more homework can be done on smartphones or tablets. However, I don't think it is necessary for students to use electronic devices for homework.\n    First, staring at screens too long is harmful to our eyes. Second, it is hard to focus on homework with games and messages around. Besides, some students may search for answers online instead of thinking for themselves.\n    Therefore, I suggest doing most homework on paper and using devices only when we have to, for example, to practice listening. Parents can also help us set a daily time limit. In this way, we can study better and stay healthy.",
+      "writingGuide": {
+        "task": {
+          "genre": "议论文 · 校报投稿（就“学生是否有必要用电子设备完成作业”发表观点）：本质是“观点 + 理由 + 建议”的三段式小议论文",
+          "audience": "校报“学生交流栏目”的读者——全校同学和老师；要把观点说清楚、理由说充分、建议说具体，让读者信服",
+          "person": "第一人称 I 表达观点（I don't think …, I suggest …）；讲理由和建议时用 we / our / students，把读者也包括进来",
+          "tense": "全文一般现在时：讨论的是现在普遍存在的现象和道理；情态动词 can / may 表示可能性和建议",
+          "wordLimit": "词数 100 词左右，没有给出开头或结尾，全文都计入；“左右”按 90–110 词把握",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "引出话题：越来越多的作业可以在电子设备上完成",
+              "quote": "Nowadays, more and more homework can be done on smartphones or tablets."
+            },
+            {
+              "point": "要点 1 · 观点：没有必要用电子设备完成作业",
+              "quote": "However, I don't think it is necessary for students to use electronic devices for homework."
+            },
+            {
+              "point": "要点 2 · 理由①：长时间看屏幕伤眼睛",
+              "quote": "First, staring at screens too long is harmful to our eyes."
+            },
+            {
+              "point": "要点 2 · 理由②：游戏和消息让人分心",
+              "quote": "Second, it is hard to focus on homework with games and messages around."
+            },
+            {
+              "point": "要点 2 · 理由③：容易上网搜答案，不独立思考",
+              "quote": "Besides, some students may search for answers online instead of thinking for themselves."
+            },
+            {
+              "point": "要点 3 · 建议①：作业主要在纸上完成，确有需要（如练听力）才用设备",
+              "quote": "Therefore, I suggest doing most homework on paper and using devices only when we have to, for example, to practice listening."
+            },
+            {
+              "point": "要点 3 · 建议②：父母帮助设定每天的使用时限",
+              "quote": "Parents can also help us set a daily time limit."
+            },
+            {
+              "point": "收尾：说明建议的好处，回扣“学习”和“健康”",
+              "quote": "In this way, we can study better and stay healthy."
+            }
+          ],
+          "notes": [
+            "话题是一个一般疑问句（Is it necessary …?），观点必须正面回答“有必要”或“没必要”，不能含糊其辞；本文选“没必要”，并承认确有需要时可以用，观点明确又不绝对。",
+            "理由“至少 2 个”：本文写了 3 个（伤眼、分心、不独立思考），用 First / Second / Besides 分层，阅卷老师一眼能数清。",
+            "建议要“相应”：建议必须针对前面的理由——“纸上完成”解决分心和抄答案，“设定时限”解决伤眼，不能另起炉灶。",
+            "投稿短文不需要写称呼和落款；文中不得出现真实的人名、校名。",
+            "electronic devices 是统称，smartphones、tablets 是具体例子，交替使用避免重复。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 引题 + 观点（2 句）",
+            "content": "背景句（越来越多作业可以在手机、平板上完成）→ However 转折，亮明观点：没有必要。",
+            "purpose": "先交代讨论的现象，再用转折亮观点，开门见山完成要点 1。"
+          },
+          {
+            "part": "第 2 段 · 理由（3 句，约 37 词）",
+            "content": "First 伤眼 → Second 分心 → Besides 搜答案、不独立思考。",
+            "purpose": "完成要点 2，三个理由从“身体”到“专注”再到“思考能力”，层层递进。"
+          },
+          {
+            "part": "第 3 段 · 建议 + 收尾（3 句，约 41 词）",
+            "content": "Therefore 引出建议①（纸上完成，必要时才用设备）→ 建议②（父母帮忙设时限）→ In this way 总结好处。",
+            "purpose": "完成要点 3；建议与理由一一对应，结尾一句回扣“学得更好、保持健康”。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句：用题目里的现象引出话题",
+            "detail": "议论文开头先交代“大家在讨论什么”。题目第一句就是现象：“越来越多的作业可以在智能手机或平板电脑上完成”。照这个意思写：Nowadays, more and more homework can be done on smartphones or tablets. 作业是“被完成”的，所以用含情态动词的被动语态 can be done；homework 是不可数名词，more and more homework 后面不加 s。",
+            "write": "Nowadays, more and more homework can be done on smartphones or tablets.",
+            "why": "开头紧扣题目背景，读者马上知道话题；can be done 被动语态用得准确。"
+          },
+          {
+            "title": "亮明观点：However 转折 + 否定前移",
+            "detail": "现象说完，用 However 转折，说出自己的立场。中文是“我认为没有必要”，英语习惯把否定放在 think 上：I don't think it is necessary …（否定前移），而不是 I think it is not necessary …。后面用 It is necessary for sb. to do sth. 句型，并把题目中的 electronic devices 和 for homework 原样用上，观点和话题严丝合缝。",
+            "write": "However, I don't think it is necessary for students to use electronic devices for homework.",
+            "why": "观点一句话说清，正面回答了题目的问题，阅卷老师第一段就能找到要点 1。"
+          },
+          {
+            "title": "理由①②：先写身体，再写专注",
+            "detail": "第一个理由最直观：伤眼睛。“长时间盯着屏幕”是一件事，作主语要用动名词：staring at screens too long；be harmful to（对……有害）比 is bad for 更正式。第二个理由：分心。用 it is hard to focus on homework（很难专心做作业），句末接 with games and messages around（身边有游戏和消息），with 复合结构一下就交代了“分心的原因”。",
+            "write": [
+              "First, staring at screens too long is harmful to our eyes.",
+              "Second, it is hard to focus on homework with games and messages around."
+            ],
+            "why": "两个理由各一句，First / Second 层次清楚；动名词主语、with 复合结构让语言有变化。"
+          },
+          {
+            "title": "理由③：用 instead of 写出“不动脑”的问题",
+            "detail": "前两个理由讲身体和专注，第三个理由上升到学习本身：有的学生遇到难题就上网搜答案，而不是自己思考。search for answers online（search for 寻找；不能写成 search answers），instead of thinking for themselves（instead of 后接动名词；think for oneself 独立思考）。用 Besides 引出，表示“除此之外还有一点”，may 表示“可能”，语气客观。",
+            "write": "Besides, some students may search for answers online instead of thinking for themselves.",
+            "why": "第三个理由触及“作业的目的是锻炼思考”，让论证更有深度，超出“至少 2 个”的要求。"
+          },
+          {
+            "title": "建议①：Therefore 引出，针对理由②③",
+            "detail": "Therefore 承上启下：既然有这些问题，所以建议……。suggest 后面接动名词：I suggest doing most homework on paper（大部分作业在纸上完成，解决分心和抄答案的问题）and using devices only when we have to（只在必须用的时候才用设备）。再用 for example, to practice listening 举出“必须用”的情况——观点就不会显得绝对。",
+            "write": "Therefore, I suggest doing most homework on paper and using devices only when we have to, for example, to practice listening.",
+            "why": "建议具体、可操作，并且和理由一一对应；举例说明“例外”，观点有分寸。"
+          },
+          {
+            "title": "建议②：父母帮忙设时限，并一句话收尾",
+            "detail": "第二条建议针对理由①“伤眼”：Parents can also help us set a daily time limit.（help sb. do sth.，daily time limit 每天的使用时限）。最后用 In this way 总结建议的好处：we can study better and stay healthy——study better 对应“分心、不思考”，stay healthy 对应“伤眼”，全文闭合。",
+            "write": [
+              "Parents can also help us set a daily time limit.",
+              "In this way, we can study better and stay healthy."
+            ],
+            "why": "建议从学生自己延伸到家长，角度更全面；结尾回扣理由，首尾呼应。"
+          },
+          {
+            "title": "全文自查：观点、理由、建议、字数",
+            "detail": "交卷前逐项检查：① 观点是否正面回答了题目（I don't think it is necessary …）；② 理由至少两个（本文三个）；③ 每条建议都能对上某个理由；④ 语法：动名词作主语（Staring …）、suggest doing、search for、instead of doing；⑤ 全文 105 词，在 90–110 词之间；⑥ 拼写：necessary、electronic、devices、harmful、therefore。",
+            "why": "议论文的满分关键是“观点明确、论据充分、建议对应”，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，要点齐全；语言准确、丰富；结构清楚、衔接自然；完全达到写作目的。本文观点、理由、建议三个要点都清楚，下面逐条说明。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 观点：I don't think it is necessary for students to use electronic devices for homework，正面回答话题。要点 2 理由：伤眼（staring at screens too long）、分心（with games and messages around）、不独立思考（instead of thinking for themselves），超过“至少 2 个”。要点 3 建议：纸上完成、必要时才用（如练听力）；父母帮忙设定时限，与理由一一对应。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构多样：情态动词被动语态（can be done）、否定前移（I don't think …）、It is necessary for sb. to do sth.、动名词作主语（Staring at screens …）、with 复合结构、instead of doing、suggest doing、help sb. do sth.。用词准确：be harmful to、focus on、search for、think for oneself、time limit。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：观点 → 理由 → 建议。However、First、Second、Besides、Therefore、In this way 一路衔接，逻辑链清晰：现象 → 立场 → 原因 → 对策 → 好处。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "校报投稿短文，不需要称呼落款；语气客观、理性（may、can），观点明确又不绝对（only when we have to），适合在“学生交流栏目”发表。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 105 词，符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I think it is not necessary for students use electronic devices.",
+            "right": "I don't think it is necessary for students to use electronic devices for homework.",
+            "why": "英语习惯“否定前移”，否定 think 而不否定从句；句型是 It is necessary for sb. to do sth.，to 不能丢。"
+          },
+          {
+            "wrong": "Stare at screens too long is harmful to our eyes.",
+            "right": "Staring at screens too long is harmful to our eyes.",
+            "why": "动词短语作主语要用动名词（或不定式）形式。"
+          },
+          {
+            "wrong": "Some students may search answers online.",
+            "right": "Some students may search for answers online.",
+            "why": "“寻找、查找某物”是 search for sth.；search + 地点 意思是“搜查某处”。"
+          },
+          {
+            "wrong": "I suggest to do most homework on paper.",
+            "right": "I suggest doing most homework on paper.",
+            "why": "suggest 后面接动名词，不接不定式；也可以写 I suggest that we (should) do …。"
+          },
+          {
+            "wrong": "Electronic devices are useful. But they are harmful. So we should use them. （观点摇摆）",
+            "right": "However, I don't think it is necessary for students to use electronic devices for homework.",
+            "why": "议论文观点必须明确，正反都说却不表态，会被判“观点不清”，影响档次。"
+          },
+          {
+            "wrong": "建议写成 We should study hard and listen to our teachers.",
+            "right": "Therefore, I suggest doing most homework on paper … Parents can also help us set a daily time limit.",
+            "why": "题目要求“相应建议”，建议要针对前面的理由（分心、伤眼），与话题无关的建议不得分。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "nowadays",
+            "pos": "adv.",
+            "zh": "如今；现在",
+            "inEssay": "Nowadays,",
+            "inEssayZh": "如今，"
+          },
+          {
+            "w": "more and more",
+            "pos": "phr.",
+            "zh": "越来越多的",
+            "inEssay": "more and more homework can be done",
+            "inEssayZh": "越来越多的作业可以完成"
+          },
+          {
+            "w": "necessary",
+            "pos": "adj.",
+            "zh": "必要的",
+            "note": "It is necessary for sb. to do sth.",
+            "inEssay": "I don't think it is necessary for students to use electronic devices",
+            "inEssayZh": "我认为学生没有必要使用电子设备"
+          },
+          {
+            "w": "electronic device",
+            "pos": "n.",
+            "zh": "电子设备",
+            "note": "device 可数名词",
+            "inEssay": "electronic devices",
+            "inEssayZh": "电子设备"
+          },
+          {
+            "w": "stare at",
+            "pos": "phr.",
+            "zh": "盯着看",
+            "inEssay": "staring at screens too long",
+            "inEssayZh": "盯着屏幕太久"
+          },
+          {
+            "w": "be harmful to",
+            "pos": "phr.",
+            "zh": "对……有害",
+            "note": "= be bad for",
+            "inEssay": "is harmful to our eyes",
+            "inEssayZh": "对我们的眼睛有害"
+          },
+          {
+            "w": "focus on",
+            "pos": "phr.",
+            "zh": "专注于；集中注意力于",
+            "inEssay": "it is hard to focus on homework",
+            "inEssayZh": "很难专心做作业"
+          },
+          {
+            "w": "with … around",
+            "pos": "phr.",
+            "zh": "（身边）有……在",
+            "note": "with 复合结构",
+            "inEssay": "with games and messages around",
+            "inEssayZh": "身边有游戏和消息"
+          },
+          {
+            "w": "search for",
+            "pos": "phr.",
+            "zh": "搜寻；查找",
+            "inEssay": "search for answers online",
+            "inEssayZh": "上网搜答案"
+          },
+          {
+            "w": "instead of doing",
+            "pos": "phr.",
+            "zh": "而不是做……",
+            "inEssay": "instead of thinking for themselves",
+            "inEssayZh": "而不是自己动脑思考"
+          },
+          {
+            "w": "think for oneself",
+            "pos": "phr.",
+            "zh": "独立思考",
+            "inEssay": "thinking for themselves",
+            "inEssayZh": "自己思考"
+          },
+          {
+            "w": "suggest doing",
+            "pos": "phr.",
+            "zh": "建议做某事",
+            "note": "= suggest that sb. (should) do",
+            "inEssay": "I suggest doing most homework on paper",
+            "inEssayZh": "我建议大部分作业在纸上完成"
+          },
+          {
+            "w": "only when …",
+            "pos": "phr.",
+            "zh": "只有在……的时候",
+            "inEssay": "using devices only when we have to",
+            "inEssayZh": "只在必须用的时候才使用设备"
+          },
+          {
+            "w": "for example",
+            "pos": "phr.",
+            "zh": "例如",
+            "inEssay": "for example, to practice listening",
+            "inEssayZh": "比如练习听力"
+          },
+          {
+            "w": "time limit",
+            "pos": "n.",
+            "zh": "时间限制；时限",
+            "inEssay": "set a daily time limit",
+            "inEssayZh": "设定每天的使用时限"
+          },
+          {
+            "w": "in this way",
+            "pos": "phr.",
+            "zh": "这样；用这种方法",
+            "inEssay": "In this way,",
+            "inEssayZh": "这样一来，"
+          },
+          {
+            "w": "stay healthy",
+            "pos": "phr.",
+            "zh": "保持健康",
+            "note": "= keep healthy",
+            "inEssay": "we can study better and stay healthy",
+            "inEssayZh": "我们就能学得更好，也能保持健康"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "However, I don't think it is necessary for students to use electronic devices for homework.",
+            "zh": "然而，我认为学生没有必要用电子设备来完成作业。",
+            "pattern": "However, I don't think it is necessary for sb. to do sth.",
+            "note": "否定前移 + It is necessary for sb. to do sth.，议论文亮观点的标准句。迁移：I don't think it is necessary for us to buy expensive clothes."
+          },
+          {
+            "en": "First, staring at screens too long is harmful to our eyes.",
+            "zh": "首先，长时间盯着屏幕对我们的眼睛有害。",
+            "pattern": "Doing sth. is harmful to …（动名词作主语）",
+            "note": "写“坏处”类理由时常用。迁移：Playing computer games too long is harmful to our health."
+          },
+          {
+            "en": "Second, it is hard to focus on homework with games and messages around.",
+            "zh": "其次，身边有游戏和消息，很难专心做作业。",
+            "pattern": "It is hard to do sth. with A + 副词 / 介词短语（with 复合结构）",
+            "note": "with 结构交代原因或背景，比 because 从句简洁。迁移：It is hard to fall asleep with the TV on."
+          },
+          {
+            "en": "Therefore, I suggest doing most homework on paper and using devices only when we have to, for example, to practice listening.",
+            "zh": "因此，我建议大部分作业在纸上完成，只在必须用的时候才使用电子设备，比如练习听力。",
+            "pattern": "I suggest doing A and doing B only when …, for example, …",
+            "note": "suggest 后接动名词；only when 让建议有分寸。迁移：I suggest eating less fast food and having it only when we are in a hurry."
+          },
+          {
+            "en": "In this way, we can study better and stay healthy.",
+            "zh": "这样一来，我们就能学得更好，也能保持健康。",
+            "pattern": "In this way, we can …",
+            "note": "建议段的收尾句，总结建议带来的好处。迁移：In this way, we can make our school cleaner and more beautiful."
+          }
+        ],
+        "officialNote": "原参考范文全文 112 词，略超“100 词左右”；观点句 using them properly can be helpful, though we shouldn't rely on them too much 没有正面回答“是否有必要”。本范文开头直接亮明观点（I don't think it is necessary …），三个理由、两条建议与观点一一对应，全文 105 词。",
+        "wordCount": "全文 105 词"
+      },
       "translation": [
         {
           "para": 1,
-          "en": "Is it necessary for students to use electronic devices for homework?",
-          "zh": "学生有必要用电子设备完成作业吗？",
+          "en": "Nowadays, more and more homework can be done on smartphones or tablets.",
+          "zh": "如今，越来越多的作业可以在智能手机或平板电脑上完成。",
           "words": [
             {
-              "w": "It is necessary for sb. to do sth.",
+              "w": "nowadays",
+              "pos": "adv.",
+              "zh": "如今；现在"
+            },
+            {
+              "w": "more and more",
               "pos": "phr.",
-              "zh": "某人做某事是必要的"
+              "zh": "越来越多的"
+            },
+            {
+              "w": "smartphone",
+              "pos": "n.",
+              "zh": "智能手机"
+            },
+            {
+              "w": "tablet",
+              "pos": "n.",
+              "zh": "平板电脑"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "However, I don't think it is necessary for students to use electronic devices for homework.",
+          "zh": "然而，我认为学生没有必要用电子设备来完成作业。",
+          "words": [
+            {
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而；但是"
+            },
+            {
+              "w": "necessary",
+              "pos": "adj.",
+              "zh": "必要的"
             },
             {
               "w": "electronic",
@@ -5946,117 +6588,14 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 1,
-          "en": "In my opinion, using them properly can be helpful, though we shouldn't rely on them too much.",
-          "zh": "在我看来，恰当地使用它们会有帮助，不过我们不应该过度依赖它们。",
-          "words": [
-            {
-              "w": "in my opinion",
-              "pos": "phr.",
-              "zh": "在我看来"
-            },
-            {
-              "w": "properly",
-              "pos": "adv.",
-              "zh": "恰当地；正确地"
-            },
-            {
-              "w": "though",
-              "pos": "conj.",
-              "zh": "虽然；不过"
-            },
-            {
-              "w": "rely on",
-              "pos": "phr.",
-              "zh": "依赖；依靠"
-            }
-          ]
-        },
-        {
           "para": 2,
-          "en": "First, smartphones and tablets make learning more convenient.",
-          "zh": "首先，智能手机和平板电脑让学习变得更加便利。",
-          "words": [
-            {
-              "w": "smartphone",
-              "pos": "n.",
-              "zh": "智能手机"
-            },
-            {
-              "w": "tablet",
-              "pos": "n.",
-              "zh": "平板电脑"
-            },
-            {
-              "w": "convenient",
-              "pos": "adj.",
-              "zh": "方便的；便利的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Students can look up new words, watch short teaching videos, and hand in homework quickly.",
-          "zh": "学生可以查生词、看简短的教学视频，还能快速提交作业。",
-          "words": [
-            {
-              "w": "look up",
-              "pos": "phr.",
-              "zh": "查阅；查找"
-            },
-            {
-              "w": "hand in",
-              "pos": "phr.",
-              "zh": "上交；提交"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Second, online apps give instant feedback, which helps us find and correct mistakes in time.",
-          "zh": "其次，在线应用程序能即时给出反馈，帮助我们及时发现并改正错误。",
-          "words": [
-            {
-              "w": "online",
-              "pos": "adj.",
-              "zh": "在线的；网上的"
-            },
-            {
-              "w": "app",
-              "pos": "n.",
-              "zh": "应用程序"
-            },
-            {
-              "w": "instant",
-              "pos": "adj.",
-              "zh": "即时的；立刻的"
-            },
-            {
-              "w": "feedback",
-              "pos": "n.",
-              "zh": "反馈"
-            },
-            {
-              "w": "correct",
-              "pos": "v.",
-              "zh": "改正；纠正"
-            },
-            {
-              "w": "in time",
-              "pos": "phr.",
-              "zh": "及时"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "However, staring at screens too long harms our eyesight, and games or messages can easily distract us.",
-          "zh": "然而，长时间盯着屏幕会损害我们的视力，而且游戏或消息很容易让我们分心。",
+          "en": "First, staring at screens too long is harmful to our eyes.",
+          "zh": "首先，长时间盯着屏幕对我们的眼睛有害。",
           "words": [
             {
               "w": "stare at",
               "pos": "phr.",
-              "zh": "盯着；凝视"
+              "zh": "盯着看"
             },
             {
               "w": "screen",
@@ -6064,58 +6603,129 @@ window.JINAN_PAPERS.push({
               "zh": "屏幕"
             },
             {
-              "w": "harm",
-              "pos": "v.",
-              "zh": "损害；伤害"
+              "w": "be harmful to",
+              "pos": "phr.",
+              "zh": "对……有害"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Second, it is hard to focus on homework with games and messages around.",
+          "zh": "其次，身边有游戏和消息，很难专心做作业。",
+          "words": [
+            {
+              "w": "focus on",
+              "pos": "phr.",
+              "zh": "专注于；集中注意力于"
             },
             {
-              "w": "eyesight",
+              "w": "message",
               "pos": "n.",
-              "zh": "视力"
+              "zh": "消息；信息"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Besides, some students may search for answers online instead of thinking for themselves.",
+          "zh": "此外，有些学生可能会上网搜答案，而不是自己动脑思考。",
+          "words": [
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外；而且"
             },
             {
-              "w": "distract",
-              "pos": "v.",
-              "zh": "使分心"
+              "w": "search for",
+              "pos": "phr.",
+              "zh": "搜寻；查找"
+            },
+            {
+              "w": "online",
+              "pos": "adv.",
+              "zh": "在网上"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "代替；而不是"
+            },
+            {
+              "w": "think for oneself",
+              "pos": "phr.",
+              "zh": "独立思考"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Therefore, I suggest using electronic devices only when necessary and setting a clear time limit each day.",
-          "zh": "因此，我建议只在必要的时候使用电子设备，并且每天设定一个明确的使用时限。",
+          "en": "Therefore, I suggest doing most homework on paper and using devices only when we have to, for example, to practice listening.",
+          "zh": "因此，我建议大部分作业在纸上完成，只在必须用的时候才使用电子设备，比如练习听力。",
           "words": [
             {
               "w": "therefore",
               "pos": "adv.",
-              "zh": "因此"
+              "zh": "因此；所以"
             },
             {
-              "w": "suggest doing sth.",
+              "w": "suggest doing",
               "pos": "phr.",
               "zh": "建议做某事"
             },
             {
-              "w": "time limit",
-              "pos": "n.",
-              "zh": "时间限制；时限"
+              "w": "on paper",
+              "pos": "phr.",
+              "zh": "在纸上；书面上"
+            },
+            {
+              "w": "for example",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Parents and teachers can also guide us to build healthy study habits.",
-          "zh": "家长和老师也可以引导我们养成健康的学习习惯。",
+          "en": "Parents can also help us set a daily time limit.",
+          "zh": "父母也可以帮我们设定每天的使用时限。",
           "words": [
             {
-              "w": "guide",
-              "pos": "v.",
-              "zh": "引导；指导"
+              "w": "help sb. do sth.",
+              "pos": "phr.",
+              "zh": "帮助某人做某事"
             },
             {
-              "w": "build a habit",
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "每天的；日常的"
+            },
+            {
+              "w": "limit",
+              "pos": "n.",
+              "zh": "限制；限度"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In this way, we can study better and stay healthy.",
+          "zh": "这样一来，我们就能学得更好，也能保持健康。",
+          "words": [
+            {
+              "w": "in this way",
               "pos": "phr.",
-              "zh": "养成习惯"
+              "zh": "这样；用这种方法"
+            },
+            {
+              "w": "stay healthy",
+              "pos": "phr.",
+              "zh": "保持健康"
             }
           ]
         }
@@ -6124,37 +6734,38 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "在你的学习生活中，越来越多的作业可以在智能手机或者平板电脑上完成。假设你是李华，你校校报“学生交流栏目”正在征集短文，话题是“学生是否有必要用电子设备完成作业 (Is it necessary for students to use electronic devices for homework?)”。请你写一篇短文投稿给校报栏目组阐述你的观点。\n内容提示：\n1. 你的观点；\n2. 理由（至少2个）；\n3. 相应建议。\n要求：1. 词数 100 词左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Is it necessary for students to use electronic devices for homework? In my opinion, using them properly can be helpful, though we shouldn't rely on them too much.\n\nFirst, smartphones and tablets make learning more convenient. Students can look up new words, watch short teaching videos, and hand in homework quickly. Second, online apps give instant feedback, which helps us find and correct mistakes in time.\n\nHowever, staring at screens too long harms our eyesight, and games or messages can easily distract us. Therefore, I suggest using electronic devices only when necessary and setting a clear time limit each day. Parents and teachers can also guide us to build healthy study habits.",
+          "answer": "    Nowadays, more and more homework can be done on smartphones or tablets. However, I don't think it is necessary for students to use electronic devices for homework.\n    First, staring at screens too long is harmful to our eyes. Second, it is hard to focus on homework with games and messages around. Besides, some students may search for answers online instead of thinking for themselves.\n    Therefore, I suggest doing most homework on paper and using devices only when we have to, for example, to practice listening. Parents can also help us set a daily time limit. In this way, we can study better and stay healthy.",
           "score": 25
         }
       ],
       "handout": {
         "title": "书面表达《学生是否有必要用电子设备完成作业》满分攻略",
         "corePoints": [
-          "审题：文体是投给校报“学生交流栏目”的观点类短文；人称以第一人称为主，时态以一般现在时为主；三个要点缺一不可——① 你的观点；② 至少两条理由；③ 相应的建议。不得出现真实姓名、校名。",
-          "结构：第一段用问句引出话题并亮明观点（In my opinion, ...）→ 第二段用 First / Second 列出至少两条理由 → 第三段用 However 承认弊端，再用 Therefore, I suggest ... 提出建议。",
-          "观点要辩证：范文的观点是“恰当使用有帮助，但不能过度依赖”，既写好处（方便查词、看视频、交作业；即时反馈、及时改错），又写坏处（伤眼睛、易分心），建议与坏处一一对应。",
-          "高分句型：Is it necessary for students to ...? / In my opinion, ..., though ... / ... make learning more convenient / ..., which helps us ... / Staring at screens too long harms ... / I suggest doing ... and doing ... / guide us to build healthy study habits。",
-          "范文亮点：开头用题目中的问句直接点题；though 引导让步、which 引导非限制性定语从句、动名词短语作主语（staring at screens）；First / Second / However / Therefore 让层次清楚。"
+          "审题：校报“学生交流栏目”投稿，话题是 Is it necessary for students to use electronic devices for homework?；三个要点：① 你的观点；② 理由（至少 2 个）；③ 相应建议。第一人称，一般现在时，100 词左右。",
+          "结构：现象引题（Nowadays, more and more homework can be done on smartphones or tablets.）→ 亮观点（However, I don't think it is necessary for students to use electronic devices for homework.）→ First / Second / Besides 三个理由 → Therefore 两条建议 → In this way 收尾。",
+          "理由从三个角度写：伤眼（staring at screens too long is harmful to our eyes）、分心（with games and messages around）、不独立思考（search for answers online instead of thinking for themselves）。",
+          "建议要对应理由：纸上完成、必要时才用设备（解决分心、抄答案）；父母帮忙设定每天的时限（解决伤眼）。",
+          "易错点：否定前移 I don't think …；动名词作主语；search for；suggest doing；观点不能摇摆。"
         ],
         "vocabulary": [
-          "electronic device 电子设备",
+          "nowadays 如今",
+          "more and more 越来越多的",
           "necessary 必要的",
-          "in my opinion 在我看来",
-          "properly 恰当地",
-          "rely on 依赖",
-          "smartphone 智能手机",
-          "tablet 平板电脑",
-          "convenient 方便的",
-          "look up 查阅",
-          "hand in 上交",
-          "instant feedback 即时反馈",
-          "eyesight 视力",
-          "distract 使分心",
-          "time limit 时间限制",
-          "build habits 养成习惯"
+          "electronic device 电子设备",
+          "stare at 盯着看",
+          "be harmful to 对……有害",
+          "focus on 专注于",
+          "search for 搜寻",
+          "instead of doing 而不是做……",
+          "think for oneself 独立思考",
+          "suggest doing 建议做某事",
+          "on paper 在纸上",
+          "for example 例如",
+          "time limit 时限",
+          "in this way 这样",
+          "stay healthy 保持健康"
         ],
-        "tips": "范文约 110 词，符合“100 词左右”的要求。理由要写具体（举出查生词、看教学视频等例子），建议要针对前面提到的问题；不要只写“好”或“不好”，辩证的观点更容易拿高分。"
+        "tips": "观点一定要正面回答话题（有必要 / 没必要），理由用 First / Second / Besides 分层，建议必须针对理由。全文 90–110 词，不要出现真实的人名、校名。"
       }
     }
   ]

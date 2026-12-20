@@ -929,6 +929,13 @@ window.JINAN_PAPERS.push({
               "AM 上午",
               "PM 下午"
             ]
+          },
+          "stemZh": "社区慈善集市将持续多长时间？",
+          "optionsZh": {
+            "A": "三个小时。",
+            "B": "五个小时。",
+            "C": "六个小时。",
+            "D": "七个小时。"
           }
         },
         {
@@ -965,6 +972,13 @@ window.JINAN_PAPERS.push({
               "drive n. 募集活动",
               "performance n. 表演"
             ]
+          },
+          "stemZh": "游客在集市上可以做什么？",
+          "optionsZh": {
+            "A": "出售漂亮的艺术品。",
+            "B": "领取书籍和食物。",
+            "C": "观看民族音乐表演。",
+            "D": "进行免费的健康检查。"
           }
         },
         {
@@ -1001,6 +1015,13 @@ window.JINAN_PAPERS.push({
               "tidy adj. 整洁的",
               "sign up 报名"
             ]
+          },
+          "stemZh": "谁需要负责打扫集市场地？",
+          "optionsZh": {
+            "A": "游客。",
+            "B": "宠物主人。",
+            "C": "医生。",
+            "D": "志愿者。"
           }
         },
         {
@@ -1037,6 +1058,13 @@ window.JINAN_PAPERS.push({
               "parking lot 停车场",
               "in need 有需要的"
             ]
+          },
+          "stemZh": "我们可以从文中了解到什么？",
+          "optionsZh": {
+            "A": "这项活动期待更多的人参与其中。",
+            "B": "游客可以在绿地上免费停车。",
+            "C": "商人不能通过这次集市提供帮助。",
+            "D": "人们可以发电子邮件了解更多信息。"
           }
         },
         {
@@ -1072,6 +1100,13 @@ window.JINAN_PAPERS.push({
               "community n. 社区",
               "travel guide 旅游指南"
             ]
+          },
+          "stemZh": "这篇文字可能选自哪里？",
+          "optionsZh": {
+            "A": "一本旅游指南。",
+            "B": "一本儿童故事书。",
+            "C": "一份社区简报。",
+            "D": "一本科学杂志。"
           }
         }
       ],
@@ -1527,6 +1562,13 @@ window.JINAN_PAPERS.push({
               "truck n. 卡车",
               "credit n. 赊账"
             ]
+          },
+          "stemZh": "作者的父亲让他做什么？",
+          "optionsZh": {
+            "A": "去寻求帮助。",
+            "B": "去开卡车。",
+            "C": "去买一些工具。",
+            "D": "去要钱。"
           }
         },
         {
@@ -1563,6 +1605,13 @@ window.JINAN_PAPERS.push({
               "store owner 店主",
               "refuse v. 拒绝"
             ]
+          },
+          "stemZh": "在那个村子里，为什么赊账很难？",
+          "optionsZh": {
+            "A": "因为在那里挣钱很难。",
+            "B": "因为作者年轻，自尊心又强。",
+            "C": "因为店主不信任他们。",
+            "D": "因为作者一分钱也没有。"
           }
         },
         {
@@ -1599,6 +1648,13 @@ window.JINAN_PAPERS.push({
               "embarrassed adj. 尴尬的；难为情的",
               "put ... on credit 赊购"
             ]
+          },
+          "stemZh": "刚到 Davy Brothers 商店时，作者感觉如何？",
+          "optionsZh": {
+            "A": "开心。",
+            "B": "难为情。",
+            "C": "放松。",
+            "D": "失望。"
           }
         },
         {
@@ -1635,6 +1691,13 @@ window.JINAN_PAPERS.push({
               "trust n. 信任",
               "valuable adj. 宝贵的"
             ]
+          },
+          "stemZh": "作者为什么为他的父亲感到骄傲？",
+          "optionsZh": {
+            "A": "因为那位农夫对作者很友好。",
+            "B": "因为他的父亲信任他、爱他。",
+            "C": "因为他的父亲为他打开了一扇门。",
+            "D": "因为他的父亲赢得了村民们的尊重。"
           }
         },
         {
@@ -1670,6 +1733,13 @@ window.JINAN_PAPERS.push({
               "good name 好名声",
               "hard-working adj. 勤劳的"
             ]
+          },
+          "stemZh": "这篇文章合适的标题可以是什么？",
+          "optionsZh": {
+            "A": "一项有趣的农场任务",
+            "B": "我勤劳的父亲",
+            "C": "好名声的力量",
+            "D": "一次特别的购物经历"
           }
         }
       ],
@@ -2230,6 +2300,13 @@ window.JINAN_PAPERS.push({
               "martial arts 武术",
               "popularity n. 流行；受欢迎"
             ]
+          },
+          "stemZh": "关于英歌舞，我们从第 1 段中可以了解到什么？",
+          "optionsZh": {
+            "A": "它包括戏曲、舞蹈和魔术。",
+            "B": "它在华南很受欢迎。",
+            "C": "如今它在山东表演。",
+            "D": "它出现至今还不到 100 年。"
           }
         },
         {
@@ -2266,6 +2343,13 @@ window.JINAN_PAPERS.push({
               "energetic adj. 精力充沛的",
               "lively adj. 活泼的；生动的"
             ]
+          },
+          "stemZh": "欣赏英歌舞时，人们能感受到什么？",
+          "optionsZh": {
+            "A": "古老故事的悲伤。",
+            "B": "家庭团聚的温暖。",
+            "C": "力量感和活力感。",
+            "D": "传统服装的美。"
           }
         },
         {
@@ -2302,6 +2386,13 @@ window.JINAN_PAPERS.push({
               "flexibility n. 灵活性",
               "wisdom n. 智慧"
             ]
+          },
+          "stemZh": "在英歌舞中，蛇代表什么？",
+          "optionsZh": {
+            "A": "灵活而充满智慧。",
+            "B": "迅速而强壮。",
+            "C": "幸运而快乐。",
+            "D": "勇敢而有力量。"
           }
         },
         {
@@ -2338,6 +2429,13 @@ window.JINAN_PAPERS.push({
               "sideways adv. 侧身地",
               "beat n. 节拍"
             ]
+          },
+          "stemZh": "作者是如何使第 4 段生动形象的？",
+          "optionsZh": {
+            "A": "通过讲故事。",
+            "B": "通过描述每一个动作。",
+            "C": "通过提问。",
+            "D": "通过运用个人感受。"
           }
         },
         {
@@ -2374,6 +2472,13 @@ window.JINAN_PAPERS.push({
               "spirit n. 精神；气概",
               "traditional adj. 传统的"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "英歌舞的历史",
+            "B": "如何表演英歌舞",
+            "C": "《水浒传》与英歌",
+            "D": "一种充满英雄气概的传统舞蹈"
           }
         }
       ],
@@ -2948,6 +3053,13 @@ window.JINAN_PAPERS.push({
               "disappear v. 消失",
               "appear v. 看起来"
             ]
+          },
+          "stemZh": "轻轻擦拭蓝莓的外皮后，它会怎么样？",
+          "optionsZh": {
+            "A": "它看起来是黑色的。",
+            "B": "它变成紫红色。",
+            "C": "它的里面变成白色。",
+            "D": "它仍然是较深的蓝色。"
           }
         },
         {
@@ -2984,6 +3096,13 @@ window.JINAN_PAPERS.push({
               "take in 吸收；摄入",
               "pigment n. 色素"
             ]
+          },
+          "stemZh": "第 3 段中画线词“absorb”最可能是什么意思？",
+          "optionsZh": {
+            "A": "发出。",
+            "B": "吸收。",
+            "C": "脱落。",
+            "D": "冲走。"
           }
         },
         {
@@ -3020,6 +3139,13 @@ window.JINAN_PAPERS.push({
               "example n. 例子",
               "rainbow n. 彩虹"
             ]
+          },
+          "stemZh": "作者为什么在第 4 段提到光盘？",
+          "optionsZh": {
+            "A": "为了证明光盘是五颜六色的。",
+            "B": "为了说明光盘是用蜡做的。",
+            "C": "为了解释什么是结构色。",
+            "D": "为了表明色素并不重要。"
           }
         },
         {
@@ -3056,6 +3182,13 @@ window.JINAN_PAPERS.push({
               "spread v. 传播",
               "seed n. 种子"
             ]
+          },
+          "stemZh": "蓝莓的蓝色对植物有什么帮助？",
+          "optionsZh": {
+            "A": "它能吸引传播种子的鸟类。",
+            "B": "它能帮助果实长得更大。",
+            "C": "它能让果实保鲜更久。",
+            "D": "它能保护果实免受虫害。"
           }
         },
         {
@@ -3092,6 +3225,13 @@ window.JINAN_PAPERS.push({
               "coat n. 涂层；外层",
               "wax n. 蜡"
             ]
+          },
+          "stemZh": "这篇文章的主要目的是什么？",
+          "optionsZh": {
+            "A": "描述如何种植蓝莓。",
+            "B": "论证蓝莓不健康。",
+            "C": "把蓝莓和其他水果作比较。",
+            "D": "解释蓝莓所呈现的颜色。"
           }
         }
       ],
@@ -3133,31 +3273,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Do you ever worry that your age might hold you back?"
+          "text": "Do you ever worry that your age might hold you back?",
+          "zh": "你是否担心过年龄会拖你的后腿？"
         },
         {
           "key": "B",
-          "text": "You should always wait until you feel fully ready to begin."
+          "text": "You should always wait until you feel fully ready to begin.",
+          "zh": "你应该总是等到觉得自己完全准备好了再开始。"
         },
         {
           "key": "C",
-          "text": "Being naturally talented is the most important thing for success."
+          "text": "Being naturally talented is the most important thing for success.",
+          "zh": "天生有才华是成功最重要的条件。"
         },
         {
           "key": "D",
-          "text": "However, most of us do lose that childlike habit of asking \"why\"."
+          "text": "However, most of us do lose that childlike habit of asking \"why\".",
+          "zh": "然而，我们大多数人确实丢掉了孩子那种爱问“为什么”的习惯。"
         },
         {
           "key": "E",
-          "text": "Pick something in a small way so that you won't get disappointed."
+          "text": "Pick something in a small way so that you won't get disappointed.",
+          "zh": "选一件事从小处着手，这样你就不会感到失望。"
         },
         {
           "key": "F",
-          "text": "I have never known an excellent man who didn't have either of them."
+          "text": "I have never known an excellent man who didn't have either of them.",
+          "zh": "我从未见过哪一位杰出的人不具备这两种品质。"
         },
         {
           "key": "G",
-          "text": "Just like him, all the great people in history were curious and always asked in dissatisfaction."
+          "text": "Just like him, all the great people in history were curious and always asked in dissatisfaction.",
+          "zh": "和他一样，历史上所有伟大的人都充满好奇心，总是带着不满足去追问。"
         }
       ],
       "translation": [
@@ -3938,6 +4085,12 @@ window.JINAN_PAPERS.push({
               "make contributions to 为……做贡献",
               "scientist n. 科学家"
             ]
+          },
+          "optionsZh": {
+            "A": "他当时在上学吗？",
+            "B": "他是一名老师吗？",
+            "C": "他是做什么的？",
+            "D": "他在哪里工作？"
           }
         },
         {
@@ -3973,6 +4126,13 @@ window.JINAN_PAPERS.push({
               "have a guess 猜一猜",
               "I have no idea. 我不知道。"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Thomas：______会是邓稼先吗？",
+          "optionsZh": {
+            "A": "我不这么认为。",
+            "B": "我知道他是谁了。",
+            "C": "你一定是在开玩笑。",
+            "D": "我不知道。"
           }
         },
         {
@@ -4008,6 +4168,13 @@ window.JINAN_PAPERS.push({
               "hero n. 英雄",
               "How about you? 你呢？"
             ]
+          },
+          "stemZh": "补全第 48 处对话：林华：对，你说对了。______你呢？",
+          "optionsZh": {
+            "A": "他是我的榜样。",
+            "B": "他曾是个好学生。",
+            "C": "他出生在北京。",
+            "D": "我有一个大家庭。"
           }
         },
         {
@@ -4043,6 +4210,12 @@ window.JINAN_PAPERS.push({
               "Canada n. 加拿大",
               "the War of Resistance Against Japanese Aggression 抗日战争"
             ]
+          },
+          "optionsZh": {
+            "A": "他为什么喜欢中国？",
+            "B": "他是什么时候来的？",
+            "C": "他在这里待了多久了？",
+            "D": "他来自哪里？"
           }
         },
         {
@@ -4078,6 +4251,12 @@ window.JINAN_PAPERS.push({
               "famous adj. 著名的",
               "learn from 向……学习"
             ]
+          },
+          "optionsZh": {
+            "A": "听到这个消息我很难过。",
+            "B": "我完全同意。",
+            "C": "不客气。",
+            "D": "祝你好运。"
           }
         }
       ],
@@ -4597,6 +4776,13 @@ window.JINAN_PAPERS.push({
               "all the way 一路上",
               "journey n. 旅程"
             ]
+          },
+          "stemZh": "第 51 空：他们______从欧洲一路来到中国，这段了不起的旅程让各地的人都感到惊讶。",
+          "optionsZh": {
+            "A": "乘公共汽车",
+            "B": "乘火车",
+            "C": "步行",
+            "D": "骑自行车"
           }
         },
         {
@@ -4632,6 +4818,13 @@ window.JINAN_PAPERS.push({
               "set up 建立",
               "be famous for 因……而闻名"
             ]
+          },
+          "stemZh": "第 52 空：他们从 Annecy（安纳西）______，那是一座以清澈的湖泊而闻名的美丽法国城市。",
+          "optionsZh": {
+            "A": "出发；动身（set off 的过去式）",
+            "B": "建立；创办（set up 的过去式）",
+            "C": "关掉；拐弯（turn off 的过去式）",
+            "D": "出现；到场（turn up 的过去式）"
           }
         },
         {
@@ -4667,6 +4860,13 @@ window.JINAN_PAPERS.push({
               "the Silk Road 丝绸之路",
               "country n. 国家"
             ]
+          },
+          "stemZh": "第 53 空：沿着丝绸之路走了一年多之后，他们穿越了 16 个不同的______。",
+          "optionsZh": {
+            "A": "城市（city 的复数）",
+            "B": "国家（country 的复数）",
+            "C": "城镇（town 的复数）",
+            "D": "村庄（village 的复数）"
           }
         },
         {
@@ -4702,6 +4902,13 @@ window.JINAN_PAPERS.push({
               "arrive in 到达（大地方）",
               "on the way 在途中"
             ]
+          },
+          "stemZh": "第 54 空：______，他们在 2026 年 2 月抵达了中国上海。",
+          "optionsZh": {
+            "A": "幸运地",
+            "B": "突然",
+            "C": "最后；终于",
+            "D": "几乎不"
           }
         },
         {
@@ -4737,6 +4944,13 @@ window.JINAN_PAPERS.push({
               "kilometer n. 千米；公里",
               "cover v. 走过（一段路程）"
             ]
+          },
+          "stemZh": "第 55 空：他们平均每______步行约 25 公里。",
+          "optionsZh": {
+            "A": "小时",
+            "B": "天",
+            "C": "月",
+            "D": "年"
           }
         },
         {
@@ -4772,6 +4986,13 @@ window.JINAN_PAPERS.push({
               "sore adj. 酸痛的",
               "get over 克服"
             ]
+          },
+          "stemZh": "第 56 空：他们常常感到疲惫，双腿酸痛，但他们从未______。",
+          "optionsZh": {
+            "A": "坐下（sit down 的过去式）",
+            "B": "克服；从……中恢复（get over 的过去式）",
+            "C": "照顾（look after 的过去式）",
+            "D": "放弃（give up 的过去式）"
           }
         },
         {
@@ -4807,6 +5028,13 @@ window.JINAN_PAPERS.push({
               "local adj. 当地的",
               "beef noodles 牛肉面"
             ]
+          },
+          "stemZh": "第 57 空：到了中国兰州后，他们学着______当地的牛肉面，觉得这件事很难，但非常有趣。",
+          "optionsZh": {
+            "A": "吃",
+            "B": "买",
+            "C": "做；制作",
+            "D": "观看"
           }
         },
         {
@@ -4842,6 +5070,13 @@ window.JINAN_PAPERS.push({
               "best wishes 最美好的祝愿",
               "warm drink 热饮"
             ]
+          },
+          "stemZh": "第 58 空：在许多小镇上，当地人为他们送上热饮和最美好的______。",
+          "optionsZh": {
+            "A": "礼物（gift 的复数）",
+            "B": "祝愿；祝福（wish 的复数）",
+            "C": "书（book 的复数）",
+            "D": "钱"
           }
         },
         {
@@ -4877,6 +5112,13 @@ window.JINAN_PAPERS.push({
               "success n. 成功",
               "the Bund 外滩"
             ]
+          },
+          "stemZh": "第 59 空：他们抵达上海时，100 多位来自不同国家的人陪他们走完了前往外滩的最后一段路，来______他们的成功。",
+          "optionsZh": {
+            "A": "忘记",
+            "B": "错过；想念",
+            "C": "停止；阻止",
+            "D": "庆祝"
           }
         },
         {
@@ -4912,6 +5154,13 @@ window.JINAN_PAPERS.push({
               "challenge n. 挑战",
               "along the way 一路上"
             ]
+          },
+          "stemZh": "第 60 空：一路上，他们面临着许多______。",
+          "optionsZh": {
+            "A": "变化（change 的复数）",
+            "B": "机会（chance 的复数）",
+            "C": "挑战（challenge 的复数）",
+            "D": "选择（choice 的复数）"
           }
         },
         {
@@ -4947,6 +5196,13 @@ window.JINAN_PAPERS.push({
               "move forward 前进",
               "terrible adj. 糟糕的"
             ]
+          },
+          "stemZh": "第 61 空：道路漫长，天气有时也很恶劣，______他们一直坚持前进。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "所以",
+            "C": "因为",
+            "D": "但是"
           }
         },
         {
@@ -4982,6 +5238,13 @@ window.JINAN_PAPERS.push({
               "online adv. 在网上",
               "share ... with ... 与……分享"
             ]
+          },
+          "stemZh": "第 62 空：他们拍照片、录视频，并把自己的故事______到网上，与全世界分享他们的旅程。",
+          "optionsZh": {
+            "A": "发布；张贴（post 的过去式）",
+            "B": "隐藏（hide 的过去式）",
+            "C": "带来（bring 的过去式）",
+            "D": "收到（receive 的过去式）"
           }
         },
         {
@@ -5017,6 +5280,13 @@ window.JINAN_PAPERS.push({
               "courage n. 勇气",
               "support n. 支持"
             ]
+          },
+          "stemZh": "第 63 空：许多人被他们的勇气所______，纷纷给他们发去支持的信息。",
+          "optionsZh": {
+            "A": "感动（move 的过去分词）",
+            "B": "鼓舞；激励（inspire 的过去分词）",
+            "C": "震惊（shock 的过去分词）",
+            "D": "钦佩；欣赏（admire 的过去分词）"
           }
         },
         {
@@ -5052,6 +5322,13 @@ window.JINAN_PAPERS.push({
               "protect v. 保护",
               "environment n. 环境"
             ]
+          },
+          "stemZh": "第 64 空：这两个年轻人不坐飞机，是因为他们想______环境。",
+          "optionsZh": {
+            "A": "保护",
+            "B": "建设；建造",
+            "C": "污染",
+            "D": "热爱"
           }
         },
         {
@@ -5087,6 +5364,13 @@ window.JINAN_PAPERS.push({
               "believe v. 认为；相信",
               "way to travel 出行方式"
             ]
+          },
+          "stemZh": "第 65 空：他们还认为，步行是一种较慢但______的出行方式。",
+          "optionsZh": {
+            "A": "更忙碌的（busy 的比较级）",
+            "B": "更宽的（wide 的比较级）",
+            "C": "更快的（fast 的比较级）",
+            "D": "更健康的（healthy 的比较级）"
           }
         }
       ],
@@ -5869,154 +6153,462 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右",
       "passage": "家是心之归处，爱之港湾。家庭生活中总有一些温馨的时刻，成为我们心中珍贵的回忆。学校英文报正在举办以“Home, Sweet Home”为主题的征文活动。请向校英文报投稿，内容包括：1. 讲述你和家人之间的一件小事和这件事对你的影响；2. 通过这件事，谈谈你对“家”的理解和感悟。\n注意：词数 100 左右；不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Home, Sweet Home\n\nHome is where the heart belongs, and a small moment from last winter always warms mine. One rainy evening, I failed an important math test and locked myself in my bedroom, feeling completely discouraged.\n\nSoon, I heard a gentle knock. My mother came in quietly with a bowl of steaming noodles and a warm smile, while my father sat beside me and patiently helped me analyze every mistake without a single word of blame. Their quiet comfort melted away all my sadness and gave me the courage to stand up again. Since then, I have become much calmer and braver whenever I face difficulties.\n\nTo me, home is not just a house made of bricks, but a safe harbor full of unconditional love, patience, and strength that always lights my way forward.",
+      "modelEssay": "Home, Sweet Home\n    Home is where love lives. Last year, a small thing taught me this.\n    One rainy afternoon, my father came to pick me up from school with an umbrella. On the way home, he kept holding it over my head. When we got home, I was dry, but his back was completely wet. I realized how much he loved me. Since then, I have learned to care for my family in return. I often help with housework and listen to their worries.\n    To me, home is not just a house, but a harbor where love is given and returned. That is what makes home sweet.",
+      "writingGuide": {
+        "task": {
+          "genre": "征文（投给校英文报）· 记叙 + 感悟：本质是“一件家庭小事 + 它对我的影响 + 我对家的理解”",
+          "audience": "校英文报的读者（老师和同学）。征文主题是“Home, Sweet Home”，要让读者从一个具体、温暖的家庭小故事里读出“家”的意义",
+          "person": "第一人称（I / me / my father / my family）：讲的是自己和家人之间的事，谈的是自己的感悟",
+          "tense": "点题句和对“家”的理解用一般现在时（Home is … / home is not just …），因为是在说普遍的道理；讲故事用一般过去时（came, kept holding, got, was, realized）；写这件事的影响用现在完成时（Since then, I have learned …），表示从那时起一直延续到现在的变化；现在的习惯用一般现在时（I often help …）",
+          "wordLimit": "词数 100 左右，按 90–110 词把握。标题 Home, Sweet Home 是题目给出的征文主题，不计入词数；正文 104 词（即使把标题算进去也只有 107 词，仍在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Home, Sweet Home"
+          ],
+          "points": [
+            {
+              "point": "要点 1（上）：讲述你和家人之间的一件小事",
+              "quote": [
+                "One rainy afternoon, my father came to pick me up from school with an umbrella.",
+                "On the way home, he kept holding it over my head.",
+                "When we got home, I was dry, but his back was completely wet."
+              ]
+            },
+            {
+              "point": "要点 1（下）：这件事对你的影响",
+              "quote": [
+                "I realized how much he loved me.",
+                "Since then, I have learned to care for my family in return.",
+                "I often help with housework and listen to their worries."
+              ]
+            },
+            {
+              "point": "要点 2：通过这件事，谈你对“家”的理解和感悟",
+              "quote": [
+                "To me, home is not just a house, but a harbor where love is given and returned.",
+                "That is what makes home sweet."
+              ]
+            }
+          ],
+          "notes": [
+            "要点 1 一句话里藏着两项任务：一件“小事” + 这件事对你的“影响”。只讲故事、不写影响，是这道题最常见的丢分原因。",
+            "“小事”要小而具体：一个场景（雨天放学）、一个动作（一路把伞举在我头顶）、一个细节（我是干的，他后背湿透），比空泛地写 My parents love me very much 更能打动人。",
+            "要点 2 的“理解和感悟”必须从这件事里自然得出：故事里爸爸给了我爱，我学会了回报爱，所以结论落在“家是爱被给予、也被回报的港湾”，不要另起炉灶喊口号。",
+            "题目没有要求必须写标题，但征文以“Home, Sweet Home”为主题，直接用它作标题最稳妥；结尾句 That is what makes home sweet. 又回扣了标题。",
+            "不得出现真实的人名、校名：家人用 my father / my family 称呼，学校只说 school，不写校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头点题（2 句）",
+            "content": "Home is where love lives. 点出主题；Last year, a small thing taught me this. 引出下面的故事。",
+            "purpose": "征文要开门见山扣住主题；第二句是“钩子”，告诉读者接下来要讲一件小事，过渡自然。"
+          },
+          {
+            "part": "第 2 段 · 一件小事 + 影响（6 句，约 70 词）",
+            "content": "起因（雨天爸爸带伞来接我）→ 经过（一路把伞举在我头顶）→ 细节（我是干的，他后背湿透）→ 感受（我意识到他多么爱我）→ 影响（从那以后学会回报，平时帮忙做家务、倾听烦恼）。",
+            "purpose": "完成要点 1 的两项任务；故事按时间顺序推进，最后两句用现在完成时 + 一般现在时写出“影响一直延续到现在”。"
+          },
+          {
+            "part": "第 3 段 · 对“家”的理解（2 句）",
+            "content": "To me, home is not just a house, but a harbor where … 给“家”下定义；That is what makes home sweet. 回扣标题。",
+            "purpose": "完成要点 2；感悟紧扣故事（“给予”对应爸爸撑伞，“回报”对应我做家务），首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：用一个短句点题，再用一句话引出故事",
+            "detail": "征文的主题是“家”，开头第一句就直接回答“家是什么”：Home is where love lives.（家是爱所在的地方）。这里 where love lives 是 where 引导的表语从句，句子短、好记，还有点诗意。第二句 Last year, a small thing taught me this. 先交代时间，再用 a small thing 呼应题目里的“一件小事”，this 指代上一句的道理，让读者想知道“是什么事”。开头只点题、不展开，两句就够了。",
+            "write": [
+              "Home is where love lives.",
+              "Last year, a small thing taught me this."
+            ],
+            "why": "第一句扣主题，第二句扣要点 1，阅卷老师读完开头就知道文章切题、结构清楚。"
+          },
+          {
+            "title": "第二步：交代故事的起因——时间、人物、事情",
+            "detail": "讲故事从“什么时候、谁、做了什么”写起：One rainy afternoon（一个下雨的下午）既交代了时间，又点出“下雨”这个关键背景；my father came to pick me up from school（爸爸来学校接我）交代人物和事情；with an umbrella 补出道具，为下一句做铺垫。从这一句开始，故事部分统一用一般过去时。pick me up 是“接我”，代词 me 要放在 pick 和 up 中间。",
+            "write": "One rainy afternoon, my father came to pick me up from school with an umbrella.",
+            "why": "一句话交代清楚时间、人物、事件，故事有了明确的开端；“雨”和“伞”两个元素决定了后面的情节。"
+          },
+          {
+            "title": "第三步：写最打动人的动作——用 keep doing 写“一直”",
+            "detail": "这件小事里最感人的是爸爸的动作：回家路上他一直把伞举在我头顶上。“一直做某事”用 keep doing sth.，过去式是 kept holding；hold … over my head 是“把……举在我头顶上”，it 指上一句的 umbrella，避免重复。On the way home 交代地点的变化，让故事往前推进。",
+            "write": "On the way home, he kept holding it over my head.",
+            "why": "具体的动作胜过空洞的形容词；kept holding 一个词就写出了爸爸“一路都这样做”的持续和用心。"
+          },
+          {
+            "title": "第四步：用对比细节写出爱——我是干的，他却湿透了",
+            "detail": "不直接说“爸爸为我淋湿了”，而是用一组对比让读者自己看到：I was dry, but his back was completely wet.（我身上干干的，他的后背却全湿透了）。but 连接两个对比的分句，completely 是副词，修饰形容词 wet，写出“湿透”的程度。前面加 When we got home 交代时间，故事顺序清清楚楚。",
+            "write": "When we got home, I was dry, but his back was completely wet.",
+            "why": "“干”与“湿”的对比是全文最有画面感的细节，也是故事的情感高潮，比直接写 My father loved me very much 有力得多。"
+          },
+          {
+            "title": "第五步：写感受和影响——从“意识到”到“行动起来”",
+            "detail": "要点 1 的后半部分是“这件事对你的影响”，分三层写：① 当时的感受：I realized how much he loved me.（how much 引导宾语从句，要用陈述语序 he loved me）；② 长期的改变：Since then, I have learned to care for my family in return.——since then 和现在完成时搭配，表示从那以后一直到现在；in return 点出“回报”；③ 具体做法：I often help with housework and listen to their worries. 用一般现在时写现在的习惯，让“影响”看得见。",
+            "write": [
+              "I realized how much he loved me.",
+              "Since then, I have learned to care for my family in return.",
+              "I often help with housework and listen to their worries."
+            ],
+            "why": "“影响”写成三句：有感受、有改变、有行动，要点充分；时态从过去时自然过渡到现在完成时和一般现在时，准确体现“过去的事影响到现在”。"
+          },
+          {
+            "title": "第六步：谈对“家”的理解，并回扣标题",
+            "detail": "要点 2 要从故事里提炼观点。用 not just … but … 给“家”下一个新定义：家不只是一座房子（a house），更是一个港湾（a harbor）；再用 where 引导的定语从句 where love is given and returned 说明是什么样的港湾——“给予”对应爸爸撑伞，“回报”对应我关心家人，与故事严丝合缝。given 和 returned 都是被动语态（is given and returned）。最后一句 That is what makes home sweet. 用 what 引导的表语从句，把 sweet 送回标题，首尾呼应。",
+            "write": [
+              "To me, home is not just a house, but a harbor where love is given and returned.",
+              "That is what makes home sweet."
+            ],
+            "why": "感悟不是空喊口号，而是从故事中得出；定语从句、被动语态、表语从句自然出现，语言亮点和内容要点同时拿到。"
+          },
+          {
+            "title": "第七步：交卷前五项自查",
+            "detail": "① 要点：小事（雨天撑伞）、影响（学会回报、做家务、倾听）、对家的理解（爱被给予也被回报的港湾）三项都有对应句；② 时态：故事全用一般过去时（came, kept, got, was, realized），影响用 have learned；③ 词数：正文约 104 词，在 90–110 词之间；④ 没有真实人名、校名；⑤ 细节：pick me up 的代词位置、kept holding 的 -ing 形式、completely 是副词、how much he loved me 用陈述语序。",
+            "why": "满分作文 = 内容全 + 语言准 + 结构清 + 字数够，最后一步把这几项逐一落实，避免因小错降档。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；应用了较丰富的语法结构和词汇且准确；上下文连贯，衔接自然；完全达到写作目的。本文三项要点各有明确的对应句，语言无错误，是一篇完整、温暖、切题的征文。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1 的“一件小事”写了三句（来接我 → 一路撑伞 → 我干他湿），“影响”写了三句（意识到 → 学会回报 → 具体做法）；要点 2 用 home is not just a house, but a harbor where love is given and returned 谈理解，用 That is what makes home sweet. 回扣主题。故事和感悟始终围绕“家”。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "从句多样：表语从句（Home is where love lives. / That is what makes home sweet.）、宾语从句（how much he loved me）、定语从句（a harbor where love is given and returned）；结构地道：keep doing（kept holding）、not just … but …、被动语态（is given and returned）、since then + 现在完成时。动词短语具体：pick me up, care for, help with housework, listen to their worries。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：点题 → 故事与影响 → 理解。故事按时间推进（One rainy afternoon → On the way home → When we got home）；I realized … 和 Since then … 把“故事”自然接到“影响”；To me, … 引出感悟，最后一句回到标题，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "以征文主题作标题，正文分段清楚；语气真诚、平实，符合校报征文的读者；时态切换有依据：道理用一般现在时，故事用一般过去时，影响用现在完成时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文约 104 词（标题不计入），符合“100 左右”；全文只用 my father / my family，没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My parents love me very much. They always take care of me and buy me many things.",
+            "right": "One rainy afternoon, my father came to pick me up from school with an umbrella. …",
+            "why": "题目要求讲“一件小事”，泛泛地写父母很爱我、经常照顾我，没有具体的时间、场景和动作，等于没有完成要点 1。"
+          },
+          {
+            "wrong": "My father comes to pick up me from school.",
+            "right": "My father came to pick me up from school.",
+            "why": "讲过去的事用一般过去时（come → came）；pick up 后接代词时，代词要放中间：pick me up。"
+          },
+          {
+            "wrong": "Since then, I learned to care for my family.",
+            "right": "Since then, I have learned to care for my family in return.",
+            "why": "since then（从那以后）表示从过去一直持续到现在，要用现在完成时 have learned。"
+          },
+          {
+            "wrong": "I realized how much did he love me.",
+            "right": "I realized how much he loved me.",
+            "why": "how much 引导的宾语从句要用陈述语序（主语 + 谓语），不能用疑问语序；主句是过去时，从句也用过去时 loved。"
+          },
+          {
+            "wrong": "He kept hold it over my head. / His back was complete wet.",
+            "right": "He kept holding it over my head. / His back was completely wet.",
+            "why": "keep 后接动词 -ing 形式；修饰形容词 wet 要用副词 completely，不能用形容词 complete。"
+          },
+          {
+            "wrong": "Home is a harbor which love is given and returned.",
+            "right": "Home is a harbor where love is given and returned.",
+            "why": "从句 love is given and returned 主谓齐全，不缺主语或宾语，先行词 harbor 在从句中作地点状语，要用关系副词 where，不能用 which。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "pick sb. up",
+            "pos": "phr.",
+            "zh": "接某人",
+            "note": "代词放中间：pick me / him up",
+            "inEssay": "came to pick me up from school",
+            "inEssayZh": "来学校接我"
+          },
+          {
+            "w": "umbrella",
+            "pos": "n.",
+            "zh": "雨伞",
+            "note": "以元音音素开头，用 an：an umbrella",
+            "inEssay": "with an umbrella",
+            "inEssayZh": "带着一把伞"
+          },
+          {
+            "w": "on the way home",
+            "pos": "phr.",
+            "zh": "在回家的路上",
+            "note": "home 是副词，前面不加 to",
+            "inEssay": "On the way home",
+            "inEssayZh": "在回家的路上"
+          },
+          {
+            "w": "keep doing sth.",
+            "pos": "phr.",
+            "zh": "一直做某事；反复做某事",
+            "note": "过去式 kept doing",
+            "inEssay": "he kept holding it",
+            "inEssayZh": "他一直举着伞"
+          },
+          {
+            "w": "hold sth. over one's head",
+            "pos": "phr.",
+            "zh": "把某物举在某人头顶上",
+            "note": "hold 的过去式 held",
+            "inEssay": "holding it over my head",
+            "inEssayZh": "把伞举在我的头顶上"
+          },
+          {
+            "w": "dry ↔ wet",
+            "pos": "adj.",
+            "zh": "干的 ↔ 湿的",
+            "inEssay": "I was dry, but his back was completely wet",
+            "inEssayZh": "我身上干干的，他的后背却全湿透了"
+          },
+          {
+            "w": "completely",
+            "pos": "adv.",
+            "zh": "完全地；彻底地",
+            "note": "副词修饰形容词：completely wet",
+            "inEssay": "completely wet",
+            "inEssayZh": "全湿透了"
+          },
+          {
+            "w": "realize",
+            "pos": "v.",
+            "zh": "意识到；认识到",
+            "note": "realize + 宾语从句（陈述语序）",
+            "inEssay": "I realized how much he loved me",
+            "inEssayZh": "我意识到他有多么爱我"
+          },
+          {
+            "w": "since then",
+            "pos": "phr.",
+            "zh": "从那以后",
+            "note": "常与现在完成时连用",
+            "inEssay": "Since then, I have learned",
+            "inEssayZh": "从那以后，我学会了"
+          },
+          {
+            "w": "care for",
+            "pos": "phr.",
+            "zh": "关心；照顾",
+            "note": "= take care of",
+            "inEssay": "care for my family",
+            "inEssayZh": "关心我的家人"
+          },
+          {
+            "w": "in return",
+            "pos": "phr.",
+            "zh": "作为回报",
+            "inEssay": "care for my family in return",
+            "inEssayZh": "关心家人，作为回报"
+          },
+          {
+            "w": "help with housework",
+            "pos": "phr.",
+            "zh": "帮忙做家务",
+            "note": "housework 不可数，不加 -s",
+            "inEssay": "help with housework",
+            "inEssayZh": "帮忙做家务"
+          },
+          {
+            "w": "listen to one's worries",
+            "pos": "phr.",
+            "zh": "倾听某人的烦恼",
+            "inEssay": "listen to their worries",
+            "inEssayZh": "倾听他们的烦恼"
+          },
+          {
+            "w": "not just … but …",
+            "pos": "phr.",
+            "zh": "不只是……而是……",
+            "note": "= not only … but (also) …",
+            "inEssay": "not just a house, but a harbor",
+            "inEssayZh": "不只是一座房子，更是一个港湾"
+          },
+          {
+            "w": "harbor",
+            "pos": "n.",
+            "zh": "港湾；港口",
+            "note": "英式拼写 harbour",
+            "inEssay": "a harbor where love is given and returned",
+            "inEssayZh": "一个爱被给予、也被回报的港湾"
+          },
+          {
+            "w": "make sth. + adj.",
+            "pos": "phr.",
+            "zh": "使某物变得……",
+            "inEssay": "what makes home sweet",
+            "inEssayZh": "让家变得温馨甜蜜的东西"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Home is where love lives.",
+            "zh": "家是爱所在的地方。",
+            "pattern": "主语 + be + where 引导的表语从句",
+            "note": "开头用一个短小的定义句点题，简洁又有诗意。迁移：School is where our dreams begin."
+          },
+          {
+            "en": "On the way home, he kept holding it over my head.",
+            "zh": "在回家的路上，他一直把伞举在我的头顶上。",
+            "pattern": "sb. kept doing sth.",
+            "note": "用 keep doing 写“一直做”，突出人物的坚持和用心。迁移：Although it was late, my mother kept waiting for me at the door."
+          },
+          {
+            "en": "When we got home, I was dry, but his back was completely wet.",
+            "zh": "到家的时候，我身上干干的，他的后背却全湿透了。",
+            "pattern": "When …, A was …, but B was …（用对比写细节）",
+            "note": "不直接说“爱”，用一组对比让读者自己看到爱。迁移：When the meal was ready, my plate was full, but hers was almost empty."
+          },
+          {
+            "en": "Since then, I have learned to care for my family in return.",
+            "zh": "从那以后，我学会了关心家人，回报他们的爱。",
+            "pattern": "Since then, sb. has / have done …",
+            "note": "写“一件事对我的影响”的万能句，since then 必配现在完成时。迁移：Since then, I have become more confident in front of others."
+          },
+          {
+            "en": "To me, home is not just a house, but a harbor where love is given and returned.",
+            "zh": "对我来说，家不只是一座房子，更是一个爱被给予、也被回报的港湾。",
+            "pattern": "To me, A is not just …, but … where …",
+            "note": "用 not just … but … 加定语从句给概念下新定义，是感悟段的升华句。迁移：To me, a friend is not just a classmate, but someone who stands by me in hard times."
+          }
+        ],
+        "officialNote": "原卷参考范文全文 135 词（标题外 132 词），明显超出“100 左右”的要求。本范文换成一件更集中的小事（雨天爸爸撑伞接我），把“这件事对你的影响”单独写成三句，正文约 104 词，两个要点（含要点 1 的“小事”和“影响”两层）都有明确的对应句。",
+        "wordCount": "正文 104 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "Home, Sweet Home",
           "zh": "家，甜蜜的家",
-          "words": [],
-          "heading": true
+          "words": []
         },
         {
           "para": 2,
-          "en": "Home is where the heart belongs, and a small moment from last winter always warms mine.",
-          "zh": "家是心之所属；去年冬天的一个小小瞬间，至今总能温暖我的心。",
+          "en": "Home is where love lives.",
+          "zh": "家是爱所在的地方。",
           "words": [
             {
-              "w": "belong",
+              "w": "live",
               "pos": "v.",
-              "zh": "属于；归属"
-            },
-            {
-              "w": "moment",
-              "pos": "n.",
-              "zh": "时刻；瞬间"
-            },
-            {
-              "w": "warm",
-              "pos": "v.",
-              "zh": "使温暖"
+              "zh": "居住；存在于"
             }
           ]
         },
         {
           "para": 2,
-          "en": "One rainy evening, I failed an important math test and locked myself in my bedroom, feeling completely discouraged.",
-          "zh": "一个下雨的傍晚，我一场重要的数学考试没考及格，便把自己锁在卧室里，感到十分灰心丧气。",
+          "en": "Last year, a small thing taught me this.",
+          "zh": "去年的一件小事让我懂得了这一点。",
           "words": [
             {
-              "w": "fail",
+              "w": "teach",
               "pos": "v.",
-              "zh": "（考试）不及格；失败"
+              "zh": "教；使懂得（过去式 taught）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "One rainy afternoon, my father came to pick me up from school with an umbrella.",
+          "zh": "一个下雨的下午，爸爸带着一把伞来学校接我。",
+          "words": [
+            {
+              "w": "rainy",
+              "pos": "adj.",
+              "zh": "下雨的"
             },
             {
-              "w": "lock",
+              "w": "pick sb. up",
+              "pos": "phr.",
+              "zh": "（开车或步行）接某人"
+            },
+            {
+              "w": "umbrella",
+              "pos": "n.",
+              "zh": "雨伞"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "On the way home, he kept holding it over my head.",
+          "zh": "在回家的路上，他一直把伞举在我的头顶上。",
+          "words": [
+            {
+              "w": "on the way home",
+              "pos": "phr.",
+              "zh": "在回家的路上"
+            },
+            {
+              "w": "keep doing sth.",
+              "pos": "phr.",
+              "zh": "一直做某事"
+            },
+            {
+              "w": "hold",
               "pos": "v.",
-              "zh": "锁上"
+              "zh": "拿着；举着"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When we got home, I was dry, but his back was completely wet.",
+          "zh": "到家的时候，我身上干干的，他的后背却全湿透了。",
+          "words": [
+            {
+              "w": "dry",
+              "pos": "adj.",
+              "zh": "干的"
+            },
+            {
+              "w": "back",
+              "pos": "n.",
+              "zh": "后背"
             },
             {
               "w": "completely",
               "pos": "adv.",
-              "zh": "完全地；十分"
+              "zh": "完全地；彻底地"
             },
             {
-              "w": "discouraged",
+              "w": "wet",
               "pos": "adj.",
-              "zh": "灰心的；泄气的"
+              "zh": "湿的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Soon, I heard a gentle knock.",
-          "zh": "不一会儿，我听到一阵轻轻的敲门声。",
+          "en": "I realized how much he loved me.",
+          "zh": "我意识到他有多么爱我。",
           "words": [
             {
-              "w": "gentle",
-              "pos": "adj.",
-              "zh": "轻柔的；温和的"
-            },
-            {
-              "w": "knock",
-              "pos": "n.",
-              "zh": "敲击声；敲门声"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "My mother came in quietly with a bowl of steaming noodles and a warm smile, while my father sat beside me and patiently helped me analyze every mistake without a single word of blame.",
-          "zh": "妈妈端着一碗热气腾腾的面条，带着温暖的微笑，轻轻地走了进来；爸爸则坐在我身旁，耐心地帮我分析每一道错题，没有一句责备。",
-          "words": [
-            {
-              "w": "quietly",
-              "pos": "adv.",
-              "zh": "轻轻地；安静地"
-            },
-            {
-              "w": "steaming",
-              "pos": "adj.",
-              "zh": "热气腾腾的"
-            },
-            {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "而；同时"
-            },
-            {
-              "w": "patiently",
-              "pos": "adv.",
-              "zh": "耐心地"
-            },
-            {
-              "w": "analyze",
+              "w": "realize",
               "pos": "v.",
-              "zh": "分析"
-            },
-            {
-              "w": "blame",
-              "pos": "n.",
-              "zh": "责备"
+              "zh": "意识到；认识到"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Their quiet comfort melted away all my sadness and gave me the courage to stand up again.",
-          "zh": "他们无声的安慰融化了我所有的悲伤，给了我重新站起来的勇气。",
-          "words": [
-            {
-              "w": "comfort",
-              "pos": "n.",
-              "zh": "安慰"
-            },
-            {
-              "w": "melt away",
-              "pos": "phr.",
-              "zh": "融化；消散"
-            },
-            {
-              "w": "sadness",
-              "pos": "n.",
-              "zh": "悲伤"
-            },
-            {
-              "w": "courage",
-              "pos": "n.",
-              "zh": "勇气"
-            },
-            {
-              "w": "stand up",
-              "pos": "phr.",
-              "zh": "站起来"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Since then, I have become much calmer and braver whenever I face difficulties.",
-          "zh": "从那以后，每当遇到困难，我都变得冷静、勇敢多了。",
+          "en": "Since then, I have learned to care for my family in return.",
+          "zh": "从那以后，我学会了关心家人，回报他们的爱。",
           "words": [
             {
               "w": "since then",
@@ -6024,46 +6616,48 @@ window.JINAN_PAPERS.push({
               "zh": "从那以后"
             },
             {
-              "w": "calm",
-              "pos": "adj.",
-              "zh": "冷静的；平静的"
+              "w": "care for",
+              "pos": "phr.",
+              "zh": "关心；照顾"
             },
             {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当"
+              "w": "in return",
+              "pos": "phr.",
+              "zh": "作为回报"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I often help with housework and listen to their worries.",
+          "zh": "我经常帮忙做家务，也会倾听他们的烦恼。",
+          "words": [
+            {
+              "w": "help with",
+              "pos": "phr.",
+              "zh": "帮忙做（某事）"
             },
             {
-              "w": "face",
-              "pos": "v.",
-              "zh": "面对"
-            },
-            {
-              "w": "difficulty",
+              "w": "housework",
               "pos": "n.",
-              "zh": "困难"
+              "zh": "家务"
+            },
+            {
+              "w": "worry",
+              "pos": "n.",
+              "zh": "烦恼；担忧"
             }
           ]
         },
         {
           "para": 4,
-          "en": "To me, home is not just a house made of bricks, but a safe harbor full of unconditional love, patience, and strength that always lights my way forward.",
-          "zh": "对我来说，家不只是一座用砖砌成的房子，更是一个安全的港湾，那里充满了无条件的爱、耐心和力量，始终照亮我前行的路。",
+          "en": "To me, home is not just a house, but a harbor where love is given and returned.",
+          "zh": "对我来说，家不只是一座房子，更是一个爱被给予、也被回报的港湾。",
           "words": [
             {
               "w": "not just ... but ...",
               "pos": "phr.",
-              "zh": "不只是……而且是……"
-            },
-            {
-              "w": "be made of",
-              "pos": "phr.",
-              "zh": "由……制成"
-            },
-            {
-              "w": "brick",
-              "pos": "n.",
-              "zh": "砖"
+              "zh": "不只是……而是……"
             },
             {
               "w": "harbor",
@@ -6071,19 +6665,26 @@ window.JINAN_PAPERS.push({
               "zh": "港湾；港口"
             },
             {
-              "w": "unconditional",
-              "pos": "adj.",
-              "zh": "无条件的"
-            },
-            {
-              "w": "patience",
-              "pos": "n.",
-              "zh": "耐心"
-            },
-            {
-              "w": "light",
+              "w": "return",
               "pos": "v.",
-              "zh": "照亮"
+              "zh": "回报；归还"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "That is what makes home sweet.",
+          "zh": "这正是家之所以温馨甜蜜的原因。",
+          "words": [
+            {
+              "w": "make sth. + adj.",
+              "pos": "phr.",
+              "zh": "使某物变得……"
+            },
+            {
+              "w": "sweet",
+              "pos": "adj.",
+              "zh": "甜蜜的；温馨的"
             }
           ]
         }
@@ -6092,37 +6693,38 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "家是心之归处，爱之港湾。家庭生活中总有一些温馨的时刻，成为我们心中珍贵的回忆。学校英文报正在举办以“Home, Sweet Home”为主题的征文活动。请向校英文报投稿，内容包括：1. 讲述你和家人之间的一件小事和这件事对你的影响；2. 通过这件事，谈谈你对“家”的理解和感悟。\n注意：词数 100 左右；不得出现真实的人名、校名等相关信息。",
-          "answer": "Home, Sweet Home\n\nHome is where the heart belongs, and a small moment from last winter always warms mine. One rainy evening, I failed an important math test and locked myself in my bedroom, feeling completely discouraged.\n\nSoon, I heard a gentle knock. My mother came in quietly with a bowl of steaming noodles and a warm smile, while my father sat beside me and patiently helped me analyze every mistake without a single word of blame. Their quiet comfort melted away all my sadness and gave me the courage to stand up again. Since then, I have become much calmer and braver whenever I face difficulties.\n\nTo me, home is not just a house made of bricks, but a safe harbor full of unconditional love, patience, and strength that always lights my way forward.",
+          "answer": "Home, Sweet Home\n    Home is where love lives. Last year, a small thing taught me this.\n    One rainy afternoon, my father came to pick me up from school with an umbrella. On the way home, he kept holding it over my head. When we got home, I was dry, but his back was completely wet. I realized how much he loved me. Since then, I have learned to care for my family in return. I often help with housework and listen to their worries.\n    To me, home is not just a house, but a harbor where love is given and returned. That is what makes home sweet.",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《Home, Sweet Home》满分攻略",
+        "title": "书面表达《Home, Sweet Home》· 家庭小事征文写作讲义",
         "corePoints": [
-          "审题：这是一篇投给校英文报的征文，两个要点缺一不可：① 讲述你和家人之间的一件小事，以及这件事对你的影响；② 通过这件事，谈谈你对“家”的理解和感悟。叙事部分用一般过去时，写影响可用现在完成时（Since then, I have become ...），谈感悟用一般现在时。",
-          "结构（三段式）：开头点题、引出回忆（Home is where the heart belongs ...）→ 中间叙事 + 影响（考试失利，妈妈送来热汤面、爸爸耐心帮忙分析错题；Since then, I have become ...）→ 结尾升华对家的理解（To me, home is not just ..., but ...）。",
-          "叙事要具体：时间（One rainy evening）、起因（failed an important math test）、细节（a bowl of steaming noodles, a warm smile, patiently helped me analyze every mistake）、结果（melted away all my sadness）。",
-          "高分句型：..., feeling completely discouraged（现在分词作伴随状语）；..., while my father ...（while 连接两个同时发生的动作）；without a single word of blame；gave me the courage to stand up again；Since then, I have become ... whenever ...；not just ..., but ...。",
-          "范文亮点：首尾呼应（where the heart belongs ↔ lights my way forward）；a safe harbor（安全的港湾）呼应题目中的“爱之港湾”；用 melt away 写出情感的变化。"
+          "审题：给校英文报投稿的征文，主题“Home, Sweet Home”，可直接作标题。要点 1 含两层：① 你和家人之间的一件小事；② 这件事对你的影响。要点 2：通过这件事谈你对“家”的理解和感悟。不得出现真实的人名、校名。",
+          "结构（三段式）：点题（Home is where love lives. Last year, a small thing taught me this.）→ 小事 + 影响（雨天爸爸撑伞接我 → 我干他湿 → 我意识到他的爱 → 学会回报）→ 理解（To me, home is not just a house, but a harbor where love is given and returned. That is what makes home sweet.）。",
+          "时态：讲故事用一般过去时（came, kept holding, got, was, realized）；写影响用现在完成时（Since then, I have learned …）；谈道理、写现在的习惯用一般现在时。",
+          "小事要“小而具体”：一个场景（One rainy afternoon）+ 一个动作（he kept holding it over my head）+ 一个对比细节（I was dry, but his back was completely wet），比空泛地说“父母很爱我”更打动人。",
+          "高分句型：where 引导的表语从句（Home is where love lives.）；keep doing；how much 引导的宾语从句（陈述语序）；not just … but … + where 定语从句；what 引导的表语从句（That is what makes home sweet.）。"
         ],
         "vocabulary": [
-          "belong 属于",
-          "warm 使温暖",
-          "fail a test 考试不及格",
-          "discouraged 灰心的",
-          "gentle 轻柔的",
-          "steaming 热气腾腾的",
-          "patiently 耐心地",
-          "analyze 分析",
-          "blame 责备",
-          "comfort 安慰",
-          "melt away 消融",
-          "courage 勇气",
-          "brick 砖",
-          "harbor 港湾",
-          "unconditional 无条件的"
+          "pick sb. up 接某人",
+          "umbrella 雨伞",
+          "on the way home 在回家的路上",
+          "keep doing sth. 一直做某事",
+          "hold sth. over one's head 把某物举在某人头顶上",
+          "dry 干的",
+          "wet 湿的",
+          "completely 完全地",
+          "realize 意识到",
+          "since then 从那以后",
+          "care for 关心；照顾",
+          "in return 作为回报",
+          "help with housework 帮忙做家务",
+          "listen to one's worries 倾听某人的烦恼",
+          "not just … but … 不只是……而是……",
+          "harbor 港湾"
         ],
-        "tips": "范文约 130 词，用于学习结构和句型；考场上控制在 100 词左右即可：叙事选一件小事写具体，感悟用一两句点题。文中不要出现真实的人名、校名。"
+        "tips": "这道题最容易漏的是“这件事对你的影响”——故事写完后，一定要用 I realized … / Since then, I have … 把感受和改变写出来。感悟要从故事里得出：故事讲“给予爱”和“回报爱”，结论就落在“家是爱被给予也被回报的港湾”。正文以 90–110 词为宜（标题不计入）。"
       }
     }
   ]

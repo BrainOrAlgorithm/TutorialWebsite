@@ -1076,6 +1076,13 @@ window.JINAN_PAPERS.push({
               "by prep. 在……之前（不晚于）",
               "sign up 报名"
             ]
+          },
+          "stemZh": "春季运动会是在什么时候？",
+          "optionsZh": {
+            "A": "5 月 7 日，星期五。",
+            "B": "5 月 10 日，星期六。",
+            "C": "5 月 15 日，星期五。",
+            "D": "5 月 15 日，星期日。"
           }
         },
         {
@@ -1112,6 +1119,13 @@ window.JINAN_PAPERS.push({
               "be allowed 被允许",
               "sun hat 遮阳帽"
             ]
+          },
+          "stemZh": "运动会当天你需要什么？",
+          "optionsZh": {
+            "A": "一个水瓶。",
+            "B": "一些零食。",
+            "C": "一台相机和一个笔记本。",
+            "D": "一顶帽子和一把伞。"
           }
         },
         {
@@ -1148,6 +1162,13 @@ window.JINAN_PAPERS.push({
               "relay n. 接力",
               "track and field 田径"
             ]
+          },
+          "stemZh": "下列哪一项属于趣味游戏？",
+          "optionsZh": {
+            "A": "跳高。",
+            "B": "800 米赛跑。",
+            "C": "两人三足赛跑。",
+            "D": "4×100 米接力。"
           }
         },
         {
@@ -1184,6 +1205,13 @@ window.JINAN_PAPERS.push({
               "email v. 给……发电子邮件",
               "Student Union 学生会"
             ]
+          },
+          "stemZh": "你怎样才能报名成为一名校园摄影师？",
+          "optionsZh": {
+            "A": "通过邀请家长来参加。",
+            "B": "通过向老师求助。",
+            "C": "通过去学生会办公室。",
+            "D": "通过给李老师发电子邮件。"
           }
         },
         {
@@ -1220,6 +1248,13 @@ window.JINAN_PAPERS.push({
               "review n. 评论",
               "magazine n. 杂志"
             ]
+          },
+          "stemZh": "这篇短文可能选自哪里？",
+          "optionsZh": {
+            "A": "一本旅游指南。",
+            "B": "一则学校通知。",
+            "C": "一篇影评。",
+            "D": "一本科学杂志。"
           }
         }
       ],
@@ -1740,6 +1775,13 @@ window.JINAN_PAPERS.push({
               "widely adv. 广泛地",
               "folk artist 民间艺人"
             ]
+          },
+          "stemZh": "Jiang 以什么而广为人知？",
+          "optionsZh": {
+            "A": "一名烟台导游。",
+            "B": "Jiang 爷爷。",
+            "C": "一名木匠。",
+            "D": "一名英语老师。"
           }
         },
         {
@@ -1776,6 +1818,13 @@ window.JINAN_PAPERS.push({
               "radio n. 收音机",
               "by oneself 独自；自己"
             ]
+          },
+          "stemZh": "Jiang 起初是怎样学英语的？",
+          "optionsZh": {
+            "A": "他在一所小学里学习。",
+            "B": "他读英语课本。",
+            "C": "他用收音机听英语。",
+            "D": "他看英语电影。"
           }
         },
         {
@@ -1811,6 +1860,13 @@ window.JINAN_PAPERS.push({
               "tour guide 导游",
               "experience n. 经历"
             ]
+          },
+          "stemZh": "是什么让 Jiang 决定成为一名导游？",
+          "optionsZh": {
+            "A": "他当翻译的经历。",
+            "B": "他想周游各地的梦想。",
+            "C": "他想教外国人汉语的愿望。",
+            "D": "他想在网上获得更多粉丝的愿望。"
           }
         },
         {
@@ -1847,6 +1903,13 @@ window.JINAN_PAPERS.push({
               "introduce v. 介绍",
               "hometown n. 家乡"
             ]
+          },
+          "stemZh": "Jiang 为什么在网上分享自己的日常生活？",
+          "optionsZh": {
+            "A": "为了出名。",
+            "B": "为了练习英语。",
+            "C": "为了赚更多的钱。",
+            "D": "为了介绍他的家乡。"
           }
         },
         {
@@ -1883,6 +1946,13 @@ window.JINAN_PAPERS.push({
               "forever adv. 永远",
               "shine v. 发光；闪耀"
             ]
+          },
+          "stemZh": "这篇短文合适的标题是什么？",
+          "optionsZh": {
+            "A": "学英语的最佳方法",
+            "B": "吃得好，保健康",
+            "C": "如何成为一名导游",
+            "D": "终身学习，更加闪耀"
           }
         }
       ],
@@ -2329,6 +2399,13 @@ window.JINAN_PAPERS.push({
               "loyalty n. 忠诚",
               "stand for 代表"
             ]
+          },
+          "stemZh": "在京剧中，哪种颜色代表正直和忠诚？",
+          "optionsZh": {
+            "A": "红色。",
+            "B": "白色。",
+            "C": "黑色。",
+            "D": "紫色。"
           }
         },
         {
@@ -2365,6 +2442,13 @@ window.JINAN_PAPERS.push({
               "the Three Kingdoms 三国",
               "human nature 人性"
             ]
+          },
+          "stemZh": "下列哪个人物适合填在 ▲ 处？",
+          "optionsZh": {
+            "A": "关羽。",
+            "B": "曹操。",
+            "C": "刘备。",
+            "D": "包拯。"
           }
         },
         {
@@ -2401,6 +2485,13 @@ window.JINAN_PAPERS.push({
               "rude adj. 粗鲁的",
               "selfless adj. 无私的"
             ]
+          },
+          "stemZh": "第 4 段为什么提到张飞？",
+          "optionsZh": {
+            "A": "为了表明张飞有多勇敢。",
+            "B": "为了介绍一位著名的古代将军。",
+            "C": "为了解释黑脸代表什么。",
+            "D": "为了讲述一个关于三国的故事。"
           }
         },
         {
@@ -2437,6 +2528,13 @@ window.JINAN_PAPERS.push({
               "nobility n. 贵族",
               "common people 平民"
             ]
+          },
+          "stemZh": "最后一段中画线词“evil”是什么意思？",
+          "optionsZh": {
+            "A": "坏的人。",
+            "B": "知识渊博的人。",
+            "C": "拥有大量财富的人。",
+            "D": "社会最底层的人。"
           }
         },
         {
@@ -2473,6 +2571,13 @@ window.JINAN_PAPERS.push({
               "meaning n. 含义",
               "symbolize v. 象征"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "京剧的悠久历史。",
+            "B": "三国时期的著名英雄。",
+            "C": "京剧脸谱颜色的含义。",
+            "D": "画京剧脸谱的方法。"
           }
         }
       ],
@@ -3032,6 +3137,13 @@ window.JINAN_PAPERS.push({
               "bioluminescence n. 生物发光",
               "give off 发出（光、热等）"
             ]
+          },
+          "stemZh": "第 2 段是如何展开的？",
+          "optionsZh": {
+            "A": "通过举例子。",
+            "B": "通过列举数字。",
+            "C": "通过提出问题。",
+            "D": "通过进行比较。"
           }
         },
         {
@@ -3068,6 +3180,13 @@ window.JINAN_PAPERS.push({
               "create v. 创造",
               "stop sb from doing sth 阻止某人做某事"
             ]
+          },
+          "stemZh": "第 3 段中画线词“them”指的是什么？",
+          "optionsZh": {
+            "A": "荧光素。",
+            "B": "会发光的植物。",
+            "C": "特殊的蘑菇。",
+            "D": "能生物发光的动物。"
           }
         },
         {
@@ -3104,6 +3223,13 @@ window.JINAN_PAPERS.push({
               "produce v. 产生",
               "by doing sth 通过做某事"
             ]
+          },
+          "stemZh": "在早期的研究中，科学家们为什么给植物添加荧光素？",
+          "optionsZh": {
+            "A": "为了降低研究成本。",
+            "B": "为了促进植物生长。",
+            "C": "为了阻止植物发光。",
+            "D": "为了帮助植物发光。"
           }
         },
         {
@@ -3141,6 +3267,13 @@ window.JINAN_PAPERS.push({
               "alive adj. 活着的",
               "lifetime n. 一生"
             ]
+          },
+          "stemZh": "我们可以从短文中了解到什么？",
+          "optionsZh": {
+            "A": "蘑菇能从普通植物中获取酸。",
+            "B": "早期的发光植物能发光好几天。",
+            "C": "新的发光植物能终生发光。",
+            "D": "这种新的淡绿色光对植物生长有害。"
           }
         },
         {
@@ -3177,6 +3310,13 @@ window.JINAN_PAPERS.push({
               "introduce v. 介绍",
               "compare v. 比较"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "展示会发光的动物和植物。",
+            "B": "介绍关于发光植物的研究。",
+            "C": "解释生物发光是如何起作用的。",
+            "D": "比较不同类型的发光植物。"
           }
         }
       ],
@@ -3218,31 +3358,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "My favourite season is spring."
+          "text": "My favourite season is spring.",
+          "zh": "我最喜欢的季节是春天。"
         },
         {
           "key": "B",
-          "text": "There is no wrong way to do it."
+          "text": "There is no wrong way to do it.",
+          "zh": "这件事怎么做都不算错。"
         },
         {
           "key": "C",
-          "text": "Helping others brings us happiness."
+          "text": "Helping others brings us happiness.",
+          "zh": "帮助他人给我们带来快乐。"
         },
         {
           "key": "D",
-          "text": "Focus on what you see, hear, and smell around you."
+          "text": "Focus on what you see, hear, and smell around you.",
+          "zh": "专注于你在周围看到的、听到的和闻到的东西。"
         },
         {
           "key": "E",
-          "text": "For some people, sitting meditation is very difficult."
+          "text": "For some people, sitting meditation is very difficult.",
+          "zh": "对有些人来说，静坐冥想非常困难。"
         },
         {
           "key": "F",
-          "text": "It is also very hot on TikTok with millions of views."
+          "text": "It is also very hot on TikTok with millions of views.",
+          "zh": "它在 TikTok 上也非常火，观看量达数百万次。"
         },
         {
           "key": "G",
-          "text": "Taking a 30-minute walk five times a week is good for your health."
+          "text": "Taking a 30-minute walk five times a week is good for your health.",
+          "zh": "每周散步五次、每次 30 分钟，对你的健康有好处。"
         }
       ],
       "translation": [
@@ -4169,6 +4316,13 @@ window.JINAN_PAPERS.push({
               "What can I do for you? 有什么可以帮您的？",
               "guide n. 导游；讲解员"
             ]
+          },
+          "stemZh": "补全第 46 处对话：David：打扰一下！—— 讲解员：您好，请讲。______",
+          "optionsZh": {
+            "A": "你多大了？",
+            "B": "有什么可以帮您的吗？",
+            "C": "你是哪里人？",
+            "D": "你在等谁？"
           }
         },
         {
@@ -4205,6 +4359,13 @@ window.JINAN_PAPERS.push({
               "toothbrush n. 牙刷",
               "dynasty n. 朝代"
             ]
+          },
+          "stemZh": "补全第 47 处对话：David：哇！______ —— 讲解员：最古老的一把来自中国唐朝。",
+          "optionsZh": {
+            "A": "它们是什么时候发明的？",
+            "B": "你能带我四处参观一下吗？",
+            "C": "你们有多少把？",
+            "D": "你们会卖牙刷吗？"
           }
         },
         {
@@ -4241,6 +4402,13 @@ window.JINAN_PAPERS.push({
               "widely adv. 广泛地",
               "popular adj. 流行的"
             ]
+          },
+          "stemZh": "补全第 48 处对话：David：那时候它们就已经被广泛使用了吗？—— 讲解员：______ 直到宋朝它们才流行起来。",
+          "optionsZh": {
+            "A": "好主意。",
+            "B": "听起来很有趣。",
+            "C": "其实并没有。",
+            "D": "没问题。"
           }
         },
         {
@@ -4277,6 +4445,13 @@ window.JINAN_PAPERS.push({
               "reach v. 到达",
               "the Maritime Silk Road 海上丝绸之路"
             ]
+          },
+          "stemZh": "补全第 49 处对话：David：太神奇了！______ —— 讲解员：是的。15 世纪时，它们经由海上丝绸之路传到了欧洲。",
+          "optionsZh": {
+            "A": "它们是银刷子吗？",
+            "B": "它们是用来做什么的？",
+            "C": "它们后来传到国外了吗？",
+            "D": "我应该选哪一个？"
           }
         },
         {
@@ -4312,6 +4487,13 @@ window.JINAN_PAPERS.push({
               "amazing adj. 令人惊叹的",
               "invention n. 发明"
             ]
+          },
+          "stemZh": "补全第 50 处对话：David：非常感谢您。—— 讲解员：______",
+          "optionsZh": {
+            "A": "我等不及了。",
+            "B": "没错。",
+            "C": "我不同意。",
+            "D": "不客气，这是我的荣幸。"
           }
         }
       ],
@@ -4792,6 +4974,13 @@ window.JINAN_PAPERS.push({
               "wealthy adj. 富有的",
               "be troubled by 被……困扰"
             ]
+          },
+          "stemZh": "第 51 空：虽然______，他却常常被无穷无尽的难题所困扰。",
+          "optionsZh": {
+            "A": "细心的；小心的",
+            "B": "乐于助人的；有帮助的",
+            "C": "感激的",
+            "D": "成功的"
           }
         },
         {
@@ -4828,6 +5017,13 @@ window.JINAN_PAPERS.push({
               "solve v. 解决",
               "camel n. 骆驼"
             ]
+          },
+          "stemZh": "第 52 空：……一位智慧的老人带着 100 头骆驼来到这里，他以能解决______麻烦而闻名。",
+          "optionsZh": {
+            "A": "任何",
+            "B": "一些",
+            "C": "许多（修饰不可数名词）",
+            "D": "没有一个；毫无"
           }
         },
         {
@@ -4864,6 +5060,13 @@ window.JINAN_PAPERS.push({
               "beg for 恳求",
               "worry n. 烦恼"
             ]
+          },
+          "stemZh": "第 53 空：James 向老人倾诉了自己的烦恼，恳求老人给他一个让这些烦恼______的办法。",
+          "optionsZh": {
+            "A": "不同意",
+            "B": "消失",
+            "C": "不喜欢",
+            "D": "发现"
           }
         },
         {
@@ -4899,6 +5102,13 @@ window.JINAN_PAPERS.push({
               "watch over 照看",
               "make sure 确保"
             ]
+          },
+          "stemZh": "第 54 空：老人答应第二天给他答案，______先让 James 当晚照看骆驼……",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是",
+            "C": "或者；否则",
+            "D": "因为"
           }
         },
         {
@@ -4933,6 +5143,13 @@ window.JINAN_PAPERS.push({
               "How did ... go? ……过得怎么样？",
               "asked sb + 宾语从句 问某人……"
             ]
+          },
+          "stemZh": "第 55 空：第二天早上，老人问 James 这一夜过得______。",
+          "optionsZh": {
+            "A": "什么时候",
+            "B": "什么",
+            "C": "怎么样；如何",
+            "D": "为什么"
           }
         },
         {
@@ -4968,6 +5185,13 @@ window.JINAN_PAPERS.push({
               "get sb / sth to do sth 让……做……",
               "together adv. 一起"
             ]
+          },
+          "stemZh": "第 56 空：无论我怎么努力，我都______让所有的骆驼一起坐下。",
+          "optionsZh": {
+            "A": "禁止；一定不（must not 的缩写）",
+            "B": "不会；不愿（would not 的缩写）",
+            "C": "不能；没能（could not 的缩写）",
+            "D": "不应该（should not 的缩写）"
           }
         },
         {
@@ -5003,6 +5227,13 @@ window.JINAN_PAPERS.push({
               "manage to do sth 设法做成某事",
               "on the other side 在另一边"
             ]
+          },
+          "stemZh": "第 57 空：即使我设法让一些骆驼在一边坐下了，另一边又总会有几头______着。",
+          "optionsZh": {
+            "A": "爬；攀登",
+            "B": "站立",
+            "C": "睡觉",
+            "D": "喝"
           }
         },
         {
@@ -5038,6 +5269,13 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "on one's own 独自；自行"
             ]
+          },
+          "stemZh": "第 58 空：“那是______的。正如你昨晚可能注意到的……",
+          "optionsZh": {
+            "A": "真的；正确的",
+            "B": "特别的",
+            "C": "严肃的；严重的",
+            "D": "吓人的"
           }
         },
         {
@@ -5074,6 +5312,13 @@ window.JINAN_PAPERS.push({
               "and yet 然而",
               "while conj. 而（表对比）"
             ]
+          },
+          "stemZh": "第 59 空：……有些骆驼自己就坐下了，有些则需要一些______，然而还有许多骆驼即使下了很大工夫也不坐下。",
+          "optionsZh": {
+            "A": "努力；力气",
+            "B": "天赋；才能",
+            "C": "标准",
+            "D": "款待；招待"
           }
         },
         {
@@ -5110,6 +5355,13 @@ window.JINAN_PAPERS.push({
               "even though 即使；尽管",
               "finally adv. 最后"
             ]
+          },
+          "stemZh": "第 60 空：不过，______你后来再回来看看，你就会发现有些骆驼……最后还是自己坐下了。",
+          "optionsZh": {
+            "A": "虽然",
+            "B": "如果",
+            "C": "直到",
+            "D": "当……时；然而"
           }
         },
         {
@@ -5146,6 +5398,13 @@ window.JINAN_PAPERS.push({
               "argue v. 争论",
               "bow v. 鞠躬"
             ]
+          },
+          "stemZh": "第 61 空：James ______。",
+          "optionsZh": {
+            "A": "争论（argue 的过去式）",
+            "B": "鞠躬（bow 的过去式）",
+            "C": "点头（nod 的过去式）",
+            "D": "摇动；摇头（shake 的过去式）"
           }
         },
         {
@@ -5182,6 +5441,13 @@ window.JINAN_PAPERS.push({
               "by themselves 它们自己；自行",
               "try one's best 尽力"
             ]
+          },
+          "stemZh": "第 62 空：问题就像______一样——有些问题会自行解决……",
+          "optionsZh": {
+            "A": "沙漠（desert 的复数）",
+            "B": "骆驼（camel 的复数）",
+            "C": "羊；绵羊（单复数同形）",
+            "D": "人类（human 的复数）"
           }
         },
         {
@@ -5217,6 +5483,13 @@ window.JINAN_PAPERS.push({
               "such adj. 这样的",
               "at the right time 在合适的时候"
             ]
+          },
+          "stemZh": "第 63 空：把这样的问题______给时间吧。",
+          "optionsZh": {
+            "A": "添加；增加",
+            "B": "传递；通过",
+            "C": "借给",
+            "D": "留下；把……留给（leave ... to）"
           }
         },
         {
@@ -5252,6 +5525,13 @@ window.JINAN_PAPERS.push({
               "come to an end 结束",
               "by themselves 自行"
             ]
+          },
+          "stemZh": "第 64 空：到了合适的时候，这些问题会______结束。",
+          "optionsZh": {
+            "A": "它自己",
+            "B": "你们自己",
+            "C": "它们自己",
+            "D": "我们自己"
           }
         },
         {
@@ -5287,6 +5567,13 @@ window.JINAN_PAPERS.push({
               "face v. 面对",
               "completely adv. 完全地；彻底地"
             ]
+          },
+          "stemZh": "第 65 空：这彻底改变了他面对生活中的______的方式。",
+          "optionsZh": {
+            "A": "美丽；美",
+            "B": "机会（chance 的复数）",
+            "C": "财富；珍宝",
+            "D": "挑战（challenge 的复数）"
           }
         }
       ],
@@ -6164,187 +6451,377 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右",
       "visualId": "tq_g9_m2_2026_writing_wheel",
       "passage": "学校英语社团正在开展以“Make It a Good Day”为主题的征文活动，请你根据上面图示并结合自身实际，写一篇英语短文，分享你的观点与做法。内容包含：\n1. 阐述合理规划时间的重要性；\n2. 分享你的日常规划（至少涵盖图示中两个方面）并说明原因；\n3. 提出一至两条时间管理的建议。\n注意：\n1. 词数 100 词左右；\n2. 可适当加入细节，使内容充实、行文连贯；\n3. 文中不得出现真实的人名、校名等相关信息。\n参考词汇：时间管理 time management",
-      "modelEssay": "Make It a Good Day\n\n    Good time management plays a vital role in making every day meaningful and productive. Without a clear plan, we can easily waste time and feel stressed.\n\n    To make each day a good one, I balance different parts of my life. For my brain, I spend two focused hours reviewing notes and reading after school, because learning keeps my mind sharp. For my body, I jog for 30 minutes every evening so that I can stay healthy and energetic. I also save time for my family by chatting with my parents at dinner.\n\n    Here are two simple tips for better time management: first, make a short to-do list each morning and finish the hardest task first; second, put away your phone while studying. Plan wisely, and every day will shine!",
+      "modelEssay": "Make It a Good Day\n    Good time management is important. It helps us finish tasks on time and stay away from stress. Without a plan, we may easily waste time.\n    I plan my day carefully. For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned. For my body, I play basketball for half an hour before dinner to keep fit.\n    Here are two tips for you. First, make a to-do list every morning. Second, put away your phone while studying so that you can focus on your work. Let's make every day a good day!",
+      "writingGuide": {
+        "task": {
+          "genre": "征文（话题作文）· 观点 + 做法 + 建议：先讲道理（为什么要规划时间），再讲自己怎么做，最后给读者建议",
+          "audience": "学校英语社团“Make It a Good Day”征文活动的读者——同龄的同学。所以讲自己的做法要真实具体，给建议要用对同学说话的口吻",
+          "person": "以第一人称为主：讲道理用 we / us（大家都适用），讲自己的规划用 I / my；提建议时直接对读者说话，用祈使句（make …, put away …）和 you",
+          "tense": "通篇以一般现在时为主：讲道理（is, helps）、讲自己每天的习惯做法（plan, review, play）都用一般现在时；“学过的知识”用现在完成时 what I have learned；建议用祈使句",
+          "wordLimit": "100 词左右，“左右”按 90–110 词把握。原题没有给出标题，范文以征文主题 Make It a Good Day 作标题，标题的 5 个词也计入：全文 106 词；不算标题，正文 101 词，两种算法都在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "要点 1：阐述合理规划时间的重要性（正反两面）",
+              "quote": [
+                "Good time management is important.",
+                "It helps us finish tasks on time and stay away from stress.",
+                "Without a plan, we may easily waste time."
+              ]
+            },
+            {
+              "point": "要点 2 · 方面①（图示 For my brain）：每天的学习安排 + 原因",
+              "quote": "For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned."
+            },
+            {
+              "point": "要点 2 · 方面②（图示 For my body）：每天的运动安排 + 原因",
+              "quote": "For my body, I play basketball for half an hour before dinner to keep fit."
+            },
+            {
+              "point": "要点 3 · 建议①：每天早上列待办清单",
+              "quote": "First, make a to-do list every morning."
+            },
+            {
+              "point": "要点 3 · 建议②：学习时收起手机（并说明好处）",
+              "quote": "Second, put away your phone while studying so that you can focus on your work."
+            }
+          ],
+          "notes": [
+            "先看图：转盘中间是 Make it a good day.，周围五个方面是 For my brain、For my body、For my family、For my hobby、For fun。要点 2 要求“至少涵盖图示中两个方面”，最稳妥的写法是直接用图上的说法 For my brain … / For my body … 开头，让阅卷老师一眼看到“两个方面”都写到了。",
+            "要点 2 有两个任务：“分享日常规划”和“说明原因”。每个方面都要写“做什么（什么时候、做多久）+ 为什么”，只罗列活动等于漏掉一半要点。",
+            "要点 1 是“阐述”重要性，不能只说一句 Time management is important.，要说出“为什么重要”：正面（能按时完成任务、远离压力）+ 反面（没有计划会浪费时间）。",
+            "要点 3 只要求“一至两条”建议，写两条最稳；用 First / Second 标清楚，每条都要具体可操作。",
+            "参考词汇 time management 要用上，而且放在文章第一句点题。",
+            "不得出现真实的人名、校名；“结合自身实际”只需写自己的真实做法，不必写自己的名字和学校。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段 · 讲重要性（3 句）",
+            "content": "Make It a Good Day → 观点句（time management is important）→ 正面：好处 → 反面：没有计划的后果。",
+            "purpose": "完成要点 1。正反两面各一句，“阐述”才算到位；第一句就用上参考词汇 time management 点题。"
+          },
+          {
+            "part": "第 2 段 · 讲我的日常规划（3 句，约 40 词）",
+            "content": "总起句（I plan my day carefully.）→ For my brain：做什么 + because 原因 → For my body：做什么 + to do 目的。",
+            "purpose": "完成要点 2。直接借用图示的 For my brain / For my body 作每句的开头，“两个方面”清清楚楚；每个方面都带原因。"
+          },
+          {
+            "part": "第 3 段 · 给建议 + 点题（4 句）",
+            "content": "Here are two tips for you. → First：列待办清单 → Second：学习时收起手机（so that 说明好处）→ Let's make every day a good day!",
+            "purpose": "完成要点 3，并用一句口号回扣标题，首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "写标题，开篇第一句就点题，用上参考词汇",
+            "detail": "征文以活动主题 Make It a Good Day 作标题（每个实词首字母大写，It 也大写）。正文第一句直接亮出观点：Good time management is important.——参考词汇 time management 放在第一句，阅卷老师马上知道你在写“时间管理的重要性”。这一句要短，像一个“标题句”，后面再展开理由。",
+            "write": [
+              "Make It a Good Day",
+              "Good time management is important."
+            ],
+            "why": "开门见山地回应要点 1，参考词汇一出现就点明话题，切题度最高。"
+          },
+          {
+            "title": "从正反两面“阐述”为什么重要",
+            "detail": "光说“重要”是空的，要说清“为什么”。正面：It helps us finish tasks on time and stay away from stress.——help sb. do sth. 后面并列两个动词原形 finish 和 stay，一句说出两个好处（按时完成任务、远离压力）。反面：Without a plan, we may easily waste time.——用 Without 引出“没有计划”的后果，may easily 表示“很可能、很容易”，语气客观不夸张。注意 a plan 的冠词 a 不能丢，waste time 泛指时 time 前不加 the。",
+            "write": [
+              "It helps us finish tasks on time and stay away from stress.",
+              "Without a plan, we may easily waste time."
+            ],
+            "why": "正反对照，重要性讲得具体有说服力，要点 1 才算真正“阐述”到位；help sb. do、Without … 都是中考作文的高频得分结构。"
+          },
+          {
+            "title": "第二段先用一句总起，从“讲道理”转到“讲自己”",
+            "detail": "第一段讲的是大家（we），第二段要转到自己（I）的日常规划，需要一个过渡句：I plan my day carefully.（我会仔细规划我的每一天。）一般现在时表示长期的习惯；carefully 呼应第一段的 a plan。这一句同时是第二段的主题句。",
+            "write": "I plan my day carefully.",
+            "why": "有了总起句，段与段之间衔接自然，第二段的中心也一目了然。"
+          },
+          {
+            "title": "方面一 For my brain：做什么 + because 说原因",
+            "detail": "直接用图示上的 For my brain 开头，阅卷老师一眼就能对上图。“做什么”要具体到时间和时长：I review my lessons for an hour after school（放学后复习一个小时功课）。“为什么”用 because 引出：because this helps me remember what I have learned——this 指“放学后复习”这件事；what I have learned 是 what 引导的宾语从句，“我学过的东西”，用现在完成时表示“已经学过的”。",
+            "write": "For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned.",
+            "why": "做法具体（时间、时长、内容都有），原因明确，要点 2 的“规划 + 原因”在一句话里同时拿到；宾语从句是九年级应有的语言亮点。"
+          },
+          {
+            "title": "方面二 For my body：做什么 + 不定式说目的",
+            "detail": "同样用图示的 For my body 开头，句式和上一句保持平行，读起来整齐。做法：I play basketball for half an hour before dinner（晚饭前打半小时篮球）。原因换一种说法，用动词不定式表目的：to keep fit（为了保持健康）——上一句用 because，这一句用 to do，避免句式重复。注意 half an hour 的语序，不要写成 a half hour。",
+            "write": "For my body, I play basketball for half an hour before dinner to keep fit.",
+            "why": "图示中两个方面都已写到，题目“至少两个方面”的要求完成；原因的表达方式有变化（because / to do），语言更丰富。"
+          },
+          {
+            "title": "第三段提两条建议：先总起，再用 First / Second 分条",
+            "detail": "先用 Here are two tips for you. 告诉读者“下面是建议”。第一条：First, make a to-do list every morning.（每天早上列一张待办清单）——提建议用祈使句，直接、有力；to-do list 中间有连字符。第二条：Second, put away your phone while studying so that you can focus on your work.——while studying 是 while you are studying 的省略；so that 引导目的状语从句，从句里用 can，说明这样做的好处。",
+            "write": [
+              "Here are two tips for you.",
+              "First, make a to-do list every morning.",
+              "Second, put away your phone while studying so that you can focus on your work."
+            ],
+            "why": "建议具体可操作，紧扣“时间管理”；First / Second 让条理清楚；第二条还带了理由，比干巴巴的口号更有说服力。"
+          },
+          {
+            "title": "最后一句口号回扣标题",
+            "detail": "用 Let's … 发出号召，把标题 Make It a Good Day 变成全文的结尾：Let's make every day a good day!——make + 宾语（every day）+ 名词（a good day），意思是“把每一天都过成美好的一天”。只写一句，干脆有力。",
+            "write": "Let's make every day a good day!",
+            "why": "首尾呼应，主题再次突出；征文以号召收尾，语气积极向上。"
+          },
+          {
+            "title": "交卷前全文自查",
+            "detail": "逐项检查：① 三个要点——重要性（正反两面）、两个方面的规划（For my brain / For my body）且每个都有原因、两条建议，是否都有对应句子；② 时态——习惯做法用一般现在时，第三人称单数 It helps、this helps 的 -s 没有漏；③ 词数——全文 106 词（含标题），在 90–110 词之间；④ 拼写和标点——to-do list 的连字符、Let's 的撇号、标题的大写；⑤ 没有真实人名、校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，最后一步把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇运用准确，有一定的丰富性；上下文连贯；完全达到写作目的。下面逐条对照，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点都能指出对应句子：重要性（第 1 段三句，正面 It helps us … + 反面 Without a plan, …）；日常规划（第 2 段用图示原话 For my brain、For my body 写了两个方面，分别配有 because … 和 to keep fit 两个原因）；建议（第 3 段 First / Second 两条）。图示“至少两个方面”的要求和“说明原因”的要求都满足。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式有变化：help sb. do A and do B、Without + 名词、because 原因状语从句、what 引导的宾语从句（what I have learned）、不定式表目的（to keep fit）、while doing 省略结构、so that 目的状语从句、祈使句、Let's make … a … 结构。词块地道：time management、on time、stay away from stress、keep fit、to-do list、put away、focus on。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：讲道理（为什么）→ 讲自己（怎么做）→ 给建议（你可以怎么做）。段首都有主题句（Good time management is important. / I plan my day carefully. / Here are two tips for you.），段内用 For my brain / For my body、First / Second 分层，结尾 Let's make every day a good day! 回扣标题。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "符合征文的特点：有标题，观点明确；人称切换合理（讲道理用 we，讲做法用 I，提建议用 you 和祈使句）；语气积极向上，对同学说话亲切自然。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 106 词（含标题；不算标题 101 词），符合“100 词左右”；用上参考词汇 time management；没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Time management is very important. I think it is very important for us.",
+            "right": "Good time management is important. It helps us finish tasks on time and stay away from stress. Without a plan, we may easily waste time.",
+            "why": "要点 1 要“阐述”重要性，把同一句话说两遍不算阐述；要说出好处（正面）和后果（反面）。"
+          },
+          {
+            "wrong": "For my brain, I review my lessons. For my body, I play basketball.",
+            "right": "For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned. For my body, I play basketball for half an hour before dinner to keep fit.",
+            "why": "要点 2 要求“并说明原因”，只列活动等于漏掉一半要点；做法也要具体到时间、时长。"
+          },
+          {
+            "wrong": "It helps us finishing tasks on time.",
+            "right": "It helps us finish tasks on time.",
+            "why": "help sb. (to) do sth.，help 后面接动词原形或不定式，不接 -ing。"
+          },
+          {
+            "wrong": "I spend an hour to review my lessons.",
+            "right": "I spend an hour reviewing my lessons. / I review my lessons for an hour.",
+            "why": "spend time (in) doing sth.，spend 后面不接不定式；也可以像范文那样用“动词 + for + 时长”。"
+          },
+          {
+            "wrong": "Without plan, we may easily waste the time.",
+            "right": "Without a plan, we may easily waste time.",
+            "why": "plan 是可数名词，单数前要加 a；waste time 泛指“浪费时间”，time 前不加 the。"
+          },
+          {
+            "wrong": "For my brain … For my body … For my family … For my hobby … For fun …（五个方面每样写半句）",
+            "right": "选两个方面写透，每个方面写“做什么 + 为什么”",
+            "why": "全文只有 100 词左右，五个方面平均用力只能写成流水账，原因也写不出来；题目只要求“至少两个方面”。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "time management",
+            "pos": "n.",
+            "zh": "时间管理",
+            "note": "manage time 管理时间",
+            "inEssay": "Good time management is important.",
+            "inEssayZh": "良好的时间管理很重要。"
+          },
+          {
+            "w": "help sb. (to) do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "inEssay": "It helps us finish tasks on time",
+            "inEssayZh": "它能帮助我们按时完成任务"
+          },
+          {
+            "w": "on time",
+            "pos": "phr.",
+            "zh": "按时；准时",
+            "note": "in time 及时",
+            "inEssay": "finish tasks on time",
+            "inEssayZh": "按时完成任务"
+          },
+          {
+            "w": "stay away from",
+            "pos": "phr.",
+            "zh": "远离",
+            "note": "stress n. 压力；stressed adj. 感到有压力的",
+            "inEssay": "stay away from stress",
+            "inEssayZh": "远离压力"
+          },
+          {
+            "w": "waste",
+            "pos": "v.",
+            "zh": "浪费",
+            "note": "waste time / money；也可作名词：a waste of time",
+            "inEssay": "we may easily waste time",
+            "inEssayZh": "我们很容易浪费时间"
+          },
+          {
+            "w": "plan",
+            "pos": "v.",
+            "zh": "计划；规划",
+            "note": "也可作名词：make a plan 制订计划",
+            "inEssay": "I plan my day carefully.",
+            "inEssayZh": "我会仔细规划自己的每一天。"
+          },
+          {
+            "w": "review",
+            "pos": "v.",
+            "zh": "复习",
+            "note": "review lessons / notes 复习功课 / 笔记",
+            "inEssay": "I review my lessons for an hour after school",
+            "inEssayZh": "我放学后花一个小时复习功课"
+          },
+          {
+            "w": "what I have learned",
+            "pos": "phr.",
+            "zh": "我学过的东西（what 引导的宾语从句）",
+            "inEssay": "remember what I have learned",
+            "inEssayZh": "记住我学过的知识"
+          },
+          {
+            "w": "half an hour",
+            "pos": "phr.",
+            "zh": "半小时",
+            "note": "an hour and a half 一个半小时",
+            "inEssay": "for half an hour before dinner",
+            "inEssayZh": "晚饭前（打）半个小时"
+          },
+          {
+            "w": "keep fit",
+            "pos": "phr.",
+            "zh": "保持健康；保持身材",
+            "note": "= stay healthy",
+            "inEssay": "to keep fit",
+            "inEssayZh": "来保持健康"
+          },
+          {
+            "w": "tip",
+            "pos": "n.",
+            "zh": "建议；窍门",
+            "inEssay": "Here are two tips for you.",
+            "inEssayZh": "给大家两条建议。"
+          },
+          {
+            "w": "to-do list",
+            "pos": "n.",
+            "zh": "待办事项清单",
+            "note": "make a to-do list 列待办清单",
+            "inEssay": "make a to-do list every morning",
+            "inEssayZh": "每天早上列一张待办清单"
+          },
+          {
+            "w": "put away",
+            "pos": "phr.",
+            "zh": "把……收起来；放好",
+            "note": "宾语是代词时放中间：put it away",
+            "inEssay": "put away your phone while studying",
+            "inEssayZh": "学习时把手机收起来"
+          },
+          {
+            "w": "so that",
+            "pos": "conj.",
+            "zh": "以便；为了",
+            "note": "引导目的状语从句，从句里常用 can / could",
+            "inEssay": "so that you can focus on your work",
+            "inEssayZh": "这样你就能专心做功课"
+          },
+          {
+            "w": "focus on",
+            "pos": "phr.",
+            "zh": "专注于；集中精力于",
+            "inEssay": "focus on your work",
+            "inEssayZh": "专心做功课"
+          },
+          {
+            "w": "make every day a good day",
+            "pos": "phr.",
+            "zh": "把每一天都过好（make + 宾语 + 名词）",
+            "inEssay": "Let's make every day a good day!",
+            "inEssayZh": "让我们把每一天都过成美好的一天吧！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "It helps us finish tasks on time and stay away from stress.",
+            "zh": "它能帮助我们按时完成任务，远离压力。",
+            "pattern": "It helps sb. do A and do B.",
+            "note": "一句说出某事的两个好处，适合“重要性 / 好处”类要点。迁移：Reading helps us learn more and think better."
+          },
+          {
+            "en": "Without a plan, we may easily waste time.",
+            "zh": "如果没有计划，我们很容易浪费时间。",
+            "pattern": "Without + 名词, 主语 + may / will / can't …",
+            "note": "从反面说明重要性，比只说“很重要”更有力。迁移：Without enough sleep, we can't study well."
+          },
+          {
+            "en": "For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned.",
+            "zh": "为了我的大脑，我放学后花一个小时复习功课，因为这能帮我记住学过的知识。",
+            "pattern": "For …, I do … (时间 / 时长), because this helps me …",
+            "note": "“做法 + 原因”一句完成，写日常安排类作文特别好用。迁移：For my family, I chat with my parents after dinner, because this brings us closer."
+          },
+          {
+            "en": "Second, put away your phone while studying so that you can focus on your work.",
+            "zh": "第二，学习时把手机收起来，这样你就能专心做功课。",
+            "pattern": "祈使句 + while doing + so that you can …",
+            "note": "提建议时顺带说出好处，建议更有说服力。迁移：Go to bed early so that you can get enough sleep."
+          },
+          {
+            "en": "Let's make every day a good day!",
+            "zh": "让我们把每一天都过成美好的一天吧！",
+            "pattern": "Let's make + 宾语 + 名词 / 形容词!",
+            "note": "用号召句回扣标题，征文结尾常用。迁移：Let's make our school a cleaner place!"
+          }
+        ],
+        "officialNote": "原卷参考范文全文（含标题）134 词，明显超出“100 词左右”的要求（按 90–110 词把握）。本范文保留“重要性 → 日常规划（图示 For my brain、For my body 两个方面，各配一个原因）→ 两条建议”的思路，全文 106 词（含标题）。",
+        "wordCount": "全文 106 词"
+      },
       "translation": [
         {
           "para": 1,
           "heading": true,
           "en": "Make It a Good Day",
-          "zh": "让每一天都美好",
-          "words": [
-            {
-              "w": "make it a good day",
-              "pos": "phr.",
-              "zh": "让这一天成为美好的一天"
-            }
-          ]
+          "zh": "让每一天都成为美好的一天",
+          "words": []
         },
         {
           "para": 2,
-          "en": "Good time management plays a vital role in making every day meaningful and productive.",
-          "zh": "良好的时间管理对让每一天都过得有意义、有成效起着至关重要的作用。",
+          "en": "Good time management is important.",
+          "zh": "良好的时间管理很重要。",
           "words": [
             {
               "w": "time management",
-              "pos": "n.",
-              "zh": "时间管理"
-            },
-            {
-              "w": "play a vital role in",
               "pos": "phr.",
-              "zh": "在……中起至关重要的作用"
-            },
-            {
-              "w": "meaningful",
-              "pos": "adj.",
-              "zh": "有意义的"
-            },
-            {
-              "w": "productive",
-              "pos": "adj.",
-              "zh": "富有成效的"
+              "zh": "时间管理"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Without a clear plan, we can easily waste time and feel stressed.",
-          "zh": "没有清晰的计划，我们很容易浪费时间，并感到压力重重。",
+          "en": "It helps us finish tasks on time and stay away from stress.",
+          "zh": "它能帮助我们按时完成任务，远离压力。",
           "words": [
             {
-              "w": "without",
-              "pos": "prep.",
-              "zh": "没有"
-            },
-            {
-              "w": "clear",
-              "pos": "adj.",
-              "zh": "清晰的；明确的"
-            },
-            {
-              "w": "waste",
-              "pos": "v.",
-              "zh": "浪费"
-            },
-            {
-              "w": "stressed",
-              "pos": "adj.",
-              "zh": "有压力的；焦虑的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "To make each day a good one, I balance different parts of my life.",
-          "zh": "为了让每一天都成为美好的一天，我会平衡好生活的各个方面。",
-          "words": [
-            {
-              "w": "balance",
-              "pos": "v.",
-              "zh": "平衡"
-            },
-            {
-              "w": "part",
-              "pos": "n.",
-              "zh": "部分；方面"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "For my brain, I spend two focused hours reviewing notes and reading after school, because learning keeps my mind sharp.",
-          "zh": "为了我的大脑，我每天放学后专心花两个小时复习笔记、读书，因为学习能让我的头脑保持敏锐。",
-          "words": [
-            {
-              "w": "brain",
-              "pos": "n.",
-              "zh": "大脑"
-            },
-            {
-              "w": "spend (time) doing sth",
+              "w": "help sb. (to) do sth.",
               "pos": "phr.",
-              "zh": "花（时间）做某事"
-            },
-            {
-              "w": "focused",
-              "pos": "adj.",
-              "zh": "专注的"
-            },
-            {
-              "w": "review",
-              "pos": "v.",
-              "zh": "复习"
-            },
-            {
-              "w": "keep sth + adj.",
-              "pos": "phr.",
-              "zh": "使某物保持……"
-            },
-            {
-              "w": "sharp",
-              "pos": "adj.",
-              "zh": "敏锐的；灵敏的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "For my body, I jog for 30 minutes every evening so that I can stay healthy and energetic.",
-          "zh": "为了我的身体，我每天晚上慢跑 30 分钟，这样我就能保持健康、精力充沛。",
-          "words": [
-            {
-              "w": "jog",
-              "pos": "v.",
-              "zh": "慢跑"
-            },
-            {
-              "w": "so that",
-              "pos": "conj.",
-              "zh": "以便；为了"
-            },
-            {
-              "w": "stay healthy",
-              "pos": "phr.",
-              "zh": "保持健康"
-            },
-            {
-              "w": "energetic",
-              "pos": "adj.",
-              "zh": "精力充沛的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I also save time for my family by chatting with my parents at dinner.",
-          "zh": "我还会为家人留出时间，在吃晚饭时和父母聊聊天。",
-          "words": [
-            {
-              "w": "save time for",
-              "pos": "phr.",
-              "zh": "为……留出时间"
-            },
-            {
-              "w": "chat with",
-              "pos": "phr.",
-              "zh": "和……聊天"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Here are two simple tips for better time management: first, make a short to-do list each morning and finish the hardest task first; second, put away your phone while studying.",
-          "zh": "这里有两条改善时间管理的简单建议：第一，每天早上列一张简短的待办清单，并先完成最难的任务；第二，学习时把手机收起来。",
-          "words": [
-            {
-              "w": "tip",
-              "pos": "n.",
-              "zh": "建议；窍门"
-            },
-            {
-              "w": "to-do list",
-              "pos": "n.",
-              "zh": "待办事项清单"
+              "zh": "帮助某人做某事"
             },
             {
               "w": "task",
@@ -6352,16 +6829,43 @@ window.JINAN_PAPERS.push({
               "zh": "任务"
             },
             {
-              "w": "put away",
+              "w": "on time",
               "pos": "phr.",
-              "zh": "把……收起来；放好"
+              "zh": "按时；准时"
+            },
+            {
+              "w": "stay away from",
+              "pos": "phr.",
+              "zh": "远离"
+            },
+            {
+              "w": "stress",
+              "pos": "n.",
+              "zh": "压力"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Plan wisely, and every day will shine!",
-          "zh": "明智地规划，每一天都会闪闪发光！",
+          "para": 2,
+          "en": "Without a plan, we may easily waste time.",
+          "zh": "如果没有计划，我们很容易浪费时间。",
+          "words": [
+            {
+              "w": "without",
+              "pos": "prep.",
+              "zh": "没有；不带"
+            },
+            {
+              "w": "waste",
+              "pos": "v.",
+              "zh": "浪费"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I plan my day carefully.",
+          "zh": "我会仔细规划自己的每一天。",
           "words": [
             {
               "w": "plan",
@@ -6369,65 +6873,162 @@ window.JINAN_PAPERS.push({
               "zh": "计划；规划"
             },
             {
-              "w": "wisely",
+              "w": "carefully",
               "pos": "adv.",
-              "zh": "明智地"
-            },
-            {
-              "w": "shine",
-              "pos": "v.",
-              "zh": "闪耀；发光"
+              "zh": "仔细地；认真地"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned.",
+          "zh": "为了我的大脑，我放学后花一个小时复习功课，因为这能帮我记住学过的知识。",
+          "words": [
+            {
+              "w": "brain",
+              "pos": "n.",
+              "zh": "大脑"
+            },
+            {
+              "w": "review",
+              "pos": "v.",
+              "zh": "复习"
+            },
+            {
+              "w": "lesson",
+              "pos": "n.",
+              "zh": "功课；课程"
+            },
+            {
+              "w": "remember",
+              "pos": "v.",
+              "zh": "记住"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "For my body, I play basketball for half an hour before dinner to keep fit.",
+          "zh": "为了我的身体，我晚饭前打半个小时篮球来保持健康。",
+          "words": [
+            {
+              "w": "half an hour",
+              "pos": "phr.",
+              "zh": "半小时"
+            },
+            {
+              "w": "keep fit",
+              "pos": "phr.",
+              "zh": "保持健康；保持身材"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Here are two tips for you.",
+          "zh": "给大家两条建议。",
+          "words": [
+            {
+              "w": "tip",
+              "pos": "n.",
+              "zh": "建议；窍门"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "First, make a to-do list every morning.",
+          "zh": "第一，每天早上列一张待办清单。",
+          "words": [
+            {
+              "w": "to-do list",
+              "pos": "n.",
+              "zh": "待办事项清单"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Second, put away your phone while studying so that you can focus on your work.",
+          "zh": "第二，学习时把手机收起来，这样你就能专心做功课。",
+          "words": [
+            {
+              "w": "put away",
+              "pos": "phr.",
+              "zh": "把……收起来；放好"
+            },
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "在……期间；当……时"
+            },
+            {
+              "w": "so that",
+              "pos": "conj.",
+              "zh": "以便；为了"
+            },
+            {
+              "w": "focus on",
+              "pos": "phr.",
+              "zh": "专注于；集中精力于"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's make every day a good day!",
+          "zh": "让我们把每一天都过成美好的一天吧！",
+          "words": []
         }
       ],
       "questions": [
         {
           "id": "81",
           "stem": "学校英语社团正在开展以“Make It a Good Day”为主题的征文活动，请你根据上面图示并结合自身实际，写一篇英语短文，分享你的观点与做法。内容包含：\n1. 阐述合理规划时间的重要性；\n2. 分享你的日常规划（至少涵盖图示中两个方面）并说明原因；\n3. 提出一至两条时间管理的建议。\n注意：\n1. 词数 100 词左右；\n2. 可适当加入细节，使内容充实、行文连贯；\n3. 文中不得出现真实的人名、校名等相关信息。\n参考词汇：时间管理 time management",
-          "answer": "Make It a Good Day\n\n    Good time management plays a vital role in making every day meaningful and productive. Without a clear plan, we can easily waste time and feel stressed.\n\n    To make each day a good one, I balance different parts of my life. For my brain, I spend two focused hours reviewing notes and reading after school, because learning keeps my mind sharp. For my body, I jog for 30 minutes every evening so that I can stay healthy and energetic. I also save time for my family by chatting with my parents at dinner.\n\n    Here are two simple tips for better time management: first, make a short to-do list each morning and finish the hardest task first; second, put away your phone while studying. Plan wisely, and every day will shine!",
+          "answer": "Make It a Good Day\n    Good time management is important. It helps us finish tasks on time and stay away from stress. Without a plan, we may easily waste time.\n    I plan my day carefully. For my brain, I review my lessons for an hour after school, because this helps me remember what I have learned. For my body, I play basketball for half an hour before dinner to keep fit.\n    Here are two tips for you. First, make a to-do list every morning. Second, put away your phone while studying so that you can focus on your work. Let's make every day a good day!",
           "score": 25,
           "knowledgePoint": "书面表达 · 观点 + 做法类征文（时间管理 Make It a Good Day）",
-          "analysis": "**① 审题**：文体是征文（议论 + 记叙），主题“Make It a Good Day”；人称以第一人称为主，时态以一般现在时为主。必须写到三个要点：（1）合理规划时间的重要性；（2）自己的日常规划，至少涵盖图示中两个方面（For my brain / body / family / hobbies / fun），并说明原因；（3）一至两条时间管理的建议。\n**② 结构**：三段式。第一段讲重要性（plays a vital role in ...，再从反面说没有计划的后果）；第二段讲做法，每个方面写“做什么 + 为什么”（because / so that）；第三段给建议并用一句口号收尾。\n**③ 范文亮点**：范文第二段用 For my brain / For my body / for my family 对应图示中的三个方面，每个做法后面都用 because、so that 或 by doing 交代原因或方式；第三段用 first ... second ... 给出两条具体可行的建议，最后用“Plan wisely, and every day will shine!”（祈使句 + and + 将来时）点题。\n官方参考答案：见本节范文（约 130 词）。",
+          "analysis": "**① 审题**：校英语社团“Make It a Good Day”征文；以第一人称为主，通篇一般现在时，提建议用祈使句。三个要点：（1）阐述合理规划时间的重要性；（2）分享自己的日常规划，至少涵盖图示中两个方面（For my brain / For my body / For my family / For my hobby / For fun），并说明原因；（3）提出一至两条时间管理的建议。\n**② 结构**：三段式。第 1 段从正反两面讲重要性（It helps us finish tasks on time and stay away from stress. / Without a plan, we may easily waste time.）；第 2 段先总起（I plan my day carefully.），再用图示原话 For my brain、For my body 写两个方面，分别用 because … 和 to keep fit 说明原因；第 3 段用 First / Second 给两条建议，最后 Let's make every day a good day! 回扣标题。\n**③ 语言**：help sb. do sth.、stay away from、Without + 名词、what I have learned（宾语从句）、不定式表目的、while studying（省略结构）、so that 目的状语从句。\n**④ 词数与规范**：100 词左右（按 90–110 词把握），本题满分范文全文 106 词（含标题）；不得出现真实人名、校名。",
           "handout": {
-            "core": "三个要点缺一不可：重要性 + 至少两个方面的日常规划（含原因）+ 一至两条建议。",
-            "trap": "只罗列活动、不说原因会丢分；图示中的方面至少写两个；不要出现真实的人名、校名。",
+            "core": "三个要点缺一不可：重要性（正反两面）+ 至少两个方面的日常规划（每个都带原因）+ 一至两条建议。",
+            "trap": "只罗列活动、不说原因会丢分；“阐述重要性”不能只写一句 It is important.；五个方面不必全写，挑两个写透。",
             "vocab": [
               "time management 时间管理",
-              "play a vital role in 在……中起至关重要的作用",
-              "balance v. 平衡",
-              "so that 以便",
-              "to-do list 待办清单"
+              "stay away from 远离",
+              "keep fit 保持健康",
+              "to-do list 待办清单",
+              "so that 以便"
             ]
           }
         }
       ],
       "handout": {
-        "title": "二模作文《Make It a Good Day》满分攻略",
+        "title": "二模作文《Make It a Good Day》· 满分写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 阐述合理规划时间的重要性；② 分享自己的日常规划，至少涵盖图示中两个方面（For my brain / For my body / For my family / For my hobbies / For fun），并说明原因；③ 提出一至两条时间管理的建议。",
-          "三段式结构：第一段写重要性（正面 plays a vital role in ...，反面 Without a clear plan, ...）→ 第二段写做法与原因（For my brain, I ... because ...；For my body, I ... so that ...）→ 第三段写建议并点题（Here are two tips: first, ...; second, ...）。",
-          "每写一项规划都要带原因或目的：because / so that / to do / by doing，避免只罗列活动。",
-          "亮点句型：play a vital role in doing / Without ..., we can easily ... / spend time doing / keep my mind sharp / so that I can stay healthy and energetic / put away your phone / 祈使句 + and + 将来时（Plan wisely, and every day will shine!）。",
-          "图示词块：review notes 复习笔记、jog 慢跑、chat with my parents 和父母聊天、play the piano / draw pictures（爱好）、watch a film / go cycling（娱乐）。"
+          "审题三要点，缺一不可：① 阐述合理规划时间的重要性（要说出为什么，正反两面各一句）；② 分享日常规划，至少涵盖图示中两个方面（For my brain / For my body / For my family / For my hobby / For fun），每个方面都要说明原因；③ 提出一至两条时间管理的建议。",
+          "三段式结构：第 1 段讲重要性（Good time management is important. It helps us … Without a plan, …）→ 第 2 段讲做法（I plan my day carefully. For my brain, I … because … For my body, I … to keep fit.）→ 第 3 段给建议并点题（Here are two tips for you. First, … Second, … so that … Let's make every day a good day!）。",
+          "人称与时态：讲道理用 we，讲自己的做法用 I，提建议用祈使句；通篇一般现在时，“学过的知识”用 what I have learned。",
+          "每个方面都写“做什么 + 为什么”：做法具体到时间和时长（for an hour after school / for half an hour before dinner），原因用 because … 或 to do … 交替表达。",
+          "高分句型：help sb. do A and do B；Without a plan, …；because this helps me remember what I have learned；put away your phone while studying so that you can focus on your work；Let's make every day a good day!"
         ],
         "vocabulary": [
           "time management 时间管理",
-          "play a vital role in 在……中起至关重要的作用",
-          "meaningful 有意义的",
-          "productive 富有成效的",
+          "help sb. do sth. 帮助某人做某事",
+          "on time 按时",
+          "stay away from 远离",
+          "stress 压力",
           "waste time 浪费时间",
-          "stressed 有压力的",
-          "balance 平衡",
-          "focused 专注的",
-          "sharp 敏锐的",
-          "energetic 精力充沛的",
-          "so that 以便",
+          "plan v. 计划；规划",
+          "review 复习",
+          "half an hour 半小时",
+          "keep fit 保持健康",
+          "tip 建议；窍门",
           "to-do list 待办清单",
           "put away 收起来",
-          "wisely 明智地"
+          "so that 以便",
+          "focus on 专注于"
         ],
-        "tips": "范文约 130 词，可学习它的结构和句型；考场上控制在 100 词左右即可，每个方面写清“做什么 + 为什么”，结尾用一句口号点题。文中不要出现真实的人名、校名。"
+        "tips": "图示五个方面不用全写，挑两个写透：直接用 For my brain / For my body 开头，阅卷老师一眼就能对上图。正文以 90–110 词为宜（本范文含标题 106 词）；文中不出现真实人名、校名。"
       }
     }
   ]

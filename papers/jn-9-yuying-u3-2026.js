@@ -71,6 +71,13 @@ window.JINAN_PAPERS.push({
               "dislike v. 不喜欢",
               "be ashamed of 为……羞愧"
             ]
+          },
+          "stemZh": "画线部分 got fed up with 的意思可能是什么？",
+          "optionsZh": {
+            "A": "擅长。",
+            "B": "对……感到厌烦。",
+            "C": "对……感兴趣。",
+            "D": "对……感到羞愧。"
           }
         },
         {
@@ -106,6 +113,13 @@ window.JINAN_PAPERS.push({
               "material n. 材料；素材",
               "online adv. 在网上"
             ]
+          },
+          "stemZh": "作者是什么时候开始喜欢学英语的？",
+          "optionsZh": {
+            "A": "当她遇到一位好老师的时候。",
+            "B": "当她加入一个英语俱乐部的时候。",
+            "C": "当她发现有趣的英语学习材料的时候。",
+            "D": "当她去英语国家旅行的时候。"
           }
         },
         {
@@ -141,6 +155,13 @@ window.JINAN_PAPERS.push({
               "knowledge n. 知识",
               "communication n. 交流"
             ]
+          },
+          "stemZh": "作者会同意下列哪一项？",
+          "optionsZh": {
+            "A": "语言帮助人们看世界。",
+            "B": "英语是每个人必备的技能。",
+            "C": "在线学习胜过传统学习。",
+            "D": "看电视剧是学英语的最佳方式。"
           }
         },
         {
@@ -177,6 +198,13 @@ window.JINAN_PAPERS.push({
               "fluency n. 流利",
               "with confidence 满怀信心地"
             ]
+          },
+          "stemZh": "作者如何看待她的英语学习历程？",
+          "optionsZh": {
+            "A": "它容易但枯燥。",
+            "B": "它困难但可以做到。",
+            "C": "它简单但有趣。",
+            "D": "它有挑战性但很有价值。"
           }
         },
         {
@@ -212,6 +240,13 @@ window.JINAN_PAPERS.push({
               "stick to 坚持",
               "stuck adj. 停滞不前的；卡住的"
             ]
+          },
+          "stemZh": "作者的学习经历说明了什么？",
+          "optionsZh": {
+            "A": "兴趣是最好的老师。",
+            "B": "你希望别人怎样待你，你就怎样待别人。",
+            "C": "一知半解是件危险的事。",
+            "D": "凡事都是先难后易。"
           }
         }
       ],
@@ -653,6 +688,13 @@ window.JINAN_PAPERS.push({
               "craft n. 手工艺品",
               "make money 赚钱"
             ]
+          },
+          "stemZh": "Sarah 卖什么来挣钱？",
+          "optionsZh": {
+            "A": "小树。",
+            "B": "橙汁。",
+            "C": "塑料瓶。",
+            "D": "手工艺品。"
           }
         },
         {
@@ -691,6 +733,13 @@ window.JINAN_PAPERS.push({
               "confident adj. 自信的",
               "satisfied adj. 满意的"
             ]
+          },
+          "stemZh": "看思维导图。下列哪一组词可以填入“▲”处？",
+          "optionsZh": {
+            "A": "害怕的；喂鸟",
+            "B": "难过的；分享她的故事",
+            "C": "厌倦的；爱护大自然",
+            "D": "紧张的；回收旧盒子"
           }
         },
         {
@@ -726,6 +775,13 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响；带来改变",
               "when it comes to 当谈到……"
             ]
+          },
+          "stemZh": "从最后一段 Sarah 说的话中，你可以了解到什么？",
+          "optionsZh": {
+            "A": "说得好不如做得好。",
+            "B": "伟大的抱负造就伟大的人。",
+            "C": "万事开头难。",
+            "D": "小小的行动也能带来改变。"
           }
         },
         {
@@ -762,6 +818,13 @@ window.JINAN_PAPERS.push({
               "honest adj. 诚实的",
               "strict adj. 严格的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述 Sarah？",
+          "optionsZh": {
+            "A": "善良又诚实。",
+            "B": "严格又友好。",
+            "C": "有创造力又乐于助人。",
+            "D": "安静又勤奋。"
           }
         },
         {
@@ -797,6 +860,13 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓励",
               "environment n. 环境"
             ]
+          },
+          "stemZh": "作者为什么讲述 Sarah 的故事？",
+          "optionsZh": {
+            "A": "为了说明植树对鸟类很重要。",
+            "B": "为了解释如何出售手工艺品来挣钱。",
+            "C": "为了鼓励人们采取行动保护环境。",
+            "D": "为了教读者如何用回收材料制作手工艺品。"
           }
         }
       ],
@@ -1377,6 +1447,13 @@ window.JINAN_PAPERS.push({
               "actively adv. 积极地",
               "traditional adj. 传统的"
             ]
+          },
+          "stemZh": "为什么费曼学习法比传统学习方法更好？",
+          "optionsZh": {
+            "A": "它节省学生的学习时间。",
+            "B": "它让学生可以分组学习。",
+            "C": "它鼓励学生主动学习。",
+            "D": "它帮助学生记住更多信息。"
           }
         },
         {
@@ -1413,6 +1490,13 @@ window.JINAN_PAPERS.push({
               "grasp v. 领会",
               "basic adj. 基本的"
             ]
+          },
+          "stemZh": "画线词 indigestible 是什么意思？",
+          "optionsZh": {
+            "A": "大的。",
+            "B": "小的。",
+            "C": "简单的。",
+            "D": "困难的。"
           }
         },
         {
@@ -1448,6 +1532,13 @@ window.JINAN_PAPERS.push({
               "get advice from 向……征求意见",
               "be similar to 与……相似"
             ]
+          },
+          "stemZh": "根据第三步，你可以向谁征求建议？",
+          "optionsZh": {
+            "A": "你的父母。",
+            "B": "你的老师。",
+            "C": "一个 12 岁的女孩。",
+            "D": "一位学习方面的专家。"
           }
         },
         {
@@ -1484,7 +1575,8 @@ window.JINAN_PAPERS.push({
               "improve v. 改进",
               "review v. 回顾"
             ]
-          }
+          },
+          "stemZh": "下列哪一项是费曼学习法的正确步骤顺序？\n① 选择一个要学习的主题　② 改进薄弱的地方。\n③ 用最简单的话把它讲出来。　④ 重复这些步骤，直到你真正学会。\n⑤ 找出你讲解中“不完美的部分”。"
         },
         {
           "id": "35",
@@ -1519,6 +1611,13 @@ window.JINAN_PAPERS.push({
               "technology n. 科技",
               "culture n. 文化"
             ]
+          },
+          "stemZh": "我们最有可能在杂志的哪个栏目中读到这篇短文？",
+          "optionsZh": {
+            "A": "科技。",
+            "B": "教育。",
+            "C": "文化。",
+            "D": "生活。"
           }
         }
       ],
@@ -2026,6 +2125,13 @@ window.JINAN_PAPERS.push({
               "focus n. 焦点",
               "partner n. （谈话的）对方"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是“回旋镖式提问”的例子？",
+          "optionsZh": {
+            "A": "你的朋友问“你喜欢这部电影吗？”，然后认真听你的回答。",
+            "B": "你的同学问“你假期做了什么？”，然后说“我去澳大利亚旅行了——太棒了！”",
+            "C": "你的老师问“你是怎么完成作业的？”，然后帮你解决你回答中提到的问题。",
+            "D": "你的父母问“你喜欢你的新学校吗？”，然后说“我希望你在那里能交到更多朋友。”"
           }
         },
         {
@@ -2062,6 +2168,13 @@ window.JINAN_PAPERS.push({
               "shake off 摆脱",
               "viewpoint n. 观点；角度"
             ]
+          },
+          "stemZh": "第 3 段中 tricky to outrun 的意思可能是“______”。",
+          "optionsZh": {
+            "A": "难以摆脱",
+            "B": "难得一见",
+            "C": "乐于接受",
+            "D": "容易处理"
           }
         },
         {
@@ -2098,6 +2211,13 @@ window.JINAN_PAPERS.push({
               "indirect adj. 间接的",
               "unwelcome adj. 不受欢迎的"
             ]
+          },
+          "stemZh": "作者可能会同意______。",
+          "optionsZh": {
+            "A": "回旋镖式提问兼顾了关心他人和敞开心扉",
+            "B": "以自我为中心即使以间接的方式表现出来，也不受欢迎",
+            "C": "褒中带贬的夸奖是表达钦佩的一种直接而真诚的方式",
+            "D": "通过大量分享自己的事来塑造别人的看法是明智的"
           }
         },
         {
@@ -2133,6 +2253,13 @@ window.JINAN_PAPERS.push({
               "benefit n. 好处",
               "compared with 与……相比"
             ]
+          },
+          "stemZh": "作者为什么说回旋镖式提问比其他间接的自我中心方式更糟？",
+          "optionsZh": {
+            "A": "它使人们在社交媒体上更多地谈论自己。",
+            "B": "它让人们无法获得提问带来的好处。",
+            "C": "它使人们假装抱怨，实则在炫耀。",
+            "D": "它使人们给别人褒中带贬的夸奖。"
           }
         },
         {
@@ -2169,6 +2296,13 @@ window.JINAN_PAPERS.push({
               "pathway n. 途径",
               "interpersonal adj. 人际的"
             ]
+          },
+          "stemZh": "作者写这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了指导人们进行有趣的谈话。",
+            "B": "为了证明以自我为中心在谈话中的影响。",
+            "C": "为了鼓励人们在谈话中更好地倾听和回应。",
+            "D": "为了探究人们在谈话中炫耀的原因。"
           }
         }
       ],
@@ -2822,31 +2956,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Before trusting a source, check who created it and whether the information is supported."
+          "text": "Before trusting a source, check who created it and whether the information is supported.",
+          "zh": "在相信某个信息来源之前，要核实是谁创建了它，以及其中的信息是否有依据。"
         },
         {
           "key": "B",
-          "text": "Therefore, it helps to set a specific goal before going online."
+          "text": "Therefore, it helps to set a specific goal before going online.",
+          "zh": "因此，在上网之前设定一个具体的目标会很有帮助。"
         },
         {
           "key": "C",
-          "text": "However, having more information does not automatically mean learning more effectively."
+          "text": "However, having more information does not automatically mean learning more effectively.",
+          "zh": "然而，拥有更多的信息并不意味着自然就能学得更有效。"
         },
         {
           "key": "D",
-          "text": "You need to do something with the information."
+          "text": "You need to do something with the information.",
+          "zh": "你需要用这些信息去做点什么。"
         },
         {
           "key": "E",
-          "text": "It is necessary to watch as many learning videos as you can."
+          "text": "It is necessary to watch as many learning videos as you can.",
+          "zh": "有必要尽可能多地观看学习视频。"
         },
         {
           "key": "F",
-          "text": "Not every tool works for everyone."
+          "text": "Not every tool works for everyone.",
+          "zh": "并不是每种工具都适合每一个人。"
         },
         {
           "key": "G",
-          "text": "We should spend as much time as possible studying online every day."
+          "text": "We should spend as much time as possible studying online every day.",
+          "zh": "我们应该每天花尽可能多的时间在网上学习。"
         }
       ],
       "questions": [
@@ -3430,6 +3571,12 @@ window.JINAN_PAPERS.push({
               "vocabulary n. 词汇",
               "word list 单词表"
             ]
+          },
+          "optionsZh": {
+            "A": "你要参加什么考试？",
+            "B": "你是怎么复习词汇的？",
+            "C": "考试什么时候开始？",
+            "D": "谁帮你学英语？"
           }
         },
         {
@@ -3465,6 +3612,12 @@ window.JINAN_PAPERS.push({
               "Why not do sth.? 为什么不……？",
               "carry out 实施；执行"
             ]
+          },
+          "optionsZh": {
+            "A": "为什么不制订一个每周复习计划呢？",
+            "B": "你什么时候完成作业？",
+            "C": "我在哪里能拿到单词表？",
+            "D": "词汇对你来说难吗？"
           }
         },
         {
@@ -3500,6 +3653,12 @@ window.JINAN_PAPERS.push({
               "daily adv. 每天",
               "at one time 一次"
             ]
+          },
+          "optionsZh": {
+            "A": "我应该在单词上花多长时间？",
+            "B": "我每天应该复习多少个单词？",
+            "C": "哪些单词最难？",
+            "D": "为什么要把单词分组？"
           }
         },
         {
@@ -3535,6 +3694,12 @@ window.JINAN_PAPERS.push({
               "make sentences 造句",
               "try doing sth. 试着做某事"
             ]
+          },
+          "optionsZh": {
+            "A": "我还应该做些什么？",
+            "B": "你能帮我造句吗？",
+            "C": "你喜欢造句吗？",
+            "D": "新单词重要吗？"
           }
         },
         {
@@ -3570,6 +3735,12 @@ window.JINAN_PAPERS.push({
               "suggestion n. 建议",
               "method n. 方法"
             ]
+          },
+          "optionsZh": {
+            "A": "我认为它不管用。",
+            "B": "我今天就试试这个方法。",
+            "C": "我没有时间做这件事。",
+            "D": "我每天都造句。"
           }
         }
       ],
@@ -3895,6 +4066,13 @@ window.JINAN_PAPERS.push({
               "corner n. 角落",
               "set up 设立"
             ]
+          },
+          "stemZh": "第 51 空：学校在图书馆旁边设立了一个二手书______。",
+          "optionsZh": {
+            "A": "课；一节课",
+            "B": "角落；角",
+            "C": "窗户",
+            "D": "篮子"
           }
         },
         {
@@ -3930,6 +4108,13 @@ window.JINAN_PAPERS.push({
               "at first 起初",
               "notice v. 注意到"
             ]
+          },
+          "stemZh": "第 52 空：起初我______它。",
+          "optionsZh": {
+            "A": "注意到（notice 的过去式）",
+            "B": "保护（protect 的过去式）",
+            "C": "怀疑（doubt 的过去式）",
+            "D": "错过；想念（miss 的过去式）"
           }
         },
         {
@@ -3965,6 +4150,13 @@ window.JINAN_PAPERS.push({
               "old adj. 旧的",
               "to me 在我看来"
             ]
+          },
+          "stemZh": "第 53 空：在我看来，旧书只不过是写着名字、留着记号的______书页。",
+          "optionsZh": {
+            "A": "厚的",
+            "B": "干净的",
+            "C": "明亮的；鲜艳的",
+            "D": "旧的；老的"
           }
         },
         {
@@ -4000,6 +4192,13 @@ window.JINAN_PAPERS.push({
               "suddenly adv. 突然",
               "luckily adv. 幸运地"
             ]
+          },
+          "stemZh": "第 54 空：当我______翻开它时，我在第一页上发现了简短的（55）。",
+          "optionsZh": {
+            "A": "安静地；静静地",
+            "B": "突然",
+            "C": "生气地",
+            "D": "幸运地"
           }
         },
         {
@@ -4035,6 +4234,13 @@ window.JINAN_PAPERS.push({
               "be afraid of doing sth. 害怕做某事",
               "start with 从……开始"
             ]
+          },
+          "stemZh": "第 55 空：当我（54）翻开它时，我在第一页上发现了简短的______：“我害怕说英语的时候用过这本书。……”",
+          "optionsZh": {
+            "A": "故事",
+            "B": "规则",
+            "C": "留言；信息",
+            "D": "答案；回答"
           }
         },
         {
@@ -4070,6 +4276,13 @@ window.JINAN_PAPERS.push({
               "open v. 打开",
               "close v. 关上"
             ]
+          },
+          "stemZh": "第 56 空：这些话仿佛______了一扇小门。",
+          "optionsZh": {
+            "A": "关闭；关上",
+            "B": "打开",
+            "C": "画；拉",
+            "D": "打破"
           }
         },
         {
@@ -4105,6 +4318,13 @@ window.JINAN_PAPERS.push({
               "someone pron. 某人",
               "would v. 将会（过去将来）"
             ]
+          },
+          "stemZh": "第 57 空：我以为______会读到它。",
+          "optionsZh": {
+            "A": "没有人",
+            "B": "某人；有人",
+            "C": "任何人",
+            "D": "每个人；大家"
           }
         },
         {
@@ -4140,6 +4360,13 @@ window.JINAN_PAPERS.push({
               "come back to 回到",
               "two weeks later 两周后"
             ]
+          },
+          "stemZh": "第 58 空：______两周后，这本书又回到了书角。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是",
+            "C": "或者；否则",
+            "D": "因为"
           }
         },
         {
@@ -4175,6 +4402,13 @@ window.JINAN_PAPERS.push({
               "voice n. 嗓音",
               "shake v. 颤抖（shook）"
             ]
+          },
+          "stemZh": "第 59 空：谢谢你。你的话给了我______。",
+          "optionsZh": {
+            "A": "勇气",
+            "B": "家庭作业",
+            "C": "麻烦；困难",
+            "D": "钱"
           }
         },
         {
@@ -4210,6 +4444,13 @@ window.JINAN_PAPERS.push({
               "mistake n. 错误",
               "hole n. 洞；坑"
             ]
+          },
+          "stemZh": "第 60 空：那天下午，我在一本数学书里______了另一张便条：“错误不是坑洞，而是台阶。”",
+          "optionsZh": {
+            "A": "写（write 的过去式）",
+            "B": "收到（receive 的过去式）",
+            "C": "抄写；复制（copy 的过去式）",
+            "D": "丢失（lose 的过去式）"
           }
         },
         {
@@ -4245,6 +4486,13 @@ window.JINAN_PAPERS.push({
               "under prep. 在……下面",
               "during prep. 在……期间"
             ]
+          },
+          "stemZh": "第 61 空：我把书放在一块写着“拿走一本，留下一本”的绿色牌子______。",
+          "optionsZh": {
+            "A": "穿过；横过",
+            "B": "在……下面",
+            "C": "在……期间",
+            "D": "没有；不带"
           }
         },
         {
@@ -4280,6 +4528,13 @@ window.JINAN_PAPERS.push({
               "return v. 返回",
               "shy adj. 害羞的"
             ]
+          },
+          "stemZh": "第 62 空：更多的书回来时，第一页上都带着______。",
+          "optionsZh": {
+            "A": "回复；答复",
+            "B": "封面；盖子",
+            "C": "票",
+            "D": "照片"
           }
         },
         {
@@ -4315,6 +4570,13 @@ window.JINAN_PAPERS.push({
               "make sth. + adj. 使某物……",
               "than before 比以前"
             ]
+          },
+          "stemZh": "第 63 空：每一个都让这本书比以前______。",
+          "optionsZh": {
+            "A": "更重的（heavy 的比较级）",
+            "B": "更温暖的（warm 的比较级）",
+            "C": "更新的（new 的比较级）",
+            "D": "更便宜的（cheap 的比较级）"
           }
         },
         {
@@ -4350,6 +4612,13 @@ window.JINAN_PAPERS.push({
               "not only 不仅",
               "behind prep. 在……背后"
             ]
+          },
+          "stemZh": "第 64 空：我们不仅仅是在节约纸张。我们是在______书页背后那些艰难的日子。",
+          "optionsZh": {
+            "A": "隐藏（hide 的 -ing 形式）",
+            "B": "分享；分担（share 的 -ing 形式）",
+            "C": "数；计算（count 的 -ing 形式）",
+            "D": "改变（change 的 -ing 形式）"
           }
         },
         {
@@ -4385,6 +4654,13 @@ window.JINAN_PAPERS.push({
               "no longer 不再",
               "pass v. 经过；传递"
             ]
+          },
+          "stemZh": "第 65 空：现在，当我经过书角时，我看到的不再是______书。",
+          "optionsZh": {
+            "A": "普通的",
+            "B": "受欢迎的；流行的",
+            "C": "困难的；难懂的",
+            "D": "空的"
           }
         }
       ],
@@ -5757,49 +6033,49 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "假如你是 Peter，你中国的笔友李华在学习英语时遇到一些困难，他总是记不住单词，请你给他写一封邮件，提出至少三条切实可行的方法来帮助他解决这个问题。\n要求：1. 词数 100 词左右，开头结尾已给出，不计入总词数；2. 适当增加细节，使行文连贯；3. 不得出现真实的人名和校名。\n\nDear Li Hua,\n    I'm sorry to hear that you have trouble remembering English words. ... Yours, Peter",
-          "answer": "Dear Li Hua,\n\nI'm sorry to hear that you have trouble remembering English words. Don't worry—many learners face the same problem, and I'd like to share three practical ways that work well for me.\n\nFirst, try to remember words in sentences or short stories instead of memorizing a boring list. Understanding how a word is used in context makes it stick in your mind much longer. Second, making flashcards is also a great helper. You can write the English word on one side and its meaning on the other, then review them during short breaks every day. Finally, connect new words with your hobbies, such as listening to English songs or watching short videos. Learning through fun makes memorizing effortless!\n\nKeep practicing, and I believe your vocabulary will grow rapidly. Good luck!\n\nYours,\nPeter",
+          "answer": "Dear Li Hua,\n    I'm sorry to hear that you have trouble remembering English words. Don't worry. I had the same problem when I started learning Chinese. Here are some tips that worked for me.\n    First, learn words in sentences instead of just memorizing a word list. When you read a story, write down the new words with their sentences. Second, make word cards and review them while waiting for the bus. Don't forget to review them again a few days later. Third, use new words when you speak or write. The more you use a word, the better you'll remember it.\n    If you follow these tips, I'm sure words will no longer be a problem for you.\nYours,\nPeter",
           "score": 25,
-          "knowledgePoint": "书面表达 · 建议信（记单词的方法）",
-          "analysis": "**① 审题**：文体是写给笔友的邮件（建议信），以 Peter 的身份用第一人称写，正文以一般现在时为主，提建议可用祈使句和 can / should 等情态动词。核心任务：针对李华“记不住英语单词”，提出至少三条切实可行的方法，并适当增加细节。开头和结尾已给出，不计入词数。\n**② 结构**：第一段：表示同情、安慰，引出建议（I'm sorry to hear that ... Don't worry ...）；第二段：用 First / Second / Finally 分点写三条方法，每条后面跟一句具体做法或理由；第三段：鼓励与祝愿（Keep practicing ... I believe ... Good luck!）。\n**③ 范文亮点**：三条方法分别是“在句子和故事中记单词”“制作单词卡片、利用碎片时间复习”“把单词与爱好结合”，每条都有细节支撑；句型上用了 have trouble doing sth.、instead of doing、动名词作主语（Understanding ... / Making flashcards ... / Learning through fun ...）、make it stick in your mind、connect ... with ... 等。\n**④ 注意**：方法要具体可行，不要只写 work hard 之类的空话；少于三条方法会扣要点分；文中不得出现真实的人名、校名；词数控制在 100 词左右。",
+          "knowledgePoint": "书面表达 · 建议信（帮笔友记住英语单词）",
+          "analysis": "**① 审题**：以 Peter 的身份给笔友李华写邮件；针对“记不住单词”提出至少三条切实可行的方法；开头和结尾已给出，不计入词数；100 词左右。\n**② 要点**：安慰 + 细节（我学汉语时也有同样的问题）→ 方法一：在句子中记单词，读故事时连句子一起抄下生词 → 方法二：做单词卡，等车时复习，几天后再复习 → 方法三：在说和写中用新词，用得越多记得越牢 → 鼓励。\n**③ 结构**：安慰引出建议 → First / Second / Third 三条方法，每条“建议 + 做法或理由” → 结尾鼓励。\n**④ 语言**：祈使句提建议；instead of doing、while doing、forget to do、The more …, the better …、If you …, I'm sure … will no longer …。范文正文 103 词。",
           "handout": {
-            "core": "建议信结构：同情安慰 → First / Second / Finally 三条方法（每条加做法或理由）→ 鼓励祝愿。",
-            "trap": "题目要求“至少三条”方法，少写一条就丢要点分；方法要具体，不能只喊口号。",
+            "core": "三条不同的方法（记 / 复习 / 用），每条都写具体做法或理由；开头安慰、结尾鼓励。",
+            "trap": "方法少于三条、只写 work hard 之类的空话、落款写成 Li Hua，都会失分。",
             "vocab": [
-              "have trouble doing sth. 做某事有困难",
-              "flashcard n. 单词卡",
-              "in context 在语境中",
-              "practical adj. 切实可行的"
+              "have trouble doing 做某事有困难",
+              "instead of doing 而不是做",
+              "review v. 复习",
+              "the more …, the better … 越……越……",
+              "no longer 不再"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《帮笔友解决记单词难题》· 建议信满分攻略",
+        "title": "书面表达 · 建议信《帮李华记住英语单词》写作讲义",
         "corePoints": [
-          "审题要点：① 文体是写给笔友李华的邮件（建议信），以 Peter 的身份用第一人称写；② 话题是“记不住英语单词”；③ 至少三条切实可行的方法，并适当增加细节；④ 开头和结尾已给出，不计入词数；⑤ 不得出现真实人名、校名。",
-          "三段式结构：第一段表示同情、安慰并引出建议（I'm sorry to hear that ... Don't worry ... I'd like to share three practical ways ...）→ 第二段用 First / Second / Finally 分点写三条方法，每条后面跟一句具体做法或理由 → 第三段鼓励与祝愿（Keep practicing ... I believe ... Good luck!）。",
-          "高分句型：have trouble (in) doing sth.；try to do ... instead of doing ...；动名词作主语（Understanding how a word is used in context makes it ... / Making flashcards is ... / Learning through fun makes ...）；make sth. stick in your mind；connect ... with ...；such as ...。",
-          "提建议的多种说法：You can / should ...；Why not ...?；It's a good idea to ...；Try doing ...；祈使句 Connect new words with ...，避免三条建议都用同一个句型。",
-          "范文亮点：每条方法都配有细节——在句子和故事中记 → 理解语境记得久；单词卡一面写词一面写义 → 利用碎片时间复习；结合爱好 → 听英文歌、看短视频，做到“方法 + 做法 + 好处”。"
+          "审题要点：① 你是 Peter，给中国笔友李华写邮件，落款是 Peter；② 核心任务：针对“记不住单词”提出至少三条切实可行的方法；③ 开头（Dear Li Hua, / I'm sorry to hear that …）和结尾（Yours, / Peter）已给出，不计入词数；④ 适当增加细节；⑤ 100 词左右，不写真实人名、校名。",
+          "结构：接着开头安慰（Don't worry. I had the same problem when I started learning Chinese.）→ 过渡（Here are some tips that worked for me.）→ First / Second / Third 三条方法，每条“建议 + 做法或理由” → 鼓励结尾。",
+          "三条方法（范文）：① learn words in sentences instead of just memorizing a word list（读故事时连句子抄生词）；② make word cards and review them while waiting for the bus（几天后再复习）；③ use new words when you speak or write（The more you use a word, the better you'll remember it.）。",
+          "时态与语气：提建议用祈使句；讲 Peter 自己的经历用一般过去时；结尾 If you follow these tips, I'm sure … will …（主将从现）。",
+          "高分句型：instead of doing；while doing；forget to do；the more …, the better …；no longer。"
         ],
         "vocabulary": [
-          "have trouble doing sth. 做某事有困难",
-          "face the same problem 面临同样的问题",
-          "practical 切实可行的",
-          "work well 效果好",
-          "instead of 而不是",
+          "have trouble doing 做某事有困难",
+          "the same problem 同样的问题",
+          "tip 小窍门",
+          "work 奏效；管用",
+          "instead of doing 而不是做",
           "memorize 记住；背诵",
-          "in context 在语境中",
-          "stick in one's mind 留在脑海中",
-          "flashcard 单词卡",
+          "word list 单词表",
+          "write down 写下",
+          "word card 单词卡片",
           "review 复习",
-          "connect ... with ... 把……和……联系起来",
-          "hobby 爱好",
-          "effortless 毫不费力的",
-          "vocabulary 词汇量",
-          "rapidly 迅速地"
+          "forget to do 忘记要做",
+          "the more …, the better … 越……越……",
+          "follow 按照……去做",
+          "no longer 不再"
         ],
-        "tips": "范文正文约 120 词，用于学习结构和句型；考场上控制在 100 词左右即可。三条方法要具体、可操作，最好每条都写出“怎么做”或“为什么有效”；结尾不要忘记鼓励和祝愿，书信格式（称呼、结束语、署名）照题目给出的写。"
+        "tips": "方法要“具体到能照着做”：写清做什么、什么时候做、为什么有用。三条方法分别管“记”“复习”“用”，不要写成三条差不多的话。落款是 Peter；正文 100 词左右（开头、结尾不计）。"
       },
       "translation": [
         {
@@ -5814,12 +6090,7 @@ window.JINAN_PAPERS.push({
           "zh": "听说你记英语单词有困难，我很难过。",
           "words": [
             {
-              "w": "be sorry to hear that",
-              "pos": "phr.",
-              "zh": "听说……感到难过"
-            },
-            {
-              "w": "have trouble (in) doing sth.",
+              "w": "have trouble doing",
               "pos": "phr.",
               "zh": "做某事有困难"
             },
@@ -5832,45 +6103,59 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Don't worry—many learners face the same problem, and I'd like to share three practical ways that work well for me.",
-          "zh": "别担心——很多学习者都面临同样的问题。我想和你分享三个对我很管用的实用方法。",
+          "en": "Don't worry.",
+          "zh": "别担心。",
           "words": [
             {
-              "w": "face",
+              "w": "worry",
               "pos": "v.",
-              "zh": "面对；面临"
-            },
+              "zh": "担心"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I had the same problem when I started learning Chinese.",
+          "zh": "我刚开始学汉语的时候，也遇到过同样的问题。",
+          "words": [
             {
-              "w": "I'd like to do sth.",
+              "w": "the same",
               "pos": "phr.",
-              "zh": "我想要做某事（I'd = I would）"
+              "zh": "同样的"
             },
             {
-              "w": "practical",
-              "pos": "adj.",
-              "zh": "实用的；切实可行的"
+              "w": "problem",
+              "pos": "n.",
+              "zh": "问题；难题"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Here are some tips that worked for me.",
+          "zh": "下面是几个对我很管用的小窍门。",
+          "words": [
+            {
+              "w": "tip",
+              "pos": "n.",
+              "zh": "小窍门；建议"
             },
             {
-              "w": "work well",
-              "pos": "phr.",
-              "zh": "效果好；管用"
+              "w": "work",
+              "pos": "v.",
+              "zh": "奏效；管用"
             }
           ]
         },
         {
           "para": 3,
-          "en": "First, try to remember words in sentences or short stories instead of memorizing a boring list.",
-          "zh": "第一，试着在句子或小故事中记单词，而不是死记一张枯燥的单词表。",
+          "en": "First, learn words in sentences instead of just memorizing a word list.",
+          "zh": "第一，要在句子中记单词，而不是只背单词表。",
           "words": [
             {
-              "w": "try to do sth.",
+              "w": "instead of doing",
               "pos": "phr.",
-              "zh": "尽力做某事"
-            },
-            {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "而不是；代替"
+              "zh": "而不是做……；代替做……"
             },
             {
               "w": "memorize",
@@ -5878,65 +6163,38 @@ window.JINAN_PAPERS.push({
               "zh": "记住；背诵"
             },
             {
-              "w": "boring",
-              "pos": "adj.",
-              "zh": "枯燥的；无聊的"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Understanding how a word is used in context makes it stick in your mind much longer.",
-          "zh": "理解一个单词在语境中是怎样使用的，能让它在你的脑海里留存得更久。",
-          "words": [
-            {
-              "w": "context",
-              "pos": "n.",
-              "zh": "语境；上下文"
-            },
-            {
-              "w": "stick in one's mind",
+              "w": "word list",
               "pos": "phr.",
-              "zh": "留在某人脑海中"
-            },
+              "zh": "单词表"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When you read a story, write down the new words with their sentences.",
+          "zh": "读故事的时候，把生词连同它们所在的句子一起抄下来。",
+          "words": [
             {
-              "w": "make sth. do sth.",
+              "w": "write down",
               "pos": "phr.",
-              "zh": "使某物做某事"
+              "zh": "写下；记下"
+            },
+            {
+              "w": "sentence",
+              "pos": "n.",
+              "zh": "句子"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Second, making flashcards is also a great helper.",
-          "zh": "第二，制作单词卡片也是一个好帮手。",
+          "en": "Second, make word cards and review them while waiting for the bus.",
+          "zh": "第二，做一些单词卡片，在等公交车的时候拿出来复习。",
           "words": [
             {
-              "w": "flashcard",
-              "pos": "n.",
-              "zh": "单词卡；抽认卡"
-            },
-            {
-              "w": "helper",
-              "pos": "n.",
-              "zh": "帮手"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "You can write the English word on one side and its meaning on the other, then review them during short breaks every day.",
-          "zh": "你可以在卡片的一面写英语单词，另一面写它的意思，然后每天利用短暂的休息时间复习它们。",
-          "words": [
-            {
-              "w": "side",
-              "pos": "n.",
-              "zh": "面；边"
-            },
-            {
-              "w": "meaning",
-              "pos": "n.",
-              "zh": "意思"
+              "w": "word card",
+              "pos": "phr.",
+              "zh": "单词卡片"
             },
             {
               "w": "review",
@@ -5944,87 +6202,72 @@ window.JINAN_PAPERS.push({
               "zh": "复习"
             },
             {
-              "w": "break",
-              "pos": "n.",
-              "zh": "休息；课间"
+              "w": "while doing",
+              "pos": "phr.",
+              "zh": "在做……的时候"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Finally, connect new words with your hobbies, such as listening to English songs or watching short videos.",
-          "zh": "最后，把新单词和你的爱好联系起来，比如听英文歌或看短视频。",
+          "en": "Don't forget to review them again a few days later.",
+          "zh": "别忘了过几天再把它们复习一遍。",
           "words": [
             {
-              "w": "connect ... with ...",
+              "w": "forget to do",
               "pos": "phr.",
-              "zh": "把……和……联系起来"
+              "zh": "忘记要做某事"
             },
             {
-              "w": "hobby",
-              "pos": "n.",
-              "zh": "爱好"
-            },
-            {
-              "w": "such as",
+              "w": "a few days later",
               "pos": "phr.",
-              "zh": "例如"
+              "zh": "几天以后"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Learning through fun makes memorizing effortless!",
-          "zh": "在乐趣中学习，会让记单词变得毫不费力！",
+          "en": "Third, use new words when you speak or write.",
+          "zh": "第三，说英语、写英语的时候都要用上新学的单词。",
           "words": [
             {
-              "w": "through",
-              "pos": "prep.",
-              "zh": "通过"
-            },
-            {
-              "w": "effortless",
-              "pos": "adj.",
-              "zh": "毫不费力的；轻松的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Keep practicing, and I believe your vocabulary will grow rapidly.",
-          "zh": "坚持练习，我相信你的词汇量会迅速增长。",
-          "words": [
-            {
-              "w": "keep doing sth.",
-              "pos": "phr.",
-              "zh": "坚持做某事"
-            },
-            {
-              "w": "vocabulary",
-              "pos": "n.",
-              "zh": "词汇；词汇量"
-            },
-            {
-              "w": "grow",
+              "w": "speak",
               "pos": "v.",
-              "zh": "增长"
-            },
+              "zh": "说；讲"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The more you use a word, the better you'll remember it.",
+          "zh": "一个单词你用得越多，就记得越牢。",
+          "words": [
             {
-              "w": "rapidly",
-              "pos": "adv.",
-              "zh": "迅速地"
+              "w": "the more …, the better …",
+              "pos": "phr.",
+              "zh": "越……，就越……"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Good luck!",
-          "zh": "祝你好运！",
+          "en": "If you follow these tips, I'm sure words will no longer be a problem for you.",
+          "zh": "如果你照这些窍门去做，我相信单词就再也不会是你的难题了。",
           "words": [
             {
-              "w": "good luck",
+              "w": "follow",
+              "pos": "v.",
+              "zh": "遵循；按照……去做"
+            },
+            {
+              "w": "be sure",
               "pos": "phr.",
-              "zh": "祝你好运"
+              "zh": "确信；肯定"
+            },
+            {
+              "w": "no longer",
+              "pos": "phr.",
+              "zh": "不再"
             }
           ]
         },
@@ -6035,12 +6278,343 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 5,
+          "para": 6,
           "en": "Peter",
-          "zh": "Peter（署名）",
+          "zh": "彼得（Peter）",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 建议信（电子邮件）：笔友李华记不住英语单词，你以 Peter 的身份给他提至少三条切实可行的方法",
+          "audience": "中国笔友李华——他学英语时总是记不住单词，需要具体、能马上照着做的办法",
+          "person": "以 Peter 的身份用第一人称（I / me）说自己的经历；提建议时直接对李华说，用祈使句（learn, make, use）和 you",
+          "tense": "提建议、讲道理用一般现在时和祈使句（learn, make, use, The more you use …）；讲 Peter 自己学汉语时的经历用一般过去时（had, started, worked）；展望结果用一般将来时（you'll remember, will no longer be）",
+          "wordLimit": "100 词左右，按 90—110 词把握；开头（Dear Li Hua, / I'm sorry to hear that …）和结尾（Yours, / Peter）已给出，不计入总词数。正文 103 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Li Hua,",
+            "I'm sorry to hear that you have trouble remembering English words.",
+            "Yours,",
+            "Peter"
+          ],
+          "points": [
+            {
+              "point": "接着给出的开头安慰李华，并引出建议（可适当增加细节：Peter 学汉语时也遇到过同样的问题）",
+              "quote": [
+                "Don't worry.",
+                "I had the same problem when I started learning Chinese.",
+                "Here are some tips that worked for me."
+              ]
+            },
+            {
+              "point": "方法一：在句子中记单词，而不是死背单词表（附具体做法）",
+              "quote": [
+                "First, learn words in sentences instead of just memorizing a word list.",
+                "When you read a story, write down the new words with their sentences."
+              ]
+            },
+            {
+              "point": "方法二：做单词卡片，利用零碎时间复习，并按时重复复习",
+              "quote": [
+                "Second, make word cards and review them while waiting for the bus.",
+                "Don't forget to review them again a few days later."
+              ]
+            },
+            {
+              "point": "方法三：在说和写中使用新单词（附理由）",
+              "quote": [
+                "Third, use new words when you speak or write.",
+                "The more you use a word, the better you'll remember it."
+              ]
+            },
+            {
+              "point": "结尾鼓励：照这些方法做，单词就不再是难题",
+              "quote": "If you follow these tips, I'm sure words will no longer be a problem for you."
+            }
+          ],
+          "notes": [
+            "身份别弄错：写信人是 Peter，收信人是李华；落款照抄 Yours, / Peter，不要写成 Li Hua。",
+            "“至少三条”方法：三条要各不相同、各有具体做法，First / Second / Third 标清楚，少一条就少一个要点。",
+            "“切实可行”是关键词：要写李华明天就能照着做的事（读故事时抄下生词和句子、做卡片等车时复习、写的时候用新词），不要写 work hard、be careful 之类的空话。",
+            "开头一句已给出，不要重复；接着写安慰的话再引出建议，衔接才自然。",
+            "Peter 是外国笔友，用“我学汉语时也有这个问题”作开头的细节，真实、亲切，正是题目说的“适当增加细节”。",
+            "不得出现真实的人名、校名；给出的开头、结尾不计入词数，正文写 100 词左右。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 开头句（已给出）",
+            "content": "Dear Li Hua, / I'm sorry to hear that you have trouble remembering English words.",
+            "purpose": "书信格式；开头已经表示了同情。"
+          },
+          {
+            "part": "第 1 段 · 安慰 + 引出建议（接写 3 句，约 20 词）",
+            "content": "Don't worry. → 我学汉语时也有同样的问题 → 下面是对我管用的几个窍门。",
+            "purpose": "先安慰、再拉近距离，最后一句自然过渡到建议。"
+          },
+          {
+            "part": "第 2 段 · 三条方法（6 句，约 67 词）",
+            "content": "First 在句中记词（读故事时连句子一起抄）→ Second 单词卡（等车时复习，过几天再复习）→ Third 在说和写中用新词（用得越多记得越牢）。",
+            "purpose": "完成核心任务；每条方法 = 一句建议 + 一句具体做法或理由，三条结构一致，清楚好读。"
+          },
+          {
+            "part": "第 3 段 · 鼓励（1 句）+ 落款（已给出）",
+            "content": "If you follow these tips, I'm sure words will no longer be a problem for you. / Yours, / Peter",
+            "purpose": "回扣李华的难题，给他信心；书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接着开头句写安慰，并加一个真实的细节",
+            "detail": "开头句已经表达了同情（I'm sorry to hear that …），接着用最简单的安慰语 Don't worry. 然后加一个只有 Peter 才能说的细节：I had the same problem when I started learning Chinese. Peter 是外国笔友，学汉语时也记不住生字，这句话一下子拉近了距离，也让后面的建议更可信。讲自己过去的经历用一般过去时（had, started）；start doing 表示“开始做”。",
+            "write": [
+              "Don't worry.",
+              "I had the same problem when I started learning Chinese."
+            ],
+            "why": "先共情再建议，语气真诚；这个细节正是题目要求的“适当增加细节，使行文连贯”。"
+          },
+          {
+            "title": "一句过渡，引出建议",
+            "detail": "Here are some tips that worked for me. 用 Here are … 引出下面的几条方法；that worked for me 是定语从句修饰 tips，意思是“对我管用的”。work 在这里是“奏效、管用”的意思，不是“工作”。这一句承上（我也遇到过）启下（下面是办法），段落之间不跳跃。",
+            "write": "Here are some tips that worked for me.",
+            "why": "过渡句让读者知道接下来是建议；定语从句用得自然。"
+          },
+          {
+            "title": "方法一：在句子里记单词——建议 + 具体做法",
+            "detail": "第一条针对“孤立背单词表记不住”：First, learn words in sentences instead of just memorizing a word list. 提建议直接用祈使句（learn …）；instead of doing（而不是……）把“该怎么做”和“不该怎么做”对比起来；memorize 是“背、记住”。光说“在句子里记”还不够“切实可行”，再加一句具体做法：When you read a story, write down the new words with their sentences.（读故事时把生词和它所在的句子一起抄下来）。",
+            "write": [
+              "First, learn words in sentences instead of just memorizing a word list.",
+              "When you read a story, write down the new words with their sentences."
+            ],
+            "why": "建议 + 做法，李华读完就知道明天该怎么做；instead of doing 是九年级常考结构。"
+          },
+          {
+            "title": "方法二：单词卡 + 按时复习",
+            "detail": "第二条针对“记了又忘”：Second, make word cards and review them while waiting for the bus. 两个祈使动词 make 和 review 并列；while waiting for the bus（在等公交车的时候）是“利用零碎时间”最具体的说法，while 后面省略了 you are。再补一句提醒：Don't forget to review them again a few days later. forget to do 是“忘记要去做”（事情还没做）；“过几天再复习一遍”就是按遗忘规律复习，方法更科学。",
+            "write": [
+              "Second, make word cards and review them while waiting for the bus.",
+              "Don't forget to review them again a few days later."
+            ],
+            "why": "既写了“做什么”（卡片），又写了“什么时候做”（等车时、几天后再复习），真正切实可行。"
+          },
+          {
+            "title": "方法三：在说和写中使用新词——用一个比较句讲道理",
+            "detail": "第三条从“输入”转到“输出”：Third, use new words when you speak or write. 然后用“the + 比较级 …, the + 比较级 …”说明为什么要这样做：The more you use a word, the better you'll remember it.（用得越多，记得越牢）。前半句用一般现在时，后半句用一般将来时 you'll remember，这是这个句型的常见时态搭配。",
+            "write": [
+              "Third, use new words when you speak or write.",
+              "The more you use a word, the better you'll remember it."
+            ],
+            "why": "三条方法分别管“怎么记”“怎么复习”“怎么用”，互不重复；“越……越……”句型给出理由，说服力强。"
+          },
+          {
+            "title": "结尾鼓励，回扣李华的难题",
+            "detail": "最后一句给李华信心：If you follow these tips, I'm sure words will no longer be a problem for you. if 引导条件状语从句，主句用将来时（主将从现）；follow these tips 回扣前文的 tips；no longer（不再）回扣开头的 have trouble remembering English words，首尾呼应。之后照抄落款 Yours, / Peter。",
+            "write": "If you follow these tips, I'm sure words will no longer be a problem for you.",
+            "why": "结尾有温度、有呼应，建议信的写作目的（帮李华解决问题、给他信心）完全达到。"
+          },
+          {
+            "title": "全文自查（交卷前逐项核对）",
+            "detail": "① 身份：写信人 Peter，落款是 Peter；② 方法：三条，各有具体做法或理由；③ 时态：建议用祈使句和一般现在时，Peter 的经历用过去时，展望用将来时；④ 词数：正文 103 词（开头、结尾不计），在 90—110 之间；⑤ 拼写和用法：memorizing、review、instead of + doing、forget to do、the more …, the better …、no longer。",
+            "why": "建议信满分 = 要点齐（三条以上、具体可行）+ 语言准 + 格式对 + 字数合规。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全并有适当细节；语言准确，句式和词汇有变化；行文连贯；格式正确，完全达到写作目的（帮李华解决记单词的难题）。本文逐条做到，见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三条方法各不相同、各有具体做法：① 在句子中记单词（读故事时连句子一起抄下生词）；② 做单词卡、等车时复习、几天后再复习；③ 在说和写中使用新词（用得越多记得越牢）。开头有安慰和真实细节（Peter 学汉语时也有同样的问题），结尾有鼓励。全部切合“记不住单词”这一具体问题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构有变化：祈使句提建议（learn, make, use）、定语从句（tips that worked for me）、instead of doing、while doing、forget to do、the more …, the better …、if 条件句（主将从现）、no longer。用词准确：memorize、review、word list、word cards。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "安慰 → 建议 → 鼓励三段式；First / Second / Third 标出三条方法，每条都是“一句建议 + 一句做法或理由”的统一结构；Here are some tips 与 If you follow these tips 前后呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头句、落款与题目一致，身份是 Peter；以朋友的口吻提建议，语气亲切而不说教。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 103 词（给出的开头、结尾不计），符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Yours, Li Hua",
+            "right": "Yours, Peter",
+            "why": "写信人是 Peter，收信人才是李华；落款写错是格式硬伤。"
+          },
+          {
+            "wrong": "First, you should work hard. Second, you should be careful.",
+            "right": "First, learn words in sentences instead of just memorizing a word list. When you read a story, write down the new words with their sentences.",
+            "why": "题目要求“切实可行”的方法，空泛的口号不算方法；每条都要写出具体怎么做。"
+          },
+          {
+            "wrong": "You can learn words in sentences instead of memorize a word list.",
+            "right": "learn words in sentences instead of just memorizing a word list",
+            "why": "instead of 是介词短语，后面接动名词 doing。"
+          },
+          {
+            "wrong": "Don't forget reviewing them again a few days later.",
+            "right": "Don't forget to review them again a few days later.",
+            "why": "forget to do 忘记要做（还没做）；forget doing 忘记做过（已经做了）。提醒对方去复习，用 to do。"
+          },
+          {
+            "wrong": "The more you use a word, the more better you will remember it.",
+            "right": "The more you use a word, the better you'll remember it.",
+            "why": "“the + 比较级, the + 比较级”中 well 的比较级是 better，不能再加 more。"
+          },
+          {
+            "wrong": "If you will follow these tips, words won't be a problem.",
+            "right": "If you follow these tips, I'm sure words will no longer be a problem for you.",
+            "why": "if 条件状语从句用一般现在时表示将来（主将从现）。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "have trouble doing",
+            "pos": "phr.",
+            "zh": "做某事有困难",
+            "note": "= have difficulty (in) doing",
+            "inEssay": "you have trouble remembering English words",
+            "inEssayZh": "你记英语单词有困难"
+          },
+          {
+            "w": "the same problem",
+            "pos": "phr.",
+            "zh": "同样的问题",
+            "inEssay": "I had the same problem",
+            "inEssayZh": "我也遇到过同样的问题"
+          },
+          {
+            "w": "start doing",
+            "pos": "phr.",
+            "zh": "开始做某事",
+            "note": "= start to do",
+            "inEssay": "when I started learning Chinese",
+            "inEssayZh": "我刚开始学汉语的时候"
+          },
+          {
+            "w": "tip",
+            "pos": "n.",
+            "zh": "小窍门；建议",
+            "inEssay": "Here are some tips that worked for me.",
+            "inEssayZh": "下面是几个对我很管用的小窍门。"
+          },
+          {
+            "w": "work",
+            "pos": "v.",
+            "zh": "奏效；管用",
+            "note": "The method works. 这个办法管用。",
+            "inEssay": "tips that worked for me",
+            "inEssayZh": "对我很管用的小窍门"
+          },
+          {
+            "w": "instead of doing",
+            "pos": "phr.",
+            "zh": "而不是做……",
+            "inEssay": "instead of just memorizing a word list",
+            "inEssayZh": "而不是只背单词表"
+          },
+          {
+            "w": "memorize",
+            "pos": "v.",
+            "zh": "记住；背诵",
+            "inEssay": "memorizing a word list",
+            "inEssayZh": "背单词表"
+          },
+          {
+            "w": "write down",
+            "pos": "phr.",
+            "zh": "写下；记下",
+            "inEssay": "write down the new words with their sentences",
+            "inEssayZh": "把生词连同它们所在的句子一起抄下来"
+          },
+          {
+            "w": "review",
+            "pos": "v.",
+            "zh": "复习",
+            "inEssay": "review them while waiting for the bus",
+            "inEssayZh": "在等公交车的时候复习它们"
+          },
+          {
+            "w": "forget to do",
+            "pos": "phr.",
+            "zh": "忘记要做某事",
+            "note": "forget doing 忘记做过某事",
+            "inEssay": "Don't forget to review them again",
+            "inEssayZh": "别忘了再复习一遍"
+          },
+          {
+            "w": "the more …, the better …",
+            "pos": "phr.",
+            "zh": "越……，就越……",
+            "inEssay": "The more you use a word, the better you'll remember it.",
+            "inEssayZh": "一个单词你用得越多，就记得越牢。"
+          },
+          {
+            "w": "follow",
+            "pos": "v.",
+            "zh": "遵循；按照……去做",
+            "note": "follow one's advice 听从某人的建议",
+            "inEssay": "If you follow these tips",
+            "inEssayZh": "如果你照这些窍门去做"
+          },
+          {
+            "w": "no longer",
+            "pos": "phr.",
+            "zh": "不再",
+            "note": "= not … any longer",
+            "inEssay": "words will no longer be a problem for you",
+            "inEssayZh": "单词就再也不会是你的难题了"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I had the same problem when I started learning Chinese.",
+            "zh": "我刚开始学汉语的时候，也遇到过同样的问题。",
+            "pattern": "I had the same problem when I …",
+            "note": "建议信开头的“共情句”：先说自己也经历过，再给建议，对方更容易接受。迁移：I felt the same way when I first came to a new school."
+          },
+          {
+            "en": "First, learn words in sentences instead of just memorizing a word list.",
+            "zh": "第一，要在句子中记单词，而不是只背单词表。",
+            "pattern": "祈使句 + instead of doing …",
+            "note": "用对比把“该做的”和“不该做的”一起说出来，建议更清楚。迁移：Try to talk with your parents instead of keeping your worries to yourself."
+          },
+          {
+            "en": "Second, make word cards and review them while waiting for the bus.",
+            "zh": "第二，做一些单词卡片，在等公交车的时候拿出来复习。",
+            "pattern": "do A and do B while doing …",
+            "note": "while doing 表示“在做……的时候”（省略了主语和 be）。迁移：You can listen to English songs while doing housework."
+          },
+          {
+            "en": "The more you use a word, the better you'll remember it.",
+            "zh": "一个单词你用得越多，就记得越牢。",
+            "pattern": "The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语.",
+            "note": "“越……越……”句型，适合给建议补一个理由。迁移：The harder you work, the more progress you'll make."
+          },
+          {
+            "en": "If you follow these tips, I'm sure words will no longer be a problem for you.",
+            "zh": "如果你照这些窍门去做，我相信单词就再也不会是你的难题了。",
+            "pattern": "If you …, I'm sure … will no longer …",
+            "note": "建议信的万能结尾：条件句（主将从现）+ 鼓励。迁移：If you keep practicing, I'm sure speaking English will no longer make you nervous."
+          }
+        ],
+        "officialNote": "原参考范文正文 119 词（给出的开头、结尾不计），超出“100 词左右”的要求。本范文同样写三条方法，每条配一句具体做法或理由，并加入“Peter 学汉语时也有同样的问题”这一细节，正文 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Dear Li Hua,\n    I'm sorry to hear that you have trouble remembering English words. Don't worry. I had the same problem when I started learning Chinese. Here are some tips that worked for me.\n    First, learn words in sentences instead of just memorizing a word list. When you read a story, write down the new words with their sentences. Second, make word cards and review them while waiting for the bus. Don't forget to review them again a few days later. Third, use new words when you speak or write. The more you use a word, the better you'll remember it.\n    If you follow these tips, I'm sure words will no longer be a problem for you.\nYours,\nPeter"
     }
   ],
   "summary": "济南育英中学九年级上册英语 U3 单元检测：阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、情景运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

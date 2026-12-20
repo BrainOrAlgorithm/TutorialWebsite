@@ -1012,6 +1012,13 @@ window.JINAN_PAPERS.push({
               "chemistry n. 化学",
               "biology n. 生物"
             ]
+          },
+          "stemZh": "这个实验可能属于哪门学科？",
+          "optionsZh": {
+            "A": "物理。",
+            "B": "生物。",
+            "C": "地理。",
+            "D": "化学。"
           }
         },
         {
@@ -1049,7 +1056,8 @@ window.JINAN_PAPERS.push({
               "tight adj. 紧的",
               "pull v. 拉"
             ]
-          }
+          },
+          "stemZh": "制作空气炮的正确顺序是什么？（看图排序）"
         },
         {
           "id": "23",
@@ -1085,6 +1093,13 @@ window.JINAN_PAPERS.push({
               "air flow 气流",
               "blow out 吹灭"
             ]
+          },
+          "stemZh": "空气炮为什么能吹灭蜡烛？",
+          "optionsZh": {
+            "A": "因为气球会产生火。",
+            "B": "因为蜡烛又热又弱。",
+            "C": "因为瓶子是塑料做的。",
+            "D": "因为气压产生了强劲的气流。"
           }
         },
         {
@@ -1120,6 +1135,13 @@ window.JINAN_PAPERS.push({
               "nearby adv. 在附近",
               "engineer n. 工程师"
             ]
+          },
+          "stemZh": "这篇短文主要是写给谁看的？",
+          "optionsZh": {
+            "A": "学校里的科学老师。",
+            "B": "设计空气炮的工程师。",
+            "C": "想教物理的家长。",
+            "D": "想在家里做实验的学生。"
           }
         },
         {
@@ -1155,6 +1177,13 @@ window.JINAN_PAPERS.push({
               "teenager n. 青少年",
               "medical adj. 医学的"
             ]
+          },
+          "stemZh": "这篇短文可能选自哪里？",
+          "optionsZh": {
+            "A": "一份医疗报告。",
+            "B": "一本关于动物的故事书。",
+            "C": "一本历史课本。",
+            "D": "一本面向青少年的科学杂志。"
           }
         }
       ],
@@ -1501,6 +1530,13 @@ window.JINAN_PAPERS.push({
               "mind v. 介意",
               "band n. 乐队"
             ]
+          },
+          "stemZh": "乐队成员们通常在哪里排练？",
+          "optionsZh": {
+            "A": "在一家音乐商店里。",
+            "B": "在电影院。",
+            "C": "在 Rachel 的房间里。",
+            "D": "在 Helen 家里。"
           }
         },
         {
@@ -1536,6 +1572,13 @@ window.JINAN_PAPERS.push({
               "cinema n. 电影院",
               "go shopping 去购物"
             ]
+          },
+          "stemZh": "女孩们星期六下午做什么？",
+          "optionsZh": {
+            "A": "看电影。",
+            "B": "喝咖啡。",
+            "C": "去购物。",
+            "D": "举办音乐会。"
           }
         },
         {
@@ -1571,6 +1614,13 @@ window.JINAN_PAPERS.push({
               "famous adj. 著名的",
               "from then on 从那以后"
             ]
+          },
+          "stemZh": "短语“making a name”可能是什么意思？",
+          "optionsZh": {
+            "A": "出名。",
+            "B": "变得外向。",
+            "C": "表现出浓厚的兴趣。",
+            "D": "学着变得勤奋。"
           }
         },
         {
@@ -1606,6 +1656,13 @@ window.JINAN_PAPERS.push({
               "dislike v. 不喜欢",
               "drum n. 鼓"
             ]
+          },
+          "stemZh": "Helen 不喜欢演奏哪种乐器？",
+          "optionsZh": {
+            "A": "吉他。",
+            "B": "鼓。",
+            "C": "钢琴。",
+            "D": "小提琴。"
           }
         },
         {
@@ -1641,6 +1698,13 @@ window.JINAN_PAPERS.push({
               "information n. 信息",
               "online adv. 在线"
             ]
+          },
+          "stemZh": "人们可以在这支乐队的网站上做什么？",
+          "optionsZh": {
+            "A": "购买她们的新 CD。",
+            "B": "观看她们的音乐会视频。",
+            "C": "获取有关她们音乐会的信息。",
+            "D": "和乐队成员在线交谈。"
           }
         }
       ],
@@ -2176,6 +2240,13 @@ window.JINAN_PAPERS.push({
               "shape n. 形状",
               "vein n. 叶脉"
             ]
+          },
+          "stemZh": "是什么让叶雕与众不同？",
+          "optionsZh": {
+            "A": "它使用昂贵的工具。",
+            "B": "它只使用绿叶。",
+            "C": "它只需一步就能完成。",
+            "D": "它顺着树叶的天然形状和纹路来创作。"
           }
         },
         {
@@ -2212,6 +2283,13 @@ window.JINAN_PAPERS.push({
               "surface n. 表面",
               "hole n. 洞；孔"
             ]
+          },
+          "stemZh": "什么样的叶子最适合做叶雕？",
+          "optionsZh": {
+            "A": "又小又干的叶子。",
+            "B": "叶脉清晰、叶面宽大的叶子。",
+            "C": "没有任何孔洞或痕迹的叶子。",
+            "D": "直接从树上摘下的新鲜叶子。"
           }
         },
         {
@@ -2247,6 +2325,13 @@ window.JINAN_PAPERS.push({
               "soft adj. 柔软的",
               "break easily 容易破碎"
             ]
+          },
+          "stemZh": "艺术家们为什么把选好的叶子放进水里？",
+          "optionsZh": {
+            "A": "为了改变它们的颜色。",
+            "B": "为了洗掉叶脉。",
+            "C": "为了使它们保持柔软。",
+            "D": "为了使它们变平。"
           }
         },
         {
@@ -2283,6 +2368,13 @@ window.JINAN_PAPERS.push({
               "steady adj. 平稳的",
               "focus n. 专注"
             ]
+          },
+          "stemZh": "叶雕最难的部分是什么？",
+          "optionsZh": {
+            "A": "选叶。",
+            "B": "雕刻。",
+            "C": "抛光。",
+            "D": "压平。"
           }
         },
         {
@@ -2319,6 +2411,13 @@ window.JINAN_PAPERS.push({
               "traditional adj. 传统的",
               "remind sb to do sth 提醒某人做某事"
             ]
+          },
+          "stemZh": "我们可以从最后一段了解到什么？",
+          "optionsZh": {
+            "A": "年轻人不喜欢叶雕。",
+            "B": "叶雕如今正在消失。",
+            "C": "艺术家们在叶雕中从不使用现代设计。",
+            "D": "叶雕把传统与自然保护联系在了一起。"
           }
         }
       ],
@@ -2748,7 +2847,8 @@ window.JINAN_PAPERS.push({
               "laughter n. 笑；笑声",
               "chain reaction 连锁反应"
             ]
-          }
+          },
+          "stemZh": "第 2 段中画线词“contagious”可能是什么意思？"
         },
         {
           "id": "37",
@@ -2784,6 +2884,13 @@ window.JINAN_PAPERS.push({
               "join in 加入",
               "laugh along 跟着笑"
             ]
+          },
+          "stemZh": "根据那项德国研究，笑为什么很难控制？",
+          "optionsZh": {
+            "A": "笑是一种具有传染性的社交反应。",
+            "B": "面部肌肉动得太快，无法控制。",
+            "C": "大脑拒绝服从人的命令。",
+            "D": "人们无法停止去想好笑的笑话。"
           }
         },
         {
@@ -2820,6 +2927,13 @@ window.JINAN_PAPERS.push({
               "endorphin n. 内啡肽",
               "besides prep. 除……之外（还）"
             ]
+          },
+          "stemZh": "第 4 段中画线词“It”指的是什么？",
+          "optionsZh": {
+            "A": "笑。",
+            "B": "那些志愿者。",
+            "C": "内啡肽。",
+            "D": "压力。"
           }
         },
         {
@@ -2855,6 +2969,13 @@ window.JINAN_PAPERS.push({
               "quiet adj. 安静的",
               "in front of 在……前面"
             ]
+          },
+          "stemZh": "无法控制的笑在什么时候可能会令人尴尬？",
+          "optionsZh": {
+            "A": "在和朋友们的聚会上。",
+            "B": "在看一部有趣的电影时。",
+            "C": "在和家人聊天时。",
+            "D": "在像教室这样安静的地方。"
           }
         },
         {
@@ -2891,6 +3012,13 @@ window.JINAN_PAPERS.push({
               "feeling n. 感受；情绪",
               "be controlled by 被……控制"
             ]
+          },
+          "stemZh": "Schacht 博士对无法控制的笑有什么看法？",
+          "optionsZh": {
+            "A": "它只由大脑中的某一样东西引起。",
+            "B": "它来自多种因素的共同作用。",
+            "C": "它只在人们听到别人笑时才会发生。",
+            "D": "通过想一些严肃的事情，就能轻松地控制住它。"
           }
         }
       ],
@@ -2932,31 +3060,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Why is it important?"
+          "text": "Why is it important?",
+          "zh": "它为什么重要？"
         },
         {
           "key": "B",
-          "text": "What is being independent?"
+          "text": "What is being independent?",
+          "zh": "什么是独立？"
         },
         {
           "key": "C",
-          "text": "When should you be independent?"
+          "text": "When should you be independent?",
+          "zh": "你应该在什么时候独立？"
         },
         {
           "key": "D",
-          "text": "If you feel worried, ask someone for help."
+          "text": "If you feel worried, ask someone for help.",
+          "zh": "如果你感到担心，就向别人寻求帮助。"
         },
         {
           "key": "E",
-          "text": "Try new activities or solve problems on your own."
+          "text": "Try new activities or solve problems on your own.",
+          "zh": "尝试新的活动，或者独立解决问题。"
         },
         {
           "key": "F",
-          "text": "Being independent can also make you less nervous."
+          "text": "Being independent can also make you less nervous.",
+          "zh": "独立还能让你不那么紧张。"
         },
         {
           "key": "G",
-          "text": "This is the most important thing about being independent."
+          "text": "This is the most important thing about being independent.",
+          "zh": "这是独立最重要的一点。"
         }
       ],
       "translation": [
@@ -3581,6 +3716,13 @@ window.JINAN_PAPERS.push({
               "It's nice of sb to do sth 某人做某事真好",
               "film n. 电影"
             ]
+          },
+          "stemZh": "补全第 46 处对话：大明：你好，Tony。我是大明。______",
+          "optionsZh": {
+            "A": "你去动物园了吗？",
+            "B": "这是你的尺子吗？",
+            "C": "你今晚想去看电影吗？",
+            "D": "你能来参加我的聚会吗？"
           }
         },
         {
@@ -3616,6 +3758,13 @@ window.JINAN_PAPERS.push({
               "in danger 处于危险中",
               "government n. 政府"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Tony：哦，你能邀请我真是太好了。______",
+          "optionsZh": {
+            "A": "你将住在哪里？",
+            "B": "这部电影讲的是什么？",
+            "C": "我们需要多少个苹果？",
+            "D": "你怎么去那里？"
           }
         },
         {
@@ -3651,6 +3800,13 @@ window.JINAN_PAPERS.push({
               "start v. 开始",
               "o'clock adv. ……点钟"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Tony：哦，我想去看。我正在做关于这方面的作业。______",
+          "optionsZh": {
+            "A": "它几点开始？",
+            "B": "你呢？",
+            "C": "你多久锻炼一次？",
+            "D": "那些商店怎么样？"
           }
         },
         {
@@ -3686,6 +3842,13 @@ window.JINAN_PAPERS.push({
               "outside prep. 在……外面",
               "gate n. 大门"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Tony：______",
+          "optionsZh": {
+            "A": "怎么了？",
+            "B": "那些风筝好看吗？",
+            "C": "你的假期过得怎么样？",
+            "D": "我们在哪儿见面？"
           }
         },
         {
@@ -3721,6 +3884,13 @@ window.JINAN_PAPERS.push({
               "No problem. 没问题",
               "Excuse me. 打扰一下"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Tony：好的。______",
+          "optionsZh": {
+            "A": "打扰一下。",
+            "B": "没问题。",
+            "C": "到时候见。",
+            "D": "你说得对。"
           }
         }
       ],
@@ -4188,6 +4358,13 @@ window.JINAN_PAPERS.push({
               "Chinese chess 中国象棋",
               "play with 和……一起玩"
             ]
+          },
+          "stemZh": "第 51 空：在中国的时候，每天都有人来和______下棋。",
+          "optionsZh": {
+            "A": "她",
+            "B": "他",
+            "C": "我们",
+            "D": "我"
           }
         },
         {
@@ -4223,6 +4400,13 @@ window.JINAN_PAPERS.push({
               "not ... anymore 不再",
               "for a visit 来访；做客"
             ]
+          },
+          "stemZh": "第 52 空：可是他来加拿大做客后，______会再和他下棋了。",
+          "optionsZh": {
+            "A": "没有人",
+            "B": "每个人",
+            "C": "某人；有人",
+            "D": "任何人"
           }
         },
         {
@@ -4258,6 +4442,13 @@ window.JINAN_PAPERS.push({
               "lonely adj. 孤独的",
               "wake sb up 叫醒某人"
             ]
+          },
+          "stemZh": "第 53 空：有一天，我发现他在椅子上______，看上去很孤单。",
+          "optionsZh": {
+            "A": "吃（eat 的 -ing 形式）",
+            "B": "喝（drink 的 -ing 形式）",
+            "C": "读；看书（read 的 -ing 形式）",
+            "D": "睡觉（sleep 的 -ing 形式）"
           }
         },
         {
@@ -4293,6 +4484,13 @@ window.JINAN_PAPERS.push({
               "Internet n. 互联网",
               "chess n. 棋"
             ]
+          },
+          "stemZh": "第 54 空：我帮他注册了一个网名，这样他就可以在网上玩______了。",
+          "optionsZh": {
+            "A": "象棋；国际象棋",
+            "B": "网球",
+            "C": "足球",
+            "D": "棒球"
           }
         },
         {
@@ -4328,6 +4526,13 @@ window.JINAN_PAPERS.push({
               "shut v. 关上；闭上",
               "wide adv. 充分地；张大地"
             ]
+          },
+          "stemZh": "第 55 空：他的眼睛______得大大的。",
+          "optionsZh": {
+            "A": "关上；闭上（shut 的过去式）",
+            "B": "睁开；打开（open 的过去式）",
+            "C": "关上；闭上（close 的过去式）",
+            "D": "移动（move 的过去式）"
           }
         },
         {
@@ -4363,6 +4568,13 @@ window.JINAN_PAPERS.push({
               "chess board 棋盘",
               "mouse n. 鼠标"
             ]
+          },
+          "stemZh": "第 56 空：我让他坐到______前，那里的棋盘已经准备好了。",
+          "optionsZh": {
+            "A": "电脑",
+            "B": "电视机",
+            "C": "冰箱",
+            "D": "电话；手机"
           }
         },
         {
@@ -4398,6 +4610,13 @@ window.JINAN_PAPERS.push({
               "control v. 控制；操纵",
               "slow adj. 慢的"
             ]
+          },
+          "stemZh": "第 57 空：他操作鼠标有困难——他太慢了。______我就成了他的“手”。",
+          "optionsZh": {
+            "A": "如果",
+            "B": "当……时",
+            "C": "但是",
+            "D": "所以"
           }
         },
         {
@@ -4433,6 +4652,13 @@ window.JINAN_PAPERS.push({
               "click v. 点击",
               "tell sb where to do sth 告诉某人在哪里做某事"
             ]
+          },
+          "stemZh": "第 58 空：他告诉我该______走，我来点击。",
+          "optionsZh": {
+            "A": "谁",
+            "B": "什么",
+            "C": "为什么",
+            "D": "哪里"
           }
         },
         {
@@ -4468,6 +4694,13 @@ window.JINAN_PAPERS.push({
               "real adj. 真正的",
               "fair adj. 公平的"
             ]
+          },
+          "stemZh": "第 59 空：试了几次之后，我们开始了一局______比赛。",
+          "optionsZh": {
+            "A": "很棒的；伟大的",
+            "B": "公平的",
+            "C": "真正的",
+            "D": "容易的"
           }
         },
         {
@@ -4503,6 +4736,13 @@ window.JINAN_PAPERS.push({
               "clock n. 时钟",
               "move n. （下棋的）一步"
             ]
+          },
+          "stemZh": "第 60 空：在网络象棋中，每走一步之后，都会有时钟______时间。",
+          "optionsZh": {
+            "A": "看见（see 的第三人称单数）",
+            "B": "听见（hear 的第三人称单数）",
+            "C": "计算；数（count 的第三人称单数）",
+            "D": "制作；使（make 的第三人称单数）"
           }
         },
         {
@@ -4538,6 +4778,13 @@ window.JINAN_PAPERS.push({
               "work together 合作",
               "slowly adv. 慢慢地"
             ]
+          },
+          "stemZh": "第 61 空：因为我们还在适应彼此配合，所以我们走得______。",
+          "optionsZh": {
+            "A": "大声地",
+            "B": "慢慢地",
+            "C": "快速地",
+            "D": "漂亮地"
           }
         },
         {
@@ -4573,6 +4820,13 @@ window.JINAN_PAPERS.push({
               "step n. 一步",
               "cheat v. 作弊；欺骗"
             ]
+          },
+          "stemZh": "第 62 空：爷爷严肃起来：“他走了两步！他______！”",
+          "optionsZh": {
+            "A": "作弊（cheat 的过去式）",
+            "B": "赢（win 的过去式）",
+            "C": "玩；下（棋）（play 的过去式）",
+            "D": "等待（wait 的过去式）"
           }
         },
         {
@@ -4608,6 +4862,13 @@ window.JINAN_PAPERS.push({
               "relaxed adj. 放松的",
               "scared adj. 害怕的"
             ]
+          },
+          "stemZh": "第 63 空：爷爷非常______。",
+          "optionsZh": {
+            "A": "放松的",
+            "B": "自豪的",
+            "C": "不高兴的；心烦的",
+            "D": "害怕的"
           }
         },
         {
@@ -4643,6 +4904,13 @@ window.JINAN_PAPERS.push({
               "rule n. 规则",
               "order n. 命令"
             ]
+          },
+          "stemZh": "第 64 空：“我不和不遵守______的人下棋！”",
+          "optionsZh": {
+            "A": "规则（rule 的复数）",
+            "B": "建议；忠告",
+            "C": "计划",
+            "D": "命令（order 的复数）"
           }
         },
         {
@@ -4678,6 +4946,13 @@ window.JINAN_PAPERS.push({
               "as for 至于",
               "remember v. 记得"
             ]
+          },
+          "stemZh": "第 65 空：一个月后，爷爷动身______中国。",
+          "optionsZh": {
+            "A": "向；到",
+            "B": "在……里",
+            "C": "从；来自",
+            "D": "为了；（leave for）动身前往"
           }
         }
       ],
@@ -5474,7 +5749,365 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头和结尾已给出，不计入总词数）",
       "passage": "假定你是校学生会主席李华，恰逢英国友好学校师生代表团来校访问交流，你将在“校园学生自治工作分享会”上发言。请你结合以下要点写一篇英文发言稿：\n1. 客观介绍目前部分同学存在的周末沉迷手机、抄袭作业、作息不规律等问题；\n2. 分析上述问题产生的主要原因；\n3. 提出你的改进建议。\n注意：\n1. 词数 100 词左右（开头和结尾已给出，不计入总词数）；\n2. 可适当发挥，使行文连贯、有说服力；\n3. 不得出现真实的人名、校名等相关信息。\n\nDear friends,\n    Welcome to our school. I'm Li Hua, president of the Student Union. Today, I'd like to share some ideas about our self-management plans for healthier weekends.\n________________________________________________________________________\n    Thank you for listening! We welcome your advice.",
-      "modelEssay": "Dear friends,\n\n    Welcome to our school. I'm Li Hua, president of the Student Union. Today, I'd like to share some ideas about our self-management plans for healthier weekends.\n\n    Recently, we have noticed some worrying weekend habits among a few students. Some spend hours playing with mobile phones, stay up late, and get up very late. As a result, they fail to finish their homework on time and even copy others' work.\n\n    There are mainly two reasons for this. First, without teachers' supervision at home, some students lack self-control and clear plans. Second, heavy study pressure makes them want to relax blindly online.\n\n    To solve these problems, I suggest making a clear weekend timetable and limiting screen time to one hour a day. Besides, our Student Union can organize weekend reading and sports check-in groups so that students encourage one another and build healthier habits together.\n\n    Thank you for listening! We welcome your advice.",
+      "modelEssay": "Dear friends,\n    Welcome to our school. I'm Li Hua, president of the Student Union. Today, I'd like to share some ideas about our self-management plans for healthier weekends.\n    Recently, we have noticed that some students have bad habits at weekends. Some are addicted to their mobile phones. Some copy others' homework. Others stay up late and get up late.\n    Why does this happen? On the one hand, without teachers around, they lack self-control. On the other hand, they don't have clear plans for their weekends.\n    Here are our suggestions. First, students should make a weekend timetable and go to bed on time. Second, they had better limit their phone use to one hour a day. Third, they should finish homework on their own. Besides, our Student Union will organize weekend reading and sports activities.\n    Thank you for listening! We welcome your advice.",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 发言稿（在“校园学生自治工作分享会”上发言）：本质是“问题 → 原因 → 建议”三步走的议论性发言",
+          "audience": "来访的英国友好学校师生代表团（及在场的本校师生）。发言人是学生会主席李华，要向外宾介绍我们为“更健康的周末”制订的自我管理计划",
+          "person": "发言人代表学生会，用第一人称复数 we / our（we have noticed, our suggestions, our Student Union）；描述问题时用第三人称 some students / they，客观、不点名",
+          "tense": "以一般现在时为主（have, are addicted to, lack, should），因为讲的是现状和建议；“最近注意到”用现在完成时（have noticed）；学生会将要开展的活动用一般将来时（will organize）",
+          "wordLimit": "词数 100 词左右，按 90–110 词把握。开头（Dear friends, 及第一段）和结尾（Thank you for listening! We welcome your advice.）已给出，不计入总词数；正文 106 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear friends,",
+            "Welcome to our school. I'm Li Hua, president of the Student Union. Today, I'd like to share some ideas about our self-management plans for healthier weekends.",
+            "Thank you for listening! We welcome your advice."
+          ],
+          "points": [
+            {
+              "point": "要点 1 · 总述：客观指出部分同学周末存在不良习惯",
+              "quote": "Recently, we have noticed that some students have bad habits at weekends."
+            },
+            {
+              "point": "要点 1 · 问题①：周末沉迷手机",
+              "quote": "Some are addicted to their mobile phones."
+            },
+            {
+              "point": "要点 1 · 问题②：抄袭作业",
+              "quote": "Some copy others' homework."
+            },
+            {
+              "point": "要点 1 · 问题③：作息不规律",
+              "quote": "Others stay up late and get up late."
+            },
+            {
+              "point": "要点 2：分析上述问题产生的主要原因",
+              "quote": [
+                "Why does this happen?",
+                "On the one hand, without teachers around, they lack self-control.",
+                "On the other hand, they don't have clear plans for their weekends."
+              ]
+            },
+            {
+              "point": "要点 3：提出改进建议",
+              "quote": [
+                "Here are our suggestions.",
+                "First, students should make a weekend timetable and go to bed on time.",
+                "Second, they had better limit their phone use to one hour a day.",
+                "Third, they should finish homework on their own.",
+                "Besides, our Student Union will organize weekend reading and sports activities."
+              ]
+            }
+          ],
+          "notes": [
+            "开头一段和结尾一句已给出，照抄，不计入词数。开头最后一句已经点明话题 self-management plans for healthier weekends，正文三段都要紧扣“周末”。",
+            "要点 1 要“客观”：用 some students / Some … Some … Others … 来写，不夸大（不写 all students / most students），不点名，不带指责的语气。题目列出的三个问题——沉迷手机、抄袭作业、作息不规律——要逐一写到，一个都不能少。",
+            "要点 2 是“分析原因”，不是把问题再说一遍：要回答“为什么”——没有老师在身边、缺乏自制力；周末没有清晰的计划。",
+            "要点 3 的建议最好与问题一一对应：作息不规律 → 制订时间表、按时睡觉；沉迷手机 → 每天限时一小时；抄袭作业 → 独立完成；再加一条学生会的行动，体现“学生自治”的主题。",
+            "听众是来访的外宾，发言要礼貌、条理清楚：用设问 Why does this happen? 过渡，用 On the one hand / On the other hand 和 First / Second / Third / Besides 分层。",
+            "可以适当发挥，但不得出现真实的人名、校名；发言人就是题目给定的李华。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "开头（已给出）",
+            "content": "Dear friends, / Welcome to our school. I'm Li Hua, … Today, I'd like to share some ideas about our self-management plans for healthier weekends. 照抄。",
+            "purpose": "问候外宾、自我介绍、点明话题，正文从下一段开始。"
+          },
+          {
+            "part": "第 2 段 · 问题（4 句，约 30 词）",
+            "content": "总述句（Recently, we have noticed that …）→ Some …（手机）→ Some …（抄作业）→ Others …（作息）。",
+            "purpose": "完成要点 1；先总后分，三个问题各占一句，客观、清楚。"
+          },
+          {
+            "part": "第 3 段 · 原因（3 句，约 25 词）",
+            "content": "设问 Why does this happen? → On the one hand（缺乏自制力）→ On the other hand（没有周末计划）。",
+            "purpose": "完成要点 2；设问句自然过渡，两条原因分层说明。"
+          },
+          {
+            "part": "第 4 段 · 建议（5 句，约 50 词）",
+            "content": "总起句 Here are our suggestions. → First（时间表 + 按时睡觉）→ Second（手机限时）→ Third（独立完成作业）→ Besides（学生会组织周末活动）。",
+            "purpose": "完成要点 3；前三条建议与三个问题一一对应，最后一条写学生会的行动，扣住“学生自治”。"
+          },
+          {
+            "part": "结尾（已给出）",
+            "content": "Thank you for listening! We welcome your advice. 照抄。",
+            "purpose": "发言稿的礼貌结束语，并邀请外宾提建议，与“分享会”的场合相符。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：接住开头，用一句总述引出“问题”",
+            "detail": "开头最后一句说要分享“为了更健康的周末而制订的自我管理计划”，正文第一句就要说明为什么需要这个计划：Recently, we have noticed that some students have bad habits at weekends.——Recently 配现在完成时 have noticed（最近注意到）；that 引导宾语从句；some students 体现“部分同学”，客观、不夸大；at weekends 紧扣“周末”。",
+            "write": "Recently, we have noticed that some students have bad habits at weekends.",
+            "why": "总述句先概括，再分述，层次清楚；用词客观得体，适合对外宾发言。"
+          },
+          {
+            "title": "第二步：用 Some … Some … Others … 逐一列出三个问题",
+            "detail": "题目列了三个问题，就写三个短句，一句一个：① 沉迷手机——be addicted to their mobile phones（to 是介词）；② 抄袭作业——copy others' homework（others' 是复数所有格，撇号在 s 后面）；③ 作息不规律——不用抽象的 irregular schedule，而是写具体表现 stay up late and get up late（熬夜、晚起），学生一看就懂。用 Some … Some … Others … 列举，既不点名，又把三类同学分得清清楚楚。",
+            "write": [
+              "Some are addicted to their mobile phones.",
+              "Some copy others' homework.",
+              "Others stay up late and get up late."
+            ],
+            "why": "三个问题一个不漏，句子短小清楚，适合口头发言；“具体表现”比抽象名词更好懂。"
+          },
+          {
+            "title": "第三步：用设问句过渡到“原因”",
+            "detail": "要点 2 是分析原因。用一个设问 Why does this happen?（为什么会这样呢？）开头，既吸引听众注意，又让段落之间的过渡非常自然。注意一般疑问的语序：Why + does + 主语 + 动词原形。",
+            "write": "Why does this happen?",
+            "why": "设问是发言稿常用的过渡手段，听众立刻知道下面要讲原因。"
+          },
+          {
+            "title": "第四步：用 On the one hand / On the other hand 分析两条原因",
+            "detail": "原因要回答“为什么会这样”，而不是重复问题。第一条：周末在家没有老师（without teachers around），自制力不够（lack self-control），lack 是及物动词，后面直接接名词，不加 of；第二条：周末没有清晰的计划（don't have clear plans for their weekends）。On the one hand … On the other hand … 让两条原因并列又分明。",
+            "write": [
+              "On the one hand, without teachers around, they lack self-control.",
+              "On the other hand, they don't have clear plans for their weekends."
+            ],
+            "why": "两条原因分别对应“管不住自己”和“不会安排时间”，说得清、站得住，也为下一段的建议埋下伏笔。"
+          },
+          {
+            "title": "第五步：建议总起 + 前两条——针对作息和手机",
+            "detail": "先用 Here are our suggestions. 总起。建议要和问题对上：针对“作息不规律”和“没有计划”，第一条写 make a weekend timetable and go to bed on time（制订周末时间表、按时睡觉）；针对“沉迷手机”，第二条写 limit their phone use to one hour a day（把用手机的时间限制在每天一小时），limit … to … 是“把……限制在……”。两条建议分别用 should 和 had better（后接动词原形），语气委婉又有变化。",
+            "write": [
+              "Here are our suggestions.",
+              "First, students should make a weekend timetable and go to bed on time.",
+              "Second, they had better limit their phone use to one hour a day."
+            ],
+            "why": "建议具体、可操作（时间表、一小时），与问题一一对应，最有说服力。"
+          },
+          {
+            "title": "第六步：第三条建议 + 学生会的行动",
+            "detail": "针对“抄袭作业”，第三条写 finish homework on their own（独立完成作业），on one's own 是“独立地、靠自己”。最后用 Besides 补充学生会自己要做的事：our Student Union will organize weekend reading and sports activities.——用一般将来时 will organize，说明这是我们的计划，正好呼应开头的 self-management plans，体现“学生自治”。",
+            "write": [
+              "Third, they should finish homework on their own.",
+              "Besides, our Student Union will organize weekend reading and sports activities."
+            ],
+            "why": "既有对同学的建议，又有学生会的行动，内容完整，切合“学生自治工作分享会”的场合。"
+          },
+          {
+            "title": "第七步：接上给出的结尾，全文自查",
+            "detail": "最后照抄给出的结尾 Thank you for listening! We welcome your advice.。交卷前检查：① 要点：三个问题（手机、抄作业、作息）、两条原因、三条建议 + 学生会行动是否齐全；② 语法：be addicted to、others' homework、Why does this happen?、lack self-control（不加 of）、had better limit（不加 to）、limit … to …；③ 词数：正文 106 词（不含给出的开头和结尾），在 90–110 词之间；④ 没有真实人名、校名。",
+            "why": "发言稿首尾格式完整，要点逐一核对，确保第一档所需的“要点齐全、语言准确”。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；应用了较丰富的语法结构和词汇且准确；上下文连贯，衔接自然；完全达到写作目的。本文问题、原因、建议三部分完整，建议与问题一一对应，非常有说服力。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点 1：总述句 + 三个问题（addicted to their mobile phones、copy others' homework、stay up late and get up late），与题目列出的三个问题完全对应；要点 2：两条原因（lack self-control、don't have clear plans）；要点 3：三条建议（timetable + go to bed on time、limit … to one hour a day、finish homework on their own）对应三个问题，再加学生会的行动。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "现在完成时 + 宾语从句（we have noticed that …）、Some … Some … Others … 列举、设问句（Why does this happen?）、On the one hand … On the other hand …、had better do、limit … to …、一般将来时（will organize）；话题词汇准确：be addicted to、copy、stay up late、lack self-control、timetable、on one's own。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "问题 → 原因 → 建议，三段各司其职；段内用 Some / Some / Others、On the one hand / On the other hand、First / Second / Third / Besides 分层；Why does this happen? 承上启下，过渡自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "发言稿格式完整：称呼、开头一段和结尾一句一字不改；描述问题客观、不点名、不指责，用 we / our 代表学生会说话，对外宾礼貌得体。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 106 词（不含题目给出的开头和结尾），符合“100 词左右”；发言人用题目给定的 Li Hua，没有出现其他真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "All the students in our school are addicted to their phones at weekends.",
+            "right": "Recently, we have noticed that some students have bad habits at weekends. Some are addicted to their mobile phones.",
+            "why": "题目要求“客观介绍部分同学”的问题，不能夸大成“所有同学”；面对外宾发言更要客观得体。"
+          },
+          {
+            "wrong": "Some are addicted to play mobile phones.",
+            "right": "Some are addicted to their mobile phones. / Some are addicted to playing with their phones.",
+            "why": "be addicted to 中的 to 是介词，后接名词或动名词，不接动词原形。"
+          },
+          {
+            "wrong": "Some copy other's homework.",
+            "right": "Some copy others' homework.",
+            "why": "“别人的”指很多人，用复数 others 的所有格 others'，撇号在 s 后面。"
+          },
+          {
+            "wrong": "Why this happens?",
+            "right": "Why does this happen?",
+            "why": "特殊疑问句要用疑问语序：Why + does + 主语 + 动词原形。"
+          },
+          {
+            "wrong": "They lack of self-control. / They had better to limit their phone use.",
+            "right": "They lack self-control. / They had better limit their phone use.",
+            "why": "lack 作动词时直接接宾语，不加 of（be lacking in / lack of 是名词用法）；had better 后接动词原形，不加 to。"
+          },
+          {
+            "wrong": "They should limit their phone use in one hour a day.",
+            "right": "They should limit their phone use to one hour a day.",
+            "why": "“把……限制在……”是固定搭配 limit … to …，介词用 to。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "notice",
+            "pos": "v.",
+            "zh": "注意到",
+            "note": "notice + that 从句",
+            "inEssay": "we have noticed that some students have bad habits at weekends",
+            "inEssayZh": "我们注意到有些同学在周末存在不良习惯"
+          },
+          {
+            "w": "at weekends",
+            "pos": "phr.",
+            "zh": "在周末",
+            "note": "美式也说 on weekends",
+            "inEssay": "bad habits at weekends",
+            "inEssayZh": "周末的不良习惯"
+          },
+          {
+            "w": "be addicted to",
+            "pos": "phr.",
+            "zh": "沉迷于；对……上瘾",
+            "note": "to 是介词",
+            "inEssay": "Some are addicted to their mobile phones.",
+            "inEssayZh": "有的人沉迷于手机。"
+          },
+          {
+            "w": "copy",
+            "pos": "v.",
+            "zh": "抄袭；复制",
+            "inEssay": "copy others' homework",
+            "inEssayZh": "抄袭别人的作业"
+          },
+          {
+            "w": "stay up late",
+            "pos": "phr.",
+            "zh": "熬夜；很晚才睡",
+            "inEssay": "stay up late and get up late",
+            "inEssayZh": "晚上熬夜、早上晚起"
+          },
+          {
+            "w": "on the one hand … on the other hand …",
+            "pos": "phr.",
+            "zh": "一方面……另一方面……",
+            "inEssay": "On the one hand",
+            "inEssayZh": "一方面"
+          },
+          {
+            "w": "without sb. around",
+            "pos": "phr.",
+            "zh": "某人不在身边",
+            "inEssay": "without teachers around",
+            "inEssayZh": "没有老师在身边"
+          },
+          {
+            "w": "lack self-control",
+            "pos": "phr.",
+            "zh": "缺乏自制力",
+            "note": "lack 作动词，不加 of",
+            "inEssay": "they lack self-control",
+            "inEssayZh": "他们缺乏自制力"
+          },
+          {
+            "w": "have clear plans for",
+            "pos": "phr.",
+            "zh": "对……有清晰的计划",
+            "inEssay": "they don't have clear plans for their weekends",
+            "inEssayZh": "他们对周末没有清晰的安排"
+          },
+          {
+            "w": "timetable",
+            "pos": "n.",
+            "zh": "时间表；作息表",
+            "inEssay": "make a weekend timetable",
+            "inEssayZh": "制订一份周末作息时间表"
+          },
+          {
+            "w": "go to bed on time",
+            "pos": "phr.",
+            "zh": "按时睡觉",
+            "inEssay": "go to bed on time",
+            "inEssayZh": "按时睡觉"
+          },
+          {
+            "w": "had better do sth.",
+            "pos": "phr.",
+            "zh": "最好做某事",
+            "note": "否定 had better not do",
+            "inEssay": "they had better limit their phone use",
+            "inEssayZh": "他们最好限制用手机的时间"
+          },
+          {
+            "w": "limit … to …",
+            "pos": "phr.",
+            "zh": "把……限制在……",
+            "inEssay": "limit their phone use to one hour a day",
+            "inEssayZh": "把每天用手机的时间限制在一小时以内"
+          },
+          {
+            "w": "on one's own",
+            "pos": "phr.",
+            "zh": "独立地；靠自己",
+            "note": "= by oneself / independently",
+            "inEssay": "finish homework on their own",
+            "inEssayZh": "独立完成作业"
+          },
+          {
+            "w": "besides",
+            "pos": "adv.",
+            "zh": "此外；而且",
+            "inEssay": "Besides, our Student Union will organize",
+            "inEssayZh": "此外，我们学生会将组织"
+          },
+          {
+            "w": "organize",
+            "pos": "v.",
+            "zh": "组织",
+            "inEssay": "organize weekend reading and sports activities",
+            "inEssayZh": "组织周末读书和体育活动"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Recently, we have noticed that some students have bad habits at weekends.",
+            "zh": "最近，我们注意到有些同学在周末存在一些不良习惯。",
+            "pattern": "Recently, we have noticed that + 现象",
+            "note": "“问题—原因—建议”类作文的开头总述句，客观引出问题。迁移：Recently, we have noticed that some students waste a lot of food."
+          },
+          {
+            "en": "Others stay up late and get up late.",
+            "zh": "还有的人晚上熬夜、早上晚起。",
+            "pattern": "Some … Some … Others …",
+            "note": "列举不同人群的不同表现，不点名、很客观。迁移：Some students like reading. Some enjoy sports. Others prefer music."
+          },
+          {
+            "en": "On the one hand, without teachers around, they lack self-control.",
+            "zh": "一方面，没有老师在身边，他们缺乏自制力。",
+            "pattern": "On the one hand, … On the other hand, …",
+            "note": "分析两条原因或两个方面时使用，层次分明。迁移：On the one hand, the Internet helps us learn. On the other hand, it may waste our time."
+          },
+          {
+            "en": "Second, they had better limit their phone use to one hour a day.",
+            "zh": "第二，他们最好把每天用手机的时间限制在一小时以内。",
+            "pattern": "sb. had better do sth. / limit … to …",
+            "note": "提建议时语气委婉，数字让建议具体可行。迁移：You had better limit your screen time to thirty minutes a day."
+          },
+          {
+            "en": "Besides, our Student Union will organize weekend reading and sports activities.",
+            "zh": "此外，我们学生会将组织周末读书和体育活动。",
+            "pattern": "Besides, … will organize …",
+            "note": "在个人建议之外补充集体行动，让建议更全面。迁移：Besides, our class will hold a sports meeting next month."
+          }
+        ],
+        "officialNote": "原卷参考范文正文（不含给出的开头和结尾）117 词，超出“100 词左右”的要求。本范文把三个问题、两条原因和三条建议一一对应地写出，并补上学生会的行动，正文 106 词。",
+        "wordCount": "正文 106 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -5488,9 +6121,9 @@ window.JINAN_PAPERS.push({
           "zh": "欢迎来到我们学校。",
           "words": [
             {
-              "w": "welcome to",
-              "pos": "phr.",
-              "zh": "欢迎来到"
+              "w": "welcome",
+              "pos": "v.",
+              "zh": "欢迎"
             }
           ]
         },
@@ -5506,7 +6139,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "Student Union",
-              "pos": "phr.",
+              "pos": "n.",
               "zh": "学生会"
             }
           ]
@@ -5514,7 +6147,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Today, I'd like to share some ideas about our self-management plans for healthier weekends.",
-          "zh": "今天，我想就我们“让周末更健康”的自我管理计划，和大家分享一些想法。",
+          "zh": "今天，我想和大家分享我们为了让周末过得更健康而制订的自我管理计划。",
           "words": [
             {
               "w": "share",
@@ -5527,6 +6160,11 @@ window.JINAN_PAPERS.push({
               "zh": "自我管理"
             },
             {
+              "w": "plan",
+              "pos": "n.",
+              "zh": "计划"
+            },
+            {
               "w": "healthy",
               "pos": "adj.",
               "zh": "健康的（比较级 healthier）"
@@ -5535,8 +6173,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Recently, we have noticed some worrying weekend habits among a few students.",
-          "zh": "最近，我们注意到少数同学在周末有一些令人担忧的习惯。",
+          "en": "Recently, we have noticed that some students have bad habits at weekends.",
+          "zh": "最近，我们注意到有些同学在周末存在一些不良习惯。",
           "words": [
             {
               "w": "recently",
@@ -5549,59 +6187,39 @@ window.JINAN_PAPERS.push({
               "zh": "注意到"
             },
             {
-              "w": "worrying",
-              "pos": "adj.",
-              "zh": "令人担忧的"
-            },
-            {
               "w": "habit",
               "pos": "n.",
               "zh": "习惯"
+            },
+            {
+              "w": "at weekends",
+              "pos": "phr.",
+              "zh": "在周末"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Some spend hours playing with mobile phones, stay up late, and get up very late.",
-          "zh": "有些同学花好几个小时玩手机，晚上熬夜，早上起得很晚。",
+          "en": "Some are addicted to their mobile phones.",
+          "zh": "有的人沉迷于手机。",
           "words": [
             {
-              "w": "spend hours doing sth",
+              "w": "be addicted to",
               "pos": "phr.",
-              "zh": "花几个小时做某事"
+              "zh": "沉迷于；对……上瘾"
             },
             {
               "w": "mobile phone",
-              "pos": "phr.",
+              "pos": "n.",
               "zh": "手机"
-            },
-            {
-              "w": "stay up late",
-              "pos": "phr.",
-              "zh": "熬夜"
             }
           ]
         },
         {
           "para": 3,
-          "en": "As a result, they fail to finish their homework on time and even copy others' work.",
-          "zh": "结果，他们不能按时完成作业，甚至抄袭别人的作业。",
+          "en": "Some copy others' homework.",
+          "zh": "有的人抄袭别人的作业。",
           "words": [
-            {
-              "w": "as a result",
-              "pos": "phr.",
-              "zh": "结果；因此"
-            },
-            {
-              "w": "fail to do sth",
-              "pos": "phr.",
-              "zh": "未能做某事"
-            },
-            {
-              "w": "on time",
-              "pos": "phr.",
-              "zh": "按时"
-            },
             {
               "w": "copy",
               "pos": "v.",
@@ -5610,85 +6228,121 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "There are mainly two reasons for this.",
-          "zh": "造成这种情况的原因主要有两个。",
+          "para": 3,
+          "en": "Others stay up late and get up late.",
+          "zh": "还有的人晚上熬夜、早上晚起。",
           "words": [
             {
-              "w": "mainly",
-              "pos": "adv.",
-              "zh": "主要地"
+              "w": "stay up late",
+              "pos": "phr.",
+              "zh": "熬夜；很晚才睡"
             },
             {
-              "w": "reason",
-              "pos": "n.",
-              "zh": "原因"
+              "w": "get up",
+              "pos": "phr.",
+              "zh": "起床"
             }
           ]
         },
         {
           "para": 4,
-          "en": "First, without teachers' supervision at home, some students lack self-control and clear plans.",
-          "zh": "第一，在家里没有老师的监督，一些同学缺乏自控力，也没有清晰的计划。",
+          "en": "Why does this happen?",
+          "zh": "为什么会出现这种情况呢？",
           "words": [
             {
-              "w": "supervision",
-              "pos": "n.",
-              "zh": "监督；管理"
+              "w": "happen",
+              "pos": "v.",
+              "zh": "发生"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "On the one hand, without teachers around, they lack self-control.",
+          "zh": "一方面，没有老师在身边，他们缺乏自制力。",
+          "words": [
+            {
+              "w": "on the one hand",
+              "pos": "phr.",
+              "zh": "一方面"
+            },
+            {
+              "w": "around",
+              "pos": "adv.",
+              "zh": "在附近；在身边"
             },
             {
               "w": "lack",
               "pos": "v.",
-              "zh": "缺乏"
+              "zh": "缺乏；缺少"
             },
             {
               "w": "self-control",
               "pos": "n.",
-              "zh": "自控力"
+              "zh": "自制力"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Second, heavy study pressure makes them want to relax blindly online.",
-          "zh": "第二，繁重的学习压力使他们想在网上盲目地放松。",
+          "en": "On the other hand, they don't have clear plans for their weekends.",
+          "zh": "另一方面，他们对周末没有清晰的安排。",
           "words": [
             {
-              "w": "pressure",
-              "pos": "n.",
-              "zh": "压力（study pressure 学习压力）"
+              "w": "on the other hand",
+              "pos": "phr.",
+              "zh": "另一方面"
             },
             {
-              "w": "relax",
-              "pos": "v.",
-              "zh": "放松"
-            },
-            {
-              "w": "blindly",
-              "pos": "adv.",
-              "zh": "盲目地"
+              "w": "clear",
+              "pos": "adj.",
+              "zh": "清晰的；明确的"
             }
           ]
         },
         {
           "para": 5,
-          "en": "To solve these problems, I suggest making a clear weekend timetable and limiting screen time to one hour a day.",
-          "zh": "为了解决这些问题，我建议制定一份清晰的周末时间表，并把每天看屏幕的时间限制在一小时。",
+          "en": "Here are our suggestions.",
+          "zh": "下面是我们的建议。",
           "words": [
             {
-              "w": "solve",
-              "pos": "v.",
-              "zh": "解决"
-            },
-            {
-              "w": "suggest doing sth",
-              "pos": "phr.",
-              "zh": "建议做某事"
-            },
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "First, students should make a weekend timetable and go to bed on time.",
+          "zh": "第一，同学们应该制订一份周末作息时间表，并按时睡觉。",
+          "words": [
             {
               "w": "timetable",
               "pos": "n.",
-              "zh": "时间表"
+              "zh": "时间表；作息表"
+            },
+            {
+              "w": "go to bed",
+              "pos": "phr.",
+              "zh": "上床睡觉"
+            },
+            {
+              "w": "on time",
+              "pos": "phr.",
+              "zh": "按时；准时"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Second, they had better limit their phone use to one hour a day.",
+          "zh": "第二，他们最好把每天用手机的时间限制在一小时以内。",
+          "words": [
+            {
+              "w": "had better do sth.",
+              "pos": "phr.",
+              "zh": "最好做某事"
             },
             {
               "w": "limit ... to ...",
@@ -5696,16 +6350,33 @@ window.JINAN_PAPERS.push({
               "zh": "把……限制在……"
             },
             {
-              "w": "screen time",
-              "pos": "phr.",
-              "zh": "屏幕使用时间"
+              "w": "use",
+              "pos": "n.",
+              "zh": "使用"
             }
           ]
         },
         {
           "para": 5,
-          "en": "Besides, our Student Union can organize weekend reading and sports check-in groups so that students encourage one another and build healthier habits together.",
-          "zh": "此外，我们学生会可以组织周末阅读和运动打卡小组，让同学们互相鼓励，一起养成更健康的习惯。",
+          "en": "Third, they should finish homework on their own.",
+          "zh": "第三，他们应该独立完成作业。",
+          "words": [
+            {
+              "w": "finish",
+              "pos": "v.",
+              "zh": "完成"
+            },
+            {
+              "w": "on one's own",
+              "pos": "phr.",
+              "zh": "独立地；靠自己"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Besides, our Student Union will organize weekend reading and sports activities.",
+          "zh": "此外，我们学生会将组织周末读书和体育活动。",
           "words": [
             {
               "w": "besides",
@@ -5718,24 +6389,9 @@ window.JINAN_PAPERS.push({
               "zh": "组织"
             },
             {
-              "w": "check-in",
+              "w": "activity",
               "pos": "n.",
-              "zh": "打卡；签到"
-            },
-            {
-              "w": "so that",
-              "pos": "phr.",
-              "zh": "以便；为了"
-            },
-            {
-              "w": "encourage",
-              "pos": "v.",
-              "zh": "鼓励"
-            },
-            {
-              "w": "one another",
-              "pos": "phr.",
-              "zh": "互相"
+              "zh": "活动"
             }
           ]
         },
@@ -5745,21 +6401,21 @@ window.JINAN_PAPERS.push({
           "zh": "感谢大家的聆听！",
           "words": [
             {
-              "w": "thank you for doing sth",
+              "w": "thank you for doing sth.",
               "pos": "phr.",
-              "zh": "感谢你做某事"
+              "zh": "感谢你（们）做某事"
             }
           ]
         },
         {
           "para": 6,
           "en": "We welcome your advice.",
-          "zh": "欢迎大家提出宝贵建议。",
+          "zh": "欢迎大家提出宝贵意见。",
           "words": [
             {
               "w": "advice",
               "pos": "n.",
-              "zh": "建议"
+              "zh": "建议；意见（不可数）"
             }
           ]
         }
@@ -5768,37 +6424,38 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "假定你是校学生会主席李华，恰逢英国友好学校师生代表团来校访问交流，你将在“校园学生自治工作分享会”上发言。请你结合以下要点写一篇英文发言稿：\n1. 客观介绍目前部分同学存在的周末沉迷手机、抄袭作业、作息不规律等问题；\n2. 分析上述问题产生的主要原因；\n3. 提出你的改进建议。\n注意：\n1. 词数 100 词左右（开头和结尾已给出，不计入总词数）；\n2. 可适当发挥，使行文连贯、有说服力；\n3. 不得出现真实的人名、校名等相关信息。\n\nDear friends,\n    Welcome to our school. I'm Li Hua, president of the Student Union. Today, I'd like to share some ideas about our self-management plans for healthier weekends.\n________________________________________________________________________\n    Thank you for listening! We welcome your advice.",
-          "answer": "Dear friends,\n\n    Welcome to our school. I'm Li Hua, president of the Student Union. Today, I'd like to share some ideas about our self-management plans for healthier weekends.\n\n    Recently, we have noticed some worrying weekend habits among a few students. Some spend hours playing with mobile phones, stay up late, and get up very late. As a result, they fail to finish their homework on time and even copy others' work.\n\n    There are mainly two reasons for this. First, without teachers' supervision at home, some students lack self-control and clear plans. Second, heavy study pressure makes them want to relax blindly online.\n\n    To solve these problems, I suggest making a clear weekend timetable and limiting screen time to one hour a day. Besides, our Student Union can organize weekend reading and sports check-in groups so that students encourage one another and build healthier habits together.\n\n    Thank you for listening! We welcome your advice.",
+          "answer": "Dear friends,\n    Welcome to our school. I'm Li Hua, president of the Student Union. Today, I'd like to share some ideas about our self-management plans for healthier weekends.\n    Recently, we have noticed that some students have bad habits at weekends. Some are addicted to their mobile phones. Some copy others' homework. Others stay up late and get up late.\n    Why does this happen? On the one hand, without teachers around, they lack self-control. On the other hand, they don't have clear plans for their weekends.\n    Here are our suggestions. First, students should make a weekend timetable and go to bed on time. Second, they had better limit their phone use to one hour a day. Third, they should finish homework on their own. Besides, our Student Union will organize weekend reading and sports activities.\n    Thank you for listening! We welcome your advice.",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《周末自我管理》发言稿 · 满分攻略",
+        "title": "书面表达《健康周末 · 学生自我管理》· 发言稿写作讲义",
         "corePoints": [
-          "审题：文体是发言稿（开头和结尾已给出），身份是学生会主席李华，听众是英国友好学校的师生；三个要点缺一不可——① 现状（周末沉迷手机、抄袭作业、作息不规律）；② 原因；③ 改进建议。",
-          "结构（正文三段）：现象段 Recently, we have noticed ... Some ... As a result, ... → 原因段 There are mainly two reasons for this. First, ... Second, ... → 建议段 To solve these problems, I suggest ... Besides, ...",
-          "高分句型：spend hours doing sth；fail to do sth；without ..., some students lack ...；make sb want to do sth；I suggest doing sth；limit ... to ...；so that ... 引导目的状语从句。",
-          "范文亮点：As a result / First / Second / Besides 等连接词使层次清楚；把“沉迷手机、熬夜晚起、抄作业”串成因果链；原因从“缺少监督、缺乏自控”和“学习压力大”两方面分析；建议具体可行（时间表 + 限制屏幕时间 + 打卡小组）。",
-          "语气得体：面对外宾的发言稿要客观、积极，说 a few students 而不夸大问题，结尾欢迎对方提建议。"
+          "审题：学生会主席李华在“校园学生自治工作分享会”上面向来访的英国师生发言，开头一段和结尾一句已给出（不计入词数）。三个要点：① 客观介绍部分同学周末沉迷手机、抄袭作业、作息不规律等问题；② 分析原因；③ 提出改进建议。不得出现真实的人名、校名。",
+          "结构（问题 → 原因 → 建议）：Recently, we have noticed that some students have bad habits at weekends. Some … Some … Others … → Why does this happen? On the one hand … On the other hand … → Here are our suggestions. First … Second … Third … Besides …。",
+          "客观：用 some students / Some … Some … Others …，不夸大、不点名；建议与问题一一对应：作息 → timetable + go to bed on time；手机 → limit their phone use to one hour a day；抄作业 → finish homework on their own；再加学生会行动 → organize weekend reading and sports activities。",
+          "时态：现状和建议用一般现在时；“最近注意到”用 have noticed；学生会的计划用 will organize。",
+          "易错点：be addicted to（to 是介词）；others' homework；Why does this happen?；lack self-control（不加 of）；had better do（不加 to）；limit … to …。"
         ],
         "vocabulary": [
           "self-management 自我管理",
           "Student Union 学生会",
-          "worrying 令人担忧的",
-          "mobile phone 手机",
+          "notice 注意到",
+          "at weekends 在周末",
+          "be addicted to 沉迷于",
+          "copy 抄袭",
           "stay up late 熬夜",
-          "copy others' work 抄袭别人的作业",
-          "supervision 监督",
-          "lack 缺乏",
-          "self-control 自控力",
-          "study pressure 学习压力",
+          "on the one hand … on the other hand … 一方面……另一方面……",
+          "lack self-control 缺乏自制力",
           "timetable 时间表",
-          "screen time 屏幕使用时间",
-          "organize 组织",
-          "check-in 打卡",
-          "encourage one another 互相鼓励"
+          "go to bed on time 按时睡觉",
+          "had better do 最好做……",
+          "limit … to … 把……限制在……",
+          "on one's own 独立地",
+          "besides 此外",
+          "organize 组织"
         ],
-        "tips": "范文正文约 120 词，考场上控制在 100 词左右即可：三个要点各写 2–3 句，原因和建议都用 First / Second 或 Besides 分层。开头和结尾已给出，不要重复抄写；文中不要出现真实的人名、校名。"
+        "tips": "“问题—原因—建议”类发言稿，建议一定要和问题对上号，这样最有说服力。用 Why does this happen? 过渡到原因，用 First / Second / Third / Besides 列建议。开头和结尾照抄，正文以 90–110 词为宜。"
       }
     }
   ]

@@ -1047,6 +1047,13 @@ window.JINAN_PAPERS.push({
               "be open 开放",
               "from ... to ... 从……到……"
             ]
+          },
+          "stemZh": "“减压区”在什么时候向学生开放？",
+          "optionsZh": {
+            "A": "星期日下午 3:00。",
+            "B": "星期二上午 8:00。",
+            "C": "星期五下午 2:00。",
+            "D": "星期一下午 6:00。"
           }
         },
         {
@@ -1083,6 +1090,13 @@ window.JINAN_PAPERS.push({
               "sign up 报名",
               "ahead of time 提前"
             ]
+          },
+          "stemZh": "学生怎样才能进入减压区？",
+          "optionsZh": {
+            "A": "通过打电话。",
+            "B": "通过询问学校的老师。",
+            "C": "通过提前报名。",
+            "D": "通过随时直接过来。"
           }
         },
         {
@@ -1119,6 +1133,13 @@ window.JINAN_PAPERS.push({
               "building blocks 积木",
               "calm v. 使平静"
             ]
+          },
+          "stemZh": "学生在减压区里可以做什么活动？",
+          "optionsZh": {
+            "A": "涂色。",
+            "B": "参加数学考试。",
+            "C": "大声播放音乐。",
+            "D": "享用丰盛的晚餐。"
           }
         },
         {
@@ -1155,6 +1176,13 @@ window.JINAN_PAPERS.push({
               "group discussion 小组讨论",
               "freely 随意地"
             ]
+          },
+          "stemZh": "我们可以从短文中了解到什么？",
+          "optionsZh": {
+            "A": "学生在减压区里可以随意使用手机。",
+            "B": "减压区只在上学日开放。",
+            "C": "学生去之前需要预订座位。",
+            "D": "减压区是用来进行小组讨论的。"
           }
         },
         {
@@ -1190,6 +1218,13 @@ window.JINAN_PAPERS.push({
               "club 社团；俱乐部",
               "take a short break 短暂休息一下"
             ]
+          },
+          "stemZh": "这篇文字主要是为了______。",
+          "optionsZh": {
+            "A": "介绍一个新的学校社团",
+            "B": "邀请学生们来减压区",
+            "C": "告诉学生们好的学习方法",
+            "D": "让学生们打扫图书馆"
           }
         }
       ],
@@ -1553,6 +1588,13 @@ window.JINAN_PAPERS.push({
               "several times a week 每周几次",
               "enjoyable 令人愉快的"
             ]
+          },
+          "stemZh": "在第 1 段中，作者和他的孩子们做了什么？",
+          "optionsZh": {
+            "A": "他们沿着小路散步。",
+            "B": "他们捡垃圾。",
+            "C": "他们开车绕着湖转。",
+            "D": "他们准备了大袋子。"
           }
         },
         {
@@ -1589,6 +1631,13 @@ window.JINAN_PAPERS.push({
               "be littered with 到处散落着……",
               "waste n. 废物；垃圾"
             ]
+          },
+          "stemZh": "那年秋天，那条小路出了什么问题？",
+          "optionsZh": {
+            "A": "路上满是垃圾。",
+            "B": "路被树木挡住了。",
+            "C": "路上覆盖着树叶。",
+            "D": "路上全是汽车。"
           }
         },
         {
@@ -1624,6 +1673,13 @@ window.JINAN_PAPERS.push({
               "less so 没那么……（so 代替前文的形容词）",
               "refer to 指代"
             ]
+          },
+          "stemZh": "第 3 段中画线词“it”指的是什么？",
+          "optionsZh": {
+            "A": "汽车。",
+            "B": "湖。",
+            "C": "太阳。",
+            "D": "垃圾。"
           }
         },
         {
@@ -1660,6 +1716,13 @@ window.JINAN_PAPERS.push({
               "do one's part 尽自己的一份力",
               "give back 回馈"
             ]
+          },
+          "stemZh": "最后一段的目的是什么？",
+          "optionsZh": {
+            "A": "讲述一个人生故事。",
+            "B": "解决乱扔垃圾的问题。",
+            "C": "展示湖的美丽。",
+            "D": "号召我们让世界变得更美好。"
           }
         },
         {
@@ -1696,6 +1759,13 @@ window.JINAN_PAPERS.push({
               "hard-working 勤奋的",
               "brave 勇敢的"
             ]
+          },
+          "stemZh": "哪个词最能描述作者？",
+          "optionsZh": {
+            "A": "有礼貌的。",
+            "B": "勤奋的。",
+            "C": "乐于助人的。",
+            "D": "勇敢的。"
           }
         }
       ],
@@ -2224,6 +2294,13 @@ window.JINAN_PAPERS.push({
               "enable sb./sth. to do 使……能够做",
               "transport v. 运输"
             ]
+          },
+          "stemZh": "农民们为什么更喜欢 Cavendish 香蕉？",
+          "optionsZh": {
+            "A": "它们长得快得多。",
+            "B": "它们味道好，而且便于运输。",
+            "C": "它们没有种子。",
+            "D": "它们能阻止严重的病害。"
           }
         },
         {
@@ -2260,6 +2337,13 @@ window.JINAN_PAPERS.push({
               "offshoot n. 分枝",
               "copy n. 复制品"
             ]
+          },
+          "stemZh": "第 3 段中画线词“clone”的意思是______。",
+          "optionsZh": {
+            "A": "一个复制品",
+            "B": "一个模型",
+            "C": "一种类型",
+            "D": "一个对象；一个主题"
           }
         },
         {
@@ -2296,6 +2380,13 @@ window.JINAN_PAPERS.push({
               "disappear v. 消失",
               "shelf n. 货架（复数 shelves）"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项陈述是正确的？",
+          "optionsZh": {
+            "A": "香蕉将在科幻电影中消失。",
+            "B": "过去香蕉的事例给了我们警示。",
+            "C": "人们种香蕉只是为了赚钱。",
+            "D": "农民们不再种植 Gros Michel 香蕉了。"
           }
         },
         {
@@ -2332,6 +2423,13 @@ window.JINAN_PAPERS.push({
               "replacement n. 替代品",
               "certain adj. 某种"
             ]
+          },
+          "stemZh": "我们可以从短文中推断出什么？",
+          "optionsZh": {
+            "A": "香蕉病害永远都不可能得到控制。",
+            "B": "只依赖一种香蕉是有风险的。",
+            "C": "人类将来永远不会失去香蕉。",
+            "D": "如今世界上所有香蕉的基因都相同。"
           }
         },
         {
@@ -2367,6 +2465,13 @@ window.JINAN_PAPERS.push({
               "in danger 处于危险中",
               "disappear v. 消失"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "如何种好香蕉",
+            "B": "两种香蕉的故事",
+            "C": "地球上最受欢迎的水果",
+            "D": "香蕉：面临消失的危险？"
           }
         }
       ],
@@ -2905,6 +3010,13 @@ window.JINAN_PAPERS.push({
               "survive v. 存活",
               "survival rate 存活率"
             ]
+          },
+          "stemZh": "在第 2 段中，作者使用数字九和六主要是为了______。",
+          "optionsZh": {
+            "A": "说明小鼠幼崽确切的出生时间",
+            "B": "解释新生小鼠的生活环境",
+            "C": "证明存活情况处于正常水平",
+            "D": "比较类似太空研究的不同结果"
           }
         },
         {
@@ -2941,6 +3053,13 @@ window.JINAN_PAPERS.push({
               "supply n. 补给品",
               "schedule n. 日程"
             ]
+          },
+          "stemZh": "为什么在这次太空任务中使用了豆奶？",
+          "optionsZh": {
+            "A": "它可以安全地替代小鼠的食物。",
+            "B": "它被留作空间站日常检测之用。",
+            "C": "它大大改善了小鼠的健康状况。",
+            "D": "它帮助缩短了小鼠在太空停留的时间。"
           }
         },
         {
@@ -2977,6 +3096,13 @@ window.JINAN_PAPERS.push({
               "condition n. 状况",
               "make changes 作出调整"
             ]
+          },
+          "stemZh": "下列哪一项可以填入空白处？",
+          "optionsZh": {
+            "A": "更改人工智能系统，以便更好地追踪它们",
+            "B": "迅速检查它们的状况并作出调整",
+            "C": "给它们提供更多的豆奶吃",
+            "D": "立即向空间站运送新的食物"
           }
         },
         {
@@ -3013,6 +3139,13 @@ window.JINAN_PAPERS.push({
               "short-term 短期的",
               "whether conj. 是否"
             ]
+          },
+          "stemZh": "我们可以从最后一段推断出什么？",
+          "optionsZh": {
+            "A": "科学家们将只关注幼崽的长期生长发育。",
+            "B": "这些小鼠幼崽肯定很快就会生下自己的后代。",
+            "C": "短期太空旅行对所有生物都没有影响。",
+            "D": "这项任务有助于研究长期太空旅行的影响。"
           }
         },
         {
@@ -3049,6 +3182,13 @@ window.JINAN_PAPERS.push({
               "experiment n. 实验",
               "biology n. 生物学"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "为太空动物创造了新的喂养方式。",
+            "B": "一项太空小鼠实验取得了巨大成就。",
+            "C": "人工智能系统掌控着空间站的日常工作。",
+            "D": "太空旅行对生物没有影响。"
           }
         }
       ],
@@ -3092,31 +3232,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "This is how exams help learning."
+          "text": "This is how exams help learning.",
+          "zh": "这就是考试促进学习的方式。"
         },
         {
           "key": "B",
-          "text": "It turned out to be a valuable experience."
+          "text": "It turned out to be a valuable experience.",
+          "zh": "结果证明，这是一段宝贵的经历。"
         },
         {
           "key": "C",
-          "text": "There were different reasons why I gave it up."
+          "text": "There were different reasons why I gave it up.",
+          "zh": "我放弃它有各种不同的原因。"
         },
         {
           "key": "D",
-          "text": "Lifelong learning is necessary for everyone."
+          "text": "Lifelong learning is necessary for everyone.",
+          "zh": "终身学习对每个人来说都是必要的。"
         },
         {
           "key": "E",
-          "text": "Studying physics started my passion for learning."
+          "text": "Studying physics started my passion for learning.",
+          "zh": "学习物理点燃了我对学习的热情。"
         },
         {
           "key": "F",
-          "text": "I tried many ways to keep my learning passion."
+          "text": "I tried many ways to keep my learning passion.",
+          "zh": "我尝试了很多方法来保持我的学习热情。"
         },
         {
           "key": "G",
-          "text": "Ying shares his experience as a lifelong learner today."
+          "text": "Ying shares his experience as a lifelong learner today.",
+          "zh": "今天，Ying 来分享他作为一名终身学习者的经历。"
         }
       ],
       "translation": [
@@ -3846,6 +3993,13 @@ window.JINAN_PAPERS.push({
               "win the first prize 获得一等奖",
               "speech contest 演讲比赛"
             ]
+          },
+          "stemZh": "第 46 空：A：嗨，张伟！你今天看起来这么开心。______\nB：嗨，李军！我刚在英语演讲比赛中得了一等奖。",
+          "optionsZh": {
+            "A": "你怎么了？",
+            "B": "你在做什么？",
+            "C": "发生什么事了？",
+            "D": "那个用英语怎么说？"
           }
         },
         {
@@ -3881,6 +4035,13 @@ window.JINAN_PAPERS.push({
               "prepare for 为……做准备",
               "a whole month 整整一个月"
             ]
+          },
+          "stemZh": "第 47 空：A：祝贺你！______\nB：我为它准备了整整一个月。",
+          "optionsZh": {
+            "A": "你为它准备了多长时间？",
+            "B": "你什么时候开始的？",
+            "C": "谁帮了你？",
+            "D": "你在哪里做的演讲？"
           }
         },
         {
@@ -3916,6 +4077,13 @@ window.JINAN_PAPERS.push({
               "the importance of ……的重要性",
               "traditional Chinese culture 中国传统文化"
             ]
+          },
+          "stemZh": "第 48 空：A：______\nB：我讲的是保护中国传统文化的重要性。",
+          "optionsZh": {
+            "A": "你讲了多长时间？",
+            "B": "你的演讲是关于什么的？",
+            "C": "你为什么参加它？",
+            "D": "有多少人听了？"
           }
         },
         {
@@ -3951,6 +4119,13 @@ window.JINAN_PAPERS.push({
               "at first 起初",
               "calm down 平静下来"
             ]
+          },
+          "stemZh": "第 49 空：A：这个题目很好。______\nB：我一开始有点紧张，但后来就平静下来了。",
+          "optionsZh": {
+            "A": "你喜欢它吗？",
+            "B": "演讲的时候你感觉怎么样？",
+            "C": "老师说了什么？",
+            "D": "它难吗？"
           }
         },
         {
@@ -3986,6 +4161,13 @@ window.JINAN_PAPERS.push({
               "be proud of 为……感到骄傲",
               "It's up to you. 由你决定。"
             ]
+          },
+          "stemZh": "第 50 空：A：你做得太棒了！______\nB：谢谢！",
+          "optionsZh": {
+            "A": "由你决定。",
+            "B": "我为你感到骄傲。",
+            "C": "你说得对。",
+            "D": "你很幸运。"
           }
         }
       ],
@@ -4416,6 +4598,13 @@ window.JINAN_PAPERS.push({
               "open oneself up to 向……敞开",
               "receive v. 接受；收到"
             ]
+          },
+          "stemZh": "第 51 空：当你心怀感激时，你就会______自己，去接受生活中的各种美好事物。",
+          "optionsZh": {
+            "A": "给予；（give up）放弃",
+            "B": "挑选；（pick up）捡起",
+            "C": "打开；（open up）敞开",
+            "D": "醒来；（wake up）醒来，叫醒"
           }
         },
         {
@@ -4451,6 +4640,13 @@ window.JINAN_PAPERS.push({
               "almost adv. 几乎",
               "so far 到目前为止"
             ]
+          },
+          "stemZh": "第 52 空：你几乎可以得到你想要的一切，______。",
+          "optionsZh": {
+            "A": "按时；准时",
+            "B": "毕竟；终究",
+            "C": "起初；起先",
+            "D": "到目前为止"
           }
         },
         {
@@ -4486,6 +4682,13 @@ window.JINAN_PAPERS.push({
               "alive adj. 活着的",
               "lively adj. 活泼的"
             ]
+          },
+          "stemZh": "第 53 空：如果你想要痊愈，那就先从感恩自己仍然______开始吧。",
+          "optionsZh": {
+            "A": "活着的",
+            "B": "活泼的；有活力的",
+            "C": "可爱的",
+            "D": "独自的；单独的"
           }
         },
         {
@@ -4521,6 +4724,13 @@ window.JINAN_PAPERS.push({
               "importance n. 重要性",
               "in a word 总之"
             ]
+          },
+          "stemZh": "第 54 空：这就是感恩的重要性______所在：总之，它让______变得更美好。",
+          "optionsZh": {
+            "A": "为什么",
+            "B": "如何；怎样",
+            "C": "在哪里；……的地方（引导从句）",
+            "D": "什么"
           }
         },
         {
@@ -4556,6 +4766,13 @@ window.JINAN_PAPERS.push({
               "relationship n. 关系",
               "make sth. better 使……变得更好"
             ]
+          },
+          "stemZh": "第 55 空：总之，它让______变得更美好。",
+          "optionsZh": {
+            "A": "健康",
+            "B": "生活；生命",
+            "C": "学习；研究",
+            "D": "和平；平静"
           }
         },
         {
@@ -4591,6 +4808,13 @@ window.JINAN_PAPERS.push({
               "favorite adj. 最喜欢的",
               "writing n. 作品"
             ]
+          },
+          "stemZh": "第 56 空：我最喜欢的______之一是“如果你学会更多地珍惜你已经拥有的，……”",
+          "optionsZh": {
+            "A": "作品；著作（writing 的复数）",
+            "B": "读物；阅读材料（reading 的复数）",
+            "C": "听证会；听力（hearing 的复数）",
+            "D": "格言；谚语（saying 的复数）"
           }
         },
         {
@@ -4625,6 +4849,13 @@ window.JINAN_PAPERS.push({
               "appreciate v. 珍惜；感激",
               "find oneself doing 发现自己（处于某种状态）"
             ]
+          },
+          "stemZh": "第 57 空：……你就会发现自己拥有______值得珍惜的东西。",
+          "optionsZh": {
+            "A": "更少的（little 的比较级）",
+            "B": "更多的（many / much 的比较级）",
+            "C": "许多的；大量的",
+            "D": "很少的；几乎没有的"
           }
         },
         {
@@ -4660,6 +4891,13 @@ window.JINAN_PAPERS.push({
               "go a long way 大有帮助",
               "congratulate sb. on sth. 祝贺某人某事"
             ]
+          },
+          "stemZh": "第 58 空：哪怕只是一句“谢谢你出现在我的生命中”或“我______有你在我身边”这样简短的话，也能起到很大的作用。",
+          "optionsZh": {
+            "A": "祝贺",
+            "B": "记得；记住",
+            "C": "感激；欣赏",
+            "D": "想象"
           }
         },
         {
@@ -4695,6 +4933,13 @@ window.JINAN_PAPERS.push({
               "instead adv. 反而；代替",
               "therefore adv. 因此"
             ]
+          },
+          "stemZh": "第 59 空：它会让对方感觉很好。______，它会让你自己感觉更好！",
+          "optionsZh": {
+            "A": "此外；而且",
+            "B": "然而",
+            "C": "相反；代替",
+            "D": "因此"
           }
         },
         {
@@ -4730,6 +4975,13 @@ window.JINAN_PAPERS.push({
               "spill v. 洒出",
               "all over 到处；遍及"
             ]
+          },
+          "stemZh": "第 60 空：所以，______你弟弟在你正要出门上学之前，把牛奶洒得你新衬衫上到处都是，但他总能逗得你哈哈大笑……",
+          "optionsZh": {
+            "A": "也许；可能",
+            "B": "尤其；特别",
+            "C": "简单地；仅仅",
+            "D": "确实；的确"
           }
         },
         {
@@ -4765,6 +5017,13 @@ window.JINAN_PAPERS.push({
               "look like 看起来像",
               "lucky adj. 幸运的"
             ]
+          },
+          "stemZh": "第 61 空：……但他总能逗得你哈哈大笑，让你______世界上最幸运的姐姐。",
+          "optionsZh": {
+            "A": "感觉像；想要",
+            "B": "看起来像",
+            "C": "带回；使回忆起",
+            "D": "追赶"
           }
         },
         {
@@ -4800,6 +5059,13 @@ window.JINAN_PAPERS.push({
               "commitment n. 承诺",
               "strongly adv. 强烈地"
             ]
+          },
+          "stemZh": "第 62 空：我强烈______你在接下来的一周里对自己作出一个承诺。",
+          "optionsZh": {
+            "A": "建议；劝告",
+            "B": "允许",
+            "C": "期待；期望",
+            "D": "鼓励"
           }
         },
         {
@@ -4836,6 +5102,13 @@ window.JINAN_PAPERS.push({
               "think of 想到；想出",
               "at least 至少"
             ]
+          },
+          "stemZh": "第 63 空：下定决心每天早上______，并想出至少 5 件你为之______的事。",
+          "optionsZh": {
+            "A": "出现；露面",
+            "B": "醒来；起床",
+            "C": "打电话给；召集",
+            "D": "赶快"
           }
         },
         {
@@ -4871,6 +5144,13 @@ window.JINAN_PAPERS.push({
               "be responsible for 对……负责",
               "be thirsty for 渴望"
             ]
+          },
+          "stemZh": "第 64 空：……并想出至少 5 件你为之______的事。",
+          "optionsZh": {
+            "A": "感激的",
+            "B": "口渴的；渴望的",
+            "C": "负责的",
+            "D": "可耻的；羞愧的"
           }
         },
         {
@@ -4906,6 +5186,13 @@ window.JINAN_PAPERS.push({
               "renew v. 使焕然一新",
               "completely adv. 完全地"
             ]
+          },
+          "stemZh": "第 65 空：30 天后，你会感觉自己焕然一新。这就是感恩的______！",
+          "optionsZh": {
+            "A": "习惯",
+            "B": "魔力；魔法",
+            "C": "规则",
+            "D": "计划"
           }
         }
       ],
@@ -5707,7 +5994,359 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头已给出，不计入总词数）",
       "passage": "学生心理健康是全社会共同关心的话题。为了帮助学生调节情绪，缓解学习压力，以积极的心态迎接生活中的每一次挑战，你校开设了“阳光成长”心理社团（\"Sunny Growth\" psychological club）。假如你是校英语广播站的播音员，请你写一篇播音稿，介绍该社团并邀请大家积极加入。\n写作要求：1. 说明该社团成立的原因；2. 介绍该社团的活动（不少于三种）。\n注意：词数 100 词左右，开头已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Boys and girls,\n    Welcome to our school English radio station. Today, I'd like to introduce our \"Sunny Growth\" psychological club to all of you. As middle school students, we often face stress from exams and emotional ups and downs. To help us manage our feelings, reduce pressure, and face challenges in our life with a positive attitude, our school has started this warm club.\n    So what activities does the club offer? First, we hold weekly \"Heart-to-Heart Talks\" where everyone can share their worries freely. Second, there are relaxing activities like deep breathing exercises and short meditation practices. Third, we organize creative art workshops, such as drawing or keeping an emotion diary. Besides, fun team games and role-play are also included to help us build confidence and friendship.\n    In short, \"Sunny Growth\" is like a warm home for our minds. Come and join us on Friday afternoon! Let's grow together under the sunshine and face each day with a bright smile. Thank you!",
+      "modelEssay": "Boys and girls,\n    Today I'd like to introduce our \"Sunny Growth\" psychological club to you.\n    Nowadays, many students feel stressed because of heavy schoolwork. That's why our school has set up this club. It aims to help us manage our emotions, reduce pressure and face every challenge in life with a positive attitude.\n    The club offers various activities. First, you can share your worries with teachers in heart-to-heart talks. Second, you can learn to relax by listening to music and doing deep breathing. Third, team games help you build confidence and make friends.\n    Come and join us! Let's grow up happily in the sunshine together. Thank you!",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 广播稿（校园英语广播站）：本质是“介绍社团（成立原因 + 活动）+ 发出邀请”",
+          "audience": "全校同学（广播的听众）——要让他们听明白社团为什么成立、有哪些活动，并且愿意加入",
+          "person": "播音员面向全校同学说话：介绍社团用 our school / the club / it；对听众说活动用 you（you can …）；号召时用 us / Let's，拉近和听众的距离",
+          "tense": "以一般现在时为主（feel, aims, offers, help），因为介绍的是现状和社团的日常活动；“学校已经成立了这个社团”用现在完成时 has set up（社团已经成立，现在就能加入）；邀请用祈使句 Come and join us! 和 Let's …",
+          "wordLimit": "词数 100 词左右，按 90–110 词把握。题目注明“开头已给出，不计入总词数”，但本站收录的原题没有保留所给的开头；范文的称呼和开场句按广播稿格式自拟，稳妥起见全部计入：全文 107 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "广播稿开场：称呼听众，点明要介绍的社团",
+              "quote": [
+                "Boys and girls,",
+                "Today I'd like to introduce our \"Sunny Growth\" psychological club to you."
+              ]
+            },
+            {
+              "point": "写作要求 1：说明该社团成立的原因",
+              "quote": [
+                "Nowadays, many students feel stressed because of heavy schoolwork.",
+                "That's why our school has set up this club.",
+                "It aims to help us manage our emotions, reduce pressure and face every challenge in life with a positive attitude."
+              ]
+            },
+            {
+              "point": "写作要求 2：介绍该社团的活动（不少于三种）",
+              "quote": [
+                "First, you can share your worries with teachers in heart-to-heart talks.",
+                "Second, you can learn to relax by listening to music and doing deep breathing.",
+                "Third, team games help you build confidence and make friends."
+              ]
+            },
+            {
+              "point": "题干任务：邀请大家积极加入",
+              "quote": [
+                "Come and join us!",
+                "Let's grow up happily in the sunshine together."
+              ]
+            }
+          ],
+          "notes": [
+            "题目注明“开头已给出”，但本站题面中看不到所给的开头。考场上若试卷印有开头，照抄后从下一句接着写即可；范文按广播稿常见格式自拟了称呼（Boys and girls,）和开场句，并把它们计入词数。",
+            "“不少于三种”活动是硬性要求：用 First / Second / Third 清楚列出三种，每种一句话写清“做什么、有什么用”，阅卷老师一眼就能数清。",
+            "“邀请大家积极加入”不在两条写作要求里，而藏在题干中（介绍该社团并邀请大家积极加入），最容易漏写：结尾一定要有 Come and join us! 这样的邀请。",
+            "成立原因要对应题干的三层意思：调节情绪（manage our emotions）、缓解学习压力（reduce pressure）、以积极心态迎接每一次挑战（face every challenge in life with a positive attitude）。",
+            "广播稿是“说给人听的”：开头要有称呼，结尾要有 Thank you!；句子不宜太长，多用 you / us / Let's，口吻亲切。",
+            "不得出现真实的人名、校名：说 our school 即可。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 部分 · 称呼 + 开场（1 行 + 1 句）",
+            "content": "Boys and girls, / Today I'd like to introduce our \"Sunny Growth\" psychological club to you.",
+            "purpose": "广播稿格式：先称呼听众，再一句话点明今天的话题。"
+          },
+          {
+            "part": "第 2 段 · 成立原因（3 句，约 40 词）",
+            "content": "现状（许多同学因课业繁重压力大）→ That's why 引出“学校成立了社团”→ It aims to … 说明社团的三个目的。",
+            "purpose": "完成写作要求 1；先讲“问题”，再讲“成立”，最后讲“目的”，因果清楚。"
+          },
+          {
+            "part": "第 3 段 · 社团活动（4 句，约 40 词）",
+            "content": "总起句 The club offers various activities. → First（谈心会）→ Second（听音乐、深呼吸放松）→ Third（团体游戏）。",
+            "purpose": "完成写作要求 2；三种活动分别对应“倾诉烦恼、学会放松、建立自信”，和上一段的目的一一呼应。"
+          },
+          {
+            "part": "第 4 段 · 邀请 + 结束语（3 句）",
+            "content": "Come and join us! → Let's grow up happily in the sunshine together. → Thank you!",
+            "purpose": "完成题干的“邀请加入”；Let's grow up … in the sunshine 呼应社团名 Sunny Growth，Thank you! 是广播稿的礼貌结束语。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：称呼听众，一句话点明话题",
+            "detail": "广播稿面对的是全校同学，开头先称呼 Boys and girls,（单独一行）。接着用 Today I'd like to introduce … to you. 直接说今天要介绍什么——introduce sth. to sb. 是“向某人介绍某物”。社团名称照抄题目里的英文 \"Sunny Growth\" psychological club，加上 our 表示“我们学校的”。考场上如果试卷已印好开头，照抄即可。",
+            "write": [
+              "Boys and girls,",
+              "Today I'd like to introduce our \"Sunny Growth\" psychological club to you."
+            ],
+            "why": "格式正确、开门见山，听众第一句就知道广播的主题。"
+          },
+          {
+            "title": "第二步：讲原因的第一层——同学们面临的问题",
+            "detail": "说明“为什么成立”，要先讲问题：许多同学因为课业繁重而压力很大。Nowadays（如今）点明是当下的普遍现象；feel stressed 是“感到有压力”（stressed 是形容词）；because of 后面接名词短语 heavy schoolwork，不接句子。时态用一般现在时，因为说的是现状。",
+            "write": "Nowadays, many students feel stressed because of heavy schoolwork.",
+            "why": "从同学们熟悉的感受说起，听众容易产生共鸣，也为“成立社团”提供了理由。"
+          },
+          {
+            "title": "第三步：用 That's why 引出“成立”，再说清社团的目的",
+            "detail": "That's why …（这就是……的原因）把上一句的问题和“学校成立社团”连起来，why 后面接的是结果。“成立”用 set up，现在完成时 has set up 表示社团已经成立、现在就在。接着用 It aims to help us … 说明目的：help sb. do sth. 后面接三个并列的动词原形——manage our emotions（调节情绪）、reduce pressure（缓解压力）、face every challenge in life with a positive attitude（以积极心态迎接生活中的每一次挑战），正好对应题干的三层意思。",
+            "write": [
+              "That's why our school has set up this club.",
+              "It aims to help us manage our emotions, reduce pressure and face every challenge in life with a positive attitude."
+            ],
+            "why": "因果衔接自然（问题 → 成立 → 目的）；三个并列动词短语把题干信息全部用英语表达出来，要点 1 写得完整充分。"
+          },
+          {
+            "title": "第四步：用总起句引出活动，写第一种活动",
+            "detail": "先用 The club offers various activities. 总起，告诉听众下面要讲活动。第一种活动对应“调节情绪”：在谈心会上向老师倾诉烦恼——share your worries with teachers（share sth. with sb.），heart-to-heart talks 是“谈心、推心置腹的谈话”。对听众用 you can …，像在向同学们发出邀请。",
+            "write": [
+              "The club offers various activities.",
+              "First, you can share your worries with teachers in heart-to-heart talks."
+            ],
+            "why": "总起句 + First 让结构一目了然；活动写得具体，听众能想象自己参加的样子。"
+          },
+          {
+            "title": "第五步：写第二、三种活动，凑足“不少于三种”",
+            "detail": "第二种活动对应“缓解压力”：learn to relax by listening to music and doing deep breathing——by doing 表示“通过……方式”，by 后面的两个动词都要用 -ing（listening, doing）。第三种活动对应“积极面对挑战”：team games help you build confidence and make friends，换成团体游戏作主语，句式有变化，不会三句都是 you can。",
+            "write": [
+              "Second, you can learn to relax by listening to music and doing deep breathing.",
+              "Third, team games help you build confidence and make friends."
+            ],
+            "why": "三种活动用 First / Second / Third 清楚列出，满足“不少于三种”；每种活动都说明了作用，与原因段的三个目的一一呼应。"
+          },
+          {
+            "title": "第六步：发出邀请，礼貌结束",
+            "detail": "题干要求“邀请大家积极加入”，结尾用最直接的祈使句 Come and join us!。再用 Let's grow up happily in the sunshine together. 收尾——grow up 和 sunshine 正好呼应社团名 Sunny Growth（阳光成长），让结尾有回味。最后用 Thank you! 结束广播，这是广播稿、演讲稿的固定结束语。",
+            "write": [
+              "Come and join us!",
+              "Let's grow up happily in the sunshine together.",
+              "Thank you!"
+            ],
+            "why": "邀请明确、号召有力，又巧妙扣住社团名称；广播稿的格式首尾完整。"
+          },
+          {
+            "title": "第七步：交卷前五项自查",
+            "detail": "① 要点：成立原因（问题 + 成立 + 三个目的）、三种活动（First / Second / Third）、邀请（Come and join us!）是否都有；② 语法：That's why（不是 That's because）、help us manage（help sb. do）、by listening … and doing（by 后接 -ing）、has set up；③ 词数：全文 107 词，在 90–110 词之间；④ 格式：开头有称呼，结尾有 Thank you!；⑤ 没有真实人名、校名。",
+            "why": "这道题最常见的失分是活动不足三种和漏写邀请，最后一步专门核对。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；应用了较丰富的语法结构和词汇且准确；上下文连贯，衔接自然；完全达到写作目的。本文原因、三种活动、邀请一项不缺，广播稿的格式和口吻都很到位。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "成立原因写了三句：现状（feel stressed because of heavy schoolwork）→ 成立（has set up this club）→ 目的（manage our emotions, reduce pressure and face every challenge in life with a positive attitude），对应题干的全部信息；活动写了三种（heart-to-heart talks、listening to music and doing deep breathing、team games），满足“不少于三种”；结尾 Come and join us! 完成邀请。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "That's why 引导表语从句、现在完成时（has set up）、aim to do、help sb. do sth. 带三个并列动词、by doing 表方式、Let's do 祈使句；词汇贴合话题：stressed, emotions, pressure, positive attitude, heart-to-heart talks, deep breathing, build confidence。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "称呼与开场 → 原因 → 活动 → 邀请，层次分明。原因段用 That's why 衔接问题与成立；活动段用总起句 + First / Second / Third；三种活动与三个目的一一呼应（倾诉 ↔ 情绪，放松 ↔ 压力，团体游戏 ↔ 自信面对挑战）。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "广播稿格式完整：开头称呼 Boys and girls,，结尾 Thank you!；多用 you / us / Let's，口吻亲切，适合广播；结尾 grow up … in the sunshine 呼应社团名 Sunny Growth。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 107 词（称呼和开场句也计算在内），符合“100 词左右”；只说 our school，没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Many students feel stressed. That's because our school has set up this club.",
+            "right": "Many students feel stressed. That's why our school has set up this club.",
+            "why": "That's why 后面接“结果”，That's because 后面接“原因”。“压力大”是原因，“成立社团”是结果，所以用 That's why。"
+          },
+          {
+            "wrong": "It aims to help us managing our emotions and reducing pressure.",
+            "right": "It aims to help us manage our emotions, reduce pressure and …",
+            "why": "help sb. (to) do sth.，后面接动词原形，并列的几个动词形式要一致。"
+          },
+          {
+            "wrong": "Our school has set up this club since last month.",
+            "right": "Our school set up this club last month. / Our school has set up this club.",
+            "why": "set up 是短暂性动词，不能和 since / for 表示的一段时间连用；说具体时间用一般过去时。"
+          },
+          {
+            "wrong": "First, you can share your worries to teachers.",
+            "right": "First, you can share your worries with teachers.",
+            "why": "“和某人分享 / 向某人倾诉”是 share sth. with sb.，介词用 with。"
+          },
+          {
+            "wrong": "Second, you can learn to relax by listen to music and do deep breathing.",
+            "right": "Second, you can learn to relax by listening to music and doing deep breathing.",
+            "why": "by 是介词，后面的动词要用 -ing 形式，并列的两个动词都要变。"
+          },
+          {
+            "wrong": "活动只写两种，结尾直接 Thank you!，没有邀请",
+            "right": "写满三种活动（First / Second / Third），结尾加上 Come and join us!",
+            "why": "“不少于三种”和“邀请大家加入”都是题目明确的任务，少一项就是漏要点，无法进入第一档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "introduce sth. to sb.",
+            "pos": "phr.",
+            "zh": "向某人介绍某物",
+            "inEssay": "introduce our \"Sunny Growth\" psychological club to you",
+            "inEssayZh": "向大家介绍我们的“阳光成长”心理社团"
+          },
+          {
+            "w": "psychological club",
+            "pos": "phr.",
+            "zh": "心理社团",
+            "inEssay": "psychological club",
+            "inEssayZh": "心理社团"
+          },
+          {
+            "w": "feel stressed",
+            "pos": "phr.",
+            "zh": "感到有压力",
+            "note": "stress n. 压力",
+            "inEssay": "many students feel stressed",
+            "inEssayZh": "许多同学感到压力很大"
+          },
+          {
+            "w": "because of",
+            "pos": "phr.",
+            "zh": "因为；由于",
+            "note": "后接名词；because 后接句子",
+            "inEssay": "because of heavy schoolwork",
+            "inEssayZh": "因为课业繁重"
+          },
+          {
+            "w": "That's why …",
+            "pos": "phr.",
+            "zh": "这就是……的原因",
+            "note": "why 后接结果",
+            "inEssay": "That's why our school has set up this club.",
+            "inEssayZh": "这就是学校成立这个社团的原因。"
+          },
+          {
+            "w": "set up",
+            "pos": "phr.",
+            "zh": "建立；成立",
+            "inEssay": "has set up this club",
+            "inEssayZh": "成立了这个社团"
+          },
+          {
+            "w": "aim to do sth.",
+            "pos": "phr.",
+            "zh": "旨在做某事",
+            "inEssay": "It aims to help us",
+            "inEssayZh": "它旨在帮助我们"
+          },
+          {
+            "w": "manage one's emotions",
+            "pos": "phr.",
+            "zh": "调节（管理）某人的情绪",
+            "inEssay": "manage our emotions",
+            "inEssayZh": "调节我们的情绪"
+          },
+          {
+            "w": "reduce pressure",
+            "pos": "phr.",
+            "zh": "缓解压力",
+            "inEssay": "reduce pressure",
+            "inEssayZh": "缓解压力"
+          },
+          {
+            "w": "with a positive attitude",
+            "pos": "phr.",
+            "zh": "以积极的态度",
+            "inEssay": "face every challenge in life with a positive attitude",
+            "inEssayZh": "以积极的心态迎接生活中的每一次挑战"
+          },
+          {
+            "w": "various",
+            "pos": "adj.",
+            "zh": "各种各样的",
+            "inEssay": "various activities",
+            "inEssayZh": "各种各样的活动"
+          },
+          {
+            "w": "share sth. with sb.",
+            "pos": "phr.",
+            "zh": "与某人分享某事；向某人倾诉某事",
+            "inEssay": "share your worries with teachers",
+            "inEssayZh": "向老师倾诉你的烦恼"
+          },
+          {
+            "w": "heart-to-heart talk",
+            "pos": "phr.",
+            "zh": "谈心；推心置腹的谈话",
+            "inEssay": "in heart-to-heart talks",
+            "inEssayZh": "在谈心会上"
+          },
+          {
+            "w": "by doing sth.",
+            "pos": "phr.",
+            "zh": "通过做某事",
+            "inEssay": "by listening to music and doing deep breathing",
+            "inEssayZh": "通过听音乐、做深呼吸"
+          },
+          {
+            "w": "build confidence",
+            "pos": "phr.",
+            "zh": "建立自信",
+            "inEssay": "build confidence and make friends",
+            "inEssayZh": "建立自信、结交朋友"
+          },
+          {
+            "w": "Come and join us!",
+            "pos": "phr.",
+            "zh": "快来加入我们吧！",
+            "note": "邀请类结尾常用语",
+            "inEssay": "Come and join us!",
+            "inEssayZh": "快来加入我们吧！"
+          },
+          {
+            "w": "grow up",
+            "pos": "phr.",
+            "zh": "成长；长大",
+            "inEssay": "Let's grow up happily in the sunshine together.",
+            "inEssayZh": "让我们一起在阳光下快乐成长！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Today I'd like to introduce our \"Sunny Growth\" psychological club to you.",
+            "zh": "今天，我想向大家介绍我们学校的“阳光成长”心理社团。",
+            "pattern": "Today I'd like to introduce … to you.",
+            "note": "广播稿、演讲稿的开场句，一句点题。迁移：Today I'd like to introduce our school library to you."
+          },
+          {
+            "en": "That's why our school has set up this club.",
+            "zh": "这就是学校成立这个社团的原因。",
+            "pattern": "That's why + 结果",
+            "note": "前一句说原因，这一句说结果，衔接自然。迁移：I want to be a doctor. That's why I study so hard."
+          },
+          {
+            "en": "It aims to help us manage our emotions, reduce pressure and face every challenge in life with a positive attitude.",
+            "zh": "它旨在帮助我们调节情绪、缓解压力，并以积极的心态迎接生活中的每一次挑战。",
+            "pattern": "It aims to help sb. do A, do B and do C.",
+            "note": "介绍活动、社团、计划的“目的”万能句。迁移：The activity aims to help us learn more about Chinese culture."
+          },
+          {
+            "en": "Second, you can learn to relax by listening to music and doing deep breathing.",
+            "zh": "第二，你可以通过听音乐、做深呼吸来学会放松。",
+            "pattern": "You can do sth. by doing A and doing B.",
+            "note": "by doing 说明方式，让活动介绍更具体。迁移：You can improve your English by reading and speaking more."
+          },
+          {
+            "en": "Let's grow up happily in the sunshine together.",
+            "zh": "让我们一起在阳光下快乐成长！",
+            "pattern": "Let's do sth. together.",
+            "note": "号召性结尾，最好呼应主题或名称。迁移：Let's protect our earth together."
+          }
+        ],
+        "officialNote": "原卷官方参考范文全文 162 词，远超“100 词左右”的要求。本范文保留“原因 + 三种活动 + 邀请”的结构，每种活动用一句话写清做法和作用，全文 107 词。另：题目说明“开头已给出”，但本站收录的原题没有保留所给开头，范文的称呼和开场句按广播稿格式自拟。",
+        "wordCount": "全文 107 词"
+      },
       "translation": [
         {
           "para": 1,
@@ -5717,26 +6356,9 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Welcome to our school English radio station.",
-          "zh": "欢迎来到我们学校的英语广播站。",
+          "en": "Today I'd like to introduce our \"Sunny Growth\" psychological club to you.",
+          "zh": "今天，我想向大家介绍我们学校的“阳光成长”心理社团。",
           "words": [
-            {
-              "w": "radio station",
-              "pos": "phr.",
-              "zh": "广播站；电台"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Today, I'd like to introduce our \"Sunny Growth\" psychological club to all of you.",
-          "zh": "今天，我想向大家介绍我们的“阳光成长”心理社团。",
-          "words": [
-            {
-              "w": "I'd like to do sth",
-              "pos": "phr.",
-              "zh": "我想要做某事"
-            },
             {
               "w": "introduce",
               "pos": "v.",
@@ -5755,51 +6377,78 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "As middle school students, we often face stress from exams and emotional ups and downs.",
-          "zh": "作为中学生，我们常常面临考试带来的压力和情绪上的起伏。",
+          "para": 3,
+          "en": "Nowadays, many students feel stressed because of heavy schoolwork.",
+          "zh": "如今，许多同学因为课业繁重而感到压力很大。",
           "words": [
             {
-              "w": "as",
-              "pos": "prep.",
-              "zh": "作为"
+              "w": "nowadays",
+              "pos": "adv.",
+              "zh": "如今；现在"
             },
             {
-              "w": "face",
-              "pos": "v.",
-              "zh": "面对；面临"
-            },
-            {
-              "w": "stress",
-              "pos": "n.",
-              "zh": "压力"
-            },
-            {
-              "w": "emotional",
+              "w": "stressed",
               "pos": "adj.",
-              "zh": "情绪的；情感的"
+              "zh": "有压力的；焦虑的"
             },
             {
-              "w": "ups and downs",
+              "w": "because of",
               "pos": "phr.",
-              "zh": "起伏；沉浮"
+              "zh": "因为；由于"
+            },
+            {
+              "w": "heavy",
+              "pos": "adj.",
+              "zh": "繁重的"
+            },
+            {
+              "w": "schoolwork",
+              "pos": "n.",
+              "zh": "课业；功课"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "To help us manage our feelings, reduce pressure, and face challenges in our life with a positive attitude, our school has started this warm club.",
-          "zh": "为了帮助我们管理情绪、减轻压力，并以积极的心态迎接生活中的挑战，学校开设了这个温暖的社团。",
+          "para": 3,
+          "en": "That's why our school has set up this club.",
+          "zh": "这就是学校成立这个社团的原因。",
           "words": [
+            {
+              "w": "That's why ...",
+              "pos": "phr.",
+              "zh": "这就是……的原因"
+            },
+            {
+              "w": "set up",
+              "pos": "phr.",
+              "zh": "建立；成立"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It aims to help us manage our emotions, reduce pressure and face every challenge in life with a positive attitude.",
+          "zh": "它旨在帮助我们调节情绪、缓解压力，并以积极的心态迎接生活中的每一次挑战。",
+          "words": [
+            {
+              "w": "aim to do sth.",
+              "pos": "phr.",
+              "zh": "旨在做某事；目的是做某事"
+            },
             {
               "w": "manage",
               "pos": "v.",
               "zh": "管理；控制"
             },
             {
+              "w": "emotion",
+              "pos": "n.",
+              "zh": "情绪；情感"
+            },
+            {
               "w": "reduce",
               "pos": "v.",
-              "zh": "减少；减轻"
+              "zh": "减轻；减少"
             },
             {
               "w": "pressure",
@@ -5824,41 +6473,31 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "So what activities does the club offer?",
-          "zh": "那么，这个社团会开展哪些活动呢？",
+          "para": 4,
+          "en": "The club offers various activities.",
+          "zh": "社团开展各种各样的活动。",
           "words": [
-            {
-              "w": "activity",
-              "pos": "n.",
-              "zh": "活动"
-            },
             {
               "w": "offer",
               "pos": "v.",
               "zh": "提供"
+            },
+            {
+              "w": "various",
+              "pos": "adj.",
+              "zh": "各种各样的"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "First, we hold weekly \"Heart-to-Heart Talks\" where everyone can share their worries freely.",
-          "zh": "首先，我们每周举办“谈心会”，在那里每个人都可以畅所欲言，分享自己的烦恼。",
+          "para": 4,
+          "en": "First, you can share your worries with teachers in heart-to-heart talks.",
+          "zh": "第一，你可以在谈心会上向老师倾诉自己的烦恼。",
           "words": [
             {
-              "w": "hold",
-              "pos": "v.",
-              "zh": "举办；举行"
-            },
-            {
-              "w": "weekly",
-              "pos": "adj.",
-              "zh": "每周的"
-            },
-            {
-              "w": "heart-to-heart",
-              "pos": "adj.",
-              "zh": "推心置腹的；谈心的"
+              "w": "share sth. with sb.",
+              "pos": "phr.",
+              "zh": "与某人分享某事；向某人倾诉某事"
             },
             {
               "w": "worry",
@@ -5866,166 +6505,87 @@ window.JINAN_PAPERS.push({
               "zh": "烦恼；担忧"
             },
             {
-              "w": "freely",
-              "pos": "adv.",
-              "zh": "自由地；无拘无束地"
+              "w": "heart-to-heart",
+              "pos": "adj.",
+              "zh": "推心置腹的；谈心的"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Second, there are relaxing activities like deep breathing exercises and short meditation practices.",
-          "zh": "其次，还有一些放松身心的活动，比如深呼吸练习和简短的冥想练习。",
+          "para": 4,
+          "en": "Second, you can learn to relax by listening to music and doing deep breathing.",
+          "zh": "第二，你可以通过听音乐、做深呼吸来学会放松。",
           "words": [
             {
-              "w": "relaxing",
-              "pos": "adj.",
-              "zh": "令人放松的"
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            },
+            {
+              "w": "by doing sth.",
+              "pos": "phr.",
+              "zh": "通过做某事（表方式）"
             },
             {
               "w": "deep breathing",
               "pos": "phr.",
               "zh": "深呼吸"
-            },
-            {
-              "w": "exercise",
-              "pos": "n.",
-              "zh": "练习；锻炼"
-            },
-            {
-              "w": "meditation",
-              "pos": "n.",
-              "zh": "冥想"
-            },
-            {
-              "w": "practice",
-              "pos": "n.",
-              "zh": "练习"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Third, we organize creative art workshops, such as drawing or keeping an emotion diary.",
-          "zh": "第三，我们组织富有创意的艺术工作坊，比如画画或写情绪日记。",
-          "words": [
-            {
-              "w": "organize",
-              "pos": "v.",
-              "zh": "组织"
-            },
-            {
-              "w": "workshop",
-              "pos": "n.",
-              "zh": "工作坊；研讨会"
-            },
-            {
-              "w": "such as",
-              "pos": "phr.",
-              "zh": "例如"
-            },
-            {
-              "w": "keep a diary",
-              "pos": "phr.",
-              "zh": "记日记"
-            },
-            {
-              "w": "emotion",
-              "pos": "n.",
-              "zh": "情绪；情感"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Besides, fun team games and role-play are also included to help us build confidence and friendship.",
-          "zh": "此外，社团还有有趣的团队游戏和角色扮演，帮助我们建立自信、收获友谊。",
-          "words": [
-            {
-              "w": "besides",
-              "pos": "adv.",
-              "zh": "此外"
-            },
-            {
-              "w": "role-play",
-              "pos": "n.",
-              "zh": "角色扮演"
-            },
-            {
-              "w": "include",
-              "pos": "v.",
-              "zh": "包括；包含"
-            },
-            {
-              "w": "build",
-              "pos": "v.",
-              "zh": "建立"
-            },
-            {
-              "w": "confidence",
-              "pos": "n.",
-              "zh": "自信；信心"
-            },
-            {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
             }
           ]
         },
         {
           "para": 4,
-          "en": "In short, \"Sunny Growth\" is like a warm home for our minds.",
-          "zh": "总之，“阳光成长”就像我们心灵的温暖家园。",
+          "en": "Third, team games help you build confidence and make friends.",
+          "zh": "第三，团体游戏能帮助你建立自信、结交朋友。",
           "words": [
             {
-              "w": "in short",
-              "pos": "phr.",
-              "zh": "总之；简而言之"
+              "w": "team",
+              "pos": "n.",
+              "zh": "团队；小组"
             },
             {
-              "w": "mind",
-              "pos": "n.",
-              "zh": "心灵；头脑"
+              "w": "build confidence",
+              "pos": "phr.",
+              "zh": "建立自信"
+            },
+            {
+              "w": "make friends",
+              "pos": "phr.",
+              "zh": "交朋友"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Come and join us on Friday afternoon!",
-          "zh": "周五下午，快来加入我们吧！",
+          "para": 5,
+          "en": "Come and join us!",
+          "zh": "快来加入我们吧！",
           "words": [
             {
               "w": "join",
               "pos": "v.",
-              "zh": "加入"
+              "zh": "加入；参加"
             }
           ]
         },
         {
-          "para": 4,
-          "en": "Let's grow together under the sunshine and face each day with a bright smile.",
-          "zh": "让我们在阳光下一起成长，带着灿烂的笑容迎接每一天。",
+          "para": 5,
+          "en": "Let's grow up happily in the sunshine together.",
+          "zh": "让我们一起在阳光下快乐成长！",
           "words": [
             {
-              "w": "grow",
-              "pos": "v.",
-              "zh": "成长"
+              "w": "grow up",
+              "pos": "phr.",
+              "zh": "成长；长大"
             },
             {
               "w": "sunshine",
               "pos": "n.",
               "zh": "阳光"
-            },
-            {
-              "w": "bright",
-              "pos": "adj.",
-              "zh": "灿烂的；明亮的"
             }
           ]
         },
         {
-          "para": 4,
+          "para": 5,
           "en": "Thank you!",
           "zh": "谢谢大家！",
           "words": []
@@ -6035,49 +6595,53 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "学生心理健康是全社会共同关心的话题。为了帮助学生调节情绪，缓解学习压力，以积极的心态迎接生活中的每一次挑战，你校开设了“阳光成长”心理社团（\"Sunny Growth\" psychological club）。假如你是校英语广播站的播音员，请你写一篇播音稿，介绍该社团并邀请大家积极加入。\n写作要求：1. 说明该社团成立的原因；2. 介绍该社团的活动（不少于三种）。\n注意：词数 100 词左右，开头已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-          "answer": "Boys and girls,\n    Welcome to our school English radio station. Today, I'd like to introduce our \"Sunny Growth\" psychological club to all of you. As middle school students, we often face stress from exams and emotional ups and downs. To help us manage our feelings, reduce pressure, and face challenges in our life with a positive attitude, our school has started this warm club.\n    So what activities does the club offer? First, we hold weekly \"Heart-to-Heart Talks\" where everyone can share their worries freely. Second, there are relaxing activities like deep breathing exercises and short meditation practices. Third, we organize creative art workshops, such as drawing or keeping an emotion diary. Besides, fun team games and role-play are also included to help us build confidence and friendship.\n    In short, \"Sunny Growth\" is like a warm home for our minds. Come and join us on Friday afternoon! Let's grow together under the sunshine and face each day with a bright smile. Thank you!",
+          "answer": "Boys and girls,\n    Today I'd like to introduce our \"Sunny Growth\" psychological club to you.\n    Nowadays, many students feel stressed because of heavy schoolwork. That's why our school has set up this club. It aims to help us manage our emotions, reduce pressure and face every challenge in life with a positive attitude.\n    The club offers various activities. First, you can share your worries with teachers in heart-to-heart talks. Second, you can learn to relax by listening to music and doing deep breathing. Third, team games help you build confidence and make friends.\n    Come and join us! Let's grow up happily in the sunshine together. Thank you!",
           "score": 25,
-          "knowledgePoint": "书面表达 · 播音稿（介绍社团 + 发出邀请）",
-          "analysis": "**① 审题**：文体是校英语广播站的播音稿，听众是全校同学；人称以 I / we / you 为主，时态以一般现在时为主。必写要点：① 说明“阳光成长”心理社团成立的原因；② 介绍社团的活动，不少于三种；此外题目要求“邀请大家积极加入”，结尾必须发出邀请。\n**② 列提纲**：开头——问候并点题（Welcome to our school English radio station. Today, I'd like to introduce ...）；第二部分——成立原因（考试压力、情绪起伏 → 帮助我们管理情绪、减轻压力、积极面对挑战）；第三部分——活动（谈心会、放松练习、艺术工作坊、团队游戏与角色扮演，用 First / Second / Third / Besides 串联）；结尾——总结 + 邀请（Come and join us ... Let's ... Thank you!）。\n**③ 范文亮点**：用 As middle school students, we often face ... 引出原因；用不定式 To help us manage our feelings, reduce pressure, and face challenges ... 一句话把成立目的说完整；用设问句 So what activities does the club offer? 自然过渡；where 引导的定语从句、such as 举例、is like a warm home for our minds 的比喻都是加分点。\n**④ 注意**：词数 100 左右（开头已给出，不计入总词数），官方范文约 160 词，考场上可适当压缩；不得出现真实的人名、校名。",
+          "knowledgePoint": "书面表达 · 广播稿（介绍社团 + 发出邀请）",
+          "analysis": "**① 审题**：以校英语广播站播音员的身份写广播稿，听众是全校同学；人称以 we / you 为主，时态以一般现在时为主（社团已成立用 has set up）。必写内容：① 社团成立的原因；② 社团的活动，不少于三种；③ 题干中的“邀请大家积极加入”。\n**② 要点**：原因——同学们因课业繁重压力大，学校成立社团，帮助我们调节情绪、缓解压力、以积极心态迎接挑战；活动——谈心会倾诉烦恼、听音乐做深呼吸学会放松、团体游戏建立自信；邀请——Come and join us!\n**③ 结构**：称呼 + 开场（Boys and girls, / Today I'd like to introduce …）→ 原因（That's why our school has set up this club. It aims to help us …）→ 活动（First / Second / Third）→ 邀请 + 结束（Come and join us! Let's grow up happily in the sunshine together. Thank you!）。\n**④ 语言**：That's why 引出结果；help us manage …, reduce … and face …（并列动词原形）；by listening … and doing …（by 后接 -ing）；结尾 grow up … in the sunshine 呼应社团名 Sunny Growth。范文全文 107 词；不得出现真实的人名、校名。",
           "handout": {
             "core": "原因 + 至少三种活动 + 邀请，三项缺一不可。",
-            "trap": "活动少于三种或漏写邀请都会扣要点分；播音稿要有称呼和结束语。",
+            "trap": "活动少于三种、漏写邀请都会扣要点分；That's why 接结果，不要写成 That's because。",
             "vocab": [
               "psychological club 心理社团",
-              "manage one's feelings 管理情绪",
-              "reduce pressure 减轻压力",
+              "manage one's emotions 调节情绪",
+              "reduce pressure 缓解压力",
+              "heart-to-heart talk 谈心",
               "Come and join us! 快来加入我们吧！"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《“阳光成长”心理社团》播音稿满分攻略",
+        "title": "书面表达《“阳光成长”心理社团》· 广播稿写作讲义",
         "corePoints": [
-          "审题：文体是校园英语广播站的播音稿，面向全体同学，口吻亲切，多用 we / you；时态以一般现在时为主；两项要点缺一不可：① 社团成立的原因；② 社团的活动（不少于三种）；最后还要发出邀请。",
-          "结构：开头（问候 + 点题：Welcome to ... Today, I'd like to introduce ...）→ 原因（考试压力、情绪起伏 → 管理情绪、减轻压力、积极面对挑战）→ 活动（First / Second / Third / Besides 列出四种）→ 结尾（总结 + 邀请：Come and join us ... Let's ... Thank you!）。",
-          "高分句型：Today, I'd like to introduce ... to all of you.；As middle school students, we often face ...；To help us ..., our school has started ...；So what activities does the club offer?（设问过渡）；... where everyone can ...（定语从句）；... is like a warm home for our minds.（比喻）。",
-          "范文亮点词块：stress from exams 考试压力；emotional ups and downs 情绪起伏；manage our feelings 管理情绪；reduce pressure 减轻压力；with a positive attitude 以积极的心态；Heart-to-Heart Talks 谈心会；deep breathing exercises 深呼吸练习；keep an emotion diary 写情绪日记；build confidence and friendship 建立自信、收获友谊。",
-          "播音稿格式：开头的称呼（Boys and girls,）和结尾的致谢（Thank you!）不能少；文中不要出现真实的人名和校名。"
+          "审题：以校英语广播站播音员的身份写广播稿，听众是全校同学。写作要求两项：① 说明社团成立的原因；② 介绍社团的活动（不少于三种）。题干还要求“邀请大家积极加入”。不得出现真实的人名、校名。",
+          "结构：称呼 + 开场（Boys and girls, / Today I'd like to introduce our \"Sunny Growth\" psychological club to you.）→ 原因（Nowadays, many students feel stressed … That's why our school has set up this club. It aims to help us …）→ 活动（The club offers various activities. First … Second … Third …）→ 邀请 + 结束（Come and join us! Let's grow up happily in the sunshine together. Thank you!）。",
+          "原因要对应题干三层意思：manage our emotions（调节情绪）、reduce pressure（缓解压力）、face every challenge in life with a positive attitude（积极迎接每一次挑战）。",
+          "活动至少三种，用 First / Second / Third 列出，每种写清做法和作用：heart-to-heart talks 倾诉烦恼；listening to music and doing deep breathing 学会放松；team games 建立自信、结交朋友。",
+          "高分句型：That's why …（引出结果）；It aims to help us do A, do B and do C.；by doing（表方式）；Come and join us! / Let's …（号召）。"
         ],
         "vocabulary": [
           "psychological 心理的",
-          "radio station 广播站",
-          "stress 压力",
-          "emotional 情绪的",
-          "ups and downs 起伏",
-          "manage 管理；控制",
-          "reduce 减少；减轻",
-          "pressure 压力",
-          "positive attitude 积极的态度",
-          "weekly 每周的",
-          "share one's worries 分享烦恼",
-          "meditation 冥想",
-          "workshop 工作坊",
-          "role-play 角色扮演",
-          "confidence 自信"
+          "club 社团",
+          "introduce sth. to sb. 向某人介绍某物",
+          "feel stressed 感到有压力",
+          "because of 因为",
+          "That's why … 这就是……的原因",
+          "set up 成立",
+          "aim to do 旨在做……",
+          "manage one's emotions 调节情绪",
+          "reduce pressure 缓解压力",
+          "challenge 挑战",
+          "with a positive attitude 以积极的态度",
+          "various 各种各样的",
+          "share sth. with sb. 与某人分享",
+          "heart-to-heart talk 谈心",
+          "deep breathing 深呼吸",
+          "build confidence 建立自信",
+          "Come and join us! 快来加入我们吧！"
         ],
-        "tips": "官方范文约 160 词，便于学习句型和结构；考场上要控制在 100 词左右，可把活动压缩为三种、每种一句话。用 First / Second / Third 等序数词列出活动，能让阅卷老师一眼看到要点齐全。"
+        "tips": "这道题最容易丢分的两处：活动不足三种、漏写邀请。写完先数一数 First / Second / Third，再检查结尾有没有 Come and join us!。广播稿开头要有称呼，结尾要有 Thank you!；全文控制在 90–110 词。"
       }
     }
   ]

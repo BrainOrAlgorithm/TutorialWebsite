@@ -74,6 +74,13 @@ window.JINAN_PAPERS.push({
               "information n. 信息",
               "user n. 用户"
             ]
+          },
+          "stemZh": "大多数学生用 AI 来做什么？",
+          "optionsZh": {
+            "A": "绘画。",
+            "B": "音乐创作。",
+            "C": "获取信息。",
+            "D": "聊天。"
           }
         },
         {
@@ -109,6 +116,13 @@ window.JINAN_PAPERS.push({
               "expert n. 专家",
               "rapid adj. 快速的"
             ]
+          },
+          "stemZh": "Sandhya 建议学生如何使用 AI？",
+          "optionsZh": {
+            "A": "以礼貌的方式。",
+            "B": "以明智的方式。",
+            "C": "以直接的方式。",
+            "D": "以快速的方式。"
           }
         },
         {
@@ -144,6 +158,13 @@ window.JINAN_PAPERS.push({
               "magic n. 魔法",
               "useless adj. 无用的"
             ]
+          },
+          "stemZh": "Ellie McBee 和 Tom Lee 认为 AI 怎么样？",
+          "optionsZh": {
+            "A": "神奇的；魔法般的。",
+            "B": "便宜的。",
+            "C": "很酷的。",
+            "D": "无用的。"
           }
         },
         {
@@ -179,6 +200,13 @@ window.JINAN_PAPERS.push({
               "suggestion n. 建议",
               "mention v. 提到"
             ]
+          },
+          "stemZh": "这张表中没有提到哪项信息？",
+          "optionsZh": {
+            "A": "论坛的地址。",
+            "B": "AI 用户的数量。",
+            "C": "一位老师的建议。",
+            "D": "学生们的年龄。"
           }
         },
         {
@@ -214,6 +242,13 @@ window.JINAN_PAPERS.push({
               "section n. 栏目；部分",
               "environment n. 环境"
             ]
+          },
+          "stemZh": "这个论坛可能选自网站的哪个栏目？",
+          "optionsZh": {
+            "A": "旅游。",
+            "B": "科技。",
+            "C": "艺术。",
+            "D": "环境。"
           }
         }
       ],
@@ -722,6 +757,13 @@ window.JINAN_PAPERS.push({
               "worry n. 烦恼",
               "deal with 处理；应对"
             ]
+          },
+          "stemZh": "是什么让 Mark 不开心？",
+          "optionsZh": {
+            "A": "缺钱。",
+            "B": "满腹烦恼。",
+            "C": "缺乏睡眠。",
+            "D": "厌倦了乡村生活。"
           }
         },
         {
@@ -757,6 +799,13 @@ window.JINAN_PAPERS.push({
               "field n. 田地",
               "wheat n. 小麦"
             ]
+          },
+          "stemZh": "Mark 看到那位老人时，老人正在做什么？",
+          "optionsZh": {
+            "A": "卖农作物。",
+            "B": "在田里干活。",
+            "C": "和村民们聊天。",
+            "D": "收割夏小麦。"
           }
         },
         {
@@ -792,6 +841,13 @@ window.JINAN_PAPERS.push({
               "force v. 强迫；强求",
               "right away 立刻"
             ]
+          },
+          "stemZh": "这位农民对人生有什么看法？",
+          "optionsZh": {
+            "A": "努力工作能解决一切。",
+            "B": "现代生活很平静。",
+            "C": "有些事情需要等待。",
+            "D": "问题必须被控制。"
           }
         },
         {
@@ -827,6 +883,13 @@ window.JINAN_PAPERS.push({
               "peace of mind 内心的平静",
               "valuable adj. 宝贵的"
             ]
+          },
+          "stemZh": "故事结尾时 Mark 感觉如何？",
+          "optionsZh": {
+            "A": "感到宽慰的。",
+            "B": "担忧的。",
+            "C": "惊讶的。",
+            "D": "自豪的。"
           }
         },
         {
@@ -862,6 +925,13 @@ window.JINAN_PAPERS.push({
               "mysterious adj. 神秘的",
               "meaning n. 意义"
             ]
+          },
+          "stemZh": "这篇文章合适的标题可以是什么？",
+          "optionsZh": {
+            "A": "老人的农场",
+            "B": "一个神秘的村庄",
+            "C": "两个朋友之间的谈话",
+            "D": "人生的真谛"
           }
         }
       ],
@@ -1395,6 +1465,13 @@ window.JINAN_PAPERS.push({
               "mainly adv. 主要地",
               "height n. 高度"
             ]
+          },
+          "stemZh": "是什么决定了人们处理报废卫星的方式？",
+          "optionsZh": {
+            "A": "它们的大小。",
+            "B": "它们的功能。",
+            "C": "它们的工作时长。",
+            "D": "它们的飞行高度。"
           }
         },
         {
@@ -1430,6 +1507,13 @@ window.JINAN_PAPERS.push({
               "remote adj. 偏远的",
               "the Pacific Ocean 太平洋"
             ]
+          },
+          "stemZh": "大型低轨道卫星最终会怎样？",
+          "optionsZh": {
+            "A": "它们一直停留在轨道上。",
+            "B": "它们被推向更远的太空。",
+            "C": "它们落入太平洋。",
+            "D": "它们在大气层中完全烧毁。"
           }
         },
         {
@@ -1465,6 +1549,13 @@ window.JINAN_PAPERS.push({
               "beyond prep. 在……之外",
               "a great deal of 大量的"
             ]
+          },
+          "stemZh": "从第 4 段中我们可以知道什么？",
+          "optionsZh": {
+            "A": "墓地轨道上的卫星仍然运转良好。",
+            "B": "墓地轨道远离在役卫星。",
+            "C": "高轨道卫星返回只需要很少的燃料。",
+            "D": "把高轨道卫星带回地球花费更少。"
           }
         },
         {
@@ -1504,7 +1595,8 @@ window.JINAN_PAPERS.push({
               "orbit n. 轨道",
               "spacecraft n. 航天器"
             ]
-          }
+          },
+          "stemZh": "这篇文章的结构是怎样的？"
         },
         {
           "id": "35",
@@ -1540,6 +1632,13 @@ window.JINAN_PAPERS.push({
               "invent v. 发明",
               "in the near future 在不久的将来"
             ]
+          },
+          "stemZh": "在不久的将来，人们可能会关注什么？",
+          "optionsZh": {
+            "A": "发明清理太空垃圾的工具。",
+            "B": "建造用于太空研究的新卫星。",
+            "C": "改进卫星，使其工作得更久。",
+            "D": "为距离更近的气象卫星研究轨道。"
           }
         }
       ],
@@ -2010,6 +2109,13 @@ window.JINAN_PAPERS.push({
               "physically adv. 身体上",
               "mentally adv. 精神上"
             ]
+          },
+          "stemZh": "大约 20 年前，Miles Richardson 为什么开始每天散步？",
+          "optionsZh": {
+            "A": "为了寻找香甜的野花。",
+            "B": "为了从长时间的工作中放松自己。",
+            "C": "为了给他的研究收集材料。",
+            "D": "为了测试大自然对人们情绪的影响。"
           }
         },
         {
@@ -2046,6 +2152,13 @@ window.JINAN_PAPERS.push({
               "emotional adj. 情感的",
               "connection n. 联系"
             ]
+          },
+          "stemZh": "第 3 段中画线短语“nature connectedness”可能是什么意思？",
+          "optionsZh": {
+            "A": "预测天气变化的技能。",
+            "B": "关于不同种类植物的知识。",
+            "C": "花在户外活动上的时间。",
+            "D": "人与自然之间的情感联系。"
           }
         },
         {
@@ -2081,6 +2194,13 @@ window.JINAN_PAPERS.push({
               "effect n. 效果",
               "shelter sb from sth 保护某人免受某物侵扰"
             ]
+          },
+          "stemZh": "从发表在《自然·城市》上的那项研究中，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "山谷徒步胜过逛城市公园。",
+            "B": "户外时间越长，效果越好。",
+            "C": "城市森林对人们的益处最大。",
+            "D": "绿地有助于阻止噪音和污染。"
           }
         },
         {
@@ -2116,6 +2236,13 @@ window.JINAN_PAPERS.push({
               "detail n. 细节",
               "benefit n. 益处"
             ]
+          },
+          "stemZh": "在 Richardson 看来，从大自然中获益的真正关键是什么？",
+          "optionsZh": {
+            "A": "留意你身边的小事物。",
+            "B": "用文字记录大自然。",
+            "C": "在户外待得越久越好。",
+            "D": "探索荒野和城市公园。"
           }
         },
         {
@@ -2151,6 +2278,13 @@ window.JINAN_PAPERS.push({
               "mental health 心理健康",
               "introduce v. 介绍"
             ]
+          },
+          "stemZh": "作者写这篇文章的目的是什么？",
+          "optionsZh": {
+            "A": "为了说明做志愿者的价值。",
+            "B": "为了描述 Richardson 对大自然的研究。",
+            "C": "为了鼓励保护城市森林。",
+            "D": "为了介绍一种改善心理健康的方法。"
           }
         }
       ],
@@ -2682,31 +2816,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "So why not start with what you can do?"
+          "text": "So why not start with what you can do?",
+          "zh": "那么为什么不从你能做的事情开始呢？"
         },
         {
           "key": "B",
-          "text": "However, many still stick to old learning ways."
+          "text": "However, many still stick to old learning ways.",
+          "zh": "然而，许多人仍然固守着旧的学习方式。"
         },
         {
           "key": "C",
-          "text": "AI can solve our learning problems in a short time."
+          "text": "AI can solve our learning problems in a short time.",
+          "zh": "AI 能在短时间内解决我们的学习问题。"
         },
         {
           "key": "D",
-          "text": "Smart learning also makes teaching more effective."
+          "text": "Smart learning also makes teaching more effective.",
+          "zh": "智慧学习也让教学变得更加高效。"
         },
         {
           "key": "E",
-          "text": "As a result, learning becomes more focused and useful."
+          "text": "As a result, learning becomes more focused and useful.",
+          "zh": "因此，学习变得更有针对性、也更有用。"
         },
         {
           "key": "F",
-          "text": "For them, this new way opens a door to better learning chances."
+          "text": "For them, this new way opens a door to better learning chances.",
+          "zh": "对他们来说，这种新方式打开了一扇通往更好学习机会的大门。"
         },
         {
           "key": "G",
-          "text": "Such worries tell us we must keep a proper balance when we use AI."
+          "text": "Such worries tell us we must keep a proper balance when we use AI.",
+          "zh": "这样的担忧告诉我们，使用 AI 时必须保持恰当的平衡。"
         }
       ],
       "questions": [
@@ -3437,6 +3578,13 @@ window.JINAN_PAPERS.push({
               "admire v. 钦佩",
               "go ahead 说吧；请便"
             ]
+          },
+          "stemZh": "补全第 46 处对话：David：嗨，Cathy。我需要做一个关于我所敬佩的人的演讲。______",
+          "optionsZh": {
+            "A": "你能帮帮我吗？",
+            "B": "你喜欢阅读吗？",
+            "C": "为什么不写一份报告呢？",
+            "D": "你读过这本书吗？"
           }
         },
         {
@@ -3472,6 +3620,13 @@ window.JINAN_PAPERS.push({
               "to start with 首先",
               "What's next? 接下来呢？"
             ]
+          },
+          "stemZh": "补全第 47 处对话：David：嗯，______",
+          "optionsZh": {
+            "A": "我在哪里能找到书？",
+            "B": "我该怎样开始这篇演讲呢？",
+            "C": "这项任务难吗？",
+            "D": "你最好的朋友是谁？"
           }
         },
         {
@@ -3507,6 +3662,13 @@ window.JINAN_PAPERS.push({
               "opinion n. 看法",
               "feeling n. 感受"
             ]
+          },
+          "stemZh": "补全第 48 处对话：David：好的。______",
+          "optionsZh": {
+            "A": "我可以加入自己的看法吗？",
+            "B": "我在哪里能找到他？",
+            "C": "这个人有名吗？",
+            "D": "我什么时候可以交上去？"
           }
         },
         {
@@ -3542,6 +3704,13 @@ window.JINAN_PAPERS.push({
               "outline n. 提纲",
               "after all 毕竟"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Cathy：______然后记住关键词。",
+          "optionsZh": {
+            "A": "总共有 18 位演讲者。",
+            "B": "他们吃得好，睡得好。",
+            "C": "你必须记住每一个单词。",
+            "D": "先列一个演讲提纲。"
           }
         },
         {
@@ -3577,6 +3746,13 @@ window.JINAN_PAPERS.push({
               "You're welcome. 不客气。",
               "Never mind. 没关系。"
             ]
+          },
+          "stemZh": "补全第 50 处对话：David：这些建议真的很有用。______",
+          "optionsZh": {
+            "A": "确实如此！",
+            "B": "我开玩笑的！",
+            "C": "非常感谢！",
+            "D": "没关系！"
           }
         }
       ],
@@ -3867,6 +4043,13 @@ window.JINAN_PAPERS.push({
               "count v. 数",
               "lie v. 平放；躺"
             ]
+          },
+          "stemZh": "第 51 空：他仔细地数着______在床上的硬币。",
+          "optionsZh": {
+            "A": "平放；躺（lie 的 -ing 形式）",
+            "B": "站立（-ing 形式）",
+            "C": "睡觉（-ing 形式）",
+            "D": "隐藏；躲藏（-ing 形式）"
           }
         },
         {
@@ -3901,6 +4084,13 @@ window.JINAN_PAPERS.push({
               "wonder v. 琢磨；想知道",
               "the rest of 剩余的"
             ]
+          },
+          "stemZh": "第 52 空：他想知道自己将______弄到剩下的钱。",
+          "optionsZh": {
+            "A": "在哪里",
+            "B": "如何；怎样",
+            "C": "为什么",
+            "D": "什么"
           }
         },
         {
@@ -3935,6 +4125,13 @@ window.JINAN_PAPERS.push({
               "hang out with 和……出去玩",
               "without prep. 没有"
             ]
+          },
+          "stemZh": "第 53 空：当你是唯一一个______自行车的人时，就很难和大家一起出去玩。",
+          "optionsZh": {
+            "A": "为了；给",
+            "B": "在……上",
+            "C": "没有",
+            "D": "在……后面"
           }
         },
         {
@@ -3969,6 +4166,13 @@ window.JINAN_PAPERS.push({
               "ride v. 骑",
               "of one's own 属于自己的"
             ]
+          },
+          "stemZh": "第 54 空：看着朋友们开心地______，James 非常希望自己也能拥有一辆。",
+          "optionsZh": {
+            "A": "唱歌",
+            "B": "跳",
+            "C": "学习",
+            "D": "骑（车）"
           }
         },
         {
@@ -4003,6 +4207,13 @@ window.JINAN_PAPERS.push({
               "earn v. 挣得",
               "part-time job 兼职工作"
             ]
+          },
+          "stemZh": "第 55 空：这就意味着要找到一个______。",
+          "optionsZh": {
+            "A": "真相；事实",
+            "B": "工作",
+            "C": "银行",
+            "D": "借口"
           }
         },
         {
@@ -4037,6 +4248,13 @@ window.JINAN_PAPERS.push({
               "neighbour n. 邻居",
               "advice n. 建议"
             ]
+          },
+          "stemZh": "第 56 空：于是，他决定向邻居 Clay 先生寻求______。",
+          "optionsZh": {
+            "A": "建议",
+            "B": "保护",
+            "C": "自由",
+            "D": "解释"
           }
         },
         {
@@ -4071,6 +4289,13 @@ window.JINAN_PAPERS.push({
               "right here 就在这里",
               "need doing 需要被……"
             ]
+          },
+          "stemZh": "第 57 空：“嗯，你就可以在我这儿______，”Clay 先生说。",
+          "optionsZh": {
+            "A": "休息",
+            "B": "开始",
+            "C": "离开",
+            "D": "坐"
           }
         },
         {
@@ -4105,6 +4330,13 @@ window.JINAN_PAPERS.push({
               "finish doing sth 做完某事",
               "for the next three months 在接下来的三个月里"
             ]
+          },
+          "stemZh": "第 58 空：在接下来的三个月里，他每天在完成作业______去干活。",
+          "optionsZh": {
+            "A": "自从；因为",
+            "B": "在……之后",
+            "C": "在……期间；当……时",
+            "D": "直到……为止"
           }
         },
         {
@@ -4140,6 +4372,13 @@ window.JINAN_PAPERS.push({
               "deal with 处理；对付",
               "clear out 清理"
             ]
+          },
+          "stemZh": "第 59 空：他干的活都很______，但有时也很难对付。",
+          "optionsZh": {
+            "A": "普通的；常见的",
+            "B": "令人困惑的",
+            "C": "极好的",
+            "D": "不安的；不自在的"
           }
         },
         {
@@ -4175,6 +4414,13 @@ window.JINAN_PAPERS.push({
               "sore adj. 酸痛的",
               "give up 放弃"
             ]
+          },
+          "stemZh": "第 60 空：______这些活让他浑身酸痛，不管有多累，他都从未放弃。",
+          "optionsZh": {
+            "A": "因为",
+            "B": "所以",
+            "C": "但是",
+            "D": "尽管；虽然"
           }
         },
         {
@@ -4209,6 +4455,13 @@ window.JINAN_PAPERS.push({
               "finally adv. 终于",
               "again adv. 再一次"
             ]
+          },
+          "stemZh": "第 61 空：终于，那一天到来了——James ______数了数他的钱：94 美元。",
+          "optionsZh": {
+            "A": "很快；不久",
+            "B": "已经",
+            "C": "又；再一次",
+            "D": "一次；曾经"
           }
         },
         {
@@ -4243,6 +4496,13 @@ window.JINAN_PAPERS.push({
               "rush v. 冲；急忙赶去",
               "pick up 取（货）"
             ]
+          },
+          "stemZh": "第 62 空：他______到商店，去取他想要的那辆自行车。",
+          "optionsZh": {
+            "A": "飞（fly 的过去式）",
+            "B": "冲；急忙赶往（rush 的过去式）",
+            "C": "移动；搬家（move 的过去式）",
+            "D": "开车（drive 的过去式）"
           }
         },
         {
@@ -4277,6 +4537,13 @@ window.JINAN_PAPERS.push({
               "proudly adv. 自豪地",
               "excited adj. 兴奋的"
             ]
+          },
+          "stemZh": "第 63 空：他______骑车回家，迫不及待地想把新自行车展示给朋友们看。",
+          "optionsZh": {
+            "A": "自豪地",
+            "B": "平静地",
+            "C": "安静地",
+            "D": "安全地"
           }
         },
         {
@@ -4311,6 +4578,13 @@ window.JINAN_PAPERS.push({
               "effort n. 努力",
               "value v. 珍视"
             ]
+          },
+          "stemZh": "第 64 空：这花了他很多______，但 James 知道，他更加珍惜自己的自行车……",
+          "optionsZh": {
+            "A": "努力",
+            "B": "风险（risk 的复数）",
+            "C": "勇气",
+            "D": "机会（chance 的复数）"
           }
         },
         {
@@ -4346,6 +4620,13 @@ window.JINAN_PAPERS.push({
               "impossible adj. 不可能的",
               "success n. 成功"
             ]
+          },
+          "stemZh": "第 65 空：他做到了自己曾经认为______的事，这种成功的感觉甚至比自行车本身还要美好。",
+          "optionsZh": {
+            "A": "不重要的",
+            "B": "简单的",
+            "C": "奇怪的",
+            "D": "不可能的"
           }
         }
       ],
@@ -5722,50 +6003,52 @@ window.JINAN_PAPERS.push({
           "stem": "假定你是校英语杂志社小记者李华。秋季运动会刚刚落幕，你拍摄了以下一组照片。请你根据照片内容，写一篇英文报道。\n内容包括：1. 描述图片故事；2. 分享你的感悟。\n注意：1. 词数100词左右；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。\n参考词汇提示词：temporarily 临时地　standing water 积水　the long jump 跳远",
           "visual": "g9-lx-writing-4panels",
           "wideVisual": true,
-          "answer": "An Unforgettable Sports Meeting\n\nOur school autumn sports meeting just came to an end, and it turned out to be truly unforgettable.\n\nBefore the events began, a heavy rain suddenly poured down, leaving deep standing water across the running track. The games had to be stopped temporarily, and many students looked worried under their umbrellas. However, as soon as the rain stopped, teachers and students rushed onto the field with brooms and mops to sweep away the water together. Thanks to their teamwork, the sun came out and the races soon started! Runners dashed forward bravely while classmates cheered loudly from the stands. Finally, the winners stood proudly on the podium, raising their trophy high with bright smiles.\n\nThis sports meeting taught me more than winning medals. When everyone unites and works together, no storm can stop us from shining!",
+          "answer": "An Unforgettable Sports Meeting\n    Our autumn sports meeting has just ended.\n    On the first morning, heavy rain poured down. Standing water covered the track, so the races and the long jump had to be stopped temporarily. Students waited under umbrellas, looking worried. As soon as the rain stopped, we all swept the water away with brooms. Soon the runners were ready at the starting line again. In the end, the winners stood proudly on the podium with medals and a trophy.\n    The rain stopped the games for a while, but it couldn't stop us. This taught me that teamwork can help us overcome any difficulty.",
           "score": 25,
           "knowledgePoint": "书面表达 · 看图写新闻报道（四图叙事 + 感悟）",
-          "analysis": "**① 审题**：身份是校英语杂志社小记者，文体是新闻报道；运动会刚刚结束，叙述用一般过去时；要点两个：描述四幅照片的故事、分享感悟；词数 100 左右，尽量用上所给词汇 temporarily、standing water。\n**② 看图列要点**：图①大雨，跑道积水，比赛暂停，同学们撑伞等待；图②师生拿着扫帚、拖把一起扫水；图③比赛开始，运动员起跑冲刺，同学们加油；图④获胜者站上领奖台，举起奖杯。\n**③ 谋篇布局**：第一段一句话点题；第二段按图①→④的顺序，用 Before ... / However, as soon as ... / Thanks to ... / Finally ... 串联；第三段用一两句话写感悟：团结协作，风雨无阻。\n**④ 范文亮点**：现在分词短语 leaving deep standing water、raising their trophy high 表示结果和伴随动作；被动语态 had to be stopped temporarily；as soon as、while 连接画面；结尾 no storm can stop us from shining 呼应开头的大雨，点明主题。",
+          "analysis": "**① 审题**：小记者写校园运动会报道；要点两个：描述四幅照片的故事 + 分享感悟；故事用一般过去时；参考词汇 temporarily、standing water、the long jump 都要用上；不写真实人名、校名；100 词左右。\n**② 看图列要点**：图①大雨、跑道积水，比赛临时暂停，同学们撑伞等待；图②雨停后大家拿扫帚扫水；图③运动员重新站上起跑线；图④获胜者戴着奖牌、捧着奖杯站上领奖台。\n**③ 结构**：一句导语 → 按图①→④叙事 → 两句感悟（大雨挡不住我们；团队合作能克服困难）。\n**④ 语言**：had to be stopped temporarily（被动 + 参考词）、looking worried（分词作状语）、As soon as …、with medals and a trophy、This taught me that …。范文全文 105 词。",
           "handout": {
-            "core": "四图顺序叙事（遇雨暂停 → 齐心扫水 → 开赛拼搏 → 登台领奖）+ 一句感悟。",
-            "trap": "只描述图片而漏写感悟，或叙述时态在过去时与现在时之间来回切换，都会失分。",
+            "core": "四图按顺序“图图有句”（积水暂停 → 扫水 → 重新开赛 → 领奖）+ 紧扣故事的感悟。",
+            "trap": "漏写某幅图或感悟、时态在过去时和现在时之间乱跳、参考词汇没用或用错（standing waters、temporary），都会失分。",
             "vocab": [
-              "temporarily adv. 暂时地",
               "standing water 积水",
-              "sweep away 清扫",
-              "podium n. 领奖台",
+              "temporarily adv. 临时地",
+              "the long jump 跳远",
+              "sweep away 扫走",
               "teamwork n. 团队合作"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达 看图写校园报道 · 审题、结构与高分句型",
+        "title": "书面表达 · 看图写校园运动会报道：审题、结构与高分句型",
         "corePoints": [
-          "审题要点：身份是校英语杂志社小记者，文体是新闻报道；运动会刚刚结束，叙述部分以一般过去时为主；内容两点缺一不可——① 按四幅照片描述故事，② 分享自己的感悟；词数 100 左右，所给词汇 temporarily、standing water 要尽量用上。",
-          "四图脉络：图①大雨、跑道积水、比赛暂停、同学们撑伞担忧 → 图②师生拿扫帚和拖把一起扫水 → 图③比赛开始、运动员起跑冲刺、同学们加油 → 图④获胜者站上领奖台、举起奖杯。",
-          "结构：第一段一句话点题（运动会刚结束，令人难忘）→ 第二段按图①→④叙述，用 Before ... / However, as soon as ... / Thanks to ... / Finally ... 串联 → 第三段写感悟（团结协作，风雨无阻）。",
-          "高分句型：come to an end；turn out to be；a heavy rain poured down, leaving ...（现在分词表结果）；had to be stopped temporarily（被动语态）；as soon as ...；Thanks to ...；... while ...（对比画面）；no storm can stop us from shining。",
-          "范文亮点：现在分词短语 leaving deep standing water、raising their trophy high 让画面更生动；结尾的 no storm 与开头的 heavy rain 首尾呼应，自然点明“团结就是力量”的主题。"
+          "审题要点：① 身份是校英语杂志社小记者，文体是新闻报道；② 两个要点：按四幅照片描述故事 + 分享感悟；③ 运动会刚结束，开头可用现在完成时（has just ended），照片里的事一律用一般过去时；④ 参考词汇 temporarily、standing water、the long jump 都要用上；⑤ 不写真实人名、校名；⑥ 100 词左右。",
+          "四图脉络：①大雨、跑道积水，比赛临时暂停，同学们撑伞等待 → ②雨一停，大家用扫帚扫水 → ③运动员重新站上起跑线 → ④获胜者戴着奖牌、捧着奖杯站上领奖台。",
+          "结构：一句导语（Our autumn sports meeting has just ended.）→ 按图①→④叙事（图①写三句，其余各一句）→ 两句感悟（对比 + 道理）。",
+          "范文关键句：Standing water covered the track, so the races and the long jump had to be stopped temporarily.（三个参考词一句用完）；As soon as the rain stopped, we all swept the water away with brooms.；The rain stopped the games for a while, but it couldn't stop us.",
+          "高分句型：had to be done（被动）；现在分词作伴随状语（looking worried）；as soon as …；with medals and a trophy；This taught me that …。"
         ],
         "vocabulary": [
           "unforgettable 难忘的",
-          "come to an end 结束",
+          "sports meeting 运动会",
           "pour down 倾泻而下",
           "standing water 积水",
-          "running track 跑道",
-          "temporarily 暂时地",
+          "track 跑道",
+          "the long jump 跳远",
+          "temporarily 临时地",
+          "worried 着急的",
+          "as soon as 一……就……",
+          "sweep away 扫走",
           "broom 扫帚",
-          "mop 拖把",
-          "sweep away 清扫",
-          "teamwork 团队合作",
-          "dash 冲刺",
-          "cheer 欢呼；加油",
+          "starting line 起跑线",
           "podium 领奖台",
+          "medal 奖牌",
           "trophy 奖杯",
-          "unite 团结"
+          "teamwork 团队合作",
+          "overcome 克服"
         ],
-        "tips": "范文约 150 词，用来学习句型和结构；考场上要控制在 100 词左右，可以把第二段每幅图压缩为一句话。叙述部分时态保持一般过去时，感悟部分可用一般现在时；文中不得出现真实的人名、校名。"
+        "tips": "看图写作“图图有句”：先看清每幅图里谁、在做什么，再按顺序写；起因（图①）可以多写一两句。参考词汇要用对：standing water 不可数，temporarily 是副词，the long jump 前有 the。全文 100 词左右（90—110）。"
       },
       "translation": [
         {
@@ -5788,79 +6071,91 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Our school autumn sports meeting just came to an end, and it turned out to be truly unforgettable.",
-          "zh": "我们学校的秋季运动会刚刚落下帷幕，事实证明，这是一场真正令人难忘的运动会。",
+          "en": "Our autumn sports meeting has just ended.",
+          "zh": "我们学校的秋季运动会刚刚结束。",
           "words": [
             {
-              "w": "come to an end",
-              "pos": "phr.",
+              "w": "autumn",
+              "pos": "n.",
+              "zh": "秋天（作定语：秋季的）"
+            },
+            {
+              "w": "end",
+              "pos": "v.",
               "zh": "结束"
-            },
-            {
-              "w": "turn out to be",
-              "pos": "phr.",
-              "zh": "结果是；（事后）证明是"
-            },
-            {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；确实"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Before the events began, a heavy rain suddenly poured down, leaving deep standing water across the running track.",
-          "zh": "比赛项目开始前，一场大雨突然倾盆而下，整条跑道上都留下了很深的积水。",
+          "en": "On the first morning, heavy rain poured down.",
+          "zh": "运动会第一天上午，下起了倾盆大雨。",
           "words": [
             {
-              "w": "event",
-              "pos": "n.",
-              "zh": "比赛项目；事件"
+              "w": "heavy rain",
+              "pos": "phr.",
+              "zh": "大雨"
             },
             {
               "w": "pour down",
               "pos": "phr.",
-              "zh": "倾泻而下"
-            },
+              "zh": "（雨）倾泻而下；下大雨"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Standing water covered the track, so the races and the long jump had to be stopped temporarily.",
+          "zh": "跑道上全是积水，所以赛跑项目和跳远比赛不得不临时暂停。",
+          "words": [
             {
               "w": "standing water",
               "pos": "phr.",
               "zh": "积水"
             },
             {
-              "w": "running track",
-              "pos": "phr.",
+              "w": "cover",
+              "pos": "v.",
+              "zh": "覆盖；遮盖"
+            },
+            {
+              "w": "track",
+              "pos": "n.",
               "zh": "跑道"
+            },
+            {
+              "w": "the long jump",
+              "pos": "phr.",
+              "zh": "跳远"
+            },
+            {
+              "w": "temporarily",
+              "pos": "adv.",
+              "zh": "临时地；暂时地"
             }
           ]
         },
         {
           "para": 3,
-          "en": "The games had to be stopped temporarily, and many students looked worried under their umbrellas.",
-          "zh": "比赛不得不暂停，许多同学撑着伞，脸上露出了担忧的神情。",
+          "en": "Students waited under umbrellas, looking worried.",
+          "zh": "同学们撑着伞在雨中等待，看上去很着急。",
           "words": [
-            {
-              "w": "temporarily",
-              "pos": "adv.",
-              "zh": "暂时地；临时地"
-            },
-            {
-              "w": "worried",
-              "pos": "adj.",
-              "zh": "担心的"
-            },
             {
               "w": "umbrella",
               "pos": "n.",
               "zh": "雨伞"
+            },
+            {
+              "w": "worried",
+              "pos": "adj.",
+              "zh": "担心的；着急的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "However, as soon as the rain stopped, teachers and students rushed onto the field with brooms and mops to sweep away the water together.",
-          "zh": "然而，雨一停，老师和同学们就拿着扫帚和拖把冲进场地，一起清扫积水。",
+          "en": "As soon as the rain stopped, we all swept the water away with brooms.",
+          "zh": "雨一停，我们大家就拿起扫帚把积水扫走了。",
           "words": [
             {
               "w": "as soon as",
@@ -5868,85 +6163,58 @@ window.JINAN_PAPERS.push({
               "zh": "一……就……"
             },
             {
-              "w": "rush",
-              "pos": "v.",
-              "zh": "冲；奔"
+              "w": "sweep away",
+              "pos": "phr.",
+              "zh": "扫走；扫除（sweep-swept-swept）"
             },
             {
               "w": "broom",
               "pos": "n.",
               "zh": "扫帚"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Soon the runners were ready at the starting line again.",
+          "zh": "很快，运动员们又在起跑线上做好了准备。",
+          "words": [
             {
-              "w": "mop",
+              "w": "runner",
               "pos": "n.",
-              "zh": "拖把"
+              "zh": "赛跑者；运动员"
             },
             {
-              "w": "sweep away",
+              "w": "be ready",
               "pos": "phr.",
-              "zh": "扫除；清除"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Thanks to their teamwork, the sun came out and the races soon started!",
-          "zh": "多亏了大家的齐心协力，太阳出来了，比赛也很快开始了！",
-          "words": [
+              "zh": "准备好"
+            },
             {
-              "w": "thanks to",
+              "w": "starting line",
               "pos": "phr.",
-              "zh": "多亏；由于"
-            },
-            {
-              "w": "teamwork",
-              "pos": "n.",
-              "zh": "团队合作"
-            },
-            {
-              "w": "race",
-              "pos": "n.",
-              "zh": "赛跑；比赛"
+              "zh": "起跑线"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Runners dashed forward bravely while classmates cheered loudly from the stands.",
-          "zh": "运动员们奋勇向前冲刺，同学们则在看台上大声加油。",
+          "en": "In the end, the winners stood proudly on the podium with medals and a trophy.",
+          "zh": "最后，获胜者们戴着奖牌、捧着奖杯，自豪地站在领奖台上。",
           "words": [
             {
-              "w": "dash",
-              "pos": "v.",
-              "zh": "猛冲；飞奔"
+              "w": "in the end",
+              "pos": "phr.",
+              "zh": "最后；最终"
             },
-            {
-              "w": "bravely",
-              "pos": "adv.",
-              "zh": "勇敢地"
-            },
-            {
-              "w": "cheer",
-              "pos": "v.",
-              "zh": "欢呼；加油"
-            },
-            {
-              "w": "stand",
-              "pos": "n.",
-              "zh": "看台（常用复数 stands）"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Finally, the winners stood proudly on the podium, raising their trophy high with bright smiles.",
-          "zh": "最后，获胜者们骄傲地站上领奖台，带着灿烂的笑容把奖杯高高举起。",
-          "words": [
             {
               "w": "winner",
               "pos": "n.",
               "zh": "获胜者"
+            },
+            {
+              "w": "proudly",
+              "pos": "adv.",
+              "zh": "自豪地"
             },
             {
               "w": "podium",
@@ -5954,9 +6222,9 @@ window.JINAN_PAPERS.push({
               "zh": "领奖台"
             },
             {
-              "w": "raise",
-              "pos": "v.",
-              "zh": "举起"
+              "w": "medal",
+              "pos": "n.",
+              "zh": "奖牌"
             },
             {
               "w": "trophy",
@@ -5967,54 +6235,391 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This sports meeting taught me more than winning medals.",
-          "zh": "这次运动会教给我的，远不只是赢得奖牌。",
+          "en": "The rain stopped the games for a while, but it couldn't stop us.",
+          "zh": "大雨让比赛暂停了一会儿，却没能阻挡我们。",
           "words": [
             {
-              "w": "more than",
+              "w": "for a while",
               "pos": "phr.",
-              "zh": "不只是；多于"
-            },
-            {
-              "w": "medal",
-              "pos": "n.",
-              "zh": "奖牌"
+              "zh": "一会儿；一段时间"
             }
           ]
         },
         {
           "para": 4,
-          "en": "When everyone unites and works together, no storm can stop us from shining!",
-          "zh": "当每个人都团结一心、齐心协力时，任何风雨都无法阻挡我们绽放光芒！",
+          "en": "This taught me that teamwork can help us overcome any difficulty.",
+          "zh": "这件事让我明白：团队合作能帮助我们克服任何困难。",
           "words": [
             {
-              "w": "unite",
-              "pos": "v.",
-              "zh": "团结；联合"
-            },
-            {
-              "w": "work together",
-              "pos": "phr.",
-              "zh": "合作"
-            },
-            {
-              "w": "storm",
+              "w": "teamwork",
               "pos": "n.",
-              "zh": "暴风雨"
+              "zh": "团队合作"
             },
             {
-              "w": "stop sb from doing sth",
-              "pos": "phr.",
-              "zh": "阻止某人做某事"
-            },
-            {
-              "w": "shine",
+              "w": "overcome",
               "pos": "v.",
-              "zh": "发光；闪耀"
+              "zh": "克服；战胜"
+            },
+            {
+              "w": "difficulty",
+              "pos": "n.",
+              "zh": "困难"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "新闻报道（校英语杂志）· 看图记叙 + 谈感悟：本质是“按四幅照片讲一个完整的故事 + 一段感悟”，用报道的口吻写",
+          "audience": "校英语杂志的读者——全校师生；小记者李华用照片和文字报道刚刚结束的秋季运动会",
+          "person": "以第三人称叙述为主（students, the runners, the winners）；小记者本人也参与了扫水，所以扫水、感悟处用第一人称 we / us / me",
+          "tense": "开头一句用现在完成时（has just ended，运动会刚刚结束）；讲照片里的故事用一般过去时（poured, covered, had to be stopped, waited, swept, were, stood）；感悟最后一句用一般现在时（teamwork can help us …），讲的是普遍道理",
+          "wordLimit": "100 词左右，按 90—110 词把握。题目没有给出开头、结尾或标题；本文自拟的标题（4 词）也一并计入，全文 105 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "开头：交代事件——秋季运动会刚刚结束（报道的导语）",
+              "quote": "Our autumn sports meeting has just ended."
+            },
+            {
+              "point": "图①：大雨、跑道积水，赛跑和跳远临时暂停，同学们撑伞等待",
+              "quote": [
+                "On the first morning, heavy rain poured down.",
+                "Standing water covered the track, so the races and the long jump had to be stopped temporarily.",
+                "Students waited under umbrellas, looking worried."
+              ]
+            },
+            {
+              "point": "图②：雨一停，大家拿扫帚把积水扫走",
+              "quote": "As soon as the rain stopped, we all swept the water away with brooms."
+            },
+            {
+              "point": "图③：比赛恢复，运动员在起跑线上准备",
+              "quote": "Soon the runners were ready at the starting line again."
+            },
+            {
+              "point": "图④：获胜者戴着奖牌、捧着奖杯站上领奖台",
+              "quote": "In the end, the winners stood proudly on the podium with medals and a trophy."
+            },
+            {
+              "point": "分享感悟：大雨挡不住我们，团队合作能克服困难",
+              "quote": [
+                "The rain stopped the games for a while, but it couldn't stop us.",
+                "This taught me that teamwork can help us overcome any difficulty."
+              ]
+            }
+          ],
+          "notes": [
+            "四幅照片要按①→④的顺序逐一写到，每幅至少一句：①下雨积水、②扫水、③重新开赛、④领奖。",
+            "看清图意：图①是撑伞的同学和被水淹的跑道；图②是一群学生拿扫帚推水；图③是运动员蹲在起跑线上、发令员举旗；图④是三名获胜者站在 1、2、3 号领奖台上，中间的冠军举着奖杯。",
+            "参考词汇三个都要用上并用对：standing water（积水，不可数）、temporarily（临时地，修饰 had to be stopped）、the long jump（跳远，前面要有 the）。图中没有画跳远，可以像范文一样把它写成“因积水暂停的项目之一”，既用上词汇又不和图片矛盾。",
+            "报道写的是刚结束的运动会：开头用现在完成时 has just ended，照片里的事情一律用一般过去时。",
+            "不得出现真实的人名、校名：用 students、the runners、the winners、our autumn sports meeting 等称呼，不写“××中学”。",
+            "感悟要从故事里自然得出（下雨 → 一起扫水 → 比赛继续），不要贴一句与故事无关的口号。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（自拟，4 词）",
+            "content": "An Unforgettable Sports Meeting。",
+            "purpose": "报道最好有标题；unforgettable 一词就点出这次运动会的特别之处。"
+          },
+          {
+            "part": "第 1 段 · 导语（1 句）",
+            "content": "交代事件：我们的秋季运动会刚刚结束。",
+            "purpose": "新闻报道开门见山，先告诉读者报道的是什么事。"
+          },
+          {
+            "part": "第 2 段 · 按图叙事（6 句，约 70 词）",
+            "content": "图① 3 句（大雨 → 积水、比赛暂停 → 同学们撑伞等待）→ 图② 1 句（扫水）→ 图③ 1 句（重新开赛）→ 图④ 1 句（领奖）。",
+            "purpose": "完成要点 1“描述图片故事”；图①是故事的起因，写足三句，后面三幅图各一句，详略得当。"
+          },
+          {
+            "part": "第 3 段 · 感悟（2 句，约 24 词）",
+            "content": "对比句（大雨让比赛停了一会儿，却挡不住我们）→ 道理句（团队合作能克服任何困难）。",
+            "purpose": "完成要点 2“分享感悟”；感悟紧扣“雨中扫水”的情节。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "自拟标题，第一段用一句导语交代事件",
+            "detail": "题目让写“报道”，报道一般有标题，自拟一个简短的即可：An Unforgettable Sports Meeting（一场难忘的运动会）。正文第一句是导语，告诉读者报道的是什么：Our autumn sports meeting has just ended. 运动会“刚刚结束”，对现在仍有影响，用现在完成时 has just ended；just 放在 has 和过去分词之间。用 our 代替校名，遵守“不得出现校名”。",
+            "write": "Our autumn sports meeting has just ended.",
+            "why": "开门见山交代事件，符合新闻报道的写法；一句话就和题目“秋季运动会刚刚落幕”对上。"
+          },
+          {
+            "title": "图①（上）：大雨倾盆、跑道积水——用上 standing water 和 temporarily",
+            "detail": "从这里开始讲照片里的故事，全部用一般过去时。先交代时间和天气：On the first morning, heavy rain poured down.（pour down 写出雨大）。再写后果：Standing water covered the track（积水盖住了跑道），so 引出结果——比赛不得不临时暂停。“不得不被暂停”用 had to be stopped（had to + 被动语态），temporarily 放在句末修饰它。图中没有跳远，可以把参考词汇 the long jump 写成“被暂停的项目之一”：the races and the long jump，既用上了词汇，又不和图片矛盾。",
+            "write": [
+              "On the first morning, heavy rain poured down.",
+              "Standing water covered the track, so the races and the long jump had to be stopped temporarily."
+            ],
+            "why": "三个参考词汇在一句里全部用对；起因交代得清清楚楚，后面“扫水”才有理由。"
+          },
+          {
+            "title": "图①（下）：撑伞等待的同学——用现在分词写神态",
+            "detail": "图①的前景是两个撑伞的同学站在积水的跑道边。写成 Students waited under umbrellas, looking worried. 主句写动作（waited under umbrellas），现在分词短语 looking worried 写伴随的神态（看上去很着急）。looking 的逻辑主语就是 students，用法正确。",
+            "write": "Students waited under umbrellas, looking worried.",
+            "why": "图中的人物和细节都写到了；分词作伴随状语一句话写出两层意思，是九年级的加分结构。"
+          },
+          {
+            "title": "图②：雨一停就扫水——as soon as 写出“立刻行动”",
+            "detail": "图②是一群学生拿着扫帚推走跑道上的积水。用 as soon as（一……就……）把“雨停”和“扫水”紧紧连起来，写出大家的积极：As soon as the rain stopped, we all swept the water away with brooms. 小记者自己也参与了，所以用 we all（我们大家），自然地写出“齐心协力”。sweep 的过去式是 swept；sweep away 是动副短语，宾语是名词时放在中间或后面都可以。",
+            "write": "As soon as the rain stopped, we all swept the water away with brooms.",
+            "why": "as soon as 衔接上一幅图，故事不跳跃；we all 为最后一段的 teamwork 埋下伏笔。"
+          },
+          {
+            "title": "图③④：重新开赛、登台领奖——各用一句写出画面",
+            "detail": "图③是运动员蹲在起跑线上、发令员举旗准备发令：Soon the runners were ready at the starting line again. Soon 承接上一句的扫水，again 说明比赛“恢复”了。图④是三名获胜者站在领奖台上，戴着奖牌，中间的冠军举着奖杯：In the end, the winners stood proudly on the podium with medals and a trophy. In the end 表示故事结束；with 短语一次写出奖牌和奖杯两个细节；proudly 写神态。",
+            "write": [
+              "Soon the runners were ready at the starting line again.",
+              "In the end, the winners stood proudly on the podium with medals and a trophy."
+            ],
+            "why": "后两幅图各一句、详略得当；Soon … again、In the end 把四幅图串成一条完整的时间线。"
+          },
+          {
+            "title": "写感悟：先对比，再讲道理",
+            "detail": "感悟要从故事里来。第一句用对比：The rain stopped the games for a while, but it couldn't stop us.（大雨让比赛停了一会儿，却挡不住我们）——前半句回扣图①，后半句回扣图②③。第二句点明道理：This taught me that teamwork can help us overcome any difficulty. This 指这次经历；that 引导宾语从句；从句讲的是普遍道理，用一般现在时（can help）。help sb. do sth. 中 do 用原形。",
+            "write": [
+              "The rain stopped the games for a while, but it couldn't stop us.",
+              "This taught me that teamwork can help us overcome any difficulty."
+            ],
+            "why": "感悟与故事严丝合缝：故事讲“一起扫水让比赛继续”，道理就落在 teamwork；对比句简短有力，读起来像真正的报道结尾。"
+          },
+          {
+            "title": "全文自查（交卷前逐项核对）",
+            "detail": "① 四幅图是否都有对应句，顺序是否①→④；② 感悟是否写了；③ 时态：has just ended 之后，故事部分全部是一般过去时（poured, covered, had to be stopped, waited, swept, were, stood），道理句用一般现在时；④ 三个参考词汇 standing water、temporarily、the long jump 是否都用上、用对；⑤ 词数：全文 105 词（含自拟标题），在 90—110 之间；⑥ 没有出现人名、校名；sweep 的过去式 swept、couldn't 的撇号写对。",
+            "why": "看图报道最容易丢的就是“漏图”“时态乱”“参考词没用”，逐项核对就能避免。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，内容要点齐全；语言准确，句式和词汇有变化；行文连贯；格式和语言符合报道的要求，完全达到写作目的。本文逐条做到，见下。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "四幅照片按①→④逐一写到：①大雨积水、比赛暂停、同学撑伞等待（3 句）；②雨停扫水；③运动员回到起跑线；④获胜者带着奖牌和奖杯站上领奖台。感悟两句，紧扣“雨中扫水、比赛继续”的情节。没有添加与图意矛盾的内容。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构有变化：现在完成时（has just ended）、had to + 被动语态（had to be stopped temporarily）、现在分词作伴随状语（looking worried）、as soon as 引导的时间状语从句、with 介词短语（with medals and a trophy）、宾语从句（taught me that …）、but 对比句。三个参考词汇全部用对；pour down、sweep away、in the end、for a while 等短语地道。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "导语 → 按图叙事 → 感悟，三段层次分明。On the first morning、As soon as、Soon … again、In the end 串起时间线；感悟句 The rain stopped the games …, but it couldn't stop us 同时回扣图①和图②③，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "有标题、有导语，符合新闻报道的写法；以客观叙述为主，结尾才写个人感悟；小记者参与了扫水，用 we all 自然真实。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 105 词（含自拟标题），符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "It is raining heavily and the games are stopped.",
+            "right": "Heavy rain poured down, so the games had to be stopped temporarily.",
+            "why": "运动会已经结束，照片里的事要用一般过去时；“不得不暂停”用 had to be stopped（被动）。"
+          },
+          {
+            "wrong": "There were many standing waters on the track.",
+            "right": "Standing water covered the track.",
+            "why": "water 是不可数名词，standing water 不能加 s，也不能用 many 修饰。"
+          },
+          {
+            "wrong": "The games had to stop temporary.",
+            "right": "The games had to be stopped temporarily.",
+            "why": "修饰动词要用副词 temporarily；比赛是“被”叫停的，用被动语态 be stopped。"
+          },
+          {
+            "wrong": "We played long jump after the rain.",
+            "right": "… the races and the long jump had to be stopped temporarily.",
+            "why": "the long jump 前面要有 the；图中并没有跳远的画面，把它写成“因积水暂停的项目”，才不会和图片矛盾。"
+          },
+          {
+            "wrong": "As soon as the rain stopped, we sweeped the water away.",
+            "right": "As soon as the rain stopped, we all swept the water away with brooms.",
+            "why": "sweep 是不规则动词，过去式是 swept。"
+          },
+          {
+            "wrong": "只写四幅图，最后没有感悟；或感悟只写 Sports are good for us.",
+            "right": "The rain stopped the games for a while, but it couldn't stop us. This taught me that teamwork can help us overcome any difficulty.",
+            "why": "“分享感悟”是要点 2，漏写直接降档；感悟要和故事有关（一起扫水 → 团队合作）。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "unforgettable",
+            "pos": "adj.",
+            "zh": "难忘的",
+            "note": "forget 的派生词：un- + forget + t + -able",
+            "inEssay": "An Unforgettable Sports Meeting",
+            "inEssayZh": "一场难忘的运动会"
+          },
+          {
+            "w": "sports meeting",
+            "pos": "phr.",
+            "zh": "运动会",
+            "inEssay": "Our autumn sports meeting has just ended.",
+            "inEssayZh": "我们学校的秋季运动会刚刚结束。"
+          },
+          {
+            "w": "pour down",
+            "pos": "phr.",
+            "zh": "（雨）倾泻而下；下大雨",
+            "inEssay": "heavy rain poured down",
+            "inEssayZh": "下起了倾盆大雨"
+          },
+          {
+            "w": "standing water",
+            "pos": "phr.",
+            "zh": "积水",
+            "note": "不可数，不加 s",
+            "inEssay": "Standing water covered the track",
+            "inEssayZh": "跑道上全是积水"
+          },
+          {
+            "w": "track",
+            "pos": "n.",
+            "zh": "跑道",
+            "inEssay": "covered the track",
+            "inEssayZh": "盖住了跑道"
+          },
+          {
+            "w": "the long jump",
+            "pos": "phr.",
+            "zh": "跳远",
+            "note": "the high jump 跳高",
+            "inEssay": "the races and the long jump",
+            "inEssayZh": "赛跑项目和跳远比赛"
+          },
+          {
+            "w": "temporarily",
+            "pos": "adv.",
+            "zh": "临时地；暂时地",
+            "note": "形容词 temporary",
+            "inEssay": "had to be stopped temporarily",
+            "inEssayZh": "不得不临时暂停"
+          },
+          {
+            "w": "umbrella",
+            "pos": "n.",
+            "zh": "雨伞",
+            "inEssay": "waited under umbrellas",
+            "inEssayZh": "撑着伞等待"
+          },
+          {
+            "w": "worried",
+            "pos": "adj.",
+            "zh": "担心的；着急的",
+            "note": "look worried 看上去很着急",
+            "inEssay": "looking worried",
+            "inEssayZh": "看上去很着急"
+          },
+          {
+            "w": "as soon as",
+            "pos": "conj.",
+            "zh": "一……就……",
+            "inEssay": "As soon as the rain stopped",
+            "inEssayZh": "雨一停"
+          },
+          {
+            "w": "sweep away",
+            "pos": "phr.",
+            "zh": "扫走；扫除",
+            "note": "sweep-swept-swept",
+            "inEssay": "swept the water away with brooms",
+            "inEssayZh": "用扫帚把积水扫走"
+          },
+          {
+            "w": "starting line",
+            "pos": "phr.",
+            "zh": "起跑线",
+            "note": "finishing line 终点线",
+            "inEssay": "ready at the starting line again",
+            "inEssayZh": "又在起跑线上做好了准备"
+          },
+          {
+            "w": "podium",
+            "pos": "n.",
+            "zh": "领奖台",
+            "inEssay": "stood proudly on the podium",
+            "inEssayZh": "自豪地站在领奖台上"
+          },
+          {
+            "w": "medal",
+            "pos": "n.",
+            "zh": "奖牌",
+            "note": "gold medal 金牌",
+            "inEssay": "with medals and a trophy",
+            "inEssayZh": "戴着奖牌、捧着奖杯"
+          },
+          {
+            "w": "for a while",
+            "pos": "phr.",
+            "zh": "一会儿；一段时间",
+            "inEssay": "stopped the games for a while",
+            "inEssayZh": "让比赛暂停了一会儿"
+          },
+          {
+            "w": "teamwork",
+            "pos": "n.",
+            "zh": "团队合作",
+            "inEssay": "teamwork can help us overcome any difficulty",
+            "inEssayZh": "团队合作能帮助我们克服任何困难"
+          },
+          {
+            "w": "overcome",
+            "pos": "v.",
+            "zh": "克服；战胜",
+            "note": "overcome-overcame-overcome",
+            "inEssay": "overcome any difficulty",
+            "inEssayZh": "克服任何困难"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Standing water covered the track, so the races and the long jump had to be stopped temporarily.",
+            "zh": "跑道上全是积水，所以赛跑项目和跳远比赛不得不临时暂停。",
+            "pattern": "原因, so sth. had to be done + 副词",
+            "note": "had to + 被动语态写“不得不被……”，叙述意外情况很常用。迁移：It rained heavily, so the school trip had to be put off."
+          },
+          {
+            "en": "Students waited under umbrellas, looking worried.",
+            "zh": "同学们撑着伞在雨中等待，看上去很着急。",
+            "pattern": "主语 + 谓语, doing …（现在分词作伴随状语）",
+            "note": "分词的逻辑主语要和句子主语一致（是 students 看上去着急）。迁移：The children ran out of the classroom, laughing happily."
+          },
+          {
+            "en": "As soon as the rain stopped, we all swept the water away with brooms.",
+            "zh": "雨一停，我们大家就拿起扫帚把积水扫走了。",
+            "pattern": "As soon as + 从句, 主句",
+            "note": "表示两件事紧接着发生，写出“立刻行动”。迁移：As soon as the bell rang, we rushed to the playground."
+          },
+          {
+            "en": "The rain stopped the games for a while, but it couldn't stop us.",
+            "zh": "大雨让比赛暂停了一会儿，却没能阻挡我们。",
+            "pattern": "A stopped B for a while, but it couldn't stop C.",
+            "note": "同一个动词前后对照，句子短而有力，适合作感悟段的第一句。迁移：The snow stopped the buses for a while, but it couldn't stop our teachers from coming to school."
+          },
+          {
+            "en": "This taught me that teamwork can help us overcome any difficulty.",
+            "zh": "这件事让我明白：团队合作能帮助我们克服任何困难。",
+            "pattern": "This taught me that … / help sb. do sth.",
+            "note": "用 This taught me that … 引出道理，是写感悟的常用句型。迁移：This experience taught me that practice makes perfect."
+          }
+        ],
+        "officialNote": "原参考范文 140 词（含标题），超出“100 词左右”的要求，参考词汇 the long jump 也没有用上。本范文按四幅照片逐一叙述，三个参考词汇全部用上，全文 105 词（含自拟标题）。",
+        "wordCount": "全文 105 词"
+      },
+      "modelEssay": "An Unforgettable Sports Meeting\n    Our autumn sports meeting has just ended.\n    On the first morning, heavy rain poured down. Standing water covered the track, so the races and the long jump had to be stopped temporarily. Students waited under umbrellas, looking worried. As soon as the rain stopped, we all swept the water away with brooms. Soon the runners were ready at the starting line again. In the end, the winners stood proudly on the podium with medals and a trophy.\n    The rain stopped the games for a while, but it couldn't stop us. This taught me that teamwork can help us overcome any difficulty."
     }
   ],
   "summary": "2026年11月济南市历下区九年级上学期期中英语真题：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

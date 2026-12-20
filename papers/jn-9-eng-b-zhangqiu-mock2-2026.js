@@ -1036,6 +1036,13 @@ window.JINAN_PAPERS.push({
               "written adj. 书面的",
               "unlike prep. 与……不同"
             ]
+          },
+          "stemZh": "春假期间学校通常避免布置什么？",
+          "optionsZh": {
+            "A": "户外活动计划。",
+            "B": "书面作业任务。",
+            "C": "家庭时光建议。",
+            "D": "参观科技馆的活动。"
           }
         },
         {
@@ -1072,6 +1079,13 @@ window.JINAN_PAPERS.push({
               "support v. 支持",
               "salary n. 工资"
             ]
+          },
+          "stemZh": "公司为什么可能会给家长放带薪假？",
+          "optionsZh": {
+            "A": "为了支持家庭度假时光。",
+            "B": "为了在春天关闭办公室。",
+            "C": "为了节省工资开支。",
+            "D": "为了鼓励外出购物。"
           }
         },
         {
@@ -1107,6 +1121,13 @@ window.JINAN_PAPERS.push({
               "explore v. 探索",
               "cultural site 文化景点"
             ]
+          },
+          "stemZh": "“hands-on learning”可能是什么意思？",
+          "optionsZh": {
+            "A": "通过认真听来学习。",
+            "B": "通过做真实的活动来学习。",
+            "C": "只从课本中学习。",
+            "D": "通过网络视频学习。"
           }
         },
         {
@@ -1142,6 +1163,13 @@ window.JINAN_PAPERS.push({
               "reduce v. 减少",
               "replace v. 取代"
             ]
+          },
+          "stemZh": "春假的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了降低旅行费用。",
+            "B": "为了取代暑假。",
+            "C": "为了帮助学生学习和放松。",
+            "D": "为了让老师有更多的休息时间。"
           }
         },
         {
@@ -1177,6 +1205,13 @@ window.JINAN_PAPERS.push({
               "supportive adj. 支持的",
               "doubtful adj. 怀疑的"
             ]
+          },
+          "stemZh": "作者对春假的态度如何？",
+          "optionsZh": {
+            "A": "担忧且怀疑的。",
+            "B": "困惑且不确定的。",
+            "C": "厌倦且不感兴趣的。",
+            "D": "积极且支持的。"
           }
         }
       ],
@@ -1650,6 +1685,13 @@ window.JINAN_PAPERS.push({
               "beside prep. 在……旁边",
               "calm adj. 平静的"
             ]
+          },
+          "stemZh": "老人平常钓鱼的地点在哪里？",
+          "optionsZh": {
+            "A": "和男孩们在同一个平静的湖边。",
+            "B": "在平静水面上的一座桥附近。",
+            "C": "在一个水流缓慢的大水塘里。",
+            "D": "在一条水流湍急的河边。"
           }
         },
         {
@@ -1686,6 +1728,13 @@ window.JINAN_PAPERS.push({
               "method n. 方法",
               "patient adj. 有耐心的"
             ]
+          },
+          "stemZh": "年轻人对这位老渔夫有什么看法？",
+          "optionsZh": {
+            "A": "他似乎非常有耐心。",
+            "B": "他的方法显得不明智。",
+            "C": "他比他们更有经验。",
+            "D": "他害怕在湖里钓鱼。"
           }
         },
         {
@@ -1722,6 +1771,13 @@ window.JINAN_PAPERS.push({
               "overcome v. 克服",
               "avoid v. 避免"
             ]
+          },
+          "stemZh": "老人如何看待生活中的困难？",
+          "optionsZh": {
+            "A": "如果可能的话，应该总是避开它们。",
+            "B": "它们让生活变得不那么快乐。",
+            "C": "只有最强大的人才有希望克服它们。",
+            "D": "它们实际上可能对成长有益。"
           }
         },
         {
@@ -1757,6 +1813,13 @@ window.JINAN_PAPERS.push({
               "wise adj. 有智慧的",
               "lesson n. 教训；启示"
             ]
+          },
+          "stemZh": "这个故事的最佳标题是什么？",
+          "optionsZh": {
+            "A": "和朋友们一起钓鱼的乐趣",
+            "B": "来自一位睿智渔夫的意外一课",
+            "C": "如何在河里钓到最大的鱼",
+            "D": "湍急水流的危险"
           }
         },
         {
@@ -1792,6 +1855,13 @@ window.JINAN_PAPERS.push({
               "technical adj. 技术的",
               "travel guide 旅游指南"
             ]
+          },
+          "stemZh": "你可能会在哪里读到这篇短文？",
+          "optionsZh": {
+            "A": "在一本科学教科书中。",
+            "B": "在一本技术类杂志中。",
+            "C": "在一本故事集中。",
+            "D": "在一本旅游指南中。"
           }
         }
       ],
@@ -2316,6 +2386,13 @@ window.JINAN_PAPERS.push({
               "cycle n. 周期",
               "at first 起初；首先"
             ]
+          },
+          "stemZh": "每个睡眠周期有多少个阶段？",
+          "optionsZh": {
+            "A": "三个。",
+            "B": "四个。",
+            "C": "五个。",
+            "D": "六个。"
           }
         },
         {
@@ -2351,6 +2428,13 @@ window.JINAN_PAPERS.push({
               "drop v. 下降",
               "heart rate 心率"
             ]
+          },
+          "stemZh": "在睡眠周期的第二个阶段，你可能会出现什么情况？",
+          "optionsZh": {
+            "A": "你的肌肉变得放松。",
+            "B": "你睡得很沉，而且心率很高。",
+            "C": "你的体温下降。",
+            "D": "你可能会做很多梦。"
           }
         },
         {
@@ -2386,6 +2470,13 @@ window.JINAN_PAPERS.push({
               "be full of energy 精力充沛",
               "rapidly adv. 快速地"
             ]
+          },
+          "stemZh": "如果你在“错误”的阶段醒来，会发生什么？",
+          "optionsZh": {
+            "A": "你的眼睛会快速转动。",
+            "B": "你可能会很快失去能量。",
+            "C": "你可能会做噩梦。",
+            "D": "你可能会精力不充沛。"
           }
         },
         {
@@ -2422,6 +2513,13 @@ window.JINAN_PAPERS.push({
               "based on 根据",
               "prevent v. 阻止"
             ]
+          },
+          "stemZh": "Sleep Calculator 能为用户做什么？",
+          "optionsZh": {
+            "A": "为你提供可以遵循的最佳就寝时间。",
+            "B": "防止你做很多梦。",
+            "C": "在你睡过头时叫醒你。",
+            "D": "让你更快入睡。"
           }
         },
         {
@@ -2457,6 +2555,13 @@ window.JINAN_PAPERS.push({
               "as long as 只要",
               "oversleep v. 睡过头"
             ]
+          },
+          "stemZh": "从最后两段中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "只要睡够 8 个小时，你可以在任何时间上床睡觉。",
+            "B": "你睡得越久，感觉就会越好。",
+            "C": "良好的睡眠需要遵循你的生物钟。",
+            "D": "如果你是自然醒来的，那就是最好的睡眠。"
           }
         }
       ],
@@ -3167,6 +3272,13 @@ window.JINAN_PAPERS.push({
               "agent n. 智能体；代理",
               "perform v. 执行；完成"
             ]
+          },
+          "stemZh": "根据短文，OpenClaw 是什么？",
+          "optionsZh": {
+            "A": "一款类似 ChatGPT 的传统 AI 聊天机器人。",
+            "B": "一种能自己整理文件的新型应用程序。",
+            "C": "一个在网上走红的红色龙虾标志。",
+            "D": "一款能在电脑上执行任务的开源 AI 智能体工具。"
           }
         },
         {
@@ -3202,6 +3314,13 @@ window.JINAN_PAPERS.push({
               "agreement n. 同意",
               "take action 采取行动"
             ]
+          },
+          "stemZh": "下列哪一项体现了 OpenClaw 的用途？",
+          "optionsZh": {
+            "A": "只给用户提供在线建议。",
+            "B": "整理文件和发送邮件。",
+            "C": "提供免费的安装服务。",
+            "D": "未经人类同意就完成所有电脑任务。"
           }
         },
         {
@@ -3237,7 +3356,8 @@ window.JINAN_PAPERS.push({
               "install v. 安装",
               "set up 安装；设置"
             ]
-          }
+          },
+          "stemZh": "第 4 段中画线词“installation”可能是什么意思？"
         },
         {
           "id": "39",
@@ -3272,6 +3392,13 @@ window.JINAN_PAPERS.push({
               "not as ... as ... 不如……",
               "technical knowledge 技术知识"
             ]
+          },
+          "stemZh": "下列哪一项最适合填入________处？",
+          "optionsZh": {
+            "A": "幸运的是，每个人都能使用 OpenClaw。",
+            "B": "此外，OpenClaw 在中国网民中非常受欢迎。",
+            "C": "然而，使用 OpenClaw 并不像和聊天机器人对话那么简单。",
+            "D": "不幸的是，由于太难，几乎所有人都放弃了安装 OpenClaw。"
           }
         },
         {
@@ -3307,6 +3434,13 @@ window.JINAN_PAPERS.push({
               "remind v. 提醒",
               "risk n. 风险"
             ]
+          },
+          "stemZh": "作者写这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "解释为什么 AI 工具比人类更好。",
+            "B": "教人们如何正确、安全地使用 OpenClaw。",
+            "C": "介绍一款热门的 AI 工具，并提醒人们注意它的风险。",
+            "D": "展示如何通过提供“龙虾安装”服务赚钱。"
           }
         }
       ],
@@ -3351,31 +3485,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Most people procrastinate because they fear failure."
+          "text": "Most people procrastinate because they fear failure.",
+          "zh": "大多数人拖延是因为害怕失败。"
         },
         {
           "key": "B",
-          "text": "But this feeling usually appears once you take the first step."
+          "text": "But this feeling usually appears once you take the first step.",
+          "zh": "但一旦你迈出第一步，这种感觉通常就会出现。"
         },
         {
           "key": "C",
-          "text": "It might seem too simple, but it really works."
+          "text": "It might seem too simple, but it really works.",
+          "zh": "这听起来可能太简单了，但它真的管用。"
         },
         {
           "key": "D",
-          "text": "The key is to focus on the very next small action."
+          "text": "The key is to focus on the very next small action.",
+          "zh": "关键是把注意力集中在紧接着要做的那一个小行动上。"
         },
         {
           "key": "E",
-          "text": "These small changes can greatly improve your focus."
+          "text": "These small changes can greatly improve your focus.",
+          "zh": "这些小小的改变能大大提高你的专注力。"
         },
         {
           "key": "F",
-          "text": "Finally, be patient with yourself."
+          "text": "Finally, be patient with yourself.",
+          "zh": "最后，要对自己有耐心。"
         },
         {
           "key": "G",
-          "text": "Why do we always choose to do easier things first?"
+          "text": "Why do we always choose to do easier things first?",
+          "zh": "为什么我们总是选择先做更容易的事情呢？"
         }
       ],
       "translation": [
@@ -4244,6 +4385,12 @@ window.JINAN_PAPERS.push({
               "excited adj. 兴奋的",
               "festival n. 节日"
             ]
+          },
+          "optionsZh": {
+            "A": "没有，我当时忙着写作业，太忙了。",
+            "B": "去了，太精彩了！",
+            "C": "科学不是我最喜欢的科目。",
+            "D": "很无聊。"
           }
         },
         {
@@ -4279,6 +4426,12 @@ window.JINAN_PAPERS.push({
               "activity n. 活动",
               "workshop n. 工作坊"
             ]
+          },
+          "optionsZh": {
+            "A": "你体验了其中的什么活动吗？",
+            "B": "这些机器人是在哪里制造的？",
+            "C": "门票多少钱？",
+            "D": "你害怕新技术吗？"
           }
         },
         {
@@ -4314,6 +4467,12 @@ window.JINAN_PAPERS.push({
               "last v. 持续",
               "until prep. 直到"
             ]
+          },
+          "optionsZh": {
+            "A": "一台 3D 打印机多少钱？",
+            "B": "科技节持续了多长时间？",
+            "C": "谁教你做钥匙扣的？",
+            "D": "你为什么不喜欢科技？"
           }
         },
         {
@@ -4349,6 +4508,12 @@ window.JINAN_PAPERS.push({
               "headset n. 头戴式设备",
               "put on 戴上；穿上"
             ]
+          },
+          "optionsZh": {
+            "A": "它是一种新型汽车吗？",
+            "B": "VR 是如何运作的？",
+            "C": "我可以在网上买 VR 头戴设备吗？",
+            "D": "你更喜欢火星还是海洋？"
           }
         },
         {
@@ -4384,6 +4549,12 @@ window.JINAN_PAPERS.push({
               "regret doing 后悔做了某事",
               "text v. 发短信"
             ]
+          },
+          "optionsZh": {
+            "A": "下次你应该来拜访我。",
+            "B": "我一点都不感兴趣。",
+            "C": "下次你能告诉我一声吗？",
+            "D": "谢谢你的帮助。"
           }
         }
       ],
@@ -4824,6 +4995,13 @@ window.JINAN_PAPERS.push({
               "creativity n. 创造力",
               "teamwork n. 团队合作"
             ]
+          },
+          "stemZh": "第 51 空：对学生们来说，这是一个展示创造力和团队合作能力的好______。",
+          "optionsZh": {
+            "A": "机会",
+            "B": "问题；难题",
+            "C": "错误",
+            "D": "原因；理由"
           }
         },
         {
@@ -4859,6 +5037,13 @@ window.JINAN_PAPERS.push({
               "solve v. 解决；破解",
               "maze n. 迷宫"
             ]
+          },
+          "stemZh": "第 52 空：……我们决定______一个能走出简单迷宫的机器人。",
+          "optionsZh": {
+            "A": "买",
+            "B": "建造；制作",
+            "C": "找到；发现",
+            "D": "（向别人）借"
           }
         },
         {
@@ -4894,6 +5079,13 @@ window.JINAN_PAPERS.push({
               "research v. 研究",
               "design v. 设计"
             ]
+          },
+          "stemZh": "第 53 空：我们放学后______了很多时间研究、设计和制作我们的机器人。",
+          "optionsZh": {
+            "A": "浪费（waste 的过去式）",
+            "B": "花费（spend 的过去式）",
+            "C": "节省；拯救（save 的过去式）",
+            "D": "错过；想念（miss 的过去式）"
           }
         },
         {
@@ -4929,6 +5121,13 @@ window.JINAN_PAPERS.push({
               "succeed v. 成功",
               "appear v. 出现"
             ]
+          },
+          "stemZh": "第 54 空：起初，我们的机器人经常______，没法好好运行。",
+          "optionsZh": {
+            "A": "工作；运转（work 的过去式）",
+            "B": "成功（succeed 的过去式）",
+            "C": "失败；出故障（fail 的过去式）",
+            "D": "出现（appear 的过去式）"
           }
         },
         {
@@ -4964,6 +5163,13 @@ window.JINAN_PAPERS.push({
               "proud adj. 自豪的",
               "give up 放弃"
             ]
+          },
+          "stemZh": "第 55 空：我们感到______，想要放弃。",
+          "optionsZh": {
+            "A": "开心的",
+            "B": "兴奋的",
+            "C": "自豪的",
+            "D": "失望的"
           }
         },
         {
@@ -4999,6 +5205,13 @@ window.JINAN_PAPERS.push({
               "continue doing 继续做",
               "avoid v. 避免"
             ]
+          },
+          "stemZh": "第 56 空：但老师鼓励我们______尝试。",
+          "optionsZh": {
+            "A": "停止",
+            "B": "完成",
+            "C": "继续",
+            "D": "避免"
           }
         },
         {
@@ -5034,6 +5247,13 @@ window.JINAN_PAPERS.push({
               "serious adj. 严重的",
               "cause v. 引起"
             ]
+          },
+          "stemZh": "第 57 空：比赛前一周，我们的机器人______了一个严重的问题。",
+          "optionsZh": {
+            "A": "遇到（meet 的过去式）",
+            "B": "解决（solve 的过去式）",
+            "C": "引起；造成（cause 的过去式）",
+            "D": "制造；做（make 的过去式）"
           }
         },
         {
@@ -5069,6 +5289,13 @@ window.JINAN_PAPERS.push({
               "correctly adv. 正确地",
               "create v. 创造"
             ]
+          },
+          "stemZh": "第 58 空：它没法正确地______迷宫。",
+          "optionsZh": {
+            "A": "创造",
+            "B": "进入",
+            "C": "解决；破解",
+            "D": "打破；弄坏"
           }
         },
         {
@@ -5104,6 +5331,13 @@ window.JINAN_PAPERS.push({
               "discuss v. 讨论",
               "test v. 测试"
             ]
+          },
+          "stemZh": "第 59 空：我们连续好几个晚上熬夜，______问题，测试新的想法。",
+          "optionsZh": {
+            "A": "讨论（-ing 形式）",
+            "B": "完成（-ing 形式）",
+            "C": "忘记（-ing 形式）",
+            "D": "享受（-ing 形式）"
           }
         },
         {
@@ -5139,6 +5373,13 @@ window.JINAN_PAPERS.push({
               "fix v. 修理；解决",
               "challenge n. 挑战"
             ]
+          },
+          "stemZh": "第 60 空：最后，我们找到了______，并把它修好了。",
+          "optionsZh": {
+            "A": "答案",
+            "B": "问题",
+            "C": "解决办法",
+            "D": "挑战"
           }
         },
         {
@@ -5174,6 +5415,13 @@ window.JINAN_PAPERS.push({
               "confident adj. 自信的",
               "relaxed adj. 放松的"
             ]
+          },
+          "stemZh": "第 61 空：比赛那天，我们感到______，但很自信。",
+          "optionsZh": {
+            "A": "紧张的",
+            "B": "放松的",
+            "C": "厌倦的；无聊的",
+            "D": "生气的"
           }
         },
         {
@@ -5209,6 +5457,13 @@ window.JINAN_PAPERS.push({
               "successfully adv. 成功地",
               "carelessly adv. 粗心地"
             ]
+          },
+          "stemZh": "第 62 空：它移动得______，成功地走出了迷宫！",
+          "optionsZh": {
+            "A": "缓慢地",
+            "B": "快速地",
+            "C": "粗心地",
+            "D": "难过地；悲伤地"
           }
         },
         {
@@ -5244,6 +5499,13 @@ window.JINAN_PAPERS.push({
               "jump with joy 高兴得跳起来",
               "excited adj. 激动的"
             ]
+          },
+          "stemZh": "第 63 空：我们如此______，以至于高兴得跳了起来。",
+          "optionsZh": {
+            "A": "难过的",
+            "B": "疲倦的；累的",
+            "C": "激动的；兴奋的",
+            "D": "害怕的"
           }
         },
         {
@@ -5279,6 +5541,13 @@ window.JINAN_PAPERS.push({
               "science and technology 科学技术",
               "useless adj. 无用的"
             ]
+          },
+          "stemZh": "第 64 空：这次经历让我明白，科学技术是______的。",
+          "optionsZh": {
+            "A": "无聊的",
+            "B": "无用的",
+            "C": "重要的",
+            "D": "困难的"
           }
         },
         {
@@ -5314,6 +5583,13 @@ window.JINAN_PAPERS.push({
               "difference n. 差异",
               "danger n. 危险"
             ]
+          },
+          "stemZh": "第 65 空：它也让我认识到了团队合作和永不放弃的______。",
+          "optionsZh": {
+            "A": "危险",
+            "B": "重要性",
+            "C": "困难",
+            "D": "差别；不同"
           }
         }
       ],
@@ -6272,35 +6548,363 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数100左右（开头已给出，不计入总词数）",
       "passage": "热爱是把钥匙，解锁成功之门，让梦想照进现实。正如一位名人说过，“The only way to do great work is to love what you do.” 假定你是李华，学校英语专栏正在开展以 “Love What We Do” 为主题的征文活动，请你写一篇文章进行投稿。内容包括：\n1. 谈谈你对“热爱能引领我们走向成功”这句话的理解；\n2. 分享一次你在学习或生活中因热爱而坚持、最终取得进步的经历；\n3. 你的感受或认识。\n要求：\n1. 词数 100 左右。开头已给出，不计入总词数；\n2. 结构清晰，内容完整，行文连贯；\n3. 文中不得出现真实的姓名与校名。\n参考词汇：passion n. 热爱\n\nLove What We Do\nLoving what we do is often considered the key to success.",
-      "modelEssay": "Love What We Do\n\n    Loving what we do is often considered the key to success. When we have true passion for something, we are full of energy and courage to face difficulties rather than giving up easily.\n\n    I experienced this myself when learning English speaking. At first, I was shy and made many mistakes in pronunciation. However, because I loved English movies and songs, I kept practicing aloud for twenty minutes every morning and joined the school English corner. Slowly, my pronunciation improved, and last month I won second prize in our school speech competition.\n\n    This experience taught me that passion turns hard work into joy. As long as we truly love what we do and keep working at it, our dreams will finally come true.",
+      "modelEssay": "Love What We Do\n    Loving what we do is often considered the key to success. When we have a passion for something, we enjoy doing it and won't give up easily, even when we face difficulties. Step by step, we get closer to success.\n    I have a passion for drawing. In Grade 7, I couldn't draw people well, and my pictures often looked strange. However, because I loved drawing, I kept practicing for an hour every day. Slowly, I made great progress, and last month my drawing won second prize in an art competition.\n    This experience taught me that passion can turn hard work into fun. As long as we love what we do, we will succeed one day.",
+      "writingGuide": {
+        "task": {
+          "genre": "征文（话题作文）· 议论 + 记叙：先谈理解（议）→ 再讲一次亲身经历（叙）→ 最后谈感受或认识（议）",
+          "audience": "学校英语专栏“Love What We Do”征文的读者——同学们。文章要用自己的亲身经历证明“热爱能引领我们走向成功”",
+          "person": "以第一人称为主：谈理解、谈认识用 we（对大家都适用）；讲自己的经历用 I",
+          "tense": "谈理解和认识用一般现在时（have, enjoy, get, can turn），展望结果用一般将来时（will succeed）；讲经历用一般过去时（couldn't draw, looked, loved, kept, made, won）；I have a passion for drawing. 说的是现在的爱好，用一般现在时",
+          "wordLimit": "100 词左右，“左右”按 90–110 词把握。标题 Love What We Do 和开头句已给出，不计入总词数：本文续写部分 104 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Love What We Do",
+            "Loving what we do is often considered the key to success."
+          ],
+          "points": [
+            {
+              "point": "要点 1：谈对“热爱能引领我们走向成功”的理解（热爱为什么能带来成功）",
+              "quote": [
+                "When we have a passion for something, we enjoy doing it and won't give up easily, even when we face difficulties.",
+                "Step by step, we get closer to success."
+              ]
+            },
+            {
+              "point": "要点 2 · 经历（起点）：热爱的事 + 起初的困难",
+              "quote": [
+                "I have a passion for drawing.",
+                "In Grade 7, I couldn't draw people well, and my pictures often looked strange."
+              ]
+            },
+            {
+              "point": "要点 2 · 经历（坚持）：因为热爱而坚持",
+              "quote": "However, because I loved drawing, I kept practicing for an hour every day."
+            },
+            {
+              "point": "要点 2 · 经历（进步）：最终取得进步",
+              "quote": "Slowly, I made great progress, and last month my drawing won second prize in an art competition."
+            },
+            {
+              "point": "要点 3：你的感受或认识（回扣主题）",
+              "quote": [
+                "This experience taught me that passion can turn hard work into fun.",
+                "As long as we love what we do, we will succeed one day."
+              ]
+            }
+          ],
+          "notes": [
+            "标题和开头句都已给出，要原样抄写（开头句作为第一段的第一句，紧接在标题下面），不计入词数；续写时不要把这句话再换个说法重复一遍。",
+            "要点 1 是“理解”，不是复述：要说出热爱“为什么”能带来成功——热爱让我们乐在其中、遇到困难不轻易放弃，于是一步步接近成功。",
+            "要点 2 的经历必须同时有三个关键词：“因热爱”（because I loved drawing）、“坚持”（kept practicing for an hour every day）、“取得进步”（made great progress / won second prize），少一个都算要点不全。经历来自学习或生活都可以。",
+            "要点 3 写“感受或认识”，要从这次经历中得出，并回扣主题 love what we do。",
+            "参考词汇 passion 要用上，而且用对：have a passion for sth.（热爱某事）。",
+            "不得出现真实的姓名与校名：比赛只写 an art competition，老师、同学都不写名字。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段 · 所给开头句 + 理解（续写 2 句，约 30 词）",
+            "content": "抄写开头句 → 热爱的作用（乐在其中、遇到困难不轻易放弃）→ 一步步接近成功。",
+            "purpose": "完成要点 1，把“热爱 → 坚持 → 成功”的逻辑讲清楚，为第 2 段的经历做铺垫。"
+          },
+          {
+            "part": "第 2 段 · 我的经历（4 句，约 50 词）",
+            "content": "我热爱画画 → 起初的困难 → 因为热爱而坚持 → 进步与成果。",
+            "purpose": "完成要点 2，用亲身经历证明第 1 段的观点；按时间顺序（In Grade 7 → every day → last month）写出“坚持—进步”的过程。"
+          },
+          {
+            "part": "第 3 段 · 认识（2 句，约 25 词）",
+            "content": "这次经历告诉我的道理 → 回扣主题的结尾句。",
+            "purpose": "完成要点 3；结尾 love what we do 与标题首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "抄好标题和开头句，紧接着解释“热爱为什么是成功的钥匙”",
+            "detail": "标题 Love What We Do 和开头句 Loving what we do is often considered the key to success. 原样抄写，不计入词数。紧接开头句写“理解”：热爱为什么能带来成功？用 When we have a passion for something（当我们热爱某件事时）开头，参考词汇 passion 一出场就用对；后面说出两个作用：we enjoy doing it（乐在其中，enjoy 后接动名词）and won't give up easily（不会轻易放弃），再用 even when we face difficulties 补充“即使遇到困难”。",
+            "write": "When we have a passion for something, we enjoy doing it and won't give up easily, even when we face difficulties.",
+            "why": "观点有理由支撑，“理解”才算到位；参考词汇用得自然准确。"
+          },
+          {
+            "title": "用一句短句把逻辑推到“成功”",
+            "detail": "上一句讲的是热爱的作用，还要落到题目的“引领我们走向成功”上：Step by step, we get closer to success.——step by step（一步一步地）写出坚持的过程，get closer to success（离成功越来越近）正好对应“走向成功”。用一般现在时，因为是在讲普遍道理。",
+            "write": "Step by step, we get closer to success.",
+            "why": "“热爱 → 不放弃 → 一步步接近成功”，逻辑链完整，第 1 段的要点闭合；短句收尾，节奏干脆。"
+          },
+          {
+            "title": "第二段先亮出“我热爱什么”",
+            "detail": "第二段写“因热爱而坚持、最终进步”的经历。第一句交代热爱的对象：I have a passion for drawing.——与第一段的 have a passion for something 呼应，从“大家”自然过渡到“我”。选“画画”这件事，是因为进步看得见（从画不好到获奖），容易写具体。",
+            "write": "I have a passion for drawing.",
+            "why": "段首主题句清楚，“热爱”这个关键词第一时间出现，紧扣要点 2 的“因热爱”。"
+          },
+          {
+            "title": "写起初的困难：先有困难，坚持才有意义",
+            "detail": "用 In Grade 7 交代时间，转入一般过去时：I couldn't draw people well, and my pictures often looked strange.——couldn't draw people well（画人物画不好）是具体的困难；my pictures often looked strange（画常常看起来很奇怪）补一个画面感很强的细节，look 是系动词，后接形容词 strange。",
+            "write": "In Grade 7, I couldn't draw people well, and my pictures often looked strange.",
+            "why": "先写“不行”，后面的“坚持”和“进步”才有对比、有说服力。"
+          },
+          {
+            "title": "写“因为热爱而坚持”：because 说原因，kept doing 说坚持",
+            "detail": "用 However 转折：However, because I loved drawing, I kept practicing for an hour every day.——because I loved drawing 点明坚持的原因是“热爱”，这是题目的关键词，不能漏；keep doing sth. 意为“坚持做某事”，kept practicing for an hour every day 把“坚持”写成具体可见的行动（每天练一小时）。注意 because 和 so 不能同时用。",
+            "write": "However, because I loved drawing, I kept practicing for an hour every day.",
+            "why": "一句话同时落实“因热爱”和“坚持”两个关键词；However 让叙事有转折。"
+          },
+          {
+            "title": "写进步和成果：有过程，也有结果",
+            "detail": "Slowly, I made great progress, and last month my drawing won second prize in an art competition.——make progress 意为“取得进步”，progress 不可数，前面不加 a，great 加强程度；再用 and 接上看得见的成果：上个月，我的画在一次美术比赛中获得二等奖（win second prize，win 的过去式是 won）。比赛不写具体名称，遵守“不得出现真实校名”的要求。",
+            "write": "Slowly, I made great progress, and last month my drawing won second prize in an art competition.",
+            "why": "“进步”有过程（Slowly, made great progress）也有结果（won second prize），要点 2 的“最终取得进步”落得实实在在。"
+          },
+          {
+            "title": "写认识，并回扣主题",
+            "detail": "第三段写“感受或认识”。This experience taught me that passion can turn hard work into fun.——teach sb. that … 意为“让某人明白……”；turn A into B 意为“把 A 变成 B”：热爱能把辛苦变成乐趣，这也解释了第二段“每天练一小时”为什么坚持得下来。最后一句 As long as we love what we do, we will succeed one day.——as long as（只要）引导条件状语从句，从句用一般现在时、主句用一般将来时；love what we do 与标题呼应。",
+            "write": [
+              "This experience taught me that passion can turn hard work into fun.",
+              "As long as we love what we do, we will succeed one day."
+            ],
+            "why": "认识从经历中自然得出，不空喊口号；结尾回扣标题，首尾呼应。"
+          },
+          {
+            "title": "交卷前全文自查",
+            "detail": "逐项检查：① 三个要点——理解、经历（因热爱 + 坚持 + 进步）、认识是否都有对应句子；② 时态——经历部分一般过去时（couldn't, looked, loved, kept, made, won），道理部分一般现在时，as long as 从句用一般现在时；③ 词数——续写部分 104 词（标题和开头句不计），在 90–110 词之间；④ 拼写——passion、difficulties、practicing、progress、competition、experience；⑤ 开头句没有重复抄写，没有出现真实姓名与校名。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，最后一步把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇运用准确，有一定的丰富性；上下文连贯；完全达到写作目的。下面逐条对照，本文每一条都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个要点都能指出对应句子：理解（热爱让我们乐在其中、不轻易放弃，一步步接近成功）；经历（画画：起初画不好 → 因为热爱每天坚持练一小时 → 取得很大进步并获得二等奖，“因热爱”“坚持”“进步”三个关键词齐全）；认识（passion can turn hard work into fun / As long as we love what we do, …）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。结构丰富：when 时间状语从句、even when 引导的让步含义、enjoy doing、couldn't、系动词 look + 形容词、because 原因状语从句、keep doing、teach sb. that 宾语从句、as long as 条件状语从句（主将从现）。词块地道：have a passion for、give up、face difficulties、step by step、get closer to、make great progress、win second prize、turn … into …。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：理解 → 经历 → 认识，观点—论证—结论清楚。第 2 段按时间顺序推进（In Grade 7 → However … every day → Slowly … last month）；第 1 段的 have a passion for something 和第 2 段的 I have a passion for drawing 呼应，第 3 段 love what we do 回扣标题。"
+          },
+          {
+            "aspect": "文体 · 语气",
+            "detail": "符合征文的特点：观点明确，经历真实具体，有理有据；语气积极向上，切合“热爱引领成功”的主题。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "标题和开头句原样抄写、不重复，续写部分 104 词，符合“100 词左右”；参考词汇 passion 用了三次，用法都正确（have a passion for / passion can turn …）；没有出现真实的姓名与校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Loving what we do is the key to success. I think loving what we do is very important.",
+            "right": "When we have a passion for something, we enjoy doing it and won't give up easily, even when we face difficulties. Step by step, we get closer to success.",
+            "why": "开头句已给出，换个说法重复一遍不算“理解”；要点 1 要解释热爱为什么能带来成功。"
+          },
+          {
+            "wrong": "I have a passion in drawing.",
+            "right": "I have a passion for drawing.",
+            "why": "have a passion for sth. 是固定搭配，介词用 for。"
+          },
+          {
+            "wrong": "Because I loved drawing, so I kept practicing every day.",
+            "right": "Because I loved drawing, I kept practicing every day.",
+            "why": "because 和 so 不能在同一个句子里同时使用，二者只用其一。"
+          },
+          {
+            "wrong": "I kept to practice for an hour every day.",
+            "right": "I kept practicing for an hour every day.",
+            "why": "keep doing sth.（坚持做某事），keep 后面接动名词。"
+          },
+          {
+            "wrong": "Slowly, I made a great progress.",
+            "right": "Slowly, I made great progress.",
+            "why": "progress 是不可数名词，前面不能加 a。"
+          },
+          {
+            "wrong": "As long as we will love what we do, we will succeed one day.",
+            "right": "As long as we love what we do, we will succeed one day.",
+            "why": "as long as 引导条件状语从句，遵循“主将从现”：主句用将来时，从句用一般现在时。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "be considered (to be) …",
+            "pos": "phr.",
+            "zh": "被认为是……",
+            "note": "所给开头句中的用法；consider sb. / sth. (to be) … 认为……是……",
+            "inEssay": "is often considered the key to success",
+            "inEssayZh": "常常被认为是通往成功的钥匙"
+          },
+          {
+            "w": "passion",
+            "pos": "n.",
+            "zh": "热爱；激情",
+            "note": "have a passion for sth. 热爱某事",
+            "inEssay": "When we have a passion for something",
+            "inEssayZh": "当我们热爱一件事时"
+          },
+          {
+            "w": "enjoy doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事；乐于做某事",
+            "inEssay": "we enjoy doing it",
+            "inEssayZh": "我们就会乐在其中"
+          },
+          {
+            "w": "give up",
+            "pos": "phr.",
+            "zh": "放弃",
+            "note": "give up doing sth. 放弃做某事",
+            "inEssay": "won't give up easily",
+            "inEssayZh": "不会轻易放弃"
+          },
+          {
+            "w": "face difficulties",
+            "pos": "phr.",
+            "zh": "面对困难；遇到困难",
+            "inEssay": "even when we face difficulties",
+            "inEssayZh": "即使遇到困难"
+          },
+          {
+            "w": "step by step",
+            "pos": "phr.",
+            "zh": "一步一步地；逐步",
+            "inEssay": "Step by step, we get closer to success.",
+            "inEssayZh": "就这样一步一步地，我们离成功越来越近。"
+          },
+          {
+            "w": "get closer to",
+            "pos": "phr.",
+            "zh": "离……越来越近",
+            "inEssay": "get closer to success",
+            "inEssayZh": "离成功越来越近"
+          },
+          {
+            "w": "strange",
+            "pos": "adj.",
+            "zh": "奇怪的",
+            "note": "look + 形容词：看起来……",
+            "inEssay": "my pictures often looked strange",
+            "inEssayZh": "我画的画常常看起来很奇怪"
+          },
+          {
+            "w": "keep doing sth.",
+            "pos": "phr.",
+            "zh": "坚持做某事；一直做某事",
+            "note": "keep—kept—kept",
+            "inEssay": "I kept practicing for an hour every day",
+            "inEssayZh": "我坚持每天练习一个小时"
+          },
+          {
+            "w": "make progress",
+            "pos": "phr.",
+            "zh": "取得进步",
+            "note": "progress 不可数：make great progress",
+            "inEssay": "I made great progress",
+            "inEssayZh": "我取得了很大的进步"
+          },
+          {
+            "w": "win second prize",
+            "pos": "phr.",
+            "zh": "获得二等奖",
+            "note": "win—won—won",
+            "inEssay": "my drawing won second prize in an art competition",
+            "inEssayZh": "我的画在一次美术比赛中获得了二等奖"
+          },
+          {
+            "w": "teach sb. that …",
+            "pos": "phr.",
+            "zh": "使某人明白……；教会某人……",
+            "note": "teach—taught—taught",
+            "inEssay": "This experience taught me that",
+            "inEssayZh": "这次经历让我明白"
+          },
+          {
+            "w": "turn … into …",
+            "pos": "phr.",
+            "zh": "把……变成……",
+            "inEssay": "turn hard work into fun",
+            "inEssayZh": "把辛苦的付出变成乐趣"
+          },
+          {
+            "w": "as long as",
+            "pos": "conj.",
+            "zh": "只要",
+            "note": "引导条件状语从句，主将从现",
+            "inEssay": "As long as we love what we do",
+            "inEssayZh": "只要我们热爱自己所做的事"
+          },
+          {
+            "w": "succeed",
+            "pos": "v.",
+            "zh": "成功",
+            "note": "success n. 成功；successful adj. 成功的",
+            "inEssay": "we will succeed one day",
+            "inEssayZh": "我们总有一天会获得成功"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "When we have a passion for something, we enjoy doing it and won't give up easily, even when we face difficulties.",
+            "zh": "当我们热爱一件事时，就会乐在其中；即使遇到困难，也不会轻易放弃。",
+            "pattern": "When we have a passion for …, we … and won't …, even when …",
+            "note": "解释“热爱 / 兴趣有什么作用”的万能句。迁移：When we are interested in a subject, we study it actively and won't feel tired, even when it is hard."
+          },
+          {
+            "en": "However, because I loved drawing, I kept practicing for an hour every day.",
+            "zh": "然而，因为热爱画画，我坚持每天练习一个小时。",
+            "pattern": "However, because I loved …, I kept doing … (for + 时长) every day.",
+            "note": "一句写出“因热爱而坚持”。迁移：However, because I loved running, I kept training for half an hour every morning."
+          },
+          {
+            "en": "Slowly, I made great progress, and last month my drawing won second prize in an art competition.",
+            "zh": "慢慢地，我取得了很大的进步；上个月，我的画还在一次美术比赛中获得了二等奖。",
+            "pattern": "Slowly, I made great progress, and + 具体成果.",
+            "note": "先写进步的过程，再写看得见的结果。迁移：Slowly, I made great progress, and last term I got full marks in the English test."
+          },
+          {
+            "en": "This experience taught me that passion can turn hard work into fun.",
+            "zh": "这次经历让我明白：热爱能把辛苦的付出变成乐趣。",
+            "pattern": "This experience taught me that A can turn B into C.",
+            "note": "由经历得出认识的感悟句。迁移：This experience taught me that teamwork can turn difficulties into chances."
+          },
+          {
+            "en": "As long as we love what we do, we will succeed one day.",
+            "zh": "只要我们热爱自己所做的事，总有一天会获得成功。",
+            "pattern": "As long as + 一般现在时, 主语 + will …（主将从现）",
+            "note": "结尾句回扣主题。迁移：As long as we keep trying, our dreams will come true one day."
+          }
+        ],
+        "officialNote": "原卷参考范文续写部分 111 词（标题和所给开头句不计），略超出“100 词左右”的要求（按 90–110 词把握）。本范文同样按“理解 → 经历 → 认识”三段展开，经历写的是因热爱画画而坚持练习、最终获奖，“因热爱”“坚持”“进步”三个关键词各有对应句子，续写部分 104 词。",
+        "wordCount": "正文 104 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "heading": true,
           "en": "Love What We Do",
           "zh": "热爱我们所做的事",
-          "words": [
-            {
-              "w": "love",
-              "pos": "v.",
-              "zh": "热爱；喜爱"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
           "en": "Loving what we do is often considered the key to success.",
-          "zh": "热爱我们所做的事，常常被认为是成功的关键。",
+          "zh": "热爱自己所做的事，常常被认为是通往成功的钥匙。",
           "words": [
             {
-              "w": "be considered (to be)",
-              "pos": "phr.",
-              "zh": "被认为是"
+              "w": "consider",
+              "pos": "v.",
+              "zh": "认为；把……看作（be considered 被认为是）"
             },
             {
-              "w": "the key to",
+              "w": "the key to …",
               "pos": "phr.",
-              "zh": "……的关键"
+              "zh": "……的关键；通往……的钥匙"
             },
             {
               "w": "success",
@@ -6311,111 +6915,103 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When we have true passion for something, we are full of energy and courage to face difficulties rather than giving up easily.",
-          "zh": "当我们真正热爱某件事时，我们就会充满活力和勇气去面对困难，而不是轻易放弃。",
+          "en": "When we have a passion for something, we enjoy doing it and won't give up easily, even when we face difficulties.",
+          "zh": "当我们热爱一件事时，就会乐在其中；即使遇到困难，也不会轻易放弃。",
           "words": [
             {
               "w": "passion",
               "pos": "n.",
-              "zh": "热爱；激情（have passion for 热爱……）"
+              "zh": "热爱；激情（have a passion for 热爱）"
             },
             {
-              "w": "be full of",
+              "w": "give up",
               "pos": "phr.",
-              "zh": "充满"
+              "zh": "放弃"
             },
             {
-              "w": "courage",
+              "w": "easily",
+              "pos": "adv.",
+              "zh": "轻易地"
+            },
+            {
+              "w": "difficulty",
               "pos": "n.",
-              "zh": "勇气"
-            },
-            {
-              "w": "face",
-              "pos": "v.",
-              "zh": "面对"
-            },
-            {
-              "w": "rather than",
-              "pos": "phr.",
-              "zh": "而不是"
+              "zh": "困难"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "I experienced this myself when learning English speaking.",
-          "zh": "我在学习英语口语时就亲身体会到了这一点。",
+          "para": 2,
+          "en": "Step by step, we get closer to success.",
+          "zh": "就这样一步一步地，我们离成功越来越近。",
           "words": [
             {
-              "w": "experience",
-              "pos": "v.",
-              "zh": "经历；体验"
+              "w": "step by step",
+              "pos": "phr.",
+              "zh": "一步一步地；逐步"
             },
             {
-              "w": "speaking",
-              "pos": "n.",
-              "zh": "口语；说"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "At first, I was shy and made many mistakes in pronunciation.",
-          "zh": "起初，我很害羞，发音也错误百出。",
-          "words": [
-            {
-              "w": "shy",
+              "w": "close",
               "pos": "adj.",
-              "zh": "害羞的"
-            },
-            {
-              "w": "make mistakes",
-              "pos": "phr.",
-              "zh": "犯错误"
-            },
-            {
-              "w": "pronunciation",
-              "pos": "n.",
-              "zh": "发音"
+              "zh": "接近的（get closer to 离……越来越近）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "However, because I loved English movies and songs, I kept practicing aloud for twenty minutes every morning and joined the school English corner.",
-          "zh": "然而，因为我喜爱英文电影和歌曲，我坚持每天早上大声练习二十分钟，还参加了学校的英语角。",
+          "en": "I have a passion for drawing.",
+          "zh": "我热爱画画。",
           "words": [
             {
-              "w": "keep doing sth",
+              "w": "drawing",
+              "pos": "n.",
+              "zh": "绘画；画画"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In Grade 7, I couldn't draw people well, and my pictures often looked strange.",
+          "zh": "七年级时，我画人物画得不好，画出来的画常常看起来很奇怪。",
+          "words": [
+            {
+              "w": "look",
+              "pos": "v.",
+              "zh": "看起来（系动词，后接形容词）"
+            },
+            {
+              "w": "strange",
+              "pos": "adj.",
+              "zh": "奇怪的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, because I loved drawing, I kept practicing for an hour every day.",
+          "zh": "然而，因为热爱画画，我坚持每天练习一个小时。",
+          "words": [
+            {
+              "w": "keep doing sth.",
               "pos": "phr.",
-              "zh": "坚持做某事"
+              "zh": "坚持做某事；一直做某事"
             },
             {
               "w": "practice",
               "pos": "v.",
               "zh": "练习"
-            },
-            {
-              "w": "aloud",
-              "pos": "adv.",
-              "zh": "大声地；出声地"
-            },
-            {
-              "w": "English corner",
-              "pos": "phr.",
-              "zh": "英语角"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Slowly, my pronunciation improved, and last month I won second prize in our school speech competition.",
-          "zh": "慢慢地，我的发音进步了，上个月我还在学校的演讲比赛中获得了二等奖。",
+          "en": "Slowly, I made great progress, and last month my drawing won second prize in an art competition.",
+          "zh": "慢慢地，我取得了很大的进步；上个月，我的画还在一次美术比赛中获得了二等奖。",
           "words": [
             {
-              "w": "improve",
-              "pos": "v.",
-              "zh": "提高；改善"
+              "w": "make progress",
+              "pos": "phr.",
+              "zh": "取得进步"
             },
             {
               "w": "win second prize",
@@ -6423,16 +7019,16 @@ window.JINAN_PAPERS.push({
               "zh": "获得二等奖"
             },
             {
-              "w": "speech competition",
-              "pos": "phr.",
-              "zh": "演讲比赛"
+              "w": "competition",
+              "pos": "n.",
+              "zh": "比赛；竞赛"
             }
           ]
         },
         {
           "para": 4,
-          "en": "This experience taught me that passion turns hard work into joy.",
-          "zh": "这段经历让我明白，热爱能把辛苦的付出变成快乐。",
+          "en": "This experience taught me that passion can turn hard work into fun.",
+          "zh": "这次经历让我明白：热爱能把辛苦的付出变成乐趣。",
           "words": [
             {
               "w": "experience",
@@ -6440,46 +7036,41 @@ window.JINAN_PAPERS.push({
               "zh": "经历"
             },
             {
-              "w": "turn ... into ...",
+              "w": "teach sb. that …",
+              "pos": "phr.",
+              "zh": "使某人明白……"
+            },
+            {
+              "w": "turn … into …",
               "pos": "phr.",
               "zh": "把……变成……"
             },
             {
               "w": "hard work",
               "pos": "phr.",
-              "zh": "辛苦的工作；努力"
-            },
-            {
-              "w": "joy",
-              "pos": "n.",
-              "zh": "快乐"
+              "zh": "辛苦的努力；艰苦的工作"
             }
           ]
         },
         {
           "para": 4,
-          "en": "As long as we truly love what we do and keep working at it, our dreams will finally come true.",
-          "zh": "只要我们真正热爱自己所做的事，并坚持不懈地努力，我们的梦想终将实现。",
+          "en": "As long as we love what we do, we will succeed one day.",
+          "zh": "只要我们热爱自己所做的事，总有一天会获得成功。",
           "words": [
             {
               "w": "as long as",
-              "pos": "phr.",
+              "pos": "conj.",
               "zh": "只要"
             },
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地"
+              "w": "succeed",
+              "pos": "v.",
+              "zh": "成功"
             },
             {
-              "w": "work at",
+              "w": "one day",
               "pos": "phr.",
-              "zh": "致力于；努力做"
-            },
-            {
-              "w": "come true",
-              "pos": "phr.",
-              "zh": "实现"
+              "zh": "（将来）有一天"
             }
           ]
         }
@@ -6488,49 +7079,50 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "热爱是把钥匙，解锁成功之门，让梦想照进现实。正如一位名人说过，“The only way to do great work is to love what you do.” 假定你是李华，学校英语专栏正在开展以 “Love What We Do” 为主题的征文活动，请你写一篇文章进行投稿。内容包括：\n1. 谈谈你对“热爱能引领我们走向成功”这句话的理解；\n2. 分享一次你在学习或生活中因热爱而坚持、最终取得进步的经历；\n3. 你的感受或认识。\n要求：\n1. 词数 100 左右。开头已给出，不计入总词数；\n2. 结构清晰，内容完整，行文连贯；\n3. 文中不得出现真实的姓名与校名。\n参考词汇：passion n. 热爱\n\nLove What We Do\nLoving what we do is often considered the key to success.",
-          "answer": "Love What We Do\n\n    Loving what we do is often considered the key to success. When we have true passion for something, we are full of energy and courage to face difficulties rather than giving up easily.\n\n    I experienced this myself when learning English speaking. At first, I was shy and made many mistakes in pronunciation. However, because I loved English movies and songs, I kept practicing aloud for twenty minutes every morning and joined the school English corner. Slowly, my pronunciation improved, and last month I won second prize in our school speech competition.\n\n    This experience taught me that passion turns hard work into joy. As long as we truly love what we do and keep working at it, our dreams will finally come true.",
+          "answer": "Love What We Do\n    Loving what we do is often considered the key to success. When we have a passion for something, we enjoy doing it and won't give up easily, even when we face difficulties. Step by step, we get closer to success.\n    I have a passion for drawing. In Grade 7, I couldn't draw people well, and my pictures often looked strange. However, because I loved drawing, I kept practicing for an hour every day. Slowly, I made great progress, and last month my drawing won second prize in an art competition.\n    This experience taught me that passion can turn hard work into fun. As long as we love what we do, we will succeed one day.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 话题作文（热爱与坚持）",
-          "analysis": "**① 审题**：话题作文《Love What We Do》，三个要点缺一不可——① 谈对“热爱能引领我们走向成功”的理解；② 分享一次因热爱而坚持、最终取得进步的亲身经历（学习或生活中）；③ 写出自己的感受或认识。开头句已给出，不计入词数；全文 100 词左右；不能出现真实姓名和校名。\n**② 时态与人称**：以第一人称为主；观点和感悟用一般现在时，经历部分用一般过去时。\n**③ 结构**：第一段接开头句，解释热爱为什么是成功的钥匙（带来动力和勇气，遇到困难不轻易放弃）；第二段写经历：困难（At first ...）→ 因热爱而坚持（However, because I loved ..., I kept ...）→ 进步与成果（Slowly ... last month I won ...）；第三段写感悟并呼应题目（passion turns hard work into joy / As long as ...）。\n**④ 范文亮点**：be full of energy and courage to do ... rather than ... 写出热爱的作用；经历部分有具体细节（每天早上大声练习二十分钟、参加英语角、演讲比赛二等奖），用 At first → However → Slowly → last month 展示“坚持—进步”的过程；结尾 As long as we truly love what we do ... 点题。\n官方参考范文见本题答案。",
+          "knowledgePoint": "书面表达 · 话题作文（热爱与坚持 Love What We Do）",
+          "analysis": "**① 审题**：校英语专栏“Love What We Do”征文。三个要点缺一不可——（1）谈对“热爱能引领我们走向成功”的理解；（2）分享一次因热爱而坚持、最终取得进步的经历（学习或生活中）；（3）写出自己的感受或认识。标题和开头句已给出，不计入词数；全文 100 词左右；不得出现真实姓名和校名。\n**② 时态与人称**：以第一人称为主；理解和认识用一般现在时（as long as 从句用一般现在时，主句用将来时），经历部分用一般过去时。\n**③ 结构**：第 1 段接开头句解释热爱为什么能带来成功（乐在其中、遇到困难不轻易放弃 → Step by step, we get closer to success.）；第 2 段写经历：I have a passion for drawing. → 起初画不好 → However, because I loved drawing, I kept practicing for an hour every day. → 取得很大进步并获二等奖；第 3 段写认识：passion can turn hard work into fun，As long as we love what we do, we will succeed one day. 回扣标题。\n**④ 语言**：have a passion for、enjoy doing、keep doing、make great progress、teach sb. that（宾语从句）、turn … into …、as long as（主将从现）。本题满分范文续写部分 104 词。",
           "handout": {
-            "core": "三段式：理解（热爱带来动力和勇气）→ 经历（困难—因热爱而坚持—进步）→ 感悟（热爱让努力变成快乐）。",
-            "trap": "开头句已给出，不要重复抄写；经历部分要用一般过去时，并写出具体的坚持做法和进步结果。",
+            "core": "三段式：理解（热爱让我们乐在其中、不轻易放弃）→ 经历（困难—因热爱而坚持—进步）→ 认识（热爱把辛苦变成乐趣）。",
+            "trap": "开头句已给出，不要换个说法重复；经历要写清“因热爱”“坚持”“进步”三个关键词，并用一般过去时。",
             "vocab": [
               "passion n. 热爱",
-              "rather than 而不是",
+              "have a passion for 热爱……",
               "keep doing 坚持做",
-              "turn ... into ... 把……变成……",
+              "make progress 取得进步",
               "as long as 只要"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《Love What We Do》· 审题、结构与高分句型",
+        "title": "书面表达《Love What We Do》· 满分写作讲义",
         "corePoints": [
-          "审题三要点，缺一不可：① 谈对“热爱能引领我们走向成功”的理解；② 分享一次因热爱而坚持、最终取得进步的经历（学习或生活中）；③ 写出你的感受或认识。观点和感悟用一般现在时，经历用一般过去时。",
-          "三段式结构：第一段接所给开头句，解释热爱为什么是成功的钥匙（充满活力和勇气，遇到困难不轻易放弃）；第二段写经历：困难（At first ...）→ 因热爱而坚持（However, because I loved ..., I kept ...）→ 进步与成果（Slowly ... last month I won ...）；第三段写感悟并点题。",
-          "高分句型：be full of energy and courage to face difficulties rather than giving up easily；However, because ..., I kept doing ...；This experience taught me that ...；passion turns hard work into joy；As long as we ..., our dreams will finally come true.",
-          "范文亮点：经历有具体细节（每天早上大声练习二十分钟、参加英语角、演讲比赛二等奖），用 At first → However → Slowly → last month 展示“坚持—进步”的时间线；结尾 love what we do 呼应题目。",
-          "注意：开头句已给出，不计入词数，不要重复；文中不得出现真实的姓名与校名（范文用 our school 代替）。"
+          "审题三要点，缺一不可：① 谈对“热爱能引领我们走向成功”的理解（说出热爱为什么能带来成功）；② 分享一次因热爱而坚持、最终取得进步的经历（“因热爱”“坚持”“进步”三个关键词都要写到）；③ 写出你的感受或认识。",
+          "三段式结构：第 1 段接所给开头句写理解（When we have a passion for something, we enjoy doing it and won't give up easily, … Step by step, we get closer to success.）→ 第 2 段写经历：热爱 → 起初的困难 → 因热爱而坚持 → 进步与成果 → 第 3 段写认识并回扣主题（This experience taught me that … As long as we love what we do, …）。",
+          "时态：理解和认识用一般现在时（as long as 从句也用一般现在时，主句用将来时）；经历部分用一般过去时（couldn't, looked, loved, kept, made, won）。",
+          "标题和开头句已给出，原样抄写、不计入词数，续写时不要把开头句换个说法再重复一遍。",
+          "高分句型：have a passion for sth.；because I loved …, I kept doing …；make great progress；This experience taught me that passion can turn hard work into fun.；As long as we love what we do, we will succeed one day."
         ],
         "vocabulary": [
-          "passion 热爱；激情",
+          "passion 热爱",
+          "have a passion for 热爱……",
           "the key to success 成功的关键",
-          "be full of 充满",
-          "courage 勇气",
-          "face difficulties 面对困难",
-          "rather than 而不是",
+          "enjoy doing 乐于做",
           "give up 放弃",
-          "pronunciation 发音",
-          "practice aloud 大声练习",
-          "English corner 英语角",
-          "speech competition 演讲比赛",
-          "turn ... into ... 把……变成……",
+          "face difficulties 面对困难",
+          "step by step 一步一步地",
+          "get closer to 离……越来越近",
+          "keep doing 坚持做",
+          "make progress 取得进步",
+          "win second prize 获得二等奖",
+          "competition 比赛",
+          "turn … into … 把……变成……",
           "as long as 只要",
-          "come true 实现"
+          "succeed 成功"
         ],
-        "tips": "范文正文约 110 词（不含所给开头句），符合“100 词左右”的要求；考场上可以把经历换成自己真实的爱好（如画画、篮球、编程），但要保留“困难—坚持—进步”三步，并用 because I loved ... 点明热爱是坚持的原因。"
+        "tips": "经历部分只写四步：热爱什么 → 起初的困难 → 因为热爱而坚持（写清每天做什么）→ 进步和成果；认识要从经历中得出并回扣主题。续写部分以 90–110 词为宜（本范文 104 词），不出现真实的姓名与校名。"
       }
     }
   ]

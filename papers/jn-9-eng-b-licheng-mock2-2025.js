@@ -1054,6 +1054,13 @@ window.JINAN_PAPERS.push({
               "take place 发生",
               "Brazil 巴西"
             ]
+          },
+          "stemZh": "这个故事发生在哪里？",
+          "optionsZh": {
+            "A": "在南非的一片沙漠里。",
+            "B": "在亚马孙雨林附近。",
+            "C": "在中国的一座山上。",
+            "D": "在加拿大的一个盐湖边。"
           }
         },
         {
@@ -1089,6 +1096,13 @@ window.JINAN_PAPERS.push({
               "not ... at all 根本不",
               "chimpanzee n. 黑猩猩"
             ]
+          },
+          "stemZh": "作者起初以为那只黑猩猩宝宝是什么？",
+          "optionsZh": {
+            "A": "一块石头。",
+            "B": "一个洞。",
+            "C": "一根木头。",
+            "D": "一顶帐篷。"
           }
         },
         {
@@ -1124,6 +1138,13 @@ window.JINAN_PAPERS.push({
               "broken adj. 断了的",
               "state n. 状态"
             ]
+          },
+          "stemZh": "那只黑猩猩宝宝怎么了？",
+          "optionsZh": {
+            "A": "它好像断了一条胳膊。",
+            "B": "它好像迷路了。",
+            "C": "它好像背疼。",
+            "D": "它好像饿了。"
           }
         },
         {
@@ -1159,6 +1180,13 @@ window.JINAN_PAPERS.push({
               "fall into 掉进",
               "crocodile n. 鳄鱼"
             ]
+          },
+          "stemZh": "鳄鱼翻身之后发生了什么？",
+          "optionsZh": {
+            "A": "作者跳到了陆地上。",
+            "B": "作者爬上了一条船。",
+            "C": "作者掉进了水里。",
+            "D": "作者和鳄鱼搏斗。"
           }
         },
         {
@@ -1194,6 +1222,13 @@ window.JINAN_PAPERS.push({
               "find out 发现",
               "be back to 回到"
             ]
+          },
+          "stemZh": "在故事的结尾，作者最后到了哪里？",
+          "optionsZh": {
+            "A": "在瀑布里。",
+            "B": "在河里。",
+            "C": "在他们的帐篷边。",
+            "D": "在一棵香蕉树下。"
           }
         }
       ],
@@ -1697,6 +1732,13 @@ window.JINAN_PAPERS.push({
               "a.m. 上午",
               "p.m. 下午；晚上"
             ]
+          },
+          "stemZh": "图书馆在星期四开放多长时间？",
+          "optionsZh": {
+            "A": "7 个小时。",
+            "B": "8 个小时。",
+            "C": "8.5 个小时。",
+            "D": "11 个小时。"
           }
         },
         {
@@ -1732,6 +1774,13 @@ window.JINAN_PAPERS.push({
               "magic n. 魔力",
               "aged 2-5 2 至 5 岁的"
             ]
+          },
+          "stemZh": "关于“儿童故事时间”，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "它的开放时间最长。",
+            "B": "家长可以和孩子一起参加。",
+            "C": "孩子们可以学习如何制定待办事项清单。",
+            "D": "它的结束时间最晚。"
           }
         },
         {
@@ -1767,6 +1816,13 @@ window.JINAN_PAPERS.push({
               "aged ... and older ……岁及以上",
               "above prep. 超过"
             ]
+          },
+          "stemZh": "Steve 是一名 13 岁的中学生，哪项活动适合他？",
+          "optionsZh": {
+            "A": "儿童故事时间。",
+            "B": "创客空间。",
+            "C": "英语会话小组。",
+            "D": "管理你的时间。"
           }
         },
         {
@@ -1802,6 +1858,13 @@ window.JINAN_PAPERS.push({
               "free adj. 免费的",
               "pay for 为……付钱"
             ]
+          },
+          "stemZh": "关于阳光图书馆的活动，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "每项活动都与语言学习有关。",
+            "B": "所有活动都在上午举行。",
+            "C": "我们参加这些活动不需要付费。",
+            "D": "只有儿童才能参加这些活动。"
           }
         },
         {
@@ -1837,6 +1900,13 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓励",
               "take part in 参加"
             ]
+          },
+          "stemZh": "这篇文字的主要目的是什么？",
+          "optionsZh": {
+            "A": "介绍阳光图书馆的图书和活动。",
+            "B": "请人们为阳光图书馆做些有益的事。",
+            "C": "解释为什么阳光图书馆是全市最受欢迎的图书馆。",
+            "D": "鼓励人们参加阳光图书馆的活动。"
           }
         }
       ],
@@ -2269,6 +2339,13 @@ window.JINAN_PAPERS.push({
               "behavior n. 行为",
               "mainly adv. 主要地"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "人类如何用笑来交朋友。",
+            "B": "动物在玩耍时发出的不同声音。",
+            "C": "动物是否有类似幽默的行为。",
+            "D": "通过笑来减轻压力的方法。"
           }
         },
         {
@@ -2304,6 +2381,13 @@ window.JINAN_PAPERS.push({
               "come close to 靠近",
               "playfully adv. 调皮地"
             ]
+          },
+          "stemZh": "作者为什么提到狗让人靠近它的玩具这件事？",
+          "optionsZh": {
+            "A": "为了讲述狗如何和人类玩耍。",
+            "B": "为了说明狗喜欢奔跑。",
+            "C": "为了解释狗可能会像人类一样开玩笑。",
+            "D": "为了把狗和其他动物作比较。"
           }
         },
         {
@@ -2339,6 +2423,13 @@ window.JINAN_PAPERS.push({
               "adult n. 成年人；成年动物",
               "reaction n. 反应"
             ]
+          },
+          "stemZh": "第三段中画线词“them”指的是什么？",
+          "optionsZh": {
+            "A": "人类小孩。",
+            "B": "小猿。",
+            "C": "成年猿。",
+            "D": "科学家们。"
           }
         },
         {
@@ -2374,6 +2465,13 @@ window.JINAN_PAPERS.push({
               "tickle v. 挠痒痒",
               "mouse n. 老鼠（复数 mice）"
             ]
+          },
+          "stemZh": "根据 Jeffrey Burgdorf 的说法，老鼠为什么会发出欢快的声音？",
+          "optionsZh": {
+            "A": "为了掩饰它们的恐惧。",
+            "B": "为了表现它们的笑。",
+            "C": "为了和人类交流。",
+            "D": "为了和其他老鼠打斗。"
           }
         },
         {
@@ -2409,6 +2507,13 @@ window.JINAN_PAPERS.push({
               "break the ice 打破僵局",
               "relationship n. 关系"
             ]
+          },
+          "stemZh": "根据文章，科学家们接下来可能会研究什么？",
+          "optionsZh": {
+            "A": "人类的笑在婴儿身上是如何发展的。",
+            "B": "动物的逗弄行为是否有助于建立关系。",
+            "C": "海豚为什么在打闹嬉戏时发出欢快的声音。",
+            "D": "训练动物玩耍的最佳方法。"
           }
         }
       ],
@@ -2866,6 +2971,13 @@ window.JINAN_PAPERS.push({
               "success n. 成功",
               "purpose n. 目的"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "探讨养宠物如何能促进事业成功。",
+            "B": "解释为什么宠物对孩子的成长很重要。",
+            "C": "比较公司领导者所养宠物的不同种类。",
+            "D": "论证正规教育不如养宠物有用。"
           }
         },
         {
@@ -2901,6 +3013,13 @@ window.JINAN_PAPERS.push({
               "advantage n. 优势；好处",
               "get along 相处"
             ]
+          },
+          "stemZh": "画线短语“pet benefit”最可能的意思是______。",
+          "optionsZh": {
+            "A": "养宠物的花费",
+            "B": "训练宠物的难度",
+            "C": "宠物给工作带来的好处",
+            "D": "宠物在办公室里受欢迎的程度"
           }
         },
         {
@@ -2936,6 +3055,13 @@ window.JINAN_PAPERS.push({
               "approachable adj. 平易近人的",
               "be likely to 可能"
             ]
+          },
+          "stemZh": "根据这项研究，成年后养宠物的人更有可能______。",
+          "optionsZh": {
+            "A": "对工作不那么专注",
+            "B": "诚实且友好",
+            "C": "更喜欢独自工作而不是团队合作",
+            "D": "缺乏正规的职业培训"
           }
         },
         {
@@ -2971,6 +3097,13 @@ window.JINAN_PAPERS.push({
               "finding n. 发现；研究结果",
               "explanation n. 解释"
             ]
+          },
+          "stemZh": "作者是如何组织关于宠物与事业成功的信息的？",
+          "optionsZh": {
+            "A": "通过列举历史上养宠物的人的例子。",
+            "B": "通过比较首席执行官和普通员工的观点。",
+            "C": "通过展示研究结果和专家的解释。",
+            "D": "通过描述不同种类的宠物及其技能。"
           }
         },
         {
@@ -3006,6 +3139,13 @@ window.JINAN_PAPERS.push({
               "quality n. 品质；素质",
               "develop v. 培养；发展"
             ]
+          },
+          "stemZh": "根据这项研究，养宠物有助于事业成功的原因之一是什么？",
+          "optionsZh": {
+            "A": "宠物教给人们正规教育中的技能。",
+            "B": "宠物有助于培养领导素质。",
+            "C": "宠物让人们工作更长时间。",
+            "D": "宠物为人们赚更多的钱。"
           }
         }
       ],
@@ -3047,31 +3187,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Food might reflect different times of day."
+          "text": "Food might reflect different times of day.",
+          "zh": "食物或许能反映一天中的不同时段。"
         },
         {
           "key": "B",
-          "text": "That’s because Britain’s weather is always changing."
+          "text": "That’s because Britain’s weather is always changing.",
+          "zh": "那是因为英国的天气总是变化无常。"
         },
         {
           "key": "C",
-          "text": "Their conversation often starts with “Have you eaten?” instead."
+          "text": "Their conversation often starts with “Have you eaten?” instead.",
+          "zh": "取而代之的是，他们的谈话往往以“你吃了吗？”开头。"
         },
         {
           "key": "D",
-          "text": "Such greetings can help make more friends."
+          "text": "Such greetings can help make more friends.",
+          "zh": "这样的问候有助于结交更多的朋友。"
         },
         {
           "key": "E",
-          "text": "They like to use exact words to describe weather."
+          "text": "They like to use exact words to describe weather.",
+          "zh": "他们喜欢用精确的词语来描述天气。"
         },
         {
           "key": "F",
-          "text": "It is common for people around the world to talk about the weather."
+          "text": "It is common for people around the world to talk about the weather.",
+          "zh": "世界各地的人们谈论天气是很常见的。"
         },
         {
           "key": "G",
-          "text": "Food is common here as the weather in Britain."
+          "text": "Food is common here as the weather in Britain.",
+          "zh": "在这里，食物就像英国的天气一样，是很常见的（话题）。"
         }
       ],
       "translation": [
@@ -3806,6 +3953,13 @@ window.JINAN_PAPERS.push({
               "Would you like to ...? 你愿意……吗？",
               "I’d love to. 我很乐意。"
             ]
+          },
+          "stemZh": "补全第 46 处对话：B：我要去敬老院。______\nA：当然，我很乐意。",
+          "optionsZh": {
+            "A": "你这个周末有空吗？",
+            "B": "你愿意和我一起去吗？",
+            "C": "你知道它在哪里吗？",
+            "D": "我应该带些零食吗？"
           }
         },
         {
@@ -3841,6 +3995,13 @@ window.JINAN_PAPERS.push({
               "lonely adj. 孤独的",
               "much too 太……"
             ]
+          },
+          "stemZh": "补全第 47 处对话：A：当然，我很乐意。______\nB：我们可以给老人们讲一些有趣的故事。",
+          "optionsZh": {
+            "A": "我们什么时候见面？",
+            "B": "我们去那儿能帮着做些什么呢？",
+            "C": "它离这儿有多远？",
+            "D": "有多少人会去那儿？"
           }
         },
         {
@@ -3876,6 +4037,13 @@ window.JINAN_PAPERS.push({
               "anything special 特别的东西",
               "homemade adj. 自制的"
             ]
+          },
+          "stemZh": "补全第 48 处对话：A：你真善良。______\nB：是的！我们可以带一些自制的饼干，或者给他们画些卡片。",
+          "optionsZh": {
+            "A": "我们可以去参加聚会吗？",
+            "B": "你上额外的课了吗？",
+            "C": "我们需要准备些什么特别的东西吗？",
+            "D": "你总是这么忙吗？"
           }
         },
         {
@@ -3911,6 +4079,13 @@ window.JINAN_PAPERS.push({
               "care n. 照顾",
               "ask sb. to do sth. 请某人做某事"
             ]
+          },
+          "stemZh": "补全第 49 处对话：A：好主意！______\nB：当然。帮手越多，照顾得就越周到。",
+          "optionsZh": {
+            "A": "我可以叫一些同学来帮我们吗？",
+            "B": "你会给他们买些零食吗？",
+            "C": "我们需要先给敬老院打个电话吗？",
+            "D": "给他们唱歌怎么样？"
           }
         },
         {
@@ -3946,6 +4121,13 @@ window.JINAN_PAPERS.push({
               "shall we ...? 我们……好吗？",
               "make a difference 带来改变"
             ]
+          },
+          "stemZh": "补全第 50 处对话：A：______\nB：我们周六早上 8:30 在学校门口见吧。",
+          "optionsZh": {
+            "A": "我们还应该准备些什么？",
+            "B": "我们什么时候、在哪里见面？",
+            "C": "他们为什么喜欢它？",
+            "D": "我们要在那里待多久？"
           }
         }
       ],
@@ -4492,6 +4674,13 @@ window.JINAN_PAPERS.push({
               "disappointed adj. 失望的",
               "argument n. 争吵"
             ]
+          },
+          "stemZh": "第 51 空：……希望能让我的妻子高兴起来，之前我们吵了一架，她到现在还很______。",
+          "optionsZh": {
+            "A": "快乐的",
+            "B": "粗心的",
+            "C": "饥饿的",
+            "D": "失望的"
           }
         },
         {
@@ -4527,6 +4716,13 @@ window.JINAN_PAPERS.push({
               "without doing 没有做……",
               "look up 抬头看"
             ]
+          },
+          "stemZh": "第 52 空：“______？”她头也没抬，眼睛仍盯着书回答道。",
+          "optionsZh": {
+            "A": "哪里",
+            "B": "什么",
+            "C": "什么时候",
+            "D": "为什么"
           }
         },
         {
@@ -4562,6 +4758,13 @@ window.JINAN_PAPERS.push({
               "sign n. 迹象",
               "amusement n. 愉悦；被逗乐"
             ]
+          },
+          "stemZh": "第 53 空：……同时仔细观察她的表情，看有没有一丝______的迹象。",
+          "optionsZh": {
+            "A": "建议",
+            "B": "沉默；寂静",
+            "C": "安全",
+            "D": "乐趣；被逗乐"
           }
         },
         {
@@ -4597,6 +4800,13 @@ window.JINAN_PAPERS.push({
               "continue v. 继续",
               "joke n. 笑话"
             ]
+          },
+          "stemZh": "第 54 空：“热，”我接着说，“因为你可以______冷（a cold）啊！”",
+          "optionsZh": {
+            "A": "抓住；染上（疾病）",
+            "B": "带来",
+            "C": "转动；变成",
+            "D": "拿；带走"
           }
         },
         {
@@ -4632,6 +4842,13 @@ window.JINAN_PAPERS.push({
               "can’t help doing 忍不住做",
               "disappointment n. 失望"
             ]
+          },
+          "stemZh": "第 55 空：接着，令我______的是，她忍不住笑了起来，先前的失望一扫而空。",
+          "optionsZh": {
+            "A": "宽慰；如释重负",
+            "B": "惊讶",
+            "C": "悲伤",
+            "D": "痛苦；疼痛"
           }
         },
         {
@@ -4667,6 +4884,13 @@ window.JINAN_PAPERS.push({
               "condition n. 状况",
               "die away 逐渐消失"
             ]
+          },
+          "stemZh": "第 56 空：她笑着摇了摇头，我们______带来的紧张气氛似乎也随之慢慢消散了。",
+          "optionsZh": {
+            "A": "谈话",
+            "B": "争吵；争论",
+            "C": "讨论",
+            "D": "打架；斗争"
           }
         },
         {
@@ -4702,6 +4926,13 @@ window.JINAN_PAPERS.push({
               "victory n. 胜利",
               "encourage v. 鼓舞"
             ]
+          },
+          "stemZh": "第 57 空：这次小小的成功鼓舞了我，我决定在工作的地方也______一下。",
+          "optionsZh": {
+            "A": "尝试（have a try 试一试）",
+            "B": "看（have a look 看一看）",
+            "C": "参观；拜访",
+            "D": "要点；观点"
           }
         },
         {
@@ -4737,6 +4968,13 @@ window.JINAN_PAPERS.push({
               "roll one’s eyes 翻白眼",
               "give up 放弃"
             ]
+          },
+          "stemZh": "第 58 空：他表现得很______，只是翻了个白眼。",
+          "optionsZh": {
+            "A": "冷淡地",
+            "B": "仔细地；小心地",
+            "C": "大声地",
+            "D": "高兴地"
           }
         },
         {
@@ -4772,6 +5010,13 @@ window.JINAN_PAPERS.push({
               "manager n. 经理",
               "serious adj. 严肃的"
             ]
+          },
+          "stemZh": "第 59 空：我又把这个笑话讲给一位更年轻的服务员听，然后是经理，______还有那位严肃的老板。",
+          "optionsZh": {
+            "A": "曾经；从来",
+            "B": "只是；刚刚",
+            "C": "甚至",
+            "D": "仍然；还"
           }
         },
         {
@@ -4807,6 +5052,13 @@ window.JINAN_PAPERS.push({
               "confused adj. 困惑的",
               "the others 其余的人"
             ]
+          },
+          "stemZh": "第 60 空：其中一个人礼貌地笑了笑，其他人只是一脸困惑。没有一个人______。",
+          "optionsZh": {
+            "A": "来（come 的过去式）",
+            "B": "离开（leave 的过去式）",
+            "C": "哭（cry 的过去式）",
+            "D": "笑（laugh 的过去式）"
           }
         },
         {
@@ -4842,6 +5094,13 @@ window.JINAN_PAPERS.push({
               "service n. 服务",
               "between ... and ... 在……之间"
             ]
+          },
+          "stemZh": "第 61 空：后来，一周之后，在午餐和晚餐营业之间短暂的______里，那个年轻的服务员来找我。",
+          "optionsZh": {
+            "A": "夏天",
+            "B": "休息；间歇",
+            "C": "记忆；回忆",
+            "D": "年"
           }
         },
         {
@@ -4877,6 +5136,13 @@ window.JINAN_PAPERS.push({
               "No idea. 不知道。",
               "call v. 把……叫作"
             ]
+          },
+          "stemZh": "第 62 空：“你把没有______的鹿叫作什么？”",
+          "optionsZh": {
+            "A": "胳膊（arm 的复数）",
+            "B": "手（hand 的复数）",
+            "C": "耳朵（ear 的复数）",
+            "D": "眼睛（eye 的复数）"
           }
         },
         {
@@ -4911,6 +5177,13 @@ window.JINAN_PAPERS.push({
               "pleased adj. 高兴的",
               "surprised adj. 惊讶的"
             ]
+          },
+          "stemZh": "第 63 空：我笑了，感到惊讶，但也很______。",
+          "optionsZh": {
+            "A": "高兴的；满意的",
+            "B": "生气的",
+            "C": "幸运的",
+            "D": "忙碌的"
           }
         },
         {
@@ -4946,6 +5219,13 @@ window.JINAN_PAPERS.push({
               "stranger n. 陌生人",
               "the tables turn 形势逆转"
             ]
+          },
+          "stemZh": "第 64 空：那个小小的______一直留在我心里，我开始更经常地和别人分享笑话……",
+          "optionsZh": {
+            "A": "事故；意外",
+            "B": "笑话",
+            "C": "桌子",
+            "D": "公共汽车"
           }
         },
         {
@@ -4981,6 +5261,13 @@ window.JINAN_PAPERS.push({
               "turn ... into ... 把……变成……",
               "medicine n. 药"
             ]
+          },
+          "stemZh": "第 65 空：……幽默能把平常的时刻变成某种______而且更有人情味的东西。",
+          "optionsZh": {
+            "A": "更虚弱的（weak 的比较级）",
+            "B": "更安静的（quiet 的比较级）",
+            "C": "更温暖的（warm 的比较级）",
+            "D": "更长的（long 的比较级）"
           }
         }
       ],
@@ -5791,12 +6078,342 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "以“Hiking Along the Yellow River”为题向学校英语报投稿：写出徒步黄河的经过和感受，词数100左右",
       "passage": "你校上周组织了一次“徒步黄河”的活动。请根据以下要求，以“Hiking Along the Yellow River”为主题，写一篇短文向学校英语报投稿。\n内容包括：\n1. 徒步黄河的经过；\n2. 徒步黄河后的感受。\n要求：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Hiking Along the Yellow River\n\n    Last Saturday, our school organized an unforgettable hiking activity along the Yellow River. We gathered at the school gate at 8:00 a.m. and took a bus to the riverside.\n\n    As we walked along the broad riverbank, a gentle breeze blew across our faces and green willows swayed in the wind. Along the way, our geography teacher introduced the long history and rich culture of our Mother River. Although the five-kilometer hike made us tired, we cheered each other on, sang songs, and picked up litter to keep the bank clean.\n\n    This experience not only strengthened our bodies and friendship, but also filled me with deep pride in our Mother River. I will do my best to protect it.",
+      "modelEssay": "Hiking Along the Yellow River\n    Last Saturday, our school organized a hiking activity along the Yellow River.\n    Early in the morning, we set off from the school gate in high spirits. Walking along the river, we enjoyed the fresh air and beautiful scenery. On the way, our teacher told us stories about our Mother River. Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.\n    This hike was tiring but meaningful. It made us stronger and brought us closer. More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
+      "writingGuide": {
+        "task": {
+          "genre": "校英语报投稿 · 记叙文（活动记叙）：本质是“一次活动的经过 + 活动后的感受”",
+          "audience": "校英语报的读者——全校师生。要让没参加的人读完知道这次徒步做了什么，也能感受到它的意义",
+          "person": "第一人称：叙述集体活动用 we / our（我们一起徒步），写个人感受时用 I（I felt proud …）",
+          "tense": "活动发生在上周，经过和感受都用一般过去时（organized, set off, enjoyed, told, were, cheered, finished, was, made, felt, realized）；只有“保护黄河是我们的责任”是不变的事实，宾语从句用一般现在时 it is our duty",
+          "wordLimit": "词数 100 左右，按 90–110 词把握。题目给定的主题 Hiking Along the Yellow River 直接作标题，不计入词数；正文 100 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Hiking Along the Yellow River"
+          ],
+          "points": [
+            {
+              "point": "开头交代活动：时间、组织者、活动内容",
+              "quote": "Last Saturday, our school organized a hiking activity along the Yellow River."
+            },
+            {
+              "point": "要点 1：徒步黄河的经过（出发 → 途中所见所闻 → 坚持走完）",
+              "quote": [
+                "Early in the morning, we set off from the school gate in high spirits.",
+                "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
+                "On the way, our teacher told us stories about our Mother River.",
+                "Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together."
+              ]
+            },
+            {
+              "point": "要点 2：徒步黄河后的感受",
+              "quote": [
+                "This hike was tiring but meaningful.",
+                "It made us stronger and brought us closer.",
+                "More importantly, I felt proud of the Yellow River and realized it is our duty to protect it."
+              ]
+            }
+          ],
+          "notes": [
+            "题目说活动是“上周”组织的，开头就交代时间（Last Saturday），全文讲经过用一般过去时，不能写成一般现在时或一般将来时。",
+            "要点只有两个，但“经过”不能一句带过：要有顺序、有细节——出发 → 途中 → 走完，用 Early in the morning / On the way / after walking ten kilometers 这些时间线索串起来。",
+            "“可以适当增加细节”：沿河的空气和风景、老师讲母亲河的故事、走了十公里、互相加油，都是围绕“徒步黄河”的合理细节，不要扯到与黄河无关的事情上。",
+            "“感受”不要只写一句 I was very happy.，要分层：这次徒步怎么样（累但有意义）→ 对我们的影响（更强壮、更亲近）→ 对黄河的感情（自豪 + 保护的责任）。",
+            "不得出现真实的人名、校名：用 our school / our teacher / we，不写具体学校和老师的名字。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头（1 句）",
+            "content": "Last Saturday, our school organized a hiking activity along the Yellow River. 交代时间、组织者和活动。",
+            "purpose": "新闻式开头，一句话点题，读者立刻知道要讲什么。"
+          },
+          {
+            "part": "第 2 段 · 经过（4 句，约 55 词）",
+            "content": "出发（Early in the morning … set off … in high spirits）→ 途中所见（Walking along the river, … fresh air and beautiful scenery）→ 途中所闻（stories about our Mother River）→ 困难与坚持（Although … tired …, we cheered each other on and finished the hike together）。",
+            "purpose": "完成要点 1；按时间顺序推进，四句各写一个环节，有景、有人、有困难、有坚持。"
+          },
+          {
+            "part": "第 3 段 · 感受（3 句，约 30 词）",
+            "content": "总体评价（tiring but meaningful）→ 收获（stronger, closer）→ 升华（proud of the Yellow River, our duty to protect it）。",
+            "purpose": "完成要点 2；感受由浅入深，最后落到“热爱、保护母亲河”，与“徒步黄河”的主题呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：开头一句话交代“时间 + 组织者 + 活动”",
+            "detail": "投稿短文开头要开门见山：什么时候、谁、做了什么。Last Saturday 对应题目的“上周”；our school organized … 说明是学校组织的；a hiking activity along the Yellow River 直接点出主题。从这一句开始全文用一般过去时。不写校名，只说 our school。",
+            "write": "Last Saturday, our school organized a hiking activity along the Yellow River.",
+            "why": "一句话让读者知道“发生了什么”，切题又简洁，为下面的经过做好铺垫。"
+          },
+          {
+            "title": "第二步：写出发——时间状语 + set off + 精神状态",
+            "detail": "经过从出发写起。Early in the morning 交代时间，set off from the school gate（从校门口出发）交代地点，in high spirits（兴高采烈地）写出大家的心情。set 的过去式还是 set，这里是一般过去时。in high spirits 是固定短语，spirits 要用复数。",
+            "write": "Early in the morning, we set off from the school gate in high spirits.",
+            "why": "时间、地点、心情一句写全；in high spirits 是地道短语，比 we were very happy 生动。"
+          },
+          {
+            "title": "第三步：写途中所见——用现在分词作状语",
+            "detail": "徒步的核心是“沿着河走”。用现在分词短语 Walking along the river 作状语，它的逻辑主语就是主句的 we（是我们在走），然后写看到、感受到的：the fresh air and beautiful scenery。scenery 是不可数名词，不能加 -s。",
+            "write": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
+            "why": "分词作状语让句子紧凑，是九年级作文的语言亮点；写景细节让“徒步黄河”有画面感。"
+          },
+          {
+            "title": "第四步：写途中所闻——加入“母亲河”的细节",
+            "detail": "徒步黄河和普通郊游不同，可以加入与黄河有关的细节：On the way, our teacher told us stories about our Mother River.（一路上老师给我们讲母亲河的故事）。tell sb. sth. 是双宾语结构，told 是 tell 的过去式。Mother River 指黄河，这一句也为最后的“自豪”和“保护”埋下伏笔。",
+            "write": "On the way, our teacher told us stories about our Mother River.",
+            "why": "细节紧扣“黄河”这个主题，题目允许的“适当增加细节”用得恰到好处，又让结尾的感受水到渠成。"
+          },
+          {
+            "title": "第五步：写困难与坚持——用 although 写转折",
+            "detail": "一次真实的徒步一定会累，写出困难，坚持才显得可贵。用 Although we were tired after walking ten kilometers（虽然走了十公里后很累）作让步状语从句，主句写我们怎么做：cheered each other on（互相加油）and finished the hike together（一起走完全程）。注意 although 和 but 不能同时使用。",
+            "write": "Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.",
+            "why": "让步状语从句 + 两个并列谓语，写出了经过中的“起伏”；“互相加油、一起走完”也为下一段“更亲近”提供依据。"
+          },
+          {
+            "title": "第六步：写感受——三句话由浅入深",
+            "detail": "要点 2 是“徒步后的感受”，分三层写：① 总体评价：This hike was tiring but meaningful.——tiring（令人累的）形容“徒步”这件事，和上一段的 tired（人感到累）区分开；② 收获：It made us stronger and brought us closer.——make sb. + 比较级、bring sb. closer，身体和友谊双丰收；③ 升华：More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.——用 More importantly 递进，落到对母亲河的自豪和保护的责任。",
+            "write": [
+              "This hike was tiring but meaningful.",
+              "It made us stronger and brought us closer.",
+              "More importantly, I felt proud of the Yellow River and realized it is our duty to protect it."
+            ],
+            "why": "感受有层次、有依据（累 ← 走了十公里；亲近 ← 互相加油；自豪 ← 母亲河的故事），不是空洞的口号，结尾自然回扣“黄河”主题。"
+          },
+          {
+            "title": "第七步：交卷前五项自查",
+            "detail": "① 要点：开头交代活动，经过四句（出发、所见、所闻、坚持），感受三句；② 时态：除了 it is our duty 这个事实，全部用一般过去时，注意不规则动词 set–set、tell–told、feel–felt、bring–brought；③ 词数：正文 100 词（标题不计入）；④ 没有真实人名、校名；⑤ 易错点：although 后不再用 but，scenery 不加 -s，tiring 和 tired 不混用。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 字数够，自查把这几项逐一落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档（满分档）要求：完全完成写作任务，覆盖所有内容要点；应用了较丰富的语法结构和词汇且准确；上下文连贯，衔接自然；完全达到写作目的。本文“经过”和“感受”两个要点都写得具体、有层次，语言准确，是一篇完整的投稿短文。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "经过按时间顺序写了四个环节：出发（set off … in high spirits）、所见（fresh air and beautiful scenery）、所闻（stories about our Mother River）、坚持（cheered each other on and finished the hike together）；感受写了三层：tiring but meaningful、stronger and closer、proud of the Yellow River and our duty to protect it。每一句都围绕“徒步黄河”。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "现在分词作状语（Walking along the river, …）、让步状语从句（Although …）、宾语从句 + it 作形式主语（realized it is our duty to protect it）、make sb. + 比较级（made us stronger）；地道短语 set off、in high spirits、cheer sb. on、bring sb. closer、more importantly；tired 与 tiring 区分准确。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段式：开头点题 → 经过 → 感受。经过部分用 Early in the morning、On the way、after walking ten kilometers 串起时间线；感受部分用 More importantly 递进；第二段的细节（母亲河的故事、互相加油）正好是第三段感受的依据，前后呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "以题目给定的主题作标题，符合投稿短文的格式；叙述用 we、抒情用 I，语气真实自然；时态统一用一般过去时，只有客观事实 it is our duty 用一般现在时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 100 词（标题不计入），符合“100 左右”；全文用 our school / our teacher 指代，没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Last Saturday, our school organizes a hiking activity along the Yellow River.",
+            "right": "Last Saturday, our school organized a hiking activity along the Yellow River.",
+            "why": "活动发生在上周，讲经过要用一般过去时。"
+          },
+          {
+            "wrong": "Although we were tired, but we cheered each other on.",
+            "right": "Although we were tired, we cheered each other on.",
+            "why": "although 和 but 不能在同一个句子里同时使用，二者只能留一个。"
+          },
+          {
+            "wrong": "Walking along the river, the scenery was very beautiful.",
+            "right": "Walking along the river, we enjoyed the beautiful scenery.",
+            "why": "现在分词作状语时，它的逻辑主语必须是主句的主语：是“我们”在走，不是“风景”在走。"
+          },
+          {
+            "wrong": "We enjoyed the fresh air and beautiful sceneries.",
+            "right": "We enjoyed the fresh air and beautiful scenery.",
+            "why": "scenery 是不可数名词，不能加 -s；可数的“景色”用 view / views。"
+          },
+          {
+            "wrong": "The hike was very tired.",
+            "right": "The hike was tiring. / We were tired.",
+            "why": "tiring 表示“令人累的”，修饰事物；tired 表示“感到累的”，修饰人。"
+          },
+          {
+            "wrong": "感受只写一句：I was very happy.",
+            "right": "This hike was tiring but meaningful. It made us stronger and brought us closer. More importantly, …",
+            "why": "要点 2 的“感受”写得太单薄，没有说明为什么、收获了什么，会被判要点不充分而降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "organize",
+            "pos": "v.",
+            "zh": "组织",
+            "inEssay": "our school organized a hiking activity",
+            "inEssayZh": "我们学校组织了一次徒步活动"
+          },
+          {
+            "w": "hiking activity",
+            "pos": "phr.",
+            "zh": "徒步活动",
+            "note": "go hiking 去徒步",
+            "inEssay": "a hiking activity along the Yellow River",
+            "inEssayZh": "一次沿黄河徒步的活动"
+          },
+          {
+            "w": "set off",
+            "pos": "phr.",
+            "zh": "出发；动身",
+            "note": "set—set—set",
+            "inEssay": "we set off from the school gate",
+            "inEssayZh": "我们从校门口出发"
+          },
+          {
+            "w": "in high spirits",
+            "pos": "phr.",
+            "zh": "情绪高涨；兴高采烈",
+            "inEssay": "in high spirits",
+            "inEssayZh": "兴高采烈地"
+          },
+          {
+            "w": "fresh air",
+            "pos": "phr.",
+            "zh": "清新的空气",
+            "inEssay": "enjoyed the fresh air",
+            "inEssayZh": "享受着清新的空气"
+          },
+          {
+            "w": "scenery",
+            "pos": "n.",
+            "zh": "风景；景色",
+            "note": "不可数名词",
+            "inEssay": "beautiful scenery",
+            "inEssayZh": "美丽的风景"
+          },
+          {
+            "w": "on the way",
+            "pos": "phr.",
+            "zh": "一路上；在途中",
+            "inEssay": "On the way",
+            "inEssayZh": "一路上"
+          },
+          {
+            "w": "Mother River",
+            "pos": "n.",
+            "zh": "母亲河（指黄河）",
+            "inEssay": "stories about our Mother River",
+            "inEssayZh": "关于母亲河的故事"
+          },
+          {
+            "w": "although",
+            "pos": "conj.",
+            "zh": "虽然；尽管",
+            "note": "不与 but 连用",
+            "inEssay": "Although we were tired after walking ten kilometers",
+            "inEssayZh": "虽然走了十公里后大家都很累"
+          },
+          {
+            "w": "cheer sb. on",
+            "pos": "phr.",
+            "zh": "为某人加油",
+            "inEssay": "we cheered each other on",
+            "inEssayZh": "我们互相加油打气"
+          },
+          {
+            "w": "finish the hike",
+            "pos": "phr.",
+            "zh": "走完全程",
+            "inEssay": "finished the hike together",
+            "inEssayZh": "一起走完了全程"
+          },
+          {
+            "w": "tiring / tired",
+            "pos": "adj.",
+            "zh": "令人疲劳的 / 感到疲劳的",
+            "inEssay": "This hike was tiring but meaningful",
+            "inEssayZh": "这次徒步虽然累，但很有意义"
+          },
+          {
+            "w": "meaningful",
+            "pos": "adj.",
+            "zh": "有意义的",
+            "inEssay": "tiring but meaningful",
+            "inEssayZh": "虽然累但很有意义"
+          },
+          {
+            "w": "bring sb. closer",
+            "pos": "phr.",
+            "zh": "使某人更亲近",
+            "note": "bring—brought",
+            "inEssay": "brought us closer",
+            "inEssayZh": "让我们彼此更亲近了"
+          },
+          {
+            "w": "more importantly",
+            "pos": "phr.",
+            "zh": "更重要的是",
+            "inEssay": "More importantly",
+            "inEssayZh": "更重要的是"
+          },
+          {
+            "w": "be proud of",
+            "pos": "phr.",
+            "zh": "为……感到自豪",
+            "note": "feel proud of 同义",
+            "inEssay": "I felt proud of the Yellow River",
+            "inEssayZh": "我为黄河感到自豪"
+          },
+          {
+            "w": "It is one's duty to do sth.",
+            "pos": "phr.",
+            "zh": "做某事是某人的责任",
+            "inEssay": "it is our duty to protect it",
+            "inEssayZh": "保护它是我们的责任"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Early in the morning, we set off from the school gate in high spirits.",
+            "zh": "一大早，我们就兴高采烈地从校门口出发了。",
+            "pattern": "时间状语, sb. set off from + 地点 + in high spirits.",
+            "note": "写活动“出发”的万能句，时间、地点、心情一句写全。迁移：At eight o'clock, we set off for the museum in high spirits."
+          },
+          {
+            "en": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
+            "zh": "沿着河边走着，我们尽情享受着清新的空气和美丽的风景。",
+            "pattern": "现在分词短语（作状语）, 主句",
+            "note": "分词的逻辑主语必须与主句主语一致。迁移：Climbing to the top of the mountain, we saw the whole city."
+          },
+          {
+            "en": "Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.",
+            "zh": "虽然走了十公里后大家都很累，但我们互相加油打气，一起走完了全程。",
+            "pattern": "Although + 困难, 主语 + did A and did B.",
+            "note": "用让步从句写“困难 + 坚持”，叙事有起伏；although 后不再用 but。迁移：Although it was raining hard, we kept running and reached the finishing line."
+          },
+          {
+            "en": "This hike was tiring but meaningful.",
+            "zh": "这次徒步虽然累，但很有意义。",
+            "pattern": "This activity was + adj. + but + adj.",
+            "note": "写感受的总起句，简短有力。迁移：The trip was short but unforgettable."
+          },
+          {
+            "en": "More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
+            "zh": "更重要的是，我为黄河感到自豪，也意识到保护它是我们的责任。",
+            "pattern": "More importantly, … realized (that) it is our duty to do sth.",
+            "note": "用 More importantly 递进，把感受升华到责任。迁移：More importantly, I realized it is our duty to save water."
+          }
+        ],
+        "officialNote": "原卷参考范文全文 125 词（标题外 120 词），超出“100 左右”的要求。本范文按“开头—经过—感受”三段写：经过按出发→途中所见所闻→坚持走完的顺序，感受分三层，正文 100 词。",
+        "wordCount": "正文 100 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "Hiking Along the Yellow River",
-          "zh": "沿着黄河徒步",
+          "zh": "沿黄河徒步",
           "words": [
             {
               "w": "hike",
@@ -5807,29 +6424,18 @@ window.JINAN_PAPERS.push({
               "w": "along",
               "pos": "prep.",
               "zh": "沿着"
-            },
-            {
-              "w": "the Yellow River",
-              "pos": "phr.",
-              "zh": "黄河"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "Last Saturday, our school organized an unforgettable hiking activity along the Yellow River.",
-          "zh": "上周六，我们学校组织了一次令人难忘的黄河徒步活动。",
+          "en": "Last Saturday, our school organized a hiking activity along the Yellow River.",
+          "zh": "上周六，我们学校组织了一次沿黄河徒步的活动。",
           "words": [
             {
               "w": "organize",
               "pos": "v.",
               "zh": "组织"
-            },
-            {
-              "w": "unforgettable",
-              "pos": "adj.",
-              "zh": "难忘的"
             },
             {
               "w": "activity",
@@ -5839,95 +6445,70 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "We gathered at the school gate at 8:00 a.m. and took a bus to the riverside.",
-          "zh": "我们早上 8 点在校门口集合，然后乘大巴来到了河边。",
+          "para": 3,
+          "en": "Early in the morning, we set off from the school gate in high spirits.",
+          "zh": "一大早，我们就兴高采烈地从校门口出发了。",
           "words": [
             {
-              "w": "gather",
-              "pos": "v.",
-              "zh": "集合；聚集"
-            },
-            {
-              "w": "take a bus",
+              "w": "set off",
               "pos": "phr.",
-              "zh": "乘公共汽车"
+              "zh": "出发；动身"
             },
             {
-              "w": "riverside",
+              "w": "gate",
               "pos": "n.",
-              "zh": "河边；河畔"
+              "zh": "大门"
+            },
+            {
+              "w": "in high spirits",
+              "pos": "phr.",
+              "zh": "情绪高涨；兴高采烈"
             }
           ]
         },
         {
           "para": 3,
-          "en": "As we walked along the broad riverbank, a gentle breeze blew across our faces and green willows swayed in the wind.",
-          "zh": "我们沿着宽阔的河岸行走，微风轻拂着我们的脸庞，绿色的柳树在风中摇曳。",
+          "en": "Walking along the river, we enjoyed the fresh air and beautiful scenery.",
+          "zh": "沿着河边走着，我们尽情享受着清新的空气和美丽的风景。",
           "words": [
             {
-              "w": "broad",
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "享受；喜爱"
+            },
+            {
+              "w": "fresh",
               "pos": "adj.",
-              "zh": "宽阔的"
+              "zh": "清新的；新鲜的"
             },
             {
-              "w": "riverbank",
+              "w": "scenery",
               "pos": "n.",
-              "zh": "河岸"
-            },
-            {
-              "w": "gentle breeze",
-              "pos": "phr.",
-              "zh": "微风；和风"
-            },
-            {
-              "w": "willow",
-              "pos": "n.",
-              "zh": "柳树"
-            },
-            {
-              "w": "sway",
-              "pos": "v.",
-              "zh": "摇摆；摇曳"
+              "zh": "风景；景色（不可数）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Along the way, our geography teacher introduced the long history and rich culture of our Mother River.",
-          "zh": "一路上，我们的地理老师向我们介绍了母亲河悠久的历史和丰富的文化。",
+          "en": "On the way, our teacher told us stories about our Mother River.",
+          "zh": "一路上，老师给我们讲了许多关于母亲河的故事。",
           "words": [
             {
-              "w": "along the way",
+              "w": "on the way",
               "pos": "phr.",
-              "zh": "一路上；沿途"
-            },
-            {
-              "w": "geography",
-              "pos": "n.",
-              "zh": "地理"
-            },
-            {
-              "w": "introduce",
-              "pos": "v.",
-              "zh": "介绍"
-            },
-            {
-              "w": "culture",
-              "pos": "n.",
-              "zh": "文化"
+              "zh": "一路上；在途中"
             },
             {
               "w": "Mother River",
-              "pos": "phr.",
-              "zh": "母亲河"
+              "pos": "n.",
+              "zh": "母亲河（指黄河）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Although the five-kilometer hike made us tired, we cheered each other on, sang songs, and picked up litter to keep the bank clean.",
-          "zh": "虽然五公里的徒步让我们很累，但我们互相加油打气、一起唱歌，还捡拾垃圾，让河岸保持干净。",
+          "en": "Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.",
+          "zh": "虽然走了十公里后大家都很累，但我们互相加油打气，一起走完了全程。",
           "words": [
             {
               "w": "although",
@@ -5935,68 +6516,95 @@ window.JINAN_PAPERS.push({
               "zh": "虽然；尽管"
             },
             {
+              "w": "tired",
+              "pos": "adj.",
+              "zh": "疲劳的；累的"
+            },
+            {
               "w": "kilometer",
               "pos": "n.",
               "zh": "千米；公里"
             },
             {
-              "w": "cheer sb on",
+              "w": "cheer sb. on",
               "pos": "phr.",
               "zh": "为某人加油"
             },
             {
-              "w": "pick up",
+              "w": "each other",
               "pos": "phr.",
-              "zh": "捡起"
+              "zh": "互相"
             },
             {
-              "w": "litter",
-              "pos": "n.",
-              "zh": "垃圾；废弃物"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "This experience not only strengthened our bodies and friendship, but also filled me with deep pride in our Mother River.",
-          "zh": "这次经历不仅增强了我们的体质、加深了我们的友谊，还让我对母亲河充满了深深的自豪。",
-          "words": [
-            {
-              "w": "experience",
-              "pos": "n.",
-              "zh": "经历"
-            },
-            {
-              "w": "strengthen",
+              "w": "finish",
               "pos": "v.",
-              "zh": "加强；增强"
-            },
-            {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
-            },
-            {
-              "w": "fill ... with ...",
-              "pos": "phr.",
-              "zh": "使……充满……"
-            },
-            {
-              "w": "pride",
-              "pos": "n.",
-              "zh": "自豪；骄傲"
+              "zh": "完成；结束"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I will do my best to protect it.",
-          "zh": "我会尽我所能去保护它。",
+          "en": "This hike was tiring but meaningful.",
+          "zh": "这次徒步虽然累，但很有意义。",
           "words": [
             {
-              "w": "do one’s best",
+              "w": "tiring",
+              "pos": "adj.",
+              "zh": "令人疲劳的；累人的"
+            },
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It made us stronger and brought us closer.",
+          "zh": "它让我们变得更强壮，也让我们彼此更亲近了。",
+          "words": [
+            {
+              "w": "make sb. + adj.",
               "pos": "phr.",
-              "zh": "尽某人最大努力"
+              "zh": "使某人变得……"
+            },
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "强壮的（比较级 stronger）"
+            },
+            {
+              "w": "bring sb. closer",
+              "pos": "phr.",
+              "zh": "使某人更亲近"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
+          "zh": "更重要的是，我为黄河感到自豪，也意识到保护它是我们的责任。",
+          "words": [
+            {
+              "w": "more importantly",
+              "pos": "phr.",
+              "zh": "更重要的是"
+            },
+            {
+              "w": "be proud of",
+              "pos": "phr.",
+              "zh": "为……感到自豪"
+            },
+            {
+              "w": "realize",
+              "pos": "v.",
+              "zh": "意识到；认识到"
+            },
+            {
+              "w": "duty",
+              "pos": "n.",
+              "zh": "责任；义务"
             },
             {
               "w": "protect",
@@ -6010,37 +6618,41 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "你校上周组织了一次“徒步黄河”的活动。请根据以下要求，以“Hiking Along the Yellow River”为主题，写一篇短文向学校英语报投稿。\n内容包括：\n1. 徒步黄河的经过；\n2. 徒步黄河后的感受。\n要求：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Hiking Along the Yellow River\n\n    Last Saturday, our school organized an unforgettable hiking activity along the Yellow River. We gathered at the school gate at 8:00 a.m. and took a bus to the riverside.\n\n    As we walked along the broad riverbank, a gentle breeze blew across our faces and green willows swayed in the wind. Along the way, our geography teacher introduced the long history and rich culture of our Mother River. Although the five-kilometer hike made us tired, we cheered each other on, sang songs, and picked up litter to keep the bank clean.\n\n    This experience not only strengthened our bodies and friendship, but also filled me with deep pride in our Mother River. I will do my best to protect it.",
+          "answer": "Hiking Along the Yellow River\n    Last Saturday, our school organized a hiking activity along the Yellow River.\n    Early in the morning, we set off from the school gate in high spirits. Walking along the river, we enjoyed the fresh air and beautiful scenery. On the way, our teacher told us stories about our Mother River. Although we were tired after walking ten kilometers, we cheered each other on and finished the hike together.\n    This hike was tiring but meaningful. It made us stronger and brought us closer. More importantly, I felt proud of the Yellow River and realized it is our duty to protect it.",
           "score": 25
         }
       ],
       "handout": {
-        "title": "书面表达《Hiking Along the Yellow River》· 投稿短文满分攻略",
+        "title": "书面表达《Hiking Along the Yellow River》· 活动记叙投稿写作讲义",
         "corePoints": [
-          "审题：文体是向学校英语报投稿的记叙文，写上周的活动，主体用一般过去时，表决心时可用一般将来时；两个要点缺一不可：① 徒步黄河的经过；② 徒步黄河后的感受。",
-          "三段式结构：第一段点明时间、活动和出发（Last Saturday, our school organized ... We gathered at ...）→ 第二段写沿途的见闻和经历（景色、老师的介绍、遇到的困难和大家做的事）→ 第三段写感受和收获，并表决心。",
-          "经过要有顺序：gathered → took a bus → walked along → Along the way → Although ... tired, we ...，用时间和过渡词把经过串起来。",
-          "高分句型：As we walked along ..., a gentle breeze blew across our faces（时间状语从句 + 景物描写）；Although the hike made us tired, we cheered each other on（让步状语从句）；This experience not only ... but also filled me with deep pride in ...（not only ... but also ...）。",
-          "范文亮点：用 our Mother River（母亲河）体现黄河的文化意义；picked up litter to keep the bank clean 体现环保意识；结尾 I will do my best to protect it 升华主题。"
+          "审题：给校英语报投稿，以“Hiking Along the Yellow River”为主题（直接作标题）。两个要点：① 徒步黄河的经过；② 徒步黄河后的感受。活动在上周，全文用一般过去时；可以适当增加细节；不得出现真实的人名、校名。",
+          "结构（三段式）：开头一句交代活动（Last Saturday, our school organized a hiking activity along the Yellow River.）→ 经过四句（出发 → 沿河所见 → 老师讲母亲河的故事 → 累了互相加油、一起走完）→ 感受三句（累但有意义 → 更强壮、更亲近 → 为黄河自豪、保护它是我们的责任）。",
+          "经过要有时间线索：Early in the morning / On the way / after walking ten kilometers；感受要分层：评价 → 收获 → 升华。",
+          "高分句型：Walking along the river, we …（现在分词作状语）；Although we were tired …, we …（让步状语从句，不再用 but）；It made us stronger and brought us closer.；More importantly, I … realized it is our duty to protect it.",
+          "易错点：scenery 不可数；tiring（令人累的）修饰事物，tired（感到累的）修饰人；set、tell、feel、bring 的过去式 set、told、felt、brought。"
         ],
         "vocabulary": [
+          "hike 徒步旅行",
           "organize 组织",
-          "unforgettable 难忘的",
-          "gather 集合",
-          "riverbank 河岸",
-          "gentle breeze 微风",
-          "willow 柳树",
-          "sway 摇摆",
-          "introduce 介绍",
-          "culture 文化",
+          "set off 出发",
+          "in high spirits 兴高采烈",
+          "fresh air 清新的空气",
+          "scenery 风景",
+          "on the way 一路上",
+          "Mother River 母亲河",
+          "although 虽然",
+          "kilometer 公里",
           "cheer sb. on 为某人加油",
-          "pick up litter 捡垃圾",
-          "strengthen 增强",
-          "friendship 友谊",
-          "pride 自豪",
+          "each other 互相",
+          "tiring 令人疲劳的",
+          "meaningful 有意义的",
+          "bring sb. closer 使某人更亲近",
+          "more importantly 更重要的是",
+          "be proud of 为……自豪",
+          "duty 责任",
           "protect 保护"
         ],
-        "tips": "范文约 120 词，考场上可适当压缩景物描写，控制在 100 词左右；文中不要出现真实的人名、校名；记叙经过用一般过去时，注意不规则动词的过去式（took、blew、sang）。"
+        "tips": "活动记叙文的经过要“按时间走”：出发 → 途中 → 结束，每个环节一句话，再配一个细节（风景、故事、困难）。感受不要只写 happy，要说清这次活动让你收获了什么、对黄河有什么新的认识。正文以 90–110 词为宜（标题不计入）。"
       }
     }
   ]
