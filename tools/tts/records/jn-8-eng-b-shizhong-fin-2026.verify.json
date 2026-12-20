@@ -1,0 +1,2234 @@
+[
+ {
+  "kind": "w",
+  "key": "drawing-paper",
+  "text": "drawing paper.",
+  "asr": "Next word, drawing paper.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "only",
+  "text": "only.",
+  "asr": "Next word, only.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "disabled",
+  "text": "disabled.",
+  "asr": "Next word, disabled.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "wheelchair",
+  "text": "wheelchair.",
+  "asr": "Next word, wheelchair.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "marathon",
+  "text": "marathon.",
+  "asr": "Next word, marathon.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "give-it-a-go",
+  "text": "give it a go.",
+  "asr": "Next word. Give it a go.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "with-left",
+  "text": "with something left.",
+  "asr": "Next word. With something left.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5856
+ },
+ {
+  "kind": "w",
+  "key": "work-one-s-way-up-to",
+  "text": "work one's way up to.",
+  "asr": "next word work one's way up to",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6744
+ },
+ {
+  "kind": "w",
+  "key": "sponsor",
+  "text": "sponsor.",
+  "asr": "Next word, sponsor.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "weary",
+  "text": "weary.",
+  "asr": "Next word. Weary.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "out-of-breath",
+  "text": "out of breath.",
+  "asr": "Next word, out of breath.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "keep-sb-going",
+  "text": "keep somebody going.",
+  "asr": "Next word. Keep somebody going.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "see-sth-through",
+  "text": "see something through.",
+  "asr": "Next word, see something through.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "with-humor",
+  "text": "with humor.",
+  "asr": "Next word, with humor.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "indoor",
+  "text": "indoor.",
+  "asr": "Next word, endure.",
+  "wer": 1.0,
+  "dur": 0.67,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "a-kind-of",
+  "text": "a kind of.",
+  "asr": "Next word. A kind of.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "hot-pot",
+  "text": "hot pot.",
+  "asr": "Next word, hotpot.",
+  "wer": 1.0,
+  "dur": 0.81,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "put-sb-in-danger",
+  "text": "put somebody in danger.",
+  "asr": "Next word, put somebody in danger.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6384
+ },
+ {
+  "kind": "w",
+  "key": "be-designed-to-do",
+  "text": "be designed to do.",
+  "asr": "Next word, be designed to do.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "heavy-smoke",
+  "text": "heavy smoke.",
+  "asr": "Next word, heavy smoke.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "wireless",
+  "text": "wireless.",
+  "asr": "Next word, wireless.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "controller",
+  "text": "controller.",
+  "asr": "Next word, controller.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "firebreak",
+  "text": "firebreak.",
+  "asr": "Next word, fire break.",
+  "wer": 2.0,
+  "dur": 0.86,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "three-times-faster",
+  "text": "three times faster.",
+  "asr": "Next word. Three times faster.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6696
+ },
+ {
+  "kind": "w",
+  "key": "keep-safe-from",
+  "text": "keep something safe from something.",
+  "asr": "Next word, keep something safe from something.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8784
+ },
+ {
+  "kind": "w",
+  "key": "flame",
+  "text": "flame.",
+  "asr": "Next word, flame.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "save-time",
+  "text": "save time.",
+  "asr": "Next word, save time.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "save-lives",
+  "text": "save lives.",
+  "asr": "Next word, save lives.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "chore",
+  "text": "chore.",
+  "asr": "Next word, chore.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "easy-to-use",
+  "text": "easy to use.",
+  "asr": "Next word, easy to use.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "eyesight",
+  "text": "eyesight.",
+  "asr": "Next word, eyesight.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "vision",
+  "text": "vision.",
+  "asr": "Next word, vision.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "in-the-distance",
+  "text": "in the distance.",
+  "asr": "Next word. In the distance.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "keep-a-distance-from",
+  "text": "keep a distance from.",
+  "asr": "Next word, keep a distance from.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "temper",
+  "text": "temper.",
+  "asr": "Next word, temper.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "be-become-interested-in",
+  "text": "be.",
+  "asr": "Next word, B.",
+  "wer": 1.0,
+  "dur": 0.59,
+  "bytes": 2520
+ },
+ {
+  "kind": "w",
+  "key": "how-to-do",
+  "text": "how to do.",
+  "asr": "Next word. How to do.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "blurry",
+  "text": "blurry.",
+  "asr": "Next word. Blurry.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "photograph",
+  "text": "photograph.",
+  "asr": "Next word, photograph.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "decide-not-to-do",
+  "text": "decide not to do.",
+  "asr": "next word decide not to do",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "everyday-life",
+  "text": "everyday life.",
+  "asr": "Next word, everyday life.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "look-back",
+  "text": "look back.",
+  "asr": "Next word. Look back.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "love",
+  "text": "love.",
+  "asr": "Next word, love.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "outside-of",
+  "text": "outside of.",
+  "asr": "Next word, outside of.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "regulation",
+  "text": "regulation.",
+  "asr": "Next word, regulation.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "nationwide",
+  "text": "nationwide.",
+  "asr": "Next word, nationwide.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "come-into-effect",
+  "text": "come into effect.",
+  "asr": "Next word, come into effect.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "work-hard-to-do",
+  "text": "work hard to do.",
+  "asr": "next word work hard to do",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "work-closely-with",
+  "text": "work closely with.",
+  "asr": "Next word. Work closely with.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "disability",
+  "text": "disability.",
+  "asr": "Next word, disability.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "copyright",
+  "text": "copyright.",
+  "asr": "Next word, copyright.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "the-yellow-river",
+  "text": "the Yellow River.",
+  "asr": "Next word, the Yellow River.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "tree-planting-day",
+  "text": "Tree Planting Day.",
+  "asr": "Next word, tree planting day.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5736
+ },
+ {
+  "kind": "w",
+  "key": "be-given-sth",
+  "text": "be given something.",
+  "asr": "Next word, be given something.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "dig-a-hole",
+  "text": "dig a hole.",
+  "asr": "Next word, dig a hole.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "thank-you-for-doing",
+  "text": "thank you for doing.",
+  "asr": "Next word, thank you for doing.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "learn-never-to-do-sth",
+  "text": "learn never to do something.",
+  "asr": "Next word, learn never to do something.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7776
+ },
+ {
+  "kind": "s",
+  "key": "4910a3d1",
+  "text": "Are you interested in reading?",
+  "asr": "Are you interested in reading?",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "7e177d84",
+  "text": "Would you like to design a cover for a book you love?",
+  "asr": "Would you like to design a cover for a book you love?",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "6a5d6975",
+  "text": "Read the weekly project and make your own book cover!",
+  "asr": "Read the weekly project and make your own book cover.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13536
+ },
+ {
+  "kind": "s",
+  "key": "3228025d",
+  "text": "My Book, My Cover.",
+  "asr": "My book, my cover.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "b185bcfb",
+  "text": "Weekly Project.",
+  "asr": "Weekly Project",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6312
+ },
+ {
+  "kind": "s",
+  "key": "d0851070",
+  "text": "Design a new cover for a book you've read!",
+  "asr": "Design a new cover for a book you've read.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "fd736d71",
+  "text": "Project Timeline.",
+  "asr": "Project Timeline",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6288
+ },
+ {
+  "kind": "s",
+  "key": "df5883b8",
+  "text": "Think about the story (Day 1).",
+  "asr": "Think about the story day one.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 8544
+ },
+ {
+  "kind": "s",
+  "key": "ab4091a1",
+  "text": "Focus on the main characters and important events in the book.",
+  "asr": "focus on the main characters, and important events in the book.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 17088
+ },
+ {
+  "kind": "s",
+  "key": "38f7c887",
+  "text": "What is the book mainly about?",
+  "asr": "What is the book mainly about?",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8400
+ },
+ {
+  "kind": "s",
+  "key": "31e529cb",
+  "text": "Plan your cover picture (Day 2 to 3).",
+  "asr": "Plan your cover picture, day two to three.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 11544
+ },
+ {
+  "kind": "s",
+  "key": "1f332d6e",
+  "text": "Choose what to draw on your cover.",
+  "asr": "Choose what to draw on your cover.",
+  "wer": 0.0,
+  "dur": 1.76,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "984f6a79",
+  "text": "Show the most important parts of the story.",
+  "asr": "show the most important parts of the story.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "6ad800fc",
+  "text": "Draw your new cover (Day 4 to 5).",
+  "asr": "Draw your new cover, day four to five.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 10728
+ },
+ {
+  "kind": "s",
+  "key": "516654e2",
+  "text": "You can try drawing first, and then create the final one on the drawing paper.",
+  "asr": "You can try drawing first, and then create the final one on the drawing paper.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 20040
+ },
+ {
+  "kind": "s",
+  "key": "f46a4357",
+  "text": "It's OK to use AI tools for help.",
+  "asr": "It's okay to use AI tools for help.",
+  "wer": 0.125,
+  "dur": 2.38,
+  "bytes": 11160
+ },
+ {
+  "kind": "s",
+  "key": "70f6d5fc",
+  "text": "Show Time!",
+  "asr": "Showtime",
+  "wer": 1.0,
+  "dur": 0.91,
+  "bytes": 4152
+ },
+ {
+  "kind": "s",
+  "key": "c55c2aad",
+  "text": "Get ready to share your cover!",
+  "asr": "Get ready to share your cover.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "9d605650",
+  "text": "Introduce your cover.",
+  "asr": "Introduce your cover.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "b28bb437",
+  "text": "What does it show?",
+  "asr": "What does it show?",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 4896
+ },
+ {
+  "kind": "s",
+  "key": "8c000ee2",
+  "text": "Explain the important parts of your cover.",
+  "asr": "Explain the important parts of your cover.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "eabd2873",
+  "text": "Why did you choose them?",
+  "asr": "Why did you choose them?",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6912
+ },
+ {
+  "kind": "s",
+  "key": "d6476f2a",
+  "text": "New Cover.",
+  "asr": "New cover.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4368
+ },
+ {
+  "kind": "s",
+  "key": "0ff01b6a",
+  "text": "Notes.",
+  "asr": "Notes",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3480
+ },
+ {
+  "kind": "s",
+  "key": "be2df3f2",
+  "text": "Paper size: A3 or A4.",
+  "asr": "Paper size, A3 or A4.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "ba7b7a65",
+  "text": "Time: By April 4th, 2026.",
+  "asr": "Time by April 4th, 2026.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13032
+ },
+ {
+  "kind": "s",
+  "key": "7c121b07",
+  "text": "Language: English only.",
+  "asr": "Language English only",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "1c55122e",
+  "text": "More information.",
+  "asr": "More information.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5616
+ },
+ {
+  "kind": "s",
+  "key": "f51c0db2",
+  "text": "Last year, I started doing volunteer work for a charity that helped disabled children.",
+  "asr": "Last year, I started doing volunteer work for a charity that helped disabled children.",
+  "wer": 0.0,
+  "dur": 5.04,
+  "bytes": 23112
+ },
+ {
+  "kind": "s",
+  "key": "59121754",
+  "text": "I found that they needed wheelchairs, but they didn't have the money.",
+  "asr": "I found that they needed wheelchairs, but they didn't have the money.",
+  "wer": 0.0,
+  "dur": 3.43,
+  "bytes": 16416
+ },
+ {
+  "kind": "s",
+  "key": "3ea8b32a",
+  "text": "So I began to think about how to raise money, hoping to push myself and grow.",
+  "asr": "So I began to think about how to raise money, hoping to push myself and grow.",
+  "wer": 0.0,
+  "dur": 4.64,
+  "bytes": 21528
+ },
+ {
+  "kind": "s",
+  "key": "4b59bf61",
+  "text": "When I told my friends about it, they joked, \"Amy, why don't you run the London Marathon?!\"",
+  "asr": "When I told my friends about it, they joked, Amy, why don't you run the London marathon?",
+  "wer": 0.0,
+  "dur": 4.83,
+  "bytes": 22992
+ },
+ {
+  "kind": "s",
+  "key": "feea8d1d",
+  "text": "I had never run before.",
+  "asr": "I had never run before.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7632
+ },
+ {
+  "kind": "s",
+  "key": "a587a09b",
+  "text": "I had no idea if I could make it.",
+  "asr": "I had no idea if I could make it.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "30c30c21",
+  "text": "But I decided to give it a go.",
+  "asr": "But I decided to give it a go.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8928
+ },
+ {
+  "kind": "s",
+  "key": "c8a1ce30",
+  "text": "I began to run every night, and after a month, I could finish nearly 10 kilometers.",
+  "asr": "I began to run every night, and after a month, I could finish nearly 10 kilometers.",
+  "wer": 0.0,
+  "dur": 5.06,
+  "bytes": 24312
+ },
+ {
+  "kind": "s",
+  "key": "5998d953",
+  "text": "But the marathon is 42 kilometers!",
+  "asr": "But the marathon is 42 kilometers.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "8fb36076",
+  "text": "With only five months left, I practised harder and worked my way up to 31 kilometers.",
+  "asr": "With only five months left, I practiced harder and worked my way up to 31 kilometers.",
+  "wer": 0.059,
+  "dur": 5.52,
+  "bytes": 26832
+ },
+ {
+  "kind": "s",
+  "key": "d83bb198",
+  "text": "I had to finish it, if I did, my sponsors would give money to buy wheelchairs for the kids.",
+  "asr": "I had to finish it. If I did, my sponsors would give money to buy wheelchairs for the kids.",
+  "wer": 0.0,
+  "dur": 5.33,
+  "bytes": 24960
+ },
+ {
+  "kind": "s",
+  "key": "db3a0309",
+  "text": "On race day, I wasn't sure if I was ready.",
+  "asr": "On race day, I wasn't sure if I was ready.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 12960
+ },
+ {
+  "kind": "s",
+  "key": "121199f0",
+  "text": "The weather was cool, and other runners helped me a lot.",
+  "asr": "The weather was cool, and other runners helped me a lot.",
+  "wer": 0.0,
+  "dur": 3.14,
+  "bytes": 15312
+ },
+ {
+  "kind": "s",
+  "key": "87079416",
+  "text": "After about 36 kilometers, I was completely weary.",
+  "asr": "After about 36 kilometers, I was completely weary.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17808
+ },
+ {
+  "kind": "s",
+  "key": "d7fa694e",
+  "text": "I was out of breath, and my legs felt heavy.",
+  "asr": "I was out of breath and my legs felt heavy.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "082eda33",
+  "text": "I almost gave up, but the cheers from the crowd kept me going, and I finally made it.",
+  "asr": "I almost gave up, but the cheers from the crowd kept me going, and I finally made it.",
+  "wer": 0.0,
+  "dur": 5.04,
+  "bytes": 23472
+ },
+ {
+  "kind": "s",
+  "key": "52177a6a",
+  "text": "I felt proud of myself.",
+  "asr": "I felt proud of myself.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7536
+ },
+ {
+  "kind": "s",
+  "key": "4b2a1081",
+  "text": "I faced my fear and saw it through.",
+  "asr": "I faced my fear and saw it through.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8712
+ },
+ {
+  "kind": "s",
+  "key": "a32ed87b",
+  "text": "I never realized I could keep trying this hard.",
+  "asr": "I never realized I could keep trying this hard.",
+  "wer": 0.0,
+  "dur": 2.7,
+  "bytes": 13200
+ },
+ {
+  "kind": "s",
+  "key": "752bff78",
+  "text": "In the end, I not only helped the charity get the wheelchairs, but also discovered a stronger and more confident part of myself.",
+  "asr": "In the end, I not only helped the charity get the wheelchairs, but also discovered a stronger and more confident part of myself.",
+  "wer": 0.0,
+  "dur": 7.5,
+  "bytes": 34560
+ },
+ {
+  "kind": "s",
+  "key": "0a1d1689",
+  "text": "Have you heard of \"Becoming Chinese\"?",
+  "asr": "Have you heard of becoming Chinese?",
+  "wer": 0.0,
+  "dur": 1.9,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "b99c7647",
+  "text": "It is not about changing your passport or country.",
+  "asr": "It is not about changing your passport or country.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13392
+ },
+ {
+  "kind": "s",
+  "key": "1d61ba59",
+  "text": "Instead, it is a fun and healthy way of life that is becoming popular on social media in 2026.",
+  "asr": "Instead, it is a fun and healthy way of life that is becoming popular on social media in 2026.",
+  "wer": 0.0,
+  "dur": 7.05,
+  "bytes": 32688
+ },
+ {
+  "kind": "s",
+  "key": "de33057e",
+  "text": "Many young people around the world are now trying to live like Chinese people.",
+  "asr": "Many young people around the world are now trying to live like Chinese people.",
+  "wer": 0.0,
+  "dur": 4.31,
+  "bytes": 19776
+ },
+ {
+  "kind": "s",
+  "key": "41387931",
+  "text": "This idea was started by a popular video from a Chinese-American blogger named Sherry.",
+  "asr": "This idea was started by a popular video from a Chinese American blogger named Sherry.",
+  "wer": 0.0,
+  "dur": 5.48,
+  "bytes": 25248
+ },
+ {
+  "kind": "s",
+  "key": "2383e6bc",
+  "text": "She told people who watched her videos with humor, \"From tomorrow, you are going to become Chinese.\"",
+  "asr": "She told people who watched her videos with humor. From tomorrow, you are going to become Chinese.",
+  "wer": 0.0,
+  "dur": 5.52,
+  "bytes": 25608
+ },
+ {
+  "kind": "s",
+  "key": "2019c097",
+  "text": "Her video told people to try traditional Chinese habits, especially those about health.",
+  "asr": "Her video told people to try traditional Chinese habits, especially those about health.",
+  "wer": 0.0,
+  "dur": 5.26,
+  "bytes": 24576
+ },
+ {
+  "kind": "s",
+  "key": "a30416d5",
+  "text": "So, what does \"becoming Chinese\" really include?",
+  "asr": "So what does becoming Chinese really include?",
+  "wer": 0.0,
+  "dur": 2.77,
+  "bytes": 13248
+ },
+ {
+  "kind": "s",
+  "key": "3db1a2fd",
+  "text": "It includes many simple but important daily habits.",
+  "asr": "It includes many simple, but important daily habits.",
+  "wer": 0.0,
+  "dur": 3.32,
+  "bytes": 15048
+ },
+ {
+  "kind": "s",
+  "key": "94d50dee",
+  "text": "For example, people are drinking hot water or tea made from plants instead of ice water.",
+  "asr": "For example, people are drinking hot water or tea made from plants instead of ice water.",
+  "wer": 0.0,
+  "dur": 5.49,
+  "bytes": 25488
+ },
+ {
+  "kind": "s",
+  "key": "1f74afd4",
+  "text": "They are wearing comfortable indoor shoes at home and putting their feet in warm water before bed.",
+  "asr": "They are wearing comfortable indoor shoes at home and putting their feet in warm water before bed.",
+  "wer": 0.0,
+  "dur": 5.54,
+  "bytes": 25104
+ },
+ {
+  "kind": "s",
+  "key": "910613ec",
+  "text": "Many are also trying traditional exercises like Baduanjin (a kind of Qigong that helps relax your body and mind).",
+  "asr": "Many are also trying traditional exercises like badwan jin, a kind of qigong that helps relax your body and mind.",
+  "wer": 0.105,
+  "dur": 7.33,
+  "bytes": 34464
+ },
+ {
+  "kind": "s",
+  "key": "911c1091",
+  "text": "Cooking rice porridge for breakfast or making hot pot with family has also become popular.",
+  "asr": "Cooking rice porridge for breakfast, or making hot pot with family, has also become popular.",
+  "wer": 0.0,
+  "dur": 5.55,
+  "bytes": 25632
+ },
+ {
+  "kind": "s",
+  "key": "c3822503",
+  "text": "Why are so many people joining this way of living?",
+  "asr": "Why are so many people joining this way of living?",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "04512c4f",
+  "text": "Because they find these habits make them feel comfortable and are good for their health.",
+  "asr": "Because they find these habits make them feel comfortable and are good for their health.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 20472
+ },
+ {
+  "kind": "s",
+  "key": "e1ce3d39",
+  "text": "These simple habits offer a feeling of calm and balance.",
+  "asr": "These simple habits offer a feeling of calm and balance.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "93e29aa8",
+  "text": "Also, with more foreigners visiting China and sharing their real experiences online, people are finding out that Chinese daily life is both warm and interesting.",
+  "asr": "Also, with more foreigners visiting China and sharing their real experiences online, people are finding out that Chinese daily life is both warm and interesting.",
+  "wer": 0.0,
+  "dur": 10.2,
+  "bytes": 46824
+ },
+ {
+  "kind": "s",
+  "key": "1f21f14b",
+  "text": "\"Becoming Chinese\" is not only a joke, it's a way for people to get to know a different culture by doing everyday things.",
+  "asr": "Becoming Chinese is not only a joke, it's a way for people to get to know a different culture by doing everyday things.",
+  "wer": 0.0,
+  "dur": 7.28,
+  "bytes": 33576
+ },
+ {
+  "kind": "s",
+  "key": "450833ae",
+  "text": "It shows that good ideas about health and happiness can come from anywhere.",
+  "asr": "It shows that good ideas about health and happiness can come from anywhere.",
+  "wer": 0.0,
+  "dur": 4.33,
+  "bytes": 20856
+ },
+ {
+  "kind": "s",
+  "key": "3dbd54e6",
+  "text": "Wildfires are one of the most dangerous natural disasters.",
+  "asr": "Wildfires are one of the most dangerous natural disasters.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 18744
+ },
+ {
+  "kind": "s",
+  "key": "1ce27bb9",
+  "text": "Putting them out usually costs a lot of time, money, and effort, and it puts firefighters in great danger.",
+  "asr": "Putting them out usually costs a lot of time, money, and effort, and it puts firefighters in great danger.",
+  "wer": 0.0,
+  "dur": 6.35,
+  "bytes": 29904
+ },
+ {
+  "kind": "s",
+  "key": "9dc2b1a0",
+  "text": "To solve this problem, a new kind of hero is helping to protect nature in the forests of Hubei province.",
+  "asr": "To solve this problem, a new kind of hero is helping to protect nature in the forests of Hubei Province.",
+  "wer": 0.0,
+  "dur": 6.27,
+  "bytes": 28464
+ },
+ {
+  "kind": "s",
+  "key": "ecc63338",
+  "text": "Last November, Jingshan city introduced its first forest fire robot.",
+  "asr": "Last November, Jing Shan City introduced its first forest fire robot.",
+  "wer": 0.2,
+  "dur": 4.42,
+  "bytes": 21912
+ },
+ {
+  "kind": "s",
+  "key": "d23f2254",
+  "text": "This high-tech machine is designed to go where it is too dangerous for humans.",
+  "asr": "This high-tech machine is designed to go where it is too dangerous for humans.",
+  "wer": 0.0,
+  "dur": 4.35,
+  "bytes": 20112
+ },
+ {
+  "kind": "s",
+  "key": "43a262e7",
+  "text": "It looks like a small tank and can climb very high hills.",
+  "asr": "It looks like a small tank and can climb very high hills.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "58ef641d",
+  "text": "It works well in heavy smoke and never needs rest.",
+  "asr": "It works well in heavy smoke and never needs rest.",
+  "wer": 0.0,
+  "dur": 2.89,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "80a94a29",
+  "text": "A worker can stand 150 meters away, safely away from heat and smoke, and use a wireless controller to tell the robot what to do.",
+  "asr": "A worker can stand 150 meters away, safely away from heat and smoke, and use a wireless controller to tell the robot what to do.",
+  "wer": 0.0,
+  "dur": 8.71,
+  "bytes": 40344
+ },
+ {
+  "kind": "s",
+  "key": "3dd94813",
+  "text": "The robot is very strong.",
+  "asr": "The robot is very strong.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8328
+ },
+ {
+  "kind": "s",
+  "key": "7f4feaad",
+  "text": "It has a special cutting tool that cuts down trees up to 20 centimeters thick.",
+  "asr": "It has a special cutting tool that cuts down trees up to 20 centimeters thick.",
+  "wer": 0.0,
+  "dur": 4.96,
+  "bytes": 22728
+ },
+ {
+  "kind": "s",
+  "key": "da80425e",
+  "text": "Its main job is to create \"firebreaks\".",
+  "asr": "Its main job is to create firebreaks.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "240d5d7b",
+  "text": "A firebreak is a path with no plants or trees, so fire cannot go further.",
+  "asr": "A fire break is a path with no plants or trees, so fire cannot go further.",
+  "wer": 0.133,
+  "dur": 4.75,
+  "bytes": 22512
+ },
+ {
+  "kind": "s",
+  "key": "d4a302e9",
+  "text": "Before the robots arrived, firefighters had to dig these paths by hand using traditional tools.",
+  "asr": "Before the robots arrived, firefighters had to dig these paths by hand using traditional tools.",
+  "wer": 0.0,
+  "dur": 5.78,
+  "bytes": 27096
+ },
+ {
+  "kind": "s",
+  "key": "5da55bf0",
+  "text": "This was slow and very risky.",
+  "asr": "This was slow and very risky.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 8952
+ },
+ {
+  "kind": "s",
+  "key": "00e93070",
+  "text": "Now, one robot can do the work of many people three times faster, keeping everyone safe from the flames.",
+  "asr": "Now, one robot can do the work of many people three times faster, keeping everyone safe from the flames.",
+  "wer": 0.0,
+  "dur": 6.39,
+  "bytes": 29520
+ },
+ {
+  "kind": "s",
+  "key": "c01e0f15",
+  "text": "This saves both time and lives.",
+  "asr": "This saves both time and lives.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9312
+ },
+ {
+  "kind": "s",
+  "key": "8fb2f570",
+  "text": "But the robot isn't just a firefighter.",
+  "asr": "But the robot isn't just a firefighter.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11472
+ },
+ {
+  "kind": "s",
+  "key": "11397a79",
+  "text": "When there are no fires, it helps with other forest chores like clearing old plants and taking care of the trees.",
+  "asr": "when there are no fires. It helps with other forest chores, like clearing old plants and taking care of the trees.",
+  "wer": 0.0,
+  "dur": 6.5,
+  "bytes": 30024
+ },
+ {
+  "kind": "s",
+  "key": "93401652",
+  "text": "It is a smart helper for the forest workers.",
+  "asr": "It is a smart helper for the forest workers.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "d3d02c2a",
+  "text": "Workers say the robot is easy to use.",
+  "asr": "Workers say the robot is easy to use.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 11592
+ },
+ {
+  "kind": "s",
+  "key": "93ca920e",
+  "text": "Hubei is also using other smart tools, like 128 \"drone stations\" that fly over the forest to look for smoke.",
+  "asr": "Hubei is also using other smart tools, like 128 drone stations that fly over the forest to look for smoke.",
+  "wer": 0.0,
+  "dur": 8.17,
+  "bytes": 38760
+ },
+ {
+  "kind": "s",
+  "key": "c2176b5f",
+  "text": "They even use satellites and AI to watch the trees from space!",
+  "asr": "They even use satellites and AI to watch the trees from space.",
+  "wer": 0.0,
+  "dur": 3.84,
+  "bytes": 18312
+ },
+ {
+  "kind": "s",
+  "key": "8c71c84b",
+  "text": "These \"smart guardians\" are making sure that China's beautiful forests stay green and safe for the future.",
+  "asr": "These smart guardians are making sure that China's beautiful forests stay green and safe for the future.",
+  "wer": 0.0,
+  "dur": 6.08,
+  "bytes": 28872
+ },
+ {
+  "kind": "s",
+  "key": "1c5c9be7",
+  "text": "Our eyes help us enjoy the world around us.",
+  "asr": "Our eyes help us enjoy the world around us.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "4ea0ed88",
+  "text": "However, many students spend hours reading, doing homework and using phones or computers every day.",
+  "asr": "However, many students spend hours reading, doing homework, and using phones or computers every day.",
+  "wer": 0.0,
+  "dur": 6.19,
+  "bytes": 30168
+ },
+ {
+  "kind": "s",
+  "key": "ecf3a960",
+  "text": "As a result, more and more young people have eye problems.",
+  "asr": "As a result, more and more young people have eye problems.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 15168
+ },
+ {
+  "kind": "s",
+  "key": "021d587a",
+  "text": "The good news is that there are several simple ways to protect your eyesight.",
+  "asr": "The good news is that there are several simple ways to protect your eyesight.",
+  "wer": 0.0,
+  "dur": 4.17,
+  "bytes": 20328
+ },
+ {
+  "kind": "s",
+  "key": "623c7762",
+  "text": "One important habit is giving your eyes enough rest.",
+  "asr": "One important habit is giving your eyes enough rest.",
+  "wer": 0.0,
+  "dur": 3.26,
+  "bytes": 15624
+ },
+ {
+  "kind": "s",
+  "key": "e7225223",
+  "text": "When you look at a screen or read for a long time, your eyes can become tired.",
+  "asr": "When you look at a screen or read for a long time, your eyes can become tired.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 20568
+ },
+ {
+  "kind": "s",
+  "key": "ca76a1f2",
+  "text": "Doctors often suggest the \"20-20-20 rule\".",
+  "asr": "Doctors often suggest the 2020-20 rule.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 15072
+ },
+ {
+  "kind": "s",
+  "key": "3276d8b2",
+  "text": "After looking at a screen for twenty minutes, look at something about twenty feet away for twenty seconds.",
+  "asr": "After looking at a screen for 20 minutes, look at something about 20 feet away for 20 seconds.",
+  "wer": 0.0,
+  "dur": 5.6,
+  "bytes": 27144
+ },
+ {
+  "kind": "s",
+  "key": "408c4403",
+  "text": "This can help your eyes relax.",
+  "asr": "This can help your eyes relax.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "e982a718",
+  "text": "Outdoor activities can also play an important role in eye health.",
+  "asr": "Outdoor activities can also play an important role in eye health.",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 18528
+ },
+ {
+  "kind": "s",
+  "key": "76084fe1",
+  "text": "Studies show that children who spend more time outside are less likely to develop vision problems.",
+  "asr": "Studies show that children who spend more time outside are less likely to develop vision problems.",
+  "wer": 0.0,
+  "dur": 5.71,
+  "bytes": 26472
+ },
+ {
+  "kind": "s",
+  "key": "449df0cc",
+  "text": "When you are outdoors, your eyes have more chances to focus on objects in the distance instead of only looking at things nearby.",
+  "asr": "When you are outdoors, your eyes have more chances to focus on objects in the distance instead of only looking at things nearby.",
+  "wer": 0.0,
+  "dur": 7.43,
+  "bytes": 35136
+ },
+ {
+  "kind": "s",
+  "key": "2e5749bc",
+  "text": "Outdoor activities are good for both your eyes and your health.",
+  "asr": "Outdoor activities are good for both your eyes and your health.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16632
+ },
+ {
+  "kind": "s",
+  "key": "c4eea1d1",
+  "text": "Keeping a proper distance from books and screens is also important.",
+  "asr": "Keeping a proper distance from books and screens is also important.",
+  "wer": 0.0,
+  "dur": 3.99,
+  "bytes": 19176
+ },
+ {
+  "kind": "s",
+  "key": "7831fc8d",
+  "text": "Holding them too close may be bad for your eyesight.",
+  "asr": "Holding them too close may be bad for your eyesight.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13848
+ },
+ {
+  "kind": "s",
+  "key": "b529c0d9",
+  "text": "Remember to develop healthy daily habits.",
+  "asr": "Remember to develop healthy daily habits.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12504
+ },
+ {
+  "kind": "s",
+  "key": "af90dc1b",
+  "text": "Some foods are good for your eyes.",
+  "asr": "Some foods are good for your eyes.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 8616
+ },
+ {
+  "kind": "s",
+  "key": "9b14ae5b",
+  "text": "Carrots, fish and green vegetables are good examples.",
+  "asr": "Carrots, fish, and green vegetables are good examples.",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 15216
+ },
+ {
+  "kind": "s",
+  "key": "80faf5dd",
+  "text": "Getting enough sleep also helps.",
+  "asr": "Getting enough sleep also helps.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "6152da5d",
+  "text": "It gives your eyes time to rest after a busy day.",
+  "asr": "It gives your eyes time to rest after a busy day.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "6fa76da3",
+  "text": "By taking care of your eyes today, you can enjoy clearer vision in the future.",
+  "asr": "By taking care of your eyes today, you can enjoy clearer vision in the future.",
+  "wer": 0.0,
+  "dur": 4.35,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "d86d2045",
+  "text": "A: Hi, Kate! I heard you experienced a rainstorm when you were on vacation last week.",
+  "asr": "A. Hi, Kate. I heard you experienced a rainstorm when you were on vacation last week.",
+  "wer": 0.0,
+  "dur": 5.45,
+  "bytes": 24816
+ },
+ {
+  "kind": "s",
+  "key": "b30b5ef5",
+  "text": "B: Hi, Peter! Yes, it was terrible but unforgettable. I really felt nature's bad temper that day.",
+  "asr": "Be high, Peter. Yes, it was terrible but unforgettable. I really felt nature's bad temper that day.",
+  "wer": 0.118,
+  "dur": 6.77,
+  "bytes": 29976
+ },
+ {
+  "kind": "s",
+  "key": "372cdd29",
+  "text": "A: Where were you at that time?",
+  "asr": "A, where were you at that time?",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 7968
+ },
+ {
+  "kind": "s",
+  "key": "5aeef9c6",
+  "text": "B: We were in the mountains that day. We saw thick black clouds forming in the sky, and it soon began to rain heavily.",
+  "asr": "B, we were in the mountains that day. We saw thick black clouds forming in the sky, and it soon began to rain heavily.",
+  "wer": 0.0,
+  "dur": 7.14,
+  "bytes": 32136
+ },
+ {
+  "kind": "s",
+  "key": "11c33450",
+  "text": "A: That sounds scary! How long did the rainstorm last?",
+  "asr": "A, that sounds scary. How long did the rainstorm last?",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15504
+ },
+ {
+  "kind": "s",
+  "key": "5898b53c",
+  "text": "B: About one hour! We found a small shelter to hide in. We stayed there until the storm passed.",
+  "asr": "B. About one hour, we found a small shelter to hide in. We stayed there until the storm passed.",
+  "wer": 0.0,
+  "dur": 5.72,
+  "bytes": 26088
+ },
+ {
+  "kind": "s",
+  "key": "59151e4e",
+  "text": "A: I am glad you were safe! Did your family make any preparations?",
+  "asr": "A. I am glad you were safe. Did your family make any preparations?",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 19056
+ },
+ {
+  "kind": "s",
+  "key": "176a4877",
+  "text": "B: Yes. We always prepare well before going out.",
+  "asr": "B. Yes. We always prepare well before going out.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "f59762c7",
+  "text": "A: That's good! I want to know more about how to keep safe in a storm. Can you give me some useful advice?",
+  "asr": "A. That's good. I want to know more about how to keep safe in a storm. Can you give me some useful advice?",
+  "wer": 0.0,
+  "dur": 6.09,
+  "bytes": 27384
+ },
+ {
+  "kind": "s",
+  "key": "36d14390",
+  "text": "B: Sure. You can check the weather forecast before going out and take a raincoat with you. If a storm comes, find a safe shelter and don't stay under trees.",
+  "asr": "Be sure, you can check the weather forecast before going out and take a raincoat with you. If a storm comes, find a safe shelter and don't stay under trees.",
+  "wer": 0.033,
+  "dur": 9.59,
+  "bytes": 42816
+ },
+ {
+  "kind": "s",
+  "key": "168b6674",
+  "text": "A: Great! Thank you so much.",
+  "asr": "A. Great. Thank you so much.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "cadd1c80",
+  "text": "B: No problem. I hope people can get along well with nature and stay safe.",
+  "asr": "B. No problem. I hope people can get along well with nature and stay safe.",
+  "wer": 0.0,
+  "dur": 4.64,
+  "bytes": 21072
+ },
+ {
+  "kind": "s",
+  "key": "3ca108c1",
+  "text": "When I was thirteen, I became interested in photography.",
+  "asr": "When I was 13, I became interested in photography.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 16488
+ },
+ {
+  "kind": "s",
+  "key": "4541b5eb",
+  "text": "I saw a bird picture in a magazine and hoped to take photos like that.",
+  "asr": "I saw a bird picture in a magazine and hoped to take photos like that.",
+  "wer": 0.0,
+  "dur": 4.15,
+  "bytes": 19200
+ },
+ {
+  "kind": "s",
+  "key": "33eff7e9",
+  "text": "Later my father gave me an old camera.",
+  "asr": "Later my father gave me an old camera.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "d4a97389",
+  "text": "I was very excited.",
+  "asr": "I was very excited.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6816
+ },
+ {
+  "kind": "s",
+  "key": "a5590f68",
+  "text": "Photography was not easy.",
+  "asr": "Photography was not easy.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "7463ce11",
+  "text": "I didn't know how to take good photos.",
+  "asr": "I didn't know how to take good photos.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "e526486e",
+  "text": "Some were too dark, others blurry.",
+  "asr": "Some were too dark, others blurry.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "e3164256",
+  "text": "I made mistakes, but I kept practicing.",
+  "asr": "I made mistakes, but I kept practicing.",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 11424
+ },
+ {
+  "kind": "s",
+  "key": "a2072126",
+  "text": "Every weekend, I took my camera to a park.",
+  "asr": "Every weekend, I took my camera to a park.",
+  "wer": 0.0,
+  "dur": 2.79,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "b3f83a1f",
+  "text": "I photographed flowers, trees and birds.",
+  "asr": "I photographed flowers, trees, and birds.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "b125d2a1",
+  "text": "I spent hours trying different ways.",
+  "asr": "I spent hours trying different ways.",
+  "wer": 0.0,
+  "dur": 2.1,
+  "bytes": 10488
+ },
+ {
+  "kind": "s",
+  "key": "20961f05",
+  "text": "Slowly, my photos became better.",
+  "asr": "Slowly, my photos became better.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10656
+ },
+ {
+  "kind": "s",
+  "key": "3b4a3013",
+  "text": "One day, I brought my camera to school.",
+  "asr": "One day, I brought my camera to school.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "f085930c",
+  "text": "Some boys saw it and laughed at me.",
+  "asr": "Some boys saw it and laughed at me.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9240
+ },
+ {
+  "kind": "s",
+  "key": "55b92545",
+  "text": "They said photography was boring and I should play sports.",
+  "asr": "They said photography was boring and I should play sports.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15240
+ },
+ {
+  "kind": "s",
+  "key": "949a92a1",
+  "text": "I felt embarrassed and quickly put my camera away.",
+  "asr": "I felt embarrassed and quickly put my camera away.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "2dd11390",
+  "text": "I even stopped taking photos for weeks.",
+  "asr": "I even stopped taking photos for weeks.",
+  "wer": 0.0,
+  "dur": 2.34,
+  "bytes": 11424
+ },
+ {
+  "kind": "s",
+  "key": "2c277e1f",
+  "text": "My father soon noticed something wrong.",
+  "asr": "My father soon noticed something wrong.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "9f3d31ad",
+  "text": "I told him the truth.",
+  "asr": "I told him the truth.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6672
+ },
+ {
+  "kind": "s",
+  "key": "0685c69c",
+  "text": "He said, \"Don't let others decide what you should do.\"",
+  "asr": "He said, don't let others decide what you should do.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 13560
+ },
+ {
+  "kind": "s",
+  "key": "26578f65",
+  "text": "His words encouraged me.",
+  "asr": "His words encouraged me.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8328
+ },
+ {
+  "kind": "s",
+  "key": "de27328b",
+  "text": "I decided not to hide my camera.",
+  "asr": "I decided not to hide my camera.",
+  "wer": 0.0,
+  "dur": 2.01,
+  "bytes": 9840
+ },
+ {
+  "kind": "s",
+  "key": "12c71d65",
+  "text": "I started again.",
+  "asr": "I started again.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5856
+ },
+ {
+  "kind": "s",
+  "key": "8f866812",
+  "text": "A few months later, our school held a photo competition.",
+  "asr": "A few months later, our school held a photo competition.",
+  "wer": 0.0,
+  "dur": 3.43,
+  "bytes": 15960
+ },
+ {
+  "kind": "s",
+  "key": "ac4228bc",
+  "text": "I won first prize.",
+  "asr": "I won first prize.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7200
+ },
+ {
+  "kind": "s",
+  "key": "fa729ce8",
+  "text": "The boys changed their minds.",
+  "asr": "The boys change their minds.",
+  "wer": 0.2,
+  "dur": 1.6,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "6a4bdcd9",
+  "text": "One even asked me to teach him.",
+  "asr": "One even asked me to teach him.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9168
+ },
+ {
+  "kind": "s",
+  "key": "910ebe47",
+  "text": "After that, they never made fun of me again.",
+  "asr": "After that, they never made fun of me again.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11832
+ },
+ {
+  "kind": "s",
+  "key": "df216da9",
+  "text": "Soon, some students asked me to help them with photography.",
+  "asr": "Soon, some students asked me to help them with photography.",
+  "wer": 0.0,
+  "dur": 3.29,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "bf6da557",
+  "text": "I was happy to share.",
+  "asr": "I was happy to share.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6432
+ },
+ {
+  "kind": "s",
+  "key": "9f2ccd5b",
+  "text": "Photography taught me to be patient and brave.",
+  "asr": "Photography taught me to be patient and brave.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "289ca9c8",
+  "text": "It also helped me discover beauty in everyday life.",
+  "asr": "It also helped me discover beauty in everyday life.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 14952
+ },
+ {
+  "kind": "s",
+  "key": "28e9ec4f",
+  "text": "Looking back, I'm glad I didn't give up.",
+  "asr": "Looking back, I'm glad I didn't give up.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10968
+ },
+ {
+  "kind": "s",
+  "key": "b5908fab",
+  "text": "Never stop doing what you love.",
+  "asr": "Never stop doing what you love.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9984
+ },
+ {
+  "kind": "s",
+  "key": "f4bece9b",
+  "text": "That's the greatest gift I've ever received from photography.",
+  "asr": "That's the greatest gift I've ever received from photography.",
+  "wer": 0.0,
+  "dur": 3.44,
+  "bytes": 16920
+ },
+ {
+  "kind": "s",
+  "key": "b81c42e5",
+  "text": "Reading is important in our daily life.",
+  "asr": "Reading is important in our daily life.",
+  "wer": 0.0,
+  "dur": 2.37,
+  "bytes": 11328
+ },
+ {
+  "kind": "s",
+  "key": "424d0e94",
+  "text": "Outside of school, how many books did you read last year?",
+  "asr": "Outside of school, how many books did you read last year?",
+  "wer": 0.0,
+  "dur": 3.12,
+  "bytes": 15312
+ },
+ {
+  "kind": "s",
+  "key": "36836a32",
+  "text": "On February 1st, 2026, a new rule, Regulations on the Promotion of Nationwide Reading, came into effect to encourage more reading across China.",
+  "asr": "On February 1st, 2026, a new rule, regulations on the promotion of nationwide reading, came into effect to encourage more reading across China.",
+  "wer": 0.0,
+  "dur": 10.52,
+  "bytes": 49200
+ },
+ {
+  "kind": "s",
+  "key": "bf6d1926",
+  "text": "China has worked hard to develop public reading for many years.",
+  "asr": "China has worked hard to develop public reading for many years.",
+  "wer": 0.0,
+  "dur": 3.77,
+  "bytes": 17736
+ },
+ {
+  "kind": "s",
+  "key": "17140a15",
+  "text": "At the end of 2024, there were 3,248 public libraries in the country.",
+  "asr": "At the end of 2024, there were 3,248 public libraries in the country.",
+  "wer": 0.0,
+  "dur": 5.98,
+  "bytes": 29064
+ },
+ {
+  "kind": "s",
+  "key": "1df207a3",
+  "text": "The growth of public libraries is an important achievement in national reading.",
+  "asr": "The growth of public libraries is an important achievement in national reading.",
+  "wer": 0.0,
+  "dur": 4.51,
+  "bytes": 20856
+ },
+ {
+  "kind": "s",
+  "key": "53e410c6",
+  "text": "The number of visits increased by 440 million compared with 2019.",
+  "asr": "The number of visits increased by 440 million compared with 2019.",
+  "wer": 0.0,
+  "dur": 5.21,
+  "bytes": 24672
+ },
+ {
+  "kind": "s",
+  "key": "df7b5f8c",
+  "text": "According to Legal Daily, the new rule provides stronger support than before.",
+  "asr": "According to Legal Daily, the new rule provides stronger support than before.",
+  "wer": 0.0,
+  "dur": 4.42,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "f5af849b",
+  "text": "The rule also has clear requirements for schools.",
+  "asr": "The rule also has clear requirements for schools.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 13056
+ },
+ {
+  "kind": "s",
+  "key": "3c1c4a08",
+  "text": "Schools must offer reading classes and work more closely with parents.",
+  "asr": "Schools must offer reading classes and work more closely with parents.",
+  "wer": 0.0,
+  "dur": 4.14,
+  "bytes": 20232
+ },
+ {
+  "kind": "s",
+  "key": "843ea738",
+  "text": "For the elderly and people with disabilities, there will be more reading choices.",
+  "asr": "For the elderly and people with disabilities, there will be more reading choices.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 21144
+ },
+ {
+  "kind": "s",
+  "key": "572e50e9",
+  "text": "Another key part is about traditional and digital reading.",
+  "asr": "Another key part is about traditional and digital reading.",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15552
+ },
+ {
+  "kind": "s",
+  "key": "33036f68",
+  "text": "Although smartphones make reading easier, paper books still have their own advantages.",
+  "asr": "Although smartphones make reading easier, paper books still have their own advantages.",
+  "wer": 0.0,
+  "dur": 4.87,
+  "bytes": 22824
+ },
+ {
+  "kind": "s",
+  "key": "56fe52f8",
+  "text": "Experts told CCTV that paper books help readers understand the writer's ideas more clearly.",
+  "asr": "Experts told CCTV that paper books help readers understand the writer's ideas more clearly.",
+  "wer": 0.0,
+  "dur": 6.14,
+  "bytes": 28920
+ },
+ {
+  "kind": "s",
+  "key": "907ead6c",
+  "text": "Most digital content today is not deep enough.",
+  "asr": "Most digital content today is not deep enough.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "a0594a07",
+  "text": "So the new rule asks digital reading services to improve their content quality.",
+  "asr": "So the new rule asks digital reading services to improve their content quality.",
+  "wer": 0.0,
+  "dur": 4.89,
+  "bytes": 23064
+ },
+ {
+  "kind": "s",
+  "key": "658d9c13",
+  "text": "Under the rule, the fourth week of April is China's National Reading Week.",
+  "asr": "Under the rule, the fourth week of April is China's National Reading Week.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 19128
+ },
+ {
+  "kind": "s",
+  "key": "af8ae6ed",
+  "text": "Around the world, UNESCO celebrates World Book and Copyright Day on April 23rd.",
+  "asr": "Around the world, UNESCO celebrates World Book and Copyright Day on April 23rd.",
+  "wer": 0.0,
+  "dur": 5.6,
+  "bytes": 25656
+ },
+ {
+  "kind": "s",
+  "key": "a92d9e01",
+  "text": "These activities will help more people fall in love with reading and make reading a wonderful part of daily life.",
+  "asr": "These activities will help more people fall in love with reading and make reading a wonderful part of daily life.",
+  "wer": 0.0,
+  "dur": 6.28,
+  "bytes": 29376
+ },
+ {
+  "kind": "s",
+  "key": "2be812ec",
+  "text": "An Activity That Made Me Grow.",
+  "asr": "an activity that made me grow.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 8976
+ },
+ {
+  "kind": "s",
+  "key": "e40fe6a9",
+  "text": "Good morning, everyone.",
+  "asr": "Good morning, everyone.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7704
+ },
+ {
+  "kind": "s",
+  "key": "42d89067",
+  "text": "Today I'd like to share the most unforgettable activity of this term.",
+  "asr": "Today, I'd like to share the most unforgettable activity of this term.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 18864
+ },
+ {
+  "kind": "s",
+  "key": "56be722f",
+  "text": "On Tree Planting Day in March, our class planted trees on a hill near our school.",
+  "asr": "On tree planting day in March, our class planted trees on a hill near our school.",
+  "wer": 0.0,
+  "dur": 4.54,
+  "bytes": 21288
+ },
+ {
+  "kind": "s",
+  "key": "9d0fce88",
+  "text": "My partner and I were given a young tree.",
+  "asr": "My partner and I were given a young tree.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 11352
+ },
+ {
+  "kind": "s",
+  "key": "30e8b1ce",
+  "text": "First, we dug a hole.",
+  "asr": "First, we dug a hole.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7440
+ },
+ {
+  "kind": "s",
+  "key": "107d9730",
+  "text": "The ground was hard, and soon my hands hurt.",
+  "asr": "The ground was hard, and soon my hands hurt.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 11616
+ },
+ {
+  "kind": "s",
+  "key": "5be2b0a6",
+  "text": "I wanted to give up, but my partner encouraged me.",
+  "asr": "I wanted to give up, but my partner encouraged me.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 13488
+ },
+ {
+  "kind": "s",
+  "key": "1d284c36",
+  "text": "We kept digging, planted the tree and watered it carefully.",
+  "asr": "We kept digging, planted the tree, and watered it carefully.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15072
+ },
+ {
+  "kind": "s",
+  "key": "3ebc0f62",
+  "text": "This activity changed me a lot.",
+  "asr": "This activity changed me a lot.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "1eb99be8",
+  "text": "I learned never to give up when things get hard.",
+  "asr": "I learned never to give up when things get hard.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 13224
+ },
+ {
+  "kind": "s",
+  "key": "f9d207ae",
+  "text": "I also realized that protecting the environment is everyone's duty.",
+  "asr": "I also realized that protecting the environment is everyone's duty.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18720
+ },
+ {
+  "kind": "s",
+  "key": "5735543b",
+  "text": "Let's plant more trees together.",
+  "asr": "Let's plant more trees together.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8952
+ },
+ {
+  "kind": "s",
+  "key": "44ed1da1",
+  "text": "Thank you for listening!",
+  "asr": "Thank you for listening.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6792
+ }
+]
