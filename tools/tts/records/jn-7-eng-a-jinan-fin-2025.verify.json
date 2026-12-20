@@ -1,0 +1,1901 @@
+[
+ {
+  "kind": "w",
+  "key": "half-past-six",
+  "text": "half past six.",
+  "asr": "Next word, half past six.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "a-quarter-past-six",
+  "text": "a quarter past six.",
+  "asr": "Next word, a quarter past six.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "bookcase",
+  "text": "bookcase.",
+  "asr": "Next word, bookcase.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "board-game",
+  "text": "board game.",
+  "asr": "Next word, board game.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "thirteenth",
+  "text": "thirteenth.",
+  "asr": "Next word. 13th.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "help-do-sth",
+  "text": "help do something.",
+  "asr": "Next word, help do something.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "homeroom",
+  "text": "homeroom.",
+  "asr": "Next word, homeroom.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "on-the-first-floor",
+  "text": "on the first floor.",
+  "asr": "Next word, on the first floor.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "find-one-s-way-around",
+  "text": "find one's way around.",
+  "asr": "Next word, find one's way around.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6816
+ },
+ {
+  "kind": "w",
+  "key": "top-floor",
+  "text": "top floor.",
+  "asr": "Next word, top floor.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "singer",
+  "text": "singer.",
+  "asr": "Next word, singer.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "build-a-good-body",
+  "text": "build a good body.",
+  "asr": "Next word, build a good body.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "classwork",
+  "text": "classwork.",
+  "asr": "Next word, classwork.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "first-of-all",
+  "text": "first of all.",
+  "asr": "Next word, first of all.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "between",
+  "text": "between.",
+  "asr": "Next word, between.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "half-hour",
+  "text": "half-hour.",
+  "asr": "Next word, half hour.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "reading-bar",
+  "text": "reading bar.",
+  "asr": "Next word, reading bar.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "junior-school",
+  "text": "junior school.",
+  "asr": "Next word, junior school.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "learn-well",
+  "text": "learn well.",
+  "asr": "Next word, learn well.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "show-respect-to",
+  "text": "show respect to.",
+  "asr": "Next word, show respect too.",
+  "wer": 0.333,
+  "dur": 1.12,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "remember-to-do-sth",
+  "text": "remember to do something.",
+  "asr": "Next word, remember to do something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6936
+ },
+ {
+  "kind": "w",
+  "key": "leave-to-the-last-minute",
+  "text": "leave something to the last minute.",
+  "asr": "Next word. Leave something to the last minute.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8640
+ },
+ {
+  "kind": "w",
+  "key": "find-it-adj",
+  "text": "find it.",
+  "asr": "Next word. Find it.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "have-problems-doing-sth",
+  "text": "have problems doing something.",
+  "asr": "Next word. Have problems doing something.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8592
+ },
+ {
+  "kind": "w",
+  "key": "profile",
+  "text": "profile.",
+  "asr": "Next word, profile.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "fly-kites",
+  "text": "fly kites.",
+  "asr": "Next word. Flykites.",
+  "wer": 1.0,
+  "dur": 0.89,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "pizza",
+  "text": "pizza.",
+  "asr": "Next word, pizza.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "academy",
+  "text": "academy.",
+  "asr": "Next word, Academy.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "ski",
+  "text": "ski.",
+  "asr": "Next word, ski.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "go-biking",
+  "text": "go biking.",
+  "asr": "Next word, go biking.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "party",
+  "text": "party.",
+  "asr": "Next word. Party.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "happy-to-hear-that",
+  "text": "Happy to hear that.",
+  "asr": "Next word. Happy to hear that.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "see-you",
+  "text": "See you.",
+  "asr": "Next word. See you.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "how-s",
+  "text": "How's something?",
+  "asr": "Next word. How something.",
+  "wer": 0.5,
+  "dur": 0.86,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "believe-in-yourself",
+  "text": "believe in yourself.",
+  "asr": "Next word, believe in yourself.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "the-talk-of",
+  "text": "the talk of.",
+  "asr": "Next word, the talk of.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "start-a-club",
+  "text": "start a club.",
+  "asr": "Next word, start a club.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "be-worried",
+  "text": "be worried.",
+  "asr": "Next word, be worried.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "on-duty",
+  "text": "on duty.",
+  "asr": "Next word, on duty.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "change-seats",
+  "text": "change seats.",
+  "asr": "Next word, change seats.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "chores",
+  "text": "chores.",
+  "asr": "Next word, chores.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "student-center",
+  "text": "student center.",
+  "asr": "Next word, Student Center.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "long-noodles",
+  "text": "long noodles.",
+  "asr": "Next word, long noodles.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "grandchildren",
+  "text": "grandchildren.",
+  "asr": "Next word, grandchildren.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "next-monday",
+  "text": "next Monday.",
+  "asr": "Next word. Next Monday.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "sports-activities",
+  "text": "sports activities.",
+  "asr": "Next word, sports activities.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6528
+ },
+ {
+  "kind": "w",
+  "key": "take-a-rest",
+  "text": "take a rest.",
+  "asr": "Next word, take a rest.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "in-the-afternoon",
+  "text": "in the afternoon.",
+  "asr": "Next word, in the afternoon.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "i-m-sure",
+  "text": "I'm sure.",
+  "asr": "Next word, I'm sure.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3648
+ },
+ {
+  "kind": "s",
+  "key": "5d29fff7",
+  "text": "Jack's First Day at Green Valley School.",
+  "asr": "Jack's first day at Green Valley School.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 10464
+ },
+ {
+  "kind": "s",
+  "key": "97669a16",
+  "text": "Hi, I'm Jack.",
+  "asr": "Hi, I'm Jack.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 4824
+ },
+ {
+  "kind": "s",
+  "key": "c3f0bc83",
+  "text": "Today is my first day at Green Valley School.",
+  "asr": "Today is my first day at Green Valley School.",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12336
+ },
+ {
+  "kind": "s",
+  "key": "a9933d4b",
+  "text": "The school building has five floors.",
+  "asr": "The school building has five floors.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9408
+ },
+ {
+  "kind": "s",
+  "key": "e9bb40a2",
+  "text": "I have a map to help find my classrooms.",
+  "asr": "I have a map to help find my classrooms.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 10896
+ },
+ {
+  "kind": "s",
+  "key": "e387e4e6",
+  "text": "My homeroom is Room 1A.",
+  "asr": "My homeroom is room 1A.",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8376
+ },
+ {
+  "kind": "s",
+  "key": "958122d2",
+  "text": "It's on the first floor.",
+  "asr": "It's on the first floor.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7200
+ },
+ {
+  "kind": "s",
+  "key": "d40f4332",
+  "text": "My maths class is in Room 5B, and it is next to the library on the top floor of the building.",
+  "asr": "My maths class is in room 5B, and it is next to the library on the top floor of the building.",
+  "wer": 0.0,
+  "dur": 5.67,
+  "bytes": 27000
+ },
+ {
+  "kind": "s",
+  "key": "6b511eb0",
+  "text": "The library is a big room with lots of books.",
+  "asr": "The library is a big room with lots of books.",
+  "wer": 0.0,
+  "dur": 2.68,
+  "bytes": 12456
+ },
+ {
+  "kind": "s",
+  "key": "dea6518f",
+  "text": "For lunch, I go to the dining hall.",
+  "asr": "For lunch, I go to the dining hall.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9840
+ },
+ {
+  "kind": "s",
+  "key": "4a97bc20",
+  "text": "It's on the second floor.",
+  "asr": "It's on the second floor.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 6984
+ },
+ {
+  "kind": "s",
+  "key": "1eaf8de9",
+  "text": "In the afternoon, I have science in Room 1C, and it's on the first floor too, just like my homeroom.",
+  "asr": "In the afternoon, I have science in room 1C, and it's on the first floor too, just like my homeroom.",
+  "wer": 0.0,
+  "dur": 5.94,
+  "bytes": 27288
+ },
+ {
+  "kind": "s",
+  "key": "76a42fd3",
+  "text": "My last class is art in Room 3D, which is next to the gym on the third floor.",
+  "asr": "My last class is Art in Room 3D, which is next to the gym on the third floor.",
+  "wer": 0.0,
+  "dur": 4.89,
+  "bytes": 23160
+ },
+ {
+  "kind": "s",
+  "key": "2415ae28",
+  "text": "I like my new school and I can find my way around easily with the school map.",
+  "asr": "I like my new school, and I can find my way around easily with the school map.",
+  "wer": 0.0,
+  "dur": 4.36,
+  "bytes": 20424
+ },
+ {
+  "kind": "s",
+  "key": "870219c8",
+  "text": "School Clubs.",
+  "asr": "school clubs.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 4992
+ },
+ {
+  "kind": "s",
+  "key": "4d62c391",
+  "text": "Come and join the clubs!",
+  "asr": "Come and join the clubs!",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6744
+ },
+ {
+  "kind": "s",
+  "key": "52a33015",
+  "text": "You can make friends, learn new skills, and do something interesting outside of your daily classes.",
+  "asr": "You can make friends, learn new skills, and do something interesting outside of your daily classes.",
+  "wer": 0.0,
+  "dur": 5.47,
+  "bytes": 26664
+ },
+ {
+  "kind": "s",
+  "key": "44975e38",
+  "text": "Here are some clubs for you.",
+  "asr": "Here are some clubs for you.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6936
+ },
+ {
+  "kind": "s",
+  "key": "c0f3f0a2",
+  "text": "Drama Club.",
+  "asr": "Drama Club",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4896
+ },
+ {
+  "kind": "s",
+  "key": "bac0ee96",
+  "text": "Do you like telling stories and acting them out?",
+  "asr": "Do you like telling stories and acting them out?",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 12240
+ },
+ {
+  "kind": "s",
+  "key": "eafa04a1",
+  "text": "Do you want to develop acting skills and teamwork skills?",
+  "asr": "Do you want to develop acting skills and teamwork skills?",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 14712
+ },
+ {
+  "kind": "s",
+  "key": "9ab04294",
+  "text": "Come to our club at four p.m. on Friday.",
+  "asr": "Come to our club at 4 p.m. on Friday.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "ca16fca7",
+  "text": "See you in Room 107.",
+  "asr": "See you in room 107.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "6418086c",
+  "text": "Email Amy at amy20@gmail.com.cn for more information.",
+  "asr": "Email Amy at Amy20 at gmail.com, CN for more information.",
+  "wer": 0.1,
+  "dur": 4.92,
+  "bytes": 22152
+ },
+ {
+  "kind": "s",
+  "key": "e747010a",
+  "text": "Music Club.",
+  "asr": "Music Club",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 4944
+ },
+ {
+  "kind": "s",
+  "key": "3b6c638a",
+  "text": "Are you interested in singing?",
+  "asr": "Are you interested in singing?",
+  "wer": 0.0,
+  "dur": 1.52,
+  "bytes": 8208
+ },
+ {
+  "kind": "s",
+  "key": "c43df8f7",
+  "text": "Do you want to be a singer?",
+  "asr": "Do you want to be a singer?",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6696
+ },
+ {
+  "kind": "s",
+  "key": "fda292ce",
+  "text": "We have a singing class at nine a.m. on Thursday morning.",
+  "asr": "We have a singing class at 9 a.m. on Thursday morning.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "ea272508",
+  "text": "If you would like to join our club, please meet Ms. Li in the music room.",
+  "asr": "If you would like to join our club, please meet Ms. Lee in the music room.",
+  "wer": 0.062,
+  "dur": 3.81,
+  "bytes": 18024
+ },
+ {
+  "kind": "s",
+  "key": "0f8ef48e",
+  "text": "You will fall in love with music!",
+  "asr": "you will fall in love with music.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8280
+ },
+ {
+  "kind": "s",
+  "key": "fdeff65c",
+  "text": "If you have any questions, please send them to 1823854971@qq.com.",
+  "asr": "If you have any questions, please send them to 1,823,854,971 at qq.com.",
+  "wer": 1.333,
+  "dur": 10.31,
+  "bytes": 46128
+ },
+ {
+  "kind": "s",
+  "key": "aa3b2698",
+  "text": "Sports Club.",
+  "asr": "Sports Club.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5424
+ },
+ {
+  "kind": "s",
+  "key": "fcdc0679",
+  "text": "If you want to build a good body or enjoy an activity after a full day of classwork, come to join us.",
+  "asr": "If you want to build a good body or enjoy an activity after a full day of classwork, come to join us.",
+  "wer": 0.0,
+  "dur": 6.07,
+  "bytes": 28008
+ },
+ {
+  "kind": "s",
+  "key": "d6b427a9",
+  "text": "By playing sports together, you can make new friends and be more confident.",
+  "asr": "By playing sports together, you can make new friends and be more confident.",
+  "wer": 0.0,
+  "dur": 4.2,
+  "bytes": 19584
+ },
+ {
+  "kind": "s",
+  "key": "77195691",
+  "text": "Time: ten a.m. Wednesday.",
+  "asr": "Time 10 a.m. Wednesday.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "15b797a3",
+  "text": "Place: playground.",
+  "asr": "Place Playground",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6408
+ },
+ {
+  "kind": "s",
+  "key": "b9f1b4cf",
+  "text": "Call Sarah at 17700986345.",
+  "asr": "Call Sarah at 17,700,980,6,345.",
+  "wer": 3.25,
+  "dur": 6.99,
+  "bytes": 32016
+ },
+ {
+  "kind": "s",
+  "key": "032e6e8b",
+  "text": "A Letter to Mr Müller.",
+  "asr": "A letter to Mr. Mueller.",
+  "wer": 0.5,
+  "dur": 1.47,
+  "bytes": 7584
+ },
+ {
+  "kind": "s",
+  "key": "6dad1141",
+  "text": "Dear Mr Müller.",
+  "asr": "Dear Mr. Mueller",
+  "wer": 0.75,
+  "dur": 1.25,
+  "bytes": 6240
+ },
+ {
+  "kind": "s",
+  "key": "bd4bfb23",
+  "text": "We have some ideas on how to make our school life better.",
+  "asr": "We have some ideas on how to make our school life better.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "dd14a56c",
+  "text": "First of all, the morning lessons are from 9 o'clock to 12 o'clock and there are short breaks between lessons.",
+  "asr": "First of all, the morning lessons are from 9 o'clock to 12 o'clock, and there are short breaks between lessons.",
+  "wer": 0.0,
+  "dur": 6.4,
+  "bytes": 30192
+ },
+ {
+  "kind": "s",
+  "key": "eb44643c",
+  "text": "It will be fine if there is a small café.",
+  "asr": "It will be fine if there is a small cafe.",
+  "wer": 0.1,
+  "dur": 2.33,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "93f25b0f",
+  "text": "We will be able to buy something to drink or eat.",
+  "asr": "we will be able to buy something to drink or eat.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "dca1e093",
+  "text": "Then we can have a bit of fun time before the next lesson starts.",
+  "asr": "Then we can have a bit of fun time before the next lesson starts.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 16920
+ },
+ {
+  "kind": "s",
+  "key": "2eb5fb7e",
+  "text": "Besides, after a half-hour lunch, we would like to have another half hour of break.",
+  "asr": "Besides, after a half hour lunch, we would like to have another half hour of break.",
+  "wer": 0.0,
+  "dur": 4.77,
+  "bytes": 21360
+ },
+ {
+  "kind": "s",
+  "key": "1d098709",
+  "text": "It will be great if there is a reading bar for us to enjoy a good book and share book ideas with friends.",
+  "asr": "It will be great if there is a reading bar for us to enjoy a good book and share book ideas with friends.",
+  "wer": 0.0,
+  "dur": 6.01,
+  "bytes": 27864
+ },
+ {
+  "kind": "s",
+  "key": "820134c0",
+  "text": "What's more, now we can play football or do other sports on the playground, but we also need to sit down and have some quiet time.",
+  "asr": "What's more, now we can play football or do other sports on the playground, but we also need to sit down and have some quiet time.",
+  "wer": 0.0,
+  "dur": 7.43,
+  "bytes": 34632
+ },
+ {
+  "kind": "s",
+  "key": "a47b0cc7",
+  "text": "It's best to have a few seats around the sports field.",
+  "asr": "It's best to have a few seats around the sports field.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 13368
+ },
+ {
+  "kind": "s",
+  "key": "40cb64c6",
+  "text": "Lastly, we are so interested in Chinese and would really like to have a Chinese club.",
+  "asr": "Lastly, we are so interested in Chinese and would really like to have a Chinese club.",
+  "wer": 0.0,
+  "dur": 4.89,
+  "bytes": 23688
+ },
+ {
+  "kind": "s",
+  "key": "1a20881f",
+  "text": "We all know that China is a great country.",
+  "asr": "We all know that China is a great country.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "99fc899b",
+  "text": "We hope to find more information about China and learn to speak some Chinese.",
+  "asr": "We hope to find more information about China and learn to speak some Chinese.",
+  "wer": 0.0,
+  "dur": 4.44,
+  "bytes": 20928
+ },
+ {
+  "kind": "s",
+  "key": "e7bcb693",
+  "text": "It would be a third language for most of us.",
+  "asr": "It would be a third language for most of us.",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "6af0c41e",
+  "text": "Thanks for giving us the chance to say what we think and we hope you find it helpful.",
+  "asr": "Thanks for giving us the chance to say what we think, and we hope you find it helpful.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 20904
+ },
+ {
+  "kind": "s",
+  "key": "50d32abb",
+  "text": "Yours truly.",
+  "asr": "Yours truly.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5256
+ },
+ {
+  "kind": "s",
+  "key": "1961a771",
+  "text": "Friederike.",
+  "asr": "Friederreich.",
+  "wer": 1.0,
+  "dur": 0.91,
+  "bytes": 4416
+ },
+ {
+  "kind": "s",
+  "key": "582ef079",
+  "text": "How to Learn Well in Your Junior School.",
+  "asr": "how to learn well in your junior school.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "0fd37822",
+  "text": "Do you want to know how to learn well in your junior school?",
+  "asr": "Do you want to know how to learn well in your junior school?",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 13920
+ },
+ {
+  "kind": "s",
+  "key": "edd6c8d3",
+  "text": "Here are some ideas for you.",
+  "asr": "Here are some ideas for you.",
+  "wer": 0.0,
+  "dur": 1.52,
+  "bytes": 7488
+ },
+ {
+  "kind": "s",
+  "key": "6e2a0cd9",
+  "text": "Listen carefully.",
+  "asr": "Listen carefully.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5664
+ },
+ {
+  "kind": "s",
+  "key": "8d20f990",
+  "text": "We listen in class so that we know what we need to learn, and to show respect to the teacher.",
+  "asr": "We listen in class so that we know what we need to learn and to show respect to the teacher.",
+  "wer": 0.0,
+  "dur": 5.12,
+  "bytes": 24288
+ },
+ {
+  "kind": "s",
+  "key": "9f13bced",
+  "text": "Also, we should listen to our classmates when they talk.",
+  "asr": "Also, we should listen to our classmates when they talk.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 14448
+ },
+ {
+  "kind": "s",
+  "key": "23fc8b38",
+  "text": "We can get new ideas from listening to others.",
+  "asr": "We can get new ideas from listening to others.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 13200
+ },
+ {
+  "kind": "s",
+  "key": "11903337",
+  "text": "And remember to take notes when you hear something important.",
+  "asr": "And remember to take notes when you hear something important.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15720
+ },
+ {
+  "kind": "s",
+  "key": "16a37741",
+  "text": "Make good use of time.",
+  "asr": "Make good use of time.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7056
+ },
+ {
+  "kind": "s",
+  "key": "35b780a6",
+  "text": "Make your school day timetable and put it on your bedroom wall.",
+  "asr": "Make your school day timetable and put it on your bedroom wall.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 15984
+ },
+ {
+  "kind": "s",
+  "key": "94ead1e5",
+  "text": "Don't leave your homework to the last minute.",
+  "asr": "Don't leave your homework to the last minute.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "5fca21c5",
+  "text": "You need to start to do it a little earlier.",
+  "asr": "you need to start to do it a little earlier.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "13de09a9",
+  "text": "This will give you time to check your work before you give it to the teacher.",
+  "asr": "This will give you time to check your work before you give it to the teacher.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "d83be76b",
+  "text": "Find something fun.",
+  "asr": "Find something fun.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6552
+ },
+ {
+  "kind": "s",
+  "key": "5b5e96ba",
+  "text": "Everyone has their favorite subject.",
+  "asr": "Everyone has their favorite subject.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 10392
+ },
+ {
+  "kind": "s",
+  "key": "94217549",
+  "text": "Maybe yours is art or computer science?",
+  "asr": "Maybe yours is art or computer science.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 11688
+ },
+ {
+  "kind": "s",
+  "key": "7e219907",
+  "text": "However, it's also important to enjoy the other subjects, too.",
+  "asr": "However, it's also important to enjoy the other subjects, too.",
+  "wer": 0.0,
+  "dur": 3.78,
+  "bytes": 18120
+ },
+ {
+  "kind": "s",
+  "key": "3cd9e1fd",
+  "text": "Try to find something fun in every subject.",
+  "asr": "Try to find something fun in every subject.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12960
+ },
+ {
+  "kind": "s",
+  "key": "b4513410",
+  "text": "Maybe you don't love maths because you think it's boring.",
+  "asr": "Maybe you don't love maths, because you think it's boring.",
+  "wer": 0.0,
+  "dur": 2.96,
+  "bytes": 14400
+ },
+ {
+  "kind": "s",
+  "key": "95c65ea4",
+  "text": "But if you work hard and get a little better, you may find it interesting.",
+  "asr": "But if you work hard and get a little better, you may find it interesting.",
+  "wer": 0.0,
+  "dur": 3.77,
+  "bytes": 18408
+ },
+ {
+  "kind": "s",
+  "key": "6f590a1e",
+  "text": "Ask for help.",
+  "asr": "Ask for help.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5208
+ },
+ {
+  "kind": "s",
+  "key": "68881388",
+  "text": "Do you have problems doing the biology or history homework?",
+  "asr": "Do you have problems doing the biology or history homework?",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 14712
+ },
+ {
+  "kind": "s",
+  "key": "38581ab3",
+  "text": "Don't just sit there.",
+  "asr": "Don't just sit there.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 5640
+ },
+ {
+  "kind": "s",
+  "key": "f74f0129",
+  "text": "Ask a teacher or a classmate for help, or join a homework club at school.",
+  "asr": "Ask a teacher or a classmate for help, or join a homework club at school.",
+  "wer": 0.0,
+  "dur": 4.11,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "96b12774",
+  "text": "Lastly, don't say \"I can't!\"; say, \"I can!\"",
+  "asr": "Lastly, don't say I can't. Say I can.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "7ebccd50",
+  "text": "You can work out the problems one day.",
+  "asr": "You can work out the problems one day.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "832ecb39",
+  "text": "A. My Personal Profile.",
+  "asr": "A My Personal Profile.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "54d87a81",
+  "text": "B. My Favorite Day.",
+  "asr": "Be my favorite day.",
+  "wer": 0.25,
+  "dur": 1.33,
+  "bytes": 6312
+ },
+ {
+  "kind": "s",
+  "key": "f0695040",
+  "text": "C. My Summer Activities.",
+  "asr": "See my summer activities.",
+  "wer": 0.25,
+  "dur": 1.73,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "b3f94a16",
+  "text": "D. Classes, but not in a Classroom.",
+  "asr": "d-classes, but not in a classroom.",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "bd8f2a49",
+  "text": "E. Weekend Time with My Grandparents.",
+  "asr": "E-Weekend time with my grandparents",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 10704
+ },
+ {
+  "kind": "s",
+  "key": "7b7651e7",
+  "text": "I go to visit my grandparents every Saturday and Sunday.",
+  "asr": "I go to visit my grandparents every Saturday and Sunday.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15768
+ },
+ {
+  "kind": "s",
+  "key": "fc6bd441",
+  "text": "First, we go to the park to fly kites.",
+  "asr": "First, we go to the park to fly kites.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 11640
+ },
+ {
+  "kind": "s",
+  "key": "b18cb71d",
+  "text": "Next, we go to the zoo to feed the animals.",
+  "asr": "Next, we go to the zoo to feed the animals.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 12888
+ },
+ {
+  "kind": "s",
+  "key": "d371740e",
+  "text": "Then we go home for lunch.",
+  "asr": "Then we go home for lunch.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 6936
+ },
+ {
+  "kind": "s",
+  "key": "18497af2",
+  "text": "After that, we play basketball outside.",
+  "asr": "After that, we play basketball outside.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11448
+ },
+ {
+  "kind": "s",
+  "key": "f8d5f892",
+  "text": "Finally, we go to eat pizza!",
+  "asr": "Finally, we go to eat pizza.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "daa85b63",
+  "text": "The day I like best is Saturday.",
+  "asr": "The day I like best is Saturday.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9288
+ },
+ {
+  "kind": "s",
+  "key": "754982a3",
+  "text": "I get up at 9 o'clock in the morning.",
+  "asr": "I get up at 9 o'clock in the morning.",
+  "wer": 0.0,
+  "dur": 2.03,
+  "bytes": 9864
+ },
+ {
+  "kind": "s",
+  "key": "3c21cd4c",
+  "text": "Then I go shopping with Mom in the afternoon.",
+  "asr": "Then I go shopping with mom in the afternoon.",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 11784
+ },
+ {
+  "kind": "s",
+  "key": "0319658f",
+  "text": "I usually play the piano.",
+  "asr": "I usually play the piano.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "1e56d75f",
+  "text": "In the evening, I sometimes watch a film with my friends.",
+  "asr": "In the evening, I sometimes watch a film with my friends.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "bea46912",
+  "text": "I always go to bed late!",
+  "asr": "I always go to bed late.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8112
+ },
+ {
+  "kind": "s",
+  "key": "87f9d702",
+  "text": "Hi! My name's Holly.",
+  "asr": "Hi, my name's Holly.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6264
+ },
+ {
+  "kind": "s",
+  "key": "cbb63e1a",
+  "text": "I'm twelve years old and I'm a student at Star Academy in America.",
+  "asr": "I'm 12 years old, and I'm a student at Star Academy in America.",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 18888
+ },
+ {
+  "kind": "s",
+  "key": "37e751d9",
+  "text": "It's a great school and the students are cool.",
+  "asr": "It's a great school and the students are cool.",
+  "wer": 0.0,
+  "dur": 2.17,
+  "bytes": 10632
+ },
+ {
+  "kind": "s",
+  "key": "4fbd4f26",
+  "text": "Jenny, Alex, Paul and Kate are my friends.",
+  "asr": "Jenny, Alex, Paul, and Kate are my friends.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "d0e179e8",
+  "text": "We're all in the 7th grade.",
+  "asr": "We're all in the seventh grade.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7824
+ },
+ {
+  "kind": "s",
+  "key": "d9b0b166",
+  "text": "After class, we often play hockey together.",
+  "asr": "After class, we often play hockey together.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "2bf0aec4",
+  "text": "Look at these nice photos of school students.",
+  "asr": "Look at these nice photos of school students.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 12096
+ },
+ {
+  "kind": "s",
+  "key": "689e2af5",
+  "text": "The students in the UK are having a PE class in the mountains.",
+  "asr": "The students in the UK are having a PE class in the mountains.",
+  "wer": 0.0,
+  "dur": 3.74,
+  "bytes": 17232
+ },
+ {
+  "kind": "s",
+  "key": "71d63537",
+  "text": "They love to ski.",
+  "asr": "They love to ski.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6144
+ },
+ {
+  "kind": "s",
+  "key": "efade4a5",
+  "text": "Those in the US are having a science class in the school garden.",
+  "asr": "Those in the U.S. are having a science class in the school garden.",
+  "wer": 0.154,
+  "dur": 3.6,
+  "bytes": 16872
+ },
+ {
+  "kind": "s",
+  "key": "eb80356b",
+  "text": "They grow plants and flowers there.",
+  "asr": "They grow plants and flowers there.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9384
+ },
+ {
+  "kind": "s",
+  "key": "1acd04b4",
+  "text": "These students in Turkey are in a forest, studying trees and animals.",
+  "asr": "These students in Turkey are in a forest, studying trees and animals.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 19800
+ },
+ {
+  "kind": "s",
+  "key": "5148c7c0",
+  "text": "In summer, I spend a lot of time with my grandma.",
+  "asr": "In summer, I spend a lot of time with my grandma.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 13704
+ },
+ {
+  "kind": "s",
+  "key": "0dca5ba0",
+  "text": "We often play ping-pong because it's her favorite sport.",
+  "asr": "We often play ping pong because it's her favorite sport.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14424
+ },
+ {
+  "kind": "s",
+  "key": "96fd4d97",
+  "text": "We sometimes go biking, too.",
+  "asr": "We sometimes go biking too.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "fa8fa33e",
+  "text": "My birthday is in summer.",
+  "asr": "My birthday is in summer.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8616
+ },
+ {
+  "kind": "s",
+  "key": "05c36ef2",
+  "text": "All my friends come to my party.",
+  "asr": "All my friends come to my party.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 8808
+ },
+ {
+  "kind": "s",
+  "key": "f25c972a",
+  "text": "Jason and Li Mei Talking About a New School.",
+  "asr": "Jason and Lee, May talking about a new school.",
+  "wer": 0.222,
+  "dur": 2.65,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "e51dfade",
+  "text": "Jason: Hi, Li Mei! How's your new school?",
+  "asr": "Jason Hailemais, how's your new school?",
+  "wer": 0.375,
+  "dur": 2.4,
+  "bytes": 11400
+ },
+ {
+  "kind": "s",
+  "key": "f3d33ddc",
+  "text": "Li Mei: Hi, Jason! I love my school life very much.",
+  "asr": "Lee May, hi Jason. I love my school life very much.",
+  "wer": 0.182,
+  "dur": 3.51,
+  "bytes": 16056
+ },
+ {
+  "kind": "s",
+  "key": "eecfc029",
+  "text": "Jason: Happy to hear that! Tell me more about it.",
+  "asr": "Jason happy to hear that tell me more about it",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 12768
+ },
+ {
+  "kind": "s",
+  "key": "1573b0f6",
+  "text": "Li Mei: My new school is very big and beautiful. There are many modern buildings in it.",
+  "asr": "Lee May, my new school is very big and beautiful. There are many modern buildings in it.",
+  "wer": 0.118,
+  "dur": 4.9,
+  "bytes": 22752
+ },
+ {
+  "kind": "s",
+  "key": "b34c9b60",
+  "text": "Jason: That sounds great! Which building do you like best?",
+  "asr": "Jason, that sounds great. Which building do you like best?",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 15696
+ },
+ {
+  "kind": "s",
+  "key": "e46461d8",
+  "text": "Li Mei: The art building, because I like drawing. And next to it is a large sports field.",
+  "asr": "LeMay, the art building because I like drawing, and next to it is a large sports field.",
+  "wer": 0.111,
+  "dur": 5.18,
+  "bytes": 23688
+ },
+ {
+  "kind": "s",
+  "key": "422a591f",
+  "text": "Jason: Wow, I like that. Is there a school library?",
+  "asr": "Jason, wow I like that, is there a school library?",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 14784
+ },
+ {
+  "kind": "s",
+  "key": "6ee1b2ea",
+  "text": "Li Mei: Yes. It's behind the sports field. There are all kinds of books in it and it's a great place for the book club.",
+  "asr": "LeMay, yes, it's behind the sports field. There are all kinds of books in it, and it's a great place for the book club.",
+  "wer": 0.08,
+  "dur": 6.59,
+  "bytes": 29352
+ },
+ {
+  "kind": "s",
+  "key": "94586e07",
+  "text": "Jason: Can I go to visit your school?",
+  "asr": "Jason, can I go to visit your school?",
+  "wer": 0.0,
+  "dur": 2.15,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "0ff2a6fc",
+  "text": "Li Mei: Of course. You can come tomorrow. It's our school open day.",
+  "asr": "Lee May, of course, you can come tomorrow. It's our school open day.",
+  "wer": 0.154,
+  "dur": 3.83,
+  "bytes": 18000
+ },
+ {
+  "kind": "s",
+  "key": "ec92b4b5",
+  "text": "Jason: OK. See you tomorrow.",
+  "asr": "Jason okay. See you tomorrow",
+  "wer": 0.2,
+  "dur": 2.2,
+  "bytes": 9816
+ },
+ {
+  "kind": "s",
+  "key": "8a85c113",
+  "text": "Li Mei: See you.",
+  "asr": "Li Mei, see you.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6216
+ },
+ {
+  "kind": "s",
+  "key": "69d3da9b",
+  "text": "Lily's Art Show.",
+  "asr": "Lilly's Art Show.",
+  "wer": 0.333,
+  "dur": 1.16,
+  "bytes": 5736
+ },
+ {
+  "kind": "s",
+  "key": "091bf0fc",
+  "text": "Lily really loves to paint.",
+  "asr": "Lily really loves to paint.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8640
+ },
+ {
+  "kind": "s",
+  "key": "999f2c2e",
+  "text": "She spends lots of her free time drawing and wants to show the lovely pictures at the school art show.",
+  "asr": "She spends lots of her free time drawing, and wants to show the lovely pictures at the school art show.",
+  "wer": 0.0,
+  "dur": 5.64,
+  "bytes": 26784
+ },
+ {
+  "kind": "s",
+  "key": "92ee3b81",
+  "text": "But she's worried that other people might not like her work.",
+  "asr": "But she's worried that other people might not like her work.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 13512
+ },
+ {
+  "kind": "s",
+  "key": "8559c1ca",
+  "text": "Lily tells her good friend Helen about her worries.",
+  "asr": "Lily tells her good friend Helen about her worries.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "2a2d4699",
+  "text": "Helen gives her a smile and says, \"Don't be afraid, Lily. Just believe in yourself. You're really good at painting!\"",
+  "asr": "Helen gives her a smile and says, don't be afraid, Lily. Just believe in yourself. You're really good at painting.",
+  "wer": 0.0,
+  "dur": 6.59,
+  "bytes": 31080
+ },
+ {
+  "kind": "s",
+  "key": "4805273d",
+  "text": "Helen's words make Lily feel much better.",
+  "asr": "Helen's words make Lily feel much better.",
+  "wer": 0.0,
+  "dur": 2.46,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "a0dc8c6b",
+  "text": "With Helen's help, Lily starts working harder on her paintings.",
+  "asr": "With Helen's help, Lily starts working harder on her paintings.",
+  "wer": 0.0,
+  "dur": 3.63,
+  "bytes": 16272
+ },
+ {
+  "kind": "s",
+  "key": "b75ab04d",
+  "text": "Every day, she paints in her room, trying to make her pictures look their best.",
+  "asr": "Every day, she paints in her room, trying to make her pictures look their best.",
+  "wer": 0.0,
+  "dur": 4.4,
+  "bytes": 20400
+ },
+ {
+  "kind": "s",
+  "key": "74236ae6",
+  "text": "Sometimes, she doesn't choose the right colors and feels a bit sad, but she remembers Helen's words and keeps going.",
+  "asr": "Sometimes, she doesn't choose the right colors and feels a bit sad, but she remembers Helen's words and keeps going.",
+  "wer": 0.0,
+  "dur": 6.82,
+  "bytes": 32088
+ },
+ {
+  "kind": "s",
+  "key": "d4c76d6a",
+  "text": "Finally, the day of the art show comes.",
+  "asr": "Finally, the day of the art show comes.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 10752
+ },
+ {
+  "kind": "s",
+  "key": "09ec1e34",
+  "text": "Lily feels a bit nervous but excited when she stands next to her paintings, waiting for people to see them.",
+  "asr": "Lilly feels a bit nervous, but excited when she stands next to her paintings, waiting for people to see them.",
+  "wer": 0.05,
+  "dur": 6.33,
+  "bytes": 29928
+ },
+ {
+  "kind": "s",
+  "key": "6e280ca8",
+  "text": "Soon, she hears people saying her work is amazing.",
+  "asr": "Soon, she hears people saying her work is amazing.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "9d7d46ad",
+  "text": "One of her paintings, a picture of a sunny day, catches people's eyes and becomes the talk of the show.",
+  "asr": "One of her paintings, A Picture of a Sunny Day, catches people's eyes and becomes the talk of the show.",
+  "wer": 0.0,
+  "dur": 5.99,
+  "bytes": 27408
+ },
+ {
+  "kind": "s",
+  "key": "fcc9a0f6",
+  "text": "With her hard work and love for painting, Lily makes it.",
+  "asr": "With her hard work and love for painting, Lily makes it.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14568
+ },
+ {
+  "kind": "s",
+  "key": "fcb4c62d",
+  "text": "She feels really happy.",
+  "asr": "She feels really happy.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7272
+ },
+ {
+  "kind": "s",
+  "key": "fcd6b3ba",
+  "text": "She thanks her friend Helen for helping her.",
+  "asr": "She thanks her friend Helen for helping her.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11016
+ },
+ {
+  "kind": "s",
+  "key": "62254bee",
+  "text": "She wants to share her love for art with the other students.",
+  "asr": "She wants to share her love for art with the other students.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 13488
+ },
+ {
+  "kind": "s",
+  "key": "97d8921c",
+  "text": "So she hopes to start a club at school to let more students learn about it.",
+  "asr": "So she hopes to start a club at school to let more students learn about it.",
+  "wer": 0.0,
+  "dur": 3.96,
+  "bytes": 19056
+ },
+ {
+  "kind": "s",
+  "key": "8a04e1ed",
+  "text": "Dear Flora.",
+  "asr": "Dear Flora",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4680
+ },
+ {
+  "kind": "s",
+  "key": "264f84b3",
+  "text": "I'm happy to hear that you will come to our school next Monday.",
+  "asr": "I'm happy to hear that you will come to our school next Monday.",
+  "wer": 0.0,
+  "dur": 3.55,
+  "bytes": 16968
+ },
+ {
+  "kind": "s",
+  "key": "31cb1a4a",
+  "text": "I'm writing to tell you the Monday activities of my class.",
+  "asr": "I'm writing to tell you the Monday activities of my class.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 15888
+ },
+ {
+  "kind": "s",
+  "key": "eb28bc29",
+  "text": "At seven twenty in the morning, we raise the flag on the sports field.",
+  "asr": "At 7.20 in the morning, we raised the flag on the sports field.",
+  "wer": 0.071,
+  "dur": 3.8,
+  "bytes": 17688
+ },
+ {
+  "kind": "s",
+  "key": "e6f3db15",
+  "text": "From eight o'clock to nine thirty, we have Chinese and maths.",
+  "asr": "From 8 o'clock to 9.30, we have Chinese and Maths.",
+  "wer": 0.0,
+  "dur": 3.29,
+  "bytes": 15840
+ },
+ {
+  "kind": "s",
+  "key": "9dbce85e",
+  "text": "After that, we do sports activities outside.",
+  "asr": "After that, we do sports activities outside.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "66c3ddf5",
+  "text": "From ten thirty to twelve o'clock, we have music and history.",
+  "asr": "From 10.30 to 12 o'clock, we have music and history.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17640
+ },
+ {
+  "kind": "s",
+  "key": "7a16b309",
+  "text": "Then we have lunch in the dining hall and take a short rest.",
+  "asr": "Then we have lunch in the dining hall and take a short rest.",
+  "wer": 0.0,
+  "dur": 3.34,
+  "bytes": 15264
+ },
+ {
+  "kind": "s",
+  "key": "ffb90bcc",
+  "text": "In the afternoon, we have English and PE from fourteen o'clock to fifteen thirty.",
+  "asr": "In the afternoon, we have English and PE from 14 o'clock to 15.30.",
+  "wer": 0.0,
+  "dur": 5.05,
+  "bytes": 22920
+ },
+ {
+  "kind": "s",
+  "key": "a7f73f44",
+  "text": "From fifteen thirty to seventeen o'clock, we have science club activities.",
+  "asr": "From 1530 to 17 o'clock, we have Science Club activities.",
+  "wer": 0.364,
+  "dur": 4.46,
+  "bytes": 21360
+ },
+ {
+  "kind": "s",
+  "key": "8650f4d2",
+  "text": "We can do interesting experiments together.",
+  "asr": "We can do interesting experiments together.",
+  "wer": 0.0,
+  "dur": 2.36,
+  "bytes": 12120
+ },
+ {
+  "kind": "s",
+  "key": "d5c4bd97",
+  "text": "Welcome to our school, Flora!",
+  "asr": "Welcome to our school, FLORA.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "210560f3",
+  "text": "I'm sure you will have a great time with us.",
+  "asr": "I'm sure you will have a great time with us.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 10296
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
