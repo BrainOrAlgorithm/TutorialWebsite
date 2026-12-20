@@ -1381,6 +1381,19 @@
   }
 
   // ==================== 渲染单道题（支持看图情景图 + 选项矢量结构图 + 疑难标记） ====================
+  // 无录音原文的听力题：只给原卷答案，不展示解析与讲义
+  function isListeningNoScript(sec) {
+    if (!sec) return false;
+    const isListening = /听力/.test(String(sec.title || "")) || /listen/i.test(String(sec.id || ""));
+    return isListening && !String(sec.passage || "").trim() && !sec.transcript;
+  }
+
+  function renderOptionZh(zhMap, letter) {
+    if (!zhMap || typeof zhMap !== "object") return "";
+    const zh = zhMap[letter];
+    return zh ? `<span class="opt-zh">${escapeHTML(String(zh))}</span>` : "";
+  }
+
   function renderQuestionCardHTML(sec, secIdx, q) {
     const key = qKey(sec.id, q.num);
     const userVal = engineState.answers[key] || "";
@@ -1389,6 +1402,11 @@
     const unlocked = isSectionUnlocked(secIdx);
     const flagged = engineState.flags.has(key);
     const drawerVisible = secGraded || engineState.showAllHandouts || engineState.openQuestionKeys.has(key);
+    // 打开解析后，题干和选项下方显示精准中文意思
+    const showZh = drawerVisible && unlocked;
+    const optZh = showZh && q.optionsZh && typeof q.optionsZh === "object" ? q.optionsZh : null;
+    const stemZhHTML = showZh && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
+    const listenOnly = isListeningNoScript(sec);
 
     if (engineState.submitted && engineState.wrongOnly && (res.correct || res.pending)) {
       return "";
@@ -1510,7 +1528,7 @@
             return `
               <button type="button" class="${optCls}" data-toggle-multi-q="${escapeHTML(key)}" data-choose-val="${escapeHTML(letter)}">
                 <span class="mcq-opt-dot is-multi">${selected ? "✓" : escapeHTML(letter)}</span>
-                <span class="mcq-opt-text"><strong>${escapeHTML(letter)}.</strong> ${renderRichText(getOptionBody(opt))} ${missedTag}</span>
+                <span class="mcq-opt-text"><strong>${escapeHTML(letter)}.</strong> ${renderRichText(getOptionBody(opt))} ${missedTag}${renderOptionZh(optZh, letter)}</span>
               </button>
             `;
           }).join("")}
@@ -1549,7 +1567,7 @@
             return `
               <button type="button" class="${optCls}" data-choose-q="${escapeHTML(key)}" data-choose-val="${escapeHTML(letter)}">
                 <span class="mcq-opt-dot">${escapeHTML(letter)}</span>
-                <span class="mcq-opt-text">${renderRichText(getOptionBody(opt))}</span>
+                <span class="mcq-opt-text">${renderRichText(getOptionBody(opt))}${renderOptionZh(optZh, letter)}</span>
               </button>
             `;
           }).join("")}
@@ -1566,13 +1584,19 @@
         drawerHTML = `
           <div class="q-analysis-drawer">
             <div class="q-ans-row">
-              <span class="q-ans-label">参考答案</span>
+              <span class="q-ans-label">${listenOnly ? "原卷答案" : "参考答案"}</span>
               ${res.pending
                 ? `<span class="q-ans-val q-ans-pending">⏳ 官方答案待补录</span>`
                 : `<span class="q-ans-val">${formatDisplayAnswer(q.answer)}</span>`}
               ${secGraded && !res.correct && !res.pending && q.mode !== "draw" ? `<span class="q-wrongbook-chip">已自动收录至错题本</span>` : ""}
             </div>
-            ${res.pending ? `
+            ${res.pending && listenOnly ? `
+              <div class="q-detail-row q-pending-row">
+                <span class="q-detail-tag tag-pending">说明</span>
+                <p class="q-detail-text">原卷未附听力录音与听力答案，本题不计分、不计入错题本。</p>
+              </div>
+            ` : ""}
+            ${res.pending && !listenOnly ? `
               <div class="q-detail-row q-pending-row">
                 <span class="q-detail-tag tag-pending">说明</span>
                 <p class="q-detail-text">本套试卷暂未附官方参考答案。为确保答案绝对准确，本题答案将经名师逐题精算核验后统一补录；当前可正常作答、保存进度与导出原卷，本题暂不计分、不计入错题本。</p>
@@ -1587,13 +1611,13 @@
                 </figure>
               </div>
             ` : ""}
-            ${q.analysis ? `
+            ${q.analysis && !listenOnly ? `
               <div class="q-detail-row">
                 <span class="q-detail-tag tag-ana">逐题精析</span>
                 <p class="q-detail-text">${renderRichText(q.analysis)}</p>
               </div>
             ` : ""}
-            ${q.keyPoint ? `
+            ${q.keyPoint && !listenOnly ? `
               <div class="q-detail-row q-keypoint-row">
                 <span class="q-detail-tag tag-kp">考点讲义</span>
                 <p class="q-detail-text">${renderRichText(q.keyPoint)}</p>
@@ -1618,7 +1642,7 @@
           ${flagged ? "★ 存疑" : "☆ 标记"}
         </button>
         <button type="button" class="btn-q-toggle ${drawerVisible ? "open" : ""}" data-toggle-q-ana="${escapeHTML(key)}">
-          ${drawerVisible ? "收起解析" : "解析"}
+          ${listenOnly ? (drawerVisible ? "收起答案" : "答案") : (drawerVisible ? "收起解析" : "解析")}
         </button>
       </div>
     `;
@@ -1633,7 +1657,7 @@
           <div class="exam-q-head">
             <div class="exam-q-stem-wrap">
               <span class="exam-q-num">${escapeHTML(q.num)}</span>
-              <div class="exam-q-stem">${renderRichText(displayStem)}</div>
+              <div class="exam-q-stem">${renderRichText(displayStem)}${stemZhHTML}</div>
             </div>
             ${headToolsHTML}
           </div>
@@ -1664,7 +1688,7 @@
               <figcaption class="exam-q-figcaption">点击放大查看配图</figcaption>
             </figure>
             <div class="exam-q-pic-right">
-              <div class="exam-q-stem exam-q-dialogue-stem">${renderRichText(displayStem)}</div>
+              <div class="exam-q-stem exam-q-dialogue-stem">${renderRichText(displayStem)}${stemZhHTML}</div>
               ${controlHTML}
             </div>
           </div>
@@ -1678,7 +1702,7 @@
         <div class="exam-q-head">
           <div class="exam-q-stem-wrap">
             <span class="exam-q-num">${escapeHTML(q.num)}</span>
-            <div class="exam-q-stem">${renderRichText(displayStem)}</div>
+            <div class="exam-q-stem">${renderRichText(displayStem)}${stemZhHTML}</div>
           </div>
           ${headToolsHTML}
         </div>
@@ -1694,7 +1718,7 @@
   }
 
   function renderSectionHandoutHTML(sec, secIdx) {
-    if (!sec.handout) return "";
+    if (!sec.handout || isListeningNoScript(sec)) return "";
     const h = sec.handout;
     const unlocked = isSectionUnlocked(secIdx);
     // 讲义含解题提示：作答中的大题默认收起，核对本大题 / 交卷 / 打开全卷解析后自动展开（写作讲义始终展开）。
@@ -2011,6 +2035,17 @@
 
     let optionBankHTML = "";
     if (sec.optionBank && sec.optionBank.length > 0) {
+      let bankZh = null;
+      const bankAnaOpen = isSectionGraded(sec.id) || engineState.showAllHandouts
+        || qList.some((q) => engineState.openQuestionKeys.has(qKey(sec.id, q.num)));
+      if (bankAnaOpen && isSectionUnlocked(secIdx) && Array.isArray(sec.sharedOptions)) {
+        sec.sharedOptions.forEach((o) => {
+          if (o && typeof o === "object" && o.key && o.zh) {
+            bankZh = bankZh || {};
+            bankZh[o.key] = o.zh;
+          }
+        });
+      }
       const usedLetters = new Set();
       qList.forEach((q) => {
         const v = engineState.answers[qKey(sec.id, q.num)];
@@ -2023,7 +2058,7 @@
             ${sec.optionBank.map((item) => {
               const letter = getOptionLetter(item);
               const used = usedLetters.has(letter);
-              return `<div class="option-bank-item ${used ? "is-used" : ""}">${renderRichText(item)}${used ? `<span class="used-tag">已选</span>` : ""}</div>`;
+              return `<div class="option-bank-item ${used ? "is-used" : ""}">${renderRichText(item)}${used ? `<span class="used-tag">已选</span>` : ""}${renderOptionZh(bankZh, letter)}</div>`;
             }).join("")}
           </div>
         </div>
@@ -3225,8 +3260,8 @@
                 ${isWrong ? `<p class="wrong-tag">【你的作答】${escapeHTML(uVal || "未作答")}</p>` : ""}
                 <p><strong>【参考答案】</strong>${escapeHTML(ansText)}</p>
                 ${hasAnsImg ? `<p class="doc-img-wrap" style="text-align:left;"><img src="${pngMap[ansVisId].src}" width="260" alt="第${escapeHTML(q.num)}题参考作图" /></p>` : ""}
-                ${q.analysis ? `<p><strong>【逐题精析】</strong>${renderRichText(q.analysis)}</p>` : ""}
-                ${q.keyPoint ? `<p><strong>【核心考点】</strong>${renderRichText(q.keyPoint)}</p>` : ""}
+                ${q.analysis && !isListeningNoScript(sec) ? `<p><strong>【逐题精析】</strong>${renderRichText(q.analysis)}</p>` : ""}
+                ${q.keyPoint && !isListeningNoScript(sec) ? `<p><strong>【核心考点】</strong>${renderRichText(q.keyPoint)}</p>` : ""}
               </div>
             `;
           }

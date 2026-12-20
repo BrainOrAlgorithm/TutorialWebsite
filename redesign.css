@@ -1117,3 +1117,11 @@ body .exam-workspace[data-theme="dark"] .wg-mark-k,
 body .exam-workspace[data-theme="dark"] .wg-facts dt { color: #9cc0ff; }
 body .exam-workspace[data-theme="dark"] .wg-wrong { color: #fca5a5; }
 body .exam-workspace[data-theme="dark"] .wg-right { color: #8ee6b4; }
+
+/* 打开解析后：题干与选项下方的中文意思 */
+body .q-stem-zh { margin-top: 4px; font-size: 0.88em; line-height: 1.6; color: var(--ew-text2); font-weight: 400; }
+body .q-stem-zh::before { content: "题意："; color: var(--primary); font-weight: 600; }
+body .mcq-opt-text .opt-zh { display: block; margin-top: 2px; font-size: 0.84em; line-height: 1.5; color: var(--ew-text2); font-weight: 400; }
+body .option-bank-item .opt-zh { display: block; margin-top: 2px; font-size: 0.88em; line-height: 1.55; color: var(--ew-text2); }
+body .mcq-opt-btn.opt-correct .opt-zh { color: inherit; opacity: 0.85; }
+body .exam-workspace[data-theme="dark"] .q-stem-zh::before { color: #9cc0ff; }

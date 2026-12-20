@@ -74,6 +74,13 @@ window.JINAN_PAPERS.push({
               "be held 被举行",
               "sign up 报名"
             ]
+          },
+          "stemZh": "这次活动将在哪里举行？",
+          "optionsZh": {
+            "A": "在操场上。",
+            "B": "在音乐教室里。",
+            "C": "在音乐厅里。",
+            "D": "在学生活动中心。"
           }
         },
         {
@@ -110,6 +117,13 @@ window.JINAN_PAPERS.push({
               "provide 提供",
               "without doing 没有做……"
             ]
+          },
+          "stemZh": "在第一轮中，参赛者需要做什么特别的事？",
+          "optionsZh": {
+            "A": "提供一段录音。",
+            "B": "带父母和朋友来。",
+            "C": "唱两首完整的歌。",
+            "D": "在视频中露脸。"
           }
         },
         {
@@ -146,6 +160,13 @@ window.JINAN_PAPERS.push({
               "music box 音乐盒",
               "folk music 民乐"
             ]
+          },
+          "stemZh": "每位参赛者都能得到什么奖品？",
+          "optionsZh": {
+            "A": "一把古典吉他。",
+            "B": "一台音乐播放器。",
+            "C": "一张民谣音乐 CD。",
+            "D": "一个音乐盒。"
           }
         },
         {
@@ -182,6 +203,13 @@ window.JINAN_PAPERS.push({
               "get started 开始",
               "tidy 整洁的"
             ]
+          },
+          "stemZh": "活动当天，参赛者应该几点到场？",
+          "optionsZh": {
+            "A": "下午 2:15。",
+            "B": "下午 2:30。",
+            "C": "下午 3:00。",
+            "D": "下午 5:30。"
           }
         },
         {
@@ -218,6 +246,13 @@ window.JINAN_PAPERS.push({
               "competition 比赛",
               "suggestion 建议"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "就唱歌给出建议。",
+            "B": "解释如何选歌。",
+            "C": "讲述学校的历史。",
+            "D": "介绍一项学校比赛。"
           }
         }
       ],
@@ -3429,31 +3464,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Make good use of your time to study more."
+          "text": "Make good use of your time to study more.",
+          "zh": "好好利用你的时间多学习。"
         },
         {
           "key": "B",
-          "text": "So why not focus on the things you can do?"
+          "text": "So why not focus on the things you can do?",
+          "zh": "那么为什么不专注于你能做的事情呢？"
         },
         {
           "key": "C",
-          "text": "It encourages you to do some volunteering work."
+          "text": "It encourages you to do some volunteering work.",
+          "zh": "它鼓励你去做一些志愿工作。"
         },
         {
           "key": "D",
-          "text": "By following these ways, you are sure to make it."
+          "text": "By following these ways, you are sure to make it.",
+          "zh": "按照这些方法去做，你一定能成功。"
         },
         {
           "key": "E",
-          "text": "Acts of self-care may help you overcome challenges too."
+          "text": "Acts of self-care may help you overcome challenges too.",
+          "zh": "照顾好自己的行为也可能帮助你克服挑战。"
         },
         {
           "key": "F",
-          "text": "With this thinking pattern, difficulties will lead to progress."
+          "text": "With this thinking pattern, difficulties will lead to progress.",
+          "zh": "有了这种思维模式，困难会带来进步。"
         },
         {
           "key": "G",
-          "text": "That is to say, asking for help from others is very important."
+          "text": "That is to say, asking for help from others is very important.",
+          "zh": "也就是说，向别人求助是非常重要的。"
         }
       ]
     },
@@ -3952,6 +3994,12 @@ window.JINAN_PAPERS.push({
               "discover 发现",
               "on one's own 独自"
             ]
+          },
+          "optionsZh": {
+            "A": "camera 照相机",
+            "B": "surprise 惊喜；意外的事",
+            "C": "truth 真相；事实",
+            "D": "store 商店"
           }
         },
         {
@@ -3987,6 +4035,12 @@ window.JINAN_PAPERS.push({
               "alone 独自",
               "at that time 那时"
             ]
+          },
+          "optionsZh": {
+            "A": "something 某事；某物",
+            "B": "anything 任何事；任何东西",
+            "C": "everything 一切；所有事",
+            "D": "nothing 没有什么；没有任何东西"
           }
         },
         {
@@ -4022,6 +4076,12 @@ window.JINAN_PAPERS.push({
               "enter 进入",
               "university 大学"
             ]
+          },
+          "optionsZh": {
+            "A": "changed 改变（change 的过去式）",
+            "B": "worked 工作；起作用（work 的过去式）",
+            "C": "started 开始（start 的过去式）",
+            "D": "broke 打破；坏了（break 的过去式）"
           }
         },
         {
@@ -4057,6 +4117,12 @@ window.JINAN_PAPERS.push({
               "club 社团；俱乐部",
               "be full of 充满"
             ]
+          },
+          "optionsZh": {
+            "A": "classes 课；班级",
+            "B": "goals 目标",
+            "C": "activities 活动",
+            "D": "holidays 假期"
           }
         },
         {
@@ -4092,6 +4158,12 @@ window.JINAN_PAPERS.push({
               "build connections 建立人际关系",
               "be busy doing 忙于做……"
             ]
+          },
+          "optionsZh": {
+            "A": "so 所以；因此",
+            "B": "but 但是",
+            "C": "or 或者；否则",
+            "D": "because 因为"
           }
         },
         {
