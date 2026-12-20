@@ -1,0 +1,1343 @@
+[
+ {
+  "kind": "w",
+  "key": "soon",
+  "text": "soon.",
+  "asr": "Next word. Soon.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "kindergarten",
+  "text": "kindergarten.",
+  "asr": "Next word. Kindergarten",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "what-is-like",
+  "text": "what is something like.",
+  "asr": "Next word, what is something like?",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "shall-i",
+  "text": "shall I?",
+  "asr": "Next word, shall I?",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "love-best",
+  "text": "love something best.",
+  "asr": "Next word. Love something best.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6000
+ },
+ {
+  "kind": "w",
+  "key": "in-class",
+  "text": "in class.",
+  "asr": "Next word, in class.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "picture-book",
+  "text": "picture book.",
+  "asr": "Next word, picture book.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "it-is-time-to-do-sth",
+  "text": "it is time to do something.",
+  "asr": "Next word. It is time to do something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7560
+ },
+ {
+  "kind": "w",
+  "key": "on-one-s-way-home",
+  "text": "on one's way home.",
+  "asr": "Next word, on one's way home.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "have-no-time-to-do-sth",
+  "text": "have no time to do something.",
+  "asr": "Next word. Have no time to do something.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 8688
+ },
+ {
+  "kind": "w",
+  "key": "use_v",
+  "text": "use.",
+  "asr": "Next word, use.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "fragment",
+  "text": "fragment.",
+  "asr": "Next word, fragment.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "have-a-run",
+  "text": "have a run.",
+  "asr": "Next word. Have a run.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "take-outside",
+  "text": "take something outside.",
+  "asr": "Next word, take something outside.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "it-takes-sb",
+  "text": "it takes somebody +.",
+  "asr": "Next word, it takes somebody plus.",
+  "wer": 0.333,
+  "dur": 1.24,
+  "bytes": 6552
+ },
+ {
+  "kind": "w",
+  "key": "play-basketball",
+  "text": "play basketball.",
+  "asr": "Next word, play basketball.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "the-answer-to",
+  "text": "the answer to.",
+  "asr": "Next word. The answer to.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "find-time-to-do-sth",
+  "text": "find time to do something.",
+  "asr": "Next word, find time to do something.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7656
+ },
+ {
+  "kind": "w",
+  "key": "breakfast",
+  "text": "breakfast.",
+  "asr": "Next word. Breakfast.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "game",
+  "text": "game.",
+  "asr": "Next word, game.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "be-part-of",
+  "text": "be part of.",
+  "asr": "Next word, be part of.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "keep-clean-and-tidy",
+  "text": "keep something clean and tidy.",
+  "asr": "Next word, keep something clean and tidy.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 8520
+ },
+ {
+  "kind": "w",
+  "key": "turn-to-sb-for-help",
+  "text": "turn to somebody for help.",
+  "asr": "Next word, turn to somebody for help.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "assign",
+  "text": "assign.",
+  "asr": "Next word, a sign.",
+  "wer": 2.0,
+  "dur": 0.7,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "insight",
+  "text": "insight.",
+  "asr": "Next word, insight.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "13-year-old",
+  "text": "13-year-old.",
+  "asr": "Next word, 13-year-old.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-that",
+  "text": "tell somebody that.",
+  "asr": "Next word. Tell somebody that.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "on-sunday",
+  "text": "on Sunday.",
+  "asr": "Next word, on Sunday.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "all-of-us",
+  "text": "all of us.",
+  "asr": "Next word. All of us.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "want-to-do-sth",
+  "text": "want to do something.",
+  "asr": "Next word. Wanna do something?",
+  "wer": 0.5,
+  "dur": 1.1,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "there-be",
+  "text": "there be.",
+  "asr": "Next word, there be.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "be-useful-to-sb",
+  "text": "be useful to somebody.",
+  "asr": "Next word, be useful to somebody.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 7176
+ },
+ {
+  "kind": "w",
+  "key": "show-one-s-thanks-to-sb",
+  "text": "show one's thanks to somebody.",
+  "asr": "Next word, show one's thanks to somebody.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 8328
+ },
+ {
+  "kind": "w",
+  "key": "depend-on-sb-sth-for-sth",
+  "text": "depend on somebody for something.",
+  "asr": "Next word, depend on somebody for something.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 9024
+ },
+ {
+  "kind": "w",
+  "key": "the-food-chain",
+  "text": "the food chain.",
+  "asr": "Next word, the food chain.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "carbon-dioxide",
+  "text": "carbon dioxide.",
+  "asr": "Next word, carbon dioxide.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "depend-on-for",
+  "text": "depend on something for.",
+  "asr": "Next word, depend on something for.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6288
+ },
+ {
+  "kind": "w",
+  "key": "an-important-part-of",
+  "text": "an important part of.",
+  "asr": "Next word, an important part of.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "cover-the-soil",
+  "text": "cover the soil.",
+  "asr": "Next word, cover the soil.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "stop-the-wind",
+  "text": "stop the wind.",
+  "asr": "Next word, stop the wind.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "be-glad-that",
+  "text": "be glad that.",
+  "asr": "Next word. Be glad that.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-how-to-do-sth",
+  "text": "tell somebody how to do something.",
+  "asr": "Next word, tell somebody how to do something.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8184
+ },
+ {
+  "kind": "w",
+  "key": "learn-a-lot",
+  "text": "learn a lot.",
+  "asr": "Next word, learn a lot.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "listen-to-a-speech",
+  "text": "listen to a speech.",
+  "asr": "Next word, listen to a speech.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5928
+ },
+ {
+  "kind": "s",
+  "key": "ff40723f",
+  "text": "The Bear family is a warm and happy family.",
+  "asr": "The Bear family is a warm and happy family.",
+  "wer": 0.0,
+  "dur": 2.79,
+  "bytes": 12792
+ },
+ {
+  "kind": "s",
+  "key": "87c3f373",
+  "text": "There are four members in the family: Mama Bear, Papa Bear, Brother Bear and Sister Bear.",
+  "asr": "There are four members in the family. Mama Bear, Papa Bear, Brother Bear, and Sister Bear.",
+  "wer": 0.0,
+  "dur": 5.42,
+  "bytes": 24408
+ },
+ {
+  "kind": "s",
+  "key": "4b1952da",
+  "text": "Every year, the new term comes soon.",
+  "asr": "Every year, the new term comes soon.",
+  "wer": 0.0,
+  "dur": 2.16,
+  "bytes": 10032
+ },
+ {
+  "kind": "s",
+  "key": "a97ba9d6",
+  "text": "One evening during dinner, Papa looks at Brother and asks, \"Are you ready to go back to school?\"",
+  "asr": "One evening during dinner, Papa looks at Brother and asks, are you ready to go back to school?",
+  "wer": 0.0,
+  "dur": 5.37,
+  "bytes": 24576
+ },
+ {
+  "kind": "s",
+  "key": "a8763246",
+  "text": "\"Yes, Papa. I'm ready,\" Brother answers with a smile.",
+  "asr": "Yes, Papa, I'm ready. Brother answers with a smile.",
+  "wer": 0.0,
+  "dur": 3.29,
+  "bytes": 15120
+ },
+ {
+  "kind": "s",
+  "key": "9b8ef774",
+  "text": "Mama turns to Sister.",
+  "asr": "Mama turns to sister.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 8016
+ },
+ {
+  "kind": "s",
+  "key": "aa130b3b",
+  "text": "\"Little one, you will begin your kindergarten life soon.",
+  "asr": "Little One, you will begin your kindergarten life soon.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "69022385",
+  "text": "Tomorrow I will take you to the school and meet your new teacher, Miss Honeybear.\"",
+  "asr": "Tomorrow I will take you to the school and meet your new teacher, Miss Hunnabear.",
+  "wer": 0.067,
+  "dur": 4.14,
+  "bytes": 19152
+ },
+ {
+  "kind": "s",
+  "key": "c594e4ca",
+  "text": "Sister's eyes light up.",
+  "asr": "Sisters' eyes light up.",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 7704
+ },
+ {
+  "kind": "s",
+  "key": "e02dde57",
+  "text": "\"Mama, what is kindergarten like?",
+  "asr": "Mama, what is kindergarten like?",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "274fd42f",
+  "text": "Will it be fun?\"",
+  "asr": "Will it be fun?",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5208
+ },
+ {
+  "kind": "s",
+  "key": "797c2a4e",
+  "text": "\"You will find it out tomorrow,\" Mama smiles.",
+  "asr": "You will find it out tomorrow. Mama smiles.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11448
+ },
+ {
+  "kind": "s",
+  "key": "633e2b5f",
+  "text": "The next morning, Mama and Sister go to Bear Country School.",
+  "asr": "The next morning, mama and sister go to bear country school.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 15696
+ },
+ {
+  "kind": "s",
+  "key": "fb37ff40",
+  "text": "Miss Honeybear waits for them at the classroom door.",
+  "asr": "Miss Honeybear waits for them at the classroom door.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13128
+ },
+ {
+  "kind": "s",
+  "key": "27672830",
+  "text": "\"Hello, Sister Bear! Welcome to our class,\" says Miss Honeybear.",
+  "asr": "Hello, Sister Bear. Welcome to our class, says Miss Honey Bear.",
+  "wer": 0.2,
+  "dur": 3.93,
+  "bytes": 18072
+ },
+ {
+  "kind": "s",
+  "key": "bca3eb89",
+  "text": "\"Shall I show you around our classroom?\"",
+  "asr": "Shall I show you around our classroom?",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9072
+ },
+ {
+  "kind": "s",
+  "key": "928cfc18",
+  "text": "Sister looks around.",
+  "asr": "Sister looks around.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7176
+ },
+ {
+  "kind": "s",
+  "key": "942e2e78",
+  "text": "The classroom is bright and tidy.",
+  "asr": "The classroom is bright and tidy.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 8976
+ },
+ {
+  "kind": "s",
+  "key": "76174c00",
+  "text": "Lots of yellow tables and chairs stand by the window.",
+  "asr": "Lots of yellow tables and chairs stand by the window.",
+  "wer": 0.0,
+  "dur": 3.21,
+  "bytes": 15888
+ },
+ {
+  "kind": "s",
+  "key": "19beb868",
+  "text": "\"That's great! I love yellow best,\" Sister thinks.",
+  "asr": "That's great, I love yellow best, sister thinks.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 13320
+ },
+ {
+  "kind": "s",
+  "key": "b496b7ba",
+  "text": "\"What activities can we do in class?\" Sister asks softly.",
+  "asr": "What activities can we do in class? Sister asks softly.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 17064
+ },
+ {
+  "kind": "s",
+  "key": "ad525840",
+  "text": "\"We read picture books, sing songs and play interesting games,\" Miss Honeybear tells her.",
+  "asr": "We read picture books, sing songs, and play interesting games. Ms. Honeybear tells her.",
+  "wer": 0.071,
+  "dur": 5.3,
+  "bytes": 24360
+ },
+ {
+  "kind": "s",
+  "key": "2e96a34a",
+  "text": "Sister feels so excited.",
+  "asr": "Sister feels so excited.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8112
+ },
+ {
+  "kind": "s",
+  "key": "a94349f4",
+  "text": "She loves all of those activities.",
+  "asr": "She loves all of those activities.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "daab4916",
+  "text": "Soon it is time to leave.",
+  "asr": "Soon it is time to leave.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7536
+ },
+ {
+  "kind": "s",
+  "key": "30950e73",
+  "text": "On their way home, Sister keeps thinking: \"Maybe kindergarten is a wonderful new start.\"",
+  "asr": "On their way home, Sister keeps thinking, maybe kindergarten is a wonderful new start.",
+  "wer": 0.0,
+  "dur": 5.07,
+  "bytes": 23160
+ },
+ {
+  "kind": "s",
+  "key": "ae0fedeb",
+  "text": "\"I have no time to learn English,\" Robert says.",
+  "asr": "I have no time to learn English, Robert says.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "878c0e73",
+  "text": "\"You can use fragments of time.",
+  "asr": "You can use fragments of time.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "f2ecde3f",
+  "text": "We have ten minutes now before breakfast.",
+  "asr": "We have 10 minutes now before breakfast.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "c79473e8",
+  "text": "Why not begin?\" his brother Frank says.",
+  "asr": "Why not begin, his brother Frank says.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 12096
+ },
+ {
+  "kind": "s",
+  "key": "c472a111",
+  "text": "\"But I must have a run with my dog now,\" Robert answers and takes his dog outside.",
+  "asr": "But I must have a run with my dog now.\" Robert answers and takes his dog outside.",
+  "wer": 0.0,
+  "dur": 4.97,
+  "bytes": 22944
+ },
+ {
+  "kind": "s",
+  "key": "746eed28",
+  "text": "After breakfast, the two boys walk to school.",
+  "asr": "After breakfast, the two boys walked to school.",
+  "wer": 0.125,
+  "dur": 2.66,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "b93f27fd",
+  "text": "It takes them 15 minutes.",
+  "asr": "It takes them 15 minutes.",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "dbf9069d",
+  "text": "On their way, Frank begins to recite English words.",
+  "asr": "On their way, Frank begins to recite English words.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14688
+ },
+ {
+  "kind": "s",
+  "key": "63988f3b",
+  "text": "But Robert just sings happily.",
+  "asr": "But Robert just sings happily.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "99ee7567",
+  "text": "\"Let's play basketball,\" some friends say after school.",
+  "asr": "Let's play basketball, some friends say after school.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 15072
+ },
+ {
+  "kind": "s",
+  "key": "acf8ce4b",
+  "text": "Robert runs after them.",
+  "asr": "Robert runs after them.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 8040
+ },
+ {
+  "kind": "s",
+  "key": "f6364484",
+  "text": "Frank spends 30 minutes reading English.",
+  "asr": "Frank spends 30 minutes reading English.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "4021cf87",
+  "text": "Then he plays basketball with them.",
+  "asr": "Then he plays basketball with them.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9552
+ },
+ {
+  "kind": "s",
+  "key": "124aa590",
+  "text": "The two boys are tired at night and go to bed early.",
+  "asr": "The two boys are tired at night and go to bed early.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "f2454b39",
+  "text": "The next day, Frank knows all the answers to the English questions.",
+  "asr": "The next day, Frank knows all the answers to the English questions.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 19008
+ },
+ {
+  "kind": "s",
+  "key": "ce4d1ec2",
+  "text": "He is excellent.",
+  "asr": "He is excellent.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5688
+ },
+ {
+  "kind": "s",
+  "key": "e05e0bb4",
+  "text": "But Robert doesn't.",
+  "asr": "But Robert doesn't.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6024
+ },
+ {
+  "kind": "s",
+  "key": "0a77a0d4",
+  "text": "\"How do you find time to learn English, Frank?\" he asks.",
+  "asr": "How do you find time to learn English Frank? He asks.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "357e9947",
+  "text": "\"I have 10 minutes before breakfast and 15 minutes when I walk to school.",
+  "asr": "I have 10 minutes before breakfast and 15 minutes when I walk to school.",
+  "wer": 0.0,
+  "dur": 4.19,
+  "bytes": 19992
+ },
+ {
+  "kind": "s",
+  "key": "d7c2675b",
+  "text": "I have 30 minutes before the basketball game.",
+  "asr": "I have 30 minutes before the basketball game.",
+  "wer": 0.0,
+  "dur": 2.63,
+  "bytes": 12504
+ },
+ {
+  "kind": "s",
+  "key": "0a50b5e4",
+  "text": "I'm trying to make use of every minute,\" Frank answers.",
+  "asr": "I'm trying to make use of every minute, Frank answers.",
+  "wer": 0.0,
+  "dur": 3.14,
+  "bytes": 15936
+ },
+ {
+  "kind": "s",
+  "key": "ddeea834",
+  "text": "Doing housework is part of family life.",
+  "asr": "Doing housework is part of family life.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "cb780e83",
+  "text": "Some parents don't ask their kids to help with housework because they want them to spend more time studying.",
+  "asr": "Some parents don't ask their kids to help with housework because they want them to spend more time studying.",
+  "wer": 0.0,
+  "dur": 5.73,
+  "bytes": 26712
+ },
+ {
+  "kind": "s",
+  "key": "b134c508",
+  "text": "Other parents teach children to do housework, because it helps them learn to do things on their own.",
+  "asr": "Other parents teach children to do housework because it helps them learn to do things on their own.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 25368
+ },
+ {
+  "kind": "s",
+  "key": "8e43b5e3",
+  "text": "Then here comes the question: △.",
+  "asr": "Then here comes the question.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "f316e4aa",
+  "text": "My answer is yes and here are my reasons.",
+  "asr": "My answer is yes, and here are my reasons.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "d28bdc57",
+  "text": "First, doing housework teaches kids useful life skills.",
+  "asr": "First, doing housework teaches kids useful life skills.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "201cbe5e",
+  "text": "Kids can't easily learn these skills at school, so housework is quite helpful for them.",
+  "asr": "Kids can't easily learn these skills at school, so housework is quite helpful for them.",
+  "wer": 0.0,
+  "dur": 4.74,
+  "bytes": 22464
+ },
+ {
+  "kind": "s",
+  "key": "04050972",
+  "text": "Second, when kids do housework, they learn to be responsible and independent.",
+  "asr": "Second, when kids do housework, they learn to be responsible and independent.",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 21600
+ },
+ {
+  "kind": "s",
+  "key": "9faf6f6c",
+  "text": "Every family member should help keep the house clean and tidy.",
+  "asr": "Every family member should help keep the house clean and tidy.",
+  "wer": 0.0,
+  "dur": 3.32,
+  "bytes": 16272
+ },
+ {
+  "kind": "s",
+  "key": "df09f424",
+  "text": "If kids can finish tasks by themselves, they won't always turn to parents for help.",
+  "asr": "If kids can finish tasks by themselves, they won't always turn to parents for help.",
+  "wer": 0.0,
+  "dur": 4.86,
+  "bytes": 22488
+ },
+ {
+  "kind": "s",
+  "key": "1771c69c",
+  "text": "Third, doing housework helps kids understand their parents better.",
+  "asr": "Third, doing housework helps kids understand their parents better.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 17232
+ },
+ {
+  "kind": "s",
+  "key": "f0cf98a6",
+  "text": "Many kids think they will know how tiring their parents' work is.",
+  "asr": "Many kids think they will know how tiring their parents' work is.",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 16584
+ },
+ {
+  "kind": "s",
+  "key": "e4986cc9",
+  "text": "In fact, assigning kids housework helps the insight come quickly.",
+  "asr": "In fact, assigning kids housework helps the insight come quickly.",
+  "wer": 0.0,
+  "dur": 3.83,
+  "bytes": 18168
+ },
+ {
+  "kind": "s",
+  "key": "5fa619e3",
+  "text": "Lastly, doing housework helps kids learn to make better plans.",
+  "asr": "Lastly, doing housework helps kids learn to make better plans.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 16896
+ },
+ {
+  "kind": "s",
+  "key": "bd150866",
+  "text": "When kids have homework, housework and free-time activities in a day, they have to decide what to do first.",
+  "asr": "When kids have homework, housework, and free time activities in a day, they have to decide what to do first.",
+  "wer": 0.0,
+  "dur": 6.31,
+  "bytes": 29208
+ },
+ {
+  "kind": "s",
+  "key": "2027a6b2",
+  "text": "This helps them improve their planning skills.",
+  "asr": "This helps them improve their planning skills.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11784
+ },
+ {
+  "kind": "s",
+  "key": "d94b985b",
+  "text": "Schoolwork is important, but kids don't need to study all day.",
+  "asr": "Schoolwork is important, but kids don't need to study all day.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17280
+ },
+ {
+  "kind": "s",
+  "key": "c5b36146",
+  "text": "There are simple housework tasks for kids of different ages.",
+  "asr": "There are simple housework tasks for kids of different ages.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 16224
+ },
+ {
+  "kind": "s",
+  "key": "2e25ebe8",
+  "text": "Doing housework helps children grow up and pick up practical skills.",
+  "asr": "Doing housework helps children grow up and pick up practical skills.",
+  "wer": 0.0,
+  "dur": 4.01,
+  "bytes": 18264
+ },
+ {
+  "kind": "s",
+  "key": "97ddbe67",
+  "text": "George is a 13-year-old boy.",
+  "asr": "George is a 13-year-old boy.",
+  "wer": 0.0,
+  "dur": 2.08,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "b4a4d6d7",
+  "text": "He is an excellent student at school.",
+  "asr": "He is an excellent student at school.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "8affc690",
+  "text": "His favourite subject is Chinese because he thinks it is interesting.",
+  "asr": "His favorite subject is Chinese because he thinks it is interesting.",
+  "wer": 0.091,
+  "dur": 3.83,
+  "bytes": 18576
+ },
+ {
+  "kind": "s",
+  "key": "f7dd6168",
+  "text": "He wants to be a writer (write) in the future.",
+  "asr": "He wants to be a writer right in the future.",
+  "wer": 0.1,
+  "dur": 2.5,
+  "bytes": 12000
+ },
+ {
+  "kind": "s",
+  "key": "24b01d0d",
+  "text": "In class, George's Chinese teacher talks (talk) about a writing competition.",
+  "asr": "In class, George's Chinese teacher talks, talk about a writing competition.",
+  "wer": 0.0,
+  "dur": 4.74,
+  "bytes": 22320
+ },
+ {
+  "kind": "s",
+  "key": "8e12fdb0",
+  "text": "She wants her students to write stories (story) for it.",
+  "asr": "She wants her students to write stories, story for it.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "575da9c7",
+  "text": "George is interested (interest) in writing.",
+  "asr": "George is interested in interest in writing.",
+  "wer": 0.167,
+  "dur": 2.47,
+  "bytes": 13200
+ },
+ {
+  "kind": "s",
+  "key": "5311b750",
+  "text": "Soon he writes an exciting (excite) story and gives it to his teacher.",
+  "asr": "Soon he writes an exciting, excite story and gives it to his teacher.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18744
+ },
+ {
+  "kind": "s",
+  "key": "d54687ad",
+  "text": "After a week, the teacher tells (tell) George that he wins the competition.",
+  "asr": "After a week, the teacher tells, tell George that he wins the competition.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 21216
+ },
+ {
+  "kind": "s",
+  "key": "3f7add8c",
+  "text": "George's classmates ask him (he) how to write a good story.",
+  "asr": "George's classmates ask him, he, how to write a good story.",
+  "wer": 0.0,
+  "dur": 3.53,
+  "bytes": 16728
+ },
+ {
+  "kind": "s",
+  "key": "3658c1ee",
+  "text": "George says, \"If you come to my house on Sunday, I will teach you how to write it.\"",
+  "asr": "George says, if you come to my house on Sunday, I will teach you how to write it.",
+  "wer": 0.0,
+  "dur": 4.47,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "7ef2832a",
+  "text": "His (he) classmates are happy and they say, \"All of us want to go (go)!\"",
+  "asr": "His he classmates are happy, and they say, all of us want to go go.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 18648
+ },
+ {
+  "kind": "s",
+  "key": "cdf8eda3",
+  "text": "On Sunday, there are (be) about twenty children in George's house.",
+  "asr": "On Sunday, there are be about 20 children in George's house.",
+  "wer": 0.0,
+  "dur": 3.73,
+  "bytes": 17472
+ },
+ {
+  "kind": "s",
+  "key": "78f75cfc",
+  "text": "Then George decides to start a writing club.",
+  "asr": "Then George decides to start a writing club.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "ff208959",
+  "text": "His classmates think the club is useful (use) to them.",
+  "asr": "His classmates think the club is useful, use to them.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 15120
+ },
+ {
+  "kind": "s",
+  "key": "9fbd03af",
+  "text": "They show their thanks to George.",
+  "asr": "They show their thanks to George.",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8448
+ },
+ {
+  "kind": "s",
+  "key": "77253453",
+  "text": "The Importance of Plants.",
+  "asr": "the importance of plants.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7224
+ },
+ {
+  "kind": "s",
+  "key": "a74fb93e",
+  "text": "As we all know, plants are very important for humans, animals and the environment.",
+  "asr": "As we all know, plants are very important for humans, animals, and the environment.",
+  "wer": 0.0,
+  "dur": 5.1,
+  "bytes": 23400
+ },
+ {
+  "kind": "s",
+  "key": "21ffddd1",
+  "text": "First, plants meet our needs.",
+  "asr": "First, plants meet our needs.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 9024
+ },
+ {
+  "kind": "s",
+  "key": "3db3d408",
+  "text": "We depend on them for food, clothes and medicine.",
+  "asr": "We depend on them for food, clothes, and medicine.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14448
+ },
+ {
+  "kind": "s",
+  "key": "3e412937",
+  "text": "Second, plants help animals.",
+  "asr": "Second, plants help animals.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 8832
+ },
+ {
+  "kind": "s",
+  "key": "38ef313c",
+  "text": "Many animals live in the forest and eat fruit from the trees, so plants are an important part of the food chain.",
+  "asr": "Many animals live in the forest and eat fruit from the trees, so plants are an important part of the food chain.",
+  "wer": 0.0,
+  "dur": 6.51,
+  "bytes": 30384
+ },
+ {
+  "kind": "s",
+  "key": "9ef78eb8",
+  "text": "Finally, plants protect our environment.",
+  "asr": "Finally, plants protect our environment.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 11592
+ },
+ {
+  "kind": "s",
+  "key": "e2209aae",
+  "text": "They clean the air, cover the soil and stop the wind.",
+  "asr": "They clean the air, cover the soil, and stop the wind.",
+  "wer": 0.0,
+  "dur": 2.85,
+  "bytes": 13464
+ },
+ {
+  "kind": "s",
+  "key": "43c0464f",
+  "text": "They also take in carbon dioxide and give out oxygen.",
+  "asr": "They also take in carbon dioxide and give out oxygen.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16464
+ },
+ {
+  "kind": "s",
+  "key": "e89d15f3",
+  "text": "In a word, plants are our good friends.",
+  "asr": "In a word, plants are our good friends.",
+  "wer": 0.0,
+  "dur": 2.13,
+  "bytes": 9936
+ },
+ {
+  "kind": "s",
+  "key": "fb0c5d6a",
+  "text": "Let's protect them together!",
+  "asr": "Let's protect them together.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 8184
+ },
+ {
+  "kind": "s",
+  "key": "08b11a9f",
+  "text": "Dear Mike.",
+  "asr": "Dear Mike",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4200
+ },
+ {
+  "kind": "s",
+  "key": "fbd8581f",
+  "text": "I'm glad that you are interested in the \"Exploring Plants on Campus\" activity at our school.",
+  "asr": "I'm glad that you are interested in the exploring plants on campus, activity at our school.",
+  "wer": 0.0,
+  "dur": 5.19,
+  "bytes": 24816
+ },
+ {
+  "kind": "s",
+  "key": "e755c8c1",
+  "text": "Here are some details.",
+  "asr": "Here are some details.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6984
+ },
+ {
+  "kind": "s",
+  "key": "8a7f0930",
+  "text": "On September 22nd, we first walked around the campus to learn about the plants at school.",
+  "asr": "On September 22nd, we first walked around the campus to learn about the plants at school.",
+  "wer": 0.0,
+  "dur": 5.54,
+  "bytes": 26424
+ },
+ {
+  "kind": "s",
+  "key": "d806781d",
+  "text": "We wrote down their names and took photos.",
+  "asr": "We wrote down their names and took photos.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "3a077954",
+  "text": "Then we listened to a speech about different kinds of plants.",
+  "asr": "Then we listen to a speech about different kinds of plants.",
+  "wer": 0.091,
+  "dur": 3.21,
+  "bytes": 15192
+ },
+ {
+  "kind": "s",
+  "key": "ba2ad1e2",
+  "text": "The speaker told us how to take care of them.",
+  "asr": "The speaker told us how to take care of them.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11064
+ },
+ {
+  "kind": "s",
+  "key": "ad34b7ce",
+  "text": "After that, we visited the plant exhibition and saw many beautiful flowers and leaves.",
+  "asr": "After that, we visited the plant exhibition and saw many beautiful flowers and leaves.",
+  "wer": 0.0,
+  "dur": 5.16,
+  "bytes": 24960
+ },
+ {
+  "kind": "s",
+  "key": "f53ceb93",
+  "text": "This activity was meaningful.",
+  "asr": "This activity was meaningful.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "3697d368",
+  "text": "I not only learned a lot about plants but also realized that we should protect them.",
+  "asr": "I not only learned a lot about plants, but also realized that we should protect them.",
+  "wer": 0.0,
+  "dur": 4.83,
+  "bytes": 23472
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
