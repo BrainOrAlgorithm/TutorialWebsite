@@ -1,0 +1,2144 @@
+[
+ {
+  "kind": "w",
+  "key": "travel-by-plane",
+  "text": "travel by plane.",
+  "asr": "Next word, travel by plane.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "black-tea",
+  "text": "black tea.",
+  "asr": "Next word, black tea.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "culture-festival",
+  "text": "culture festival.",
+  "asr": "Next word, Culture Festival.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
+  "key": "nursing-home",
+  "text": "nursing home.",
+  "asr": "Next word, nursing home.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "build-connections-with",
+  "text": "build connections with.",
+  "asr": "Next word, build connections with.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6984
+ },
+ {
+  "kind": "w",
+  "key": "no-one-else",
+  "text": "no one else.",
+  "asr": "Next word, no one else.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "common-ground",
+  "text": "common ground.",
+  "asr": "Next word, common ground.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "learn-from-each-other",
+  "text": "learn from each other.",
+  "asr": "Next word, learn from each other.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "it-s-hard-for-sb-to-do-sth",
+  "text": "It's hard for somebody to do something.",
+  "asr": "Next word. It's hard for somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 10344
+ },
+ {
+  "kind": "w",
+  "key": "14-year-old",
+  "text": "14-year-old.",
+  "asr": "Next word. 14 year old.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "caf",
+  "text": "café.",
+  "asr": "Next word, cafe.",
+  "wer": 1.0,
+  "dur": 0.71,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "get-the-word-out",
+  "text": "get the word out.",
+  "asr": "Next word. Get the word out.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "planning",
+  "text": "planning.",
+  "asr": "Next word, planning.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "white-paper",
+  "text": "white paper.",
+  "asr": "Next word, white paper.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "put-at-risk",
+  "text": "put something at risk.",
+  "asr": "Next word. Put something at risk.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "personal-experience",
+  "text": "personal experience.",
+  "asr": "Next word, personal experience.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6432
+ },
+ {
+  "kind": "w",
+  "key": "one-of-the-most-adj-n",
+  "text": "one of the most + adj.",
+  "asr": "Next word, one of the most plus edge.",
+  "wer": 0.4,
+  "dur": 1.37,
+  "bytes": 7176
+ },
+ {
+  "kind": "w",
+  "key": "explorer",
+  "text": "explorer.",
+  "asr": "Next word, explorer.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "rise-up",
+  "text": "rise up.",
+  "asr": "Next word. Rise up.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "wash-away",
+  "text": "wash away.",
+  "asr": "Next word, wash away.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "from-above",
+  "text": "from above.",
+  "asr": "Next word, from above.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "blow-over",
+  "text": "blow over.",
+  "asr": "Next word, blow over.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "visitor-centre",
+  "text": "visitor centre.",
+  "asr": "Next word, Visitor Center.",
+  "wer": 0.5,
+  "dur": 1.0,
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "natural-wonder",
+  "text": "natural wonder.",
+  "asr": "Next word, natural wonder.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5424
+ },
+ {
+  "kind": "w",
+  "key": "just-as-much",
+  "text": "just as much.",
+  "asr": "Next word. Just as much.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "believable",
+  "text": "believable.",
+  "asr": "Next word, believable.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "feel-about",
+  "text": "feel about.",
+  "asr": "Next word, feel about.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "positively",
+  "text": "positively.",
+  "asr": "Next word, positively.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "illustrator",
+  "text": "illustrator.",
+  "asr": "Next word, Illustrator.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "go-together-with",
+  "text": "go together with.",
+  "asr": "Next word, go together with.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "visual",
+  "text": "visual.",
+  "asr": "Next word, visual.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "noticeable",
+  "text": "noticeable.",
+  "asr": "Next word, noticeable.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "be-asked-to-do-sth",
+  "text": "be asked to do something.",
+  "asr": "Next word, be asked to do something.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6840
+ },
+ {
+  "kind": "w",
+  "key": "be-told-not-to-do-sth",
+  "text": "be told not to do something.",
+  "asr": "Next word. Be told not to do something.",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 7824
+ },
+ {
+  "kind": "w",
+  "key": "caffeine",
+  "text": "caffeine.",
+  "asr": "Next word, caffeine.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "rested",
+  "text": "rested.",
+  "asr": "Next word. Rested.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "negatively",
+  "text": "negatively.",
+  "asr": "Next word. Negatively.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "have-a-positive-effect-on",
+  "text": "have a positive effect on.",
+  "asr": "Next word. Have a positive effect on.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 7560
+ },
+ {
+  "kind": "w",
+  "key": "be-known-to-do-sth",
+  "text": "be known to do something.",
+  "asr": "Next word, be known to do something.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6360
+ },
+ {
+  "kind": "w",
+  "key": "restful",
+  "text": "restful.",
+  "asr": "Next word, restful.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "physical-book",
+  "text": "physical book.",
+  "asr": "Next word, physical book.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "class-meeting",
+  "text": "class meeting.",
+  "asr": "Next word, class meeting.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "be-going-to-do-sth",
+  "text": "be going to do something.",
+  "asr": "Next word, be going to do something.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6720
+ },
+ {
+  "kind": "w",
+  "key": "pipa",
+  "text": "pipa.",
+  "asr": "Next word, PIPA.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "kung-fu",
+  "text": "kung fu.",
+  "asr": "Next word, kung fu.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "sounds-great",
+  "text": "Sounds great.",
+  "asr": "Next word, sounds great.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "retire-from",
+  "text": "retire from.",
+  "asr": "Next word, retire from.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "year-after-year",
+  "text": "year after year.",
+  "asr": "Next word, year after year.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5304
+ },
+ {
+  "kind": "w",
+  "key": "get-busy-doing-sth",
+  "text": "get busy doing something.",
+  "asr": "Next word, get busy doing something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7176
+ },
+ {
+  "kind": "w",
+  "key": "for-years",
+  "text": "for years.",
+  "asr": "Next word. For years.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "stimulate",
+  "text": "stimulate.",
+  "asr": "Next word. Stimulate.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "begin-to-do-sth",
+  "text": "begin to do something.",
+  "asr": "Next word, begin to do something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6408
+ },
+ {
+  "kind": "w",
+  "key": "be-heavy-with",
+  "text": "be heavy with.",
+  "asr": "Next word. Be heavy with.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "hard-time",
+  "text": "hard time.",
+  "asr": "Next word, hard time.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "grow-stronger",
+  "text": "grow stronger.",
+  "asr": "Next word, grow stronger.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "venezuelan",
+  "text": "Venezuelan.",
+  "asr": "Next word, Venezuelan.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "have-a-special-love-for",
+  "text": "have a special love for.",
+  "asr": "Next word, have a special love for.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6984
+ },
+ {
+  "kind": "w",
+  "key": "comedy",
+  "text": "comedy.",
+  "asr": "Next word, comedy.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "not-a-word",
+  "text": "not something a word.",
+  "asr": "Next word, not something a word.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "be-like",
+  "text": "be like.",
+  "asr": "Next word, be like.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "be-amazed-at",
+  "text": "be amazed at.",
+  "asr": "Next word, be amazed at.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "wordplay",
+  "text": "wordplay.",
+  "asr": "Next word, wordplay.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "determine-to-do-sth",
+  "text": "determine to do something.",
+  "asr": "Next word, determine to do something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7200
+ },
+ {
+  "kind": "w",
+  "key": "spanish",
+  "text": "Spanish.",
+  "asr": "Next word, Spanish.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "determine-to-do",
+  "text": "determine to do.",
+  "asr": "Next word. Determined to do.",
+  "wer": 0.333,
+  "dur": 1.04,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "what-s-the-matter-with",
+  "text": "What's the matter with something?",
+  "asr": "Next word, what's the matter with something?",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7776
+ },
+ {
+  "kind": "w",
+  "key": "cheer-oneself-up",
+  "text": "cheer oneself up.",
+  "asr": "Next word. Cheer oneself up.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "go-running",
+  "text": "go running.",
+  "asr": "Next word, go running.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "light-music",
+  "text": "light music.",
+  "asr": "Next word, light music.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "calm-sb-down",
+  "text": "calm somebody down.",
+  "asr": "Next word, calm somebody down.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "smile-at-life",
+  "text": "smile at life.",
+  "asr": "Next word, smile at life.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "forget-one-s-worries",
+  "text": "forget one's worries.",
+  "asr": "Next word. Forget one's worries.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6432
+ },
+ {
+  "kind": "s",
+  "key": "ae711c6c",
+  "text": "Talk About Your HOBBIES!",
+  "asr": "Talk about your hobbies.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6816
+ },
+ {
+  "kind": "s",
+  "key": "0b609221",
+  "text": "(HOME . ABOUT . POSTS . CONTACT).",
+  "asr": "Home about posts contact.",
+  "wer": 0.0,
+  "dur": 2.14,
+  "bytes": 10488
+ },
+ {
+  "kind": "s",
+  "key": "4e90c0b2",
+  "text": "FOLLOW YOUR HEART!",
+  "asr": "Follow your heart.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 5832
+ },
+ {
+  "kind": "s",
+  "key": "413b839e",
+  "text": "Share your hobbies!",
+  "asr": "Share your hobbies.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5448
+ },
+ {
+  "kind": "s",
+  "key": "2e24bb3d",
+  "text": "Let others know what you enjoy doing.",
+  "asr": "Let others know what you enjoy doing.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 10296
+ },
+ {
+  "kind": "s",
+  "key": "9459fd14",
+  "text": "It's a great way to build connections with people.",
+  "asr": "It's a great way to build connections with people.",
+  "wer": 0.0,
+  "dur": 2.46,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "26959e8c",
+  "text": "Be creative!",
+  "asr": "Be creative.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5088
+ },
+ {
+  "kind": "s",
+  "key": "84a2b7b4",
+  "text": "Your hobbies show who you are.",
+  "asr": "Your hobbies show who you are.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7248
+ },
+ {
+  "kind": "s",
+  "key": "5b213fdd",
+  "text": "No one else can do things exactly like you.",
+  "asr": "No one else can do things exactly like you.",
+  "wer": 0.0,
+  "dur": 2.4,
+  "bytes": 12360
+ },
+ {
+  "kind": "s",
+  "key": "5545f209",
+  "text": "Dress for your hobbies!",
+  "asr": "Dress for your hobbies.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6120
+ },
+ {
+  "kind": "s",
+  "key": "35253cba",
+  "text": "Wear clothes that make you feel comfortable and confident while doing what you love.",
+  "asr": "Wear clothes that make you feel comfortable and confident while doing what you love.",
+  "wer": 0.0,
+  "dur": 4.57,
+  "bytes": 22104
+ },
+ {
+  "kind": "s",
+  "key": "7849d288",
+  "text": "Write about your experiences, or add pictures to record your hobbies and progress!",
+  "asr": "Write about your experiences, or add pictures to record your hobbies in progress.",
+  "wer": 0.077,
+  "dur": 4.65,
+  "bytes": 21768
+ },
+ {
+  "kind": "s",
+  "key": "54480932",
+  "text": "Sarah Green, an expert:.",
+  "asr": "Sarah Green, an expert.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8064
+ },
+ {
+  "kind": "s",
+  "key": "e30d0d3c",
+  "text": "Here are some useful tips from Sarah.",
+  "asr": "Here are some useful tips from Sarah.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10296
+ },
+ {
+  "kind": "s",
+  "key": "96ce415e",
+  "text": "Remember, everyone has different talents and interests.",
+  "asr": "Remember, everyone has different talents and interests.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14592
+ },
+ {
+  "kind": "s",
+  "key": "9cffb8cb",
+  "text": "Accept what makes you different!",
+  "asr": "Accept what makes you different.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 8592
+ },
+ {
+  "kind": "s",
+  "key": "48090632",
+  "text": "The world is more interesting because we all have different hobbies.",
+  "asr": "The world is more interesting, because we all have different hobbies.",
+  "wer": 0.0,
+  "dur": 3.73,
+  "bytes": 17856
+ },
+ {
+  "kind": "s",
+  "key": "0f68e869",
+  "text": "Respect and understand the hobbies of others.",
+  "asr": "respect, and understand the hobbies of others.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 13008
+ },
+ {
+  "kind": "s",
+  "key": "6af6721f",
+  "text": "Though we have different interests, we can still find common ground and learn from each other!",
+  "asr": "Though we have different interests, we can still find common ground and learn from each other.",
+  "wer": 0.0,
+  "dur": 4.75,
+  "bytes": 23184
+ },
+ {
+  "kind": "s",
+  "key": "3358b20f",
+  "text": "Stray animals may look cute, but life is often dangerous for them.",
+  "asr": "Stray animals may look cute, but life is often dangerous for them.",
+  "wer": 0.0,
+  "dur": 4.1,
+  "bytes": 19512
+ },
+ {
+  "kind": "s",
+  "key": "695750de",
+  "text": "Most of them suffer from hunger, bad weather or illness on the street all year round.",
+  "asr": "Most of them suffer from hunger, bad weather or illness on the street all year round.",
+  "wer": 0.0,
+  "dur": 4.86,
+  "bytes": 22584
+ },
+ {
+  "kind": "s",
+  "key": "51c97a65",
+  "text": "It's hard for them to find enough food and safe places to rest.",
+  "asr": "It's hard for them to find enough food and safe places to rest.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 18648
+ },
+ {
+  "kind": "s",
+  "key": "ee241967",
+  "text": "Luckily, many people, like a 14-year-old student, Zhu Shangyan from Suzhou, are trying to make a difference to these animals.",
+  "asr": "Luckily, many people, like a 14-year-old student, Zhu Xiangyan from Suzhou, are trying to make a difference to these animals.",
+  "wer": 0.045,
+  "dur": 7.59,
+  "bytes": 34728
+ },
+ {
+  "kind": "s",
+  "key": "8fd703f1",
+  "text": "Lately, she held a charity sale at her school to help stray animals.",
+  "asr": "Lately, she held a charity sale at her school to help stray animals.",
+  "wer": 0.0,
+  "dur": 3.82,
+  "bytes": 18336
+ },
+ {
+  "kind": "s",
+  "key": "a7a0619b",
+  "text": "The event was a big success.",
+  "asr": "The event was a big success.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8544
+ },
+ {
+  "kind": "s",
+  "key": "514a4f54",
+  "text": "It raised 15,000 yuan and collected lots of pet food and medicine.",
+  "asr": "It raised 15,000 yuan and collected lots of pet food and medicine.",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 22392
+ },
+ {
+  "kind": "s",
+  "key": "bdf72546",
+  "text": "All of these were given to the Suzhou Small Animal Protection Association (SSAPA).",
+  "asr": "All of these were given to the Suzhou Small Animal Protection Association, SSAPA.",
+  "wer": 0.0,
+  "dur": 5.66,
+  "bytes": 25992
+ },
+ {
+  "kind": "s",
+  "key": "d646b480",
+  "text": "The idea came from her own personal experience.",
+  "asr": "The idea came from her own personal experience.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13224
+ },
+ {
+  "kind": "s",
+  "key": "5bdac2d0",
+  "text": "She once visited a special cat café.",
+  "asr": "She once visited a special cat cafe.",
+  "wer": 0.143,
+  "dur": 2.24,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "4d9a208f",
+  "text": "Many cats there were badly hurt.",
+  "asr": "many cats there were badly hurt.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8856
+ },
+ {
+  "kind": "s",
+  "key": "41453491",
+  "text": "Some even lost their ears or eyes after accidents.",
+  "asr": "Some even lost their ears or eyes after accidents.",
+  "wer": 0.0,
+  "dur": 3.12,
+  "bytes": 14952
+ },
+ {
+  "kind": "s",
+  "key": "dce09083",
+  "text": "Seeing their poor situation, Zhu wanted to do something to help more stray animals.",
+  "asr": "Seeing their poor situation, Ju wanted to do something to help more stray animals.",
+  "wer": 0.071,
+  "dur": 4.81,
+  "bytes": 22752
+ },
+ {
+  "kind": "s",
+  "key": "46b9b5a9",
+  "text": "\"But I didn't know how to start,\" said Zhu.",
+  "asr": "But I didn't know how to start,\" said Ju.",
+  "wer": 0.111,
+  "dur": 2.28,
+  "bytes": 10416
+ },
+ {
+  "kind": "s",
+  "key": "de365157",
+  "text": "\"My school's Service as Action project gave me the chance.\"",
+  "asr": "My school service, as Action Project, gave me the chance.",
+  "wer": 0.1,
+  "dur": 3.27,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "4415a995",
+  "text": "To get the word out, Zhu and her team made colorful posters and a PowerPoint presentation in their free time.",
+  "asr": "To get the word out, Ju and her team made colorful posters and a PowerPoint presentation in their free time.",
+  "wer": 0.05,
+  "dur": 6.48,
+  "bytes": 30168
+ },
+ {
+  "kind": "s",
+  "key": "23fd3877",
+  "text": "They also visited different classrooms to talk about the idea and ask classmates for support.",
+  "asr": "They also visited different classrooms to talk about the idea and ask classmates for support.",
+  "wer": 0.0,
+  "dur": 5.48,
+  "bytes": 25848
+ },
+ {
+  "kind": "s",
+  "key": "c62c67ea",
+  "text": "The meaningful experience taught Zhu a lot.",
+  "asr": "The meaningful experience taught you a lot.",
+  "wer": 0.143,
+  "dur": 2.29,
+  "bytes": 11568
+ },
+ {
+  "kind": "s",
+  "key": "8f4c7617",
+  "text": "\"You can't learn teamwork and careful planning only from a textbook,\" she said.",
+  "asr": "You can't learn teamwork and careful planning only from a textbook,\" she said.",
+  "wer": 0.0,
+  "dur": 4.31,
+  "bytes": 20544
+ },
+ {
+  "kind": "s",
+  "key": "2132e853",
+  "text": "\"This is just the beginning. My team and I will keep helping these animals in our spare time.\"",
+  "asr": "This is just the beginning. My team and I will keep helping these animals in our spare time.",
+  "wer": 0.0,
+  "dur": 5.24,
+  "bytes": 24384
+ },
+ {
+  "kind": "s",
+  "key": "790e8101",
+  "text": "The 2024 China Pet Industry White Paper shows that there are about 40 million stray dogs and 50 million stray cats in China.",
+  "asr": "The 2024 China Pet Industry white paper shows that there are about 40 million stray dogs and 50 million stray cats in China.",
+  "wer": 0.0,
+  "dur": 9.24,
+  "bytes": 42792
+ },
+ {
+  "kind": "s",
+  "key": "c78dd46f",
+  "text": "That's almost 100 million animals in total.",
+  "asr": "That's almost 100 million animals in total.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "4d26b2aa",
+  "text": "If we don't act quickly, the number of stray animals will grow and put public health and safety at risk.",
+  "asr": "If we don't act quickly, the number of stray animals will grow and put public health and safety at risk.",
+  "wer": 0.0,
+  "dur": 6.07,
+  "bytes": 28056
+ },
+ {
+  "kind": "s",
+  "key": "11b789f5",
+  "text": "The Eye of the Sahara is one of the most amazing natural wonders on earth.",
+  "asr": "The Eye of the Sahara is one of the most amazing natural wonders on Earth.",
+  "wer": 0.0,
+  "dur": 4.49,
+  "bytes": 21216
+ },
+ {
+  "kind": "s",
+  "key": "64d6b886",
+  "text": "It's a special place in the desert of Mauritania, Africa.",
+  "asr": "It's a special place in the desert of Mauritania, Africa.",
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 16656
+ },
+ {
+  "kind": "s",
+  "key": "12d7e2be",
+  "text": "Looking from the sky, it looks like a huge, bright eye!",
+  "asr": "Looking from the sky, it looks like a huge, bright eye.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "c073d6f0",
+  "text": "It is as long as about 438 football fields.",
+  "asr": "It is as long as about 438 football fields.",
+  "wer": 0.0,
+  "dur": 3.6,
+  "bytes": 17688
+ },
+ {
+  "kind": "s",
+  "key": "063714ec",
+  "text": "The Eye looks like a big round pizza with different coloured parts, which catches the eyes of lots of explorers and tourists every year.",
+  "asr": "The eye looks like a big round pizza with different colored parts, which catches the eyes of lots of explorers and tourists every year.",
+  "wer": 0.042,
+  "dur": 8.12,
+  "bytes": 37416
+ },
+ {
+  "kind": "s",
+  "key": "d5d8c7ff",
+  "text": "How was it made?",
+  "asr": "How was it made?",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5592
+ },
+ {
+  "kind": "s",
+  "key": "1fec70c7",
+  "text": "Millions of years ago, the ground under the sand started to rise up.",
+  "asr": "Millions of years ago, the ground under the sand started to rise up.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18336
+ },
+ {
+  "kind": "s",
+  "key": "57df8103",
+  "text": "Then, wind and rain slowly washed away the soft rocks, leaving the hard ones behind.",
+  "asr": "Then, wind and rain slowly washed away the soft rocks, leaving the hard ones behind.",
+  "wer": 0.0,
+  "dur": 5.19,
+  "bytes": 24336
+ },
+ {
+  "kind": "s",
+  "key": "756b7056",
+  "text": "Over time, these hard rocks made the beautiful circles we see today.",
+  "asr": "Over time, these hard rocks made the beautiful circles we see today.",
+  "wer": 0.0,
+  "dur": 3.88,
+  "bytes": 18792
+ },
+ {
+  "kind": "s",
+  "key": "e77245c8",
+  "text": "From above, you can count about 20 circles.",
+  "asr": "From above, you can count about 20 circles.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12744
+ },
+ {
+  "kind": "s",
+  "key": "ea0f9297",
+  "text": "Each one has a different colour that comes from different kinds of rocks.",
+  "asr": "Each one has a different color that comes from different kinds of rocks.",
+  "wer": 0.077,
+  "dur": 3.88,
+  "bytes": 18408
+ },
+ {
+  "kind": "s",
+  "key": "acdd6a39",
+  "text": "The biggest circle is on the outside, with smaller ones inside.",
+  "asr": "The biggest circle is on the outside, with smaller ones inside.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16536
+ },
+ {
+  "kind": "s",
+  "key": "c2d24be4",
+  "text": "These colors show us how the earth changed little by little for millions of years.",
+  "asr": "These colors show us how the Earth changed little by little for millions of years.",
+  "wer": 0.0,
+  "dur": 4.51,
+  "bytes": 22032
+ },
+ {
+  "kind": "s",
+  "key": "91ac4930",
+  "text": "But the Eye of the Sahara is in trouble.",
+  "asr": "But the eye of the Sahara is in trouble.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "c7e4ead0",
+  "text": "The desert is very dry, and sandstorms often blow over it.",
+  "asr": "The desert is very dry, and sandstorms often blow over it.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17928
+ },
+ {
+  "kind": "s",
+  "key": "44da53b9",
+  "text": "The sand can make the rocks difficult to see.",
+  "asr": "The sand can make the rocks difficult to see.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 11304
+ },
+ {
+  "kind": "s",
+  "key": "e5744e34",
+  "text": "Also, not many people know about this amazing place because it's far from big cities.",
+  "asr": "Also, not many people know about this amazing place, because it's far from big cities.",
+  "wer": 0.0,
+  "dur": 5.22,
+  "bytes": 24216
+ },
+ {
+  "kind": "s",
+  "key": "ac85b8a0",
+  "text": "What's worse, some tourists do not follow the rules and damage the old rocks with careless actions.",
+  "asr": "What's worse, some tourists do not follow the rules and damage the old rocks with careless actions.",
+  "wer": 0.0,
+  "dur": 5.76,
+  "bytes": 27312
+ },
+ {
+  "kind": "s",
+  "key": "b73d4811",
+  "text": "What can we do to help?",
+  "asr": "What can we do to help?",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "209fb806",
+  "text": "Scientists are studying the Eye to find ways to protect the rocks from sand.",
+  "asr": "Scientists are studying the eye to find ways to protect the rocks from sand.",
+  "wer": 0.0,
+  "dur": 4.46,
+  "bytes": 21624
+ },
+ {
+  "kind": "s",
+  "key": "db2bbbf6",
+  "text": "Some people suggest building a small road or a simple visitor centre nearby.",
+  "asr": "Some people suggest building a small road or a simple visitor center nearby.",
+  "wer": 0.077,
+  "dur": 4.84,
+  "bytes": 22824
+ },
+ {
+  "kind": "s",
+  "key": "2849cebe",
+  "text": "This way more tourists can come and see the Eye of the Sahara.",
+  "asr": "This way more tourists can come and see the eye of the Sahara.",
+  "wer": 0.0,
+  "dur": 3.48,
+  "bytes": 16008
+ },
+ {
+  "kind": "s",
+  "key": "e2fe14d2",
+  "text": "Most importantly, tourists should follow visiting rules and avoid hurting the rock layers.",
+  "asr": "Most importantly, tourists should follow visiting rules and avoid hurting the rock layers.",
+  "wer": 0.0,
+  "dur": 5.41,
+  "bytes": 25272
+ },
+ {
+  "kind": "s",
+  "key": "3d55da21",
+  "text": "Let's take small actions right now to guard this special \"eye\", keeping this fantastic natural wonder alive forever.",
+  "asr": "Let's take small actions, right now, to guard this special eye, keeping this fantastic natural wonder alive forever.",
+  "wer": 0.0,
+  "dur": 7.14,
+  "bytes": 32760
+ },
+ {
+  "kind": "s",
+  "key": "046bce1e",
+  "text": "When we think about good communication, we usually pay attention to the words we say.",
+  "asr": "When we think about good communication, we usually pay attention to the words we say.",
+  "wer": 0.0,
+  "dur": 4.92,
+  "bytes": 23328
+ },
+ {
+  "kind": "s",
+  "key": "eadb82bf",
+  "text": "But sometimes, how we move our hands can matter just as much.",
+  "asr": "But sometimes, how we move our hands can matter just as much.",
+  "wer": 0.0,
+  "dur": 3.7,
+  "bytes": 17760
+ },
+ {
+  "kind": "s",
+  "key": "2ff7e910",
+  "text": "A new study shows that hand gestures can make a speaker seem clearer, more confident and more believable.",
+  "asr": "A new study shows that hand gestures can make a speaker seem clearer, more confident, and more believable.",
+  "wer": 0.0,
+  "dur": 6.39,
+  "bytes": 30072
+ },
+ {
+  "kind": "s",
+  "key": "1ca02473",
+  "text": "Researchers from North America wanted to learn about how hand gestures influence the way people understand and feel about a speaker.",
+  "asr": "Researchers from North America wanted to learn about how hand gestures influence the way people understand and feel about a speaker.",
+  "wer": 0.0,
+  "dur": 8.14,
+  "bytes": 38160
+ },
+ {
+  "kind": "s",
+  "key": "03c8208a",
+  "text": "First, they used AI tools to study over 2,000 TED Talks, popular educational videos where speakers give short talks on different ideas.",
+  "asr": "First, they used AI tools to study over 2,000 TED talks, popular educational videos where speakers give short talks on different ideas.",
+  "wer": 0.0,
+  "dur": 9.6,
+  "bytes": 44832
+ },
+ {
+  "kind": "s",
+  "key": "dc01e308",
+  "text": "The AI looked at how often speakers used gestures that matched their message.",
+  "asr": "The AI looked at how often speakers use gestures that match their message.",
+  "wer": 0.154,
+  "dur": 4.51,
+  "bytes": 22008
+ },
+ {
+  "kind": "s",
+  "key": "b8263644",
+  "text": "Then, the researchers looked at how popular each talk was, how many people liked or positively marked it online, and found that talks with more of these matching gestures usually got better effect from audiences.",
+  "asr": "Then, the researchers looked at how popular each talk was, how many people liked or positively marked it online, and found that talks with more of these matching gestures usually got better effect from audiences.",
+  "wer": 0.0,
+  "dur": 12.78,
+  "bytes": 58920
+ },
+ {
+  "kind": "s",
+  "key": "eee022fc",
+  "text": "Next, more than 1,600 people watched short videos and marked the speakers.",
+  "asr": "Next, more than 1,600 people watched short videos and marked the speakers.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 24480
+ },
+ {
+  "kind": "s",
+  "key": "fb30502d",
+  "text": "Speakers who used strong hand gestures were seen as easier to understand and seemed more skilled and confident, showing that meaningful gestures can make a message much clearer to an audience.",
+  "asr": "Speakers who used strong hand gestures were seen as easier to understand and seemed more skilled and confident, showing that meaningful gestures can make a message much clearer to an audience.",
+  "wer": 0.0,
+  "dur": 12.1,
+  "bytes": 56568
+ },
+ {
+  "kind": "s",
+  "key": "901c8838",
+  "text": "These helpful movements are called \"illustrators\", hand gestures that go together with what the speaker is saying.",
+  "asr": "These helpful movements are called illustrators, hand gestures that go together with what the speaker is saying.",
+  "wer": 0.0,
+  "dur": 6.54,
+  "bytes": 30336
+ },
+ {
+  "kind": "s",
+  "key": "c66ee7dd",
+  "text": "For example, when someone says \"the numbers are increasing\" and moves their hand higher, or if a person says \"we made a small change\" and shows a small space between their fingers.",
+  "asr": "For example, when someone says the numbers are increasing and moves their hand higher, or if a person says, we made a small change, and shows a small space between their fingers.",
+  "wer": 0.0,
+  "dur": 11.12,
+  "bytes": 50784
+ },
+ {
+  "kind": "s",
+  "key": "3099ce7c",
+  "text": "These kinds of gestures give a visual message that makes it easier for the listener to follow the speaker's ideas.",
+  "asr": "These kinds of gestures give a visual message that makes it easier for the listener to follow the speaker's ideas.",
+  "wer": 0.0,
+  "dur": 6.7,
+  "bytes": 31392
+ },
+ {
+  "kind": "s",
+  "key": "90d3d179",
+  "text": "They help to turn difficult thoughts into something clearer and easier to understand.",
+  "asr": "They help to turn difficult thoughts into something clearer and easier to understand.",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 21600
+ },
+ {
+  "kind": "s",
+  "key": "d45e6bbf",
+  "text": "And the researchers found that when people understand ideas more easily, they are likely to see the speaker as more skilled, confident and believable.",
+  "asr": "And the researchers found that when people understand ideas more easily, they are likely to see the speaker as more skilled, confident, and believable.",
+  "wer": 0.0,
+  "dur": 8.73,
+  "bytes": 40536
+ },
+ {
+  "kind": "s",
+  "key": "afab5e43",
+  "text": "So, if you want to become a better speaker, don't only think about your words, think about your hands, too!",
+  "asr": "So, if you want to become a better speaker, don't only think about your words, think about your hands, too.",
+  "wer": 0.0,
+  "dur": 5.76,
+  "bytes": 26136
+ },
+ {
+  "kind": "s",
+  "key": "72519bef",
+  "text": "Do you find it difficult to fall asleep at night?",
+  "asr": "Do you find it difficult to fall asleep at night?",
+  "wer": 0.0,
+  "dur": 2.54,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "95e21151",
+  "text": "Try picking up a book!",
+  "asr": "Try picking up a book.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 6792
+ },
+ {
+  "kind": "s",
+  "key": "19dd3018",
+  "text": "Research has found that people who read before bed usually sleep better and longer than those who don't.",
+  "asr": "Research has found that people who read before bed usually sleep better and longer than those who don't.",
+  "wer": 0.0,
+  "dur": 6.13,
+  "bytes": 27840
+ },
+ {
+  "kind": "s",
+  "key": "db357016",
+  "text": "This simple, low-cost habit can make a noticeable difference to both sleep quality and daily energy levels.",
+  "asr": "This simple, low-cost habit can make a noticeable difference to both sleep quality and daily energy levels.",
+  "wer": 0.0,
+  "dur": 6.81,
+  "bytes": 30696
+ },
+ {
+  "kind": "s",
+  "key": "f2a16ba1",
+  "text": "In a study, almost 500 participants were asked to read a book in bed for 15 to 30 minutes before trying to sleep.",
+  "asr": "In a study, almost 500 participants were asked to read a book in bed for 15 to 30 minutes before trying to sleep.",
+  "wer": 0.0,
+  "dur": 7.94,
+  "bytes": 36432
+ },
+ {
+  "kind": "s",
+  "key": "01b76fa8",
+  "text": "Another group of participants was told not to read in bed.",
+  "asr": "Another group of participants was told not to read in bed.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 17040
+ },
+ {
+  "kind": "s",
+  "key": "9dd52a0b",
+  "text": "Both groups were also asked not to eat or drink anything with caffeine in the hour before bedtime, to ensure fair results.",
+  "asr": "Both groups were also asked not to eat or drink anything with caffeine in the hour before bedtime to ensure fair results.",
+  "wer": 0.0,
+  "dur": 7.41,
+  "bytes": 34560
+ },
+ {
+  "kind": "s",
+  "key": "2d5961a8",
+  "text": "After one week, 42% of the readers said they slept better!",
+  "asr": "After one week, 42% of the readers said they slept better.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 18984
+ },
+ {
+  "kind": "s",
+  "key": "cfe4a039",
+  "text": "They also felt more rested and less tired in the morning, which made them more focused during the day.",
+  "asr": "They also felt more rested and less tired in the morning, which made them more focused during the day.",
+  "wer": 0.0,
+  "dur": 5.68,
+  "bytes": 26448
+ },
+ {
+  "kind": "s",
+  "key": "f0dd0d6b",
+  "text": "One of the reasons why reading a book could improve sleep is that it's deeply relaxing.",
+  "asr": "One of the reasons why reading a book could improve sleep is that it's deeply relaxing.",
+  "wer": 0.0,
+  "dur": 4.67,
+  "bytes": 22392
+ },
+ {
+  "kind": "s",
+  "key": "f5a07b52",
+  "text": "When you read in bed, your heart slows down a little, while your muscles relax.",
+  "asr": "When you read in bed, your heart slows down a little while your muscles relax.",
+  "wer": 0.0,
+  "dur": 4.3,
+  "bytes": 20376
+ },
+ {
+  "kind": "s",
+  "key": "2f6c2d1b",
+  "text": "At the same time, a good book can calm your mind.",
+  "asr": "At the same time, a good book can calm your mind.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 12456
+ },
+ {
+  "kind": "s",
+  "key": "f31b41f2",
+  "text": "For many people, reading a book also means they won't be looking at a phone or computer screen.",
+  "asr": "For many people, reading a book also means they won't be looking at a phone or computer screen.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 25296
+ },
+ {
+  "kind": "s",
+  "key": "a5f651c6",
+  "text": "This is important, because the light from screens can negatively affect sleep quality.",
+  "asr": "This is important because the light from screens can negatively affect sleep quality.",
+  "wer": 0.0,
+  "dur": 5.09,
+  "bytes": 23880
+ },
+ {
+  "kind": "s",
+  "key": "f1e485d5",
+  "text": "Of course, this means that reading an e-book on a screen probably won't have the same positive effect on sleep.",
+  "asr": "Of course, this means that reading an e-book on a screen probably won't have the same positive effect on sleep.",
+  "wer": 0.0,
+  "dur": 6.59,
+  "bytes": 30384
+ },
+ {
+  "kind": "s",
+  "key": "353400df",
+  "text": "Even devices made just for reading still give off blue light.",
+  "asr": "Even devices made just for reading still give off blue light.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 16608
+ },
+ {
+  "kind": "s",
+  "key": "923496ed",
+  "text": "It is known to make it harder to fall asleep.",
+  "asr": "It is known to make it harder to fall asleep.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "d63488d9",
+  "text": "Therefore, for the best sleep, try reading and choose physical books!",
+  "asr": "Therefore, for the best sleep, try reading and choose physical books.",
+  "wer": 0.0,
+  "dur": 3.87,
+  "bytes": 17544
+ },
+ {
+  "kind": "s",
+  "key": "b20793cc",
+  "text": "It's a simple way to turn your nights into restful ones and start your days with more energy.",
+  "asr": "It's a simple way to turn your nights into restful ones and start your days with more energy.",
+  "wer": 0.0,
+  "dur": 5.08,
+  "bytes": 24144
+ },
+ {
+  "kind": "s",
+  "key": "3cdee278",
+  "text": "B. Drink a cup of warm milk!",
+  "asr": "Be drink a cup of warm milk.",
+  "wer": 0.143,
+  "dur": 1.74,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "ed32aaa1",
+  "text": "C. It can also make your mind active and creative.",
+  "asr": "See it can also make your mind active and creative.",
+  "wer": 0.1,
+  "dur": 2.99,
+  "bytes": 14376
+ },
+ {
+  "kind": "s",
+  "key": "a6a283af",
+  "text": "Fu Xing: Hi, everyone. Do you know we are going to have a class meeting this Wednesday?",
+  "asr": "Fuxing, hi everyone. Do you know we are going to have a class meeting this Wednesday?",
+  "wer": 0.118,
+  "dur": 4.76,
+  "bytes": 22440
+ },
+ {
+  "kind": "s",
+  "key": "02e30f4c",
+  "text": "Li Ming: Yes. We were talking about it just now. Do you have any ideas?",
+  "asr": "Li Ming, yes. We were talking about it just now. Do you have any ideas?",
+  "wer": 0.0,
+  "dur": 4.39,
+  "bytes": 19920
+ },
+ {
+  "kind": "s",
+  "key": "c9a0c78f",
+  "text": "Fu Xing: Well, the meeting is about our love for China. How about singing some songs about loving China?",
+  "asr": "Fu Xing, well, the meeting is about our love for China. How about singing some songs about loving China?",
+  "wer": 0.0,
+  "dur": 6.26,
+  "bytes": 28320
+ },
+ {
+  "kind": "s",
+  "key": "33ed7753",
+  "text": "Li Ming: Sounds great. I love singing and I believe some of our classmates can play the erhu or the pipa while I'm singing.",
+  "asr": "Li Ming, sounds great. I love singing, and I believe some of our classmates can play the Erhu or the Pipa while I'm singing.",
+  "wer": 0.0,
+  "dur": 7.5,
+  "bytes": 34200
+ },
+ {
+  "kind": "s",
+  "key": "b65e194d",
+  "text": "Fu Xing: Cool! Wang Fang and I can perform Chinese kung fu. We are kung fu boys!",
+  "asr": "Fu Xing, cool. Wang Fang and I can perform Chinese kung fu. We are kung fu boys.",
+  "wer": 0.0,
+  "dur": 5.43,
+  "bytes": 24216
+ },
+ {
+  "kind": "s",
+  "key": "0a01b73e",
+  "text": "Li Ming: That's amazing! How often do you do kung fu?",
+  "asr": "Li Ming, that's amazing. How often do you do kung fu?",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 14856
+ },
+ {
+  "kind": "s",
+  "key": "6064aeb0",
+  "text": "Fu Xing: Every Friday afternoon. Can you write a short play with kung fu in it?",
+  "asr": "Fuxing every Friday afternoon. Can you write a short play with kung fu in it?",
+  "wer": 0.125,
+  "dur": 4.76,
+  "bytes": 22296
+ },
+ {
+  "kind": "s",
+  "key": "85bdd7a5",
+  "text": "Li Ming: Sure, I'd love to.",
+  "asr": "Li Ming, sure I'd love to.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9024
+ },
+ {
+  "kind": "s",
+  "key": "d3851dfc",
+  "text": "Fu Xing: That will be fun. We have so many great classmates!",
+  "asr": "Fu Xing, that will be fun. We have so many great classmates.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 16392
+ },
+ {
+  "kind": "s",
+  "key": "062317a4",
+  "text": "Li Ming: Let's start preparing today! Shall we meet at 6 o'clock in the gym?",
+  "asr": "Li Ming, let's start preparing today. Shall we meet at 6 o'clock in the gym?",
+  "wer": 0.0,
+  "dur": 4.39,
+  "bytes": 20472
+ },
+ {
+  "kind": "s",
+  "key": "8fb02853",
+  "text": "Fu Xing: No problem. See you then.",
+  "asr": "Fu Xing, no problem, see you then.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 10464
+ },
+ {
+  "kind": "s",
+  "key": "2930916d",
+  "text": "Hi, I'm Bella.",
+  "asr": "Hi, I'm Bella.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4464
+ },
+ {
+  "kind": "s",
+  "key": "b460e91c",
+  "text": "My grandmother, Mary, is so into gardening.",
+  "asr": "My grandmother, Mary, is so into gardening.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 12624
+ },
+ {
+  "kind": "s",
+  "key": "77bc372c",
+  "text": "After retiring from the hospital, she spends most of her time working in her yard.",
+  "asr": "After retiring from the hospital, she spends most of her time working in her yard.",
+  "wer": 0.0,
+  "dur": 4.8,
+  "bytes": 23040
+ },
+ {
+  "kind": "s",
+  "key": "947524aa",
+  "text": "Year after year, in spring, she plants seeds and enjoys the beautiful flowers.",
+  "asr": "Year after year, in spring, she plants seeds and enjoys the beautiful flowers.",
+  "wer": 0.0,
+  "dur": 4.76,
+  "bytes": 22344
+ },
+ {
+  "kind": "s",
+  "key": "6f7f86d1",
+  "text": "When autumn comes, she gets busy harvesting fruits and collecting fallen leaves.",
+  "asr": "When autumn comes, she gets busy harvesting fruits and collecting fallen leaves.",
+  "wer": 0.0,
+  "dur": 4.7,
+  "bytes": 22632
+ },
+ {
+  "kind": "s",
+  "key": "c4035792",
+  "text": "Through her care, the yard becomes a living work of art that changes with every season.",
+  "asr": "Through her care, the yard becomes a living work of art that changes with every season.",
+  "wer": 0.0,
+  "dur": 5.2,
+  "bytes": 23568
+ },
+ {
+  "kind": "s",
+  "key": "cb2cd33c",
+  "text": "However, gardening is not always easy, and my grandma meets with difficulties too.",
+  "asr": "However, gardening is not always easy, and my grandma meets with difficulties too.",
+  "wer": 0.0,
+  "dur": 5.08,
+  "bytes": 23400
+ },
+ {
+  "kind": "s",
+  "key": "6a5db57d",
+  "text": "For years, a big apple tree in the middle of the yard never had any fruit.",
+  "asr": "For years, a big apple tree in the middle of the yard never had any fruit.",
+  "wer": 0.0,
+  "dur": 4.11,
+  "bytes": 19968
+ },
+ {
+  "kind": "s",
+  "key": "35eb3ac3",
+  "text": "My grandma tried almost everything: she read gardening books, searched online, and even talked and sang to the tree.",
+  "asr": "My grandma tried almost everything. She read gardening books, searched online, and even talked and sang to the tree.",
+  "wer": 0.0,
+  "dur": 7.06,
+  "bytes": 32688
+ },
+ {
+  "kind": "s",
+  "key": "28275983",
+  "text": "But nothing worked.",
+  "asr": "But nothing worked.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5904
+ },
+ {
+  "kind": "s",
+  "key": "009703c8",
+  "text": "Finally, Grandma asked her friend Jamie, an expert, for help.",
+  "asr": "Finally, Grandma asked her friend Jamia, an expert for help.",
+  "wer": 0.1,
+  "dur": 3.83,
+  "bytes": 18288
+ },
+ {
+  "kind": "s",
+  "key": "2fc068ee",
+  "text": "\"Maybe you should hit the bottom of the tree to stimulate its roots,\" Jamie said.",
+  "asr": "Maybe you should hit the bottom of the tree to stimulate its roots,\" Jamia said.",
+  "wer": 0.067,
+  "dur": 4.3,
+  "bytes": 20256
+ },
+ {
+  "kind": "s",
+  "key": "7052ce13",
+  "text": "\"What? Are you sure?\"",
+  "asr": "What are you sure?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5544
+ },
+ {
+  "kind": "s",
+  "key": "4cf39d23",
+  "text": "Grandma thought it was strange because she never heard of it before.",
+  "asr": "Grandma thought it was strange, because she never heard of it before.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 16800
+ },
+ {
+  "kind": "s",
+  "key": "0c3fd80d",
+  "text": "But she decided to have a try.",
+  "asr": "but she decided to have a try.",
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8712
+ },
+ {
+  "kind": "s",
+  "key": "659d17f5",
+  "text": "Some neighbours came out to watch and thought she was crazy.",
+  "asr": "Some neighbors came out to watch and thought she was crazy.",
+  "wer": 0.091,
+  "dur": 3.06,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "5e2e67fb",
+  "text": "However, Grandma didn't give up and did it every day.",
+  "asr": "However, Grandma didn't give up and did it every day.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "696d4574",
+  "text": "To her surprise, something strange happened the next spring.",
+  "asr": "To her surprise, something strange happened the next spring.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 15360
+ },
+ {
+  "kind": "s",
+  "key": "aedd39f4",
+  "text": "Flowers began to grow on the apple tree, and by autumn, its branches were heavy with fruit.",
+  "asr": "Flowers began to grow on the apple tree, and by autumn, its branches were heavy with fruit.",
+  "wer": 0.0,
+  "dur": 5.47,
+  "bytes": 25320
+ },
+ {
+  "kind": "s",
+  "key": "3ec26a96",
+  "text": "My grandma was so excited that she invited all of us to enjoy the apples.",
+  "asr": "My grandma was so excited that she invited all of us to enjoy the apples.",
+  "wer": 0.0,
+  "dur": 4.66,
+  "bytes": 21504
+ },
+ {
+  "kind": "s",
+  "key": "c900dc7d",
+  "text": "Now, whenever we go through a hard time, Grandma shares the story of her apple tree.",
+  "asr": "Now, whenever we go through a hard time, Grandma shares the story of her apple tree.",
+  "wer": 0.0,
+  "dur": 4.93,
+  "bytes": 23160
+ },
+ {
+  "kind": "s",
+  "key": "6a96dc08",
+  "text": "She says that, just like the tree, we too must sometimes face challenges to grow stronger.",
+  "asr": "She says that, just like the tree, we too must sometimes face challenges to grow stronger.",
+  "wer": 0.0,
+  "dur": 5.22,
+  "bytes": 24168
+ },
+ {
+  "kind": "s",
+  "key": "e6560051",
+  "text": "Raydis Franco is a Venezuelan teacher who has a special love for Xiangsheng, a traditional comedy show.",
+  "asr": "Radies Franco is a Venezuelan teacher who has a special love for Xiangshang, a traditional comedy show.",
+  "wer": 0.118,
+  "dur": 6.66,
+  "bytes": 31176
+ },
+ {
+  "kind": "s",
+  "key": "de7a7354",
+  "text": "His love for Chinese began in a simple way when he was in high school.",
+  "asr": "His love for Chinese began in a simple way when he was in high school.",
+  "wer": 0.0,
+  "dur": 4.21,
+  "bytes": 19776
+ },
+ {
+  "kind": "s",
+  "key": "26e1b9ff",
+  "text": "At high school, one of his classmates gave a speech in Chinese.",
+  "asr": "At high school, one of his classmates gave a speech in Chinese.",
+  "wer": 0.0,
+  "dur": 3.57,
+  "bytes": 16752
+ },
+ {
+  "kind": "s",
+  "key": "0125d211",
+  "text": "Raydis could not understand a word, but it deeply attracted him.",
+  "asr": "Radees could not understand a word, but it deeply attracted him.",
+  "wer": 0.091,
+  "dur": 3.67,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "0be316ad",
+  "text": "\"It was like music,\" he thought.",
+  "asr": "It was like music, he thought.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 9000
+ },
+ {
+  "kind": "s",
+  "key": "9d340cf4",
+  "text": "He was so interested in Chinese that he came to China and studied at Tianjin University in 2015.",
+  "asr": "He was so interested in Chinese that he came to China and studied at Tianjin University in 2015.",
+  "wer": 0.0,
+  "dur": 6.96,
+  "bytes": 33696
+ },
+ {
+  "kind": "s",
+  "key": "69f5b6d0",
+  "text": "While living in Tianjin, he heard from a friend, who invited him to enjoy Xiangsheng.",
+  "asr": "While living in Tianjin, he heard from a friend who invited him to enjoy Xiangshang.",
+  "wer": 0.067,
+  "dur": 5.0,
+  "bytes": 23304
+ },
+ {
+  "kind": "s",
+  "key": "cf43b12d",
+  "text": "He was amazed at the clever wordplay and quickly fell in love with the art.",
+  "asr": "He was amazed at the clever word play and quickly fell in love with the art.",
+  "wer": 0.133,
+  "dur": 4.06,
+  "bytes": 19536
+ },
+ {
+  "kind": "s",
+  "key": "2e39659f",
+  "text": "Therefore, he decided to study it well.",
+  "asr": "Therefore, he decided to study it well.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11088
+ },
+ {
+  "kind": "s",
+  "key": "1678f7c8",
+  "text": "Soon he determined to learn from famous artists.",
+  "asr": "Soon he determined to learn from famous artists.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "6cdd4ebd",
+  "text": "He kept practising every day.",
+  "asr": "He kept practicing every day.",
+  "wer": 0.2,
+  "dur": 1.89,
+  "bytes": 9192
+ },
+ {
+  "kind": "s",
+  "key": "d9ae0b18",
+  "text": "He even created pieces by himself.",
+  "asr": "He even created pieces by himself.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "39efc93c",
+  "text": "Later Franco joined in a program to introduce Xiangsheng to Spanish speakers.",
+  "asr": "Later Franco joined in a program to introduce Xiangshan to Spanish speakers.",
+  "wer": 0.083,
+  "dur": 4.83,
+  "bytes": 23064
+ },
+ {
+  "kind": "s",
+  "key": "ab0a02f3",
+  "text": "At first, he didn't know how to create these comedy pieces in Spanish.",
+  "asr": "At first, he didn't know how to create these comedy pieces in Spanish.",
+  "wer": 0.0,
+  "dur": 3.85,
+  "bytes": 18936
+ },
+ {
+  "kind": "s",
+  "key": "1657e0f0",
+  "text": "He tried different ways, which got a surprising effect.",
+  "asr": "He tried different ways, which got a surprising effect.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 15096
+ },
+ {
+  "kind": "s",
+  "key": "72e015b5",
+  "text": "All his effort paid off.",
+  "asr": "All his effort paid off.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7584
+ },
+ {
+  "kind": "s",
+  "key": "724a6c5f",
+  "text": "Now he has created his own style already.",
+  "asr": "Now he has created his own style already.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 11856
+ },
+ {
+  "kind": "s",
+  "key": "a3ea8afb",
+  "text": "He believes that a good laugh can bring people together, and that is the most beautiful thing about his work.",
+  "asr": "He believes that a good laugh can bring people together, and that is the most beautiful thing about his work.",
+  "wer": 0.0,
+  "dur": 5.93,
+  "bytes": 27888
+ },
+ {
+  "kind": "s",
+  "key": "93ba67c3",
+  "text": "Stay Positive.",
+  "asr": "Stay positive.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5520
+ },
+ {
+  "kind": "s",
+  "key": "4f2fadd6",
+  "text": "A positive attitude is important for teenagers' growth.",
+  "asr": "A positive attitude is important for teenagers' growth.",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "bd82e9fc",
+  "text": "It helps us face difficulties bravely and keeps us healthy and happy.",
+  "asr": "It helps us face difficulties bravely and keeps us healthy and happy.",
+  "wer": 0.0,
+  "dur": 4.14,
+  "bytes": 19488
+ },
+ {
+  "kind": "s",
+  "key": "a262746e",
+  "text": "Last term, I failed an important math test.",
+  "asr": "Last term, I failed an important math test.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12792
+ },
+ {
+  "kind": "s",
+  "key": "558c0a06",
+  "text": "I felt so upset that I didn't want to talk to anyone.",
+  "asr": "I felt so upset that I didn't want to talk to anyone.",
+  "wer": 0.0,
+  "dur": 3.12,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "37ff911a",
+  "text": "I even began to doubt myself.",
+  "asr": "I even began to doubt myself.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "d9301622",
+  "text": "Luckily, I have two ways to cheer myself up.",
+  "asr": "Luckily, I have two ways to cheer myself up.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "f6096a55",
+  "text": "First, I often go running, because sports help me forget my worries.",
+  "asr": "First, I often go running, because sports help me forget my worries.",
+  "wer": 0.0,
+  "dur": 4.13,
+  "bytes": 19008
+ },
+ {
+  "kind": "s",
+  "key": "c7937010",
+  "text": "Second, I listen to light music, which calms me down quickly.",
+  "asr": "Second, I listen to light music, which calms me down quickly.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17856
+ },
+ {
+  "kind": "s",
+  "key": "40d44297",
+  "text": "They worked that time, too.",
+  "asr": "They worked that time, too.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7536
+ },
+ {
+  "kind": "s",
+  "key": "9e56add4",
+  "text": "Soon I felt better and went over my mistakes.",
+  "asr": "Soon I felt better and went over my mistakes.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "74226903",
+  "text": "If we stay positive, we will grow stronger.",
+  "asr": "If we stay positive, we will grow stronger.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "128ca067",
+  "text": "Let's smile at life every day!",
+  "asr": "Let's smile at life every day.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 8808
+ }
+]
