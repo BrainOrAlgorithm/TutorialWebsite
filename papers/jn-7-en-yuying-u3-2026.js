@@ -78,6 +78,13 @@ window.JINAN_PAPERS.push({
               "Tuesday 星期二",
               "Thursday 星期四"
             ]
+          },
+          "stemZh": "Alan 在________写了这封电子邮件。",
+          "optionsZh": {
+            "A": "星期一",
+            "B": "星期二",
+            "C": "星期六",
+            "D": "星期日"
           }
         },
         {
@@ -100,6 +107,13 @@ window.JINAN_PAPERS.push({
               "like ... best 最喜欢……",
               "gym 体育馆"
             ]
+          },
+          "stemZh": "Alan 在学校最喜欢的地方是哪里？",
+          "optionsZh": {
+            "A": "体育馆。",
+            "B": "图书馆。",
+            "C": "音乐教室。",
+            "D": "电脑室。"
           }
         },
         {
@@ -122,7 +136,8 @@ window.JINAN_PAPERS.push({
               "begin 开始",
               "finish 结束"
             ]
-          }
+          },
+          "stemZh": "第 3 段中画线单词“timetable”的中文意思是“________”。"
         },
         {
           "num": 24,
@@ -144,7 +159,8 @@ window.JINAN_PAPERS.push({
               "movie 电影",
               "listen to 听"
             ]
-          }
+          },
+          "stemZh": "Alan 在英语社团里可以做什么？\n①看电影　②写电子邮件　③读书　④听歌"
         },
         {
           "num": 25,
@@ -183,7 +199,8 @@ window.JINAN_PAPERS.push({
               "computer room 电脑室",
               "gym 体育馆"
             ]
-          }
+          },
+          "stemZh": "下列哪一项可能是 Alan 的学校？"
         }
       ],
       "subtitle": "第21–25题，共5小题，每小题2分，满分10分。阅读短文，从每题所给的四个选项中选出最佳选项。",
@@ -520,6 +537,13 @@ window.JINAN_PAPERS.push({
               "classroom 教室",
               "teaching building 教学楼"
             ]
+          },
+          "stemZh": "教学楼里有多少间教室？",
+          "optionsZh": {
+            "A": "30 间",
+            "B": "40 间",
+            "C": "50 间",
+            "D": "60 间"
           }
         },
         {
@@ -542,6 +566,13 @@ window.JINAN_PAPERS.push({
               "look up information 查找资料",
               "video 视频"
             ]
+          },
+          "stemZh": "学生们可以用投影仪做什么？",
+          "optionsZh": {
+            "A": "只用来查找资料",
+            "B": "只用来展示图片",
+            "C": "用来看图片和视频",
+            "D": "用来玩游戏"
           }
         },
         {
@@ -564,6 +595,13 @@ window.JINAN_PAPERS.push({
               "two-floor 两层的",
               "the first floor 一楼"
             ]
+          },
+          "stemZh": "图书馆有几层？",
+          "optionsZh": {
+            "A": "一层",
+            "B": "两层",
+            "C": "三层",
+            "D": "四层"
           }
         },
         {
@@ -586,6 +624,13 @@ window.JINAN_PAPERS.push({
               "borrow 借（入）",
               "from Monday to Friday 从周一到周五"
             ]
+          },
+          "stemZh": "学生们什么时候可以从图书馆借书？",
+          "optionsZh": {
+            "A": "在星期六上午",
+            "B": "在星期日下午",
+            "C": "在星期一晚上",
+            "D": "在星期五下午"
           }
         },
         {
@@ -609,6 +654,13 @@ window.JINAN_PAPERS.push({
               "running track 跑道",
               "court 球场"
             ]
+          },
+          "stemZh": "操场中间有什么？",
+          "optionsZh": {
+            "A": "一条跑道",
+            "B": "两个篮球场和一个足球场",
+            "C": "一个游泳池",
+            "D": "一座花园"
           }
         }
       ],
@@ -1057,6 +1109,13 @@ window.JINAN_PAPERS.push({
               "stay focused 保持专注",
               "online education 线上教育"
             ]
+          },
+          "stemZh": "一些学生在线学习时面临什么问题？",
+          "optionsZh": {
+            "A": "他们发现很难保持专注。",
+            "B": "没有多少测试来检查他们的学习。",
+            "C": "线上的科目太难理解了。",
+            "D": "他们没有足够的钱支付线上教育的费用。"
           }
         },
         {
@@ -1079,7 +1138,8 @@ window.JINAN_PAPERS.push({
               "keep one's plan 坚持计划",
               "solve problems 解决问题"
             ]
-          }
+          },
+          "stemZh": "和伙伴一起学习有哪些好处？\n①考试取得更高的分数。　②更好地执行你的学习计划。\n③把东西记得更清楚。　④学到更多解决问题的方法。"
         },
         {
           "num": 33,
@@ -1101,6 +1161,13 @@ window.JINAN_PAPERS.push({
               "share one's goals 有共同目标",
               "right 合适的"
             ]
+          },
+          "stemZh": "什么样的人会是你合适的学习伙伴？",
+          "optionsZh": {
+            "A": "他住得离我家很近。",
+            "B": "他擅长使用电脑。",
+            "C": "他需要和我参加同样的考试。",
+            "D": "他和我一样努力，并且和我有共同的目标。"
           }
         },
         {
@@ -1123,6 +1190,13 @@ window.JINAN_PAPERS.push({
               "join 加入",
               "study group 学习小组"
             ]
+          },
+          "stemZh": "根据短文，学生们可以怎样找到学习伙伴？",
+          "optionsZh": {
+            "A": "通过和朋友们玩网络游戏。",
+            "B": "通过请老师建立学习小组。",
+            "C": "通过付费参加课后学习俱乐部。",
+            "D": "通过加入线上学习小组或和同学交谈。"
           }
         },
         {
@@ -1161,7 +1235,8 @@ window.JINAN_PAPERS.push({
               "structure 结构",
               "benefit 益处"
             ]
-          }
+          },
+          "stemZh": "下列哪一项最能体现这篇短文的结构？"
         }
       ],
       "subtitle": "第31–35题，共5小题，每小题2分，满分10分。阅读短文，从每题所给的四个选项中选出最佳选项。",
@@ -1793,31 +1868,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Judy has many friends in the school."
+          "text": "Judy has many friends in the school.",
+          "zh": "Judy 在学校里有很多朋友。"
         },
         {
           "key": "B",
-          "text": "And most students' parents are working in China."
+          "text": "And most students' parents are working in China.",
+          "zh": "而且大多数学生的父母都在中国工作。"
         },
         {
           "key": "C",
-          "text": "It's an International (国际的) school."
+          "text": "It's an International (国际的) school.",
+          "zh": "这是一所国际学校。"
         },
         {
           "key": "D",
-          "text": "On the second floor, there are twenty-four classrooms and three big offices."
+          "text": "On the second floor, there are twenty-four classrooms and three big offices.",
+          "zh": "二楼有二十四间教室和三间大办公室。"
         },
         {
           "key": "E",
-          "text": "The teachers use it in their class."
+          "text": "The teachers use it in their class.",
+          "zh": "老师们在课堂上使用它。"
         },
         {
           "key": "F",
-          "text": "Many people in the countryside (乡村) like living in the city."
+          "text": "Many people in the countryside (乡村) like living in the city.",
+          "zh": "许多乡村的人喜欢住在城市里。"
         },
         {
           "key": "G",
-          "text": "He is making cards at home."
+          "text": "He is making cards at home.",
+          "zh": "他正在家里做卡片。"
         }
       ]
     },
@@ -2495,23 +2577,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Fun in After-school Clubs"
+          "text": "Fun in After-school Clubs",
+          "zh": "课后社团的乐趣"
         },
         {
           "key": "B",
-          "text": "A Tour of Our School"
+          "text": "A Tour of Our School",
+          "zh": "参观我们的学校"
         },
         {
           "key": "C",
-          "text": "My Busy School Day"
+          "text": "My Busy School Day",
+          "zh": "我忙碌的校园一天"
         },
         {
           "key": "D",
-          "text": "My Favorite Place at School"
+          "text": "My Favorite Place at School",
+          "zh": "我在学校最喜欢的地方"
         },
         {
           "key": "E",
-          "text": "Learning Outside the Classroom"
+          "text": "Learning Outside the Classroom",
+          "zh": "课堂外的学习"
         }
       ]
     },
@@ -2579,6 +2666,12 @@ window.JINAN_PAPERS.push({
               "How many ...? 多少……",
               "building 楼；建筑物"
             ]
+          },
+          "optionsZh": {
+            "A": "你们学校有图书馆吗？",
+            "B": "你们学校在哪里？",
+            "C": "你们学校有多少栋楼？",
+            "D": "你在哪个班？"
           }
         },
         {
@@ -2601,6 +2694,12 @@ window.JINAN_PAPERS.push({
               "behind 在……后面",
               "classroom building 教学楼"
             ]
+          },
+          "optionsZh": {
+            "A": "它们在学校的中间。",
+            "B": "它们在图书馆后面。",
+            "C": "它们在餐厅旁边。",
+            "D": "它们在操场前面。"
           }
         },
         {
@@ -2623,6 +2722,12 @@ window.JINAN_PAPERS.push({
               "What is ... like? ……是什么样的？",
               "play football 踢足球"
             ]
+          },
+          "optionsZh": {
+            "A": "操场是什么样的？",
+            "B": "操场在哪里？",
+            "C": "有几个操场？",
+            "D": "你喜欢这个操场吗？"
           }
         },
         {
@@ -2645,6 +2750,12 @@ window.JINAN_PAPERS.push({
               "football 足球",
               "dining hall 餐厅"
             ]
+          },
+          "optionsZh": {
+            "A": "它们在教室里。",
+            "B": "它们在图书馆里。",
+            "C": "它们在餐厅里。",
+            "D": "它们在体育馆里。"
           }
         },
         {
@@ -2667,6 +2778,12 @@ window.JINAN_PAPERS.push({
               "in front of 在……前面",
               "library 图书馆"
             ]
+          },
+          "optionsZh": {
+            "A": "它在教学楼后面。",
+            "B": "它在教学楼前面。",
+            "C": "它在操场旁边。",
+            "D": "它在教学楼里。"
           }
         }
       ],
@@ -2899,6 +3016,13 @@ window.JINAN_PAPERS.push({
               "take the school bus 乘校车",
               "India 印度"
             ]
+          },
+          "stemZh": "许多学生乘校车去上学，______在印度，有些校车并不送学生去学校。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "但是",
+            "C": "所以",
+            "D": "或者；否则"
           }
         },
         {
@@ -2920,6 +3044,13 @@ window.JINAN_PAPERS.push({
               "bring ... to ... 把……带到……",
               "them 他们（宾格）"
             ]
+          },
+          "stemZh": "它们把学校带给了______。",
+          "optionsZh": {
+            "A": "他们（宾格）",
+            "B": "他们的（形容词性物主代词）",
+            "C": "他们（主格）",
+            "D": "他们自己（反身代词）"
           }
         },
         {
@@ -2942,6 +3073,13 @@ window.JINAN_PAPERS.push({
               "work on farms 在农场干活",
               "family 家庭"
             ]
+          },
+          "stemZh": "有些人上不了学，因为他们不得不在农场干活来帮助______家庭。",
+          "optionsZh": {
+            "A": "他们（主格）",
+            "B": "他们（宾格）",
+            "C": "他们的（形容词性物主代词）",
+            "D": "他们的（名词性物主代词）"
           }
         },
         {
@@ -2963,6 +3101,13 @@ window.JINAN_PAPERS.push({
               "It's not easy for sb. to do sth. 对某人来说做某事不容易",
               "get to 到达"
             ]
+          },
+          "stemZh": "对他们来说，______学校并不容易。",
+          "optionsZh": {
+            "A": "到达（get 的 -ing 形式）",
+            "B": "到达（动词不定式；It's + 形容词 + for sb. to do sth.）",
+            "C": "到达（动词原形）",
+            "D": "到达（get 的过去式）"
           }
         },
         {
@@ -2985,6 +3130,13 @@ window.JINAN_PAPERS.push({
               "children 孩子们（child 的复数）",
               "turn ... into ... 把……变成……"
             ]
+          },
+          "stemZh": "为了帮助______孩子，一些人把一些公共汽车改造成了学校。",
+          "optionsZh": {
+            "A": "这个（指单数）",
+            "B": "那个（指单数）",
+            "C": "这些（指复数）",
+            "D": "他们（宾格）"
           }
         },
         {
@@ -3007,6 +3159,13 @@ window.JINAN_PAPERS.push({
               "blackboard 黑板",
               "school things 学习用品"
             ]
+          },
+          "stemZh": "车上______一块黑板、一些书和其他学习用品。",
+          "optionsZh": {
+            "A": "有；拥有",
+            "B": "是（be 的第三人称单数形式；there is 有）",
+            "C": "是（be 的复数形式；there are 有）",
+            "D": "是（be 动词原形）"
           }
         },
         {
@@ -3028,6 +3187,13 @@ window.JINAN_PAPERS.push({
               "teacher 老师",
               "a / an 一（个）"
             ]
+          },
+          "stemZh": "车上还有______老师。",
+          "optionsZh": {
+            "A": "一（个）（用在以辅音音素开头的词前）",
+            "B": "一（个）（用在以元音音素开头的词前）",
+            "C": "这；那（定冠词，表示特指）",
+            "D": "不填（零冠词）"
           }
         },
         {
@@ -3049,6 +3215,13 @@ window.JINAN_PAPERS.push({
               "between ... and ... 在……和……之间",
               "give lessons to 给……上课"
             ]
+          },
+          "stemZh": "这位老师给______6 岁和 14 岁的学生上课。",
+          "optionsZh": {
+            "A": "从（from … to … 从……到……）",
+            "B": "在……之间（between … and … 在……和……之间）",
+            "C": "在……下面；低于",
+            "D": "在……里面"
           }
         },
         {
@@ -3071,6 +3244,13 @@ window.JINAN_PAPERS.push({
               "boring 无聊的",
               "enjoy 喜欢；享受"
             ]
+          },
+          "stemZh": "“我喜欢我们的学校。它非常______。”",
+          "optionsZh": {
+            "A": "无聊的；令人厌烦的",
+            "B": "有趣的",
+            "C": "困难的",
+            "D": "累的；疲倦的"
           }
         },
         {
@@ -3093,6 +3273,13 @@ window.JINAN_PAPERS.push({
               "learn to do sth. 学习做某事",
               "read and write 读书写字"
             ]
+          },
+          "stemZh": "它让我们能在车上______读书和写字。”Katie 说。",
+          "optionsZh": {
+            "A": "学习",
+            "B": "玩；玩耍",
+            "C": "工作",
+            "D": "制作；使"
           }
         }
       ],

@@ -72,6 +72,13 @@ window.JINAN_PAPERS.push({
               "weekly adv. 每周",
               "schedule n. 时间安排"
             ]
+          },
+          "stemZh": "瑜伽社和篮球社在哪个方面相似？",
+          "optionsZh": {
+            "A": "活动时间安排。",
+            "B": "要培养的技能。",
+            "C": "成员人数。",
+            "D": "针对年级的要求。"
           }
         },
         {
@@ -108,6 +115,13 @@ window.JINAN_PAPERS.push({
               "interview v. 采访",
               "broadcast n. 广播"
             ]
+          },
+          "stemZh": "哪个社团最适合想当记者的学生？",
+          "optionsZh": {
+            "A": "瑜伽社。",
+            "B": "篮球社。",
+            "C": "演讲社。",
+            "D": "媒体社。"
           }
         },
         {
@@ -144,6 +158,13 @@ window.JINAN_PAPERS.push({
               "argue v. 争论；论证",
               "cooperate v. 合作"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了介绍。",
+            "B": "为了论证。",
+            "C": "为了教育。",
+            "D": "为了合作。"
           }
         }
       ],
@@ -561,6 +582,13 @@ window.JINAN_PAPERS.push({
               "deal with 应对；处理",
               "nervousness n. 紧张"
             ]
+          },
+          "stemZh": "第 2 段中画线短语“heebie-jeebies”是什么意思？",
+          "optionsZh": {
+            "A": "骄傲。",
+            "B": "愤怒。",
+            "C": "紧张。",
+            "D": "兴奋。"
           }
         },
         {
@@ -597,6 +625,13 @@ window.JINAN_PAPERS.push({
               "every other day 每隔一天",
               "performance n. 演出"
             ]
+          },
+          "stemZh": "关于作者在 GSHA 的舞蹈经历，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "芭蕾舞比现代舞容易。",
+            "B": "Smith 女士曾经教过 Debbie Allen。",
+            "C": "舞蹈室过于拥挤。",
+            "D": "他们的演出很受欢迎。"
           }
         },
         {
@@ -633,6 +668,13 @@ window.JINAN_PAPERS.push({
               "shape v. 塑造",
               "individual n. 个人；个体"
             ]
+          },
+          "stemZh": "作者在最后一段暗示了什么？",
+          "optionsZh": {
+            "A": "友谊在校园里很重要。",
+            "B": "背景决定天赋。",
+            "C": "知识来源于经验。",
+            "D": "教育不止于课本。"
           }
         },
         {
@@ -669,6 +711,13 @@ window.JINAN_PAPERS.push({
               "guide n. 指南",
               "review n. 评论"
             ]
+          },
+          "stemZh": "这篇短文是什么类型的文章？",
+          "optionsZh": {
+            "A": "一篇旅行日记。",
+            "B": "一篇个人回忆录。",
+            "C": "一份学校指南。",
+            "D": "一篇书评。"
           }
         }
       ],
@@ -1107,6 +1156,13 @@ window.JINAN_PAPERS.push({
               "flood v. 充斥；淹没",
               "pollution n. 污染"
             ]
+          },
+          "stemZh": "文中提到了传统机器人的什么问题？",
+          "optionsZh": {
+            "A": "它们依赖人类控制。",
+            "B": "它们造成电子污染。",
+            "C": "它们浪费太多电。",
+            "D": "它们导致地球上发生洪水。"
           }
         },
         {
@@ -1143,6 +1199,13 @@ window.JINAN_PAPERS.push({
               "work with 加工；处理",
               "recyclable adj. 可回收利用的"
             ]
+          },
+          "stemZh": "Wei 和 Zhang 为什么为他们的机器人选用纤维素？",
+          "optionsZh": {
+            "A": "它结实且可回收利用。",
+            "B": "它活跃且多变。",
+            "C": "它成本低且易于加工。",
+            "D": "它便于使用且环保。"
           }
         },
         {
@@ -1179,6 +1242,13 @@ window.JINAN_PAPERS.push({
               "operation n. 手术",
               "dangerous waste 危险废弃物"
             ]
+          },
+          "stemZh": "第 4 段主要告诉了我们新型机器人的什么内容？",
+          "optionsZh": {
+            "A": "它们未来的用途。",
+            "B": "它们的新材料。",
+            "C": "它们的天然特性。",
+            "D": "它们的医疗价值。"
           }
         },
         {
@@ -1215,6 +1285,13 @@ window.JINAN_PAPERS.push({
               "confident adj. 有信心的",
               "stage n. 阶段"
             ]
+          },
+          "stemZh": "Hartmann 对可生物降解机器人持什么态度？",
+          "optionsZh": {
+            "A": "怀疑的。",
+            "B": "有信心的。",
+            "C": "不明确的。",
+            "D": "现实的；实事求是的。"
           }
         }
       ],
@@ -1759,6 +1836,13 @@ window.JINAN_PAPERS.push({
               "present v. 呈现；展示",
               "situation n. 情况；情景"
             ]
+          },
+          "stemZh": "作者是如何引出话题的？",
+          "optionsZh": {
+            "A": "通过讲述一个故事。",
+            "B": "通过解释一个事实。",
+            "C": "通过举一个例子。",
+            "D": "通过描述一个情景。"
           }
         },
         {
@@ -1795,6 +1879,13 @@ window.JINAN_PAPERS.push({
               "portion n. （食物的）一份",
               "do more harm than good 弊大于利"
             ]
+          },
+          "stemZh": "哪一项最能描述社交媒体对人们食物选择的影响？",
+          "optionsZh": {
+            "A": "它弊大于利。",
+            "B": "它有好的一面，也有坏的一面。",
+            "C": "它让垃圾食品爱好者受益很多。",
+            "D": "它对人们的饮食几乎没有影响。"
           }
         },
         {
@@ -1831,6 +1922,13 @@ window.JINAN_PAPERS.push({
               "recipe n. 食谱",
               "gather v. 收集"
             ]
+          },
+          "stemZh": "在最后一段中，作者对日常饮食提出了什么建议？",
+          "optionsZh": {
+            "A": "吃摆盘精美的餐馆饭菜。",
+            "B": "尝试那些耗时的网络食谱。",
+            "C": "效仿朋友来选择食物。",
+            "D": "从不同的地方获取新的饮食点子。"
           }
         },
         {
@@ -1867,6 +1965,13 @@ window.JINAN_PAPERS.push({
               "fake adj. 虚假的",
               "habit n. 习惯"
             ]
+          },
+          "stemZh": "下列哪一项可以作为这篇短文的最佳标题？",
+          "optionsZh": {
+            "A": "养成健康饮食习惯的小窍门",
+            "B": "社交媒体在平衡饮食中的作用",
+            "C": "如何避开网上的虚假信息",
+            "D": "社交媒体影响着我们的饮食选择"
           }
         }
       ],
@@ -2312,31 +2417,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "So feel free to reach out to them."
+          "text": "So feel free to reach out to them.",
+          "zh": "所以，尽管放心地去向他们求助吧。"
         },
         {
           "key": "B",
-          "text": "Practice time-management skills."
+          "text": "Practice time-management skills.",
+          "zh": "练习时间管理技能。"
         },
         {
           "key": "C",
-          "text": "It's normal for adults to experience stress."
+          "text": "It's normal for adults to experience stress.",
+          "zh": "成年人经历压力是正常的。"
         },
         {
           "key": "D",
-          "text": "Find a proper person to be your role model."
+          "text": "Find a proper person to be your role model.",
+          "zh": "找一个合适的人做你的榜样。"
         },
         {
           "key": "E",
-          "text": "High school is a time of growth and change."
+          "text": "High school is a time of growth and change.",
+          "zh": "高中是一个成长与变化的时期。"
         },
         {
           "key": "F",
-          "text": "It may be exciting for one but frightening for the other."
+          "text": "It may be exciting for one but frightening for the other.",
+          "zh": "它可能让一个人感到兴奋，却让另一个人感到害怕。"
         },
         {
           "key": "G",
-          "text": "You can remember what you learned better in this way."
+          "text": "You can remember what you learned better in this way.",
+          "zh": "通过这种方式，你能更好地记住所学的内容。"
         }
       ],
       "questions": [
@@ -2945,6 +3057,13 @@ window.JINAN_PAPERS.push({
               "step away from 离开；远离",
               "completely adv. 完全地；彻底地"
             ]
+          },
+          "stemZh": "然而，她从未______远离它。",
+          "optionsZh": {
+            "A": "最终；终于",
+            "B": "完全地；彻底地",
+            "C": "清楚地；明显地",
+            "D": "自然地；当然"
           }
         },
         {
@@ -2980,6 +3099,13 @@ window.JINAN_PAPERS.push({
               "try one's best 尽力",
               "enjoyable adj. 令人愉快的"
             ]
+          },
+          "stemZh": "相反，她尽最大努力把______变成我日常生活中充满乐趣的一部分。",
+          "optionsZh": {
+            "A": "学习",
+            "B": "阅读；读书",
+            "C": "玩耍；演奏",
+            "D": "工作"
           }
         },
         {
@@ -3016,6 +3142,13 @@ window.JINAN_PAPERS.push({
               "mixed with 夹杂着",
               "kindergarten n. 幼儿园"
             ]
+          },
+          "stemZh": "上幼儿园的第一天，我满怀兴奋，又夹杂着______。",
+          "optionsZh": {
+            "A": "愤怒；生气",
+            "B": "后悔；遗憾",
+            "C": "震惊",
+            "D": "焦虑；担忧"
           }
         },
         {
@@ -3051,6 +3184,13 @@ window.JINAN_PAPERS.push({
               "lunch box 午餐盒",
               "inside adv. 在里面"
             ]
+          },
+          "stemZh": "吃点心的时候，我安静地坐着，______了我的午餐盒。",
+          "optionsZh": {
+            "A": "移动；搬动（move 的过去式）",
+            "B": "打开（open 的过去式）",
+            "C": "清洁；打扫（clean 的过去式）",
+            "D": "捐赠；捐献（donate 的过去式）"
           }
         },
         {
@@ -3086,6 +3226,13 @@ window.JINAN_PAPERS.push({
               "in the world 在世界上",
               "warm adj. 温馨的"
             ]
+          },
+          "stemZh": "便条上说她爱我，还说我是世界上______幼儿园小朋友。",
+          "optionsZh": {
+            "A": "第一（个）的；最早的",
+            "B": "相同的；同样的",
+            "C": "下一个的；紧接着的",
+            "D": "最好的；最棒的（good 的最高级）"
           }
         },
         {
@@ -3122,6 +3269,13 @@ window.JINAN_PAPERS.push({
               "smoothly adv. 顺利地",
               "mess up 搞砸"
             ]
+          },
+          "stemZh": "多亏了那张餐巾纸便条，我顺利地______了上幼儿园的第一天。",
+          "optionsZh": {
+            "A": "开始；（足球）开球（kick off 的过去式）",
+            "B": "弄糟；搞砸（mess up 的过去式）",
+            "C": "度过；熬过（get through 的过去式）",
+            "D": "为……做计划（plan for 的过去式）"
           }
         },
         {
@@ -3158,6 +3312,13 @@ window.JINAN_PAPERS.push({
               "far away from 远离",
               "reach v. 到达；送达"
             ]
+          },
+          "stemZh": "即使我去离家很远的______，她的便条依然会送到我手里。",
+          "optionsZh": {
+            "A": "大学；学院（go to college 上大学）",
+            "B": "工作（go to work 去上班）",
+            "C": "医院",
+            "D": "教堂"
           }
         },
         {
@@ -3193,6 +3354,13 @@ window.JINAN_PAPERS.push({
               "although conj. 尽管",
               "unchanged adj. 未改变的"
             ]
+          },
+          "stemZh": "尽管我换了专业，也改变了对世界的______，……",
+          "optionsZh": {
+            "A": "习惯（habit 的复数）",
+            "B": "看法；观点（view 的复数）",
+            "C": "规则（rule 的复数）",
+            "D": "愿望（wish 的复数）"
           }
         },
         {
@@ -3229,6 +3397,13 @@ window.JINAN_PAPERS.push({
               "remain v. 保持；仍然是",
               "support n. 支持"
             ]
+          },
+          "stemZh": "有一件事始终没变——那就是妈妈通过那些简单的餐巾纸便条传递的______鼓励和支持。",
+          "optionsZh": {
+            "A": "礼貌的；客气的",
+            "B": "突然的",
+            "C": "必要的；必需的",
+            "D": "持续不断的；连续的"
           }
         },
         {
@@ -3264,6 +3439,13 @@ window.JINAN_PAPERS.push({
               "return to school 重返校园",
               "degree n. 学位"
             ]
+          },
+          "stemZh": "今年，妈妈______重返校园，攻读教育学位。",
+          "optionsZh": {
+            "A": "决定（decide 的过去式）",
+            "B": "承诺；答应（promise 的过去式）",
+            "C": "拒绝（refuse 的过去式）",
+            "D": "期望；预料（expect 的过去式）"
           }
         },
         {
@@ -3299,6 +3481,13 @@ window.JINAN_PAPERS.push({
               "happily adv. 开心地",
               "gift n. 礼物"
             ]
+          },
+          "stemZh": "她一边打开它，一边开心地______……",
+          "optionsZh": {
+            "A": "数；计算（count 的过去式）",
+            "B": "低声说；耳语（whisper 的过去式）",
+            "C": "笑；大笑（laugh 的过去式）",
+            "D": "教；讲授（teach 的过去式）"
           }
         },
         {
@@ -3334,6 +3523,13 @@ window.JINAN_PAPERS.push({
               "handwritten adj. 手写的",
               "unfold v. 展开"
             ]
+          },
+          "stemZh": "……很快就______那张手写的餐巾纸。",
+          "optionsZh": {
+            "A": "扔；投（throw 的过去式）",
+            "B": "覆盖；遮盖（cover 的过去式）",
+            "C": "注意到（notice 的过去式）",
+            "D": "设计（design 的过去式）"
           }
         },
         {
@@ -3370,6 +3566,13 @@ window.JINAN_PAPERS.push({
               "cheek n. 脸颊",
               "unfold v. 展开"
             ]
+          },
+          "stemZh": "当她展开我那张写着“你能行！”的便条时，______顺着她的脸颊滚落下来。",
+          "optionsZh": {
+            "A": "水",
+            "B": "眼泪；泪水（tear 的复数）",
+            "C": "汗水",
+            "D": "雨滴（raindrop 的复数）"
           }
         },
         {
@@ -3405,6 +3608,13 @@ window.JINAN_PAPERS.push({
               "message n. 信息；心意",
               "Our eyes met. 我们四目相对。"
             ]
+          },
+          "stemZh": "我们四目相对，我知道她读懂了我没有说出口的______。",
+          "optionsZh": {
+            "A": "秘密",
+            "B": "梦想；梦",
+            "C": "要传达的意思；信息",
+            "D": "演讲；讲话"
           }
         },
         {
@@ -3440,6 +3650,13 @@ window.JINAN_PAPERS.push({
               "degree n. 学位",
               "education n. 教育"
             ]
+          },
+          "stemZh": "对我来说，妈妈现在是、将来也永远是一位______。",
+          "optionsZh": {
+            "A": "作家",
+            "B": "教练",
+            "C": "主持人；主人",
+            "D": "老师；教师"
           }
         }
       ],

@@ -193,6 +193,13 @@ window.JINAN_PAPERS.push({
               "children n. 孩子们（child 的复数）",
               "parent n. 父亲；母亲"
             ]
+          },
+          "stemZh": "这些海报是给谁看的？",
+          "optionsZh": {
+            "A": "学生。",
+            "B": "老师。",
+            "C": "医生。",
+            "D": "家长。"
           }
         },
         {
@@ -215,6 +222,13 @@ window.JINAN_PAPERS.push({
               "homework n. 家庭作业",
               "relax v. 放松"
             ]
+          },
+          "stemZh": "孩子们在课后俱乐部可以做什么？",
+          "optionsZh": {
+            "A": "做他们的家庭作业。",
+            "B": "欣赏优美的音乐。",
+            "C": "和老师交谈。",
+            "D": "制作健康的食物。"
           }
         },
         {
@@ -237,6 +251,13 @@ window.JINAN_PAPERS.push({
               "a time 每次",
               "pay v. 付钱"
             ]
+          },
+          "stemZh": "如果 Tom 这周五想参加这两个俱乐部，他需要付多少钱？",
+          "optionsZh": {
+            "A": "7 美元。",
+            "B": "11 美元。",
+            "C": "15 美元。",
+            "D": "22 美元。"
           }
         }
       ],
@@ -478,6 +499,13 @@ window.JINAN_PAPERS.push({
               "polar bear 北极熊",
               "seal n. 海豹"
             ]
+          },
+          "stemZh": "第 2 段中画线词“They”指的是什么？",
+          "optionsZh": {
+            "A": "鱼。",
+            "B": "北极熊。",
+            "C": "海豹。",
+            "D": "水果。"
           }
         },
         {
@@ -500,6 +528,13 @@ window.JINAN_PAPERS.push({
               "dangerous adj. 危险的",
               "be far from 远离"
             ]
+          },
+          "stemZh": "北极熊和黑熊有什么共同之处？",
+          "optionsZh": {
+            "A": "它们非常整洁。",
+            "B": "它们喜欢吃水果。",
+            "C": "它们很危险。",
+            "D": "它们喜欢住在人类附近。"
           }
         },
         {
@@ -522,6 +557,13 @@ window.JINAN_PAPERS.push({
               "know about 了解",
               "Alaska 阿拉斯加（美国的一个州）"
             ]
+          },
+          "stemZh": "作者为什么写这篇短文？",
+          "optionsZh": {
+            "A": "为了让人们不要去看熊。",
+            "B": "为了让人们了解阿拉斯加的熊。",
+            "C": "为了叫人们去阿拉斯加居住。",
+            "D": "为了告诉人们如何充分了解阿拉斯加。"
           }
         },
         {
@@ -544,6 +586,13 @@ window.JINAN_PAPERS.push({
               "nature n. 自然",
               "dictionary n. 词典"
             ]
+          },
+          "stemZh": "我们可能在哪里读到这篇短文？",
+          "optionsZh": {
+            "A": "一本自然类图书。",
+            "B": "一档电视体育节目。",
+            "C": "一本英语词典。",
+            "D": "学校布告栏。"
           }
         }
       ],
@@ -848,6 +897,13 @@ window.JINAN_PAPERS.push({
               "joke n. 笑话",
               "saying n. 谚语；俗语"
             ]
+          },
+          "stemZh": "作者是如何开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过举例子。",
+            "B": "通过讲有趣的笑话。",
+            "C": "通过提出问题。",
+            "D": "通过引用古老的谚语。"
           }
         },
         {
@@ -870,6 +926,13 @@ window.JINAN_PAPERS.push({
               "colourful adj. 色彩鲜艳的",
               "a way of ……的方式"
             ]
+          },
+          "stemZh": "根据短文，“多巴胺穿搭”是什么？",
+          "optionsZh": {
+            "A": "2020 年的一种时尚。",
+            "B": "一种植物。",
+            "C": "一本关于穿衣的书。",
+            "D": "一种穿衣方式。"
           }
         },
         {
@@ -892,6 +955,13 @@ window.JINAN_PAPERS.push({
               "delicious adj. 美味的",
               "exercise v. 锻炼；运动"
             ]
+          },
+          "stemZh": "什么能让我们的大脑释放出多巴胺？",
+          "optionsZh": {
+            "A": "吃难吃的食物。",
+            "B": "读很长的故事。",
+            "C": "听每日新闻。",
+            "D": "上一堂有趣的课。"
           }
         },
         {
@@ -914,6 +984,13 @@ window.JINAN_PAPERS.push({
               "take action 采取行动",
               "relaxed adj. 放松的"
             ]
+          },
+          "stemZh": "如果 Lucy 想在体育比赛前更有活力，哪种颜色是最佳选择？",
+          "optionsZh": {
+            "A": "蓝色。",
+            "B": "红色。",
+            "C": "黄色。",
+            "D": "绿色。"
           }
         },
         {
@@ -936,7 +1013,8 @@ window.JINAN_PAPERS.push({
               "in a word 总之",
               "introduce v. 介绍；引出"
             ]
-          }
+          },
+          "stemZh": "这篇短文的结构是怎样的？"
         }
       ],
       "handout": {
@@ -1824,27 +1902,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Join in school activities."
+          "text": "Join in school activities.",
+          "zh": "参加学校活动。"
         },
         {
           "key": "B",
-          "text": "Drink much water and milk."
+          "text": "Drink much water and milk.",
+          "zh": "多喝水和牛奶。"
         },
         {
           "key": "C",
-          "text": "Here are some ways to help us."
+          "text": "Here are some ways to help us.",
+          "zh": "这里有一些可以帮助我们的方法。"
         },
         {
           "key": "D",
-          "text": "Just stay at home and have a break."
+          "text": "Just stay at home and have a break.",
+          "zh": "就待在家里休息一下吧。"
         },
         {
           "key": "E",
-          "text": "As a saying goes, \"Early to bed, early to rise.\""
+          "text": "As a saying goes, \"Early to bed, early to rise.\"",
+          "zh": "正如俗话所说：“早睡早起。”"
         },
         {
           "key": "F",
-          "text": "These sports take our stress away and make us relaxed."
+          "text": "These sports take our stress away and make us relaxed.",
+          "zh": "这些运动能带走我们的压力，让我们放松下来。"
         }
       ]
     },
@@ -2607,23 +2691,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Every Minute Counts"
+          "text": "Every Minute Counts",
+          "zh": "每一分钟都很重要"
         },
         {
           "key": "B",
-          "text": "Small Job, Big Love"
+          "text": "Small Job, Big Love",
+          "zh": "小工作，大爱心"
         },
         {
           "key": "C",
-          "text": "A New Way of Travel"
+          "text": "A New Way of Travel",
+          "zh": "一种新的出行方式"
         },
         {
           "key": "D",
-          "text": "A Special Friend"
+          "text": "A Special Friend",
+          "zh": "一位特别的朋友"
         },
         {
           "key": "E",
-          "text": "Two Winters in One Country"
+          "text": "Two Winters in One Country",
+          "zh": "一个国家里的两种冬天"
         }
       ]
     },
@@ -2653,6 +2742,12 @@ window.JINAN_PAPERS.push({
               "snack n. 零食",
               "go shopping 去购物"
             ]
+          },
+          "optionsZh": {
+            "A": "派对是什么时候？",
+            "B": "你喜欢气球吗？",
+            "C": "你家在哪里？",
+            "D": "我们需要买什么？"
           }
         },
         {
@@ -2675,6 +2770,12 @@ window.JINAN_PAPERS.push({
               "pink adj. 粉色的",
               "light adj. 浅色的"
             ]
+          },
+          "optionsZh": {
+            "A": "他来自哪里？",
+            "B": "谁会买它们？",
+            "C": "你喜欢什么颜色？",
+            "D": "它们是大的还是小的？"
           }
         },
         {
@@ -2697,6 +2798,12 @@ window.JINAN_PAPERS.push({
               "about adv. 大约",
               "enough adj. 足够的"
             ]
+          },
+          "optionsZh": {
+            "A": "我们大约需要二十个。",
+            "B": "我不喜欢蛋糕。",
+            "C": "他 14 岁。",
+            "D": "它们非常漂亮。"
           }
         },
         {
@@ -2719,6 +2826,12 @@ window.JINAN_PAPERS.push({
               "juice n. 果汁",
               "sound v. 听起来"
             ]
+          },
+          "optionsZh": {
+            "A": "你学习多长时间？",
+            "B": "蛋糕和果汁怎么样？",
+            "C": "谁会来参加派对？",
+            "D": "你喜欢历史书吗？"
           }
         },
         {
@@ -2741,6 +2854,12 @@ window.JINAN_PAPERS.push({
               "a little 有点儿",
               "candy n. 糖果"
             ]
+          },
+          "optionsZh": {
+            "A": "我们买些糖果吧。",
+            "B": "我想唱首歌。",
+            "C": "我喜欢拍照。",
+            "D": "我们一起打篮球吧。"
           }
         }
       ],
@@ -3005,6 +3124,13 @@ window.JINAN_PAPERS.push({
               "dance v. 跳舞",
               "club n. 社团；俱乐部"
             ]
+          },
+          "stemZh": "他非常喜欢它，想在这个社团里______。",
+          "optionsZh": {
+            "A": "工作",
+            "B": "唱歌",
+            "C": "帮助；帮忙",
+            "D": "跳舞"
           }
         },
         {
@@ -3026,6 +3152,13 @@ window.JINAN_PAPERS.push({
               "excitedly adv. 兴奋地",
               "tell sb. about sth. 告诉某人某事"
             ]
+          },
+          "stemZh": "后来放学后，他兴奋地把这件事告诉了______爸爸。",
+          "optionsZh": {
+            "A": "我的",
+            "B": "他的",
+            "C": "她的；她",
+            "D": "我们的"
           }
         },
         {
@@ -3047,6 +3180,13 @@ window.JINAN_PAPERS.push({
               "be for sb. 适合某人",
               "only adv. 只；仅仅"
             ]
+          },
+          "stemZh": "可是爸爸说：“芭蕾不适合______。”",
+          "optionsZh": {
+            "A": "学生（student 的复数）",
+            "B": "女孩（girl 的复数）",
+            "C": "男孩（boy 的复数）",
+            "D": "老师（teacher 的复数）"
           }
         },
         {
@@ -3069,6 +3209,13 @@ window.JINAN_PAPERS.push({
               "wrong adj. 错误的",
               "however adv. 然而"
             ]
+          },
+          "stemZh": "然而，Billy 不认为爸爸是______的，他觉得男孩也可以跳芭蕾。",
+          "optionsZh": {
+            "A": "正确的；对的",
+            "B": "惊讶的",
+            "C": "吃惊的；惊奇的",
+            "D": "兴奋的；激动的"
           }
         },
         {
@@ -3090,6 +3237,13 @@ window.JINAN_PAPERS.push({
               "join v. 加入",
               "Nice to meet you. 很高兴见到你。"
             ]
+          },
+          "stemZh": "我叫 Billy，我非常想______芭蕾舞社团。",
+          "optionsZh": {
+            "A": "买",
+            "B": "找到；发现",
+            "C": "加入；参加",
+            "D": "发送；寄"
           }
         },
         {
@@ -3111,6 +3265,13 @@ window.JINAN_PAPERS.push({
               "from ... to ... 从……到……",
               "between ... and ... 在……和……之间"
             ]
+          },
+          "stemZh": "我们每天下午______4 点到 6 点跳舞。",
+          "optionsZh": {
+            "A": "从（from … to … 从……到……）",
+            "B": "在（某时刻）",
+            "C": "在……之间",
+            "D": "大约；关于"
           }
         },
         {
@@ -3132,6 +3293,13 @@ window.JINAN_PAPERS.push({
               "easy adj. 容易的",
               "be easy for sb. 对某人来说容易"
             ]
+          },
+          "stemZh": "芭蕾对 Billy 来说确实不______。",
+          "optionsZh": {
+            "A": "有趣的；好笑的",
+            "B": "相似的",
+            "C": "容易的",
+            "D": "有魔力的；魔术的"
           }
         },
         {
@@ -3154,6 +3322,13 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "practice v. 练习"
             ]
+          },
+          "stemZh": "但他______放弃，每天都刻苦练习。",
+          "optionsZh": {
+            "A": "经常",
+            "B": "从不",
+            "C": "总是",
+            "D": "有时"
           }
         },
         {
@@ -3176,6 +3351,13 @@ window.JINAN_PAPERS.push({
               "come v. 来；到来",
               "rise v. 升起"
             ]
+          },
+          "stemZh": "六个月后，学校艺术节那天______。",
+          "optionsZh": {
+            "A": "拿；花费（take 的第三人称单数）",
+            "B": "来；到来（come 的第三人称单数）",
+            "C": "升起；上升（rise 的第三人称单数）",
+            "D": "停留；保持（stay 的第三人称单数）"
           }
         },
         {
@@ -3198,6 +3380,13 @@ window.JINAN_PAPERS.push({
               "hard work 努力；刻苦",
               "at that time 那时"
             ]
+          },
+          "stemZh": "你对芭蕾的极大______和你的刻苦努力证明你是对的。",
+          "optionsZh": {
+            "A": "故事",
+            "B": "主意；想法",
+            "C": "愿望",
+            "D": "热爱；爱"
           }
         }
       ],

@@ -52,6 +52,13 @@ window.JINAN_PAPERS.push({
               "life skill 生活技能",
               "everyday adj. 日常的"
             ]
+          },
+          "stemZh": "这项调查是关于什么的？",
+          "optionsZh": {
+            "A": "学习生活技能。",
+            "B": "使用互联网。",
+            "C": "放松的方法。",
+            "D": "要烹饪的食物。"
           }
         },
         {
@@ -74,6 +81,13 @@ window.JINAN_PAPERS.push({
               "useful adj. 有用的",
               "the young 年轻人"
             ]
+          },
+          "stemZh": "有多少年轻人认为学习生活技能是必要的？",
+          "optionsZh": {
+            "A": "大约 71 人。",
+            "B": "大约 452 人。",
+            "C": "大约 929 人。",
+            "D": "大约 2000 人。"
           }
         },
         {
@@ -97,6 +111,13 @@ window.JINAN_PAPERS.push({
               "tidy v. 整理",
               "organize v. 整理；组织"
             ]
+          },
+          "stemZh": "根据调查，年轻人最想学习哪项生活技能？",
+          "optionsZh": {
+            "A": "急救。",
+            "B": "采购食物。",
+            "C": "烹饪。",
+            "D": "整理收纳。"
           }
         },
         {
@@ -119,6 +140,13 @@ window.JINAN_PAPERS.push({
               "all the time 一直；总是",
               "depend on 依靠；依赖"
             ]
+          },
+          "stemZh": "Lin Ya 为什么想学习生活技能？",
+          "optionsZh": {
+            "A": "为了找到一个保持健康的好方法。",
+            "B": "为了不再总是依赖父母。",
+            "C": "为了享受学习新东西的乐趣。",
+            "D": "为了帮助他人更好地生活和学习。"
           }
         },
         {
@@ -141,6 +169,13 @@ window.JINAN_PAPERS.push({
               "guidebook n. 指南；旅行指南",
               "science fiction 科幻小说"
             ]
+          },
+          "stemZh": "这篇短文可能选自哪里？",
+          "optionsZh": {
+            "A": "一本旅游指南。",
+            "B": "一本故事书。",
+            "C": "一部科幻小说。",
+            "D": "一本生活杂志。"
           }
         }
       ],
@@ -435,6 +470,13 @@ window.JINAN_PAPERS.push({
               "earthquake n. 地震",
               "disaster n. 灾难"
             ]
+          },
+          "stemZh": "牛钰是什么时候失去右腿的？",
+          "optionsZh": {
+            "A": "在 2008 年。",
+            "B": "在 2018 年。",
+            "C": "在 2021 年。",
+            "D": "在 2023 年。"
           }
         },
         {
@@ -457,6 +499,13 @@ window.JINAN_PAPERS.push({
               "stop doing sth 停止做某事",
               "hide v. 隐藏"
             ]
+          },
+          "stemZh": "2018 年牛钰决定做什么？",
+          "optionsZh": {
+            "A": "加入校队。",
+            "B": "不再隐藏她的腿。",
+            "C": "在网上分享她的故事。",
+            "D": "当众传递火炬。"
           }
         },
         {
@@ -479,6 +528,13 @@ window.JINAN_PAPERS.push({
               "It takes sb some time to do sth 做某事花费某人多少时间",
               "journey n. 旅程；历程"
             ]
+          },
+          "stemZh": "牛钰跑完半程马拉松花了多长时间？",
+          "optionsZh": {
+            "A": "大约 1 小时。",
+            "B": "大约 2 小时。",
+            "C": "大约 4 小时。",
+            "D": "大约 10 小时。"
           }
         },
         {
@@ -502,6 +558,13 @@ window.JINAN_PAPERS.push({
               "confident adj. 自信的",
               "lazy adj. 懒惰的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述牛钰？",
+          "optionsZh": {
+            "A": "害羞又安静。",
+            "B": "悲伤但美丽。",
+            "C": "可爱但懒惰。",
+            "D": "勇敢又坚强。"
           }
         },
         {
@@ -525,6 +588,13 @@ window.JINAN_PAPERS.push({
               "wound n. 伤口；创伤",
               "pain n. 痛苦"
             ]
+          },
+          "stemZh": "根据短文，灾难能教会我们什么？",
+          "optionsZh": {
+            "A": "永远不要放弃跑步。",
+            "B": "认真地思考灾难。",
+            "C": "尝试参加不同的活动。",
+            "D": "勇敢地面对困难。"
           }
         }
       ],
@@ -940,6 +1010,13 @@ window.JINAN_PAPERS.push({
               "fungi n. 真菌（fungus 的复数）",
               "fungal adj. 真菌的"
             ]
+          },
+          "stemZh": "菌根网络是由什么构成的？",
+          "optionsZh": {
+            "A": "树根。",
+            "B": "土壤和水。",
+            "C": "化学信号。",
+            "D": "细小的真菌丝。"
           }
         },
         {
@@ -963,6 +1040,13 @@ window.JINAN_PAPERS.push({
               "pick up 接收（信息）",
               "insect n. 昆虫"
             ]
+          },
+          "stemZh": "树木是如何驱赶昆虫的？",
+          "optionsZh": {
+            "A": "通过发送真菌丝。",
+            "B": "通过留下信息。",
+            "C": "通过与昆虫搏斗。",
+            "D": "通过制造特殊的汁液。"
           }
         },
         {
@@ -986,6 +1070,13 @@ window.JINAN_PAPERS.push({
               "fight for 争夺",
               "nearby adj. 附近的"
             ]
+          },
+          "stemZh": "树木为什么可能会发出虚假的信息？",
+          "optionsZh": {
+            "A": "为了帮助附近的植物长得更好。",
+            "B": "为了获得更多的阳光、水和养料。",
+            "C": "为了让真菌传播得快得多。",
+            "D": "为了警告其他植物远离。"
           }
         },
         {
@@ -1008,6 +1099,13 @@ window.JINAN_PAPERS.push({
               "impossible adj. 不可能的",
               "percent n. 百分之……"
             ]
+          },
+          "stemZh": "从这项新研究中我们了解到什么？",
+          "optionsZh": {
+            "A": "树木在自身陷入困境时可能不会帮助别的树。",
+            "B": "所有的树木都是地下网络的一部分。",
+            "C": "树木之间的交流比想象的更容易。",
+            "D": "树木不会为了生存而争夺阳光或水。"
           }
         },
         {
@@ -1030,6 +1128,13 @@ window.JINAN_PAPERS.push({
               "study n. 研究",
               "unexpected adj. 出乎意料的"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "真菌为什么传播信号。",
+            "B": "树木如何驱赶昆虫。",
+            "C": "一项关于树木交流的新研究。",
+            "D": "树木与其他植物之间的差异。"
           }
         }
       ],
@@ -1463,6 +1568,13 @@ window.JINAN_PAPERS.push({
               "come into use 投入使用",
               "February n. 二月（缩写 Feb）"
             ]
+          },
+          "stemZh": "中国首个 AI 模型是什么时候迎来它的第一位病人的？",
+          "optionsZh": {
+            "A": "在 2 月 13 日。",
+            "B": "在 1 月 18 日。",
+            "C": "在 2 月 28 日。",
+            "D": "在 1 月 28 日。"
           }
         },
         {
@@ -1486,6 +1598,13 @@ window.JINAN_PAPERS.push({
               "medical history 病史",
               "examine v. 检查；分析"
             ]
+          },
+          "stemZh": "这个 AI 模型是如何得出它的建议的？",
+          "optionsZh": {
+            "A": "通过收集男孩的病历。",
+            "B": "通过给男孩做核磁共振（MRI）检查。",
+            "C": "通过分析男孩的症状和病史。",
+            "D": "通过与其他医院的医生交流。"
           }
         },
         {
@@ -1509,6 +1628,13 @@ window.JINAN_PAPERS.push({
               "train v. 训练",
               "illness n. 疾病"
             ]
+          },
+          "stemZh": "第 4 段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "研发这个 AI 模型的医生人数。",
+            "B": "这个 AI 模型帮助治疗儿童疾病的方式。",
+            "C": "这个 AI 模型的研发背景和作用。",
+            "D": "医院和科技企业之间的差异。"
           }
         },
         {
@@ -1531,6 +1657,13 @@ window.JINAN_PAPERS.push({
               "service n. 服务",
               "step forward 进步"
             ]
+          },
+          "stemZh": "第 5 段中画线词 available 是什么意思？",
+          "optionsZh": {
+            "A": "使用起来很危险的。",
+            "B": "买起来很贵的。",
+            "C": "难以想象的。",
+            "D": "可以获得或使用的。"
           }
         },
         {
@@ -1553,6 +1686,13 @@ window.JINAN_PAPERS.push({
               "healthcare n. 医疗保健",
               "kid n. 小孩"
             ]
+          },
+          "stemZh": "哪一项可以作为这篇短文合适的标题？",
+          "optionsZh": {
+            "A": "北京儿童医院的顶尖专家。",
+            "B": "中国首个儿童医疗保健 AI 模型。",
+            "C": "医疗信息对 AI 的重要性。",
+            "D": "AI 医生帮助解决所有的儿童疾病。"
           }
         }
       ],
@@ -2573,31 +2713,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It is the most beautiful season."
+          "text": "It is the most beautiful season.",
+          "zh": "它是最美丽的季节。"
         },
         {
           "key": "B",
-          "text": "People enjoy delicious mooncakes."
+          "text": "People enjoy delicious mooncakes.",
+          "zh": "人们享用美味的月饼。"
         },
         {
           "key": "C",
-          "text": "As for me, my favourite season is winter."
+          "text": "As for me, my favourite season is winter.",
+          "zh": "至于我，我最喜欢的季节是冬天。"
         },
         {
           "key": "D",
-          "text": "Children like to fly kites on windy afternoons."
+          "text": "Children like to fly kites on windy afternoons.",
+          "zh": "孩子们喜欢在有风的下午放风筝。"
         },
         {
           "key": "E",
-          "text": "Jiaozi is a traditional dish for this special night."
+          "text": "Jiaozi is a traditional dish for this special night.",
+          "zh": "饺子是这个特殊夜晚的传统美食。"
         },
         {
           "key": "F",
-          "text": "Winter is also a time for Chinese people to get together."
+          "text": "Winter is also a time for Chinese people to get together.",
+          "zh": "冬天也是中国人团聚的时节。"
         },
         {
           "key": "G",
-          "text": "Everything turns white and the snowflakes shine in the sun."
+          "text": "Everything turns white and the snowflakes shine in the sun.",
+          "zh": "万物都变成了白色，雪花在阳光下闪闪发光。"
         }
       ]
     },
@@ -2627,6 +2774,13 @@ window.JINAN_PAPERS.push({
               "project n. 项目；课题",
               "topic n. 话题；题目"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Vincent：______我还以为你们的选题很棒呢。",
+          "optionsZh": {
+            "A": "发生什么事了？",
+            "B": "你明白吗？",
+            "C": "你能帮帮我吗？",
+            "D": "天气怎么样？"
           }
         },
         {
@@ -2649,6 +2803,13 @@ window.JINAN_PAPERS.push({
               "meeting n. 会议",
               "fail to do sth 未能做某事"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Vincent：怎么会这样？______",
+          "optionsZh": {
+            "A": "你们去博物馆了吗？",
+            "B": "你打算复习历史吗？",
+            "C": "你们开过小组会吗？",
+            "D": "你认为我们能成功吗？"
           }
         },
         {
@@ -2671,6 +2832,13 @@ window.JINAN_PAPERS.push({
               "solve v. 解决",
               "problem n. 问题"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Jane：没有。那就是最大的问题。______",
+          "optionsZh": {
+            "A": "我们很早就完成了项目。",
+            "B": "我们从来没有分享过各自的计划。",
+            "C": "老师大大地表扬了我们。",
+            "D": "我非常喜欢历史。"
           }
         },
         {
@@ -2693,6 +2861,13 @@ window.JINAN_PAPERS.push({
               "choose v. 选择",
               "leader n. 领导者；组长"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Vincent：你说得对！______",
+          "optionsZh": {
+            "A": "你为什么喜欢它？",
+            "B": "你选了哪一个？",
+            "C": "你们还能做些什么？",
+            "D": "演出什么时候开始？"
           }
         },
         {
@@ -2715,6 +2890,13 @@ window.JINAN_PAPERS.push({
               "go well 进展顺利",
               "idea n. 主意"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Vincent：______这样你们就能确保项目进展顺利了。",
+          "optionsZh": {
+            "A": "玩得开心。",
+            "B": "我们午饭后去吧。",
+            "C": "谢谢你帮我。",
+            "D": "那是个好主意。"
           }
         }
       ],
@@ -2954,6 +3136,13 @@ window.JINAN_PAPERS.push({
               "few adj. 很少的",
               "in front of 在……面前"
             ]
+          },
+          "stemZh": "第 51 空：Betty 是个______女孩，在别人面前话很少。",
+          "optionsZh": {
+            "A": "懒惰的",
+            "B": "害羞的",
+            "C": "大声的；吵闹的",
+            "D": "有趣的；滑稽的"
           }
         },
         {
@@ -2976,6 +3165,13 @@ window.JINAN_PAPERS.push({
               "talk to 和……说话",
               "agree with 同意"
             ]
+          },
+          "stemZh": "第 52 空：而且她几乎不______身边的人。",
+          "optionsZh": {
+            "A": "和……说话（talk to 的过去式）",
+            "B": "同意（agree with 的过去式）",
+            "C": "寻找（look for 的过去式）",
+            "D": "向……学习（learn from 的过去式）"
           }
         },
         {
@@ -2998,6 +3194,13 @@ window.JINAN_PAPERS.push({
               "be different from 与……不同",
               "friend n. 朋友"
             ]
+          },
+          "stemZh": "第 53 空：然而，她的邻居兼______Fiona 和她截然不同。",
+          "optionsZh": {
+            "A": "儿子",
+            "B": "老师",
+            "C": "母亲",
+            "D": "朋友"
           }
         },
         {
@@ -3020,6 +3223,13 @@ window.JINAN_PAPERS.push({
               "awful adj. 糟糕的",
               "clever adj. 聪明的"
             ]
+          },
+          "stemZh": "第 54 空：Fiona 是个______女孩，她喜欢和别人交谈。",
+          "optionsZh": {
+            "A": "糟糕的；可怕的",
+            "B": "聪明的",
+            "C": "外向的",
+            "D": "无聊的；令人厌烦的"
           }
         },
         {
@@ -3042,6 +3252,13 @@ window.JINAN_PAPERS.push({
               "change v. 改变",
               "spare v. 抽出（时间）"
             ]
+          },
+          "stemZh": "第 55 空：她鼓励 Betty ______。",
+          "optionsZh": {
+            "A": "等待",
+            "B": "改变",
+            "C": "帮助",
+            "D": "抽出（时间）；节约"
           }
         },
         {
@@ -3064,6 +3281,13 @@ window.JINAN_PAPERS.push({
               "be full of 充满",
               "duty n. 责任"
             ]
+          },
+          "stemZh": "第 56 空：……但每个人都有______让它开满鲜花。”她对 Betty 说。",
+          "optionsZh": {
+            "A": "能力",
+            "B": "感觉；感受",
+            "C": "问题",
+            "D": "责任；义务"
           }
         },
         {
@@ -3086,6 +3310,13 @@ window.JINAN_PAPERS.push({
               "news n. 消息；新闻",
               "wish n. 祝愿"
             ]
+          },
+          "stemZh": "第 57 空：听了 Fiona 的______之后，Betty 开始改变。",
+          "optionsZh": {
+            "A": "消息；新闻",
+            "B": "歌曲（song 的复数）",
+            "C": "话语（word 的复数）",
+            "D": "愿望；祝愿（wish 的复数）"
           }
         },
         {
@@ -3108,6 +3339,13 @@ window.JINAN_PAPERS.push({
               "theater n. 戏剧；剧院",
               "talent n. 天赋"
             ]
+          },
+          "stemZh": "第 58 空：她开始去上戏剧课，并且喜欢在戏剧社里______。",
+          "optionsZh": {
+            "A": "打猎（hunt 的 -ing 形式）",
+            "B": "搜寻；查找（search 的 -ing 形式）",
+            "C": "描述（describe 的 -ing 形式）",
+            "D": "表演（perform 的 -ing 形式）"
           }
         },
         {
@@ -3130,6 +3368,13 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "success n. 成功"
             ]
+          },
+          "stemZh": "第 59 空：然而，新的问题______远离。",
+          "optionsZh": {
+            "A": "总是",
+            "B": "通常",
+            "C": "从不",
+            "D": "有时"
           }
         },
         {
@@ -3152,6 +3397,13 @@ window.JINAN_PAPERS.push({
               "instead of 而不是",
               "true self 真实的自我"
             ]
+          },
+          "stemZh": "第 60 空：Betty 没有试图去______她，只是一直保持友善，展现真实的自己。",
+          "optionsZh": {
+            "A": "展示；给……看",
+            "B": "使高兴；取悦",
+            "C": "想念；错过",
+            "D": "教"
           }
         },
         {
@@ -3174,6 +3426,13 @@ window.JINAN_PAPERS.push({
               "calm adj. 平静的",
               "be ready to do sth 准备好做某事"
             ]
+          },
+          "stemZh": "第 61 空：所有这些变化都让 Betty 每天都感到______。",
+          "optionsZh": {
+            "A": "厌烦的；无聊的",
+            "B": "紧张的",
+            "C": "平静的",
+            "D": "精神饱满的；新鲜的"
           }
         },
         {
@@ -3196,6 +3455,13 @@ window.JINAN_PAPERS.push({
               "hard work 努力",
               "movie maker 电影制作人"
             ]
+          },
+          "stemZh": "第 62 空：Betty 的努力有了好结果，______镇上的电影制作人 Johnson 先生观看了她的一场戏剧。",
+          "optionsZh": {
+            "A": "如果",
+            "B": "当……时",
+            "C": "在……之前",
+            "D": "虽然；尽管"
           }
         },
         {
@@ -3218,6 +3484,13 @@ window.JINAN_PAPERS.push({
               "invite sb to do sth 邀请某人做某事",
               "star in 主演"
             ]
+          },
+          "stemZh": "第 63 空：他非常______她的表演，于是邀请她在自己的新电影中担任主演。",
+          "optionsZh": {
+            "A": "欣赏；喜爱（enjoy 的过去式）",
+            "B": "影响（influence 的过去式）",
+            "C": "改进；提高（improve 的过去式）",
+            "D": "浪费（waste 的过去式）"
           }
         },
         {
@@ -3240,6 +3513,13 @@ window.JINAN_PAPERS.push({
               "confident adj. 自信的",
               "than before 比以前"
             ]
+          },
+          "stemZh": "第 64 空：Betty ______变得比以前更加自信了。",
+          "optionsZh": {
+            "A": "容易地",
+            "B": "几乎不",
+            "C": "最终；终于",
+            "D": "明智地"
           }
         },
         {
@@ -3262,6 +3542,13 @@ window.JINAN_PAPERS.push({
               "show v. 表明",
               "danger n. 危险"
             ]
+          },
+          "stemZh": "第 65 空：她的______告诉我们，一个好朋友能给人很大的帮助，而且任何人都可以成为更好的人。",
+          "optionsZh": {
+            "A": "计划",
+            "B": "故事",
+            "C": "危险",
+            "D": "关心；照顾"
           }
         }
       ],

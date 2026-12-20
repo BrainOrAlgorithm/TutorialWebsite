@@ -52,6 +52,13 @@ window.JINAN_PAPERS.push({
               "paper flower 纸花",
               "learn painting 学习绘画"
             ]
+          },
+          "stemZh": "学生们在美术社可以做什么？",
+          "optionsZh": {
+            "A": "做运动和唱歌。",
+            "B": "画画和做纸花。",
+            "C": "读书和写故事。",
+            "D": "做饭和看电影。"
           }
         },
         {
@@ -74,6 +81,13 @@ window.JINAN_PAPERS.push({
               "share one's works 分享作品",
               "be on time 准时"
             ]
+          },
+          "stemZh": "谁可以加入美术社？",
+          "optionsZh": {
+            "A": "学校里的所有学生。",
+            "B": "七年级的学生。",
+            "C": "擅长画画的学生。",
+            "D": "上美术课的学生。"
           }
         },
         {
@@ -96,6 +110,13 @@ window.JINAN_PAPERS.push({
               "minute 分钟",
               "quarter 一刻钟；四分之一"
             ]
+          },
+          "stemZh": "每周五美术社的活动持续多长时间？",
+          "optionsZh": {
+            "A": "20 分钟。",
+            "B": "30 分钟。",
+            "C": "45 分钟。",
+            "D": "50 分钟。"
           }
         },
         {
@@ -118,6 +139,13 @@ window.JINAN_PAPERS.push({
               "call v. 给……打电话",
               "information n. 信息"
             ]
+          },
+          "stemZh": "你怎样才能获得更多信息？",
+          "optionsZh": {
+            "A": "发电子邮件到 wang@happymail 联系王先生（Mr Wang）。",
+            "B": "拨打 0416-3139966 给王先生（Mr Wang）打电话。",
+            "C": "发电子邮件到 wang@happymail 联系王太太（Mrs Wang）。",
+            "D": "拨打 0419-3139955 给王太太（Mrs Wang）打电话。"
           }
         },
         {
@@ -140,6 +168,13 @@ window.JINAN_PAPERS.push({
               "school newspaper 校报",
               "club 俱乐部；社团"
             ]
+          },
+          "stemZh": "你可以在哪里读到这则广告？",
+          "optionsZh": {
+            "A": "在一本故事书里。",
+            "B": "在一本科学书里。",
+            "C": "在校报上。",
+            "D": "在一本历史书里。"
           }
         }
       ],
@@ -418,6 +453,13 @@ window.JINAN_PAPERS.push({
               "summer vacation 暑假",
               "take photos 拍照"
             ]
+          },
+          "stemZh": "Sarah 希望暑假和她的朋友一起做什么？",
+          "optionsZh": {
+            "A": "去意大利旅行。",
+            "B": "一起读书。",
+            "C": "在户外做运动。",
+            "D": "每天讲笑话。"
           }
         },
         {
@@ -441,6 +483,13 @@ window.JINAN_PAPERS.push({
               "active adj. 活跃的",
               "quiet adj. 安静的"
             ]
+          },
+          "stemZh": "文中单词“serious”最有可能是什么意思？",
+          "optionsZh": {
+            "A": "聪明的。",
+            "B": "勤奋的。",
+            "C": "友善的。",
+            "D": "安静的。"
           }
         },
         {
@@ -463,6 +512,13 @@ window.JINAN_PAPERS.push({
               "join v. 加入；参加",
               "soccer n. 足球"
             ]
+          },
+          "stemZh": "如果朋友邀请 Sophia 踢足球，她可能会有什么感受？",
+          "optionsZh": {
+            "A": "高兴。",
+            "B": "难过。",
+            "C": "生气。",
+            "D": "害羞。"
           }
         },
         {
@@ -486,6 +542,13 @@ window.JINAN_PAPERS.push({
               "a sense of humor 幽默感",
               "make sb laugh 使某人发笑"
             ]
+          },
+          "stemZh": "Mike 是个风趣的男孩，总是讲好笑的笑话。谁可能最喜欢和他交朋友？",
+          "optionsZh": {
+            "A": "Sarah（萨拉）。",
+            "B": "Alan（艾伦）。",
+            "C": "Peter（彼得）。",
+            "D": "Sophia（索菲娅）。"
           }
         },
         {
@@ -508,6 +571,13 @@ window.JINAN_PAPERS.push({
               "kind n. 种类",
               "different adj. 不同的"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "朋友之间应该喜欢同样的东西。",
+            "B": "不同的人想要不同类型的朋友。",
+            "C": "结交有趣的朋友很重要。",
+            "D": "拥有比你聪明的朋友是件好事。"
           }
         }
       ],
@@ -805,6 +875,13 @@ window.JINAN_PAPERS.push({
               "score n. 分数",
               "feel sad 感到难过"
             ]
+          },
+          "stemZh": "Tom 看到数学试卷上的分数后做了什么？",
+          "optionsZh": {
+            "A": "他回到自己的房间哭了起来。",
+            "B": "他回到家，感到很难过。",
+            "C": "他打电话给朋友谈论这件事。",
+            "D": "他把试卷扔进了垃圾桶。"
           }
         },
         {
@@ -827,6 +904,13 @@ window.JINAN_PAPERS.push({
               "kindly adv. 亲切地",
               "winter n. 冬天"
             ]
+          },
+          "stemZh": "爷爷起初为什么给 Tom 一杯热水？",
+          "optionsZh": {
+            "A": "为了帮助他记住数学分数。",
+            "B": "为了帮助他做家庭作业。",
+            "C": "为了在寒冷的日子里暖暖他的手。",
+            "D": "为了向他展示如何泡茶。"
           }
         },
         {
@@ -850,6 +934,13 @@ window.JINAN_PAPERS.push({
               "take a drink 喝一口",
               "tasteless adj. 没有味道的"
             ]
+          },
+          "stemZh": "关于这个故事，哪一句是正确的？",
+          "optionsZh": {
+            "A": "Tom 看到数学分数后感到很高兴。",
+            "B": "Tom 一开始很快就把热水全喝光了。",
+            "C": "爷爷放进茶是因为水太烫了。",
+            "D": "爷爷放入茶包后，水变了颜色。"
           }
         },
         {
@@ -873,6 +964,13 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物",
               "helpful adj. 有益的"
             ]
+          },
+          "stemZh": "Tom 从爷爷那里学到的主要道理是什么？",
+          "optionsZh": {
+            "A": "泡好茶需要很烫的水。",
+            "B": "我们应该总是听祖父母的话。",
+            "C": "如果我们能从困难中学习，困难就会对我们有帮助。",
+            "D": "冬天是喝热饮的最佳时节。"
           }
         },
         {
@@ -895,6 +993,13 @@ window.JINAN_PAPERS.push({
               "helpful adj. 乐于助人的；有帮助的",
               "strict adj. 严格的"
             ]
+          },
+          "stemZh": "爷爷可能是一个什么样的人？",
+          "optionsZh": {
+            "A": "严格又严肃。",
+            "B": "体贴又乐于助人。",
+            "C": "风趣又懒惰。",
+            "D": "安静又害羞。"
           }
         }
       ],
@@ -1355,6 +1460,13 @@ window.JINAN_PAPERS.push({
               "more importantly 更重要的是",
               "carry v. 携带"
             ]
+          },
+          "stemZh": "根据第 1 段，孩子常常和父母相像有____个原因。",
+          "optionsZh": {
+            "A": "一",
+            "B": "两",
+            "C": "三",
+            "D": "四"
           }
         },
         {
@@ -1377,6 +1489,13 @@ window.JINAN_PAPERS.push({
               "height n. 身高",
               "favorite adj. 最喜欢的"
             ]
+          },
+          "stemZh": "根据短文，基因不决定什么？",
+          "optionsZh": {
+            "A": "最喜欢的食物。",
+            "B": "眼睛的颜色。",
+            "C": "身高。",
+            "D": "头发的颜色。"
           }
         },
         {
@@ -1399,6 +1518,13 @@ window.JINAN_PAPERS.push({
               "special adj. 特别的",
               "mix n. 混合；混合体"
             ]
+          },
+          "stemZh": "第 4 段中单词“unique”最有可能是什么意思？",
+          "optionsZh": {
+            "A": "相同的。",
+            "B": "健康的。",
+            "C": "不同的。",
+            "D": "受欢迎的。"
           }
         },
         {
@@ -1422,6 +1548,13 @@ window.JINAN_PAPERS.push({
               "experience n. 经历",
               "look different from 看起来与……不同"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项最有可能是正确的？",
+          "optionsZh": {
+            "A": "孩子可能长得和父母不一样。",
+            "B": "基因决定一个人的一切。",
+            "C": "孩子总是和父母长得一模一样。",
+            "D": "我们的经历不会改变我们是怎样的人。"
           }
         },
         {
@@ -1444,6 +1577,13 @@ window.JINAN_PAPERS.push({
               "influence v. 影响",
               "choice n. 选择"
             ]
+          },
+          "stemZh": "哪一项是这篇短文的合适标题？",
+          "optionsZh": {
+            "A": "为什么孩子长得像父母",
+            "B": "基因如何造就了你",
+            "C": "不只是基因：是什么让你成为你",
+            "D": "单眼皮和双眼皮的秘密"
           }
         }
       ],
@@ -1838,7 +1978,8 @@ window.JINAN_PAPERS.push({
               "health n. 健康",
               "energy n. 能量；精力"
             ]
-          }
+          },
+          "stemZh": "我们知道，锻炼在我们的生活中很重要。每个人都需要锻炼。______"
         },
         {
           "num": 42,
@@ -1863,7 +2004,8 @@ window.JINAN_PAPERS.push({
               "tip n. 建议；窍门",
               "easy adj. 容易的"
             ]
-          }
+          },
+          "stemZh": "做运动很容易。______"
         },
         {
           "num": 43,
@@ -1888,7 +2030,8 @@ window.JINAN_PAPERS.push({
               "jump v. 跳",
               "for example 例如"
             ]
-          }
+          },
+          "stemZh": "______这些都是简单的方法。例如，你每天步行去教室。"
         },
         {
           "num": 44,
@@ -1913,7 +2056,8 @@ window.JINAN_PAPERS.push({
               "gym n. 体育馆",
               "sports field 操场；运动场"
             ]
-          }
+          },
+          "stemZh": "好好利用你们学校的体育馆或操场。你可以在体育馆里打篮球或网球。______"
         },
         {
           "num": 45,
@@ -1938,7 +2082,8 @@ window.JINAN_PAPERS.push({
               "together adv. 一起",
               "running club 跑步俱乐部"
             ]
-          }
+          },
+          "stemZh": "______你可以和朋友们在任何你喜欢的地方做运动。"
         }
       ],
       "handout": {
@@ -2259,31 +2404,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "You can walk, run or only jump."
+          "text": "You can walk, run or only jump.",
+          "zh": "你可以走路、跑步，或者只是跳一跳。"
         },
         {
           "key": "B",
-          "text": "Doctors say doing sports is good for our health."
+          "text": "Doctors say doing sports is good for our health.",
+          "zh": "医生说，做运动对我们的健康有好处。"
         },
         {
           "key": "C",
-          "text": "It's important to wear comfortable shoes."
+          "text": "It's important to wear comfortable shoes.",
+          "zh": "穿舒适的鞋子很重要。"
         },
         {
           "key": "D",
-          "text": "Here are some useful tips for you."
+          "text": "Here are some useful tips for you.",
+          "zh": "这里有一些对你有用的小建议。"
         },
         {
           "key": "E",
-          "text": "You can also play football on the sports field."
+          "text": "You can also play football on the sports field.",
+          "zh": "你也可以在操场上踢足球。"
         },
         {
           "key": "F",
-          "text": "Friends can exercise together."
+          "text": "Friends can exercise together.",
+          "zh": "朋友们可以一起锻炼。"
         },
         {
           "key": "G",
-          "text": "Swimming is a very good sport in summer."
+          "text": "Swimming is a very good sport in summer.",
+          "zh": "游泳是夏天一项非常好的运动。"
         }
       ]
     },
@@ -2313,6 +2465,13 @@ window.JINAN_PAPERS.push({
               "question n. 问题",
               "volunteer group 志愿者小组"
             ]
+          },
+          "stemZh": "Jones 女士：好啊！______ / Tom：当然可以。",
+          "optionsZh": {
+            "A": "我可以知道你的名字吗？",
+            "B": "我可以问你几个问题吗？",
+            "C": "我可以去公园吗？",
+            "D": "我可以开门吗？"
           }
         },
         {
@@ -2335,6 +2494,13 @@ window.JINAN_PAPERS.push({
               "French n. 法语",
               "would like to do 想要做"
             ]
+          },
+          "stemZh": "Jones 女士：______ / Tom：中文和英语。我想学法语。",
+          "optionsZh": {
+            "A": "你会说哪些语言？",
+            "B": "你喜欢什么颜色？",
+            "C": "我能为你做些什么？",
+            "D": "你最喜欢的科目是什么？"
           }
         },
         {
@@ -2357,6 +2523,13 @@ window.JINAN_PAPERS.push({
               "travel v. 旅行",
               "instrument n. 乐器"
             ]
+          },
+          "stemZh": "Jones 女士：好的。你有什么爱好吗？ / Tom：有。______而且我也喜欢旅行。",
+          "optionsZh": {
+            "A": "我住在中国。",
+            "B": "我会弹吉他。",
+            "C": "我最喜欢星期天。",
+            "D": "我很喜欢打篮球。"
           }
         },
         {
@@ -2379,6 +2552,13 @@ window.JINAN_PAPERS.push({
               "work out 解决",
               "difficult adj. 困难的"
             ]
+          },
+          "stemZh": "Jones 女士：再问一个问题……你为什么想当志愿者？ / Tom：______我喜欢帮助别人解决难题。",
+          "optionsZh": {
+            "A": "我擅长唱歌。",
+            "B": "我擅长和数字打交道。",
+            "C": "我善于和别人相处。",
+            "D": "我乒乓球打得很好。"
           }
         },
         {
@@ -2401,6 +2581,13 @@ window.JINAN_PAPERS.push({
               "group n. 小组",
               "everyone pron. 每个人"
             ]
+          },
+          "stemZh": "Jones 女士：太好了。小组里的每个人都会喜欢你的。______",
+          "optionsZh": {
+            "A": "你可以回家了。",
+            "B": "我不能告诉你那件事。",
+            "C": "我可以帮助你。",
+            "D": "你可以成为小组的一员了。"
           }
         }
       ],
@@ -2668,6 +2855,13 @@ window.JINAN_PAPERS.push({
               "matter v. 要紧；重要",
               "practice v. 练习"
             ]
+          },
+          "stemZh": "他练得很多，总是想______。对他来说，赢是唯一重要的事。",
+          "optionsZh": {
+            "A": "观看",
+            "B": "开始",
+            "C": "玩；打（球）",
+            "D": "赢；获胜"
           }
         },
         {
@@ -2690,6 +2884,13 @@ window.JINAN_PAPERS.push({
               "sad adj. 难过的",
               "bored adj. 厌烦的"
             ]
+          },
+          "stemZh": "他输的时候会感到非常______。",
+          "optionsZh": {
+            "A": "高兴的",
+            "B": "难过的",
+            "C": "惊讶的",
+            "D": "厌倦的；感到无聊的"
           }
         },
         {
@@ -2712,6 +2913,13 @@ window.JINAN_PAPERS.push({
               "club n. 俱乐部；社团",
               "final n. 决赛"
             ]
+          },
+          "stemZh": "今年，Peter 加入了学校的乒乓球______。他的队伍表现很好，打进了决赛。",
+          "optionsZh": {
+            "A": "俱乐部；社团",
+            "B": "班级；课",
+            "C": "学校",
+            "D": "家庭"
           }
         },
         {
@@ -2734,6 +2942,13 @@ window.JINAN_PAPERS.push({
               "teacher n. 老师",
               "cousin n. 堂（表）兄弟姐妹"
             ]
+          },
+          "stemZh": "比赛前，他的______李先生（Mr. Li）对他说：“打乒乓球不只是为了赢。……”",
+          "optionsZh": {
+            "A": "父亲",
+            "B": "老师",
+            "C": "朋友",
+            "D": "堂（表）兄弟姐妹"
           }
         },
         {
@@ -2756,6 +2971,13 @@ window.JINAN_PAPERS.push({
               "learn v. 学习",
               "enjoy v. 享受"
             ]
+          },
+          "stemZh": "“打乒乓球不只是为了赢，它也关乎______和享受比赛。”",
+          "optionsZh": {
+            "A": "问候；打招呼（greet 的 -ing 形式）",
+            "B": "展示；表演（show 的 -ing 形式）",
+            "C": "学习（learn 的 -ing 形式）",
+            "D": "跑步（run 的 -ing 形式）"
           }
         },
         {
@@ -2778,6 +3000,13 @@ window.JINAN_PAPERS.push({
               "final adj. 最后的；决赛的",
               "collect v. 收集"
             ]
+          },
+          "stemZh": "Peter 每天都在为决赛______。",
+          "optionsZh": {
+            "A": "准备（prepare 的第三人称单数；prepare for 为……做准备）",
+            "B": "绘画；粉刷（paint 的第三人称单数）",
+            "C": "收集（collect 的第三人称单数）",
+            "D": "选择（choose 的第三人称单数）"
           }
         },
         {
@@ -2800,6 +3029,13 @@ window.JINAN_PAPERS.push({
               "but conj. 但是",
               "lose v. 输"
             ]
+          },
+          "stemZh": "他尽了最大努力，______他输了。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "但是",
+            "C": "因为",
+            "D": "所以"
           }
         },
         {
@@ -2822,6 +3058,13 @@ window.JINAN_PAPERS.push({
               "help v. 帮助",
               "member n. 成员"
             ]
+          },
+          "stemZh": "第二周，李先生让 Peter ______一些俱乐部的新成员。",
+          "optionsZh": {
+            "A": "打破；弄坏",
+            "B": "种植；生长",
+            "C": "帮助",
+            "D": "打电话给；称呼"
           }
         },
         {
@@ -2844,6 +3087,13 @@ window.JINAN_PAPERS.push({
               "bat n. 球拍",
               "hit v. 击；打"
             ]
+          },
+          "stemZh": "他教他们______握拍和击球。",
+          "optionsZh": {
+            "A": "什么",
+            "B": "在哪里",
+            "C": "什么时候",
+            "D": "怎样；如何"
           }
         },
         {
@@ -2866,6 +3116,13 @@ window.JINAN_PAPERS.push({
               "slowly adv. 慢慢地",
               "help others 帮助别人"
             ]
+          },
+          "stemZh": "慢慢地，Peter 在帮助别人中找到了______。",
+          "optionsZh": {
+            "A": "乐趣",
+            "B": "分数；记号",
+            "C": "部分",
+            "D": "高度；身高"
           }
         },
         {
@@ -2888,6 +3145,13 @@ window.JINAN_PAPERS.push({
               "get angry 生气",
               "make mistakes 犯错"
             ]
+          },
+          "stemZh": "他们犯错时，他______生气。",
+          "optionsZh": {
+            "A": "总是",
+            "B": "通常",
+            "C": "从不",
+            "D": "有时"
           }
         },
         {
@@ -2910,6 +3174,13 @@ window.JINAN_PAPERS.push({
               "words n. 话语",
               "count v. 数数"
             ]
+          },
+          "stemZh": "Peter 说：“没关系，我们再试一次。”现在，他______李先生的话。",
+          "optionsZh": {
+            "A": "记得；想起（remember 的第三人称单数）",
+            "B": "数；计算（count 的第三人称单数）",
+            "C": "问；要求（ask 的第三人称单数）",
+            "D": "圈出；环绕（circle 的第三人称单数）"
           }
         },
         {
@@ -2932,6 +3203,13 @@ window.JINAN_PAPERS.push({
               "warm adj. 温暖的",
               "happily adv. 开心地"
             ]
+          },
+          "stemZh": "看到 Tim 的______，Peter 心里感到很温暖。",
+          "optionsZh": {
+            "A": "问题；难题",
+            "B": "象征；符号",
+            "C": "微笑；笑容",
+            "D": "错误"
           }
         },
         {
@@ -2954,6 +3232,13 @@ window.JINAN_PAPERS.push({
               "joy n. 快乐",
               "happiness n. 幸福；快乐"
             ]
+          },
+          "stemZh": "他终于明白了：与他人______快乐是很重要的。",
+          "optionsZh": {
+            "A": "分享",
+            "B": "拿；带走",
+            "C": "给",
+            "D": "得到"
           }
         },
         {
@@ -2976,6 +3261,13 @@ window.JINAN_PAPERS.push({
               "friend n. 朋友",
               "together adv. 一起"
             ]
+          },
+          "stemZh": "他也懂得，______真正的朋友会一起分享快乐。",
+          "optionsZh": {
+            "A": "一（个）（用在以元音音素开头的词前）",
+            "B": "一（个）（用在以辅音音素开头的词前）",
+            "C": "这；那（定冠词，表示特指）",
+            "D": "不填（零冠词）"
           }
         }
       ],

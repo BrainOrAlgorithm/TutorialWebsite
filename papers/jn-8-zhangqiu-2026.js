@@ -53,6 +53,13 @@ window.JINAN_PAPERS.push({
               "underweight adj. 体重过轻的",
               "normal adj. 正常的"
             ]
+          },
+          "stemZh": "如果一个男孩的 BMI 是 32，我们可以推断出什么？",
+          "optionsZh": {
+            "A": "他体重过轻。",
+            "B": "他体重正常。",
+            "C": "他肥胖。",
+            "D": "他超重。"
           }
         },
         {
@@ -76,6 +83,13 @@ window.JINAN_PAPERS.push({
               "blood pressure 血压",
               "cancer n. 癌症"
             ]
+          },
+          "stemZh": "肥胖会导致什么问题？",
+          "optionsZh": {
+            "A": "心脏问题。",
+            "B": "牙痛。",
+            "C": "工作压力。",
+            "D": "腿疼。"
           }
         },
         {
@@ -99,6 +113,13 @@ window.JINAN_PAPERS.push({
               "junk food 垃圾食品",
               "exercise v. 锻炼"
             ]
+          },
+          "stemZh": "下列哪一项是控制体重的错误方法？",
+          "optionsZh": {
+            "A": "学会放松，睡个好觉。",
+            "B": "做运动，多喝水。",
+            "C": "多吃水果，多锻炼。",
+            "D": "少锻炼，多吃垃圾食品。"
           }
         },
         {
@@ -122,6 +143,13 @@ window.JINAN_PAPERS.push({
               "solve v. 解决",
               "encourage v. 鼓励"
             ]
+          },
+          "stemZh": "这篇短文想要告诉我们什么？",
+          "optionsZh": {
+            "A": "为了告诉瘦人如何变得更胖。",
+            "B": "为了鼓励人们参加运动会。",
+            "C": "为了介绍充足睡眠的重要性。",
+            "D": "为了说明肥胖问题以及解决它的方法。"
           }
         },
         {
@@ -145,6 +173,13 @@ window.JINAN_PAPERS.push({
               "technology n. 科技",
               "science n. 科学"
             ]
+          },
+          "stemZh": "我们可以在杂志的哪个栏目中找到这篇短文？",
+          "optionsZh": {
+            "A": "健康。",
+            "B": "历史。",
+            "C": "科技。",
+            "D": "科学。"
           }
         }
       ],
@@ -438,6 +473,13 @@ window.JINAN_PAPERS.push({
               "cost v. 花费；价钱为",
               "spend v. 花费"
             ]
+          },
+          "stemZh": "这家 AI 餐厅的饭菜怎么样？",
+          "optionsZh": {
+            "A": "便宜。",
+            "B": "健康。",
+            "C": "昂贵。",
+            "D": "新鲜。"
           }
         },
         {
@@ -461,6 +503,13 @@ window.JINAN_PAPERS.push({
               "p.m. 下午；晚上",
               "from ... to ... 从……到……"
             ]
+          },
+          "stemZh": "这家 AI 餐厅营业多少个小时？",
+          "optionsZh": {
+            "A": "7 个小时。",
+            "B": "9 个小时。",
+            "C": "12 个小时。",
+            "D": "24 个小时。"
           }
         },
         {
@@ -484,6 +533,13 @@ window.JINAN_PAPERS.push({
               "system n. 系统",
               "help n. 帮助"
             ]
+          },
+          "stemZh": "如果顾客在这家 AI 餐厅不知道吃什么，他们会怎么做？",
+          "optionsZh": {
+            "A": "向 AI 求助。",
+            "B": "随便点他们找到的菜。",
+            "C": "离开餐厅。",
+            "D": "让 AI 替他们选。"
           }
         },
         {
@@ -507,6 +563,13 @@ window.JINAN_PAPERS.push({
               "pay v. 付钱",
               "fingerprint n. 指纹"
             ]
+          },
+          "stemZh": "顾客如何知道菜品的价格？",
+          "optionsZh": {
+            "A": "通过智能餐桌。",
+            "B": "通过刷脸。",
+            "C": "通过手机。",
+            "D": "通过刷指纹。"
           }
         },
         {
@@ -530,6 +593,13 @@ window.JINAN_PAPERS.push({
               "faraway adj. 遥远的",
               "have a meal 吃饭"
             ]
+          },
+          "stemZh": "作者在最后一段可能会谈论什么？",
+          "optionsZh": {
+            "A": "AI 让人们有了更多的付款方式。",
+            "B": "将来 AI 餐厅会更少。",
+            "C": "这家 AI 餐厅会比以前更受欢迎。",
+            "D": "很少有机器人会在餐馆里帮顾客做饭。"
           }
         }
       ],
@@ -933,6 +1003,13 @@ window.JINAN_PAPERS.push({
               "golden age 黄金时代",
               "among prep. 在……之中"
             ]
+          },
+          "stemZh": "关于中国古代的外卖，我们了解到什么？",
+          "optionsZh": {
+            "A": "它非常昂贵。",
+            "B": "它只为重要人物服务。",
+            "C": "这个说法最早是在汉代使用的。",
+            "D": "它在宋代流行起来。"
           }
         },
         {
@@ -956,6 +1033,13 @@ window.JINAN_PAPERS.push({
               "delivery n. 递送；投递",
               "bring v. 带来；送来"
             ]
+          },
+          "stemZh": "在宋代，人们是如何拿到外卖的？",
+          "optionsZh": {
+            "A": "由闲汉给他们送来。",
+            "B": "他们自己去取。",
+            "C": "饭菜做好后由厨师送去。",
+            "D": "他们派仆人把饭菜带回来。"
           }
         },
         {
@@ -995,7 +1079,8 @@ window.JINAN_PAPERS.push({
               "pour v. 倒；灌",
               "on top 在上面"
             ]
-          }
+          },
+          "stemZh": "哪幅图正确地展示了宋代的温盘？"
         },
         {
           "num": 34,
@@ -1018,6 +1103,13 @@ window.JINAN_PAPERS.push({
               "clever adj. 聪明的",
               "tool n. 工具"
             ]
+          },
+          "stemZh": "最后一段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "现代技术能轻松地让外卖饭菜保持温热。",
+            "B": "宋代人很善于解决问题。",
+            "C": "温盘是一种让外卖饭菜保持温热的特殊工具。",
+            "D": "热水在中国古代的外卖中被广泛使用。"
           }
         },
         {
@@ -1041,6 +1133,13 @@ window.JINAN_PAPERS.push({
               "order v. 订购；点餐",
               "title n. 标题"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "外卖的历史",
+            "B": "宋代的外卖",
+            "C": "古代中国如何订餐",
+            "D": "一种特殊的盘子：宋代的温盘"
           }
         }
       ],
@@ -1462,6 +1561,13 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "comfortable adj. 舒适的"
             ]
+          },
+          "stemZh": "到 2100 年，去火星的太空旅行会是怎样的？",
+          "optionsZh": {
+            "A": "远不如现在舒适。",
+            "B": "比现在舒适得多。",
+            "C": "比现在慢得多。",
+            "D": "比现在快得多。"
           }
         },
         {
@@ -1485,6 +1591,13 @@ window.JINAN_PAPERS.push({
               "be able to 能够",
               "air n. 空气"
             ]
+          },
+          "stemZh": "下列哪一项适合填在第 3 段的“▲”处？",
+          "optionsZh": {
+            "A": "那里将不会有动物生活。",
+            "B": "它们将从太阳获取光照。",
+            "C": "它们将为我们提供食物和空气。",
+            "D": "它们将改变那里的温度。"
           }
         },
         {
@@ -1508,6 +1621,13 @@ window.JINAN_PAPERS.push({
               "push v. 推",
               "heavy adj. 重的"
             ]
+          },
+          "stemZh": "画线词 attracts 可能是什么意思？",
+          "optionsZh": {
+            "A": "拉。",
+            "B": "推。",
+            "C": "给。",
+            "D": "错过；想念。"
           }
         },
         {
@@ -1531,6 +1651,13 @@ window.JINAN_PAPERS.push({
               "be connected to 与……相连",
               "Internet n. 互联网"
             ]
+          },
+          "stemZh": "作者为什么说火星上的生活会更好？",
+          "optionsZh": {
+            "A": "因为那里的食物会更美味。",
+            "B": "因为学生们将在那里上网络学校。",
+            "C": "因为人们会享受太空旅行。",
+            "D": "因为所有的电脑都将连上互联网。"
           }
         },
         {
@@ -1554,6 +1681,13 @@ window.JINAN_PAPERS.push({
               "future n. 将来；未来",
               "title n. 标题"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "人们将如何前往火星？",
+            "B": "火星上的生活会是什么样子？",
+            "C": "什么时候所有人都会住在火星上？",
+            "D": "未来人们将住在哪里？"
           }
         }
       ],
@@ -2464,31 +2598,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Li Zhongqin is one of them."
+          "text": "Li Zhongqin is one of them.",
+          "zh": "李忠琴就是其中之一。"
         },
         {
           "key": "B",
-          "text": "They make going to the doctor easier."
+          "text": "They make going to the doctor easier.",
+          "zh": "他们让看病变得更容易。"
         },
         {
           "key": "C",
-          "text": "Patient companions can do many things."
+          "text": "Patient companions can do many things.",
+          "zh": "陪诊师可以做很多事情。"
         },
         {
           "key": "D",
-          "text": "Sick people are worried about their illness."
+          "text": "Sick people are worried about their illness.",
+          "zh": "病人们为自己的病情担忧。"
         },
         {
           "key": "E",
-          "text": "Others don't know how to use machines or what to do."
+          "text": "Others don't know how to use machines or what to do.",
+          "zh": "另一些人不知道怎么使用机器，也不知道该做什么。"
         },
         {
           "key": "F",
-          "text": "Without them, most of us can still see the doctor easily."
+          "text": "Without them, most of us can still see the doctor easily.",
+          "zh": "没有他们，我们大多数人也仍然能轻松地看病。"
         },
         {
           "key": "G",
-          "text": "By then, patient companions will be able to provide better services for sick people."
+          "text": "By then, patient companions will be able to provide better services for sick people.",
+          "zh": "到那时，陪诊师将能够为病人提供更好的服务。"
         }
       ]
     },
@@ -2518,6 +2659,13 @@ window.JINAN_PAPERS.push({
               "leave for 动身前往",
               "say goodbye to 向……告别"
             ]
+          },
+          "stemZh": "第 46 空：A：嗨，Laura。你看起来很担心。______",
+          "optionsZh": {
+            "A": "它是什么时候开始的？",
+            "B": "发生什么事了？",
+            "C": "你的老师是谁？",
+            "D": "饭菜怎么样？"
           }
         },
         {
@@ -2540,6 +2688,13 @@ window.JINAN_PAPERS.push({
               "surprise party 惊喜派对",
               "sound v. 听起来"
             ]
+          },
+          "stemZh": "第 47 空：B：______这是一个告别的好办法。",
+          "optionsZh": {
+            "A": "星期一见！",
+            "B": "那太糟糕了！",
+            "C": "听起来很棒！",
+            "D": "好久不见！"
           }
         },
         {
@@ -2562,6 +2717,13 @@ window.JINAN_PAPERS.push({
               "scarf n. 围巾",
               "these days 这些天"
             ]
+          },
+          "stemZh": "第 48 空：A：______这些天天气越来越冷了。",
+          "optionsZh": {
+            "A": "天气怎么样？",
+            "B": "那里有工厂吗？",
+            "C": "她性格外向吗？",
+            "D": "买一条围巾怎么样？"
           }
         },
         {
@@ -2584,6 +2746,13 @@ window.JINAN_PAPERS.push({
               "invite sb to ... 邀请某人参加……",
               "best friend 最好的朋友"
             ]
+          },
+          "stemZh": "第 49 空：B：好的。我们还可以邀请其他老师来参加派对。______",
+          "optionsZh": {
+            "A": "你将怎样去那里？",
+            "B": "你将在那里做什么？",
+            "C": "我们应该邀请谁？",
+            "D": "你为什么喜欢它？"
           }
         },
         {
@@ -2606,6 +2775,13 @@ window.JINAN_PAPERS.push({
               "then adv. 到那时",
               "have a party 举办派对"
             ]
+          },
+          "stemZh": "第 50 空：A：______到那时大家都有空。",
+          "optionsZh": {
+            "A": "我很乐意。",
+            "B": "下周六。",
+            "C": "上个月。",
+            "D": "没错！"
           }
         }
       ],
@@ -2862,6 +3038,13 @@ window.JINAN_PAPERS.push({
               "believe one's eyes 相信自己的眼睛",
               "lifelike adj. 栩栩如生的"
             ]
+          },
+          "stemZh": "第 51 空：当孩子们______刘萍在短短一分钟内做出一只栩栩如生的兔子时，他们非常惊讶，简直不敢相信自己的眼睛。",
+          "optionsZh": {
+            "A": "听到（hear 的过去式）",
+            "B": "相信（believe 的过去式）",
+            "C": "希望（hope 的过去式）",
+            "D": "看着；观看（watch 的过去式）"
           }
         },
         {
@@ -2884,6 +3067,13 @@ window.JINAN_PAPERS.push({
               "folk art 民间艺术",
               "province n. 省"
             ]
+          },
+          "stemZh": "第 52 空：刘萍是一位来自黑龙江省哈尔滨市的______。",
+          "optionsZh": {
+            "A": "工程师",
+            "B": "艺人；艺术家",
+            "C": "设计师",
+            "D": "律师"
           }
         },
         {
@@ -2906,6 +3096,13 @@ window.JINAN_PAPERS.push({
               "blow v. 吹",
               "sugar figure 糖人"
             ]
+          },
+          "stemZh": "第 53 空：十五年前，她______吹糖人。",
+          "optionsZh": {
+            "A": "起床（get up 的过去式）",
+            "B": "开始从事（take up 的过去式）",
+            "C": "切碎（cut up 的过去式）",
+            "D": "用完（use up 的过去式）"
           }
         },
         {
@@ -2928,6 +3125,13 @@ window.JINAN_PAPERS.push({
               "surprise n. 惊奇；惊讶",
               "feeling n. 感受"
             ]
+          },
+          "stemZh": "第 54 空：她理解孩子们的感受，因为当她看到爷爷做同样的事情时，她也充满了______。",
+          "optionsZh": {
+            "A": "运气",
+            "B": "担心；忧虑",
+            "C": "惊奇；惊讶",
+            "D": "平静；和平"
           }
         },
         {
@@ -2950,6 +3154,13 @@ window.JINAN_PAPERS.push({
               "magic n. 魔术；魔法",
               "at that time 那时"
             ]
+          },
+          "stemZh": "第 55 空：那时，她觉得爷爷就像一位______。",
+          "optionsZh": {
+            "A": "魔术师",
+            "B": "音乐家",
+            "C": "宇航员",
+            "D": "超级英雄"
           }
         },
         {
@@ -2972,6 +3183,13 @@ window.JINAN_PAPERS.push({
               "interest n. 兴趣",
               "at an early age 在很小的时候"
             ]
+          },
+          "stemZh": "第 56 空：她很小的时候就表现出了对做糖人的兴趣和______。",
+          "optionsZh": {
+            "A": "爱好",
+            "B": "计划",
+            "C": "错误",
+            "D": "能力"
           }
         },
         {
@@ -2994,6 +3212,13 @@ window.JINAN_PAPERS.push({
               "hometown n. 家乡",
               "decide to do sth. 决定做某事"
             ]
+          },
+          "stemZh": "第 57 空：她高中毕业后，家人决定______他们的家乡鹤岗。",
+          "optionsZh": {
+            "A": "到达",
+            "B": "建造",
+            "C": "离开",
+            "D": "参观；拜访"
           }
         },
         {
@@ -3016,6 +3241,13 @@ window.JINAN_PAPERS.push({
               "better adj. 更好的",
               "have a better life 过上更好的生活"
             ]
+          },
+          "stemZh": "第 58 空：他们搬到哈尔滨，为的是过上______生活。",
+          "optionsZh": {
+            "A": "更好的（good 的比较级）",
+            "B": "更糟的（bad 的比较级）",
+            "C": "更有趣的（funny 的比较级）",
+            "D": "更忙的（busy 的比较级）"
           }
         },
         {
@@ -3038,6 +3270,13 @@ window.JINAN_PAPERS.push({
               "factory n. 工厂",
               "have the dream of 怀有……的梦想"
             ]
+          },
+          "stemZh": "第 59 空：爷爷希望她能在工厂里找份好工作，但她______怀有像爷爷一样“变魔术”的梦想。",
+          "optionsZh": {
+            "A": "几乎不",
+            "B": "曾经",
+            "C": "从不",
+            "D": "仍然"
           }
         },
         {
@@ -3060,6 +3299,13 @@ window.JINAN_PAPERS.push({
               "agree to do sth. 同意做某事",
               "take sb. on as ... 收某人为……"
             ]
+          },
+          "stemZh": "第 60 空：______，爷爷同意收她为徒。",
+          "optionsZh": {
+            "A": "首先",
+            "B": "最终；终于",
+            "C": "然后",
+            "D": "接下来"
           }
         },
         {
@@ -3082,6 +3328,13 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "folk art 民间艺术"
             ]
+          },
+          "stemZh": "第 61 空：她花了三年时间学习这门民间艺术，后来在哈尔滨开了三家______。",
+          "optionsZh": {
+            "A": "商店（store 的复数）",
+            "B": "学校（school 的复数）",
+            "C": "公园（park 的复数）",
+            "D": "银行（bank 的复数）"
           }
         },
         {
@@ -3104,6 +3357,13 @@ window.JINAN_PAPERS.push({
               "traditional adj. 传统的",
               "keep trying 坚持尝试"
             ]
+          },
+          "stemZh": "第 62 空：在这样一门传统艺术里，要创造出新颖又受欢迎的东西真的很难。______我永远不会停下来，我必须坚持尝试。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "否则；或者",
+            "C": "但是",
+            "D": "因为"
           }
         },
         {
@@ -3126,6 +3386,13 @@ window.JINAN_PAPERS.push({
               "teach sb. about sth. 教某人有关某事",
               "student n. 学生"
             ]
+          },
+          "stemZh": "第 63 空：每个月，刘萍和其他民间艺人都会走进哈尔滨的学校，给______讲授这门艺术。",
+          "optionsZh": {
+            "A": "表演者（performer 的复数）",
+            "B": "记者（reporter 的复数）",
+            "C": "学生（student 的复数）",
+            "D": "厨师（cook 的复数）"
           }
         },
         {
@@ -3148,6 +3415,13 @@ window.JINAN_PAPERS.push({
               "more and more 越来越多的",
               "serious adj. 严肃的"
             ]
+          },
+          "stemZh": "第 64 空：她说：“得知越来越多的孩子喜爱这种民间艺术，我们感到很______。”",
+          "optionsZh": {
+            "A": "兴奋的；激动的",
+            "B": "高兴的",
+            "C": "难过的",
+            "D": "严肃的；认真的"
           }
         },
         {
@@ -3170,6 +3444,13 @@ window.JINAN_PAPERS.push({
               "memory n. 回忆",
               "bring sb. sth. 给某人带来某物"
             ]
+          },
+          "stemZh": "第 65 空：对我来说，做糖人不只是一段美好的回忆。它还带给我极大的______。",
+          "optionsZh": {
+            "A": "善良；美德",
+            "B": "改进；提高",
+            "C": "快乐；幸福",
+            "D": "想象力"
           }
         }
       ],

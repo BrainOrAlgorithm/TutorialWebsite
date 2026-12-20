@@ -996,6 +996,13 @@ window.JINAN_PAPERS.push({
               "revive v. 使复苏",
               "orphan n. 孤儿"
             ]
+          },
+          "stemZh": "在______中，Mary 借助希望、友谊的力量和大自然的魔力，让那座宅子和一座花园重新焕发生机。",
+          "optionsZh": {
+            "A": "《彼得·潘》",
+            "B": "《小公主》",
+            "C": "《汤姆叔叔的小屋》",
+            "D": "《秘密花园》"
           }
         },
         {
@@ -1031,6 +1038,13 @@ window.JINAN_PAPERS.push({
               "bravely adv. 勇敢地",
               "explore v. 探索"
             ]
+          },
+          "stemZh": "Mary Lennox 的性格是怎样的？",
+          "optionsZh": {
+            "A": "害羞的。",
+            "B": "可爱的。",
+            "C": "勇敢的。",
+            "D": "强有力的；强大的。"
           }
         },
         {
@@ -1066,7 +1080,8 @@ window.JINAN_PAPERS.push({
               "bookstore n. 书店",
               "cost v. 花费"
             ]
-          }
+          },
+          "stemZh": "在网上订购这四本书要花多少钱？"
         },
         {
           "id": "24",
@@ -1101,6 +1116,13 @@ window.JINAN_PAPERS.push({
               "audio tape 录音磁带",
               "writer n. 作者"
             ]
+          },
+          "stemZh": "从短文中我们可以知道______。",
+          "optionsZh": {
+            "A": "这四本书我们都能在书店里买到",
+            "B": "有两本书附带磁带",
+            "C": "其中三本书是 Frances Hodgson Burnett 写的",
+            "D": "这些书在书店里比在网上便宜"
           }
         },
         {
@@ -1136,6 +1158,13 @@ window.JINAN_PAPERS.push({
               "success n. 成功",
               "publish v. 出版"
             ]
+          },
+          "stemZh": "下列哪一项是关于《汤姆叔叔的小屋》的？",
+          "optionsZh": {
+            "A": "它讲的是一个拒绝长大的男孩。",
+            "B": "它在出版的那一年就取得了巨大的成功。",
+            "C": "它讲的是非洲内战期间的斗争。",
+            "D": "一个勇敢的女孩成功地同奴隶们作斗争。"
           }
         }
       ],
@@ -1619,7 +1648,8 @@ window.JINAN_PAPERS.push({
               "knowledge n. 知识",
               "shape v. 塑造"
             ]
-          }
+          },
+          "stemZh": "画线词 enriches 是什么意思？"
         },
         {
           "id": "27",
@@ -1654,7 +1684,8 @@ window.JINAN_PAPERS.push({
               "weekly adj. 每周的",
               "keep a habit 保持习惯"
             ]
-          }
+          },
+          "stemZh": "在这项调查中，有多少名学生保持着每周阅读的习惯？"
         },
         {
           "id": "28",
@@ -1689,7 +1720,8 @@ window.JINAN_PAPERS.push({
               "boring adj. 无聊的",
               "because of 因为；由于"
             ]
-          }
+          },
+          "stemZh": "为什么许多学生几乎不读课外书？① 课业太多 ② 认为读书很无聊 ③ 非常喜欢读书 ④ 把时间花在游戏上"
         },
         {
           "id": "29",
@@ -1724,6 +1756,13 @@ window.JINAN_PAPERS.push({
               "ability n. 能力",
               "what's more 而且；此外"
             ]
+          },
+          "stemZh": "下列哪一项是阅读能给我们带来的好处？",
+          "optionsZh": {
+            "A": "让我们保持忙碌。",
+            "B": "浪费我们的空闲时间。",
+            "C": "提高写作能力。",
+            "D": "让我们变懒。"
           }
         },
         {
@@ -1759,6 +1798,13 @@ window.JINAN_PAPERS.push({
               "form a habit 养成习惯",
               "guide v. 引导"
             ]
+          },
+          "stemZh": "作者的主要观点是什么？",
+          "optionsZh": {
+            "A": "如何快速完成课业。",
+            "B": "网络游戏对学生有害。",
+            "C": "学生应该养成良好的阅读习惯。",
+            "D": "如何为孩子挑选故事书。"
           }
         }
       ],
@@ -2194,6 +2240,13 @@ window.JINAN_PAPERS.push({
               "writer n. 作者",
               "award n. 奖"
             ]
+          },
+          "stemZh": "关于《三体》，下列哪一项是不正确的？",
+          "optionsZh": {
+            "A": "这本书获得了雨果奖。",
+            "B": "Ken Liu 把他自己的作品翻译成了英文。",
+            "C": "英语读者很容易读懂这个故事。",
+            "D": "刘慈欣是这本书的作者。"
           }
         },
         {
@@ -2229,6 +2282,13 @@ window.JINAN_PAPERS.push({
               "review n. 评论（movie review 影评）",
               "rating n. 评分"
             ]
+          },
+          "stemZh": "根据《哪吒》部分，我们可以知道______。",
+          "optionsZh": {
+            "A": "Jeremiah Willhite 是《哪吒》这本书的译者",
+            "B": "Jeremiah Willhite 是《哪吒》的粉丝",
+            "C": "《哪吒》在西方很成功",
+            "D": "哪吒这个角色在西方并不出名"
           }
         },
         {
@@ -2264,6 +2324,13 @@ window.JINAN_PAPERS.push({
               "natural adj. 自然的",
               "infer v. 推断"
             ]
+          },
+          "stemZh": "关于 Anna Holmwood，我们可以推断出什么？",
+          "optionsZh": {
+            "A": "她学中文是为了翻译金庸的书。",
+            "B": "她在这本书中难译的词句上下了很大功夫。",
+            "C": "她读完这本书后立刻就翻译了它。",
+            "D": "她最喜欢金庸的作品。"
           }
         },
         {
@@ -2300,7 +2367,8 @@ window.JINAN_PAPERS.push({
               "paragraph n. 段落",
               "be popular in the West 在西方受欢迎"
             ]
-          }
+          },
+          "stemZh": "这篇短文的结构是怎样的？"
         },
         {
           "id": "35",
@@ -2335,6 +2403,13 @@ window.JINAN_PAPERS.push({
               "excellent adj. 优秀的",
               "culture n. 文化"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "越来越多的外国人喜欢中国作品。",
+            "B": "优秀的翻译能让世界了解中国。",
+            "C": "我们应该多读好书。",
+            "D": "我们应该学好中文和英语。"
           }
         }
       ],
@@ -2935,6 +3010,13 @@ window.JINAN_PAPERS.push({
               "specific adj. 特定的",
               "obstacle n. 障碍物"
             ]
+          },
+          "stemZh": "下列哪一项驾驶任务是 L3 级（Level 3）汽车无法自己完成的？",
+          "optionsZh": {
+            "A": "在高速公路上加速和减速。",
+            "B": "转向以保持在正确的车道上。",
+            "C": "在城市快速路上避开一块小石头。",
+            "D": "在特定情况下完成所有任务。"
           }
         },
         {
@@ -2970,6 +3052,13 @@ window.JINAN_PAPERS.push({
               "take back 收回",
               "control n. 控制（权）"
             ]
+          },
+          "stemZh": "在上下文中，第 2 段中画线短语 take over 最可能是什么意思？",
+          "optionsZh": {
+            "A": "买下这辆车。",
+            "B": "修理这辆车。",
+            "C": "让车完全停下来。",
+            "D": "开始手动驾驶汽车。"
           }
         },
         {
@@ -3005,6 +3094,13 @@ window.JINAN_PAPERS.push({
               "supportive adj. 支持的",
               "convenient adj. 方便的"
             ]
+          },
+          "stemZh": "作者对未来的自动驾驶汽车持什么态度？",
+          "optionsZh": {
+            "A": "怀疑的。",
+            "B": "担忧的。",
+            "C": "支持的。",
+            "D": "惊讶的。"
           }
         },
         {
@@ -3040,6 +3136,13 @@ window.JINAN_PAPERS.push({
               "at all times 始终；一直",
               "take full control 完全掌控"
             ]
+          },
+          "stemZh": "根据短文，L3 与 L2 有什么不同？",
+          "optionsZh": {
+            "A": "L2 系统能自动避开障碍物。",
+            "B": "L3 级汽车要求司机一直控制汽车。",
+            "C": "L3 能在特定情况下完全掌控驾驶。",
+            "D": "L2 是一种完全自动驾驶技术。"
           }
         },
         {
@@ -3075,6 +3178,13 @@ window.JINAN_PAPERS.push({
               "stage n. 阶段",
               "autonomous adj. 自动的；自主的"
             ]
+          },
+          "stemZh": "哪一项是这篇短文的最佳标题？",
+          "optionsZh": {
+            "A": "中国自动驾驶汽车的历史",
+            "B": "L3 级自动驾驶汽车获批，开启新阶段",
+            "C": "驾驶 L3 级自动驾驶汽车的方法",
+            "D": "自动驾驶与人类驾驶之间的区别"
           }
         }
       ],
@@ -3116,31 +3226,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Challenge yourself."
+          "text": "Challenge yourself.",
+          "zh": "挑战自己。"
         },
         {
           "key": "B",
-          "text": "Read easy books."
+          "text": "Read easy books.",
+          "zh": "读简单的书。"
         },
         {
           "key": "C",
-          "text": "They are cool book brains who know the books well."
+          "text": "They are cool book brains who know the books well.",
+          "zh": "他们是很厉害的“图书通”，对书非常了解。"
         },
         {
           "key": "D",
-          "text": "You can also read reviews online."
+          "text": "You can also read reviews online.",
+          "zh": "你也可以在网上阅读书评。"
         },
         {
           "key": "E",
-          "text": "Here are some tips to pick a great book."
+          "text": "Here are some tips to pick a great book.",
+          "zh": "下面是挑选一本好书的几条建议。"
         },
         {
           "key": "F",
-          "text": "Let me tell you how to write book reviews."
+          "text": "Let me tell you how to write book reviews.",
+          "zh": "让我来告诉你如何写书评。"
         },
         {
           "key": "G",
-          "text": "Step out of your usual reading style."
+          "text": "Step out of your usual reading style.",
+          "zh": "走出你惯常的阅读风格。"
         }
       ],
       "translation": [
@@ -3853,6 +3970,13 @@ window.JINAN_PAPERS.push({
               "hear from 收到……的来信",
               "Where have you been? 你去哪儿了？"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Tom：Mike！______你去哪儿了？",
+          "optionsZh": {
+            "A": "我一直没有收到你妈妈的消息。",
+            "B": "我从来没去过博物馆。",
+            "C": "我好久没见到你了。",
+            "D": "我已经读过这本书了。"
           }
         },
         {
@@ -3888,6 +4012,13 @@ window.JINAN_PAPERS.push({
               "countryside n. 乡村",
               "How many times ...? 多少次？"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Tom：______ Mike：一个星期。",
+          "optionsZh": {
+            "A": "从这座城市到纽约有多远？",
+            "B": "你到那里要花多长时间？",
+            "C": "你去过那里多少次？",
+            "D": "你在那里待了多长时间？"
           }
         },
         {
@@ -3923,6 +4054,13 @@ window.JINAN_PAPERS.push({
               "Congratulations! 祝贺你！",
               "Good luck! 祝你好运！"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Tom：______你们还做了什么？",
+          "optionsZh": {
+            "A": "祝贺你！",
+            "B": "玩得开心！",
+            "C": "祝你好运！",
+            "D": "干得好！"
           }
         },
         {
@@ -3958,6 +4096,13 @@ window.JINAN_PAPERS.push({
               "though conj. 虽然",
               "live a hard life 过艰苦的生活"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Tom：太好了！______",
+          "optionsZh": {
+            "A": "你觉得他们的生活和学习怎么样？",
+            "B": "你为什么不和他们谈谈呢？",
+            "C": "你怎么了？",
+            "D": "这次旅行你花了多少钱？"
           }
         },
         {
@@ -3993,6 +4138,13 @@ window.JINAN_PAPERS.push({
               "go on 发生",
               "mid-term exam 期中考试"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Mike：……顺便问一下，______",
+          "optionsZh": {
+            "A": "你的新学校在哪里？",
+            "B": "你们学校最近有什么事吗？",
+            "C": "你们学校的规定多吗？",
+            "D": "你能打扫一下教室吗？"
           }
         }
       ],
@@ -4606,6 +4758,13 @@ window.JINAN_PAPERS.push({
               "common adj. 普通的；常见的",
               "at first 起初"
             ]
+          },
+          "stemZh": "第 51 空：起初，我以为它只是一个普通的儿童故事，我对它没什么______。",
+          "optionsZh": {
+            "A": "兴趣",
+            "B": "食物",
+            "C": "时间",
+            "D": "钱"
           }
         },
         {
@@ -4641,6 +4800,13 @@ window.JINAN_PAPERS.push({
               "tiring adj. 令人疲倦的",
               "seem v. 似乎；看起来"
             ]
+          },
+          "stemZh": "第 52 空：我一向喜欢短篇故事和搞笑视频，所以一部长篇小说在我看来既______又累人。",
+          "optionsZh": {
+            "A": "令人放松的",
+            "B": "无聊的；令人厌烦的",
+            "C": "令人兴奋的",
+            "D": "令人惊叹的"
           }
         },
         {
@@ -4676,6 +4842,13 @@ window.JINAN_PAPERS.push({
               "beautiful adj. 美丽的",
               "in the world 在世界上"
             ]
+          },
+          "stemZh": "第 53 空：……他是一个热爱冒险的年轻人，想去看看世界上______地方。",
+          "optionsZh": {
+            "A": "美丽的",
+            "B": "更美丽的（beautiful 的比较级）",
+            "C": "最美丽的（beautiful 的最高级）",
+            "D": "许多；非常"
           }
         },
         {
@@ -4711,6 +4884,13 @@ window.JINAN_PAPERS.push({
               "imagine v. 想象",
               "island n. 岛"
             ]
+          },
+          "stemZh": "第 54 空：岛上的生活比他能想象的______艰难。",
+          "optionsZh": {
+            "A": "非常",
+            "B": "相当",
+            "C": "更（much/many 的比较级）",
+            "D": "最（much/many 的最高级）"
           }
         },
         {
@@ -4746,6 +4926,13 @@ window.JINAN_PAPERS.push({
               "look after 照顾",
               "look up 查阅"
             ]
+          },
+          "stemZh": "第 55 空：每天早上，他都早早起床去______食物。",
+          "optionsZh": {
+            "A": "寻找",
+            "B": "看",
+            "C": "照顾",
+            "D": "查阅；向上看"
           }
         },
         {
@@ -4781,6 +4968,13 @@ window.JINAN_PAPERS.push({
               "danger n. 危险",
               "tool n. 工具"
             ]
+          },
+          "stemZh": "第 56 空：他学会了种玉米、做工具，还建造了一座坚固的房子来______自己免受危险。",
+          "optionsZh": {
+            "A": "保护",
+            "B": "杀死",
+            "C": "想念；错过",
+            "D": "服务；为……效劳"
           }
         },
         {
@@ -4816,6 +5010,13 @@ window.JINAN_PAPERS.push({
               "lonely adj. 孤独的；荒凉的",
               "drive away 赶走；驱散"
             ]
+          },
+          "stemZh": "第 57 空：他每天写日记，以驱散______，并记录自己艰辛的生活。",
+          "optionsZh": {
+            "A": "幸福；快乐",
+            "B": "孤独；寂寞",
+            "C": "善良；仁慈",
+            "D": "公平；公正"
           }
         },
         {
@@ -4851,6 +5052,13 @@ window.JINAN_PAPERS.push({
               "hardly adv. 几乎不",
               "improve v. 改善"
             ]
+          },
+          "stemZh": "第 58 空：为了改善自己的生活，他干得比其他任何人都______。",
+          "optionsZh": {
+            "A": "努力地；艰难的",
+            "B": "更努力地（hard 的比较级）",
+            "C": "最努力地（hard 的最高级）",
+            "D": "几乎不"
           }
         },
         {
@@ -4886,6 +5094,13 @@ window.JINAN_PAPERS.push({
               "dangerous adj. 危险的",
               "situation n. 处境；情况"
             ]
+          },
+          "stemZh": "第 59 空：即使在______处境中，他也从不放弃。",
+          "optionsZh": {
+            "A": "安全的",
+            "B": "危险的",
+            "C": "更安全的（safe 的比较级）",
+            "D": "最危险的（dangerous 的最高级）"
           }
         },
         {
@@ -4921,6 +5136,13 @@ window.JINAN_PAPERS.push({
               "save sb from ... 把某人从……中救出",
               "several adj. 几个"
             ]
+          },
+          "stemZh": "第 60 空：几年后，他从一些坏人手中救下了一个人，并______他 Friday（星期五）。",
+          "optionsZh": {
+            "A": "称呼；把……叫作（call 的过去式）",
+            "B": "谈话；说话（talk 的过去式）",
+            "C": "说话；讲（speak 的过去式）",
+            "D": "告诉；讲述（tell 的过去式）"
           }
         },
         {
@@ -4956,6 +5178,13 @@ window.JINAN_PAPERS.push({
               "passing adj. 路过的",
               "take sb back home 把某人带回家"
             ]
+          },
+          "stemZh": "第 61 空：______，一艘路过的船救了他们，并把他们带回了家乡。",
+          "optionsZh": {
+            "A": "不幸地",
+            "B": "最后；终于",
+            "C": "可能；大概",
+            "D": "突然"
           }
         },
         {
@@ -4991,6 +5220,13 @@ window.JINAN_PAPERS.push({
               "one of ... ……之一",
               "in one's life 在某人一生中"
             ]
+          },
+          "stemZh": "第 62 空：这本书已成为我一生中______书之一。",
+          "optionsZh": {
+            "A": "最喜爱的",
+            "B": "无聊的",
+            "C": "昂贵的",
+            "D": "奇怪的"
           }
         },
         {
@@ -5026,6 +5262,13 @@ window.JINAN_PAPERS.push({
               "lesson n. 教训；一课",
               "heart n. 内心"
             ]
+          },
+          "stemZh": "第 63 空：我会把这一课深深地______在心里。",
+          "optionsZh": {
+            "A": "保持；保存",
+            "B": "拿；带走",
+            "C": "放；摆",
+            "D": "得到；获得"
           }
         },
         {
@@ -5061,6 +5304,13 @@ window.JINAN_PAPERS.push({
               "habit n. 习惯",
               "take up 开始从事"
             ]
+          },
+          "stemZh": "第 64 空：我希望更多青少年能够______良好的阅读习惯，享受好书带来的乐趣。",
+          "optionsZh": {
+            "A": "养成；发展",
+            "B": "查阅；抬头看",
+            "C": "开始从事；占据",
+            "D": "放弃"
           }
         },
         {
@@ -5096,6 +5346,13 @@ window.JINAN_PAPERS.push({
               "thanks to 多亏；由于",
               "keep doing sth 坚持做某事"
             ]
+          },
+          "stemZh": "第 65 空：多亏了这本书，我会不断努力，成为______版本的自己。",
+          "optionsZh": {
+            "A": "好的",
+            "B": "更好的（good 的比较级）",
+            "C": "最好的（good 的最高级）",
+            "D": "好地；健康的"
           }
         }
       ],

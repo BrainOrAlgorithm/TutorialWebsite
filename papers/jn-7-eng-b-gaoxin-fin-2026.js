@@ -873,6 +873,13 @@ window.JINAN_PAPERS.push({
               "restaurant n. 餐馆",
               "factory n. 工厂"
             ]
+          },
+          "stemZh": "Wang Wei 现在在哪里？",
+          "optionsZh": {
+            "A": "在一家餐馆里。",
+            "B": "在一家剧院里。",
+            "C": "在一家博物馆里。",
+            "D": "在一家工厂里。"
           }
         },
         {
@@ -908,6 +915,13 @@ window.JINAN_PAPERS.push({
               "How about doing sth? 做某事怎么样？",
               "learn more about 更多地了解"
             ]
+          },
+          "stemZh": "Wang Wei 建议 Lily 在济南之行前首先做什么？",
+          "optionsZh": {
+            "A": "观看辛弃疾的演出。",
+            "B": "吃当地美食。",
+            "C": "读历史书。",
+            "D": "学习在演出中表演。"
           }
         },
         {
@@ -944,6 +958,13 @@ window.JINAN_PAPERS.push({
               "wonderful adj. 精彩的",
               "so-so adj. 一般的"
             ]
+          },
+          "stemZh": "Wang Wei 认为辛弃疾的演出怎么样？",
+          "optionsZh": {
+            "A": "糟糕的",
+            "B": "还不错",
+            "C": "精彩的",
+            "D": "一般般。"
           }
         },
         {
@@ -980,6 +1001,13 @@ window.JINAN_PAPERS.push({
               "colorful adj. 色彩鲜艳的",
               "hometown n. 家乡"
             ]
+          },
+          "stemZh": "从文中我们可以了解到关于辛弃疾演出的什么信息？",
+          "optionsZh": {
+            "A": "它是关于美味小吃的。",
+            "B": "它讲述了辛弃疾的生平故事。",
+            "C": "所有演员都穿着白色的衣服。",
+            "D": "它在 Lily 的家乡上演。"
           }
         },
         {
@@ -1015,6 +1043,13 @@ window.JINAN_PAPERS.push({
               "diary n. 日记",
               "passage n. 文章；段落"
             ]
+          },
+          "stemZh": "这篇短文主要选自哪里？",
+          "optionsZh": {
+            "A": "一本书。",
+            "B": "一则（网络）帖子。",
+            "C": "一本日记。",
+            "D": "一个故事。"
           }
         }
       ],
@@ -1375,6 +1410,13 @@ window.JINAN_PAPERS.push({
               "AI 人工智能",
               "safe adj. 安全的"
             ]
+          },
+          "stemZh": "从第 1 段中我们可以了解到关于智能熊猫公交车的什么信息？",
+          "optionsZh": {
+            "A": "它能载 12 名乘客。",
+            "B": "它长 22 米。",
+            "C": "它不太安全。",
+            "D": "它使用了人工智能。"
           }
         },
         {
@@ -1411,6 +1453,13 @@ window.JINAN_PAPERS.push({
               "thief n. 小偷（复数 thieves）",
               "police n. 警察"
             ]
+          },
+          "stemZh": "第 2 段中画线词“them”指代的是什么？",
+          "optionsZh": {
+            "A": "机器人。",
+            "B": "警察。",
+            "C": "公交车。",
+            "D": "小偷。"
           }
         },
         {
@@ -1446,6 +1495,13 @@ window.JINAN_PAPERS.push({
               "machine n. 机器",
               "free adj. 免费的"
             ]
+          },
+          "stemZh": "从短文中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "这种公交车能识别你的脸。",
+            "B": "这种公交车能自己驾驶。",
+            "C": "我们乘坐这种公交车是免费的。",
+            "D": "我们现在可以在泉州乘坐这种公交车。"
           }
         },
         {
@@ -1481,6 +1537,13 @@ window.JINAN_PAPERS.push({
               "another adj. 另一个",
               "drink n. 饮料"
             ]
+          },
+          "stemZh": "你在智能熊猫公交车上可以做什么？",
+          "optionsZh": {
+            "A": "骑自行车。",
+            "B": "买食物和饮料。",
+            "C": "玩电子游戏。",
+            "D": "买一本书。"
           }
         },
         {
@@ -1516,6 +1579,13 @@ window.JINAN_PAPERS.push({
               "company n. 公司",
               "put ... into use 把……投入使用"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "人工智能制造了这些智能公交车。",
+            "B": "一家中国公司制造了一辆公交车。",
+            "C": "什么是智能熊猫公交车。",
+            "D": "这种公交车上不会有小偷。"
           }
         }
       ],
@@ -1921,6 +1991,13 @@ window.JINAN_PAPERS.push({
               "as the saying goes 正如俗话所说",
               "mile n. 英里"
             ]
+          },
+          "stemZh": "作者是怎样开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过引用一句俗语。",
+            "B": "通过讲一个故事。",
+            "C": "通过列出数字。",
+            "D": "通过提出一个问题。"
           }
         },
         {
@@ -1957,6 +2034,13 @@ window.JINAN_PAPERS.push({
               "write down 写下",
               "put up 张贴；举起"
             ]
+          },
+          "stemZh": "画线词“discover”的意思可能是__________。",
+          "optionsZh": {
+            "A": "出去",
+            "B": "写下；记下",
+            "C": "发现；查明",
+            "D": "张贴；举起"
           }
         },
         {
@@ -1992,6 +2076,13 @@ window.JINAN_PAPERS.push({
               "wish n. 愿望",
               "one day （将来）有一天"
             ]
+          },
+          "stemZh": "徐霞客的心愿是什么？",
+          "optionsZh": {
+            "A": "读很多书。",
+            "B": "去看山川河流。",
+            "C": "在考试中取得好成绩。",
+            "D": "研究危险的动物。"
           }
         },
         {
@@ -2027,6 +2118,13 @@ window.JINAN_PAPERS.push({
               "on foot 步行",
               "start to do sth 开始做某事"
             ]
+          },
+          "stemZh": "从短文中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "徐霞客开着自己的汽车到处旅行。",
+            "B": "徐霞客像其他孩子一样参加考试。",
+            "C": "徐霞客喜欢读关于动物的书。",
+            "D": "徐霞客大约在 52 岁时停止了旅行。"
           }
         },
         {
@@ -2062,6 +2160,13 @@ window.JINAN_PAPERS.push({
               "keep a diary 记日记",
               "traveler n. 旅行者"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "徐霞客最喜欢的日记。",
+            "B": "徐霞客了不起的父母。",
+            "C": "徐霞客的生平故事。",
+            "D": "徐霞客的著名作品。"
           }
         }
       ],
@@ -2397,6 +2502,13 @@ window.JINAN_PAPERS.push({
               "toothache n. 牙痛",
               "wet adj. 潮湿的"
             ]
+          },
+          "stemZh": "八月份，美国南部的人们会有什么健康问题？",
+          "optionsZh": {
+            "A": "心脏问题。",
+            "B": "眼睛问题。",
+            "C": "牙疼。",
+            "D": "感冒。"
           }
         },
         {
@@ -2432,6 +2544,13 @@ window.JINAN_PAPERS.push({
               "grade n. 成绩",
               "exam n. 考试"
             ]
+          },
+          "stemZh": "美国的学生为什么通常在七月和八月考得很差？",
+          "optionsZh": {
+            "A": "因为他们智商高。",
+            "B": "因为天气非常炎热。",
+            "C": "因为一场非常强劲的大风来了。",
+            "D": "因为他们学习很好。"
           }
         },
         {
@@ -2468,6 +2587,13 @@ window.JINAN_PAPERS.push({
               "intelligence n. 智力",
               "thin adj. 瘦的"
             ]
+          },
+          "stemZh": "下列哪一项是不正确的？",
+          "optionsZh": {
+            "A": "在风的帮助下，人们的智力更高。",
+            "B": "瘦的人在冬天可能会觉得冷，并且不开心。",
+            "C": "天气可能会让我们产生不同的感受。",
+            "D": "美国北部的天气在八月总是又热又潮湿。"
           }
         },
         {
@@ -2504,7 +2630,8 @@ window.JINAN_PAPERS.push({
               "influence n./v. 影响",
               "paragraph n. 段落"
             ]
-          }
+          },
+          "stemZh": "下列哪一项能体现这篇短文的结构？（① = 第 1 段，② = 第 2 段……）"
         },
         {
           "id": "40",
@@ -2539,6 +2666,13 @@ window.JINAN_PAPERS.push({
               "influence n. 影响",
               "kind n. 种类"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "不同种类的天气",
+            "B": "智力、健康与天气",
+            "C": "炎热月份里的考试",
+            "D": "天气及其对人的影响"
           }
         }
       ],
@@ -2578,31 +2712,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It just kept eating with its head down."
+          "text": "It just kept eating with its head down.",
+          "zh": "它只顾低着头不停地吃。"
         },
         {
           "key": "B",
-          "text": "We can learn two lessons from the story."
+          "text": "We can learn two lessons from the story.",
+          "zh": "我们可以从这个故事中学到两个教训。"
         },
         {
           "key": "C",
-          "text": "Many people would like to listen to him."
+          "text": "Many people would like to listen to him.",
+          "zh": "许多人都愿意听他弹琴。"
         },
         {
           "key": "D",
-          "text": "One day, Gongming Yi saw a cow on the farm."
+          "text": "One day, Gongming Yi saw a cow on the farm.",
+          "zh": "有一天，公明仪在农场上看到了一头牛。"
         },
         {
           "key": "E",
-          "text": "Gongming Yi was so angry that he drove away the cow."
+          "text": "Gongming Yi was so angry that he drove away the cow.",
+          "zh": "公明仪非常生气，就把那头牛赶走了。"
         },
         {
           "key": "F",
-          "text": "Gongming Yi didn't want to play the qixianqin anymore."
+          "text": "Gongming Yi didn't want to play the qixianqin anymore.",
+          "zh": "公明仪再也不想弹七弦琴了。"
         },
         {
           "key": "G",
-          "text": "But after playing for a long time, the cow still didn't look at him."
+          "text": "But after playing for a long time, the cow still didn't look at him.",
+          "zh": "可是弹了很长时间以后，那头牛仍然没有看他。"
         }
       ],
       "translation": [
@@ -3272,6 +3413,12 @@ window.JINAN_PAPERS.push({
               "look for 寻找",
               "sir n. 先生"
             ]
+          },
+          "optionsZh": {
+            "A": "你叫什么名字？",
+            "B": "有什么可以帮您的吗？",
+            "C": "你多大了？",
+            "D": "你住在哪里？"
           }
         },
         {
@@ -3307,6 +3454,12 @@ window.JINAN_PAPERS.push({
               "dumpling n. 饺子",
               "salad n. 沙拉"
             ]
+          },
+          "optionsZh": {
+            "A": "你们有什么？",
+            "B": "你的包是什么颜色的？",
+            "C": "你好吗？",
+            "D": "你什么时候吃午饭？"
           }
         },
         {
@@ -3342,6 +3495,12 @@ window.JINAN_PAPERS.push({
               "yuan n. 元",
               "try v. 尝试；品尝"
             ]
+          },
+          "optionsZh": {
+            "A": "你今天过得怎么样？",
+            "B": "面条多少钱？",
+            "C": "你最喜欢的水果是什么？",
+            "D": "面条在哪里？"
           }
         },
         {
@@ -3377,6 +3536,12 @@ window.JINAN_PAPERS.push({
               "pay for 为……付钱",
               "Anything else? 还要别的吗？"
             ]
+          },
+          "optionsZh": {
+            "A": "你喜欢苹果吗？",
+            "B": "水是免费的吗？",
+            "C": "我可以要些牛奶吗？",
+            "D": "水里有什么？"
           }
         },
         {
@@ -3412,6 +3577,12 @@ window.JINAN_PAPERS.push({
               "order n. 点的餐",
               "Enjoy your meal! 请慢用！"
             ]
+          },
+          "optionsZh": {
+            "A": "待会儿见。",
+            "B": "不客气。",
+            "C": "非常感谢。",
+            "D": "祝你今天愉快。"
           }
         }
       ],
@@ -3875,6 +4046,13 @@ window.JINAN_PAPERS.push({
               "dish n. 菜肴；盘子",
               "watermelon n. 西瓜"
             ]
+          },
+          "stemZh": "第 51 空：我小时候，西瓜是一种特别的______。",
+          "optionsZh": {
+            "A": "菜肴；盘子",
+            "B": "乐趣",
+            "C": "难得的享受；款待",
+            "D": "游戏；比赛"
           }
         },
         {
@@ -3910,6 +4088,13 @@ window.JINAN_PAPERS.push({
               "arrive v. 到达；到来",
               "cut open 切开"
             ]
+          },
+          "stemZh": "第 52 空：……我们就去他的店里______西瓜。",
+          "optionsZh": {
+            "A": "卖",
+            "B": "品尝",
+            "C": "种植",
+            "D": "观看"
           }
         },
         {
@@ -3946,6 +4131,13 @@ window.JINAN_PAPERS.push({
               "clean up 打扫干净",
               "put up 举起；张贴"
             ]
+          },
+          "stemZh": "第 53 空：我们迅速______西瓜，坐在码头上，两腿悬空垂着……",
+          "optionsZh": {
+            "A": "切碎；切开（cut up 的过去式）",
+            "B": "打扫干净（clean up 的过去式）",
+            "C": "张贴；举起（put up 的过去式）",
+            "D": "拿起；捡起（pick up 的过去式）"
           }
         },
         {
@@ -3982,6 +4174,13 @@ window.JINAN_PAPERS.push({
               "bend v. 弯曲（过去式 bent）",
               "so conj. 以便"
             ]
+          },
+          "stemZh": "第 54 空：……身子微微前倾，这样______就不会弄到我们的衣服上。",
+          "optionsZh": {
+            "A": "刀",
+            "B": "水果",
+            "C": "汁；果汁",
+            "D": "饮料"
           }
         },
         {
@@ -4018,6 +4217,13 @@ window.JINAN_PAPERS.push({
               "seed n. 籽；种子",
               "throw away 扔掉"
             ]
+          },
+          "stemZh": "第 55 空：我们只吃最好的部分——______、多汁、没有籽的红色瓜心……",
+          "optionsZh": {
+            "A": "甜的",
+            "B": "软的",
+            "C": "轻的；浅色的",
+            "D": "均衡的；平衡的"
           }
         },
         {
@@ -4053,6 +4259,13 @@ window.JINAN_PAPERS.push({
               "at first 起初",
               "rich adj. 富有的"
             ]
+          },
+          "stemZh": "第 56 空：起初，我以为这就是我父亲认为他富有的______。",
+          "optionsZh": {
+            "A": "何时；……的时候",
+            "B": "如何；……的方式",
+            "C": "为什么；……的原因（that's why 那就是……的原因）",
+            "D": "因为"
           }
         },
         {
@@ -4088,6 +4301,13 @@ window.JINAN_PAPERS.push({
               "mistake v. 误解（过去式 mistook）",
               "enjoy life 享受生活"
             ]
+          },
+          "stemZh": "第 57 空：但后来，我______了——因为他懂得如何享受生活。",
+          "optionsZh": {
+            "A": "想；认为（think 的过去式）",
+            "B": "明白；理解（understand 的过去式）",
+            "C": "弄错；误解（mistake 的过去式）",
+            "D": "记得；想起（remember 的过去式）"
           }
         },
         {
@@ -4123,6 +4343,13 @@ window.JINAN_PAPERS.push({
               "rest n. 剩余部分",
               "take time to do sth 花时间做某事"
             ]
+          },
+          "stemZh": "第 58 空：……而且只吃西瓜的______。",
+          "optionsZh": {
+            "A": "剩余部分；休息",
+            "B": "石头；（水果的）核",
+            "C": "中心；心脏",
+            "D": "水"
           }
         },
         {
@@ -4158,6 +4385,13 @@ window.JINAN_PAPERS.push({
               "relax v. 放松",
               "a lot 很多"
             ]
+          },
+          "stemZh": "第 59 空：有些人拥有很多，却很少______。",
+          "optionsZh": {
+            "A": "玩（play 的过去式）",
+            "B": "赢；获胜（win 的过去式）",
+            "C": "笑（laugh 的过去式）",
+            "D": "放松（relax 的过去式）"
           }
         },
         {
@@ -4193,6 +4427,13 @@ window.JINAN_PAPERS.push({
               "live a ... life 过着……的生活",
               "still adv. 仍然"
             ]
+          },
+          "stemZh": "第 60 空：另一些人拥有的不多，过着______的生活，但他们仍然觉得自己很富有。",
+          "optionsZh": {
+            "A": "完美的",
+            "B": "健康的",
+            "C": "忙碌的",
+            "D": "贫穷的"
           }
         },
         {
@@ -4228,6 +4469,13 @@ window.JINAN_PAPERS.push({
               "share ... with ... 与……分享",
               "moment n. 时刻"
             ]
+          },
+          "stemZh": "第 61 空：______你不花时间坐在码头上、悬着双腿、和别人分享小小的快乐时光，……",
+          "optionsZh": {
+            "A": "如果",
+            "B": "但是",
+            "C": "当……时",
+            "D": "因为"
           }
         },
         {
@@ -4263,6 +4511,13 @@ window.JINAN_PAPERS.push({
               "life n. 生活",
               "trouble n. 麻烦"
             ]
+          },
+          "stemZh": "第 62 空：……工作也许正在占据你的______。",
+          "optionsZh": {
+            "A": "年龄",
+            "B": "家庭",
+            "C": "麻烦；困难",
+            "D": "生活；生命"
           }
         },
         {
@@ -4298,6 +4553,13 @@ window.JINAN_PAPERS.push({
               "forget v. 忘记（过去式 forgot）",
               "message n. 信息；口信"
             ]
+          },
+          "stemZh": "第 63 空：很多年来，我都忘记了这个______。",
+          "optionsZh": {
+            "A": "教训；道理",
+            "B": "故事",
+            "C": "结果",
+            "D": "信息；消息"
           }
         },
         {
@@ -4333,6 +4595,13 @@ window.JINAN_PAPERS.push({
               "make money 赚钱",
               "be busy doing sth 忙于做某事"
             ]
+          },
+          "stemZh": "第 64 空：我太忙了，忙着赚钱和______。",
+          "optionsZh": {
+            "A": "放松",
+            "B": "成功",
+            "C": "享受；喜欢",
+            "D": "旅行"
           }
         },
         {
@@ -4368,6 +4637,13 @@ window.JINAN_PAPERS.push({
               "rich adj. 富有的",
               "powerful adj. 强大的"
             ]
+          },
+          "stemZh": "第 65 空：现在，我才真正______。",
+          "optionsZh": {
+            "A": "强大的；有权势的",
+            "B": "富有的",
+            "C": "兴奋的",
+            "D": "开心的；快乐的"
           }
         }
       ],

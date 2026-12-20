@@ -1126,6 +1126,13 @@ window.JINAN_PAPERS.push({
               "fourth-largest 第四大的",
               "be located in 位于"
             ]
+          },
+          "stemZh": "关于腾格里沙漠，我们知道什么？",
+          "optionsZh": {
+            "A": "它比中国其他的沙漠都大。",
+            "B": "五月的天气很好。",
+            "C": "它位于中国南部。",
+            "D": "它附近有很多学校。"
           }
         },
         {
@@ -1161,6 +1168,13 @@ window.JINAN_PAPERS.push({
               "tent setup 搭帐篷",
               "safety rules 安全规则"
             ]
+          },
+          "stemZh": "孩子们第 2 天将做什么？",
+          "optionsZh": {
+            "A": "步行前往营地。",
+            "B": "收集水。",
+            "C": "学习保护自身安全。",
+            "D": "参观博物馆。"
           }
         },
         {
@@ -1196,6 +1210,13 @@ window.JINAN_PAPERS.push({
               "museum n. 博物馆",
               "date n. 日期"
             ]
+          },
+          "stemZh": "如果你 5 月 2 日到达，你将在什么时候参观阿拉善 SEE 自然博物馆？",
+          "optionsZh": {
+            "A": "5 月 3 日。",
+            "B": "5 月 4 日。",
+            "C": "5 月 5 日。",
+            "D": "5 月 6 日。"
           }
         },
         {
@@ -1232,6 +1253,13 @@ window.JINAN_PAPERS.push({
               "control v./n. 控制；治理",
               "technology n. 技术"
             ]
+          },
+          "stemZh": "孩子们将从麦草方格治沙课程中学到什么？",
+          "optionsZh": {
+            "A": "用什么来制作工具。",
+            "B": "如何控制沙漠扩张。",
+            "C": "如何创作艺术品。",
+            "D": "去哪里寻找洁净的水。"
           }
         },
         {
@@ -1267,6 +1295,13 @@ window.JINAN_PAPERS.push({
               "set off fireworks 放烟花",
               "telescope n. 望远镜"
             ]
+          },
+          "stemZh": "文中提到了几项晚间活动？",
+          "optionsZh": {
+            "A": "一项。",
+            "B": "两项。",
+            "C": "三项。",
+            "D": "四项。"
           }
         }
       ],
@@ -1909,6 +1944,13 @@ window.JINAN_PAPERS.push({
               "fear v. 害怕",
               "storm n. 暴风雨"
             ]
+          },
+          "stemZh": "Pip 最害怕什么？",
+          "optionsZh": {
+            "A": "狐狸。",
+            "B": "狼。",
+            "C": "黑暗。",
+            "D": "暴风雨。"
           }
         },
         {
@@ -1945,6 +1987,13 @@ window.JINAN_PAPERS.push({
               "comfort v. 安慰",
               "turn gray 变灰"
             ]
+          },
+          "stemZh": "天气变得恶劣时，Pip 通常会做什么？",
+          "optionsZh": {
+            "A": "把自己藏起来。",
+            "B": "跑出他的洞。",
+            "C": "在树叶下睡觉。",
+            "D": "和妈妈一起唱歌。"
           }
         },
         {
@@ -1981,6 +2030,13 @@ window.JINAN_PAPERS.push({
               "hollow log 空心原木",
               "brave adj. 勇敢的"
             ]
+          },
+          "stemZh": "遇到松鼠后，Pip 为什么能克服恐惧？",
+          "optionsZh": {
+            "A": "因为风不够大。",
+            "B": "因为松鼠找到了一个安全的地方。",
+            "C": "因为 Pip 的妈妈来找他了。",
+            "D": "因为他需要帮助那只松鼠。"
           }
         },
         {
@@ -2017,6 +2073,13 @@ window.JINAN_PAPERS.push({
               "face v. 面对",
               "more than 不只是"
             ]
+          },
+          "stemZh": "故事结尾时，Pip 可能感觉如何？",
+          "optionsZh": {
+            "A": "难过的。",
+            "B": "孤独的。",
+            "C": "自豪的。",
+            "D": "好奇的。"
           }
         },
         {
@@ -2053,6 +2116,13 @@ window.JINAN_PAPERS.push({
               "put oneself first 把自己放在首位",
               "grow v. 成长"
             ]
+          },
+          "stemZh": "我们可以从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "松鼠和兔子是好朋友。",
+            "B": "帮助别人能让我们成长。",
+            "C": "人们应该把自己放在第一位。",
+            "D": "人们可以轻易地克服恐惧。"
           }
         }
       ],
@@ -2577,6 +2647,13 @@ window.JINAN_PAPERS.push({
               "stressed adj. 有压力的",
               "give examples 举例子"
             ]
+          },
+          "stemZh": "作者是如何开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过提出问题。",
+            "B": "通过列举数字。",
+            "C": "通过举例子。",
+            "D": "通过使用图表。"
           }
         },
         {
@@ -2613,6 +2690,13 @@ window.JINAN_PAPERS.push({
               "notice v. 察觉",
               "environmental noise 环境噪音"
             ]
+          },
+          "stemZh": "第 2 段主要讲了什么？",
+          "optionsZh": {
+            "A": "城市噪音的种类。",
+            "B": "蜘蛛网的变化。",
+            "C": "这项研究的价值。",
+            "D": "噪音对蜘蛛的影响。"
           }
         },
         {
@@ -2649,6 +2733,13 @@ window.JINAN_PAPERS.push({
               "curtain n. 窗帘",
               "noise-canceling headphones 降噪耳机"
             ]
+          },
+          "stemZh": "哪个词最能解释第 3 段中的 block out？",
+          "optionsZh": {
+            "A": "减少。",
+            "B": "测量。",
+            "C": "控制。",
+            "D": "收集。"
           }
         },
         {
@@ -2685,6 +2776,13 @@ window.JINAN_PAPERS.push({
               "as a result 结果；因此",
               "improve v. 改进"
             ]
+          },
+          "stemZh": "为什么现在蜘蛛能更好地感觉到震动？",
+          "optionsZh": {
+            "A": "因为它们能织出更结实的网。",
+            "B": "因为它们能发送更弱的信息。",
+            "C": "因为它们能应对更多的噪音。",
+            "D": "因为它们能使用更少的连接点。"
           }
         },
         {
@@ -2721,6 +2819,13 @@ window.JINAN_PAPERS.push({
               "disappear v. 消失",
               "title n. 标题"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "谁杀死了昆虫：噪音！",
+            "B": "蜘蛛为应对噪音做出的巧妙改变！",
+            "C": "让噪音消失吧！",
+            "D": "研究蜘蛛，噪音消失！"
           }
         }
       ],
@@ -3346,6 +3451,13 @@ window.JINAN_PAPERS.push({
               "easy-to-tangle 容易缠绕的",
               "bead curtain 珠帘"
             ]
+          },
+          "stemZh": "起初，舞者们面临的最大问题是什么？",
+          "optionsZh": {
+            "A": "斗笠的重量和尺寸。",
+            "B": "动作和技巧。",
+            "C": "练习的时间和地点。",
+            "D": "沉重的斗笠和珠帘。"
           }
         },
         {
@@ -3381,6 +3493,13 @@ window.JINAN_PAPERS.push({
               "skill n. 技艺",
               "improve v. 进步"
             ]
+          },
+          "stemZh": "哪项陈述可以恰当地填入文中的空白处 ___★___？",
+          "optionsZh": {
+            "A": "舞者们来自中国不同的城市。",
+            "B": "这个团队也在努力把自己的技艺传授给更年轻的学生。",
+            "C": "央视春晚有数百万人观看。",
+            "D": "许多人在电视上看了这支舞蹈后都想学。"
           }
         },
         {
@@ -3417,6 +3536,13 @@ window.JINAN_PAPERS.push({
               "good luck 好运",
               "turn out well 结果很好"
             ]
+          },
+          "stemZh": "最后一段中画线的句子是什么意思？",
+          "optionsZh": {
+            "A": "好事只会在下雨天发生。",
+            "B": "春天带着希望和好运到来。",
+            "C": "雨展现了中国艺术之美。",
+            "D": "它与“雨水”节气相契合。"
           }
         },
         {
@@ -3453,7 +3579,8 @@ window.JINAN_PAPERS.push({
               "joyful adj. 喜悦的",
               "theme n. 主题"
             ]
-          }
+          },
+          "stemZh": "哪一句古诗最符合这篇短文的主题？"
         },
         {
           "id": "40",
@@ -3489,6 +3616,13 @@ window.JINAN_PAPERS.push({
               "background n. 背景",
               "stage n. 舞台"
             ]
+          },
+          "stemZh": "这篇短文中没有提到什么？",
+          "optionsZh": {
+            "A": "这支舞蹈所取材的诗歌。",
+            "B": "中国文化和乐器。",
+            "C": "服装和舞者的日常练习。",
+            "D": "舞者所使用的舞台背景。"
           }
         }
       ],
@@ -3530,31 +3664,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Parks aren't just used for leisure in Jinan."
+          "text": "Parks aren't just used for leisure in Jinan.",
+          "zh": "在济南，公园不仅仅用于休闲。"
         },
         {
           "key": "B",
-          "text": "So parks can be good for the environment too."
+          "text": "So parks can be good for the environment too.",
+          "zh": "所以，公园对环境也有好处。"
         },
         {
           "key": "C",
-          "text": "More and more people prefer to exercise indoors."
+          "text": "More and more people prefer to exercise indoors.",
+          "zh": "越来越多的人更喜欢在室内锻炼。"
         },
         {
           "key": "D",
-          "text": "For another, more people choose to go to the park for exercise."
+          "text": "For another, more people choose to go to the park for exercise.",
+          "zh": "另一方面，越来越多的人选择去公园锻炼身体。"
         },
         {
           "key": "E",
-          "text": "As Jinan becomes greener, \"the park city\" is becoming a reality."
+          "text": "As Jinan becomes greener, \"the park city\" is becoming a reality.",
+          "zh": "随着济南变得越来越绿，“公园城市”正在成为现实。"
         },
         {
           "key": "F",
-          "text": "In Jinan, there are 323 leisure parks for people to relax and play."
+          "text": "In Jinan, there are 323 leisure parks for people to relax and play.",
+          "zh": "济南有 323 个休闲公园，供人们放松和游玩。"
         },
         {
           "key": "G",
-          "text": "To build more houses for people, the number of the parks is falling."
+          "text": "To build more houses for people, the number of the parks is falling.",
+          "zh": "为了给人们建更多的房子，公园的数量正在减少。"
         }
       ],
       "translation": [
@@ -4385,6 +4526,13 @@ window.JINAN_PAPERS.push({
               "Sorry to hear that. 听到这件事我很难过。",
               "happen v. 发生"
             ]
+          },
+          "stemZh": "第 46 空：Judy：听到这件事我很难过。______",
+          "optionsZh": {
+            "A": "发生什么事了？",
+            "B": "你通常做什么？",
+            "C": "你和谁一起去的？",
+            "D": "你将在哪里度假？"
           }
         },
         {
@@ -4420,6 +4568,13 @@ window.JINAN_PAPERS.push({
               "invitation card 邀请卡",
               "other people 其他人"
             ]
+          },
+          "stemZh": "第 47 空：Judy：______ Lisa：是的。每个人都收到了邀请卡，可我没有！",
+          "optionsZh": {
+            "A": "她擅长打扫吗？",
+            "B": "她每天早上慢跑吗？",
+            "C": "她邀请别人了吗？",
+            "D": "她会加入绘画俱乐部吗？"
           }
         },
         {
@@ -4455,6 +4610,13 @@ window.JINAN_PAPERS.push({
               "awful adj. 糟糕的；难受的",
               "get on well 相处融洽"
             ]
+          },
+          "stemZh": "第 48 空：Lisa：所以我很生气，对她说了些伤人的话。______",
+          "optionsZh": {
+            "A": "你这些天很开心。",
+            "B": "我现在感觉很糟糕。",
+            "C": "她昨天没来。",
+            "D": "我们总是相处得很好。"
           }
         },
         {
@@ -4490,6 +4652,13 @@ window.JINAN_PAPERS.push({
               "emotion n. 情绪",
               "face to face 面对面地"
             ]
+          },
+          "stemZh": "第 49 空：Judy：______你可以在短信里表达你的情绪。",
+          "optionsZh": {
+            "A": "你可以给她发一条短信。",
+            "B": "你为什么不和她一起出去玩呢？",
+            "C": "你应该说出你的想法。",
+            "D": "为什么不当面谈谈呢？"
           }
         },
         {
@@ -4525,6 +4694,13 @@ window.JINAN_PAPERS.push({
               "I hope so. 我希望如此。",
               "How come? 怎么会这样？"
             ]
+          },
+          "stemZh": "第 50 空：Lisa：谢谢你。______",
+          "optionsZh": {
+            "A": "你猜怎么着！",
+            "B": "我不知道。",
+            "C": "我也希望如此。",
+            "D": "怎么会这样？"
           }
         }
       ],
@@ -5119,6 +5295,13 @@ window.JINAN_PAPERS.push({
               "stranger n. 陌生人",
               "alone adv. 独自地"
             ]
+          },
+          "stemZh": "第 51 空：我所有的同学都已经有了自己的社交圈子，而我只是一个______站着的、默不作声的陌生人。",
+          "optionsZh": {
+            "A": "独自；单独",
+            "B": "一起",
+            "C": "兴奋地",
+            "D": "直接地"
           }
         },
         {
@@ -5154,6 +5337,13 @@ window.JINAN_PAPERS.push({
               "shy adj. 害羞的",
               "mumble v. 嘟囔"
             ]
+          },
+          "stemZh": "第 52 空：作为一个害羞的男孩，当我站在新班级______时，我的手、我的腿总是在发抖。",
+          "optionsZh": {
+            "A": "在……顶上",
+            "B": "在……后面",
+            "C": "在……前面",
+            "D": "紧挨着；在……旁边"
           }
         },
         {
@@ -5189,6 +5379,13 @@ window.JINAN_PAPERS.push({
               "fill v. 装满",
               "walk past 从……旁边走过"
             ]
+          },
+          "stemZh": "第 53 空：午饭时间，我（by ______）去给水瓶接水，慢慢地从一群群说说笑笑的同学身边走过。",
+          "optionsZh": {
+            "A": "他自己",
+            "B": "我自己",
+            "C": "她自己",
+            "D": "它自己"
           }
         },
         {
@@ -5224,6 +5421,13 @@ window.JINAN_PAPERS.push({
               "lonely adj. 孤独的",
               "pleased adj. 高兴的"
             ]
+          },
+          "stemZh": "第 54 空：我感到______又孤单。",
+          "optionsZh": {
+            "A": "震惊的",
+            "B": "高兴的；满意的",
+            "C": "惊讶的",
+            "D": "情绪低落的；沮丧的"
           }
         },
         {
@@ -5259,6 +5463,13 @@ window.JINAN_PAPERS.push({
               "worried adj. 担心的",
               "make sb + adj. 使某人……"
             ]
+          },
+          "stemZh": "第 55 空：第一节英语课让我______更担心了。",
+          "optionsZh": {
+            "A": "还；仍然",
+            "B": "甚至；更加（修饰比较级）",
+            "C": "仍然；还",
+            "D": "曾经；在任何时候"
           }
         },
         {
@@ -5294,6 +5505,13 @@ window.JINAN_PAPERS.push({
               "grammar n. 语法",
               "mine pron. 我的"
             ]
+          },
+          "stemZh": "第 56 空：……而且同学们的发音和语法比______好得多。",
+          "optionsZh": {
+            "A": "我们的（名词性物主代词）",
+            "B": "我的（名词性物主代词）",
+            "C": "她的（名词性物主代词）",
+            "D": "他的（名词性物主代词）"
           }
         },
         {
@@ -5329,6 +5547,13 @@ window.JINAN_PAPERS.push({
               "upset adj. 难过的",
               "with one's head down 低着头"
             ]
+          },
+          "stemZh": "第 57 空：我低着头坐着，心里很难过，觉得自己______会被这个班级接纳。",
+          "optionsZh": {
+            "A": "总是",
+            "B": "从不；永远不",
+            "C": "通常",
+            "D": "经常"
           }
         },
         {
@@ -5364,6 +5589,13 @@ window.JINAN_PAPERS.push({
               "weak adj. 微弱的",
               "voice n. 声音"
             ]
+          },
+          "stemZh": "第 58 空：突然，我______一个非常微弱的声音在喊：“救命！”",
+          "optionsZh": {
+            "A": "感觉（feel 的过去式）",
+            "B": "发现（find 的过去式）",
+            "C": "听到（hear 的过去式）",
+            "D": "看见（see 的过去式）"
           }
         },
         {
@@ -5399,6 +5631,13 @@ window.JINAN_PAPERS.push({
               "pass out 晕倒",
               "fall down 摔倒"
             ]
+          },
+          "stemZh": "第 59 空：她______晕过去了。",
+          "optionsZh": {
+            "A": "转向；变得（turn 的过去式）",
+            "B": "失败；未能（fail 的过去式）",
+            "C": "计划（plan 的过去式）",
+            "D": "似乎；好像（seem 的过去式）"
           }
         },
         {
@@ -5434,6 +5673,13 @@ window.JINAN_PAPERS.push({
               "nurse's office 校医室",
               "carefully adv. 小心地"
             ]
+          },
+          "stemZh": "第 60 空：我们的班主任冲了过来，小心翼翼地把她______到了校医室。",
+          "optionsZh": {
+            "A": "抱；搬运（carry 的过去式）",
+            "B": "救；节省（save 的过去式）",
+            "C": "停止；阻止（stop 的过去式）",
+            "D": "推（push 的过去式）"
           }
         },
         {
@@ -5469,6 +5715,13 @@ window.JINAN_PAPERS.push({
               "rest v. 休息",
               "for a while 一会儿"
             ]
+          },
+          "stemZh": "第 61 空：______，那个女孩休息了一会儿之后就没事了。",
+          "optionsZh": {
+            "A": "重要的是",
+            "B": "通常；正常地",
+            "C": "幸运的是；幸运地",
+            "D": "紧张地"
           }
         },
         {
@@ -5504,6 +5757,13 @@ window.JINAN_PAPERS.push({
               "rest v. 休息",
               "be fine 身体没事"
             ]
+          },
+          "stemZh": "第 62 空：幸运的是，那个女孩没事了，______她休息了一会儿。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "在……之后",
+            "C": "如果",
+            "D": "虽然；尽管"
           }
         },
         {
@@ -5539,6 +5799,13 @@ window.JINAN_PAPERS.push({
               "amazing adj. 令人惊奇的",
               "happen v. 发生"
             ]
+          },
+          "stemZh": "第 63 空：当我回到班里时，温暖又奇妙的______发生了。",
+          "optionsZh": {
+            "A": "某人",
+            "B": "没有人",
+            "C": "某事；某物",
+            "D": "任何事；任何东西"
           }
         },
         {
@@ -5574,6 +5841,13 @@ window.JINAN_PAPERS.push({
               "truly adv. 真正地",
               "at that moment 在那一刻"
             ]
+          },
+          "stemZh": "第 64 空：那一刻，我真正感觉到自己是这个班级的______。",
+          "optionsZh": {
+            "A": "一部分",
+            "B": "浪费；废物",
+            "C": "风险",
+            "D": "类型"
           }
         },
         {
@@ -5610,6 +5884,13 @@ window.JINAN_PAPERS.push({
               "courage n. 勇气",
               "fit in 融入"
             ]
+          },
+          "stemZh": "第 65 空：善良和勇气帮助我在这所温暖的新学校里找到了自己的______。",
+          "optionsZh": {
+            "A": "爱好",
+            "B": "痛苦",
+            "C": "位置；地方",
+            "D": "时间"
           }
         }
       ],

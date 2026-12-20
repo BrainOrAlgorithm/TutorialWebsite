@@ -46,7 +46,8 @@ window.JINAN_PAPERS.push({
               "promote v. 促进",
               "emotional adj. 情感的"
             ]
-          }
+          },
+          "stemZh": "根据短文，给宝宝按摩有哪些好处？\n① 能让宝宝兴奋起来。　② 有助于提高宝宝的睡眠质量。\n③ 有助于宝宝拥有更强壮的身体。　④ 有助于让父母与宝宝之间的关系变得更好。"
         },
         {
           "num": 22,
@@ -68,6 +69,13 @@ window.JINAN_PAPERS.push({
               "per prep. 每",
               "sign up for 报名参加"
             ]
+          },
+          "stemZh": "如何决定由谁来参加课程？",
+          "optionsZh": {
+            "A": "通过选出故事最精彩的 12 个人。",
+            "B": "通过开会来看谁的宝宝更小。",
+            "C": "通过举办比赛来看谁给宝宝按摩得更好。",
+            "D": "通过选取最先报名参加课程的 12 个人。"
           }
         },
         {
@@ -90,6 +98,13 @@ window.JINAN_PAPERS.push({
               "any day now 随时",
               "by then 到那时"
             ]
+          },
+          "stemZh": "关于 Sally，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "她是一位新手妈妈。",
+            "B": "她很快就要生宝宝了。",
+            "C": "她的宝宝大约一个月大。",
+            "D": "她将和丈夫一起上按摩课。"
           }
         },
         {
@@ -112,6 +127,13 @@ window.JINAN_PAPERS.push({
               "preferred adj. 首选的",
               "information n. 信息"
             ]
+          },
+          "stemZh": "人们如何报名参加婴儿按摩课程？",
+          "optionsZh": {
+            "A": "通过拨打电话 385-1258。",
+            "B": "通过发送电子邮件。",
+            "C": "通过亲自前往健康中心。",
+            "D": "通过扫描二维码。"
           }
         },
         {
@@ -134,6 +156,13 @@ window.JINAN_PAPERS.push({
               "take place 举行；发生",
               "at the end of 在……末"
             ]
+          },
+          "stemZh": "Sally 想参加哪一节课？",
+          "optionsZh": {
+            "A": "任何一节在下班后开始的课。",
+            "B": "任何一节在 10 月举行的课。",
+            "C": "在 10 月底举行的那节课。",
+            "D": "在下午举行的那节课。"
           }
         }
       ],
@@ -505,6 +534,13 @@ window.JINAN_PAPERS.push({
               "influence v. 影响",
               "love for 对……的热爱"
             ]
+          },
+          "stemZh": "是什么激励 James 和 Thomas Lindsay 沿着长城奔跑？",
+          "optionsZh": {
+            "A": "长距离跑步的挑战。",
+            "B": "他们父亲的影响以及对长城的热爱。",
+            "C": "“不到长城非好汉”这句俗语。",
+            "D": "GPS 手表和电子地图等先进工具。"
           }
         },
         {
@@ -527,6 +563,13 @@ window.JINAN_PAPERS.push({
               "It took sb … days to do 花了某人……天做某事",
               "reach v. 到达"
             ]
+          },
+          "stemZh": "兄弟俩的长城之旅持续了多长时间？",
+          "optionsZh": {
+            "A": "大约三个月。",
+            "B": "大约四个月。",
+            "C": "大约五个月。",
+            "D": "大约六个月。"
           }
         },
         {
@@ -549,6 +592,13 @@ window.JINAN_PAPERS.push({
               "set a good example 树立好榜样",
               "protection n. 保护"
             ]
+          },
+          "stemZh": "关于 William Lindsay，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "他是第一个沿着长城奔跑的人。",
+            "B": "他一生都在研究长城。",
+            "C": "他在保护长城方面为两个儿子树立了好榜样。",
+            "D": "37 年前沿着长城奔跑时，他使用了先进的工具。"
           }
         },
         {
@@ -571,6 +621,13 @@ window.JINAN_PAPERS.push({
               "advanced adj. 先进的",
               "set off from 从……出发"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "Thomas 是参观长城的最年轻的人。",
+            "B": "由于有先进的工具，兄弟俩的旅程比他们父亲的更轻松。",
+            "C": "兄弟俩在旅途中只跑不走。",
+            "D": "兄弟俩的旅程是从山海关出发的。"
           }
         },
         {
@@ -593,6 +650,13 @@ window.JINAN_PAPERS.push({
               "continue to do 继续做",
               "protect v. 保护"
             ]
+          },
+          "stemZh": "从短文中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "将会有更多的人受兄弟俩的激励而沿着长城奔跑。",
+            "B": "长城的状况很糟糕，需要更多的保护。",
+            "C": "兄弟俩将继续为保护长城做些事情。",
+            "D": "沿着长城奔跑将来会成为一项流行的运动。"
           }
         }
       ],
@@ -987,6 +1051,13 @@ window.JINAN_PAPERS.push({
               "challenge n. 挑战",
               "operation n. 操作；运行"
             ]
+          },
+          "stemZh": "在神舟十六号任务期间，朱工程师面临的最大挑战是什么？",
+          "optionsZh": {
+            "A": "适应太空环境。",
+            "B": "完成大量的太空实验。",
+            "C": "确保日常操作零失误。",
+            "D": "与地面控制中心有效地沟通。"
           }
         },
         {
@@ -1009,6 +1080,13 @@ window.JINAN_PAPERS.push({
               "diet n. 饮食",
               "mental adj. 心理的；精神的"
             ]
+          },
+          "stemZh": "航天员们做了什么来让身心健康保持良好状态？",
+          "optionsZh": {
+            "A": "专注于飞船的航向。",
+            "B": "专注于他们各自的领域。",
+            "C": "遵守他们的运动和饮食计划。",
+            "D": "学习快速解决问题。"
           }
         },
         {
@@ -1031,6 +1109,13 @@ window.JINAN_PAPERS.push({
               "inspiring adj. 鼓舞人心的",
               "critical adj. 批判的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述这篇短文的语气？",
+          "optionsZh": {
+            "A": "信息丰富且鼓舞人心。",
+            "B": "带有批判性且客观。",
+            "C": "幽默且轻松愉快。",
+            "D": "怀疑且谨慎。"
           }
         },
         {
@@ -1053,6 +1138,13 @@ window.JINAN_PAPERS.push({
               "evolve v. 发展；演变",
               "achievement n. 成就"
             ]
+          },
+          "stemZh": "从短文中我们可以推断出________。",
+          "optionsZh": {
+            "A": "平民航天员在太空研究方面更有优势",
+            "B": "没有完成任何太空实验或研究项目",
+            "C": "三名航天员的任务是相互独立的",
+            "D": "随着新成员的加入和新成就的取得，中国的太空探索在不断发展"
           }
         },
         {
@@ -1075,7 +1167,8 @@ window.JINAN_PAPERS.push({
               "paragraph n. 段落",
               "conclusion n. 结论；总结"
             ]
-          }
+          },
+          "stemZh": "这篇短文的结构是怎样的？（P = 段落）"
         }
       ],
       "handout": {
@@ -1638,6 +1731,13 @@ window.JINAN_PAPERS.push({
               "keep … fresh 保鲜",
               "common adj. 常见的"
             ]
+          },
+          "stemZh": "在历史上，龙虾为什么被视为“救命粮”？",
+          "optionsZh": {
+            "A": "它通常很贵。",
+            "B": "它很难捕捉。",
+            "C": "它看起来吓人，而且味道不好。",
+            "D": "它很常见，而且难以保鲜。"
           }
         },
         {
@@ -1660,6 +1760,13 @@ window.JINAN_PAPERS.push({
               "luxury n. 奢侈",
               "anecdote n. 轶事"
             ]
+          },
+          "stemZh": "作者在第 4 段提到“Diamond Jim Brady”是为了________。",
+          "optionsZh": {
+            "A": "证明龙虾有益健康",
+            "B": "批评富人的饮食习惯",
+            "C": "谈论吃龙虾的历史",
+            "D": "表明龙虾在富人中很受欢迎"
           }
         },
         {
@@ -1682,6 +1789,13 @@ window.JINAN_PAPERS.push({
               "banquet n. 宴会",
               "commoner n. 平民"
             ]
+          },
+          "stemZh": "你最有可能在下列哪种艺术作品中找到龙虾？",
+          "optionsZh": {
+            "A": "一幅平民的肖像画。",
+            "B": "一幅海滩的风景画。",
+            "C": "一幅宴会的静物画。",
+            "D": "一幅现代抽象画。"
           }
         },
         {
@@ -1704,6 +1818,13 @@ window.JINAN_PAPERS.push({
               "diverse adj. 多样的",
               "value n. 价值；价值观"
             ]
+          },
+          "stemZh": "最后一段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "世界各地的人都喜欢吃龙虾。",
+            "B": "现在有许多不同种类的龙虾。",
+            "C": "龙虾在世界各地有不同的文化含义。",
+            "D": "在一些文化中，龙虾已成为权力的象征。"
           }
         },
         {
@@ -1726,6 +1847,13 @@ window.JINAN_PAPERS.push({
               "wealth n. 财富",
               "prove v. 证明"
             ]
+          },
+          "stemZh": "下列哪一项陈述能证明龙虾是奢侈的象征？",
+          "optionsZh": {
+            "A": "加拿大的人们享受了一场热闹的龙虾派对，以庆祝龙虾捕捞季。",
+            "B": "只有在人们饿极了的时候才会吃龙虾，因为龙虾数量太多。",
+            "C": "由于龙虾必须活着运输，只有有钱有势的人才买得起。",
+            "D": "龙虾不再只是用来吃的了——它已成为一种文化符号。"
           }
         }
       ],
@@ -2821,31 +2949,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Before graduation, we hope it can be widely used in the city."
+          "text": "Before graduation, we hope it can be widely used in the city.",
+          "zh": "我们希望在毕业前，它能在全市得到广泛使用。"
         },
         {
           "key": "B",
-          "text": "The students named the bin Waste Collection Point."
+          "text": "The students named the bin Waste Collection Point.",
+          "zh": "学生们给这个垃圾桶取名为“废物收集站”。"
         },
         {
           "key": "C",
-          "text": "At that time, people from the city crowded into their village because of the COVID-19."
+          "text": "At that time, people from the city crowded into their village because of the COVID-19.",
+          "zh": "那时，由于新冠疫情，城里的人涌进了他们的村子。"
         },
         {
           "key": "D",
-          "text": "They spent a lot of money on buying new cameras for the bin."
+          "text": "They spent a lot of money on buying new cameras for the bin.",
+          "zh": "他们花了很多钱为这个垃圾桶购买新的摄像头。"
         },
         {
           "key": "E",
-          "text": "The students decided to develop a special recycling bin that would encourage people to protect the environment."
+          "text": "The students decided to develop a special recycling bin that would encourage people to protect the environment.",
+          "zh": "学生们决定研发一款特殊的回收垃圾桶，以鼓励人们保护环境。"
         },
         {
           "key": "F",
-          "text": "To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one."
+          "text": "To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one.",
+          "zh": "为了确保垃圾桶能正确分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片。"
         },
         {
           "key": "G",
-          "text": "The AI system can also connect people's mobile phones with the bins."
+          "text": "The AI system can also connect people's mobile phones with the bins.",
+          "zh": "这个人工智能系统还能把人们的手机和垃圾桶连接起来。"
         }
       ]
     },
@@ -2876,6 +3011,12 @@ window.JINAN_PAPERS.push({
               "volunteer activity 志愿活动",
               "meaningful adj. 有意义的"
             ]
+          },
+          "optionsZh": {
+            "A": "你去了哪里？",
+            "B": "活动怎么样？",
+            "C": "你什么时候开始的？",
+            "D": "你在那里做了什么？"
           }
         },
         {
@@ -2898,6 +3039,12 @@ window.JINAN_PAPERS.push({
               "the elderly 老年人",
               "seem v. 似乎；看起来"
             ]
+          },
+          "optionsZh": {
+            "A": "我们还和他们下了棋。",
+            "B": "我们还唱歌跳舞了。",
+            "C": "我们还讨论了我们的计划。",
+            "D": "我们还和他们打了篮球。"
           }
         },
         {
@@ -2920,6 +3067,12 @@ window.JINAN_PAPERS.push({
               "animal shelter 动物收容所",
               "care n. 照顾；关心"
             ]
+          },
+          "optionsZh": {
+            "A": "他们只接受专业医生做志愿者。",
+            "B": "你可以学习如何训练动物。",
+            "C": "那里离市中心很远。",
+            "D": "那里有很多动物需要关爱和照顾。"
           }
         },
         {
@@ -2942,6 +3095,12 @@ window.JINAN_PAPERS.push({
               "cage n. 笼子",
               "get to know 结识"
             ]
+          },
+          "optionsZh": {
+            "A": "而且有时你需要应对一些棘手的情况。",
+            "B": "但那可能真的很累人。",
+            "C": "而且，你还能结识很多同样喜爱动物的志愿者。",
+            "D": "然而，那些动物不太友好。"
           }
         },
         {
@@ -2964,6 +3123,12 @@ window.JINAN_PAPERS.push({
               "have a try 试一试",
               "as long as 只要"
             ]
+          },
+          "optionsZh": {
+            "A": "你为什么不试一试呢？",
+            "B": "你最好先给他们打个电话。",
+            "C": "他们根本不付给志愿者报酬。",
+            "D": "你家里必须有自己的宠物。"
           }
         }
       ],
@@ -3242,6 +3407,13 @@ window.JINAN_PAPERS.push({
               "idiom n. 成语",
               "reveal v. 泄露"
             ]
+          },
+          "stemZh": "第 51 空：在它______有一个故事。",
+          "optionsZh": {
+            "A": "在……下面",
+            "B": "在……之前",
+            "C": "在……后面；在……背后",
+            "D": "在……中间（三者及以上）"
           }
         },
         {
@@ -3264,6 +3436,13 @@ window.JINAN_PAPERS.push({
               "beautiful adj. 美丽的",
               "comfortable adj. 舒适的"
             ]
+          },
+          "stemZh": "第 52 空：曾经有一段时期，人们认为小脚女子更______。",
+          "optionsZh": {
+            "A": "美丽的",
+            "B": "舒服的；舒适的",
+            "C": "方便的",
+            "D": "有帮助的；有用的"
           }
         },
         {
@@ -3286,6 +3465,13 @@ window.JINAN_PAPERS.push({
               "bind v. 捆绑；缠",
               "painfully adv. 痛苦地"
             ]
+          },
+          "stemZh": "第 53 空：……以防止它们变得______。",
+          "optionsZh": {
+            "A": "更短的（short 的比较级）",
+            "B": "更小的（small 的比较级）",
+            "C": "更黑的（black 的比较级）",
+            "D": "更大的（big 的比较级）"
           }
         },
         {
@@ -3308,6 +3494,13 @@ window.JINAN_PAPERS.push({
               "manage to do 设法做成",
               "martial arts 武术"
             ]
+          },
+          "stemZh": "第 54 空：马皇后……因为喜欢练武而______缠足。",
+          "optionsZh": {
+            "A": "计划（plan 的过去式）",
+            "B": "拒绝（refuse 的过去式）",
+            "C": "失败；未能（fail 的过去式）",
+            "D": "设法做成（manage 的过去式）"
           }
         },
         {
@@ -3330,6 +3523,13 @@ window.JINAN_PAPERS.push({
               "another 另一个",
               "others pron. 其他人（物）"
             ]
+          },
+          "stemZh": "第 55 空：所以她的脚长得比______女子的脚大。",
+          "optionsZh": {
+            "A": "另一个；又一个",
+            "B": "其他的；别的",
+            "C": "其他人；其他事物（代词）",
+            "D": "（两者中的）另一个"
           }
         },
         {
@@ -3352,6 +3552,13 @@ window.JINAN_PAPERS.push({
               "gown n. 长袍",
               "by doing 通过……方式"
             ]
+          },
+          "stemZh": "第 56 空：当上皇后以后，马皇后通过穿长袍来______她的脚。",
+          "optionsZh": {
+            "A": "藏；隐藏（hide 的过去式）",
+            "B": "展示；给……看（show 的过去式）",
+            "C": "伤害；使疼痛（hurt 的过去式）",
+            "D": "保持；保存（keep 的过去式）"
           }
         },
         {
@@ -3374,6 +3581,13 @@ window.JINAN_PAPERS.push({
               "blow up 吹起",
               "when conj. 当……时"
             ]
+          },
+          "stemZh": "第 57 空：有一天，______她正坐在一条热闹街道旁的马车里，一阵大风把她的长袍吹了起来。",
+          "optionsZh": {
+            "A": "一旦；曾经",
+            "B": "虽然；尽管",
+            "C": "因为",
+            "D": "当……时"
           }
         },
         {
@@ -3396,6 +3610,13 @@ window.JINAN_PAPERS.push({
               "on time 准时",
               "take sb by surprise 使措手不及"
             ]
+          },
+          "stemZh": "第 58 空：事出突然，她没能______把脚藏起来。",
+          "optionsZh": {
+            "A": "准时",
+            "B": "偶然；碰巧",
+            "C": "及时",
+            "D": "故意"
           }
         },
         {
@@ -3418,6 +3639,13 @@ window.JINAN_PAPERS.push({
               "the word 消息",
               "across the country 在全国各地"
             ]
+          },
+          "stemZh": "第 59 空：许多人看到了她的脚，并迅速在全国______这个消息。",
+          "optionsZh": {
+            "A": "复制；抄写（copy 的过去式）",
+            "B": "传播；散布（spread 的过去式）",
+            "C": "给（give 的过去式）",
+            "D": "学习；得知（learn 的过去式）"
           }
         },
         {
@@ -3440,6 +3668,13 @@ window.JINAN_PAPERS.push({
               "research n. 研究",
               "ancient adj. 古代的"
             ]
+          },
+          "stemZh": "第 60 空：然而，研究表明，“露马脚”______可能源于一种古老的习俗。",
+          "optionsZh": {
+            "A": "实际上；事实上",
+            "B": "最后；终于",
+            "C": "几乎不",
+            "D": "确切地；正是"
           }
         },
         {
@@ -3462,6 +3697,13 @@ window.JINAN_PAPERS.push({
               "mythical adj. 神话中的",
               "good luck 好运"
             ]
+          },
+          "stemZh": "第 61 空：麒麟是一种______好运的神话动物。",
+          "optionsZh": {
+            "A": "依靠；取决于",
+            "B": "代表；象征",
+            "C": "集中于；专注于",
+            "D": "活到；为……而活"
           }
         },
         {
@@ -3484,6 +3726,13 @@ window.JINAN_PAPERS.push({
               "cloth n. 布",
               "so that 以便"
             ]
+          },
+          "stemZh": "第 62 空：古时候，人们______在一大块布上画上“麒麟皮”，再把它披在马身上……",
+          "optionsZh": {
+            "A": "应该",
+            "B": "能；可以（can 的过去式）",
+            "C": "必须",
+            "D": "（过去）常常会；将会（will 的过去式）"
           }
         },
         {
@@ -3506,6 +3755,13 @@ window.JINAN_PAPERS.push({
               "cover up 遮盖",
               "instead adv. 反而；代替"
             ]
+          },
+          "stemZh": "第 63 空：______，马的脚很难遮住，很容易被人看见。",
+          "optionsZh": {
+            "A": "也；而且",
+            "B": "反而；代替",
+            "C": "此外；除……之外（还）",
+            "D": "然而"
           }
         },
         {
@@ -3528,6 +3784,13 @@ window.JINAN_PAPERS.push({
               "come to do 逐渐开始……",
               "gradually adv. 逐渐地"
             ]
+          },
+          "stemZh": "第 64 空：渐渐地，“露马脚”就开始______“泄露秘密”了。",
+          "optionsZh": {
+            "A": "呈现；赠送",
+            "B": "遇见；满足",
+            "C": "意思是；意味着",
+            "D": "决定"
           }
         },
         {
@@ -3550,6 +3813,13 @@ window.JINAN_PAPERS.push({
               "spill the beans 泄露秘密",
               "let the cat out of the bag 泄露秘密"
             ]
+          },
+          "stemZh": "第 65 空：在英语中，习语 spill the beans 或 let the cat out of the bag 有着______意思。",
+          "optionsZh": {
+            "A": "新的",
+            "B": "特别的；特殊的",
+            "C": "相同的；同样的",
+            "D": "不同的"
           }
         }
       ],

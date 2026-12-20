@@ -78,6 +78,13 @@ window.JINAN_PAPERS.push({
               "penguin n. 企鹅",
               "extinct adj. 灭绝的"
             ]
+          },
+          "stemZh": "我们可以在报纸的哪个版块读到这些新闻？",
+          "optionsZh": {
+            "A": "神奇历史。",
+            "B": "奇妙科学。",
+            "C": "走近自然。",
+            "D": "热爱旅行。"
           }
         },
         {
@@ -100,6 +107,13 @@ window.JINAN_PAPERS.push({
               "grow v. 种植",
               "attract v. 吸引"
             ]
+          },
+          "stemZh": "Wugongling 的村民们修建台阶是为了__________。",
+          "optionsZh": {
+            "A": "吸引更多游客",
+            "B": "保护环境",
+            "C": "在山坡上种茶",
+            "D": "把他们的村子变成一个美丽的地方"
           }
         },
         {
@@ -122,6 +136,13 @@ window.JINAN_PAPERS.push({
               "living condition 生活条件",
               "magical adj. 神奇的"
             ]
+          },
+          "stemZh": "从第二则新闻中，我们可以知道__________。",
+          "optionsZh": {
+            "A": "Laurenm Elliot 在那里有过糟糕的工作经历",
+            "B": "那里的生活条件很艰苦",
+            "C": "工作人员必须在那里待至少整整一年",
+            "D": "很多人想得到这份工作"
           }
         },
         {
@@ -145,6 +166,13 @@ window.JINAN_PAPERS.push({
               "species n. 物种",
               "protect v. 保护"
             ]
+          },
+          "stemZh": "第三则新闻的最佳标题是什么？",
+          "optionsZh": {
+            "A": "野花需要保护。",
+            "B": "森林被改造成农田。",
+            "C": "“灭绝”野花在厄瓜多尔被发现。",
+            "D": "科学家们为环境保护而努力。"
           }
         },
         {
@@ -167,6 +195,13 @@ window.JINAN_PAPERS.push({
               "connection n. 联系",
               "nature n. 自然"
             ]
+          },
+          "stemZh": "以上新闻关注的重点是什么？",
+          "optionsZh": {
+            "A": "世界各地的趣事。",
+            "B": "了不起的科学发展。",
+            "C": "环境方面的挑战及解决办法。",
+            "D": "人与自然之间的联系。"
           }
         }
       ],
@@ -570,6 +605,13 @@ window.JINAN_PAPERS.push({
               "have nothing in common 毫无共同之处",
               "personality n. 性格"
             ]
+          },
+          "stemZh": "从第 1 段中我们可以知道什么？",
+          "optionsZh": {
+            "A": "Lily 和 Emma 经常吵架。",
+            "B": "Lily 和 Emma 不想在同一个班。",
+            "C": "Lily 和 Emma 没有任何共同点。",
+            "D": "Lily 和 Emma 有着不同的性格和爱好。"
           }
         },
         {
@@ -592,6 +634,13 @@ window.JINAN_PAPERS.push({
               "sincerely adv. 真诚地",
               "surprised adj. 惊讶的"
             ]
+          },
+          "stemZh": "对于 Emma 为她做的事，Lily 可能有什么感受？",
+          "optionsZh": {
+            "A": "抱歉。",
+            "B": "生气。",
+            "C": "惊讶。",
+            "D": "害怕。"
           }
         },
         {
@@ -614,6 +663,13 @@ window.JINAN_PAPERS.push({
               "hand v. 递，交给",
               "helpful adj. 乐于助人的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述 Emma？",
+          "optionsZh": {
+            "A": "善良且乐于助人。",
+            "B": "强壮又聪明。",
+            "C": "古怪但友好。",
+            "D": "外向且勤奋。"
           }
         },
         {
@@ -637,6 +693,13 @@ window.JINAN_PAPERS.push({
               "courage n. 勇气",
               "in turn 反过来"
             ]
+          },
+          "stemZh": "这个故事的结局是什么？",
+          "optionsZh": {
+            "A": "Lily 向 Emma 道歉了。",
+            "B": "Lily 和 Emma 成了朋友。",
+            "C": "Lily 和 Emma 决定做诚实的女孩。",
+            "D": "Lily 不再相信她的队友了。"
           }
         },
         {
@@ -659,6 +722,13 @@ window.JINAN_PAPERS.push({
               "friendship n. 友谊",
               "accident n. 事故；意外"
             ]
+          },
+          "stemZh": "这篇文章最好的标题是什么？",
+          "optionsZh": {
+            "A": "一场严重的事故",
+            "B": "借给我一把伞",
+            "C": "一段意想不到的友谊",
+            "D": "Lily 和 Emma 之间的差异"
           }
         }
       ],
@@ -1151,6 +1221,13 @@ window.JINAN_PAPERS.push({
               "stroke n. 笔画",
               "radical n. 偏旁"
             ]
+          },
+          "stemZh": "Lena 认为汉字怎么样？",
+          "optionsZh": {
+            "A": "它们变得非常受欢迎。",
+            "B": "它们看起来几乎一样。",
+            "C": "学习它们相当有趣。",
+            "D": "它们的意思相近。"
           }
         },
         {
@@ -1189,7 +1266,8 @@ window.JINAN_PAPERS.push({
               "post v. 发布（到网上）",
               "robot n. 机器人"
             ]
-          }
+          },
+          "stemZh": "下面图中哪个女孩可能是 Lena？"
         },
         {
           "num": 33,
@@ -1211,6 +1289,13 @@ window.JINAN_PAPERS.push({
               "community n. 社区",
               "language n. 语言"
             ]
+          },
+          "stemZh": "哪一项与第 3 段中画线词 diverse 的意思最接近？",
+          "optionsZh": {
+            "A": "有着悠久的历史",
+            "B": "有很多穷人",
+            "C": "有着干净的环境",
+            "D": "有多种多样的文化"
           }
         },
         {
@@ -1234,6 +1319,13 @@ window.JINAN_PAPERS.push({
               "carry no meaning 没有意义",
               "symbol n. 符号"
             ]
+          },
+          "stemZh": "Lena 所举的字母 OUO 的例子说明了什么？",
+          "optionsZh": {
+            "A": "人们以各自的方式看待文化符号。",
+            "B": "学好一门外语很难。",
+            "C": "中国人善于理解符号。",
+            "D": "西方字母比汉字更有意义。"
           }
         },
         {
@@ -1256,6 +1348,13 @@ window.JINAN_PAPERS.push({
               "truth n. 道理；真理",
               "through someone else's eyes 用别人的眼光"
             ]
+          },
+          "stemZh": "作者写这篇文章是为了__________。",
+          "optionsZh": {
+            "A": "解释为什么汉字很难",
+            "B": "展示文化交流之美",
+            "C": "介绍一种通过画画来学习的有趣方法",
+            "D": "比较西方语言和汉语"
           }
         }
       ],
@@ -1687,6 +1786,13 @@ window.JINAN_PAPERS.push({
               "effectively adv. 有效地",
               "personalised adj. 个性化的"
             ]
+          },
+          "stemZh": "“AI 自习室”承诺__________。",
+          "optionsZh": {
+            "A": "取代学校老师",
+            "B": "提供免费的网络课程",
+            "C": "帮助学生学得更好",
+            "D": "教学生如何使用 AI"
           }
         },
         {
@@ -1709,7 +1815,8 @@ window.JINAN_PAPERS.push({
               "tutoring n. 辅导",
               "per month 每月"
             ]
-          }
+          },
+          "stemZh": "杨先生想给儿子报名一家“AI 自习室”。前六个月的服务，他应该准备__________元。"
         },
         {
           "num": 38,
@@ -1732,6 +1839,13 @@ window.JINAN_PAPERS.push({
               "pre-recorded adj. 预先录制的",
               "complain v. 抱怨"
             ]
+          },
+          "stemZh": "为什么一些家长抱怨“AI 自习室”？",
+          "optionsZh": {
+            "A": "因为它们的服务太贵了。",
+            "B": "因为它们并没有真正提供个性化辅导。",
+            "C": "因为学生实际上是由真人老师来教的。",
+            "D": "因为它们的“AI 应用程序”只提供非常基础的课程。"
           }
         },
         {
@@ -1754,6 +1868,13 @@ window.JINAN_PAPERS.push({
               "chatbot n. 聊天机器人",
               "for free 免费"
             ]
+          },
+          "stemZh": "作者建议学生__________。",
+          "optionsZh": {
+            "A": "用自己的平板电脑学习",
+            "B": "请一位传统的真人家教",
+            "C": "在家借助免费的 AI 聊天机器人学习",
+            "D": "忘掉借助 AI 学习的梦想"
           }
         },
         {
@@ -1777,6 +1898,13 @@ window.JINAN_PAPERS.push({
               "composition n. 作文",
               "point out 指出"
             ]
+          },
+          "stemZh": "学生不应该让 AI 聊天机器人__________。",
+          "optionsZh": {
+            "A": "讲解难懂的内容",
+            "B": "批改他们的作文",
+            "C": "提供有针对性的练习",
+            "D": "完成他们的作业"
           }
         }
       ],
@@ -3018,31 +3146,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Support each other."
+          "text": "Support each other.",
+          "zh": "互相支持。"
         },
         {
           "key": "B",
-          "text": "Spend more time together."
+          "text": "Spend more time together.",
+          "zh": "多花些时间在一起。"
         },
         {
           "key": "C",
-          "text": "If you want people to listen to you, just listen to them first."
+          "text": "If you want people to listen to you, just listen to them first.",
+          "zh": "如果你想让别人倾听你，那就先去倾听他们。"
         },
         {
           "key": "D",
-          "text": "Nothing is more important than your family."
+          "text": "Nothing is more important than your family.",
+          "zh": "没有什么比你的家人更重要。"
         },
         {
           "key": "E",
-          "text": "So don't forget to call or send a message to people you care about."
+          "text": "So don't forget to call or send a message to people you care about.",
+          "zh": "所以，别忘了给你关心的人打个电话或发条消息。"
         },
         {
           "key": "F",
-          "text": "Sometimes your family may let you down and sometimes you disappoint them."
+          "text": "Sometimes your family may let you down and sometimes you disappoint them.",
+          "zh": "有时候家人可能会让你失望，有时候你也会让他们失望。"
         },
         {
           "key": "G",
-          "text": "Often say “I love you”, hug and express your thanks by giving small gifts."
+          "text": "Often say “I love you”, hug and express your thanks by giving small gifts.",
+          "zh": "经常说“我爱你”，经常拥抱，并通过送小礼物来表达你的感谢。"
         }
       ]
     },
@@ -3111,6 +3246,12 @@ window.JINAN_PAPERS.push({
               "Long time no see. 好久不见。",
               "have a good time 玩得开心"
             ]
+          },
+          "optionsZh": {
+            "A": "我喜欢旅行。",
+            "B": "你太忙了。",
+            "C": "他待在家里了。",
+            "D": "我去度假了。"
           }
         },
         {
@@ -3132,6 +3273,12 @@ window.JINAN_PAPERS.push({
               "relax v. 放松",
               "How long ...? 多长时间……？"
             ]
+          },
+          "optionsZh": {
+            "A": "你去哪儿了？",
+            "B": "它们多少钱？",
+            "C": "她来自哪里？",
+            "D": "花了多长时间？"
           }
         },
         {
@@ -3154,6 +3301,12 @@ window.JINAN_PAPERS.push({
               "excited adj. 兴奋的",
               "journey n. 旅程"
             ]
+          },
+          "optionsZh": {
+            "A": "我是坐飞机去那儿的。",
+            "B": "我摘了一些草莓。",
+            "C": "我看到了一些建筑物。",
+            "D": "我是和我的表（堂）兄弟一起去的。"
           }
         },
         {
@@ -3177,6 +3330,12 @@ window.JINAN_PAPERS.push({
               "rice noodles 米线",
               "have a try 试一试"
             ]
+          },
+          "optionsZh": {
+            "A": "你是怎么去的？",
+            "B": "那里的食物怎么样？",
+            "C": "那里很热吗？",
+            "D": "你能和我一起出去吃饭吗？"
           }
         },
         {
@@ -3199,6 +3358,12 @@ window.JINAN_PAPERS.push({
               "trip n. 旅行",
               "Have a good trip! 旅途愉快！"
             ]
+          },
+          "optionsZh": {
+            "A": "他们（它们）真好！",
+            "B": "我们上课迟到了。",
+            "C": "祝你旅途愉快！",
+            "D": "别再那样做了。"
           }
         }
       ],
@@ -3446,6 +3611,13 @@ window.JINAN_PAPERS.push({
               "great adj. 伟大的",
               "become v. 变得；成为"
             ]
+          },
+          "stemZh": "第 51 空：谁是伟大的人？他们是______变得伟大的？",
+          "optionsZh": {
+            "A": "怎样；如何",
+            "B": "什么",
+            "C": "什么时候",
+            "D": "在哪里"
           }
         },
         {
@@ -3468,6 +3640,13 @@ window.JINAN_PAPERS.push({
               "inside prep. 在……里面",
               "the other 另一个"
             ]
+          },
+          "stemZh": "第 52 空：然后他让儿子把其中一株种在房子______，另一株种在房子外面。",
+          "optionsZh": {
+            "A": "在……之间",
+            "B": "在……里面",
+            "C": "横穿；在……对面",
+            "D": "在……后面"
           }
         },
         {
@@ -3489,6 +3668,13 @@ window.JINAN_PAPERS.push({
               "bigger adj. 更大的（big 的比较级）",
               "grow v. 生长"
             ]
+          },
+          "stemZh": "第 53 空：“你认为这两株植物中哪一株会______？”",
+          "optionsZh": {
+            "A": "更小的（small 的比较级）",
+            "B": "更大的（big 的比较级）",
+            "C": "更高的（tall 的比较级）",
+            "D": "更绿的（green 的比较级）"
           }
         },
         {
@@ -3511,6 +3697,13 @@ window.JINAN_PAPERS.push({
               "safe adj. 安全的",
               "while conj. 而（表对比）"
             ]
+          },
+          "stemZh": "第 54 空：屋里的植物会长得更大，______它更安全，而屋外的植物一点都不安全。",
+          "optionsZh": {
+            "A": "如果",
+            "B": "虽然；尽管",
+            "C": "因为",
+            "D": "在……之前"
           }
         },
         {
@@ -3533,6 +3726,13 @@ window.JINAN_PAPERS.push({
               "cut down 砍倒",
               "take away 拿走"
             ]
+          },
+          "stemZh": "第 55 空：没有人会在那里______它。动物可能会吃掉它。",
+          "optionsZh": {
+            "A": "嘲笑",
+            "B": "拿走；带走",
+            "C": "砍倒",
+            "D": "照顾；照料"
           }
         },
         {
@@ -3554,6 +3754,13 @@ window.JINAN_PAPERS.push({
               "patiently adv. 耐心地",
               "answer n. 答案"
             ]
+          },
+          "stemZh": "第 56 空：父亲笑着说：“让我们______等待吧。我们会知道答案的。”",
+          "optionsZh": {
+            "A": "快速地",
+            "B": "安静地",
+            "C": "开心地",
+            "D": "耐心地"
           }
         },
         {
@@ -3575,6 +3782,13 @@ window.JINAN_PAPERS.push({
               "leave for 动身去……",
               "come back 回来"
             ]
+          },
+          "stemZh": "第 57 空：后来，男孩外出求学，四______后回到了家。",
+          "optionsZh": {
+            "A": "天（day 的复数）",
+            "B": "周；星期（week 的复数）",
+            "C": "月（month 的复数）",
+            "D": "年（year 的复数）"
           }
         },
         {
@@ -3596,6 +3810,13 @@ window.JINAN_PAPERS.push({
               "happen to （某事）发生在……身上",
               "nothing pron. 没有什么"
             ]
+          },
+          "stemZh": "第 58 空：他对父亲说：“看！______发生在屋里的这株植物身上，它很安全。”",
+          "optionsZh": {
+            "A": "任何事",
+            "B": "某事；一些事",
+            "C": "没有什么事",
+            "D": "每件事；一切"
           }
         },
         {
@@ -3617,6 +3838,13 @@ window.JINAN_PAPERS.push({
               "surprised adj. 惊讶的",
               "believe one's eyes 相信自己的眼睛"
             ]
+          },
+          "stemZh": "第 59 空：男孩走到屋外时，看到一棵大树，他感到很______。",
+          "optionsZh": {
+            "A": "惊讶的",
+            "B": "心烦的；难过的",
+            "C": "放松的",
+            "D": "感兴趣的"
           }
         },
         {
@@ -3639,6 +3867,13 @@ window.JINAN_PAPERS.push({
               "be able to 能够",
               "explain v. 解释"
             ]
+          },
+          "stemZh": "第 60 空：他无法______为什么屋外的植物能比屋里的那株长得大得多。",
+          "optionsZh": {
+            "A": "决定",
+            "B": "使用",
+            "C": "记得；记住",
+            "D": "理解；明白"
           }
         },
         {
@@ -3661,6 +3896,13 @@ window.JINAN_PAPERS.push({
               "season n. 季节",
               "difficulty n. 困难"
             ]
+          },
+          "stemZh": "第 61 空：“屋外的植物经历了每一个______和许多困难。”父亲解释道。",
+          "optionsZh": {
+            "A": "墙",
+            "B": "季节",
+            "C": "角落；拐角",
+            "D": "人"
           }
         },
         {
@@ -3683,6 +3925,13 @@ window.JINAN_PAPERS.push({
               "weather n. 天气",
               "change n. 变化"
             ]
+          },
+          "stemZh": "第 62 空：“但屋里的植物很安全。它不会______天气的变化。”",
+          "optionsZh": {
+            "A": "停止；阻止",
+            "B": "打破；弄坏",
+            "C": "引起；导致",
+            "D": "感觉到；感受"
           }
         },
         {
@@ -3704,6 +3953,13 @@ window.JINAN_PAPERS.push({
               "sunlight n. 阳光",
               "enough adj. 足够的"
             ]
+          },
+          "stemZh": "第 63 空：而且它得不到足够的______，所以长不大。",
+          "optionsZh": {
+            "A": "食物",
+            "B": "水",
+            "C": "阳光",
+            "D": "温暖；暖和"
           }
         },
         {
@@ -3725,6 +3981,13 @@ window.JINAN_PAPERS.push({
               "key n. 关键；答案",
               "result n. 结果"
             ]
+          },
+          "stemZh": "第 64 空：一个人怎样才能变得伟大呢？这就是______：要成为一个伟大的人，一个人必须经历过多次失败，……",
+          "optionsZh": {
+            "A": "关键；钥匙",
+            "B": "结果",
+            "C": "意义；意思",
+            "D": "例子"
           }
         },
         {
@@ -3747,6 +4010,13 @@ window.JINAN_PAPERS.push({
               "face v. 面对",
               "fail v. 失败"
             ]
+          },
+          "stemZh": "第 65 空：要成为一个伟大的人，一个人必须经历过多次失败，面对过许多困难，并且______那些困难。",
+          "optionsZh": {
+            "A": "解决（solve 的过去分词）",
+            "B": "发现；找到（find 的过去分词）",
+            "C": "保护（protect 的过去分词）",
+            "D": "改正；纠正（correct 的过去分词）"
           }
         }
       ],

@@ -70,6 +70,13 @@ window.JINAN_PAPERS.push({
               "dining hall 餐厅；食堂",
               "playground 操场"
             ]
+          },
+          "stemZh": "上午 10:30 家长们在哪里？",
+          "optionsZh": {
+            "A": "在图书馆里。",
+            "B": "在餐厅里。",
+            "C": "在操场上。",
+            "D": "在教学楼里。"
           }
         },
         {
@@ -109,7 +116,8 @@ window.JINAN_PAPERS.push({
               "after lunch 午饭后",
               "first 首先；第一"
             ]
-          }
+          },
+          "stemZh": "午饭后，家长们首先做什么？"
         },
         {
           "id": "28",
@@ -146,6 +154,13 @@ window.JINAN_PAPERS.push({
               "profile 简介",
               "Yours sincerely 您真诚的"
             ]
+          },
+          "stemZh": "这是一篇什么类型的文章？",
+          "optionsZh": {
+            "A": "一篇帖子。",
+            "B": "一封信。",
+            "C": "一则通知。",
+            "D": "一份人物简介。"
           }
         }
       ],
@@ -428,6 +443,13 @@ window.JINAN_PAPERS.push({
               "taste 味道；口味",
               "than usual 比平常"
             ]
+          },
+          "stemZh": "是什么让这种蛋挞受欢迎？",
+          "optionsZh": {
+            "A": "它美味的口感。",
+            "B": "它的大尺寸。",
+            "C": "它漂亮的外观。",
+            "D": "它悠久的历史。"
           }
         },
         {
@@ -463,6 +485,13 @@ window.JINAN_PAPERS.push({
               "online 在网上",
               "factory-made 工厂制作的"
             ]
+          },
+          "stemZh": "为什么大多数人买这种蛋挞？",
+          "optionsZh": {
+            "A": "因为它做起来很容易。",
+            "B": "为了自己把它全部吃掉。",
+            "C": "因为它是工厂制作的。",
+            "D": "为了拍照并在网上分享。"
           }
         },
         {
@@ -502,7 +531,8 @@ window.JINAN_PAPERS.push({
               "Everything has two sides. 凡事都有两面性。",
               "waste 浪费"
             ]
-          }
+          },
+          "stemZh": "作者对这种蛋挞有什么看法？"
         }
       ],
       "handout": {
@@ -913,6 +943,13 @@ window.JINAN_PAPERS.push({
               "policeman 警察",
               "math teacher 数学老师"
             ]
+          },
+          "stemZh": "White 太太在哪里工作？",
+          "optionsZh": {
+            "A": "在学校。",
+            "B": "在超市。",
+            "C": "在农场。",
+            "D": "在警察局。"
           }
         },
         {
@@ -948,6 +985,13 @@ window.JINAN_PAPERS.push({
               "minute 分钟",
               "how long 多长时间"
             ]
+          },
+          "stemZh": "Peter 每天使用电脑多长时间？",
+          "optionsZh": {
+            "A": "大约 10 分钟。",
+            "B": "大约 30 分钟。",
+            "C": "大约 60 分钟。",
+            "D": "大约 90 分钟。"
           }
         },
         {
@@ -983,6 +1027,13 @@ window.JINAN_PAPERS.push({
               "do some shopping 购物",
               "shop for clothes 买衣服"
             ]
+          },
+          "stemZh": "谁在电脑上买东西？",
+          "optionsZh": {
+            "A": "White 先生和 Annie。",
+            "B": "Peter 和 Annie。",
+            "C": "White 太太和 Peter。",
+            "D": "White 先生和 White 太太。"
           }
         },
         {
@@ -1018,6 +1069,13 @@ window.JINAN_PAPERS.push({
               "different 不同的",
               "useful 有用的"
             ]
+          },
+          "stemZh": "这份问卷表明了什么？",
+          "optionsZh": {
+            "A": "电脑对孩子来说非常糟糕。",
+            "B": "这家人需要一台新电脑。",
+            "C": "人们出于不同的需要使用电脑。",
+            "D": "没有人用电脑玩游戏。"
           }
         }
       ],
@@ -1367,7 +1425,8 @@ window.JINAN_PAPERS.push({
               "keep 存放",
               "food 食物"
             ]
-          }
+          },
+          "stemZh": "学生们应该从储物柜里拿走哪一样东西？"
         },
         {
           "id": "37",
@@ -1402,6 +1461,13 @@ window.JINAN_PAPERS.push({
               "place 地方；位置",
               "country 国家"
             ]
+          },
+          "stemZh": "画线词 locations 是什么意思？",
+          "optionsZh": {
+            "A": "变化",
+            "B": "地方；位置",
+            "C": "名字",
+            "D": "爱好"
           }
         },
         {
@@ -1437,6 +1503,13 @@ window.JINAN_PAPERS.push({
               "that's why 这就是……的原因",
               "close 亲近的"
             ]
+          },
+          "stemZh": "班长为什么最喜欢照片墙？",
+          "optionsZh": {
+            "A": "照片里每个人看起来都很滑稽。",
+            "B": "每天都有新照片。",
+            "C": "它让班里的每个人更加亲近。",
+            "D": "这些照片展示了学校活动。"
           }
         },
         {
@@ -1473,6 +1546,13 @@ window.JINAN_PAPERS.push({
               "corner 角落",
               "button 按钮"
             ]
+          },
+          "stemZh": "关于饮水机，我们知道什么？",
+          "optionsZh": {
+            "A": "它对所有学生都很有帮助。",
+            "B": "它有两个红色按钮。",
+            "C": "体育课后它就不工作了。",
+            "D": "它在后门旁边。"
           }
         },
         {
@@ -1508,6 +1588,13 @@ window.JINAN_PAPERS.push({
               "show sb around 带某人参观",
               "new student 新同学"
             ]
+          },
+          "stemZh": "在文中，班长最有可能是在对谁说话？",
+          "optionsZh": {
+            "A": "李老师。",
+            "B": "他的同学们。",
+            "C": "其他班长。",
+            "D": "新同学。"
           }
         }
       ],
@@ -1951,27 +2038,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Children usually fly kites together."
+          "text": "Children usually fly kites together.",
+          "zh": "孩子们通常一起放风筝。"
         },
         {
           "key": "B",
-          "text": "What do kids do in different countries?"
+          "text": "What do kids do in different countries?",
+          "zh": "不同国家的孩子们都做些什么呢？"
         },
         {
           "key": "C",
-          "text": "They cook food and talk freely over a fire."
+          "text": "They cook food and talk freely over a fire.",
+          "zh": "他们围着火堆做饭，无拘无束地聊天。"
         },
         {
           "key": "D",
-          "text": "These outdoor activities bring people closer."
+          "text": "These outdoor activities bring people closer.",
+          "zh": "这些户外活动让人们变得更加亲近。"
         },
         {
           "key": "E",
-          "text": "It's a good time for them to learn about nature."
+          "text": "It's a good time for them to learn about nature.",
+          "zh": "这是他们了解大自然的好时机。"
         },
         {
           "key": "F",
-          "text": "Taking a mountain bike ride gives them much fun."
+          "text": "Taking a mountain bike ride gives them much fun.",
+          "zh": "骑山地自行车给他们带来很多乐趣。"
         }
       ],
       "questions": [
@@ -2495,7 +2588,8 @@ window.JINAN_PAPERS.push({
               "Chinese music 中国音乐",
               "very well 非常好"
             ]
-          }
+          },
+          "stemZh": "Jim 热爱中国音乐。他二胡拉得非常好。"
         },
         {
           "id": "47",
@@ -2512,7 +2606,8 @@ window.JINAN_PAPERS.push({
               "relationship 关系",
               "understand 理解；了解"
             ]
-          }
+          },
+          "stemZh": "我们可以在上面看到一个大家庭，它帮助我们了解他们之间的关系。"
         },
         {
           "id": "48",
@@ -2529,7 +2624,8 @@ window.JINAN_PAPERS.push({
               "eraser 橡皮",
               "pencil box 铅笔盒"
             ]
-          }
+          },
+          "stemZh": "每个学生都有一个。他们把钢笔、铅笔、尺子和橡皮放在里面。"
         },
         {
           "id": "49",
@@ -2546,7 +2642,8 @@ window.JINAN_PAPERS.push({
               "jump 跳",
               "play ball games 打球；进行球类比赛"
             ]
-          }
+          },
+          "stemZh": "这是一个学生们可以跑步、跳跃和玩球类游戏的地方。"
         },
         {
           "id": "50",
@@ -2563,7 +2660,8 @@ window.JINAN_PAPERS.push({
               "favorite 最喜欢的",
               "Chinese food 中国菜"
             ]
-          }
+          },
+          "stemZh": "Cindy 现在住在北京。她经常在一家餐馆吃她最喜欢的中国菜。"
         }
       ],
       "handout": {
@@ -2613,31 +2711,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Thanks a lot!"
+          "text": "Thanks a lot!",
+          "zh": "非常感谢！"
         },
         {
           "key": "B",
-          "text": "They look so cool!"
+          "text": "They look so cool!",
+          "zh": "它们看起来太酷了！"
         },
         {
           "key": "C",
-          "text": "I'm glad you like it."
+          "text": "I'm glad you like it.",
+          "zh": "很高兴你们喜欢它。"
         },
         {
           "key": "D",
-          "text": "It's a smart whiteboard."
+          "text": "It's a smart whiteboard.",
+          "zh": "那是一块智能白板。"
         },
         {
           "key": "E",
-          "text": "This is a pair of 3D glasses."
+          "text": "This is a pair of 3D glasses.",
+          "zh": "这是一副 3D 眼镜。"
         },
         {
           "key": "F",
-          "text": "Are they for all students?"
+          "text": "Are they for all students?",
+          "zh": "它们是给所有学生用的吗？"
         },
         {
           "key": "G",
-          "text": "Of course you can!"
+          "text": "Of course you can!",
+          "zh": "你当然可以！"
         }
       ],
       "questions": [
@@ -2974,6 +3079,13 @@ window.JINAN_PAPERS.push({
               "many kinds of 许多种",
               "activity 活动"
             ]
+          },
+          "stemZh": "第 56 空：这里有许多______活动可供你享受。",
+          "optionsZh": {
+            "A": "页（page 的复数）",
+            "B": "东西；事情（thing 的复数）",
+            "C": "种类（kind 的复数）",
+            "D": "天；日子（day 的复数）"
           }
         },
         {
@@ -3008,6 +3120,13 @@ window.JINAN_PAPERS.push({
               "different 不同的",
               "join 参加；加入"
             ]
+          },
+          "stemZh": "第 57 空：来自______学校的学生们都来参加它。",
+          "optionsZh": {
+            "A": "不同的",
+            "B": "著名的",
+            "C": "大的",
+            "D": "干净的"
           }
         },
         {
@@ -3043,6 +3162,13 @@ window.JINAN_PAPERS.push({
               "save the earth 拯救地球",
               "waste paper 废纸"
             ]
+          },
+          "stemZh": "第 58 空：他们用旧盒子和废纸给人们讲述______拯救地球的故事。",
+          "optionsZh": {
+            "A": "为了；给",
+            "B": "和；用",
+            "C": "来自；从",
+            "D": "关于"
           }
         },
         {
@@ -3077,6 +3203,13 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "practise 练习"
             ]
+          },
+          "stemZh": "第 59 空：为了做出这些漂亮的作品，一些学生放学后______很多时间练习。",
+          "optionsZh": {
+            "A": "花费（时间）；拿",
+            "B": "花费（时间或金钱，常用 spend time doing）",
+            "C": "（某物）花费（金钱）；价值为",
+            "D": "使用；用"
           }
         },
         {
@@ -3112,6 +3245,13 @@ window.JINAN_PAPERS.push({
               "festival 节日",
               "grass 草地"
             ]
+          },
+          "stemZh": "第 60 空：那里______有一个草地音乐节。",
+          "optionsZh": {
+            "A": "只；仅仅",
+            "B": "只是；刚刚",
+            "C": "也；还",
+            "D": "仍然；还"
           }
         },
         {
@@ -3147,6 +3287,13 @@ window.JINAN_PAPERS.push({
               "paper-cutting 剪纸",
               "fresh 新鲜的"
             ]
+          },
+          "stemZh": "第 61 空：附近的一个小集市挤满了人，他们可以______鲜榨橙汁、剪纸，甚至旧玩具。",
+          "optionsZh": {
+            "A": "使用",
+            "B": "喝",
+            "C": "制作；做",
+            "D": "买"
           }
         },
         {
@@ -3182,6 +3329,13 @@ window.JINAN_PAPERS.push({
               "find the way 找到路",
               "volunteer 志愿者"
             ]
+          },
+          "stemZh": "第 62 空：他们帮助______找路，还做清洁工作。",
+          "optionsZh": {
+            "A": "工人（worker 的复数）",
+            "B": "参观者；游客（visitor 的复数）",
+            "C": "农民（farmer 的复数）",
+            "D": "运动员；选手（player 的复数）"
           }
         },
         {
@@ -3216,6 +3370,13 @@ window.JINAN_PAPERS.push({
               "tired 疲倦的；累的",
               "happy 开心的"
             ]
+          },
+          "stemZh": "第 63 空：他们感到很累，但很______。",
+          "optionsZh": {
+            "A": "难过的；悲伤的",
+            "B": "开心的；快乐的",
+            "C": "抱歉的；遗憾的",
+            "D": "饱的；满的"
           }
         },
         {
@@ -3251,6 +3412,13 @@ window.JINAN_PAPERS.push({
               "most importantly 最重要的是",
               "warm 温暖的"
             ]
+          },
+          "stemZh": "第 64 空：最重要的是，他们懂得了______能让世界变成一个更温暖的地方。",
+          "optionsZh": {
+            "A": "帮助；帮忙（help 的 -ing 形式）",
+            "B": "得到；变得（get 的 -ing 形式）",
+            "C": "拿；带走（take 的 -ing 形式）",
+            "D": "保持；保存（keep 的 -ing 形式）"
           }
         },
         {
@@ -3286,6 +3454,13 @@ window.JINAN_PAPERS.push({
               "make new friends 结交新朋友",
               "grow 成长"
             ]
+          },
+          "stemZh": "第 65 空：学生们发现这次活动______仅仅是一场艺术展。",
+          "optionsZh": {
+            "A": "甚至",
+            "B": "真正地；确实",
+            "C": "不（not only 不仅仅）",
+            "D": "从不；绝不"
           }
         }
       ],

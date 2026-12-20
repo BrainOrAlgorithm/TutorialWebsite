@@ -70,6 +70,13 @@ window.JINAN_PAPERS.push({
               "am 上午",
               "pm 下午"
             ]
+          },
+          "stemZh": "人们可以享受这美好的一天多长时间？",
+          "optionsZh": {
+            "A": "两个小时。",
+            "B": "三个小时。",
+            "C": "四个小时。",
+            "D": "五个小时。"
           }
         },
         {
@@ -105,7 +112,8 @@ window.JINAN_PAPERS.push({
               "band n. 乐队",
               "film n. 电影"
             ]
-          }
+          },
+          "stemZh": "人们在那里可以做下列哪些活动？\n①玩游戏。　②参观动物农场。　③画脸（面部彩绘）。　④看电影。"
         },
         {
           "id": "23",
@@ -140,7 +148,8 @@ window.JINAN_PAPERS.push({
               "price n. 价格",
               "enjoy v. 享受"
             ]
-          }
+          },
+          "stemZh": "Linda 一家想享受所有的活动和餐饮。他们应该花多少钱？"
         },
         {
           "id": "24",
@@ -175,6 +184,13 @@ window.JINAN_PAPERS.push({
               "information n. 信息",
               "make a phone call 打电话"
             ]
+          },
+          "stemZh": "你怎样才能获得关于这一天活动的更多信息？",
+          "optionsZh": {
+            "A": "打电话。",
+            "B": "去那条街。",
+            "C": "写电子邮件。",
+            "D": "问你的朋友们。"
           }
         },
         {
@@ -210,6 +226,13 @@ window.JINAN_PAPERS.push({
               "storybook n. 故事书",
               "history n. 历史"
             ]
+          },
+          "stemZh": "你最有可能在哪里看到这篇文字？",
+          "optionsZh": {
+            "A": "在一本故事书里。",
+            "B": "在布告栏上。",
+            "C": "在一本历史书里。",
+            "D": "在一张学校地图上。"
           }
         }
       ],
@@ -445,7 +468,8 @@ window.JINAN_PAPERS.push({
               "garden n. 花园",
               "lake n. 湖"
             ]
-          }
+          },
+          "stemZh": "哪幅图最像 Cathy 的房子？"
         },
         {
           "id": "27",
@@ -480,6 +504,13 @@ window.JINAN_PAPERS.push({
               "break v. 打破",
               "glass n. 玻璃"
             ]
+          },
+          "stemZh": "Cathy 遇到了什么问题？",
+          "optionsZh": {
+            "A": "她从来不看鸟儿唱歌、飞翔。",
+            "B": "每个星期都有一只鸟把她的窗户撞破。",
+            "C": "Cathy 的爸爸在窗户上装了一块旧玻璃。",
+            "D": "一棵大树挡住了 Cathy，使她看不到鸟儿。"
           }
         },
         {
@@ -515,7 +546,8 @@ window.JINAN_PAPERS.push({
               "be/feel proud of 为……感到骄傲",
               "from then on 从那时起"
             ]
-          }
+          },
+          "stemZh": "画线词 \"proud\" 可能是什么意思？"
         },
         {
           "id": "29",
@@ -550,6 +582,13 @@ window.JINAN_PAPERS.push({
               "have an idea 有了主意",
               "solve v. 解决"
             ]
+          },
+          "stemZh": "读完 Cathy 的故事后，你觉得她怎么样？",
+          "optionsZh": {
+            "A": "她非常聪明。",
+            "B": "她是个善良的女孩。",
+            "C": "她是个有趣的女孩。",
+            "D": "她非常有名。"
           }
         },
         {
@@ -585,6 +624,13 @@ window.JINAN_PAPERS.push({
               "way n. 方法",
               "solve problems 解决问题"
             ]
+          },
+          "stemZh": "我们能从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "我们应该爱护鸟儿，给它们喂食。",
+            "B": "我们可以想出好办法来解决问题。",
+            "C": "在乡下的湖边生活很轻松。",
+            "D": "我们做每件事都必须向父母求助。"
           }
         }
       ],
@@ -967,6 +1013,13 @@ window.JINAN_PAPERS.push({
               "for fun 为了乐趣",
               "have to 不得不"
             ]
+          },
+          "stemZh": "根据短文，爱好是什么？",
+          "optionsZh": {
+            "A": "你为了钱而做的事情。",
+            "B": "孩子们不能做的事情。",
+            "C": "让你快乐的事情。",
+            "D": "你每天必须做的事情。"
           }
         },
         {
@@ -1002,6 +1055,13 @@ window.JINAN_PAPERS.push({
               "remember v. 记住",
               "brain n. 大脑"
             ]
+          },
+          "stemZh": "根据文章，哪一项可能帮助老人更好地记住事情？",
+          "optionsZh": {
+            "A": "搭积木。",
+            "B": "做智力游戏。",
+            "C": "看电视节目。",
+            "D": "去听音乐会。"
           }
         },
         {
@@ -1037,6 +1097,13 @@ window.JINAN_PAPERS.push({
               "bump v. 碰撞",
               "laugh v. 笑"
             ]
+          },
+          "stemZh": "孩子们能从开碰碰车中得到什么好处？",
+          "optionsZh": {
+            "A": "感觉更快乐。",
+            "B": "跑得快得多。",
+            "C": "说话更大声。",
+            "D": "学会开好车。"
           }
         },
         {
@@ -1076,7 +1143,8 @@ window.JINAN_PAPERS.push({
               "colorful adj. 丰富多彩的",
               "enjoy v. 享受"
             ]
-          }
+          },
+          "stemZh": "这篇文章的结构是怎样的？"
         },
         {
           "id": "35",
@@ -1111,6 +1179,13 @@ window.JINAN_PAPERS.push({
               "keep healthy 保持健康",
               "purpose n. 目的"
             ]
+          },
+          "stemZh": "作者为什么写这篇文章？",
+          "optionsZh": {
+            "A": "为了告诉学生们如何保持健康。",
+            "B": "为了帮助学生们交更多的朋友。",
+            "C": "为了让学生们多读书。",
+            "D": "为了告诉学生们爱好对他们有好处。"
           }
         }
       ],
@@ -1497,6 +1572,13 @@ window.JINAN_PAPERS.push({
               "reason n. 理由",
               "by asking a question 通过提问"
             ]
+          },
+          "stemZh": "作者是如何开始这篇文章的？",
+          "optionsZh": {
+            "A": "通过举一个例子。",
+            "B": "通过提出一个问题。",
+            "C": "通过列举数字。",
+            "D": "通过讲述一个故事。"
           }
         },
         {
@@ -1532,6 +1614,13 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "think about 想；考虑"
             ]
+          },
+          "stemZh": "第 2 段中的短语 \"takes our minds off\" 最有可能是什么意思？",
+          "optionsZh": {
+            "A": "让我们不再想着……",
+            "B": "让我们谈论……",
+            "C": "帮助我们了解……",
+            "D": "让我们从……中获得乐趣"
           }
         },
         {
@@ -1567,6 +1656,13 @@ window.JINAN_PAPERS.push({
               "BPM 每分钟节拍数",
               "energy n. 能量"
             ]
+          },
+          "stemZh": "Jack 想找一首运动时听的歌。哪一种最好？",
+          "optionsZh": {
+            "A": "一首声音很大、节拍非常快的歌。",
+            "B": "一首节拍很慢的安静的歌。",
+            "C": "一首旋律欢快的优美歌曲。",
+            "D": "一首每分钟 138 拍的有趣的歌。"
           }
         },
         {
@@ -1602,6 +1698,13 @@ window.JINAN_PAPERS.push({
               "energy n. 能量",
               "less tired 不那么累"
             ]
+          },
+          "stemZh": "根据文章，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "最快的音乐带来最多的能量。",
+            "B": "音乐是让运动变轻松的最好方法。",
+            "C": "许多人用自己奏出的音乐运动时感觉更累。",
+            "D": "好的运动音乐让人充满能量。"
           }
         },
         {
@@ -1637,6 +1740,13 @@ window.JINAN_PAPERS.push({
               "suitable adj. 合适的",
               "exercise v. 运动"
             ]
+          },
+          "stemZh": "什么可以作为这篇文章最合适的标题？",
+          "optionsZh": {
+            "A": "最适合跑步的歌曲",
+            "B": "在特别的日子里运动",
+            "C": "为什么音乐能帮助我们运动",
+            "D": "如何创作出色的音乐"
           }
         }
       ],
@@ -2665,31 +2775,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Then people will find the way."
+          "text": "Then people will find the way.",
+          "zh": "这样人们就会找到路。"
         },
         {
           "key": "B",
-          "text": "Water is very important for you."
+          "text": "Water is very important for you.",
+          "zh": "水对你来说非常重要。"
         },
         {
           "key": "C",
-          "text": "Use your phone smartly."
+          "text": "Use your phone smartly.",
+          "zh": "聪明地使用你的手机。"
         },
         {
           "key": "D",
-          "text": "Then people will notice them."
+          "text": "Then people will notice them.",
+          "zh": "这样人们就会注意到它们。"
         },
         {
           "key": "E",
-          "text": "Here are some ideas for you."
+          "text": "Here are some ideas for you.",
+          "zh": "这里有一些建议给你。"
         },
         {
           "key": "F",
-          "text": "Or make one with leaves and branches."
+          "text": "Or make one with leaves and branches.",
+          "zh": "或者用树叶和树枝搭一个。"
         },
         {
           "key": "G",
-          "text": "Sunshine keeps you healthy."
+          "text": "Sunshine keeps you healthy.",
+          "zh": "阳光让你保持健康。"
         }
       ]
     },
@@ -2747,6 +2864,12 @@ window.JINAN_PAPERS.push({
               "family photo 全家福",
               "T-shirt n. T 恤衫"
             ]
+          },
+          "optionsZh": {
+            "A": "我有一些书。",
+            "B": "这是一张照片，是我的全家福。",
+            "C": "早上好，Bob！",
+            "D": "我也很高兴见到你。"
           }
         },
         {
@@ -2782,6 +2905,12 @@ window.JINAN_PAPERS.push({
               "woman n. 女士",
               "come from 来自"
             ]
+          },
+          "optionsZh": {
+            "A": "她是我的老师。",
+            "B": "她在医院工作。",
+            "C": "不是，她来自美国。",
+            "D": "不是，她是我姑姑。"
           }
         },
         {
@@ -2817,6 +2946,12 @@ window.JINAN_PAPERS.push({
               "tennis ball 网球",
               "basketball n. 篮球"
             ]
+          },
+          "optionsZh": {
+            "A": "是一个网球。",
+            "B": "我有一个篮球。",
+            "C": "这些是我的钢笔。",
+            "D": "它是黑白相间的。"
           }
         },
         {
@@ -2852,6 +2987,12 @@ window.JINAN_PAPERS.push({
               "every day 每天",
               "What about you? 你呢？"
             ]
+          },
+          "optionsZh": {
+            "A": "我爸爸喜欢网球。",
+            "B": "我不打网球。",
+            "C": "你呢？",
+            "D": "我每天都打网球。"
           }
         },
         {
@@ -2887,6 +3028,12 @@ window.JINAN_PAPERS.push({
               "I'd love to. 我很乐意。",
               "March n. 三月"
             ]
+          },
+          "optionsZh": {
+            "A": "它在什么时候？",
+            "B": "我很乐意。",
+            "C": "我没有时间。",
+            "D": "不客气。"
           }
         }
       ],
@@ -3151,6 +3298,13 @@ window.JINAN_PAPERS.push({
               "on the farm 在农场上",
               "spell v. 拼写"
             ]
+          },
+          "stemZh": "第 51 空：他们的祖父母______在农场上。",
+          "optionsZh": {
+            "A": "拼写",
+            "B": "居住；生活",
+            "C": "喜欢",
+            "D": "看；看起来"
           }
         },
         {
@@ -3186,6 +3340,13 @@ window.JINAN_PAPERS.push({
               "many kinds of 许多种",
               "animal n. 动物"
             ]
+          },
+          "stemZh": "第 52 空：他们饲养着许多种______。",
+          "optionsZh": {
+            "A": "田地（field 的复数）",
+            "B": "颜色（color 的复数）",
+            "C": "动物（animal 的复数）",
+            "D": "水果（fruit 的复数）"
           }
         },
         {
@@ -3221,6 +3382,13 @@ window.JINAN_PAPERS.push({
               "sheep n. 绵羊",
               "carrot n. 胡萝卜"
             ]
+          },
+          "stemZh": "第 53 空：他们养了兔子、鸭子、猪、绵羊和______。",
+          "optionsZh": {
+            "A": "胡萝卜（carrot 的复数）",
+            "B": "植物（plant 的复数）",
+            "C": "树（tree 的复数）",
+            "D": "马（horse 的复数）"
           }
         },
         {
@@ -3256,6 +3424,13 @@ window.JINAN_PAPERS.push({
               "boat n. 船",
               "be good at 擅长"
             ]
+          },
+          "stemZh": "第 54 空：Sam ______爷爷帮他做一条船。",
+          "optionsZh": {
+            "A": "改变（change 的第三人称单数形式）",
+            "B": "想要（want 的第三人称单数形式）",
+            "C": "看见（see 的第三人称单数形式）",
+            "D": "学习（learn 的第三人称单数形式）"
           }
         },
         {
@@ -3291,6 +3466,13 @@ window.JINAN_PAPERS.push({
               "get up 起床",
               "put up 张贴；举起"
             ]
+          },
+          "stemZh": "第 55 空：他们不______工作。",
+          "optionsZh": {
+            "A": "搭建；张贴",
+            "B": "谈论",
+            "C": "外出；出去",
+            "D": "起床"
           }
         },
         {
@@ -3326,6 +3508,13 @@ window.JINAN_PAPERS.push({
               "farm work 农活",
               "them pron. 他们（宾格）"
             ]
+          },
+          "stemZh": "第 56 空：Sam 和 Lucy 经常帮______干农活。",
+          "optionsZh": {
+            "A": "我（宾格）",
+            "B": "他们（宾格）",
+            "C": "你；你们",
+            "D": "他（宾格）"
           }
         },
         {
@@ -3361,6 +3550,13 @@ window.JINAN_PAPERS.push({
               "make food for sb. 给某人做饭",
               "together adv. 一起"
             ]
+          },
+          "stemZh": "第 57 空：奶奶给他们做______饭菜。",
+          "optionsZh": {
+            "A": "美丽的",
+            "B": "坏的；糟糕的",
+            "C": "硬的；困难的",
+            "D": "美味的"
           }
         }
       ],
@@ -3726,6 +3922,13 @@ window.JINAN_PAPERS.push({
               "can't see anything 什么也看不见",
               "he pron. 他"
             ]
+          },
+          "stemZh": "第 58 空：Chris Michaels 是一位 68 岁的老人。______什么也看不见。",
+          "optionsZh": {
+            "A": "他",
+            "B": "她",
+            "C": "它",
+            "D": "他们；她们；它们"
           }
         },
         {
@@ -3761,6 +3964,13 @@ window.JINAN_PAPERS.push({
               "goose n. 鹅",
               "be called 名叫"
             ]
+          },
+          "stemZh": "第 59 空：但他有一只导盲______。",
+          "optionsZh": {
+            "A": "猫",
+            "B": "马",
+            "C": "鹅",
+            "D": "狗"
           }
         },
         {
@@ -3796,6 +4006,13 @@ window.JINAN_PAPERS.push({
               "a lot of 许多",
               "watch v. 观看"
             ]
+          },
+          "stemZh": "第 60 空：它______Chris Michaels 做很多事情。",
+          "optionsZh": {
+            "A": "写（write 的第三人称单数形式）",
+            "B": "读（read 的第三人称单数形式）",
+            "C": "帮助（help 的第三人称单数形式）",
+            "D": "观看（watch 的第三人称单数形式）"
           }
         },
         {
@@ -3831,6 +4048,13 @@ window.JINAN_PAPERS.push({
               "behind prep. 在……后面",
               "safe adj. 安全的"
             ]
+          },
+          "stemZh": "第 61 空：当 Chris Michaels 步行______马路时，Miller 会保证他的安全。",
+          "optionsZh": {
+            "A": "在……后面",
+            "B": "穿过；横过",
+            "C": "在……附近",
+            "D": "在……下面"
           }
         },
         {
@@ -3866,6 +4090,13 @@ window.JINAN_PAPERS.push({
               "even adv. 甚至",
               "get sb. sth. 给某人拿来某物"
             ]
+          },
+          "stemZh": "第 62 空：Miller 甚至能在早上给 Chris Michaels 拿鞋，在午饭时间去买______。",
+          "optionsZh": {
+            "A": "衣服",
+            "B": "书（book 的复数）",
+            "C": "花（flower 的复数）",
+            "D": "食物"
           }
         },
         {
@@ -3901,6 +4132,13 @@ window.JINAN_PAPERS.push({
               "vegetable n. 蔬菜",
               "sell v. 卖"
             ]
+          },
+          "stemZh": "第 63 空：Chris Michaels 种了一些蔬菜，______Miller 帮他在街上把菜卖掉。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "但是",
+            "C": "或者；否则",
+            "D": "因为"
           }
         },
         {
@@ -3936,6 +4174,13 @@ window.JINAN_PAPERS.push({
               "be out 外出",
               "really adv. 真正地"
             ]
+          },
+          "stemZh": "第 64 空：“我们出门在外时，Miller 真的就是我的______。”Chris Michaels 说。",
+          "optionsZh": {
+            "A": "耳朵（ear 的复数）",
+            "B": "手（hand 的复数）",
+            "C": "眼睛（eye 的复数）",
+            "D": "脚（foot 的复数）"
           }
         },
         {
@@ -3971,6 +4216,13 @@ window.JINAN_PAPERS.push({
               "tidy adj. 整洁的",
               "not only … but also … 不仅……而且……"
             ]
+          },
+          "stemZh": "第 65 空：它是一只______狗。我需要它。",
+          "optionsZh": {
+            "A": "大的",
+            "B": "聪明的",
+            "C": "整洁的",
+            "D": "强壮的"
           }
         }
       ],

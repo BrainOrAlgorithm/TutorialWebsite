@@ -797,7 +797,8 @@ window.JINAN_PAPERS.push({
               "arrow n. 箭头",
               "show v. 显示；表明"
             ]
-          }
+          },
+          "stemZh": "画线词“directions”是什么意思？"
         },
         {
           "id": "2",
@@ -832,6 +833,13 @@ window.JINAN_PAPERS.push({
               "have lunch 吃午饭",
               "dining hall 餐厅"
             ]
+          },
+          "stemZh": "你的前面是什么？",
+          "optionsZh": {
+            "A": "一间教室。",
+            "B": "运动场。",
+            "C": "餐厅。",
+            "D": "体育馆。"
           }
         },
         {
@@ -867,6 +875,13 @@ window.JINAN_PAPERS.push({
               "across from 在……对面",
               "in the middle of 在……中间"
             ]
+          },
+          "stemZh": "学生中心在哪里？",
+          "optionsZh": {
+            "A": "它在图书馆前面。",
+            "B": "它在教师楼对面。",
+            "C": "它在学校的中间。",
+            "D": "它在图书馆和体育馆之间。"
           }
         },
         {
@@ -902,6 +917,13 @@ window.JINAN_PAPERS.push({
               "How many …? 多少……？",
               "teachers' building 教师楼"
             ]
+          },
+          "stemZh": "在平面图上你能看到几座教学楼？",
+          "optionsZh": {
+            "A": "一座。",
+            "B": "两座。",
+            "C": "三座。",
+            "D": "四座。"
           }
         },
         {
@@ -938,7 +960,8 @@ window.JINAN_PAPERS.push({
               "science building 科学楼",
               "school hall 学校礼堂"
             ]
-          }
+          },
+          "stemZh": "在平面图上，你可以看到紧挨着校门的是________。\n①学校礼堂  ②科学楼  ③音乐厅  ④图书馆  ⑤美术楼"
         }
       ],
       "handout": {
@@ -1266,6 +1289,13 @@ window.JINAN_PAPERS.push({
               "American adj. 美国的",
               "grade n. 年级"
             ]
+          },
+          "stemZh": "Fred 是谁？",
+          "optionsZh": {
+            "A": "他是一个英国男孩。",
+            "B": "他是一个美国男孩。",
+            "C": "他是一个十岁的男孩。",
+            "D": "他是一名八年级的学生。"
           }
         },
         {
@@ -1301,6 +1331,13 @@ window.JINAN_PAPERS.push({
               "think of 认为；看待",
               "need work 需要改进"
             ]
+          },
+          "stemZh": "Fred 认为自己的英语怎么样？",
+          "optionsZh": {
+            "A": "他认为自己的英语非常好。",
+            "B": "他认为自己的英语还需要努力提高。",
+            "C": "他认为自己的英语非常好笑。",
+            "D": "他认为自己的英语没意思。"
           }
         },
         {
@@ -1336,6 +1373,13 @@ window.JINAN_PAPERS.push({
               "pencil-case n. 文具盒；笔袋",
               "ruler n. 尺子"
             ]
+          },
+          "stemZh": "Fred 的铅笔盒里可能有什么？",
+          "optionsZh": {
+            "A": "一把红色的尺子。",
+            "B": "一把蓝色的尺子。",
+            "C": "一把黄色的尺子。",
+            "D": "一把黑色的尺子。"
           }
         },
         {
@@ -1372,6 +1416,13 @@ window.JINAN_PAPERS.push({
               "painting n. 绘画",
               "hiking n. 远足；徒步"
             ]
+          },
+          "stemZh": "Fred 喜欢什么课后活动？",
+          "optionsZh": {
+            "A": "画画。",
+            "B": "棋类游戏。",
+            "C": "球类运动。",
+            "D": "徒步旅行。"
           }
         },
         {
@@ -1407,7 +1458,8 @@ window.JINAN_PAPERS.push({
               "far from 离……远",
               "influence v. 影响"
             ]
-          }
+          },
+          "stemZh": "画线句“The apple doesn't fall far from the tree.”是什么意思？"
         }
       ],
       "handout": {
@@ -1770,6 +1822,13 @@ window.JINAN_PAPERS.push({
               "with prep. 带有",
               "volleyball n. 排球"
             ]
+          },
+          "stemZh": "生日贺卡上有什么？",
+          "optionsZh": {
+            "A": "一个篮球。",
+            "B": "一个足球。",
+            "C": "一个棒球。",
+            "D": "一个排球。"
           }
         },
         {
@@ -1805,6 +1864,13 @@ window.JINAN_PAPERS.push({
               "bookcase n. 书柜",
               "clue n. 线索"
             ]
+          },
+          "stemZh": "他们在哪里发现了线索？",
+          "optionsZh": {
+            "A": "在书包里。",
+            "B": "在书柜上。",
+            "C": "在一本蓝色的书里。",
+            "D": "在卧室里。"
           }
         },
         {
@@ -1840,6 +1906,13 @@ window.JINAN_PAPERS.push({
               "number n. 数字",
               "locker n. 储物柜"
             ]
+          },
+          "stemZh": "密码是什么？",
+          "optionsZh": {
+            "A": "生日贺卡。",
+            "B": "棕色的储物柜。",
+            "C": "数字“5”。",
+            "D": "那个真足球。"
           }
         },
         {
@@ -1875,6 +1948,13 @@ window.JINAN_PAPERS.push({
               "brown adj. 棕色的",
               "be for sb. 给某人的"
             ]
+          },
+          "stemZh": "“X”是谁？",
+          "optionsZh": {
+            "A": "Leo 最好的朋友。",
+            "B": "Leo 的老师。",
+            "C": "Leo 的同学。",
+            "D": "Leo 的姐姐（妹妹）。"
           }
         },
         {
@@ -1910,7 +1990,8 @@ window.JINAN_PAPERS.push({
               "open … with … 用……打开……",
               "find v. 找到"
             ]
-          }
+          },
+          "stemZh": "下列哪一项是故事的正确顺序？\na. 我们在书柜里发现了一条线索。\nb. 我们在储物柜里找到了贺卡。\nc. 我们在一本蓝色的书里找到了一个数字。\nd. 我们用密码打开了储物柜。"
         }
       ],
       "handout": {
@@ -1949,23 +2030,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "They are both my grandmothers."
+          "text": "They are both my grandmothers.",
+          "zh": "她们两位都是我的祖母（奶奶和外婆）。"
         },
         {
           "key": "B",
-          "text": "My mother has one but my father has no sisters."
+          "text": "My mother has one but my father has no sisters.",
+          "zh": "我妈妈有一个姐妹，但我爸爸没有姐妹。"
         },
         {
           "key": "C",
-          "text": "It can help you learn more about your family."
+          "text": "It can help you learn more about your family.",
+          "zh": "它能帮助你更多地了解你的家庭。"
         },
         {
           "key": "D",
-          "text": "I don't know my great-grandparents well, either."
+          "text": "I don't know my great-grandparents well, either.",
+          "zh": "我也不太了解我的曾祖父母。"
         },
         {
           "key": "E",
-          "text": "The parents of my mother and father are my grandparents."
+          "text": "The parents of my mother and father are my grandparents.",
+          "zh": "我妈妈和爸爸的父母是我的祖父母和外祖父母。"
         }
       ],
       "translation": [
@@ -2706,7 +2792,8 @@ window.JINAN_PAPERS.push({
               "later adv. 后来",
               "plant v. 种植"
             ]
-          }
+          },
+          "stemZh": "这是一种蔬菜。很久以前，最早的这种蔬菜出现在中亚。它当时是紫色或黄色的。但后来人们把它培育成了橙色，因为橙色的容易种植。"
         },
         {
           "id": "22",
@@ -2746,7 +2833,8 @@ window.JINAN_PAPERS.push({
               "for hours 好几个小时",
               "water plant 水草"
             ]
-          }
+          },
+          "stemZh": "它是一种动物。它不用转头就能看到东西。它会游泳，其中一些还能连续飞上好几个小时。它经常吃水草和小鱼。"
         },
         {
           "id": "23",
@@ -2786,7 +2874,8 @@ window.JINAN_PAPERS.push({
               "walk up to 走近",
               "ask for 要；请求"
             ]
-          }
+          },
+          "stemZh": "它是一种动物，而且非常聪明。它能记住 100 个朋友的脸。如果你经常给它喂食，它就会记住你，还会走到你跟前向你讨吃的。它们中的大多数不会游泳。"
         },
         {
           "id": "24",
@@ -2826,7 +2915,8 @@ window.JINAN_PAPERS.push({
               "healthy adj. 健康的",
               "delicious adj. 美味的"
             ]
-          }
+          },
+          "stemZh": "1700 年以前，人们种它是为了让花园更漂亮。有人认为吃它很危险。但现在大多数人认为吃它既健康又美味。"
         },
         {
           "id": "25",
@@ -2866,7 +2956,8 @@ window.JINAN_PAPERS.push({
               "liter n. 升",
               "milk n. 牛奶"
             ]
-          }
+          },
+          "stemZh": "它喜欢交朋友。它有自己最好的朋友。它们一起吃草、一起玩耍。而且它每天能产 20～30 升牛奶！"
         }
       ],
       "handout": {
@@ -2907,31 +2998,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Are the teachers nice?"
+          "text": "Are the teachers nice?",
+          "zh": "老师们好吗？"
         },
         {
           "key": "B",
-          "text": "That's a good idea!"
+          "text": "That's a good idea!",
+          "zh": "那是个好主意！"
         },
         {
           "key": "C",
-          "text": "Do you like reading there?"
+          "text": "Do you like reading there?",
+          "zh": "你喜欢在那里看书吗？"
         },
         {
           "key": "D",
-          "text": "What can you see on the farm?"
+          "text": "What can you see on the farm?",
+          "zh": "在农场里能看到什么？"
         },
         {
           "key": "E",
-          "text": "What are your teachers like?"
+          "text": "What are your teachers like?",
+          "zh": "你的老师们是什么样的人？"
         },
         {
           "key": "F",
-          "text": "Do you have any new friends?"
+          "text": "Do you have any new friends?",
+          "zh": "你有新朋友了吗？"
         },
         {
           "key": "G",
-          "text": "Can I visit the farm with you next time?"
+          "text": "Can I visit the farm with you next time?",
+          "zh": "下次我能和你一起去参观农场吗？"
         }
       ],
       "translation": [
@@ -3600,6 +3698,13 @@ window.JINAN_PAPERS.push({
               "friendship n. 友谊",
               "warm adj. 温暖的"
             ]
+          },
+          "stemZh": "第 31 空：许多中国学生都非常喜欢它，因为它是一个关于成长和______的温暖故事。",
+          "optionsZh": {
+            "A": "老师（teacher 的复数）",
+            "B": "友谊",
+            "C": "家庭；家人",
+            "D": "学生（student 的复数）"
           }
         },
         {
@@ -3635,6 +3740,13 @@ window.JINAN_PAPERS.push({
               "mountain n. 山",
               "yard n. 院子"
             ]
+          },
+          "stemZh": "第 32 空：有一个美丽的______——浪浪山。",
+          "optionsZh": {
+            "A": "院子",
+            "B": "学校",
+            "C": "地方",
+            "D": "农场"
           }
         },
         {
@@ -3670,6 +3782,13 @@ window.JINAN_PAPERS.push({
               "there adv. 在那里",
               "animal n. 动物"
             ]
+          },
+          "stemZh": "第 33 空：一只小猪______在那里。",
+          "optionsZh": {
+            "A": "居住；生活（live 的第三人称单数）",
+            "B": "去（go 的第三人称单数）",
+            "C": "学习（study 的第三人称单数）",
+            "D": "玩；玩耍（play 的第三人称单数）"
           }
         },
         {
@@ -3705,6 +3824,13 @@ window.JINAN_PAPERS.push({
               "leave v. 离开",
               "job n. 工作；活儿"
             ]
+          },
+          "stemZh": "第 34 空：但他______离开大山，去看看新鲜事物。",
+          "optionsZh": {
+            "A": "需要（need 的第三人称单数）",
+            "B": "帮助（help 的第三人称单数）",
+            "C": "喜欢（like 的第三人称单数）",
+            "D": "想要（want 的第三人称单数）"
           }
         },
         {
@@ -3740,6 +3866,13 @@ window.JINAN_PAPERS.push({
               "ask sb. for help 向某人求助",
               "each adj. 每个"
             ]
+          },
+          "stemZh": "第 35 空：他向______小动物求助，并且很高兴能结识它们。",
+          "optionsZh": {
+            "A": "其他的；别的",
+            "B": "每个；各自的",
+            "C": "任何；一些",
+            "D": "大多数的；最"
           }
         },
         {
@@ -3775,6 +3908,13 @@ window.JINAN_PAPERS.push({
               "feel happy to do sth. 很高兴做某事",
               "call v. 打电话；称呼"
             ]
+          },
+          "stemZh": "第 36 空：他向其他小动物求助，并且很高兴能______它们。",
+          "optionsZh": {
+            "A": "打电话给；叫",
+            "B": "遇见；结识",
+            "C": "得到",
+            "D": "告诉"
           }
         },
         {
@@ -3810,6 +3950,13 @@ window.JINAN_PAPERS.push({
               "as a team 作为一个团队",
               "do a good job 干得好"
             ]
+          },
+          "stemZh": "第 37 空：他们作为一个团队______工作，把事情做得很好。",
+          "optionsZh": {
+            "A": "晚；迟",
+            "B": "快地",
+            "C": "一起；共同",
+            "D": "好地"
           }
         },
         {
@@ -3846,6 +3993,13 @@ window.JINAN_PAPERS.push({
               "solve v. 解决",
               "because conj. 因为"
             ]
+          },
+          "stemZh": "第 38 空：现在小猪不害怕任何困难了，______在朋友们的帮助下他能解决它们。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "但是",
+            "C": "所以",
+            "D": "因为"
           }
         },
         {
@@ -3881,6 +4035,13 @@ window.JINAN_PAPERS.push({
               "know v. 知道；明白",
               "live a happy life 过幸福的生活"
             ]
+          },
+          "stemZh": "第 39 空：最后，小猪______：即使在浪浪山，他也能过上幸福的生活。",
+          "optionsZh": {
+            "A": "知道；明白（know 的第三人称单数）",
+            "B": "意思是；意味着（mean 的第三人称单数）",
+            "C": "改变（change 的第三人称单数）",
+            "D": "回答（answer 的第三人称单数）"
           }
         },
         {
@@ -3916,6 +4077,13 @@ window.JINAN_PAPERS.push({
               "value n. 价值",
               "similar adj. 相似的"
             ]
+          },
+          "stemZh": "第 40 空：这个故事告诉我们，每个人都很了不起，也都很______。",
+          "optionsZh": {
+            "A": "相似的",
+            "B": "聪明的",
+            "C": "重要的",
+            "D": "不同的"
           }
         }
       ],

@@ -70,6 +70,13 @@ window.JINAN_PAPERS.push({
               "baseball n. 棒球",
               "climbing n. 攀岩"
             ]
+          },
+          "stemZh": "人们可以在这个中心做什么？",
+          "optionsZh": {
+            "A": "打排球。",
+            "B": "打网球。",
+            "C": "打羽毛球。",
+            "D": "踢足球。"
           }
         },
         {
@@ -105,6 +112,13 @@ window.JINAN_PAPERS.push({
               "Sunday n. 星期日",
               "from ... to ... 从……到……"
             ]
+          },
+          "stemZh": "人们什么时候可以到这个中心去？",
+          "optionsZh": {
+            "A": "周一上午 10:00。",
+            "B": "周二晚上 8:00。",
+            "C": "周六早上 6:00。",
+            "D": "周日下午 4:00。"
           }
         },
         {
@@ -140,7 +154,8 @@ window.JINAN_PAPERS.push({
               "aged over 60 60 岁以上",
               "grandparents n. 祖父母；外祖父母"
             ]
-          }
+          },
+          "stemZh": "一个 7 岁的男孩和他的祖父母（65 岁）去这个中心应该付多少钱？"
         },
         {
           "id": "24",
@@ -175,6 +190,13 @@ window.JINAN_PAPERS.push({
               "climber n. 攀登者",
               "by oneself 独自；靠自己"
             ]
+          },
+          "stemZh": "关于攀岩，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "攀岩者攀岩时必须戴帽子。",
+            "B": "攀岩者可以得到免费的食物。",
+            "C": "工作人员可以帮攀岩者一把。",
+            "D": "孩子们可以独自攀岩。"
           }
         },
         {
@@ -210,6 +232,13 @@ window.JINAN_PAPERS.push({
               "storybook n. 故事书",
               "letter n. 信"
             ]
+          },
+          "stemZh": "我们可以从哪里读到这篇短文？",
+          "optionsZh": {
+            "A": "从一张体育海报上。",
+            "B": "从一本故事书里。",
+            "C": "从一封家书里。",
+            "D": "从一本音乐书里。"
           }
         }
       ],
@@ -522,6 +551,13 @@ window.JINAN_PAPERS.push({
               "Africa n. 非洲",
               "seven-year-old adj. 七岁的"
             ]
+          },
+          "stemZh": "关于 Khalai，我们知道什么？",
+          "optionsZh": {
+            "A": "她喜欢种植物。",
+            "B": "她来自非洲。",
+            "C": "她骑自行车上学。",
+            "D": "她八岁了。"
           }
         },
         {
@@ -557,6 +593,13 @@ window.JINAN_PAPERS.push({
               "grass n. 草",
               "dry up 干枯"
             ]
+          },
+          "stemZh": "Khalai 在上学的路上跟什么说话？",
+          "optionsZh": {
+            "A": "小草。",
+            "B": "树篱。",
+            "C": "橙子树。",
+            "D": "香蕉树。"
           }
         },
         {
@@ -592,6 +635,13 @@ window.JINAN_PAPERS.push({
               "stop ... from doing 阻止……做某事",
               "safe adj. 安全的"
             ]
+          },
+          "stemZh": "Khalai 请求树篱做什么？",
+          "optionsZh": {
+            "A": "做一个读书角。",
+            "B": "结出橙子。",
+            "C": "给她一些花。",
+            "D": "保护她的安全。"
           }
         },
         {
@@ -627,6 +677,13 @@ window.JINAN_PAPERS.push({
               "banana n. 香蕉",
               "refer to 指代"
             ]
+          },
+          "stemZh": "第 8 段中画线词 them 指代的是什么？",
+          "optionsZh": {
+            "A": "野花。",
+            "B": "香蕉。",
+            "C": "弟弟们。",
+            "D": "树。"
           }
         },
         {
@@ -662,6 +719,13 @@ window.JINAN_PAPERS.push({
               "living things 生物",
               "look after 照顾"
             ]
+          },
+          "stemZh": "从 Khalai 对妈妈说的话中，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "植物能和 Khalai 交谈。",
+            "B": "Khalai 和妈妈分享水果。",
+            "C": "没有 Khalai，植物就不能生长。",
+            "D": "友善能帮助有生命的东西成长。"
           }
         }
       ],
@@ -1180,6 +1244,13 @@ window.JINAN_PAPERS.push({
               "cheese n. 奶酪",
               "funny adj. 有趣的"
             ]
+          },
+          "stemZh": "人们拍照时常常说什么？",
+          "optionsZh": {
+            "A": "表示食物的词。",
+            "B": "人数。",
+            "C": "问候语。",
+            "D": "国家的名字。"
           }
         },
         {
@@ -1215,6 +1286,13 @@ window.JINAN_PAPERS.push({
               "close to 接近",
               "trick n. 窍门"
             ]
+          },
+          "stemZh": "人们拍照时为什么要说点什么？",
+          "optionsZh": {
+            "A": "它能让人站着不动。",
+            "B": "它有助于露出真正的笑容。",
+            "C": "它能让人看起来年轻。",
+            "D": "它能让拍照变快。"
           }
         },
         {
@@ -1250,6 +1328,13 @@ window.JINAN_PAPERS.push({
               "last v. 持续",
               "at once 立刻"
             ]
+          },
+          "stemZh": "根据第 3 段，得到真正笑容的更好方法是什么？",
+          "optionsZh": {
+            "A": "讲个笑话逗人们笑。",
+            "B": "让对方说一个表示食物的词。",
+            "C": "说“一、二、三”，然后等着。",
+            "D": "拍照前等很长时间。"
           }
         },
         {
@@ -1285,6 +1370,13 @@ window.JINAN_PAPERS.push({
               "still adj. 不动的",
               "at that time 在那时"
             ]
+          },
+          "stemZh": "从第 4 段我们可以知道什么？",
+          "optionsZh": {
+            "A": "老照片里的许多人常常面带微笑。",
+            "B": "老照片拍起来又快又容易。",
+            "C": "表情严肃的照片也可以是好照片。",
+            "D": "现在我们必须把一张照片拍 50 次。"
           }
         },
         {
@@ -1320,6 +1412,13 @@ window.JINAN_PAPERS.push({
               "true adj. 真实的",
               "mainly adv. 主要地"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "老照片里的人看起来很严肃。",
+            "B": "好照片是带有真情实感的照片。",
+            "C": "老照片和新照片不一样。",
+            "D": "我们可以说表示食物的词来露出笑容。"
           }
         }
       ],
@@ -1767,6 +1866,13 @@ window.JINAN_PAPERS.push({
               "because of 因为",
               "look n. 样子；表情"
             ]
+          },
+          "stemZh": "为什么关于可爱动物的帖子会在网上走红？",
+          "optionsZh": {
+            "A": "因为人们可以和猫狗一起玩。",
+            "B": "因为帖子里的动物看起来很开心。",
+            "C": "因为科学家说动物很友好。",
+            "D": "因为人们知道动物的真实感受。"
           }
         },
         {
@@ -1802,6 +1908,13 @@ window.JINAN_PAPERS.push({
               "whether conj. 是否",
               "problem n. 问题"
             ]
+          },
+          "stemZh": "“拟人化”真正的问题是什么？",
+          "optionsZh": {
+            "A": "动物根本没有任何真实的情感。",
+            "B": "动物和人有相同的情感。",
+            "C": "我们可能对动物的感受产生错误的看法。",
+            "D": "我们永远无法仔细观察动物的行为。"
           }
         },
         {
@@ -1838,6 +1951,13 @@ window.JINAN_PAPERS.push({
               "keep away from 远离",
               "worry n. 担忧"
             ]
+          },
+          "stemZh": "猴子的例子告诉了我们什么？",
+          "optionsZh": {
+            "A": "猴子开心的时候常常微笑。",
+            "B": "猴子喜欢远离所有的人。",
+            "C": "我们可能不容易了解动物的真实感受。",
+            "D": "对我们来说，和各种不同的动物交流很容易。"
           }
         },
         {
@@ -1873,7 +1993,8 @@ window.JINAN_PAPERS.push({
               "hardly adv. 几乎不",
               "daily life 日常生活"
             ]
-          }
+          },
+          "stemZh": "第 4 段中画线词 bias 是什么意思？"
         },
         {
           "id": "40",
@@ -1908,6 +2029,13 @@ window.JINAN_PAPERS.push({
               "study v. 研究",
               "truly adv. 真正地"
             ]
+          },
+          "stemZh": "从最后一段我们可以知道什么？",
+          "optionsZh": {
+            "A": "我们仅凭观察动物的外表就能很好地了解它们。",
+            "B": "当我们像解读人一样解读动物时，动物能理解我们。",
+            "C": "我们需要更多的科学研究来了解动物的真实感受。",
+            "D": "我们观察动物时应该停止使用拟人化。"
           }
         }
       ],
@@ -2978,31 +3106,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Many kids like to talk about their given names."
+          "text": "Many kids like to talk about their given names.",
+          "zh": "许多孩子喜欢谈论自己的名字（不含姓）。"
         },
         {
           "key": "B",
-          "text": "It is not easy to know where they all came from."
+          "text": "It is not easy to know where they all came from.",
+          "zh": "要弄清它们全都来自哪里并不容易。"
         },
         {
           "key": "C",
-          "text": "Family names are very important to the Chinese."
+          "text": "Family names are very important to the Chinese.",
+          "zh": "姓氏对中国人来说非常重要。"
         },
         {
           "key": "D",
-          "text": "They are not just words before a person's name."
+          "text": "They are not just words before a person's name.",
+          "zh": "它们不只是一个人名字前面的几个字。"
         },
         {
           "key": "E",
-          "text": "Chinese people usually talk about a famous old book."
+          "text": "Chinese people usually talk about a famous old book.",
+          "zh": "中国人通常会谈起一本有名的古书。"
         },
         {
           "key": "F",
-          "text": "We can find many interesting stories in our family trees."
+          "text": "We can find many interesting stories in our family trees.",
+          "zh": "我们可以在自己的家谱里找到许多有趣的故事。"
         },
         {
           "key": "G",
-          "text": "But it's hard to see three-character names, for there are too few."
+          "text": "But it's hard to see three-character names, for there are too few.",
+          "zh": "但三字姓很难见到，因为它们数量太少了。"
         }
       ]
     },
@@ -3059,6 +3194,12 @@ window.JINAN_PAPERS.push({
               "sports meeting 运动会",
               "busy adj. 热闹的"
             ]
+          },
+          "optionsZh": {
+            "A": "那个男孩是谁？",
+            "B": "班主任在哪里？",
+            "C": "这是你的尺子吗？",
+            "D": "他有篮球吗？"
           }
         },
         {
@@ -3094,6 +3235,12 @@ window.JINAN_PAPERS.push({
               "jump v. 跳；跳跃",
               "cool adj. 酷的"
             ]
+          },
+          "optionsZh": {
+            "A": "他是你的兄弟吗？",
+            "B": "他擅长跳跃吗？",
+            "C": "我能帮你吗？",
+            "D": "他叫什么名字？"
           }
         },
         {
@@ -3129,6 +3276,12 @@ window.JINAN_PAPERS.push({
               "begin v. 开始",
               "nine thirty 九点半"
             ]
+          },
+          "optionsZh": {
+            "A": "他的 T 恤衫是什么颜色的？",
+            "B": "有多少名赛跑选手？",
+            "C": "运动会在几点？",
+            "D": "我们的教室在哪里？"
           }
         },
         {
@@ -3164,6 +3317,12 @@ window.JINAN_PAPERS.push({
               "schoolbag n. 书包",
               "put v. 放"
             ]
+          },
+          "optionsZh": {
+            "A": "它在图书馆后面。",
+            "B": "那儿有一些储物柜。",
+            "C": "这是一个漂亮的书包。",
+            "D": "书桌在教室里。"
           }
         },
         {
@@ -3199,6 +3358,12 @@ window.JINAN_PAPERS.push({
               "Sounds good. 听起来不错。",
               "watch v. 观看"
             ]
+          },
+          "optionsZh": {
+            "A": "谢谢你告诉我。",
+            "B": "不客气。",
+            "C": "对不起，我做不到。",
+            "D": "我们去看吧。"
           }
         }
       ],
@@ -3427,6 +3592,13 @@ window.JINAN_PAPERS.push({
               "student n. 学生",
               "middle school 中学"
             ]
+          },
+          "stemZh": "第 51 空：我是一所中学的______。",
+          "optionsZh": {
+            "A": "教师；老师",
+            "B": "学生",
+            "C": "医生",
+            "D": "工人"
           }
         },
         {
@@ -3461,6 +3633,13 @@ window.JINAN_PAPERS.push({
               "tell sb. sth. 告诉某人某事",
               "so much 非常"
             ]
+          },
+          "stemZh": "第 52 空：我想告诉你______我这么喜欢读书。",
+          "optionsZh": {
+            "A": "怎样；如何",
+            "B": "什么",
+            "C": "为什么",
+            "D": "哪一个"
           }
         },
         {
@@ -3495,6 +3674,13 @@ window.JINAN_PAPERS.push({
               "answer n. 答案",
               "different adj. 不同的"
             ]
+          },
+          "stemZh": "第 53 空：我认为我们可以从不同的______中找到问题的答案。",
+          "optionsZh": {
+            "A": "书（book 的复数）",
+            "B": "图画；照片（picture 的复数）",
+            "C": "家庭；家人",
+            "D": "单词；话语（word 的复数）"
           }
         },
         {
@@ -3529,6 +3715,13 @@ window.JINAN_PAPERS.push({
               "name n. 名字",
               "story n. 故事"
             ]
+          },
+          "stemZh": "第 54 空：它的______是《给孩子们的故事》。",
+          "optionsZh": {
+            "A": "包；袋子",
+            "B": "名字",
+            "C": "颜色",
+            "D": "天；日子"
           }
         },
         {
@@ -3563,6 +3756,13 @@ window.JINAN_PAPERS.push({
               "useful adj. 有用的",
               "nice adj. 好的"
             ]
+          },
+          "stemZh": "第 55 空：它们很______，而且能告诉你许多有用的东西。",
+          "optionsZh": {
+            "A": "小的",
+            "B": "难过的；悲伤的",
+            "C": "坏的；糟糕的",
+            "D": "好的；令人愉快的"
           }
         },
         {
@@ -3597,6 +3797,13 @@ window.JINAN_PAPERS.push({
               "like v. 喜欢",
               "go to bed 上床睡觉"
             ]
+          },
+          "stemZh": "第 56 空：它非常好，我非常______它。",
+          "optionsZh": {
+            "A": "画；绘制",
+            "B": "找到；发现",
+            "C": "喜欢",
+            "D": "有；吃"
           }
         },
         {
@@ -3631,6 +3838,13 @@ window.JINAN_PAPERS.push({
               "learn a lot 学到很多",
               "science n. 科学"
             ]
+          },
+          "stemZh": "第 57 空：我能______很多东西。",
+          "optionsZh": {
+            "A": "睡觉",
+            "B": "数数",
+            "C": "吃",
+            "D": "学习；学到"
           }
         },
         {
@@ -3666,6 +3880,13 @@ window.JINAN_PAPERS.push({
               "fun n. 乐趣",
               "trip n. 旅行"
             ]
+          },
+          "stemZh": "第 58 空：______里有很多乐趣。",
+          "optionsZh": {
+            "A": "故事（story 的复数）",
+            "B": "歌曲（song 的复数）",
+            "C": "笑话（joke 的复数）",
+            "D": "照片（photo 的复数）"
           }
         },
         {
@@ -3700,6 +3921,13 @@ window.JINAN_PAPERS.push({
               "open one's eyes 开阔眼界",
               "world n. 世界"
             ]
+          },
+          "stemZh": "第 59 空：读书还能帮我开阔______眼界。",
+          "optionsZh": {
+            "A": "他的",
+            "B": "她的",
+            "C": "我的",
+            "D": "它的"
           }
         },
         {
@@ -3735,6 +3963,13 @@ window.JINAN_PAPERS.push({
               "all kinds of 各种各样的",
               "after school 放学后"
             ]
+          },
+          "stemZh": "第 60 空：有时我放学后在______读书。",
+          "optionsZh": {
+            "A": "图书馆",
+            "B": "动物园",
+            "C": "商店",
+            "D": "公园"
           }
         },
         {
@@ -3769,6 +4004,13 @@ window.JINAN_PAPERS.push({
               "half an hour 半小时",
               "every day 每天"
             ]
+          },
+          "stemZh": "第 61 空：我常常每天读书______半小时。",
+          "optionsZh": {
+            "A": "在……后面",
+            "B": "在……上；在（某天）",
+            "C": "达；计（表示一段时间）",
+            "D": "在（某个时刻或地点）"
           }
         },
         {
@@ -3803,6 +4045,13 @@ window.JINAN_PAPERS.push({
               "birthday gift 生日礼物",
               "happy adj. 开心的"
             ]
+          },
+          "stemZh": "第 62 空：拿到它们时，我感到真的很______。",
+          "optionsZh": {
+            "A": "累的；疲倦的",
+            "B": "开心的；快乐的",
+            "C": "空闲的；免费的",
+            "D": "热的"
           }
         },
         {
@@ -3837,6 +4086,13 @@ window.JINAN_PAPERS.push({
               "best friend 最好的朋友",
               "think v. 认为"
             ]
+          },
+          "stemZh": "第 63 空：我认为书是我最好的______。",
+          "optionsZh": {
+            "A": "朋友（friend 的复数）",
+            "B": "宠物（pet 的复数）",
+            "C": "科目（subject 的复数）",
+            "D": "体育运动（sport 的复数）"
           }
         },
         {
@@ -3871,6 +4127,13 @@ window.JINAN_PAPERS.push({
               "start doing 开始做",
               "hope v. 希望"
             ]
+          },
+          "stemZh": "第 64 空：我希望更多的学生能______读书。",
+          "optionsZh": {
+            "A": "忘记",
+            "B": "开始",
+            "C": "停止",
+            "D": "帮助"
           }
         },
         {
@@ -3905,6 +4168,13 @@ window.JINAN_PAPERS.push({
               "joy n. 快乐",
               "keep doing 坚持做"
             ]
+          },
+          "stemZh": "第 65 空：书给我带来了极大的快乐，______我想每天坚持读书。",
+          "optionsZh": {
+            "A": "因为",
+            "B": "或者；否则",
+            "C": "但是",
+            "D": "所以；因此"
           }
         }
       ],

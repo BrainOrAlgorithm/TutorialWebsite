@@ -65,6 +65,13 @@ window.JINAN_PAPERS.push({
               "class 班级",
               "grade 年级"
             ]
+          },
+          "stemZh": "谁和 Mike 在同一个班？",
+          "optionsZh": {
+            "A": "Leo（人名）。",
+            "B": "Bernadette（人名）。",
+            "C": "Gregg（人名）。",
+            "D": "Teddy（人名）。"
           }
         },
         {
@@ -99,7 +106,8 @@ window.JINAN_PAPERS.push({
               "age 年龄",
               "How old …? ……多大了？"
             ]
-          }
+          },
+          "stemZh": "Leo 多大了？"
         },
         {
           "id": "3",
@@ -133,7 +141,8 @@ window.JINAN_PAPERS.push({
               "phone number 电话号码",
               "number 号码；数字"
             ]
-          }
+          },
+          "stemZh": "Gregg 的电话号码是多少？"
         },
         {
           "id": "4",
@@ -169,6 +178,13 @@ window.JINAN_PAPERS.push({
               "the UK 英国",
               "Canada 加拿大"
             ]
+          },
+          "stemZh": "Bernadette 来自哪里？",
+          "optionsZh": {
+            "A": "英格兰。",
+            "B": "美国。",
+            "C": "中国。",
+            "D": "加拿大。"
           }
         },
         {
@@ -205,6 +221,13 @@ window.JINAN_PAPERS.push({
               "speak English 说英语",
               "different 不同的"
             ]
+          },
+          "stemZh": "Teddy 和 Bernadette 有什么共同之处？",
+          "optionsZh": {
+            "A": "他们是不同学校的学生。",
+            "B": "他们的老师来自中国。",
+            "C": "他们在 2306 班。",
+            "D": "他们都说英语。"
           }
         }
       ],
@@ -405,6 +428,13 @@ window.JINAN_PAPERS.push({
               "quilt 被子",
               "draw sth for sb 为某人画某物"
             ]
+          },
+          "stemZh": "Rose 给一位老师画了什么？",
+          "optionsZh": {
+            "A": "一只狗。",
+            "B": "一个玩具。",
+            "C": "一个笔记本。",
+            "D": "一床被子。"
           }
         },
         {
@@ -441,6 +471,13 @@ window.JINAN_PAPERS.push({
               "ask sb to do sth 要求某人做某事",
               "money 钱"
             ]
+          },
+          "stemZh": "谁让 Rose 画钱？",
+          "optionsZh": {
+            "A": "国王。",
+            "B": "那位老爷爷。",
+            "C": "那位老奶奶。",
+            "D": "那个小男孩。"
           }
         },
         {
@@ -477,6 +514,13 @@ window.JINAN_PAPERS.push({
               "key 钥匙",
               "leave 离开"
             ]
+          },
+          "stemZh": "画线词 \"her\" 指的是谁？",
+          "optionsZh": {
+            "A": "那位老奶奶。",
+            "B": "Rose（人名）。",
+            "C": "那个小男孩。",
+            "D": "那位老师。"
           }
         },
         {
@@ -513,6 +557,13 @@ window.JINAN_PAPERS.push({
               "pencil 铅笔",
               "nice 善良的；好的"
             ]
+          },
+          "stemZh": "关于 Rose，我们知道什么？",
+          "optionsZh": {
+            "A": "她喜欢画动物。",
+            "B": "她是个好女孩。",
+            "C": "她从一位老奶奶那里得到了一支铅笔。",
+            "D": "她有很多钢笔和铅笔。"
           }
         },
         {
@@ -548,6 +599,13 @@ window.JINAN_PAPERS.push({
               "title 标题",
               "picture 图画"
             ]
+          },
+          "stemZh": "什么可以作为这篇文章的合适标题？",
+          "optionsZh": {
+            "A": "一位老奶奶",
+            "B": "一幅好画",
+            "C": "一支神笔",
+            "D": "一个高个子女孩"
           }
         }
       ],
@@ -858,6 +916,13 @@ window.JINAN_PAPERS.push({
               "introduce oneself 自我介绍",
               "be from 来自"
             ]
+          },
+          "stemZh": "作者是如何开始这篇文章的？",
+          "optionsZh": {
+            "A": "通过提问题。",
+            "B": "通过举一个例子。",
+            "C": "通过介绍她自己。",
+            "D": "通过列举数字。"
           }
         },
         {
@@ -893,6 +958,13 @@ window.JINAN_PAPERS.push({
               "kind 和蔼的",
               "driver 司机"
             ]
+          },
+          "stemZh": "谁帮助 Linda 学汉语？",
+          "optionsZh": {
+            "A": "张先生。",
+            "B": "王女士。",
+            "C": "Yang Yang（人名）。",
+            "D": "她的体育老师。"
           }
         },
         {
@@ -928,6 +1000,13 @@ window.JINAN_PAPERS.push({
               "next to 紧挨着；在……旁边",
               "mention 提及"
             ]
+          },
+          "stemZh": "花园在哪里？",
+          "optionsZh": {
+            "A": "它在 Linda 的房间旁边。",
+            "B": "它在公园里。",
+            "C": "它在 Linda 的学校里。",
+            "D": "文中没有提及。"
           }
         },
         {
@@ -963,7 +1042,8 @@ window.JINAN_PAPERS.push({
               "not … at all 一点儿也不",
               "host family 寄宿家庭"
             ]
-          }
+          },
+          "stemZh": "画线词 \"homesick\" 可能是什么意思？"
         },
         {
           "id": "15",
@@ -998,6 +1078,13 @@ window.JINAN_PAPERS.push({
               "host family 寄宿家庭",
               "happy 幸福的；快乐的"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "Linda 在北京的学校生活。",
+            "B": "Linda 和 Yang Yang 是如何成为朋友的。",
+            "C": "Linda 在中国和寄宿家庭一起的快乐生活。",
+            "D": "王女士是一位非常和蔼的英语老师。"
           }
         }
       ],
@@ -1364,7 +1451,8 @@ window.JINAN_PAPERS.push({
               "type 类型",
               "kind 种类"
             ]
-          }
+          },
+          "stemZh": "MBTI 测试中有多少种性格类型？"
         },
         {
           "id": "17",
@@ -1400,6 +1488,13 @@ window.JINAN_PAPERS.push({
               "either … or … 要么……要么……",
               "usually 通常"
             ]
+          },
+          "stemZh": "根据 MBTI 测试，“e 人”通常比“i 人”________。",
+          "optionsZh": {
+            "A": "更聪明",
+            "B": "更安静",
+            "C": "更外向",
+            "D": "更受欢迎"
           }
         },
         {
@@ -1435,7 +1530,8 @@ window.JINAN_PAPERS.push({
               "serious 认真的；严肃的",
               "for fun 为了好玩"
             ]
-          }
+          },
+          "stemZh": "画线短语 \"take... seriously\" 可能是什么意思？"
         },
         {
           "id": "19",
@@ -1471,6 +1567,13 @@ window.JINAN_PAPERS.push({
               "everything 一切",
               "no use 没有用"
             ]
+          },
+          "stemZh": "关于 MBTI 性格测试，我们可以知道什么？",
+          "optionsZh": {
+            "A": "做 MBTI 性格测试没有用。",
+            "B": "它是了解一个人的最好方法。",
+            "C": "它能告诉你关于一个人的一切。",
+            "D": "它是你交朋友时可以聊的话题。"
           }
         },
         {
@@ -1507,6 +1610,13 @@ window.JINAN_PAPERS.push({
               "these days 如今；近来",
               "dictionary 词典"
             ]
+          },
+          "stemZh": "我们可以在哪里读到这篇文章？",
+          "optionsZh": {
+            "A": "在一本词典里。",
+            "B": "在一张地图上。",
+            "C": "在一篇网帖里。",
+            "D": "在一本中文书里。"
           }
         }
       ],
@@ -1908,23 +2018,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Be a good listener."
+          "text": "Be a good listener.",
+          "zh": "做一个好的倾听者。"
         },
         {
           "key": "B",
-          "text": "Here are some ways to help."
+          "text": "Here are some ways to help.",
+          "zh": "这里有一些能帮到你的方法。"
         },
         {
           "key": "C",
-          "text": "After all, everyone may make mistakes."
+          "text": "After all, everyone may make mistakes.",
+          "zh": "毕竟，每个人都可能犯错。"
         },
         {
           "key": "D",
-          "text": "If your friend tells you a secret (秘密), don't tell anyone else."
+          "text": "If your friend tells you a secret (秘密), don't tell anyone else.",
+          "zh": "如果你的朋友告诉你一个秘密，不要告诉其他任何人。"
         },
         {
           "key": "E",
-          "text": "For example, if your friend is in hospital, go and visit."
+          "text": "For example, if your friend is in hospital, go and visit.",
+          "zh": "例如，如果你的朋友住院了，就去探望一下。"
         }
       ],
       "questions": [
@@ -2455,6 +2570,12 @@ window.JINAN_PAPERS.push({
               "What's your name? 你叫什么名字？",
               "ruler 尺子"
             ]
+          },
+          "optionsZh": {
+            "A": "你是 Eric 吗？",
+            "B": "你好，Eric。",
+            "C": "你的尺子是什么颜色的？",
+            "D": "你叫什么名字？"
           }
         },
         {
@@ -2490,6 +2611,12 @@ window.JINAN_PAPERS.push({
               "fine 好的",
               "cousin 堂/表兄弟姐妹"
             ]
+          },
+          "optionsZh": {
+            "A": "你好吗？",
+            "B": "这是你的堂（表）兄弟姐妹吗？",
+            "C": "我很好，谢谢。",
+            "D": "你多大了？"
           }
         },
         {
@@ -2525,6 +2652,12 @@ window.JINAN_PAPERS.push({
               "model plane 飞机模型",
               "spell 拼写"
             ]
+          },
+          "optionsZh": {
+            "A": "这是你的包吗？",
+            "B": "你包里有什么？",
+            "C": "你的飞机模型在哪里？",
+            "D": "你能拼写它吗？"
           }
         },
         {
@@ -2561,6 +2694,12 @@ window.JINAN_PAPERS.push({
               "white 白色的",
               "watch 手表"
             ]
+          },
+          "optionsZh": {
+            "A": "它叫什么名字？",
+            "B": "你有手表吗？",
+            "C": "你爸爸身体好吗？",
+            "D": "它是什么颜色的？"
           }
         },
         {
@@ -2596,6 +2735,12 @@ window.JINAN_PAPERS.push({
               "See you. 再见。",
               "Thank you very much. 非常感谢。"
             ]
+          },
+          "optionsZh": {
+            "A": "不客气。",
+            "B": "再见。",
+            "C": "谢谢你。",
+            "D": "哦，是啊。"
           }
         }
       ],
@@ -2810,6 +2955,13 @@ window.JINAN_PAPERS.push({
               "boring 无聊的",
               "the most … in the world 世界上最……的"
             ]
+          },
+          "stemZh": "第 31 空：那不是一个大农场，但 Tom 认为它是世界上最______的地方。",
+          "optionsZh": {
+            "A": "无聊的",
+            "B": "有趣的",
+            "C": "困难的",
+            "D": "容易的"
           }
         },
         {
@@ -2845,6 +2997,13 @@ window.JINAN_PAPERS.push({
               "so 所以",
               "farm work 农活"
             ]
+          },
+          "stemZh": "第 32 空：他的爷爷独自住在那里，______Tom 喜欢帮爷爷干农活。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "但是",
+            "C": "因为",
+            "D": "所以"
           }
         },
         {
@@ -2881,6 +3040,13 @@ window.JINAN_PAPERS.push({
               "grass 草",
               "corn 玉米"
             ]
+          },
+          "stemZh": "第 33 空：每个星期六早上，Tom 都会帮爷爷______它们。",
+          "optionsZh": {
+            "A": "喂；喂养",
+            "B": "遛；散步",
+            "C": "给……浇水；水",
+            "D": "挤奶；牛奶"
           }
         },
         {
@@ -2916,6 +3082,13 @@ window.JINAN_PAPERS.push({
               "wool 羊毛",
               "friendly 友好的"
             ]
+          },
+          "stemZh": "第 34 空：Tom ______它“Snow（雪）”，因为它的羊毛是白色的。",
+          "optionsZh": {
+            "A": "告诉（tell 的第三人称单数形式）",
+            "B": "称呼；叫（call 的第三人称单数形式）",
+            "C": "说（say 的第三人称单数形式）",
+            "D": "读（read 的第三人称单数形式）"
           }
         },
         {
@@ -2952,6 +3125,13 @@ window.JINAN_PAPERS.push({
               "tomato 西红柿",
               "carrot 胡萝卜"
             ]
+          },
+          "stemZh": "第 35 空：爷爷在那里种了一些______，比如西红柿和胡萝卜。",
+          "optionsZh": {
+            "A": "草",
+            "B": "动物（animal 的复数）",
+            "C": "蔬菜（vegetable 的复数）",
+            "D": "花（flower 的复数）"
           }
         },
         {
@@ -2988,6 +3168,13 @@ window.JINAN_PAPERS.push({
               "rest 休息",
               "river 河"
             ]
+          },
+          "stemZh": "第 36 空：______干完农活，Tom 和爷爷常常坐在河边休息。",
+          "optionsZh": {
+            "A": "在……之前",
+            "B": "在……里",
+            "C": "在……之后",
+            "D": "在……上"
           }
         },
         {
@@ -3023,6 +3210,12 @@ window.JINAN_PAPERS.push({
               "tired 累的",
               "a bit 有点儿"
             ]
+          },
+          "stemZh": "第 37 空：干了一天农活后，Tom 觉得有点儿（______ little）累，但很开心。",
+          "optionsZh": {
+            "A": "一（个）（a little 一点儿）",
+            "B": "一（个）（用在元音音素开头的词前）",
+            "C": "这；那（定冠词）"
           }
         }
       ],
@@ -3454,6 +3647,13 @@ window.JINAN_PAPERS.push({
               "library 图书馆",
               "and 而且；和"
             ]
+          },
+          "stemZh": "第 38 空：我是一个失物招领箱，______我在第八中学的图书馆里。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是",
+            "C": "和；而且",
+            "D": "或者；否则"
           }
         },
         {
@@ -3489,6 +3689,13 @@ window.JINAN_PAPERS.push({
               "worker 工作人员",
               "lost things 丢失的东西"
             ]
+          },
+          "stemZh": "第 39 空：老师和学生们可以来图书馆，向______询问自己丢失的东西。",
+          "optionsZh": {
+            "A": "你；你们",
+            "B": "她（宾格）",
+            "C": "他（宾格）",
+            "D": "他们；她们；它们（宾格）"
           }
         },
         {
@@ -3524,6 +3731,13 @@ window.JINAN_PAPERS.push({
               "letter 字母",
               "find 找到"
             ]
+          },
+          "stemZh": "第 40 空：看！我里面有一个______。",
+          "optionsZh": {
+            "A": "（有檐的）帽子",
+            "B": "地图",
+            "C": "明信片",
+            "D": "包；书包"
           }
         },
         {
@@ -3559,6 +3773,13 @@ window.JINAN_PAPERS.push({
               "also 也",
               "bag 包"
             ]
+          },
+          "stemZh": "第 41 空：我里面______有一个包。",
+          "optionsZh": {
+            "A": "这里",
+            "B": "也（用于句中）",
+            "C": "也（用于句末）",
+            "D": "那里"
           }
         },
         {
@@ -3594,6 +3815,13 @@ window.JINAN_PAPERS.push({
               "see 看到",
               "card 卡片"
             ]
+          },
+          "stemZh": "第 42 空：你还可以在卡上______她的电话号码。",
+          "optionsZh": {
+            "A": "唱",
+            "B": "做；制作",
+            "C": "画",
+            "D": "看见；看到"
           }
         },
         {
@@ -3629,6 +3857,13 @@ window.JINAN_PAPERS.push({
               "yellow 黄色的",
               "baseball 棒球"
             ]
+          },
+          "stemZh": "第 43 空：谁丢了一个盒子？它的______是黄色的。",
+          "optionsZh": {
+            "A": "数字；号码",
+            "B": "照片",
+            "C": "单词；词",
+            "D": "颜色"
           }
         },
         {
@@ -3664,6 +3899,13 @@ window.JINAN_PAPERS.push({
               "who 谁",
               "whose 谁的"
             ]
+          },
+          "stemZh": "第 44 空：但是盒子上没有名字。______是它的主人？",
+          "optionsZh": {
+            "A": "谁的",
+            "B": "谁",
+            "C": "什么时候",
+            "D": "怎样；如何"
           }
         },
         {
@@ -3699,6 +3941,13 @@ window.JINAN_PAPERS.push({
               "phone number 电话号码",
               "always 总是；一直"
             ]
+          },
+          "stemZh": "第 45 空：我身上有一个电话号码。那是吴女士的。你可以______吴女士。",
+          "optionsZh": {
+            "A": "读",
+            "B": "帮助",
+            "C": "停止；阻止",
+            "D": "给……打电话；称呼"
           }
         }
       ],

@@ -1095,6 +1095,13 @@ window.JINAN_PAPERS.push({
               "break out （火灾等）发生",
               "billion num. 十亿"
             ]
+          },
+          "stemZh": "中国每年发生多少起森林火灾？",
+          "optionsZh": {
+            "A": "少于 2,000 起。",
+            "B": "多于 2,000 起。",
+            "C": "大约 30 亿起。",
+            "D": "将近 200 起。"
           }
         },
         {
@@ -1130,6 +1137,13 @@ window.JINAN_PAPERS.push({
               "mistake n. 错误；失误",
               "cause v. 导致"
             ]
+          },
+          "stemZh": "大多数野火是由什么引起的？",
+          "optionsZh": {
+            "A": "恶劣的天气。",
+            "B": "野生动物。",
+            "C": "人类活动。",
+            "D": "大雨。"
           }
         },
         {
@@ -1166,6 +1180,13 @@ window.JINAN_PAPERS.push({
               "match n. 火柴",
               "be allowed to do 被允许做某事"
             ]
+          },
+          "stemZh": "为了远离森林火灾，我们被允许做什么？",
+          "optionsZh": {
+            "A": "在刮风天生火。",
+            "B": "在那里欣赏烟花。",
+            "C": "等灰烬冷却后再离开。",
+            "D": "到处乱扔用过的火柴。"
           }
         },
         {
@@ -1202,6 +1223,13 @@ window.JINAN_PAPERS.push({
               "open ground 空地",
               "few adj. 很少的"
             ]
+          },
+          "stemZh": "野火发生时，我们应该去哪里？",
+          "optionsZh": {
+            "A": "山顶。",
+            "B": "许多高大树木下面的空地。",
+            "C": "有火坑的地面。",
+            "D": "有很多水的地方。"
           }
         },
         {
@@ -1237,6 +1265,13 @@ window.JINAN_PAPERS.push({
               "main idea 主旨",
               "natural disaster 自然灾害"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "澳大利亚和中国的大火。",
+            "B": "防范野火的方法。",
+            "C": "在火灾中失去家园的动物。",
+            "D": "不同种类的自然灾害。"
           }
         }
       ],
@@ -1664,6 +1699,13 @@ window.JINAN_PAPERS.push({
               "get ready to do 准备做某事",
               "at the feet of 在……脚边"
             ]
+          },
+          "stemZh": "燕子飞下来，准备在哪里睡觉？",
+          "optionsZh": {
+            "A": "山顶上。",
+            "B": "王子的脚边。",
+            "C": "房顶上。",
+            "D": "树枝上。"
           }
         },
         {
@@ -1699,6 +1741,13 @@ window.JINAN_PAPERS.push({
               "surprised adj. 惊讶的",
               "confused adj. 困惑的"
             ]
+          },
+          "stemZh": "看到王子脸上的泪水后，燕子感觉如何？",
+          "optionsZh": {
+            "A": "疲惫的。",
+            "B": "温暖的。",
+            "C": "兴奋的。",
+            "D": "困惑的。"
           }
         },
         {
@@ -1734,6 +1783,13 @@ window.JINAN_PAPERS.push({
               "sword n. 剑",
               "refer to 指代"
             ]
+          },
+          "stemZh": "第 4 段中画线词 them 指的是什么？",
+          "optionsZh": {
+            "A": "橙子和水。",
+            "B": "宝石和剑。",
+            "C": "男孩和他的妈妈。",
+            "D": "那个女人的新衣服。"
           }
         },
         {
@@ -1768,7 +1824,8 @@ window.JINAN_PAPERS.push({
               "order n. 顺序",
               "according to 根据"
             ]
-          }
+          },
+          "stemZh": "根据故事，正确的顺序是什么？\na. 燕子看到王子在哭，问他为什么哭。\nb. 燕子从剑上取下红宝石。\nc. 王子想让燕子去帮助一个女人。\nd. 燕子飞进那个女人的房间。\ne. 燕子感到温暖，然后睡着了。"
         },
         {
           "id": "30",
@@ -1803,6 +1860,13 @@ window.JINAN_PAPERS.push({
               "laughter n. 笑声",
               "custom n. 风俗；习俗"
             ]
+          },
+          "stemZh": "我们可以从短文中学到什么？",
+          "optionsZh": {
+            "A": "努力工作，尽情玩耍。",
+            "B": "小小的帮助能起很大的作用。",
+            "C": "笑是最好的良药。",
+            "D": "每个地方都有自己的风俗。"
           }
         }
       ],
@@ -2367,6 +2431,13 @@ window.JINAN_PAPERS.push({
               "hurt badly 疼得厉害",
               "therefore adv. 因此"
             ]
+          },
+          "stemZh": "是什么让 Evans 难以好好学习？",
+          "optionsZh": {
+            "A": "过早辍学。",
+            "B": "钱很少。",
+            "C": "眼睛有毛病。",
+            "D": "过着贫穷的生活。"
           }
         },
         {
@@ -2402,7 +2473,8 @@ window.JINAN_PAPERS.push({
               "lead to 导致",
               "lastly adv. 最后"
             ]
-          }
+          },
+          "stemZh": "文中提到了煤油灯的几个问题？"
         },
         {
           "id": "33",
@@ -2437,6 +2509,13 @@ window.JINAN_PAPERS.push({
               "influence n. 影响",
               "make a big difference 带来巨大改变"
             ]
+          },
+          "stemZh": "作者为什么在第 5 段举 Julia 的例子？",
+          "optionsZh": {
+            "A": "为了分享 Julia 的经历。",
+            "B": "为了展示 Evans 的影响。",
+            "C": "为了描述 Evans 的感受。",
+            "D": "为了介绍 Evans 的想法。"
           }
         },
         {
@@ -2472,6 +2551,13 @@ window.JINAN_PAPERS.push({
               "creative adj. 有创造力的",
               "come up with 想出"
             ]
+          },
+          "stemZh": "根据短文，Evans 是一个怎样的人？",
+          "optionsZh": {
+            "A": "文静且有天赋的。",
+            "B": "聪明且诚实的。",
+            "C": "幽默且友好的。",
+            "D": "勤奋且有创造力的。"
           }
         },
         {
@@ -2507,6 +2593,13 @@ window.JINAN_PAPERS.push({
               "solar adj. 太阳能的",
               "title n. 标题"
             ]
+          },
+          "stemZh": "什么可以作为这篇短文合适的标题？",
+          "optionsZh": {
+            "A": "一个好点子带来改变。",
+            "B": "太阳能灯真的很重要。",
+            "C": "志愿者帮忙制作灯。",
+            "D": "Evans 是一名优秀的学生。"
           }
         }
       ],
@@ -3010,6 +3103,13 @@ window.JINAN_PAPERS.push({
               "reminder n. 提醒",
               "emergency n. 紧急情况"
             ]
+          },
+          "stemZh": "第 2 段是如何展开的？",
+          "optionsZh": {
+            "A": "通过讲故事。",
+            "B": "通过举例子。",
+            "C": "通过作比较。",
+            "D": "通过提问题。"
           }
         },
         {
@@ -3046,6 +3146,13 @@ window.JINAN_PAPERS.push({
               "hand out 分发",
               "recommend v. 推荐"
             ]
+          },
+          "stemZh": "Xiao Gai 能提供什么服务？",
+          "optionsZh": {
+            "A": "分发饮用水。",
+            "B": "传播安全提示。",
+            "C": "带领游客参观。",
+            "D": "提供医疗用品。"
           }
         },
         {
@@ -3081,6 +3188,13 @@ window.JINAN_PAPERS.push({
               "attract v. 吸引",
               "a great number of 大量的"
             ]
+          },
+          "stemZh": "关于 Oli，我们可以知道什么？",
+          "optionsZh": {
+            "A": "它很受人们欢迎。",
+            "B": "它能捡起用过的瓶子。",
+            "C": "它会说三种语言。",
+            "D": "它担任安全员。"
           }
         },
         {
@@ -3116,6 +3230,13 @@ window.JINAN_PAPERS.push({
               "smart technology 智能技术",
               "daily use 日常使用"
             ]
+          },
+          "stemZh": "前海为什么开设这个机器人志愿服务站？",
+          "optionsZh": {
+            "A": "为了吸引更多外国游客。",
+            "B": "为了不再使用人类志愿者。",
+            "C": "为了让公园更美丽。",
+            "D": "为了推动科技在日常生活中的应用。"
           }
         },
         {
@@ -3151,6 +3272,13 @@ window.JINAN_PAPERS.push({
               "introduce v. 介绍",
               "compare v. 比较"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了说明如何成为一名优秀的志愿者。",
+            "B": "为了展示机器人技术的历史和未来。",
+            "C": "为了将人类志愿者与机器人志愿者进行比较。",
+            "D": "为了介绍中国首个机器人志愿服务站。"
           }
         }
       ],
@@ -3192,31 +3320,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "The rest of the rain forest lies in other countries."
+          "text": "The rest of the rain forest lies in other countries.",
+          "zh": "雨林的其余部分位于其他国家。"
         },
         {
           "key": "B",
-          "text": "The weather near the equator is very hot and dry."
+          "text": "The weather near the equator is very hot and dry.",
+          "zh": "赤道附近的天气非常炎热干燥。"
         },
         {
           "key": "C",
-          "text": "It is time for us to take action to save the rain forest."
+          "text": "It is time for us to take action to save the rain forest.",
+          "zh": "我们是时候采取行动来拯救雨林了。"
         },
         {
           "key": "D",
-          "text": "In fact, the Amazon has the most types of living things."
+          "text": "In fact, the Amazon has the most types of living things.",
+          "zh": "事实上，亚马逊雨林拥有的生物种类最多。"
         },
         {
           "key": "E",
-          "text": "This has already caused serious problems for the forest."
+          "text": "This has already caused serious problems for the forest.",
+          "zh": "这已经给森林造成了严重的问题。"
         },
         {
           "key": "F",
-          "text": "These people have lived in the rain forest for a long time."
+          "text": "These people have lived in the rain forest for a long time.",
+          "zh": "这些人在雨林里已经生活了很长时间。"
         },
         {
           "key": "G",
-          "text": "You can find tropical rain forests in different parts of the world."
+          "text": "You can find tropical rain forests in different parts of the world.",
+          "zh": "在世界的不同地方，你都能找到热带雨林。"
         }
       ],
       "translation": [
@@ -4048,6 +4183,13 @@ window.JINAN_PAPERS.push({
               "sound v. 听起来",
               "not ... yet 还没有"
             ]
+          },
+          "stemZh": "补全第 46 处对话：A：______我还没读过呢。它讲的是什么？",
+          "optionsZh": {
+            "A": "听到这个消息我很难过。",
+            "B": "听起来很有意思！",
+            "C": "这是我的荣幸。",
+            "D": "不客气。"
           }
         },
         {
@@ -4083,6 +4225,13 @@ window.JINAN_PAPERS.push({
               "huge adj. 巨大的",
               "shark n. 鲨鱼"
             ]
+          },
+          "stemZh": "补全第 47 处对话：A：哇，听起来像是一个关于坚持不懈的故事。______",
+          "optionsZh": {
+            "A": "故事里发生了什么？",
+            "B": "那个渔夫多大年纪了？",
+            "C": "你是什么时候买的它？",
+            "D": "那个渔夫是哪里人？"
           }
         },
         {
@@ -4118,6 +4267,13 @@ window.JINAN_PAPERS.push({
               "defeat n. 失败",
               "give up 放弃"
             ]
+          },
+          "stemZh": "补全第 48 处对话：A：真让人难过！______",
+          "optionsZh": {
+            "A": "你为什么这么喜欢这本书？",
+            "B": "那个渔夫是真实存在的人吗？",
+            "C": "你在结尾的时候哭了吗？",
+            "D": "你喜欢阅读吗？"
           }
         },
         {
@@ -4153,6 +4309,13 @@ window.JINAN_PAPERS.push({
               "win a prize 获奖",
               "hear of 听说"
             ]
+          },
+          "stemZh": "补全第 49 处对话：A：这真是一个深刻有力的道理。______",
+          "optionsZh": {
+            "A": "它是一本儿童读物吗？",
+            "B": "你是从哪里得到这本书的？",
+            "C": "这本书多少钱？",
+            "D": "这本书是谁写的？"
           }
         },
         {
@@ -4188,6 +4351,13 @@ window.JINAN_PAPERS.push({
               "borrow sth from sb 向某人借某物",
               "can't wait to do 迫不及待做某事"
             ]
+          },
+          "stemZh": "补全第 50 处对话：A：我听说过他。______我都迫不及待想读了。",
+          "optionsZh": {
+            "A": "我可以知道你是做什么的吗？",
+            "B": "我能和你一起去吗？",
+            "C": "你能把它借给我吗？",
+            "D": "你读过其他书吗？"
           }
         }
       ],
@@ -4612,6 +4782,13 @@ window.JINAN_PAPERS.push({
               "shout v. 大喊",
               "fox n. 狐狸"
             ]
+          },
+          "stemZh": "第 51 空：她变得______，大声喊道：“孩子们，快到湖里去。有狐狸！”",
+          "optionsZh": {
+            "A": "紧张的",
+            "B": "受到鼓舞的",
+            "C": "困惑的",
+            "D": "兴奋的"
           }
         },
         {
@@ -4647,6 +4824,13 @@ window.JINAN_PAPERS.push({
               "head toward 朝……走去",
               "hurry to 赶快去"
             ]
+          },
+          "stemZh": "第 52 空：“孩子们，快到______去。有狐狸！”",
+          "optionsZh": {
+            "A": "海滩",
+            "B": "山",
+            "C": "湖",
+            "D": "河"
           }
         },
         {
@@ -4682,6 +4866,13 @@ window.JINAN_PAPERS.push({
               "wing n. 翅膀",
               "back and forth 来回地"
             ]
+          },
+          "stemZh": "第 53 空：鸭妈妈开始来回走动，把她的______拖在地上。",
+          "optionsZh": {
+            "A": "头",
+            "B": "衣服",
+            "C": "翅膀（wing 的复数）",
+            "D": "脖子"
           }
         },
         {
@@ -4717,6 +4908,13 @@ window.JINAN_PAPERS.push({
               "quite adv. 相当",
               "worried adj. 担心的"
             ]
+          },
+          "stemZh": "第 54 空：狐狸看到她时，相当______。",
+          "optionsZh": {
+            "A": "惊讶的",
+            "B": "担心的",
+            "C": "高兴的；满意的",
+            "D": "尴尬的"
           }
         },
         {
@@ -4751,6 +4949,13 @@ window.JINAN_PAPERS.push({
               "say to oneself 自言自语",
               "himself pron. 他自己"
             ]
+          },
+          "stemZh": "第 55 空：他对______说：“看起来她受伤了，飞不起来！”",
+          "optionsZh": {
+            "A": "她自己",
+            "B": "他自己",
+            "C": "他们自己",
+            "D": "我们自己"
           }
         },
         {
@@ -4786,6 +4991,13 @@ window.JINAN_PAPERS.push({
               "nearly adv. 几乎",
               "lively adj. 活泼的"
             ]
+          },
+          "stemZh": "第 56 空：我能______抓住她！",
+          "optionsZh": {
+            "A": "活泼的；充满活力的（形容词）",
+            "B": "大部分；主要地",
+            "C": "几乎；差不多",
+            "D": "容易地；轻松地"
           }
         },
         {
@@ -4821,6 +5033,13 @@ window.JINAN_PAPERS.push({
               "follow v. 跟随",
               "hide—hid 躲藏"
             ]
+          },
+          "stemZh": "第 57 空：鸭妈妈把狐狸引离了湖边。狐狸______她。",
+          "optionsZh": {
+            "A": "杀死（kill 的过去式）",
+            "B": "跟随（follow 的过去式）",
+            "C": "躲藏；隐藏（hide 的过去式）",
+            "D": "找到；发现（find 的过去式）"
           }
         },
         {
@@ -4856,6 +5075,13 @@ window.JINAN_PAPERS.push({
               "uneasy adj. 不安的",
               "reach v. 到达"
             ]
+          },
+          "stemZh": "第 58 空：鸭妈妈看了看她的小鸭子们，发现它们已经到了湖边。她感到______。",
+          "optionsZh": {
+            "A": "放松的",
+            "B": "不安的",
+            "C": "疲惫的",
+            "D": "生气的"
           }
         },
         {
@@ -4891,6 +5117,13 @@ window.JINAN_PAPERS.push({
               "breathe v. 呼吸",
               "take a rest 休息一下"
             ]
+          },
+          "stemZh": "第 59 空：她停了下来，做了一次深______。",
+          "optionsZh": {
+            "A": "散步；步行",
+            "B": "看；看一眼",
+            "C": "休息",
+            "D": "呼吸"
           }
         },
         {
@@ -4926,6 +5159,13 @@ window.JINAN_PAPERS.push({
               "nearby adv. 在附近",
               "further adv. 更远地"
             ]
+          },
+          "stemZh": "第 60 空：狐狸以为她累了，于是就走得______。",
+          "optionsZh": {
+            "A": "更慢（slow 的比较级）",
+            "B": "更近（close 的比较级）",
+            "C": "更晚；后来（late 的比较级）",
+            "D": "更远；更进一步（far 的比较级）"
           }
         },
         {
@@ -4961,6 +5201,13 @@ window.JINAN_PAPERS.push({
               "until conj. 直到",
               "unless conj. 除非"
             ]
+          },
+          "stemZh": "第 61 空：然而，______狐狸来到附近，鸭妈妈迅速张开翅膀飞向空中。",
+          "optionsZh": {
+            "A": "以便；为了",
+            "B": "直到",
+            "C": "一……就",
+            "D": "除非"
           }
         },
         {
@@ -4996,6 +5243,13 @@ window.JINAN_PAPERS.push({
               "fly—flew—flown 飞",
               "into the air 到空中"
             ]
+          },
+          "stemZh": "第 62 空：……鸭妈妈迅速张开翅膀，______向空中。",
+          "optionsZh": {
+            "A": "跳（jump 的过去式）",
+            "B": "飞（fly 的过去式）",
+            "C": "爬（climb 的过去式）",
+            "D": "游泳（swim 的过去式）"
           }
         },
         {
@@ -5031,6 +5285,13 @@ window.JINAN_PAPERS.push({
               "sink—sank 下沉",
               "in the middle of 在……中间"
             ]
+          },
+          "stemZh": "第 63 空：她______在湖中央，小鸭子们游到了她身边。",
+          "optionsZh": {
+            "A": "喝（drink 的过去式）",
+            "B": "死（die 的过去式）",
+            "C": "降落；着陆（land 的过去式）",
+            "D": "下沉（sink 的过去式）"
           }
         },
         {
@@ -5066,6 +5327,13 @@ window.JINAN_PAPERS.push({
               "in return 作为回报",
               "trick v. 戏弄"
             ]
+          },
+          "stemZh": "第 64 空：鸭妈妈戏弄了狐狸，并______保护了她的孩子们。",
+          "optionsZh": {
+            "A": "将来；未来",
+            "B": "需要；需求",
+            "C": "时间；时候",
+            "D": "返回；回报"
           }
         },
         {
@@ -5101,6 +5369,13 @@ window.JINAN_PAPERS.push({
               "across prep. 横过",
               "through prep. 穿过"
             ]
+          },
+          "stemZh": "第 65 空：鸭妈妈开心地______她的小鸭子们游来游去。",
+          "optionsZh": {
+            "A": "穿过；通过",
+            "B": "围绕；在……周围",
+            "C": "横穿；越过",
+            "D": "在……上方；越过"
           }
         }
       ],

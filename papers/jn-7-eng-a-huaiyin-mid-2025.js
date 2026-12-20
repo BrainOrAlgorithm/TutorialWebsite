@@ -1166,6 +1166,13 @@ window.JINAN_PAPERS.push({
               "feel bad 感到难受",
               "What is sb. like? 某人是什么样的人？"
             ]
+          },
+          "stemZh": "Sam 的美术老师是个什么样的人？",
+          "optionsZh": {
+            "A": "坏的。",
+            "B": "和蔼的。",
+            "C": "聪明的。",
+            "D": "空闲的。"
           }
         },
         {
@@ -1201,7 +1208,8 @@ window.JINAN_PAPERS.push({
               "storybook n. 故事书",
               "stay with 和……待在一起"
             ]
-          }
+          },
+          "stemZh": "Sam 喜欢做什么？\n①写日记  ②看电视  ③踢足球  ④读书"
         },
         {
           "id": "8",
@@ -1236,6 +1244,13 @@ window.JINAN_PAPERS.push({
               "toy n. 玩具",
               "best friend 最好的朋友"
             ]
+          },
+          "stemZh": "Sam 最好的朋友是谁？",
+          "optionsZh": {
+            "A": "宠物。",
+            "B": "玩具。",
+            "C": "日记。",
+            "D": "书。"
           }
         }
       ],
@@ -1514,6 +1529,13 @@ window.JINAN_PAPERS.push({
               "black adj. 黑色的",
               "colour n. 颜色"
             ]
+          },
+          "stemZh": "Kate 的新书包是什么颜色的？",
+          "optionsZh": {
+            "A": "棕色的。",
+            "B": "黑色的。",
+            "C": "黄色的。",
+            "D": "蓝色的。"
           }
         },
         {
@@ -1550,6 +1572,13 @@ window.JINAN_PAPERS.push({
               "ruler n. 尺子",
               "scissors n. 剪刀"
             ]
+          },
+          "stemZh": "Kate 的铅笔盒里有几种东西？",
+          "optionsZh": {
+            "A": "两种。",
+            "B": "三种。",
+            "C": "四种。",
+            "D": "五种。"
           }
         },
         {
@@ -1585,6 +1614,13 @@ window.JINAN_PAPERS.push({
               "English teacher 英语老师",
               "Mrs 夫人；太太"
             ]
+          },
+          "stemZh": "Smith 夫人是谁？",
+          "optionsZh": {
+            "A": "Kate 的妈妈。",
+            "B": "Kate 的姐姐（妹妹）。",
+            "C": "Kate 的老师。",
+            "D": "Kate 的阿姨。"
           }
         },
         {
@@ -1620,6 +1656,13 @@ window.JINAN_PAPERS.push({
               "pack v. 收拾；装",
               "school things 学习用品"
             ]
+          },
+          "stemZh": "这篇短文是关于什么的？",
+          "optionsZh": {
+            "A": "Kate 的新书包。",
+            "B": "Kate 的新学校。",
+            "C": "Kate 的新朋友。",
+            "D": "Kate 的新课本。"
           }
         }
       ],
@@ -1947,6 +1990,13 @@ window.JINAN_PAPERS.push({
               "talk to 和……说话",
               "no one 没有人"
             ]
+          },
+          "stemZh": "起初 Teng Fei 为什么不开心？",
+          "optionsZh": {
+            "A": "他不喜欢讲故事。",
+            "B": "他没有朋友。",
+            "C": "他学不好英语。",
+            "D": "他跑步很慢。"
           }
         },
         {
@@ -1982,6 +2032,13 @@ window.JINAN_PAPERS.push({
               "celebrate v. 庆祝",
               "gift n. 礼物"
             ]
+          },
+          "stemZh": "Teng Fei 为什么对三毛了解这么多？",
+          "optionsZh": {
+            "A": "Mrs Qin 经常在课上读三毛的故事。",
+            "B": "他对 Mrs Qin 读的故事感到惊喜。",
+            "C": "他想和同学们分享这些书。",
+            "D": "他爸爸把这些书作为生日礼物送给了他。"
           }
         },
         {
@@ -2017,6 +2074,13 @@ window.JINAN_PAPERS.push({
               "surprised adj. 惊喜的",
               "worried adj. 担心的"
             ]
+          },
+          "stemZh": "Teng Fei 谈起他的书时感觉怎么样？",
+          "optionsZh": {
+            "A": "开心的。",
+            "B": "惊讶的。",
+            "C": "难过的。",
+            "D": "担心的。"
           }
         },
         {
@@ -2052,6 +2116,13 @@ window.JINAN_PAPERS.push({
               "borrow … from … 向……借……",
               "after school 放学后"
             ]
+          },
+          "stemZh": "Chen Jie 请 Teng Fei 放学后做什么？",
+          "optionsZh": {
+            "A": "做作业。",
+            "B": "去图书馆借书。",
+            "C": "买这本书。",
+            "D": "和他见面，聊聊这些故事。"
           }
         },
         {
@@ -2087,6 +2158,13 @@ window.JINAN_PAPERS.push({
               "hobby n. 爱好",
               "the same 相同的"
             ]
+          },
+          "stemZh": "Teng Fei 和 Chen Jie 为什么能成为朋友？",
+          "optionsZh": {
+            "A": "他们年龄相同。",
+            "B": "他们都喜欢英语。",
+            "C": "他们有相同的爱好。",
+            "D": "他们彼此微笑。"
           }
         }
       ],
@@ -2124,27 +2202,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "They love us and always help us."
+          "text": "They love us and always help us.",
+          "zh": "他们爱我们，并且总是帮助我们。"
         },
         {
           "key": "B",
-          "text": "When you feel happy, tell them why."
+          "text": "When you feel happy, tell them why.",
+          "zh": "当你开心的时候，告诉他们为什么。"
         },
         {
           "key": "C",
-          "text": "In a word, family is always there for us."
+          "text": "In a word, family is always there for us.",
+          "zh": "总之，家人永远在我们身边。"
         },
         {
           "key": "D",
-          "text": "You can ask them to do fun things with you."
+          "text": "You can ask them to do fun things with you.",
+          "zh": "你可以邀请他们和你一起做些有趣的事。"
         },
         {
           "key": "E",
-          "text": "Be kind and do small things for your family."
+          "text": "Be kind and do small things for your family.",
+          "zh": "友善待人，为家人做些小事。"
         },
         {
           "key": "F",
-          "text": "Listening to your parents will help you a lot."
+          "text": "Listening to your parents will help you a lot.",
+          "zh": "听父母的话会对你很有帮助。"
         }
       ],
       "translation": [
@@ -2648,23 +2732,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "A Happy Trip in Autumn"
+          "text": "A Happy Trip in Autumn",
+          "zh": "一次快乐的秋日旅行"
         },
         {
           "key": "B",
-          "text": "A Home with Love"
+          "text": "A Home with Love",
+          "zh": "充满爱的家"
         },
         {
           "key": "C",
-          "text": "New School, New Life"
+          "text": "New School, New Life",
+          "zh": "新学校，新生活"
         },
         {
           "key": "D",
-          "text": "My Happy Birthday"
+          "text": "My Happy Birthday",
+          "zh": "我快乐的生日"
         },
         {
           "key": "E",
-          "text": "A Rainy Day"
+          "text": "A Rainy Day",
+          "zh": "一个下雨天"
         }
       ],
       "translation": [
@@ -3402,6 +3491,13 @@ window.JINAN_PAPERS.push({
               "a photo of your family 全家福",
               "Welcome to … 欢迎来到……"
             ]
+          },
+          "stemZh": "第 28 空：\nB：谢谢。______\nA：是的。",
+          "optionsZh": {
+            "A": "你好吗？",
+            "B": "这是你的全家福吗？",
+            "C": "请问你叫什么名字？",
+            "D": "你喜欢弹钢琴吗？"
           }
         },
         {
@@ -3437,6 +3533,13 @@ window.JINAN_PAPERS.push({
               "hospital n. 医院",
               "work in 在……工作"
             ]
+          },
+          "stemZh": "第 29 空：\nA：他是我爸爸。______他在医院工作。",
+          "optionsZh": {
+            "A": "他是一名医生。",
+            "B": "我三十五岁了。",
+            "C": "他们喜欢游泳。",
+            "D": "她工作非常努力。"
           }
         },
         {
@@ -3472,6 +3575,13 @@ window.JINAN_PAPERS.push({
               "gardening n. 园艺",
               "by the window 在窗边"
             ]
+          },
+          "stemZh": "第 30 空：\nB：哦，看窗边那些漂亮的花。______\nA：是的！",
+          "optionsZh": {
+            "A": "你弹钢琴吗？",
+            "B": "谁是你的姐姐（妹妹）？",
+            "C": "你看到了什么植物？",
+            "D": "这些花是她的吗？"
           }
         },
         {
@@ -3507,6 +3617,13 @@ window.JINAN_PAPERS.push({
               "water v. 给……浇水",
               "every morning 每天早上"
             ]
+          },
+          "stemZh": "第 31 空：\nB：她是怎么照顾这些花的？\nA：______",
+          "optionsZh": {
+            "A": "她不喜欢香蕉。",
+            "B": "她和我一起买这件衬衫。",
+            "C": "她每天早上给它们浇水。",
+            "D": "她来自中国。"
           }
         },
         {
@@ -3542,6 +3659,13 @@ window.JINAN_PAPERS.push({
               "of course 当然",
               "be happy to do sth. 乐意/高兴做某事"
             ]
+          },
+          "stemZh": "第 32 空：\nB：哇，太棒了！我可以拍几张照片吗？\nA：______我妈妈听到这话会很高兴的。",
+          "optionsZh": {
+            "A": "当然可以！",
+            "B": "我不知道。",
+            "C": "不客气。",
+            "D": "对不起，你不可以。"
           }
         }
       ],
@@ -3857,6 +3981,13 @@ window.JINAN_PAPERS.push({
               "computer game 电脑游戏",
               "so conj. 所以"
             ]
+          },
+          "stemZh": "第 33 空：他喜欢______，所以他经常玩纸牌游戏、电脑游戏和体育类游戏。",
+          "optionsZh": {
+            "A": "动物（animal 的复数）",
+            "B": "食物",
+            "C": "游戏（game 的复数）",
+            "D": "书（book 的复数）"
           }
         },
         {
@@ -3892,6 +4023,13 @@ window.JINAN_PAPERS.push({
               "win v. 赢",
               "everything pron. 一切"
             ]
+          },
+          "stemZh": "第 34 空：他______赢，因为赢对他来说就是一切。",
+          "optionsZh": {
+            "A": "看；看起来（look 的第三人称单数）",
+            "B": "帮助（help 的第三人称单数）",
+            "C": "开始（start 的第三人称单数）",
+            "D": "想要（want 的第三人称单数）"
           }
         },
         {
@@ -3927,6 +4065,13 @@ window.JINAN_PAPERS.push({
               "team n. 队伍；团队",
               "this afternoon 今天下午"
             ]
+          },
+          "stemZh": "第 35 空：今天下午他们班有一场赛跑，有______支队伍——蓝队和红队。",
+          "optionsZh": {
+            "A": "两；二",
+            "B": "三",
+            "C": "四",
+            "D": "五"
           }
         },
         {
@@ -3962,6 +4107,13 @@ window.JINAN_PAPERS.push({
               "the same 相同的",
               "one pron. （代替前面提到的名词）"
             ]
+          },
+          "stemZh": "第 36 空：Mike 在______的那一队。",
+          "optionsZh": {
+            "A": "红色的",
+            "B": "蓝色的",
+            "C": "黑色的",
+            "D": "白色的"
           }
         },
         {
@@ -3997,6 +4149,13 @@ window.JINAN_PAPERS.push({
               "shoes n. 鞋（复数）",
               "fall down 摔倒"
             ]
+          },
+          "stemZh": "第 37 空：Mike 对他的新______感觉不太好。他摔倒了。",
+          "optionsZh": {
+            "A": "夹克衫",
+            "B": "短裙",
+            "C": "外套；大衣",
+            "D": "鞋（shoe 的复数）"
           }
         },
         {
@@ -4032,6 +4191,13 @@ window.JINAN_PAPERS.push({
               "him pron. 他（宾格）",
               "stop v. 停下"
             ]
+          },
+          "stemZh": "第 38 空：Mike 看着______。Alan 是红队的，……",
+          "optionsZh": {
+            "A": "他（宾格）",
+            "B": "她（宾格）；她的",
+            "C": "我们（宾格）",
+            "D": "你；你们"
           }
         },
         {
@@ -4067,6 +4233,13 @@ window.JINAN_PAPERS.push({
               "help v. 帮助",
               "red team 红队"
             ]
+          },
+          "stemZh": "第 39 空：Alan 是红队的，______他想帮助 Mike。",
+          "optionsZh": {
+            "A": "或者；否则",
+            "B": "和；而且",
+            "C": "但是",
+            "D": "所以"
           }
         },
         {
@@ -4102,6 +4275,13 @@ window.JINAN_PAPERS.push({
               "the same team 同一个队",
               "ask v. 问"
             ]
+          },
+          "stemZh": "第 40 空：“我们不在同一个队。______你想帮我？”Mike 问道。",
+          "optionsZh": {
+            "A": "什么",
+            "B": "为什么",
+            "C": "怎样；如何",
+            "D": "在哪里"
           }
         },
         {
@@ -4137,6 +4317,13 @@ window.JINAN_PAPERS.push({
               "others pron. 别人",
               "kind adj. 善良的"
             ]
+          },
+          "stemZh": "第 41 空：而且我想对别人______。",
+          "optionsZh": {
+            "A": "酷的；凉爽的",
+            "B": "友好的；好的",
+            "C": "新的",
+            "D": "坏的；糟糕的"
           }
         },
         {
@@ -4172,6 +4359,13 @@ window.JINAN_PAPERS.push({
               "one of the most + adj. + 复数名词 最……的……之一",
               "words n. 话语"
             ]
+          },
+          "stemZh": "第 42 空：Mike ______明白了 Alan 的话。",
+          "optionsZh": {
+            "A": "逐渐（get to know 逐渐了解、明白）；得到（get 的第三人称单数）",
+            "B": "告诉；讲述（tell 的第三人称单数）",
+            "C": "等待（wait 的第三人称单数）",
+            "D": "听（listen 的第三人称单数）"
           }
         }
       ],

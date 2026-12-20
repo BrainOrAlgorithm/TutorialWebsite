@@ -69,6 +69,13 @@ window.JINAN_PAPERS.push({
               "father n. 父亲",
               "mother n. 母亲"
             ]
+          },
+          "stemZh": "李华家有几口人？",
+          "optionsZh": {
+            "A": "两口人。",
+            "B": "三口人。",
+            "C": "四口人。",
+            "D": "五口人。"
           }
         },
         {
@@ -104,6 +111,13 @@ window.JINAN_PAPERS.push({
               "class n. 班级",
               "grade n. 年级"
             ]
+          },
+          "stemZh": "王涛在哪个班？",
+          "optionsZh": {
+            "A": "7 班。",
+            "B": "8 班。",
+            "C": "9 班。",
+            "D": "10 班。"
           }
         },
         {
@@ -138,6 +152,13 @@ window.JINAN_PAPERS.push({
               "pet n. 宠物",
               "family n. 家庭；家人"
             ]
+          },
+          "stemZh": "谁有一只狗？",
+          "optionsZh": {
+            "A": "玛丽。",
+            "B": "王涛。",
+            "C": "王涛的妹妹。",
+            "D": "李华。"
           }
         },
         {
@@ -173,6 +194,13 @@ window.JINAN_PAPERS.push({
               "age n. 年龄",
               "PE n. 体育（课）"
             ]
+          },
+          "stemZh": "李华和玛丽有什么共同之处？",
+          "optionsZh": {
+            "A": "他们都喜欢英语。",
+            "B": "他们都养宠物狗。",
+            "C": "他们都是 12 岁。",
+            "D": "他们每天都打篮球。"
           }
         },
         {
@@ -208,6 +236,13 @@ window.JINAN_PAPERS.push({
               "live v. 居住",
               "classmate n. 同班同学"
             ]
+          },
+          "stemZh": "玛丽现在住在哪里？",
+          "optionsZh": {
+            "A": "英国。",
+            "B": "美国。",
+            "C": "中国。",
+            "D": "新加坡。"
           }
         }
       ],
@@ -518,6 +553,13 @@ window.JINAN_PAPERS.push({
               "the best 最棒的",
               "important adj. 重要的"
             ]
+          },
+          "stemZh": "Lily 的朋友们为什么争吵？",
+          "optionsZh": {
+            "A": "Lily 非常需要它们。",
+            "B": "它们想帮助 Lily。",
+            "C": "每一个都认为自己很重要。",
+            "D": "它们互相不喜欢。"
           }
         },
         {
@@ -552,6 +594,13 @@ window.JINAN_PAPERS.push({
               "wrong adj. 错误的",
               "refer to 指代"
             ]
+          },
+          "stemZh": "画线词 \"You\" 指的是什么？",
+          "optionsZh": {
+            "A": "眼睛。",
+            "B": "Lily（人名）。",
+            "C": "鼻子。",
+            "D": "嘴巴。"
           }
         },
         {
@@ -586,6 +635,13 @@ window.JINAN_PAPERS.push({
               "hear v. 听见",
               "voice n. 嗓音；说话声"
             ]
+          },
+          "stemZh": "耳朵能帮 Lily 做什么？",
+          "optionsZh": {
+            "A": "她能看到天空。",
+            "B": "她能听到音乐。",
+            "C": "她能闻到花香。",
+            "D": "她能写信。"
           }
         },
         {
@@ -621,6 +677,13 @@ window.JINAN_PAPERS.push({
               "life n. 生活",
               "together adv. 一起"
             ]
+          },
+          "stemZh": "Lily 的朋友们可以做什么让她快乐？",
+          "optionsZh": {
+            "A": "道歉。",
+            "B": "努力工作。",
+            "C": "玩游戏。",
+            "D": "一起合作。"
           }
         },
         {
@@ -655,6 +718,13 @@ window.JINAN_PAPERS.push({
               "title n. 标题",
               "special adj. 特别的"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "Lily 的朋友们",
+            "B": "Lily 的学校",
+            "C": "聪明的大脑",
+            "D": "我的家庭"
           }
         }
       ],
@@ -958,6 +1028,13 @@ window.JINAN_PAPERS.push({
               "police dog 警犬",
               "policeman n. 警察"
             ]
+          },
+          "stemZh": "福仔是谁？",
+          "optionsZh": {
+            "A": "一只狗。",
+            "B": "一名警察。",
+            "C": "一名训练员。",
+            "D": "一名作家。"
           }
         },
         {
@@ -993,6 +1070,13 @@ window.JINAN_PAPERS.push({
               "easily adv. 轻松地",
               "get into 进入"
             ]
+          },
+          "stemZh": "第 2 段中的 \"this\" 一词指的是什么？",
+          "optionsZh": {
+            "A": "跑得飞快去帮助训练员。",
+            "B": "认真听来找炸弹。",
+            "C": "自由地进入一些地方。",
+            "D": "用鼻子找出危险物品。"
           }
         },
         {
@@ -1028,6 +1112,13 @@ window.JINAN_PAPERS.push({
               "back n. 背部",
               "favourite adj. 最喜欢的"
             ]
+          },
+          "stemZh": "根据文章，关于福仔，哪一项是正确的？",
+          "optionsZh": {
+            "A": "它在公园里长大。",
+            "B": "它晚上上课。",
+            "C": "它对自己的腿不满意。",
+            "D": "它喜欢站在训练员的背上。"
           }
         },
         {
@@ -1063,6 +1154,13 @@ window.JINAN_PAPERS.push({
               "show v. 证明",
               "in the future 将来"
             ]
+          },
+          "stemZh": "福仔将来可能会怎么样？",
+          "optionsZh": {
+            "A": "它会跑得很快。",
+            "B": "它会成为一名训练员。",
+            "C": "它的腿会变长。",
+            "D": "它会成为一只出色的警犬。"
           }
         },
         {
@@ -1097,6 +1195,13 @@ window.JINAN_PAPERS.push({
               "special adj. 特别的",
               "title n. 标题"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "一个快乐的公园",
+            "B": "一只特别的警犬",
+            "C": "训练狗的方法",
+            "D": "大狗和小狗"
           }
         }
       ],
@@ -1453,6 +1558,13 @@ window.JINAN_PAPERS.push({
               "human adj. 人类的",
               "inside prep. 在……里面"
             ]
+          },
+          "stemZh": "基因是什么？",
+          "optionsZh": {
+            "A": "我们身体里微小的组成部分。",
+            "B": "父母的爱好。",
+            "C": "各种不同的颜色。",
+            "D": "人们的日常习惯。"
           }
         },
         {
@@ -1487,7 +1599,8 @@ window.JINAN_PAPERS.push({
               "about adv. 大约",
               "body n. 身体"
             ]
-          }
+          },
+          "stemZh": "一个人的身体里有多少个基因？"
         },
         {
           "id": "38",
@@ -1522,7 +1635,8 @@ window.JINAN_PAPERS.push({
               "double eyelids 双眼皮",
               "single eyelids 单眼皮"
             ]
-          }
+          },
+          "stemZh": "画线短语 \"come out\" 是什么意思？"
         },
         {
           "id": "39",
@@ -1557,6 +1671,13 @@ window.JINAN_PAPERS.push({
               "future n. 未来",
               "main idea 主旨大意"
             ]
+          },
+          "stemZh": "这篇文章的主旨大意是什么？",
+          "optionsZh": {
+            "A": "基因能决定我们的长相。",
+            "B": "孩子拥有来自父母的基因。",
+            "C": "父母可以把单眼皮基因传给他们的孩子。",
+            "D": "基因很重要，但它们不能决定我们的未来。"
           }
         },
         {
@@ -1591,6 +1712,13 @@ window.JINAN_PAPERS.push({
               "science n. 科学",
               "magazine n. 杂志"
             ]
+          },
+          "stemZh": "我们最有可能在哪里读到这篇文章？",
+          "optionsZh": {
+            "A": "在一本故事书里。",
+            "B": "在一本旅行日记里。",
+            "C": "在一本科学杂志里。",
+            "D": "在一份体育报纸上。"
           }
         }
       ],
@@ -2441,23 +2569,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "They were like movies in old times."
+          "text": "They were like movies in old times.",
+          "zh": "它们就像古时候的电影。"
         },
         {
           "key": "B",
-          "text": "But they had fun games to play."
+          "text": "But they had fun games to play.",
+          "zh": "但是他们有好玩的游戏可以玩。"
         },
         {
           "key": "C",
-          "text": "So they often played it to get warm."
+          "text": "So they often played it to get warm.",
+          "zh": "所以他们常常玩这个游戏来取暖。"
         },
         {
           "key": "D",
-          "text": "These old games were not just for fun."
+          "text": "These old games were not just for fun.",
+          "zh": "这些古老的游戏不只是为了好玩。"
         },
         {
           "key": "E",
-          "text": "There are three famous kinds today."
+          "text": "There are three famous kinds today.",
+          "zh": "如今有三种著名的类型。"
         }
       ]
     },
@@ -2514,6 +2647,12 @@ window.JINAN_PAPERS.push({
               "Nice to meet you too. 我也很高兴认识你。",
               "really adv. 真正地"
             ]
+          },
+          "optionsZh": {
+            "A": "对不起。",
+            "B": "早上好！",
+            "C": "给你。",
+            "D": "我也很高兴认识你。"
           }
         },
         {
@@ -2548,6 +2687,12 @@ window.JINAN_PAPERS.push({
               "club n. 俱乐部；社团",
               "reading club 读书俱乐部"
             ]
+          },
+          "optionsZh": {
+            "A": "你们有学校社团吗？",
+            "B": "图书馆在哪里？",
+            "C": "图书馆里有什么？",
+            "D": "谁去图书馆？"
           }
         },
         {
@@ -2582,6 +2727,12 @@ window.JINAN_PAPERS.push({
               "favourite subject 最喜欢的学科",
               "history n. 历史"
             ]
+          },
+          "optionsZh": {
+            "A": "你的老师是谁？",
+            "B": "你最喜欢的学科是什么？",
+            "C": "你的体育课是什么时候？",
+            "D": "你怎么去上学？"
           }
         },
         {
@@ -2617,6 +2768,12 @@ window.JINAN_PAPERS.push({
               "fun adj. 有趣的",
               "after school 放学后"
             ]
+          },
+          "optionsZh": {
+            "A": "那听起来很有趣。",
+            "B": "我不喜欢科学。",
+            "C": "它很无聊。",
+            "D": "不客气。"
           }
         },
         {
@@ -2652,6 +2809,12 @@ window.JINAN_PAPERS.push({
               "behind prep. 在……后面",
               "classroom building 教学楼"
             ]
+          },
+          "optionsZh": {
+            "A": "谁参加这场比赛？",
+            "B": "比赛是什么时候？",
+            "C": "运动场在哪里？",
+            "D": "球是什么颜色的？"
           }
         }
       ],
@@ -2914,6 +3077,13 @@ window.JINAN_PAPERS.push({
               "buy sb. sth. 给某人买某物",
               "cake shop 蛋糕店"
             ]
+          },
+          "stemZh": "第 51 空：我走进一家蛋糕店，想给她______一个大大的生日蛋糕。",
+          "optionsZh": {
+            "A": "买",
+            "B": "做；制作",
+            "C": "知道；认识",
+            "D": "打电话；称呼"
           }
         },
         {
@@ -2948,6 +3118,13 @@ window.JINAN_PAPERS.push({
               "be full of 充满；挤满",
               "get there 到达那里"
             ]
+          },
+          "stemZh": "第 52 空：我到那儿的时候，______里挤满了人。",
+          "optionsZh": {
+            "A": "教室",
+            "B": "图书馆",
+            "C": "学校",
+            "D": "商店"
           }
         },
         {
@@ -2982,6 +3159,13 @@ window.JINAN_PAPERS.push({
               "watch v. 看；注视",
               "for a long time 很长时间"
             ]
+          },
+          "stemZh": "第 53 空：接着，我发现一个小男孩______那些蛋糕很久了。",
+          "optionsZh": {
+            "A": "卖（sell 的 -ing 形式）",
+            "B": "吃（eat 的 -ing 形式）",
+            "C": "看；注视（watch 的 -ing 形式）",
+            "D": "画（draw 的 -ing 形式）"
           }
         },
         {
@@ -3016,6 +3200,13 @@ window.JINAN_PAPERS.push({
               "be in ... clothes 穿着……衣服",
               "old adj. 旧的"
             ]
+          },
+          "stemZh": "第 54 空：他穿着______衣服。",
+          "optionsZh": {
+            "A": "酷的；凉爽的",
+            "B": "旧的；老的",
+            "C": "漂亮的",
+            "D": "滑稽的；有趣的"
           }
         },
         {
@@ -3050,6 +3241,13 @@ window.JINAN_PAPERS.push({
               "at last 最后",
               "pick v. 挑选"
             ]
+          },
+          "stemZh": "第 55 空：最后，他挑了一个______。",
+          "optionsZh": {
+            "A": "香蕉",
+            "B": "梨",
+            "C": "糖果",
+            "D": "蛋糕"
           }
         },
         {
@@ -3084,6 +3282,13 @@ window.JINAN_PAPERS.push({
               "give sth. to sb. 把某物给某人",
               "shopkeeper n. 店主"
             ]
+          },
+          "stemZh": "第 56 空：然后他把钱______店主，对她说……",
+          "optionsZh": {
+            "A": "带来（bring 的第三人称单数形式）",
+            "B": "给（give 的第三人称单数形式）",
+            "C": "花费（spend 的第三人称单数形式）",
+            "D": "移动；搬家（move 的第三人称单数形式）"
           }
         },
         {
@@ -3118,6 +3323,13 @@ window.JINAN_PAPERS.push({
               "small adj. 小的",
               "smallest adj. 最小的"
             ]
+          },
+          "stemZh": "第 57 空：“我要那个______的。”",
+          "optionsZh": {
+            "A": "美味的",
+            "B": "特别的",
+            "C": "不同的",
+            "D": "小的"
           }
         },
         {
@@ -3152,6 +3364,13 @@ window.JINAN_PAPERS.push({
               "even adv. 甚至；即使",
               "only adv. 只；仅仅"
             ]
+          },
+          "stemZh": "第 58 空：“对不起，就连最小的那个也要 30 元，______你只有 20 元。”店主说。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "所以",
+            "C": "但是",
+            "D": "因为"
           }
         },
         {
@@ -3186,6 +3405,13 @@ window.JINAN_PAPERS.push({
               "mom n. 妈妈",
               "madam n. 女士"
             ]
+          },
+          "stemZh": "第 59 空：“给我______，女士。”",
+          "optionsZh": {
+            "A": "爸爸",
+            "B": "妈妈",
+            "C": "女儿",
+            "D": "朋友"
           }
         },
         {
@@ -3220,6 +3446,13 @@ window.JINAN_PAPERS.push({
               "from morning to night 从早到晚",
               "why adv. 为什么"
             ]
+          },
+          "stemZh": "第 60 空：“______她不自己来买一个呢？”",
+          "optionsZh": {
+            "A": "为什么",
+            "B": "谁",
+            "C": "什么",
+            "D": "什么时候"
           }
         },
         {
@@ -3254,6 +3487,13 @@ window.JINAN_PAPERS.push({
               "friend n. 朋友",
               "your pron. 你的"
             ]
+          },
+          "stemZh": "第 61 空：“哦，孩子！我是______妈妈的朋友。……”",
+          "optionsZh": {
+            "A": "他的",
+            "B": "她的",
+            "C": "你的；你们的",
+            "D": "我的"
           }
         },
         {
@@ -3288,6 +3528,13 @@ window.JINAN_PAPERS.push({
               "happily adv. 高兴地",
               "with a smile 面带微笑"
             ]
+          },
+          "stemZh": "第 62 空：“我来给她买个生日蛋糕吧。”我______说。",
+          "optionsZh": {
+            "A": "难过地；悲伤地",
+            "B": "一起",
+            "C": "高兴地",
+            "D": "好；很好地"
           }
         },
         {
@@ -3322,6 +3569,13 @@ window.JINAN_PAPERS.push({
               "money n. 钱",
               "leave v. 离开"
             ]
+          },
+          "stemZh": "第 63 空：我把______交给店主，带着微笑离开了蛋糕店。",
+          "optionsZh": {
+            "A": "照片",
+            "B": "钱",
+            "C": "时间",
+            "D": "地图"
           }
         },
         {
@@ -3356,6 +3610,13 @@ window.JINAN_PAPERS.push({
               "make sb. feel + adj. 使某人感到……",
               "warm adj. 温暖的"
             ]
+          },
+          "stemZh": "第 64 空：在这个寒冷的冬日下午，帮助这个男孩让我感到______。",
+          "optionsZh": {
+            "A": "温暖的",
+            "B": "冷的；寒冷的",
+            "C": "累的；疲倦的",
+            "D": "安全的"
           }
         },
         {
@@ -3390,6 +3651,13 @@ window.JINAN_PAPERS.push({
               "hope v. 希望",
               "have a happy birthday 过一个快乐的生日"
             ]
+          },
+          "stemZh": "第 65 空：我希望他的妈妈能______一个快乐的生日。",
+          "optionsZh": {
+            "A": "意思是；打算",
+            "B": "爱；喜爱",
+            "C": "尝试；努力",
+            "D": "过；有"
           }
         }
       ],

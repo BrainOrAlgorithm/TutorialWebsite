@@ -1053,6 +1053,13 @@ window.JINAN_PAPERS.push({
               "share v. 分享",
               "hobby n. 爱好"
             ]
+          },
+          "stemZh": "下列哪一项有助于与人建立联系？",
+          "optionsZh": {
+            "A": "分享你的爱好。",
+            "B": "为你的爱好穿上合适的衣服。",
+            "C": "尊重别人的爱好。",
+            "D": "让你的爱好富有创意。"
           }
         },
         {
@@ -1088,6 +1095,13 @@ window.JINAN_PAPERS.push({
               "useful adj. 有用的；实用的",
               "tip n. 建议；提示"
             ]
+          },
+          "stemZh": "Sarah Green 是做什么的？",
+          "optionsZh": {
+            "A": "一名学生。",
+            "B": "一位艺术家。",
+            "C": "一位专家。",
+            "D": "一名运动员。"
           }
         },
         {
@@ -1124,6 +1138,13 @@ window.JINAN_PAPERS.push({
               "progress n. 进步",
               "experience n. 经历"
             ]
+          },
+          "stemZh": "下列哪一项适合填在▲处？",
+          "optionsZh": {
+            "A": "写日记吧！",
+            "B": "放轻松！",
+            "C": "和朋友们聊聊吧！",
+            "D": "努力干吧！"
           }
         },
         {
@@ -1160,6 +1181,13 @@ window.JINAN_PAPERS.push({
               "respect v. 尊重",
               "common ground 共同点"
             ]
+          },
+          "stemZh": "Sarah 给出了多少条实用建议？",
+          "optionsZh": {
+            "A": "两条。",
+            "B": "三条。",
+            "C": "四条。",
+            "D": "五条。"
           }
         },
         {
@@ -1196,6 +1224,13 @@ window.JINAN_PAPERS.push({
               "contact n. 联系",
               "poster n. 海报"
             ]
+          },
+          "stemZh": "这篇文章可能选自哪里？",
+          "optionsZh": {
+            "A": "一篇报道。",
+            "B": "一张海报。",
+            "C": "一部小说。",
+            "D": "一个网站。"
           }
         }
       ],
@@ -1736,6 +1771,13 @@ window.JINAN_PAPERS.push({
               "raise v. 筹集（钱款）",
               "million num. 百万"
             ]
+          },
+          "stemZh": "Zhu Shangyan 的义卖筹集了多少钱？",
+          "optionsZh": {
+            "A": "15,000 元。",
+            "B": "40,000 元。",
+            "C": "50,000 元。",
+            "D": "100,000 元。"
           }
         },
         {
@@ -1772,6 +1814,13 @@ window.JINAN_PAPERS.push({
               "café n. 咖啡馆",
               "situation n. 处境"
             ]
+          },
+          "stemZh": "是什么让 Zhu 产生了帮助流浪动物的想法？",
+          "optionsZh": {
+            "A": "那次义卖。",
+            "B": "去一家咖啡馆的那次经历。",
+            "C": "学校的那个项目。",
+            "D": "SSAPA 的那次演讲。"
           }
         },
         {
@@ -1808,6 +1857,13 @@ window.JINAN_PAPERS.push({
               "shy adj. 害羞的",
               "lonely adj. 孤独的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述 Zhu？",
+          "optionsZh": {
+            "A": "积极但害羞。",
+            "B": "受欢迎但懒惰。",
+            "C": "善良又乐于助人。",
+            "D": "安静又孤独。"
           }
         },
         {
@@ -1845,6 +1901,13 @@ window.JINAN_PAPERS.push({
               "practical adj. 实践的；实际的",
               "valuable adj. 宝贵的"
             ]
+          },
+          "stemZh": "从第 4 段中 Zhu 说的话，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "她打算不再帮助动物了。",
+            "B": "她和她的团队一起度过空闲时间。",
+            "C": "实践经验也很宝贵。",
+            "D": "课本对团队合作很重要。"
           }
         },
         {
@@ -1881,6 +1944,13 @@ window.JINAN_PAPERS.push({
               "stray adj. 流浪的",
               "at risk 处于危险中"
             ]
+          },
+          "stemZh": "这篇文章的主要目的是什么？",
+          "optionsZh": {
+            "A": "介绍让宠物保持健康的方法。",
+            "B": "描述流浪动物面临的危险。",
+            "C": "分享一名青少年的特别冒险经历。",
+            "D": "呼吁人们关爱流浪动物。"
           }
         }
       ],
@@ -2420,6 +2490,13 @@ window.JINAN_PAPERS.push({
               "Africa n. 非洲",
               "far from 远离"
             ]
+          },
+          "stemZh": "撒哈拉之眼在哪里？",
+          "optionsZh": {
+            "A": "在非洲的一片沙漠里。",
+            "B": "在一座高山上。",
+            "C": "在一个大湖附近。",
+            "D": "在亚洲的一座大城市里。"
           }
         },
         {
@@ -2456,7 +2533,8 @@ window.JINAN_PAPERS.push({
               "leave ... behind 留下",
               "over time 随着时间的推移"
             ]
-          }
+          },
+          "stemZh": "哪一个顺序正确地展示了撒哈拉之眼的形成过程？a. 风和雨冲走了软的岩石。b. 沙子下面的地面隆起。c. 硬岩石形成了美丽的圆环。"
         },
         {
           "id": "33",
@@ -2492,6 +2570,13 @@ window.JINAN_PAPERS.push({
               "careless adj. 粗心的",
               "what's worse 更糟糕的是"
             ]
+          },
+          "stemZh": "第 3 段中画线词 damage 是什么意思？",
+          "optionsZh": {
+            "A": "清洁；打扫。",
+            "B": "隐藏；躲藏。",
+            "C": "破坏；毁坏。",
+            "D": "画；绘制。"
           }
         },
         {
@@ -2528,6 +2613,13 @@ window.JINAN_PAPERS.push({
               "layer n. 层",
               "protect v. 保护"
             ]
+          },
+          "stemZh": "对游客来说，最重要的事情是什么？",
+          "optionsZh": {
+            "A": "遵守规定并保护岩层。",
+            "B": "帮忙在沙漠地区周围修路。",
+            "C": "学习研究保护岩石的方法。",
+            "D": "努力建立更多新的游客中心。"
           }
         },
         {
@@ -2563,6 +2655,13 @@ window.JINAN_PAPERS.push({
               "natural wonder 自然奇观",
               "title n. 标题"
             ]
+          },
+          "stemZh": "哪一项可以作为这篇文章合适的标题？",
+          "optionsZh": {
+            "A": "安全游览沙漠的方法。",
+            "B": "世界各地的伟大奇观。",
+            "C": "非洲沙漠中的巨石。",
+            "D": "神奇的撒哈拉之眼。"
           }
         }
       ],
@@ -2963,6 +3062,13 @@ window.JINAN_PAPERS.push({
               "educational adj. 教育的",
               "match v. 与……相配"
             ]
+          },
+          "stemZh": "在这项研究中，研究人员首先做了什么？",
+          "optionsZh": {
+            "A": "他们查看了视频在网上的点赞数。",
+            "B": "他们匹配了不同的手势。",
+            "C": "他们请 1,600 人观看视频。",
+            "D": "他们用人工智能研究了 2,000 多个 TED 演讲。"
           }
         },
         {
@@ -2999,6 +3105,13 @@ window.JINAN_PAPERS.push({
               "increase v. 增长",
               "example n. 例子"
             ]
+          },
+          "stemZh": "第 3 段主要是如何展开的？",
+          "optionsZh": {
+            "A": "通过列举数字。",
+            "B": "通过给出理由。",
+            "C": "通过举例子。",
+            "D": "通过提出问题。"
           }
         },
         {
@@ -3035,6 +3148,13 @@ window.JINAN_PAPERS.push({
               "turn ... into ... 把……变成……",
               "thought n. 想法"
             ]
+          },
+          "stemZh": "第 4 段中的 They 指的是什么？",
+          "optionsZh": {
+            "A": "想法。",
+            "B": "变化。",
+            "C": "信息。",
+            "D": "手势。"
           }
         },
         {
@@ -3071,6 +3191,13 @@ window.JINAN_PAPERS.push({
               "improve v. 改善；提高",
               "speech n. 演讲"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "恰当的手势能让演讲更出色。",
+            "B": "人工智能帮助人们做出更好的演讲。",
+            "C": "听众需要学习肢体语言。",
+            "D": "人们如何快速理解演讲。"
           }
         },
         {
@@ -3107,6 +3234,13 @@ window.JINAN_PAPERS.push({
               "public speaking 公开演讲",
               "useless adj. 无用的"
             ]
+          },
+          "stemZh": "作者认为手势怎么样？",
+          "optionsZh": {
+            "A": "它们在交流中毫无用处。",
+            "B": "它们比言语更重要。",
+            "C": "它们对公开演讲很有帮助。",
+            "D": "它们对人们来说很难学。"
           }
         }
       ],
@@ -3148,31 +3282,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Try picking up a book!"
+          "text": "Try picking up a book!",
+          "zh": "试着拿起一本书来读吧！"
         },
         {
           "key": "B",
-          "text": "Drink a cup of warm milk!"
+          "text": "Drink a cup of warm milk!",
+          "zh": "喝一杯热牛奶吧！"
         },
         {
           "key": "C",
-          "text": "It can also make your mind active and creative."
+          "text": "It can also make your mind active and creative.",
+          "zh": "它还能让你的头脑变得活跃、富有创造力。"
         },
         {
           "key": "D",
-          "text": "At the same time, a good book can calm your mind."
+          "text": "At the same time, a good book can calm your mind.",
+          "zh": "与此同时，一本好书能让你的头脑平静下来。"
         },
         {
           "key": "E",
-          "text": "After one week, 42% of the readers said they slept better!"
+          "text": "After one week, 42% of the readers said they slept better!",
+          "zh": "一周后，42% 的阅读者说他们睡得更好了！"
         },
         {
           "key": "F",
-          "text": "Another group of participants was told not to read in bed."
+          "text": "Another group of participants was told not to read in bed.",
+          "zh": "另一组参与者则被告知不要在床上读书。"
         },
         {
           "key": "G",
-          "text": "Therefore, for the best sleep, try reading and choose physical books!"
+          "text": "Therefore, for the best sleep, try reading and choose physical books!",
+          "zh": "因此，为了获得最好的睡眠，试着阅读吧，并且要选择纸质书！"
         }
       ],
       "translation": [
@@ -3931,6 +4072,13 @@ window.JINAN_PAPERS.push({
               "just now 刚才",
               "How about doing sth.? 做某事怎么样？"
             ]
+          },
+          "stemZh": "补全第 46 处对话（Li Ming：知道。我们刚才还在谈论这件事呢。______）：",
+          "optionsZh": {
+            "A": "班会在哪里开？",
+            "B": "我们可以一起走吗？",
+            "C": "谁来当主持人？",
+            "D": "你有什么想法吗？"
           }
         },
         {
@@ -3966,6 +4114,13 @@ window.JINAN_PAPERS.push({
               "believe v. 相信",
               "play the erhu 拉二胡"
             ]
+          },
+          "stemZh": "补全第 47 处对话（Li Ming：______我喜欢唱歌，而且……）：",
+          "optionsZh": {
+            "A": "听起来很棒。",
+            "B": "我不这么认为。",
+            "C": "给你。",
+            "D": "恐怕不行。"
           }
         },
         {
@@ -4001,6 +4156,13 @@ window.JINAN_PAPERS.push({
               "perform v. 表演",
               "kung fu 功夫"
             ]
+          },
+          "stemZh": "补全第 48 处对话（Li Ming：太了不起了！______ Fu Xing：每周五下午。）：",
+          "optionsZh": {
+            "A": "你能教我们唱歌吗？",
+            "B": "你上周写了一个故事吗？",
+            "C": "你们多久练一次功夫？",
+            "D": "演出会持续多长时间？"
           }
         },
         {
@@ -4036,6 +4198,13 @@ window.JINAN_PAPERS.push({
               "play n. 戏剧；短剧",
               "give up 放弃"
             ]
+          },
+          "stemZh": "补全第 49 处对话（Fu Xing：______我们有这么多优秀的同学！）：",
+          "optionsZh": {
+            "A": "那一定会很有趣。",
+            "B": "这太难学了。",
+            "C": "我们不得不放弃它。",
+            "D": "没有人喜欢这个计划。"
           }
         },
         {
@@ -4071,6 +4240,13 @@ window.JINAN_PAPERS.push({
               "No problem. 没问题。",
               "gym n. 体育馆"
             ]
+          },
+          "stemZh": "补全第 50 处对话（Fu Xing：______到时候见。）：",
+          "optionsZh": {
+            "A": "没错。",
+            "B": "没问题。",
+            "C": "不客气。",
+            "D": "我不知道。"
           }
         }
       ],
@@ -4593,6 +4769,13 @@ window.JINAN_PAPERS.push({
               "retire from 从……退休",
               "gardening n. 园艺"
             ]
+          },
+          "stemZh": "第 51 空：从医院退休后，她大部分时间都在她的______里干活。",
+          "optionsZh": {
+            "A": "公园",
+            "B": "院子；庭院",
+            "C": "房子",
+            "D": "农场"
           }
         },
         {
@@ -4629,6 +4812,13 @@ window.JINAN_PAPERS.push({
               "seed n. 种子",
               "year after year 年复一年"
             ]
+          },
+          "stemZh": "第 52 空：年复一年，每到春天，她都会播下种子，然后______美丽的花朵。",
+          "optionsZh": {
+            "A": "创造；创作",
+            "B": "设计",
+            "C": "欣赏；享受",
+            "D": "订购；命令"
           }
         },
         {
@@ -4664,6 +4854,13 @@ window.JINAN_PAPERS.push({
               "get busy doing sth. 忙于做某事",
               "harvest v. 收获"
             ]
+          },
+          "stemZh": "第 53 空：秋天到来时，她就忙着收获果实、收集掉落的______。",
+          "optionsZh": {
+            "A": "叶子（leaf 的复数）",
+            "B": "树（tree 的复数）",
+            "C": "根（root 的复数）",
+            "D": "草"
           }
         },
         {
@@ -4700,6 +4897,13 @@ window.JINAN_PAPERS.push({
               "work of art 艺术品",
               "living adj. 活的"
             ]
+          },
+          "stemZh": "第 54 空：在她的精心照料下，院子变成了一件随着每个季节而______的“活的艺术品”。",
+          "optionsZh": {
+            "A": "出现",
+            "B": "生长；变得",
+            "C": "停留；保持",
+            "D": "变化；改变"
           }
         },
         {
@@ -4735,6 +4939,13 @@ window.JINAN_PAPERS.push({
               "meet with 遇到",
               "not always 并不总是"
             ]
+          },
+          "stemZh": "第 55 空：然而，园艺并不总是那么容易，我奶奶也会遇到______。",
+          "optionsZh": {
+            "A": "惊喜；意想不到的事（surprise 的复数）",
+            "B": "乐事；快乐（pleasure 的复数）",
+            "C": "困难（difficulty 的复数）",
+            "D": "秘密（secret 的复数）"
           }
         },
         {
@@ -4770,6 +4981,13 @@ window.JINAN_PAPERS.push({
               "almost adv. 几乎",
               "search online 上网搜索"
             ]
+          },
+          "stemZh": "第 56 空：我奶奶几乎试过了______：她读园艺书、上网搜索，甚至对着树说话、唱歌。",
+          "optionsZh": {
+            "A": "没有什么；什么也没有",
+            "B": "一切；所有事情",
+            "C": "某事；某物",
+            "D": "任何事；任何东西"
           }
         },
         {
@@ -4805,6 +5023,13 @@ window.JINAN_PAPERS.push({
               "sing to 对……唱歌",
               "even adv. 甚至"
             ]
+          },
+          "stemZh": "第 57 空：……甚至对着树______、唱歌。",
+          "optionsZh": {
+            "A": "说话；交谈（talk 的过去式）",
+            "B": "走；散步（walk 的过去式）",
+            "C": "骑（ride 的过去式）",
+            "D": "使用（use 的过去式）"
           }
         },
         {
@@ -4840,6 +5065,13 @@ window.JINAN_PAPERS.push({
               "ask sb. for help 向某人求助",
               "expert n. 专家"
             ]
+          },
+          "stemZh": "第 58 空：可是都不管用。______，奶奶向她的朋友、一位专家 Jamie 求助。",
+          "optionsZh": {
+            "A": "突然",
+            "B": "实际上；事实上",
+            "C": "通常",
+            "D": "最后；终于"
           }
         },
         {
@@ -4876,6 +5108,13 @@ window.JINAN_PAPERS.push({
               "root n. 根",
               "stimulate v. 刺激"
             ]
+          },
+          "stemZh": "第 59 空：“也许你应该敲打树的______来刺激它的根部。”Jamie 说。",
+          "optionsZh": {
+            "A": "顶部",
+            "B": "中间",
+            "C": "底部",
+            "D": "中心"
           }
         },
         {
@@ -4911,6 +5150,13 @@ window.JINAN_PAPERS.push({
               "have a try 试一试",
               "strange adj. 奇怪的"
             ]
+          },
+          "stemZh": "第 60 空：但她______试一试。",
+          "optionsZh": {
+            "A": "害怕；担心（fear 的过去式）",
+            "B": "决定（decide 的过去式）",
+            "C": "忘记（forget 的过去式）",
+            "D": "拒绝（refuse 的过去式）"
           }
         },
         {
@@ -4946,6 +5192,13 @@ window.JINAN_PAPERS.push({
               "crazy adj. 疯狂的",
               "neighbour n. 邻居"
             ]
+          },
+          "stemZh": "第 61 空：然而，奶奶没有______，每天都这样做。",
+          "optionsZh": {
+            "A": "搬出去",
+            "B": "逃跑",
+            "C": "齐心协力",
+            "D": "放弃"
           }
         },
         {
@@ -4981,6 +5234,13 @@ window.JINAN_PAPERS.push({
               "begin to do sth. 开始做某事",
               "branch n. 树枝"
             ]
+          },
+          "stemZh": "第 62 空：花朵开始在苹果树上______，到了秋天，它的树枝上已经果实累累。",
+          "optionsZh": {
+            "A": "生长",
+            "B": "落下；掉下",
+            "C": "摇动；颤抖",
+            "D": "返回；归还"
           }
         },
         {
@@ -5016,6 +5276,13 @@ window.JINAN_PAPERS.push({
               "branch n. 树枝",
               "fruit n. 果实"
             ]
+          },
+          "stemZh": "第 63 空：……到了秋天，它的树枝______果实而沉甸甸的。",
+          "optionsZh": {
+            "A": "进入；到……里",
+            "B": "从；来自",
+            "C": "带有；因为",
+            "D": "在……上方"
           }
         },
         {
@@ -5051,6 +5318,13 @@ window.JINAN_PAPERS.push({
               "go through 经历",
               "hard time 艰难时期"
             ]
+          },
+          "stemZh": "第 64 空：如今，______我们经历艰难的时期，奶奶就会讲起她那棵苹果树的故事。",
+          "optionsZh": {
+            "A": "无论在哪里",
+            "B": "每当；无论何时",
+            "C": "无论什么",
+            "D": "无论是谁"
           }
         },
         {
@@ -5086,6 +5360,13 @@ window.JINAN_PAPERS.push({
               "face v. 面对",
               "challenge n. 挑战"
             ]
+          },
+          "stemZh": "第 65 空：她说，就像那棵树一样，我们有时也必须面对挑战，才能变得______。",
+          "optionsZh": {
+            "A": "更强壮的；更强大的（strong 的比较级）",
+            "B": "更高的（tall 的比较级）",
+            "C": "更大的（big 的比较级）",
+            "D": "更弱的（weak 的比较级）"
           }
         }
       ],

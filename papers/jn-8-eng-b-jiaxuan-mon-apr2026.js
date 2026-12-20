@@ -1067,6 +1067,13 @@ window.JINAN_PAPERS.push({
               "a full month 整整一个月",
               "date n. 日期"
             ]
+          },
+          "stemZh": "哪项赛事持续的时间最短？",
+          "optionsZh": {
+            "A": "上海青少年运动周",
+            "B": "成都世界运动会",
+            "C": "沙漠探险挑战赛",
+            "D": "全国传统运动会"
           }
         },
         {
@@ -1102,7 +1109,8 @@ window.JINAN_PAPERS.push({
               "athlete n. 运动员",
               "take part in 参加"
             ]
-          }
+          },
+          "stemZh": "预计有多少参赛者参加成都世界运动会？"
         },
         {
           "id": "23",
@@ -1137,6 +1145,13 @@ window.JINAN_PAPERS.push({
               "ancient adj. 古代的",
               "include v. 包括"
             ]
+          },
+          "stemZh": "全国传统运动会的特别之处是什么？",
+          "optionsZh": {
+            "A": "免费的训练课程。",
+            "B": "飞盘和拔河。",
+            "C": "中国古代体育项目。",
+            "D": "野外生存技能比赛。"
           }
         },
         {
@@ -1172,6 +1187,13 @@ window.JINAN_PAPERS.push({
               "be designed for 为……设计",
               "focus on 关注；集中于"
             ]
+          },
+          "stemZh": "关于文中提到的这些赛事，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "它们都在同一个城市举行。",
+            "B": "它们是按时间顺序列出的。",
+            "C": "它们只是为成年人设计的。",
+            "D": "它们只关注现代体育项目。"
           }
         },
         {
@@ -1207,6 +1229,13 @@ window.JINAN_PAPERS.push({
               "travel guide 旅游指南",
               "magazine n. 杂志"
             ]
+          },
+          "stemZh": "这篇文章最可能出自哪里？",
+          "optionsZh": {
+            "A": "一张关于体育赛事和活动的海报。",
+            "B": "一本关于沙漠探险的旅游指南。",
+            "C": "一本关于未来机器人的科学杂志。",
+            "D": "一本关于中国古代的历史书。"
           }
         }
       ],
@@ -1574,7 +1603,8 @@ window.JINAN_PAPERS.push({
               "brush n. 毛笔",
               "patience n. 耐心"
             ]
-          }
+          },
+          "stemZh": "根据短文，下列事件的正确顺序是什么？\na. 练习写“永”字。\nb. 学习如何正确地握毛笔。\nc. 写表示“耐心”的那个字。\nd. 在报纸上练习基本笔画。"
         },
         {
           "id": "27",
@@ -1609,6 +1639,13 @@ window.JINAN_PAPERS.push({
               "stroke n. 笔画",
               "beginner n. 初学者"
             ]
+          },
+          "stemZh": "爷爷为什么选“永”字让作者练习？",
+          "optionsZh": {
+            "A": "因为这是他最喜欢的字。",
+            "B": "因为它对初学者来说非常简单。",
+            "C": "因为它包含八种基本笔画。",
+            "D": "因为它是最常用的字。"
           }
         },
         {
@@ -1644,6 +1681,13 @@ window.JINAN_PAPERS.push({
               "skill n. 技能",
               "strict adj. 严格的"
             ]
+          },
+          "stemZh": "从短文中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "作者学到的不仅仅是写字技巧。",
+            "B": "爷爷对书法要求太严格了。",
+            "C": "作者的书法达到了最高水平。",
+            "D": "书法只关乎把字写得漂亮。"
           }
         },
         {
@@ -1679,6 +1723,13 @@ window.JINAN_PAPERS.push({
               "speed n. 速度",
               "strength n. 力量"
             ]
+          },
+          "stemZh": "根据短文，下列哪项陈述是正确的？",
+          "optionsZh": {
+            "A": "作者一开始认为书法很难。",
+            "B": "作者回家后，他的爸爸教他书法。",
+            "C": "作者写“耐”字时，笔画是完美的。",
+            "D": "作者懂得了冷静的头脑比速度更重要。"
           }
         },
         {
@@ -1714,6 +1765,13 @@ window.JINAN_PAPERS.push({
               "in time 最终；迟早",
               "judge v. 评判"
             ]
+          },
+          "stemZh": "从作者的经历中我们可以学到什么？",
+          "optionsZh": {
+            "A": "独木不成林。",
+            "B": "积习难改。",
+            "C": "要有耐心，一切都会适时到来。",
+            "D": "不要以貌取人。"
           }
         }
       ],
@@ -2198,6 +2256,13 @@ window.JINAN_PAPERS.push({
               "size n. 大小；面积",
               "terrible adj. 可怕的；糟糕的"
             ]
+          },
+          "stemZh": "第 1 段提到意大利的面积是为了说明________。",
+          "optionsZh": {
+            "A": "我们为什么需要森林。",
+            "B": "一场灾难蔓延到了哪里。",
+            "C": "什么是气候变化。",
+            "D": "森林损失有多么严重。"
           }
         },
         {
@@ -2233,6 +2298,13 @@ window.JINAN_PAPERS.push({
               "rainforest n. 雨林",
               "wildfire n. 野火"
             ]
+          },
+          "stemZh": "下列哪一项可以填入第 2 段的“▲”处？",
+          "optionsZh": {
+            "A": "耕种是一个原因。",
+            "B": "以巴西为例。",
+            "C": "野火被扑灭了。",
+            "D": "仔细阅读这份报告。"
           }
         },
         {
@@ -2268,6 +2340,13 @@ window.JINAN_PAPERS.push({
               "situation n. 情况",
               "double v. 翻一番"
             ]
+          },
+          "stemZh": "第 3 段中画线词 severe 是什么意思？",
+          "optionsZh": {
+            "A": "严重的。",
+            "B": "无聊的。",
+            "C": "平衡的。",
+            "D": "积极的。"
           }
         },
         {
@@ -2303,6 +2382,13 @@ window.JINAN_PAPERS.push({
               "support n. 支持",
               "teamwork n. 团队合作"
             ]
+          },
+          "stemZh": "2024 年中国森林面积增长的原因是什么？",
+          "optionsZh": {
+            "A": "充足的土地。",
+            "B": "良好的天气。",
+            "C": "良好的团队合作。",
+            "D": "绿色科技。"
           }
         },
         {
@@ -2338,6 +2424,13 @@ window.JINAN_PAPERS.push({
               "rapidly adv. 迅速地",
               "pollution n. 污染"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "雨林变大了",
+            "B": "农田面积迅速增长",
+            "C": "森林火灾造成了污染",
+            "D": "森林损失令世界担忧"
           }
         }
       ],
@@ -2807,6 +2900,13 @@ window.JINAN_PAPERS.push({
               "overweight adj. 超重的",
               "obese adj. 肥胖的"
             ]
+          },
+          "stemZh": "这个国际研究团队预测了什么？",
+          "optionsZh": {
+            "A": "到 2050 年，中国将有 6.8 亿人口。",
+            "B": "到 2050 年，中国将有 6.3 亿超重和肥胖的人。",
+            "C": "到 2050 年，中国将采取行动应对肥胖问题。",
+            "D": "到 2050 年，肥胖问题将在中国完全消失。"
           }
         },
         {
@@ -2842,6 +2942,13 @@ window.JINAN_PAPERS.push({
               "clinic n. 门诊；诊所",
               "lose weight 减肥"
             ]
+          },
+          "stemZh": "根据雷海潮的说法，“体重管理门诊”的目的是什么？",
+          "optionsZh": {
+            "A": "帮助患者安全地减重，过上更健康的生活。",
+            "B": "为慢性病提供医疗治疗。",
+            "C": "为肥胖研究打造专业的医院平台。",
+            "D": "增加医生和护士的数量。"
           }
         },
         {
@@ -2877,6 +2984,13 @@ window.JINAN_PAPERS.push({
               "depend on 依赖",
               "stay up late 熬夜"
             ]
+          },
+          "stemZh": "第三段主要讲了什么？",
+          "optionsZh": {
+            "A": "中国肥胖问题迅速加剧的原因。",
+            "B": "肥胖与慢性病之间的联系。",
+            "C": "错误减肥方法的危害。",
+            "D": "新的体重管理计划的细节。"
           }
         },
         {
@@ -2912,6 +3026,13 @@ window.JINAN_PAPERS.push({
               "be considered (as) 被认为是",
               "kilogram n. 公斤"
             ]
+          },
+          "stemZh": "一名男子身高 175 厘米，体重 70 公斤。根据文章，我们大概可以推断出________。",
+          "optionsZh": {
+            "A": "他患心脏病的风险很高",
+            "B": "他的 BMI 低于 24，患慢性病的风险较低",
+            "C": "他很肥胖，需要到门诊治疗",
+            "D": "他必须到体重门诊复诊"
           }
         },
         {
@@ -2947,6 +3068,13 @@ window.JINAN_PAPERS.push({
               "show up 露面；出现",
               "public education 公众教育"
             ]
+          },
+          "stemZh": "我们可以做些什么来帮助解决患者复诊的问题？",
+          "optionsZh": {
+            "A": "建更多更便宜的门诊和医院。",
+            "B": "邀请更多经验丰富的医生。",
+            "C": "开设更多关于健康的公共课程。",
+            "D": "给贫困地区提供更多资金。"
           }
         }
       ],
@@ -2988,31 +3116,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Whatever advice they give, one thing is true."
+          "text": "Whatever advice they give, one thing is true.",
+          "zh": "无论谚语给出什么样的建议，有一点是确定的。"
         },
         {
           "key": "B",
-          "text": "People use the same proverb in different situations."
+          "text": "People use the same proverb in different situations.",
+          "zh": "人们在不同的情境中使用同一条谚语。"
         },
         {
           "key": "C",
-          "text": "We often find that there are similar proverbs across cultures."
+          "text": "We often find that there are similar proverbs across cultures.",
+          "zh": "我们常常发现，不同的文化中有相似的谚语。"
         },
         {
           "key": "D",
-          "text": "When we need help, we can read proverbs from around the world."
+          "text": "When we need help, we can read proverbs from around the world.",
+          "zh": "当我们需要帮助时，我们可以读一读世界各地的谚语。"
         },
         {
           "key": "E",
-          "text": "The English proverb \"A rolling stone gathers no moss.\" is one example."
+          "text": "The English proverb \"A rolling stone gathers no moss.\" is one example.",
+          "zh": "英语谚语“滚石不生苔”就是一个例子。"
         },
         {
           "key": "F",
-          "text": "Others think that the proverb is a warning for people who never do anything:"
+          "text": "Others think that the proverb is a warning for people who never do anything:",
+          "zh": "另一些人则认为，这条谚语是在告诫那些什么都不做的人："
         },
         {
           "key": "G",
-          "text": "Proverbs are short sayings about life that are passed on from generation to generation."
+          "text": "Proverbs are short sayings about life that are passed on from generation to generation.",
+          "zh": "谚语是关于生活的简短说法，一代一代地流传下来。"
         }
       ],
       "translation": [
@@ -3699,6 +3834,13 @@ window.JINAN_PAPERS.push({
               "What's up? 怎么了？",
               "tired adj. 疲倦的"
             ]
+          },
+          "stemZh": "第 46 空：A：嗨，Lisa。你看起来很累。______",
+          "optionsZh": {
+            "A": "怎么了？",
+            "B": "你多大了？",
+            "C": "你要去哪里？",
+            "D": "你喜欢运动吗？"
           }
         },
         {
@@ -3733,6 +3875,13 @@ window.JINAN_PAPERS.push({
               "be busy doing 忙于做某事",
               "prepare for 为……做准备"
             ]
+          },
+          "stemZh": "第 47 空：A：听你这么说我很难过。______",
+          "optionsZh": {
+            "A": "你是怎么到这儿的？",
+            "B": "我能帮你什么？",
+            "C": "你在忙什么呢？",
+            "D": "你完成作业了吗？"
           }
         },
         {
@@ -3768,6 +3917,13 @@ window.JINAN_PAPERS.push({
               "relax v. 放松",
               "I'm afraid ... 恐怕……"
             ]
+          },
+          "stemZh": "第 48 空：A：______也许你应该试着放松一下。",
+          "optionsZh": {
+            "A": "祝你好运。",
+            "B": "别紧张。",
+            "C": "我希望如此。",
+            "D": "现在太晚了。"
           }
         },
         {
@@ -3802,6 +3958,13 @@ window.JINAN_PAPERS.push({
               "else adv. 其他的；别的",
               "take a walk 散步"
             ]
+          },
+          "stemZh": "第 49 空：B：我还能做些什么来放松呢？A：______",
+          "optionsZh": {
+            "A": "你可以看场电影。",
+            "B": "也许你应该多睡会儿。",
+            "C": "你也可以去散散步。",
+            "D": "你需要打扫你的房间。"
           }
         },
         {
@@ -3836,6 +3999,13 @@ window.JINAN_PAPERS.push({
               "Let's ... 让我们……吧",
               "I'd love to ... 我很愿意……"
             ]
+          },
+          "stemZh": "第 50 空：A：是的，那里很美。______",
+          "optionsZh": {
+            "A": "我很乐意。",
+            "B": "你能做到的。",
+            "C": "那里离这儿很远。",
+            "D": "我们一起去吧。"
           }
         }
       ],
@@ -4228,6 +4398,13 @@ window.JINAN_PAPERS.push({
               "swimmer n. 游泳者",
               "take risks 冒险"
             ]
+          },
+          "stemZh": "第 51 空：Kevin 是一名特别的______。",
+          "optionsZh": {
+            "A": "游泳者",
+            "B": "计划者；规划者",
+            "C": "运动员；选手",
+            "D": "工人；工作者"
           }
         },
         {
@@ -4262,6 +4439,13 @@ window.JINAN_PAPERS.push({
               "environmental adj. 环境的",
               "pay attention to 注意；关注"
             ]
+          },
+          "stemZh": "第 52 空：……因为他想让人们关注______问题。",
+          "optionsZh": {
+            "A": "健康的",
+            "B": "日常的",
+            "C": "有帮助的",
+            "D": "环境的"
           }
         },
         {
@@ -4296,6 +4480,13 @@ window.JINAN_PAPERS.push({
               "condition n. 状况",
               "in poor condition 状况很差"
             ]
+          },
+          "stemZh": "第 53 空：……他了解到地球处于______的状况。",
+          "optionsZh": {
+            "A": "正确的；合适的",
+            "B": "安全的",
+            "C": "糟糕的；贫穷的",
+            "D": "基本的"
           }
         },
         {
@@ -4331,6 +4522,13 @@ window.JINAN_PAPERS.push({
               "temperature n. 温度",
               "surface n. 表面"
             ]
+          },
+          "stemZh": "第 54 空：在过去的 100 年里，地球表面温度已经______了约 3.5℃。",
+          "optionsZh": {
+            "A": "下降（drop 的过去分词）",
+            "B": "花费（cost 的过去分词）",
+            "C": "保持（keep 的过去分词）",
+            "D": "上升（rise 的过去分词）"
           }
         },
         {
@@ -4365,6 +4563,13 @@ window.JINAN_PAPERS.push({
               "save v. 拯救；挽救",
               "worried adj. 担心的"
             ]
+          },
+          "stemZh": "第 55 空：他感到很担忧，他想要______地球。",
+          "optionsZh": {
+            "A": "拯救；节省",
+            "B": "离开",
+            "C": "找到",
+            "D": "分享"
           }
         },
         {
@@ -4400,6 +4605,13 @@ window.JINAN_PAPERS.push({
               "glacier n. 冰川",
               "melt v. 融化"
             ]
+          },
+          "stemZh": "第 56 空：……以______人们对正在融化的冰川的注意。",
+          "optionsZh": {
+            "A": "失去",
+            "B": "停止；阻止",
+            "C": "吸引（注意）；画",
+            "D": "制作；使"
           }
         },
         {
@@ -4435,6 +4647,13 @@ window.JINAN_PAPERS.push({
               "so ... that ... 如此……以至于……",
               "last adj. 最后的"
             ]
+          },
+          "stemZh": "第 57 空：……那次游泳太痛苦了，这将是他______一次在冷水中游泳。",
+          "optionsZh": {
+            "A": "最后的；上一个的",
+            "B": "伟大的；极好的",
+            "C": "免费的；自由的",
+            "D": "长的"
           }
         },
         {
@@ -4469,6 +4688,13 @@ window.JINAN_PAPERS.push({
               "decide to do 决定做某事",
               "form v. 形成"
             ]
+          },
+          "stemZh": "第 58 空：……他______再次去冷水中游泳。",
+          "optionsZh": {
+            "A": "讨厌（hate 的过去式）",
+            "B": "同意（agree 的过去式）",
+            "C": "学习（learn 的过去式）",
+            "D": "决定（decide 的过去式）"
           }
         },
         {
@@ -4503,6 +4729,13 @@ window.JINAN_PAPERS.push({
               "thin adj. 稀薄的；薄的",
               "breathe v. 呼吸"
             ]
+          },
+          "stemZh": "第 59 空：空气非常______，很难呼吸。",
+          "optionsZh": {
+            "A": "新鲜的",
+            "B": "稀薄的；薄的",
+            "C": "清澈的；晴朗的",
+            "D": "温暖的"
           }
         },
         {
@@ -4537,6 +4770,13 @@ window.JINAN_PAPERS.push({
               "successfully adv. 成功地",
               "experience n. 经历"
             ]
+          },
+          "stemZh": "第 60 空：______做完那件事之后，他在电视上向人们讲述了自己的经历。",
+          "optionsZh": {
+            "A": "突然地",
+            "B": "明智地",
+            "C": "成功地",
+            "D": "自然地"
           }
         },
         {
@@ -4571,6 +4811,13 @@ window.JINAN_PAPERS.push({
               "disappear v. 消失",
               "because of 因为；由于"
             ]
+          },
+          "stemZh": "第 61 空：……由于全球变暖，喜马拉雅山脉的冰川正在______……",
+          "optionsZh": {
+            "A": "消失（-ing 形式）",
+            "B": "增加（-ing 形式）",
+            "C": "发展（-ing 形式）",
+            "D": "举起；抬起（-ing 形式）"
           }
         },
         {
@@ -4605,6 +4852,13 @@ window.JINAN_PAPERS.push({
               "nearby adj. 附近的",
               "country n. 国家"
             ]
+          },
+          "stemZh": "第 62 空：……附近的______（如中国、印度和巴基斯坦）的人们可用的水更少了。",
+          "optionsZh": {
+            "A": "城市（city 的复数）",
+            "B": "国家（country 的复数）",
+            "C": "城镇（town 的复数）",
+            "D": "村庄（village 的复数）"
           }
         },
         {
@@ -4639,6 +4893,13 @@ window.JINAN_PAPERS.push({
               "lesson n. 教训；经验",
               "learn a lesson 吸取教训"
             ]
+          },
+          "stemZh": "第 63 空：从 Kevin 的故事中，我们学到了两个______。",
+          "optionsZh": {
+            "A": "选择（choice 的复数）",
+            "B": "报告（report 的复数）",
+            "C": "原因；理由（reason 的复数）",
+            "D": "教训；道理（lesson 的复数）"
           }
         },
         {
@@ -4673,6 +4934,13 @@ window.JINAN_PAPERS.push({
               "the way we live 我们的生活方式",
               "bright adj. 光明的"
             ]
+          },
+          "stemZh": "第 64 空：我们还明白了，______我们改变生活方式，我们能拥有光明的未来。",
+          "optionsZh": {
+            "A": "尽管；虽然",
+            "B": "所以；因此",
+            "C": "如果",
+            "D": "因为；自从"
           }
         },
         {
@@ -4707,6 +4975,13 @@ window.JINAN_PAPERS.push({
               "by doing sth 通过做某事",
               "lifestyle n. 生活方式"
             ]
+          },
+          "stemZh": "第 65 空：______保持简单的生活方式，我们能让世界变得更美好。",
+          "optionsZh": {
+            "A": "通过；凭借",
+            "B": "为了；对于",
+            "C": "到；向",
+            "D": "在……上"
           }
         }
       ],

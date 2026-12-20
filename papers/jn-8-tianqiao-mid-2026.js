@@ -70,6 +70,13 @@ window.JINAN_PAPERS.push({
               "science museum 科技馆",
               "theatre n. 剧院"
             ]
+          },
+          "stemZh": "他们要去哪里进行学校旅行？",
+          "optionsZh": {
+            "A": "去一个农场。",
+            "B": "去一座图书馆。",
+            "C": "去一座博物馆。",
+            "D": "去一家剧院。"
           }
         },
         {
@@ -105,6 +112,13 @@ window.JINAN_PAPERS.push({
               "instead adv. 代替",
               "film n. 电影"
             ]
+          },
+          "stemZh": "他们下午将做什么？",
+          "optionsZh": {
+            "A": "观看机器人展。",
+            "B": "野餐。",
+            "C": "观看 4D 太空电影。",
+            "D": "参观艺术展。"
           }
         },
         {
@@ -140,6 +154,13 @@ window.JINAN_PAPERS.push({
               "be closed for repairs 因维修而关闭",
               "repair n. 修理"
             ]
+          },
+          "stemZh": "学校为什么改变了旅行活动？",
+          "optionsZh": {
+            "A": "科技馆太远了。",
+            "B": "4D 电影不开放。",
+            "C": "学生们更喜欢历史博物馆。",
+            "D": "机器人展因维修而关闭。"
           }
         },
         {
@@ -175,6 +196,13 @@ window.JINAN_PAPERS.push({
               "introduction n. 介绍",
               "rule n. 规定"
             ]
+          },
+          "stemZh": "这篇短文主要是关于什么的？",
+          "optionsZh": {
+            "A": "对一座博物馆的介绍。",
+            "B": "一则学校旅行的通知。",
+            "C": "学校日常生活的新规定。",
+            "D": "不同种类的博物馆活动。"
           }
         },
         {
@@ -209,6 +237,13 @@ window.JINAN_PAPERS.push({
               "sign up 报名",
               "waiter n. 服务员"
             ]
+          },
+          "stemZh": "这篇短文可能是写给谁看的？",
+          "optionsZh": {
+            "A": "学生。",
+            "B": "家长。",
+            "C": "老师。",
+            "D": "服务员。"
           }
         }
       ],
@@ -559,6 +594,13 @@ window.JINAN_PAPERS.push({
               "tourist n. 游客",
               "island n. 岛"
             ]
+          },
+          "stemZh": "Huang Zixuan 暑假里做了什么？",
+          "optionsZh": {
+            "A": "他帮爸爸做家务。",
+            "B": "他为游客拍即印相片。",
+            "C": "他待在家里看书。",
+            "D": "他和朋友一起玩电脑游戏。"
           }
         },
         {
@@ -594,6 +636,13 @@ window.JINAN_PAPERS.push({
               "instead of 而不是",
               "cost v. 价钱为"
             ]
+          },
+          "stemZh": "他四张照片卖了多少钱？",
+          "optionsZh": {
+            "A": "18 元。",
+            "B": "30 元。",
+            "C": "58 元。",
+            "D": "60 元。"
           }
         },
         {
@@ -629,6 +678,13 @@ window.JINAN_PAPERS.push({
               "make money 赚钱",
               "toy n. 玩具"
             ]
+          },
+          "stemZh": "Huang 是怎样处理他那个夏天赚到的钱的？",
+          "optionsZh": {
+            "A": "他买了一台新相机。",
+            "B": "他把钱花在了电脑游戏上。",
+            "C": "他把所有的钱都给了年轻的游客。",
+            "D": "他的父母替他保管这笔钱，留着给他买玩具或学习用品。"
           }
         },
         {
@@ -664,6 +720,13 @@ window.JINAN_PAPERS.push({
               "walk up to 走近",
               "serve v. 为……服务"
             ]
+          },
+          "stemZh": "根据短文，我们可以了解到关于 Huang 的什么信息？",
+          "optionsZh": {
+            "A": "他很会做生意。",
+            "B": "他只为来自贵州的游客服务。",
+            "C": "他安静地等着游客来找他。",
+            "D": "他每天下午工作超过四个小时。"
           }
         },
         {
@@ -699,6 +762,13 @@ window.JINAN_PAPERS.push({
               "different adj. 与众不同的",
               "suitable adj. 合适的"
             ]
+          },
+          "stemZh": "哪一项可以作为这篇短文合适的标题？",
+          "optionsZh": {
+            "A": "一个热爱运动的男孩",
+            "B": "一台昂贵的相机",
+            "C": "一个特别的暑假",
+            "D": "如何拍即印相片"
           }
         }
       ],
@@ -1172,6 +1242,13 @@ window.JINAN_PAPERS.push({
               "idea n. 主意",
               "wheel n. 轮子；转盘"
             ]
+          },
+          "stemZh": "谁想出了家务转盘这个主意？",
+          "optionsZh": {
+            "A": "Hazel（人名）。",
+            "B": "Jono 和 Charlie。",
+            "C": "孩子们的妈妈。",
+            "D": "全家人。"
           }
         },
         {
@@ -1207,6 +1284,13 @@ window.JINAN_PAPERS.push({
               "glue v. 粘贴",
               "next to 在……旁边"
             ]
+          },
+          "stemZh": "家务转盘上有什么？",
+          "optionsZh": {
+            "A": "一些彩纸和剪刀。",
+            "B": "那副蓝色的洗碗手套。",
+            "C": "关于家务的趣事。",
+            "D": "孩子们的名字和各项家务。"
           }
         },
         {
@@ -1242,6 +1326,13 @@ window.JINAN_PAPERS.push({
               "glove n. 手套",
               "a pair of 一副"
             ]
+          },
+          "stemZh": "Hazel 洗碗时遇到了什么问题？",
+          "optionsZh": {
+            "A": "她讨厌打扫厨房。",
+            "B": "她的洗碗手套太大了。",
+            "C": "没有水可以洗碗。",
+            "D": "她找不到她的蓝色手套。"
           }
         },
         {
@@ -1278,6 +1369,13 @@ window.JINAN_PAPERS.push({
               "sort v. 分类整理",
               "balcony n. 阳台"
             ]
+          },
+          "stemZh": "最后一段中画线词 neatly 是什么意思？",
+          "optionsZh": {
+            "A": "整齐有序地。",
+            "B": "吵吵闹闹地。",
+            "C": "秘密地；偷偷地。",
+            "D": "快速地。"
           }
         },
         {
@@ -1313,6 +1411,13 @@ window.JINAN_PAPERS.push({
               "housework n. 家务",
               "communicate v. 沟通"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "适合青少年做的各种家务。",
+            "B": "孩子们为什么讨厌在家做家务。",
+            "C": "父母与孩子沟通的好方法。",
+            "D": "一个家务转盘改变了孩子们对家务的看法。"
           }
         }
       ],
@@ -1765,6 +1870,13 @@ window.JINAN_PAPERS.push({
               "insect n. 昆虫",
               "used to do 过去常常做"
             ]
+          },
+          "stemZh": "人们过去是怎样看待蜜蜂的？",
+          "optionsZh": {
+            "A": "它们聪明又爱玩。",
+            "B": "它们努力工作，但没有感情。",
+            "C": "它们喜欢在空闲时间玩球。",
+            "D": "它们有不同的生活习惯。"
           }
         },
         {
@@ -1800,6 +1912,13 @@ window.JINAN_PAPERS.push({
               "male adj. 雄性的",
               "female adj. 雌性的"
             ]
+          },
+          "stemZh": "哪一类蜜蜂玩球类游戏最积极？",
+          "optionsZh": {
+            "A": "年轻的雄蜂。",
+            "B": "年老的雄蜂。",
+            "C": "年轻的雌蜂。",
+            "D": "年老的雌蜂。"
           }
         },
         {
@@ -1835,6 +1954,13 @@ window.JINAN_PAPERS.push({
               "treat n. 美食",
               "period n. 一段时间"
             ]
+          },
+          "stemZh": "从那项 45 只蜜蜂参与的实验中，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "蜜蜂最喜欢甜食。",
+            "B": "所有蜜蜂的行为方式都一样。",
+            "C": "蜜蜂总是拒绝彩色的球。",
+            "D": "大多数蜜蜂需要时间放松。"
           }
         },
         {
@@ -1870,6 +1996,13 @@ window.JINAN_PAPERS.push({
               "lively adj. 有活力的",
               "smart adj. 聪明的"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "年长的蜜蜂滚球更积极。",
+            "B": "蜜蜂比猴子聪明。",
+            "C": "年轻的蜜蜂喜欢尝试新事物。",
+            "D": "科学家认为所有昆虫都会飞。"
           }
         },
         {
@@ -1906,6 +2039,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "common sense 常识"
             ]
+          },
+          "stemZh": "作者对这项新研究的态度是怎样的？",
+          "optionsZh": {
+            "A": "生气的。",
+            "B": "担忧的。",
+            "C": "积极的；肯定的。",
+            "D": "惊讶的。"
           }
         }
       ],
@@ -2394,31 +2534,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It takes lots of practice to paint well."
+          "text": "It takes lots of practice to paint well.",
+          "zh": "要画好需要大量的练习。"
         },
         {
           "key": "B",
-          "text": "Here are some interesting facts about it."
+          "text": "Here are some interesting facts about it.",
+          "zh": "下面是关于它的一些有趣的事实。"
         },
         {
           "key": "C",
-          "text": "Black ink is the most important for them."
+          "text": "Black ink is the most important for them.",
+          "zh": "黑墨对他们来说是最重要的。"
         },
         {
           "key": "D",
-          "text": "Most painters learn it from famous teachers."
+          "text": "Most painters learn it from famous teachers.",
+          "zh": "大多数画家是跟着名师学的。"
         },
         {
           "key": "E",
-          "text": "These natural things are the most popular subjects."
+          "text": "These natural things are the most popular subjects.",
+          "zh": "这些自然事物是最受欢迎的题材。"
         },
         {
           "key": "F",
-          "text": "Many students know a lot about Chinese paintings."
+          "text": "Many students know a lot about Chinese paintings.",
+          "zh": "许多学生对中国画了解很多。"
         },
         {
           "key": "G",
-          "text": "They also carry poems (诗篇) and wonderful stories behind them."
+          "text": "They also carry poems (诗篇) and wonderful stories behind them.",
+          "zh": "它们背后还承载着诗篇和精彩的故事。"
         }
       ],
       "questions": [
@@ -2969,6 +3116,12 @@ window.JINAN_PAPERS.push({
               "festival n. 节日",
               "weekend n. 周末"
             ]
+          },
+          "optionsZh": {
+            "A": "我去了一个葫芦节。",
+            "B": "天气很糟糕。",
+            "C": "我爸爸给我买了一辆新自行车。",
+            "D": "我妹妹没赶上火车。"
           }
         },
         {
@@ -3003,6 +3156,12 @@ window.JINAN_PAPERS.push({
               "sound v. 听起来",
               "festival n. 节日"
             ]
+          },
+          "optionsZh": {
+            "A": "食物怎么样？",
+            "B": "你在那里做了什么？",
+            "C": "那个节日是在哪里举办的？",
+            "D": "他们是什么时候回来的？"
           }
         },
         {
@@ -3038,6 +3197,12 @@ window.JINAN_PAPERS.push({
               "artist n. 艺术家",
               "art n. 艺术品"
             ]
+          },
+          "optionsZh": {
+            "A": "你在那里看到了什么？",
+            "B": "门票多少钱？",
+            "C": "你要待多久？",
+            "D": "你为什么喜欢葫芦？"
           }
         },
         {
@@ -3073,6 +3238,12 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物",
               "amazing adj. 令人惊奇的"
             ]
+          },
+          "optionsZh": {
+            "A": "你很了解他吗？",
+            "B": "你买了什么特别的东西吗？",
+            "C": "你还会再去那里吗？",
+            "D": "你能帮我做这件事吗？"
           }
         },
         {
@@ -3107,6 +3278,12 @@ window.JINAN_PAPERS.push({
               "share ... with ... 与……分享",
               "No problem. 没问题。"
             ]
+          },
+          "optionsZh": {
+            "A": "没错。",
+            "B": "非常感谢。",
+            "C": "旅途愉快。",
+            "D": "没问题。"
           }
         }
       ],
@@ -3345,6 +3522,13 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "flat n. 公寓"
             ]
+          },
+          "stemZh": "第 51 空：我第一次注意到他们______事情有困难，是在我去他们的公寓吃晚饭的时候。",
+          "optionsZh": {
+            "A": "改变（change 的 -ing 形式）",
+            "B": "记住；记得（remember 的 -ing 形式）",
+            "C": "阅读；读（read 的 -ing 形式）",
+            "D": "听见（hear 的 -ing 形式）"
           }
         },
         {
@@ -3379,6 +3563,13 @@ window.JINAN_PAPERS.push({
               "everyone pron. 每个人",
               "think much about 太在意"
             ]
+          },
+          "stemZh": "第 52 空：______有时都会忘事，所以我当时并没有太在意。",
+          "optionsZh": {
+            "A": "每个人",
+            "B": "某人；有人",
+            "C": "任何人",
+            "D": "没有人"
           }
         },
         {
@@ -3414,6 +3605,13 @@ window.JINAN_PAPERS.push({
               "station n. 车站",
               "meeting place 会面地点"
             ]
+          },
+          "stemZh": "第 53 空：我们告诉爷爷在车站______我们，可是我们（54）之后，他和奶奶却不在那儿。",
+          "optionsZh": {
+            "A": "给……打电话；称呼",
+            "B": "拜访；参观",
+            "C": "和……会面；迎接",
+            "D": "忘记"
           }
         },
         {
@@ -3449,6 +3647,13 @@ window.JINAN_PAPERS.push({
               "arrive v. 到达",
               "journey n. 旅程"
             ]
+          },
+          "stemZh": "第 54 空：我们告诉爷爷在车站和我们会合，可是在我们______之后，他和奶奶却不在那儿。",
+          "optionsZh": {
+            "A": "行动；行为",
+            "B": "到达；到来",
+            "C": "旅程；旅行",
+            "D": "想法；思想"
           }
         },
         {
@@ -3483,6 +3688,13 @@ window.JINAN_PAPERS.push({
               "forget about 忘记",
               "meeting place 会面地点"
             ]
+          },
+          "stemZh": "第 55 空：他们知道我们要一起吃晚饭，______他们忘了碰面的地点。",
+          "optionsZh": {
+            "A": "所以；因此",
+            "B": "和；而且",
+            "C": "如果；是否",
+            "D": "但是"
           }
         },
         {
@@ -3518,6 +3730,13 @@ window.JINAN_PAPERS.push({
               "improve v. 提高",
               "memory n. 记忆力"
             ]
+          },
+          "stemZh": "第 56 空：于是我开始思考______帮助爷爷奶奶提高记忆力。",
+          "optionsZh": {
+            "A": "如何；怎样",
+            "B": "何时；什么时候",
+            "C": "什么",
+            "D": "为什么"
           }
         },
         {
@@ -3552,6 +3771,13 @@ window.JINAN_PAPERS.push({
               "although conj. 尽管",
               "list v. 列出"
             ]
+          },
+          "stemZh": "第 57 空：______我的记性很好，我每晚睡觉前都会把第二天要带到学校的东西列出来。",
+          "optionsZh": {
+            "A": "因为（连词）；为了",
+            "B": "尽管；虽然",
+            "C": "因为",
+            "D": "然而；但是"
           }
         },
         {
@@ -3586,6 +3812,13 @@ window.JINAN_PAPERS.push({
               "habit n. 习惯",
               "stop sb. from doing sth. 阻止某人做某事"
             ]
+          },
+          "stemZh": "第 58 空：这是一个能防止我忘记任何东西的好______。",
+          "optionsZh": {
+            "A": "计划",
+            "B": "规则；规定",
+            "C": "习惯",
+            "D": "观点；意见"
           }
         },
         {
@@ -3621,6 +3854,13 @@ window.JINAN_PAPERS.push({
               "information n. 信息",
               "share v. 分享"
             ]
+          },
+          "stemZh": "第 59 空：所以我让爷爷奶奶______重要的事情，并且互相分享信息。",
+          "optionsZh": {
+            "A": "查阅；查找",
+            "B": "写下；记下",
+            "C": "拿出；取出",
+            "D": "搜寻；寻找"
           }
         },
         {
@@ -3655,6 +3895,13 @@ window.JINAN_PAPERS.push({
               "by doing sth. 通过做某事",
               "each other 互相"
             ]
+          },
+          "stemZh": "第 60 空：______做这些事情，爷爷奶奶可以互相帮助记住事情。",
+          "optionsZh": {
+            "A": "通过；凭借",
+            "B": "用；带有",
+            "C": "在……里；在……方面",
+            "D": "在……之前"
           }
         },
         {
@@ -3690,6 +3937,13 @@ window.JINAN_PAPERS.push({
               "advice n. 建议",
               "nurse n. 护士"
             ]
+          },
+          "stemZh": "第 61 空：我和学校的护士谈了谈，并且______她能给我一些帮助爷爷奶奶的建议。",
+          "optionsZh": {
+            "A": "问；请求（ask 的过去式）",
+            "B": "决定（decide 的过去式）",
+            "C": "希望（hope 的过去式）",
+            "D": "同意（agree 的过去式）"
           }
         },
         {
@@ -3725,6 +3979,13 @@ window.JINAN_PAPERS.push({
               "notebook n. 笔记本",
               "carefully adv. 仔细地"
             ]
+          },
+          "stemZh": "第 62 空：我把这些建议______写在笔记本上，然后把笔记本送给了爷爷奶奶。",
+          "optionsZh": {
+            "A": "仔细地；认真地",
+            "B": "安静地；悄悄地",
+            "C": "早；提早",
+            "D": "突然地"
           }
         },
         {
@@ -3760,6 +4021,13 @@ window.JINAN_PAPERS.push({
               "research n. 研究；调查",
               "thankful adj. 感激的"
             ]
+          },
+          "stemZh": "第 63 空：我还在网上查了一些资料，找到了一些______帮助。",
+          "optionsZh": {
+            "A": "感激的；感谢的",
+            "B": "有用的",
+            "C": "平静的；和平的",
+            "D": "美丽的"
           }
         },
         {
@@ -3795,6 +4063,13 @@ window.JINAN_PAPERS.push({
               "block n. 街区",
               "physical exercise 体育锻炼"
             ]
+          },
+          "stemZh": "第 64 空：他们喜欢跳舞，所以我在隔壁街区找了一家______。",
+          "optionsZh": {
+            "A": "市场",
+            "B": "图书馆",
+            "C": "俱乐部",
+            "D": "餐馆"
           }
         },
         {
@@ -3830,6 +4105,13 @@ window.JINAN_PAPERS.push({
               "forgetfulness n. 健忘",
               "make jokes about 拿……开玩笑"
             ]
+          },
+          "stemZh": "第 65 空：几周后，他们的记忆力______了很多。",
+          "optionsZh": {
+            "A": "失去；丢失（lose 的过去式）",
+            "B": "停止（stop 的过去式）",
+            "C": "成功（succeed 的过去式）",
+            "D": "改善；提高（improve 的过去式）"
           }
         }
       ],

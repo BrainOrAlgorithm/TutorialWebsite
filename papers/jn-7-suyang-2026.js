@@ -52,6 +52,13 @@ window.JINAN_PAPERS.push({
               "celebrate v. 庆祝",
               "May n. 五月"
             ]
+          },
+          "stemZh": "国际家庭日是哪一天？",
+          "optionsZh": {
+            "A": "3 月 5 日。",
+            "B": "3 月 15 日。",
+            "C": "5 月 5 日。",
+            "D": "5 月 15 日。"
           }
         },
         {
@@ -74,6 +81,13 @@ window.JINAN_PAPERS.push({
               "for each one 每人",
               "parent n. 父亲或母亲"
             ]
+          },
+          "stemZh": "Peter 和他的父母需要为午餐支付多少钱？",
+          "optionsZh": {
+            "A": "12 美元。",
+            "B": "9 美元。",
+            "C": "6 美元。",
+            "D": "3 美元。"
           }
         },
         {
@@ -96,6 +110,13 @@ window.JINAN_PAPERS.push({
               "face painting 脸部彩绘",
               "get to 到达"
             ]
+          },
+          "stemZh": "Peter 和他的父母上午 10:00 到达俱乐部。他们首先可以做什么？",
+          "optionsZh": {
+            "A": "吃点东西。",
+            "B": "观看访谈节目。",
+            "C": "观看体育比赛。",
+            "D": "在脸上画彩绘。"
           }
         }
       ],
@@ -321,6 +342,13 @@ window.JINAN_PAPERS.push({
               "put into 存入；放进",
               "second n. 秒"
             ]
+          },
+          "stemZh": "我们的神奇银行账户里每天会有多少钱？",
+          "optionsZh": {
+            "A": "172,800 美元。",
+            "B": "86,400 美元。",
+            "C": "43,200 美元。",
+            "D": "1,440 美元。"
           }
         },
         {
@@ -343,7 +371,8 @@ window.JINAN_PAPERS.push({
               "difficult adj. 困难的",
               "kind adj. 友善的"
             ]
-          }
+          },
+          "stemZh": "我们可以做什么来让每一天都过得有意义？\n① 整天睡觉。  ② 整天玩电脑游戏。  ③ 认真做家庭作业。  ④ 放学后和朋友们一起做运动。  ⑤ 和家人共度时光。"
         },
         {
           "num": 26,
@@ -365,6 +394,13 @@ window.JINAN_PAPERS.push({
               "useful adj. 有用的",
               "left adj. 剩下的"
             ]
+          },
+          "stemZh": "根据第 3 段，什么对我们来说是重要的？",
+          "optionsZh": {
+            "A": "新的一天。",
+            "B": "很多钱。",
+            "C": "很多时间。",
+            "D": "时间。"
           }
         },
         {
@@ -387,6 +423,13 @@ window.JINAN_PAPERS.push({
               "account n. 账户",
               "colorful adj. 丰富多彩的"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "一个神奇的账户",
+            "B": "新的一天",
+            "C": "一名好学生",
+            "D": "丰富多彩的校园生活"
           }
         }
       ],
@@ -745,6 +788,13 @@ window.JINAN_PAPERS.push({
               "fur n. 毛皮",
               "stripe n. 条纹"
             ]
+          },
+          "stemZh": "关于过去的华南虎，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "它们生活在世界各地的动物园里。",
+            "B": "它们长着带白色条纹的黄色皮毛。",
+            "C": "它们擅长在森林里捕猎。",
+            "D": "在许多国家都能发现它们。"
           }
         },
         {
@@ -767,7 +817,8 @@ window.JINAN_PAPERS.push({
               "habitat n. 栖息地",
               "cut down 砍伐"
             ]
-          }
+          },
+          "stemZh": "第 3 段中画线单词“destroyed”最有可能的意思是____。"
         },
         {
           "num": 30,
@@ -789,6 +840,13 @@ window.JINAN_PAPERS.push({
               "hunt v. 猎杀；捕猎",
               "medicine n. 药"
             ]
+          },
+          "stemZh": "哪一项不是华南虎变得濒危的原因？",
+          "optionsZh": {
+            "A": "因为修建建筑而失去栖息地。",
+            "B": "被人们出于不同用途而猎杀。",
+            "C": "生活在过小的保护区里。",
+            "D": "没有足够的食物和家园。"
           }
         },
         {
@@ -811,6 +869,13 @@ window.JINAN_PAPERS.push({
               "survive v. 存活",
               "give up 放弃"
             ]
+          },
+          "stemZh": "从第 4 段我们可以推断出什么？",
+          "optionsZh": {
+            "A": "现在所有的华南虎都在野外自由地生活。",
+            "B": "拯救华南虎是一件容易的事。",
+            "C": "人们已经放弃了保护这种老虎的努力。",
+            "D": "中国正在采取行动帮助这些老虎生存下来。"
           }
         },
         {
@@ -833,6 +898,13 @@ window.JINAN_PAPERS.push({
               "explain v. 解释；说明",
               "save v. 拯救"
             ]
+          },
+          "stemZh": "这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了告诉人们如何猎捕华南虎。",
+            "B": "为了描述华南虎在动物园里的生活。",
+            "C": "为了解释为什么要拯救华南虎以及如何拯救。",
+            "D": "为了请更多的人去参观中国南方的森林。"
           }
         }
       ],
@@ -1880,27 +1952,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Cleaning the house is a traditional activity."
+          "text": "Cleaning the house is a traditional activity.",
+          "zh": "打扫房屋是一项传统活动。"
         },
         {
           "key": "B",
-          "text": "People greet each other and wish good luck for the new year."
+          "text": "People greet each other and wish good luck for the new year.",
+          "zh": "人们互相问候，祝愿彼此新年好运。"
         },
         {
           "key": "C",
-          "text": "It is a time for family members to get together."
+          "text": "It is a time for family members to get together.",
+          "zh": "它是家人团聚的时刻。"
         },
         {
           "key": "D",
-          "text": "People usually stay up late to welcome the new year."
+          "text": "People usually stay up late to welcome the new year.",
+          "zh": "人们通常会熬夜到很晚来迎接新年。"
         },
         {
           "key": "E",
-          "text": "Some people choose to travel during the Spring Festival holiday."
+          "text": "Some people choose to travel during the Spring Festival holiday.",
+          "zh": "有些人选择在春节假期去旅行。"
         },
         {
           "key": "F",
-          "text": "Everyone enjoys the dinner and talks about their plans for the new year."
+          "text": "Everyone enjoys the dinner and talks about their plans for the new year.",
+          "zh": "每个人都尽情享用这顿晚餐，并谈论自己新一年的计划。"
         }
       ]
     },
@@ -2470,23 +2548,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "My Pet Dog"
+          "text": "My Pet Dog",
+          "zh": "我的宠物狗"
         },
         {
           "key": "B",
-          "text": "Keep us safe"
+          "text": "Keep us safe",
+          "zh": "保护我们的安全"
         },
         {
           "key": "C",
-          "text": "Drink healthily"
+          "text": "Drink healthily",
+          "zh": "健康饮水"
         },
         {
           "key": "D",
-          "text": "Reading — A Wonderful Hobby"
+          "text": "Reading — A Wonderful Hobby",
+          "zh": "阅读——一项美妙的爱好"
         },
         {
           "key": "E",
-          "text": "Use our money wisely"
+          "text": "Use our money wisely",
+          "zh": "明智地使用我们的钱"
         }
       ]
     },
@@ -2516,6 +2599,12 @@ window.JINAN_PAPERS.push({
               "schoolbag n. 书包",
               "Can I help you? 需要帮忙吗？"
             ]
+          },
+          "optionsZh": {
+            "A": "我想买一支钢笔。",
+            "B": "我在找一个书包。",
+            "C": "我需要一些书。",
+            "D": "我喜欢这家店。"
           }
         },
         {
@@ -2538,6 +2627,12 @@ window.JINAN_PAPERS.push({
               "fifteen num. 十五",
               "look nice 看起来不错"
             ]
+          },
+          "optionsZh": {
+            "A": "有多少个？",
+            "B": "它多少钱？",
+            "C": "它是什么颜色的？",
+            "D": "它来自哪里？"
           }
         },
         {
@@ -2560,6 +2655,12 @@ window.JINAN_PAPERS.push({
               "pencil box 铅笔盒",
               "over there 在那边"
             ]
+          },
+          "optionsZh": {
+            "A": "你们卖铅笔盒吗？",
+            "B": "我可以试穿一下吗？",
+            "C": "它便宜吗？",
+            "D": "你喜欢它吗？"
           }
         },
         {
@@ -2582,6 +2683,12 @@ window.JINAN_PAPERS.push({
               "price n. 价格",
               "green adj. 绿色的"
             ]
+          },
+          "optionsZh": {
+            "A": "我喜欢蓝色。",
+            "B": "我喜欢绿色和蓝色。",
+            "C": "我喜欢绿色。",
+            "D": "我喜欢红色。"
           }
         },
         {
@@ -2604,6 +2711,12 @@ window.JINAN_PAPERS.push({
               "change n. 找零",
               "expensive adj. 昂贵的"
             ]
+          },
+          "optionsZh": {
+            "A": "它们太贵了。",
+            "B": "一共 27 元。",
+            "C": "不客气。",
+            "D": "抱歉，我们没有这个。"
           }
         }
       ],
@@ -2851,6 +2964,13 @@ window.JINAN_PAPERS.push({
               "because conj. 因为",
               "special adj. 特别的"
             ]
+          },
+          "stemZh": "她非常兴奋，______今天是她的生日。",
+          "optionsZh": {
+            "A": "或者；否则",
+            "B": "因为",
+            "C": "所以",
+            "D": "但是"
           }
         },
         {
@@ -2873,6 +2993,13 @@ window.JINAN_PAPERS.push({
               "idea n. 主意",
               "break n. 休息"
             ]
+          },
+          "stemZh": "妈妈得到一个______，说道：“哦，真的吗？这真是个好主意！你想做什么呢？”",
+          "optionsZh": {
+            "A": "惊讶；惊喜（get a surprise 吃了一惊）",
+            "B": "部分；角色",
+            "C": "休息；间歇",
+            "D": "谚语；格言"
           }
         },
         {
@@ -2895,6 +3022,13 @@ window.JINAN_PAPERS.push({
               "share … with … 与……分享",
               "in need 有需要的"
             ]
+          },
+          "stemZh": "“我们来______些三明治，分给有需要的人吧。”",
+          "optionsZh": {
+            "A": "买",
+            "B": "卖",
+            "C": "拿；带走",
+            "D": "做；制作"
           }
         },
         {
@@ -2917,6 +3051,13 @@ window.JINAN_PAPERS.push({
               "beef n. 牛肉",
               "remember v. 记得"
             ]
+          },
+          "stemZh": "早饭后，Lily 和妈妈______干活。",
+          "optionsZh": {
+            "A": "记得；记住",
+            "B": "锻炼",
+            "C": "开始",
+            "D": "笑；大笑"
           }
         },
         {
@@ -2939,6 +3080,13 @@ window.JINAN_PAPERS.push({
               "bench n. 长椅",
               "village n. 村庄"
             ]
+          },
+          "stemZh": "做完以后，Lily 说：“我们去______吧。”",
+          "optionsZh": {
+            "A": "商店",
+            "B": "公园",
+            "C": "聚会；派对",
+            "D": "村庄"
           }
         },
         {
@@ -2961,6 +3109,13 @@ window.JINAN_PAPERS.push({
               "sound v. 听起来",
               "smile v. 微笑"
             ]
+          },
+          "stemZh": "看到一张张开心的笑脸，Lily ______很好。",
+          "optionsZh": {
+            "A": "看起来（look 的第三人称单数）",
+            "B": "听起来（sound 的第三人称单数）",
+            "C": "感觉（feel 的第三人称单数）",
+            "D": "看见（see 的第三人称单数）"
           }
         },
         {
@@ -2983,6 +3138,13 @@ window.JINAN_PAPERS.push({
               "famous adj. 著名的",
               "international adj. 国际的"
             ]
+          },
+          "stemZh": "“Lily，你今天做了一件______事。我真为你感到高兴。”",
+          "optionsZh": {
+            "A": "相似的",
+            "B": "著名的",
+            "C": "国际的",
+            "D": "有意义的"
           }
         },
         {
@@ -3005,6 +3167,13 @@ window.JINAN_PAPERS.push({
               "price n. 价格",
               "duty n. 责任"
             ]
+          },
+          "stemZh": "她认为，分享是所有______中最好的。",
+          "optionsZh": {
+            "A": "价格",
+            "B": "礼物",
+            "C": "责任；义务",
+            "D": "数字；数量"
           }
         }
       ],

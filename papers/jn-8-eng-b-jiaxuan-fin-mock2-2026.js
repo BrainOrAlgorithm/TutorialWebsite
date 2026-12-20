@@ -1064,6 +1064,13 @@ window.JINAN_PAPERS.push({
               "drummer n. 鼓手",
               "singer n. 歌手"
             ]
+          },
+          "stemZh": "Heart Beat 乐队在招募什么人？",
+          "optionsZh": {
+            "A": "一名歌手。",
+            "B": "一名吉他手。",
+            "C": "一名鼓手。",
+            "D": "一名钢琴手。"
           }
         },
         {
@@ -1100,6 +1107,13 @@ window.JINAN_PAPERS.push({
               "creative adj. 有创造力的",
               "require v. 要求"
             ]
+          },
+          "stemZh": "Shining 俱乐部有什么特别之处？",
+          "optionsZh": {
+            "A": "它为音乐爱好者提供机会。",
+            "B": "它要求参与者有创造力。",
+            "C": "它为优秀作品提供奖品。",
+            "D": "它允许人们随时前来。"
           }
         },
         {
@@ -1135,6 +1149,13 @@ window.JINAN_PAPERS.push({
               "environmentalist n. 环保主义者；环保专家",
               "next Thursday 下周四"
             ]
+          },
+          "stemZh": "讲座什么时候开始？",
+          "optionsZh": {
+            "A": "本周二下午 4:00。",
+            "B": "本周五上午 9:30。",
+            "C": "下周三上午 9:00。",
+            "D": "下周四下午 3:30。"
           }
         },
         {
@@ -1171,6 +1192,13 @@ window.JINAN_PAPERS.push({
               "concert hall 音乐会大厅",
               "anniversary n. 周年纪念日"
             ]
+          },
+          "stemZh": "如果 Tina 想展示她的舞蹈才能，她应该去哪里？",
+          "optionsZh": {
+            "A": "去 2 号厅。",
+            "B": "去音乐厅。",
+            "C": "去 A201 室。",
+            "D": "去音乐会大厅。"
           }
         },
         {
@@ -1207,6 +1235,13 @@ window.JINAN_PAPERS.push({
               "community n. 社区",
               "local newspaper 地方报纸"
             ]
+          },
+          "stemZh": "我们可能在哪里读到这篇短文？",
+          "optionsZh": {
+            "A": "在学校布告栏上。",
+            "B": "在城市指南里。",
+            "C": "在社区网站上。",
+            "D": "在当地报纸上。"
           }
         }
       ],
@@ -1537,6 +1572,13 @@ window.JINAN_PAPERS.push({
               "poster n. 海报",
               "textbook n. 课本；教科书"
             ]
+          },
+          "stemZh": "这篇短文是哪种体裁的文章？",
+          "optionsZh": {
+            "A": "一则笑话。",
+            "B": "一张海报。",
+            "C": "一本教科书。",
+            "D": "一个故事。"
           }
         },
         {
@@ -1573,6 +1615,13 @@ window.JINAN_PAPERS.push({
               "dirty adj. 脏的",
               "training room 训练室"
             ]
+          },
+          "stemZh": "下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "狗狗们喜欢给作者大大的亲吻。",
+            "B": "猫不喜欢某些食物，所以会把它吐出来，还会吃作者的鞋。",
+            "C": "作者和他的老板玩得很开心。",
+            "D": "作者喜欢四处走走，决定该把哪只猫带回家。"
           }
         },
         {
@@ -1609,6 +1658,13 @@ window.JINAN_PAPERS.push({
               "have fun doing sth 做某事很开心",
               "meaningless adj. 无意义的"
             ]
+          },
+          "stemZh": "后来，作者觉得在收容所工作怎么样？",
+          "optionsZh": {
+            "A": "轻松的。",
+            "B": "舒适的。",
+            "C": "有趣的。",
+            "D": "无意义的。"
           }
         },
         {
@@ -1646,6 +1702,13 @@ window.JINAN_PAPERS.push({
               "front desk 前台",
               "be of great help 很有帮助"
             ]
+          },
+          "stemZh": "从第 3 段中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "人们必须在收容所工作才能提供帮助。",
+            "B": "募集钱款是帮助动物收容所的一种有用方式。",
+            "C": "收容所一直有充足的日常用品。",
+            "D": "在前台工作对收容所几乎没有帮助。"
           }
         },
         {
@@ -1681,6 +1744,13 @@ window.JINAN_PAPERS.push({
               "animal shelter 动物收容所",
               "experience n. 经历"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "我对自己的爱。",
+            "B": "我家里的动物收容所。",
+            "C": "我的冬季计划",
+            "D": "一次志愿者经历"
           }
         }
       ],
@@ -2150,6 +2220,13 @@ window.JINAN_PAPERS.push({
               "discovery n. 发现",
               "fact n. 事实"
             ]
+          },
+          "stemZh": "作者是如何开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过给出一个事实。",
+            "B": "通过提出一个问题。",
+            "C": "通过讲一个故事。",
+            "D": "通过引用一句谚语。"
           }
         },
         {
@@ -2186,6 +2263,13 @@ window.JINAN_PAPERS.push({
               "consume v. 消费；消耗",
               "billion num. 十亿"
             ]
+          },
+          "stemZh": "第 2 段中画线词 demand 的意思可能是什么？",
+          "optionsZh": {
+            "A": "愿望。",
+            "B": "支持。",
+            "C": "需求。",
+            "D": "价格。"
           }
         },
         {
@@ -2222,6 +2306,13 @@ window.JINAN_PAPERS.push({
               "break down 崩溃；断裂",
               "play an important role in 在……中起重要作用"
             ]
+          },
+          "stemZh": "从第 3 段中我们可以知道______。",
+          "optionsZh": {
+            "A": "如果鲨鱼灭绝了，金枪鱼很快也会灭绝",
+            "B": "金枪鱼在餐馆里会更受欢迎",
+            "C": "金枪鱼在生态系统中起着重要作用",
+            "D": "金枪鱼消失是因为它们找不到食物"
           }
         },
         {
@@ -2258,6 +2349,13 @@ window.JINAN_PAPERS.push({
               "pollute v. 污染",
               "balanced adj. 均衡的"
             ]
+          },
+          "stemZh": "这篇短文的目的是什么？",
+          "optionsZh": {
+            "A": "为了告诉人们停止污染我们的海洋。",
+            "B": "为了告诉人们保护海洋中的野生动物。",
+            "C": "为了告诉人们避免吃太多海鲜。",
+            "D": "为了告诉人们过一种均衡、健康的生活。"
           }
         },
         {
@@ -2294,6 +2392,13 @@ window.JINAN_PAPERS.push({
               "value n. 价值观",
               "belief n. 信念"
             ]
+          },
+          "stemZh": "文章的最后一段说明了什么？",
+          "optionsZh": {
+            "A": "我们需要关心野生动物。",
+            "B": "我们需要吃野生动物。",
+            "C": "我们需要思考自己的价值观和信念。",
+            "D": "我们不想保护野生动物。"
           }
         }
       ],
@@ -2781,6 +2886,13 @@ window.JINAN_PAPERS.push({
               "recreate v. 再现；重现",
               "reduce v. 降低"
             ]
+          },
+          "stemZh": "从第 1 段中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "这项技术使游戏更贵了。",
+            "B": "这款游戏运用 3D 技术再现了中国古建筑。",
+            "C": "《西游记》这本书已经过时了。",
+            "D": "这款游戏只在中国受欢迎。"
           }
         },
         {
@@ -2818,6 +2930,13 @@ window.JINAN_PAPERS.push({
               "personally adv. 亲自",
               "explore v. 探索"
             ]
+          },
+          "stemZh": "Liu 为什么想去参观取景地？",
+          "optionsZh": {
+            "A": "为了描述游戏的故事情节。",
+            "B": "为了重建那些古建筑。",
+            "C": "为了亲身探索那里的文化。",
+            "D": "为了观看这部高质量的电影。"
           }
         },
         {
@@ -2855,6 +2974,13 @@ window.JINAN_PAPERS.push({
               "rather adv. 相当",
               "effect n. 影响；效果"
             ]
+          },
+          "stemZh": "从第 3 段中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "山西保护文化遗产的花费是全国最高的。",
+            "B": "游客们去参观大雄宝殿，而不是小西天。",
+            "C": "这款游戏竭尽全力保护山西的古建筑。",
+            "D": "山西古建筑对这款游戏的影响很大。"
           }
         },
         {
@@ -2891,6 +3017,13 @@ window.JINAN_PAPERS.push({
               "discover v. 发现",
               "art director 美术总监"
             ]
+          },
+          "stemZh": "第 4 段中画线词 embrace 是什么意思？",
+          "optionsZh": {
+            "A": "改变。",
+            "B": "接受。",
+            "C": "证明。",
+            "D": "忘记"
           }
         },
         {
@@ -2927,6 +3060,13 @@ window.JINAN_PAPERS.push({
               "recommend v. 推荐",
               "admire v. 欣赏"
             ]
+          },
+          "stemZh": "作者写这篇短文的目的是什么？",
+          "optionsZh": {
+            "A": "为了讲述古建筑如何借助一款游戏获得新生。",
+            "B": "为了鼓励人们保护古建筑。",
+            "C": "为了向玩家推荐一本书——《西游记》。",
+            "D": "为了讨论中国的文化遗产有多么不同。"
           }
         }
       ],
@@ -2968,31 +3108,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Besides, Tang Sanzang is less calm."
+          "text": "Besides, Tang Sanzang is less calm.",
+          "zh": "此外，唐三藏也没那么沉着冷静。"
         },
         {
           "key": "B",
-          "text": "I know it is not the same as the book, but I love it."
+          "text": "I know it is not the same as the book, but I love it.",
+          "zh": "我知道它和原著不一样，但我就是喜欢它。"
         },
         {
           "key": "C",
-          "text": "Some of the fights are described differently in the book."
+          "text": "Some of the fights are described differently in the book.",
+          "zh": "原著中对一些打斗场面的描写有所不同。"
         },
         {
           "key": "D",
-          "text": "Few people question the changes the series made to the story."
+          "text": "Few people question the changes the series made to the story.",
+          "zh": "很少有人对这部剧对故事所做的改动提出质疑。"
         },
         {
           "key": "E",
-          "text": "The characters in the TV series are as good as those in the book."
+          "text": "The characters in the TV series are as good as those in the book.",
+          "zh": "电视剧中的人物和原著中的一样好。"
         },
         {
           "key": "F",
-          "text": "The TV series was welcomed by both young and old when it first came out."
+          "text": "The TV series was welcomed by both young and old when it first came out.",
+          "zh": "这部电视剧刚一播出，就受到了男女老少的欢迎。"
         },
         {
           "key": "G",
-          "text": "These values are common to people of all ages and from different backgrounds."
+          "text": "These values are common to people of all ages and from different backgrounds.",
+          "zh": "这些价值观是所有年龄段、来自不同背景的人们所共有的。"
         }
       ],
       "translation": [
@@ -3805,6 +3952,13 @@ window.JINAN_PAPERS.push({
               "How often ...? 多久一次……？",
               "be tired of 厌倦"
             ]
+          },
+          "stemZh": "第 46 空：A：______ B：四遍了。每次读它，我都能从中学到新东西。",
+          "optionsZh": {
+            "A": "这本书你有多久了？",
+            "B": "你已经读完了吗？",
+            "C": "你读了多少遍了？",
+            "D": "你多久读一次？"
           }
         },
         {
@@ -3839,6 +3993,13 @@ window.JINAN_PAPERS.push({
               "writer n. 作者；作家",
               "Charles Dickens 查尔斯·狄更斯（英国作家）"
             ]
+          },
+          "stemZh": "第 47 空：A：真的吗？______ B：查尔斯·狄更斯。",
+          "optionsZh": {
+            "A": "作者是谁？",
+            "B": "作者在哪里？",
+            "C": "作者是什么时候写的它？",
+            "D": "作者来自哪个国家？"
           }
         },
         {
@@ -3874,6 +4035,13 @@ window.JINAN_PAPERS.push({
               "With pleasure. 乐意效劳。",
               "disagree v. 不同意"
             ]
+          },
+          "stemZh": "第 48 空：A：哇，一位伟大的英国作家。B：______他是我最喜欢的作家。",
+          "optionsZh": {
+            "A": "没问题。",
+            "B": "没错。",
+            "C": "乐意效劳。",
+            "D": "我不同意。"
           }
         },
         {
@@ -3909,6 +4077,13 @@ window.JINAN_PAPERS.push({
               "exciting adj. 令人激动的；精彩的",
               "boring adj. 无聊的"
             ]
+          },
+          "stemZh": "第 49 空：B：你觉得这本小说怎么样？A：______我好久没见过这样的小说了。",
+          "optionsZh": {
+            "A": "它很精彩。",
+            "B": "它很悲伤。",
+            "C": "它太长了。",
+            "D": "它很无聊。"
           }
         },
         {
@@ -3944,6 +4119,13 @@ window.JINAN_PAPERS.push({
               "10 minutes' walk 步行 10 分钟的路程",
               "next to 紧挨着"
             ]
+          },
+          "stemZh": "第 50 空：A：我不知道它在哪儿。______ B：不，从这儿步行只要 10 分钟，就在红星电影院旁边。",
+          "optionsZh": {
+            "A": "书店在那儿附近吗？",
+            "B": "书店离这儿远吗？",
+            "C": "你能告诉我怎么去那儿吗？",
+            "D": "你知道去书店的路吗？"
           }
         }
       ],
@@ -4489,6 +4671,13 @@ window.JINAN_PAPERS.push({
               "have an argument with 与……争吵",
               "nervous adj. 紧张的"
             ]
+          },
+          "stemZh": "第 51 空：他几乎一整天都待在街上，感到非常______。",
+          "optionsZh": {
+            "A": "紧张的",
+            "B": "感激的",
+            "C": "积极的；活跃的",
+            "D": "孤独的"
           }
         },
         {
@@ -4524,6 +4713,13 @@ window.JINAN_PAPERS.push({
               "freezing adj. 极冷的",
               "since conj. 因为；既然"
             ]
+          },
+          "stemZh": "第 52 空：在这样一个寒冷刺骨的冬夜，人们这时候一定都为了______待在家里。",
+          "optionsZh": {
+            "A": "温暖",
+            "B": "健康",
+            "C": "快乐；幸福",
+            "D": "善良；仁慈"
           }
         },
         {
@@ -4559,6 +4755,13 @@ window.JINAN_PAPERS.push({
               "in the middle of 在……中间",
               "crossroad n. 十字路口"
             ]
+          },
+          "stemZh": "第 53 空：……他看见一个小男孩独自站在马路中央，______他。",
+          "optionsZh": {
+            "A": "为了；对于",
+            "B": "和……一起",
+            "C": "像",
+            "D": "反对；靠着"
           }
         },
         {
@@ -4594,6 +4797,13 @@ window.JINAN_PAPERS.push({
               "worry v. 使担心",
               "anxiously adv. 焦急地"
             ]
+          },
+          "stemZh": "第 54 空：这个男孩的处境______Cory。他急忙走到男孩跟前，焦急地问……",
+          "optionsZh": {
+            "A": "收到（receive 的过去式）",
+            "B": "建议（suggest 的过去式）",
+            "C": "使失望（disappoint 的过去式）",
+            "D": "使担心（worry 的过去式）"
           }
         },
         {
@@ -4629,6 +4839,13 @@ window.JINAN_PAPERS.push({
               "run after 追赶",
               "lose one's way 迷路"
             ]
+          },
+          "stemZh": "第 55 空：“你______来到这儿的？你叫什么名字？”",
+          "optionsZh": {
+            "A": "什么时候",
+            "B": "怎样；如何",
+            "C": "在哪里",
+            "D": "什么"
           }
         },
         {
@@ -4664,6 +4881,13 @@ window.JINAN_PAPERS.push({
               "without success 没有成功",
               "neighborhood n. 街区；社区"
             ]
+          },
+          "stemZh": "第 56 空：他敲遍了每一家的门，但都没有______。",
+          "optionsZh": {
+            "A": "成功",
+            "B": "怀疑",
+            "C": "注意；关注",
+            "D": "勇气"
           }
         },
         {
@@ -4699,6 +4923,13 @@ window.JINAN_PAPERS.push({
               "realize v. 意识到",
               "hungry adj. 饥饿的"
             ]
+          },
+          "stemZh": "第 57 空：他______他一些自己买的面包。",
+          "optionsZh": {
+            "A": "展示；给……看（show 的过去式）",
+            "B": "烹饪（cook 的过去式）",
+            "C": "归还（return 的过去式）",
+            "D": "提供；给予（offer 的过去式）"
           }
         },
         {
@@ -4734,6 +4965,13 @@ window.JINAN_PAPERS.push({
               "put ... around ... 把……裹在……",
               "though conj. 虽然"
             ]
+          },
+          "stemZh": "第 58 空：天开始下雪了，______他脱下自己的外套，裹在 Simon 身上。",
+          "optionsZh": {
+            "A": "如果",
+            "B": "所以",
+            "C": "虽然",
+            "D": "除非"
           }
         },
         {
@@ -4769,6 +5007,13 @@ window.JINAN_PAPERS.push({
               "borrow v. 借（入）",
               "police station 派出所；警察局"
             ]
+          },
+          "stemZh": "第 59 空：______，还有一家商店开着门。他借了一部电话，打给了派出所。",
+          "optionsZh": {
+            "A": "自然地；当然",
+            "B": "尤其；特别",
+            "C": "幸运地",
+            "D": "突然"
           }
         },
         {
@@ -4804,6 +5049,13 @@ window.JINAN_PAPERS.push({
               "report n. 报告",
               "at once 立刻"
             ]
+          },
+          "stemZh": "第 60 空：警察立刻查看了每一份______人员的报告，寻找 Simon 的家。",
+          "optionsZh": {
+            "A": "说谎的；躺着的（-ing 形式）",
+            "B": "喊叫（shout 的 -ing 形式）",
+            "C": "失踪的；丢失的",
+            "D": "争论（argue 的 -ing 形式）"
           }
         },
         {
@@ -4839,6 +5091,13 @@ window.JINAN_PAPERS.push({
               "in the end 最后",
               "successfully adv. 成功地"
             ]
+          },
+          "stemZh": "第 61 空：最后，他们成功地与小男孩的父母______。",
+          "optionsZh": {
+            "A": "触摸；联系",
+            "B": "线；排；（电话）线路",
+            "C": "麻烦；困难",
+            "D": "形状；状态"
           }
         },
         {
@@ -4874,6 +5133,13 @@ window.JINAN_PAPERS.push({
               "reunion n. 团聚",
               "delicious adj. 美味的"
             ]
+          },
+          "stemZh": "第 62 空：他______自己的父母、温暖的家和妈妈做的美味晚饭。",
+          "optionsZh": {
+            "A": "听说（hear of 的过去式）",
+            "B": "处理；应对（deal with 的过去式）",
+            "C": "想起；想到（think of 的过去式）",
+            "D": "拒绝；调低（turn down 的过去式）"
           }
         },
         {
@@ -4909,6 +5175,13 @@ window.JINAN_PAPERS.push({
               "everywhere adv. 到处",
               "anxiously adv. 焦急地"
             ]
+          },
+          "stemZh": "第 63 空：而且此刻他们一定正在焦急地______寻找自己的儿子。",
+          "optionsZh": {
+            "A": "到处；处处",
+            "B": "任何地方",
+            "C": "某个地方",
+            "D": "无处；任何地方都不"
           }
         },
         {
@@ -4944,6 +5217,13 @@ window.JINAN_PAPERS.push({
               "sad adj. 难过的（比较级 sadder）",
               "proud adj. 自豪的"
             ]
+          },
+          "stemZh": "第 64 空：他越想这件事，就越为自己对妈妈的所作所为感到______。",
+          "optionsZh": {
+            "A": "更害羞的（shy 的比较级）",
+            "B": "更难过的（sad 的比较级）",
+            "C": "更明智的（wise 的比较级）",
+            "D": "更骄傲的（proud 的比较级）"
           }
         },
         {
@@ -4979,6 +5259,13 @@ window.JINAN_PAPERS.push({
               "die away 逐渐消失",
               "rush v. 冲；奔"
             ]
+          },
+          "stemZh": "第 65 空：他所有的______都消散了，他朝家飞奔而去。",
+          "optionsZh": {
+            "A": "希望",
+            "B": "愤怒；怒气",
+            "C": "过错；缺点",
+            "D": "记忆；回忆"
           }
         }
       ],

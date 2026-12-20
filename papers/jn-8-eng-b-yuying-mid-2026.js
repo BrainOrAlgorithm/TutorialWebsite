@@ -949,6 +949,13 @@ window.JINAN_PAPERS.push({
               "create an account 创建账号",
               "log in 登录"
             ]
+          },
+          "stemZh": "线上问诊有多少个步骤？",
+          "optionsZh": {
+            "A": "八个。",
+            "B": "九个。",
+            "C": "十个。",
+            "D": "十一个。"
           }
         },
         {
@@ -984,6 +991,13 @@ window.JINAN_PAPERS.push({
               "personal information 个人信息",
               "set up 建立"
             ]
+          },
+          "stemZh": "登录应用程序后，我们首先需要做什么？",
+          "optionsZh": {
+            "A": "阅读使用说明。",
+            "B": "创建一个账号。",
+            "C": "选择一位医生。",
+            "D": "填写我们的个人信息。"
           }
         },
         {
@@ -1019,6 +1033,13 @@ window.JINAN_PAPERS.push({
               "video call 视频通话",
               "text message 文字消息；短信"
             ]
+          },
+          "stemZh": "根据短文，问诊方式有哪些？a. 电子邮件。b. 语音通话。c. 视频通话。d. 文字消息。",
+          "optionsZh": {
+            "A": "a、b、c（电子邮件、语音通话、视频通话）",
+            "B": "b、c、d（语音通话、视频通话、文字消息）",
+            "C": "a、c、d（电子邮件、视频通话、文字消息）",
+            "D": "a、b、d（电子邮件、语音通话、文字消息）"
           }
         },
         {
@@ -1054,6 +1075,13 @@ window.JINAN_PAPERS.push({
               "prepare for 为……做准备",
               "X-ray n. X 光片"
             ]
+          },
+          "stemZh": "下列哪一项可以填在“___▲___”处？",
+          "optionsZh": {
+            "A": "洗个热水澡",
+            "B": "与医生交谈",
+            "C": "拍一张 X 光片",
+            "D": "去医院"
           }
         },
         {
@@ -1089,6 +1117,13 @@ window.JINAN_PAPERS.push({
               "health n. 健康",
               "culture n. 文化"
             ]
+          },
+          "stemZh": "我们可以在报纸的哪个版块读到这篇短文？",
+          "optionsZh": {
+            "A": "体育。",
+            "B": "文化。",
+            "C": "健康。",
+            "D": "历史。"
           }
         }
       ],
@@ -1631,6 +1666,13 @@ window.JINAN_PAPERS.push({
               "match n. 比赛",
               "Thursday n. 星期四"
             ]
+          },
+          "stemZh": "Sally 所在的女子曲棍球队什么时候训练？",
+          "optionsZh": {
+            "A": "在每周一和周四。",
+            "B": "在每周二和周四。",
+            "C": "在每周二和周三。",
+            "D": "在每周六和周日。"
           }
         },
         {
@@ -1666,6 +1708,13 @@ window.JINAN_PAPERS.push({
               "hockey n. 曲棍球",
               "in common 共同的"
             ]
+          },
+          "stemZh": "Sally 和 Alejo 有什么共同的兴趣？",
+          "optionsZh": {
+            "A": "读书。",
+            "B": "做运动。",
+            "C": "看电视。",
+            "D": "参加有趣的游戏。"
           }
         },
         {
@@ -1701,6 +1750,13 @@ window.JINAN_PAPERS.push({
               "recipe n. 食谱",
               "improve v. 提高；改善"
             ]
+          },
+          "stemZh": "画线短语 brushing up on 是什么意思？",
+          "optionsZh": {
+            "A": "展示。",
+            "B": "学习。",
+            "C": "传播。",
+            "D": "提高。"
           }
         },
         {
@@ -1736,7 +1792,8 @@ window.JINAN_PAPERS.push({
               "cook v. 做饭",
               "ride a bike 骑自行车"
             ]
-          }
+          },
+          "stemZh": "把人物和他们喜欢做的事情搭配起来。①Sally ②Justin ③Alejo ④Thiago ⑤Sarah a. 做饭。b. 踢足球。c. 弹吉他。d. 打曲棍球。e. 骑自行车。"
         },
         {
           "id": "30",
@@ -1771,6 +1828,13 @@ window.JINAN_PAPERS.push({
               "share v. 分享",
               "culture n. 文化"
             ]
+          },
+          "stemZh": "这篇短文最有可能来自哪里？",
+          "optionsZh": {
+            "A": "www.culture.com（文化网站）",
+            "B": "www.travel.com（旅游网站）",
+            "C": "www.music.com（音乐网站）",
+            "D": "www.freetime.com（空闲时光网站）"
           }
         }
       ],
@@ -2180,6 +2244,13 @@ window.JINAN_PAPERS.push({
               "healthy adj. 健康的；有益的",
               "improve v. 改善"
             ]
+          },
+          "stemZh": "我们为什么需要以健康的方式解决冲突？",
+          "optionsZh": {
+            "A": "为了让别人完全接受我们的观点。",
+            "B": "为了永远避免与别人产生任何分歧。",
+            "C": "为了改善别人和我们之间的关系。",
+            "D": "为了表明我们比别人更擅长争论。"
           }
         },
         {
@@ -2215,6 +2286,13 @@ window.JINAN_PAPERS.push({
               "calmly adv. 平静地",
               "instead adv. 相反；代替"
             ]
+          },
+          "stemZh": "下列哪一项可以填入第 2 段的“___▲___”处？",
+          "optionsZh": {
+            "A": "最好等到别人感到心烦时再开口说话。",
+            "B": "避免直接交谈常常有助于减轻压力。",
+            "C": "记住，冲突永远不可能靠大喊大叫来解决。",
+            "D": "提高嗓门可能会让别人听得更认真。"
           }
         },
         {
@@ -2250,6 +2328,13 @@ window.JINAN_PAPERS.push({
               "pay attention to 注意；专心于",
               "thought n. 想法"
             ]
+          },
+          "stemZh": "短文中画线词 interrupt 是什么意思？",
+          "optionsZh": {
+            "A": "在别人说话时打断他们。",
+            "B": "认真倾听。",
+            "C": "总是同意别人的看法。",
+            "D": "表达不同的观点。"
           }
         },
         {
@@ -2285,6 +2370,13 @@ window.JINAN_PAPERS.push({
               "acceptable adj. 可接受的",
               "positively adv. 积极地"
             ]
+          },
+          "stemZh": "从短文中我们可以推断出什么？",
+          "optionsZh": {
+            "A": "青少年应该避免与朋友和家人发生冲突。",
+            "B": "冲突如果处理不当，就会彻底终结一段关系。",
+            "C": "找到双方都能接受的解决办法有助于积极地解决冲突。",
+            "D": "在冲突中，倾听别人比表达自己更重要。"
           }
         },
         {
@@ -2320,6 +2412,13 @@ window.JINAN_PAPERS.push({
               "conflict n. 冲突",
               "useful adj. 有用的"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "如何在与他人的冲突中获胜",
+            "B": "为什么青少年常常与家人发生冲突",
+            "C": "处理冲突的有效方法",
+            "D": "冲突对人际关系总是有害的"
           }
         }
       ],
@@ -2786,6 +2885,13 @@ window.JINAN_PAPERS.push({
               "over time 随着时间的推移",
               "wave n. 波浪"
             ]
+          },
+          "stemZh": "为什么海滩沙摸起来常常光滑圆润？",
+          "optionsZh": {
+            "A": "因为它是由大块的珊瑚构成的。",
+            "B": "因为随着时间的推移，海浪和流水把它打碎了。",
+            "C": "因为它富含矿物质和营养物质。",
+            "D": "因为它是在从沙漠过来的途中形成的。"
           }
         },
         {
@@ -2821,6 +2927,13 @@ window.JINAN_PAPERS.push({
               "break down 使破碎",
               "be short of 缺少"
             ]
+          },
+          "stemZh": "第 4 段回答了哪个问题？",
+          "optionsZh": {
+            "A": "沙漠沙是如何形成的，摸起来感觉怎样？",
+            "B": "动物生活在沙漠的什么地方？",
+            "C": "沙漠沙为什么很重要？",
+            "D": "在沙漠里能发现哪些动物？"
           }
         },
         {
@@ -2856,6 +2969,13 @@ window.JINAN_PAPERS.push({
               "structure n. 结构",
               "store v. 储存"
             ]
+          },
+          "stemZh": "作者是如何展开第 5 段的？",
+          "optionsZh": {
+            "A": "通过作比较。",
+            "B": "通过举例子。",
+            "C": "通过列举原因。",
+            "D": "通过提出建议。"
           }
         },
         {
@@ -2892,7 +3012,8 @@ window.JINAN_PAPERS.push({
               "paragraph n. 段落",
               "conclusion n. 结论"
             ]
-          }
+          },
+          "stemZh": "这篇短文的结构是怎样的？（P1 = 第 1 段……）"
         },
         {
           "id": "40",
@@ -2927,6 +3048,13 @@ window.JINAN_PAPERS.push({
               "explore v. 探究",
               "purpose n. 目的"
             ]
+          },
+          "stemZh": "作者写这篇短文的目的是什么？",
+          "optionsZh": {
+            "A": "描述有沙子的地方的独特之美。",
+            "B": "介绍在沙漠中生活面临的挑战。",
+            "C": "说明海滩沙和沙漠沙之间的差异。",
+            "D": "谈论海滩沙和沙漠沙的形成。"
           }
         }
       ],
@@ -2968,31 +3096,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Friendship is the most important thing to us."
+          "text": "Friendship is the most important thing to us.",
+          "zh": "友谊对我们来说是最重要的东西。"
         },
         {
           "key": "B",
-          "text": "This is not really helpful to your friend."
+          "text": "This is not really helpful to your friend.",
+          "zh": "这对你的朋友并没有真正的帮助。"
         },
         {
           "key": "C",
-          "text": "So is it always a good idea to give advice?"
+          "text": "So is it always a good idea to give advice?",
+          "zh": "那么，给出建议总是一个好主意吗？"
         },
         {
           "key": "D",
-          "text": "You can ask another friend for his or her ideas."
+          "text": "You can ask another friend for his or her ideas.",
+          "zh": "你可以问问另一个朋友的想法。"
         },
         {
           "key": "E",
-          "text": "Sometimes a problem does not go away quickly."
+          "text": "Sometimes a problem does not go away quickly.",
+          "zh": "有时候，问题并不会很快消失。"
         },
         {
           "key": "F",
-          "text": "Sometimes talking alone can make people feel better."
+          "text": "Sometimes talking alone can make people feel better.",
+          "zh": "有时候，仅仅是把话说出来，就能让人感觉好一些。"
         },
         {
           "key": "G",
-          "text": "Then you can go away and try to think of something helpful."
+          "text": "Then you can go away and try to think of something helpful.",
+          "zh": "然后你可以先离开，试着想出一些有帮助的办法。"
         }
       ],
       "translation": [
@@ -3722,6 +3857,13 @@ window.JINAN_PAPERS.push({
               "land v. 登陆",
               "typhoon n. 台风"
             ]
+          },
+          "stemZh": "第 46 空：A：真的吗？______ B：它在 7 月 23 日 9 点登陆。",
+          "optionsZh": {
+            "A": "现在几点了？",
+            "B": "是什么引起的？",
+            "C": "它是什么时候发生的？",
+            "D": "它有多强？"
           }
         },
         {
@@ -3757,6 +3899,13 @@ window.JINAN_PAPERS.push({
               "well-prepared adj. 准备充分的",
               "get hurt 受伤"
             ]
+          },
+          "stemZh": "第 47 空：A：______ B：对大多数人来说不算很严重。很多人都做好了充分的准备。但有一家人伤得很重。",
+          "optionsZh": {
+            "A": "雨下得很大吗？",
+            "B": "政府提供帮助了吗？",
+            "C": "情况很严重吗？",
+            "D": "有多少人死亡？"
           }
         },
         {
@@ -3792,6 +3941,13 @@ window.JINAN_PAPERS.push({
               "badly adv. 严重地",
               "a big deal 大事；要紧的事"
             ]
+          },
+          "stemZh": "第 48 空：B：……但有一家人伤得很重。A：______台风期间那家人在做什么？",
+          "optionsZh": {
+            "A": "很难说。",
+            "B": "听到这个消息我很难过。",
+            "C": "那没什么大不了的。",
+            "D": "我们聊点别的吧。"
           }
         },
         {
@@ -3827,6 +3983,13 @@ window.JINAN_PAPERS.push({
               "expect v. 预料",
               "worse adj. 更糟的"
             ]
+          },
+          "stemZh": "第 49 空：A：哦，不！台风期间出行太危险了。B：______而且台风比他们预想的还要严重。",
+          "optionsZh": {
+            "A": "好主意。",
+            "B": "你说得对。",
+            "C": "我希望不会。",
+            "D": "我不这么认为。"
           }
         },
         {
@@ -3862,6 +4025,13 @@ window.JINAN_PAPERS.push({
               "cover v. 遮盖",
               "prepare v. 准备"
             ]
+          },
+          "stemZh": "第 50 空：A：那真是太糟了。我们需要在台风来临之前做些准备。B：______我们可以把窗户遮挡好，把东西从地板上挪开。",
+          "optionsZh": {
+            "A": "那是肯定的。",
+            "B": "是的，我很乐意。",
+            "C": "当然不。",
+            "D": "我不知道。"
           }
         }
       ],
@@ -4365,6 +4535,13 @@ window.JINAN_PAPERS.push({
               "unexpected adj. 出乎意料的",
               "dining hall 食堂"
             ]
+          },
+          "stemZh": "第 51 空：那天，在学校食堂吃午饭时，她注意到______意想不到的（事）正在发生。",
+          "optionsZh": {
+            "A": "没有什么；什么也没有",
+            "B": "某事；某物",
+            "C": "任何事；任何东西",
+            "D": "一切；所有事情"
           }
         },
         {
@@ -4400,6 +4577,13 @@ window.JINAN_PAPERS.push({
               "have trouble doing 做某事有困难",
               "breathe v. 呼吸"
             ]
+          },
+          "stemZh": "第 52 空：虽然 Nancy 无法______，但 Maya 知道她呼吸困难。",
+          "optionsZh": {
+            "A": "说话",
+            "B": "走路",
+            "C": "睡觉",
+            "D": "唱歌"
           }
         },
         {
@@ -4435,6 +4619,13 @@ window.JINAN_PAPERS.push({
               "around prep. 环绕",
               "a bit 稍微"
             ]
+          },
+          "stemZh": "第 53 空：她把 Nancy 稍稍往前推，把双臂放在 Nancy 的腰部______，然后用尽全力按压。",
+          "optionsZh": {
+            "A": "在……下面",
+            "B": "在……后面",
+            "C": "在……上方；越过",
+            "D": "围绕；在……周围"
           }
         },
         {
@@ -4470,6 +4661,13 @@ window.JINAN_PAPERS.push({
               "as hard as one can 尽最大努力地",
               "hot dog 热狗"
             ]
+          },
+          "stemZh": "第 54 空：……用双臂环抱住 Nancy 的腰，然后用尽全力______。",
+          "optionsZh": {
+            "A": "按；压（press 的过去式）",
+            "B": "转动；翻转（turn 的过去式）",
+            "C": "放；摆（put 的过去式）",
+            "D": "切；割（cut 的过去式）"
           }
         },
         {
@@ -4505,6 +4703,13 @@ window.JINAN_PAPERS.push({
               "action n. 行动",
               "quick adj. 迅速的"
             ]
+          },
+          "stemZh": "第 55 空：多亏了她______的行动，Nancy 又能自由地呼吸了。",
+          "optionsZh": {
+            "A": "自然的",
+            "B": "缓慢的",
+            "C": "安静的",
+            "D": "迅速的；快的"
           }
         },
         {
@@ -4540,6 +4745,13 @@ window.JINAN_PAPERS.push({
               "not ... at all 一点也不",
               "stay calm 保持冷静"
             ]
+          },
+          "stemZh": "第 56 空：“我一点儿也不______，我知道我必须迅速做点什么，所以我就做了。”",
+          "optionsZh": {
+            "A": "高兴的",
+            "B": "害怕的；恐惧的",
+            "C": "兴奋的；激动的",
+            "D": "放松的"
           }
         },
         {
@@ -4575,6 +4787,13 @@ window.JINAN_PAPERS.push({
               "Heimlich Maneuver 海姆立克急救法",
               "less than 少于"
             ]
+          },
+          "stemZh": "第 57 空：最______的是，Maya 学会海姆立克急救法还不到 24 小时！",
+          "optionsZh": {
+            "A": "几乎；差不多",
+            "B": "令人惊讶地；出人意料地",
+            "C": "难过地；遗憾地",
+            "D": "最后；终于"
           }
         },
         {
@@ -4610,6 +4829,13 @@ window.JINAN_PAPERS.push({
               "safety n. 安全",
               "seldom adv. 很少"
             ]
+          },
+          "stemZh": "第 58 空：她______参加一个名为“儿童在家”的安全课程。",
+          "optionsZh": {
+            "A": "从不",
+            "B": "很少；不常",
+            "C": "经常",
+            "D": "几乎不"
           }
         },
         {
@@ -4645,6 +4871,13 @@ window.JINAN_PAPERS.push({
               "basic adj. 基本的",
               "each other 互相"
             ]
+          },
+          "stemZh": "第 59 空：在课上，她和其他孩子学习了基本的急救知识，并练习了______互相帮助。",
+          "optionsZh": {
+            "A": "什么",
+            "B": "如何；怎样",
+            "C": "什么时候",
+            "D": "在哪里"
           }
         },
         {
@@ -4680,6 +4913,13 @@ window.JINAN_PAPERS.push({
               "in real life 在现实生活中",
               "stop v. 使停止"
             ]
+          },
+          "stemZh": "第 60 空：她运用学到的知识，在现实生活中止住了朋友的______。",
+          "optionsZh": {
+            "A": "争吵；争论（argue 的 -ing 形式）",
+            "B": "等待（wait 的 -ing 形式）",
+            "C": "担心；忧虑（worry 的 -ing 形式）",
+            "D": "痛苦；受苦（suffer 的 -ing 形式）"
           }
         },
         {
@@ -4715,6 +4955,13 @@ window.JINAN_PAPERS.push({
               "be given 被给予",
               "head teacher 校长；班主任"
             ]
+          },
+          "stemZh": "第 61 空：几天后，Maya ______校长 Clark 女士授予了一个奖项。",
+          "optionsZh": {
+            "A": "被；由",
+            "B": "在……里",
+            "C": "向；到",
+            "D": "和；用"
           }
         },
         {
@@ -4750,6 +4997,13 @@ window.JINAN_PAPERS.push({
               "take pride in 为……感到骄傲",
               "situation n. 情况"
             ]
+          },
+          "stemZh": "第 62 空：而且她非常好地______了这个问题。",
+          "optionsZh": {
+            "A": "谈论（talk about 的过去式）",
+            "B": "处理；应对（deal with 的过去式）",
+            "C": "担心（worry about 的过去式）",
+            "D": "关心；在乎（care about 的过去式）"
           }
         },
         {
@@ -4785,6 +5039,13 @@ window.JINAN_PAPERS.push({
               "so that 以便",
               "accident n. 意外；事故"
             ]
+          },
+          "stemZh": "第 63 空：……学习急救知识，这样我们就能迅速想出______。",
+          "optionsZh": {
+            "A": "结果（result 的复数）",
+            "B": "原因；理由（reason 的复数）",
+            "C": "解决办法（solution 的复数）",
+            "D": "习惯（habit 的复数）"
           }
         },
         {
@@ -4820,6 +5081,13 @@ window.JINAN_PAPERS.push({
               "tour n. 参观",
               "personal adj. 个人的"
             ]
+          },
+          "stemZh": "第 64 空：Maya 还很兴奋地获得了一次专人陪同参观医院的机会，______她梦想成为一名医生。",
+          "optionsZh": {
+            "A": "因为",
+            "B": "虽然；尽管",
+            "C": "如果",
+            "D": "直到"
           }
         },
         {
@@ -4855,6 +5123,13 @@ window.JINAN_PAPERS.push({
               "be afraid to do 害怕做某事",
               "cool adj. 很棒的"
             ]
+          },
+          "stemZh": "第 65 空：“我______去帮助更多的人。”她说。",
+          "optionsZh": {
+            "A": "下定决心的；坚决的",
+            "B": "难过的；抱歉的",
+            "C": "害怕的；担心的",
+            "D": "惊讶的"
           }
         }
       ],

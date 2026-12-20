@@ -1024,6 +1024,13 @@ window.JINAN_PAPERS.push({
               "menu n. 菜单",
               "online adv. 在网上"
             ]
+          },
+          "stemZh": "如今人们点餐时更常做什么？",
+          "optionsZh": {
+            "A": "向服务员求助。",
+            "B": "看纸质菜单。",
+            "C": "在网上点餐。",
+            "D": "在家做饭。"
           }
         },
         {
@@ -1060,6 +1067,13 @@ window.JINAN_PAPERS.push({
               "step n. 步骤",
               "look for 寻找"
             ]
+          },
+          "stemZh": "用二维码点餐的第一步是什么？",
+          "optionsZh": {
+            "A": "阅读菜单。",
+            "B": "扫描二维码。",
+            "C": "找到二维码。",
+            "D": "寻找食物。"
           }
         },
         {
@@ -1096,6 +1110,13 @@ window.JINAN_PAPERS.push({
               "enough adj. 足够的",
               "wait v. 等待"
             ]
+          },
+          "stemZh": "Lily 为什么喜欢用二维码点餐？",
+          "optionsZh": {
+            "A": "她可以随时修改菜单。",
+            "B": "她通过扫二维码能买到更便宜的食物。",
+            "C": "她能很容易地在桌子上找到二维码。",
+            "D": "她可以慢慢挑选，而且不需要等待。"
           }
         },
         {
@@ -1132,6 +1153,13 @@ window.JINAN_PAPERS.push({
               "for one thing ..., for another ... 一方面……另一方面……",
               "make changes to 对……做出修改"
             ]
+          },
+          "stemZh": "黄女士是谁？",
+          "optionsZh": {
+            "A": "餐馆的老板。",
+            "B": "餐馆里的一位顾客。",
+            "C": "餐馆里的一名厨师。",
+            "D": "餐馆里的一名女服务员。"
           }
         },
         {
@@ -1168,6 +1196,13 @@ window.JINAN_PAPERS.push({
               "scan v. 扫描",
               "code n. 码"
             ]
+          },
+          "stemZh": "夏先生和夏太太觉得使用二维码菜单怎么样？",
+          "optionsZh": {
+            "A": "对他们来说很容易。",
+            "B": "对他们来说很难。",
+            "C": "对他们来说很有趣。",
+            "D": "对他们来说很轻松。"
           }
         }
       ],
@@ -1534,6 +1569,13 @@ window.JINAN_PAPERS.push({
               "on the other side of 在……的另一边",
               "across prep. 在……对面"
             ]
+          },
+          "stemZh": "小马的妈妈让他做什么？",
+          "optionsZh": {
+            "A": "过河去和他的朋友们玩。",
+            "B": "把一袋玉米送到河对岸的磨坊去。",
+            "C": "问牛和松鼠一些问题。",
+            "D": "找出一个又快又安全的过河方法。"
           }
         },
         {
@@ -1569,6 +1611,13 @@ window.JINAN_PAPERS.push({
               "reach v. 到达；达到",
               "knee n. 膝盖"
             ]
+          },
+          "stemZh": "关于这条河，牛是怎么说的？",
+          "optionsZh": {
+            "A": "河水很深。",
+            "B": "河水有点凉。",
+            "C": "河水流得很急，但很安全。",
+            "D": "河水一点儿也不深。"
           }
         },
         {
@@ -1604,7 +1653,8 @@ window.JINAN_PAPERS.push({
               "believe v. 相信",
               "drown v. 淹死"
             ]
-          }
+          },
+          "stemZh": "第 4 段中画线词 \"confused\" 是什么意思？"
         },
         {
           "id": "29",
@@ -1639,6 +1689,13 @@ window.JINAN_PAPERS.push({
               "safely adv. 安全地",
               "proud adj. 自豪的"
             ]
+          },
+          "stemZh": "小马最后是怎样过河的？",
+          "optionsZh": {
+            "A": "他请牛把他驮过河。",
+            "B": "他回家向妈妈求助。",
+            "C": "他听从了松鼠的建议，没有过河。",
+            "D": "他自己试了试，安全地蹚过了河。"
           }
         },
         {
@@ -1674,6 +1731,13 @@ window.JINAN_PAPERS.push({
               "think for oneself 独立思考",
               "not only ... but also ... 不但……而且……"
             ]
+          },
+          "stemZh": "我们能从这个故事中学到什么道理？",
+          "optionsZh": {
+            "A": "我们不仅应该听取别人的意见，还应该自己思考。",
+            "B": "我们应该总是听从别人的建议，永远不要尝试新事物。",
+            "C": "我们遇到困难时应该向更多的人求助。",
+            "D": "我们永远不应该害怕深深的河流或困难的事情。"
           }
         }
       ],
@@ -2135,6 +2199,13 @@ window.JINAN_PAPERS.push({
               "share v. 分享",
               "bring ... together 使……走到一起"
             ]
+          },
+          "stemZh": "第 1 段中的 \"This\" 一词指的是什么？",
+          "optionsZh": {
+            "A": "分享你的感受。",
+            "B": "抽出时间聊天。",
+            "C": "让人们走到一起。",
+            "D": "感觉好得多。"
           }
         },
         {
@@ -2170,6 +2241,13 @@ window.JINAN_PAPERS.push({
               "share a meal 一起吃饭",
               "closer adj. 更亲近的"
             ]
+          },
+          "stemZh": "《世界幸福报告》发现了什么？",
+          "optionsZh": {
+            "A": "在体育馆里做运动让人们更快乐。",
+            "B": "和朋友一起写作业能拉近人们之间的距离。",
+            "C": "一起吃饭能让人们更快乐、更亲近。",
+            "D": "看电视让人们感觉良好、兴奋。"
           }
         },
         {
@@ -2206,6 +2284,13 @@ window.JINAN_PAPERS.push({
               "focused adj. 专注的",
               "nature n. 大自然"
             ]
+          },
+          "stemZh": "为什么在户外的大自然中更容易聊天？",
+          "optionsZh": {
+            "A": "因为你可以欣赏美丽的风景。",
+            "B": "因为你会感到放松，也更专注。",
+            "C": "因为你周围还有其他人。",
+            "D": "因为你可以做自己喜欢的事。"
           }
         },
         {
@@ -2241,6 +2326,13 @@ window.JINAN_PAPERS.push({
               "keep ... going 使……继续下去",
               "interested adj. 感兴趣的"
             ]
+          },
+          "stemZh": "下列哪一项不是文中提到的开启对话的方法？",
+          "optionsZh": {
+            "A": "问对方住在哪里。",
+            "B": "认真倾听并多提问。",
+            "C": "表现出你对这个人感兴趣。",
+            "D": "微笑着对他或她说些好听的话。"
           }
         },
         {
@@ -2276,6 +2368,13 @@ window.JINAN_PAPERS.push({
               "far away from 远离",
               "snack n. 零食"
             ]
+          },
+          "stemZh": "你认为还有什么活动能让聊天时光变得愉快？",
+          "optionsZh": {
+            "A": "和父母一起晚间散步。",
+            "B": "彼此坐得远远地吃零食。",
+            "C": "在自己的房间里玩电脑游戏。",
+            "D": "坐在沙发上用手机看视频。"
           }
         }
       ],
@@ -2317,31 +2416,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It is impossible for us to have no difficulties in life."
+          "text": "It is impossible for us to have no difficulties in life.",
+          "zh": "我们的生活中不可能没有困难。"
         },
         {
           "key": "B",
-          "text": "If you fail to pass a test this time, don't give up."
+          "text": "If you fail to pass a test this time, don't give up.",
+          "zh": "如果这次考试你没通过，不要放弃。"
         },
         {
           "key": "C",
-          "text": "They always help me see my problems in a new way."
+          "text": "They always help me see my problems in a new way.",
+          "zh": "他们总能帮我换个角度看待自己的问题。"
         },
         {
           "key": "D",
-          "text": "We should always ask others for help when we are upset."
+          "text": "We should always ask others for help when we are upset.",
+          "zh": "我们心烦难过时应该总是向别人求助。"
         },
         {
           "key": "E",
-          "text": "You needn't do everything perfectly—just try your best."
+          "text": "You needn't do everything perfectly—just try your best.",
+          "zh": "你不必把每件事都做得完美——尽力就好。"
         },
         {
           "key": "F",
-          "text": "Think about how you solved a difficult problem last time."
+          "text": "Think about how you solved a difficult problem last time.",
+          "zh": "想一想你上一次是怎样解决难题的。"
         },
         {
           "key": "G",
-          "text": "First and most importantly, you must learn to accept yourself."
+          "text": "First and most importantly, you must learn to accept yourself.",
+          "zh": "首先，也是最重要的一点，你必须学会接纳自己。"
         }
       ],
       "translation": [
@@ -2766,27 +2872,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It is a beautiful city in the south of China. It is summer all year round. People can enjoy the warm sunshine and beautiful beaches."
+          "text": "It is a beautiful city in the south of China. It is summer all year round. People can enjoy the warm sunshine and beautiful beaches.",
+          "zh": "这是中国南方一座美丽的城市。那里一年到头都是夏天。人们可以享受温暖的阳光和美丽的海滩。"
         },
         {
           "key": "B",
-          "text": "It's a city called Ice City. The most popular place here is the Ice and Snow World, and you can see large ice buildings and cartoon characters."
+          "text": "It's a city called Ice City. The most popular place here is the Ice and Snow World, and you can see large ice buildings and cartoon characters.",
+          "zh": "这是一座被称为“冰城”的城市。这里最受欢迎的地方是冰雪大世界，你可以在那里看到巨大的冰建筑和卡通形象。"
         },
         {
           "key": "C",
-          "text": "People there live colourful lives. The Yangtze River flows through it, and you can take a boat to enjoy the amazing sights."
+          "text": "People there live colourful lives. The Yangtze River flows through it, and you can take a boat to enjoy the amazing sights.",
+          "zh": "那里的人们过着丰富多彩的生活。长江从城中流过，你可以乘船欣赏令人惊叹的美景。"
         },
         {
           "key": "D",
-          "text": "It's a very old and amazing walled city in Shanxi, China. Walking in Pingyao Ancient City feels like traveling back to ancient times."
+          "text": "It's a very old and amazing walled city in Shanxi, China. Walking in Pingyao Ancient City feels like traveling back to ancient times.",
+          "zh": "这是中国山西一座非常古老、令人惊叹的有城墙的城市。漫步在平遥古城，感觉就像穿越回了古代。"
         },
         {
           "key": "E",
-          "text": "It's like a magical painting. If you're lucky, you can see the Sea of Clouds at Mount Huangshan."
+          "text": "It's like a magical painting. If you're lucky, you can see the Sea of Clouds at Mount Huangshan.",
+          "zh": "那里就像一幅神奇的画。如果运气好，你可以在黄山看到云海。"
         },
         {
           "key": "F",
-          "text": "It is famous for its springs. Baotu Spring is the No.1 spring in China. You can take a boat on Daming Lake."
+          "text": "It is famous for its springs. Baotu Spring is the No.1 spring in China. You can take a boat on Daming Lake.",
+          "zh": "这里以泉水闻名。趵突泉是中国第一泉。你可以在大明湖上乘船游览。"
         }
       ],
       "translation": [
@@ -3119,7 +3231,8 @@ window.JINAN_PAPERS.push({
               "mountain n. 山",
               "the Sea of Clouds 云海"
             ]
-          }
+          },
+          "stemZh": "Tina：“我想去攀登中国的一座名山。”——请为 Tina 选出最合适的地点介绍（A–F）："
         },
         {
           "id": "42",
@@ -3136,7 +3249,8 @@ window.JINAN_PAPERS.push({
               "walled adj. 有城墙的",
               "travel back to 回到（过去）"
             ]
-          }
+          },
+          "stemZh": "Kevin：“我对古城很感兴趣。”——请为 Kevin 选出最合适的地点介绍（A–F）："
         },
         {
           "id": "43",
@@ -3154,7 +3268,8 @@ window.JINAN_PAPERS.push({
               "sunshine n. 阳光",
               "all year round 一年到头"
             ]
-          }
+          },
+          "stemZh": "Nancy：“我想在海滩上晒日光浴。”——请为 Nancy 选出最合适的地点介绍（A–F）："
         },
         {
           "id": "44",
@@ -3171,7 +3286,8 @@ window.JINAN_PAPERS.push({
               "popular adj. 受欢迎的",
               "cartoon character 卡通人物"
             ]
-          }
+          },
+          "stemZh": "Leo：“我喜欢用冰做的艺术品。”——请为 Leo 选出最合适的地点介绍（A–F）："
         },
         {
           "id": "45",
@@ -3189,7 +3305,8 @@ window.JINAN_PAPERS.push({
               "river n. 江；河",
               "spring n. 泉"
             ]
-          }
+          },
+          "stemZh": "Dora：“我希望能在湖上乘船。”——请为 Dora 选出最合适的地点介绍（A–F）："
         }
       ],
       "handout": {
@@ -3456,6 +3573,13 @@ window.JINAN_PAPERS.push({
               "pretty adv. 相当；挺",
               "enjoy v. 喜爱；享受"
             ]
+          },
+          "stemZh": "第 46 空：Lucy：嗨，Linda。______",
+          "optionsZh": {
+            "A": "你在哪里？",
+            "B": "你最近怎么样？",
+            "C": "你在做什么？",
+            "D": "你觉得它怎么样？"
           }
         },
         {
@@ -3491,6 +3615,13 @@ window.JINAN_PAPERS.push({
               "temperature n. 温度",
               "sunny adj. 晴朗的"
             ]
+          },
+          "stemZh": "第 47 空：Lucy：______（Linda：阳光明媚，很暖和。）",
+          "optionsZh": {
+            "A": "天气怎么样？",
+            "B": "气温怎么样？",
+            "C": "你玩得开心吗？",
+            "D": "你喜欢那里的天气吗？"
           }
         },
         {
@@ -3526,6 +3657,13 @@ window.JINAN_PAPERS.push({
               "try to do 努力做某事",
               "know more about 更多地了解"
             ]
+          },
+          "stemZh": "第 48 空：Linda：我正在读一个名叫《花木兰》的故事。______",
+          "optionsZh": {
+            "A": "我想读书。",
+            "B": "我喜欢在电视上看它。",
+            "C": "我认为你也应该读一读。",
+            "D": "我正努力多了解中国的语言和文化。"
           }
         },
         {
@@ -3562,6 +3700,13 @@ window.JINAN_PAPERS.push({
               "join the army 参军",
               "instead of 代替；而不是"
             ]
+          },
+          "stemZh": "第 49 空：Lucy：真酷！______",
+          "optionsZh": {
+            "A": "花木兰是谁？",
+            "B": "花木兰是做什么的？",
+            "C": "这个故事发生在什么时候？",
+            "D": "这个故事讲的是什么？"
           }
         },
         {
@@ -3597,6 +3742,13 @@ window.JINAN_PAPERS.push({
               "some day （将来）某一天",
               "have to 不得不"
             ]
+          },
+          "stemZh": "第 50 空：Linda：______哦，我现在得走了。",
+          "optionsZh": {
+            "A": "不客气。",
+            "B": "一点也不；不客气。",
+            "C": "没问题。",
+            "D": "听起来很有趣。"
           }
         }
       ],
@@ -4001,6 +4153,13 @@ window.JINAN_PAPERS.push({
               "stay out 待在外面",
               "stay away 远离"
             ]
+          },
+          "stemZh": "第 51 空：Lily 和奶奶一起______。",
+          "optionsZh": {
+            "A": "待在家里；不出门（stay in 的过去式）",
+            "B": "待在外面；不回家（stay out 的过去式）",
+            "C": "离开；远离（stay away 的过去式）",
+            "D": "待在；住在（stay at 的过去式）"
           }
         },
         {
@@ -4036,6 +4195,13 @@ window.JINAN_PAPERS.push({
               "football n. 足球",
               "badminton n. 羽毛球"
             ]
+          },
+          "stemZh": "第 52 空：Lily 想到外面和朋友们一起玩______。",
+          "optionsZh": {
+            "A": "网球",
+            "B": "篮球",
+            "C": "羽毛球",
+            "D": "足球"
           }
         },
         {
@@ -4071,6 +4237,13 @@ window.JINAN_PAPERS.push({
               "tell v. 告诉",
               "come out 出来"
             ]
+          },
+          "stemZh": "第 53 空：“奶奶，我怎样才能让太阳出来呢？”她______。",
+          "optionsZh": {
+            "A": "告诉（tell 的过去式）",
+            "B": "问（ask 的过去式）",
+            "C": "说话；讲（speak 的过去式）",
+            "D": "说（say 的过去式）"
           }
         },
         {
@@ -4106,6 +4279,13 @@ window.JINAN_PAPERS.push({
               "rainbow n. 彩虹",
               "sky n. 天空"
             ]
+          },
+          "stemZh": "第 54 空：Lily 抬头看了看，______天空中并没有彩虹。",
+          "optionsZh": {
+            "A": "虽然；尽管",
+            "B": "和；而且",
+            "C": "但是",
+            "D": "所以"
           }
         },
         {
@@ -4141,6 +4321,13 @@ window.JINAN_PAPERS.push({
               "have an idea 有了一个主意",
               "finally adv. 最后"
             ]
+          },
+          "stemZh": "第 55 空：______，她有了一个主意！",
+          "optionsZh": {
+            "A": "最后；终于",
+            "B": "突然",
+            "C": "当然；确定地",
+            "D": "几乎不"
           }
         },
         {
@@ -4176,6 +4363,13 @@ window.JINAN_PAPERS.push({
               "drive away 赶走",
               "cloud n. 云"
             ]
+          },
+          "stemZh": "第 56 空：她可以______一道彩虹，这样太阳就能出来，把乌云赶走。",
+          "optionsZh": {
+            "A": "画",
+            "B": "记录；录制",
+            "C": "找到；发现",
+            "D": "使相配；匹配"
           }
         },
         {
@@ -4211,6 +4405,13 @@ window.JINAN_PAPERS.push({
               "picture n. 画；图画",
               "window n. 窗户"
             ]
+          },
+          "stemZh": "第 57 空：她把画______到窗前。",
+          "optionsZh": {
+            "A": "搬运；携带（carry 的过去式）",
+            "B": "捡；挑选（pick 的过去式）",
+            "C": "拿；带走（take 的过去式）",
+            "D": "举起；拿着（hold 的过去式）"
           }
         },
         {
@@ -4246,6 +4447,13 @@ window.JINAN_PAPERS.push({
               "put back 放回",
               "box n. 盒子"
             ]
+          },
+          "stemZh": "第 58 空：一段时间______，Lily 开始把她的画放回盒子里。",
+          "optionsZh": {
+            "A": "以前",
+            "B": "以后；后来",
+            "C": "很快；不久",
+            "D": "然后；那时"
           }
         },
         {
@@ -4281,6 +4489,13 @@ window.JINAN_PAPERS.push({
               "just then 就在那时",
               "look out of 向……外看"
             ]
+          },
+          "stemZh": "第 59 空：……她朝窗外望去，看见天空中有一道______彩虹。",
+          "optionsZh": {
+            "A": "神奇的；有魔力的",
+            "B": "灰色的",
+            "C": "糟糕的；可怕的",
+            "D": "真的；真正的"
           }
         },
         {
@@ -4316,6 +4531,13 @@ window.JINAN_PAPERS.push({
               "news n. 消息（不可数）",
               "be happy for sb 为某人高兴"
             ]
+          },
+          "stemZh": "第 60 空：Lily 把这个______消息告诉了奶奶。",
+          "optionsZh": {
+            "A": "令人兴奋的",
+            "B": "有趣的",
+            "C": "有意义的",
+            "D": "丰富多彩的；色彩鲜艳的"
           }
         }
       ],

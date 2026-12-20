@@ -70,6 +70,13 @@ window.JINAN_PAPERS.push({
               "overnight 过夜的",
               "years old ……岁"
             ]
+          },
+          "stemZh": "谁可以参加这两个营？",
+          "optionsZh": {
+            "A": "一个四岁的男孩。",
+            "B": "一个六岁的女孩。",
+            "C": "一个十岁的男孩。",
+            "D": "一个十二岁的女孩。"
           }
         },
         {
@@ -104,6 +111,13 @@ window.JINAN_PAPERS.push({
               "overnight 过夜的",
               "stay for the night 过夜"
             ]
+          },
+          "stemZh": "你什么时候可以在营地过夜？",
+          "optionsZh": {
+            "A": "在 7 月 12 日。",
+            "B": "在 8 月 15 日。",
+            "C": "在 7 月 19 日。",
+            "D": "在 8 月 12 日。"
           }
         },
         {
@@ -139,6 +153,13 @@ window.JINAN_PAPERS.push({
               "play n. 戏剧；短剧",
               "meal 一餐饭"
             ]
+          },
+          "stemZh": "在日间营你可以做什么？",
+          "optionsZh": {
+            "A": "在营地的房间里睡觉。",
+            "B": "在营地吃一日三餐。",
+            "C": "在那里待两天。",
+            "D": "表演英语剧。"
           }
         },
         {
@@ -174,7 +195,8 @@ window.JINAN_PAPERS.push({
               "the same 同一个",
               "ticket 票"
             ]
-          }
+          },
+          "stemZh": "两个孩子参加日间营的票一共多少钱？"
         },
         {
           "id": "25",
@@ -209,6 +231,13 @@ window.JINAN_PAPERS.push({
               "advice 建议",
               "rule 规则"
             ]
+          },
+          "stemZh": "作者为什么写这篇文章？",
+          "optionsZh": {
+            "A": "为了提供露营方面的建议。",
+            "B": "为了邀请孩子们参加夏令营。",
+            "C": "为了描述一次家庭度假。",
+            "D": "为了介绍夏令营的规则。"
           }
         }
       ],
@@ -578,6 +607,13 @@ window.JINAN_PAPERS.push({
               "whole 整个的",
               "enjoy 享受"
             ]
+          },
+          "stemZh": "起初作者为什么停下了手里的活？",
+          "optionsZh": {
+            "A": "他认为商店卖的水果更好。",
+            "B": "他认为这棵树需要更多的水。",
+            "C": "他认为爷爷已经有足够多的树了。",
+            "D": "他认为这份活可能不会给爷爷带来任何好处。"
           }
         },
         {
@@ -613,6 +649,13 @@ window.JINAN_PAPERS.push({
               "both 两者都",
               "earlier 早先的"
             ]
+          },
+          "stemZh": "关于那棵大树，作者了解到了什么？",
+          "optionsZh": {
+            "A": "它的主人住在村子里。",
+            "B": "它因为长在路边而长得更好。",
+            "C": "它的果子属于那些孩子。",
+            "D": "某个人早先的付出让他们今天受益。"
           }
         },
         {
@@ -648,6 +691,13 @@ window.JINAN_PAPERS.push({
               "encourage 鼓励",
               "care n. 照料"
             ]
+          },
+          "stemZh": "爷爷为什么要求在纸上写别的话？",
+          "optionsZh": {
+            "A": "为了鼓励人们照料这棵树。",
+            "B": "为了记住他的名字。",
+            "C": "为了阻止孩子们在那里休息。",
+            "D": "为了把水果卖给村民。"
           }
         },
         {
@@ -683,6 +733,13 @@ window.JINAN_PAPERS.push({
               "straight 径直地",
               "water v. 给……浇水"
             ]
+          },
+          "stemZh": "第二天早上作者可能会做什么？",
+          "optionsZh": {
+            "A": "去上学。",
+            "B": "买些水果。",
+            "C": "给树浇水。",
+            "D": "在树下休息。"
           }
         },
         {
@@ -718,6 +775,13 @@ window.JINAN_PAPERS.push({
               "main idea 主旨",
               "stronger together 团结起来更强大"
             ]
+          },
+          "stemZh": "这个故事的主旨大意是什么？",
+          "optionsZh": {
+            "A": "两个人的智慧胜过一个人（三个臭皮匠，顶个诸葛亮）。",
+            "B": "我们的付出能帮助我们可能永远不会遇见的人。",
+            "C": "东好西好，还是家最好。",
+            "D": "我们各不相同，但团结在一起就能更强大。"
           }
         }
       ],
@@ -1123,7 +1187,8 @@ window.JINAN_PAPERS.push({
               "airline 航空公司",
               "journey 旅程"
             ]
-          }
+          },
+          "stemZh": "开始一次盲盒旅行的正确顺序是什么？①选择一个要去的地方 ②买一张盲盒机票 ③开始你的旅程 ④发送你的个人信息"
         },
         {
           "id": "32",
@@ -1158,6 +1223,13 @@ window.JINAN_PAPERS.push({
               "at a low cost 以低成本",
               "less popular 不太热门的"
             ]
+          },
+          "stemZh": "如果程先生选择盲盒旅行，他会怎么做？",
+          "optionsZh": {
+            "A": "以高价买票。",
+            "B": "有机会免费旅行。",
+            "C": "选择一个不太热门的地方去。",
+            "D": "在买票之前做好计划。"
           }
         },
         {
@@ -1193,6 +1265,13 @@ window.JINAN_PAPERS.push({
               "in advance 提前",
               "lose control 失去控制"
             ]
+          },
+          "stemZh": "第 4 段中画线词 anxious 是什么意思？",
+          "optionsZh": {
+            "A": "高兴的。",
+            "B": "担心的；焦虑的。",
+            "C": "惊讶的。",
+            "D": "平静的。"
           }
         },
         {
@@ -1232,7 +1311,8 @@ window.JINAN_PAPERS.push({
               "unlike 与……不同",
               "surprise 惊喜"
             ]
-          }
+          },
+          "stemZh": "这篇文章的结构最有可能是怎样的？"
         },
         {
           "id": "35",
@@ -1267,6 +1347,13 @@ window.JINAN_PAPERS.push({
               "newspaper 报纸",
               "culture 文化"
             ]
+          },
+          "stemZh": "我们可能会在报纸的哪个版块读到这篇文章？",
+          "optionsZh": {
+            "A": "饮食与文化。",
+            "B": "艺术与历史。",
+            "C": "旅行与生活。",
+            "D": "人与自然。"
           }
         }
       ],
@@ -1688,6 +1775,13 @@ window.JINAN_PAPERS.push({
               "compare ... with ... 把……和……比较",
               "wish 希望"
             ]
+          },
+          "stemZh": "作者是如何开始这篇文章的？",
+          "optionsZh": {
+            "A": "通过讲故事。",
+            "B": "通过提问题。",
+            "C": "通过举例子。",
+            "D": "通过比较差异。"
           }
         },
         {
@@ -1724,6 +1818,13 @@ window.JINAN_PAPERS.push({
               "no matter what 无论什么",
               "perfect 完美的"
             ]
+          },
+          "stemZh": "关于自我接纳，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "如果别人不喜欢我们，就改变自己。",
+            "B": "为自己不擅长的东西感到遗憾。",
+            "C": "专注于我们擅长的一切。",
+            "D": "尽管我们并不完美，也要接纳自己。"
           }
         },
         {
@@ -1759,6 +1860,13 @@ window.JINAN_PAPERS.push({
               "have strengths in 在……方面有优势",
               "for example 例如"
             ]
+          },
+          "stemZh": "哪个句子可以填入第 3 段的“______”处？",
+          "optionsZh": {
+            "A": "它还能帮助你了解自己真正擅长什么。",
+            "B": "接纳自己，永远不要说你做不到。",
+            "C": "向身边的人学习很重要。",
+            "D": "过你喜欢的生活，让自己快乐。"
           }
         },
         {
@@ -1794,6 +1902,13 @@ window.JINAN_PAPERS.push({
               "mind 心灵；头脑",
               "body 身体"
             ]
+          },
+          "stemZh": "从最后一段我们可以推断出什么？",
+          "optionsZh": {
+            "A": "你需要同时照顾好身心。",
+            "B": "你可以每天看电影。",
+            "C": "你应该照镜子让自己更漂亮。",
+            "D": "你只能吃健康的食物。"
           }
         },
         {
@@ -1829,6 +1944,13 @@ window.JINAN_PAPERS.push({
               "perfect 完美的",
               "title 标题"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "接纳自己和他人。",
+            "B": "如何成为一个完美的人。",
+            "C": "学会接纳自己。",
+            "D": "放松并保持健康。"
           }
         }
       ],
@@ -2197,31 +2319,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Children like to play with robot dogs."
+          "text": "Children like to play with robot dogs.",
+          "zh": "孩子们喜欢和机器狗一起玩。"
         },
         {
           "key": "B",
-          "text": "Mount Tai is trying these robot dogs!"
+          "text": "Mount Tai is trying these robot dogs!",
+          "zh": "泰山正在试用这些机器狗！"
         },
         {
           "key": "C",
-          "text": "The robots are popular with the visitors."
+          "text": "The robots are popular with the visitors.",
+          "zh": "这些机器人很受游客欢迎。"
         },
         {
           "key": "D",
-          "text": "Robot dogs can help people do many things."
+          "text": "Robot dogs can help people do many things.",
+          "zh": "机器狗能帮助人们做很多事情。"
         },
         {
           "key": "E",
-          "text": "These robots can carry 30 to 40 kilograms of litter."
+          "text": "These robots can carry 30 to 40 kilograms of litter.",
+          "zh": "这些机器人能运 30 到 40 公斤的垃圾。"
         },
         {
           "key": "F",
-          "text": "Can you imagine the scene of a robot dog carrying you up Mount Tai?"
+          "text": "Can you imagine the scene of a robot dog carrying you up Mount Tai?",
+          "zh": "你能想象一只机器狗背着你登上泰山的情景吗？"
         },
         {
           "key": "G",
-          "text": "Keeping the mountain clean is a difficult job because of so many visitors."
+          "text": "Keeping the mountain clean is a difficult job because of so many visitors.",
+          "zh": "因为游客太多，保持山上清洁是一项困难的工作。"
         }
       ],
       "questions": [
@@ -2684,6 +2813,12 @@ window.JINAN_PAPERS.push({
               "anything 任何事",
               "knowledge 知识"
             ]
+          },
+          "optionsZh": {
+            "A": "你做了什么有趣的事吗？",
+            "B": "你做了什么？",
+            "C": "你去了什么不一样的地方吗？",
+            "D": "你去了哪里？"
           }
         },
         {
@@ -2719,6 +2854,12 @@ window.JINAN_PAPERS.push({
               "weigh 重（若干）",
               "blue whale 蓝鲸"
             ]
+          },
+          "optionsZh": {
+            "A": "你觉得这个电视节目怎么样？",
+            "B": "世界上最高的植物是什么？",
+            "C": "世界上最重的动物是什么？",
+            "D": "你能描述一下动物园里一些神奇的动物吗？"
           }
         },
         {
@@ -2754,6 +2895,12 @@ window.JINAN_PAPERS.push({
               "live without 没有……而生活",
               "agree with 同意"
             ]
+          },
+          "optionsZh": {
+            "A": "蜜蜂的数量正在下降。",
+            "B": "它们很勤劳。",
+            "C": "它们用舞蹈来交流。",
+            "D": "没有蜜蜂，我们就无法生存。"
           }
         },
         {
@@ -2789,6 +2936,12 @@ window.JINAN_PAPERS.push({
               "play an important role in 在……中起重要作用",
               "protect 保护"
             ]
+          },
+          "optionsZh": {
+            "A": "你对这些动物感兴趣吗？",
+            "B": "你有什么建议吗？",
+            "C": "我们怎样才能保护这些动物？",
+            "D": "我们需要保护动物吗？"
           }
         },
         {
@@ -2823,6 +2976,12 @@ window.JINAN_PAPERS.push({
               "pleasure 荣幸；乐趣",
               "Congratulations! 祝贺你！"
             ]
+          },
+          "optionsZh": {
+            "A": "没关系。",
+            "B": "听到这个消息我很难过。",
+            "C": "不客气；这是我的荣幸。",
+            "D": "祝贺你！"
           }
         }
       ],
@@ -3097,6 +3256,13 @@ window.JINAN_PAPERS.push({
               "car accident 车祸",
               "although 尽管"
             ]
+          },
+          "stemZh": "第 51 空：一个 10 岁的男孩决定学柔道，尽管他因为一场汽车______而失去了左臂。",
+          "optionsZh": {
+            "A": "打架；战斗",
+            "B": "战争",
+            "C": "事故；意外",
+            "D": "观点；意见"
           }
         },
         {
@@ -3131,6 +3297,13 @@ window.JINAN_PAPERS.push({
               "be famous for 因……而出名",
               "clever 聪明的"
             ]
+          },
+          "stemZh": "第 52 空：男孩开始跟着一位柔道老师上课。这位老师以______而出名。",
+          "optionsZh": {
+            "A": "聪明的",
+            "B": "年老的；旧的",
+            "C": "有趣的；滑稽的",
+            "D": "奇怪的"
           }
         },
         {
@@ -3165,6 +3338,13 @@ window.JINAN_PAPERS.push({
               "month 月",
               "move n. 招式"
             ]
+          },
+          "stemZh": "第 53 空：男孩学得很好，可是三______过去了，老师只教了他一招。",
+          "optionsZh": {
+            "A": "分钟（minute 的复数）",
+            "B": "小时（hour 的复数）",
+            "C": "天；日（day 的复数）",
+            "D": "月（month 的复数）"
           }
         },
         {
@@ -3199,6 +3379,13 @@ window.JINAN_PAPERS.push({
               "understand 理解",
               "why 为什么"
             ]
+          },
+          "stemZh": "第 54 空：男孩不明白老师______这样做。",
+          "optionsZh": {
+            "A": "为什么",
+            "B": "如何；怎样",
+            "C": "什么时候",
+            "D": "因为"
           }
         },
         {
@@ -3233,6 +3420,13 @@ window.JINAN_PAPERS.push({
               "more 更多的",
               "shouldn't 不应该"
             ]
+          },
+          "stemZh": "第 55 空：“老师，”男孩终于开口了，“这一招我已经学了好几个月了。难道我不该学______招式吗？”",
+          "optionsZh": {
+            "A": "许多（修饰可数名词）",
+            "B": "许多（修饰不可数名词）",
+            "C": "更多的（many/much 的比较级）",
+            "D": "最多的（many/much 的最高级）"
           }
         },
         {
@@ -3268,6 +3462,13 @@ window.JINAN_PAPERS.push({
               "keep doing 继续做",
               "train 训练"
             ]
+          },
+          "stemZh": "第 56 空：男孩不太明白，但他______老师，继续训练。",
+          "optionsZh": {
+            "A": "和……打架（fight with 的过去式）",
+            "B": "听从；听（listen to 的过去式）",
+            "C": "嘲笑（laugh at 的过去式）",
+            "D": "和……交谈（talk with 的过去式）"
           }
         },
         {
@@ -3302,6 +3503,13 @@ window.JINAN_PAPERS.push({
               "take sb. to 带某人去",
               "competition 比赛"
             ]
+          },
+          "stemZh": "第 57 空：几个月后，老师带男孩______他的第一场比赛。",
+          "optionsZh": {
+            "A": "为了；对于",
+            "B": "到；向",
+            "C": "在（某处、某时刻）",
+            "D": "在……里"
           }
         },
         {
@@ -3336,6 +3544,13 @@ window.JINAN_PAPERS.push({
               "easily 轻松地",
               "match 比赛"
             ]
+          },
+          "stemZh": "第 58 空：男孩______赢下了前两场比赛。",
+          "optionsZh": {
+            "A": "轻松地；容易地",
+            "B": "新鲜地；刚刚",
+            "C": "可能；大概",
+            "D": "实际上；事实上"
           }
         },
         {
@@ -3370,6 +3585,13 @@ window.JINAN_PAPERS.push({
               "difficult 困难的",
               "after some time 过了一段时间"
             ]
+          },
+          "stemZh": "第 59 空：第三场比赛很______，但过了一段时间，他用那一招赢了。",
+          "optionsZh": {
+            "A": "严重的；严肃的",
+            "B": "困难的；艰难的",
+            "C": "舒服的",
+            "D": "熟悉的"
           }
         },
         {
@@ -3405,6 +3627,13 @@ window.JINAN_PAPERS.push({
               "experienced 有经验的",
               "strong 强壮的"
             ]
+          },
+          "stemZh": "第 60 空：在接下来也是最后一场比赛中，他的对手更高大、______，也更有经验。",
+          "optionsZh": {
+            "A": "更苗条的（slim 的比较级）",
+            "B": "更害羞的（shy 的比较级）",
+            "C": "更大声的（loud 的比较级）",
+            "D": "更强壮的（strong 的比较级）"
           }
         },
         {
@@ -3439,6 +3668,13 @@ window.JINAN_PAPERS.push({
               "go wrong 出差错",
               "referee 裁判"
             ]
+          },
+          "stemZh": "第 61 空：裁判想停止比赛，因为他不想让______出差错。",
+          "optionsZh": {
+            "A": "某人",
+            "B": "某事；某物",
+            "C": "任何事；任何东西",
+            "D": "没有人"
           }
         },
         {
@@ -3473,6 +3709,13 @@ window.JINAN_PAPERS.push({
               "make a mistake 犯错",
               "quickly 迅速地"
             ]
+          },
+          "stemZh": "第 62 空：很快，他的对手出现了一个______。男孩迅速对他使出了那一招。",
+          "optionsZh": {
+            "A": "噪音；声音",
+            "B": "选择",
+            "C": "差异；不同",
+            "D": "错误；失误"
           }
         },
         {
@@ -3508,6 +3751,13 @@ window.JINAN_PAPERS.push({
               "first 第一",
               "second 第二"
             ]
+          },
+          "stemZh": "第 63 空：“你能赢有______原因。”老师说。",
+          "optionsZh": {
+            "A": "一",
+            "B": "二；两",
+            "C": "三",
+            "D": "四"
           }
         },
         {
@@ -3543,6 +3793,13 @@ window.JINAN_PAPERS.push({
               "the only way to do 唯一的办法",
               "stop 阻止"
             ]
+          },
+          "stemZh": "第 64 空：第二，你的对手要阻止那一招，唯一的办法就是______你的左臂。",
+          "optionsZh": {
+            "A": "拉；拖",
+            "B": "移动",
+            "C": "触摸；碰",
+            "D": "切；割"
           }
         },
         {
@@ -3578,6 +3835,13 @@ window.JINAN_PAPERS.push({
               "How ...! 多么……啊！",
               "interesting 有趣的"
             ]
+          },
+          "stemZh": "第 65 空：多么好的老师啊，这个故事______有趣啊！",
+          "optionsZh": {
+            "A": "什么；多么（修饰名词）",
+            "B": "多么（一个）……（修饰单数可数名词）",
+            "C": "多么（一个）……（修饰以元音音素开头的单数可数名词）",
+            "D": "多么（修饰形容词或副词）"
           }
         }
       ],

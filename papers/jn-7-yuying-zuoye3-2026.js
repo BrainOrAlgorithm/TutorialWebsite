@@ -71,6 +71,13 @@ window.JINAN_PAPERS.push({
               "be from 来自",
               "America n. 美国"
             ]
+          },
+          "stemZh": "Linda 来自________。",
+          "optionsZh": {
+            "A": "中国",
+            "B": "美国",
+            "C": "英格兰（英国）",
+            "D": "日本"
           }
         },
         {
@@ -107,6 +114,13 @@ window.JINAN_PAPERS.push({
               "lesson n. 课",
               "hip-hop n. 嘻哈音乐"
             ]
+          },
+          "stemZh": "________是一名老师。",
+          "optionsZh": {
+            "A": "Linda（人名）",
+            "B": "John Green（人名）",
+            "C": "Liu Mei（人名）",
+            "D": "Yukio（人名）"
           }
         },
         {
@@ -141,7 +155,8 @@ window.JINAN_PAPERS.push({
               "telephone number 电话号码",
               "QQ number QQ 号码"
             ]
-          }
+          },
+          "stemZh": "Liu Mei 的电话号码是________。"
         },
         {
           "id": "24",
@@ -176,6 +191,13 @@ window.JINAN_PAPERS.push({
               "Japan n. 日本",
               "England n. 英格兰；英国"
             ]
+          },
+          "stemZh": "________来自亚洲。",
+          "optionsZh": {
+            "A": "John Green（人名）",
+            "B": "Yukio 和 Linda",
+            "C": "Liu Mei 和 Yukio",
+            "D": "Linda 和 John Green"
           }
         },
         {
@@ -211,6 +233,13 @@ window.JINAN_PAPERS.push({
               "pop music 流行音乐",
               "like ... best 最喜欢……"
             ]
+          },
+          "stemZh": "下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "580-7231 是 Yukio 的 QQ 号码。",
+            "B": "John 来自美国。",
+            "C": "Liu Mei 和她的朋友都喜欢跳舞。",
+            "D": "Linda 是 Brown 先生的学生。"
           }
         }
       ],
@@ -582,6 +611,13 @@ window.JINAN_PAPERS.push({
               "floor n. 楼层",
               "office n. 办公室"
             ]
+          },
+          "stemZh": "教学楼的一楼有什么？",
+          "optionsZh": {
+            "A": "教室。",
+            "B": "科学实验室。",
+            "C": "老师们的办公室。",
+            "D": "餐厅。"
           }
         },
         {
@@ -616,7 +652,8 @@ window.JINAN_PAPERS.push({
               "computer room 电脑室",
               "sixty num. 六十"
             ]
-          }
+          },
+          "stemZh": "电脑室里有多少台电脑？"
         },
         {
           "id": "28",
@@ -651,6 +688,13 @@ window.JINAN_PAPERS.push({
               "in front of 在……前面",
               "on the left of 在……左边"
             ]
+          },
+          "stemZh": "图书馆在哪里？",
+          "optionsZh": {
+            "A": "在操场后面。",
+            "B": "在餐厅的左边。",
+            "C": "在电脑室的前面。",
+            "D": "在校园的中间。"
           }
         },
         {
@@ -687,6 +731,13 @@ window.JINAN_PAPERS.push({
               "on the right of 在……右边",
               "dining hall 餐厅"
             ]
+          },
+          "stemZh": "下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "Billy 在读八年级。",
+            "B": "校园很脏。",
+            "C": "操场在教学楼的左边。",
+            "D": "餐厅在图书馆的左边。"
           }
         },
         {
@@ -722,6 +773,13 @@ window.JINAN_PAPERS.push({
               "nice adj. 好的；美好的",
               "schoolyard n. 校园"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "我的好学校",
+            "B": "我学校的一张图片",
+            "C": "教学楼",
+            "D": "一间大电脑室"
           }
         }
       ],
@@ -1010,6 +1068,13 @@ window.JINAN_PAPERS.push({
               "in the future 在未来",
               "What is ... like? ……是什么样的？"
             ]
+          },
+          "stemZh": "作者是如何开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过提出一个问题。",
+            "B": "通过给出一个数字。",
+            "C": "通过讲一个故事。",
+            "D": "通过画一幅画。"
           }
         },
         {
@@ -1045,6 +1110,13 @@ window.JINAN_PAPERS.push({
               "screen n. 屏幕",
               "VR glasses VR 眼镜"
             ]
+          },
+          "stemZh": "未来的教室里有几样新东西？",
+          "optionsZh": {
+            "A": "两样。",
+            "B": "三样。",
+            "C": "四样。",
+            "D": "五样。"
           }
         },
         {
@@ -1080,7 +1152,8 @@ window.JINAN_PAPERS.push({
               "talk with 和……交谈",
               "interactive desk 交互式课桌"
             ]
-          }
+          },
+          "stemZh": "学生们可以在他们的交互式课桌上做什么？\n① 写作业。　② 看电影。　③ 读书。　④ 和朋友聊天。"
         },
         {
           "id": "34",
@@ -1117,6 +1190,13 @@ window.JINAN_PAPERS.push({
               "have classes 上课",
               "experience n. 经历"
             ]
+          },
+          "stemZh": "看这张思维导图。我们可以在____▲____处填入哪一项？",
+          "optionsZh": {
+            "A": "难过的；戴 VR 眼镜",
+            "B": "开心的；上课",
+            "C": "伤心的；参观不同的地方",
+            "D": "感兴趣的；交朋友"
           }
         },
         {
@@ -1152,6 +1232,13 @@ window.JINAN_PAPERS.push({
               "science n. 科学",
               "possibility n. 可能性"
             ]
+          },
+          "stemZh": "你可能会在杂志的哪个版块找到这篇短文？",
+          "optionsZh": {
+            "A": "故事。",
+            "B": "音乐。",
+            "C": "科学。",
+            "D": "电影。"
           }
         }
       ],
@@ -2051,31 +2138,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Don't be shy."
+          "text": "Don't be shy.",
+          "zh": "不要害羞。"
         },
         {
           "key": "B",
-          "text": "Say thanks often."
+          "text": "Say thanks often.",
+          "zh": "要常说谢谢。"
         },
         {
           "key": "C",
-          "text": "Here are some ways."
+          "text": "Here are some ways.",
+          "zh": "这里有一些方法。"
         },
         {
           "key": "D",
-          "text": "Talk with your family."
+          "text": "Talk with your family.",
+          "zh": "和你的家人交谈。"
         },
         {
           "key": "E",
-          "text": "We can do some things to help our parents."
+          "text": "We can do some things to help our parents.",
+          "zh": "我们可以做一些事情来帮助父母。"
         },
         {
           "key": "F",
-          "text": "We can also take a walk together after dinner."
+          "text": "We can also take a walk together after dinner.",
+          "zh": "我们还可以在晚饭后一起散步。"
         },
         {
           "key": "G",
-          "text": "There are many ways to spend time with our family."
+          "text": "There are many ways to spend time with our family.",
+          "zh": "有很多和家人共度时光的方法。"
         }
       ]
     },
@@ -2126,7 +2220,8 @@ window.JINAN_PAPERS.push({
               "feed v. 喂（养）",
               "on weekends 在周末"
             ]
-          }
+          },
+          "stemZh": "欢迎来到我爷爷的农场。看！我们这里有奶牛、鸡和两条狗。在农场上，我们能看到很多树。我经常在周末去那里。我喜欢喂鸡。这非常有趣。"
         },
         {
           "id": "42",
@@ -2165,7 +2260,8 @@ window.JINAN_PAPERS.push({
               "grandparent n. 祖父（母）",
               "nurse n. 护士"
             ]
-          }
+          },
+          "stemZh": "看看我家这张漂亮的照片。这些是我的祖父母。他们很和蔼。那些是我的父母。我爸爸是老师，我妈妈是护士。这个男孩是我的弟弟。他五岁。这个女孩是谁？是我！我非常爱我的大家庭。"
         },
         {
           "id": "43",
@@ -2204,7 +2300,8 @@ window.JINAN_PAPERS.push({
               "phone number 电话号码",
               "baseball n. 棒球"
             ]
-          }
+          },
+          "stemZh": "大家好。我是 Tom。我 12 岁。这是我的好朋友 Eric。他姓 Green。他的电话号码是 456-9087。他喜欢蓝色。我们每天一起上学。我们经常在放学后打棒球。"
         },
         {
           "id": "44",
@@ -2244,7 +2341,8 @@ window.JINAN_PAPERS.push({
               "ruler n. 尺子",
               "notebook n. 笔记本"
             ]
-          }
+          },
+          "stemZh": "哦，不好了！我找不到我的铅笔了。它在我的书包里吗？不在。我的笔记本在哪里？它在书桌上吗？不在。我的尺子也丢了。你能帮我找找我的学习用品吗？我上英语课要用到它们。"
         },
         {
           "id": "45",
@@ -2283,7 +2381,8 @@ window.JINAN_PAPERS.push({
               "under prep. 在……下面",
               "tidy adj. 整洁的"
             ]
-          }
+          },
+          "stemZh": "这是我房间的一张照片。你可以在照片里看到一张床、一张书桌和一个书柜。我的书包在书桌上。我的书在书柜里。我的棒球在床底下。我的房间很整洁。我非常喜欢它。"
         }
       ],
       "handout": {
@@ -2850,23 +2949,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Introduction of My Family"
+          "text": "Introduction of My Family",
+          "zh": "我的家庭介绍"
         },
         {
           "key": "B",
-          "text": "Welcome to Our Farm"
+          "text": "Welcome to Our Farm",
+          "zh": "欢迎来到我们的农场"
         },
         {
           "key": "C",
-          "text": "Looking for My School Things"
+          "text": "Looking for My School Things",
+          "zh": "寻找我的学习用品"
         },
         {
           "key": "D",
-          "text": "My Good Friend and Me"
+          "text": "My Good Friend and Me",
+          "zh": "我的好朋友和我"
         },
         {
           "key": "E",
-          "text": "A Picture of My Room"
+          "text": "A Picture of My Room",
+          "zh": "我房间的一张照片"
         }
       ]
     },
@@ -2924,6 +3028,12 @@ window.JINAN_PAPERS.push({
               "kind adj. 和蔼的",
               "take sb. to ... 带某人去……"
             ]
+          },
+          "optionsZh": {
+            "A": "他们是谁？",
+            "B": "它们是什么颜色的？",
+            "C": "老师们人好吗？",
+            "D": "你的新学校是什么样的？"
           }
         },
         {
@@ -2959,6 +3069,12 @@ window.JINAN_PAPERS.push({
               "storybook n. 故事书",
               "by the window 在窗边"
             ]
+          },
+          "optionsZh": {
+            "A": "图书馆整洁吗？",
+            "B": "谁和你一起去图书馆？",
+            "C": "你有很多英语书吗？",
+            "D": "你喜欢在那儿读书吗？"
           }
         },
         {
@@ -2994,6 +3110,12 @@ window.JINAN_PAPERS.push({
               "uncle n. 叔叔；舅舅",
               "outside town 在城外"
             ]
+          },
+          "optionsZh": {
+            "A": "你喜欢读什么？",
+            "B": "你有新朋友吗？",
+            "C": "Oscar 是你的堂（表）兄弟吗？",
+            "D": "Oscar 喜欢什么？"
           }
         },
         {
@@ -3029,6 +3151,12 @@ window.JINAN_PAPERS.push({
               "geese n. 鹅（goose 的复数）",
               "even adv. 甚至"
             ]
+          },
+          "optionsZh": {
+            "A": "在农场上你能看到什么？",
+            "B": "农场上有树吗？",
+            "C": "你怎么去农场？",
+            "D": "农场在哪里？"
           }
         },
         {
@@ -3064,6 +3192,12 @@ window.JINAN_PAPERS.push({
               "join v. 加入",
               "next time 下次"
             ]
+          },
+          "optionsZh": {
+            "A": "你喜欢那些动物吗？",
+            "B": "你什么时候去那儿？",
+            "C": "谁去农场？",
+            "D": "下次我能和你一起去参观农场吗？"
           }
         }
       ],
@@ -3356,6 +3490,13 @@ window.JINAN_PAPERS.push({
               "come from 来自",
               "the UK 英国"
             ]
+          },
+          "stemZh": "第 51 空：我______英国。",
+          "optionsZh": {
+            "A": "看",
+            "B": "来自",
+            "C": "听",
+            "D": "和……一起玩；玩……"
           }
         },
         {
@@ -3390,6 +3531,13 @@ window.JINAN_PAPERS.push({
               "photo n. 照片",
               "picture n. 照片；图画"
             ]
+          },
+          "stemZh": "第 52 空：这是我家的两张漂亮的______。",
+          "optionsZh": {
+            "A": "单元（unit 的复数）",
+            "B": "钥匙（key 的复数）",
+            "C": "照片（photo 的复数）",
+            "D": "院子（yard 的复数）"
           }
         },
         {
@@ -3424,6 +3572,13 @@ window.JINAN_PAPERS.push({
               "play the guitar 弹吉他",
               "like doing sth. 喜欢做某事"
             ]
+          },
+          "stemZh": "第 53 空：他喜欢动物，也喜欢______吉他。",
+          "optionsZh": {
+            "A": "弹奏；玩（play 的 -ing 形式）",
+            "B": "开始（start 的 -ing 形式）",
+            "C": "拼写（spell 的 -ing 形式）",
+            "D": "需要（need 的 -ing 形式）"
           }
         },
         {
@@ -3458,6 +3613,13 @@ window.JINAN_PAPERS.push({
               "with prep. 有；带有",
               "grass n. 草"
             ]
+          },
+          "stemZh": "第 54 空：他有一个______绿草的大农场。",
+          "optionsZh": {
+            "A": "到；向",
+            "B": "为了；给",
+            "C": "有；带有",
+            "D": "关于"
           }
         },
         {
@@ -3492,6 +3654,13 @@ window.JINAN_PAPERS.push({
               "different adj. 不同的",
               "kind n. 种类"
             ]
+          },
+          "stemZh": "第 55 空：你能看到许多______种类的动物。",
+          "optionsZh": {
+            "A": "满的；饱的",
+            "B": "大的",
+            "C": "聪明的",
+            "D": "不同的"
           }
         },
         {
@@ -3527,6 +3696,13 @@ window.JINAN_PAPERS.push({
               "duck n. 鸭子",
               "sheep n. 绵羊"
             ]
+          },
+          "stemZh": "第 56 空：那里有五头黑白相间的奶牛、三只白色的______、十只鸡和六只棕色的鸭子。",
+          "optionsZh": {
+            "A": "马（horse 的复数）",
+            "B": "猫（cat 的复数）",
+            "C": "兔子（rabbit 的复数）",
+            "D": "绵羊；羊（单复数同形）"
           }
         },
         {
@@ -3561,6 +3737,13 @@ window.JINAN_PAPERS.push({
               "count v. 数",
               "twenty num. 二十"
             ]
+          },
+          "stemZh": "第 57 空：他有多少只绵羊呢？让我______！哦，二十只！",
+          "optionsZh": {
+            "A": "数；数数",
+            "B": "制作；使",
+            "C": "拼写",
+            "D": "饲养；举起"
           }
         },
         {
@@ -3596,6 +3779,13 @@ window.JINAN_PAPERS.push({
               "tell jokes 讲笑话",
               "listen to music 听音乐"
             ]
+          },
+          "stemZh": "第 58 空：我喜欢和叔叔待在一起，______我们经常一起听音乐、讲笑话！",
+          "optionsZh": {
+            "A": "或者；否则",
+            "B": "在……之前",
+            "C": "但是",
+            "D": "因为"
           }
         },
         {
@@ -3631,6 +3821,13 @@ window.JINAN_PAPERS.push({
               "else adv. 别的；其他的",
               "even adv. 甚至"
             ]
+          },
+          "stemZh": "第 59 空：我爸爸喜欢读书，我妈妈______喜欢读书。",
+          "optionsZh": {
+            "A": "别的；其他的",
+            "B": "也",
+            "C": "甚至",
+            "D": "一起"
           }
         },
         {
@@ -3665,6 +3862,13 @@ window.JINAN_PAPERS.push({
               "need to do sth. 需要做某事",
               "each other 互相"
             ]
+          },
+          "stemZh": "第 60 空：他们说______需要多读些书。",
+          "optionsZh": {
+            "A": "你；你们",
+            "B": "我",
+            "C": "她",
+            "D": "他"
           }
         }
       ],

@@ -72,6 +72,13 @@ window.JINAN_PAPERS.push({
               "rainy adj. 下雨的",
               "cloudy adj. 多云的"
             ]
+          },
+          "stemZh": "Yaming 一家可以在哪一天游览 Nature Park（自然公园）？",
+          "optionsZh": {
+            "A": "11 月 4 日。",
+            "B": "11 月 5 日。",
+            "C": "11 月 6 日。",
+            "D": "11 月 7 日。"
           }
         },
         {
@@ -108,6 +115,13 @@ window.JINAN_PAPERS.push({
               "exhibit n. 展品",
               "indoors adv. 在室内"
             ]
+          },
+          "stemZh": "游客在 History Museum（历史博物馆）可以做什么？",
+          "optionsZh": {
+            "A": "上自然课。",
+            "B": "观察各种各样的植物。",
+            "C": "给展品拍照。",
+            "D": "了解中国文化。"
           }
         },
         {
@@ -143,6 +157,13 @@ window.JINAN_PAPERS.push({
               "line n. 线路",
               "transfer v. 换乘"
             ]
+          },
+          "stemZh": "Yaming 在 Sunshine Hotel（阳光酒店）。他想去 Hill Zoo（山丘动物园）。他可以乘坐哪条地铁线？",
+          "optionsZh": {
+            "A": "2 号线。",
+            "B": "3 号线。",
+            "C": "先乘 1 号线，再换乘 2 号线。",
+            "D": "先乘 2 号线，再换乘 3 号线。"
           }
         },
         {
@@ -179,6 +200,13 @@ window.JINAN_PAPERS.push({
               "row n. 排",
               "sold adj. 已售出的"
             ]
+          },
+          "stemZh": "在网上预订表演座位时，他们应该选择哪一排？",
+          "optionsZh": {
+            "A": "第 2 排。",
+            "B": "第 3 排。",
+            "C": "第 4 排。",
+            "D": "第 5 排。"
           }
         },
         {
@@ -214,6 +242,13 @@ window.JINAN_PAPERS.push({
               "booking information 订票信息",
               "local adj. 当地的"
             ]
+          },
+          "stemZh": "这些信息来自哪里？",
+          "optionsZh": {
+            "A": "https://www.greencitytrip.com（绿城旅游网）",
+            "B": "https://www.citywalk.com（城市漫步网）",
+            "C": "https://www.teenslife.com（青少年生活网）",
+            "D": "https://www.schoolnews.com（校园新闻网）"
           }
         }
       ],
@@ -645,6 +680,13 @@ window.JINAN_PAPERS.push({
               "badly adv. 严重地",
               "damage v. 损坏"
             ]
+          },
+          "stemZh": "一个阳光明媚的下午，怀特太太发现了什么？",
+          "optionsZh": {
+            "A": "脏了的水池。",
+            "B": "爱玩耍的孩子们。",
+            "C": "被损坏的花园。",
+            "D": "被折坏的花。"
           }
         },
         {
@@ -680,6 +722,13 @@ window.JINAN_PAPERS.push({
               "detective n. 侦探",
               "embarrass v. 使难堪"
             ]
+          },
+          "stemZh": "怀特先生为什么想出了一个侦探游戏？",
+          "optionsZh": {
+            "A": "为了查明是谁折坏了花。",
+            "B": "为了让他的三个孩子待在家里。",
+            "C": "为了教孩子们如何玩游戏。",
+            "D": "为了帮助孩子们更多地了解花。"
           }
         },
         {
@@ -715,6 +764,13 @@ window.JINAN_PAPERS.push({
               "work out 想出（办法）",
               "replant v. 重新种植"
             ]
+          },
+          "stemZh": "根据最后一段，接下来会发生什么？",
+          "optionsZh": {
+            "A": "一家人会再玩侦探游戏。",
+            "B": "一家人会一起重新种花。",
+            "C": "孩子们再也不能去花园了。",
+            "D": "怀特先生会让孩子们打扫房间。"
           }
         },
         {
@@ -751,6 +807,13 @@ window.JINAN_PAPERS.push({
               "stone path 石子路",
               "lie v. 说谎"
             ]
+          },
+          "stemZh": "根据线索和描述，可能是谁折坏了花？",
+          "optionsZh": {
+            "A": "Tom（人名）。",
+            "B": "Lily（人名）。",
+            "C": "Jack（人名）。",
+            "D": "怀特先生。"
           }
         },
         {
@@ -786,6 +849,13 @@ window.JINAN_PAPERS.push({
               "loving adj. 充满爱的",
               "smart adj. 聪明的"
             ]
+          },
+          "stemZh": "这篇文章的最佳标题是什么？",
+          "optionsZh": {
+            "A": "一次测试带来的教训",
+            "B": "一个开满鲜花的美丽花园",
+            "C": "一位慈爱又聪明的父亲",
+            "D": "如何保护花园里的花"
           }
         }
       ],
@@ -1222,6 +1292,13 @@ window.JINAN_PAPERS.push({
               "rest n. 休息",
               "heavy schoolwork 繁重的课业"
             ]
+          },
+          "stemZh": "设立春假和秋假的主要目的是什么？",
+          "optionsZh": {
+            "A": "给学生更多的时间。",
+            "B": "让学生得到休息。",
+            "C": "帮助父母省钱。",
+            "D": "让学校更受欢迎。"
           }
         },
         {
@@ -1257,6 +1334,13 @@ window.JINAN_PAPERS.push({
               "vacation n. 假期",
               "enjoyable adj. 令人愉快的"
             ]
+          },
+          "stemZh": "为什么这些假期能给家庭带来好消息？",
+          "optionsZh": {
+            "A": "孩子们可以整天在家写作业。",
+            "B": "父母可以带孩子去拥挤的地方。",
+            "C": "家人可以通过待在室内来避开交通拥堵。",
+            "D": "父母可以更容易地和孩子共度愉快的时光。"
           }
         },
         {
@@ -1296,7 +1380,8 @@ window.JINAN_PAPERS.push({
               "structure n. 结构",
               "challenge n. 挑战"
             ]
-          }
+          },
+          "stemZh": "这篇文章的结构是怎样的？"
         },
         {
           "id": "34",
@@ -1332,6 +1417,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "reform n. 改革"
             ]
+          },
+          "stemZh": "作者如何看待春假和秋假？",
+          "optionsZh": {
+            "A": "他支持它们。",
+            "B": "他反对它们。",
+            "C": "他对它们感到担忧。",
+            "D": "他对它们拿不准。"
           }
         },
         {
@@ -1367,6 +1459,13 @@ window.JINAN_PAPERS.push({
               "education n. 教育",
               "post n. 帖子"
             ]
+          },
+          "stemZh": "我们可以在哪里读到这篇文章？",
+          "optionsZh": {
+            "A": "在对一篇帖子的回复中。",
+            "B": "在一本家庭旅游指南中。",
+            "C": "在一名学生的日记中。",
+            "D": "在一个网上教育论坛上。"
           }
         }
       ],
@@ -1847,6 +1946,13 @@ window.JINAN_PAPERS.push({
               "spirit n. 精神",
               "year after year 年复一年"
             ]
+          },
+          "stemZh": "下列哪一项最能解释单词 industrious？",
+          "optionsZh": {
+            "A": "勤劳的；努力工作的",
+            "B": "强壮的",
+            "C": "强有力的；强大的",
+            "D": "忙碌的"
           }
         },
         {
@@ -1882,6 +1988,13 @@ window.JINAN_PAPERS.push({
               "touch the ground 着地",
               "tip n. 尖端"
             ]
+          },
+          "stemZh": "为什么熊比牛更容易用两条腿站立？",
+          "optionsZh": {
+            "A": "它们比牛聪明。",
+            "B": "它们的前腿更强壮。",
+            "C": "它们走路时整个脚掌着地。",
+            "D": "它们把更多的重量压在后腿上。"
           }
         },
         {
@@ -1917,6 +2030,13 @@ window.JINAN_PAPERS.push({
               "reason n. 原因",
               "along with 连同"
             ]
+          },
+          "stemZh": "哪一项可以填入第 4 段的“____▲____”处？",
+          "optionsZh": {
+            "A": "牛想用两条腿走路。",
+            "B": "体重并不是唯一的原因。",
+            "C": "熊几乎不能用两只脚站立。",
+            "D": "体重会引起很多问题。"
           }
         },
         {
@@ -1956,7 +2076,8 @@ window.JINAN_PAPERS.push({
               "whole feet 整个脚掌",
               "on all fours 四肢着地"
             ]
-          }
+          },
+          "stemZh": "哪幅图展示的移动方式与牛相同？"
         },
         {
           "id": "40",
@@ -1991,6 +2112,13 @@ window.JINAN_PAPERS.push({
               "pick fruits 摘水果",
               "early humans 早期人类"
             ]
+          },
+          "stemZh": "从文中可以找到哪个问题的答案？",
+          "optionsZh": {
+            "A": "牛为什么有前腿？",
+            "B": "一头刚出生的小牛有多重？",
+            "C": "熊走得比牛快吗？",
+            "D": "用两条腿走路对人类有什么帮助？"
           }
         }
       ],
@@ -2547,31 +2675,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It is the special social value."
+          "text": "It is the special social value.",
+          "zh": "（原因）是它特殊的社交价值。"
         },
         {
           "key": "B",
-          "text": "Many people visit the factory for the tart."
+          "text": "Many people visit the factory for the tart.",
+          "zh": "许多人为了这种蛋挞去参观这家工厂。"
         },
         {
           "key": "C",
-          "text": "However, doctors say the tart has too much energy."
+          "text": "However, doctors say the tart has too much energy.",
+          "zh": "然而，医生说这种蛋挞的能量（热量）太高了。"
         },
         {
           "key": "D",
-          "text": "Doctors remind us sweet food can bring happiness."
+          "text": "Doctors remind us sweet food can bring happiness.",
+          "zh": "医生提醒我们，甜食能带来快乐。"
         },
         {
           "key": "E",
-          "text": "They advise people to share it and eat small pieces."
+          "text": "They advise people to share it and eat small pieces.",
+          "zh": "他们建议人们分着吃，而且只吃小块。"
         },
         {
           "key": "F",
-          "text": "A food factory in Wuhan is busy making tarts these days."
+          "text": "A food factory in Wuhan is busy making tarts these days.",
+          "zh": "武汉的一家食品厂最近正忙着生产蛋挞。"
         },
         {
           "key": "G",
-          "text": "Sharing nice food with family brings warm time together."
+          "text": "Sharing nice food with family brings warm time together.",
+          "zh": "和家人分享美食，能带来温馨的团聚时光。"
         }
       ],
       "questions": [
@@ -3117,6 +3252,13 @@ window.JINAN_PAPERS.push({
               "take part in 参加",
               "last Friday 上周五"
             ]
+          },
+          "stemZh": "第 46 空：Jenny：嗨，Lisa。上周五我没看见你。______",
+          "optionsZh": {
+            "A": "你选了什么？",
+            "B": "你去哪儿了？",
+            "C": "你周末过得怎么样？",
+            "D": "你和谁一起去的？"
           }
         },
         {
@@ -3151,6 +3293,13 @@ window.JINAN_PAPERS.push({
               "sound v. 听起来",
               "be sorry to hear that 听到……很难过"
             ]
+          },
+          "stemZh": "第 47 空：Jenny：______ / Lisa：谢谢。你认识那对双胞胎兄弟 Tom 和 Jack 吗？",
+          "optionsZh": {
+            "A": "真的吗？比如什么？",
+            "B": "这是个好主意。",
+            "C": "听到这个消息我很难过。",
+            "D": "听起来太棒了。"
           }
         },
         {
@@ -3186,6 +3335,13 @@ window.JINAN_PAPERS.push({
               "outgoing adj. 外向的",
               "look like 看起来像"
             ]
+          },
+          "stemZh": "第 48 空：Jenny：认识。不过我只知道他们是 2 班的。______",
+          "optionsZh": {
+            "A": "他们多大了？",
+            "B": "他们是双胞胎吗？",
+            "C": "他们是什么样的人？",
+            "D": "他们长什么样？"
           }
         },
         {
@@ -3221,6 +3377,13 @@ window.JINAN_PAPERS.push({
               "wonderful adj. 精彩的",
               "show n. 表演"
             ]
+          },
+          "stemZh": "第 49 空：Jenny：真了不起！______",
+          "optionsZh": {
+            "A": "他们的表演怎么样？",
+            "B": "他们演奏了什么？",
+            "C": "谁演奏得更好？",
+            "D": "他们有什么不同？"
           }
         },
         {
@@ -3256,6 +3419,13 @@ window.JINAN_PAPERS.push({
               "win the first prize 获得一等奖",
               "process n. 过程"
             ]
+          },
+          "stemZh": "第 50 空：Lisa：没有。______",
+          "optionsZh": {
+            "A": "而且他们取得了进步。",
+            "B": "但他们尽力了。",
+            "C": "而且他们不会一起演奏了。",
+            "D": "但他们不敢相信那件事。"
           }
         }
       ],
@@ -3564,6 +3734,13 @@ window.JINAN_PAPERS.push({
               "vine n. 藤蔓",
               "get close to 靠近"
             ]
+          },
+          "stemZh": "第 51 空：其他植物都替大树感到______。",
+          "optionsZh": {
+            "A": "高兴的",
+            "B": "惋惜的；难过的",
+            "C": "生气的",
+            "D": "疲倦的"
           }
         },
         {
@@ -3599,6 +3776,13 @@ window.JINAN_PAPERS.push({
               "sunlight n. 阳光",
               "lazy adj. 懒惰的"
             ]
+          },
+          "stemZh": "第 52 空：它们认为，这根懒惰的藤蔓正在伤害这棵大树，偷走______阳光和水分。",
+          "optionsZh": {
+            "A": "它的",
+            "B": "他们的；它们的",
+            "C": "它（主格或宾格）",
+            "D": "他们的（东西）；它们的（东西）（名词性物主代词）"
           }
         },
         {
@@ -3633,6 +3817,13 @@ window.JINAN_PAPERS.push({
               "stop ... (from) doing 阻止……做",
               "grow taller 长得更高"
             ]
+          },
+          "stemZh": "第 53 空：它会阻止大树______得更高。",
+          "optionsZh": {
+            "A": "感觉（feel 的 -ing 形式）",
+            "B": "似乎；好像（seem 的 -ing 形式）",
+            "C": "看起来（look 的 -ing 形式）",
+            "D": "生长；变得（grow 的 -ing 形式）"
           }
         },
         {
@@ -3668,6 +3859,13 @@ window.JINAN_PAPERS.push({
               "work v. 奏效",
               "try to do 试图做"
             ]
+          },
+          "stemZh": "第 54 空：风也试图把藤蔓吹走，但从来没有______。",
+          "optionsZh": {
+            "A": "失败（fail 的过去式）",
+            "B": "开始（start 的过去式）",
+            "C": "起作用；奏效（work 的过去式）",
+            "D": "离开（leave 的过去式）"
           }
         },
         {
@@ -3703,6 +3901,13 @@ window.JINAN_PAPERS.push({
               "question v. 质疑",
               "though conj. 尽管"
             ]
+          },
+          "stemZh": "第 55 空：随着岁月流逝，路人们都质疑大树的选择，______藤蔓直到现在都没有伤害过它。",
+          "optionsZh": {
+            "A": "但是",
+            "B": "虽然；尽管",
+            "C": "因为",
+            "D": "如果"
           }
         },
         {
@@ -3738,6 +3943,13 @@ window.JINAN_PAPERS.push({
               "powerful adj. 强大的",
               "finally adv. 最终"
             ]
+          },
+          "stemZh": "第 56 空：他们认为这根没用的藤蔓______会害死这棵强大的树。",
+          "optionsZh": {
+            "A": "最终；终于",
+            "B": "迅速地",
+            "C": "突然",
+            "D": "容易地"
           }
         },
         {
@@ -3773,6 +3985,13 @@ window.JINAN_PAPERS.push({
               "sweep v. 席卷（swept）",
               "terrible adj. 可怕的"
             ]
+          },
+          "stemZh": "第 57 空：一个寒冷的冬天带来了一场可怕的暴风雪，______了整片森林。",
+          "optionsZh": {
+            "A": "错过；想念（miss 的过去式）",
+            "B": "珍惜；珍藏（treasure 的过去式）",
+            "C": "席卷；扫（sweep 的过去式）",
+            "D": "使温暖（warm 的过去式）"
           }
         },
         {
@@ -3808,6 +4027,13 @@ window.JINAN_PAPERS.push({
               "weight n. 重量",
               "break down 折断"
             ]
+          },
+          "stemZh": "第 58 空：许多高大的树在巨大的______下折断了，使整片森林陷入危险之中。",
+          "optionsZh": {
+            "A": "噪音",
+            "B": "高度",
+            "C": "光；光线",
+            "D": "重量；重压"
           }
         },
         {
@@ -3843,6 +4069,13 @@ window.JINAN_PAPERS.push({
               "straight adv. 笔直地",
               "without any hurt 毫发无损"
             ]
+          },
+          "stemZh": "第 59 空：令人们大为______的是，这棵老树笔直地挺立着，毫发无损。",
+          "optionsZh": {
+            "A": "运气",
+            "B": "惊讶；惊喜",
+            "C": "胜利",
+            "D": "希望"
           }
         },
         {
@@ -3878,6 +4111,13 @@ window.JINAN_PAPERS.push({
               "fall v. 倒下",
               "storm n. 暴风雪"
             ]
+          },
+          "stemZh": "第 60 空：没有人明白，当许多更强壮的树都倒下时，它______没有在暴风雪中倒下。",
+          "optionsZh": {
+            "A": "什么时候",
+            "B": "在哪里",
+            "C": "如何；怎样",
+            "D": "为什么"
           }
         },
         {
@@ -3913,6 +4153,13 @@ window.JINAN_PAPERS.push({
               "tell the truth 说出真相",
               "burden n. 负担"
             ]
+          },
+          "stemZh": "第 61 空：一位森林科学家道出了______。",
+          "optionsZh": {
+            "A": "真相；事实",
+            "B": "问题",
+            "C": "规则",
+            "D": "错误"
           }
         },
         {
@@ -3948,6 +4195,13 @@ window.JINAN_PAPERS.push({
               "rope n. 绳子",
               "protect ... from ... 保护……免受……"
             ]
+          },
+          "stemZh": "第 62 空：多年来，它一直稳固着大树，就像一个结实的______，在暴风雨的日子里保护大树不被折断。",
+          "optionsZh": {
+            "A": "花",
+            "B": "绳子；绳索",
+            "C": "云",
+            "D": "翅膀"
           }
         },
         {
@@ -3983,6 +4237,13 @@ window.JINAN_PAPERS.push({
               "turn out to be 结果是",
               "helper n. 帮手"
             ]
+          },
+          "stemZh": "第 63 空：这株不起眼的植物原来是大树最大的______。",
+          "optionsZh": {
+            "A": "秘密",
+            "B": "奖品；奖赏",
+            "C": "兴趣；利益",
+            "D": "帮手；助手"
           }
         },
         {
@@ -4018,6 +4279,13 @@ window.JINAN_PAPERS.push({
               "weak adj. 柔弱的",
               "useless adj. 无用的"
             ]
+          },
+          "stemZh": "第 64 空：……柔弱并不______无用……",
+          "optionsZh": {
+            "A": "使；制作",
+            "B": "展示；表明",
+            "C": "意味着",
+            "D": "拿；花费"
           }
         },
         {
@@ -4053,6 +4321,13 @@ window.JINAN_PAPERS.push({
               "stay together 相守",
               "powerful adj. 有力量的"
             ]
+          },
+          "stemZh": "第 65 空：……而______地相守往往是最有力量的。",
+          "optionsZh": {
+            "A": "安静地；默默地",
+            "B": "新鲜地；刚刚",
+            "C": "缓慢地",
+            "D": "沉重地；大量地"
           }
         }
       ],

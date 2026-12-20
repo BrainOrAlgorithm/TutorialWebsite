@@ -906,6 +906,13 @@ window.JINAN_PAPERS.push({
               "years old ……岁",
               "October n. 十月"
             ]
+          },
+          "stemZh": "在 2024 年 10 月 1 日，Dave 多大了？",
+          "optionsZh": {
+            "A": "10 岁。",
+            "B": "11 岁。",
+            "C": "12 岁。",
+            "D": "13 岁。"
           }
         },
         {
@@ -942,6 +949,13 @@ window.JINAN_PAPERS.push({
               "aunt n. 姑姑；阿姨",
               "classmate n. 同学"
             ]
+          },
+          "stemZh": "Jenny 是谁？",
+          "optionsZh": {
+            "A": "Dave 的妈妈。",
+            "B": "Dave 的阿姨。",
+            "C": "Dave 的朋友。",
+            "D": "Dave 的同学。"
           }
         },
         {
@@ -979,7 +993,8 @@ window.JINAN_PAPERS.push({
               "reading n. 阅读",
               "drawing n. 画画"
             ]
-          }
+          },
+          "stemZh": "下列哪一项是 Dave 的爱好之一？"
         },
         {
           "id": "4",
@@ -1014,6 +1029,13 @@ window.JINAN_PAPERS.push({
               "England n. 英格兰（英国）",
               "live in 居住在"
             ]
+          },
+          "stemZh": "Dave 来自哪里？",
+          "optionsZh": {
+            "A": "英格兰。",
+            "B": "中国。",
+            "C": "美国。",
+            "D": "澳大利亚。"
           }
         },
         {
@@ -1050,6 +1072,13 @@ window.JINAN_PAPERS.push({
               "same adj. 相同的",
               "learn v. 得知；了解到"
             ]
+          },
+          "stemZh": "从 Dave 的信息卡中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "Dave 姓 Black。",
+            "B": "Dave 现在在英格兰伦敦。",
+            "C": "Dave 的父母在同一所学校。",
+            "D": "Dave 的电话号码是 458822。"
           }
         }
       ],
@@ -1424,6 +1453,13 @@ window.JINAN_PAPERS.push({
               "carrot n. 胡萝卜",
               "potato n. 土豆"
             ]
+          },
+          "stemZh": "除了________，你在农场上可以看到很多蔬菜。",
+          "optionsZh": {
+            "A": "胡萝卜",
+            "B": "西红柿",
+            "C": "土豆",
+            "D": "苹果"
           }
         },
         {
@@ -1459,6 +1495,13 @@ window.JINAN_PAPERS.push({
               "juicy adj. 多汁的",
               "cheap adj. 便宜的"
             ]
+          },
+          "stemZh": "Kate 为什么喜欢西红柿？",
+          "optionsZh": {
+            "A": "因为它们很便宜。",
+            "B": "因为它们又大又多汁。",
+            "C": "因为她可以在学校吃它们。",
+            "D": "因为一个西红柿只要两元钱。"
           }
         },
         {
@@ -1495,6 +1538,13 @@ window.JINAN_PAPERS.push({
               "feed v. 喂",
               "ride v. 骑"
             ]
+          },
+          "stemZh": "关于这些动物，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "有三种动物。",
+            "B": "有十五匹马。",
+            "C": "他们可以用西红柿喂兔子。",
+            "D": "他们不能骑马。"
           }
         },
         {
@@ -1531,7 +1581,8 @@ window.JINAN_PAPERS.push({
               "passage n. 短文",
               "also adv. 也"
             ]
-          }
+          },
+          "stemZh": "这篇短文正确的结构是哪一项？"
         },
         {
           "id": "10",
@@ -1567,6 +1618,13 @@ window.JINAN_PAPERS.push({
               "lovely adj. 可爱的",
               "cute adj. 可爱的"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "我的学校农场",
+            "B": "最喜欢的蔬菜",
+            "C": "我可爱的学校",
+            "D": "可爱的动物们"
           }
         }
       ],
@@ -1972,6 +2030,13 @@ window.JINAN_PAPERS.push({
               "wet adj. 湿的",
               "look for 寻找"
             ]
+          },
+          "stemZh": "Josh 今天没穿他的蓝袜子，因为________。",
+          "optionsZh": {
+            "A": "它们旧了",
+            "B": "它们是湿的",
+            "C": "他找不到它们",
+            "D": "他不喜欢它们"
           }
         },
         {
@@ -2007,7 +2072,8 @@ window.JINAN_PAPERS.push({
               "work hard 努力学习（工作）",
               "get good grades 取得好成绩"
             ]
-          }
+          },
+          "stemZh": "画线词“silly”的意思是“________”。"
         },
         {
           "id": "13",
@@ -2042,6 +2108,13 @@ window.JINAN_PAPERS.push({
               "wear v. 戴；穿",
               "hat n. 帽子"
             ]
+          },
+          "stemZh": "Roger 认为他的________能给他带来好运。",
+          "optionsZh": {
+            "A": "黄色卡片",
+            "B": "绿色钢笔",
+            "C": "白色帽子",
+            "D": "蓝色袜子"
           }
         },
         {
@@ -2078,6 +2151,13 @@ window.JINAN_PAPERS.push({
               "be late for 迟到",
               "finally adv. 最后"
             ]
+          },
+          "stemZh": "关于 Josh，我们知道什么？",
+          "optionsZh": {
+            "A": "他考试迟到了。",
+            "B": "他在考试中取得了好成绩。",
+            "C": "他参加了一场英语考试。",
+            "D": "最后，他不开心。"
           }
         },
         {
@@ -2114,6 +2194,13 @@ window.JINAN_PAPERS.push({
               "work hard 努力",
               "right adj. 正确的"
             ]
+          },
+          "stemZh": "从 Josh 的故事中，我们知道________。",
+          "optionsZh": {
+            "A": "他妈妈非常爱他",
+            "B": "蓝袜子能给他带来好运",
+            "C": "努力学习能让我们取得好成绩",
+            "D": "幸运物能帮我们在考试中得 A"
           }
         }
       ],
@@ -2469,6 +2556,13 @@ window.JINAN_PAPERS.push({
               "list v. 列举",
               "ask questions 提问"
             ]
+          },
+          "stemZh": "作者是怎样开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过举例。",
+            "B": "通过讲故事。",
+            "C": "通过列举数字。",
+            "D": "通过提问。"
           }
         },
         {
@@ -2504,6 +2598,13 @@ window.JINAN_PAPERS.push({
               "meet v. 结识；遇见",
               "hobby n. 爱好"
             ]
+          },
+          "stemZh": "什么能帮助你结识新的人？",
+          "optionsZh": {
+            "A": "给你时间。",
+            "B": "和别人交谈。",
+            "C": "参加新的活动。",
+            "D": "找到相同的爱好。"
           }
         },
         {
@@ -2540,6 +2641,13 @@ window.JINAN_PAPERS.push({
               "get to know 了解；认识",
               "each other 互相"
             ]
+          },
+          "stemZh": "画线词“This”指代的是什么？",
+          "optionsZh": {
+            "A": "去散步。",
+            "B": "去看电影。",
+            "C": "一起吃饭。",
+            "D": "花时间和别人待在一起。"
           }
         },
         {
@@ -2576,6 +2684,13 @@ window.JINAN_PAPERS.push({
               "make fun of 取笑",
               "according to 根据"
             ]
+          },
+          "stemZh": "根据短文，如果你想交一个新朋友，你可以做下列哪一项？",
+          "optionsZh": {
+            "A": "有一个好方法。",
+            "B": "给别人一个开端。",
+            "C": "认真倾听别人说话。",
+            "D": "停止开玩笑。"
           }
         },
         {
@@ -2611,6 +2726,13 @@ window.JINAN_PAPERS.push({
               "make friends 交朋友",
               "way n. 方法"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "何时与朋友见面",
+            "B": "如何交朋友",
+            "C": "谁是你的朋友",
+            "D": "去哪里找朋友"
           }
         }
       ],
@@ -2652,31 +2774,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Keep a pet（宠物）at home."
+          "text": "Keep a pet（宠物）at home.",
+          "zh": "在家里养一只宠物。"
         },
         {
           "key": "B",
-          "text": "You need to clean it up first."
+          "text": "You need to clean it up first.",
+          "zh": "你首先需要把它打扫干净。"
         },
         {
           "key": "C",
-          "text": "It is very excited to see you."
+          "text": "It is very excited to see you.",
+          "zh": "它见到你非常兴奋。"
         },
         {
           "key": "D",
-          "text": "They can let you have fresh（清新的）air."
+          "text": "They can let you have fresh（清新的）air.",
+          "zh": "它们能让你呼吸到清新的空气。"
         },
         {
           "key": "E",
-          "text": "Put some red things in your home."
+          "text": "Put some red things in your home.",
+          "zh": "在你家里放一些红色的东西。"
         },
         {
           "key": "F",
-          "text": "You can ask your parents to buy a new home."
+          "text": "You can ask your parents to buy a new home.",
+          "zh": "你可以请父母买一个新家。"
         },
         {
           "key": "G",
-          "text": "Why not hang photos of your family on your room wall?"
+          "text": "Why not hang photos of your family on your room wall?",
+          "zh": "为什么不把家人的照片挂在你房间的墙上呢？"
         }
       ],
       "translation": [
@@ -3078,7 +3207,8 @@ window.JINAN_PAPERS.push({
               "comfortable adj. 舒服的",
               "dirty adj. 脏的"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 21 空的最佳句子：你想要一个舒适的家吗？______没有人想住在脏乱的家里。"
         },
         {
           "id": "22",
@@ -3095,7 +3225,8 @@ window.JINAN_PAPERS.push({
               "pet n. 宠物",
               "healthy adj. 健康的"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 22 空的最佳句子：______你可以养一只狗或一只猫。"
         },
         {
           "id": "23",
@@ -3112,7 +3243,8 @@ window.JINAN_PAPERS.push({
               "warm welcome 热情的欢迎",
               "excited adj. 兴奋的"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 23 空的最佳句子：……你的狗或猫会热情地欢迎你。______它常常跑到你身边，开心地围着你转。"
         },
         {
           "id": "24",
@@ -3129,7 +3261,8 @@ window.JINAN_PAPERS.push({
               "fresh adj. 清新的；新鲜的",
               "air n. 空气"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 24 空的最佳句子：它们能让你的家变得漂亮。______它们还能让你感到快乐。"
         },
         {
           "id": "25",
@@ -3147,7 +3280,8 @@ window.JINAN_PAPERS.push({
               "wall n. 墙",
               "why not do sth 为什么不做某事"
             ]
-          }
+          },
+          "stemZh": "请选择填入第 25 空的最佳句子：在墙上挂一些照片或图画。______你也可以挂一些动物和植物的图画。"
         }
       ],
       "handout": {
@@ -3393,6 +3527,13 @@ window.JINAN_PAPERS.push({
               "family n. 家庭；家人",
               "wow interj. 哇"
             ]
+          },
+          "stemZh": "补全第 26 处对话：Cindy：我很好。哇，______ / Nick：这是一张我的全家福。",
+          "optionsZh": {
+            "A": "它是什么颜色的？",
+            "B": "这是什么？",
+            "C": "这是一张照片吗？",
+            "D": "它在哪里？"
           }
         },
         {
@@ -3428,6 +3569,13 @@ window.JINAN_PAPERS.push({
               "little sister 妹妹",
               "look like 看起来像"
             ]
+          },
+          "stemZh": "补全第 27 处对话：Cindy：______ / Nick：她是我的妹妹。",
+          "optionsZh": {
+            "A": "她是谁？",
+            "B": "她长什么样？",
+            "C": "这个女孩还好吗？",
+            "D": "她是你的姐姐（妹妹）吗？"
           }
         },
         {
@@ -3463,6 +3611,13 @@ window.JINAN_PAPERS.push({
               "cousin n. 堂（表）兄弟姐妹",
               "in red 穿红衣服的"
             ]
+          },
+          "stemZh": "补全第 28 处对话：Cindy：他是你的兄弟吗？ / Nick：______他是我的表兄弟。",
+          "optionsZh": {
+            "A": "是的，他是。",
+            "B": "不，他不是。",
+            "C": "我不知道。",
+            "D": "这是我的兄弟。"
           }
         },
         {
@@ -3498,6 +3653,13 @@ window.JINAN_PAPERS.push({
               "I see. 我明白了。",
               "phone number 电话号码"
             ]
+          },
+          "stemZh": "补全第 29 处对话：Cindy：哦，我明白了。______ / Nick：他是 Marcus。",
+          "optionsZh": {
+            "A": "他是 Marcus 吗？",
+            "B": "他的电话号码是多少？",
+            "C": "这是 Marcus 的照片吗？",
+            "D": "他叫什么名字？"
           }
         },
         {
@@ -3533,6 +3695,13 @@ window.JINAN_PAPERS.push({
               "Can you ...? 你能……吗？",
               "Have a good day! 祝你今天愉快！"
             ]
+          },
+          "stemZh": "补全第 30 处对话：Cindy：______ / Nick：好的，M-A-R-C-U-S。",
+          "optionsZh": {
+            "A": "你爸爸在哪里？",
+            "B": "你能拼一下吗？",
+            "C": "你是怎么知道的？",
+            "D": "我会拼他的名字。"
           }
         }
       ],
@@ -3979,6 +4148,13 @@ window.JINAN_PAPERS.push({
               "the Smiths 史密斯一家",
               "neighbour n. 邻居"
             ]
+          },
+          "stemZh": "第 31 空：Smith 一家______我的新邻居。",
+          "optionsZh": {
+            "A": "是（用于第三人称单数）",
+            "B": "是（用于复数主语及 you）",
+            "C": "是（用于 I）",
+            "D": "是（原形）"
           }
         },
         {
@@ -4013,6 +4189,13 @@ window.JINAN_PAPERS.push({
               "tell sb sth 告诉某人某事",
               "let sb do sth 让某人做某事"
             ]
+          },
+          "stemZh": "第 32 空：让我______你一些关于他们的事情吧。",
+          "optionsZh": {
+            "A": "唱；唱歌",
+            "B": "读；阅读",
+            "C": "告诉；讲述",
+            "D": "说（某种语言）；讲话"
           }
         },
         {
@@ -4048,6 +4231,13 @@ window.JINAN_PAPERS.push({
               "Canada n. 加拿大",
               "next to 紧挨着"
             ]
+          },
+          "stemZh": "第 33 空：他们______加拿大。",
+          "optionsZh": {
+            "A": "来自；从",
+            "B": "在……里",
+            "C": "在（某处）",
+            "D": "在……上"
           }
         },
         {
@@ -4083,6 +4273,13 @@ window.JINAN_PAPERS.push({
               "Mr 先生",
               "Mrs 太太；夫人"
             ]
+          },
+          "stemZh": "第 34 空：他们家有______口人。",
+          "optionsZh": {
+            "A": "两；二",
+            "B": "三",
+            "C": "四",
+            "D": "五"
           }
         },
         {
@@ -4117,6 +4314,13 @@ window.JINAN_PAPERS.push({
               "their pron. 他们的",
               "son n. 儿子"
             ]
+          },
+          "stemZh": "第 35 空：他们是 Smith 先生、Smith 太太和______儿子 Bill。",
+          "optionsZh": {
+            "A": "你的；你们的",
+            "B": "他的",
+            "C": "她的；她（宾格）",
+            "D": "他们的"
           }
         },
         {
@@ -4151,6 +4355,13 @@ window.JINAN_PAPERS.push({
               "classmate n. 同学",
               "both adv. 都（两者）"
             ]
+          },
+          "stemZh": "第 36 空：Bill 是我今年的新______。我们都在一班。",
+          "optionsZh": {
+            "A": "孩子",
+            "B": "兄弟；哥哥；弟弟",
+            "C": "同学",
+            "D": "堂（表）兄弟姐妹"
           }
         },
         {
@@ -4186,6 +4397,13 @@ window.JINAN_PAPERS.push({
               "finish school 放学",
               "p.m. 下午"
             ]
+          },
+          "stemZh": "第 37 空：我们上午有四节课，______有两节课。",
+          "optionsZh": {
+            "A": "早上；上午",
+            "B": "下午",
+            "C": "晚上；傍晚",
+            "D": "夜晚；夜里"
           }
         },
         {
@@ -4221,6 +4439,13 @@ window.JINAN_PAPERS.push({
               "sport n. 运动",
               "club n. 俱乐部"
             ]
+          },
+          "stemZh": "第 38 空：Bill ______喜欢运动。他每个周末都去篮球俱乐部。",
+          "optionsZh": {
+            "A": "真正地；确实",
+            "B": "很；非常",
+            "C": "几乎不；小的",
+            "D": "非常；很多"
           }
         },
         {
@@ -4256,6 +4481,13 @@ window.JINAN_PAPERS.push({
               "help sb with sth 在某方面帮助某人",
               "always adv. 总是"
             ]
+          },
+          "stemZh": "第 39 空：Bill 擅长英语，所以他总是帮我学______。",
+          "optionsZh": {
+            "A": "运动",
+            "B": "音乐",
+            "C": "语文；汉语",
+            "D": "英语"
           }
         },
         {
@@ -4291,6 +4523,13 @@ window.JINAN_PAPERS.push({
               "be similar to 与……相似",
               "math n. 数学"
             ]
+          },
+          "stemZh": "第 40 空：但他不喜欢数学。他认为数学与英语______。",
+          "optionsZh": {
+            "A": "相似的",
+            "B": "有趣的",
+            "C": "不同的（be different from 与……不同）",
+            "D": "令人惊叹的"
           }
         },
         {
@@ -4326,6 +4565,13 @@ window.JINAN_PAPERS.push({
               "Chinese chess 中国象棋",
               "very well 非常好"
             ]
+          },
+          "stemZh": "第 41 空：他中国象棋______得很好。",
+          "optionsZh": {
+            "A": "拿；带走",
+            "B": "下（棋）；玩；打（球）",
+            "C": "做；干",
+            "D": "得到"
           }
         },
         {
@@ -4361,6 +4607,13 @@ window.JINAN_PAPERS.push({
               "both pron. 两者都",
               "delicious adj. 美味的"
             ]
+          },
+          "stemZh": "第 42 空：他还喜欢中国菜，比如川菜、西安菜和广东菜。他说它们______很好吃。",
+          "optionsZh": {
+            "A": "一些",
+            "B": "（两者）都",
+            "C": "（三者或以上）都；全部",
+            "D": "任何"
           }
         },
         {
@@ -4396,6 +4649,13 @@ window.JINAN_PAPERS.push({
               "dining hall 食堂",
               "favourite adj. 最喜欢的"
             ]
+          },
+          "stemZh": "第 43 空：学校食堂是 Bill 最喜欢的地方，______那里有各种各样的美食。",
+          "optionsZh": {
+            "A": "和；而且",
+            "B": "所以",
+            "C": "但是",
+            "D": "因为"
           }
         },
         {
@@ -4431,6 +4691,13 @@ window.JINAN_PAPERS.push({
               "activity n. 活动",
               "office n. 办公室"
             ]
+          },
+          "stemZh": "第 44 空：他非常喜爱在中国的______。",
+          "optionsZh": {
+            "A": "生活",
+            "B": "活动",
+            "C": "办公室",
+            "D": "食物"
           }
         },
         {
@@ -4466,6 +4733,13 @@ window.JINAN_PAPERS.push({
               "have fun 玩得开心",
               "together adv. 一起"
             ]
+          },
+          "stemZh": "第 45 空：而且我们在一起玩得很开心。我每天和 Bill 在一起都很______。",
+          "optionsZh": {
+            "A": "现代的",
+            "B": "开心的；快乐的",
+            "C": "聪明的",
+            "D": "美丽的"
           }
         }
       ],

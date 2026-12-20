@@ -1010,6 +1010,13 @@ window.JINAN_PAPERS.push({
               "lend a hand 帮忙",
               "have trouble 遇到困难"
             ]
+          },
+          "stemZh": "如果遇到困难，学生可以在哪里得到帮助？",
+          "optionsZh": {
+            "A": "在一楼。",
+            "B": "在二楼。",
+            "C": "在三楼。",
+            "D": "在四楼。"
           }
         },
         {
@@ -1046,6 +1053,13 @@ window.JINAN_PAPERS.push({
               "material n. 资料；材料",
               "CD n. 光盘"
             ]
+          },
+          "stemZh": "一名学生每次最多可以借多少本书？",
+          "optionsZh": {
+            "A": "五本。",
+            "B": "六本。",
+            "C": "七本。",
+            "D": "八本。"
           }
         },
         {
@@ -1081,6 +1095,13 @@ window.JINAN_PAPERS.push({
               "renew v. 续借",
               "renewal n. 续借"
             ]
+          },
+          "stemZh": "学生借的英文书可以保留多长时间？",
+          "optionsZh": {
+            "A": "20 天。",
+            "B": "31 天。",
+            "C": "35 天。",
+            "D": "62 天。"
           }
         },
         {
@@ -1116,6 +1137,13 @@ window.JINAN_PAPERS.push({
               "address n. 地址",
               "contact n. 联系方式"
             ]
+          },
+          "stemZh": "这份指南中没有提到哪项信息？",
+          "optionsZh": {
+            "A": "开放时间。",
+            "B": "地址。",
+            "C": "电子邮箱。",
+            "D": "借阅规则。"
           }
         },
         {
@@ -1152,6 +1180,13 @@ window.JINAN_PAPERS.push({
               "overdue adj. 过期的；逾期的",
               "fine n. 罚款"
             ]
+          },
+          "stemZh": "从文中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "你不能借中文光盘。",
+            "B": "你可以借出任何你喜欢的书。",
+            "C": "逾期的书你不需要付钱。",
+            "D": "你应该检查借到的书。"
           }
         }
       ],
@@ -1686,6 +1721,13 @@ window.JINAN_PAPERS.push({
               "upset adj. 难过的；心烦的",
               "hurtful adj. 伤人的"
             ]
+          },
+          "stemZh": "Frank 为什么让同学们不高兴？",
+          "optionsZh": {
+            "A": "因为他撒谎。",
+            "B": "因为他说了伤人的话。",
+            "C": "因为他很自私。",
+            "D": "因为他违反了校规。"
           }
         },
         {
@@ -1722,6 +1764,13 @@ window.JINAN_PAPERS.push({
               "instead of 而不是",
               "mention v. 提到"
             ]
+          },
+          "stemZh": "关于 Peacock 太太的帽子，爷爷说了什么？",
+          "optionsZh": {
+            "A": "他说它很丑。",
+            "B": "他提到了好看的部分。",
+            "C": "他说它很便宜。",
+            "D": "他拿它的颜色开玩笑。"
           }
         },
         {
@@ -1758,6 +1807,13 @@ window.JINAN_PAPERS.push({
               "honest adj. 诚实的",
               "pepper n. 辣椒；胡椒"
             ]
+          },
+          "stemZh": "Pickles 先生为什么没有生气？",
+          "optionsZh": {
+            "A": "因为爷爷给了建议。",
+            "B": "因为爷爷喜欢辣椒。",
+            "C": "因为爷爷原谅了他。",
+            "D": "因为爷爷卖了酱料。"
           }
         },
         {
@@ -1794,6 +1850,13 @@ window.JINAN_PAPERS.push({
               "proud adj. 骄傲的",
               "thankful adj. 感激的"
             ]
+          },
+          "stemZh": "哪个词最能描述爷爷？",
+          "optionsZh": {
+            "A": "勇敢的。",
+            "B": "明智的。",
+            "C": "骄傲的。",
+            "D": "感激的。"
           }
         },
         {
@@ -1830,6 +1893,13 @@ window.JINAN_PAPERS.push({
               "properly adv. 恰当地",
               "high note 高音"
             ]
+          },
+          "stemZh": "最后一段中的“more sugar and less pepper”（多放糖、少放辣椒）对 Frank 来说意味着什么？",
+          "optionsZh": {
+            "A": "恰当地说实话。",
+            "B": "隐藏自己的真实感受。",
+            "C": "帮助有需要的人。",
+            "D": "真诚地分享爱。"
           }
         }
       ],
@@ -2314,6 +2384,13 @@ window.JINAN_PAPERS.push({
               "random adj. 随机的；随意的",
               "make a difference 有影响；起作用"
             ]
+          },
+          "stemZh": "成年人对随手善举有什么看法？",
+          "optionsZh": {
+            "A": "他们不在乎这些善举。",
+            "B": "他们期待从中得到感谢。",
+            "C": "他们珍视这些善举的影响。",
+            "D": "他们认为这些善举不重要。"
           }
         },
         {
@@ -2350,6 +2427,13 @@ window.JINAN_PAPERS.push({
               "stranger n. 陌生人",
               "point out 指出"
             ]
+          },
+          "stemZh": "研究人员让孩子们做什么？",
+          "optionsZh": {
+            "A": "用铅笔换取陌生人的礼物。",
+            "B": "把两支铅笔都送给他们喜欢的任何人。",
+            "C": "把一支铅笔送给他们选定的一位陌生人。",
+            "D": "留下两支铅笔并写下感受。"
           }
         },
         {
@@ -2386,6 +2470,13 @@ window.JINAN_PAPERS.push({
               "could have done 本可以做（实际没做）",
               "lucky adj. 幸运的"
             ]
+          },
+          "stemZh": "为什么收到铅笔的人比孩子们预想的更开心？",
+          "optionsZh": {
+            "A": "因为他们向赠送者提供了帮助。",
+            "B": "因为他们觉得自己是被特别选中的。",
+            "C": "因为他们收到了贵重的礼物。",
+            "D": "因为他们发现了自己的长处。"
           }
         },
         {
@@ -2422,6 +2513,13 @@ window.JINAN_PAPERS.push({
               "do a good deed 做好事",
               "cheerful adj. 高兴的；愉快的"
             ]
+          },
+          "stemZh": "孩子们把东西送出去之后感觉如何？",
+          "optionsZh": {
+            "A": "愉快的。",
+            "B": "放松的。",
+            "C": "惊讶的。",
+            "D": "尴尬的。"
           }
         },
         {
@@ -2458,6 +2556,13 @@ window.JINAN_PAPERS.push({
               "pass around 传递",
               "hold a door 扶着门"
             ]
+          },
+          "stemZh": "这篇文章的主要目的是什么？",
+          "optionsZh": {
+            "A": "证明孩子们低估了善意。",
+            "B": "鼓励小小的善举。",
+            "C": "说明随手善举是没有用的。",
+            "D": "介绍一项关于善意的研究。"
           }
         }
       ],
@@ -3057,6 +3162,13 @@ window.JINAN_PAPERS.push({
               "technology n. 技术",
               "limited adj. 有限的"
             ]
+          },
+          "stemZh": "几十年来，是什么让寻找“泰坦尼克号”残骸变得困难？",
+          "optionsZh": {
+            "A": "深海区域的真实危险。",
+            "B": "残骸位置完全未知。",
+            "C": "关于这次事故的记录很少。",
+            "D": "水下技术条件落后。"
           }
         },
         {
@@ -3093,6 +3205,13 @@ window.JINAN_PAPERS.push({
               "robot n. 机器人",
               "fix v. 固定"
             ]
+          },
+          "stemZh": "在近距离探访“泰坦尼克号”时，科学家们使用了什么工具？",
+          "optionsZh": {
+            "A": "一台声呐和一台摄像机。",
+            "B": "一个机器人和一艘潜水器。",
+            "C": "一台摄像机和一个机器人。",
+            "D": "一台声呐和一艘潜水器。"
           }
         },
         {
@@ -3129,6 +3248,13 @@ window.JINAN_PAPERS.push({
               "development n. 发展",
               "ecosystem n. 生态系统"
             ]
+          },
+          "stemZh": "从第 4 段我们可以推断出什么？",
+          "optionsZh": {
+            "A": "细菌有助于保护“泰坦尼克号”。",
+            "B": "“泰坦尼克号”残骸破坏了当地的生态系统。",
+            "C": "旧技术是没有用的。",
+            "D": "寻找“泰坦尼克号”残骸带来了益处。"
           }
         },
         {
@@ -3165,6 +3291,13 @@ window.JINAN_PAPERS.push({
               "get over 克服",
               "take back 收回"
             ]
+          },
+          "stemZh": "第 5 段中画线短语 contribute to 是什么意思？",
+          "optionsZh": {
+            "A": "在乎；关心。",
+            "B": "帮助；有助于。",
+            "C": "克服。",
+            "D": "收回。"
           }
         },
         {
@@ -3201,6 +3334,13 @@ window.JINAN_PAPERS.push({
               "value n. 价值",
               "exploration n. 探索"
             ]
+          },
+          "stemZh": "作者是如何组织这篇短文的？",
+          "optionsZh": {
+            "A": "列举机器 → 介绍特别之处 → 展示它们的优点。",
+            "B": "讲述一个故事 → 比较不同的海域 → 画一张简单的思维导图。",
+            "C": "提出一个问题 → 举几个例子 → 给科学家提建议。",
+            "D": "展示这起事故 → 描述搜寻过程 → 发现探索的价值。"
           }
         }
       ],
@@ -3242,31 +3382,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It works better than big cultural shows."
+          "text": "It works better than big cultural shows.",
+          "zh": "它比大型文化演出效果更好。"
         },
         {
           "key": "B",
-          "text": "It focuses on Chinese daily living habits."
+          "text": "It focuses on Chinese daily living habits.",
+          "zh": "它关注的是中国人的日常生活习惯。"
         },
         {
           "key": "C",
-          "text": "They buy many gifts during their trips in China."
+          "text": "They buy many gifts during their trips in China.",
+          "zh": "他们在中国旅行期间买了很多礼物。"
         },
         {
           "key": "D",
-          "text": "They say such small habits make them feel comfortable."
+          "text": "They say such small habits make them feel comfortable.",
+          "zh": "他们说，这样的小习惯让他们感到很舒服。"
         },
         {
           "key": "E",
-          "text": "Schools in foreign countries open Chinese culture classes."
+          "text": "Schools in foreign countries open Chinese culture classes.",
+          "zh": "外国的学校开设了中国文化课。"
         },
         {
           "key": "F",
-          "text": "Second, short videos on social media show real Chinese daily life."
+          "text": "Second, short videos on social media show real Chinese daily life.",
+          "zh": "第二，社交媒体上的短视频展示了真实的中国日常生活。"
         },
         {
           "key": "G",
-          "text": "But now they choose to experience Chinese culture by themselves."
+          "text": "But now they choose to experience Chinese culture by themselves.",
+          "zh": "但现在，他们选择亲身体验中国文化。"
         }
       ],
       "translation": [
@@ -4226,6 +4373,13 @@ window.JINAN_PAPERS.push({
               "be afraid to do 害怕做某事",
               "grammar mistake 语法错误"
             ]
+          },
+          "stemZh": "补全第 46 处对话：李华：其实并不怎么好。______我怕犯语法错误。",
+          "optionsZh": {
+            "A": "她整天都在学习。",
+            "B": "我有点担心。",
+            "C": "他们一起工作。",
+            "D": "我们消除了误会。"
           }
         },
         {
@@ -4262,6 +4416,13 @@ window.JINAN_PAPERS.push({
               "private adj. 注重隐私的；私人的",
               "avoid v. 避免"
             ]
+          },
+          "stemZh": "补全第 47 处对话：李华：没错。而且我想和他更好地交流。______",
+          "optionsZh": {
+            "A": "您准备好点餐了吗？",
+            "B": "你想休息一下吗？",
+            "C": "你会写信吗？",
+            "D": "你有什么建议吗？"
           }
         },
         {
@@ -4298,6 +4459,13 @@ window.JINAN_PAPERS.push({
               "hobby n. 爱好",
               "topic n. 话题"
             ]
+          },
+          "stemZh": "补全第 48 处对话：李华：明白了。我不想聊得很无聊。______",
+          "optionsZh": {
+            "A": "他为什么那样说？",
+            "B": "我可以聊些什么呢？",
+            "C": "你是怎么做到的？",
+            "D": "我们应该什么时候报名？"
           }
         },
         {
@@ -4334,6 +4502,13 @@ window.JINAN_PAPERS.push({
               "keep ... in mind 记住",
               "online safety 网络安全"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Grace：最重要的是，千万不要透露身份证号、住址等信息。______",
+          "optionsZh": {
+            "A": "每天学习新技能。",
+            "B": "让他感到宾至如归。",
+            "C": "要牢记网络安全。",
+            "D": "现在就查看一下时间。"
           }
         },
         {
@@ -4370,6 +4545,13 @@ window.JINAN_PAPERS.push({
               "After you. 您先请。",
               "Help yourself. 请自便（吃东西）。"
             ]
+          },
+          "stemZh": "补全第 50 处对话：李华：没错！非常感谢。Grace：______",
+          "optionsZh": {
+            "A": "加油！",
+            "B": "不客气！",
+            "C": "您先请！",
+            "D": "请随便吃！"
           }
         }
       ],
@@ -4879,6 +5061,13 @@ window.JINAN_PAPERS.push({
               "volunteer n. 志愿者",
               "animal shelter 动物收容所"
             ]
+          },
+          "stemZh": "第 51 空：每个周末，他们都在一家动物收容所做______。",
+          "optionsZh": {
+            "A": "旅行者（traveler 的复数）",
+            "B": "读者（reader 的复数）",
+            "C": "客人（guest 的复数）",
+            "D": "志愿者（volunteer 的复数）"
           }
         },
         {
@@ -4914,6 +5103,13 @@ window.JINAN_PAPERS.push({
               "sadness n. 悲伤",
               "in deep sadness 陷入深深的悲伤"
             ]
+          },
+          "stemZh": "第 52 空：不幸的是，他们自己养的狗 Sierra 几周前去世了，Jennifer 陷入了深深的______之中。",
+          "optionsZh": {
+            "A": "幸福；快乐",
+            "B": "悲伤",
+            "C": "恐惧；害怕",
+            "D": "愤怒"
           }
         },
         {
@@ -4949,6 +5145,13 @@ window.JINAN_PAPERS.push({
               "though conj. 虽然",
               "unless conj. 除非"
             ]
+          },
+          "stemZh": "第 53 空：一天，______他们在收容所工作，Andrew 看到许多无家可归的狗……",
+          "optionsZh": {
+            "A": "当……时；然而",
+            "B": "虽然；尽管",
+            "C": "除非",
+            "D": "如果"
           }
         },
         {
@@ -4985,6 +5188,13 @@ window.JINAN_PAPERS.push({
               "quietly adv. 安静地；默默地",
               "weakly adv. 无力地"
             ]
+          },
+          "stemZh": "第 54 空：Andrew 看到许多无家可归的狗______坐在笼子里。",
+          "optionsZh": {
+            "A": "安静地",
+            "B": "开心地",
+            "C": "舒服地",
+            "D": "耐心地"
           }
         },
         {
@@ -5020,6 +5230,13 @@ window.JINAN_PAPERS.push({
               "warmth n. 温暖",
               "surprise n. 惊讶"
             ]
+          },
+          "stemZh": "第 55 空：Andrew 心里感到一阵______。",
+          "optionsZh": {
+            "A": "温暖",
+            "B": "希望",
+            "C": "痛苦；疼痛",
+            "D": "惊讶；惊喜"
           }
         },
         {
@@ -5055,6 +5272,13 @@ window.JINAN_PAPERS.push({
               "including prep. 包括",
               "medical service 医疗服务"
             ]
+          },
+          "stemZh": "第 56 空：每只狗需要 110 美元用于它的______，包括食物和医疗服务。",
+          "optionsZh": {
+            "A": "旅行",
+            "B": "照料；照顾",
+            "C": "衣服",
+            "D": "演出；展览"
           }
         },
         {
@@ -5090,6 +5314,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "expensive adj. 昂贵的"
             ]
+          },
+          "stemZh": "第 57 空：……但 Andrew 认为，帮助这些可爱的动物比任何昂贵的东西都更______。",
+          "optionsZh": {
+            "A": "正式的",
+            "B": "令人尴尬的",
+            "C": "困难的",
+            "D": "有意义的"
           }
         },
         {
@@ -5125,6 +5356,13 @@ window.JINAN_PAPERS.push({
               "wake sb up 叫醒某人",
               "pick sb up 接某人"
             ]
+          },
+          "stemZh": "第 58 空：他相信这会使他的妻子______（与 up 搭配）。",
+          "optionsZh": {
+            "A": "叫醒（wake sb up）",
+            "B": "接（某人）；捡起（pick sb up）",
+            "C": "使高兴起来（cheer sb up）",
+            "D": "打扮（dress sb up）"
           }
         },
         {
@@ -5160,6 +5398,13 @@ window.JINAN_PAPERS.push({
               "message n. 信息；话语",
               "with prep. 带有；具有"
             ]
+          },
+          "stemZh": "第 59 空：首先，他送给她一个可爱的杯子，______一段关于 Sierra 的温馨话语在上面。",
+          "optionsZh": {
+            "A": "带有；和",
+            "B": "到；向",
+            "C": "为了；对于",
+            "D": "通过；在……旁边"
           }
         },
         {
@@ -5195,6 +5440,13 @@ window.JINAN_PAPERS.push({
               "lend v. 借给（lend-lent-lent）",
               "press v. 按；压"
             ]
+          },
+          "stemZh": "第 60 空：接着，他______她一张漂亮的卡片，上面写着……",
+          "optionsZh": {
+            "A": "借给（lend 的过去式）",
+            "B": "递给；交给（hand 的过去式）",
+            "C": "卖（sell 的过去式）",
+            "D": "按；压（press 的过去式）"
           }
         },
         {
@@ -5230,6 +5482,13 @@ window.JINAN_PAPERS.push({
               "its pron. 它的",
               "help sb do sth 帮助某人做某事"
             ]
+          },
+          "stemZh": "第 61 空：……他正在帮助全部 40 只狗找到______新家庭。",
+          "optionsZh": {
+            "A": "他的",
+            "B": "她的",
+            "C": "它的",
+            "D": "他们的；它们的"
           }
         },
         {
@@ -5266,6 +5525,13 @@ window.JINAN_PAPERS.push({
               "except for 除了",
               "kindness n. 善良；好意"
             ]
+          },
+          "stemZh": "第 62 空：______Andrew 的善心，40 只狗有了找到新家的机会。",
+          "optionsZh": {
+            "A": "代替；而不是",
+            "B": "根据；按照",
+            "C": "多亏；由于",
+            "D": "除了……之外"
           }
         },
         {
@@ -5301,6 +5567,13 @@ window.JINAN_PAPERS.push({
               "receive v. 收到",
               "cry with joy 喜极而泣"
             ]
+          },
+          "stemZh": "第 63 空：Jennifer 说，这是她这辈子收到过的最______的礼物。",
+          "optionsZh": {
+            "A": "珍贵的；有价值的",
+            "B": "奇怪的",
+            "C": "普通的；常见的",
+            "D": "自然的"
           }
         },
         {
@@ -5336,6 +5609,13 @@ window.JINAN_PAPERS.push({
               "matter to sb 对某人重要",
               "belong to 属于"
             ]
+          },
+          "stemZh": "第 64 空：Andrew 知道什么对他的妻子来说真正______。",
+          "optionsZh": {
+            "A": "来（come 的过去式）",
+            "B": "重要；要紧（原形）",
+            "C": "转向；变得（turn 的过去式）",
+            "D": "属于（belong 的过去式）"
           }
         },
         {
@@ -5371,6 +5651,13 @@ window.JINAN_PAPERS.push({
               "in need 有需要的；处于困境中的",
               "show v. 表现；表达"
             ]
+          },
+          "stemZh": "第 65 空：他表达深沉的爱，不是通过购买昂贵的礼物，______通过做 Jennifer 热爱的事……",
+          "optionsZh": {
+            "A": "和；并且",
+            "B": "或者；否则",
+            "C": "所以",
+            "D": "但是；而是"
           }
         }
       ],

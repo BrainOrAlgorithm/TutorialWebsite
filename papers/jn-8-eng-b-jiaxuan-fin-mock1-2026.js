@@ -956,6 +956,13 @@ window.JINAN_PAPERS.push({
               "guide n. 讲解员；导游",
               "volunteer n. 志愿者"
             ]
+          },
+          "stemZh": "做博物馆志愿者工作需要什么语言？",
+          "optionsZh": {
+            "A": "法语或英语。",
+            "B": "英语或汉语。",
+            "C": "只需日语。",
+            "D": "英语或法语"
           }
         },
         {
@@ -991,6 +998,13 @@ window.JINAN_PAPERS.push({
               "call v. 给……打电话",
               "a.m. / p.m. 上午 / 下午"
             ]
+          },
+          "stemZh": "关于社区志愿者工作，你可以在什么时候给 Mina 打电话？",
+          "optionsZh": {
+            "A": "上午 8 点。",
+            "B": "下午 5 点。",
+            "C": "晚上 8 点。",
+            "D": "上午 9 点。"
           }
         },
         {
@@ -1026,6 +1040,13 @@ window.JINAN_PAPERS.push({
               "put ... in order 把……整理好",
               "Mon–Fri 周一至周五"
             ]
+          },
+          "stemZh": "图书馆志愿者每天需要工作多长时间？",
+          "optionsZh": {
+            "A": "1 小时。",
+            "B": "2 小时。",
+            "C": "3 小时。",
+            "D": "半小时。"
           }
         },
         {
@@ -1061,6 +1082,13 @@ window.JINAN_PAPERS.push({
               "glove n. 手套",
               "own adj. 自己的"
             ]
+          },
+          "stemZh": "做公园清洁志愿者工作必须带什么？",
+          "optionsZh": {
+            "A": "你自己的自行车。",
+            "B": "你自己的手套。",
+            "C": "你自己的袋子。",
+            "D": "你自己的水。"
           }
         },
         {
@@ -1096,6 +1124,13 @@ window.JINAN_PAPERS.push({
               "travel guide 旅游指南",
               "magazine n. 杂志"
             ]
+          },
+          "stemZh": "你可能在哪里读到这篇短文？",
+          "optionsZh": {
+            "A": "一本故事书。",
+            "B": "一本旅游指南。",
+            "C": "一份报纸。",
+            "D": "一本科学杂志。"
           }
         }
       ],
@@ -1553,6 +1588,13 @@ window.JINAN_PAPERS.push({
               "idea n. 主意；想法",
               "four years ago 四年前"
             ]
+          },
+          "stemZh": "Lucy 是在什么时候有了为其他孩子缝毯子的想法的？",
+          "optionsZh": {
+            "A": "在 4 岁时。",
+            "B": "在 8 岁时。",
+            "C": "在 12 岁时。",
+            "D": "在 20 岁时。"
           }
         },
         {
@@ -1588,6 +1630,13 @@ window.JINAN_PAPERS.push({
               "the Internet 互联网",
               "suggestion n. 建议"
             ]
+          },
+          "stemZh": "是谁让孩子们知道了 Lucy 的想法？",
+          "optionsZh": {
+            "A": "她的妈妈。",
+            "B": "她的朋友。",
+            "C": "她朋友的妈妈。",
+            "D": "她的机器。"
           }
         },
         {
@@ -1623,6 +1672,13 @@ window.JINAN_PAPERS.push({
               "heart n. 心；心形",
               "let sb. do sth. 让某人做某事"
             ]
+          },
+          "stemZh": "Lucy 为什么在每一条毯子上都缝一颗手工缝制的心？",
+          "optionsZh": {
+            "A": "因为所有的孩子都喜欢心形。",
+            "B": "因为她妈妈想让她这么做。",
+            "C": "因为她想让毯子更漂亮。",
+            "D": "因为她想让孩子们知道他们是被爱着的。"
           }
         },
         {
@@ -1658,6 +1714,13 @@ window.JINAN_PAPERS.push({
               "caring adj. 关心他人的",
               "meet one's needs 满足某人的需要"
             ]
+          },
+          "stemZh": "下列哪一项最能描述 Lucy？",
+          "optionsZh": {
+            "A": "勇敢又聪明。",
+            "B": "美丽又文静。",
+            "C": "善良又体贴。",
+            "D": "诚实又有礼貌。"
           }
         },
         {
@@ -1693,6 +1756,13 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响",
               "change lives 改变生活"
             ]
+          },
+          "stemZh": "什么可以作为这篇短文的最佳标题？",
+          "optionsZh": {
+            "A": "小小行动，大大的爱",
+            "B": "给予与索取",
+            "C": "母亲与女儿",
+            "D": "毯子与生命"
           }
         }
       ],
@@ -2150,6 +2220,13 @@ window.JINAN_PAPERS.push({
               "blogger n. 博主",
               "Chinese-American n. 美籍华人"
             ]
+          },
+          "stemZh": "“Becoming Chinese”这股潮流是如何开始的？",
+          "optionsZh": {
+            "A": "外国游客在网上分享中国美食。",
+            "B": "许多外国学生在学校里学习中国传统。",
+            "C": "中国人向外国朋友介绍自己的生活方式。",
+            "D": "一位美籍华人博主在 TikTok 上发布了她的日常生活视频。"
           }
         },
         {
@@ -2185,6 +2262,13 @@ window.JINAN_PAPERS.push({
               "stressful adj. 压力大的",
               "healthy adj. 健康的"
             ]
+          },
+          "stemZh": "外国网友尝试了中国人的日常习惯后得到了什么结果？",
+          "optionsZh": {
+            "A": "他们睡了很长时间，感觉更放松了。",
+            "B": "他们过上了更健康、压力更小的生活。",
+            "C": "他们停止了自己的传统生活方式。",
+            "D": "他们不再喝咖啡，开始喝枸杞茶。"
           }
         },
         {
@@ -2220,6 +2304,13 @@ window.JINAN_PAPERS.push({
               "come out 发布；出现",
               "follow the trend 追随潮流"
             ]
+          },
+          "stemZh": "画线短语 went viral 的意思最可能是______。",
+          "optionsZh": {
+            "A": "悄无声息地消失了",
+            "B": "引起了大麻烦",
+            "C": "被很少的人模仿",
+            "D": "变得广为流行"
           }
         },
         {
@@ -2255,7 +2346,8 @@ window.JINAN_PAPERS.push({
               "soon after 不久之后",
               "slowly but surely 缓慢而稳步地"
             ]
-          }
+          },
+          "stemZh": "根据短文，哪一项是正确的顺序？\n① 视频在网上走红。  ② 中国文化赢得全球的喜爱。\n③ 外国人尝试中国的健康生活方式。  ④ 一位美籍华人博主分享了她的日常习惯。"
         },
         {
           "id": "35",
@@ -2290,6 +2382,13 @@ window.JINAN_PAPERS.push({
               "completely adv. 完全地",
               "admire v. 欣赏；钦佩"
             ]
+          },
+          "stemZh": "下列哪一项是不正确的？",
+          "optionsZh": {
+            "A": "外国人保留着自己的文化和传统。",
+            "B": "许多外国人喜爱温和、健康的中国智慧。",
+            "C": "这股潮流促进了国与国之间的文化交流。",
+            "D": "网上的年轻人完全照搬了这位博主的视频。"
           }
         }
       ],
@@ -2736,6 +2835,13 @@ window.JINAN_PAPERS.push({
               "microphone n. 麦克风",
               "the wild 野外"
             ]
+          },
+          "stemZh": "Peter 为什么录制自然界的声音？",
+          "optionsZh": {
+            "A": "为了给一个乐队写歌。",
+            "B": "为了发现森林中丰富的生命。",
+            "C": "为了把其中一些用在他的音乐里。",
+            "D": "为了创作关于鸟儿歌唱的音乐。"
           }
         },
         {
@@ -2771,6 +2877,13 @@ window.JINAN_PAPERS.push({
               "instead of 代替；而不是",
               "catch v. 抓住"
             ]
+          },
+          "stemZh": "第 2 段中画线词 capture 是什么意思？",
+          "optionsZh": {
+            "A": "关闭。",
+            "B": "捕捉；抓住。",
+            "C": "触摸。",
+            "D": "检查。"
           }
         },
         {
@@ -2806,6 +2919,13 @@ window.JINAN_PAPERS.push({
               "insect n. 昆虫",
               "note n. 音符"
             ]
+          },
+          "stemZh": "文中的“声音图片”是什么？",
+          "optionsZh": {
+            "A": "自然界中每一片树叶和每一种动物的声音。",
+            "B": "在自然环境中录下的声音。",
+            "C": "一幅包含 1,000 种动物声音的音乐图。",
+            "D": "一幅包含某个地方自然声音的音乐图。"
           }
         },
         {
@@ -2841,6 +2961,13 @@ window.JINAN_PAPERS.push({
               "fall silent 变得寂静",
               "orchestra n. 管弦乐队"
             ]
+          },
+          "stemZh": "从第 4 段中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "录音所需的素材更少了。",
+            "B": "声音图片和以前一样。",
+            "C": "自然界中一些美妙的声音消失了。",
+            "D": "人类活动改善了录音效果。"
           }
         },
         {
@@ -2876,6 +3003,13 @@ window.JINAN_PAPERS.push({
               "source n. 来源",
               "shut v. 关闭；合上"
             ]
+          },
+          "stemZh": "作者主要想告诉我们什么？",
+          "optionsZh": {
+            "A": "自然是我们未来的源泉。",
+            "B": "自然中有待人聆听的奇妙之处。",
+            "C": "创作音乐能丰富我们的生活。",
+            "D": "创作音乐需要信息。"
           }
         }
       ],
@@ -2917,31 +3051,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "However, sharing isn't just about talking."
+          "text": "However, sharing isn't just about talking.",
+          "zh": "然而，分享并不只是说话。"
         },
         {
           "key": "B",
-          "text": "Some people are better at sharing than others."
+          "text": "Some people are better at sharing than others.",
+          "zh": "有些人比其他人更善于分享。"
         },
         {
           "key": "C",
-          "text": "Studies show sharing helps you feel less stressed."
+          "text": "Studies show sharing helps you feel less stressed.",
+          "zh": "研究表明，分享能帮你减轻压力。"
         },
         {
           "key": "D",
-          "text": "Perhaps it's hard to just listen when you can't help."
+          "text": "Perhaps it's hard to just listen when you can't help.",
+          "zh": "当你帮不上忙时，也许只是倾听会很难。"
         },
         {
           "key": "E",
-          "text": "Sharing is a skill you build, not a gift you're born with."
+          "text": "Sharing is a skill you build, not a gift you're born with.",
+          "zh": "分享是一项后天培养的技能，而不是与生俱来的天赋。"
         },
         {
           "key": "F",
-          "text": "The good news is, this is a skill that you can learn gradually."
+          "text": "The good news is, this is a skill that you can learn gradually.",
+          "zh": "好消息是，这是一项你可以逐渐学会的技能。"
         },
         {
           "key": "G",
-          "text": "If you want to get better at sharing your feelings, start slowly."
+          "text": "If you want to get better at sharing your feelings, start slowly.",
+          "zh": "如果你想更善于分享自己的感受，那就慢慢开始。"
         }
       ],
       "translation": [
@@ -3762,6 +3903,13 @@ window.JINAN_PAPERS.push({
               "environmental protection 环境保护",
               "almost adv. 几乎；差不多"
             ]
+          },
+          "stemZh": "第 46 空：Sarah：______。我只需要再加一些图片。",
+          "optionsZh": {
+            "A": "还没有。",
+            "B": "是的，差不多了。",
+            "C": "我不喜欢它。",
+            "D": "它太难了。"
           }
         },
         {
@@ -3797,6 +3945,13 @@ window.JINAN_PAPERS.push({
               "decide v. 决定",
               "meaningful adj. 有意义的"
             ]
+          },
+          "stemZh": "第 47 空：Sarah：______。我想做点有意义的事。",
+          "optionsZh": {
+            "A": "我要去购物。",
+            "B": "我还没决定。",
+            "C": "我会待在家里。",
+            "D": "我讨厌旅行。"
           }
         },
         {
@@ -3832,6 +3987,13 @@ window.JINAN_PAPERS.push({
               "clean up 打扫干净",
               "environment n. 环境"
             ]
+          },
+          "stemZh": "第 48 空：Sarah：______。这是保护环境的好办法。",
+          "optionsZh": {
+            "A": "那听起来很无聊。",
+            "B": "我太忙了。",
+            "C": "真是个好主意！",
+            "D": "不用了，谢谢。"
           }
         },
         {
@@ -3867,6 +4029,13 @@ window.JINAN_PAPERS.push({
               "Sure! 当然！",
               "join v. 加入"
             ]
+          },
+          "stemZh": "第 49 空：Mike：对！______。",
+          "optionsZh": {
+            "A": "你想和我一起去吗？",
+            "B": "我不在乎。",
+            "C": "这不重要。",
+            "D": "你应该待在家里。"
           }
         },
         {
@@ -3902,6 +4071,13 @@ window.JINAN_PAPERS.push({
               "teamwork n. 团队合作",
               "alone adv. 独自"
             ]
+          },
+          "stemZh": "第 50 空：Mike：好主意！______。",
+          "optionsZh": {
+            "A": "海滩很脏。",
+            "B": "人越多越好！",
+            "C": "我不喜欢团队合作。",
+            "D": "我们就自己单独去吧。"
           }
         }
       ],
@@ -4447,6 +4623,13 @@ window.JINAN_PAPERS.push({
               "excellent adj. 极好的",
               "important adj. 重要的"
             ]
+          },
+          "stemZh": "第 51 空：那是______一天。",
+          "optionsZh": {
+            "A": "极好的；优秀的",
+            "B": "不寻常的",
+            "C": "快乐的",
+            "D": "重要的"
           }
         },
         {
@@ -4482,6 +4665,13 @@ window.JINAN_PAPERS.push({
               "dark adj. 黑暗的；昏暗的",
               "few adj. 很少的；几乎没有"
             ]
+          },
+          "stemZh": "第 52 空：______很暗，但几乎没有云。",
+          "optionsZh": {
+            "A": "天空",
+            "B": "夜晚",
+            "C": "街道",
+            "D": "房间"
           }
         },
         {
@@ -4517,6 +4707,13 @@ window.JINAN_PAPERS.push({
               "loud adj. 响亮的",
               "across prep. 遍及；横穿"
             ]
+          },
+          "stemZh": "第 53 空：……______，地面上传来一阵巨响。",
+          "optionsZh": {
+            "A": "快速地",
+            "B": "幸运地",
+            "C": "突然",
+            "D": "通常"
           }
         },
         {
@@ -4552,6 +4749,13 @@ window.JINAN_PAPERS.push({
               "make one's way to 朝……走去",
               "building n. 建筑物"
             ]
+          },
+          "stemZh": "第 54 空：Jason 和父亲朝一栋______建筑走去。",
+          "optionsZh": {
+            "A": "旧的；老的",
+            "B": "高的",
+            "C": "附近的",
+            "D": "美丽的"
           }
         },
         {
@@ -4587,6 +4791,13 @@ window.JINAN_PAPERS.push({
               "debris n. 碎片",
               "all over the place 到处"
             ]
+          },
+          "stemZh": "第 55 空：Jason 再也看不见他的______了。",
+          "optionsZh": {
+            "A": "汽车",
+            "B": "爸爸",
+            "C": "路；方法",
+            "D": "朋友"
           }
         },
         {
@@ -4622,6 +4833,13 @@ window.JINAN_PAPERS.push({
               "get to 到达",
               "enough adv. 足够地"
             ]
+          },
+          "stemZh": "第 56 空：他还意识到，自己往那栋楼去得不够______。",
+          "optionsZh": {
+            "A": "慢地",
+            "B": "高；高地",
+            "C": "快地；迅速地",
+            "D": "好；令人满意地"
           }
         },
         {
@@ -4657,6 +4875,13 @@ window.JINAN_PAPERS.push({
               "throw v. 扔；抛",
               "be afraid (that) 担心"
             ]
+          },
+          "stemZh": "第 57 空：他担心大风会把他______起来，抛到空中。",
+          "optionsZh": {
+            "A": "叫；打电话",
+            "B": "打扫；清洁",
+            "C": "修理",
+            "D": "捡；挑选"
           }
         },
         {
@@ -4692,6 +4917,13 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "ditch n. 沟渠"
             ]
+          },
+          "stemZh": "第 58 空：______他朝那栋楼走去，他注意到右边有一条沟渠。",
+          "optionsZh": {
+            "A": "如果",
+            "B": "当……时；随着",
+            "C": "虽然；尽管",
+            "D": "直到"
           }
         },
         {
@@ -4727,6 +4959,13 @@ window.JINAN_PAPERS.push({
               "lie v. 躺（lie-lay-lain）",
               "overhead adv. 在头顶上方"
             ]
+          },
+          "stemZh": "第 59 空：他爬进沟里，______在地上。",
+          "optionsZh": {
+            "A": "躺；趴（lie 的过去式）",
+            "B": "落下；摔倒（fall 的过去式）",
+            "C": "打；敲；跳动（beat 的过去式）",
+            "D": "击；打（hit 的过去式）"
           }
         },
         {
@@ -4762,6 +5001,13 @@ window.JINAN_PAPERS.push({
               "overhead adv. 在头顶上方",
               "drop v. 落下"
             ]
+          },
+          "stemZh": "第 60 空：更多的碎片从头顶上方______。",
+          "optionsZh": {
+            "A": "飞（fly 的过去式）",
+            "B": "落下（drop 的过去式）",
+            "C": "升起（rise 的过去式）",
+            "D": "坐（sit 的过去式）"
           }
         },
         {
@@ -4797,6 +5043,13 @@ window.JINAN_PAPERS.push({
               "nervous adj. 紧张的",
               "upset adj. 心烦的；难过的"
             ]
+          },
+          "stemZh": "第 61 空：他的心怦怦直跳，他很______。",
+          "optionsZh": {
+            "A": "心烦的；难过的",
+            "B": "疯狂的",
+            "C": "紧张的",
+            "D": "奇怪的"
           }
         },
         {
@@ -4832,6 +5085,13 @@ window.JINAN_PAPERS.push({
               "look around 环顾四周",
               "die down 逐渐减弱"
             ]
+          },
+          "stemZh": "第 62 空：Jason 慢慢地______他的头，紧张地向四周张望。",
+          "optionsZh": {
+            "A": "抬起；举起（raise 的过去式）",
+            "B": "摇（shake 的过去式）",
+            "C": "点（头）（nod 的过去式）",
+            "D": "转动（turn 的过去式）"
           }
         },
         {
@@ -4867,6 +5127,13 @@ window.JINAN_PAPERS.push({
               "hardly adv. 几乎不",
               "recognize v. 认出"
             ]
+          },
+          "stemZh": "第 63 空：Jason ______认出眼前的建筑。",
+          "optionsZh": {
+            "A": "几乎；差不多",
+            "B": "几乎不",
+            "C": "容易地",
+            "D": "清楚地"
           }
         },
         {
@@ -4902,6 +5169,13 @@ window.JINAN_PAPERS.push({
               "shaky adj. 颤抖的",
               "hold sb. in one's arms 把某人抱在怀里"
             ]
+          },
+          "stemZh": "第 64 空：他______起来，拖着发抖的双腿走进那栋楼，在那里看到了爸爸。",
+          "optionsZh": {
+            "A": "醒（wake 的过去式）",
+            "B": "站（stand 的过去式）",
+            "C": "跳（jump 的过去式）",
+            "D": "看（look 的过去式）"
           }
         },
         {
@@ -4937,6 +5211,13 @@ window.JINAN_PAPERS.push({
               "tell a story 讲故事",
               "joke n. 笑话"
             ]
+          },
+          "stemZh": "第 65 空：他确实有一个______可讲了！",
+          "optionsZh": {
+            "A": "书",
+            "B": "笑话",
+            "C": "报纸",
+            "D": "故事"
           }
         }
       ],

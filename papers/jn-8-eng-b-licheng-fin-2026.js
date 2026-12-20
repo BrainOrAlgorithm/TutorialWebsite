@@ -953,6 +953,13 @@ window.JINAN_PAPERS.push({
               "quiet adj. 安静的；宁静的",
               "enjoy v. 享受"
             ]
+          },
+          "stemZh": "Li Jun 在乡下的生活怎么样？",
+          "optionsZh": {
+            "A": "忙碌的。",
+            "B": "宁静的。",
+            "C": "有帮助的。",
+            "D": "干净的。"
           }
         },
         {
@@ -988,6 +995,13 @@ window.JINAN_PAPERS.push({
               "cow n. 奶牛",
               "favorite n. 最喜爱的人或物"
             ]
+          },
+          "stemZh": "Li Jun 的妈妈养的是哪种动物？",
+          "optionsZh": {
+            "A": "绵羊。",
+            "B": "猫。",
+            "C": "兔子。",
+            "D": "奶牛。"
           }
         },
         {
@@ -1023,6 +1037,13 @@ window.JINAN_PAPERS.push({
               "outdoor activity 户外活动",
               "favorite adj. 最喜爱的"
             ]
+          },
+          "stemZh": "Li Jun 的爸爸最喜欢哪种户外活动？",
+          "optionsZh": {
+            "A": "看鸭子。",
+            "B": "挤牛奶。",
+            "C": "骑马。",
+            "D": "四处散步。"
           }
         },
         {
@@ -1058,6 +1079,13 @@ window.JINAN_PAPERS.push({
               "vegetable n. 蔬菜",
               "keep v. 饲养"
             ]
+          },
+          "stemZh": "下列哪一项是不正确的？",
+          "optionsZh": {
+            "A": "这些鸭子以小鱼为食。",
+            "B": "Li Jun 的爸爸养了十一匹马。",
+            "C": "Li Jun 认为骑马很有趣。",
+            "D": "Li Jun 的爷爷奶奶养了一只狗。"
           }
         },
         {
@@ -1093,6 +1121,13 @@ window.JINAN_PAPERS.push({
               "climate n. 气候",
               "nature n. 自然"
             ]
+          },
+          "stemZh": "这篇文章的话题是什么？",
+          "optionsZh": {
+            "A": "气候。",
+            "B": "自然。",
+            "C": "家庭生活。",
+            "D": "旅行。"
           }
         }
       ],
@@ -1461,6 +1496,13 @@ window.JINAN_PAPERS.push({
               "by the sea 在海边",
               "choice n. 选择"
             ]
+          },
+          "stemZh": "哪座城市是在海边过冬的好选择？",
+          "optionsZh": {
+            "A": "厦门。",
+            "B": "广州。",
+            "C": "哈尔滨。",
+            "D": "香港。"
           }
         },
         {
@@ -1496,6 +1538,13 @@ window.JINAN_PAPERS.push({
               "come up （太阳）升起",
               "go skiing 去滑雪"
             ]
+          },
+          "stemZh": "12 月你可以在厦门做什么？",
+          "optionsZh": {
+            "A": "去滑雪。",
+            "B": "去游泳。",
+            "C": "赏花。",
+            "D": "堆雪人。"
           }
         },
         {
@@ -1531,6 +1580,13 @@ window.JINAN_PAPERS.push({
               "take sth. with you 随身携带某物",
               "glove n. 手套"
             ]
+          },
+          "stemZh": "你去广州旅行时需要带什么？",
+          "optionsZh": {
+            "A": "保暖的衣服。",
+            "B": "一把伞。",
+            "C": "长袖衬衫。",
+            "D": "手套。"
           }
         },
         {
@@ -1566,6 +1622,13 @@ window.JINAN_PAPERS.push({
               "usually adv. 通常",
               "rainy adj. 下雨的"
             ]
+          },
+          "stemZh": "下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "香港 12 月非常热。",
+            "B": "许多人在夏天去广州游玩。",
+            "C": "厦门 12 月通常是多云天气。",
+            "D": "哈尔滨 12 月有时会下雨。"
           }
         },
         {
@@ -1601,6 +1664,13 @@ window.JINAN_PAPERS.push({
               "travel n./v. 旅行",
               "different adj. 不同的"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "如何去不同的城市旅行。",
+            "B": "和家人朋友一起进行的趣味活动。",
+            "C": "人们为什么喜欢在 12 月旅行。",
+            "D": "一些不同城市的天气与旅行。"
           }
         }
       ],
@@ -1982,6 +2052,13 @@ window.JINAN_PAPERS.push({
               "improve v. 改善；提高",
               "deal with 处理"
             ]
+          },
+          "stemZh": "作者的儿子是如何处理这些老照片的？",
+          "optionsZh": {
+            "A": "他把所有的老照片都扔掉了。",
+            "B": "他用一款新的应用程序改善了照片。",
+            "C": "他把老照片送给了家人。",
+            "D": "他把老照片放进了书柜。"
           }
         },
         {
@@ -2017,6 +2094,13 @@ window.JINAN_PAPERS.push({
               "stove n. 火炉",
               "comfortable adj. 舒适的"
             ]
+          },
+          "stemZh": "作者小时候是如何度过冬日下午的？",
+          "optionsZh": {
+            "A": "她和宠物 Coco 一起拍照。",
+            "B": "她抱着 Coco 读旧书。",
+            "C": "她出去买新书。",
+            "D": "她花时间清理火炉。"
           }
         },
         {
@@ -2053,6 +2137,13 @@ window.JINAN_PAPERS.push({
               "wise adj. 睿智的；明智的",
               "no longer 不再"
             ]
+          },
+          "stemZh": "随着时间的推移，作者发生了什么变化？",
+          "optionsZh": {
+            "A": "她不再喜欢读书了。",
+            "B": "她看起来没有以前快乐了。",
+            "C": "她不再年轻，但变得睿智了。",
+            "D": "她的眼睛里再也没有光芒了。"
           }
         },
         {
@@ -2088,6 +2179,13 @@ window.JINAN_PAPERS.push({
               "young at heart 心态年轻",
               "remain v. 保持"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "老照片，年轻心",
+            "B": "可爱的狗，快乐的时光",
+            "C": "灰白的头发，温暖的火炉",
+            "D": "漂亮的衬衫，好看的书"
           }
         },
         {
@@ -2123,6 +2221,13 @@ window.JINAN_PAPERS.push({
               "accepting adj. 接受的；坦然的",
               "disappointed adj. 失望的"
             ]
+          },
+          "stemZh": "哪个词描述了作者对变老的感受？",
+          "optionsZh": {
+            "A": "失望的。",
+            "B": "兴奋的。",
+            "C": "坦然接受的。",
+            "D": "不相信的。"
           }
         }
       ],
@@ -2685,6 +2790,13 @@ window.JINAN_PAPERS.push({
               "wonder v. 想知道",
               "weightless adj. 失重的"
             ]
+          },
+          "stemZh": "作者是如何引出话题的？",
+          "optionsZh": {
+            "A": "通过讲一个故事。",
+            "B": "通过给出一个理由。",
+            "C": "通过提出一个问题。",
+            "D": "通过列出一个数字。"
           }
         },
         {
@@ -2721,6 +2833,13 @@ window.JINAN_PAPERS.push({
               "spread v. 扩散；蔓延",
               "difficult adj. 困难的"
             ]
+          },
+          "stemZh": "下列哪一项可以填入第 2 段的“________”处？",
+          "optionsZh": {
+            "A": "航天员在太空中如何做饭？",
+            "B": "为什么在太空中做饭这么难？",
+            "C": "这项发明如何改变航天员的生活？",
+            "D": "航天员为什么需要学习烹饪技巧？"
           }
         },
         {
@@ -2757,6 +2876,13 @@ window.JINAN_PAPERS.push({
               "prevent v. 阻止；防止",
               "smoke n. 烟"
             ]
+          },
+          "stemZh": "烤箱的封闭系统有什么用？",
+          "optionsZh": {
+            "A": "使食物更美味。",
+            "B": "使热空气四处流动。",
+            "C": "防止油和烟扩散。",
+            "D": "解决烤箱的问题。"
           }
         },
         {
@@ -2792,6 +2918,13 @@ window.JINAN_PAPERS.push({
               "smell n. 气味",
               "taste n./v. 味道；品尝"
             ]
+          },
+          "stemZh": "文中画线词 aroma 的意思可能是什么？",
+          "optionsZh": {
+            "A": "浓油。",
+            "B": "好闻的气味。",
+            "C": "可口的味道。",
+            "D": "浓黑的烟。"
           }
         },
         {
@@ -2828,6 +2961,13 @@ window.JINAN_PAPERS.push({
               "progress n. 进步",
               "technology n. 技术"
             ]
+          },
+          "stemZh": "这篇短文的写作目的是什么？",
+          "optionsZh": {
+            "A": "解释制作太空烤箱的方法。",
+            "B": "向读者展示航天员艰苦的生活。",
+            "C": "表达航天员对美食的喜爱。",
+            "D": "介绍中国的航天技术成就。"
           }
         }
       ],
@@ -2870,31 +3010,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Maybe you should learn to relax!"
+          "text": "Maybe you should learn to relax!",
+          "zh": "也许你应该学会放松！"
         },
         {
           "key": "B",
-          "text": "I really want them to be successful."
+          "text": "I really want them to be successful.",
+          "zh": "我真的希望他们能成功。"
         },
         {
           "key": "C",
-          "text": "People shouldn't push their kids so hard."
+          "text": "People shouldn't push their kids so hard.",
+          "zh": "人们不应该把孩子逼得这么紧。"
         },
         {
           "key": "D",
-          "text": "The Taylors are a typical American family."
+          "text": "The Taylors are a typical American family.",
+          "zh": "Taylor 一家是一个典型的美国家庭。"
         },
         {
           "key": "E",
-          "text": "I think they should find simple learning methods."
+          "text": "I think they should find simple learning methods.",
+          "zh": "我认为他们应该找到简单的学习方法。"
         },
         {
           "key": "F",
-          "text": "They believe it helps their kids to better compete in life."
+          "text": "They believe it helps their kids to better compete in life.",
+          "zh": "他们相信这有助于孩子们在生活中更好地竞争。"
         },
         {
           "key": "G",
-          "text": "Doctors say too much pressure is not good for a child's development."
+          "text": "Doctors say too much pressure is not good for a child's development.",
+          "zh": "医生说，过大的压力不利于孩子的成长发育。"
         }
       ],
       "translation": [
@@ -3631,6 +3778,12 @@ window.JINAN_PAPERS.push({
               "have fun 玩得开心",
               "Singapore n. 新加坡"
             ]
+          },
+          "optionsZh": {
+            "A": "你在哪儿？",
+            "B": "你是做什么工作的？",
+            "C": "你多大了？",
+            "D": "最近怎么样？"
           }
         },
         {
@@ -3666,6 +3819,12 @@ window.JINAN_PAPERS.push({
               "bright adj. 晴朗的；明亮的",
               "sunny adj. 阳光充足的"
             ]
+          },
+          "optionsZh": {
+            "A": "那里热吗？",
+            "B": "那里下雨吗？",
+            "C": "那里冷吗？",
+            "D": "那里下雪吗？"
           }
         },
         {
@@ -3701,6 +3860,12 @@ window.JINAN_PAPERS.push({
               "make progress 取得进步",
               "hook n. 钩子"
             ]
+          },
+          "optionsZh": {
+            "A": "我将去购物。",
+            "B": "我不喜欢吃鱼。",
+            "C": "我正在学海钓。",
+            "D": "我打了沙滩排球。"
           }
         },
         {
@@ -3736,6 +3901,12 @@ window.JINAN_PAPERS.push({
               "snowy adj. 下雪的；多雪的",
               "What about ...? ……怎么样？"
             ]
+          },
+          "optionsZh": {
+            "A": "你最喜欢什么？",
+            "B": "你现在怎么去上学？",
+            "C": "你擅长什么？",
+            "D": "你那座城市的天气如何？"
           }
         },
         {
@@ -3771,6 +3942,12 @@ window.JINAN_PAPERS.push({
               "have a snowball fight 打雪仗",
               "funny adj. 有趣的；好玩的"
             ]
+          },
+          "optionsZh": {
+            "A": "我不这么认为。",
+            "B": "我同意你的看法。",
+            "C": "那太糟糕了。",
+            "D": "这对我来说很无聊。"
           }
         }
       ],
@@ -4390,6 +4567,13 @@ window.JINAN_PAPERS.push({
               "record v. 记录；录制",
               "daily adj. 日常的"
             ]
+          },
+          "stemZh": "第 51 空：很快，他们就对短视频表现出了极大的______，还让我教他们记录日常生活中的点滴。",
+          "optionsZh": {
+            "A": "变化；改变",
+            "B": "兴趣",
+            "C": "运气",
+            "D": "勇气"
           }
         },
         {
@@ -4425,6 +4609,13 @@ window.JINAN_PAPERS.push({
               "one after another 一个接一个地",
               "at first 起初"
             ]
+          },
+          "stemZh": "第 52 空：起初，好笑的______接二连三地发生。",
+          "optionsZh": {
+            "A": "错误；失误（mistake 的复数）",
+            "B": "人们",
+            "C": "主意；想法（idea 的复数）",
+            "D": "噪音；声音（noise 的复数）"
           }
         },
         {
@@ -4460,6 +4651,13 @@ window.JINAN_PAPERS.push({
               "humorously adv. 幽默地；滑稽地",
               "even more 更加"
             ]
+          },
+          "stemZh": "第 53 空：奶奶的表现更加______。",
+          "optionsZh": {
+            "A": "幽默地；滑稽地",
+            "B": "勇敢地",
+            "C": "平静地；和平地",
+            "D": "礼貌地"
           }
         },
         {
@@ -4495,6 +4693,13 @@ window.JINAN_PAPERS.push({
               "by mistake 错误地；无意中",
               "filter n. 滤镜"
             ]
+          },
+          "stemZh": "第 54 空：有一次，她不小心把自己的一张搞笑______发到了我们的家庭群里，逗得大家哈哈大笑。",
+          "optionsZh": {
+            "A": "信",
+            "B": "便条；笔记",
+            "C": "歌曲",
+            "D": "照片"
           }
         },
         {
@@ -4530,6 +4735,13 @@ window.JINAN_PAPERS.push({
               "impatient adj. 不耐烦的",
               "work out 制定出；想出"
             ]
+          },
+          "stemZh": "第 55 空：我从不感到心烦或不耐烦。______，我制定了清晰的步骤，每天下午都耐心地陪他们练习。",
+          "optionsZh": {
+            "A": "相反；反而",
+            "B": "也许",
+            "C": "仍然；还是",
+            "D": "很快；不久"
           }
         },
         {
@@ -4565,6 +4777,13 @@ window.JINAN_PAPERS.push({
               "create v. 创作；制作",
               "fail to do 未能做成"
             ]
+          },
+          "stemZh": "第 56 空：后来，我们______一起制作一段记录我们日常生活的温馨家庭视频。",
+          "optionsZh": {
+            "A": "拒绝（refuse 的过去式）",
+            "B": "决定（decide 的过去式）",
+            "C": "记得；想起（remember 的过去式）",
+            "D": "失败；未能（fail 的过去式）"
           }
         },
         {
@@ -4600,6 +4819,13 @@ window.JINAN_PAPERS.push({
               "guide v. 指导；引导",
               "all the way 一路上；自始至终"
             ]
+          },
+          "stemZh": "第 57 空：我在记录整个过程时非常______，并一路温柔地指导爷爷奶奶。",
+          "optionsZh": {
+            "A": "紧张的",
+            "B": "快的；迅速的",
+            "C": "仔细的；小心的",
+            "D": "平静的；镇静的"
           }
         },
         {
@@ -4635,6 +4861,13 @@ window.JINAN_PAPERS.push({
               "halfway adv. 半途；中途",
               "bored adj. 厌倦的"
             ]
+          },
+          "stemZh": "第 58 空：我们没有一个人感到厌烦，也没有人半途______。",
+          "optionsZh": {
+            "A": "放弃（give up 的过去式）",
+            "B": "举起；张贴（put up 的过去式）",
+            "C": "使失望（let down 的过去式）",
+            "D": "下车（get off 的过去式）"
           }
         },
         {
@@ -4670,6 +4903,13 @@ window.JINAN_PAPERS.push({
               "online adv. 在网上",
               "like n. （网络上的）点赞"
             ]
+          },
+          "stemZh": "第 59 空：最后，我们完成了视频，并且不久就把它______到了网上。",
+          "optionsZh": {
+            "A": "发布；张贴（post 的过去式）",
+            "B": "标记（mark 的过去式）",
+            "C": "检查（check 的过去式）",
+            "D": "收到（receive 的过去式）"
           }
         },
         {
@@ -4705,6 +4945,13 @@ window.JINAN_PAPERS.push({
               "appear v. 出现",
               "at that moment 在那一刻"
             ]
+          },
+          "stemZh": "第 60 空：那一刻，温暖而幸福的______浮现在爷爷奶奶的脸上。",
+          "optionsZh": {
+            "A": "天赋；人才（talent 的复数）",
+            "B": "笑容；微笑（smile 的复数）",
+            "C": "愿望；祝愿（wish 的复数）",
+            "D": "忧虑；担心的事（worry 的复数）"
           }
         },
         {
@@ -4740,6 +4987,13 @@ window.JINAN_PAPERS.push({
               "lesson n. 一课；教训",
               "company n. 陪伴"
             ]
+          },
+          "stemZh": "第 61 空：这次特别的经历给我上了关于亲情和耐心陪伴的______一课。",
+          "optionsZh": {
+            "A": "有趣的；好笑的",
+            "B": "宝贵的；有价值的",
+            "C": "奇怪的；陌生的",
+            "D": "受欢迎的；流行的"
           }
         },
         {
@@ -4775,6 +5029,13 @@ window.JINAN_PAPERS.push({
               "discover v. 发现",
               "gentle adj. 温柔的；温和的"
             ]
+          },
+          "stemZh": "第 62 空：______我们放慢匆忙的脚步，我们能发现隐藏在生活中的温柔之美。",
+          "optionsZh": {
+            "A": "当……时",
+            "B": "虽然；尽管",
+            "C": "除非",
+            "D": "在……之前"
           }
         },
         {
@@ -4810,6 +5071,13 @@ window.JINAN_PAPERS.push({
               "gradually adv. 逐渐地",
               "skill n. 技巧；技能"
             ]
+          },
+          "stemZh": "第 63 空：我渐渐明白，一部完美的作品从来不只取决于技巧，而是取决于我们内心深处真挚的______。",
+          "optionsZh": {
+            "A": "计划",
+            "B": "希望",
+            "C": "运气",
+            "D": "爱"
           }
         },
         {
@@ -4845,6 +5113,13 @@ window.JINAN_PAPERS.push({
               "memory n. 回忆；记忆",
               "junior high 初中"
             ]
+          },
+          "stemZh": "第 64 空：这段美好的回忆将在我整个初中时光里______在我的脑海中。",
+          "optionsZh": {
+            "A": "停止",
+            "B": "生长；增长",
+            "C": "留下；保持",
+            "D": "等待"
           }
         },
         {
@@ -4880,6 +5155,13 @@ window.JINAN_PAPERS.push({
               "look back at 回顾；回想",
               "from the bottom of one's heart 发自内心地"
             ]
+          },
+          "stemZh": "第 65 空：每当我回想起这些有趣而温暖的时刻，我都会发自内心地感到______。",
+          "optionsZh": {
+            "A": "孤独的",
+            "B": "心烦的；难过的",
+            "C": "高兴的；满意的",
+            "D": "自信的"
           }
         }
       ],

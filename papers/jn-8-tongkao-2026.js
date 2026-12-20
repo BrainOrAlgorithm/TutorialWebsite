@@ -54,6 +54,13 @@ window.JINAN_PAPERS.push({
               "competition n. 比赛",
               "perfect adj. 完美的"
             ]
+          },
+          "stemZh": "Molly 为什么只摘又大又甜的苹果？",
+          "optionsZh": {
+            "A": "因为她喜欢吃又大又甜的苹果。",
+            "B": "因为她想做出完美的苹果酱。",
+            "C": "因为她爸爸让她摘这样的苹果。",
+            "D": "因为 Sam 让她准备甜苹果。"
           }
         },
         {
@@ -76,6 +83,13 @@ window.JINAN_PAPERS.push({
               "point to 指向",
               "coldly adv. 冷冷地"
             ]
+          },
+          "stemZh": "Molly 让 Sam 摘哪种苹果？",
+          "optionsZh": {
+            "A": "一棵新树上又大又甜的苹果。",
+            "B": "一棵老树上又小又酸的苹果。",
+            "C": "一棵老树上个儿大但味道酸的苹果。",
+            "D": "一棵新树上个儿小但味道甜的苹果。"
           }
         },
         {
@@ -98,6 +112,13 @@ window.JINAN_PAPERS.push({
               "pot n. 锅",
               "stop v. 阻止"
             ]
+          },
+          "stemZh": "Molly 做苹果酱时，Sam 突然做了什么？",
+          "optionsZh": {
+            "A": "他切了一些又大又甜的苹果。",
+            "B": "他把苹果酱倒进了一个碗里。",
+            "C": "他把他那些又小又酸的苹果放进了锅里。",
+            "D": "他和朋友们把苹果酱全吃光了。"
           }
         },
         {
@@ -120,6 +141,13 @@ window.JINAN_PAPERS.push({
               "in anger 生气地",
               "be sure 确信"
             ]
+          },
+          "stemZh": "起初 Molly 为什么拒绝尝苹果酱？",
+          "optionsZh": {
+            "A": "因为她觉得它对她来说太烫了。",
+            "B": "因为她爸爸没有帮她。",
+            "C": "因为她认为它会很难吃。",
+            "D": "因为 Sam 已经尝过了。"
           }
         },
         {
@@ -143,6 +171,13 @@ window.JINAN_PAPERS.push({
               "unplanned adj. 计划外的",
               "surprise n. 惊喜"
             ]
+          },
+          "stemZh": "Molly 能从这次经历中学到什么道理？",
+          "optionsZh": {
+            "A": "团队合作的价值很重要。",
+            "B": "完美的东西常常给我们带来好运。",
+            "C": "有时美好的事情是计划之外的。",
+            "D": "新的想法通常来自周密的计划。"
           }
         }
       ],
@@ -613,6 +648,13 @@ window.JINAN_PAPERS.push({
               "child n. 儿童",
               "a day 每天"
             ]
+          },
+          "stemZh": "一个儿童一天可以摄入多少糖？",
+          "optionsZh": {
+            "A": "3 茶匙。",
+            "B": "4 茶匙。",
+            "C": "6 茶匙。",
+            "D": "9 茶匙。"
           }
         },
         {
@@ -635,7 +677,8 @@ window.JINAN_PAPERS.push({
               "American n. 美国人",
               "more than 比……多"
             ]
-          }
+          },
+          "stemZh": "一个美国人每天比一个中国人多摄入多少糖？"
         },
         {
           "num": 28,
@@ -657,6 +700,13 @@ window.JINAN_PAPERS.push({
               "juice n. 果汁",
               "sports drink 运动饮料"
             ]
+          },
+          "stemZh": "下列哪种饮料含糖最少？",
+          "optionsZh": {
+            "A": "一盒米浆。",
+            "B": "一杯橙汁。",
+            "C": "一瓶运动饮料。",
+            "D": "一瓶可乐。"
           }
         },
         {
@@ -680,6 +730,13 @@ window.JINAN_PAPERS.push({
               "tooth n. 牙齿（复数 teeth）",
               "memory n. 记忆力"
             ]
+          },
+          "stemZh": "如果你多年来每天都多喝葡萄汁，你可能会怎么样？",
+          "optionsZh": {
+            "A": "变得更瘦。",
+            "B": "出现牙齿问题。",
+            "C": "记忆力好。",
+            "D": "没有忧虑。"
           }
         },
         {
@@ -703,6 +760,13 @@ window.JINAN_PAPERS.push({
               "poster n. 海报",
               "menu n. 菜单"
             ]
+          },
+          "stemZh": "这篇短文可能出自哪里？",
+          "optionsZh": {
+            "A": "一份体育报纸。",
+            "B": "一份菜单。",
+            "C": "一张卖糖的海报。",
+            "D": "一本健康杂志。"
           }
         }
       ],
@@ -1010,6 +1074,13 @@ window.JINAN_PAPERS.push({
               "million num. 百万",
               "live-stream n. 直播"
             ]
+          },
+          "stemZh": "直播期间，每张太空船票卖多少钱？",
+          "optionsZh": {
+            "A": "100 万元。",
+            "B": "150 万元。",
+            "C": "200 万元。",
+            "D": "250 万元。"
           }
         },
         {
@@ -1032,6 +1103,13 @@ window.JINAN_PAPERS.push({
               "experience n. 经历；v. 体验",
               "weightlessness n. 失重"
             ]
+          },
+          "stemZh": "第三段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "这次太空旅行中太空船票一共花了多少钱。",
+            "B": "一名乘客对未来的太空旅行有什么计划。",
+            "C": "对太空乘客的年龄和健康要求。",
+            "D": "关于这次太空旅行的细节，比如航天器和旅行体验。"
           }
         },
         {
@@ -1054,6 +1132,13 @@ window.JINAN_PAPERS.push({
               "in good health 身体健康",
               "athlete n. 运动员"
             ]
+          },
+          "stemZh": "谁可以成为这次太空旅行的乘客？",
+          "optionsZh": {
+            "A": "一名 16 岁的健康学生。",
+            "B": "一名 65 岁的健康医生。",
+            "C": "一名 20 岁的健康运动员。",
+            "D": "一个 5 岁的健康儿童。"
           }
         },
         {
@@ -1077,6 +1162,13 @@ window.JINAN_PAPERS.push({
               "launch n. 发射",
               "technology n. 技术"
             ]
+          },
+          "stemZh": "为什么将来太空船票可能会变得更便宜？",
+          "optionsZh": {
+            "A": "会有更多的人购买它们。",
+            "B": "火箭的价格会更低。",
+            "C": "公司想要更多的顾客。",
+            "D": "火箭能更好地重复利用煤油。"
           }
         },
         {
@@ -1099,6 +1191,13 @@ window.JINAN_PAPERS.push({
               "training n. 训练",
               "at least 至少"
             ]
+          },
+          "stemZh": "根据短文，关于乘客的哪一项陈述是正确的？",
+          "optionsZh": {
+            "A": "他们将在 2026 年对这次太空旅行进行大量测试。",
+            "B": "他们可能在 2027 年就能进行太空旅行。",
+            "C": "他们在旅行前不需要做准备。",
+            "D": "他们将体验 4 分钟的失重。"
           }
         }
       ],
@@ -1534,6 +1633,13 @@ window.JINAN_PAPERS.push({
               "following adj. 下面的",
               "specific adj. 具体的"
             ]
+          },
+          "stemZh": "作者提供了多少条建议？",
+          "optionsZh": {
+            "A": "三条。",
+            "B": "四条。",
+            "C": "五条。",
+            "D": "六条。"
           }
         },
         {
@@ -1557,7 +1663,8 @@ window.JINAN_PAPERS.push({
               "stick to 坚持",
               "recycle v. 回收利用"
             ]
-          }
+          },
+          "stemZh": "画线词 feasible 的中文意思是什么？"
         },
         {
           "num": 38,
@@ -1579,6 +1686,13 @@ window.JINAN_PAPERS.push({
               "brain n. 大脑",
               "get used to 习惯于；适应"
             ]
+          },
+          "stemZh": "为什么一种改变变成习惯需要时间？",
+          "optionsZh": {
+            "A": "因为这种改变没有具体的细节。",
+            "B": "因为你的父母想让你做出这种改变。",
+            "C": "因为你在学习过程中可能会犯错。",
+            "D": "因为你的大脑需要时间来适应这种改变。"
           }
         },
         {
@@ -1602,6 +1716,13 @@ window.JINAN_PAPERS.push({
               "the key to ……的关键",
               "do so 这样做"
             ]
+          },
+          "stemZh": "画线词 it 指代的是什么？",
+          "optionsZh": {
+            "A": "做出改变。",
+            "B": "取悦他人。",
+            "C": "感到不开心。",
+            "D": "犯错。"
           }
         },
         {
@@ -1624,6 +1745,13 @@ window.JINAN_PAPERS.push({
               "achieve v. 实现",
               "advice n. 建议"
             ]
+          },
+          "stemZh": "这篇文章给青少年提供了一些关于______的建议。",
+          "optionsZh": {
+            "A": "如何交朋友",
+            "B": "如何对待失败",
+            "C": "如何养成好习惯",
+            "D": "如何制定并实现目标"
           }
         }
       ],
@@ -2564,31 +2692,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "There really is nothing we can do."
+          "text": "There really is nothing we can do.",
+          "zh": "我们真的无能为力。"
         },
         {
           "key": "B",
-          "text": "You can find differences in old Chinese poems."
+          "text": "You can find differences in old Chinese poems.",
+          "zh": "你可以在中国古诗中发现差异。"
         },
         {
           "key": "C",
-          "text": "This is because of the difference in rain and heat."
+          "text": "This is because of the difference in rain and heat.",
+          "zh": "这是由于雨水和热量的不同。"
         },
         {
           "key": "D",
-          "text": "I think the food in the north is different from that in the south."
+          "text": "I think the food in the north is different from that in the south.",
+          "zh": "我认为北方的食物和南方的不一样。"
         },
         {
           "key": "E",
-          "text": "Luckily, China has done a good job in teaching people Putonghua."
+          "text": "Luckily, China has done a good job in teaching people Putonghua.",
+          "zh": "幸运的是，中国在教人们说普通话这方面做得很好。"
         },
         {
           "key": "F",
-          "text": "Thanks to his help, I found the way to Chinese learning in the end."
+          "text": "Thanks to his help, I found the way to Chinese learning in the end.",
+          "zh": "多亏了他的帮助，我最终找到了学习汉语的方法。"
         },
         {
           "key": "G",
-          "text": "Three students from different cities share their opinions on this topic."
+          "text": "Three students from different cities share their opinions on this topic.",
+          "zh": "三位来自不同城市的学生就这个话题分享了他们的看法。"
         }
       ]
     },
@@ -2618,6 +2753,13 @@ window.JINAN_PAPERS.push({
               "Sure. 当然可以。",
               "have a party 举办派对"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Nick：嗨，Tina。我想办一场班级派对。______",
+          "optionsZh": {
+            "A": "你能帮我筹办它吗？",
+            "B": "你要去哪里？",
+            "C": "你打算怎么做？",
+            "D": "你什么时候来这儿？"
           }
         },
         {
@@ -2640,6 +2782,13 @@ window.JINAN_PAPERS.push({
               "Saturday n. 星期六",
               "afternoon n. 下午"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Tina：当然可以，Nick。我能帮你。______",
+          "optionsZh": {
+            "A": "你打算读什么？",
+            "B": "你的计划怎么样？",
+            "C": "你打算什么时候举办？",
+            "D": "昨天有考试吗？"
           }
         },
         {
@@ -2662,6 +2811,13 @@ window.JINAN_PAPERS.push({
               "restaurant n. 餐馆",
               "bring v. 带来"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Tina：好的。______",
+          "optionsZh": {
+            "A": "我们要让大家自带食物吗？",
+            "B": "他会说英语吗？",
+            "C": "他们昨天玩得开心吗？",
+            "D": "我们能带一些人去那儿吗？"
           }
         },
         {
@@ -2684,6 +2840,13 @@ window.JINAN_PAPERS.push({
               "video n. 视频",
               "get bored 感到无聊"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Tina：好的。______",
+          "optionsZh": {
+            "A": "唱歌怎么样？",
+            "B": "为什么不拍照呢？",
+            "C": "我们要去购物吗？",
+            "D": "看个视频怎么样？"
           }
         },
         {
@@ -2706,6 +2869,13 @@ window.JINAN_PAPERS.push({
               "gift n. 礼物",
               "win v. 赢"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Tina：______而且如果有人赢了，我们可以送他们一些小礼物。",
+          "optionsZh": {
+            "A": "谢谢你。",
+            "B": "这是个好主意。",
+            "C": "那太糟糕了。",
+            "D": "我不知道。"
           }
         }
       ],
@@ -2907,6 +3077,13 @@ window.JINAN_PAPERS.push({
               "terrible adj. 难受的；糟糕的",
               "seem to do 似乎"
             ]
+          },
+          "stemZh": "第 51 空：她经过妈妈的房间时，发现妈妈______躺在床上，看上去非常难受。",
+          "optionsZh": {
+            "A": "仍然；还",
+            "B": "只；仅仅",
+            "C": "甚至",
+            "D": "几乎；差不多"
           }
         },
         {
@@ -2929,6 +3106,13 @@ window.JINAN_PAPERS.push({
               "expect sb. to do 期望某人做某事",
               "cry n. 哭声"
             ]
+          },
+          "stemZh": "第 52 空：她知道，爸爸大概希望她______妹妹。",
+          "optionsZh": {
+            "A": "寻找",
+            "B": "照顾；照料",
+            "C": "查阅；抬头看",
+            "D": "看"
           }
         },
         {
@@ -2951,6 +3135,13 @@ window.JINAN_PAPERS.push({
               "cook meals 做饭",
               "whole adj. 整个的"
             ]
+          },
+          "stemZh": "第 53 空：而且她还得______妈妈以前那样给全家人做饭。",
+          "optionsZh": {
+            "A": "像……一样；正如",
+            "B": "直到",
+            "C": "如果",
+            "D": "如何；怎样"
           }
         },
         {
@@ -2973,6 +3164,13 @@ window.JINAN_PAPERS.push({
               "schoolwork n. 功课",
               "although conj. 虽然"
             ]
+          },
+          "stemZh": "第 54 空：Bella 不想做这些，______她自己还有很多功课要做。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是",
+            "C": "因为",
+            "D": "虽然；尽管"
           }
         },
         {
@@ -2995,6 +3193,13 @@ window.JINAN_PAPERS.push({
               "tired adj. 疲惫的",
               "kitchen n. 厨房"
             ]
+          },
+          "stemZh": "第 55 空：她走出房间时，看见她的______坐在厨房的餐桌旁，孤独又疲惫。",
+          "optionsZh": {
+            "A": "哥哥；弟弟",
+            "B": "姐姐；妹妹",
+            "C": "妈妈",
+            "D": "爸爸"
           }
         },
         {
@@ -3017,6 +3222,13 @@ window.JINAN_PAPERS.push({
               "as well as 也；和",
               "husband n. 丈夫"
             ]
+          },
+          "stemZh": "第 56 空：她______，身为父亲、同时也是丈夫的爸爸一定非常______。",
+          "optionsZh": {
+            "A": "解释（explain 的过去式）",
+            "B": "期望；预料（expect 的过去式）",
+            "C": "意识到（realize 的过去式）",
+            "D": "承诺；答应（promise 的过去式）"
           }
         },
         {
@@ -3039,6 +3251,13 @@ window.JINAN_PAPERS.push({
               "energetic adj. 精力充沛的",
               "calm adj. 平静的"
             ]
+          },
+          "stemZh": "第 57 空：她意识到，身为父亲、同时也是丈夫的爸爸一定非常______。",
+          "optionsZh": {
+            "A": "开心的",
+            "B": "担心的；焦虑的",
+            "C": "平静的",
+            "D": "精力充沛的"
           }
         },
         {
@@ -3061,6 +3280,13 @@ window.JINAN_PAPERS.push({
               "deep adj. 低沉的",
               "voice n. 嗓音"
             ]
+          },
+          "stemZh": "第 58 空：接着，她听到爸爸用低沉的声音说：“Bella，去做______，好吗？”",
+          "optionsZh": {
+            "A": "床（make the bed 铺床）",
+            "B": "桌子",
+            "C": "晚饭；正餐",
+            "D": "计划"
           }
         },
         {
@@ -3083,6 +3309,13 @@ window.JINAN_PAPERS.push({
               "find an excuse 找借口",
               "stop v. 停下"
             ]
+          },
+          "stemZh": "第 59 空：她本来正要出门找一个______去见朋友，但她停了下来，对自己说：……",
+          "optionsZh": {
+            "A": "借口",
+            "B": "笑话",
+            "C": "例子",
+            "D": "问题"
           }
         },
         {
@@ -3105,6 +3338,13 @@ window.JINAN_PAPERS.push({
               "guess v. 认为",
               "help v. 帮忙"
             ]
+          },
+          "stemZh": "第 60 空：“对我们家每个人来说，这都是一段______的日子。”",
+          "optionsZh": {
+            "A": "满的；忙碌的",
+            "B": "艰难的；困难的",
+            "C": "好的",
+            "D": "正确的；合适的"
           }
         },
         {
@@ -3127,6 +3367,13 @@ window.JINAN_PAPERS.push({
               "peel v. 削（皮）",
               "potato n. 土豆"
             ]
+          },
+          "stemZh": "第 61 空：然后，她______走进厨房，开始削土豆。",
+          "optionsZh": {
+            "A": "简单地；仅仅",
+            "B": "健康地",
+            "C": "安静地；默默地",
+            "D": "明智地"
           }
         },
         {
@@ -3149,6 +3396,13 @@ window.JINAN_PAPERS.push({
               "all right 好的；没问题",
               "everything pron. 一切"
             ]
+          },
+          "stemZh": "第 62 空：“一切都会好起来的，我们能______。”",
+          "optionsZh": {
+            "A": "决定",
+            "B": "做；制作（make it 成功；挺过去）",
+            "C": "忘记",
+            "D": "理解；明白"
           }
         },
         {
@@ -3171,6 +3425,13 @@ window.JINAN_PAPERS.push({
               "grown-up adj. 成年的",
               "polite adj. 礼貌的"
             ]
+          },
+          "stemZh": "第 63 空：她感到______——长大了。",
+          "optionsZh": {
+            "A": "厌烦的；无聊的",
+            "B": "错误的；不对劲的",
+            "C": "有礼貌的",
+            "D": "不同的；不一样的"
           }
         },
         {
@@ -3193,6 +3454,13 @@ window.JINAN_PAPERS.push({
               "smile n. 微笑",
               "for a moment 一会儿"
             ]
+          },
+          "stemZh": "第 64 空：能______笑容到爸爸的脸上，哪怕只有一小会儿，也真好。",
+          "optionsZh": {
+            "A": "带来（bring a smile to one's face 让某人露出笑容）",
+            "B": "保持；保留",
+            "C": "转动；变成",
+            "D": "拿着；握住"
           }
         },
         {
@@ -3215,6 +3483,13 @@ window.JINAN_PAPERS.push({
               "love v. 爱",
               "introduce v. 介绍"
             ]
+          },
+          "stemZh": "第 65 空：“是的，我们会的。只要我们______彼此，就总会好起来的。”",
+          "optionsZh": {
+            "A": "使平静",
+            "B": "发展；培养",
+            "C": "爱",
+            "D": "介绍"
           }
         }
       ],

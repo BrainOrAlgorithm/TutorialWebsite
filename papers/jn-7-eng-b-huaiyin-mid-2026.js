@@ -1127,6 +1127,13 @@ window.JINAN_PAPERS.push({
               "order v. 点餐；订购",
               "amazing adj. 令人惊叹的"
             ]
+          },
+          "stemZh": "学生们在这次活动中可以做什么？",
+          "optionsZh": {
+            "A": "吃汉堡包。",
+            "B": "点一份沙拉。",
+            "C": "做中国菜。",
+            "D": "做一份沙拉。"
           }
         },
         {
@@ -1162,6 +1169,13 @@ window.JINAN_PAPERS.push({
               "pick v. 挑选",
               "arrive v. 到达"
             ]
+          },
+          "stemZh": "如果有人选择 A 方案，他应该什么时候到？",
+          "optionsZh": {
+            "A": "4 月 18 日上午 9:00。",
+            "B": "4 月 18 日下午 3:00。",
+            "C": "4 月 19 日上午 9:00。",
+            "D": "4 月 19 日下午 3:00。"
           }
         },
         {
@@ -1197,7 +1211,8 @@ window.JINAN_PAPERS.push({
               "member n. 会员",
               "non-member n. 非会员"
             ]
-          }
+          },
+          "stemZh": "如果选择 B 方案，两名会员和一名非会员应该付多少钱？"
         }
       ],
       "handout": {
@@ -1566,6 +1581,13 @@ window.JINAN_PAPERS.push({
               "common adj. 常见的",
               "sign n. 标志"
             ]
+          },
+          "stemZh": "作者在文中是如何介绍英语标志的？",
+          "optionsZh": {
+            "A": "通过举例子。",
+            "B": "通过列举数字。",
+            "C": "通过讲述原因。",
+            "D": "通过提问。"
           }
         },
         {
@@ -1601,6 +1623,13 @@ window.JINAN_PAPERS.push({
               "park v. 停车（parking n.）",
               "put v. 放置"
             ]
+          },
+          "stemZh": "标志 2 表示什么规定？",
+          "optionsZh": {
+            "A": "禁止拍照。",
+            "B": "禁止停车。",
+            "C": "禁止玩耍。",
+            "D": "禁止涂画。"
           }
         },
         {
@@ -1638,7 +1667,8 @@ window.JINAN_PAPERS.push({
               "emergency n. 紧急情况",
               "fire n. 火灾"
             ]
-          }
+          },
+          "stemZh": "电影院着火时，哪个标志能引导你迅速离开？"
         },
         {
           "id": "32",
@@ -1674,7 +1704,8 @@ window.JINAN_PAPERS.push({
               "traffic sign 交通标志",
               "easy to understand 容易理解"
             ]
-          }
+          },
+          "stemZh": "下列哪一项能体现这篇短文的结构？"
         }
       ],
       "handout": {
@@ -2055,6 +2086,13 @@ window.JINAN_PAPERS.push({
               "scary adj. 吓人的",
               "guide n. 向导；引路者"
             ]
+          },
+          "stemZh": "Patel 为什么选择 Digby 作为他的向导？",
+          "optionsZh": {
+            "A": "因为 Digby 非常高。",
+            "B": "因为导盲犬太贵了。",
+            "C": "因为 Patel 觉得狗很可怕。",
+            "D": "因为 Patel 非常喜欢马。"
           }
         },
         {
@@ -2091,6 +2129,13 @@ window.JINAN_PAPERS.push({
               "pick out 挑选",
               "lead v. 带领"
             ]
+          },
+          "stemZh": "从第 2 段中，我们不能了解到关于 Digby 的哪一项信息？",
+          "optionsZh": {
+            "A": "它走路又慢又轻柔。",
+            "B": "它帮 Patel 从架子上取书。",
+            "C": "它帮 Patel 购物。",
+            "D": "它每天送 Patel 去学校。"
           }
         },
         {
@@ -2126,6 +2171,13 @@ window.JINAN_PAPERS.push({
               "lose v. 失去",
               "unhappy adj. 不开心的"
             ]
+          },
+          "stemZh": "Patel 不得不离开 Digby 时，他感觉怎么样？",
+          "optionsZh": {
+            "A": "惊讶的。",
+            "B": "不开心的。",
+            "C": "兴奋的。",
+            "D": "放松的。"
           }
         },
         {
@@ -2162,6 +2214,13 @@ window.JINAN_PAPERS.push({
               "around adv. 大约",
               "lifelong adj. 终身的"
             ]
+          },
+          "stemZh": "我们可以从文中了解到什么？",
+          "optionsZh": {
+            "A": "导盲马比导盲犬工作的时间更长。",
+            "B": "Digby 是美国第一匹导盲马。",
+            "C": "Patel 和 Digby 告别是因为他不喜欢它。",
+            "D": "导盲马只能帮忙做家里的日常事务。"
           }
         },
         {
@@ -2198,6 +2257,13 @@ window.JINAN_PAPERS.push({
               "train v. 训练（training n.）",
               "blind adj. 失明的"
             ]
+          },
+          "stemZh": "这篇短文的标题可以是什么？",
+          "optionsZh": {
+            "A": "一位盲人的日常生活",
+            "B": "导盲犬的工作生涯",
+            "C": "如何训练导盲马",
+            "D": "一匹名叫 Digby 的特别的导盲马"
           }
         }
       ],
@@ -2239,27 +2305,33 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "It's important to have good study habits."
+          "text": "It's important to have good study habits.",
+          "zh": "养成良好的学习习惯很重要。"
         },
         {
           "key": "B",
-          "text": "We should go to bed early instead of watching TV too late."
+          "text": "We should go to bed early instead of watching TV too late.",
+          "zh": "我们应该早点睡觉，而不是看电视看到很晚。"
         },
         {
           "key": "C",
-          "text": "They think their children work very hard."
+          "text": "They think their children work very hard.",
+          "zh": "他们认为自己的孩子学习非常努力。"
         },
         {
           "key": "D",
-          "text": "Watching TV or playing online games too much is also a reason."
+          "text": "Watching TV or playing online games too much is also a reason.",
+          "zh": "看电视或玩网络游戏太多也是一个原因。"
         },
         {
           "key": "E",
-          "text": "But most Chinese students do not get enough sleep."
+          "text": "But most Chinese students do not get enough sleep.",
+          "zh": "但大多数中国学生睡眠不足。"
         },
         {
           "key": "F",
-          "text": "Many students feel sleepy in class and can't focus on learning."
+          "text": "Many students feel sleepy in class and can't focus on learning.",
+          "zh": "许多学生在课堂上犯困，无法专心学习。"
         }
       ],
       "translation": [
@@ -2576,23 +2648,28 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "A Cute Robot Friend"
+          "text": "A Cute Robot Friend",
+          "zh": "一个可爱的机器人朋友"
         },
         {
           "key": "B",
-          "text": "My Dream Job"
+          "text": "My Dream Job",
+          "zh": "我梦想的职业"
         },
         {
           "key": "C",
-          "text": "Houses Around the World"
+          "text": "Houses Around the World",
+          "zh": "世界各地的房屋"
         },
         {
           "key": "D",
-          "text": "A Smart Helper"
+          "text": "A Smart Helper",
+          "zh": "一个聪明的助手"
         },
         {
           "key": "E",
-          "text": "Tea in China"
+          "text": "Tea in China",
+          "zh": "中国的茶"
         }
       ],
       "translation": [
@@ -3461,6 +3538,12 @@ window.JINAN_PAPERS.push({
               "would like 想要",
               "have a look 看一看"
             ]
+          },
+          "optionsZh": {
+            "A": "您晚餐想吃点什么？",
+            "B": "您晚餐通常吃什么？",
+            "C": "你能帮我吗？",
+            "D": "您是哪里人？"
           }
         },
         {
@@ -3496,6 +3579,12 @@ window.JINAN_PAPERS.push({
               "beef n. 牛肉",
               "bowl n. 碗"
             ]
+          },
+          "optionsZh": {
+            "A": "您想要几碗汤？",
+            "B": "您想要米饭还是饺子？",
+            "C": "您觉得牛肉汤怎么样？",
+            "D": "您想要哪种汤？"
           }
         },
         {
@@ -3531,6 +3620,12 @@ window.JINAN_PAPERS.push({
               "tomato n. 西红柿（复数 tomatoes）",
               "special n. 特色菜"
             ]
+          },
+          "optionsZh": {
+            "A": "你们今天有什么特色菜吗？",
+            "B": "你们会做牛肉汤吗？",
+            "C": "来点鸡汤怎么样？",
+            "D": "牛肉汤里有蔬菜吗？"
           }
         },
         {
@@ -3566,6 +3661,12 @@ window.JINAN_PAPERS.push({
               "go with 与……相配",
               "rice n. 米饭"
             ]
+          },
+          "optionsZh": {
+            "A": "请来些米饭。",
+            "B": "请来两个馒头。",
+            "C": "我不知道。",
+            "D": "不，我不想要。"
           }
         },
         {
@@ -3601,6 +3702,12 @@ window.JINAN_PAPERS.push({
               "amount n. 数量；金额",
               "Enjoy your meal! 请慢用！"
             ]
+          },
+          "optionsZh": {
+            "A": "它们太贵了。",
+            "B": "很高兴见到你。",
+            "C": "给你钱。",
+            "D": "不客气。"
           }
         }
       ],
@@ -3882,6 +3989,13 @@ window.JINAN_PAPERS.push({
               "the same ... as ... 和……一样的",
               "vase n. 花瓶"
             ]
+          },
+          "stemZh": "第 53 空：她想把她的卧室______成和花瓶一样的颜色。",
+          "optionsZh": {
+            "A": "画（图画）",
+            "B": "写",
+            "C": "刷（油漆）；涂色；绘画",
+            "D": "转动；变成"
           }
         },
         {
@@ -3917,6 +4031,13 @@ window.JINAN_PAPERS.push({
               "nobody pron. 没有人",
               "close adj. 接近的"
             ]
+          },
+          "stemZh": "第 54 空：……但没有一个人调得足够______，能让这位女士满意。",
+          "optionsZh": {
+            "A": "容易地",
+            "B": "接近的；近的（come close 接近，差一点做到）",
+            "C": "迅速地",
+            "D": "附近的；在……附近"
           }
         },
         {
@@ -3952,6 +4073,13 @@ window.JINAN_PAPERS.push({
               "succeed v. 成功",
               "result n. 结果"
             ]
+          },
+          "stemZh": "第 55 空：他看起来非常自信，说自己能把颜色调准。而他也______了。",
+          "optionsZh": {
+            "A": "成功（succeed 的第三人称单数）",
+            "B": "完成；结束（finish 的第三人称单数）",
+            "C": "失去；输掉（lose 的第三人称单数）",
+            "D": "离开（leave 的第三人称单数）"
           }
         },
         {
@@ -3987,6 +4115,13 @@ window.JINAN_PAPERS.push({
               "thank v. 感谢",
               "rich adj. 富有的"
             ]
+          },
+          "stemZh": "第 56 空：这位女士对结果很满意，给了 Peter 很多______来感谢他。",
+          "optionsZh": {
+            "A": "书（book 的复数）",
+            "B": "钱",
+            "C": "蔬菜（vegetable 的复数）",
+            "D": "精力；能量"
           }
         },
         {
@@ -4022,6 +4157,13 @@ window.JINAN_PAPERS.push({
               "become v. 变得",
               "famous adj. 有名的"
             ]
+          },
+          "stemZh": "第 57 空：从那以后，Peter 变得非常______。",
+          "optionsZh": {
+            "A": "贫穷的",
+            "B": "善良的",
+            "C": "乐于助人的；有帮助的",
+            "D": "著名的；有名的"
           }
         },
         {
@@ -4057,6 +4199,13 @@ window.JINAN_PAPERS.push({
               "later adv. 后来",
               "ago adv. 以前"
             ]
+          },
+          "stemZh": "第 58 空：______许多年，Peter 的儿子问他，……",
+          "optionsZh": {
+            "A": "后来；以后",
+            "B": "以前（用在一段时间之后）",
+            "C": "在……之前",
+            "D": "在……之后"
           }
         },
         {
@@ -4092,6 +4241,13 @@ window.JINAN_PAPERS.push({
               "perfectly adv. 完美地",
               "get sth. to do 使某物做某事"
             ]
+          },
+          "stemZh": "第 59 空：“爸爸，您______让那些墙和花瓶配得那么完美的？”",
+          "optionsZh": {
+            "A": "怎样；如何",
+            "B": "谁",
+            "C": "为什么",
+            "D": "什么"
           }
         },
         {
@@ -4127,6 +4283,13 @@ window.JINAN_PAPERS.push({
               "solve v. 解决",
               "problem n. 问题"
             ]
+          },
+          "stemZh": "第 60 空：“很简单，儿子，”Peter 回答说，“我刷的是______！”",
+          "optionsZh": {
+            "A": "墙（wall 的复数）",
+            "B": "门",
+            "C": "花瓶",
+            "D": "窗户"
           }
         }
       ],

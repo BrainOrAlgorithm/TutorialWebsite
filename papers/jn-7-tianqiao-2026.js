@@ -52,6 +52,13 @@ window.JINAN_PAPERS.push({
               "robotics n. 机器人技术",
               "swimming n. 游泳"
             ]
+          },
+          "stemZh": "短文中一共有几个俱乐部？",
+          "optionsZh": {
+            "A": "一个。",
+            "B": "两个。",
+            "C": "三个。",
+            "D": "四个。"
           }
         },
         {
@@ -74,6 +81,13 @@ window.JINAN_PAPERS.push({
               "join v. 加入；参加",
               "a.m. 上午"
             ]
+          },
+          "stemZh": "美术俱乐部在什么时候活动？",
+          "optionsZh": {
+            "A": "在每周一。",
+            "B": "在每周二。",
+            "C": "在每周五。",
+            "D": "在每周六。"
           }
         },
         {
@@ -96,6 +110,13 @@ window.JINAN_PAPERS.push({
               "fill in 填写",
               "form n. 表格"
             ]
+          },
+          "stemZh": "你要去哪里填写游泳俱乐部的表格？",
+          "optionsZh": {
+            "A": "机器人实验室。",
+            "B": "体育办公室。",
+            "C": "音乐厅。",
+            "D": "101 室。"
           }
         },
         {
@@ -118,6 +139,13 @@ window.JINAN_PAPERS.push({
               "draw v. 画",
               "member n. 成员"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "任何人都可以加入机器人俱乐部。",
+            "B": "你可以在下周加入游泳俱乐部。",
+            "C": "如果孩子们画得不好，就不能加入美术俱乐部。",
+            "D": "你可以写电子邮件来加入机器人俱乐部。"
           }
         },
         {
@@ -140,6 +168,13 @@ window.JINAN_PAPERS.push({
               "information n. 信息",
               "for more information 欲知详情"
             ]
+          },
+          "stemZh": "这篇短文可能出自哪里？",
+          "optionsZh": {
+            "A": "一封电子邮件。",
+            "B": "一则广告。",
+            "C": "一个故事。",
+            "D": "一封信。"
           }
         }
       ],
@@ -534,6 +569,13 @@ window.JINAN_PAPERS.push({
               "sentence n. 句子",
               "Confucius 孔子"
             ]
+          },
+          "stemZh": "谁是英语老师？",
+          "optionsZh": {
+            "A": "孔子。",
+            "B": "孟子。",
+            "C": "陈老师。",
+            "D": "王涵。"
           }
         },
         {
@@ -555,6 +597,13 @@ window.JINAN_PAPERS.push({
               "write down 写下；记下",
               "start to do sth 开始做某事"
             ]
+          },
+          "stemZh": "课上学生们首先做了什么？",
+          "optionsZh": {
+            "A": "玩游戏。",
+            "B": "读故事书。",
+            "C": "画一幅画。",
+            "D": "写下一个句子。"
           }
         },
         {
@@ -577,6 +626,13 @@ window.JINAN_PAPERS.push({
               "stop v. 停下",
               "take a break 休息一下"
             ]
+          },
+          "stemZh": "王涵为什么停下笔不写了？",
+          "optionsZh": {
+            "A": "他发现了一个错误。",
+            "B": "他想休息一下。",
+            "C": "他觉得这节课很无聊。",
+            "D": "他在书写方面需要帮助。"
           }
         },
         {
@@ -599,6 +655,13 @@ window.JINAN_PAPERS.push({
               "learning n. 学习",
               "remember v. 记住"
             ]
+          },
+          "stemZh": "陈老师想让学生们学会什么？",
+          "optionsZh": {
+            "A": "认真书写。",
+            "B": "听老师的话。",
+            "C": "在学习中多思考。",
+            "D": "记住更多的句子。"
           }
         },
         {
@@ -621,6 +684,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "bored adj. 厌倦的"
             ]
+          },
+          "stemZh": "下课时王涵可能有什么感受？",
+          "optionsZh": {
+            "A": "感到无聊。",
+            "B": "感到忙碌。",
+            "C": "感到艰难。",
+            "D": "感到有意义。"
           }
         }
       ],
@@ -1004,6 +1074,13 @@ window.JINAN_PAPERS.push({
               "a piece of paper 一张纸",
               "prepare v. 准备"
             ]
+          },
+          "stemZh": "为孩子举办生日派对，父母首先应该做什么？",
+          "optionsZh": {
+            "A": "列一份清单。",
+            "B": "买很多东西。",
+            "C": "邀请他的朋友。",
+            "D": "做一个生日蛋糕。"
           }
         },
         {
@@ -1026,6 +1103,13 @@ window.JINAN_PAPERS.push({
               "at the same time as 与……同时",
               "join in 参加"
             ]
+          },
+          "stemZh": "为什么父母需要为派对选一个合适的时间？",
+          "optionsZh": {
+            "A": "为了省更多的钱。",
+            "B": "为了让大多数朋友都能来。",
+            "C": "为了在空闲时间做蛋糕。",
+            "D": "为了在大商店里买东西。"
           }
         },
         {
@@ -1048,6 +1132,13 @@ window.JINAN_PAPERS.push({
               "get ... ready 把……准备好",
               "have to 不得不"
             ]
+          },
+          "stemZh": "为派对买东西的最佳地点是哪里？",
+          "optionsZh": {
+            "A": "餐馆。",
+            "B": "学校小卖部。",
+            "C": "超市。",
+            "D": "派对用品店。"
           }
         },
         {
@@ -1070,6 +1161,13 @@ window.JINAN_PAPERS.push({
               "whether conj. 是否",
               "choose v. 选择"
             ]
+          },
+          "stemZh": "最后一段中画线单词“decide”是什么意思？",
+          "optionsZh": {
+            "A": "帮助。",
+            "B": "工作。",
+            "C": "开始。",
+            "D": "选择。"
           }
         },
         {
@@ -1092,6 +1190,13 @@ window.JINAN_PAPERS.push({
               "step n. 步骤",
               "follow v. 遵循；按照"
             ]
+          },
+          "stemZh": "这篇短文主要是关于什么的？",
+          "optionsZh": {
+            "A": "为派对选一个合适的时间。",
+            "B": "父母应该为孩子举办派对。",
+            "C": "如何筹备孩子的生日派对。",
+            "D": "孩子生日派对上最好的食物。"
           }
         }
       ],
@@ -1374,6 +1479,13 @@ window.JINAN_PAPERS.push({
               "become v. 变得",
               "conversation n. 谈话；对话"
             ]
+          },
+          "stemZh": "有些人什么时候可能会变得害怕？",
+          "optionsZh": {
+            "A": "当他们在家时。",
+            "B": "当他们玩游戏时。",
+            "C": "当他们和朋友在一起时。",
+            "D": "当他们在一个新地方时。"
           }
         },
         {
@@ -1396,6 +1508,13 @@ window.JINAN_PAPERS.push({
               "make sounds 发出声音",
               "grow up 长大"
             ]
+          },
+          "stemZh": "在第 2 段的研究中，科学家们发现了什么？",
+          "optionsZh": {
+            "A": "所有婴儿都非常活跃。",
+            "B": "安静的婴儿以后可能会害羞。",
+            "C": "活跃的婴儿不喜欢声音。",
+            "D": "一半的婴儿会害羞。"
           }
         },
         {
@@ -1418,6 +1537,13 @@ window.JINAN_PAPERS.push({
               "family activity 家庭活动",
               "go on a picnic 去野餐"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项会影响孩子的害羞程度？",
+          "optionsZh": {
+            "A": "孩子的学校。",
+            "B": "孩子的家庭。",
+            "C": "孩子的朋友。",
+            "D": "孩子的爱好。"
           }
         },
         {
@@ -1440,6 +1566,13 @@ window.JINAN_PAPERS.push({
               "later on 以后",
               "successful adj. 成功的"
             ]
+          },
+          "stemZh": "第 4 段中画线词“This”指的是什么？",
+          "optionsZh": {
+            "A": "说得多，听得少。",
+            "B": "说得多，听得也多。",
+            "C": "听得多，说得少。",
+            "D": "听得少，说得也少。"
           }
         },
         {
@@ -1462,6 +1595,13 @@ window.JINAN_PAPERS.push({
               "side n. 方面",
               "ability n. 能力"
             ]
+          },
+          "stemZh": "哪一项可以作为这篇短文的合适标题？",
+          "optionsZh": {
+            "A": "害羞的人存在的问题",
+            "B": "害羞的人所具有的能力",
+            "C": "害羞使人变得活跃",
+            "D": "害羞：原因及其两面性"
           }
         }
       ],
@@ -2302,31 +2442,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Here are some good ways."
+          "text": "Here are some good ways.",
+          "zh": "这里有一些好方法。"
         },
         {
           "key": "B",
-          "text": "Second, talk with your family."
+          "text": "Second, talk with your family.",
+          "zh": "第二，和你的家人交流。"
         },
         {
           "key": "C",
-          "text": "That will make your family feel happy!"
+          "text": "That will make your family feel happy!",
+          "zh": "那会让你的家人感到开心！"
         },
         {
           "key": "D",
-          "text": "At weekends, you can visit your uncle or aunt."
+          "text": "At weekends, you can visit your uncle or aunt.",
+          "zh": "到了周末，你可以去看望你的叔叔或阿姨。"
         },
         {
           "key": "E",
-          "text": "It's wonderful to have a party with your friends."
+          "text": "It's wonderful to have a party with your friends.",
+          "zh": "和朋友们一起开派对很棒。"
         },
         {
           "key": "F",
-          "text": "Or tell your dad to take an umbrella when it rains."
+          "text": "Or tell your dad to take an umbrella when it rains.",
+          "zh": "或者下雨时提醒你爸爸带上雨伞。"
         },
         {
           "key": "G",
-          "text": "You should finish your homework on time every day."
+          "text": "You should finish your homework on time every day.",
+          "zh": "你应该每天按时完成家庭作业。"
         }
       ]
     },
@@ -2355,6 +2502,12 @@ window.JINAN_PAPERS.push({
               "Nice to meet you. 很高兴认识你。",
               "too adv. 也"
             ]
+          },
+          "optionsZh": {
+            "A": "我 12 岁了。",
+            "B": "请坐。",
+            "C": "我也很高兴认识你。",
+            "D": "早上好。"
           }
         },
         {
@@ -2377,6 +2530,12 @@ window.JINAN_PAPERS.push({
               "subject n. 科目",
               "be good with 擅长应付……"
             ]
+          },
+          "optionsZh": {
+            "A": "你来自哪里？",
+            "B": "你最喜欢的科目是什么？",
+            "C": "你什么时候上数学课？",
+            "D": "你的名字怎么拼写？"
           }
         },
         {
@@ -2399,6 +2558,12 @@ window.JINAN_PAPERS.push({
               "worry v. 担心",
               "teach v. 教"
             ]
+          },
+          "optionsZh": {
+            "A": "可是我觉得数学很难。",
+            "B": "所以你今天很忙。",
+            "C": "因为我找不到我的钢笔了。",
+            "D": "而且我觉得它很有趣。"
           }
         },
         {
@@ -2421,6 +2586,12 @@ window.JINAN_PAPERS.push({
               "Thank you so much. 非常感谢。",
               "You are welcome. 不客气。"
             ]
+          },
+          "optionsZh": {
+            "A": "这是我的书包。",
+            "B": "墙上有一张地图。",
+            "C": "我在二班。",
+            "D": "你真是太好了！"
           }
         },
         {
@@ -2443,6 +2614,12 @@ window.JINAN_PAPERS.push({
               "kind adj. 和善的",
               "interesting adj. 有趣的"
             ]
+          },
+          "optionsZh": {
+            "A": "你为什么起得早？",
+            "B": "我们的数学老师是谁？",
+            "C": "你怎么去上学？",
+            "D": "运动场在哪里？"
           }
         }
       ],
@@ -2697,6 +2874,13 @@ window.JINAN_PAPERS.push({
               "toy n. 玩具",
               "but conj. 但是"
             ]
+          },
+          "stemZh": "他爱奶奶，______他不喜欢待在她家——那所老房子里既没有电脑，也没有玩具。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "和；而且",
+            "C": "但是",
+            "D": "因为"
           }
         },
         {
@@ -2719,6 +2903,13 @@ window.JINAN_PAPERS.push({
               "the only thing 唯一的事",
               "story n. 故事"
             ]
+          },
+          "stemZh": "他唯一______的事，就是读奶奶写的动物故事。",
+          "optionsZh": {
+            "A": "需要（need 的第三人称单数）",
+            "B": "喜欢；享受（enjoy 的第三人称单数）",
+            "C": "希望（hope 的第三人称单数）",
+            "D": "开始（begin 的第三人称单数）"
           }
         },
         {
@@ -2741,6 +2932,13 @@ window.JINAN_PAPERS.push({
               "wish n. 愿望",
               "exercise n. 锻炼；练习"
             ]
+          },
+          "stemZh": "写作是奶奶的______。她年轻时就开始写作了。",
+          "optionsZh": {
+            "A": "愿望",
+            "B": "锻炼；练习",
+            "C": "问题；难题",
+            "D": "爱好"
           }
         },
         {
@@ -2763,6 +2961,13 @@ window.JINAN_PAPERS.push({
               "be good at 擅长",
               "exactly adv. 确切地"
             ]
+          },
+          "stemZh": "所以她______擅长写作！",
+          "optionsZh": {
+            "A": "真正地；确实",
+            "B": "确切地；正好",
+            "C": "仔细地；小心地",
+            "D": "开心地；幸福地"
           }
         },
         {
@@ -2785,6 +2990,13 @@ window.JINAN_PAPERS.push({
               "stop v. 阻止",
               "scraps n. 残羹剩饭"
             ]
+          },
+          "stemZh": "晚饭后，Max 开始______餐桌，可奶奶拦住了他。",
+          "optionsZh": {
+            "A": "打破；弄坏（break 的 -ing 形式）",
+            "B": "清理；打扫（clean 的 -ing 形式）",
+            "C": "玩；播放（play 的 -ing 形式）",
+            "D": "打开（open 的 -ing 形式）"
           }
         },
         {
@@ -2807,6 +3019,13 @@ window.JINAN_PAPERS.push({
               "another adj. 另一个",
               "mix ... with ... 把……和……混合"
             ]
+          },
+          "stemZh": "她把残羹剩饭和______食物混在一起。",
+          "optionsZh": {
+            "A": "其他的；别的",
+            "B": "每一；每个",
+            "C": "每个；各自的",
+            "D": "另一个；又一（个）"
           }
         },
         {
@@ -2828,6 +3047,13 @@ window.JINAN_PAPERS.push({
               "why adv. 为什么",
               "ask v. 问"
             ]
+          },
+          "stemZh": "“你______要那样做？”Max 问。",
+          "optionsZh": {
+            "A": "什么",
+            "B": "为什么",
+            "C": "什么时候",
+            "D": "在哪里"
           }
         },
         {
@@ -2849,6 +3075,13 @@ window.JINAN_PAPERS.push({
               "for prep. 为了；给",
               "smile v. 微笑"
             ]
+          },
+          "stemZh": "“______我的朋友们！”奶奶笑着说，“明天你就会见到它们了。”",
+          "optionsZh": {
+            "A": "在（某时刻、某地点）",
+            "B": "在……里面",
+            "C": "为了；给",
+            "D": "在……上面"
           }
         },
         {
@@ -2871,6 +3104,13 @@ window.JINAN_PAPERS.push({
               "full of 充满……的",
               "follow v. 跟随"
             ]
+          },
+          "stemZh": "第二天早上，Max 跟着奶奶来到______。",
+          "optionsZh": {
+            "A": "学校",
+            "B": "公园",
+            "C": "湖",
+            "D": "院子"
           }
         },
         {
@@ -2893,6 +3133,13 @@ window.JINAN_PAPERS.push({
               "look v. 看起来",
               "special adj. 特别的"
             ]
+          },
+          "stemZh": "“它们看起来好______！”Max 问，“是你的朋友们吗？”",
+          "optionsZh": {
+            "A": "特别的",
+            "B": "安静的",
+            "C": "可爱的",
+            "D": "忙碌的"
           }
         },
         {
@@ -2915,6 +3162,13 @@ window.JINAN_PAPERS.push({
               "fruit salad 水果沙拉",
               "under prep. 在……下面"
             ]
+          },
+          "stemZh": "“是呀！它们喜欢在树下吃______。”",
+          "optionsZh": {
+            "A": "早餐",
+            "B": "午餐",
+            "C": "晚餐；正餐",
+            "D": "面条（noodle 的复数）"
           }
         },
         {
@@ -2936,6 +3190,13 @@ window.JINAN_PAPERS.push({
               "get v. 得到；获得",
               "idea n. 想法；主意"
             ]
+          },
+          "stemZh": "而且，我从它们身上为我的故事______了许多好点子。",
+          "optionsZh": {
+            "A": "帮助",
+            "B": "拿；带走",
+            "C": "得到；获得",
+            "D": "发送；寄"
           }
         },
         {
@@ -2958,6 +3219,13 @@ window.JINAN_PAPERS.push({
               "work out 算出；解决；锻炼",
               "play with 和……玩"
             ]
+          },
+          "stemZh": "“听起来真有趣！”Max 一边______那些鸟一边说。",
+          "optionsZh": {
+            "A": "和……说话",
+            "B": "和……一起玩",
+            "C": "解决；算出；锻炼",
+            "D": "看着"
           }
         },
         {
@@ -2979,6 +3247,13 @@ window.JINAN_PAPERS.push({
               "write a story 写故事",
               "later adv. 后来；之后"
             ]
+          },
+          "stemZh": "那天上午晚些时候，Max 也______了一个故事。",
+          "optionsZh": {
+            "A": "烹饪；做饭（cook 的第三人称单数）",
+            "B": "写（write 的第三人称单数）",
+            "C": "发送；寄（send 的第三人称单数）",
+            "D": "参观；拜访（visit 的第三人称单数）"
           }
         },
         {
@@ -3001,6 +3276,13 @@ window.JINAN_PAPERS.push({
               "Good job! 干得好！",
               "great adj. 很棒的"
             ]
+          },
+          "stemZh": "“它和我写的不一样，但它很______！”",
+          "optionsZh": {
+            "A": "很棒的；极好的",
+            "B": "旧的；老的",
+            "C": "无聊的",
+            "D": "著名的"
           }
         }
       ],

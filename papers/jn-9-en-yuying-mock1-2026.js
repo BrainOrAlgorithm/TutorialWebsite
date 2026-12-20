@@ -54,6 +54,13 @@ window.JINAN_PAPERS.push({
               "powerful adj. 强大的；强烈的",
               "effect n. 影响"
             ]
+          },
+          "stemZh": "第一段的主要目的是什么？",
+          "optionsZh": {
+            "A": "介绍台风“海豚”及其影响。",
+            "B": "解释台风是如何形成的。",
+            "C": "告诉人们在台风期间如何出行。",
+            "D": "描述玉环人们的生活。"
           }
         },
         {
@@ -78,6 +85,13 @@ window.JINAN_PAPERS.push({
               "story n. （楼房的）层",
               "imagine v. 想象"
             ]
+          },
+          "stemZh": "作者为什么在第 2 段提到一栋五层楼？",
+          "optionsZh": {
+            "A": "为了解释楼房是怎样建成的。",
+            "B": "为了帮助读者想象海浪的高度。",
+            "C": "为了说明人们在风暴期间躲在哪里。",
+            "D": "为了比较不同种类的建筑。"
           }
         },
         {
@@ -102,6 +116,13 @@ window.JINAN_PAPERS.push({
               "alive adj. 活着的",
               "nearby adj. 附近的"
             ]
+          },
+          "stemZh": "关于这只章鱼，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "男子发现它时，它已经死了。",
+            "B": "它自己爬上了楼。",
+            "C": "它可能来自附近的海里。",
+            "D": "台风来之前，它一直被这名男子养着。"
           }
         },
         {
@@ -126,6 +147,13 @@ window.JINAN_PAPERS.push({
               "emergency supplies 应急物资",
               "prepare for 为……做准备"
             ]
+          },
+          "stemZh": "在台风到来之前，当地政府做了什么？",
+          "optionsZh": {
+            "A": "他们把人们从危险地区转移了出去。",
+            "B": "他们修建了新的道路。",
+            "C": "他们让所有航班停飞了一周。",
+            "D": "他们派人到海上去观察海浪。"
           }
         },
         {
@@ -150,6 +178,13 @@ window.JINAN_PAPERS.push({
               "immediately adv. 立即",
               "infer v. 推断"
             ]
+          },
+          "stemZh": "从最后一段我们可以推断出什么？",
+          "optionsZh": {
+            "A": "台风一登陆，人们就可以放松了。",
+            "B": "台风减弱时，暴雨总会停止。",
+            "C": "每当下雨时，人们都应该离开家。",
+            "D": "减弱了的台风仍然会造成问题。"
           }
         }
       ],
@@ -562,6 +597,13 @@ window.JINAN_PAPERS.push({
               "fridge magnet 冰箱贴",
               "post v. 发布（到网上）"
             ]
+          },
+          "stemZh": "根据短文，许多年轻人用拼豆制作什么？",
+          "optionsZh": {
+            "A": "给小孩子的大玩具。",
+            "B": "短视频和网络应用。",
+            "C": "彩纸和专用板子。",
+            "D": "动物钥匙扣和冰箱贴。"
           }
         },
         {
@@ -586,6 +628,13 @@ window.JINAN_PAPERS.push({
               "Switzerland 瑞士",
               "the 1970s 20 世纪 70 年代"
             ]
+          },
+          "stemZh": "拼豆这门手艺起源于哪里？",
+          "optionsZh": {
+            "A": "瑞典",
+            "B": "中国",
+            "C": "瑞士",
+            "D": "美国"
           }
         },
         {
@@ -610,7 +659,8 @@ window.JINAN_PAPERS.push({
               "iron n. 熨斗",
               "cool down 冷却"
             ]
-          }
+          },
+          "stemZh": "制作拼豆作品的正确顺序是哪一项？\n①让它冷却　②把豆子放到板子上　③用熨斗熨烫纸面　④用纸盖住豆子"
         },
         {
           "num": 29,
@@ -633,6 +683,13 @@ window.JINAN_PAPERS.push({
               "smooth adj. 平滑的；平整的",
               "heat n. 热；热量"
             ]
+          },
+          "stemZh": "下列哪个句子中 iron 的意思与第 3 段中画线词的意思相同？\n【词典释义】iron /ˈaɪən/ n. ①熨斗　②铁（金属）　③镣铐　④（高尔夫）铁头球杆",
+          "optionsZh": {
+            "A": "他用铁头球杆把高尔夫球高高地击向空中。",
+            "B": "我姐姐买了一个熨斗，用来把她的连衣裙熨平。",
+            "C": "警察给那个坏人的手脚戴上了镣铐。",
+            "D": "工人们砸开铁门，冲进了房间。"
           }
         },
         {
@@ -656,6 +713,13 @@ window.JINAN_PAPERS.push({
               "teen n. 青少年",
               "meaningful adj. 有意义的"
             ]
+          },
+          "stemZh": "哪一项是这篇短文的最佳标题？",
+          "optionsZh": {
+            "A": "一项来自瑞典的著名爱好",
+            "B": "不同种类的拼豆礼物",
+            "C": "青少年在空闲时间放松的好方法",
+            "D": "拼豆——一项适合青少年的有趣爱好"
           }
         }
       ],
@@ -1184,6 +1248,13 @@ window.JINAN_PAPERS.push({
               "mathematician n. 数学家",
               "classmate n. 同学"
             ]
+          },
+          "stemZh": "关于菲尔兹奖，哪一项陈述是正确的？",
+          "optionsZh": {
+            "A": "菲尔兹奖是诺贝尔奖的一个重要组成部分。",
+            "B": "菲尔兹奖主要颁发给 40 岁以下的科学家。",
+            "C": "历史上有三位女数学家获得过菲尔兹奖。",
+            "D": "有两名大学生获得过菲尔兹奖。"
           }
         },
         {
@@ -1208,7 +1279,8 @@ window.JINAN_PAPERS.push({
               "PhD n. 博士学位",
               "earth science 地球科学"
             ]
-          }
+          },
+          "stemZh": "下列哪一项展示了王虹经历的正确顺序？\n①她获得了麻省理工学院的博士学位。　②她学了半年建筑学。\n③她学习了地球科学。　④她 16 岁进入北京大学。\n⑤她获得了菲尔兹奖。"
         },
         {
           "num": 33,
@@ -1231,6 +1303,13 @@ window.JINAN_PAPERS.push({
               "conjecture n. 猜想",
               "achievement n. 成就"
             ]
+          },
+          "stemZh": "画线词 proving 可能是什么意思？",
+          "optionsZh": {
+            "A": "为研究收集数据。",
+            "B": "表明某事是正确的。",
+            "C": "与他人合作。",
+            "D": "找到解决问题的新方法。"
           }
         },
         {
@@ -1255,6 +1334,13 @@ window.JINAN_PAPERS.push({
               "balanced adj. 平衡的",
               "take a break 休息一下"
             ]
+          },
+          "stemZh": "从王虹说的话中，我们可以了解到她的什么？",
+          "optionsZh": {
+            "A": "她认为学习时间更长总会带来成功。",
+            "B": "她认为学习数学时休息很重要。",
+            "C": "她解数学题时从不觉得累。",
+            "D": "她把所有的空闲时间都用来思考数学。"
           }
         },
         {
@@ -1279,6 +1365,13 @@ window.JINAN_PAPERS.push({
               "proud adj. 自豪的",
               "shine v. 闪耀"
             ]
+          },
+          "stemZh": "王虹获得菲尔兹奖产生了什么影响？",
+          "optionsZh": {
+            "A": "她的研究成果已经帮助全世界的数学家解决了数学和物理学中的每一个难题。",
+            "B": "它让更多的人为看到中国数学家在世界舞台上大放异彩而感到自豪。",
+            "C": "它鼓励年轻人不再怀疑自己，去学习数学。",
+            "D": "它表明中国数学家将来有能力在世界舞台上竞争。"
           }
         }
       ],
@@ -1756,6 +1849,13 @@ window.JINAN_PAPERS.push({
               "provide ... to ... 向……提供……",
               "in return 作为回报"
             ]
+          },
+          "stemZh": "从第 1 段我们可以了解到什么？",
+          "optionsZh": {
+            "A": "珊瑚使海藻更加多彩。",
+            "B": "海藻为珊瑚提供了生存的空间。",
+            "C": "珊瑚和海藻相互依存。",
+            "D": "海藻产生氮来影响珊瑚。"
           }
         },
         {
@@ -1780,6 +1880,13 @@ window.JINAN_PAPERS.push({
               "not as ... as ... 不如……那样",
               "pale adj. 苍白的"
             ]
+          },
+          "stemZh": "第 2 段中画线部分 the first 指的是什么？",
+          "optionsZh": {
+            "A": "20 世纪 80 年代初的那次热浪。",
+            "B": "20 世纪 90 年代末的那次热浪。",
+            "C": "2015—2016 年的太平洋海域。",
+            "D": "到 2030 年珊瑚礁的消失。"
           }
         },
         {
@@ -1804,6 +1911,13 @@ window.JINAN_PAPERS.push({
               "to some degree 在一定程度上",
               "metabolism n. 新陈代谢"
             ]
+          },
+          "stemZh": "珊瑚面临着什么困难？",
+          "optionsZh": {
+            "A": "它们不能完全适应热浪。",
+            "B": "它们不能改变自身的新陈代谢。",
+            "C": "它们没有能力游到更凉的水域。",
+            "D": "它们没有能力赶走有害的氧气。"
           }
         },
         {
@@ -1828,6 +1942,13 @@ window.JINAN_PAPERS.push({
               "drive sb to do sth 驱使某人做某事",
               "skill n. 技能"
             ]
+          },
+          "stemZh": "从最后一段我们可以推断出什么？",
+          "optionsZh": {
+            "A": "与珊瑚一起生活是必要的。",
+            "B": "海洋已经变得不健康了。",
+            "C": "我们应该尽最大努力拯救珊瑚。",
+            "D": "对海洋进行研究是必须的。"
           }
         },
         {
@@ -1852,6 +1973,13 @@ window.JINAN_PAPERS.push({
               "come into being 形成；产生",
               "break down 崩溃；出故障"
             ]
+          },
+          "stemZh": "哪一项会是这篇短文的最佳标题？",
+          "optionsZh": {
+            "A": "珊瑚灭绝",
+            "B": "珊瑚奋起反击",
+            "C": "珊瑚崩溃瓦解",
+            "D": "珊瑚的形成"
           }
         }
       ],
@@ -2840,31 +2968,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "We had to learn rules."
+          "text": "We had to learn rules.",
+          "zh": "我们必须学习规则。"
         },
         {
           "key": "B",
-          "text": "We don't speak at the same time."
+          "text": "We don't speak at the same time.",
+          "zh": "我们不会同时说话。"
         },
         {
           "key": "C",
-          "text": "Some people are always cutting in."
+          "text": "Some people are always cutting in.",
+          "zh": "有些人总是插嘴。"
         },
         {
           "key": "D",
-          "text": "Turn-taking doesn't come naturally."
+          "text": "Turn-taking doesn't come naturally.",
+          "zh": "轮流说话并不是与生俱来的。"
         },
         {
           "key": "E",
-          "text": "Everyone has got something to say about it."
+          "text": "Everyone has got something to say about it.",
+          "zh": "每个人对它都有话要说。"
         },
         {
           "key": "F",
-          "text": "None of these could happen without language."
+          "text": "None of these could happen without language.",
+          "zh": "没有语言，这些事情都不可能发生。"
         },
         {
           "key": "G",
-          "text": "We have learned all the sounds in our language."
+          "text": "We have learned all the sounds in our language.",
+          "zh": "我们已经学会了自己语言中的所有发音。"
         }
       ]
     },
@@ -2895,6 +3030,12 @@ window.JINAN_PAPERS.push({
               "What's the matter? 怎么了？",
               "fail v. （考试）不及格"
             ]
+          },
+          "optionsZh": {
+            "A": "怎么了？",
+            "B": "你好吗？",
+            "C": "你要去哪里？",
+            "D": "你在做什么？"
           }
         },
         {
@@ -2918,6 +3059,12 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "be sorry to hear that 听到……很难过"
             ]
+          },
+          "optionsZh": {
+            "A": "听到这个消息我很难过。",
+            "B": "我能帮你吗？",
+            "C": "你应该放弃。",
+            "D": "我能为你做些什么？"
           }
         },
         {
@@ -2941,6 +3088,12 @@ window.JINAN_PAPERS.push({
               "write down 写下；记下",
               "make sentences 造句"
             ]
+          },
+          "optionsZh": {
+            "A": "你应该多读书。",
+            "B": "你为什么不把它们记在笔记本上呢？",
+            "C": "你可以听英文歌曲。",
+            "D": "问问你的老师怎么样？"
           }
         },
         {
@@ -2965,6 +3118,12 @@ window.JINAN_PAPERS.push({
               "be afraid of 害怕",
               "make mistakes 犯错误"
             ]
+          },
+          "optionsZh": {
+            "A": "你最好不要听。",
+            "B": "这对你来说太难了。",
+            "C": "你可以看英文电影并跟着读。",
+            "D": "你应该说汉语。"
           }
         },
         {
@@ -2988,6 +3147,12 @@ window.JINAN_PAPERS.push({
               "It doesn't matter. 没关系。",
               "advice n. 建议"
             ]
+          },
+          "optionsZh": {
+            "A": "不客气。",
+            "B": "不用谢；没关系。",
+            "C": "没关系；不要紧。",
+            "D": "不用谢；一点也不。"
           }
         }
       ],
@@ -3207,6 +3372,13 @@ window.JINAN_PAPERS.push({
               "devote oneself to 致力于",
               "mission n. 使命"
             ]
+          },
+          "stemZh": "第 51 空：16 岁的江西少年李明怀着极大的______投身于这项事业。",
+          "optionsZh": {
+            "A": "热情；激情",
+            "B": "压力",
+            "C": "怀疑",
+            "D": "好奇心"
           }
         },
         {
@@ -3230,6 +3402,13 @@ window.JINAN_PAPERS.push({
               "folk song 民歌",
               "grow up 长大"
             ]
+          },
+          "stemZh": "第 52 空：李明出身音乐世家，从小伴着民歌和爷爷的传统______——二胡和古筝长大。",
+          "optionsZh": {
+            "A": "工具（tool 的复数）",
+            "B": "乐器（instrument 的复数）",
+            "C": "玩具（toy 的复数）",
+            "D": "机器（machine 的复数）"
           }
         },
         {
@@ -3253,6 +3432,13 @@ window.JINAN_PAPERS.push({
               "lifelong adj. 终身的",
               "tone n. 音色"
             ]
+          },
+          "stemZh": "第 53 空：它们柔和的音色点燃了他对传统音乐一生的______。",
+          "optionsZh": {
+            "A": "天赋；才能",
+            "B": "尊重；敬意",
+            "C": "热爱；爱",
+            "D": "同情；遗憾"
           }
         },
         {
@@ -3276,6 +3462,13 @@ window.JINAN_PAPERS.push({
               "element n. 元素",
               "determined adj. 下定决心的"
             ]
+          },
+          "stemZh": "第 54 空：李明决心改变这种状况，于是______传统音乐与现代流行元素。",
+          "optionsZh": {
+            "A": "比较（compare 的过去式）",
+            "B": "取代；替换（replace 的过去式）",
+            "C": "解决（solve 的过去式）",
+            "D": "混合；融合（mix 的过去式）"
           }
         },
         {
@@ -3299,6 +3492,13 @@ window.JINAN_PAPERS.push({
               "balance v. 平衡",
               "master v. 掌握；精通"
             ]
+          },
+          "stemZh": "第 55 空：他利用周末钻研音乐制作，研究它们的______，以便在二者之间取得平衡。",
+          "optionsZh": {
+            "A": "特点；特征（feature 的复数）",
+            "B": "问题（problem 的复数）",
+            "C": "秘密（secret 的复数）",
+            "D": "错误（mistake 的复数）"
           }
         },
         {
@@ -3322,6 +3522,13 @@ window.JINAN_PAPERS.push({
               "radical adj. 激进的",
               "blend n. 融合"
             ]
+          },
+          "stemZh": "第 56 空：起初，______困难来了：传统音乐人认为他的想法太激进，流行乐迷则对这种融合心存怀疑。",
+          "optionsZh": {
+            "A": "轻微的；细小的",
+            "B": "巨大的；很大的",
+            "C": "很少的；几乎没有的",
+            "D": "没有"
           }
         },
         {
@@ -3345,6 +3552,13 @@ window.JINAN_PAPERS.push({
               "according to 根据",
               "feedback n. 反馈"
             ]
+          },
+          "stemZh": "第 57 空：但李明______反馈调整了自己的作品。",
+          "optionsZh": {
+            "A": "根据；按照",
+            "B": "代替；而不是",
+            "C": "万一；如果发生",
+            "D": "不管；不顾"
           }
         },
         {
@@ -3368,6 +3582,13 @@ window.JINAN_PAPERS.push({
               "melody n. 旋律",
               "go viral 迅速走红"
             ]
+          },
+          "stemZh": "第 58 空：这部作品把古筝柔美的旋律与电子节拍融合在一起，创造出一种令听众惊喜的______声音。",
+          "optionsZh": {
+            "A": "普通的；常见的",
+            "B": "奇怪的；陌生的",
+            "C": "独特的；独一无二的",
+            "D": "熟悉的"
           }
         },
         {
@@ -3391,6 +3612,13 @@ window.JINAN_PAPERS.push({
               "perform v. 表演；演奏",
               "community n. 社区"
             ]
+          },
+          "stemZh": "第 59 空：受到鼓舞后，李明组建了一支乐队，______他们在学校和社区的活动中演奏经过重新演绎的传统音乐。",
+          "optionsZh": {
+            "A": "但是",
+            "B": "和；而且",
+            "C": "所以",
+            "D": "或者；否则"
           }
         },
         {
@@ -3414,6 +3642,13 @@ window.JINAN_PAPERS.push({
               "praise n. 赞扬",
               "win praise 赢得赞誉"
             ]
+          },
+          "stemZh": "第 60 空：他们的演出赢得了各个年龄段人们的______赞誉。",
+          "optionsZh": {
+            "A": "广泛的；宽的",
+            "B": "突然的",
+            "C": "安静的；轻声的",
+            "D": "罕见的；稀有的"
           }
         },
         {
@@ -3438,6 +3673,13 @@ window.JINAN_PAPERS.push({
               "senior n. 老年人",
               "appreciate v. 欣赏"
             ]
+          },
+          "stemZh": "第 61 空：老年人欣赏其中对传统的尊重；年轻人则喜爱其中的______与新鲜感。",
+          "optionsZh": {
+            "A": "传统",
+            "B": "创新；革新",
+            "C": "教育",
+            "D": "信息"
           }
         },
         {
@@ -3462,6 +3704,13 @@ window.JINAN_PAPERS.push({
               "inheritance n. 传承；继承",
               "cling to 墨守；紧抓"
             ]
+          },
+          "stemZh": "第 62 空：李明意识到，传承需要______去创新，而不只是墨守过去。",
+          "optionsZh": {
+            "A": "耐心",
+            "B": "自豪；骄傲",
+            "C": "创造力",
+            "D": "诚实"
           }
         },
         {
@@ -3485,6 +3734,13 @@ window.JINAN_PAPERS.push({
               "skill n. 技能",
               "basic adj. 基本的"
             ]
+          },
+          "stemZh": "第 63 空：他们还教更小的学生二胡和古筝的基本技能，把对传统音乐的热爱种在他们的______里。",
+          "optionsZh": {
+            "A": "心；内心（heart 的复数）",
+            "B": "耳朵（ear 的复数）",
+            "C": "手（hand 的复数）",
+            "D": "眼睛（eye 的复数）"
           }
         },
         {
@@ -3508,6 +3764,13 @@ window.JINAN_PAPERS.push({
               "find new life 焕发新生",
               "shine v. 闪耀"
             ]
+          },
+          "stemZh": "第 64 空：李明相信，年轻人的探索会让它______新生，并在今天绽放光彩。",
+          "optionsZh": {
+            "A": "失去；丢失",
+            "B": "找到；发现",
+            "C": "错过；想念",
+            "D": "忘记"
           }
         },
         {
@@ -3532,6 +3795,13 @@ window.JINAN_PAPERS.push({
               "generation n. 一代人",
               "than ever 比以往任何时候都"
             ]
+          },
+          "stemZh": "第 65 空：它提醒他，每一代人都必须守护文化瑰宝，让它们比以往任何时候都______。",
+          "optionsZh": {
+            "A": "更大的（large 的比较级）",
+            "B": "更老的；更旧的（old 的比较级）",
+            "C": "更简单的（simple 的比较级）",
+            "D": "更明亮的；更灿烂的（bright 的比较级）"
           }
         }
       ],

@@ -53,6 +53,13 @@ window.JINAN_PAPERS.push({
               "collect v. 收集",
               "turn ... into ... 把……变成……"
             ]
+          },
+          "stemZh": "这本小册子的作者是谁？",
+          "optionsZh": {
+            "A": "一位科学家。",
+            "B": "一位物理学家。",
+            "C": "一名学生。",
+            "D": "一名宇航员。"
           }
         },
         {
@@ -75,6 +82,13 @@ window.JINAN_PAPERS.push({
               "possibility n. 可能性",
               "sudden adj. 突然的"
             ]
+          },
+          "stemZh": "什么可能使种子在太空中发生突变？",
+          "optionsZh": {
+            "A": "农民的特别照料。",
+            "B": "太空中特殊的水。",
+            "C": "太空中特殊的土壤。",
+            "D": "特殊的太空环境。"
           }
         },
         {
@@ -98,6 +112,13 @@ window.JINAN_PAPERS.push({
               "pumpkin n. 南瓜",
               "corn n. 玉米"
             ]
+          },
+          "stemZh": "文中提到了哪种种子？",
+          "optionsZh": {
+            "A": "西红柿。",
+            "B": "蘑菇。",
+            "C": "玉米。",
+            "D": "南瓜。"
           }
         },
         {
@@ -120,6 +141,13 @@ window.JINAN_PAPERS.push({
               "success n. 成功；成就",
               "economic adj. 经济的"
             ]
+          },
+          "stemZh": "这本小册子主要讲了什么？",
+          "optionsZh": {
+            "A": "中国在航天育种方面的成就。",
+            "B": "中国的经济发展。",
+            "C": "中国太空项目的历史。",
+            "D": "把种子送入太空的高昂费用。"
           }
         },
         {
@@ -142,6 +170,13 @@ window.JINAN_PAPERS.push({
               "diet n. 饮食",
               "spirit n. 精神"
             ]
+          },
+          "stemZh": "我们会在报纸的哪个版块看到这本小册子？",
+          "optionsZh": {
+            "A": "地球观察",
+            "B": "体育精神",
+            "C": "饮食与健康",
+            "D": "太空探索"
           }
         }
       ],
@@ -520,6 +555,13 @@ window.JINAN_PAPERS.push({
               "cost n. 成本",
               "silk n. 丝绸"
             ]
+          },
+          "stemZh": "这位商人最初为什么把茶叶装进小丝绸袋里？",
+          "optionsZh": {
+            "A": "为了让茶更好喝。",
+            "B": "为了让茶叶保持新鲜。",
+            "C": "为了降低样品的成本。",
+            "D": "为了让袋子看起来漂亮。"
           }
         },
         {
@@ -542,6 +584,13 @@ window.JINAN_PAPERS.push({
               "tiny adj. 极小的",
               "hole n. 洞；孔"
             ]
+          },
+          "stemZh": "顾客们是怎么处理这些丝绸袋的？",
+          "optionsZh": {
+            "A": "他们把整个袋子放进热水里。",
+            "B": "他们把袋子寄回给了商人。",
+            "C": "他们把袋子打开，把茶叶放进茶壶里。",
+            "D": "他们没打开袋子就把它们扔掉了。"
           }
         },
         {
@@ -564,6 +613,13 @@ window.JINAN_PAPERS.push({
               "separate ... from ... 把……与……分开",
               "mess n. 脏乱"
             ]
+          },
+          "stemZh": "画线词 strainer 可能是什么意思？",
+          "optionsZh": {
+            "A": "一种用来给茶保温的工具。",
+            "B": "一种用来把茶叶和水分开的工具。",
+            "C": "一种用来检测茶叶质量的工具。",
+            "D": "一种用来称茶叶重量的工具。"
           }
         },
         {
@@ -586,6 +642,13 @@ window.JINAN_PAPERS.push({
               "spot v. 发现；注意到",
               "immediately adv. 立刻"
             ]
+          },
+          "stemZh": "哪个词最能描述这位商人？",
+          "optionsZh": {
+            "A": "有耐心的。",
+            "B": "头脑敏锐的。",
+            "C": "粗心的。",
+            "D": "有趣的；滑稽的。"
           }
         },
         {
@@ -609,6 +672,13 @@ window.JINAN_PAPERS.push({
               "open-minded adj. 思想开明的",
               "hidden adj. 隐藏的"
             ]
+          },
+          "stemZh": "我们能从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "好商人从不犯错。",
+            "B": "顾客们更喜欢丝绸袋，而不是纸袋。",
+            "C": "茶包比散茶更方便。",
+            "D": "意想不到的时刻能带来新的可能。"
           }
         }
       ],
@@ -1064,6 +1134,13 @@ window.JINAN_PAPERS.push({
               "process v. 处理",
               "experience n. 经历"
             ]
+          },
+          "stemZh": "为什么对孩子们来说时间似乎过得更慢？",
+          "optionsZh": {
+            "A": "他们有更多的空闲时间。",
+            "B": "他们要做的事情更少。",
+            "C": "他们的记忆力更好。",
+            "D": "他们有许多新的经历。"
           }
         },
         {
@@ -1086,6 +1163,13 @@ window.JINAN_PAPERS.push({
               "theory n. 理论",
               "part n. 部分"
             ]
+          },
+          "stemZh": "“比率理论”表明了什么？",
+          "optionsZh": {
+            "A": "一年对所有年龄段的人来说感觉都一样。",
+            "B": "年长的人有更多的记忆。",
+            "C": "一年在年长者的人生中所占的比例更小。",
+            "D": "孩子们有更好的时间感。"
           }
         },
         {
@@ -1108,6 +1192,13 @@ window.JINAN_PAPERS.push({
               "route n. 路线",
               "freshness n. 新鲜感"
             ]
+          },
+          "stemZh": "作者为什么提到“找一条新的上学路线”？",
+          "optionsZh": {
+            "A": "为了说明学校生活很无聊。",
+            "B": "为了提出一种带来新鲜感的方法。",
+            "C": "为了解释孩子们为什么走得慢。",
+            "D": "为了证明成年人没有空闲时间。"
           }
         },
         {
@@ -1130,6 +1221,13 @@ window.JINAN_PAPERS.push({
               "daily life 日常生活",
               "slow down 减慢"
             ]
+          },
+          "stemZh": "作者接下来可能会写什么？",
+          "optionsZh": {
+            "A": "如何让日常生活感觉新鲜。",
+            "B": "为什么老年人容易忘事。",
+            "C": "如何制订固定的日常计划。",
+            "D": "为什么孩子们喜欢新的经历。"
           }
         },
         {
@@ -1152,7 +1250,8 @@ window.JINAN_PAPERS.push({
               "organize v. 组织；安排",
               "structure n. 结构"
             ]
-          }
+          },
+          "stemZh": "这篇短文的结构是怎样的？"
         }
       ],
       "handout": {
@@ -1511,6 +1610,13 @@ window.JINAN_PAPERS.push({
               "challenging adj. 有挑战性的",
               "situation n. 情况"
             ]
+          },
+          "stemZh": "作者是如何开始这篇短文的？",
+          "optionsZh": {
+            "A": "通过举一个例子。",
+            "B": "通过列举数字。",
+            "C": "通过表达一个观点。",
+            "D": "通过提问题。"
           }
         },
         {
@@ -1533,6 +1639,13 @@ window.JINAN_PAPERS.push({
               "alone adv. 单独地",
               "laziness n. 懒惰"
             ]
+          },
+          "stemZh": "什么是“群体惰化效应”？",
+          "optionsZh": {
+            "A": "群体越大，结果越好。",
+            "B": "人们在大团队中工作时会更加努力。",
+            "C": "每个人在群体中付出的努力比单独做时少。",
+            "D": "学生们在小组中学习时会记更多的笔记。"
           }
         },
         {
@@ -1556,6 +1669,13 @@ window.JINAN_PAPERS.push({
               "false adj. 错误的",
               "belief n. 看法"
             ]
+          },
+          "stemZh": "导致群体惰化的主要原因是什么？",
+          "optionsZh": {
+            "A": "太多困难的任务和不明确的目标。",
+            "B": "阅读能力差和自信心不足。",
+            "C": "严厉的老师和十分无聊的课程。",
+            "D": "缺乏责任感和正确的认识。"
           }
         },
         {
@@ -1578,6 +1698,13 @@ window.JINAN_PAPERS.push({
               "certain adj. 某个；特定的",
               "sort out 整理"
             ]
+          },
+          "stemZh": "哪一项是解决群体惰化的可行方法？",
+          "optionsZh": {
+            "A": "让别人承担全部责任。",
+            "B": "认为这项任务一点都不重要。",
+            "C": "请某一位队友去做一项明确的任务。",
+            "D": "保持沉默，等别人先开始。"
           }
         },
         {
@@ -1601,6 +1728,13 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响",
               "inaction n. 不作为"
             ]
+          },
+          "stemZh": "作者想通过这篇短文告诉我们什么？",
+          "optionsZh": {
+            "A": "严格的规则能打造强大的团队。",
+            "B": "小小的行动能带来巨大的改变。",
+            "C": "安静地等待能带来好的结果。",
+            "D": "沉默的学生能成为顶尖的领导者。"
           }
         }
       ],
@@ -2787,31 +2921,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Finally, repeated actions become a habit."
+          "text": "Finally, repeated actions become a habit.",
+          "zh": "最终，重复的动作就变成了习惯。"
         },
         {
           "key": "B",
-          "text": "They hoped mice would find new ways to get drinks."
+          "text": "They hoped mice would find new ways to get drinks.",
+          "zh": "他们希望小鼠能找到获取饮料的新方法。"
         },
         {
           "key": "C",
-          "text": "They wanted to know if habits could be broken easily."
+          "text": "They wanted to know if habits could be broken easily.",
+          "zh": "他们想知道习惯是否容易被打破。"
         },
         {
           "key": "D",
-          "text": "This is because they leave deep memories inside our brain."
+          "text": "This is because they leave deep memories inside our brain.",
+          "zh": "这是因为它们会在我们的大脑里留下深刻的记忆。"
         },
         {
           "key": "E",
-          "text": "The mice were trained to run through a tunnel to get a drink."
+          "text": "The mice were trained to run through a tunnel to get a drink.",
+          "zh": "小鼠被训练穿过一条隧道去获取饮料。"
         },
         {
           "key": "F",
-          "text": "From the experiment, we learn that memory shapes our habits."
+          "text": "From the experiment, we learn that memory shapes our habits.",
+          "zh": "从这个实验中我们了解到，记忆塑造了我们的习惯。"
         },
         {
           "key": "G",
-          "text": "A good memory can help us save time and energy in our daily lives."
+          "text": "A good memory can help us save time and energy in our daily lives.",
+          "zh": "良好的记忆力能帮助我们在日常生活中节省时间和精力。"
         }
       ]
     },
@@ -2841,6 +2982,13 @@ window.JINAN_PAPERS.push({
               "work on 从事；致力于",
               "project n. 课题"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Kate：嗨，Peter。______",
+          "optionsZh": {
+            "A": "你这些天在做什么？",
+            "B": "你怎么了？",
+            "C": "你分享的秘诀是什么？",
+            "D": "你像这样有多久了？"
           }
         },
         {
@@ -2863,6 +3011,13 @@ window.JINAN_PAPERS.push({
               "difficulty n. 困难",
               "fact n. 事实"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Kate：听起来很有意思。不过你看起来很担心。______",
+          "optionsZh": {
+            "A": "你了解这些发明家吗？",
+            "B": "你遇到什么困难了吗？",
+            "C": "你喜欢那些发明吗？",
+            "D": "你的队友们帮你吗？"
           }
         },
         {
@@ -2885,6 +3040,13 @@ window.JINAN_PAPERS.push({
               "memorize v. 记住",
               "why not do 为什么不做"
             ]
+          },
+          "stemZh": "补全第 48 处对话：Kate：为什么不把它们和你自己的生活联系起来呢？______",
+          "optionsZh": {
+            "A": "学习永远不会太晚。",
+            "B": "你应该多读书。",
+            "C": "你需要把它们写下来。",
+            "D": "这是一种很好的记忆方法。"
           }
         },
         {
@@ -2907,6 +3069,13 @@ window.JINAN_PAPERS.push({
               "admirable adj. 令人钦佩的",
               "by the way 顺便问一下"
             ]
+          },
+          "stemZh": "补全第 49 处对话：Peter：……你认为谁是最伟大的发明家？　Kate：______",
+          "optionsZh": {
+            "A": "艾伦·图灵令人钦佩。",
+            "B": "袁隆平是最有名的。",
+            "C": "我认为是托马斯·爱迪生。",
+            "D": "我猜没有人比牛顿更厉害。"
           }
         },
         {
@@ -2929,6 +3098,13 @@ window.JINAN_PAPERS.push({
               "That's true. 确实如此。",
               "Guess what! 你猜怎么着！"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Kate：______向他们学习对我们来说很重要。",
+          "optionsZh": {
+            "A": "你猜怎么着！",
+            "B": "确实如此。",
+            "C": "哦，天哪！",
+            "D": "那很聪明。"
           }
         }
       ],
@@ -3137,6 +3313,13 @@ window.JINAN_PAPERS.push({
               "put ... into ... 把……放进……",
               "brush n. 画笔"
             ]
+          },
+          "stemZh": "第 51 空：我发现她花了很多时间______画笔到颜料里，然后再到一碗水里。",
+          "optionsZh": {
+            "A": "得到；使（get 的 -ing 形式）",
+            "B": "放；放置（put 的 -ing 形式）",
+            "C": "转动；翻转（turn 的 -ing 形式）",
+            "D": "带领；引导（lead 的 -ing 形式）"
           }
         },
         {
@@ -3159,6 +3342,13 @@ window.JINAN_PAPERS.push({
               "paint n. 颜料",
               "waste v. 浪费"
             ]
+          },
+          "stemZh": "第 52 空：可接着画笔上的大部分颜料就只会______在水里。",
+          "optionsZh": {
+            "A": "呈现；赠送",
+            "B": "落下；掉下",
+            "C": "停留；留下",
+            "D": "移动；搬家"
           }
         },
         {
@@ -3181,6 +3371,13 @@ window.JINAN_PAPERS.push({
               "be sure to do 一定会做",
               "be scared to do 害怕做"
             ]
+          },
+          "stemZh": "第 53 空：这可不是你______做的事。",
+          "optionsZh": {
+            "A": "（be supposed to）应该；被期望",
+            "B": "确信的；肯定的",
+            "C": "准备好的",
+            "D": "害怕的；恐惧的"
           }
         },
         {
@@ -3203,6 +3400,13 @@ window.JINAN_PAPERS.push({
               "wrong adj. 错误的",
               "probably adv. 大概"
             ]
+          },
+          "stemZh": "第 54 空：可她才三岁，所以她大概不会愿意按“______”的方式去做。",
+          "optionsZh": {
+            "A": "容易的；简单的",
+            "B": "特别的；特殊的",
+            "C": "快的；迅速的",
+            "D": "正确的；对的"
           }
         },
         {
@@ -3225,6 +3429,13 @@ window.JINAN_PAPERS.push({
               "movement n. 动作",
               "repeat v. 重复"
             ]
+          },
+          "stemZh": "第 55 空：我只能双手抱着头坐在那里，看着______。",
+          "optionsZh": {
+            "A": "它",
+            "B": "他们；她们；它们（宾格）",
+            "C": "她（宾格）",
+            "D": "我（宾格）"
           }
         },
         {
@@ -3247,6 +3458,13 @@ window.JINAN_PAPERS.push({
               "all over 到处",
               "enjoyment n. 乐趣"
             ]
+          },
+          "stemZh": "第 56 空：______一个小时，大部分颜料都弄得满屋子都是。",
+          "optionsZh": {
+            "A": "（表示时间）达；为了",
+            "B": "在（某时刻、某地点）",
+            "C": "在……之前",
+            "D": "在……之后"
           }
         },
         {
@@ -3269,6 +3487,13 @@ window.JINAN_PAPERS.push({
               "hopeless adj. 没救的",
               "mix v. 混合"
             ]
+          },
+          "stemZh": "第 57 空：听到她说的话，我非常______。",
+          "optionsZh": {
+            "A": "惊讶的",
+            "B": "生气的",
+            "C": "抱歉的；难过的",
+            "D": "兴奋的；激动的"
           }
         },
         {
@@ -3291,6 +3516,13 @@ window.JINAN_PAPERS.push({
               "actually adv. 实际上",
               "perfectly adv. 十分；完全地"
             ]
+          },
+          "stemZh": "第 58 空：我原以为她在浪费上好的颜料和纸张，______她其实学到了东西。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "如果",
+            "C": "但是",
+            "D": "或者；否则"
           }
         },
         {
@@ -3313,6 +3545,13 @@ window.JINAN_PAPERS.push({
               "practical adj. 实用的",
               "turn into 变成"
             ]
+          },
+          "stemZh": "第 59 空：原本可能是一次糟糕的______，结果却变成了非常实用的一次。",
+          "optionsZh": {
+            "A": "艺术品",
+            "B": "实验",
+            "C": "反馈；意见",
+            "D": "项目；工程"
           }
         },
         {
@@ -3335,6 +3574,13 @@ window.JINAN_PAPERS.push({
               "curious adj. 好奇的",
               "software n. 软件"
             ]
+          },
+          "stemZh": "第 60 空：她在电脑上玩的时候，可能会______使用这个软件的新方法。",
+          "optionsZh": {
+            "A": "探索；探究",
+            "B": "完成",
+            "C": "传播；展开",
+            "D": "回忆起；回想"
           }
         },
         {
@@ -3357,6 +3603,13 @@ window.JINAN_PAPERS.push({
               "press v. 按",
               "button n. 按钮"
             ]
+          },
+          "stemZh": "第 61 空：她可能会按按钮，而在那个______中，她有时最后反倒（62）我一些东西！",
+          "optionsZh": {
+            "A": "程序；节目",
+            "B": "时刻；瞬间",
+            "C": "记录；唱片",
+            "D": "过程"
           }
         },
         {
@@ -3379,6 +3632,13 @@ window.JINAN_PAPERS.push({
               "teach sb. sth. 教某人某事",
               "magically adv. 神奇地"
             ]
+          },
+          "stemZh": "第 62 空：她可能会按按钮，而在那个（61）中，她有时最后反倒______我一些东西！",
+          "optionsZh": {
+            "A": "教（teach 的 -ing 形式）",
+            "B": "归还；返回（return 的 -ing 形式）",
+            "C": "发送；寄（send 的 -ing 形式）",
+            "D": "传递；经过（pass 的 -ing 形式）"
           }
         },
         {
@@ -3401,6 +3661,13 @@ window.JINAN_PAPERS.push({
               "doubt v. 怀疑",
               "guess v. 猜测"
             ]
+          },
+          "stemZh": "第 63 空：我______的事情之一是，每个人都有不同的学习方式。",
+          "optionsZh": {
+            "A": "猜测（guess 的过去式）",
+            "B": "相信（believe 的过去式）",
+            "C": "怀疑（doubt 的过去式）",
+            "D": "意识到；实现（realize 的过去式）"
           }
         },
         {
@@ -3423,6 +3690,13 @@ window.JINAN_PAPERS.push({
               "just as 正如",
               "painting n. 画"
             ]
+          },
+          "stemZh": "第 64 空：正如每一幅画都有自己的色彩，每一个______都有自己的学习方式。",
+          "optionsZh": {
+            "A": "失败",
+            "B": "头脑；思想",
+            "C": "精神；灵魂",
+            "D": "机会"
           }
         },
         {
@@ -3445,6 +3719,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "find out 弄清；查明"
             ]
+          },
+          "stemZh": "第 65 空：父母或老师的职责就是弄清楚孩子是怎样学习的，并尽最大努力让这些经历变得______有意义。",
+          "optionsZh": {
+            "A": "广泛地",
+            "B": "几乎；差不多",
+            "C": "真正地；确实",
+            "D": "积极地；主动地"
           }
         }
       ],

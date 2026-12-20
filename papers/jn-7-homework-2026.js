@@ -49,6 +49,12 @@ window.JINAN_PAPERS.push({
               "member n. 成员",
               "warm adj. 温暖的"
             ]
+          },
+          "stemZh": "这个家里有______名成员：熊妈妈、熊爸爸、熊哥哥（2）熊妹妹。",
+          "optionsZh": {
+            "A": "四",
+            "B": "五",
+            "C": "六"
           }
         },
         {
@@ -70,6 +76,12 @@ window.JINAN_PAPERS.push({
               "or conj. 或者",
               "but conj. 但是"
             ]
+          },
+          "stemZh": "这个家里有（1）名成员：熊妈妈、熊爸爸、熊哥哥______熊妹妹。",
+          "optionsZh": {
+            "A": "或者；还是",
+            "B": "和；并且",
+            "C": "但是"
           }
         },
         {
@@ -90,6 +102,12 @@ window.JINAN_PAPERS.push({
               "term n. 学期",
               "soon adv. 很快"
             ]
+          },
+          "stemZh": "每年，新学期都很快就会______。",
+          "optionsZh": {
+            "A": "来；到来（come 的第三人称单数）",
+            "B": "去；离开（go 的第三人称单数）",
+            "C": "停止（stop 的第三人称单数）"
           }
         },
         {
@@ -111,6 +129,12 @@ window.JINAN_PAPERS.push({
               "go back to 回到",
               "polite adj. 有礼貌的"
             ]
+          },
+          "stemZh": "爸爸看着哥哥问道：“你______回学校了吗？”",
+          "optionsZh": {
+            "A": "幸运的",
+            "B": "准备好的（be ready to do 准备好做某事）",
+            "C": "有礼貌的"
           }
         },
         {
@@ -132,6 +156,12 @@ window.JINAN_PAPERS.push({
               "take sb. to ... 带某人去……",
               "follow v. 跟随"
             ]
+          },
+          "stemZh": "明天我会带你去学校，______你的新老师——Honeybear 老师。",
+          "optionsZh": {
+            "A": "帮助",
+            "B": "见面；遇见",
+            "C": "跟随；遵循"
           }
         },
         {
@@ -153,6 +183,12 @@ window.JINAN_PAPERS.push({
               "kindergarten n. 幼儿园",
               "fun adj. 有趣的"
             ]
+          },
+          "stemZh": "“妈妈，幼儿园______什么？会好玩吗？”",
+          "optionsZh": {
+            "A": "擅长",
+            "B": "……迟到",
+            "C": "像……一样（what is … like? ……是什么样的？）"
           }
         },
         {
@@ -173,6 +209,12 @@ window.JINAN_PAPERS.push({
               "welcome to ... 欢迎来到……",
               "wait for 等候"
             ]
+          },
+          "stemZh": "“你好，熊妹妹！______来到我们班。”Honeybear 老师说。",
+          "optionsZh": {
+            "A": "对不起；抱歉",
+            "B": "欢迎",
+            "C": "谢谢"
           }
         },
         {
@@ -194,6 +236,12 @@ window.JINAN_PAPERS.push({
               "look around 环顾四周",
               "show off 炫耀"
             ]
+          },
+          "stemZh": "“要我带你______参观一下我们的教室吗？”",
+          "optionsZh": {
+            "A": "四处；到处（show sb. around 带某人参观）",
+            "B": "越过；在……上方",
+            "C": "离开；脱离"
           }
         },
         {
@@ -215,6 +263,12 @@ window.JINAN_PAPERS.push({
               "by the window 在窗边",
               "tidy adj. 整洁的"
             ]
+          },
+          "stemZh": "许多______桌椅摆在窗边。",
+          "optionsZh": {
+            "A": "黄色的",
+            "B": "黑色的",
+            "C": "灰色的"
           }
         },
         {
@@ -236,6 +290,12 @@ window.JINAN_PAPERS.push({
               "in class 在课上",
               "softly adv. 轻声地"
             ]
+          },
+          "stemZh": "“我们在课上可以做哪些______？”妹妹轻声问道。",
+          "optionsZh": {
+            "A": "活动（activity 的复数）",
+            "B": "游戏；比赛（game 的复数）",
+            "C": "书（book 的复数）"
           }
         },
         {
@@ -257,6 +317,12 @@ window.JINAN_PAPERS.push({
               "afraid adj. 害怕的",
               "quiet adj. 安静的"
             ]
+          },
+          "stemZh": "妹妹感到非常______。那些活动她全都喜欢。",
+          "optionsZh": {
+            "A": "安静的",
+            "B": "害怕的",
+            "C": "兴奋的；激动的"
           }
         },
         {
@@ -278,6 +344,12 @@ window.JINAN_PAPERS.push({
               "leave v. 离开",
               "keep doing sth. 一直做某事"
             ]
+          },
+          "stemZh": "在______的路上，妹妹一直在想：……",
+          "optionsZh": {
+            "A": "家；回家（on one's way home 在回家的路上）",
+            "B": "学校",
+            "C": "班级；课"
           }
         },
         {
@@ -299,6 +371,12 @@ window.JINAN_PAPERS.push({
               "wonderful adj. 极好的",
               "maybe adv. 也许"
             ]
+          },
+          "stemZh": "妹妹一直在想：“也许幼儿园会是一个美妙的新______。”",
+          "optionsZh": {
+            "A": "问题；难题",
+            "B": "中心",
+            "C": "开始；开端"
           }
         }
       ],
@@ -744,6 +822,13 @@ window.JINAN_PAPERS.push({
               "minute n. 分钟",
               "before breakfast 早饭前"
             ]
+          },
+          "stemZh": "现在早饭前我们还有十______。",
+          "optionsZh": {
+            "A": "次；倍（time 的复数）",
+            "B": "分钟（minute 的复数）",
+            "C": "小时（hour 的复数）",
+            "D": "天；日子（day 的复数）"
           }
         },
         {
@@ -766,6 +851,13 @@ window.JINAN_PAPERS.push({
               "begin v. 开始",
               "raise v. 举起；提高"
             ]
+          },
+          "stemZh": "为什么不______呢？”他的兄弟 Frank 说。",
+          "optionsZh": {
+            "A": "改变",
+            "B": "开始",
+            "C": "停留；待",
+            "D": "举起；提高"
           }
         },
         {
@@ -788,6 +880,13 @@ window.JINAN_PAPERS.push({
               "must v. 必须",
               "outside adv. 在外面"
             ]
+          },
+          "stemZh": "“可是我现在得和我的______去跑步。”Robert 回答完，就（122）他的狗出去了。",
+          "optionsZh": {
+            "A": "叔叔；舅舅",
+            "B": "狗",
+            "C": "朋友",
+            "D": "同学"
           }
         },
         {
@@ -810,6 +909,13 @@ window.JINAN_PAPERS.push({
               "drive v. 开车",
               "try v. 尝试"
             ]
+          },
+          "stemZh": "……Robert 回答完，就______他的狗出去了。",
+          "optionsZh": {
+            "A": "尝试；努力（try 的第三人称单数）",
+            "B": "喜欢（like 的第三人称单数）",
+            "C": "带；带走（take 的第三人称单数）",
+            "D": "驾驶；开车送（drive 的第三人称单数）"
           }
         },
         {
@@ -832,6 +938,13 @@ window.JINAN_PAPERS.push({
               "travel v. 旅行",
               "ride v. 骑"
             ]
+          },
+          "stemZh": "早饭后，两个男孩______去学校。",
+          "optionsZh": {
+            "A": "步行；走",
+            "B": "旅行；行进",
+            "C": "骑（车）；乘坐",
+            "D": "到达；得到（get to 到达）"
           }
         },
         {
@@ -853,6 +966,13 @@ window.JINAN_PAPERS.push({
               "It takes sb. + 时间 花费某人……时间",
               "them pron. 他们（宾格）"
             ]
+          },
+          "stemZh": "（这段路）要花______15 分钟。",
+          "optionsZh": {
+            "A": "我们（宾格）",
+            "B": "他（宾格）",
+            "C": "你；你们（宾格）",
+            "D": "他们（宾格）"
           }
         },
         {
@@ -875,6 +995,13 @@ window.JINAN_PAPERS.push({
               "on one's way 在路上",
               "happily adv. 开心地"
             ]
+          },
+          "stemZh": "在路上，Frank 开始背诵英语单词。______Robert 只是开心地唱着歌。",
+          "optionsZh": {
+            "A": "但是",
+            "B": "所以",
+            "C": "然后；那么",
+            "D": "因为"
           }
         },
         {
@@ -897,6 +1024,13 @@ window.JINAN_PAPERS.push({
               "after school 放学后",
               "chess n. 象棋"
             ]
+          },
+          "stemZh": "“咱们来玩______吧！”放学后几个朋友说。",
+          "optionsZh": {
+            "A": "篮球（play basketball 打篮球）",
+            "B": "足球",
+            "C": "纸牌（card 的复数）",
+            "D": "国际象棋"
           }
         },
         {
@@ -919,6 +1053,13 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "laugh at 嘲笑"
             ]
+          },
+          "stemZh": "Robert 跟在他们后面______。",
+          "optionsZh": {
+            "A": "笑（laugh 的第三人称单数）",
+            "B": "爬；攀登（climb 的第三人称单数）",
+            "C": "读（read 的第三人称单数）",
+            "D": "跑（run 的第三人称单数；run after 追赶）"
           }
         },
         {
@@ -941,6 +1082,13 @@ window.JINAN_PAPERS.push({
               "go to bed 上床睡觉",
               "early adv. 早"
             ]
+          },
+          "stemZh": "晚上两个男孩都很累，______上床睡觉。",
+          "optionsZh": {
+            "A": "最；最多",
+            "B": "确切地；正好",
+            "C": "在外面；向外面",
+            "D": "早；早早地"
           }
         },
         {
@@ -963,6 +1111,13 @@ window.JINAN_PAPERS.push({
               "know v. 知道",
               "the next day 第二天"
             ]
+          },
+          "stemZh": "第二天，Frank ______所有英语问题的答案。",
+          "optionsZh": {
+            "A": "知道（know 的第三人称单数）",
+            "B": "想要（want 的第三人称单数）",
+            "C": "告诉；讲述（tell 的第三人称单数）",
+            "D": "说（语言）；讲话（speak 的第三人称单数）"
           }
         },
         {
@@ -985,6 +1140,13 @@ window.JINAN_PAPERS.push({
               "magic adj. 有魔力的",
               "important adj. 重要的"
             ]
+          },
+          "stemZh": "他很______。但 Robert 却不知道。",
+          "optionsZh": {
+            "A": "优秀的；出色的",
+            "B": "有魔力的；魔术的",
+            "C": "感兴趣的",
+            "D": "重要的"
           }
         },
         {
@@ -1006,6 +1168,13 @@ window.JINAN_PAPERS.push({
               "find time to do sth. 抽出时间做某事",
               "how adv. 怎样"
             ]
+          },
+          "stemZh": "“Frank，你是______找到时间学英语的？”他问道。",
+          "optionsZh": {
+            "A": "在哪里",
+            "B": "谁",
+            "C": "如何；怎样",
+            "D": "什么"
           }
         },
         {
@@ -1027,6 +1196,13 @@ window.JINAN_PAPERS.push({
               "before prep. 在……之前",
               "breakfast n. 早饭"
             ]
+          },
+          "stemZh": "“早饭______我有 10 分钟，步行上学时有 15 分钟。”",
+          "optionsZh": {
+            "A": "在（某时刻、某地点）",
+            "B": "和……一起；带有",
+            "C": "在……之后",
+            "D": "在……之前"
           }
         },
         {
@@ -1050,6 +1226,13 @@ window.JINAN_PAPERS.push({
               "get to know 逐渐了解",
               "look for 寻找"
             ]
+          },
+          "stemZh": "“我正努力______每一分钟。”Frank 回答说。",
+          "optionsZh": {
+            "A": "算出；解决；锻炼",
+            "B": "了解；认识",
+            "C": "利用",
+            "D": "寻找"
           }
         }
       ],
@@ -1413,6 +1596,12 @@ window.JINAN_PAPERS.push({
               "reason n. 理由",
               "on one's own 独立地"
             ]
+          },
+          "stemZh": "下列哪一项可以填入第 1 段的“△”处？",
+          "optionsZh": {
+            "A": "玩耍时间对孩子们重要吗？",
+            "B": "孩子们应该帮忙做家务吗？",
+            "C": "教孩子们做家务难吗？"
           }
         },
         {
@@ -1434,7 +1623,8 @@ window.JINAN_PAPERS.push({
               "assign v. 分配",
               "tiring adj. 令人疲倦的"
             ]
-          }
+          },
+          "stemZh": "第 4 段中画线单词“insight”的中文意思是什么？"
         },
         {
           "num": 376,
@@ -1456,6 +1646,12 @@ window.JINAN_PAPERS.push({
               "planning skills 规划能力",
               "gain v. 获得"
             ]
+          },
+          "stemZh": "根据短文，如果孩子们帮忙做家务，他们能获得什么？\na. 生活技能  b. 独立  c. 来自父母的更好的理解  d. 规划能力",
+          "optionsZh": {
+            "A": "a、b、c（生活技能、独立、来自父母的更好的理解）",
+            "B": "a、b、d（生活技能、独立、规划能力）",
+            "C": "a、c、d（生活技能、来自父母的更好的理解、规划能力）"
           }
         },
         {
@@ -1477,7 +1673,8 @@ window.JINAN_PAPERS.push({
               "lastly adv. 最后",
               "practical adj. 实用的"
             ]
-          }
+          },
+          "stemZh": "哪一项是这篇短文正确的结构？"
         },
         {
           "num": 378,
@@ -1499,6 +1696,12 @@ window.JINAN_PAPERS.push({
               "grow up 成长",
               "pick up 学会；掌握"
             ]
+          },
+          "stemZh": "作者同意下列哪一项？",
+          "optionsZh": {
+            "A": "孩子们应该把所有时间都花在学业上。",
+            "B": "在不同年龄做合适的家务对孩子们有好处。",
+            "C": "对孩子们来说，家务比学业更重要。"
           }
         }
       ],

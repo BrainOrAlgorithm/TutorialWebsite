@@ -73,6 +73,13 @@ window.JINAN_PAPERS.push({
               "Saturday morning 周六上午",
               "sign up 报名"
             ]
+          },
+          "stemZh": "学生们什么时候可以参加这个项目的活动？",
+          "optionsZh": {
+            "A": "在 10 月 20 日，星期二。",
+            "B": "在 10 月 28 日，星期三上午。",
+            "C": "在 11 月 22 日，星期日。",
+            "D": "在 11 月的每个星期六下午。"
           }
         },
         {
@@ -108,6 +115,13 @@ window.JINAN_PAPERS.push({
               "poster 海报",
               "festival 节日；（艺术）节"
             ]
+          },
+          "stemZh": "学生们在故事写作区会做什么活动？",
+          "optionsZh": {
+            "A": "交流拍电影的技巧。",
+            "B": "学习如何大声朗读英语故事。",
+            "C": "在学校艺术节上分享视频。",
+            "D": "为艺术节制作一些故事海报。"
           }
         },
         {
@@ -143,7 +157,8 @@ window.JINAN_PAPERS.push({
               "prop 道具",
               "share 共用；合用"
             ]
-          }
+          },
+          "stemZh": "如果 Jack 和他的朋友在拍摄工作坊合用一个道具包，他们要付多少钱？"
         },
         {
           "id": "24",
@@ -178,6 +193,13 @@ window.JINAN_PAPERS.push({
               "per day 每天",
               "timetable 时间表"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "电影分享会持续的时间最长。",
+            "B": "这些活动每天可以接收 100 名学生。",
+            "C": "学生必须在 10 月 20 日之后报名。",
+            "D": "学生可以在同一天参加两项活动。"
           }
         },
         {
@@ -213,6 +235,13 @@ window.JINAN_PAPERS.push({
               "online booking 在线预约",
               "travel guide 旅游指南"
             ]
+          },
+          "stemZh": "你可能在哪里读到这篇文章？",
+          "optionsZh": {
+            "A": "在一本故事书里。",
+            "B": "在一本旅游指南里。",
+            "C": "在学校网站上。",
+            "D": "在一张科普海报上。"
           }
         }
       ],
@@ -633,6 +662,13 @@ window.JINAN_PAPERS.push({
               "nectar 花蜜",
               "honey 蜂蜜"
             ]
+          },
+          "stemZh": "根据第 1 段，Ada 每天是怎样度过时间的？",
+          "optionsZh": {
+            "A": "她待在蜂巢里享用蜂蜜。",
+            "B": "她飞出去寻找花蜜。",
+            "C": "她只是看着其他蜜蜂干活。",
+            "D": "她教其他蜜蜂新技能。"
           }
         },
         {
@@ -668,6 +704,13 @@ window.JINAN_PAPERS.push({
               "crack 裂缝",
               "broken 破损的"
             ]
+          },
+          "stemZh": "第一天狂风过后，蜂巢怎么了？",
+          "optionsZh": {
+            "A": "它变大了。",
+            "B": "它被损坏了。",
+            "C": "它装满了花蜜。",
+            "D": "它消失了。"
           }
         },
         {
@@ -703,6 +746,13 @@ window.JINAN_PAPERS.push({
               "protect 保护",
               "at last 最后"
             ]
+          },
+          "stemZh": "其他工蜂为什么丢下了 Ada？",
+          "optionsZh": {
+            "A": "因为狂风把她伤得很重。",
+            "B": "因为其他蜜蜂把她赶出了蜂巢。",
+            "C": "因为她忘了自己的家在哪里。",
+            "D": "因为她没有学会保护家园的技能。"
           }
         },
         {
@@ -738,6 +788,13 @@ window.JINAN_PAPERS.push({
               "master 掌握",
               "necessary 必要的"
             ]
+          },
+          "stemZh": "哪个句子最适合填在文中的▲处？",
+          "optionsZh": {
+            "A": "她开始学习技能，努力干活。",
+            "B": "她试着找另一个蜂巢休息。",
+            "C": "她认为自己独自一人仍然可以过得很好。",
+            "D": "她很生气，冲着飞走的蜜蜂大喊大叫。"
           }
         },
         {
@@ -773,6 +830,13 @@ window.JINAN_PAPERS.push({
               "practice 实践；练习",
               "ability 能力"
             ]
+          },
+          "stemZh": "我们可以从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "好运能帮我们解决问题。",
+            "B": "黑暗中总有一线光明。",
+            "C": "成长来自学习和实践。",
+            "D": "面对狂风时要勇敢。"
           }
         }
       ],
@@ -1280,6 +1344,13 @@ window.JINAN_PAPERS.push({
               "surprised 吃惊的",
               "leaking tap 漏水的水龙头"
             ]
+          },
+          "stemZh": "从第 1 段我们可以了解到关于 Neha 的什么信息？",
+          "optionsZh": {
+            "A": "她是一名来自英国的 13 岁学生。",
+            "B": "她决定在大学学习计算机科学。",
+            "C": "她对自己发现的用水问题感到吃惊。",
+            "D": "她发现大多数人都在小心地节约用水。"
           }
         },
         {
@@ -1315,6 +1386,13 @@ window.JINAN_PAPERS.push({
               "protection 保护",
               "offer 提供"
             ]
+          },
+          "stemZh": "Neha 为什么开发网页应用程序 Water Saver？",
+          "optionsZh": {
+            "A": "为了教人们如何修理漏水的水龙头。",
+            "B": "为了让人们收集用户的信息。",
+            "C": "为了向用户展示她的计算机技能。",
+            "D": "为了让节约用水变得有趣又易学。"
           }
         },
         {
@@ -1350,6 +1428,13 @@ window.JINAN_PAPERS.push({
               "million 百万",
               "so far 到目前为止"
             ]
+          },
+          "stemZh": "在第 3 段中，作者是如何表明 Neha 的项目很成功的？",
+          "optionsZh": {
+            "A": "通过讲故事。",
+            "B": "通过列举数字。",
+            "C": "通过举例子。",
+            "D": "通过提出问题。"
           }
         },
         {
@@ -1385,6 +1470,13 @@ window.JINAN_PAPERS.push({
               "valuable 有价值的",
               "technology 科技"
             ]
+          },
+          "stemZh": "根据短文，Neha 如何看待自己的经历？",
+          "optionsZh": {
+            "A": "她相信利用科技可以帮助他人。",
+            "B": "她认为获奖是最重要的。",
+            "C": "她想在将来成为一名著名的科学家。",
+            "D": "她打算停止她的节水项目。"
           }
         },
         {
@@ -1420,6 +1512,13 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响",
               "take action 采取行动"
             ]
+          },
+          "stemZh": "作者写这篇文章的主要目的是什么？",
+          "optionsZh": {
+            "A": "告诉学生要在学校学习科学。",
+            "B": "解释如何开发一款节水应用程序。",
+            "C": "介绍一位来自美国的著名英雄。",
+            "D": "鼓励青少年采取行动，造福他人。"
           }
         }
       ],
@@ -1997,6 +2096,13 @@ window.JINAN_PAPERS.push({
               "as if 好像",
               "period 时期"
             ]
+          },
+          "stemZh": "鳞叶卷柏是如何应对漫长的干旱期的？",
+          "optionsZh": {
+            "A": "它舍弃所有的叶子和枝条。",
+            "B": "它卷成一个球，看起来像死了一样。",
+            "C": "它努力把每一滴水都留在体内。",
+            "D": "它从空气中汲取大量的水。"
           }
         },
         {
@@ -2032,6 +2138,13 @@ window.JINAN_PAPERS.push({
               "sugar 糖分",
               "protect ... from ... 保护……免受……"
             ]
+          },
+          "stemZh": "缺水时，是什么保护着鳞叶卷柏？",
+          "optionsZh": {
+            "A": "沙子。",
+            "B": "太阳。",
+            "C": "风。",
+            "D": "糖分。"
           }
         },
         {
@@ -2067,7 +2180,8 @@ window.JINAN_PAPERS.push({
               "unfold 展开；舒展",
               "resurrection 复活"
             ]
-          }
+          },
+          "stemZh": "第 3 段中画线词 revives 是什么意思？"
         },
         {
           "id": "39",
@@ -2102,6 +2216,13 @@ window.JINAN_PAPERS.push({
               "grain 谷物",
               "farming 农业；耕作"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "这种植物一失去水分就会立刻死亡。",
+            "B": "这个褐色的球需要几周时间才能变绿。",
+            "C": "科学家研究这种植物是为了帮助农业生产。",
+            "D": "糖分阻止这种植物在沙地上移动。"
           }
         },
         {
@@ -2137,6 +2258,13 @@ window.JINAN_PAPERS.push({
               "amazing 惊人的",
               "challenge 挑战"
             ]
+          },
+          "stemZh": "哪一项可以作为这篇文章合适的标题？",
+          "optionsZh": {
+            "A": "美国农业的秘密",
+            "B": "种植这种神奇植物的方法",
+            "C": "一种沙漠植物及其惊人的本领",
+            "D": "干旱气候带来的挑战"
           }
         }
       ],
@@ -2563,31 +2691,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Be polite if you disagree with a plan."
+          "text": "Be polite if you disagree with a plan.",
+          "zh": "如果你不同意某个计划，要保持礼貌。"
         },
         {
           "key": "B",
-          "text": "You should check your progress often."
+          "text": "You should check your progress often.",
+          "zh": "你们应该经常检查进度。"
         },
         {
           "key": "C",
-          "text": "However, a group work is not always easy."
+          "text": "However, a group work is not always easy.",
+          "zh": "然而，小组合作并不总是那么容易。"
         },
         {
           "key": "D",
-          "text": "The above skills will help you in school and in life."
+          "text": "The above skills will help you in school and in life.",
+          "zh": "以上这些技能会在学习和生活中帮助你。"
         },
         {
           "key": "E",
-          "text": "Besides, group work can be quite simple for students."
+          "text": "Besides, group work can be quite simple for students.",
+          "zh": "此外，对学生来说，小组合作可能相当简单。"
         },
         {
           "key": "F",
-          "text": "Some students are good at organizing and writing ideas."
+          "text": "Some students are good at organizing and writing ideas.",
+          "zh": "有些学生擅长组织和撰写想法。"
         },
         {
           "key": "G",
-          "text": "Group work is the only way for students to finish school tasks."
+          "text": "Group work is the only way for students to finish school tasks.",
+          "zh": "小组合作是学生完成学校任务的唯一方式。"
         }
       ],
       "questions": [
@@ -3297,6 +3432,12 @@ window.JINAN_PAPERS.push({
               "excuse me 打扰一下",
               "know nothing about 对……一无所知"
             ]
+          },
+          "optionsZh": {
+            "A": "我对这个小镇一无所知。",
+            "B": "我想认识一个有趣的人。",
+            "C": "你会发现这里的一切都很干净。",
+            "D": "你可以做一些特别的事情。"
           }
         },
         {
@@ -3332,6 +3473,12 @@ window.JINAN_PAPERS.push({
               "smooth 顺滑的",
               "café 咖啡馆"
             ]
+          },
+          "optionsZh": {
+            "A": "那里卖最便宜的草莓。",
+            "B": "那里有最漂亮的连衣裙。",
+            "C": "那里有最好的运动系列商品。",
+            "D": "那里供应口感最顺滑的咖啡。"
           }
         },
         {
@@ -3367,6 +3514,12 @@ window.JINAN_PAPERS.push({
               "take a bus 乘公交车",
               "It takes ... （做某事）花费……时间"
             ]
+          },
+          "optionsZh": {
+            "A": "最远的博物馆在哪里？",
+            "B": "你什么时候去购物？",
+            "C": "我怎么去那家书屋呢？",
+            "D": "那家咖啡馆为什么这么受欢迎？"
           }
         },
         {
@@ -3402,6 +3555,12 @@ window.JINAN_PAPERS.push({
               "open 开门",
               "close 关门"
             ]
+          },
+          "optionsZh": {
+            "A": "我今天能去那里吗？",
+            "B": "她比你年纪大吗？",
+            "C": "我们应该走着去那里吗？",
+            "D": "它们有翅膀吗？"
           }
         },
         {
@@ -3437,6 +3596,12 @@ window.JINAN_PAPERS.push({
               "Here you are. 给你",
               "That's for sure. 那是肯定的"
             ]
+          },
+          "optionsZh": {
+            "A": "给你。",
+            "B": "不客气（乐意效劳）。",
+            "C": "那是肯定的。",
+            "D": "那真是太棒了。"
           }
         }
       ],
@@ -3718,6 +3883,13 @@ window.JINAN_PAPERS.push({
               "by hand 手工",
               "watch sb. do sth. 看着某人做某事"
             ]
+          },
+          "stemZh": "第 51 空：我看着______干活，觉得这看起来挺容易。",
+          "optionsZh": {
+            "A": "我（宾格）",
+            "B": "他（宾格）",
+            "C": "她（宾格）",
+            "D": "他们；她们；它们（宾格）"
           }
         },
         {
@@ -3753,6 +3925,13 @@ window.JINAN_PAPERS.push({
               "break in half 断成两半",
               "at once 立刻"
             ]
+          },
+          "stemZh": "第 52 空：我把竹条弯得太用力，它一下子就______成了两截。",
+          "optionsZh": {
+            "A": "停留；保持（stay 的过去式）",
+            "B": "落下；掉下（drop 的过去式）",
+            "C": "丢失；失去（lose 的过去式）",
+            "D": "断裂；打破（break 的过去式）"
           }
         },
         {
@@ -3788,6 +3967,13 @@ window.JINAN_PAPERS.push({
               "give up 放弃",
               "keep going 坚持下去"
             ]
+          },
+          "stemZh": "第 53 空：很快我就感到很沮丧，想要______。",
+          "optionsZh": {
+            "A": "醒来；叫醒",
+            "B": "捡起；拾起",
+            "C": "放弃",
+            "D": "起床；站起来"
           }
         },
         {
@@ -3823,6 +4009,13 @@ window.JINAN_PAPERS.push({
               "throw away 扔掉",
               "almost 几乎"
             ]
+          },
+          "stemZh": "第 54 空：坚硬的竹子把我的手弄得有点疼，我几乎想把这些______扔掉。",
+          "optionsZh": {
+            "A": "块；片；段（piece 的复数）",
+            "B": "玩具（toy 的复数）",
+            "C": "工具（tool 的复数）",
+            "D": "礼物（gift 的复数）"
           }
         },
         {
@@ -3857,6 +4050,13 @@ window.JINAN_PAPERS.push({
               "beside 在……旁边",
               "softly 轻柔地"
             ]
+          },
+          "stemZh": "第 55 空：他只是坐在我身边，给我演示他是______干活的。",
+          "optionsZh": {
+            "A": "什么",
+            "B": "如何；怎样",
+            "C": "在哪里",
+            "D": "什么时候"
           }
         },
         {
@@ -3892,6 +4092,13 @@ window.JINAN_PAPERS.push({
               "force 强迫",
               "understand 理解；了解"
             ]
+          },
+          "stemZh": "第 56 空：你得先______它。",
+          "optionsZh": {
+            "A": "打败；敲打",
+            "B": "借（入）",
+            "C": "储存",
+            "D": "理解；了解"
           }
         },
         {
@@ -3927,6 +4134,13 @@ window.JINAN_PAPERS.push({
               "follow 跟随；遵循",
               "step 步骤"
             ]
+          },
+          "stemZh": "第 57 空：我______观察，跟着他的步骤去做。",
+          "optionsZh": {
+            "A": "迅速地",
+            "B": "容易地；轻松地",
+            "C": "仔细地；认真地",
+            "D": "新鲜地；刚刚"
           }
         },
         {
@@ -3962,6 +4176,13 @@ window.JINAN_PAPERS.push({
               "all at once 一下子",
               "control 控制"
             ]
+          },
+          "stemZh": "第 58 空：我放慢了速度，学会了不一下子______太大的力气。",
+          "optionsZh": {
+            "A": "得到；获得",
+            "B": "节省；挽救",
+            "C": "创造",
+            "D": "使用"
           }
         },
         {
@@ -3997,6 +4218,13 @@ window.JINAN_PAPERS.push({
               "little by little 渐渐地",
               "hardly 几乎不"
             ]
+          },
+          "stemZh": "第 59 空：第五天，我______编好了一个小竹篮！",
+          "optionsZh": {
+            "A": "简单地；仅仅",
+            "B": "最后；终于",
+            "C": "可能；大概",
+            "D": "几乎不"
           }
         },
         {
@@ -4032,6 +4260,13 @@ window.JINAN_PAPERS.push({
               "perfect 完美的",
               "hold 容纳；装"
             ]
+          },
+          "stemZh": "第 60 空：______它并不完美，它能稳稳地装下几块小石头。",
+          "optionsZh": {
+            "A": "虽然；尽管",
+            "B": "所以；因此",
+            "C": "然而",
+            "D": "和；而且"
           }
         },
         {
@@ -4067,6 +4302,13 @@ window.JINAN_PAPERS.push({
               "grade 成绩",
               "school life 学校生活"
             ]
+          },
+          "stemZh": "第 61 空：在学校生活中，我总是想要快速的______。",
+          "optionsZh": {
+            "A": "进步",
+            "B": "计划（plan 的复数）",
+            "C": "食物",
+            "D": "规则（rule 的复数）"
           }
         },
         {
@@ -4102,6 +4344,13 @@ window.JINAN_PAPERS.push({
               "relaxed 放松的",
               "calm 平静的"
             ]
+          },
+          "stemZh": "第 62 空：当我不能很快取得好成绩时，我就感到______。",
+          "optionsZh": {
+            "A": "放松的",
+            "B": "平静的；镇静的",
+            "C": "担心的；焦虑的",
+            "D": "高兴的；满意的"
           }
         },
         {
@@ -4137,6 +4386,13 @@ window.JINAN_PAPERS.push({
               "forward 向前",
               "in a hurry 匆忙地"
             ]
+          },
+          "stemZh": "第 63 空：我们不能急匆匆地推着______往前赶。",
+          "optionsZh": {
+            "A": "某人",
+            "B": "一切；所有事情",
+            "C": "任何人",
+            "D": "没有什么；什么也没有"
           }
         },
         {
@@ -4172,6 +4428,13 @@ window.JINAN_PAPERS.push({
               "goal 目标",
               "close 近的（closer 更近的）"
             ]
+          },
+          "stemZh": "第 64 空：每一次小小的、用心的努力，都让我们离目标______。",
+          "optionsZh": {
+            "A": "更近（close 的比较级）",
+            "B": "更早（early 的比较级）",
+            "C": "更慢（slow 的比较级）",
+            "D": "更远；进一步（far 的比较级）"
           }
         },
         {
@@ -4207,6 +4470,13 @@ window.JINAN_PAPERS.push({
               "move forward 向前进",
               "respect 尊重"
             ]
+          },
+          "stemZh": "第 65 空：……并且______一颗平和的心向前走，正如竹子教给我们的那样。",
+          "optionsZh": {
+            "A": "为了；对于",
+            "B": "……的；属于",
+            "C": "带着；怀着",
+            "D": "通过；在……旁边"
           }
         }
       ],

@@ -1100,6 +1100,13 @@ window.JINAN_PAPERS.push({
               "take care of 照顾",
               "nurse n. 护士"
             ]
+          },
+          "stemZh": "Paul 的妈妈是做什么的？",
+          "optionsZh": {
+            "A": "一名律师。",
+            "B": "一名护士。",
+            "C": "一名作家。",
+            "D": "一名老师。"
           }
         },
         {
@@ -1135,6 +1142,13 @@ window.JINAN_PAPERS.push({
               "parents n. 父母",
               "live together 住在一起"
             ]
+          },
+          "stemZh": "Tom 家有几口人？",
+          "optionsZh": {
+            "A": "三口人。",
+            "B": "四口人。",
+            "C": "五口人。",
+            "D": "六口人。"
           }
         },
         {
@@ -1170,6 +1184,13 @@ window.JINAN_PAPERS.push({
               "classmate n. 同学",
               "these days 这些天"
             ]
+          },
+          "stemZh": "在中国和 Emma 在一起的是谁？",
+          "optionsZh": {
+            "A": "她的父母。",
+            "B": "她的中国朋友。",
+            "C": "她的同学们。",
+            "D": "她的兄弟。"
           }
         },
         {
@@ -1205,6 +1226,13 @@ window.JINAN_PAPERS.push({
               "culture n. 文化",
               "country n. 国家"
             ]
+          },
+          "stemZh": "根据短文，如果 Helen 对中国文化感兴趣，她可以和谁交朋友？",
+          "optionsZh": {
+            "A": "Paul（人名）。",
+            "B": "Tom（人名）。",
+            "C": "Emma（人名）。",
+            "D": "Li Yue（人名）。"
           }
         },
         {
@@ -1241,6 +1269,13 @@ window.JINAN_PAPERS.push({
               "collection n. 收藏",
               "noodles n. 面条"
             ]
+          },
+          "stemZh": "从短文中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "Tom 喜欢做运动。",
+            "B": "Paul 收藏了 20 本书。",
+            "C": "Emma 喜欢吃麻婆豆腐。",
+            "D": "Li Yue 的妈妈在英国工作。"
           }
         }
       ],
@@ -1635,6 +1670,13 @@ window.JINAN_PAPERS.push({
               "far away 遥远地",
               "vacation n. 假期"
             ]
+          },
+          "stemZh": "作者和他的妹妹为什么经常给祖父母写信？",
+          "optionsZh": {
+            "A": "他们的祖父母住得很远。",
+            "B": "他们非常喜欢写作。",
+            "C": "他们的父母要求他们这样做。",
+            "D": "他们的祖父母不会用电话。"
           }
         },
         {
@@ -1670,6 +1712,13 @@ window.JINAN_PAPERS.push({
               "fold ... in half 对折",
               "wish list 愿望清单"
             ]
+          },
+          "stemZh": "他们是如何给祖父母做一封特别的信的？",
+          "optionsZh": {
+            "A": "他们做了真的饼干，并把饼干放了进去。",
+            "B": "他们写了一个关于假期的故事。",
+            "C": "他们画了一幅画，还写了一份愿望清单。",
+            "D": "他们把自己最喜欢的记号笔放在了里面。"
           }
         },
         {
@@ -1705,6 +1754,13 @@ window.JINAN_PAPERS.push({
               "communicate v. 交流；沟通",
               "each other 互相"
             ]
+          },
+          "stemZh": "第 4 段中画线短语 stay in touch 的意思可能是什么？",
+          "optionsZh": {
+            "A": "经常见面",
+            "B": "交流；沟通",
+            "C": "愉快地交谈",
+            "D": "互相帮助"
           }
         },
         {
@@ -1741,6 +1797,13 @@ window.JINAN_PAPERS.push({
               "puzzle n. 拼图",
               "not ... until ... 直到……才……"
             ]
+          },
+          "stemZh": "是什么让写给 Peter 的那封信与众不同？",
+          "optionsZh": {
+            "A": "Peter 是在他生日那天收到这封信的。",
+            "B": "作者在信里附上了一些家庭照片。",
+            "C": "Peter 直到拼完拼图才能读这封信。",
+            "D": "作者和妹妹是在电脑上写的这封信。"
           }
         },
         {
@@ -1776,6 +1839,13 @@ window.JINAN_PAPERS.push({
               "mailbox n. 邮筒",
               "joy n. 快乐"
             ]
+          },
+          "stemZh": "作者在最后一段想告诉我们什么？",
+          "optionsZh": {
+            "A": "电子邮件比纸质信件好。",
+            "B": "只有手写的信才能表达爱。",
+            "C": "信必须写得完美才能让人开心。",
+            "D": "一封简单的信就能给家人带来快乐。"
           }
         }
       ],
@@ -2285,6 +2355,13 @@ window.JINAN_PAPERS.push({
               "finding n. 发现",
               "discovery n. 发现"
             ]
+          },
+          "stemZh": "菠萝科学奖的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了奖励科学家们严肃的研究。",
+            "B": "为了表彰有趣、好玩的科学发现。",
+            "C": "为了鼓励人们以健康的方式减肥。",
+            "D": "为了教学生们生物学和心理学知识。"
           }
         },
         {
@@ -2321,6 +2398,13 @@ window.JINAN_PAPERS.push({
               "body weight 体重",
               "alone adv. 独自"
             ]
+          },
+          "stemZh": "关于蚂蚁，澳大利亚的科学家们发现了什么？",
+          "optionsZh": {
+            "A": "蚂蚁能搬动大叶子。",
+            "B": "蚂蚁独自干活时没那么卖力。",
+            "C": "蚂蚁更喜欢成群地干活。",
+            "D": "蚂蚁能分辨叶子是真的还是假的。"
           }
         },
         {
@@ -2357,6 +2441,13 @@ window.JINAN_PAPERS.push({
               "cause v. 导致",
               "hair loss 脱发"
             ]
+          },
+          "stemZh": "根据这项研究，如果有人进行轻断食，可能会发生什么？",
+          "optionsZh": {
+            "A": "它可能有助于大脑更快地发育。",
+            "B": "它可能会使脑细胞死亡。",
+            "C": "它可能会导致脱发问题。",
+            "D": "它可能有助于人们活得更久。"
           }
         },
         {
@@ -2392,6 +2483,13 @@ window.JINAN_PAPERS.push({
               "trick v. 欺骗 n. 把戏",
               "movement n. 动作"
             ]
+          },
+          "stemZh": "在猜硬币的把戏中，松鸦为什么能比人类表现得更好？",
+          "optionsZh": {
+            "A": "手部动作骗不了它们。",
+            "B": "它们解决问题的能力更强。",
+            "C": "它们能把东西看得更清楚。",
+            "D": "魔术师给了它们大量的训练。"
           }
         },
         {
@@ -2428,6 +2526,13 @@ window.JINAN_PAPERS.push({
               "nature n. 自然",
               "culture n. 文化"
             ]
+          },
+          "stemZh": "这篇短文可能选自杂志的哪个栏目？",
+          "optionsZh": {
+            "A": "自然。",
+            "B": "健康。",
+            "C": "文化。",
+            "D": "科学。"
           }
         }
       ],
@@ -2952,6 +3057,13 @@ window.JINAN_PAPERS.push({
               "have no choice 别无选择",
               "tens of thousands of 数以万计的"
             ]
+          },
+          "stemZh": "Aviant 为什么在 Värmdö 岛上测试它的无人机？",
+          "optionsZh": {
+            "A": "附近没有快餐店。",
+            "B": "那里的人喜欢在网上订餐。",
+            "C": "那里的许多家庭享受不到送餐服务。",
+            "D": "它离城市很远，而且人很少。"
           }
         },
         {
@@ -2987,6 +3099,13 @@ window.JINAN_PAPERS.push({
               "arrive v. 到达",
               "wet adj. 湿的"
             ]
+          },
+          "stemZh": "起初无人机遇到了什么问题？",
+          "optionsZh": {
+            "A": "它们飞得太高了。",
+            "B": "食物送到时是凉的或湿的。",
+            "C": "它们花费太多钱了。",
+            "D": "高温使它们无法飞行。"
           }
         },
         {
@@ -3022,6 +3141,13 @@ window.JINAN_PAPERS.push({
               "meal n. 一餐；一份饭",
               "kilometer n. 千米"
             ]
+          },
+          "stemZh": "现在无人机每周配送多少份餐？",
+          "optionsZh": {
+            "A": "大约 10 份。",
+            "B": "大约 87 份。",
+            "C": "大约 1,000 份。",
+            "D": "大约 10,000 份。"
           }
         },
         {
@@ -3057,6 +3183,13 @@ window.JINAN_PAPERS.push({
               "Norway n. 挪威",
               "go well 进展顺利"
             ]
+          },
+          "stemZh": "如果测试继续顺利进行，Aviant 的下一步计划是什么？",
+          "optionsZh": {
+            "A": "把无人机卖给美国的学校。",
+            "B": "在 Värmdö 岛上建新餐厅。",
+            "C": "停止用无人机送餐。",
+            "D": "把这项服务带到挪威的一个地方。"
           }
         },
         {
@@ -3092,6 +3225,13 @@ window.JINAN_PAPERS.push({
               "drone n. 无人机",
               "fast food 快餐"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题可能是什么？",
+          "optionsZh": {
+            "A": "无人机送汉堡",
+            "B": "冬季驾车",
+            "C": "岛上的夏天",
+            "D": "制作快餐"
           }
         }
       ],
@@ -3132,31 +3272,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Everyone needs a to-do list."
+          "text": "Everyone needs a to-do list.",
+          "zh": "每个人都需要一份待办清单。"
         },
         {
           "key": "B",
-          "text": "Just write everything down."
+          "text": "Just write everything down.",
+          "zh": "把所有事情都写下来就行。"
         },
         {
           "key": "C",
-          "text": "Sort your tasks into different types."
+          "text": "Sort your tasks into different types.",
+          "zh": "把你的任务分成不同的类别。"
         },
         {
           "key": "D",
-          "text": "Make sure you can see it very easily!"
+          "text": "Make sure you can see it very easily!",
+          "zh": "一定要确保你能很容易地看到它！"
         },
         {
           "key": "E",
-          "text": "For example, you can write it in your favorite color."
+          "text": "For example, you can write it in your favorite color.",
+          "zh": "比如，你可以用自己最喜欢的颜色来写它。"
         },
         {
           "key": "F",
-          "text": "This makes it easier to do with your tasks one by one."
+          "text": "This makes it easier to do with your tasks one by one.",
+          "zh": "这会让你更容易逐一处理你的任务。"
         },
         {
           "key": "G",
-          "text": "Here are some tips for how to make a good to-do list."
+          "text": "Here are some tips for how to make a good to-do list.",
+          "zh": "下面是一些关于如何制作一份好的待办清单的建议。"
         }
       ],
       "translation": [
@@ -3890,6 +4037,13 @@ window.JINAN_PAPERS.push({
               "hold an activity 举办活动",
               "hear about 听说"
             ]
+          },
+          "stemZh": "第 46 空：Amy：嗨，Ken。我们社区这周六要举办一场打扫公园的活动。______\nKen：是的。你呢？",
+          "optionsZh": {
+            "A": "你听说这件事了吗？",
+            "B": "它几点开始？",
+            "C": "你打算参加吗？",
+            "D": "你能帮忙组织这次活动吗？"
           }
         },
         {
@@ -3925,6 +4079,13 @@ window.JINAN_PAPERS.push({
               "rubbish bag 垃圾袋",
               "Why don't we ...? 我们何不……？"
             ]
+          },
+          "stemZh": "第 47 空：Ken：嗯，我们可能需要手套和垃圾袋。______\nAmy：好主意。我们从家里拿一些吧。",
+          "optionsZh": {
+            "A": "你是在哪里买的它们？",
+            "B": "我们需要多少？",
+            "C": "我们何不把它们带上呢？",
+            "D": "谁能帮我们弄到一些？"
           }
         },
         {
@@ -3960,6 +4121,13 @@ window.JINAN_PAPERS.push({
               "by bike 骑自行车",
               "give sb a lift 让某人搭车"
             ]
+          },
+          "stemZh": "第 48 空：Ken：好的。______\nAmy：哦，我很乐意。\nKen：太好了！这样既环保又健康。",
+          "optionsZh": {
+            "A": "你将怎么去那里？",
+            "B": "你能载我一程吗？",
+            "C": "你想当什么？",
+            "D": "我们骑自行车去那儿好吗？"
           }
         },
         {
@@ -3996,6 +4164,13 @@ window.JINAN_PAPERS.push({
               "meaningful adj. 有意义的",
               "Good for you! 你真棒！"
             ]
+          },
+          "stemZh": "第 49 空：Amy：没错。顺便说一下，如果可以的话，我还打算在那里种一棵树。\nKen：______让我们的社区变得更绿是很有意义的。",
+          "optionsZh": {
+            "A": "你真棒！",
+            "B": "没什么大碍！",
+            "C": "我不同意！",
+            "D": "听起来很累人！"
           }
         },
         {
@@ -4031,6 +4206,13 @@ window.JINAN_PAPERS.push({
               "nature n. 大自然",
               "too ... to ... 太……而不能……"
             ]
+          },
+          "stemZh": "第 50 空：Amy：你会带你妹妹和我们一起去吗？\nKen：会的，她想来。______",
+          "optionsZh": {
+            "A": "她太小了，不能和我们一起去。",
+            "B": "她非常喜欢大自然。",
+            "C": "她这个周末很忙。",
+            "D": "她不喜欢弄脏自己。"
           }
         }
       ],
@@ -4583,6 +4765,13 @@ window.JINAN_PAPERS.push({
               "so conj. 所以",
               "because conj. 因为"
             ]
+          },
+          "stemZh": "第 51 空：奶茶店离市医院很近，______很多护士和医生会进店匆匆喝上一杯。",
+          "optionsZh": {
+            "A": "但是",
+            "B": "所以",
+            "C": "因为",
+            "D": "或者；否则"
           }
         },
         {
@@ -4618,6 +4807,13 @@ window.JINAN_PAPERS.push({
               "cry v. 哭",
               "red adj. 红色的"
             ]
+          },
+          "stemZh": "第 52 空：Lily 看到 Kate 的眼睛是______，好像她刚刚哭过。",
+          "optionsZh": {
+            "A": "蓝色的",
+            "B": "黑色的",
+            "C": "红色的",
+            "D": "棕色的"
           }
         },
         {
@@ -4653,6 +4849,13 @@ window.JINAN_PAPERS.push({
               "hope n. 希望",
               "kind words 善意的话语"
             ]
+          },
+          "stemZh": "第 53 空：“善意的话语能给人一种希望的______。”",
+          "optionsZh": {
+            "A": "块；街区",
+            "B": "感觉；意识",
+            "C": "机会",
+            "D": "日期；约会"
           }
         },
         {
@@ -4688,6 +4891,13 @@ window.JINAN_PAPERS.push({
               "when doing 在做……时",
               "make a drink 做饮品"
             ]
+          },
+          "stemZh": "第 54 空：Lily 想起了姑姑说过的话，______做这杯饮品。",
+          "optionsZh": {
+            "A": "在哪里",
+            "B": "怎样；如何",
+            "C": "谁",
+            "D": "当……时"
           }
         },
         {
@@ -4723,6 +4933,13 @@ window.JINAN_PAPERS.push({
               "keep ... safe 使……安全",
               "message n. 留言"
             ]
+          },
+          "stemZh": "第 55 空：“谢谢你让我们的城市保持______。明天会更温柔。”",
+          "optionsZh": {
+            "A": "安全的",
+            "B": "受欢迎的",
+            "C": "容易的",
+            "D": "富有的"
           }
         },
         {
@@ -4758,6 +4975,13 @@ window.JINAN_PAPERS.push({
               "tiny adj. 极小的",
               "beside prep. 在……旁边"
             ]
+          },
+          "stemZh": "第 56 空：她在文字旁边______了一个小小的、微笑着的太阳。",
+          "optionsZh": {
+            "A": "说话；谈话（talk 的过去式）",
+            "B": "写（write 的过去式）",
+            "C": "画（draw 的过去式）",
+            "D": "微笑（smile 的过去式）"
           }
         },
         {
@@ -4793,6 +5017,13 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "sip n. 一小口"
             ]
+          },
+          "stemZh": "第 57 空：Kate 拿起饮品，______注意到那张便条。",
+          "optionsZh": {
+            "A": "直到……为止",
+            "B": "除……之外",
+            "C": "反对；靠着",
+            "D": "没有；不"
           }
         },
         {
@@ -4828,6 +5059,13 @@ window.JINAN_PAPERS.push({
               "soft smile 温柔的微笑",
               "slowly adv. 慢慢地"
             ]
+          },
+          "stemZh": "第 58 空：Kate 的表情______变了——先是惊讶，然后露出了温柔的微笑。",
+          "optionsZh": {
+            "A": "慢慢地",
+            "B": "当然；确实",
+            "C": "容易地；轻松地",
+            "D": "仔细地；小心地"
           }
         },
         {
@@ -4863,6 +5101,13 @@ window.JINAN_PAPERS.push({
               "make a drink 做饮品",
               "sign v. 签名"
             ]
+          },
+          "stemZh": "第 59 空：“我能和______这杯饮品的女孩说几句话吗？”她问道。",
+          "optionsZh": {
+            "A": "喝（drink 的过去式）",
+            "B": "制作（make 的过去式）",
+            "C": "买（buy 的过去式）",
+            "D": "签名；签署（sign 的过去式）"
           }
         },
         {
@@ -4898,6 +5143,13 @@ window.JINAN_PAPERS.push({
               "a little 有点儿",
               "afraid adj. 害怕的"
             ]
+          },
+          "stemZh": "第 60 空：Lily 走上前去，有点儿______。",
+          "optionsZh": {
+            "A": "严肃的；认真的",
+            "B": "温暖的；热情的",
+            "C": "害怕的",
+            "D": "幽默；幽默感（名词）"
           }
         },
         {
@@ -4933,6 +5185,13 @@ window.JINAN_PAPERS.push({
               "shift n. 轮班",
               "patient n. 病人"
             ]
+          },
+          "stemZh": "第 61 空：你的留言就像一只温暖的手，拉着我______冰冷的水。",
+          "optionsZh": {
+            "A": "从……出来",
+            "B": "达到；直到",
+            "C": "在……对面",
+            "D": "与……一起"
           }
         },
         {
@@ -4968,6 +5227,13 @@ window.JINAN_PAPERS.push({
               "healthcare worker 医护人员",
               "pack up 打包"
             ]
+          },
+          "stemZh": "第 62 空：离开前，Kate 又______两杯饮品，让 Lily 把它们送给接下来进店的医护人员。",
+          "optionsZh": {
+            "A": "依靠；取决于（depend on 的过去式）",
+            "B": "打包；收拾（pack up 的过去式）",
+            "C": "担心（worry about 的过去式）",
+            "D": "为……付钱（pay for 的过去式）"
           }
         },
         {
@@ -5004,6 +5270,13 @@ window.JINAN_PAPERS.push({
               "sweetness n. 甜味",
               "spread v. 扩散"
             ]
+          },
+          "stemZh": "第 63 空：“善良就像珍珠奶茶——你一摇，______就散开了。”",
+          "optionsZh": {
+            "A": "友谊",
+            "B": "自信；信心",
+            "C": "甜味；甜蜜",
+            "D": "混合物"
           }
         },
         {
@@ -5039,6 +5312,13 @@ window.JINAN_PAPERS.push({
               "send out 发出；送出",
               "come back 回来"
             ]
+          },
+          "stemZh": "第 64 空：请相信你传递出去的善意，它______会回到你身边。",
+          "optionsZh": {
+            "A": "经常",
+            "B": "从不",
+            "C": "有时",
+            "D": "总是"
           }
         },
         {
@@ -5074,6 +5354,13 @@ window.JINAN_PAPERS.push({
               "keep doing 一直做",
               "stranger n. 陌生人"
             ]
+          },
+          "stemZh": "第 65 空：那天晚上余下的时间里，Lily 一直在想那张从她手中传到一个陌生人______的便条。",
+          "optionsZh": {
+            "A": "嘴",
+            "B": "心",
+            "C": "耳朵（ear 的复数）",
+            "D": "眼睛（eye 的复数）"
           }
         }
       ],

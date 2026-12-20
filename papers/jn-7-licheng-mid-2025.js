@@ -64,6 +64,13 @@ window.JINAN_PAPERS.push({
               "beside 在……旁边",
               "near the wall 靠墙"
             ]
+          },
+          "stemZh": "Jack 的足球在哪里？",
+          "optionsZh": {
+            "A": "在床上。",
+            "B": "在书桌上。",
+            "C": "在床底下。",
+            "D": "在书桌下面。"
           }
         },
         {
@@ -99,6 +106,13 @@ window.JINAN_PAPERS.push({
               "small 小的",
               "a little big 有点大"
             ]
+          },
+          "stemZh": "Peter 的房间是什么样的？",
+          "optionsZh": {
+            "A": "又新又整洁。",
+            "B": "又大又整洁。",
+            "C": "很大但很旧。",
+            "D": "很小但很整洁。"
           }
         },
         {
@@ -134,6 +148,13 @@ window.JINAN_PAPERS.push({
               "be about 关于",
               "favourite 最喜欢的"
             ]
+          },
+          "stemZh": "Peter 房间里的那幅画是关于什么的？",
+          "optionsZh": {
+            "A": "一个足球。",
+            "B": "他的父亲。",
+            "C": "一部电影。",
+            "D": "一些书。"
           }
         },
         {
@@ -169,6 +190,13 @@ window.JINAN_PAPERS.push({
               "CD 光盘",
               "in front of 在……前面"
             ]
+          },
+          "stemZh": "Mike 的书柜里有什么？",
+          "optionsZh": {
+            "A": "一些包。",
+            "B": "一些光盘。",
+            "C": "一些铅笔。",
+            "D": "一些盒子。"
           }
         },
         {
@@ -204,6 +232,13 @@ window.JINAN_PAPERS.push({
               "talk about 谈论",
               "homework 作业"
             ]
+          },
+          "stemZh": "他们在谈论什么？",
+          "optionsZh": {
+            "A": "他们的房间。",
+            "B": "他们的书柜。",
+            "C": "他们的床。",
+            "D": "他们的家庭作业。"
           }
         }
       ],
@@ -519,6 +554,13 @@ window.JINAN_PAPERS.push({
               "pick some fruit 摘水果",
               "ride a horse 骑马"
             ]
+          },
+          "stemZh": "Smith 先生想带儿子去农场。他们在那里可以做什么？",
+          "optionsZh": {
+            "A": "摘一些花。",
+            "B": "喂猪。",
+            "C": "骑自行车。",
+            "D": "喝一些果汁。"
           }
         },
         {
@@ -554,6 +596,13 @@ window.JINAN_PAPERS.push({
               "a.m. 上午",
               "p.m. 下午"
             ]
+          },
+          "stemZh": "孩子们什么时候可以在农场骑马？",
+          "optionsZh": {
+            "A": "星期六下午 6 点。",
+            "B": "星期日上午 8 点。",
+            "C": "星期六下午 3 点。",
+            "D": "星期日上午 10 点。"
           }
         },
         {
@@ -589,6 +638,13 @@ window.JINAN_PAPERS.push({
               "call sb at… 拨打……号码",
               "more 更多的"
             ]
+          },
+          "stemZh": "如果你想了解更多关于 Rosewood 农场的信息，你应该怎么做？",
+          "optionsZh": {
+            "A": "给农场打电话。",
+            "B": "写一封信。",
+            "C": "发一封电子邮件。",
+            "D": "问你的老师。"
           }
         },
         {
@@ -624,6 +680,13 @@ window.JINAN_PAPERS.push({
               "tip 提示",
               "sport 体育运动"
             ]
+          },
+          "stemZh": "文中没有提到哪一项？",
+          "optionsZh": {
+            "A": "前往的时间。",
+            "B": "可以做的运动。",
+            "C": "可以做的事情。",
+            "D": "需要了解的提示。"
           }
         },
         {
@@ -659,6 +722,13 @@ window.JINAN_PAPERS.push({
               "newspaper 报纸",
               "part 部分；版块"
             ]
+          },
+          "stemZh": "你可能在报纸的哪个版块读到这篇短文？",
+          "optionsZh": {
+            "A": "体育版。",
+            "B": "科学版。",
+            "C": "旅行版。",
+            "D": "艺术版。"
           }
         }
       ],
@@ -908,6 +978,13 @@ window.JINAN_PAPERS.push({
               "journey 旅程",
               "explore 探索"
             ]
+          },
+          "stemZh": "第 1 段的目的是什么？",
+          "optionsZh": {
+            "A": "开始游览。",
+            "B": "开始一段对话。",
+            "C": "展示狮子。",
+            "D": "谈论花园。"
           }
         },
         {
@@ -943,6 +1020,13 @@ window.JINAN_PAPERS.push({
               "across from 在……对面",
               "place 地方；位置"
             ]
+          },
+          "stemZh": "第 2 段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "去动物之家的路线。",
+            "B": "关于不同动物的影片。",
+            "C": "不同动物所在的位置。",
+            "D": "动物之家的开放时间。"
           }
         },
         {
@@ -982,7 +1066,8 @@ window.JINAN_PAPERS.push({
               "across from 在……对面",
               "map 地图"
             ]
-          }
+          },
+          "stemZh": "动物之家的地图是________。"
         },
         {
           "id": "14",
@@ -1017,6 +1102,13 @@ window.JINAN_PAPERS.push({
               "whiteboard 白板",
               "refer to 指代"
             ]
+          },
+          "stemZh": "第 3 段中画线词 \"They\" 指代“________”。",
+          "optionsZh": {
+            "A": "那些动物",
+            "B": "那些规则",
+            "C": "那些游客",
+            "D": "那些熊猫"
           }
         },
         {
@@ -1052,6 +1144,13 @@ window.JINAN_PAPERS.push({
               "be away from 远离",
               "dangerous 危险的"
             ]
+          },
+          "stemZh": "关于这些规则，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "带宠物是可以的。",
+            "B": "不要去看危险的动物。",
+            "C": "我们不能给动物喂食。",
+            "D": "我们需要在参观之后阅读规则。"
           }
         }
       ],
@@ -1497,6 +1596,13 @@ window.JINAN_PAPERS.push({
               "seed 种子",
               "soil 土壤"
             ]
+          },
+          "stemZh": "种子通常需要多少天发芽？",
+          "optionsZh": {
+            "A": "1 天",
+            "B": "3 天",
+            "C": "7 天",
+            "D": "15 天"
           }
         },
         {
@@ -1532,6 +1638,13 @@ window.JINAN_PAPERS.push({
               "root 根",
               "through 穿过；通过"
             ]
+          },
+          "stemZh": "画线词 \"absorb\" 的意思是什么？",
+          "optionsZh": {
+            "A": "来",
+            "B": "告诉；讲述",
+            "C": "学习；学会",
+            "D": "得到；获得"
           }
         },
         {
@@ -1567,7 +1680,8 @@ window.JINAN_PAPERS.push({
               "stem 茎",
               "growth 生长"
             ]
-          }
+          },
+          "stemZh": "向日葵生长的正确顺序是什么？\n① 茎长得更高。\n② 花开始生长。\n③ 种子发芽，破土而出。\n④ 根向下生长。"
         },
         {
           "id": "19",
@@ -1602,6 +1716,13 @@ window.JINAN_PAPERS.push({
               "grow into 长成",
               "useful 有用的"
             ]
+          },
+          "stemZh": "从第 4 段中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "葵花籽非常有用。",
+            "B": "向日葵总是朝着太阳。",
+            "C": "向日葵的叶子能产油。",
+            "D": "向日葵的茎是鸟的食物。"
           }
         },
         {
@@ -1637,6 +1758,13 @@ window.JINAN_PAPERS.push({
               "importance 重要性",
               "title 标题"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "向日葵的一生",
+            "B": "向日葵的种子",
+            "C": "向日葵的重要性",
+            "D": "向日葵的茎"
           }
         }
       ],
@@ -2064,31 +2192,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "They are in the same class."
+          "text": "They are in the same class.",
+          "zh": "他们在同一个班。"
         },
         {
           "key": "B",
-          "text": "I enjoy traveling with my dad."
+          "text": "I enjoy traveling with my dad.",
+          "zh": "我喜欢和爸爸一起旅行。"
         },
         {
           "key": "C",
-          "text": "Here are some students' ideas."
+          "text": "Here are some students' ideas.",
+          "zh": "下面是一些同学的想法。"
         },
         {
           "key": "D",
-          "text": "During school days, I work hard."
+          "text": "During school days, I work hard.",
+          "zh": "上学的日子里，我努力学习。"
         },
         {
           "key": "E",
-          "text": "Chinese food is famous around the world."
+          "text": "Chinese food is famous around the world.",
+          "zh": "中国菜闻名世界。"
         },
         {
           "key": "F",
-          "text": "I also help look after my younger brother."
+          "text": "I also help look after my younger brother.",
+          "zh": "我还会帮忙照顾我的弟弟。"
         },
         {
           "key": "G",
-          "text": "I take photos of them when they talk or work."
+          "text": "I take photos of them when they talk or work.",
+          "zh": "他们聊天或者工作的时候，我会给他们拍照。"
         }
       ],
       "questions": [
@@ -2669,6 +2804,12 @@ window.JINAN_PAPERS.push({
               "school life 校园生活",
               "new 新的"
             ]
+          },
+          "optionsZh": {
+            "A": "你几点上课？",
+            "B": "你的新学校怎么样？",
+            "C": "你觉得美术怎么样？",
+            "D": "你们有几节课？"
           }
         },
         {
@@ -2704,6 +2845,12 @@ window.JINAN_PAPERS.push({
               "great 好极了",
               "tell sb more about sth 多告诉某人一些……"
             ]
+          },
+          "optionsZh": {
+            "A": "希望你能来！",
+            "B": "祝你今天愉快！",
+            "C": "很高兴认识你！",
+            "D": "听到这个消息我很高兴！"
           }
         },
         {
@@ -2739,6 +2886,12 @@ window.JINAN_PAPERS.push({
               "building 建筑物",
               "like … best 最喜欢……"
             ]
+          },
+          "optionsZh": {
+            "A": "你几点去上学？",
+            "B": "学生中心在哪里？",
+            "C": "你最喜欢哪栋楼？",
+            "D": "你为什么喜欢英语？"
           }
         },
         {
@@ -2774,6 +2927,12 @@ window.JINAN_PAPERS.push({
               "all kinds of 各种各样的",
               "behind 在……后面"
             ]
+          },
+          "optionsZh": {
+            "A": "有什么好玩的东西吗？",
+            "B": "学校里有图书馆吗？",
+            "C": "你会打乒乓球吗？",
+            "D": "这是你的体育老师吗？"
           }
         },
         {
@@ -2809,6 +2968,12 @@ window.JINAN_PAPERS.push({
               "Excuse me. 打扰一下。",
               "Good idea. 好主意。"
             ]
+          },
+          "optionsZh": {
+            "A": "再见。",
+            "B": "打扰一下。",
+            "C": "对不起。",
+            "D": "好主意。"
           }
         }
       ],
@@ -3090,6 +3255,13 @@ window.JINAN_PAPERS.push({
               "colour 颜色",
               "white 白色的"
             ]
+          },
+          "stemZh": "第 31 空：他最喜欢的______是白色。",
+          "optionsZh": {
+            "A": "书",
+            "B": "运动",
+            "C": "音乐",
+            "D": "颜色"
           }
         },
         {
@@ -3125,6 +3297,13 @@ window.JINAN_PAPERS.push({
               "go to school 去上学",
               "middle school 中学"
             ]
+          },
+          "stemZh": "第 32 空：今天是星期六，他不______。",
+          "optionsZh": {
+            "A": "去上班",
+            "B": "上床睡觉",
+            "C": "去上学",
+            "D": "去参加聚会"
           }
         },
         {
@@ -3160,6 +3339,13 @@ window.JINAN_PAPERS.push({
               "must 必须；只好",
               "clothes shop 服装店"
             ]
+          },
+          "stemZh": "第 33 空：John 的妈妈工作______，所以他只好和爸爸一起去服装店。",
+          "optionsZh": {
+            "A": "忙的",
+            "B": "有趣的",
+            "C": "著名的",
+            "D": "空闲的；免费的"
           }
         },
         {
@@ -3195,6 +3381,13 @@ window.JINAN_PAPERS.push({
               "buy 买",
               "wear 穿"
             ]
+          },
+          "stemZh": "第 34 空：他们在那里买了白色的______。",
+          "optionsZh": {
+            "A": "帽子",
+            "B": "夹克衫；短上衣",
+            "C": "连衣裙",
+            "D": "（有檐的）帽子"
           }
         },
         {
@@ -3230,6 +3423,13 @@ window.JINAN_PAPERS.push({
               "because 因为",
               "every day 每天"
             ]
+          },
+          "stemZh": "第 35 空：他非常喜欢它，______他想每天都穿着这件夹克去上学。",
+          "optionsZh": {
+            "A": "所以",
+            "B": "但是",
+            "C": "或者；否则",
+            "D": "因为"
           }
         },
         {
@@ -3265,6 +3465,13 @@ window.JINAN_PAPERS.push({
               "ask 问",
               "answer 回答"
             ]
+          },
+          "stemZh": "第 36 空：Alan 问：“______，John？你的夹克看起来很好看啊。”",
+          "optionsZh": {
+            "A": "哪一个",
+            "B": "为什么",
+            "C": "怎样；如何",
+            "D": "在哪里"
           }
         },
         {
@@ -3300,6 +3507,13 @@ window.JINAN_PAPERS.push({
               "nice 好看的",
               "tall 高的"
             ]
+          },
+          "stemZh": "第 37 空：你的夹克看起来很______。",
+          "optionsZh": {
+            "A": "高的",
+            "B": "好的；好看的",
+            "C": "大的",
+            "D": "旧的；老的"
           }
         },
         {
@@ -3335,6 +3549,13 @@ window.JINAN_PAPERS.push({
               "on 在……上",
               "lost 丢失的"
             ]
+          },
+          "stemZh": "第 38 空：我夹克______的一颗纽扣丢了。",
+          "optionsZh": {
+            "A": "在……下面",
+            "B": "在（某地点）；在（某时刻）",
+            "C": "在……里",
+            "D": "在……上"
           }
         },
         {
@@ -3370,6 +3591,13 @@ window.JINAN_PAPERS.push({
               "the same 同样的",
               "lose 丢失"
             ]
+          },
+          "stemZh": "第 39 空：我没法______一模一样的纽扣。",
+          "optionsZh": {
+            "A": "找到",
+            "B": "使用",
+            "C": "遇见；见面",
+            "D": "清洁；打扫"
           }
         },
         {
@@ -3405,6 +3633,13 @@ window.JINAN_PAPERS.push({
               "Why not do sth? 为什么不做某事呢？",
               "happily 高兴地"
             ]
+          },
+          "stemZh": "第 40 空：“这听起来______。”John 高兴地说。",
+          "optionsZh": {
+            "A": "坏的；糟糕的",
+            "B": "无聊的",
+            "C": "好极了；很棒的",
+            "D": "困难的"
           }
         }
       ],

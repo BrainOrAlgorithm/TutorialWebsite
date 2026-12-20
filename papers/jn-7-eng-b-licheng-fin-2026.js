@@ -1082,6 +1082,13 @@ window.JINAN_PAPERS.push({
               "outside adv. 在外面",
               "cloudy adj. 多云的；阴天的"
             ]
+          },
+          "stemZh": "为什么 Lily 感到无聊？",
+          "optionsZh": {
+            "A": "因为她饿了。",
+            "B": "因为外面在下雨。",
+            "C": "因为房间很小。",
+            "D": "因为她没有朋友。"
           }
         },
         {
@@ -1117,6 +1124,13 @@ window.JINAN_PAPERS.push({
               "colour n. 颜色",
               "get it right 把它弄对"
             ]
+          },
+          "stemZh": "Lily 的奶奶帮她做什么？",
+          "optionsZh": {
+            "A": "画彩虹。",
+            "B": "擦窗户。",
+            "C": "许个愿。",
+            "D": "做一个玩具。"
           }
         },
         {
@@ -1152,6 +1166,13 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "drawing n. 图画"
             ]
+          },
+          "stemZh": "Lily 画彩虹花了多长时间？",
+          "optionsZh": {
+            "A": "十分钟。",
+            "B": "十五分钟。",
+            "C": "二十分钟。",
+            "D": "半个小时。"
           }
         },
         {
@@ -1187,6 +1208,13 @@ window.JINAN_PAPERS.push({
               "have fun 玩得开心",
               "after lunch 午饭后"
             ]
+          },
+          "stemZh": "Lily 打算午饭后做什么？",
+          "optionsZh": {
+            "A": "再画一道彩虹。",
+            "B": "帮奶奶做沙拉。",
+            "C": "出去和朋友们一起玩。",
+            "D": "把她的画放进盒子里。"
           }
         },
         {
@@ -1222,6 +1250,13 @@ window.JINAN_PAPERS.push({
               "look out of 向……外看",
               "be happy for sb. 为某人高兴"
             ]
+          },
+          "stemZh": "从短文中我们可以知道什么？",
+          "optionsZh": {
+            "A": "Lily 午饭前踢足球。",
+            "B": "奶奶不喜欢那道彩虹。",
+            "C": "Lily 和她的朋友们一起画彩虹。",
+            "D": "Lily 最后看到了一道真正的彩虹。"
           }
         }
       ],
@@ -1529,6 +1564,13 @@ window.JINAN_PAPERS.push({
               "children n. 孩子们（child 的复数）",
               "lesson n. 课程"
             ]
+          },
+          "stemZh": "谁可以上这些课？",
+          "optionsZh": {
+            "A": "7 岁的 Coco",
+            "B": "10 岁的 Tom",
+            "C": "14 岁的 Lisa",
+            "D": "18 岁的 Mike"
           }
         },
         {
@@ -1564,7 +1606,8 @@ window.JINAN_PAPERS.push({
               "sit-up n. 仰卧起坐",
               "ride a bike 骑自行车"
             ]
-          }
+          },
+          "stemZh": "孩子们可以在这个中心做什么？\n①游泳。②做仰卧起坐。③跑步。④骑自行车。"
         },
         {
           "id": "28",
@@ -1599,6 +1642,13 @@ window.JINAN_PAPERS.push({
               "eating habit 饮食习惯",
               "twice a week 每周两次"
             ]
+          },
+          "stemZh": "Windy 对饮食习惯很感兴趣，所以她可以________去上这类课。",
+          "optionsZh": {
+            "A": "一天一次",
+            "B": "一周两次",
+            "C": "一个月一次",
+            "D": "一年两次"
           }
         },
         {
@@ -1634,7 +1684,8 @@ window.JINAN_PAPERS.push({
               "pay v. 支付",
               "a child 每个孩子"
             ]
-          }
+          },
+          "stemZh": "Eric 和他的兄弟报名参加为期一个月的课程，他们需要支付________。"
         },
         {
           "id": "30",
@@ -1669,6 +1720,13 @@ window.JINAN_PAPERS.push({
               "diary n. 日记",
               "notebook n. 笔记本"
             ]
+          },
+          "stemZh": "我们可以在________中读到这篇短文。",
+          "optionsZh": {
+            "A": "一则通知",
+            "B": "一个故事",
+            "C": "一个笔记本",
+            "D": "一本日记"
           }
         }
       ],
@@ -2069,6 +2127,13 @@ window.JINAN_PAPERS.push({
               "example n. 例子",
               "opinion n. 观点"
             ]
+          },
+          "stemZh": "作者是如何写第 2 段的？",
+          "optionsZh": {
+            "A": "通过展示不同的观点。",
+            "B": "通过讲述小故事。",
+            "C": "通过提出许多问题。",
+            "D": "通过举一些例子。"
           }
         },
         {
@@ -2104,6 +2169,13 @@ window.JINAN_PAPERS.push({
               "dangerous adj. 危险的",
               "keep quiet 保持安静"
             ]
+          },
+          "stemZh": "导盲犬会学习下列哪一项技能？",
+          "optionsZh": {
+            "A": "它们学习在安静的道路上和主人一起快跑。",
+            "B": "它们学习在人群中时发出很大的声音。",
+            "C": "它们学习在日常生活中远离危险。",
+            "D": "它们学习把盲人带到不同的学校。"
           }
         },
         {
@@ -2139,6 +2211,13 @@ window.JINAN_PAPERS.push({
               "by oneself 独自",
               "in front of 在……前面"
             ]
+          },
+          "stemZh": "第 3 段中的 \"They\" 一词指的是什么？",
+          "optionsZh": {
+            "A": "训练师。",
+            "B": "导盲犬。",
+            "C": "盲人。",
+            "D": "家庭。"
           }
         },
         {
@@ -2174,6 +2253,13 @@ window.JINAN_PAPERS.push({
               "helpful adj. 有帮助的",
               "take care of 照顾"
             ]
+          },
+          "stemZh": "作者为什么写这篇短文？",
+          "optionsZh": {
+            "A": "为了让人们在家里多养些小狗。",
+            "B": "为了向读者介绍导盲犬和它们的工作。",
+            "C": "为了教人们如何照顾盲人朋友。",
+            "D": "为了说明动物爱好者的生活有多忙碌。"
           }
         },
         {
@@ -2209,6 +2295,13 @@ window.JINAN_PAPERS.push({
               "volunteer adj. 志愿的",
               "train v. 训练"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "志愿者家庭如何照顾小狗。",
+            "B": "英国各种各样帮助人们的可爱的狗。",
+            "C": "盲人和他们的宠物狗一起进行的有趣活动。",
+            "D": "人们如何训练导盲犬并帮助盲人。"
           }
         }
       ],
@@ -2764,6 +2857,13 @@ window.JINAN_PAPERS.push({
               "again and again 一次又一次",
               "keep doing 一直做"
             ]
+          },
+          "stemZh": "根据短文，什么是“耳虫”（earworm）？",
+          "optionsZh": {
+            "A": "你耳朵里的一种小昆虫。",
+            "B": "一首在你脑海里不停播放的歌。",
+            "C": "一首你擅长唱的歌。",
+            "D": "一个你可以听歌的地方。"
           }
         },
         {
@@ -2799,6 +2899,13 @@ window.JINAN_PAPERS.push({
               "be easy to do 容易做",
               "remember v. 记住"
             ]
+          },
+          "stemZh": "第 3 段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "科学家研究不同种类音乐的方法。",
+            "B": "一些歌容易变成“耳虫”的原因。",
+            "C": "人们可以听到美妙歌曲的地方。",
+            "D": "人们日常生活中音乐声音的变化。"
           }
         },
         {
@@ -2834,6 +2941,13 @@ window.JINAN_PAPERS.push({
               "appear v. 出现",
               "by itself 自行"
             ]
+          },
+          "stemZh": "最后一段中画线词 \"disappear\" 是什么意思？",
+          "optionsZh": {
+            "A": "离开；消失",
+            "B": "出来；出现",
+            "C": "准备好",
+            "D": "长大；变大"
           }
         },
         {
@@ -2869,6 +2983,13 @@ window.JINAN_PAPERS.push({
               "stop ... from doing 阻止……做",
               "memory n. 记忆"
             ]
+          },
+          "stemZh": "下列哪一项能帮助人们阻止“耳虫”？",
+          "optionsZh": {
+            "A": "每一天都唱老歌。",
+            "B": "试着吃任何你喜欢的东西。",
+            "C": "去那些有他们旧日回忆的地方。",
+            "D": "把同一首歌听很多遍。"
           }
         },
         {
@@ -2904,6 +3025,13 @@ window.JINAN_PAPERS.push({
               "each other 互相",
               "pass down 传递；传下去"
             ]
+          },
+          "stemZh": "从整篇短文中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "科学家们已经知道“耳虫”为什么会出现。",
+            "B": "声音固定不变的慢歌总是会变成“耳虫”。",
+            "C": "早期人类用歌曲传递有用的信息。",
+            "D": "人们必须做点什么，才能让“耳虫”快速消失。"
           }
         }
       ],
@@ -2946,31 +3074,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "So sharing online does not take much time."
+          "text": "So sharing online does not take much time.",
+          "zh": "所以在网上分享并不会花费太多时间。"
         },
         {
           "key": "B",
-          "text": "These small acts show cultural beauty."
+          "text": "These small acts show cultural beauty.",
+          "zh": "这些小小的举动展现了文化之美。"
         },
         {
           "key": "C",
-          "text": "Respecting each other brings people closer."
+          "text": "Respecting each other brings people closer.",
+          "zh": "相互尊重能让人们走得更近。"
         },
         {
           "key": "D",
-          "text": "We should stay away from all other cultures."
+          "text": "We should stay away from all other cultures.",
+          "zh": "我们应该远离所有其他文化。"
         },
         {
           "key": "E",
-          "text": "We can write down important cultural points."
+          "text": "We can write down important cultural points.",
+          "zh": "我们可以把重要的文化知识点记下来。"
         },
         {
           "key": "F",
-          "text": "This wrong idea makes students not want to have a try."
+          "text": "This wrong idea makes students not want to have a try.",
+          "zh": "这种错误的想法让学生们不想去尝试。"
         },
         {
           "key": "G",
-          "text": "Foreign young people don't like cultural shows."
+          "text": "Foreign young people don't like cultural shows.",
+          "zh": "外国年轻人不喜欢文化表演。"
         }
       ],
       "translation": [
@@ -3798,6 +3933,13 @@ window.JINAN_PAPERS.push({
               "Is that ...? 你是……吗？（电话用语）",
               "speak v. 说话"
             ]
+          },
+          "stemZh": "补全第 46 处对话：A：你好，我是 Tom。______",
+          "optionsZh": {
+            "A": "那边的那个男孩是谁？",
+            "B": "你来自哪里？",
+            "C": "你是 Bob 吗？",
+            "D": "你来自中国吗？"
           }
         },
         {
@@ -3833,6 +3975,13 @@ window.JINAN_PAPERS.push({
               "ride – rode 骑",
               "horse n. 马"
             ]
+          },
+          "stemZh": "补全第 47 处对话：A：听起来不错。______",
+          "optionsZh": {
+            "A": "你骑自行车了吗？",
+            "B": "你妈妈骑马了吗？",
+            "C": "你会爬山吗？",
+            "D": "你想要一辆自行车吗？"
           }
         },
         {
@@ -3868,6 +4017,13 @@ window.JINAN_PAPERS.push({
               "warm adj. 温暖的",
               "indoors adv. 在室内"
             ]
+          },
+          "stemZh": "补全第 48 处对话：A：哇，太酷了！还有，______",
+          "optionsZh": {
+            "A": "你最喜欢什么食物？",
+            "B": "你什么时候回家？",
+            "C": "那里的天气怎么样？",
+            "D": "农场在哪里？"
           }
         },
         {
@@ -3903,6 +4059,13 @@ window.JINAN_PAPERS.push({
               "pick v. 采摘",
               "fresh adj. 新鲜的"
             ]
+          },
+          "stemZh": "补全第 49 处对话：B：有。______他总是摘新鲜水果给我们做沙拉。",
+          "optionsZh": {
+            "A": "农场离这儿很远。",
+            "B": "我妈妈在商店里买水果。",
+            "C": "我不喜欢水果。",
+            "D": "我叔叔经营着一个大果园。"
           }
         },
         {
@@ -3938,6 +4101,13 @@ window.JINAN_PAPERS.push({
               "Talk to you later. 回头再聊",
               "You're welcome. 不客气"
             ]
+          },
+          "stemZh": "补全第 50 处对话：A：太好了。______回头再聊。",
+          "optionsZh": {
+            "A": "不客气。",
+            "B": "好好享受你的时光。",
+            "C": "别待太久。",
+            "D": "早点回来。"
           }
         }
       ],
@@ -4386,6 +4556,13 @@ window.JINAN_PAPERS.push({
               "until conj. 直到",
               "dying adj. 快要死的"
             ]
+          },
+          "stemZh": "第 51 空：它飞呀飞，直到它______看到一朵快要枯死的小花……",
+          "optionsZh": {
+            "A": "突然",
+            "B": "真正地；确实",
+            "C": "终于；最后",
+            "D": "几乎不"
           }
         },
         {
@@ -4421,6 +4598,13 @@ window.JINAN_PAPERS.push({
               "smile n. 微笑",
               "worry n. 担心"
             ]
+          },
+          "stemZh": "第 52 空：……一朵快要枯死的小花，它的脸上满是______。",
+          "optionsZh": {
+            "A": "担心；忧虑",
+            "B": "微笑；笑容",
+            "C": "运气",
+            "D": "浪费；废物"
           }
         },
         {
@@ -4456,6 +4640,13 @@ window.JINAN_PAPERS.push({
               "die v. 死",
               "still adv. 仍然"
             ]
+          },
+          "stemZh": "第 53 空：小鸟不知道______，就问小花……",
+          "optionsZh": {
+            "A": "什么",
+            "B": "谁",
+            "C": "为什么",
+            "D": "在哪里"
           }
         },
         {
@@ -4491,6 +4682,13 @@ window.JINAN_PAPERS.push({
               "come true 实现",
               "bear fruit 结果实"
             ]
+          },
+          "stemZh": "第 54 空：“因为我的______就要实现了。”小花说。",
+          "optionsZh": {
+            "A": "计划",
+            "B": "生命；生活",
+            "C": "问题",
+            "D": "梦想"
           }
         },
         {
@@ -4526,6 +4724,13 @@ window.JINAN_PAPERS.push({
               "know v. 知道；明白",
               "realize v. 意识到；领悟"
             ]
+          },
+          "stemZh": "第 55 空：这时，小鸟______了——幸福是心中的______。",
+          "optionsZh": {
+            "A": "明白；看见（see 的第三人称单数形式）",
+            "B": "听见（hear 的第三人称单数形式）",
+            "C": "品尝；尝起来（taste 的第三人称单数形式）",
+            "D": "观看；注视（watch 的第三人称单数形式）"
           }
         },
         {
@@ -4561,6 +4766,13 @@ window.JINAN_PAPERS.push({
               "heart n. 心",
               "sweet adj. 甜的"
             ]
+          },
+          "stemZh": "第 56 空：……幸福是心中的______。",
+          "optionsZh": {
+            "A": "故事",
+            "B": "规则；规矩",
+            "C": "希望",
+            "D": "运气"
           }
         },
         {
@@ -4596,6 +4808,13 @@ window.JINAN_PAPERS.push({
               "lame adj. 瘸的",
               "get home 到家"
             ]
+          },
+          "stemZh": "第 57 空：……看到一只瘸腿的鸭子______一只小鸭子回家。",
+          "optionsZh": {
+            "A": "帮助",
+            "B": "丢失；失去",
+            "C": "咬",
+            "D": "玩；玩耍"
           }
         },
         {
@@ -4631,6 +4850,13 @@ window.JINAN_PAPERS.push({
               "although conj. 虽然",
               "smiling adj. 微笑的"
             ]
+          },
+          "stemZh": "第 58 空：虽然它的腿______，它却面带笑容。",
+          "optionsZh": {
+            "A": "错误的；有毛病的",
+            "B": "胖的",
+            "C": "瘦的；薄的",
+            "D": "受伤的"
           }
         },
         {
@@ -4666,6 +4892,13 @@ window.JINAN_PAPERS.push({
               "climb up 爬上",
               "wall n. 墙"
             ]
+          },
+          "stemZh": "第 59 空：……突然看到一只蜘蛛正往______上爬。",
+          "optionsZh": {
+            "A": "小山；山丘",
+            "B": "树",
+            "C": "墙",
+            "D": "椅子"
           }
         },
         {
@@ -4701,6 +4934,13 @@ window.JINAN_PAPERS.push({
               "fall off 从……掉下",
               "halfway adv. 在中途"
             ]
+          },
+          "stemZh": "第 60 空：蜘蛛爬到一半就从墙上掉了下来，但它又接着______，结果又掉了下来。",
+          "optionsZh": {
+            "A": "爬；攀登（climb 的 -ing 形式）",
+            "B": "跑（run 的 -ing 形式）",
+            "C": "走；步行（walk 的 -ing 形式）",
+            "D": "飞（fly 的 -ing 形式）"
           }
         },
         {
@@ -4736,6 +4976,13 @@ window.JINAN_PAPERS.push({
               "even so 即便如此",
               "stay up 熬夜"
             ]
+          },
+          "stemZh": "第 61 空：即便如此，蜘蛛也没有______。",
+          "optionsZh": {
+            "A": "开始从事；占用",
+            "B": "放弃",
+            "C": "熬夜；不睡觉",
+            "D": "建立；设立"
           }
         },
         {
@@ -4771,6 +5018,13 @@ window.JINAN_PAPERS.push({
               "sadness n. 悲伤",
               "in surprise 惊讶地"
             ]
+          },
+          "stemZh": "第 62 空：……为什么你的脸上是______而不是悲伤呢？",
+          "optionsZh": {
+            "A": "损失；丧失",
+            "B": "疼痛；痛苦",
+            "C": "快乐；幸福",
+            "D": "善良；好意"
           }
         },
         {
@@ -4806,6 +5060,13 @@ window.JINAN_PAPERS.push({
               "stop doing 停止做",
               "be able to do 能够做"
             ]
+          },
+          "stemZh": "第 63 空：“只要我永不______尝试，我就能爬上去。",
+          "optionsZh": {
+            "A": "保持；坚持",
+            "B": "忘记",
+            "C": "喜爱；享受",
+            "D": "停止"
           }
         },
         {
@@ -4841,6 +5102,13 @@ window.JINAN_PAPERS.push({
               "although conj. 虽然",
               "keep trying 不断尝试"
             ]
+          },
+          "stemZh": "第 64 空：______我一直在尝试，我很快乐。”蜘蛛说。",
+          "optionsZh": {
+            "A": "虽然；尽管",
+            "B": "因为",
+            "C": "和；而且",
+            "D": "但是"
           }
         },
         {
@@ -4876,6 +5144,13 @@ window.JINAN_PAPERS.push({
               "not ... any more 不再",
               "truth n. 真相"
             ]
+          },
+          "stemZh": "第 65 空：所以小鸟不再______幸福了，因为它已经明白了真相……",
+          "optionsZh": {
+            "A": "碰头；会面（meet up 的第三人称单数形式）",
+            "B": "寻找（look for 的第三人称单数形式）",
+            "C": "闲逛；常待在某处（hang out 的第三人称单数形式）",
+            "D": "追赶；追求（run after 的第三人称单数形式）"
           }
         }
       ],

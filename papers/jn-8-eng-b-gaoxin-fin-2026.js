@@ -1037,6 +1037,13 @@ window.JINAN_PAPERS.push({
               "organize v. 组织",
               "meal n. 一餐；饭菜"
             ]
+          },
+          "stemZh": "下列哪一项没有作为志愿者的职责被提到？",
+          "optionsZh": {
+            "A": "和老人聊天。",
+            "B": "帮助老人阅读。",
+            "C": "给老人做饭。",
+            "D": "组织小型活动。"
           }
         },
         {
@@ -1072,6 +1079,13 @@ window.JINAN_PAPERS.push({
               "a time 每次",
               "certificate n. 证书"
             ]
+          },
+          "stemZh": "志愿者每次至少需要工作多长时间？",
+          "optionsZh": {
+            "A": "1 小时。",
+            "B": "2 小时。",
+            "C": "3 小时。",
+            "D": "4 小时。"
           }
         },
         {
@@ -1108,6 +1122,13 @@ window.JINAN_PAPERS.push({
               "junior high student 初中生",
               "primary school 小学"
             ]
+          },
+          "stemZh": "谁可以成为该中心的志愿者？",
+          "optionsZh": {
+            "A": "一名 10 岁的小学生。",
+            "B": "一个对老人没有耐心的人。",
+            "C": "一名周末没有空闲的忙碌上班族。",
+            "D": "一名待人友好的 15 岁初中生。"
           }
         },
         {
@@ -1143,6 +1164,13 @@ window.JINAN_PAPERS.push({
               "send an email to 给……发电子邮件",
               "in person 亲自"
             ]
+          },
+          "stemZh": "我们如何申请这份志愿工作？",
+          "optionsZh": {
+            "A": "通过给李女士写信。",
+            "B": "通过打电话或发电子邮件。",
+            "C": "通过亲自去该中心。",
+            "D": "通过在网上填表。"
           }
         },
         {
@@ -1179,6 +1207,13 @@ window.JINAN_PAPERS.push({
               "guidebook n. 旅游指南",
               "deadline n. 截止日期"
             ]
+          },
+          "stemZh": "这篇短文可能选自哪里？",
+          "optionsZh": {
+            "A": "一张明信片",
+            "B": "一本科学书",
+            "C": "一块布告栏",
+            "D": "一本旅游指南"
           }
         }
       ],
@@ -1638,6 +1673,13 @@ window.JINAN_PAPERS.push({
               "failure n. 失败；失败者",
               "show one's face 露面"
             ]
+          },
+          "stemZh": "收到考试成绩后，Stella 感觉如何？",
+          "optionsZh": {
+            "A": "她为自己的努力感到自豪。",
+            "B": "她伤心欲绝，觉得自己是个失败者。",
+            "C": "她决定转学。",
+            "D": "她和朋友们一起庆祝。"
           }
         },
         {
@@ -1674,6 +1716,13 @@ window.JINAN_PAPERS.push({
               "rejection n. 拒绝",
               "publish v. 出版"
             ]
+          },
+          "stemZh": "通过阅读有关 J. K. 罗琳的书，Stella 了解到了什么？",
+          "optionsZh": {
+            "A": "罗琳一下子就出名了。",
+            "B": "罗琳几乎从未经历过失败。",
+            "C": "罗琳在成功之前遭遇过多次拒绝。",
+            "D": "罗琳在第一次被拒后就放弃了写作。"
           }
         },
         {
@@ -1710,7 +1759,8 @@ window.JINAN_PAPERS.push({
               "set goals 设定目标",
               "take a break 休息一下"
             ]
-          }
+          },
+          "stemZh": "Stella 做了什么来提升自己？\n① 向老师寻求更多帮助。\n② 改变了自己的学习习惯。\n③ 暂时放下学业，休息了一阵。\n④ 设定了小而容易实现的目标。"
         },
         {
           "id": "29",
@@ -1746,6 +1796,13 @@ window.JINAN_PAPERS.push({
               "resilience n. 韧性",
               "self-doubt n. 自我怀疑"
             ]
+          },
+          "stemZh": "Stella 对失败的态度是如何变化的？",
+          "optionsZh": {
+            "A": "从害怕到躲藏。",
+            "B": "从接受到愤怒。",
+            "C": "从骄傲到自我怀疑。",
+            "D": "从失望到拥有韧性。"
           }
         },
         {
@@ -1781,6 +1838,13 @@ window.JINAN_PAPERS.push({
               "journey n. 旅程；历程",
               "success n. 成功"
             ]
+          },
+          "stemZh": "哪一项是这篇短文合适的标题？",
+          "optionsZh": {
+            "A": "一场糟糕的考试",
+            "B": "失败是成功的一部分",
+            "C": "一位伟大的作家",
+            "D": "如何提高成绩"
           }
         }
       ],
@@ -2306,6 +2370,13 @@ window.JINAN_PAPERS.push({
               "certain adj. 某些",
               "miss v. 错过；漏掉"
             ]
+          },
+          "stemZh": "在忙碌的生活中，我们通常会怎样？",
+          "optionsZh": {
+            "A": "我们只关注某些事情。",
+            "B": "我们会完整地倾听别人说话。",
+            "C": "我们总是表现出极大的尊重。",
+            "D": "我们经常练习积极倾听。"
           }
         },
         {
@@ -2341,6 +2412,13 @@ window.JINAN_PAPERS.push({
               "clear one's mind 清空头脑",
               "attention n. 注意力"
             ]
+          },
+          "stemZh": "把全部注意力放在说话者身上的第一步是什么？",
+          "optionsZh": {
+            "A": "一直点头和微笑。",
+            "B": "仔细计划你接下来要说的话。",
+            "C": "忘掉手机，全神贯注。",
+            "D": "留意他们的肢体语言。"
           }
         },
         {
@@ -2376,7 +2454,8 @@ window.JINAN_PAPERS.push({
               "vocal adj. 声音的",
               "research n. 研究"
             ]
-          }
+          },
+          "stemZh": "面对面交流中有多少来自字词本身？"
         },
         {
           "id": "34",
@@ -2411,6 +2490,13 @@ window.JINAN_PAPERS.push({
               "most n. 大部分",
               "share v. 分享"
             ]
+          },
+          "stemZh": "从短文中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "积极倾听只需要关注人们所说的话。",
+            "B": "非口头交流占了谈话的大部分。",
+            "C": "查看手机有助于你成为更好的倾听者。",
+            "D": "积极倾听会让别人和你分享得更少。"
           }
         },
         {
@@ -2447,6 +2533,13 @@ window.JINAN_PAPERS.push({
               "prove v. 证明",
               "compare v. 比较"
             ]
+          },
+          "stemZh": "作者写这篇短文的主要目的是什么？",
+          "optionsZh": {
+            "A": "为了说明不好好倾听为什么不好。",
+            "B": "为了介绍积极倾听及其练习方法。",
+            "C": "为了证明非口头交流很重要。",
+            "D": "为了比较不同类型的交流。"
           }
         }
       ],
@@ -2997,6 +3090,13 @@ window.JINAN_PAPERS.push({
               "advice n. 建议",
               "initiative n. 主动性"
             ]
+          },
+          "stemZh": "在会议上，美国的合作伙伴为什么会称赞你？",
+          "optionsZh": {
+            "A": "因为你保持沉默。",
+            "B": "因为你之后私下谈。",
+            "C": "因为你提出直接的建议。",
+            "D": "因为你待人友好。"
           }
         },
         {
@@ -3033,6 +3133,13 @@ window.JINAN_PAPERS.push({
               "notice v. 注意到",
               "publicly adv. 当众；公开地"
             ]
+          },
+          "stemZh": "当有人走路时鞋上拖着卫生纸，中国人会怎么做？",
+          "optionsZh": {
+            "A": "悄悄地嘲笑他。",
+            "B": "让他注意到这个问题。",
+            "C": "立刻告诉他实情。",
+            "D": "当众帮他把纸取下来。"
           }
         },
         {
@@ -3069,7 +3176,8 @@ window.JINAN_PAPERS.push({
               "in comparison 相比之下",
               "directness n. 直率"
             ]
-          }
+          },
+          "stemZh": "第 2 段中的 individualism 是什么意思？"
         },
         {
           "id": "39",
@@ -3105,6 +3213,13 @@ window.JINAN_PAPERS.push({
               "rude adj. 无礼的",
               "useless adj. 无用的"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "中国人重视当众的坦诚。",
+            "B": "西方人接受直接的意见。",
+            "C": "给美国老板提建议是不礼貌的。",
+            "D": "保全面子在日常生活中毫无用处。"
           }
         },
         {
@@ -3140,6 +3255,13 @@ window.JINAN_PAPERS.push({
               "behave v. 表现；举止",
               "confusion n. 困惑"
             ]
+          },
+          "stemZh": "这篇短文的主旨大意是什么？",
+          "optionsZh": {
+            "A": "不同文化中的“保全面子”。",
+            "B": "西方人为什么喜欢直率。",
+            "C": "在美国的会议上如何表现。",
+            "D": "西方人对中国规矩的困惑。"
           }
         }
       ],
@@ -3182,31 +3304,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "After two days, they lose interest."
+          "text": "After two days, they lose interest.",
+          "zh": "两天之后，他们就失去了兴趣。"
         },
         {
           "key": "B",
-          "text": "Choose the right classic for yourself."
+          "text": "Choose the right classic for yourself.",
+          "zh": "为自己选择合适的经典名著。"
         },
         {
           "key": "C",
-          "text": "You should only choose short classics as a beginner."
+          "text": "You should only choose short classics as a beginner.",
+          "zh": "作为初学者，你应该只选篇幅短的经典名著。"
         },
         {
           "key": "D",
-          "text": "Stay hopeful, and read classics with a strong love."
+          "text": "Stay hopeful, and read classics with a strong love.",
+          "zh": "保持希望，带着强烈的热爱去读经典名著吧。"
         },
         {
           "key": "E",
-          "text": "So reading shorter classics can make you feel hopeful."
+          "text": "So reading shorter classics can make you feel hopeful.",
+          "zh": "所以，读篇幅较短的经典名著能让你充满希望。"
         },
         {
           "key": "F",
-          "text": "But classics have useful information for your thinking."
+          "text": "But classics have useful information for your thinking.",
+          "zh": "但经典名著里有对你的思考有益的信息。"
         },
         {
           "key": "G",
-          "text": "Starting with classics is the best way to become a reader."
+          "text": "Starting with classics is the best way to become a reader.",
+          "zh": "从经典名著开始读是成为读者的最好方式。"
         }
       ],
       "translation": [
@@ -3941,6 +4070,12 @@ window.JINAN_PAPERS.push({
               "volunteer v. 做志愿者",
               "museum n. 博物馆"
             ]
+          },
+          "optionsZh": {
+            "A": "你是怎么去博物馆的？",
+            "B": "你最近去哪儿了？",
+            "C": "你周末做什么？",
+            "D": "你以前参观过博物馆吗？"
           }
         },
         {
@@ -3976,6 +4111,12 @@ window.JINAN_PAPERS.push({
               "ancient adj. 古代的",
               "treasure n. 珍宝"
             ]
+          },
+          "optionsZh": {
+            "A": "它非常令人惊叹。",
+            "B": "那真的很无聊。",
+            "C": "它看起来相当小。",
+            "D": "我并不怎么喜欢它。"
           }
         },
         {
@@ -4011,6 +4152,12 @@ window.JINAN_PAPERS.push({
               "relic n. 文物",
               "show n. 展览；展示"
             ]
+          },
+          "optionsZh": {
+            "A": "我对这个博物馆一无所知。",
+            "B": "新展览很受欢迎。",
+            "C": "有一个关于山东历史的展览。",
+            "D": "参观者不喜欢这个展览。"
           }
         },
         {
@@ -4046,6 +4193,12 @@ window.JINAN_PAPERS.push({
               "politely adv. 礼貌地",
               "experience n. 经历"
             ]
+          },
+          "optionsZh": {
+            "A": "她为什么去山东？",
+            "B": "你觉得它怎么样？",
+            "C": "你在学校学习努力吗？",
+            "D": "你在那里学到很多东西吗？"
           }
         },
         {
@@ -4081,6 +4234,12 @@ window.JINAN_PAPERS.push({
               "exhibit n. 展品",
               "sometime adv. 某个时候"
             ]
+          },
+          "optionsZh": {
+            "A": "我会给你介绍更多的展品。",
+            "B": "你不应该来博物馆。",
+            "C": "志愿者每天都很忙。",
+            "D": "博物馆不久就要关门了。"
           }
         }
       ],
@@ -4607,6 +4766,13 @@ window.JINAN_PAPERS.push({
               "king n. 国王",
               "organization n. 组织"
             ]
+          },
+          "stemZh": "第 51 空：很久以前，在赵______，有一位热心肠的国王。",
+          "optionsZh": {
+            "A": "图书馆",
+            "B": "街区；邻里",
+            "C": "国家；（古代的）诸侯国",
+            "D": "组织；机构"
           }
         },
         {
@@ -4642,6 +4808,13 @@ window.JINAN_PAPERS.push({
               "common adj. 普通的；常见的",
               "hidden adj. 隐藏的"
             ]
+          },
+          "stemZh": "第 52 空：他一直非常关心他的______百姓。",
+          "optionsZh": {
+            "A": "幸运的",
+            "B": "普通的",
+            "C": "隐藏的；隐蔽的",
+            "D": "年老的"
           }
         },
         {
@@ -4678,6 +4851,13 @@ window.JINAN_PAPERS.push({
               "thunder n. 雷声",
               "talent n. 天赋"
             ]
+          },
+          "stemZh": "第 53 空：每个人都因为低______而瑟瑟发抖。",
+          "optionsZh": {
+            "A": "温度；气温",
+            "B": "雷；雷声",
+            "C": "天赋；才能",
+            "D": "标准"
           }
         },
         {
@@ -4713,6 +4893,13 @@ window.JINAN_PAPERS.push({
               "palace n. 宫殿",
               "put on 穿上"
             ]
+          },
+          "stemZh": "第 54 空：……赵王穿上暖和的衣服，在宫殿里的炉火旁给______取暖。",
+          "optionsZh": {
+            "A": "它自己",
+            "B": "他自己",
+            "C": "他（宾格）",
+            "D": "它"
           }
         },
         {
@@ -4748,6 +4935,13 @@ window.JINAN_PAPERS.push({
               "common people 平民百姓",
               "get through 度过"
             ]
+          },
+          "stemZh": "第 55 空：普通百姓一定正受着______更加寒冷的天气之苦。",
+          "optionsZh": {
+            "A": "被；通过；在……旁边",
+            "B": "穿过；通过",
+            "C": "在……里",
+            "D": "从；来自"
           }
         },
         {
@@ -4783,6 +4977,13 @@ window.JINAN_PAPERS.push({
               "remember doing 记得做过",
               "consider v. 考虑"
             ]
+          },
+          "stemZh": "第 56 空：他______想着如何帮助百姓度过寒冷的冬天。",
+          "optionsZh": {
+            "A": "保持；一直（keep 的过去式）",
+            "B": "记得（remember 的过去式）",
+            "C": "喜欢；享受（enjoy 的过去式）",
+            "D": "考虑（consider 的过去式）"
           }
         },
         {
@@ -4819,6 +5020,13 @@ window.JINAN_PAPERS.push({
               "suggestion n. 建议",
               "in trouble 处于困境"
             ]
+          },
+          "stemZh": "第 57 空：很快，国王做了一个______，要帮助那些陷入困境的百姓。",
+          "optionsZh": {
+            "A": "节目；项目",
+            "B": "解决办法",
+            "C": "决定",
+            "D": "建议"
           }
         },
         {
@@ -4854,6 +5062,13 @@ window.JINAN_PAPERS.push({
               "soldier n. 士兵",
               "necessary adj. 必要的"
             ]
+          },
+          "stemZh": "第 58 空：他______士兵们准备好一切必需的物品，并立刻出发。",
+          "optionsZh": {
+            "A": "锁（lock 的过去式）",
+            "B": "打电话；按铃（ring 的过去式）",
+            "C": "拒绝（refuse 的过去式）",
+            "D": "命令（order 的过去式）"
           }
         },
         {
@@ -4889,6 +5104,13 @@ window.JINAN_PAPERS.push({
               "touched adj. 感动的",
               "correctly adv. 正确地"
             ]
+          },
+          "stemZh": "第 59 空：……他们______被感动了。",
+          "optionsZh": {
+            "A": "正确地",
+            "B": "非常；极大地",
+            "C": "不同地",
+            "D": "最后"
           }
         },
         {
@@ -4924,6 +5146,13 @@ window.JINAN_PAPERS.push({
               "praise v. 称赞",
               "the other （两者中的）另一个"
             ]
+          },
+          "stemZh": "第 60 空：他们一个接______地称赞国王：“我们的国王真好啊！……”",
+          "optionsZh": {
+            "A": "其他的；别的",
+            "B": "（两者中的）另一个",
+            "C": "其他人；其他的（复数）",
+            "D": "又一；另一个"
           }
         },
         {
@@ -4959,6 +5188,13 @@ window.JINAN_PAPERS.push({
               "warmly adv. 热情地",
               "unfortunately adv. 不幸地"
             ]
+          },
+          "stemZh": "第 61 空：当我们处于最困难的时期、______需要帮助时，他给了我们希望。",
+          "optionsZh": {
+            "A": "热情地；温暖地",
+            "B": "最近",
+            "C": "非常；严重地",
+            "D": "不幸地"
           }
         },
         {
@@ -4995,6 +5231,13 @@ window.JINAN_PAPERS.push({
               "summary n. 总结",
               "teamwork n. 团队合作"
             ]
+          },
+          "stemZh": "第 62 空：人们用它来形容及时给予他人支持的______……",
+          "optionsZh": {
+            "A": "好奇心",
+            "B": "行为",
+            "C": "总结；概要",
+            "D": "团队合作"
           }
         },
         {
@@ -5031,6 +5274,13 @@ window.JINAN_PAPERS.push({
               "steal v. 偷",
               "firewood n. 柴火"
             ]
+          },
+          "stemZh": "第 63 空：……就像在寒冷的冬日雪天里______柴火一样。",
+          "optionsZh": {
+            "A": "送（send 的 -ing 形式）",
+            "B": "收到（receive 的 -ing 形式）",
+            "C": "偷（steal 的 -ing 形式）",
+            "D": "拒绝（refuse 的 -ing 形式）"
           }
         },
         {
@@ -5066,6 +5316,13 @@ window.JINAN_PAPERS.push({
               "meet difficulties 遇到困难",
               "try one's best 尽最大努力"
             ]
+          },
+          "stemZh": "第 64 空：______别人遇到困难，我们应该尽最大努力给予他们______……",
+          "optionsZh": {
+            "A": "无论何时；每当",
+            "B": "无论什么",
+            "C": "无论谁",
+            "D": "无论如何；然而"
           }
         },
         {
@@ -5102,6 +5359,13 @@ window.JINAN_PAPERS.push({
               "description n. 描述",
               "knowledge n. 知识"
             ]
+          },
+          "stemZh": "第 65 空：……我们应该尽最大努力给予他们______，在生活中做一个善良、乐于助人的人。",
+          "optionsZh": {
+            "A": "惩罚",
+            "B": "描述",
+            "C": "知识",
+            "D": "手；帮助"
           }
         }
       ],

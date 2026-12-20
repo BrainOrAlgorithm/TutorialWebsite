@@ -1202,6 +1202,13 @@ window.JINAN_PAPERS.push({
               "skill n. 技能",
               "in trouble 处于困境中"
             ]
+          },
+          "stemZh": "作者在短文中提到了几种技能？",
+          "optionsZh": {
+            "A": "两种。",
+            "B": "三种。",
+            "C": "四种。",
+            "D": "五种。"
           }
         },
         {
@@ -1237,6 +1244,13 @@ window.JINAN_PAPERS.push({
               "hit back 还击",
               "go after 追赶"
             ]
+          },
+          "stemZh": "当鲨鱼攻击你时，你应该怎么做？",
+          "optionsZh": {
+            "A": "大声呼救。",
+            "B": "击打它的眼睛。",
+            "C": "保持冷静。",
+            "D": "游走。"
           }
         },
         {
@@ -1272,6 +1286,13 @@ window.JINAN_PAPERS.push({
               "run away 逃跑",
               "play dead 装死"
             ]
+          },
+          "stemZh": "当你和熊面对面遇上时，你不能______。",
+          "optionsZh": {
+            "A": "躺下",
+            "B": "装死",
+            "C": "保持冷静",
+            "D": "逃跑"
           }
         },
         {
@@ -1307,6 +1328,13 @@ window.JINAN_PAPERS.push({
               "keep ... still 使……保持不动",
               "open ground 空旷的地方"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是不正确的？",
+          "optionsZh": {
+            "A": "暴风雨来临时，要远离空旷的地方。",
+            "B": "为了远离鲨鱼，不要游得太远。",
+            "C": "当你的汽车落入水中时，先设法打开车窗。",
+            "D": "如果蛇咬了你，要赶快跑去医院。"
           }
         },
         {
@@ -1342,6 +1370,13 @@ window.JINAN_PAPERS.push({
               "accident n. 意外；事故",
               "be ready 做好准备"
             ]
+          },
+          "stemZh": "这篇短文最可能出自______。",
+          "optionsZh": {
+            "A": "一本科学杂志",
+            "B": "一本生存指南",
+            "C": "一本关于动物的书",
+            "D": "一本故事书"
           }
         }
       ],
@@ -1848,6 +1883,13 @@ window.JINAN_PAPERS.push({
               "host v. 招待",
               "stressed adj. 有压力的"
             ]
+          },
+          "stemZh": "起初父亲很容易发火，是因为______。",
+          "optionsZh": {
+            "A": "他失业好几个月了",
+            "B": "他无法满足家里的需要",
+            "C": "他因为许多事情感到压力很大",
+            "D": "他和儿子相处得不好"
           }
         },
         {
@@ -1883,6 +1925,13 @@ window.JINAN_PAPERS.push({
               "without a word 一言不发",
               "argue with 和……争吵"
             ]
+          },
+          "stemZh": "起初父亲是如何回应儿子的？",
+          "optionsZh": {
+            "A": "他高兴地帮助了他。",
+            "B": "他把男孩打发走了。",
+            "C": "他和他争吵了。",
+            "D": "他读了笔记本。"
           }
         },
         {
@@ -1918,6 +1967,13 @@ window.JINAN_PAPERS.push({
               "turn out 结果是",
               "at first 起初"
             ]
+          },
+          "stemZh": "儿子在笔记本上写了什么？",
+          "optionsZh": {
+            "A": "他对父亲的怒气。",
+            "B": "他对生活的感恩。",
+            "C": "他对学习的担忧。",
+            "D": "他的假期计划。"
           }
         },
         {
@@ -1953,6 +2009,13 @@ window.JINAN_PAPERS.push({
               "differently adv. 不同地",
               "moved adj. 感动的"
             ]
+          },
+          "stemZh": "读了笔记本之后，父亲感到______。",
+          "optionsZh": {
+            "A": "生气",
+            "B": "担心",
+            "C": "感动",
+            "D": "厌烦"
           }
         },
         {
@@ -1989,6 +2052,13 @@ window.JINAN_PAPERS.push({
               "stepping stone 垫脚石",
               "way out 出路"
             ]
+          },
+          "stemZh": "我们可以从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "金钱总能解决生活中的问题。",
+            "B": "努力工作最终会带来成功。",
+            "C": "我们永远不应该对家人发火。",
+            "D": "换个角度看问题会带来改变。"
           }
         }
       ],
@@ -2351,7 +2421,8 @@ window.JINAN_PAPERS.push({
               "though conj. 尽管",
               "stop ... from doing 阻止……做某事"
             ]
-          }
+          },
+          "stemZh": "第 1 段中画线词 vanish 的中文意思是什么？"
         },
         {
           "id": "32",
@@ -2386,6 +2457,13 @@ window.JINAN_PAPERS.push({
               "make a living 谋生",
               "pass on 传授；传承"
             ]
+          },
+          "stemZh": "Peng 的学生为什么应该学习经营生意？",
+          "optionsZh": {
+            "A": "为了让更多的人对面人感兴趣。",
+            "B": "为了筹钱拯救更多濒临消亡的传统。",
+            "C": "为了和其他面人艺人竞争。",
+            "D": "为了谋生并把这门传统艺术传承下去。"
           }
         },
         {
@@ -2421,6 +2499,13 @@ window.JINAN_PAPERS.push({
               "design n. 设计",
               "bring ... together 把……结合起来"
             ]
+          },
+          "stemZh": "第 4 段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "Peng 学习动画设计来教年轻人。",
+            "B": "Peng 邀请年轻艺术家设计面人。",
+            "C": "Peng 有一种教年轻人做面人的新方法。",
+            "D": "Peng 决定把大部分面人放到网上卖。"
           }
         },
         {
@@ -2456,6 +2541,13 @@ window.JINAN_PAPERS.push({
               "future n. 未来",
               "bring new life to 给……带来新活力"
             ]
+          },
+          "stemZh": "作者如何看待面人制作的未来？",
+          "optionsZh": {
+            "A": "不确定的。",
+            "B": "令人担忧的。",
+            "C": "有趣的。",
+            "D": "令人兴奋的。"
           }
         },
         {
@@ -2491,6 +2583,13 @@ window.JINAN_PAPERS.push({
               "few 很少",
               "difficulty n. 困难"
             ]
+          },
+          "stemZh": "根据短文，下列哪一项是正确的？",
+          "optionsZh": {
+            "A": "有很多教面人制作的专业课程。",
+            "B": "Peng Xiaoping 只教学生怎么做面人。",
+            "C": "有很多年轻人对面人制作感兴趣。",
+            "D": "Peng Xiaoping 的朋友正在大学学习面人制作。"
           }
         }
       ],
@@ -2971,6 +3070,13 @@ window.JINAN_PAPERS.push({
               "waste adj. 废弃的",
               "turn ... into ... 把……变成……"
             ]
+          },
+          "stemZh": "关于 ProtoCycler，我们知道什么？",
+          "optionsZh": {
+            "A": "它是一个塑料玩具。",
+            "B": "它要耗费大量塑料。",
+            "C": "它是一种新型 3D 打印机。",
+            "D": "它能让废塑料变得有用。"
           }
         },
         {
@@ -3007,6 +3113,13 @@ window.JINAN_PAPERS.push({
               "knowledge n. 知识",
               "man-made adj. 人造的"
             ]
+          },
+          "stemZh": "是什么让巴西团队聚在了一起？",
+          "optionsZh": {
+            "A": "拯救的目的。",
+            "B": "对金钱的需要。",
+            "C": "对医学的兴趣。",
+            "D": "对风险的思考。"
           }
         },
         {
@@ -3043,7 +3156,8 @@ window.JINAN_PAPERS.push({
               "be attached to 被贴附于",
               "paint v. 给……上色"
             ]
-          }
+          },
+          "stemZh": "帮助 Freddy 的正确顺序是哪一项？\n① 打印  ② 上色  ③ 贴附  ④ 设计  ⑤ 拍照"
         },
         {
           "id": "39",
@@ -3078,6 +3192,13 @@ window.JINAN_PAPERS.push({
               "fantastic adj. 极好的",
               "successful adj. 成功的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述这个团队的工作？",
+          "optionsZh": {
+            "A": "简单的。",
+            "B": "糟糕的。",
+            "C": "成功的。",
+            "D": "传统的。"
           }
         },
         {
@@ -3113,6 +3234,13 @@ window.JINAN_PAPERS.push({
               "three-dimensional adj. 三维的",
               "another chance at life 又一次生存的机会"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "3D 打印造福人们",
+            "B": "3D 打印变废为宝",
+            "C": "一家加拿大公司发明了 3D 打印",
+            "D": "一只陆龟借助 3D 打印获得新生"
           }
         }
       ],
@@ -3154,31 +3282,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Such is the role of music and musical roads."
+          "text": "Such is the role of music and musical roads.",
+          "zh": "这就是音乐和音乐公路的作用。"
         },
         {
           "key": "B",
-          "text": "However, they can enjoy music while taking road trips."
+          "text": "However, they can enjoy music while taking road trips.",
+          "zh": "然而，他们可以在公路旅行时欣赏音乐。"
         },
         {
           "key": "C",
-          "text": "Musical roads can help improve driving skills greatly."
+          "text": "Musical roads can help improve driving skills greatly.",
+          "zh": "音乐公路能极大地帮助提高驾驶技能。"
         },
         {
           "key": "D",
-          "text": "The first musical road appeared in Gylling, Denmark, in 1995."
+          "text": "The first musical road appeared in Gylling, Denmark, in 1995.",
+          "zh": "第一条音乐公路于 1995 年出现在丹麦的吉灵（Gylling）。"
         },
         {
           "key": "E",
-          "text": "We are able to enjoy music by turning on the radio on the road."
+          "text": "We are able to enjoy music by turning on the radio on the road.",
+          "zh": "在路上，我们可以通过打开收音机来欣赏音乐。"
         },
         {
           "key": "F",
-          "text": "For example, there are many musical roads in China."
+          "text": "For example, there are many musical roads in China.",
+          "zh": "例如，中国就有许多音乐公路。"
         },
         {
           "key": "G",
-          "text": "Formed in 1990, the group is still active today."
+          "text": "Formed in 1990, the group is still active today.",
+          "zh": "这支乐队组建于 1990 年，如今仍然很活跃。"
         }
       ],
       "translation": [
@@ -3926,6 +4061,13 @@ window.JINAN_PAPERS.push({
               "terrible adj. 糟糕的",
               "cut v. 割破"
             ]
+          },
+          "stemZh": "补全第 46 处对话：Rachel：嗨，Peter！你看起来糟透了！______",
+          "optionsZh": {
+            "A": "你想吃什么？",
+            "B": "很高兴见到你。",
+            "C": "你怎么了？",
+            "D": "要更小心一点。"
           }
         },
         {
@@ -3961,6 +4103,13 @@ window.JINAN_PAPERS.push({
               "careful adj. 小心的",
               "wear a mask 戴口罩"
             ]
+          },
+          "stemZh": "补全第 47 处对话：Rachel：______你应该更小心一点。",
+          "optionsZh": {
+            "A": "听到这个消息我很难过。",
+            "B": "听起来不错！",
+            "C": "你应该戴口罩。",
+            "D": "这是个好主意。"
           }
         },
         {
@@ -3995,6 +4144,12 @@ window.JINAN_PAPERS.push({
               "see a doctor 看医生",
               "drive v. 开车送（drive-drove-driven）"
             ]
+          },
+          "optionsZh": {
+            "A": "需要我帮忙吗？",
+            "B": "你会去上学吗？",
+            "C": "你去看医生了吗？",
+            "D": "你喜欢做饭吗？"
           }
         },
         {
@@ -4030,6 +4185,12 @@ window.JINAN_PAPERS.push({
               "cut n. 伤口",
               "put medicine on 涂药"
             ]
+          },
+          "optionsZh": {
+            "A": "你去了哪家医院？",
+            "B": "你为什么不好好休息一下呢？",
+            "C": "你现在感觉怎么样？",
+            "D": "医生是怎么处理伤口的？"
           }
         },
         {
@@ -4064,6 +4225,13 @@ window.JINAN_PAPERS.push({
               "You're welcome. 不客气。",
               "touch v. 触摸；接触"
             ]
+          },
+          "stemZh": "补全第 50 处对话：Peter：好的，我会的。______",
+          "optionsZh": {
+            "A": "谢谢你。",
+            "B": "我们走吧。",
+            "C": "对不起。",
+            "D": "你错了。"
           }
         }
       ],
@@ -4441,6 +4609,13 @@ window.JINAN_PAPERS.push({
               "Lantern Festival 元宵节",
               "Mid-Autumn Festival 中秋节"
             ]
+          },
+          "stemZh": "第 51 空：每年______节前，他们都会一起回重庆。",
+          "optionsZh": {
+            "A": "元宵（节）；灯笼",
+            "B": "春（节）；春天",
+            "C": "泼水（节）；水",
+            "D": "中秋（节）"
           }
         },
         {
@@ -4476,6 +4651,13 @@ window.JINAN_PAPERS.push({
               "however adv. 然而",
               "look after 照顾"
             ]
+          },
+          "stemZh": "第 52 空：然而今年，Li 的奶奶感觉身体不______。",
+          "optionsZh": {
+            "A": "身体好的；健康的",
+            "B": "疼痛的",
+            "C": "坏的；不好的",
+            "D": "有风险的；危险的"
           }
         },
         {
@@ -4510,6 +4692,13 @@ window.JINAN_PAPERS.push({
               "early adv. 提前；早",
               "leave sb alone 把某人独自留下"
             ]
+          },
+          "stemZh": "第 53 空：Li 的爸爸______回家照顾她，把 Li 的妈妈一个人留在了福建。",
+          "optionsZh": {
+            "A": "清楚地",
+            "B": "提前；早",
+            "C": "高兴地",
+            "D": "仔细地；小心地"
           }
         },
         {
@@ -4544,6 +4733,13 @@ window.JINAN_PAPERS.push({
               "video call 视频通话",
               "holiday n. 假期"
             ]
+          },
+          "stemZh": "第 54 空：在一次视频通话中，Li 的妈妈说她不回家过______了。",
+          "optionsZh": {
+            "A": "演出；节目",
+            "B": "会议",
+            "C": "假期",
+            "D": "测试；考试"
           }
         },
         {
@@ -4579,6 +4775,13 @@ window.JINAN_PAPERS.push({
               "make money 挣钱",
               "by oneself 独自"
             ]
+          },
+          "stemZh": "第 55 空：一来，她想多挣些钱；二来，她一个人回重庆很______。",
+          "optionsZh": {
+            "A": "困难的",
+            "B": "容易的",
+            "C": "令人放松的",
+            "D": "重要的"
           }
         },
         {
@@ -4613,6 +4816,13 @@ window.JINAN_PAPERS.push({
               "after doing 在做……之后",
               "plane ticket 机票"
             ]
+          },
+          "stemZh": "第 56 空：______听了妈妈的话，Li 买了一张飞往福建的机票。",
+          "optionsZh": {
+            "A": "在……之前",
+            "B": "在……之后",
+            "C": "虽然；尽管",
+            "D": "是否"
           }
         },
         {
@@ -4647,6 +4857,13 @@ window.JINAN_PAPERS.push({
               "plan to do sth. 计划做某事",
               "bring sb. back 把某人带回来"
             ]
+          },
+          "stemZh": "第 57 空：她______把妈妈接回家。",
+          "optionsZh": {
+            "A": "忘记（forget 的过去式）",
+            "B": "计划；打算（plan 的过去式）",
+            "C": "发生；碰巧（happen 的过去式）",
+            "D": "停止（stop 的过去式）"
           }
         },
         {
@@ -4681,6 +4898,13 @@ window.JINAN_PAPERS.push({
               "hardly ever 几乎从不",
               "go out 出门"
             ]
+          },
+          "stemZh": "第 58 空：我妈妈______出门。",
+          "optionsZh": {
+            "A": "有时",
+            "B": "几乎不",
+            "C": "总是",
+            "D": "通常"
           }
         },
         {
@@ -4715,6 +4939,13 @@ window.JINAN_PAPERS.push({
               "how to do sth. 如何做某事",
               "take a taxi 乘出租车"
             ]
+          },
+          "stemZh": "第 59 空：她甚至不知道______打车或坐公交车。",
+          "optionsZh": {
+            "A": "如何；怎样",
+            "B": "什么",
+            "C": "什么时候",
+            "D": "为什么"
           }
         },
         {
@@ -4750,6 +4981,13 @@ window.JINAN_PAPERS.push({
               "let sb. do sth. 让某人做某事",
               "alone adv. 独自"
             ]
+          },
+          "stemZh": "第 60 空：作为她的女儿，我怎么能让她一个人在外地______春节呢？",
+          "optionsZh": {
+            "A": "度过；花费",
+            "B": "遭受；受苦",
+            "C": "避免",
+            "D": "错过；想念"
           }
         },
         {
@@ -4784,6 +5022,13 @@ window.JINAN_PAPERS.push({
               "sad adj. 难过的",
               "careless adj. 粗心的"
             ]
+          },
+          "stemZh": "第 61 空：“她该有多______啊！”Li 说。",
+          "optionsZh": {
+            "A": "生气的",
+            "B": "粗心的",
+            "C": "难过的；伤心的",
+            "D": "高兴的"
           }
         },
         {
@@ -4819,6 +5064,13 @@ window.JINAN_PAPERS.push({
               "surprise v. 使惊喜",
               "disappoint v. 使失望"
             ]
+          },
+          "stemZh": "第 62 空：Li 对妈妈保守了这个秘密，希望______她。",
+          "optionsZh": {
+            "A": "记得",
+            "B": "邀请",
+            "C": "使失望",
+            "D": "使惊喜；使惊讶"
           }
         },
         {
@@ -4854,6 +5106,13 @@ window.JINAN_PAPERS.push({
               "put off 推迟",
               "put out 熄灭"
             ]
+          },
+          "stemZh": "第 63 空：2026 年 2 月 9 日晚上，Li ______飞机，前往妈妈在福建的住处。",
+          "optionsZh": {
+            "A": "下（车、飞机等）（get off 的过去式）",
+            "B": "推迟（put off 的过去式）",
+            "C": "寻找（look for 的过去式）",
+            "D": "扑灭（put out 的过去式）"
           }
         },
         {
@@ -4888,6 +5147,13 @@ window.JINAN_PAPERS.push({
               "make a video call 打视频电话",
               "quietly adv. 安静地"
             ]
+          },
+          "stemZh": "第 64 空：Li 静静地站在门外，打了一个视频电话，______她发现妈妈正在吃晚饭。",
+          "optionsZh": {
+            "A": "或者；否则",
+            "B": "和；然后",
+            "C": "如果",
+            "D": "除非"
           }
         },
         {
@@ -4922,6 +5188,13 @@ window.JINAN_PAPERS.push({
               "hang up 挂断（电话）",
               "knock on the door 敲门"
             ]
+          },
+          "stemZh": "第 65 空：挂断______后，她敲了敲门。",
+          "optionsZh": {
+            "A": "收音机",
+            "B": "电话",
+            "C": "照相机",
+            "D": "图画；照片"
           }
         }
       ],

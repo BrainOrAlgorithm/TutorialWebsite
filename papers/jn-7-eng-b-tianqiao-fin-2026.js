@@ -993,6 +993,13 @@ window.JINAN_PAPERS.push({
               "road n. 路",
               "Tel (telephone) 电话"
             ]
+          },
+          "stemZh": "济南动物园在哪里？",
+          "optionsZh": {
+            "A": "在济泺路上。",
+            "B": "在历山路上。",
+            "C": "在日照路上。",
+            "D": "在和平路上。"
           }
         },
         {
@@ -1029,6 +1036,13 @@ window.JINAN_PAPERS.push({
               "p.m. 下午",
               "How long ...? 多长时间？"
             ]
+          },
+          "stemZh": "动物园每天开放多长时间？",
+          "optionsZh": {
+            "A": "5 个小时",
+            "B": "6 个小时。",
+            "C": "11 个小时。",
+            "D": "12 个小时。"
           }
         },
         {
@@ -1065,6 +1079,13 @@ window.JINAN_PAPERS.push({
               "free adj. 免费的",
               "meter n. 米"
             ]
+          },
+          "stemZh": "学生票的价格是多少？",
+          "optionsZh": {
+            "A": "免费。",
+            "B": "12.50 元。",
+            "C": "30 元。",
+            "D": "60 元。"
           }
         },
         {
@@ -1101,6 +1122,13 @@ window.JINAN_PAPERS.push({
               "east n. 东部",
               "area n. 区域"
             ]
+          },
+          "stemZh": "在济南动物园，你可以在哪里看到大象？",
+          "optionsZh": {
+            "A": "在西区。",
+            "B": "在东区。",
+            "C": "在草地上。",
+            "D": "在大门口。"
           }
         },
         {
@@ -1137,6 +1165,13 @@ window.JINAN_PAPERS.push({
               "noise n. 噪音",
               "keep ... clean 保持……干净"
             ]
+          },
+          "stemZh": "在动物园里我们应该怎么做？",
+          "optionsZh": {
+            "A": "骑自行车。",
+            "B": "大声喧哗。",
+            "C": "给动物喂食。",
+            "D": "保持动物园清洁。"
           }
         }
       ],
@@ -1596,6 +1631,13 @@ window.JINAN_PAPERS.push({
               "lose one's home 失去家园",
               "terrible adj. 可怕的"
             ]
+          },
+          "stemZh": "过去是什么使人们失去了家园？",
+          "optionsZh": {
+            "A": "恶劣的天气。",
+            "B": "长江。",
+            "C": "高山。",
+            "D": "可怕的洪水。"
           }
         },
         {
@@ -1631,6 +1673,13 @@ window.JINAN_PAPERS.push({
               "wall n. 墙",
               "stop v. 阻止"
             ]
+          },
+          "stemZh": "为了制止洪水，鲧做了什么？",
+          "optionsZh": {
+            "A": "他修筑了高墙。",
+            "B": "他挖了河道。",
+            "C": "他把所有村民都迁走了。",
+            "D": "他把水运到了海里。"
           }
         },
         {
@@ -1666,6 +1715,13 @@ window.JINAN_PAPERS.push({
               "inside adv. 在里面",
               "although conj. 虽然"
             ]
+          },
+          "stemZh": "禹有几次路过自己的家却没有进去？",
+          "optionsZh": {
+            "A": "两次。",
+            "B": "三次。",
+            "C": "四次。",
+            "D": "五次。"
           }
         },
         {
@@ -1702,6 +1758,13 @@ window.JINAN_PAPERS.push({
               "nature n. 自然",
               "seldom adv. 很少"
             ]
+          },
+          "stemZh": "关于禹，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "他很明智，懂得顺应自然。",
+            "B": "他很少回家。",
+            "C": "他修筑高墙来阻挡洪水。",
+            "D": "他花了九年时间制止洪水。"
           }
         },
         {
@@ -1738,6 +1801,13 @@ window.JINAN_PAPERS.push({
               "report n. 报道",
               "notice n. 通知"
             ]
+          },
+          "stemZh": "这篇文章是什么类型的？",
+          "optionsZh": {
+            "A": "一篇日记。",
+            "B": "一篇报道。",
+            "C": "一个故事。",
+            "D": "一则通知。"
           }
         }
       ],
@@ -2196,6 +2266,13 @@ window.JINAN_PAPERS.push({
               "turn colour 变色",
               "arrive v. 到来"
             ]
+          },
+          "stemZh": "树叶什么时候开始变色？",
+          "optionsZh": {
+            "A": "在春天。",
+            "B": "在夏天。",
+            "C": "在秋天。",
+            "D": "在冬天。"
           }
         },
         {
@@ -2232,6 +2309,13 @@ window.JINAN_PAPERS.push({
               "make food 制造养分",
               "in fact 事实上"
             ]
+          },
+          "stemZh": "关于叶绿素，我们知道什么？",
+          "optionsZh": {
+            "A": "人们有时用它做食物。",
+            "B": "人们用它画漂亮的图画。",
+            "C": "它在冬天让树木保持温暖和强壮。",
+            "D": "它帮助叶子保持绿色并制造养分。"
           }
         },
         {
@@ -2268,6 +2352,13 @@ window.JINAN_PAPERS.push({
               "prepare v. 准备",
               "less adj. 更少的"
             ]
+          },
+          "stemZh": "为什么叶子在秋天制造的养分更少？",
+          "optionsZh": {
+            "A": "因为它们需要休息。",
+            "B": "因为阳光不够充足。",
+            "C": "因为绿色很强烈。",
+            "D": "因为动物吃掉了大部分叶子。"
           }
         },
         {
@@ -2303,6 +2394,13 @@ window.JINAN_PAPERS.push({
               "other adj. 其他的",
               "strong adj. 强烈的（比较级 stronger）"
             ]
+          },
+          "stemZh": "画线词 \"them\" 指的是什么？",
+          "optionsZh": {
+            "A": "各种各样的树。",
+            "B": "绿色的树叶。",
+            "C": "叶子的不同颜色。",
+            "D": "五颜六色的花。"
           }
         },
         {
@@ -2339,6 +2437,13 @@ window.JINAN_PAPERS.push({
               "change n. 变化",
               "difference n. 差异"
             ]
+          },
+          "stemZh": "什么可以作为这篇文章的合适标题？",
+          "optionsZh": {
+            "A": "树叶的颜色变化",
+            "B": "神奇的颜色",
+            "C": "季节之间的差异",
+            "D": "美丽的树叶"
           }
         }
       ],
@@ -2879,6 +2984,13 @@ window.JINAN_PAPERS.push({
               "imagined adj. 想象中的",
               "out of order 混乱"
             ]
+          },
+          "stemZh": "作者是如何开始这篇文章的？",
+          "optionsZh": {
+            "A": "通过提出一个问题。",
+            "B": "通过讲述一个故事。",
+            "C": "通过列举一些交通规则。",
+            "D": "通过描述一个想象中的世界。"
           }
         },
         {
@@ -2915,6 +3027,13 @@ window.JINAN_PAPERS.push({
               "most importantly 最重要的是",
               "goal n. 目标"
             ]
+          },
+          "stemZh": "我们为什么要制定交通规则？",
+          "optionsZh": {
+            "A": "为了让街上的汽车减速。",
+            "B": "为了维持秩序，保证人们的安全。",
+            "C": "为了在繁忙的道路两旁设置停车标志。",
+            "D": "为了改变信号和行车靠哪一侧。"
           }
         },
         {
@@ -2951,6 +3070,13 @@ window.JINAN_PAPERS.push({
               "follow v. 遵守",
               "quickly adv. 快速地"
             ]
+          },
+          "stemZh": "第 4 段中画线部分 \"traffic jams\" 是什么意思？",
+          "optionsZh": {
+            "A": "道路交通拥挤。",
+            "B": "安全的人行道。",
+            "C": "新的交通规则。",
+            "D": "快速驾驶的技能。"
           }
         },
         {
@@ -2987,6 +3113,13 @@ window.JINAN_PAPERS.push({
               "Thailand 泰国",
               "the UK 英国"
             ]
+          },
+          "stemZh": "根据文章，在哪个国家人们靠左行驶？",
+          "optionsZh": {
+            "A": "在中国。",
+            "B": "在芬兰。",
+            "C": "在泰国。",
+            "D": "在美国。"
           }
         },
         {
@@ -3023,6 +3156,13 @@ window.JINAN_PAPERS.push({
               "mainly adv. 主要地",
               "safety n. 安全"
             ]
+          },
+          "stemZh": "这篇文章主要讲了什么？",
+          "optionsZh": {
+            "A": "交通规则的重要性。",
+            "B": "交通规则的历史。",
+            "C": "不同国家的交通标志。",
+            "D": "三种交通信号灯的含义。"
           }
         }
       ],
@@ -3064,31 +3204,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Put them together, and you get \"ma\"."
+          "text": "Put them together, and you get \"ma\".",
+          "zh": "把它们合在一起，就得到了“ma”。"
         },
         {
           "key": "B",
-          "text": "Americans use \"Mom\" or \"Mommy\"."
+          "text": "Americans use \"Mom\" or \"Mommy\".",
+          "zh": "美国人用“Mom”或“Mommy”。"
         },
         {
           "key": "C",
-          "text": "People try hard to find out the real reasons."
+          "text": "People try hard to find out the real reasons.",
+          "zh": "人们努力去寻找真正的原因。"
         },
         {
           "key": "D",
-          "text": "In short, \"ma\" is more than a simple sound."
+          "text": "In short, \"ma\" is more than a simple sound.",
+          "zh": "总之，“ma”不只是一个简单的音。"
         },
         {
           "key": "E",
-          "text": "Some babies begin to walk at about 2 years old."
+          "text": "Some babies begin to walk at about 2 years old.",
+          "zh": "一些婴儿大约在两岁时开始走路。"
         },
         {
           "key": "F",
-          "text": "It's useful to learn a new language at a young age."
+          "text": "It's useful to learn a new language at a young age.",
+          "zh": "在小时候学一门新语言很有用。"
         },
         {
           "key": "G",
-          "text": "Later, babies can make \"ba\" or \"pa\" with closed lips (嘴唇)."
+          "text": "Later, babies can make \"ba\" or \"pa\" with closed lips (嘴唇).",
+          "zh": "后来，婴儿能闭着嘴唇发出“ba”或“pa”的音。"
         }
       ],
       "translation": [
@@ -3948,6 +4095,12 @@ window.JINAN_PAPERS.push({
               "practise v. 练习",
               "racket n. 球拍"
             ]
+          },
+          "optionsZh": {
+            "A": "这是谁的羽毛球拍？",
+            "B": "你们多久练一次足球？",
+            "C": "你现在在做什么？",
+            "D": "你为什么喜欢踢足球？"
           }
         },
         {
@@ -3983,6 +4136,12 @@ window.JINAN_PAPERS.push({
               "keep + sb. + adj. 使某人保持……",
               "healthy adj. 健康的"
             ]
+          },
+          "optionsZh": {
+            "A": "我现在得走了。",
+            "B": "它让我保持健康。",
+            "C": "又到春天了。",
+            "D": "他正在看比赛。"
           }
         },
         {
@@ -4018,6 +4177,12 @@ window.JINAN_PAPERS.push({
               "teach v. 教",
               "Of course. 当然可以。"
             ]
+          },
+          "optionsZh": {
+            "A": "你能教我吗？",
+            "B": "你喜欢中文吗？",
+            "C": "你想喝茶吗？",
+            "D": "你现在要走了吗？"
           }
         },
         {
@@ -4054,6 +4219,12 @@ window.JINAN_PAPERS.push({
               "common people 普通百姓",
               "military adj. 军事的"
             ]
+          },
+          "optionsZh": {
+            "A": "我们去博物馆吧。",
+            "B": "这个足球俱乐部很受欢迎。",
+            "C": "我喜爱中国画。",
+            "D": "后来普通百姓也爱上了它。"
           }
         },
         {
@@ -4089,6 +4260,12 @@ window.JINAN_PAPERS.push({
               "Shall we ...? 我们……好吗？",
               "sports field 运动场"
             ]
+          },
+          "optionsZh": {
+            "A": "谢谢光临。",
+            "B": "我来了。",
+            "C": "太神奇了。",
+            "D": "不客气。"
           }
         }
       ],
@@ -4643,6 +4820,13 @@ window.JINAN_PAPERS.push({
               "tooth n. 牙齿（复数 teeth）",
               "sugary adj. 含糖的"
             ]
+          },
+          "stemZh": "第 51 空：Ethan 从小就有一颗“甜______”。",
+          "optionsZh": {
+            "A": "牙齿（have a sweet tooth 爱吃甜食）",
+            "B": "头",
+            "C": "背；后背",
+            "D": "脚"
           }
         },
         {
@@ -4678,6 +4862,13 @@ window.JINAN_PAPERS.push({
               "milk shake 奶昔",
               "cola n. 可乐"
             ]
+          },
+          "stemZh": "第 52 空：……他总是喝奶昔、可乐或______含糖饮料。",
+          "optionsZh": {
+            "A": "另一个；又一个（后接单数名词）",
+            "B": "其他的人或物（代词，后面不接名词）",
+            "C": "其他的；别的（后接复数名词）",
+            "D": "（两者中的）另一个"
           }
         },
         {
@@ -4713,6 +4904,13 @@ window.JINAN_PAPERS.push({
               "far too much 太多",
               "stop v. 停止"
             ]
+          },
+          "stemZh": "第 53 空：“Ethan，这样必须______了。你吃的糖实在太多了。”",
+          "optionsZh": {
+            "A": "保持；继续",
+            "B": "停止",
+            "C": "记住",
+            "D": "忘记"
           }
         },
         {
@@ -4748,6 +4946,13 @@ window.JINAN_PAPERS.push({
               "bright adj. 灿烂的",
               "smile n. 微笑"
             ]
+          },
+          "stemZh": "第 54 空：“为什么？______我就是喜欢糖呀。”Ethan 带着灿烂的笑容回答。",
+          "optionsZh": {
+            "A": "或者；否则",
+            "B": "所以",
+            "C": "和；而且",
+            "D": "但是；可是"
           }
         },
         {
@@ -4783,6 +4988,13 @@ window.JINAN_PAPERS.push({
               "in front of 在……前面",
               "donut n. 甜甜圈"
             ]
+          },
+          "stemZh": "第 55 空：Ethan 看着面前的食物，______很好。",
+          "optionsZh": {
+            "A": "感觉；觉得（feel 的过去式）",
+            "B": "变得；转向（turn 的过去式）",
+            "C": "听起来（sound 的过去式）",
+            "D": "保持（keep 的过去式）"
           }
         },
         {
@@ -4819,6 +5031,13 @@ window.JINAN_PAPERS.push({
               "sharp adj. 剧烈的",
               "pain n. 疼痛"
             ]
+          },
+          "stemZh": "第 56 空：他嚼着嚼着，却______停了下来，因为一阵剧痛穿过了他的牙齿。",
+          "optionsZh": {
+            "A": "最后；终于",
+            "B": "突然",
+            "C": "幸运地",
+            "D": "有希望地；但愿"
           }
         },
         {
@@ -4854,6 +5073,13 @@ window.JINAN_PAPERS.push({
               "hold v. 握住；捂住（过去式 held）",
               "side n. 侧；边"
             ]
+          },
+          "stemZh": "第 57 空：“哎哟！”他______，捂住了右半边脸。",
+          "optionsZh": {
+            "A": "问（ask 的过去式）",
+            "B": "微笑（smile 的过去式）",
+            "C": "喊叫；哭（cry 的过去式）",
+            "D": "说谎（lie 的过去式）"
           }
         },
         {
@@ -4889,6 +5115,13 @@ window.JINAN_PAPERS.push({
               "pay a visit to 拜访；去看",
               "dentist n. 牙医"
             ]
+          },
+          "stemZh": "第 58 空：“Ethan，你别无______，只能去看牙医了。”",
+          "optionsZh": {
+            "A": "愿望",
+            "B": "技能",
+            "C": "建议",
+            "D": "选择（have no choice but to do 别无选择，只能做）"
           }
         },
         {
@@ -4924,6 +5157,13 @@ window.JINAN_PAPERS.push({
               "another adj. 又一",
               "painful adj. 疼痛的"
             ]
+          },
+          "stemZh": "第 59 空：他又______了一口，可是牙齿真的很疼。",
+          "optionsZh": {
+            "A": "吃；拿（take 的过去式；take a bite 咬一口）",
+            "B": "转动；变得（turn 的过去式）",
+            "C": "搬运；携带（carry 的过去式）",
+            "D": "带来（bring 的过去式）"
           }
         },
         {
@@ -4959,6 +5199,13 @@ window.JINAN_PAPERS.push({
               "delicious adj. 美味的",
               "be bad at 不擅长"
             ]
+          },
+          "stemZh": "第 60 空：“为什么所有好吃的东西都偏偏______我有害呢？”他问。",
+          "optionsZh": {
+            "A": "在（be bad at 不擅长）",
+            "B": "和；用",
+            "C": "对……（be bad for 对……有害）",
+            "D": "……的"
           }
         },
         {
@@ -4995,6 +5242,13 @@ window.JINAN_PAPERS.push({
               "healthier adj. 更健康的",
               "fast food 快餐"
             ]
+          },
+          "stemZh": "第 61 空：“______你不选择更健康的食物，我就不再给你买任何快餐和甜食了。”",
+          "optionsZh": {
+            "A": "如果",
+            "B": "当……时",
+            "C": "虽然；尽管",
+            "D": "在……之前"
           }
         },
         {
@@ -5030,6 +5284,13 @@ window.JINAN_PAPERS.push({
               "think about 考虑",
               "look after 照顾"
             ]
+          },
+          "stemZh": "第 62 空：“我不______你！”Ethan 说。",
+          "optionsZh": {
+            "A": "考虑；思考",
+            "B": "同意（某人）",
+            "C": "照顾",
+            "D": "来自"
           }
         },
         {
@@ -5065,6 +5326,13 @@ window.JINAN_PAPERS.push({
               "dessert n. 甜点",
               "yogurt n. 酸奶"
             ]
+          },
+          "stemZh": "第 63 空：他妈妈变得______得多。",
+          "optionsZh": {
+            "A": "更生气的（angry 的比较级）",
+            "B": "更安静的（quiet 的比较级）",
+            "C": "更有趣的；更滑稽的（funny 的比较级）",
+            "D": "更害羞的（shy 的比较级）"
           }
         },
         {
@@ -5100,6 +5368,13 @@ window.JINAN_PAPERS.push({
               "not ... at all 一点也不",
               "in surprise 惊讶地"
             ]
+          },
+          "stemZh": "第 64 空：“一点______都不能吃了吗？”Ethan 惊讶地问。",
+          "optionsZh": {
+            "A": "水果（fruit 的复数）",
+            "B": "饼干（cookie 的复数）",
+            "C": "零食；小吃（snack 的复数）",
+            "D": "甜食；糖果（sweet 的复数）"
           }
         },
         {
@@ -5135,6 +5410,13 @@ window.JINAN_PAPERS.push({
               "give in 让步；屈服",
               "pretend v. 假装"
             ]
+          },
+          "stemZh": "第 65 空：他本来并不______这样做，可牙齿又一阵剧痛，让他只好让步了。",
+          "optionsZh": {
+            "A": "假装",
+            "B": "发生",
+            "C": "需要",
+            "D": "有意；打算（mean to do 有意做某事）"
           }
         }
       ],

@@ -81,7 +81,8 @@ window.JINAN_PAPERS.push({
               "over 超过",
               "be considered as 被认为是"
             ]
-          }
+          },
+          "stemZh": "中国珠算有超过________年的历史。"
         },
         {
           "num": 2,
@@ -103,6 +104,13 @@ window.JINAN_PAPERS.push({
               "officially 正式地",
               "include 列入"
             ]
+          },
+          "stemZh": "根据短文，最新的人类非物质文化遗产是________。",
+          "optionsZh": {
+            "A": "二十四节气",
+            "B": "太极拳",
+            "C": "中国珠算",
+            "D": "春节"
           }
         },
         {
@@ -126,6 +134,13 @@ window.JINAN_PAPERS.push({
               "agricultural 农业的",
               "production 生产"
             ]
+          },
+          "stemZh": "二十四节气被用来________。",
+          "optionsZh": {
+            "A": "记录植物文化",
+            "B": "显示全国各地的气候",
+            "C": "帮助人们务农",
+            "D": "让农民容易记住时间"
           }
         },
         {
@@ -148,6 +163,13 @@ window.JINAN_PAPERS.push({
               "role 作用",
               "dynasty 朝代"
             ]
+          },
+          "stemZh": "我们可以从短文中了解到什么？",
+          "optionsZh": {
+            "A": "如今算盘已经失去了它的作用。",
+            "B": "越来越多的年轻人想练太极拳。",
+            "C": "刘洪是西汉的一位科学家。",
+            "D": "春节不是非物质文化遗产。"
           }
         },
         {
@@ -170,6 +192,13 @@ window.JINAN_PAPERS.push({
               "custom 习俗",
               "pass on 传承"
             ]
+          },
+          "stemZh": "这篇短文最有可能选自________。",
+          "optionsZh": {
+            "A": "一本音乐杂志",
+            "B": "一本文化杂志",
+            "C": "一份学校报告",
+            "D": "一本旅游指南"
           }
         }
       ],
@@ -595,6 +624,13 @@ window.JINAN_PAPERS.push({
               "result 结果；成效",
               "reduce 降低"
             ]
+          },
+          "stemZh": "第 1 段主要讲了什么？",
+          "optionsZh": {
+            "A": "这些项目的成果。",
+            "B": "学习的重要性。",
+            "C": "活动空间的好处。",
+            "D": "一些学校的历史。"
           }
         },
         {
@@ -617,6 +653,13 @@ window.JINAN_PAPERS.push({
               "therefore 因此",
               "be connected to 与……有联系"
             ]
+          },
+          "stemZh": "根据第 2 段，操场周围的树多了以后会怎样？",
+          "optionsZh": {
+            "A": "学校变得更干净了。",
+            "B": "学生们更亲近大自然了。",
+            "C": "学生们喂鸟和昆虫。",
+            "D": "学校筹到了更多的钱。"
           }
         },
         {
@@ -639,6 +682,13 @@ window.JINAN_PAPERS.push({
               "possibility 可能性",
               "turn … into 把……变成"
             ]
+          },
+          "stemZh": "下列哪一项可以放在第 3 段的“___▲___”处？",
+          "optionsZh": {
+            "A": "有些学校拒绝改变。",
+            "B": "这些改变让学校变得更大。",
+            "C": "有些学校在探索其他的可能性。",
+            "D": "这些改变让老师们更开心。"
           }
         },
         {
@@ -661,6 +711,13 @@ window.JINAN_PAPERS.push({
               "vote on 就……投票",
               "value 重视"
             ]
+          },
+          "stemZh": "这些项目为什么会成功？",
+          "optionsZh": {
+            "A": "学校有严格的规定。",
+            "B": "学生的意见受到重视。",
+            "C": "家长提供了支持。",
+            "D": "老师给出了清楚的指导。"
           }
         },
         {
@@ -683,6 +740,13 @@ window.JINAN_PAPERS.push({
               "so that 以便",
               "improve 改进"
             ]
+          },
+          "stemZh": "第 4 段中画线词组 feed back on 是什么意思？",
+          "optionsZh": {
+            "A": "向……告别。",
+            "B": "远离。",
+            "C": "瞧不起；轻视。",
+            "D": "对……提出建议。"
           }
         }
       ],
@@ -1175,6 +1239,13 @@ window.JINAN_PAPERS.push({
               "wisdom 智慧",
               "around 大约"
             ]
+          },
+          "stemZh": "傣医药的历史有多长？",
+          "optionsZh": {
+            "A": "大约 2000 年。",
+            "B": "大约 2100 年。",
+            "C": "大约 2500 年。",
+            "D": "大约 3000 年。"
           }
         },
         {
@@ -1198,7 +1269,8 @@ window.JINAN_PAPERS.push({
               "quilt 被子",
               "temperature 温度"
             ]
-          }
+          },
+          "stemZh": "睡药疗法的正确顺序是什么？\na. 用被子把病人盖住　b. 把温热的草药铺在床上\nc. 让病人躺到床上　d. 在病人身上再铺上更多的草药"
         },
         {
           "num": 13,
@@ -1220,7 +1292,8 @@ window.JINAN_PAPERS.push({
               "chronic 慢性的",
               "depend on 依靠"
             ]
-          }
+          },
+          "stemZh": "画线词 critical 是什么意思？"
         },
         {
           "num": 14,
@@ -1242,6 +1315,13 @@ window.JINAN_PAPERS.push({
               "bridge 桥梁",
               "play a part in 在……中起作用"
             ]
+          },
+          "stemZh": "我们可以从短文中推断出什么？",
+          "optionsZh": {
+            "A": "傣医药能治疗各种疾病。",
+            "B": "傣医药在文化交流中发挥着作用。",
+            "C": "只有睡药疗法是非物质文化遗产。",
+            "D": "傣医药主要用于治疗严重的疾病。"
           }
         },
         {
@@ -1264,6 +1344,13 @@ window.JINAN_PAPERS.push({
               "medicine 医药；医学",
               "title 标题"
             ]
+          },
+          "stemZh": "这篇短文的最佳标题是什么？",
+          "optionsZh": {
+            "A": "傣族村寨之旅",
+            "B": "傣族文化的未来",
+            "C": "走近傣医药",
+            "D": "傣医药的历史"
           }
         }
       ],
@@ -1723,6 +1810,13 @@ window.JINAN_PAPERS.push({
               "influence 影响",
               "hectare 公顷"
             ]
+          },
+          "stemZh": "第 2 段的主旨大意是什么？",
+          "optionsZh": {
+            "A": "中国植树的方法。",
+            "B": "中国的荒漠化问题。",
+            "C": "中国帮助非洲国家的原因。",
+            "D": "中国在防治荒漠化方面取得的进步。"
           }
         },
         {
@@ -1745,7 +1839,8 @@ window.JINAN_PAPERS.push({
               "drone 无人机",
               "solar panel 太阳能板"
             ]
-          }
+          },
+          "stemZh": "根据第 3 段，中国科学家是如何帮助毛里塔尼亚的？\na. 通过引进不同种类的植物。　b. 通过使用草方格沙障。\nc. 通过开发一套风力发电系统。　d. 通过使用机器人和无人机。"
         },
         {
           "num": 18,
@@ -1767,6 +1862,13 @@ window.JINAN_PAPERS.push({
               "protect 保护",
               "local 当地的"
             ]
+          },
+          "stemZh": "为什么要建中非绿色科技园？",
+          "optionsZh": {
+            "A": "为了给中国培训技术工人。",
+            "B": "为了给当地社区建一座机器人工厂。",
+            "C": "为了保护环境并帮助当地人。",
+            "D": "为了教更多的当地人制作太阳能板。"
           }
         },
         {
@@ -1789,6 +1891,13 @@ window.JINAN_PAPERS.push({
               "technology 技术",
               "magazine 杂志"
             ]
+          },
+          "stemZh": "这篇短文可能选自哪里？",
+          "optionsZh": {
+            "A": "一本科学杂志。",
+            "B": "一本健康指南。",
+            "C": "一本英语词典。",
+            "D": "一本旅行日记。"
           }
         },
         {
@@ -1811,6 +1920,13 @@ window.JINAN_PAPERS.push({
               "fight against 与……作斗争",
               "make efforts 努力"
             ]
+          },
+          "stemZh": "将来中国可能会为非洲国家做什么？",
+          "optionsZh": {
+            "A": "为他们建一些学校。",
+            "B": "帮助他们发展航天事业。",
+            "C": "向他们免费提供水果和蔬菜。",
+            "D": "继续帮助他们防治荒漠化。"
           }
         }
       ],
@@ -2744,31 +2860,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Just read for a short period every day."
+          "text": "Just read for a short period every day.",
+          "zh": "每天只读一小段时间就好。"
         },
         {
           "key": "B",
-          "text": "Reading is one of the greatest habits we can form."
+          "text": "Reading is one of the greatest habits we can form.",
+          "zh": "阅读是我们能够养成的最好的习惯之一。"
         },
         {
           "key": "C",
-          "text": "You can look up new words in a dictionary when necessary."
+          "text": "You can look up new words in a dictionary when necessary.",
+          "zh": "必要的时候，你可以在词典里查生词。"
         },
         {
           "key": "D",
-          "text": "Don't force yourself to read books that make you bored."
+          "text": "Don't force yourself to read books that make you bored.",
+          "zh": "不要强迫自己去读让你感到无聊的书。"
         },
         {
           "key": "E",
-          "text": "It is not a good idea to read many books at the same time."
+          "text": "It is not a good idea to read many books at the same time.",
+          "zh": "同时读很多本书不是个好主意。"
         },
         {
           "key": "F",
-          "text": "You can write down your feelings or key ideas in your notebook."
+          "text": "You can write down your feelings or key ideas in your notebook.",
+          "zh": "你可以把自己的感受或主要观点写在笔记本上。"
         },
         {
           "key": "G",
-          "text": "It takes a lot of money to buy different kinds of books to read."
+          "text": "It takes a lot of money to buy different kinds of books to read.",
+          "zh": "买各种各样的书来读要花很多钱。"
         }
       ]
     },
@@ -2838,6 +2961,12 @@ window.JINAN_PAPERS.push({
               "Why not do…? 为什么不……？",
               "useful 有用的"
             ]
+          },
+          "optionsZh": {
+            "A": "你的英语考试是什么时候？",
+            "B": "为什么不试试一些有用的方法呢？",
+            "C": "你应该熬夜背单词。",
+            "D": "你完成英语作业了吗？"
           }
         },
         {
@@ -2860,6 +2989,12 @@ window.JINAN_PAPERS.push({
               "link 连接",
               "exactly 完全正确"
             ]
+          },
+          "optionsZh": {
+            "A": "你的意思是把新单词和旧句子联系起来？",
+            "B": "你喜欢造英语句子吗？",
+            "C": "英语考试很容易吗？",
+            "D": "你能很快记住所有的单词吗？"
           }
         },
         {
@@ -2882,6 +3017,12 @@ window.JINAN_PAPERS.push({
               "review 复习",
               "anytime and anywhere 随时随地"
             ]
+          },
+          "optionsZh": {
+            "A": "它们能帮你随时随地复习单词。",
+            "B": "单词卡片一点用都没有。",
+            "C": "你需要在每张卡片上画漂亮的图画。",
+            "D": "你只能在英语课上使用它们。"
           }
         },
         {
@@ -2904,6 +3045,12 @@ window.JINAN_PAPERS.push({
               "regularly 定期地",
               "go over 复习"
             ]
+          },
+          "optionsZh": {
+            "A": "不要花时间复习单词。",
+            "B": "另外，要定期复习单词。",
+            "C": "考试并不重要。",
+            "D": "你可以在考试时抄单词。"
           }
         },
         {
@@ -2926,6 +3073,12 @@ window.JINAN_PAPERS.push({
               "have a try 试一试",
               "remember 记住"
             ]
+          },
+          "optionsZh": {
+            "A": "这对你来说听起来太难了。",
+            "B": "这比整夜背单词要好。",
+            "C": "你最好现在就放弃。",
+            "D": "这能帮你把单词记得更久。"
           }
         }
       ],
@@ -3168,6 +3321,13 @@ window.JINAN_PAPERS.push({
               "far from 远非",
               "practical 实用的"
             ]
+          },
+          "stemZh": "第 31 空：______，从一个绝妙的想法到一项实用的发明，这段历程远非易事。",
+          "optionsZh": {
+            "A": "虽然；尽管",
+            "B": "然而",
+            "C": "因此",
+            "D": "所以"
           }
         },
         {
@@ -3190,6 +3350,13 @@ window.JINAN_PAPERS.push({
               "fact 事实",
               "material 材料"
             ]
+          },
+          "stemZh": "第 32 空：但______是，他和团队为灯丝测试了 1600 多种材料，才找到一种效果好的。",
+          "optionsZh": {
+            "A": "梦想；梦",
+            "B": "计划",
+            "C": "事实",
+            "D": "观点；意见"
           }
         },
         {
@@ -3212,6 +3379,13 @@ window.JINAN_PAPERS.push({
               "belief 信念",
               "inspiration 灵感"
             ]
+          },
+          "stemZh": "第 33 空：他______成功来自 1% 的灵感加上 99% 的汗水。",
+          "optionsZh": {
+            "A": "相信；认为（believe 的过去式）",
+            "B": "钦佩；欣赏（admire 的过去式）",
+            "C": "探索；探究（explore 的过去式）",
+            "D": "建议；暗示（suggest 的过去式）"
           }
         },
         {
@@ -3234,6 +3408,13 @@ window.JINAN_PAPERS.push({
               "experiment 实验",
               "end in failure 以失败告终"
             ]
+          },
+          "stemZh": "第 34 空：这一坚定的信念______数千次实验，其中大多数都以失败告终。",
+          "optionsZh": {
+            "A": "导致；通向（lead to 的过去式）",
+            "B": "寻找（look for 的过去式）",
+            "C": "支持；维护（stand up for 的过去式）",
+            "D": "放弃（give up 的过去式）"
           }
         },
         {
@@ -3256,6 +3437,13 @@ window.JINAN_PAPERS.push({
               "see… as 把……看作",
               "accept… as 把……当作"
             ]
+          },
+          "stemZh": "第 35 空：他没有把这些看作浪费时间，而是把它们作为离成功更近的一步步台阶来______。",
+          "optionsZh": {
+            "A": "拒绝（refuse 的过去式）",
+            "B": "接受；认可（accept 的过去式）",
+            "C": "避免；躲开（avoid 的过去式）",
+            "D": "忘记（forget 的过去式）"
           }
         },
         {
@@ -3278,6 +3466,13 @@ window.JINAN_PAPERS.push({
               "just 只是",
               "once 曾经"
             ]
+          },
+          "stemZh": "第 36 空：“我没有失败。我______找到了一万种行不通的方法。”",
+          "optionsZh": {
+            "A": "甚至",
+            "B": "几乎；差不多",
+            "C": "仍然；还",
+            "D": "只是；仅仅"
           }
         },
         {
@@ -3300,6 +3495,13 @@ window.JINAN_PAPERS.push({
               "long-lasting 耐用的",
               "overnight 一夜之间"
             ]
+          },
+          "stemZh": "第 37 空：一种耐用、实用的电灯泡的______不是一夜之间就完成的。",
+          "optionsZh": {
+            "A": "价格",
+            "B": "尺寸；大小",
+            "C": "发明",
+            "D": "销售；出售"
           }
         },
         {
@@ -3322,6 +3524,13 @@ window.JINAN_PAPERS.push({
               "creative 有创造力的",
               "refusal 拒绝"
             ]
+          },
+          "stemZh": "第 38 空：它需要______思维和不肯放弃的精神。",
+          "optionsZh": {
+            "A": "创造性的；有创造力的",
+            "B": "传统的",
+            "C": "简单的",
+            "D": "奇怪的；陌生的"
           }
         },
         {
@@ -3344,6 +3553,13 @@ window.JINAN_PAPERS.push({
               "improve upon 改进",
               "version 版本"
             ]
+          },
+          "stemZh": "第 39 空：他______改进自己的设计，让每一个版本都比上一个好一点。",
+          "optionsZh": {
+            "A": "突然地",
+            "B": "仔细地；认真地",
+            "C": "迅速地；快速地",
+            "D": "最后；终于"
           }
         },
         {
@@ -3366,6 +3582,13 @@ window.JINAN_PAPERS.push({
               "finally 最终",
               "test 测试"
             ]
+          },
+          "stemZh": "第 40 空：最终，______无数次测试，他们发现碳化竹丝做的灯丝可以持续使用 1200 多个小时。",
+          "optionsZh": {
+            "A": "当……时；因为；作为",
+            "B": "在……之前",
+            "C": "在……之后",
+            "D": "当……的时候；然而"
           }
         },
         {
@@ -3388,6 +3611,13 @@ window.JINAN_PAPERS.push({
               "bamboo 竹子",
               "filament 灯丝"
             ]
+          },
+          "stemZh": "第 41 空：……他们发现碳化竹丝做的灯丝可以______1200 多个小时。",
+          "optionsZh": {
+            "A": "等待",
+            "B": "持续；维持",
+            "C": "停止",
+            "D": "停留；保持"
           }
         },
         {
@@ -3410,6 +3640,13 @@ window.JINAN_PAPERS.push({
               "productive 富有成效的",
               "breakthrough 突破"
             ]
+          },
+          "stemZh": "第 42 空：它改变了人们生活和工作的______，让夜晚也和白天一样富有成效。",
+          "optionsZh": {
+            "A": "原因；理由",
+            "B": "地方；地点",
+            "C": "时间",
+            "D": "方式；方法"
           }
         },
         {
@@ -3432,6 +3669,13 @@ window.JINAN_PAPERS.push({
               "continuous 连续不断的",
               "face 面对"
             ]
+          },
+          "stemZh": "第 43 空：……真正的成功往往来自持续不断的努力和面对困难的______。",
+          "optionsZh": {
+            "A": "运气",
+            "B": "勇气",
+            "C": "支持",
+            "D": "害怕；恐惧"
           }
         },
         {
@@ -3454,6 +3698,13 @@ window.JINAN_PAPERS.push({
               "object 物品",
               "unbelievable 难以置信的"
             ]
+          },
+          "stemZh": "第 44 空：……我们应该记住这件日常______背后那段令人难以置信的历程。",
+          "optionsZh": {
+            "A": "游戏；比赛",
+            "B": "物品；物体",
+            "C": "发现",
+            "D": "礼物"
           }
         },
         {
@@ -3476,6 +3727,13 @@ window.JINAN_PAPERS.push({
               "reality 现实",
               "even 即使"
             ]
+          },
+          "stemZh": "第 45 空：它提醒______，即使是最伟大的想法，也需要努力才能变成现实。",
+          "optionsZh": {
+            "A": "他们；她们；它们（宾格）",
+            "B": "我们自己",
+            "C": "他们自己；她们自己",
+            "D": "我们（宾格）"
           }
         }
       ],

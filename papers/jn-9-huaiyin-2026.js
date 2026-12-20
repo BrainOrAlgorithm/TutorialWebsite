@@ -46,6 +46,13 @@ window.JINAN_PAPERS.push({
               "machine n. 机器",
               "heart emergency 心脏急症"
             ]
+          },
+          "stemZh": "关于 AED，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "一个安全的箱子。",
+            "B": "一台智能的机器。",
+            "C": "一个用来做心肺复苏的玩具。",
+            "D": "一种药。"
           }
         },
         {
@@ -69,7 +76,8 @@ window.JINAN_PAPERS.push({
               "chest n. 胸部",
               "sticky pad 电极贴片"
             ]
-          }
+          },
+          "stemZh": "电极贴片应该贴在患者身上的什么位置？"
         },
         {
           "num": 23,
@@ -91,6 +99,13 @@ window.JINAN_PAPERS.push({
               "follow v. 遵循；按照……去做",
               "exactly adv. 确切地"
             ]
+          },
+          "stemZh": "画线词 This 指的是什么？",
+          "optionsZh": {
+            "A": "贴在胸口上的黏性贴片。",
+            "B": "AED 的语音提示。",
+            "C": "机器发出的电击。",
+            "D": "患者的心跳。"
           }
         },
         {
@@ -113,6 +128,13 @@ window.JINAN_PAPERS.push({
               "gym n. 健身房",
               "airport n. 机场"
             ]
+          },
+          "stemZh": "文中没有提到下列哪个地方放有 AED？",
+          "optionsZh": {
+            "A": "公园。",
+            "B": "健身房。",
+            "C": "机场。",
+            "D": "学校。"
           }
         },
         {
@@ -135,6 +157,13 @@ window.JINAN_PAPERS.push({
               "custom n. 风俗；习惯",
               "save lives 挽救生命"
             ]
+          },
+          "stemZh": "这篇短文可能选自网站的哪个栏目？",
+          "optionsZh": {
+            "A": "旅游。",
+            "B": "风俗。",
+            "C": "医疗保健。",
+            "D": "科学。"
           }
         }
       ],
@@ -602,6 +631,13 @@ window.JINAN_PAPERS.push({
               "dare to do 敢于做",
               "express v. 表达"
             ]
+          },
+          "stemZh": "Rick 过去是什么样的？",
+          "optionsZh": {
+            "A": "他总是和朋友们争吵。",
+            "B": "他害怕表达自己的想法。",
+            "C": "他根本不在乎别人的意见。",
+            "D": "他经常勇敢地表达自己的真实想法。"
           }
         },
         {
@@ -624,6 +660,13 @@ window.JINAN_PAPERS.push({
               "uncomfortable adj. 不舒服的",
               "agree with 同意；附和"
             ]
+          },
+          "stemZh": "Rick 为什么感到不舒服？",
+          "optionsZh": {
+            "A": "因为他失去了朋友。",
+            "B": "因为他的朋友们不听他的。",
+            "C": "因为他和朋友们吵了一架。",
+            "D": "因为他总是违背自己的意愿。"
           }
         },
         {
@@ -646,6 +689,13 @@ window.JINAN_PAPERS.push({
               "wise adj. 明智的；有智慧的",
               "humorous adj. 幽默的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述 Rick 的妈妈？",
+          "optionsZh": {
+            "A": "耐心又睿智。",
+            "B": "有创造力又诚实。",
+            "C": "自信又勇敢。",
+            "D": "细心又幽默。"
           }
         },
         {
@@ -669,6 +719,13 @@ window.JINAN_PAPERS.push({
               "get along with 与……和睦相处",
               "petty people 小人"
             ]
+          },
+          "stemZh": "文中画线句子是什么意思？",
+          "optionsZh": {
+            "A": "小人能和睦相处。",
+            "B": "君子总是想法一致。",
+            "C": "君子能与不同的想法和睦共处。",
+            "D": "小人从不和别人意见不同。"
           }
         },
         {
@@ -691,6 +748,13 @@ window.JINAN_PAPERS.push({
               "necessary adj. 必要的",
               "friendship n. 友谊"
             ]
+          },
+          "stemZh": "我们能从这个故事中学到什么？",
+          "optionsZh": {
+            "A": "沉默是金。",
+            "B": "遵守规则很重要。",
+            "C": "表达真实的想法是必要的。",
+            "D": "有不同的想法对友谊不利。"
           }
         }
       ],
@@ -1151,6 +1215,13 @@ window.JINAN_PAPERS.push({
               "desert greening 沙漠绿化",
               "donation n. 捐款"
             ]
+          },
+          "stemZh": "Sakolsky 捐钱是为了什么？",
+          "optionsZh": {
+            "A": "为了改善殷玉珍的生活。",
+            "B": "为了帮助植树。",
+            "C": "为了保护野生动物。",
+            "D": "为了制作短视频。"
           }
         },
         {
@@ -1174,7 +1245,8 @@ window.JINAN_PAPERS.push({
               "video call 视频通话",
               "after returning home 回国后"
             ]
-          }
+          },
+          "stemZh": "关于 Sakolsky 的下列事件，正确的顺序是什么？\n① 他向殷玉珍捐了款。\n② 他欣然接受了殷玉珍的邀请。\n③ 他通过视频通话和殷玉珍进行了交谈。\n④ 他和学生们分享了中国文化。"
         },
         {
           "num": 33,
@@ -1197,6 +1269,13 @@ window.JINAN_PAPERS.push({
               "give back 回报",
               "kindness n. 善意；善举"
             ]
+          },
+          "stemZh": "作者为什么在第 3 段提到那位网友的话？",
+          "optionsZh": {
+            "A": "为了分享他的生活经历。",
+            "B": "为了给读者提供一些建议。",
+            "C": "为了解释森林的生长。",
+            "D": "为了表达对善意的感谢。"
           }
         },
         {
@@ -1219,6 +1298,13 @@ window.JINAN_PAPERS.push({
               "lose contact 失去联系",
               "keep in touch with 与……保持联系"
             ]
+          },
+          "stemZh": "关于 Ronald Sakolsky，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "他在美国当护林员。",
+            "B": "他一直和殷玉珍保持着联系。",
+            "C": "他对自己小小的帮助带来的巨大成果感到惊讶。",
+            "D": "他 1999 年在毛乌素沙漠种了几千棵树。"
           }
         },
         {
@@ -1241,6 +1327,13 @@ window.JINAN_PAPERS.push({
               "difference n. 影响；变化",
               "take root 生根"
             ]
+          },
+          "stemZh": "哪一项可以作为这篇短文合适的标题？",
+          "optionsZh": {
+            "A": "沙漠上的辛勤付出",
+            "B": "地球上的共同家园",
+            "C": "一通短暂的电话，一段长久的友谊",
+            "D": "小小的举动，巨大的改变"
           }
         }
       ],
@@ -1668,6 +1761,13 @@ window.JINAN_PAPERS.push({
               "serve a purpose 起作用",
               "proper adj. 恰当的"
             ]
+          },
+          "stemZh": "作者是如何描述一个好句子的？",
+          "optionsZh": {
+            "A": "一个又长又详细的句子。",
+            "B": "一个使用了许多高级词汇的句子。",
+            "C": "一个每个词都放在恰当位置的句子。",
+            "D": "一个把主要意思重复好几遍的句子。"
           }
         },
         {
@@ -1690,7 +1790,8 @@ window.JINAN_PAPERS.push({
               "percent n. 百分之……",
               "confused adj. 困惑的"
             ]
-          }
+          },
+          "stemZh": "百分之多少的人难以理解那个由 46 个单词组成的句子？"
         },
         {
           "num": 38,
@@ -1712,6 +1813,13 @@ window.JINAN_PAPERS.push({
               "compare v. 比较",
               "simple adj. 简单的"
             ]
+          },
+          "stemZh": "第 3 段中画线词 contrast 是什么意思？",
+          "optionsZh": {
+            "A": "比较。",
+            "B": "报道。",
+            "C": "讨论。",
+            "D": "填充。"
           }
         },
         {
@@ -1735,6 +1843,13 @@ window.JINAN_PAPERS.push({
               "as a matter of fact 事实上",
               "ability n. 能力"
             ]
+          },
+          "stemZh": "根据这些建议，哪一个是恰当的句子？",
+          "optionsZh": {
+            "A": "这封信是由 Tom 写的。",
+            "B": "她有弹钢琴的能力。",
+            "C": "事实上，他擅长英语。",
+            "D": "Bob 和他的兄弟都喜欢打篮球。"
           }
         },
         {
@@ -1757,6 +1872,13 @@ window.JINAN_PAPERS.push({
               "avoid v. 避免",
               "wordy adj. 啰嗦的；冗长的"
             ]
+          },
+          "stemZh": "这篇短文主要讲了什么？",
+          "optionsZh": {
+            "A": "让句子变得优美的不同方法。",
+            "B": "正确使用主动语态和被动语态的方法。",
+            "C": "关于在写作中避免啰嗦句子的建议。",
+            "D": "年轻人喜欢超级英雄故事的原因。"
           }
         }
       ],
@@ -2699,31 +2821,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "The first Father's Day was celebrated in 1910."
+          "text": "The first Father's Day was celebrated in 1910.",
+          "zh": "第一个父亲节是在 1910 年庆祝的。"
         },
         {
           "key": "B",
-          "text": "A woman came up with the idea of Father's Day."
+          "text": "A woman came up with the idea of Father's Day.",
+          "zh": "一位女士提出了设立父亲节的想法。"
         },
         {
           "key": "C",
-          "text": "Father's Day is only celebrated in the United States."
+          "text": "Father's Day is only celebrated in the United States.",
+          "zh": "父亲节只在美国庆祝。"
         },
         {
           "key": "D",
-          "text": "Mothers are more important than fathers in a family."
+          "text": "Mothers are more important than fathers in a family.",
+          "zh": "在家庭中，母亲比父亲更重要。"
         },
         {
           "key": "E",
-          "text": "For daughters, father is the first man they look up to."
+          "text": "For daughters, father is the first man they look up to.",
+          "zh": "对女儿来说，父亲是她们第一个仰慕的男人。"
         },
         {
           "key": "F",
-          "text": "So it is important to show our love and thanks on that day."
+          "text": "So it is important to show our love and thanks on that day.",
+          "zh": "所以，在那一天表达我们的爱和感谢是很重要的。"
         },
         {
           "key": "G",
-          "text": "People celebrate it in many different and interesting ways."
+          "text": "People celebrate it in many different and interesting ways.",
+          "zh": "人们用许多不同而有趣的方式庆祝这个节日。"
         }
       ]
     },
@@ -2754,6 +2883,12 @@ window.JINAN_PAPERS.push({
               "space technology 航天科技",
               "develop v. 发展"
             ]
+          },
+          "optionsZh": {
+            "A": "我去了医院。",
+            "B": "我看了一场电影。",
+            "C": "我打了篮球。",
+            "D": "我参观了航天博物馆。"
           }
         },
         {
@@ -2776,6 +2911,12 @@ window.JINAN_PAPERS.push({
               "hero n. 英雄",
               "feel proud of 为……感到骄傲"
             ]
+          },
+          "optionsZh": {
+            "A": "太空旅行很受欢迎。",
+            "B": "他们是我们的英雄。",
+            "C": "太空中有星星。",
+            "D": "他们从来不需要训练。"
           }
         },
         {
@@ -2798,6 +2939,12 @@ window.JINAN_PAPERS.push({
               "travel to space 去太空",
               "over prep. 超过"
             ]
+          },
+          "optionsZh": {
+            "A": "航天员住在哪里？",
+            "B": "有多少名航天员去过太空？",
+            "C": "我们什么时候会去火星？",
+            "D": "航天员在太空中怎么吃饭？"
           }
         },
         {
@@ -2820,6 +2967,12 @@ window.JINAN_PAPERS.push({
               "the first ... to do 第一个做……的",
               "spacesuit n. 航天服"
             ]
+          },
+          "optionsZh": {
+            "A": "你最钦佩谁？",
+            "B": "一次太空旅行需要多长时间？",
+            "C": "航天员为什么要穿航天服？",
+            "D": "航天员在太空中做什么？"
           }
         },
         {
@@ -2842,6 +2995,12 @@ window.JINAN_PAPERS.push({
               "impossible adj. 不可能的",
               "spaceship n. 宇宙飞船"
             ]
+          },
+          "optionsZh": {
+            "A": "你还会再去航天博物馆吗？",
+            "B": "你会驾驶宇宙飞船吗？",
+            "C": "你将来想成为一名航天员吗？",
+            "D": "你喜欢旅行吗？"
           }
         }
       ],
@@ -3107,6 +3266,13 @@ window.JINAN_PAPERS.push({
               "owner n. 店主；主人",
               "exchange A for B 用 A 换 B"
             ]
+          },
+          "stemZh": "第 51 空：店主说，他可以和______做交易，用某些东西换取时间。",
+          "optionsZh": {
+            "A": "顾客（customer 的复数）",
+            "B": "学生（student 的复数）",
+            "C": "记者（reporter 的复数）",
+            "D": "科学家（scientist 的复数）"
           }
         },
         {
@@ -3129,6 +3295,13 @@ window.JINAN_PAPERS.push({
               "mysterious adj. 神秘的",
               "business n. 生意"
             ]
+          },
+          "stemZh": "第 52 空：一天，一个名叫 Tom 的年轻人走进了这家店，对店主的生意感到______。",
+          "optionsZh": {
+            "A": "严肃的；认真的",
+            "B": "积极的；活跃的",
+            "C": "好奇的",
+            "D": "有吸引力的"
           }
         },
         {
@@ -3151,6 +3324,13 @@ window.JINAN_PAPERS.push({
               "period n. 一段时间",
               "certainly adv. 当然"
             ]
+          },
+          "stemZh": "第 53 空：“当然可以，但你必须把你______中的一段时光给我。”",
+          "optionsZh": {
+            "A": "青春；青年时期",
+            "B": "生意；商业",
+            "C": "学习；研究",
+            "D": "未来；将来"
           }
         },
         {
@@ -3173,6 +3353,13 @@ window.JINAN_PAPERS.push({
               "childhood n. 童年",
               "without a second thought 不假思索"
             ]
+          },
+          "stemZh": "第 54 空：Tom 决定用自己______的童年——那些没有朋友、只有书本相伴的日子——去换钱。",
+          "optionsZh": {
+            "A": "勇敢的",
+            "B": "孤独的；寂寞的",
+            "C": "自由的；免费的",
+            "D": "艰难的；粗糙的"
           }
         },
         {
@@ -3195,6 +3382,13 @@ window.JINAN_PAPERS.push({
               "successful adj. 成功的",
               "achievement n. 成就"
             ]
+          },
+          "stemZh": "第 55 空：几年过去了，他的事业比以前更______了，但他的生活却开始被一种奇怪的空虚感填满。",
+          "optionsZh": {
+            "A": "受欢迎的；流行的",
+            "B": "充满希望的",
+            "C": "有帮助的；有益的",
+            "D": "成功的"
           }
         },
         {
@@ -3217,6 +3411,13 @@ window.JINAN_PAPERS.push({
               "be filled with 充满",
               "strange adj. 奇怪的"
             ]
+          },
+          "stemZh": "第 56 空：……但他的生活却开始被一种奇怪的______填满。",
+          "optionsZh": {
+            "A": "危险",
+            "B": "空虚；空洞",
+            "C": "惊喜；惊讶",
+            "D": "羞耻；遗憾"
           }
         },
         {
@@ -3239,6 +3440,13 @@ window.JINAN_PAPERS.push({
               "photo album 相册",
               "take after 长得像"
             ]
+          },
+          "stemZh": "第 57 空：在一个安静的夜晚，当他______一本旧相册时，他意识到关于童年的所有记忆都消失了。",
+          "optionsZh": {
+            "A": "切碎（cut up 的过去式）",
+            "B": "（长相、性格）像（take after 的过去式）",
+            "C": "退学；退出（drop out 的过去式）",
+            "D": "浏览；翻看（look through 的过去式）"
           }
         },
         {
@@ -3261,6 +3469,13 @@ window.JINAN_PAPERS.push({
               "valuable adj. 宝贵的",
               "secretly adv. 秘密地"
             ]
+          },
+          "stemZh": "第 58 空：______，他明白了：他独自度过的童年，是他学会独立与坚强的一段多么宝贵的时光。",
+          "optionsZh": {
+            "A": "通常；正常地",
+            "B": "最近",
+            "C": "突然",
+            "D": "秘密地；偷偷地"
           }
         },
         {
@@ -3283,6 +3498,13 @@ window.JINAN_PAPERS.push({
               "convenient adj. 方便的",
               "necessary adj. 必要的"
             ]
+          },
+          "stemZh": "第 59 空：……是他学会______和坚强的一段多么宝贵的时光。",
+          "optionsZh": {
+            "A": "方便的",
+            "B": "独立的",
+            "C": "必要的；必需的",
+            "D": "完成的；完整的"
           }
         },
         {
@@ -3305,6 +3527,13 @@ window.JINAN_PAPERS.push({
               "scared adj. 害怕的",
               "rush v. 冲；奔"
             ]
+          },
+          "stemZh": "第 60 空：Tom 害怕极了，他冲回“时间银行”，请求店主终止这笔______。",
+          "optionsZh": {
+            "A": "计划",
+            "B": "方式；道路",
+            "C": "承诺；诺言",
+            "D": "交易"
           }
         },
         {
@@ -3327,6 +3556,13 @@ window.JINAN_PAPERS.push({
               "regret v. 后悔",
               "achievement n. 成就"
             ]
+          },
+          "stemZh": "第 61 空：______他失去了所有的钱和多年辛苦奋斗换来的成就，他却并不后悔。",
+          "optionsZh": {
+            "A": "然而",
+            "B": "除非",
+            "C": "直到……为止",
+            "D": "尽管；虽然"
           }
         },
         {
@@ -3349,6 +3585,13 @@ window.JINAN_PAPERS.push({
               "unexpected adj. 意想不到的",
               "clearly adv. 清楚地"
             ]
+          },
+          "stemZh": "第 62 空：接着，意想不到的事情发生了。他能清晰地______自己的童年了。",
+          "optionsZh": {
+            "A": "回忆起；回想",
+            "B": "发现",
+            "C": "创造",
+            "D": "接受"
           }
         },
         {
@@ -3371,6 +3614,13 @@ window.JINAN_PAPERS.push({
               "peace n. 平静；安宁",
               "pride n. 自豪"
             ]
+          },
+          "stemZh": "第 63 空：在那一刻，他感到一种______感。",
+          "optionsZh": {
+            "A": "骄傲；自豪",
+            "B": "平静；和平",
+            "C": "自信；信心",
+            "D": "幽默"
           }
         },
         {
@@ -3393,6 +3643,13 @@ window.JINAN_PAPERS.push({
               "material wealth 物质财富",
               "valuable adj. 宝贵的"
             ]
+          },
+          "stemZh": "第 64 空：生命中最宝贵的东西不是物质财富，而是我们______的时光和我们珍藏的记忆。",
+          "optionsZh": {
+            "A": "卖；出售",
+            "B": "浪费",
+            "C": "度过；花费",
+            "D": "避免"
           }
         },
         {
@@ -3415,6 +3672,13 @@ window.JINAN_PAPERS.push({
               "precious adj. 宝贵的",
               "short-term adj. 短期的"
             ]
+          },
+          "stemZh": "第 65 空：永远不要用我们宝贵的时间去______短期的财富。",
+          "optionsZh": {
+            "A": "交换；交易",
+            "B": "节省；保存",
+            "C": "改变；兑换",
+            "D": "拿；带走"
           }
         }
       ],
