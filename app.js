@@ -356,6 +356,9 @@
     el.questionsView.classList.toggle("hidden", view !== "questions");
     el.textbooksView.classList.toggle("hidden", view !== "textbooks");
     el.favoritesView.classList.toggle("hidden", view !== "favorites");
+    const vocabView = document.getElementById("vocabView");
+    if (vocabView) vocabView.classList.toggle("hidden", view !== "vocab");
+    if (view === "vocab" && window.QuanchengVocab) window.QuanchengVocab.render();
 
     if (view === "papers") renderPapers();
     if (view === "wrongbook") renderWrongBook();
@@ -1675,8 +1678,10 @@
     showToast,
     isPaperFav: (id) => state.favPapers.includes(id),
     toggleFavPaper,
+    setView,
     onExamClosed: () => {
       updateWrongBadge();
+      if (state.view === "vocab" && window.QuanchengVocab) window.QuanchengVocab.render();
       if (state.view === "papers") renderPapers();
       if (state.view === "wrongbook") renderWrongBook();
       if (state.view === "favorites") renderFavoritesView();

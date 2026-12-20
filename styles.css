@@ -4793,7 +4793,7 @@ body.is-img-dragging {
 
   .mobile-stage-bar {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     position: sticky;
     top: 56px;
     z-index: 38;

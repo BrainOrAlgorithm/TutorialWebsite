@@ -1258,6 +1258,33 @@
     return safe;
   }
 
+  // ==================== 单词本：每个生词旁的“加入单词本”按钮 ====================
+  function vbCleanEn(en) {
+    return String(en || "")
+      .replace(/\[\[\d+\|([^\]]+?)\]\]/g, "$1")
+      .replace(/<\/?u>/gi, "")
+      .replace(/\*\*/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function vbBtnHTML(sec, w, pos, zh, en, enzh, find) {
+    const word = String(w || "").trim();
+    if (!word || !sec) return "";
+    const vb = window.QuanchengVocab;
+    const saved = Boolean(vb && vb.isSaved && vb.isSaved(word));
+    const tip = saved ? "已在单词本中（点击管理）" : "加入单词本";
+    return `<button type="button" class="vb-add${saved ? " is-saved" : ""}" data-vb-add="1" data-vb-w="${escapeHTML(word)}" data-vb-pos="${escapeHTML(pos || "")}" data-vb-zh="${escapeHTML(zh || "")}" data-vb-en="${escapeHTML(vbCleanEn(en))}" data-vb-enzh="${escapeHTML(enzh || "")}" data-vb-sec="${escapeHTML(sec.id)}"${find ? ' data-vb-find="1"' : ""} title="${tip}" aria-label="${tip}">${saved ? "✓" : "+"}</button>`;
+  }
+
+  // “word 释义”式的讲义词条拆成英文与中文
+  function vbSplitVocab(str) {
+    const t = String(str || "").trim();
+    const m = t.match(/^(.*?)(?:\s+((?:n|v|vt|vi|adj|adv|prep|conj|pron|num|phr|art|int|aux)\.(?:\s*[&/]\s*(?:n|v|adj|adv)\.)?))?\s*([\u3000-\u9fff（(【].*)$/);
+    if (!m || !/[A-Za-z]/.test(m[1] || "")) return null;
+    return { w: m[1].trim(), pos: (m[2] || "").trim(), zh: (m[3] || "").trim() };
+  }
+
   function renderTranslationHTML(sec) {
     const paras = [];
     sec.translation.forEach((item) => {
@@ -1271,7 +1298,7 @@
       <div class="tr-para">
         ${g.items.map((item) => {
           const words = Array.isArray(item.words) && item.words.length
-            ? `<div class="tr-words">${item.words.map((w) => `<span class="tr-word"><b>${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}</span>`).join("")}</div>`
+            ? `<div class="tr-words">${item.words.map((w) => `<span class="tr-word"><b>${escapeHTML(w.w)}</b>${w.pos ? `<i>${escapeHTML(w.pos)}</i>` : ""}${escapeHTML(w.zh || "")}${vbBtnHTML(sec, w.w, w.pos, w.zh, item.en, item.zh)}</span>`).join("")}</div>`
             : "";
           return `
             <div class="tr-sent${item.heading ? " tr-heading" : ""}">
@@ -1733,7 +1760,10 @@
     if (!isCollapsed) {
       if (unlocked) {
         const coreList = (h.corePoints || []).map((pt) => `<li>${renderRichText(pt)}</li>`).join("");
-        const vocabPills = (h.vocabulary || []).map((v) => `<span class="handout-vocab-pill">${escapeHTML(v)}</span>`).join("");
+        const vocabPills = (h.vocabulary || []).map((v) => {
+          const sp = vbSplitVocab(v);
+          return `<span class="handout-vocab-pill">${escapeHTML(v)}${sp ? vbBtnHTML(sec, sp.w, sp.pos, sp.zh, "", "", true) : ""}</span>`;
+        }).join("");
         bodyHTML = `
           <div class="handout-body">
             ${coreList ? `
@@ -1799,10 +1829,14 @@
   }
 
   // 范文中含有某段文字的那一句的中文翻译（词汇表“范文中的用法”一栏的后备中文）
-  function wgSentenceZh(sec, frag) {
+  function wgSentenceItem(sec, frag) {
     const f = String(frag || "").replace(/\s+/g, " ").trim().toLowerCase();
-    if (!f || !Array.isArray(sec.translation)) return "";
-    const hit = sec.translation.find((t) => t && t.en && String(t.en).replace(/\s+/g, " ").toLowerCase().includes(f));
+    if (!f || !Array.isArray(sec.translation)) return null;
+    return sec.translation.find((t) => t && t.en && vbCleanEn(t.en).toLowerCase().includes(f)) || null;
+  }
+
+  function wgSentenceZh(sec, frag) {
+    const hit = wgSentenceItem(sec, frag);
     return hit && hit.zh ? hit.zh : "";
   }
 
@@ -1898,7 +1932,8 @@
             <tbody>${vocab.map((v) => {
               const it = typeof v === "string" ? { w: v } : v;
               const useZh = it.inEssayZh || wgSentenceZh(sec, it.inEssay);
-              return `<tr><td><b>${escapeHTML(it.w || "")}</b>${it.pos ? ` <i>${escapeHTML(it.pos)}</i>` : ""}</td><td>${wgText(it.zh || "")}${it.note ? `<div class="wg-vnote">${wgText(it.note)}</div>` : ""}</td><td><div class="wg-use-en">${wgText(it.inEssay || "")}</div>${useZh ? `<div class="wg-use-zh">${wgText(useZh)}</div>` : ""}</td></tr>`;
+              const exItem = wgSentenceItem(sec, it.inEssay);
+              return `<tr><td><b>${escapeHTML(it.w || "")}</b>${it.pos ? ` <i>${escapeHTML(it.pos)}</i>` : ""}${vbBtnHTML(sec, it.w, it.pos, it.zh, exItem ? exItem.en : (it.inEssay || ""), exItem ? exItem.zh : (it.inEssayZh || ""))}</td><td>${wgText(it.zh || "")}${it.note ? `<div class="wg-vnote">${wgText(it.note)}</div>` : ""}</td><td><div class="wg-use-en">${wgText(it.inEssay || "")}</div>${useZh ? `<div class="wg-use-zh">${wgText(useZh)}</div>` : ""}</td></tr>`;
             }).join("")}</tbody>
           </table></div>
         </section>`);
@@ -3045,6 +3080,44 @@
     if (engineState.paper) renderExamWorkspace();
   }
 
+  function getCurrentPaper() {
+    return engineState.paper;
+  }
+
+  // 单词本“回到原文”：打开试卷 → 展开该大题的逐句翻译（作文则展开范文）→ 滚动并高亮例句
+  function openPaperAt(paperId, secId, sentenceEn) {
+    openPaper(paperId);
+    const paper = engineState.paper;
+    if (!paper || paper.id !== paperId) return;
+    const secIdx = (paper.sections || []).findIndex((x) => x.id === secId);
+    const sec = secIdx >= 0 ? paper.sections[secIdx] : null;
+    if (sec && isSectionUnlocked(secIdx)) {
+      if (sec.type === "writing") engineState.openEssaySections.add(sec.id);
+      else if (hasTranslation(sec)) engineState.transMode[sec.id] = "on";
+      else if (sec.handout) engineState.peekedHandouts.add(sec.id);
+      renderExamWorkspace();
+    }
+    const norm = (t) => String(t || "").replace(/\s+/g, " ").trim().toLowerCase();
+    setTimeout(() => {
+      const secEl = document.getElementById(`sec_${secId}`);
+      if (!secEl) return;
+      let target = secEl;
+      const want = norm(sentenceEn).slice(0, 48);
+      if (want) {
+        const hit = Array.from(secEl.querySelectorAll(".tr-sent")).find((n) => {
+          const en = n.querySelector(".tr-en");
+          return en && norm(en.textContent).includes(want);
+        });
+        if (hit) {
+          target = hit;
+          hit.classList.add("vb-flash");
+          setTimeout(() => hit.classList.remove("vb-flash"), 3200);
+        }
+      }
+      target.scrollIntoView({ block: "center", behavior: "smooth" });
+    }, 120);
+  }
+
   // ==================== 导出模式选择弹窗 ====================
   function openExportModal(paperId) {
     const paper = (window.JINAN_PAPERS || []).find((p) => p.id === paperId) || engineState.paper;
@@ -3482,6 +3555,8 @@
     openPaper,
     closePaper,
     refreshIfOpen,
+    getCurrentPaper,
+    openPaperAt,
     downloadPaperWord,
     downloadWrongBookWord,
     openExportModal,
