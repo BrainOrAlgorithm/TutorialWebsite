@@ -1357,8 +1357,9 @@ body .exam-workspace[data-theme="dark"] .say-btn.is-playing { background: #3b6fd
 /* 行内高公式（\dfrac 等）上下各留一点空，避免相邻两行的分子分母相碰 */
 .math-sol .katex .base, .q-ans-math .katex .base { margin: 0.18em 0; }
 /* 解题图可点击放大（手机端页面禁止双指缩放，靠这个看清细节） */
-.math-sol .ms-fig-svg[data-zoom-sol] { cursor: zoom-in; position: relative; }
-.math-sol .ms-fig-svg[data-zoom-sol]::after { content: "点击放大"; position: absolute; right: 4px; bottom: 4px; font-size: 11px; line-height: 1.5; color: #64748b; background: rgba(255,255,255,.88); border: 1px solid #e2e8f0; border-radius: 6px; padding: 0 6px; pointer-events: none; }
+.math-sol .ms-fig-svg[data-zoom-sol] { cursor: zoom-in; position: relative; padding-bottom: 22px; }
+.exam-workspace[data-theme="dark"] .math-sol .ms-fig-svg[data-zoom-sol] { padding-bottom: 26px; }
+.math-sol .ms-fig-svg[data-zoom-sol]::after { content: "点击放大"; position: absolute; right: 4px; bottom: 2px; font-size: 11px; line-height: 1.5; color: #64748b; background: rgba(255,255,255,.88); border: 1px solid #e2e8f0; border-radius: 6px; padding: 0 6px; pointer-events: none; }
 
 /* =========================================================================
    逐句语法点 + 本篇语法汇总 + 整篇连读高亮
