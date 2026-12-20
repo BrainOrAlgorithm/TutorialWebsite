@@ -1,0 +1,3098 @@
+[
+ {
+  "kind": "w",
+  "key": "schoolbag",
+  "text": "schoolbag.",
+  "asr": "Next word, school bag.",
+  "wer": 2.0,
+  "dur": 0.86,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "won-t-will-not",
+  "text": "won't = will not.",
+  "asr": "Next word, won't equals will not.",
+  "wer": 0.333,
+  "dur": 1.36,
+  "bytes": 6696
+ },
+ {
+  "kind": "w",
+  "key": "painting-class",
+  "text": "painting class.",
+  "asr": "Next word, painting class.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "cheer-up",
+  "text": "cheer up.",
+  "asr": "Next word, cheer up.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "useless",
+  "text": "useless.",
+  "asr": "Next word, useless.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "key-point",
+  "text": "key point.",
+  "asr": "Next word, key point.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "mosquito",
+  "text": "mosquito.",
+  "asr": "Next word, mosquito.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "drive-sb-crazy",
+  "text": "drive somebody crazy.",
+  "asr": "Next word, drive somebody crazy.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6720
+ },
+ {
+  "kind": "w",
+  "key": "mint",
+  "text": "mint.",
+  "asr": "Next word, mint.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "oil",
+  "text": "oil.",
+  "asr": "Next word, oil.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "drive-away",
+  "text": "drive away.",
+  "asr": "Next word, drive away.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "try-doing-sth",
+  "text": "try doing something.",
+  "asr": "Next word, try doing something.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "for-free",
+  "text": "for free.",
+  "asr": "Next word, for free.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "get-sth-ready",
+  "text": "get something ready.",
+  "asr": "Next word, get something ready.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-at",
+  "text": "call somebody at +.",
+  "asr": "Next word, call somebody at plus.",
+  "wer": 0.333,
+  "dur": 1.21,
+  "bytes": 6480
+ },
+ {
+  "kind": "w",
+  "key": "cut-up",
+  "text": "cut up.",
+  "asr": "Next word, cut up.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "olive-oil",
+  "text": "olive oil.",
+  "asr": "Next word, olive oil.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "on-top-of",
+  "text": "on top of.",
+  "asr": "Next word. On top of.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "community-center",
+  "text": "community center.",
+  "asr": "Next word, community center.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "cotton-cloth",
+  "text": "cotton cloth.",
+  "asr": "Next word, cotton cloth.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "summer-camp",
+  "text": "summer camp.",
+  "asr": "Next word, summer camp.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "lower-reaches",
+  "text": "lower reaches.",
+  "asr": "Next word, lower reaches.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "middle-reaches",
+  "text": "middle reaches.",
+  "asr": "Next word, middle reaches.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-to",
+  "text": "take somebody to.",
+  "asr": "Next word, take somebody too.",
+  "wer": 0.333,
+  "dur": 1.0,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "channel",
+  "text": "channel.",
+  "asr": "Next word, channel.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "puddle",
+  "text": "puddle.",
+  "asr": "Next word, puddle.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "near",
+  "text": "near.",
+  "asr": "Next word, near.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "maybe",
+  "text": "maybe.",
+  "asr": "Next word. Maybe.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "upper-reaches",
+  "text": "upper reaches.",
+  "asr": "Next word, upper reaches.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "mountain-top",
+  "text": "mountain top.",
+  "asr": "Next word, mountaintop.",
+  "wer": 1.0,
+  "dur": 0.95,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "bend",
+  "text": "bend.",
+  "asr": "Next word, bend.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "sand",
+  "text": "sand.",
+  "asr": "Next word, sand.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "dig",
+  "text": "dig.",
+  "asr": "Next word, dig.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "world",
+  "text": "world.",
+  "asr": "Next word, world.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "just-like",
+  "text": "just like.",
+  "asr": "Next word. Just like.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "lower-middle-upper-reaches",
+  "text": "lower.",
+  "asr": "Next word, lower.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "amnesia",
+  "text": "amnesia.",
+  "asr": "Next word, amnesia.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "be-aware-of",
+  "text": "be aware of.",
+  "asr": "Next word, be aware of.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "infancy",
+  "text": "infancy.",
+  "asr": "Next word, infancy.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "hippocampus",
+  "text": "hippocampus.",
+  "asr": "Next word, hippocampus.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "infant",
+  "text": "infant.",
+  "asr": "Next word, infant.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "do-experiments-on",
+  "text": "do experiments on.",
+  "asr": "Next word, do experiments on.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6528
+ },
+ {
+  "kind": "w",
+  "key": "early",
+  "text": "early.",
+  "asr": "Next word, early.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "happen-to-sb",
+  "text": "happen to somebody.",
+  "asr": "Next word, happen to somebody.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 6048
+ },
+ {
+  "kind": "w",
+  "key": "this-is-because",
+  "text": "this is because.",
+  "asr": "Next word. This is because.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "self-focused",
+  "text": "self-focused.",
+  "asr": "Next word, self-focused.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "take-time",
+  "text": "take time.",
+  "asr": "Next word. Take time.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "asian",
+  "text": "Asian.",
+  "asr": "Next word, Asian.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "detail",
+  "text": "detail.",
+  "asr": "Next word, detail.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "past",
+  "text": "past.",
+  "asr": "Next word, past.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "as-early-as",
+  "text": "as early as.",
+  "asr": "Next word, as early as.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "make-up",
+  "text": "make up.",
+  "asr": "Next word, make up.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "total",
+  "text": "total.",
+  "asr": "Next word, total.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "woodland",
+  "text": "woodland.",
+  "asr": "Next word. Woodland",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "rain-forest",
+  "text": "rain forest.",
+  "asr": "Next word, rainforest.",
+  "wer": 1.0,
+  "dur": 1.02,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "report-on",
+  "text": "report on.",
+  "asr": "Next word, report on.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "at-risk",
+  "text": "at risk.",
+  "asr": "Next word, at risk.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "northern",
+  "text": "northern.",
+  "asr": "Next word, northern.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "quite",
+  "text": "quite.",
+  "asr": "Next word, quite.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "snowfall",
+  "text": "snowfall.",
+  "asr": "Next word, snowfall.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "mile",
+  "text": "mile.",
+  "asr": "Next word, mile.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "even-so",
+  "text": "even so.",
+  "asr": "Next word. Even so.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "fox",
+  "text": "fox.",
+  "asr": "Next word, Fox.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "hare",
+  "text": "hare.",
+  "asr": "Next word, hair.",
+  "wer": 1.0,
+  "dur": 0.61,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "wolf",
+  "text": "wolf.",
+  "asr": "Next word, wolf.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "as-many-as",
+  "text": "as many as.",
+  "asr": "Next word. As many as.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "species",
+  "text": "species.",
+  "asr": "Next word, species.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "breeding",
+  "text": "breeding.",
+  "asr": "Next word, breeding.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "threat",
+  "text": "threat.",
+  "asr": "Next word, threat.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "faster-and-faster",
+  "text": "faster and faster.",
+  "asr": "Next word, faster and faster.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
+  "key": "wood",
+  "text": "wood.",
+  "asr": "Next word, would.",
+  "wer": 1.0,
+  "dur": 0.6,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "construction",
+  "text": "construction.",
+  "asr": "Next word, construction.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "make-space-for",
+  "text": "make space for.",
+  "asr": "Next word, make space for.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "coal",
+  "text": "coal.",
+  "asr": "Next word. Coal.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2544
+ },
+ {
+  "kind": "w",
+  "key": "mining",
+  "text": "mining.",
+  "asr": "Next word, mining.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "industry",
+  "text": "industry.",
+  "asr": "Next word, industry.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "threaten",
+  "text": "threaten.",
+  "asr": "Next word, threaten.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "risk",
+  "text": "risk.",
+  "asr": "Next word, risk.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "environmental",
+  "text": "environmental.",
+  "asr": "Next word, environmental.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "protected-area",
+  "text": "protected area.",
+  "asr": "Next word, protected area.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "replant",
+  "text": "replant.",
+  "asr": "Next word, replant.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "management",
+  "text": "management.",
+  "asr": "Next word, management.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "wearable",
+  "text": "wearable.",
+  "asr": "Next word. Wearable.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "smartwatch",
+  "text": "smartwatch.",
+  "asr": "Next word, smartwatch.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "allow-sb-to-do-sth",
+  "text": "allow somebody to do something.",
+  "asr": "Next word, allow somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8784
+ },
+ {
+  "kind": "w",
+  "key": "track",
+  "text": "track.",
+  "asr": "Next word. Track.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "dependence",
+  "text": "dependence.",
+  "asr": "Next word. Dependence.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "consider-as",
+  "text": "consider something as something.",
+  "asr": "Next word, consider something is something.",
+  "wer": 0.25,
+  "dur": 1.47,
+  "bytes": 8328
+ },
+ {
+  "kind": "w",
+  "key": "fitness",
+  "text": "fitness.",
+  "asr": "Next word, fitness.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "medical",
+  "text": "medical.",
+  "asr": "Next word, medical.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "catch-oneself-doing-sth",
+  "text": "catch oneself doing something.",
+  "asr": "Next word. Catch oneself doing something.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 8328
+ },
+ {
+  "kind": "w",
+  "key": "break-the-habit",
+  "text": "break the habit.",
+  "asr": "Next word, break the habit.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "need",
+  "text": "need.",
+  "asr": "Next word. Need.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "take-over",
+  "text": "take over.",
+  "asr": "Next word. Take over.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "rethink_v",
+  "text": "rethink.",
+  "asr": "Next word, rethink.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "tech-free",
+  "text": "tech-free.",
+  "asr": "Next word, tech-free.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "allow-for",
+  "text": "allow for.",
+  "asr": "Next word. Allow for.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "mindful",
+  "text": "mindful.",
+  "asr": "Next word, mindful.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "power-up",
+  "text": "power up.",
+  "asr": "Next word, power up.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "bedtime",
+  "text": "bedtime.",
+  "asr": "Next word, bedtime.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "beneficial",
+  "text": "beneficial.",
+  "asr": "Next word, beneficial.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "data-driven",
+  "text": "data-driven.",
+  "asr": "Next word, data-driven.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "present-moment",
+  "text": "present moment.",
+  "asr": "Next word, present moment.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "again",
+  "text": "again.",
+  "asr": "Next word. Again.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "how-many-times",
+  "text": "how many times.",
+  "asr": "Next word. How many times?",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "write",
+  "text": "write.",
+  "asr": "Next word. Write.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "how-do-you-like",
+  "text": "How do you like?",
+  "asr": "Next word, how do you like?",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "here-you-are",
+  "text": "here you are.",
+  "asr": "Next word. Here you are.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "for-long",
+  "text": "for long.",
+  "asr": "Next word. For long.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "bookshop",
+  "text": "bookshop.",
+  "asr": "Next word, Bookshop.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "be-far-from",
+  "text": "be far from.",
+  "asr": "Next word. Be far from.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "ride",
+  "text": "ride.",
+  "asr": "Next word, ride.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "bench",
+  "text": "bench.",
+  "asr": "Next word, bench.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "break-the-silence",
+  "text": "break the silence.",
+  "asr": "Next word, break the silence.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "silence",
+  "text": "silence.",
+  "asr": "Next word, silence.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "day-after-day",
+  "text": "day after day.",
+  "asr": "Next word, day after day.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "have-no-idea",
+  "text": "have no idea.",
+  "asr": "Next word. Have no idea.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "in-doubt",
+  "text": "in doubt.",
+  "asr": "Next word, in doubt.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "thoughtfully",
+  "text": "thoughtfully.",
+  "asr": "Next word, thoughtfully.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "purpose",
+  "text": "purpose.",
+  "asr": "Next word, purpose.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "guy",
+  "text": "guy.",
+  "asr": "Next word. Guy.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2424
+ },
+ {
+  "kind": "w",
+  "key": "smile",
+  "text": "smile.",
+  "asr": "Next word, smile.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "eyebrow",
+  "text": "eyebrow.",
+  "asr": "Next word. Eyebrow.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "themselves",
+  "text": "themselves.",
+  "asr": "Next word, themselves.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "find-meaning-in",
+  "text": "find meaning in.",
+  "asr": "Next word, find meaning in.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "for-a-moment",
+  "text": "for a moment.",
+  "asr": "Next word. For a moment.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "unimportant",
+  "text": "unimportant.",
+  "asr": "Next word, unimportant.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "be-up-to-sb",
+  "text": "be up to somebody.",
+  "asr": "Next word. Be up to somebody.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "see-the-bigger-picture",
+  "text": "see the bigger picture.",
+  "asr": "Next word, see the bigger picture.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
+  "key": "the-way",
+  "text": "the way.",
+  "asr": "Next word, the way.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "look-around",
+  "text": "look around.",
+  "asr": "Next word, look around.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "get-it",
+  "text": "get it.",
+  "asr": "Next word. Get it.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "give",
+  "text": "give.",
+  "asr": "Next word, give.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "busy",
+  "text": "busy.",
+  "asr": "Next word, busy.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "ethnic",
+  "text": "ethnic.",
+  "asr": "Next word, ethnic.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "clothing",
+  "text": "clothing.",
+  "asr": "Next word, clothing.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "turn-heads",
+  "text": "turn heads.",
+  "asr": "Next word, turn heads.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "american",
+  "text": "American.",
+  "asr": "Next word, American.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "have-a-love-for",
+  "text": "have a love for.",
+  "asr": "Next word, have a love for.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "the-longer-the-more",
+  "text": "the longer ..., the more.",
+  "asr": "Next word, the longer's the more.",
+  "wer": 0.25,
+  "dur": 1.21,
+  "bytes": 6360
+ },
+ {
+  "kind": "w",
+  "key": "series",
+  "text": "series.",
+  "asr": "Next word. Series.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "foreigner",
+  "text": "foreigner.",
+  "asr": "Next word, foreigner.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "begin-with",
+  "text": "begin with.",
+  "asr": "Next word. Begin with.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "mongolian",
+  "text": "Mongolian.",
+  "asr": "Next word, Mongolian.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "take-photos-with-sb",
+  "text": "take photos with somebody.",
+  "asr": "Next word, take photos with somebody.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 8280
+ },
+ {
+  "kind": "w",
+  "key": "learn-more-about",
+  "text": "learn more about.",
+  "asr": "Next word, learn more about.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "look-into",
+  "text": "look into.",
+  "asr": "Next word. Look into.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "ethnic-group",
+  "text": "ethnic group.",
+  "asr": "Next word, ethnic group.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "fashion",
+  "text": "fashion.",
+  "asr": "Next word, fashion.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "lately",
+  "text": "lately.",
+  "asr": "Next word. Lately.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "take-a-closer-look-at",
+  "text": "take a closer look at.",
+  "asr": "Next word. Take a closer look at.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "folk-dance",
+  "text": "folk dance.",
+  "asr": "Next word. Folk dance.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "noodles",
+  "text": "noodles.",
+  "asr": "Next word. Noodles.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "for-breakfast",
+  "text": "for breakfast.",
+  "asr": "Next word, for breakfast.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "are-there-any",
+  "text": "Are there any?",
+  "asr": "Next word. Are there any?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "how-long",
+  "text": "How long.",
+  "asr": "Next word. How long?",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "come-to-our-school",
+  "text": "come to our school.",
+  "asr": "Next word, come to our school.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "birthday-gift",
+  "text": "birthday gift.",
+  "asr": "Next word, birthday gift.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "give-advice",
+  "text": "give advice.",
+  "asr": "Next word, give advice.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "scarf",
+  "text": "scarf.",
+  "asr": "Next word, scarf.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "knife",
+  "text": "knife.",
+  "asr": "Next word, knife.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "poetry",
+  "text": "poetry.",
+  "asr": "Next word, poetry.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "classic",
+  "text": "classic.",
+  "asr": "Next word, classic.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "aloud",
+  "text": "aloud.",
+  "asr": "Next word. Allowed.",
+  "wer": 1.0,
+  "dur": 0.64,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "most-importantly",
+  "text": "most importantly.",
+  "asr": "Next word, most importantly.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "calm",
+  "text": "calm.",
+  "asr": "Next word. Comm.",
+  "wer": 1.0,
+  "dur": 0.59,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "exercise-one-s-memory",
+  "text": "exercise one's memory.",
+  "asr": "Next word, exercise one's memory.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7992
+ },
+ {
+  "kind": "w",
+  "key": "offer-a-chance-to-do",
+  "text": "offer a chance to do.",
+  "asr": "Next word, offer a chance to do.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "share-the-same-hobby",
+  "text": "share the same hobby.",
+  "asr": "Next word, share the same hobby.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6384
+ },
+ {
+  "kind": "w",
+  "key": "stay-calm-and-confident",
+  "text": "stay calm and confident.",
+  "asr": "Next word. Stay calm and confident.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8136
+ },
+ {
+  "kind": "w",
+  "key": "offer-a-chance-to-do-sth",
+  "text": "offer a chance to do something.",
+  "asr": "Next word. Offer a chance to do something.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8568
+ },
+ {
+  "kind": "s",
+  "key": "c31601f1",
+  "text": "Notice:.",
+  "asr": "Notice.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4080
+ },
+ {
+  "kind": "s",
+  "key": "cbd69351",
+  "text": "Are mosquitoes driving you crazy?",
+  "asr": "Are mosquitoes driving you crazy?",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9768
+ },
+ {
+  "kind": "s",
+  "key": "af6c73c9",
+  "text": "This summer, make some mint oil to drive them away!",
+  "asr": "This summer, make some mint oil to drive them away.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "7fdbde74",
+  "text": "This weekend, you can try making mint oil FOR FREE.",
+  "asr": "This weekend, you can try making mint oil for free.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 15000
+ },
+ {
+  "kind": "s",
+  "key": "0b511ef1",
+  "text": "Time: nine a.m. to eleven fifty a.m. Saturday (April 25).",
+  "asr": "Time 9 a.m. to 11 50 a.m. Saturday April 25",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 22104
+ },
+ {
+  "kind": "s",
+  "key": "43abfe67",
+  "text": "Place: Sunshine Community Center.",
+  "asr": "Place Sunshine Community Center.",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 10704
+ },
+ {
+  "kind": "s",
+  "key": "a435f543",
+  "text": "Please note: We'll get all the tools and materials ready.",
+  "asr": "Please note, we'll get all the tools and materials ready.",
+  "wer": 0.0,
+  "dur": 3.16,
+  "bytes": 14976
+ },
+ {
+  "kind": "s",
+  "key": "a5f95e03",
+  "text": "For 40 people only.",
+  "asr": "for 40 people only.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7704
+ },
+ {
+  "kind": "s",
+  "key": "40f8c582",
+  "text": "First come, first served.",
+  "asr": "First come, first served.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 8592
+ },
+ {
+  "kind": "s",
+  "key": "9259f7df",
+  "text": "Call Lucy at 34589999 by seven p.m. Friday.",
+  "asr": "Call Lucy at 34,580, 9,999 by 7 p.m. Friday.",
+  "wer": 1.5,
+  "dur": 7.38,
+  "bytes": 33240
+ },
+ {
+  "kind": "s",
+  "key": "2311f666",
+  "text": "Steps: Cut up the mint.",
+  "asr": "Steps cut up the mint.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 7008
+ },
+ {
+  "kind": "s",
+  "key": "9057d245",
+  "text": "Put it into a bottle with olive oil.",
+  "asr": "Put it into a bottle with olive oil.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9888
+ },
+ {
+  "kind": "s",
+  "key": "81cce35b",
+  "text": "Cover the bottle and place it in hot water.",
+  "asr": "Cover the bottle and place it in hot water.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 11904
+ },
+ {
+  "kind": "s",
+  "key": "8bbbdd5e",
+  "text": "When the water cools down, move the bottle to a warm area and leave it there for at least two hours.",
+  "asr": "When the water cools down, move the bottle to a warm area and leave it there for at least two hours.",
+  "wer": 0.0,
+  "dur": 5.62,
+  "bytes": 25800
+ },
+ {
+  "kind": "s",
+  "key": "93a7a1b2",
+  "text": "Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle.",
+  "asr": "Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle.",
+  "wer": 0.0,
+  "dur": 4.55,
+  "bytes": 20448
+ },
+ {
+  "kind": "s",
+  "key": "abec725e",
+  "text": "Let the oil go through the cloth into the bottle.",
+  "asr": "Let the oil go through the cloth into the bottle.",
+  "wer": 0.0,
+  "dur": 2.3,
+  "bytes": 11352
+ },
+ {
+  "kind": "s",
+  "key": "1a1e0d98",
+  "text": "October 9th, Lower Reaches:.",
+  "asr": "October 9 – Lower reaches.",
+  "wer": 0.25,
+  "dur": 1.96,
+  "bytes": 9288
+ },
+ {
+  "kind": "s",
+  "key": "dfa0029e",
+  "text": "Today was the first day of the summer camp.",
+  "asr": "Today was the first day of the summer camp.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 12384
+ },
+ {
+  "kind": "s",
+  "key": "30bfb136",
+  "text": "Ms. Ella asked my classmates and me to watch a river in the forest.",
+  "asr": "Ms. Ella asked my classmates and me to watch a river in the forest.",
+  "wer": 0.0,
+  "dur": 4.01,
+  "bytes": 19704
+ },
+ {
+  "kind": "s",
+  "key": "9ec6a27f",
+  "text": "So we went to the lower reaches.",
+  "asr": "So we went to the lower reaches.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 9096
+ },
+ {
+  "kind": "s",
+  "key": "23b4294f",
+  "text": "It was such a rainy day and my feet were completely wet!",
+  "asr": "It was such a rainy day and my feet were completely wet.",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15504
+ },
+ {
+  "kind": "s",
+  "key": "cf0c16af",
+  "text": "Boring!",
+  "asr": "Boring.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3600
+ },
+ {
+  "kind": "s",
+  "key": "22a67ecc",
+  "text": "Another school task!",
+  "asr": "Another school task.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7272
+ },
+ {
+  "kind": "s",
+  "key": "d8f0062d",
+  "text": "I took some photos because I had to.",
+  "asr": "I took some photos because I had to.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 10752
+ },
+ {
+  "kind": "s",
+  "key": "336916f8",
+  "text": "October 10th, Middle Reaches:.",
+  "asr": "Oct. 10, Middle reaches.",
+  "wer": 0.5,
+  "dur": 1.94,
+  "bytes": 9384
+ },
+ {
+  "kind": "s",
+  "key": "9638fc50",
+  "text": "Ms. Ella took us to the side channels of the middle reaches.",
+  "asr": "Ms. Ella took us to the side channels of the middle reaches.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "7305e7d7",
+  "text": "We found a puddle there.",
+  "asr": "We found a puddle there.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6600
+ },
+ {
+  "kind": "s",
+  "key": "bf9c34f2",
+  "text": "Ms. Ella told us to look more closely.",
+  "asr": "Ms. Ella told us to look more closely.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11160
+ },
+ {
+  "kind": "s",
+  "key": "00751a7e",
+  "text": "I moved nearer.",
+  "asr": "I moved nearer.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5568
+ },
+ {
+  "kind": "s",
+  "key": "4f918445",
+  "text": "There were little green balls in the water!",
+  "asr": "there were little green balls in the water.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10248
+ },
+ {
+  "kind": "s",
+  "key": "94c589f3",
+  "text": "I checked my book and found out they are called Volvox algae.",
+  "asr": "I checked my book and found out they are called volvox algae.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 15336
+ },
+ {
+  "kind": "s",
+  "key": "6165abbb",
+  "text": "They can make their own food and produce O2.",
+  "asr": "They can make their own food and produce O2.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "12017a75",
+  "text": "How amazing!",
+  "asr": "How amazing.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5304
+ },
+ {
+  "kind": "s",
+  "key": "43689c4f",
+  "text": "Maybe watching closely isn't so bad.",
+  "asr": "Maybe watching closely isn't so bad.",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 10968
+ },
+ {
+  "kind": "s",
+  "key": "949f8ae8",
+  "text": "October 11th, Upper Reaches:.",
+  "asr": "October 11th Upper reaches",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "2a295407",
+  "text": "Today was our last day at the river.",
+  "asr": "Today was our last day at the river.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 10488
+ },
+ {
+  "kind": "s",
+  "key": "a8b05472",
+  "text": "From the mountain top, we watched it turn and bend.",
+  "asr": "From the mountaintop, we watched it turn and bend.",
+  "wer": 0.2,
+  "dur": 2.85,
+  "bytes": 13224
+ },
+ {
+  "kind": "s",
+  "key": "60d83158",
+  "text": "\"Why do rivers bend?\" I asked.",
+  "asr": "Why do rivers bend? I asked.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 10680
+ },
+ {
+  "kind": "s",
+  "key": "72a1d81b",
+  "text": "Ms. Ella smiled, \"Let's make a model on the sand, so we can learn the rivers' changes along the way.\"",
+  "asr": "Ms. Ellis smiled, let's make a model on the sand so we can learn the river's changes along the way.",
+  "wer": 0.05,
+  "dur": 5.88,
+  "bytes": 28416
+ },
+ {
+  "kind": "s",
+  "key": "544fb687",
+  "text": "We dug a path and poured water from our bottles.",
+  "asr": "We dug a path and poured water from our bottles.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13032
+ },
+ {
+  "kind": "s",
+  "key": "b672d433",
+  "text": "Then we learnt that rivers bend because water moves faster on the outside and slower on the inside.",
+  "asr": "Then we learnt that rivers bend because water moves faster on the outside and slower on the inside.",
+  "wer": 0.0,
+  "dur": 6.11,
+  "bytes": 28200
+ },
+ {
+  "kind": "s",
+  "key": "0ea613b0",
+  "text": "In every long river, the start, the middle and the end can feel like completely different worlds.",
+  "asr": "In every long river, the start, the middle, and the end can feel like completely different worlds.",
+  "wer": 0.0,
+  "dur": 5.74,
+  "bytes": 25944
+ },
+ {
+  "kind": "s",
+  "key": "12cf440a",
+  "text": "Just like a famous writer said, \"Nature is the best teacher.\"",
+  "asr": "Just like a famous writer said, nature is the best teacher.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16992
+ },
+ {
+  "kind": "s",
+  "key": "d87f0058",
+  "text": "Do you have memories from when you were a baby?",
+  "asr": "Do you have memories from when you were a baby?",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11016
+ },
+ {
+  "kind": "s",
+  "key": "2345bcd7",
+  "text": "Most of us don't have them.",
+  "asr": "Most of us don't have them.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7704
+ },
+ {
+  "kind": "s",
+  "key": "25d8c739",
+  "text": "This is called \"childhood amnesia\".",
+  "asr": "This is called childhood amnesia.",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "036da463",
+  "text": "However, these memories are actually kept in the brain until we become adults, even though we aren't aware of them.",
+  "asr": "However, these memories are actually kept in the brain until we become adults, even though we aren't aware of them.",
+  "wer": 0.0,
+  "dur": 6.54,
+  "bytes": 30816
+ },
+ {
+  "kind": "s",
+  "key": "fa33ce7d",
+  "text": "Professor Cristina Alberini at New York University found that the experiences learned in infancy are kept as hidden memories.",
+  "asr": "Professor Christina Alberini at New York University found that the experiences learned in infancy are kept as hidden memories.",
+  "wer": 0.053,
+  "dur": 8.35,
+  "bytes": 38928
+ },
+ {
+  "kind": "s",
+  "key": "01d5fdc6",
+  "text": "It happens in the hippocampus when an infant's brain is growing.",
+  "asr": "It happens in the hippocampus when an infant's brain is growing.",
+  "wer": 0.0,
+  "dur": 3.65,
+  "bytes": 17304
+ },
+ {
+  "kind": "s",
+  "key": "1ac7a452",
+  "text": "Changes in brain chemicals help this process.",
+  "asr": "Changes in brain chemicals help this process.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 13992
+ },
+ {
+  "kind": "s",
+  "key": "ac82a365",
+  "text": "Alberini did experiments on mice and found that adding some chemicals later can bring back hidden memories.",
+  "asr": "Alberini did experiments on mice and found that adding some chemicals later can bring back hidden memories.",
+  "wer": 0.0,
+  "dur": 6.44,
+  "bytes": 29952
+ },
+ {
+  "kind": "s",
+  "key": "e1559ca2",
+  "text": "This shows that early memories aren't lost but are kept.",
+  "asr": "This shows that early memories aren't lost, but are kept.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 14952
+ },
+ {
+  "kind": "s",
+  "key": "659b37aa",
+  "text": "Although most of us can't remember the things that happened to us when we were little, the age at which each person has their first memory can be different.",
+  "asr": "Although most of us can't remember the things that happened to us when we were little, the age at which each person has their first memory can be different.",
+  "wer": 0.0,
+  "dur": 8.5,
+  "bytes": 40056
+ },
+ {
+  "kind": "s",
+  "key": "3bfd1075",
+  "text": "Different backgrounds may explain the difference.",
+  "asr": "Different backgrounds may explain the difference.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12168
+ },
+ {
+  "kind": "s",
+  "key": "4a2c88fe",
+  "text": "Professor Wang Qi at Cornell University in the US has shown that the earliest memories of Americans date back to around 3.5 years of age, almost six months earlier than in Chinese people.",
+  "asr": "Professor Wang Qi at Cornell University in the U.S. has shown that the earliest memories of Americans date back to around 3.5 years of age, almost six months earlier than in Chinese people.",
+  "wer": 0.059,
+  "dur": 12.79,
+  "bytes": 57552
+ },
+ {
+  "kind": "s",
+  "key": "274d7fad",
+  "text": "Wang said that this is because American people are more self-focused.",
+  "asr": "Wang said that this is because American people are more self-focused.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 19920
+ },
+ {
+  "kind": "s",
+  "key": "cbbe089e",
+  "text": "However, in Asia, people play more roles in society and have more relationships with others.",
+  "asr": "However, in Asia, people play more roles in society and have more relationships with others.",
+  "wer": 0.0,
+  "dur": 5.86,
+  "bytes": 27360
+ },
+ {
+  "kind": "s",
+  "key": "87672e62",
+  "text": "So it may take more time for Asian babies to remember many details.",
+  "asr": "so it may take more time for Asian babies to remember many details.",
+  "wer": 0.0,
+  "dur": 4.02,
+  "bytes": 18912
+ },
+ {
+  "kind": "s",
+  "key": "13edb933",
+  "text": "How often parents talk about past experiences with their children can also influence when first memories appear.",
+  "asr": "How often parents talk about past experiences with their children can also influence when first memories appear.",
+  "wer": 0.0,
+  "dur": 6.7,
+  "bytes": 32280
+ },
+ {
+  "kind": "s",
+  "key": "cc84e946",
+  "text": "New Zealand's Maori people have their first memories as early as at the age of 2.5.",
+  "asr": "New Zealand's Maori people have their first memories as early as at the age of 2.5.",
+  "wer": 0.0,
+  "dur": 5.25,
+  "bytes": 25680
+ },
+ {
+  "kind": "s",
+  "key": "2d53e0e5",
+  "text": "It's because the Maori culture values stories and deep conversations about past events.",
+  "asr": "It's because the Marry culture values stories and deep conversations about past events.",
+  "wer": 0.077,
+  "dur": 5.49,
+  "bytes": 26016
+ },
+ {
+  "kind": "s",
+  "key": "de873edd",
+  "text": "Snow forests make up about 30% of the world's total forest areas.",
+  "asr": "Snow forests make up about 30 percent of the world's total forest areas.",
+  "wer": 0.0,
+  "dur": 4.72,
+  "bytes": 22968
+ },
+ {
+  "kind": "s",
+  "key": "edffffc4",
+  "text": "These wonderful woodlands are not as famous as the Amazon or other rain forests, but they are important.",
+  "asr": "These wonderful woodlands are not as famous as the Amazon or other rain forests, but they are important.",
+  "wer": 0.0,
+  "dur": 6.57,
+  "bytes": 30960
+ },
+ {
+  "kind": "s",
+  "key": "00f43a9a",
+  "text": "To mark the International Day of Forests, we report on why they are so important for Earth's health and why they are at risk.",
+  "asr": "To mark the International Day of Forests, we report on why they are so important for Earth's health and why they are at risk.",
+  "wer": 0.0,
+  "dur": 7.25,
+  "bytes": 33240
+ },
+ {
+  "kind": "s",
+  "key": "2bc5e249",
+  "text": "Also known as northern or taiga forests, snow forests are found in the far north of the world, in areas that are quite cold and usually have a lot of snowfall.",
+  "asr": "also known as northern or taiga forests. Snow forests are found in the far north of the world in areas that are quite cold and usually have a lot of snowfall.",
+  "wer": 0.0,
+  "dur": 9.99,
+  "bytes": 46248
+ },
+ {
+  "kind": "s",
+  "key": "e1e0a3a3",
+  "text": "They lie across parts of Canada, China, Finland, Japan, Norway, Russia, Sweden and the US.",
+  "asr": "They lie across parts of Canada, China, Finland, Japan, Norway, Russia, Sweden, and the U.S.",
+  "wer": 0.133,
+  "dur": 5.98,
+  "bytes": 28344
+ },
+ {
+  "kind": "s",
+  "key": "f5cc9974",
+  "text": "Snow forests spread for thousands of miles and cover about 17% of the Earth's total land area.",
+  "asr": "Snow forests spread for thousands of miles and cover about 17% of the Earth's total land area.",
+  "wer": 0.0,
+  "dur": 6.55,
+  "bytes": 31056
+ },
+ {
+  "kind": "s",
+  "key": "eecda5db",
+  "text": "Snow forests have very cold winters that can last up to six months, but even so, they are home to all kinds of animals.",
+  "asr": "Snow forests have very cold winters that can last up to six months, but even so, they are home to all kinds of animals.",
+  "wer": 0.0,
+  "dur": 7.53,
+  "bytes": 34392
+ },
+ {
+  "kind": "s",
+  "key": "a1ae2553",
+  "text": "Animals that live in the snow forests include foxes, hares, mice, and wolves.",
+  "asr": "Animals that live in the snow forests include foxes, hares, mice, and wolves.",
+  "wer": 0.0,
+  "dur": 5.15,
+  "bytes": 24576
+ },
+ {
+  "kind": "s",
+  "key": "4c45198d",
+  "text": "In the US and Canada, as many as five billion birds from more than 300 species live in the forests in the breeding season.",
+  "asr": "In the U.S. and Canada, as many as 5 billion birds from more than 300 species live in the forests in the breeding season.",
+  "wer": 0.08,
+  "dur": 8.15,
+  "bytes": 38496
+ },
+ {
+  "kind": "s",
+  "key": "a4a903fd",
+  "text": "Snow forests are facing several threats.",
+  "asr": "Snow forests are facing several threats.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "2a86cf16",
+  "text": "Trees are being cut down faster and faster for their wood, which can be used for construction.",
+  "asr": "Trees are being cut down faster and faster for their wood, which can be used for construction.",
+  "wer": 0.0,
+  "dur": 5.26,
+  "bytes": 25344
+ },
+ {
+  "kind": "s",
+  "key": "150160ee",
+  "text": "Some forests are being cleared to make space for new roads and houses, or to allow coal mining and oil and gas industries to grow.",
+  "asr": "Some forests are being cleared to make space for new roads and houses, or to allow coal mining and oil and gas industries to grow.",
+  "wer": 0.0,
+  "dur": 7.98,
+  "bytes": 36864
+ },
+ {
+  "kind": "s",
+  "key": "9a325a93",
+  "text": "All these threaten the homes of wildlife.",
+  "asr": "All these threaten the homes of wildlife.",
+  "wer": 0.0,
+  "dur": 2.24,
+  "bytes": 10728
+ },
+ {
+  "kind": "s",
+  "key": "d5935692",
+  "text": "As the world gets warmer, the risk of fires in snow forests threatens huge areas.",
+  "asr": "As the world gets warmer, the risk of fires in snow forests threatens huge areas.",
+  "wer": 0.0,
+  "dur": 4.81,
+  "bytes": 23736
+ },
+ {
+  "kind": "s",
+  "key": "467cd4dc",
+  "text": "Environmental and wildlife groups around the world are working hard to make snow forests protected areas.",
+  "asr": "Environmental and wildlife groups around the world are working hard to make snow forests protected areas.",
+  "wer": 0.0,
+  "dur": 6.4,
+  "bytes": 30192
+ },
+ {
+  "kind": "s",
+  "key": "9ca8aab6",
+  "text": "This means that cutting down trees is controlled in some areas.",
+  "asr": "This means that cutting down trees is controlled in some areas.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 18648
+ },
+ {
+  "kind": "s",
+  "key": "ad191546",
+  "text": "When wood is needed, replanting plans and careful management help to reduce the bad influence.",
+  "asr": "When wood is needed, replanting plans and careful management help to reduce the bad influence.",
+  "wer": 0.0,
+  "dur": 5.86,
+  "bytes": 27936
+ },
+ {
+  "kind": "s",
+  "key": "86a019c9",
+  "text": "Wearable technology is more popular than ever.",
+  "asr": "Wearable technology is more popular than ever.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 13992
+ },
+ {
+  "kind": "s",
+  "key": "ea9126fb",
+  "text": "From smartwatches to health-tracking rings, these wearable tools allow us to track heart conditions and more.",
+  "asr": "From smartwatches to health-tracking rings, these wearable tools allow us to track heart conditions and more.",
+  "wer": 0.0,
+  "dur": 6.51,
+  "bytes": 30360
+ },
+ {
+  "kind": "s",
+  "key": "26903eba",
+  "text": "While these tools often encourage healthier lifestyles and physical activities, they can also lead to an unhealthy dependence.",
+  "asr": "While these tools often encourage healthier lifestyles and physical activities, they can also lead to an unhealthy dependence.",
+  "wer": 0.0,
+  "dur": 7.53,
+  "bytes": 36168
+ },
+ {
+  "kind": "s",
+  "key": "ec4fb21d",
+  "text": "Many people consider the fitness tracker data as medical advice.",
+  "asr": "Many people consider the fitness tracker data as medical advice.",
+  "wer": 0.0,
+  "dur": 4.12,
+  "bytes": 19656
+ },
+ {
+  "kind": "s",
+  "key": "8e1ca681",
+  "text": "This could lead to unnecessary fear.",
+  "asr": "This could lead to unnecessary fear.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 10704
+ },
+ {
+  "kind": "s",
+  "key": "b1537c2c",
+  "text": "The more users fixate on the results, the more they train their brains to worry about them.",
+  "asr": "the more users fixate on the results, the more they train their brains to worry about them.",
+  "wer": 0.0,
+  "dur": 4.93,
+  "bytes": 23568
+ },
+ {
+  "kind": "s",
+  "key": "0b011242",
+  "text": "Then what can we do to deal with the stress caused by these tools?",
+  "asr": "Then what can we do to deal with the stress caused by these tools?",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "d8a10b33",
+  "text": "If you catch yourself checking them too often, you should try to break the habit.",
+  "asr": "If you catch yourself checking them too often, you should try to break the habit.",
+  "wer": 0.0,
+  "dur": 4.01,
+  "bytes": 18936
+ },
+ {
+  "kind": "s",
+  "key": "4070b51d",
+  "text": "It won't feel comfortable at first, but if you don't take action to stop it, this habit will only grow stronger.",
+  "asr": "It won't feel comfortable at first, but if you don't take action to stop it, this habit will only grow stronger.",
+  "wer": 0.0,
+  "dur": 6.16,
+  "bytes": 28896
+ },
+ {
+  "kind": "s",
+  "key": "12eda697",
+  "text": "When the need to check data takes over, just take a break and bring yourself to the present moment.",
+  "asr": "When the need to check data takes over, just take a break and bring yourself to the present moment.",
+  "wer": 0.0,
+  "dur": 5.07,
+  "bytes": 23856
+ },
+ {
+  "kind": "s",
+  "key": "e9cb4f71",
+  "text": "Notice what you see, hear and feel around.",
+  "asr": "Notice what you see, hear and feel around.",
+  "wer": 0.0,
+  "dur": 2.45,
+  "bytes": 11928
+ },
+ {
+  "kind": "s",
+  "key": "b5d36619",
+  "text": "Besides getting over this unhealthy habit, rethinking your relationship with these wearable tools can further reduce stress.",
+  "asr": "Besides getting over this unhealthy habit, rethinking your relationship with these wearable tools can further reduce stress.",
+  "wer": 0.0,
+  "dur": 7.48,
+  "bytes": 35088
+ },
+ {
+  "kind": "s",
+  "key": "9805ca76",
+  "text": "Reducing your time spent using them and creating tech-free breaks allow for more mindful living.",
+  "asr": "Reducing your time spent using them and creating tech free breaks allow for more mindful living",
+  "wer": 0.0,
+  "dur": 5.39,
+  "bytes": 25104
+ },
+ {
+  "kind": "s",
+  "key": "d372b0ef",
+  "text": "Research shows that reducing screen time has health benefits.",
+  "asr": "Research shows that reducing screen time has health benefits.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17520
+ },
+ {
+  "kind": "s",
+  "key": "be5286df",
+  "text": "Another effective way is to power up our brain with good sleep.",
+  "asr": "Another effective way is to power up our brain with good sleep.",
+  "wer": 0.0,
+  "dur": 3.73,
+  "bytes": 17088
+ },
+ {
+  "kind": "s",
+  "key": "9e3725b5",
+  "text": "Instead of depending on a wearable tool to track sleep, focus on a fixed sleep schedule.",
+  "asr": "Instead of depending on a wearable tool to track sleep, focus on a fixed sleep schedule.",
+  "wer": 0.0,
+  "dur": 5.09,
+  "bytes": 23640
+ },
+ {
+  "kind": "s",
+  "key": "404dc67d",
+  "text": "Simple habits, like setting bedtimes and reducing screen time before sleep, can make a big difference.",
+  "asr": "Simple habits, like setting bedtimes and reducing screen time before sleep, can make a big difference.",
+  "wer": 0.0,
+  "dur": 5.96,
+  "bytes": 27912
+ },
+ {
+  "kind": "s",
+  "key": "a02eeb8d",
+  "text": "While wearable tools are beneficial, balance is also important.",
+  "asr": "While wearable tools are beneficial, balance is also important.",
+  "wer": 0.0,
+  "dur": 3.95,
+  "bytes": 18432
+ },
+ {
+  "kind": "s",
+  "key": "69143f36",
+  "text": "We need to use them without doing harm to our mental health.",
+  "asr": "We need to use them without doing harm to our mental health.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "3d286b34",
+  "text": "Data is great, necessary and helpful, but we shouldn't be so data-driven that we forget to be human.",
+  "asr": "Data is great, necessary, and helpful, but we shouldn't be so data-driven that we forget to be human.",
+  "wer": 0.0,
+  "dur": 6.14,
+  "bytes": 27960
+ },
+ {
+  "kind": "s",
+  "key": "31fe810a",
+  "text": "Tom: Hi. Bill! You're reading the novel again.",
+  "asr": "Tom Highbill, you're reading the novel again.",
+  "wer": 0.25,
+  "dur": 2.86,
+  "bytes": 13560
+ },
+ {
+  "kind": "s",
+  "key": "36bb2a36",
+  "text": "Bill: Yes, Tom. I'll never be tired of it.",
+  "asr": "Bill, yes, Tom. I'll never be tired of it.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12240
+ },
+ {
+  "kind": "s",
+  "key": "28c63eeb",
+  "text": "Tom: How many times have you read it?",
+  "asr": "Tom, how many times have you read it?",
+  "wer": 0.0,
+  "dur": 2.16,
+  "bytes": 10392
+ },
+ {
+  "kind": "s",
+  "key": "5bfb8298",
+  "text": "Bill: Three times. Every time I read it, I can always learn something new.",
+  "asr": "Bill three times. Every time I read it, I can always learn something new.",
+  "wer": 0.0,
+  "dur": 4.54,
+  "bytes": 20544
+ },
+ {
+  "kind": "s",
+  "key": "f5048343",
+  "text": "Tom: Really? Who wrote the book?",
+  "asr": "Tom, really, who wrote the book.",
+  "wer": 0.0,
+  "dur": 2.03,
+  "bytes": 9024
+ },
+ {
+  "kind": "s",
+  "key": "1e363f21",
+  "text": "Bill: Mark Twain. I think he is a great writer. How do you like Mark Twain?",
+  "asr": "Bill Mark Twain. I think he is a great writer. How do you like Mark Twain?",
+  "wer": 0.0,
+  "dur": 4.36,
+  "bytes": 19392
+ },
+ {
+  "kind": "s",
+  "key": "7df0ed69",
+  "text": "Tom: He is also my favorite foreign writer. Can I look at the book and see if it interests me?",
+  "asr": "Tom, he is also my favorite foreign writer. Can I look at the book and see if it interests me?",
+  "wer": 0.0,
+  "dur": 5.55,
+  "bytes": 25416
+ },
+ {
+  "kind": "s",
+  "key": "e5aa860e",
+  "text": "Bill: OK, here you are!",
+  "asr": "Bill, okay, here you are.",
+  "wer": 0.2,
+  "dur": 1.6,
+  "bytes": 7608
+ },
+ {
+  "kind": "s",
+  "key": "a4b4a2d2",
+  "text": "Tom: It's great. I haven't seen such a novel for long. His novels still make sense to people today. Where did you buy it?",
+  "asr": "Tom, it's great. I haven't seen such a novel for long. His novels still make sense to people today. Where did you buy it?",
+  "wer": 0.0,
+  "dur": 7.3,
+  "bytes": 33792
+ },
+ {
+  "kind": "s",
+  "key": "40fedd30",
+  "text": "Bill: In the SISYPHE Bookshop.",
+  "asr": "Bill in the S-I-S-Y-P-H-E Bookshop.",
+  "wer": 1.4,
+  "dur": 2.59,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "0e0e548f",
+  "text": "Tom: Oh, I don't know where it is. Is it far from our school?",
+  "asr": "Tom, oh, I don't know where it is. Is it far from our school?",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16104
+ },
+ {
+  "kind": "s",
+  "key": "6cf42d5c",
+  "text": "Bill: No. Only about 1.5 kilometers from our school. It's convenient to go by bike or subway.",
+  "asr": "Bill, no. Only about 1.5 kilometers from our school. It's convenient to go by bike or subway.",
+  "wer": 0.0,
+  "dur": 6.98,
+  "bytes": 31344
+ },
+ {
+  "kind": "s",
+  "key": "ec1b3e5b",
+  "text": "Tom: Oh, I see. I'm riding there to get one, too. Thank you!",
+  "asr": "Tom O. I. C. I'm riding there to get one too. Thank you.",
+  "wer": 0.154,
+  "dur": 3.6,
+  "bytes": 16128
+ },
+ {
+  "kind": "s",
+  "key": "23a02766",
+  "text": "One afternoon, Emma and Lisa sat on a park bench without any word, watching people go by.",
+  "asr": "One afternoon, Emma and Lisa sat on a park bench without any word, watching people go by.",
+  "wer": 0.0,
+  "dur": 5.72,
+  "bytes": 25200
+ },
+ {
+  "kind": "s",
+  "key": "73054f9f",
+  "text": "Then, Emma broke the silence.",
+  "asr": "Then, Emma broke the silence.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "a2dcc559",
+  "text": "\"Do you ever wonder why we keep doing the same things day after day?\" Emma asked.",
+  "asr": "Do you ever wonder why we keep doing the same things day after day?\" Emma asked.",
+  "wer": 0.0,
+  "dur": 4.48,
+  "bytes": 21576
+ },
+ {
+  "kind": "s",
+  "key": "261b5b01",
+  "text": "Having totally no idea, Lisa asked in doubt, \"What do you mean?\"",
+  "asr": "Having totally no idea, Lisa asked in doubt, what do you mean?",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18192
+ },
+ {
+  "kind": "s",
+  "key": "4854a24d",
+  "text": "\"Well, every day, we wake up, go to school, come home, and repeat.",
+  "asr": "Well, every day we wake up, go to school, come home and repeat.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "ab001284",
+  "text": "It feels... boring, like we're just finishing the task.\"",
+  "asr": "It feels boring like we're just finishing the task.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14472
+ },
+ {
+  "kind": "s",
+  "key": "14ba0227",
+  "text": "Lisa nodded thoughtfully.",
+  "asr": "Lisa nodded thoughtfully.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 7272
+ },
+ {
+  "kind": "s",
+  "key": "d6c81a3d",
+  "text": "\"I get that.",
+  "asr": "I get that.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4632
+ },
+ {
+  "kind": "s",
+  "key": "2b552bb5",
+  "text": "But isn't there something bigger behind it?",
+  "asr": "But isn't there something bigger behind it?",
+  "wer": 0.0,
+  "dur": 2.19,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "cc9ad38e",
+  "text": "Like, a purpose?\"",
+  "asr": "like a purpose.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 5904
+ },
+ {
+  "kind": "s",
+  "key": "7e086865",
+  "text": "Then Lisa pointed to a man jogging by happily.",
+  "asr": "Then, Lisa pointed to a man jogging by happily.",
+  "wer": 0.0,
+  "dur": 2.7,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "9eda9423",
+  "text": "\"See that guy?",
+  "asr": "See that guy.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4536
+ },
+ {
+  "kind": "s",
+  "key": "ed0a9d4a",
+  "text": "He's running, but he's smiling.",
+  "asr": "He's running, but he's smiling.",
+  "wer": 0.0,
+  "dur": 1.76,
+  "bytes": 8736
+ },
+ {
+  "kind": "s",
+  "key": "9626f387",
+  "text": "Maybe it's not about the running itself, but how he feels about doing it.\"",
+  "asr": "Maybe it's not about the running itself, but how he feels about doing it.",
+  "wer": 0.0,
+  "dur": 3.93,
+  "bytes": 18864
+ },
+ {
+  "kind": "s",
+  "key": "f251f34c",
+  "text": "Emma raised an eyebrow.",
+  "asr": "Emma raised an eyebrow.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 6984
+ },
+ {
+  "kind": "s",
+  "key": "5a357a95",
+  "text": "\"So, you're saying it's about perspective?\"",
+  "asr": "So, you're saying it's about perspective.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "b85310b1",
+  "text": "\"Exactly,\" Lisa said.",
+  "asr": "Exactly, Lisa said.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 8112
+ },
+ {
+  "kind": "s",
+  "key": "eee6c3cd",
+  "text": "\"Maybe it is not the tasks themselves, but how we see them makes us bored.",
+  "asr": "Maybe it is not the tasks themselves, but how we see them makes us bored.",
+  "wer": 0.0,
+  "dur": 4.3,
+  "bytes": 20880
+ },
+ {
+  "kind": "s",
+  "key": "a53bf3c7",
+  "text": "The small things can be important if we find meaning in them.\"",
+  "asr": "The small things can be important if we find meaning in them.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 16104
+ },
+ {
+  "kind": "s",
+  "key": "520ab88a",
+  "text": "Emma thought for a moment.",
+  "asr": "Emma thought for a moment.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 6792
+ },
+ {
+  "kind": "s",
+  "key": "999804ac",
+  "text": "\"But how do you find meaning in something like dealing with schoolwork?\"",
+  "asr": "But how do you find meaning in something like dealing with schoolwork?",
+  "wer": 0.0,
+  "dur": 3.14,
+  "bytes": 15192
+ },
+ {
+  "kind": "s",
+  "key": "837ebd60",
+  "text": "Lisa smiled, \"Maybe it's a step towards a bigger goal.",
+  "asr": "Lisa smiled, maybe it's a step towards a bigger goal.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "5c976fbb",
+  "text": "Life's like a puzzle.",
+  "asr": "Life's like a puzzle.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6120
+ },
+ {
+  "kind": "s",
+  "key": "fd516bda",
+  "text": "Each piece might seem small or unimportant, but gradually, they are put together and create something meaningful.",
+  "asr": "Each piece might seem small or unimportant, but gradually, they are put together and create something meaningful.",
+  "wer": 0.0,
+  "dur": 6.53,
+  "bytes": 29280
+ },
+ {
+  "kind": "s",
+  "key": "5edbe8ad",
+  "text": "It's up to us to see the bigger picture.\"",
+  "asr": "It's up to us to see the bigger picture.",
+  "wer": 0.0,
+  "dur": 2.27,
+  "bytes": 10824
+ },
+ {
+  "kind": "s",
+  "key": "a757b5bf",
+  "text": "\"So, it's not about changing what we do, but how we see it.\"",
+  "asr": "So, it's not about changing what we do, but how we see it.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 15960
+ },
+ {
+  "kind": "s",
+  "key": "53dc4ad1",
+  "text": "Emma nodded slowly.",
+  "asr": "Emma nodded slowly.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6552
+ },
+ {
+  "kind": "s",
+  "key": "6aeeb832",
+  "text": "\"That's true,\" Lisa said.",
+  "asr": "That's true, Lisa said.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "2f9bcd4f",
+  "text": "\"When you change the way you look at something, even the common things can become meaningful.\"",
+  "asr": "When you change the way you look at something, even the common things can become meaningful.",
+  "wer": 0.0,
+  "dur": 4.7,
+  "bytes": 22008
+ },
+ {
+  "kind": "s",
+  "key": "6af4442a",
+  "text": "Emma looked around, her eyes getting brighter.",
+  "asr": "Emma looked around, her eyes getting brighter.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13152
+ },
+ {
+  "kind": "s",
+  "key": "7e9c9be5",
+  "text": "\"I get it now.",
+  "asr": "I get it now.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4608
+ },
+ {
+  "kind": "s",
+  "key": "e2765c5e",
+  "text": "It's not about the tasks, it's about the meaning we give them.\"",
+  "asr": "It's not about the tasks, it's about the meaning we give them.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "9ff4da9f",
+  "text": "In the busy streets of Shanghai, a young woman wearing traditional Chinese ethnic clothing turns heads.",
+  "asr": "In the busy streets of Shanghai, a young woman wearing traditional Chinese ethnic clothing turns heads.",
+  "wer": 0.0,
+  "dur": 5.95,
+  "bytes": 27432
+ },
+ {
+  "kind": "s",
+  "key": "6008323f",
+  "text": "Her name is Mahoney, an American girl.",
+  "asr": "Her name is Mahoney, an American girl.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 11712
+ },
+ {
+  "kind": "s",
+  "key": "72dc5e12",
+  "text": "Mahoney has lived in Shanghai since she was a child.",
+  "asr": "Mahoney has lived in Shanghai since she was a child.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "d2233b53",
+  "text": "From folk dance to traditional food, she has always had a deep love for Chinese culture.",
+  "asr": "From folk dance to traditional food, she has always had a deep love for Chinese culture.",
+  "wer": 0.0,
+  "dur": 5.12,
+  "bytes": 23952
+ },
+ {
+  "kind": "s",
+  "key": "e1984c85",
+  "text": "The longer she stays in China, the more she loses herself in its beauty.",
+  "asr": "The longer she stays in China, the more she loses herself in its beauty.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 20520
+ },
+ {
+  "kind": "s",
+  "key": "b4baa2b4",
+  "text": "Now her social media series, \"Foreigners Challenge: Wearing All 56 Chinese Ethnic Clothes,\" is popular online.",
+  "asr": "Now her social media series, Foreigners Challenge, wearing all 56 Chinese ethnic clothes, is popular online.",
+  "wer": 0.0,
+  "dur": 7.79,
+  "bytes": 35544
+ },
+ {
+  "kind": "s",
+  "key": "55007839",
+  "text": "The series begins with a video of her wearing traditional Mongolian clothing.",
+  "asr": "The series begins with a video of her wearing traditional Mongolian clothing.",
+  "wer": 0.0,
+  "dur": 4.38,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "ba05d7a3",
+  "text": "As she walks down the street, many people stop to take photos with her, and some ask her questions to learn more about what she's wearing.",
+  "asr": "As she walks down the street, many people stop to take photos with her, and some ask her questions to learn more about what she's wearing.",
+  "wer": 0.0,
+  "dur": 7.38,
+  "bytes": 34992
+ },
+ {
+  "kind": "s",
+  "key": "5dab2873",
+  "text": "Mahoney explored many other ethnic clothes as well.",
+  "asr": "Mahoney explored many other ethnic clothes as well.",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 14856
+ },
+ {
+  "kind": "s",
+  "key": "c13fa1aa",
+  "text": "She looked into the culture and history behind the clothes.",
+  "asr": "She looked into the culture and history behind the clothes.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 14784
+ },
+ {
+  "kind": "s",
+  "key": "6c13436a",
+  "text": "Sometimes, she even traveled to visit the ethnic groups.",
+  "asr": "Sometimes, she even traveled to visit the ethnic groups.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 15816
+ },
+ {
+  "kind": "s",
+  "key": "f64606b1",
+  "text": "Mahoney says this challenge isn't just about fashion.",
+  "asr": "Mahoney says this challenge isn't just about fashion.",
+  "wer": 0.0,
+  "dur": 2.84,
+  "bytes": 14040
+ },
+ {
+  "kind": "s",
+  "key": "f2634194",
+  "text": "It's also about bridging different cultures.",
+  "asr": "It's also about bridging different cultures.",
+  "wer": 0.0,
+  "dur": 2.42,
+  "bytes": 11976
+ },
+ {
+  "kind": "s",
+  "key": "63b48299",
+  "text": "In fact, her friends in the U.S. didn't know much about China's rich traditions until they saw her videos.",
+  "asr": "In fact, her friends in the U.S. didn't know much about China's rich traditions until they saw her videos.",
+  "wer": 0.0,
+  "dur": 6.37,
+  "bytes": 29856
+ },
+ {
+  "kind": "s",
+  "key": "62f1afec",
+  "text": "Lately, Mahoney has started a new \"Foreigners Challenge.\"",
+  "asr": "Lately, Mahoney has started a new Foreigners Challenge.",
+  "wer": 0.0,
+  "dur": 3.08,
+  "bytes": 15120
+ },
+ {
+  "kind": "s",
+  "key": "50b57180",
+  "text": "She wants to try 100 of China's intangible cultural heritages.",
+  "asr": "She wants to try 100 of China's intangible cultural heritages.",
+  "wer": 0.0,
+  "dur": 4.34,
+  "bytes": 20928
+ },
+ {
+  "kind": "s",
+  "key": "13a70c63",
+  "text": "For her, it is more than fun.",
+  "asr": "For her, it is more than fun.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8616
+ },
+ {
+  "kind": "s",
+  "key": "eecd2e25",
+  "text": "She hopes that her videos will encourage more people to take a closer look at Chinese culture.",
+  "asr": "She hopes that her videos will encourage more people to take a closer look at Chinese culture.",
+  "wer": 0.0,
+  "dur": 5.18,
+  "bytes": 24024
+ },
+ {
+  "kind": "s",
+  "key": "fbaef00d",
+  "text": "Dear David.",
+  "asr": "Dear David",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4848
+ },
+ {
+  "kind": "s",
+  "key": "45a06de0",
+  "text": "Knowing that you are interested in our school Chinese Poetry Competition, I'm writing to invite you to join us.",
+  "asr": "Knowing that you are interested in our school Chinese poetry competition, I'm writing to invite you to join us.",
+  "wer": 0.0,
+  "dur": 6.39,
+  "bytes": 30888
+ },
+ {
+  "kind": "s",
+  "key": "a1fb9b92",
+  "text": "The competition will be held in the school hall on July 10th, 2026.",
+  "asr": "The competition will be held in the school hall on July 10, 2026.",
+  "wer": 0.067,
+  "dur": 4.61,
+  "bytes": 21792
+ },
+ {
+  "kind": "s",
+  "key": "7ed096bc",
+  "text": "Taking part in it brings many benefits.",
+  "asr": "taking part in it brings many benefits.",
+  "wer": 0.0,
+  "dur": 2.3,
+  "bytes": 10944
+ },
+ {
+  "kind": "s",
+  "key": "aed2e8fc",
+  "text": "Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.",
+  "asr": "Not only can it exercise your memory, but it also offers a wonderful chance to learn more about rich Chinese culture and make new friends who share the same hobby.",
+  "wer": 0.0,
+  "dur": 9.62,
+  "bytes": 45216
+ },
+ {
+  "kind": "s",
+  "key": "8c896021",
+  "text": "Here are some useful suggestions for your preparation.",
+  "asr": "Here are some useful suggestions for your preparation.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "80e59b61",
+  "text": "First, read classic Chinese poems aloud every day and understand the stories behind them.",
+  "asr": "First, read classic Chinese poems aloud every day and understand the stories behind them.",
+  "wer": 0.0,
+  "dur": 5.66,
+  "bytes": 26664
+ },
+ {
+  "kind": "s",
+  "key": "33b29e1a",
+  "text": "Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm.",
+  "asr": "Second, you can watch poetry TV shows or videos online to improve your pronunciation and rhythm.",
+  "wer": 0.0,
+  "dur": 6.6,
+  "bytes": 29976
+ },
+ {
+  "kind": "s",
+  "key": "20d5dc0e",
+  "text": "Most importantly, stay calm and confident on stage!",
+  "asr": "Most importantly, stay calm and confident on stage.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 15648
+ },
+ {
+  "kind": "s",
+  "key": "158d54ee",
+  "text": "I'm looking forward to seeing you shine there.",
+  "asr": "I'm looking forward to seeing you shine there.",
+  "wer": 0.0,
+  "dur": 2.2,
+  "bytes": 10872
+ },
+ {
+  "kind": "s",
+  "key": "3ddf8235",
+  "text": "Yours.",
+  "asr": "Yours.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3864
+ },
+ {
+  "kind": "s",
+  "key": "adc1b640",
+  "text": "Li Hua.",
+  "asr": "L'Ijua",
+  "wer": 1.0,
+  "dur": 0.83,
+  "bytes": 3792
+ }
+]
