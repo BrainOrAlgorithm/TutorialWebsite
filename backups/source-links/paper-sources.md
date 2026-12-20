@@ -284,3 +284,11 @@
 | 277 | `jn-9-phy-b-shizhong-ym2-2025` | 物理 | 九年级 | 市中区 | 2025年5月济南市市中区九年级物理二模真题卷 | https://www.xiaohongshu.com/discovery/item/6824b244000000002001f655 |
 | 278 | `jn-9-phy-b-gaoxin-ym2-2025` | 物理 | 九年级 | 高新区 | 2025年5月济南市高新区九年级物理二模真题卷 | https://www.xiaohongshu.com/discovery/item/69eaefaf0000000012029802 |
 | 279 | `jn-7-eng-a-licheng-fin-2026` | 英语 | 七年级 | 历城区 | 2026年1月济南市历城区七年级上学期期末英语真题 | https://www.xiaohongshu.com/discovery/item/6af928cd000000002500a485 |
+| 280 | `jn-9-phy-b-lixia-ym1-2025` | 物理 | 九年级 | 历下区 | 2025年3月济南市历下区九年级物理一模真题卷 | https://v.douyin.com/7kplwixwaNM/ (https://www.douyin.com/note/7482711153190210855) |
+| 281 | `jn-9-phy-b-tianqiao-ym1-2025` | 物理 | 九年级 | 天桥区 | 2025年3月济南市天桥区九年级物理一模真题卷 | https://v.douyin.com/SPcvSd4vPLE/ (https://www.douyin.com/note/7487106223548976443) |
+| 282 | `jn-9-phy-b-licheng-ym1-2025` | 物理 | 九年级 | 历城区 | 2025年4月济南市历城区九年级物理一模真题卷 | https://v.douyin.com/u6Uy-aXtib0/ (https://www.douyin.com/note/7500416776426933561) |
+| 283 | `jn-9-phy-b-gaoxin-ym1-2025` | 物理 | 九年级 | 高新区 | 2025年3月济南市高新区九年级物理一模真题卷 | https://v.douyin.com/kvPOni28ICM/ (https://www.douyin.com/note/7488681162005646618) |
+| 284 | `jn-9-phy-b-zhangqiu-ym1-2025` | 物理 | 九年级 | 章丘区 | 2025年4月济南市章丘区九年级物理一模真题卷 | https://v.douyin.com/3zS6UR04Iw0/ (https://www.douyin.com/note/7491885413640981779) |
+| 285 | `jn-9-phy-b-huaiyin-ym2-2025` | 物理 | 九年级 | 槐荫区 | 2025年5月济南市槐荫区九年级物理二模真题卷（槐荫&莱芜联考） | https://v.douyin.com/EY7N64vdf8Q/ (https://www.douyin.com/note/7503054508856905020) |
+| 286 | `jn-9-phy-b-tianqiao-ym2-2025` | 物理 | 九年级 | 天桥区 | 2025年5月济南市天桥区九年级物理二模真题卷 | https://v.douyin.com/YxSLkaBG_Xs/ (https://www.douyin.com/note/7504928900167355708) |
+| 287 | `jn-9-phy-b-licheng-ym2-2025` | 物理 | 九年级 | 历城区 | 2025年5月济南市历城区九年级物理二模真题卷 | https://v.douyin.com/UNBgCtRj3J8/ (https://www.douyin.com/note/7506679236402859323) |

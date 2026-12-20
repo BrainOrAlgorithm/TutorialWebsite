@@ -542,3 +542,12 @@
   - 26.5.15 章丘二模物理（实核卷头为 2026 年章丘二模，与库内 #227 jn-9-phy-b-zhangqiu-ym2-2026 100% 同卷）：https://www.xiaohongshu.com/discovery/item/6a071a610000000035028d2d
   - 2026.11 天桥区八上期中物理（第 1 页 Q1/Q3/Q4 被封面贴纸遮挡，第 2–8 页与 3 页官方答案已高清存底，待补干净第 1 页）：https://v.douyin.com/cQw47RbNOFg/ (https://www.douyin.com/note/7703832000596263142)
   - 2026.1 章丘区九上期末物理（待人工完成抖音验证）：https://v.douyin.com/AYPKMnE88V4/
+### Batch 8 2025 济南中考物理一模 7/7 全满贯 + 二模 6/7 专项归档（#280–#287）
+- **#280 2025.3 历下区九下物理一模（LX 2025.3，8页全卷+43幅超清图+逐题独立精析）**：https://v.douyin.com/7kplwixwaNM/ (https://www.douyin.com/note/7482711153190210855)
+- **#281 2025.3 天桥区九下物理一模（8页全卷+官方答案+37幅超清图）**：https://v.douyin.com/SPcvSd4vPLE/ (https://www.douyin.com/note/7487106223548976443)
+- **#282 2025.4 历城区九下物理一模（8页全卷+4页官方答案+25幅超清图）**：https://v.douyin.com/u6Uy-aXtib0/ (https://www.douyin.com/note/7500416776426933561)
+- **#283 2025.3 高新区九下物理一模（8页全卷+33幅超清图+逐题独立精析）**：https://v.douyin.com/kvPOni28ICM/ (https://www.douyin.com/note/7488681162005646618)
+- **#284 2025.4 章丘区九下物理一模（达成2025一模物理7/7七区全满贯，8页全彩原卷+4页官方答案+28幅全彩图）**：https://v.douyin.com/3zS6UR04Iw0/ (https://www.douyin.com/note/7491885413640981779)
+- **#285 2025.5 槐荫区（&莱芜）九下物理二模（6页全卷+2页官方答案+26幅超清图）**：https://v.douyin.com/EY7N64vdf8Q/ (https://www.douyin.com/note/7503054508856905020)
+- **#286 2025.5 天桥区九下物理二模（8页全彩原卷+3页官方答案+28幅全彩图）**：https://v.douyin.com/YxSLkaBG_Xs/ (https://www.douyin.com/note/7504928900167355708)
+- **#287 2025.5 历城区九下物理二模（8页全卷+35幅超清图+逐题独立精析）**：https://v.douyin.com/UNBgCtRj3J8/ (https://www.douyin.com/note/7506679236402859323)
