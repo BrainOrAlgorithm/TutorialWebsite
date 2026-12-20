@@ -1354,3 +1354,5 @@ body .exam-workspace[data-theme="dark"] .say-btn.is-playing { background: #3b6fd
 .exam-workspace[data-theme="dark"] .math-sol .ms-opt { background: #3a1f22; }
 .exam-workspace[data-theme="dark"] .math-sol .ms-opt.is-right { background: #16301f; }
 .exam-workspace[data-theme="dark"] .math-sol .ms-fig-svg { background: #fff; border-radius: 8px; padding: 6px; }
+/* 行内高公式（\dfrac 等）上下各留一点空，避免相邻两行的分子分母相碰 */
+.math-sol .katex .base, .q-ans-math .katex .base { margin: 0.18em 0; }
