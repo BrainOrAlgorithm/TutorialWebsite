@@ -519,3 +519,13 @@
 - **排重 / 残卷跳过归档（未入库）**：
   - 2026.12.10 高新区东城逸家九上英语月考（与库内全双语精译版 jn-9-yijia-2026 100% 同卷）：https://www.xiaohongshu.com/discovery/item/6b226ddc000000000d039d87
   - 2026.6 章丘七下期末数学手写解析（原帖仅发 3/8 页残卷）：https://v.douyin.com/Yj--IAJfhw4/ (https://www.douyin.com/note/7658203987347081706)
+
+### Batch 6 七年级期末专项新增归档（#264–#270，达成 2026.1 七上期末数学 7/7 七区全满贯）
+- **#264 2026.1 历下区七上期末英语**：https://www.xiaohongshu.com/discovery/item/6b1c0a850000000028010139
+- **#265 2026.1 市中区七上期末英语**：用户上传PDF 2026.1济南市市中区七上英语期末测试卷.pdf
+- **#266 2026.6 天桥区七下期末数学**：https://www.xiaohongshu.com/discovery/item/6a3e311e000000000702319a
+- **#267 2026.6 历城区七下期末数学**：用户上传PDF 2025-2026学年度第二学期期末质量检测七年级数学试题(历城区).pdf
+- **#268 2026.1 市中区七上期末数学（含官方答案）**：https://www.xiaohongshu.com/discovery/item/6b1e4f5c000000002501d9e6
+- **#269 2026.1 历城区七上期末数学（含官方答案）**：https://www.xiaohongshu.com/discovery/item/6b1ca30b000000002a00c351
+- **#270 2026.1 章丘区七上期末数学（达成2026.1七上期末数学7/7全满贯）**：https://www.xiaohongshu.com/discovery/item/69869cb0000000000a02ead5
+- **#271 2025.11 天桥区九上期中物理（2025-2026学年，4K 11页完整电子版）**：https://v.douyin.com/m9GjCvtb_3w/ (https://www.douyin.com/note/7699687117546327305)

@@ -1,7 +1,7 @@
-# 泉城题库 PRO · 全站 263 套真题原始来源链接备份总表
+# 泉城题库 PRO · 全站 271 套真题原始来源链接备份总表
 
-- 更新时间：2026-12-20 09:33:00
-- 收录套卷总数：**263 套**（其中精准逐卷映射链接：**234 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
+- 更新时间：2026-12-20 13:10:00
+- 收录套卷总数：**271 套**（其中精准逐卷映射链接：**242 套**，全部历史链接均已完整归档于 ll-collected-links-archive.md）
 
 | # | 年份 | 年级 | 学科 | 区县 | 试卷名称 | 试卷文件 | 原始来源链接 / 出处 |
 |---:|:---:|:---:|:---:|:---:|---|---|---|
@@ -268,3 +268,11 @@
 | 261 | jn-8-phy-a-licheng-fin-2026 | 物理 | 八年级 | 历城区 | 2026年1月济南市历城区八年级（上）期末物理真题卷（2025-2026学年） | https://www.xiaohongshu.com/discovery/item/697c92b6000000002801eb91 |
 | 262 | jn-8-phy-b-gaoxin-fin-2026 | 物理 | 八年级 | 高新区 | 2026年6月济南高新区八年级（下）期末物理真题卷（2025-2026学年） | https://www.xiaohongshu.com/discovery/item/6a40c4a6000000000f01c771 |
 | 263 | jn-8-phy-a-gaoxin-fin-2026 | 物理 | 八年级 | 高新区 | 2026年1月济南高新区八年级（上）期末物理真题卷（2025-2026学年） | 用户上传ZIP: 山东省济南市高新区2025-2026学年八年级上学期期末考试物理试题.zip |
+| 264 | jn-7-eng-a-lixia-fin-2026 | 英语 | 七年级 | 历下区 | 2026年1月济南市历下区七年级上学期期末英语真题 | https://www.xiaohongshu.com/discovery/item/6b1c0a850000000028010139 |
+| 265 | jn-7-eng-a-shizhong-fin-2026 | 英语 | 七年级 | 市中区 | 2026年1月济南市市中区七年级上学期期末英语真题 | 用户上传PDF: 2026.1济南市市中区七上英语期末测试卷.pdf |
+| 266 | jn-7-math-b-tianqiao-fin-2026 | 数学 | 七年级 | 天桥区 | 2026年6月济南市天桥区七年级（下）期末数学真题卷 | https://www.xiaohongshu.com/discovery/item/6a3e311e000000000702319a |
+| 267 | jn-7-math-b-licheng-fin-2026 | 数学 | 七年级 | 历城区 | 2026年6月济南市历城区七年级（下）期末数学真题卷 | 用户上传PDF: 2025-2026学年度第二学期期末质量检测七年级数学试题(历城区).pdf |
+| 268 | jn-7-math-a-shizhong-fin-2026 | 数学 | 七年级 | 市中区 | 2026年1月济南市市中区七年级（上）期末数学真题卷（含官方参考答案） | https://www.xiaohongshu.com/discovery/item/6b1e4f5c000000002501d9e6 |
+| 269 | jn-7-math-a-licheng-fin-2026 | 数学 | 七年级 | 历城区 | 2026年1月济南市历城区七年级（上）期末数学真题卷（含官方参考答案） | https://www.xiaohongshu.com/discovery/item/6b1ca30b000000002a00c351 |
+| 270 | jn-7-math-a-zhangqiu-fin-2026 | 数学 | 七年级 | 章丘区 | 2026年1月济南市章丘区七年级（上）期末数学真题卷 | https://www.xiaohongshu.com/discovery/item/69869cb0000000000a02ead5 |
+| 271 | `jn-9-phy-a-tianqiao-mid-2025` | 物理 | 九年级 | 天桥区 | 2025年11月济南市天桥区九年级（上）期中物理真题卷（2025-2026学年） | https://v.douyin.com/m9GjCvtb_3w/ (https://www.douyin.com/note/7699687117546327305) |

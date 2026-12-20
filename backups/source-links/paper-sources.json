@@ -3681,5 +3681,110 @@
         "sourceUrls":  [
                            "用户上传ZIP: 山东省济南市高新区2025-2026学年八年级上学期期末考试物理试题.zip"
                        ]
+    },
+    {
+        "index":  264,
+        "id":  "jn-7-eng-a-lixia-fin-2026",
+        "file":  "papers/jn-7-eng-a-lixia-fin-2026.js",
+        "title":  "2026年1月济南市历下区七年级上学期期末英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "历下区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b1c0a850000000028010139"
+                       ]
+    },
+    {
+        "index":  265,
+        "id":  "jn-7-eng-a-shizhong-fin-2026",
+        "file":  "papers/jn-7-eng-a-shizhong-fin-2026.js",
+        "title":  "2026年1月济南市市中区七年级上学期期末英语真题（含名师详解与1:1超清插图）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "市中区",
+        "sourceType":  "user_uploaded_pdf",
+        "sourceUrls":  [
+                           "用户上传PDF: 2026.1济南市市中区七上英语期末测试卷.pdf"
+                       ]
+    },
+    {
+        "index":  266,
+        "id":  "jn-7-math-b-tianqiao-fin-2026",
+        "file":  "papers/jn-7-math-b-tianqiao-fin-2026.js",
+        "title":  "2026年6月济南市天桥区七年级（下）期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "天桥区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a3e311e000000000702319a"
+                       ]
+    },
+    {
+        "index":  267,
+        "id":  "jn-7-math-b-licheng-fin-2026",
+        "file":  "papers/jn-7-math-b-licheng-fin-2026.js",
+        "title":  "2026年6月济南市历城区七年级（下）期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "历城区",
+        "sourceType":  "user_uploaded_pdf",
+        "sourceUrls":  [
+                           "用户上传PDF: 2025-2026学年度第二学期期末质量检测七年级数学试题(历城区).pdf"
+                       ]
+    },
+    {
+        "index":  268,
+        "id":  "jn-7-math-a-shizhong-fin-2026",
+        "file":  "papers/jn-7-math-a-shizhong-fin-2026.js",
+        "title":  "2026年1月济南市市中区七年级（上）期末数学真题卷（含官方参考答案）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "市中区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b1e4f5c000000002501d9e6"
+                       ]
+    },
+    {
+        "index":  269,
+        "id":  "jn-7-math-a-licheng-fin-2026",
+        "file":  "papers/jn-7-math-a-licheng-fin-2026.js",
+        "title":  "2026年1月济南市历城区七年级（上）期末数学真题卷（含官方参考答案）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "历城区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b1ca30b000000002a00c351"
+                       ]
+    },
+    {
+        "index":  270,
+        "id":  "jn-7-math-a-zhangqiu-fin-2026",
+        "file":  "papers/jn-7-math-a-zhangqiu-fin-2026.js",
+        "title":  "2026年1月济南市章丘区七年级（上）期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "章丘区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69869cb0000000000a02ead5"
+                       ]
+    },
+    {
+        "index":  271,
+        "id":  "jn-9-phy-a-tianqiao-mid-2025",
+        "file":  "papers/jn-9-phy-a-tianqiao-mid-2025.js",
+        "title":  "2025年11月济南市天桥区九年级（上）期中物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/m9GjCvtb_3w/",
+                           "https://www.douyin.com/note/7699687117546327305"
+                       ]
     }
 ]
