@@ -1,0 +1,1955 @@
+[
+ {
+  "kind": "w",
+  "key": "coloring",
+  "text": "coloring.",
+  "asr": "Next word, coloring.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "pencil",
+  "text": "pencil.",
+  "asr": "Next word, pencil.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "plane",
+  "text": "plane.",
+  "asr": "Next word, plane.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "works",
+  "text": "works.",
+  "asr": "Next word, works.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "be-on-time",
+  "text": "be on time.",
+  "asr": "Next word, beyond time.",
+  "wer": 0.667,
+  "dur": 0.87,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "friday",
+  "text": "Friday.",
+  "asr": "Next word, Friday.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "paper-plane",
+  "text": "paper plane.",
+  "asr": "Next word, paper plane.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "italy",
+  "text": "Italy.",
+  "asr": "Next word, Italy.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "learn-a-lot-from",
+  "text": "learn a lot from.",
+  "asr": "Next word, learn a lot from.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "a-sense-of-humor",
+  "text": "a sense of humor.",
+  "asr": "Next word, a sense of humor.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "take-a-drink",
+  "text": "take a drink.",
+  "asr": "Next word, take a drink.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "tasteless",
+  "text": "tasteless.",
+  "asr": "Next word, tasteless.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "tea-bag",
+  "text": "tea bag.",
+  "asr": "Next word, teabag.",
+  "wer": 1.0,
+  "dur": 0.73,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "feel-good",
+  "text": "feel good.",
+  "asr": "Next word, feel good.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "with-warm-eyes",
+  "text": "with warm eyes.",
+  "asr": "Next word, with warm eyes.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "math-paper",
+  "text": "math paper.",
+  "asr": "Next word, math paper.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "like-father-like-son",
+  "text": "Like father, like son.",
+  "asr": "Next word, like father like son.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "every-one-of",
+  "text": "every one of.",
+  "asr": "Next word, every one of.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "double-eyelids",
+  "text": "double eyelids.",
+  "asr": "Next word, double eyelids.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "single-eyelids",
+  "text": "single eyelids.",
+  "asr": "Next word, single eyelids.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5928
+ },
+ {
+  "kind": "w",
+  "key": "sports-field",
+  "text": "sports field.",
+  "asr": "Next word, sports field.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "any",
+  "text": "any.",
+  "asr": "Next word, any.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "just-do-it",
+  "text": "just do it.",
+  "asr": "Next word. Just do it.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "may-i",
+  "text": "May I?",
+  "asr": "Next word. May I?",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "love-doing-sth",
+  "text": "love doing something.",
+  "asr": "Next word, love doing something.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
+  "key": "volunteer-group",
+  "text": "volunteer group.",
+  "asr": "Next word, volunteer group.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "really",
+  "text": "really.",
+  "asr": "Next word. Really.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "bat",
+  "text": "bat.",
+  "asr": "Next word, bat.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "find-fun-in-doing-sth",
+  "text": "find fun in doing something.",
+  "asr": "Next word, find fun in doing something.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7992
+ },
+ {
+  "kind": "w",
+  "key": "try-again",
+  "text": "try again.",
+  "asr": "Next word. Try again.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "family-day",
+  "text": "Family Day.",
+  "asr": "Next word, family day.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "show-love-to",
+  "text": "show love to.",
+  "asr": "Next word, show love to.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "do-some-cleaning",
+  "text": "do some cleaning.",
+  "asr": "Next word, do some cleaning.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "pet-shop",
+  "text": "pet shop.",
+  "asr": "Next word, pet shop.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "play-the-drums",
+  "text": "play the drums.",
+  "asr": "Next word, play the drums.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "how-old",
+  "text": "How old something?",
+  "asr": "Next word. How old something.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "half-past-seven",
+  "text": "half past seven.",
+  "asr": "Next word, half past seven.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6048
+ },
+ {
+  "kind": "w",
+  "key": "play-the-guitar",
+  "text": "play the guitar.",
+  "asr": "Next word, play the guitar.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "a-great-way-to-relax",
+  "text": "a great way to relax.",
+  "asr": "Next word, a great way to relax.",
+  "wer": 0.0,
+  "dur": 1.33,
+  "bytes": 6744
+ },
+ {
+  "kind": "w",
+  "key": "favourite-subject",
+  "text": "favourite subject.",
+  "asr": "Next word. Favorite subject.",
+  "wer": 0.5,
+  "dur": 1.1,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "learn-about-nature",
+  "text": "learn about nature.",
+  "asr": "Next word, learn about nature.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "give-a-show",
+  "text": "give a show.",
+  "asr": "Next word. Give a show.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "busy-but-colourful",
+  "text": "busy but colourful.",
+  "asr": "Next word. Busy but colorful.",
+  "wer": 0.333,
+  "dur": 1.26,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "a-great-way-to-do-sth",
+  "text": "a great way to do something.",
+  "asr": "Next word, a great way to do something.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "3481c6f3",
+  "text": "Do you like drawing or coloring?",
+  "asr": "Do you like drawing or coloring?",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 7944
+ },
+ {
+  "kind": "s",
+  "key": "43a369a0",
+  "text": "Do you enjoy making beautiful crafts?",
+  "asr": "Do you enjoy making beautiful crafts?",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 10848
+ },
+ {
+  "kind": "s",
+  "key": "a1ffd3a1",
+  "text": "Our Art Club needs you!",
+  "asr": "Our art club needs you.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 6480
+ },
+ {
+  "kind": "s",
+  "key": "cdc5b67c",
+  "text": "What we do:.",
+  "asr": "What we do.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4488
+ },
+ {
+  "kind": "s",
+  "key": "b565c6c1",
+  "text": "Draw with pencils and markers.",
+  "asr": "Draw with pencils and markers.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 9000
+ },
+ {
+  "kind": "s",
+  "key": "d21650d9",
+  "text": "Make paper flowers and paper planes.",
+  "asr": "Make paper flowers and paper planes.",
+  "wer": 0.0,
+  "dur": 2.22,
+  "bytes": 11112
+ },
+ {
+  "kind": "s",
+  "key": "0c16a2d4",
+  "text": "Learn painting from the teacher.",
+  "asr": "Learn painting from the teacher.",
+  "wer": 0.0,
+  "dur": 1.71,
+  "bytes": 8760
+ },
+ {
+  "kind": "s",
+  "key": "ca247e85",
+  "text": "Who we want:.",
+  "asr": "who we want.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4944
+ },
+ {
+  "kind": "s",
+  "key": "8bbde21e",
+  "text": "Students in Grade 7.",
+  "asr": "Students in Grade 7.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7920
+ },
+ {
+  "kind": "s",
+  "key": "16ffe9aa",
+  "text": "Love to share your works.",
+  "asr": "Love to share your works.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 6816
+ },
+ {
+  "kind": "s",
+  "key": "364f6457",
+  "text": "Be on time for club.",
+  "asr": "Be on time for club.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 6456
+ },
+ {
+  "kind": "s",
+  "key": "1de3a3dd",
+  "text": "Time: Every Friday afternoon, four fifteen to five o'clock.",
+  "asr": "Time every Friday afternoon, 4.15 to 5 o'clock.",
+  "wer": 0.0,
+  "dur": 3.97,
+  "bytes": 18264
+ },
+ {
+  "kind": "s",
+  "key": "a74e3606",
+  "text": "Place: School Art Room.",
+  "asr": "Place School Art Room.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7896
+ },
+ {
+  "kind": "s",
+  "key": "12746697",
+  "text": "Teacher: Mr Wang.",
+  "asr": "Teacher Mr. Wong.",
+  "wer": 0.667,
+  "dur": 1.51,
+  "bytes": 6960
+ },
+ {
+  "kind": "s",
+  "key": "bd654445",
+  "text": "Email Mr Wang at wang@happymail or call him at 0416-3139955 for more information.",
+  "asr": "email Mr. Wong at Wang at Hapamale, or call him at for 1631-39955 for more information.",
+  "wer": 1.0,
+  "dur": 7.58,
+  "bytes": 35400
+ },
+ {
+  "kind": "s",
+  "key": "110ffa03",
+  "text": "Come and join us!",
+  "asr": "Come and join us.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5760
+ },
+ {
+  "kind": "s",
+  "key": "27a13dbb",
+  "text": "Let's make beautiful things together!",
+  "asr": "Let's make beautiful things together.",
+  "wer": 0.0,
+  "dur": 1.93,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "fba80849",
+  "text": "Sarah.I like to have friends who are similar to me.",
+  "asr": "Sarah, I like to have friends who are similar to me.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "17aed246",
+  "text": "I hope both my friend and I like travelling.",
+  "asr": "I hope both my friend and I like traveling.",
+  "wer": 0.111,
+  "dur": 2.46,
+  "bytes": 11400
+ },
+ {
+  "kind": "s",
+  "key": "5dfbc4c9",
+  "text": "We can travel to Italy with our families this summer vacation.",
+  "asr": "We can travel to Italy with our families this summer vacation.",
+  "wer": 0.0,
+  "dur": 3.73,
+  "bytes": 17784
+ },
+ {
+  "kind": "s",
+  "key": "04fffed6",
+  "text": "I hope my friend likes to take photos, just like me.",
+  "asr": "I hope my friend likes to take photos, just like me.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "b472e9a3",
+  "text": "Sophia.I like to have friends who are different from me.",
+  "asr": "Sophia, I like to have friends who are different from me.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13584
+ },
+ {
+  "kind": "s",
+  "key": "6a097be0",
+  "text": "I'm serious.",
+  "asr": "I'm serious.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4704
+ },
+ {
+  "kind": "s",
+  "key": "e272596c",
+  "text": "I hope my friend is outgoing and active.",
+  "asr": "I hope my friend is outgoing and active.",
+  "wer": 0.0,
+  "dur": 2.21,
+  "bytes": 11040
+ },
+ {
+  "kind": "s",
+  "key": "c16df650",
+  "text": "I am quiet and I like reading very much.",
+  "asr": "I am quiet, and I like reading very much.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "c5920238",
+  "text": "I hope that my friend likes sports and ask me to join her.",
+  "asr": "I hope that my friend likes sports and asked me to join her.",
+  "wer": 0.077,
+  "dur": 3.07,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "98bfcf48",
+  "text": "Kevin.I like to have friends who are smarter than me.",
+  "asr": "Caillouin, I like to have friends who are smarter than me.",
+  "wer": 0.091,
+  "dur": 2.95,
+  "bytes": 14088
+ },
+ {
+  "kind": "s",
+  "key": "61d7e986",
+  "text": "I can learn a lot from them and become a better person.",
+  "asr": "I can learn a lot from them and become a better person.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 15432
+ },
+ {
+  "kind": "s",
+  "key": "ebd8908e",
+  "text": "My friend can tell me what I should do because he or she knows about me better than others.",
+  "asr": "My friend can tell me what I should do, because he or she knows about me better than others.",
+  "wer": 0.0,
+  "dur": 5.17,
+  "bytes": 23856
+ },
+ {
+  "kind": "s",
+  "key": "2744253d",
+  "text": "Alan.I don't care if friends are different or the same.",
+  "asr": "Alan, I don't care if friends are different or the same.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 12816
+ },
+ {
+  "kind": "s",
+  "key": "1df6c8ce",
+  "text": "I think it is important to make friends with a person who is interesting and funny.",
+  "asr": "I think it is important to make friends with a person who is interesting and funny.",
+  "wer": 0.0,
+  "dur": 4.68,
+  "bytes": 22536
+ },
+ {
+  "kind": "s",
+  "key": "344490bf",
+  "text": "I hope he has a sense of humor and makes me laugh.",
+  "asr": "I hope he has a sense of humor and makes me laugh.",
+  "wer": 0.0,
+  "dur": 2.81,
+  "bytes": 13416
+ },
+ {
+  "kind": "s",
+  "key": "58acbf70",
+  "text": "That makes life more interesting.",
+  "asr": "That makes life more interesting.",
+  "wer": 0.0,
+  "dur": 1.77,
+  "bytes": 8904
+ },
+ {
+  "kind": "s",
+  "key": "5e5e10de",
+  "text": "It is a cold winter evening, just after school.",
+  "asr": "It is a cold winter evening, just after school.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13992
+ },
+ {
+  "kind": "s",
+  "key": "7d2aafbd",
+  "text": "Tom comes home with his math paper.",
+  "asr": "Tom comes home with his math paper.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 9984
+ },
+ {
+  "kind": "s",
+  "key": "3d1eeaae",
+  "text": "He sees the big red \"60\" on it and feels very sad.",
+  "asr": "He sees the big red, 60 on it, and feels very sad.",
+  "wer": 0.0,
+  "dur": 3.39,
+  "bytes": 16440
+ },
+ {
+  "kind": "s",
+  "key": "8fdbe828",
+  "text": "He tries his best, but still cannot get a good score.",
+  "asr": "He tries his best, but still cannot get a good score.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14232
+ },
+ {
+  "kind": "s",
+  "key": "3ec0face",
+  "text": "Just then, Grandpa walks in with a cup of hot water.",
+  "asr": "Just then, Grandpa walks in with a cup of hot water.",
+  "wer": 0.0,
+  "dur": 3.06,
+  "bytes": 13752
+ },
+ {
+  "kind": "s",
+  "key": "ec74a3b8",
+  "text": "\"Drink this. It will warm your hands,\" he says kindly.",
+  "asr": "Drink this, it will warm your hands, he says kindly.",
+  "wer": 0.0,
+  "dur": 3.22,
+  "bytes": 14160
+ },
+ {
+  "kind": "s",
+  "key": "58ab7f53",
+  "text": "Tom takes the cup carefully.",
+  "asr": "Tom takes the cup carefully.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "9d867aba",
+  "text": "The water is too hot, so he takes only a little drink.",
+  "asr": "The water is too hot, so he takes only a little drink.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14616
+ },
+ {
+  "kind": "s",
+  "key": "35c30edb",
+  "text": "\"It's tasteless.\" he says and puts the cup down.",
+  "asr": "It's tasteless, he says and puts the cup down.",
+  "wer": 0.0,
+  "dur": 2.92,
+  "bytes": 13392
+ },
+ {
+  "kind": "s",
+  "key": "c84f8124",
+  "text": "Grandpa smiles with kindness.",
+  "asr": "Grandpa Smiles with Kindness.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9048
+ },
+ {
+  "kind": "s",
+  "key": "4a1203c9",
+  "text": "He picks up a tea bag and puts it into the cup.",
+  "asr": "He picks up a tea bag and puts it into the cup.",
+  "wer": 0.0,
+  "dur": 2.74,
+  "bytes": 12960
+ },
+ {
+  "kind": "s",
+  "key": "b7ac9c0b",
+  "text": "Slowly, the clear water turns a warm brown color and smells nice.",
+  "asr": "Slowly, the clear water turns a warm brown color and smells nice.",
+  "wer": 0.0,
+  "dur": 4.25,
+  "bytes": 19728
+ },
+ {
+  "kind": "s",
+  "key": "eb15bd1a",
+  "text": "\"Try it again,\" Grandpa says.",
+  "asr": "Try it again, Grandpa says.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 9216
+ },
+ {
+  "kind": "s",
+  "key": "08b8c518",
+  "text": "This time, Tom finds the water sweet.",
+  "asr": "This time, Tom finds the water suite.",
+  "wer": 0.143,
+  "dur": 2.45,
+  "bytes": 11640
+ },
+ {
+  "kind": "s",
+  "key": "43c2d251",
+  "text": "Grandpa points to the cup.",
+  "asr": "Grandpa points to the cup.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 7512
+ },
+ {
+  "kind": "s",
+  "key": "52438ef9",
+  "text": "\"The hot water may not feel good.",
+  "asr": "The hot water may not feel good.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 8712
+ },
+ {
+  "kind": "s",
+  "key": "78078646",
+  "text": "But without it, the tea would have no color and no taste.",
+  "asr": "But without it, the tea would have no color and no taste.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "8bf1a9d1",
+  "text": "Life is like that.",
+  "asr": "Life is like that.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6384
+ },
+ {
+  "kind": "s",
+  "key": "08cc145f",
+  "text": "Difficult things can be hard for us, but they also help us become better.\"",
+  "asr": "Difficult things can be hard for us, but they also help us become better.",
+  "wer": 0.0,
+  "dur": 4.12,
+  "bytes": 19272
+ },
+ {
+  "kind": "s",
+  "key": "d69382d6",
+  "text": "Tom looks at his paper and thinks.",
+  "asr": "Tom looks at his paper and thinks.",
+  "wer": 0.0,
+  "dur": 1.85,
+  "bytes": 9072
+ },
+ {
+  "kind": "s",
+  "key": "f7682137",
+  "text": "\"So my low score... is like the hot water.",
+  "asr": "So my low score is like the hot water.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 11592
+ },
+ {
+  "kind": "s",
+  "key": "9cb2fb6f",
+  "text": "I should learn from it, not be afraid of it.\"",
+  "asr": "I should learn from it, not be afraid of it.",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 11352
+ },
+ {
+  "kind": "s",
+  "key": "f0cb1d6e",
+  "text": "\"That is right,\" Grandpa says with warm eyes.",
+  "asr": "That is right, Grandpa says, with warm eyes.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "2505f2b9",
+  "text": "\"Every difficult thing in life can be a gift if we learn from it.\"",
+  "asr": "Every difficult thing in life can be a gift if we learn from it.",
+  "wer": 0.0,
+  "dur": 3.63,
+  "bytes": 16848
+ },
+ {
+  "kind": "s",
+  "key": "7b083180",
+  "text": "From that day on, Tom is not afraid of low scores anymore.",
+  "asr": "From that day on, Tom is not afraid of low scores anymore.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 17136
+ },
+ {
+  "kind": "s",
+  "key": "60591427",
+  "text": "He remembers Grandpa's words when life is hard.",
+  "asr": "He remembers grandpa's words when life is hard.",
+  "wer": 0.0,
+  "dur": 2.83,
+  "bytes": 13728
+ },
+ {
+  "kind": "s",
+  "key": "d6e78a2a",
+  "text": "He knows now: difficulty is not the end.",
+  "asr": "He knows now, difficulty is not the end.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "4851b3e2",
+  "text": "It is the way to grow.",
+  "asr": "It is the way to grow.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6528
+ },
+ {
+  "kind": "s",
+  "key": "3f234c89",
+  "text": "We often hear the saying: \"Like father, like son.\"",
+  "asr": "We often hear the saying, like father, like son.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 14040
+ },
+ {
+  "kind": "s",
+  "key": "2147c0a9",
+  "text": "This means children are often very much like their parents.",
+  "asr": "This means children are often very much like their parents.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 15120
+ },
+ {
+  "kind": "s",
+  "key": "17fdc687",
+  "text": "They may look the same, act the same, and even enjoy the same things.",
+  "asr": "They may look the same, act the same, and even enjoy the same things.",
+  "wer": 0.0,
+  "dur": 3.88,
+  "bytes": 17880
+ },
+ {
+  "kind": "s",
+  "key": "57372c85",
+  "text": "One important reason is that children learn from their parents every day.",
+  "asr": "One important reason is that children learn from their parents every day.",
+  "wer": 0.0,
+  "dur": 4.21,
+  "bytes": 19416
+ },
+ {
+  "kind": "s",
+  "key": "e672928e",
+  "text": "But more importantly, they carry genes from their parents.",
+  "asr": "But more importantly, they carry genes from their parents.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 14328
+ },
+ {
+  "kind": "s",
+  "key": "c48a42af",
+  "text": "There are about 30,000 genes in your body.",
+  "asr": "There are about 30,000 genes in your body.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "dd9bfcf1",
+  "text": "They make you who you are.",
+  "asr": "They make you who you are.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 6624
+ },
+ {
+  "kind": "s",
+  "key": "a3e5068b",
+  "text": "You get some gene from your mother and some from your father.",
+  "asr": "You get some gene from your mother and some from your father.",
+  "wer": 0.0,
+  "dur": 3.02,
+  "bytes": 14616
+ },
+ {
+  "kind": "s",
+  "key": "c175a38b",
+  "text": "These genes decide many things, like your hair color, eye color, and how tall you can be.",
+  "asr": "These genes decide many things, like your hair color, eye color, and how tall you can be.",
+  "wer": 0.0,
+  "dur": 5.14,
+  "bytes": 23304
+ },
+ {
+  "kind": "s",
+  "key": "103f7a2d",
+  "text": "They are like a special plan from your parents.",
+  "asr": "They are like a special plan from your parents.",
+  "wer": 0.0,
+  "dur": 2.32,
+  "bytes": 10992
+ },
+ {
+  "kind": "s",
+  "key": "fb5fee62",
+  "text": "Sometimes, interesting things happen with genes.",
+  "asr": "Sometimes, interesting things happen with genes.",
+  "wer": 0.0,
+  "dur": 2.85,
+  "bytes": 13560
+ },
+ {
+  "kind": "s",
+  "key": "13e86d23",
+  "text": "Some genes do not show up in your parents, but they show up in you.",
+  "asr": "Some genes do not show up in your parents, but they show up in you.",
+  "wer": 0.0,
+  "dur": 3.67,
+  "bytes": 16680
+ },
+ {
+  "kind": "s",
+  "key": "6a234e9e",
+  "text": "For example, your parents may both have double eyelids, but you have single eyelids.",
+  "asr": "For example, your parents may both have double eyelids, but you have single eyelids.",
+  "wer": 0.0,
+  "dur": 4.87,
+  "bytes": 22464
+ },
+ {
+  "kind": "s",
+  "key": "f40a55a1",
+  "text": "Why is that?",
+  "asr": "Why is that?",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4680
+ },
+ {
+  "kind": "s",
+  "key": "ad28f276",
+  "text": "It is because both of your parents have the single-eyelid genes inside them, but these genes do not show on their faces.",
+  "asr": "It is because both of your parents have the single eyelid genes inside them, but these genes do not show on their faces.",
+  "wer": 0.0,
+  "dur": 6.96,
+  "bytes": 32088
+ },
+ {
+  "kind": "s",
+  "key": "a5742fc1",
+  "text": "When they give these genes to you, the genes start to work and show up.",
+  "asr": "When they give these genes to you, the genes start to work and show up.",
+  "wer": 0.0,
+  "dur": 3.68,
+  "bytes": 17040
+ },
+ {
+  "kind": "s",
+  "key": "ec24c46c",
+  "text": "So, every one of us is a fun and different mix of our parents' genes.",
+  "asr": "So every one of us is a fun and different mix of our parents' genes.",
+  "wer": 0.0,
+  "dur": 3.91,
+  "bytes": 18408
+ },
+ {
+  "kind": "s",
+  "key": "7521ffdf",
+  "text": "This mix makes each person special and unique.",
+  "asr": "This mix makes each person special and unique.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 13176
+ },
+ {
+  "kind": "s",
+  "key": "179f1e6c",
+  "text": "Our life is also influenced by how we live and what we learn.",
+  "asr": "Our life is also influenced by how we live and what we learn.",
+  "wer": 0.0,
+  "dur": 3.64,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "71e0553a",
+  "text": "So, while genes give us a start, our own choices and experiences help make us who we are.",
+  "asr": "So, while genes give us a start, our own choices and experiences help make us who we are.",
+  "wer": 0.0,
+  "dur": 5.71,
+  "bytes": 26544
+ },
+ {
+  "kind": "s",
+  "key": "ee0fc1ef",
+  "text": "In the end, we are all a little like our parents, but we are also our own person.",
+  "asr": "In the end, we are all a little like our parents, but we are also our own person.",
+  "wer": 0.0,
+  "dur": 4.54,
+  "bytes": 20976
+ },
+ {
+  "kind": "s",
+  "key": "fd2f2690",
+  "text": "That is the beautiful and interesting story of family and life.",
+  "asr": "That is the beautiful and interesting story of family and life.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17400
+ },
+ {
+  "kind": "s",
+  "key": "9a1f26e9",
+  "text": "We know exercise is important in our life.",
+  "asr": "We know exercise is important in our life.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "bf876c8e",
+  "text": "Everyone needs to exercise.",
+  "asr": "Everyone needs to exercise.",
+  "wer": 0.0,
+  "dur": 1.79,
+  "bytes": 9384
+ },
+ {
+  "kind": "s",
+  "key": "d92914e6",
+  "text": "Doctors say doing sports is good for our health.",
+  "asr": "Doctors say doing sports is good for our health.",
+  "wer": 0.0,
+  "dur": 2.58,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "6ba7403b",
+  "text": "Sports can make our body strong.",
+  "asr": "Sports can make our body strong.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "bytes": 9024
+ },
+ {
+  "kind": "s",
+  "key": "f75294f6",
+  "text": "People who exercise for an hour every day have better sleep and more energy.",
+  "asr": "People who exercise for an hour every day have better sleep and more energy.",
+  "wer": 0.0,
+  "dur": 4.69,
+  "bytes": 22080
+ },
+ {
+  "kind": "s",
+  "key": "bdd53b05",
+  "text": "Doing sports is easy.",
+  "asr": "Doing sports is easy.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 6912
+ },
+ {
+  "kind": "s",
+  "key": "e5b25edb",
+  "text": "Here are some useful tips for you.",
+  "asr": "Here are some useful tips for you.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 8880
+ },
+ {
+  "kind": "s",
+  "key": "ea01b473",
+  "text": "You can walk, run or only jump.",
+  "asr": "You can walk, run, or only jump.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 10152
+ },
+ {
+  "kind": "s",
+  "key": "9915e4ce",
+  "text": "These are easy ways.",
+  "asr": "These are easy ways.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 6888
+ },
+ {
+  "kind": "s",
+  "key": "14906635",
+  "text": "For example, you walk to the classrooms every day.",
+  "asr": "For example, you walk to the classrooms every day.",
+  "wer": 0.0,
+  "dur": 2.95,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "2d7fbc1b",
+  "text": "Don't do sports too much at a time.",
+  "asr": "Don't do sports too much at a time.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9168
+ },
+ {
+  "kind": "s",
+  "key": "7b6b2370",
+  "text": "Try all kinds of sports and look for one, two sports you like.",
+  "asr": "Try all kinds of sports and look for one, two sports you like.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 16488
+ },
+ {
+  "kind": "s",
+  "key": "af4ac1dc",
+  "text": "Make good use of the gym or sports field in your school.",
+  "asr": "Make good use of the gym or sports field in your school.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "a7850c24",
+  "text": "You can play basketball or tennis in the gym.",
+  "asr": "You can play basketball or tennis in the gym.",
+  "wer": 0.0,
+  "dur": 2.43,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "c6cb5c9f",
+  "text": "You can also play football on the sports field.",
+  "asr": "You can also play football on the sports field.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11208
+ },
+ {
+  "kind": "s",
+  "key": "44aec0c2",
+  "text": "Friends can exercise together.",
+  "asr": "friends can exercise together.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 10200
+ },
+ {
+  "kind": "s",
+  "key": "5b07a134",
+  "text": "You can do sports with your friends at any place you like.",
+  "asr": "You can do sports with your friends at any place you like.",
+  "wer": 0.0,
+  "dur": 2.94,
+  "bytes": 14424
+ },
+ {
+  "kind": "s",
+  "key": "da126771",
+  "text": "You can also join the running club together.",
+  "asr": "You can also join the Running Club together.",
+  "wer": 0.0,
+  "dur": 2.26,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "225a515d",
+  "text": "So, you can try different ways to exercise.",
+  "asr": "so you can try different ways to exercise.",
+  "wer": 0.0,
+  "dur": 2.67,
+  "bytes": 13656
+ },
+ {
+  "kind": "s",
+  "key": "81b64a2d",
+  "text": "And Just do it!",
+  "asr": "And just do it.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5160
+ },
+ {
+  "kind": "s",
+  "key": "0b1d133c",
+  "text": "Tom: Hello, Ms Jones. I want to join the volunteer group.",
+  "asr": "Tom, hello, M.S. Jones. I want to join the volunteer group.",
+  "wer": 0.182,
+  "dur": 3.85,
+  "bytes": 17592
+ },
+ {
+  "kind": "s",
+  "key": "c19be53a",
+  "text": "Ms Jones: Good! May I ask you some questions?",
+  "asr": "Ms. Jones, good. May I ask you some questions?",
+  "wer": 0.111,
+  "dur": 3.08,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "f85deb4e",
+  "text": "Tom: Sure.",
+  "asr": "Tom Schor.",
+  "wer": 0.5,
+  "dur": 1.16,
+  "bytes": 5232
+ },
+ {
+  "kind": "s",
+  "key": "da9eba8f",
+  "text": "Ms Jones: What languages can you speak?",
+  "asr": "Ms. Jones, what languages can you speak?",
+  "wer": 0.143,
+  "dur": 2.52,
+  "bytes": 12456
+ },
+ {
+  "kind": "s",
+  "key": "c1e9a505",
+  "text": "Tom: Chinese and English. I'd like to learn French.",
+  "asr": "Tom, Chinese, and English. I'd like to learn French.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 14640
+ },
+ {
+  "kind": "s",
+  "key": "e30f1b97",
+  "text": "Ms Jones: OK. Do you have any hobbies?",
+  "asr": "M.S. Jones, okay, do you have any hobbies?",
+  "wer": 0.375,
+  "dur": 2.81,
+  "bytes": 12648
+ },
+ {
+  "kind": "s",
+  "key": "d1c159ff",
+  "text": "Tom: Yes. I love playing basketball. And I like travelling too.",
+  "asr": "Tom, yes, I love playing basketball, and I like traveling too.",
+  "wer": 0.091,
+  "dur": 3.98,
+  "bytes": 17856
+ },
+ {
+  "kind": "s",
+  "key": "223e6612",
+  "text": "Ms Jones: What other things can you do?",
+  "asr": "Ms. Jones, what other things can you do?",
+  "wer": 0.125,
+  "dur": 2.44,
+  "bytes": 11760
+ },
+ {
+  "kind": "s",
+  "key": "7c34b863",
+  "text": "Tom: I can play many kinds of instruments.",
+  "asr": "Tom, I can play many kinds of instruments.",
+  "wer": 0.0,
+  "dur": 2.5,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "4cc8bb7c",
+  "text": "Ms Jones: Can you cook?",
+  "asr": "M.S. Jones, can you cook?",
+  "wer": 0.4,
+  "dur": 1.7,
+  "bytes": 7872
+ },
+ {
+  "kind": "s",
+  "key": "8099c7d0",
+  "text": "Tom: Sorry, I can't. My mum cooks delicious food for me.",
+  "asr": "Tom, sorry I can't. My mom cooks delicious food for me.",
+  "wer": 0.091,
+  "dur": 3.76,
+  "bytes": 17616
+ },
+ {
+  "kind": "s",
+  "key": "cba27019",
+  "text": "Ms Jones: Another question... Why do you want to be a volunteer?",
+  "asr": "Ms. Jones, another question, why do you want to be a volunteer?",
+  "wer": 0.083,
+  "dur": 3.87,
+  "bytes": 18024
+ },
+ {
+  "kind": "s",
+  "key": "88d784c4",
+  "text": "Tom: I'm good with others. I like helping others to work out difficult problems. It makes me happy.",
+  "asr": "Tom, I'm good with others. I like helping others to work out difficult problems. It makes me happy.",
+  "wer": 0.0,
+  "dur": 6.01,
+  "bytes": 27600
+ },
+ {
+  "kind": "s",
+  "key": "bec94a38",
+  "text": "Ms Jones: That's great. Everyone in the group will like you. You can be the group member.",
+  "asr": "Ms. Jones, that's great. Everyone in the group will like you. You can be the group member.",
+  "wer": 0.059,
+  "dur": 5.14,
+  "bytes": 23544
+ },
+ {
+  "kind": "s",
+  "key": "5c10b4fc",
+  "text": "Peter is good at playing ping-pong.",
+  "asr": "Peter is good at playing ping pong.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 8904
+ },
+ {
+  "kind": "s",
+  "key": "ba5e0e92",
+  "text": "He practices a lot and always wants to win.",
+  "asr": "He practices a lot and always wants to win.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13800
+ },
+ {
+  "kind": "s",
+  "key": "792296ea",
+  "text": "For him, winning is the only thing that matters.",
+  "asr": "For him, winning is the only thing that matters.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13368
+ },
+ {
+  "kind": "s",
+  "key": "f70a03c0",
+  "text": "When he loses, he feels very sad.",
+  "asr": "When he loses, he feels very sad.",
+  "wer": 0.0,
+  "dur": 2.18,
+  "bytes": 11376
+ },
+ {
+  "kind": "s",
+  "key": "92a5852d",
+  "text": "This year, Peter joins the school ping-pong club.",
+  "asr": "This year, Peter joins the school ping-pong club.",
+  "wer": 0.0,
+  "dur": 2.8,
+  "bytes": 12648
+ },
+ {
+  "kind": "s",
+  "key": "1a16cd70",
+  "text": "His team does well and gets to the final.",
+  "asr": "His team does well and gets to the final.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "0d58783c",
+  "text": "Before the match, his teacher Mr. Li, says to him: \"Ping-pong is not only about winning.",
+  "asr": "Before the match, his teacher Mr. Lee says to him, ping pong is not only about winning.",
+  "wer": 0.059,
+  "dur": 5.33,
+  "bytes": 24792
+ },
+ {
+  "kind": "s",
+  "key": "da79ba7f",
+  "text": "It's also about learning and enjoying the game.\"",
+  "asr": "It's also about learning and enjoying the game.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 12264
+ },
+ {
+  "kind": "s",
+  "key": "83ba9cdb",
+  "text": "But Peter doesn't really know it.",
+  "asr": "But Peter doesn't really know it.",
+  "wer": 0.0,
+  "dur": 1.7,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "ba6e630f",
+  "text": "Peter prepares for the final match every day.",
+  "asr": "Peter prepares for the final match every day.",
+  "wer": 0.0,
+  "dur": 2.66,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "0ee88007",
+  "text": "He tries his best, but he loses.",
+  "asr": "He tries his best, but he loses.",
+  "wer": 0.0,
+  "dur": 2.08,
+  "bytes": 10752
+ },
+ {
+  "kind": "s",
+  "key": "f336815a",
+  "text": "He is sad and puts down his bat to leave.",
+  "asr": "He is sad and puts down his bat to leave.",
+  "wer": 0.0,
+  "dur": 2.55,
+  "bytes": 12000
+ },
+ {
+  "kind": "s",
+  "key": "deae6b80",
+  "text": "The next week, Mr. Li asks Peter to help some new club members.",
+  "asr": "The next week, Mr. Lee asks Peter to help some new club members.",
+  "wer": 0.077,
+  "dur": 3.94,
+  "bytes": 19128
+ },
+ {
+  "kind": "s",
+  "key": "48ba3ddd",
+  "text": "At first, Peter doesn't want to.",
+  "asr": "At first, Peter doesn't want to.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "977f4330",
+  "text": "But he agrees when he sees their excited faces.",
+  "asr": "But he agrees when he sees their excited faces.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 14544
+ },
+ {
+  "kind": "s",
+  "key": "0c58f945",
+  "text": "He teaches them how to hold the bat and hit the ball.",
+  "asr": "He teaches them how to hold the bat and hit the ball.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12504
+ },
+ {
+  "kind": "s",
+  "key": "bb2764b7",
+  "text": "Slowly, Peter finds fun in helping others.",
+  "asr": "Slowly, Peter finds fun in helping others.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 13272
+ },
+ {
+  "kind": "s",
+  "key": "622a8cd9",
+  "text": "He never gets angry when they make mistakes.",
+  "asr": "He never gets angry when they make mistakes.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 12240
+ },
+ {
+  "kind": "s",
+  "key": "5d05333d",
+  "text": "One boy, Tim, is not very good at hitting the ball.",
+  "asr": "One boy, Tim, is not very good at hitting the ball.",
+  "wer": 0.0,
+  "dur": 3.01,
+  "bytes": 13968
+ },
+ {
+  "kind": "s",
+  "key": "8511cc36",
+  "text": "Peter says, \"It's OK. Let's try again.\"",
+  "asr": "Peter says it's okay. Let's try again.",
+  "wer": 0.143,
+  "dur": 2.72,
+  "bytes": 12936
+ },
+ {
+  "kind": "s",
+  "key": "52914407",
+  "text": "He remembers Mr. Li's words now.",
+  "asr": "He remembers Mr. Lee's words now.",
+  "wer": 0.167,
+  "dur": 2.15,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "4d8cb94f",
+  "text": "One day, Tim says happily to Peter: \"I won my first game! Thank you!\"",
+  "asr": "One day, Tim says happily to Peter, I won my first game. Thank you.",
+  "wer": 0.0,
+  "dur": 4.34,
+  "bytes": 19824
+ },
+ {
+  "kind": "s",
+  "key": "e4b72e22",
+  "text": "Seeing Tim's smile, Peter feels warm.",
+  "asr": "Seeing Tim smile, Peter feels warm.",
+  "wer": 0.167,
+  "dur": 2.47,
+  "bytes": 11352
+ },
+ {
+  "kind": "s",
+  "key": "dc7cc36e",
+  "text": "He finally understands: It is important to share joy with others.",
+  "asr": "He finally understands it is important to share joy with others.",
+  "wer": 0.0,
+  "dur": 3.92,
+  "bytes": 18720
+ },
+ {
+  "kind": "s",
+  "key": "f61721c4",
+  "text": "And he knows a true friend will share happiness together.",
+  "asr": "And he knows a true friend will share happiness together.",
+  "wer": 0.0,
+  "dur": 2.98,
+  "bytes": 15192
+ },
+ {
+  "kind": "s",
+  "key": "f1fe5001",
+  "text": "Do you know Family Day?",
+  "asr": "Do you know Family Day?",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7008
+ },
+ {
+  "kind": "s",
+  "key": "883c8748",
+  "text": "Family Day is a special day for families to have fun together.",
+  "asr": "Family Day is a special day for families to have fun together.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18600
+ },
+ {
+  "kind": "s",
+  "key": "71ae4a87",
+  "text": "In Canada, Family Day is a holiday on the third Monday in February.",
+  "asr": "In Canada, Family Day is a holiday on the third Monday in February.",
+  "wer": 0.0,
+  "dur": 4.49,
+  "bytes": 20688
+ },
+ {
+  "kind": "s",
+  "key": "e584edfa",
+  "text": "Family Day is a good time for us to show love to our family.",
+  "asr": "Family Day is a good time for us to show love to our family.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17496
+ },
+ {
+  "kind": "s",
+  "key": "99d87664",
+  "text": "Here are many kinds of wonderful celebrations for Family Day.",
+  "asr": "Here are many kinds of wonderful celebrations for Family Day.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 18816
+ },
+ {
+  "kind": "s",
+  "key": "cec26f1f",
+  "text": "Try one of these fun family activities!",
+  "asr": "Try one of these fun family activities.",
+  "wer": 0.0,
+  "dur": 2.37,
+  "bytes": 11880
+ },
+ {
+  "kind": "s",
+  "key": "3e1c8e7f",
+  "text": "We can just stay at home and do some cleaning, cook or play games together.",
+  "asr": "We can just stay at home and do some cleaning, cook, or play games together.",
+  "wer": 0.0,
+  "dur": 4.26,
+  "bytes": 19824
+ },
+ {
+  "kind": "s",
+  "key": "b4b96708",
+  "text": "We can have a picnic or play sports in the park.",
+  "asr": "We can have a picnic or play sports in the park.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 11712
+ },
+ {
+  "kind": "s",
+  "key": "06db1e84",
+  "text": "Playing an exciting game like football is fun.",
+  "asr": "Playing an exciting game like football is fun.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 11688
+ },
+ {
+  "kind": "s",
+  "key": "6e5e4b97",
+  "text": "We can go out to have a family hike and explore nature.",
+  "asr": "We can go out to have a family hike and explore nature.",
+  "wer": 0.0,
+  "dur": 3.13,
+  "bytes": 14664
+ },
+ {
+  "kind": "s",
+  "key": "49bebc86",
+  "text": "The fresh air makes us feel relaxed.",
+  "asr": "The fresh air makes us feel relaxed.",
+  "wer": 0.0,
+  "dur": 2.03,
+  "bytes": 10320
+ },
+ {
+  "kind": "s",
+  "key": "054a2447",
+  "text": "We can go to a pet shop and look at different animals.",
+  "asr": "We can go to a pet shop and look at different animals.",
+  "wer": 0.0,
+  "dur": 2.88,
+  "bytes": 13752
+ },
+ {
+  "kind": "s",
+  "key": "afc3026e",
+  "text": "Kids are usually interested in animals.",
+  "asr": "Kids are usually interested in animals.",
+  "wer": 0.0,
+  "dur": 2.39,
+  "bytes": 12000
+ },
+ {
+  "kind": "s",
+  "key": "2b9b4fd9",
+  "text": "Some families may like to go to another city and try something new there.",
+  "asr": "Some families may like to go to another city and try something new there.",
+  "wer": 0.0,
+  "dur": 4.12,
+  "bytes": 19944
+ },
+ {
+  "kind": "s",
+  "key": "e4bbf943",
+  "text": "They take photos to remember the trip.",
+  "asr": "They take photos to remember the trip.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10056
+ },
+ {
+  "kind": "s",
+  "key": "3b232085",
+  "text": "Helping others is a very meaningful family activity, so we can go to visit some old people and do some cleaning for them.",
+  "asr": "Helping others is a very meaningful family activity, so we can go to visit some old people and do some cleaning for them.",
+  "wer": 0.0,
+  "dur": 7.45,
+  "bytes": 35184
+ },
+ {
+  "kind": "s",
+  "key": "f56c15d7",
+  "text": "Different families have different ways to celebrate, but everyone feels happy it brings people closer.",
+  "asr": "Different families have different ways to celebrate, but everyone feels happy it brings people closer.",
+  "wer": 0.0,
+  "dur": 5.9,
+  "bytes": 28392
+ },
+ {
+  "kind": "s",
+  "key": "6cf42af5",
+  "text": "My school life.",
+  "asr": "My school life.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5640
+ },
+ {
+  "kind": "s",
+  "key": "57b41c30",
+  "text": "I'm Li Hua in Grade 7.",
+  "asr": "I'm Lee Hua in Grade 7.",
+  "wer": 0.167,
+  "dur": 1.65,
+  "bytes": 7848
+ },
+ {
+  "kind": "s",
+  "key": "b0302edc",
+  "text": "Now I'd like to talk about my school life.",
+  "asr": "Now I'd like to talk about my school life.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11160
+ },
+ {
+  "kind": "s",
+  "key": "f32dbe02",
+  "text": "In our school, I like the library best because it is quiet and full of interesting books.",
+  "asr": "In our school, I like the library best because it is quiet and full of interesting books.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 24696
+ },
+ {
+  "kind": "s",
+  "key": "7b712e05",
+  "text": "I often read storybooks there after class.",
+  "asr": "I often read story books there after class.",
+  "wer": 0.286,
+  "dur": 2.53,
+  "bytes": 12984
+ },
+ {
+  "kind": "s",
+  "key": "055c5d0e",
+  "text": "It is a great way to relax.",
+  "asr": "It is a great way to relax.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 8760
+ },
+ {
+  "kind": "s",
+  "key": "81016ddc",
+  "text": "My favourite subject is science.",
+  "asr": "My favorite subject is science.",
+  "wer": 0.2,
+  "dur": 1.88,
+  "bytes": 9048
+ },
+ {
+  "kind": "s",
+  "key": "2a4ef160",
+  "text": "I like it because it is interesting and useful.",
+  "asr": "I like it because it is interesting and useful.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "8de1997f",
+  "text": "In science class, we often do experiments, and I can learn a lot about nature.",
+  "asr": "In science class, we often do experiments, and I can learn a lot about nature.",
+  "wer": 0.0,
+  "dur": 5.04,
+  "bytes": 23064
+ },
+ {
+  "kind": "s",
+  "key": "d550de22",
+  "text": "My favourite club is the Music Club.",
+  "asr": "My favorite club is the music club.",
+  "wer": 0.143,
+  "dur": 2.17,
+  "bytes": 10248
+ },
+ {
+  "kind": "s",
+  "key": "3e06ce0d",
+  "text": "In the club, I can sing English songs and play the guitar.",
+  "asr": "In the club, I can sing English songs and play the guitar.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15792
+ },
+ {
+  "kind": "s",
+  "key": "ca0dbfa4",
+  "text": "Sometimes we give small shows for our classmates.",
+  "asr": "Sometimes, we give small shows for our classmates.",
+  "wer": 0.0,
+  "dur": 2.97,
+  "bytes": 13992
+ },
+ {
+  "kind": "s",
+  "key": "4f2d8f3e",
+  "text": "My school life is busy but colourful.",
+  "asr": "My school life is busy, but colorful.",
+  "wer": 0.143,
+  "dur": 2.31,
+  "bytes": 11160
+ },
+ {
+  "kind": "s",
+  "key": "e55c62a5",
+  "text": "I really love it!",
+  "asr": "I really love it.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6000
+ }
+]
