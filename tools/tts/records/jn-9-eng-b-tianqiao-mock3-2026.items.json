@@ -1,0 +1,6059 @@
+{
+ "id": "jn-9-eng-b-tianqiao-mock3-2026",
+ "unknown": [
+  "@Bobo=æt bˈObO",
+  "Luke's=lˈuks",
+  "wastewater=wˈAstwɔTəɹ",
+  "zongzi=zˈɑŋzi"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "finish",
+   "pos": "",
+   "key": "finish",
+   "text": "finish.",
+   "ps": "fˈɪnəʃ .",
+   "file": "audio/w/finish.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "library",
+   "pos": "",
+   "key": "library",
+   "text": "library.",
+   "ps": "lˈIbɹˌɛɹi .",
+   "file": "audio/w/library.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "gym",
+   "pos": "",
+   "key": "gym",
+   "text": "gym.",
+   "ps": "ʤˈɪm .",
+   "file": "audio/w/gym.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "theater",
+   "pos": "",
+   "key": "theater",
+   "text": "theater.",
+   "ps": "θˈiəTəɹ .",
+   "file": "audio/w/theater.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "talk show",
+   "pos": "",
+   "key": "talk-show",
+   "text": "talk show.",
+   "ps": "tˈɔk ʃˈO .",
+   "file": "audio/w/talk-show.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "can't stand",
+   "pos": "",
+   "key": "can-t-stand",
+   "text": "can't stand.",
+   "ps": "kˈænt stˈænd .",
+   "file": "audio/w/can-t-stand.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "don't mind",
+   "pos": "",
+   "key": "don-t-mind",
+   "text": "don't mind.",
+   "ps": "dˈOnt mˈInd .",
+   "file": "audio/w/don-t-mind.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "countryside",
+   "pos": "",
+   "key": "countryside",
+   "text": "countryside.",
+   "ps": "kˈʌntɹisˌId .",
+   "file": "audio/w/countryside.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "peaceful",
+   "pos": "",
+   "key": "peaceful",
+   "text": "peaceful.",
+   "ps": "pˈisfᵊl .",
+   "file": "audio/w/peaceful.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "have a sore throat",
+   "pos": "",
+   "key": "have-a-sore-throat",
+   "text": "have a sore throat.",
+   "ps": "hæv ɐ sˈɔɹ θɹˈOt .",
+   "file": "audio/w/have-a-sore-throat.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be good at",
+   "pos": "",
+   "key": "be-good-at",
+   "text": "be good at.",
+   "ps": "bi ɡˈʊd æt .",
+   "file": "audio/w/be-good-at.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "motherland",
+   "pos": "",
+   "key": "motherland",
+   "text": "motherland.",
+   "ps": "mˈʌðəɹlˌænd .",
+   "file": "audio/w/motherland.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "narrow",
+   "pos": "",
+   "key": "narrow",
+   "text": "narrow.",
+   "ps": "nˈɛɹO .",
+   "file": "audio/w/narrow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "path",
+   "pos": "",
+   "key": "path",
+   "text": "path.",
+   "ps": "pˈæθ .",
+   "file": "audio/w/path.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "challenge",
+   "pos": "",
+   "key": "challenge",
+   "text": "challenge.",
+   "ps": "ʧˈælənʤ .",
+   "file": "audio/w/challenge.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take care of",
+   "pos": "phr.",
+   "key": "take-care-of",
+   "text": "take care of.",
+   "ps": "tˈAk kˈɛɹ ʌv .",
+   "file": "audio/w/take-care-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pet",
+   "pos": "n.",
+   "key": "pet",
+   "text": "pet.",
+   "ps": "pˈɛt .",
+   "file": "audio/w/pet.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "look after",
+   "pos": "phr.",
+   "key": "look-after",
+   "text": "look after.",
+   "ps": "lˈʊk ˈæftəɹ .",
+   "file": "audio/w/look-after.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cage",
+   "pos": "n.",
+   "key": "cage",
+   "text": "cage.",
+   "ps": "kˈAʤ .",
+   "file": "audio/w/cage.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "mess",
+   "pos": "n.",
+   "key": "mess",
+   "text": "mess.",
+   "ps": "mˈɛs .",
+   "file": "audio/w/mess.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "need",
+   "pos": "v.",
+   "key": "need",
+   "text": "need.",
+   "ps": "nˈid .",
+   "file": "audio/w/need.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bowl",
+   "pos": "n.",
+   "key": "bowl",
+   "text": "bowl.",
+   "ps": "bˈOl .",
+   "file": "audio/w/bowl.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "perch",
+   "pos": "n.",
+   "key": "perch",
+   "text": "perch.",
+   "ps": "pˈɜɹʧ .",
+   "file": "audio/w/perch.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "toy",
+   "pos": "n.",
+   "key": "toy",
+   "text": "toy.",
+   "ps": "tˈY .",
+   "file": "audio/w/toy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "remember",
+   "pos": "v.",
+   "key": "remember",
+   "text": "remember.",
+   "ps": "ɹəmˈɛmbəɹ .",
+   "file": "audio/w/remember.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "keep",
+   "pos": "v.",
+   "key": "keep",
+   "text": "keep.",
+   "ps": "kˈip .",
+   "file": "audio/w/keep.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "play with",
+   "pos": "phr.",
+   "key": "play-with",
+   "text": "play with.",
+   "ps": "plˈA wɪð .",
+   "file": "audio/w/play-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "explore",
+   "pos": "v.",
+   "key": "explore",
+   "text": "explore.",
+   "ps": "ɪksplˈɔɹ .",
+   "file": "audio/w/explore.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "space",
+   "pos": "n.",
+   "key": "space",
+   "text": "space.",
+   "ps": "spˈAs .",
+   "file": "audio/w/space.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "keep sb busy",
+   "pos": "phr.",
+   "key": "keep-sb-busy",
+   "text": "keep somebody busy.",
+   "ps": "kˈip sˈʌmbədi bˈɪzi .",
+   "file": "audio/w/keep-sb-busy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "such as",
+   "pos": "phr.",
+   "key": "such-as",
+   "text": "such as.",
+   "ps": "sˈʌʧ æz .",
+   "file": "audio/w/such-as.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "parrot",
+   "pos": "n.",
+   "key": "parrot",
+   "text": "parrot.",
+   "ps": "pˈɛɹət .",
+   "file": "audio/w/parrot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "chew on",
+   "pos": "phr.",
+   "key": "chew-on",
+   "text": "chew on.",
+   "ps": "ʧˈu ˌɔn .",
+   "file": "audio/w/chew-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "healthy",
+   "pos": "adj.",
+   "key": "healthy",
+   "text": "healthy.",
+   "ps": "hˈɛlθi .",
+   "file": "audio/w/healthy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "clean",
+   "pos": "adj./v.",
+   "key": "clean",
+   "text": "clean.",
+   "ps": "klˈin .",
+   "file": "audio/w/clean.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "stay healthy",
+   "pos": "phr.",
+   "key": "stay-healthy",
+   "text": "stay healthy.",
+   "ps": "stˈA hˈɛlθi .",
+   "file": "audio/w/stay-healthy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "seed",
+   "pos": "n.",
+   "key": "seed",
+   "text": "seed.",
+   "ps": "sˈid .",
+   "file": "audio/w/seed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "nut",
+   "pos": "n.",
+   "key": "nut",
+   "text": "nut.",
+   "ps": "nˈʌt .",
+   "file": "audio/w/nut.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bright",
+   "pos": "adj.",
+   "key": "bright",
+   "text": "bright.",
+   "ps": "bɹˈIt .",
+   "file": "audio/w/bright.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shiny",
+   "pos": "adj.",
+   "key": "shiny",
+   "text": "shiny.",
+   "ps": "ʃˈIni .",
+   "file": "audio/w/shiny.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "feather",
+   "pos": "n.",
+   "key": "feather",
+   "text": "feather.",
+   "ps": "fˈɛðəɹ .",
+   "file": "audio/w/feather.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "look after",
+   "pos": "",
+   "key": "look-after",
+   "text": "look after.",
+   "ps": "lˈʊk ˈæftəɹ .",
+   "file": "audio/w/look-after.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pet",
+   "pos": "",
+   "key": "pet",
+   "text": "pet.",
+   "ps": "pˈɛt .",
+   "file": "audio/w/pet.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cage",
+   "pos": "",
+   "key": "cage",
+   "text": "cage.",
+   "ps": "kˈAʤ .",
+   "file": "audio/w/cage.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "mess",
+   "pos": "",
+   "key": "mess",
+   "text": "mess.",
+   "ps": "mˈɛs .",
+   "file": "audio/w/mess.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bowl",
+   "pos": "",
+   "key": "bowl",
+   "text": "bowl.",
+   "ps": "bˈOl .",
+   "file": "audio/w/bowl.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "perch",
+   "pos": "",
+   "key": "perch",
+   "text": "perch.",
+   "ps": "pˈɜɹʧ .",
+   "file": "audio/w/perch.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "explore",
+   "pos": "",
+   "key": "explore",
+   "text": "explore.",
+   "ps": "ɪksplˈɔɹ .",
+   "file": "audio/w/explore.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "parrot",
+   "pos": "",
+   "key": "parrot",
+   "text": "parrot.",
+   "ps": "pˈɛɹət .",
+   "file": "audio/w/parrot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "chew",
+   "pos": "",
+   "key": "chew",
+   "text": "chew.",
+   "ps": "ʧˈu .",
+   "file": "audio/w/chew.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "seed",
+   "pos": "",
+   "key": "seed",
+   "text": "seed.",
+   "ps": "sˈid .",
+   "file": "audio/w/seed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "nut",
+   "pos": "",
+   "key": "nut",
+   "text": "nut.",
+   "ps": "nˈʌt .",
+   "file": "audio/w/nut.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shiny",
+   "pos": "",
+   "key": "shiny",
+   "text": "shiny.",
+   "ps": "ʃˈIni .",
+   "file": "audio/w/shiny.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "feather",
+   "pos": "",
+   "key": "feather",
+   "text": "feather.",
+   "ps": "fˈɛðəɹ .",
+   "file": "audio/w/feather.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "wing",
+   "pos": "",
+   "key": "wing",
+   "text": "wing.",
+   "ps": "wˈɪŋ .",
+   "file": "audio/w/wing.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "claw",
+   "pos": "",
+   "key": "claw",
+   "text": "claw.",
+   "ps": "klˈɔ .",
+   "file": "audio/w/claw.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "come to a close",
+   "pos": "phr.",
+   "key": "come-to-a-close",
+   "text": "come to a close.",
+   "ps": "kˈʌm tə ɐ klˈOz .",
+   "file": "audio/w/come-to-a-close.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "across",
+   "pos": "prep.",
+   "key": "across",
+   "text": "across.",
+   "ps": "əkɹˈɔs .",
+   "file": "audio/w/across.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pack",
+   "pos": "v.",
+   "key": "pack",
+   "text": "pack.",
+   "ps": "pˈæk .",
+   "file": "audio/w/pack.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "head out",
+   "pos": "phr.",
+   "key": "head-out",
+   "text": "head out.",
+   "ps": "hˈɛd ˈWt .",
+   "file": "audio/w/head-out.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "journey",
+   "pos": "n.",
+   "key": "journey",
+   "text": "journey.",
+   "ps": "ʤˈɜɹni .",
+   "file": "audio/w/journey.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "provide sb with sth",
+   "pos": "phr.",
+   "key": "provide-sb-with-sth",
+   "text": "provide somebody with something.",
+   "ps": "pɹəvˈId sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/provide-sb-with-sth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "yearly",
+   "pos": "adj.",
+   "key": "yearly",
+   "text": "yearly.",
+   "ps": "jˈɪɹli .",
+   "file": "audio/w/yearly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "trunk",
+   "pos": "n.",
+   "key": "trunk",
+   "text": "trunk.",
+   "ps": "tɹˈʌŋk .",
+   "file": "audio/w/trunk.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "competition",
+   "pos": "n.",
+   "key": "competition",
+   "text": "competition.",
+   "ps": "kˌɑmpətˈɪʃən .",
+   "file": "audio/w/competition.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take place",
+   "pos": "phr.",
+   "key": "take-place",
+   "text": "take place.",
+   "ps": "tˈAk plˈAs .",
+   "file": "audio/w/take-place.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be busy doing sth",
+   "pos": "phr.",
+   "key": "be-busy-doing-sth",
+   "text": "be busy doing something.",
+   "ps": "bi bˈɪzi dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-busy-doing-sth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "maximize",
+   "pos": "v.",
+   "key": "maximize",
+   "text": "maximize.",
+   "ps": "mˈæksəmˌIz .",
+   "file": "audio/w/maximize.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "choose",
+   "pos": "v.",
+   "key": "choose",
+   "text": "choose.",
+   "ps": "ʧˈuz .",
+   "file": "audio/w/choose.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "homemade",
+   "pos": "adj.",
+   "key": "homemade",
+   "text": "homemade.",
+   "ps": "hˌOmmˈAd .",
+   "file": "audio/w/homemade.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "dish",
+   "pos": "n.",
+   "key": "dish",
+   "text": "dish.",
+   "ps": "dˈɪʃ .",
+   "file": "audio/w/dish.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "meatball",
+   "pos": "n.",
+   "key": "meatball",
+   "text": "meatball.",
+   "ps": "mˈitbˌɔl .",
+   "file": "audio/w/meatball.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "prepare",
+   "pos": "v.",
+   "key": "prepare",
+   "text": "prepare.",
+   "ps": "pɹipˈɛɹ .",
+   "file": "audio/w/prepare.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "local",
+   "pos": "adj.",
+   "key": "local",
+   "text": "local.",
+   "ps": "lˈOkəl .",
+   "file": "audio/w/local.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fill",
+   "pos": "v.",
+   "key": "fill",
+   "text": "fill.",
+   "ps": "fˈɪl .",
+   "file": "audio/w/fill.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "include",
+   "pos": "v.",
+   "key": "include",
+   "text": "include.",
+   "ps": "ɪnklˈud .",
+   "file": "audio/w/include.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "condiment",
+   "pos": "n.",
+   "key": "condiment",
+   "text": "condiment.",
+   "ps": "kˈɑndəmᵊnt .",
+   "file": "audio/w/condiment.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "return trip",
+   "pos": "phr.",
+   "key": "return-trip",
+   "text": "return trip.",
+   "ps": "ɹətˈɜɹn tɹˈɪp .",
+   "file": "audio/w/return-trip.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "expressway",
+   "pos": "n.",
+   "key": "expressway",
+   "text": "expressway.",
+   "ps": "ɪkspɹˈɛswˌA .",
+   "file": "audio/w/expressway.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "service area",
+   "pos": "phr.",
+   "key": "service-area",
+   "text": "service area.",
+   "ps": "sˈɜɹvəs ˈɛɹiə .",
+   "file": "audio/w/service-area.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be crowded with",
+   "pos": "phr.",
+   "key": "be-crowded-with",
+   "text": "be crowded with.",
+   "ps": "bi kɹˈWdᵻd wɪð .",
+   "file": "audio/w/be-crowded-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "colourful",
+   "pos": "adj.",
+   "key": "colourful",
+   "text": "colourful.",
+   "ps": "kˈʌləɹfᵊl .",
+   "file": "audio/w/colourful.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "catch one's eye",
+   "pos": "phr.",
+   "key": "catch-one-s-eye",
+   "text": "catch one's eye.",
+   "ps": "kˈɛʧ wˈʌnz ˈI .",
+   "file": "audio/w/catch-one-s-eye.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "return",
+   "pos": "v.",
+   "key": "return",
+   "text": "return.",
+   "ps": "ɹətˈɜɹn .",
+   "file": "audio/w/return.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be filled with",
+   "pos": "phr.",
+   "key": "be-filled-with",
+   "text": "be filled with.",
+   "ps": "bi fˈɪld wɪð .",
+   "file": "audio/w/be-filled-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "all kinds of",
+   "pos": "phr.",
+   "key": "all-kinds-of",
+   "text": "all kinds of.",
+   "ps": "ˈɔl kˈIndz ʌv .",
+   "file": "audio/w/all-kinds-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "grow",
+   "pos": "v.",
+   "key": "grow",
+   "text": "grow.",
+   "ps": "ɡɹˈO .",
+   "file": "audio/w/grow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "It's not that ... It's that ...",
+   "pos": "phr.",
+   "key": "it-s-not-that-it-s-that",
+   "text": "It's not that something It's that.",
+   "ps": "ˌɪts nˌɑt ðæt sˈʌmθˌɪŋ ˌɪts ðˈæt .",
+   "file": "audio/w/it-s-not-that-it-s-that.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "explain",
+   "pos": "v.",
+   "key": "explain",
+   "text": "explain.",
+   "ps": "ɪksplˈAn .",
+   "file": "audio/w/explain.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "surf the Internet",
+   "pos": "phr.",
+   "key": "surf-the-internet",
+   "text": "surf the Internet.",
+   "ps": "sˈɜɹf ði ˈɪntəɹnˌɛt .",
+   "file": "audio/w/surf-the-internet.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "share",
+   "pos": "v.",
+   "key": "share",
+   "text": "share.",
+   "ps": "ʃˈɛɹ .",
+   "file": "audio/w/share.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "mostly",
+   "pos": "adv.",
+   "key": "mostly",
+   "text": "mostly.",
+   "ps": "mˈOstli .",
+   "file": "audio/w/mostly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "specialty",
+   "pos": "n.",
+   "key": "specialty",
+   "text": "specialty.",
+   "ps": "spˈɛʃᵊlti .",
+   "file": "audio/w/specialty.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "couldn't help but do",
+   "pos": "phr.",
+   "key": "couldn-t-help-but-do",
+   "text": "couldn't help but do.",
+   "ps": "kˌʊdᵊnt hˈɛlp bˌʌt dˈu .",
+   "file": "audio/w/couldn-t-help-but-do.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "sense",
+   "pos": "n.",
+   "key": "sense",
+   "text": "sense.",
+   "ps": "sˈɛns .",
+   "file": "audio/w/sense.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "thankfulness",
+   "pos": "n.",
+   "key": "thankfulness",
+   "text": "thankfulness.",
+   "ps": "θˈæŋkfəlnəs .",
+   "file": "audio/w/thankfulness.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "sign",
+   "pos": "n.",
+   "key": "sign",
+   "text": "sign.",
+   "ps": "sˈIn .",
+   "file": "audio/w/sign.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "source",
+   "pos": "n.",
+   "key": "source",
+   "text": "source.",
+   "ps": "sˈɔɹs .",
+   "file": "audio/w/source.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "comfort",
+   "pos": "n.",
+   "key": "comfort",
+   "text": "comfort.",
+   "ps": "kˈʌmfəɹt .",
+   "file": "audio/w/comfort.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "ahead",
+   "pos": "adv.",
+   "key": "ahead",
+   "text": "ahead.",
+   "ps": "əhˈɛd .",
+   "file": "audio/w/ahead.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "come to a close",
+   "pos": "",
+   "key": "come-to-a-close",
+   "text": "come to a close.",
+   "ps": "kˈʌm tə ɐ klˈOz .",
+   "file": "audio/w/come-to-a-close.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "head out",
+   "pos": "",
+   "key": "head-out",
+   "text": "head out.",
+   "ps": "hˈɛd ˈWt .",
+   "file": "audio/w/head-out.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "provide sb with sth",
+   "pos": "",
+   "key": "provide-sb-with-sth",
+   "text": "provide somebody with something.",
+   "ps": "pɹəvˈId sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/provide-sb-with-sth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "yearly",
+   "pos": "",
+   "key": "yearly",
+   "text": "yearly.",
+   "ps": "jˈɪɹli .",
+   "file": "audio/w/yearly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "trunk",
+   "pos": "",
+   "key": "trunk",
+   "text": "trunk.",
+   "ps": "tɹˈʌŋk .",
+   "file": "audio/w/trunk.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take place",
+   "pos": "",
+   "key": "take-place",
+   "text": "take place.",
+   "ps": "tˈAk plˈAs .",
+   "file": "audio/w/take-place.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "maximize",
+   "pos": "",
+   "key": "maximize",
+   "text": "maximize.",
+   "ps": "mˈæksəmˌIz .",
+   "file": "audio/w/maximize.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "homemade",
+   "pos": "",
+   "key": "homemade",
+   "text": "homemade.",
+   "ps": "hˌOmmˈAd .",
+   "file": "audio/w/homemade.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "condiment",
+   "pos": "",
+   "key": "condiment",
+   "text": "condiment.",
+   "ps": "kˈɑndəmᵊnt .",
+   "file": "audio/w/condiment.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "expressway",
+   "pos": "",
+   "key": "expressway",
+   "text": "expressway.",
+   "ps": "ɪkspɹˈɛswˌA .",
+   "file": "audio/w/expressway.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be crowded with",
+   "pos": "",
+   "key": "be-crowded-with",
+   "text": "be crowded with.",
+   "ps": "bi kɹˈWdᵻd wɪð .",
+   "file": "audio/w/be-crowded-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "catch one's eye",
+   "pos": "",
+   "key": "catch-one-s-eye",
+   "text": "catch one's eye.",
+   "ps": "kˈɛʧ wˈʌnz ˈI .",
+   "file": "audio/w/catch-one-s-eye.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "local specialty",
+   "pos": "",
+   "key": "local-specialty",
+   "text": "local specialty.",
+   "ps": "lˈOkəl spˈɛʃᵊlti .",
+   "file": "audio/w/local-specialty.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "can't help but do",
+   "pos": "",
+   "key": "can-t-help-but-do",
+   "text": "can't help but do.",
+   "ps": "kˈænt hˈɛlp bˌʌt dˈu .",
+   "file": "audio/w/can-t-help-but-do.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "thankfulness",
+   "pos": "",
+   "key": "thankfulness",
+   "text": "thankfulness.",
+   "ps": "θˈæŋkfəlnəs .",
+   "file": "audio/w/thankfulness.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "billion",
+   "pos": "num.",
+   "key": "billion",
+   "text": "billion.",
+   "ps": "bˈɪljən .",
+   "file": "audio/w/billion.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "own",
+   "pos": "v.",
+   "key": "own",
+   "text": "own.",
+   "ps": "ˈOn .",
+   "file": "audio/w/own.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "smartphone",
+   "pos": "n.",
+   "key": "smartphone",
+   "text": "smartphone.",
+   "ps": "smˈɑɹtfˌOn .",
+   "file": "audio/w/smartphone.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "charge",
+   "pos": "v.",
+   "key": "charge",
+   "text": "charge.",
+   "ps": "ʧˈɑɹʤ .",
+   "file": "audio/w/charge.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "get dressed",
+   "pos": "phr.",
+   "key": "get-dressed",
+   "text": "get dressed.",
+   "ps": "ɡɛt dɹˈɛst .",
+   "file": "audio/w/get-dressed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "over time",
+   "pos": "phr.",
+   "key": "over-time",
+   "text": "over time.",
+   "ps": "ˈOvəɹ tˈIm .",
+   "file": "audio/w/over-time.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "battery",
+   "pos": "n.",
+   "key": "battery",
+   "text": "battery.",
+   "ps": "bˈæTəɹi .",
+   "file": "audio/w/battery.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "used to do",
+   "pos": "phr.",
+   "key": "used-to-do",
+   "text": "used to do.",
+   "ps": "jˈuzd tə dˈu .",
+   "file": "audio/w/used-to-do.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "last",
+   "pos": "v.",
+   "key": "last",
+   "text": "last.",
+   "ps": "lˈæst .",
+   "file": "audio/w/last.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "all the time",
+   "pos": "phr.",
+   "key": "all-the-time",
+   "text": "all the time.",
+   "ps": "ˈɔl ðə tˈIm .",
+   "file": "audio/w/all-the-time.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "lie in",
+   "pos": "phr.",
+   "key": "lie-in",
+   "text": "lie in.",
+   "ps": "lˈI ˈɪn .",
+   "file": "audio/w/lie-in.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "modern",
+   "pos": "adj.",
+   "key": "modern",
+   "text": "modern.",
+   "ps": "mˈɑdəɹn .",
+   "file": "audio/w/modern.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "lithium-ion",
+   "pos": "adj.",
+   "key": "lithium-ion",
+   "text": "lithium-ion.",
+   "ps": "lˈɪθiəmˌIən .",
+   "file": "audio/w/lithium-ion.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "charge",
+   "pos": "n.",
+   "key": "charge",
+   "text": "charge.",
+   "ps": "ʧˈɑɹʤ .",
+   "file": "audio/w/charge.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "unfortunately",
+   "pos": "adv.",
+   "key": "unfortunately",
+   "text": "unfortunately.",
+   "ps": "ˌʌnfˈɔɹʧᵊnətli .",
+   "file": "audio/w/unfortunately.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "change",
+   "pos": "v.",
+   "key": "change",
+   "text": "change.",
+   "ps": "ʧˈAnʤ .",
+   "file": "audio/w/change.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fail",
+   "pos": "v.",
+   "key": "fail",
+   "text": "fail.",
+   "ps": "fˈAl .",
+   "file": "audio/w/fail.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "create",
+   "pos": "v.",
+   "key": "create",
+   "text": "create.",
+   "ps": "kɹiˈAt .",
+   "file": "audio/w/create.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "waste",
+   "pos": "n.",
+   "key": "waste",
+   "text": "waste.",
+   "ps": "wˈAst .",
+   "file": "audio/w/waste.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "reduce",
+   "pos": "v.",
+   "key": "reduce",
+   "text": "reduce.",
+   "ps": "ɹədˈus .",
+   "file": "audio/w/reduce.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "electronic",
+   "pos": "adj.",
+   "key": "electronic",
+   "text": "electronic.",
+   "ps": "əlˌɛktɹˈɑnɪk .",
+   "file": "audio/w/electronic.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cut down on",
+   "pos": "phr.",
+   "key": "cut-down-on",
+   "text": "cut down on.",
+   "ps": "kˈʌt dˌWn ˌɔn .",
+   "file": "audio/w/cut-down-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "unnecessary",
+   "pos": "adj.",
+   "key": "unnecessary",
+   "text": "unnecessary.",
+   "ps": "ˌʌnnˈɛsəsˌɛɹi .",
+   "file": "audio/w/unnecessary.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "groundbreaking",
+   "pos": "adj.",
+   "key": "groundbreaking",
+   "text": "groundbreaking.",
+   "ps": "ɡɹˈWndbɹˌAkɪŋ .",
+   "file": "audio/w/groundbreaking.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "require sb to do sth",
+   "pos": "phr.",
+   "key": "require-sb-to-do-sth",
+   "text": "require somebody to do something.",
+   "ps": "ɹəkwˈIəɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/require-sb-to-do-sth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "removable",
+   "pos": "adj.",
+   "key": "removable",
+   "text": "removable.",
+   "ps": "ɹəmˈuvəbᵊl .",
+   "file": "audio/w/removable.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "until then",
+   "pos": "phr.",
+   "key": "until-then",
+   "text": "until then.",
+   "ps": "ˌʌntˈɪl ðˈɛn .",
+   "file": "audio/w/until-then.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... healthy",
+   "pos": "phr.",
+   "key": "keep-healthy",
+   "text": "keep something healthy.",
+   "ps": "kˈip sˈʌmθˌɪŋ hˈɛlθi .",
+   "file": "audio/w/keep-healthy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "mistake",
+   "pos": "n.",
+   "key": "mistake",
+   "text": "mistake.",
+   "ps": "məstˈAk .",
+   "file": "audio/w/mistake.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "strain",
+   "pos": "v.",
+   "key": "strain",
+   "text": "strain.",
+   "ps": "stɹˈAn .",
+   "file": "audio/w/strain.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "wear out",
+   "pos": "phr.",
+   "key": "wear-out",
+   "text": "wear out.",
+   "ps": "wˈɛɹ ˈWt .",
+   "file": "audio/w/wear-out.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "instead",
+   "pos": "adv.",
+   "key": "instead",
+   "text": "instead.",
+   "ps": "ɪnstˈɛd .",
+   "file": "audio/w/instead.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "between ... and ...",
+   "pos": "phr.",
+   "key": "between-and",
+   "text": "between something and.",
+   "ps": "bətwˈin sˈʌmθˌɪŋ ænd .",
+   "file": "audio/w/between-and.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "harm",
+   "pos": "v.",
+   "key": "harm",
+   "text": "harm.",
+   "ps": "hˈɑɹm .",
+   "file": "audio/w/harm.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "while",
+   "pos": "conj.",
+   "key": "while",
+   "text": "while.",
+   "ps": "wˌIl .",
+   "file": "audio/w/while.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "heat up",
+   "pos": "phr.",
+   "key": "heat-up",
+   "text": "heat up.",
+   "ps": "hˈit ˌʌp .",
+   "file": "audio/w/heat-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "surface",
+   "pos": "n.",
+   "key": "surface",
+   "text": "surface.",
+   "ps": "sˈɜɹfəs .",
+   "file": "audio/w/surface.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "quilt",
+   "pos": "n.",
+   "key": "quilt",
+   "text": "quilt.",
+   "ps": "kwˈɪlt .",
+   "file": "audio/w/quilt.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "stop ... from doing",
+   "pos": "phr.",
+   "key": "stop-from-doing",
+   "text": "stop something from doing.",
+   "ps": "stˈɑp sˈʌmθˌɪŋ fɹʌm dˈuɪŋ .",
+   "file": "audio/w/stop-from-doing.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "overheat",
+   "pos": "v.",
+   "key": "overheat",
+   "text": "overheat.",
+   "ps": "ˈOvəɹhˌit .",
+   "file": "audio/w/overheat.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "expert",
+   "pos": "n.",
+   "key": "expert",
+   "text": "expert.",
+   "ps": "ˈɛkspˌɜɹt .",
+   "file": "audio/w/expert.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "warn",
+   "pos": "v.",
+   "key": "warn",
+   "text": "warn.",
+   "ps": "wˈɔɹn .",
+   "file": "audio/w/warn.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "charger",
+   "pos": "n.",
+   "key": "charger",
+   "text": "charger.",
+   "ps": "ʧˈɑɹʤəɹ .",
+   "file": "audio/w/charger.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "poorly",
+   "pos": "adv.",
+   "key": "poorly",
+   "text": "poorly.",
+   "ps": "pˈʊɹli .",
+   "file": "audio/w/poorly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cause",
+   "pos": "v.",
+   "key": "cause",
+   "text": "cause.",
+   "ps": "kˈɔz .",
+   "file": "audio/w/cause.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "risk",
+   "pos": "n.",
+   "key": "risk",
+   "text": "risk.",
+   "ps": "ɹˈɪsk .",
+   "file": "audio/w/risk.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "therefore",
+   "pos": "adv.",
+   "key": "therefore",
+   "text": "therefore.",
+   "ps": "ðˈɛɹfˌɔɹ .",
+   "file": "audio/w/therefore.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "come with",
+   "pos": "phr.",
+   "key": "come-with",
+   "text": "come with.",
+   "ps": "kˈʌm wɪð .",
+   "file": "audio/w/come-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "make a big difference",
+   "pos": "phr.",
+   "key": "make-a-big-difference",
+   "text": "make a big difference.",
+   "ps": "mˌAk ɐ bˈɪɡ dˈɪfəɹəns .",
+   "file": "audio/w/make-a-big-difference.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "charge",
+   "pos": "",
+   "key": "charge",
+   "text": "charge.",
+   "ps": "ʧˈɑɹʤ .",
+   "file": "audio/w/charge.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "battery",
+   "pos": "",
+   "key": "battery",
+   "text": "battery.",
+   "ps": "bˈæTəɹi .",
+   "file": "audio/w/battery.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "used to",
+   "pos": "",
+   "key": "used-to",
+   "text": "used to.",
+   "ps": "jˈuzd tu .",
+   "file": "audio/w/used-to.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "last",
+   "pos": "",
+   "key": "last",
+   "text": "last.",
+   "ps": "lˈæst .",
+   "file": "audio/w/last.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "lie in",
+   "pos": "",
+   "key": "lie-in",
+   "text": "lie in.",
+   "ps": "lˈI ˈɪn .",
+   "file": "audio/w/lie-in.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "unfortunately",
+   "pos": "",
+   "key": "unfortunately",
+   "text": "unfortunately.",
+   "ps": "ˌʌnfˈɔɹʧᵊnətli .",
+   "file": "audio/w/unfortunately.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "waste",
+   "pos": "",
+   "key": "waste",
+   "text": "waste.",
+   "ps": "wˈAst .",
+   "file": "audio/w/waste.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "reduce",
+   "pos": "",
+   "key": "reduce",
+   "text": "reduce.",
+   "ps": "ɹədˈus .",
+   "file": "audio/w/reduce.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cut down on",
+   "pos": "",
+   "key": "cut-down-on",
+   "text": "cut down on.",
+   "ps": "kˈʌt dˌWn ˌɔn .",
+   "file": "audio/w/cut-down-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "require",
+   "pos": "",
+   "key": "require",
+   "text": "require.",
+   "ps": "ɹəkwˈIəɹ .",
+   "file": "audio/w/require.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "wear out",
+   "pos": "",
+   "key": "wear-out",
+   "text": "wear out.",
+   "ps": "wˈɛɹ ˈWt .",
+   "file": "audio/w/wear-out.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "harm",
+   "pos": "",
+   "key": "harm",
+   "text": "harm.",
+   "ps": "hˈɑɹm .",
+   "file": "audio/w/harm.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "overheat",
+   "pos": "",
+   "key": "overheat",
+   "text": "overheat.",
+   "ps": "ˈOvəɹhˌit .",
+   "file": "audio/w/overheat.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "charger",
+   "pos": "",
+   "key": "charger",
+   "text": "charger.",
+   "ps": "ʧˈɑɹʤəɹ .",
+   "file": "audio/w/charger.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "make a big difference",
+   "pos": "",
+   "key": "make-a-big-difference",
+   "text": "make a big difference.",
+   "ps": "mˌAk ɐ bˈɪɡ dˈɪfəɹəns .",
+   "file": "audio/w/make-a-big-difference.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "as we all know",
+   "pos": "phr.",
+   "key": "as-we-all-know",
+   "text": "as we all know.",
+   "ps": "æz wi ˈɔl nˈO .",
+   "file": "audio/w/as-we-all-know.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "electric",
+   "pos": "adj.",
+   "key": "electric",
+   "text": "electric.",
+   "ps": "əlˈɛktɹɪk .",
+   "file": "audio/w/electric.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "three-wheeler",
+   "pos": "n.",
+   "key": "three-wheeler",
+   "text": "three-wheeler.",
+   "ps": "θɹˌihwˈiləɹ .",
+   "file": "audio/w/three-wheeler.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "countryside",
+   "pos": "n.",
+   "key": "countryside",
+   "text": "countryside.",
+   "ps": "kˈʌntɹisˌId .",
+   "file": "audio/w/countryside.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "although",
+   "pos": "conj.",
+   "key": "although",
+   "text": "although.",
+   "ps": "ɔlðˈO .",
+   "file": "audio/w/although.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "vulgar",
+   "pos": "adj.",
+   "key": "vulgar",
+   "text": "vulgar.",
+   "ps": "vˈʌlɡəɹ .",
+   "file": "audio/w/vulgar.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "indeed",
+   "pos": "adv.",
+   "key": "indeed",
+   "text": "indeed.",
+   "ps": "ɪndˈid .",
+   "file": "audio/w/indeed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "quality",
+   "pos": "n.",
+   "key": "quality",
+   "text": "quality.",
+   "ps": "kwˈɑləTi .",
+   "file": "audio/w/quality.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "it has been said that",
+   "pos": "phr.",
+   "key": "it-has-been-said-that",
+   "text": "it has been said that.",
+   "ps": "ɪt hæz bɪn sˈɛd ðˈæt .",
+   "file": "audio/w/it-has-been-said-that.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "ride",
+   "pos": "n.",
+   "key": "ride",
+   "text": "ride.",
+   "ps": "ɹˈId .",
+   "file": "audio/w/ride.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "winding",
+   "pos": "adj.",
+   "key": "winding",
+   "text": "winding.",
+   "ps": "wˈIndɪŋ .",
+   "file": "audio/w/winding.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "not long ago",
+   "pos": "phr.",
+   "key": "not-long-ago",
+   "text": "not long ago.",
+   "ps": "nˌɑt lˈɔŋ əɡˈO .",
+   "file": "audio/w/not-long-ago.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "video blogger",
+   "pos": "phr.",
+   "key": "video-blogger",
+   "text": "video blogger.",
+   "ps": "vˈɪdiO blˈɑɡəɹ .",
+   "file": "audio/w/video-blogger.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "order",
+   "pos": "v.",
+   "key": "order",
+   "text": "order.",
+   "ps": "ˈɔɹdəɹ .",
+   "file": "audio/w/order.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take",
+   "pos": "v.",
+   "key": "take",
+   "text": "take.",
+   "ps": "tˈAk .",
+   "file": "audio/w/take.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cross",
+   "pos": "v.",
+   "key": "cross",
+   "text": "cross.",
+   "ps": "kɹˈɔs .",
+   "file": "audio/w/cross.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "reach",
+   "pos": "v.",
+   "key": "reach",
+   "text": "reach.",
+   "ps": "ɹˈiʧ .",
+   "file": "audio/w/reach.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "father-in-law",
+   "pos": "n.",
+   "key": "father-in-law",
+   "text": "father-in-law.",
+   "ps": "fˈɑðəɹənlˌɔ .",
+   "file": "audio/w/father-in-law.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "it seems that",
+   "pos": "phr.",
+   "key": "it-seems-that",
+   "text": "it seems that.",
+   "ps": "ɪt sˈimz ðˈæt .",
+   "file": "audio/w/it-seems-that.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "back up",
+   "pos": "phr.",
+   "key": "back-up",
+   "text": "back up.",
+   "ps": "bˈæk ˌʌp .",
+   "file": "audio/w/back-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pay attention",
+   "pos": "phr.",
+   "key": "pay-attention",
+   "text": "pay attention.",
+   "ps": "pˈA ətˈɛnʧən .",
+   "file": "audio/w/pay-attention.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "blow",
+   "pos": "v.",
+   "key": "blow",
+   "text": "blow.",
+   "ps": "blˈO .",
+   "file": "audio/w/blow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "ask sb for sth",
+   "pos": "phr.",
+   "key": "ask-sb-for-sth",
+   "text": "ask somebody for something.",
+   "ps": "ˈæsk sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/ask-sb-for-sth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "link",
+   "pos": "n.",
+   "key": "link",
+   "text": "link.",
+   "ps": "lˈɪŋk .",
+   "file": "audio/w/link.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "matchless",
+   "pos": "adj.",
+   "key": "matchless",
+   "text": "matchless.",
+   "ps": "mˈæʧləs .",
+   "file": "audio/w/matchless.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "object",
+   "pos": "n.",
+   "key": "object",
+   "text": "object.",
+   "ps": "ˈɑbʤəkt .",
+   "file": "audio/w/object.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "out of expectation",
+   "pos": "phr.",
+   "key": "out-of-expectation",
+   "text": "out of expectation.",
+   "ps": "ˈWt ʌv ˌɛkspˌɛktˈAʃən .",
+   "file": "audio/w/out-of-expectation.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "price",
+   "pos": "n.",
+   "key": "price",
+   "text": "price.",
+   "ps": "pɹˈIs .",
+   "file": "audio/w/price.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "skyrocket",
+   "pos": "v.",
+   "key": "skyrocket",
+   "text": "skyrocket.",
+   "ps": "skˈIɹˌɑkət .",
+   "file": "audio/w/skyrocket.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "arrive in",
+   "pos": "phr.",
+   "key": "arrive-in",
+   "text": "arrive in.",
+   "ps": "əɹˈIv ˈɪn .",
+   "file": "audio/w/arrive-in.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "surprising",
+   "pos": "adj.",
+   "key": "surprising",
+   "text": "surprising.",
+   "ps": "səɹpɹˈIzɪŋ .",
+   "file": "audio/w/surprising.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "go abroad",
+   "pos": "phr.",
+   "key": "go-abroad",
+   "text": "go abroad.",
+   "ps": "ɡˌO əbɹˈɔd .",
+   "file": "audio/w/go-abroad.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "restrict",
+   "pos": "v.",
+   "key": "restrict",
+   "text": "restrict.",
+   "ps": "ɹəstɹˈɪkt .",
+   "file": "audio/w/restrict.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "license plate",
+   "pos": "phr.",
+   "key": "license-plate",
+   "text": "license plate.",
+   "ps": "lˈIsᵊns plˈAt .",
+   "file": "audio/w/license-plate.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "reasonably",
+   "pos": "adv.",
+   "key": "reasonably",
+   "text": "reasonably.",
+   "ps": "ɹˈizənəbli .",
+   "file": "audio/w/reasonably.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "stop sb from doing",
+   "pos": "phr.",
+   "key": "stop-sb-from-doing",
+   "text": "stop somebody from doing.",
+   "ps": "stˈɑp sˈʌmbədi fɹʌm dˈuɪŋ .",
+   "file": "audio/w/stop-sb-from-doing.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "foreigner",
+   "pos": "n.",
+   "key": "foreigner",
+   "text": "foreigner.",
+   "ps": "fˈɔɹənəɹ .",
+   "file": "audio/w/foreigner.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "charm",
+   "pos": "n.",
+   "key": "charm",
+   "text": "charm.",
+   "ps": "ʧˈɑɹm .",
+   "file": "audio/w/charm.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "rapid",
+   "pos": "adj.",
+   "key": "rapid",
+   "text": "rapid.",
+   "ps": "ɹˈæpəd .",
+   "file": "audio/w/rapid.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "sales",
+   "pos": "n.",
+   "key": "sales",
+   "text": "sales.",
+   "ps": "sˈAlz .",
+   "file": "audio/w/sales.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "growth",
+   "pos": "n.",
+   "key": "growth",
+   "text": "growth.",
+   "ps": "ɡɹˈOθ .",
+   "file": "audio/w/growth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "depend on",
+   "pos": "phr.",
+   "key": "depend-on",
+   "text": "depend on.",
+   "ps": "dəpˈɛnd ˌɔn .",
+   "file": "audio/w/depend-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "practical",
+   "pos": "adj.",
+   "key": "practical",
+   "text": "practical.",
+   "ps": "pɹˈæktəkᵊl .",
+   "file": "audio/w/practical.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "factor",
+   "pos": "n.",
+   "key": "factor",
+   "text": "factor.",
+   "ps": "fˈæktəɹ .",
+   "file": "audio/w/factor.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "culture",
+   "pos": "n.",
+   "key": "culture",
+   "text": "culture.",
+   "ps": "kˈʌlʧəɹ .",
+   "file": "audio/w/culture.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pickup truck",
+   "pos": "phr.",
+   "key": "pickup-truck",
+   "text": "pickup truck.",
+   "ps": "pˈɪkˌʌp tɹˈʌk .",
+   "file": "audio/w/pickup-truck.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "far",
+   "pos": "adv.",
+   "key": "far",
+   "text": "far.",
+   "ps": "fˈɑɹ .",
+   "file": "audio/w/far.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cost-effective",
+   "pos": "adj.",
+   "key": "cost-effective",
+   "text": "cost-effective.",
+   "ps": "kˌɔstəfˈɛktɪv .",
+   "file": "audio/w/cost-effective.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "expensive",
+   "pos": "adj.",
+   "key": "expensive",
+   "text": "expensive.",
+   "ps": "ɪkspˈɛnsɪv .",
+   "file": "audio/w/expensive.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "size",
+   "pos": "n.",
+   "key": "size",
+   "text": "size.",
+   "ps": "sˈIz .",
+   "file": "audio/w/size.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "allow",
+   "pos": "v.",
+   "key": "allow",
+   "text": "allow.",
+   "ps": "əlˈW .",
+   "file": "audio/w/allow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "narrow",
+   "pos": "adj.",
+   "key": "narrow",
+   "text": "narrow.",
+   "ps": "nˈɛɹO .",
+   "file": "audio/w/narrow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "European",
+   "pos": "adj.",
+   "key": "european",
+   "text": "European.",
+   "ps": "jˌʊɹəpˈiən .",
+   "file": "audio/w/european.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "parking",
+   "pos": "n.",
+   "key": "parking",
+   "text": "parking.",
+   "ps": "pˈɑɹkɪŋ .",
+   "file": "audio/w/parking.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "development",
+   "pos": "n.",
+   "key": "development",
+   "text": "development.",
+   "ps": "dəvˈɛləpmənt .",
+   "file": "audio/w/development.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "international",
+   "pos": "adj.",
+   "key": "international",
+   "text": "international.",
+   "ps": "ˌɪntəɹnˈæʃᵊnəl .",
+   "file": "audio/w/international.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "lay a foundation for",
+   "pos": "phr.",
+   "key": "lay-a-foundation-for",
+   "text": "lay a foundation for.",
+   "ps": "lˈA ɐ fWndˈAʃən fɔɹ .",
+   "file": "audio/w/lay-a-foundation-for.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shine",
+   "pos": "v.",
+   "key": "shine",
+   "text": "shine.",
+   "ps": "ʃˈIn .",
+   "file": "audio/w/shine.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "the reason why ... is that ...",
+   "pos": "phr.",
+   "key": "the-reason-why-is-that",
+   "text": "the reason why something is that.",
+   "ps": "ðə ɹˈizᵊn wˌI sˈʌmθˌɪŋ ɪz ðˈæt .",
+   "file": "audio/w/the-reason-why-is-that.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "abroad",
+   "pos": "adv.",
+   "key": "abroad",
+   "text": "abroad.",
+   "ps": "əbɹˈɔd .",
+   "file": "audio/w/abroad.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "meet the needs of",
+   "pos": "phr.",
+   "key": "meet-the-needs-of",
+   "text": "meet the needs of.",
+   "ps": "mˈit ðə nˈidz ʌv .",
+   "file": "audio/w/meet-the-needs-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "full of confidence in",
+   "pos": "phr.",
+   "key": "full-of-confidence-in",
+   "text": "full of confidence in.",
+   "ps": "fˈʊl ʌv kˈɑnfədᵊns ˈɪn .",
+   "file": "audio/w/full-of-confidence-in.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "product",
+   "pos": "n.",
+   "key": "product",
+   "text": "product.",
+   "ps": "pɹˈɑdˌʌkt .",
+   "file": "audio/w/product.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "look forward to",
+   "pos": "phr.",
+   "key": "look-forward-to",
+   "text": "look forward to.",
+   "ps": "lˈʊk fˈɔɹwəɹd tu .",
+   "file": "audio/w/look-forward-to.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "step out of",
+   "pos": "phr.",
+   "key": "step-out-of",
+   "text": "step out of.",
+   "ps": "stˈɛp ˈWt ʌv .",
+   "file": "audio/w/step-out-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "vulgar",
+   "pos": "",
+   "key": "vulgar",
+   "text": "vulgar.",
+   "ps": "vˈʌlɡəɹ .",
+   "file": "audio/w/vulgar.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "indeed",
+   "pos": "",
+   "key": "indeed",
+   "text": "indeed.",
+   "ps": "ɪndˈid .",
+   "file": "audio/w/indeed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "quality",
+   "pos": "",
+   "key": "quality",
+   "text": "quality.",
+   "ps": "kwˈɑləTi .",
+   "file": "audio/w/quality.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "winding",
+   "pos": "",
+   "key": "winding",
+   "text": "winding.",
+   "ps": "wˈIndɪŋ .",
+   "file": "audio/w/winding.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "order",
+   "pos": "",
+   "key": "order",
+   "text": "order.",
+   "ps": "ˈɔɹdəɹ .",
+   "file": "audio/w/order.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "father-in-law",
+   "pos": "",
+   "key": "father-in-law",
+   "text": "father-in-law.",
+   "ps": "fˈɑðəɹənlˌɔ .",
+   "file": "audio/w/father-in-law.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "skyrocket",
+   "pos": "",
+   "key": "skyrocket",
+   "text": "skyrocket.",
+   "ps": "skˈIɹˌɑkət .",
+   "file": "audio/w/skyrocket.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "restrict",
+   "pos": "",
+   "key": "restrict",
+   "text": "restrict.",
+   "ps": "ɹəstɹˈɪkt .",
+   "file": "audio/w/restrict.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "license plate",
+   "pos": "",
+   "key": "license-plate",
+   "text": "license plate.",
+   "ps": "lˈIsᵊns plˈAt .",
+   "file": "audio/w/license-plate.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "charm",
+   "pos": "",
+   "key": "charm",
+   "text": "charm.",
+   "ps": "ʧˈɑɹm .",
+   "file": "audio/w/charm.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "factor",
+   "pos": "",
+   "key": "factor",
+   "text": "factor.",
+   "ps": "fˈæktəɹ .",
+   "file": "audio/w/factor.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cost-effective",
+   "pos": "",
+   "key": "cost-effective",
+   "text": "cost-effective.",
+   "ps": "kˌɔstəfˈɛktɪv .",
+   "file": "audio/w/cost-effective.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "lay a foundation for",
+   "pos": "",
+   "key": "lay-a-foundation-for",
+   "text": "lay a foundation for.",
+   "ps": "lˈA ɐ fWndˈAʃən fɔɹ .",
+   "file": "audio/w/lay-a-foundation-for.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "meet the needs of",
+   "pos": "",
+   "key": "meet-the-needs-of",
+   "text": "meet the needs of.",
+   "ps": "mˈit ðə nˈidz ʌv .",
+   "file": "audio/w/meet-the-needs-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "look great",
+   "pos": "phr.",
+   "key": "look-great",
+   "text": "look great.",
+   "ps": "lˈʊk ɡɹˈAt .",
+   "file": "audio/w/look-great.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "look one's best",
+   "pos": "phr.",
+   "key": "look-one-s-best",
+   "text": "look one's best.",
+   "ps": "lˈʊk wˈʌnz bˈɛst .",
+   "file": "audio/w/look-one-s-best.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "luckily",
+   "pos": "adv.",
+   "key": "luckily",
+   "text": "luckily.",
+   "ps": "lˈʌkəli .",
+   "file": "audio/w/luckily.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "trick",
+   "pos": "n.",
+   "key": "trick",
+   "text": "trick.",
+   "ps": "tɹˈɪk .",
+   "file": "audio/w/trick.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "confident",
+   "pos": "adj.",
+   "key": "confident",
+   "text": "confident.",
+   "ps": "kˈɑnfədᵊnt .",
+   "file": "audio/w/confident.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pose",
+   "pos": "v.",
+   "key": "pose",
+   "text": "pose.",
+   "ps": "pˈOz .",
+   "file": "audio/w/pose.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "professional",
+   "pos": "adj.",
+   "key": "professional",
+   "text": "professional.",
+   "ps": "pɹəfˈɛʃᵊnəl .",
+   "file": "audio/w/professional.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "headshot",
+   "pos": "n.",
+   "key": "headshot",
+   "text": "headshot.",
+   "ps": "hˈɛdʃˌɑt .",
+   "file": "audio/w/headshot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "serious",
+   "pos": "adj.",
+   "key": "serious",
+   "text": "serious.",
+   "ps": "sˈɪɹiəs .",
+   "file": "audio/w/serious.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "turn toward",
+   "pos": "phr.",
+   "key": "turn-toward",
+   "text": "turn toward.",
+   "ps": "tˈɜɹn tˈɔɹd .",
+   "file": "audio/w/turn-toward.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "that way",
+   "pos": "phr.",
+   "key": "that-way",
+   "text": "that way.",
+   "ps": "ðˈæt wˈA .",
+   "file": "audio/w/that-way.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shadow",
+   "pos": "n.",
+   "key": "shadow",
+   "text": "shadow.",
+   "ps": "ʃˈædO .",
+   "file": "audio/w/shadow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "obscure",
+   "pos": "v.",
+   "key": "obscure",
+   "text": "obscure.",
+   "ps": "əbskjˈʊɹ .",
+   "file": "audio/w/obscure.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "finished",
+   "pos": "adj.",
+   "key": "finished",
+   "text": "finished.",
+   "ps": "fˈɪnəʃt .",
+   "file": "audio/w/finished.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take a deep breath",
+   "pos": "phr.",
+   "key": "take-a-deep-breath",
+   "text": "take a deep breath.",
+   "ps": "tˈAk ɐ dˈip bɹˈɛθ .",
+   "file": "audio/w/take-a-deep-breath.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "relax",
+   "pos": "v.",
+   "key": "relax",
+   "text": "relax.",
+   "ps": "ɹəlˈæks .",
+   "file": "audio/w/relax.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "nervous",
+   "pos": "adj.",
+   "key": "nervous",
+   "text": "nervous.",
+   "ps": "nˈɜɹvəs .",
+   "file": "audio/w/nervous.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "in front of",
+   "pos": "phr.",
+   "key": "in-front-of",
+   "text": "in front of.",
+   "ps": "ɪn fɹˈʌnt ʌv .",
+   "file": "audio/w/in-front-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "show",
+   "pos": "v.",
+   "key": "show",
+   "text": "show.",
+   "ps": "ʃˈO .",
+   "file": "audio/w/show.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "selfie",
+   "pos": "n.",
+   "key": "selfie",
+   "text": "selfie.",
+   "ps": "sˈɛlfi .",
+   "file": "audio/w/selfie.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "hold",
+   "pos": "v.",
+   "key": "hold",
+   "text": "hold.",
+   "ps": "hˈOld .",
+   "file": "audio/w/hold.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "lightly",
+   "pos": "adv.",
+   "key": "lightly",
+   "text": "lightly.",
+   "ps": "lˈItli .",
+   "file": "audio/w/lightly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "eye level",
+   "pos": "phr.",
+   "key": "eye-level",
+   "text": "eye level.",
+   "ps": "ˈI lˈɛvᵊl .",
+   "file": "audio/w/eye-level.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "look up",
+   "pos": "phr.",
+   "key": "look-up",
+   "text": "look up.",
+   "ps": "lˈʊk ˌʌp .",
+   "file": "audio/w/look-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "lift",
+   "pos": "v.",
+   "key": "lift",
+   "text": "lift.",
+   "ps": "lˈɪft .",
+   "file": "audio/w/lift.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "eyebrow",
+   "pos": "n.",
+   "key": "eyebrow",
+   "text": "eyebrow.",
+   "ps": "ˈIbɹˌW .",
+   "file": "audio/w/eyebrow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "wide-eyed",
+   "pos": "adj.",
+   "key": "wide-eyed",
+   "text": "wide-eyed.",
+   "ps": "wˈIdˌId .",
+   "file": "audio/w/wide-eyed.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fresh",
+   "pos": "adj.",
+   "key": "fresh",
+   "text": "fresh.",
+   "ps": "fɹˈɛʃ .",
+   "file": "audio/w/fresh.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "picture-perfect",
+   "pos": "adj.",
+   "key": "picture-perfect",
+   "text": "picture-perfect.",
+   "ps": "pˌɪkʧəɹpˈɜɹfɪkt .",
+   "file": "audio/w/picture-perfect.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "look for",
+   "pos": "phr.",
+   "key": "look-for",
+   "text": "look for.",
+   "ps": "lˈʊk fɔɹ .",
+   "file": "audio/w/look-for.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "background",
+   "pos": "n.",
+   "key": "background",
+   "text": "background.",
+   "ps": "bˈækɡɹˌWnd .",
+   "file": "audio/w/background.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "recreate",
+   "pos": "v.",
+   "key": "recreate",
+   "text": "recreate.",
+   "ps": "ɹˌikɹiˈAt .",
+   "file": "audio/w/recreate.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shoot",
+   "pos": "n.",
+   "key": "shoot",
+   "text": "shoot.",
+   "ps": "ʃˈut .",
+   "file": "audio/w/shoot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "a wide variety of",
+   "pos": "phr.",
+   "key": "a-wide-variety-of",
+   "text": "a wide variety of.",
+   "ps": "ɐ wˈId vəɹˈIəTi ʌv .",
+   "file": "audio/w/a-wide-variety-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "at least",
+   "pos": "phr.",
+   "key": "at-least",
+   "text": "at least.",
+   "ps": "æt lˈist .",
+   "file": "audio/w/at-least.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "frame",
+   "pos": "n.",
+   "key": "frame",
+   "text": "frame.",
+   "ps": "fɹˈAm .",
+   "file": "audio/w/frame.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "offer",
+   "pos": "v.",
+   "key": "offer",
+   "text": "offer.",
+   "ps": "ˈɔfəɹ .",
+   "file": "audio/w/offer.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "viewer",
+   "pos": "n.",
+   "key": "viewer",
+   "text": "viewer.",
+   "ps": "vjˈuəɹ .",
+   "file": "audio/w/viewer.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "keep record of",
+   "pos": "phr.",
+   "key": "keep-record-of",
+   "text": "keep record of.",
+   "ps": "kˈip ɹˈɛkəɹd ʌv .",
+   "file": "audio/w/keep-record-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "experience",
+   "pos": "n.",
+   "key": "experience",
+   "text": "experience.",
+   "ps": "ɪkspˈɪɹiəns .",
+   "file": "audio/w/experience.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shoot",
+   "pos": "v.",
+   "key": "shoot",
+   "text": "shoot.",
+   "ps": "ʃˈut .",
+   "file": "audio/w/shoot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "outdoors",
+   "pos": "adv.",
+   "key": "outdoors",
+   "text": "outdoors.",
+   "ps": "ˌWtdˈɔɹz .",
+   "file": "audio/w/outdoors.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "unique",
+   "pos": "adj.",
+   "key": "unique",
+   "text": "unique.",
+   "ps": "jˌunˈik .",
+   "file": "audio/w/unique.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "incorporate ... into ...",
+   "pos": "phr.",
+   "key": "incorporate-into",
+   "text": "incorporate something into something.",
+   "ps": "ɪnkˈɔɹpəɹˌAt sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/incorporate-into.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "natural",
+   "pos": "adj.",
+   "key": "natural",
+   "text": "natural.",
+   "ps": "nˈæʧəɹᵊl .",
+   "file": "audio/w/natural.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "try doing",
+   "pos": "phr.",
+   "key": "try-doing",
+   "text": "try doing.",
+   "ps": "tɹˈI dˈuɪŋ .",
+   "file": "audio/w/try-doing.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "smell",
+   "pos": "v.",
+   "key": "smell",
+   "text": "smell.",
+   "ps": "smˈɛl .",
+   "file": "audio/w/smell.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "nearby",
+   "pos": "adj.",
+   "key": "nearby",
+   "text": "nearby.",
+   "ps": "nˌɪɹbˈI .",
+   "file": "audio/w/nearby.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "rock",
+   "pos": "n.",
+   "key": "rock",
+   "text": "rock.",
+   "ps": "ɹˈɑk .",
+   "file": "audio/w/rock.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "remember to do",
+   "pos": "phr.",
+   "key": "remember-to-do",
+   "text": "remember to do.",
+   "ps": "ɹəmˈɛmbəɹ tə dˈu .",
+   "file": "audio/w/remember-to-do.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "keep an eye on",
+   "pos": "phr.",
+   "key": "keep-an-eye-on",
+   "text": "keep an eye on.",
+   "ps": "kˈip ɐn ˈI ˌɔn .",
+   "file": "audio/w/keep-an-eye-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "safety",
+   "pos": "n.",
+   "key": "safety",
+   "text": "safety.",
+   "ps": "sˈAfti .",
+   "file": "audio/w/safety.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bold",
+   "pos": "adj.",
+   "key": "bold",
+   "text": "bold.",
+   "ps": "bˈOld .",
+   "file": "audio/w/bold.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pose",
+   "pos": "n.",
+   "key": "pose",
+   "text": "pose.",
+   "ps": "pˈOz .",
+   "file": "audio/w/pose.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "make the most of",
+   "pos": "phr.",
+   "key": "make-the-most-of",
+   "text": "make the most of.",
+   "ps": "mˌAk ðə mˈOst ʌv .",
+   "file": "audio/w/make-the-most-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "throw",
+   "pos": "v.",
+   "key": "throw",
+   "text": "throw.",
+   "ps": "θɹˈO .",
+   "file": "audio/w/throw.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "interact with",
+   "pos": "phr.",
+   "key": "interact-with",
+   "text": "interact with.",
+   "ps": "ˌɪntəɹˈækt wɪð .",
+   "file": "audio/w/interact-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "inspire",
+   "pos": "v.",
+   "key": "inspire",
+   "text": "inspire.",
+   "ps": "ɪnspˈIəɹ .",
+   "file": "audio/w/inspire.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "photo shoot",
+   "pos": "phr.",
+   "key": "photo-shoot",
+   "text": "photo shoot.",
+   "ps": "fˈOTO ʃˈut .",
+   "file": "audio/w/photo-shoot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "trick",
+   "pos": "",
+   "key": "trick",
+   "text": "trick.",
+   "ps": "tɹˈɪk .",
+   "file": "audio/w/trick.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "confident",
+   "pos": "",
+   "key": "confident",
+   "text": "confident.",
+   "ps": "kˈɑnfədᵊnt .",
+   "file": "audio/w/confident.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pose",
+   "pos": "",
+   "key": "pose",
+   "text": "pose.",
+   "ps": "pˈOz .",
+   "file": "audio/w/pose.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "professional",
+   "pos": "",
+   "key": "professional",
+   "text": "professional.",
+   "ps": "pɹəfˈɛʃᵊnəl .",
+   "file": "audio/w/professional.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "headshot",
+   "pos": "",
+   "key": "headshot",
+   "text": "headshot.",
+   "ps": "hˈɛdʃˌɑt .",
+   "file": "audio/w/headshot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shadow",
+   "pos": "",
+   "key": "shadow",
+   "text": "shadow.",
+   "ps": "ʃˈædO .",
+   "file": "audio/w/shadow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take a deep breath",
+   "pos": "",
+   "key": "take-a-deep-breath",
+   "text": "take a deep breath.",
+   "ps": "tˈAk ɐ dˈip bɹˈɛθ .",
+   "file": "audio/w/take-a-deep-breath.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "relax",
+   "pos": "",
+   "key": "relax",
+   "text": "relax.",
+   "ps": "ɹəlˈæks .",
+   "file": "audio/w/relax.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "eye level",
+   "pos": "",
+   "key": "eye-level",
+   "text": "eye level.",
+   "ps": "ˈI lˈɛvᵊl .",
+   "file": "audio/w/eye-level.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "eyebrow",
+   "pos": "",
+   "key": "eyebrow",
+   "text": "eyebrow.",
+   "ps": "ˈIbɹˌW .",
+   "file": "audio/w/eyebrow.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "background",
+   "pos": "",
+   "key": "background",
+   "text": "background.",
+   "ps": "bˈækɡɹˌWnd .",
+   "file": "audio/w/background.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "a wide variety of",
+   "pos": "",
+   "key": "a-wide-variety-of",
+   "text": "a wide variety of.",
+   "ps": "ɐ wˈId vəɹˈIəTi ʌv .",
+   "file": "audio/w/a-wide-variety-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "keep an eye on",
+   "pos": "",
+   "key": "keep-an-eye-on",
+   "text": "keep an eye on.",
+   "ps": "kˈip ɐn ˈI ˌɔn .",
+   "file": "audio/w/keep-an-eye-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "make the most of",
+   "pos": "",
+   "key": "make-the-most-of",
+   "text": "make the most of.",
+   "ps": "mˌAk ðə mˈOst ʌv .",
+   "file": "audio/w/make-the-most-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "inspire",
+   "pos": "",
+   "key": "inspire",
+   "text": "inspire.",
+   "ps": "ɪnspˈIəɹ .",
+   "file": "audio/w/inspire.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "welcome to",
+   "pos": "phr.",
+   "key": "welcome-to",
+   "text": "welcome to.",
+   "ps": "wˈɛlkəm tu .",
+   "file": "audio/w/welcome-to.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "art",
+   "pos": "n.",
+   "key": "art",
+   "text": "art.",
+   "ps": "ˈɑɹt .",
+   "file": "audio/w/art.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "join",
+   "pos": "v.",
+   "key": "join",
+   "text": "join.",
+   "ps": "ʤˈYn .",
+   "file": "audio/w/join.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "evening",
+   "pos": "n.",
+   "key": "evening",
+   "text": "evening.",
+   "ps": "ˈivnɪŋ .",
+   "file": "audio/w/evening.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "Chinese painting",
+   "pos": "phr.",
+   "key": "chinese-painting",
+   "text": "Chinese painting.",
+   "ps": "ʧˌInˈiz pˈAntɪŋ .",
+   "file": "audio/w/chinese-painting.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fill in",
+   "pos": "phr.",
+   "key": "fill-in",
+   "text": "fill in.",
+   "ps": "fˈɪl ˈɪn .",
+   "file": "audio/w/fill-in.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "form",
+   "pos": "n.",
+   "key": "form",
+   "text": "form.",
+   "ps": "fˈɔɹm .",
+   "file": "audio/w/form.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be from",
+   "pos": "phr.",
+   "key": "be-from",
+   "text": "be from.",
+   "ps": "bi fɹʌm .",
+   "file": "audio/w/be-from.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "America",
+   "pos": "n.",
+   "key": "america",
+   "text": "America.",
+   "ps": "əmˈɛɹəkə .",
+   "file": "audio/w/america.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "address",
+   "pos": "n.",
+   "key": "address",
+   "text": "address.",
+   "ps": "ədɹˈɛs .",
+   "file": "audio/w/address.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "sure",
+   "pos": "adv.",
+   "key": "sure",
+   "text": "sure.",
+   "ps": "ʃˈʊɹ .",
+   "file": "audio/w/sure.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "telephone number",
+   "pos": "phr.",
+   "key": "telephone-number",
+   "text": "telephone number.",
+   "ps": "tˈɛləfˌOn nˈʌmbəɹ .",
+   "file": "audio/w/telephone-number.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "course",
+   "pos": "n.",
+   "key": "course",
+   "text": "course.",
+   "ps": "kˈɔɹs .",
+   "file": "audio/w/course.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "art school",
+   "pos": "",
+   "key": "art-school",
+   "text": "art school.",
+   "ps": "ˈɑɹt skˈul .",
+   "file": "audio/w/art-school.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "join",
+   "pos": "",
+   "key": "join",
+   "text": "join.",
+   "ps": "ʤˈYn .",
+   "file": "audio/w/join.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take a class",
+   "pos": "",
+   "key": "take-a-class",
+   "text": "take a class.",
+   "ps": "tˈAk ɐ klˈæs .",
+   "file": "audio/w/take-a-class.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "Chinese painting",
+   "pos": "",
+   "key": "chinese-painting",
+   "text": "Chinese painting.",
+   "ps": "ʧˌInˈiz pˈAntɪŋ .",
+   "file": "audio/w/chinese-painting.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "foreigner",
+   "pos": "",
+   "key": "foreigner",
+   "text": "foreigner.",
+   "ps": "fˈɔɹənəɹ .",
+   "file": "audio/w/foreigner.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fill in the form",
+   "pos": "",
+   "key": "fill-in-the-form",
+   "text": "fill in the form.",
+   "ps": "fˈɪl ɪn ðə fˈɔɹm .",
+   "file": "audio/w/fill-in-the-form.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be from",
+   "pos": "",
+   "key": "be-from",
+   "text": "be from.",
+   "ps": "bi fɹʌm .",
+   "file": "audio/w/be-from.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "address",
+   "pos": "",
+   "key": "address",
+   "text": "address.",
+   "ps": "ədɹˈɛs .",
+   "file": "audio/w/address.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "telephone number",
+   "pos": "",
+   "key": "telephone-number",
+   "text": "telephone number.",
+   "ps": "tˈɛləfˌOn nˈʌmbəɹ .",
+   "file": "audio/w/telephone-number.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "course",
+   "pos": "",
+   "key": "course",
+   "text": "course.",
+   "ps": "kˈɔɹs .",
+   "file": "audio/w/course.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "on sale",
+   "pos": "",
+   "key": "on-sale",
+   "text": "on sale.",
+   "ps": "ˌɔn sˈAl .",
+   "file": "audio/w/on-sale.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "I'm afraid not.",
+   "pos": "",
+   "key": "i-m-afraid-not",
+   "text": "I'm afraid not.",
+   "ps": "ˌIm əfɹˈAd nˌɑt .",
+   "file": "audio/w/i-m-afraid-not.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "wait for",
+   "pos": "phr.",
+   "key": "wait-for",
+   "text": "wait for.",
+   "ps": "wˈAt fɔɹ .",
+   "file": "audio/w/wait-for.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "chance",
+   "pos": "n.",
+   "key": "chance",
+   "text": "chance.",
+   "ps": "ʧˈæns .",
+   "file": "audio/w/chance.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "until",
+   "pos": "prep.",
+   "key": "until",
+   "text": "until.",
+   "ps": "ˌʌntˈɪl .",
+   "file": "audio/w/until.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "nobody",
+   "pos": "pron.",
+   "key": "nobody",
+   "text": "nobody.",
+   "ps": "nˈObˌɑdi .",
+   "file": "audio/w/nobody.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "do well in",
+   "pos": "phr.",
+   "key": "do-well-in",
+   "text": "do well in.",
+   "ps": "dˈu wˈɛl ˈɪn .",
+   "file": "audio/w/do-well-in.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "coach",
+   "pos": "n.",
+   "key": "coach",
+   "text": "coach.",
+   "ps": "kˈOʧ .",
+   "file": "audio/w/coach.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bring ... into play",
+   "pos": "phr.",
+   "key": "bring-into-play",
+   "text": "bring something into play.",
+   "ps": "bɹˈɪŋ sˈʌmθˌɪŋ ˈɪntu plˈA .",
+   "file": "audio/w/bring-into-play.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid that",
+   "pos": "phr.",
+   "key": "be-afraid-that",
+   "text": "be afraid that.",
+   "ps": "bi əfɹˈAd ðˈæt .",
+   "file": "audio/w/be-afraid-that.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "get hurt",
+   "pos": "phr.",
+   "key": "get-hurt",
+   "text": "get hurt.",
+   "ps": "ɡɛt hˈɜɹt .",
+   "file": "audio/w/get-hurt.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "kind of",
+   "pos": "phr.",
+   "key": "kind-of",
+   "text": "kind of.",
+   "ps": "kˈInd ʌv .",
+   "file": "audio/w/kind-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "glasses",
+   "pos": "n.",
+   "key": "glasses",
+   "text": "glasses.",
+   "ps": "ɡlˈæsᵻz .",
+   "file": "audio/w/glasses.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be born with",
+   "pos": "phr.",
+   "key": "be-born-with",
+   "text": "be born with.",
+   "ps": "bi bˈɔɹn wɪð .",
+   "file": "audio/w/be-born-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cerebral palsy",
+   "pos": "phr.",
+   "key": "cerebral-palsy",
+   "text": "cerebral palsy.",
+   "ps": "səɹˈibɹəl pˈɔlzi .",
+   "file": "audio/w/cerebral-palsy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "try one's best",
+   "pos": "phr.",
+   "key": "try-one-s-best",
+   "text": "try one's best.",
+   "ps": "tɹˈI wˈʌnz bˈɛst .",
+   "file": "audio/w/try-one-s-best.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "hoop",
+   "pos": "n.",
+   "key": "hoop",
+   "text": "hoop.",
+   "ps": "hˈup .",
+   "file": "audio/w/hoop.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "focus on",
+   "pos": "phr.",
+   "key": "focus-on",
+   "text": "focus on.",
+   "ps": "fˈOkəs ˌɔn .",
+   "file": "audio/w/focus-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "corner",
+   "pos": "n.",
+   "key": "corner",
+   "text": "corner.",
+   "ps": "kˈɔɹnəɹ .",
+   "file": "audio/w/corner.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "Senior Night",
+   "pos": "phr.",
+   "key": "senior-night",
+   "text": "Senior Night.",
+   "ps": "sˈinjəɹ nˈIt .",
+   "file": "audio/w/senior-night.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "finally",
+   "pos": "adv.",
+   "key": "finally",
+   "text": "finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "final",
+   "pos": "adj.",
+   "key": "final",
+   "text": "final.",
+   "ps": "fˈInᵊl .",
+   "file": "audio/w/final.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "watcher",
+   "pos": "n.",
+   "key": "watcher",
+   "text": "watcher.",
+   "ps": "wˈɑʧəɹ .",
+   "file": "audio/w/watcher.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "welcome",
+   "pos": "n.",
+   "key": "welcome",
+   "text": "welcome.",
+   "ps": "wˈɛlkəm .",
+   "file": "audio/w/welcome.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "get into position",
+   "pos": "phr.",
+   "key": "get-into-position",
+   "text": "get into position.",
+   "ps": "ɡɛt ˈɪntu pəzˈɪʃən .",
+   "file": "audio/w/get-into-position.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cheer up",
+   "pos": "phr.",
+   "key": "cheer-up",
+   "text": "cheer up.",
+   "ps": "ʧˈɪɹ ˌʌp .",
+   "file": "audio/w/cheer-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "crowd",
+   "pos": "n.",
+   "key": "crowd",
+   "text": "crowd.",
+   "ps": "kɹˈWd .",
+   "file": "audio/w/crowd.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "get sb in",
+   "pos": "phr.",
+   "key": "get-sb-in",
+   "text": "get somebody in.",
+   "ps": "ɡɛt sˈʌmbədi ˈɪn .",
+   "file": "audio/w/get-sb-in.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "head coach",
+   "pos": "phr.",
+   "key": "head-coach",
+   "text": "head coach.",
+   "ps": "hˈɛd kˈOʧ .",
+   "file": "audio/w/head-coach.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "reporter",
+   "pos": "n.",
+   "key": "reporter",
+   "text": "reporter.",
+   "ps": "ɹəpˈɔɹTəɹ .",
+   "file": "audio/w/reporter.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take advantage of",
+   "pos": "phr.",
+   "key": "take-advantage-of",
+   "text": "take advantage of.",
+   "ps": "tˈAk ədvˈæntɪʤ ʌv .",
+   "file": "audio/w/take-advantage-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be for",
+   "pos": "phr.",
+   "key": "be-for",
+   "text": "be for.",
+   "ps": "bi fɔɹ .",
+   "file": "audio/w/be-for.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "player",
+   "pos": "n.",
+   "key": "player",
+   "text": "player.",
+   "ps": "plˈAəɹ .",
+   "file": "audio/w/player.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "once",
+   "pos": "conj.",
+   "key": "once",
+   "text": "once.",
+   "ps": "wˈʌns .",
+   "file": "audio/w/once.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "teammate",
+   "pos": "n.",
+   "key": "teammate",
+   "text": "teammate.",
+   "ps": "tˈimmˌAt .",
+   "file": "audio/w/teammate.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pass",
+   "pos": "v.",
+   "key": "pass",
+   "text": "pass.",
+   "ps": "pˈæs .",
+   "file": "audio/w/pass.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "though",
+   "pos": "conj.",
+   "key": "though",
+   "text": "though.",
+   "ps": "ðˌO .",
+   "file": "audio/w/though.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "practice doing",
+   "pos": "phr.",
+   "key": "practice-doing",
+   "text": "practice doing.",
+   "ps": "pɹˈæktəs dˈuɪŋ .",
+   "file": "audio/w/practice-doing.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "shoot hoops",
+   "pos": "phr.",
+   "key": "shoot-hoops",
+   "text": "shoot hoops.",
+   "ps": "ʃˈut hˈups .",
+   "file": "audio/w/shoot-hoops.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "since",
+   "pos": "conj.",
+   "key": "since",
+   "text": "since.",
+   "ps": "sˈɪns .",
+   "file": "audio/w/since.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take a shot",
+   "pos": "phr.",
+   "key": "take-a-shot",
+   "text": "take a shot.",
+   "ps": "tˈAk ɐ ʃˈɑt .",
+   "file": "audio/w/take-a-shot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "straight",
+   "pos": "adv.",
+   "key": "straight",
+   "text": "straight.",
+   "ps": "stɹˈAt .",
+   "file": "audio/w/straight.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "net",
+   "pos": "n.",
+   "key": "net",
+   "text": "net.",
+   "ps": "nˈɛt .",
+   "file": "audio/w/net.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "hardly",
+   "pos": "adv.",
+   "key": "hardly",
+   "text": "hardly.",
+   "ps": "hˈɑɹdli .",
+   "file": "audio/w/hardly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "rim",
+   "pos": "n.",
+   "key": "rim",
+   "text": "rim.",
+   "ps": "ɹˈɪm .",
+   "file": "audio/w/rim.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cheer",
+   "pos": "n.",
+   "key": "cheer",
+   "text": "cheer.",
+   "ps": "ʧˈɪɹ .",
+   "file": "audio/w/cheer.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "gym",
+   "pos": "n.",
+   "key": "gym",
+   "text": "gym.",
+   "ps": "ʤˈɪm .",
+   "file": "audio/w/gym.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "call one's name",
+   "pos": "phr.",
+   "key": "call-one-s-name",
+   "text": "call one's name.",
+   "ps": "kˈɔl wˈʌnz nˈAm .",
+   "file": "audio/w/call-one-s-name.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "whole",
+   "pos": "adj.",
+   "key": "whole",
+   "text": "whole.",
+   "ps": "hˈOl .",
+   "file": "audio/w/whole.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "go crazy",
+   "pos": "phr.",
+   "key": "go-crazy",
+   "text": "go crazy.",
+   "ps": "ɡˌO kɹˈAzi .",
+   "file": "audio/w/go-crazy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "kid",
+   "pos": "n.",
+   "key": "kid",
+   "text": "kid.",
+   "ps": "kˈɪd .",
+   "file": "audio/w/kid.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "chance",
+   "pos": "",
+   "key": "chance",
+   "text": "chance.",
+   "ps": "ʧˈæns .",
+   "file": "audio/w/chance.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "coach",
+   "pos": "",
+   "key": "coach",
+   "text": "coach.",
+   "ps": "kˈOʧ .",
+   "file": "audio/w/coach.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "get hurt",
+   "pos": "",
+   "key": "get-hurt",
+   "text": "get hurt.",
+   "ps": "ɡɛt hˈɜɹt .",
+   "file": "audio/w/get-hurt.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "kind of",
+   "pos": "",
+   "key": "kind-of",
+   "text": "kind of.",
+   "ps": "kˈInd ʌv .",
+   "file": "audio/w/kind-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "glasses",
+   "pos": "",
+   "key": "glasses",
+   "text": "glasses.",
+   "ps": "ɡlˈæsᵻz .",
+   "file": "audio/w/glasses.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be born with",
+   "pos": "",
+   "key": "be-born-with",
+   "text": "be born with.",
+   "ps": "bi bˈɔɹn wɪð .",
+   "file": "audio/w/be-born-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "try one's best",
+   "pos": "",
+   "key": "try-one-s-best",
+   "text": "try one's best.",
+   "ps": "tɹˈI wˈʌnz bˈɛst .",
+   "file": "audio/w/try-one-s-best.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "focus on",
+   "pos": "",
+   "key": "focus-on",
+   "text": "focus on.",
+   "ps": "fˈOkəs ˌɔn .",
+   "file": "audio/w/focus-on.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "finally",
+   "pos": "",
+   "key": "finally",
+   "text": "finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "watcher",
+   "pos": "",
+   "key": "watcher",
+   "text": "watcher.",
+   "ps": "wˈɑʧəɹ .",
+   "file": "audio/w/watcher.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cheer up",
+   "pos": "",
+   "key": "cheer-up",
+   "text": "cheer up.",
+   "ps": "ʧˈɪɹ ˌʌp .",
+   "file": "audio/w/cheer-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take advantage of",
+   "pos": "",
+   "key": "take-advantage-of",
+   "text": "take advantage of.",
+   "ps": "tˈAk ədvˈæntɪʤ ʌv .",
+   "file": "audio/w/take-advantage-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "teammate",
+   "pos": "",
+   "key": "teammate",
+   "text": "teammate.",
+   "ps": "tˈimmˌAt .",
+   "file": "audio/w/teammate.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take a shot",
+   "pos": "",
+   "key": "take-a-shot",
+   "text": "take a shot.",
+   "ps": "tˈAk ɐ ʃˈɑt .",
+   "file": "audio/w/take-a-shot.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "go crazy",
+   "pos": "",
+   "key": "go-crazy",
+   "text": "go crazy.",
+   "ps": "ɡˌO kɹˈAzi .",
+   "file": "audio/w/go-crazy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "kilometre",
+   "pos": "n.",
+   "key": "kilometre",
+   "text": "kilometre.",
+   "ps": "kəlˈɑməTəɹ .",
+   "file": "audio/w/kilometre.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "along",
+   "pos": "prep.",
+   "key": "along",
+   "text": "along.",
+   "ps": "əlˈɔŋ .",
+   "file": "audio/w/along.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "the Yangtze River",
+   "pos": "phr.",
+   "key": "the-yangtze-river",
+   "text": "the Yangtze River.",
+   "ps": "ðə jˈɑŋktsi ɹˈɪvəɹ .",
+   "file": "audio/w/the-yangtze-river.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "stop to do",
+   "pos": "phr.",
+   "key": "stop-to-do",
+   "text": "stop to do.",
+   "ps": "stˈɑp tə dˈu .",
+   "file": "audio/w/stop-to-do.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "picnic",
+   "pos": "v.",
+   "key": "picnic",
+   "text": "picnic.",
+   "ps": "pˈɪknˌɪk .",
+   "file": "audio/w/picnic.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "beside",
+   "pos": "prep.",
+   "key": "beside",
+   "text": "beside.",
+   "ps": "bəsˈId .",
+   "file": "audio/w/beside.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "clear",
+   "pos": "adj.",
+   "key": "clear",
+   "text": "clear.",
+   "ps": "klˈɪɹ .",
+   "file": "audio/w/clear.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be out for",
+   "pos": "phr.",
+   "key": "be-out-for",
+   "text": "be out for.",
+   "ps": "bi ˈWt fɔɹ .",
+   "file": "audio/w/be-out-for.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "exercise",
+   "pos": "n.",
+   "key": "exercise",
+   "text": "exercise.",
+   "ps": "ˈɛksəɹsˌIz .",
+   "file": "audio/w/exercise.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "actually",
+   "pos": "adv.",
+   "key": "actually",
+   "text": "actually.",
+   "ps": "ˈækʧəwəli .",
+   "file": "audio/w/actually.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "guardian",
+   "pos": "n.",
+   "key": "guardian",
+   "text": "guardian.",
+   "ps": "ɡˈɑɹdiən .",
+   "file": "audio/w/guardian.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "make sure",
+   "pos": "phr.",
+   "key": "make-sure",
+   "text": "make sure.",
+   "ps": "mˌAk ʃˈʊɹ .",
+   "file": "audio/w/make-sure.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fish",
+   "pos": "v.",
+   "key": "fish",
+   "text": "fish.",
+   "ps": "fˈɪʃ .",
+   "file": "audio/w/fish.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pollute",
+   "pos": "v.",
+   "key": "pollute",
+   "text": "pollute.",
+   "ps": "pəlˈut .",
+   "file": "audio/w/pollute.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "grow up",
+   "pos": "phr.",
+   "key": "grow-up",
+   "text": "grow up.",
+   "ps": "ɡɹˈO ˌʌp .",
+   "file": "audio/w/grow-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bank",
+   "pos": "n.",
+   "key": "bank",
+   "text": "bank.",
+   "ps": "bˈæŋk .",
+   "file": "audio/w/bank.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "used to be",
+   "pos": "phr.",
+   "key": "used-to-be",
+   "text": "used to be.",
+   "ps": "jˈuzd tə bˈi .",
+   "file": "audio/w/used-to-be.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fisherman",
+   "pos": "n.",
+   "key": "fisherman",
+   "text": "fisherman.",
+   "ps": "fˈɪʃəɹmən .",
+   "file": "audio/w/fisherman.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "back then",
+   "pos": "phr.",
+   "key": "back-then",
+   "text": "back then.",
+   "ps": "bˈæk ðˈɛn .",
+   "file": "audio/w/back-then.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "smelly",
+   "pos": "adj.",
+   "key": "smelly",
+   "text": "smelly.",
+   "ps": "smˈɛli .",
+   "file": "audio/w/smelly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "because of",
+   "pos": "phr.",
+   "key": "because-of",
+   "text": "because of.",
+   "ps": "bəkˈʌz ʌv .",
+   "file": "audio/w/because-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "factory",
+   "pos": "n.",
+   "key": "factory",
+   "text": "factory.",
+   "ps": "fˈæktəɹi .",
+   "file": "audio/w/factory.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "catch",
+   "pos": "v.",
+   "key": "catch",
+   "text": "catch.",
+   "ps": "kˈɛʧ .",
+   "file": "audio/w/catch.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "as a result",
+   "pos": "phr.",
+   "key": "as-a-result",
+   "text": "as a result.",
+   "ps": "æz ɐ ɹəzˈʌlt .",
+   "file": "audio/w/as-a-result.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "the number of",
+   "pos": "phr.",
+   "key": "the-number-of",
+   "text": "the number of.",
+   "ps": "ðə nˈʌmbəɹ ʌv .",
+   "file": "audio/w/the-number-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "drop",
+   "pos": "v.",
+   "key": "drop",
+   "text": "drop.",
+   "ps": "dɹˈɑp .",
+   "file": "audio/w/drop.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "government",
+   "pos": "n.",
+   "key": "government",
+   "text": "government.",
+   "ps": "ɡˈʌvəɹnmənt .",
+   "file": "audio/w/government.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take action",
+   "pos": "phr.",
+   "key": "take-action",
+   "text": "take action.",
+   "ps": "tˈAk ˈækʃən .",
+   "file": "audio/w/take-action.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "deal with",
+   "pos": "phr.",
+   "key": "deal-with",
+   "text": "deal with.",
+   "ps": "dˈil wɪð .",
+   "file": "audio/w/deal-with.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "centre",
+   "pos": "n.",
+   "key": "centre",
+   "text": "centre.",
+   "ps": "sˈɛntəɹ .",
+   "file": "audio/w/centre.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "build",
+   "pos": "v.",
+   "key": "build",
+   "text": "build.",
+   "ps": "bˈɪld .",
+   "file": "audio/w/build.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "wastewater",
+   "pos": "n.",
+   "key": "wastewater",
+   "text": "wastewater.",
+   "ps": "wˈAstwɔTəɹ .",
+   "file": "audio/w/wastewater.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "law",
+   "pos": "n.",
+   "key": "law",
+   "text": "law.",
+   "ps": "lˈɔ .",
+   "file": "audio/w/law.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "send out",
+   "pos": "phr.",
+   "key": "send-out",
+   "text": "send out.",
+   "ps": "sˈɛnd ˈWt .",
+   "file": "audio/w/send-out.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "clean up",
+   "pos": "phr.",
+   "key": "clean-up",
+   "text": "clean up.",
+   "ps": "klˈin ˌʌp .",
+   "file": "audio/w/clean-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish",
+   "pos": "n.",
+   "key": "rubbish",
+   "text": "rubbish.",
+   "ps": "ɹˈʌbɪʃ .",
+   "file": "audio/w/rubbish.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "ban",
+   "pos": "v.",
+   "key": "ban",
+   "text": "ban.",
+   "ps": "bˈæn .",
+   "file": "audio/w/ban.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "protect",
+   "pos": "v.",
+   "key": "protect",
+   "text": "protect.",
+   "ps": "pɹətˈɛkt .",
+   "file": "audio/w/protect.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "along",
+   "pos": "",
+   "key": "along",
+   "text": "along.",
+   "ps": "əlˈɔŋ .",
+   "file": "audio/w/along.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "picnic",
+   "pos": "",
+   "key": "picnic",
+   "text": "picnic.",
+   "ps": "pˈɪknˌɪk .",
+   "file": "audio/w/picnic.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "actually",
+   "pos": "",
+   "key": "actually",
+   "text": "actually.",
+   "ps": "ˈækʧəwəli .",
+   "file": "audio/w/actually.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "guardian",
+   "pos": "",
+   "key": "guardian",
+   "text": "guardian.",
+   "ps": "ɡˈɑɹdiən .",
+   "file": "audio/w/guardian.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "make sure",
+   "pos": "",
+   "key": "make-sure",
+   "text": "make sure.",
+   "ps": "mˌAk ʃˈʊɹ .",
+   "file": "audio/w/make-sure.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "pollute",
+   "pos": "",
+   "key": "pollute",
+   "text": "pollute.",
+   "ps": "pəlˈut .",
+   "file": "audio/w/pollute.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "bank",
+   "pos": "",
+   "key": "bank",
+   "text": "bank.",
+   "ps": "bˈæŋk .",
+   "file": "audio/w/bank.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "used to be",
+   "pos": "",
+   "key": "used-to-be",
+   "text": "used to be.",
+   "ps": "jˈuzd tə bˈi .",
+   "file": "audio/w/used-to-be.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "fisherman",
+   "pos": "",
+   "key": "fisherman",
+   "text": "fisherman.",
+   "ps": "fˈɪʃəɹmən .",
+   "file": "audio/w/fisherman.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "back then",
+   "pos": "",
+   "key": "back-then",
+   "text": "back then.",
+   "ps": "bˈæk ðˈɛn .",
+   "file": "audio/w/back-then.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "smelly",
+   "pos": "",
+   "key": "smelly",
+   "text": "smelly.",
+   "ps": "smˈɛli .",
+   "file": "audio/w/smelly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "as a result",
+   "pos": "",
+   "key": "as-a-result",
+   "text": "as a result.",
+   "ps": "æz ɐ ɹəzˈʌlt .",
+   "file": "audio/w/as-a-result.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "the number of ……",
+   "pos": "",
+   "key": "the-number-of",
+   "text": "the number of.",
+   "ps": "ðə nˈʌmbəɹ ʌv .",
+   "file": "audio/w/the-number-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take action",
+   "pos": "",
+   "key": "take-action",
+   "text": "take action.",
+   "ps": "tˈAk ˈækʃən .",
+   "file": "audio/w/take-action.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "ban",
+   "pos": "",
+   "key": "ban",
+   "text": "ban.",
+   "ps": "bˈæn .",
+   "file": "audio/w/ban.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "ice cream",
+   "pos": "",
+   "key": "ice-cream",
+   "text": "ice cream.",
+   "ps": "ˈIs kɹˈim .",
+   "file": "audio/w/ice-cream.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "engineer",
+   "pos": "",
+   "key": "engineer",
+   "text": "engineer.",
+   "ps": "ˌɛnʤənˈɪɹ .",
+   "file": "audio/w/engineer.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "architect",
+   "pos": "",
+   "key": "architect",
+   "text": "architect.",
+   "ps": "ˈɑɹkətˌɛkt .",
+   "file": "audio/w/architect.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "grow up",
+   "pos": "",
+   "key": "grow-up",
+   "text": "grow up.",
+   "ps": "ɡɹˈO ˌʌp .",
+   "file": "audio/w/grow-up.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "the Dragon Boat Festival",
+   "pos": "",
+   "key": "the-dragon-boat-festival",
+   "text": "the Dragon Boat Festival.",
+   "ps": "ðə dɹˈæɡən bˈOt fˈɛstəvᵊl .",
+   "file": "audio/w/the-dragon-boat-festival.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "make zongzi",
+   "pos": "",
+   "key": "make-zongzi",
+   "text": "make zongzi.",
+   "ps": "mˌAk zˈɑŋzi .",
+   "file": "audio/w/make-zongzi.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "rice dumpling",
+   "pos": "",
+   "key": "rice-dumpling",
+   "text": "rice dumpling.",
+   "ps": "ɹˈIs dˈʌmplɪŋ .",
+   "file": "audio/w/rice-dumpling.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "celebrate",
+   "pos": "",
+   "key": "celebrate",
+   "text": "celebrate.",
+   "ps": "sˈɛləbɹˌAt .",
+   "file": "audio/w/celebrate.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "the largest lake",
+   "pos": "",
+   "key": "the-largest-lake",
+   "text": "the largest lake.",
+   "ps": "ðə lˈɑɹʤᵻst lˈAk .",
+   "file": "audio/w/the-largest-lake.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "square kilometer",
+   "pos": "",
+   "key": "square-kilometer",
+   "text": "square kilometer.",
+   "ps": "skwˈɛɹ kəlˈɑməTəɹ .",
+   "file": "audio/w/square-kilometer.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "cover an area of",
+   "pos": "",
+   "key": "cover-an-area-of",
+   "text": "cover an area of.",
+   "ps": "kˈʌvəɹ ɐn ˈɛɹiə ʌv .",
+   "file": "audio/w/cover-an-area-of.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "plant",
+   "pos": "",
+   "key": "plant",
+   "text": "plant.",
+   "ps": "plˈænt .",
+   "file": "audio/w/plant.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be born",
+   "pos": "",
+   "key": "be-born",
+   "text": "be born.",
+   "ps": "bi bˈɔɹn .",
+   "file": "audio/w/be-born.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "junior high school",
+   "pos": "phr.",
+   "key": "junior-high-school",
+   "text": "junior high school.",
+   "ps": "ʤˈunjəɹ hˈI skˈul .",
+   "file": "audio/w/junior-high-school.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "come to an end",
+   "pos": "phr.",
+   "key": "come-to-an-end",
+   "text": "come to an end.",
+   "ps": "kˈʌm tə ɐn ˈɛnd .",
+   "file": "audio/w/come-to-an-end.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "mean a lot to sb.",
+   "pos": "phr.",
+   "key": "mean-a-lot-to-sb",
+   "text": "mean a lot to somebody.",
+   "ps": "mˈin ɐ lˈɑt tə sˈʌmbədi .",
+   "file": "audio/w/mean-a-lot-to-sb.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "not only … but also …",
+   "pos": "phr.",
+   "key": "not-only-but-also",
+   "text": "not only something but also.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
+   "file": "audio/w/not-only-but-also.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "gain",
+   "pos": "v.",
+   "key": "gain",
+   "text": "gain.",
+   "ps": "ɡˈAn .",
+   "file": "audio/w/gain.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "knowledge",
+   "pos": "n.",
+   "key": "knowledge",
+   "text": "knowledge.",
+   "ps": "nˈɑləʤ .",
+   "file": "audio/w/knowledge.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "forget",
+   "pos": "v.",
+   "key": "forget",
+   "text": "forget.",
+   "ps": "fəɹɡˈɛt .",
+   "file": "audio/w/forget.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "at first",
+   "pos": "phr.",
+   "key": "at-first",
+   "text": "at first.",
+   "ps": "æt fˈɜɹst .",
+   "file": "audio/w/at-first.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "out of tune",
+   "pos": "phr.",
+   "key": "out-of-tune",
+   "text": "out of tune.",
+   "ps": "ˈWt ʌv tˈun .",
+   "file": "audio/w/out-of-tune.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "however",
+   "pos": "adv.",
+   "key": "however",
+   "text": "however.",
+   "ps": "hWˈɛvəɹ .",
+   "file": "audio/w/however.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "practice",
+   "pos": "v.",
+   "key": "practice",
+   "text": "practice.",
+   "ps": "pɹˈæktəs .",
+   "file": "audio/w/practice.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "win first prize",
+   "pos": "phr.",
+   "key": "win-first-prize",
+   "text": "win first prize.",
+   "ps": "wˈɪn fˈɜɹst pɹˈIz .",
+   "file": "audio/w/win-first-prize.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "proud",
+   "pos": "adj.",
+   "key": "proud",
+   "text": "proud.",
+   "ps": "pɹˈWd .",
+   "file": "audio/w/proud.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "at that moment",
+   "pos": "phr.",
+   "key": "at-that-moment",
+   "text": "at that moment.",
+   "ps": "æt ðˈæt mˈOmᵊnt .",
+   "file": "audio/w/at-that-moment.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "truly",
+   "pos": "adv.",
+   "key": "truly",
+   "text": "truly.",
+   "ps": "tɹˈuli .",
+   "file": "audio/w/truly.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "power",
+   "pos": "n.",
+   "key": "power",
+   "text": "power.",
+   "ps": "pˈWəɹ .",
+   "file": "audio/w/power.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "teamwork",
+   "pos": "n.",
+   "key": "teamwork",
+   "text": "teamwork.",
+   "ps": "tˈimwˌɜɹk .",
+   "file": "audio/w/teamwork.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "advice",
+   "pos": "n.",
+   "key": "advice",
+   "text": "advice.",
+   "ps": "ədvˈIs .",
+   "file": "audio/w/advice.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid to do sth.",
+   "pos": "phr.",
+   "key": "be-afraid-to-do-sth",
+   "text": "be afraid to do something.",
+   "ps": "bi əfɹˈAd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-afraid-to-do-sth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take exercise",
+   "pos": "phr.",
+   "key": "take-exercise",
+   "text": "take exercise.",
+   "ps": "tˈAk ˈɛksəɹsˌIz .",
+   "file": "audio/w/take-exercise.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "enjoy",
+   "pos": "v.",
+   "key": "enjoy",
+   "text": "enjoy.",
+   "ps": "ɪnʤˈY .",
+   "file": "audio/w/enjoy.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "come to an end",
+   "pos": "",
+   "key": "come-to-an-end",
+   "text": "come to an end.",
+   "ps": "kˈʌm tə ɐn ˈɛnd .",
+   "file": "audio/w/come-to-an-end.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "mean a lot to sb.",
+   "pos": "",
+   "key": "mean-a-lot-to-sb",
+   "text": "mean a lot to somebody.",
+   "ps": "mˈin ɐ lˈɑt tə sˈʌmbədi .",
+   "file": "audio/w/mean-a-lot-to-sb.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "gain knowledge",
+   "pos": "",
+   "key": "gain-knowledge",
+   "text": "gain knowledge.",
+   "ps": "ɡˈAn nˈɑləʤ .",
+   "file": "audio/w/gain-knowledge.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "competition",
+   "pos": "",
+   "key": "competition",
+   "text": "competition.",
+   "ps": "kˌɑmpətˈɪʃən .",
+   "file": "audio/w/competition.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "at first",
+   "pos": "",
+   "key": "at-first",
+   "text": "at first.",
+   "ps": "æt fˈɜɹst .",
+   "file": "audio/w/at-first.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "out of tune",
+   "pos": "",
+   "key": "out-of-tune",
+   "text": "out of tune.",
+   "ps": "ˈWt ʌv tˈun .",
+   "file": "audio/w/out-of-tune.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "practice",
+   "pos": "",
+   "key": "practice",
+   "text": "practice.",
+   "ps": "pɹˈæktəs .",
+   "file": "audio/w/practice.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "win first prize",
+   "pos": "",
+   "key": "win-first-prize",
+   "text": "win first prize.",
+   "ps": "wˈɪn fˈɜɹst pɹˈIz .",
+   "file": "audio/w/win-first-prize.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "proud",
+   "pos": "",
+   "key": "proud",
+   "text": "proud.",
+   "ps": "pɹˈWd .",
+   "file": "audio/w/proud.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "at that moment",
+   "pos": "",
+   "key": "at-that-moment",
+   "text": "at that moment.",
+   "ps": "æt ðˈæt mˈOmᵊnt .",
+   "file": "audio/w/at-that-moment.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "teamwork",
+   "pos": "",
+   "key": "teamwork",
+   "text": "teamwork.",
+   "ps": "tˈimwˌɜɹk .",
+   "file": "audio/w/teamwork.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "advice",
+   "pos": "",
+   "key": "advice",
+   "text": "advice.",
+   "ps": "ədvˈIs .",
+   "file": "audio/w/advice.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "be afraid to do sth.",
+   "pos": "",
+   "key": "be-afraid-to-do-sth",
+   "text": "be afraid to do something.",
+   "ps": "bi əfɹˈAd tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-afraid-to-do-sth.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "take exercise",
+   "pos": "",
+   "key": "take-exercise",
+   "text": "take exercise.",
+   "ps": "tˈAk ˈɛksəɹsˌIz .",
+   "file": "audio/w/take-exercise.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "gain knowledge",
+   "pos": "phr.",
+   "key": "gain-knowledge",
+   "text": "gain knowledge.",
+   "ps": "ɡˈAn nˈɑləʤ .",
+   "file": "audio/w/gain-knowledge.mp3"
+  },
+  {
+   "kind": "w",
+   "w": "the power of teamwork",
+   "pos": "phr.",
+   "key": "the-power-of-teamwork",
+   "text": "the power of teamwork.",
+   "ps": "ðə pˈWəɹ ʌv tˈimwˌɜɹk .",
+   "file": "audio/w/the-power-of-teamwork.mp3"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Taking Care of a Bird",
+   "key": "a88300b7",
+   "text": "Taking Care of a Bird.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/a88300b7.mp3",
+   "ps": "tˈAkɪŋ kˈɛɹ ʌv ɐ bˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Birds can be easy pets to look after.",
+   "key": "004fc192",
+   "text": "Birds can be easy pets to look after.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/004fc192.mp3",
+   "ps": "bˈɜɹdz kæn bi ˈizi pˈɛts tə lˈʊk ˈæftəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "They usually live in a cage and don't make lots of mess.",
+   "key": "bf63c9f4",
+   "text": "They usually live in a cage and don't make lots of mess.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/bf63c9f4.mp3",
+   "ps": "ðˌA jˈuʒəwəli lˈɪv ɪn ɐ kˈAʤ ænd dˈOnt mˌAk lˈɑts ʌv mˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "What Does a Bird Need?",
+   "key": "177f7637",
+   "text": "What Does a Bird Need?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/177f7637.mp3",
+   "ps": "wˌʌt dˈʌz ɐ bˈɜɹd nˈid ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "cage, food bowl, water bowl, perches (栖木), toys.",
+   "key": "44141be4",
+   "text": "cage, food bowl, water bowl, perches, toys.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/44141be4.mp3",
+   "ps": "kˈAʤ , fˈud bˈOl , wˈɔTəɹ bˈOl , pˈɜɹʧᵻz , tˈYz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "What to Remember About Keeping a Bird?",
+   "key": "ed3296d2",
+   "text": "What to Remember About Keeping a Bird?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ed3296d2.mp3",
+   "ps": "wˌʌt tə ɹəmˈɛmbəɹ əbˈWt kˈipɪŋ ɐ bˈɜɹd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Some birds do not need much to play with.",
+   "key": "072249d5",
+   "text": "Some birds do not need much to play with.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/072249d5.mp3",
+   "ps": "sˌʌm bˈɜɹdz dˈu nˌɑt nˈid mˈʌʧ tə plˈA wɪð ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Chickens will happily explore a garden or an outside space.",
+   "key": "32889c9c",
+   "text": "Chickens will happily explore a garden or an outside space.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/32889c9c.mp3",
+   "ps": "ʧˈɪkənz wɪl hˈæpəli ɪksplˈɔɹ ɐ ɡˈɑɹdən ɔɹ ɐn ˌWtsˈId spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Other birds need to be kept busy, such as parrots.",
+   "key": "f742301a",
+   "text": "Other birds need to be kept busy, such as parrots.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/f742301a.mp3",
+   "ps": "ˈʌðəɹ bˈɜɹdz nˈid tə bi kˈɛpt bˈɪzi , sˈʌʧ æz pˈɛɹəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "They need toys to play with and to chew (咀嚼) on.",
+   "key": "b8e08c9c",
+   "text": "They need toys to play with and to chew on.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/b8e08c9c.mp3",
+   "ps": "ðˌA nˈid tˈYz tə plˈA wɪð ænd tə ʧˈu ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "How to Keep a Bird Healthy?",
+   "key": "34c50c73",
+   "text": "How to Keep a Bird Healthy?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/34c50c73.mp3",
+   "ps": "hˌW tə kˈip ɐ bˈɜɹd hˈɛlθi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Birds like to be clean so their cage needs to be cleaned every day.",
+   "key": "cebc6c31",
+   "text": "Birds like to be clean so their cage needs to be cleaned every day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/cebc6c31.mp3",
+   "ps": "bˈɜɹdz lˈIk tə bi klˈin sˌO ðɛɹ kˈAʤ nˈidz tə bi klˈind ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "They need to eat different foods to stay healthy, such as seeds, nuts and fruit.",
+   "key": "c4e77bd1",
+   "text": "They need to eat different foods to stay healthy, such as seeds, nuts and fruit.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c4e77bd1.mp3",
+   "ps": "ðˌA nˈid tʊ ˈit dˈɪfəɹənt fˈudz tə stˈA hˈɛlθi , sˈʌʧ æz sˈidz , nˈʌts ænd fɹˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "A healthy bird should have bright eyes and shiny feathers.",
+   "key": "95c29ec5",
+   "text": "A healthy bird should have bright eyes and shiny feathers.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/95c29ec5.mp3",
+   "ps": "ɐ hˈɛlθi bˈɜɹd ʃˌʊd hæv bɹˈIt ˈIz ænd ʃˈIni fˈɛðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Every time the Chinese New Year holiday comes to a close, many people across China pack their bags and head out on a journey full of fresh hopes.",
+   "key": "e61c2115",
+   "text": "Every time the Chinese New Year holiday comes to a close, many people across China pack their bags and head out on a journey full of fresh hopes.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e61c2115.mp3",
+   "ps": "ˈɛvəɹi tˈIm ðə ʧˌInˈiz nˈu jˈɪɹ hˈɑlədˌA kˈʌmz tə ɐ klˈOs , mˈɛni pˈipᵊl əkɹˈɔs ʧˈInə pˈæk ðɛɹ bˈæɡz ænd hˈɛd ˈWt ˌɔn ɐ ʤˈɜɹni fˈʊl ʌv fɹˈɛʃ hˈOps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "In 2026, I chose to drive back to Beijing after the holiday, which provided me with the chance to join the yearly \"trunk (后备箱) -filling competition\" that took place at the end of the Spring Festival.",
+   "key": "c31c56ca",
+   "text": "In 2026, I chose to drive back to Beijing after the holiday, which provided me with the chance to join the yearly \"trunk -filling competition\" that took place at the end of the Spring Festival.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c31c56ca.mp3",
+   "ps": "ɪn twˈɛnti twˈɛnti sˈɪks , ˌI ʧˈOz tə dɹˈIv bˈæk tə bˌAʤˈɪŋ ˈæftəɹ ðə hˈɑlədˌA , wˌɪʧ pɹəvˈIdᵻd mˌi wɪð ðə ʧˈæns tə ʤˈYn ðə jˈɪɹli “ tɹˈʌŋk fˈɪlɪŋ kˌɑmpətˈɪʃən ” ðæt tˈʊk plˈAs æt ði ˈɛnd ʌv ðə spɹˈɪŋ fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "The night before I left, my parents were busy planning how to maximize the space in my car's trunk.",
+   "key": "4e55c7be",
+   "text": "The night before I left, my parents were busy planning how to maximize the space in my car's trunk.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/4e55c7be.mp3",
+   "ps": "ðə nˈIt bəfˈɔɹ ˌI lˈɛft , mI pˈɛɹᵊnts wɜɹ bˈɪzi plˈænɪŋ hˌW tə mˈæksəmˌIz ðə spˈAs ɪn mI kˈɑɹz tɹˈʌŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "They carefully chose and packed things they thought I would need or enjoy back in the city.",
+   "key": "7c4ac781",
+   "text": "They carefully chose and packed things they thought I would need or enjoy back in the city.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/7c4ac781.mp3",
+   "ps": "ðˌA kˈɛɹfᵊli ʧˈOz ænd pˈækt θˈɪŋz ðA θˈɔt ˌI wʊd nˈid ɔɹ ɪnʤˈY bˈæk ɪn ðə sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "From homemade dishes like meatballs prepared during the holiday to fresh vegetables and fruit from local farms, they filled every part of the trunk.",
+   "key": "9aaeb222",
+   "text": "From homemade dishes like meatballs prepared during the holiday to fresh vegetables and fruit from local farms, they filled every part of the trunk.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/9aaeb222.mp3",
+   "ps": "fɹˌʌm hˌOmmˈAd dˈɪʃᵻz lˈIk mˈitbˌɔlz pɹipˈɛɹd dˈʊɹɪŋ ðə hˈɑlədˌA tə fɹˈɛʃ vˈɛʤtəbəlz ænd fɹˈut fɹʌm lˈOkəl fˈɑɹmz , ðA fˈɪld ˈɛvəɹi pˈɑɹt ʌv ðə tɹˈʌŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "They even included some condiments (调味品) in the trunk, because they thought I couldn't easily buy them in Beijing.",
+   "key": "911aebfd",
+   "text": "They even included some condiments in the trunk, because they thought I couldn't easily buy them in Beijing.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/911aebfd.mp3",
+   "ps": "ðˌA ˈivən ɪnklˈudᵻd sˌʌm kˈɑndəmᵊnts ɪn ðə tɹˈʌŋk , bəkˈʌz ðA θˈɔt ˌI kˌʊdᵊnt ˈizᵊli bˈI ðˌɛm ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "On my return trip, almost every expressway (高速公路) service area was crowded with cars.",
+   "key": "8762fbda",
+   "text": "On my return trip, almost every expressway service area was crowded with cars.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/8762fbda.mp3",
+   "ps": "ˌɔn mI ɹətˈɜɹn tɹˈɪp , ˈɔlmOst ˈɛvəɹi ɪkspɹˈɛswˌA sˈɜɹvəs ˈɛɹiə wʌz kɹˈWdᵻd wɪð kˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "As drivers opened their trunks, the colourful bags inside caught my eye.",
+   "key": "913af2ae",
+   "text": "As drivers opened their trunks, the colourful bags inside caught my eye.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/913af2ae.mp3",
+   "ps": "ˌæz dɹˈIvəɹz ˈOpᵊnd ðɛɹ tɹˈʌŋks , ðə kˈʌləɹfᵊl bˈæɡz ɪnsˈId kˈɔt mI ˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "One driver, Xiaohao, who was returning to Tianjin, said his car was filled with all kinds of fresh vegetables grown by his family.",
+   "key": "52a6621e",
+   "text": "One driver, Xiaohao, who was returning to Tianjin, said his car was filled with all kinds of fresh vegetables grown by his family.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/52a6621e.mp3",
+   "ps": "wˈʌn dɹˈIvəɹ , ʃjˌWhˈW , hˌu wʌz ɹᵻtˈɜɹnɪŋ tə tjˌɛnʤˈɪn , sˈɛd hɪz kˈɑɹ wʌz fˈɪld wɪð ˈɔl kˈIndz ʌv fɹˈɛʃ vˈɛʤtəbəlz ɡɹˈOn bI hɪz fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "\"It's not that I can't buy them in the city. It's that this shows my family's love,\" he explained.",
+   "key": "c7c4f6b6",
+   "text": "\"It's not that I can't buy them in the city. It's that this shows my family's love,\" he explained.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c7c4f6b6.mp3",
+   "ps": "“ ˌɪts nˌɑt ðæt ˌI kˈænt bˈI ðˌɛm ɪn ðə sˈɪTi . ˌɪts ðæt ðɪs ʃˈOz mI fˈæmᵊliz lˈʌv , ” hi ɪksplˈAnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Later, while surfing the Internet, I found that many people were also joining the \"trunk-filling competition\" and sharing photos of their trunks.",
+   "key": "bd557936",
+   "text": "Later, while surfing the Internet, I found that many people were also joining the \"trunk-filling competition\" and sharing photos of their trunks.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/bd557936.mp3",
+   "ps": "lˈATəɹ , wˌIl sˈɜɹfɪŋ ði ˈɪntəɹnˌɛt , ˌI fˈWnd ðæt mˈɛni pˈipᵊl wɜɹ ˈɔlsO ʤˈYnɪŋ ðə “ tɹˌʌŋkfˈɪlɪŋ kˌɑmpətˈɪʃən ” ænd ʃˈɛɹɪŋ fˈOTOz ʌv ðɛɹ tɹˈʌŋks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "These trunks were mostly filled with local specialties and homemade foods.",
+   "key": "84080009",
+   "text": "These trunks were mostly filled with local specialties and homemade foods.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/84080009.mp3",
+   "ps": "ðˌiz tɹˈʌŋks wɜɹ mˈOstli fˈɪld wɪð lˈOkəl spˈɛʃᵊlTiz ænd hˌOmmˈAd fˈudz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Driving back with a trunk full of homemade foods, I couldn't help but feel a deep sense of thankfulness.",
+   "key": "a14fcd82",
+   "text": "Driving back with a trunk full of homemade foods, I couldn't help but feel a deep sense of thankfulness.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/a14fcd82.mp3",
+   "ps": "dɹˈIvɪŋ bˈæk wɪð ɐ tɹˈʌŋk fˈʊl ʌv hˌOmmˈAd fˈudz , ˌI kˌʊdᵊnt hˈɛlp bˌʌt fˈil ɐ dˈip sˈɛns ʌv θˈæŋkfəlnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "They were not just things—they were pieces of home, signs of love, and sources of comfort for the year ahead.",
+   "key": "df68d605",
+   "text": "They were not just things, they were pieces of home, signs of love, and sources of comfort for the year ahead.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/df68d605.mp3",
+   "ps": "ðˌA wɜɹ nˌɑt ʤˈʌst θˈɪŋz , ðA wɜɹ pˈisᵻz ʌv hˈOm , sˈInz ʌv lˈʌv , ænd sˈɔɹsᵻz ʌv kˈʌmfəɹt fɔɹ ðə jˈɪɹ əhˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "In today's world, where over 4 billion people own a smartphone, charging (充电) our phones has become part of our daily life — just like brushing your teeth or getting dressed in the morning.",
+   "key": "90782d09",
+   "text": "In today's world, where over 4 billion people own a smartphone, charging our phones has become part of our daily life, just like brushing your teeth or getting dressed in the morning.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/90782d09.mp3",
+   "ps": "ɪn tədˈAz wˈɜɹld , wˌɛɹ ˈOvəɹ fˈɔɹ bˈɪljən pˈipᵊl ˈOn ɐ smˈɑɹtfˌOn , ʧˈɑɹʤɪŋ ˌWəɹ fˈOnz hæz bəkˈʌm pˈɑɹt ʌv ˌWəɹ dˈAli lˈIf , ʤˈʌst lˈIk bɹˈʌʃɪŋ jʊɹ tˈiθ ɔɹ ɡˈɛTɪŋ dɹˈɛst ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But over time, batteries (电池) stop working well, and a phone that used to last all day may suddenly need charging all the time.",
+   "key": "eb1fd35e",
+   "text": "But over time, batteries stop working well, and a phone that used to last all day may suddenly need charging all the time.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/eb1fd35e.mp3",
+   "ps": "bˌʌt ˈOvəɹ tˈIm , bˈæTəɹiz stˈɑp wˈɜɹkɪŋ wˈɛl , ænd ɐ fˈOn ðæt jˈust tə lˈæst ˈɔl dˈA mˈA sˈʌdᵊnli nˈid ʧˈɑɹʤɪŋ ˈɔl ðə tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "The problem lies in how we charge our phones.",
+   "key": "ff31ec6c",
+   "text": "The problem lies in how we charge our phones.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ff31ec6c.mp3",
+   "ps": "ðə pɹˈɑbləm lˈIz ɪn hˌW wi ʧˈɑɹʤ ˌWəɹ fˈOnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Modern smartphones use lithium-ion (锂离子) batteries, which last for about 500 charges, or two to three years.",
+   "key": "5f5077a8",
+   "text": "Modern smartphones use lithium-ion batteries, which last for about 500 charges, or two to three years.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/5f5077a8.mp3",
+   "ps": "mˈɑdəɹn smˈɑɹtfˌOnz jˈuz lˈɪθiəmˌIən bˈæTəɹiz , wˌɪʧ lˈæst fɔɹ əbˈWt fˈIv hˈʌndɹəd ʧˈɑɹʤᵻz , ɔɹ tˈu tə θɹˈi jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Unfortunately, most smartphones don't have batteries that are easy to change.",
+   "key": "b411705d",
+   "text": "Unfortunately, most smartphones don't have batteries that are easy to change.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/b411705d.mp3",
+   "ps": "ˌʌnfˈɔɹʧᵊnətli , mˈOst smˈɑɹtfˌOnz dˈOnt hæv bˈæTəɹiz ðæt ɑɹ ˈizi tə ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "So when a battery starts failing, many people just buy a new phone, which creates waste.",
+   "key": "6a5abfc9",
+   "text": "So when a battery starts failing, many people just buy a new phone, which creates waste.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/6a5abfc9.mp3",
+   "ps": "sˌO wˌɛn ɐ bˈæTəɹi stˈɑɹts fˈAlɪŋ , mˈɛni pˈipᵊl ʤˈʌst bˈI ɐ nˈu fˈOn , wˌɪʧ kɹiˈAts wˈAst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "To help reduce the growing problem of electronic waste and cut down on unnecessary phone replacements, the European Union (EU) officially passed a groundbreaking law requiring all mobile phone companies to make phone batteries easily removable and simple for users to change by 2027.",
+   "key": "bc2ef202",
+   "text": "To help reduce the growing problem of electronic waste and cut down on unnecessary phone replacements, the European Union (EU) officially passed a groundbreaking law requiring all mobile phone companies to make phone batteries easily removable and simple for users to change by 2027.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/bc2ef202.mp3",
+   "ps": "tə hˈɛlp ɹədˈus ðə ɡɹˈOɪŋ pɹˈɑbləm ʌv əlˌɛktɹˈɑnɪk wˈAst ænd kˈʌt dˌWn ˌɔn ˌʌnnˈɛsəsˌɛɹi fˈOn ɹəplˈAsmᵊnts , ðə jˌʊɹəpˈiən jˈunjən ( ˌijˈu ) əfˈɪʃəli pˈæst ɐ ɡɹˈWndbɹˌAkɪŋ lˈɔ ɹəkwˈIəɹɪŋ ˈɔl mˈObᵊl fˈOn kˈʌmpᵊniz tə mˌAk fˈOn bˈæTəɹiz ˈizᵊli ɹəmˈuvəbᵊl ænd sˈɪmpəl fɔɹ jˈuzəɹz tə ʧˈAnʤ bI twˈɛnti twˈɛnti sˈɛvən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But what can be done until then to keep your phone's battery healthy?",
+   "key": "07d2e72a",
+   "text": "But what can be done until then to keep your phone's battery healthy?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/07d2e72a.mp3",
+   "ps": "bˌʌt wˌʌt kæn bi dˈʌn ˌʌntˈɪl ðˈɛn tə kˈip jʊɹ fˈOnz bˈæTəɹi hˈɛlθi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "One big mistake is always charging your phone to 100%.",
+   "key": "ae7bdd47",
+   "text": "One big mistake is always charging your phone to 100%.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ae7bdd47.mp3",
+   "ps": "wˈʌn bˈɪɡ məstˈAk ɪz ˈɔlwˌAz ʧˈɑɹʤɪŋ jʊɹ fˈOn tə wˈʌn hˈʌndɹəd pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Keeping it charged at 100% strains (损耗) the battery and makes it wear out faster.",
+   "key": "f6275589",
+   "text": "Keeping it charged at 100% strains the battery and makes it wear out faster.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/f6275589.mp3",
+   "ps": "kˈipɪŋ ɪt ʧˈɑɹʤd æt wˈʌn hˈʌndɹəd pəɹsˈɛnt stɹˈAnz ðə bˈæTəɹi ænd mˌAks ɪt wˈɛɹ ˈWt fˈæstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Instead, try to keep the battery between 20% and 80%.",
+   "key": "90850a09",
+   "text": "Instead, try to keep the battery between 20% and 80%.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/90850a09.mp3",
+   "ps": "ɪnstˈɛd , tɹˈI tə kˈip ðə bˈæTəɹi bətwˈin twˈɛnti pəɹsˈɛnt ænd ˈATi pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Letting a phone get too hot can also harm the battery.",
+   "key": "2e15818f",
+   "text": "Letting a phone get too hot can also harm the battery.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/2e15818f.mp3",
+   "ps": "lˈɛTɪŋ ɐ fˈOn ɡɛt tˈu hˈɑt kæn ˈɔlsO hˈɑɹm ðə bˈæTəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "And using your phone while charging makes it heat up, which wears out the battery faster.",
+   "key": "1b1b0e98",
+   "text": "And using your phone while charging makes it heat up, which wears out the battery faster.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1b1b0e98.mp3",
+   "ps": "ˌænd jˈuzɪŋ jʊɹ fˈOn wˌIl ʧˈɑɹʤɪŋ mˌAks ɪt hˈit ˌʌp , wˌɪʧ wˈɛɹz ˈWt ðə bˈæTəɹi fˈæstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "If you're charging your phone while you sleep, keep it on a hard, cool surface — not under a quilt — to stop it from overheating.",
+   "key": "c4dad338",
+   "text": "If you're charging your phone while you sleep, keep it on a hard, cool surface, not under a quilt, to stop it from overheating.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c4dad338.mp3",
+   "ps": "ˌɪf jʊɹ ʧˈɑɹʤɪŋ jʊɹ fˈOn wˌIl ju slˈip , kˈip ɪt ˌɔn ɐ hˈɑɹd , kˈul sˈɜɹfəs , nˌɑt ˈʌndəɹ ɐ kwˈɪlt , tə stˈɑp ɪt fɹʌm ˌOvəɹhˈiTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Experts also strongly warn that you shouldn't use cheap chargers, because they are usually poorly made and may easily overheat your phone, even causing safety risks.",
+   "key": "4b02744d",
+   "text": "Experts also strongly warn that you shouldn't use cheap chargers, because they are usually poorly made and may easily overheat your phone, even causing safety risks.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/4b02744d.mp3",
+   "ps": "ˈɛkspˌɜɹts ˈɔlsO stɹˈɔŋli wˈɔɹn ðæt ju ʃˈʊdᵊnt jˈuz ʧˈip ʧˈɑɹʤəɹz , bəkˈʌz ðA ɑɹ jˈuʒəwəli pˈʊɹli mˌAd ænd mˈA ˈizᵊli ˈOvəɹhˌit jʊɹ fˈOn , ˈivən kˈɔzɪŋ sˈAfti ɹˈɪsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Therefore, it's always best to use the charger that came with the phone when you need to charge it.",
+   "key": "1361d45b",
+   "text": "Therefore, it's always best to use the charger that came with the phone when you need to charge it.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1361d45b.mp3",
+   "ps": "ðˈɛɹfˌɔɹ , ɪts ˈɔlwˌAz bˈɛst tə jˈuz ðə ʧˈɑɹʤəɹ ðæt kˈAm wɪð ðə fˈOn wˌɛn ju nˈid tə ʧˈɑɹʤ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Small changes in how you charge your phone can make a big difference, helping your battery last longer, and reducing waste.",
+   "key": "58910c7c",
+   "text": "Small changes in how you charge your phone can make a big difference, helping your battery last longer, and reducing waste.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/58910c7c.mp3",
+   "ps": "smˈɔl ʧˈAnʤᵻz ɪn hˌW ju ʧˈɑɹʤ jʊɹ fˈOn kæn mˌAk ɐ bˈɪɡ dˈɪfəɹəns , hˈɛlpɪŋ jʊɹ bˈæTəɹi lˈæst lˈɔŋɡəɹ , ænd ɹᵻdˈusɪŋ wˈAst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "As we all know, the \"electric three-wheeler\" is quite popular in the countryside.",
+   "key": "1df9270e",
+   "text": "As we all know, the \"electric three-wheeler\" is quite popular in the countryside.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1df9270e.mp3",
+   "ps": "ˌæz wi ˈɔl nˈO , ði “ əlˈɛktɹɪk θɹˌihwˈiləɹ ” ɪz kwˈIt pˈɑpjələɹ ɪn ðə kˈʌntɹisˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Although it looks vulgar (庸俗的), it's cheap indeed with good quality.",
+   "key": "a2475c09",
+   "text": "Although it looks vulgar, it's cheap indeed with good quality.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/a2475c09.mp3",
+   "ps": "ɔlðˈO ɪt lˈʊks vˈʌlɡəɹ , ɪts ʧˈip ɪndˈid wɪð ɡˈʊd kwˈɑləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "It has been said that life without an \"electric three-wheeler\" ride on a winding road is not beautiful enough.",
+   "key": "e646e9cd",
+   "text": "It has been said that life without an \"electric three-wheeler\" ride on a winding road is not beautiful enough.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e646e9cd.mp3",
+   "ps": "ˌɪt hæz bɪn sˈɛd ðæt lˈIf wɪðˈWt ɐn “ əlˈɛktɹɪk θɹˌihwˈiləɹ ” ɹˈId ˌɔn ɐ wˈIndɪŋ ɹˈOd ɪz nˌɑt bjˈuTəfəl ɪnˈʌf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Not long ago, it even became popular in other countries.",
+   "key": "0c1492d1",
+   "text": "Not long ago, it even became popular in other countries.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/0c1492d1.mp3",
+   "ps": "nˌɑt lˈɔŋ əɡˈO , ɪt ˈivən bəkˈAm pˈɑpjələɹ ɪn ˈʌðəɹ kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Last December, a video blogger named \"@Bobo in the US\" ordered an \"electric three-wheeler\" from China.",
+   "key": "00cb4db6",
+   "text": "Last December, a video blogger named \"@Bobo in the US\" ordered an \"electric three-wheeler\" from China.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/00cb4db6.mp3",
+   "ps": "lˈæst disˈɛmbəɹ , ɐ vˈɪdiO blˈɑɡəɹ nˈAmd “ æt bˈObO ɪn ðə jˌuˈɛs ” ˈɔɹdəɹd ɐn “ əlˈɛktɹɪk θɹˌihwˈiləɹ ” fɹʌm ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "It took two months for it to cross the ocean and finally reach the United States, where it was given by the blogger to her father-in-law.",
+   "key": "38f3258a",
+   "text": "It took two months for it to cross the ocean and finally reach the United States, where it was given by the blogger to her father-in-law.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/38f3258a.mp3",
+   "ps": "ˌɪt tˈʊk tˈu mˈʌnθs fɔɹ ɪt tə kɹˈɔs ði ˈOʃən ænd fˈInᵊli ɹˈiʧ ðə junˈITᵻd stˈAts , wˌɛɹ ɪt wʌz ɡˈɪvən bI ðə blˈɑɡəɹ tə hɜɹ fˈɑðəɹənlˌɔ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "It seems that the wind of \"backing up, please pay attention\" is finally blowing on the American land.",
+   "key": "2b64b746",
+   "text": "It seems that the wind of \"backing up, please pay attention\" is finally blowing on the American land.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/2b64b746.mp3",
+   "ps": "ˌɪt sˈimz ðæt ðə wˈɪnd ʌv “ bˈækɪŋ ˌʌp , plˈiz pˈA ətˈɛnʧən ” ɪz fˈInᵊli blˈOɪŋ ˌɔn ði əmˈɛɹəkᵊn lˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Many people asked the blogger's father for the link (链接) to buy it, and it has become such a matchless object.",
+   "key": "ff528560",
+   "text": "Many people asked the blogger's father for the link to buy it, and it has become such a matchless object.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ff528560.mp3",
+   "ps": "mˈɛni pˈipᵊl ˈæskt ðə blˈɑɡəɹz fˈɑðəɹ fɔɹ ðə lˈɪŋk tə bˈI ɪt , ænd ɪt hæz bəkˈʌm sˈʌʧ ɐ mˈæʧləs ˈɑbʤəkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Out of expectation, the price of such an \"electric three-wheeler\" skyrocketed when it arrived in the US.",
+   "key": "2a1be843",
+   "text": "Out of expectation, the price of such an \"electric three-wheeler\" skyrocketed when it arrived in the US.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/2a1be843.mp3",
+   "ps": "ˈWt ʌv ˌɛkspˌɛktˈAʃən , ðə pɹˈIs ʌv sˈʌʧ ɐn “ əlˈɛktɹɪk θɹˌihwˈiləɹ ” skˈIɹˌɑkəTᵻd wˌɛn ɪt əɹˈIvd ɪn ðə jˌuˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "One surprising thing is that the \"electric three-wheeler\" actually went abroad a few years ago, but it was restricted from entering the cities mainly because it \"could not get a license plate reasonably\".",
+   "key": "12a481ee",
+   "text": "One surprising thing is that the \"electric three-wheeler\" actually went abroad a few years ago, but it was restricted from entering the cities mainly because it \"could not get a license plate reasonably\".",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/12a481ee.mp3",
+   "ps": "wˈʌn səɹpɹˈIzɪŋ θˈɪŋ ɪz ðæt ði “ əlˈɛktɹɪk θɹˌihwˈiləɹ ” ˈækʧəwəli wˈɛnt əbɹˈɔd ɐ fjˈu jˈɪɹz əɡˈO , bˌʌt ɪt wʌz ɹəstɹˈɪktᵻd fɹʌm ˈɛntəɹɪŋ ðə sˈɪTiz mˈAnli bəkˈʌz ɪt “ kʊd nˌɑt ɡɛt ɐ lˈIsᵊns plˈAt ɹˈizənəbli ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "But it didn't stop the foreigners from buying them.",
+   "key": "8fdd43d0",
+   "text": "But it didn't stop the foreigners from buying them.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/8fdd43d0.mp3",
+   "ps": "bˌʌt ɪt dˈɪdᵊnt stˈɑp ðə fˈɔɹənəɹz fɹʌm bˈIɪŋ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Short videos help foreigners enjoy its charm (魅力), but its rapid sales growth abroad doesn't only depend on short videos.",
+   "key": "cdfbdf98",
+   "text": "Short videos help foreigners enjoy its charm, but its rapid sales growth abroad doesn't only depend on short videos.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/cdfbdf98.mp3",
+   "ps": "ʃˈɔɹt vˈɪdiOz hˈɛlp fˈɔɹənəɹz ɪnʤˈY ɪts ʧˈɑɹm , bˌʌt ɪts ɹˈæpəd sˈAlz ɡɹˈOθ əbɹˈɔd dˈʌzᵊnt ˈOnli dəpˈɛnd ˌɔn ʃˈɔɹt vˈɪdiOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "There are some practical factors (因素).",
+   "key": "aff228dc",
+   "text": "There are some practical factors.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/aff228dc.mp3",
+   "ps": "ðˌɛɹ ɑɹ sˌʌm pɹˈæktəkᵊl fˈæktəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "First, the culture of pickup truck is quite strong in the US.",
+   "key": "5caa155b",
+   "text": "First, the culture of pickup truck is quite strong in the US.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/5caa155b.mp3",
+   "ps": "fˈɜɹst , ðə kˈʌlʧəɹ ʌv pˈɪkˌʌp tɹˈʌk ɪz kwˈIt stɹˈɔŋ ɪn ðə jˌuˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Americans find electric three-wheelers far more cost-effective than expensive pickup trucks.",
+   "key": "c439b7df",
+   "text": "Americans find electric three-wheelers far more cost-effective than expensive pickup trucks.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c439b7df.mp3",
+   "ps": "əmˈɛɹəkᵊnz fˈInd əlˈɛktɹɪk θɹˌihwˈiləɹz fˈɑɹ mˈɔɹ kˌɔstəfˈɛktɪv ðən ɪkspˈɛnsɪv pˈɪkˌʌp tɹˈʌks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Second, its small size allows easy travel on narrow European city roads and saves parking time.",
+   "key": "505545cc",
+   "text": "Second, its small size allows easy travel on narrow European city roads and saves parking time.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/505545cc.mp3",
+   "ps": "sˈɛkənd , ɪts smˈɔl sˈIz əlˈWz ˈizi tɹˈævᵊl ˌɔn nˈɛɹO jˌʊɹəpˈiən sˈɪTi ɹˈOdz ænd sˈAvz pˈɑɹkɪŋ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Third, the development of international online shopping lays a foundation for it to shine abroad.",
+   "key": "08df9fbe",
+   "text": "Third, the development of international online shopping lays a foundation for it to shine abroad.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/08df9fbe.mp3",
+   "ps": "θˈɜɹd , ðə dəvˈɛləpmənt ʌv ˌɪntəɹnˈæʃᵊnəl ˌɑnlˈIn ʃˈɑpɪŋ lˈAz ɐ fWndˈAʃən fɔɹ ɪt tə ʃˈIn əbɹˈɔd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Therefore, the reason why the \"electric three-wheeler\" is popular abroad is that it meets the needs of the local people.",
+   "key": "83478b83",
+   "text": "Therefore, the reason why the \"electric three-wheeler\" is popular abroad is that it meets the needs of the local people.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/83478b83.mp3",
+   "ps": "ðˈɛɹfˌɔɹ , ðə ɹˈizᵊn wˌI ði “ əlˈɛktɹɪk θɹˌihwˈiləɹ ” ɪz pˈɑpjələɹ əbɹˈɔd ɪz ðæt ɪt mˈits ðə nˈidz ʌv ðə lˈOkəl pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Although it still has some problems, it makes us full of confidence in \"made in China\" products.",
+   "key": "5c5b4c2e",
+   "text": "Although it still has some problems, it makes us full of confidence in \"made in China\" products.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/5c5b4c2e.mp3",
+   "ps": "ɔlðˈO ɪt stˈɪl hæz sˌʌm pɹˈɑbləmz , ɪt mˌAks ˌʌs fˈʊl ʌv kˈɑnfədᵊns ɪn “ mˌAd ɪn ʧˈInə ” pɹˈɑdˌʌkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "We look forward to more \"made in China\" products stepping out of the country, and into the world.",
+   "key": "bc447d28",
+   "text": "We look forward to more \"made in China\" products stepping out of the country, and into the world.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/bc447d28.mp3",
+   "ps": "wˌi lˈʊk fˈɔɹwəɹd tə mˈɔɹ “ mˌAd ɪn ʧˈInə ” pɹˈɑdˌʌkts stˈɛpɪŋ ˈWt ʌv ðə kˈʌntɹi , ænd ˈɪntu ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Everyone wants to look great in pictures, but it can sometimes be a little hard to know what will make you look your best.",
+   "key": "5c923200",
+   "text": "Everyone wants to look great in pictures, but it can sometimes be a little hard to know what will make you look your best.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/5c923200.mp3",
+   "ps": "ˈɛvɹiwən wˈɑnts tə lˈʊk ɡɹˈAt ɪn pˈɪkʧəɹz , bˌʌt ɪt kæn sˈʌmtˌImz bi ɐ lˈɪTᵊl hˈɑɹd tə nˈO wˌʌt wɪl mˌAk ju lˈʊk jʊɹ bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Luckily, there are a few quick tricks that can help you feel more confident in any photo.",
+   "key": "dae9b857",
+   "text": "Luckily, there are a few quick tricks that can help you feel more confident in any photo.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/dae9b857.mp3",
+   "ps": "lˈʌkəli , ðɛɹ ɑɹ ɐ fjˈu kwˈɪk tɹˈɪks ðæt kæn hˈɛlp ju fˈil mˈɔɹ kˈɑnfədᵊnt ɪn ˈɛni fˈOTO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Posing for professional photos.",
+   "key": "c6a48332",
+   "text": "Posing for professional photos.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c6a48332.mp3",
+   "ps": "pˈOzɪŋ fɔɹ pɹəfˈɛʃᵊnəl fˈOTOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "When you're taking a professional headshot or a photo where you need to look serious, try to sit or stand so your face is turned toward the brightest light in the room.",
+   "key": "e44082fc",
+   "text": "When you're taking a professional headshot or a photo where you need to look serious, try to sit or stand so your face is turned toward the brightest light in the room.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e44082fc.mp3",
+   "ps": "wˌɛn jʊɹ tˈAkɪŋ ɐ pɹəfˈɛʃᵊnəl hˈɛdʃˌɑt ɔɹ ɐ fˈOTO wˌɛɹ ju nˈid tə lˈʊk sˈɪɹiəs , tɹˈI tə sˈɪt ɔɹ stˈænd sˌO jʊɹ fˈAs ɪz tˈɜɹnd tˈɔɹd ðə bɹˈITᵻst lˈIt ɪn ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "That way, there won't be any shadows obscuring (遮掩) your face in the finished photo.",
+   "key": "965b6f2c",
+   "text": "That way, there won't be any shadows obscuring your face in the finished photo.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/965b6f2c.mp3",
+   "ps": "ðˈæt wˈA , ðɛɹ wOnt bi ˈɛni ʃˈædOz əbskjˈʊɹɪŋ jʊɹ fˈAs ɪn ðə fˈɪnəʃt fˈOTO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Take several deep breaths to relax.",
+   "key": "f6f313e0",
+   "text": "Take several deep breaths to relax.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/f6f313e0.mp3",
+   "ps": "tˈAk sˈɛvəɹəl dˈip bɹˈɛθs tə ɹəlˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "If you feel nervous in front of the camera, that's going to show in your photos.",
+   "key": "1ed586ca",
+   "text": "If you feel nervous in front of the camera, that's going to show in your photos.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1ed586ca.mp3",
+   "ps": "ˌɪf ju fˈil nˈɜɹvəs ɪn fɹˈʌnt ʌv ðə kˈæməɹə , ðˈæts ɡˈOɪŋ tə ʃˈO ɪn jʊɹ fˈOTOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Looking great in selfies (自拍)",
+   "key": "e1dbb825",
+   "text": "Looking great in selfies.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e1dbb825.mp3",
+   "ps": "lˈʊkɪŋ ɡɹˈAt ɪn sˈɛlfiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Hold the camera lightly above your eye level.",
+   "key": "3da7e7fa",
+   "text": "Hold the camera lightly above your eye level.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/3da7e7fa.mp3",
+   "ps": "hˈOld ðə kˈæməɹə lˈItli əbˈʌv jʊɹ ˈI lˈɛvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Then, look up into the camera, and lift your eyebrows lightly.",
+   "key": "9735d6a8",
+   "text": "Then, look up into the camera, and lift your eyebrows lightly.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/9735d6a8.mp3",
+   "ps": "ðˈɛn , lˈʊk ˌʌp ˈɪntu ðə kˈæməɹə , ænd lˈɪft jʊɹ ˈIbɹˌWz lˈItli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "That will give you a wide-eyed, fresh look that's picture-perfect.",
+   "key": "02d113fa",
+   "text": "That will give you a wide-eyed, fresh look that's picture-perfect.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/02d113fa.mp3",
+   "ps": "ðˈæt wɪl ɡˈɪv ju ɐ wˈIdˌId , fɹˈɛʃ lˈʊk ðæts pˌɪkʧəɹpˈɜɹfɪkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Look for interesting backgrounds to include in your selfies.",
+   "key": "f78ad0ae",
+   "text": "Look for interesting backgrounds to include in your selfies.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/f78ad0ae.mp3",
+   "ps": "lˈʊk fɔɹ ˈɪntɹəstɪŋ bˈækɡɹˌWndz tʊ ɪnklˈud ɪn jʊɹ sˈɛlfiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Don't just recreate the same shoot all the time.",
+   "key": "40bfc1fb",
+   "text": "Don't just recreate the same shoot all the time.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/40bfc1fb.mp3",
+   "ps": "dˈOnt ʤˈʌst ɹˌikɹiˈAt ðə sˈAm ʃˈut ˈɔl ðə tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Instead, take selfies in a wide variety of different places, and try to include at least a little of the background in the frame (镜头).",
+   "key": "776adaf5",
+   "text": "Instead, take selfies in a wide variety of different places, and try to include at least a little of the background in the frame.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/776adaf5.mp3",
+   "ps": "ɪnstˈɛd , tˈAk sˈɛlfiz ɪn ɐ wˈId vəɹˈIəTi ʌv dˈɪfəɹənt plˈAsᵻz , ænd tɹˈI tʊ ɪnklˈud æt lˈist ɐ lˈɪTᵊl ʌv ðə bˈækɡɹˌWnd ɪn ðə fɹˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "That way, every selfie will offer something new to the viewer—and it's a great way to keep record of your favorite experiences, too!",
+   "key": "60ab2220",
+   "text": "That way, every selfie will offer something new to the viewer, and it's a great way to keep record of your favorite experiences, too!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/60ab2220.mp3",
+   "ps": "ðˈæt wˈA , ˈɛvəɹi sˈɛlfi wɪl ˈɔfəɹ sˈʌmθˌɪŋ nˈu tə ðə vjˈuəɹ , ænd ɪts ɐ ɡɹˈAt wˈA tə kˈip ɹˈɛkəɹd ʌv jʊɹ fˈAvəɹət ɪkspˈɪɹiənsᵻz , tˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Shooting outdoors",
+   "key": "e5fb9fa5",
+   "text": "Shooting outdoors.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e5fb9fa5.mp3",
+   "ps": "ʃˈuTɪŋ ˌWtdˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "When you're taking pictures outside, it gives you a unique chance to incorporate (融合) the natural world into your shoot.",
+   "key": "d1555dcc",
+   "text": "When you're taking pictures outside, it gives you a unique chance to incorporate the natural world into your shoot.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/d1555dcc.mp3",
+   "ps": "wˌɛn jʊɹ tˈAkɪŋ pˈɪkʧəɹz ˌWtsˈId , ɪt ɡˈɪvz ju ɐ jˌunˈik ʧˈæns tʊ ɪnkˈɔɹpəɹˌAt ðə nˈæʧəɹᵊl wˈɜɹld ˈɪntu jʊɹ ʃˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Try taking a picture where you are smelling a beautiful flower or climbing up on a nearby large rock.",
+   "key": "f23b8949",
+   "text": "Try taking a picture where you are smelling a beautiful flower or climbing up on a nearby large rock.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/f23b8949.mp3",
+   "ps": "tɹˈI tˈAkɪŋ ɐ pˈɪkʧəɹ wˌɛɹ ju ɑɹ smˈɛlɪŋ ɐ bjˈuTəfəl flˈWəɹ ɔɹ klˈImɪŋ ˌʌp ˌɔn ɐ nˈɪɹbˌI lˈɑɹʤ ɹˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Remember to always keep an eye on your safety.",
+   "key": "e55bb731",
+   "text": "Remember to always keep an eye on your safety.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e55bb731.mp3",
+   "ps": "ɹəmˈɛmbəɹ tʊ ˈɔlwˌAz kˈip ɐn ˈI ˌɔn jʊɹ sˈAfti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Try big, bold (大胆的) poses to make the most of the space.",
+   "key": "20251023",
+   "text": "Try big, bold poses to make the most of the space.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/20251023.mp3",
+   "ps": "tɹˈI bˈɪɡ , bˈOld pˈOzᵻz tə mˌAk ðə mˈOst ʌv ðə spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "You can run, jump, throw your arms up in the air, and interact with the world around you.",
+   "key": "3dae9af0",
+   "text": "You can run, jump, throw your arms up in the air, and interact with the world around you.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/3dae9af0.mp3",
+   "ps": "jˌu kæn ɹˈʌn , ʤˈʌmp , θɹˈO jʊɹ ˈɑɹmz ˌʌp ɪn ði ˈɛɹ , ænd ˌɪntəɹˈækt wɪð ðə wˈɜɹld əɹˈWnd ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Get out and explore what inspires you during your photo shoot.",
+   "key": "55ce36f2",
+   "text": "Get out and explore what inspires you during your photo shoot.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/55ce36f2.mp3",
+   "ps": "ɡˌɛt ˈWt ænd ɪksplˈɔɹ wˌʌt ɪnspˈIəɹz ju dˈʊɹɪŋ jʊɹ fˈOTO ʃˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Mr Li: Good morning! Welcome to our art school.",
+   "key": "ed646727",
+   "text": "Mr Li: Good morning! Welcome to our art school.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ed646727.mp3",
+   "ps": "mˈɪstəɹ lˈi : ɡˈʊd mˈɔɹnɪŋ ! wˈɛlkəm tʊ ˌWəɹ ˈɑɹt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Linda: Good morning! I want to join your evening art class.",
+   "key": "e4124809",
+   "text": "Linda: Good morning! I want to join your evening art class.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e4124809.mp3",
+   "ps": "lˌindˈɑ : ɡˈʊd mˈɔɹnɪŋ ! ˌI wˈɑnt tə ʤˈYn jʊɹ ˈivnɪŋ ˈɑɹt klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Mr Li: Great! Which do you want to take?",
+   "key": "110ac2f7",
+   "text": "Mr Li: Great! Which do you want to take?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/110ac2f7.mp3",
+   "ps": "mˈɪstəɹ lˈi : ɡɹˈAt ! wˌɪʧ dˈu ju wˈɑnt tə tˈAk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Linda: The Chinese painting class. I really love Chinese painting.",
+   "key": "c249f822",
+   "text": "Linda: The Chinese painting class. I really love Chinese painting.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c249f822.mp3",
+   "ps": "lˌindˈɑ : ðə ʧˌInˈiz pˈAntɪŋ klˈæs . ˌI ɹˈiᵊli lˈʌv ʧˌInˈiz pˈAntɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Mr Li: Yeah. Many foreigners like Chinese painting. Now let's fill in the form.",
+   "key": "68a3f777",
+   "text": "Mr Li: Yeah. Many foreigners like Chinese painting. Now let's fill in the form.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/68a3f777.mp3",
+   "ps": "mˈɪstəɹ lˈi : jˈɛə . mˈɛni fˈɔɹənəɹz lˈIk ʧˌInˈiz pˈAntɪŋ . nˈW lˈɛts fˈɪl ɪn ðə fˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Linda: OK. My name is Linda Green.",
+   "key": "b38582f1",
+   "text": "Linda: OK. My name is Linda Green.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/b38582f1.mp3",
+   "ps": "lˌindˈɑ : ˌOkˈA . mˌI nˈAm ɪz lˌindˈɑ ɡɹˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Mr Li: Where are you from?",
+   "key": "4b737eaa",
+   "text": "Mr Li: Where are you from?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/4b737eaa.mp3",
+   "ps": "mˈɪstəɹ lˈi : wˌɛɹ ɑɹ ju fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Linda: I'm from America, but I work and live in China now.",
+   "key": "3b2c0230",
+   "text": "Linda: I'm from America, but I work and live in China now.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/3b2c0230.mp3",
+   "ps": "lˌindˈɑ : ˌIm fɹʌm əmˈɛɹəkə , bˌʌt ˌI wˈɜɹk ænd lˈɪv ɪn ʧˈInə nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Mr Li: That's nice. Can you tell me your address?",
+   "key": "116f515b",
+   "text": "Mr Li: That's nice. Can you tell me your address?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/116f515b.mp3",
+   "ps": "mˈɪstəɹ lˈi : ðˈæts nˈIs . kˌæn ju tˈɛl mˌi jʊɹ ədɹˈɛs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Linda: Sure. It's 58 Chang'an Road.",
+   "key": "e88495fb",
+   "text": "Linda: Sure. It's 58 Chang'an Road.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e88495fb.mp3",
+   "ps": "lˌindˈɑ : ʃˈʊɹ . ˌɪts fˈɪfti ˈAt ʧˌɑŋˈɑn ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Mr Li: So, your telephone number?",
+   "key": "d6635244",
+   "text": "Mr Li: So, your telephone number?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/d6635244.mp3",
+   "ps": "mˈɪstəɹ lˈi : sˌO , jʊɹ tˈɛləfˌOn nˈʌmbəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Linda: It's 6254-9957.",
+   "key": "308c4f0e",
+   "text": "Linda: It's 6254-9957.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/308c4f0e.mp3",
+   "ps": "lˌindˈɑ : ˌɪts sˌɪksti tˌu fˌɪfti fˌɔɹnˈIndi nˈIn fˈɪfti sˈɛvən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Mr Li: Thank you. Now let me tell you more about the course.",
+   "key": "eb9b1d2b",
+   "text": "Mr Li: Thank you. Now let me tell you more about the course.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/eb9b1d2b.mp3",
+   "ps": "mˈɪstəɹ lˈi : θˈæŋk ju . nˈW lˈɛt mˌi tˈɛl ju mˈɔɹ əbˈWt ðə kˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It was Saturday that day.",
+   "key": "5c26a7cb",
+   "text": "It was Saturday that day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/5c26a7cb.mp3",
+   "ps": "ˌɪt wʌz sˈæTəɹdˌA ðˈæt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Luke was wearing his basketball clothes, waiting in the chair for his chance to play—but until last week, nobody asked him to play.",
+   "key": "a96b7334",
+   "text": "Luke was wearing his basketball clothes, waiting in the chair for his chance to play, but until last week, nobody asked him to play.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/a96b7334.mp3",
+   "ps": "lˌukˈʌ wʌz wˈɛɹɪŋ hɪz bˈæskətbˌɔl klˈOðz , wˈATɪŋ ɪn ðə ʧˈɛɹ fɔɹ hɪz ʧˈæns tə plˈA , bˌʌt ˌʌntˈɪl lˈæst wˈik , nˈObˌɑdi ˈæskt hˌɪm tə plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Although the 18-year-old student does well in playing basketball, his coach wouldn't like to bring Luke into play.",
+   "key": "6681a9ce",
+   "text": "Although the 18-year-old student does well in playing basketball, his coach wouldn't like to bring Luke into play.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/6681a9ce.mp3",
+   "ps": "ɔlðˈO ði ˌAtˈin jˈɪɹ ˈOld stˈudᵊnt dˈʌz wˈɛl ɪn plˈAɪŋ bˈæskətbˌɔl , hɪz kˈOʧ wˈʊdᵊnt lˈIk tə bɹˈɪŋ lˌukˈʌ ˈɪntu plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He was afraid that Luke would get hurt.",
+   "key": "d07fff6a",
+   "text": "He was afraid that Luke would get hurt.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/d07fff6a.mp3",
+   "ps": "hˌi wʌz əfɹˈAd ðæt lˌukˈʌ wʊd ɡɛt hˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "This is because it's kind of difficult for Luke to see thing—even when he wears glasses.",
+   "key": "1ec2716a",
+   "text": "This is because it's kind of difficult for Luke to see thing, even when he wears glasses.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1ec2716a.mp3",
+   "ps": "ðˌɪs ɪz bəkˈʌz ɪts kˈInd ʌv dˈɪfəkəlt fɔɹ lˌukˈʌ tə sˈi θˈɪŋ , ˈivən wˌɛn hi wˈɛɹz ɡlˈæsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "His mother said that he was born with cerebral palsy (大脑性麻痹).",
+   "key": "6a953906",
+   "text": "His mother said that he was born with cerebral palsy.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/6a953906.mp3",
+   "ps": "hˌɪz mˈʌðəɹ sˈɛd ðæt hi wʌz bˈɔɹn wɪð səɹˈibɹəl pˈɔlzi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Although he tries his best to look at the basketball hoop (圈) by focusing on the right corner of his glasses, it is not easy for him to do it well.",
+   "key": "9062ead1",
+   "text": "Although he tries his best to look at the basketball hoop by focusing on the right corner of his glasses, it is not easy for him to do it well.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/9062ead1.mp3",
+   "ps": "ɔlðˈO hi tɹˈIz hɪz bˈɛst tə lˈʊk æt ðə bˈæskətbˌɔl hˈup bI fˈOkəsɪŋ ˌɔn ðə ɹˈIt kˈɔɹnəɹ ʌv hɪz ɡlˈæsᵻz , ɪt ɪz nˌɑt ˈizi fɔɹ hˌɪm tə dˈu ɪt wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "On the high school's Senior Night last week, Luke's coach finally called him to play during the final minute of the game.",
+   "key": "b0e1ce1b",
+   "text": "On the high school's Senior Night last week, Luke's coach finally called him to play during the final minute of the game.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/b0e1ce1b.mp3",
+   "ps": "ˌɔn ðə hˈI skˈulz sˈinjəɹ nˈIt lˈæst wˈik , lˈuks kˈOʧ fˈInᵊli kˈɔld hˌɪm tə plˈA dˈʊɹɪŋ ðə fˈInᵊl mˈɪnət ʌv ðə ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "With the watchers already standing to give him a warm welcome, Luke got into position as he was cheered up by the crowd.",
+   "key": "92f20ced",
+   "text": "With the watchers already standing to give him a warm welcome, Luke got into position as he was cheered up by the crowd.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/92f20ced.mp3",
+   "ps": "wˌɪð ðə wˈɑʧəɹz ˌɔlɹˈɛdi stˈændɪŋ tə ɡˈɪv hˌɪm ɐ wˈɔɹm wˈɛlkəm , lˌukˈʌ ɡɑt ˈɪntu pəzˈɪʃən æz hi wʌz ʧˈɪɹd ˌʌp bI ðə kɹˈWd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"I want to get him in. It was Senior Night.\" the head coach told reporters,",
+   "key": "4c3a0324",
+   "text": "\"I want to get him in. It was Senior Night.\" the head coach told reporters.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/4c3a0324.mp3",
+   "ps": "“ ˌI wˈɑnt tə ɡɛt hˌɪm ˈɪn . ˌɪt wʌz sˈinjəɹ nˈIt . ” ðə hˈɛd kˈOʧ tˈOld ɹəpˈɔɹTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"If there was a chance for him, I would want to take advantage of it.",
+   "key": "bb12eea6",
+   "text": "\"If there was a chance for him, I would want to take advantage of it.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/bb12eea6.mp3",
+   "ps": "“ ˌɪf ðɛɹ wʌz ɐ ʧˈæns fɔɹ hˌɪm , ˌI wʊd wˈɑnt tə tˈAk ədvˈæntɪʤ ʌv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "All the players were for it, too.\"",
+   "key": "fb0972b4",
+   "text": "All the players were for it, too.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/fb0972b4.mp3",
+   "ps": "ˈɔl ðə plˈAəɹz wɜɹ fɔɹ ɪt , tˈu . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Once the game was back in play, one of Luke's teammates passed him the ball.",
+   "key": "da0b3bf3",
+   "text": "Once the game was back in play, one of Luke's teammates passed him the ball.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/da0b3bf3.mp3",
+   "ps": "wˈʌns ðə ɡˈAm wʌz bˈæk ɪn plˈA , wˈʌn ʌv lˈuks tˈimmˌAts pˈæst hˌɪm ðə bˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Though he had been practicing shooting hoops since he was in the third grade, this was the first time he had ever taken a shot for his high school basketball team.",
+   "key": "d46399a8",
+   "text": "Though he had been practicing shooting hoops since he was in the third grade, this was the first time he had ever taken a shot for his high school basketball team.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/d46399a8.mp3",
+   "ps": "ðˌO hi hæd bɪn pɹˈæktəsɪŋ ʃˈuTɪŋ hˈups sˈɪns hi wʌz ɪn ðə θˈɜɹd ɡɹˈAd , ðɪs wʌz ðə fˈɜɹst tˈIm hi hæd ˈɛvəɹ tˈAkən ɐ ʃˈɑt fɔɹ hɪz hˈI skˈul bˈæskətbˌɔl tˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "As the watchers waited, Luke shot the ball.",
+   "key": "cc016c78",
+   "text": "As the watchers waited, Luke shot the ball.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/cc016c78.mp3",
+   "ps": "ˌæz ðə wˈɑʧəɹz wˈATᵻd , lˌukˈʌ ʃˈɑt ðə bˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It went straight through the net, hardly touching the rim (边缘)—and the watchers shouted in wild cheers.",
+   "key": "d4303c64",
+   "text": "It went straight through the net, hardly touching the rim, and the watchers shouted in wild cheers.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/d4303c64.mp3",
+   "ps": "ˌɪt wˈɛnt stɹˈAt θɹu ðə nˈɛt , hˈɑɹdli tˈʌʧɪŋ ðə ɹˈɪm , ænd ðə wˈɑʧəɹz ʃˈWTᵻd ɪn wˈIld ʧˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"This whole gym was calling my name,\" Luke told the news reporters.",
+   "key": "ebf19fa9",
+   "text": "\"This whole gym was calling my name,\" Luke told the news reporters.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ebf19fa9.mp3",
+   "ps": "“ ðˌɪs hˈOl ʤˈɪm wʌz kˈɔlɪŋ mI nˈAm , ” lˌukˈʌ tˈOld ðə nˈuz ɹəpˈɔɹTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"The whole crowd was jumping.",
+   "key": "1f835b83",
+   "text": "\"The whole crowd was jumping.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1f835b83.mp3",
+   "ps": "“ ðə hˈOl kɹˈWd wʌz ʤˈʌmpɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "They were going crazy.",
+   "key": "cb92e5ab",
+   "text": "They were going crazy.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/cb92e5ab.mp3",
+   "ps": "ðˌA wɜɹ ɡˈOɪŋ kɹˈAzi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It was like I were a little kid again.\"",
+   "key": "6b582ba1",
+   "text": "It was like I were a little kid again.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/6b582ba1.mp3",
+   "ps": "ˌɪt wʌz lˈIk ˌI wɜɹ ɐ lˈɪTᵊl kˈɪd əɡˈɛn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Every morning, 53-year-old Chen Ming walks 15 kilometres along the Yangtze River.",
+   "key": "1abd3d36",
+   "text": "Every morning, 53-year-old Chen Ming walks 15 kilometres along the Yangtze River.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1abd3d36.mp3",
+   "ps": "ˈɛvəɹi mˈɔɹnɪŋ , fˈɪfti θɹˈi jˈɪɹ ˈOld ʧˈən mˈiŋ wˈɔks fˌɪftˈin kəlˈɑməTəɹz əlˈɔŋ ðə jˈɑŋktsi ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "As he does so, he often stops to talk to the people picnicking beside the water or to watch the birds catch fish in the river's clear water.",
+   "key": "0b89415b",
+   "text": "As he does so, he often stops to talk to the people picnicking beside the water or to watch the birds catch fish in the river's clear water.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/0b89415b.mp3",
+   "ps": "ˌæz hi dˈʌz sˌO , hi ˈɔfᵊn stˈɑps tə tˈɔk tə ðə pˈipᵊl pˈɪknˌɪkɪŋ bəsˈId ðə wˈɔTəɹ ɔɹ tə wˈɑʧ ðə bˈɜɹdz kˈɛʧ fˈɪʃ ɪn ðə ɹˈɪvəɹz klˈɪɹ wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "While one might think that he is just out for exercise, he is actually working.",
+   "key": "8199219b",
+   "text": "While one might think that he is just out for exercise, he is actually working.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/8199219b.mp3",
+   "ps": "wˌIl wˈʌn mˌIt θˈɪŋk ðæt hi ɪz ʤˈʌst ˈWt fɔɹ ˈɛksəɹsˌIz , hi ɪz ˈækʧəwəli wˈɜɹkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Mr Chen is a \"Guardian of the River\".",
+   "key": "06342abc",
+   "text": "Mr Chen is a \"Guardian of the River\".",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/06342abc.mp3",
+   "ps": "mˈɪstəɹ ʧˈən ɪz ɐ “ ɡˈɑɹdiən ʌv ðə ɹˈɪvəɹ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "His job is to walk along the river and make sure that no one is fishing in it or polluting it.",
+   "key": "fde734d6",
+   "text": "His job is to walk along the river and make sure that no one is fishing in it or polluting it.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/fde734d6.mp3",
+   "ps": "hˌɪz ʤˈɑb ɪz tə wˈɔk əlˈɔŋ ðə ɹˈɪvəɹ ænd mˌAk ʃˈʊɹ ðæt nˈO wˈʌn ɪz fˈɪʃɪŋ ɪn ɪt ɔɹ pəlˈuTɪŋ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Mr Chen was not a \"Guardian of the River\" before.",
+   "key": "1fd4a5a5",
+   "text": "Mr Chen was not a \"Guardian of the River\" before.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1fd4a5a5.mp3",
+   "ps": "mˈɪstəɹ ʧˈən wʌz nˌɑt ɐ “ ɡˈɑɹdiən ʌv ðə ɹˈɪvəɹ ” bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "He grew up on the banks of the Yangtze River and used to be a fisherman, like his father.",
+   "key": "6fe97f1c",
+   "text": "He grew up on the banks of the Yangtze River and used to be a fisherman, like his father.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/6fe97f1c.mp3",
+   "ps": "hˌi ɡɹˈu ˌʌp ˌɔn ðə bˈæŋks ʌv ðə jˈɑŋktsi ɹˈɪvəɹ ænd jˈust tə bi ɐ fˈɪʃəɹmən , lˈIk hɪz fˈɑðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Back then, parts of the river were smelly and yellow because of the waste from factories and homes.",
+   "key": "d7584ce4",
+   "text": "Back then, parts of the river were smelly and yellow because of the waste from factories and homes.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/d7584ce4.mp3",
+   "ps": "bˈæk ðˈɛn , pˈɑɹts ʌv ðə ɹˈɪvəɹ wɜɹ smˈɛli ænd jˈɛlO bəkˈʌz ʌv ðə wˈAst fɹʌm fˈæktəɹiz ænd hˈOmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Fishermen were also catching too many fish.",
+   "key": "7843cbc6",
+   "text": "Fishermen were also catching too many fish.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/7843cbc6.mp3",
+   "ps": "fˈɪʃəɹmˌɛn wɜɹ ˈɔlsO kˈæʧɪŋ tˈu mˈɛni fˈɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "As a result, the number of fish and plants in the river was dropping quickly.",
+   "key": "202d4f6b",
+   "text": "As a result, the number of fish and plants in the river was dropping quickly.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/202d4f6b.mp3",
+   "ps": "ˌæz ɐ ɹəzˈʌlt , ðə nˈʌmbəɹ ʌv fˈɪʃ ænd plˈænts ɪn ðə ɹˈɪvəɹ wʌz dɹˈɑpɪŋ kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "The government took action to deal with the problem before it was too late.",
+   "key": "f3a112a2",
+   "text": "The government took action to deal with the problem before it was too late.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/f3a112a2.mp3",
+   "ps": "ðə ɡˈʌvəɹnmənt tˈʊk ˈækʃən tə dˈil wɪð ðə pɹˈɑbləm bəfˈɔɹ ɪt wʌz tˈu lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "New waste centres were built to clean the wastewater before it went into the river.",
+   "key": "7d62796d",
+   "text": "New waste centres were built to clean the wastewater before it went into the river.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/7d62796d.mp3",
+   "ps": "nˈu wˈAst sˈɛntəɹz wɜɹ bˈɪlt tə klˈin ðə wˈAstwɔTəɹ bəfˈɔɹ ɪt wˈɛnt ˈɪntu ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Laws were made to stop new factories from being built near the river.",
+   "key": "792e92cf",
+   "text": "Laws were made to stop new factories from being built near the river.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/792e92cf.mp3",
+   "ps": "lˈɔz wɜɹ mˌAd tə stˈɑp nˈu fˈæktəɹiz fɹʌm bˈiɪŋ bˈɪlt nˌɪɹ ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Boats were sent out to clean up the rubbish.",
+   "key": "e2c424ba",
+   "text": "Boats were sent out to clean up the rubbish.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e2c424ba.mp3",
+   "ps": "bˈOts wɜɹ sˈɛnt ˈWt tə klˈin ˌʌp ðə ɹˈʌbɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Finally, fishing was banned in the Yangtze River for 10 years from 2020.",
+   "key": "f5a509b7",
+   "text": "Finally, fishing was banned in the Yangtze River for 10 years from 2020.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/f5a509b7.mp3",
+   "ps": "fˈInᵊli , fˈɪʃɪŋ wʌz bˈænd ɪn ðə jˈɑŋktsi ɹˈɪvəɹ fɔɹ tˈɛn jˈɪɹz fɹʌm twˈɛnti twˈɛnti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Mr Chen and other fishermen were given new jobs as guardians to protect the river.",
+   "key": "cc2ff3db",
+   "text": "Mr Chen and other fishermen were given new jobs as guardians to protect the river.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/cc2ff3db.mp3",
+   "ps": "mˈɪstəɹ ʧˈən ænd ˈʌðəɹ fˈɪʃəɹmˌɛn wɜɹ ɡˈɪvən nˈu ʤˈɑbz æz ɡˈɑɹdiənz tə pɹətˈɛkt ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "My junior high school life is coming to an end.",
+   "key": "07378302",
+   "text": "My junior high school life is coming to an end.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/07378302.mp3",
+   "ps": "mˌI ʤˈunjəɹ hˈI skˈul lˈIf ɪz kˈʌmɪŋ tə ɐn ˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "These three years have meant a lot to me.",
+   "key": "bdcf5d74",
+   "text": "These three years have meant a lot to me.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/bdcf5d74.mp3",
+   "ps": "ðˌiz θɹˈi jˈɪɹz hæv mˈɛnt ɐ lˈɑt tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I have not only gained knowledge but also grown more confident.",
+   "key": "ca9207d1",
+   "text": "I have not only gained knowledge but also grown more confident.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ca9207d1.mp3",
+   "ps": "ˌI hæv nˌɑt ˈOnli ɡˈAnd nˈɑləʤ bˌʌt ˈɔlsO ɡɹˈOn mˈɔɹ kˈɑnfədᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "One thing I will never forget is the singing competition in Grade 8.",
+   "key": "efbe79ce",
+   "text": "One thing I will never forget is the singing competition in Grade 8.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/efbe79ce.mp3",
+   "ps": "wˈʌn θˈɪŋ ˌI wɪl nˈɛvəɹ fəɹɡˈɛt ɪz ðə sˈɪŋɪŋ kˌɑmpətˈɪʃən ɪn ɡɹˈAd ˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "At first, our class often sang out of tune.",
+   "key": "667798f4",
+   "text": "At first, our class often sang out of tune.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/667798f4.mp3",
+   "ps": "ˌæt fˈɜɹst , ˌWəɹ klˈæs ˈɔfᵊn sˈæŋ ˈWt ʌv tˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "However, we practiced together after school every day and finally won first prize.",
+   "key": "ac2b9cd7",
+   "text": "However, we practiced together after school every day and finally won first prize.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ac2b9cd7.mp3",
+   "ps": "hWˈɛvəɹ , wi pɹˈæktəst təɡˈɛðəɹ ˈæftəɹ skˈul ˈɛvəɹi dˈA ænd fˈInᵊli wˈʌn fˈɜɹst pɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I felt so proud.",
+   "key": "790f25bb",
+   "text": "I felt so proud.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/790f25bb.mp3",
+   "ps": "ˌI fˈɛlt sˌO pɹˈWd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "At that moment, I truly understood the power of teamwork.",
+   "key": "810be39e",
+   "text": "At that moment, I truly understood the power of teamwork.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/810be39e.mp3",
+   "ps": "ˌæt ðˈæt mˈOmᵊnt , ˌI tɹˈuli ˌʌndəɹstˈʊd ðə pˈWəɹ ʌv tˈimwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Here is some advice for younger students.",
+   "key": "0dcd6543",
+   "text": "Here is some advice for younger students.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/0dcd6543.mp3",
+   "ps": "hˈɪɹ ɪz sˌʌm ədvˈIs fɔɹ jˈʌŋɡəɹ stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Never be afraid to ask questions in class.",
+   "key": "ca355c65",
+   "text": "Never be afraid to ask questions in class.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ca355c65.mp3",
+   "ps": "nˈɛvəɹ bi əfɹˈAd tʊ ˈæsk kwˈɛsʧᵊnz ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Also, take exercise every day and enjoy your school life!",
+   "key": "5287f73a",
+   "text": "Also, take exercise every day and enjoy your school life!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/5287f73a.mp3",
+   "ps": "ˈɔlsO , tˈAk ˈɛksəɹsˌIz ˈɛvəɹi dˈA ænd ɪnʤˈY jʊɹ skˈul lˈIf !"
+  }
+ ]
+}
