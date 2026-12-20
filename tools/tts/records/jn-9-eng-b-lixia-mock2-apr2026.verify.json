@@ -1,0 +1,2891 @@
+[
+ {
+  "kind": "w",
+  "key": "relative",
+  "text": "relative.",
+  "asr": "Next word, relative.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "be-short-of",
+  "text": "be short of.",
+  "asr": "Next word. Be short of.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "drop-out-of-school",
+  "text": "drop out of school.",
+  "asr": "Next word, drop out of school.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "animal-doctor",
+  "text": "animal doctor.",
+  "asr": "Next word, animal doctor.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "lend",
+  "text": "lend.",
+  "asr": "Next word, lend.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "warm-hearted",
+  "text": "warm-hearted.",
+  "asr": "Next word, warm hearted.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "e-dictionary",
+  "text": "e-dictionary.",
+  "asr": "Next word, eDictionary.",
+  "wer": 1.0,
+  "dur": 0.93,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "come-in",
+  "text": "come in.",
+  "asr": "Next word, come in.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "stylish",
+  "text": "stylish.",
+  "asr": "Next word, stylish.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "gram",
+  "text": "gram.",
+  "asr": "Next word, gram.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "lightweight",
+  "text": "lightweight.",
+  "asr": "Next word. Lightweight.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "just-right",
+  "text": "just right.",
+  "asr": "Next word. Just write.",
+  "wer": 0.5,
+  "dur": 0.73,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "service-life",
+  "text": "service life.",
+  "asr": "Next word, service life.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "translate",
+  "text": "translate.",
+  "asr": "Next word. Translate.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "pronounce",
+  "text": "pronounce.",
+  "asr": "Next word, pronounce.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "storage",
+  "text": "storage.",
+  "asr": "Next word, storage.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "protective",
+  "text": "protective.",
+  "asr": "Next word, protective.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "required",
+  "text": "required.",
+  "asr": "Next word, required.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "overcharge_v",
+  "text": "overcharge.",
+  "asr": "Next word, overcharge.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "take-apart",
+  "text": "take apart.",
+  "asr": "Next word. Take a part.",
+  "wer": 1.0,
+  "dur": 0.81,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "hotline",
+  "text": "hotline.",
+  "asr": "Next word. Hotline.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "protective-cover",
+  "text": "protective cover.",
+  "asr": "Next word, protective cover.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "direct-sunlight",
+  "text": "direct sunlight.",
+  "asr": "Next word, direct sunlight.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "overcharge",
+  "text": "overcharge.",
+  "asr": "Next word, overcharge.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "once-upon-a-time",
+  "text": "once upon a time.",
+  "asr": "Next word, once upon a time.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "run-through",
+  "text": "run through.",
+  "asr": "Next word, run through.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "well",
+  "text": "well.",
+  "asr": "Next word, well.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2616
+ },
+ {
+  "kind": "w",
+  "key": "bank",
+  "text": "bank.",
+  "asr": "Next word, bank.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "make-fun-of",
+  "text": "make fun of.",
+  "asr": "Next word, make fun of.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "drought",
+  "text": "drought.",
+  "asr": "Next word, drought.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2880
+ },
+ {
+  "kind": "w",
+  "key": "brightly",
+  "text": "brightly.",
+  "asr": "Next word. Brightly.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "dry-up",
+  "text": "dry up.",
+  "asr": "Next word, dry up.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "bed",
+  "text": "bed.",
+  "asr": "Next word, bed.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 2592
+ },
+ {
+  "kind": "w",
+  "key": "from-far-and-wide",
+  "text": "from far and wide.",
+  "asr": "Next word, from far and wide.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "yard",
+  "text": "yard.",
+  "asr": "Next word, yard.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "do-one-s-best",
+  "text": "do one's best.",
+  "asr": "Next word. Do one's best.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "in-crowd",
+  "text": "in-crowd.",
+  "asr": "Next word, in crowd.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "does-have",
+  "text": "does have.",
+  "asr": "Next word, does have.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "be-seen-as",
+  "text": "be seen as.",
+  "asr": "Next word. Be seen as.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "attractive",
+  "text": "attractive.",
+  "asr": "Next word. Attractive.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "coolness",
+  "text": "coolness.",
+  "asr": "Next word, coolness.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "go-back",
+  "text": "go back.",
+  "asr": "Next word. Go back.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "effortless",
+  "text": "effortless.",
+  "asr": "Next word. Effortless.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "graceful",
+  "text": "graceful.",
+  "asr": "Next word, graceful.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "pose",
+  "text": "pose.",
+  "asr": "Next word. Pose.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "be-all-about",
+  "text": "be all about.",
+  "asr": "Next word. Be all about.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "perfect_v",
+  "text": "perfect.",
+  "asr": "Next word, perfect.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "go-in-and-out-of-fashion",
+  "text": "go in and out of fashion.",
+  "asr": "Next word, go in and out of fashion.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6792
+ },
+ {
+  "kind": "w",
+  "key": "staying-power",
+  "text": "staying power.",
+  "asr": "Next word, staying power.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "fashionable",
+  "text": "fashionable.",
+  "asr": "Next word, fashionable.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "african-american",
+  "text": "African-American.",
+  "asr": "Next word, African-American.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "jazz",
+  "text": "jazz.",
+  "asr": "Next word, jazz.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "controlled",
+  "text": "controlled.",
+  "asr": "Next word, controlled.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "perfume",
+  "text": "perfume.",
+  "asr": "Next word, perfume.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "across-cultures",
+  "text": "across cultures.",
+  "asr": "Next word, across cultures.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "universal",
+  "text": "universal.",
+  "asr": "Next word, universal.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "break-rules",
+  "text": "break rules.",
+  "asr": "Next word, break rules.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "trend",
+  "text": "trend.",
+  "asr": "Next word, trend.",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "social-position",
+  "text": "social position.",
+  "asr": "Next word, social position.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5928
+ },
+ {
+  "kind": "w",
+  "key": "over-tourism",
+  "text": "over-tourism.",
+  "asr": "Next word, over tourism.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "take-steps",
+  "text": "take steps.",
+  "asr": "Next word. Take steps.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "visa",
+  "text": "visa.",
+  "asr": "Next word, visa.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "economy",
+  "text": "economy.",
+  "asr": "Next word, economy.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "trillion",
+  "text": "trillion.",
+  "asr": "Next word. Trillion.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "worldwide",
+  "text": "worldwide.",
+  "asr": "Next word, worldwide.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "for-this-reason",
+  "text": "for this reason.",
+  "asr": "Next word, for this reason.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "least",
+  "text": "least.",
+  "asr": "Next word. Least.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "populated",
+  "text": "populated.",
+  "asr": "Next word, populated.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "unusual",
+  "text": "unusual.",
+  "asr": "Next word. Unusual.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "spend-money-on-doing-sth",
+  "text": "spend money on doing something.",
+  "asr": "Next word, spend money on doing something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 7992
+ },
+ {
+  "kind": "w",
+  "key": "facility",
+  "text": "facility.",
+  "asr": "Next word, facility.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "national-park",
+  "text": "national park.",
+  "asr": "Next word, National Park.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "the-middle-east",
+  "text": "the Middle East.",
+  "asr": "Next word, the Middle East.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "safari-park",
+  "text": "safari park.",
+  "asr": "Next word, Safari Park.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "private",
+  "text": "private.",
+  "asr": "Next word. Private.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "green-tourism",
+  "text": "green tourism.",
+  "asr": "Next word, green tourism.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "reserve",
+  "text": "reserve.",
+  "asr": "Next word, reserve.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "community-based",
+  "text": "community-based.",
+  "asr": "Next word, community-based.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "rise",
+  "text": "rise.",
+  "asr": "Next word, rise.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "nature-reserve",
+  "text": "nature reserve.",
+  "asr": "Next word, nature reserve.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "the-milky-way",
+  "text": "the Milky Way.",
+  "asr": "Next word, the Milky Way.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "airline",
+  "text": "airline.",
+  "asr": "Next word, airline.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "first-time",
+  "text": "first-time.",
+  "asr": "Next word, first time.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "adventure",
+  "text": "adventure.",
+  "asr": "Next word, adventure.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "in-conclusion",
+  "text": "in conclusion.",
+  "asr": "Next word, in conclusion.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "environmentally-friendly",
+  "text": "environmentally friendly.",
+  "asr": "Next word, environmentally friendly.",
+  "wer": 0.0,
+  "dur": 1.45,
+  "bytes": 7728
+ },
+ {
+  "kind": "w",
+  "key": "relax-visa-rules",
+  "text": "relax visa rules.",
+  "asr": "Next word, relax visa rules.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6888
+ },
+ {
+  "kind": "w",
+  "key": "least-populated",
+  "text": "least populated.",
+  "asr": "Next word, least populated.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "run-away-from",
+  "text": "run away from.",
+  "asr": "Next word, run away from.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "straight-a-s",
+  "text": "straight A's.",
+  "asr": "Next word, straight A's.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "star",
+  "text": "star.",
+  "asr": "Next word, star.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "present_v",
+  "text": "present.",
+  "asr": "Next word. Present.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "go-for",
+  "text": "go for.",
+  "asr": "Next word. Go for it.",
+  "wer": 0.5,
+  "dur": 0.64,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "excellence",
+  "text": "excellence.",
+  "asr": "Next word, excellence.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "all-or-nothing",
+  "text": "all-or-nothing.",
+  "asr": "Next word, all or nothing.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "loser",
+  "text": "loser.",
+  "asr": "Next word, loser.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "level",
+  "text": "level.",
+  "asr": "Next word, level.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "nervousness",
+  "text": "nervousness.",
+  "asr": "Next word. Nervousness.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "put-off",
+  "text": "put off.",
+  "asr": "Next word, put off.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "would-rather-than",
+  "text": "would rather something than.",
+  "asr": "Next word, would rather something than...",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 7128
+ },
+ {
+  "kind": "w",
+  "key": "imperfection",
+  "text": "imperfection.",
+  "asr": "Next word, imperfection.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "cycle",
+  "text": "cycle.",
+  "asr": "Next word, cycle.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "avoidance",
+  "text": "avoidance.",
+  "asr": "Next word, avoidance.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "paper",
+  "text": "paper.",
+  "asr": "Next word, paper.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "confidence",
+  "text": "confidence.",
+  "asr": "Next word, confidence.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "self-confidence",
+  "text": "self-confidence.",
+  "asr": "Next word, self-confidence.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6432
+ },
+ {
+  "kind": "w",
+  "key": "get-out-of",
+  "text": "get out of.",
+  "asr": "Next word, get out of.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "trouble",
+  "text": "trouble.",
+  "asr": "Next word, trouble.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "treat-as",
+  "text": "treat something as something.",
+  "asr": "Next word, treat something as something.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
+  "key": "go-for-excellence",
+  "text": "go for excellence.",
+  "asr": "Next word, go for excellence.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "book-club",
+  "text": "book club.",
+  "asr": "Next word, book club.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "i-got-it",
+  "text": "I got it.",
+  "asr": "Next word. I got it.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "in-front-of",
+  "text": "in front of.",
+  "asr": "Next word. In front of.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "don-t-have-to",
+  "text": "don't have to.",
+  "asr": "Next word. Don't have to.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "think-of-as",
+  "text": "think of something as something.",
+  "asr": "Next word, think of something as something.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "relaxing",
+  "text": "relaxing.",
+  "asr": "Next word, relaxing.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "take-turns-doing",
+  "text": "take turns doing.",
+  "asr": "Next word. Take turns doing.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "page",
+  "text": "page.",
+  "asr": "Next word. Page.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "take-one-s-time",
+  "text": "take one's time.",
+  "asr": "Next word. Take one's time.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "take-your-time",
+  "text": "Take your time.",
+  "asr": "Next word, take your time.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "law-school",
+  "text": "law school.",
+  "asr": "Next word, law school.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "life-changing",
+  "text": "life-changing.",
+  "asr": "Next word, life changing.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "fiction",
+  "text": "fiction.",
+  "asr": "Next word, fiction.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "make-efforts-to-do-sth",
+  "text": "make efforts to do something.",
+  "asr": "Next word, make efforts to do something.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 8280
+ },
+ {
+  "kind": "w",
+  "key": "make-up-one-s-mind",
+  "text": "make up one's mind.",
+  "asr": "Next word, make up one's mind.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "resolution",
+  "text": "resolution.",
+  "asr": "Next word, resolution.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "hold-sb-to-sth",
+  "text": "hold somebody to something.",
+  "asr": "Next word, hold somebody to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "lunchtime",
+  "text": "lunchtime.",
+  "asr": "Next word, lunchtime.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "lie-down",
+  "text": "lie down.",
+  "asr": "Next word, lie down.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "refresh_v",
+  "text": "refresh.",
+  "asr": "Next word, refresh.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "full-time",
+  "text": "full-time.",
+  "asr": "Next word, full-time.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "short-story",
+  "text": "short story.",
+  "asr": "Next word, short story.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "be-disappointed-with",
+  "text": "be disappointed with.",
+  "asr": "Next word, be disappointed with.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6096
+ },
+ {
+  "kind": "w",
+  "key": "put-away",
+  "text": "put away.",
+  "asr": "Next word. Put away.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "drawer",
+  "text": "drawer.",
+  "asr": "Next word. Drawer.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2928
+ },
+ {
+  "kind": "w",
+  "key": "go-on-to-do",
+  "text": "go on to do.",
+  "asr": "Next word, go on a do.",
+  "wer": 0.25,
+  "dur": 0.77,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "typical",
+  "text": "typical.",
+  "asr": "Next word, typical.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "in-reality",
+  "text": "in reality.",
+  "asr": "Next word, in reality.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "come-out",
+  "text": "come out.",
+  "asr": "Next word. Come out.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "make-efforts-to-do",
+  "text": "make efforts to do.",
+  "asr": "Next word, make efforts to do.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6432
+ },
+ {
+  "kind": "w",
+  "key": "would-like-to-do-sth",
+  "text": "would like to do something.",
+  "asr": "Next word would like to do something.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6408
+ },
+ {
+  "kind": "w",
+  "key": "ask-for",
+  "text": "ask for.",
+  "asr": "Next word, ask for.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "description",
+  "text": "description.",
+  "asr": "Next word. Description.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "self-introduction",
+  "text": "self-introduction.",
+  "asr": "Next word, self-introduction.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6024
+ },
+ {
+  "kind": "w",
+  "key": "the-clearer-the-better",
+  "text": "the clearer ..., the better.",
+  "asr": "Next word. The clearer, the better.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "role-playing",
+  "text": "role-playing.",
+  "asr": "Next word, role-playing.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "work-well",
+  "text": "work well.",
+  "asr": "Next word, work well.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "brainstorm",
+  "text": "brainstorm.",
+  "asr": "Next word, brainstorm.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "be-polite-to",
+  "text": "be polite to.",
+  "asr": "Next word, be polite too.",
+  "wer": 0.333,
+  "dur": 0.93,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "all-in-all",
+  "text": "all in all.",
+  "asr": "Next word, all in all.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "ask-about",
+  "text": "ask about.",
+  "asr": "Next word, ask about.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "benefit-from",
+  "text": "benefit from.",
+  "asr": "Next word, benefit from.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4512
+ },
+ {
+  "kind": "w",
+  "key": "gain-experience",
+  "text": "gain experience.",
+  "asr": "Next word, gain experience.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "force-sb-to-do",
+  "text": "force somebody to do.",
+  "asr": "Next word, force somebody to do.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6384
+ },
+ {
+  "kind": "w",
+  "key": "feel-soft",
+  "text": "feel soft.",
+  "asr": "Next word, feel soft.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "bought",
+  "text": "bought.",
+  "asr": "Next word, bot.",
+  "wer": 1.0,
+  "dur": 0.58,
+  "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "flower",
+  "text": "flower.",
+  "asr": "Next word, flower.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "read-stories-to-children",
+  "text": "read stories to children.",
+  "asr": "Next word, read stories to children.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7608
+ },
+ {
+  "kind": "w",
+  "key": "be-used-to-do",
+  "text": "be used to do.",
+  "asr": "Next word. Be used to do.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4296
+ },
+ {
+  "kind": "w",
+  "key": "sweep-the-floor",
+  "text": "sweep the floor.",
+  "asr": "Next word, sweep the floor.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "fix-repair-mend",
+  "text": "fix.",
+  "asr": "Next word. Fix.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "family-values",
+  "text": "family values.",
+  "asr": "Next word, family values.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5976
+ },
+ {
+  "kind": "w",
+  "key": "pass-down",
+  "text": "pass down.",
+  "asr": "Next word, pass down.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4344
+ },
+ {
+  "kind": "w",
+  "key": "by-accident",
+  "text": "by accident.",
+  "asr": "Next word, by accident.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "afraid",
+  "text": "afraid.",
+  "asr": "Next word, afraid.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "blame-sth-on-sb",
+  "text": "blame something on somebody.",
+  "asr": "Next word, blame something on somebody.",
+  "wer": 0.0,
+  "dur": 1.43,
+  "bytes": 7656
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-the-truth",
+  "text": "tell somebody the truth.",
+  "asr": "Next word, tell somebody the truth.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "praise-sb-for-sth",
+  "text": "praise somebody for something.",
+  "asr": "Next word, praise somebody for something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7728
+ },
+ {
+  "kind": "w",
+  "key": "be-honest-with-sb",
+  "text": "be honest with somebody.",
+  "asr": "Next word, be honest with somebody.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6984
+ },
+ {
+  "kind": "w",
+  "key": "root",
+  "text": "root.",
+  "asr": "Next word, root.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "the-root-of",
+  "text": "the root of.",
+  "asr": "Next word, the root of.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4152
+ },
+ {
+  "kind": "s",
+  "key": "2196eddd",
+  "text": "Dear students.",
+  "asr": "Dear Students,",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5376
+ },
+ {
+  "kind": "s",
+  "key": "5397a12f",
+  "text": "Your new English e-dictionary is a helpful tool for your English learning.",
+  "asr": "Your new English eDictionary is a helpful tool for your English learning.",
+  "wer": 0.154,
+  "dur": 4.1,
+  "bytes": 19176
+ },
+ {
+  "kind": "s",
+  "key": "e6034888",
+  "text": "Before using it, let's get to know its basic details clearly.",
+  "asr": "Before using it, let's get to know its basic details clearly.",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16776
+ },
+ {
+  "kind": "s",
+  "key": "fb531121",
+  "text": "This e-dictionary comes in two classic colors: black and grey, which look simple and stylish.",
+  "asr": "This eDictionary comes in two classic colors, black and gray, which look simple and stylish.",
+  "wer": 0.188,
+  "dur": 5.83,
+  "bytes": 26520
+ },
+ {
+  "kind": "s",
+  "key": "b6190511",
+  "text": "It has a long-lasting battery life, after a full charge, it can work for up to 3 days, so you don't need to charge it often.",
+  "asr": "It has a long-lasting battery life. After a full charge, it can work for up to three days, so you don't need to charge it often.",
+  "wer": 0.0,
+  "dur": 7.57,
+  "bytes": 34872
+ },
+ {
+  "kind": "s",
+  "key": "54529d01",
+  "text": "Weighing only about 200 grams, it's lightweight and easy to carry in your schoolbag or pocket.",
+  "asr": "Weighing only about 200 grams, it's lightweight and easy to carry in your school bag or pocket.",
+  "wer": 0.118,
+  "dur": 5.9,
+  "bytes": 26496
+ },
+ {
+  "kind": "s",
+  "key": "ee60347d",
+  "text": "The screen size is 4 inches, which is just right for reading words and example sentences.",
+  "asr": "The screen size is four inches, which is just right for reading words and example sentences.",
+  "wer": 0.0,
+  "dur": 5.82,
+  "bytes": 27480
+ },
+ {
+  "kind": "s",
+  "key": "659c7a37",
+  "text": "By using it properly, you can not only improve your English but also make the service life of this e-dictionary longer.",
+  "asr": "By using it properly, you can not only improve your English, but also make the service life of this eDictionary longer.",
+  "wer": 0.091,
+  "dur": 6.99,
+  "bytes": 33072
+ },
+ {
+  "kind": "s",
+  "key": "8e0d1f2d",
+  "text": "Main Functions: Translate words. / Pronounce words and sentences. / Provide English passages to read.",
+  "asr": "Main functions translate words, pronounce words and sentences, slash provide English passages to read.",
+  "wer": 0.077,
+  "dur": 7.33,
+  "bytes": 33456
+ },
+ {
+  "kind": "s",
+  "key": "05435764",
+  "text": "Carrying and Storage: Always put it in its protective cover when carrying it to avoid unexpected knocks. / Store it in a dry, clean and cool place. / Keep it away from direct sunlight or high temperature.",
+  "asr": "carrying and storage. Always put it in its protective cover when carrying it to avoid unexpected knocks. Slash store it in a dry, clean, and cool place. Keep it away from direct sunlight or high temperature.",
+  "wer": 0.029,
+  "dur": 13.32,
+  "bytes": 60696
+ },
+ {
+  "kind": "s",
+  "key": "773a52b7",
+  "text": "Charging Rules: Only use the required charging tools. / Pull it out in time after it's fully charged to avoid overcharging.",
+  "asr": "Charging rules only use the required charging tools. Slash pull it out in time after it's fully charged to avoid overcharging.",
+  "wer": 0.05,
+  "dur": 8.19,
+  "bytes": 37176
+ },
+ {
+  "kind": "s",
+  "key": "69e585ac",
+  "text": "Warning (If it cannot work well): Don't take it apart by yourself. / Ask your parents or teachers for help. / Call the service hotline: 400-880-5678.",
+  "asr": "Warning, if it cannot work well, don't take it apart by yourself. Ask your parents or teachers for help. Slash Call the Service Hotline, 408-8056-78.",
+  "wer": 0.176,
+  "dur": 11.29,
+  "bytes": 49368
+ },
+ {
+  "kind": "s",
+  "key": "72ddfbff",
+  "text": "Once upon a time, a lively river ran through a small village, while a deep well hid quietly in the yard of a kind farmer.",
+  "asr": "Once upon a time, a lively river ran through a small village, while a deep well hid quietly in the yard of a kind farmer.",
+  "wer": 0.0,
+  "dur": 7.41,
+  "bytes": 33072
+ },
+ {
+  "kind": "s",
+  "key": "19ec6932",
+  "text": "The river was always proud of its endless water, laughing at the well for being small.",
+  "asr": "The river was always proud of its endless water, laughing at the well for being small.",
+  "wer": 0.0,
+  "dur": 4.74,
+  "bytes": 22368
+ },
+ {
+  "kind": "s",
+  "key": "c43090eb",
+  "text": "\"Look at me,\" it shouted proudly, \"I carry big ships, water all the crops in the fields, and give life to every tree and flower along my banks.",
+  "asr": "Look at me, it shouted proudly. I carry big ships, water all the crops in the fields, and give life to every tree and flower along my banks.",
+  "wer": 0.0,
+  "dur": 8.72,
+  "bytes": 38448
+ },
+ {
+  "kind": "s",
+  "key": "ee6c3967",
+  "text": "What could you possibly do with your little pool of water?\"",
+  "asr": "What could you possibly do with your little pool of water?",
+  "wer": 0.0,
+  "dur": 3.05,
+  "bytes": 14760
+ },
+ {
+  "kind": "s",
+  "key": "be2b03ff",
+  "text": "The well kept silent, just giving clean and fresh water to the farmer's family day after day.",
+  "asr": "The well kept silent, just giving clean and fresh water to the farmer's family day after day.",
+  "wer": 0.0,
+  "dur": 5.43,
+  "bytes": 25896
+ },
+ {
+  "kind": "s",
+  "key": "b28ad9ff",
+  "text": "It never spoke, even when the river made fun of it.",
+  "asr": "It never spoke, even when the river made fun of it.",
+  "wer": 0.0,
+  "dur": 2.93,
+  "bytes": 14064
+ },
+ {
+  "kind": "s",
+  "key": "8fec0f2e",
+  "text": "One hot summer, a serious drought hit the land.",
+  "asr": "One hot summer, a serious drought hit the land.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 13320
+ },
+ {
+  "kind": "s",
+  "key": "33a889ce",
+  "text": "The sun burned brightly for weeks without a drop of rain.",
+  "asr": "The sun burned brightly for weeks without a drop of rain.",
+  "wer": 0.0,
+  "dur": 3.15,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "6ae6ad17",
+  "text": "The river's water slowly dried up, leaving only dry mud and dead fish in its empty bed.",
+  "asr": "The river's water slowly dried up, leaving only dry mud and dead fish in its empty bed.",
+  "wer": 0.0,
+  "dur": 5.56,
+  "bytes": 26304
+ },
+ {
+  "kind": "s",
+  "key": "4db130d7",
+  "text": "But the well, protected by the thick earth around it, still held its valuable, cool water.",
+  "asr": "But the well, protected by the thick earth around it, still held its valuable, cool water.",
+  "wer": 0.0,
+  "dur": 5.24,
+  "bytes": 23640
+ },
+ {
+  "kind": "s",
+  "key": "1ed1a017",
+  "text": "Villagers came from far and wide to get water, and the farmer's small yard soon became busy with people getting water from the well.",
+  "asr": "Villagers came from far and wide to get water, and the farmer's small yard soon became busy with people getting water from the well.",
+  "wer": 0.0,
+  "dur": 7.91,
+  "bytes": 36312
+ },
+ {
+  "kind": "s",
+  "key": "905ad53f",
+  "text": "Lowering its head, the river said to the well, \"I used to laugh at you, but now I realize that true value lies in doing one's best, not in showing off.\"",
+  "asr": "Lowering its head, the river said to the well, I used to laugh at you, but now I realize that true value lies in doing one's best, not in showing off.",
+  "wer": 0.0,
+  "dur": 9.36,
+  "bytes": 43536
+ },
+ {
+  "kind": "s",
+  "key": "71554145",
+  "text": "From then on, whenever the rain came, the river would give some water to the well, and the two became good friends.",
+  "asr": "From then on, whenever the rain came, the river would give some water to the well, and the two became good friends.",
+  "wer": 0.0,
+  "dur": 6.47,
+  "bytes": 30024
+ },
+ {
+  "kind": "s",
+  "key": "98c2a4fb",
+  "text": "Most of us have probably wanted to be cool at some point in our lives.",
+  "asr": "Most of us have probably wanted to be cool at some point in our lives.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 18216
+ },
+ {
+  "kind": "s",
+  "key": "da495315",
+  "text": "And it's easy to see why, being part of the in-crowd does have its advantages.",
+  "asr": "And it's easy to see why. Being part of the in-crowd does have its advantages.",
+  "wer": 0.0,
+  "dur": 4.32,
+  "bytes": 20256
+ },
+ {
+  "kind": "s",
+  "key": "a6cf1bce",
+  "text": "Studies have shown that cool people are more admired and are seen as being more friendly and attractive.",
+  "asr": "Studies have shown that cool people are more admired and are seen as being more friendly and attractive.",
+  "wer": 0.0,
+  "dur": 5.83,
+  "bytes": 27000
+ },
+ {
+  "kind": "s",
+  "key": "8a550827",
+  "text": "But what exactly does it mean to be \"cool\"?",
+  "asr": "But what exactly does it mean to be cool?",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "d70a0cc3",
+  "text": "The idea of coolness goes back centuries, with similar ideas found in traditional cultures.",
+  "asr": "The idea of coolness goes back centuries, with similar ideas found in traditional cultures.",
+  "wer": 0.0,
+  "dur": 5.67,
+  "bytes": 27288
+ },
+ {
+  "kind": "s",
+  "key": "c7a252ed",
+  "text": "In Europe, \"cool\" first appeared in the 16th-century Italian idea sprezzatura, which was an effortless, natural kind of cool, and it spread quickly.",
+  "asr": "In Europe, cool first appeared in the 16th century Italian idea Sprezzatura, which was an effortless, natural kind of cool, and it spread quickly.",
+  "wer": 0.0,
+  "dur": 9.33,
+  "bytes": 42672
+ },
+ {
+  "kind": "s",
+  "key": "947574cf",
+  "text": "The Mona Lisa is a good example of this, with her graceful pose and mysterious smile.",
+  "asr": "The Mona Lisa is a good example of this, with her graceful pose and mysterious smile.",
+  "wer": 0.0,
+  "dur": 5.29,
+  "bytes": 24672
+ },
+ {
+  "kind": "s",
+  "key": "1d30378f",
+  "text": "This form of coolness was all about being calm and perfecting the art of making difficult things look easy.",
+  "asr": "This form of coolness was all about being calm and perfecting the art of making difficult things look easy.",
+  "wer": 0.0,
+  "dur": 6.62,
+  "bytes": 29928
+ },
+ {
+  "kind": "s",
+  "key": "d4a30b9c",
+  "text": "So one way to be cool might be not trying too hard.",
+  "asr": "So one way to be cool might be not trying too hard.",
+  "wer": 0.0,
+  "dur": 3.1,
+  "bytes": 14208
+ },
+ {
+  "kind": "s",
+  "key": "924e302d",
+  "text": "Most people feel uncomfortable when someone tries too hard to impress others.",
+  "asr": "Most people feel uncomfortable when someone tries too hard to impress others.",
+  "wer": 0.0,
+  "dur": 4.4,
+  "bytes": 21024
+ },
+ {
+  "kind": "s",
+  "key": "0b61268a",
+  "text": "Words for coolness go in and out of fashion, but \"cool\" has the most staying power.",
+  "asr": "Words for coolness go in and out of fashion, but cool has the most staying power.",
+  "wer": 0.0,
+  "dur": 4.83,
+  "bytes": 22176
+ },
+ {
+  "kind": "s",
+  "key": "fe3367fa",
+  "text": "Using \"cool\" to mean \"fashionable\" started in African-American jazz culture in the 1930s and 1940s.",
+  "asr": "Using cool to mean fashionable started in African American jazz culture in the 1930s and 1940s.",
+  "wer": 0.0,
+  "dur": 7.41,
+  "bytes": 34296
+ },
+ {
+  "kind": "s",
+  "key": "8784d5b2",
+  "text": "Musicians with a relaxed, controlled style of play were described as \"cool\", and later in the 1950s and 1960s, groups like Beatniks and Hippies began using the word.",
+  "asr": "Musicians with a relaxed, controlled style of play were described as cool, and later in the 1950s and 1960s, groups like beatniks and hippies began using the word.",
+  "wer": 0.0,
+  "dur": 11.59,
+  "bytes": 52920
+ },
+ {
+  "kind": "s",
+  "key": "5cd33a12",
+  "text": "Over time, businesses used \"cool\" to sell many products, from clothes and cars to phones and perfumes.",
+  "asr": "Over time, businesses used Cool to sell many products, from clothes and cars to phones and perfumes.",
+  "wer": 0.0,
+  "dur": 6.67,
+  "bytes": 31080
+ },
+ {
+  "kind": "s",
+  "key": "e3c7d02e",
+  "text": "But what makes someone cool in 2026?",
+  "asr": "But what makes someone cool in 2026?",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12720
+ },
+ {
+  "kind": "s",
+  "key": "3ad4c70e",
+  "text": "A recent study involving nearly 6,000 people from different countries across the world looked at common qualities of someone they considered cool.",
+  "asr": "A recent study involving nearly 6,000 people from different countries across the world looked at common qualities of someone they considered cool.",
+  "wer": 0.0,
+  "dur": 9.06,
+  "bytes": 41376
+ },
+ {
+  "kind": "s",
+  "key": "36a0a071",
+  "text": "The results show that cool people need to have six main qualities: being more powerful, enjoyable, brave, independent, open-minded, and outgoing.",
+  "asr": "The results show that cool people need to have six main qualities—being more powerful, enjoyable, brave, independent, open-minded, and outgoing.",
+  "wer": 0.0,
+  "dur": 9.46,
+  "bytes": 41808
+ },
+ {
+  "kind": "s",
+  "key": "2d84528a",
+  "text": "These qualities are similar across cultures, so researchers believe coolness has a universal social role.",
+  "asr": "These qualities are similar across cultures, so researchers believe coolness has a universal social role.",
+  "wer": 0.0,
+  "dur": 6.7,
+  "bytes": 32184
+ },
+ {
+  "kind": "s",
+  "key": "77b21fd7",
+  "text": "Cool people often break old rules, create new things, and influence others to accept new trends.",
+  "asr": "Cool people often break old rules, create new things, and influence others to accept new trends.",
+  "wer": 0.0,
+  "dur": 6.15,
+  "bytes": 28344
+ },
+ {
+  "kind": "s",
+  "key": "5b23838f",
+  "text": "Being seen as \"cool\" can also raise a person's social position because it shows creativity and the ability to drive cultural change.",
+  "asr": "Being seen as cool can also raise a person's social position because it shows creativity and the ability to drive cultural change.",
+  "wer": 0.0,
+  "dur": 8.7,
+  "bytes": 40056
+ },
+ {
+  "kind": "s",
+  "key": "2fefe1d6",
+  "text": "In 2026, many well-known cities are dealing with over-tourism.",
+  "asr": "In 2026, many well-known cities are dealing with over-tourism.",
+  "wer": 0.0,
+  "dur": 4.38,
+  "bytes": 21384
+ },
+ {
+  "kind": "s",
+  "key": "ec62dd37",
+  "text": "They are talking about rules such as limiting or stopping tourist ships.",
+  "asr": "They are talking about rules, such as limiting or stopping tourist ships.",
+  "wer": 0.0,
+  "dur": 4.2,
+  "bytes": 19680
+ },
+ {
+  "kind": "s",
+  "key": "41c83a39",
+  "text": "But a new group of countries are ready to welcome more international visitors.",
+  "asr": "But a new group of countries are ready to welcome more international visitors.",
+  "wer": 0.0,
+  "dur": 4.35,
+  "bytes": 21360
+ },
+ {
+  "kind": "s",
+  "key": "8c7d82ce",
+  "text": "Countries in Africa, South America, and Asia are taking different steps: they are developing airports, relaxing visa rules, and starting special activities to attract visitors.",
+  "asr": "Countries in Africa, South America, and Asia are taking different steps. They are developing airports, relaxing visa rules, and starting special activities to attract visitors.",
+  "wer": 0.0,
+  "dur": 11.08,
+  "bytes": 51336
+ },
+ {
+  "kind": "s",
+  "key": "a1b2ac66",
+  "text": "Tourism is an important part of the global economy.",
+  "asr": "Tourism is an important part of the global economy.",
+  "wer": 0.0,
+  "dur": 3.16,
+  "bytes": 14352
+ },
+ {
+  "kind": "s",
+  "key": "450228d8",
+  "text": "For example, in 2025, nearly $12 trillion of the global economy is from tourism, around 10% of the global GDP.",
+  "asr": "For example, in 2025, nearly $12 trillion of the global economy is from tourism, around 10% of the global GDP.",
+  "wer": 0.0,
+  "dur": 9.56,
+  "bytes": 44232
+ },
+ {
+  "kind": "s",
+  "key": "d825434a",
+  "text": "Tourism also created one-in-three new jobs worldwide, according to the World Travel and Tourism Council.",
+  "asr": "Tourism also created one in three new jobs worldwide, according to the World Travel and Tourism Council.",
+  "wer": 0.0,
+  "dur": 6.66,
+  "bytes": 30624
+ },
+ {
+  "kind": "s",
+  "key": "d73d9368",
+  "text": "For this reason, the countries that are opening their doors to tourists can learn from those countries whose tourism grew too fast.",
+  "asr": "For this reason, the countries that are opening their doors to tourists can learn from those countries whose tourism grew too fast.",
+  "wer": 0.0,
+  "dur": 7.3,
+  "bytes": 34776
+ },
+ {
+  "kind": "s",
+  "key": "66887135",
+  "text": "One such country is Namibia.",
+  "asr": "One such country is Namibia.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 9264
+ },
+ {
+  "kind": "s",
+  "key": "2ca85454",
+  "text": "It is one of the driest and least populated countries on Earth.",
+  "asr": "It is one of the driest and least populated countries on Earth.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 17256
+ },
+ {
+  "kind": "s",
+  "key": "f2082ad0",
+  "text": "It has long attracted travelers looking for unusual experiences.",
+  "asr": "It has long attracted travelers looking for unusual experiences.",
+  "wer": 0.0,
+  "dur": 4.34,
+  "bytes": 20472
+ },
+ {
+  "kind": "s",
+  "key": "4d0d2717",
+  "text": "In recent years, it has spent more money on building tourist facilities.",
+  "asr": "In recent years, it has spent more money on building tourist facilities.",
+  "wer": 0.0,
+  "dur": 4.22,
+  "bytes": 19728
+ },
+ {
+  "kind": "s",
+  "key": "dfe9de84",
+  "text": "Since 2019, over N$136 million has been spent on road improvement in national parks.",
+  "asr": "Since 2019, over-end dollar $136 million has been spent on road improvement in national parks.",
+  "wer": 0.105,
+  "dur": 7.57,
+  "bytes": 35040
+ },
+ {
+  "kind": "s",
+  "key": "c020aaba",
+  "text": "The Namibia Tourism Board has also started a travel activity to attract visitors from Asia, the Middle East, and North America.",
+  "asr": "The Namibia Tourism Board has also started a travel activity to attract visitors from Asia, the Middle East, and North America.",
+  "wer": 0.0,
+  "dur": 8.11,
+  "bytes": 38328
+ },
+ {
+  "kind": "s",
+  "key": "cc6fb572",
+  "text": "Namibia is excellent for wildlife watching.",
+  "asr": "Namibia is excellent for wildlife watching.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12552
+ },
+ {
+  "kind": "s",
+  "key": "e134e0eb",
+  "text": "Joanna Reeve from Intrepid Travel said it is less crowded than other safari parks, so tourists can often have private views.",
+  "asr": "Joanna Reeve from Intrepid Travel said it is less crowded than other safari parks, so tourists can often have private views.",
+  "wer": 0.0,
+  "dur": 8.04,
+  "bytes": 37224
+ },
+ {
+  "kind": "s",
+  "key": "93531fba",
+  "text": "The country is also well-known for green tourism.",
+  "asr": "The country is also well known for green tourism.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13632
+ },
+ {
+  "kind": "s",
+  "key": "e8e0df1b",
+  "text": "More than 80 local reserves cover 20% of its land, which is a successful model of community-based wildlife management.",
+  "asr": "More than 80 local reserves cover 20% of its land, which is a successful model of community-based wildlife management.",
+  "wer": 0.0,
+  "dur": 8.26,
+  "bytes": 38832
+ },
+ {
+  "kind": "s",
+  "key": "17be5a50",
+  "text": "This attracts visitors who care about the environment.",
+  "asr": "This attracts visitors who care about the environment.",
+  "wer": 0.0,
+  "dur": 3.09,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "cabc7876",
+  "text": "Jarrod Kyte from Steppes Travel mentioned that there has been a growing rise in need for Namibia.",
+  "asr": "Jared Kite from Steps Travel mentioned that there has been a growing rise in need for Namibia.",
+  "wer": 0.176,
+  "dur": 5.45,
+  "bytes": 25464
+ },
+ {
+  "kind": "s",
+  "key": "a1a64e2a",
+  "text": "The NamibRand Nature Reserve, a Dark Sky Reserve, offers clear views of the Milky Way.",
+  "asr": "The NAMA brand Nature Reserve, a dark sky reserve, offers clear views of the Milky Way.",
+  "wer": 0.133,
+  "dur": 5.42,
+  "bytes": 25800
+ },
+ {
+  "kind": "s",
+  "key": "a50e4554",
+  "text": "Better local airlines make travel plans easier.",
+  "asr": "Better local airlines make travel plans easier.",
+  "wer": 0.0,
+  "dur": 2.99,
+  "bytes": 14304
+ },
+ {
+  "kind": "s",
+  "key": "1c59a4c7",
+  "text": "Kyte advises first-time visitors to mix a Namibia trip with a nearby country visit.",
+  "asr": "Kite advises first-time visitors to mix an Namibia trip with a nearby country visit.",
+  "wer": 0.133,
+  "dur": 5.51,
+  "bytes": 26640
+ },
+ {
+  "kind": "s",
+  "key": "b007fb18",
+  "text": "This will create a more exciting Southern Africa adventure.",
+  "asr": "This will create a more exciting Southern Africa adventure.",
+  "wer": 0.0,
+  "dur": 3.35,
+  "bytes": 15744
+ },
+ {
+  "kind": "s",
+  "key": "4b61a999",
+  "text": "In conclusion, as the tourism changes slowly, countries like Namibia are becoming as exciting new places, offering unique experiences while also focusing on environmentally friendly growth.",
+  "asr": "In conclusion, as the tourism changes slowly, countries like Namibia are becoming as exciting new places, offering unique experiences while also focusing on environmentally friendly growth.",
+  "wer": 0.0,
+  "dur": 12.74,
+  "bytes": 58536
+ },
+ {
+  "kind": "s",
+  "key": "90471d14",
+  "text": "For many teenagers, it's hard to run away from the pressure to be perfect.",
+  "asr": "For many teenagers, it's hard to run away from the pressure to be perfect.",
+  "wer": 0.0,
+  "dur": 4.11,
+  "bytes": 19752
+ },
+ {
+  "kind": "s",
+  "key": "d1168a75",
+  "text": "They push themselves to get straight A's, star on the sports field, present a perfect social media look, and even be the \"best\" friend or family member.",
+  "asr": "They push themselves to get straight A's, star on the sports field, present a perfect social media look, and even be the best friend or family member.",
+  "wer": 0.0,
+  "dur": 9.26,
+  "bytes": 43008
+ },
+ {
+  "kind": "s",
+  "key": "921aabb6",
+  "text": "They are taught that perfect performances make them popular and respected.",
+  "asr": "They are taught that perfect performances make them popular and respected.",
+  "wer": 0.0,
+  "dur": 4.21,
+  "bytes": 19896
+ },
+ {
+  "kind": "s",
+  "key": "b36978a8",
+  "text": "What they don't always realize, however, is the bad effects this habit has on their mental health.",
+  "asr": "What they don't always realize, however, is the bad effects this habit has on their mental health.",
+  "wer": 0.0,
+  "dur": 5.4,
+  "bytes": 25320
+ },
+ {
+  "kind": "s",
+  "key": "ea2490a0",
+  "text": "Perfectionism is not the same as going for excellence.",
+  "asr": "Perfectionism is not the same as going for excellence.",
+  "wer": 0.0,
+  "dur": 3.27,
+  "bytes": 15528
+ },
+ {
+  "kind": "s",
+  "key": "59e93f7e",
+  "text": "The key difference is how people look at progress and mistakes.",
+  "asr": "The key difference is how people look at progress and mistakes.",
+  "wer": 0.0,
+  "dur": 3.33,
+  "bytes": 15984
+ },
+ {
+  "kind": "s",
+  "key": "fdbcb3b2",
+  "text": "Going for excellence means enjoying the process of growing and accepting small failures as part of learning.",
+  "asr": "Going for excellence means enjoying the process of growing and accepting small failures as part of learning.",
+  "wer": 0.0,
+  "dur": 6.58,
+  "bytes": 31056
+ },
+ {
+  "kind": "s",
+  "key": "836dcb9f",
+  "text": "Perfectionism, on the other hand, is controlled by fear and self-doubt.",
+  "asr": "Perfectionism, on the other hand, is controlled by fear and self-doubt.",
+  "wer": 0.0,
+  "dur": 4.28,
+  "bytes": 20136
+ },
+ {
+  "kind": "s",
+  "key": "368b6ed7",
+  "text": "It is an all-or-nothing mindset that tells them \"If I am not the best, I am a loser.\"",
+  "asr": "It is an all or nothing mindset that tells them, if I am not the best, I am a loser.",
+  "wer": 0.0,
+  "dur": 4.99,
+  "bytes": 23040
+ },
+ {
+  "kind": "s",
+  "key": "29b2bc1e",
+  "text": "This fixed way of thinking easily leads to high levels of stress and nervousness.",
+  "asr": "This fixed way of thinking easily leads to high levels of stress and nervousness.",
+  "wer": 0.0,
+  "dur": 4.73,
+  "bytes": 22056
+ },
+ {
+  "kind": "s",
+  "key": "f49df2fd",
+  "text": "One of the most harmful results of perfectionism is putting things off.",
+  "asr": "One of the most harmful results of perfectionism is putting things off.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 20064
+ },
+ {
+  "kind": "s",
+  "key": "ae32c2bb",
+  "text": "The fear of not being perfect often stops teenagers from starting a task at all.",
+  "asr": "The fear of not being perfect often stops teenagers from starting a task at all.",
+  "wer": 0.0,
+  "dur": 4.62,
+  "bytes": 22080
+ },
+ {
+  "kind": "s",
+  "key": "ca108dbe",
+  "text": "They would rather avoid trying than face possible imperfection, creating a harmful cycle of avoidance.",
+  "asr": "They would rather avoid trying than face possible imperfection, creating a harmful cycle of avoidance.",
+  "wer": 0.0,
+  "dur": 6.03,
+  "bytes": 28320
+ },
+ {
+  "kind": "s",
+  "key": "8651897a",
+  "text": "Thoughts like \"If I can't write the perfect paper, I won't even start\" become common, causing late work and increasing pressure.",
+  "asr": "Thoughts like if I can't write the perfect paper, I won't even start become common, causing late work and increasing pressure.",
+  "wer": 0.0,
+  "dur": 7.16,
+  "bytes": 32640
+ },
+ {
+  "kind": "s",
+  "key": "6967d233",
+  "text": "Perfectionism can also hurt their confidence when facing problems.",
+  "asr": "Perfectionism can also hurt their confidence when facing problems.",
+  "wer": 0.0,
+  "dur": 4.12,
+  "bytes": 19440
+ },
+ {
+  "kind": "s",
+  "key": "1eddf458",
+  "text": "It slowly breaks their ability to overcome difficulties.",
+  "asr": "It slowly breaks their ability to overcome difficulties.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 15672
+ },
+ {
+  "kind": "s",
+  "key": "8ba9de2b",
+  "text": "When every small mistake is seen as a shame, it is difficult to build healthy self-confidence.",
+  "asr": "When every small mistake is seen as a shame, it is difficult to build healthy self-confidence.",
+  "wer": 0.0,
+  "dur": 5.54,
+  "bytes": 25440
+ },
+ {
+  "kind": "s",
+  "key": "e8364d62",
+  "text": "A low grade or simple bad words can make them doubt their own value for a long time.",
+  "asr": "A low grade or simple bad words can make them doubt their own value for a long time.",
+  "wer": 0.0,
+  "dur": 5.16,
+  "bytes": 24120
+ },
+ {
+  "kind": "s",
+  "key": "958b6a4e",
+  "text": "The good news is that teenagers can get out of the perfectionism trouble.",
+  "asr": "The good news is that teenagers can get out of the perfectionism trouble.",
+  "wer": 0.0,
+  "dur": 4.03,
+  "bytes": 19560
+ },
+ {
+  "kind": "s",
+  "key": "9e65d879",
+  "text": "Start by treating mistakes as necessary learning steps.",
+  "asr": "Start by treating mistakes as necessary learning steps.",
+  "wer": 0.0,
+  "dur": 3.29,
+  "bytes": 15624
+ },
+ {
+  "kind": "s",
+  "key": "b0b1f288",
+  "text": "Learn to accept \"good\" instead of always requiring \"perfect\".",
+  "asr": "Learn to accept good, instead of always requiring perfect.",
+  "wer": 0.0,
+  "dur": 3.85,
+  "bytes": 18216
+ },
+ {
+  "kind": "s",
+  "key": "cf082f1e",
+  "text": "Instead of being hard on yourself for not being good enough, praise yourself for trying your best.",
+  "asr": "Instead of being hard on yourself for not being good enough, praise yourself for trying your best.",
+  "wer": 0.0,
+  "dur": 4.96,
+  "bytes": 23880
+ },
+ {
+  "kind": "s",
+  "key": "d0dee840",
+  "text": "Over time, you will feel lighter and more confident.",
+  "asr": "Over time, you will feel lighter and more confident.",
+  "wer": 0.0,
+  "dur": 2.9,
+  "bytes": 13200
+ },
+ {
+  "kind": "s",
+  "key": "3007e12a",
+  "text": "Kitty: Hi, Nora!",
+  "asr": "Kitty Hi Nora.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6432
+ },
+ {
+  "kind": "s",
+  "key": "50f8f63f",
+  "text": "Nora: Hi, Kitty, long time no see!",
+  "asr": "Nora, high kitty, long time no see.",
+  "wer": 0.143,
+  "dur": 2.27,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "0916272d",
+  "text": "Kitty: I want to join the book club. You're a member, right? How many books do the members have to read?",
+  "asr": "Kitty, I want to join the book club. You're a member, right? How many books do the members have to read?",
+  "wer": 0.0,
+  "dur": 5.61,
+  "bytes": 25968
+ },
+ {
+  "kind": "s",
+  "key": "fc3f5548",
+  "text": "Nora: Every member must read one book every month. That's one of our rules.",
+  "asr": "Nora, every member must read one book every month. That's one of our rules.",
+  "wer": 0.0,
+  "dur": 4.65,
+  "bytes": 21408
+ },
+ {
+  "kind": "s",
+  "key": "0657b8a4",
+  "text": "Kitty: OK, I got it. What other rules are there?",
+  "asr": "Kitty, okay, I got it. What other rules are there?",
+  "wer": 0.1,
+  "dur": 2.93,
+  "bytes": 13608
+ },
+ {
+  "kind": "s",
+  "key": "d7343c67",
+  "text": "Nora: Well, everyone has to take part in our discussions.",
+  "asr": "Nora, well, everyone has to take part in our discussions.",
+  "wer": 0.0,
+  "dur": 3.62,
+  "bytes": 16536
+ },
+ {
+  "kind": "s",
+  "key": "88064eca",
+  "text": "Kitty: Hmm... I'm not very good at speaking in front of people. That makes me nervous.",
+  "asr": "Kitty him, I'm not very good at speaking in front of people. That makes me nervous.",
+  "wer": 0.062,
+  "dur": 4.8,
+  "bytes": 22032
+ },
+ {
+  "kind": "s",
+  "key": "c3226bf2",
+  "text": "Nora: Don't worry. You don't have to say too much in our discussions. Think of it as a relaxing chat between friends.",
+  "asr": "Nora, don't worry, you don't have to say too much in our discussions. Think of it as a relaxing chat between friends.",
+  "wer": 0.0,
+  "dur": 6.93,
+  "bytes": 31896
+ },
+ {
+  "kind": "s",
+  "key": "5c882889",
+  "text": "Kitty: That doesn't sound too bad. How do you choose books?",
+  "asr": "Kitty, that doesn't sound too bad. How do you choose books?",
+  "wer": 0.0,
+  "dur": 3.3,
+  "bytes": 15288
+ },
+ {
+  "kind": "s",
+  "key": "e8d3076d",
+  "text": "Nora: We all take turns choosing a book. The book can't be longer than 200 pages. So, will you join?",
+  "asr": "Nora, we all take turns choosing a book. The book can't be longer than 200 pages. So will you join.",
+  "wer": 0.0,
+  "dur": 6.65,
+  "bytes": 30792
+ },
+ {
+  "kind": "s",
+  "key": "d471dcd5",
+  "text": "Kitty: I want to think about it more.",
+  "asr": "Kitty, I want to think about it more.",
+  "wer": 0.0,
+  "dur": 1.97,
+  "bytes": 9600
+ },
+ {
+  "kind": "s",
+  "key": "d1a93645",
+  "text": "Nora: OK! Take your time.",
+  "asr": "Nora, okay, take your time.",
+  "wer": 0.2,
+  "dur": 2.05,
+  "bytes": 9360
+ },
+ {
+  "kind": "s",
+  "key": "a548e3e7",
+  "text": "Just a few years out of law school, I made a life-changing decision: I wanted to write fictions.",
+  "asr": "Just a few years out of law school, I made a life-changing decision. I wanted to write fictions.",
+  "wer": 0.0,
+  "dur": 5.5,
+  "bytes": 26088
+ },
+ {
+  "kind": "s",
+  "key": "a51e3b87",
+  "text": "The only thing I had ever published before was a dry law-review article.",
+  "asr": "The only thing I had ever published before was a dry, lure-review article.",
+  "wer": 0.071,
+  "dur": 4.33,
+  "bytes": 20544
+ },
+ {
+  "kind": "s",
+  "key": "d78e6de4",
+  "text": "I had made great efforts to write when I came home at night after a long day at work, but my body and mind were actually too tired.",
+  "asr": "I had made great efforts to write when I came home at night after a long day at work, but my body and mind were actually too tired.",
+  "wer": 0.0,
+  "dur": 7.71,
+  "bytes": 35424
+ },
+ {
+  "kind": "s",
+  "key": "15da52d6",
+  "text": "Finally, I made up my mind to leave my job.",
+  "asr": "Finally, I made up my mind to leave my job.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12864
+ },
+ {
+  "kind": "s",
+  "key": "d5928b7b",
+  "text": "I began my new writing journey on a February morning.",
+  "asr": "I began my new writing journey on a February morning.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 14448
+ },
+ {
+  "kind": "s",
+  "key": "a0b4859a",
+  "text": "I sat down at my kitchen table at seven thirty a.m., made a resolution and held myself to it strictly.",
+  "asr": "I sat down at my kitchen table at 7.30 a.m., made a resolution, and held myself to it strictly.",
+  "wer": 0.0,
+  "dur": 6.58,
+  "bytes": 29904
+ },
+ {
+  "kind": "s",
+  "key": "c8a1643a",
+  "text": "Every day I would focus on writing until lunchtime.",
+  "asr": "Every day I would focus on writing until lunchtime.",
+  "wer": 0.0,
+  "dur": 3.12,
+  "bytes": 15000
+ },
+ {
+  "kind": "s",
+  "key": "d2b489b9",
+  "text": "Then I would lie down on the floor for 20 minutes to relax my tired mind and refresh my thoughts.",
+  "asr": "Then I would lie down on the floor for twenty minutes to relax my tired mind and refresh my thoughts.",
+  "wer": 0.0,
+  "dur": 6.08,
+  "bytes": 28272
+ },
+ {
+  "kind": "s",
+  "key": "2306a4d6",
+  "text": "After that short break, I would return to my table and write for a few more hours.",
+  "asr": "After that short break, I would return to my table and write for a few more hours.",
+  "wer": 0.0,
+  "dur": 4.69,
+  "bytes": 21480
+ },
+ {
+  "kind": "s",
+  "key": "6a111970",
+  "text": "In my first year as a full-time writer, I managed to sell two short stories.",
+  "asr": "In my first year as a full-time writer, I managed to sell two short stories.",
+  "wer": 0.0,
+  "dur": 4.57,
+  "bytes": 21336
+ },
+ {
+  "kind": "s",
+  "key": "e9aed491",
+  "text": "Then I spent years working on a novel, but I was disappointed with it, so I ended up putting it away in a drawer.",
+  "asr": "Then I spent years working on a novel, but I was disappointed with it, so I ended up putting it away in a drawer.",
+  "wer": 0.0,
+  "dur": 6.45,
+  "bytes": 30432
+ },
+ {
+  "kind": "s",
+  "key": "7fa7c9b3",
+  "text": "Luckily, my second novel, Billy Lynn's Long Halftime Walk, was finally published and went on to receive the famous National Book Critics Circle Prize for fiction.",
+  "asr": "Luckily, my second novel, Billy Lin's Long Halftime Walk, was finally published and went on to receive the famous National Book Critics Circle Prize for Fiction.",
+  "wer": 0.038,
+  "dur": 10.09,
+  "bytes": 46176
+ },
+ {
+  "kind": "s",
+  "key": "1adbe245",
+  "text": "My success may sound like a typical overnight story, but in reality it was far from sudden.",
+  "asr": "My success may sound like a typical overnight story, but in reality it was far from sudden.",
+  "wer": 0.0,
+  "dur": 5.75,
+  "bytes": 27144
+ },
+ {
+  "kind": "s",
+  "key": "b7e8093d",
+  "text": "After I quit my job, for every story I published, I was refused at least 30 times.",
+  "asr": "After I quit my job, for every story I published, I was refused at least 30 times.",
+  "wer": 0.0,
+  "dur": 5.52,
+  "bytes": 25872
+ },
+ {
+  "kind": "s",
+  "key": "c2817892",
+  "text": "The novel I hid in the drawer had taken me four full years to complete.",
+  "asr": "The novel I hid in the drawer had taken me four full years to complete.",
+  "wer": 0.0,
+  "dur": 3.98,
+  "bytes": 19656
+ },
+ {
+  "kind": "s",
+  "key": "b20f66db",
+  "text": "My real breakthrough came 18 years after I first sat down to write at the kitchen table.",
+  "asr": "My real breakthrough came 18 years after I first sat down to write at the kitchen table.",
+  "wer": 0.0,
+  "dur": 5.37,
+  "bytes": 24720
+ },
+ {
+  "kind": "s",
+  "key": "3cc7faec",
+  "text": "Real success never comes by chance.",
+  "asr": "Real success never comes by chance.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 11544
+ },
+ {
+  "kind": "s",
+  "key": "09ba1cf0",
+  "text": "Sometimes talents are not something you are born with, but the amazing thing that comes out after 20 years of silent effort and never giving up.",
+  "asr": "Sometimes, talents are not something you are born with, but the amazing thing that comes out after 20 years of silent effort and never giving up.",
+  "wer": 0.0,
+  "dur": 8.57,
+  "bytes": 38760
+ },
+ {
+  "kind": "s",
+  "key": "0be416cb",
+  "text": "These years, I have gained a lot of experience using AI in my life and work.",
+  "asr": "These years, I have gained a lot of experience using AI in my life and work.",
+  "wer": 0.0,
+  "dur": 4.68,
+  "bytes": 21840
+ },
+ {
+  "kind": "s",
+  "key": "f01defbc",
+  "text": "Now I would like to share some of my tips with you.",
+  "asr": "Now I would like to share some of my tips with you.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12408
+ },
+ {
+  "kind": "s",
+  "key": "07aa0b81",
+  "text": "First, when asking for help, I always ask for different choices.",
+  "asr": "First, when asking for help, I always ask for different choices.",
+  "wer": 0.0,
+  "dur": 3.84,
+  "bytes": 19080
+ },
+ {
+  "kind": "s",
+  "key": "cb200f8c",
+  "text": "For example, if I need help with writing, I will tell AI to give me three or five different kinds of articles.",
+  "asr": "For example, if I need help with writing, I will tell AI to give me three or five different kinds of articles.",
+  "wer": 0.0,
+  "dur": 6.57,
+  "bytes": 30816
+ },
+ {
+  "kind": "s",
+  "key": "2ea7d9bf",
+  "text": "This forces me to think again and make wiser choices.",
+  "asr": "This forces me to think again and make wiser choices.",
+  "wer": 0.0,
+  "dur": 3.26,
+  "bytes": 15600
+ },
+ {
+  "kind": "s",
+  "key": "f6183b96",
+  "text": "Second, I often provide AI with some examples.",
+  "asr": "Second, I often provide AI with some examples.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 14688
+ },
+ {
+  "kind": "s",
+  "key": "6a8c555b",
+  "text": "This way, the result is more like what I want.",
+  "asr": "This way, the result is more like what I want.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 13128
+ },
+ {
+  "kind": "s",
+  "key": "82ab64bc",
+  "text": "I also ask AI to help with job descriptions.",
+  "asr": "I also ask AI to help with job descriptions.",
+  "wer": 0.0,
+  "dur": 2.91,
+  "bytes": 14208
+ },
+ {
+  "kind": "s",
+  "key": "8e842b27",
+  "text": "Last year, when I was looking for a job, I asked AI to practice an interview with me.",
+  "asr": "Last year, when I was looking for a job, I asked AI to practice an interview with me.",
+  "wer": 0.0,
+  "dur": 5.07,
+  "bytes": 23760
+ },
+ {
+  "kind": "s",
+  "key": "bdf43096",
+  "text": "Many questions were asked by AI until a good self-introduction finished.",
+  "asr": "Many questions were asked by AI until a good self-introduction finished.",
+  "wer": 0.0,
+  "dur": 4.61,
+  "bytes": 22104
+ },
+ {
+  "kind": "s",
+  "key": "28622285",
+  "text": "Finally, I got the job.",
+  "asr": "Finally, I got the job.",
+  "wer": 0.0,
+  "dur": 1.65,
+  "bytes": 8112
+ },
+ {
+  "kind": "s",
+  "key": "363e6ff3",
+  "text": "I have learned that the clearer questions I give AI, the better performance it will show.",
+  "asr": "I have learned that the clearer questions I give AI, the better performance it will show.",
+  "wer": 0.0,
+  "dur": 4.88,
+  "bytes": 22272
+ },
+ {
+  "kind": "s",
+  "key": "fc7e33b4",
+  "text": "That means role-playing can work well if I give AI tasks with more than one answer, such as giving advice or brainstorming.",
+  "asr": "That means roleplaying can work well if I give AI tasks with more than one answer, such as giving advice or brainstorming.",
+  "wer": 0.087,
+  "dur": 7.74,
+  "bytes": 35640
+ },
+ {
+  "kind": "s",
+  "key": "6e03874c",
+  "text": "Finally, being polite to AI is a good habit I have kept.",
+  "asr": "Finally, being polite to AI is a good habit I have kept.",
+  "wer": 0.0,
+  "dur": 3.44,
+  "bytes": 16176
+ },
+ {
+  "kind": "s",
+  "key": "bf8a0973",
+  "text": "Saying \"please\" and \"thank you\" may not let AI become more correct, but it makes me more comfortable when I am talking with it.",
+  "asr": "Saying please and thank you may not let AI become more correct, but it makes me more comfortable when I am talking with it.",
+  "wer": 0.0,
+  "dur": 7.43,
+  "bytes": 33432
+ },
+ {
+  "kind": "s",
+  "key": "924444a4",
+  "text": "All in all, AI has made my life and work much simpler and more convenient so far.",
+  "asr": "All in all, AI has made my life and work much simpler and more convenient so far.",
+  "wer": 0.0,
+  "dur": 5.31,
+  "bytes": 24120
+ },
+ {
+  "kind": "s",
+  "key": "ac15ecc8",
+  "text": "I have already depended heavily on AI to plan my time, solve problems, and even ask about health problems when I am sick.",
+  "asr": "I have already depended heavily on AI to plan my time, solve problems, and even ask about health problems when I am sick.",
+  "wer": 0.0,
+  "dur": 7.79,
+  "bytes": 35784
+ },
+ {
+  "kind": "s",
+  "key": "9c1be178",
+  "text": "I have truly benefited a lot from AI in my daily life and work.",
+  "asr": "I have truly benefited a lot from AI in my daily life and work.",
+  "wer": 0.0,
+  "dur": 4.19,
+  "bytes": 19464
+ },
+ {
+  "kind": "s",
+  "key": "bf161ab5",
+  "text": "My Family Values.",
+  "asr": "My family values.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 6960
+ },
+ {
+  "kind": "s",
+  "key": "ea2f5f27",
+  "text": "Honesty is the most important value in my family, and it has been passed down for three generations.",
+  "asr": "Honesty is the most important value in my family and it has been passed down for three generations",
+  "wer": 0.0,
+  "dur": 6.08,
+  "bytes": 28512
+ },
+ {
+  "kind": "s",
+  "key": "9e7817f2",
+  "text": "Last year, I broke my father's favorite cup by accident.",
+  "asr": "Last year, I broke my father's favorite cup by accident.",
+  "wer": 0.0,
+  "dur": 3.32,
+  "bytes": 15384
+ },
+ {
+  "kind": "s",
+  "key": "4c547ce8",
+  "text": "I was afraid and wanted to blame it on our cat.",
+  "asr": "I was afraid and wanted to blame it on our cat.",
+  "wer": 0.0,
+  "dur": 2.72,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "6973c5ec",
+  "text": "But I remembered that honesty comes first in my family, so I told my father the truth.",
+  "asr": "But I remembered that honesty comes first in my family, so I told my father the truth.",
+  "wer": 0.0,
+  "dur": 5.07,
+  "bytes": 23688
+ },
+ {
+  "kind": "s",
+  "key": "5d6dd9dc",
+  "text": "To my surprise, instead of blaming me, he praised me for my courage.",
+  "asr": "To my surprise, instead of blaming me, he praised me for my courage.",
+  "wer": 0.0,
+  "dur": 3.9,
+  "bytes": 18288
+ },
+ {
+  "kind": "s",
+  "key": "b874a54c",
+  "text": "Since then, I have always been honest with others.",
+  "asr": "Since then, I have always been honest with others.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13896
+ },
+ {
+  "kind": "s",
+  "key": "74169005",
+  "text": "In my opinion, good family values are the root of a civilized family.",
+  "asr": "In my opinion, good family values are the root of a civilized family.",
+  "wer": 0.0,
+  "dur": 4.47,
+  "bytes": 20880
+ },
+ {
+  "kind": "s",
+  "key": "e011ce21",
+  "text": "As teenagers, we should not only follow them but also pass them down.",
+  "asr": "As teenagers, we should not only follow them, but also pass them down.",
+  "wer": 0.0,
+  "dur": 3.9,
+  "bytes": 18552
+ }
+]
