@@ -4308,52 +4308,57 @@ window.JINAN_PAPERS.push({
       "title": "七、书面表达",
       "type": "writing",
       "instruction": "学校英语公众号正在举办以 \"My school life\" 为主题的征文活动。假如你是七年级三班的李华，请用英语写一篇短文投稿。\n内容包括：(1) 描述你的学校或教室的环境特点；(2) 介绍你的学校日常（如作息安排、所学科目、最喜欢的老师等）；(3) 谈一谈你校园生活中的感想和收获。\n词数 100 左右，不得出现真实人名、校名。",
-      "modelEssay": "My school life\n\nI'm Li Hua from Class 3, Grade 7. My school is beautiful with many green trees and colorful flowers. There is a big playground and a bright classroom with clean desks and chairs.\n\nWe have classes from 8 a.m. to 4 p.m. every day. We learn Chinese, math, English and other subjects. My favorite subject is English, and my favorite teacher is Ms Wang. She is kind and makes her classes interesting. After class, I often play basketball with my classmates on the playground.\n\nMy school life is busy but happy. I learn a lot of knowledge and make many good friends here. I love my school and I will work harder to make more progress.",
+      "modelEssay": "My School Life\n    I'm Li Hua from Class 3, Grade 7. My school is big and beautiful. There are many trees and flowers on the campus. Our classroom is bright and clean, with some green plants by the windows.\n    Every day, we have classes from 8 a.m. to 4:30 p.m. We learn many subjects, such as Chinese, math, English and history. My favorite teacher is my English teacher. She is kind, and her classes are always interesting.\n    My school life is busy but happy. Here I have many good friends, and I am learning to study on my own. I love my school!",
       "handout": {
-        "title": "书面表达《My school life》· 审题、结构与高分句型",
+        "title": "书面表达《My School Life》· 审题、结构与高分句型",
         "corePoints": [
-          "审题要点：文体是投稿短文；以第一人称、一般现在时为主；身份是七年级三班的李华；三项内容缺一不可——① 学校或教室的环境特点；② 学校日常（作息安排、所学科目、最喜欢的老师等）；③ 校园生活中的感想和收获。不得出现真实人名、校名。",
-          "三段式结构：第一段自我介绍 + 描写环境（My school is beautiful with ... / There is ...）→ 第二段写日常（from 8 a.m. to 4 p.m.、学习的科目、最喜欢的科目和老师、课后活动）→ 第三段谈感想与收获，并表达决心。",
-          "高分句型：be beautiful with ...（因有……而很美）；There is a ... with ...；make her classes interesting（make + 宾语 + 形容词）；busy but happy；work harder to make more progress（更加努力，取得更大进步）。",
-          "范文亮点：用 with 介词短语让环境描写更具体；用 After class, I often ... 补充课后生活；结尾 I love my school and I will ... 表达真情实感，与开头呼应。"
+          "审题：给学校英语公众号投稿，主题 My school life；身份是七年级三班的李华；第一人称、一般现在时；三项内容——(1) 学校或教室的环境特点；(2) 学校日常（作息安排、所学科目、最喜欢的老师）；(3) 感想和收获；100 词左右；不得出现真实人名、校名。",
+          "三段式：身份 + 环境（I'm Li Hua from Class 3, Grade 7. My school is big and beautiful. …）→ 日常（作息、科目、老师各一句）→ 感想和收获（busy but happy + 朋友 + 学会自主学习 + I love my school!）。",
+          "环境描写：There are many trees and flowers on the campus. / Our classroom is bright and clean, with some green plants by the windows.",
+          "日常与老师：Every day, we have classes from 8 a.m. to 4:30 p.m. / My favorite teacher is my English teacher. She is kind, and her classes are always interesting.",
+          "感想和收获要分开写：My school life is busy but happy. / Here I have many good friends, and I am learning to study on my own."
         ],
         "vocabulary": [
           "school life 校园生活",
-          "colorful 五颜六色的",
-          "playground 操场",
+          "Class 3, Grade 7 七年级三班",
+          "campus 校园",
           "bright 明亮的",
-          "from ... to ... 从……到……",
+          "from … to … 从……到……",
           "subject 科目",
+          "such as 例如",
           "favorite 最喜欢的",
           "kind 和蔼的",
-          "after class 下课后",
-          "classmate 同学",
-          "knowledge 知识",
-          "make friends 交朋友",
-          "make progress 取得进步"
+          "busy but happy 忙碌而快乐",
+          "learn to do sth. 学会做某事",
+          "on one's own 靠自己"
         ],
-        "tips": "范文约 120 词，题目要求 100 词左右，考场上可以适当删减第二段的细节。范文中 learn a lot of knowledge 是常见的中式说法，写成 learn a lot 更地道。favorite（美式）与 favourite（英式）两种拼写都对，但全文要统一。"
+        "tips": "开篇写上题目给的身份 I'm Li Hua from Class 3, Grade 7.；老师用 my English teacher 称呼，不写真实姓名；“感想”和“收获”都要写到。正文控制在 90–110 词。"
       },
       "subtitle": "满分25分 · 词数100左右",
       "translation": [
         {
           "para": 1,
-          "en": "My school life",
+          "heading": true,
+          "en": "My School Life",
           "zh": "我的校园生活",
           "words": [
             {
               "w": "school life",
               "pos": "phr.",
-              "zh": "校园生活"
+              "zh": "校园生活；学校生活"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
           "en": "I'm Li Hua from Class 3, Grade 7.",
           "zh": "我是七年级三班的李华。",
           "words": [
+            {
+              "w": "class",
+              "pos": "n.",
+              "zh": "班级"
+            },
             {
               "w": "grade",
               "pos": "n.",
@@ -4363,110 +4368,109 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My school is beautiful with many green trees and colorful flowers.",
-          "zh": "我的学校很美，有许多绿树和五颜六色的花。",
+          "en": "My school is big and beautiful.",
+          "zh": "我的学校又大又漂亮。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There are many trees and flowers on the campus.",
+          "zh": "校园里有许多树和花。",
           "words": [
             {
-              "w": "beautiful",
-              "pos": "adj.",
-              "zh": "美丽的"
+              "w": "there be",
+              "pos": "phr.",
+              "zh": "有（there are 后接复数名词）"
             },
             {
-              "w": "colorful",
-              "pos": "adj.",
-              "zh": "五颜六色的；色彩丰富的"
+              "w": "campus",
+              "pos": "n.",
+              "zh": "校园"
             }
           ]
         },
         {
           "para": 2,
-          "en": "There is a big playground and a bright classroom with clean desks and chairs.",
-          "zh": "学校里有一个大操场，还有一间明亮的教室，里面摆着干净的桌椅。",
+          "en": "Our classroom is bright and clean, with some green plants by the windows.",
+          "zh": "我们的教室明亮又干净，窗边还摆着一些绿色植物。",
           "words": [
-            {
-              "w": "playground",
-              "pos": "n.",
-              "zh": "操场"
-            },
             {
               "w": "bright",
               "pos": "adj.",
               "zh": "明亮的"
             },
             {
-              "w": "clean",
-              "pos": "adj.",
-              "zh": "干净的"
+              "w": "by the window",
+              "pos": "phr.",
+              "zh": "在窗边"
             }
           ]
         },
         {
           "para": 3,
-          "en": "We have classes from 8 a.m. to 4 p.m. every day.",
-          "zh": "我们每天从上午 8 点到下午 4 点上课。",
+          "en": "Every day, we have classes from 8 a.m. to 4:30 p.m.",
+          "zh": "我们每天从上午 8 点到下午 4 点半上课。",
           "words": [
             {
               "w": "from ... to ...",
               "pos": "phr.",
               "zh": "从……到……"
+            },
+            {
+              "w": "a.m.",
+              "pos": "abbr.",
+              "zh": "上午"
+            },
+            {
+              "w": "p.m.",
+              "pos": "abbr.",
+              "zh": "下午"
             }
           ]
         },
         {
           "para": 3,
-          "en": "We learn Chinese, math, English and other subjects.",
-          "zh": "我们学习语文、数学、英语和其他科目。",
+          "en": "We learn many subjects, such as Chinese, math, English and history.",
+          "zh": "我们学习很多科目，比如语文、数学、英语和历史。",
           "words": [
             {
               "w": "subject",
               "pos": "n.",
-              "zh": "科目；学科"
+              "zh": "学科；科目"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如；比如"
+            },
+            {
+              "w": "history",
+              "pos": "n.",
+              "zh": "历史"
             }
           ]
         },
         {
           "para": 3,
-          "en": "My favorite subject is English, and my favorite teacher is Ms Wang.",
-          "zh": "我最喜欢的科目是英语，最喜欢的老师是王老师。",
+          "en": "My favorite teacher is my English teacher.",
+          "zh": "我最喜欢的老师是我的英语老师。",
           "words": [
             {
               "w": "favorite",
               "pos": "adj.",
-              "zh": "最喜欢的（英式拼写 favourite）"
+              "zh": "最喜欢的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "She is kind and makes her classes interesting.",
-          "zh": "她很和蔼，课也上得很有趣。",
+          "en": "She is kind, and her classes are always interesting.",
+          "zh": "她很和蔼，她的课总是很有趣。",
           "words": [
             {
               "w": "kind",
               "pos": "adj.",
               "zh": "和蔼的；友好的"
-            },
-            {
-              "w": "make sth + adj.",
-              "pos": "phr.",
-              "zh": "使某物……"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "After class, I often play basketball with my classmates on the playground.",
-          "zh": "下课后，我经常和同学们在操场上打篮球。",
-          "words": [
-            {
-              "w": "after class",
-              "pos": "phr.",
-              "zh": "下课后"
-            },
-            {
-              "w": "classmate",
-              "pos": "n.",
-              "zh": "同学"
             }
           ]
         },
@@ -4476,47 +4480,351 @@ window.JINAN_PAPERS.push({
           "zh": "我的校园生活忙碌而快乐。",
           "words": [
             {
-              "w": "busy",
-              "pos": "adj.",
-              "zh": "忙碌的"
+              "w": "busy but happy",
+              "pos": "phr.",
+              "zh": "忙碌而快乐"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I learn a lot of knowledge and make many good friends here.",
-          "zh": "在这里，我学到了很多知识，还交到了许多好朋友。",
+          "en": "Here I have many good friends, and I am learning to study on my own.",
+          "zh": "在这里，我有很多好朋友，而且我正在学着自己学习。",
           "words": [
             {
-              "w": "knowledge",
-              "pos": "n.",
-              "zh": "知识"
+              "w": "learn to do sth.",
+              "pos": "phr.",
+              "zh": "学会做某事"
             },
             {
-              "w": "make friends",
+              "w": "on one's own",
               "pos": "phr.",
-              "zh": "交朋友"
+              "zh": "独自地；靠自己"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I love my school and I will work harder to make more progress.",
-          "zh": "我爱我的学校，我会更加努力，取得更大的进步。",
-          "words": [
-            {
-              "w": "work hard",
-              "pos": "phr.",
-              "zh": "努力（工作或学习）"
-            },
-            {
-              "w": "make progress",
-              "pos": "phr.",
-              "zh": "取得进步"
-            }
-          ]
+          "en": "I love my school!",
+          "zh": "我爱我的学校！",
+          "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "投稿短文 · 记叙 + 抒情：以 My School Life 为主题，介绍自己的校园生活。本质是“三块内容（环境、日常、感想收获）按顺序写”",
+          "audience": "学校英语公众号的读者——全校同学和老师。目的是让读者看到你的学校什么样、你每天怎么过、你有什么感受",
+          "person": "第一人称：I / we / my / our；写老师时用 she",
+          "tense": "通篇一般现在时：介绍的是学校的样子和每天的生活（is, have, learn）。只有“我正在学着自己学习”这个正在发生的变化用现在进行时（I am learning to …）",
+          "wordLimit": "题目要求“100 词左右”，按 90–110 词把握。标题 My School Life 是征文主题，按惯例不计入：本范文正文 103 词（本站计词把 8 a.m.、4:30 p.m. 中的数字和字母分开计；若这两个时间各按 2 个词算，正文为 100 词；连标题算为 106 词，都在范围内）",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My School Life"
+          ],
+          "points": [
+            {
+              "point": "身份 · 七年级三班的李华",
+              "quote": "I'm Li Hua from Class 3, Grade 7."
+            },
+            {
+              "point": "内容 (1) 学校的环境特点",
+              "quote": [
+                "My school is big and beautiful.",
+                "There are many trees and flowers on the campus."
+              ]
+            },
+            {
+              "point": "内容 (1) 教室的环境特点",
+              "quote": "Our classroom is bright and clean, with some green plants by the windows."
+            },
+            {
+              "point": "内容 (2) 学校日常 · 作息安排",
+              "quote": "Every day, we have classes from 8 a.m. to 4:30 p.m."
+            },
+            {
+              "point": "内容 (2) 学校日常 · 所学科目",
+              "quote": "We learn many subjects, such as Chinese, math, English and history."
+            },
+            {
+              "point": "内容 (2) 学校日常 · 最喜欢的老师",
+              "quote": [
+                "My favorite teacher is my English teacher.",
+                "She is kind, and her classes are always interesting."
+              ]
+            },
+            {
+              "point": "内容 (3) 感想",
+              "quote": "My school life is busy but happy."
+            },
+            {
+              "point": "内容 (3) 收获",
+              "quote": "Here I have many good friends, and I am learning to study on my own."
+            },
+            {
+              "point": "结尾 · 表达对学校的热爱",
+              "quote": "I love my school!"
+            }
+          ],
+          "notes": [
+            "三项内容缺一不可，而且第 (2) 项里有三个小点：作息安排、所学科目、最喜欢的老师，最好每个小点写一句。",
+            "“感想和收获”是两件事：感想是“觉得怎么样”（busy but happy），收获是“得到了什么”（好朋友、学会自主学习），要分开写到。",
+            "不得出现真实人名、校名：题目给的身份“七年级三班的李华”可以写；老师不要写真实姓名，用 my English teacher 称呼；学校说 my school。",
+            "征文主题是 My school life，作标题时实词首字母大写：My School Life。",
+            "写的是平时的校园生活，用一般现在时，不要写成过去时。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题",
+            "content": "My School Life",
+            "purpose": "征文主题作标题，一目了然。"
+          },
+          {
+            "part": "第 1 段 · 身份 + 环境（4 句）",
+            "content": "我是谁 → 学校总体印象 → 校园里有什么 → 教室什么样。",
+            "purpose": "先亮明投稿人身份，再完成内容 (1)，由大（学校）到小（教室）。"
+          },
+          {
+            "part": "第 2 段 · 学校日常（4 句）",
+            "content": "作息 → 科目 → 最喜欢的老师 → 她的特点。",
+            "purpose": "完成内容 (2) 的三个小点，一点一句，清楚不乱。"
+          },
+          {
+            "part": "第 3 段 · 感想和收获（3 句）",
+            "content": "感想 busy but happy → 收获：朋友 + 学会自主学习 → I love my school!",
+            "purpose": "完成内容 (3)，最后一句抒发感情，收束全文。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：写标题，亮明身份",
+            "detail": "第一行写标题 My School Life。正文第一句写题目给的身份：I'm Li Hua from Class 3, Grade 7.——“七年级三班”英语要先说班级、再说年级：Class 3, Grade 7，Class 和 Grade 首字母大写。投稿短文用一句话介绍自己，读者就知道是谁在写。",
+            "write": "I'm Li Hua from Class 3, Grade 7.",
+            "why": "身份信息准确，又没有出现真实姓名和校名。"
+          },
+          {
+            "title": "第二步：写环境——由学校到教室",
+            "detail": "内容 (1) 是“学校或教室的环境特点”。先用一句总体印象：My school is big and beautiful.；再用 there be 句型写校园里有什么：There are many trees and flowers on the campus.（trees and flowers 是复数，用 There are）。然后写教室：Our classroom is bright and clean，用 with 短语补充一个细节：with some green plants by the windows（窗边摆着一些绿色植物）。",
+            "write": [
+              "My school is big and beautiful.",
+              "There are many trees and flowers on the campus.",
+              "Our classroom is bright and clean, with some green plants by the windows."
+            ],
+            "why": "由大到小、有总有分，三句话把“环境特点”写得具体，with 短语让描写更生动。"
+          },
+          {
+            "title": "第三步：写日常——作息和科目",
+            "detail": "内容 (2) 先写作息安排：Every day, we have classes from 8 a.m. to 4:30 p.m.——from … to … 表示“从……到……”，a.m. 上午、p.m. 下午。再写所学科目：We learn many subjects, such as Chinese, math, English and history.——such as 后面列举，语言名称 Chinese、English 首字母大写。",
+            "write": [
+              "Every day, we have classes from 8 a.m. to 4:30 p.m.",
+              "We learn many subjects, such as Chinese, math, English and history."
+            ],
+            "why": "时间具体、科目清楚，内容 (2) 的前两个小点各有一句。"
+          },
+          {
+            "title": "第四步：写最喜欢的老师——是谁 + 为什么",
+            "detail": "第三个小点是“最喜欢的老师”。题目不允许写真实姓名，就用身份称呼：My favorite teacher is my English teacher.。光说“最喜欢”不够，再用一句说明原因：She is kind, and her classes are always interesting.（and 连接两个并列句，前面加逗号）。",
+            "write": [
+              "My favorite teacher is my English teacher.",
+              "She is kind, and her classes are always interesting."
+            ],
+            "why": "有人物、有原因；没有写老师的真实姓名，遵守了题目要求。"
+          },
+          {
+            "title": "第五步：写感想和收获，用一句抒情收尾",
+            "detail": "内容 (3) 分两层：感想用 My school life is busy but happy.（忙碌但快乐）；收获写两点：Here I have many good friends（交到了好朋友），and I am learning to study on my own（正在学会自主学习，用现在进行时表示正在发生的变化）。最后用一个短短的感叹句 I love my school! 收束全文。",
+            "write": [
+              "My school life is busy but happy.",
+              "Here I have many good friends, and I am learning to study on my own.",
+              "I love my school!"
+            ],
+            "why": "感想和收获分开写到，结尾抒发真情实感，与标题呼应。"
+          },
+          {
+            "title": "第六步：交卷前检查四件事",
+            "detail": "① 三项内容是否都写到，第 (2) 项的作息、科目、老师三个小点是否齐全；② 没有出现老师的真实姓名和学校名称；③ 时态：除 I am learning 外都用一般现在时；④ 词数：正文 103 词，在 90–110 之间。另外检查 Class 3, Grade 7 的大写和顺序。",
+            "why": "要点、规范、时态、字数逐项过关，才是满分作文。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全；语言准确，表达清楚；条理清楚、行文连贯；符合题目的各项要求。本文三项内容各成一段，语言没有错误，没有出现真实人名、校名。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "环境（big and beautiful / trees and flowers / bright and clean, with some green plants）、日常（from 8 a.m. to 4:30 p.m. / Chinese, math, English and history / my English teacher）、感想和收获（busy but happy / many good friends / learning to study on my own）全部写到，第 (2) 项的三个小点一点一句。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。用到七年级的多种表达：there be 句型、with 介词短语、from … to …、such as 列举、and 连接的并列句、busy but happy、现在进行时 I am learning to …、on my own。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三项内容，顺序和题目一致；环境由学校写到教室，日常由作息写到科目再写到老师，感想后接收获，层次清楚。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "投稿短文有标题，第一句亮明身份；结尾 I love my school! 表达真实情感，符合校园征文积极向上的语气。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 103 词，符合“100 词左右”的要求；遵守“不得出现真实人名、校名”：只写了题目给定的李华，老师用 my English teacher 称呼。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm Li Hua from Grade 7 Class 3.",
+            "right": "I'm Li Hua from Class 3, Grade 7.",
+            "why": "英语里先说班级再说年级，中间用逗号，Class 和 Grade 首字母大写。"
+          },
+          {
+            "wrong": "There is many trees and flowers on the campus.",
+            "right": "There are many trees and flowers on the campus.",
+            "why": "there be 后面的名词是复数（trees and flowers），用 are。"
+          },
+          {
+            "wrong": "My favorite teacher is Ms Wang.",
+            "right": "My favorite teacher is my English teacher.",
+            "why": "题目要求不得出现真实人名，用身份来称呼老师最安全。"
+          },
+          {
+            "wrong": "We have classes from 8 a.m. to 4:30 p.m. yesterday.",
+            "right": "Every day, we have classes from 8 a.m. to 4:30 p.m.",
+            "why": "写的是每天的日常安排，用一般现在时，时间状语用 every day。"
+          },
+          {
+            "wrong": "I learn a lot of knowledge here.",
+            "right": "Here I have many good friends, and I am learning to study on my own.",
+            "why": "knowledge 一般不和 learn 搭配成“学到很多知识”，learn a lot 就够了；而且收获写具体（交到朋友、学会自主学习）才有说服力。"
+          },
+          {
+            "wrong": "My school life is busy but happy.（感想写完就结束）",
+            "right": "感想 + 收获都要写：… Here I have many good friends, and I am learning …",
+            "why": "内容 (3) 是“感想和收获”两件事，只写感想会被判漏要点。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "Class 3, Grade 7",
+            "pos": "phr.",
+            "zh": "七年级三班",
+            "note": "先班级、后年级，首字母大写",
+            "inEssay": "I'm Li Hua from Class 3, Grade 7.",
+            "inEssayZh": "我是七年级三班的李华。"
+          },
+          {
+            "w": "campus",
+            "pos": "n.",
+            "zh": "校园",
+            "inEssay": "on the campus",
+            "inEssayZh": "在校园里"
+          },
+          {
+            "w": "bright",
+            "pos": "adj.",
+            "zh": "明亮的",
+            "inEssay": "Our classroom is bright and clean",
+            "inEssayZh": "我们的教室明亮又干净"
+          },
+          {
+            "w": "with + 名词 + 介词短语",
+            "pos": "phr.",
+            "zh": "带有……；……着",
+            "note": "补充描写细节",
+            "inEssay": "with some green plants by the windows",
+            "inEssayZh": "窗边摆着一些绿色植物"
+          },
+          {
+            "w": "from ... to ...",
+            "pos": "phr.",
+            "zh": "从……到……",
+            "inEssay": "from 8 a.m. to 4:30 p.m.",
+            "inEssayZh": "从上午 8 点到下午 4 点半"
+          },
+          {
+            "w": "subject",
+            "pos": "n.",
+            "zh": "学科；科目",
+            "inEssay": "We learn many subjects",
+            "inEssayZh": "我们学习很多科目"
+          },
+          {
+            "w": "such as",
+            "pos": "phr.",
+            "zh": "例如；比如",
+            "inEssay": "such as Chinese, math, English and history",
+            "inEssayZh": "比如语文、数学、英语和历史"
+          },
+          {
+            "w": "favorite",
+            "pos": "adj.",
+            "zh": "最喜欢的",
+            "inEssay": "My favorite teacher is my English teacher.",
+            "inEssayZh": "我最喜欢的老师是我的英语老师。"
+          },
+          {
+            "w": "kind",
+            "pos": "adj.",
+            "zh": "和蔼的；友好的",
+            "inEssay": "She is kind",
+            "inEssayZh": "她很和蔼"
+          },
+          {
+            "w": "busy but happy",
+            "pos": "phr.",
+            "zh": "忙碌而快乐",
+            "inEssay": "My school life is busy but happy.",
+            "inEssayZh": "我的校园生活忙碌而快乐。"
+          },
+          {
+            "w": "learn to do sth.",
+            "pos": "phr.",
+            "zh": "学会做某事",
+            "inEssay": "I am learning to study on my own",
+            "inEssayZh": "我正在学着自己学习"
+          },
+          {
+            "w": "on one's own",
+            "pos": "phr.",
+            "zh": "独自地；靠自己",
+            "note": "= by oneself",
+            "inEssay": "study on my own",
+            "inEssayZh": "自己学习"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Our classroom is bright and clean, with some green plants by the windows.",
+            "zh": "我们的教室明亮又干净，窗边还摆着一些绿色植物。",
+            "pattern": "主语 + is + adj. and adj., with + 名词 + 介词短语",
+            "note": "先用两个形容词概括，再用 with 短语补充细节。迁移：My bedroom is small but tidy, with a desk by the window."
+          },
+          {
+            "en": "Every day, we have classes from 8 a.m. to 4:30 p.m.",
+            "zh": "我们每天从上午 8 点到下午 4 点半上课。",
+            "pattern": "Every day, we have … from … to …",
+            "note": "介绍作息安排的基本句。迁移：Every day, we have lunch from 12:00 to 12:30."
+          },
+          {
+            "en": "She is kind, and her classes are always interesting.",
+            "zh": "她很和蔼，她的课总是很有趣。",
+            "pattern": "句子1, and 句子2.",
+            "note": "用 and 连接两个相关的意思，说明喜欢老师的原因。迁移：He is funny, and his jokes always make us laugh."
+          },
+          {
+            "en": "Here I have many good friends, and I am learning to study on my own.",
+            "zh": "在这里，我有很多好朋友，而且我正在学着自己学习。",
+            "pattern": "I have …, and I am learning to do sth.",
+            "note": "写收获：一个“已经得到的”，一个“正在学会的”。迁移：I have a new hobby, and I am learning to play the guitar."
+          }
+        ],
+        "officialNote": "原参考范文正文约 118 词，超出“100 词左右”的要求；文中写了老师的姓氏 Ms Wang，还用了 learn a lot of knowledge 的中式说法。本范文用 my English teacher 称呼老师，三项内容各成一段，正文 103 词。",
+        "wordCount": "正文 103 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

@@ -4183,50 +4183,47 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "visualId": "en7-yy-u3-writing",
       "passage": "为增进校园文化交流，你们学校将与结对的英国 Tonbridge School 学校开展一次“云访学校”的线上活动。学校指定你为学生代表来介绍学校，请根据提纲完成发言稿的撰写：\n\n【写作提纲】\n1. 问候与自我介绍（Greetings and self-introduction）\n2. 我校的场所及更多相关信息（Places in my school and more information）\n3. 询问有关 Tonbridge School 的问题及感谢本次交流（Questions about Tonbridge School and thanks for communication）\n\n【要求】\n（1）不能出现真实的个人身份信息；\n（2）词数：100 词左右。",
-      "modelEssay": "Dear friends from Tonbridge School,\n\n    Hello everyone! Welcome to our online school tour! My name is Li Hua, and I'm a Grade 7 student. I'm really excited to show you around my beautiful school today.\n\n    Our school is large and modern. In the center stands our bright classroom building with smart whiteboards in every room. Across from it is a large sports field where we raise the flag every Monday morning and do morning exercises. Next to the sports field is my favorite place—the school library. It has thousands of books and comfortable reading corners. Behind the library is a clean dining hall serving delicious food.\n\n    What is Tonbridge School like? What's your favorite place there? Thank you so much for joining this wonderful exchange. I hope we can become good friends!",
+      "modelEssay": "    Hello, everyone! Welcome to our online school visit! I'm Li Hua, a student in Grade 7. Today I'm glad to show you around our school.\n    Our school is big and modern. In front of the classroom building, there is a large sports field. We raise the flag there every Monday morning. The library is across from the sports field, and it has lots of interesting books. The dining hall is next to the library. The food there is tasty.\n    What is Tonbridge School like? Is there a big library in your school too? Thank you for this wonderful exchange! I hope we can be good friends.",
       "handout": {
-        "title": "书面表达讲义 · “云访学校”发言稿的三段式写法",
+        "title": "书面表达《“云访学校”发言稿》· 三段式写作讲义",
         "corePoints": [
-          "审题要点：文体是发言稿（对象是英国 Tonbridge School 的师生），人称以第一人称为主，时态以一般现在时为主；三个要点（问候与自我介绍、介绍我校场所及相关信息、提问并致谢）缺一不可；不能出现真实姓名、校名。",
-          "结构：开头称呼 Dear friends from Tonbridge School, + Hello everyone! Welcome to ...；第一段自我介绍；第二段按空间顺序介绍 3–4 个场所，每个场所再加一句“在那里做什么 / 有什么”；第三段提 1–2 个问题，再致谢、表达希望。",
-          "高分句型：show you around my school（带你们参观）；In the center stands ...（倒装：……矗立在中央）；Across from it is ...（……在它对面）；a large sports field where we ...（where 引导定语从句）；What is ... like?；Thank you for joining ...；I hope we can ...。",
-          "范文亮点：方位短语 in the center / across from / next to / behind 把各场所串成一张“地图”；用本单元词汇 raise the flag、do morning exercises、smart whiteboards、dining hall；结尾两个问句直接回应提纲第 3 点。",
-          "检查清单：三个要点是否都写到；问句是否用了问号；There be 句型和第三人称单数是否正确；词数是否在 100 左右。"
+          "审题：文体是发言稿，对象是英国 Tonbridge School 的师生；第一人称，一般现在时；提纲三条共六个小点——问候、自我介绍、我校场所、更多信息、提问、致谢；不能出现真实的个人身份信息（用虚拟姓名 Li Hua）；100 词左右。",
+          "结构：第 1 段问候 + 自我介绍（Hello, everyone! Welcome to our online school visit! I'm Li Hua, a student in Grade 7.）→ 第 2 段先总说学校，再按空间顺序介绍场所，每个场所配一条信息 → 第 3 段提问 + 致谢 + 祝愿。",
+          "场所句（范文）：In front of the classroom building, there is a large sports field. We raise the flag there every Monday morning. The library is across from the sports field, and it has lots of interesting books. The dining hall is next to the library.",
+          "提问与致谢（范文）：What is Tonbridge School like? Is there a big library in your school too? Thank you for this wonderful exchange!",
+          "高分细节：There is（不是 There have）；in front of / across from / next to 介词不漏；every Monday morning 前不加 on；问句用疑问语序和问号；发言稿不写 Yours 落款。"
         ],
         "vocabulary": [
-          "online school tour 线上校园参观",
+          "online 在线的",
+          "school visit 参观学校",
           "show sb. around 带某人参观",
-          "Grade 7 七年级",
           "modern 现代化的",
-          "across from 在……对面",
-          "next to 在……旁边",
-          "behind 在……后面",
+          "in front of 在……前面",
+          "classroom building 教学楼",
+          "sports field 运动场",
           "raise the flag 升旗",
-          "do morning exercises 做早操",
+          "across from 在……对面",
           "dining hall 餐厅",
-          "comfortable 舒适的",
-          "exchange 交流"
+          "next to 在……旁边",
+          "tasty 美味的",
+          "What is ... like? ……是什么样的？",
+          "exchange n. 交流",
+          "thank you for ... 为……而感谢"
         ],
-        "tips": "很多同学只介绍自己的学校而漏写提纲第 3 点。结尾一定要写出至少一个关于 Tonbridge School 的问句（如 What is your school like?），再加一句感谢。"
+        "tips": "很多同学只顾介绍自己的学校而漏写提纲第 3 条。动笔前把六个小点列在草稿上，写完一个勾一个；介绍场所时“一个场所两句话：在哪里 + 有什么 / 做什么”。全文以 90–110 词为宜，本范文 106 词。"
       },
       "subtitle": "第86题，满分25分。以学生代表身份写一篇“云访学校”线上活动发言稿，100 词左右。",
       "translation": [
         {
           "para": 1,
-          "en": "Dear friends from Tonbridge School,",
-          "zh": "来自 Tonbridge 学校的亲爱的朋友们：",
-          "words": []
-        },
-        {
-          "para": 2,
-          "en": "Hello everyone!",
+          "en": "Hello, everyone!",
           "zh": "大家好！",
           "words": []
         },
         {
-          "para": 2,
-          "en": "Welcome to our online school tour!",
-          "zh": "欢迎来参加我们的线上校园参观活动！",
+          "para": 1,
+          "en": "Welcome to our online school visit!",
+          "zh": "欢迎来到我们的“云访学校”活动！",
           "words": [
             {
               "w": "welcome to ...",
@@ -4239,16 +4236,16 @@ window.JINAN_PAPERS.push({
               "zh": "在线的；网上的"
             },
             {
-              "w": "tour",
+              "w": "visit",
               "pos": "n.",
-              "zh": "参观；游览"
+              "zh": "参观；访问"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "My name is Li Hua, and I'm a Grade 7 student.",
-          "zh": "我叫李华，是一名七年级学生。",
+          "para": 1,
+          "en": "I'm Li Hua, a student in Grade 7.",
+          "zh": "我是李华，七年级的一名学生。",
           "words": [
             {
               "w": "grade",
@@ -4258,14 +4255,14 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "I'm really excited to show you around my beautiful school today.",
-          "zh": "今天能带大家参观我美丽的学校，我真的很激动。",
+          "para": 1,
+          "en": "Today I'm glad to show you around our school.",
+          "zh": "今天我很高兴带大家参观一下我们的学校。",
           "words": [
             {
-              "w": "excited",
+              "w": "glad",
               "pos": "adj.",
-              "zh": "激动的；兴奋的"
+              "zh": "高兴的"
             },
             {
               "w": "show sb. around",
@@ -4275,9 +4272,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "Our school is large and modern.",
-          "zh": "我们的学校又大又现代化。",
+          "para": 2,
+          "en": "Our school is big and modern.",
+          "zh": "我们的学校又大又现代。",
           "words": [
             {
               "w": "modern",
@@ -4287,134 +4284,94 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "In the center stands our bright classroom building with smart whiteboards in every room.",
-          "zh": "学校中央矗立着我们明亮的教学楼，每间教室都配有智能白板。",
+          "para": 2,
+          "en": "In front of the classroom building, there is a large sports field.",
+          "zh": "教学楼前面有一个大运动场。",
           "words": [
             {
-              "w": "center",
-              "pos": "n.",
-              "zh": "中心；中央"
+              "w": "in front of",
+              "pos": "phr.",
+              "zh": "在……前面"
             },
             {
-              "w": "stand",
-              "pos": "v.",
-              "zh": "矗立；位于"
+              "w": "classroom building",
+              "pos": "phr.",
+              "zh": "教学楼"
             },
             {
-              "w": "bright",
-              "pos": "adj.",
-              "zh": "明亮的"
-            },
-            {
-              "w": "smart",
-              "pos": "adj.",
-              "zh": "智能的"
-            },
-            {
-              "w": "whiteboard",
-              "pos": "n.",
-              "zh": "白板"
+              "w": "sports field",
+              "pos": "phr.",
+              "zh": "运动场；操场"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Across from it is a large sports field where we raise the flag every Monday morning and do morning exercises.",
-          "zh": "教学楼对面是一个大运动场，我们每周一早上在那里升旗，也在那里做早操。",
+          "para": 2,
+          "en": "We raise the flag there every Monday morning.",
+          "zh": "每周一早上我们都在那里升旗。",
           "words": [
+            {
+              "w": "raise the flag",
+              "pos": "phr.",
+              "zh": "升旗"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The library is across from the sports field, and it has lots of interesting books.",
+          "zh": "图书馆在运动场的对面，里面有很多有趣的书。",
+          "words": [
+            {
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            },
             {
               "w": "across from",
               "pos": "phr.",
               "zh": "在……对面"
             },
             {
-              "w": "sports field",
+              "w": "lots of",
               "pos": "phr.",
-              "zh": "运动场"
-            },
-            {
-              "w": "raise the flag",
-              "pos": "phr.",
-              "zh": "升旗"
-            },
-            {
-              "w": "do morning exercises",
-              "pos": "phr.",
-              "zh": "做早操"
+              "zh": "许多"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "Next to the sports field is my favorite place—the school library.",
-          "zh": "运动场旁边是我最喜欢的地方——学校图书馆。",
+          "para": 2,
+          "en": "The dining hall is next to the library.",
+          "zh": "餐厅在图书馆旁边。",
           "words": [
+            {
+              "w": "dining hall",
+              "pos": "phr.",
+              "zh": "餐厅；食堂"
+            },
             {
               "w": "next to",
               "pos": "phr.",
               "zh": "在……旁边"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The food there is tasty.",
+          "zh": "那里的饭菜很好吃。",
+          "words": [
             {
-              "w": "favorite",
+              "w": "tasty",
               "pos": "adj.",
-              "zh": "最喜欢的"
+              "zh": "美味的；可口的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "It has thousands of books and comfortable reading corners.",
-          "zh": "那里有成千上万本书和舒适的阅读角。",
-          "words": [
-            {
-              "w": "thousands of",
-              "pos": "phr.",
-              "zh": "成千上万的；数以千计的"
-            },
-            {
-              "w": "comfortable",
-              "pos": "adj.",
-              "zh": "舒适的"
-            },
-            {
-              "w": "corner",
-              "pos": "n.",
-              "zh": "角落（reading corner 阅读角）"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Behind the library is a clean dining hall serving delicious food.",
-          "zh": "图书馆后面是一个干净的餐厅，供应美味的饭菜。",
-          "words": [
-            {
-              "w": "behind",
-              "pos": "prep.",
-              "zh": "在……后面"
-            },
-            {
-              "w": "dining hall",
-              "pos": "phr.",
-              "zh": "餐厅"
-            },
-            {
-              "w": "serve",
-              "pos": "v.",
-              "zh": "供应（饭菜）"
-            },
-            {
-              "w": "delicious",
-              "pos": "adj.",
-              "zh": "美味的"
-            }
-          ]
-        },
-        {
-          "para": 4,
           "en": "What is Tonbridge School like?",
-          "zh": "Tonbridge 学校是什么样的？",
+          "zh": "Tonbridge School 是什么样的呢？",
           "words": [
             {
               "w": "What is ... like?",
@@ -4424,25 +4381,20 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "What's your favorite place there?",
-          "zh": "你们在学校里最喜欢的地方是哪里？",
+          "para": 3,
+          "en": "Is there a big library in your school too?",
+          "zh": "你们学校也有一个大图书馆吗？",
           "words": []
         },
         {
-          "para": 4,
-          "en": "Thank you so much for joining this wonderful exchange.",
-          "zh": "非常感谢大家参加这次精彩的交流。",
+          "para": 3,
+          "en": "Thank you for this wonderful exchange!",
+          "zh": "感谢这次精彩的交流！",
           "words": [
             {
-              "w": "thank sb. for doing sth.",
+              "w": "thank you for ...",
               "pos": "phr.",
-              "zh": "因做某事而感谢某人"
-            },
-            {
-              "w": "join",
-              "pos": "v.",
-              "zh": "参加；加入"
+              "zh": "因……而感谢你"
             },
             {
               "w": "wonderful",
@@ -4457,23 +4409,384 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "I hope we can become good friends!",
-          "zh": "希望我们能成为好朋友！",
+          "para": 3,
+          "en": "I hope we can be good friends.",
+          "zh": "希望我们能成为好朋友。",
           "words": [
             {
               "w": "hope",
               "pos": "v.",
               "zh": "希望"
-            },
-            {
-              "w": "become",
-              "pos": "v.",
-              "zh": "成为"
             }
           ]
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "发言稿 · “云访学校”线上活动中代表学校发言：向外国同龄人问好、自我介绍、介绍学校、提问并致谢",
+          "audience": "结对的英国 Tonbridge School 的师生——在线上听你介绍学校；你是学校指定的学生代表",
+          "person": "第一人称为主（I / we / our school）；直接对听众说话、提问时用 you / your school",
+          "tense": "一般现在时：介绍学校现在的样子和平时的活动（is, there is, raise, has）；最后表达愿望用 I hope we can …",
+          "wordLimit": "原题要求词数 100 词左右，没有给出开头或结尾，全文都计入词数。“左右”按 90–110 词把握，本文 106 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "提纲 1：问候（Greetings）",
+              "quote": [
+                "Hello, everyone!",
+                "Welcome to our online school visit!"
+              ]
+            },
+            {
+              "point": "提纲 1：自我介绍（self-introduction）",
+              "quote": "I'm Li Hua, a student in Grade 7."
+            },
+            {
+              "point": "提纲 2：我校的场所（Places in my school）",
+              "quote": [
+                "In front of the classroom building, there is a large sports field.",
+                "The library is across from the sports field",
+                "The dining hall is next to the library."
+              ]
+            },
+            {
+              "point": "提纲 2：更多相关信息（more information）",
+              "quote": [
+                "Our school is big and modern.",
+                "We raise the flag there every Monday morning.",
+                "it has lots of interesting books",
+                "The food there is tasty."
+              ]
+            },
+            {
+              "point": "提纲 3：询问有关 Tonbridge School 的问题（Questions about Tonbridge School）",
+              "quote": [
+                "What is Tonbridge School like?",
+                "Is there a big library in your school too?"
+              ]
+            },
+            {
+              "point": "提纲 3：感谢本次交流（thanks for communication）",
+              "quote": "Thank you for this wonderful exchange!"
+            }
+          ],
+          "notes": [
+            "文体是发言稿，不是书信：开口用 Hello, everyone! 向听众问好，结尾用致谢和祝愿收尾，不需要 Dear … 的称呼，也不写 Yours 落款。",
+            "提纲三条，每条其实有两个小点：问候 + 自我介绍；场所 + 更多信息；提问 + 致谢，一共六个小点，一个都不能漏。最容易漏的是第 3 条的“提问”。",
+            "“不能出现真实的个人身份信息”：自我介绍用考试通用的虚拟姓名 Li Hua，只说年级；不写真实姓名、校名、班级、电话等。",
+            "介绍场所正好用上 Unit 3 My School 的核心语言：There be 句型 + 方位短语 in front of / across from / next to，每说一个场所，再补一条“在那里做什么 / 有什么”的信息。",
+            "提问要问对方学校（Tonbridge School / your school），用特殊疑问句或一般疑问句，句末用问号。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 问候与自我介绍（4 句）",
+            "content": "问好 → 欢迎 → 我是谁（姓名 + 年级）→ 今天要带大家参观学校。",
+            "purpose": "完成提纲第 1 条；最后一句 show you around our school 自然引出第 2 段。"
+          },
+          {
+            "part": "第 2 段 · 介绍学校场所（6 句）",
+            "content": "先总说学校（big and modern）→ 运动场 + 升旗 → 图书馆 + 书 → 餐厅 + 饭菜。用方位短语把场所一个接一个连起来。",
+            "purpose": "完成提纲第 2 条：每个场所都写“在哪里 + 一条信息”，像带着听众走一圈。"
+          },
+          {
+            "part": "第 3 段 · 提问与致谢（4 句）",
+            "content": "两个关于 Tonbridge School 的问题 → 感谢这次交流 → 希望成为朋友。",
+            "purpose": "完成提纲第 3 条；用问题把“介绍”变成“交流”，再用祝愿收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "开口问好，欢迎听众",
+            "detail": "发言稿第一句要向全体听众问好：Hello, everyone!（everyone 前加逗号）。接着欢迎大家来参加这次活动：Welcome to our online school visit!，welcome to … 是“欢迎来到……”，online 意思是“线上的”，school visit 是“参观学校”，三个词合起来就是题目里的“云访学校”。两句都用感叹号，语气热情。",
+            "write": [
+              "Hello, everyone!",
+              "Welcome to our online school visit!"
+            ],
+            "why": "问候和欢迎是发言稿的标准开场，提纲第 1 条的“问候”在第一行就完成了。"
+          },
+          {
+            "title": "自我介绍，并引出今天的主题",
+            "detail": "自我介绍不要写真实信息，用虚拟姓名 Li Hua，再用同位语说明身份：I'm Li Hua, a student in Grade 7.（逗号后面的 a student in Grade 7 补充说明“我是谁”）。然后说今天要做什么：Today I'm glad to show you around our school.，show sb. around 是“带某人参观”，这句话把听众的注意力引到学校上，第 2 段就可以开始介绍了。",
+            "write": [
+              "I'm Li Hua, a student in Grade 7.",
+              "Today I'm glad to show you around our school."
+            ],
+            "why": "姓名 + 年级就是简洁完整的自我介绍；show you around 承上启下，段与段之间衔接自然。"
+          },
+          {
+            "title": "先用一句话总说学校",
+            "detail": "介绍场所之前，先给听众一个总体印象：Our school is big and modern.（又大又现代）。这句和本单元“What's your school like?”的回答方式一样：主语 + is + 形容词 and 形容词。先总后分，听众更容易跟上。",
+            "write": "Our school is big and modern.",
+            "why": "先总说再分说，结构清楚；这句同时也是提纲第 2 条“更多相关信息”的一部分。"
+          },
+          {
+            "title": "介绍第一个场所：运动场 + 升旗",
+            "detail": "用 There be 句型介绍“某处有某物”：In front of the classroom building, there is a large sports field.，方位短语 in front of（在……前面）放句首，一下子就告诉听众运动场在哪里。接着补一条信息：We raise the flag there every Monday morning.，raise the flag 是“升旗”，every Monday morning 前面不加介词，there 指运动场。",
+            "write": [
+              "In front of the classroom building, there is a large sports field.",
+              "We raise the flag there every Monday morning."
+            ],
+            "why": "“在哪里 + 做什么”两句写一个场所，场所和信息两个要点同时拿到；用的正是本单元的重点表达。"
+          },
+          {
+            "title": "用 across from / next to 接着介绍图书馆和餐厅",
+            "detail": "第二个场所以运动场为参照：The library is across from the sports field（across from 在……对面），再用 and 接上图书馆的信息 it has lots of interesting books。第三个场所以图书馆为参照：The dining hall is next to the library.（next to 在……旁边），再补一句 The food there is tasty.（tasty 美味的）。每个新场所都以上一个场所为参照，听众就像跟着你在校园里走了一圈。",
+            "write": [
+              "The library is across from the sports field, and it has lots of interesting books.",
+              "The dining hall is next to the library.",
+              "The food there is tasty."
+            ],
+            "why": "方位短语一环扣一环，空间顺序清楚，句与句之间没有跳跃；每个场所都配了一条具体信息。"
+          },
+          {
+            "title": "向 Tonbridge School 提两个问题",
+            "detail": "提纲第 3 条要求提问，问的是对方学校。第一个问题问总体情况：What is Tonbridge School like?（……是什么样的？），注意语序是 What is + 主语 + like?。第二个问题与前面介绍的图书馆呼应：Is there a big library in your school too?，用 There be 的一般疑问句，too 表示“你们也有吗”。两句末尾都用问号。",
+            "write": [
+              "What is Tonbridge School like?",
+              "Is there a big library in your school too?"
+            ],
+            "why": "问题紧扣交流对象和前文内容，一个特殊疑问句、一个一般疑问句，句式有变化。"
+          },
+          {
+            "title": "致谢 + 祝愿，结束发言",
+            "detail": "提纲第 3 条的后半部分是感谢本次交流：Thank you for this wonderful exchange!，thank you for + 名词 是“为……而感谢”，exchange 在这里是名词“交流”。最后一句表达希望：I hope we can be good friends.，hope 后面直接跟一个句子。发言稿到这里自然结束，不需要落款。",
+            "write": [
+              "Thank you for this wonderful exchange!",
+              "I hope we can be good friends."
+            ],
+            "why": "感谢点题，祝愿收尾，发言完整有礼貌；提纲最后一个小点也落实了。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 六个小点（问候、自我介绍、场所、信息、提问、致谢）是否都有对应句；② There be 和方位短语：there is a large sports field、in front of、across from、next to 都不漏 of / from / to；③ 两个问句语序正确、用问号；④ 全文 106 词，在 90–110 词之间；⑤ 没有真实姓名、校名，只用了虚拟姓名 Li Hua。",
+            "why": "要点、语言、格式、字数、规范逐项落实，就是第一档的标准。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，覆盖所有内容要点；语言准确，结构丰富；行文连贯；文体格式恰当，达到交流目的。本文提纲三条六个小点全部写到，没有语言错误，三段对应三条提纲，完全符合第一档。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "问候（Hello, everyone! Welcome to …）、自我介绍（I'm Li Hua, a student in Grade 7.）、三个场所（sports field、library、dining hall）各配一条信息（升旗、有很多书、饭菜好吃）、两个关于 Tonbridge School 的问题、一句致谢，提纲内容一项不缺。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。用到了 Unit 3 的核心句型和词汇：There be 句型、in front of / across from / next to、raise the flag、dining hall、What is … like?、Is there …?；还有 show sb. around、thank you for …、I hope we can … 等交际用语，句式有陈述句、感叹句、两种疑问句。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三条提纲；第 1 段最后一句 show you around our school 引出第 2 段；第 2 段先总说（big and modern）再按空间顺序分说，每个场所以上一个场所为参照；第 3 段的问题 Is there a big library in your school too? 回扣了前面介绍的图书馆。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "发言稿格式正确：以 Hello, everyone! 开场，以致谢和祝愿收尾，没有误用书信称呼和落款；对外国同龄人说话，语气热情、礼貌。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "全文 106 词，符合“100 词左右”；只用了虚拟姓名 Li Hua 和年级，没有出现真实的个人身份信息和校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "There have a big sports field in our school.",
+            "right": "There is a big sports field in our school.",
+            "why": "表示“某处有某物”用 There be 句型，不能写成 There have；单数名词用 there is。"
+          },
+          {
+            "wrong": "The library is in front the classroom building.",
+            "right": "The library is in front of the classroom building.",
+            "why": "方位短语要完整：in front of、across from、next to，介词 of / from / to 不能漏。"
+          },
+          {
+            "wrong": "We raise the flag on every Monday morning.",
+            "right": "We raise the flag every Monday morning.",
+            "why": "时间短语前有 every 时，前面不再加介词 on / in。"
+          },
+          {
+            "wrong": "What Tonbridge School is like?",
+            "right": "What is Tonbridge School like?",
+            "why": "特殊疑问句要用疑问语序：What + is + 主语 + like?，句末用问号。"
+          },
+          {
+            "wrong": "Are there a big library in your school?",
+            "right": "Is there a big library in your school?",
+            "why": "There be 的 be 动词与后面的名词保持一致：a big library 是单数，用 Is there。"
+          },
+          {
+            "wrong": "只介绍自己的学校，最后写 That's all. Thank you!",
+            "right": "结尾先问 Tonbridge School 的情况，再感谢这次交流：What is Tonbridge School like? … Thank you for this wonderful exchange!",
+            "why": "提纲第 3 条要求“询问有关 Tonbridge School 的问题”，漏写提问就是漏掉一个要点，会直接降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "welcome to ...",
+            "pos": "phr.",
+            "zh": "欢迎来到……",
+            "inEssay": "Welcome to our online school visit!",
+            "inEssayZh": "欢迎来到我们的“云访学校”活动！"
+          },
+          {
+            "w": "online",
+            "pos": "adj.",
+            "zh": "在线的；网上的",
+            "inEssay": "our online school visit",
+            "inEssayZh": "我们的线上参观学校活动"
+          },
+          {
+            "w": "show sb. around",
+            "pos": "phr.",
+            "zh": "带某人参观",
+            "note": "show sb. around + 地点：带某人参观某地",
+            "inEssay": "show you around our school",
+            "inEssayZh": "带你们参观我们的学校"
+          },
+          {
+            "w": "modern",
+            "pos": "adj.",
+            "zh": "现代化的",
+            "inEssay": "Our school is big and modern.",
+            "inEssayZh": "我们的学校又大又现代。"
+          },
+          {
+            "w": "in front of",
+            "pos": "phr.",
+            "zh": "在……前面",
+            "note": "in the front of 在……（内部的）前部",
+            "inEssay": "In front of the classroom building",
+            "inEssayZh": "在教学楼前面"
+          },
+          {
+            "w": "classroom building",
+            "pos": "phr.",
+            "zh": "教学楼",
+            "inEssay": "the classroom building",
+            "inEssayZh": "教学楼"
+          },
+          {
+            "w": "sports field",
+            "pos": "phr.",
+            "zh": "运动场；操场",
+            "inEssay": "a large sports field",
+            "inEssayZh": "一个大运动场"
+          },
+          {
+            "w": "raise the flag",
+            "pos": "phr.",
+            "zh": "升旗",
+            "inEssay": "We raise the flag there every Monday morning.",
+            "inEssayZh": "每周一早上我们都在那里升旗。"
+          },
+          {
+            "w": "across from",
+            "pos": "phr.",
+            "zh": "在……对面",
+            "inEssay": "across from the sports field",
+            "inEssayZh": "在运动场对面"
+          },
+          {
+            "w": "lots of",
+            "pos": "phr.",
+            "zh": "许多（= a lot of）",
+            "inEssay": "it has lots of interesting books",
+            "inEssayZh": "里面有很多有趣的书"
+          },
+          {
+            "w": "dining hall",
+            "pos": "phr.",
+            "zh": "餐厅；食堂",
+            "inEssay": "The dining hall is next to the library.",
+            "inEssayZh": "餐厅在图书馆旁边。"
+          },
+          {
+            "w": "next to",
+            "pos": "phr.",
+            "zh": "在……旁边",
+            "inEssay": "next to the library",
+            "inEssayZh": "在图书馆旁边"
+          },
+          {
+            "w": "tasty",
+            "pos": "adj.",
+            "zh": "美味的；可口的",
+            "note": "= delicious",
+            "inEssay": "The food there is tasty.",
+            "inEssayZh": "那里的饭菜很好吃。"
+          },
+          {
+            "w": "What is ... like?",
+            "pos": "phr.",
+            "zh": "……是什么样的？",
+            "note": "问外貌、特点；回答用 It's big and modern. 等",
+            "inEssay": "What is Tonbridge School like?",
+            "inEssayZh": "Tonbridge School 是什么样的呢？"
+          },
+          {
+            "w": "exchange",
+            "pos": "n.",
+            "zh": "交流；交换",
+            "inEssay": "this wonderful exchange",
+            "inEssayZh": "这次精彩的交流"
+          },
+          {
+            "w": "thank you for ...",
+            "pos": "phr.",
+            "zh": "为……而感谢你",
+            "note": "for 后接名词或动词 -ing",
+            "inEssay": "Thank you for this wonderful exchange!",
+            "inEssayZh": "感谢这次精彩的交流！"
+          },
+          {
+            "w": "hope",
+            "pos": "v.",
+            "zh": "希望",
+            "note": "hope + 句子 / hope to do sth.",
+            "inEssay": "I hope we can be good friends.",
+            "inEssayZh": "希望我们能成为好朋友。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "Today I'm glad to show you around our school.",
+            "zh": "今天我很高兴带大家参观一下我们的学校。",
+            "pattern": "I'm glad to do sth. / show sb. around + 地点",
+            "note": "发言稿、介绍类作文开头常用来引出主题。迁移：I'm glad to show you around my home."
+          },
+          {
+            "en": "In front of the classroom building, there is a large sports field.",
+            "zh": "教学楼前面有一个大运动场。",
+            "pattern": "方位短语, there is / are + 名词.",
+            "note": "There be 句型表示“某处有某物”，方位短语放句首，先告诉听众在哪里。迁移：Behind the library, there is a beautiful garden."
+          },
+          {
+            "en": "The library is across from the sports field, and it has lots of interesting books.",
+            "zh": "图书馆在运动场的对面，里面有很多有趣的书。",
+            "pattern": "A is across from / next to B, and it has …",
+            "note": "以上一个场所为参照介绍下一个场所，再用 and 补一条信息，介绍校园、社区都适用。迁移：The gym is next to the music hall, and we often play basketball in it."
+          },
+          {
+            "en": "What is Tonbridge School like?",
+            "zh": "Tonbridge School 是什么样的呢？",
+            "pattern": "What is + 主语 + like?",
+            "note": "询问人或事物的特点；注意 like 是介词，放在句末。迁移：What is your new teacher like?"
+          },
+          {
+            "en": "Is there a big library in your school too?",
+            "zh": "你们学校也有一个大图书馆吗？",
+            "pattern": "Is there + a / an + 单数名词 + 地点?",
+            "note": "There be 的一般疑问句，把 is 提到 there 前面；肯定回答 Yes, there is.。迁移：Is there a dining hall in your school?"
+          }
+        ],
+        "officialNote": "原参考范文正文 128 词，超出“100 词左右”的要求，并以书信式称呼 Dear friends from Tonbridge School, 开头；其中 In the center stands our bright classroom building … 等倒装句超出七年级上册的语法范围。本范文 106 词，按发言稿格式以 Hello, everyone! 开场，用 Unit 3 所学的 There be 和 in front of / across from / next to 介绍学校，提纲六个小点逐一写到。",
+        "wordCount": "全文 106 词"
+      }
     }
   ]
 });

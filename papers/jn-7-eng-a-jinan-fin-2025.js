@@ -5005,7 +5005,384 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分。词数 100 左右，开头已给出，不计入总词数。",
       "visualId": "eng7a_jn25_q52_timetable",
       "passage": "72. 假定你是李华，国外友好学校计划派部分学生下周一来你校参观，你的笔友 Flora 是其中一员。请你根据上方表格内容，用英语给她写一封电子邮件，欢迎她来访，并介绍你班每周一的课程及活动安排。\n\n注意：\n1. 词数 100 左右，开头已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\nDear Flora,\n    I'm happy to hear that you will come to our school next Monday. I'm writing to tell you the Monday activities of my class.\n    _____________________________________________________________________\n    _____________________________________________________________________\n                                                                    Yours,\n                                                                    Li Hua",
-      "modelEssay": "Dear Flora,\n    I'm happy to hear that you will come to our school next Monday. I'm writing to tell you the Monday activities of my class.\n    At 7:20 in the morning, we raise the flag together on the sports field. It is a special way to start the week. From 8:00 to 9:30, we have Chinese and maths classes. After that, we go outside to do some sports activities to relax. Then we have music and history from 10:30 to 12:00. Both subjects are very interesting.\n    At noon, we have lunch in the dining hall and take a short break. In the afternoon, our English and PE classes are from 14:00 to 15:30. From 15:30 to 17:00, we join the science club activities and do fun experiments together.\n    Welcome to our school! I'm sure you will have a great time here.\n                                                                    Yours,\n                                                                    Li Hua",
+      "modelEssay": "Dear Flora,\n    I'm happy to hear that you will come to our school next Monday. I'm writing to tell you the Monday activities of my class.\n    At 7:20 in the morning, we raise the flag on the sports field. From 8:00 to 9:30, we have Chinese and maths. After that, we do sports activities outside. From 10:30 to 12:00, we have music and history. Then we have lunch in the dining hall and take a short rest.\n    In the afternoon, we have English and PE from 14:00 to 15:30. From 15:30 to 17:00, we have science club activities. We can do interesting experiments together.\n    Welcome to our school, Flora! I'm sure you will have a great time with us.\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（欢迎笔友来访 + 按表格介绍周一的课程与活动）：本质是“按时间顺序把表格写成通顺的短文”",
+          "audience": "笔友 Flora——国外友好学校的学生，下周一要来我校参观，想知道那天我们班怎么安排",
+          "person": "第一人称为主：介绍全班的安排用 we，自己的感受用 I；对 Flora 说话用 you",
+          "tense": "一般现在时介绍每周一固定的安排（raise, have, do, take, can do）；说 Flora 来访这件将来的事用一般将来时（will have）",
+          "wordLimit": "原题要求词数 100 左右，开头已给出，不计入总词数（称呼和落款也是题目印好的）。“左右”按 90–110 词把握。本文正文按本站计数 102 词；本站把 7:20 这类时间记作 2 个词，若每个时间只算 1 个词，则为 93 词，同样在范围内",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear Flora,",
+            "I'm happy to hear that you will come to our school next Monday. I'm writing to tell you the Monday activities of my class.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "欢迎 Flora 来访",
+              "quote": [
+                "Welcome to our school, Flora!",
+                "I'm sure you will have a great time with us."
+              ]
+            },
+            {
+              "point": "表格 ①：7:20 升旗仪式",
+              "quote": "At 7:20 in the morning, we raise the flag on the sports field."
+            },
+            {
+              "point": "表格 ②：8:00—9:30 语文、数学",
+              "quote": "From 8:00 to 9:30, we have Chinese and maths."
+            },
+            {
+              "point": "表格 ③：体育活动",
+              "quote": "After that, we do sports activities outside."
+            },
+            {
+              "point": "表格 ④：10:30—12:00 音乐、历史",
+              "quote": "From 10:30 to 12:00, we have music and history."
+            },
+            {
+              "point": "表格 ⑤：午餐和休息",
+              "quote": "Then we have lunch in the dining hall and take a short rest."
+            },
+            {
+              "point": "表格 ⑥：14:00—15:30 英语、体育",
+              "quote": "In the afternoon, we have English and PE from 14:00 to 15:30."
+            },
+            {
+              "point": "表格 ⑦：15:30—17:00 科学社团活动",
+              "quote": [
+                "From 15:30 to 17:00, we have science club activities.",
+                "We can do interesting experiments together."
+              ]
+            }
+          ],
+          "notes": [
+            "表格一共七行，每一行都是一个要点，一行至少写一句；最容易漏的是没有具体时间的两行——“体育活动”和“午餐和休息”，要用 After that、Then 这样的顺序词把它们写进去。",
+            "称呼 Dear Flora、开头两句和落款 Yours, / Li Hua 是题目印好的，照抄，不计入词数。给出的开头最后一句是 I'm writing to tell you the Monday activities of my class.，所以正文直接从 7:20 写起；“欢迎来访”放在结尾作收束最自然——位置可前可后，但一定要写。",
+            "时间的写法：具体时刻前用 at（At 7:20），一段时间用 from … to …（From 8:00 to 9:30），时间可以照表格写成 8:00、14:00。",
+            "学科名的大小写：Chinese、English 首字母必须大写；maths、music、history、PE（缩写本身大写）按原样写。",
+            "可以适当增加细节使行文连贯（如“在运动场上”“一起做实验”），但不能改动表格里的时间和内容；不得出现真实的人名、校名。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 第 1 段 · 开头（已给出）",
+            "content": "照抄 Dear Flora, 和两句开头：听说你要来 + 我来介绍周一的安排。",
+            "purpose": "格式完整；开头已经说明写信目的，正文直接进入安排。"
+          },
+          {
+            "part": "第 2 段 · 上午和中午（5 句）",
+            "content": "7:20 升旗 → 8:00—9:30 语文、数学 → 体育活动 → 10:30—12:00 音乐、历史 → 午餐和休息。",
+            "purpose": "表格前五行按时间顺序一句一项，用 At / From … to … / After that / Then 串成一条时间线。"
+          },
+          {
+            "part": "第 3 段 · 下午（3 句）",
+            "content": "14:00—15:30 英语、体育 → 15:30—17:00 科学社团 + 一句细节。",
+            "purpose": "上午、下午分段，层次清楚；最后一项加一句细节，让介绍不像流水账。"
+          },
+          {
+            "part": "第 4 段 · 欢迎 + 落款",
+            "content": "Welcome to our school, Flora! I'm sure you will have a great time with us. + 照抄落款。",
+            "purpose": "完成“欢迎来访”这一要点，以热情的祝愿收尾。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄称呼和开头，看清表格再动笔",
+            "detail": "Dear Flora, 和两句开头一字不改地抄上，它们不计入词数。开头已经说“我写信是要告诉你我们班周一的活动”，所以正文的任务很明确：按表格从上到下，把七行内容一行一句写出来。动笔前先想好时态——这是每周一都一样的安排，用一般现在时；人称用 we（我们班）。",
+            "write": [
+              "Dear Flora,",
+              "I'm happy to hear that you will come to our school next Monday.",
+              "I'm writing to tell you the Monday activities of my class."
+            ],
+            "why": "格式与题目一致；先定好时态和人称，后面每句都不会出错。"
+          },
+          {
+            "title": "第 1 项：7:20 升旗——时刻前用 at",
+            "detail": "表格第一行是 7:20 升旗仪式。具体的时刻前用介词 at：At 7:20 in the morning（in the morning 点明是早上）。“升旗”用 raise the flag，flag 前加 the。再补一个合理的地点 on the sports field，让画面更具体。时间状语放句首，后面加逗号。",
+            "write": "At 7:20 in the morning, we raise the flag on the sports field.",
+            "why": "第一个要点一句写清：时间、活动、地点都有，句首时间状语也为后面的时间线定好了格式。"
+          },
+          {
+            "title": "第 2、3 项：语文数学 + 体育活动",
+            "detail": "第二行是一段时间，用 from … to …：From 8:00 to 9:30, we have Chinese and maths.，“上某课”直接用 have + 学科，Chinese 首字母大写。第三行“体育活动”没有写时间，它排在 9:30 之后、10:30 之前，就用顺序词 After that（那之后）引出：After that, we do sports activities outside.，outside 说明在室外。",
+            "write": [
+              "From 8:00 to 9:30, we have Chinese and maths.",
+              "After that, we do sports activities outside."
+            ],
+            "why": "没有时间的一项用顺序词接上，不漏要点，时间线也没有断。"
+          },
+          {
+            "title": "第 4、5 项：音乐历史 + 午餐休息",
+            "detail": "第四行同样用 From … to …：From 10:30 to 12:00, we have music and history.。第五行“午餐和休息”也没有具体时间，用 Then 引出：Then we have lunch in the dining hall and take a short rest.，一句话里用 and 连接两个动作 have lunch 和 take a rest，正好对应“午餐”和“休息”两件事；in the dining hall 是增加的合理细节。",
+            "write": [
+              "From 10:30 to 12:00, we have music and history.",
+              "Then we have lunch in the dining hall and take a short rest."
+            ],
+            "why": "顺序词 After that、Then 交替使用，避免句句都是 From … to …；午餐、休息两件事一个不漏。"
+          },
+          {
+            "title": "下午另起一段，换个时间状语的位置",
+            "detail": "下午的安排另起一段，用 In the afternoon 开头，读者一看就知道进入了下午。这一句把具体时间放到句末：we have English and PE from 14:00 to 15:30.，和上午那几句“时间放句首”的写法形成变化，不显得单调。English 首字母大写，PE 是体育课的缩写，两个字母都大写。",
+            "write": "In the afternoon, we have English and PE from 14:00 to 15:30.",
+            "why": "分段体现上午、下午两个层次；同一种意思换一种语序，语言就有了变化。"
+          },
+          {
+            "title": "最后一项：科学社团 + 一句细节",
+            "detail": "最后一行是 15:30—17:00 科学社团活动：From 15:30 to 17:00, we have science club activities.。表格只写了“科学社团活动”，可以合理补一句社团里做什么：We can do interesting experiments together.（做实验 do experiments，用复数）。这句细节让结尾的安排更生动，也让 Flora 对这一天有期待。",
+            "write": [
+              "From 15:30 to 17:00, we have science club activities.",
+              "We can do interesting experiments together."
+            ],
+            "why": "七个要点全部写完；补充的细节合理、不改变表格内容，属于题目允许的“适当增加细节”。"
+          },
+          {
+            "title": "表达欢迎，热情收尾，再抄落款",
+            "detail": "题目要求“欢迎她来访”，用最地道的 Welcome to our school, Flora!（不要写成 Welcome to come to …）。再用 I'm sure + 句子表达祝愿：I'm sure you will have a great time with us.，说的是 Flora 来访那天的事，所以用一般将来时 will have。最后照抄落款 Yours, / Li Hua。",
+            "write": [
+              "Welcome to our school, Flora!",
+              "I'm sure you will have a great time with us.",
+              "Yours,",
+              "Li Hua"
+            ],
+            "why": "“欢迎来访”这一要点用一句地道的英语完成；祝愿句与开头“听说你要来”首尾呼应。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 表格七行 + 欢迎，一共八个要点，逐一打勾；② 时间介词：At 7:20、From … to …；③ 学科大小写：Chinese、English、PE 大写，maths、music、history 小写；④ 时态：固定安排用一般现在时，Flora 来访用 will；⑤ 正文 102 词（本站计数），在 90–110 词之间，没有真实的人名、校名。",
+            "why": "要点、语言、格式、字数逐项落实，就是第一档的标准。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，覆盖所有内容要点；语言准确；行文连贯；格式正确，达到写作目的。本文表格七项和“欢迎来访”全部写到，没有语法和拼写错误，时间线清楚，书信格式完整，完全符合第一档。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "表格七行各有对应句：7:20 raise the flag；8:00—9:30 Chinese and maths；sports activities；10:30—12:00 music and history；lunch … take a short rest；14:00—15:30 English and PE；15:30—17:00 science club activities；结尾 Welcome to our school, Flora! 完成欢迎。没有改动表格里的任何时间和内容。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。时间表达准确多样：At 7:20 in the morning、From … to …（放句首）、… from 14:00 to 15:30（放句末）；顺序词 After that、Then、In the afternoon；动词短语地道：raise the flag、do sports activities、have lunch、take a short rest、do experiments、have a great time；还用了 I'm sure + 句子。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头（已给出）→ 上午和中午 → 下午 → 欢迎，四段层次分明；段内严格按表格的时间顺序，用时间状语和顺序词衔接，读起来像一条完整的时间线。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "电子邮件格式完整：称呼、开头、正文、落款与题目一致；对笔友语气亲切热情。时态使用有理有据：固定安排用一般现在时，Flora 来访用一般将来时。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文按本站计数 102 词（时间若每个只算 1 词则为 93 词），符合“100 词左右”；没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "In 7:20, we raise the flag.",
+            "right": "At 7:20 in the morning, we raise the flag on the sports field.",
+            "why": "具体时刻前用介词 at；in 用于 in the morning / in the afternoon。"
+          },
+          {
+            "wrong": "From 8:00 to 9:30, we have chinese and maths.",
+            "right": "From 8:00 to 9:30, we have Chinese and maths.",
+            "why": "Chinese、English 是专有名词，首字母必须大写。"
+          },
+          {
+            "wrong": "We raise flag at 7:20.",
+            "right": "We raise the flag at 7:20.",
+            "why": "“升旗”是固定短语 raise the flag，flag 前要有 the。"
+          },
+          {
+            "wrong": "只写有时间的五行，把“体育活动”“午餐和休息”漏掉",
+            "right": "After that, we do sports activities outside. … Then we have lunch in the dining hall and take a short rest.",
+            "why": "表格每一行都是要点；没有具体时间的项目用 After that、Then 等顺序词接进时间线。"
+          },
+          {
+            "wrong": "We have lunch at dining hall.",
+            "right": "We have lunch in the dining hall.",
+            "why": "在某个建筑物里面用 in，dining hall 前要加 the。"
+          },
+          {
+            "wrong": "Welcome to come to our school!",
+            "right": "Welcome to our school!",
+            "why": "“欢迎来到某地”是 Welcome to + 地点，不加 come。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "raise the flag",
+            "pos": "phr.",
+            "zh": "升旗",
+            "note": "flag-raising ceremony 升旗仪式",
+            "inEssay": "we raise the flag on the sports field",
+            "inEssayZh": "我们在运动场上升旗"
+          },
+          {
+            "w": "sports field",
+            "pos": "phr.",
+            "zh": "运动场；操场",
+            "inEssay": "on the sports field",
+            "inEssayZh": "在运动场上"
+          },
+          {
+            "w": "from ... to ...",
+            "pos": "phr.",
+            "zh": "从……到……",
+            "inEssay": "From 8:00 to 9:30",
+            "inEssayZh": "从 8:00 到 9:30"
+          },
+          {
+            "w": "Chinese",
+            "pos": "n.",
+            "zh": "语文；汉语",
+            "note": "首字母大写",
+            "inEssay": "we have Chinese and maths",
+            "inEssayZh": "我们上语文课和数学课"
+          },
+          {
+            "w": "after that",
+            "pos": "phr.",
+            "zh": "那之后",
+            "note": "= then",
+            "inEssay": "After that, we do sports activities outside.",
+            "inEssayZh": "之后，我们到室外进行体育活动。"
+          },
+          {
+            "w": "sports activities",
+            "pos": "phr.",
+            "zh": "体育活动",
+            "inEssay": "we do sports activities outside",
+            "inEssayZh": "我们到室外进行体育活动"
+          },
+          {
+            "w": "history",
+            "pos": "n.",
+            "zh": "历史",
+            "inEssay": "we have music and history",
+            "inEssayZh": "我们上音乐课和历史课"
+          },
+          {
+            "w": "have lunch",
+            "pos": "phr.",
+            "zh": "吃午饭",
+            "note": "三餐前不加冠词：have breakfast / dinner",
+            "inEssay": "we have lunch in the dining hall",
+            "inEssayZh": "我们在餐厅吃午饭"
+          },
+          {
+            "w": "dining hall",
+            "pos": "phr.",
+            "zh": "餐厅；食堂",
+            "inEssay": "in the dining hall",
+            "inEssayZh": "在餐厅里"
+          },
+          {
+            "w": "take a rest",
+            "pos": "phr.",
+            "zh": "休息一下",
+            "note": "= have a rest / take a break",
+            "inEssay": "take a short rest",
+            "inEssayZh": "稍微休息一会儿"
+          },
+          {
+            "w": "in the afternoon",
+            "pos": "phr.",
+            "zh": "在下午",
+            "inEssay": "In the afternoon",
+            "inEssayZh": "下午"
+          },
+          {
+            "w": "PE",
+            "pos": "n.",
+            "zh": "体育（课）",
+            "note": "physical education 的缩写",
+            "inEssay": "we have English and PE",
+            "inEssayZh": "我们上英语课和体育课"
+          },
+          {
+            "w": "science club",
+            "pos": "phr.",
+            "zh": "科学社团",
+            "inEssay": "we have science club activities",
+            "inEssayZh": "我们参加科学社团活动"
+          },
+          {
+            "w": "do experiments",
+            "pos": "phr.",
+            "zh": "做实验",
+            "inEssay": "We can do interesting experiments together.",
+            "inEssayZh": "我们可以一起做有趣的实验。"
+          },
+          {
+            "w": "welcome to ...",
+            "pos": "phr.",
+            "zh": "欢迎来到……",
+            "note": "不说 welcome to come to",
+            "inEssay": "Welcome to our school, Flora!",
+            "inEssayZh": "Flora，欢迎来我们学校！"
+          },
+          {
+            "w": "I'm sure ...",
+            "pos": "phr.",
+            "zh": "我确信……",
+            "note": "be sure + 句子",
+            "inEssay": "I'm sure you will have a great time",
+            "inEssayZh": "我相信你会玩得很开心"
+          },
+          {
+            "w": "have a great time",
+            "pos": "phr.",
+            "zh": "玩得开心；过得愉快",
+            "note": "= have fun / have a good time",
+            "inEssay": "have a great time with us",
+            "inEssayZh": "和我们在一起玩得很开心"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "At 7:20 in the morning, we raise the flag on the sports field.",
+            "zh": "早上 7:20，我们在运动场上升旗。",
+            "pattern": "At + 时刻 + in the morning, we + 动词 + 地点.",
+            "note": "写日程表的第一句：时刻用 at，再用 in the morning 点明时段。迁移：At 6:30 in the morning, I get up and have breakfast."
+          },
+          {
+            "en": "From 8:00 to 9:30, we have Chinese and maths.",
+            "zh": "8:00 到 9:30，我们上语文课和数学课。",
+            "pattern": "From + 时间 + to + 时间, we have + 学科 and 学科.",
+            "note": "一段时间用 from … to …；“上某课”直接用 have + 学科名。迁移：From 2:00 to 3:30, we have art and music."
+          },
+          {
+            "en": "Then we have lunch in the dining hall and take a short rest.",
+            "zh": "然后我们在餐厅吃午饭，再稍微休息一会儿。",
+            "pattern": "Then we + do A + and + do B.",
+            "note": "没有具体时间的安排用 Then / After that 引出，两个动作用 and 连接。迁移：Then we go home and do our homework."
+          },
+          {
+            "en": "In the afternoon, we have English and PE from 14:00 to 15:30.",
+            "zh": "下午 14:00 到 15:30，我们上英语课和体育课。",
+            "pattern": "In the afternoon, we have … from … to ….",
+            "note": "把时间放到句末，和“时间放句首”的句子交替使用，避免句式单调。"
+          },
+          {
+            "en": "I'm sure you will have a great time with us.",
+            "zh": "我相信你和我们在一起会玩得很开心。",
+            "pattern": "I'm sure (that) + 主语 + will …",
+            "note": "邀请、欢迎类书信的结尾祝愿句。迁移：I'm sure you will love Chinese food."
+          }
+        ],
+        "officialNote": "原参考范文正文 124 词，超出“100 词左右”的要求（按 90–110 词把握）。本范文保留按时间顺序逐项介绍的写法，正文 102 词，表格七项内容和“欢迎来访”逐一写到。",
+        "wordCount": "正文 102 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -5019,21 +5396,21 @@ window.JINAN_PAPERS.push({
           "zh": "听说你下周一要来我们学校，我很高兴。",
           "words": [
             {
-              "w": "be happy to do sth.",
-              "pos": "phr.",
-              "zh": "很高兴做某事"
+              "w": "hear",
+              "pos": "v.",
+              "zh": "听说；得知"
             },
             {
-              "w": "hear that …",
+              "w": "next Monday",
               "pos": "phr.",
-              "zh": "听说……"
+              "zh": "下周一"
             }
           ]
         },
         {
           "para": 2,
           "en": "I'm writing to tell you the Monday activities of my class.",
-          "zh": "我写这封信是想告诉你我们班周一的活动安排。",
+          "zh": "我写信是想告诉你我们班周一的活动安排。",
           "words": [
             {
               "w": "activity",
@@ -5044,8 +5421,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "At 7:20 in the morning, we raise the flag together on the sports field.",
-          "zh": "早上 7:20，我们一起在运动场上升国旗。",
+          "en": "At 7:20 in the morning, we raise the flag on the sports field.",
+          "zh": "早上 7:20，我们在运动场上升旗。",
           "words": [
             {
               "w": "raise the flag",
@@ -5053,50 +5430,38 @@ window.JINAN_PAPERS.push({
               "zh": "升旗"
             },
             {
-              "w": "together",
-              "pos": "adv.",
-              "zh": "一起"
-            },
-            {
               "w": "sports field",
               "pos": "phr.",
-              "zh": "运动场"
+              "zh": "运动场；操场"
             }
           ]
         },
         {
           "para": 3,
-          "en": "It is a special way to start the week.",
-          "zh": "这是开启新一周的一种特别的方式。",
-          "words": [
-            {
-              "w": "special",
-              "pos": "adj.",
-              "zh": "特别的"
-            },
-            {
-              "w": "way",
-              "pos": "n.",
-              "zh": "方式；方法"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "From 8:00 to 9:30, we have Chinese and maths classes.",
+          "en": "From 8:00 to 9:30, we have Chinese and maths.",
           "zh": "8:00 到 9:30，我们上语文课和数学课。",
           "words": [
             {
-              "w": "from … to …",
+              "w": "from ... to ...",
               "pos": "phr.",
               "zh": "从……到……"
+            },
+            {
+              "w": "Chinese",
+              "pos": "n.",
+              "zh": "语文；汉语"
+            },
+            {
+              "w": "maths",
+              "pos": "n.",
+              "zh": "数学"
             }
           ]
         },
         {
           "para": 3,
-          "en": "After that, we go outside to do some sports activities to relax.",
-          "zh": "之后，我们到户外做一些体育活动，放松一下。",
+          "en": "After that, we do sports activities outside.",
+          "zh": "之后，我们到室外进行体育活动。",
           "words": [
             {
               "w": "after that",
@@ -5104,22 +5469,27 @@ window.JINAN_PAPERS.push({
               "zh": "那之后"
             },
             {
-              "w": "outside",
-              "pos": "adv.",
-              "zh": "到外面；在户外"
+              "w": "sports activities",
+              "pos": "phr.",
+              "zh": "体育活动"
             },
             {
-              "w": "relax",
-              "pos": "v.",
-              "zh": "放松"
+              "w": "outside",
+              "pos": "adv.",
+              "zh": "在外面；在室外"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Then we have music and history from 10:30 to 12:00.",
-          "zh": "接着，10:30 到 12:00 我们上音乐课和历史课。",
+          "en": "From 10:30 to 12:00, we have music and history.",
+          "zh": "10:30 到 12:00，我们上音乐课和历史课。",
           "words": [
+            {
+              "w": "music",
+              "pos": "n.",
+              "zh": "音乐"
+            },
             {
               "w": "history",
               "pos": "n.",
@@ -5129,38 +5499,16 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Both subjects are very interesting.",
-          "zh": "这两门课都很有趣。",
+          "en": "Then we have lunch in the dining hall and take a short rest.",
+          "zh": "然后我们在餐厅吃午饭，再稍微休息一会儿。",
           "words": [
-            {
-              "w": "both",
-              "pos": "adj.",
-              "zh": "两个都"
-            },
-            {
-              "w": "subject",
-              "pos": "n.",
-              "zh": "学科；科目"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "At noon, we have lunch in the dining hall and take a short break.",
-          "zh": "中午，我们在餐厅吃午饭，并稍作休息。",
-          "words": [
-            {
-              "w": "at noon",
-              "pos": "phr.",
-              "zh": "在中午"
-            },
             {
               "w": "dining hall",
               "pos": "phr.",
-              "zh": "餐厅"
+              "zh": "餐厅；食堂"
             },
             {
-              "w": "take a break",
+              "w": "take a rest",
               "pos": "phr.",
               "zh": "休息一下"
             }
@@ -5168,9 +5516,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In the afternoon, our English and PE classes are from 14:00 to 15:30.",
-          "zh": "下午 14:00 到 15:30 是我们的英语课和体育课。",
+          "en": "In the afternoon, we have English and PE from 14:00 to 15:30.",
+          "zh": "下午 14:00 到 15:30，我们上英语课和体育课。",
           "words": [
+            {
+              "w": "in the afternoon",
+              "pos": "phr.",
+              "zh": "在下午"
+            },
             {
               "w": "PE",
               "pos": "n.",
@@ -5180,33 +5533,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "From 15:30 to 17:00, we join the science club activities and do fun experiments together.",
-          "zh": "15:30 到 17:00，我们参加科学社团的活动，一起做有趣的实验。",
+          "en": "From 15:30 to 17:00, we have science club activities.",
+          "zh": "15:30 到 17:00，我们参加科学社团活动。",
           "words": [
             {
-              "w": "join",
-              "pos": "v.",
-              "zh": "参加；加入"
-            },
-            {
-              "w": "science club",
-              "pos": "phr.",
-              "zh": "科学社团"
-            },
-            {
-              "w": "experiment",
+              "w": "science",
               "pos": "n.",
-              "zh": "实验"
+              "zh": "科学"
+            },
+            {
+              "w": "club",
+              "pos": "n.",
+              "zh": "俱乐部；社团"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We can do interesting experiments together.",
+          "zh": "我们可以一起做有趣的实验。",
+          "words": [
+            {
+              "w": "do experiments",
+              "pos": "phr.",
+              "zh": "做实验"
+            },
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
             }
           ]
         },
         {
           "para": 5,
-          "en": "Welcome to our school!",
-          "zh": "欢迎来我们学校！",
+          "en": "Welcome to our school, Flora!",
+          "zh": "Flora，欢迎来我们学校！",
           "words": [
             {
-              "w": "welcome to …",
+              "w": "welcome to ...",
               "pos": "phr.",
               "zh": "欢迎来到……"
             }
@@ -5214,18 +5579,18 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I'm sure you will have a great time here.",
-          "zh": "我相信你在这里会过得很愉快。",
+          "en": "I'm sure you will have a great time with us.",
+          "zh": "我相信你和我们在一起会玩得很开心。",
           "words": [
             {
               "w": "be sure",
               "pos": "phr.",
-              "zh": "确信"
+              "zh": "确信；肯定"
             },
             {
               "w": "have a great time",
               "pos": "phr.",
-              "zh": "过得愉快"
+              "zh": "玩得开心；过得愉快"
             }
           ]
         },
@@ -5236,7 +5601,7 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -5246,19 +5611,20 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "72. 假定你是李华，国外友好学校计划派部分学生下周一来你校参观，你的笔友 Flora 是其中一员。请你根据上方表格内容，用英语给她写一封电子邮件，欢迎她来访，并介绍你班每周一的课程及活动安排。\n\n注意：\n1. 词数 100 左右，开头已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\nDear Flora,\n    I'm happy to hear that you will come to our school next Monday. I'm writing to tell you the Monday activities of my class.\n    _____________________________________________________________________\n    _____________________________________________________________________\n                                                                    Yours,\n                                                                    Li Hua",
-          "answer": "Dear Flora,\n    I'm happy to hear that you will come to our school next Monday. I'm writing to tell you the Monday activities of my class.\n    At 7:20 in the morning, we raise the flag together on the sports field. It is a special way to start the week. From 8:00 to 9:30, we have Chinese and maths classes. After that, we go outside to do some sports activities to relax. Then we have music and history from 10:30 to 12:00. Both subjects are very interesting.\n    At noon, we have lunch in the dining hall and take a short break. In the afternoon, our English and PE classes are from 14:00 to 15:30. From 15:30 to 17:00, we join the science club activities and do fun experiments together.\n    Welcome to our school! I'm sure you will have a great time here.\n                                                                    Yours,\n                                                                    Li Hua",
+          "answer": "Dear Flora,\n    I'm happy to hear that you will come to our school next Monday. I'm writing to tell you the Monday activities of my class.\n    At 7:20 in the morning, we raise the flag on the sports field. From 8:00 to 9:30, we have Chinese and maths. After that, we do sports activities outside. From 10:30 to 12:00, we have music and history. Then we have lunch in the dining hall and take a short rest.\n    In the afternoon, we have English and PE from 14:00 to 15:30. From 15:30 to 17:00, we have science club activities. We can do interesting experiments together.\n    Welcome to our school, Flora! I'm sure you will have a great time with us.\nYours,\nLi Hua",
           "score": 25,
           "knowledgePoint": "书面表达 · 电子邮件（欢迎来访并介绍周一课程与活动安排）",
-          "analysis": "**① 审题**：文体是写给笔友 Flora 的电子邮件；人称以第一人称（I / we）为主，向对方说话用 you；时态以一般现在时为主（介绍每周一的固定安排），提到 Flora 来访时用一般将来时（will come / will have）。开头已给出，不计入词数，正文约 100 词。\n**② 列要点**：表格共 7 项，要全部写到——7:20 升旗仪式；8:00—9:30 语文、数学；体育活动；10:30—12:00 音乐、历史；午餐和休息；14:00—15:30 英语、体育；15:30—17:00 科学社团活动。另外要表达“欢迎来访”。\n**③ 搭结构**：开头（已给出：听说你要来，介绍周一活动）→ 上午（升旗、语文数学、体育活动、音乐历史）→ 中午和下午（午餐休息、英语体育、科学社团）→ 结尾（欢迎来访，相信你会玩得开心）。\n**④ 选表达**：时间用 At 7:20 / From 8:00 to 9:30；顺序用 After that / Then / At noon / In the afternoon；课程用 we have … class(es)；活动用 raise the flag、do sports activities、have lunch、take a break、join the science club activities、do experiments。可适当加一句感受（It is a special way to start the week. / Both subjects are very interesting.）让行文更连贯。\n**⑤ 查细节**：学科名首字母——Chinese、English 必须大写，maths、music、history 等小写；time 前用 at，时间段用 from … to …；不写真实姓名、校名。\n官方范文覆盖了表格全部 7 项内容，时间衔接清楚，结尾表达了诚挚的欢迎，可作为高分参考。",
+          "analysis": "**① 审题**：写给笔友 Flora 的电子邮件；第一人称为主（we / I），对她说话用 you；周一的固定安排用一般现在时，Flora 来访用一般将来时（will have）；称呼、开头和落款已给出，不计入词数，正文 100 词左右。\n**② 列要点**：表格七行全部写到——7:20 升旗仪式；8:00—9:30 语文、数学；体育活动；10:30—12:00 音乐、历史；午餐和休息；14:00—15:30 英语、体育；15:30—17:00 科学社团活动；另外要表达“欢迎来访”。\n**③ 搭结构**：开头（已给出）→ 上午和中午 → 下午 → 欢迎 + 祝愿 → 落款（已给出）。\n**④ 选表达**：时刻用 At 7:20，时间段用 From 8:00 to 9:30；没有时间的项目用 After that / Then 接上；raise the flag、do sports activities、have lunch、take a short rest、do experiments；Welcome to our school! I'm sure you will have a great time with us.\n**⑤ 查细节**：Chinese、English 首字母大写；the flag、the dining hall 的 the 别漏；不写真实姓名、校名。\n满分范文正文 102 词，见本题“满分参考范文”与“满分写作思路”。",
           "handout": {
-            "core": "表格作文：7 个时间点逐一写到，用时间词串起来，首尾呼应欢迎来访。",
-            "trap": "漏写“体育活动”“午餐和休息”这类没有具体时间的项目；Chinese、English 首字母忘记大写。",
+            "core": "表格作文：七行逐一写到，用 At / From … to … / After that / Then 串成时间线，结尾表达欢迎。",
+            "trap": "漏写没有具体时间的“体育活动”“午餐和休息”；Chinese、English 首字母忘记大写；时刻前误用 in。",
             "vocab": [
               "raise the flag 升旗",
               "from … to … 从……到……",
-              "take a break 休息一下",
-              "science club 科学社团",
-              "do experiments 做实验"
+              "after that 那之后",
+              "take a rest 休息一下",
+              "do experiments 做实验",
+              "Welcome to our school! 欢迎来我们学校！"
             ]
           }
         }
@@ -5266,28 +5632,32 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "书面表达《给 Flora 的邮件》· 表格类作文写作讲义",
         "corePoints": [
-          "审题要点：写给笔友的电子邮件，第一人称；介绍每周一的固定安排用一般现在时，对方来访用一般将来时；表格 7 项内容全部写到，并表达欢迎。",
-          "结构：开头（已给出）→ 上午安排（7:20 升旗、8:00—9:30 语文数学、体育活动、10:30—12:00 音乐历史）→ 中午和下午（午餐休息、14:00—15:30 英语体育、15:30—17:00 科学社团）→ 结尾欢迎（Welcome to our school! I'm sure you will have a great time here.）。",
-          "高分句型：At 7:20 in the morning, we …；From 8:00 to 9:30, we have …；After that, we go outside to …；It is a special way to start the week.；I'm sure you will have a great time here.",
-          "范文亮点：时间衔接词（At / From … to … / After that / Then / At noon / In the afternoon）把 7 项内容串成一条清晰的时间线；在罗列之外加入感受句（Both subjects are very interesting.），让文章不显得像流水账。",
-          "易错点：学科名 Chinese、English 首字母大写；时间点用 at，时间段用 from … to …；不得出现真实姓名、校名。"
+          "审题：写给笔友 Flora 的电子邮件；第一人称（we / I）；周一的固定安排用一般现在时，Flora 来访用一般将来时；表格七行全部写到，并表达欢迎；称呼、开头和落款已给出，不计入词数；正文 100 词左右。",
+          "结构：开头（已给出）→ 上午和中午（7:20 升旗 → 语文数学 → 体育活动 → 音乐历史 → 午餐休息）→ 下午（英语体育 → 科学社团）→ 欢迎（Welcome to our school, Flora! I'm sure you will have a great time with us.）。",
+          "时间线句型（范文）：At 7:20 in the morning, we raise the flag on the sports field. / From 8:00 to 9:30, we have Chinese and maths. / After that, we do sports activities outside. / Then we have lunch in the dining hall and take a short rest. / In the afternoon, we have English and PE from 14:00 to 15:30.",
+          "没有具体时间的“体育活动”“午餐和休息”最容易漏，用 After that、Then 接进时间线。",
+          "易错点：时刻前用 at，时间段用 from … to …；Chinese、English 首字母大写；raise the flag、in the dining hall 的 the 别漏；Welcome to our school（不加 come）。"
         ],
         "vocabulary": [
           "raise the flag 升旗",
-          "flag-raising ceremony 升旗仪式",
-          "a special way to … ……的特别方式",
-          "from … to … 从……到……",
-          "after that 之后",
+          "sports field 运动场",
+          "from ... to ... 从……到……",
+          "Chinese 语文",
+          "maths 数学",
+          "after that 那之后",
           "sports activities 体育活动",
-          "relax 放松",
-          "at noon 在中午",
+          "history 历史",
+          "have lunch 吃午饭",
           "dining hall 餐厅",
-          "take a break 休息一下",
+          "take a rest 休息一下",
+          "in the afternoon 在下午",
+          "PE 体育课",
           "science club 科学社团",
           "do experiments 做实验",
-          "have a great time 过得愉快"
+          "welcome to ... 欢迎来到……",
+          "have a great time 玩得开心"
         ],
-        "tips": "表格类作文先在草稿上按时间顺序列出 7 个要点，写完逐一打勾，确保没有遗漏；每写两三个要点就用一个衔接词或一句感受连接，避免句句都是 We have …。"
+        "tips": "表格类作文先在草稿上把七行按顺序编号，写完一行勾一行；有时间的用 At / From … to …，没时间的用 After that / Then；上午、下午分两段。正文以 90–110 词为宜，本范文 102 词（本站计数）。"
       }
     }
   ]

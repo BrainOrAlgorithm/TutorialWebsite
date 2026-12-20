@@ -4806,34 +4806,382 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数80左右（开头结尾已给出，不计入总词数）",
       "passage": "假定你是李华，你所在学校和英国 Green School 是国际友好交流学校，你的结对伙伴 Judy 想了解你和你的学校。请你写一篇短文向她介绍。内容包括：\n1. 个人情况：年龄、外貌、性格、爱好等；\n2. 学校概况：大小、环境、建筑、位置等。\n注意：词数 80 左右，开头结尾已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "I’m Li Hua, a 14-year-old boy with black hair and glasses. I’m outgoing and friendly. In my free time, I like playing basketball and reading books. My school is big and beautiful. There is a library, a big playground, and many green trees in it. It is in the center of the city. I love my school, and I hope you can visit it one day.",
+      "modelEssay": "    I'm Li Hua, and I'm 12 years old. I'm tall, and I have short black hair. I'm outgoing and friendly, so I have many friends. In my free time, I like reading and playing ping-pong.\n    My school is big and beautiful. There are many trees and flowers in it. We have a tall classroom building, a library, a dining hall and a big sports field. The library is my favourite place. Our school is on a quiet street near a big park.",
+      "writingGuide": {
+        "task": {
+          "genre": "短文 · 写给友好学校结对伙伴的自我介绍和学校介绍（开头结尾已给出的书信式短文）",
+          "audience": "英国 Green School 的结对伙伴 Judy——她想了解你和你的学校",
+          "person": "第一人称（I / we / my school）：介绍的是“我”和“我的学校”",
+          "tense": "一般现在时：年龄、外貌、性格、爱好和学校的情况都是现在的状态（am, have, like, is, have）",
+          "wordLimit": "原题要求词数 80 左右，开头和结尾已给出，不计入总词数。本卷资料没有印出开头和结尾的原文，所以范文与官方例文一样，只写需要考生完成的正文部分。“左右”按 72–88 词把握，本文正文 82 词",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [],
+          "points": [
+            {
+              "point": "个人情况 · 年龄",
+              "quote": "I'm Li Hua, and I'm 12 years old."
+            },
+            {
+              "point": "个人情况 · 外貌",
+              "quote": "I'm tall, and I have short black hair."
+            },
+            {
+              "point": "个人情况 · 性格",
+              "quote": "I'm outgoing and friendly, so I have many friends."
+            },
+            {
+              "point": "个人情况 · 爱好",
+              "quote": "In my free time, I like reading and playing ping-pong."
+            },
+            {
+              "point": "学校概况 · 大小",
+              "quote": "My school is big and beautiful."
+            },
+            {
+              "point": "学校概况 · 环境",
+              "quote": "There are many trees and flowers in it."
+            },
+            {
+              "point": "学校概况 · 建筑",
+              "quote": [
+                "We have a tall classroom building, a library, a dining hall and a big sports field.",
+                "The library is my favourite place."
+              ]
+            },
+            {
+              "point": "学校概况 · 位置",
+              "quote": "Our school is on a quiet street near a big park."
+            }
+          ],
+          "notes": [
+            "两个大要点各带四个小点：个人情况（年龄、外貌、性格、爱好）+ 学校概况（大小、环境、建筑、位置），一共八个小点，每个至少写一句，最容易漏的是“外貌”和“位置”。",
+            "开头和结尾已给出，不计入词数——动笔时要把正文接在给出的开头后面，写完再接上给出的结尾，不要重复写称呼和落款。",
+            "不得出现真实的人名、校名：自己用题目给定的“李华”，学校写 my school / our school，位置只写“在一条安静的街道上、靠近公园”这样的描述，不写真实的路名、校名。",
+            "“等”字说明可以在每个大要点里适当补充，例如“图书馆是我最喜欢的地方”，但不要另起新话题（如介绍家人）。",
+            "my school、it 作主语时用第三人称单数（is）；表示“某处有某物”用 There be，不要写成 There have。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "开头（已给出）",
+            "content": "照抄题目给出的开头，不计入词数。",
+            "purpose": "格式完整；正文从开头后面接着写。"
+          },
+          {
+            "part": "第 1 段 · 介绍自己（4 句）",
+            "content": "姓名 + 年龄 → 外貌 → 性格（+ 结果）→ 爱好，一句一个小点。",
+            "purpose": "按题目顺序写四个小点，阅卷老师逐句就能对上要点。"
+          },
+          {
+            "part": "第 2 段 · 介绍学校（5 句）",
+            "content": "大小 → 环境 → 建筑（+ 最喜欢的地方）→ 位置。",
+            "purpose": "同样按题目顺序，先总体印象再具体细节，最后交代位置。"
+          },
+          {
+            "part": "结尾（已给出）",
+            "content": "照抄题目给出的结尾，不计入词数。",
+            "purpose": "首尾完整，与开头呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句：姓名 + 年龄",
+            "detail": "介绍自己先从最基本的信息说起。用两个短句合成一个并列句：I'm Li Hua, and I'm 12 years old.，姓名用题目给定的“李华”，年龄写七年级学生常见的 12 岁。注意 years 用复数，“……岁”是 … years old，不能写成 12 year old 或 12 years。",
+            "write": "I'm Li Hua, and I'm 12 years old.",
+            "why": "第一个小点“年龄”在第一句就落实；and 把两个信息连在一起，不显得零碎。"
+          },
+          {
+            "title": "外貌：一个形容词 + 一个 have 句",
+            "detail": "外貌写身高和头发就够了：I'm tall（个子高）用 be + 形容词；头发用 have：I have short black hair.。hair 指“头发”整体时不可数，不加 s；两个形容词的顺序是先长短（short）后颜色（black）。这是七年级上册描述人物外貌的基本句型。",
+            "write": "I'm tall, and I have short black hair.",
+            "why": "外貌是最容易被漏掉的小点，单独用一句写出来，要点清楚。"
+          },
+          {
+            "title": "性格：两个形容词 + so 说出结果",
+            "detail": "性格用 outgoing（外向的）和 friendly（友好的）两个形容词，用 and 连接。再用 so 接一个结果：so I have many friends.，说明因为性格好所以朋友多，句子之间有了逻辑关系，比只写 I'm outgoing. 更自然。",
+            "write": "I'm outgoing and friendly, so I have many friends.",
+            "why": "用 so 连接因果，一句话里既有要点又有衔接，语言更连贯。"
+          },
+          {
+            "title": "爱好：In my free time, I like doing …",
+            "detail": "爱好用固定句型 In my free time, I like doing …：like 后面接动词 -ing 形式，两个爱好 reading 和 playing ping-pong 用 and 并列，形式保持一致。ping-pong（乒乓球）是球类运动，前面不加 the。写完这一句，个人情况的四个小点就全部完成了。",
+            "write": "In my free time, I like reading and playing ping-pong.",
+            "why": "In my free time 开头点明“爱好”，like doing 是本学期的重点结构，用得准确。"
+          },
+          {
+            "title": "学校的大小和环境",
+            "detail": "第二段先给学校一个总体印象：My school is big and beautiful.（big 对应“大小”）。接着写环境：There are many trees and flowers in it.，There be 句型表示“某处有某物”，trees and flowers 是复数，所以用 There are；in it 的 it 指学校。",
+            "write": [
+              "My school is big and beautiful.",
+              "There are many trees and flowers in it."
+            ],
+            "why": "大小、环境两个小点各一句，先总后分，和第一段一样按题目顺序推进。"
+          },
+          {
+            "title": "学校的建筑，再补一个小细节",
+            "detail": "建筑一句话列出来：We have a tall classroom building, a library, a dining hall and a big sports field.，列举时前面用逗号隔开，最后两项之间用 and，每个单数名词前都有 a。再补一句 The library is my favourite place.，让“建筑”不只是一串名词，也和第一段的爱好 reading 呼应。",
+            "write": [
+              "We have a tall classroom building, a library, a dining hall and a big sports field.",
+              "The library is my favourite place."
+            ],
+            "why": "列举清楚、冠词准确；补充的细节与前文呼应，属于题目“等”字允许的合理发挥。"
+          },
+          {
+            "title": "最后交代位置",
+            "detail": "位置是第八个小点，也是最后一个：Our school is on a quiet street near a big park.。“在街道上”用介词 on（on a quiet street），“在……附近”用 near。不要写真实的路名和校名，用 a quiet street、a big park 这样的描述就足够了。写完后接上题目给出的结尾。",
+            "write": "Our school is on a quiet street near a big park.",
+            "why": "八个小点到这里全部写完；描述性的位置既具体又不涉及真实信息。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 八个小点（年龄、外貌、性格、爱好、大小、环境、建筑、位置）是否都有对应句；② 全文一般现在时，I'm / I have / I like / my school is 主谓一致；③ 细节：12 years old、short black hair、like doing、There are many trees、on a quiet street；④ 正文 82 词，在 72–88 词之间；⑤ 没有出现真实的人名、校名、路名。",
+            "why": "要点全、语言准、字数够、守规范，就是第一档的标准。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，覆盖所有内容要点；语言准确，结构恰当；行文连贯；达到写作目的。本文八个小点逐句落实，没有语法和拼写错误，两段结构清楚，完全符合第一档。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "个人情况四个小点各一句：12 years old（年龄）、tall … short black hair（外貌）、outgoing and friendly（性格）、reading and playing ping-pong（爱好）；学校概况四个小点各有对应句：big and beautiful（大小）、many trees and flowers（环境）、classroom building, library, dining hall, sports field（建筑）、on a quiet street near a big park（位置）。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句型有变化：be + 形容词、have 描述外貌、so 表结果、like doing、There be、We have … 列举；用 and、so 把短句连成并列句。用词准确：outgoing、friendly、dining hall、sports field、on a quiet street、near a big park。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "第 1 段写“我”，第 2 段写“学校”，与题目的两个大要点一一对应；段内严格按题目列出的顺序推进；The library is my favourite place. 与第 1 段的爱好 reading 前后呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "第一人称、一般现在时，向外国同龄伙伴介绍自己，语气自然友好；正文能直接接在题目给出的开头之后、结尾之前。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 82 词，符合“80 词左右”（开头和结尾不计入）；只用题目给定的“李华”，学校和位置都用描述性表达，没有真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I'm 12 year old.",
+            "right": "I'm 12 years old.",
+            "why": "“……岁”是 … years old，数字大于 1 时 year 用复数 years。"
+          },
+          {
+            "wrong": "I have short black hairs.",
+            "right": "I have short black hair.",
+            "why": "hair 指“（全部的）头发”时是不可数名词，不加 s；形容词顺序是先长短后颜色。"
+          },
+          {
+            "wrong": "I like read and play ping-pong.",
+            "right": "I like reading and playing ping-pong.",
+            "why": "表示爱好用 like doing；and 连接的两个动词形式要一致。"
+          },
+          {
+            "wrong": "There have many trees and flowers in my school.",
+            "right": "There are many trees and flowers in my school.",
+            "why": "表示“某处有某物”用 There be 句型，不能用 There have；trees and flowers 是复数，用 are。"
+          },
+          {
+            "wrong": "My school is in Jingqi Road.",
+            "right": "Our school is on a quiet street near a big park.",
+            "why": "“在某条街上”用介词 on；而且题目要求不得出现真实的校名等信息，真实的路名也不要写，用描述性的 a quiet street、a big park 即可。"
+          },
+          {
+            "wrong": "只写 My school is big. I like it. 没有写环境、建筑和位置",
+            "right": "大小、环境、建筑、位置四个小点各写一句",
+            "why": "“学校概况”包含四个小点，漏写任何一个都会被判“要点不全”而降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "... years old",
+            "pos": "phr.",
+            "zh": "……岁",
+            "note": "a 12-year-old student 一名 12 岁的学生（连字符形式作定语，year 不加 s）",
+            "inEssay": "I'm 12 years old",
+            "inEssayZh": "我今年 12 岁"
+          },
+          {
+            "w": "tall",
+            "pos": "adj.",
+            "zh": "高的",
+            "note": "反义词 short",
+            "inEssay": "I'm tall",
+            "inEssayZh": "我个子高高的"
+          },
+          {
+            "w": "short black hair",
+            "pos": "phr.",
+            "zh": "黑色短发",
+            "note": "hair 不可数；long / short 在前，颜色在后",
+            "inEssay": "I have short black hair",
+            "inEssayZh": "我留着黑色的短发"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的",
+            "inEssay": "I'm outgoing and friendly",
+            "inEssayZh": "我性格外向、待人友好"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的",
+            "note": "be friendly to sb. 对某人友好",
+            "inEssay": "outgoing and friendly",
+            "inEssayZh": "外向又友好"
+          },
+          {
+            "w": "in one's free time",
+            "pos": "phr.",
+            "zh": "在某人的空闲时间",
+            "inEssay": "In my free time",
+            "inEssayZh": "在我的空闲时间"
+          },
+          {
+            "w": "like doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "inEssay": "I like reading and playing ping-pong",
+            "inEssayZh": "我喜欢读书和打乒乓球"
+          },
+          {
+            "w": "play ping-pong",
+            "pos": "phr.",
+            "zh": "打乒乓球",
+            "note": "球类运动前不加 the",
+            "inEssay": "playing ping-pong",
+            "inEssayZh": "打乒乓球"
+          },
+          {
+            "w": "there be",
+            "pos": "phr.",
+            "zh": "有（表示某处存在某物）",
+            "inEssay": "There are many trees and flowers in it.",
+            "inEssayZh": "校园里有很多树和花。"
+          },
+          {
+            "w": "classroom building",
+            "pos": "phr.",
+            "zh": "教学楼",
+            "inEssay": "a tall classroom building",
+            "inEssayZh": "一栋高高的教学楼"
+          },
+          {
+            "w": "dining hall",
+            "pos": "phr.",
+            "zh": "餐厅；食堂",
+            "inEssay": "a dining hall",
+            "inEssayZh": "一个餐厅"
+          },
+          {
+            "w": "sports field",
+            "pos": "phr.",
+            "zh": "运动场；操场",
+            "inEssay": "a big sports field",
+            "inEssayZh": "一个大运动场"
+          },
+          {
+            "w": "favourite",
+            "pos": "adj.",
+            "zh": "最喜欢的",
+            "note": "美式拼写 favorite",
+            "inEssay": "The library is my favourite place.",
+            "inEssayZh": "图书馆是我最喜欢的地方。"
+          },
+          {
+            "w": "on a ... street",
+            "pos": "phr.",
+            "zh": "在……街道上",
+            "note": "在街道上用 on",
+            "inEssay": "on a quiet street",
+            "inEssayZh": "在一条安静的街道上"
+          },
+          {
+            "w": "near",
+            "pos": "prep.",
+            "zh": "在……附近",
+            "inEssay": "near a big park",
+            "inEssayZh": "靠近一个大公园"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm tall, and I have short black hair.",
+            "zh": "我个子高高的，留着黑色的短发。",
+            "pattern": "I'm + 形容词, and I have + 头发 / 眼睛等.",
+            "note": "描述外貌：身材用 be + 形容词，五官和头发用 have。迁移：My sister is short, and she has long hair and big eyes."
+          },
+          {
+            "en": "I'm outgoing and friendly, so I have many friends.",
+            "zh": "我性格外向、待人友好，所以我有很多朋友。",
+            "pattern": "I'm + 性格形容词 and 性格形容词, so …",
+            "note": "写性格时用 so 带出一个结果，句子更有逻辑。迁移：I'm kind and helpful, so my classmates like me."
+          },
+          {
+            "en": "In my free time, I like reading and playing ping-pong.",
+            "zh": "空闲时间里，我喜欢读书和打乒乓球。",
+            "pattern": "In my free time, I like doing A and doing B.",
+            "note": "介绍爱好的万能句；like 后接 doing，并列的两个动词形式一致。迁移：In my free time, I like drawing and playing the piano."
+          },
+          {
+            "en": "There are many trees and flowers in it.",
+            "zh": "校园里有很多树和花。",
+            "pattern": "There are + 复数名词 + 地点.",
+            "note": "There be 句型的 be 与后面第一个名词保持一致：There is a … / There are many …。迁移：There is a big playground in our school."
+          },
+          {
+            "en": "We have a tall classroom building, a library, a dining hall and a big sports field.",
+            "zh": "我们有一栋高高的教学楼、一座图书馆、一个餐厅和一个大运动场。",
+            "pattern": "We have A, B, C and D.",
+            "note": "列举时前几项用逗号隔开，最后两项之间用 and；单数可数名词前别漏 a / an。迁移：We have Chinese, maths, English and PE on Monday."
+          }
+        ],
+        "officialNote": "官方例文正文 66 词，少于“80 词左右”的要求（按 72–88 词把握）。本范文正文 82 词，个人情况四个小点（年龄、外貌、性格、爱好）和学校概况四个小点（大小、环境、建筑、位置）各用一句写出。本卷资料未印出题目给定的开头和结尾，所以范文与官方例文一样只写正文。",
+        "wordCount": "全文 82 词"
+      },
       "translation": [
         {
           "para": 1,
-          "en": "I’m Li Hua, a 14-year-old boy with black hair and glasses.",
-          "zh": "我是李华，一个 14 岁的男孩，黑头发，戴着眼镜。",
+          "en": "I'm Li Hua, and I'm 12 years old.",
+          "zh": "我叫李华，今年 12 岁。",
           "words": [
             {
-              "w": "14-year-old",
-              "pos": "adj.",
-              "zh": "14 岁的"
-            },
-            {
-              "w": "with",
-              "pos": "prep.",
-              "zh": "带有；具有（表示特征）"
-            },
-            {
-              "w": "glasses",
-              "pos": "n.",
-              "zh": "眼镜（常用复数）"
+              "w": "... years old",
+              "pos": "phr.",
+              "zh": "……岁"
             }
           ]
         },
         {
           "para": 1,
-          "en": "I’m outgoing and friendly.",
-          "zh": "我性格外向，待人友好。",
+          "en": "I'm tall, and I have short black hair.",
+          "zh": "我个子高高的，留着黑色的短发。",
+          "words": [
+            {
+              "w": "tall",
+              "pos": "adj.",
+              "zh": "高的"
+            },
+            {
+              "w": "short hair",
+              "pos": "phr.",
+              "zh": "短发"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I'm outgoing and friendly, so I have many friends.",
+          "zh": "我性格外向、待人友好，所以我有很多朋友。",
           "words": [
             {
               "w": "outgoing",
@@ -4849,8 +5197,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "In my free time, I like playing basketball and reading books.",
-          "zh": "空闲时，我喜欢打篮球和读书。",
+          "en": "In my free time, I like reading and playing ping-pong.",
+          "zh": "空闲时间里，我喜欢读书和打乒乓球。",
           "words": [
             {
               "w": "in one's free time",
@@ -4863,14 +5211,14 @@ window.JINAN_PAPERS.push({
               "zh": "喜欢做某事"
             },
             {
-              "w": "basketball",
+              "w": "ping-pong",
               "pos": "n.",
-              "zh": "篮球"
+              "zh": "乒乓球"
             }
           ]
         },
         {
-          "para": 1,
+          "para": 2,
           "en": "My school is big and beautiful.",
           "zh": "我的学校又大又漂亮。",
           "words": [
@@ -4882,14 +5230,26 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 1,
-          "en": "There is a library, a big playground, and many green trees in it.",
-          "zh": "学校里有一座图书馆、一个大操场，还有许多绿树。",
+          "para": 2,
+          "en": "There are many trees and flowers in it.",
+          "zh": "校园里有很多树和花。",
           "words": [
             {
               "w": "there be",
               "pos": "phr.",
               "zh": "有（表示存在）"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We have a tall classroom building, a library, a dining hall and a big sports field.",
+          "zh": "我们有一栋高高的教学楼、一座图书馆、一个餐厅和一个大运动场。",
+          "words": [
+            {
+              "w": "classroom building",
+              "pos": "phr.",
+              "zh": "教学楼"
             },
             {
               "w": "library",
@@ -4897,43 +5257,48 @@ window.JINAN_PAPERS.push({
               "zh": "图书馆"
             },
             {
-              "w": "playground",
+              "w": "dining hall",
+              "pos": "phr.",
+              "zh": "餐厅；食堂"
+            },
+            {
+              "w": "sports field",
+              "pos": "phr.",
+              "zh": "运动场；操场"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The library is my favourite place.",
+          "zh": "图书馆是我最喜欢的地方。",
+          "words": [
+            {
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Our school is on a quiet street near a big park.",
+          "zh": "我们学校在一条安静的街道上，靠近一个大公园。",
+          "words": [
+            {
+              "w": "quiet",
+              "pos": "adj.",
+              "zh": "安静的"
+            },
+            {
+              "w": "street",
               "pos": "n.",
-              "zh": "操场"
-            }
-          ]
-        },
-        {
-          "para": 1,
-          "en": "It is in the center of the city.",
-          "zh": "它位于市中心。",
-          "words": [
-            {
-              "w": "in the center of",
-              "pos": "phr.",
-              "zh": "在……的中心"
-            }
-          ]
-        },
-        {
-          "para": 1,
-          "en": "I love my school, and I hope you can visit it one day.",
-          "zh": "我爱我的学校，希望有一天你能来参观。",
-          "words": [
-            {
-              "w": "hope",
-              "pos": "v.",
-              "zh": "希望"
+              "zh": "街道"
             },
             {
-              "w": "visit",
-              "pos": "v.",
-              "zh": "参观；拜访"
-            },
-            {
-              "w": "one day",
-              "pos": "phr.",
-              "zh": "（将来）有一天"
+              "w": "near",
+              "pos": "prep.",
+              "zh": "在……附近"
             }
           ]
         }
@@ -4942,44 +5307,49 @@ window.JINAN_PAPERS.push({
         {
           "id": "58",
           "stem": "假定你是李华，你所在学校和英国 Green School 是国际友好交流学校，你的结对伙伴 Judy 想了解你和你的学校。请你写一篇短文向她介绍。内容包括：\n1. 个人情况：年龄、外貌、性格、爱好等；\n2. 学校概况：大小、环境、建筑、位置等。\n注意：词数 80 左右，开头结尾已给出，不计入总词数；不得出现真实的人名、校名等相关信息。",
-          "answer": "I’m Li Hua, a 14-year-old boy with black hair and glasses. I’m outgoing and friendly. In my free time, I like playing basketball and reading books. My school is big and beautiful. There is a library, a big playground, and many green trees in it. It is in the center of the city. I love my school, and I hope you can visit it one day.",
+          "answer": "    I'm Li Hua, and I'm 12 years old. I'm tall, and I have short black hair. I'm outgoing and friendly, so I have many friends. In my free time, I like reading and playing ping-pong.\n    My school is big and beautiful. There are many trees and flowers in it. We have a tall classroom building, a library, a dining hall and a big sports field. The library is my favourite place. Our school is on a quiet street near a big park.",
           "score": 25,
           "knowledgePoint": "书面表达 · 介绍自己和学校（一般现在时）",
-          "analysis": "**① 审题**：写给英国友好学校的结对伙伴 Judy，介绍自己和自己的学校；以第一人称 I 为主，时态用一般现在时；词数 80 左右，开头和结尾已给出，不计入总词数；文中不能出现真实的人名、校名（题目给定的“李华”可以使用）。\n**② 要点**：共八个要点，缺一不可——个人情况：年龄、外貌、性格、爱好；学校概况：大小、环境、建筑、位置。\n**③ 结构**：开头（已给出）→ 介绍自己（年龄、外貌、性格、爱好）→ 介绍学校（大小、环境、建筑、位置）→ 结尾（已给出）。\n**④ 范文亮点**：官方例文用“a 14-year-old boy with black hair and glasses”一句话交代年龄和外貌；“outgoing and friendly”写性格；“In my free time, I like playing basketball and reading books.”写爱好；“My school is big and beautiful.”写大小；“There is a library, a big playground, and many green trees in it.”用 There be 句型同时写出建筑和环境；“It is in the center of the city.”写位置；最后“I hope you can visit it one day.”自然收尾。\n**提示**：例文正文约 70 词，考场上可再补充一两个细节（如学校的教学楼、干净安静的环境）使词数达到 80 左右。",
+          "analysis": "**① 审题**：写给英国友好学校的结对伙伴 Judy，介绍自己和自己的学校；第一人称，一般现在时；80 词左右，开头和结尾已给出，不计入总词数；不能出现真实的人名、校名（题目给定的“李华”可以使用）。\n**② 要点**：八个小点缺一不可——个人情况：年龄、外貌、性格、爱好；学校概况：大小、环境、建筑、位置。\n**③ 结构**：开头（已给出）→ 第 1 段介绍自己（一句一个小点）→ 第 2 段介绍学校（大小 → 环境 → 建筑 → 位置）→ 结尾（已给出）。\n**④ 语言**：12 years old；I have short black hair（hair 不可数）；like doing；There are many trees（不用 There have）；on a quiet street near a big park。\n满分范文正文 82 词，见本题“满分参考范文”与“满分写作思路”。",
           "handout": {
-            "core": "八个要点逐一落实：年龄、外貌、性格、爱好；大小、环境、建筑、位置。",
-            "trap": "不要漏写要点；不写真实校名；时态统一用一般现在时，my school / it 作主语时动词用第三人称单数（is、has）。",
+            "core": "两段写八个小点：自己（年龄、外貌、性格、爱好）+ 学校（大小、环境、建筑、位置），一句一个小点。",
+            "trap": "漏写“外貌”或“位置”；12 year old、short hairs、There have 等错误；写出真实校名、路名。",
             "vocab": [
-              "outgoing adj. 外向的",
-              "friendly adj. 友好的",
-              "playground n. 操场",
-              "in the center of 在……的中心"
+              "I'm 12 years old. 我今年 12 岁。",
+              "I have short black hair. 我留着黑色短发。",
+              "In my free time, I like doing … 空闲时我喜欢……",
+              "Our school is on a quiet street near a big park. 我们学校在一条安静的街上，靠近一个大公园。"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《向友好学校伙伴 Judy 介绍自己和学校》满分攻略",
+        "title": "书面表达《向结对伙伴 Judy 介绍自己和学校》· 八个小点写作讲义",
         "corePoints": [
-          "审题：写给英国友好学校的结对伙伴 Judy；以第一人称为主；一般现在时；80 词左右，开头和结尾已给出，不计入词数；不写真实的人名和校名（李华可用）。",
-          "要点共八个：个人情况——年龄、外貌、性格、爱好；学校概况——大小、环境、建筑、位置。",
-          "结构：开头（已给出）→ 介绍自己（I’m … years old. I have … I’m … I like …）→ 介绍学校（My school is … There is / are … It is in / near …）→ 结尾（已给出）。",
-          "高分句型：a 14-year-old boy with black hair and glasses（用 with 短语写外貌）；In my free time, I like doing …；There is a library, a big playground, and many green trees in it.；It is in the center of the city.；I hope you can visit it one day.",
-          "范文亮点：官方例文一句话写出年龄和外貌，用一个 There be 句型同时写出建筑和环境，句子短而准确，适合七年级模仿。"
+          "审题：写给英国 Green School 的结对伙伴 Judy；第一人称，一般现在时；80 词左右，开头和结尾已给出，不计入词数；不写真实的人名、校名（用题目给定的“李华”）。",
+          "要点：两个大要点、八个小点——个人情况：年龄、外貌、性格、爱好；学校概况：大小、环境、建筑、位置。一个小点至少一句。",
+          "结构：第 1 段写自己（I'm Li Hua, and I'm 12 years old. → I'm tall, and I have short black hair. → I'm outgoing and friendly, so I have many friends. → In my free time, I like reading and playing ping-pong.）；第 2 段写学校（big and beautiful → many trees and flowers → classroom building, library, dining hall, sports field → on a quiet street near a big park）。",
+          "高分细节：12 years old（years 用复数）；short black hair（hair 不可数）；like doing；There are many trees（不是 There have）；on a quiet street（街道用 on）。",
+          "用 and、so 把短句连起来，用 The library is my favourite place. 这样的小细节让学校介绍不只是罗列名词。"
         ],
         "vocabulary": [
-          "… -year-old ……岁的",
-          "with glasses 戴眼镜",
+          "... years old ……岁",
+          "tall 高的",
+          "short black hair 黑色短发",
           "outgoing 外向的",
           "friendly 友好的",
           "in my free time 在我的空闲时间",
-          "library 图书馆",
-          "playground 操场",
-          "in the center of 在……的中心",
-          "visit 参观；拜访",
-          "one day （将来）有一天"
+          "like doing 喜欢做某事",
+          "play ping-pong 打乒乓球",
+          "there be 有",
+          "classroom building 教学楼",
+          "dining hall 餐厅",
+          "sports field 运动场",
+          "favourite 最喜欢的",
+          "on a quiet street 在一条安静的街道上",
+          "near 在……附近"
         ],
-        "tips": "官方例文正文约 70 词，可以再加一两句细节（如教学楼、干净安静的校园环境）使词数达到 80 左右；写完检查第三人称单数（It is、My school has）和标点。"
+        "tips": "动笔前把八个小点写成一列关键词（12 / tall / outgoing / reading / big / trees / buildings / street），写完一句勾一个。正文以 72–88 词为宜（开头和结尾不计入），本范文 82 词。"
       }
     }
   ]

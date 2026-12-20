@@ -2652,32 +2652,34 @@ window.JINAN_PAPERS.push({
       "title": "五、书面表达（一）· The Importance of Plants",
       "type": "writing",
       "instruction": "假如你是李华，某英文网站正在开展以 \"The Importance of Plants\" 为题的征文活动。请根据思维导图从三个方面谈谈植物的重要性（词数不少于60）：\n1. For people: meet our needs, such as food, medicine, ...\n2. For animals: live in the forest, eat the fruit, ...\n3. For the environment: clean the air, cover the soil (土壤), stop the wind, ...\n参考词汇：depend on (依靠), the food chain, take in carbon dioxide (吸收二氧化碳), oxygen (氧气)\n开头已给出：As we all know, plants are very important for humans, animals and the environment.",
-      "modelEssay": "The Importance of Plants\n\nAs we all know, plants are very important for humans, animals and the environment.\n\nFirst, plants help meet our daily needs. We get food, clothes and medicine from them, so humans depend on plants a lot.\n\nSecond, they are home for many animals. Animals live in forests and eat fruits or leaves from plants. They are an important part of the food chain.\n\nFinally, plants also protect our environment. They clean the air, cover the soil and stop the wind. What's more, they take in carbon dioxide and produce oxygen for us.\n\nIn a word, without plants, there would be no life on Earth. Let's protect plants together!",
+      "modelEssay": "The Importance of Plants\n    As we all know, plants are very important for humans, animals and the environment.\n    First, plants meet our needs. We depend on them for food, clothes and medicine.\n    Second, plants help animals. Many animals live in the forest and eat fruit from the trees, so plants are an important part of the food chain.\n    Finally, plants protect our environment. They clean the air, cover the soil and stop the wind. They also take in carbon dioxide and give out oxygen.\n    In a word, plants are our good friends. Let's protect them together!",
       "handout": {
         "title": "书面表达（一）· The Importance of Plants 写作指导",
         "corePoints": [
-          "审题：文体是征文（说明性短文），题目和开头句已经给出；按思维导图从三个方面写植物的重要性：对人类（满足需求，如食物、药物）、对动物（生活在森林里、吃果实）、对环境（净化空气、覆盖土壤、挡风）。词数不少于 60。",
-          "结构：开头句（已给）总起 → First 写对人类的作用 → Second 写对动物的作用 → Finally 写对环境的作用 → In a word 总结并发出呼吁。",
-          "时态与人称：介绍客观事实用一般现在时；plants / they 是复数，谓语动词用原形（help、clean、cover、take in）。",
-          "参考词汇要用进文章：depend on、the food chain、take in carbon dioxide、oxygen，并用 so、What's more 等连接词让句子衔接自然。",
-          "范文亮点：help meet our daily needs；depend on plants a lot；an important part of the food chain；take in carbon dioxide and produce oxygen；without plants, there would be no life on Earth（“如果没有……就不会……”的假设句，可作为拓展积累）。"
+          "审题：英文网站征文，题目和开头句已给出（原样抄写，不计入词数）；按思维导图从三个方面写植物的重要性：对人类（满足需要，如食物、药物）、对动物（住在森林、吃果实）、对环境（净化空气、覆盖土壤、挡风）；不少于 60 词。",
+          "结构：开头句（已给）→ First, plants meet our needs. → Second, plants help animals. → Finally, plants protect our environment. → In a word, plants are our good friends. Let's protect them together!",
+          "参考词汇要用进文章：We depend on them for food, clothes and medicine. / … so plants are an important part of the food chain. / They also take in carbon dioxide and give out oxygen.",
+          "时态与人称：说明客观事实用一般现在时；plants / they 是复数，谓语动词用原形（meet、help、clean、take in）。",
+          "高分表达：depend on … for …；an important part of；They clean the air, cover the soil and stop the wind.（三个动作并列）；take in … and give out …；In a word, …"
         ],
         "vocabulary": [
           "importance 重要性",
           "environment 环境",
-          "meet one's needs 满足需求",
+          "meet one's needs 满足某人的需要",
+          "depend on … for … 依靠……获得……",
           "medicine 药物",
-          "depend on 依靠；依赖",
           "forest 森林",
+          "fruit 果实",
           "the food chain 食物链",
-          "soil 土壤",
           "protect 保护",
+          "soil 土壤",
           "take in 吸收",
           "carbon dioxide 二氧化碳",
+          "give out 释放",
           "oxygen 氧气",
           "in a word 总之"
         ],
-        "tips": "三个方面各写两句左右就能达到词数要求；每段用 First / Second / Finally 开头，让阅卷老师一眼看出要点齐全。写完检查 plants / they 后的动词有没有误加 -s。"
+        "tips": "三个方面每段两三句：先写总起句（First / Second / Finally …），再写导图里的具体内容。写完检查 plants / they 后的动词有没有误加 -s，参考词是否都用上。"
       },
       "translation": [
         {
@@ -2722,54 +2724,48 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "First, plants help meet our daily needs.",
-          "zh": "首先，植物帮助满足我们的日常需求。",
+          "en": "First, plants meet our needs.",
+          "zh": "首先，植物满足我们的需要。",
           "words": [
             {
               "w": "meet one's needs",
               "pos": "phr.",
-              "zh": "满足……的需求"
-            },
-            {
-              "w": "daily",
-              "pos": "adj.",
-              "zh": "日常的；每天的"
+              "zh": "满足某人的需要"
             }
           ]
         },
         {
           "para": 3,
-          "en": "We get food, clothes and medicine from them, so humans depend on plants a lot.",
-          "zh": "我们从植物中获得食物、衣物和药物，所以人类在很大程度上依赖植物。",
+          "en": "We depend on them for food, clothes and medicine.",
+          "zh": "我们的食物、衣服和药物都要依靠植物。",
           "words": [
+            {
+              "w": "depend on sb./sth. for sth.",
+              "pos": "phr.",
+              "zh": "依靠……获得……"
+            },
+            {
+              "w": "clothes",
+              "pos": "n.",
+              "zh": "衣服"
+            },
             {
               "w": "medicine",
               "pos": "n.",
               "zh": "药；药物"
-            },
-            {
-              "w": "depend on",
-              "pos": "phr.",
-              "zh": "依靠；依赖"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Second, they are home for many animals.",
-          "zh": "其次，植物是许多动物的家园。",
-          "words": [
-            {
-              "w": "be home for",
-              "pos": "phr.",
-              "zh": "是……的家园"
-            }
-          ]
+          "en": "Second, plants help animals.",
+          "zh": "其次，植物帮助动物。",
+          "words": []
         },
         {
           "para": 4,
-          "en": "Animals live in forests and eat fruits or leaves from plants.",
-          "zh": "动物生活在森林里，吃植物的果实或叶子。",
+          "en": "Many animals live in the forest and eat fruit from the trees, so plants are an important part of the food chain.",
+          "zh": "许多动物生活在森林里，吃树上的果实，所以植物是食物链中重要的一环。",
           "words": [
             {
               "w": "forest",
@@ -2782,23 +2778,6 @@ window.JINAN_PAPERS.push({
               "zh": "水果；果实"
             },
             {
-              "w": "leaf",
-              "pos": "n.",
-              "zh": "叶子（复数 leaves）"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "They are an important part of the food chain.",
-          "zh": "它们是食物链的重要组成部分。",
-          "words": [
-            {
-              "w": "part",
-              "pos": "n.",
-              "zh": "部分"
-            },
-            {
               "w": "the food chain",
               "pos": "phr.",
               "zh": "食物链"
@@ -2807,8 +2786,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Finally, plants also protect our environment.",
-          "zh": "最后，植物还保护着我们的环境。",
+          "en": "Finally, plants protect our environment.",
+          "zh": "最后，植物保护我们的环境。",
           "words": [
             {
               "w": "finally",
@@ -2830,7 +2809,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "clean",
               "pos": "v.",
-              "zh": "使……干净；净化"
+              "zh": "使干净；净化"
             },
             {
               "w": "cover",
@@ -2846,28 +2825,23 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "What's more, they take in carbon dioxide and produce oxygen for us.",
-          "zh": "此外，它们吸收二氧化碳，为我们制造氧气。",
+          "en": "They also take in carbon dioxide and give out oxygen.",
+          "zh": "它们还吸收二氧化碳，释放氧气。",
           "words": [
-            {
-              "w": "what's more",
-              "pos": "phr.",
-              "zh": "此外；而且"
-            },
             {
               "w": "take in",
               "pos": "phr.",
-              "zh": "吸收"
+              "zh": "吸收；吸入"
             },
             {
               "w": "carbon dioxide",
-              "pos": "n.",
+              "pos": "phr.",
               "zh": "二氧化碳"
             },
             {
-              "w": "produce",
-              "pos": "v.",
-              "zh": "生产；产生"
+              "w": "give out",
+              "pos": "phr.",
+              "zh": "放出；释放"
             },
             {
               "w": "oxygen",
@@ -2878,70 +2852,378 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "In a word, without plants, there would be no life on Earth.",
-          "zh": "总之，如果没有植物，地球上就不会有生命。",
+          "en": "In a word, plants are our good friends.",
+          "zh": "总之，植物是我们的好朋友。",
           "words": [
             {
               "w": "in a word",
               "pos": "phr.",
-              "zh": "总之"
-            },
-            {
-              "w": "without",
-              "pos": "prep.",
-              "zh": "没有"
-            },
-            {
-              "w": "life",
-              "pos": "n.",
-              "zh": "生命"
+              "zh": "总之；总而言之"
             }
           ]
         },
         {
           "para": 6,
-          "en": "Let's protect plants together!",
-          "zh": "让我们一起保护植物吧！",
-          "words": [
-            {
-              "w": "together",
-              "pos": "adv.",
-              "zh": "一起"
-            }
-          ]
+          "en": "Let's protect them together!",
+          "zh": "让我们一起保护它们吧！",
+          "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "征文 · 说明性短文：围绕“植物为什么重要”，从三个方面分别说明，是“总—分—总”结构的小议论 / 说明文",
+          "audience": "英文网站征文活动的读者。写作目的是用清楚的条理说明植物的重要性，并号召大家保护植物",
+          "person": "第三人称为主：主语多为 plants / they / many animals；说到人类的需要时用 we / our",
+          "tense": "通篇一般现在时：说明的是客观事实（plants meet our needs, they clean the air）。plants、they 都是复数，谓语动词用原形，不加 -s",
+          "wordLimit": "题目要求“不少于 60 词”，按 60–90 词把握（下限必须达到，也不必写得太长）。题目 The Importance of Plants 和开头句 As we all know, … 已给出，不计入：本范文自己写的部分 78 词",
+          "limit": [
+            60,
+            90
+          ],
+          "given": [
+            "The Importance of Plants",
+            "As we all know, plants are very important for humans, animals and the environment."
+          ],
+          "points": [
+            {
+              "point": "方面 1 · 对人类：满足需要，如食物、药物",
+              "quote": [
+                "First, plants meet our needs.",
+                "We depend on them for food, clothes and medicine."
+              ]
+            },
+            {
+              "point": "方面 2 · 对动物：生活在森林里、吃果实",
+              "quote": [
+                "Second, plants help animals.",
+                "Many animals live in the forest and eat fruit from the trees, so plants are an important part of the food chain."
+              ]
+            },
+            {
+              "point": "方面 3 · 对环境：净化空气、覆盖土壤、挡风",
+              "quote": [
+                "Finally, plants protect our environment.",
+                "They clean the air, cover the soil and stop the wind."
+              ]
+            },
+            {
+              "point": "参考词汇：take in carbon dioxide、oxygen",
+              "quote": "They also take in carbon dioxide and give out oxygen."
+            },
+            {
+              "point": "结尾 · 总结并呼吁保护植物",
+              "quote": [
+                "In a word, plants are our good friends.",
+                "Let's protect them together!"
+              ]
+            }
+          ],
+          "notes": [
+            "题目和开头句已经给出，要原样抄写：标题 The Importance of Plants 每个实词首字母大写；开头句一个字母、一个标点都不要改。",
+            "思维导图给了三个方面，必须按“人类 → 动物 → 环境”的顺序各写一段，用 First / Second / Finally 开头，一看就知道三个方面都写到了。",
+            "四个参考词汇 depend on、the food chain、take in carbon dioxide、oxygen 要全部用上，而且用对：depend on … for …（依靠……获得……）；an important part of the food chain（食物链的重要一环）。",
+            "导图里的 “...” 表示可以适当补充，但只能补一两个合理的小细节（如 clothes 衣服），不能另起新话题。",
+            "plants / they 是复数：plants meet、they clean、they take in，谓语都不加 -s。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段（已给出）",
+            "content": "The Importance of Plants / As we all know, plants are very important for humans, animals and the environment.",
+            "purpose": "开头句已经点出“人类、动物、环境”三个方面，后面三段正好一一展开。"
+          },
+          {
+            "part": "第 2 段 · 对人类（2 句）",
+            "content": "First 总起：plants meet our needs → 具体：食物、衣服、药物都依靠植物（depend on）。",
+            "purpose": "对应导图第 1 条，用上参考词 depend on。"
+          },
+          {
+            "part": "第 3 段 · 对动物（2 句）",
+            "content": "Second 总起：plants help animals → 具体：动物住在森林、吃果实 → 所以植物是食物链的重要一环。",
+            "purpose": "对应导图第 2 条，用上参考词 the food chain。"
+          },
+          {
+            "part": "第 4 段 · 对环境（3 句）",
+            "content": "Finally 总起：plants protect our environment → 净化空气、覆盖土壤、挡风 → 吸收二氧化碳、释放氧气。",
+            "purpose": "对应导图第 3 条，用上参考词 take in carbon dioxide 和 oxygen。"
+          },
+          {
+            "part": "第 5 段 · 结尾（2 句）",
+            "content": "In a word 总结 + Let's 号召。",
+            "purpose": "首尾呼应，征文有一个有力的收束。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：抄好标题和开头句，看清“三个方面”",
+            "detail": "先原样抄写题目给的标题和开头句。开头句里 humans, animals and the environment 正好就是导图的三个方面，所以后面的正文就分三段，顺序也照它来：人类 → 动物 → 环境。这一步不写新句子，但决定了全文的结构。",
+            "why": "先定结构再动笔，就不会漏写或写乱顺序。"
+          },
+          {
+            "title": "第二步：写“对人类”——总起句 + 参考词 depend on",
+            "detail": "每段第一句先用一个短句说出这一段的意思：First, plants meet our needs.（meet one's needs 满足某人的需要，导图原词）。第二句写具体内容：导图给了 food、medicine，再补一个合理的 clothes（棉花可以做衣服）。用参考词 depend on 写成 We depend on them for food, clothes and medicine.——depend on sb./sth. for sth. 意思是“依靠……获得……”，一句话把三样东西都装进去了。",
+            "write": [
+              "First, plants meet our needs.",
+              "We depend on them for food, clothes and medicine."
+            ],
+            "why": "总起句 + 具体例子，条理清楚；参考词用得准确、自然。"
+          },
+          {
+            "title": "第三步：写“对动物”——用 so 引出参考词 the food chain",
+            "detail": "第二段同样先写总起句 Second, plants help animals.。再写导图的两个细节：live in the forest（住在森林里，植物是家）和 eat the fruit（吃果实，植物是食物），写成 Many animals live in the forest and eat fruit from the trees。动物吃植物，植物就成了食物链的一环，所以用 so 接上参考词：so plants are an important part of the food chain。",
+            "write": [
+              "Second, plants help animals.",
+              "Many animals live in the forest and eat fruit from the trees, so plants are an important part of the food chain."
+            ],
+            "why": "so 表示因果，让“动物吃植物”和“食物链”之间的逻辑一目了然，参考词也用得有理有据。"
+          },
+          {
+            "title": "第四步：写“对环境”——三个动词短语排成一串",
+            "detail": "第三段总起句 Finally, plants protect our environment.。导图给了三个动作：clean the air、cover the soil、stop the wind，主语都是 they，就用“A, B and C”的形式排成一句：They clean the air, cover the soil and stop the wind.（前两个之间用逗号，最后一个前用 and）。再用 also 补上参考词：They also take in carbon dioxide and give out oxygen.（吸收二氧化碳，释放氧气）。",
+            "write": [
+              "Finally, plants protect our environment.",
+              "They clean the air, cover the soil and stop the wind.",
+              "They also take in carbon dioxide and give out oxygen."
+            ],
+            "why": "并列结构把三个要点压缩在一句里，简洁有力；take in 与 give out 一收一放，对仗工整。"
+          },
+          {
+            "title": "第五步：总结 + 号召，给征文一个结尾",
+            "detail": "三个方面写完，用 In a word（总之）总结一句：plants are our good friends.——把植物比作“好朋友”，概括了前面三段。最后用 Let's … 发出号召：Let's protect them together!，回应征文“植物的重要性”这个主题。",
+            "write": [
+              "In a word, plants are our good friends.",
+              "Let's protect them together!"
+            ],
+            "why": "有总结、有号召，文章首尾呼应、结构完整，不会给人“写到一半就停了”的感觉。"
+          },
+          {
+            "title": "第六步：交卷前检查四件事",
+            "detail": "① 三个方面是否各有一段，First / Second / Finally 是否齐全；② 四个参考词 depend on、the food chain、take in carbon dioxide、oxygen 是否都用上；③ 复数主语后的动词有没有误加 -s（plants meet、they clean、they take in）；④ 词数：自己写的部分 78 词，超过 60 词的下限。",
+            "why": "要点、参考词、语法、字数四项都过关，才是满分作文。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，内容要点齐全；语言基本无错误，表达清楚；条理清楚、行文连贯。本文三个方面都写到，参考词全部用上，语言准确，结构是清楚的“总—分—总”。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "导图三个方面一一对应：对人类（meet our needs / food, clothes and medicine）、对动物（live in the forest and eat fruit）、对环境（clean the air, cover the soil and stop the wind）。补充的 clothes 是合理的小细节，没有偏题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。用到七年级学过的多种表达：depend on … for …、so 引导的结果、“A, B and C”并列谓语、take in / give out 一对短语、In a word 总结、Let's 号召。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头句总起 → First / Second / Finally 三段分说 → In a word 总结。每段都是“总起句 + 具体内容”，读起来层次分明。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题和开头句与题目完全一致；征文用客观的一般现在时说明事实，结尾用 Let's … 号召，语气积极。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "自己写的部分 78 词，达到“不少于 60 词”的要求（标题和开头句不计入），篇幅适中；四个参考词全部用上且用法正确。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Plants gives us food and medicine.",
+            "right": "Plants give us food and medicine.",
+            "why": "plants 是复数，谓语用原形 give，不加 -s。"
+          },
+          {
+            "wrong": "We depend plants for food.",
+            "right": "We depend on plants for food.",
+            "why": "depend 是不及物动词，后面要加 on；“依靠……获得……”是 depend on … for …。"
+          },
+          {
+            "wrong": "Plants are an important part of food chain.",
+            "right": "Plants are an important part of the food chain.",
+            "why": "参考词就是 the food chain，表示“（自然界的）食物链”，定冠词 the 不能丢。"
+          },
+          {
+            "wrong": "Plants can take in oxygen and give out carbon dioxide.",
+            "right": "Plants take in carbon dioxide and give out oxygen.",
+            "why": "把两种气体写反了：植物光合作用吸收二氧化碳、释放氧气。"
+          },
+          {
+            "wrong": "Plants are important. Plants are very important for animals. Plants are important for the environment.",
+            "right": "First, … Second, … Finally, …（每段先写总起句，再写具体内容）",
+            "why": "只重复“重要”而不写导图里的具体内容，等于没有完成要点；每个方面都要写出具体做什么。"
+          },
+          {
+            "wrong": "把开头句改写成 We all know plants are important.",
+            "right": "As we all know, plants are very important for humans, animals and the environment.",
+            "why": "题目说“开头已给出”，必须原样抄写，不能改动。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "as we all know",
+            "pos": "phr.",
+            "zh": "众所周知",
+            "inEssay": "As we all know",
+            "inEssayZh": "众所周知"
+          },
+          {
+            "w": "meet one's needs",
+            "pos": "phr.",
+            "zh": "满足某人的需要",
+            "note": "meet 在这里是“满足”，不是“遇见”",
+            "inEssay": "plants meet our needs",
+            "inEssayZh": "植物满足我们的需要"
+          },
+          {
+            "w": "depend on ... for ...",
+            "pos": "phr.",
+            "zh": "依靠……获得……",
+            "note": "depend on 依靠；依赖",
+            "inEssay": "We depend on them for food, clothes and medicine.",
+            "inEssayZh": "我们的食物、衣服和药物都要依靠植物。"
+          },
+          {
+            "w": "medicine",
+            "pos": "n.",
+            "zh": "药；药物",
+            "inEssay": "food, clothes and medicine",
+            "inEssayZh": "食物、衣服和药物"
+          },
+          {
+            "w": "forest",
+            "pos": "n.",
+            "zh": "森林",
+            "inEssay": "live in the forest",
+            "inEssayZh": "生活在森林里"
+          },
+          {
+            "w": "fruit",
+            "pos": "n.",
+            "zh": "水果；果实",
+            "note": "泛指时不可数",
+            "inEssay": "eat fruit from the trees",
+            "inEssayZh": "吃树上的果实"
+          },
+          {
+            "w": "an important part of",
+            "pos": "phr.",
+            "zh": "……的重要部分",
+            "inEssay": "an important part of the food chain",
+            "inEssayZh": "食物链中重要的一环"
+          },
+          {
+            "w": "the food chain",
+            "pos": "phr.",
+            "zh": "食物链",
+            "inEssay": "the food chain",
+            "inEssayZh": "食物链"
+          },
+          {
+            "w": "protect",
+            "pos": "v.",
+            "zh": "保护",
+            "inEssay": "plants protect our environment",
+            "inEssayZh": "植物保护我们的环境"
+          },
+          {
+            "w": "cover the soil",
+            "pos": "phr.",
+            "zh": "覆盖土壤",
+            "inEssay": "cover the soil",
+            "inEssayZh": "覆盖土壤"
+          },
+          {
+            "w": "stop the wind",
+            "pos": "phr.",
+            "zh": "挡风",
+            "inEssay": "stop the wind",
+            "inEssayZh": "阻挡大风"
+          },
+          {
+            "w": "take in",
+            "pos": "phr.",
+            "zh": "吸收；吸入",
+            "inEssay": "take in carbon dioxide",
+            "inEssayZh": "吸收二氧化碳"
+          },
+          {
+            "w": "give out",
+            "pos": "phr.",
+            "zh": "放出；释放",
+            "inEssay": "give out oxygen",
+            "inEssayZh": "释放氧气"
+          },
+          {
+            "w": "in a word",
+            "pos": "phr.",
+            "zh": "总之；总而言之",
+            "inEssay": "In a word, plants are our good friends.",
+            "inEssayZh": "总之，植物是我们的好朋友。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "We depend on them for food, clothes and medicine.",
+            "zh": "我们的食物、衣服和药物都要依靠植物。",
+            "pattern": "sb. depend(s) on sb./sth. for sth.",
+            "note": "“依靠……获得……”，一句话列出好几样东西。迁移：Children depend on their parents for food and love."
+          },
+          {
+            "en": "Many animals live in the forest and eat fruit from the trees, so plants are an important part of the food chain.",
+            "zh": "许多动物生活在森林里，吃树上的果实，所以植物是食物链中重要的一环。",
+            "pattern": "原因, so + 结果",
+            "note": "so 连接因果，让道理更清楚。迁移：It rained heavily, so we stayed at home."
+          },
+          {
+            "en": "They clean the air, cover the soil and stop the wind.",
+            "zh": "它们净化空气、覆盖土壤、阻挡大风。",
+            "pattern": "主语 + 动词短语A, 动词短语B and 动词短语C",
+            "note": "同一个主语做几件事，用逗号和 and 连起来，句子简洁。迁移：On weekends, I read books, play football and help my mom."
+          },
+          {
+            "en": "In a word, plants are our good friends.",
+            "zh": "总之，植物是我们的好朋友。",
+            "pattern": "In a word, …",
+            "note": "用在结尾段开头作总结，后面常接 Let's … 号召。迁移：In a word, reading is good for us. Let's read more books!"
+          }
+        ],
+        "officialNote": "原参考范文自己写的部分约 94 词，且结尾用了七年级还没学的虚拟语气（there would be no life）；本范文按导图三个方面各写一段，四个参考词全部用上，自己写的部分 78 词。",
+        "wordCount": "正文 78 词（不含题目已给出的部分）"
+      }
     },
     {
       "id": "sec-writing-2",
       "title": "六、书面表达（二）· 回复笔友 Mike 的邮件",
       "type": "writing",
       "instruction": "假定你是李华，你校于9月22日开展了一场“探索校园植物”的活动。你的笔友 Mike 发邮件询问具体活动细节。请结合提示写一封回信（词数80左右）：\n• Activity 1: learn about plants at school\n• Activity 2: have a speech about different kinds of plants\n• Activity 3: attend the plant exhibition\n• Meaning: ...（你的收获）\n开头：Dear Mike, I'm glad that you are interested in the \"Exploring Plants on Campus\" activity at our school.   结尾：Yours, Li Hua",
-      "modelEssay": "Dear Mike,\n\nI'm glad that you are interested in the \"Exploring Plants on Campus\" activity at our school. Here are some details about it.\n\nFirst, we walked around the campus to learn about different plants at school. We observed them carefully and took simple notes. Then, we had a speech about different kinds of plants. The teacher told us how to protect them well. After that, we attended the plant exhibition and saw many beautiful photos and fresh leaves.\n\nThrough this activity, I not only learned a lot about nature but also realized the great importance of protecting the environment.\n\nYours,\nLi Hua",
+      "modelEssay": "Dear Mike,\n    I'm glad that you are interested in the \"Exploring Plants on Campus\" activity at our school. Here are some details.\n    On September 22nd, we first walked around the campus to learn about the plants at school. We wrote down their names and took photos. Then we listened to a speech about different kinds of plants. The speaker told us how to take care of them. After that, we visited the plant exhibition and saw many beautiful flowers and leaves.\n    This activity was meaningful. I not only learned a lot about plants but also realized that we should protect them.\nYours,\nLi Hua",
       "handout": {
-        "title": "书面表达（二）· 校园植物活动回信写作指导",
+        "title": "书面表达（二）· 回复 Mike：介绍“探索校园植物”活动",
         "corePoints": [
-          "审题：文体是书信（回信），对象是笔友 Mike；内容按图示四部分写：活动 1 了解校园植物、活动 2 听关于各种植物的讲座、活动 3 参观植物展览、活动意义（自己的收获）。开头和结尾已给出，词数 80 左右。",
-          "时态：活动在 9 月 22 日已经举行，叙述活动经过用一般过去时（walked、observed、took、had、told、attended、saw、learned、realized）；回应对方兴趣的开头句用一般现在时。",
-          "结构：开头句 + Here are some details about it 过渡 → First / Then / After that 按顺序写三个活动，每个活动补充一句细节 → Through this activity, I ... 写收获 → 结尾署名。",
-          "高分表达：walk around the campus；observe ... carefully；take notes；attend the plant exhibition；not only ... but also ...；realize the importance of doing sth.",
-          "书信格式：称呼 Dear Mike, 单独一行；结尾 Yours, 和署名 Li Hua 分行写。"
+          "审题：回信对象是笔友 Mike，他想了解活动细节；开头（Dear Mike, I'm glad that …）和结尾（Yours, Li Hua）已给出；内容四点：活动 1 了解校园植物、活动 2 听关于各种植物的讲座、活动 3 参观植物展览、Meaning 你的收获；80 词左右。",
+          "时态红线：活动在 9 月 22 日已经举行，叙述用一般过去时——walked, wrote, took, listened, told, visited, saw, learned, realized。",
+          "结构：Here are some details. → On September 22nd, we first … → Then … → After that, … → This activity was meaningful. I not only … but also …",
+          "每项活动配一句细节：We wrote down their names and took photos. / The speaker told us how to take care of them. / … saw many beautiful flowers and leaves.",
+          "高分表达：walk around the campus；learn about；listen to a speech；tell sb. how to do sth.；take care of；visit the plant exhibition；not only … but also …"
         ],
         "vocabulary": [
           "explore 探索",
           "campus 校园",
           "detail 细节",
+          "walk around 四处走走",
           "learn about 了解",
-          "observe 观察",
-          "take notes 记笔记",
-          "speech 演讲；讲座",
-          "attend 参加",
+          "write down 记下",
+          "take photos 拍照",
+          "speech 讲座",
+          "different kinds of 各种各样的",
+          "take care of 照顾",
           "exhibition 展览",
-          "nature 自然",
-          "realize 认识到",
-          "importance 重要性"
+          "meaningful 有意义的",
+          "realize 认识到"
         ],
-        "tips": "写完后专门检查一遍动词：叙述活动经过的动词都要用过去式，尤其是不规则动词 take → took、have → had、tell → told、see → saw。"
+        "tips": "写完专门检查一遍动词：叙述活动的动词都要用过去式，尤其是不规则动词 write → wrote、take → took、tell → told、see → saw；日期前用 on。"
       },
       "translation": [
         {
@@ -2974,13 +3256,18 @@ window.JINAN_PAPERS.push({
               "w": "campus",
               "pos": "n.",
               "zh": "校园"
+            },
+            {
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Here are some details about it.",
-          "zh": "下面是这次活动的一些具体情况。",
+          "en": "Here are some details.",
+          "zh": "下面是一些具体情况。",
           "words": [
             {
               "w": "detail",
@@ -2991,9 +3278,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "First, we walked around the campus to learn about different plants at school.",
-          "zh": "首先，我们在校园里四处走走，了解学校里各种不同的植物。",
+          "en": "On September 22nd, we first walked around the campus to learn about the plants at school.",
+          "zh": "9 月 22 日，我们先在校园里四处走走，了解学校里的植物。",
           "words": [
+            {
+              "w": "first",
+              "pos": "adv.",
+              "zh": "首先；先"
+            },
             {
               "w": "walk around",
               "pos": "phr.",
@@ -3008,31 +3300,31 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We observed them carefully and took simple notes.",
-          "zh": "我们仔细地观察它们，并做了简单的笔记。",
+          "en": "We wrote down their names and took photos.",
+          "zh": "我们记下了它们的名字，还拍了照片。",
           "words": [
             {
-              "w": "observe",
-              "pos": "v.",
-              "zh": "观察"
-            },
-            {
-              "w": "carefully",
-              "pos": "adv.",
-              "zh": "仔细地；认真地"
-            },
-            {
-              "w": "take notes",
+              "w": "write down",
               "pos": "phr.",
-              "zh": "记笔记"
+              "zh": "写下；记下（wrote 是 write 的过去式）"
+            },
+            {
+              "w": "take photos",
+              "pos": "phr.",
+              "zh": "拍照（took 是 take 的过去式）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Then, we had a speech about different kinds of plants.",
+          "en": "Then we listened to a speech about different kinds of plants.",
           "zh": "然后，我们听了一场关于各种植物的讲座。",
           "words": [
+            {
+              "w": "listen to",
+              "pos": "phr.",
+              "zh": "听"
+            },
             {
               "w": "speech",
               "pos": "n.",
@@ -3047,9 +3339,85 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The teacher told us how to protect them well.",
-          "zh": "老师告诉我们如何好好保护它们。",
+          "en": "The speaker told us how to take care of them.",
+          "zh": "主讲人告诉我们怎样照顾好它们。",
           "words": [
+            {
+              "w": "speaker",
+              "pos": "n.",
+              "zh": "演讲者；主讲人"
+            },
+            {
+              "w": "tell sb. how to do sth.",
+              "pos": "phr.",
+              "zh": "告诉某人怎样做某事（told 是 tell 的过去式）"
+            },
+            {
+              "w": "take care of",
+              "pos": "phr.",
+              "zh": "照顾；照料"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After that, we visited the plant exhibition and saw many beautiful flowers and leaves.",
+          "zh": "之后，我们参观了植物展览，看到了许多漂亮的花和叶子。",
+          "words": [
+            {
+              "w": "after that",
+              "pos": "phr.",
+              "zh": "之后；在那以后"
+            },
+            {
+              "w": "visit",
+              "pos": "v.",
+              "zh": "参观"
+            },
+            {
+              "w": "exhibition",
+              "pos": "n.",
+              "zh": "展览"
+            },
+            {
+              "w": "leaf",
+              "pos": "n.",
+              "zh": "叶子（复数 leaves）"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This activity was meaningful.",
+          "zh": "这次活动很有意义。",
+          "words": [
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I not only learned a lot about plants but also realized that we should protect them.",
+          "zh": "我不仅学到了很多关于植物的知识，还认识到我们应该保护它们。",
+          "words": [
+            {
+              "w": "not only ... but also ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            },
+            {
+              "w": "learn a lot",
+              "pos": "phr.",
+              "zh": "学到很多"
+            },
+            {
+              "w": "realize",
+              "pos": "v.",
+              "zh": "认识到；意识到"
+            },
             {
               "w": "protect",
               "pos": "v.",
@@ -3058,68 +3426,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "After that, we attended the plant exhibition and saw many beautiful photos and fresh leaves.",
-          "zh": "之后，我们参观了植物展览，看到了许多漂亮的照片和新鲜的叶子。",
-          "words": [
-            {
-              "w": "after that",
-              "pos": "phr.",
-              "zh": "在那之后"
-            },
-            {
-              "w": "attend",
-              "pos": "v.",
-              "zh": "参加；出席"
-            },
-            {
-              "w": "exhibition",
-              "pos": "n.",
-              "zh": "展览"
-            },
-            {
-              "w": "fresh",
-              "pos": "adj.",
-              "zh": "新鲜的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "Through this activity, I not only learned a lot about nature but also realized the great importance of protecting the environment.",
-          "zh": "通过这次活动，我不仅学到了很多关于大自然的知识，还认识到了保护环境的重大意义。",
-          "words": [
-            {
-              "w": "through",
-              "pos": "prep.",
-              "zh": "通过"
-            },
-            {
-              "w": "not only ... but also ...",
-              "pos": "phr.",
-              "zh": "不仅……而且……"
-            },
-            {
-              "w": "nature",
-              "pos": "n.",
-              "zh": "自然；大自然"
-            },
-            {
-              "w": "realize",
-              "pos": "v.",
-              "zh": "认识到；意识到"
-            },
-            {
-              "w": "importance",
-              "pos": "n.",
-              "zh": "重要性"
-            }
-          ]
-        },
-        {
           "para": 5,
           "en": "Yours,",
-          "zh": "你的朋友",
+          "zh": "你的朋友，",
           "words": []
         },
         {
@@ -3128,7 +3437,329 @@ window.JINAN_PAPERS.push({
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 回信（电子邮件）：向笔友介绍一次已经举行过的校园活动。本质是“按顺序讲清三项活动 + 写出自己的收获”",
+          "audience": "笔友 Mike——他发邮件询问“探索校园植物”活动的具体细节，所以回信要把活动内容讲具体",
+          "person": "第一人称：讲活动用 we（全校同学一起参加），写收获用 I；对 Mike 说话用 you",
+          "tense": "活动在 9 月 22 日已经举行，叙述活动经过和收获都用一般过去时（walked, wrote, took, listened, told, visited, saw, was, learned, realized）；开头回应 Mike 的话用一般现在时（I'm glad that you are interested in …, Here are …）；讲“应该保护植物”这个道理时，that 从句里用 should",
+          "wordLimit": "题目要求“80 词左右”，按 72–88 词把握。开头 Dear Mike, I'm glad that … at our school. 和结尾 Yours, Li Hua 已给出，不计入：本范文自己写的部分 83 词",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [
+            "Dear Mike,",
+            "I'm glad that you are interested in the \"Exploring Plants on Campus\" activity at our school.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "过渡：告诉 Mike 下面介绍活动细节",
+              "quote": "Here are some details."
+            },
+            {
+              "point": "Activity 1 · 了解校园里的植物（时间 9 月 22 日 + 做了什么）",
+              "quote": [
+                "On September 22nd, we first walked around the campus to learn about the plants at school.",
+                "We wrote down their names and took photos."
+              ]
+            },
+            {
+              "point": "Activity 2 · 听关于各种植物的讲座",
+              "quote": [
+                "Then we listened to a speech about different kinds of plants.",
+                "The speaker told us how to take care of them."
+              ]
+            },
+            {
+              "point": "Activity 3 · 参观植物展览",
+              "quote": "After that, we visited the plant exhibition and saw many beautiful flowers and leaves."
+            },
+            {
+              "point": "Meaning · 你的收获",
+              "quote": [
+                "This activity was meaningful.",
+                "I not only learned a lot about plants but also realized that we should protect them."
+              ]
+            }
+          ],
+          "notes": [
+            "开头和结尾已给出，要原样照抄：Dear Mike, 单独一行；开头句中活动名称 \"Exploring Plants on Campus\" 的引号和大写都不能改；Yours, 和 Li Hua 各占一行。",
+            "活动是 9 月 22 日举行的，已经过去了，叙述部分必须用一般过去时。最容易错的是不规则动词：write → wrote，take → took，tell → told，see → saw。",
+            "三项活动要按提示的顺序写，用 First / Then / After that 串起来；每项活动最好再补一句细节，Mike 问的就是“具体细节”。",
+            "提示里的 have a speech 是“听讲座”的意思，写成 listened to a speech 更准确，避免被误解成“自己发表演讲”。",
+            "Meaning 后面是“…（你的收获）”，要自己写出具体的收获，不能只写 I was very happy.。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 第 1 段（大半已给出）",
+            "content": "Dear Mike, / I'm glad that … at our school.（已给）+ Here are some details.",
+            "purpose": "回应 Mike 的来信，并用一句短句过渡到正文。"
+          },
+          {
+            "part": "第 2 段 · 三项活动（5 句）",
+            "content": "On September 22nd, we first …（活动 1 + 细节）→ Then …（活动 2 + 细节）→ After that, …（活动 3 + 所见）。",
+            "purpose": "按时间顺序写三项活动，每项都有具体细节，正好回答 Mike 想知道的“细节”。"
+          },
+          {
+            "part": "第 3 段 · 收获（2 句）",
+            "content": "This activity was meaningful. + I not only … but also …",
+            "purpose": "完成 Meaning 这个要点：先评价，再写出两层收获。"
+          },
+          {
+            "part": "落款（已给出）",
+            "content": "Yours, / Li Hua",
+            "purpose": "书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：抄好开头，用一句话过渡到正文",
+            "detail": "称呼 Dear Mike, 和开头句照抄。开头句只是回应“你对这个活动感兴趣”，接下来要告诉 Mike“我来介绍具体情况”。一句 Here are some details.（下面是一些具体情况）就够了：details 是复数，所以用 Here are。",
+            "write": "Here are some details.",
+            "why": "过渡自然，阅卷老师一看就知道下面是“活动细节”，正好回应了来信。"
+          },
+          {
+            "title": "第二步：活动 1——写清时间，再写做了什么",
+            "detail": "第一项活动前先交代时间：On September 22nd（具体日期前用 on）。顺序词 first 放在主语后面：we first walked around the campus，再用不定式 to learn about the plants at school 说明目的，正好用上提示词 learn about。接着补一句细节，写出“怎么了解”：We wrote down their names and took photos.（write down 记下，take photos 拍照）。",
+            "write": [
+              "On September 22nd, we first walked around the campus to learn about the plants at school.",
+              "We wrote down their names and took photos."
+            ],
+            "why": "时间、动作、目的、细节都有，活动 1 写得具体；两个不规则过去式 wrote、took 都写对。"
+          },
+          {
+            "title": "第三步：活动 2——听讲座，并写出讲了什么",
+            "detail": "用 Then 引出第二项活动。提示是 have a speech about different kinds of plants，我们是听众，写成 we listened to a speech about different kinds of plants 意思最清楚（listen to 后接要听的内容）。再补一句讲座的内容：The speaker told us how to take care of them.——tell sb. how to do sth.（告诉某人怎样做某事），them 指前面的 plants。",
+            "write": [
+              "Then we listened to a speech about different kinds of plants.",
+              "The speaker told us how to take care of them."
+            ],
+            "why": "讲座“讲了什么”一写出来，活动就不是空洞的名称了；how to do 结构用得准确。"
+          },
+          {
+            "title": "第四步：活动 3——参观展览，写出看到了什么",
+            "detail": "用 After that 引出第三项活动：we visited the plant exhibition（visit 参观；提示里的 attend 也可以用，visit 更常用于“参观展览”）。and 后面接看到的东西：saw many beautiful flowers and leaves，see 的过去式是 saw。",
+            "write": "After that, we visited the plant exhibition and saw many beautiful flowers and leaves.",
+            "why": "First → Then → After that 三个顺序词把三项活动串成一条线，叙述连贯。"
+          },
+          {
+            "title": "第五步：写收获——先评价，再用 not only … but also …",
+            "detail": "Meaning 要写“你的收获”。先用一句话评价：This activity was meaningful.（有意义的）。再写两层收获：知识上 learned a lot about plants，认识上 realized that we should protect them。用 not only … but also … 把两层连起来，两部分都用过去式（learned / realized），结构对称。that 后面讲的是道理，用 should。",
+            "write": [
+              "This activity was meaningful.",
+              "I not only learned a lot about plants but also realized that we should protect them."
+            ],
+            "why": "收获写出了“知识 + 认识”两个层次，not only … but also … 是七年级就能用好的亮点句型。"
+          },
+          {
+            "title": "第六步：抄好落款，检查四件事",
+            "detail": "最后照抄 Yours, 和 Li Hua，分两行。交卷前检查：① 三项活动 + 收获是否都写到；② 叙述部分的动词是否都是过去式（walked, wrote, took, listened, told, visited, saw, learned, realized）；③ on September 22nd 的介词；④ 词数：自己写的部分 83 词，在 72–88 之间。",
+            "why": "要点、时态、格式、字数全部过关，才能拿到满分。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，要点齐全；语言准确，表达清楚；条理清楚、连贯；格式正确。本文四个提示要点全部写到，叙述时态统一，书信格式与题目一致。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "Activity 1（walked around the campus to learn about the plants）、Activity 2（listened to a speech about different kinds of plants）、Activity 3（visited the plant exhibition）、Meaning（learned a lot … realized that we should protect them）一一对应；每项活动还补充了一句细节，回答了 Mike 想知道的“具体细节”。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。过去式用得准确，包括 wrote、took、told、saw 等不规则动词；还用到不定式表目的（to learn about）、tell sb. how to do sth.、not only … but also …、that 引导的宾语从句。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头回应 + 过渡句 → First / Then / After that 按顺序写活动 → 评价 + 收获。顺序词让三项活动一目了然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头句、落款与题目完全一致；回信语气亲切，Here are some details. 直接回应了 Mike 的询问。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "自己写的部分 83 词，符合“80 词左右”（给出的开头和结尾不计入）；日期写法 On September 22nd 正确。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "First, we walk around the campus and learn about plants.",
+            "right": "First, we walked around the campus to learn about the plants.",
+            "why": "活动 9 月 22 日已经举行，要用一般过去时。"
+          },
+          {
+            "wrong": "We writed down their names and taked photos.",
+            "right": "We wrote down their names and took photos.",
+            "why": "write、take 是不规则动词，过去式是 wrote、took，不能直接加 -ed。"
+          },
+          {
+            "wrong": "Then we had a speech about different kinds of plants.",
+            "right": "Then we listened to a speech about different kinds of plants.",
+            "why": "have a speech 容易被理解成“自己发表演讲”；我们是听众，用 listen to a speech 意思最清楚。"
+          },
+          {
+            "wrong": "In September 22nd, …",
+            "right": "On September 22nd, …",
+            "why": "具体某一天前用介词 on；in 用于月份、年份（in September）。"
+          },
+          {
+            "wrong": "I learned a lot. I was very happy.",
+            "right": "I not only learned a lot about plants but also realized that we should protect them.",
+            "why": "Meaning 要写具体的收获，只写“很开心”内容空洞，要点不充分。"
+          },
+          {
+            "wrong": "I not only learned a lot about plants but also realize that we should protect them.",
+            "right": "I not only learned a lot about plants but also realized that we should protect them.",
+            "why": "not only … but also … 连接的两部分要结构一致，都用过去式。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "detail",
+            "pos": "n.",
+            "zh": "细节；详情",
+            "note": "Here are some details. 下面是一些具体情况",
+            "inEssay": "Here are some details.",
+            "inEssayZh": "下面是一些具体情况。"
+          },
+          {
+            "w": "walk around",
+            "pos": "phr.",
+            "zh": "四处走走",
+            "inEssay": "walked around the campus",
+            "inEssayZh": "在校园里四处走走"
+          },
+          {
+            "w": "campus",
+            "pos": "n.",
+            "zh": "校园",
+            "note": "on campus 在校园里",
+            "inEssay": "the campus",
+            "inEssayZh": "校园"
+          },
+          {
+            "w": "learn about",
+            "pos": "phr.",
+            "zh": "了解",
+            "inEssay": "to learn about the plants at school",
+            "inEssayZh": "了解学校里的植物"
+          },
+          {
+            "w": "write down",
+            "pos": "phr.",
+            "zh": "写下；记下",
+            "note": "过去式 wrote down",
+            "inEssay": "We wrote down their names",
+            "inEssayZh": "我们记下了它们的名字"
+          },
+          {
+            "w": "take photos",
+            "pos": "phr.",
+            "zh": "拍照",
+            "note": "过去式 took photos",
+            "inEssay": "took photos",
+            "inEssayZh": "拍了照片"
+          },
+          {
+            "w": "listen to a speech",
+            "pos": "phr.",
+            "zh": "听讲座；听演讲",
+            "inEssay": "we listened to a speech",
+            "inEssayZh": "我们听了一场讲座"
+          },
+          {
+            "w": "different kinds of",
+            "pos": "phr.",
+            "zh": "各种各样的；不同种类的",
+            "inEssay": "different kinds of plants",
+            "inEssayZh": "各种植物"
+          },
+          {
+            "w": "tell sb. how to do sth.",
+            "pos": "phr.",
+            "zh": "告诉某人怎样做某事",
+            "inEssay": "told us how to take care of them",
+            "inEssayZh": "告诉我们怎样照顾好它们"
+          },
+          {
+            "w": "take care of",
+            "pos": "phr.",
+            "zh": "照顾；照料",
+            "inEssay": "take care of them",
+            "inEssayZh": "照顾好它们"
+          },
+          {
+            "w": "after that",
+            "pos": "phr.",
+            "zh": "之后；在那以后",
+            "inEssay": "After that, we visited the plant exhibition",
+            "inEssayZh": "之后，我们参观了植物展览"
+          },
+          {
+            "w": "exhibition",
+            "pos": "n.",
+            "zh": "展览",
+            "inEssay": "the plant exhibition",
+            "inEssayZh": "植物展览"
+          },
+          {
+            "w": "meaningful",
+            "pos": "adj.",
+            "zh": "有意义的",
+            "inEssay": "This activity was meaningful.",
+            "inEssayZh": "这次活动很有意义。"
+          },
+          {
+            "w": "not only ... but also ...",
+            "pos": "phr.",
+            "zh": "不仅……而且……",
+            "inEssay": "I not only learned a lot about plants but also realized",
+            "inEssayZh": "我不仅学到了很多关于植物的知识，还认识到"
+          },
+          {
+            "w": "realize",
+            "pos": "v.",
+            "zh": "认识到；意识到",
+            "inEssay": "realized that we should protect them",
+            "inEssayZh": "认识到我们应该保护它们"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "On September 22nd, we first walked around the campus to learn about the plants at school.",
+            "zh": "9 月 22 日，我们先在校园里四处走走，了解学校里的植物。",
+            "pattern": "On + 日期, sb. first did sth. to do sth.",
+            "note": "时间 + 顺序词 + 动作 + 不定式表目的，一句话把活动交代清楚。迁移：Last Sunday, we first went to the museum to learn about Chinese history."
+          },
+          {
+            "en": "The speaker told us how to take care of them.",
+            "zh": "主讲人告诉我们怎样照顾好它们。",
+            "pattern": "tell sb. how to do sth.",
+            "note": "“告诉某人怎样做某事”，写讲座、课堂内容的常用句。迁移：Our teacher told us how to use the computer."
+          },
+          {
+            "en": "After that, we visited the plant exhibition and saw many beautiful flowers and leaves.",
+            "zh": "之后，我们参观了植物展览，看到了许多漂亮的花和叶子。",
+            "pattern": "After that, sb. did A and did B.",
+            "note": "After that 承接上文，and 连接两个过去式动作。迁移：After that, we went to the park and flew kites."
+          },
+          {
+            "en": "I not only learned a lot about plants but also realized that we should protect them.",
+            "zh": "我不仅学到了很多关于植物的知识，还认识到我们应该保护它们。",
+            "pattern": "I not only did A but also did B.",
+            "note": "写活动收获的万能句，前后两部分结构一致。迁移：I not only made new friends but also learned to work in a team."
+          }
+        ],
+        "officialNote": "原参考范文要点齐全，但把提示里的 have a speech 直接写成 we had a speech（容易被理解成“我们发表了演讲”），也没有写出活动日期。本范文改为 listened to a speech，补上 On September 22nd，每项活动各配一句细节，自己写的部分 83 词。",
+        "wordCount": "正文 83 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

@@ -4588,19 +4588,360 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "subtitle": "满分25分 · 词数 60—80（格式和开头已给出，不计入总词数）",
       "passage": "假如你是李华，一位美国学生 Jim 即将作为交换生到你校学习。请你作为他寄宿家庭的小主人，用英语写一封邮件给他，欢迎他的到来，并向他介绍你和你的家庭，以及你的学校生活。\n注意：1. 文中不得透露个人真实信息；2. 词数 60—80 词；3. 格式和开头已给出，不计入总词数。\n\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\n____________________________________________________\nYours,\nLi Hua",
-      "modelEssay": "Dear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
+      "modelEssay": "Dear Jim,\n    I'm glad to hear that you are coming to Jinan. Welcome to my home!\n    I'm Li Hua, a 12-year-old student in Grade 7. I'm outgoing, and I love sports. There are four people in my family: my parents, my little brother and me. They are all friendly, so you will feel at home here.\n    My school life is busy but interesting. I like English best, and I'm in the basketball club. You can join us after school. See you soon!\nYours,\nLi Hua",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（以寄宿家庭小主人的身份欢迎交换生，介绍自己、家庭和学校生活）",
+          "audience": "美国交换生 Jim——他要来济南、到你校学习，并住在你家；你是他寄宿家庭的小主人",
+          "person": "第一人称（I / my / we）介绍自己、家人和学校；对 Jim 说话用 you",
+          "tense": "一般现在时介绍自己、家人和学校生活（am, are, like, is）；说 Jim 到来以后的事用一般将来时（you will feel at home）或情态动词 can（You can join us）",
+          "wordLimit": "原题要求词数 60—80 词；格式和开头已给出（称呼 Dear Jim、开头句、落款 Yours, / Li Hua），不计入总词数。本文正文 70 词",
+          "limit": [
+            60,
+            80
+          ],
+          "given": [
+            "Dear Jim,",
+            "I'm glad to hear that you are coming to Jinan.",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "欢迎他的到来",
+              "quote": [
+                "Welcome to my home!",
+                "See you soon!"
+              ]
+            },
+            {
+              "point": "介绍你自己",
+              "quote": [
+                "I'm Li Hua, a 12-year-old student in Grade 7.",
+                "I'm outgoing, and I love sports."
+              ]
+            },
+            {
+              "point": "介绍你的家庭",
+              "quote": [
+                "There are four people in my family: my parents, my little brother and me.",
+                "They are all friendly, so you will feel at home here."
+              ]
+            },
+            {
+              "point": "介绍你的学校生活",
+              "quote": [
+                "My school life is busy but interesting.",
+                "I like English best, and I'm in the basketball club.",
+                "You can join us after school."
+              ]
+            }
+          ],
+          "notes": [
+            "身份是“寄宿家庭的小主人”：Jim 会住进你家，所以欢迎语写 Welcome to my home!，介绍家人时可以顺带让他放心（you will feel at home here）。",
+            "四个要点：欢迎、介绍你、介绍你的家庭、你的学校生活。“介绍你”和“介绍家庭”是两个要点，不能只写家人而不写自己。",
+            "词数只有 60—80 词，每个要点写 2—3 句就够了，句子要短而准，不要铺开写成长篇。",
+            "格式和开头已给出：Dear Jim,、I'm glad to hear that you are coming to Jinan.、Yours, / Li Hua 照抄，不计入词数，正文接在开头句后面。",
+            "文中不得透露个人真实信息：用落款里的“李华”，不写真实的学校名称、住址和电话。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼 + 第 1 段 · 开头 + 欢迎",
+            "content": "照抄 Dear Jim, 和开头句，紧接一句 Welcome to my home!",
+            "purpose": "开头句说“听说你要来”，接着说“欢迎来我家”，衔接最自然；第一个要点马上完成。"
+          },
+          {
+            "part": "第 2 段 · 介绍自己和家庭（4 句）",
+            "content": "我是谁（姓名、年龄、年级）→ 性格和爱好 → 家里几口人 → 家人都很友好，你会感觉像在家一样。",
+            "purpose": "自己和家庭各两句；最后一句从“家人”回到 Jim，体现小主人的热情。"
+          },
+          {
+            "part": "第 3 段 · 学校生活 + 收尾（4 句）",
+            "content": "总体感受 → 最喜欢的科目和社团 → 邀请他放学后一起参加 → See you soon!",
+            "purpose": "学校生活写具体，并邀请 Jim 参与；最后一句呼应欢迎。"
+          },
+          {
+            "part": "落款（已给出）",
+            "content": "Yours, / Li Hua",
+            "purpose": "书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接着开头句，马上表示欢迎",
+            "detail": "给出的开头句说“听说你要来济南，我很高兴”，下一句最自然的就是欢迎：Welcome to my home!。你是寄宿家庭的小主人，Jim 会住在你家，所以说 my home 比笼统的 Welcome to China 更贴合身份。注意不要写成 Welcome you to …，welcome to + 地点就是“欢迎来到……”。",
+            "write": [
+              "Dear Jim,",
+              "I'm glad to hear that you are coming to Jinan.",
+              "Welcome to my home!"
+            ],
+            "why": "第一个要点“欢迎”紧跟开头句完成，身份感也一下子出来了。"
+          },
+          {
+            "title": "介绍自己：一句身份 + 一句性格爱好",
+            "detail": "词数有限，自我介绍要精炼。第一句用同位语把姓名、年龄、年级放在一起：I'm Li Hua, a 12-year-old student in Grade 7.（12-year-old 作定语，year 不加 s；Grade 7 首字母大写）。第二句写性格和爱好：I'm outgoing, and I love sports.，两个分句用 and 连接。",
+            "write": [
+              "I'm Li Hua, a 12-year-old student in Grade 7.",
+              "I'm outgoing, and I love sports."
+            ],
+            "why": "两句话写清“我是谁、我是什么样的人”，“介绍你”这一要点完整，没有浪费词数。"
+          },
+          {
+            "title": "介绍家庭：先说成员，再让 Jim 放心",
+            "detail": "用 There be 一句说清家里有谁：There are four people in my family: my parents, my little brother and me.，冒号后列出成员，“我”放最后用 me。下一句写家人的特点，并用 so 引出结果：They are all friendly, so you will feel at home here.，feel at home 是“感觉像在家一样”，这是对将来的预测，用 will。",
+            "write": [
+              "There are four people in my family: my parents, my little brother and me.",
+              "They are all friendly, so you will feel at home here."
+            ],
+            "why": "家庭介绍从成员写到家人的态度，再落到 Jim 身上，既完成要点又体现小主人的热情。"
+          },
+          {
+            "title": "学校生活：先总说，再写具体的科目和社团",
+            "detail": "第三段写学校生活。先用一句总体感受：My school life is busy but interesting.（busy but interesting，用 but 连接两个形容词）。再写具体内容：I like English best, and I'm in the basketball club.，like … best 是“最喜欢”，“是某社团成员”用 be in the … club，呼应前面的 I love sports。",
+            "write": [
+              "My school life is busy but interesting.",
+              "I like English best, and I'm in the basketball club."
+            ],
+            "why": "有总有分，学校生活不空泛；科目、社团都是七年级上册的话题，表达准确。"
+          },
+          {
+            "title": "邀请 Jim 参与，再用 See you soon! 收尾",
+            "detail": "学校生活最后加一句邀请：You can join us after school.（放学后你可以加入我们），join 后接一群人（us）或组织，after school 是“放学后”。最后用 See you soon! 表达期待见面，与开头的欢迎呼应，然后照抄落款 Yours, / Li Hua。",
+            "write": [
+              "You can join us after school.",
+              "See you soon!",
+              "Yours,",
+              "Li Hua"
+            ],
+            "why": "邀请句让学校生活和 Jim 联系起来，结尾简洁热情，邮件首尾呼应。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 四个要点（欢迎、自己、家庭、学校生活）是否都有对应句；② 时态：介绍现在的情况用一般现在时，Jim 来了以后的感受用 will；③ 细节：Welcome to my home（不加 you）、a 12-year-old student、There are four people、feel at home、be in the basketball club；④ 正文 70 词，在 60—80 词之间；⑤ 没有透露真实的个人信息。",
+            "why": "60—80 词的短文更要句句有用、句句准确，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，覆盖所有内容要点；语言准确；行文连贯；格式正确，达到写作目的。本文 70 词里四个要点各有 2—3 句对应，没有语法和拼写错误，书信格式完整，完全符合第一档。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "欢迎（Welcome to my home! … See you soon!）、介绍自己（姓名、年龄、年级、性格、爱好）、介绍家庭（四口人，家人都很友好）、学校生活（busy but interesting、最喜欢英语、篮球社、邀请 Jim 放学后加入），要点齐全，并始终围绕“寄宿家庭小主人”的身份。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。用到了同位语（I'm Li Hua, a 12-year-old student in Grade 7.）、There be 句型、so 表结果、will 表预测、can 表邀请、like … best、be in the … club；feel at home、busy but interesting、after school、See you soon 等表达地道。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头 + 欢迎 → 自己和家庭 → 学校生活 → 收尾，三段层次清楚；I love sports 与 the basketball club 前后呼应；you will feel at home here、You can join us 两句把介绍和 Jim 联系起来，全文像一封真正写给他的信。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼、开头句、落款与题目完全一致；以小主人的身份对交换生说话，语气热情、亲切。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 70 词，在 60—80 词之间（格式和开头不计入）；只用了落款里的“李华”，没有透露真实的个人信息。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Welcome you to my home!",
+            "right": "Welcome to my home!",
+            "why": "“欢迎来到某地”是 Welcome to + 地点，中间不加 you。"
+          },
+          {
+            "wrong": "I'm a 12-years-old student.",
+            "right": "I'm a 12-year-old student.",
+            "why": "带连字符的复合形容词作定语，year 用单数；单独说年龄才是 12 years old。"
+          },
+          {
+            "wrong": "I'm love sports.",
+            "right": "I love sports.",
+            "why": "一个简单句只有一个谓语，be 动词 am 和实义动词 love 不能连用。"
+          },
+          {
+            "wrong": "My family have four people.",
+            "right": "There are four people in my family.",
+            "why": "表示“家里有几口人”用 There be 句型，这是固定说法。"
+          },
+          {
+            "wrong": "You will feel like at home.",
+            "right": "You will feel at home.",
+            "why": "feel at home 是固定短语，意为“感觉像在家一样”，中间不加 like。"
+          },
+          {
+            "wrong": "只介绍家人和学校，没有一句介绍自己",
+            "right": "I'm Li Hua, a 12-year-old student in Grade 7. I'm outgoing, and I love sports.",
+            "why": "题目要求“介绍你和你的家庭”，“你”和“家庭”是两个要点，漏写“介绍你”就是漏要点。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "glad",
+            "pos": "adj.",
+            "zh": "高兴的",
+            "note": "be glad to do sth. 很高兴做某事",
+            "inEssay": "I'm glad to hear",
+            "inEssayZh": "我很高兴听说"
+          },
+          {
+            "w": "welcome to ...",
+            "pos": "phr.",
+            "zh": "欢迎来到……",
+            "note": "不说 welcome you to",
+            "inEssay": "Welcome to my home!",
+            "inEssayZh": "欢迎来我家！"
+          },
+          {
+            "w": "12-year-old",
+            "pos": "adj.",
+            "zh": "12 岁的",
+            "note": "作定语，year 用单数",
+            "inEssay": "a 12-year-old student in Grade 7",
+            "inEssayZh": "一名 12 岁的七年级学生"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的",
+            "inEssay": "I'm outgoing",
+            "inEssayZh": "我性格外向"
+          },
+          {
+            "w": "love sports",
+            "pos": "phr.",
+            "zh": "热爱运动",
+            "inEssay": "I love sports",
+            "inEssayZh": "我热爱运动"
+          },
+          {
+            "w": "there be",
+            "pos": "phr.",
+            "zh": "有（表示存在）",
+            "inEssay": "There are four people in my family",
+            "inEssayZh": "我家有四口人"
+          },
+          {
+            "w": "little brother",
+            "pos": "phr.",
+            "zh": "弟弟",
+            "note": "little sister 妹妹",
+            "inEssay": "my little brother",
+            "inEssayZh": "我的弟弟"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的",
+            "inEssay": "They are all friendly",
+            "inEssayZh": "他们都很友好"
+          },
+          {
+            "w": "feel at home",
+            "pos": "phr.",
+            "zh": "感觉像在家一样；感到自在",
+            "note": "Make yourself at home. 别客气，就像在自己家一样。",
+            "inEssay": "you will feel at home here",
+            "inEssayZh": "你在这里会感觉像在自己家一样"
+          },
+          {
+            "w": "school life",
+            "pos": "phr.",
+            "zh": "校园生活",
+            "inEssay": "My school life is busy but interesting.",
+            "inEssayZh": "我的校园生活忙碌但很有趣。"
+          },
+          {
+            "w": "busy but interesting",
+            "pos": "phr.",
+            "zh": "忙碌但有趣",
+            "inEssay": "busy but interesting",
+            "inEssayZh": "忙碌但有趣"
+          },
+          {
+            "w": "like ... best",
+            "pos": "phr.",
+            "zh": "最喜欢……",
+            "inEssay": "I like English best",
+            "inEssayZh": "我最喜欢英语"
+          },
+          {
+            "w": "be in the ... club",
+            "pos": "phr.",
+            "zh": "是……社团的成员",
+            "note": "join the … club 加入……社团（一次性动作）",
+            "inEssay": "I'm in the basketball club",
+            "inEssayZh": "我是篮球社的成员"
+          },
+          {
+            "w": "join",
+            "pos": "v.",
+            "zh": "加入（某群人或组织）",
+            "inEssay": "You can join us after school.",
+            "inEssayZh": "放学后你可以加入我们。"
+          },
+          {
+            "w": "after school",
+            "pos": "phr.",
+            "zh": "放学后",
+            "note": "after class 课后",
+            "inEssay": "after school",
+            "inEssayZh": "放学后"
+          },
+          {
+            "w": "see you soon",
+            "pos": "phr.",
+            "zh": "回头见；很快见面",
+            "inEssay": "See you soon!",
+            "inEssayZh": "回头见！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm Li Hua, a 12-year-old student in Grade 7.",
+            "zh": "我叫李华，是一名 12 岁的七年级学生。",
+            "pattern": "I'm + 姓名, a + 数字-year-old student in Grade + 数字.",
+            "note": "同位语把姓名、年龄、年级放进一句，词数少的作文尤其好用。迁移：This is my friend Tom, a 13-year-old boy from the US."
+          },
+          {
+            "en": "There are four people in my family: my parents, my little brother and me.",
+            "zh": "我家有四口人：我的爸爸妈妈、我的弟弟和我。",
+            "pattern": "There are + 数字 + people in my family: A, B and me.",
+            "note": "介绍家庭的固定开头句，冒号后列出成员。迁移：There are five people in my family: my grandparents, my parents and me."
+          },
+          {
+            "en": "They are all friendly, so you will feel at home here.",
+            "zh": "他们都很友好，所以你在这里会感觉像在自己家一样。",
+            "pattern": "They are all + 形容词, so you will …",
+            "note": "介绍完家人马上回到对方身上，用 so 引出结果，体现主人的热情。迁移：My parents are kind, so you will like them."
+          },
+          {
+            "en": "My school life is busy but interesting.",
+            "zh": "我的校园生活忙碌但很有趣。",
+            "pattern": "My … is adj. but adj.",
+            "note": "用 but 连接两个意思相对的形容词，一句话概括感受，适合做段首句。"
+          },
+          {
+            "en": "I like English best, and I'm in the basketball club.",
+            "zh": "我最喜欢英语，而且我是篮球社的成员。",
+            "pattern": "I like … best, and I'm in the … club.",
+            "note": "一句话写出“科目 + 社团”两件事；be in the club 表示“是成员”的状态。迁移：I like music best, and I'm in the art club."
+          }
+        ],
+        "officialNote": "原卷官方例文正文 68 词，欢迎、家庭和学校生活都写到了，但没有专门介绍“你自己”（只在学校生活里提到 I enjoy playing basketball），题目要求的“介绍你”这一要点不够完整。本范文正文 70 词，用 I'm Li Hua, a 12-year-old student in Grade 7. I'm outgoing, and I love sports. 单独介绍自己，四个要点各有对应句。",
+        "wordCount": "正文 70 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
           "en": "Dear Jim,",
           "zh": "亲爱的 Jim：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的（用于信件称呼）"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
@@ -4608,24 +4949,24 @@ window.JINAN_PAPERS.push({
           "zh": "听说你要来济南了，我很高兴。",
           "words": [
             {
-              "w": "be glad to do sth.",
-              "pos": "phr.",
-              "zh": "很高兴做某事"
+              "w": "glad",
+              "pos": "adj.",
+              "zh": "高兴的"
             },
             {
-              "w": "hear that …",
-              "pos": "phr.",
-              "zh": "听说……"
+              "w": "hear",
+              "pos": "v.",
+              "zh": "听说；得知"
             }
           ]
         },
         {
-          "para": 3,
+          "para": 2,
           "en": "Welcome to my home!",
           "zh": "欢迎来我家！",
           "words": [
             {
-              "w": "welcome to …",
+              "w": "welcome to ...",
               "pos": "phr.",
               "zh": "欢迎来到……"
             }
@@ -4633,25 +4974,59 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "There are four people in my family: my parents, my younger sister and me.",
-          "zh": "我家有四口人：我的父母、我的妹妹和我。",
+          "en": "I'm Li Hua, a 12-year-old student in Grade 7.",
+          "zh": "我叫李华，是一名 12 岁的七年级学生。",
           "words": [
             {
-              "w": "younger sister",
-              "pos": "phr.",
-              "zh": "妹妹"
+              "w": "12-year-old",
+              "pos": "adj.",
+              "zh": "12 岁的"
             },
             {
-              "w": "parent",
+              "w": "grade",
               "pos": "n.",
-              "zh": "父亲；母亲"
+              "zh": "年级"
             }
           ]
         },
         {
           "para": 3,
-          "en": "They are all friendly and will make you feel at home.",
-          "zh": "他们都很友好，会让你感觉就像在自己家一样。",
+          "en": "I'm outgoing, and I love sports.",
+          "zh": "我性格外向，热爱运动。",
+          "words": [
+            {
+              "w": "outgoing",
+              "pos": "adj.",
+              "zh": "外向的"
+            },
+            {
+              "w": "sport",
+              "pos": "n.",
+              "zh": "体育运动"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "There are four people in my family: my parents, my little brother and me.",
+          "zh": "我家有四口人：我的爸爸妈妈、我的弟弟和我。",
+          "words": [
+            {
+              "w": "parents",
+              "pos": "n.",
+              "zh": "父母（parent 的复数）"
+            },
+            {
+              "w": "little brother",
+              "pos": "phr.",
+              "zh": "弟弟"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They are all friendly, so you will feel at home here.",
+          "zh": "他们都很友好，所以你在这里会感觉像在自己家一样。",
           "words": [
             {
               "w": "friendly",
@@ -4659,21 +5034,16 @@ window.JINAN_PAPERS.push({
               "zh": "友好的"
             },
             {
-              "w": "make sb. do sth.",
-              "pos": "phr.",
-              "zh": "让某人做某事"
-            },
-            {
               "w": "feel at home",
               "pos": "phr.",
-              "zh": "感觉自在；像在家一样"
+              "zh": "感觉像在家一样；感到自在"
             }
           ]
         },
         {
-          "para": 3,
+          "para": 4,
           "en": "My school life is busy but interesting.",
-          "zh": "我的校园生活很忙碌，但也很有趣。",
+          "zh": "我的校园生活忙碌但很有趣。",
           "words": [
             {
               "w": "school life",
@@ -4684,28 +5054,35 @@ window.JINAN_PAPERS.push({
               "w": "busy",
               "pos": "adj.",
               "zh": "忙碌的"
-            },
-            {
-              "w": "interesting",
-              "pos": "adj.",
-              "zh": "有趣的"
             }
           ]
         },
         {
-          "para": 3,
-          "en": "I enjoy playing basketball with my classmates after school.",
-          "zh": "放学后我喜欢和同学们一起打篮球。",
+          "para": 4,
+          "en": "I like English best, and I'm in the basketball club.",
+          "zh": "我最喜欢英语，而且我是篮球社的成员。",
           "words": [
             {
-              "w": "enjoy doing sth.",
+              "w": "like ... best",
               "pos": "phr.",
-              "zh": "喜欢做某事"
+              "zh": "最喜欢……"
             },
             {
-              "w": "classmate",
-              "pos": "n.",
-              "zh": "同学"
+              "w": "be in the ... club",
+              "pos": "phr.",
+              "zh": "是……社团的成员"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You can join us after school.",
+          "zh": "放学后你可以加入我们。",
+          "words": [
+            {
+              "w": "join",
+              "pos": "v.",
+              "zh": "加入（某群人）"
             },
             {
               "w": "after school",
@@ -4715,53 +5092,25 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "We also have many clubs, like the English Club.",
-          "zh": "我们还有很多社团，比如英语俱乐部。",
-          "words": [
-            {
-              "w": "club",
-              "pos": "n.",
-              "zh": "俱乐部；社团"
-            },
-            {
-              "w": "like",
-              "pos": "prep.",
-              "zh": "比如；像"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I think you will like it here.",
-          "zh": "我想你会喜欢这里的。",
-          "words": []
-        },
-        {
           "para": 4,
-          "en": "I'm looking forward to meeting you soon!",
-          "zh": "我期待着很快和你见面！",
+          "en": "See you soon!",
+          "zh": "回头见！",
           "words": [
             {
-              "w": "look forward to doing sth.",
+              "w": "see you soon",
               "pos": "phr.",
-              "zh": "期待做某事"
-            },
-            {
-              "w": "soon",
-              "pos": "adv.",
-              "zh": "很快；不久"
+              "zh": "回头见；很快见面"
             }
           ]
         },
         {
           "para": 5,
           "en": "Yours,",
-          "zh": "你的朋友（信尾客套语）",
+          "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 5,
+          "para": 6,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
@@ -4771,47 +5120,50 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "假如你是李华，一位美国学生 Jim 即将作为交换生到你校学习。请你作为他寄宿家庭的小主人，用英语写一封邮件给他，欢迎他的到来，并向他介绍你和你的家庭，以及你的学校生活。\n注意：1. 文中不得透露个人真实信息；2. 词数 60—80 词；3. 格式和开头已给出，不计入总词数。\n\nDear Jim,\nI'm glad to hear that you are coming to Jinan.\n____________________________________________________\nYours,\nLi Hua",
-          "answer": "Dear Jim,\nI'm glad to hear that you are coming to Jinan.\nWelcome to my home! There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home. My school life is busy but interesting. I enjoy playing basketball with my classmates after school. We also have many clubs, like the English Club. I think you will like it here.\nI'm looking forward to meeting you soon!\nYours,\nLi Hua",
+          "answer": "Dear Jim,\n    I'm glad to hear that you are coming to Jinan. Welcome to my home!\n    I'm Li Hua, a 12-year-old student in Grade 7. I'm outgoing, and I love sports. There are four people in my family: my parents, my little brother and me. They are all friendly, so you will feel at home here.\n    My school life is busy but interesting. I like English best, and I'm in the basketball club. You can join us after school. See you soon!\nYours,\nLi Hua",
           "score": 25,
-          "knowledgePoint": "书面表达 · 书信（欢迎邮件：介绍家庭与学校生活）",
-          "analysis": "**① 审题**：文体是邮件（称呼 Dear Jim, 和落款 Yours, Li Hua 已给出）；人称以第一人称为主，对 Jim 用 you；时态以一般现在时为主，说到他来了以后的事用 will；词数 60—80。\n**② 要点落实**：要点一“欢迎”——Welcome to my home!；要点二“介绍你和你的家庭”——There are four people in my family: my parents, my younger sister and me. They are all friendly and will make you feel at home.；要点三“学校生活”——My school life is busy but interesting. 再用打篮球和英语俱乐部两个细节具体说明。\n**③ 结构与亮点**：已给开头 → 欢迎 → 家庭 → 学校生活 → 结尾“I'm looking forward to meeting you soon!”表达期待；冒号列举家庭成员、but 连接两个形容词、like 举例、make you feel at home 等表达都值得积累。\n**④ 改进建议**：范文介绍“你自己”只有打篮球这一爱好，自己写作时可以再补充一两句，如性格或喜欢的科目，让要点二更充分；注意不要写真实姓名和校名。\n官方参考答案：见范文。",
+          "knowledgePoint": "书面表达 · 电子邮件（欢迎交换生，介绍自己、家庭和学校生活）",
+          "analysis": "**① 审题**：以寄宿家庭小主人的身份给美国交换生 Jim 写电子邮件；第一人称；一般现在时为主，Jim 到来以后的事用 will / can；格式和开头已给出，不计入词数；正文 60—80 词；不透露真实个人信息。\n**② 要点**：欢迎他的到来；介绍你；介绍你的家庭；介绍你的学校生活。\n**③ 结构**：开头句 + 欢迎 → 自己和家庭 → 学校生活 + 邀请 → See you soon! → 落款（已给出）。\n**④ 语言**：Welcome to my home!；I'm Li Hua, a 12-year-old student in Grade 7.；There are four people in my family: …；you will feel at home here；I like English best, and I'm in the basketball club.\n满分范文正文 70 词，见本题“满分参考范文”与“满分写作思路”。",
           "handout": {
-            "core": "三要点逐一落实：欢迎 → 家庭 → 学校生活，再用期待句结尾。",
-            "trap": "不要漏写“介绍你自己”；不要写真实姓名、校名；词数控制在 60—80。",
+            "core": "四个要点：欢迎 + 介绍自己 + 介绍家庭 + 学校生活，每个 2—3 句，正文 60—80 词。",
+            "trap": "漏写“介绍你自己”；Welcome you to；a 12-years-old student；feel like at home；超出 80 词。",
             "vocab": [
-              "feel at home 感觉自在",
-              "school life 校园生活",
-              "look forward to doing 期待做某事"
+              "Welcome to my home! 欢迎来我家！",
+              "There are four people in my family. 我家有四口人。",
+              "feel at home 感觉像在家一样",
+              "be in the basketball club 是篮球社的成员"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达《欢迎交换生 Jim》· 审题、结构与高分句型",
+        "title": "书面表达《给交换生 Jim 的一封邮件》· 寄宿家庭小主人写作讲义",
         "corePoints": [
-          "审题要点：① 文体是邮件（书信格式：称呼 Dear Jim, / 落款 Yours, Li Hua 已给出）；② 人称以第一人称为主，对 Jim 用 you；③ 时态以一般现在时为主，说到 Jim 来了以后的事用 will；④ 三个要点：欢迎他、介绍你和你的家庭、介绍你的学校生活，缺一不可。",
-          "结构：已给开头（I'm glad to hear …）→ 欢迎（Welcome to my home!）→ 家庭（几口人、都有谁、什么样）→ 学校生活（总体感受 + 课外活动 + 社团）→ 结尾表达期待（I'm looking forward to …）。",
-          "高分句型：There are four people in my family: …（冒号列举）；They will make you feel at home.；My school life is busy but interesting.（but 连接两个形容词）；I enjoy doing …；We have many clubs, like …；I'm looking forward to meeting you soon!",
-          "范文亮点：每个要点都有一个总说句再加细节；用 also、like、but 让句子连贯；结尾用期待句收束，语气热情友好。",
-          "可以补充的内容：范文介绍“你自己”只用了一句爱好（I enjoy playing basketball …），考场上可再加一两句，如自己的性格、喜欢的科目，让“介绍你”这一要点更充分。"
+          "审题：以寄宿家庭小主人的身份给美国交换生 Jim 写电子邮件；第一人称，一般现在时为主，Jim 来了以后的事用 will / can；格式和开头已给出（Dear Jim, / I'm glad to hear that you are coming to Jinan. / Yours, Li Hua），不计入词数；正文 60—80 词；不透露真实个人信息。",
+          "四个要点：欢迎他的到来、介绍你、介绍你的家庭、介绍你的学校生活——“你”和“家庭”是两个要点，都要写。",
+          "结构：开头句 + Welcome to my home! → 自己（I'm Li Hua, a 12-year-old student in Grade 7. I'm outgoing, and I love sports.）→ 家庭（There are four people in my family: … They are all friendly, so you will feel at home here.）→ 学校生活（My school life is busy but interesting. I like English best, and I'm in the basketball club. You can join us after school.）→ See you soon!",
+          "高分细节：Welcome to（不加 you）；a 12-year-old student；I love sports（不写 I'm love）；feel at home（不加 like）；be in the … club 表示“是社团成员”。",
+          "词数少，每个要点 2—3 句即可；多用 and、so、but 把短句连起来，让 70 词读起来连贯紧凑。"
         ],
         "vocabulary": [
-          "welcome to … 欢迎来到……",
-          "be glad to do 很高兴做……",
-          "younger sister 妹妹",
+          "glad 高兴的",
+          "welcome to ... 欢迎来到……",
+          "12-year-old 12 岁的",
+          "outgoing 外向的",
+          "love sports 热爱运动",
+          "there be 有",
+          "little brother 弟弟",
           "friendly 友好的",
-          "feel at home 感觉自在",
+          "feel at home 感觉像在家一样",
           "school life 校园生活",
-          "busy 忙碌的",
-          "interesting 有趣的",
-          "enjoy doing 喜欢做",
-          "classmate 同学",
+          "busy but interesting 忙碌但有趣",
+          "like ... best 最喜欢……",
+          "be in the ... club 是……社团的成员",
+          "join 加入",
           "after school 放学后",
-          "club 俱乐部；社团",
-          "look forward to doing 期待做",
-          "soon 很快"
+          "See you soon! 回头见！"
         ],
-        "tips": "范文正文约 68 词，符合 60—80 词的要求；写作时注意不要写真实姓名和校名，开头和落款已给出不计入词数。七年级写作重在句子正确：主谓一致（There are four people）、enjoy 后接 doing、look forward to 后接 doing。"
+        "tips": "60—80 词的作文最怕“写不完要点”或“写超词数”。动笔前先列四个要点，每个分配 2—3 句；写完数一数，正文控制在 60—80 词，本范文 70 词。"
       }
     }
   ]

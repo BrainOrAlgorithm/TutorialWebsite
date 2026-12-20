@@ -1,41 +1,27 @@
-// 2026.05 济南市历下区九年级英语二模（三模）真题 —— 全卷 81 题官方答案 + 逐题精析 + 大题名师讲义
-// 数据格式：window.JINAN_PAPERS（大题 id 与旧版桥接 id 保持一致：sec-0 … sec-6-g1，保证已保存的作答进度与错题本不丢失）
+// 2026.05 济南市历下区九年级英语二模（三模）真题 —— 全卷官方答案 + 逐题精析 + 大题名师讲义
+// 数据格式：window.JINAN_PAPERS（大题 id、题号与原桥接版完全一致，已保存的作答进度与错题本不受影响）
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-lixia-mock2-2026",
   "title": "2026.05 济南市历下区九年级英语二模（三模）真题",
-  "shortTitle": "26.5历下九年级二模英语",
+  "shortTitle": "2026历下区九年级英语",
   "stage": "zhongkao",
-  "stageLabel": "济南中考 · 初中",
   "grade": "九年级",
   "term": "二模",
   "subject": "英语",
   "year": "2026",
-  "schoolYear": "2025-2026学年（2026.5）",
   "district": "历下区",
   "sourceOrg": "济南市历下区教研室",
-  "examDate": "2026年5月 · 九年级学业水平第二次模拟考试（二模）",
-  "examType": "区二模真题",
   "totalScore": 150,
   "duration": 120,
-  "examTime": "笔试 120 分钟（满分 150 分，含听力 30 分）",
-  "sourceNote": "2026 年九年级学业水平第二次模拟考试 英语试题（2026.05 · 历下区，含官方参考答案与评分意见）",
   "summary": "2026.05 济南市历下区九年级英语二模（三模）真题：听力、阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 80 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
-  "tags": [
-    "2026",
-    "历下区",
-    "九年级",
-    "二模",
-    "英语",
-    "中考模拟",
-    "逐题精析"
-  ],
+  "sourceNote": "2026 年九年级学业水平第二次模拟考试 英语试题（2026.05 · 历下区，含官方参考答案与评分意见）",
   "sections": [
     {
       "id": "sec-0",
       "title": "第一部分 听力（1–20 题 · 官方答案 + 听前预测技巧）",
-      "subtitle": "共20小题，每小题1.5分，满分30分。第一节（1–5）选出所听句子；第二节（6–15）听对话回答问题；第三节（16–20）听短文回答问题。本站暂未附录音。",
       "type": "mcq",
+      "subtitle": "共20小题，每小题1.5分，满分30分。第一节（1–5）选出所听句子；第二节（6–15）听对话回答问题；第三节（16–20）听短文回答问题。本站暂未附录音。",
       "questions": [
         {
           "id": "1",
@@ -675,225 +661,10 @@ window.JINAN_PAPERS.push({
     {
       "id": "sec-1-g0",
       "title": "第二部分 阅读 · 第一节 A篇",
-      "subtitle": "共5小题，每小题2分，满分10分",
       "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
       "visualId": "eng9b_lx_mock2_2026_bookmark",
-      "passageTitle": "A",
-      "passage": [
-        "Reading a good book feels even better when you have a special bookmark. Instead of buying one, why not make your own? It's quick, fun, and you can make it exactly how you like. Now I'll show you how to make a good DIY (do it yourself) bookmark.",
-        "**What to prepare:** Please prepare a piece of thick card paper, for your DIY bookmark can be used for a long time with high-quality paper. Then get scissors, colored pens and glue. Common daily things are enough. You can also prepare dried flowers or some nice small things if you like.",
-        "**How to make a DIY bookmark:**",
-        "First, cut the paper into a long, thin rectangle (长方形) — about 2 inches wide and 6 inches tall.",
-        "Next, color your bookmark! You can draw your favorite patterns or write beautiful lines from the books you read.",
-        "If you want, you can glue on small things like soft cloth pieces or dried flowers to make it more beautiful.",
-        "Finally, leave it in a cool place and let everything dry completely. That's it!",
-        "This whole project takes less than 10 minutes. Your handmade bookmark will be one-of-a-kind. Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you.",
-        "If you want more DIY ideas, visit www.diyeasy.com."
-      ],
-      "questions": [
-        {
-          "id": "21",
-          "stem": "Why is high-quality paper a good choice for bookmarks?",
-          "options": [
-            {
-              "key": "A",
-              "text": "It is light."
-            },
-            {
-              "key": "B",
-              "text": "It is colorful."
-            },
-            {
-              "key": "C",
-              "text": "It lasts long."
-            },
-            {
-              "key": "D",
-              "text": "It looks beautiful."
-            }
-          ],
-          "answer": "C",
-          "score": 2,
-          "knowledgePoint": "细节理解 · 原因（for 引导的理由）",
-          "analysis": "**① 读题**：细节理解（原因）题。题干问“为什么高质量的纸适合做书签”，关键词 high-quality paper → 回原文找出现 high-quality paper 的句子，看它给出的理由。\n**② 定位**：What to prepare 部分第 1 句：“Please prepare a piece of thick card paper, for your DIY bookmark can be used for a long time with high-quality paper.”（请准备一张厚卡纸，因为用优质纸张做成的 DIY 书签可以用很长时间。）\n**③ 推理**：句中的 for 是连词，意为“因为”，后面就是理由。原文 can be used for a long time（能用很长时间）= 选项 C lasts long（耐用、持久；last 作动词意为“持续；耐用”）。\n**④ 排除**：A 项 It is light（轻便）——文中没有提到纸的轻重，无中生有。B 项 It is colorful（色彩丰富）——书签的颜色来自后文的 colored pens 和“Next, color your bookmark!”，不是纸本身的特点，张冠李戴。D 项 It looks beautiful（好看）——让书签变漂亮靠的是画图案、粘干花（“to make it more beautiful”），不是选高质量纸的理由。\n**结论**：高质量的纸做的书签能用很久。官方答案：C。",
-          "handout": {
-            "core": "can be used for a long time = lasts long（同义转述）。",
-            "trap": "for 在这里是并列连词“因为”，不是介词“为了”。",
-            "vocab": [
-              "thick card paper 厚卡纸",
-              "high-quality 高质量的",
-              "last v. 持续；耐用"
-            ]
-          }
-        },
-        {
-          "id": "22",
-          "stem": "Which of the following is NOT mentioned as tools?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Scissors."
-            },
-            {
-              "key": "B",
-              "text": "Glue."
-            },
-            {
-              "key": "C",
-              "text": "Rulers."
-            },
-            {
-              "key": "D",
-              "text": "Colored pens."
-            }
-          ],
-          "answer": "C",
-          "score": 2,
-          "knowledgePoint": "细节理解 · NOT 题排除法",
-          "analysis": "**① 读题**：细节理解中的 NOT 题。要找“文中没有作为工具提到的”一项：把四个选项逐一回原文核对，找得到的排除，找不到的就是答案。\n**② 定位**：What to prepare 部分第 2 句：“Then get scissors, colored pens and glue.”（然后准备好剪刀、彩笔和胶水。）\n**③ 推理**：逐项核对：A. Scissors = 原文 scissors（提到）；B. Glue = 原文 glue（提到）；D. Colored pens = 原文 colored pens（提到）；C. Rulers（尺子）——全文找不到 ruler。所以没有提到的是尺子。\n**④ 排除**：易错点在于第一步要求把纸剪成“about 2 inches wide and 6 inches tall”（约 2 英寸宽、6 英寸高），容易联想到“量尺寸要用尺子”而不选 C。但这只是生活经验，原文并没有写 ruler；NOT 题只看原文有没有提到。\n**结论**：文中没有提到的工具是尺子。官方答案：C。",
-          "handout": {
-            "core": "NOT 题：把文中出现的选项逐一划掉，剩下的就是答案。",
-            "trap": "切割步骤给出了尺寸（2 inches wide and 6 inches tall），容易让人联想到尺子，但原文并没有提到 ruler。",
-            "vocab": [
-              "scissors 剪刀",
-              "glue 胶水",
-              "colored pens 彩笔",
-              "ruler 尺子"
-            ]
-          }
-        },
-        {
-          "id": "23",
-          "stem": "What is the last step of making a paper bookmark?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Cut the paper."
-            },
-            {
-              "key": "B",
-              "text": "Stick cloth pieces."
-            },
-            {
-              "key": "C",
-              "text": "Draw patterns."
-            },
-            {
-              "key": "D",
-              "text": "Dry the bookmark."
-            }
-          ],
-          "answer": "D",
-          "score": 2,
-          "knowledgePoint": "细节理解 · 步骤顺序",
-          "analysis": "**① 读题**：细节理解（步骤顺序）题。问制作书签的“最后一步”→ 在 How to make 部分找表示顺序的词，重点是 Finally。\n**② 定位**：“Finally, leave it in a cool place and let everything dry completely.”（最后，把它放在阴凉的地方，让所有东西彻底晾干。）\n**③ 推理**：按顺序词排出步骤：First 剪纸（= A）→ Next 上色、画图案（= C）→ If you want 粘软布或干花（= B，可选步骤）→ Finally 放在阴凉处晾干。原文 let everything dry completely = 选项 D Dry the bookmark（把书签晾干）。\n**④ 排除**：A 项 Cut the paper 是第一步（First）；C 项 Draw patterns 是第二步（Next）；B 项 Stick cloth pieces（stick = glue on，粘贴）是 If you want 引出的可选步骤，排在晾干之前。三者都不是最后一步，属于顺序错位。\n**结论**：最后一步是晾干书签。官方答案：D。",
-          "handout": {
-            "core": "抓顺序词 First → Next → Finally，Finally 后面就是最后一步。",
-            "trap": "B 项 Stick cloth pieces 是可选步骤（If you want），而且排在晾干之前。",
-            "vocab": [
-              "rectangle 长方形",
-              "pattern 图案",
-              "dried flowers 干花",
-              "completely 完全地"
-            ]
-          }
-        },
-        {
-          "id": "24",
-          "stem": "What can we learn about the bookmark?",
-          "options": [
-            {
-              "key": "A",
-              "text": "It must be very big."
-            },
-            {
-              "key": "B",
-              "text": "It costs little money."
-            },
-            {
-              "key": "C",
-              "text": "It takes a long time."
-            },
-            {
-              "key": "D",
-              "text": "It needs special tools."
-            }
-          ],
-          "answer": "B",
-          "score": 2,
-          "knowledgePoint": "推理判断 · 综合信息",
-          "analysis": "**① 读题**：推理判断题。问“关于书签可以得知什么”，四个选项分别涉及大小、花费、用时、工具，需要逐项回原文验证。\n**② 定位**：第 1 段第 2 句：“Instead of buying one, why not make your own?”（与其买一枚，为什么不自己动手做一枚呢？）What to prepare 部分：“Common daily things are enough.”（常见的日常用品就足够了。）\n**③ 推理**：原文信息 1：不用花钱买，自己做 + 原文信息 2：常见的日常用品就足够了 → 结论：做这枚书签花不了多少钱 = 选项 B It costs little money。\n**④ 排除**：A 项 It must be very big——原文“about 2 inches wide and 6 inches tall”（约 2 英寸宽、6 英寸高），书签很小，与原文相反。C 项 It takes a long time——与“This whole project takes less than 10 minutes.”（整个制作过程不到 10 分钟）相反。D 项 It needs special tools——与“Common daily things are enough.”相反，剪刀、彩笔、胶水都是日常用品。\n**结论**：自制书签花钱很少。官方答案：B。",
-          "handout": {
-            "core": "Instead of buying one + Common daily things are enough → 花钱少。",
-            "trap": "C、D 两项都与原文直接矛盾，要逐项回原文核对。",
-            "vocab": [
-              "instead of 代替；而不是",
-              "common adj. 常见的",
-              "less than 少于"
-            ]
-          }
-        },
-        {
-          "id": "25",
-          "stem": "Where is the text probably taken from?",
-          "options": [
-            {
-              "key": "A",
-              "text": "An art website."
-            },
-            {
-              "key": "B",
-              "text": "A science report."
-            },
-            {
-              "key": "C",
-              "text": "A travel magazine."
-            },
-            {
-              "key": "D",
-              "text": "A history book."
-            }
-          ],
-          "answer": "A",
-          "score": 2,
-          "knowledgePoint": "推理判断 · 文章出处",
-          "analysis": "**① 读题**：推理判断（文章出处）题。要根据文章的主题、写法和结尾线索判断它最可能出自哪里。\n**② 定位**：全文结构：开头介绍自制书签 → What to prepare（准备材料）→ How to make（制作步骤）→ 结尾。最后一句：“If you want more DIY ideas, visit www.diyeasy.com.”（如果你想获得更多 DIY 创意，请访问 www.diyeasy.com。）\n**③ 推理**：线索 1：内容是手工制作指南（材料 + 步骤），属于手工艺术类话题 + 线索 2：结尾引导读者访问网址获取更多 DIY 创意，这是网站文章的典型写法 → 结论：最可能出自艺术（手工）类网站 = 选项 A An art website。\n**④ 排除**：B 项 A science report（科学报告）——文中没有实验、数据或研究结论；C 项 A travel magazine（旅游杂志）——内容与旅行无关；D 项 A history book（历史书）——没有涉及任何历史。三者都与“手工制作”主题不符。\n**结论**：本文最可能来自艺术类网站。官方答案：A。",
-          "handout": {
-            "core": "出处题看两点：文章主题（手工 DIY）+ 文末线索（visit 网址）。",
-            "trap": "看到网址就要想到 website，但还要核对主题是否匹配。",
-            "vocab": [
-              "DIY (do it yourself) 自己动手做",
-              "website 网站",
-              "one-of-a-kind 独一无二的"
-            ]
-          }
-        }
-      ],
-      "handout": {
-        "title": "A篇 DIY书签制作指南 · 说明文细节与推断题讲义",
-        "corePoints": [
-          "说明文结构清晰：引入（自制书签的好处）→ What to prepare（材料与工具）→ How to make（四个步骤）→ 结尾（用时短、独一无二、网址）。做题前先按小标题划分区域，定位更快。",
-          "原因题抓连词：for / because / so，第 21 题的 for 就是“因为”。",
-          "步骤题抓顺序词：First → Next → If you want → Finally。",
-          "推断题要综合两处以上的信息（第 24 题：Instead of buying one + Common daily things are enough），并用原文排除与之矛盾的选项。",
-          "出处题看主题 + 文末线索（网址 → website）。"
-        ],
-        "vocabulary": [
-          "bookmark 书签",
-          "thick card paper 厚卡纸",
-          "high-quality 高质量的",
-          "scissors 剪刀",
-          "glue 胶水",
-          "rectangle 长方形",
-          "pattern 图案",
-          "dried flowers 干花",
-          "completely 完全地",
-          "one-of-a-kind 独一无二的",
-          "instead of 代替",
-          "less than 少于"
-        ],
-        "tips": "NOT 题、步骤题都要回到原文逐项核对，不要凭生活经验作答（例如尺子）。"
-      },
+      "passage": "Reading a good book feels even better when you have a special bookmark. Instead of buying one, why not make your own? It's quick, fun, and you can make it exactly how you like. Now I'll show you how to make a good DIY (do it yourself) bookmark.\n**What to prepare:** Please prepare a piece of thick card paper, for your DIY bookmark can be used for a long time with high-quality paper. Then get scissors, colored pens and glue. Common daily things are enough. You can also prepare dried flowers or some nice small things if you like.\n**How to make a DIY bookmark:**\nFirst, cut the paper into a long, thin rectangle (长方形) — about 2 inches wide and 6 inches tall.\nNext, color your bookmark! You can draw your favorite patterns or write beautiful lines from the books you read.\nIf you want, you can glue on small things like soft cloth pieces or dried flowers to make it more beautiful.\nFinally, leave it in a cool place and let everything dry completely. That's it!\nThis whole project takes less than 10 minutes. Your handmade bookmark will be one-of-a-kind. Next time you pick up your book, you will feel warm and joyful with your own DIY bookmark beside you.\nIf you want more DIY ideas, visit www.diyeasy.com.",
       "translation": [
         {
           "para": 1,
@@ -1240,224 +1011,253 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "sec-1-g1",
-      "title": "第二部分 阅读 · 第一节 B篇",
-      "subtitle": "共5小题，每小题2分，满分10分",
-      "type": "mcq",
-      "passageTitle": "B",
-      "passage": [
-        "Carlos Mendez, 38, grew up in a working-class community in Houston, Texas. \"School never felt like it was for me,\" he once said. For years, he had difficulty in reading, being able to read only a few simple words. He worked part-time jobs — building work, gardening, food service, but his reading problem always held him back. He depended on audio apps (音频软件) and asked others to read messages for him, and he often lied about his reading ability to avoid embarrassment. In 2024, after his daughter was born, he decided to change his life. \"I want to read her bedtime stories one day,\" he told himself.",
-        "With the help of his wife, Lila, Carlos began learning to read at the age of 36. Every night, they sat together at the kitchen table, starting with simple picture books and slowly moving to children's chapter books. \"There were nights I wanted to give up,\" he said. But he kept going, and after a year, he could read full paragraphs without help.",
-        "Later, he even started sharing his reading journey on social media, which brought something unexpected. People began to follow his progress, cheering him on as he read more challenging books. \"I realized my story might help someone else feel less alone,\" he said. Today, Carlos has over 250,000 followers on TikTok, where he posts live book readings and shares tips for adult learners. Many people say his videos have inspired them to pick up a book again.",
-        "Now, Carlos lives with his family in Austin, Texas. He reads to his daughter every night and hopes to write a children's book someday. \"I never thought I'd be someone who could help others learn to read,\" he said. \"This life, this family, this purpose — it's everything I've ever wanted.\""
       ],
       "questions": [
         {
-          "id": "26",
-          "stem": "What can we know about Carlos' past?",
+          "id": "21",
+          "stem": "Why is high-quality paper a good choice for bookmarks?",
           "options": [
             {
               "key": "A",
-              "text": "He could hardly read."
+              "text": "It is light."
             },
             {
               "key": "B",
-              "text": "He didn't mind his weakness."
+              "text": "It is colorful."
             },
             {
               "key": "C",
-              "text": "He had a full-time job."
+              "text": "It lasts long."
             },
             {
               "key": "D",
-              "text": "He read stories to his daughter."
-            }
-          ],
-          "answer": "A",
-          "score": 2,
-          "knowledgePoint": "细节理解 · 人物过去的状况",
-          "analysis": "**① 读题**：细节理解题。问 Carlos 过去的状况 → 找描写他“以前”的句子，集中在第 1 段（2024 年决定改变之前）。\n**② 定位**：第 1 段第 3 句：“For years, he had difficulty in reading, being able to read only a few simple words.”（多年来，他阅读困难，只认得几个简单的单词。）\n**③ 推理**：同义替换：原文 had difficulty in reading + only a few simple words = 选项 A could hardly read（几乎不会读；hardly 意为“几乎不”）。\n**④ 排除**：B 项 He didn't mind his weakness（不在乎自己的弱点）——原文“he often lied about his reading ability to avoid embarrassment”（为了避免尴尬，他常在阅读能力上撒谎），说明他很在意，与原文相反。C 项 He had a full-time job——原文“He worked part-time jobs”，做的是兼职，full-time ≠ part-time。D 项 He read stories to his daughter——第 4 段“He reads to his daughter every night”是他现在做的事；过去他只是希望“I want to read her bedtime stories one day”，时间错位。\n**结论**：过去的 Carlos 几乎不会阅读。官方答案：A。",
-          "handout": {
-            "core": "only a few simple words = could hardly read（同义转述）。",
-            "trap": "D 项把“现在”的事放到“过去”，是时间错位型干扰。",
-            "vocab": [
-              "have difficulty in doing 做某事有困难",
-              "hardly adv. 几乎不",
-              "part-time 兼职的",
-              "embarrassment n. 尴尬"
-            ]
-          }
-        },
-        {
-          "id": "27",
-          "stem": "How did Carlos start improving his reading skills?",
-          "options": [
-            {
-              "key": "A",
-              "text": "By using some audio apps."
-            },
-            {
-              "key": "B",
-              "text": "By teaching others to read."
-            },
-            {
-              "key": "C",
-              "text": "By practicing step by step."
-            },
-            {
-              "key": "D",
-              "text": "By taking an online course."
+              "text": "It looks beautiful."
             }
           ],
           "answer": "C",
           "score": 2,
-          "knowledgePoint": "细节理解 · 方式方法",
-          "analysis": "**① 读题**：细节理解（方式）题。问 Carlos 是怎样开始提高阅读能力的 → 找他“开始学习阅读”的内容，即第 2 段。\n**② 定位**：第 2 段第 2 句：“Every night, they sat together at the kitchen table, starting with simple picture books and slowly moving to children's chapter books.”（每天晚上，他们一起坐在厨房的餐桌旁，从简单的图画书读起，慢慢过渡到儿童章节书。）\n**③ 推理**：starting with simple picture books（从简单的图画书开始）→ slowly moving to children's chapter books（慢慢过渡到儿童章节书），由易到难、逐步推进，再加上 Every night（每晚坚持）→ 正是选项 C practicing step by step（一步一步地练习）。\n**④ 排除**：A 项 By using some audio apps——原文“He depended on audio apps”在第 1 段，是他过去回避阅读的办法，不是提高阅读的方法，时间错位。B 项 By teaching others to read——帮助别人是第 3、4 段的后来之事，不是他“开始提高”的方式。D 项 By taking an online course——文中没有提到网课，他是在家里的餐桌旁和妻子一起学的，无中生有。\n**结论**：他靠由易到难、一步步地练习开始提高。官方答案：C。",
+          "knowledgePoint": "细节理解 · 原因（for 引导的理由）",
+          "analysis": "**① 读题**：细节理解（原因）题。题干问“为什么高质量的纸适合做书签”，关键词 high-quality paper → 回原文找出现 high-quality paper 的句子，看它给出的理由。\n**② 定位**：What to prepare 部分第 1 句：“Please prepare a piece of thick card paper, for your DIY bookmark can be used for a long time with high-quality paper.”（请准备一张厚卡纸，因为用优质纸张做成的 DIY 书签可以用很长时间。）\n**③ 推理**：句中的 for 是连词，意为“因为”，后面就是理由。原文 can be used for a long time（能用很长时间）= 选项 C lasts long（耐用、持久；last 作动词意为“持续；耐用”）。\n**④ 排除**：A 项 It is light（轻便）——文中没有提到纸的轻重，无中生有。B 项 It is colorful（色彩丰富）——书签的颜色来自后文的 colored pens 和“Next, color your bookmark!”，不是纸本身的特点，张冠李戴。D 项 It looks beautiful（好看）——让书签变漂亮靠的是画图案、粘干花（“to make it more beautiful”），不是选高质量纸的理由。\n**结论**：高质量的纸做的书签能用很久。官方答案：C。",
           "handout": {
-            "core": "starting with ... slowly moving to ... = step by step。",
-            "trap": "A 项 audio apps 是原文词，但它出现在“问题”部分而不是“改进”部分。",
+            "core": "can be used for a long time = lasts long（同义转述）。",
+            "trap": "for 在这里是并列连词“因为”，不是介词“为了”。",
             "vocab": [
-              "picture book 图画书",
-              "chapter book 章节书",
-              "step by step 一步一步地",
-              "give up 放弃"
+              "thick card paper 厚卡纸",
+              "high-quality 高质量的",
+              "last v. 持续；耐用"
             ]
+          },
+          "stemZh": "为什么优质纸张是制作书签的好选择？",
+          "optionsZh": {
+            "A": "它很轻。",
+            "B": "它色彩丰富。",
+            "C": "它能用很久。",
+            "D": "它看起来很漂亮。"
           }
         },
         {
-          "id": "28",
-          "stem": "What happened after Carlos shared his reading journey online?",
+          "id": "22",
+          "stem": "Which of the following is NOT mentioned as tools?",
           "options": [
             {
               "key": "A",
-              "text": "He became rich."
+              "text": "Scissors."
             },
             {
               "key": "B",
-              "text": "He stopped reading."
+              "text": "Glue."
             },
             {
               "key": "C",
-              "text": "He wrote a book."
+              "text": "Rulers."
             },
             {
               "key": "D",
-              "text": "He received support."
+              "text": "Colored pens."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "细节理解 · NOT 题排除法",
+          "analysis": "**① 读题**：细节理解中的 NOT 题。要找“文中没有作为工具提到的”一项：把四个选项逐一回原文核对，找得到的排除，找不到的就是答案。\n**② 定位**：What to prepare 部分第 2 句：“Then get scissors, colored pens and glue.”（然后准备好剪刀、彩笔和胶水。）\n**③ 推理**：逐项核对：A. Scissors = 原文 scissors（提到）；B. Glue = 原文 glue（提到）；D. Colored pens = 原文 colored pens（提到）；C. Rulers（尺子）——全文找不到 ruler。所以没有提到的是尺子。\n**④ 排除**：易错点在于第一步要求把纸剪成“about 2 inches wide and 6 inches tall”（约 2 英寸宽、6 英寸高），容易联想到“量尺寸要用尺子”而不选 C。但这只是生活经验，原文并没有写 ruler；NOT 题只看原文有没有提到。\n**结论**：文中没有提到的工具是尺子。官方答案：C。",
+          "handout": {
+            "core": "NOT 题：把文中出现的选项逐一划掉，剩下的就是答案。",
+            "trap": "切割步骤给出了尺寸（2 inches wide and 6 inches tall），容易让人联想到尺子，但原文并没有提到 ruler。",
+            "vocab": [
+              "scissors 剪刀",
+              "glue 胶水",
+              "colored pens 彩笔",
+              "ruler 尺子"
+            ]
+          },
+          "stemZh": "下列哪一项没有作为工具被提到？",
+          "optionsZh": {
+            "A": "剪刀。",
+            "B": "胶水。",
+            "C": "尺子。",
+            "D": "彩笔。"
+          }
+        },
+        {
+          "id": "23",
+          "stem": "What is the last step of making a paper bookmark?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cut the paper."
+            },
+            {
+              "key": "B",
+              "text": "Stick cloth pieces."
+            },
+            {
+              "key": "C",
+              "text": "Draw patterns."
+            },
+            {
+              "key": "D",
+              "text": "Dry the bookmark."
             }
           ],
           "answer": "D",
           "score": 2,
-          "knowledgePoint": "细节理解 · 事件结果",
-          "analysis": "**① 读题**：细节理解（事件结果）题。问他在网上分享阅读历程之后发生了什么 → 题干 shared ... online 对应原文第 3 段的 sharing his reading journey on social media。\n**② 定位**：第 3 段第 1–2 句：“Later, he even started sharing his reading journey on social media, which brought something unexpected. People began to follow his progress, cheering him on as he read more challenging books.”（后来，他甚至开始在社交媒体上分享自己的阅读历程，这给他带来了意想不到的收获。人们开始关注他的进步，在他读更有难度的书时为他加油鼓劲。）\n**③ 推理**：原文 follow his progress（关注他的进步）+ cheering him on（为他加油）= 选项 D received support（得到了支持）。后文“Carlos has over 250,000 followers on TikTok”也说明支持他的人很多。\n**④ 排除**：A 项 He became rich——文中只说他有很多粉丝，没有提到钱，无中生有。B 项 He stopped reading——原文“as he read more challenging books”说明他在读更难的书，与原文相反。C 项 He wrote a book——第 4 段“hopes to write a children's book someday”，写书只是将来的愿望，把愿望当成了已发生的事。\n**结论**：分享之后，他得到了许多人的支持。官方答案：D。",
+          "knowledgePoint": "细节理解 · 步骤顺序",
+          "analysis": "**① 读题**：细节理解（步骤顺序）题。问制作书签的“最后一步”→ 在 How to make 部分找表示顺序的词，重点是 Finally。\n**② 定位**：“Finally, leave it in a cool place and let everything dry completely.”（最后，把它放在阴凉的地方，让所有东西彻底晾干。）\n**③ 推理**：按顺序词排出步骤：First 剪纸（= A）→ Next 上色、画图案（= C）→ If you want 粘软布或干花（= B，可选步骤）→ Finally 放在阴凉处晾干。原文 let everything dry completely = 选项 D Dry the bookmark（把书签晾干）。\n**④ 排除**：A 项 Cut the paper 是第一步（First）；C 项 Draw patterns 是第二步（Next）；B 项 Stick cloth pieces（stick = glue on，粘贴）是 If you want 引出的可选步骤，排在晾干之前。三者都不是最后一步，属于顺序错位。\n**结论**：最后一步是晾干书签。官方答案：D。",
           "handout": {
-            "core": "cheer sb. on = give sb. support（为某人加油）。",
-            "trap": "C 项把“希望将来做的事”当成“已经发生的事”。",
+            "core": "抓顺序词 First → Next → Finally，Finally 后面就是最后一步。",
+            "trap": "B 项 Stick cloth pieces 是可选步骤（If you want），而且排在晾干之前。",
             "vocab": [
-              "cheer sb. on 为某人加油",
-              "progress n. 进步",
-              "challenging adj. 有挑战性的",
-              "support n. 支持"
+              "rectangle 长方形",
+              "pattern 图案",
+              "dried flowers 干花",
+              "completely 完全地"
             ]
+          },
+          "stemZh": "制作纸质书签的最后一步是什么？",
+          "optionsZh": {
+            "A": "剪纸。",
+            "B": "粘布片。",
+            "C": "画图案。",
+            "D": "晾干书签。"
           }
         },
         {
-          "id": "29",
-          "stem": "Which of the following best describes Carlos?",
+          "id": "24",
+          "stem": "What can we learn about the bookmark?",
           "options": [
             {
               "key": "A",
-              "text": "Shy but polite."
+              "text": "It must be very big."
             },
             {
               "key": "B",
-              "text": "Caring and brave."
+              "text": "It costs little money."
             },
             {
               "key": "C",
-              "text": "Kind but strict."
+              "text": "It takes a long time."
             },
             {
               "key": "D",
-              "text": "Active and honest."
+              "text": "It needs special tools."
             }
           ],
           "answer": "B",
           "score": 2,
-          "knowledgePoint": "推理判断 · 人物性格",
-          "analysis": "**① 读题**：推理判断（人物性格）题。每个选项都有两个形容词，两个词都必须有原文依据才能选。\n**② 定位**：第 1 段：“I want to read her bedtime stories one day”；第 2 段：“Carlos began learning to read at the age of 36”“But he kept going”；第 3 段：“he even started sharing his reading journey on social media”“I realized my story might help someone else feel less alone”；第 4 段：“He reads to his daughter every night”。\n**③ 推理**：caring（有爱心的、关心他人的）：为了将来能给女儿读睡前故事而学认字，现在每晚给女儿读书；还希望自己的故事能让别人“feel less alone”，并为成年学习者分享技巧 → caring 成立。brave（勇敢的）：36 岁才从图画书学起，想放弃时坚持下来；还把曾经让他尴尬到要撒谎的“不会阅读”公开分享到网上 → brave 成立。两个词都有依据，选 B。\n**④ 排除**：A 项 Shy but polite——shy（害羞）与他公开分享、做读书直播相反。C 项 Kind but strict——strict（严格）文中没有任何体现，无中生有。D 项 Active and honest——honest（诚实）与“he often lied about his reading ability”矛盾。\n**结论**：Carlos 既有爱心又勇敢。官方答案：B。",
+          "knowledgePoint": "推理判断 · 综合信息",
+          "analysis": "**① 读题**：推理判断题。问“关于书签可以得知什么”，四个选项分别涉及大小、花费、用时、工具，需要逐项回原文验证。\n**② 定位**：第 1 段第 2 句：“Instead of buying one, why not make your own?”（与其买一枚，为什么不自己动手做一枚呢？）What to prepare 部分：“Common daily things are enough.”（常见的日常用品就足够了。）\n**③ 推理**：原文信息 1：不用花钱买，自己做 + 原文信息 2：常见的日常用品就足够了 → 结论：做这枚书签花不了多少钱 = 选项 B It costs little money。\n**④ 排除**：A 项 It must be very big——原文“about 2 inches wide and 6 inches tall”（约 2 英寸宽、6 英寸高），书签很小，与原文相反。C 项 It takes a long time——与“This whole project takes less than 10 minutes.”（整个制作过程不到 10 分钟）相反。D 项 It needs special tools——与“Common daily things are enough.”相反，剪刀、彩笔、胶水都是日常用品。\n**结论**：自制书签花钱很少。官方答案：B。",
           "handout": {
-            "core": "性格题要从人物的言行中找证据，每个形容词都要有原文支撑。",
-            "trap": "D 项 honest 与他过去撒谎的细节矛盾，active 也缺少直接依据。",
+            "core": "Instead of buying one + Common daily things are enough → 花钱少。",
+            "trap": "C、D 两项都与原文直接矛盾，要逐项回原文核对。",
             "vocab": [
-              "caring adj. 有爱心的；体贴的",
-              "brave adj. 勇敢的",
-              "strict adj. 严格的",
-              "honest adj. 诚实的"
+              "instead of 代替；而不是",
+              "common adj. 常见的",
+              "less than 少于"
             ]
+          },
+          "stemZh": "关于这种书签，我们可以了解到什么？",
+          "optionsZh": {
+            "A": "它必须很大。",
+            "B": "它花钱很少。",
+            "C": "它需要花很长时间。",
+            "D": "它需要特殊的工具。"
           }
         },
         {
-          "id": "30",
-          "stem": "What does the story mainly tell us?",
+          "id": "25",
+          "stem": "Where is the text probably taken from?",
           "options": [
             {
               "key": "A",
-              "text": "Time waits for no man."
+              "text": "An art website."
             },
             {
               "key": "B",
-              "text": "East or west, home is best."
+              "text": "A science report."
             },
             {
               "key": "C",
-              "text": "Each coin has two sides."
+              "text": "A travel magazine."
             },
             {
               "key": "D",
-              "text": "It's never too late to learn."
+              "text": "A history book."
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "score": 2,
-          "knowledgePoint": "主旨大意 · 文章寓意",
-          "analysis": "**① 读题**：主旨大意（文章寓意）题。要概括整个故事想说明的道理，四个选项是四句谚语。\n**② 定位**：全文主线：第 1 段 Carlos 多年来“being able to read only a few simple words”→ 第 2 段“Carlos began learning to read at the age of 36”，一年后“he could read full paragraphs without help”→ 第 3 段他的分享激励了很多人 → 第 4 段他过上了自己想要的生活。\n**③ 推理**：原文信息 1：他 36 岁才开始学认字（起步很晚）+ 原文信息 2：坚持一年就能独立读完整段文字，还帮助了别人 → 结论：学习什么时候开始都不晚 = 选项 D It's never too late to learn（学习永远不嫌晚；活到老，学到老）。\n**④ 排除**：A 项 Time waits for no man（时不我待）——强调抓紧时间，而本文强调“开始得晚也能成功”，不符合主旨。B 项 East or west, home is best（金窝银窝不如自己的草窝）——讲家最好，文章没有比较各地。C 项 Each coin has two sides（凡事都有两面性）——文章没有讨论事物的利弊两面。\n**结论**：故事告诉我们学习永远不晚。官方答案：D。",
+          "knowledgePoint": "推理判断 · 文章出处",
+          "analysis": "**① 读题**：推理判断（文章出处）题。要根据文章的主题、写法和结尾线索判断它最可能出自哪里。\n**② 定位**：全文结构：开头介绍自制书签 → What to prepare（准备材料）→ How to make（制作步骤）→ 结尾。最后一句：“If you want more DIY ideas, visit www.diyeasy.com.”（如果你想获得更多 DIY 创意，请访问 www.diyeasy.com。）\n**③ 推理**：线索 1：内容是手工制作指南（材料 + 步骤），属于手工艺术类话题 + 线索 2：结尾引导读者访问网址获取更多 DIY 创意，这是网站文章的典型写法 → 结论：最可能出自艺术（手工）类网站 = 选项 A An art website。\n**④ 排除**：B 项 A science report（科学报告）——文中没有实验、数据或研究结论；C 项 A travel magazine（旅游杂志）——内容与旅行无关；D 项 A history book（历史书）——没有涉及任何历史。三者都与“手工制作”主题不符。\n**结论**：本文最可能来自艺术类网站。官方答案：A。",
           "handout": {
-            "core": "寓意题抓人物经历的核心：年龄（36 岁）+ 结果（学会读书并帮助他人）。",
-            "trap": "不要只看到“家庭”就选 B 项，文章的核心是学习。",
+            "core": "出处题看两点：文章主题（手工 DIY）+ 文末线索（visit 网址）。",
+            "trap": "看到网址就要想到 website，但还要核对主题是否匹配。",
             "vocab": [
-              "It's never too late to learn. 学习永远不晚。",
-              "Time waits for no man. 时不我待。",
-              "East or west, home is best. 金窝银窝不如自己的草窝。"
+              "DIY (do it yourself) 自己动手做",
+              "website 网站",
+              "one-of-a-kind 独一无二的"
             ]
+          },
+          "stemZh": "这篇文章可能选自哪里？",
+          "optionsZh": {
+            "A": "一个艺术网站。",
+            "B": "一份科学报告。",
+            "C": "一本旅游杂志。",
+            "D": "一本历史书。"
           }
         }
       ],
       "handout": {
-        "title": "B篇 人物故事 · Carlos 的学习之路解题讲义",
+        "title": "A篇 DIY书签制作指南 · 说明文细节与推断题讲义",
         "corePoints": [
-          "人物故事按时间线展开：过去（不识字、靠音频软件、撒谎掩饰）→ 转折（2024 年女儿出生）→ 过程（与妻子一起从图画书学到章节书）→ 意外收获（社交媒体上获得支持）→ 现在（给女儿读书、想写童书）。",
-          "细节题注意“时间错位”干扰：过去 / 现在 / 将来（hopes to）不能混淆。",
-          "性格题每个形容词都要有原文依据，与原文矛盾的直接排除（honest ↔ lied）。",
-          "寓意题选能概括全文的谚语：36 岁开始学 → It's never too late to learn."
+          "说明文结构清晰：引入（自制书签的好处）→ What to prepare（材料与工具）→ How to make（四个步骤）→ 结尾（用时短、独一无二、网址）。做题前先按小标题划分区域，定位更快。",
+          "原因题抓连词：for / because / so，第 21 题的 for 就是“因为”。",
+          "步骤题抓顺序词：First → Next → If you want → Finally。",
+          "推断题要综合两处以上的信息（第 24 题：Instead of buying one + Common daily things are enough），并用原文排除与之矛盾的选项。",
+          "出处题看主题 + 文末线索（网址 → website）。"
         ],
         "vocabulary": [
-          "working-class 工人阶级的",
-          "have difficulty in doing 做某事有困难",
-          "part-time 兼职的",
-          "depend on 依赖",
-          "avoid embarrassment 避免尴尬",
-          "give up 放弃",
-          "step by step 一步一步地",
-          "cheer sb. on 为某人加油",
-          "challenging 有挑战性的",
-          "inspire 激励",
-          "purpose 目标；意义"
+          "bookmark 书签",
+          "thick card paper 厚卡纸",
+          "high-quality 高质量的",
+          "scissors 剪刀",
+          "glue 胶水",
+          "rectangle 长方形",
+          "pattern 图案",
+          "dried flowers 干花",
+          "completely 完全地",
+          "one-of-a-kind 独一无二的",
+          "instead of 代替",
+          "less than 少于"
         ],
-        "tips": "第 28 题 C 项、第 26 题 D 项都是“把计划或现在的事当成已经发生/过去的事”，答题时要看清时态和时间状语。"
-      },
+        "tips": "NOT 题、步骤题都要回到原文逐项核对，不要凭生活经验作答（例如尺子）。"
+      }
+    },
+    {
+      "id": "sec-1-g1",
+      "title": "第二部分 阅读 · 第一节 B篇",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "passage": "Carlos Mendez, 38, grew up in a working-class community in Houston, Texas. \"School never felt like it was for me,\" he once said. For years, he had difficulty in reading, being able to read only a few simple words. He worked part-time jobs — building work, gardening, food service, but his reading problem always held him back. He depended on audio apps (音频软件) and asked others to read messages for him, and he often lied about his reading ability to avoid embarrassment. In 2024, after his daughter was born, he decided to change his life. \"I want to read her bedtime stories one day,\" he told himself.\nWith the help of his wife, Lila, Carlos began learning to read at the age of 36. Every night, they sat together at the kitchen table, starting with simple picture books and slowly moving to children's chapter books. \"There were nights I wanted to give up,\" he said. But he kept going, and after a year, he could read full paragraphs without help.\nLater, he even started sharing his reading journey on social media, which brought something unexpected. People began to follow his progress, cheering him on as he read more challenging books. \"I realized my story might help someone else feel less alone,\" he said. Today, Carlos has over 250,000 followers on TikTok, where he posts live book readings and shares tips for adult learners. Many people say his videos have inspired them to pick up a book again.\nNow, Carlos lives with his family in Austin, Texas. He reads to his daughter every night and hopes to write a children's book someday. \"I never thought I'd be someone who could help others learn to read,\" he said. \"This life, this family, this purpose — it's everything I've ever wanted.\"",
       "translation": [
         {
           "para": 1,
@@ -1843,227 +1643,253 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "sec-1-g2",
-      "title": "第二部分 阅读 · 第一节 C篇",
-      "subtitle": "共5小题，每小题2分，满分10分",
-      "type": "mcq",
-      "passageTitle": "C",
-      "passage": [
-        "It is widely believed that big cats are often seen roaring (咆哮) loudly in the wild. However, scientists have recently uncovered something that goes against the long-standing idea: jaguars (美洲虎) can actually \"meow\", much like small house cats. This surprising discovery is changing how we understand the communication among one of the Amazon's most powerful animals.",
-        "Researchers from Brazil and the US set up cameras in the wide Pantanal wetlands and surrounding forests — one of the largest national park areas in Brazil. Over the course of two years, the cameras filmed uncommon scenes of mother jaguars and their babies communicating in their natural homes. What they found was unexpected: instead of the deep roars typical of big cats, mother jaguars were making soft meowing sounds to call their young. The babies answered with similar meows, creating a gentle exchange that helped them find each other in thick woods.",
-        "This behavior appears to be a natural adaptation (适应) to the environment, where thick leaves can easily separate a mother from her babies. Unlike the far-carrying roar showing power or preventing enemies, these meowing sounds are short, soft, and meant for close communication — perfect for keeping a family unit together without inviting unwanted attention from other animals.",
-        "The discovery has greatly excited wildlife scientists. As far as researchers know, this is the first time such behavior has been scientifically recorded in jaguars. While lions, tigers, and leopards are physically unable to meow because of the differences in their vocal anatomy (声音解剖学), jaguars appear to have kept this ability — perhaps pointing to a gradual development or a special life skill.",
-        "This finding not only deepens our understanding of jaguar behaviors but also reminds us how much we still have to learn about even the most typical species. It tells us that in the wild, the line between \"powerful beast\" and \"caring parent\" is often softer than we imagine."
       ],
       "questions": [
         {
-          "id": "31",
-          "stem": "What's the new discovery about jaguars?",
+          "id": "26",
+          "stem": "What can we know about Carlos' past?",
           "options": [
             {
               "key": "A",
-              "text": "They live differently in the wild."
+              "text": "He could hardly read."
             },
             {
               "key": "B",
-              "text": "They can meow like house cats."
+              "text": "He didn't mind his weakness."
             },
             {
               "key": "C",
-              "text": "They roar loudly to communicate."
+              "text": "He had a full-time job."
             },
             {
               "key": "D",
-              "text": "They stay top in power in nature."
+              "text": "He read stories to his daughter."
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "score": 2,
-          "knowledgePoint": "细节理解 · 新发现",
-          "analysis": "**① 读题**：细节理解题。问关于美洲虎的“新发现”→ 找 discovery / uncovered / found 等词所在的句子。\n**② 定位**：第 1 段第 2 句：“However, scientists have recently uncovered something that goes against the long-standing idea: jaguars can actually \"meow\", much like small house cats.”（然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和家里的小猫非常相似。）\n**③ 推理**：recently uncovered（最近发现）= 题干 new discovery；冒号后面就是发现的具体内容。原文 can actually \"meow\", much like small house cats = 选项 B can meow like house cats。\n**④ 排除**：C 项 They roar loudly to communicate——这是第 1 段第 1 句“It is widely believed that big cats are often seen roaring loudly”的旧观念，However 之后正是要推翻它，与原文相反。A 项 They live differently in the wild——文中没有说美洲虎的生活方式不同，无中生有。D 项 They stay top in power in nature——第 1 段只说美洲虎是“one of the Amazon's most powerful animals”，这是背景介绍而不是新发现，而且“处于顶端”也超出了 one of 的范围。\n**结论**：新发现是美洲虎能像家猫一样喵喵叫。官方答案：B。",
+          "knowledgePoint": "细节理解 · 人物过去的状况",
+          "analysis": "**① 读题**：细节理解题。问 Carlos 过去的状况 → 找描写他“以前”的句子，集中在第 1 段（2024 年决定改变之前）。\n**② 定位**：第 1 段第 3 句：“For years, he had difficulty in reading, being able to read only a few simple words.”（多年来，他阅读困难，只认得几个简单的单词。）\n**③ 推理**：同义替换：原文 had difficulty in reading + only a few simple words = 选项 A could hardly read（几乎不会读；hardly 意为“几乎不”）。\n**④ 排除**：B 项 He didn't mind his weakness（不在乎自己的弱点）——原文“he often lied about his reading ability to avoid embarrassment”（为了避免尴尬，他常在阅读能力上撒谎），说明他很在意，与原文相反。C 项 He had a full-time job——原文“He worked part-time jobs”，做的是兼职，full-time ≠ part-time。D 项 He read stories to his daughter——第 4 段“He reads to his daughter every night”是他现在做的事；过去他只是希望“I want to read her bedtime stories one day”，时间错位。\n**结论**：过去的 Carlos 几乎不会阅读。官方答案：A。",
           "handout": {
-            "core": "However 之后是作者真正要说的新观点，冒号后面是具体内容。",
-            "trap": "C 项 roar loudly 是开头提到的“普遍看法”，不是新发现。",
+            "core": "only a few simple words = could hardly read（同义转述）。",
+            "trap": "D 项把“现在”的事放到“过去”，是时间错位型干扰。",
             "vocab": [
-              "uncover v. 发现；揭露",
-              "go against 与……相反",
-              "long-standing 长期存在的",
-              "meow v. 喵喵叫"
+              "have difficulty in doing 做某事有困难",
+              "hardly adv. 几乎不",
+              "part-time 兼职的",
+              "embarrassment n. 尴尬"
             ]
+          },
+          "stemZh": "关于 Carlos 的过去，我们可以知道什么？",
+          "optionsZh": {
+            "A": "他几乎不会阅读。",
+            "B": "他不介意自己的弱点。",
+            "C": "他有一份全职工作。",
+            "D": "他给女儿读故事。"
           }
         },
         {
-          "id": "32",
-          "stem": "How did the scientists study jaguars?",
+          "id": "27",
+          "stem": "How did Carlos start improving his reading skills?",
           "options": [
             {
               "key": "A",
-              "text": "By doing lab research."
+              "text": "By using some audio apps."
             },
             {
               "key": "B",
-              "text": "By examining the videos."
+              "text": "By teaching others to read."
             },
             {
               "key": "C",
-              "text": "By feeding baby jaguars."
+              "text": "By practicing step by step."
             },
             {
               "key": "D",
-              "text": "By watching jaguar movies."
+              "text": "By taking an online course."
             }
           ],
-          "answer": "B",
+          "answer": "C",
           "score": 2,
-          "knowledgePoint": "细节理解 · 研究方法",
-          "analysis": "**① 读题**：细节理解（研究方法）题。问科学家怎样研究美洲虎 → 找以 Researchers 开头、介绍研究过程的第 2 段。\n**② 定位**：第 2 段第 1–2 句：“Researchers from Brazil and the US set up cameras in the wide Pantanal wetlands and surrounding forests ...”“Over the course of two years, the cameras filmed uncommon scenes of mother jaguars and their babies communicating in their natural homes.”（研究人员在广阔的潘塔纳尔湿地及周边森林里架设了摄像机……在两年的时间里，这些摄像机拍下了美洲虎妈妈和幼崽在自然栖息地中相互交流的罕见画面。）\n**③ 推理**：set up cameras（架设摄像机）+ the cameras filmed ... scenes（拍下画面）→ 得到了视频资料；紧接着一句“What they found was unexpected”，说明他们的发现来自对这些画面的观察分析 → 选项 B By examining the videos（通过研究视频）。\n**④ 排除**：A 项 By doing lab research——摄像机架在野外的湿地和森林，拍的是 in their natural homes（自然栖息地）的画面，不是在实验室，与原文相反。C 项 By feeding baby jaguars——文中没有提到喂养，无中生有。D 项 By watching jaguar movies——movies 指电影，原文是研究人员自己在野外拍摄的画面，偷换概念。\n**结论**：科学家通过研究野外摄像机拍下的视频来研究美洲虎。官方答案：B。",
+          "knowledgePoint": "细节理解 · 方式方法",
+          "analysis": "**① 读题**：细节理解（方式）题。问 Carlos 是怎样开始提高阅读能力的 → 找他“开始学习阅读”的内容，即第 2 段。\n**② 定位**：第 2 段第 2 句：“Every night, they sat together at the kitchen table, starting with simple picture books and slowly moving to children's chapter books.”（每天晚上，他们一起坐在厨房的餐桌旁，从简单的图画书读起，慢慢过渡到儿童章节书。）\n**③ 推理**：starting with simple picture books（从简单的图画书开始）→ slowly moving to children's chapter books（慢慢过渡到儿童章节书），由易到难、逐步推进，再加上 Every night（每晚坚持）→ 正是选项 C practicing step by step（一步一步地练习）。\n**④ 排除**：A 项 By using some audio apps——原文“He depended on audio apps”在第 1 段，是他过去回避阅读的办法，不是提高阅读的方法，时间错位。B 项 By teaching others to read——帮助别人是第 3、4 段的后来之事，不是他“开始提高”的方式。D 项 By taking an online course——文中没有提到网课，他是在家里的餐桌旁和妻子一起学的，无中生有。\n**结论**：他靠由易到难、一步步地练习开始提高。官方答案：C。",
           "handout": {
-            "core": "set up cameras + filmed → 研究视频。",
-            "trap": "D 项 movies 与 videos 字面相近，但意思完全不同。",
+            "core": "starting with ... slowly moving to ... = step by step。",
+            "trap": "A 项 audio apps 是原文词，但它出现在“问题”部分而不是“改进”部分。",
             "vocab": [
-              "set up 架设；建立",
-              "wetland 湿地",
-              "film v. 拍摄",
-              "examine v. 检查；研究"
+              "picture book 图画书",
+              "chapter book 章节书",
+              "step by step 一步一步地",
+              "give up 放弃"
             ]
+          },
+          "stemZh": "Carlos 是如何开始提高自己的阅读能力的？",
+          "optionsZh": {
+            "A": "通过使用一些音频软件。",
+            "B": "通过教别人阅读。",
+            "C": "通过一步一步地练习。",
+            "D": "通过参加一门网络课程。"
           }
         },
         {
-          "id": "33",
-          "stem": "Why do mother jaguars make soft sounds?",
+          "id": "28",
+          "stem": "What happened after Carlos shared his reading journey online?",
           "options": [
             {
               "key": "A",
-              "text": "To show their great power."
+              "text": "He became rich."
             },
             {
               "key": "B",
-              "text": "To change their living environment."
+              "text": "He stopped reading."
             },
             {
               "key": "C",
-              "text": "To warn dangerous enemies."
+              "text": "He wrote a book."
             },
             {
               "key": "D",
-              "text": "To connect closely with their young."
+              "text": "He received support."
             }
           ],
           "answer": "D",
           "score": 2,
-          "knowledgePoint": "细节理解 · 原因目的",
-          "analysis": "**① 读题**：细节理解（目的）题。问美洲虎妈妈为什么发出轻柔的声音 → 找 soft meowing sounds 及其后表示目的的 to do / meant for。\n**② 定位**：第 2 段：“mother jaguars were making soft meowing sounds to call their young. The babies answered with similar meows, creating a gentle exchange that helped them find each other in thick woods.”（美洲虎妈妈发出轻柔的喵喵声，用来呼唤自己的幼崽。幼崽们也用相似的喵喵声回应，形成一种温柔的“对话”，帮助它们在茂密的树林中找到彼此。）第 3 段：“these meowing sounds are short, soft, and meant for close communication — perfect for keeping a family unit together”（这些喵喵声短促、轻柔，专门用于近距离交流——非常适合让一家子聚在一起）。\n**③ 推理**：to call their young（呼唤幼崽）+ meant for close communication（用于近距离交流）+ keeping a family unit together（让一家子在一起）→ 目的就是和幼崽保持紧密联系 = 选项 D To connect closely with their young。\n**④ 排除**：A 项 To show their great power、C 项 To warn dangerous enemies——第 3 段说“the far-carrying roar showing power or preventing enemies”，显示力量、防范敌人是“吼声”的作用，不是喵喵声的作用，张冠李戴；况且喵喵声恰恰是为了“without inviting unwanted attention from other animals”（不招来其他动物的注意）。B 项 To change their living environment——原文说这种行为是“a natural adaptation to the environment”（对环境的自然适应），是适应环境而不是改变环境，与原文相反。\n**结论**：美洲虎妈妈发出轻柔的声音是为了和幼崽紧密联系。官方答案：D。",
+          "knowledgePoint": "细节理解 · 事件结果",
+          "analysis": "**① 读题**：细节理解（事件结果）题。问他在网上分享阅读历程之后发生了什么 → 题干 shared ... online 对应原文第 3 段的 sharing his reading journey on social media。\n**② 定位**：第 3 段第 1–2 句：“Later, he even started sharing his reading journey on social media, which brought something unexpected. People began to follow his progress, cheering him on as he read more challenging books.”（后来，他甚至开始在社交媒体上分享自己的阅读历程，这给他带来了意想不到的收获。人们开始关注他的进步，在他读更有难度的书时为他加油鼓劲。）\n**③ 推理**：原文 follow his progress（关注他的进步）+ cheering him on（为他加油）= 选项 D received support（得到了支持）。后文“Carlos has over 250,000 followers on TikTok”也说明支持他的人很多。\n**④ 排除**：A 项 He became rich——文中只说他有很多粉丝，没有提到钱，无中生有。B 项 He stopped reading——原文“as he read more challenging books”说明他在读更难的书，与原文相反。C 项 He wrote a book——第 4 段“hopes to write a children's book someday”，写书只是将来的愿望，把愿望当成了已发生的事。\n**结论**：分享之后，他得到了许多人的支持。官方答案：D。",
           "handout": {
-            "core": "meant for close communication = connect closely with their young。",
-            "trap": "注意区分 roar 与 meow 两种声音的不同作用。",
+            "core": "cheer sb. on = give sb. support（为某人加油）。",
+            "trap": "C 项把“希望将来做的事”当成“已经发生的事”。",
             "vocab": [
-              "call their young 呼唤幼崽",
-              "adaptation n. 适应",
-              "close communication 近距离交流",
-              "unwanted attention 不必要的注意"
+              "cheer sb. on 为某人加油",
+              "progress n. 进步",
+              "challenging adj. 有挑战性的",
+              "support n. 支持"
             ]
+          },
+          "stemZh": "Carlos 在网上分享自己的阅读历程后发生了什么？",
+          "optionsZh": {
+            "A": "他变得富有了。",
+            "B": "他不再阅读了。",
+            "C": "他写了一本书。",
+            "D": "他得到了支持。"
           }
         },
         {
-          "id": "34",
-          "stem": "What can we learn from paragraph 4?",
+          "id": "29",
+          "stem": "Which of the following best describes Carlos?",
           "options": [
             {
               "key": "A",
-              "text": "Jaguars' meowing behavior has no special value."
+              "text": "Shy but polite."
             },
             {
               "key": "B",
-              "text": "Scientists have fully understood jaguars' growth."
+              "text": "Caring and brave."
             },
             {
               "key": "C",
-              "text": "Jaguars differ from other big cats in vocal ability."
+              "text": "Kind but strict."
             },
             {
               "key": "D",
-              "text": "Lions and tigers can also meow from time to time."
+              "text": "Active and honest."
             }
           ],
-          "answer": "C",
+          "answer": "B",
           "score": 2,
-          "knowledgePoint": "段落理解 · 对比信息",
-          "analysis": "**① 读题**：段落细节题，范围限定在第 4 段 → 把四个选项逐一回第 4 段核对。\n**② 定位**：第 4 段第 3 句：“While lions, tigers, and leopards are physically unable to meow because of the differences in their vocal anatomy, jaguars appear to have kept this ability ...”（狮子、老虎和豹子由于发声器官结构上的差异，在生理上无法发出喵喵声，而美洲虎似乎保留了这种能力……）\n**③ 推理**：While 表对比：狮子、老虎、豹子 unable to meow ↔ 美洲虎 have kept this ability → 美洲虎在发声能力上与其他大型猫科动物不同 = 选项 C Jaguars differ from other big cats in vocal ability（vocal 意为“发声的”）。\n**④ 排除**：A 项 Jaguars' meowing behavior has no special value——第 4 段首句“The discovery has greatly excited wildlife scientists.”，并指出这是“the first time such behavior has been scientifically recorded in jaguars”，与原文相反。B 项 Scientists have fully understood jaguars' growth——第 4 段只是用 perhaps 推测这种能力的来源（“perhaps pointing to a gradual development or a special life skill”），并没有完全弄清，fully 过于绝对；第 5 段还说“how much we still have to learn”。D 项 Lions and tigers can also meow from time to time——与“physically unable to meow”相反。\n**结论**：第 4 段说明美洲虎的发声能力与其他大型猫科动物不同。官方答案：C。",
+          "knowledgePoint": "推理判断 · 人物性格",
+          "analysis": "**① 读题**：推理判断（人物性格）题。每个选项都有两个形容词，两个词都必须有原文依据才能选。\n**② 定位**：第 1 段：“I want to read her bedtime stories one day”；第 2 段：“Carlos began learning to read at the age of 36”“But he kept going”；第 3 段：“he even started sharing his reading journey on social media”“I realized my story might help someone else feel less alone”；第 4 段：“He reads to his daughter every night”。\n**③ 推理**：caring（有爱心的、关心他人的）：为了将来能给女儿读睡前故事而学认字，现在每晚给女儿读书；还希望自己的故事能让别人“feel less alone”，并为成年学习者分享技巧 → caring 成立。brave（勇敢的）：36 岁才从图画书学起，想放弃时坚持下来；还把曾经让他尴尬到要撒谎的“不会阅读”公开分享到网上 → brave 成立。两个词都有依据，选 B。\n**④ 排除**：A 项 Shy but polite——shy（害羞）与他公开分享、做读书直播相反。C 项 Kind but strict——strict（严格）文中没有任何体现，无中生有。D 项 Active and honest——honest（诚实）与“he often lied about his reading ability”矛盾。\n**结论**：Carlos 既有爱心又勇敢。官方答案：B。",
           "handout": {
-            "core": "While 表对比：其他大猫不能 ↔ 美洲虎能。",
-            "trap": "D 项把原文的“不能”偷换成“偶尔能”。",
+            "core": "性格题要从人物的言行中找证据，每个形容词都要有原文支撑。",
+            "trap": "D 项 honest 与他过去撒谎的细节矛盾，active 也缺少直接依据。",
             "vocab": [
-              "vocal anatomy 声音解剖学（发声器官结构）",
-              "be unable to do 不能做",
-              "differ from 与……不同",
-              "leopard n. 豹"
+              "caring adj. 有爱心的；体贴的",
+              "brave adj. 勇敢的",
+              "strict adj. 严格的",
+              "honest adj. 诚实的"
             ]
+          },
+          "stemZh": "下列哪一项最能描述 Carlos？",
+          "optionsZh": {
+            "A": "害羞但有礼貌。",
+            "B": "有爱心且勇敢。",
+            "C": "善良但严格。",
+            "D": "积极且诚实。"
           }
         },
         {
-          "id": "35",
-          "stem": "What is the purpose of the text?",
+          "id": "30",
+          "stem": "What does the story mainly tell us?",
           "options": [
             {
               "key": "A",
-              "text": "To remind us to protect jaguars."
+              "text": "Time waits for no man."
             },
             {
               "key": "B",
-              "text": "To compare jaguars with other cats."
+              "text": "East or west, home is best."
             },
             {
               "key": "C",
-              "text": "To share fresh facts about jaguars."
+              "text": "Each coin has two sides."
             },
             {
               "key": "D",
-              "text": "To offer new ways to study jaguars."
+              "text": "It's never too late to learn."
             }
           ],
-          "answer": "C",
+          "answer": "D",
           "score": 2,
-          "knowledgePoint": "主旨大意 · 写作目的",
-          "analysis": "**① 读题**：主旨大意（写作目的）题。要看全文主要在做什么，而不是某一段的细节。\n**② 定位**：第 1 段：“scientists have recently uncovered something ... jaguars can actually \"meow\"”“This surprising discovery ...”；第 4 段：“this is the first time such behavior has been scientifically recorded in jaguars”；第 5 段：“This finding not only deepens our understanding of jaguar behaviors ...”。\n**③ 推理**：第 1 段提出新发现 → 第 2 段讲怎样发现的 → 第 3 段解释这种叫声的作用 → 第 4 段讲发现的意义以及美洲虎与其他大猫的区别 → 第 5 段总结启示。全文围绕“美洲虎会喵喵叫”这一最新发现展开：recently uncovered / first time / this finding = 选项 C fresh facts（新的事实）。所以写作目的是分享关于美洲虎的新知识。\n**④ 排除**：A 项 To remind us to protect jaguars——文中没有呼吁保护美洲虎，无中生有。B 项 To compare jaguars with other cats——比较只出现在第 4 段的一句话中，以偏概全。D 项 To offer new ways to study jaguars——架设摄像机只是本次研究用到的手段，文章并没有介绍新的研究方法，偷换概念。\n**结论**：本文的目的是分享关于美洲虎的新发现。官方答案：C。",
+          "knowledgePoint": "主旨大意 · 文章寓意",
+          "analysis": "**① 读题**：主旨大意（文章寓意）题。要概括整个故事想说明的道理，四个选项是四句谚语。\n**② 定位**：全文主线：第 1 段 Carlos 多年来“being able to read only a few simple words”→ 第 2 段“Carlos began learning to read at the age of 36”，一年后“he could read full paragraphs without help”→ 第 3 段他的分享激励了很多人 → 第 4 段他过上了自己想要的生活。\n**③ 推理**：原文信息 1：他 36 岁才开始学认字（起步很晚）+ 原文信息 2：坚持一年就能独立读完整段文字，还帮助了别人 → 结论：学习什么时候开始都不晚 = 选项 D It's never too late to learn（学习永远不嫌晚；活到老，学到老）。\n**④ 排除**：A 项 Time waits for no man（时不我待）——强调抓紧时间，而本文强调“开始得晚也能成功”，不符合主旨。B 项 East or west, home is best（金窝银窝不如自己的草窝）——讲家最好，文章没有比较各地。C 项 Each coin has two sides（凡事都有两面性）——文章没有讨论事物的利弊两面。\n**结论**：故事告诉我们学习永远不晚。官方答案：D。",
           "handout": {
-            "core": "写作目的题：看全文反复强调的内容（recently / first time → 新发现）。",
-            "trap": "B、D 两项都只对应文章局部信息，以偏概全。",
+            "core": "寓意题抓人物经历的核心：年龄（36 岁）+ 结果（学会读书并帮助他人）。",
+            "trap": "不要只看到“家庭”就选 B 项，文章的核心是学习。",
             "vocab": [
-              "fresh adj. 新的",
-              "purpose n. 目的",
-              "species n. 物种",
-              "beast n. 野兽"
+              "It's never too late to learn. 学习永远不晚。",
+              "Time waits for no man. 时不我待。",
+              "East or west, home is best. 金窝银窝不如自己的草窝。"
             ]
+          },
+          "stemZh": "这个故事主要告诉我们什么？",
+          "optionsZh": {
+            "A": "时间不等人。",
+            "B": "无论东西南北，还是家最好。",
+            "C": "每枚硬币都有两面（凡事都有两面性）。",
+            "D": "学习永远不会太晚。"
           }
         }
       ],
       "handout": {
-        "title": "C篇 科普说明文 · 美洲虎“喵喵”叫的新发现解题讲义",
+        "title": "B篇 人物故事 · Carlos 的学习之路解题讲义",
         "corePoints": [
-          "科普文常见结构：旧观点（大猫都咆哮）→ However 新发现（美洲虎会喵喵叫）→ 研究过程（野外相机拍摄两年）→ 解释原因（适应茂密森林、近距离交流）→ 意义（首次科学记录）→ 启示。",
-          "However / But 之后往往是作者要表达的重点，常出题。",
-          "注意区分两种声音的作用：roar 显示力量、吓退敌人；meow 轻柔、近距离、不引起注意。",
-          "写作目的题排除“局部信息”和“文中没有的态度”（如呼吁保护）。"
+          "人物故事按时间线展开：过去（不识字、靠音频软件、撒谎掩饰）→ 转折（2024 年女儿出生）→ 过程（与妻子一起从图画书学到章节书）→ 意外收获（社交媒体上获得支持）→ 现在（给女儿读书、想写童书）。",
+          "细节题注意“时间错位”干扰：过去 / 现在 / 将来（hopes to）不能混淆。",
+          "性格题每个形容词都要有原文依据，与原文矛盾的直接排除（honest ↔ lied）。",
+          "寓意题选能概括全文的谚语：36 岁开始学 → It's never too late to learn."
         ],
         "vocabulary": [
-          "roar 咆哮",
-          "uncover 发现；揭露",
-          "long-standing 长期存在的",
-          "wetland 湿地",
-          "film 拍摄",
-          "adaptation 适应",
-          "far-carrying 传得很远的",
-          "unwanted attention 不必要的注意",
-          "vocal anatomy 声音解剖学",
-          "physically unable 生理上不能",
-          "species 物种",
-          "beast 野兽"
+          "working-class 工人阶级的",
+          "have difficulty in doing 做某事有困难",
+          "part-time 兼职的",
+          "depend on 依赖",
+          "avoid embarrassment 避免尴尬",
+          "give up 放弃",
+          "step by step 一步一步地",
+          "cheer sb. on 为某人加油",
+          "challenging 有挑战性的",
+          "inspire 激励",
+          "purpose 目标；意义"
         ],
-        "tips": "第 33 题 C 项（warn enemies）与原文“without inviting unwanted attention”方向相反，是本篇最大的陷阱。"
-      },
+        "tips": "第 28 题 C 项、第 26 题 D 项都是“把计划或现在的事当成已经发生/过去的事”，答题时要看清时态和时间状语。"
+      }
+    },
+    {
+      "id": "sec-1-g2",
+      "title": "第二部分 阅读 · 第一节 C篇",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "passage": "It is widely believed that big cats are often seen roaring (咆哮) loudly in the wild. However, scientists have recently uncovered something that goes against the long-standing idea: jaguars (美洲虎) can actually \"meow\", much like small house cats. This surprising discovery is changing how we understand the communication among one of the Amazon's most powerful animals.\nResearchers from Brazil and the US set up cameras in the wide Pantanal wetlands and surrounding forests — one of the largest national park areas in Brazil. Over the course of two years, the cameras filmed uncommon scenes of mother jaguars and their babies communicating in their natural homes. What they found was unexpected: instead of the deep roars typical of big cats, mother jaguars were making soft meowing sounds to call their young. The babies answered with similar meows, creating a gentle exchange that helped them find each other in thick woods.\nThis behavior appears to be a natural adaptation (适应) to the environment, where thick leaves can easily separate a mother from her babies. Unlike the far-carrying roar showing power or preventing enemies, these meowing sounds are short, soft, and meant for close communication — perfect for keeping a family unit together without inviting unwanted attention from other animals.\nThe discovery has greatly excited wildlife scientists. As far as researchers know, this is the first time such behavior has been scientifically recorded in jaguars. While lions, tigers, and leopards are physically unable to meow because of the differences in their vocal anatomy (声音解剖学), jaguars appear to have kept this ability — perhaps pointing to a gradual development or a special life skill.\nThis finding not only deepens our understanding of jaguar behaviors but also reminds us how much we still have to learn about even the most typical species. It tells us that in the wild, the line between \"powerful beast\" and \"caring parent\" is often softer than we imagine.",
       "translation": [
         {
           "para": 1,
@@ -2438,228 +2264,255 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "sec-1-g3",
-      "title": "第二部分 阅读 · 第一节 D篇",
-      "subtitle": "共5小题，每小题2分，满分10分",
-      "type": "mcq",
-      "passageTitle": "D",
-      "passage": [
-        "Recently, a baby rabbit has been hanging around my backyard. It sometimes nibbles (啃) on green plants or lies lazily in the sunshine. Most of the time, it runs around sharply and rushes into corners so wildly that dirt flies up in messy circles. A human child acting this way would probably be made by their parents to clean up the yard and stay indoors. If only more children could be as lucky as rabbits.",
-        "In fact, most young people today aren't able to enjoy such freedom of movement. The World Health Organization reports that 81 percent of teenagers around the world take <u>insufficient</u> exercise, and it adds that the number of young people who stay still for long hours usually goes up with economic (经济的) growth.",
-        "This situation does not happen by chance. Many children fail to reach woods, fields, and other open spaces where they might play freely, while others are not allowed to do such activities by their parents. In the United States, many parents usually stop their children from wild play because of safety worries or the influence of social standards, which require kids to stay quiet in public places like waiting rooms, subways, bookstores and restaurants. However, this preference for calm behavior may wrongly suggest that inactivity is better, despite the fact that physical movement is especially important for children's development.",
-        "Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active. And a recent study suggested that increased sedentary (久坐的) behavior in youth could affect a person's mental health into adulthood.",
-        "Thankfully, providing kids with more freedom doesn't cost much money. Mostly, it just requires a little creativity. For example, parents can let kids play freely on a cheap yoga ball or do simple movement challenges."
       ],
       "questions": [
         {
-          "id": "36",
-          "stem": "How is paragraph 1 developed?",
+          "id": "31",
+          "stem": "What's the new discovery about jaguars?",
           "options": [
             {
               "key": "A",
-              "text": "By giving examples."
+              "text": "They live differently in the wild."
             },
             {
               "key": "B",
-              "text": "By making comparisons."
+              "text": "They can meow like house cats."
             },
             {
               "key": "C",
-              "text": "By explaining reasons."
+              "text": "They roar loudly to communicate."
             },
             {
               "key": "D",
-              "text": "By presenting a research."
+              "text": "They stay top in power in nature."
             }
           ],
           "answer": "B",
           "score": 2,
-          "knowledgePoint": "篇章结构 · 段落展开方式",
-          "analysis": "**① 读题**：篇章结构题。问第 1 段的展开方式 → 看第 1 段写了哪几个对象、它们之间是什么关系。\n**② 定位**：第 1 段先写小兔子：“Most of the time, it runs around sharply and rushes into corners so wildly that dirt flies up in messy circles.”；再写人类孩子：“A human child acting this way would probably be made by their parents to clean up the yard and stay indoors.”（如果一个人类小孩这样做，很可能会被父母逼着把院子打扫干净，并待在屋里。）最后：“If only more children could be as lucky as rabbits.”（要是有更多孩子能像兔子一样幸运就好了。）\n**③ 推理**：兔子可以随意奔跑、弄得尘土飞扬（自由）↔ 孩子做同样的事会被父母罚去打扫、关在屋里（不自由）；as lucky as rabbits 直接点明两者的对照 → 本段用的是对比的写法 = 选项 B By making comparisons。\n**④ 排除**：A 项 By giving examples——本段没有列举事例去证明某个观点，兔子的作用是和孩子形成对照。C 项 By explaining reasons——本段没有解释原因，原因在第 3 段（“This situation does not happen by chance.”）。D 项 By presenting a research——研究数据（世界卫生组织的报告）出现在第 2 段，不在第 1 段。\n**结论**：第 1 段通过兔子和孩子的对比展开。官方答案：B。",
+          "knowledgePoint": "细节理解 · 新发现",
+          "analysis": "**① 读题**：细节理解题。问关于美洲虎的“新发现”→ 找 discovery / uncovered / found 等词所在的句子。\n**② 定位**：第 1 段第 2 句：“However, scientists have recently uncovered something that goes against the long-standing idea: jaguars can actually \"meow\", much like small house cats.”（然而，科学家们最近发现了一件与这一长期观念相悖的事：美洲虎其实也会“喵喵”叫，和家里的小猫非常相似。）\n**③ 推理**：recently uncovered（最近发现）= 题干 new discovery；冒号后面就是发现的具体内容。原文 can actually \"meow\", much like small house cats = 选项 B can meow like house cats。\n**④ 排除**：C 项 They roar loudly to communicate——这是第 1 段第 1 句“It is widely believed that big cats are often seen roaring loudly”的旧观念，However 之后正是要推翻它，与原文相反。A 项 They live differently in the wild——文中没有说美洲虎的生活方式不同，无中生有。D 项 They stay top in power in nature——第 1 段只说美洲虎是“one of the Amazon's most powerful animals”，这是背景介绍而不是新发现，而且“处于顶端”也超出了 one of 的范围。\n**结论**：新发现是美洲虎能像家猫一样喵喵叫。官方答案：B。",
           "handout": {
-            "core": "兔子 vs. 孩子 + as lucky as → 对比。",
-            "trap": "兔子不是“例子”，而是用来和孩子作对比的对象。",
+            "core": "However 之后是作者真正要说的新观点，冒号后面是具体内容。",
+            "trap": "C 项 roar loudly 是开头提到的“普遍看法”，不是新发现。",
             "vocab": [
-              "nibble v. 啃",
-              "lazily adv. 懒洋洋地",
-              "stay indoors 待在室内",
-              "If only ... 要是……就好了"
+              "uncover v. 发现；揭露",
+              "go against 与……相反",
+              "long-standing 长期存在的",
+              "meow v. 喵喵叫"
             ]
+          },
+          "stemZh": "关于美洲虎的新发现是什么？",
+          "optionsZh": {
+            "A": "它们在野外过着与众不同的生活。",
+            "B": "它们能像家猫一样喵喵叫。",
+            "C": "它们通过大声咆哮来交流。",
+            "D": "它们在自然界中始终处于力量的顶端。"
           }
         },
         {
-          "id": "37",
-          "stem": "What does the underlined word \"insufficient\" mean in paragraph 2?",
+          "id": "32",
+          "stem": "How did the scientists study jaguars?",
           "options": [
             {
               "key": "A",
-              "text": "Very safe."
+              "text": "By doing lab research."
             },
             {
               "key": "B",
-              "text": "Not enough."
+              "text": "By examining the videos."
             },
             {
               "key": "C",
-              "text": "Quite popular."
+              "text": "By feeding baby jaguars."
             },
             {
               "key": "D",
-              "text": "Never boring."
+              "text": "By watching jaguar movies."
             }
           ],
           "answer": "B",
           "score": 2,
-          "knowledgePoint": "词义猜测 · 构词法 + 上下文",
-          "analysis": "**① 读题**：词义猜测题。问划线词 insufficient 的意思 → 用“构词法 + 上下文”两条线索。\n**② 定位**：第 2 段：“In fact, most young people today aren't able to enjoy such freedom of movement. The World Health Organization reports that 81 percent of teenagers around the world take insufficient exercise, and it adds that the number of young people who stay still for long hours usually goes up with economic growth.”（事实上，如今大多数年轻人都没法像这样自由自在地活动。世界卫生组织报告称，全世界 81% 的青少年运动量不足；该组织还补充说，长时间静坐不动的年轻人数量通常会随着经济的增长而上升。）\n**③ 推理**：线索 1（构词法）：in-（表否定，“不”）+ sufficient（足够的）= 不足够的。线索 2（上文）：most young people ... aren't able to enjoy such freedom of movement（大多数年轻人不能自由活动）。线索 3（下文）：the number of young people who stay still for long hours ... goes up（长时间不动的年轻人越来越多）。三条线索都指向“运动量不够”→ insufficient = Not enough。\n**④ 排除**：把其余选项代入原句：A 项 Very safe（“81% 的青少年进行非常安全的运动”）、C 项 Quite popular（“很受欢迎的运动”）、D 项 Never boring（“从不无聊的运动”）都与上下文“缺少活动”的意思不符。\n**结论**：insufficient 意为“不足的”。官方答案：B。",
+          "knowledgePoint": "细节理解 · 研究方法",
+          "analysis": "**① 读题**：细节理解（研究方法）题。问科学家怎样研究美洲虎 → 找以 Researchers 开头、介绍研究过程的第 2 段。\n**② 定位**：第 2 段第 1–2 句：“Researchers from Brazil and the US set up cameras in the wide Pantanal wetlands and surrounding forests ...”“Over the course of two years, the cameras filmed uncommon scenes of mother jaguars and their babies communicating in their natural homes.”（研究人员在广阔的潘塔纳尔湿地及周边森林里架设了摄像机……在两年的时间里，这些摄像机拍下了美洲虎妈妈和幼崽在自然栖息地中相互交流的罕见画面。）\n**③ 推理**：set up cameras（架设摄像机）+ the cameras filmed ... scenes（拍下画面）→ 得到了视频资料；紧接着一句“What they found was unexpected”，说明他们的发现来自对这些画面的观察分析 → 选项 B By examining the videos（通过研究视频）。\n**④ 排除**：A 项 By doing lab research——摄像机架在野外的湿地和森林，拍的是 in their natural homes（自然栖息地）的画面，不是在实验室，与原文相反。C 项 By feeding baby jaguars——文中没有提到喂养，无中生有。D 项 By watching jaguar movies——movies 指电影，原文是研究人员自己在野外拍摄的画面，偷换概念。\n**结论**：科学家通过研究野外摄像机拍下的视频来研究美洲虎。官方答案：B。",
           "handout": {
-            "core": "insufficient = not enough；in- 是表示否定的前缀。",
-            "trap": "猜词题要把选项代回原句，检查是否与上下文一致。",
+            "core": "set up cameras + filmed → 研究视频。",
+            "trap": "D 项 movies 与 videos 字面相近，但意思完全不同。",
             "vocab": [
-              "insufficient adj. 不足的",
-              "sufficient adj. 足够的",
-              "World Health Organization 世界卫生组织",
-              "economic adj. 经济的"
+              "set up 架设；建立",
+              "wetland 湿地",
+              "film v. 拍摄",
+              "examine v. 检查；研究"
             ]
+          },
+          "stemZh": "科学家们是如何研究美洲虎的？",
+          "optionsZh": {
+            "A": "通过做实验室研究。",
+            "B": "通过仔细查看视频。",
+            "C": "通过给美洲虎幼崽喂食。",
+            "D": "通过观看有关美洲虎的电影。"
           }
         },
         {
-          "id": "38",
-          "stem": "What is paragraph 3 mainly about?",
+          "id": "33",
+          "stem": "Why do mother jaguars make soft sounds?",
           "options": [
             {
               "key": "A",
-              "text": "Why children are short of free movement."
+              "text": "To show their great power."
             },
             {
               "key": "B",
-              "text": "How parents help with kids' schoolwork."
+              "text": "To change their living environment."
             },
             {
               "key": "C",
-              "text": "Where children play in open public places."
+              "text": "To warn dangerous enemies."
             },
             {
               "key": "D",
-              "text": "What safety problems kids face outdoors."
+              "text": "To connect closely with their young."
             }
           ],
-          "answer": "A",
+          "answer": "D",
           "score": 2,
-          "knowledgePoint": "段落大意 · 段首句",
-          "analysis": "**① 读题**：段落大意题，范围是第 3 段 → 先看段首句，再看全段是否围绕它展开。\n**② 定位**：第 3 段首句：“This situation does not happen by chance.”（这种情况并不是偶然发生的。）This situation 指第 2 段所说的“年轻人缺少自由活动、运动不足”。\n**③ 推理**：首句说“不是偶然的”→ 后面必然讲原因：原因 1“Many children fail to reach woods, fields, and other open spaces”（去不了树林、田野等开阔场地）；原因 2“others are not allowed to do such activities by their parents”（父母不允许）；原因 3 美国父母出于“safety worries or the influence of social standards”（安全担忧或社会规范的影响）阻止孩子“wild play”；最后指出这种对安静的偏爱可能让人误以为“不活动更好”。全段 = 孩子缺少自由活动的原因 = 选项 A Why children are short of free movement（be short of 缺少）。\n**④ 排除**：B 项 How parents help with kids' schoolwork——文中没有提到辅导功课，无中生有。C 项 Where children play in open public places——原文说孩子们恰恰“fail to reach”开阔场地，而 waiting rooms、subways 等公共场所是要求孩子保持安静的地方，与原文相反。D 项 What safety problems kids face outdoors——原文只提到父母的 safety worries，是原因之一，并没有讲孩子在户外遇到哪些安全问题，以偏概全。\n**结论**：第 3 段讲孩子缺少自由活动的原因。官方答案：A。",
+          "knowledgePoint": "细节理解 · 原因目的",
+          "analysis": "**① 读题**：细节理解（目的）题。问美洲虎妈妈为什么发出轻柔的声音 → 找 soft meowing sounds 及其后表示目的的 to do / meant for。\n**② 定位**：第 2 段：“mother jaguars were making soft meowing sounds to call their young. The babies answered with similar meows, creating a gentle exchange that helped them find each other in thick woods.”（美洲虎妈妈发出轻柔的喵喵声，用来呼唤自己的幼崽。幼崽们也用相似的喵喵声回应，形成一种温柔的“对话”，帮助它们在茂密的树林中找到彼此。）第 3 段：“these meowing sounds are short, soft, and meant for close communication — perfect for keeping a family unit together”（这些喵喵声短促、轻柔，专门用于近距离交流——非常适合让一家子聚在一起）。\n**③ 推理**：to call their young（呼唤幼崽）+ meant for close communication（用于近距离交流）+ keeping a family unit together（让一家子在一起）→ 目的就是和幼崽保持紧密联系 = 选项 D To connect closely with their young。\n**④ 排除**：A 项 To show their great power、C 项 To warn dangerous enemies——第 3 段说“the far-carrying roar showing power or preventing enemies”，显示力量、防范敌人是“吼声”的作用，不是喵喵声的作用，张冠李戴；况且喵喵声恰恰是为了“without inviting unwanted attention from other animals”（不招来其他动物的注意）。B 项 To change their living environment——原文说这种行为是“a natural adaptation to the environment”（对环境的自然适应），是适应环境而不是改变环境，与原文相反。\n**结论**：美洲虎妈妈发出轻柔的声音是为了和幼崽紧密联系。官方答案：D。",
           "handout": {
-            "core": "段首句 + 段内列举 → 本段讲“为什么”。",
-            "trap": "D 项 safety 只是原因之一（safety worries），不能概括全段。",
+            "core": "meant for close communication = connect closely with their young。",
+            "trap": "注意区分 roar 与 meow 两种声音的不同作用。",
             "vocab": [
-              "by chance 偶然",
-              "open space 开阔的场地",
-              "social standards 社会规范",
-              "inactivity n. 不活动"
+              "call their young 呼唤幼崽",
+              "adaptation n. 适应",
+              "close communication 近距离交流",
+              "unwanted attention 不必要的注意"
             ]
+          },
+          "stemZh": "美洲虎妈妈为什么发出轻柔的声音？",
+          "optionsZh": {
+            "A": "为了显示它们强大的力量。",
+            "B": "为了改变它们的生活环境。",
+            "C": "为了警告危险的敌人。",
+            "D": "为了和自己的幼崽保持紧密联系。"
           }
         },
         {
-          "id": "39",
-          "stem": "What advantage can active kids get according to paragraph 4?",
+          "id": "34",
+          "stem": "What can we learn from paragraph 4?",
           "options": [
             {
               "key": "A",
-              "text": "A lower risk of danger."
+              "text": "Jaguars' meowing behavior has no special value."
             },
             {
               "key": "B",
-              "text": "Great housework skills."
+              "text": "Scientists have fully understood jaguars' growth."
             },
             {
               "key": "C",
-              "text": "Better attention control."
+              "text": "Jaguars differ from other big cats in vocal ability."
             },
             {
               "key": "D",
-              "text": "Full prevention of illness."
-            }
-          ],
-          "answer": "C",
-          "score": 2,
-          "knowledgePoint": "细节理解 · 益处",
-          "analysis": "**① 读题**：细节理解题。问第 4 段中好动的孩子能得到什么好处 → 在第 4 段找写 active kids 的句子，逐项比对。\n**② 定位**：第 4 段第 1 句：“Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.”（研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更能专注于手头的任务。）\n**③ 推理**：stay on task 意为“专注于手头的任务、不分心”。原文 more likely to stay on task = 选项 C Better attention control（注意力控制得更好）。\n**④ 排除**：A 项 A lower risk of danger——原文是“a lower future risk of being overweight or developing illnesses”（超重、患病的风险更低），把“超重、患病”偷换成了“危险”。B 项 Great housework skills——文中没有提到家务，无中生有。D 项 Full prevention of illness——原文只说患病风险“更低”（lower risk），full prevention（完全预防）过于绝对。\n**结论**：好动的孩子注意力更集中。官方答案：C。",
-          "handout": {
-            "core": "stay on task = 专注 = better attention control。",
-            "trap": "D 项 full prevention 过于绝对，原文是 lower risk。",
-            "vocab": [
-              "joint n. 关节",
-              "overweight adj. 超重的",
-              "stay on task 专注于任务",
-              "sedentary adj. 久坐的"
-            ]
-          }
-        },
-        {
-          "id": "40",
-          "stem": "What can be a suitable title for the text?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Little Rabbits Want Protection"
-            },
-            {
-              "key": "B",
-              "text": "The Influence of Social Standards"
-            },
-            {
-              "key": "C",
-              "text": "Kids Need More Freedom to Play"
-            },
-            {
-              "key": "D",
-              "text": "Ways to Improve Teenagers' Grades"
+              "text": "Lions and tigers can also meow from time to time."
             }
           ],
           "answer": "C",
           "score": 2,
-          "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要覆盖全文、体现作者观点，不能只对应某一段。\n**② 定位**：各段要点：第 1 段兔子自由奔跑 vs. 孩子被管束，“If only more children could be as lucky as rabbits.”；第 2 段 81% 的青少年运动不足；第 3 段分析原因；第 4 段运动的好处；第 5 段：“Thankfully, providing kids with more freedom doesn't cost much money.”（值得庆幸的是，给孩子更多的自由并不需要花很多钱。）\n**③ 推理**：引出话题（兔子与孩子）→ 提出问题（运动不足）→ 分析原因 → 说明好处 → 给出建议（给孩子更多自由），层层推进，中心是“孩子需要更多自由活动、玩耍的机会”；第 5 段的 providing kids with more freedom 与选项 C 意思一致 → C Kids Need More Freedom to Play。\n**④ 排除**：A 项 Little Rabbits Want Protection——兔子只是第 1 段引出话题的引子，文中也没说兔子需要保护。B 项 The Influence of Social Standards——社会规范只是第 3 段提到的原因之一，以偏概全。D 项 Ways to Improve Teenagers' Grades——成绩更好只是第 4 段提到的好处之一，以偏概全。\n**结论**：最佳标题是“孩子需要更多自由玩耍”。官方答案：C。",
+          "knowledgePoint": "段落理解 · 对比信息",
+          "analysis": "**① 读题**：段落细节题，范围限定在第 4 段 → 把四个选项逐一回第 4 段核对。\n**② 定位**：第 4 段第 3 句：“While lions, tigers, and leopards are physically unable to meow because of the differences in their vocal anatomy, jaguars appear to have kept this ability ...”（狮子、老虎和豹子由于发声器官结构上的差异，在生理上无法发出喵喵声，而美洲虎似乎保留了这种能力……）\n**③ 推理**：While 表对比：狮子、老虎、豹子 unable to meow ↔ 美洲虎 have kept this ability → 美洲虎在发声能力上与其他大型猫科动物不同 = 选项 C Jaguars differ from other big cats in vocal ability（vocal 意为“发声的”）。\n**④ 排除**：A 项 Jaguars' meowing behavior has no special value——第 4 段首句“The discovery has greatly excited wildlife scientists.”，并指出这是“the first time such behavior has been scientifically recorded in jaguars”，与原文相反。B 项 Scientists have fully understood jaguars' growth——第 4 段只是用 perhaps 推测这种能力的来源（“perhaps pointing to a gradual development or a special life skill”），并没有完全弄清，fully 过于绝对；第 5 段还说“how much we still have to learn”。D 项 Lions and tigers can also meow from time to time——与“physically unable to meow”相反。\n**结论**：第 4 段说明美洲虎的发声能力与其他大型猫科动物不同。官方答案：C。",
           "handout": {
-            "core": "标题题要能覆盖全文，并点出作者观点。",
-            "trap": "开头的引子（兔子）和局部细节（社会规范、成绩）都不能作标题。",
+            "core": "While 表对比：其他大猫不能 ↔ 美洲虎能。",
+            "trap": "D 项把原文的“不能”偷换成“偶尔能”。",
             "vocab": [
-              "freedom n. 自由",
-              "creativity n. 创造力",
-              "yoga ball 瑜伽球",
-              "movement challenge 运动挑战"
+              "vocal anatomy 声音解剖学（发声器官结构）",
+              "be unable to do 不能做",
+              "differ from 与……不同",
+              "leopard n. 豹"
             ]
+          },
+          "stemZh": "从第 4 段中我们可以了解到什么？",
+          "optionsZh": {
+            "A": "美洲虎的喵喵叫行为没有特别的价值。",
+            "B": "科学家们已经完全了解了美洲虎的成长。",
+            "C": "美洲虎在发声能力上不同于其他大型猫科动物。",
+            "D": "狮子和老虎也会时不时地喵喵叫。"
+          }
+        },
+        {
+          "id": "35",
+          "stem": "What is the purpose of the text?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To remind us to protect jaguars."
+            },
+            {
+              "key": "B",
+              "text": "To compare jaguars with other cats."
+            },
+            {
+              "key": "C",
+              "text": "To share fresh facts about jaguars."
+            },
+            {
+              "key": "D",
+              "text": "To offer new ways to study jaguars."
+            }
+          ],
+          "answer": "C",
+          "score": 2,
+          "knowledgePoint": "主旨大意 · 写作目的",
+          "analysis": "**① 读题**：主旨大意（写作目的）题。要看全文主要在做什么，而不是某一段的细节。\n**② 定位**：第 1 段：“scientists have recently uncovered something ... jaguars can actually \"meow\"”“This surprising discovery ...”；第 4 段：“this is the first time such behavior has been scientifically recorded in jaguars”；第 5 段：“This finding not only deepens our understanding of jaguar behaviors ...”。\n**③ 推理**：第 1 段提出新发现 → 第 2 段讲怎样发现的 → 第 3 段解释这种叫声的作用 → 第 4 段讲发现的意义以及美洲虎与其他大猫的区别 → 第 5 段总结启示。全文围绕“美洲虎会喵喵叫”这一最新发现展开：recently uncovered / first time / this finding = 选项 C fresh facts（新的事实）。所以写作目的是分享关于美洲虎的新知识。\n**④ 排除**：A 项 To remind us to protect jaguars——文中没有呼吁保护美洲虎，无中生有。B 项 To compare jaguars with other cats——比较只出现在第 4 段的一句话中，以偏概全。D 项 To offer new ways to study jaguars——架设摄像机只是本次研究用到的手段，文章并没有介绍新的研究方法，偷换概念。\n**结论**：本文的目的是分享关于美洲虎的新发现。官方答案：C。",
+          "handout": {
+            "core": "写作目的题：看全文反复强调的内容（recently / first time → 新发现）。",
+            "trap": "B、D 两项都只对应文章局部信息，以偏概全。",
+            "vocab": [
+              "fresh adj. 新的",
+              "purpose n. 目的",
+              "species n. 物种",
+              "beast n. 野兽"
+            ]
+          },
+          "stemZh": "这篇文章的目的是什么？",
+          "optionsZh": {
+            "A": "为了提醒我们保护美洲虎。",
+            "B": "为了把美洲虎和其他猫科动物进行比较。",
+            "C": "为了分享有关美洲虎的新鲜事实。",
+            "D": "为了提供研究美洲虎的新方法。"
           }
         }
       ],
       "handout": {
-        "title": "D篇 议论性说明文 · 孩子需要自由玩耍讲义",
+        "title": "C篇 科普说明文 · 美洲虎“喵喵”叫的新发现解题讲义",
         "corePoints": [
-          "结构：引子（兔子 vs. 孩子的对比）→ 现象（WHO 数据：81% 青少年运动不足）→ 原因（去不了开阔场地、父母限制、社会规范）→ 好处（身体、学习、心理健康）→ 建议（花钱少，只需一点创意）。",
-          "段落展开方式题常见选项：举例 giving examples / 对比 making comparisons / 解释原因 explaining reasons / 列数据 listing numbers。",
-          "猜词题两步走：先用构词法（in- = not），再代回上下文验证。",
-          "细节题警惕“偷换概念”（illness → danger）和“过于绝对”（lower risk → full prevention）。"
+          "科普文常见结构：旧观点（大猫都咆哮）→ However 新发现（美洲虎会喵喵叫）→ 研究过程（野外相机拍摄两年）→ 解释原因（适应茂密森林、近距离交流）→ 意义（首次科学记录）→ 启示。",
+          "However / But 之后往往是作者要表达的重点，常出题。",
+          "注意区分两种声音的作用：roar 显示力量、吓退敌人；meow 轻柔、近距离、不引起注意。",
+          "写作目的题排除“局部信息”和“文中没有的态度”（如呼吁保护）。"
         ],
         "vocabulary": [
-          "nibble 啃",
-          "insufficient 不足的",
-          "economic growth 经济增长",
-          "by chance 偶然",
-          "open space 开阔场地",
-          "social standards 社会规范",
-          "inactivity 不活动",
-          "physical movement 身体活动",
-          "joint 关节",
-          "overweight 超重的",
-          "stay on task 专注于任务",
-          "sedentary 久坐的",
-          "mental health 心理健康"
+          "roar 咆哮",
+          "uncover 发现；揭露",
+          "long-standing 长期存在的",
+          "wetland 湿地",
+          "film 拍摄",
+          "adaptation 适应",
+          "far-carrying 传得很远的",
+          "unwanted attention 不必要的注意",
+          "vocal anatomy 声音解剖学",
+          "physically unable 生理上不能",
+          "species 物种",
+          "beast 野兽"
         ],
-        "tips": "标题题选“覆盖全文 + 体现观点”的选项；A 项只对应引子，最容易误选。"
-      },
+        "tips": "第 33 题 C 项（warn enemies）与原文“without inviting unwanted attention”方向相反，是本篇最大的陷阱。"
+      }
+    },
+    {
+      "id": "sec-1-g3",
+      "title": "第二部分 阅读 · 第一节 D篇",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题2分，满分10分",
+      "passage": "Recently, a baby rabbit has been hanging around my backyard. It sometimes nibbles (啃) on green plants or lies lazily in the sunshine. Most of the time, it runs around sharply and rushes into corners so wildly that dirt flies up in messy circles. A human child acting this way would probably be made by their parents to clean up the yard and stay indoors. If only more children could be as lucky as rabbits.\nIn fact, most young people today aren't able to enjoy such freedom of movement. The World Health Organization reports that 81 percent of teenagers around the world take <u>insufficient</u> exercise, and it adds that the number of young people who stay still for long hours usually goes up with economic (经济的) growth.\nThis situation does not happen by chance. Many children fail to reach woods, fields, and other open spaces where they might play freely, while others are not allowed to do such activities by their parents. In the United States, many parents usually stop their children from wild play because of safety worries or the influence of social standards, which require kids to stay quiet in public places like waiting rooms, subways, bookstores and restaurants. However, this preference for calm behavior may wrongly suggest that inactivity is better, despite the fact that physical movement is especially important for children's development.\nResearch has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active. And a recent study suggested that increased sedentary (久坐的) behavior in youth could affect a person's mental health into adulthood.\nThankfully, providing kids with more freedom doesn't cost much money. Mostly, it just requires a little creativity. For example, parents can let kids play freely on a cheap yoga ball or do simple movement challenges.",
       "translation": [
         {
           "para": 1,
@@ -3043,164 +2896,293 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "sec-2",
-      "title": "第二部分 阅读 · 第二节 阅读七选五",
-      "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
-      "type": "gap75",
-      "passage": [
-        "Rejection, or being refused, hurts a lot. Whether in a professional, social or romantic situation, there's an especially strong pain if we feel we are not wanted.",
-        "___41___ Such bad memories may remain in our minds for long, just like a heavy rock stuck in our head. Scientist Helen Fisher, who studies human behavior, found rejection and body injury had much in common. Brain tests showed areas connected with physical and mental pain were more active. Time did reduce the painful feelings for many people, but for some they could last for months or years.",
-        "Why does rejection hit so hard? When you are socially left out, you will suddenly feel cold and lonely, like being forced out of a forest camp to face wild dangers. ___42___ Long ago, our ancestors depended on group warmth to stay alive. Being kicked off the group could have meant death, so it was something to be avoided at all costs. Things have changed over time. People today won't usually have to face such dangers. ___43___",
-        "However, it is not wise to keep away from rejection all the time in modern life. In fact, the fear of being refused hurts us far more than such experience itself. ___44___ As a result, our social world will become smaller and smaller.",
-        "To live a satisfying life, we need to discover our interests and strengths. Meanwhile, we should step out of our comfort zone, bravely try new things and learn to accept failure. ___45___ We are fully able to overcome the fear of being refused, and this small change will surely bring us unexpected positive results."
-      ],
-      "sharedOptions": [
-        {
-          "key": "A",
-          "text": "We should refuse others in a polite way."
-        },
-        {
-          "key": "B",
-          "text": "Most people have been turned down before."
-        },
-        {
-          "key": "C",
-          "text": "This natural feeling comes from ancient times."
-        },
-        {
-          "key": "D",
-          "text": "Many of us worry too much about what others have."
-        },
-        {
-          "key": "E",
-          "text": "Instead of being defeated by difficulty, we can try to manage it."
-        },
-        {
-          "key": "F",
-          "text": "But we still have a strong wish for care and protection from others."
-        },
-        {
-          "key": "G",
-          "text": "If we always avoid being refused, we'll gradually not dare to take risks."
-        }
       ],
       "questions": [
         {
-          "id": "41",
-          "stem": "请选择填入第 41 空的最佳句子：",
+          "id": "36",
+          "stem": "How is paragraph 1 developed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By giving examples."
+            },
+            {
+              "key": "B",
+              "text": "By making comparisons."
+            },
+            {
+              "key": "C",
+              "text": "By explaining reasons."
+            },
+            {
+              "key": "D",
+              "text": "By presenting a research."
+            }
+          ],
           "answer": "B",
           "score": 2,
-          "knowledgePoint": "七选五 · 段首句与指代衔接",
-          "analysis": "**① 空格位置**：第 2 段段首，是本段的总起句：既要承接第 1 段“被拒绝很伤人”，又要引出本段对这种痛苦的说明。\n**② 线索**：空前（第 1 段）：“Rejection, or being refused, hurts a lot.”（被拒绝是非常伤人的。）空后：“Such bad memories may remain in our minds for long ...”（这样糟糕的记忆可能会在我们心中留存很久……）——Such bad memories 是指代，要求空格句先提到一段具体的“经历”，后文才能称它为 memories。\n**③ 代入验证**：B 项“Most people have been turned down before.”（大多数人以前都被拒绝过。）turned down = refused，与第 1 段关键词同义复现；“以前被拒绝过”是一段经历，正好被下一句的 Such bad memories 指代。连读：大多数人以前都被拒绝过。这样糟糕的记忆可能会在我们心中留存很久……前后衔接自然。\n**④ 排除**：A 项“We should refuse others in a polite way.”（我们应该礼貌地拒绝别人）讲“拒绝别人”，与本文“被别人拒绝”方向相反，也引不出 bad memories。D 项“Many of us worry too much about what others have.”（担心别人拥有什么）与被拒绝无关。G 项虽含 being refused，但讲“逃避被拒绝会不敢冒险”，是第 4 段的话题，不能被 Such bad memories 指代。\n**结论**：第 41 空填 B，引出“被拒绝的经历”。官方答案：B。",
+          "knowledgePoint": "篇章结构 · 段落展开方式",
+          "analysis": "**① 读题**：篇章结构题。问第 1 段的展开方式 → 看第 1 段写了哪几个对象、它们之间是什么关系。\n**② 定位**：第 1 段先写小兔子：“Most of the time, it runs around sharply and rushes into corners so wildly that dirt flies up in messy circles.”；再写人类孩子：“A human child acting this way would probably be made by their parents to clean up the yard and stay indoors.”（如果一个人类小孩这样做，很可能会被父母逼着把院子打扫干净，并待在屋里。）最后：“If only more children could be as lucky as rabbits.”（要是有更多孩子能像兔子一样幸运就好了。）\n**③ 推理**：兔子可以随意奔跑、弄得尘土飞扬（自由）↔ 孩子做同样的事会被父母罚去打扫、关在屋里（不自由）；as lucky as rabbits 直接点明两者的对照 → 本段用的是对比的写法 = 选项 B By making comparisons。\n**④ 排除**：A 项 By giving examples——本段没有列举事例去证明某个观点，兔子的作用是和孩子形成对照。C 项 By explaining reasons——本段没有解释原因，原因在第 3 段（“This situation does not happen by chance.”）。D 项 By presenting a research——研究数据（世界卫生组织的报告）出现在第 2 段，不在第 1 段。\n**结论**：第 1 段通过兔子和孩子的对比展开。官方答案：B。",
           "handout": {
-            "core": "Such bad memories 回指 B 项中被拒绝的经历；turn down = refuse。",
-            "trap": "A 项 refuse others 是“拒绝别人”，本文讲的是“被别人拒绝”，主被动方向相反。",
+            "core": "兔子 vs. 孩子 + as lucky as → 对比。",
+            "trap": "兔子不是“例子”，而是用来和孩子作对比的对象。",
             "vocab": [
-              "turn down 拒绝",
-              "rejection n. 拒绝",
-              "remain v. 保持；留存"
+              "nibble v. 啃",
+              "lazily adv. 懒洋洋地",
+              "stay indoors 待在室内",
+              "If only ... 要是……就好了"
             ]
+          },
+          "stemZh": "第 1 段是如何展开的？",
+          "optionsZh": {
+            "A": "通过举例子。",
+            "B": "通过作比较。",
+            "C": "通过解释原因。",
+            "D": "通过介绍一项研究。"
           }
         },
         {
-          "id": "42",
-          "stem": "请选择填入第 42 空的最佳句子：",
+          "id": "37",
+          "stem": "What does the underlined word \"insufficient\" mean in paragraph 2?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Very safe."
+            },
+            {
+              "key": "B",
+              "text": "Not enough."
+            },
+            {
+              "key": "C",
+              "text": "Quite popular."
+            },
+            {
+              "key": "D",
+              "text": "Never boring."
+            }
+          ],
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "词义猜测 · 构词法 + 上下文",
+          "analysis": "**① 读题**：词义猜测题。问划线词 insufficient 的意思 → 用“构词法 + 上下文”两条线索。\n**② 定位**：第 2 段：“In fact, most young people today aren't able to enjoy such freedom of movement. The World Health Organization reports that 81 percent of teenagers around the world take insufficient exercise, and it adds that the number of young people who stay still for long hours usually goes up with economic growth.”（事实上，如今大多数年轻人都没法像这样自由自在地活动。世界卫生组织报告称，全世界 81% 的青少年运动量不足；该组织还补充说，长时间静坐不动的年轻人数量通常会随着经济的增长而上升。）\n**③ 推理**：线索 1（构词法）：in-（表否定，“不”）+ sufficient（足够的）= 不足够的。线索 2（上文）：most young people ... aren't able to enjoy such freedom of movement（大多数年轻人不能自由活动）。线索 3（下文）：the number of young people who stay still for long hours ... goes up（长时间不动的年轻人越来越多）。三条线索都指向“运动量不够”→ insufficient = Not enough。\n**④ 排除**：把其余选项代入原句：A 项 Very safe（“81% 的青少年进行非常安全的运动”）、C 项 Quite popular（“很受欢迎的运动”）、D 项 Never boring（“从不无聊的运动”）都与上下文“缺少活动”的意思不符。\n**结论**：insufficient 意为“不足的”。官方答案：B。",
+          "handout": {
+            "core": "insufficient = not enough；in- 是表示否定的前缀。",
+            "trap": "猜词题要把选项代回原句，检查是否与上下文一致。",
+            "vocab": [
+              "insufficient adj. 不足的",
+              "sufficient adj. 足够的",
+              "World Health Organization 世界卫生组织",
+              "economic adj. 经济的"
+            ]
+          },
+          "stemZh": "第 2 段中画线词 insufficient 是什么意思？",
+          "optionsZh": {
+            "A": "非常安全。",
+            "B": "不够；不足。",
+            "C": "相当受欢迎。",
+            "D": "从不无聊。"
+          }
+        },
+        {
+          "id": "38",
+          "stem": "What is paragraph 3 mainly about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Why children are short of free movement."
+            },
+            {
+              "key": "B",
+              "text": "How parents help with kids' schoolwork."
+            },
+            {
+              "key": "C",
+              "text": "Where children play in open public places."
+            },
+            {
+              "key": "D",
+              "text": "What safety problems kids face outdoors."
+            }
+          ],
+          "answer": "A",
+          "score": 2,
+          "knowledgePoint": "段落大意 · 段首句",
+          "analysis": "**① 读题**：段落大意题，范围是第 3 段 → 先看段首句，再看全段是否围绕它展开。\n**② 定位**：第 3 段首句：“This situation does not happen by chance.”（这种情况并不是偶然发生的。）This situation 指第 2 段所说的“年轻人缺少自由活动、运动不足”。\n**③ 推理**：首句说“不是偶然的”→ 后面必然讲原因：原因 1“Many children fail to reach woods, fields, and other open spaces”（去不了树林、田野等开阔场地）；原因 2“others are not allowed to do such activities by their parents”（父母不允许）；原因 3 美国父母出于“safety worries or the influence of social standards”（安全担忧或社会规范的影响）阻止孩子“wild play”；最后指出这种对安静的偏爱可能让人误以为“不活动更好”。全段 = 孩子缺少自由活动的原因 = 选项 A Why children are short of free movement（be short of 缺少）。\n**④ 排除**：B 项 How parents help with kids' schoolwork——文中没有提到辅导功课，无中生有。C 项 Where children play in open public places——原文说孩子们恰恰“fail to reach”开阔场地，而 waiting rooms、subways 等公共场所是要求孩子保持安静的地方，与原文相反。D 项 What safety problems kids face outdoors——原文只提到父母的 safety worries，是原因之一，并没有讲孩子在户外遇到哪些安全问题，以偏概全。\n**结论**：第 3 段讲孩子缺少自由活动的原因。官方答案：A。",
+          "handout": {
+            "core": "段首句 + 段内列举 → 本段讲“为什么”。",
+            "trap": "D 项 safety 只是原因之一（safety worries），不能概括全段。",
+            "vocab": [
+              "by chance 偶然",
+              "open space 开阔的场地",
+              "social standards 社会规范",
+              "inactivity n. 不活动"
+            ]
+          },
+          "stemZh": "第 3 段主要讲了什么？",
+          "optionsZh": {
+            "A": "为什么孩子们缺乏自由活动。",
+            "B": "父母如何辅导孩子的功课。",
+            "C": "孩子们在哪些开阔的公共场所玩耍。",
+            "D": "孩子们在户外面临哪些安全问题。"
+          }
+        },
+        {
+          "id": "39",
+          "stem": "What advantage can active kids get according to paragraph 4?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A lower risk of danger."
+            },
+            {
+              "key": "B",
+              "text": "Great housework skills."
+            },
+            {
+              "key": "C",
+              "text": "Better attention control."
+            },
+            {
+              "key": "D",
+              "text": "Full prevention of illness."
+            }
+          ],
           "answer": "C",
           "score": 2,
-          "knowledgePoint": "七选五 · 代词指代与上下文复现",
-          "analysis": "**① 空格位置**：第 3 段段中，夹在“被冷落时的感受”和“祖先的生存方式”之间，起承上启下的作用。\n**② 线索**：空前：“When you are socially left out, you will suddenly feel cold and lonely, like being forced out of a forest camp to face wild dangers.”（当你在社交中被冷落时，你会突然感到冰冷和孤独……）空后：“Long ago, our ancestors depended on group warmth to stay alive.”（很久以前，我们的祖先依靠群体的温暖才得以生存。）空格句要同时连接“这种感受”和“很久以前的祖先”。\n**③ 代入验证**：C 项“This natural feeling comes from ancient times.”（这种自然的感受源自远古时代。）This natural feeling 指代空前的 feel cold and lonely（承上）；ancient times 与空后的 Long ago, our ancestors 对应（启下），并回答了段首问题“Why does rejection hit so hard?”。连读：被冷落时你会觉得又冷又孤独……这种自然的感受源自远古时代。很久以前，我们的祖先依靠群体的温暖生存……逻辑完整。\n**④ 排除**：F 项“But we still have a strong wish for care and protection from others.”用 But 表转折，still（仍然）要求前面先说“情况已经变了”，空前并没有这样的内容，它应放在第 43 空。B 项（大多数人被拒绝过）、G 项（逃避被拒绝）都引不出后面关于祖先的内容。\n**结论**：第 42 空填 C，承上启下。官方答案：C。",
+          "knowledgePoint": "细节理解 · 益处",
+          "analysis": "**① 读题**：细节理解题。问第 4 段中好动的孩子能得到什么好处 → 在第 4 段找写 active kids 的句子，逐项比对。\n**② 定位**：第 4 段第 1 句：“Research has found that children who move have healthier bones, muscles, and joints, and a lower future risk of being overweight or developing illnesses; active kids also have better thinking skills, get higher grades, and are more likely to stay on task than kids who are less active.”（研究发现，经常活动的孩子骨骼、肌肉和关节更健康，将来超重或患病的风险也更低；与不太爱活动的孩子相比，好动的孩子思维能力更强，成绩更好，也更能专注于手头的任务。）\n**③ 推理**：stay on task 意为“专注于手头的任务、不分心”。原文 more likely to stay on task = 选项 C Better attention control（注意力控制得更好）。\n**④ 排除**：A 项 A lower risk of danger——原文是“a lower future risk of being overweight or developing illnesses”（超重、患病的风险更低），把“超重、患病”偷换成了“危险”。B 项 Great housework skills——文中没有提到家务，无中生有。D 项 Full prevention of illness——原文只说患病风险“更低”（lower risk），full prevention（完全预防）过于绝对。\n**结论**：好动的孩子注意力更集中。官方答案：C。",
           "handout": {
-            "core": "This natural feeling ↔ cold and lonely；ancient times ↔ Long ago, our ancestors。",
-            "trap": "七选五中带 This / Such / It 的句子，一定要先确认前文有可以指代的对象。",
+            "core": "stay on task = 专注 = better attention control。",
+            "trap": "D 项 full prevention 过于绝对，原文是 lower risk。",
             "vocab": [
-              "ancestor n. 祖先",
-              "be forced out of 被赶出",
-              "stay alive 活下来"
+              "joint n. 关节",
+              "overweight adj. 超重的",
+              "stay on task 专注于任务",
+              "sedentary adj. 久坐的"
             ]
+          },
+          "stemZh": "根据第 4 段，好动的孩子能获得什么好处？",
+          "optionsZh": {
+            "A": "遭遇危险的风险更低。",
+            "B": "很强的做家务的能力。",
+            "C": "更好的注意力控制能力。",
+            "D": "完全预防疾病。"
           }
         },
         {
-          "id": "43",
-          "stem": "请选择填入第 43 空的最佳句子：",
-          "answer": "F",
+          "id": "40",
+          "stem": "What can be a suitable title for the text?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Little Rabbits Want Protection"
+            },
+            {
+              "key": "B",
+              "text": "The Influence of Social Standards"
+            },
+            {
+              "key": "C",
+              "text": "Kids Need More Freedom to Play"
+            },
+            {
+              "key": "D",
+              "text": "Ways to Improve Teenagers' Grades"
+            }
+          ],
+          "answer": "C",
           "score": 2,
-          "knowledgePoint": "七选五 · 转折关系",
-          "analysis": "**① 空格位置**：第 3 段段尾，是本段的总结句，要回到段首问题“Why does rejection hit so hard?”。\n**② 线索**：空前：“Things have changed over time. People today won't usually have to face such dangers.”（随着时间推移，情况已经变了。如今的人们通常不必再面对这样的危险。）——按这个说法，被拒绝似乎不该再那么痛，所以空格处需要一个转折，说明为什么今天被拒绝仍然很痛。\n**③ 代入验证**：F 项“But we still have a strong wish for care and protection from others.”（但我们仍然强烈渴望得到他人的关爱和保护。）But 与空前“危险已经不存在”构成转折；still 对应 Things have changed（虽然变了，但仍然……）；care and protection 呼应上文的 group warmth（群体的温暖）。连读：如今的人们通常不必再面对这样的危险，但我们仍然强烈渴望得到他人的关爱和保护——所以被拒绝依然让人很痛。\n**④ 排除**：E 项（试着应对困难）、G 项（逃避被拒绝会不敢冒险）讲的是应对方法和后果，属于第 4、5 段的话题，放在这里与“原因”脱节；A、D 两项与本段无关。\n**结论**：第 43 空填 F，转折并总结本段。官方答案：F。",
+          "knowledgePoint": "主旨大意 · 最佳标题",
+          "analysis": "**① 读题**：主旨大意（最佳标题）题。标题要覆盖全文、体现作者观点，不能只对应某一段。\n**② 定位**：各段要点：第 1 段兔子自由奔跑 vs. 孩子被管束，“If only more children could be as lucky as rabbits.”；第 2 段 81% 的青少年运动不足；第 3 段分析原因；第 4 段运动的好处；第 5 段：“Thankfully, providing kids with more freedom doesn't cost much money.”（值得庆幸的是，给孩子更多的自由并不需要花很多钱。）\n**③ 推理**：引出话题（兔子与孩子）→ 提出问题（运动不足）→ 分析原因 → 说明好处 → 给出建议（给孩子更多自由），层层推进，中心是“孩子需要更多自由活动、玩耍的机会”；第 5 段的 providing kids with more freedom 与选项 C 意思一致 → C Kids Need More Freedom to Play。\n**④ 排除**：A 项 Little Rabbits Want Protection——兔子只是第 1 段引出话题的引子，文中也没说兔子需要保护。B 项 The Influence of Social Standards——社会规范只是第 3 段提到的原因之一，以偏概全。D 项 Ways to Improve Teenagers' Grades——成绩更好只是第 4 段提到的好处之一，以偏概全。\n**结论**：最佳标题是“孩子需要更多自由玩耍”。官方答案：C。",
           "handout": {
-            "core": "不再有危险 → But 仍然渴望被关心保护：转折 + 照应段首问题。",
-            "trap": "F 项的 But 和 still 是关键标志词，要与前句的 won't usually 形成对比。",
+            "core": "标题题要能覆盖全文，并点出作者观点。",
+            "trap": "开头的引子（兔子）和局部细节（社会规范、成绩）都不能作标题。",
             "vocab": [
-              "care and protection 关心和保护",
-              "hit hard 带来沉重打击",
-              "over time 随着时间推移"
+              "freedom n. 自由",
+              "creativity n. 创造力",
+              "yoga ball 瑜伽球",
+              "movement challenge 运动挑战"
             ]
-          }
-        },
-        {
-          "id": "44",
-          "stem": "请选择填入第 44 空的最佳句子：",
-          "answer": "G",
-          "score": 2,
-          "knowledgePoint": "七选五 · 因果关系",
-          "analysis": "**① 空格位置**：第 4 段段中，夹在“恐惧比被拒绝本身更伤人”和“As a result, ...”之间，需要写出导致后果的“原因”。\n**② 线索**：空前：“However, it is not wise to keep away from rejection all the time in modern life. In fact, the fear of being refused hurts us far more than such experience itself.”（一味躲避被拒绝并不明智；对被拒绝的恐惧比被拒绝本身伤害更大。）空后：“As a result, our social world will become smaller and smaller.”（结果，我们的社交圈会变得越来越小。）As a result 表结果，所以空格句必须是导致“社交圈变小”的原因。\n**③ 代入验证**：G 项“If we always avoid being refused, we'll gradually not dare to take risks.”（如果我们总是逃避被拒绝，就会渐渐不敢去冒险。）avoid being refused 复现空前的 keep away from rejection / the fear of being refused；因果链：总是逃避被拒绝 → 渐渐不敢冒险 → As a result 社交圈越来越小，逻辑完整。\n**④ 排除**：E 项“Instead of being defeated by difficulty, we can try to manage it.”是积极的建议，后面不能接“社交圈越来越小”这样的消极结果；A 项（礼貌地拒绝别人）讲的是拒绝别人，与本段无关。\n**结论**：第 44 空填 G，交代原因。官方答案：G。",
-          "handout": {
-            "core": "空后有 As a result 时，空格处填“原因”。",
-            "trap": "注意 G 项 avoid being refused 与本段首句“keep away from rejection”的复现关系。",
-            "vocab": [
-              "avoid doing 避免做",
-              "dare to do 敢于做",
-              "take risks 冒险",
-              "as a result 结果"
-            ]
-          }
-        },
-        {
-          "id": "45",
-          "stem": "请选择填入第 45 空的最佳句子：",
-          "answer": "E",
-          "score": 2,
-          "knowledgePoint": "七选五 · 并列建议与段落主题",
-          "analysis": "**① 空格位置**：第 5 段（末段）段中，在具体建议之后、全文总结句之前，起承上启下的作用。\n**② 线索**：空前：“Meanwhile, we should step out of our comfort zone, bravely try new things and learn to accept failure.”（同时，我们应该走出舒适区，勇敢地尝试新事物，并学会接受失败。）空后：“We are fully able to overcome the fear of being refused, and this small change will surely bring us unexpected positive results.”（我们完全有能力克服对被拒绝的恐惧……）空格句应延续积极应对的态度，并引出“我们完全能够克服”。\n**③ 代入验证**：E 项“Instead of being defeated by difficulty, we can try to manage it.”（我们可以试着去应对困难，而不是被它打败。）difficulty 概括了上文的 failure 等困难，try to manage it 与 learn to accept failure 态度一致；we can try ... 又自然引出 We are fully able to overcome ...（从“可以试着应对”到“完全能够克服”，语气层层加强）。\n**④ 排除**：A 项“We should refuse others in a polite way.”虽然也是建议句，但讲的是“拒绝别人”，而本文讲的是如何面对“被别人拒绝”，话题偏离；D 项“Many of us worry too much about what others have.”与被拒绝无关。A、D 是本题的两个多余选项。\n**结论**：第 45 空填 E，承上启下。官方答案：E。",
-          "handout": {
-            "core": "accept failure → manage difficulty → overcome the fear：态度一致、层层推进。",
-            "trap": "A、D 两项与全文“直面被拒绝”的主题无关，是本题的两个多余选项。",
-            "vocab": [
-              "comfort zone 舒适区",
-              "be defeated by 被……打败",
-              "manage v. 应对；处理",
-              "overcome v. 克服"
-            ]
+          },
+          "stemZh": "下列哪一项可以作为本文的合适标题？",
+          "optionsZh": {
+            "A": "小兔子需要保护",
+            "B": "社会规范的影响",
+            "C": "孩子需要更多玩耍的自由",
+            "D": "提高青少年成绩的方法"
           }
         }
       ],
       "handout": {
-        "title": "七选五《如何面对被拒绝》· 衔接线索解题讲义",
+        "title": "D篇 议论性说明文 · 孩子需要自由玩耍讲义",
         "corePoints": [
-          "文章脉络：被拒绝很痛（现象）→ 为什么这么痛（源自远古的生存本能）→ 现代人不该一味逃避（逃避的后果）→ 如何应对（走出舒适区、接受失败）。",
-          "指代线索：Such bad memories（41）、This natural feeling（42）都要求前文有可以指代的内容。",
-          "逻辑词线索：But（43）表转折，As a result（44 空后）表结果，所以空格处填原因。",
-          "同义复现：turned down = refused，ancient times = long ago，avoid being refused = keep away from rejection。",
-          "两个多余选项 A、D 偏离“被拒绝”这一话题，可以先排除。"
+          "结构：引子（兔子 vs. 孩子的对比）→ 现象（WHO 数据：81% 青少年运动不足）→ 原因（去不了开阔场地、父母限制、社会规范）→ 好处（身体、学习、心理健康）→ 建议（花钱少，只需一点创意）。",
+          "段落展开方式题常见选项：举例 giving examples / 对比 making comparisons / 解释原因 explaining reasons / 列数据 listing numbers。",
+          "猜词题两步走：先用构词法（in- = not），再代回上下文验证。",
+          "细节题警惕“偷换概念”（illness → danger）和“过于绝对”（lower risk → full prevention）。"
         ],
         "vocabulary": [
-          "rejection 拒绝",
-          "turn down 拒绝",
-          "remain 留存",
-          "be left out 被排斥",
-          "ancestor 祖先",
-          "stay alive 活下来",
-          "at all costs 不惜一切代价",
-          "take risks 冒险",
-          "comfort zone 舒适区",
-          "be defeated by 被……打败",
-          "overcome 克服",
-          "positive 积极的"
+          "nibble 啃",
+          "insufficient 不足的",
+          "economic growth 经济增长",
+          "by chance 偶然",
+          "open space 开阔场地",
+          "social standards 社会规范",
+          "inactivity 不活动",
+          "physical movement 身体活动",
+          "joint 关节",
+          "overweight 超重的",
+          "stay on task 专注于任务",
+          "sedentary 久坐的",
+          "mental health 心理健康"
         ],
-        "tips": "做七选五时先读选项，划出 This / Such / But / Instead of 等标志词，再回到空格前后找对应线索；填完后通读全文检查逻辑是否通顺。"
-      },
+        "tips": "标题题选“覆盖全文 + 体现观点”的选项；A 项只对应引子，最容易误选。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "第二部分 阅读 · 第二节 阅读七选五",
+      "type": "gap75",
+      "subtitle": "共5小题，每小题2分，满分10分。从七个选项中选出能填入空白处的最佳选项，有两项为多余选项。",
+      "passage": "Rejection, or being refused, hurts a lot. Whether in a professional, social or romantic situation, there's an especially strong pain if we feel we are not wanted.\n____41____ Such bad memories may remain in our minds for long, just like a heavy rock stuck in our head. Scientist Helen Fisher, who studies human behavior, found rejection and body injury had much in common. Brain tests showed areas connected with physical and mental pain were more active. Time did reduce the painful feelings for many people, but for some they could last for months or years.\nWhy does rejection hit so hard? When you are socially left out, you will suddenly feel cold and lonely, like being forced out of a forest camp to face wild dangers. ____42____ Long ago, our ancestors depended on group warmth to stay alive. Being kicked off the group could have meant death, so it was something to be avoided at all costs. Things have changed over time. People today won't usually have to face such dangers. ____43____\nHowever, it is not wise to keep away from rejection all the time in modern life. In fact, the fear of being refused hurts us far more than such experience itself. ____44____ As a result, our social world will become smaller and smaller.\nTo live a satisfying life, we need to discover our interests and strengths. Meanwhile, we should step out of our comfort zone, bravely try new things and learn to accept failure. ____45____ We are fully able to overcome the fear of being refused, and this small change will surely bring us unexpected positive results.\n\n选项：\nA. We should refuse others in a polite way.\nB. Most people have been turned down before.\nC. This natural feeling comes from ancient times.\nD. Many of us worry too much about what others have.\nE. Instead of being defeated by difficulty, we can try to manage it.\nF. But we still have a strong wish for care and protection from others.\nG. If we always avoid being refused, we'll gradually not dare to take risks.",
+      "sharedOptions": [
+        {
+          "key": "A",
+          "text": "We should refuse others in a polite way.",
+          "zh": "我们应该以礼貌的方式拒绝别人。"
+        },
+        {
+          "key": "B",
+          "text": "Most people have been turned down before.",
+          "zh": "大多数人以前都被拒绝过。"
+        },
+        {
+          "key": "C",
+          "text": "This natural feeling comes from ancient times.",
+          "zh": "这种自然的感受源自远古时代。"
+        },
+        {
+          "key": "D",
+          "text": "Many of us worry too much about what others have.",
+          "zh": "我们中的许多人过于在意别人拥有什么。"
+        },
+        {
+          "key": "E",
+          "text": "Instead of being defeated by difficulty, we can try to manage it.",
+          "zh": "我们可以试着去应对困难，而不是被它打败。"
+        },
+        {
+          "key": "F",
+          "text": "But we still have a strong wish for care and protection from others.",
+          "zh": "但我们仍然强烈渴望得到他人的关爱和保护。"
+        },
+        {
+          "key": "G",
+          "text": "If we always avoid being refused, we'll gradually not dare to take risks.",
+          "zh": "如果我们总是逃避被拒绝，就会渐渐不敢去冒险。"
+        }
+      ],
       "translation": [
         {
           "para": 1,
@@ -3718,223 +3700,128 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "sec-3",
-      "title": "第三部分 语言运用 · 第一节 补全对话",
-      "subtitle": "共5小题，每小题1分，满分5分",
-      "type": "mcq",
-      "passageTitle": "Completing the Dialogue · Dough Figurine Livestream",
-      "passage": [
-        "Li Jian: Hi, Uncle Yu. I saw you on the livestream (直播) yesterday! You were teaching dough figurine (面塑) making. How did you feel?",
-        "Mr. Yu: ___46___ But it was a wonderful try!",
-        "Li Jian: You were great! Over 20,000 people saw it and some even bought your artworks. ___47___",
-        "Mr. Yu: About 300 pieces. They were sold out in just one hour.",
-        "Li Jian: Wow! That's fantastic. ___48___",
-        "Mr. Yu: Yes, quite a few! And many people said they would come to our village to learn and relax next holiday.",
-        "Li Jian: That's wonderful. You're not just shaping dough — you're keeping our culture alive.",
-        "Mr. Yu: I'm glad young people still care. I will have another livestream next Saturday. ___49___",
-        "Li Jian: Of course! What can I do?",
-        "Mr. Yu: ___50___",
-        "Li Jian: Cool! And I can also share short videos on TikTok."
       ],
       "questions": [
         {
-          "id": "46",
-          "stem": "补全第 46 处对话：",
-          "options": [
-            {
-              "key": "A",
-              "text": "I got up very late."
-            },
-            {
-              "key": "B",
-              "text": "It was a quiet village."
-            },
-            {
-              "key": "C",
-              "text": "I was a bit nervous."
-            },
-            {
-              "key": "D",
-              "text": "It was a great success."
-            }
-          ],
+          "id": "41",
+          "stem": "请选择填入第 41 空的最佳句子：",
+          "answer": "B",
+          "score": 2,
+          "knowledgePoint": "七选五 · 段首句与指代衔接",
+          "analysis": "**① 空格位置**：第 2 段段首，是本段的总起句：既要承接第 1 段“被拒绝很伤人”，又要引出本段对这种痛苦的说明。\n**② 线索**：空前（第 1 段）：“Rejection, or being refused, hurts a lot.”（被拒绝是非常伤人的。）空后：“Such bad memories may remain in our minds for long ...”（这样糟糕的记忆可能会在我们心中留存很久……）——Such bad memories 是指代，要求空格句先提到一段具体的“经历”，后文才能称它为 memories。\n**③ 代入验证**：B 项“Most people have been turned down before.”（大多数人以前都被拒绝过。）turned down = refused，与第 1 段关键词同义复现；“以前被拒绝过”是一段经历，正好被下一句的 Such bad memories 指代。连读：大多数人以前都被拒绝过。这样糟糕的记忆可能会在我们心中留存很久……前后衔接自然。\n**④ 排除**：A 项“We should refuse others in a polite way.”（我们应该礼貌地拒绝别人）讲“拒绝别人”，与本文“被别人拒绝”方向相反，也引不出 bad memories。D 项“Many of us worry too much about what others have.”（担心别人拥有什么）与被拒绝无关。G 项虽含 being refused，但讲“逃避被拒绝会不敢冒险”，是第 4 段的话题，不能被 Such bad memories 指代。\n**结论**：第 41 空填 B，引出“被拒绝的经历”。官方答案：B。",
+          "handout": {
+            "core": "Such bad memories 回指 B 项中被拒绝的经历；turn down = refuse。",
+            "trap": "A 项 refuse others 是“拒绝别人”，本文讲的是“被别人拒绝”，主被动方向相反。",
+            "vocab": [
+              "turn down 拒绝",
+              "rejection n. 拒绝",
+              "remain v. 保持；留存"
+            ]
+          }
+        },
+        {
+          "id": "42",
+          "stem": "请选择填入第 42 空的最佳句子：",
           "answer": "C",
-          "score": 1,
-          "knowledgePoint": "情景交际 · 转折照应",
-          "analysis": "**① 空格位置**：对话第 2 轮，是于师傅的答句，回答 Li Jian 的问题“How did you feel?”（您感觉怎么样？）。\n**② 线索**：空前问“感受”→ 答句应说出一种感受；空后“But it was a wonderful try!”（不过这是一次很棒的尝试！）——But 表转折，说明空格里是一种不太好的感受，与“很棒的尝试”相对。\n**③ 代入验证**：C 项“I was a bit nervous.”（我有点紧张。）连读：“您感觉怎么样？”——“我有点紧张。不过这是一次很棒的尝试！”先说负面感受，再用 But 转向正面评价，问答对应、转折通顺。\n**④ 排除**：D 项“It was a great success.”是正面评价，与 But 后面的 wonderful try 同向，构不成转折；A 项“I got up very late.”（我起得很晚）、B 项“It was a quiet village.”（那是个安静的村子）都没有回答“感觉怎么样”。\n**结论**：第 46 处说感受并与 But 形成转折。官方答案：C。",
+          "score": 2,
+          "knowledgePoint": "七选五 · 代词指代与上下文复现",
+          "analysis": "**① 空格位置**：第 3 段段中，夹在“被冷落时的感受”和“祖先的生存方式”之间，起承上启下的作用。\n**② 线索**：空前：“When you are socially left out, you will suddenly feel cold and lonely, like being forced out of a forest camp to face wild dangers.”（当你在社交中被冷落时，你会突然感到冰冷和孤独……）空后：“Long ago, our ancestors depended on group warmth to stay alive.”（很久以前，我们的祖先依靠群体的温暖才得以生存。）空格句要同时连接“这种感受”和“很久以前的祖先”。\n**③ 代入验证**：C 项“This natural feeling comes from ancient times.”（这种自然的感受源自远古时代。）This natural feeling 指代空前的 feel cold and lonely（承上）；ancient times 与空后的 Long ago, our ancestors 对应（启下），并回答了段首问题“Why does rejection hit so hard?”。连读：被冷落时你会觉得又冷又孤独……这种自然的感受源自远古时代。很久以前，我们的祖先依靠群体的温暖生存……逻辑完整。\n**④ 排除**：F 项“But we still have a strong wish for care and protection from others.”用 But 表转折，still（仍然）要求前面先说“情况已经变了”，空前并没有这样的内容，它应放在第 43 空。B 项（大多数人被拒绝过）、G 项（逃避被拒绝）都引不出后面关于祖先的内容。\n**结论**：第 42 空填 C，承上启下。官方答案：C。",
           "handout": {
-            "core": "How did you feel? → 回答感受；But 前后意思相反。",
-            "trap": "D 项意思正面，与 But 后的 wonderful try 同向，不能构成转折。",
+            "core": "This natural feeling ↔ cold and lonely；ancient times ↔ Long ago, our ancestors。",
+            "trap": "七选五中带 This / Such / It 的句子，一定要先确认前文有可以指代的对象。",
             "vocab": [
-              "livestream n. 直播",
-              "dough figurine 面塑",
-              "nervous adj. 紧张的"
+              "ancestor n. 祖先",
+              "be forced out of 被赶出",
+              "stay alive 活下来"
             ]
           }
         },
         {
-          "id": "47",
-          "stem": "补全第 47 处对话：",
-          "options": [
-            {
-              "key": "A",
-              "text": "How many did you sell?"
-            },
-            {
-              "key": "B",
-              "text": "Which piece was the best?"
-            },
-            {
-              "key": "C",
-              "text": "What tools did you need?"
-            },
-            {
-              "key": "D",
-              "text": "Who taught you to make them?"
-            }
-          ],
-          "answer": "A",
-          "score": 1,
-          "knowledgePoint": "情景交际 · 根据答语反推问句",
-          "analysis": "**① 空格位置**：对话第 3 轮，是 Li Jian 的问句；空后是于师傅的回答，可以根据答语反推问句。\n**② 线索**：空前：“Over 20,000 people saw it and some even bought your artworks.”（有两万多人观看，有些人甚至买了您的作品。）空后答语：“About 300 pieces. They were sold out in just one hour.”（大约 300 件。仅仅一个小时就卖光了。）——答的是数量，所以问句要问“卖了多少件”。\n**③ 代入验证**：A 项“How many did you sell?”（您卖出了多少件？）How many 问数量 ↔ About 300 pieces 答数量；sell 与前文 bought、后文 sold out 前后呼应。连读：“有些人甚至买了您的作品。您卖出了多少件？”——“大约 300 件，一个小时就卖光了。”\n**④ 排除**：B 项“Which piece was the best?”（哪件最好？）应回答具体某一件；C 项“What tools did you need?”（需要什么工具？）应回答工具；D 项“Who taught you to make them?”（谁教您做的？）应回答人。都与“About 300 pieces”对不上。\n**结论**：答语是数量，问句用 How many。官方答案：A。",
+          "id": "43",
+          "stem": "请选择填入第 43 空的最佳句子：",
+          "answer": "F",
+          "score": 2,
+          "knowledgePoint": "七选五 · 转折关系",
+          "analysis": "**① 空格位置**：第 3 段段尾，是本段的总结句，要回到段首问题“Why does rejection hit so hard?”。\n**② 线索**：空前：“Things have changed over time. People today won't usually have to face such dangers.”（随着时间推移，情况已经变了。如今的人们通常不必再面对这样的危险。）——按这个说法，被拒绝似乎不该再那么痛，所以空格处需要一个转折，说明为什么今天被拒绝仍然很痛。\n**③ 代入验证**：F 项“But we still have a strong wish for care and protection from others.”（但我们仍然强烈渴望得到他人的关爱和保护。）But 与空前“危险已经不存在”构成转折；still 对应 Things have changed（虽然变了，但仍然……）；care and protection 呼应上文的 group warmth（群体的温暖）。连读：如今的人们通常不必再面对这样的危险，但我们仍然强烈渴望得到他人的关爱和保护——所以被拒绝依然让人很痛。\n**④ 排除**：E 项（试着应对困难）、G 项（逃避被拒绝会不敢冒险）讲的是应对方法和后果，属于第 4、5 段的话题，放在这里与“原因”脱节；A、D 两项与本段无关。\n**结论**：第 43 空填 F，转折并总结本段。官方答案：F。",
           "handout": {
-            "core": "答语是数量 → How many 提问。",
-            "trap": "根据答语反推问句是补全对话最常用的方法。",
+            "core": "不再有危险 → But 仍然渴望被关心保护：转折 + 照应段首问题。",
+            "trap": "F 项的 But 和 still 是关键标志词，要与前句的 won't usually 形成对比。",
             "vocab": [
-              "piece n. 件；个",
-              "be sold out 被卖光",
-              "artwork n. 艺术品"
+              "care and protection 关心和保护",
+              "hit hard 带来沉重打击",
+              "over time 随着时间推移"
             ]
           }
         },
         {
-          "id": "48",
-          "stem": "补全第 48 处对话：",
-          "options": [
-            {
-              "key": "A",
-              "text": "Have you finished all?"
-            },
-            {
-              "key": "B",
-              "text": "Did you get more fans?"
-            },
-            {
-              "key": "C",
-              "text": "Are you free tomorrow?"
-            },
-            {
-              "key": "D",
-              "text": "Should you arrive earlier?"
-            }
-          ],
-          "answer": "B",
-          "score": 1,
-          "knowledgePoint": "情景交际 · 一般疑问句与答语对应",
-          "analysis": "**① 空格位置**：对话第 5 轮，是 Li Jian 的问句；从答语开头的 Yes 可知是一般疑问句。\n**② 线索**：空后答语：“Yes, quite a few! And many people said they would come to our village to learn and relax next holiday.”（是的，还不少呢！而且很多人说下个假期要来我们村学习、放松一下。）——Yes 说明问句是一般疑问句；quite a few（相当多）说明问的是可数的人或物多不多；后面接着说很多人要来村里，说明谈论的是关注他的“人”。\n**③ 代入验证**：B 项“Did you get more fans?”（您收获了更多粉丝吗？）连读：“您收获了更多粉丝吗？”——“是的，还不少呢！而且很多人说下个假期要来我们村学习、放松一下。”Yes 对应一般疑问句，quite a few 对应 more fans，“很多人要来村里”进一步说明粉丝变多了。\n**④ 排除**：A 项“Have you finished all?”（全都完成了吗？）不能用 quite a few（相当多）回答；C 项“Are you free tomorrow?”（您明天有空吗？）、D 项“Should you arrive earlier?”（您应该早点到吗？）都与后面“很多人要来村里”毫无关联。\n**结论**：问的是有没有收获更多粉丝。官方答案：B。",
+          "id": "44",
+          "stem": "请选择填入第 44 空的最佳句子：",
+          "answer": "G",
+          "score": 2,
+          "knowledgePoint": "七选五 · 因果关系",
+          "analysis": "**① 空格位置**：第 4 段段中，夹在“恐惧比被拒绝本身更伤人”和“As a result, ...”之间，需要写出导致后果的“原因”。\n**② 线索**：空前：“However, it is not wise to keep away from rejection all the time in modern life. In fact, the fear of being refused hurts us far more than such experience itself.”（一味躲避被拒绝并不明智；对被拒绝的恐惧比被拒绝本身伤害更大。）空后：“As a result, our social world will become smaller and smaller.”（结果，我们的社交圈会变得越来越小。）As a result 表结果，所以空格句必须是导致“社交圈变小”的原因。\n**③ 代入验证**：G 项“If we always avoid being refused, we'll gradually not dare to take risks.”（如果我们总是逃避被拒绝，就会渐渐不敢去冒险。）avoid being refused 复现空前的 keep away from rejection / the fear of being refused；因果链：总是逃避被拒绝 → 渐渐不敢冒险 → As a result 社交圈越来越小，逻辑完整。\n**④ 排除**：E 项“Instead of being defeated by difficulty, we can try to manage it.”是积极的建议，后面不能接“社交圈越来越小”这样的消极结果；A 项（礼貌地拒绝别人）讲的是拒绝别人，与本段无关。\n**结论**：第 44 空填 G，交代原因。官方答案：G。",
           "handout": {
-            "core": "Yes, quite a few! → 问可数的人或物，结合下文“很多人要来”锁定 fans。",
-            "trap": "quite a few 意为“相当多”，不是“很少”。",
+            "core": "空后有 As a result 时，空格处填“原因”。",
+            "trap": "注意 G 项 avoid being refused 与本段首句“keep away from rejection”的复现关系。",
             "vocab": [
-              "quite a few 相当多",
-              "fan n. 粉丝",
-              "relax v. 放松"
+              "avoid doing 避免做",
+              "dare to do 敢于做",
+              "take risks 冒险",
+              "as a result 结果"
             ]
           }
         },
         {
-          "id": "49",
-          "stem": "补全第 49 处对话：",
-          "options": [
-            {
-              "key": "A",
-              "text": "What do you think of it?"
-            },
-            {
-              "key": "B",
-              "text": "Would you like to come?"
-            },
-            {
-              "key": "C",
-              "text": "Why not do it by yourself?"
-            },
-            {
-              "key": "D",
-              "text": "Can you understand me?"
-            }
-          ],
-          "answer": "B",
-          "score": 1,
-          "knowledgePoint": "情景交际 · 发出邀请",
-          "analysis": "**① 空格位置**：于师傅这一轮话的结尾，后面是 Li Jian 的回答，所以空格应是能用“Of course!”来回答的问句。\n**② 线索**：空前：“I will have another livestream next Saturday.”（下周六我还要再做一场直播。）空后：“Of course! What can I do?”（当然愿意！我能做些什么呢？）——Li Jian 爽快答应，还问自己能帮什么忙，说明于师傅是在邀请他参加。\n**③ 代入验证**：B 项“Would you like to come?”（你愿意来吗？）Would you like to ...? 是发出邀请的句型，常用 Of course / Sure / I'd love to 回答。连读：“下周六我还要再做一场直播。你愿意来吗？”——“当然愿意！我能做些什么呢？”\n**④ 排除**：A 项“What do you think of it?”（你觉得它怎么样？）是问看法的特殊疑问句，不能用 Of course 回答；C 项“Why not do it by yourself?”（为什么不自己做呢？）与下文 Li Jian 问“我能做什么”矛盾；D 项“Can you understand me?”（你能理解我吗？）虽然能用 Of course 回答，但接不上“What can I do?”。\n**结论**：于师傅在邀请 Li Jian 来参加直播。官方答案：B。",
+          "id": "45",
+          "stem": "请选择填入第 45 空的最佳句子：",
+          "answer": "E",
+          "score": 2,
+          "knowledgePoint": "七选五 · 并列建议与段落主题",
+          "analysis": "**① 空格位置**：第 5 段（末段）段中，在具体建议之后、全文总结句之前，起承上启下的作用。\n**② 线索**：空前：“Meanwhile, we should step out of our comfort zone, bravely try new things and learn to accept failure.”（同时，我们应该走出舒适区，勇敢地尝试新事物，并学会接受失败。）空后：“We are fully able to overcome the fear of being refused, and this small change will surely bring us unexpected positive results.”（我们完全有能力克服对被拒绝的恐惧……）空格句应延续积极应对的态度，并引出“我们完全能够克服”。\n**③ 代入验证**：E 项“Instead of being defeated by difficulty, we can try to manage it.”（我们可以试着去应对困难，而不是被它打败。）difficulty 概括了上文的 failure 等困难，try to manage it 与 learn to accept failure 态度一致；we can try ... 又自然引出 We are fully able to overcome ...（从“可以试着应对”到“完全能够克服”，语气层层加强）。\n**④ 排除**：A 项“We should refuse others in a polite way.”虽然也是建议句，但讲的是“拒绝别人”，而本文讲的是如何面对“被别人拒绝”，话题偏离；D 项“Many of us worry too much about what others have.”与被拒绝无关。A、D 是本题的两个多余选项。\n**结论**：第 45 空填 E，承上启下。官方答案：E。",
           "handout": {
-            "core": "Would you like to ...? → Of course! / I'd love to.",
-            "trap": "A 项 What do you think of it? 是特殊疑问句，不能用 Of course 回答。",
+            "core": "accept failure → manage difficulty → overcome the fear：态度一致、层层推进。",
+            "trap": "A、D 两项与全文“直面被拒绝”的主题无关，是本题的两个多余选项。",
             "vocab": [
-              "Would you like to do ...? 你愿意……吗？",
-              "Of course. 当然。"
-            ]
-          }
-        },
-        {
-          "id": "50",
-          "stem": "补全第 50 处对话：",
-          "options": [
-            {
-              "key": "A",
-              "text": "It takes time to learn."
-            },
-            {
-              "key": "B",
-              "text": "I want to learn different cultures."
-            },
-            {
-              "key": "C",
-              "text": "You know a lot about this."
-            },
-            {
-              "key": "D",
-              "text": "You can answer online questions."
-            }
-          ],
-          "answer": "D",
-          "score": 1,
-          "knowledgePoint": "情景交际 · 下文 also 照应",
-          "analysis": "**① 空格位置**：对话中于师傅的答句，回答 Li Jian 的问题“What can I do?”（我能做些什么呢？）。\n**② 线索**：空前问“我能做什么”→ 答句应给 Li Jian 安排一项具体任务；空后：“Cool! And I can also share short videos on TikTok.”（太酷了！我还可以在 TikTok 上分享短视频。）——also（也、还）说明 Li Jian 是在于师傅安排的任务之外再补充一项，所以空格里也应该是一件和直播有关的具体任务。\n**③ 代入验证**：D 项“You can answer online questions.”（你可以在线回答网友的提问。）连读：“我能做些什么呢？”——“你可以在线回答网友的提问。”——“太酷了！我还可以在 TikTok 上分享短视频。”You can ... 正好回答 What can I do?；“在线答问”和“分享短视频”都是在网上帮忙，also 前后并列。\n**④ 排除**：A 项“It takes time to learn.”（学这个需要时间）、B 项“I want to learn different cultures.”（我想了解不同的文化）、C 项“You know a lot about this.”（你对此很了解）都没有回答“能做什么”，也接不上 Li Jian 的 also。\n**结论**：于师傅给 Li Jian 安排的任务是在线答问。官方答案：D。",
-          "handout": {
-            "core": "What can I do? → You can ...；下文 also 说明前面也是一项任务。",
-            "trap": "C 项 You know a lot about this. 是夸奖，不是安排任务。",
-            "vocab": [
-              "answer questions 回答问题",
-              "online adj. 在线的",
-              "share v. 分享"
+              "comfort zone 舒适区",
+              "be defeated by 被……打败",
+              "manage v. 应对；处理",
+              "overcome v. 克服"
             ]
           }
         }
       ],
       "handout": {
-        "title": "补全对话《于师傅直播教面塑》· 情景交际五大线索",
+        "title": "七选五《如何面对被拒绝》· 衔接线索解题讲义",
         "corePoints": [
-          "线索一 问句类型：How did you feel? → 回答感受（46）；What can I do? → You can ...（50）。",
-          "线索二 答语反推问句：About 300 pieces → How many（47）；Yes, quite a few → 一般疑问句问数量（48）；Of course → 邀请或请求（49）。",
-          "线索三 关联词：But（46）表转折，also（50）表补充同类内容。",
-          "话题背景：非遗面塑 + 直播助农，体现“传统文化走进新媒体”的中考热点。"
+          "文章脉络：被拒绝很痛（现象）→ 为什么这么痛（源自远古的生存本能）→ 现代人不该一味逃避（逃避的后果）→ 如何应对（走出舒适区、接受失败）。",
+          "指代线索：Such bad memories（41）、This natural feeling（42）都要求前文有可以指代的内容。",
+          "逻辑词线索：But（43）表转折，As a result（44 空后）表结果，所以空格处填原因。",
+          "同义复现：turned down = refused，ancient times = long ago，avoid being refused = keep away from rejection。",
+          "两个多余选项 A、D 偏离“被拒绝”这一话题，可以先排除。"
         ],
         "vocabulary": [
-          "livestream 直播",
-          "dough figurine 面塑",
-          "nervous 紧张的",
-          "be sold out 被卖光",
-          "quite a few 相当多",
-          "fan 粉丝",
-          "keep ... alive 让……延续下去",
-          "Would you like to ...? 你愿意……吗？"
+          "rejection 拒绝",
+          "turn down 拒绝",
+          "remain 留存",
+          "be left out 被排斥",
+          "ancestor 祖先",
+          "stay alive 活下来",
+          "at all costs 不惜一切代价",
+          "take risks 冒险",
+          "comfort zone 舒适区",
+          "be defeated by 被……打败",
+          "overcome 克服",
+          "positive 积极的"
         ],
-        "tips": "填完后把五句话放回对话中整体读一遍，检查问答是否对应、语气是否连贯。"
-      },
+        "tips": "做七选五时先读选项，划出 This / Such / But / Instead of 等标志词，再回到空格前后找对应线索；填完后通读全文检查逻辑是否通顺。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "第三部分 语言运用 · 第一节 补全对话",
+      "type": "mcq",
+      "subtitle": "共5小题，每小题1分，满分5分",
+      "passage": "Li Jian: Hi, Uncle Yu. I saw you on the livestream (直播) yesterday! You were teaching dough figurine (面塑) making. How did you feel?\nMr. Yu: ____46____ But it was a wonderful try!\nLi Jian: You were great! Over 20,000 people saw it and some even bought your artworks. ____47____\nMr. Yu: About 300 pieces. They were sold out in just one hour.\nLi Jian: Wow! That's fantastic. ____48____\nMr. Yu: Yes, quite a few! And many people said they would come to our village to learn and relax next holiday.\nLi Jian: That's wonderful. You're not just shaping dough — you're keeping our culture alive.\nMr. Yu: I'm glad young people still care. I will have another livestream next Saturday. ____49____\nLi Jian: Of course! What can I do?\nMr. Yu: ____50____\nLi Jian: Cool! And I can also share short videos on TikTok.",
       "translation": [
         {
           "para": 1,
@@ -4117,573 +4004,240 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "sec-4",
-      "title": "第三部分 语言运用 · 第二节 完形填空",
-      "subtitle": "共15小题，每小题1分，满分15分",
-      "type": "cloze",
-      "passage": [
-        "My 3-year-old daughter Heidi ran around the backyard, playful as usual. She noticed the large jar (罐子) of sun tea and sat on its closed cover — a perfect little seat. But the jar suddenly ___51___ into sharp pieces of glass.",
-        "Heidi screamed (尖叫) with a deep cut on her leg, ___52___ pouring out. We rushed to the hospital. I tried to comfort her as she cried. After a long ___53___, Dr. Anderson appeared, calm and friendly. He told a silly joke as he examined the cut. ___54___, it was pretty deep but not serious. He made Heidi so relaxed that she ___55___ noticed when he stitched (缝合) the wound. After bandaging, he took out a medical glove and ___56___ it up like a balloon. Then he drew a chicken face ___57___ it. Heidi laughed and played with her new chicken toy for days ___58___ it finally lost its air.",
-        "Fast forward thirty years, we ___59___ the sun-tea accident at a holiday dinner. I described the broken glass, blood and wait. Heidi looked ___60___.",
-        "\"Oh, Mom,\" she said, \"that's not what happened at all.\"",
-        "She shared her memory which was much more ___61___: a quick crash, a straight drive to the hospital, and kind Dr. Anderson with his funny chicken-head glove. She said she looked back happily on that day.",
-        "I thought about Heidi's words for days. To her, it was a sweet visit to Grandpa Dr. Anderson instead of a bloody accident. I realized putting aside the hard parts was a ___62___ worth learning. The past is past. ___63___ do we go over the hard parts from time to time?",
-        "Now I try to live in the moment and enjoy the good. Heidi taught me to always ___64___ on the bright side. And I am truly thankful to all the Dr. Andersons who are so good at what they do. Their kindness to children will not soon be ___65___."
       ],
       "questions": [
         {
-          "id": "51",
-          "stem": "第 51 空：But the jar suddenly ______ into sharp pieces of glass.",
+          "id": "46",
+          "stem": "补全第 46 处对话：",
           "options": [
             {
               "key": "A",
-              "text": "fell"
+              "text": "I got up very late."
             },
             {
               "key": "B",
-              "text": "walked"
+              "text": "It was a quiet village."
             },
             {
               "key": "C",
-              "text": "broke"
+              "text": "I was a bit nervous."
             },
             {
               "key": "D",
-              "text": "turned"
+              "text": "It was a great success."
             }
           ],
           "answer": "C",
           "score": 1,
-          "knowledgePoint": "动词辨析 · break into pieces",
-          "analysis": "**① 语境**：3 岁的 Heidi 坐在装日晒茶的大玻璃罐的盖子上，结果罐子突然出事，下一段她腿上被划了一道很深的口子。\n**② 空格要求**：空格是谓语动词（一般过去时），要与 into sharp pieces of glass（成为锋利的玻璃碎片）搭配。break into pieces 是固定搭配“碎成碎片”；后文“I described the broken glass”中的 broken 正是 break 的过去分词，前后呼应。\n**③ 逐项辨析**：A. fell 掉落、跌倒——罐子是被 Heidi 坐碎的，原文没有它从高处掉下来的情节；B. walked 走——罐子不会走，不合逻辑；C. broke 破碎——与 into pieces 构成 break into pieces，且有后文 broken glass 呼应；D. turned 转变——turn into 表示“变成”，侧重性质或形态的转变，不用来描写玻璃突然碎裂。只有 C 符合。\n**④ 代入验证**：But the jar suddenly broke into sharp pieces of glass.（可是罐子突然碎成了一块块锋利的玻璃碎片。）\n**结论**：填 broke（break into pieces 碎成碎片）。官方答案：C。",
+          "knowledgePoint": "情景交际 · 转折照应",
+          "analysis": "**① 空格位置**：对话第 2 轮，是于师傅的答句，回答 Li Jian 的问题“How did you feel?”（您感觉怎么样？）。\n**② 线索**：空前问“感受”→ 答句应说出一种感受；空后“But it was a wonderful try!”（不过这是一次很棒的尝试！）——But 表转折，说明空格里是一种不太好的感受，与“很棒的尝试”相对。\n**③ 代入验证**：C 项“I was a bit nervous.”（我有点紧张。）连读：“您感觉怎么样？”——“我有点紧张。不过这是一次很棒的尝试！”先说负面感受，再用 But 转向正面评价，问答对应、转折通顺。\n**④ 排除**：D 项“It was a great success.”是正面评价，与 But 后面的 wonderful try 同向，构不成转折；A 项“I got up very late.”（我起得很晚）、B 项“It was a quiet village.”（那是个安静的村子）都没有回答“感觉怎么样”。\n**结论**：第 46 处说感受并与 But 形成转折。官方答案：C。",
           "handout": {
-            "core": "break into (sharp) pieces 碎成碎片；后文 broken glass 呼应。",
-            "trap": "D 项 turn into 表示“逐渐变成”，与 suddenly 和“碎裂”的情境不符。",
+            "core": "How did you feel? → 回答感受；But 前后意思相反。",
+            "trap": "D 项意思正面，与 But 后的 wonderful try 同向，不能构成转折。",
             "vocab": [
-              "jar n. 罐子",
-              "break into pieces 碎成碎片",
-              "sharp adj. 锋利的"
+              "livestream n. 直播",
+              "dough figurine 面塑",
+              "nervous adj. 紧张的"
             ]
+          },
+          "optionsZh": {
+            "A": "我起得很晚。",
+            "B": "那是一个安静的村庄。",
+            "C": "我有点紧张。",
+            "D": "那是一次巨大的成功。"
           }
         },
         {
-          "id": "52",
-          "stem": "第 52 空：Heidi screamed with a deep cut on her leg, ______ pouring out.",
+          "id": "47",
+          "stem": "补全第 47 处对话：",
           "options": [
             {
               "key": "A",
-              "text": "water"
+              "text": "How many did you sell?"
             },
             {
               "key": "B",
-              "text": "blood"
+              "text": "Which piece was the best?"
             },
             {
               "key": "C",
-              "text": "smoke"
+              "text": "What tools did you need?"
             },
             {
               "key": "D",
-              "text": "anger"
-            }
-          ],
-          "answer": "B",
-          "score": 1,
-          "knowledgePoint": "名词辨析 · 上下文复现",
-          "analysis": "**① 语境**：罐子碎了，Heidi 尖叫起来，她的腿上有一道很深的伤口。\n**② 空格要求**：空格是名词，与后面的 pouring out（往外涌）构成“名词 + 现在分词”的独立主格结构（不带 with），表示伴随情况；前面的 with a deep cut on her leg 是“with + 名词 + 介词短语”的复合结构。由 a deep cut（很深的伤口）可知往外涌的是血。后文“I described the broken glass, blood and wait”和“a bloody accident”都复现了 blood。\n**③ 逐项辨析**：A. water 水——伤口不会涌出水；B. blood 血——与 deep cut 对应，且后文两次复现；C. smoke 烟——与受伤无关；D. anger 愤怒——抽象名词，不能从伤口里“涌出”。只有 B 符合。\n**④ 代入验证**：Heidi screamed with a deep cut on her leg, blood pouring out.（Heidi 尖叫起来，她的腿上划了一道很深的口子，鲜血直往外涌。）\n**结论**：填 blood（血）。官方答案：B。",
-          "handout": {
-            "core": "a deep cut → blood pouring out；后文 blood、bloody 两次复现。",
-            "trap": "D 项 anger（愤怒）不能 pour out，而且与小孩受伤的情境不符。",
-            "vocab": [
-              "cut n. 伤口",
-              "pour out 涌出",
-              "bloody adj. 流血的"
-            ]
-          }
-        },
-        {
-          "id": "53",
-          "stem": "第 53 空：After a long ______, Dr. Anderson appeared, calm and friendly.",
-          "options": [
-            {
-              "key": "A",
-              "text": "rest"
-            },
-            {
-              "key": "B",
-              "text": "talk"
-            },
-            {
-              "key": "C",
-              "text": "wait"
-            },
-            {
-              "key": "D",
-              "text": "visit"
-            }
-          ],
-          "answer": "C",
-          "score": 1,
-          "knowledgePoint": "名词辨析 · 上下文复现",
-          "analysis": "**① 语境**：一家人急忙赶到医院，Heidi 一直在哭，作者在安慰她；经过很长时间的“……”之后，Anderson 医生才出现。\n**② 空格要求**：a long 后面接名词，After a long ______ 表示医生出现之前经历的一段过程。后文作者回忆时说“I described the broken glass, blood and wait.”，wait 原词复现，是最直接的线索。\n**③ 逐项辨析**：A. rest 休息——孩子在流血、哭闹，不可能是“休息”；B. talk 谈话——上文没有任何交谈的内容；C. wait 等待——在急诊等医生，且后文原词复现；D. visit 拜访——急忙赶去医院看急诊不是“拜访”。只有 C 符合。\n**④ 代入验证**：After a long wait, Dr. Anderson appeared, calm and friendly.（漫长的等待之后，Anderson 医生出现了，他沉着冷静，和蔼可亲。）\n**结论**：填 wait（等待）。官方答案：C。",
-          "handout": {
-            "core": "After a long wait 经过漫长的等待；后文 blood and wait 复现。",
-            "trap": "完形填空要善用后文复现：作者回忆的三个细节就是 51、52、53 三空的答案。",
-            "vocab": [
-              "after a long wait 等了很久之后",
-              "appear v. 出现",
-              "calm adj. 冷静的"
-            ]
-          }
-        },
-        {
-          "id": "54",
-          "stem": "第 54 空：______, it was pretty deep but not serious.",
-          "options": [
-            {
-              "key": "A",
-              "text": "Exactly"
-            },
-            {
-              "key": "B",
-              "text": "Certainly"
-            },
-            {
-              "key": "C",
-              "text": "Gradually"
-            },
-            {
-              "key": "D",
-              "text": "Luckily"
-            }
-          ],
-          "answer": "D",
-          "score": 1,
-          "knowledgePoint": "副词辨析 · 语境态度",
-          "analysis": "**① 语境**：医生一边讲笑话一边检查伤口，检查结果是伤口“pretty deep but not serious”（挺深但不严重）。\n**② 空格要求**：句首副词，修饰整个句子，表达作者对检查结果的态度。孩子受伤、全家慌忙赶到医院，得知“不严重”时作者的心情是庆幸。\n**③ 逐项辨析**：A. Exactly 确切地；正是——不表达态度；B. Certainly 当然；无疑——“当然不严重”与前文全家慌忙赶往医院的紧张不符；C. Gradually 逐渐地——表示变化过程，检查结果谈不上“逐渐”；D. Luckily 幸运的是——表达庆幸，与 not serious 相符。只有 D 符合。\n**④ 代入验证**：Luckily, it was pretty deep but not serious.（幸运的是，伤口虽然挺深，但并不严重。）\n**结论**：填 Luckily（幸运的是）。官方答案：D。",
-          "handout": {
-            "core": "not serious → 庆幸 → Luckily。",
-            "trap": "B 项 Certainly 语气生硬，也不符合作者的心情。",
-            "vocab": [
-              "luckily adv. 幸运地",
-              "pretty adv. 相当",
-              "serious adj. 严重的"
-            ]
-          }
-        },
-        {
-          "id": "55",
-          "stem": "第 55 空：He made Heidi so relaxed that she ______ noticed when he stitched the wound.",
-          "options": [
-            {
-              "key": "A",
-              "text": "even"
-            },
-            {
-              "key": "B",
-              "text": "only"
-            },
-            {
-              "key": "C",
-              "text": "almost"
-            },
-            {
-              "key": "D",
-              "text": "hardly"
-            }
-          ],
-          "answer": "D",
-          "score": 1,
-          "knowledgePoint": "副词辨析 · so ... that ... 结果",
-          "analysis": "**① 语境**：医生讲笑话让 Heidi 非常放松，然后给她的伤口缝针。\n**② 空格要求**：so ... that ... 结构，that 后面是“非常放松”带来的结果；空格是修饰 noticed 的副词。放松到极点的结果应是“几乎没察觉到缝针”，需要一个表示否定意义的副词。\n**③ 逐项辨析**：A. even 甚至——“甚至注意到了缝针”不是放松的结果；B. only 只——“只注意到”语义不通；C. almost 几乎——almost noticed（差点注意到）说法别扭，也不能突出放松的效果；D. hardly 几乎不——hardly noticed（几乎没注意到）正是放松的结果。只有 D 符合。\n**④ 代入验证**：He made Heidi so relaxed that she hardly noticed when he stitched the wound.（他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有察觉。）\n**结论**：填 hardly（几乎不）。官方答案：D。",
-          "handout": {
-            "core": "so relaxed that she hardly noticed 放松到几乎没察觉。",
-            "trap": "hardly 本身表示否定（几乎不），不要误以为是“努力地”。",
-            "vocab": [
-              "hardly adv. 几乎不",
-              "stitch v. 缝合",
-              "wound n. 伤口"
-            ]
-          }
-        },
-        {
-          "id": "56",
-          "stem": "第 56 空：he took out a medical glove and ______ it up like a balloon.",
-          "options": [
-            {
-              "key": "A",
-              "text": "blew"
-            },
-            {
-              "key": "B",
-              "text": "grew"
-            },
-            {
-              "key": "C",
-              "text": "put"
-            },
-            {
-              "key": "D",
-              "text": "hung"
+              "text": "Who taught you to make them?"
             }
           ],
           "answer": "A",
           "score": 1,
-          "knowledgePoint": "动词辨析 · blow up",
-          "analysis": "**① 语境**：包扎好伤口后，医生拿出一只医用手套，像对待气球一样处理它，然后在上面画了一张鸡脸，Heidi 把它当玩具玩了好几天。\n**② 空格要求**：空格是能与 up 搭配的动词（过去式），且要符合 like a balloon（像气球一样）。blow up 意为“吹胀、充气”；后文“it finally lost its air”（它最后漏光了气）说明手套里被吹进了空气。\n**③ 逐项辨析**：A. blew——blow up 吹胀，与 like a balloon、lost its air 呼应；B. grew——grow up 长大，手套不会长大；C. put——put up 张贴、举起，不能让手套鼓起来；D. hung——hang up 挂起、挂断电话，与气球无关。只有 A 符合。\n**④ 代入验证**：After bandaging, he took out a medical glove and blew it up like a balloon.（包扎好之后，他拿出一只医用手套，把它像气球一样吹了起来。）\n**结论**：填 blew（blow up 吹胀）。官方答案：A。",
+          "knowledgePoint": "情景交际 · 根据答语反推问句",
+          "analysis": "**① 空格位置**：对话第 3 轮，是 Li Jian 的问句；空后是于师傅的回答，可以根据答语反推问句。\n**② 线索**：空前：“Over 20,000 people saw it and some even bought your artworks.”（有两万多人观看，有些人甚至买了您的作品。）空后答语：“About 300 pieces. They were sold out in just one hour.”（大约 300 件。仅仅一个小时就卖光了。）——答的是数量，所以问句要问“卖了多少件”。\n**③ 代入验证**：A 项“How many did you sell?”（您卖出了多少件？）How many 问数量 ↔ About 300 pieces 答数量；sell 与前文 bought、后文 sold out 前后呼应。连读：“有些人甚至买了您的作品。您卖出了多少件？”——“大约 300 件，一个小时就卖光了。”\n**④ 排除**：B 项“Which piece was the best?”（哪件最好？）应回答具体某一件；C 项“What tools did you need?”（需要什么工具？）应回答工具；D 项“Who taught you to make them?”（谁教您做的？）应回答人。都与“About 300 pieces”对不上。\n**结论**：答语是数量，问句用 How many。官方答案：A。",
           "handout": {
-            "core": "blow ... up like a balloon；后文 lost its air 呼应。",
-            "trap": "注意 blow 的过去式是不规则的 blew。",
+            "core": "答语是数量 → How many 提问。",
+            "trap": "根据答语反推问句是补全对话最常用的方法。",
             "vocab": [
-              "blow up 吹胀",
-              "balloon n. 气球",
-              "medical glove 医用手套"
+              "piece n. 件；个",
+              "be sold out 被卖光",
+              "artwork n. 艺术品"
             ]
+          },
+          "optionsZh": {
+            "A": "您卖出了多少件？",
+            "B": "哪一件作品是最好的？",
+            "C": "您需要什么工具？",
+            "D": "是谁教您做这些的？"
           }
         },
         {
-          "id": "57",
-          "stem": "第 57 空：Then he drew a chicken face ______ it.",
+          "id": "48",
+          "stem": "补全第 48 处对话：",
           "options": [
             {
               "key": "A",
-              "text": "in"
+              "text": "Have you finished all?"
             },
             {
               "key": "B",
-              "text": "for"
+              "text": "Did you get more fans?"
             },
             {
               "key": "C",
-              "text": "on"
+              "text": "Are you free tomorrow?"
             },
             {
               "key": "D",
-              "text": "to"
-            }
-          ],
-          "answer": "C",
-          "score": 1,
-          "knowledgePoint": "介词辨析 · 在表面画",
-          "analysis": "**① 语境**：医生把手套吹成气球后，在它上面画了一张小鸡的脸，后文称之为“funny chicken-head glove”（滑稽的鸡头手套）。\n**② 空格要求**：介词，表示“在（手套）表面”画画。在物体表面画画、写字用介词 on：draw sth. on sth.。\n**③ 逐项辨析**：A. in 在……里面——鸡脸画在手套外表面，不是里面；B. for 为了——draw ... for it 意为“为它画”，不表示位置；C. on 在……表面——draw ... on it 在它上面画；D. to 向、到——不与 draw 搭配表示位置。只有 C 符合。\n**④ 代入验证**：Then he drew a chicken face on it.（接着，他在上面画了一张小鸡的脸。）\n**结论**：填 on（在……表面）。官方答案：C。",
-          "handout": {
-            "core": "draw sth. on sth. 在……上画……",
-            "trap": "画在物体表面用 on，不用 in。",
-            "vocab": [
-              "draw v. 画",
-              "chicken-head 鸡头形的"
-            ]
-          }
-        },
-        {
-          "id": "58",
-          "stem": "第 58 空：Heidi ... played with her new chicken toy for days ______ it finally lost its air.",
-          "options": [
-            {
-              "key": "A",
-              "text": "after"
-            },
-            {
-              "key": "B",
-              "text": "until"
-            },
-            {
-              "key": "C",
-              "text": "when"
-            },
-            {
-              "key": "D",
-              "text": "unless"
+              "text": "Should you arrive earlier?"
             }
           ],
           "answer": "B",
           "score": 1,
-          "knowledgePoint": "连词辨析 · until",
-          "analysis": "**① 语境**：Heidi 很喜欢这个小鸡玩具，一连玩了好几天，最后手套漏光了气。\n**② 空格要求**：连词，连接“玩了好几天”和“最后漏光了气”。for days 是一段持续的时间，finally 表示终点，需要“一直……直到……”的关系。\n**③ 逐项辨析**：A. after 在……之后——“漏气之后玩了好几天”与事实相反；B. until 直到——持续性动作 played ... for days 一直延续到 it finally lost its air；C. when 当……时——只表示时间点，体现不出“一直玩到”；D. unless 除非——表示条件，语义不通。只有 B 符合。\n**④ 代入验证**：Heidi laughed and played with her new chicken toy for days until it finally lost its air.（Heidi 笑了起来，一连好几天都在玩她的新小鸡玩具，直到它最后漏光了气。）\n**结论**：填 until（直到）。官方答案：B。",
+          "knowledgePoint": "情景交际 · 一般疑问句与答语对应",
+          "analysis": "**① 空格位置**：对话第 5 轮，是 Li Jian 的问句；从答语开头的 Yes 可知是一般疑问句。\n**② 线索**：空后答语：“Yes, quite a few! And many people said they would come to our village to learn and relax next holiday.”（是的，还不少呢！而且很多人说下个假期要来我们村学习、放松一下。）——Yes 说明问句是一般疑问句；quite a few（相当多）说明问的是可数的人或物多不多；后面接着说很多人要来村里，说明谈论的是关注他的“人”。\n**③ 代入验证**：B 项“Did you get more fans?”（您收获了更多粉丝吗？）连读：“您收获了更多粉丝吗？”——“是的，还不少呢！而且很多人说下个假期要来我们村学习、放松一下。”Yes 对应一般疑问句，quite a few 对应 more fans，“很多人要来村里”进一步说明粉丝变多了。\n**④ 排除**：A 项“Have you finished all?”（全都完成了吗？）不能用 quite a few（相当多）回答；C 项“Are you free tomorrow?”（您明天有空吗？）、D 项“Should you arrive earlier?”（您应该早点到吗？）都与后面“很多人要来村里”毫无关联。\n**结论**：问的是有没有收获更多粉丝。官方答案：B。",
           "handout": {
-            "core": "持续性动作 + until + 终止的时间点（finally lost its air）。",
-            "trap": "D 项 unless 表示条件“除非”，不表示时间。",
+            "core": "Yes, quite a few! → 问可数的人或物，结合下文“很多人要来”锁定 fans。",
+            "trap": "quite a few 意为“相当多”，不是“很少”。",
             "vocab": [
-              "until conj. 直到",
-              "lose its air 漏气",
-              "finally adv. 最终"
+              "quite a few 相当多",
+              "fan n. 粉丝",
+              "relax v. 放松"
             ]
+          },
+          "optionsZh": {
+            "A": "您全部完成了吗？",
+            "B": "您收获了更多粉丝吗？",
+            "C": "您明天有空吗？",
+            "D": "您应该早点到吗？"
           }
         },
         {
-          "id": "59",
-          "stem": "第 59 空：Fast forward thirty years, we ______ the sun-tea accident at a holiday dinner.",
+          "id": "49",
+          "stem": "补全第 49 处对话：",
           "options": [
             {
               "key": "A",
-              "text": "recalled"
+              "text": "What do you think of it?"
             },
             {
               "key": "B",
-              "text": "reached"
+              "text": "Would you like to come?"
             },
             {
               "key": "C",
-              "text": "realized"
+              "text": "Why not do it by yourself?"
             },
             {
               "key": "D",
-              "text": "repeated"
+              "text": "Can you understand me?"
             }
           ],
-          "answer": "A",
+          "answer": "B",
           "score": 1,
-          "knowledgePoint": "动词辨析 · 回忆往事",
-          "analysis": "**① 语境**：时间快进到三十年后的一次节日晚餐，接下来作者讲述当年的碎玻璃、鲜血和等待，Heidi 也说出了自己的记忆。\n**② 空格要求**：及物动词过去式，宾语是 the sun-tea accident（日晒茶罐事故）；后文两人各自讲述当年的经过，说明是在“回忆、谈起”那次事故。\n**③ 逐项辨析**：A. recalled 回忆起——三十年后在饭桌上回忆往事，并引出后文两人的讲述；B. reached 到达——“到达事故”说不通；C. realized 意识到——宾语一般是事实或道理，“意识到那次事故”不合语境；D. repeated 重复——“重复那次事故”意味着事故又发生一次，不合逻辑。只有 A 符合。\n**④ 代入验证**：Fast forward thirty years, we recalled the sun-tea accident at a holiday dinner.（时间快进到三十年后，在一次节日晚餐上，我们回忆起了那次日晒茶罐事故。）\n**结论**：填 recalled（回忆起）。官方答案：A。",
+          "knowledgePoint": "情景交际 · 发出邀请",
+          "analysis": "**① 空格位置**：于师傅这一轮话的结尾，后面是 Li Jian 的回答，所以空格应是能用“Of course!”来回答的问句。\n**② 线索**：空前：“I will have another livestream next Saturday.”（下周六我还要再做一场直播。）空后：“Of course! What can I do?”（当然愿意！我能做些什么呢？）——Li Jian 爽快答应，还问自己能帮什么忙，说明于师傅是在邀请他参加。\n**③ 代入验证**：B 项“Would you like to come?”（你愿意来吗？）Would you like to ...? 是发出邀请的句型，常用 Of course / Sure / I'd love to 回答。连读：“下周六我还要再做一场直播。你愿意来吗？”——“当然愿意！我能做些什么呢？”\n**④ 排除**：A 项“What do you think of it?”（你觉得它怎么样？）是问看法的特殊疑问句，不能用 Of course 回答；C 项“Why not do it by yourself?”（为什么不自己做呢？）与下文 Li Jian 问“我能做什么”矛盾；D 项“Can you understand me?”（你能理解我吗？）虽然能用 Of course 回答，但接不上“What can I do?”。\n**结论**：于师傅在邀请 Li Jian 来参加直播。官方答案：B。",
           "handout": {
-            "core": "thirty years later + 讲述往事 → recall。",
-            "trap": "D 项 repeated the accident 是“事故重演”，不是“重提往事”。",
+            "core": "Would you like to ...? → Of course! / I'd love to.",
+            "trap": "A 项 What do you think of it? 是特殊疑问句，不能用 Of course 回答。",
             "vocab": [
-              "recall v. 回忆",
-              "fast forward 快进",
-              "accident n. 事故"
+              "Would you like to do ...? 你愿意……吗？",
+              "Of course. 当然。"
             ]
+          },
+          "optionsZh": {
+            "A": "你觉得它怎么样？",
+            "B": "你愿意来吗？",
+            "C": "为什么不自己做呢？",
+            "D": "你能听懂我的话吗？"
           }
         },
         {
-          "id": "60",
-          "stem": "第 60 空：I described the broken glass, blood and wait. Heidi looked ______.",
+          "id": "50",
+          "stem": "补全第 50 处对话：",
           "options": [
             {
               "key": "A",
-              "text": "upset"
+              "text": "It takes time to learn."
             },
             {
               "key": "B",
-              "text": "afraid"
+              "text": "I want to learn different cultures."
             },
             {
               "key": "C",
-              "text": "surprised"
+              "text": "You know a lot about this."
             },
             {
               "key": "D",
-              "text": "interested"
-            }
-          ],
-          "answer": "C",
-          "score": 1,
-          "knowledgePoint": "形容词辨析 · 人物反应",
-          "analysis": "**① 语境**：作者讲述了碎玻璃、鲜血和漫长的等待，Heidi 听后对妈妈说：“Oh, Mom ... that's not what happened at all.”（噢，妈妈……事情根本不是那样的。）\n**② 空格要求**：系动词 looked 后接形容词作表语，描写 Heidi 听到妈妈的版本时的表情；下文她说“根本不是那样”，说明妈妈的讲述完全出乎她的意料。\n**③ 逐项辨析**：A. upset 难过的——下文她说自己“looked back happily on that day”，并不难过；B. afraid 害怕的——三十年后回忆往事，没有害怕的理由；C. surprised 惊讶的——妈妈的版本和她的记忆完全不同，所以吃惊，与 not ... at all 对应；D. interested 感兴趣的——引不出后面对妈妈说法的否定。只有 C 符合。\n**④ 代入验证**：Heidi looked surprised.（Heidi 看起来很惊讶。）\n**结论**：填 surprised（惊讶的）。官方答案：C。",
-          "handout": {
-            "core": "后文“that's not what happened at all” → 吃惊。",
-            "trap": "人物情绪要看后文的反应，而不是只看前文。",
-            "vocab": [
-              "surprised adj. 惊讶的",
-              "upset adj. 难过的",
-              "not ... at all 根本不"
-            ]
-          }
-        },
-        {
-          "id": "61",
-          "stem": "第 61 空：She shared her memory which was much more ______: ...",
-          "options": [
-            {
-              "key": "A",
-              "text": "careful"
-            },
-            {
-              "key": "B",
-              "text": "painful"
-            },
-            {
-              "key": "C",
-              "text": "normal"
-            },
-            {
-              "key": "D",
-              "text": "beautiful"
+              "text": "You can answer online questions."
             }
           ],
           "answer": "D",
           "score": 1,
-          "knowledgePoint": "形容词辨析 · 对比与概括",
-          "analysis": "**① 语境**：Heidi 讲出了自己的记忆：“a quick crash, a straight drive to the hospital, and kind Dr. Anderson with his funny chicken-head glove”（短促的一声碎响、一路直奔医院、和蔼的 Anderson 医生和他那只滑稽的鸡头手套），并说“she looked back happily on that day”。\n**② 空格要求**：much more + 形容词，构成比较级，把 Heidi 的记忆与妈妈的记忆（碎玻璃、鲜血、漫长的等待）作对比；冒号后的内容就是对这个形容词的具体说明。\n**③ 逐项辨析**：A. careful 仔细的——Heidi 的记忆反而很简略（a quick crash），并不“更仔细”；B. painful 痛苦的——与 kind、funny、happily 相反；C. normal 普通的——概括不了“和蔼的医生、滑稽的手套、开心的回忆”；D. beautiful 美好的——与冒号后的温馨内容和 happily 一致。只有 D 符合。\n**④ 代入验证**：She shared her memory which was much more beautiful: ...（她讲出了自己的记忆，那段记忆要美好得多：……）\n**结论**：填 beautiful（美好的）。官方答案：D。",
+          "knowledgePoint": "情景交际 · 下文 also 照应",
+          "analysis": "**① 空格位置**：对话中于师傅的答句，回答 Li Jian 的问题“What can I do?”（我能做些什么呢？）。\n**② 线索**：空前问“我能做什么”→ 答句应给 Li Jian 安排一项具体任务；空后：“Cool! And I can also share short videos on TikTok.”（太酷了！我还可以在 TikTok 上分享短视频。）——also（也、还）说明 Li Jian 是在于师傅安排的任务之外再补充一项，所以空格里也应该是一件和直播有关的具体任务。\n**③ 代入验证**：D 项“You can answer online questions.”（你可以在线回答网友的提问。）连读：“我能做些什么呢？”——“你可以在线回答网友的提问。”——“太酷了！我还可以在 TikTok 上分享短视频。”You can ... 正好回答 What can I do?；“在线答问”和“分享短视频”都是在网上帮忙，also 前后并列。\n**④ 排除**：A 项“It takes time to learn.”（学这个需要时间）、B 项“I want to learn different cultures.”（我想了解不同的文化）、C 项“You know a lot about this.”（你对此很了解）都没有回答“能做什么”，也接不上 Li Jian 的 also。\n**结论**：于师傅给 Li Jian 安排的任务是在线答问。官方答案：D。",
           "handout": {
-            "core": "冒号后的内容 + looked back happily → beautiful。",
-            "trap": "B 项 painful 是妈妈的记忆，不是 Heidi 的。",
+            "core": "What can I do? → You can ...；下文 also 说明前面也是一项任务。",
+            "trap": "C 项 You know a lot about this. 是夸奖，不是安排任务。",
             "vocab": [
-              "memory n. 记忆",
-              "crash n. 碰撞声；撞击",
-              "look back on 回顾"
+              "answer questions 回答问题",
+              "online adj. 在线的",
+              "share v. 分享"
             ]
-          }
-        },
-        {
-          "id": "62",
-          "stem": "第 62 空：I realized putting aside the hard parts was a ______ worth learning.",
-          "options": [
-            {
-              "key": "A",
-              "text": "task"
-            },
-            {
-              "key": "B",
-              "text": "skill"
-            },
-            {
-              "key": "C",
-              "text": "secret"
-            },
-            {
-              "key": "D",
-              "text": "choice"
-            }
-          ],
-          "answer": "B",
-          "score": 1,
-          "knowledgePoint": "名词辨析 · 主旨升华",
-          "analysis": "**① 语境**：作者把 Heidi 的话琢磨了好几天：在 Heidi 眼里，那是一次去看“Anderson 医生爷爷”的甜蜜经历，而不是血淋淋的事故。作者意识到，把艰难的部分放到一边是一种值得学习的“……”。\n**② 空格要求**：名词，被 worth learning（值得学习）修饰，指 putting aside the hard parts 这种能力；后文“Heidi taught me to always look on the bright side”中的 taught 也说明这是可以教、可以学的本领。\n**③ 逐项辨析**：A. task 任务——任务是要去“完成”的，不说“值得学习的任务”；B. skill 技能、本领——技能需要学习，与 worth learning、taught 都对应；C. secret 秘密——秘密是被“知道”的，不是学会的；D. choice 选择——选择是“做出”的，不是学来的。只有 B 符合。\n**④ 代入验证**：I realized putting aside the hard parts was a skill worth learning.（我意识到，把那些艰难的部分放到一边，是一项值得学习的本领。）\n**结论**：填 skill（本领）。官方答案：B。",
-          "handout": {
-            "core": "a skill worth learning 值得学习的技能。",
-            "trap": "worth learning 提示答案是“可以学会的东西”。",
-            "vocab": [
-              "put aside 把……放到一边",
-              "skill n. 技能",
-              "be worth doing 值得做"
-            ]
-          }
-        },
-        {
-          "id": "63",
-          "stem": "第 63 空：The past is past. ______ do we go over the hard parts from time to time?",
-          "options": [
-            {
-              "key": "A",
-              "text": "When"
-            },
-            {
-              "key": "B",
-              "text": "Why"
-            },
-            {
-              "key": "C",
-              "text": "How"
-            },
-            {
-              "key": "D",
-              "text": "Where"
-            }
-          ],
-          "answer": "B",
-          "score": 1,
-          "knowledgePoint": "疑问词辨析 · 反问句",
-          "analysis": "**① 语境**：作者感悟“The past is past.”（过去的就让它过去吧），后面紧接着一个问句。\n**② 空格要求**：疑问词引导问句，与前一句形成反问：既然过去了，“为什么”还要时不时地重温那些艰难的部分？反问句表示“没有必要这样做”，问的是原因。\n**③ 逐项辨析**：A. When 什么时候——问时间，接不上“过去的就过去了”；B. Why 为什么——“为什么还要……”表示没必要，与前句和下文“live in the moment”（活在当下）一致；C. How 怎样——问方式，不符；D. Where 在哪里——问地点，不符。只有 B 符合。\n**④ 代入验证**：Why do we go over the hard parts from time to time?（我们为什么还要时不时地去重温那些艰难的部分呢？）\n**结论**：填 Why，构成反问。官方答案：B。",
-          "handout": {
-            "core": "The past is past. + Why do we ...? 反问：何必重温？",
-            "trap": "反问句表达的是作者的观点，并不是真的在问时间或地点。",
-            "vocab": [
-              "go over 回顾；重温",
-              "from time to time 时不时地",
-              "the past is past 过去的就过去了"
-            ]
-          }
-        },
-        {
-          "id": "64",
-          "stem": "第 64 空：Heidi taught me to always ______ on the bright side.",
-          "options": [
-            {
-              "key": "A",
-              "text": "look"
-            },
-            {
-              "key": "B",
-              "text": "call"
-            },
-            {
-              "key": "C",
-              "text": "depend"
-            },
-            {
-              "key": "D",
-              "text": "reflect"
-            }
-          ],
-          "answer": "A",
-          "score": 1,
-          "knowledgePoint": "动词短语 · look on the bright side",
-          "analysis": "**① 语境**：作者说自己现在努力“live in the moment and enjoy the good”（活在当下，享受美好），这是从 Heidi 身上学到的。\n**② 空格要求**：动词要与 on the bright side 搭配。look on the bright side 是固定短语，意为“看到事情光明的一面，乐观对待”，与 enjoy the good 意思一致。\n**③ 逐项辨析**：A. look——look on the bright side 看到好的一面；B. call——call on 拜访；号召，不与 the bright side 搭配；C. depend——depend on 依靠，“依靠光明的一面”说不通；D. reflect——reflect on 反思，“反思光明的一面”与语境不符。只有 A 符合。\n**④ 代入验证**：Heidi taught me to always look on the bright side.（Heidi 教会我要永远看到事情光明的一面。）\n**结论**：填 look（look on the bright side）。官方答案：A。",
-          "handout": {
-            "core": "look on the bright side 往好处看；乐观面对。",
-            "trap": "固定搭配题要整体记忆，不能只看介词 on。",
-            "vocab": [
-              "look on the bright side 看到光明的一面",
-              "live in the moment 活在当下"
-            ]
-          }
-        },
-        {
-          "id": "65",
-          "stem": "第 65 空：Their kindness to children will not soon be ______.",
-          "options": [
-            {
-              "key": "A",
-              "text": "valued"
-            },
-            {
-              "key": "B",
-              "text": "regretted"
-            },
-            {
-              "key": "C",
-              "text": "forgotten"
-            },
-            {
-              "key": "D",
-              "text": "understood"
-            }
-          ],
-          "answer": "C",
-          "score": 1,
-          "knowledgePoint": "动词辨析 · 被动语态与主旨呼应",
-          "analysis": "**① 语境**：结尾作者感谢所有像 Anderson 医生那样精通本职工作的人，说他们对孩子的善意不会很快被“……”。全文中，三十年后 Heidi 依然记得医生和鸡头手套。\n**② 空格要求**：will not soon be + 过去分词，是一般将来时的被动语态；与 not soon 连用，要表达“会被长久记住”的积极含义，呼应作者的感激之情和 Heidi 三十年后仍记得医生的事实。\n**③ 逐项辨析**：A. valued 被重视——not soon be valued（不会很快被重视）是消极含义，与感谢的语气相反；B. regretted 被后悔——善意不会让人后悔，语义不通；C. forgotten 被遗忘——not soon be forgotten（不会很快被遗忘），正如 Heidi 三十年后还记得医生；D. understood 被理解——not soon be understood（不会很快被理解）同样是消极含义，与上文不符。只有 C 符合。\n**④ 代入验证**：Their kindness to children will not soon be forgotten.（他们对孩子们的善意，不会很快被人遗忘。）\n**结论**：填 forgotten（被遗忘）。官方答案：C。",
-          "handout": {
-            "core": "will not soon be forgotten 不会很快被遗忘；呼应 Heidi 三十年后的记忆。",
-            "trap": "not soon be forgotten 是双重否定式的肯定：会被长久记住。",
-            "vocab": [
-              "kindness n. 善意",
-              "forget v. 忘记（forgot, forgotten）",
-              "be good at 擅长"
-            ]
+          },
+          "optionsZh": {
+            "A": "学习需要时间。",
+            "B": "我想学习不同的文化。",
+            "C": "你对这个很了解。",
+            "D": "你可以在线回答网友的提问。"
           }
         }
       ],
       "handout": {
-        "title": "完形填空《Heidi 的玻璃罐往事》· 记叙文复现与情感线讲义",
+        "title": "补全对话《于师傅直播教面塑》· 情景交际五大线索",
         "corePoints": [
-          "故事线：意外（玻璃罐碎裂、受伤）→ 就医（漫长等待、医生幽默、鸡头手套）→ 三十年后（妈妈的记忆 vs. Heidi 的记忆）→ 感悟（放下艰难的部分，往好处看）。",
-          "原词复现：作者回忆的“the broken glass, blood and wait”分别对应 51 broke、52 blood、53 wait；后文 lost its air 对应 56 blew。",
-          "固定搭配：break into pieces、blow up、draw ... on、look on the bright side、be worth doing。",
-          "情感线：妈妈的记忆（painful）↔ Heidi 的记忆（beautiful），结尾升华为“乐观是一种值得学习的技能”。"
+          "线索一 问句类型：How did you feel? → 回答感受（46）；What can I do? → You can ...（50）。",
+          "线索二 答语反推问句：About 300 pieces → How many（47）；Yes, quite a few → 一般疑问句问数量（48）；Of course → 邀请或请求（49）。",
+          "线索三 关联词：But（46）表转折，also（50）表补充同类内容。",
+          "话题背景：非遗面塑 + 直播助农，体现“传统文化走进新媒体”的中考热点。"
         ],
         "vocabulary": [
-          "jar 罐子",
-          "break into pieces 碎成碎片",
-          "pour out 涌出",
-          "after a long wait 等了很久之后",
-          "luckily 幸运地",
-          "hardly 几乎不",
-          "stitch 缝合",
-          "blow up 吹胀",
-          "recall 回忆",
-          "look back on 回顾",
-          "put aside 放到一边",
-          "go over 重温",
-          "look on the bright side 往好处看",
-          "live in the moment 活在当下"
+          "livestream 直播",
+          "dough figurine 面塑",
+          "nervous 紧张的",
+          "be sold out 被卖光",
+          "quite a few 相当多",
+          "fan 粉丝",
+          "keep ... alive 让……延续下去",
+          "Would you like to ...? 你愿意……吗？"
         ],
-        "tips": "完形填空先通读全文把握情感线；遇到拿不准的空，到后文找原词或同义词复现。"
-      },
+        "tips": "填完后把五句话放回对话中整体读一遍，检查问答是否对应、语气是否连贯。"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "第三部分 语言运用 · 第二节 完形填空",
+      "type": "cloze",
+      "subtitle": "共15小题，每小题1分，满分15分",
+      "passage": "My 3-year-old daughter Heidi ran around the backyard, playful as usual. She noticed the large jar (罐子) of sun tea and sat on its closed cover — a perfect little seat. But the jar suddenly ____51____ into sharp pieces of glass.\nHeidi screamed (尖叫) with a deep cut on her leg, ____52____ pouring out. We rushed to the hospital. I tried to comfort her as she cried. After a long ____53____, Dr. Anderson appeared, calm and friendly. He told a silly joke as he examined the cut. ____54____, it was pretty deep but not serious. He made Heidi so relaxed that she ____55____ noticed when he stitched (缝合) the wound. After bandaging, he took out a medical glove and ____56____ it up like a balloon. Then he drew a chicken face ____57____ it. Heidi laughed and played with her new chicken toy for days ____58____ it finally lost its air.\nFast forward thirty years, we ____59____ the sun-tea accident at a holiday dinner. I described the broken glass, blood and wait. Heidi looked ____60____.\n\"Oh, Mom,\" she said, \"that's not what happened at all.\"\nShe shared her memory which was much more ____61____: a quick crash, a straight drive to the hospital, and kind Dr. Anderson with his funny chicken-head glove. She said she looked back happily on that day.\nI thought about Heidi's words for days. To her, it was a sweet visit to Grandpa Dr. Anderson instead of a bloody accident. I realized putting aside the hard parts was a ____62____ worth learning. The past is past. ____63____ do we go over the hard parts from time to time?\nNow I try to live in the moment and enjoy the good. Heidi taught me to always ____64____ on the bright side. And I am truly thankful to all the Dr. Andersons who are so good at what they do. Their kindness to children will not soon be ____65____.",
       "translation": [
         {
           "para": 1,
@@ -5226,244 +4780,670 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "sec-5",
-      "title": "第三部分 语言运用 · 第三节 阅读填空",
-      "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
-      "type": "fill",
-      "passage": [
-        "Language, (66) ______ special sign of human culture, has a long history going back to ancient times. Every dialect (方言) is special and shows the history, culture and living (67) ______ (habit) of local people. These dialects are changing little by little because they (68) ______ (influence) by geography, society and business. With global communication increasing, it becomes more important to understand and treasure different kinds of languages.",
-        "(69) ______ education technology improves greatly, it is still hard for many students to learn more words well. The difficulties include not only remembering new words but also knowing how (70) ______ (use) them correctly in daily talks and writing. Many people think rich vocabulary helps us communicate well and express our ideas (71) ______ (clear). An important way is to read lots of books, newspapers and short articles often. Keeping a positive attitude also makes a big difference. It helps students learn words in different situations and understand them much (72) ______ (good).",
-        "After all, words are not simple marks. They show our ideas, feelings and the world we live in. Every language carries special cultural meanings. Protecting different languages (73) ______ (be) also a way to keep traditional culture alive. However, plenty of ancient dialects (74) ______ (disappear) in recent years. As countries become more connected, more language expressions (75) ______ (continue) to spread from one to another in the coming years. We should love our own languages and respect different language cultures around the world."
       ],
       "questions": [
         {
-          "id": "66",
-          "stem": "Language, ______ special sign of human culture, has a long history ...",
-          "answer": "a",
-          "accept": [
-            "a"
+          "id": "51",
+          "stem": "第 51 空：But the jar suddenly ______ into sharp pieces of glass.",
+          "options": [
+            {
+              "key": "A",
+              "text": "fell"
+            },
+            {
+              "key": "B",
+              "text": "walked"
+            },
+            {
+              "key": "C",
+              "text": "broke"
+            },
+            {
+              "key": "D",
+              "text": "turned"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "冠词 · 不定冠词 a / an",
-          "analysis": "**① 句子结构**：主干是 Language ... has a long history（语言有着悠久的历史）；两个逗号之间的“______ special sign of human culture”是 Language 的同位语，说明语言是什么。空格位于名词短语 special sign 前，作限定词。\n**② 判断形式**：本空没有提示词，考虑冠词。sign（标志）是单数可数名词，前面必须有限定词；这里泛指“人类文化的一种特殊标志”，用不定冠词；紧跟的 special 以辅音音素 /s/ 开头，用 a 而不用 an。\n**③ 得出答案**：单数可数名词 + 泛指 + 后一个词以辅音音素开头 → a。\n**④ 代入验证**：Language, a special sign of human culture, has a long history going back to ancient times.（语言作为人类文化的一种特殊标志，有着可以追溯到远古时代的悠久历史。）\n**结论**：官方答案：a。",
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · break into pieces",
+          "analysis": "**① 语境**：3 岁的 Heidi 坐在装日晒茶的大玻璃罐的盖子上，结果罐子突然出事，下一段她腿上被划了一道很深的口子。\n**② 空格要求**：空格是谓语动词（一般过去时），要与 into sharp pieces of glass（成为锋利的玻璃碎片）搭配。break into pieces 是固定搭配“碎成碎片”；后文“I described the broken glass”中的 broken 正是 break 的过去分词，前后呼应。\n**③ 逐项辨析**：A. fell 掉落、跌倒——罐子是被 Heidi 坐碎的，原文没有它从高处掉下来的情节；B. walked 走——罐子不会走，不合逻辑；C. broke 破碎——与 into pieces 构成 break into pieces，且有后文 broken glass 呼应；D. turned 转变——turn into 表示“变成”，侧重性质或形态的转变，不用来描写玻璃突然碎裂。只有 C 符合。\n**④ 代入验证**：But the jar suddenly broke into sharp pieces of glass.（可是罐子突然碎成了一块块锋利的玻璃碎片。）\n**结论**：填 broke（break into pieces 碎成碎片）。官方答案：C。",
           "handout": {
-            "core": "单数可数名词泛指 → a / an；看后一个词的首音素决定用 a 还是 an。",
-            "trap": "不要因为 special 以字母 s 开头就犹豫，关键是读音：/ˈspeʃl/ 以辅音开头，用 a。",
+            "core": "break into (sharp) pieces 碎成碎片；后文 broken glass 呼应。",
+            "trap": "D 项 turn into 表示“逐渐变成”，与 suddenly 和“碎裂”的情境不符。",
             "vocab": [
-              "sign n. 标志",
-              "human culture 人类文化"
+              "jar n. 罐子",
+              "break into pieces 碎成碎片",
+              "sharp adj. 锋利的"
             ]
+          },
+          "stemZh": "第 51 空：可是罐子突然______成了一块块锋利的玻璃碎片。",
+          "optionsZh": {
+            "A": "落下；摔倒（fall 的过去式）",
+            "B": "走（walk 的过去式）",
+            "C": "破碎；打破（break 的过去式）",
+            "D": "转动；变成（turn 的过去式）"
           }
         },
         {
-          "id": "67",
-          "stem": "... shows the history, culture and living ______ (habit) of local people.",
-          "answer": "habits",
-          "accept": [
-            "habits"
+          "id": "52",
+          "stem": "第 52 空：Heidi screamed with a deep cut on her leg, ______ pouring out.",
+          "options": [
+            {
+              "key": "A",
+              "text": "water"
+            },
+            {
+              "key": "B",
+              "text": "blood"
+            },
+            {
+              "key": "C",
+              "text": "smoke"
+            },
+            {
+              "key": "D",
+              "text": "anger"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "名词 · 可数名词复数",
-          "analysis": "**① 句子结构**：主干是 Every dialect is special and shows ...；空格与 living 构成名词短语，和 the history、culture 并列，作 shows 的宾语。\n**② 判断形式**：所给词 habit（习惯）是可数名词；of local people（当地人的）生活习惯不止一种，要用复数。living habits 是常见搭配“生活习惯”。\n**③ 得出答案**：habit → habits（可数名词复数，直接加 -s）。\n**④ 代入验证**：Every dialect is special and shows the history, culture and living habits of local people.（每一种方言都很特别，体现了当地人的历史、文化和生活习惯。）\n**结论**：官方答案：habits。",
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · 上下文复现",
+          "analysis": "**① 语境**：罐子碎了，Heidi 尖叫起来，她的腿上有一道很深的伤口。\n**② 空格要求**：空格是名词，与后面的 pouring out（往外涌）构成“名词 + 现在分词”的独立主格结构（不带 with），表示伴随情况；前面的 with a deep cut on her leg 是“with + 名词 + 介词短语”的复合结构。由 a deep cut（很深的伤口）可知往外涌的是血。后文“I described the broken glass, blood and wait”和“a bloody accident”都复现了 blood。\n**③ 逐项辨析**：A. water 水——伤口不会涌出水；B. blood 血——与 deep cut 对应，且后文两次复现；C. smoke 烟——与受伤无关；D. anger 愤怒——抽象名词，不能从伤口里“涌出”。只有 B 符合。\n**④ 代入验证**：Heidi screamed with a deep cut on her leg, blood pouring out.（Heidi 尖叫起来，她的腿上划了一道很深的口子，鲜血直往外涌。）\n**结论**：填 blood（血）。官方答案：B。",
           "handout": {
-            "core": "living habits 生活习惯（复数）。",
-            "trap": "名词填空先判断可数还是不可数，再判断单复数。",
+            "core": "a deep cut → blood pouring out；后文 blood、bloody 两次复现。",
+            "trap": "D 项 anger（愤怒）不能 pour out，而且与小孩受伤的情境不符。",
             "vocab": [
-              "dialect n. 方言",
-              "living habits 生活习惯"
+              "cut n. 伤口",
+              "pour out 涌出",
+              "bloody adj. 流血的"
             ]
+          },
+          "stemZh": "第 52 空：Heidi 尖叫起来，她的腿上划了一道很深的口子，______直往外涌。",
+          "optionsZh": {
+            "A": "水",
+            "B": "血",
+            "C": "烟",
+            "D": "愤怒；怒气"
           }
         },
         {
-          "id": "68",
-          "stem": "These dialects are changing little by little because they ______ (influence) by geography, society and business.",
-          "answer": "are influenced",
-          "accept": [
-            "are influenced"
+          "id": "53",
+          "stem": "第 53 空：After a long ______, Dr. Anderson appeared, calm and friendly.",
+          "options": [
+            {
+              "key": "A",
+              "text": "rest"
+            },
+            {
+              "key": "B",
+              "text": "talk"
+            },
+            {
+              "key": "C",
+              "text": "wait"
+            },
+            {
+              "key": "D",
+              "text": "visit"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "动词 · 一般现在时的被动语态",
-          "analysis": "**① 句子结构**：because 引导原因状语从句，从句主语 they 指代 These dialects（这些方言），空格作从句的谓语。\n**② 判断形式**：语态——方言是“被”地理、社会和商业影响的，空后有 by 引出动作的执行者，用被动语态 be + 过去分词；时态——这是对原因的一般性陈述，用一般现在时；人称——主语 they 是复数，be 动词用 are。\n**③ 得出答案**：influence → 过去分词 influenced → 一般现在时被动语态 are influenced。\n**④ 代入验证**：These dialects are changing little by little because they are influenced by geography, society and business.（这些方言正在一点点地发生变化，因为它们受到地理、社会和商业的影响。）\n**结论**：官方答案：are influenced。",
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · 上下文复现",
+          "analysis": "**① 语境**：一家人急忙赶到医院，Heidi 一直在哭，作者在安慰她；经过很长时间的“……”之后，Anderson 医生才出现。\n**② 空格要求**：a long 后面接名词，After a long ______ 表示医生出现之前经历的一段过程。后文作者回忆时说“I described the broken glass, blood and wait.”，wait 原词复现，是最直接的线索。\n**③ 逐项辨析**：A. rest 休息——孩子在流血、哭闹，不可能是“休息”；B. talk 谈话——上文没有任何交谈的内容；C. wait 等待——在急诊等医生，且后文原词复现；D. visit 拜访——急忙赶去医院看急诊不是“拜访”。只有 C 符合。\n**④ 代入验证**：After a long wait, Dr. Anderson appeared, calm and friendly.（漫长的等待之后，Anderson 医生出现了，他沉着冷静，和蔼可亲。）\n**结论**：填 wait（等待）。官方答案：C。",
           "handout": {
-            "core": "主语是动作承受者 + by → 被动语态 be done。",
-            "trap": "被动语态的 be 要与主语（they，复数）保持一致，用 are 不用 is。",
+            "core": "After a long wait 经过漫长的等待；后文 blood and wait 复现。",
+            "trap": "完形填空要善用后文复现：作者回忆的三个细节就是 51、52、53 三空的答案。",
             "vocab": [
-              "influence v. 影响",
-              "little by little 逐渐地",
-              "geography n. 地理"
+              "after a long wait 等了很久之后",
+              "appear v. 出现",
+              "calm adj. 冷静的"
             ]
+          },
+          "stemZh": "第 53 空：漫长的______之后，Anderson 医生出现了，他沉着冷静，和蔼可亲。",
+          "optionsZh": {
+            "A": "休息",
+            "B": "谈话；交谈",
+            "C": "等待",
+            "D": "拜访；参观"
           }
         },
         {
-          "id": "69",
-          "stem": "______ education technology improves greatly, it is still hard for many students to learn more words well.",
-          "answer": "Although",
-          "accept": [
-            "Although",
-            "Though"
+          "id": "54",
+          "stem": "第 54 空：______, it was pretty deep but not serious.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exactly"
+            },
+            {
+              "key": "B",
+              "text": "Certainly"
+            },
+            {
+              "key": "C",
+              "text": "Gradually"
+            },
+            {
+              "key": "D",
+              "text": "Luckily"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "连词 · 让步状语从句",
-          "analysis": "**① 句子结构**：逗号前“______ education technology improves greatly”是从句，逗号后“it is still hard for many students to learn more words well”是主句；空格是引导从句的连词。\n**② 判断形式**：前句“教育技术大大进步”，后句“很多学生仍然很难学好更多单词”，意思相反却同时成立，是让步关系（尽管……仍然……）；主句中的 still 是让步的提示词。空格在句首，首字母要大写。\n**③ 得出答案**：表示让步的连词 → Although / Though（尽管）。注意 although / though 不能再和 but 连用，本句主句前没有 but，正好符合。\n**④ 代入验证**：Although education technology improves greatly, it is still hard for many students to learn more words well.（尽管教育技术有了很大的进步，但对许多学生来说，学好更多的单词仍然很难。）\n**结论**：官方答案：Although / Though。",
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "副词辨析 · 语境态度",
+          "analysis": "**① 语境**：医生一边讲笑话一边检查伤口，检查结果是伤口“pretty deep but not serious”（挺深但不严重）。\n**② 空格要求**：句首副词，修饰整个句子，表达作者对检查结果的态度。孩子受伤、全家慌忙赶到医院，得知“不严重”时作者的心情是庆幸。\n**③ 逐项辨析**：A. Exactly 确切地；正是——不表达态度；B. Certainly 当然；无疑——“当然不严重”与前文全家慌忙赶往医院的紧张不符；C. Gradually 逐渐地——表示变化过程，检查结果谈不上“逐渐”；D. Luckily 幸运的是——表达庆幸，与 not serious 相符。只有 D 符合。\n**④ 代入验证**：Luckily, it was pretty deep but not serious.（幸运的是，伤口虽然挺深，但并不严重。）\n**结论**：填 Luckily（幸运的是）。官方答案：D。",
           "handout": {
-            "core": "让步关系 + 主句 still → Although / Though。",
-            "trap": "although 与 but 不能同时出现在一个句子里；句首单词首字母大写。",
+            "core": "not serious → 庆幸 → Luckily。",
+            "trap": "B 项 Certainly 语气生硬，也不符合作者的心情。",
             "vocab": [
-              "although conj. 尽管",
-              "education technology 教育技术",
-              "improve v. 提高"
+              "luckily adv. 幸运地",
+              "pretty adv. 相当",
+              "serious adj. 严重的"
             ]
+          },
+          "stemZh": "第 54 空：______，伤口虽然挺深，但并不严重。",
+          "optionsZh": {
+            "A": "确切地；正是",
+            "B": "当然；肯定",
+            "C": "逐渐地",
+            "D": "幸运地；幸好"
           }
         },
         {
-          "id": "70",
-          "stem": "... knowing how ______ (use) them correctly in daily talks and writing.",
-          "answer": "to use",
-          "accept": [
-            "to use"
+          "id": "55",
+          "stem": "第 55 空：He made Heidi so relaxed that she ______ noticed when he stitched the wound.",
+          "options": [
+            {
+              "key": "A",
+              "text": "even"
+            },
+            {
+              "key": "B",
+              "text": "only"
+            },
+            {
+              "key": "C",
+              "text": "almost"
+            },
+            {
+              "key": "D",
+              "text": "hardly"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "非谓语动词 · 疑问词 + 不定式",
-          "analysis": "**① 句子结构**：主干是 The difficulties include not only remembering new words but also knowing ...；空格在 knowing 之后，“how ______ them”整体作 knowing 的宾语。\n**② 判断形式**：句中已有谓语 include，空格不能再作谓语，要用非谓语动词；“疑问词 + 动词不定式”可以作宾语，how to do sth. 意为“如何做某事”。\n**③ 得出答案**：use → to use（how to use them 如何使用它们）。\n**④ 代入验证**：The difficulties include not only remembering new words but also knowing how to use them correctly in daily talks and writing.（这些困难不仅包括记住新单词，还包括知道如何在日常交谈和写作中正确地使用它们。）\n**结论**：官方答案：to use。",
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "副词辨析 · so ... that ... 结果",
+          "analysis": "**① 语境**：医生讲笑话让 Heidi 非常放松，然后给她的伤口缝针。\n**② 空格要求**：so ... that ... 结构，that 后面是“非常放松”带来的结果；空格是修饰 noticed 的副词。放松到极点的结果应是“几乎没察觉到缝针”，需要一个表示否定意义的副词。\n**③ 逐项辨析**：A. even 甚至——“甚至注意到了缝针”不是放松的结果；B. only 只——“只注意到”语义不通；C. almost 几乎——almost noticed（差点注意到）说法别扭，也不能突出放松的效果；D. hardly 几乎不——hardly noticed（几乎没注意到）正是放松的结果。只有 D 符合。\n**④ 代入验证**：He made Heidi so relaxed that she hardly noticed when he stitched the wound.（他让 Heidi 放松极了，以至于他给伤口缝针时，她几乎都没有察觉。）\n**结论**：填 hardly（几乎不）。官方答案：D。",
           "handout": {
-            "core": "know how to do sth. 知道怎样做某事。",
-            "trap": "不要漏掉 to，也不要写成 using。",
+            "core": "so relaxed that she hardly noticed 放松到几乎没察觉。",
+            "trap": "hardly 本身表示否定（几乎不），不要误以为是“努力地”。",
             "vocab": [
-              "correctly adv. 正确地",
-              "daily talks 日常交谈"
+              "hardly adv. 几乎不",
+              "stitch v. 缝合",
+              "wound n. 伤口"
             ]
+          },
+          "stemZh": "第 55 空：他让 Heidi 放松极了，以至于他给伤口缝针时，她______注意到。",
+          "optionsZh": {
+            "A": "甚至",
+            "B": "只；仅仅",
+            "C": "几乎；差不多",
+            "D": "几乎不"
           }
         },
         {
-          "id": "71",
-          "stem": "... helps us communicate well and express our ideas ______ (clear).",
-          "answer": "clearly",
-          "accept": [
-            "clearly"
+          "id": "56",
+          "stem": "第 56 空：he took out a medical glove and ______ it up like a balloon.",
+          "options": [
+            {
+              "key": "A",
+              "text": "blew"
+            },
+            {
+              "key": "B",
+              "text": "grew"
+            },
+            {
+              "key": "C",
+              "text": "put"
+            },
+            {
+              "key": "D",
+              "text": "hung"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "词性转换 · 形容词变副词",
-          "analysis": "**① 句子结构**：think 后面是省略了 that 的宾语从句 rich vocabulary helps us communicate well and express our ideas ______；空格在动词短语 express our ideas 之后，作状语。\n**② 判断形式**：修饰动词 express（表达）要用副词，说明“怎样表达”；与前面并列的 communicate well 中的副词 well 结构一致。\n**③ 得出答案**：clear（形容词）→ clearly（副词，加 -ly）。\n**④ 代入验证**：Many people think rich vocabulary helps us communicate well and express our ideas clearly.（许多人认为，丰富的词汇量能帮助我们顺畅地交流，并清楚地表达自己的想法。）\n**结论**：官方答案：clearly。",
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · blow up",
+          "analysis": "**① 语境**：包扎好伤口后，医生拿出一只医用手套，像对待气球一样处理它，然后在上面画了一张鸡脸，Heidi 把它当玩具玩了好几天。\n**② 空格要求**：空格是能与 up 搭配的动词（过去式），且要符合 like a balloon（像气球一样）。blow up 意为“吹胀、充气”；后文“it finally lost its air”（它最后漏光了气）说明手套里被吹进了空气。\n**③ 逐项辨析**：A. blew——blow up 吹胀，与 like a balloon、lost its air 呼应；B. grew——grow up 长大，手套不会长大；C. put——put up 张贴、举起，不能让手套鼓起来；D. hung——hang up 挂起、挂断电话，与气球无关。只有 A 符合。\n**④ 代入验证**：After bandaging, he took out a medical glove and blew it up like a balloon.（包扎好之后，他拿出一只医用手套，把它像气球一样吹了起来。）\n**结论**：填 blew（blow up 吹胀）。官方答案：A。",
           "handout": {
-            "core": "修饰动词用副词：express ... clearly。",
-            "trap": "不要因为前面有名词 ideas 就填形容词 clear。",
+            "core": "blow ... up like a balloon；后文 lost its air 呼应。",
+            "trap": "注意 blow 的过去式是不规则的 blew。",
             "vocab": [
-              "express v. 表达",
-              "communicate v. 交流",
-              "vocabulary n. 词汇"
+              "blow up 吹胀",
+              "balloon n. 气球",
+              "medical glove 医用手套"
             ]
+          },
+          "stemZh": "第 56 空：他拿出一只医用手套，把它像气球一样______了起来。",
+          "optionsZh": {
+            "A": "吹（blow 的过去式）",
+            "B": "生长；种植（grow 的过去式）",
+            "C": "放；摆（put 的过去式）",
+            "D": "悬挂（hang 的过去式）"
           }
         },
         {
-          "id": "72",
-          "stem": "It helps students ... understand them much ______ (good).",
-          "answer": "better",
-          "accept": [
-            "better"
+          "id": "57",
+          "stem": "第 57 空：Then he drew a chicken face ______ it.",
+          "options": [
+            {
+              "key": "A",
+              "text": "in"
+            },
+            {
+              "key": "B",
+              "text": "for"
+            },
+            {
+              "key": "C",
+              "text": "on"
+            },
+            {
+              "key": "D",
+              "text": "to"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "形容词与副词 · 比较级",
-          "analysis": "**① 句子结构**：主干是 It helps students learn words ... and understand them much ______；空格在 understand them 之后，修饰动词 understand，作状语。\n**② 判断形式**：修饰动词要用副词，good 对应的副词是 well；空前的 much 用来修饰比较级（much + 比较级 =“……得多”），所以要用比较级。\n**③ 得出答案**：good → 副词 well → 比较级 better（good 和 well 的比较级都是不规则的 better）。\n**④ 代入验证**：It helps students learn words in different situations and understand them much better.（它能帮助学生在不同的情境中学习单词，并且把它们理解得透彻得多。）\n**结论**：官方答案：better。",
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "介词辨析 · 在表面画",
+          "analysis": "**① 语境**：医生把手套吹成气球后，在它上面画了一张小鸡的脸，后文称之为“funny chicken-head glove”（滑稽的鸡头手套）。\n**② 空格要求**：介词，表示“在（手套）表面”画画。在物体表面画画、写字用介词 on：draw sth. on sth.。\n**③ 逐项辨析**：A. in 在……里面——鸡脸画在手套外表面，不是里面；B. for 为了——draw ... for it 意为“为它画”，不表示位置；C. on 在……表面——draw ... on it 在它上面画；D. to 向、到——不与 draw 搭配表示位置。只有 C 符合。\n**④ 代入验证**：Then he drew a chicken face on it.（接着，他在上面画了一张小鸡的脸。）\n**结论**：填 on（在……表面）。官方答案：C。",
           "handout": {
-            "core": "much / even / far / a little + 比较级。",
-            "trap": "good / well 的比较级是不规则的 better，不能写成 gooder。",
+            "core": "draw sth. on sth. 在……上画……",
+            "trap": "画在物体表面用 on，不用 in。",
             "vocab": [
-              "situation n. 情况；情境",
-              "make a big difference 有很大影响"
+              "draw v. 画",
+              "chicken-head 鸡头形的"
             ]
+          },
+          "stemZh": "第 57 空：接着，他______它画了一张小鸡的脸。",
+          "optionsZh": {
+            "A": "在……里面",
+            "B": "为；给",
+            "C": "在……上面",
+            "D": "到；向"
           }
         },
         {
-          "id": "73",
-          "stem": "Protecting different languages ______ (be) also a way to keep traditional culture alive.",
-          "answer": "is",
-          "accept": [
-            "is"
+          "id": "58",
+          "stem": "第 58 空：Heidi ... played with her new chicken toy for days ______ it finally lost its air.",
+          "options": [
+            {
+              "key": "A",
+              "text": "after"
+            },
+            {
+              "key": "B",
+              "text": "until"
+            },
+            {
+              "key": "C",
+              "text": "when"
+            },
+            {
+              "key": "D",
+              "text": "unless"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "主谓一致 · 动名词短语作主语",
-          "analysis": "**① 句子结构**：主语是动名词短语 Protecting different languages，空格是谓语动词，a way to keep traditional culture alive 是表语。\n**② 判断形式**：动名词（短语）作主语，谓语动词用单数（languages 只是 protecting 的宾语，不要被它误导）；本句陈述一般事实，用一般现在时。\n**③ 得出答案**：be → 一般现在时、第三人称单数 → is。\n**④ 代入验证**：Protecting different languages is also a way to keep traditional culture alive.（保护不同的语言也是让传统文化延续下去的一种方式。）\n**结论**：官方答案：is。",
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "连词辨析 · until",
+          "analysis": "**① 语境**：Heidi 很喜欢这个小鸡玩具，一连玩了好几天，最后手套漏光了气。\n**② 空格要求**：连词，连接“玩了好几天”和“最后漏光了气”。for days 是一段持续的时间，finally 表示终点，需要“一直……直到……”的关系。\n**③ 逐项辨析**：A. after 在……之后——“漏气之后玩了好几天”与事实相反；B. until 直到——持续性动作 played ... for days 一直延续到 it finally lost its air；C. when 当……时——只表示时间点，体现不出“一直玩到”；D. unless 除非——表示条件，语义不通。只有 B 符合。\n**④ 代入验证**：Heidi laughed and played with her new chicken toy for days until it finally lost its air.（Heidi 笑了起来，一连好几天都在玩她的新小鸡玩具，直到它最后漏光了气。）\n**结论**：填 until（直到）。官方答案：B。",
           "handout": {
-            "core": "动名词（短语）作主语 → 谓语用单数。",
-            "trap": "不要被紧挨着的复数名词 languages 干扰而误填 are。",
+            "core": "持续性动作 + until + 终止的时间点（finally lost its air）。",
+            "trap": "D 项 unless 表示条件“除非”，不表示时间。",
             "vocab": [
-              "protect v. 保护",
-              "keep ... alive 使……延续下去",
-              "traditional adj. 传统的"
+              "until conj. 直到",
+              "lose its air 漏气",
+              "finally adv. 最终"
             ]
+          },
+          "stemZh": "第 58 空：Heidi……一连好几天都在玩她的新小鸡玩具，______它最后漏光了气。",
+          "optionsZh": {
+            "A": "在……之后",
+            "B": "直到",
+            "C": "当……时",
+            "D": "除非"
           }
         },
         {
-          "id": "74",
-          "stem": "However, plenty of ancient dialects ______ (disappear) in recent years.",
-          "answer": "have disappeared",
-          "accept": [
-            "have disappeared"
+          "id": "59",
+          "stem": "第 59 空：Fast forward thirty years, we ______ the sun-tea accident at a holiday dinner.",
+          "options": [
+            {
+              "key": "A",
+              "text": "recalled"
+            },
+            {
+              "key": "B",
+              "text": "reached"
+            },
+            {
+              "key": "C",
+              "text": "realized"
+            },
+            {
+              "key": "D",
+              "text": "repeated"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "动词时态 · 现在完成时",
-          "analysis": "**① 句子结构**：主语是 plenty of ancient dialects，空格是谓语动词，in recent years 是时间状语。\n**② 判断形式**：时态——in recent years（近年来）是现在完成时的标志，表示过去发生并对现在有影响；人称——主语是 plenty of + 复数名词 dialects，助动词用 have；语态——disappear 是不及物动词，没有被动语态。\n**③ 得出答案**：disappear → 过去分词 disappeared → have disappeared。\n**④ 代入验证**：However, plenty of ancient dialects have disappeared in recent years.（然而，近年来，许多古老的方言已经消失了。）\n**结论**：官方答案：have disappeared。",
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · 回忆往事",
+          "analysis": "**① 语境**：时间快进到三十年后的一次节日晚餐，接下来作者讲述当年的碎玻璃、鲜血和等待，Heidi 也说出了自己的记忆。\n**② 空格要求**：及物动词过去式，宾语是 the sun-tea accident（日晒茶罐事故）；后文两人各自讲述当年的经过，说明是在“回忆、谈起”那次事故。\n**③ 逐项辨析**：A. recalled 回忆起——三十年后在饭桌上回忆往事，并引出后文两人的讲述；B. reached 到达——“到达事故”说不通；C. realized 意识到——宾语一般是事实或道理，“意识到那次事故”不合语境；D. repeated 重复——“重复那次事故”意味着事故又发生一次，不合逻辑。只有 A 符合。\n**④ 代入验证**：Fast forward thirty years, we recalled the sun-tea accident at a holiday dinner.（时间快进到三十年后，在一次节日晚餐上，我们回忆起了那次日晒茶罐事故。）\n**结论**：填 recalled（回忆起）。官方答案：A。",
           "handout": {
-            "core": "in recent years / so far / since ... → 现在完成时。",
-            "trap": "plenty of + 可数名词复数时谓语用复数；disappear 不能用被动语态。",
+            "core": "thirty years later + 讲述往事 → recall。",
+            "trap": "D 项 repeated the accident 是“事故重演”，不是“重提往事”。",
             "vocab": [
-              "plenty of 大量的",
-              "ancient adj. 古老的",
-              "disappear v. 消失"
+              "recall v. 回忆",
+              "fast forward 快进",
+              "accident n. 事故"
             ]
+          },
+          "stemZh": "第 59 空：时间快进到三十年后，在一次节日晚餐上，我们______那次日晒茶罐事故。",
+          "optionsZh": {
+            "A": "回忆起（recall 的过去式）",
+            "B": "到达（reach 的过去式）",
+            "C": "意识到；实现（realize 的过去式）",
+            "D": "重复（repeat 的过去式）"
           }
         },
         {
-          "id": "75",
-          "stem": "... more language expressions ______ (continue) to spread from one to another in the coming years.",
-          "answer": "will continue",
-          "accept": [
-            "will continue",
-            "are going to continue"
+          "id": "60",
+          "stem": "第 60 空：I described the broken glass, blood and wait. Heidi looked ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "upset"
+            },
+            {
+              "key": "B",
+              "text": "afraid"
+            },
+            {
+              "key": "C",
+              "text": "surprised"
+            },
+            {
+              "key": "D",
+              "text": "interested"
+            }
           ],
-          "score": 1.5,
-          "knowledgePoint": "动词时态 · 一般将来时",
-          "analysis": "**① 句子结构**：As（随着）引导状语从句 As countries become more connected；主句主语是 more language expressions，空格是主句谓语，后面接 to spread（continue to do sth. 继续做某事）。\n**② 判断形式**：时间状语 in the coming years（在未来几年）表示将来，用一般将来时；will 后接动词原形（也可用 are going to continue）。不要受从句 become（一般现在时）的影响而填 continue。\n**③ 得出答案**：continue → will continue。\n**④ 代入验证**：As countries become more connected, more language expressions will continue to spread from one to another in the coming years.（随着各国之间的联系日益紧密，在未来几年里，将会有更多的语言表达在各国之间不断传播。）\n**结论**：官方答案：will continue。",
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · 人物反应",
+          "analysis": "**① 语境**：作者讲述了碎玻璃、鲜血和漫长的等待，Heidi 听后对妈妈说：“Oh, Mom ... that's not what happened at all.”（噢，妈妈……事情根本不是那样的。）\n**② 空格要求**：系动词 looked 后接形容词作表语，描写 Heidi 听到妈妈的版本时的表情；下文她说“根本不是那样”，说明妈妈的讲述完全出乎她的意料。\n**③ 逐项辨析**：A. upset 难过的——下文她说自己“looked back happily on that day”，并不难过；B. afraid 害怕的——三十年后回忆往事，没有害怕的理由；C. surprised 惊讶的——妈妈的版本和她的记忆完全不同，所以吃惊，与 not ... at all 对应；D. interested 感兴趣的——引不出后面对妈妈说法的否定。只有 C 符合。\n**④ 代入验证**：Heidi looked surprised.（Heidi 看起来很惊讶。）\n**结论**：填 surprised（惊讶的）。官方答案：C。",
           "handout": {
-            "core": "in the coming years / in the future → 一般将来时。",
-            "trap": "As countries become more connected 是时间/原因状语从句，用一般现在时，但主句仍用将来时。",
+            "core": "后文“that's not what happened at all” → 吃惊。",
+            "trap": "人物情绪要看后文的反应，而不是只看前文。",
             "vocab": [
-              "continue to do 继续做",
-              "spread v. 传播",
-              "expression n. 表达方式"
+              "surprised adj. 惊讶的",
+              "upset adj. 难过的",
+              "not ... at all 根本不"
             ]
+          },
+          "stemZh": "第 60 空：我讲述了碎玻璃、鲜血和那段等待。Heidi 看起来很______。",
+          "optionsZh": {
+            "A": "难过的；心烦的",
+            "B": "害怕的",
+            "C": "惊讶的",
+            "D": "感兴趣的"
+          }
+        },
+        {
+          "id": "61",
+          "stem": "第 61 空：She shared her memory which was much more ______: ...",
+          "options": [
+            {
+              "key": "A",
+              "text": "careful"
+            },
+            {
+              "key": "B",
+              "text": "painful"
+            },
+            {
+              "key": "C",
+              "text": "normal"
+            },
+            {
+              "key": "D",
+              "text": "beautiful"
+            }
+          ],
+          "answer": "D",
+          "score": 1,
+          "knowledgePoint": "形容词辨析 · 对比与概括",
+          "analysis": "**① 语境**：Heidi 讲出了自己的记忆：“a quick crash, a straight drive to the hospital, and kind Dr. Anderson with his funny chicken-head glove”（短促的一声碎响、一路直奔医院、和蔼的 Anderson 医生和他那只滑稽的鸡头手套），并说“she looked back happily on that day”。\n**② 空格要求**：much more + 形容词，构成比较级，把 Heidi 的记忆与妈妈的记忆（碎玻璃、鲜血、漫长的等待）作对比；冒号后的内容就是对这个形容词的具体说明。\n**③ 逐项辨析**：A. careful 仔细的——Heidi 的记忆反而很简略（a quick crash），并不“更仔细”；B. painful 痛苦的——与 kind、funny、happily 相反；C. normal 普通的——概括不了“和蔼的医生、滑稽的手套、开心的回忆”；D. beautiful 美好的——与冒号后的温馨内容和 happily 一致。只有 D 符合。\n**④ 代入验证**：She shared her memory which was much more beautiful: ...（她讲出了自己的记忆，那段记忆要美好得多：……）\n**结论**：填 beautiful（美好的）。官方答案：D。",
+          "handout": {
+            "core": "冒号后的内容 + looked back happily → beautiful。",
+            "trap": "B 项 painful 是妈妈的记忆，不是 Heidi 的。",
+            "vocab": [
+              "memory n. 记忆",
+              "crash n. 碰撞声；撞击",
+              "look back on 回顾"
+            ]
+          },
+          "stemZh": "第 61 空：她讲出了自己的记忆，那段记忆要______得多：……",
+          "optionsZh": {
+            "A": "仔细的；小心的",
+            "B": "痛苦的",
+            "C": "正常的；普通的",
+            "D": "美好的；美丽的"
+          }
+        },
+        {
+          "id": "62",
+          "stem": "第 62 空：I realized putting aside the hard parts was a ______ worth learning.",
+          "options": [
+            {
+              "key": "A",
+              "text": "task"
+            },
+            {
+              "key": "B",
+              "text": "skill"
+            },
+            {
+              "key": "C",
+              "text": "secret"
+            },
+            {
+              "key": "D",
+              "text": "choice"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "名词辨析 · 主旨升华",
+          "analysis": "**① 语境**：作者把 Heidi 的话琢磨了好几天：在 Heidi 眼里，那是一次去看“Anderson 医生爷爷”的甜蜜经历，而不是血淋淋的事故。作者意识到，把艰难的部分放到一边是一种值得学习的“……”。\n**② 空格要求**：名词，被 worth learning（值得学习）修饰，指 putting aside the hard parts 这种能力；后文“Heidi taught me to always look on the bright side”中的 taught 也说明这是可以教、可以学的本领。\n**③ 逐项辨析**：A. task 任务——任务是要去“完成”的，不说“值得学习的任务”；B. skill 技能、本领——技能需要学习，与 worth learning、taught 都对应；C. secret 秘密——秘密是被“知道”的，不是学会的；D. choice 选择——选择是“做出”的，不是学来的。只有 B 符合。\n**④ 代入验证**：I realized putting aside the hard parts was a skill worth learning.（我意识到，把那些艰难的部分放到一边，是一项值得学习的本领。）\n**结论**：填 skill（本领）。官方答案：B。",
+          "handout": {
+            "core": "a skill worth learning 值得学习的技能。",
+            "trap": "worth learning 提示答案是“可以学会的东西”。",
+            "vocab": [
+              "put aside 把……放到一边",
+              "skill n. 技能",
+              "be worth doing 值得做"
+            ]
+          },
+          "stemZh": "第 62 空：我意识到，把那些艰难的部分放到一边，是值得学习的______。",
+          "optionsZh": {
+            "A": "任务",
+            "B": "技能；本领",
+            "C": "秘密；秘诀",
+            "D": "选择"
+          }
+        },
+        {
+          "id": "63",
+          "stem": "第 63 空：The past is past. ______ do we go over the hard parts from time to time?",
+          "options": [
+            {
+              "key": "A",
+              "text": "When"
+            },
+            {
+              "key": "B",
+              "text": "Why"
+            },
+            {
+              "key": "C",
+              "text": "How"
+            },
+            {
+              "key": "D",
+              "text": "Where"
+            }
+          ],
+          "answer": "B",
+          "score": 1,
+          "knowledgePoint": "疑问词辨析 · 反问句",
+          "analysis": "**① 语境**：作者感悟“The past is past.”（过去的就让它过去吧），后面紧接着一个问句。\n**② 空格要求**：疑问词引导问句，与前一句形成反问：既然过去了，“为什么”还要时不时地重温那些艰难的部分？反问句表示“没有必要这样做”，问的是原因。\n**③ 逐项辨析**：A. When 什么时候——问时间，接不上“过去的就过去了”；B. Why 为什么——“为什么还要……”表示没必要，与前句和下文“live in the moment”（活在当下）一致；C. How 怎样——问方式，不符；D. Where 在哪里——问地点，不符。只有 B 符合。\n**④ 代入验证**：Why do we go over the hard parts from time to time?（我们为什么还要时不时地去重温那些艰难的部分呢？）\n**结论**：填 Why，构成反问。官方答案：B。",
+          "handout": {
+            "core": "The past is past. + Why do we ...? 反问：何必重温？",
+            "trap": "反问句表达的是作者的观点，并不是真的在问时间或地点。",
+            "vocab": [
+              "go over 回顾；重温",
+              "from time to time 时不时地",
+              "the past is past 过去的就过去了"
+            ]
+          },
+          "stemZh": "第 63 空：过去的就让它过去吧。我们______要时不时地去重温那些艰难的部分呢？",
+          "optionsZh": {
+            "A": "什么时候",
+            "B": "为什么",
+            "C": "怎样；如何",
+            "D": "在哪里"
+          }
+        },
+        {
+          "id": "64",
+          "stem": "第 64 空：Heidi taught me to always ______ on the bright side.",
+          "options": [
+            {
+              "key": "A",
+              "text": "look"
+            },
+            {
+              "key": "B",
+              "text": "call"
+            },
+            {
+              "key": "C",
+              "text": "depend"
+            },
+            {
+              "key": "D",
+              "text": "reflect"
+            }
+          ],
+          "answer": "A",
+          "score": 1,
+          "knowledgePoint": "动词短语 · look on the bright side",
+          "analysis": "**① 语境**：作者说自己现在努力“live in the moment and enjoy the good”（活在当下，享受美好），这是从 Heidi 身上学到的。\n**② 空格要求**：动词要与 on the bright side 搭配。look on the bright side 是固定短语，意为“看到事情光明的一面，乐观对待”，与 enjoy the good 意思一致。\n**③ 逐项辨析**：A. look——look on the bright side 看到好的一面；B. call——call on 拜访；号召，不与 the bright side 搭配；C. depend——depend on 依靠，“依靠光明的一面”说不通；D. reflect——reflect on 反思，“反思光明的一面”与语境不符。只有 A 符合。\n**④ 代入验证**：Heidi taught me to always look on the bright side.（Heidi 教会我要永远看到事情光明的一面。）\n**结论**：填 look（look on the bright side）。官方答案：A。",
+          "handout": {
+            "core": "look on the bright side 往好处看；乐观面对。",
+            "trap": "固定搭配题要整体记忆，不能只看介词 on。",
+            "vocab": [
+              "look on the bright side 看到光明的一面",
+              "live in the moment 活在当下"
+            ]
+          },
+          "stemZh": "第 64 空：Heidi 教会我要始终______光明的一面。",
+          "optionsZh": {
+            "A": "看",
+            "B": "打电话；叫；称呼",
+            "C": "依靠；取决于",
+            "D": "反思；反映"
+          }
+        },
+        {
+          "id": "65",
+          "stem": "第 65 空：Their kindness to children will not soon be ______.",
+          "options": [
+            {
+              "key": "A",
+              "text": "valued"
+            },
+            {
+              "key": "B",
+              "text": "regretted"
+            },
+            {
+              "key": "C",
+              "text": "forgotten"
+            },
+            {
+              "key": "D",
+              "text": "understood"
+            }
+          ],
+          "answer": "C",
+          "score": 1,
+          "knowledgePoint": "动词辨析 · 被动语态与主旨呼应",
+          "analysis": "**① 语境**：结尾作者感谢所有像 Anderson 医生那样精通本职工作的人，说他们对孩子的善意不会很快被“……”。全文中，三十年后 Heidi 依然记得医生和鸡头手套。\n**② 空格要求**：will not soon be + 过去分词，是一般将来时的被动语态；与 not soon 连用，要表达“会被长久记住”的积极含义，呼应作者的感激之情和 Heidi 三十年后仍记得医生的事实。\n**③ 逐项辨析**：A. valued 被重视——not soon be valued（不会很快被重视）是消极含义，与感谢的语气相反；B. regretted 被后悔——善意不会让人后悔，语义不通；C. forgotten 被遗忘——not soon be forgotten（不会很快被遗忘），正如 Heidi 三十年后还记得医生；D. understood 被理解——not soon be understood（不会很快被理解）同样是消极含义，与上文不符。只有 C 符合。\n**④ 代入验证**：Their kindness to children will not soon be forgotten.（他们对孩子们的善意，不会很快被人遗忘。）\n**结论**：填 forgotten（被遗忘）。官方答案：C。",
+          "handout": {
+            "core": "will not soon be forgotten 不会很快被遗忘；呼应 Heidi 三十年后的记忆。",
+            "trap": "not soon be forgotten 是双重否定式的肯定：会被长久记住。",
+            "vocab": [
+              "kindness n. 善意",
+              "forget v. 忘记（forgot, forgotten）",
+              "be good at 擅长"
+            ]
+          },
+          "stemZh": "第 65 空：他们对孩子们的善意，不会很快被______。",
+          "optionsZh": {
+            "A": "重视；珍视（value 的过去分词）",
+            "B": "后悔（regret 的过去分词）",
+            "C": "忘记（forget 的过去分词）",
+            "D": "理解（understand 的过去分词）"
           }
         }
       ],
       "handout": {
-        "title": "阅读填空《方言、词汇与语言文化》· 十空语法考点总结",
+        "title": "完形填空《Heidi 的玻璃罐往事》· 记叙文复现与情感线讲义",
         "corePoints": [
-          "冠词（66）：单数可数名词泛指用 a / an，看后一个词的首音素。",
-          "名词（67）：可数名词表示泛指的多个时用复数，living habits。",
-          "动词（68 / 73 / 74 / 75）：先判断主动还是被动，再看时间状语定时态（in recent years → 现在完成时；in the coming years → 将来时），最后检查主谓一致（动名词作主语用单数）。",
-          "连词（69）：前后是让步关系用 Although / Though，句首首字母大写。",
-          "非谓语（70）：疑问词 + 不定式，how to use。",
-          "词性转换（71 / 72）：修饰动词用副词 clearly；much + 比较级 better。"
+          "故事线：意外（玻璃罐碎裂、受伤）→ 就医（漫长等待、医生幽默、鸡头手套）→ 三十年后（妈妈的记忆 vs. Heidi 的记忆）→ 感悟（放下艰难的部分，往好处看）。",
+          "原词复现：作者回忆的“the broken glass, blood and wait”分别对应 51 broke、52 blood、53 wait；后文 lost its air 对应 56 blew。",
+          "固定搭配：break into pieces、blow up、draw ... on、look on the bright side、be worth doing。",
+          "情感线：妈妈的记忆（painful）↔ Heidi 的记忆（beautiful），结尾升华为“乐观是一种值得学习的技能”。"
         ],
         "vocabulary": [
-          "dialect 方言",
-          "living habits 生活习惯",
-          "be influenced by 受……影响",
-          "little by little 逐渐地",
-          "treasure 珍惜",
-          "although 尽管",
-          "vocabulary 词汇",
-          "make a big difference 有很大影响",
-          "keep ... alive 使……延续下去",
-          "plenty of 大量的",
-          "in recent years 近年来",
-          "in the coming years 在未来几年"
+          "jar 罐子",
+          "break into pieces 碎成碎片",
+          "pour out 涌出",
+          "after a long wait 等了很久之后",
+          "luckily 幸运地",
+          "hardly 几乎不",
+          "stitch 缝合",
+          "blow up 吹胀",
+          "recall 回忆",
+          "look back on 回顾",
+          "put aside 放到一边",
+          "go over 重温",
+          "look on the bright side 往好处看",
+          "live in the moment 活在当下"
         ],
-        "tips": "做完后把答案放回原句通读一遍，重点检查三点：主谓一致、时态与时间状语是否匹配、句首单词是否大写。"
-      },
+        "tips": "完形填空先通读全文把握情感线；遇到拿不准的空，到后文找原词或同义词复现。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "第三部分 语言运用 · 第三节 阅读填空",
+      "type": "fill",
+      "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
+      "passage": "Language, ____66____ special sign of human culture, has a long history going back to ancient times. Every dialect (方言) is special and shows the history, culture and living ____67____ (habit) of local people. These dialects are changing little by little because they ____68____ (influence) by geography, society and business. With global communication increasing, it becomes more important to understand and treasure different kinds of languages.\n____69____ education technology improves greatly, it is still hard for many students to learn more words well. The difficulties include not only remembering new words but also knowing how ____70____ (use) them correctly in daily talks and writing. Many people think rich vocabulary helps us communicate well and express our ideas ____71____ (clear). An important way is to read lots of books, newspapers and short articles often. Keeping a positive attitude also makes a big difference. It helps students learn words in different situations and understand them much ____72____ (good).\nAfter all, words are not simple marks. They show our ideas, feelings and the world we live in. Every language carries special cultural meanings. Protecting different languages ____73____ (be) also a way to keep traditional culture alive. However, plenty of ancient dialects ____74____ (disappear) in recent years. As countries become more connected, more language expressions ____75____ (continue) to spread from one to another in the coming years. We should love our own languages and respect different language cultures around the world.",
       "translation": [
         {
           "para": 1,
@@ -5849,13 +5829,239 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ]
+      ],
+      "questions": [
+        {
+          "id": "66",
+          "stem": "Language, ______ special sign of human culture, has a long history ...",
+          "answer": "a",
+          "accept": [
+            "a"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "冠词 · 不定冠词 a / an",
+          "analysis": "**① 句子结构**：主干是 Language ... has a long history（语言有着悠久的历史）；两个逗号之间的“______ special sign of human culture”是 Language 的同位语，说明语言是什么。空格位于名词短语 special sign 前，作限定词。\n**② 判断形式**：本空没有提示词，考虑冠词。sign（标志）是单数可数名词，前面必须有限定词；这里泛指“人类文化的一种特殊标志”，用不定冠词；紧跟的 special 以辅音音素 /s/ 开头，用 a 而不用 an。\n**③ 得出答案**：单数可数名词 + 泛指 + 后一个词以辅音音素开头 → a。\n**④ 代入验证**：Language, a special sign of human culture, has a long history going back to ancient times.（语言作为人类文化的一种特殊标志，有着可以追溯到远古时代的悠久历史。）\n**结论**：官方答案：a。",
+          "handout": {
+            "core": "单数可数名词泛指 → a / an；看后一个词的首音素决定用 a 还是 an。",
+            "trap": "不要因为 special 以字母 s 开头就犹豫，关键是读音：/ˈspeʃl/ 以辅音开头，用 a。",
+            "vocab": [
+              "sign n. 标志",
+              "human culture 人类文化"
+            ]
+          }
+        },
+        {
+          "id": "67",
+          "stem": "... shows the history, culture and living ______ (habit) of local people.",
+          "answer": "habits",
+          "accept": [
+            "habits"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "名词 · 可数名词复数",
+          "analysis": "**① 句子结构**：主干是 Every dialect is special and shows ...；空格与 living 构成名词短语，和 the history、culture 并列，作 shows 的宾语。\n**② 判断形式**：所给词 habit（习惯）是可数名词；of local people（当地人的）生活习惯不止一种，要用复数。living habits 是常见搭配“生活习惯”。\n**③ 得出答案**：habit → habits（可数名词复数，直接加 -s）。\n**④ 代入验证**：Every dialect is special and shows the history, culture and living habits of local people.（每一种方言都很特别，体现了当地人的历史、文化和生活习惯。）\n**结论**：官方答案：habits。",
+          "handout": {
+            "core": "living habits 生活习惯（复数）。",
+            "trap": "名词填空先判断可数还是不可数，再判断单复数。",
+            "vocab": [
+              "dialect n. 方言",
+              "living habits 生活习惯"
+            ]
+          }
+        },
+        {
+          "id": "68",
+          "stem": "These dialects are changing little by little because they ______ (influence) by geography, society and business.",
+          "answer": "are influenced",
+          "accept": [
+            "are influenced"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "动词 · 一般现在时的被动语态",
+          "analysis": "**① 句子结构**：because 引导原因状语从句，从句主语 they 指代 These dialects（这些方言），空格作从句的谓语。\n**② 判断形式**：语态——方言是“被”地理、社会和商业影响的，空后有 by 引出动作的执行者，用被动语态 be + 过去分词；时态——这是对原因的一般性陈述，用一般现在时；人称——主语 they 是复数，be 动词用 are。\n**③ 得出答案**：influence → 过去分词 influenced → 一般现在时被动语态 are influenced。\n**④ 代入验证**：These dialects are changing little by little because they are influenced by geography, society and business.（这些方言正在一点点地发生变化，因为它们受到地理、社会和商业的影响。）\n**结论**：官方答案：are influenced。",
+          "handout": {
+            "core": "主语是动作承受者 + by → 被动语态 be done。",
+            "trap": "被动语态的 be 要与主语（they，复数）保持一致，用 are 不用 is。",
+            "vocab": [
+              "influence v. 影响",
+              "little by little 逐渐地",
+              "geography n. 地理"
+            ]
+          }
+        },
+        {
+          "id": "69",
+          "stem": "______ education technology improves greatly, it is still hard for many students to learn more words well.",
+          "answer": "Although",
+          "accept": [
+            "Although",
+            "Though"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "连词 · 让步状语从句",
+          "analysis": "**① 句子结构**：逗号前“______ education technology improves greatly”是从句，逗号后“it is still hard for many students to learn more words well”是主句；空格是引导从句的连词。\n**② 判断形式**：前句“教育技术大大进步”，后句“很多学生仍然很难学好更多单词”，意思相反却同时成立，是让步关系（尽管……仍然……）；主句中的 still 是让步的提示词。空格在句首，首字母要大写。\n**③ 得出答案**：表示让步的连词 → Although / Though（尽管）。注意 although / though 不能再和 but 连用，本句主句前没有 but，正好符合。\n**④ 代入验证**：Although education technology improves greatly, it is still hard for many students to learn more words well.（尽管教育技术有了很大的进步，但对许多学生来说，学好更多的单词仍然很难。）\n**结论**：官方答案：Although / Though。",
+          "handout": {
+            "core": "让步关系 + 主句 still → Although / Though。",
+            "trap": "although 与 but 不能同时出现在一个句子里；句首单词首字母大写。",
+            "vocab": [
+              "although conj. 尽管",
+              "education technology 教育技术",
+              "improve v. 提高"
+            ]
+          }
+        },
+        {
+          "id": "70",
+          "stem": "... knowing how ______ (use) them correctly in daily talks and writing.",
+          "answer": "to use",
+          "accept": [
+            "to use"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "非谓语动词 · 疑问词 + 不定式",
+          "analysis": "**① 句子结构**：主干是 The difficulties include not only remembering new words but also knowing ...；空格在 knowing 之后，“how ______ them”整体作 knowing 的宾语。\n**② 判断形式**：句中已有谓语 include，空格不能再作谓语，要用非谓语动词；“疑问词 + 动词不定式”可以作宾语，how to do sth. 意为“如何做某事”。\n**③ 得出答案**：use → to use（how to use them 如何使用它们）。\n**④ 代入验证**：The difficulties include not only remembering new words but also knowing how to use them correctly in daily talks and writing.（这些困难不仅包括记住新单词，还包括知道如何在日常交谈和写作中正确地使用它们。）\n**结论**：官方答案：to use。",
+          "handout": {
+            "core": "know how to do sth. 知道怎样做某事。",
+            "trap": "不要漏掉 to，也不要写成 using。",
+            "vocab": [
+              "correctly adv. 正确地",
+              "daily talks 日常交谈"
+            ]
+          }
+        },
+        {
+          "id": "71",
+          "stem": "... helps us communicate well and express our ideas ______ (clear).",
+          "answer": "clearly",
+          "accept": [
+            "clearly"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "词性转换 · 形容词变副词",
+          "analysis": "**① 句子结构**：think 后面是省略了 that 的宾语从句 rich vocabulary helps us communicate well and express our ideas ______；空格在动词短语 express our ideas 之后，作状语。\n**② 判断形式**：修饰动词 express（表达）要用副词，说明“怎样表达”；与前面并列的 communicate well 中的副词 well 结构一致。\n**③ 得出答案**：clear（形容词）→ clearly（副词，加 -ly）。\n**④ 代入验证**：Many people think rich vocabulary helps us communicate well and express our ideas clearly.（许多人认为，丰富的词汇量能帮助我们顺畅地交流，并清楚地表达自己的想法。）\n**结论**：官方答案：clearly。",
+          "handout": {
+            "core": "修饰动词用副词：express ... clearly。",
+            "trap": "不要因为前面有名词 ideas 就填形容词 clear。",
+            "vocab": [
+              "express v. 表达",
+              "communicate v. 交流",
+              "vocabulary n. 词汇"
+            ]
+          }
+        },
+        {
+          "id": "72",
+          "stem": "It helps students ... understand them much ______ (good).",
+          "answer": "better",
+          "accept": [
+            "better"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "形容词与副词 · 比较级",
+          "analysis": "**① 句子结构**：主干是 It helps students learn words ... and understand them much ______；空格在 understand them 之后，修饰动词 understand，作状语。\n**② 判断形式**：修饰动词要用副词，good 对应的副词是 well；空前的 much 用来修饰比较级（much + 比较级 =“……得多”），所以要用比较级。\n**③ 得出答案**：good → 副词 well → 比较级 better（good 和 well 的比较级都是不规则的 better）。\n**④ 代入验证**：It helps students learn words in different situations and understand them much better.（它能帮助学生在不同的情境中学习单词，并且把它们理解得透彻得多。）\n**结论**：官方答案：better。",
+          "handout": {
+            "core": "much / even / far / a little + 比较级。",
+            "trap": "good / well 的比较级是不规则的 better，不能写成 gooder。",
+            "vocab": [
+              "situation n. 情况；情境",
+              "make a big difference 有很大影响"
+            ]
+          }
+        },
+        {
+          "id": "73",
+          "stem": "Protecting different languages ______ (be) also a way to keep traditional culture alive.",
+          "answer": "is",
+          "accept": [
+            "is"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "主谓一致 · 动名词短语作主语",
+          "analysis": "**① 句子结构**：主语是动名词短语 Protecting different languages，空格是谓语动词，a way to keep traditional culture alive 是表语。\n**② 判断形式**：动名词（短语）作主语，谓语动词用单数（languages 只是 protecting 的宾语，不要被它误导）；本句陈述一般事实，用一般现在时。\n**③ 得出答案**：be → 一般现在时、第三人称单数 → is。\n**④ 代入验证**：Protecting different languages is also a way to keep traditional culture alive.（保护不同的语言也是让传统文化延续下去的一种方式。）\n**结论**：官方答案：is。",
+          "handout": {
+            "core": "动名词（短语）作主语 → 谓语用单数。",
+            "trap": "不要被紧挨着的复数名词 languages 干扰而误填 are。",
+            "vocab": [
+              "protect v. 保护",
+              "keep ... alive 使……延续下去",
+              "traditional adj. 传统的"
+            ]
+          }
+        },
+        {
+          "id": "74",
+          "stem": "However, plenty of ancient dialects ______ (disappear) in recent years.",
+          "answer": "have disappeared",
+          "accept": [
+            "have disappeared"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "动词时态 · 现在完成时",
+          "analysis": "**① 句子结构**：主语是 plenty of ancient dialects，空格是谓语动词，in recent years 是时间状语。\n**② 判断形式**：时态——in recent years（近年来）是现在完成时的标志，表示过去发生并对现在有影响；人称——主语是 plenty of + 复数名词 dialects，助动词用 have；语态——disappear 是不及物动词，没有被动语态。\n**③ 得出答案**：disappear → 过去分词 disappeared → have disappeared。\n**④ 代入验证**：However, plenty of ancient dialects have disappeared in recent years.（然而，近年来，许多古老的方言已经消失了。）\n**结论**：官方答案：have disappeared。",
+          "handout": {
+            "core": "in recent years / so far / since ... → 现在完成时。",
+            "trap": "plenty of + 可数名词复数时谓语用复数；disappear 不能用被动语态。",
+            "vocab": [
+              "plenty of 大量的",
+              "ancient adj. 古老的",
+              "disappear v. 消失"
+            ]
+          }
+        },
+        {
+          "id": "75",
+          "stem": "... more language expressions ______ (continue) to spread from one to another in the coming years.",
+          "answer": "will continue",
+          "accept": [
+            "will continue",
+            "are going to continue"
+          ],
+          "score": 1.5,
+          "knowledgePoint": "动词时态 · 一般将来时",
+          "analysis": "**① 句子结构**：As（随着）引导状语从句 As countries become more connected；主句主语是 more language expressions，空格是主句谓语，后面接 to spread（continue to do sth. 继续做某事）。\n**② 判断形式**：时间状语 in the coming years（在未来几年）表示将来，用一般将来时；will 后接动词原形（也可用 are going to continue）。不要受从句 become（一般现在时）的影响而填 continue。\n**③ 得出答案**：continue → will continue。\n**④ 代入验证**：As countries become more connected, more language expressions will continue to spread from one to another in the coming years.（随着各国之间的联系日益紧密，在未来几年里，将会有更多的语言表达在各国之间不断传播。）\n**结论**：官方答案：will continue。",
+          "handout": {
+            "core": "in the coming years / in the future → 一般将来时。",
+            "trap": "As countries become more connected 是时间/原因状语从句，用一般现在时，但主句仍用将来时。",
+            "vocab": [
+              "continue to do 继续做",
+              "spread v. 传播",
+              "expression n. 表达方式"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "阅读填空《方言、词汇与语言文化》· 十空语法考点总结",
+        "corePoints": [
+          "冠词（66）：单数可数名词泛指用 a / an，看后一个词的首音素。",
+          "名词（67）：可数名词表示泛指的多个时用复数，living habits。",
+          "动词（68 / 73 / 74 / 75）：先判断主动还是被动，再看时间状语定时态（in recent years → 现在完成时；in the coming years → 将来时），最后检查主谓一致（动名词作主语用单数）。",
+          "连词（69）：前后是让步关系用 Although / Though，句首首字母大写。",
+          "非谓语（70）：疑问词 + 不定式，how to use。",
+          "词性转换（71 / 72）：修饰动词用副词 clearly；much + 比较级 better。"
+        ],
+        "vocabulary": [
+          "dialect 方言",
+          "living habits 生活习惯",
+          "be influenced by 受……影响",
+          "little by little 逐渐地",
+          "treasure 珍惜",
+          "although 尽管",
+          "vocabulary 词汇",
+          "make a big difference 有很大影响",
+          "keep ... alive 使……延续下去",
+          "plenty of 大量的",
+          "in recent years 近年来",
+          "in the coming years 在未来几年"
+        ],
+        "tips": "做完后把答案放回原句通读一遍，重点检查三点：主谓一致、时态与时间状语是否匹配、句首单词是否大写。"
+      }
     },
     {
       "id": "sec-6-g0",
       "title": "第四部分 写作 · 第一节 情景运用（5 幅原卷插图看图写句）",
-      "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "type": "fill",
+      "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "questions": [
         {
           "id": "76",
@@ -5870,6 +6076,7 @@ window.JINAN_PAPERS.push({
             "The books are on the couch."
           ],
           "score": 2,
+          "visual": "eng9b_lx_mock2_2026_q76",
           "knowledgePoint": "情景运用 · be + 介词短语表方位",
           "analysis": "**① 情境**：图中是一张沙发，上面放着几本书。A 问“Where are the books?”（书在哪里？），B 要说出书的位置。\n**② 句型**：问位置，用“主语 + be + 介词短语”回答，一般现在时。the books 是复数，可用代词 They 代替，be 动词用 are；“在沙发上”用介词 on：on the sofa。\n**③ 参考表达**：They are on the sofa. / They're on the sofa. / The books are on the sofa.（sofa 也可以换成 couch）\n官方参考答案：“They / The books are on the sofa.”。",
           "handout": {
@@ -5879,8 +6086,7 @@ window.JINAN_PAPERS.push({
               "sofa n. 沙发",
               "on the sofa 在沙发上"
             ]
-          },
-          "visual": "eng9b_lx_mock2_2026_q76"
+          }
         },
         {
           "id": "77",
@@ -5913,6 +6119,7 @@ window.JINAN_PAPERS.push({
             "Did you switch the lights off before you left the room?"
           ],
           "score": 2,
+          "visual": "eng9b_lx_mock2_2026_q77",
           "knowledgePoint": "情景运用 · 一般过去时一般疑问句",
           "analysis": "**① 情境**：图中一根手指按在电灯开关上，旁边的灯泡被打了叉，表示“关灯”。B 回答“Yes, I did. It can save electricity.”（是的，我关了。这样能节约用电。）\n**② 句型**：答语用 did 回答，说明问句是一般过去时的一般疑问句：Did + 主语 + 动词原形 ...?；“关灯”用 turn off / switch off the light(s)，也可以说 turn the light off。\n**③ 参考表达**：Did you turn off the light(s)? / Did you turn off the light when you left the room? / Did you switch off the lights?\n官方参考答案：“Did you turn off the light(s) (when you left the room)?”。",
           "handout": {
@@ -5923,8 +6130,7 @@ window.JINAN_PAPERS.push({
               "switch off 关掉（电器）",
               "save electricity 节约用电"
             ]
-          },
-          "visual": "eng9b_lx_mock2_2026_q77"
+          }
         },
         {
           "id": "78",
@@ -5939,6 +6145,7 @@ window.JINAN_PAPERS.push({
             "Dave will be a pilot."
           ],
           "score": 2,
+          "visual": "eng9b_lx_mock2_2026_q78",
           "knowledgePoint": "情景运用 · be going to 表将来 + 职业名词",
           "analysis": "**① 情境**：图中写着名字 Dave，画的是一架飞机，表示 Dave 将来要当飞行员。A 问“Is Dave going to be a cook?”（Dave 打算当厨师吗？），B 先否定“No.”，再说出他真正要从事的职业。\n**② 句型**：沿用问句的 be going to 表示将来：Dave / He is going to be + 职业；也可以用 will be。pilot（飞行员）是可数名词单数，前面要加 a。\n**③ 参考表达**：He is going to be a pilot. / He's going to be a pilot. / He will be a pilot.\n官方参考答案：“Dave / He is / He's going to be a pilot. / He will be a pilot.”。",
           "handout": {
@@ -5949,8 +6156,7 @@ window.JINAN_PAPERS.push({
               "cook n. 厨师",
               "be going to 打算；将要"
             ]
-          },
-          "visual": "eng9b_lx_mock2_2026_q78"
+          }
         },
         {
           "id": "79",
@@ -5969,6 +6175,7 @@ window.JINAN_PAPERS.push({
             "How long has she been learning the violin?"
           ],
           "score": 2,
+          "visual": "eng9b_lx_mock2_2026_q79",
           "knowledgePoint": "情景运用 · 现在完成时 + How long 提问",
           "analysis": "**① 情境**：图中写着名字 Lin Hui，画的是一个女孩在拉小提琴。B 回答“For 6 years. She is in the school music club now.”（6 年了。她现在在学校音乐社。）\n**② 句型**：答语 For 6 years 是一段时间，要用 How long 提问；动作从过去一直持续到现在，用现在完成时 How long has + 主语 + 过去分词 ...?（也可用现在完成进行时 has been playing）。主语 Lin Hui 是第三人称单数，助动词用 has；play 后接乐器要加 the：play the violin。\n**③ 参考表达**：How long has Lin Hui played the violin? / How long has Lin Hui been playing the violin? / How long has she learned the violin?\n官方参考答案：“How long has Lin Hui played the violin?”。",
           "handout": {
@@ -5979,8 +6186,7 @@ window.JINAN_PAPERS.push({
               "play the violin 拉小提琴",
               "music club 音乐社"
             ]
-          },
-          "visual": "eng9b_lx_mock2_2026_q79"
+          }
         },
         {
           "id": "80",
@@ -6005,6 +6211,7 @@ window.JINAN_PAPERS.push({
             "We're supposed to knock at the door first."
           ],
           "score": 2,
+          "visual": "eng9b_lx_mock2_2026_q80",
           "knowledgePoint": "情景运用 · be supposed to do 应该做",
           "analysis": "**① 情境**：图中一个男生站在办公室门前，抬手正要敲门。A 问“What are we supposed to do before entering Mr. Green's office?”（进 Green 先生的办公室之前，我们应该做什么？）\n**② 句型**：沿用问句的 be supposed to do（应该做某事）结构作答：We / You are supposed to + 动词原形，一般现在时；“敲门”是 knock on / at the door，knock 后面不能漏掉介词。\n**③ 参考表达**：We are supposed to knock on the door. / You're supposed to knock at the door. / You are supposed to knock on the door first.\n官方参考答案：“You are / We are supposed to knock on / at the door.”。",
           "handout": {
@@ -6015,8 +6222,7 @@ window.JINAN_PAPERS.push({
               "knock on / at the door 敲门",
               "enter v. 进入"
             ]
-          },
-          "visual": "eng9b_lx_mock2_2026_q80"
+          }
         }
       ],
       "handout": {
@@ -6043,42 +6249,350 @@ window.JINAN_PAPERS.push({
     {
       "id": "sec-6-g1",
       "title": "第四部分 写作 · 第二节 书面表达（My Opinions on Camping）",
-      "subtitle": "满分25分 · 词数100左右",
       "type": "writing",
+      "subtitle": "满分25分 · 词数100左右",
       "passage": "近期，露营已成为济南市民热门休闲之选。城市公园、近郊湖畔、郊野林间等地，随处可见露营人群。人们对此看法不一：有人认为露营能使人亲近自然、愉悦身心；也有人担忧露营会污染环境、破坏绿地。请你以 My Opinions on Camping 为题，写一篇英语短文。\n内容包括：1. 描述露营热门现象；2. 发表个人观点并说明理由（可简单结合自身经历）；3. 提出文明露营的合理建议。\n注意：1. 词数 100 左右，标题已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "My Opinions on Camping\n\n    Recently, camping has become a popular leisure activity in Jinan. Every weekend, you can see colorful tents in city parks, by lakes, and in nearby woods.\n\n    In my opinion, camping is a wonderful way to relax as long as we do it responsibly. Last spring, I went camping with my family by a quiet lake. Breathing fresh air, listening to birds, and chatting under the stars helped me forget all my study stress and brought our family much closer.\n\n    However, we must protect the environment while enjoying nature. First, always take away all our rubbish instead of leaving it on the grass. Second, avoid lighting fires in green areas and never pick flowers or hurt trees. If everyone camps in a civilized way, we can enjoy nature and keep Jinan green and beautiful together.",
-      "questions": [
-        {
-          "id": "81",
-          "stem": "近期，露营已成为济南市民热门休闲之选。城市公园、近郊湖畔、郊野林间等地，随处可见露营人群。人们对此看法不一：有人认为露营能使人亲近自然、愉悦身心；也有人担忧露营会污染环境、破坏绿地。请你以 My Opinions on Camping 为题，写一篇英语短文。\n内容包括：1. 描述露营热门现象；2. 发表个人观点并说明理由（可简单结合自身经历）；3. 提出文明露营的合理建议。\n注意：1. 词数 100 左右，标题已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "My Opinions on Camping\n\n    Recently, camping has become a popular leisure activity in Jinan. Every weekend, you can see colorful tents in city parks, by lakes, and in nearby woods.\n\n    In my opinion, camping is a wonderful way to relax as long as we do it responsibly. Last spring, I went camping with my family by a quiet lake. Breathing fresh air, listening to birds, and chatting under the stars helped me forget all my study stress and brought our family much closer.\n\n    However, we must protect the environment while enjoying nature. First, always take away all our rubbish instead of leaving it on the grass. Second, avoid lighting fires in green areas and never pick flowers or hurt trees. If everyone camps in a civilized way, we can enjoy nature and keep Jinan green and beautiful together.",
-          "score": 25
-        }
-      ],
-      "handout": {
-        "title": "二模书面表达《My Opinions on Camping》满分攻略",
-        "corePoints": [
-          "审题三要点，缺一不可：① 描述露营热门现象（时间、地点、人群）；② 发表个人观点并说明理由，可以结合自己的露营经历；③ 提出文明露营的合理建议。",
-          "三段式结构：第一段写现象（Recently, camping has become ... You can see tents in ...）→ 第二段写观点与理由（In my opinion, ... as long as ...，再用一次亲身经历作论据）→ 第三段写建议并总结（However, we must ... First, ... Second, ... If everyone ..., we can ...）。",
-          "观点要辩证：既肯定露营“亲近自然、放松身心、增进亲情”，也回应“污染环境、破坏绿地”的担忧，用 as long as we do it responsibly 自然过渡到建议。",
-          "亮点句型：has become a popular leisure activity / as long as ... / help me forget all my study stress / bring our family much closer / instead of leaving it on the grass / If everyone ..., we can ...",
-          "文明露营建议词块：take away all the rubbish 带走所有垃圾；avoid lighting fires 避免生火；never pick flowers or hurt trees 不摘花、不伤树；camp in a civilized way 文明露营；keep the city green and beautiful 保持城市绿色美丽。"
+      "modelEssay": "My Opinions on Camping\n    Nowadays, camping has become very popular in Jinan. On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city.\n    In my opinion, camping helps us relax and get close to nature. Last month, my family camped by a lake. Lying on the grass and watching the stars, I forgot all my study stress.\n    However, some campers leave rubbish behind and damage the grass. To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers. In this way, we can enjoy nature while protecting it.",
+      "writingGuide": {
+        "task": {
+          "genre": "议论性短文（观点表达类）：以 My Opinions on Camping 为题，现象 → 观点 + 理由 → 建议，是中考常见的“看法类”话题作文",
+          "audience": "泛指读者（如校报、英语角的同学）。写作目的是描述露营热这一现象，亮明自己的态度，并给出文明露营的建议",
+          "person": "第一人称：观点和经历用 I / my family；建议用 we（把自己和读者都包括进去，语气诚恳）；写别的露营者用 some campers",
+          "tense": "描述现象用现在完成时 + 一般现在时（has become, can be seen）；观点和建议用一般现在时（helps, should take）；亲身经历用一般过去时（camped, forgot）",
+          "wordLimit": "题目要求“100 词左右，标题已给出，不计入总词数”，按 90–110 词把握：本范文正文 100 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My Opinions on Camping"
+          ],
+          "points": [
+            {
+              "point": "内容 1 · 描述露营热门现象（流行 + 随处可见：公园、湖畔、林间）",
+              "quote": [
+                "Nowadays, camping has become very popular in Jinan.",
+                "On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city."
+              ]
+            },
+            {
+              "point": "内容 2 · 发表个人观点并说明理由",
+              "quote": "In my opinion, camping helps us relax and get close to nature."
+            },
+            {
+              "point": "内容 2 · 结合自身经历",
+              "quote": [
+                "Last month, my family camped by a lake.",
+                "Lying on the grass and watching the stars, I forgot all my study stress."
+              ]
+            },
+            {
+              "point": "内容 3 · 回应担忧，提出文明露营的合理建议",
+              "quote": [
+                "However, some campers leave rubbish behind and damage the grass.",
+                "To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers."
+              ]
+            },
+            {
+              "point": "结尾 · 总结：享受自然与保护自然两不误",
+              "quote": "In this way, we can enjoy nature while protecting it."
+            }
+          ],
+          "notes": [
+            "标题 My Opinions on Camping 已给出，抄在第一行，不计入词数；正文三个内容点按题目顺序各写一段。",
+            "题目交代了两种看法：“亲近自然、愉悦身心”和“污染环境、破坏绿地”。观点要明确（本文支持露营），但第三段要回应另一种担忧，再顺势提出建议，这样观点才全面。",
+            "“说明理由”和“结合自身经历”是两层：先用一句话说理由（helps us relax and get close to nature），再用一件具体的事证明，不要只讲经历不讲道理。",
+            "建议要具体、可操作：带走垃圾、不生火、不摘花，比空喊 We should protect the environment. 有说服力得多。",
+            "不得出现真实的人名、校名：写自己和家人就用 I / my family；地名“济南”是题目里给的，可以使用。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "My Opinions on Camping",
+            "purpose": "照抄，不计入词数。"
+          },
+          {
+            "part": "第 1 段 · 现象（2 句）",
+            "content": "露营在济南变得非常流行 → 周末到处是帐篷：公园、湖边、城郊树林。",
+            "purpose": "完成内容 1，地点与题目“城市公园、近郊湖畔、郊野林间”一一对应。"
+          },
+          {
+            "part": "第 2 段 · 观点 + 理由 + 经历（3 句）",
+            "content": "In my opinion 亮明观点并给出理由 → 上个月湖边露营 → 躺在草地上看星星，忘掉学习压力。",
+            "purpose": "完成内容 2：观点、理由、亲身经历三层齐全，经历为观点作证。"
+          },
+          {
+            "part": "第 3 段 · 问题 + 建议 + 总结（3 句）",
+            "content": "However 承认问题（乱扔垃圾、破坏草地）→ 文明露营的具体建议 → In this way 总结。",
+            "purpose": "完成内容 3，回应另一方的担忧，建议针对问题提出，最后一句收束全文。"
+          }
         ],
-        "vocabulary": [
-          "camping 露营",
-          "leisure activity 休闲活动",
-          "tent 帐篷",
-          "relax 放松",
-          "as long as 只要",
-          "responsibly 负责任地",
-          "fresh air 新鲜空气",
-          "study stress 学习压力",
-          "protect the environment 保护环境",
-          "rubbish 垃圾",
-          "light a fire 生火",
-          "civilized 文明的"
+        "steps": [
+          {
+            "title": "第一步：描述现象——先说“热”，再说“随处可见”",
+            "detail": "第一句用现在完成时 has become 说明“露营已经成为一种潮流”：Nowadays, camping has become very popular in Jinan.（nowadays 如今，与现在完成时 / 一般现在时连用）。第二句把题目里的三个地点写出来，用被动语态 tents can be seen everywhere（到处都能看到帐篷，不需要说出是谁看到的），破折号后面列举具体地点：in city parks, by lakes and in the woods outside the city，正好对应“城市公园、近郊湖畔、郊野林间”。",
+            "write": [
+              "Nowadays, camping has become very popular in Jinan.",
+              "On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city."
+            ],
+            "why": "现象描述有时间（nowadays, on weekends）、有地点、有画面（tents everywhere），内容 1 写得具体；现在完成时和情态动词的被动语态都是九年级的重点语法。"
+          },
+          {
+            "title": "第二步：亮明观点，并用一句话给出理由",
+            "detail": "第二段用 In my opinion 开头，明确表态。观点不要只说 camping is good，要把理由放进同一句：camping helps us relax and get close to nature——help sb. do sth.（帮助某人做某事），relax 对应“愉悦身心”，get close to nature 对应“亲近自然”。这样观点和理由一句到位。",
+            "write": "In my opinion, camping helps us relax and get close to nature.",
+            "why": "观点鲜明、理由紧扣题目给出的正方看法，阅卷老师一眼就能找到“个人观点 + 理由”。"
+          },
+          {
+            "title": "第三步：用亲身经历为观点作证",
+            "detail": "题目允许“简单结合自身经历”。先用一般过去时交代经历：Last month, my family camped by a lake.。再用现在分词短语作伴随状语写出画面：Lying on the grass and watching the stars, I forgot all my study stress.——lying（lie 的现在分词）和 watching 的逻辑主语都是 I；forgot 是 forget 的过去式。“忘掉学习压力”正好证明了上一句的“帮助我们放松”。",
+            "write": [
+              "Last month, my family camped by a lake.",
+              "Lying on the grass and watching the stars, I forgot all my study stress."
+            ],
+            "why": "经历具体、有画面，而且与观点严丝合缝；-ing 分词作状语是自然而不堆砌的高级结构。"
+          },
+          {
+            "title": "第四步：用 However 转折，回应担忧",
+            "detail": "第三段先承认问题，回应题目里“污染环境、破坏绿地”的担忧：However, some campers leave rubbish behind and damage the grass.——However 表示转折；leave … behind 是“把……留下不管”；damage 是“损坏，破坏”。用 some campers 而不是 we，说明这只是部分人的不文明行为，不是露营本身的错。",
+            "write": "However, some campers leave rubbish behind and damage the grass.",
+            "why": "观点全面、辩证：既肯定露营，也正视问题，为下一句的建议找到了针对性。"
+          },
+          {
+            "title": "第五步：针对问题提出具体建议",
+            "detail": "建议要和上一句的问题一一对应：乱扔垃圾 → take our rubbish away；破坏绿地 → never light fires or pick flowers。句首用不定式 To camp in a civilized way 表示目的（为了文明露营），civilized 正好呼应题目的“文明露营”。用 should 提建议，用 never 加强语气，主语用 we，语气诚恳而不说教。",
+            "write": "To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers.",
+            "why": "建议具体、可操作，并且针对前面的问题，“合理建议”这一要点拿满。"
+          },
+          {
+            "title": "第六步：一句话总结，收束全文",
+            "detail": "最后用 In this way 承接上面的建议，得出结论：we can enjoy nature while protecting it.——while 意为“在……的同时”，后面直接接 protecting it（it 指 nature）。一句话把“享受自然”（第二段）和“保护自然”（第三段）两层意思合在一起。",
+            "write": "In this way, we can enjoy nature while protecting it.",
+            "why": "结尾呼应全文观点，享受与保护两不误，文章有一个干净利落的收束。"
+          },
+          {
+            "title": "第七步：交卷前五项自查",
+            "detail": "① 三个内容点是否各有一段：现象、观点 + 理由 + 经历、建议；② 时态：现象用 has become / can be seen，经历用 camped / forgot，建议用 should；③ 词数：正文 100 词（标题不计入），在 90–110 之间；④ 没有出现真实的人名、校名；⑤ 拼写：civilized、rubbish、lying（lie 的 -ing 形式）。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构顺 + 规范对，最后一步把它们逐项落实。"
+          }
         ],
-        "tips": "范文约 135 词，用于学习句型和结构；考场上要控制在 100 词左右，可以把第二段的经历和第三段的建议各压缩成一两句。文中不要出现真实的人名和校名。"
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，覆盖所有内容要点；使用多样的语法结构和词汇，语言准确；上下文连贯、衔接自然；完全达到写作目的。本文三个内容点各成一段，观点明确，语言无误。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "现象（has become very popular / tents can be seen everywhere—in city parks, by lakes and in the woods outside the city）、观点 + 理由（helps us relax and get close to nature）、自身经历（camped by a lake … forgot all my study stress）、建议（take our rubbish away and never light fires or pick flowers）全部写到；第三段还回应了“污染环境、破坏绿地”的担忧，观点全面。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。九年级重点结构自然分布：现在完成时（has become）、情态动词的被动语态（can be seen）、现在分词作状语（Lying on the grass and watching the stars）、不定式作目的状语（To camp in a civilized way）、while + doing。词汇准确：leave … behind, damage, civilized, get close to nature。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "现象 → 观点 → 建议，三段层层推进；In my opinion、Last month、However、To camp in a civilized way、In this way 等衔接手段让段与段、句与句之间自然过渡。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题与题目一致；观点类短文用 In my opinion 表态，建议用 we should，语气客观诚恳；叙述经历的过去时与说理的现在时切换有理有据。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 100 词，符合“100 词左右”（标题不计入）；文中只用 I / my family 指代自己和家人，没有出现真实人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "Nowadays, camping becomes more and more popular. Many people go camping last weekend.",
+            "right": "Nowadays, camping has become very popular in Jinan.",
+            "why": "描述“已经形成的潮流”用现在完成时 has become；last weekend 是过去的时间，不能和一般现在时连用。"
+          },
+          {
+            "wrong": "I think camping is good. Last month, my family camped by a lake …（只有经历，没有理由）",
+            "right": "In my opinion, camping helps us relax and get close to nature. Last month, …",
+            "why": "内容 2 要求“发表观点并说明理由”，理由要用一句话明确说出来，经历只是为理由作证。"
+          },
+          {
+            "wrong": "Lying on the grass, the stars were very beautiful.",
+            "right": "Lying on the grass and watching the stars, I forgot all my study stress.",
+            "why": "现在分词作状语时，它的逻辑主语必须和主句主语一致：躺在草地上的是 I，不是 the stars。"
+          },
+          {
+            "wrong": "We should protect the environment and be civilized.",
+            "right": "To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers.",
+            "why": "建议要具体、可操作，空喊口号等于没有给出“合理建议”。"
+          },
+          {
+            "wrong": "Don't throw rubbishes everywhere.",
+            "right": "… take our rubbish away …",
+            "why": "rubbish 是不可数名词，没有复数形式。"
+          },
+          {
+            "wrong": "Last month, I went camping with my classmate Wang Lei from No. 1 Middle School.",
+            "right": "Last month, my family camped by a lake.",
+            "why": "题目要求不得出现真实的人名、校名；经历只需简单交代，点到为止。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "nowadays",
+            "pos": "adv.",
+            "zh": "如今；现在",
+            "inEssay": "Nowadays, camping has become very popular in Jinan.",
+            "inEssayZh": "如今，露营在济南变得非常流行。"
+          },
+          {
+            "w": "become popular",
+            "pos": "phr.",
+            "zh": "变得流行；受欢迎",
+            "note": "现在完成时 has become 表示“已经成为”",
+            "inEssay": "camping has become very popular",
+            "inEssayZh": "露营变得非常流行"
+          },
+          {
+            "w": "tent",
+            "pos": "n.",
+            "zh": "帐篷",
+            "inEssay": "tents can be seen everywhere",
+            "inEssayZh": "到处都能看到帐篷"
+          },
+          {
+            "w": "in the woods",
+            "pos": "phr.",
+            "zh": "在树林里",
+            "inEssay": "in the woods outside the city",
+            "inEssayZh": "在城郊的树林里"
+          },
+          {
+            "w": "in my opinion",
+            "pos": "phr.",
+            "zh": "在我看来",
+            "note": "= I think / As far as I'm concerned",
+            "inEssay": "In my opinion",
+            "inEssayZh": "在我看来"
+          },
+          {
+            "w": "help sb. do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "inEssay": "camping helps us relax",
+            "inEssayZh": "露营能帮助我们放松身心"
+          },
+          {
+            "w": "get close to nature",
+            "pos": "phr.",
+            "zh": "亲近自然",
+            "inEssay": "get close to nature",
+            "inEssayZh": "亲近自然"
+          },
+          {
+            "w": "camp",
+            "pos": "v.",
+            "zh": "露营",
+            "note": "go camping 去露营",
+            "inEssay": "my family camped by a lake",
+            "inEssayZh": "我们一家在湖边露营"
+          },
+          {
+            "w": "study stress",
+            "pos": "phr.",
+            "zh": "学习压力",
+            "inEssay": "I forgot all my study stress",
+            "inEssayZh": "我把学习压力全都抛到了脑后"
+          },
+          {
+            "w": "leave ... behind",
+            "pos": "phr.",
+            "zh": "把……留下；遗留",
+            "inEssay": "leave rubbish behind",
+            "inEssayZh": "把垃圾留在原地"
+          },
+          {
+            "w": "damage",
+            "pos": "v.",
+            "zh": "损坏；破坏",
+            "inEssay": "damage the grass",
+            "inEssayZh": "破坏草地"
+          },
+          {
+            "w": "in a civilized way",
+            "pos": "phr.",
+            "zh": "以文明的方式",
+            "inEssay": "To camp in a civilized way",
+            "inEssayZh": "为了文明露营"
+          },
+          {
+            "w": "take ... away",
+            "pos": "phr.",
+            "zh": "把……带走",
+            "inEssay": "take our rubbish away",
+            "inEssayZh": "把我们的垃圾带走"
+          },
+          {
+            "w": "light a fire",
+            "pos": "phr.",
+            "zh": "生火",
+            "inEssay": "never light fires",
+            "inEssayZh": "绝不生火"
+          },
+          {
+            "w": "pick flowers",
+            "pos": "phr.",
+            "zh": "摘花",
+            "inEssay": "pick flowers",
+            "inEssayZh": "摘花"
+          },
+          {
+            "w": "in this way",
+            "pos": "phr.",
+            "zh": "这样；用这种方法",
+            "inEssay": "In this way, we can enjoy nature while protecting it.",
+            "inEssayZh": "这样，我们就能在保护大自然的同时享受大自然。"
+          },
+          {
+            "w": "while doing sth.",
+            "pos": "phr.",
+            "zh": "在做某事的同时",
+            "inEssay": "while protecting it",
+            "inEssayZh": "在保护它的同时"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city.",
+            "zh": "每到周末，到处都能看到帐篷——城市公园里、湖边，还有城郊的树林里。",
+            "pattern": "sth. can be seen everywhere—in …, by … and in …",
+            "note": "描述“随处可见”的现象：情态动词被动语态 + 破折号列举地点。迁移：Shared bikes can be seen everywhere—in streets, near schools and outside subway stations."
+          },
+          {
+            "en": "In my opinion, camping helps us relax and get close to nature.",
+            "zh": "在我看来，露营能帮助我们放松身心、亲近自然。",
+            "pattern": "In my opinion, A helps us do B and do C.",
+            "note": "观点和理由一句到位，是观点类作文的核心句。迁移：In my opinion, reading helps us learn more and think deeper."
+          },
+          {
+            "en": "Lying on the grass and watching the stars, I forgot all my study stress.",
+            "zh": "躺在草地上看着星星，我把学习压力全都抛到了脑后。",
+            "pattern": "Doing A and doing B, sb. did …",
+            "note": "现在分词短语作伴随状语，逻辑主语与主句主语一致。迁移：Walking along the river and listening to music, I felt relaxed."
+          },
+          {
+            "en": "To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers.",
+            "zh": "为了文明露营，我们应该把自己的垃圾带走，绝不生火，也绝不摘花。",
+            "pattern": "To do sth., we should do A and never do B or C.",
+            "note": "不定式作目的状语放句首，引出具体建议。迁移：To stay healthy, we should eat more vegetables and never stay up late."
+          },
+          {
+            "en": "In this way, we can enjoy nature while protecting it.",
+            "zh": "这样，我们就能在保护大自然的同时享受大自然。",
+            "pattern": "In this way, we can do A while doing B.",
+            "note": "承接建议、得出结论的收尾句。迁移：In this way, we can study well while keeping healthy."
+          }
+        ],
+        "officialNote": "原参考范文正文约 134 词（标题外），明显超出“100 词左右”的要求。本范文保留“支持露营 + 文明露营”的立场，三个内容点各成一段，用一句话写理由、两句话写经历，正文 100 词。",
+        "wordCount": "正文 100 词（不含题目已给出的部分）"
       },
       "translation": [
         {
@@ -6101,52 +6615,52 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Recently, camping has become a popular leisure activity in Jinan.",
-          "zh": "最近，露营已成为济南一项热门的休闲活动。",
+          "en": "Nowadays, camping has become very popular in Jinan.",
+          "zh": "如今，露营在济南变得非常流行。",
           "words": [
+            {
+              "w": "nowadays",
+              "pos": "adv.",
+              "zh": "如今；现在"
+            },
             {
               "w": "popular",
               "pos": "adj.",
-              "zh": "受欢迎的；流行的"
-            },
-            {
-              "w": "leisure",
-              "pos": "n.",
-              "zh": "闲暇；休闲（leisure activity 休闲活动）"
+              "zh": "流行的；受欢迎的"
             }
           ]
         },
         {
           "para": 2,
-          "en": "Every weekend, you can see colorful tents in city parks, by lakes, and in nearby woods.",
-          "zh": "每到周末，在城市公园里、湖边和附近的树林里，都能看到五颜六色的帐篷。",
+          "en": "On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city.",
+          "zh": "每到周末，到处都能看到帐篷——城市公园里、湖边，还有城郊的树林里。",
           "words": [
-            {
-              "w": "colorful",
-              "pos": "adj.",
-              "zh": "五颜六色的；色彩丰富的"
-            },
             {
               "w": "tent",
               "pos": "n.",
               "zh": "帐篷"
             },
             {
-              "w": "nearby",
-              "pos": "adj.",
-              "zh": "附近的"
+              "w": "can be seen",
+              "pos": "phr.",
+              "zh": "能被看到（情态动词的被动语态）"
+            },
+            {
+              "w": "everywhere",
+              "pos": "adv.",
+              "zh": "到处"
             },
             {
               "w": "wood",
               "pos": "n.",
-              "zh": "树林（常用复数 woods）"
+              "zh": "树林（常用复数 the woods）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "In my opinion, camping is a wonderful way to relax as long as we do it responsibly.",
-          "zh": "在我看来，只要我们以负责任的方式露营，它就是一种很好的放松方式。",
+          "en": "In my opinion, camping helps us relax and get close to nature.",
+          "zh": "在我看来，露营能帮助我们放松身心、亲近自然。",
           "words": [
             {
               "w": "in my opinion",
@@ -6159,92 +6673,75 @@ window.JINAN_PAPERS.push({
               "zh": "放松"
             },
             {
-              "w": "as long as",
+              "w": "get close to",
               "pos": "phr.",
-              "zh": "只要"
-            },
-            {
-              "w": "responsibly",
-              "pos": "adv.",
-              "zh": "负责任地"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Last spring, I went camping with my family by a quiet lake.",
-          "zh": "去年春天，我和家人在一个宁静的湖边露营。",
-          "words": [
-            {
-              "w": "go camping",
-              "pos": "phr.",
-              "zh": "去露营"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "Breathing fresh air, listening to birds, and chatting under the stars helped me forget all my study stress and brought our family much closer.",
-          "zh": "呼吸新鲜空气、聆听鸟鸣、在星空下聊天，让我忘掉了所有的学习压力，也让我们一家人亲近了许多。",
-          "words": [
-            {
-              "w": "breathe",
-              "pos": "v.",
-              "zh": "呼吸"
-            },
-            {
-              "w": "chat",
-              "pos": "v.",
-              "zh": "聊天"
-            },
-            {
-              "w": "stress",
-              "pos": "n.",
-              "zh": "压力"
-            },
-            {
-              "w": "bring ... closer",
-              "pos": "phr.",
-              "zh": "使……更亲近"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "However, we must protect the environment while enjoying nature.",
-          "zh": "然而，在享受大自然的同时，我们必须保护环境。",
-          "words": [
-            {
-              "w": "protect",
-              "pos": "v.",
-              "zh": "保护"
-            },
-            {
-              "w": "environment",
-              "pos": "n.",
-              "zh": "环境"
+              "zh": "接近；亲近"
             },
             {
               "w": "nature",
               "pos": "n.",
               "zh": "大自然"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Last month, my family camped by a lake.",
+          "zh": "上个月，我们一家在湖边露营。",
+          "words": [
+            {
+              "w": "camp",
+              "pos": "v.",
+              "zh": "露营；宿营"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Lying on the grass and watching the stars, I forgot all my study stress.",
+          "zh": "躺在草地上看着星星，我把学习压力全都抛到了脑后。",
+          "words": [
+            {
+              "w": "lie",
+              "pos": "v.",
+              "zh": "躺（现在分词 lying）"
             },
             {
-              "w": "while",
-              "pos": "conj.",
-              "zh": "在……的同时；当……时"
+              "w": "grass",
+              "pos": "n.",
+              "zh": "草地"
+            },
+            {
+              "w": "forget",
+              "pos": "v.",
+              "zh": "忘记（forgot 是过去式）"
+            },
+            {
+              "w": "stress",
+              "pos": "n.",
+              "zh": "压力"
             }
           ]
         },
         {
           "para": 4,
-          "en": "First, always take away all our rubbish instead of leaving it on the grass.",
-          "zh": "第一，一定要把我们所有的垃圾都带走，而不是把它们留在草地上。",
+          "en": "However, some campers leave rubbish behind and damage the grass.",
+          "zh": "然而，一些露营者把垃圾留在原地，还破坏草地。",
           "words": [
             {
-              "w": "take away",
+              "w": "however",
+              "pos": "adv.",
+              "zh": "然而"
+            },
+            {
+              "w": "camper",
+              "pos": "n.",
+              "zh": "露营者"
+            },
+            {
+              "w": "leave ... behind",
               "pos": "phr.",
-              "zh": "带走；拿走"
+              "zh": "把……留下；遗留"
             },
             {
               "w": "rubbish",
@@ -6252,54 +6749,17 @@ window.JINAN_PAPERS.push({
               "zh": "垃圾"
             },
             {
-              "w": "instead of",
-              "pos": "phr.",
-              "zh": "而不是；代替"
-            },
-            {
-              "w": "leave",
+              "w": "damage",
               "pos": "v.",
-              "zh": "留下；遗留"
+              "zh": "损坏；破坏"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Second, avoid lighting fires in green areas and never pick flowers or hurt trees.",
-          "zh": "第二，避免在绿地里生火，也绝不要采摘花朵或伤害树木。",
+          "en": "To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers.",
+          "zh": "为了文明露营，我们应该把自己的垃圾带走，绝不生火，也绝不摘花。",
           "words": [
-            {
-              "w": "avoid doing sth",
-              "pos": "phr.",
-              "zh": "避免做某事"
-            },
-            {
-              "w": "light a fire",
-              "pos": "phr.",
-              "zh": "生火"
-            },
-            {
-              "w": "pick",
-              "pos": "v.",
-              "zh": "采；摘"
-            },
-            {
-              "w": "hurt",
-              "pos": "v.",
-              "zh": "伤害"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "If everyone camps in a civilized way, we can enjoy nature and keep Jinan green and beautiful together.",
-          "zh": "如果每个人都文明露营，我们就能一起享受大自然，让济南保持绿色和美丽。",
-          "words": [
-            {
-              "w": "camp",
-              "pos": "v.",
-              "zh": "露营"
-            },
             {
               "w": "civilized",
               "pos": "adj.",
@@ -6311,13 +6771,99 @@ window.JINAN_PAPERS.push({
               "zh": "以……的方式"
             },
             {
-              "w": "keep sth + adj.",
+              "w": "take ... away",
               "pos": "phr.",
-              "zh": "使某物保持某种状态"
+              "zh": "把……带走"
+            },
+            {
+              "w": "light a fire",
+              "pos": "phr.",
+              "zh": "生火"
+            },
+            {
+              "w": "pick",
+              "pos": "v.",
+              "zh": "采；摘"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In this way, we can enjoy nature while protecting it.",
+          "zh": "这样，我们就能在保护大自然的同时享受大自然。",
+          "words": [
+            {
+              "w": "in this way",
+              "pos": "phr.",
+              "zh": "这样；用这种方法"
+            },
+            {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "享受"
+            },
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "在……的同时"
+            },
+            {
+              "w": "protect",
+              "pos": "v.",
+              "zh": "保护"
             }
           ]
         }
-      ]
+      ],
+      "questions": [
+        {
+          "id": "81",
+          "stem": "近期，露营已成为济南市民热门休闲之选。城市公园、近郊湖畔、郊野林间等地，随处可见露营人群。人们对此看法不一：有人认为露营能使人亲近自然、愉悦身心；也有人担忧露营会污染环境、破坏绿地。请你以 My Opinions on Camping 为题，写一篇英语短文。\n内容包括：1. 描述露营热门现象；2. 发表个人观点并说明理由（可简单结合自身经历）；3. 提出文明露营的合理建议。\n注意：1. 词数 100 左右，标题已给出，不计入总词数；2. 可以适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
+          "answer": "My Opinions on Camping\n    Nowadays, camping has become very popular in Jinan. On weekends, tents can be seen everywhere—in city parks, by lakes and in the woods outside the city.\n    In my opinion, camping helps us relax and get close to nature. Last month, my family camped by a lake. Lying on the grass and watching the stars, I forgot all my study stress.\n    However, some campers leave rubbish behind and damage the grass. To camp in a civilized way, we should take our rubbish away and never light fires or pick flowers. In this way, we can enjoy nature while protecting it.",
+          "score": 25,
+          "knowledgePoint": "书面表达 · 观点表达类话题作文（露营热：现象 + 观点 + 建议）",
+          "analysis": "**① 审题**：以 My Opinions on Camping 为题写约 100 词的短文，标题不计入；三个内容点：描述露营热门现象、发表个人观点并说明理由（可结合自身经历）、提出文明露营的合理建议；不得出现真实人名、校名。\n**② 要点**：现象——露营在济南很流行，周末公园、湖边、城郊树林到处是帐篷；观点——露营帮助我们放松身心、亲近自然，用湖边露营、躺着看星星忘掉学习压力的经历作证；建议——针对乱扔垃圾、破坏草地，提出带走垃圾、不生火、不摘花。\n**③ 结构**：三段式，现象 → 观点 + 理由 + 经历 → However 回应担忧 + 建议 + In this way 总结。\n**④ 语言**：has become（现在完成时）；can be seen（情态动词被动）；Lying on the grass and watching the stars, …（分词作状语）；To camp in a civilized way, …（不定式表目的）；while protecting it。范文正文 100 词。",
+          "handout": {
+            "core": "三段式：露营热的现象 → 观点（放松身心、亲近自然）+ 理由 + 亲身经历 → 回应担忧并提出具体的文明露营建议。",
+            "trap": "只写经历不写理由；建议空喊口号；分词作状语的逻辑主语和主句不一致；rubbish 误加 -s；出现真实人名、校名。",
+            "vocab": [
+              "get close to nature 亲近自然",
+              "leave rubbish behind 遗留垃圾",
+              "in a civilized way 文明地",
+              "take … away 带走"
+            ]
+          }
+        }
+      ],
+      "handout": {
+        "title": "二模书面表达《My Opinions on Camping》满分攻略",
+        "corePoints": [
+          "审题：标题 My Opinions on Camping 已给出、不计入词数；三个内容点缺一不可——① 描述露营热门现象；② 发表个人观点并说明理由（可简单结合自身经历）；③ 提出文明露营的合理建议；100 词左右；不得出现真实的人名、校名。",
+          "三段式：现象（Nowadays, camping has become very popular in Jinan. On weekends, tents can be seen everywhere—…）→ 观点 + 理由 + 经历（In my opinion, camping helps us relax and get close to nature. Last month, …）→ 问题 + 建议 + 总结（However, … To camp in a civilized way, we should … In this way, …）。",
+          "观点要全面：先肯定露营“放松身心、亲近自然”，再用 However 回应“污染环境、破坏绿地”的担忧，建议针对问题提出。",
+          "高分结构：has become（现在完成时）；can be seen（情态动词被动）；Lying on the grass and watching the stars, I …（分词作状语）；To camp in a civilized way, …（不定式表目的）；while protecting it。",
+          "文明露营词块：take our rubbish away 带走垃圾；never light fires 不生火；never pick flowers 不摘花；leave rubbish behind 遗留垃圾；damage the grass 破坏草地；in a civilized way 文明地。"
+        ],
+        "vocabulary": [
+          "camping 露营",
+          "nowadays 如今",
+          "tent 帐篷",
+          "in the woods 在树林里",
+          "in my opinion 在我看来",
+          "get close to nature 亲近自然",
+          "relax 放松",
+          "study stress 学习压力",
+          "leave … behind 遗留",
+          "rubbish 垃圾",
+          "damage 破坏",
+          "civilized 文明的",
+          "take … away 带走",
+          "light a fire 生火",
+          "pick flowers 摘花",
+          "in this way 这样"
+        ],
+        "tips": "观点 + 理由用一句话说清，经历只写一两句作证；建议要具体、能做到，并且针对前面提到的问题。叙述经历用一般过去时，其余用现在时；正文控制在 90–110 词。"
+      }
     }
   ]
 });

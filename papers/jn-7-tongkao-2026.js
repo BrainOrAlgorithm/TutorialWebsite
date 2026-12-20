@@ -4371,32 +4371,35 @@ window.JINAN_PAPERS.push({
       "title": "七、书面表达（满分25分）",
       "type": "writing",
       "instruction": "学校英文校刊主编发起以 \"My school life\" 为主题的征文活动，假如你是李华，请根据以下三个提示问题写一篇短文（词数100左右）：\n1. Which place do you like best in school and why?\n2. What's your favourite subject and why?\n3. What's your favourite club? What can you do?\n开头已给出：I'm Li Hua in Grade 7. Now I'd like to talk about my school life.",
-      "modelEssay": "My school life\n\nI'm Li Hua in Grade 7. Now I'd like to talk about my school life.\n\nMy favourite place in school is the library. It's quiet and full of all kinds of interesting books. I can read storybooks or do my homework there, and it always makes me feel relaxed.\n\nMy favourite subject is science. I love it because we can do cool experiments in class and learn many amazing things about nature. It helps me understand the world better.\n\nI also join the Music Club. Every Wednesday afternoon, I go there to play the guitar with my classmates. I can learn new songs and make new friends.\n\nI really enjoy my colourful school life.",
+      "modelEssay": "My school life\n    I'm Li Hua in Grade 7. Now I'd like to talk about my school life.\n    In our school, I like the library best because it is quiet and full of interesting books. I often read storybooks there after class. It is a great way to relax.\n    My favourite subject is science. I like it because it is interesting and useful. In science class, we often do experiments, and I can learn a lot about nature.\n    My favourite club is the Music Club. In the club, I can sing English songs and play the guitar. Sometimes we give small shows for our classmates.\n    My school life is busy but colourful. I really love it!",
       "handout": {
-        "title": "书面表达 · My school life 写作讲义",
+        "title": "书面表达《My school life》· 思维导图三问写作讲义",
         "corePoints": [
-          "审题：介绍自己的校园生活，第一人称，时态以一般现在时为主；三个要点缺一不可——① 最喜欢的学校场所及原因；② 最喜欢的科目及原因；③ 最喜欢的社团及在社团能做什么。开头已给出，词数 100 左右，不出现真实的人名、校名。",
-          "结构：开头句（已给出）→ 要点①一段 → 要点②一段 → 要点③一段 → 一句总结（I really enjoy my colourful school life.）。一个要点一段，层次清楚、不漏要点。",
-          "why 要写出理由：It's quiet and full of …；I love it because …；It helps me …。What can you do? 用 I can … 回答。",
-          "高分句型：My favourite place in school is …；It's full of all kinds of …；It always makes me feel relaxed.；I love it because we can …；It helps me understand the world better.；Every Wednesday afternoon, I go there to …",
-          "范文亮点：full of、all kinds of、make sb feel relaxed、do experiments、learn … about nature、make new friends 等词块；用 also 引出第三个要点，结尾用 really enjoy 点题。"
+          "审题：校刊征文，介绍自己的校园生活；第一人称，一般现在时；标题和开头（I'm Li Hua in Grade 7. Now I'd like to talk about my school life.）已给出，照抄且不计入词数；思维导图三个分支 = 三个要点，其中“为什么”“能做什么”也必须写到；不出现真实的人名、校名。",
+          "结构：一个分支一段——地方（是什么 + because 原因 + 在那里做什么）→ 科目（是什么 + because 原因 + 课堂细节）→ 社团（是什么 + I can … + 补充细节）→ 结尾一句总结。",
+          "范文要点句：In our school, I like the library best because it is quiet and full of interesting books.；My favourite subject is science. I like it because it is interesting and useful.；My favourite club is the Music Club. In the club, I can sing English songs and play the guitar.",
+          "高分细节：the library / the Music Club 冠词别漏；play the guitar 乐器加 the；do experiments、English songs 用复数；because 从句不能单独成句。",
+          "结尾回扣标题：My school life is busy but colourful. I really love it!"
         ],
         "vocabulary": [
+          "like ... best 最喜欢……",
           "library 图书馆",
+          "quiet 安静的",
           "be full of 充满",
-          "all kinds of 各种各样的",
           "storybook 故事书",
-          "relaxed 放松的",
+          "after class 课后",
+          "a great way to relax 一种很好的放松方式",
+          "favourite subject 最喜欢的科目",
           "science 科学",
-          "experiment 实验",
-          "amazing 令人惊奇的",
-          "nature 大自然",
-          "understand 理解；了解",
-          "join 加入",
-          "guitar 吉他",
-          "colourful 丰富多彩的"
+          "useful 有用的",
+          "do experiments 做实验",
+          "learn about nature 了解大自然",
+          "club 社团",
+          "play the guitar 弹吉他",
+          "give a show 表演",
+          "busy but colourful 忙碌而丰富多彩"
         ],
-        "tips": "动笔前先列出三个要点的关键词（library / science / Music Club），每个要点写“是什么 + 原因或活动”两三句；写完检查一般现在时、第三人称单数和单词拼写，结尾加一句总结。"
+        "tips": "动笔前先在草稿上写三个关键词（library / science / Music Club）和各自的理由或活动，每个分支写三句：先正面回答，再写为什么或能做什么，最后加一个细节。正文以 90–110 词为宜（标题和开头不计入），本范文 98 词。"
       },
       "translation": [
         {
@@ -4430,9 +4433,9 @@ window.JINAN_PAPERS.push({
           "zh": "现在我想谈谈我的校园生活。",
           "words": [
             {
-              "w": "I'd like to do sth",
+              "w": "I'd like to do sth.",
               "pos": "phr.",
-              "zh": "我想要做某事"
+              "zh": "我想要做某事（I'd = I would）"
             },
             {
               "w": "talk about",
@@ -4443,42 +4446,35 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My favourite place in school is the library.",
-          "zh": "我在学校里最喜欢的地方是图书馆。",
+          "en": "In our school, I like the library best because it is quiet and full of interesting books.",
+          "zh": "在我们学校里，我最喜欢图书馆，因为那里很安静，而且有很多有趣的书。",
           "words": [
             {
-              "w": "favourite",
-              "pos": "adj.",
-              "zh": "最喜欢的"
+              "w": "like ... best",
+              "pos": "phr.",
+              "zh": "最喜欢……"
             },
             {
               "w": "library",
               "pos": "n.",
               "zh": "图书馆"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "It's quiet and full of all kinds of interesting books.",
-          "zh": "那里很安静，有各种各样有趣的书。",
-          "words": [
+            },
+            {
+              "w": "quiet",
+              "pos": "adj.",
+              "zh": "安静的"
+            },
             {
               "w": "be full of",
               "pos": "phr.",
-              "zh": "充满"
-            },
-            {
-              "w": "all kinds of",
-              "pos": "phr.",
-              "zh": "各种各样的"
+              "zh": "充满；有大量的"
             }
           ]
         },
         {
           "para": 3,
-          "en": "I can read storybooks or do my homework there, and it always makes me feel relaxed.",
-          "zh": "我可以在那里读故事书或做作业，而且那里总是让我感到很放松。",
+          "en": "I often read storybooks there after class.",
+          "zh": "课后我经常在那里读故事书。",
           "words": [
             {
               "w": "storybook",
@@ -4486,14 +4482,26 @@ window.JINAN_PAPERS.push({
               "zh": "故事书"
             },
             {
-              "w": "make sb feel ...",
+              "w": "after class",
               "pos": "phr.",
-              "zh": "使某人感到……"
+              "zh": "课后"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It is a great way to relax.",
+          "zh": "这是一种很好的放松方式。",
+          "words": [
+            {
+              "w": "way",
+              "pos": "n.",
+              "zh": "方式；方法"
             },
             {
-              "w": "relaxed",
-              "pos": "adj.",
-              "zh": "放松的"
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
             }
           ]
         },
@@ -4503,9 +4511,14 @@ window.JINAN_PAPERS.push({
           "zh": "我最喜欢的科目是科学。",
           "words": [
             {
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            },
+            {
               "w": "subject",
               "pos": "n.",
-              "zh": "科目"
+              "zh": "科目；学科"
             },
             {
               "w": "science",
@@ -4516,23 +4529,30 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I love it because we can do cool experiments in class and learn many amazing things about nature.",
-          "zh": "我喜欢它，因为我们可以在课上做很酷的实验，还能学到许多关于大自然的神奇知识。",
+          "en": "I like it because it is interesting and useful.",
+          "zh": "我喜欢它，因为它既有趣又有用。",
           "words": [
             {
-              "w": "cool",
+              "w": "useful",
               "pos": "adj.",
-              "zh": "酷的；很棒的"
+              "zh": "有用的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In science class, we often do experiments, and I can learn a lot about nature.",
+          "zh": "在科学课上，我们经常做实验，我能学到很多关于大自然的知识。",
+          "words": [
+            {
+              "w": "do experiments",
+              "pos": "phr.",
+              "zh": "做实验"
             },
             {
-              "w": "experiment",
-              "pos": "n.",
-              "zh": "实验"
-            },
-            {
-              "w": "amazing",
-              "pos": "adj.",
-              "zh": "令人惊奇的"
+              "w": "learn about",
+              "pos": "phr.",
+              "zh": "学习（关于……的知识）；了解"
             },
             {
               "w": "nature",
@@ -4542,48 +4562,38 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "It helps me understand the world better.",
-          "zh": "它帮助我更好地了解这个世界。",
-          "words": [
-            {
-              "w": "help sb do sth",
-              "pos": "phr.",
-              "zh": "帮助某人做某事"
-            },
-            {
-              "w": "understand",
-              "pos": "v.",
-              "zh": "理解；了解"
-            }
-          ]
-        },
-        {
           "para": 5,
-          "en": "I also join the Music Club.",
-          "zh": "我还加入了音乐社。",
+          "en": "My favourite club is the Music Club.",
+          "zh": "我最喜欢的社团是音乐社。",
           "words": [
             {
-              "w": "join",
-              "pos": "v.",
-              "zh": "加入"
-            }
-          ]
-        },
-        {
-          "para": 5,
-          "en": "Every Wednesday afternoon, I go there to play the guitar with my classmates.",
-          "zh": "每周三下午，我都会去那里和同学们一起弹吉他。",
-          "words": [
-            {
-              "w": "Wednesday",
+              "w": "club",
               "pos": "n.",
-              "zh": "星期三"
-            },
+              "zh": "俱乐部；社团"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In the club, I can sing English songs and play the guitar.",
+          "zh": "在社团里，我可以唱英文歌，还可以弹吉他。",
+          "words": [
             {
               "w": "play the guitar",
               "pos": "phr.",
               "zh": "弹吉他"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Sometimes we give small shows for our classmates.",
+          "zh": "有时候我们会为同学们做一些小型表演。",
+          "words": [
+            {
+              "w": "show",
+              "pos": "n.",
+              "zh": "演出；表演"
             },
             {
               "w": "classmate",
@@ -4593,26 +4603,14 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 5,
-          "en": "I can learn new songs and make new friends.",
-          "zh": "我可以学新歌，还能结交新朋友。",
-          "words": [
-            {
-              "w": "make friends",
-              "pos": "phr.",
-              "zh": "交朋友"
-            }
-          ]
-        },
-        {
           "para": 6,
-          "en": "I really enjoy my colourful school life.",
-          "zh": "我真的很喜欢我丰富多彩的校园生活。",
+          "en": "My school life is busy but colourful.",
+          "zh": "我的校园生活忙碌而丰富多彩。",
           "words": [
             {
-              "w": "enjoy",
-              "pos": "v.",
-              "zh": "喜欢；享受"
+              "w": "busy",
+              "pos": "adj.",
+              "zh": "忙碌的"
             },
             {
               "w": "colourful",
@@ -4620,8 +4618,381 @@ window.JINAN_PAPERS.push({
               "zh": "丰富多彩的"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "I really love it!",
+          "zh": "我真的很爱它！",
+          "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "短文 · 校刊征文（介绍自己的校园生活）：按思维导图的三个问题，一问一段地回答",
+          "audience": "学校英文校刊的读者——全校同学和老师；校刊主编以“My school life”为主题征稿",
+          "person": "第一人称（I / we）：写的是“我”的校园生活，说到全班一起做的事用 we",
+          "tense": "一般现在时：介绍的是平时、经常发生的校园生活（like, read, do experiments, can sing），全文不需要换时态",
+          "wordLimit": "原卷要求词数 100 左右；标题 My school life 和开头两句已给出，不计入总词数。“左右”按 90–110 词把握，本文正文 98 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My school life",
+            "I'm Li Hua in Grade 7. Now I'd like to talk about my school life."
+          ],
+          "points": [
+            {
+              "point": "分支①：学校里最喜欢的地方 + 为什么（Which place do you like best in school and why?）",
+              "quote": "In our school, I like the library best because it is quiet and full of interesting books."
+            },
+            {
+              "point": "分支②：最喜欢的科目（What's your favourite subject?）",
+              "quote": "My favourite subject is science."
+            },
+            {
+              "point": "分支②：喜欢它的原因（… and why?）",
+              "quote": [
+                "I like it because it is interesting and useful.",
+                "In science class, we often do experiments, and I can learn a lot about nature."
+              ]
+            },
+            {
+              "point": "分支③：最喜欢的社团（What's your favourite club?）",
+              "quote": "My favourite club is the Music Club."
+            },
+            {
+              "point": "分支③：在社团里能做什么（What can you do?）",
+              "quote": [
+                "In the club, I can sing English songs and play the guitar.",
+                "Sometimes we give small shows for our classmates."
+              ]
+            }
+          ],
+          "notes": [
+            "标题 My school life 和开头 I'm Li Hua in Grade 7. Now I'd like to talk about my school life. 已给出，照抄，不计入词数。原卷注意事项写的是“开头和结尾已给出”，但试卷上只印了标题和开头，所以结尾的总结句要自己写（计入词数）。",
+            "思维导图有三个分支，就是三个要点，一个分支写成一段。分支①②都带 why，必须用 because 等写出理由；分支③是两个问题——哪个社团 + 能做什么，两个都要回答，少一个就丢一个要点。",
+            "每个问题先“正面回答”：被问 What's your favourite club? 就答 My favourite club is …，不要绕开问题只写 I join …，阅卷老师要一眼找到答案。",
+            "不得出现真实的人名、校名：自己用题目给定的“李华”，学校写 our school，社团、老师、同学都不写真实名字。",
+            "可以适当增加细节使行文连贯（原卷注意事项第 2 条），如“课后在图书馆读故事书”“给同学们做小演出”，但不能偏离三个问题另起话题。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "标题 + 第 1 段 · 开头（已给出）",
+            "content": "照抄标题 My school life 和两句开头：我是谁 + 我要谈校园生活。",
+            "purpose": "格式完整；开头已经点明主题，下面直接进入三个问题。"
+          },
+          {
+            "part": "第 2 段 · 分支①：最喜欢的地方（3 句）",
+            "content": "地方 + 原因 1 句（I like the library best because …）→ 在那里做什么 1 句 → 感受 1 句。",
+            "purpose": "先正面回答“哪里、为什么”，再用一个具体活动让理由更可信。"
+          },
+          {
+            "part": "第 3 段 · 分支②：最喜欢的科目（3 句）",
+            "content": "科目 1 句 → 原因 1 句（I like it because …）→ 课堂细节 1 句（做实验、了解大自然）。",
+            "purpose": "与第 2 段结构相同（是什么 → 为什么 → 具体细节），读者一看就知道是第二个要点。"
+          },
+          {
+            "part": "第 4 段 · 分支③：最喜欢的社团（3 句）",
+            "content": "社团 1 句 → 能做什么 1 句（I can sing … and play …）→ 补充细节 1 句（给同学们演出）。",
+            "purpose": "两个小问题各有对应句，What can you do? 直接用 I can … 回答。"
+          },
+          {
+            "part": "第 5 段 · 结尾（2 句）",
+            "content": "My school life is busy but colourful. I really love it!",
+            "purpose": "回扣标题 My school life，用一句总结收尾，全文首尾呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "照抄标题和开头，定下人称和时态",
+            "detail": "标题 My school life 和开头两句是题目给的，一个字母、一个标点都不要改，也不计入词数。开头最后一句说“现在我想谈谈我的校园生活”，所以下面三段就是三个问题的回答。写的是“我”平时的校园生活，所以人称用 I / we，时态全文用一般现在时，说到主语是 it、my school life 这样的第三人称单数时，谓语用 is。",
+            "write": [
+              "My school life",
+              "I'm Li Hua in Grade 7.",
+              "Now I'd like to talk about my school life."
+            ],
+            "why": "格式与题目完全一致是第一档的前提；先定好人称和时态，后面每一句都不会出错。"
+          },
+          {
+            "title": "分支①：一句话答出“最喜欢哪里 + 为什么”",
+            "detail": "题目问 Which place do you like best in school and why?，最稳的写法是把问句变成答句：I like the library best，再用 because 直接接理由。理由选两个具体的特点：quiet（安静）和 full of interesting books（有很多有趣的书）。be full of 是“充满……”，比 there are many books 更紧凑。注意 library 前要加 the，指的是学校里那座图书馆。",
+            "write": "In our school, I like the library best because it is quiet and full of interesting books.",
+            "why": "问什么答什么，“地方 + 原因”放在同一句里，第一个要点在段首就清清楚楚。"
+          },
+          {
+            "title": "分支①补两句：在那里做什么 + 感受",
+            "detail": "只说“安静、书多”还有点空，接着写我在图书馆做什么：I often read storybooks there after class.（often 放在实义动词 read 前面，after class 表示“课后”）。再加一句感受：It is a great way to relax.（这是一种很好的放松方式），a great way to do sth. 是很实用的表达。三句话从“原因”到“活动”再到“感受”，层层展开。",
+            "write": [
+              "I often read storybooks there after class.",
+              "It is a great way to relax."
+            ],
+            "why": "题目允许适当增加细节；具体的活动和感受让“为什么喜欢”更有说服力，段落也更饱满。"
+          },
+          {
+            "title": "分支②：科目 + 原因 + 课堂细节",
+            "detail": "第二段沿用第一段的思路。先正面回答：My favourite subject is science.（favourite 后接名词，subject 是“科目”）。再写原因：I like it because it is interesting and useful.，两个形容词用 and 连起来。最后用一个课堂细节证明“有趣又有用”：In science class, we often do experiments, and I can learn a lot about nature.——做实验对应“有趣”，了解大自然对应“有用”，用 and 连成一个并列句。",
+            "write": [
+              "My favourite subject is science.",
+              "I like it because it is interesting and useful.",
+              "In science class, we often do experiments, and I can learn a lot about nature."
+            ],
+            "why": "原因写得具体、前后呼应，不是只喊一句 It's interesting；并列句也让语言不再是一个个短句。"
+          },
+          {
+            "title": "分支③：社团 + 能做什么，两个小问题都要答",
+            "detail": "第三个分支有两个问题。What's your favourite club? → My favourite club is the Music Club.（直接回答，不要只写 I join the club，join 是“加入”这个一次性动作）。What can you do? → 用 can 回答：In the club, I can sing English songs and play the guitar.，乐器前一定要加 the（play the guitar）。社团名 Music Club 首字母大写，前面加 the。",
+            "write": [
+              "My favourite club is the Music Club.",
+              "In the club, I can sing English songs and play the guitar."
+            ],
+            "why": "两个小问题各有一句对应的答句，要点一个不漏；can + 动词原形正是七年级上册 Unit 5（社团）的核心句型。"
+          },
+          {
+            "title": "给社团补一个生动的细节",
+            "detail": "能做什么写完后，再加一句社团里的活动：Sometimes we give small shows for our classmates.（有时我们给同学们做小演出）。sometimes 放句首表示“有时”，give a show 是“表演、演出”，复数 shows。这句话让“能做什么”从个人扩展到社团活动，内容更丰富，也自然引出下面对校园生活的总结。",
+            "write": "Sometimes we give small shows for our classmates.",
+            "why": "细节真实、与社团有关，不跑题；三段都是三句，篇幅均衡。"
+          },
+          {
+            "title": "写结尾：一句总结 + 一句感受，回扣标题",
+            "detail": "原卷说结尾已给出，但试卷上没有印，所以要自己写。最简单有力的是总结全文：My school life is busy but colourful.（忙碌却丰富多彩），busy but colourful 用 but 连接两个形容词，既概括了上面三段，又回扣标题 My school life。最后一句 I really love it! 用感叹号表达喜爱，干净利落。",
+            "write": [
+              "My school life is busy but colourful.",
+              "I really love it!"
+            ],
+            "why": "结尾与标题、开头首尾呼应，文章结构完整；不写空话，两句就收住。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 三个分支、五个小问题（地方、为什么、科目、为什么、社团、能做什么）是否都有对应句；② 全文一般现在时，it is、my school life is 用 is；③ 冠词和固定搭配：the library、the Music Club、play the guitar、do experiments；④ 正文 98 词（标题和开头不计入），在 90–110 词之间；⑤ 没有出现真实的人名、校名，favourite、colourful 拼写正确。",
+            "why": "满分作文 = 要点全 + 语言准 + 结构清 + 格式对 + 字数够，最后一步逐项落实。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，覆盖所有内容要点；语法结构和词汇准确、恰当；上下文连贯；格式正确，达到写作目的。本文思维导图的三个问题逐一作答，语言准确无误，三段结构一目了然，完全符合第一档。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "三个分支各成一段，五个小问题都有对应句：I like the library best because …；My favourite subject is science.；I like it because …；My favourite club is the Music Club.；In the club, I can … 。每个 why 都用 because 写出了具体理由，并用 read storybooks、do experiments、give small shows 等细节支撑。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。用到了七年级上册的核心结构：like … best、because 原因状语从句、can + 动词原形、并列句（…, and I can learn a lot about nature）、It is a great way to do sth.。词块地道：be full of、after class、do experiments、learn about、play the guitar、give shows、busy but colourful。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头（已给出）→ 地方 → 科目 → 社团 → 总结，与思维导图顺序完全一致。每段都按“是什么 → 为什么 / 能做什么 → 细节”展开；结尾 My school life is busy but colourful. 回扣标题，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题和开头照抄，分段清楚；校刊征文用第一人称，语气真诚自然；全文统一用一般现在时介绍日常校园生活。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 98 词，符合“100 词左右”（标题和开头不计入）；只用题目给定的“李华”，学校写 our school，没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I like library best.",
+            "right": "In our school, I like the library best.",
+            "why": "这里特指学校里的那座图书馆，library 前要加定冠词 the；like … best 是“最喜欢”。"
+          },
+          {
+            "wrong": "My favourite subject is science. Because it is interesting.",
+            "right": "My favourite subject is science. I like it because it is interesting and useful.",
+            "why": "because 引导的从句不能单独成句，前面要有主句（I like it）。"
+          },
+          {
+            "wrong": "I also join the Music Club.",
+            "right": "My favourite club is the Music Club.",
+            "why": "题目问的是 What's your favourite club?，要正面回答“最喜欢的社团是……”；而且 join 是“加入”这个一次性动作，表示“是社团成员”要说 I'm in the Music Club。"
+          },
+          {
+            "wrong": "In the club, I can play guitar and sing English song.",
+            "right": "In the club, I can sing English songs and play the guitar.",
+            "why": "演奏乐器要加 the（play the guitar）；song 是可数名词，泛指时用复数 songs。"
+          },
+          {
+            "wrong": "In science class, we often do experiment.",
+            "right": "In science class, we often do experiments.",
+            "why": "experiment（实验）是可数名词，“做实验”泛指时用复数 do experiments。"
+          },
+          {
+            "wrong": "只写 My favourite place is the library. My favourite subject is science. 不写原因",
+            "right": "每个 why 都用 because 写出具体理由：because it is quiet and full of interesting books / because it is interesting and useful",
+            "why": "思维导图里的 why 是要点的一部分，漏写理由就等于漏要点，会直接降档。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "like ... best",
+            "pos": "phr.",
+            "zh": "最喜欢……",
+            "note": "= sth. is one's favourite …",
+            "inEssay": "I like the library best",
+            "inEssayZh": "我最喜欢图书馆"
+          },
+          {
+            "w": "quiet",
+            "pos": "adj.",
+            "zh": "安静的",
+            "note": "注意与 quite（相当）区分拼写",
+            "inEssay": "it is quiet",
+            "inEssayZh": "那里很安静"
+          },
+          {
+            "w": "be full of",
+            "pos": "phr.",
+            "zh": "充满；有大量的",
+            "inEssay": "full of interesting books",
+            "inEssayZh": "有很多有趣的书"
+          },
+          {
+            "w": "storybook",
+            "pos": "n.",
+            "zh": "故事书",
+            "inEssay": "I often read storybooks there",
+            "inEssayZh": "我经常在那里读故事书"
+          },
+          {
+            "w": "after class",
+            "pos": "phr.",
+            "zh": "课后",
+            "note": "after school 放学后",
+            "inEssay": "after class",
+            "inEssayZh": "课后"
+          },
+          {
+            "w": "a great way to do sth.",
+            "pos": "phr.",
+            "zh": "做某事的好方法",
+            "inEssay": "It is a great way to relax.",
+            "inEssayZh": "这是一种很好的放松方式。"
+          },
+          {
+            "w": "relax",
+            "pos": "v.",
+            "zh": "放松",
+            "note": "relaxed adj. 感到放松的",
+            "inEssay": "to relax",
+            "inEssayZh": "放松"
+          },
+          {
+            "w": "favourite",
+            "pos": "adj.",
+            "zh": "最喜欢的",
+            "note": "美式拼写 favorite",
+            "inEssay": "My favourite subject is science.",
+            "inEssayZh": "我最喜欢的科目是科学。"
+          },
+          {
+            "w": "subject",
+            "pos": "n.",
+            "zh": "科目；学科",
+            "inEssay": "My favourite subject",
+            "inEssayZh": "我最喜欢的科目"
+          },
+          {
+            "w": "useful",
+            "pos": "adj.",
+            "zh": "有用的",
+            "note": "use v. 使用 → useful",
+            "inEssay": "it is interesting and useful",
+            "inEssayZh": "它既有趣又有用"
+          },
+          {
+            "w": "do experiments",
+            "pos": "phr.",
+            "zh": "做实验",
+            "inEssay": "we often do experiments",
+            "inEssayZh": "我们经常做实验"
+          },
+          {
+            "w": "learn about",
+            "pos": "phr.",
+            "zh": "学习（关于……的知识）；了解",
+            "inEssay": "learn a lot about nature",
+            "inEssayZh": "学到很多关于大自然的知识"
+          },
+          {
+            "w": "nature",
+            "pos": "n.",
+            "zh": "大自然",
+            "inEssay": "about nature",
+            "inEssayZh": "关于大自然"
+          },
+          {
+            "w": "club",
+            "pos": "n.",
+            "zh": "俱乐部；社团",
+            "note": "be in the … Club 是……社团的成员",
+            "inEssay": "My favourite club is the Music Club.",
+            "inEssayZh": "我最喜欢的社团是音乐社。"
+          },
+          {
+            "w": "play the guitar",
+            "pos": "phr.",
+            "zh": "弹吉他",
+            "note": "演奏乐器加 the；play basketball 等球类不加 the",
+            "inEssay": "play the guitar",
+            "inEssayZh": "弹吉他"
+          },
+          {
+            "w": "give a show",
+            "pos": "phr.",
+            "zh": "表演；演出",
+            "inEssay": "we give small shows for our classmates",
+            "inEssayZh": "我们为同学们做小型表演"
+          },
+          {
+            "w": "busy but colourful",
+            "pos": "phr.",
+            "zh": "忙碌却丰富多彩",
+            "note": "colourful 美式拼写 colorful",
+            "inEssay": "My school life is busy but colourful.",
+            "inEssayZh": "我的校园生活忙碌而丰富多彩。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "In our school, I like the library best because it is quiet and full of interesting books.",
+            "zh": "在我们学校里，我最喜欢图书馆，因为那里很安静，而且有很多有趣的书。",
+            "pattern": "I like + 地点 / 事物 + best because + 主语 + 谓语 …",
+            "note": "把“最喜欢哪里 + 为什么”放进一句，回答 Which … do you like best and why? 一类问题最省力。迁移：I like spring best because it is warm and green."
+          },
+          {
+            "en": "I like it because it is interesting and useful.",
+            "zh": "我喜欢它，因为它既有趣又有用。",
+            "pattern": "I like it because it is + adj. and adj.",
+            "note": "because 从句不能单独成句，前面一定要有主句。迁移：I like PE because it is fun and it makes me strong."
+          },
+          {
+            "en": "It is a great way to relax.",
+            "zh": "这是一种很好的放松方式。",
+            "pattern": "It is a great way to do sth.",
+            "note": "在说完一个活动之后补一句评价，让段落有感受、不平淡。迁移：Playing ping-pong is a great way to make friends."
+          },
+          {
+            "en": "In the club, I can sing English songs and play the guitar.",
+            "zh": "在社团里，我可以唱英文歌，还可以弹吉他。",
+            "pattern": "In the club, I can do A and do B.",
+            "note": "回答 What can you do? 直接用 can + 动词原形，两个动作用 and 连接。迁移：In the Art Club, I can draw pictures and make paper flowers."
+          },
+          {
+            "en": "My school life is busy but colourful.",
+            "zh": "我的校园生活忙碌而丰富多彩。",
+            "pattern": "My … is adj. but adj.",
+            "note": "用 but 连接两个形容词，一句话总结全文，适合作结尾句。迁移：My first week at school was tiring but exciting."
+          }
+        ],
+        "officialNote": "原卷参考范文正文 99 词。第三个分支写的是 I also join the Music Club.，没有直接回答“最喜欢的社团是哪个”，而 join 表示“加入”这一次性动作，说“是社团成员”应为 I'm in the Music Club。本范文用 My favourite club is the Music Club. 正面作答，分支①②都用 because 写出理由，正文 98 词。",
+        "wordCount": "正文 98 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

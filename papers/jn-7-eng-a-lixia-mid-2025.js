@@ -5864,7 +5864,370 @@ window.JINAN_PAPERS.push({
       "subtitle": "满分25分 · 词数100左右（开头和结尾已给出，不计入总词数）",
       "visualId": "eng7a_lx_mid_2025_q61_forum",
       "passage": "假定你是李华，来自新加坡的 Tom 在国际青少年发展论坛上发布了一则征友贴。你看到帖子后，想和他成为朋友。请你用英语给他写一封回帖，表达你的交友意愿，介绍你和你的家人，并分享你的学校生活，让他更好地了解你。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-      "modelEssay": "Hello, Tom! I’m Li Hua, a Grade 7 student from China. I saw your post in the forum and really want to be your friend. I live with my parents in a warm family. My dad likes playing sports, and my mom enjoys cooking delicious food. We often go hiking on weekends. At school, I have many friendly classmates and caring teachers. My favorite subject is English because it’s fun to learn new words and talk with others. After class, I join the football club and play with my friends. It makes me strong and happy. I hope we can share our daily lives and learn from each other. Please write to me.",
+      "modelEssay": "    Hello, Tom! I saw your post on the forum, and I'd like to be your friend. I'm Li Hua, a 12-year-old student from China. I'm friendly and outgoing, and I like playing ping-pong.\n    There are four people in my family: my parents, my little sister and me. My father is a doctor, and my mother is a teacher. My sister is only five, but she can sing very well. We are a happy family.\n    I enjoy my school life. I have many good friends at school. My favourite subject is English because it helps me make friends like you. After class, we often play football together.\n    Please write to me.",
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 论坛回帖（交友信）：回复 Tom 的征友贴，表达交友意愿并介绍自己、家人和学校生活",
+          "audience": "来自新加坡的 Tom——他在国际青少年发展论坛上发帖征友；你想和他成为朋友，让他更好地了解你",
+          "person": "第一人称（I / my / we）介绍自己、家人和学校；直接对 Tom 说话用 you",
+          "tense": "一般现在时为主（介绍自己、家人和日常学校生活：am, are, is, can, enjoy, play）；只有“我看到了你的帖子”是已经发生的事，用一般过去时（saw）",
+          "wordLimit": "原题要求词数 100 左右，开头 Hello, Tom! 和结尾 Please write to me. 已给出（印在回帖卡片上），不计入总词数。“左右”按 90–110 词把握，本文正文 104 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Hello, Tom!",
+            "Please write to me."
+          ],
+          "points": [
+            {
+              "point": "表达交友意愿",
+              "quote": "I saw your post on the forum, and I'd like to be your friend."
+            },
+            {
+              "point": "介绍你自己",
+              "quote": [
+                "I'm Li Hua, a 12-year-old student from China.",
+                "I'm friendly and outgoing, and I like playing ping-pong."
+              ]
+            },
+            {
+              "point": "介绍你的家人",
+              "quote": [
+                "There are four people in my family: my parents, my little sister and me.",
+                "My father is a doctor, and my mother is a teacher.",
+                "My sister is only five, but she can sing very well.",
+                "We are a happy family."
+              ]
+            },
+            {
+              "point": "分享你的学校生活",
+              "quote": [
+                "I enjoy my school life.",
+                "I have many good friends at school.",
+                "My favourite subject is English because it helps me make friends like you.",
+                "After class, we often play football together."
+              ]
+            }
+          ],
+          "notes": [
+            "看图：回帖卡片上印着 Hello, Tom! 和 Please write to me.，正文写在两者之间；卡片顶部的 RE: Tom-Making new friends 和用户名 Li Hua 是帖子标题和发帖人，不用抄进正文。",
+            "四个要点缺一不可：交友意愿、介绍自己、介绍家人、分享学校生活。题目最后一句“让他更好地了解你”说明每部分都要有具体内容，不能一句带过。",
+            "回帖第一句就要回应 Tom 的征友贴——先说“看到了你的帖子，想和你做朋友”，再做自我介绍，顺序才自然。",
+            "不得出现真实的人名、校名：自己用题目给定的“李华”，家人只写 my father / my mother / my sister，学校写 school，不写真实校名。",
+            "可以适当增加细节使行文连贯（如家人的职业、妹妹会唱歌、课后踢足球），但都要围绕“让 Tom 了解你”。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "第 1 段 · 开头 + 交友意愿 + 介绍自己（Hello, Tom! 已给出 + 3 句）",
+            "content": "看到帖子、想做朋友 → 姓名、年龄、国家 → 性格和爱好。",
+            "purpose": "先回应征友贴，再介绍自己，完成前两个要点。"
+          },
+          {
+            "part": "第 2 段 · 介绍家人（4 句）",
+            "content": "家里几口人（总说）→ 爸爸妈妈的职业 → 妹妹的年龄和特长 → 一句总结。",
+            "purpose": "先总后分，家人一个一个介绍，最后一句收住这一段。"
+          },
+          {
+            "part": "第 3 段 · 分享学校生活（4 句）",
+            "content": "总体感受 → 朋友 → 最喜欢的科目及原因 → 课后活动。",
+            "purpose": "从感受、人、学习、活动四个方面写学校生活，具体而不空泛。"
+          },
+          {
+            "part": "第 4 段 · 结尾（已给出）",
+            "content": "Please write to me.",
+            "purpose": "回帖以邀请回复收尾，与交友意愿呼应。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "接在 Hello, Tom! 后面，先回应征友贴",
+            "detail": "回帖的第一句要说明“我为什么给你回帖”：I saw your post on the forum（我在论坛上看到了你的帖子），再用 and 接上交友意愿 I'd like to be your friend（我想和你做朋友）。看到帖子是已经发生的事，用过去式 saw；I'd like to do sth. = I would like to do sth.，语气比 I want to 更礼貌。",
+            "write": [
+              "Hello, Tom!",
+              "I saw your post on the forum, and I'd like to be your friend."
+            ],
+            "why": "第一个要点“交友意愿”在开头就清楚地表达出来，回帖目的一目了然。"
+          },
+          {
+            "title": "介绍自己：姓名、年龄、国家一句说完",
+            "detail": "用同位语把信息放进一句：I'm Li Hua, a 12-year-old student from China.。a 12-year-old student 中 12-year-old 是带连字符的形容词，year 不加 s；from China 告诉新加坡的 Tom 你来自哪个国家，这对国际论坛上的交友很重要。",
+            "write": "I'm Li Hua, a 12-year-old student from China.",
+            "why": "一句话交代三条基本信息，简洁准确；12-year-old 这种复合形容词用得对，是语言亮点。"
+          },
+          {
+            "title": "再写性格和爱好",
+            "detail": "交朋友最想知道对方是什么样的人、喜欢做什么。用两个形容词写性格：I'm friendly and outgoing；再用 and 接爱好：I like playing ping-pong.，like 后接动词 -ing，ping-pong 前不加 the。到这里，“介绍自己”这个要点就完整了。",
+            "write": "I'm friendly and outgoing, and I like playing ping-pong.",
+            "why": "性格 + 爱好让自我介绍具体可感，Tom 读完就知道你是个什么样的人。"
+          },
+          {
+            "title": "介绍家人：先总说人数，再一个一个说",
+            "detail": "第二段开头用 There be 总说：There are four people in my family: my parents, my little sister and me.，冒号后列出成员，“我”放最后并用宾格 me。接着分说：父母用两个结构相同的短句加 and：My father is a doctor, and my mother is a teacher.。再写妹妹，用 but 形成转折：My sister is only five, but she can sing very well.（年纪小却唱得好），can 后接动词原形 sing。",
+            "write": [
+              "There are four people in my family: my parents, my little sister and me.",
+              "My father is a doctor, and my mother is a teacher.",
+              "My sister is only five, but she can sing very well."
+            ],
+            "why": "先总后分，层次清楚；and、but 让句子之间有了逻辑，不是简单的罗列。"
+          },
+          {
+            "title": "用一句话收住家庭这一段",
+            "detail": "介绍完成员后加一句总结：We are a happy family.，简单却温暖，让“家人”这一段有头有尾，也自然过渡到下一段。",
+            "write": "We are a happy family.",
+            "why": "段末总结句让结构完整，段落之间衔接更顺。"
+          },
+          {
+            "title": "分享学校生活：感受 → 朋友 → 科目及原因",
+            "detail": "第三段先用一句总体感受开头：I enjoy my school life.（enjoy 后接名词）。然后写学校里的人：I have many good friends at school.。再写学习：My favourite subject is English because it helps me make friends like you.，原因写成“它能帮我结交像你这样的朋友”，help sb. do sth. 后面用动词原形，like you 中的 like 是介词“像”——这个理由和“交朋友”的主题紧紧扣在一起。",
+            "write": [
+              "I enjoy my school life.",
+              "I have many good friends at school.",
+              "My favourite subject is English because it helps me make friends like you."
+            ],
+            "why": "学校生活有感受、有人、有学习，原因句还回扣了交友主题，内容切题又不空泛。"
+          },
+          {
+            "title": "补一个课后活动，再接上给出的结尾",
+            "detail": "学校生活最后写一项课后活动：After class, we often play football together.，频率副词 often 放在实义动词 play 前，球类运动 football 前不加 the，together 说明是和朋友们一起。写完接上卡片上印好的 Please write to me.，回帖完整结束。",
+            "write": [
+              "After class, we often play football together.",
+              "Please write to me."
+            ],
+            "why": "课后活动让学校生活更生动；结尾邀请回信，与开头的交友意愿首尾呼应。"
+          },
+          {
+            "title": "交卷前五项自查",
+            "detail": "① 四个要点（交友意愿、自己、家人、学校生活）是否都有对应句；② 时态：只有 saw 用过去式，其余用一般现在时；③ 细节：a 12-year-old student、like playing、There are four people、can sing、it helps me make friends、play football；④ 正文 104 词，在 90–110 词之间；⑤ 没有真实的人名、校名。",
+            "why": "要点、语言、格式、字数逐项落实，就是第一档的标准。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "第一档要求：完全完成写作任务，覆盖所有内容要点；语言准确，结构恰当；行文连贯；达到写作目的。本文四个要点都写得具体充分，没有语法和拼写错误，三段正文分别对应“自己、家人、学校生活”，完全符合第一档。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "交友意愿（I'd like to be your friend）、介绍自己（姓名、年龄、国家、性格、爱好）、介绍家人（人数、父母职业、妹妹的特长）、分享学校生活（感受、朋友、最喜欢的科目及原因、课后活动）全部写到；最喜欢英语的原因 it helps me make friends like you 回扣了交友主题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。用到了七年级上册的核心结构：I'd like to do、复合形容词 a 12-year-old student、like doing、There be、can + 动词原形、because 原因状语从句、help sb. do sth.；并列连词 and、but 使句子有逻辑；make friends、play football、after class 等词块地道。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头回应征友贴 → 自己 → 家人（先总后分，段末总结）→ 学校生活（感受统领）→ 邀请回信，层次清楚；We are a happy family.、I enjoy my school life. 这样的总结句、主题句让段落衔接自然。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "回帖格式与卡片一致：以 Hello, Tom! 开头，以 Please write to me. 结尾；对同龄人说话，语气真诚友好，符合交友回帖的场合。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 104 词，符合“100 词左右”（开头和结尾不计入）；只用题目给定的“李华”，没有真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "I want to make friend with you.",
+            "right": "I'd like to be your friend. / I'd like to make friends with you.",
+            "why": "make friends with sb. 中 friends 必须用复数；I'd like to 比 I want to 更礼貌。"
+          },
+          {
+            "wrong": "I'm a 12-years-old student.",
+            "right": "I'm a 12-year-old student. / I'm 12 years old.",
+            "why": "带连字符的复合形容词作定语时，名词用单数 year；单独说年龄才用 12 years old。"
+          },
+          {
+            "wrong": "There have four people in my family.",
+            "right": "There are four people in my family.",
+            "why": "表示“有”用 There be 句型，不能写成 There have；people 是复数，用 are。"
+          },
+          {
+            "wrong": "My sister can sings very well.",
+            "right": "My sister can sing very well.",
+            "why": "情态动词 can 后面接动词原形，不加 -s。"
+          },
+          {
+            "wrong": "English helps me to making friends.",
+            "right": "English helps me make friends.",
+            "why": "help sb. do sth. / help sb. to do sth.，to 后面接动词原形，不用 -ing。"
+          },
+          {
+            "wrong": "After class, we often play the football together.",
+            "right": "After class, we often play football together.",
+            "why": "球类运动前不加 the（play football / play ping-pong）；乐器前才加 the（play the guitar）。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "post",
+            "pos": "n.",
+            "zh": "帖子；（网上发布的）消息",
+            "note": "也可作动词：post a message 发帖",
+            "inEssay": "I saw your post on the forum",
+            "inEssayZh": "我在论坛上看到了你的帖子"
+          },
+          {
+            "w": "forum",
+            "pos": "n.",
+            "zh": "论坛",
+            "note": "网络论坛常用 on the forum",
+            "inEssay": "on the forum",
+            "inEssayZh": "在论坛上"
+          },
+          {
+            "w": "I'd like to do sth.",
+            "pos": "phr.",
+            "zh": "我想要做某事",
+            "note": "I'd = I would；比 I want to 更礼貌",
+            "inEssay": "I'd like to be your friend",
+            "inEssayZh": "我很想和你做朋友"
+          },
+          {
+            "w": "12-year-old",
+            "pos": "adj.",
+            "zh": "12 岁的",
+            "note": "作定语，year 用单数",
+            "inEssay": "a 12-year-old student from China",
+            "inEssayZh": "一名来自中国的 12 岁学生"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的",
+            "inEssay": "I'm friendly and outgoing",
+            "inEssayZh": "我待人友好、性格外向"
+          },
+          {
+            "w": "outgoing",
+            "pos": "adj.",
+            "zh": "外向的",
+            "inEssay": "friendly and outgoing",
+            "inEssayZh": "友好又外向"
+          },
+          {
+            "w": "like doing sth.",
+            "pos": "phr.",
+            "zh": "喜欢做某事",
+            "inEssay": "I like playing ping-pong",
+            "inEssayZh": "我喜欢打乒乓球"
+          },
+          {
+            "w": "little sister",
+            "pos": "phr.",
+            "zh": "妹妹",
+            "note": "little brother 弟弟",
+            "inEssay": "my little sister",
+            "inEssayZh": "我的妹妹"
+          },
+          {
+            "w": "doctor",
+            "pos": "n.",
+            "zh": "医生",
+            "inEssay": "My father is a doctor",
+            "inEssayZh": "我爸爸是一名医生"
+          },
+          {
+            "w": "sing well",
+            "pos": "phr.",
+            "zh": "唱歌唱得好",
+            "note": "well 是副词，修饰动词",
+            "inEssay": "she can sing very well",
+            "inEssayZh": "她歌唱得很好"
+          },
+          {
+            "w": "enjoy",
+            "pos": "v.",
+            "zh": "喜欢；享受",
+            "note": "enjoy sth. / enjoy doing sth.",
+            "inEssay": "I enjoy my school life.",
+            "inEssayZh": "我很喜欢我的校园生活。"
+          },
+          {
+            "w": "school life",
+            "pos": "phr.",
+            "zh": "校园生活",
+            "inEssay": "my school life",
+            "inEssayZh": "我的校园生活"
+          },
+          {
+            "w": "help sb. do sth.",
+            "pos": "phr.",
+            "zh": "帮助某人做某事",
+            "note": "= help sb. to do sth.",
+            "inEssay": "it helps me make friends",
+            "inEssayZh": "它能帮我交朋友"
+          },
+          {
+            "w": "make friends",
+            "pos": "phr.",
+            "zh": "交朋友",
+            "note": "make friends with sb. 和某人交朋友",
+            "inEssay": "make friends like you",
+            "inEssayZh": "结交像你这样的朋友"
+          },
+          {
+            "w": "after class",
+            "pos": "phr.",
+            "zh": "课后",
+            "inEssay": "After class",
+            "inEssayZh": "课后"
+          },
+          {
+            "w": "play football",
+            "pos": "phr.",
+            "zh": "踢足球",
+            "note": "球类前不加 the",
+            "inEssay": "we often play football together",
+            "inEssayZh": "我们经常一起踢足球"
+          },
+          {
+            "w": "write to sb.",
+            "pos": "phr.",
+            "zh": "给某人写信",
+            "inEssay": "Please write to me.",
+            "inEssayZh": "请给我回信吧。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I saw your post on the forum, and I'd like to be your friend.",
+            "zh": "我在论坛上看到了你的帖子，我很想和你做朋友。",
+            "pattern": "I saw your …, and I'd like to …",
+            "note": "回帖、回信的万能开头：先说看到了什么，再说想做什么。迁移：I saw your e-mail, and I'd like to tell you about my school."
+          },
+          {
+            "en": "I'm Li Hua, a 12-year-old student from China.",
+            "zh": "我叫李华，是一名来自中国的 12 岁学生。",
+            "pattern": "I'm + 姓名, a + 数字-year-old + 名词 + from + 国家.",
+            "note": "逗号后的部分是同位语，补充说明“我是谁”。迁移：This is my brother, a 6-year-old boy."
+          },
+          {
+            "en": "There are four people in my family: my parents, my little sister and me.",
+            "zh": "我家有四口人：我的爸爸妈妈、我的妹妹和我。",
+            "pattern": "There are + 数字 + people in my family: A, B and me.",
+            "note": "介绍家庭的开头句，冒号后列出成员，“我”放最后用 me。迁移：There are three people in my family: my father, my mother and me."
+          },
+          {
+            "en": "My sister is only five, but she can sing very well.",
+            "zh": "我妹妹只有五岁，但她歌唱得很好。",
+            "pattern": "… is only …, but … can … very well.",
+            "note": "用 but 写出“反差”，人物一下子就生动了。迁移：My grandpa is 70, but he can swim very well."
+          },
+          {
+            "en": "My favourite subject is English because it helps me make friends like you.",
+            "zh": "我最喜欢的科目是英语，因为它能帮我结交像你这样的朋友。",
+            "pattern": "My favourite … is … because it helps me do sth.",
+            "note": "原因写得与写作目的相关，比 because it's interesting 更有说服力。迁移：My favourite subject is science because it helps me understand the world."
+          }
+        ],
+        "officialNote": "原卷官方例文正文 107 词，内容完整；其中 After class, I join the football club … 一句用 join（加入，一次性动作）表示经常性的课后活动，不够准确。本范文正文 104 词，“介绍自己”写出姓名、年龄、国家、性格和爱好，家人逐一介绍，学校生活写朋友、最喜欢的科目及原因和课后活动。",
+        "wordCount": "正文 104 词（不含题目已给出的部分）"
+      },
       "translation": [
         {
           "para": 1,
@@ -5873,99 +6236,48 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 2,
-          "en": "I’m Li Hua, a Grade 7 student from China.",
-          "zh": "我叫李华，是一名来自中国的七年级学生。",
-          "words": [
-            {
-              "w": "Grade 7",
-              "pos": "phr.",
-              "zh": "七年级"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I saw your post in the forum and really want to be your friend.",
-          "zh": "我在论坛上看到了你的帖子，非常想和你交朋友。",
+          "para": 1,
+          "en": "I saw your post on the forum, and I'd like to be your friend.",
+          "zh": "我在论坛上看到了你的帖子，我很想和你做朋友。",
           "words": [
             {
               "w": "post",
               "pos": "n.",
-              "zh": "帖子"
+              "zh": "帖子；（网上发布的）消息"
             },
             {
               "w": "forum",
               "pos": "n.",
               "zh": "论坛"
+            },
+            {
+              "w": "I'd like to do sth.",
+              "pos": "phr.",
+              "zh": "我想要做某事（I'd = I would）"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "I live with my parents in a warm family.",
-          "zh": "我和父母生活在一个温暖的家庭里。",
+          "para": 1,
+          "en": "I'm Li Hua, a 12-year-old student from China.",
+          "zh": "我叫李华，是一名来自中国的 12 岁学生。",
           "words": [
             {
-              "w": "live with",
-              "pos": "phr.",
-              "zh": "和……一起生活"
-            },
-            {
-              "w": "parent",
-              "pos": "n.",
-              "zh": "父亲；母亲"
-            },
-            {
-              "w": "warm",
+              "w": "12-year-old",
               "pos": "adj.",
-              "zh": "温暖的"
+              "zh": "12 岁的"
+            },
+            {
+              "w": "be from",
+              "pos": "phr.",
+              "zh": "来自"
             }
           ]
         },
         {
-          "para": 2,
-          "en": "My dad likes playing sports, and my mom enjoys cooking delicious food.",
-          "zh": "我爸爸喜欢运动，我妈妈喜欢做美味的饭菜。",
-          "words": [
-            {
-              "w": "play sports",
-              "pos": "phr.",
-              "zh": "做运动"
-            },
-            {
-              "w": "enjoy doing sth",
-              "pos": "phr.",
-              "zh": "喜欢做某事"
-            },
-            {
-              "w": "delicious",
-              "pos": "adj.",
-              "zh": "美味的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "We often go hiking on weekends.",
-          "zh": "周末我们经常去远足。",
-          "words": [
-            {
-              "w": "go hiking",
-              "pos": "phr.",
-              "zh": "去远足；去徒步旅行"
-            },
-            {
-              "w": "on weekends",
-              "pos": "phr.",
-              "zh": "在周末"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "At school, I have many friendly classmates and caring teachers.",
-          "zh": "在学校里，我有许多友好的同学和关心我们的老师。",
+          "para": 1,
+          "en": "I'm friendly and outgoing, and I like playing ping-pong.",
+          "zh": "我待人友好、性格外向，喜欢打乒乓球。",
           "words": [
             {
               "w": "friendly",
@@ -5973,107 +6285,154 @@ window.JINAN_PAPERS.push({
               "zh": "友好的"
             },
             {
-              "w": "caring",
+              "w": "outgoing",
               "pos": "adj.",
-              "zh": "关心他人的；有爱心的"
+              "zh": "外向的"
+            },
+            {
+              "w": "play ping-pong",
+              "pos": "phr.",
+              "zh": "打乒乓球"
             }
           ]
         },
         {
           "para": 2,
-          "en": "My favorite subject is English because it’s fun to learn new words and talk with others.",
-          "zh": "我最喜欢的科目是英语，因为学习新单词、和别人交流很有趣。",
+          "en": "There are four people in my family: my parents, my little sister and me.",
+          "zh": "我家有四口人：我的爸爸妈妈、我的妹妹和我。",
           "words": [
             {
-              "w": "favorite",
+              "w": "parents",
+              "pos": "n.",
+              "zh": "父母（parent 的复数）"
+            },
+            {
+              "w": "little sister",
+              "pos": "phr.",
+              "zh": "妹妹"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "My father is a doctor, and my mother is a teacher.",
+          "zh": "我爸爸是一名医生，我妈妈是一名老师。",
+          "words": [
+            {
+              "w": "doctor",
+              "pos": "n.",
+              "zh": "医生"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "My sister is only five, but she can sing very well.",
+          "zh": "我妹妹只有五岁，但她歌唱得很好。",
+          "words": [
+            {
+              "w": "only",
+              "pos": "adv.",
+              "zh": "只；仅仅"
+            },
+            {
+              "w": "sing well",
+              "pos": "phr.",
+              "zh": "唱歌唱得好"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We are a happy family.",
+          "zh": "我们是幸福的一家人。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I enjoy my school life.",
+          "zh": "我很喜欢我的校园生活。",
+          "words": [
+            {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "喜欢；享受"
+            },
+            {
+              "w": "school life",
+              "pos": "phr.",
+              "zh": "校园生活"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I have many good friends at school.",
+          "zh": "我在学校有很多好朋友。",
+          "words": [
+            {
+              "w": "at school",
+              "pos": "phr.",
+              "zh": "在学校"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My favourite subject is English because it helps me make friends like you.",
+          "zh": "我最喜欢的科目是英语，因为它能帮我结交像你这样的朋友。",
+          "words": [
+            {
+              "w": "favourite",
               "pos": "adj.",
               "zh": "最喜欢的"
             },
             {
               "w": "subject",
               "pos": "n.",
-              "zh": "科目"
+              "zh": "科目；学科"
             },
             {
-              "w": "it's fun to do sth",
+              "w": "help sb. do sth.",
               "pos": "phr.",
-              "zh": "做某事很有趣"
+              "zh": "帮助某人做某事"
             },
             {
-              "w": "others",
-              "pos": "pron.",
-              "zh": "别人"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "After class, I join the football club and play with my friends.",
-          "zh": "下课后，我参加足球社团的活动，和朋友们一起玩球。",
-          "words": [
-            {
-              "w": "after class",
+              "w": "make friends",
               "pos": "phr.",
-              "zh": "下课后"
+              "zh": "交朋友"
             },
             {
-              "w": "join",
-              "pos": "v.",
-              "zh": "加入；参加"
-            },
-            {
-              "w": "club",
-              "pos": "n.",
-              "zh": "俱乐部；社团"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "It makes me strong and happy.",
-          "zh": "这让我既强壮又快乐。",
-          "words": [
-            {
-              "w": "make sb + adj.",
-              "pos": "phr.",
-              "zh": "使某人……"
-            },
-            {
-              "w": "strong",
-              "pos": "adj.",
-              "zh": "强壮的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "I hope we can share our daily lives and learn from each other.",
-          "zh": "我希望我们能分享彼此的日常生活，互相学习。",
-          "words": [
-            {
-              "w": "share",
-              "pos": "v.",
-              "zh": "分享"
-            },
-            {
-              "w": "daily",
-              "pos": "adj.",
-              "zh": "日常的"
-            },
-            {
-              "w": "learn from each other",
-              "pos": "phr.",
-              "zh": "互相学习"
+              "w": "like",
+              "pos": "prep.",
+              "zh": "像"
             }
           ]
         },
         {
           "para": 3,
+          "en": "After class, we often play football together.",
+          "zh": "课后，我们经常一起踢足球。",
+          "words": [
+            {
+              "w": "after class",
+              "pos": "phr.",
+              "zh": "课后"
+            },
+            {
+              "w": "play football",
+              "pos": "phr.",
+              "zh": "踢足球"
+            }
+          ]
+        },
+        {
+          "para": 4,
           "en": "Please write to me.",
           "zh": "请给我回信吧。",
           "words": [
             {
-              "w": "write to sb",
+              "w": "write to sb.",
               "pos": "phr.",
               "zh": "给某人写信"
             }
@@ -6084,47 +6443,52 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "假定你是李华，来自新加坡的 Tom 在国际青少年发展论坛上发布了一则征友贴。你看到帖子后，想和他成为朋友。请你用英语给他写一封回帖，表达你的交友意愿，介绍你和你的家人，并分享你的学校生活，让他更好地了解你。\n注意：1. 词数 100 左右，开头和结尾已给出，不计入总词数；2. 可适当增加细节，以使行文连贯；3. 不得出现真实的人名、校名等相关信息。",
-          "answer": "Hello, Tom! I’m Li Hua, a Grade 7 student from China. I saw your post in the forum and really want to be your friend. I live with my parents in a warm family. My dad likes playing sports, and my mom enjoys cooking delicious food. We often go hiking on weekends. At school, I have many friendly classmates and caring teachers. My favorite subject is English because it’s fun to learn new words and talk with others. After class, I join the football club and play with my friends. It makes me strong and happy. I hope we can share our daily lives and learn from each other. Please write to me.",
+          "answer": "    Hello, Tom! I saw your post on the forum, and I'd like to be your friend. I'm Li Hua, a 12-year-old student from China. I'm friendly and outgoing, and I like playing ping-pong.\n    There are four people in my family: my parents, my little sister and me. My father is a doctor, and my mother is a teacher. My sister is only five, but she can sing very well. We are a happy family.\n    I enjoy my school life. I have many good friends at school. My favourite subject is English because it helps me make friends like you. After class, we often play football together.\n    Please write to me.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 论坛回帖（交友：介绍自己、家人与学校生活）",
-          "analysis": "**① 审题**：文体是论坛回帖（开头 Hello, Tom! 和结尾 Please write to me. 已给出）；人称以第一人称为主，对 Tom 用 you；时态以一般现在时为主，说到看帖这件已发生的事用过去时 saw；词数 100 左右。\n**② 要点落实**：要点一“表达交友意愿”——I saw your post in the forum and really want to be your friend.；要点二“介绍你和你的家人”——I’m Li Hua, a Grade 7 student from China.；My dad likes playing sports, and my mom enjoys cooking delicious food. We often go hiking on weekends.；要点三“分享学校生活”——友好的同学和关心人的老师、最喜欢的科目及原因、课后参加足球社团。\n**③ 结构与亮点**：自我介绍 + 交友意愿 → 家人 → 学校生活 → 结尾 I hope we can share our daily lives and learn from each other. 表达期待；because 说明原因、it’s fun to do、It makes me strong and happy、learn from each other 等表达都值得积累。\n**④ 写作提醒**：介绍家人要写出具体的人和他们的爱好，不要只说“我家有几口人”；注意第三人称单数 likes / enjoys；不要写真实的姓名和校名。\n官方参考答案：见范文。",
+          "knowledgePoint": "书面表达 · 论坛回帖（表达交友意愿，介绍自己、家人和学校生活）",
+          "analysis": "**① 审题**：给新加坡的 Tom 写论坛回帖；第一人称，一般现在时为主，“看到帖子”用过去时；开头 Hello, Tom! 和结尾 Please write to me. 印在回帖卡片上，不计入词数；正文 100 词左右；不写真实的人名、校名。\n**② 要点**：四个——交友意愿；介绍自己；介绍家人；分享学校生活。\n**③ 结构**：回应征友贴 + 介绍自己 → 家人（先总后分）→ 学校生活（感受、朋友、科目及原因、课后活动）→ 结尾（已给出）。\n**④ 语言**：I'd like to be your friend；a 12-year-old student；There are four people in my family: …；can sing very well；it helps me make friends like you；play football。\n满分范文正文 104 词，见本题“满分参考范文”与“满分写作思路”。",
           "handout": {
-            "core": "三要点逐一落实：交友意愿 → 自己和家人 → 学校生活，再用期待句结尾。",
-            "trap": "不要漏写“介绍你自己”；第三人称单数别漏 -s；不要写真实姓名、校名。",
+            "core": "先回应征友贴（看到帖子、想做朋友），再分三段介绍自己、家人、学校生活。",
+            "trap": "make friend（应为 friends）；a 12-years-old student；There have；can sings；play the football。",
             "vocab": [
-              "post n. 帖子",
-              "go hiking 去远足",
-              "learn from each other 互相学习"
+              "I saw your post on the forum. 我在论坛上看到了你的帖子。",
+              "I'd like to be your friend. 我想和你做朋友。",
+              "There are four people in my family. 我家有四口人。",
+              "help sb. do sth. 帮助某人做某事"
             ]
           }
         }
       ],
       "handout": {
-        "title": "书面表达 · 回复交友帖：审题、结构与高分句型",
+        "title": "书面表达《回复 Tom 的征友贴》· 交友回帖写作讲义",
         "corePoints": [
-          "审题要点：① 文体是论坛回帖（开头 Hello, Tom! 与结尾 Please write to me. 已给出）；② 以第一人称为主，时态以一般现在时为主；③ 三个要点：表达交友意愿、介绍你和你的家人、分享学校生活；④ 词数 100 左右，不出现真实的人名、校名。",
-          "结构：自我介绍 + 交友意愿 → 家人（成员 + 爱好 + 共同活动）→ 学校生活（同学老师 + 最喜欢的科目 + 课后活动）→ 表达期待。",
-          "高分句型：I saw your post … and really want to be your friend.；My dad likes doing …, and my mom enjoys doing …；My favorite subject is … because it’s fun to …；It makes me strong and happy.；I hope we can … and learn from each other.",
-          "范文亮点：每个要点都有具体细节（爸爸爱运动、妈妈爱做饭、周末一起远足、参加足球社团）；用 because、and 连接句子，读起来连贯自然。",
-          "常见失分点：漏写某个要点；第三人称单数忘加 -s（likes / enjoys）；句子过于简单、重复（I like … I like …）。"
+          "审题：给新加坡的 Tom 写论坛回帖；第一人称，一般现在时为主（只有 I saw your post 用过去时）；开头 Hello, Tom! 和结尾 Please write to me. 已给出，不计入词数；四个要点——交友意愿、介绍自己、介绍家人、分享学校生活；100 词左右；不写真实的人名、校名。",
+          "结构：回应征友贴 + 介绍自己（I saw your post on the forum, and I'd like to be your friend. I'm Li Hua, a 12-year-old student from China.）→ 家人（先总后分，段末总结）→ 学校生活（感受 → 朋友 → 科目及原因 → 课后活动）→ 结尾（已给出）。",
+          "范文要点句：There are four people in my family: my parents, my little sister and me.；My sister is only five, but she can sing very well.；My favourite subject is English because it helps me make friends like you.",
+          "高分细节：a 12-year-old student（year 不加 s）；like playing；There are（不是 There have）；can sing（can 后接原形）；help me make friends；play football（球类不加 the）。",
+          "让内容为“交朋友”服务：原因、细节都尽量和“让 Tom 了解你、和 Tom 做朋友”联系起来。"
         ],
         "vocabulary": [
-          "post 帖子",
+          "post n. 帖子",
           "forum 论坛",
-          "warm 温暖的",
-          "enjoy doing 喜欢做",
-          "delicious 美味的",
-          "go hiking 去远足",
-          "on weekends 在周末",
+          "I'd like to do 我想要做……",
+          "12-year-old 12 岁的",
           "friendly 友好的",
-          "caring 关心他人的",
-          "favorite subject 最喜欢的科目",
-          "join the club 加入社团",
-          "share 分享",
-          "daily life 日常生活",
-          "learn from each other 互相学习"
+          "outgoing 外向的",
+          "play ping-pong 打乒乓球",
+          "parents 父母",
+          "little sister 妹妹",
+          "doctor 医生",
+          "sing well 唱歌唱得好",
+          "enjoy 喜欢；享受",
+          "school life 校园生活",
+          "help sb. do sth. 帮助某人做某事",
+          "make friends 交朋友",
+          "after class 课后",
+          "play football 踢足球",
+          "write to sb. 给某人写信"
         ],
-        "tips": "动笔前先列提纲：每个要点写 2—3 句；写完检查要点是否齐全、时态和第三人称单数是否正确、词数是否在 100 左右（范文正文约 107 词）。"
+        "tips": "回帖要“先回应、再介绍”：第一句说看到了帖子、想做朋友。三段正文各管一个要点（自己 / 家人 / 学校生活），每段先总后分。正文以 90–110 词为宜（Hello, Tom! 和 Please write to me. 不计入），本范文 104 词。"
       }
     }
   ]

@@ -3937,35 +3937,37 @@ window.JINAN_PAPERS.push({
       "title": "八、书面表达 · My Shining Classmate（满分25分）",
       "type": "writing",
       "instruction": "学校公众号新开设“身边的榜样”专栏，请你作为“推荐人”，为你的一位好朋友创建一份“个人风采档案”（词数100左右），题目：My Shining Classmate。\n包含三个板块：\n1.【基本信息站】介绍他/她的年龄、生日和家庭成员构成；\n2.【校园生活圈】描述他/她在学校的生活（最喜爱的科目及原因、印象深刻的老师、参与的社团或课外活动）；\n3.【闪光时刻】用一两句话说说他/她身上最让你欣赏的一个品质或习惯（如乐于助人、学习认真、有创意等）。",
-      "modelEssay": "My Shining Classmate\n\nToday I want to introduce my best friend, Lin Tao, as a role model in our class. He is 13 years old and his birthday is on May 12th. There are four people in his family: his parents, his little sister and him.\n\nAt school, Lin Tao's favourite subject is maths because he thinks solving maths problems is fun and useful. His favourite teacher is Mr Zhang, who always makes classes lively. After class, Lin Tao joins the Robotics Club and enjoys making small robots with his teammates.\n\nWhat makes him shine most is that he is always ready to help others. Whenever classmates have difficulty with homework, he explains it patiently. He is truly a shining classmate we can all learn from!",
+      "modelEssay": "My Shining Classmate\n    I'd like to introduce my best friend Lin Tao. He is 13 years old, and his birthday is on May 12th. There are four people in his family: his parents, his little sister and him.\n    At school, his favorite subject is math because he thinks solving problems is fun. His favorite teacher is our math teacher because her classes are lively. After class, he often makes robots in the Robot Club.\n    What I admire most about him is that he is always ready to help others. When we have trouble with our homework, he explains the problems to us patiently. He is really a shining classmate!",
       "handout": {
         "title": "书面表达《My Shining Classmate》· 审题、结构与高分句型",
         "corePoints": [
-          "审题要点：为好朋友写一份“个人风采档案”，是介绍他人的文章，主体用一般现在时、第三人称单数；三个板块缺一不可：① 基本信息（年龄、生日、家庭成员）；② 校园生活（最喜爱的科目及原因、印象深刻的老师、参加的社团或课外活动）；③ 闪光时刻（最欣赏的一个品质或习惯）。词数 100 左右。",
-          "结构：三段式，一个板块一段。开头点题（Today I want to introduce my best friend …），中间写校园生活，结尾写品质并收束全文（He is truly a shining classmate we can all learn from!）。",
-          "基本信息句型：He is 13 years old. / His birthday is on May 12th. / There are four people in his family: …",
-          "校园生活句型：His favourite subject is … because …；His favourite teacher is …, who …；He joins the … Club and enjoys doing …",
-          "范文亮点：who 引导的定语从句（Mr Zhang, who always makes classes lively）、what 引导的主语从句（What makes him shine most is that …）、whenever 引导的状语从句、have difficulty with、结尾用 learn from 呼应“身边的榜样”。"
+          "审题：为好朋友写“个人风采档案”，标题 My Shining Classmate 已给出；介绍他人用一般现在时、第三人称单数；三个板块七项信息：① 年龄、生日、家庭成员；② 最喜爱的科目及原因、印象深刻的老师、社团或课外活动；③ 最欣赏的一个品质或习惯（一两句话）；100 词左右。",
+          "结构：三段式，一个板块一段。第 1 段 I'd like to introduce my best friend … + 基本信息；第 2 段科目、老师、社团各一句；第 3 段品质 + 例子 + He is really a shining classmate!",
+          "基本信息句型：He is 13 years old, and his birthday is on May 12th. / There are four people in his family: his parents, his little sister and him.",
+          "校园生活句型：his favorite subject is math because he thinks solving problems is fun；His favorite teacher is … because …；After class, he often makes robots in the Robot Club.",
+          "闪光时刻句型：What I admire most about him is that he is always ready to help others. + When we have trouble with our homework, he explains the problems to us patiently."
         ],
         "vocabulary": [
           "introduce 介绍",
-          "role model 榜样",
-          "favourite subject 最喜欢的科目",
-          "solve problems 解决问题",
-          "lively 生动的；活跃的",
-          "join the … Club 加入……社团",
-          "teammate 队友",
-          "shine 发光；出众",
-          "be ready to help others 乐于助人",
-          "have difficulty with 在……方面有困难",
-          "patiently 耐心地",
-          "learn from 向……学习"
+          "birthday 生日",
+          "favorite subject 最喜欢的科目",
+          "solve problems 解题",
+          "lively 生动的",
+          "after class 课后",
+          "robot 机器人",
+          "club 社团",
+          "admire 欣赏",
+          "be ready to do sth. 乐于做某事",
+          "have trouble with 在……方面有困难",
+          "explain 讲解",
+          "patiently 耐心地"
         ],
-        "tips": "写完后逐句检查第三人称单数（thinks、makes、joins、enjoys、explains）和日期写法（on May 12th）；如果还不会用定语从句，也可以用简单句把三个板块写完整——要点齐全、语言正确比句式复杂更重要。"
+        "tips": "写完逐句检查第三人称单数（thinks、makes、explains）和日期写法（on May 12th）；【闪光时刻】只写一个品质，用一个例子说明，比罗列一串形容词更有说服力。"
       },
       "translation": [
         {
           "para": 1,
+          "heading": true,
           "en": "My Shining Classmate",
           "zh": "我的闪光同学",
           "words": [
@@ -3979,31 +3981,35 @@ window.JINAN_PAPERS.push({
               "pos": "n.",
               "zh": "同学"
             }
-          ],
-          "heading": true
+          ]
         },
         {
           "para": 2,
-          "en": "Today I want to introduce my best friend, Lin Tao, as a role model in our class.",
-          "zh": "今天，我想把我最好的朋友林涛作为我们班的榜样介绍给大家。",
+          "en": "I'd like to introduce my best friend Lin Tao.",
+          "zh": "我想介绍一下我最好的朋友林涛。",
           "words": [
+            {
+              "w": "I'd like to do sth.",
+              "pos": "phr.",
+              "zh": "我想要做某事（I'd = I would）"
+            },
             {
               "w": "introduce",
               "pos": "v.",
               "zh": "介绍"
-            },
-            {
-              "w": "role model",
-              "pos": "phr.",
-              "zh": "榜样"
             }
           ]
         },
         {
           "para": 2,
-          "en": "He is 13 years old and his birthday is on May 12th.",
-          "zh": "他今年 13 岁，生日是 5 月 12 日。",
+          "en": "He is 13 years old, and his birthday is on May 12th.",
+          "zh": "他 13 岁，生日是 5 月 12 日。",
           "words": [
+            {
+              "w": "... years old",
+              "pos": "phr.",
+              "zh": "……岁"
+            },
             {
               "w": "birthday",
               "pos": "n.",
@@ -4016,6 +4022,11 @@ window.JINAN_PAPERS.push({
           "en": "There are four people in his family: his parents, his little sister and him.",
           "zh": "他家有四口人：他的父母、他的妹妹和他自己。",
           "words": [
+            {
+              "w": "there be",
+              "pos": "phr.",
+              "zh": "有（there are 后接复数名词）"
+            },
             {
               "w": "parent",
               "pos": "n.",
@@ -4030,18 +4041,18 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "At school, Lin Tao's favourite subject is maths because he thinks solving maths problems is fun and useful.",
-          "zh": "在学校，林涛最喜欢的科目是数学，因为他认为解数学题既有趣又有用。",
+          "en": "At school, his favorite subject is math because he thinks solving problems is fun.",
+          "zh": "在学校，他最喜欢的科目是数学，因为他觉得解题很有趣。",
           "words": [
             {
-              "w": "favourite",
+              "w": "favorite",
               "pos": "adj.",
               "zh": "最喜欢的"
             },
             {
               "w": "subject",
               "pos": "n.",
-              "zh": "科目"
+              "zh": "学科；科目"
             },
             {
               "w": "solve",
@@ -4049,22 +4060,17 @@ window.JINAN_PAPERS.push({
               "zh": "解决；解答"
             },
             {
-              "w": "useful",
-              "pos": "adj.",
-              "zh": "有用的"
+              "w": "problem",
+              "pos": "n.",
+              "zh": "（数学）题；问题"
             }
           ]
         },
         {
           "para": 3,
-          "en": "His favourite teacher is Mr Zhang, who always makes classes lively.",
-          "zh": "他最喜欢的老师是张老师，张老师总是让课堂生动活泼。",
+          "en": "His favorite teacher is our math teacher because her classes are lively.",
+          "zh": "他最喜欢的老师是我们的数学老师，因为她的课总是很生动。",
           "words": [
-            {
-              "w": "make sth. + adj.",
-              "pos": "phr.",
-              "zh": "使某物……"
-            },
             {
               "w": "lively",
               "pos": "adj.",
@@ -4074,18 +4080,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After class, Lin Tao joins the Robotics Club and enjoys making small robots with his teammates.",
-          "zh": "课后，林涛参加了机器人社团，喜欢和队友们一起制作小机器人。",
+          "en": "After class, he often makes robots in the Robot Club.",
+          "zh": "课后，他经常在机器人社团里制作机器人。",
           "words": [
             {
-              "w": "join",
-              "pos": "v.",
-              "zh": "加入；参加"
-            },
-            {
-              "w": "enjoy doing sth.",
+              "w": "after class",
               "pos": "phr.",
-              "zh": "喜欢做某事"
+              "zh": "课后；下课后"
             },
             {
               "w": "robot",
@@ -4093,43 +4094,48 @@ window.JINAN_PAPERS.push({
               "zh": "机器人"
             },
             {
-              "w": "teammate",
+              "w": "club",
               "pos": "n.",
-              "zh": "队友"
+              "zh": "社团；俱乐部"
             }
           ]
         },
         {
           "para": 4,
-          "en": "What makes him shine most is that he is always ready to help others.",
-          "zh": "最让他闪光的地方在于，他总是乐于助人。",
+          "en": "What I admire most about him is that he is always ready to help others.",
+          "zh": "我最欣赏他的一点是，他总是乐于帮助别人。",
           "words": [
             {
-              "w": "shine",
+              "w": "admire",
               "pos": "v.",
-              "zh": "发光；出众"
+              "zh": "欣赏；钦佩"
             },
             {
               "w": "be ready to do sth.",
               "pos": "phr.",
-              "zh": "乐于做某事；准备好做某事"
+              "zh": "乐于做某事；愿意做某事"
+            },
+            {
+              "w": "others",
+              "pos": "pron.",
+              "zh": "别人；其他人"
             }
           ]
         },
         {
           "para": 4,
-          "en": "Whenever classmates have difficulty with homework, he explains it patiently.",
-          "zh": "每当同学们在作业上遇到困难时，他都会耐心地讲解。",
+          "en": "When we have trouble with our homework, he explains the problems to us patiently.",
+          "zh": "我们做作业遇到困难时，他会耐心地给我们讲解题目。",
           "words": [
             {
-              "w": "whenever",
-              "pos": "conj.",
-              "zh": "每当；无论何时"
+              "w": "have trouble with sth.",
+              "pos": "phr.",
+              "zh": "在某方面有困难"
             },
             {
-              "w": "have difficulty with",
-              "pos": "phr.",
-              "zh": "在……方面有困难"
+              "w": "homework",
+              "pos": "n.",
+              "zh": "家庭作业"
             },
             {
               "w": "explain",
@@ -4145,22 +4151,331 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He is truly a shining classmate we can all learn from!",
-          "zh": "他真是一位值得我们大家学习的闪光同学！",
-          "words": [
+          "en": "He is really a shining classmate!",
+          "zh": "他真是一位闪闪发光的同学！",
+          "words": []
+        }
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "介绍人物的短文 · 公众号“身边的榜样”专栏投稿：为好朋友写一份“个人风采档案”，本质是“按三个板块介绍一个人”",
+          "audience": "学校公众号的读者——全校同学。你是“推荐人”，目的是让大家认识这位同学，并看到他值得学习的地方",
+          "person": "介绍朋友用第三人称单数 he / his / him；作为推荐人表达自己的看法时用 I（I'd like to …, What I admire most …）",
+          "tense": "通篇一般现在时：年龄、生日、家庭、爱好、习惯都是现在的情况。主语是 he / his teacher 时动词加 -s（thinks, makes, explains）",
+          "wordLimit": "题目要求“100 词左右”，按 90–110 词把握。题目 My Shining Classmate 是给定的，不计入：本范文正文 106 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "My Shining Classmate"
+          ],
+          "points": [
             {
-              "w": "truly",
-              "pos": "adv.",
-              "zh": "真正地；确实"
+              "point": "开头 · 点明要介绍的人",
+              "quote": "I'd like to introduce my best friend Lin Tao."
             },
             {
-              "w": "learn from",
-              "pos": "phr.",
-              "zh": "向……学习"
+              "point": "板块 1【基本信息站】· 年龄、生日",
+              "quote": "He is 13 years old, and his birthday is on May 12th."
+            },
+            {
+              "point": "板块 1【基本信息站】· 家庭成员构成",
+              "quote": "There are four people in his family: his parents, his little sister and him."
+            },
+            {
+              "point": "板块 2【校园生活圈】· 最喜爱的科目及原因",
+              "quote": "At school, his favorite subject is math because he thinks solving problems is fun."
+            },
+            {
+              "point": "板块 2【校园生活圈】· 印象深刻的老师",
+              "quote": "His favorite teacher is our math teacher because her classes are lively."
+            },
+            {
+              "point": "板块 2【校园生活圈】· 参与的社团或课外活动",
+              "quote": "After class, he often makes robots in the Robot Club."
+            },
+            {
+              "point": "板块 3【闪光时刻】· 最欣赏的一个品质（一两句话）",
+              "quote": [
+                "What I admire most about him is that he is always ready to help others.",
+                "When we have trouble with our homework, he explains the problems to us patiently."
+              ]
+            },
+            {
+              "point": "结尾 · 回扣标题",
+              "quote": "He is really a shining classmate!"
             }
+          ],
+          "notes": [
+            "三个板块，七项信息：年龄、生日、家庭成员；最喜爱的科目及原因、印象深刻的老师、社团或课外活动；一个品质或习惯。动笔前逐项列出来，写完逐项打勾，一项都不能漏。",
+            "一个板块写一段，段落顺序就按题目的 1 → 2 → 3，阅卷老师一眼就能对上。",
+            "【闪光时刻】只要“一两句话”、只写“一个”品质：选一个（乐于助人），用一句话点出来，再用一个小例子说明，不要列一大串优点。",
+            "写的是别人，主语多是 he：he thinks、he makes、he explains，第三人称单数的 -s 最容易漏。",
+            "标题 My Shining Classmate 要写在第一行，实词首字母大写。"
           ]
-        }
-      ]
+        },
+        "outline": [
+          {
+            "part": "标题（已给出）",
+            "content": "My Shining Classmate",
+            "purpose": "照抄题目给的标题。"
+          },
+          {
+            "part": "第 1 段 · 基本信息站（3 句）",
+            "content": "介绍是谁 → 年龄 + 生日 → 家庭成员。",
+            "purpose": "完成板块 1；第一句同时起到开头点题的作用。"
+          },
+          {
+            "part": "第 2 段 · 校园生活圈（3 句）",
+            "content": "最喜爱的科目 + 原因 → 印象深刻的老师 + 原因 → 课后社团活动。",
+            "purpose": "完成板块 2 的三项内容，一项一句，清清楚楚。"
+          },
+          {
+            "part": "第 3 段 · 闪光时刻（3 句）",
+            "content": "最欣赏的品质 → 一个具体表现 → 回扣标题的结尾句。",
+            "purpose": "完成板块 3，用例子让品质可信，结尾点题。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：开头点出“我要介绍谁”",
+            "detail": "你是“推荐人”，第一句就说明要介绍的人：I'd like to introduce my best friend Lin Tao.——would like to do sth. 比 want to 更礼貌，适合在公众号上对大家说话；my best friend 和 Lin Tao 是同一个人，名字直接跟在后面。",
+            "write": "I'd like to introduce my best friend Lin Tao.",
+            "why": "开门见山，读者第一句就知道主角是谁。"
+          },
+          {
+            "title": "第二步：基本信息——年龄、生日、家庭",
+            "detail": "年龄和生日用 and 连成一句：He is 13 years old, and his birthday is on May 12th.（具体日期前用 on）。家庭成员用 there be 句型：There are four people in his family，冒号后面列出是哪四个人：his parents, his little sister and him。这样“几口人”和“有谁”两层意思都交代了。",
+            "write": [
+              "He is 13 years old, and his birthday is on May 12th.",
+              "There are four people in his family: his parents, his little sister and him."
+            ],
+            "why": "板块 1 的三项信息（年龄、生日、家庭成员）一项不漏，句子简洁准确。"
+          },
+          {
+            "title": "第三步：校园生活——科目、老师、社团各写一句",
+            "detail": "板块 2 有三项内容，就写三句。① 科目：At school, his favorite subject is math，用 because 说原因：he thinks solving problems is fun（solving problems 动名词短语作主语，“解题”）。② 老师：His favorite teacher is our math teacher，也用 because 加原因：her classes are lively（生动的）。③ 社团：After class, he often makes robots in the Robot Club.——社团名称首字母大写。三句主语都和他有关，时态统一为一般现在时。",
+            "write": [
+              "At school, his favorite subject is math because he thinks solving problems is fun.",
+              "His favorite teacher is our math teacher because her classes are lively.",
+              "After class, he often makes robots in the Robot Club."
+            ],
+            "why": "三项内容一句一项，科目和老师都有原因，社团写出了具体做什么，内容充实又不啰嗦。"
+          },
+          {
+            "title": "第四步：闪光时刻——一个品质 + 一个例子",
+            "detail": "题目要求用一两句话说一个品质。第一句点出品质：What I admire most about him is that he is always ready to help others.——“What I admire most … is that …”（我最欣赏的是……）是介绍人物的经典句型，be ready to help others 意为“乐于助人”。第二句用一个小例子证明：When we have trouble with our homework, he explains the problems to us patiently.（when 引导时间状语从句；patiently 耐心地）。",
+            "write": [
+              "What I admire most about him is that he is always ready to help others.",
+              "When we have trouble with our homework, he explains the problems to us patiently."
+            ],
+            "why": "有观点、有例子，品质才真实可信；正好是题目要求的“一两句话”。"
+          },
+          {
+            "title": "第五步：一句话回扣标题",
+            "detail": "最后用一个感叹句收尾：He is really a shining classmate!——shining classmate 呼应标题 My Shining Classmate，也呼应“身边的榜样”这个专栏。",
+            "write": "He is really a shining classmate!",
+            "why": "首尾呼应，文章有完整的收束。"
+          },
+          {
+            "title": "第六步：交卷前检查四件事",
+            "detail": "① 七项信息是否都写到（年龄、生日、家庭；科目及原因、老师、社团；品质）；② 第三人称单数：he thinks、he makes、he explains；③ 日期 on May 12th、社团名 the Robot Club 的写法；④ 词数：正文 106 词，在 90–110 之间。",
+            "why": "逐项核对，要点、语法、字数全部过关。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全；语言准确，表达清楚；条理清楚、行文连贯。本文三个板块各成一段，七项信息全部写到，语言没有错误。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "基本信息（13 years old / on May 12th / four people in his family）、校园生活（favorite subject is math because … / favorite teacher … because … / the Robot Club）、闪光时刻（always ready to help others + 讲题的例子）与题目三个板块一一对应。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。句式有变化：there be 句型、because 原因状语从句、动名词作主语（solving problems is fun）、when 时间状语从句、What I admire most … is that …；用词准确：introduce, lively, admire, be ready to, have trouble with, patiently。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "三段对应三个板块，顺序和题目一致；第一句点题，最后一句 He is really a shining classmate! 回扣标题，首尾呼应。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "标题与题目一致；以“推荐人”的身份介绍朋友，I'd like to introduce … 礼貌得体，结尾的感叹句表达了真诚的欣赏，符合“身边的榜样”专栏的写作目的。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 106 词，符合“100 词左右”的要求（标题不计入）。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "He think solving problems is fun.",
+            "right": "He thinks solving problems is fun.",
+            "why": "主语 he 是第三人称单数，一般现在时动词加 -s。"
+          },
+          {
+            "wrong": "His birthday is in May 12th.",
+            "right": "His birthday is on May 12th.",
+            "why": "具体某一天前用 on；in 只用于月份、年份。"
+          },
+          {
+            "wrong": "There have four people in his family.",
+            "right": "There are four people in his family.",
+            "why": "表示“某处有……”用 there be 句型，不能说 there have。"
+          },
+          {
+            "wrong": "He is kind, helpful, clever, hard-working and creative.",
+            "right": "What I admire most about him is that he is always ready to help others. When we have trouble …",
+            "why": "题目只要“一个”品质并用一两句话说明；罗列一串形容词没有重点，也没有例子支撑。"
+          },
+          {
+            "wrong": "He is ready to helping others.",
+            "right": "He is ready to help others.",
+            "why": "be ready to do sth. 中的 to 是不定式符号，后面接动词原形。"
+          },
+          {
+            "wrong": "When we have trouble with our homework, he explains the problems to us patient.",
+            "right": "… he explains the problems to us patiently.",
+            "why": "修饰动词 explains 要用副词 patiently，patient 是形容词。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "would like to do sth.",
+            "pos": "phr.",
+            "zh": "想要做某事",
+            "note": "比 want to 更礼貌；I'd = I would",
+            "inEssay": "I'd like to introduce my best friend Lin Tao.",
+            "inEssayZh": "我想介绍一下我最好的朋友林涛。"
+          },
+          {
+            "w": "introduce",
+            "pos": "v.",
+            "zh": "介绍",
+            "inEssay": "introduce my best friend",
+            "inEssayZh": "介绍我最好的朋友"
+          },
+          {
+            "w": "birthday",
+            "pos": "n.",
+            "zh": "生日",
+            "note": "on + 具体日期",
+            "inEssay": "his birthday is on May 12th",
+            "inEssayZh": "他的生日是 5 月 12 日"
+          },
+          {
+            "w": "There are ... people in one's family.",
+            "pos": "phr.",
+            "zh": "某人家有……口人",
+            "inEssay": "There are four people in his family",
+            "inEssayZh": "他家有四口人"
+          },
+          {
+            "w": "favorite subject",
+            "pos": "phr.",
+            "zh": "最喜欢的科目",
+            "inEssay": "his favorite subject is math",
+            "inEssayZh": "他最喜欢的科目是数学"
+          },
+          {
+            "w": "solve problems",
+            "pos": "phr.",
+            "zh": "解题；解决问题",
+            "inEssay": "solving problems is fun",
+            "inEssayZh": "解题很有趣"
+          },
+          {
+            "w": "lively",
+            "pos": "adj.",
+            "zh": "生动的；活跃的",
+            "note": "以 -ly 结尾的形容词",
+            "inEssay": "her classes are lively",
+            "inEssayZh": "她的课很生动"
+          },
+          {
+            "w": "after class",
+            "pos": "phr.",
+            "zh": "课后；下课后",
+            "inEssay": "After class, he often makes robots",
+            "inEssayZh": "课后，他经常制作机器人"
+          },
+          {
+            "w": "the Robot Club",
+            "pos": "phr.",
+            "zh": "机器人社团",
+            "inEssay": "in the Robot Club",
+            "inEssayZh": "在机器人社团里"
+          },
+          {
+            "w": "admire",
+            "pos": "v.",
+            "zh": "欣赏；钦佩",
+            "inEssay": "What I admire most about him",
+            "inEssayZh": "我最欣赏他的一点"
+          },
+          {
+            "w": "be ready to do sth.",
+            "pos": "phr.",
+            "zh": "乐于做某事；愿意做某事",
+            "inEssay": "he is always ready to help others",
+            "inEssayZh": "他总是乐于帮助别人"
+          },
+          {
+            "w": "have trouble with sth.",
+            "pos": "phr.",
+            "zh": "在某方面有困难",
+            "note": "= have difficulty with sth.",
+            "inEssay": "When we have trouble with our homework",
+            "inEssayZh": "我们做作业遇到困难时"
+          },
+          {
+            "w": "explain sth. to sb.",
+            "pos": "phr.",
+            "zh": "向某人解释、讲解某事",
+            "inEssay": "he explains the problems to us patiently",
+            "inEssayZh": "他会耐心地给我们讲解题目"
+          },
+          {
+            "w": "patiently",
+            "pos": "adv.",
+            "zh": "耐心地",
+            "note": "patient adj. 耐心的",
+            "inEssay": "patiently",
+            "inEssayZh": "耐心地"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "There are four people in his family: his parents, his little sister and him.",
+            "zh": "他家有四口人：他的父母、他的妹妹和他自己。",
+            "pattern": "There are + 数字 + people in one's family: …",
+            "note": "介绍家庭的固定句型，冒号后列出成员。迁移：There are three people in my family: my parents and me."
+          },
+          {
+            "en": "At school, his favorite subject is math because he thinks solving problems is fun.",
+            "zh": "在学校，他最喜欢的科目是数学，因为他觉得解题很有趣。",
+            "pattern": "One's favorite … is … because sb. thinks doing sth. is …",
+            "note": "“最喜欢 + 原因”，原因里用动名词作主语。迁移：My favorite sport is swimming because I think swimming in summer is cool."
+          },
+          {
+            "en": "What I admire most about him is that he is always ready to help others.",
+            "zh": "我最欣赏他的一点是，他总是乐于帮助别人。",
+            "pattern": "What I admire most about sb. is that …",
+            "note": "介绍人物品质的亮点句，后面最好跟一个具体例子。迁移：What I like most about my mother is that she never gives up."
+          },
+          {
+            "en": "When we have trouble with our homework, he explains the problems to us patiently.",
+            "zh": "我们做作业遇到困难时，他会耐心地给我们讲解题目。",
+            "pattern": "When sb. have / has trouble with …, sb. …",
+            "note": "用一个具体场景证明品质。迁移：When I have trouble with English, my sister always helps me."
+          }
+        ],
+        "officialNote": "原参考范文正文约 123 词，超出“100 词左右”的要求。本范文仍以 Lin Tao 为例，三个板块各成一段，【闪光时刻】按题目要求只用两句话写一个品质，正文 106 词。",
+        "wordCount": "正文 106 词（不含题目已给出的部分）"
+      }
     }
   ]
 });

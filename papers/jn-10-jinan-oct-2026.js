@@ -4083,19 +4083,19 @@ window.JINAN_PAPERS.push({
         {
           "id": "36",
           "stem": "36. 假定你是李华，请给你的英国朋友 Ryan 写封邮件，介绍你最喜欢的一项课间运动，内容包括：\n（1）介绍该运动；\n（2）喜欢的原因。\n注意：（1）写作词数应为 80 个左右；（2）请按书信格式作答（Dear Ryan, ... Yours, Li Hua）。",
-          "answer": "Dear Ryan,\n\nI'm glad to share with you my favorite break-time sport at school—rope skipping.\n\nEvery day during the 15-minute break, my classmates and I gather on the playground with either short ropes or a long group rope. We often hold fun challenges to see who can jump the fastest or try creative group jumps together.\n\nI love rope skipping for two main reasons. First, it requires little space or equipment, yet it quickly refreshes my brain after intense classes and builds up my physical fitness. More importantly, jumping a long rope together brings lots of laughter and strengthens our teamwork and friendship.\n\nWhat break-time sports do you enjoy in the UK? Looking forward to your reply!\n\nYours,\nLi Hua",
+          "answer": "Dear Ryan,\n    I'm writing to tell you about my favourite break-time sport—rope skipping.\n    During the 15-minute break, my classmates and I skip on the playground with a long rope. Two of us turn the rope, and the others jump in one by one.\n    I love it for two reasons. For one thing, skipping for a few minutes refreshes me after long classes and keeps me fit. For another, everyone has to work together, which makes our friendship stronger.\n    Looking forward to your reply!\nYours,\nLi Hua",
           "score": 25,
           "knowledgePoint": "应用文写作 · 电子邮件（介绍最喜欢的课间运动及原因）",
-          "analysis": "**① 审题**：文体是写给英国朋友 Ryan 的电子邮件，按书信格式作答（Dear Ryan, … Yours, Li Hua）；人称以第一人称为主，时态以一般现在时为主（介绍日常的课间运动和喜欢它的原因）；要点有两个：（1）介绍该运动——是什么、在哪里、怎么玩；（2）喜欢的原因；词数 80 左右。\n**② 结构**：开头一句直接点题（I'm glad to share with you my favorite break-time sport at school—rope skipping.）→ 要点 1：介绍时间（during the 15-minute break）、地点（on the playground）、器材和玩法（short ropes or a long group rope；hold fun challenges）→ 要点 2：用 First / More importantly 分两层说原因（放松大脑、增强体能；增进团队合作和友谊）→ 结尾反问对方并期待回复。\n**③ 高分表达**：share sth with sb；either … or …；hold fun challenges to see who can jump the fastest；require little space or equipment；refresh my brain after intense classes；build up my physical fitness；More importantly, …；strengthen our teamwork and friendship；Looking forward to your reply!\n**④ 注意事项**：两个要点都要写到，原因至少写两条并用连接词串联；时态保持一般现在时；范文正文约 115 词，考场上可删去部分细节压缩到 80 词左右；也可以写乒乓球（table tennis）、羽毛球（badminton）、踢毽子（kicking the shuttlecock）等，结构不变。\n官方参考答案：本题为开放性写作，参考范文见下方“满分参考范文”（以跳绳 rope skipping 为例）。",
+          "analysis": "**① 审题**：给英国朋友 Ryan 写电子邮件，按书信格式（Dear Ryan, … Yours, Li Hua）；两个要点——（1）介绍你最喜欢的一项课间运动；（2）喜欢的原因；通篇一般现在时；词数 80 左右。\n**② 要点**：介绍——时间、地点、器材（During the 15-minute break, … on the playground with a long rope）和玩法（Two of us turn the rope, and the others jump in one by one.）；原因——提神健身（refreshes me after long classes and keeps me fit）、合作增进友谊（everyone has to work together, which makes our friendship stronger）。\n**③ 结构**：点题一句 → 介绍两句 → 总起句 I love it for two reasons. + For one thing / For another 两条理由 → Looking forward to your reply! 收尾。\n**④ 语言**：I'm writing to tell you about …；动名词作主语（skipping for a few minutes refreshes me）；which 引导的非限制性定语从句；make + 宾语 + 比较级。范文正文 82 词（称呼、落款不计入）。",
           "handout": {
-            "core": "两要点（介绍运动 + 喜欢的原因）+ 书信格式 + 一般现在时；原因用 First / More importantly 分层。",
-            "trap": "只写喜欢的原因而不介绍运动怎么玩，或词数严重超标；不要漏掉 Dear Ryan 和 Yours, Li Hua。",
+            "core": "两要点（介绍运动怎么玩 + 两条不同角度的理由）+ 书信格式 + 一般现在时，正文 80 词左右。",
+            "trap": "只报运动名称不讲玩法；把 because 从句单独成句；rope skipping 误配 play；动名词作主语时谓语漏加 -s；字数写得过长。",
             "vocab": [
               "break-time sport 课间运动",
               "rope skipping 跳绳",
-              "refresh one's brain 使头脑清醒",
-              "build up one's physical fitness 增强体能",
-              "strengthen teamwork 增强团队合作"
+              "turn the rope 摇绳",
+              "keep sb. fit 使某人保持健康",
+              "work together 齐心协力"
             ]
           }
         }
@@ -4103,30 +4103,28 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "应用文写作 · 给 Ryan 的邮件：介绍最喜欢的课间运动",
         "corePoints": [
-          "审题要点：① 文体——写给英国朋友的电子邮件，按书信格式 Dear Ryan, … Yours, Li Hua；② 两个要点——介绍该运动、说明喜欢的原因，缺一不可；③ 人称以第一人称为主，时态以一般现在时为主（介绍日常活动）；④ 词数 80 左右。",
-          "结构（四段式）：开头点题（I'm glad to share with you my favorite break-time sport…）→ 介绍运动（时间、地点、器材、玩法）→ 喜欢的原因（First…, More importantly…）→ 互动结尾（What … do you enjoy in the UK? Looking forward to your reply!）。",
-          "高分句型：share sth with sb；either … or …；hold fun challenges to see who can …；it requires little space or equipment, yet it …；More importantly, …；strengthen our teamwork and friendship。",
-          "范文亮点：用破折号直接点出运动（—rope skipping）；用具体细节（15-minute break、short ropes or a long group rope、who can jump the fastest）让介绍生动；原因分“个人身心”和“集体友谊”两个层次，用 First / More importantly 递进。",
-          "可替换素材：table tennis 乒乓球、badminton 羽毛球、kicking the shuttlecock 踢毽子、basketball 篮球；原因可写 relax after classes、keep fit、make friends、improve teamwork。"
+          "审题：写给英国朋友 Ryan 的电子邮件，称呼 Dear Ryan, 和落款 Yours, / Li Hua 已给出；两个要点——（1）介绍该运动；（2）喜欢的原因；通篇一般现在时；80 词左右，篇幅很短，每句都要服务于要点。",
+          "结构（四段）：点题（I'm writing to tell you about my favourite break-time sport—rope skipping.）→ 介绍运动（时间、地点、器材 + 玩法）→ 原因（I love it for two reasons. For one thing … For another …）→ 收尾（Looking forward to your reply!）。",
+          "介绍要让外国朋友看得懂：During the 15-minute break, my classmates and I skip on the playground with a long rope. Two of us turn the rope, and the others jump in one by one.",
+          "原因要分两个角度：个人身心（skipping for a few minutes refreshes me after long classes and keeps me fit）+ 集体友谊（everyone has to work together, which makes our friendship stronger）。",
+          "可替换素材：table tennis 乒乓球、badminton 羽毛球、kicking the shuttlecock 踢毽子；原因可写 relax my mind、keep fit、make friends、learn teamwork。"
         ],
         "vocabulary": [
           "break-time 课间的",
           "rope skipping 跳绳",
-          "gather 聚集",
+          "skip v. 跳绳",
           "playground 操场",
-          "either … or … 或者……或者……",
-          "hold a challenge 举行挑战赛",
-          "creative 有创意的",
-          "require 需要",
-          "equipment 器材",
+          "turn the rope 摇绳",
+          "the others 其余的人",
+          "one by one 一个接一个地",
+          "for one thing …, for another … 一方面……另一方面……",
           "refresh 使恢复精力",
-          "intense 紧张的",
-          "build up 增强",
-          "physical fitness 体能",
-          "strengthen 加强",
-          "teamwork 团队合作"
+          "keep sb. fit 使某人保持健康",
+          "work together 齐心协力",
+          "friendship 友谊",
+          "look forward to 期待"
         ],
-        "tips": "范文正文约 115 词，用于学习结构和句型；考场上应控制在 80 词左右（一般不超过 100 词），可删去“We often hold fun challenges…”一类的细节句。称呼和落款不要漏写，结尾提一个问题能让邮件更自然。"
+        "tips": "80 词左右的应用文，介绍和原因大约各占 30 词；写完检查动名词主语后的谓语（skipping … refreshes / keeps）和 the others 的冠词，落款 Yours, 与 Li Hua 分两行。"
       },
       "translation": [
         {
@@ -4137,13 +4135,18 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm glad to share with you my favorite break-time sport at school—rope skipping.",
-          "zh": "我很高兴和你分享我在学校最喜欢的课间运动——跳绳。",
+          "en": "I'm writing to tell you about my favourite break-time sport—rope skipping.",
+          "zh": "我写这封邮件，是想跟你介绍一下我最喜欢的课间运动——跳绳。",
           "words": [
             {
-              "w": "share sth with sb",
+              "w": "I'm writing to tell you about ...",
               "pos": "phr.",
-              "zh": "与某人分享某物"
+              "zh": "我写信是想告诉你关于……的事"
+            },
+            {
+              "w": "favourite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
             },
             {
               "w": "break-time",
@@ -4153,29 +4156,34 @@ window.JINAN_PAPERS.push({
             {
               "w": "rope skipping",
               "pos": "phr.",
-              "zh": "跳绳"
+              "zh": "跳绳（运动）"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Every day during the 15-minute break, my classmates and I gather on the playground with either short ropes or a long group rope.",
-          "zh": "每天课间 15 分钟，我和同学们都会带上短绳或者一根集体长绳，聚到操场上。",
+          "en": "During the 15-minute break, my classmates and I skip on the playground with a long rope.",
+          "zh": "课间 15 分钟，我和同学们会拿着一根长绳到操场上跳绳。",
           "words": [
             {
-              "w": "gather",
+              "w": "during",
+              "pos": "prep.",
+              "zh": "在……期间"
+            },
+            {
+              "w": "break",
+              "pos": "n.",
+              "zh": "课间休息"
+            },
+            {
+              "w": "skip",
               "pos": "v.",
-              "zh": "聚集"
+              "zh": "跳绳"
             },
             {
               "w": "playground",
               "pos": "n.",
               "zh": "操场"
-            },
-            {
-              "w": "either ... or ...",
-              "pos": "phr.",
-              "zh": "或者……或者……"
             },
             {
               "w": "rope",
@@ -4186,36 +4194,36 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We often hold fun challenges to see who can jump the fastest or try creative group jumps together.",
-          "zh": "我们常常举行有趣的挑战赛，看谁跳得最快，或者一起尝试有创意的集体跳法。",
+          "en": "Two of us turn the rope, and the others jump in one by one.",
+          "zh": "我们中两个人摇绳，其他人一个接一个地跳进去。",
           "words": [
             {
-              "w": "hold",
+              "w": "turn",
               "pos": "v.",
-              "zh": "举行"
+              "zh": "转动；摇（绳）"
             },
             {
-              "w": "challenge",
-              "pos": "n.",
-              "zh": "挑战；挑战赛"
+              "w": "the others",
+              "pos": "phr.",
+              "zh": "其余的人"
             },
             {
-              "w": "creative",
-              "pos": "adj.",
-              "zh": "有创意的"
+              "w": "jump in",
+              "pos": "phr.",
+              "zh": "跳进去"
+            },
+            {
+              "w": "one by one",
+              "pos": "phr.",
+              "zh": "一个接一个地"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I love rope skipping for two main reasons.",
-          "zh": "我喜爱跳绳主要有两个原因。",
+          "en": "I love it for two reasons.",
+          "zh": "我喜欢它有两个原因。",
           "words": [
-            {
-              "w": "main",
-              "pos": "adj.",
-              "zh": "主要的"
-            },
             {
               "w": "reason",
               "pos": "n.",
@@ -4225,84 +4233,57 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "First, it requires little space or equipment, yet it quickly refreshes my brain after intense classes and builds up my physical fitness.",
-          "zh": "第一，它几乎不需要什么场地和器材，却能在紧张的课程之后让我的头脑迅速清醒过来，还能增强我的体能。",
+          "en": "For one thing, skipping for a few minutes refreshes me after long classes and keeps me fit.",
+          "zh": "一方面，跳上几分钟绳，就能让我在上了很久的课之后恢复精神，还能让我保持健康。",
           "words": [
             {
-              "w": "require",
-              "pos": "v.",
-              "zh": "需要"
-            },
-            {
-              "w": "equipment",
-              "pos": "n.",
-              "zh": "设备；器材"
+              "w": "for one thing",
+              "pos": "phr.",
+              "zh": "一方面；首先"
             },
             {
               "w": "refresh",
               "pos": "v.",
-              "zh": "使恢复精力；使清醒"
+              "zh": "使恢复精力；使振作"
             },
             {
-              "w": "intense",
-              "pos": "adj.",
-              "zh": "紧张的；强烈的"
-            },
-            {
-              "w": "build up",
+              "w": "keep fit",
               "pos": "phr.",
-              "zh": "增强；增进"
-            },
-            {
-              "w": "physical fitness",
-              "pos": "phr.",
-              "zh": "体能；身体素质"
+              "zh": "保持健康（keep sb. fit 使某人保持健康）"
             }
           ]
         },
         {
           "para": 4,
-          "en": "More importantly, jumping a long rope together brings lots of laughter and strengthens our teamwork and friendship.",
-          "zh": "更重要的是，大家一起跳长绳带来了许多欢笑，也增强了我们的团队合作和友谊。",
+          "en": "For another, everyone has to work together, which makes our friendship stronger.",
+          "zh": "另一方面，大家必须齐心协力，这让我们的友谊更加深厚。",
           "words": [
             {
-              "w": "more importantly",
+              "w": "for another",
               "pos": "phr.",
-              "zh": "更重要的是"
+              "zh": "另一方面；其次"
             },
             {
-              "w": "laughter",
-              "pos": "n.",
-              "zh": "笑声"
-            },
-            {
-              "w": "strengthen",
-              "pos": "v.",
-              "zh": "加强；增强"
-            },
-            {
-              "w": "teamwork",
-              "pos": "n.",
-              "zh": "团队合作"
-            }
-          ]
-        },
-        {
-          "para": 5,
-          "en": "What break-time sports do you enjoy in the UK?",
-          "zh": "在英国，你喜欢哪些课间运动呢？",
-          "words": [
-            {
-              "w": "the UK",
+              "w": "work together",
               "pos": "phr.",
-              "zh": "英国"
+              "zh": "合作；齐心协力"
+            },
+            {
+              "w": "friendship",
+              "pos": "n.",
+              "zh": "友谊"
+            },
+            {
+              "w": "strong",
+              "pos": "adj.",
+              "zh": "牢固的（stronger 更牢固的）"
             }
           ]
         },
         {
           "para": 5,
           "en": "Looking forward to your reply!",
-          "zh": "期待你的回复！",
+          "zh": "期待你的回信！",
           "words": [
             {
               "w": "look forward to",
@@ -4312,7 +4293,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "reply",
               "pos": "n.",
-              "zh": "回复"
+              "zh": "回信；回复"
             }
           ]
         },
@@ -4323,12 +4304,352 @@ window.JINAN_PAPERS.push({
           "words": []
         },
         {
-          "para": 6,
+          "para": 7,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 电子邮件（介绍一项课间运动）：本质是“介绍一件自己熟悉的事物 + 说明喜欢它的理由”，装在书信格式里",
+          "audience": "英国朋友 Ryan——他不了解中国学校的课间生活。写作目的是让他看懂这项运动怎么玩，并明白你为什么喜欢它",
+          "person": "第一人称为主（I / my classmates and I / we 的视角）；对 Ryan 说话用 you（I'm writing to tell you …）",
+          "tense": "通篇一般现在时：介绍的是每天课间都会做的事（skip, turn, jump in），讲的是一直成立的理由（refreshes, keeps, has to, makes）",
+          "wordLimit": "题目要求“80 个左右”，“左右”按 72–88 词把握。称呼 Dear Ryan, 和落款 Yours, / Li Hua 是题目印好的格式，按书信作文惯例不计入：本范文正文 82 词",
+          "limit": [
+            72,
+            88
+          ],
+          "given": [
+            "Dear Ryan,",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "开头 · 说明写信目的，点出是哪一项运动",
+              "quote": "I'm writing to tell you about my favourite break-time sport—rope skipping."
+            },
+            {
+              "point": "要点（1）介绍该运动：什么时候、在哪里、和谁、用什么器材",
+              "quote": "During the 15-minute break, my classmates and I skip on the playground with a long rope."
+            },
+            {
+              "point": "要点（1）介绍该运动：具体怎么玩",
+              "quote": "Two of us turn the rope, and the others jump in one by one."
+            },
+            {
+              "point": "要点（2）喜欢的原因之一：放松大脑、强身健体",
+              "quote": [
+                "I love it for two reasons.",
+                "For one thing, skipping for a few minutes refreshes me after long classes and keeps me fit."
+              ]
+            },
+            {
+              "point": "要点（2）喜欢的原因之二：需要团队合作，增进友谊",
+              "quote": "For another, everyone has to work together, which makes our friendship stronger."
+            },
+            {
+              "point": "结尾 · 期待回信",
+              "quote": "Looking forward to your reply!"
+            }
+          ],
+          "notes": [
+            "这是高一开学统考的“新高考应用文”：80 词左右，篇幅很短。审题时先想清楚——两个要点各占一段，开头一句、结尾一句，没有空间写与要点无关的话。",
+            "要点（1）“介绍该运动”不能只报一个名字（My favourite sport is rope skipping.），还要让从没见过的人看懂：在什么时间、什么地点、怎么玩。",
+            "要点（2）“喜欢的原因”最好写两条，而且分属不同角度（个人的身心 + 集体的友谊），用 For one thing … For another … 串起来，层次一目了然。",
+            "格式：题目已给出 Dear Ryan, 和 Yours, / Li Hua，称呼后用逗号、单独一行；落款两行顶格，不要写成 Yours Li Hua 一行。",
+            "Ryan 是英国朋友，全文统一用英式拼写 favourite；选材要选自己真正熟悉的项目（跳绳、乒乓球、踢毽子都行），细节才写得具体。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼（已给出）",
+            "content": "Dear Ryan,",
+            "purpose": "书信格式的第一行，照抄。"
+          },
+          {
+            "part": "第 1 段 · 开门见山（1 句）",
+            "content": "说明写信目的，用破折号点出运动名称 rope skipping。",
+            "purpose": "80 词的应用文没有铺垫的空间，第一句就让阅卷老师看到“写的是哪项运动”。"
+          },
+          {
+            "part": "第 2 段 · 要点（1）介绍运动（2 句）",
+            "content": "第 1 句交代时间、地点、人物、器材；第 2 句讲清玩法（两人摇绳、其他人依次跳）。",
+            "purpose": "先“场景”后“玩法”，由大到小，外国朋友读完就能想象出画面。"
+          },
+          {
+            "part": "第 3 段 · 要点（2）喜欢的原因（3 句）",
+            "content": "总起句 I love it for two reasons. → For one thing（身心）→ For another（友谊）。",
+            "purpose": "总分结构 + 成对的衔接词，两条理由层次分明；第二条理由紧扣第 2 段的“集体长绳”，前后呼应。"
+          },
+          {
+            "part": "第 4 段 · 结尾 + 落款",
+            "content": "Looking forward to your reply! / Yours, / Li Hua",
+            "purpose": "礼貌收尾、期待回信，书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一句：说明写信目的，直接点出运动",
+            "detail": "电子邮件的第一句要交代“我为什么给你写信”。最常用、最稳妥的开头是 I'm writing to tell you about …（我写信是想告诉你……）。后面接题目要求的“最喜欢的一项课间运动”：my favourite break-time sport，break-time 是“课间的”，作定语修饰 sport。再用破折号引出具体名称 rope skipping，相当于中文的“——跳绳”，既醒目又省字。",
+            "write": "I'm writing to tell you about my favourite break-time sport—rope skipping.",
+            "why": "一句话同时完成“写信目的 + 点题”，阅卷老师读第一行就知道文章切题。"
+          },
+          {
+            "title": "介绍运动（一）：时间、地点、人物、器材一句写清",
+            "detail": "要点（1）要让 Ryan 看懂这项运动，先搭一个“场景”。时间用 During the 15-minute break（课间 15 分钟期间）放在句首；人物 my classmates and I（礼貌起见 I 放在最后）；地点 on the playground；器材用 with a long rope。15-minute 中间有连字符，作定语时 minute 不加 s。skip 在英式英语里就是“跳绳”这个动作，不需要再说 skip rope。",
+            "write": "During the 15-minute break, my classmates and I skip on the playground with a long rope.",
+            "why": "一句话里有时间、地点、人物、器材四个信息，介绍具体而不啰嗦，这就是“内容充实”。"
+          },
+          {
+            "title": "介绍运动（二）：讲清楚“怎么玩”",
+            "detail": "只说“我们跳长绳”，没跳过的外国人还是想象不出来，所以要再写一句玩法：两个人摇绳（turn the rope），其他人一个接一个地跳进去（jump in one by one）。Two of us … and the others … 是描写“分工”的固定说法：the others 指“其余所有人”，前面一定要有 the。",
+            "write": "Two of us turn the rope, and the others jump in one by one.",
+            "why": "具体的动作描写让“介绍”真正落地，也为下一段“需要团队合作”的理由埋下伏笔。"
+          },
+          {
+            "title": "写原因：先用总起句搭好框架",
+            "detail": "要点（2）开头先用一句 I love it for two reasons. 告诉读者“下面有两条理由”。这样的总起句只有 6 个词，却让段落结构一下子清楚了；后面就用 For one thing … For another … 一一展开。",
+            "write": "I love it for two reasons.",
+            "why": "总分结构让阅卷老师一眼数清理由的条数，“要点齐全、层次清楚”直接体现出来。"
+          },
+          {
+            "title": "原因一：从“个人身心”说——提神、健身",
+            "detail": "第一条理由写跳绳对自己的好处。用动名词短语 skipping for a few minutes（跳几分钟绳）作主语，动名词作主语谓语用单数，所以是 refreshes 和 keeps。refresh 意为“使恢复精力”，after long classes 点出“上完长时间的课之后”这个具体情境；再用 and 连上 keeps me fit（使我保持健康），一句话包含“提神”和“健身”两层意思。",
+            "write": "For one thing, skipping for a few minutes refreshes me after long classes and keeps me fit.",
+            "why": "动名词作主语 + refresh / keep sb. fit 等准确的动词搭配，是“语言准确、丰富”的直接证据。"
+          },
+          {
+            "title": "原因二：从“集体友谊”说——合作带来友谊",
+            "detail": "第二条理由换一个角度：跳长绳必须大家配合，摇绳的节奏和跳的人要一致，所以说 everyone has to work together。后面用 which 引导的非限制性定语从句，which 指代前面整句话（“大家必须齐心协力”这件事），makes our friendship stronger 是 make + 宾语 + 形容词比较级（使友谊更深厚）。用 For another 与上一句的 For one thing 配对。",
+            "write": "For another, everyone has to work together, which makes our friendship stronger.",
+            "why": "第二条理由与第 2 段“集体长绳”的介绍前后呼应，不是空喊口号；which 从句是高一应用文里自然、不堆砌的高级结构。"
+          },
+          {
+            "title": "礼貌收尾，接上落款",
+            "detail": "介绍和理由写完，用一句 Looking forward to your reply! 期待回信即可，不必再展开新内容。最后照抄题目给的落款：Yours, 一行，Li Hua 一行。",
+            "write": "Looking forward to your reply!",
+            "why": "书信有始有终、语气友好，格式分不丢。"
+          },
+          {
+            "title": "交卷前四项自查",
+            "detail": "① 两个要点是否都有对应句：介绍（第 2 段两句）、原因（第 3 段三句）；② 时态是否统一为一般现在时，第三人称单数：skipping … refreshes / keeps，everyone has，which makes；③ 词数：正文约 82 词，在 72–88 之间；④ 格式和拼写：Dear Ryan, 后有逗号，15-minute、break-time 的连字符，favourite 的英式拼写全文统一。",
+            "why": "应用文篇幅短，一处语法错误或格式疏漏都很显眼；自查是把“满分”落实到每一个细节。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准最高档",
+            "detail": "本题满分 25 分。最高档要求：完全完成写作任务，两个要点齐全且有适当展开；使用了较多样的语法结构和词汇，语言准确；有效使用衔接手段，全文结构紧凑；格式正确、语气得体，完全达到写作目的。下面逐条对应，本文都做到了。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "要点（1）用两句写清了时间（During the 15-minute break）、地点（on the playground）、器材（with a long rope）和玩法（Two of us turn the rope, and the others jump in one by one.）；要点（2）写了两条不同角度的理由（refreshes me … keeps me fit / everyone has to work together）。没有一句偏离“课间运动”这个话题。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文无语法、拼写错误。结构有变化：动名词短语作主语（skipping for a few minutes refreshes me）、which 引导的非限制性定语从句（which makes our friendship stronger）、make + 宾语 + 形容词比较级、Two of us … and the others … 的分工句。用词准确：refresh, keep sb. fit, turn the rope, jump in, work together。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "四段各司其职：点题 → 介绍 → 原因 → 收尾。原因段用总起句 I love it for two reasons. 加 For one thing / For another 展开；第二条理由“合作”承接第 2 段的“集体长绳”，前后呼应，没有一句多余。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼 Dear Ryan, 与落款 Yours, / Li Hua 和题目完全一致；开头 I'm writing to tell you about … 是电子邮件的标准开头，结尾 Looking forward to your reply! 礼貌友好；对外国朋友统一用英式拼写 favourite。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 82 词，符合“80 个左右”的要求（称呼和落款不计入）；篇幅短而要点全，没有因为字数超标而显得拖沓。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My favourite break-time sport is rope skipping. Because it is interesting.",
+            "right": "My favourite break-time sport is rope skipping because it is interesting.",
+            "why": "because 引导的是从句，不能单独成句；而且只写 interesting 这种空泛理由，说服力不够，要写出具体的好处。"
+          },
+          {
+            "wrong": "During the break, we play rope skipping on the playground.",
+            "right": "During the break, we skip on the playground with a long rope.",
+            "why": "rope skipping 不和 play 搭配（play 只接球类、棋类）；“跳绳”直接用动词 skip，或说 do rope skipping。"
+          },
+          {
+            "wrong": "Skipping for a few minutes refresh me and make me keep fit.",
+            "right": "Skipping for a few minutes refreshes me and keeps me fit.",
+            "why": "动名词短语作主语，谓语动词用第三人称单数；keep sb. fit 本身就是“使某人保持健康”，不要再套 make。"
+          },
+          {
+            "wrong": "Two of us turn the rope, and others jump in one by one.",
+            "right": "Two of us turn the rope, and the others jump in one by one.",
+            "why": "人数确定的一群人里“其余的所有人”要用 the others；others 只表示“另一些人”。"
+          },
+          {
+            "wrong": "It makes our friendship more strong.",
+            "right": "It makes our friendship stronger.",
+            "why": "strong 是单音节形容词，比较级直接加 -er，不用 more。"
+          },
+          {
+            "wrong": "Dear Ryan:  ……  Yours Li Hua",
+            "right": "Dear Ryan,  ……  Yours,（换行）Li Hua",
+            "why": "英文书信称呼后用逗号；落款 Yours, 和署名各占一行。题目已给出格式，照抄即可。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "I'm writing to tell you about ...",
+            "pos": "phr.",
+            "zh": "我写信是想告诉你关于……的事",
+            "note": "电子邮件开头最常用的“说明目的”句",
+            "inEssay": "I'm writing to tell you about my favourite break-time sport",
+            "inEssayZh": "我写这封邮件，是想跟你介绍一下我最喜欢的课间运动"
+          },
+          {
+            "w": "break-time",
+            "pos": "adj.",
+            "zh": "课间的",
+            "note": "break 课间休息；break time 课间时间",
+            "inEssay": "break-time sport",
+            "inEssayZh": "课间运动"
+          },
+          {
+            "w": "rope skipping",
+            "pos": "n.",
+            "zh": "跳绳（运动）",
+            "note": "动词说 skip；美式英语说 jump rope",
+            "inEssay": "rope skipping",
+            "inEssayZh": "跳绳"
+          },
+          {
+            "w": "during the break",
+            "pos": "phr.",
+            "zh": "在课间",
+            "inEssay": "During the 15-minute break",
+            "inEssayZh": "课间 15 分钟期间"
+          },
+          {
+            "w": "skip",
+            "pos": "v.",
+            "zh": "跳绳",
+            "note": "skipping 动名词",
+            "inEssay": "my classmates and I skip on the playground",
+            "inEssayZh": "我和同学们在操场上跳绳"
+          },
+          {
+            "w": "with a long rope",
+            "pos": "phr.",
+            "zh": "用一根长绳",
+            "inEssay": "with a long rope",
+            "inEssayZh": "用一根长绳"
+          },
+          {
+            "w": "turn the rope",
+            "pos": "phr.",
+            "zh": "摇绳",
+            "inEssay": "Two of us turn the rope",
+            "inEssayZh": "我们中两个人摇绳"
+          },
+          {
+            "w": "the others",
+            "pos": "pron.",
+            "zh": "其余的人（全部）",
+            "note": "others 另一些人",
+            "inEssay": "the others jump in one by one",
+            "inEssayZh": "其他人一个接一个地跳进去"
+          },
+          {
+            "w": "one by one",
+            "pos": "phr.",
+            "zh": "一个接一个地",
+            "inEssay": "jump in one by one",
+            "inEssayZh": "一个接一个地跳进去"
+          },
+          {
+            "w": "for two reasons",
+            "pos": "phr.",
+            "zh": "出于两个原因",
+            "inEssay": "I love it for two reasons.",
+            "inEssayZh": "我喜欢它有两个原因。"
+          },
+          {
+            "w": "for one thing ..., for another ...",
+            "pos": "phr.",
+            "zh": "一方面……，另一方面……",
+            "note": "并列两条理由的成对衔接词",
+            "inEssay": "For one thing … For another",
+            "inEssayZh": "一方面……另一方面……"
+          },
+          {
+            "w": "refresh",
+            "pos": "v.",
+            "zh": "使恢复精力；使振作",
+            "note": "refreshing adj. 提神的",
+            "inEssay": "refreshes me after long classes",
+            "inEssayZh": "让我在上了很久的课之后恢复精神"
+          },
+          {
+            "w": "keep sb. fit",
+            "pos": "phr.",
+            "zh": "使某人保持健康",
+            "note": "keep fit 保持健康",
+            "inEssay": "keeps me fit",
+            "inEssayZh": "让我保持健康"
+          },
+          {
+            "w": "work together",
+            "pos": "phr.",
+            "zh": "合作；齐心协力",
+            "inEssay": "everyone has to work together",
+            "inEssayZh": "大家必须齐心协力"
+          },
+          {
+            "w": "make sth. + adj.",
+            "pos": "phr.",
+            "zh": "使某物变得……",
+            "inEssay": "makes our friendship stronger",
+            "inEssayZh": "让我们的友谊更加深厚"
+          },
+          {
+            "w": "look forward to",
+            "pos": "phr.",
+            "zh": "期待；盼望",
+            "note": "to 是介词，后接名词或动名词：look forward to hearing from you",
+            "inEssay": "Looking forward to your reply!",
+            "inEssayZh": "期待你的回信！"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "I'm writing to tell you about my favourite break-time sport—rope skipping.",
+            "zh": "我写这封邮件，是想跟你介绍一下我最喜欢的课间运动——跳绳。",
+            "pattern": "I'm writing to tell you about + 名词 —— 具体名称",
+            "note": "电子邮件开头一句话交代目的并点题；破折号后的部分是对前面名词的具体说明。迁移：I'm writing to tell you about our school's new club—the Robot Club."
+          },
+          {
+            "en": "Two of us turn the rope, and the others jump in one by one.",
+            "zh": "我们中两个人摇绳，其他人一个接一个地跳进去。",
+            "pattern": "Two / Some of us + 动作A, and the others + 动作B",
+            "note": "描写集体活动中的分工，画面感强。迁移：Some of us clean the windows, and the others sweep the floor."
+          },
+          {
+            "en": "For one thing, skipping for a few minutes refreshes me after long classes and keeps me fit.",
+            "zh": "一方面，跳上几分钟绳，就能让我在上了很久的课之后恢复精神，还能让我保持健康。",
+            "pattern": "For one thing, doing sth. + 谓语（单数）+ sb. …",
+            "note": "动名词短语作主语，谓语用单数。迁移：For one thing, reading for half an hour every day helps me relax."
+          },
+          {
+            "en": "For another, everyone has to work together, which makes our friendship stronger.",
+            "zh": "另一方面，大家必须齐心协力，这让我们的友谊更加深厚。",
+            "pattern": "句子, which makes + 宾语 + 形容词（比较级）",
+            "note": "which 指代前面整句话，补充说明它带来的结果。迁移：We play basketball every Friday, which makes us healthier and happier."
+          }
+        ],
+        "officialNote": "原参考范文正文约 116 词（不含称呼和落款），明显超出“80 个左右”的要求。本范文保留“跳绳”这一选材，把介绍和原因各压缩成一段，正文 82 词，两个要点仍然完整。",
+        "wordCount": "正文 82 词（不含题目已给出的部分）"
+      },
+      "modelEssay": "Dear Ryan,\n    I'm writing to tell you about my favourite break-time sport—rope skipping.\n    During the 15-minute break, my classmates and I skip on the playground with a long rope. Two of us turn the rope, and the others jump in one by one.\n    I love it for two reasons. For one thing, skipping for a few minutes refreshes me after long classes and keeps me fit. For another, everyone has to work together, which makes our friendship stronger.\n    Looking forward to your reply!\nYours,\nLi Hua"
     }
   ],
   "summary": "2026年10月济南市高一年级开学统考英语真题：阅读理解 4 篇、阅读七选五、完形填空、应用文，共 35 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。"

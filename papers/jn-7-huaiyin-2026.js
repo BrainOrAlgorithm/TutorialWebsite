@@ -4116,54 +4116,55 @@ window.JINAN_PAPERS.push({
       "title": "九、书面表达（满分25分）",
       "type": "writing",
       "instruction": "假定你是李华，你的英国笔友 William 想了解你的学校课程、特色活动以及你对学校生活的感受。请你给他写一封信。\n注意：(1) 词数 100 左右；(2) 可以适当增加细节，以使行文连贯；(3) 不得出现真实的人名、校名等相关信息。\n开头已给出：Dear William, ... 结尾：Yours, Li Hua",
-      "modelEssay": "Dear William,\n\nI'm glad to tell you about my school life. We have many subjects at school, like Chinese, English, Maths and Art. My favourite is English because it's interesting. Besides, English is the most widely used language in the world.\n\nOur school has many great activities, such as the English Day and Sports Day. I often join the English speech contest on English Day.\n\nSchool life makes me busy but happy. I make many good friends here and learn a lot from teachers. They are all very kind to me. We also often talk about music, movies and happy things in life. I really love my school life.\n\nWhat about yours?\n\nYours,\nLi Hua",
+      "modelEssay": "Dear William,\n    I'm glad to tell you about my school life.\n    We have many subjects, such as Chinese, math, English and history. My favorite subject is English because my teacher always makes her classes fun.\n    Our school has many special activities. On Friday afternoons, we go to different clubs. I'm in the music club, and I often sing with my friends there. Every autumn, we also have a sports day.\n    I enjoy my school life very much. It is busy but happy. My teachers are kind, and my classmates are friendly. I learn something new every day.\n    What about your school life? Please write back soon.\nYours,\nLi Hua",
       "handout": {
         "title": "书面表达 · 给笔友介绍学校生活（书信）",
         "corePoints": [
-          "审题：文体是书信，写给英国笔友 William；以第一人称、一般现在时为主；三个要点缺一不可——① 学校课程；② 特色活动；③ 对学校生活的感受。",
-          "结构：称呼 Dear William, → 开门见山（I'm glad to tell you about my school life.）→ 正文依次写课程、活动、感受 → 结尾互动提问（What about yours?）→ 落款 Yours, / Li Hua。",
-          "高分句型：We have many subjects at school, like ...；My favourite is ... because ...；Our school has many great activities, such as ...；School life makes me busy but happy.；I learn a lot from ...。",
-          "范文亮点：用 Besides 补充理由；用最高级 the most widely used language 增强说服力；用 like / such as 列举；用 busy but happy 概括感受；结尾 What about yours? 与笔友互动。",
-          "注意：不得出现真实的人名、校名；词数 100 左右；书信格式要完整（称呼后用逗号，Yours, 和 Li Hua 各占一行）。"
+          "审题：给英国笔友 William 写信，称呼 Dear William, 和落款 Yours, / Li Hua 已给出；第一人称、一般现在时；三个要点缺一不可——① 学校课程；② 特色活动；③ 对学校生活的感受；100 词左右；不得出现真实的人名、校名。",
+          "结构：I'm glad to tell you about my school life. → 课程（We have many subjects, such as … My favorite subject is … because …）→ 活动（Our school has many special activities. …）→ 感受（I enjoy my school life very much. It is busy but happy. …）→ What about your school life? Please write back soon.",
+          "活动要写具体并写出自己的参与：On Friday afternoons, we go to different clubs. I'm in the music club, and I often sing with my friends there. Every autumn, we also have a sports day.",
+          "感受要有原因：My teachers are kind, and my classmates are friendly. I learn something new every day.",
+          "易错点：because 从句不能单独成句；my teacher makes（三单）；something new（形容词后置）。"
         ],
         "vocabulary": [
-          "subject n. 学科；科目",
-          "favourite adj./n. 最喜欢的（人或物）",
-          "besides adv. 此外",
-          "widely adv. 广泛地",
-          "language n. 语言",
-          "activity n. 活动",
+          "school life 学校生活",
+          "subject 科目",
           "such as 例如",
-          "speech contest 演讲比赛",
+          "favorite 最喜欢的",
+          "make sth. + adj. 使某物变得……",
+          "special 有特色的",
+          "activity 活动",
+          "club 社团",
+          "sports day 运动会",
+          "enjoy 喜爱",
           "busy but happy 忙碌而快乐",
-          "learn a lot from 从……学到很多",
-          "be kind to 对……友好",
-          "talk about 谈论"
+          "friendly 友好的",
+          "something new 新东西",
+          "write back 回信"
         ],
-        "tips": "动笔前先列提纲：课程（2–3 门 + 最喜欢的一门及原因）→ 活动（1–2 项 + 自己参加的情况）→ 感受（总结 + 原因）；写完检查第三人称单数、名词复数和书信格式，词数控制在 100 左右。"
+        "tips": "动笔前先列提纲：课程（几门科目 + 最喜欢的一门及原因）→ 活动（1–2 项 + 自己参加的情况）→ 感受（总结 + 原因）。写完检查第三人称单数和书信格式，正文控制在 90–110 词。"
       },
       "translation": [
         {
           "para": 1,
           "en": "Dear William,",
           "zh": "亲爱的 William：",
-          "words": [
-            {
-              "w": "dear",
-              "pos": "adj.",
-              "zh": "亲爱的"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
           "en": "I'm glad to tell you about my school life.",
-          "zh": "我很高兴向你介绍我的学校生活。",
+          "zh": "我很高兴给你讲讲我的学校生活。",
           "words": [
             {
-              "w": "be glad to do sth",
+              "w": "be glad to do sth.",
               "pos": "phr.",
               "zh": "很高兴做某事"
+            },
+            {
+              "w": "tell sb. about sth.",
+              "pos": "phr.",
+              "zh": "告诉某人关于某事的情况"
             },
             {
               "w": "school life",
@@ -4173,9 +4174,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "We have many subjects at school, like Chinese, English, Maths and Art.",
-          "zh": "我们在学校有很多科目，比如语文、英语、数学和美术。",
+          "para": 3,
+          "en": "We have many subjects, such as Chinese, math, English and history.",
+          "zh": "我们有很多科目，比如语文、数学、英语和历史。",
           "words": [
             {
               "w": "subject",
@@ -4183,162 +4184,163 @@ window.JINAN_PAPERS.push({
               "zh": "学科；科目"
             },
             {
-              "w": "like",
-              "pos": "prep.",
-              "zh": "比如；像"
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如；比如"
             },
             {
-              "w": "Maths",
+              "w": "math",
               "pos": "n.",
               "zh": "数学"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "My favourite is English because it's interesting.",
-          "zh": "我最喜欢的是英语，因为它很有趣。",
-          "words": [
+            },
             {
-              "w": "favourite",
+              "w": "history",
               "pos": "n.",
-              "zh": "最喜欢的人或物"
-            },
-            {
-              "w": "interesting",
-              "pos": "adj.",
-              "zh": "有趣的"
-            }
-          ]
-        },
-        {
-          "para": 2,
-          "en": "Besides, English is the most widely used language in the world.",
-          "zh": "此外，英语是世界上使用最广泛的语言。",
-          "words": [
-            {
-              "w": "besides",
-              "pos": "adv.",
-              "zh": "此外"
-            },
-            {
-              "w": "widely",
-              "pos": "adv.",
-              "zh": "广泛地"
-            },
-            {
-              "w": "language",
-              "pos": "n.",
-              "zh": "语言"
+              "zh": "历史"
             }
           ]
         },
         {
           "para": 3,
-          "en": "Our school has many great activities, such as the English Day and Sports Day.",
-          "zh": "我们学校有很多很棒的活动，比如英语日和运动会。",
+          "en": "My favorite subject is English because my teacher always makes her classes fun.",
+          "zh": "我最喜欢的科目是英语，因为我的老师总是把课上得很有趣。",
           "words": [
+            {
+              "w": "favorite",
+              "pos": "adj.",
+              "zh": "最喜欢的"
+            },
+            {
+              "w": "make sth. + adj.",
+              "pos": "phr.",
+              "zh": "使某物变得……"
+            },
+            {
+              "w": "fun",
+              "pos": "adj.",
+              "zh": "有趣的；好玩的"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Our school has many special activities.",
+          "zh": "我们学校有很多特色活动。",
+          "words": [
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的；有特色的"
+            },
             {
               "w": "activity",
               "pos": "n.",
               "zh": "活动"
-            },
-            {
-              "w": "such as",
-              "pos": "phr.",
-              "zh": "例如"
-            }
-          ]
-        },
-        {
-          "para": 3,
-          "en": "I often join the English speech contest on English Day.",
-          "zh": "我经常在英语日参加英语演讲比赛。",
-          "words": [
-            {
-              "w": "join",
-              "pos": "v.",
-              "zh": "参加；加入"
-            },
-            {
-              "w": "speech contest",
-              "pos": "phr.",
-              "zh": "演讲比赛"
             }
           ]
         },
         {
           "para": 4,
-          "en": "School life makes me busy but happy.",
-          "zh": "学校生活让我忙碌而快乐。",
+          "en": "On Friday afternoons, we go to different clubs.",
+          "zh": "每周五下午，我们会去参加不同的社团。",
           "words": [
             {
-              "w": "make sb + adj.",
-              "pos": "phr.",
-              "zh": "使某人……"
-            },
-            {
-              "w": "busy",
-              "pos": "adj.",
-              "zh": "忙碌的"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "I make many good friends here and learn a lot from teachers.",
-          "zh": "我在这里交了很多好朋友，还从老师们那里学到了很多。",
-          "words": [
-            {
-              "w": "make friends",
-              "pos": "phr.",
-              "zh": "交朋友"
-            },
-            {
-              "w": "learn a lot from",
-              "pos": "phr.",
-              "zh": "从……学到很多"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "They are all very kind to me.",
-          "zh": "他们都对我很好。",
-          "words": [
-            {
-              "w": "be kind to",
-              "pos": "phr.",
-              "zh": "对……友好"
-            }
-          ]
-        },
-        {
-          "para": 4,
-          "en": "We also often talk about music, movies and happy things in life.",
-          "zh": "我们还经常聊音乐、电影以及生活中的开心事。",
-          "words": [
-            {
-              "w": "talk about",
-              "pos": "phr.",
-              "zh": "谈论"
-            },
-            {
-              "w": "movie",
+              "w": "club",
               "pos": "n.",
-              "zh": "电影"
+              "zh": "社团；俱乐部"
             }
           ]
         },
         {
           "para": 4,
-          "en": "I really love my school life.",
-          "zh": "我真的很热爱我的学校生活。",
-          "words": []
+          "en": "I'm in the music club, and I often sing with my friends there.",
+          "zh": "我在音乐社，经常和朋友们在那儿唱歌。",
+          "words": [
+            {
+              "w": "be in the ... club",
+              "pos": "phr.",
+              "zh": "是……社团的成员"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Every autumn, we also have a sports day.",
+          "zh": "每年秋天，我们还有一个运动会。",
+          "words": [
+            {
+              "w": "autumn",
+              "pos": "n.",
+              "zh": "秋天"
+            },
+            {
+              "w": "sports day",
+              "pos": "phr.",
+              "zh": "运动会"
+            }
+          ]
         },
         {
           "para": 5,
-          "en": "What about yours?",
+          "en": "I enjoy my school life very much.",
+          "zh": "我非常喜欢我的学校生活。",
+          "words": [
+            {
+              "w": "enjoy",
+              "pos": "v.",
+              "zh": "喜爱；享受"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It is busy but happy.",
+          "zh": "它忙碌但快乐。",
+          "words": [
+            {
+              "w": "busy but happy",
+              "pos": "phr.",
+              "zh": "忙碌而快乐"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "My teachers are kind, and my classmates are friendly.",
+          "zh": "我的老师们很和蔼，同学们也很友好。",
+          "words": [
+            {
+              "w": "kind",
+              "pos": "adj.",
+              "zh": "和蔼的；友好的"
+            },
+            {
+              "w": "classmate",
+              "pos": "n.",
+              "zh": "同学"
+            },
+            {
+              "w": "friendly",
+              "pos": "adj.",
+              "zh": "友好的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I learn something new every day.",
+          "zh": "我每天都能学到新东西。",
+          "words": [
+            {
+              "w": "something new",
+              "pos": "phr.",
+              "zh": "新的东西（形容词放在 something 后面）"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "What about your school life?",
           "zh": "你的学校生活怎么样呢？",
           "words": [
             {
@@ -4350,17 +4352,369 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
+          "en": "Please write back soon.",
+          "zh": "请尽快给我回信。",
+          "words": [
+            {
+              "w": "write back",
+              "pos": "phr.",
+              "zh": "回信"
+            }
+          ]
+        },
+        {
+          "para": 7,
           "en": "Yours,",
           "zh": "你的朋友，",
           "words": []
         },
         {
-          "para": 7,
+          "para": 8,
           "en": "Li Hua",
           "zh": "李华",
           "words": []
         }
-      ]
+      ],
+      "writingGuide": {
+        "task": {
+          "genre": "应用文 · 书信：给英国笔友介绍自己的学校生活。本质是“分三块介绍（课程、活动、感受）”，装在书信格式里",
+          "audience": "英国笔友 William——他想了解中国学校的课程、特色活动和你对学校生活的感受，所以三块内容都要写到",
+          "person": "第一人称：I / we / my / our；对 William 说话用 you（What about your school life?）",
+          "tense": "通篇一般现在时：介绍的是平时的学校生活和自己的感受（have, makes, go, sing, enjoy, learn）。注意第三人称单数：my teacher always makes her classes fun，our school has …",
+          "wordLimit": "题目要求“100 词左右”，按 90–110 词把握。称呼 Dear William, 和落款 Yours, / Li Hua 已给出，不计入：本范文正文 104 词",
+          "limit": [
+            90,
+            110
+          ],
+          "given": [
+            "Dear William,",
+            "Yours,",
+            "Li Hua"
+          ],
+          "points": [
+            {
+              "point": "开头 · 说明写信目的",
+              "quote": "I'm glad to tell you about my school life."
+            },
+            {
+              "point": "要点 1 · 学校课程（有哪些科目 + 最喜欢的科目及原因）",
+              "quote": [
+                "We have many subjects, such as Chinese, math, English and history.",
+                "My favorite subject is English because my teacher always makes her classes fun."
+              ]
+            },
+            {
+              "point": "要点 2 · 特色活动（社团活动 + 运动会）",
+              "quote": [
+                "Our school has many special activities.",
+                "On Friday afternoons, we go to different clubs.",
+                "I'm in the music club, and I often sing with my friends there.",
+                "Every autumn, we also have a sports day."
+              ]
+            },
+            {
+              "point": "要点 3 · 你对学校生活的感受（感受 + 原因）",
+              "quote": [
+                "I enjoy my school life very much.",
+                "It is busy but happy.",
+                "My teachers are kind, and my classmates are friendly.",
+                "I learn something new every day."
+              ]
+            },
+            {
+              "point": "结尾 · 询问对方、期待回信",
+              "quote": [
+                "What about your school life?",
+                "Please write back soon."
+              ]
+            }
+          ],
+          "notes": [
+            "三个要点——课程、特色活动、感受——缺一不可，最好一个要点一段，阅卷老师一眼就能看出要点齐全。",
+            "“特色活动”要写具体的活动名称（clubs、sports day），最好再写一句自己参加的情况（I'm in the music club …），不要只写 We have many activities.",
+            "“感受”不能只写 I like my school.，要写出感受（busy but happy）和原因（老师和蔼、同学友好、每天都有收获）。",
+            "不得出现真实的人名、校名：老师、同学都用 my teacher / my classmates 来称呼，学校说 our school。",
+            "书信格式：Dear William, 单独一行，称呼后用逗号；Yours, 和 Li Hua 各占一行。题目“可以适当增加细节”，如社团里唱歌、秋天的运动会，但不能离开三个要点。"
+          ]
+        },
+        "outline": [
+          {
+            "part": "称呼（已给出）",
+            "content": "Dear William,",
+            "purpose": "书信格式第一行。"
+          },
+          {
+            "part": "第 1 段 · 开头（1 句）",
+            "content": "I'm glad to tell you about my school life.",
+            "purpose": "开门见山回应 William 想了解的内容。"
+          },
+          {
+            "part": "第 2 段 · 课程（2 句）",
+            "content": "有哪些科目（such as …）→ 最喜欢的科目 + because 原因。",
+            "purpose": "完成要点 1，先概括后具体。"
+          },
+          {
+            "part": "第 3 段 · 特色活动（4 句）",
+            "content": "总起句 → 周五下午的社团 → 自己在音乐社做什么 → 秋天的运动会。",
+            "purpose": "完成要点 2，有总有分，还写了自己的参与。"
+          },
+          {
+            "part": "第 4 段 · 感受（4 句）",
+            "content": "喜欢学校生活 → busy but happy → 原因：老师、同学 → 每天都有收获。",
+            "purpose": "完成要点 3，感受和原因都有。"
+          },
+          {
+            "part": "第 5 段 · 结尾 + 落款",
+            "content": "What about your school life? Please write back soon. / Yours, / Li Hua",
+            "purpose": "向笔友提问、期待回信，书信格式完整。"
+          }
+        ],
+        "steps": [
+          {
+            "title": "第一步：开门见山，说明写信目的",
+            "detail": "William 想了解你的学校生活，所以第一句直接回应：I'm glad to tell you about my school life.——be glad to do sth.（很高兴做某事），tell sb. about sth.（告诉某人关于某事）。一句就够，马上进入正文。",
+            "write": "I'm glad to tell you about my school life.",
+            "why": "开头切题，阅卷老师一看就知道这封信写什么。"
+          },
+          {
+            "title": "第二步：写课程——先列科目，再说最喜欢的和原因",
+            "detail": "先用 We have many subjects, such as … 列出几门科目（such as 后面直接接名词，语言名称 Chinese、English 首字母大写）。再说最喜欢的一门：My favorite subject is English，用 because 说原因：my teacher always makes her classes fun（make + 宾语 + 形容词：使课堂变得有趣）。注意 my teacher 是第三人称单数，动词用 makes。",
+            "write": [
+              "We have many subjects, such as Chinese, math, English and history.",
+              "My favorite subject is English because my teacher always makes her classes fun."
+            ],
+            "why": "既有概括（有哪些科目）又有具体（最喜欢哪门、为什么），要点 1 写得充实。"
+          },
+          {
+            "title": "第三步：写特色活动——总起句 + 两个具体活动",
+            "detail": "第三段先用总起句 Our school has many special activities. 点出要点 2。然后写两个具体活动：① 社团——On Friday afternoons, we go to different clubs.（在每周五下午，afternoons 用复数表示“每个周五下午”）；再写自己的参与：I'm in the music club, and I often sing with my friends there.；② 运动会——Every autumn, we also have a sports day.，also 表示“另外还有”。",
+            "write": [
+              "Our school has many special activities.",
+              "On Friday afternoons, we go to different clubs.",
+              "I'm in the music club, and I often sing with my friends there.",
+              "Every autumn, we also have a sports day."
+            ],
+            "why": "活动有名称、有时间、有自己做的事，不是空泛的一句 We have many activities.，内容具体生动。"
+          },
+          {
+            "title": "第四步：写感受——感受 + 原因",
+            "detail": "第四段先表达总的感受：I enjoy my school life very much.（enjoy 喜爱、享受）。再用一个对比式的短句概括：It is busy but happy.（忙碌但快乐）。接着说明为什么快乐：My teachers are kind, and my classmates are friendly.（and 连接两个并列句）。最后写收获：I learn something new every day.——形容词 new 要放在 something 后面。",
+            "write": [
+              "I enjoy my school life very much.",
+              "It is busy but happy.",
+              "My teachers are kind, and my classmates are friendly.",
+              "I learn something new every day."
+            ],
+            "why": "感受、原因、收获三层都有，要点 3 不再是一句空话。"
+          },
+          {
+            "title": "第五步：结尾向笔友提问，期待回信",
+            "detail": "书信结尾常常把话题“抛回去”：What about your school life?（你的学校生活怎么样？）再加一句 Please write back soon.（请尽快回信），最后照抄落款 Yours, / Li Hua。",
+            "write": [
+              "What about your school life?",
+              "Please write back soon."
+            ],
+            "why": "与笔友互动，语气自然友好，书信格式完整。"
+          },
+          {
+            "title": "第六步：交卷前检查四件事",
+            "detail": "① 课程、活动、感受三个要点是否都有对应段落；② 第三人称单数：our school has、my teacher makes；③ 没有真实的人名、校名；④ 词数：正文 104 词，在 90–110 之间。另外看一眼：something new 的语序，Chinese、English 的大写。",
+            "why": "要点、语法、规范、字数都过关，才是满分作文。"
+          }
+        ],
+        "fullMarks": [
+          {
+            "aspect": "对照评分标准第一档",
+            "detail": "本题满分 25 分。第一档要求：完全完成写作任务，要点齐全；语言准确，表达清楚；条理清楚、行文连贯；格式正确。本文三个要点各成一段，语言没有错误，书信格式完整。"
+          },
+          {
+            "aspect": "内容要点 · 完整切题",
+            "detail": "课程（We have many subjects … My favorite subject is English because …）、特色活动（clubs、the music club、a sports day）、感受（busy but happy + 老师同学 + 每天有收获）全部写到；适当增加的细节（社团里唱歌）都服务于要点。"
+          },
+          {
+            "aspect": "语言 · 准确而丰富",
+            "detail": "全文没有语法、拼写错误。用到七年级的多种句式：such as 列举、because 原因状语从句、make + 宾语 + 形容词、and 连接的并列句、busy but happy、something new、What about …?。"
+          },
+          {
+            "aspect": "结构 · 连贯紧凑",
+            "detail": "开头一句点题 → 课程 → 活动 → 感受 → 结尾提问，五段层次清楚；活动段用总起句 Our school has many special activities. 统领，用 also 衔接。"
+          },
+          {
+            "aspect": "文体 · 格式 · 语气",
+            "detail": "称呼和落款与题目一致；开头 I'm glad to tell you about …，结尾 What about your school life? Please write back soon.，是笔友通信自然、友好的语气。"
+          },
+          {
+            "aspect": "字数与规范",
+            "detail": "正文 104 词，符合“100 词左右”的要求（称呼和落款不计入）；全文没有出现真实的人名、校名。"
+          }
+        ],
+        "pitfalls": [
+          {
+            "wrong": "My favorite subject is English. Because my teacher makes her classes fun.",
+            "right": "My favorite subject is English because my teacher makes her classes fun.",
+            "why": "because 引导的从句不能单独成句，要和主句连在一起。"
+          },
+          {
+            "wrong": "My teacher always make her classes fun.",
+            "right": "My teacher always makes her classes fun.",
+            "why": "my teacher 是第三人称单数，一般现在时动词要加 -s。"
+          },
+          {
+            "wrong": "I learn new something every day.",
+            "right": "I learn something new every day.",
+            "why": "形容词修饰 something / anything / nothing 时要放在它们后面。"
+          },
+          {
+            "wrong": "We have many activities.（只写这一句就结束）",
+            "right": "Our school has many special activities. On Friday afternoons, we go to different clubs. …",
+            "why": "特色活动要写出具体的活动和自己的参与，否则要点不充分。"
+          },
+          {
+            "wrong": "My English teacher Ms Wang from No. 1 Middle School …",
+            "right": "My teacher …",
+            "why": "题目要求不得出现真实的人名、校名。"
+          },
+          {
+            "wrong": "Dear William:  ……  Yours Li Hua",
+            "right": "Dear William,  ……  Yours,（换行）Li Hua",
+            "why": "英文书信称呼后用逗号，落款 Yours, 和署名各占一行。"
+          }
+        ],
+        "keyVocab": [
+          {
+            "w": "be glad to do sth.",
+            "pos": "phr.",
+            "zh": "很高兴做某事",
+            "inEssay": "I'm glad to tell you about my school life.",
+            "inEssayZh": "我很高兴给你讲讲我的学校生活。"
+          },
+          {
+            "w": "school life",
+            "pos": "phr.",
+            "zh": "学校生活",
+            "inEssay": "my school life",
+            "inEssayZh": "我的学校生活"
+          },
+          {
+            "w": "subject",
+            "pos": "n.",
+            "zh": "学科；科目",
+            "inEssay": "We have many subjects",
+            "inEssayZh": "我们有很多科目"
+          },
+          {
+            "w": "such as",
+            "pos": "phr.",
+            "zh": "例如；比如",
+            "note": "后面直接接名词，用来列举",
+            "inEssay": "such as Chinese, math, English and history",
+            "inEssayZh": "比如语文、数学、英语和历史"
+          },
+          {
+            "w": "favorite",
+            "pos": "adj.",
+            "zh": "最喜欢的",
+            "note": "英式拼写 favourite",
+            "inEssay": "My favorite subject is English",
+            "inEssayZh": "我最喜欢的科目是英语"
+          },
+          {
+            "w": "make sth. + adj.",
+            "pos": "phr.",
+            "zh": "使某物变得……",
+            "inEssay": "makes her classes fun",
+            "inEssayZh": "把课上得很有趣"
+          },
+          {
+            "w": "special",
+            "pos": "adj.",
+            "zh": "特别的；有特色的",
+            "inEssay": "many special activities",
+            "inEssayZh": "很多特色活动"
+          },
+          {
+            "w": "club",
+            "pos": "n.",
+            "zh": "社团；俱乐部",
+            "note": "be in the … club 是……社团的成员",
+            "inEssay": "I'm in the music club",
+            "inEssayZh": "我在音乐社"
+          },
+          {
+            "w": "sports day",
+            "pos": "phr.",
+            "zh": "运动会",
+            "inEssay": "we also have a sports day",
+            "inEssayZh": "我们还有一个运动会"
+          },
+          {
+            "w": "enjoy",
+            "pos": "v.",
+            "zh": "喜爱；享受",
+            "note": "enjoy doing sth. 喜欢做某事",
+            "inEssay": "I enjoy my school life very much.",
+            "inEssayZh": "我非常喜欢我的学校生活。"
+          },
+          {
+            "w": "busy but happy",
+            "pos": "phr.",
+            "zh": "忙碌而快乐",
+            "inEssay": "It is busy but happy.",
+            "inEssayZh": "它忙碌但快乐。"
+          },
+          {
+            "w": "friendly",
+            "pos": "adj.",
+            "zh": "友好的",
+            "note": "be friendly to sb. 对某人友好",
+            "inEssay": "my classmates are friendly",
+            "inEssayZh": "同学们很友好"
+          },
+          {
+            "w": "something new",
+            "pos": "phr.",
+            "zh": "新的东西",
+            "note": "形容词放在 something 后面",
+            "inEssay": "I learn something new every day.",
+            "inEssayZh": "我每天都能学到新东西。"
+          },
+          {
+            "w": "write back",
+            "pos": "phr.",
+            "zh": "回信",
+            "inEssay": "Please write back soon.",
+            "inEssayZh": "请尽快给我回信。"
+          }
+        ],
+        "keySentences": [
+          {
+            "en": "My favorite subject is English because my teacher always makes her classes fun.",
+            "zh": "我最喜欢的科目是英语，因为我的老师总是把课上得很有趣。",
+            "pattern": "My favorite … is … because …",
+            "note": "说“最喜欢”一定要配上原因。迁移：My favorite sport is basketball because it makes me strong."
+          },
+          {
+            "en": "I'm in the music club, and I often sing with my friends there.",
+            "zh": "我在音乐社，经常和朋友们在那儿唱歌。",
+            "pattern": "I'm in the … club, and I often do sth. there.",
+            "note": "介绍活动时写出自己的参与，内容就具体了。迁移：I'm in the art club, and I often draw pictures there."
+          },
+          {
+            "en": "It is busy but happy.",
+            "zh": "它忙碌但快乐。",
+            "pattern": "It is + adj. but + adj.",
+            "note": "用 but 连接两个意思相反的形容词，概括感受简洁有力。迁移：The trip was tiring but interesting."
+          },
+          {
+            "en": "I learn something new every day.",
+            "zh": "我每天都能学到新东西。",
+            "pattern": "something / anything + adj.",
+            "note": "形容词修饰不定代词要后置。迁移：Is there anything interesting in the newspaper?"
+          }
+        ],
+        "officialNote": "原参考范文正文 110 词，处在字数上限；写感受的部分里 I make many good friends here 时态不当，We also often talk about music, movies … 中的 we 指谁不清楚。本范文把课程、活动、感受各写成一段，活动部分补上自己参加社团的细节，正文 104 词。",
+        "wordCount": "正文 104 词（不含题目已给出的部分）"
+      }
     }
   ]
 });
