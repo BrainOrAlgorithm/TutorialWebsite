@@ -1,0 +1,1676 @@
+[
+ {
+  "kind": "w",
+  "key": "mutton",
+  "text": "mutton.",
+  "asr": "Next word, mutton.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "d-like-to-do-would-like-to-do",
+  "text": "'d like to do = would like to do.",
+  "asr": "Next word. Like to do equals would like to do.",
+  "wer": 0.25,
+  "dur": 1.87,
+  "bytes": 9528
+ },
+ {
+  "kind": "w",
+  "key": "for-some-time",
+  "text": "for some time.",
+  "asr": "Next word. For some time.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "at-any-time",
+  "text": "at any time.",
+  "asr": "Next word at any time.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "chart",
+  "text": "chart.",
+  "asr": "Next word. Chart.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "save-money",
+  "text": "save money.",
+  "asr": "Next word, save money.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "mill",
+  "text": "mill.",
+  "asr": "Next word, mill.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2808
+ },
+ {
+  "kind": "w",
+  "key": "fast",
+  "text": "fast.",
+  "asr": "Next word, fast.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "drown",
+  "text": "drown.",
+  "asr": "Next word, drown.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "be-afraid-to-do",
+  "text": "be afraid to do.",
+  "asr": "Next word. Be afraid to do.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "make-time-to-do",
+  "text": "make time to do.",
+  "asr": "Next word. Make time to do.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "be-angry-with-sb",
+  "text": "be angry with somebody.",
+  "asr": "Next word, be angry with somebody.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
+  "key": "isn-t-always",
+  "text": "isn't always.",
+  "asr": "Next word isn't always.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "share-a-meal",
+  "text": "share a meal.",
+  "asr": "Next word, share a meal.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "be-unsure-of",
+  "text": "be unsure of.",
+  "asr": "Next word, be unsure of.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "look-nice-on-sb",
+  "text": "look nice on somebody.",
+  "asr": "Next word, look nice on somebody.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 7032
+ },
+ {
+  "kind": "w",
+  "key": "interested",
+  "text": "interested.",
+  "asr": "Next word, interested.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "have-a-talk",
+  "text": "have a talk.",
+  "asr": "Next word. Have a talk.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "needn-t",
+  "text": "needn't.",
+  "asr": "Next word, needn't.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "as-as-one-can",
+  "text": "as something as one can.",
+  "asr": "Next word, as something as one can.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6912
+ },
+ {
+  "kind": "w",
+  "key": "pass-a-test",
+  "text": "pass a test.",
+  "asr": "Next word, pass a test.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "work-harder-and",
+  "text": "work harder, and.",
+  "asr": "Next word. Work harder and...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "find-it-adj-to-do",
+  "text": "find it + adj.",
+  "asr": "Next word, find it plus edge.",
+  "wer": 0.667,
+  "dur": 1.18,
+  "bytes": 5856
+ },
+ {
+  "kind": "w",
+  "key": "sunbathe",
+  "text": "sunbathe.",
+  "asr": "Next word, sunbathe.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "works-of-art",
+  "text": "works of art.",
+  "asr": "Next word, works of art.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "lake",
+  "text": "lake.",
+  "asr": "Next word, lake.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "in-the-south-of",
+  "text": "in the south of.",
+  "asr": "Next word, in the south of.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "cartoon-character",
+  "text": "cartoon character.",
+  "asr": "Next word. Cartoon character.",
+  "wer": 0.0,
+  "dur": 1.09,
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "live-lives",
+  "text": "live something lives.",
+  "asr": "Next word, live something lives.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6360
+ },
+ {
+  "kind": "w",
+  "key": "walled",
+  "text": "walled.",
+  "asr": "Next word, wald.",
+  "wer": 1.0,
+  "dur": 0.64,
+  "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "feel-like-doing",
+  "text": "feel like doing.",
+  "asr": "Next word, feel like doing.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "travel-back-to",
+  "text": "travel back to.",
+  "asr": "Next word, travel back to.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "ancient-times",
+  "text": "ancient times.",
+  "asr": "Next word, ancient times.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "the-sea-of-clouds",
+  "text": "the Sea of Clouds.",
+  "asr": "Next word, the sea of clouds.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "no-1",
+  "text": "No.1.",
+  "asr": "Next word. No one.",
+  "wer": 2.0,
+  "dur": 0.77,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "sights",
+  "text": "sights.",
+  "asr": "Next word, CITES.",
+  "wer": 1.0,
+  "dur": 0.67,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "what-s-the-weather-like",
+  "text": "What's the weather like?",
+  "asr": "Next word. What's the weather like?",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "at-the-moment",
+  "text": "at the moment.",
+  "asr": "Next word, at the moment.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "know-more-about",
+  "text": "know more about.",
+  "asr": "Next word, know more about.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "pretend-to-be",
+  "text": "pretend to be.",
+  "asr": "Next word. Pretend to be.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "join-the-army",
+  "text": "join the army.",
+  "asr": "Next word, join the army.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "some-day",
+  "text": "some day.",
+  "asr": "Next word. Someday.",
+  "wer": 1.0,
+  "dur": 0.77,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "stay-in",
+  "text": "stay in.",
+  "asr": "Next word, stay in.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-sth-do",
+  "text": "make somebody do.",
+  "asr": "Next word, make somebody do.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "get-busy",
+  "text": "get busy.",
+  "asr": "Next word. Get busy.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "some-time-later",
+  "text": "some time later.",
+  "asr": "Next word, sometime later.",
+  "wer": 0.667,
+  "dur": 1.07,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "put-back",
+  "text": "put back.",
+  "asr": "Next word, put back.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "be-out",
+  "text": "be out.",
+  "asr": "Next word. Be out.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "let-s-do",
+  "text": "let's do.",
+  "asr": "Next word. Let's do.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "seat-belt",
+  "text": "seat belt.",
+  "asr": "Next word, seat belt.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "table-tennis",
+  "text": "table tennis.",
+  "asr": "Next word, table tennis.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "cheer-for-sb",
+  "text": "cheer for somebody.",
+  "asr": "Next word, cheer for somebody.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "play-table-tennis",
+  "text": "play table tennis.",
+  "asr": "Next word. Play table tennis.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6144
+ },
+ {
+  "kind": "s",
+  "key": "990463e5",
+  "text": "QR Code Menus (Chart I).",
+  "asr": "QR code menus, chart I.",
+  "wer": 0.0,
+  "dur": 2.09,
+  "bytes": 10080
+ },
+ {
+  "kind": "s",
+  "key": "12b273e5",
+  "text": "When we eat in a restaurant, we need to order first.",
+  "asr": "When we eat in a restaurant, we need to order first.",
+  "wer": 0.0,
+  "dur": 2.86,
+  "bytes": 14232
+ },
+ {
+  "kind": "s",
+  "key": "703f2b28",
+  "text": "In the past, waiters handed us paper menus but now people order online more often.",
+  "asr": "In the past, waiters handed us paper menus, but now people order online more often.",
+  "wer": 0.0,
+  "dur": 5.43,
+  "bytes": 25008
+ },
+ {
+  "kind": "s",
+  "key": "d1da0cb7",
+  "text": "Opinions about using QR code menus:.",
+  "asr": "Opinions about using QR code menus.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "aa3c9e22",
+  "text": "\"I like ordering meals this way.",
+  "asr": "I like ordering meals this way.",
+  "wer": 0.0,
+  "dur": 1.84,
+  "bytes": 9456
+ },
+ {
+  "kind": "s",
+  "key": "ed5ee726",
+  "text": "You don't need to wait and you have enough time to decide what you'd like to order.\", Lily.",
+  "asr": "You don't need to wait, and you have enough time to decide what you'd like to order. Lily.",
+  "wer": 0.0,
+  "dur": 4.81,
+  "bytes": 22296
+ },
+ {
+  "kind": "s",
+  "key": "afe3f600",
+  "text": "\"I used the QR code in my restaurant for some time.",
+  "asr": "I used the QR code in my restaurant for some time.",
+  "wer": 0.0,
+  "dur": 3.01,
+  "bytes": 14736
+ },
+ {
+  "kind": "s",
+  "key": "e317f3c6",
+  "text": "I think it's a great idea.",
+  "asr": "I think it's a great idea.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7992
+ },
+ {
+  "kind": "s",
+  "key": "c43d9a96",
+  "text": "For one thing, fewer workers are needed, so it saves me some money.",
+  "asr": "For one thing, fewer workers are needed, so it saves me some money.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "d9f24585",
+  "text": "For another, I can make changes to my menu at any time.",
+  "asr": "For another, I can make changes to my menu at any time.",
+  "wer": 0.0,
+  "dur": 3.25,
+  "bytes": 15960
+ },
+ {
+  "kind": "s",
+  "key": "5a849e6b",
+  "text": "It's very easy.\", Ms Huang.",
+  "asr": "It's very easy, MS Huang.",
+  "wer": 0.0,
+  "dur": 2.04,
+  "bytes": 9744
+ },
+ {
+  "kind": "s",
+  "key": "ebdeead8",
+  "text": "\"We are 80 years old and we don't have a phone that can scan codes.",
+  "asr": "We are 80 years old, and we don't have a phone that can scan codes.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 17640
+ },
+ {
+  "kind": "s",
+  "key": "2d5bca67",
+  "text": "It's hard for people like us.\", Mr and Mrs Xia.",
+  "asr": "It's hard for people like us, Mr. and Mrs. Xia.",
+  "wer": 0.2,
+  "dur": 3.13,
+  "bytes": 14880
+ },
+ {
+  "kind": "s",
+  "key": "97357908",
+  "text": "Chart I.",
+  "asr": "Chart I",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4128
+ },
+ {
+  "kind": "s",
+  "key": "cd937bd9",
+  "text": "Use QR codes to order and pay.",
+  "asr": "Use QR codes to order and pay.",
+  "wer": 0.0,
+  "dur": 2.06,
+  "bytes": 9864
+ },
+ {
+  "kind": "s",
+  "key": "0e055a93",
+  "text": "Find the QR code.",
+  "asr": "Find the QR code.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6936
+ },
+ {
+  "kind": "s",
+  "key": "1252a32f",
+  "text": "Scan the QR code with your phone.",
+  "asr": "Scan the QR code with your phone.",
+  "wer": 0.0,
+  "dur": 1.99,
+  "bytes": 9648
+ },
+ {
+  "kind": "s",
+  "key": "77f36606",
+  "text": "Read the menu and order.",
+  "asr": "Read the menu and order.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7776
+ },
+ {
+  "kind": "s",
+  "key": "b138c82d",
+  "text": "Look for your food.",
+  "asr": "Look for your food.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5712
+ },
+ {
+  "kind": "s",
+  "key": "a7c3d358",
+  "text": "Pay your food.",
+  "asr": "Pay your food.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4776
+ },
+ {
+  "kind": "s",
+  "key": "0b293e95",
+  "text": "Once upon a time, there was a little horse who lived on a farm.",
+  "asr": "Once upon a time, there was a little horse who lived on a farm.",
+  "wer": 0.0,
+  "dur": 3.5,
+  "bytes": 17136
+ },
+ {
+  "kind": "s",
+  "key": "2354663c",
+  "text": "One day, his mother asked him to take a bag of corn to the mill on the other side of the river.",
+  "asr": "One day, his mother asked him to take a bag of corn to the mill on the other side of the river.",
+  "wer": 0.0,
+  "dur": 5.2,
+  "bytes": 24840
+ },
+ {
+  "kind": "s",
+  "key": "5c528a7a",
+  "text": "The little horse carried the bag happily, but when he reached the river, he stopped.",
+  "asr": "The little horse carried the bag happily, but when he reached the river, he stopped.",
+  "wer": 0.0,
+  "dur": 4.16,
+  "bytes": 19536
+ },
+ {
+  "kind": "s",
+  "key": "0998188e",
+  "text": "The water looked deep and fast.",
+  "asr": "The water looked deep and fast.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 9504
+ },
+ {
+  "kind": "s",
+  "key": "8abf6d66",
+  "text": "He didn't know if it was safe to cross.",
+  "asr": "He didn't know if it was safe to cross.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "bytes": 10536
+ },
+ {
+  "kind": "s",
+  "key": "77553033",
+  "text": "He asked a cow nearby, \"Is the river deep?\"",
+  "asr": "He asked a cow nearby, is the river deep?",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12288
+ },
+ {
+  "kind": "s",
+  "key": "b1e9cb79",
+  "text": "The cow said, \"Not at all! I cross it every day. It only reaches my knees.\"",
+  "asr": "The cow said, not at all, I cross it every day. It only reaches my knees.",
+  "wer": 0.0,
+  "dur": 4.61,
+  "bytes": 21672
+ },
+ {
+  "kind": "s",
+  "key": "a175ec60",
+  "text": "Then he saw a squirrel and asked the same question.",
+  "asr": "Then he saw a squirrel and asked the same question.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13008
+ },
+ {
+  "kind": "s",
+  "key": "d2e8cf0f",
+  "text": "\"Oh no!\" said the squirrel.",
+  "asr": "Oh no, said the squirrel.",
+  "wer": 0.0,
+  "dur": 1.66,
+  "bytes": 7680
+ },
+ {
+  "kind": "s",
+  "key": "a7c32844",
+  "text": "\"The river is very deep. It almost drowned me!\"",
+  "asr": "The river is very deep. It almost drowned me.",
+  "wer": 0.0,
+  "dur": 2.78,
+  "bytes": 12672
+ },
+ {
+  "kind": "s",
+  "key": "38f4185b",
+  "text": "The little horse became confused.",
+  "asr": "The little horse became confused.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 10128
+ },
+ {
+  "kind": "s",
+  "key": "7ce2bd26",
+  "text": "Who should he believe?",
+  "asr": "Who should he believe?",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6336
+ },
+ {
+  "kind": "s",
+  "key": "339a309e",
+  "text": "He wanted to go back, but then he remembered what his mother said \"Don't be afraid to try. You'll never know until you test it yourself.\"",
+  "asr": "He wanted to go back, but then he remembered what his mother said, don't be afraid to try. You'll never know until you test it yourself.",
+  "wer": 0.0,
+  "dur": 7.77,
+  "bytes": 36360
+ },
+ {
+  "kind": "s",
+  "key": "7965b0a3",
+  "text": "So the little horse walked carefully into the river.",
+  "asr": "so the little horse walked carefully into the river.",
+  "wer": 0.0,
+  "dur": 2.57,
+  "bytes": 12912
+ },
+ {
+  "kind": "s",
+  "key": "9466ec60",
+  "text": "It was a little cold, but not too deep.",
+  "asr": "It was a little cold, but not too deep.",
+  "wer": 0.0,
+  "dur": 2.29,
+  "bytes": 10248
+ },
+ {
+  "kind": "s",
+  "key": "2483a3c4",
+  "text": "He walked through it safely and felt proud.",
+  "asr": "He walked through it safely and felt proud.",
+  "wer": 0.0,
+  "dur": 2.28,
+  "bytes": 11136
+ },
+ {
+  "kind": "s",
+  "key": "882d381a",
+  "text": "From that day, he learned to listen to others, but also to think for himself.",
+  "asr": "From that day, he learned to listen to others, but also to think for himself.",
+  "wer": 0.0,
+  "dur": 4.48,
+  "bytes": 21600
+ },
+ {
+  "kind": "s",
+  "key": "a1e459fc",
+  "text": "Making time to talk helps you share your feelings, news and ideas.",
+  "asr": "Making time to talk helps you share your feelings, news, and ideas.",
+  "wer": 0.0,
+  "dur": 3.94,
+  "bytes": 18888
+ },
+ {
+  "kind": "s",
+  "key": "2d6098b0",
+  "text": "This brings people together and makes you feel better.",
+  "asr": "This brings people together and makes you feel better.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14016
+ },
+ {
+  "kind": "s",
+  "key": "c66c29e1",
+  "text": "It is important to make time to talk.",
+  "asr": "It is important to make time to talk.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 9936
+ },
+ {
+  "kind": "s",
+  "key": "4ffd360c",
+  "text": "If you're unhappy at school or angry with a friend, talking about it with your parents helps you see things more clearly.",
+  "asr": "If you're unhappy at school or angry with a friend, talking about it with your parents helps you see things more clearly.",
+  "wer": 0.0,
+  "dur": 6.69,
+  "bytes": 30240
+ },
+ {
+  "kind": "s",
+  "key": "5e485cf5",
+  "text": "Your family can give helpful advice.",
+  "asr": "Your family can give helpful advice.",
+  "wer": 0.0,
+  "dur": 2.33,
+  "bytes": 11184
+ },
+ {
+  "kind": "s",
+  "key": "9236c65a",
+  "text": "Talking to your family can also help you know what happened in the world.",
+  "asr": "Talking to your family can also help you know what happened in the world.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 18192
+ },
+ {
+  "kind": "s",
+  "key": "115511b6",
+  "text": "If news stories sound scary, talking to parents helps you understand and feel less worried.",
+  "asr": "If news stories sound scary, talking to parents helps you understand and feel less worried.",
+  "wer": 0.0,
+  "dur": 5.33,
+  "bytes": 24768
+ },
+ {
+  "kind": "s",
+  "key": "d4e27358",
+  "text": "Whether your day is amazing or awful, it feels good to come home and tell your family about it.",
+  "asr": "Whether your day is amazing or awful, it feels good to come home and tell your family about it.",
+  "wer": 0.0,
+  "dur": 5.81,
+  "bytes": 26448
+ },
+ {
+  "kind": "s",
+  "key": "98342aa7",
+  "text": "But finding time to talk isn't always easy.",
+  "asr": "But finding time to talk isn't always easy.",
+  "wer": 0.0,
+  "dur": 2.53,
+  "bytes": 12528
+ },
+ {
+  "kind": "s",
+  "key": "e0b97844",
+  "text": "Learning and hobbies take up lots of your day, and parents are busy with work or housework at home.",
+  "asr": "Learning and hobbies take up lots of your day, and parents are busy with work or housework at home.",
+  "wer": 0.0,
+  "dur": 5.36,
+  "bytes": 25104
+ },
+ {
+  "kind": "s",
+  "key": "075e71c5",
+  "text": "The World Happiness Report studied people in 140 countries and found that sharing a meal brings people closer and makes them happier.",
+  "asr": "The World Happiness Report studied people in 140 countries and found that sharing a meal brings people closer and makes them happier.",
+  "wer": 0.0,
+  "dur": 8.53,
+  "bytes": 39096
+ },
+ {
+  "kind": "s",
+  "key": "e1b21870",
+  "text": "If it's hard to find time for this, try to make it special when you do.",
+  "asr": "If it's hard to find time for this, try to make it special when you do.",
+  "wer": 0.0,
+  "dur": 3.69,
+  "bytes": 17448
+ },
+ {
+  "kind": "s",
+  "key": "1f87d4b8",
+  "text": "It's also easier to open up outside in nature because you feel relaxed and more focused.",
+  "asr": "It's also easier to open up outside in nature, because you feel relaxed and more focused.",
+  "wer": 0.0,
+  "dur": 5.57,
+  "bytes": 26280
+ },
+ {
+  "kind": "s",
+  "key": "5f151b1e",
+  "text": "Knowing how to start a conversation is a great life skill.",
+  "asr": "Knowing how to start a conversation is a great life skill.",
+  "wer": 0.0,
+  "dur": 3.32,
+  "bytes": 16512
+ },
+ {
+  "kind": "s",
+  "key": "cb668805",
+  "text": "If you're unsure of what to talk about with someone, here are three ways to help you.",
+  "asr": "If you're unsure of what to talk about with someone, here are three ways to help you.",
+  "wer": 0.0,
+  "dur": 4.23,
+  "bytes": 19824
+ },
+ {
+  "kind": "s",
+  "key": "351ecc22",
+  "text": "Start by smiling.",
+  "asr": "Start by smiling.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 5976
+ },
+ {
+  "kind": "s",
+  "key": "6b949681",
+  "text": "Say something nice such as \"That dress looks nice on you.\"",
+  "asr": "Say something nice such as, that dress looks nice on you.",
+  "wer": 0.0,
+  "dur": 3.17,
+  "bytes": 15072
+ },
+ {
+  "kind": "s",
+  "key": "7806cdfb",
+  "text": "Listen carefully.",
+  "asr": "Listen carefully.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5592
+ },
+ {
+  "kind": "s",
+  "key": "4b8ccf52",
+  "text": "Keep the conversation going by asking more questions.",
+  "asr": "Keep the conversation going by asking more questions.",
+  "wer": 0.0,
+  "dur": 3.29,
+  "bytes": 15696
+ },
+ {
+  "kind": "s",
+  "key": "0f77b651",
+  "text": "Show you're interested.",
+  "asr": "Show you're interested.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6240
+ },
+ {
+  "kind": "s",
+  "key": "2166a007",
+  "text": "Most people like to talk about themselves, so if you show you're interested, they'll be happy to have a talk.",
+  "asr": "Most people like to talk about themselves, so if you show you're interested, they'll be happy to have a talk.",
+  "wer": 0.0,
+  "dur": 5.74,
+  "bytes": 26640
+ },
+ {
+  "kind": "s",
+  "key": "a77d180b",
+  "text": "Growing up is like going on an exciting journey.",
+  "asr": "Growing up is like going on an exciting journey.",
+  "wer": 0.0,
+  "dur": 2.61,
+  "bytes": 12576
+ },
+ {
+  "kind": "s",
+  "key": "c200e82e",
+  "text": "First and most importantly, you must learn to accept yourself.",
+  "asr": "First, and most importantly, you must learn to accept yourself.",
+  "wer": 0.0,
+  "dur": 3.78,
+  "bytes": 18720
+ },
+ {
+  "kind": "s",
+  "key": "d872970d",
+  "text": "Don't compare yourself with others all the time, because your value doesn't depend on what others think.",
+  "asr": "Don't compare yourself with others all the time, because your value doesn't depend on what others think.",
+  "wer": 0.0,
+  "dur": 5.42,
+  "bytes": 25944
+ },
+ {
+  "kind": "s",
+  "key": "85bf9ebd",
+  "text": "You needn't do everything perfectly, just try your best.",
+  "asr": "You needn't do everything perfectly, just try your best.",
+  "wer": 0.0,
+  "dur": 3.0,
+  "bytes": 14448
+ },
+ {
+  "kind": "s",
+  "key": "bb71cde9",
+  "text": "When facing a challenge, try to be as brave as you can.",
+  "asr": "When facing a challenge, try to be as brave as you can.",
+  "wer": 0.0,
+  "dur": 3.2,
+  "bytes": 15048
+ },
+ {
+  "kind": "s",
+  "key": "be4dcbc7",
+  "text": "Think about how you solved a difficult problem last time.",
+  "asr": "Think about how you solved a difficult problem last time.",
+  "wer": 0.0,
+  "dur": 3.07,
+  "bytes": 14808
+ },
+ {
+  "kind": "s",
+  "key": "1aa8ceab",
+  "text": "We met similar difficulties when we were little, but we managed to move forward.",
+  "asr": "We met similar difficulties when we were little, but we managed to move forward.",
+  "wer": 0.0,
+  "dur": 4.33,
+  "bytes": 20472
+ },
+ {
+  "kind": "s",
+  "key": "d6139dd9",
+  "text": "Both a strong mind and past experience are important for success.",
+  "asr": "Both a strong mind and past experience are important for success.",
+  "wer": 0.0,
+  "dur": 4.07,
+  "bytes": 18720
+ },
+ {
+  "kind": "s",
+  "key": "62576bf2",
+  "text": "Remember to always believe in yourself.",
+  "asr": "Remember to always believe in yourself.",
+  "wer": 0.0,
+  "dur": 2.23,
+  "bytes": 11496
+ },
+ {
+  "kind": "s",
+  "key": "66ed48bd",
+  "text": "If you fail to pass a test this time, don't give up.",
+  "asr": "If you fail to pass a test this time, don't give up.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13464
+ },
+ {
+  "kind": "s",
+  "key": "d0a824c4",
+  "text": "Work harder, and you'll have another chance to grow.",
+  "asr": "Work harder and you'll have another chance to grow.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 12696
+ },
+ {
+  "kind": "s",
+  "key": "2d61538e",
+  "text": "I find it very helpful to talk to my parents when I feel lost.",
+  "asr": "I find it very helpful to talk to my parents when I feel lost.",
+  "wer": 0.0,
+  "dur": 3.47,
+  "bytes": 16656
+ },
+ {
+  "kind": "s",
+  "key": "5571b96f",
+  "text": "They always help me see my problems in a new way.",
+  "asr": "They always help me see my problems in a new way.",
+  "wer": 0.0,
+  "dur": 2.6,
+  "bytes": 12528
+ },
+ {
+  "kind": "s",
+  "key": "e685231c",
+  "text": "Tina: \"I want to climb a famous mountain in China.\"",
+  "asr": "Tina, I want to climb a famous mountain in China.",
+  "wer": 0.0,
+  "dur": 2.87,
+  "bytes": 13944
+ },
+ {
+  "kind": "s",
+  "key": "f0c5a1f6",
+  "text": "Kevin: \"I'm interested in ancient cities.\"",
+  "asr": "Caillouin, I'm interested in ancient cities.",
+  "wer": 0.167,
+  "dur": 2.75,
+  "bytes": 13224
+ },
+ {
+  "kind": "s",
+  "key": "87888e28",
+  "text": "Nancy: \"I'd like to sunbathe at a beach.\"",
+  "asr": "Nancy, I'd like to sunbathe at a beach.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 11592
+ },
+ {
+  "kind": "s",
+  "key": "e5aa1950",
+  "text": "Leo: \"I like ice works of art.\"",
+  "asr": "Leo, I like ice works of art.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10008
+ },
+ {
+  "kind": "s",
+  "key": "85a2d13b",
+  "text": "Dora: \"I hope to take a boat on the lake.\"",
+  "asr": "Dora, I hope to take a boat on the lake.",
+  "wer": 0.0,
+  "dur": 2.37,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "1b4fe821",
+  "text": "A. It is a beautiful city in the south of China.",
+  "asr": "A. It is a beautiful city in the south of China.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13488
+ },
+ {
+  "kind": "s",
+  "key": "ecd30dc3",
+  "text": "It is summer all year round.",
+  "asr": "It is summer all year round.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7584
+ },
+ {
+  "kind": "s",
+  "key": "365475bf",
+  "text": "People can enjoy the warm sunshine and beautiful beaches.",
+  "asr": "People can enjoy the warm sunshine and beautiful beaches.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16608
+ },
+ {
+  "kind": "s",
+  "key": "abc5db83",
+  "text": "B. It's a city called Ice City.",
+  "asr": "Be it's a city called I-City.",
+  "wer": 0.286,
+  "dur": 1.76,
+  "bytes": 8808
+ },
+ {
+  "kind": "s",
+  "key": "08851200",
+  "text": "The most popular place here is the Ice and Snow World, and you can see large ice buildings and cartoon characters.",
+  "asr": "The most popular place here is the Ice and Snow World, and you can see large ice buildings and cartoon characters.",
+  "wer": 0.0,
+  "dur": 6.87,
+  "bytes": 32544
+ },
+ {
+  "kind": "s",
+  "key": "5d2698d1",
+  "text": "C. People there live colourful lives.",
+  "asr": "See people there live colorful lives.",
+  "wer": 0.333,
+  "dur": 2.2,
+  "bytes": 11232
+ },
+ {
+  "kind": "s",
+  "key": "67b4a2e9",
+  "text": "The Yangtze River flows through it, and you can take a boat to enjoy the amazing sights.",
+  "asr": "The Yanksi River flows through it, and you can take a boat to enjoy the amazing sights.",
+  "wer": 0.059,
+  "dur": 4.87,
+  "bytes": 22944
+ },
+ {
+  "kind": "s",
+  "key": "735073b9",
+  "text": "D. It's a very old and amazing walled city in Shanxi, China.",
+  "asr": "Diot's a very old and amazing waltz city in Shanxi, China.",
+  "wer": 0.25,
+  "dur": 3.88,
+  "bytes": 17280
+ },
+ {
+  "kind": "s",
+  "key": "e221bd7b",
+  "text": "Walking in Pingyao Ancient City feels like traveling back to ancient times.",
+  "asr": "Walking in Pinyau, ancient city feels like traveling back to ancient times.",
+  "wer": 0.083,
+  "dur": 4.66,
+  "bytes": 21624
+ },
+ {
+  "kind": "s",
+  "key": "5fb5603b",
+  "text": "E. It's like a magical painting.",
+  "asr": "E, it's like a magical painting.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 9816
+ },
+ {
+  "kind": "s",
+  "key": "f9fe6357",
+  "text": "If you're lucky, you can see the Sea of Clouds at Mount Huangshan.",
+  "asr": "If you're lucky, you can see the sea of clouds at Mount Huangshan.",
+  "wer": 0.0,
+  "dur": 3.43,
+  "bytes": 16488
+ },
+ {
+  "kind": "s",
+  "key": "96fdb21a",
+  "text": "F. It is famous for its springs.",
+  "asr": "F it is famous for its springs.",
+  "wer": 0.0,
+  "dur": 1.73,
+  "bytes": 8688
+ },
+ {
+  "kind": "s",
+  "key": "8e40c48b",
+  "text": "Baotu Spring is the No.1 spring in China.",
+  "asr": "About two spring is the no one spring in China.",
+  "wer": 0.5,
+  "dur": 2.53,
+  "bytes": 12432
+ },
+ {
+  "kind": "s",
+  "key": "d386522e",
+  "text": "You can take a boat on Daming Lake.",
+  "asr": "You can take a boat on Damming Lake.",
+  "wer": 0.125,
+  "dur": 1.78,
+  "bytes": 8712
+ },
+ {
+  "kind": "s",
+  "key": "c61fe0a9",
+  "text": "Linda: Hi Lucy. This is Linda.",
+  "asr": "LeanDah Hi Lucy. This is LeanDah.",
+  "wer": 0.333,
+  "dur": 2.46,
+  "bytes": 11472
+ },
+ {
+  "kind": "s",
+  "key": "fb1895b9",
+  "text": "Lucy: Hi, Linda. How is it going?",
+  "asr": "Lucy Heilin-Dah, how is it going?",
+  "wer": 0.286,
+  "dur": 2.37,
+  "bytes": 11256
+ },
+ {
+  "kind": "s",
+  "key": "fb164d4e",
+  "text": "Linda: Pretty Good! I really enjoy the life in Shanghai. The life here is colorful.",
+  "asr": "Lin Da, pretty good. I really enjoy the life in Shanghai. The life here is colorful.",
+  "wer": 0.133,
+  "dur": 5.13,
+  "bytes": 23712
+ },
+ {
+  "kind": "s",
+  "key": "888e3e43",
+  "text": "Lucy: What's the weather like?",
+  "asr": "Lucy, what's the weather like?",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 8904
+ },
+ {
+  "kind": "s",
+  "key": "2ad8460d",
+  "text": "Linda: It's sunny and warm.",
+  "asr": "LeanDah, it's sunny and warm.",
+  "wer": 0.2,
+  "dur": 1.88,
+  "bytes": 8304
+ },
+ {
+  "kind": "s",
+  "key": "82de59fb",
+  "text": "Lucy: What are you doing at the moment?",
+  "asr": "Lucy, what are you doing at the moment?",
+  "wer": 0.0,
+  "dur": 2.02,
+  "bytes": 9672
+ },
+ {
+  "kind": "s",
+  "key": "395f1b9f",
+  "text": "Linda: I'm reading a story named Hua Mulan. I'm trying to know more about Chinese.",
+  "asr": "Lin Da, I'm reading a story named Wamulan. I'm trying to know more about Chinese.",
+  "wer": 0.267,
+  "dur": 4.76,
+  "bytes": 22176
+ },
+ {
+  "kind": "s",
+  "key": "4626dc3c",
+  "text": "Lucy: Cool! What's the story about?",
+  "asr": "Lucy Cool, what's the story about?",
+  "wer": 0.0,
+  "dur": 2.38,
+  "bytes": 10848
+ },
+ {
+  "kind": "s",
+  "key": "45a7e179",
+  "text": "Linda: A girl named Hua Mulan pretended to be a boy to join the army instead of her father.",
+  "asr": "Lineda, a girl named Hua Mulan, pretended to be a boy to join the army instead of her father.",
+  "wer": 0.053,
+  "dur": 5.7,
+  "bytes": 26208
+ },
+ {
+  "kind": "s",
+  "key": "81f62acf",
+  "text": "Lucy: That's really interesting. I want to read it some day.",
+  "asr": "Lucy, that's really interesting. I want to read it some day.",
+  "wer": 0.0,
+  "dur": 3.37,
+  "bytes": 16032
+ },
+ {
+  "kind": "s",
+  "key": "e70332cd",
+  "text": "Linda: No problem. Oh, I have to go now. I'll call you later.",
+  "asr": "Lean dot, no problem. Oh, I have to go now. I'll call you later.",
+  "wer": 0.154,
+  "dur": 3.79,
+  "bytes": 16992
+ },
+ {
+  "kind": "s",
+  "key": "204fd82a",
+  "text": "Lucy: OK. Bye.",
+  "asr": "Lucy, okay, bye.",
+  "wer": 0.333,
+  "dur": 1.79,
+  "bytes": 7560
+ },
+ {
+  "kind": "s",
+  "key": "86087e40",
+  "text": "It was a boring day for Lily.",
+  "asr": "It was a boring day for Lily.",
+  "wer": 0.0,
+  "dur": 1.75,
+  "bytes": 8472
+ },
+ {
+  "kind": "s",
+  "key": "c0ad7b0a",
+  "text": "It was raining outside.",
+  "asr": "It was raining outside.",
+  "wer": 0.0,
+  "dur": 1.43,
+  "bytes": 7368
+ },
+ {
+  "kind": "s",
+  "key": "ea9b306a",
+  "text": "Lily stayed in with her grandmother.",
+  "asr": "Lilly stayed in with her grandmother.",
+  "wer": 0.167,
+  "dur": 1.9,
+  "bytes": 9432
+ },
+ {
+  "kind": "s",
+  "key": "4bd43186",
+  "text": "Her grandmother was cooking.",
+  "asr": "Her grandmother was cooking.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7464
+ },
+ {
+  "kind": "s",
+  "key": "e87a0eaf",
+  "text": "She wanted to make a fruit salad first.",
+  "asr": "She wanted to make a fruit salad first.",
+  "wer": 0.0,
+  "dur": 2.11,
+  "bytes": 10608
+ },
+ {
+  "kind": "s",
+  "key": "0c4ed6cf",
+  "text": "Lily would like to go outside and play football with her friends.",
+  "asr": "Lily would like to go outside and play football with her friends.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 16440
+ },
+ {
+  "kind": "s",
+  "key": "9614b60a",
+  "text": "\"Grandma, how can I make the sun come out?\" she asked.",
+  "asr": "Grandma, how can I make the sun come out? She asked.",
+  "wer": 0.0,
+  "dur": 3.04,
+  "bytes": 14496
+ },
+ {
+  "kind": "s",
+  "key": "73252ed2",
+  "text": "\"When you see a rainbow, the rain will stop soon,\" Grandma smiled.",
+  "asr": "When you see a rainbow, the rain will stop soon. Grandma smiled.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 17136
+ },
+ {
+  "kind": "s",
+  "key": "87514a4e",
+  "text": "Lily looked up, but there was no rainbow in the sky.",
+  "asr": "Lily looked up, but there was no rainbow in the sky.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13296
+ },
+ {
+  "kind": "s",
+  "key": "41d13b9d",
+  "text": "Suddenly, she had an idea!",
+  "asr": "Suddenly, she had an idea.",
+  "wer": 0.0,
+  "dur": 1.68,
+  "bytes": 7968
+ },
+ {
+  "kind": "s",
+  "key": "bc7d38e1",
+  "text": "She could draw a rainbow, and then the sun could come out and drive away the clouds.",
+  "asr": "She could draw a rainbow, and then the sun could come out and drive away the clouds.",
+  "wer": 0.0,
+  "dur": 4.33,
+  "bytes": 19584
+ },
+ {
+  "kind": "s",
+  "key": "b8365de6",
+  "text": "Lily got busy.",
+  "asr": "Lily got busy.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5544
+ },
+ {
+  "kind": "s",
+  "key": "fb8caf61",
+  "text": "Her grandmother told her the colours of a rainbow to help her get it right.",
+  "asr": "Her grandmother told her the colors of a rainbow to help her get it right.",
+  "wer": 0.067,
+  "dur": 3.96,
+  "bytes": 18456
+ },
+ {
+  "kind": "s",
+  "key": "53ca4e6f",
+  "text": "It took Lily 20 minutes to finish drawing the rainbow.",
+  "asr": "It took Lily 20 minutes to finish drawing the rainbow.",
+  "wer": 0.0,
+  "dur": 2.76,
+  "bytes": 13920
+ },
+ {
+  "kind": "s",
+  "key": "aa175dc6",
+  "text": "She held her picture up to the window.",
+  "asr": "She held her picture up to the window.",
+  "wer": 0.0,
+  "dur": 1.94,
+  "bytes": 9336
+ },
+ {
+  "kind": "s",
+  "key": "99ca8e70",
+  "text": "But it didn't work.",
+  "asr": "But it didn't work.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5016
+ },
+ {
+  "kind": "s",
+  "key": "bc212333",
+  "text": "Some time later, Lily started to put her picture back into the box.",
+  "asr": "Sometime later Lily started to put her picture back into the box",
+  "wer": 0.154,
+  "dur": 3.94,
+  "bytes": 18000
+ },
+ {
+  "kind": "s",
+  "key": "7abedd02",
+  "text": "Just then, she looked out of the window and saw a real rainbow in the sky.",
+  "asr": "Just then, she looked out of the window and saw a real rainbow in the sky.",
+  "wer": 0.0,
+  "dur": 4.08,
+  "bytes": 18984
+ },
+ {
+  "kind": "s",
+  "key": "0c9df5a5",
+  "text": "Lily told the exciting news to her grandma.",
+  "asr": "Lily told the exciting news to her grandma.",
+  "wer": 0.0,
+  "dur": 2.48,
+  "bytes": 12192
+ },
+ {
+  "kind": "s",
+  "key": "5be58387",
+  "text": "Grandma was still cooking, but she was happy for Lily.",
+  "asr": "Grandma was still cooking, but she was happy for Lily.",
+  "wer": 0.0,
+  "dur": 3.03,
+  "bytes": 14112
+ },
+ {
+  "kind": "s",
+  "key": "966f45d6",
+  "text": "Lily called her friends.",
+  "asr": "Lily called her friends.",
+  "wer": 0.0,
+  "dur": 1.48,
+  "bytes": 7320
+ },
+ {
+  "kind": "s",
+  "key": "79d8b81d",
+  "text": "\"The rainbow is out!\" she said. \"Let's play football after lunch!\"",
+  "asr": "The rainbow is out, she said, let's play football after lunch.",
+  "wer": 0.0,
+  "dur": 3.86,
+  "bytes": 18000
+ },
+ {
+  "kind": "s",
+  "key": "47d0ca47",
+  "text": "My Favorite After-School Activity.",
+  "asr": "my favorite after-school activity.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10320
+ },
+ {
+  "kind": "s",
+  "key": "ef7a17f8",
+  "text": "My favorite after-school activity is playing table tennis.",
+  "asr": "My favorite after-school activity is playing table tennis.",
+  "wer": 0.0,
+  "dur": 3.72,
+  "bytes": 17592
+ },
+ {
+  "kind": "s",
+  "key": "1d2b601d",
+  "text": "I usually play it with my friends in the school gym after school on Tuesdays and Thursdays.",
+  "asr": "I usually play it with my friends, in the school gym after school, on Tuesdays and Thursdays.",
+  "wer": 0.0,
+  "dur": 5.44,
+  "bytes": 25488
+ },
+ {
+  "kind": "s",
+  "key": "cc43a4e5",
+  "text": "I love it because it's exciting.",
+  "asr": "I love it because it's exciting.",
+  "wer": 0.0,
+  "dur": 1.8,
+  "bytes": 8856
+ },
+ {
+  "kind": "s",
+  "key": "262cccf2",
+  "text": "It also helps me keep fit and relax after a busy day.",
+  "asr": "It also helps me keep fit and relax after a busy day.",
+  "wer": 0.0,
+  "dur": 3.54,
+  "bytes": 16440
+ },
+ {
+  "kind": "s",
+  "key": "390b050b",
+  "text": "Last month, I took part in a table tennis match at school.",
+  "asr": "Last month, I took part in a table tennis match at school.",
+  "wer": 0.0,
+  "dur": 3.36,
+  "bytes": 15792
+ },
+ {
+  "kind": "s",
+  "key": "3d6f56df",
+  "text": "I lost the first game, but I didn't give up.",
+  "asr": "I lost the first game, but I didn't give up.",
+  "wer": 0.0,
+  "dur": 2.56,
+  "bytes": 12312
+ },
+ {
+  "kind": "s",
+  "key": "47ffaf9c",
+  "text": "My friends cheered for me, and I won in the end.",
+  "asr": "My friends cheered for me, and I won in the end.",
+  "wer": 0.0,
+  "dur": 2.62,
+  "bytes": 12600
+ },
+ {
+  "kind": "s",
+  "key": "91c53eb9",
+  "text": "I felt really proud!",
+  "asr": "I felt really proud.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 6768
+ }
+]
