@@ -6487,4 +6487,66 @@
   setImg('eng9a_cq_mid_25_q58',    'assets/exams/eng9a-cq-mid-2025/q58.png',    '第58题情景运用图：山东省博物馆（Shandong Museum）', 235);
   setImg('eng9a_cq_mid_25_q59',    'assets/exams/eng9a-cq-mid-2025/q59.png',    '第59题情景运用图：放风筝（fly a kite）', 235);
   setImg('eng9a_cq_mid_25_q60',    'assets/exams/eng9a-cq-mid-2025/q60.png',    '第60题情景运用图：2025济南马拉松（2025 Jinan Marathon）', 235);
+
+  // =========================================================================
+  // Paper #306: 2025年11月济南市长清区九年级（上）期中数学真题卷（2025-2026学年）
+  // 25幅 1:1 纯白底超清原卷精裁图 + 4幅双色标准矢量参考图解 (math9a-cq-mid-2025)
+  // =========================================================================
+  setImg('math9a_cq_mid_25_q1_stem', 'assets/exams/math9a-cq-mid-2025/q1_stem.png', '第1题原图：图(1)中国空间站示意图与图(2)由两个同轴圆柱组成的几何体', 280);
+  setImg('math9a_cq_mid_25_q1_a',    'assets/exams/math9a-cq-mid-2025/q1_a.png',    '第1题选项A：两个同心实线圆（无圆心点）', 115);
+  setImg('math9a_cq_mid_25_q1_b',    'assets/exams/math9a-cq-mid-2025/q1_b.png',    '第1题选项B：两个同心实线圆（带圆心点）', 115);
+  setImg('math9a_cq_mid_25_q1_c',    'assets/exams/math9a-cq-mid-2025/q1_c.png',    '第1题选项C：外实内虚同心圆（带圆心点）', 115);
+  setImg('math9a_cq_mid_25_q1_d',    'assets/exams/math9a-cq-mid-2025/q1_d.png',    '第1题选项D：外实内虚同心圆（无圆心点）', 115);
+  setImg('math9a_cq_mid_25_q3',      'assets/exams/math9a-cq-mid-2025/q3.png',      '第3题图：3×3 黑白地砖方格（四角全黑、中心格再分 2×2 黑白各半）', 170);
+  setImg('math9a_cq_mid_25_q4',      'assets/exams/math9a-cq-mid-2025/q4.png',      '第4题图：平行线 l₁ ∥ l₂ ∥ l₃ 被两条直线所截得 A、B、C 与 D、E、F', 205);
+  setImg('math9a_cq_mid_25_q5',      'assets/exams/math9a-cq-mid-2025/q5.png',      '第5题图：路灯 AB、小慧 CD 与地面影子 CE 的中心投影直角三角形示意图', 270);
+  setImg('math9a_cq_mid_25_q6',      'assets/exams/math9a-cq-mid-2025/q6.png',      '第6题图：边长为 1 的正方形网格中的相似三角形 △ABC 与 △EDF', 310);
+  setImg('math9a_cq_mid_25_q8_a',    'assets/exams/math9a-cq-mid-2025/q8_a.png',    '第8题选项A：双曲线在一、三象限，直线过一、二、四象限', 155);
+  setImg('math9a_cq_mid_25_q8_b',    'assets/exams/math9a-cq-mid-2025/q8_b.png',    '第8题选项B：双曲线在二、四象限，直线过二、三、四象限', 155);
+  setImg('math9a_cq_mid_25_q8_c',    'assets/exams/math9a-cq-mid-2025/q8_c.png',    '第8题选项C：双曲线在一、三象限，直线过二、三、四象限', 155);
+  setImg('math9a_cq_mid_25_q8_d',    'assets/exams/math9a-cq-mid-2025/q8_d.png',    '第8题选项D：双曲线在一、三象限，直线过一、二、三象限', 155);
+  setImg('math9a_cq_mid_25_q9',      'assets/exams/math9a-cq-mid-2025/q9.png',      '第9题图：▱ABCD 中尺规作 ∠ABC 平分线 BO 交 AD 于 E、交 CD 延长线于 F', 255);
+  setImg('math9a_cq_mid_25_q14',     'assets/exams/math9a-cq-mid-2025/q14.png',     '第14题图：AC ∥ x 轴且 B、C 横坐标为 4，反比例函数 y=k/x 经点 D、B', 235);
+  setImg('math9a_cq_mid_25_q15',     'assets/exams/math9a-cq-mid-2025/q15.png',     '第15题图：矩形 ABCD 沿折痕 EH 折叠使点 A 落在 DC 延长线点 F 处，EF 交 BC 于 P', 280);
+  setImg('math9a_cq_mid_25_q15_ans', 'assets/exams/math9a-cq-mid-2025/q15_ans.png', '第15题参考图解：利用 △EBP ∽ △FCP（1:3）解得 AE = 5，作 HK ⊥ AB 得 EH = √10', 640);
+  setImg('math9a_cq_mid_25_q17',     'assets/exams/math9a-cq-mid-2025/q17.png',     '第17题图：直角梯形 ABCD 中 AD ∥ BC、∠BAD = 90°、BD ⊥ DC', 220);
+  setImg('math9a_cq_mid_25_q18',     'assets/exams/math9a-cq-mid-2025/q18.png',     '第18题图：平面直角坐标系网格中的 △ABC（A(4,6)、B(4,2)、C(10,2)）及对应点 B\'(2,1)', 480);
+  setImg('math9a_cq_mid_25_q18_ans', 'assets/exams/math9a-cq-mid-2025/q18_ans.png', '第18题参考作图：关于原点 O 相似比 1:2 同侧位似 △A\'B\'C\'（A\'(2,3)、B\'(2,1)、C\'(5,1)）及面积 3', 660);
+  setImg('math9a_cq_mid_25_q19',     'assets/exams/math9a-cq-mid-2025/q19.png',     '第19题图：经典名篇知识竞赛成绩分组统计表与扇形统计图', 560);
+  setImg('math9a_cq_mid_25_q20',     'assets/exams/math9a-cq-mid-2025/q20.png',     '第20题图：公园水上滑梯侧面图（矩形梯子 AOEB 与双曲线滑梯 BC 及点 Q）', 235);
+  setImg('math9a_cq_mid_25_q21',     'assets/exams/math9a-cq-mid-2025/q21.png',     '第21题图：草莓销售量 y（千克）与销售单价 x（元）一次函数关系图象', 280);
+  setImg('math9a_cq_mid_25_q22',     'assets/exams/math9a-cq-mid-2025/q22.png',     '第22题图1：视力表 ①、② 号硬纸板“E”在水平桌面测量视力相同示意图（b₁、b₂、l₁、l₂）', 360);
+  setImg('math9a_cq_mid_25_q23',     'assets/exams/math9a-cq-mid-2025/q23.png',     '第23题图1与图2：△ABC 内接矩形 EFPQ 与靠墙中间隔一道篱笆的长方形花圃', 560);
+  setImg('math9a_cq_mid_25_q24',     'assets/exams/math9a-cq-mid-2025/q24.png',     '第24题图1与图2：一次函数与反比例函数交于 A、B，图1 含动点 D，图2 含 x 轴定长动线段 EF', 520);
+  setImg('math9a_cq_mid_25_q24_ans', 'assets/exams/math9a-cq-mid-2025/q24_ans.png', '第24题参考图解：(2)等积转化求 D(-5/3, 3) 与 (3)“造桥选址”右移 D 得 D\'(-2/3, 3) 求最小值 √433/3 + 1', 680);
+  setImg('math9a_cq_mid_25_q25',     'assets/exams/math9a-cq-mid-2025/q25.png',     '第25题图1～图4：角平分线分线段成比例证明图1-2，中线与高线图3，Rt△ABC 角平分线与高线图4', 560);
+  setImg('math9a_cq_mid_25_q25_ans', 'assets/exams/math9a-cq-mid-2025/q25_ans.png', '第25题参考图解：(2)① Rt△ABD 角平分线定理求 AB²-AE² = 15/4 与 (2)② AE:DE = 2:1 分类相似求 AF = 1 或 4', 680);
+
+  // =========================================================================
+  // Paper #307: 2025年5月济南市长清区九年级二模数学真题卷（2024-2025学年）
+  // 23幅纯白底超清图（18幅1:1原卷精裁图含彩色郎窑红釉穿带直口瓶与商场扶梯实景 + 5幅双色矢量辅助线参考图解：Q15隐圆最值、Q21补全直方图与扇形占比、Q23反比例面积与K字全等、Q24平移与临界抛物线、Q25垂心相似与轴对称压轴） (math9b-cq-ym2-2025)
+  // =========================================================================
+  setImg('math9b_cq_ym2_25_q2',      'assets/exams/math9b-cq-ym2-2025/q2.png',      '第2题图：故宫博物院藏清康熙郎窑红釉穿带直口瓶（标注正面方向）', 150);
+  setImg('math9b_cq_ym2_25_q4',      'assets/exams/math9b-cq-ym2-2025/q4.png',      '第4题图：含60°角的直角三角板顶点置于直尺一边，标注 ∠1 与 ∠2', 260);
+  setImg('math9b_cq_ym2_25_q5_a',    'assets/exams/math9b-cq-ym2-2025/q5_a.png',    '第5题选项A：四向对称传统云纹方标（既是轴对称图形又是中心对称图形）', 135);
+  setImg('math9b_cq_ym2_25_q5_b',    'assets/exams/math9b-cq-ym2-2025/q5_b.png',    '第5题选项B：朱红色篆书对称博物馆标志（仅轴对称图形）', 135);
+  setImg('math9b_cq_ym2_25_q5_c',    'assets/exams/math9b-cq-ym2-2025/q5_c.png',    '第5题选项C：篆书方印博物馆标志（既非轴对称也非中心对称）', 135);
+  setImg('math9b_cq_ym2_25_q5_d',    'assets/exams/math9b-cq-ym2-2025/q5_d.png',    '第5题选项D：圆形双旋对称博物馆标志（仅中心对称图形）', 135);
+  setImg('math9b_cq_ym2_25_q8',      'assets/exams/math9b-cq-ym2-2025/q8.png',      '第8题图：⊙O 直径 AB、弦 AD 与 BD、OC ∥ BD 交 AD 于 E 及上方阴影区域', 240);
+  setImg('math9b_cq_ym2_25_q9',      'assets/exams/math9b-cq-ym2-2025/q9.png',      '第9题图：矩形 ABCD 尺规作 ∠CBD 平分线 BP 交 CD 于 H，DQ ⊥ BP 于 G 交 BC 延长线于 Q', 275);
+  setImg('math9b_cq_ym2_25_q11',     'assets/exams/math9b-cq-ym2-2025/q11.png',     '第11题图：足球实物图与相邻正五边形黑皮、正六边形白皮展开图（标注 ∠AOB）', 340);
+  setImg('math9b_cq_ym2_25_q14',     'assets/exams/math9b-cq-ym2-2025/q14.png',     '第14题图：甲、乙相向而行离 A 地距离 s(km) 与时间 t(h) 函数图象（90km、0.5h、2h、3.5h）', 250);
+  setImg('math9b_cq_ym2_25_q15',     'assets/exams/math9b-cq-ym2-2025/q15.png',     '第15题图：矩形 ABCD 沿 BF 折叠使 C 落于 AD 上点 E，动点 M 在 CF 上且 EN ⊥ BM 于 H', 265);
+  setImg('math9b_cq_ym2_25_q15_ans', 'assets/exams/math9b-cq-ym2-2025/q15_ans.png', '第15题参考图解：由 ∠BHE = 90° 构以 BE 为直径的隐圆 ⊙O(3,4) 与圆弧轨迹，求得 CH_min = √65 - 5', 660);
+  setImg('math9b_cq_ym2_25_q18',     'assets/exams/math9b-cq-ym2-2025/q18.png',     '第18题图：▱ABCD 对角线 AC 上两点 E、F，满足 BE ∥ DF', 230);
+  setImg('math9b_cq_ym2_25_q19',     'assets/exams/math9b-cq-ym2-2025/q19.png',     '第19题图1与图2：大型商场自动扶梯彩色实景图与一楼至二楼扶梯侧面仰角测量示意图', 640);
+  setImg('math9b_cq_ym2_25_q20',     'assets/exams/math9b-cq-ym2-2025/q20.png',     '第20题图：△ABC 内接于 ⊙O，直径 AD，C 为半圆弧 AD 中点，过 D 切线交 AB、AC 延长线于 E、F', 275);
+  setImg('math9b_cq_ym2_25_q21',     'assets/exams/math9b-cq-ym2-2025/q21.png',     '第21题信息一：七年级信息技术知识竞赛成绩频数分布直方图（B=11, C=4, D=2）与扇形统计图（C=20%）', 560);
+  setImg('math9b_cq_ym2_25_q21_ans', 'assets/exams/math9b-cq-ym2-2025/q21_ans.png', '第21题参考作图：补全频数分布直方图（A 组 = 3 人）与各等级扇形占比圆心角核验', 640);
+  setImg('math9b_cq_ym2_25_q23',     'assets/exams/math9b-cq-ym2-2025/q23.png',     '第23题图与备用图：直线 y = 2x + 2 与双曲线 y = k/x (x > 0) 交于 B，BC 交双曲线于 D', 440);
+  setImg('math9b_cq_ym2_25_q23_ans', 'assets/exams/math9b-cq-ym2-2025/q23_ans.png', '第23题参考图解：截距补形求 S△ABD = 1 与一线三垂直“K字全等”△BPD ≌ △DQE 求 E(7/2, 2)', 660);
+  setImg('math9b_cq_ym2_25_q24',     'assets/exams/math9b-cq-ym2-2025/q24.png',     '第24题图1与图2：抛物线 y = ax² - 2ax + c (a > 0) 与正方形 ABCD 及直线 CE、线段 CF', 460);
+  setImg('math9b_cq_ym2_25_q24_ans', 'assets/exams/math9b-cq-ym2-2025/q24_ans.png', '第24题参考图解：左图(2)平移 CF 至 PQ 求 Q(-4, 6)；右图(3)临界抛物线定 0 < a < 1/3 或 3/8 < a < 3/5', 700);
+  setImg('math9b_cq_ym2_25_q25',     'assets/exams/math9b-cq-ym2-2025/q25.png',     '第25题图1与图2：左图 △ABC 与 ED ⊥ AB 交延长线 BC 于 F；右图 Rt△ABC 与直线 AC 下方点 D', 580);
+  setImg('math9b_cq_ym2_25_q25_ans', 'assets/exams/math9b-cq-ym2-2025/q25_ans.png', '第25题参考图解：左图(1)(2)垂心相似与斜边中点得 CD/AC = 5/8；右图(3)对称点 E 与 DH ⊥ CE 求 AD = 2√85', 700);
 })();
