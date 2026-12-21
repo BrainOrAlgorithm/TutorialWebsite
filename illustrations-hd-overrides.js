@@ -7132,4 +7132,416 @@
   setImg('phy9a_cq_mid_25_q26',     'assets/exams/phy9a-cq-mid-2025/q26.png',     '第26题图：图甲沙子与水吸热装置、图乙燃料1与燃料2放热装置及图丙燃料加热水T-t图像', 620);
   setImg('phy9a_cq_mid_25_q27',     'assets/exams/phy9a-cq-mid-2025/q27.png',     '第27题图：图甲待补连探究电流与电阻关系实物电路、图乙电流表表盘（0.20A）及图丙I-R空白方格纸', 620);
   setImg('phy9a_cq_mid_25_q27_ans', 'assets/exams/phy9a-cq-mid-2025/q27_ans.png', '第27题参考作图：左图(1)定值电阻R右接线柱连滑动变阻器左下接线柱A；右图(4)I-R坐标描点与反比例平滑曲线', 540);
+
+  // =========================================================================
+  // Paper #356: 2026年4月济南市槐荫区八年级下学期期中物理真题卷（2025-2026学年）
+  // 28幅纯白底无水印1:1超清全彩原卷精裁图及双色标准参考作图（完整保留原全彩照片、灰阶与阴影，16px纯白留白） (phy8b-hy-mid-2026)
+  // =========================================================================
+  setImg('phy8b_hy_mid_26_q1_a',    'assets/exams/phy8b-hy-mid-2026/q1_a.png',    '第1题选项A：物体放水平面上受竖直向上的力F', 135);
+  setImg('phy8b_hy_mid_26_q1_b',    'assets/exams/phy8b-hy-mid-2026/q1_b.png',    '第1题选项B：物体放水平面上受水平向右的力F', 155);
+  setImg('phy8b_hy_mid_26_q1_c',    'assets/exams/phy8b-hy-mid-2026/q1_c.png',    '第1题选项C：物体放水平面上受竖直向下的力F', 135);
+  setImg('phy8b_hy_mid_26_q1_d',    'assets/exams/phy8b-hy-mid-2026/q1_d.png',    '第1题选项D：物体放斜面上受沿斜面向上的力F', 145);
+  setImg('phy8b_hy_mid_26_q3',      'assets/exams/phy8b-hy-mid-2026/q3.png',      '第3题图：上宽下窄未装满橙汁的密闭杯子正立在水平桌面上', 150);
+  setImg('phy8b_hy_mid_26_q4_a',    'assets/exams/phy8b-hy-mid-2026/q4_a.png',    '第4题选项A：帕斯卡裂桶实验（全彩原图）', 120);
+  setImg('phy8b_hy_mid_26_q4_b',    'assets/exams/phy8b-hy-mid-2026/q4_b.png',    '第4题选项B：钢笔吸墨水（全彩原图）', 125);
+  setImg('phy8b_hy_mid_26_q4_c',    'assets/exams/phy8b-hy-mid-2026/q4_c.png',    '第4题选项C：吸盘吸在墙壁上（全彩原图）', 120);
+  setImg('phy8b_hy_mid_26_q4_d',    'assets/exams/phy8b-hy-mid-2026/q4_d.png',    '第4题选项D：覆杯实验', 135);
+  setImg('phy8b_hy_mid_26_q5_a',    'assets/exams/phy8b-hy-mid-2026/q5_a.png',    '第5题选项A：上下管壁向内对称收缩（中间最窄）的水肥一体化吸肥装置', 225);
+  setImg('phy8b_hy_mid_26_q5_b',    'assets/exams/phy8b-hy-mid-2026/q5_b.png',    '第5题选项B：上壁平直、下壁向上凸起的吸肥装置', 225);
+  setImg('phy8b_hy_mid_26_q5_c',    'assets/exams/phy8b-hy-mid-2026/q5_c.png',    '第5题选项C：上下管壁向外扩张（中间最宽）的吸肥装置', 225);
+  setImg('phy8b_hy_mid_26_q5_d',    'assets/exams/phy8b-hy-mid-2026/q5_d.png',    '第5题选项D：上壁平直、下壁向下凸出扩张的吸肥装置', 225);
+  setImg('phy8b_hy_mid_26_q6',      'assets/exams/phy8b-hy-mid-2026/q6.png',      '第6题图：洗手盆底部出水口塞着橡胶水堵头彩色剖面图', 220);
+  setImg('phy8b_hy_mid_26_q7',      'assets/exams/phy8b-hy-mid-2026/q7.png',      '第7题图：体积相同的四个实心球A、B、C、D静止在液体中不同位置', 195);
+  setImg('phy8b_hy_mid_26_q8',      'assets/exams/phy8b-hy-mid-2026/q8.png',      '第8题图：橡皮泥球在甲杯液体中悬浮、橡皮泥碗在乙杯液体中漂浮截面图', 250);
+  setImg('phy8b_hy_mid_26_q9',      'assets/exams/phy8b-hy-mid-2026/q9.png',      '第9题图：托里拆利实验将玻璃管倒立在水银槽中示意图', 165);
+  setImg('phy8b_hy_mid_26_q10',     'assets/exams/phy8b-hy-mid-2026/q10.png',     '第10题图：试管、铁丝、胶管与注射器自制潜水艇模型示意图', 310);
+  setImg('phy8b_hy_mid_26_q12',     'assets/exams/phy8b-hy-mid-2026/q12.png',     '第12题图：课本压强四实验甲（压三角尺）、乙（U形管压强计）、丙（托里拆利实验）、丁（吹两张纸）全彩四联图', 560);
+  setImg('phy8b_hy_mid_26_q13',     'assets/exams/phy8b-hy-mid-2026/q13.png',     '第13题图：自制简易密度计（标度杆A与B、浮子、配重）漂浮于水中示意图', 175);
+  setImg('phy8b_hy_mid_26_q14',     'assets/exams/phy8b-hy-mid-2026/q14.png',     '第14题图：弹簧测力计A、B悬挂上凸下平机翼模型a与上平下凸机翼模型b吹风实验图', 430);
+  setImg('phy8b_hy_mid_26_q15',     'assets/exams/phy8b-hy-mid-2026/q15.png',     '第15题图：彩球“温度计”全彩实物图及甲、乙状态下彩球①②③④位置示意图', 500);
+  setImg('phy8b_hy_mid_26_q16',     'assets/exams/phy8b-hy-mid-2026/q16.png',     '第16题图：三峡大坝实景图、16（5）斜面静止20N重物示意图与16（6）水面漂浮鸭子及重心O示意图', 680);
+  setImg('phy8b_hy_mid_26_q16_ans', 'assets/exams/phy8b-hy-mid-2026/q16_ans.png', '第16（5）（6）题双色标准参考作图：斜面重物竖直向下重力G=20N与漂浮鸭子过重心O竖直向上浮力F_浮', 720);
+  setImg('phy8b_hy_mid_26_q18',     'assets/exams/phy8b-hy-mid-2026/q18.png',     '第18题图：全球首艘高速可潜无人艇“蓝鲸号”下水全彩实景图', 300);
+  setImg('phy8b_hy_mid_26_q19',     'assets/exams/phy8b-hy-mid-2026/q19.png',     '第19题图：U形管压强计图甲及图乙a、b、c、d探究液体内部压强规律全套装置图', 740);
+  setImg('phy8b_hy_mid_26_q20',     'assets/exams/phy8b-hy-mid-2026/q20.png',     '第20题图：探究影响浮力大小因素实验装置A（4.8N）、B（2.2N）、C（2N）、D（2N）、E（1.8N）五联图', 720);
+  setImg('phy8b_hy_mid_26_q21',     'assets/exams/phy8b-hy-mid-2026/q21.png',     '第21题图：21（4）医用静脉输液装置示意图与21（5）甲、乙两瓶相同药液连续输液示意图', 500);
+
+  // =========================================================================
+  // Paper #357: 2026年5月济南市历城区八年级下学期期中物理真题卷（2025-2026学年）
+  // 40幅纯白底无水印1:1超清原卷精裁图（含Q20双色标准参考作图、Q21国产越野车、Q22 5G无人配送车、Q23水下机器人、Q24 U形管与双探头压强计、Q25弹簧测力计浮力实验与F-h图像、Q26阿基米德原理改进装置等，100%保留原灰阶与色彩） (phy8b-lc-mid-2026)
+  // =========================================================================
+  setImg('phy8b_lc_mid_26_q1_a',    'assets/exams/phy8b-lc-mid-2026/q1_a.png',    '第1题选项A：作用点在桌面表面、竖直向上的力F示意图', 155);
+  setImg('phy8b_lc_mid_26_q1_b',    'assets/exams/phy8b-lc-mid-2026/q1_b.png',    '第1题选项B：作用点在课本重心、竖直向下的力F示意图', 155);
+  setImg('phy8b_lc_mid_26_q1_c',    'assets/exams/phy8b-lc-mid-2026/q1_c.png',    '第1题选项C：作用点在桌面表面、垂直桌面向下的压力F示意图', 155);
+  setImg('phy8b_lc_mid_26_q1_d',    'assets/exams/phy8b-lc-mid-2026/q1_d.png',    '第1题选项D：作用点在课本重心、竖直向上的力F示意图', 155);
+  setImg('phy8b_lc_mid_26_q2_a',    'assets/exams/phy8b-lc-mid-2026/q2_a.png',    '第2题选项A：牲畜自动喂水器结构示意图', 165);
+  setImg('phy8b_lc_mid_26_q2_b',    'assets/exams/phy8b-lc-mid-2026/q2_b.png',    '第2题选项B：液压千斤顶大活塞与小活塞示意图', 165);
+  setImg('phy8b_lc_mid_26_q2_c',    'assets/exams/phy8b-lc-mid-2026/q2_c.png',    '第2题选项C：U形管压强计装置图', 110);
+  setImg('phy8b_lc_mid_26_q2_d',    'assets/exams/phy8b-lc-mid-2026/q2_d.png',    '第2题选项D：盆景自动浇水器示意图', 180);
+  setImg('phy8b_lc_mid_26_q3_a',    'assets/exams/phy8b-lc-mid-2026/q3_a.png',    '第3题图甲：湖面上漂浮的大雁实景图', 165);
+  setImg('phy8b_lc_mid_26_q3_b',    'assets/exams/phy8b-lc-mid-2026/q3_b.png',    '第3题图乙：深入淤泥层的桥墩实景图', 160);
+  setImg('phy8b_lc_mid_26_q3_c',    'assets/exams/phy8b-lc-mid-2026/q3_c.png',    '第3题图丙：水中游来游去的鱼实景图', 150);
+  setImg('phy8b_lc_mid_26_q3_d',    'assets/exams/phy8b-lc-mid-2026/q3_d.png',    '第3题图丁：水底漂亮的鹅卵石实景图', 165);
+  setImg('phy8b_lc_mid_26_q4_a',    'assets/exams/phy8b-lc-mid-2026/q4_a.png',    '第4题选项A：《天工开物》木桶的底做得很大插图', 145);
+  setImg('phy8b_lc_mid_26_q4_b',    'assets/exams/phy8b-lc-mid-2026/q4_b.png',    '第4题选项B：《天工开物》质量很大的石碾子插图', 155);
+  setImg('phy8b_lc_mid_26_q4_c',    'assets/exams/phy8b-lc-mid-2026/q4_c.png',    '第4题选项C：《天工开物》将砖坯堆放在宽木板上插图', 155);
+  setImg('phy8b_lc_mid_26_q4_d',    'assets/exams/phy8b-lc-mid-2026/q4_d.png',    '第4题选项D：《天工开物》扁担做得比较宽插图', 160);
+  setImg('phy8b_lc_mid_26_q5',      'assets/exams/phy8b-lc-mid-2026/q5.png',      '第5题图：无人机吊运快递箱配送实景图', 250);
+  setImg('phy8b_lc_mid_26_q6',      'assets/exams/phy8b-lc-mid-2026/q6.png',      '第6题图：套塑料袋的手浸入水中塑料袋紧贴手面实景图', 175);
+  setImg('phy8b_lc_mid_26_q7',      'assets/exams/phy8b-lc-mid-2026/q7.png',      '第7题图：打酱油器具“提子”实物与压入酱油桶模型示意图', 320);
+  setImg('phy8b_lc_mid_26_q8',      'assets/exams/phy8b-lc-mid-2026/q8.png',      '第8题图：国宝青瓷蟾滴文房用具实物图', 215);
+  setImg('phy8b_lc_mid_26_q8_a',    'assets/exams/phy8b-lc-mid-2026/q8_a.png',    '第8题选项A：塑料瓶中水从侧壁不同高度小孔流出', 145);
+  setImg('phy8b_lc_mid_26_q8_b',    'assets/exams/phy8b-lc-mid-2026/q8_b.png',    '第8题选项B：装满水倒置塑料瓶口纸片不会掉落', 135);
+  setImg('phy8b_lc_mid_26_q8_c',    'assets/exams/phy8b-lc-mid-2026/q8_c.png',    '第8题选项C：将空塑料瓶按压入水中较费力', 140);
+  setImg('phy8b_lc_mid_26_q8_d',    'assets/exams/phy8b-lc-mid-2026/q8_d.png',    '第8题选项D：挤压大瓶使“浮沉子”自由上下沉浮', 115);
+  setImg('phy8b_lc_mid_26_q9',      'assets/exams/phy8b-lc-mid-2026/q9.png',      '第9题图：防溺水安全自救对比示意图（错误：举臂出水面；正确：手臂浸水中头后仰）', 380);
+  setImg('phy8b_lc_mid_26_q12',     'assets/exams/phy8b-lc-mid-2026/q12.png',     '第12题图：甲双吸盘对接、乙高铁安全线、丙死海漂浮看书、丁父子爬楼梯四联图', 660);
+  setImg('phy8b_lc_mid_26_q13',     'assets/exams/phy8b-lc-mid-2026/q13.png',     '第13题图：甲海绵小桌压强实验、乙托里拆利实验、丙气球膨胀空气浮力实验、丁阿基米德原理四步实验', 680);
+  setImg('phy8b_lc_mid_26_q14',     'assets/exams/phy8b-lc-mid-2026/q14.png',     '第14题图：海船船舷吃水线（载重线①至⑤）局部放大与船首示意图', 260);
+  setImg('phy8b_lc_mid_26_q15',     'assets/exams/phy8b-lc-mid-2026/q15.png',     '第15题图：自制“浮力秤”（秤盘、小筒、水、透明大筒）结构示意图', 290);
+  setImg('phy8b_lc_mid_26_q17',     'assets/exams/phy8b-lc-mid-2026/q17.png',     '第17题图：图甲吸管喝饮料与图乙吹风机吹塑料直筒上端口吸射乒乓球实景图', 320);
+  setImg('phy8b_lc_mid_26_q18',     'assets/exams/phy8b-lc-mid-2026/q18.png',     '第18题图：图甲实心橡皮泥小球沉底与图乙橡皮泥捏成小船漂浮水面示意图', 260);
+  setImg('phy8b_lc_mid_26_q19',     'assets/exams/phy8b-lc-mid-2026/q19.png',     '第19题图：沙滩上深浅相同、大小不同的甲的脚印与乙的脚印对比图', 280);
+  setImg('phy8b_lc_mid_26_q20',     'assets/exams/phy8b-lc-mid-2026/q20.png',     '第20题图：被细绳倾斜系着处于静止状态的气球示意图', 165);
+  setImg('phy8b_lc_mid_26_q20_ans', 'assets/exams/phy8b-lc-mid-2026/q20_ans.png', '第20题参考作图：过气球重心O竖直向上画浮力箭头并标注F_浮=0.2N及三项采分点', 660);
+  setImg('phy8b_lc_mid_26_q21',     'assets/exams/phy8b-lc-mid-2026/q21.png',     '第21题图：国产高端越野车测试实景照片', 215);
+  setImg('phy8b_lc_mid_26_q22',     'assets/exams/phy8b-lc-mid-2026/q22.png',     '第22题图：5G无人配送车路面行驶实景照片', 210);
+  setImg('phy8b_lc_mid_26_q23',     'assets/exams/phy8b-lc-mid-2026/q23.png',     '第23题图：水下机器人深水悬停作业实景照片', 245);
+  setImg('phy8b_lc_mid_26_q24',     'assets/exams/phy8b-lc-mid-2026/q24.png',     '第24题图：图甲U形管压强计A~E对比实验与图乙双探头压强计装置图', 680);
+  setImg('phy8b_lc_mid_26_q25',     'assets/exams/phy8b-lc-mid-2026/q25.png',     '第25题图：装沙密封玻璃瓶测浮力A~E步骤图（含弹簧测力计读数放大图）与（3）F-h关系图像A~D备选项', 680);
+  setImg('phy8b_lc_mid_26_q26',     'assets/exams/phy8b-lc-mid-2026/q26.png',     '第26题图：免读数免计算验证阿基米德原理改进实验甲、乙、丙三步示意图', 520);
+
+  // =========================================================================
+  // Paper #358: 2026年4月济南市高新区八年级下学期期中物理真题卷（2025-2026学年）
+  // 32幅纯白底无水印1:1超清原卷精裁图及双色标准参考作图（29幅原卷配图 + Q20/Q21/Q25三幅高清参考作图，100%保留原灰阶与细节） (phy8b-gx-mid-2026)
+  // =========================================================================
+  setImg('phy8b_gx_mid_26_q1',      'assets/exams/phy8b-gx-mid-2026/q1.png',      '第1题图：渔翁乘船垂钓水墨情境图（船漂浮在水面、鱼钩垂在水中）', 225);
+  setImg('phy8b_gx_mid_26_q2',      'assets/exams/phy8b-gx-mid-2026/q2.png',      '第2题图：装满水的瓶子覆纸倒置不掉落实验实景图', 175);
+  setImg('phy8b_gx_mid_26_q3_a',    'assets/exams/phy8b-gx-mid-2026/q3_a.png',    '第3题选项A：上凸下平飞盘侧面截面图', 155);
+  setImg('phy8b_gx_mid_26_q3_b',    'assets/exams/phy8b-gx-mid-2026/q3_b.png',    '第3题选项B：上平下凸飞盘侧面截面图', 155);
+  setImg('phy8b_gx_mid_26_q3_c',    'assets/exams/phy8b-gx-mid-2026/q3_c.png',    '第3题选项C：上下对称凸起飞盘侧面截面图', 155);
+  setImg('phy8b_gx_mid_26_q3_d',    'assets/exams/phy8b-gx-mid-2026/q3_d.png',    '第3题选项D：上下平直飞盘侧面截面图', 155);
+  setImg('phy8b_gx_mid_26_q5',      'assets/exams/phy8b-gx-mid-2026/q5.png',      '第5题图：浸没在水中容器内的长方体物块示意图', 195);
+  setImg('phy8b_gx_mid_26_q6',      'assets/exams/phy8b-gx-mid-2026/q6.png',      '第6题图：老师给小施讲解“垃圾分类我先行，建设文明新济南”漫画图', 280);
+  setImg('phy8b_gx_mid_26_q8',      'assets/exams/phy8b-gx-mid-2026/q8.png',      '第8题图：四位同学做功W与所用时间t坐标系中甲、乙、丙、丁四点图', 210);
+  setImg('phy8b_gx_mid_26_q9',      'assets/exams/phy8b-gx-mid-2026/q9.png',      '第9题图：静止时马铃薯沉在水底、乒乓球浮在水面实景图', 220);
+  setImg('phy8b_gx_mid_26_q10',     'assets/exams/phy8b-gx-mid-2026/q10.png',     '第10题图：漂浮在水面上的碗示意图', 180);
+  setImg('phy8b_gx_mid_26_q10_a',   'assets/exams/phy8b-gx-mid-2026/q10_a.png',   '第10题选项A：浮力随时间曲线上升后保持水平不变的F-t图像', 155);
+  setImg('phy8b_gx_mid_26_q10_b',   'assets/exams/phy8b-gx-mid-2026/q10_b.png',   '第10题选项B：浮力随时间直线上升后突降至高于初始值的F-t图像', 155);
+  setImg('phy8b_gx_mid_26_q10_c',   'assets/exams/phy8b-gx-mid-2026/q10_c.png',   '第10题选项C：浮力随时间曲线上升后突降至低于初始值的F-t图像', 155);
+  setImg('phy8b_gx_mid_26_q10_d',   'assets/exams/phy8b-gx-mid-2026/q10_d.png',   '第10题选项D：浮力随时间直线上升后突降至低于初始值的F-t图像', 155);
+  setImg('phy8b_gx_mid_26_q12',     'assets/exams/phy8b-gx-mid-2026/q12.png',     '第12题图：甲吸管吹两瓶、乙滚瓶拉木块、丙空瓶橡皮膜下压、丁浮沉子实验四联图', 560);
+  setImg('phy8b_gx_mid_26_q13',     'assets/exams/phy8b-gx-mid-2026/q13.png',     '第13题图：甲输液药水袋、乙高压锅、丙孔明灯、丁密度计四联情景图', 560);
+  setImg('phy8b_gx_mid_26_q15',     'assets/exams/phy8b-gx-mid-2026/q15.png',     '第15题图：等质量不同横截面积的甲密度计（刻度a、b）与乙密度计（刻度c）示意图', 235);
+  setImg('phy8b_gx_mid_26_q16',     'assets/exams/phy8b-gx-mid-2026/q16.png',     '第16题图：灭火器及其MPa压力表刻度与Ⅰ、Ⅱ、Ⅲ区域放大示意图', 275);
+  setImg('phy8b_gx_mid_26_q17',     'assets/exams/phy8b-gx-mid-2026/q17.png',     '第17题图：甲、乙两名举重运动员举起相同质量杠铃高度对比图', 310);
+  setImg('phy8b_gx_mid_26_q18',     'assets/exams/phy8b-gx-mid-2026/q18.png',     '第18题图：地铁站候车区（地铁列车、区域1、安全线、区域2）俯视标注图', 295);
+  setImg('phy8b_gx_mid_26_q19',     'assets/exams/phy8b-gx-mid-2026/q19.png',     '第19题图：“海翼”号自主研发水下滑翔机实景图', 300);
+  setImg('phy8b_gx_mid_26_q20',     'assets/exams/phy8b-gx-mid-2026/q20.png',     '第20题图：被细绳倾斜牵引处于静止状态的气球作图底图', 165);
+  setImg('phy8b_gx_mid_26_q20_ans', 'assets/exams/phy8b-gx-mid-2026/q20_ans.png', '第20题标准参考作图：过气球球心O竖直向上画浮力箭头并标注F_浮=0.01N', 660);
+  setImg('phy8b_gx_mid_26_q21',     'assets/exams/phy8b-gx-mid-2026/q21.png',     '第21题图：盐水中最终处于静止漂浮状态的鸡蛋实景作图底图', 155);
+  setImg('phy8b_gx_mid_26_q21_ans', 'assets/exams/phy8b-gx-mid-2026/q21_ans.png', '第21题标准参考作图：过鸡蛋重心O画严格等长的竖直向上浮力F_浮与竖直向下重力G', 660);
+  setImg('phy8b_gx_mid_26_q23',     'assets/exams/phy8b-gx-mid-2026/q23.png',     '第23题图：科技小组用筷子自制的木筏模型实景图', 250);
+  setImg('phy8b_gx_mid_26_q24',     'assets/exams/phy8b-gx-mid-2026/q24.png',     '第24题图：平直公路上汽车每隔0.5s频闪拍摄的21格虚线方格照片', 600);
+  setImg('phy8b_gx_mid_26_q25',     'assets/exams/phy8b-gx-mid-2026/q25.png',     '第25题图：图甲6cm高长方体物块在空气与水中A~E位置示数图及图乙F_浮-h坐标方格', 680);
+  setImg('phy8b_gx_mid_26_q25_ans', 'assets/exams/phy8b-gx-mid-2026/q25_ans.png', '第25题第(2)问标准参考图像：过(0,0)、(2,0.2)、(4,0.4)、(6,0.6)斜直线及6~10cm保持0.6N水平折线图', 680);
+  setImg('phy8b_gx_mid_26_q26',     'assets/exams/phy8b-gx-mid-2026/q26.png',     '第26题图：图甲验证阿基米德原理①②③④步骤示意图与图乙升降台A、B双测力计改进装置', 660);
+  setImg('phy8b_gx_mid_26_q27',     'assets/exams/phy8b-gx-mid-2026/q27.png',     '第27题图：图甲手持注射器下挂细沙小桶装置与20mL注射器配刻度尺测量刻度部分长度图', 580);
+
+  // =========================================================================
+  // Paper #360: 2026年5月济南市长清区九年级中考二模物理真题卷（2025-2026学年）
+  // 29幅纯白底无水印1:1超清原卷精裁图与官方参考作图/实物连线答案（100%保留原灰阶与色彩） (phy9b-cq-ym2-2026)
+  // =========================================================================
+  setImg('phy9b_cq_ym2_26_q2',      'assets/exams/phy9b-cq-ym2-2026/q2.png',      '第2题图：中国传统弦类乐器箜篌实景图', 165);
+  setImg('phy9b_cq_ym2_26_q3',      'assets/exams/phy9b-cq-ym2-2026/q3.png',      '第3题图：“掬手为升”双手捧起大米示意图', 210);
+  setImg('phy9b_cq_ym2_26_q5',      'assets/exams/phy9b-cq-ym2-2026/q5.png',      '第5题图：某用电器输入电能、大部分输出光能、小部分输出内能的能量流向图', 440);
+  setImg('phy9b_cq_ym2_26_q6_a',    'assets/exams/phy9b-cq-ym2-2026/q6_a.png',    '第6题选项A图：穿轮滑鞋（变滑动为滚动减小摩擦）', 195);
+  setImg('phy9b_cq_ym2_26_q6_b',    'assets/exams/phy9b-cq-ym2-2026/q6_b.png',    '第6题选项B图：手涂防滑粉（增大接触面粗糙程度增大摩擦）', 195);
+  setImg('phy9b_cq_ym2_26_q6_c',    'assets/exams/phy9b-cq-ym2-2026/q6_c.png',    '第6题选项C图：戴手套接球（增大接触面粗糙程度增大摩擦）', 195);
+  setImg('phy9b_cq_ym2_26_q6_d',    'assets/exams/phy9b-cq-ym2-2026/q6_d.png',    '第6题选项D图：用力捏车闸（增大压力增大摩擦）', 195);
+  setImg('phy9b_cq_ym2_26_q7',      'assets/exams/phy9b-cq-ym2-2026/q7.png',      '第7题图：甲、乙两个装满水的相同容器中分别漂浮小鸭子和大鸭子', 330);
+  setImg('phy9b_cq_ym2_26_q8',      'assets/exams/phy9b-cq-ym2-2026/q8.png',      '第8题图：“反向蹦极”实景照片及固定点O、最高点C、速度最大点B、释放点A与扣环示意图', 340);
+  setImg('phy9b_cq_ym2_26_q9',      'assets/exams/phy9b-cq-ym2-2026/q9.png',      '第9题图：“能量回收与驱动”a、b导体棒双磁场闭合回路演示装置', 310);
+  setImg('phy9b_cq_ym2_26_q10',     'assets/exams/phy9b-cq-ym2-2026/q10.png',     '第10题图：停车场电子闸杆实景（图1）与闸杆、摇杆、转轴O、A点动力F结构图（图2）', 620);
+  setImg('phy9b_cq_ym2_26_q11',     'assets/exams/phy9b-cq-ym2-2026/q11.png',     '第11题图：某新能源汽车实景照片', 320);
+  setImg('phy9b_cq_ym2_26_q13',     'assets/exams/phy9b-cq-ym2-2026/q13.png',     '第13题图：电热水壶、电烤箱、电饭锅正常工作消耗电能W与通电时间t关系网格图像', 320);
+  setImg('phy9b_cq_ym2_26_q14',     'assets/exams/phy9b-cq-ym2-2026/q14.png',     '第14题图：四个抽气实验（甲：两铅块；乙：真空罩闹铃；丙：倒U形管测液密h1、h2；丁：抽气水重新沸腾）', 640);
+  setImg('phy9b_cq_ym2_26_q15',     'assets/exams/phy9b-cq-ym2-2026/q15.png',     '第15题图：空气质量检测仪串联电路原理图（甲）及气敏电阻R与空气质量指数K关系曲线（乙）', 480);
+  setImg('phy9b_cq_ym2_26_q17',     'assets/exams/phy9b-cq-ym2-2026/q17.png',     '第17题图：太空笔结构简图（笔尖、墨水、活塞、压缩氮气）', 360);
+  setImg('phy9b_cq_ym2_26_q18',     'assets/exams/phy9b-cq-ym2-2026/q18.png',     '第18题图：某村水塔供水系统（离心泵壳/叶轮/进水管/底阀/滤网、压水站电动机、水塔与居民楼甲乙）', 540);
+  setImg('phy9b_cq_ym2_26_q19',     'assets/exams/phy9b-cq-ym2-2026/q19.png',     '第19题图：氢气球下吊小重物沿MN匀速直线运动的甲（斜绳）与乙（竖直绳）示意图', 350);
+  setImg('phy9b_cq_ym2_26_q20',     'assets/exams/phy9b-cq-ym2-2026/q20.png',     '第20题图：工件与传送带一起沿水平方向向右做匀速运动示意图', 260);
+  setImg('phy9b_cq_ym2_26_q20_ans', 'assets/exams/phy9b-cq-ym2-2026/q20_ans.png', '第20题官方参考作图：工件重心处等长竖直向上支持力F与竖直向下重力G受力示意图', 220);
+  setImg('phy9b_cq_ym2_26_q21',     'assets/exams/phy9b-cq-ym2-2026/q21.png',     '第21题图：家庭用浴霸实景（甲）及待补全的火零地三线、试电笔氖管发光与S1、S2、电动机、电热丝电路图（乙）', 540);
+  setImg('phy9b_cq_ym2_26_q21_ans', 'assets/exams/phy9b-cq-ym2-2026/q21_ans.png', '第21题官方参考作图：火线接干路开关S1后并联电动机M与(S2串联电热丝)再汇合接零线', 280);
+  setImg('phy9b_cq_ym2_26_q22',     'assets/exams/phy9b-cq-ym2-2026/q22.png',     '第22题图：东北虎雪地脚印实景（甲）与方格纸脚印轮廓（乙）', 350);
+  setImg('phy9b_cq_ym2_26_q23',     'assets/exams/phy9b-cq-ym2-2026/q23.png',     '第23题图：小东正常步行重心升高h及步距50cm示意图', 260);
+  setImg('phy9b_cq_ym2_26_q24',     'assets/exams/phy9b-cq-ym2-2026/q24.png',     '第24题图：低空飞行汽车实景（甲）与12V电加热座椅双挡切换简化电路（乙）', 580);
+  setImg('phy9b_cq_ym2_26_q25',     'assets/exams/phy9b-cq-ym2-2026/q25.png',     '第25题图：“光的反射”三束光演示（甲）、纸板测角（乙）及雾气圆台激光共面演示（丙）三联图', 660);
+  setImg('phy9b_cq_ym2_26_q26',     'assets/exams/phy9b-cq-ym2-2026/q26.png',     '第26题图：测铌合金密度天平游码未归零（甲）、44g读数（乙）、25mL量筒（丙）、电子秤（丁）与标记瓶法（戊）五联图', 680);
+  setImg('phy9b_cq_ym2_26_q27',     'assets/exams/phy9b-cq-ym2-2026/q27.png',     '第27题图：测铅笔芯电阻电路图（图1）、待连实物图（图2）、铅笔芯U-I图像（图3）与小灯泡I-U图像（图4）四联图', 560);
+  setImg('phy9b_cq_ym2_26_q27_ans', 'assets/exams/phy9b-cq-ym2-2026/q27_ans.png', '第27(2)题官方实物连线参考答案：电池正极连接滑动变阻器左下接线柱', 290);
+
+  // =========================================================================
+  // Paper #361: 2025年11月济南市历下区九年级上学期期中物理真题卷（2025-2026学年）
+  // 33幅纯白底无水印原生超清原卷精裁图（28幅1:1原卷全灰阶/线稿精裁图：含吸管纸星、试管风车与汽油机四冲程、电池高度差类比、盐水动力玩具车、三态吸放热转化、甲乙双表实物电路、油烟机静电分离A–D、智能数显圆规、煤油自制温度计、教材四联实验图、光敏烟雾报警电路、塞贝克温差环、水杯a/b/c壁、多芯线与绕线、实物画电路图/智能锁作图、《天工开物》火井煮盐、潜水深度表R_P-h图、水沸腾四联图、并联电流实验与水流类比图、伏安法测电阻实物与伏阻法电路 + 5幅高清参考答案作图/描点图，16px纯白留白、原灰阶100%完整保留） (phy9a-lx-mid-2025)
+  // =========================================================================
+  setImg('phy9a_lx_mid_25_q2',      'assets/exams/phy9a-lx-mid-2025/q2.png',      '第2题图：轻薄纸折小星星放于小钢针上，用与布摩擦过的吸管靠近吸引转动示意图', 180);
+  setImg('phy9a_lx_mid_25_q3',      'assets/exams/phy9a-lx-mid-2025/q3.png',      '第3题题干图：酒精灯加热试管使水沸腾，管口冒出“白气”推动小风车转动示意图', 195);
+  setImg('phy9a_lx_mid_25_q3_a',    'assets/exams/phy9a-lx-mid-2025/q3_a.png',    '第3题选项A：汽油机吸气冲程（左进气门打开、右排气门关闭、活塞向下运动）', 130);
+  setImg('phy9a_lx_mid_25_q3_b',    'assets/exams/phy9a-lx-mid-2025/q3_b.png',    '第3题选项B：汽油机排气冲程（右排气门打开、左进气门关闭、活塞向上运动）', 135);
+  setImg('phy9a_lx_mid_25_q3_c',    'assets/exams/phy9a-lx-mid-2025/q3_c.png',    '第3题选项C：汽油机做功冲程（两气门关闭、火花塞产生电火花、活塞向下运动）', 135);
+  setImg('phy9a_lx_mid_25_q3_d',    'assets/exams/phy9a-lx-mid-2025/q3_d.png',    '第3题选项D：汽油机压缩冲程（两气门关闭、无电火花、活塞向上运动）', 135);
+  setImg('phy9a_lx_mid_25_q4',      'assets/exams/phy9a-lx-mid-2025/q4.png',      '第4题图：用高度差形象表示电池提供导线中电荷定向移动“动力推动”作用的立体类比图', 280);
+  setImg('phy9a_lx_mid_25_q5',      'assets/exams/phy9a-lx-mid-2025/q5.png',      '第5题图：车身固定有插入镁片和碳片的盐水塑料杯的“盐水动力”玩具车实物图', 200);
+  setImg('phy9a_lx_mid_25_q7',      'assets/exams/phy9a-lx-mid-2025/q7.png',      '第7题图：物质在甲、乙、丙三种状态间通过放热①、吸热②、放热③相互转化关系图', 250);
+  setImg('phy9a_lx_mid_25_q8',      'assets/exams/phy9a-lx-mid-2025/q8.png',      '第8题图：含干电池、开关S与S₁、灯泡L₁与L₂及甲、乙两电表的实物电路图', 340);
+  setImg('phy9a_lx_mid_25_q9_a',    'assets/exams/phy9a-lx-mid-2025/q9_a.png',    '第9题选项A：抽油烟机静电分离图——甲板负电、乙板负电、油脂液滴带负电、油杯在甲板下', 140);
+  setImg('phy9a_lx_mid_25_q9_b',    'assets/exams/phy9a-lx-mid-2025/q9_b.png',    '第9题选项B：抽油烟机静电分离图——甲板正电、乙板正电、油脂液滴带负电、油杯在甲板下', 145);
+  setImg('phy9a_lx_mid_25_q9_c',    'assets/exams/phy9a-lx-mid-2025/q9_c.png',    '第9题选项C：抽油烟机静电分离图——甲板负电、乙板正电、油脂液滴带负电、油杯在乙板下', 155);
+  setImg('phy9a_lx_mid_25_q9_d',    'assets/exams/phy9a-lx-mid-2025/q9_d.png',    '第9题选项D：抽油烟机静电分离图——甲板正电、乙板负电、油脂液滴带负电、油杯在乙板下', 155);
+  setImg('phy9a_lx_mid_25_q10',     'assets/exams/phy9a-lx-mid-2025/q10.png',     '第10题图：图甲智能化数显式圆规与图乙内部等效电路图（旋转变阻器OEF、R₀、电压表V、电流表A、开关S）', 320);
+  setImg('phy9a_lx_mid_25_q12',     'assets/exams/phy9a-lx-mid-2025/q12.png',     '第12题图：煤油自制简易温度计及刻度尺示意图（标有液面刻度B、O、A与0~10cm刻度尺）', 125);
+  setImg('phy9a_lx_mid_25_q13',     'assets/exams/phy9a-lx-mid-2025/q13.png',     '第13题图：教材四大典型实验——甲（海波熔化）、乙（空气压缩引火仪）、丙（影响电阻大小的因素）、丁（比较水和食用油吸热能力）', 520);
+  setImg('phy9a_lx_mid_25_q14',     'assets/exams/phy9a-lx-mid-2025/q14.png',     '第14题图：烟雾报警装置简化电路图（激光发生器、烟雾、光敏电阻R、定值电阻R₀、电流表A、电压表V、开关S）', 320);
+  setImg('phy9a_lx_mid_25_q15',     'assets/exams/phy9a-lx-mid-2025/q15.png',     '第15题图：塞贝克效应金属A、B闭合环路示意图（高温连接点1、低温连接点2、环中顺时针电流I）', 230);
+  setImg('phy9a_lx_mid_25_q18',     'assets/exams/phy9a-lx-mid-2025/q18.png',     '第18题图：水杯内壁上部a区域、下部b区域与水杯外壁c区域划分示意图', 155);
+  setImg('phy9a_lx_mid_25_q19',     'assets/exams/phy9a-lx-mid-2025/q19.png',     '第19题图：图甲多芯线结构实物图与图乙家庭装修电线芯连接处紧密多绕几圈实物图', 420);
+  setImg('phy9a_lx_mid_25_q20',     'assets/exams/phy9a-lx-mid-2025/q20.png',     '第20题图：含干电池、开关S、灯泡L₁与L₂、电流表A与电压表V的实物电路及右侧电路图方框', 520);
+  setImg('phy9a_lx_mid_25_q20_ans', 'assets/exams/phy9a-lx-mid-2025/q20_ans.png', '第20题参考电路图：L₂、电流表A、L₁、电源、开关S顺次串联，电压表V并联在A与L₁两端', 260);
+  setImg('phy9a_lx_mid_25_q21',     'assets/exams/phy9a-lx-mid-2025/q21.png',     '第21题图：智能门锁外观图与右侧虚线电路设计框', 340);
+  setImg('phy9a_lx_mid_25_q21_ans', 'assets/exams/phy9a-lx-mid-2025/q21_ans.png', '第21题参考电路图：密码开关S₁与指纹开关S₂并联后，再与电动机M和电源串联', 290);
+  setImg('phy9a_lx_mid_25_q22',     'assets/exams/phy9a-lx-mid-2025/q22.png',     '第22题图：《天工开物》“火井煮盐”传统制盐工艺插图', 320);
+  setImg('phy9a_lx_mid_25_q23',     'assets/exams/phy9a-lx-mid-2025/q23.png',     '第23题图：图甲潜水深度表简化电路图（R_P与R₀串联，V测R₀电压）与图乙压敏电阻R_P随海水深度h变化图像', 500);
+  setImg('phy9a_lx_mid_25_q24',     'assets/exams/phy9a-lx-mid-2025/q24.png',     '第24题图：水沸腾实验装置图甲（铁夹A与铁圈B）、温度计读数图乙（98℃）、温度-时间网格图丙及煮饺子勺内水图丁', 680);
+  setImg('phy9a_lx_mid_25_q24_ans', 'assets/exams/phy9a-lx-mid-2025/q24_ans.png', '第24题(3)参考描点作图：水沸腾前后温度-时间关系曲线（0~4min由90℃升至98℃，4~7min保持98℃水平不变）', 290);
+  setImg('phy9a_lx_mid_25_q25',     'assets/exams/phy9a-lx-mid-2025/q25.png',     '第25题图：探究并联电路电流特点——上排图甲电路图、图乙待补连实物图、图丙0.42A电流表表盘、图丁三支路电路图；下排第(5)问水流类比图A与图B', 680);
+  setImg('phy9a_lx_mid_25_q25_ans', 'assets/exams/phy9a-lx-mid-2025/q25_ans.png', '第25题(1)参考实物连线图：补连灯泡L₂右接线柱至电流表“−”接线柱，使电流表串联在干路C处且导线不交叉', 310);
+  setImg('phy9a_lx_mid_25_q26',     'assets/exams/phy9a-lx-mid-2025/q26.png',     '第26题图：伏安法测电阻待补连实物电路图甲与单电压表伏阻法测电阻电路图乙', 500);
+  setImg('phy9a_lx_mid_25_q26_ans', 'assets/exams/phy9a-lx-mid-2025/q26_ans.png', '第26题(1)参考实物连线图：补连待测电阻右接线柱至滑动变阻器左下接线柱，实现滑片右移电阻变大、电流变小', 340);
+
+  // =========================================================================
+  // Paper #362: 2025年11月济南市市中区九年级上学期期中物理真题卷（2025-2026学年）
+  // 26幅纯白底无水印超清原卷精裁图（23幅1:1原卷配图：含第2题二十四节气谷雨/白露/霜降/小雪四图、歼-35战机、新能源充电桩、L₁L₂短接实物图、电位器扩音器、汽油机热机效率柱状图、光敏电阻烟雾报警电路、曾侯乙青铜冰鉴、静电铃铛、四联综合图甲乙丙丁、1/2/3三电表电路、气压式喷雾器做功三联图、防倾斜报警电路、智能纸巾盒、655Ω旋盘电阻箱、《天工开物》炒菜籽、红外线测温无人机与控制电路、盐水冰保温盒、串联电压规律四联图、电流与电阻关系三联图 + 3幅参考答案标准电路与实物连线图Q20/Q21/Q27，16px纯白留白、原灰阶100%完整保留） (phy9a-sz-mid-2025)
+  // =========================================================================
+  setImg('phy9a_sz_mid_25_q2_a',    'assets/exams/phy9a-sz-mid-2025/q2_a.png',    '第2题选项A：二十四节气“谷雨”雨滴落叶图', 150);
+  setImg('phy9a_sz_mid_25_q2_b',    'assets/exams/phy9a-sz-mid-2025/q2_b.png',    '第2题选项B：二十四节气“白露”草叶凝露图', 150);
+  setImg('phy9a_sz_mid_25_q2_c',    'assets/exams/phy9a-sz-mid-2025/q2_c.png',    '第2题选项C：二十四节气“霜降”枝叶结霜图', 150);
+  setImg('phy9a_sz_mid_25_q2_d',    'assets/exams/phy9a-sz-mid-2025/q2_d.png',    '第2题选项D：二十四节气“小雪”飘雪枝头图', 150);
+  setImg('phy9a_sz_mid_25_q4',      'assets/exams/phy9a-sz-mid-2025/q4.png',      '第4题图：国产新型战机“歼-35”挂弹受阅飞翔图', 190);
+  setImg('phy9a_sz_mid_25_q6',      'assets/exams/phy9a-sz-mid-2025/q6.png',      '第6题图：新能源汽车连接充电桩充电示意图', 220);
+  setImg('phy9a_sz_mid_25_q7',      'assets/exams/phy9a-sz-mid-2025/q7.png',      '第7题图：两节干电池与灯L₁、L₂串联实物电路及导线短接L₂两端示意图', 300);
+  setImg('phy9a_sz_mid_25_q8',      'assets/exams/phy9a-sz-mid-2025/q8.png',      '第8题图：图甲电位器原理图（接线柱1、2、3）与图乙简易扩音器结构简图（A、B断点）', 480);
+  setImg('phy9a_sz_mid_25_q9',      'assets/exams/phy9a-sz-mid-2025/q9.png',      '第9题图：甲、乙、丙三部汽油机燃料完全燃烧释放的内能与输出机械能柱状图', 380);
+  setImg('phy9a_sz_mid_25_q10',     'assets/exams/phy9a-sz-mid-2025/q10.png',     '第10题图：激光发生器、烟雾与光敏电阻R、定值电阻R₀串联及电表测量电路图', 310);
+  setImg('phy9a_sz_mid_25_q11',     'assets/exams/phy9a-sz-mid-2025/q11.png',     '第11题图：1978年曾侯乙墓出土青铜冰鉴实物图与内部结构剖面图（鉴腹放冰、尊缶放酒）', 420);
+  setImg('phy9a_sz_mid_25_q12',     'assets/exams/phy9a-sz-mid-2025/q12.png',     '第12题图：自制“静电铃铛”装置示意图（塑料吸管、泡沫底座、两只空易拉罐、细线拴曲别针）', 360);
+  setImg('phy9a_sz_mid_25_q13',     'assets/exams/phy9a-sz-mid-2025/q13.png',     '第13题图：四联物理过程图——图甲某物质凝固图像、图乙汽油机做功冲程、图丙水沸腾装置、图丁并联电流表实物图', 600);
+  setImg('phy9a_sz_mid_25_q15',     'assets/exams/phy9a-sz-mid-2025/q15.png',     '第15题图：含1、2、3三处待定电表的灯L₁、L₂电路图', 230);
+  setImg('phy9a_sz_mid_25_q17',     'assets/exams/phy9a-sz-mid-2025/q17.png',     '第17题图：气压式喷雾器探究做功与内能变化三联图——(a)12.5℃、(b)打气20.5℃、(c)喷气推叶轮3.5℃', 560);
+  setImg('phy9a_sz_mid_25_q19',     'assets/exams/phy9a-sz-mid-2025/q19.png',     '第19题图：防倾斜报警电路原理图（电铃、L₁、L₂、重力开关S、悬点O、金属棒a、触点A与B）', 260);
+  setImg('phy9a_sz_mid_25_q20_ans', 'assets/exams/phy9a-sz-mid-2025/q20_ans.png', '第20题参考电路图：开关S₁、开关S₂、电动机M与电源顺次串联的“人证合一”闸机控制电路', 210);
+  setImg('phy9a_sz_mid_25_q21',     'assets/exams/phy9a-sz-mid-2025/q21.png',     '第21题图：智能感应纸巾盒实物图', 230);
+  setImg('phy9a_sz_mid_25_q21_ans', 'assets/exams/phy9a-sz-mid-2025/q21_ans.png', '第21题参考电路图：总开关S₁与电源接干路，电源指示灯L与“电动机M串联感应开关S₂”支路并联', 280);
+  setImg('phy9a_sz_mid_25_q22',     'assets/exams/phy9a-sz-mid-2025/q22.png',     '第22题图：旋盘式电阻箱面板读数图（×1000为0、×100为6、×10为5、×1为5，示数655Ω）', 220);
+  setImg('phy9a_sz_mid_25_q23',     'assets/exams/phy9a-sz-mid-2025/q23.png',     '第23题图：《天工开物》干木柴炒菜籽传统灶具插图', 190);
+  setImg('phy9a_sz_mid_25_q24',     'assets/exams/phy9a-sz-mid-2025/q24.png',     '第24题图：图甲搭载红外线摄像机的火情监测无人机与图乙12V控制简化电路（R_p、R、a/b、红外线摄像机）', 520);
+  setImg('phy9a_sz_mid_25_q25',     'assets/exams/phy9a-sz-mid-2025/q25.png',     '第25题图：药品低温存放保温盒结构示意图（保温瓶A、药品B）', 180);
+  setImg('phy9a_sz_mid_25_q26',     'assets/exams/phy9a-sz-mid-2025/q26.png',     '第26题图：探究串联电路电压规律四联图——图甲电压表调零、图乙L₁L₂电路、图丙1.2V示数、图丁A~H故障排查实物图', 620);
+  setImg('phy9a_sz_mid_25_q27',     'assets/exams/phy9a-sz-mid-2025/q27.png',     '第27题图：探究电流与电阻关系三联图——图甲待补连实物电路、图乙0.4A电流表示数、图丙I-1/R关系图像', 600);
+  setImg('phy9a_sz_mid_25_q27_ans', 'assets/exams/phy9a-sz-mid-2025/q27_ans.png', '第27题(1)参考连线图：将电压表“3”接线柱用导线连接到定值电阻右接线柱（0～3V量程并联）', 270);
+
+  // =========================================================================
+  // Paper #363: 2025年11月济南市章丘区九年级上学期期中物理真题卷（2025-2026学年）
+  // 33幅纯白底无水印1:1超清原卷精裁图与规范参考作图（随园食单炒馅/影响电阻因素/智能戴头盔电路A-D/串联电压表/活塞点火器及热学实例A-D/电表串并联/旋钮变阻器发热体A-D/文物展示台报警/实验与生活对应大图/静电礼花器/油箱油量表/充电桩/氢能发动机/电能表/动态电路U-R₂图像/家庭电路与高铁闸机电路作图及参考图/压敏电阻体重计/海陆风比热容/欧姆定律与单安法测电阻/雨水检测金属网，100%保留原灰阶与色彩） (phy9a-zq-mid-2025)
+  // =========================================================================
+  setImg('phy9a_zq_mid_25_q2',      'assets/exams/phy9a-zq-mid-2025/q2.png',      '第2题图：《随园食单》古人炒制月饼馅料示意图', 175);
+  setImg('phy9a_zq_mid_25_q3',      'assets/exams/phy9a-zq-mid-2025/q3.png',      '第3题图：探究影响导体电阻大小因素实物电路与a、b、c、d金属丝图', 370);
+  setImg('phy9a_zq_mid_25_q4_a',    'assets/exams/phy9a-zq-mid-2025/q4_a.png',    '第4题选项A：S₂与M并联后与L、S₁串联电路图', 175);
+  setImg('phy9a_zq_mid_25_q4_b',    'assets/exams/phy9a-zq-mid-2025/q4_b.png',    '第4题选项B：S₁在干路、L与S₂串联支路与M支路并联电路图', 175);
+  setImg('phy9a_zq_mid_25_q4_c',    'assets/exams/phy9a-zq-mid-2025/q4_c.png',    '第4题选项C：S₁在干路、M与S₂串联支路与L支路并联电路图', 175);
+  setImg('phy9a_zq_mid_25_q4_d',    'assets/exams/phy9a-zq-mid-2025/q4_d.png',    '第4题选项D：L、S₂、M、S₁顺次串联电路图', 175);
+  setImg('phy9a_zq_mid_25_q5',      'assets/exams/phy9a-zq-mid-2025/q5.png',      '第5题图：图甲串联电路L₁与L₂及电压表连接电路图、图乙0～15V量程小偏转电压表表盘', 420);
+  setImg('phy9a_zq_mid_25_q6',      'assets/exams/phy9a-zq-mid-2025/q6.png',      '第6题图：古人发明的牛角套筒活塞式点火器结构示意图', 360);
+  setImg('phy9a_zq_mid_25_q6_a',    'assets/exams/phy9a-zq-mid-2025/q6_a.png',    '第6题选项A：冷敷降温示意图', 160);
+  setImg('phy9a_zq_mid_25_q6_b',    'assets/exams/phy9a-zq-mid-2025/q6_b.png',    '第6题选项B：哈气取暖示意图', 145);
+  setImg('phy9a_zq_mid_25_q6_c',    'assets/exams/phy9a-zq-mid-2025/q6_c.png',    '第6题选项C：划燃火柴示意图', 185);
+  setImg('phy9a_zq_mid_25_q6_d',    'assets/exams/phy9a-zq-mid-2025/q6_d.png',    '第6题选项D：给水加热示意图', 175);
+  setImg('phy9a_zq_mid_25_q8',      'assets/exams/phy9a-zq-mid-2025/q8.png',      '第8题图：含L₁、L₂、开关S及甲、乙两电表的电路图', 215);
+  setImg('phy9a_zq_mid_25_q9_a',    'assets/exams/phy9a-zq-mid-2025/q9_a.png',    '第9题选项A：变阻器接左端与滑片P、显示仪并联发热体电路图', 175);
+  setImg('phy9a_zq_mid_25_q9_b',    'assets/exams/phy9a-zq-mid-2025/q9_b.png',    '第9题选项B：变阻器接滑片P与右端、显示仪并联发热体电路图', 175);
+  setImg('phy9a_zq_mid_25_q9_c',    'assets/exams/phy9a-zq-mid-2025/q9_c.png',    '第9题选项C：变阻器接左端与滑片P、显示仪并联变阻器电路图', 175);
+  setImg('phy9a_zq_mid_25_q9_d',    'assets/exams/phy9a-zq-mid-2025/q9_d.png',    '第9题选项D：变阻器接左右两端（滑片未接入）、显示仪并联发热体电路图', 175);
+  setImg('phy9a_zq_mid_25_q10',     'assets/exams/phy9a-zq-mid-2025/q10.png',     '第10题图：含木板、弹簧、金属片A/B/C、电铃与灯泡的文物展示台报警电路图', 390);
+  setImg('phy9a_zq_mid_25_q13',     'assets/exams/phy9a-zq-mid-2025/q13.png',     '第13题图：物理探究实验①②③④与生活应用实例a、b、c、d对应关系表', 640);
+  setImg('phy9a_zq_mid_25_q14',     'assets/exams/phy9a-zq-mid-2025/q14.png',     '第14题图：塑料瓶、金属圆盘、碎纸屑与高压静电棒自制“礼花器”示意图', 230);
+  setImg('phy9a_zq_mid_25_q15',     'assets/exams/phy9a-zq-mid-2025/q15.png',     '第15题图：浮标杠杆联动滑动变阻器R、保护电阻R\'与油量表自动测油面高度装置图', 295);
+  setImg('phy9a_zq_mid_25_q16',     'assets/exams/phy9a-zq-mid-2025/q16.png',     '第16题图：一排新能源汽车充电桩实景图', 250);
+  setImg('phy9a_zq_mid_25_q17',     'assets/exams/phy9a-zq-mid-2025/q17.png',     '第17题图：氢能发动机工作冲程结构图（两气门关闭、火花塞点火、活塞下行）', 155);
+  setImg('phy9a_zq_mid_25_q18',     'assets/exams/phy9a-zq-mid-2025/q18.png',     '第18题图：单相电能表表盘（示数2046.1 kW·h，参数220V 10(20)A 50Hz、3000r/kW·h）', 190);
+  setImg('phy9a_zq_mid_25_q19',     'assets/exams/phy9a-zq-mid-2025/q19.png',     '第19题图：图甲R₁与滑动变阻器R₂串联动态电路及图乙电压表示数U随R₂阻值变化图像', 430);
+  setImg('phy9a_zq_mid_25_q20',     'assets/exams/phy9a-zq-mid-2025/q20.png',     '第20题图：劳动实践基地室内电路（火线、零线、地线、三孔插座、螺口灯泡与开关）待连原图', 330);
+  setImg('phy9a_zq_mid_25_q20_ans', 'assets/exams/phy9a-zq-mid-2025/q20_ans.png', '第20题参考作图：三孔插座左零右火上接地；螺口灯泡螺旋套接零线、开关接火线控制灯泡尾部金属点', 350);
+  setImg('phy9a_zq_mid_25_q21',     'assets/exams/phy9a-zq-mid-2025/q21.png',     '第21题图：高铁进站身份证验证开关S₁、人脸识别开关S₂、闸机电动机M与电源待连原图', 275);
+  setImg('phy9a_zq_mid_25_q21_ans', 'assets/exams/phy9a-zq-mid-2025/q21_ans.png', '第21题参考作图：电源、开关S₂、开关S₁与电动机M顺次串联成单一闭合回路', 285);
+  setImg('phy9a_zq_mid_25_q24',     'assets/exams/phy9a-zq-mid-2025/q24.png',     '第24题图：图甲压敏电阻R与R₀串联简易体重计电路及图乙压敏电阻R随压力F变化图像', 440);
+  setImg('phy9a_zq_mid_25_q25',     'assets/exams/phy9a-zq-mid-2025/q25.png',     '第25题图：图甲水和沙子加热装置、图乙温度计（43℃）、图丙T-t图像、图戊风力发电机尾翼迎风示意图及图己沿海风力发电站情形', 660);
+  setImg('phy9a_zq_mid_25_q26',     'assets/exams/phy9a-zq-mid-2025/q26.png',     '第26题图：图甲探究I-R电路、图乙I-R反比例图像（U=4V）、图丙单安法测Rₓ电路及图丁电阻箱表盘（27Ω）', 680);
+  setImg('phy9a_zq_mid_25_q27',     'assets/exams/phy9a-zq-mid-2025/q27.png',     '第27题图：图甲汽车雨水检测金属网、图乙雨刮器模拟控制电路及图丙雨水浸入检测器示意图', 620);
+
+  // =========================================================================
+  // Paper #364: 2025年10月济南市高新区联考九年级上学期月考物理真题卷（2025-2026学年）
+  // 16幅纯白底无水印1:1超清原卷精裁图与红黑双色标准参考作图（冰奶茶/烧水白气/自制温度计/改变内能四联图/曾侯乙铜制冰鉴/汽油机能流图/天工开物淬火/试管冲塞/小笼包/汽油机四冲程/易拉罐加盐结霜/双温度计读数/水火箭与内燃机冲程/水沸腾装置与参考图像/水和煤油吸热能力对比，100%保留原灰阶与色彩） (phy9a-gx-mon-2025)
+  // =========================================================================
+  setImg('phy9a_gx_mon_25_q1',      'assets/exams/phy9a-gx-mon-2025/q1.png',      '第1题图：装有冰块的冰奶茶实景图', 240);
+  setImg('phy9a_gx_mon_25_q2',      'assets/exams/phy9a-gx-mon-2025/q2.png',      '第2题图：烧水壶嘴上方冒出“白气”实景图', 225);
+  setImg('phy9a_gx_mon_25_q4',      'assets/exams/phy9a-gx-mon-2025/q4.png',      '第4题图：用小瓶、橡皮塞、水、玻璃管自制的简易温度计示意图', 95);
+  setImg('phy9a_gx_mon_25_q6',      'assets/exams/phy9a-gx-mon-2025/q6.png',      '第6题图：甲压缩空气引火、乙钻木取火、丙冬天搓手、丁打气冲开瓶塞四联图', 480);
+  setImg('phy9a_gx_mon_25_q8',      'assets/exams/phy9a-gx-mon-2025/q8.png',      '第8题图：曾侯乙墓出土铜制冰鉴实物图与双层结构剖面示意图（尊缶内放食物、鉴内放冰）', 480);
+  setImg('phy9a_gx_mon_25_q9',      'assets/exams/phy9a-gx-mon-2025/q9.png',      '第9题图：某汽油机能量流向图（废气33%、冷却水25%、摩擦与辐射7%、输出有用功）', 295);
+  setImg('phy9a_gx_mon_25_q10',     'assets/exams/phy9a-gx-mon-2025/q10.png',     '第10题图：《天工开物》工人将烧红的铁器放入冷水淬火冷却插图', 195);
+  setImg('phy9a_gx_mon_25_q12',     'assets/exams/phy9a-gx-mon-2025/q12.png',     '第12题图：酒精灯加热装水试管推出橡胶塞并出现“白气”实验装置图', 185);
+  setImg('phy9a_gx_mon_25_q13',     'assets/exams/phy9a-gx-mon-2025/q13.png',     '第13题图：竹蒸笼内刚出锅的小笼包实景图', 195);
+  setImg('phy9a_gx_mon_25_q14',     'assets/exams/phy9a-gx-mon-2025/q14.png',     '第14题图：汽油机四个冲程示意图（从左至右依次为甲做功、乙压缩、丙排气、丁吸气冲程）', 440);
+  setImg('phy9a_gx_mon_25_q15',     'assets/exams/phy9a-gx-mon-2025/q15.png',     '第15题图：易拉罐内加冰块与盐用筷子搅拌及罐底出现白霜实景双图', 280);
+  setImg('phy9a_gx_mon_25_q22_1',   'assets/exams/phy9a-gx-mon-2025/q22_1.png',   '第22(1)题图：图甲体温计及38~39℃放大刻度（38.3℃）与图乙零下温度计刻度（-17℃）', 540);
+  setImg('phy9a_gx_mon_25_q22_4',   'assets/exams/phy9a-gx-mon-2025/q22_4.png',   '第22(4)题图：图甲水火箭发射实景与图乙内燃机A（压缩）、B（做功）两冲程示意图', 440);
+  setImg('phy9a_gx_mon_25_q25',     'assets/exams/phy9a-gx-mon-2025/q25.png',     '第25题图：图甲水沸腾实验装置（温度计触底）、图乙90~100℃空白坐标方格纸及图丙烧杯A套试管B装置', 560);
+  setImg('phy9a_gx_mon_25_q25_ans', 'assets/exams/phy9a-gx-mon-2025/q25_ans.png', '第25(2)题参考作图：水沸腾前后温度随时间变化图像（0~5min由90℃升至98℃，5~8min保持98℃不变）', 320);
+  setImg('phy9a_gx_mon_25_q26',     'assets/exams/phy9a-gx-mon-2025/q26.png',     '第26题图：图甲煤油加热装置、图乙水加热装置及图丙第8min水温温度计放大示数（20℃）', 430);
+
+  // =========================================================================
+  // Paper #365: 2025年11月济南市历下区八年级上学期期中物理真题卷（2025-2026学年）
+  // 34幅纯白底无水印1:1超清原卷精裁图与参考光学作图答案（100%保留原灰阶与色彩） (phy8a-lx-mid-2025)
+  // =========================================================================
+  setImg('phy8a_lx_mid_25_q1',      'assets/exams/phy8a-lx-mid-2025/q1.png',      '第1题图：神舟二十一号载人飞船与空间站天和核心舱交会对接组合体实景图', 320);
+  setImg('phy8a_lx_mid_25_q2_a',    'assets/exams/phy8a-lx-mid-2025/q2_a.png',    '第2题选项A图：三角板与刻度尺测小球直径（0cm刻度线未对齐底面）', 180);
+  setImg('phy8a_lx_mid_25_q2_b',    'assets/exams/phy8a-lx-mid-2025/q2_b.png',    '第2题选项B图：刻度尺倾斜放置测量木块宽度', 200);
+  setImg('phy8a_lx_mid_25_q2_c',    'assets/exams/phy8a-lx-mid-2025/q2_c.png',    '第2题选项C图：刻度尺0cm线对齐木块左端且放正贴紧测量', 200);
+  setImg('phy8a_lx_mid_25_q2_d',    'assets/exams/phy8a-lx-mid-2025/q2_d.png',    '第2题选项D图：测量铅笔长度时视线斜视读数', 235);
+  setImg('phy8a_lx_mid_25_q4_a',    'assets/exams/phy8a-lx-mid-2025/q4_a.png',    '第4题选项A图：立竿见影（光的直线传播）', 195);
+  setImg('phy8a_lx_mid_25_q4_b',    'assets/exams/phy8a-lx-mid-2025/q4_b.png',    '第4题选项B图：杯弓蛇影（光的反射）', 175);
+  setImg('phy8a_lx_mid_25_q4_c',    'assets/exams/phy8a-lx-mid-2025/q4_c.png',    '第4题选项C图：一叶障目（光的直线传播）', 195);
+  setImg('phy8a_lx_mid_25_q4_d',    'assets/exams/phy8a-lx-mid-2025/q4_d.png',    '第4题选项D图：凿壁偷光（光的直线传播）', 195);
+  setImg('phy8a_lx_mid_25_q5',      'assets/exams/phy8a-lx-mid-2025/q5.png',      '第5题图：2024年章丘大葱种植户与“葱王”合影实景图', 165);
+  setImg('phy8a_lx_mid_25_q7',      'assets/exams/phy8a-lx-mid-2025/q7.png',      '第7题图：四种计时工具对比（甲：记里鼓车；乙：无秒针挂钟；丙：25分钟沙漏；丁：电子智能手表）', 540);
+  setImg('phy8a_lx_mid_25_q9',      'assets/exams/phy8a-lx-mid-2025/q9.png',      '第9题图：双纸杯细棉线传声与胶膜小平面镜激光光点反射演示装置', 340);
+  setImg('phy8a_lx_mid_25_q10',     'assets/exams/phy8a-lx-mid-2025/q10.png',     '第10题图：七根长短不同金属小棍制成的风铃实景图', 130);
+  setImg('phy8a_lx_mid_25_q11',     'assets/exams/phy8a-lx-mid-2025/q11.png',     '第11题图：2025年9月3日阅兵四联实景图（甲：礼炮；乙：徒步方队；丙：装甲方队；丁：空中加油梯队）', 640);
+  setImg('phy8a_lx_mid_25_q12',     'assets/exams/phy8a-lx-mid-2025/q12.png',     '第12题图：济南夜晚“趵突夜画”实景照片', 300);
+  setImg('phy8a_lx_mid_25_q13_a',   'assets/exams/phy8a-lx-mid-2025/q13_a.png',   '第13题选项A图：透过厚玻璃砖看到蜡烛折射成的虚像光路', 205);
+  setImg('phy8a_lx_mid_25_q13_b',   'assets/exams/phy8a-lx-mid-2025/q13_b.png',   '第13题选项B图：小孔成像光路（倒立实像）', 205);
+  setImg('phy8a_lx_mid_25_q13_c',   'assets/exams/phy8a-lx-mid-2025/q13_c.png',   '第13题选项C图：平面镜反射成蜡烛虚像光路', 215);
+  setImg('phy8a_lx_mid_25_q13_d',   'assets/exams/phy8a-lx-mid-2025/q13_d.png',   '第13题选项D图：岸上看水中游鱼折射变浅虚像光路', 215);
+  setImg('phy8a_lx_mid_25_q14',     'assets/exams/phy8a-lx-mid-2025/q14.png',     '第14题图：四个物理实验装置（甲：扬声器碎纸屑；乙：真空罩吊音乐盒；丙：斜面测速挡板；丁：可折光屏平面镜反射）', 560);
+  setImg('phy8a_lx_mid_25_q15',     'assets/exams/phy8a-lx-mid-2025/q15.png',     '第15题图：太阳光三棱镜色散（甲）及绿光斜射入烧杯水中（乙）与油中（丙）折射光斑对比图', 540);
+  setImg('phy8a_lx_mid_25_q16',     'assets/exams/phy8a-lx-mid-2025/q16.png',     '第16题图：细金属丝紧密排绕铅笔20圈用毫米刻度尺测量（6.00cm至10.20cm）', 340);
+  setImg('phy8a_lx_mid_25_q18',     'assets/exams/phy8a-lx-mid-2025/q18.png',     '第18题图：变声前A段与变声后B段声音网格波形对比图', 320);
+  setImg('phy8a_lx_mid_25_q19',     'assets/exams/phy8a-lx-mid-2025/q19.png',     '第19题图：济南泉城广场音乐喷泉上空出现彩虹实景图', 320);
+  setImg('phy8a_lx_mid_25_q20',     'assets/exams/phy8a-lx-mid-2025/q20.png',     '第20题图：中国古代天文仪器圭表实物图（甲）及立春线、夏至线与太阳位置A、B示意图（乙）', 540);
+  setImg('phy8a_lx_mid_25_q21',     'assets/exams/phy8a-lx-mid-2025/q21.png',     '第21题图：光束AO从水中斜射向空气界面O点作图题原图', 230);
+  setImg('phy8a_lx_mid_25_q21_ans', 'assets/exams/phy8a-lx-mid-2025/q21_ans.png', '第21题参考作图：过O点作虚线法线及直角符号、空气中远离法线折射光线与折射角γ', 230);
+  setImg('phy8a_lx_mid_25_q22',     'assets/exams/phy8a-lx-mid-2025/q22.png',     '第22题图：太阳光经平面镜水平反射照入水平山洞作图题原图', 320);
+  setImg('phy8a_lx_mid_25_q22_ans', 'assets/exams/phy8a-lx-mid-2025/q22_ans.png', '第22题参考作图：画角平分线作法线、垂直法线画带斜线平面镜并标注入射角', 360);
+  setImg('phy8a_lx_mid_25_q23',     'assets/exams/phy8a-lx-mid-2025/q23.png',     '第23题图：户外滑草实景图（甲）及小车沿不同路程、不同坡度木板下滑模拟实验装置①②③（乙）', 500);
+  setImg('phy8a_lx_mid_25_q24',     'assets/exams/phy8a-lx-mid-2025/q24.png',     '第24题图：探究平面镜成像特点三联图（甲：薄玻璃板与蜡烛AB；乙：白纸物像位置记录；丙：平面镜绕M点顺时针旋转）', 680);
+  setImg('phy8a_lx_mid_25_q25',     'assets/exams/phy8a-lx-mid-2025/q25.png',     '第25题图：汽车自动雨刷光路设计三联图（甲：挡风玻璃发射器；乙：红绿蓝三色激光平面镜反射实验；丙：接收器候选位置ABC）', 640);
+  setImg('phy8a_lx_mid_25_q26',     'assets/exams/phy8a-lx-mid-2025/q26.png',     '第26题图：济南泉城广场至千佛山顶首条外卖配送无人机实景图', 280);
+  setImg('phy8a_lx_mid_25_q27',     'assets/exams/phy8a-lx-mid-2025/q27.png',     '第27题图：客车距斑马线25m礼让行人及小郭从A点过马路至5m处安全岛B点示意图', 340);
+
+  // =========================================================================
+  // Paper #366: 2025年11月济南市市中区八年级上学期期中物理真题卷（2025-2026学年）
+  // 30幅纯白底无水印1:1超清原卷精裁图与参考作图答案（100%保留原灰阶与细节） (phy8a-sz-mid-2025)
+  // =========================================================================
+  setImg('phy8a_sz_mid_25_q1',      'assets/exams/phy8a-sz-mid-2025/q1.png',      '第1题图：奔驰的高铁车厢窗台上静立着一枚硬币实景图', 280);
+  setImg('phy8a_sz_mid_25_q2',      'assets/exams/phy8a-sz-mid-2025/q2.png',      '第2题图：袁隆平院士站在水稻基地中做调研实景图', 285);
+  setImg('phy8a_sz_mid_25_q5',      'assets/exams/phy8a-sz-mid-2025/q5.png',      '第5题图：熔盐塔式光热发电站实景（图甲）及定日镜反射太阳光至吸热器原理示意图（图乙）', 620);
+  setImg('phy8a_sz_mid_25_q7',      'assets/exams/phy8a-sz-mid-2025/q7.png',      '第7题图：光从空气斜射入玻璃砖发生反射与折射并再次射入空气的光路图', 260);
+  setImg('phy8a_sz_mid_25_q8',      'assets/exams/phy8a-sz-mid-2025/q8.png',      '第8题图：人们用放大镜欣赏书法作品实景图', 210);
+  setImg('phy8a_sz_mid_25_q8_a',    'assets/exams/phy8a-sz-mid-2025/q8_a.png',    '第8题选项A图：物体ab在2F之外成倒立缩小实像', 235);
+  setImg('phy8a_sz_mid_25_q8_b',    'assets/exams/phy8a-sz-mid-2025/q8_b.png',    '第8题选项B图：物体ab在F与2F之间成倒立放大实像', 230);
+  setImg('phy8a_sz_mid_25_q8_c',    'assets/exams/phy8a-sz-mid-2025/q8_c.png',    '第8题选项C图：物体ab在F以内同侧成正立放大虚像', 230);
+  setImg('phy8a_sz_mid_25_q8_d',    'assets/exams/phy8a-sz-mid-2025/q8_d.png',    '第8题选项D图：物体ab在2F处成倒立等大实像', 225);
+  setImg('phy8a_sz_mid_25_q9',      'assets/exams/phy8a-sz-mid-2025/q9.png',      '第9题图：①小孔成像、②潜望镜、③太空水透镜、④照相机四联图', 620);
+  setImg('phy8a_sz_mid_25_q10',     'assets/exams/phy8a-sz-mid-2025/q10.png',     '第10题图：探究光的反射定律装置图（甲竖直入射、乙向后折板、丙绕ON转板、丁绕CD倾倒）', 620);
+  setImg('phy8a_sz_mid_25_q11',     'assets/exams/phy8a-sz-mid-2025/q11.png',     '第11题图：小轿车与大卡车做匀速直线运动的三幅连续追及照片', 640);
+  setImg('phy8a_sz_mid_25_q11_a',   'assets/exams/phy8a-sz-mid-2025/q11_a.png',   '第11题选项A图：s-t图像中两车过原点斜直线且小轿车斜率更大', 195);
+  setImg('phy8a_sz_mid_25_q11_b',   'assets/exams/phy8a-sz-mid-2025/q11_b.png',   '第11题选项B图：s-t图像中两车为水平直线（静止）', 195);
+  setImg('phy8a_sz_mid_25_q11_c',   'assets/exams/phy8a-sz-mid-2025/q11_c.png',   '第11题选项C图：v-t图像中两车为过原点斜直线（加速运动）', 195);
+  setImg('phy8a_sz_mid_25_q11_d',   'assets/exams/phy8a-sz-mid-2025/q11_d.png',   '第11题选项D图：v-t图像中两车水平直线但大卡车速度大于小轿车', 205);
+  setImg('phy8a_sz_mid_25_q13',     'assets/exams/phy8a-sz-mid-2025/q13.png',     '第13题图：实验优化改进四联图（甲扬声器纸屑、乙测书厚算纸厚、丙水中滴牛奶显光路、丁照亮玻璃板）', 620);
+  setImg('phy8a_sz_mid_25_q14',     'assets/exams/phy8a-sz-mid-2025/q14.png',     '第14题图：课本插图四联图（甲车速表、乙双音叉共振、丙岸上看水中鱼、丁凹透镜发散平行光）', 620);
+  setImg('phy8a_sz_mid_25_q16',     'assets/exams/phy8a-sz-mid-2025/q16.png',     '第16题图：机械秒表示数图（分针过2未过2.5，秒针指向6，示数126s）', 290);
+  setImg('phy8a_sz_mid_25_q17',     'assets/exams/phy8a-sz-mid-2025/q17.png',     '第17题图：七只盛有不同高度水的相同玻璃杯自制“水杯琴”及敲击棒示意图', 330);
+  setImg('phy8a_sz_mid_25_q18',     'assets/exams/phy8a-sz-mid-2025/q18.png',     '第18题图：光学内容思维导图（含待填①理想模型与②光的折射分支）', 340);
+  setImg('phy8a_sz_mid_25_q19',     'assets/exams/phy8a-sz-mid-2025/q19.png',     '第19题图：矿井所使用的头戴式矿灯实景图', 165);
+  setImg('phy8a_sz_mid_25_q21',     'assets/exams/phy8a-sz-mid-2025/q21.png',     '第21题图：墨子巡天望远镜实景（图甲）及星光经主镜反射光线OB到达成像装置作图底图（图乙）', 365);
+  setImg('phy8a_sz_mid_25_q21_ans', 'assets/exams/phy8a-sz-mid-2025/q21_ans.png', '第21题参考作图答案：过O作虚线法线标直角符号，画入射光线并标出入射角20°', 265);
+  setImg('phy8a_sz_mid_25_q22',     'assets/exams/phy8a-sz-mid-2025/q22.png',     '第22题图：超然楼在大明湖中的倒影实景（图甲）及水面上物体AB作图底图（图乙）', 490);
+  setImg('phy8a_sz_mid_25_q22_ans', 'assets/exams/phy8a-sz-mid-2025/q22_ans.png', '第22题参考作图答案：水面下方画出与AB关于水面等距对称的虚线倒立虚像A\'B\'', 235);
+  setImg('phy8a_sz_mid_25_q23',     'assets/exams/phy8a-sz-mid-2025/q23.png',     '第23题图：汽车发现情况—踩下刹车—汽车停止的反应距离12m与制动距离20m示意图', 640);
+  setImg('phy8a_sz_mid_25_q25',     'assets/exams/phy8a-sz-mid-2025/q25.png',     '第25题图甲：斜面小车测平均速度装置图（标尺0~10dm，小车前端位于A=10dm、B=6dm、C=1dm）', 600);
+  setImg('phy8a_sz_mid_25_q26',     'assets/exams/phy8a-sz-mid-2025/q26.png',     '第26题图：推窗成像情境与探究平面镜成像四联图（甲乙丙丁）及第(3)问玻璃板测距方法选项A/B/C', 680);
+  setImg('phy8a_sz_mid_25_q27',     'assets/exams/phy8a-sz-mid-2025/q27.png',     '第27题图：探究凸透镜成像规律（图甲平行光测焦距50~60cm，图乙光具座蜡烛、透镜与光屏装置）', 660);
+
+  // =========================================================================
+  // Paper #367: 2026年11月济南市天桥区七年级上学期期中英语真题卷（2026-2027学年）
+  // 6幅纯白底无水印1:1超清原卷精裁插图（阅读A篇开学通知图文海报 + Q37印度问候礼仪四选一插图 + 作文晨兴中学校园平面图） (eng7a-tq-mid-2026)
+  // =========================================================================
+  setImg('eng7a_tq_mid_26_read_a',      'assets/exams/eng7a-tq-mid-2026/read_a.png',      '阅读理解A篇：Green Hill Middle School First Day Notice 开学第一天图文通知（周一上午、周一下午礼堂配图、需带与禁带物品图标）', 600);
+  setImg('eng7a_tq_mid_26_q37_a',       'assets/exams/eng7a-tq-mid-2026/q37_a.png',       '第37题选项A图：两人握手问候（shake hands）', 130);
+  setImg('eng7a_tq_mid_26_q37_b',       'assets/exams/eng7a-tq-mid-2026/q37_b.png',       '第37题选项B图：鞠躬致意（bow）', 110);
+  setImg('eng7a_tq_mid_26_q37_c',       'assets/exams/eng7a-tq-mid-2026/q37_c.png',       '第37题选项C图：双手合十于胸前问候（Namaste）', 110);
+  setImg('eng7a_tq_mid_26_q37_d',       'assets/exams/eng7a-tq-mid-2026/q37_d.png',       '第37题选项D图：贴面亲吻问候（kiss on the face）', 155);
+  setImg('eng7a_tq_mid_26_writing_map', 'assets/exams/eng7a-tq-mid-2026/writing_map.png', '书面表达校园平面图：Chenxing Middle School（含 School Gate、Gym、Dining Hall、Sports Field、Classroom Building、Library 及林荫树）', 540);
+
+  // =========================================================================
+  // Paper #368: 2025年11月济南市高新区八年级上学期期中物理真题卷（2025-2026学年）
+  // 29幅纯白底无水印1:1全彩超清原卷精裁图及双色矢量参考作图（27幅原卷配图 + Q21/Q22两幅标准参考作图，100%保留原色彩与灰阶细节） (phy8a-gx-mid-2025)
+  // =========================================================================
+  setImg('phy8a_gx_mid_25_q1',      'assets/exams/phy8a-gx-mid-2025/q1.png',      '第1题图：小东和小成坐在火车车厢内观察窗外景物全彩情境图', 280);
+  setImg('phy8a_gx_mid_25_q2',      'assets/exams/phy8a-gx-mid-2025/q2.png',      '第2题图：人体“尺”（1拃、1庹、1步、一指）估测长度示意图', 340);
+  setImg('phy8a_gx_mid_25_q3',      'assets/exams/phy8a-gx-mid-2025/q3.png',      '第3题图：鼠标拖动电脑扬声器音量滚条（50）全彩图示', 440);
+  setImg('phy8a_gx_mid_25_q4',      'assets/exams/phy8a-gx-mid-2025/q4.png',      '第4题图：光现象知识思维导图（直线传播、反射、折射三分支）', 620);
+  setImg('phy8a_gx_mid_25_q6',      'assets/exams/phy8a-gx-mid-2025/q6.png',      '第6题图：飞天舱外航天服手腕小镜子与胸前反印汉字“器节调”实景图', 245);
+  setImg('phy8a_gx_mid_25_q7',      'assets/exams/phy8a-gx-mid-2025/q7.png',      '第7题图：不透明杯子加水前看不见硬币、加水后再次看见硬币对比全彩图', 290);
+  setImg('phy8a_gx_mid_25_q7_a',    'assets/exams/phy8a-gx-mid-2025/q7_a.png',    '第7题选项A：光由水射入空气未偏折的直线光路图', 165);
+  setImg('phy8a_gx_mid_25_q7_b',    'assets/exams/phy8a-gx-mid-2025/q7_b.png',    '第7题选项B：光由水斜射入空气远离法线偏折入眼及虚像延长线光路图', 165);
+  setImg('phy8a_gx_mid_25_q7_c',    'assets/exams/phy8a-gx-mid-2025/q7_c.png',    '第7题选项C：箭头由空气射向水且水中角更大的错误光路图', 165);
+  setImg('phy8a_gx_mid_25_q7_d',    'assets/exams/phy8a-gx-mid-2025/q7_d.png',    '第7题选项D：箭头由空气射向水指向水底的错误光路图', 165);
+  setImg('phy8a_gx_mid_25_q8',      'assets/exams/phy8a-gx-mid-2025/q8.png',      '第8题图：平行光垂直射向虚线框内透镜在墙壁上形成较大光斑示意图', 235);
+  setImg('phy8a_gx_mid_25_q9',      'assets/exams/phy8a-gx-mid-2025/q9.png',      '第9题图：甲、乙两网球沿水平面从左向右由a到b运动的频闪照片', 250);
+  setImg('phy8a_gx_mid_25_q10',     'assets/exams/phy8a-gx-mid-2025/q10.png',     '第10题图：激光笔斜射平面镜O点反射至左侧墙壁与天花板新目标示意图', 260);
+  setImg('phy8a_gx_mid_25_q12',     'assets/exams/phy8a-gx-mid-2025/q12.png',     '第12题图：甲扬声器泡沫小球、乙光电计时器测速、丙水槽滴牛奶显光路、丁玻璃板棋子成像四联图', 660);
+  setImg('phy8a_gx_mid_25_q13',     'assets/exams/phy8a-gx-mid-2025/q13.png',     '第13题图：天宫课堂太空授课透过水球透镜看到王亚平倒立缩小的像全彩实景图', 215);
+  setImg('phy8a_gx_mid_25_q16',     'assets/exams/phy8a-gx-mid-2025/q16.png',     '第16题图：汽车固定在风洞实验室接受高速送风测试全彩实景图', 240);
+  setImg('phy8a_gx_mid_25_q17',     'assets/exams/phy8a-gx-mid-2025/q17.png',     '第17题图：超声波眼镜清洁器工作全彩实景图', 320);
+  setImg('phy8a_gx_mid_25_q18',     'assets/exams/phy8a-gx-mid-2025/q18.png',     '第18题图：超市“刷脸”支付终端摄像头全彩实景图', 200);
+  setImg('phy8a_gx_mid_25_q19',     'assets/exams/phy8a-gx-mid-2025/q19.png',     '第19题图：健康科技展区智能机器人三维云相机模拟注射全彩实景图', 245);
+  setImg('phy8a_gx_mid_25_q20',     'assets/exams/phy8a-gx-mid-2025/q20.png',     '第20题图：音叉话筒接计算机输入端与甲、乙、丙三种声波波形对比图', 660);
+  setImg('phy8a_gx_mid_25_q21',     'assets/exams/phy8a-gx-mid-2025/q21.png',     '第21题图：“坐井观天”示意图（井底青蛙眼睛E作图底图）', 215);
+  setImg('phy8a_gx_mid_25_q21_ans', 'assets/exams/phy8a-gx-mid-2025/q21_ans.png', '第21题标准参考作图：过井口左右两边缘向眼睛E画带向下箭头的两条临界直线光线并标示可见天空范围', 640);
+  setImg('phy8a_gx_mid_25_q22',     'assets/exams/phy8a-gx-mid-2025/q22.png',     '第22题图：河面上方桥上景观灯A作图底图', 280);
+  setImg('phy8a_gx_mid_25_q22_ans', 'assets/exams/phy8a-gx-mid-2025/q22_ans.png', '第22题标准参考作图：过A作河面虚线垂线、标直角符号并截取等距画出对称倒影A\'', 640);
+  setImg('phy8a_gx_mid_25_q23',     'assets/exams/phy8a-gx-mid-2025/q23.png',     '第23题图：2025年10月19日济南（泉城）马拉松开跑全彩实景图', 265);
+  setImg('phy8a_gx_mid_25_q24',     'assets/exams/phy8a-gx-mid-2025/q24.png',     '第24题图：“奋斗者号”载人潜水器海面科考作业全彩实景图', 220);
+  setImg('phy8a_gx_mid_25_q25',     'assets/exams/phy8a-gx-mid-2025/q25.png',     '第25题图：斜面测小车平均速度装置（A点10dm 15:35:20、B点6dm 15:35:22、C点1dm金属挡板15:35:23）', 660);
+  setImg('phy8a_gx_mid_25_q26',     'assets/exams/phy8a-gx-mid-2025/q26.png',     '第26题图：图1剪开硬纸板F上半部分探究光的反射装置与图2空纸筒A、B和平面镜探究声音反射装置', 540);
+  setImg('phy8a_gx_mid_25_q27',     'assets/exams/phy8a-gx-mid-2025/q27.png',     '第27题图：图1透镜A/B太阳光斑、图2左斜烛焰、甲四种烛焰像1~4、乙高空无人机、丙镜头主光轴a/b/c/d点位图', 640);
+
+  // =========================================================================
+  // Paper #369: 2026年11月济南市章丘区七年级上学期期中英语真题卷（2026-2027学年）
+  // 11幅纯白底无水印1:1超清原卷精裁图（阅读B篇 Green Valley Farm 农庄插图 + 阅读D篇第40题篇章结构四选项图A–D + 情境运用Q76–Q80五幅看图写话图：胡萝卜/七年级1班/踢足球/中国象棋/图书馆 + 书面表达Henry个人介绍六要素思维导图，16px纯白留白、原灰阶100%完整保留） (eng7a-zq-mid-2026)
+  // =========================================================================
+  setImg('eng7a_zq_mid_26_read_b',          'assets/exams/eng7a-zq-mid-2026/read_b.png',          '阅读理解B篇：Green Valley Farm 农庄与鸡群插图', 380);
+  setImg('eng7a_zq_mid_26_q40_a',           'assets/exams/eng7a-zq-mid-2026/q40_a.png',           '第40题选项A篇章结构图（①→②③→④总—分—总）', 135);
+  setImg('eng7a_zq_mid_26_q40_b',           'assets/exams/eng7a-zq-mid-2026/q40_b.png',           '第40题选项B篇章结构图（①②→③→④）', 135);
+  setImg('eng7a_zq_mid_26_q40_c',           'assets/exams/eng7a-zq-mid-2026/q40_c.png',           '第40题选项C篇章结构图（①→②→③④）', 135);
+  setImg('eng7a_zq_mid_26_q40_d',           'assets/exams/eng7a-zq-mid-2026/q40_d.png',           '第40题选项D篇章结构图（①②③→④）', 135);
+  setImg('eng7a_zq_mid_26_q76',             'assets/exams/eng7a-zq-mid-2026/q76.png',             '第76题图：两根带叶胡萝卜', 200);
+  setImg('eng7a_zq_mid_26_q77',             'assets/exams/eng7a-zq-mid-2026/q77.png',             '第77题图：教室门牌“七年级1班”', 220);
+  setImg('eng7a_zq_mid_26_q78',             'assets/exams/eng7a-zq-mid-2026/q78.png',             '第78题图：两个男孩（10号与15号）踢足球', 210);
+  setImg('eng7a_zq_mid_26_q79',             'assets/exams/eng7a-zq-mid-2026/q79.png',             '第79题图：中国象棋棋盘', 220);
+  setImg('eng7a_zq_mid_26_q80',             'assets/exams/eng7a-zq-mid-2026/q80.png',             '第80题图：学校图书馆（门楣标“图书馆”）', 230);
+  setImg('eng7a_zq_mid_26_writing_mindmap', 'assets/exams/eng7a-zq-mid-2026/writing_mindmap.png', '书面表达思维导图：Henry 个人介绍六要素（Name / Age / School / Hobby / Family / Room）', 360);
 })();
