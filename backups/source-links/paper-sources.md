@@ -312,3 +312,7 @@
 | 305 | `jn-9-eng-a-changqing-mid-2025` | 英语 | 九年级 | 长清区 | 2025年11月济南市长清区九年级上学期期中英语真题（含名师详解与1:1超清插图） | https://v.douyin.com/k4Z0AawKyrg/ (https://www.douyin.com/note/7699001400373628196) |
 | 306 | `jn-9-math-a-changqing-mid-2025` | 数学 | 九年级 | 长清区 | 2025年11月济南市长清区九年级（上）期中数学真题卷（2025-2026学年） | https://v.douyin.com/BDatEMS18_U/ (https://www.douyin.com/note/7571675091244140923) |
 | 307 | `jn-9-math-b-changqing-ym2-2025` | 数学 | 九年级 | 长清区 | 2025年5月济南市长清区九年级二模数学真题卷（2024-2025学年） | https://v.douyin.com/Pk-vRMsnoeE/ (https://www.douyin.com/note/7503210210341686555) |
+| 308 | `jn-8-phy-b-lixia-mid-2026` | 物理 | 八年级 | 历下区 | 2026年4月济南市历下区八年级（下）期中物理真题卷（2025-2026学年） | https://v.douyin.com/Pz2O6mDt0ak/ (https://www.douyin.com/note/7631903135149116722) |
+| 309 | `jn-9-phy-b-changqing-ym1-2026` | 物理 | 九年级 | 长清区 | 2026年4月济南市长清区九年级物理一模真题卷（2025-2026学年） | https://v.douyin.com/8StuhbeZupw/ (https://www.douyin.com/note/7626997525601521897) |
+| 310 | `jn-9-zhongkao-cn-2026` | 语文 | 九年级 | 济南市统考 | 2026年济南市中考语文官方真题（含参考答案、逐题精析与60分高分范文） | 用户上传原生Word 2026年山东济南市中考语文试题 原卷+解析版.docx (https://www.xiaohongshu.com/file/7690765438973496130) |
+| 311 | `jn-8-cn-b-changqing-fin-2026` | 语文 | 八年级 | 长清区 | 2026年6月济南市长清区八年级（下）期末语文真题卷（2025-2026学年） | https://v.douyin.com/AWhasuRo4lE/ (https://www.douyin.com/note/7657418606602505498) |

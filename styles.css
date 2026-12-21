@@ -5050,3 +5050,27 @@ body.is-img-dragging {
     width: 215px;
   }
 }
+
+/* 1:1 完美复刻语文/英语原卷排版标记：着重号加点字、波浪线病句、双下划线 */
+.qc-dot {
+  -webkit-text-emphasis: filled dot;
+  text-emphasis: filled dot;
+  -webkit-text-emphasis-position: under;
+  text-emphasis-position: under right;
+  font-weight: 700;
+}
+
+.qc-wavy {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: currentColor;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+
+.qc-udouble {
+  text-decoration-line: underline;
+  text-decoration-style: double;
+  text-decoration-color: currentColor;
+  text-underline-offset: 3px;
+}

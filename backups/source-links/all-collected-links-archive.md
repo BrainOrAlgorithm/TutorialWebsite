@@ -605,3 +605,16 @@
 ### Batch 13 长清区九年级数学双连发（#306–#307，长清专区跃升至 5 套）
 - **#306 2025.11 长清区九上期中数学（2025-2026学年，8页零水印纯白原卷，25题150分，29幅超清原图与4幅双色矢量辅助线图解）**：https://v.douyin.com/BDatEMS18_U/ (https://www.douyin.com/note/7571675091244140923)
 - **#307 2025.5 长清区九年级二模数学（2024-2025学年，8页零水印纯白原卷，25题150分，23幅超清原图含故宫郎窑红釉瓶全彩图与5幅双色矢量辅助线图解）**：https://v.douyin.com/Pk-vRMsnoeE/ (https://www.douyin.com/note/7503210210341686555)
+### Batch 14 2026 济南中考语文首卷 + 长清首套物理/语文 + 历下八下期中物理 + 1:1 着重号/波浪线排版引擎升级（#308–#311）
+- **引擎升级（exam-engine.js?v=uhd28 + styles.css?v=brand18）**：网页端与 Word 导出端同步原生支持着重号加点字（<dot> / .qc-dot）、真波浪线（<wavy> / .qc-wavy）与双下划线（<udouble> / .qc-udouble），实现中高考语文 1:1 完美复刻。
+- **#308 2026.4 历下区八下期中物理（2025-2026学年，27题100分，跨页模板逆向去水印35幅全灰阶超清图+双色参考作图）**：https://v.douyin.com/Pz2O6mDt0ak/ (https://www.douyin.com/note/7631903135149116722)
+- **#309 2026.4 长清区九年级物理一模（长清区首套物理真题！10页4K原卷，27题100分，24幅全彩超清图+双色参考作图）**：https://v.douyin.com/8StuhbeZupw/ (https://www.douyin.com/note/7626997525601521897)
+- **#310 2026年6月 济南市中考语文官方真题（全站首套济南中考语文官方真题！28页原生Word零误差录入，24题150分，41处真着重号+2处真波浪线+2处下划线+无损原生时间轴流程图与60分范文）**：用户上传Word 2026年山东济南市中考语文试题 原卷+解析版.docx (https://www.xiaohongshu.com/file/7690765438973496130)
+- **#311 2026.6 长清区八下期末语文（长清区首套语文真题！8页原卷，24题150分，17处真着重号+2处真波浪线+4处下划线+宁波钢铁统计图1:1精裁与1255字高分范文）**：https://v.douyin.com/AWhasuRo4lE/ (https://www.douyin.com/note/7657418606602505498)
+- **排重 / 外地卷拦截 / 待定年归档（未入库）**：
+  - 外地卷拦截——2025-2026八下期中物理（80分钟80分仅10单选无多选，非济南章丘卷）：https://v.douyin.com/2paj-LJGZ4M/ (https://www.douyin.com/note/7629947611873148523)
+  - 外地卷拦截——2026.1九年级物理期末（90分钟15单选无多选，非济南长清卷）：https://v.douyin.com/WPAYE9WoAsA/ (https://www.douyin.com/note/7601411253811421647)
+  - 排重——26.5.15 章丘二模物理（与库内 jn-9-phy-b-zhangqiu-ym2-2026 重复）：https://www.xiaohongshu.com/discovery/item/6a071a610000000035028d2d
+  - 排重——26.6 天桥八下期末物理（与库内 jn-8-phy-b-tianqiao-fin-2026 重复）：https://www.xiaohongshu.com/discovery/item/6a4b94d70000000006021bd7
+  - 排重——25-26 高新八上第二次月考物理（与库内 jn-8-phy-a-gaoxin-mon2-2025 重复）：https://www.xiaohongshu.com/discovery/item/6af57466000000001b01c1b8
+  - 年份未印暂缓——长清八上期末物理（卷头无学年，题干神舟十五号2022.11，疑似2023.1旧卷暂不入库）：https://v.douyin.com/xLol_tz9JMk/ (https://www.douyin.com/note/7591866069058206824)

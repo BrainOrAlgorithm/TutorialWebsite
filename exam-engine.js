@@ -103,6 +103,11 @@
   function renderRichText(str) {
     let safe = escapeHTML(str);
     safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
+    safe = safe.replace(/&lt;dot&gt;([\s\S]*?)&lt;\/dot&gt;/gi, '<span class="qc-dot">$1</span>');
+    safe = safe.replace(/&lt;span\s+class=&quot;qc-dot&quot;&gt;([\s\S]*?)&lt;\/span&gt;/gi, '<span class="qc-dot">$1</span>');
+    safe = safe.replace(/&lt;wavy&gt;([\s\S]*?)&lt;\/wavy&gt;/gi, '<span class="qc-wavy">$1</span>');
+    safe = safe.replace(/&lt;span\s+class=&quot;qc-wavy&quot;&gt;([\s\S]*?)&lt;\/span&gt;/gi, '<span class="qc-wavy">$1</span>');
+    safe = safe.replace(/&lt;udouble&gt;([\s\S]*?)&lt;\/udouble&gt;/gi, '<span class="qc-udouble">$1</span>');
     safe = safe.replace(/&lt;(?:b|strong)&gt;([\s\S]*?)&lt;\/(?:b|strong)&gt;/gi, "<strong>$1</strong>");
     safe = safe.replace(/&lt;(?:i|em)&gt;([\s\S]*?)&lt;\/(?:i|em)&gt;/gi, "<em>$1</em>");
     safe = safe.replace(/&lt;mark&gt;([\s\S]*?)&lt;\/mark&gt;/gi, "<mark>$1</mark>");
@@ -3532,6 +3537,9 @@
     return `
       @page { size: A4; margin: 1.9cm 2.1cm; }
       body { font-family: "SimSun", "宋体", "Times New Roman", serif; font-size: 10.5pt; line-height: 1.68; color: #0f172a; }
+      .qc-dot { font-weight: bold; text-emphasis: filled dot; text-emphasis-position: under; border-bottom: 1.5pt dotted #0f172a; }
+      .qc-wavy { text-decoration: underline wavy #0f172a; }
+      .qc-udouble { text-decoration: underline double #0f172a; }
       .top-seal { display: flex; justify-content: space-between; font-size: 9pt; color: #475569; margin-bottom: 4pt; }
       .secret-mark { font-family: "SimHei", "黑体", sans-serif; font-weight: bold; color: #1e293b; }
       h1 { text-align: center; font-size: 15.5pt; margin: 2pt 0 5pt; font-family: "SimHei", "黑体", sans-serif; letter-spacing: 0.5pt; }

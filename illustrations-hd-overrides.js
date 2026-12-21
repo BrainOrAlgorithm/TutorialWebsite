@@ -6549,4 +6549,86 @@
   setImg('math9b_cq_ym2_25_q24_ans', 'assets/exams/math9b-cq-ym2-2025/q24_ans.png', '第24题参考图解：左图(2)平移 CF 至 PQ 求 Q(-4, 6)；右图(3)临界抛物线定 0 < a < 1/3 或 3/8 < a < 3/5', 700);
   setImg('math9b_cq_ym2_25_q25',     'assets/exams/math9b-cq-ym2-2025/q25.png',     '第25题图1与图2：左图 △ABC 与 ED ⊥ AB 交延长线 BC 于 F；右图 Rt△ABC 与直线 AC 下方点 D', 580);
   setImg('math9b_cq_ym2_25_q25_ans', 'assets/exams/math9b-cq-ym2-2025/q25_ans.png', '第25题参考图解：左图(1)(2)垂心相似与斜边中点得 CD/AC = 5/8；右图(3)对称点 E 与 DH ⊥ CE 求 AD = 2√85', 700);
+
+  // =========================================================================
+  // Paper #308: 2026年4月济南市历下区八年级（下）期中物理真题卷（2025-2026学年）
+  // 35幅纯白底超清图（33幅1:1原卷精裁图完整保留实景照片与液体灰阶 + 2幅双色标准参考作图：Q20手推车底部AB压力与Q21膨胀气球空气浮力） (phy8b-lx-mid-2026)
+  // =========================================================================
+  setImg('phy8b_lx_mid_26_q2_a',    'assets/exams/phy8b-lx-mid-2026/q2_a.png',    '第2题选项A：上窄下宽的拦河大坝实景图', 150);
+  setImg('phy8b_lx_mid_26_q2_b',    'assets/exams/phy8b-lx-mid-2026/q2_b.png',    '第2题选项B：医用注射器实物图', 145);
+  setImg('phy8b_lx_mid_26_q2_c',    'assets/exams/phy8b-lx-mid-2026/q2_c.png',    '第2题选项C：活塞式抽水机工作原理图', 145);
+  setImg('phy8b_lx_mid_26_q2_d',    'assets/exams/phy8b-lx-mid-2026/q2_d.png',    '第2题选项D：船闸连通器结构示意图（下游闸门、闸室、上游闸门、阀门B、阀门A）', 175);
+  setImg('phy8b_lx_mid_26_q3',      'assets/exams/phy8b-lx-mid-2026/q3.png',      '第3题图：越窑青瓷“蟾滴”文房器具实物图（口部与背部各有一小孔）', 220);
+  setImg('phy8b_lx_mid_26_q4',      'assets/exams/phy8b-lx-mid-2026/q4.png',      '第4题图：无叶电风扇结构示意图（环形空腔、细缝、出风口、进风口、底座）', 210);
+  setImg('phy8b_lx_mid_26_q4_a',    'assets/exams/phy8b-lx-mid-2026/q4_a.png',    '第4题选项A：热气球升空实景图', 145);
+  setImg('phy8b_lx_mid_26_q4_b',    'assets/exams/phy8b-lx-mid-2026/q4_b.png',    '第4题选项B：飞机起飞实景图', 155);
+  setImg('phy8b_lx_mid_26_q4_c',    'assets/exams/phy8b-lx-mid-2026/q4_c.png',    '第4题选项C：钢笔吸墨水实景图', 145);
+  setImg('phy8b_lx_mid_26_q4_d',    'assets/exams/phy8b-lx-mid-2026/q4_d.png',    '第4题选项D：防臭地漏剖面图（存水杯、下水管、异味）', 150);
+  setImg('phy8b_lx_mid_26_q6',      'assets/exams/phy8b-lx-mid-2026/q6.png',      '第6题图：草莓、苹果、西瓜漂浮在水面上的对比示意图', 250);
+  setImg('phy8b_lx_mid_26_q7',      'assets/exams/phy8b-lx-mid-2026/q7.png',      '第7题图：同体积不同物质实心物体甲（2N→1.2N）与乙（3N→2.2N）浸没水中称重实验图', 340);
+  setImg('phy8b_lx_mid_26_q8',      'assets/exams/phy8b-lx-mid-2026/q8.png',      '第8题图：密封食品袋出发前与抵达后鼓起对比图及沿北纬36°线中国地形剖面图（A、B、C、D）', 620);
+  setImg('phy8b_lx_mid_26_q9',      'assets/exams/phy8b-lx-mid-2026/q9.png',      '第9题图：悬浮在水中的正方体物块M及其上下表面水压 F₂、F₁ 示意图', 180);
+  setImg('phy8b_lx_mid_26_q10',     'assets/exams/phy8b-lx-mid-2026/q10.png',     '第10题图：圆柱形容器内分层鸡尾酒原液示意图（分界面 P 点与底部 Q 点）', 180);
+  setImg('phy8b_lx_mid_26_q11_a',   'assets/exams/phy8b-lx-mid-2026/q11_a.png',   '第11题选项A：将包提起来示意图', 110);
+  setImg('phy8b_lx_mid_26_q11_b',   'assets/exams/phy8b-lx-mid-2026/q11_b.png',   '第11题选项B：站在水平匀速行驶的车上提包示意图', 120);
+  setImg('phy8b_lx_mid_26_q11_c',   'assets/exams/phy8b-lx-mid-2026/q11_c.png',   '第11题选项C：提包上台阶示意图', 165);
+  setImg('phy8b_lx_mid_26_q11_d',   'assets/exams/phy8b-lx-mid-2026/q11_d.png',   '第11题选项D：乘电梯竖直上升提包示意图', 150);
+  setImg('phy8b_lx_mid_26_q12',     'assets/exams/phy8b-lx-mid-2026/q12.png',     '第12题图：托里拆利实验玻璃管由竖直 A 位置倾斜至充满水银的 B 位置（h₁ > h₂，夹角 θ）', 220);
+  setImg('phy8b_lx_mid_26_q13',     'assets/exams/phy8b-lx-mid-2026/q13.png',     '第13题图：甲（U形管压强计）、乙（盐水选种良种次种）、丙（海绵小桌砝码）、丁（漏斗向下吹乒乓球）', 580);
+  setImg('phy8b_lx_mid_26_q14',     'assets/exams/phy8b-lx-mid-2026/q14.png',     '第14题图：甲（浮空艇）、乙（压路机）、丙（盾构机）、丁（塔吊）四种机械设备实景图', 580);
+  setImg('phy8b_lx_mid_26_q15',     'assets/exams/phy8b-lx-mid-2026/q15.png',     '第15题图：两支自制木棒细铜丝密度计甲（刻度线 a、b）与乙（刻度线 c）对比示意图', 180);
+  setImg('phy8b_lx_mid_26_q18',     'assets/exams/phy8b-lx-mid-2026/q18.png',     '第18题图：隔板橡皮膜容器盛装液体 a（液面低）与液体 b（液面高）橡皮膜不形变示意图', 210);
+  setImg('phy8b_lx_mid_26_q19',     'assets/exams/phy8b-lx-mid-2026/q19.png',     '第19题图：某村水塔供水系统（含离心式抽水机叶轮放大图、压水站、水塔与居民楼甲乙）', 360);
+  setImg('phy8b_lx_mid_26_q20',     'assets/exams/phy8b-lx-mid-2026/q20.png',     '第20题图：取快递倾斜手推车简化示意图（标注底部 AB）', 230);
+  setImg('phy8b_lx_mid_26_q20_ans', 'assets/exams/phy8b-lx-mid-2026/q20_ans.png', '第20题参考作图：手推车底部 AB 受到的压力示意图（作用点在接触面中点、垂直 AB 指向斜下方并标直角符号、标注 F）', 520);
+  setImg('phy8b_lx_mid_26_q21',     'assets/exams/phy8b-lx-mid-2026/q21.png',     '第21题图：气针头插入篮球气门使气球膨胀、杠杆倾斜示意图', 310);
+  setImg('phy8b_lx_mid_26_q21_ans', 'assets/exams/phy8b-lx-mid-2026/q21_ans.png', '第21题参考作图：膨胀气球受到的空气浮力示意图（作用点在气球几何中心、方向严格竖直向上、标注 F_浮）', 540);
+  setImg('phy8b_lx_mid_26_q22',     'assets/exams/phy8b-lx-mid-2026/q22.png',     '第22题图：智慧物流无人机载货停在水平地面上实景图', 280);
+  setImg('phy8b_lx_mid_26_q23',     'assets/exams/phy8b-lx-mid-2026/q23.png',     '第23题图：临床微量注射泵实景图（标注活塞位置）', 280);
+  setImg('phy8b_lx_mid_26_q24',     'assets/exams/phy8b-lx-mid-2026/q24.png',     '第24题图：“浮沉子”图甲实物、图乙漂浮简化模型与图丙悬浮简化模型（深度 8cm、距底 7cm）', 460);
+  setImg('phy8b_lx_mid_26_q25',     'assets/exams/phy8b-lx-mid-2026/q25.png',     '第25题图：图甲 U形管压强计①②③④对比实验，图乙注射器连通盛水容器装置图，图丙大矿泉水瓶与小可乐瓶实景图', 600);
+  setImg('phy8b_lx_mid_26_q26',     'assets/exams/phy8b-lx-mid-2026/q26.png',     '第26题图：图甲阿基米德原理测量步骤 A（3.8N放大读数）、B（2.4N）、C（2.6N）、D（1.2N）与图乙 100mL 水产生 1.4N 浮力量筒验证实验', 640);
+  setImg('phy8b_lx_mid_26_q27',     'assets/exams/phy8b-lx-mid-2026/q27.png',     '第27题图：图甲自制潜水艇结构原理图、图乙活塞拉至最右端仍漂浮状态图与图丙改装后较浅处悬浮活塞位置 A 示意图', 620);
+
+  // =========================================================================
+  // Paper #309: 2026年4月济南市长清区九年级物理一模真题卷（2025-2026学年）
+  // 24幅纯白底超清图（22幅1:1原卷全彩/原色调精裁图 + 2幅双色规范参考作图：Q20钩码重力G=1.8N、Q21抓娃娃机电路图） (phy9b-cq-ym1-2026)
+  // =========================================================================
+  setImg('phy9b_cq_ym1_26_q3',      'assets/exams/phy9b-cq-ym1-2026/q3.png',      '第3题图：“一尺、一拳、一寸”正确读写姿势彩色示意图', 210);
+  setImg('phy9b_cq_ym1_26_q4',      'assets/exams/phy9b-cq-ym1-2026/q4.png',      '第4题图：春夏秋冬四种自然现象实景图（湖面冰融、荷叶露珠、山间薄雾、枝头雾凇）', 580);
+  setImg('phy9b_cq_ym1_26_q5',      'assets/exams/phy9b-cq-ym1-2026/q5.png',      '第5题图：弹簧测力计沿水平方向拉动木块在水平桌面上运动示意图', 280);
+  setImg('phy9b_cq_ym1_26_q6',      'assets/exams/phy9b-cq-ym1-2026/q6.png',      '第6题图：齐济黄河特大桥斜拉式钢索结构图甲与简化杠杆模型图乙', 380);
+  setImg('phy9b_cq_ym1_26_q7',      'assets/exams/phy9b-cq-ym1-2026/q7.png',      '第7题图：文昌公园民俗活动“套圈”运动轨迹示意图（标注a、b、c三点）', 310);
+  setImg('phy9b_cq_ym1_26_q8',      'assets/exams/phy9b-cq-ym1-2026/q8.png',      '第8题图：眼睛成像及透镜矫正光路示意图（甲、乙、丙、丁）', 580);
+  setImg('phy9b_cq_ym1_26_q9',      'assets/exams/phy9b-cq-ym1-2026/q9.png',      '第9题图：安全用电情景四连图（插线板过载、楼道充电动车、枕边充手机、防水盖插座）', 580);
+  setImg('phy9b_cq_ym1_26_q10',     'assets/exams/phy9b-cq-ym1-2026/q10.png',     '第10题图：用梨漂浮法测量酱油密度过程图（甲、乙、丙、丁及液面高度 h₁～h₄）', 560);
+  setImg('phy9b_cq_ym1_26_q11',     'assets/exams/phy9b-cq-ym1-2026/q11.png',     '第11题图：神舟二十一号航天员乘组在中国空间站欢度“太空春节”彩色图', 250);
+  setImg('phy9b_cq_ym1_26_q13',     'assets/exams/phy9b-cq-ym1-2026/q13.png',     '第13题图：我国四大科技成就全彩图（DeepSeek、“夸父启明”、春晚机器人、“天宫一号”）', 580);
+  setImg('phy9b_cq_ym1_26_q14',     'assets/exams/phy9b-cq-ym1-2026/q14.png',     '第14题图：传统豆浆制作四步骤彩色示意图（泡豆、磨豆、过滤、煮浆）', 580);
+  setImg('phy9b_cq_ym1_26_q15',     'assets/exams/phy9b-cq-ym1-2026/q15.png',     '第15题图：3D打印笔实物图甲、PTC双挡并联电路图乙及单个PTC阻温曲线图丙', 600);
+  setImg('phy9b_cq_ym1_26_q17',     'assets/exams/phy9b-cq-ym1-2026/q17.png',     '第17题图：调光台灯串联电路图与电路故障排查思维导图（含待填①、②）', 640);
+  setImg('phy9b_cq_ym1_26_q18',     'assets/exams/phy9b-cq-ym1-2026/q18.png',     '第18题图：城市公园光伏智慧座椅示意图（标注无线充电与太阳能电池板）', 310);
+  setImg('phy9b_cq_ym1_26_q20',     'assets/exams/phy9b-cq-ym1-2026/q20.png',     '第20题图：弹簧测力计竖直悬挂静止钩码示数图（量程0~5N，示数1.8N）', 175);
+  setImg('phy9b_cq_ym1_26_q20_ans', 'assets/exams/phy9b-cq-ym1-2026/q20_ans.png', '第20题参考作图：测力计读数1.8N核验与钩码重心竖直向下重力示意图 G = 1.8N', 640);
+  setImg('phy9b_cq_ym1_26_q21',     'assets/exams/phy9b-cq-ym1-2026/q21.png',     '第21题图：抓娃娃机电路设计答题虚线方框（顶部标注220V电源接口）', 320);
+  setImg('phy9b_cq_ym1_26_q21_ans', 'assets/exams/phy9b-cq-ym1-2026/q21_ans.png', '第21题参考作图：指示灯 L 直连220V电源支路，开关 S₁、S₂ 并联后与电动机 M 串联成另一支路', 660);
+  setImg('phy9b_cq_ym1_26_q22',     'assets/exams/phy9b-cq-ym1-2026/q22.png',     '第22题图：全碳纤维材料轻量化自行车示意图', 210);
+  setImg('phy9b_cq_ym1_26_q23',     'assets/exams/phy9b-cq-ym1-2026/q23.png',     '第23题图：天工 Ultra 人形机器人半程马拉松实景图', 230);
+  setImg('phy9b_cq_ym1_26_q24',     'assets/exams/phy9b-cq-ym1-2026/q24.png',     '第24题图：便携式暖手宝小灯泡 L 的 I-U 图像甲与并联控制电路图乙', 520);
+  setImg('phy9b_cq_ym1_26_q25',     'assets/exams/phy9b-cq-ym1-2026/q25.png',     '第25题图：探究平面镜成像特点装置图甲与光屏观察位置图乙（标注①②③④）', 580);
+  setImg('phy9b_cq_ym1_26_q26',     'assets/exams/phy9b-cq-ym1-2026/q26.png',     '第26题图：探究液体压强实验装置图甲、乙与双探头改装U形管压强计图丙', 580);
+  setImg('phy9b_cq_ym1_26_q27',     'assets/exams/phy9b-cq-ym1-2026/q27.png',     '第27题图：探究电流与电压关系实物电路图1与三组实验数据 I-U 图像图2（甲、乙、丙）', 560);
+
+  // =========================================================================
+  // Paper #310: 2026年济南市中考语文官方真题（含参考答案、逐题精析与60分高分范文）
+  // 2幅纯白底超清原卷精图（第4题【看见·榜样】三栏人物素材表 + 四（一）材料二《影响世界的地图》演变时间轴原图） (cn9-zhongkao-2026)
+  // =========================================================================
+  setImg('cn9_zk_26_q4_table',      'assets/exams/cn9-zhongkao-2026/q4_table.png',      '第4题【看见·榜样】三栏人物素材表：孟凡挺（新时代钢铁工人）、何思名（跨界安全生产管理）、孔海南教授团队（洱海生态治理）', 660);
+  setImg('cn9_zk_26_mat2_timeline', 'assets/exams/cn9-zhongkao-2026/mat2_timeline.png', '非连续性文本材料二《影响世界的地图》时间轴：公元前2世纪西汉帛书地图《驻军图》→16世纪墨卡托地图→19世纪勒维烈天气图→21世纪实景地图', 660);
+
+  // =========================================================================
+  // Paper #311: 2026年6月济南市长清区八年级（下）期末语文真题卷（2025-2026学年）
+  // 1幅原生1:1超清精裁图（四（一）材料二《宁波钢铁新技术运用成效统计表》水平双向条形图，零水印、纯白底、原灰网底色100%保真） (cn8b-cq-fin-2026)
+  // =========================================================================
+  setImg('cn8b_cq_fin_26_mat2_chart', 'assets/exams/cn8b-cq-fin-2026/mat2_chart.png', '材料二配图：宁波钢铁新技术运用成效统计表（日铁水产量+21%、人均生产效率+18%、能源利用率+12%、单位产品CO₂排放量-7.48%、研发周期-30%）', 560);
 })();
