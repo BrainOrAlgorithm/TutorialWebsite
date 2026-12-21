@@ -5104,5 +5104,109 @@
         "district":  "章丘区",
         "title":  "2026年11月济南市章丘区七年级上学期期中英语真题卷（2026-2027学年）",
         "file":  "papers/jn-7-eng-a-zhangqiu-mid-2026.js"
+    },
+    {
+        "id":  "jn-8-math-b-zhangqiu-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/680a2944000000000b016045"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  370,
+        "district":  "章丘区",
+        "title":  "2025年4月济南市章丘区八年级下学期期中数学真题卷（2024-2025学年）",
+        "file":  "papers/jn-8-math-b-zhangqiu-mid-2025.js"
+    },
+    {
+        "id":  "jn-7-eng-b-lixia-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69eb2f410000000011020001"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  371,
+        "district":  "历下区",
+        "title":  "2026年4月济南市历下区七年级下学期期中英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-eng-b-lixia-mid-2026.js"
+    },
+    {
+        "id":  "jn-8-eng-b-zhangqiu-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a082d0b0000000006036b72"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  372,
+        "district":  "章丘区",
+        "title":  "2026年5月济南市章丘区八年级下学期期中英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-eng-b-zhangqiu-mid-2026.js"
+    },
+    {
+        "id":  "jn-8-math-b-shizhong-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69ea2637000000002301f03a"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  373,
+        "district":  "市中区",
+        "title":  "2026年4月济南市市中区八年级下学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-math-b-shizhong-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-math-b-lixia-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69e9cfb7000000001f031800"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  374,
+        "district":  "历下区",
+        "title":  "2026年4月济南市历下区七年级下学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-math-b-lixia-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-math-b-shizhong-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69f0561c0000000037036f08"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  375,
+        "district":  "市中区",
+        "title":  "2026年4月济南市市中区七年级下学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-math-b-shizhong-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-math-b-huaiyin-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69f06ccf000000002300678f"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  376,
+        "district":  "槐荫区",
+        "title":  "2026年4月济南市槐荫区七年级下学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-math-b-huaiyin-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-eng-a-jiaxuan-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aeff997000000001503f915"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  377,
+        "district":  "历城区",
+        "title":  "2026年11月济南市历城区稼轩中学（49级初三）九年级上学期期中英语真题卷（2026-2027学年）",
+        "file":  "papers/jn-9-eng-a-jiaxuan-mid-2026.js"
     }
 ]

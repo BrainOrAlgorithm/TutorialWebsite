@@ -1,0 +1,1919 @@
+// 2026年5月济南市章丘区八年级下学期期中英语真题卷（2025-2026学年）
+// 完整收录笔试全部 120 分 / 60 小题 + 1 篇作文（阅读理解 21–40 + 阅读七选五 41–45 + 补全对话 46–50 + 完形填空 51–65 + 阅读填空 66–75 + 情境运用 76–80 + 书面表达 25 分）
+// 100%核对章丘区官方《2025-2026学年第二学期八年级英语学情检测参考答案》及评分标准，配齐 12 幅 1:1 原卷纯白底超清插图、全卷逐句双语翻译与逐题名师精析
+
+window.JINAN_PAPERS = window.JINAN_PAPERS || [];
+window.JINAN_PAPERS.push({
+  id: "jn-8-eng-b-zhangqiu-mid-2026",
+  title: "2026年5月济南市章丘区八年级下学期期中英语真题卷（2025-2026学年）",
+  shortTitle: "26.5章丘八下期中英语",
+  stage: "zhongkao",
+  stageLabel: "济南中考 · 初中",
+  grade: "八年级",
+  term: "下册期中",
+  subject: "英语",
+  year: "2026",
+  schoolYear: "2025-2026学年第二学期（2026.5）",
+  district: "章丘区",
+  sourceOrg: "济南市章丘区教研室",
+  examDate: "2026年5月 · 八年级下学期期中学情调研",
+  examType: "区期中统考",
+  totalScore: 120,
+  duration: 100,
+  examTime: "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
+  sourceNote: "本卷依据《2025-2026学年第二学期八年级英语学科学情调研》（济南市章丘区期中统考，原卷共10页，含30分听力满分150分、用时120分钟）完整录入笔试全部120分真题（阅读50分 + 语言运用35分 + 写作35分 = 120分，严格保留原卷题号21–80及书面表达），并逐题对照官方参考答案与评分标准完成独立交叉核验（其中修正官方参考答案两处印刷疏漏：第74题句中误大写 To find → to find、第79题漏字母 an get an X-ray → and get an X-ray）。",
+  summary: "完整收录2026年5月济南市章丘区八年级下学期期中英语真题卷笔试全部120分真题（保留原卷题号21–80及作文）：阅读A动物性食物科普图表（牛奶/肉类/鸡蛋手绘原图）、B宇树科技创始人王兴兴逐梦机器人之路（附实景人物照）、C自然界奇观“夜光蘑菇”（The Magic of Glowing Mushrooms）、D世界睡眠日与睡眠科学奥秘（含第39题篇章结构图A–D）；七选五“培养兴趣爱好让生活更有光彩”；补全对话周末敬老院志愿服务之约；完形填空物理老师史密斯借“汽车刹车”讲人生哲学；阅读填空春季流感期健康生活与科学就医指南；情境运用5幅1:1原卷超清看图写话（毛笔书法、骑车摔倒、母女面对面沟通、看牙医、900万平方公里撒哈拉沙漠）及极具章丘本土情怀的“我为家乡代言”推介作文（明水古城/朱家峪景区二选一，配原卷思维导图）。配齐12幅纯白底超清原图、全卷逐句双语翻译与官方五档评分标准。",
+  sections: [
+    {
+      id: "sec-read-a",
+      title: "第二部分 阅读 · 第一节 A篇（动物性食物：营养价值、食品科学家与趣闻）",
+      subtitle: "共5小题，每小题2分，满分10分",
+      type: "mcq",
+      visualId: "eng8b_zq_mid_26_read_a",
+      passageTitle: "A · Animal-based Food",
+      passage: [
+        "Do you know about <i>animal-based food</i>? Here is some information.",
+        "**Why Is Animal-based Food Important?**\nBody Builders: Help us grow.\nHealth Helpers: Keep us healthy.\nEnergy Givers: Give us energy.",
+        "**Food Scientists and Animal-based Food**\nSafety: They make sure the food is clean and safe.\nNutrients (营养物): They help the food keep all the healthy parts that our bodies need.\nTaste: They make the food taste good.",
+        "**Facts About Animal-based Food**\nEggs: Eggs have most of the things our bodies need to grow.\nMilk: Milk can be made into different foods like yogurt and cheese.\nMeat: Meat from different parts of an animal can taste different."
+      ],
+      translation: [
+        {
+          para: 0,
+          en: "Do you know about animal-based food? Here is some information.",
+          zh: "你了解动物性食物吗？这里有一些相关信息。",
+          words: [
+            { w: "animal-based", pos: "adj.", zh: "动物源性的；动物性的" },
+            { w: "information", pos: "n.", zh: "信息（不可数名词）" }
+          ]
+        },
+        {
+          para: 1,
+          heading: true,
+          en: "What Is Animal-based Food? (Milk, Meat, Eggs)",
+          zh: "什么是动物性食物？（图示：牛奶、肉类、鸡蛋）"
+        },
+        {
+          para: 2,
+          heading: true,
+          en: "Why Is Animal-based Food Important?",
+          zh: "为什么动物性食物很重要？"
+        },
+        {
+          para: 2,
+          en: "Body Builders: Help us grow.",
+          zh: "身体建设者：帮助我们成长。",
+          words: [{ w: "body builder", pos: "n.", zh: "强健身体者；身体建设者" }]
+        },
+        {
+          para: 2,
+          en: "Health Helpers: Keep us healthy.",
+          zh: "健康小帮手：让我们保持健康。",
+          grammar: [{ g: "系表结构·keep + 宾语 + adj.", part: "Keep us healthy", note: "keep sb. + 形容词表示“使某人保持某种状态”" }]
+        },
+        {
+          para: 2,
+          en: "Energy Givers: Give us energy.",
+          zh: "能量提供者：为我们提供能量。",
+          words: [{ w: "energy", pos: "n.", zh: "能量；精力" }]
+        },
+        {
+          para: 3,
+          heading: true,
+          en: "Food Scientists and Animal-based Food",
+          zh: "食品科学家与动物性食物"
+        },
+        {
+          para: 3,
+          en: "Safety: They make sure the food is clean and safe.",
+          zh: "安全性：他们确保食物干净且安全。",
+          words: [{ w: "make sure", pos: "phr.", zh: "确保；核实" }]
+        },
+        {
+          para: 3,
+          en: "Nutrients: They help the food keep all the healthy parts that our bodies need.",
+          zh: "营养物：他们帮助食物保留我们身体所需的全部有益成分。",
+          words: [{ w: "nutrient", pos: "n.", zh: "营养物；营养素" }],
+          grammar: [{ g: "定语从句·that", part: "all the healthy parts that our bodies need", note: "that 引导定语从句修饰先行词 parts，在从句中作宾语" }]
+        },
+        {
+          para: 3,
+          en: "Taste: They make the food taste good.",
+          zh: "口感：他们让食物尝起来美味可口。",
+          grammar: [{ g: "使役动词·make", part: "make the food taste good", note: "make sth. do（省 to 不定式）+ 感官系动词 taste + adj." }]
+        },
+        {
+          para: 4,
+          heading: true,
+          en: "Facts About Animal-based Food",
+          zh: "关于动物性食物的常识"
+        },
+        {
+          para: 4,
+          en: "Eggs: Eggs have most of the things our bodies need to grow.",
+          zh: "鸡蛋：鸡蛋含有我们身体成长所需的大部分物质。"
+        },
+        {
+          para: 4,
+          en: "Milk: Milk can be made into different foods like yogurt and cheese.",
+          zh: "牛奶：牛奶可以被制成酸奶、奶酪等不同食物。",
+          words: [
+            { w: "be made into", pos: "phr.", zh: "被制成……" },
+            { w: "yogurt", pos: "n.", zh: "酸奶" },
+            { w: "cheese", pos: "n.", zh: "奶酪" }
+          ],
+          grammar: [{ g: "被动语态·情态动词", part: "can be made into", note: "情态动词 can + be + 过去分词，表示“能够被制成”" }]
+        },
+        {
+          para: 4,
+          en: "Meat: Meat from different parts of an animal can taste different.",
+          zh: "肉类：取自动物不同部位的肉尝起来味道可能各不相同。"
+        }
+      ],
+      questions: [
+        {
+          id: "21",
+          stem: "Which is animal-based food?",
+          options: [
+            { key: "A", text: "Apples and eggs." },
+            { key: "B", text: "Chicken and milk." },
+            { key: "C", text: "Rice and fish." },
+            { key: "D", text: "Bread and eggs." }
+          ],
+          answer: "B",
+          score: 2,
+          knowledgePoint: "图文细节定位 · 食物分类判断",
+          analysis: "结合配图 **What Is Animal-based Food?**（绘有牛奶瓶 MILK、肉类、鸡蛋）及末栏 **Facts About Animal-based Food**（Eggs / Milk / Meat）可知，动物性食物指来源于动物的奶、肉、蛋、鱼等。A 项苹果（Apples）、C 项大米（Rice）、D 项面包（Bread）均为植物性食物；唯有 B 项鸡肉与牛奶（Chicken and milk）全部属于动物性食物。官方答案：B。",
+          handout: {
+            core: "配图 MILK + 肉类 + 鸡蛋 → 肉蛋奶均属动物性食物 → Chicken and milk（B）。",
+            trap: "务必检查选项中“两个词”是否全部满足条件，A、C、D 均混入了植物性食物（apples / rice / bread）！",
+            vocab: ["animal-based food 动物性食物", "yogurt 酸奶", "cheese 奶酪"]
+          }
+        },
+        {
+          id: "22",
+          stem: "How many good things does the text say about animal-based food?",
+          options: [
+            { key: "A", text: "One." },
+            { key: "B", text: "Two." },
+            { key: "C", text: "Three." },
+            { key: "D", text: "Four." }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "细节计数 · 分点列举提取",
+          analysis: "定位 **Why Is Animal-based Food Important?** 一栏，文中清晰列举了动物性食物的三大益处：① **Body Builders**: Help us grow.（帮助成长）；② **Health Helpers**: Keep us healthy.（保持健康）；③ **Energy Givers**: Give us energy.（提供能量）。共计 3 项，故选 C。官方答案：C。",
+          handout: {
+            core: "Why Is Animal-based Food Important? 列出三点（grow / healthy / energy）→ Three（C）。",
+            trap: "不要把后面关于食品科学家和食品常识的栏次混算进“好处数量”里。",
+            vocab: ["energy 能量", "important 重要的"]
+          }
+        },
+        {
+          id: "23",
+          stem: "What does a food scientist do for animal-based food?",
+          options: [
+            { key: "A", text: "He feeds animals better food on farms." },
+            { key: "B", text: "He teaches people how to cook tasty meat." },
+            { key: "C", text: "He makes sure the food is clean and healthy." },
+            { key: "D", text: "He advises people to eat it." }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "细节理解 · 信息整合",
+          analysis: "定位 **Food Scientists and Animal-based Food** 一栏：食品科学家做三件事——① Safety: They **make sure the food is clean and safe**；② Nutrients: They help the food **keep all the healthy parts** that our bodies need；③ Taste: They make the food taste good。C 项“确保食物干净且健康”精准整合前两条职责；A（农场喂养）、B（教烹饪）、D（劝人食用）均未提及。官方答案：C。",
+          handout: {
+            core: "Safety（clean and safe）+ Nutrients（healthy parts）→ makes sure the food is clean and healthy（C）。",
+            trap: "B 项利用文中 taste 编造“教做菜（cook tasty meat）”，属于无中生有。",
+            vocab: ["make sure 确保", "nutrient 营养物", "advise 建议"]
+          }
+        },
+        {
+          id: "24",
+          stem: "What is the fact about animal-based food?",
+          options: [
+            { key: "A", text: "Eggs can help us become strong." },
+            { key: "B", text: "Meat can have the same tastes from different animals." },
+            { key: "C", text: "Milk is often made into yogurt before being made into cheese." },
+            { key: "D", text: "Animal-based food gives us little energy." }
+          ],
+          answer: "A",
+          score: 2,
+          knowledgePoint: "细节正误甄别 · 同义转述",
+          analysis: "逐项对照末栏 **Facts About Animal-based Food** 与全文：A 项对应“Eggs have most of the things our bodies need to grow.”（鸡蛋含有人体成长所需的大部分物质，结合前文帮助成长强身，可合理得出鸡蛋能帮我们变得强壮，正确）；B 项将“different parts of an animal can taste **different**”偷换为“same tastes from different animals”（错）；C 项原文仅并列说明“like yogurt and cheese”，并无“先做酸奶再做奶酪”的先后顺序（错）；D 项与“Energy Givers: Give us energy.”相反（错）。官方答案：A。",
+          handout: {
+            core: "Eggs have most of the things our bodies need to grow → Eggs can help us become strong（A）。",
+            trap: "B 项把 different 偷换为 same；C 项强行添加文中不存在的时间先后词 before！",
+            vocab: ["be made into 被制成", "energy 能量"]
+          }
+        },
+        {
+          id: "25",
+          stem: "Which is the best title of the whole passage?",
+          options: [
+            { key: "A", text: "Funny Food Stories" },
+            { key: "B", text: "How to Cook Animal-based Food" },
+            { key: "C", text: "Animal-based Food: Its Importance and Facts" },
+            { key: "D", text: "Animal-based Food: Good or Bad?" }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "主旨大意 · 最佳标题提炼",
+          analysis: "通览四个表格板块小标题：What Is Animal-based Food? / Why Is Animal-based Food **Important**? / Food Scientists and Animal-based Food / **Facts** About Animal-based Food。全文客观科普动物性食物的种类、重要性、食安营养保障及常识，C 项精准概括主旨。A（趣闻故事）、B（烹饪教程）、D（好坏辩论）均偏离文本内容。官方答案：C。",
+          handout: {
+            core: "拼合板块小标题关键词：Animal-based Food + Important + Facts → 秒选 C！",
+            trap: "全文并未讨论动物性食物的“缺点（Bad）”，故排除 D。",
+            vocab: ["importance 重要性", "fact 事实；常识"]
+          }
+        }
+      ]
+    },
+    {
+      id: "sec-read-b",
+      title: "第二部分 阅读 · 第一节 B篇（宇树科技创始人王兴兴的机器人逐梦记）",
+      subtitle: "共5小题，每小题2分，满分10分",
+      type: "mcq",
+      visualId: "eng8b_zq_mid_26_read_b",
+      passageTitle: "B · Wang Xingxing and His Robot Dream",
+      passage: [
+        "Wang Xingxing was born in a small village in Yuyao, Zhejiang. His parents are both villagers. From a common family, he still had his dream.",
+        "When he was a teenager in Yuyao Xiaodong Central School, Wang Xingxing used the leftover things (剩下的东西) at home to make handicrafts like model cars, ships and airplanes. When he was at Zhejiang Sci-Tech University, he made his first desktop humanoid robot (台式人形机器人) with just over 200 <i>yuan</i>. In 2015, while studying for a postgraduate degree at Shanghai University, he developed the XDog and won a prize in the Shanghai Robot Design Competition.",
+        "In 2016, he started Hangzhou Unitree Robotics Company and soon the company made some four-legged robots like Laikago, Aliengo and A1. In 2021, the A1 robot showed up on the CCTV Spring Festival Gala (春晚) as a cow called \"Benben\", and soon the Go1 robot was also made that year. In 2022, 109 Go1 robots were put together to look like the words \"Winter Olympics\" and appeared at the start of the Winter Olympics in Beijing.",
+        "On June 28, 2024, his company made a video to show what their new robot dog, B2-W, could do. This video was then shared again by the richest person named Elon Musk. Because of this, more people started to know about the robot dog and the company.",
+        "On August 23, 2024, Wang gave a talk at Shanghai University. He encouraged more young people to have dreams and try their best to make them come true. Now he is the idol (偶像) of many young people. We are looking forward to seeing him climbing over another higher mountain."
+      ],
+      translation: [
+        {
+          para: 0,
+          en: "Wang Xingxing was born in a small village in Yuyao, Zhejiang.",
+          zh: "王兴兴出生在浙江余姚的一个小村庄。",
+          words: [{ w: "be born in", pos: "phr.", zh: "出生于……" }]
+        },
+        {
+          para: 0,
+          en: "His parents are both villagers. From a common family, he still had his dream.",
+          zh: "他的父母都是村民。虽然出身普通家庭，但他依然怀揣梦想。",
+          words: [{ w: "common", pos: "adj.", zh: "普通的；寻常的" }]
+        },
+        {
+          para: 1,
+          en: "When he was a teenager in Yuyao Xiaodong Central School, Wang Xingxing used the leftover things at home to make handicrafts like model cars, ships and airplanes.",
+          zh: "在余姚晓东中心学校读中学时，王兴兴就用家里剩下的边角料制作模型汽车、轮船和飞机等手工艺品。",
+          words: [
+            { w: "leftover", pos: "adj.", zh: "剩下的；残留的" },
+            { w: "handicraft", pos: "n.", zh: "手工艺品" }
+          ],
+          grammar: [{ g: "目的不定式·use...to do", part: "used the leftover things... to make handicrafts", note: "use sth. to do sth. 表示“用某物来做某事”" }]
+        },
+        {
+          para: 1,
+          en: "When he was at Zhejiang Sci-Tech University, he made his first desktop humanoid robot with just over 200 yuan.",
+          zh: "在浙江理工大学就读期间，他仅花费两百多元就做出了自己的第一台台式人形机器人。",
+          words: [{ w: "humanoid", pos: "adj.", zh: "人形的；类人的" }]
+        },
+        {
+          para: 1,
+          en: "In 2015, while studying for a postgraduate degree at Shanghai University, he developed the XDog and won a prize in the Shanghai Robot Design Competition.",
+          zh: "2015年，在上海大学攻读硕士研究生学位期间，他研发了 XDog，并在上海机器人设计大赛中获奖。",
+          words: [
+            { w: "postgraduate", pos: "n./adj.", zh: "研究生的" },
+            { w: "develop", pos: "v.", zh: "研发；开发" },
+            { w: "competition", pos: "n.", zh: "竞赛；比赛" }
+          ],
+          grammar: [{ g: "状语从句省略·while doing", part: "while studying for a postgraduate degree", note: "主从句主语一致时，while 后省略 he was，直接接现在分词" }]
+        },
+        {
+          para: 2,
+          en: "In 2016, he started Hangzhou Unitree Robotics Company and soon the company made some four-legged robots like Laikago, Aliengo and A1.",
+          zh: "2016年，他创办了杭州宇树科技公司，很快公司就推出了 Laikago、Aliengo 和 A1 等多款四足机器人。",
+          words: [{ w: "four-legged", pos: "adj.", zh: "四足的；四条腿的" }]
+        },
+        {
+          para: 2,
+          en: "In 2021, the A1 robot showed up on the CCTV Spring Festival Gala as a cow called \"Benben\", and soon the Go1 robot was also made that year.",
+          zh: "2021年，A1 机器人化身为名叫“犇犇”的机器牛登上央视春晚，同年 Go1 机器人也很快问世。",
+          words: [{ w: "show up", pos: "phr.", zh: "出现；亮相" }]
+        },
+        {
+          para: 2,
+          en: "In 2022, 109 Go1 robots were put together to look like the words \"Winter Olympics\" and appeared at the start of the Winter Olympics in Beijing.",
+          zh: "2022年，109台 Go1 机器人列队拼出“冬奥会”字样，亮相北京冬奥会开幕式。",
+          grammar: [{ g: "一般过去时被动语态", part: "were put together", note: "主语 109 Go1 robots 为动作承受者，用 were + 过去分词" }]
+        },
+        {
+          para: 3,
+          en: "On June 28, 2024, his company made a video to show what their new robot dog, B2-W, could do.",
+          zh: "2024年6月28日，他的公司发布了一段视频，展示新款机器狗 B2-W 的强大本领。",
+          grammar: [{ g: "宾语从句·what", part: "what their new robot dog, B2-W, could do", note: "what 引导宾语从句作 show 的宾语，陈述语序" }]
+        },
+        {
+          para: 3,
+          en: "This video was then shared again by the richest person named Elon Musk. Because of this, more people started to know about the robot dog and the company.",
+          zh: "这段视频随后被世界首富埃隆·马斯克转发。正因如此，越来越多人开始了解这款机器狗和这家公司。",
+          words: [{ w: "because of", pos: "phr.", zh: "因为；由于（后接名词或代词）" }]
+        },
+        {
+          para: 4,
+          en: "On August 23, 2024, Wang gave a talk at Shanghai University. He encouraged more young people to have dreams and try their best to make them come true.",
+          zh: "2024年8月23日，王兴兴在上海大学发表演讲，鼓励更多年轻人心怀梦想并竭尽全力去实现它们。",
+          words: [
+            { w: "encourage", pos: "v.", zh: "鼓励" },
+            { w: "come true", pos: "phr.", zh: "实现；成为现实" }
+          ],
+          grammar: [{ g: "固定搭配·encourage sb. to do", part: "encouraged more young people to have dreams", note: "encourage sb. to do sth. 鼓励某人做某事" }]
+        },
+        {
+          para: 4,
+          en: "Now he is the idol of many young people. We are looking forward to seeing him climbing over another higher mountain.",
+          zh: "如今他已成为众多年轻人的偶像。我们期待看到他攀越下一座更高的山峰。",
+          words: [
+            { w: "idol", pos: "n.", zh: "偶像" },
+            { w: "look forward to", pos: "phr.", zh: "期待；盼望（to 为介词，后接动名词）" }
+          ],
+          grammar: [{ g: "介词 to + doing", part: "looking forward to seeing him climbing", note: "look forward to doing sth.，搭配 see sb. doing sth." }]
+        }
+      ],
+      questions: [
+        {
+          id: "26",
+          stem: "What kind of text is this article?",
+          options: [
+            { key: "A", text: "An argumentation (议论文)" },
+            { key: "B", text: "An exposition (说明文)" },
+            { key: "C", text: "A narration (记叙文)" },
+            { key: "D", text: "A popular science essay (科普文)" }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "文章体裁判断 · 人物传记记叙文",
+          analysis: "文章严格按照时间顺序（出生 → 青少年中学时期 → 浙江理工大学 → 2015年上海大学读研 → 2016年创立宇树科技 → 2021年春晚 → 2022年北京冬奥 → 2024年6月与8月）完整记叙了王兴兴的成长、研发与创业历程，是一篇典型的人物生平记叙文（A narration）。官方答案：C。",
+          handout: {
+            core: "完整时间轴讲述人物生平与追梦事迹 → 记叙文（A narration，选 C）。",
+            trap: "虽涉及多款机器人型号，但文章并非讲解机器人科学原理的科普文或说明文，核心线索是人物王兴兴的成长故事！",
+            vocab: ["narration 记叙文", "exposition 说明文", "argumentation 议论文"]
+          }
+        },
+        {
+          id: "27",
+          stem: "When was he interested in making things?",
+          options: [
+            { key: "A", text: "When he was in Yuyao Xiaodong Central School." },
+            { key: "B", text: "When he was at Shanghai University." },
+            { key: "C", text: "When he was at Zhejiang Sci-Tech University." },
+            { key: "D", text: "When he was in Unitree Robotics Company." }
+          ],
+          answer: "A",
+          score: 2,
+          knowledgePoint: "细节定位 · 最早时间节点追踪",
+          analysis: "定位第二段首句：“When he was a teenager in Yuyao Xiaodong Central School, Wang Xingxing used the leftover things (剩下的东西) at home to make handicrafts like model cars, ships and airplanes.”。早在余姚晓东中心学校读中学时，他就热衷于用家里剩下的东西动手制作模型了，故选 A。官方答案：A。",
+          handout: {
+            core: "Yuyao Xiaodong Central School → used leftover things to make handicrafts（最早动手制作时期，选 A）。",
+            trap: "注意按时间先后定位最早开始喜欢动手制作东西的阶段。",
+            vocab: ["leftover 剩下的", "handicraft 手工艺品"]
+          }
+        },
+        {
+          id: "28",
+          stem: "How many robots are mentioned in this text?",
+          options: [
+            { key: "A", text: "5." },
+            { key: "B", text: "6." },
+            { key: "C", text: "7." },
+            { key: "D", text: "8." }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "细节精准计数 · 逐款清点去重",
+          analysis: "通读全文逐一盘点提及的不同机器人：① **desktop humanoid robot**（台式人形机器人，第二段）；② **XDog**（第二段）；③ **Laikago**（第三段）；④ **Aliengo**（第三段）；⑤ **A1**（第三段，2021年春晚扮作机器牛“犇犇”的正是 A1，切勿重复计数！）；⑥ **Go1**（第三段，2021年推出并亮相2022北京冬奥）；⑦ **B2-W**（第四段，2024年新机器狗）。共计 **7** 款机器人！官方答案：C。",
+          handout: {
+            core: "逐款清单：① desktop humanoid robot ② XDog ③ Laikago ④ Aliengo ⑤ A1(即Benben) ⑥ Go1 ⑦ B2-W = 共 7 款（选 C）！",
+            trap: "高频双陷阱：① 容易漏算第 1 款没起英文名的 desktop humanoid robot；② 容易把 A1 和“Benben”重复算成 2 款！",
+            vocab: ["mention 提及", "robot dog 机器狗"]
+          }
+        },
+        {
+          id: "29",
+          stem: "What can we learn from the passage?",
+          options: [
+            { key: "A", text: "He didn't do the things he wanted to do." },
+            { key: "B", text: "His parents are both villagers but rich." },
+            { key: "C", text: "His robots appeared in Olympics in Paris, France." },
+            { key: "D", text: "Many young men will see him as their idol and learn from him." }
+          ],
+          answer: "D",
+          score: 2,
+          knowledgePoint: "细节理解与合理推断 · 逐项排错",
+          analysis: "逐项比对原文：A 项与王兴兴坚持梦想并创办顶尖机器人公司完全相反；B 项“rich”与第一段“From a common family”（出身普通家庭）矛盾；C 项将第三段“the Winter Olympics in **Beijing**”偷换为法国巴黎奥运会（张冠李戴）；D 项对应尾段“He encouraged more young people to have dreams... Now he is the idol (偶像) of many young people.”，表述正确。官方答案：D。",
+          handout: {
+            core: "Now he is the idol of many young people → 选 D。",
+            trap: "C 项地名偷换陷阱：原文是北京冬奥会（Beijing），不是巴黎奥运会（Paris）！",
+            vocab: ["idol 偶像", "common 普通的"]
+          }
+        },
+        {
+          id: "30",
+          stem: "What is the main idea of the passage?",
+          options: [
+            { key: "A", text: "The great development of robot dogs in China." },
+            { key: "B", text: "The introduction of different kinds of robots." },
+            { key: "C", text: "The life and success story of Wang Xingxing." },
+            { key: "D", text: "How to make useful handicrafts and robots." }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "主旨大意 · 人物传记中心概括",
+          analysis: "全文以王兴兴（Wang Xingxing）为核心人物，讲述他出身普通农村家庭却从小热爱动手创造、在大学期间不断研发突破、创办宇树科技走向国际舞台并激励无数青年的奋斗成功故事，故主旨为 C 项“The life and success story of Wang Xingxing.”。A、B 仅涉及其产品侧面，D 曲解为手工制作教程。官方答案：C。",
+          handout: {
+            core: "人物传记主旨必含核心主人公名字：Wang Xingxing 的成长与成功故事 → 选 C。",
+            trap: "A、B 项缺乏核心人物 Wang Xingxing，以偏概全。",
+            vocab: ["success story 成功故事", "development 发展"]
+          }
+        }
+      ]
+    },
+    {
+      id: "sec-read-c",
+      title: "第二部分 阅读 · 第一节 C篇（自然界奇观：暗夜发光的夜光蘑菇）",
+      subtitle: "共5小题，每小题2分，满分10分",
+      type: "mcq",
+      passageTitle: "C · The Magic of Glowing Mushrooms",
+      passage: [
+        "Nature is full of amazing wonders. Some beautiful flowers bloom at night, some animals change their colors, and there are special mushrooms that can shine in the dark. They are called glowing mushrooms.",
+        "These magical mushrooms mainly grow in wet and warm forests around the world. Unlike common white mushrooms, they are usually light green or pale yellow. When night comes, they give out soft blue-green light quietly. The light is not bright, but it makes the dark forest warm and dreamy.",
+        "Scientists say the mushrooms glow for a special reason. Their light helps small insects see the way. Insects will land on the mushrooms and carry their <u>**<i>spores</i>**</u> to other places. In this way, glowing mushrooms can grow in more new areas.",
+        "Glowing mushrooms are not dangerous. Local visitors love looking for them on summer nights. Walking in the dark forest and watching little shining mushrooms is like entering a fairy world. It is one of the most surprising wonders of nature.",
+        "Nature hides lots of little wonders everywhere. If we watch carefully, we can always find beauty and magic around us."
+      ],
+      translation: [
+        {
+          para: 0,
+          en: "Nature is full of amazing wonders.",
+          zh: "大自然充满了令人惊叹的奇观。",
+          words: [
+            { w: "be full of", pos: "phr.", zh: "充满……" },
+            { w: "wonder", pos: "n.", zh: "奇观；奇迹" }
+          ]
+        },
+        {
+          para: 0,
+          en: "Some beautiful flowers bloom at night, some animals change their colors, and there are special mushrooms that can shine in the dark. They are called glowing mushrooms.",
+          zh: "有些美丽的花朵在夜间绽放，有些动物会改变体色，还有一些特殊的蘑菇能在黑暗中发光。它们被称为夜光蘑菇。",
+          words: [
+            { w: "bloom", pos: "v.", zh: "开花；绽放" },
+            { w: "glowing", pos: "adj.", zh: "发光的；微亮的" }
+          ],
+          grammar: [{ g: "定语从句·that", part: "special mushrooms that can shine in the dark", note: "that 引导定语从句修饰先行词 mushrooms，在从句中作主语" }]
+        },
+        {
+          para: 1,
+          en: "These magical mushrooms mainly grow in wet and warm forests around the world.",
+          zh: "这些神奇的蘑菇主要生长在世界各地潮湿温暖的森林中。",
+          words: [{ w: "mainly", pos: "adv.", zh: "主要地" }]
+        },
+        {
+          para: 1,
+          en: "Unlike common white mushrooms, they are usually light green or pale yellow.",
+          zh: "与常见的白蘑菇不同，它们通常是浅绿色或淡黄色的。",
+          words: [
+            { w: "unlike", pos: "prep.", zh: "与……不同；不像" },
+            { w: "pale", pos: "adj.", zh: "淡色的；苍白的" }
+          ]
+        },
+        {
+          para: 1,
+          en: "When night comes, they give out soft blue-green light quietly. The light is not bright, but it makes the dark forest warm and dreamy.",
+          zh: "当夜幕降临，它们悄然散发出柔和的蓝绿色光芒。那光线并不刺眼，却让幽暗的森林显得温暖而梦幻。",
+          words: [
+            { w: "give out", pos: "phr.", zh: "发出（光、热等）" },
+            { w: "dreamy", pos: "adj.", zh: "梦幻般的" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Scientists say the mushrooms glow for a special reason. Their light helps small insects see the way.",
+          zh: "科学家说这种蘑菇发光有一个特殊原因。它们的光能帮助小昆虫看清前路。",
+          words: [{ w: "insect", pos: "n.", zh: "昆虫" }]
+        },
+        {
+          para: 2,
+          en: "Insects will land on the mushrooms and carry their <u>**spores**</u> to other places. In this way, glowing mushrooms can grow in more new areas.",
+          zh: "昆虫会落在蘑菇上，并将它们的孢子带到其他地方。通过这种方式，夜光蘑菇便能在更多新区域生长繁殖。",
+          words: [
+            { w: "land on", pos: "phr.", zh: "降落在……上" },
+            { w: "spore", pos: "n.", zh: "孢子" },
+            { w: "in this way", pos: "phr.", zh: "用这种方式" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Glowing mushrooms are not dangerous. Local visitors love looking for them on summer nights.",
+          zh: "夜光蘑菇并不危险。当地游客喜欢在夏夜去寻找它们。",
+          words: [{ w: "dangerous", pos: "adj.", zh: "危险的" }]
+        },
+        {
+          para: 3,
+          en: "Walking in the dark forest and watching little shining mushrooms is like entering a fairy world. It is one of the most surprising wonders of nature.",
+          zh: "漫步在幽暗的森林里观赏发光的小蘑菇，宛如步入童话世界。它是大自然最令人惊喜的奇观之一。",
+          words: [{ w: "fairy world", pos: "n.", zh: "童话世界；仙境" }],
+          grammar: [
+            { g: "动名词作主语", part: "Walking in the dark forest and watching...", note: "动名词短语看作整体作主语，谓语动词用单数 is" },
+            { g: "最高级·one of the + 最高级", part: "one of the most surprising wonders", note: "one of the + 形容词最高级 + 复数名词“最……之一”" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Nature hides lots of little wonders everywhere. If we watch carefully, we can always find beauty and magic around us.",
+          zh: "大自然在处处隐藏着许多小小的奇迹。只要我们细心观察，总能发现身边的美与神奇。",
+          grammar: [{ g: "条件状语从句·if", part: "If we watch carefully, we can always find...", note: "if 引导条件状语从句，从句一般现在时，主句含情态动词 can" }]
+        }
+      ],
+      questions: [
+        {
+          id: "31",
+          stem: "Where do glowing mushrooms mainly grow?",
+          options: [
+            { key: "A", text: "In dry deserts." },
+            { key: "B", text: "In wet and warm forests." },
+            { key: "C", text: "Near big rivers." },
+            { key: "D", text: "On high mountains." }
+          ],
+          answer: "B",
+          score: 2,
+          knowledgePoint: "细节定位 · 生长环境直接查找",
+          analysis: "定位第二段首句：“These magical mushrooms mainly grow in wet and warm forests around the world.”（这些神奇的蘑菇主要生长在世界各地潮湿温暖的森林里），直接锁定 B 项。官方答案：B。",
+          handout: {
+            core: "mainly grow in wet and warm forests → 秒选 B。",
+            trap: "无。",
+            vocab: ["wet 潮湿的", "forest 森林", "desert 沙漠"]
+          }
+        },
+        {
+          id: "32",
+          stem: "What color of light do glowing mushrooms give out?",
+          options: [
+            { key: "A", text: "Soft blue-green." },
+            { key: "B", text: "Bright red." },
+            { key: "C", text: "Dark purple." },
+            { key: "D", text: "White." }
+          ],
+          answer: "A",
+          score: 2,
+          knowledgePoint: "细节定位 · 特征颜色识别",
+          analysis: "定位第二段第三句：“When night comes, they give out soft blue-green light quietly.”（夜晚来临时，它们悄然发出柔和的蓝绿色光芒），直接对应 A 项 Soft blue-green。官方答案：A。",
+          handout: {
+            core: "give out soft blue-green light → 选 A。",
+            trap: "切勿把“蘑菇自身颜色（light green or pale yellow）”或“普通白蘑菇（white）”与“发出的光的颜色”混淆！",
+            vocab: ["give out 发出（光、热）", "soft 柔和的"]
+          }
+        },
+        {
+          id: "33",
+          stem: "The underlined word \"<u>spores</u>\" most probably means ______.",
+          options: [
+            { key: "A", text: "树叶" },
+            { key: "B", text: "果实" },
+            { key: "C", text: "孢子（植物繁殖种子）" },
+            { key: "D", text: "花蜜" }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "词义猜测 · 因果后文推理",
+          analysis: "定位第三段划线词上下文：“Insects will land on the mushrooms and carry their <u>spores</u> to other places. In this way, glowing mushrooms can grow in more new areas.”（昆虫落在蘑菇上并把它们的 spores 带到别处，这样夜光蘑菇就能在更多新区域生长）。可见 spores 是用于帮助蘑菇繁衍生长到新地方的繁殖颗粒，结合蘑菇属真菌类生物的常识，可知其意为“孢子（植物繁殖种子）”，选 C。官方答案：C。",
+          handout: {
+            core: "后句结果线索：carry spores to other places → grow in more new areas（繁殖传播）→ 孢子（C）。",
+            trap: "蘑菇没有树叶、果实和花蜜，紧扣“grow in more new areas”即可精准猜词。",
+            vocab: ["spore 孢子", "in this way 用这种方式"]
+          }
+        },
+        {
+          id: "34",
+          stem: "Which of the following is TRUE according to the passage?",
+          options: [
+            { key: "A", text: "Glowing mushrooms are very dangerous." },
+            { key: "B", text: "The light of the mushrooms is very bright." },
+            { key: "C", text: "Insects help glowing mushrooms grow in new places." },
+            { key: "D", text: "Glowing mushrooms are white all the time." }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "细节正误判断 · 原文逐句核对",
+          analysis: "逐项核验：A 项与第四段“Glowing mushrooms are **not** dangerous.”相反；B 项与第二段“The light is **not** bright”相反；C 项精准概括第三段“Insects will land on the mushrooms and carry their spores to other places. In this way, glowing mushrooms can grow in more new areas.”（正确）；D 项与第二段“Unlike common white mushrooms, they are usually light green or pale yellow.”相反。官方答案：C。",
+          handout: {
+            core: "A/B 均删去原文否定词 not，D 把普通蘑菇颜色安到夜光蘑菇身上 → 唯有 C 完全符合第三段！",
+            trap: "正误题三大高发坑：漏看否定词 not、绝对词 all the time、张冠李戴。",
+            vocab: ["dangerous 危险的", "common 常见的"]
+          }
+        },
+        {
+          id: "35",
+          stem: "What is the main idea of the passage?",
+          options: [
+            { key: "A", text: "How to protect different forests" },
+            { key: "B", text: "The special magic of glowing mushrooms, a wonder of nature" },
+            { key: "C", text: "All kinds of strange plants in the world" },
+            { key: "D", text: "Why all plants can live in dark places" }
+          ],
+          answer: "B",
+          score: 2,
+          knowledgePoint: "主旨大意 · 紧扣文章标题",
+          analysis: "本文标题直击主题 **The Magic of Glowing Mushrooms**，且首段（Nature is full of amazing wonders... glowing mushrooms）与尾段（Nature hides lots of little wonders everywhere）首尾呼应，系统介绍夜光蘑菇的栖息地、发光特点、生态繁殖机制与观赏魅力，B 项精准全面。官方答案：B。",
+          handout: {
+            core: "标题 The Magic of Glowing Mushrooms + 首尾段 wonder of nature → 秒选 B。",
+            trap: "C、D 项以偏概全或随意扩大范围（all kinds of / all plants）。",
+            vocab: ["wonder 奇观；奇迹", "magic 神奇；魔力"]
+          }
+        }
+      ]
+    },
+    {
+      id: "sec-read-d",
+      title: "第二部分 阅读 · 第一节 D篇（世界睡眠日：睡眠如何重塑你的身体与大脑）",
+      subtitle: "共5小题，每小题2分，满分10分",
+      type: "mcq",
+      passageTitle: "D · The Science and Importance of Sleep",
+      passage: [
+        "Sleep helps your body and brain. It keeps you healthy, happy, and strong! Yet many people don't realize the importance of getting enough sleep. That's why World Sleep Day comes around every March! It's a great time to learn how sleep helps you in many ways.",
+        "Sleep can make you stronger. When you sleep, your body gets busy fixing itself. It is like a tiny construction site (微型建筑工地)! The \"workers\" inside your body repair your muscles and tissues (肌肉和组织). They also help make your immune system (免疫系统) stronger. Getting enough sleep helps you wake up feeling healthy and full of energy.",
+        "Sleep can help you grow taller. For kids and teenagers, sleep plays an important role in their growth. A study shows that not getting enough sleep can cause children to be shorter. When you sleep, your body <u>**releases**</u> a growth hormone (激素). The more growth hormones it makes, the taller you will grow. So if you want to grow taller, you know what to do.",
+        "Sleep can also help you remember information. When you sleep, your brain doesn't stop working. Instead, it does different activities, especially during a time called REM (Rapid Eye Movement 快速眼动周期) sleep. During this time, your brain goes over what you learned in the day. This helps you remember things better. If you read a book or practice a speech before bed, your brain can remember the information more easily. That's a smart way to study!",
+        "The science of sleep shows its importance to your body and mind. As you lie down each night, think about the amazing progress happening in your body."
+      ],
+      translation: [
+        {
+          para: 0,
+          en: "Sleep helps your body and brain. It keeps you healthy, happy, and strong!",
+          zh: "睡眠有益于你的身体和大脑。它让你保持健康、快乐和强壮！"
+        },
+        {
+          para: 0,
+          en: "Yet many people don't realize the importance of getting enough sleep. That's why World Sleep Day comes around every March!",
+          zh: "然而许多人并未意识到充足睡眠的重要性。这就是为什么每年三月都会迎来世界睡眠日！",
+          words: [
+            { w: "realize", pos: "v.", zh: "意识到；领悟" },
+            { w: "come around", pos: "phr.", zh: "（定期）到来；再现" }
+          ]
+        },
+        {
+          para: 0,
+          en: "It's a great time to learn how sleep helps you in many ways.",
+          zh: "这是了解睡眠如何从多方面帮助你的绝佳契机。"
+        },
+        {
+          para: 1,
+          en: "Sleep can make you stronger. When you sleep, your body gets busy fixing itself. It is like a tiny construction site!",
+          zh: "睡眠能让你更强壮。当你入睡时，你的身体便忙着自我修复，宛如一座微型建筑工地！",
+          words: [
+            { w: "be/get busy doing", pos: "phr.", zh: "忙于做某事" },
+            { w: "construction site", pos: "n.", zh: "建筑工地" }
+          ]
+        },
+        {
+          para: 1,
+          en: "The \"workers\" inside your body repair your muscles and tissues. They also help make your immune system stronger.",
+          zh: "你体内的“工人们”会修复你的肌肉和组织，还会帮助增强你的免疫系统。",
+          words: [
+            { w: "repair", pos: "v.", zh: "修复；修理" },
+            { w: "immune system", pos: "n.", zh: "免疫系统" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Getting enough sleep helps you wake up feeling healthy and full of energy.",
+          zh: "获得充足睡眠有助于你醒来时感觉健康且精力充沛。"
+        },
+        {
+          para: 2,
+          en: "Sleep can help you grow taller. For kids and teenagers, sleep plays an important role in their growth.",
+          zh: "睡眠能帮助你长高。对儿童和青少年而言，睡眠在成长发育中起着至关重要的作用。",
+          words: [{ w: "play an important role in", pos: "phr.", zh: "在……中起重要作用" }]
+        },
+        {
+          para: 2,
+          en: "A study shows that not getting enough sleep can cause children to be shorter.",
+          zh: "一项研究表明，睡眠不足会导致孩子个子偏矮。",
+          grammar: [{ g: "动词搭配·cause sb. to do", part: "cause children to be shorter", note: "cause sb. to do sth. 导致某人做某事/处于某状态" }]
+        },
+        {
+          para: 2,
+          en: "When you sleep, your body <u>**releases**</u> a growth hormone. The more growth hormones it makes, the taller you will grow. So if you want to grow taller, you know what to do.",
+          zh: "当你睡觉时，身体会释放生长激素。它分泌的生长激素越多，你就会长得越高。所以如果你想长高，你知道该怎么做了。",
+          words: [
+            { w: "release", pos: "v.", zh: "释放；分泌" },
+            { w: "growth hormone", pos: "n.", zh: "生长激素" }
+          ],
+          grammar: [{ g: "比较级·the+比较级, the+比较级", part: "The more growth hormones it makes, the taller you will grow", note: "“越……，就越……”，前从句用一般现在时，后主句用一般将来时" }]
+        },
+        {
+          para: 3,
+          en: "Sleep can also help you remember information. When you sleep, your brain doesn't stop working.",
+          zh: "睡眠还能帮助你记忆信息。当你入睡时，你的大脑并没有停止运转。"
+        },
+        {
+          para: 3,
+          en: "Instead, it does different activities, especially during a time called REM (Rapid Eye Movement) sleep.",
+          zh: "相反，它会进行各种不同的活动，尤其是在被称为 REM（快速眼动周期）睡眠的阶段。",
+          words: [{ w: "instead", pos: "adv.", zh: "相反；反而" }]
+        },
+        {
+          para: 3,
+          en: "During this time, your brain goes over what you learned in the day. This helps you remember things better.",
+          zh: "在这段时间里，大脑会复习巩固你白天学过的内容。这有助于你记得更牢。",
+          words: [{ w: "go over", pos: "phr.", zh: "复习；回顾" }]
+        },
+        {
+          para: 3,
+          en: "If you read a book or practice a speech before bed, your brain can remember the information more easily. That's a smart way to study!",
+          zh: "如果你睡前看书或练习演讲，大脑就能更轻松地记住这些内容。这可真是个聪明的办法！"
+        },
+        {
+          para: 4,
+          en: "The science of sleep shows its importance to your body and mind. As you lie down each night, think about the amazing progress happening in your body.",
+          zh: "睡眠科学向我们展示了它对身心的重要意义。每晚躺下时，不妨想想你体内正在发生的神奇进程。",
+          words: [
+            { w: "lie down", pos: "phr.", zh: "躺下" },
+            { w: "progress", pos: "n.", zh: "进程；进步" }
+          ]
+        }
+      ],
+      questions: [
+        {
+          id: "36",
+          stem: "How does the writer explain how the body fixes itself during sleep?",
+          options: [
+            { key: "A", text: "By telling an interesting story." },
+            { key: "B", text: "By comparing one thing to another." },
+            { key: "C", text: "By sharing some personal opinions." },
+            { key: "D", text: "By showing some typical examples." }
+          ],
+          answer: "B",
+          score: 2,
+          knowledgePoint: "写作手法识别 · 打比方/类比（compare A to B）",
+          analysis: "定位第二段：“When you sleep, your body gets busy fixing itself. **It is like a tiny construction site (微型建筑工地)!** The \"workers\" inside your body repair your muscles and tissues (肌肉和组织).”作者将睡眠中自我修复的人体比喻成“微型建筑工地”，把体内修复机制比作“工人”，这是典型的打比方说明法（By comparing one thing to another）。官方答案：B。",
+          handout: {
+            core: "标志词 is like a tiny construction site + \"workers\" → 打比方（comparing one thing to another，选 B）。",
+            trap: "熟记常见说明方法英文表达：comparing one thing to another（打比方/类比）、listing numbers（列数字）、giving examples（举例子）。",
+            vocab: ["compare... to... 把……比作……", "construction site 建筑工地", "typical 典型的"]
+          }
+        },
+        {
+          id: "37",
+          stem: "What does the underlined word \"<u>**releases**</u>\" in Paragraph 3 probably mean in Chinese?",
+          options: [
+            { key: "A", text: "压缩" },
+            { key: "B", text: "控制" },
+            { key: "C", text: "分解" },
+            { key: "D", text: "释放" }
+          ],
+          answer: "D",
+          score: 2,
+          knowledgePoint: "词义猜测 · 后句同义解释（releases ↔ makes）",
+          analysis: "定位第三段上下文：“When you sleep, your body <u>**releases**</u> a growth hormone (激素). The more growth hormones it **makes**, the taller you will grow.”。后句用 makes 呼应前句，说明人在睡眠时身体会产生并向外分泌、**释放**（releases）生长激素，激素越多长得越高。压缩、控制、分解均与促生长逻辑不符，故选 D。官方答案：D。",
+          handout: {
+            core: "后句同义复现线索：releases a growth hormone ↔ The more growth hormones it makes → 释放/分泌（D）。",
+            trap: "无。",
+            vocab: ["release v. 释放；分泌", "growth hormone 生长激素"]
+          }
+        },
+        {
+          id: "38",
+          stem: "Which of the following can help you remember new English words better?",
+          options: [
+            { key: "A", text: "Going over them only once in the day." },
+            { key: "B", text: "Learning them as soon as you wake up." },
+            { key: "C", text: "Eating something before learning them." },
+            { key: "D", text: "Reading and writing them down before bed." }
+          ],
+          answer: "D",
+          score: 2,
+          knowledgePoint: "细节理解与迁移应用 · 睡前记忆优势",
+          analysis: "定位第四段倒数第二句：“If you read a book or practice a speech **before bed**, your brain can remember the information more easily.”（睡前看书或练习演讲，大脑在快速眼动睡眠期复习巩固，更容易记住信息）。将其迁移到记英语单词上，睡前读写新单词（Reading and writing them down before bed）最有助于加深记忆，选 D。官方答案：D。",
+          handout: {
+            core: "before bed → brain goes over what you learned during REM sleep → 睡前读写单词效果更好（D）。",
+            trap: "A 项“白天仅看一遍”、B 项“刚醒来学”、C 项“学前吃东西”均非第四段推荐的记忆妙招。",
+            vocab: ["go over 复习；仔细检查", "before bed 睡前"]
+          }
+        },
+        {
+          id: "39",
+          stem: "Which of the following shows the structure of the passage? (①=Paragraph 1, ...)",
+          options: [
+            { key: "A", text: "", visual: "eng8b_zq_mid_26_q39_a" },
+            { key: "B", text: "", visual: "eng8b_zq_mid_26_q39_b" },
+            { key: "C", text: "", visual: "eng8b_zq_mid_26_q39_c" },
+            { key: "D", text: "", visual: "eng8b_zq_mid_26_q39_d" }
+          ],
+          answer: "C",
+          score: 2,
+          knowledgePoint: "篇章结构图分析 · 经典“总—分—总”结构",
+          analysis: "逐段提取主题句，结构一目了然：**①（第一段）** 总起引出话题与世界睡眠日，点明“learn how sleep helps you in many ways”；**②（第二段）** `Sleep can make you stronger.`（强身修复）、**③（第三段）** `Sleep can help you grow taller.`（促进长高）、**④（第四段）** `Sleep can also help you remember information.`（强化记忆）——三段首句句式高度排比，呈并列分述关系；**⑤（第五段）** 总结睡眠科学对身心的重要性。故为经典“总① — 分②③④ — 总⑤”结构，对应图 **C**！官方答案：C。",
+          handout: {
+            core: "读每段第一句秒解结构：①总起(in many ways) → ②make you stronger / ③grow taller / ④remember information(三并列) → ⑤总结 = 图 C！",
+            trap: "切勿误选 B（②并未总领 ③④，而是与 ③④ 完全平行的第一条好处）。",
+            vocab: ["structure 结构", "progress 进程；进步"]
+          }
+        },
+        {
+          id: "40",
+          stem: "Why did the writer write the passage?",
+          options: [
+            { key: "A", text: "To introduce an important holiday." },
+            { key: "B", text: "To explain the importance of sleep." },
+            { key: "C", text: "To show ways of having a healthy body." },
+            { key: "D", text: "To give advice on how to have a good sleep." }
+          ],
+          answer: "B",
+          score: 2,
+          knowledgePoint: "写作意图题 · 首尾段中心呼应",
+          analysis: "首段指出“many people don't realize **the importance of getting enough sleep**... learn how sleep helps you in many ways”，中间三段从强壮身体、促进长高、增强记忆三大维度科学剖析睡眠的益处，尾段再次点题“The science of sleep shows **its importance to your body and mind**”。可见作者核心目的是阐明睡眠的重要性（B）。A 项世界睡眠日只是开头引子，D 项全文并未教“如何改善失眠/拥有好睡眠的方法”。官方答案：B。",
+          handout: {
+            core: "首段 the importance of getting enough sleep + 尾段 shows its importance → 选 B！",
+            trap: "高频干扰 D：全文讲的是“睡眠为何重要（why important）”，而非“如何睡个好觉（how to sleep well）”。",
+            vocab: ["explain 解释；阐明", "realize 意识到"]
+          }
+        }
+      ]
+    },
+    {
+      id: "sec-75",
+      title: "第二部分 阅读 · 第二节 阅读七选五（培养兴趣爱好：为日常生活注入欢乐与光彩）",
+      subtitle: "共5小题，每小题2分，满分10分。选项中有两项为多余选项。",
+      type: "gap75",
+      passageTitle: "Having a Hobby Makes Life Brighter",
+      passage: [
+        "Having a hobby makes life more interesting and meaningful. ____41____ It's not just about passing time. It brings joy and purpose to your daily routine.",
+        "____42____ Imagine you love playing the guitar. You can share your favorite songs with classmates. You can join a music club. Or you can even teach someone a simple chord (和音). During the processes, you can communicate with others well. By doing that, you turn a small interest into lively conversations successfully.",
+        "____43____ When you're free, you can get into your hobby. Painting a picture, for example, lets you focus on mixing colors and creating shapes and makes time fly faster. Gardening teaches you patience as you watch seeds grow into flowers. It gives you a sense of achievement. ____44____ Trying a new recipe and sharing the dish with family bring happiness to both you and others.",
+        "A hobby makes your life colorful in many ways. ____45____ Start small, and you'll soon see how much brighter life can be."
+      ],
+      sharedOptions: [
+        { key: "A", text: "Hobbies also keep you from being bored." },
+        { key: "B", text: "So why don't you find a hobby from now on?" },
+        { key: "C", text: "Even something as simple as cooking can be fun." },
+        { key: "D", text: "A hobby is something you enjoy doing in your free time." },
+        { key: "E", text: "A hobby helps you find someone with the same interest." },
+        { key: "F", text: "A hobby offers you some topics to talk about with others." },
+        { key: "G", text: "They won't cost much and you can get a lot of fun from them." }
+      ],
+      translation: [
+        {
+          para: 0,
+          en: "Having a hobby makes life more interesting and meaningful. [[41|A hobby is something you enjoy doing in your free time.]] It's not just about passing time. It brings joy and purpose to your daily routine.",
+          zh: "拥有一项爱好能让生活变得更加有趣而有意义。爱好就是你在空闲时间喜欢做的事情。它不只是为了消磨时间，还会为你的日常生活带来欢乐与目标感。",
+          words: [
+            { w: "meaningful", pos: "adj.", zh: "有意义的" },
+            { w: "pass time", pos: "phr.", zh: "消磨时间" },
+            { w: "daily routine", pos: "n.", zh: "日常生活；日常事务" }
+          ]
+        },
+        {
+          para: 1,
+          en: "[[42|A hobby offers you some topics to talk about with others.]] Imagine you love playing the guitar. You can share your favorite songs with classmates. You can join a music club. Or you can even teach someone a simple chord.",
+          zh: "爱好能为你提供与他人交流的话题。想象一下你喜欢弹吉他，你可以和同学分享喜欢的歌曲、加入音乐社团，甚至教别人弹一个简单的和音。",
+          words: [
+            { w: "topic", pos: "n.", zh: "话题" },
+            { w: "chord", pos: "n.", zh: "和音；和弦" }
+          ]
+        },
+        {
+          para: 1,
+          en: "During the processes, you can communicate with others well. By doing that, you turn a small interest into lively conversations successfully.",
+          zh: "在这些过程中，你能很好地与他人沟通。通过这样做，你成功地将一个小兴趣转化成了生动愉快的交谈。",
+          words: [
+            { w: "process", pos: "n.", zh: "过程" },
+            { w: "lively", pos: "adj.", zh: "生动的；充满活力的" }
+          ]
+        },
+        {
+          para: 2,
+          en: "[[43|Hobbies also keep you from being bored.]] When you're free, you can get into your hobby. Painting a picture, for example, lets you focus on mixing colors and creating shapes and makes time fly faster.",
+          zh: "爱好还能让你免于无聊。空闲时你可以投入到自己的爱好中。比如画画能让你专注调色与构形，让时光飞逝。",
+          words: [
+            { w: "keep... from doing", pos: "phr.", zh: "阻止……做；使免于……" },
+            { w: "focus on", pos: "phr.", zh: "专注于……" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Gardening teaches you patience as you watch seeds grow into flowers. It gives you a sense of achievement.",
+          zh: "园艺在你看着种子长成花朵的过程中教会你耐心，并带给你满满的成就感。",
+          words: [
+            { w: "patience", pos: "n.", zh: "耐心" },
+            { w: "a sense of achievement", pos: "phr.", zh: "成就感" }
+          ]
+        },
+        {
+          para: 2,
+          en: "[[44|Even something as simple as cooking can be fun.]] Trying a new recipe and sharing the dish with family bring happiness to both you and others.",
+          zh: "甚至像做饭这样简单的事情也能充满乐趣。尝试一道新食谱并与家人分享菜肴，会为你和他人同时带来幸福感。",
+          words: [{ w: "recipe", pos: "n.", zh: "食谱；烹饪法" }]
+        },
+        {
+          para: 3,
+          en: "A hobby makes your life colorful in many ways. [[45|So why don't you find a hobby from now on?]] Start small, and you'll soon see how much brighter life can be.",
+          zh: "爱好从方方面面让你的生活多姿多彩。那么何不从现在起找一个爱好呢？从小事开始，你很快就会发现生活能变得多么明媚灿烂。",
+          grammar: [{ g: "祈使句+and+陈述句", part: "Start small, and you'll soon see...", note: "祈使句相当于条件状语从句“If you start small, ...”" }]
+        }
+      ],
+      questions: [
+        {
+          id: "41",
+          stem: "请选择填入第 41 空的最佳句子：",
+          answer: "D",
+          score: 2,
+          knowledgePoint: "七选五 · 首段概念界定与承上启下",
+          analysis: "首句引出主题 Having a hobby，41 空紧随其后解释“什么是爱好”，空后“It's not just about passing time.”（它不只是为了消磨时间）恰好承接对“空闲时间”的界定。D 项“A hobby is something you enjoy doing in your free time.”（爱好是你在空闲时间喜欢做的事）中 free time 与下句 passing time 精准呼应，构成“先定义、再升华”的开篇结构。官方答案：D。",
+          handout: {
+            core: "首段定义 hobby + 空后 passing time ↔ D 项 in your free time！",
+            trap: "无。",
+            vocab: ["meaningful 有意义的", "pass time 消磨时间", "daily routine 日常生活"]
+          }
+        },
+        {
+          id: "42",
+          stem: "请选择填入第 42 空的最佳句子：",
+          answer: "F",
+          score: 2,
+          knowledgePoint: "七选五 · 段首主题句与段尾照应（talk about ↔ conversations）",
+          analysis: "42 空位于第二段段首，须统领全段。本段以弹吉他为例，写分享歌曲、教简单和弦，并在段尾明确点题：“you can **communicate with others** well. By doing that, you turn a small interest into **lively conversations** successfully.”。F 项“A hobby offers you some topics to **talk about with others**.”（爱好为你提供与他人交谈的话题）与段尾 communicate with others / lively conversations 严丝合缝！官方答案：F。",
+          handout: {
+            core: "段尾核心词 communicate with others + lively conversations ↔ F 项 topics to talk about with others！",
+            trap: "强干扰项 E（找到志同道合的人）虽看似沾边，但本段重点落脚在“与同学交流、开启生动对话”，而非强调“结识同好”，务必以段尾总结句为准！",
+            vocab: ["topic 话题", "communicate with 与……交流", "lively 生动的"]
+          }
+        },
+        {
+          id: "43",
+          stem: "请选择填入第 43 空的最佳句子：",
+          answer: "A",
+          score: 2,
+          knowledgePoint: "七选五 · 递进段首主题句（also + makes time fly faster）",
+          analysis: "43 空位于第三段段首，紧承第二段谈完“社交话题”后的另一大好处，需用递进词 **also** 衔接。空后写道：“When you're free, you can get into your hobby. Painting a picture... lets you focus... and **makes time fly faster**.”（空闲时投入爱好，让时间飞逝不再无聊），完美呼应 A 项“Hobbies **also** keep you from being bored.”（爱好还能让你不感到无聊）。官方答案：A。",
+          handout: {
+            core: "段落递进标志 also + 空后 When you're free... makes time fly faster ↔ keep you from being bored（A）！",
+            trap: "无。",
+            vocab: ["keep sb. from doing sth. 使某人免于做某事", "patience 耐心", "a sense of achievement 成就感"]
+          }
+        },
+        {
+          id: "44",
+          stem: "请选择填入第 44 空的最佳句子：",
+          answer: "C",
+          score: 2,
+          knowledgePoint: "七选五 · 话题词精准衔接（cooking ↔ recipe / dish）",
+          analysis: "44 空前文已列举绘画（Painting）和园艺（Gardening）两种爱好，空后紧接“Trying a new **recipe** and sharing the **dish** with family bring happiness...”（尝试新食谱、与家人分享菜肴）。recipe（食谱）与 dish（菜肴）全部指向烹饪（cooking），故无缝锁定 C 项“Even something as simple as **cooking** can be fun.”！官方答案：C。",
+          handout: {
+            core: "原词家族秒杀：recipe（食谱）+ dish（菜肴）↔ cooking（烹饪）→ 选 C！",
+            trap: "无。",
+            vocab: ["recipe 食谱", "dish 菜肴；一道菜"]
+          }
+        },
+        {
+          id: "45",
+          stem: "请选择填入第 45 空的最佳句子：",
+          answer: "B",
+          score: 2,
+          knowledgePoint: "七选五 · 尾段号召句（Why don't you...? → Start small）",
+          analysis: "尾段首句总结全文“A hobby makes your life colorful in many ways.”，空后呼吁“Start small, and you'll soon see how much brighter life can be.”（从小事开始吧）。中间 45 空自然承上发出行动倡议——B 项“So why don't you find a hobby from now on?”（那么为什么不从现在起找一项爱好呢？）用 So 衔接总结、用设问号召开启下文 Start small，堪称教科书级结尾！官方答案：B。",
+          handout: {
+            core: "尾段总结 + 号召行动 Start small ← 承上启下设问句 So why don't you find a hobby from now on?（B）。",
+            trap: "G 项谈费用便宜（won't cost much），全文从未讨论金钱花费，直接排除。",
+            vocab: ["from now on 从现在起", "Why don't you...? 你为什么不……呢？"]
+          }
+        }
+      ]
+    },
+    {
+      id: "sec-dialogue",
+      title: "第三部分 语言运用 · 第一节 补全对话（周末敬老院志愿服务之约）",
+      subtitle: "共5小题，每小题1分，满分5分",
+      type: "mcq",
+      passageTitle: "Completing the Dialogue · Volunteering at the Old People's Home",
+      passage: [
+        "A: Hi, Rose, what's your plan for the coming weekend?",
+        "B: I'm going to the old people's home. ____46____",
+        "A: Sure, I'd love to. ____47____",
+        "B: We can tell some interesting stories to the old. They are much too lonely. I want them to be happier.",
+        "A: You are so kind. ____48____",
+        "B: Yes! We could bring some homemade cookies or draw cards for them.",
+        "A: Good idea! ____49____",
+        "B: Of course. More helpers mean better care.",
+        "A: ____50____",
+        "B: Let's meet at the school gate at 8:30 on Saturday morning.",
+        "A: Great! I'm excited to make a difference.",
+        "B: OK, see you."
+      ],
+      translation: [
+        { para: 0, en: "A: Hi, Rose, what's your plan for the coming weekend?", zh: "A：嗨，罗斯，这个即将到来的周末你有什么计划？" },
+        { para: 1, en: "B: I'm going to the old people's home. [[46|Would you like to come with me?]]", zh: "B：我打算去敬老院。你愿意和我一起去吗？", words: [{ w: "old people's home", pos: "n.", zh: "敬老院；养老院" }] },
+        { para: 2, en: "A: Sure, I'd love to. [[47|What can we do to help there?]]", zh: "A：当然，我很乐意。我们在那儿能做些什么来帮忙呢？" },
+        { para: 3, en: "B: We can tell some interesting stories to the old. They are much too lonely. I want them to be happier.", zh: "B：我们可以给老人们讲些有趣的故事。他们太孤单了，我想让他们更开心些。", words: [{ w: "lonely", pos: "adj.", zh: "孤独的；寂寞的" }] },
+        { para: 4, en: "A: You are so kind. [[48|Should we prepare anything special?]]", zh: "A：你真善良。我们要准备什么特别的东西吗？" },
+        { para: 5, en: "B: Yes! We could bring some homemade cookies or draw cards for them.", zh: "B：要呀！我们可以带些自制饼干，或者给他们画卡片。", words: [{ w: "homemade", pos: "adj.", zh: "自制的；家常的" }] },
+        { para: 6, en: "A: Good idea! [[49|Can I ask some classmates to help us?]]", zh: "A：好主意！我可以叫上一些同学来帮我们吗？" },
+        { para: 7, en: "B: Of course. More helpers mean better care.", zh: "B：当然可以。帮手越多，照顾得就越好。" },
+        { para: 8, en: "A: [[50|When and where shall we meet?]]", zh: "A：我们什么时候、在哪里见面呢？" },
+        { para: 9, en: "B: Let's meet at the school gate at 8:30 on Saturday morning.", zh: "B：我们周六早上8点30分在学校大门口见吧。" },
+        { para: 10, en: "A: Great! I'm excited to make a difference.", zh: "A：太棒了！能为他们带来改变，我感到非常兴奋。", words: [{ w: "make a difference", pos: "phr.", zh: "有影响；起作用" }] },
+        { para: 11, en: "B: OK, see you.", zh: "B：好的，到时见。" }
+      ],
+      questions: [
+        {
+          id: "46",
+          stem: "补全第 46 处对话：",
+          options: [
+            { key: "A", text: "Are you free this weekend?" },
+            { key: "B", text: "Would you like to come with me?" },
+            { key: "C", text: "Do you know where it is?" },
+            { key: "D", text: "Should I bring some snacks?" }
+          ],
+          answer: "B",
+          score: 1,
+          knowledgePoint: "情景交际 · 发出邀请（Would you like to...?）",
+          analysis: "下句 A 欣然答道“Sure, I'd love to.”（当然，我很乐意），这是英语交际中接受“Would you like to...?”邀请的标志性固定答语，故选 B 项“Would you like to come with me?”。官方答案：B。",
+          handout: { core: "黄金应答配对：Sure, I'd love to. ↔ Would you like to come with me?（B）。", trap: "无。", vocab: ["the coming weekend 即将到来的周末"] }
+        },
+        {
+          id: "47",
+          stem: "补全第 47 处对话：",
+          options: [
+            { key: "A", text: "When will we meet?" },
+            { key: "B", text: "What can we do to help there?" },
+            { key: "C", text: "How far is it from here?" },
+            { key: "D", text: "How many people will go there?" }
+          ],
+          answer: "B",
+          score: 1,
+          knowledgePoint: "情景交际 · 询问志愿服务内容（What can we do...?）",
+          analysis: "下句 B 回答具体行动“We can tell some interesting stories to the old.”（我们可以给老人讲有趣的故事），问句显然是询问“我们在那儿能做些什么来帮忙”，且情态动词 can 前后呼应，选 B。官方答案：B。",
+          handout: { core: "答语 We can tell some interesting stories → 问句 What can we do to help there?（B）。", trap: "无。", vocab: ["much too 太……（修饰形容词/副词）"] }
+        },
+        {
+          id: "48",
+          stem: "补全第 48 处对话：",
+          options: [
+            { key: "A", text: "Can we go to the party?" },
+            { key: "B", text: "Did you take extra classes?" },
+            { key: "C", text: "Should we prepare anything special?" },
+            { key: "D", text: "Are you always so busy?" }
+          ],
+          answer: "C",
+          score: 1,
+          knowledgePoint: "情景交际 · 一般疑问句询问准备工作",
+          analysis: "下句 B 以 Yes! 肯定回答并举例“We could bring some homemade cookies or draw cards for them.”（带些自制饼干或画卡片），可知此处 A 用一般疑问句询问是否需要准备什么特别的东西，选 C。官方答案：C。",
+          handout: { core: "Yes! + bring homemade cookies or draw cards ↔ Should we prepare anything special?（C）。", trap: "无。", vocab: ["homemade 自制的", "prepare 准备"] }
+        },
+        {
+          id: "49",
+          stem: "补全第 49 处对话：",
+          options: [
+            { key: "A", text: "Can I ask some classmates to help us?" },
+            { key: "B", text: "Will you buy some snacks for them?" },
+            { key: "C", text: "Do we need to call the home first?" },
+            { key: "D", text: "What about singing songs for them?" }
+          ],
+          answer: "A",
+          score: 1,
+          knowledgePoint: "情景交际 · 关键词复现（helpers ↔ ask some classmates to help）",
+          analysis: "下句 B 回答“Of course. More **helpers** mean better care.”（当然可以，帮手越多照顾越周到）。关键词 helpers 精准锁定 A 项“Can I ask some classmates to **help** us?”。官方答案：A。",
+          handout: { core: "答语 Of course. More helpers mean better care. ↔ Can I ask some classmates to help us?（A）。", trap: "无。", vocab: ["helper 帮手", "care 照顾；关怀"] }
+        },
+        {
+          id: "50",
+          stem: "补全第 50 处对话：",
+          options: [
+            { key: "A", text: "What else should we prepare?" },
+            { key: "B", text: "When and where shall we meet?" },
+            { key: "C", text: "Why do they like it?" },
+            { key: "D", text: "How long will we stay there?" }
+          ],
+          answer: "B",
+          score: 1,
+          knowledgePoint: "情景交际 · 询问见面时间与地点（When and where）",
+          analysis: "下句 B 同时给出了地点（at the school gate）与时间（at 8:30 on Saturday morning），精准对应双重疑问词问句 B 项“When and where shall we meet?”。官方答案：B。",
+          handout: { core: "at the school gate（地点 where）+ at 8:30 on Saturday morning（时间 when）→ 选 B。", trap: "无。", vocab: ["make a difference 有影响；起重要作用"] }
+        }
+      ]
+    },
+    {
+      id: "sec-cloze",
+      title: "第三部分 语言运用 · 第二节 完形填空（汽车刹车的人生哲理：适时停步是为了飞驰更远）",
+      subtitle: "共15小题，每小题1分，满分15分",
+      type: "cloze",
+      passageTitle: "Cloze · The 'Brakes' in Our Life",
+      passage: [
+        "One day, Mr. Smith, a physics teacher, asked his students in class, \"Why do we have brakes (刹车装置) in our car?\" The question sounded ____51____, so everyone got ready to answer right away. A student ____52____ up and answered, \"Sir, to stop the car.\" Another student answered, \"To control the speed.\" And then a third one said, \"To ____53____ accidents.\"",
+        "Soon, all the other students began to give similar answers. Finally, Mr. Smith gave a ____54____ answer to the question himself. He said, \"All of your answers are OK. However, I ____55____ it this way—The brakes in the car help us to make it go faster.\" This answer ____56____ everyone. The class was quiet ____57____ no one gave this answer. Mr. Smith went on, \"Let's ____58____. If our car has no brakes, how fast can we ____59____ it? The brakes in our car give us ____60____ to drive it faster and reach the place where we are going.\"",
+        "Mr. Smith smiled and went on saying, \"Similarly, there are many such brakes in our ____61____, which stop us. Sometimes, we have to ____62____ or even step back, so that we can take a bigger step. These brakes are not meant to push us back but to ____63____ us move forward faster than before. In this way we can reach the place quickly and ____64____. Should we be thankful for the 'brakes' in life or just see them as something that stops our work and study?\" This short story gave the students a ____65____ way to look at life."
+      ],
+      translation: [
+        {
+          para: 0,
+          en: "One day, Mr. Smith, a physics teacher, asked his students in class, \"Why do we have brakes in our car?\"",
+          zh: "一天，物理老师史密斯先生在课堂上问学生：“为什么我们的汽车里装有刹车装置？”",
+          words: [
+            { w: "physics", pos: "n.", zh: "物理（学）" },
+            { w: "brake", pos: "n.", zh: "刹车装置；车闸" }
+          ]
+        },
+        {
+          para: 0,
+          en: "The question sounded [[51|simple]], so everyone got ready to answer right away.",
+          zh: "这个问题听起来很简单，所以每个人都立刻准备好举手回答。",
+          words: [{ w: "right away", pos: "phr.", zh: "立刻；马上" }]
+        },
+        {
+          para: 0,
+          en: "A student [[52|stood]] up and answered, \"Sir, to stop the car.\" Another student answered, \"To control the speed.\" And then a third one said, \"To [[53|avoid]] accidents.\"",
+          zh: "一名学生站起来回答：“老师，为了停下车。”另一名学生答道：“为了控制速度。”接着第三名学生说：“为了避免事故。”",
+          words: [
+            { w: "avoid", pos: "v.", zh: "避免；防止" },
+            { w: "accident", pos: "n.", zh: "事故；意外" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Soon, all the other students began to give similar answers. Finally, Mr. Smith gave a [[54|different]] answer to the question himself.",
+          zh: "很快，其他所有学生都纷纷给出了类似的答案。最后，史密斯先生自己给出了一个与众不同的回答。"
+        },
+        {
+          para: 1,
+          en: "He said, \"All of your answers are OK. However, I [[55|answer]] it this way—The brakes in the car help us to make it go faster.\"",
+          zh: "他说：“你们的答案都对。不过，我是这样回答的——汽车里的刹车帮助我们让车开得更快。”"
+        },
+        {
+          para: 1,
+          en: "This answer [[56|surprised]] everyone. The class was quiet [[57|because]] no one gave this answer.",
+          zh: "这个回答让所有人都大吃一惊。全班鸦雀无声，因为没人想到这个答案。"
+        },
+        {
+          para: 1,
+          en: "Mr. Smith went on, \"Let's [[58|think it over]]. If our car has no brakes, how fast can we [[59|drive]] it?\"",
+          zh: "史密斯先生接着说：“我们来仔细想一想。如果汽车没有刹车，我们敢把车开多快呢？”",
+          words: [{ w: "think over", pos: "phr.", zh: "仔细考虑；认真思考" }]
+        },
+        {
+          para: 1,
+          en: "The brakes in our car give us [[60|courage]] to drive it faster and reach the place where we are going.",
+          zh: "车里的刹车赋予了我们勇气，让我们敢把车开得更快并抵达目的地。",
+          words: [{ w: "courage", pos: "n.", zh: "勇气；胆量" }],
+          grammar: [{ g: "定语从句·where", part: "the place where we are going", note: "where 引导定语从句修饰先行词 the place" }]
+        },
+        {
+          para: 2,
+          en: "Mr. Smith smiled and went on saying, \"Similarly, there are many such brakes in our [[61|life]], which stop us.\"",
+          zh: "史密斯先生微笑着继续说道：“同样，我们的生活中也有许多这样让我们停下脚步的‘刹车’。”",
+          words: [{ w: "similarly", pos: "adv.", zh: "同样地；类似地" }]
+        },
+        {
+          para: 2,
+          en: "Sometimes, we have to [[62|stop]] or even step back, so that we can take a bigger step.",
+          zh: "有时，我们不得不停下来甚至退后一步，以便迈出更大的一步。",
+          words: [{ w: "step back", pos: "phr.", zh: "退后；后退一步" }],
+          grammar: [{ g: "目的状语从句·so that", part: "so that we can take a bigger step", note: "so that 引导目的状语从句，意为“以便；为了”" }]
+        },
+        {
+          para: 2,
+          en: "These brakes are not meant to push us back but to [[63|help]] us move forward faster than before. In this way we can reach the place quickly and [[64|safely]].",
+          zh: "这些‘刹车’并不是为了把我们往后推，而是为了帮助我们比从前更快地向前迈进。这样我们就能又快又安全地到达目的地。",
+          grammar: [{ g: "并列结构·not... but...", part: "not meant to push us back but to help us move forward", note: "not... but... 意为“不是……而是……”" }]
+        },
+        {
+          para: 2,
+          en: "Should we be thankful for the 'brakes' in life or just see them as something that stops our work and study?\" This short story gave the students a [[65|new]] way to look at life.",
+          zh: "我们是应该感恩生活中的‘刹车’，还是只把它们看作阻碍工作与学习的绊脚石呢？”这则小故事给了学生们一种看待人生的全新视角。",
+          words: [{ w: "be thankful for", pos: "phr.", zh: "对……心存感激" }]
+        }
+      ],
+      questions: [
+        {
+          id: "51",
+          stem: "51.",
+          options: [
+            { key: "A", text: "simple" },
+            { key: "B", text: "hard" },
+            { key: "C", text: "boring" },
+            { key: "D", text: "strange" }
+          ],
+          answer: "A",
+          score: 1,
+          knowledgePoint: "形容词辨析 · 因果语境呼应",
+          analysis: "后半句“so everyone got ready to answer right away”（所以每个人立刻就准备好回答）说明学生们觉得这个问题听起来非常**简单**（simple）。官方答案：A。",
+          handout: { core: "everyone got ready to answer right away（人人都立刻抢答）→ 问题听起来 simple（A）。", trap: "无。", vocab: ["simple 简单的", "right away 立刻；马上"] }
+        },
+        {
+          id: "52",
+          stem: "52.",
+          options: [
+            { key: "A", text: "ate" },
+            { key: "B", text: "stood" },
+            { key: "C", text: "woke" },
+            { key: "D", text: "grew" }
+          ],
+          answer: "B",
+          score: 1,
+          knowledgePoint: "动词短语辨析 · 课堂场景动作（stand up）",
+          analysis: "在课堂上回答老师提问时，一名学生**站起来**（stood up）作答。eat up 吃光；wake up 醒来；grow up 长大，均不合课堂语境。官方答案：B。",
+          handout: { core: "课堂起立回答问题：stand up → 过去式 stood up（B）。", trap: "无。", vocab: ["stand—stood 站立"] }
+        },
+        {
+          id: "53",
+          stem: "53.",
+          options: [
+            { key: "A", text: "avoid" },
+            { key: "B", text: "make" },
+            { key: "C", text: "hide" },
+            { key: "D", text: "check" }
+          ],
+          answer: "A",
+          score: 1,
+          knowledgePoint: "动词辨析 · 常识逻辑搭配（avoid accidents）",
+          analysis: "汽车刹车的核心安全作用之一就是**避免**（avoid）交通事故（accidents）。make 制造、hide 隐藏、check 检查均与常识不符。官方答案：A。",
+          handout: { core: "高频动宾搭配：avoid accidents（避免事故，选 A）。", trap: "无。", vocab: ["avoid 避免", "accident 事故"] }
+        },
+        {
+          id: "54",
+          stem: "54.",
+          options: [
+            { key: "A", text: "wrong" },
+            { key: "B", text: "quick" },
+            { key: "C", text: "polite" },
+            { key: "D", text: "different" }
+          ],
+          answer: "D",
+          score: 1,
+          knowledgePoint: "形容词辨析 · 反义对照（similar ↔ different）",
+          analysis: "前句说其他所有学生都给出了**类似**的答案（similar answers），接着史密斯先生自己给出了一个**与众不同**的答案（a different answer），与下文“no one gave this answer”精准呼应！官方答案：D。",
+          handout: { core: "前句 similar answers ↔ 对比转折 different answer（D）。", trap: "无。", vocab: ["similar 相似的", "different 不同的"] }
+        },
+        {
+          id: "55",
+          stem: "55.",
+          options: [
+            { key: "A", text: "serve" },
+            { key: "B", text: "learn" },
+            { key: "C", text: "answer" },
+            { key: "D", text: "find" }
+          ],
+          answer: "C",
+          score: 1,
+          knowledgePoint: "动词辨析 · 上下文原词复现",
+          analysis: "前句“All of your answers are OK. However, I ____ it this way—The brakes...”（你们的答案都行，不过我是这样**回答**这个问题的），此处 it 指代 the question，填 answer 构成动词“回答”，与前句复现呼应。官方答案：C。",
+          handout: { core: "it = the question + 前句 answers → answer it this way（这样回答它，选 C）。", trap: "无。", vocab: ["serve 服务；端上"] }
+        },
+        {
+          id: "56",
+          stem: "56.",
+          options: [
+            { key: "A", text: "worried" },
+            { key: "B", text: "surprised" },
+            { key: "C", text: "pleased" },
+            { key: "D", text: "encouraged" }
+          ],
+          answer: "B",
+          score: 1,
+          knowledgePoint: "动词辨析 · 情感反差推理",
+          analysis: "常规认知里刹车是让人“减速/停车”的，老师却说“刹车帮助汽车跑得更快”，这个出人意料的观点让全班同学都大吃一惊（surprised everyone），紧接着下句“The class was quiet”正是震惊沉思的体现。官方答案：B。",
+          handout: { core: "刹车帮车开更快（反常识观点）+ 全班安静 → surprised everyone（令众人吃惊，选 B）。", trap: "无。", vocab: ["surprise v. 使惊讶", "pleased 高兴的"] }
+        },
+        {
+          id: "57",
+          stem: "57.",
+          options: [
+            { key: "A", text: "unless" },
+            { key: "B", text: "before" },
+            { key: "C", text: "although" },
+            { key: "D", text: "because" }
+          ],
+          answer: "D",
+          score: 1,
+          knowledgePoint: "连词辨析 · 因果关系（because）",
+          analysis: "“全班静悄悄的，**因为**（because）没有人给出过这个答案。”前果后因，逻辑严密，选 D。官方答案：D。",
+          handout: { core: "前果（全班安静）+ 后因（没人想到这个答案）→ because（D）。", trap: "无。", vocab: ["unless 除非", "although 尽管"] }
+        },
+        {
+          id: "58",
+          stem: "58.",
+          options: [
+            { key: "A", text: "put it off" },
+            { key: "B", text: "look it out" },
+            { key: "C", text: "think it over" },
+            { key: "D", text: "turn it down" }
+          ],
+          answer: "C",
+          score: 1,
+          knowledgePoint: "动词短语辨析 · think it over（仔细思考）",
+          analysis: "史密斯先生引导大家深入思考：“让我们**仔细想一想**（think it over），如果汽车没有刹车，我们敢开多快呢？”put off 推迟；turn down 调小/拒绝；look out 当心（不及物，不接 it）。唯有 C 项语法和语义双满分！官方答案：C。",
+          handout: { core: "引出深层反问前引导思考 → Let's think it over.（仔细想想，选 C）。", trap: "熟记高频动词+副词短语：put off 推迟，turn down 调低/拒绝，think over 仔细考虑（代词放中间）。", vocab: ["think over 仔细考虑", "put off 推迟", "turn down 拒绝；调小"] }
+        },
+        {
+          id: "59",
+          stem: "59.",
+          options: [
+            { key: "A", text: "clean" },
+            { key: "B", text: "drive" },
+            { key: "C", text: "repair" },
+            { key: "D", text: "push" }
+          ],
+          answer: "B",
+          score: 1,
+          knowledgePoint: "动词辨析 · 下文原词复现（drive it faster）",
+          analysis: "“如果汽车没有刹车，我们敢把它**开**（drive）多快？”紧接着下一句原词复现“to **drive** it faster”，直接秒选 B！官方答案：B。",
+          handout: { core: "下句直接原词复现 drive it faster → 选 B！", trap: "无。", vocab: ["repair 修理"] }
+        },
+        {
+          id: "60",
+          stem: "60.",
+          options: [
+            { key: "A", text: "luck" },
+            { key: "B", text: "time" },
+            { key: "C", text: "advice" },
+            { key: "D", text: "courage" }
+          ],
+          answer: "D",
+          score: 1,
+          knowledgePoint: "名词辨析 · 深层心理语义（courage）",
+          analysis: "没刹车时司机心里害怕不敢开快，正是因为车上有可靠的刹车，才给了我们敢于提速行驶的**勇气**（courage）。luck 运气、time 时间、advice 建议均无法解释“敢开快车”的心理保障，故选 D。官方答案：D。",
+          handout: { core: "有刹车才“敢”提速 → give us courage to drive it faster（赋予我们勇气，选 D）。", trap: "无。", vocab: ["courage n. 勇气"] }
+        },
+        {
+          id: "61",
+          stem: "61.",
+          options: [
+            { key: "A", text: "car" },
+            { key: "B", text: "life" },
+            { key: "C", text: "school" },
+            { key: "D", text: "dream" }
+          ],
+          answer: "B",
+          score: 1,
+          knowledgePoint: "名词辨析 · 由车喻人（原词复现 in life）",
+          analysis: "第三段由汽车类比到人生（Similarly），且段尾两度原词复现“the 'brakes' in **life**”、“look at **life**”，可见此处指“在我们的**生活/人生**（life）中也有许多这样的‘刹车’”。官方答案：B。",
+          handout: { core: "段尾两度原词复现 'brakes' in life / look at life → 选 B！", trap: "切勿误选 A（car），Similarly 标志着由车转入人生哲理类比。", vocab: ["similarly 同样地"] }
+        },
+        {
+          id: "62",
+          stem: "62.",
+          options: [
+            { key: "A", text: "stop" },
+            { key: "B", text: "meet" },
+            { key: "C", text: "work" },
+            { key: "D", text: "drive" }
+          ],
+          answer: "A",
+          score: 1,
+          knowledgePoint: "动词辨析 · 递进结构（stop or even step back）",
+          analysis: "前句刚说“which **stop** us”，空后紧接“or even step back”（甚至后退一步），even 表程度递进——先**停下来**（stop），甚至退一步，只为随后迈出更大的一步！官方答案：A。",
+          handout: { core: "前句 stop us + 递进结构 stop or even step back（停下甚至后退）→ 选 A。", trap: "无。", vocab: ["step back 退后一步"] }
+        },
+        {
+          id: "63",
+          stem: "63.",
+          options: [
+            { key: "A", text: "follow" },
+            { key: "B", text: "order" },
+            { key: "C", text: "help" },
+            { key: "D", text: "refuse" }
+          ],
+          answer: "C",
+          score: 1,
+          knowledgePoint: "动词辨析 · 固定结构（help sb. do sth.）",
+          analysis: "空后直接接省 to 不定式“us **move** forward faster”，四个动词中唯有 **help** 后可接宾语 + 动词原形（help sb. do sth.，order 需接 order sb. to do sth.），且句意“不是为了把我们往后推，而是为了**帮助**我们比以前更快前进”与前文呼应。官方答案：C。",
+          handout: { core: "语法语义双锁死：help us move forward（help sb. do sth.，选 C）！", trap: "order sb. to do 必须带 to，refuse 不接双宾结构，单凭省 to 的 move 即可一秒验证 C！", vocab: ["move forward 向前迈进", "refuse 拒绝"] }
+        },
+        {
+          id: "64",
+          stem: "64.",
+          options: [
+            { key: "A", text: "safely" },
+            { key: "B", text: "quietly" },
+            { key: "C", text: "freely" },
+            { key: "D", text: "wisely" }
+          ],
+          answer: "A",
+          score: 1,
+          knowledgePoint: "副词辨析 · 紧扣刹车安全主旨",
+          analysis: "有了刹车既能开得快，又能保障不发生事故（avoid accidents），从而“快速且**安全地**（quickly and safely）”抵达目的地！官方答案：A。",
+          handout: { core: "刹车 = 速度（quickly）+ 安全（safely）→ 选 A。", trap: "无。", vocab: ["safely 安全地", "wisely 明智地"] }
+        },
+        {
+          id: "65",
+          stem: "65.",
+          options: [
+            { key: "A", text: "silly" },
+            { key: "B", text: "strict" },
+            { key: "C", text: "same" },
+            { key: "D", text: "new" }
+          ],
+          answer: "D",
+          score: 1,
+          knowledgePoint: "形容词辨析 · 尾句主旨升华",
+          analysis: "学生原本只把刹车看作减速阻碍，听了史密斯先生的启发后学会感恩生活中的“刹车”，这则小故事给了学生们一种看待生活的**全新**方式（a new way to look at life）。官方答案：D。",
+          handout: { core: "打破常规思维、学会感恩挫折 → a new way to look at life（选 D）。", trap: "无。", vocab: ["be thankful for 感激……", "look at life 看待人生"] }
+        }
+      ]
+    },
+    {
+      id: "sec-grammar-fill",
+      title: "第三部分 语言运用 · 第三节 阅读填空（流感季健康防病与科学就医指南）",
+      subtitle: "共10小题，每小题1.5分，满分15分。在空白处填入1个适当的单词或括号内单词的正确形式。",
+      type: "fill",
+      passageTitle: "How to Stay Healthy in the Flu Season",
+      passage: [
+        "Health is the key to a happy life. But sometimes, we may (66) ______ (suffer) from colds and fevers in the flu season. These (67) ______ (ill) can make us feel terrible and even miss school or work, (68) ______ it's important to know how to stay healthy.",
+        "First, we should try to avoid (69) ______ (get) sick. We can do this by washing our hands often, (70) ______ (especial) before eating. Second, doing exercise every day also helps—like walking, running or playing sport. Third, eating healthy food, such as vegetables and fruit, is another good way. It makes our bodies strong. (71) ______ (four), sleep well. Teenagers need 8 to 10 hours of sleep every night. Poor sleep makes us tired and get sick (72) ______ (easy). If we do get sick, don't be (73) ______ a panic. Go to see a doctor first. The doctor may give us a check (74) ______ (find) out the problem. And then the doctor gives us the right medicine. Remember to take it as the doctor tells us. Most importantly, stay positive. A happy mind can help us get (75) ______ (good) and faster.",
+        "Let's all work hard to keep healthy!"
+      ],
+      translation: [
+        {
+          para: 0,
+          en: "Health is the key to a happy life. But sometimes, we may [[66|suffer]] from colds and fevers in the flu season.",
+          zh: "健康是幸福生活的钥匙。但有时，我们在流感季节可能会患上感冒和发烧。",
+          words: [
+            { w: "suffer from", pos: "phr.", zh: "遭受；患（某种病痛）" },
+            { w: "flu season", pos: "n.", zh: "流感季" }
+          ]
+        },
+        {
+          para: 0,
+          en: "These [[67|illnesses]] can make us feel terrible and even miss school or work, [[68|so]] it's important to know how to stay healthy.",
+          zh: "这些疾病会让我们感觉难受，甚至耽误上学或工作，因此懂得如何保持健康非常重要。",
+          words: [{ w: "illness", pos: "n.", zh: "疾病" }]
+        },
+        {
+          para: 1,
+          en: "First, we should try to avoid [[69|getting]] sick. We can do this by washing our hands often, [[70|especially]] before eating.",
+          zh: "首先，我们应尽量避免生病。我们可以通过勤洗手做到这一点，尤其是在饭前。",
+          words: [{ w: "especially", pos: "adv.", zh: "尤其；特别" }],
+          grammar: [{ g: "动名词·avoid doing", part: "avoid getting sick", note: "avoid 后须接动名词作宾语，get 双写 t 加 ing" }]
+        },
+        {
+          para: 1,
+          en: "Second, doing exercise every day also helps—like walking, running or playing sport.",
+          zh: "其次，每天锻炼也很有帮助——比如散步、跑步或做运动。"
+        },
+        {
+          para: 1,
+          en: "Third, eating healthy food, such as vegetables and fruit, is another good way. It makes our bodies strong.",
+          zh: "第三，吃蔬菜和水果等健康食物是另一个好办法，它能让我们的身体更强壮。"
+        },
+        {
+          para: 1,
+          en: "[[71|Fourth]], sleep well. Teenagers need 8 to 10 hours of sleep every night. Poor sleep makes us tired and get sick [[72|easily]].",
+          zh: "第四，睡好觉。青少年每晚需要8到10小时的睡眠。睡眠不好会让我们疲惫且容易生病。"
+        },
+        {
+          para: 1,
+          en: "If we do get sick, don't be [[73|in]] a panic. Go to see a doctor first.",
+          zh: "如果我们真的生病了，不要陷入恐慌。先去看医生。",
+          words: [{ w: "in a panic", pos: "phr.", zh: "陷入恐慌；惊慌失措" }]
+        },
+        {
+          para: 1,
+          en: "The doctor may give us a check [[74|to find]] out the problem. And then the doctor gives us the right medicine. Remember to take it as the doctor tells us.",
+          zh: "医生可能会给我们做检查以查明病因，随后开出对症药物。记得遵医嘱服药。",
+          grammar: [{ g: "不定式作目的状语", part: "give us a check to find out the problem", note: "动词不定式 to find out 表示“做检查的目的”" }]
+        },
+        {
+          para: 1,
+          en: "Most importantly, stay positive. A happy mind can help us get [[75|better]] and faster.",
+          zh: "最重要的是保持积极心态。愉悦的心境能帮我们更快好起来。",
+          words: [{ w: "positive", pos: "adj.", zh: "积极的；乐观的" }]
+        },
+        {
+          para: 2,
+          en: "Let's all work hard to keep healthy!",
+          zh: "让我们一起努力保持健康吧！"
+        }
+      ],
+      questions: [
+        {
+          id: "66",
+          stem: "But sometimes, we may ______ (suffer) from colds and fevers in the flu season.",
+          answer: "suffer",
+          accept: ["suffer"],
+          score: 1.5,
+          knowledgePoint: "情态动词用法 · may + 动词原形（suffer from）",
+          analysis: "情态动词 **may** 后须接动词原形，固定短语 suffer from 意为“遭受、患（病痛）”，故填原形 **suffer**。官方答案：suffer。",
+          handout: { core: "情态动词 may 后直接用动词原形：may suffer from。", trap: "切勿盲目加 s 或 ed，语法填空并非所有给词空都要变形！", vocab: ["suffer from 遭受……病痛", "flu season 流感季"] }
+        },
+        {
+          id: "67",
+          stem: "These ______ (ill) can make us feel terrible and even miss school or work...",
+          answer: "illnesses",
+          accept: ["illnesses"],
+          score: 1.5,
+          knowledgePoint: "词性转换与名词复数 · ill → illnesses",
+          analysis: "复数指示代词 **These**（指代前句的 colds and fevers）后须接可数名词复数；形容词 ill 的名词形式为 illness（疾病），以 s 结尾变复数加 es → **illnesses**。官方答案：illnesses。",
+          handout: { core: "These + 可数名词复数：ill(adj.) → illness(n.) → illnesses(pl.)。", trap: "两步变形切莫漏掉复数词尾 -es！", vocab: ["illness n. 疾病"] }
+        },
+        {
+          id: "68",
+          stem: "These illnesses can make us feel terrible and even miss school or work, ______ it's important to know how to stay healthy.",
+          answer: "so",
+          accept: ["so"],
+          score: 1.5,
+          knowledgePoint: "并列连词 · 前因后果（so）",
+          analysis: "无提示词空连接两个完整分句：前句讲“这些疾病让人难受甚至耽误学业或工作”（原因），后句讲“懂得如何保持健康很重要”（结果），中间为逗号连接，故填因果连词 **so**（所以）。官方答案：so。",
+          handout: { core: "无提示词连接两分句 + 前因后果 → 填 so。", trap: "无。", vocab: ["miss school 缺课；耽误上学"] }
+        },
+        {
+          id: "69",
+          stem: "First, we should try to avoid ______ (get) sick.",
+          answer: "getting",
+          accept: ["getting"],
+          score: 1.5,
+          knowledgePoint: "非谓语动词 · avoid doing sth.",
+          analysis: "动词 **avoid**（避免）后固定接动名词作宾语（avoid doing sth.），动词 get 属重读闭音节且末尾只有一个辅音字母 t，须双写 t 再加 -ing → **getting**。官方答案：getting。",
+          handout: { core: "avoid doing sth. → get 双写 t 加 ing = getting。", trap: "切忌漏双写 t（geting 为错拼）或误填 to get！", vocab: ["avoid doing sth. 避免做某事"] }
+        },
+        {
+          id: "70",
+          stem: "We can do this by washing our hands often, ______ (especial) before eating.",
+          answer: "especially",
+          accept: ["especially"],
+          score: 1.5,
+          knowledgePoint: "词性转换 · 形容词变副词（especial → especially）",
+          analysis: "此处修饰介词短语 before eating（在饭前）起强调作用，表示“尤其、特别”，须将形容词 especial 变为副词 **especially**。官方答案：especially。",
+          handout: { core: "especial + ly → especially（尤其，副词修饰介词短语 before eating）。", trap: "拼写注意末尾是双 l：e-s-p-e-c-i-a-l-l-y！", vocab: ["especially adv. 尤其；特别"] }
+        },
+        {
+          id: "71",
+          stem: "______ (four), sleep well.",
+          answer: "Fourth",
+          accept: ["Fourth", "Fourthly"],
+          score: 1.5,
+          knowledgePoint: "数词转换 · 序数词列举顺序与句首大写（First/Second/Third/Fourth）",
+          analysis: "呼应前文平行序列词 **First, ... Second, ... Third, ...**，此处引出第四条健康建议，须将基数词 four 变为序数词且句首首字母大写 → **Fourth**。官方答案：Fourth。",
+          handout: { core: "前文 First / Second / Third 平行呼应 + 句首大写 → Fourth！", trap: "千万不要忘记句首大写 F！", vocab: ["fourth 第四"] }
+        },
+        {
+          id: "72",
+          stem: "Poor sleep makes us tired and get sick ______ (easy).",
+          answer: "easily",
+          accept: ["easily"],
+          score: 1.5,
+          knowledgePoint: "词性转换 · 副词修饰动词短语（get sick easily）",
+          analysis: "修饰动词短语 get sick（生病），表示“容易地生病”，须将形容词 easy 改 y 为 i 加 -ly 变为副词 **easily**。官方答案：easily。",
+          handout: { core: "动词短语 get sick + 副词 easily（容易地）。", trap: "辅音+y 结尾形容词变副词须改 y 为 i 再加 ly：easy → easily！", vocab: ["easily adv. 容易地"] }
+        },
+        {
+          id: "73",
+          stem: "If we do get sick, don't be ______ a panic.",
+          answer: "in",
+          accept: ["in"],
+          score: 1.5,
+          knowledgePoint: "固定介词短语 · in a panic（陷入恐慌）",
+          analysis: "无提示词空，考查八下高频固定介词短语 **in a panic**（惊慌失措、陷入恐慌），句意为“如果真的生病了，不要惊慌”，故填介词 **in**。官方答案：in。",
+          handout: { core: "核心固定短语：in a panic（陷入恐慌；惊慌失措）。", trap: "熟记教材高频 in + a + n. 短语：in a panic / in a hurry / in a mess。", vocab: ["in a panic 惊慌失措；陷入恐慌"] }
+        },
+        {
+          id: "74",
+          stem: "The doctor may give us a check ______ (find) out the problem.",
+          answer: "to find",
+          accept: ["to find", "To find"],
+          score: 1.5,
+          knowledgePoint: "非谓语动词 · 动词不定式作目的状语",
+          analysis: "句中已有谓语 may give，此处说明“医生给我们做检查”的目的是“查明病因”，须用动词不定式作目的状语，故填 **to find**。（编者注：原官方参考答案因题号后自动首字母大写印刷为 `To find`，在原卷句中位置规范写法应为小写 `to find`，在线判分已兼容两者。）官方答案：to find（原答案页印作 To find）。",
+          handout: { core: "give us a check to find out the problem（不定式表目的：为了查明问题）。", trap: "切勿误填原形 find，因为主句已有谓语动词 may give；且句中首字母应小写。", vocab: ["find out 查明；弄清楚", "give sb. a check 给某人做检查"] }
+        },
+        {
+          id: "75",
+          stem: "A happy mind can help us get ______ (good) and faster.",
+          answer: "better",
+          accept: ["better"],
+          score: 1.5,
+          knowledgePoint: "形容词比较级 · 并列结构（better and faster）",
+          analysis: "连词 **and** 连接前后对称结构，空后为比较级 **faster**，且短语 get better 意为“（病后）好转、康复”，故须将 good 变为不规则比较级 **better**。官方答案：better。",
+          handout: { core: "and 平行信号 + faster（比较级）+ 固定表达 get better（康复好转）→ better！", trap: "good/well 的不规则比较级为 better，莫误写为 gooder 或 best。", vocab: ["get better 康复；好转", "stay positive 保持乐观积极"] }
+        }
+      ]
+    },
+    {
+      id: "sec-situation",
+      title: "第四部分 写作 · 第一节 情境运用（5幅1:1原卷超清看图写话）",
+      subtitle: "共5小题，每小题2分，满分10分。请根据所提供的图片情景，用一个完整的句子提问或应答。",
+      type: "fill",
+      questions: [
+        {
+          id: "76",
+          stem: "A: What is Eric up to?\nB: ____________________________________________.",
+          visual: "eng8b_zq_mid_26_q76",
+          answer: "He is doing calligraphy.",
+          accept: [
+            "He is doing calligraphy.",
+            "He's doing calligraphy.",
+            "Eric is doing calligraphy.",
+            "He is practicing calligraphy.",
+            "He's practicing calligraphy.",
+            "Eric is practicing calligraphy.",
+            "He is writing calligraphy.",
+            "He's writing calligraphy.",
+            "Eric is writing calligraphy."
+          ],
+          score: 2,
+          knowledgePoint: "情景运用 · 现在进行时与教材核心词（do calligraphy）",
+          analysis: "图中男孩 Eric 正伏案执毛笔练习书法（墙上挂有书法条幅）。问句“What is Eric up to?”意为“Eric 正在忙什么/做什么呢？”，时态为**现在进行时**，主语为男性第三人称单数 He / Eric，搭配新课标八下核心短语 **do calligraphy**（练书法），完整作答：He is doing calligraphy. 官方答案：He is doing calligraphy.",
+          handout: {
+            core: "What is Eric up to?（= What is Eric doing?）→ 现在进行时 He is doing calligraphy.。",
+            trap: "① 务必用现在进行时 be + doing；② 牢记高频拼写 calligraphy（c-a-l-l-i-g-r-a-p-h-y，双 l）！",
+            vocab: ["be up to 正在做；忙于", "do calligraphy 练书法"]
+          }
+        },
+        {
+          id: "77",
+          stem: "A: How did you hurt yourself?\nB: ____________________________________________.",
+          visual: "eng8b_zq_mid_26_q77",
+          answer: "I fell off my bike.",
+          accept: [
+            "I fell off my bike.",
+            "I fell off a bike.",
+            "I fell off the bike.",
+            "I fell off my bicycle.",
+            "I fell off a bicycle.",
+            "I fell down from my bike.",
+            "I fell down from a bike.",
+            "I fell down from the bike.",
+            "I fell down from my bicycle.",
+            "I hurt myself when I fell off my bike.",
+            "I hurt myself when I fell down from my bike.",
+            "I hurt myself when I fell off a bike.",
+            "I hurt myself when I fell off my bicycle.",
+            "I hurt myself by falling off my bike."
+          ],
+          score: 2,
+          knowledgePoint: "情景运用 · 一般过去时不规则动词（fall → fell off）",
+          analysis: "图中男孩摔倒在地，身旁翻倒着一辆自行车，表示“从自行车上摔下来”。问句“How **did** you hurt yourself?”为**一般过去时**，答句须以第一人称 I 作主语，谓语动词 fall 用不规则过去式 **fell**：I fell off/fell down from my bike. 或 I hurt myself when I fell off/fell down from my bike. 官方答案完全一致。",
+          handout: {
+            core: "How did you hurt yourself? → 一般过去时 I fell off / fell down from my bike.。",
+            trap: "高频易错：fall 的过去式是 fell（切勿误拼为 felt 或写成原形 fall）！",
+            vocab: ["fall off 从……摔下来", "fall down from 从……跌落", "hurt oneself 弄伤自己"]
+          }
+        },
+        {
+          id: "78",
+          stem: "A: What can Laura do if she has problems at home?\nB: ____________________________________________.",
+          visual: "eng8b_zq_mid_26_q78",
+          answer: "She can talk to her mother.",
+          accept: [
+            "She can talk to her mother.",
+            "She can talk to her mom.",
+            "She can talk to her mum.",
+            "She can talk with her mother.",
+            "She can talk with her mom.",
+            "She can communicate with her mother.",
+            "She can communicate with her mom.",
+            "She can communicate with her family.",
+            "She can have a face-to-face talk with her mom.",
+            "She can have a face-to-face talk with her mother.",
+            "She can talk to her mom face to face.",
+            "She can talk to her mother face to face.",
+            "She can talk with her mom face to face.",
+            "She can talk with her mother face to face.",
+            "Laura can talk to her mother.",
+            "Laura can talk to her mom.",
+            "Laura can communicate with her mother.",
+            "Laura can communicate with her family.",
+            "Laura can have a face-to-face talk with her mom.",
+            "Laura can talk to her mom face to face."
+          ],
+          score: 2,
+          knowledgePoint: "情景运用 · 情态动词 can 与沟通短语（talk to / communicate with / face to face）",
+          analysis: "图中女孩 Laura 与妈妈并排坐在沙发上面对面轻声交流。问句为“What **can** Laura do if she has problems at home?”，答句用 She/Laura + can + 动词原形完整回应：She can talk to her mother. / She can communicate with her family/mother. / She can have a face-to-face talk with her mom. / She can talk to her mom face to face. 官方答案完全一致。",
+          handout: {
+            core: "What can Laura do...? → She can talk to her mother. / She can communicate with her family/mother. / She can talk to her mom face to face.",
+            trap: "注意区分：作定语修饰名词用连字符 face-to-face（a face-to-face talk）；作状语修饰动词放句末不加连字符（talk to her mom face to face）！",
+            vocab: ["communicate with 与……沟通", "face-to-face adj. 面对面的", "face to face adv. 面对面地"]
+          }
+        },
+        {
+          id: "79",
+          stem: "A: I have a toothache. What should I do?\nB: ____________________________________________.",
+          visual: "eng8b_zq_mid_26_q79",
+          answer: "You should go to the dentist.",
+          accept: [
+            "You should go to the dentist.",
+            "You should go to a dentist.",
+            "You should see the dentist.",
+            "You should see a dentist.",
+            "You should see a dentist and get an X-ray.",
+            "You should see the dentist and get an X-ray.",
+            "You should go to a dentist and get an X-ray.",
+            "You should go to the dentist and get an X-ray.",
+            "You should go to see a dentist.",
+            "You should go to see the dentist."
+          ],
+          score: 2,
+          knowledgePoint: "情景运用 · 情态动词 should 提医疗建议（see a dentist）",
+          analysis: "图中孩子坐在牙科诊疗椅上看牙医（go to / see a/the dentist）。问句“I have a toothache. What should I do?”用第一人称求助，答语须转换为第二人称 **You should + 动词原形**：You should go to a/the dentist. 或 You should see a/the dentist and get an X-ray.（编者注：原官方参考答案第二句印刷误漏字母 d 印作 `an get an X-ray`，本卷已核实并规范修正为 `and get an X-ray`。）官方答案：You should go to a/the dentist. / You should see a/the dentist and get an X-ray.",
+          handout: {
+            core: "I have a toothache. What should I do? → You should go to/see a/the dentist (and get an X-ray).",
+            trap: "① 问句主语是 I，答句必须切换为 You；② 牙医拼写为 dentist，冠词 a/the 不可漏！",
+            vocab: ["have a toothache 牙痛", "see a dentist 看牙医", "get an X-ray 拍 X 光片"]
+          }
+        },
+        {
+          id: "80",
+          stem: "A: How big is the Sahara Desert?\nB: ____________________________________________.",
+          visual: "eng8b_zq_mid_26_q80",
+          answer: "It's about 9,000,000 square kilometres in size.",
+          accept: [
+            "It's about 9,000,000 square kilometres in size.",
+            "It's about 9,000,000 square kilometers in size.",
+            "It's 9,000,000 square kilometres in size.",
+            "It's 9,000,000 square kilometers in size.",
+            "It's about 9,000,000 square kilometres.",
+            "It's about 9,000,000 square kilometers.",
+            "It's 9,000,000 square kilometres.",
+            "It's 9,000,000 square kilometers.",
+            "It is about 9,000,000 square kilometres in size.",
+            "It is about 9,000,000 square kilometers in size.",
+            "It is 9,000,000 square kilometres in size.",
+            "It is 9,000,000 square kilometers in size.",
+            "It is about 9,000,000 square kilometres.",
+            "It is about 9,000,000 square kilometers.",
+            "It is 9,000,000 square kilometres.",
+            "It is 9,000,000 square kilometers.",
+            "It's about 9 million square kilometres in size.",
+            "It's about 9 million square kilometers in size.",
+            "It's 9 million square kilometres in size.",
+            "It's 9 million square kilometers in size.",
+            "It's about 9 million square kilometres.",
+            "It's about 9 million square kilometers.",
+            "It's 9 million square kilometres.",
+            "It's 9 million square kilometers.",
+            "It's about nine million square kilometres in size.",
+            "It's about nine million square kilometers in size.",
+            "It's nine million square kilometres in size.",
+            "It's nine million square kilometers in size.",
+            "It's about nine million square kilometres.",
+            "It's about nine million square kilometers.",
+            "It's nine million square kilometres.",
+            "It's nine million square kilometers.",
+            "It is about 9 million square kilometres in size.",
+            "It is about 9 million square kilometers in size.",
+            "It is about nine million square kilometres in size.",
+            "It is about nine million square kilometers in size.",
+            "It's about 9 million km² in size.",
+            "It's about 9,000,000 km² in size.",
+            "It's about 9 million km².",
+            "It's about 9,000,000 km².",
+            "It's 9 million km².",
+            "It's 9,000,000 km².",
+            "The Sahara Desert is about 9,000,000 square kilometres in size.",
+            "The Sahara Desert is about 9,000,000 square kilometers in size.",
+            "The Sahara Desert is about 9 million square kilometres in size.",
+            "The Sahara Desert is about 9 million square kilometers in size."
+          ],
+          score: 2,
+          knowledgePoint: "情景运用 · 面积表达与大数读法（9,000,000 = 9 million square kilometres）",
+          analysis: "图中为撒哈拉沙漠实景并标明数字 **9,000,000 平方公里**（即 9 million / nine million square kilometres）。回答“How big is the Sahara Desert?”标准句型为：**It's (about) nine/9 million (或 9,000,000) square kilometres/kilometers/km² (in size).** 官方答案：It's (about) nine/9 million square kilometres/km² (in size).",
+          handout: {
+            core: "面积标准表达：It's about 9 million / 9,000,000 square kilometres (in size).（英式 kilometres 与美式 kilometers 均认可）。",
+            trap: "① 9 million 中 million 前有具体数字时绝不加 s；② 单位 kilometre/kilometer 须用复数 kilometres/kilometers！",
+            vocab: ["Sahara Desert 撒哈拉沙漠", "square kilometre 平方公里", "in size 在面积/大小上"]
+          }
+        }
+      ]
+    },
+    {
+      id: "sec-writing",
+      title: "第四部分 写作 · 第二节 作文（“我为家乡代言”：推介章丘明水古城或朱家峪景区）",
+      subtitle: "满分25分 · 120词左右",
+      type: "writing",
+      score: 25,
+      visualId: "eng8b_zq_mid_26_writing",
+      passage: "我们的家乡章丘素有“小泉城”的美誉，风光秀美、人杰地灵，积淀着深厚的人文底蕴。为弘扬家乡文化，展现家乡魅力，学校特开展“我为家乡代言”主题活动。请你从明水古城与朱家峪景区中任选一处，为其撰写一篇推介文章，用生动的文字描绘景区特色、彰显独特魅力，助力暑假旅游季，吸引更多游客走进章丘、感受章丘之美。\n\n要求：\n1. 内容充实，突出景区亮点。\n2. 120 词左右。\n3. 文中不得出现真实姓名和学校名称。",
+      modelEssay: "**Welcome to Mingshui Ancient City**\n\nMy hometown Zhangqiu is widely known as the \"Little Spring City\". If you are planning a trip this summer vacation, Mingshui Ancient City is a must-visit place that will surely amaze you.\n\nFirst, the city is famous for its crystal-clear springs. Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days. Second, it is rich in history and culture. You can visit the former residence of Li Qingzhao, one of China's greatest female poets in the Song Dynasty, and experience her poetic world. What's more, you can take a peaceful boat ride along the stone streets, taste delicious local snacks, and watch wonderful lantern shows at night.\n\nCome and visit Mingshui Ancient City this summer! You are sure to have an unforgettable journey in Zhangqiu.",
+      translation: [
+        {
+          para: 0,
+          heading: true,
+          en: "Welcome to Mingshui Ancient City",
+          zh: "欢迎来到明水古城"
+        },
+        {
+          para: 1,
+          en: "My hometown Zhangqiu is widely known as the \"Little Spring City\".",
+          zh: "我的家乡章丘素有“小泉城”的美誉。",
+          words: [{ w: "be known as", pos: "phr.", zh: "作为……而闻名；素有……之称" }]
+        },
+        {
+          para: 1,
+          en: "If you are planning a trip this summer vacation, Mingshui Ancient City is a must-visit place that will surely amaze you.",
+          zh: "如果你正在计划这个暑假的旅行，明水古城是一处必游胜地，定会令你惊艳。",
+          words: [
+            { w: "must-visit", pos: "adj.", zh: "必去的；值得一看的" },
+            { w: "amaze", pos: "v.", zh: "使惊叹；使惊奇" }
+          ],
+          grammar: [{ g: "定语从句·that", part: "a must-visit place that will surely amaze you", note: "that 引导定语从句修饰 place，提升推介感染力" }]
+        },
+        {
+          para: 2,
+          en: "First, the city is famous for its crystal-clear springs.",
+          zh: "首先，这座古城以清澈见底的泉水闻名。",
+          words: [{ w: "crystal-clear", pos: "adj.", zh: "清澈透明的；晶莹剔透的" }]
+        },
+        {
+          para: 2,
+          en: "Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days.",
+          zh: "漫步在百脉泉与墨泉之畔，你可以聆听泉水欢快喷涌之声，即便在炎炎夏日也能倍感清凉。",
+          words: [{ w: "bubbling", pos: "adj.", zh: "冒泡的；喷涌的" }],
+          grammar: [{ g: "现在分词作状语", part: "Walking beside Baimai Spring and Moquan Spring", note: "现在分词短语作时间/伴随状语，使句子紧凑地道" }]
+        },
+        {
+          para: 2,
+          en: "Second, it is rich in history and culture. You can visit the former residence of Li Qingzhao, one of China's greatest female poets in the Song Dynasty, and experience her poetic world.",
+          zh: "其次，这里历史文化底蕴深厚。你可以探访中国宋代最伟大的女词人之一——李清照的故居，感受她的诗意世界。",
+          words: [
+            { w: "be rich in", pos: "phr.", zh: "富含；有着丰富的……" },
+            { w: "former residence", pos: "n.", zh: "故居" },
+            { w: "poetic", pos: "adj.", zh: "富有诗意的" }
+          ]
+        },
+        {
+          para: 2,
+          en: "What's more, you can take a peaceful boat ride along the stone streets, taste delicious local snacks, and watch wonderful lantern shows at night.",
+          zh: "此外，你还可以沿着青石街巷惬意乘船游览、品尝地道章丘美食，夜晚更能欣赏璀璨夺目的花灯秀。",
+          words: [
+            { w: "what's more", pos: "phr.", zh: "而且；此外" },
+            { w: "local snacks", pos: "n.", zh: "当地特色小吃" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Come and visit Mingshui Ancient City this summer! You are sure to have an unforgettable journey in Zhangqiu.",
+          zh: "今年夏天，欢迎走进明水古城！你在章丘定会收获一段难忘的旅程。",
+          words: [{ w: "unforgettable", pos: "adj.", zh: "令人难忘的" }]
+        }
+      ],
+      writingGuide: {
+        wordCount: "约 132 词（紧扣 120 词左右要求）",
+        task: {
+          genre: "家乡景点推介短文（旅游宣传文）",
+          audience: "暑假来章丘旅游的广大游客与读者",
+          person: "第一/第二人称结合（My hometown... / You can...）",
+          tense: "以一般现在时为主，结尾热情邀约可用祈使句/一般将来时",
+          wordLimit: "120 词左右，严禁出现真实姓名和学校名称",
+          points: [
+            "二选一明确锁定景区（切忌两处都写得蜻蜓点水）：明水古城（Mingshui Ancient City）或朱家峪景区（Zhujiayu Village）",
+            "完整覆盖所选景区思维导图全部提示词：明水古城须写清【泉水】、【李清照故居】并自主拓展【……】（如摇橹船、古街美食、夜间花灯/打铁花等）；朱家峪须写清【历史悠久的村落】、【石头房子等】并自主拓展【……】（如古石桥古道、民俗文化与宁静田园风光等）",
+            "呼应【助力暑假旅游季】背景，生动描绘感官体验并发出热情邀约"
+          ]
+        },
+        outline: [
+          { part: "第一段 · 总起点题", content: "引出“小泉城”章丘美誉，结合暑假出游季点明推介对象（明水古城 / 朱家峪）。" },
+          { part: "第二段 · 分层亮特色", content: "用 First / Second / What's more 三层展开：必含导图两大要点 + 1处生动拓展亮点（视觉/听觉/美食/体验）。" },
+          { part: "第三段 · 热情邀约", content: "用祈使句与祝愿句向游客发出暑假打卡章丘的诚挚邀请。" }
+        ],
+        keyVocab: [
+          { w: "be widely known as", zh: "广为人知地被称为……" },
+          { w: "a must-visit place", zh: "必游之地" },
+          { w: "crystal-clear springs", zh: "清澈见底的泉水" },
+          { w: "former residence", zh: "故居" },
+          { w: "stone houses and ancient bridges", zh: "石头房子与古桥（朱家峪适用）" },
+          { w: "an unforgettable journey", zh: "一段难忘的旅程" }
+        ],
+        keySentences: [
+          {
+            en: "My hometown Zhangqiu is widely known as the \"Little Spring City\".",
+            zh: "我的家乡章丘素有“小泉城”的美誉。",
+            pattern: "be widely known as...",
+            note: "完美翻译题干“素有‘小泉城’的美誉”，开篇即显功底。"
+          },
+          {
+            en: "Walking beside Baimai Spring and Moquan Spring, you can hear the joyful sound of bubbling water and feel cool even on hot summer days.",
+            zh: "漫步在百脉泉与墨泉之畔，你可以听见泉水欢快喷涌之声，即便炎夏也觉清凉。",
+            pattern: "Doing..., you can... even on hot summer days",
+            note: "融听觉与触觉于一体，巧妙呼应“暑假旅游季”避暑纳凉卖点！"
+          },
+          {
+            en: "If you choose Zhujiayu Village: Built over 600 years ago, Zhujiayu Village is famous for its well-kept stone houses, stone roads and quiet bridges, which make visitors feel like stepping back into ancient times.",
+            zh: "【选写朱家峪备用高分句】建于600多年前的朱家峪以保存完好的石头房子、石板路与古石桥闻名，令游客宛如穿越回古代。",
+            pattern: "Built over... years ago, ... is famous for..., which make visitors feel like doing...",
+            note: "若考场选写朱家峪，可直接套用此句覆盖“历史悠久的村落 + 石头房子等”双核心要点！"
+          }
+        ],
+        officialNote: "本篇范文严格按章丘区官方一档（21–25分）标准创作，正文约132词，覆盖明水古城思维导图全部提示（泉水、李清照故居及乘船/美食/花灯拓展），并巧妙融入“小泉城”美誉与暑假避暑旅游季元素。"
+      },
+      handout: {
+        title: "2026章丘八下期中“我为家乡代言”推介作文满分攻略与官方五档评分标准",
+        corePoints: [
+          "【审题二选一，写深不写杂】思维导图给出明水古城（泉水 / 李清照故居 / ……）与朱家峪景区（历史悠久的村落 / 石头房子等 / ……）两大章丘文化名片。考场务必**任选其一**写深写透，且省略号【……】处必须自行补充 1–2 个亮点（明水古城可补充摇橹船 boat ride、特色美食 local snacks、夜间花灯 lantern shows；朱家峪可补充古石路古桥 stone roads and bridges、传统民俗文化 traditional folk culture、远离喧嚣的静谧体验 get away from the busy city）。",
+          "【选写朱家峪景区 · 满分备用范文（约 125 词）】`Welcome to Zhujiayu Village! Located in Zhangqiu, the \"Little Spring City\", it is a peaceful wonderland for your summer holiday. With a history of over 600 years, Zhujiayu is known as the \"First Ancient Village in Qilu\". Almost everything here is made of stone—ancient stone houses, stone roads and stone bridges tell vivid stories of the past. What's more, you can explore traditional folk culture, enjoy fresh green mountains, and taste healthy farm food. Walking through this quiet village lets you forget city stress and feel the true beauty of history. Come and visit Zhujiayu Village this summer! You will surely fall in love with Zhangqiu.`",
+          "【章丘区官方评分标准（满分 25 分）】卷面书写潦草不工整以至影响交际，可酌情扣 1–2 分；拼写错误每个扣 1 分（同样错误不重复计算）。书面表达分为五个等级：① 一档（21–25 分）：覆盖所有要点，能正确表达个人观点，语句通顺、语言丰富、书写工整，语法错误 3 处内，字数符合要求；② 二档（16–20 分）：基本覆盖要点，语句通顺、语言丰富、书写工整，语法错误 4–6 处，字数符合要求；③ 三档（11–15 分）：基本覆盖要点，语句尚通顺、书写较工整，语法错误较多，字数基本符合；④ 四档（6–10 分）：要点不全，语句不够通顺，语法错误较多，字数不足；⑤ 五档（5 分以下）：明显遗漏要点或写无关内容，错误较多影响理解。"
+        ],
+        vocabulary: [
+          "be widely known as 素有……美誉 / 被称为……",
+          "must-visit place 必游胜地",
+          "crystal-clear springs 清澈的泉水",
+          "the former residence of Li Qingzhao 李清照故居",
+          "with a history of over 600 years 拥有600多年历史",
+          "be made of stone 由石头建成",
+          "traditional folk culture 传统民俗文化",
+          "an unforgettable journey 一次难忘的旅程"
+        ],
+        tips: "审清字数要求为 120 词左右（控制 115–145 词为黄金区间），通篇切忌夹杂真实姓名与学校名称；多用 First / Second / What's more 分层串联，并融入 1–2 个定语从句或分词状语句，轻松稳拿 23–25 分一档高分！"
+      }
+    }
+  ]
+});
