@@ -4419,5 +4419,129 @@
         "district":  "历下区",
         "title":  "2026年11月济南市历下区九年级（上）期中语文真题卷（2026-2027学年）",
         "file":  "papers/jn-9-cn-a-lixia-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-chem-b-gaoxin-ym1-2026",
+        "sourceUrls":  [
+                           "https://v.douyin.com/BTIVb7aJG94/",
+                           "https://www.douyin.com/note/7642376898097564937"
+                       ],
+        "subject":  "化学",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  318,
+        "district":  "高新区",
+        "title":  "2026年4月济南市高新区九年级中考一模化学真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-chem-b-gaoxin-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-gaoxin-ym1-2026",
+        "sourceUrls":  [
+                           "https://v.douyin.com/74v7jh-b9f8/",
+                           "https://www.douyin.com/note/7630312250667166939"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  319,
+        "district":  "高新区",
+        "title":  "2026年4月济南市高新区九年级中考一模语文真题卷（含官方参考答案）",
+        "file":  "papers/jn-9-cn-b-gaoxin-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-shizhong-ym1-2026",
+        "sourceUrls":  [
+                           "https://v.douyin.com/R3yIKSO-BfQ/",
+                           "https://www.douyin.com/note/7626742142631092411"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  320,
+        "district":  "市中区",
+        "title":  "2026年4月济南市市中区九年级中考一模语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-b-shizhong-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-tianqiao-ym1-2026",
+        "sourceUrls":  [
+                           "https://v.douyin.com/R3yIKSO-BfQ/",
+                           "https://www.douyin.com/note/7626742142631092411"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  321,
+        "district":  "天桥区",
+        "title":  "2026年4月济南市天桥区九年级中考一模语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-b-tianqiao-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-licheng-ym1-2026",
+        "sourceUrls":  [
+                           "https://v.douyin.com/R3yIKSO-BfQ/",
+                           "https://www.douyin.com/note/7626742142631092411"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  322,
+        "district":  "历城区",
+        "title":  "2026年4月济南市历城区九年级中考一模语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-b-licheng-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-zhangqiu-ym1-2026",
+        "sourceUrls":  [
+                           "https://v.douyin.com/R3yIKSO-BfQ/",
+                           "https://www.douyin.com/note/7626742142631092411"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  323,
+        "district":  "章丘区",
+        "title":  "2026年4月济南市章丘区九年级中考一模语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-b-zhangqiu-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-changqing-ym1-2026",
+        "sourceUrls":  [
+                           "https://v.douyin.com/POavfEAV7iQ/",
+                           "https://www.douyin.com/note/7628858095100323705"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  324,
+        "district":  "长清区",
+        "title":  "2026年4月济南市长清区九年级中考一模语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-b-changqing-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-a-lixia-fin-2026",
+        "sourceUrls":  [
+                           "user_upload_pdf: media_1797852847525_de034bc8.pdf"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "user_upload_pdf",
+        "grade":  "九年级",
+        "index":  325,
+        "district":  "历下区",
+        "title":  "2026年1月济南市历下区九年级（上）期末语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-a-lixia-fin-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-a-huaiyin-fin-2026",
+        "sourceUrls":  [
+                           "user_upload_pdf: media_1797852953263_7ea40004.pdf"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "user_upload_pdf",
+        "grade":  "九年级",
+        "index":  326,
+        "district":  "槐荫区",
+        "title":  "2026年1月济南市槐荫区九年级（上）期末语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-a-huaiyin-fin-2026.js"
     }
 ]

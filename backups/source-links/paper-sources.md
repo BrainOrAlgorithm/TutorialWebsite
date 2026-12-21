@@ -316,3 +316,19 @@
 | 309 | `jn-9-phy-b-changqing-ym1-2026` | 物理 | 九年级 | 长清区 | 2026年4月济南市长清区九年级物理一模真题卷（2025-2026学年） | https://v.douyin.com/8StuhbeZupw/ (https://www.douyin.com/note/7626997525601521897) |
 | 310 | `jn-9-zhongkao-cn-2026` | 语文 | 九年级 | 济南市统考 | 2026年济南市中考语文官方真题（含参考答案、逐题精析与60分高分范文） | 用户上传原生Word 2026年山东济南市中考语文试题 原卷+解析版.docx (https://www.xiaohongshu.com/file/7690765438973496130) |
 | 311 | `jn-8-cn-b-changqing-fin-2026` | 语文 | 八年级 | 长清区 | 2026年6月济南市长清区八年级（下）期末语文真题卷（2025-2026学年） | https://v.douyin.com/AWhasuRo4lE/ (https://www.douyin.com/note/7657418606602505498) |
+
+| 312 | `jn-8-phy-b-changqing-fin-2025` | 2025年6月济南市长清区八年级（下）期末物理真题卷（2024-2025学年） | 物理 | 长清区 | https://v.douyin.com/KLrCYH8WoGo/ |
+| 313 | `jn-9-phy-a-licheng-mid-2025` | 2025年11月济南市历城区九年级（上）期中物理真题卷（2025-2026学年） | 物理 | 历城区 | https://v.douyin.com/DbrfKv5lV9E/ |
+| 314 | `jn-8-phy-a-huaiyin-mid-2025` | 2025年11月济南市槐荫区八年级（上）期中物理真题卷（2025-2026学年） | 物理 | 槐荫区 | https://v.douyin.com/XiXtHt1zPdw/ |
+| 315 | `jn-8-phy-a-licheng-mid-2025` | 2025年11月济南市历城区八年级（上）期中物理真题卷（2025-2026学年） | 物理 | 历城区 | https://v.douyin.com/UYfaOiYTEC0/ |
+| 316 | `jn-8-phy-a-zhangqiu-mid-2025` | 2025年11月济南市章丘区八年级（上）期中物理真题卷（2025-2026学年） | 物理 | 章丘区 | https://v.douyin.com/LKgjRAPMAIw/ |
+| 317 | `jn-9-cn-a-lixia-mid-2026` | 2026年11月济南市历下区九年级（上）期中语文真题卷（2026-2027学年） | 语文 | 历下区 | user_upload_pdf: media_1797852389078_78a03826.pdf |
+| 318 | `jn-9-chem-b-gaoxin-ym1-2026` | 2026年4月济南市高新区九年级中考一模化学真题卷（2025-2026学年） | 化学 | 高新区 | https://v.douyin.com/BTIVb7aJG94/ |
+| 319 | `jn-9-cn-b-gaoxin-ym1-2026` | 2026年4月济南市高新区九年级中考一模语文真题卷（含官方参考答案） | 语文 | 高新区 | https://v.douyin.com/74v7jh-b9f8/ |
+| 320 | `jn-9-cn-b-shizhong-ym1-2026` | 2026年4月济南市市中区九年级中考一模语文真题卷（2025-2026学年） | 语文 | 市中区 | https://v.douyin.com/R3yIKSO-BfQ/ |
+| 321 | `jn-9-cn-b-tianqiao-ym1-2026` | 2026年4月济南市天桥区九年级中考一模语文真题卷（2025-2026学年） | 语文 | 天桥区 | https://v.douyin.com/R3yIKSO-BfQ/ |
+| 322 | `jn-9-cn-b-licheng-ym1-2026` | 2026年4月济南市历城区九年级中考一模语文真题卷（2025-2026学年） | 语文 | 历城区 | https://v.douyin.com/R3yIKSO-BfQ/ |
+| 323 | `jn-9-cn-b-zhangqiu-ym1-2026` | 2026年4月济南市章丘区九年级中考一模语文真题卷（2025-2026学年） | 语文 | 章丘区 | https://v.douyin.com/R3yIKSO-BfQ/ |
+| 324 | `jn-9-cn-b-changqing-ym1-2026` | 2026年4月济南市长清区九年级中考一模语文真题卷（2025-2026学年） | 语文 | 长清区 | https://v.douyin.com/POavfEAV7iQ/ |
+| 325 | `jn-9-cn-a-lixia-fin-2026` | 2026年1月济南市历下区九年级（上）期末语文真题卷（2025-2026学年） | 语文 | 历下区 | user_upload_pdf: media_1797852847525_de034bc8.pdf |
+| 326 | `jn-9-cn-a-huaiyin-fin-2026` | 2026年1月济南市槐荫区九年级（上）期末语文真题卷（2025-2026学年） | 语文 | 槐荫区 | user_upload_pdf: media_1797852953263_7ea40004.pdf |

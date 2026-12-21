@@ -618,3 +618,12 @@
   - 排重——26.6 天桥八下期末物理（与库内 jn-8-phy-b-tianqiao-fin-2026 重复）：https://www.xiaohongshu.com/discovery/item/6a4b94d70000000006021bd7
   - 排重——25-26 高新八上第二次月考物理（与库内 jn-8-phy-a-gaoxin-mon2-2025 重复）：https://www.xiaohongshu.com/discovery/item/6af57466000000001b01c1b8
   - 年份未印暂缓——长清八上期末物理（卷头无学年，题干神舟十五号2022.11，疑似2023.1旧卷暂不入库）：https://v.douyin.com/xLol_tz9JMk/ (https://www.douyin.com/note/7591866069058206824)
+
+
+### 2026-12-21 Batch 15 & Chinese Batch 2 Uploads / Links
+- [UPLOADED_PDF -> #317 WIRED] 2026.11 历下九上期中语文 (`media_1797852389078_78a03826.pdf`)
+- [UPLOADED_PDF -> #325 AUTHORING] 2026.1 历下九上期末语文 (`media_1797852847525_de034bc8.pdf`, 7p)
+- [UPLOADED_PDF -> #326 AUTHORING] 2026.1 槐荫九上期末语文 (`media_1797852953263_7ea40004.pdf`, 9p)
+- [DOUYIN D11-D14 CAPTURED -> #318-#324 AUTHORING] `BTIVb7aJG94` (2026高新一模化学), `74v7jh-b9f8` (2026高新一模语文+答案), `R3yIKSO-BfQ` (2026市中/天桥/历城/章丘一模语文 4套), `POavfEAV7iQ` (2026长清一模语文)
+- [XHS QUEUED CN16-CN25] `6af1be90`, `6ae88803`, `6af47406`, `69159bc8`, `6af1a28d`, `6afaf476`, `6b223af2`, `65c23339`, `65c59e47`, `69619af9`
+- [XHS QUEUED CN26-CN27] `6a186379` (2026 钢城区一模语文), `6a002f47` (2026 莱芜区二模语文)
