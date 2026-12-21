@@ -638,3 +638,15 @@
 - [XHS -> #333 WIRED] `6a0eb583` 2026.5 天桥区二模语文（含官方答案）
 - [XHS -> #334 WIRED] `69ffdbed` 2026.5 高新区二模语文（含官方答案）
 - [XHS -> #335 WIRED] `6a140e34` 2026.5 章丘区二模语文
+
+- [Batch 18 #336] `jn-9-cn-b-changqing-ym2-2026` | https://www.xiaohongshu.com/discovery/item/6a1c2a340000000035023af2
+- [Batch 18 #337] `jn-9-cn-b-gangcheng-ym1-2026` | https://www.xiaohongshu.com/discovery/item/6a1863790000000007013ee3
+- [Batch 18 #338] `jn-9-cn-b-laiwu-ym2-2026` | https://www.xiaohongshu.com/discovery/item/6a002f470000000038023b1a
+- [Batch 18 #339] `jn-9-cn-b-licheng-ym2-2025` | https://www.xiaohongshu.com/discovery/item/682b0274000000000f0311e8
+- [Batch 18 #340] `jn-9-cn-a-shizhong-mid-2026` | https://www.xiaohongshu.com/discovery/item/6af1be90000000003402885d
+- [Batch 18 #341] `jn-9-cn-a-huaiyin-mid-2026` | https://www.xiaohongshu.com/discovery/item/6ae88803000000002c02bb33
+- [Batch 18 #342] `jn-9-cn-a-licheng-mid-2026` | https://www.xiaohongshu.com/discovery/item/6af47406000000002a018d25
+- [Batch 18 #343] `jn-9-cn-a-tianqiao-mid-2025` | https://www.xiaohongshu.com/discovery/item/69159bc80000000007003048
+- [Batch 18 #344] `jn-9-cn-a-gaoxin-mid-2026` | https://www.xiaohongshu.com/discovery/item/6af1a28d0000000036019005
+- [Batch 18 #345] `jn-9-cn-a-changqing-mid-2026` | https://www.xiaohongshu.com/discovery/item/6afaf476000000002c00d636
+- [Rejected Non-Jinan CN25] Chengdu Gaoxin A/B paper (100+50pts) | https://www.xiaohongshu.com/discovery/item/69619af90000000022022f21

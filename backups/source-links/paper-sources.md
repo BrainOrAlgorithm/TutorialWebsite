@@ -341,3 +341,17 @@
 | 333 | `jn-9-cn-b-tianqiao-ym2-2026` | 2026年5月济南市天桥区九年级中考二模语文真题卷（含官方参考答案） | 语文 | 天桥区 | https://www.xiaohongshu.com/discovery/item/6a0eb5830000000035024eb8 |
 | 334 | `jn-9-cn-b-gaoxin-ym2-2026` | 2026年5月济南市高新区九年级中考二模语文真题卷（含官方参考答案） | 语文 | 高新区 | https://www.xiaohongshu.com/discovery/item/69ffdbed000000003502a3f1 |
 | 335 | `jn-9-cn-b-zhangqiu-ym2-2026` | 2026年5月济南市章丘区九年级中考二模语文真题卷（2025-2026学年） | 语文 | 章丘区 | https://www.xiaohongshu.com/discovery/item/6a140e340000000006030d0f |
+
+### Batch 18（#336–#345：长清/莱芜/历城二模 + 钢城区破零首套 + 6套九上期中语文大满贯）
+| # | 试卷 ID | 标题 | 来源类型 | 来源链接 |
+|---|---|---|---|---|
+| 336 | `jn-9-cn-b-changqing-ym2-2026` | 2026年5月济南市长清区九年级中考二模语文真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6a1c2a340000000035023af2 |
+| 337 | `jn-9-cn-b-gangcheng-ym1-2026` | 2026年4月济南市钢城区九年级中考一模语文真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6a1863790000000007013ee3 |
+| 338 | `jn-9-cn-b-laiwu-ym2-2026` | 2026年5月济南市莱芜区九年级中考二模语文真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6a002f470000000038023b1a |
+| 339 | `jn-9-cn-b-licheng-ym2-2025` | 2025年5月济南市历城区九年级中考二模语文真题卷（2024-2025学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/682b0274000000000f0311e8 |
+| 340 | `jn-9-cn-a-shizhong-mid-2026` | 2026年11月济南市市中区九年级上学期期中语文真题卷（2026-2027学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6af1be90000000003402885d |
+| 341 | `jn-9-cn-a-huaiyin-mid-2026` | 2026年11月济南市槐荫区九年级上学期期中语文真题卷（2026-2027学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6ae88803000000002c02bb33 |
+| 342 | `jn-9-cn-a-licheng-mid-2026` | 2026年11月济南市历城区九年级上学期期中语文真题卷（2026-2027学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6af47406000000002a018d25 |
+| 343 | `jn-9-cn-a-tianqiao-mid-2025` | 2025年11月济南市天桥区九年级上学期期中语文真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/69159bc80000000007003048 |
+| 344 | `jn-9-cn-a-gaoxin-mid-2026` | 2026年11月济南市高新区九年级上学期期中语文真题卷（2026-2027学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6af1a28d0000000036019005 |
+| 345 | `jn-9-cn-a-changqing-mid-2026` | 2026年11月济南市长清区九年级上学期期中语文真题卷（2026-2027学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6afaf476000000002c00d636 |
