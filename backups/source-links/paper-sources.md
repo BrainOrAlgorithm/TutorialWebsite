@@ -332,3 +332,12 @@
 | 324 | `jn-9-cn-b-changqing-ym1-2026` | 2026年4月济南市长清区九年级中考一模语文真题卷（2025-2026学年） | 语文 | 长清区 | https://v.douyin.com/POavfEAV7iQ/ |
 | 325 | `jn-9-cn-a-lixia-fin-2026` | 2026年1月济南市历下区九年级（上）期末语文真题卷（2025-2026学年） | 语文 | 历下区 | user_upload_pdf: media_1797852847525_de034bc8.pdf |
 | 326 | `jn-9-cn-a-huaiyin-fin-2026` | 2026年1月济南市槐荫区九年级（上）期末语文真题卷（2025-2026学年） | 语文 | 槐荫区 | user_upload_pdf: media_1797852953263_7ea40004.pdf |
+| 327 | `jn-9-zhongkao-cn-2025` | 2025年济南市中考语文官方真题（含参考答案、逐题精析与60分高分范文） | 语文 | 济南市统考 | https://www.xiaohongshu.com/discovery/item/69be3d700000000023022370 |
+| 328 | `jn-9-zhongkao-cn-2024` | 2024年济南市中考语文官方真题（含参考答案、逐题精析与60分高分范文） | 语文 | 济南市统考 | https://www.xiaohongshu.com/discovery/item/670b9653000000001600d737 |
+| 329 | `jn-9-cn-b-lixia-ym1-2026` | 2026年4月济南市历下区九年级中考一模语文真题卷（含官方参考答案） | 语文 | 历下区 | https://www.xiaohongshu.com/discovery/item/69cb7617000000001f000e0d |
+| 330 | `jn-9-cn-b-huaiyin-ym1-2026` | 2026年4月济南市槐荫区九年级中考一模语文真题卷（含官方参考答案） | 语文 | 槐荫区 | https://www.xiaohongshu.com/discovery/item/69fc87e60000000036003e91 |
+| 331 | `jn-9-cn-b-shizhong-ym2-2026` | 2026年5月济南市市中区九年级中考二模语文真题卷（2025-2026学年） | 语文 | 市中区 | https://www.xiaohongshu.com/discovery/item/6a0c778b0000000007024609 |
+| 332 | `jn-9-cn-b-huaiyin-ym2-2026` | 2026年5月济南市槐荫区九年级中考二模语文真题卷（含官方参考答案） | 语文 | 槐荫区 | https://www.xiaohongshu.com/discovery/item/6a14085d000000000702bbea |
+| 333 | `jn-9-cn-b-tianqiao-ym2-2026` | 2026年5月济南市天桥区九年级中考二模语文真题卷（含官方参考答案） | 语文 | 天桥区 | https://www.xiaohongshu.com/discovery/item/6a0eb5830000000035024eb8 |
+| 334 | `jn-9-cn-b-gaoxin-ym2-2026` | 2026年5月济南市高新区九年级中考二模语文真题卷（含官方参考答案） | 语文 | 高新区 | https://www.xiaohongshu.com/discovery/item/69ffdbed000000003502a3f1 |
+| 335 | `jn-9-cn-b-zhangqiu-ym2-2026` | 2026年5月济南市章丘区九年级中考二模语文真题卷（2025-2026学年） | 语文 | 章丘区 | https://www.xiaohongshu.com/discovery/item/6a140e340000000006030d0f |

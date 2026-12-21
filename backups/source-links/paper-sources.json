@@ -4543,5 +4543,122 @@
         "district":  "槐荫区",
         "title":  "2026年1月济南市槐荫区九年级（上）期末语文真题卷（2025-2026学年）",
         "file":  "papers/jn-9-cn-a-huaiyin-fin-2026.js"
+    },
+    {
+        "id":  "jn-9-zhongkao-cn-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69be3d700000000023022370"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  327,
+        "district":  "济南市统考",
+        "title":  "2025年济南市中考语文官方真题（含参考答案、逐题精析与60分高分范文）",
+        "file":  "papers/jn-9-zhongkao-cn-2025.js"
+    },
+    {
+        "id":  "jn-9-zhongkao-cn-2024",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/670b9653000000001600d737"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  328,
+        "district":  "济南市统考",
+        "title":  "2024年济南市中考语文官方真题（含参考答案、逐题精析与60分高分范文）",
+        "file":  "papers/jn-9-zhongkao-cn-2024.js"
+    },
+    {
+        "id":  "jn-9-cn-b-lixia-ym1-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69cb7617000000001f000e0d"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  329,
+        "district":  "历下区",
+        "title":  "2026年4月济南市历下区九年级中考一模语文真题卷（含官方参考答案）",
+        "file":  "papers/jn-9-cn-b-lixia-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-huaiyin-ym1-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69fc87e60000000036003e91"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  330,
+        "district":  "槐荫区",
+        "title":  "2026年4月济南市槐荫区九年级中考一模语文真题卷（含官方参考答案）",
+        "file":  "papers/jn-9-cn-b-huaiyin-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-shizhong-ym2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0c778b0000000007024609"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  331,
+        "district":  "市中区",
+        "title":  "2026年5月济南市市中区九年级中考二模语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-b-shizhong-ym2-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-huaiyin-ym2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a14085d000000000702bbea"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  332,
+        "district":  "槐荫区",
+        "title":  "2026年5月济南市槐荫区九年级中考二模语文真题卷（含官方参考答案）",
+        "file":  "papers/jn-9-cn-b-huaiyin-ym2-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-tianqiao-ym2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0eb5830000000035024eb8"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  333,
+        "district":  "天桥区",
+        "title":  "2026年5月济南市天桥区九年级中考二模语文真题卷（含官方参考答案）",
+        "file":  "papers/jn-9-cn-b-tianqiao-ym2-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-gaoxin-ym2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69ffdbed000000003502a3f1"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  334,
+        "district":  "高新区",
+        "title":  "2026年5月济南市高新区九年级中考二模语文真题卷（含官方参考答案）",
+        "file":  "papers/jn-9-cn-b-gaoxin-ym2-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-b-zhangqiu-ym2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a140e340000000006030d0f"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  335,
+        "district":  "章丘区",
+        "title":  "2026年5月济南市章丘区九年级中考二模语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-b-zhangqiu-ym2-2026.js"
     }
 ]
