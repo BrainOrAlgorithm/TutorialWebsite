@@ -598,3 +598,7 @@
   - 排重——2025.11 历城八上期中数学（与 jn-8-math-a-licheng-mid-2025 重复）：https://www.xiaohongshu.com/discovery/item/6ae0b69f000000003501990b
   - 排重——2026.11 高新七上期中英语（与 jn-7-eng-a-gaoxin-mid-2026 重复）：https://www.xiaohongshu.com/discovery/item/6aeb0f5f00000000030047e0
   - 排重——2026.11 历城八上期中数学（复发链接，与 jn-8-math-a-licheng-mid-2026 重复）：https://www.xiaohongshu.com/discovery/item/6af650fd000000002b029b3e
+### Batch 12 长清区首套英语真题上线 + 全站突破 5,000 幅超清配图大关（#305）
+- **#305 2025.11 长清区九上期中英语（长清区首套英语真题！精准纠偏博主标题“2026.11”为印刷卷头 2025-2026 学年；4K纯白原卷，61题120分笔试+14幅超清插图，突破全站 5,011 幅配图）**：https://v.douyin.com/k4Z0AawKyrg/ (https://www.douyin.com/note/7699001400373628196)
+- **排重归档（未入库）**：
+  - 2026.5 长清区九年级二模数学（与库内 jn-9-math-b-changqing-ym2-2026 完全重复）：https://www.xiaohongshu.com/discovery/item/6a1e7c97000000003601f86f

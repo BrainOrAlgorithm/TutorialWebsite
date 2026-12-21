@@ -6468,4 +6468,23 @@
   setImg('math8a_sz_mid_25_q23',     'assets/exams/math8a-sz-mid-2025/q23.png',     '第23题图：甲、乙两种水果销售额 y(元) 与销售量 x(kg) 的函数关系图象（A(30,750)、交点 B、120kg 处 2100/2400 元）', 285);
   setImg('math8a_sz_mid_25_q25',     'assets/exams/math8a-sz-mid-2025/q25.png',     '第25题图1与图2：直线 l₁ 与 l₂: y=(1/2)x 交于点 C，图2 含线段 OC 上动点 P 及 PQ∥y轴、QM⊥y轴', 660);
   setImg('math8a_sz_mid_25_q25_ans', 'assets/exams/math8a-sz-mid-2025/q25_ans.png', '第25题参考图解：左图(2)铅垂高割补法求四边形 PCQM 面积得 P(4/3, 2/3)；右图(3)构全等求 ∠EBC+∠AOC=45° 双解 E₁(12/5, 6/5) 与 E₂(6, 3)', 680);
+
+  // =========================================================================
+  // Paper #305: 2025年11月济南市长清区九年级上学期期中英语真题（2025-2026学年）
+  // 14幅原生4K纯白底1:1超清精裁图（阅读A冬令营海报、第7题AI图标选项A-D、第19题篇章结构图选项A-D、情景运用Q56-Q60五图） (eng9a-cq-mid-2025)
+  // =========================================================================
+  setImg('eng9a_cq_mid_25_read_a', 'assets/exams/eng9a-cq-mid-2025/read_a.png', '阅读理解A篇：Chinese Language & Culture Winter Camp 招生海报与费用优惠表', 540);
+  setImg('eng9a_cq_mid_25_q7_a',   'assets/exams/eng9a-cq-mid-2025/q7_a.png',   '第7题选项A：豆包图标', 120);
+  setImg('eng9a_cq_mid_25_q7_b',   'assets/exams/eng9a-cq-mid-2025/q7_b.png',   '第7题选项B：Lr 图标', 120);
+  setImg('eng9a_cq_mid_25_q7_c',   'assets/exams/eng9a-cq-mid-2025/q7_c.png',   '第7题选项C：DeepSeek 图标', 120);
+  setImg('eng9a_cq_mid_25_q7_d',   'assets/exams/eng9a-cq-mid-2025/q7_d.png',   '第7题选项D：微信图标', 120);
+  setImg('eng9a_cq_mid_25_q19_a',  'assets/exams/eng9a-cq-mid-2025/q19_a.png',  '第19题选项A篇章结构图：①→②③④→⑤', 145);
+  setImg('eng9a_cq_mid_25_q19_b',  'assets/exams/eng9a-cq-mid-2025/q19_b.png',  '第19题选项B篇章结构图：①→②→④ / ③→⑤', 145);
+  setImg('eng9a_cq_mid_25_q19_c',  'assets/exams/eng9a-cq-mid-2025/q19_c.png',  '第19题选项C篇章结构图：①→②③→④→⑤', 145);
+  setImg('eng9a_cq_mid_25_q19_d',  'assets/exams/eng9a-cq-mid-2025/q19_d.png',  '第19题选项D篇章结构图：①→②→③④→⑤', 145);
+  setImg('eng9a_cq_mid_25_q56',    'assets/exams/eng9a-cq-mid-2025/q56.png',    '第56题情景运用图：做饭/烹饪（cooking）', 235);
+  setImg('eng9a_cq_mid_25_q57',    'assets/exams/eng9a-cq-mid-2025/q57.png',    '第57题情景运用图：春节贴春联（put up couplets）', 235);
+  setImg('eng9a_cq_mid_25_q58',    'assets/exams/eng9a-cq-mid-2025/q58.png',    '第58题情景运用图：山东省博物馆（Shandong Museum）', 235);
+  setImg('eng9a_cq_mid_25_q59',    'assets/exams/eng9a-cq-mid-2025/q59.png',    '第59题情景运用图：放风筝（fly a kite）', 235);
+  setImg('eng9a_cq_mid_25_q60',    'assets/exams/eng9a-cq-mid-2025/q60.png',    '第60题情景运用图：2025济南马拉松（2025 Jinan Marathon）', 235);
 })();

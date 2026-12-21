@@ -309,3 +309,4 @@
 | 302 | `jn-7-math-a-licheng-mid-2026` | 数学 | 七年级 | 历城区 | 2026年11月济南市历城区七年级（上）期中数学真题卷（2026-2027学年） | https://www.xiaohongshu.com/discovery/item/6af7ca40000000002a00d96f |
 | 303 | `jn-8-math-a-laiwu-fin-2026` | 数学 | 八年级 | 莱芜区 | 2026年1月济南市莱芜区八年级（上）期末数学真题卷（鲁教版五四制·2025-2026学年） | https://v.douyin.com/CMywtNwmTrg/ (https://www.douyin.com/note/7600961045902190766) |
 | 304 | `jn-8-math-a-shizhong-mid-2025` | 数学 | 八年级 | 市中区 | 2025年11月济南市市中区八年级（上）期中数学真题卷（2025-2026学年） | https://v.douyin.com/A25bJ9rZTaE/ (https://www.douyin.com/note/7697857384693608817) |
+| 305 | `jn-9-eng-a-changqing-mid-2025` | 英语 | 九年级 | 长清区 | 2025年11月济南市长清区九年级上学期期中英语真题（含名师详解与1:1超清插图） | https://v.douyin.com/k4Z0AawKyrg/ (https://www.douyin.com/note/7699001400373628196) |
