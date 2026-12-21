@@ -4335,5 +4335,89 @@
                            "https://v.douyin.com/AWhasuRo4lE/",
                            "https://www.douyin.com/note/7657418606602505498"
                        ]
+    },
+    {
+        "id":  "jn-8-phy-b-changqing-fin-2025",
+        "sourceUrls":  [
+                           "https://v.douyin.com/KLrCYH8WoGo/",
+                           "https://www.douyin.com/note/7520102708448628026"
+                       ],
+        "subject":  "物理",
+        "sourceType":  "douyin",
+        "grade":  "八年级",
+        "index":  312,
+        "district":  "长清区",
+        "title":  "2025年6月济南市长清区八年级（下）期末物理真题卷（2024-2025学年）",
+        "file":  "papers/jn-8-phy-b-changqing-fin-2025.js"
+    },
+    {
+        "id":  "jn-9-phy-a-licheng-mid-2025",
+        "sourceUrls":  [
+                           "https://v.douyin.com/DbrfKv5lV9E/",
+                           "https://www.douyin.com/note/7572020286376215985"
+                       ],
+        "subject":  "物理",
+        "sourceType":  "douyin",
+        "grade":  "九年级",
+        "index":  313,
+        "district":  "历城区",
+        "title":  "2025年11月济南市历城区九年级（上）期中物理真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-phy-a-licheng-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-phy-a-huaiyin-mid-2025",
+        "sourceUrls":  [
+                           "https://v.douyin.com/XiXtHt1zPdw/",
+                           "https://www.douyin.com/note/7699694169106763044"
+                       ],
+        "subject":  "物理",
+        "sourceType":  "douyin",
+        "grade":  "八年级",
+        "index":  314,
+        "district":  "槐荫区",
+        "title":  "2025年11月济南市槐荫区八年级（上）期中物理真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-phy-a-huaiyin-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-phy-a-licheng-mid-2025",
+        "sourceUrls":  [
+                           "https://v.douyin.com/UYfaOiYTEC0/",
+                           "https://www.douyin.com/note/7699694198479392043"
+                       ],
+        "subject":  "物理",
+        "sourceType":  "douyin",
+        "grade":  "八年级",
+        "index":  315,
+        "district":  "历城区",
+        "title":  "2025年11月济南市历城区八年级（上）期中物理真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-phy-a-licheng-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-phy-a-zhangqiu-mid-2025",
+        "sourceUrls":  [
+                           "https://v.douyin.com/LKgjRAPMAIw/",
+                           "https://www.douyin.com/note/7699694186420817202"
+                       ],
+        "subject":  "物理",
+        "sourceType":  "douyin",
+        "grade":  "八年级",
+        "index":  316,
+        "district":  "章丘区",
+        "title":  "2025年11月济南市章丘区八年级（上）期中物理真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-phy-a-zhangqiu-mid-2025.js"
+    },
+    {
+        "id":  "jn-9-cn-a-lixia-mid-2026",
+        "sourceUrls":  [
+                           "user_upload_pdf: media_1797852389078_78a03826.pdf",
+                           "https://www.xiaohongshu.com/file/7704582254530636560"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "user_upload_pdf",
+        "grade":  "九年级",
+        "index":  317,
+        "district":  "历下区",
+        "title":  "2026年11月济南市历下区九年级（上）期中语文真题卷（2026-2027学年）",
+        "file":  "papers/jn-9-cn-a-lixia-mid-2026.js"
     }
 ]

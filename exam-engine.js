@@ -31,7 +31,8 @@
     sheetCollapsed: false,
     theme: "light", // light | paper | dark
     fontSize: 17,
-    fontFamily: "sans" // sans | serif | kai
+    fontFamily: "sans", // sans | serif | kai
+    cnFontFamily: "exam" // exam (1:1 语文原卷体: 题干宋体+选文楷体+标题黑体) | serif | kai | sans
   };
 
   const engineState = {
@@ -108,6 +109,16 @@
     safe = safe.replace(/&lt;wavy&gt;([\s\S]*?)&lt;\/wavy&gt;/gi, '<span class="qc-wavy">$1</span>');
     safe = safe.replace(/&lt;span\s+class=&quot;qc-wavy&quot;&gt;([\s\S]*?)&lt;\/span&gt;/gi, '<span class="qc-wavy">$1</span>');
     safe = safe.replace(/&lt;udouble&gt;([\s\S]*?)&lt;\/udouble&gt;/gi, '<span class="qc-udouble">$1</span>');
+    safe = safe.replace(/&lt;kai&gt;([\s\S]*?)&lt;\/kai&gt;/gi, '<span class="qc-kai">$1</span>');
+    safe = safe.replace(/&lt;song&gt;([\s\S]*?)&lt;\/song&gt;/gi, '<span class="qc-song">$1</span>');
+    safe = safe.replace(/&lt;hei&gt;([\s\S]*?)&lt;\/hei&gt;/gi, '<span class="qc-hei">$1</span>');
+    safe = safe.replace(/&lt;fang&gt;([\s\S]*?)&lt;\/fang&gt;/gi, '<span class="qc-fang">$1</span>');
+    safe = safe.replace(/&lt;qbox&gt;([\s\S]*?)&lt;\/qbox&gt;/gi, '<span class="qc-qbox">$1</span>');
+    safe = safe.replace(/&lt;box&gt;([\s\S]*?)&lt;\/box&gt;/gi, '<div class="qc-box">$1</div>');
+    safe = safe.replace(/&lt;dbox&gt;([\s\S]*?)&lt;\/dbox&gt;/gi, '<div class="qc-dbox">$1</div>');
+    safe = safe.replace(/&lt;center&gt;([\s\S]*?)&lt;\/center&gt;/gi, '<div class="qc-center">$1</div>');
+    safe = safe.replace(/&lt;right&gt;([\s\S]*?)&lt;\/right&gt;/gi, '<div class="qc-right">$1</div>');
+    safe = safe.replace(/&lt;note&gt;([\s\S]*?)&lt;\/note&gt;/gi, '<div class="qc-note">$1</div>');
     safe = safe.replace(/&lt;(?:b|strong)&gt;([\s\S]*?)&lt;\/(?:b|strong)&gt;/gi, "<strong>$1</strong>");
     safe = safe.replace(/&lt;(?:i|em)&gt;([\s\S]*?)&lt;\/(?:i|em)&gt;/gi, "<em>$1</em>");
     safe = safe.replace(/&lt;mark&gt;([\s\S]*?)&lt;\/mark&gt;/gi, "<mark>$1</mark>");
@@ -150,9 +161,18 @@
         }
         merged += cur;
       }
-      return merged;
+      return merged
+        .replace(/(?:<br>)*(<div class="qc-(?:box|dbox|center|right|note)">)/g, "$1")
+        .replace(/(<\/div>)(?:<br>)+/g, "$1")
+        .replace(/(<div class="qc-(?:box|dbox|center|right|note)">)(?:<br>)+/g, "$1")
+        .replace(/(?:<br>)+(<\/div>)/g, "$1");
     }
-    return safe.replace(/\n/g, "<br>");
+    return safe
+      .replace(/\n/g, "<br>")
+      .replace(/(?:<br>)*(<div class="qc-(?:box|dbox|center|right|note)">)/g, "$1")
+      .replace(/(<\/div>)(?:<br>)+/g, "$1")
+      .replace(/(<div class="qc-(?:box|dbox|center|right|note)">)(?:<br>)+/g, "$1")
+      .replace(/(?:<br>)+(<\/div>)/g, "$1");
   }
 
   // ==================== 数学逐题精解：KaTeX 公式 + 知识点 + 分步讲解 + 彩色辅助线图 ====================
@@ -1692,9 +1712,10 @@
     const speakKey = `passage_${sec.id}`;
     const isSpeaking = engineState.speakingKey === speakKey;
     const transOn = sec.type !== "writing" && hasTranslation(sec) && isSectionUnlocked(secIdx) && isTranslationOn(sec);
+    const pStyleCls = sec.passageStyle ? ` qc-pstyle-${escapeHTML(sec.passageStyle)}` : "";
     const bodyHTML = transOn
-      ? `<div class="exam-passage exam-passage-bilingual">${renderTranslationHTML(sec)}</div>`
-      : `<div class="exam-passage">${html}</div>`;
+      ? `<div class="exam-passage exam-passage-bilingual${pStyleCls}">${renderTranslationHTML(sec)}</div>`
+      : `<div class="exam-passage${pStyleCls}">${html}</div>`;
     return `
       <div class="exam-passage-shell${transOn ? " is-bilingual" : ""}">
         <div class="passage-toolbar">
@@ -2564,11 +2585,18 @@
           <button type="button" class="pref-chip pref-font-val" data-pref-font-reset="1" title="点击还原默认 17px 字号" data-font-size-val>${Math.min(24, Math.max(14, Number(engineState.prefs.fontSize) || 17))}px</button>
           <button type="button" class="pref-chip" data-pref-font="1" title="放大字号（最大 24px）">A+</button>
         </div>
-        <div class="pref-family-group" role="group" aria-label="正文字体切换">
-          <button type="button" class="pref-chip ${(engineState.prefs.fontFamily || "sans") === "sans" ? "active" : ""}" data-pref-family="sans" title="MiSans 清朗屏显黑体">黑体</button>
-          <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "serif" ? "active" : ""}" data-pref-family="serif" title="思源宋体（真题印刷感）">宋体</button>
-          <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "kai" ? "active" : ""}" data-pref-family="kai" title="霞鹜文楷温润阅读体">文楷</button>
-        </div>
+        ${paper.subject === "语文"
+          ? `<div class="pref-family-group is-4col" role="group" aria-label="语文试卷字体切换">
+              <button type="button" class="pref-chip ${(engineState.prefs.cnFontFamily || "exam") === "exam" ? "active" : ""}" data-pref-family="exam" title="1:1 语文原卷体（题干宋体 + 选文楷体 + 标题黑体）">原卷</button>
+              <button type="button" class="pref-chip ${engineState.prefs.cnFontFamily === "serif" ? "active" : ""}" data-pref-family="serif" title="全卷宋体（经典印刷感）">宋体</button>
+              <button type="button" class="pref-chip ${engineState.prefs.cnFontFamily === "kai" ? "active" : ""}" data-pref-family="kai" title="全卷楷体（温润阅读感）">楷体</button>
+              <button type="button" class="pref-chip ${engineState.prefs.cnFontFamily === "sans" ? "active" : ""}" data-pref-family="sans" title="全卷清朗屏显黑体">黑体</button>
+            </div>`
+          : `<div class="pref-family-group" role="group" aria-label="正文字体切换">
+              <button type="button" class="pref-chip ${(engineState.prefs.fontFamily || "sans") === "sans" ? "active" : ""}" data-pref-family="sans" title="MiSans 清朗屏显黑体">黑体</button>
+              <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "serif" ? "active" : ""}" data-pref-family="serif" title="思源宋体（真题印刷感）">宋体</button>
+              <button type="button" class="pref-chip ${engineState.prefs.fontFamily === "kai" ? "active" : ""}" data-pref-family="kai" title="霞鹜文楷温润阅读体">文楷</button>
+            </div>`}
       </div>
 
       <div class="sheet-legend">
@@ -2605,7 +2633,10 @@
     const curFontSize = Math.min(24, Math.max(14, Number(engineState.prefs.fontSize) || 17));
     const curSplitRatio = Math.min(68, Math.max(32, Number(engineState.prefs.splitRatio) || 52));
     root.dataset.theme = engineState.prefs.theme || "light";
-    root.dataset.font = engineState.prefs.fontFamily || "sans";
+    root.dataset.subject = paper.subject || "";
+    root.dataset.font = paper.subject === "语文"
+      ? (engineState.prefs.cnFontFamily || "exam")
+      : (engineState.prefs.fontFamily || "sans");
     root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
     root.style.setProperty("--exam-font-size", `${curFontSize}px`);
     root.style.setProperty("--exam-split-left", `${curSplitRatio}%`);
@@ -3036,13 +3067,22 @@
       const prefFamily = e.target.closest("[data-pref-family]");
       if (prefFamily) {
         const fam = prefFamily.dataset.prefFamily || "sans";
-        engineState.prefs.fontFamily = fam;
+        if (engineState.paper && engineState.paper.subject === "语文") {
+          engineState.prefs.cnFontFamily = fam;
+        } else {
+          engineState.prefs.fontFamily = fam;
+        }
         savePrefs();
         root.dataset.font = fam;
         root.querySelectorAll("[data-pref-family]").forEach((b) => {
           b.classList.toggle("active", b.dataset.prefFamily === fam);
         });
-        const names = { sans: "清朗黑体", serif: "书香宋体（真题印刷感）", kai: "温润文楷（护眼教辅感）" };
+        const names = {
+          exam: "1:1 语文原卷体（题干宋体 + 选文楷体 + 标题黑体）",
+          sans: "清朗黑体",
+          serif: "书香宋体（真题印刷感）",
+          kai: "温润楷体（护眼教辅感）"
+        };
         getBridge().showToast(`已切换至「${names[fam] || fam}」排版`);
         return;
       }
@@ -3540,6 +3580,19 @@
       .qc-dot { font-weight: bold; text-emphasis: filled dot; text-emphasis-position: under; border-bottom: 1.5pt dotted #0f172a; }
       .qc-wavy { text-decoration: underline wavy #0f172a; }
       .qc-udouble { text-decoration: underline double #0f172a; }
+      .qc-kai { font-family: "KaiTi", "楷体", "KaiTi_GB2312", "STKaiti", serif; }
+      .qc-song { font-family: "SimSun", "宋体", "NSimSun", serif; }
+      .qc-hei { font-family: "SimHei", "黑体", "STHeiti", sans-serif; font-weight: bold; }
+      .qc-fang { font-family: "FangSong", "仿宋", "FangSong_GB2312", serif; }
+      .qc-qbox { display: inline-block; border: 0.9pt solid #0f172a; padding: 0 2.5pt; margin: 0 1.5pt; font-family: "Times New Roman", "SimSun", serif; font-size: 9.5pt; }
+      .qc-box { border: 1pt solid #0f172a; background: #ffffff; padding: 7pt 10pt; margin: 6pt 0; font-family: "KaiTi", "楷体", "KaiTi_GB2312", serif; }
+      .qc-dbox { border: 1pt dashed #0f172a; background: #ffffff; padding: 6pt 10pt; margin: 6pt 0; font-family: "KaiTi", "楷体", "KaiTi_GB2312", serif; }
+      .qc-center { text-align: center; margin: 3pt 0; }
+      .qc-right { text-align: right; margin: 3pt 0; font-size: 9.5pt; }
+      .qc-note { font-family: "FangSong", "仿宋", "FangSong_GB2312", serif; font-size: 9.2pt; margin-top: 5pt; line-height: 1.55; }
+      body.doc-chinese .passage { font-family: "KaiTi", "楷体", "KaiTi_GB2312", "STKaiti", serif; background: #ffffff; border: 0.9pt solid #1e293b; }
+      body.doc-chinese .q-stem, body.doc-chinese .opt-tbl { font-family: "SimSun", "宋体", "Times New Roman", serif; }
+      body.doc-chinese u { text-decoration: underline; color: #0f172a; }
       .top-seal { display: flex; justify-content: space-between; font-size: 9pt; color: #475569; margin-bottom: 4pt; }
       .secret-mark { font-family: "SimHei", "黑体", sans-serif; font-weight: bold; color: #1e293b; }
       h1 { text-align: center; font-size: 15.5pt; margin: 2pt 0 5pt; font-family: "SimHei", "黑体", sans-serif; letter-spacing: 0.5pt; }
@@ -3738,7 +3791,7 @@
         <title>${escapeHTML(docTitle)}</title>
         <style>${buildPrintGradeWordCSS()}</style>
       </head>
-      <body>
+      <body${paper.subject === "语文" ? ' class="doc-chinese"' : ""}>
         <p class="secret-mark">${isWrong ? "泉城题库 · 个人错题精编巩固卷" : `绝密★启用前 · ${escapeHTML(prov.sourceOrg)} · ${escapeHTML(prov.examType)}`}</p>
         <h1>${escapeHTML(paper.title)}</h1>
         <p class="sub-meta">地区：${escapeHTML(prov.district)} ｜ 出处：${escapeHTML(prov.sourceOrg)} ｜ ${escapeHTML(prov.examDate)}（${escapeHTML(prov.year)}年）</p>
@@ -3848,7 +3901,7 @@
         <title>泉城题库 · 个人错题精编讲义</title>
         <style>${buildPrintGradeWordCSS()}</style>
       </head>
-      <body>
+      <body${paper.subject === "语文" ? ' class="doc-chinese"' : ""}>
         <p class="secret-mark">泉城题库 · 个人专属错题攻克手册</p>
         <h1>个人高频错题精编讲义（共 ${list.length} 题）</h1>
         <p class="sub-meta">自动归集自济南市 2026 真题套卷 · 含原卷高清配图、逐题精析与核心考点</p>

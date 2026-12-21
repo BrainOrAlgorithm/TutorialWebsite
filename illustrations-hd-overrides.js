@@ -6631,4 +6631,188 @@
   // 1幅原生1:1超清精裁图（四（一）材料二《宁波钢铁新技术运用成效统计表》水平双向条形图，零水印、纯白底、原灰网底色100%保真） (cn8b-cq-fin-2026)
   // =========================================================================
   setImg('cn8b_cq_fin_26_mat2_chart', 'assets/exams/cn8b-cq-fin-2026/mat2_chart.png', '材料二配图：宁波钢铁新技术运用成效统计表（日铁水产量+21%、人均生产效率+18%、能源利用率+12%、单位产品CO₂排放量-7.48%、研发周期-30%）', 560);
+
+  // =========================================================================
+  // Paper #312: 2025年6月济南市长清区八年级（下）期末物理真题卷（2024-2025学年）
+  // 38幅纯白底超清图（36幅1:1原卷精裁图 + 2幅双色标准矢量参考作图：Q20匀速升空孔明灯等长受力图、Q21独轮车对斜面压力垂直作图） (phy8b-cq-fin-2025)
+  // =========================================================================
+  setImg('phy8b_cq_fin_25_q1',      'assets/exams/phy8b-cq-fin-2025/q1.png',      '第1题图：图甲卢瑟福α粒子散射实验轨迹与图乙原子核式结构模型', 330);
+  setImg('phy8b_cq_fin_25_q2',      'assets/exams/phy8b-cq-fin-2025/q2.png',      '第2题图：公共场所禁烟标志', 160);
+  setImg('phy8b_cq_fin_25_q3_a',    'assets/exams/phy8b-cq-fin-2025/q3_a.png',    '第3题选项A：铁轨下面铺有宽大的枕木', 155);
+  setImg('phy8b_cq_fin_25_q3_b',    'assets/exams/phy8b-cq-fin-2025/q3_b.png',    '第3题选项B：逃生锤的锤头很尖', 160);
+  setImg('phy8b_cq_fin_25_q3_c',    'assets/exams/phy8b-cq-fin-2025/q3_c.png',    '第3题选项C：用锋利的刀切菜', 145);
+  setImg('phy8b_cq_fin_25_q3_d',    'assets/exams/phy8b-cq-fin-2025/q3_d.png',    '第3题选项D：盲道上有凸起', 165);
+  setImg('phy8b_cq_fin_25_q4',      'assets/exams/phy8b-cq-fin-2025/q4.png',      '第4题图：图甲玻璃管橡皮膜向下凸出与图乙浸入水中液面相平时橡皮膜向上凹入管内', 310);
+  setImg('phy8b_cq_fin_25_q5',      'assets/exams/phy8b-cq-fin-2025/q5.png',      '第5题图：我国自主研制“福建舰”电磁弹射航母海试实景图', 270);
+  setImg('phy8b_cq_fin_25_q6',      'assets/exams/phy8b-cq-fin-2025/q6.png',      '第6题图：汉代画像砖“泗水取鼎”双定滑轮示意图', 280);
+  setImg('phy8b_cq_fin_25_q7',      'assets/exams/phy8b-cq-fin-2025/q7.png',      '第7题图：工人驾驶叉车托举货物的实景图', 190);
+  setImg('phy8b_cq_fin_25_q8',      'assets/exams/phy8b-cq-fin-2025/q8.png',      '第8题图：空间站天和核心舱机械臂舱外作业图', 250);
+  setImg('phy8b_cq_fin_25_q8_a',    'assets/exams/phy8b-cq-fin-2025/q8_a.png',    '第8题选项A：筷子（费力杠杆）', 155);
+  setImg('phy8b_cq_fin_25_q8_b',    'assets/exams/phy8b-cq-fin-2025/q8_b.png',    '第8题选项B：开瓶起子（省力杠杆）', 145);
+  setImg('phy8b_cq_fin_25_q8_c',    'assets/exams/phy8b-cq-fin-2025/q8_c.png',    '第8题选项C：天平（等臂杠杆）', 185);
+  setImg('phy8b_cq_fin_25_q8_d',    'assets/exams/phy8b-cq-fin-2025/q8_d.png',    '第8题选项D：羊角锤（省力杠杆）', 135);
+  setImg('phy8b_cq_fin_25_q9',      'assets/exams/phy8b-cq-fin-2025/q9.png',      '第9题图：图甲第九届亚冬会滑雪U型池实景与图乙横截面A、B、R示意图', 480);
+  setImg('phy8b_cq_fin_25_q10',     'assets/exams/phy8b-cq-fin-2025/q10.png',     '第10题图：图甲乒乓球发球机与图乙同一高度发出a、b、c三球轨迹图', 460);
+  setImg('phy8b_cq_fin_25_q12',     'assets/exams/phy8b-cq-fin-2025/q12.png',     '第12题图甲：梓轩同学吹气使用自制喷雾器示意图', 165);
+  setImg('phy8b_cq_fin_25_q12_a',   'assets/exams/phy8b-cq-fin-2025/q12_a.png',   '第12题选项A：飞机升空', 155);
+  setImg('phy8b_cq_fin_25_q12_b',   'assets/exams/phy8b-cq-fin-2025/q12_b.png',   '第12题选项B：大风将雨伞吹翻', 155);
+  setImg('phy8b_cq_fin_25_q12_c',   'assets/exams/phy8b-cq-fin-2025/q12_c.png',   '第12题选项C：热气球升空', 150);
+  setImg('phy8b_cq_fin_25_q12_d',   'assets/exams/phy8b-cq-fin-2025/q12_d.png',   '第12题选项D：倒置漏斗吹气乒乓球不掉落', 125);
+  setImg('phy8b_cq_fin_25_q13',     'assets/exams/phy8b-cq-fin-2025/q13.png',     '第13题图：图甲古代筒车实景与图乙取水处至倒水处模型示意图', 460);
+  setImg('phy8b_cq_fin_25_q14',     'assets/exams/phy8b-cq-fin-2025/q14.png',     '第14题图：“新光华”号半潜船实景及甲空舱、乙注水、丙装货排水工作示意图', 660);
+  setImg('phy8b_cq_fin_25_q15',     'assets/exams/phy8b-cq-fin-2025/q15.png',     '第15题图：2段绳承重的滑轮组与工人匀速提升重物示意图', 215);
+  setImg('phy8b_cq_fin_25_q17',     'assets/exams/phy8b-cq-fin-2025/q17.png',     '第17题图：装修工人使用灌有水的透明塑料软管找水平高度', 205);
+  setImg('phy8b_cq_fin_25_q18',     'assets/exams/phy8b-cq-fin-2025/q18.png',     '第18题图：未装满水且密闭的矿泉水瓶正立A与倒立B放置示意图', 210);
+  setImg('phy8b_cq_fin_25_q19',     'assets/exams/phy8b-cq-fin-2025/q19.png',     '第19题图：苹果丢入深水中激起水花的实景图', 185);
+  setImg('phy8b_cq_fin_25_q20',     'assets/exams/phy8b-cq-fin-2025/q20.png',     '第20题图：匀速升空的孔明灯及重心作用点O', 195);
+  setImg('phy8b_cq_fin_25_q20_ans', 'assets/exams/phy8b-cq-fin-2025/q20_ans.png', '第20题参考作图：过重心O竖直向上画浮力F_浮与竖直向下画重力G，两线段严格等长', 660);
+  setImg('phy8b_cq_fin_25_q21',     'assets/exams/phy8b-cq-fin-2025/q21.png',     '第21题图：山东杂技演员骑独轮车通过斜面示意图', 215);
+  setImg('phy8b_cq_fin_25_q21_ans', 'assets/exams/phy8b-cq-fin-2025/q21_ans.png', '第21题参考作图：在车轮与斜面接触点处画垂直于斜面向下的压力F并标注直角符号', 660);
+  setImg('phy8b_cq_fin_25_q22',     'assets/exams/phy8b-cq-fin-2025/q22.png',     '第22题图：济南东护城河船闸与游船实景图', 235);
+  setImg('phy8b_cq_fin_25_q23',     'assets/exams/phy8b-cq-fin-2025/q23.png',     '第23题图：我国自主研发四轮长航程极地漫游机器人实景图', 255);
+  setImg('phy8b_cq_fin_25_q24',     'assets/exams/phy8b-cq-fin-2025/q24.png',     '第24题图：图甲跳伞训练实景与图乙运动员下落过程v-t速度时间关系图像', 490);
+  setImg('phy8b_cq_fin_25_q25',     'assets/exams/phy8b-cq-fin-2025/q25.png',     '第25题图：图甲对折硬卡片套橡皮筋弹跳装置与图乙A、B、C、D四种豁口卡片对比', 540);
+  setImg('phy8b_cq_fin_25_q26',     'assets/exams/phy8b-cq-fin-2025/q26.png',     '第26题图：图甲蜡烛“跷跷板”实景、图乙杠杆平衡器材与图丙宽板杠杆OD>OA=OC示意图', 540);
+  setImg('phy8b_cq_fin_25_q27',     'assets/exams/phy8b-cq-fin-2025/q27.png',     '第27题图：图甲带孔水瓶①②、图乙橡皮膜③④、图丁三通接头与图丙U形管压强计a~f实验图', 680);
+
+  // =========================================================================
+  // Paper #313: 2025年11月济南市历城区九年级（上）期中物理真题卷（2025-2026学年）
+  // 32幅纯白底超清图（30幅1:1原卷精裁图 + 2幅双色高清参考作图：Q20小区门禁“或”逻辑并联开关电路图、Q26实物电路补连与I-U关系描点拟合直线双面板参考图） (phy9a-lc-mid-2025)
+  // =========================================================================
+  setImg('phy9a_lc_mid_25_q1',      'assets/exams/phy9a-lc-mid-2025/q1.png',      '第1题图：地球水循环三态变化示意图（①汽化、②液化、③凝华、④熔化）', 420);
+  setImg('phy9a_lc_mid_25_q2',      'assets/exams/phy9a-lc-mid-2025/q2.png',      '第2题图：点燃后喷火旋转的地面烟花实景图', 220);
+  setImg('phy9a_lc_mid_25_q4',      'assets/exams/phy9a-lc-mid-2025/q4.png',      '第4题图：科普栏目主持人站在轻质风车下热空气推动风车转动图', 220);
+  setImg('phy9a_lc_mid_25_q4_a',    'assets/exams/phy9a-lc-mid-2025/q4_a.png',    '第4题选项A：汽油机排气冲程示意图', 135);
+  setImg('phy9a_lc_mid_25_q4_b',    'assets/exams/phy9a-lc-mid-2025/q4_b.png',    '第4题选项B：汽油机压缩冲程示意图', 135);
+  setImg('phy9a_lc_mid_25_q4_c',    'assets/exams/phy9a-lc-mid-2025/q4_c.png',    '第4题选项C：汽油机做功冲程示意图（火花塞点火、活塞下行）', 135);
+  setImg('phy9a_lc_mid_25_q4_d',    'assets/exams/phy9a-lc-mid-2025/q4_d.png',    '第4题选项D：汽油机吸气冲程示意图', 135);
+  setImg('phy9a_lc_mid_25_q5',      'assets/exams/phy9a-lc-mid-2025/q5.png',      '第5题图：四模式旋转闹钟实物图与内部小铜球虚线框触点结构图', 380);
+  setImg('phy9a_lc_mid_25_q6',      'assets/exams/phy9a-lc-mid-2025/q6.png',      '第6题图：两灯泡并联及干路电流表A₁、L₂支路电流表A₂实物电路图', 250);
+  setImg('phy9a_lc_mid_25_q7',      'assets/exams/phy9a-lc-mid-2025/q7.png',      '第7题图：充电桩、彩灯串、三盏吊灯与台灯四幅用电器实景图', 580);
+  setImg('phy9a_lc_mid_25_q8_a',    'assets/exams/phy9a-lc-mid-2025/q8_a.png',    '第8题选项A：电源右正左负导致电压表正负接线柱反接电路图', 180);
+  setImg('phy9a_lc_mid_25_q8_b',    'assets/exams/phy9a-lc-mid-2025/q8_b.png',    '第8题选项B：电压表跨接两灯总电压且极性反接电路图', 180);
+  setImg('phy9a_lc_mid_25_q8_c',    'assets/exams/phy9a-lc-mid-2025/q8_c.png',    '第8题选项C：L₁、L₂并联且电压表正进负出测L₁电压正确电路图', 185);
+  setImg('phy9a_lc_mid_25_q8_d',    'assets/exams/phy9a-lc-mid-2025/q8_d.png',    '第8题选项D：电压表与L₁串联错误接法电路图', 180);
+  setImg('phy9a_lc_mid_25_q9',      'assets/exams/phy9a-lc-mid-2025/q9.png',      '第9题图：电阻R₁、R₂串联及电流表、测R₂电压表实物电路图', 260);
+  setImg('phy9a_lc_mid_25_q10',     'assets/exams/phy9a-lc-mid-2025/q10.png',     '第10题图：电动汽车“油门”旋钮变阻器（E、O、F）与R₀、V、A车速仪电路图', 250);
+  setImg('phy9a_lc_mid_25_q11',     'assets/exams/phy9a-lc-mid-2025/q11.png',     '第11题图：饮料展售柜、发高烧人物、干电池与家用电视机四幅生活估测图', 600);
+  setImg('phy9a_lc_mid_25_q12',     'assets/exams/phy9a-lc-mid-2025/q12.png',     '第12题图：图甲农作物烘干设备实景与图乙分度值2℃读数为16℃的水银温度计', 300);
+  setImg('phy9a_lc_mid_25_q13',     'assets/exams/phy9a-lc-mid-2025/q13.png',     '第13题图：中国二十四节气传统圆盘示意图', 235);
+  setImg('phy9a_lc_mid_25_q14',     'assets/exams/phy9a-lc-mid-2025/q14.png',     '第14题图：水平支架上可自由转动的饮料吸管PQ静电实验示意图', 240);
+  setImg('phy9a_lc_mid_25_q15',     'assets/exams/phy9a-lc-mid-2025/q15.png',     '第15题图：教材四大典型实验（甲吸热能力、乙冰熔化、丙影响电阻因素、丁变阻器调光）', 640);
+  setImg('phy9a_lc_mid_25_q17',     'assets/exams/phy9a-lc-mid-2025/q17.png',     '第17题图：《天工开物》古代造纸“透火焙干”示意图', 200);
+  setImg('phy9a_lc_mid_25_q19',     'assets/exams/phy9a-lc-mid-2025/q19.png',     '第19题图：R₁、R₂并联含甲表、支路开关S₁及干路开关S与电流表A电路图', 210);
+  setImg('phy9a_lc_mid_25_q20',     'assets/exams/phy9a-lc-mid-2025/q20.png',     '第20题图：小区门禁系统实景与顶部含220V电源符号的设计虚线框', 480);
+  setImg('phy9a_lc_mid_25_q20_ans', 'assets/exams/phy9a-lc-mid-2025/q20_ans.png', '第20题参考电路图：人脸识别开关S₁与刷卡开关S₂并联后再与干路电动机M串联接220V电源', 560);
+  setImg('phy9a_lc_mid_25_q21',     'assets/exams/phy9a-lc-mid-2025/q21.png',     '第21题图：木炭加热铜锅涮肉实景图', 215);
+  setImg('phy9a_lc_mid_25_q22',     'assets/exams/phy9a-lc-mid-2025/q22.png',     '第22题图：R₁、R₂并联含干路电流表A与R₁支路电流表A₁电路图', 225);
+  setImg('phy9a_lc_mid_25_q23',     'assets/exams/phy9a-lc-mid-2025/q23.png',     '第23题图：图甲热敏电阻R_热-t曲线（20℃/50Ω、40℃/20Ω、100℃/10Ω）与图乙串联测温电路', 580);
+  setImg('phy9a_lc_mid_25_q24',     'assets/exams/phy9a-lc-mid-2025/q24.png',     '第24题图：图甲水沸腾装置（铁夹a、铁圈b）、图乙水沸腾温度曲线与图丙乙醇/甲醇/乙醛沸腾曲线', 640);
+  setImg('phy9a_lc_mid_25_q25',     'assets/exams/phy9a-lc-mid-2025/q25.png',     '第25题图：图甲串联电压电路、图乙电压表未调零、图丙15V量程偏角过小与图丁双电压表定量电路', 640);
+  setImg('phy9a_lc_mid_25_q26',     'assets/exams/phy9a-lc-mid-2025/q26.png',     '第26题图：图甲待补连实物电路、图乙电流表表盘（0.3A）、图丙I-U坐标纸与第(5)②问I-1/R图象', 640);
+  setImg('phy9a_lc_mid_25_q26_ans', 'assets/exams/phy9a-lc-mid-2025/q26_ans.png', '第26题双色参考作图：左图(1)实物电路补连（红线变阻器左下连R左、蓝线电压表3V连R右）与右图(4)①I-U描点过原点拟合直线', 660);
+
+  // Paper #314: 2025年11月济南市槐荫区八年级（上）期中物理真题卷（2025-2026学年）
+  // 26幅纯白底超清图（25幅5K原生1:1全彩/原色调精裁图 + 1幅双色矢量规范参考作图：Q16(5)锦鲤水中射向空气反射折射光路与折射角r） (phy8a-hy-mid-2025)
+  setImg('phy8a_hy_mid_25_q2',      'assets/exams/phy8a-hy-mid-2025/q2.png',      '第2题图：琴师演奏传统古琴全彩实景图', 290);
+  setImg('phy8a_hy_mid_25_q3_a',    'assets/exams/phy8a-hy-mid-2025/q3_a.png',    '第3题选项A图：木块左端对齐厚刻度尺左端边缘（未对准0cm刻线）', 220);
+  setImg('phy8a_hy_mid_25_q3_b',    'assets/exams/phy8a-hy-mid-2025/q3_b.png',    '第3题选项B图：厚刻度尺侧放有刻度一侧紧贴木块且对准0cm刻线', 220);
+  setImg('phy8a_hy_mid_25_q3_c',    'assets/exams/phy8a-hy-mid-2025/q3_c.png',    '第3题选项C图：厚刻度尺背面贴木块、有刻度一面远离被测物体', 220);
+  setImg('phy8a_hy_mid_25_q3_d',    'assets/exams/phy8a-hy-mid-2025/q3_d.png',    '第3题选项D图：厚刻度尺相对木块边缘明显放歪倾斜', 220);
+  setImg('phy8a_hy_mid_25_q5',      'assets/exams/phy8a-hy-mid-2025/q5.png',      '第5题图：敦煌100兆瓦熔盐塔式光热电站实景图甲与定日镜反射太阳光至吸热器原理图乙', 520);
+  setImg('phy8a_hy_mid_25_q6_a',    'assets/exams/phy8a-hy-mid-2025/q6_a.png',    '第6题选项A图：男歌唱家（高频率大振幅）与女歌唱家（低频率大振幅）声波对比图', 260);
+  setImg('phy8a_hy_mid_25_q6_b',    'assets/exams/phy8a-hy-mid-2025/q6_b.png',    '第6题选项B图：男歌唱家（低频率大振幅）与女歌唱家（高频率小振幅）声波对比图', 260);
+  setImg('phy8a_hy_mid_25_q6_c',    'assets/exams/phy8a-hy-mid-2025/q6_c.png',    '第6题选项C图：男歌唱家（高频率小振幅）与女歌唱家（高频率大振幅）声波对比图', 260);
+  setImg('phy8a_hy_mid_25_q6_d',    'assets/exams/phy8a-hy-mid-2025/q6_d.png',    '第6题选项D图：男歌唱家（低频率小振幅）与女歌唱家（高频率大振幅）声波对比图', 260);
+  setImg('phy8a_hy_mid_25_q7_a',    'assets/exams/phy8a-hy-mid-2025/q7_a.png',    '第7题选项A图：平行太阳光经凸透镜折射后会聚于右侧焦点F', 240);
+  setImg('phy8a_hy_mid_25_q7_b',    'assets/exams/phy8a-hy-mid-2025/q7_b.png',    '第7题选项B图：来自左侧焦点F的光线经凸透镜后继续发散（错误光路）', 240);
+  setImg('phy8a_hy_mid_25_q7_c',    'assets/exams/phy8a-hy-mid-2025/q7_c.png',    '第7题选项C图：来自左侧焦点F的光线经凹透镜后平行射出（错误光路）', 240);
+  setImg('phy8a_hy_mid_25_q7_d',    'assets/exams/phy8a-hy-mid-2025/q7_d.png',    '第7题选项D图：平行光线经凹透镜后会聚于右侧焦点F（错误光路）', 240);
+  setImg('phy8a_hy_mid_25_q8',      'assets/exams/phy8a-hy-mid-2025/q8.png',      '第8题图：小明直立于竖直放置的低矮试鞋镜（平面镜）前全彩示意图', 250);
+  setImg('phy8a_hy_mid_25_q9',      'assets/exams/phy8a-hy-mid-2025/q9.png',      '第9题图：盛水容器底部带阀门K及与水平成40°角入射光线示意图', 260);
+  setImg('phy8a_hy_mid_25_q10',     'assets/exams/phy8a-hy-mid-2025/q10.png',     '第10题图：棱长h=10cm正方体透明塑料昆虫标本观察盒（盒盖嵌入薄透镜、盒底放标本）', 260);
+  setImg('phy8a_hy_mid_25_q14',     'assets/exams/phy8a-hy-mid-2025/q14.png',     '第14题图：可沿ON折叠硬白纸板ENF竖直立于平面镜MP上（入射光线与镜面成50°夹角）', 300);
+  setImg('phy8a_hy_mid_25_q16',     'assets/exams/phy8a-hy-mid-2025/q16.png',     '第16题图：列车窗台立硬币、两三角板配刻度尺测1元硬币直径（5.00cm～7.50cm）、趵突泉观澜亭、“网红胖锦鲤”及锦鲤水中射向空气入射光路作图原图', 600);
+  setImg('phy8a_hy_mid_25_q16_ans', 'assets/exams/phy8a-hy-mid-2025/q16_ans.png', '第16(5)题双色矢量参考作图：蓝色虚线法线（标直角符号与折射角r）＋红色实线反射光线（反射角等于入射角）与远离法线的折射光线', 640);
+  setImg('phy8a_hy_mid_25_q17',     'assets/exams/phy8a-hy-mid-2025/q17.png',     '第17题图：高速摄影机拍摄的子弹高速穿过西红柿全彩实景照片', 300);
+  setImg('phy8a_hy_mid_25_q18',     'assets/exams/phy8a-hy-mid-2025/q18.png',     '第18题图：公路交通标志牌（限速60、济南西站15km）', 290);
+  setImg('phy8a_hy_mid_25_q19',     'assets/exams/phy8a-hy-mid-2025/q19.png',     '第19题图：城市巡警电动巡逻车全彩实景图', 290);
+  setImg('phy8a_hy_mid_25_q20',     'assets/exams/phy8a-hy-mid-2025/q20.png',     '第20题图：测量斜面小车平均速度实验装置（A处80.0cm/10:10:00、B处40.0cm/10:10:05、C处金属片0.0cm/10:10:07）', 580);
+  setImg('phy8a_hy_mid_25_q21',     'assets/exams/phy8a-hy-mid-2025/q21.png',     '第21题图：探究平面镜成像特点装置图甲、玻璃板竖直/左倾/右倾对比图乙（1、2、3）及绕M点转动平面镜MN至MN′图丙', 620);
+  setImg('phy8a_hy_mid_25_q22',     'assets/exams/phy8a-hy-mid-2025/q22.png',     '第22题图：图甲平行光测焦距（20.0cm～30.0cm）、图乙4.0cm F形光源、图丙光具座装置及第(4)问观察方式A、B、C对比图', 640);
+
+  // Paper #315: 2025年11月济南市历城区八年级（上）期中物理真题卷（2025-2026学年）
+  // 32幅纯白底超清图（30幅5K原生1:1原卷全彩/原色调精裁图 + 2幅双色几何精确参考作图：Q20追日镜入射光线、Q21倾斜玻璃板对称虚像 A'B'） (phy8a-lc-mid-2025)
+  // =========================================================================
+  setImg('phy8a_lc_mid_25_q1',      'assets/exams/phy8a-lc-mid-2025/q1.png',      '第1题图：引力一号遥二运载火箭发射升空彩色实景图', 340);
+  setImg('phy8a_lc_mid_25_q3',      'assets/exams/phy8a-lc-mid-2025/q3.png',      '第3题图：装有不同量水的8个玻璃瓶与敲击细棒示意图', 310);
+  setImg('phy8a_lc_mid_25_q6',      'assets/exams/phy8a-lc-mid-2025/q6.png',      '第6题图：透明刻度尺放在物理课本上透过尺面观察到文字“更高”实景图', 300);
+  setImg('phy8a_lc_mid_25_q6_a',    'assets/exams/phy8a-lc-mid-2025/q6_a.png',    '第6题选项A图：我国古代利用日晷计时', 210);
+  setImg('phy8a_lc_mid_25_q6_b',    'assets/exams/phy8a-lc-mid-2025/q6_b.png',    '第6题选项B图：幕布上呈现人偶的剪影（皮影戏）', 240);
+  setImg('phy8a_lc_mid_25_q6_c',    'assets/exams/phy8a-lc-mid-2025/q6_c.png',    '第6题选项C图：削冰成镜向日取火（冰凸透镜折射会聚）', 240);
+  setImg('phy8a_lc_mid_25_q6_d',    'assets/exams/phy8a-lc-mid-2025/q6_d.png',    '第6题选项D图：石拱桥在水中形成倒影', 240);
+  setImg('phy8a_lc_mid_25_q7_a',    'assets/exams/phy8a-lc-mid-2025/q7_a.png',    '第7题选项A图：小鸭与水中正立同向“倒影”示意图', 220);
+  setImg('phy8a_lc_mid_25_q7_b',    'assets/exams/phy8a-lc-mid-2025/q7_b.png',    '第7题选项B图：小鸭与水中上下倒立对称、鸭头同朝左的正确倒影示意图', 220);
+  setImg('phy8a_lc_mid_25_q7_c',    'assets/exams/phy8a-lc-mid-2025/q7_c.png',    '第7题选项C图：小鸭与水中上下倒立且左右翻转的错误倒影示意图', 220);
+  setImg('phy8a_lc_mid_25_q7_d',    'assets/exams/phy8a-lc-mid-2025/q7_d.png',    '第7题选项D图：小鸭与水中正立且左右翻转的错误倒影示意图', 220);
+  setImg('phy8a_lc_mid_25_q9',      'assets/exams/phy8a-lc-mid-2025/q9.png',      '第9题图：新型“光导纤维照明系统”采光器实景图甲与凸透镜会聚、光纤内壁反射原理图乙', 580);
+  setImg('phy8a_lc_mid_25_q10',     'assets/exams/phy8a-lc-mid-2025/q10.png',     '第10题图：四幅光学光路图（甲空气→水折射、乙小孔成像、丙室外→玻璃→室内折射、丁对岸树木倒影）', 640);
+  setImg('phy8a_lc_mid_25_q11',     'assets/exams/phy8a-lc-mid-2025/q11.png',     '第11题图：某学校餐厅学生就餐实景彩色图', 310);
+  setImg('phy8a_lc_mid_25_q12',     'assets/exams/phy8a-lc-mid-2025/q12.png',     '第12题图：四幅物理情景图（甲海市蜃楼、乙反射光路可逆板P/Q、丙敲鼓纸屑弹起、丁斜面小车测平均速度）', 600);
+  setImg('phy8a_lc_mid_25_q14',     'assets/exams/phy8a-lc-mid-2025/q14.png',     '第14题图：自动售货机手机声波支付感应区彩色实景图', 300);
+  setImg('phy8a_lc_mid_25_q15_a',   'assets/exams/phy8a-lc-mid-2025/q15_a.png',   '第15题选项A图：中国空间站内航天员直接面对面语言交流', 220);
+  setImg('phy8a_lc_mid_25_q15_b',   'assets/exams/phy8a-lc-mid-2025/q15_b.png',   '第15题选项B图：彩色电视机屏幕红、绿、蓝三原色像素局部放大图', 220);
+  setImg('phy8a_lc_mid_25_q15_c',   'assets/exams/phy8a-lc-mid-2025/q15_c.png',   '第15题选项C图：天宫课堂王亚平太空水球凸透镜成像实验', 220);
+  setImg('phy8a_lc_mid_25_q15_d',   'assets/exams/phy8a-lc-mid-2025/q15_d.png',   '第15题选项D图：天和核心舱与问天、梦天实验舱完成对接后的中国空间站', 260);
+  setImg('phy8a_lc_mid_25_q16',     'assets/exams/phy8a-lc-mid-2025/q16.png',     '第16题图：图甲竖直刻度尺测书厚度（1.00cm至1.70cm）与图乙机械停表读数（5min38.5s=338.5s）', 580);
+  setImg('phy8a_lc_mid_25_q17',     'assets/exams/phy8a-lc-mid-2025/q17.png',     '第17题图：徂徕北音乐公路彩色实景图(a)与甲、乙两车频闪照片图(b)', 580);
+  setImg('phy8a_lc_mid_25_q19',     'assets/exams/phy8a-lc-mid-2025/q19.png',     '第19题图：水盆斜插平面镜分解太阳光在白墙上呈现彩色光带实景图', 360);
+  setImg('phy8a_lc_mid_25_q20',     'assets/exams/phy8a-lc-mid-2025/q20.png',     '第20题图：敦煌百兆瓦级熔盐塔式光热电站图甲与追日镜MN反射太阳光至高塔吸热器A点光路图乙', 580);
+  setImg('phy8a_lc_mid_25_q20_ans', 'assets/exams/phy8a-lc-mid-2025/q20_ans.png', '第20题参考作图：过入射点O作垂直于追日镜MN的虚线法线（标直角），法线右侧作实线入射光线使i=r（箭头指向O）', 620);
+  setImg('phy8a_lc_mid_25_q21',     'assets/exams/phy8a-lc-mid-2025/q21.png',     '第21题图：科技馆3D全息投影展示台图甲与倾斜玻璃板MN、物体AB成像模拟作图图乙', 540);
+  setImg('phy8a_lc_mid_25_q21_ans', 'assets/exams/phy8a-lc-mid-2025/q21_ans.png', '第21题参考作图：过A、B作MN虚线垂线（标直角），镜后等距定对称点A\'、B\'，虚线连B\'A\'且A\'端标箭头', 580);
+  setImg('phy8a_lc_mid_25_q22',     'assets/exams/phy8a-lc-mid-2025/q22.png',     '第22题图：斜面小车沿斜面A→B→C运动测平均速度实验装置图', 480);
+  setImg('phy8a_lc_mid_25_q23',     'assets/exams/phy8a-lc-mid-2025/q23.png',     '第23题图：探究光的反射定律实验装置图甲、整体向后折纸板图乙与沿PQ剪开仅折上半部图丙', 580);
+  setImg('phy8a_lc_mid_25_q24',     'assets/exams/phy8a-lc-mid-2025/q24.png',     '第24题图：探究平面镜成像特点装置图甲、光屏观察位置①②③侧视图乙与方格纸像物位置记录图丙', 640);
+  setImg('phy8a_lc_mid_25_q25',     'assets/exams/phy8a-lc-mid-2025/q25.png',     '第25题图：小新骑行共享单车前往山东省博物馆手机骑行信息截图（距离3km、时间15min）', 320);
+  setImg('phy8a_lc_mid_25_q26',     'assets/exams/phy8a-lc-mid-2025/q26.png',     '第26题图：高速公路区间测速标识牌（最高限速100km/h、前方区间测速长度66km）', 240);
+
+  // =========================================================================
+  // Paper #316: 2025年11月济南市章丘区八年级（上）期中物理真题卷（2025-2026学年）
+  // 27幅纯白底超清图（25幅5K 1:1原卷全彩/原色调精裁图完整保留彩色实景与虚线配色 + 2幅双色标准参考作图：Q20倾斜平面镜成像与Q21空气射向玻璃反射折射双光路） (phy8a-zq-mid-2025)
+  // =========================================================================
+  setImg('phy8a_zq_mid_25_q2',      'assets/exams/phy8a-zq-mid-2025/q2.png',      '第2题图：小球从A点沿直线运动到F点的频闪照片与刻度尺（0cm～13cm）', 580);
+  setImg('phy8a_zq_mid_25_q4',      'assets/exams/phy8a-zq-mid-2025/q4.png',      '第4题图：向东运动的物体A、B相对参考点O的s-t图像（B起点5m，A在3s出发，5s末相交于10m）', 250);
+  setImg('phy8a_zq_mid_25_q5',      'assets/exams/phy8a-zq-mid-2025/q5.png',      '第5题图：甲（音叉入水溅水花）、乙（真空罩抽气）、丙（水中音乐盒）、丁（齿轮撞击纸片）四幅课本插图', 580);
+  setImg('phy8a_zq_mid_25_q6',      'assets/exams/phy8a-zq-mid-2025/q6.png',      '第6题图：手机超声波指纹识别系统实物示意图', 210);
+  setImg('phy8a_zq_mid_25_q6_a',    'assets/exams/phy8a-zq-mid-2025/q6_a.png',    '第6题选项A：B、D最高等高，A、C居中等高，E最低（对应0.30/0.36/0.30/0.36/0.26ms）', 155);
+  setImg('phy8a_zq_mid_25_q6_b',    'assets/exams/phy8a-zq-mid-2025/q6_b.png',    '第6题选项B：B最高、D略低、C与E等低指纹示意图', 155);
+  setImg('phy8a_zq_mid_25_q6_c',    'assets/exams/phy8a-zq-mid-2025/q6_c.png',    '第6题选项C：A与E最高、B与D最低指纹示意图', 155);
+  setImg('phy8a_zq_mid_25_q6_d',    'assets/exams/phy8a-zq-mid-2025/q6_d.png',    '第6题选项D：A、C、E最高、D最低指纹示意图', 155);
+  setImg('phy8a_zq_mid_25_q7_a',    'assets/exams/phy8a-zq-mid-2025/q7_a.png',    '第7题选项A：光由水射入空气沿直线未偏折光路图', 155);
+  setImg('phy8a_zq_mid_25_q7_b',    'assets/exams/phy8a-zq-mid-2025/q7_b.png',    '第7题选项B：光由水斜射入空气远离法线偏折光路图（折射角大于入射角）', 155);
+  setImg('phy8a_zq_mid_25_q7_c',    'assets/exams/phy8a-zq-mid-2025/q7_c.png',    '第7题选项C：光由水斜射入空气靠近法线偏折光路图', 155);
+  setImg('phy8a_zq_mid_25_q7_d',    'assets/exams/phy8a-zq-mid-2025/q7_d.png',    '第7题选项D：光由空气斜射入水中靠近法线偏折光路图', 155);
+  setImg('phy8a_zq_mid_25_q8',      'assets/exams/phy8a-zq-mid-2025/q8.png',      '第8题图：探究平面镜成像特点实验装置图（玻璃、支架、白纸、点燃蜡烛A与蜡烛B）', 310);
+  setImg('phy8a_zq_mid_25_q9',      'assets/exams/phy8a-zq-mid-2025/q9.png',      '第9题图：塔式热发电系统定日镜M反射太阳光会聚到高塔顶部接收器B示意图', 260);
+  setImg('phy8a_zq_mid_25_q10',     'assets/exams/phy8a-zq-mid-2025/q10.png',     '第10题图：小明水平向左缓缓推动玻璃窗观察室内吊灯成像示意图', 210);
+  setImg('phy8a_zq_mid_25_q12',     'assets/exams/phy8a-zq-mid-2025/q12.png',     '第12题图：甲（弹奏古筝）、乙（音叉轻触乒乓球）、丙（医院B超）、丁（摩托车消声器）四连图', 600);
+  setImg('phy8a_zq_mid_25_q16',     'assets/exams/phy8a-zq-mid-2025/q16.png',     '第16题图：甲（两直角三角板卡测一元硬币直径2.00cm～4.50cm）与乙（机械停表局部放大读数32s）', 600);
+  setImg('phy8a_zq_mid_25_q17',     'assets/exams/phy8a-zq-mid-2025/q17.png',     '第17题图：白鹭向湖面俯冲捕食及其清晰水面倒影实景图', 250);
+  setImg('phy8a_zq_mid_25_q18',     'assets/exams/phy8a-zq-mid-2025/q18.png',     '第18题图：京昆高速蒲城出入口附近“日晷”实景图', 250);
+  setImg('phy8a_zq_mid_25_q20',     'assets/exams/phy8a-zq-mid-2025/q20.png',     '第20题图：倾斜平面镜MN与镜前竖直物体箭头AB作图原图', 220);
+  setImg('phy8a_zq_mid_25_q20_ans', 'assets/exams/phy8a-zq-mid-2025/q20_ans.png', '第20题参考作图：过A、B作MN蓝虚线垂线并标直角符号与等距记号，红虚线连对称虚像A\'B\'且A\'端标箭头', 540);
+  setImg('phy8a_zq_mid_25_q21',     'assets/exams/phy8a-zq-mid-2025/q21.png',     '第21题图：空气与玻璃交界面、蓝虚线法线及反射光线OC（与界面夹角40°）作图原图', 250);
+  setImg('phy8a_zq_mid_25_q21_ans', 'assets/exams/phy8a-zq-mid-2025/q21_ans.png', '第21题参考作图：空气法线左侧对称作实线入射光线AO并标入射角50°，玻璃法线右侧作靠近法线的实线折射光线OB', 540);
+  setImg('phy8a_zq_mid_25_q23',     'assets/exams/phy8a-zq-mid-2025/q23.png',     '第23题图：火车匀速从山崖驶向大桥（桥尾、桥头、向左速度箭头v、山崖）示意图', 580);
+  setImg('phy8a_zq_mid_25_q24',     'assets/exams/phy8a-zq-mid-2025/q24.png',     '第24题图：玻璃真空钟罩声学实验装置图（轻质小球、发声体、特殊装置、抽气口）', 230);
+  setImg('phy8a_zq_mid_25_q25',     'assets/exams/phy8a-zq-mid-2025/q25.png',     '第25题图：甲（竖直纸板ABCD探究反射）、乙（向后倾斜纸板）、丙（液面微变监视器S₁与S₂）三图合集', 640);
+  setImg('phy8a_zq_mid_25_q26',     'assets/exams/phy8a-zq-mid-2025/q26.png',     '第26题图：图1（甲秦代木牍放大、乙太阳光测焦距10.0cm、丙光具座25/50/67cm成像）、图2（无人机）与图3（主光轴a、F、b、c、d）', 640);
+
+  // =========================================================================
+  // Paper #317: 2026年11月济南市历下区九年级（上）期中语文真题卷（2026-2027学年）
+  // 2幅纯白底超清原卷精裁图（第4题【观展·鉴峥嵘】手编草鞋/半条被子/金色鱼钩三栏展品表 + 第5题【留言·传薪火】大前提/小前提/结论留言提纲图） (cn9a-lx-mid-2026)
+  // =========================================================================
+  setImg('cn9a_lx_mid_26_q4_table', 'assets/exams/cn9a-lx-mid-2026/q4_exhibit_table.png', '第4题【观展·鉴峥嵘】三栏展品表：手编草鞋、半条被子、金色鱼钩（含原卷实绘插图与楷体说明）', 660);
+  setImg('cn9a_lx_mid_26_q5_outline', 'assets/exams/cn9a-lx-mid-2026/q5_outline.png', '第5题【留言·传薪火】留言提纲演绎推理流程图：大前提“一切宝贵的精神财富都值得代代传承。”→ 小前提（1）→ 结论（2）', 620);
 })();
