@@ -578,3 +578,23 @@
   - 2026.1 历下八上期末数学（与库内 jn-8-math-a-lixia-fin-2026 重复，已留存 6 页官方答案）：https://www.xiaohongshu.com/discovery/item/6b23bc7a0000000004027bc6
   - 2026.1 高新八上期末数学（与库内 jn-8-math-a-gaoxin-fin-2026 重复）：https://www.xiaohongshu.com/discovery/item/6b25f220000000000d03b140
   - 待用户确认区属/年月的 8 页《九年级数学学情调研》PDF（Q1左视图、Q6 285社区垃圾分类、Q21 幻方/数独/华容道/鲁班锁盲盒，已转超清 PNG 暂存于 scratch/p295_gx9am_mid_26/，待确认后入库）
+### Batch 11 突破 300 套大关：双 7/7 数学全满贯 + 2026.11 七上期中 + 莱芜五四制 + 市中八上（#298–#304）
+- **#298 2026.11 章丘区九上期中数学（达成 2026.11 九上期中数学 7/7 七区全满贯！25题150分，26幅超清图）**：用户上传PDF 章丘区数学试卷-九年级数学学情调研.pdf ｜ 小红书核证（2026-11-13）：https://www.xiaohongshu.com/discovery/item/6af6f3af0000000025009430
+- **#299 2025.11 历下区九上期中数学（达成 2025.11 九上期中数学 7/7 七区全满贯！25题150分，30幅超清图，独立勘误4处网传答案）**：https://www.xiaohongshu.com/discovery/item/6ae2d78c0000000035008310
+- **#300 2026.11 槐荫区七上期中数学（里程碑第300套！26题150分，17幅超清图）**：https://www.xiaohongshu.com/discovery/item/6aeacbb50000000016033efa
+- **#301 2026.11 天桥区七上期中数学（25题150分，17幅超清图）**：https://www.xiaohongshu.com/discovery/item/6ae9e8c1000000000502e47f
+- **#302 2026.11 历城区七上期中数学（23题150分，23幅超清图）**：https://www.xiaohongshu.com/discovery/item/6af7ca40000000002a00d96f
+- **#303 2026.1 莱芜区八上期末数学（鲁教版五四制初三上，25题150分，16幅4K原图与矢量精绘解析图；Q14原图擦除数字透明通解）**：https://v.douyin.com/CMywtNwmTrg/ (https://www.douyin.com/note/7600961045902190766)
+- **#304 2025.11 市中区八上期中数学（25题150分，18幅纯白去笔迹超清图，独立勘误原卷Q23(3)红笔算错）**：https://v.douyin.com/A25bJ9rZTaE/ (https://www.douyin.com/note/7697857384693608817)
+- **排重 / 外地卷拦截 / 缺题拦截归档（未入库）**：
+  - 外地卷拦截——高新区九上英语期末试题（120分陕西/西安高新区中考题型“听选答案+听填信息+语法选择+书面表达15分”，非济南150分结构）：https://v.douyin.com/S65pOivZT68/ (https://www.douyin.com/note/7599168802324163494)
+  - 缺题拦截——2025.12 章丘区八上月考英语（原图第9页从Q78截断且缺失Q79–Q80共3道情境运用题，坚持绝不伪造原题原则暂不入库）：https://v.douyin.com/U_BcixZjF3I/ (https://www.douyin.com/note/7588008087401101306)
+  - 标题误标排重——2026章丘九上期末数学（印刷卷头实为 2025-2026 槐荫九上期末数学，与 jn-9-math-a-huaiyin-fin-2026 重复）：https://www.xiaohongshu.com/discovery/item/69869bc6000000001d025929
+  - 排重——2025-2026 历下九上期中数学（与 #299 jn-9-math-a-lixia-mid-2025 重复）：https://v.douyin.com/8ZlobbtdHls/ (https://www.douyin.com/note/7571331445453936361)
+  - 宣传帖（仅首页1/8页无完整试题）——2025.11 章丘初中期中数学：https://v.douyin.com/EuPGcsuZYEs/ (https://www.douyin.com/note/7575012609763646309)
+  - 排重——2026.6 天桥八下期末英语（与 jn-8-eng-b-tianqiao-fin-2026 重复）：https://v.douyin.com/ZSq9D0wP0BU/
+  - 排重——2025.11 天桥八上期中物理（与 #289 jn-8-phy-a-tianqiao-mid-2025 重复）：https://v.douyin.com/VLLC-2fyiQM/
+  - 排重——2025.11 历下七上期中数学（与 jn-7-math-a-lixia-mid-2025 重复）：https://www.xiaohongshu.com/discovery/item/6ad9acc80000000033037deb
+  - 排重——2025.11 历城八上期中数学（与 jn-8-math-a-licheng-mid-2025 重复）：https://www.xiaohongshu.com/discovery/item/6ae0b69f000000003501990b
+  - 排重——2026.11 高新七上期中英语（与 jn-7-eng-a-gaoxin-mid-2026 重复）：https://www.xiaohongshu.com/discovery/item/6aeb0f5f00000000030047e0
+  - 排重——2026.11 历城八上期中数学（复发链接，与 jn-8-math-a-licheng-mid-2026 重复）：https://www.xiaohongshu.com/discovery/item/6af650fd000000002b029b3e
