@@ -4790,5 +4790,150 @@
         "district":  "长清区",
         "title":  "2026年11月济南市长清区九年级上学期期中语文真题卷（2026-2027学年）",
         "file":  "papers/jn-9-cn-a-changqing-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-a-licheng-fin-2024",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/65c233390000000011006cf4"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  346,
+        "district":  "历城区",
+        "title":  "2024年1月济南市历城区九年级上学期期末语文真题卷（2023-2024学年）",
+        "file":  "papers/jn-9-cn-a-licheng-fin-2024.js"
+    },
+    {
+        "id":  "jn-9-cn-a-gaoxin-fin-2024",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/65c59e47000000000a031e87"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  347,
+        "district":  "高新区",
+        "title":  "2024年1月济南市高新区九年级上学期期末语文真题卷（2023-2024学年）",
+        "file":  "papers/jn-9-cn-a-gaoxin-fin-2024.js"
+    },
+    {
+        "id":  "jn-9-eng-b-changqing-mock2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a1fe7770000000007029e92"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  348,
+        "district":  "长清区",
+        "title":  "2026年5月济南市长清区九年级中考二模英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-eng-b-changqing-mock2-2026.js"
+    },
+    {
+        "id":  "jn-9-eng-b-changqing-ym1-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69d8ee5e0000000023010b0f"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  349,
+        "district":  "长清区",
+        "title":  "2026年4月济南市长清区九年级中考一模英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-eng-b-changqing-ym1-2026.js"
+    },
+    {
+        "id":  "jn-9-eng-b-changqing-ym1-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/67eb1407000000001200cd21"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  350,
+        "district":  "长清区",
+        "title":  "2025年3月济南市长清区九年级中考一模英语真题卷（2024-2025学年）",
+        "file":  "papers/jn-9-eng-b-changqing-ym1-2025.js"
+    },
+    {
+        "id":  "jn-9-eng-b-changqing-mock2-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/681e1072000000002301368c"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  351,
+        "district":  "长清区",
+        "title":  "2025年5月济南市长清区九年级中考二模英语真题卷（2024-2025学年）",
+        "file":  "papers/jn-9-eng-b-changqing-mock2-2025.js"
+    },
+    {
+        "id":  "jn-8-eng-a-changqing-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6918411900000000070344d8"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  352,
+        "district":  "长清区",
+        "title":  "2025年11月济南市长清区八年级上学期期中英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-eng-a-changqing-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-eng-b-changqing-fin-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/68995983000000002301bf0c",
+                           "https://www.xiaohongshu.com/discovery/item/6a348c8000000000220087b8"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  353,
+        "district":  "长清区",
+        "title":  "2025年6月济南市长清区八年级下学期期末英语真题卷（2024-2025学年）",
+        "file":  "papers/jn-8-eng-b-changqing-fin-2025.js"
+    },
+    {
+        "id":  "jn-9-math-b-changqing-ym1-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69d7a4430000000023011f6f",
+                           "https://www.xiaohongshu.com/discovery/item/69e08fe400000000230046bc"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  354,
+        "district":  "长清区",
+        "title":  "2026年4月济南市长清区九年级中考一模数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-math-b-changqing-ym1-2026.js"
+    },
+    {
+        "id":  "jn-8-phy-b-shizhong-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69f1ae800000000035025165"
+                       ],
+        "subject":  "物理",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  355,
+        "district":  "市中区",
+        "title":  "2026年4月济南市市中区八年级下学期期中物理真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-phy-b-shizhong-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-phy-a-changqing-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6ad9af8a000000002b01eb7d"
+                       ],
+        "subject":  "物理",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  356,
+        "district":  "长清区",
+        "title":  "2025年11月济南市长清区九年级上学期期中物理真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-phy-a-changqing-mid-2025.js"
     }
 ]

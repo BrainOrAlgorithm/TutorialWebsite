@@ -355,3 +355,18 @@
 | 343 | `jn-9-cn-a-tianqiao-mid-2025` | 2025年11月济南市天桥区九年级上学期期中语文真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/69159bc80000000007003048 |
 | 344 | `jn-9-cn-a-gaoxin-mid-2026` | 2026年11月济南市高新区九年级上学期期中语文真题卷（2026-2027学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6af1a28d0000000036019005 |
 | 345 | `jn-9-cn-a-changqing-mid-2026` | 2026年11月济南市长清区九年级上学期期中语文真题卷（2026-2027学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6afaf476000000002c00d636 |
+
+### Batch 19（#346–#356：长清区英语6套+一模数学+九上物理大爆发 + 2024历城/高新九上期末语文 + 市中八下期中物理，全站突破 15,000 题！）
+| # | 试卷 ID | 标题 | 来源类型 | 来源链接 |
+|---|---|---|---|---|
+| 346 | `jn-9-cn-a-licheng-fin-2024` | 2024年1月济南市历城区九年级上学期期末语文真题卷（2023-2024学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/65c233390000000011006cf4 |
+| 347 | `jn-9-cn-a-gaoxin-fin-2024` | 2024年1月济南市高新区九年级上学期期末语文真题卷（2023-2024学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/65c59e47000000000a031e87 |
+| 348 | `jn-9-eng-b-changqing-mock2-2026` | 2026年5月济南市长清区九年级中考二模英语真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6a1fe7770000000007029e92 |
+| 349 | `jn-9-eng-b-changqing-ym1-2026` | 2026年4月济南市长清区九年级中考一模英语真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/69d8ee5e0000000023010b0f |
+| 350 | `jn-9-eng-b-changqing-ym1-2025` | 2025年3月济南市长清区九年级中考一模英语真题卷（2024-2025学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/67eb1407000000001200cd21 |
+| 351 | `jn-9-eng-b-changqing-mock2-2025` | 2025年5月济南市长清区九年级中考二模英语真题卷（2024-2025学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/681e1072000000002301368c |
+| 352 | `jn-8-eng-a-changqing-mid-2025` | 2025年11月济南市长清区八年级上学期期中英语真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6918411900000000070344d8 |
+| 353 | `jn-8-eng-b-changqing-fin-2025` | 2025年6月济南市长清区八年级下学期期末英语真题卷（2024-2025学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/68995983000000002301bf0c + 6a348c8000000000220087b8 |
+| 354 | `jn-9-math-b-changqing-ym1-2026` | 2026年4月济南市长清区九年级中考一模数学真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/69d7a4430000000023011f6f + 69e08fe400000000230046bc |
+| 355 | `jn-8-phy-b-shizhong-mid-2026` | 2026年4月济南市市中区八年级下学期期中物理真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/69f1ae800000000035025165 |
+| 356 | `jn-9-phy-a-changqing-mid-2025` | 2025年11月济南市长清区九年级上学期期中物理真题卷（2025-2026学年） | xiaohongshu | https://www.xiaohongshu.com/discovery/item/6ad9af8a000000002b01eb7d |

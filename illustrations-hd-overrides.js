@@ -6951,4 +6951,185 @@
   // 1幅纯白底超清原卷精裁图（第4–5题“DeepSeek 信息搜索流程图”，16px纯白留白、零水印、原灰阶完整保留） (cn9a-cq-mid-2026)
   // =========================================================================
   setImg('cn9a_cq_mid_26_q4_5_deepseek', 'assets/exams/cn9a-cq-mid-2026/q4_5_deepseek.png', '第4–5题图：DeepSeek 信息搜索流程图（明确检索需求→提炼关键词→选择提问模式[开启联网搜索(时效性事实)/开启深度思考(分析/写作)/上传附件(长文档/图片)]→编写提示语→阅读并筛选结果→追问迭代优化→结果满意？[否→返回编写提示语/是→交叉核验来源]→来源可信？[不可信→重新核查/可信→分类保存并注明出处]→结束）', 380);
+
+  // =========================================================================
+  // Paper #346: 2024年1月济南市历城区九年级上学期期末语文真题卷（2023-2024学年）
+  // 1幅纯白底超清原卷精裁图（第16(1)题名著阅读“积累卡片”合并单元格表格，16px纯白留白、零水印） (cn9a-lc-fin-2024)
+  // =========================================================================
+  setImg('cn9a_lc_fin_24_q16_card', 'assets/exams/cn9a-lc-fin-2024/q16_card_table.png', '第16(1)题图：名著阅读“积累卡片”表格（感悟、相遇：《水浒传》李逵与宋江、《西游记》待补写）', 680);
+
+  // =========================================================================
+  // Paper #348: 2026年5月济南市长清区九年级中考二模英语真题卷（2025-2026学年）
+  // 11幅纯白底无水印超清原卷精裁图（阅读A羽绒服绒子结构实拍标注图、阅读C第32题坐标关系图选项A-D、情境运用Q76-Q80五幅看图写句原图、Q81作文思维导图 Life during breaks，原灰阶层次100%完整保留） (eng9b-cq-ym2-2026)
+  // =========================================================================
+  setImg('eng9b_cq_ym2_26_read_a',     'assets/exams/eng9b-cq-ym2-2026/read_a_down_cluster.png', '阅读理解A篇图：羽绒服保暖原理——绒子（Down cluster）、绒丝（Down fibers）与绒核（Central core）结构示意', 340);
+  setImg('eng9b_cq_ym2_26_q32_a',      'assets/exams/eng9b-cq-ym2-2026/q32_a.png',               '第32题选项A坐标图：感受器数量(x)与灵敏度(y)呈正比例上升关系', 145);
+  setImg('eng9b_cq_ym2_26_q32_b',      'assets/exams/eng9b-cq-ym2-2026/q32_b.png',               '第32题选项B坐标图：感受器数量(x)与灵敏度(y)呈线性下降关系', 145);
+  setImg('eng9b_cq_ym2_26_q32_c',      'assets/exams/eng9b-cq-ym2-2026/q32_c.png',               '第32题选项C坐标图：先上升后下降曲线', 145);
+  setImg('eng9b_cq_ym2_26_q32_d',      'assets/exams/eng9b-cq-ym2-2026/q32_d.png',               '第32题选项D坐标图：先下降后上升曲线', 145);
+  setImg('eng9b_cq_ym2_26_q76',        'assets/exams/eng9b-cq-ym2-2026/q76.png',                 '第76题情境运用图：指针指向7点整（7:00）的圆形时钟', 180);
+  setImg('eng9b_cq_ym2_26_q77',        'assets/exams/eng9b-cq-ym2-2026/q77.png',                 '第77题情境运用图：四名学生合作植树（挖土、扶树苗、提水）', 220);
+  setImg('eng9b_cq_ym2_26_q78',        'assets/exams/eng9b-cq-ym2-2026/q78.png',                 '第78题情境运用图：“母亲节快乐”温馨亲子拥抱插画', 210);
+  setImg('eng9b_cq_ym2_26_q79',        'assets/exams/eng9b-cq-ym2-2026/q79.png',                 '第79题情境运用图：面颊发红发烧卧床休息的男孩', 210);
+  setImg('eng9b_cq_ym2_26_q80',        'assets/exams/eng9b-cq-ym2-2026/q80.png',                 '第80题情境运用图：标注“100%棉”的长袖衬衫', 180);
+  setImg('eng9b_cq_ym2_26_q81_mindmap','assets/exams/eng9b-cq-ym2-2026/q81_mindmap.png',         '第81题写作要点思维导图：Life during breaks（Changes / Activities / Feelings）', 460);
+
+  // =========================================================================
+  // Paper #349: 2026年4月济南市长清区九年级中考一模英语真题卷（2025-2026学年）
+  // 9幅纯白底无水印超清原卷精裁图（阅读A生活技能调研饼图与选项图、第23题5幅生活技能图标、阅读C《秋词》刘禹锡图文卡片、第40题蛇类恐惧逻辑框图、第76–80题5幅情境运用看图写话原图，纯白留白、原灰阶100%完整保留） (eng9b-cq-ym1-2026)
+  // =========================================================================
+  setImg('eng9b_cq_ym1_26_read_a', 'assets/exams/eng9b-cq-ym1-2026/read_a_survey.png', '阅读理解A篇原卷调研图表：青年是否需要学习生活技能（92.9%赞成饼图）及五大想学生活技能占比（整理收纳46.2%、烹饪45.2%、做家务40.8%、急救33.9%、采购食材31.8%）', 560);
+  setImg('eng9b_cq_ym1_26_q23',    'assets/exams/eng9b-cq-ym1-2026/q23.png',           '第23题原卷五幅生活技能图标（①拖把与水桶、②折叠整齐的衣物、③购物车、④炉灶煮锅、⑤急救箱）', 480);
+  setImg('eng9b_cq_ym1_26_read_c', 'assets/exams/eng9b-cq-ym1-2026/read_c.png',        '阅读理解C篇原卷插图：刘禹锡《秋词》（Autumn Thoughts）中英对照水墨配图', 340);
+  setImg('eng9b_cq_ym1_26_q40',    'assets/exams/eng9b-cq-ym1-2026/q40.png',           '第40题原卷三栏逻辑框图：人类怕蛇成因与蛇类生态保护逻辑链', 540);
+  setImg('eng9b_cq_ym1_26_q76',    'assets/exams/eng9b-cq-ym1-2026/q76.png',           '第76题情境运用原卷配图：一棵绿树', 190);
+  setImg('eng9b_cq_ym1_26_q77',    'assets/exams/eng9b-cq-ym1-2026/q77.png',           '第77题情境运用原卷配图：一杯酸奶', 190);
+  setImg('eng9b_cq_ym1_26_q78',    'assets/exams/eng9b-cq-ym1-2026/q78.png',           '第78题情境运用原卷配图：男孩在打乒乓球', 190);
+  setImg('eng9b_cq_ym1_26_q79',    'assets/exams/eng9b-cq-ym1-2026/q79.png',           '第79题情境运用原卷配图：孩子提着篮子看望祖父母', 190);
+  setImg('eng9b_cq_ym1_26_q80',    'assets/exams/eng9b-cq-ym1-2026/q80.png',           '第80题情境运用原卷配图：三条标价围巾（¥128、¥89、¥56）', 190);
+
+  // =========================================================================
+  // Paper #350: 2025年3月济南市长清区九年级中考一模英语真题卷（2024-2025学年）
+  // 11幅纯白底无水印超清原卷精裁图（阅读A四组涂鸦性格对照表、第34题篇章结构图A–D、阅读七选五中巴航天合作协议配图、情景运用Q76–80五图含哪吒与春晚宇树人形机器人） (eng9b-cq-ym1-2025)
+  // =========================================================================
+  setImg('eng9b_cq_ym1_25_read_a',  'assets/exams/eng9b-cq-ym1-2025/read_a.png',  '阅读理解A篇：Different Doodles (涂鸦), Different Characters! 四组涂鸦性格对照表', 580);
+  setImg('eng9b_cq_ym1_25_q34_a',   'assets/exams/eng9b-cq-ym1-2025/q34_a.png',   '第34题选项A篇章结构图（P1→P2/P3/P4→P5→P6）', 140);
+  setImg('eng9b_cq_ym1_25_q34_b',   'assets/exams/eng9b-cq-ym1-2025/q34_b.png',   '第34题选项B篇章结构图（P1→P2→P3/P4/P5→P6）', 140);
+  setImg('eng9b_cq_ym1_25_q34_c',   'assets/exams/eng9b-cq-ym1-2025/q34_c.png',   '第34题选项C篇章结构图（P1→P2/P3/P4/P5/P6）', 140);
+  setImg('eng9b_cq_ym1_25_q34_d',   'assets/exams/eng9b-cq-ym1-2025/q34_d.png',   '第34题选项D篇章结构图（P1→P2/P3/P4/P5→P6）', 140);
+  setImg('eng9b_cq_ym1_25_read_75', 'assets/exams/eng9b-cq-ym1-2025/read_75.png', '阅读七选五配图：中巴载人航天合作协议签署现场', 260);
+  setImg('eng9b_cq_ym1_25_q76',     'assets/exams/eng9b-cq-ym1-2025/q76.png',     '第76题情景运用配图：背书包步行上学的小男孩', 220);
+  setImg('eng9b_cq_ym1_25_q77',     'assets/exams/eng9b-cq-ym1-2025/q77.png',     '第77题情景运用配图：晴天放风筝的小女孩', 220);
+  setImg('eng9b_cq_ym1_25_q78',     'assets/exams/eng9b-cq-ym1-2025/q78.png',     '第78题情景运用配图：植树的小男孩', 220);
+  setImg('eng9b_cq_ym1_25_q79',     'assets/exams/eng9b-cq-ym1-2025/q79.png',     '第79题情景运用配图：哪吒（我命由我不由天）', 220);
+  setImg('eng9b_cq_ym1_25_q80',     'assets/exams/eng9b-cq-ym1-2025/q80.png',     '第80题情景运用配图：春晚舞台上起舞的宇树人形机器人', 220);
+
+  // =========================================================================
+  // Paper #351: 2025年5月济南市长清区九年级中考二模英语真题卷（2024-2025学年）
+  // 7幅纯白底无水印超清原卷精裁图（阅读A篇对话漫画横幅 + 第22题五步实验图①–⑤ + 情境运用第76–80题5幅原卷插图，16px纯白留白、原灰阶完整保留） (eng9b-cq-ym2-2025)
+  // =========================================================================
+  setImg('eng9b_cq_ym2_25_read_a', 'assets/exams/eng9b-cq-ym2-2025/read_a_comic.png', '阅读理解A篇原卷漫画：父子仰望天空云朵对话（Daddy, look up the sky! / Let\'s do an experiment to make our own cloud!）', 640);
+  setImg('eng9b_cq_ym2_25_q22',    'assets/exams/eng9b-cq-ym2-2025/q22_steps.png',    '第22题原卷图示：“制造云朵”实验五步操作示意图①②③④⑤', 640);
+  setImg('eng9b_cq_ym2_25_q76',    'assets/exams/eng9b-cq-ym2-2025/q76.png',          '第76题情境运用原卷配图：山中露营帐篷与篝火', 220);
+  setImg('eng9b_cq_ym2_25_q77',    'assets/exams/eng9b-cq-ym2-2025/q77.png',          '第77题情境运用原卷配图：足球', 220);
+  setImg('eng9b_cq_ym2_25_q78',    'assets/exams/eng9b-cq-ym2-2025/q78.png',          '第78题情境运用原卷配图：拄双拐、腿脚受伤的男孩', 220);
+  setImg('eng9b_cq_ym2_25_q79',    'assets/exams/eng9b-cq-ym2-2025/q79.png',          '第79题情境运用原卷配图：电影院建筑（招牌“电影院”）', 220);
+  setImg('eng9b_cq_ym2_25_q80',    'assets/exams/eng9b-cq-ym2-2025/q80.png',          '第80题情境运用原卷配图：写有“作业”二字的练习本', 220);
+
+  // =========================================================================
+  // Paper #352: 2025年11月济南市长清区八年级上学期期中英语真题卷（2025-2026学年）
+  // 6幅纯白底无水印1:1超清原卷精裁图（阅读理解A篇 TDS 亲子科学体验馆海报 + 情境运用 Q76–Q80 五幅实景照片，100%保留原灰阶与色彩） (eng8a-cq-mid-2025)
+  // =========================================================================
+  setImg('eng8a_cq_mid_25_read_a', 'assets/exams/eng8a-cq-mid-2025/read_a.png', '阅读理解A篇：Welcome to Top Discovery (发现) Space (TDS)! 亲子科学体验馆宣传海报（含家庭实验配图、活动清单、规则、营业时间与票价）', 540);
+  setImg('eng8a_cq_mid_25_q76',    'assets/exams/eng8a-cq-mid-2025/q76.png',    '第76题情境运用图：攀登岩石山峰（go to / climb the mountains）', 230);
+  setImg('eng8a_cq_mid_25_q77',    'assets/exams/eng8a-cq-mid-2025/q77.png',    '第77题情境运用图：女孩在阳台提壶给盆栽植物/花浇水（water the plants / flowers）', 230);
+  setImg('eng8a_cq_mid_25_q78',    'assets/exams/eng8a-cq-mid-2025/q78.png',    '第78题情境运用图：Tom 参加夏令营（summer camp）', 230);
+  setImg('eng8a_cq_mid_25_q79',    'assets/exams/eng8a-cq-mid-2025/q79.png',    '第79题情境运用图：跑道赛跑中 Tina 领先 Emma 率先冲线（Tina runs faster than Emma）', 230);
+  setImg('eng8a_cq_mid_25_q80',    'assets/exams/eng8a-cq-mid-2025/q80.png',    '第80题情境运用图：蓝鲸跃出海面“世界之最”（the largest / biggest / heaviest animal in the world / on earth）', 230);
+
+  // =========================================================================
+  // Paper #353: 2025年6月济南市长清区八年级下学期期末英语真题卷（2024-2025学年）
+  // 11幅纯白底无水印原生全彩超清原卷精裁图（阅读A四家餐厅彩色菜单表、阅读C第34题篇章结构图选项A–D、阅读D篇DeepSeek-R1配图、情境运用第76–80题5幅全彩看图写话原图，纯白留白、原色阶100%完整保留） (eng8b-cq-fin-2025)
+  // =========================================================================
+  setImg('eng8b_cq_fin_25_read_a', 'assets/exams/eng8b-cq-fin-2025/read_a_restaurants.png', '阅读理解A篇原卷全彩餐饮信息表：McDonald\'s、Pizza Hut、Subway、Papa John\'s 电话、地址、营业时间及餐食饮品', 460);
+  setImg('eng8b_cq_fin_25_q34_a',  'assets/exams/eng8b-cq-fin-2025/q34_a.png',              '第34题选项A篇章结构图：①总领 → ②③④ 与 ⑤⑥ 两大部分', 175);
+  setImg('eng8b_cq_fin_25_q34_b',  'assets/exams/eng8b-cq-fin-2025/q34_b.png',              '第34题选项B篇章结构图：①总领 → ②③ 与 ④⑤⑥ 两大部分', 175);
+  setImg('eng8b_cq_fin_25_q34_c',  'assets/exams/eng8b-cq-fin-2025/q34_c.png',              '第34题选项C篇章结构图：① → ② → ③④⑤⑥', 150);
+  setImg('eng8b_cq_fin_25_q34_d',  'assets/exams/eng8b-cq-fin-2025/q34_d.png',              '第34题选项D篇章结构图：①总起 → ②③④⑤并列 → ⑥总结', 150);
+  setImg('eng8b_cq_fin_25_read_d', 'assets/exams/eng8b-cq-fin-2025/read_d_deepseek.png',    '阅读理解D篇原卷插图：DeepSeek-R1 标志与“Out Of Control”配图', 220);
+  setImg('eng8b_cq_fin_25_q76',    'assets/exams/eng8b-cq-fin-2025/q76.png',                '第76题情境运用原卷全彩配图：放满待洗碗碟的水槽（洗碗 do the dishes）', 200);
+  setImg('eng8b_cq_fin_25_q77',    'assets/exams/eng8b-cq-fin-2025/q77.png',                '第77题情境运用原卷全彩配图：珠穆朗玛峰日出山峰（Qomolangma）', 200);
+  setImg('eng8b_cq_fin_25_q78',    'assets/exams/eng8b-cq-fin-2025/q78.png',                '第78题情境运用原卷全彩配图：《金银岛》（Treasure Island）图书封面', 160);
+  setImg('eng8b_cq_fin_25_q79',    'assets/exams/eng8b-cq-fin-2025/q79.png',                '第79题情境运用原卷全彩配图：河南博物馆建筑与标识（Henan Museum）', 210);
+  setImg('eng8b_cq_fin_25_q80',    'assets/exams/eng8b-cq-fin-2025/q80.png',                '第80题情境运用原卷全彩配图：红色自行车与“两年”标注', 200);
+
+  // =========================================================================
+  // Paper #354: 2026年4月济南市长清区九年级中考一模数学真题卷（2025-2026学年）
+  // 22幅纯白底无水印超清原卷精裁图（第2题立体图及A–D视图、第4题传统纹样A–D、第8–9题、第13–15题、第18–25题原卷几何坐标与统计实景配图，16px纯白留白、原灰阶100%完整保留） (math9b-cq-ym1-2026)
+  // =========================================================================
+  setImg('math9b_cq_ym1_26_q2',   'assets/exams/math9b-cq-ym1-2026/q2.png',   '第2题立体图：带斜坡切面几何体（标注“从正面看”箭头）', 220);
+  setImg('math9b_cq_ym1_26_q2_a', 'assets/exams/math9b-cq-ym1-2026/q2_a.png', '第2题选项A：竖直矩形含内部水平分割线（左视图）', 120);
+  setImg('math9b_cq_ym1_26_q2_b', 'assets/exams/math9b-cq-ym1-2026/q2_b.png', '第2题选项B：无分割线竖直矩形', 120);
+  setImg('math9b_cq_ym1_26_q2_c', 'assets/exams/math9b-cq-ym1-2026/q2_c.png', '第2题选项C：水平矩形含内部竖直分割线（俯视图）', 140);
+  setImg('math9b_cq_ym1_26_q2_d', 'assets/exams/math9b-cq-ym1-2026/q2_d.png', '第2题选项D：左平右斜上升的五边形正面轮廓（主视图）', 150);
+  setImg('math9b_cq_ym1_26_q4_a', 'assets/exams/math9b-cq-ym1-2026/q4_a.png', '第4题选项A：传统如意云卷纹样（仅轴对称图形）', 150);
+  setImg('math9b_cq_ym1_26_q4_b', 'assets/exams/math9b-cq-ym1-2026/q4_b.png', '第4题选项B：四向对称传统团花纹样（既是轴对称又是中心对称图形）', 145);
+  setImg('math9b_cq_ym1_26_q4_c', 'assets/exams/math9b-cq-ym1-2026/q4_c.png', '第4题选项C：传统双旋回字纹样（仅中心对称图形）', 150);
+  setImg('math9b_cq_ym1_26_q4_d', 'assets/exams/math9b-cq-ym1-2026/q4_d.png', '第4题选项D：单涡旋云纹图案（非轴对称、非中心对称图形）', 135);
+  setImg('math9b_cq_ym1_26_q8',   'assets/exams/math9b-cq-ym1-2026/q8.png',   '第8题图：正六边形ABCDEF与以A为圆心、AB为半径的圆及阴影扇形ABF', 250);
+  setImg('math9b_cq_ym1_26_q9',   'assets/exams/math9b-cq-ym1-2026/q9.png',   '第9题图：△ABC尺规作∠ABC角平分线BD与线段CD垂直平分线PQ', 320);
+  setImg('math9b_cq_ym1_26_q13',  'assets/exams/math9b-cq-ym1-2026/q13.png',  '第13题图：儿童小推车示意图（AB ∥ CD，标注∠1、∠2、∠3）', 260);
+  setImg('math9b_cq_ym1_26_q14',  'assets/exams/math9b-cq-ym1-2026/q14.png',  '第14题图：新能源汽车快充折线ABC与普充线段AD电量-时间函数图象', 260);
+  setImg('math9b_cq_ym1_26_q15',  'assets/exams/math9b-cq-ym1-2026/q15.png',  '第15题图：正方形ABCD中△BEC沿BE翻折至△BEF，射线AF与BE交于G', 260);
+  setImg('math9b_cq_ym1_26_q18',  'assets/exams/math9b-cq-ym1-2026/q18.png',  '第18题图：菱形ABCD中边AB、BC上两点E、F，连AF与CE', 260);
+  setImg('math9b_cq_ym1_26_q19',  'assets/exams/math9b-cq-ym1-2026/q19.png',  '第19题图1–图3：古代提水器具桔槔实景图与旋转提水几何示意图', 640);
+  setImg('math9b_cq_ym1_26_q20',  'assets/exams/math9b-cq-ym1-2026/q20.png',  '第20题图：⊙O直径AB，CD⊥AB，CB交⊙O于F，切线EF交CD于E', 280);
+  setImg('math9b_cq_ym1_26_q21',  'assets/exams/math9b-cq-ym1-2026/q21.png',  '第21题扇形统计图：60秒跳绳次数A、B、C(20%)、D四组占比', 240);
+  setImg('math9b_cq_ym1_26_q22',  'assets/exams/math9b-cq-ym1-2026/q22.png',  '第22题配图：2026马年央视春晚《武BOT》人形机器人武术表演实景图', 320);
+  setImg('math9b_cq_ym1_26_q23',  'assets/exams/math9b-cq-ym1-2026/q23.png',  '第23题图与备用图：一次函数y=kx+b与反比例函数y=m/x(x>0)综合图', 560);
+  setImg('math9b_cq_ym1_26_q24',  'assets/exams/math9b-cq-ym1-2026/q24.png',  '第24题图1与图2：抛物线y=-(1/2)x²+bx+c与动点P面积最值及平移45°角综合图', 520);
+  setImg('math9b_cq_ym1_26_q25',  'assets/exams/math9b-cq-ym1-2026/q25.png',  '第25题图1–图3：平行四边形ABCD中一线三等角相似与对角线交点比例压轴图', 660);
+
+  // =========================================================================
+  // Paper #355: 2026年4月济南市市中区八年级下学期期中物理真题卷（2025-2026学年）
+  // 27幅纯白底无水印超清原卷全彩精裁图（26幅1:1原卷全彩/原灰阶配图：含蓝茶壶、撬瓶盖全彩图、北纬36°地形剖面、拦河坝/液压千斤顶/潜水器/客机四彩图、课本插图四彩图、鹊华水厂水塔、鲲龙AG600、轿车f-v图像、U形管液体压强/浮力因素/阿基米德原理三大实验图 + 1幅官方参考答案Q20浮力标准作图，16px纯白留白、原色彩与灰阶100%完整保留） (phy8b-sz-mid-2026)
+  // =========================================================================
+  setImg('phy8b_sz_mid_26_q2_a',    'assets/exams/phy8b-sz-mid-2026/q2_a.png',    '第2题选项A：U形管压强计示意图（一端连密闭金属盒，非连通器）', 150);
+  setImg('phy8b_sz_mid_26_q2_b',    'assets/exams/phy8b-sz-mid-2026/q2_b.png',    '第2题选项B：船闸连通器结构示意图（阀门A/B/C/D、闸室、上游、下游）', 180);
+  setImg('phy8b_sz_mid_26_q2_c',    'assets/exams/phy8b-sz-mid-2026/q2_c.png',    '第2题选项C：浅蓝色茶壶与壶盖小孔全彩示意图', 145);
+  setImg('phy8b_sz_mid_26_q2_d',    'assets/exams/phy8b-sz-mid-2026/q2_d.png',    '第2题选项D：洗手池下水道U形反水弯管示意图', 140);
+  setImg('phy8b_sz_mid_26_q3',      'assets/exams/phy8b-sz-mid-2026/q3.png',      '第3题图：图甲手拧瓶盖与图乙用勺子撬瓶盖边缘全彩对比图', 270);
+  setImg('phy8b_sz_mid_26_q4',      'assets/exams/phy8b-sz-mid-2026/q4.png',      '第4题图：沿北纬36°线中国地形剖面图（第一级阶梯青藏高原A、第二级阶梯黄土高原B/C、第三级阶梯华北平原D、黄海）', 480);
+  setImg('phy8b_sz_mid_26_q5',      'assets/exams/phy8b-sz-mid-2026/q5.png',      '第5题图：汽车沿路面快速向左行驶及车后方路两边树叶飘动方向A、B、C示意图', 235);
+  setImg('phy8b_sz_mid_26_q6',      'assets/exams/phy8b-sz-mid-2026/q6.png',      '第6题图：跳水运动员入水到部分露出水面五个阶段①②③④⑤示意图', 360);
+  setImg('phy8b_sz_mid_26_q7',      'assets/exams/phy8b-sz-mid-2026/q7.png',      '第7题图：烧杯水中漂浮的较大苹果与沉底的小小樱珠示意图', 185);
+  setImg('phy8b_sz_mid_26_q8',      'assets/exams/phy8b-sz-mid-2026/q8.png',      '第8题图：四个完全相同的小球在甲、乙、丙、丁四种等深液体中静止的浮沉对比图', 440);
+  setImg('phy8b_sz_mid_26_q9',      'assets/exams/phy8b-sz-mid-2026/q9.png',      '第9题图：机器狗搬运重物A示意图', 185);
+  setImg('phy8b_sz_mid_26_q10',     'assets/exams/phy8b-sz-mid-2026/q10.png',     '第10题图：身高170cm与身高160cm两位举重运动员举起同样重杠铃对比图', 230);
+  setImg('phy8b_sz_mid_26_q11',     'assets/exams/phy8b-sz-mid-2026/q11.png',     '第11题图：科技应用全彩四联图——甲（拦河坝）、乙（液压千斤顶）、丙（潜水器）、丁（飞机起飞）', 580);
+  setImg('phy8b_sz_mid_26_q12',     'assets/exams/phy8b-sz-mid-2026/q12.png',     '第12题图：课本插图全彩四联图——甲（侧壁开孔饮料瓶）、乙（热铁皮罐浇冷水变瘪）、丙（热气球升空）、丁（水中加盐鸡蛋悬浮）', 560);
+  setImg('phy8b_sz_mid_26_q14',     'assets/exams/phy8b-sz-mid-2026/q14.png',     '第14题图：潜艇从高密度水层潜航进入低密度水层遭遇“掉深”示意图（深度标尺0~900m）', 380);
+  setImg('phy8b_sz_mid_26_q16',     'assets/exams/phy8b-sz-mid-2026/q16.png',     '第16题图：自带吸管的创意玻璃杯示意图', 120);
+  setImg('phy8b_sz_mid_26_q17',     'assets/exams/phy8b-sz-mid-2026/q17.png',     '第17题图：托里拆利实验装置示意图（真空段20mm、水银柱高度差750mm、管口浸深10mm）', 150);
+  setImg('phy8b_sz_mid_26_q18',     'assets/exams/phy8b-sz-mid-2026/q18.png',     '第18题图：潜艇甲（浸没）和渔船乙（漂浮）由河里驶入海中示意图', 240);
+  setImg('phy8b_sz_mid_26_q19',     'assets/exams/phy8b-sz-mid-2026/q19.png',     '第19题图：机器工作时所做功与时间关系W-t图像（分段折线0~t₁与t₁~t₂）', 215);
+  setImg('phy8b_sz_mid_26_q20',     'assets/exams/phy8b-sz-mid-2026/q20.png',     '第20题图：水中下沉的重为2N的苹果及其重心O示意图', 190);
+  setImg('phy8b_sz_mid_26_q20_ans', 'assets/exams/phy8b-sz-mid-2026/q20_ans.png', '第20题官方参考作图：过苹果重心O竖直向上画出浮力示意图并标注F_浮', 200);
+  setImg('phy8b_sz_mid_26_q21',     'assets/exams/phy8b-sz-mid-2026/q21.png',     '第21题图：济南鹊华水厂反冲洗水塔实景图甲与水塔供水高度h₁=13m、h₂=10m示意图乙', 340);
+  setImg('phy8b_sz_mid_26_q22',     'assets/exams/phy8b-sz-mid-2026/q22.png',     '第22题图：我国自主研制的大型水陆两栖飞机“鲲龙AG600”停在水面上全彩实景图', 250);
+  setImg('phy8b_sz_mid_26_q23',     'assets/exams/phy8b-sz-mid-2026/q23.png',     '第23题图：某型号家用轿车行驶过程中阻力与速度关系f-v图像（v=100km/h时对应f=500N）', 520);
+  setImg('phy8b_sz_mid_26_q24',     'assets/exams/phy8b-sz-mid-2026/q24.png',     '第24题图：探究液体内部压强特点实验图甲（①~⑥）及改装双金属盒比较液体密度图乙（A、B烧杯）', 580);
+  setImg('phy8b_sz_mid_26_q25',     'assets/exams/phy8b-sz-mid-2026/q25.png',     '第25题图：探究浮力大小影响因素实验图甲（A 2.8N、B 2.4N、C 1.8N、D 1.8N）与图乙（圆锥体2.0N、圆柱体2.2N）', 600);
+  setImg('phy8b_sz_mid_26_q26',     'assets/exams/phy8b-sz-mid-2026/q26.png',     '第26题图：探究阿基米德原理实验步骤①~⑦（①空桶1.2N、②石块3.4N放大读数、③浸没2.0N、④桶水2.6N、⑤木块0.8N、⑥漂浮溢水、⑦桶水2.0N）', 580);
+
+  // =========================================================================
+  // Paper #359: 2025年11月济南市长清区九年级上学期期中物理真题卷（2025-2026学年）
+  // 26幅纯白底无水印1:1超清原卷精裁图与官方参考作图（蒸馏酿酒/海陆风/塑料袋静电/发光冰块与元件符号A-D/串并联实物与表盘/混动汽车热机效率/原电池电压表/储藏室与电热眼罩电路作图/气敏电阻API/水沸腾/比热容与热值/欧姆定律I-R全流程，100%保留原灰阶与色彩） (phy9a-cq-mid-2025)
+  // =========================================================================
+  setImg('phy9a_cq_mid_25_q3',      'assets/exams/phy9a-cq-mid-2025/q3.png',      '第3题图：蒸馏法酿酒原理装置图（烧瓶酒糟、冷凝器、冷却水、白酒接收瓶）', 390);
+  setImg('phy9a_cq_mid_25_q4',      'assets/exams/phy9a-cq-mid-2025/q4.png',      '第4题图：沿海海陆风示意图（陆地、海洋与向右飘向海洋的旗帜）', 220);
+  setImg('phy9a_cq_mid_25_q6',      'assets/exams/phy9a-cq-mid-2025/q6.png',      '第6题图：超市用手轻搓塑料袋使其分开实景图', 235);
+  setImg('phy9a_cq_mid_25_q7',      'assets/exams/phy9a-cq-mid-2025/q7.png',      '第7题图：入水即亮的感应发光冰块实景图', 195);
+  setImg('phy9a_cq_mid_25_q7_a',    'assets/exams/phy9a-cq-mid-2025/q7_a.png',    '第7题选项A：电源（电池）电路元件符号', 130);
+  setImg('phy9a_cq_mid_25_q7_b',    'assets/exams/phy9a-cq-mid-2025/q7_b.png',    '第7题选项B：插头引脚连接符号', 95);
+  setImg('phy9a_cq_mid_25_q7_c',    'assets/exams/phy9a-cq-mid-2025/q7_c.png',    '第7题选项C：插座触点连接符号', 100);
+  setImg('phy9a_cq_mid_25_q7_d',    'assets/exams/phy9a-cq-mid-2025/q7_d.png',    '第7题选项D：开关电路元件符号', 130);
+  setImg('phy9a_cq_mid_25_q8',      'assets/exams/phy9a-cq-mid-2025/q8.png',      '第8题图：两灯泡L₁、L₂串联及电压表测L₂两端电压实物电路图', 230);
+  setImg('phy9a_cq_mid_25_q9',      'assets/exams/phy9a-cq-mid-2025/q9.png',      '第9题图：图甲L₁、L₂并联含干路电流表A₁与L₂支路电流表A₂电路图及图乙电流表表盘（0.26A/1.3A）', 450);
+  setImg('phy9a_cq_mid_25_q10',     'assets/exams/phy9a-cq-mid-2025/q10.png',     '第10题图：灯泡L与滑动变阻器R串联、电压表测R两端电压的动态电路图', 225);
+  setImg('phy9a_cq_mid_25_q11',     'assets/exams/phy9a-cq-mid-2025/q11.png',     '第11题图：家用电火锅实景图', 210);
+  setImg('phy9a_cq_mid_25_q13',     'assets/exams/phy9a-cq-mid-2025/q13.png',     '第13题图：非晶体甲与晶体乙（熔点210℃、BC段2～4min）温度随加热时间变化T-t图像', 265);
+  setImg('phy9a_cq_mid_25_q14',     'assets/exams/phy9a-cq-mid-2025/q14.png',     '第14题图：图甲油电混合动力汽车结构、图乙汽油机做功冲程及图丙能流图（废气33%、冷却水30%、摩擦与辐射7%）', 580);
+  setImg('phy9a_cq_mid_25_q15',     'assets/exams/phy9a-cq-mid-2025/q15.png',     '第15题图：“探究电流与电阻的关系”实验电路甲、乙、丙三次改进对比图', 540);
+  setImg('phy9a_cq_mid_25_q18',     'assets/exams/phy9a-cq-mid-2025/q18.png',     '第18题图：盐水铜片锌片原电池与电压表表盘（0～3V量程读数0.6V）', 390);
+  setImg('phy9a_cq_mid_25_q20',     'assets/exams/phy9a-cq-mid-2025/q20.png',     '第20题图：危化品储藏室双锁电路作图待连元件图（开关S₁、S₂，电动机M与电源）', 200);
+  setImg('phy9a_cq_mid_25_q20_ans', 'assets/exams/phy9a-cq-mid-2025/q20_ans.png', '第20题参考电路图：开关S₁、开关S₂、电动机M与电源顺次串联成单一闭合回路', 210);
+  setImg('phy9a_cq_mid_25_q21',     'assets/exams/phy9a-cq-mid-2025/q21.png',     '第21题图：电加热眼罩实物佩戴示意图', 205);
+  setImg('phy9a_cq_mid_25_q21_ans', 'assets/exams/phy9a-cq-mid-2025/q21_ans.png', '第21题参考电路图：总开关S₁接干路，发热电阻R₁单独成支路并与R₂、S₂串联支路并联', 280);
+  setImg('phy9a_cq_mid_25_q23',     'assets/exams/phy9a-cq-mid-2025/q23.png',     '第23题图：电热脚垫铭牌（额定电压220V、频率50Hz、额定电流1.1A）', 275);
+  setImg('phy9a_cq_mid_25_q24',     'assets/exams/phy9a-cq-mid-2025/q24.png',     '第24题图：图甲定值电阻R₀与气敏电阻R串联检测电路及图乙空气污染指数API随1/R变化直线图像', 450);
+  setImg('phy9a_cq_mid_25_q25',     'assets/exams/phy9a-cq-mid-2025/q25.png',     '第25题图：图甲水沸腾实验装置、图乙温度计示数（61℃）及图丙小丽与小敏水的沸腾T-t图像（沸点98℃）', 490);
+  setImg('phy9a_cq_mid_25_q26',     'assets/exams/phy9a-cq-mid-2025/q26.png',     '第26题图：图甲沙子与水吸热装置、图乙燃料1与燃料2放热装置及图丙燃料加热水T-t图像', 620);
+  setImg('phy9a_cq_mid_25_q27',     'assets/exams/phy9a-cq-mid-2025/q27.png',     '第27题图：图甲待补连探究电流与电阻关系实物电路、图乙电流表表盘（0.20A）及图丙I-R空白方格纸', 620);
+  setImg('phy9a_cq_mid_25_q27_ans', 'assets/exams/phy9a-cq-mid-2025/q27_ans.png', '第27题参考作图：左图(1)定值电阻R右接线柱连滑动变阻器左下接线柱A；右图(4)I-R坐标描点与反比例平滑曲线', 540);
 })();

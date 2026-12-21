@@ -650,3 +650,18 @@
 - [Batch 18 #344] `jn-9-cn-a-gaoxin-mid-2026` | https://www.xiaohongshu.com/discovery/item/6af1a28d0000000036019005
 - [Batch 18 #345] `jn-9-cn-a-changqing-mid-2026` | https://www.xiaohongshu.com/discovery/item/6afaf476000000002c00d636
 - [Rejected Non-Jinan CN25] Chengdu Gaoxin A/B paper (100+50pts) | https://www.xiaohongshu.com/discovery/item/69619af90000000022022f21
+
+- [Batch 19 #346] `jn-9-cn-a-licheng-fin-2024` | https://www.xiaohongshu.com/discovery/item/65c233390000000011006cf4
+- [Batch 19 #347] `jn-9-cn-a-gaoxin-fin-2024` | https://www.xiaohongshu.com/discovery/item/65c59e47000000000a031e87
+- [Batch 19 #348] `jn-9-eng-b-changqing-mock2-2026` | https://www.xiaohongshu.com/discovery/item/6a1fe7770000000007029e92
+- [Batch 19 #349] `jn-9-eng-b-changqing-ym1-2026` | https://www.xiaohongshu.com/discovery/item/69d8ee5e0000000023010b0f
+- [Batch 19 #350] `jn-9-eng-b-changqing-ym1-2025` | https://www.xiaohongshu.com/discovery/item/67eb1407000000001200cd21
+- [Batch 19 #351] `jn-9-eng-b-changqing-mock2-2025` | https://www.xiaohongshu.com/discovery/item/681e1072000000002301368c
+- [Batch 19 #352] `jn-8-eng-a-changqing-mid-2025` | https://www.xiaohongshu.com/discovery/item/6918411900000000070344d8
+- [Batch 19 #353] `jn-8-eng-b-changqing-fin-2025` | https://www.xiaohongshu.com/discovery/item/68995983000000002301bf0c + https://www.xiaohongshu.com/discovery/item/6a348c8000000000220087b8
+- [Batch 19 #354] `jn-9-math-b-changqing-ym1-2026` | https://www.xiaohongshu.com/discovery/item/69d7a4430000000023011f6f + https://www.xiaohongshu.com/discovery/item/69e08fe400000000230046bc
+- [Batch 19 #355] `jn-8-phy-b-shizhong-mid-2026` | https://www.xiaohongshu.com/discovery/item/69f1ae800000000035025165
+- [Batch 19 #356] `jn-9-phy-a-changqing-mid-2025` | https://www.xiaohongshu.com/discovery/item/6ad9af8a000000002b01eb7d
+- [Rejected Non-Jinan P8] Henan 80-pt G8B Physics | https://www.xiaohongshu.com/discovery/item/6a4a6f17000000002003a909
+- [Skipped Paywalled Preview B2] Only 3 preview pages | https://www.xiaohongshu.com/discovery/item/6afad3f7000000002b0290fc
+- [Skipped Video-Only B4] 33s video post without static carousel | https://www.xiaohongshu.com/discovery/item/6a03e13300000000070256d3
