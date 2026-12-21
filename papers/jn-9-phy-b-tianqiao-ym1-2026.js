@@ -192,7 +192,7 @@ window.JINAN_PAPERS.push({
     {
       id: "sec-multi",
       title: "二、多项选择题（本大题包括5小题，每小题4分，共20分）",
-      type: "multi",
+      type: "multi_mcq",
       instruction: "每小题给出的四个选项中，至少有两个选项符合题目的要求。全部选对得4分，选对两个及以上但不全的得3分，只选对一个的得2分，错选或不选的均不得分。",
       questions: [
         {

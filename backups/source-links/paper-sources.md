@@ -296,3 +296,9 @@
 | 289 | `jn-8-phy-a-tianqiao-mid-2025` | 物理 | 八年级 | 天桥区 | 2025年11月济南市天桥区八年级（上）期中物理真题卷（2025-2026学年） | https://v.douyin.com/dK_ZEkI4zII/ (https://www.douyin.com/note/7699694177919061248) |
 | 290 | `jn-8-phy-a-tianqiao-mid-2026` | 物理 | 八年级 | 天桥区 | 2026年11月济南市天桥区八年级（上）期中物理真题卷（2026-2027学年） | https://www.xiaohongshu.com/discovery/item/6ae9c771000000001e0167cd ｜ 2K 辅源：https://v.douyin.com/cQw47RbNOFg/ |
 | 291 | `jn-8-phy-b-zhangqiu-fin-2026` | 物理 | 八年级 | 章丘区 | 2026年6月济南市章丘区八年级（下）期末物理真题卷（2025-2026学年） | https://www.xiaohongshu.com/discovery/item/6a4664de0000000007010523 |
+| 292 | `jn-9-math-a-shizhong-mid-2026` | 数学 | 九年级 | 市中区 | 2026年11月济南市市中区九年级（上）期中数学真题卷（2026-2027学年） | 用户上传PDF 市中区_2026年九年级期中学业质量检测.pdf (https://www.xiaohongshu.com/file/7704280464470035395) |
+| 293 | `jn-9-math-a-huaiyin-mid-2026` | 数学 | 九年级 | 槐荫区 | 2026年11月济南市槐荫区九年级（上）期中数学真题卷（2026-2027学年） | 用户上传PDF 2026-2027学年济南槐荫区九年级期中数学试题.pdf (https://www.xiaohongshu.com/file/7704137875846056415) |
+| 294 | `jn-9-math-a-tianqiao-licheng-mid-2026` | 数学 | 九年级 | 天桥区/历城区 | 2026年11月济南市天桥区/历城区统考九年级（上）期中数学真题卷（2026-2027学年） | 用户上传PDF 2026.11.11天桥历城统考九上期中.pdf ｜ 历城核证：https://www.xiaohongshu.com/discovery/item/6afc05fb000000002501cb9b |
+| 295 | `jn-9-math-a-gaoxin-mid-2026` | 数学 | 九年级 | 高新区 | 2026年11月济南市高新区九年级（上）期中数学真题卷（2026-2027学年） | https://v.douyin.com/ZgGAeVGIPFU/ (https://www.douyin.com/note/7703768557389238499) |
+| 296 | `jn-7-math-a-lixia-mid-2026` | 数学 | 七年级 | 历下区 | 2026年11月济南市历下区七年级（上）期中数学真题卷（2026-2027学年） | https://www.xiaohongshu.com/discovery/item/6aebeabb0000000003005351 (PDF: https://www.xiaohongshu.com/file/7704266703473948252) |
+| 297 | `jn-9-chem-a-zhangqiu-mid-2025` | 化学 | 九年级 | 章丘区 | 2025年11月济南市章丘区九年级（上）期中化学真题卷（2025-2026学年） | https://www.xiaohongshu.com/discovery/item/6a8bdfd8000000003302068a |

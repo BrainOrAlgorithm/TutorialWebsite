@@ -4060,5 +4060,88 @@
         "sourceUrls":  [
                            "https://www.xiaohongshu.com/discovery/item/6a4664de0000000007010523"
                        ]
+    },
+    {
+        "index":  292,
+        "id":  "jn-9-math-a-shizhong-mid-2026",
+        "file":  "papers/jn-9-math-a-shizhong-mid-2026.js",
+        "title":  "2026年11月济南市市中区九年级（上）期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "sourceType":  "user_upload_pdf",
+        "sourceUrls":  [
+                           "user_upload:市中区_2026年九年级期中学业质量检测.pdf",
+                           "https://www.xiaohongshu.com/file/7704280464470035395"
+                       ]
+    },
+    {
+        "index":  293,
+        "id":  "jn-9-math-a-huaiyin-mid-2026",
+        "file":  "papers/jn-9-math-a-huaiyin-mid-2026.js",
+        "title":  "2026年11月济南市槐荫区九年级（上）期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "sourceType":  "user_upload_pdf",
+        "sourceUrls":  [
+                           "user_upload:2026-2027学年济南槐荫区九年级期中数学试题.pdf",
+                           "https://www.xiaohongshu.com/file/7704137875846056415"
+                       ]
+    },
+    {
+        "index":  294,
+        "id":  "jn-9-math-a-tianqiao-licheng-mid-2026",
+        "file":  "papers/jn-9-math-a-tianqiao-licheng-mid-2026.js",
+        "title":  "2026年11月济南市天桥区/历城区统考九年级（上）期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区/历城区",
+        "sourceType":  "user_upload_pdf+xiaohongshu",
+        "sourceUrls":  [
+                           "user_upload:2026.11.11天桥历城统考九上期中.pdf",
+                           "https://www.xiaohongshu.com/discovery/item/6afc05fb000000002501cb9b"
+                       ]
+    },
+    {
+        "index":  295,
+        "id":  "jn-9-math-a-gaoxin-mid-2026",
+        "file":  "papers/jn-9-math-a-gaoxin-mid-2026.js",
+        "title":  "2026年11月济南市高新区九年级（上）期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/ZgGAeVGIPFU/",
+                           "https://www.douyin.com/note/7703768557389238499"
+                       ]
+    },
+    {
+        "index":  296,
+        "id":  "jn-7-math-a-lixia-mid-2026",
+        "file":  "papers/jn-7-math-a-lixia-mid-2026.js",
+        "title":  "2026年11月济南市历下区七年级（上）期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "历下区",
+        "sourceType":  "xiaohongshu+user_upload_pdf",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aebeabb0000000003005351",
+                           "https://www.xiaohongshu.com/file/7704266703473948252"
+                       ]
+    },
+    {
+        "index":  297,
+        "id":  "jn-9-chem-a-zhangqiu-mid-2025",
+        "file":  "papers/jn-9-chem-a-zhangqiu-mid-2025.js",
+        "title":  "2025年11月济南市章丘区九年级（上）期中化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a8bdfd8000000003302068a"
+                       ]
     }
 ]

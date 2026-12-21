@@ -6102,4 +6102,188 @@
   setImg('phy8b_zq_fin_26_q25',     'assets/exams/phy8b-zq-fin-2026/q25.png',     '第25题图：探究浮力影响因素图甲（A~E测力计示数3.2N、2.6N、1.2N、1.2N、1N）与图乙橡皮泥球/船对比', 680);
   setImg('phy8b_zq_fin_26_q26',     'assets/exams/phy8b-zq-fin-2026/q26.png',     '第26题图：图1水沸腾实验装置甲、99℃温度计乙、气泡丙，图2温度—时间曲线乙及图3大小试管双沸装置A/B/C', 680);
   setImg('phy8b_zq_fin_26_q27',     'assets/exams/phy8b-zq-fin-2026/q27.png',     '第27题图：杠杆平衡图甲、图乙（OA=2格挂3钩码、OB=3格）、图丙小猴小兔分萝卜漫画及自制杆秤结构图乙', 680);
+
+
+// =========================================================================
+  // 2026年11月济南市市中区九年级（上）期中数学真题卷（2026-2027学年）
+  // 24幅 1:1 纯白底超清原卷图示 + 4幅双色矢量参考作图/辅助线图 (math9a-sz-mid-2026)
+  // =========================================================================
+  setImg('math9a_sz_mid_26_q1',      'assets/exams/math9a-sz-mid-2026/q1.png',      '第1题图：电风扇旋钮开关实物图与“从正面看”几何体模型图', 340);
+  setImg('math9a_sz_mid_26_q1_a',    'assets/exams/math9a-sz-mid-2026/q1_a.png',    '第1题选项A：中间带一条横线的长方形视图', 140);
+  setImg('math9a_sz_mid_26_q1_b',    'assets/exams/math9a-sz-mid-2026/q1_b.png',    '第1题选项B：倒“T”字形视图（主视图）', 150);
+  setImg('math9a_sz_mid_26_q1_c',    'assets/exams/math9a-sz-mid-2026/q1_c.png',    '第1题选项C：圆形内部含两条竖直虚线的视图', 150);
+  setImg('math9a_sz_mid_26_q1_d',    'assets/exams/math9a-sz-mid-2026/q1_d.png',    '第1题选项D：圆形内部含两条竖直实线的视图（俯视图）', 145);
+  setImg('math9a_sz_mid_26_q2',      'assets/exams/math9a-sz-mid-2026/q2.png',      '第2题图：相似直角三角形 △ABC 与 △DEF（∠C = ∠F = 90°）', 260);
+  setImg('math9a_sz_mid_26_q5',      'assets/exams/math9a-sz-mid-2026/q5.png',      '第5题图：以原点O为位似中心在第一象限将线段CD放大为2倍得线段AB', 280);
+  setImg('math9a_sz_mid_26_q7',      'assets/exams/math9a-sz-mid-2026/q7.png',      '第7题图：小孔成像实验图（图1）与相似三角形数学模型（图2，距O分别为10cm、15cm）', 520);
+  setImg('math9a_sz_mid_26_q8_a',    'assets/exams/math9a-sz-mid-2026/q8_a.png',    '第8题选项A：开口向下、过原点且对称轴在y轴右侧的抛物线', 165);
+  setImg('math9a_sz_mid_26_q8_b',    'assets/exams/math9a-sz-mid-2026/q8_b.png',    '第8题选项B：开口向下、过原点且对称轴在y轴左侧的抛物线', 165);
+  setImg('math9a_sz_mid_26_q8_c',    'assets/exams/math9a-sz-mid-2026/q8_c.png',    '第8题选项C：开口向上、过原点且对称轴在y轴右侧的抛物线', 165);
+  setImg('math9a_sz_mid_26_q8_d',    'assets/exams/math9a-sz-mid-2026/q8_d.png',    '第8题选项D：开口向上、过原点且对称轴在y轴左侧的抛物线', 165);
+  setImg('math9a_sz_mid_26_q9',      'assets/exams/math9a-sz-mid-2026/q9.png',      '第9题图：过△ABC内一点M作三边平行线形成的三个阴影小三角形', 270);
+  setImg('math9a_sz_mid_26_q10',     'assets/exams/math9a-sz-mid-2026/q10.png',     '第10题图：开口向上、过点(-2, 0)且对称轴为直线x = 1的抛物线', 250);
+  setImg('math9a_sz_mid_26_q14',     'assets/exams/math9a-sz-mid-2026/q14.png',     '第14题图：佳佳掷实心球的抛物线轨迹示意图（起点A在y轴正半轴，落点B在x轴正半轴）', 310);
+  setImg('math9a_sz_mid_26_q15',     'assets/exams/math9a-sz-mid-2026/q15.png',     '第15题图：矩形纸片ABCD沿EF折叠，D、C对应N、M，EN延长线过B，MN交BC于G', 310);
+  setImg('math9a_sz_mid_26_q15_ans', 'assets/exams/math9a-sz-mid-2026/q15_ans.png', '第15题参考思路图：标出△BNG∽△FMG（NG=2, MG=3）与△BNG∽△EAB（BN=(2/5)x）双重相似与勾股求解路径', 560);
+  setImg('math9a_sz_mid_26_q17',     'assets/exams/math9a-sz-mid-2026/q17.png',     '第17题图：△ABC边AB、AC上取点D、E，连DE使∠AED = ∠B', 220);
+  setImg('math9a_sz_mid_26_q18',     'assets/exams/math9a-sz-mid-2026/q18.png',     '第18题图：网格坐标系中四幅二次函数图象①②③④', 680);
+  setImg('math9a_sz_mid_26_q19',     'assets/exams/math9a-sz-mid-2026/q19.png',     '第19题图：平面直角坐标系网格中的△ABC（A(-1,0)、B(-2,-1)、C(0,-3)）', 340);
+  setImg('math9a_sz_mid_26_q19_ans', 'assets/exams/math9a-sz-mid-2026/q19_ans.png', '第19题参考作图：以原点O为位似中心异侧放大2倍所得红色△A₁B₁C₁（A₁(2,0)、B₁(4,2)、C₁(0,6)）及位似射线', 540);
+  setImg('math9a_sz_mid_26_q20',     'assets/exams/math9a-sz-mid-2026/q20.png',     '第20题图：印有济南“趵突泉”“大明湖”“千佛山”“灵岩寺”的四张景区卡片', 660);
+  setImg('math9a_sz_mid_26_q21',     'assets/exams/math9a-sz-mid-2026/q21.png',     '第21题图：抛物线y = ax² - 2x - 3a交x轴于A、B，交y轴正半轴于C及△ABC', 250);
+  setImg('math9a_sz_mid_26_q22',     'assets/exams/math9a-sz-mid-2026/q22.png',     '第22题图：相似三角形测旗杆高度图①（镜面反射法）与图②（直角三角板视线法）', 520);
+  setImg('math9a_sz_mid_26_q24',     'assets/exams/math9a-sz-mid-2026/q24.png',     '第24题图：抛物线y = ax² + bx + 3图1（顶点D及A、B、C）与图2（矩形EFAH与交点G）', 480);
+  setImg('math9a_sz_mid_26_q24_ans', 'assets/exams/math9a-sz-mid-2026/q24_ans.png', '第24题参考辅助线图：第(2)问对称轴x=1构造等腰Rt△求E(2,3)与第(3)问正方形EFAH双解（红m=2与蓝m=4）逆时针旋转90°定位E\'', 680);
+  setImg('math9a_sz_mid_26_q25',     'assets/exams/math9a-sz-mid-2026/q25.png',     '第25题图：正方形与等腰直角三角形旋转手拉手模型图1、图2与拓展迁移图3', 680);
+  setImg('math9a_sz_mid_26_q25_ans', 'assets/exams/math9a-sz-mid-2026/q25_ans.png', '第25题参考辅助线图：第(2)问延长DE交CF于P用八字形证∠CPH=45°与第(3)问轨迹圆(C,4)截直线EF双解（红√6-√2与蓝√6+√2）', 680);
+
+// =========================================================================
+  // 2026年11月济南市槐荫区九年级（上）期中数学真题卷（2026-2027学年）
+  // 21幅 1:1 纯白底超清原卷图示 + 4幅双色矢量参考作图 (math9a-hy-mid-2026)
+  // =========================================================================
+  setImg('math9a_hy_mid_26_q4',      'assets/exams/math9a-hy-mid-2026/q4.png',      '第4题图：△ABC 中 DE ∥ BC 截边 AB、AC 示意图', 250);
+  setImg('math9a_hy_mid_26_q6',      'assets/exams/math9a-hy-mid-2026/q6.png',      '第6题图：倾斜角为 α 的斜坡滑雪从 A 滑到 B 示意图', 235);
+  setImg('math9a_hy_mid_26_q7_a',    'assets/exams/math9a-hy-mid-2026/q7_a.png',    '第7题选项A：开口向上抛物线与斜率为正且正纵截距直线图象', 175);
+  setImg('math9a_hy_mid_26_q7_b',    'assets/exams/math9a-hy-mid-2026/q7_b.png',    '第7题选项B：开口向上抛物线与斜率为负且负纵截距直线图象', 175);
+  setImg('math9a_hy_mid_26_q7_c',    'assets/exams/math9a-hy-mid-2026/q7_c.png',    '第7题选项C：开口向下抛物线与斜率为正且负纵截距直线图象', 175);
+  setImg('math9a_hy_mid_26_q7_d',    'assets/exams/math9a-hy-mid-2026/q7_d.png',    '第7题选项D：开口向下抛物线与斜率为负且正纵截距直线图象', 175);
+  setImg('math9a_hy_mid_26_q8',      'assets/exams/math9a-hy-mid-2026/q8.png',      '第8题图：矩形 ABCD 中动点 E 在 AD 上且 CE ⊥ BD 交于 F', 250);
+  setImg('math9a_hy_mid_26_q9',      'assets/exams/math9a-hy-mid-2026/q9.png',      '第9题图：标有顶点 K、B、G、E、A 与内五边形顶点 L、C、H、F、D 的五角星', 240);
+  setImg('math9a_hy_mid_26_q10',     'assets/exams/math9a-hy-mid-2026/q10.png',     '第10题图：开口向下、对称轴 x=1、过点(4,0)的二次函数部分图象', 245);
+  setImg('math9a_hy_mid_26_q12',     'assets/exams/math9a-hy-mid-2026/q12.png',     '第12题图：△ABC ∽ △ACD（点 D 在边 AB 上）相似三角形示意图', 280);
+  setImg('math9a_hy_mid_26_q13',     'assets/exams/math9a-hy-mid-2026/q13.png',     '第13题图：正方形网格格点三角形 △ABC 求 tan B', 240);
+  setImg('math9a_hy_mid_26_q14',     'assets/exams/math9a-hy-mid-2026/q14.png',     '第14题图：二次函数 y = x² - 2x + c 图象与 x 轴交于两点', 260);
+  setImg('math9a_hy_mid_26_q15',     'assets/exams/math9a-hy-mid-2026/q15.png',     '第15题图：矩形 ABCD 中 E 为 BC 动点、EF ⊥ AE 交 CD 于 F', 265);
+  setImg('math9a_hy_mid_26_q17',     'assets/exams/math9a-hy-mid-2026/q17.png',     '第17题图：线段 AE、BD 交于点 C 且 AB ∥ DE 的八字相似模型', 330);
+  setImg('math9a_hy_mid_26_q19',     'assets/exams/math9a-hy-mid-2026/q19.png',     '第19题图：平面直角坐标系中直线 AB 与线段 OB 上点 C 及夹角 α', 360);
+  setImg('math9a_hy_mid_26_q20',     'assets/exams/math9a-hy-mid-2026/q20.png',     '第20题图：平面直角坐标系正方形网格中的格点三角形 △ABC', 440);
+  setImg('math9a_hy_mid_26_q20_ans', 'assets/exams/math9a-hy-mid-2026/q20_ans.png', '第20题参考作图：以原点 O 为位似中心在 y 轴左侧作出相似比为 2 的 △A₁B₁C₁（A₁(-2,-6)、B₁(-8,-4)、C₁(-4,-2)）', 580);
+  setImg('math9a_hy_mid_26_q21',     'assets/exams/math9a-hy-mid-2026/q21.png',     '第21题图：登山路径折线 A-B-C 与山高 CD、坡角 α 及缆车仰角 β 示意图', 380);
+  setImg('math9a_hy_mid_26_q21_ans', 'assets/exams/math9a-hy-mid-2026/q21_ans.png', '第21题参考作图：过 B 作 BE ⊥ AD、BF ⊥ CD 构造矩形 BEDF 与双直角三角形求 BE=62m、BC=700m', 600);
+  setImg('math9a_hy_mid_26_q22',     'assets/exams/math9a-hy-mid-2026/q22.png',     '第22题图1与图2：某种蔬菜售价 y₁（线段）和成本 y₂（抛物线）随月份 x 变化图象', 640);
+  setImg('math9a_hy_mid_26_q23',     'assets/exams/math9a-hy-mid-2026/q23.png',     '第23题图：梯形 ABCD（AD ∥ BC）对角线 BD 与点 E 在 BC 上示意图', 380);
+  setImg('math9a_hy_mid_26_q24',     'assets/exams/math9a-hy-mid-2026/q24.png',     '第24题图：开口向下抛物线 y = -x² + bx + c 与坐标轴交于 A、B、C 三点', 320);
+  setImg('math9a_hy_mid_26_q24_ans', 'assets/exams/math9a-hy-mid-2026/q24_ans.png', '第24题参考作图：第(2)问铅垂高法求 △BCD 最大面积 27/8 与第(3)问对称轴 x=1 上四个直角三角形点 P₁~P₄', 680);
+  setImg('math9a_hy_mid_26_q25',     'assets/exams/math9a-hy-mid-2026/q25.png',     '第25题图①②③：三角形纸片 ABC 沿双等腰折痕 EF 折叠使 A 落在 BC 边点 D 处三幅探究图', 680);
+  setImg('math9a_hy_mid_26_q25_ans', 'assets/exams/math9a-hy-mid-2026/q25_ans.png', '第25题参考作图：第(2)问中位线 EF ∥ BC 与 AD ⊥ BC 求 EF/BD=25/32，第(3)问菱形 AEDF 等积作高 DH ⊥ AC 求 AC=39/10', 680);
+
+// =========================================================================
+  // 2026年11月济南市天桥区/历城区统考九年级（上）期中数学真题卷（2026-2027学年）
+  // 25幅 1:1 纯白底超清原卷精裁图 + 3幅双色标准矢量参考作图 (math9a-tqlc-mid-2026)
+  // =========================================================================
+  setImg('math9a_tqlc_mid_26_q1_stem', 'assets/exams/math9a-tqlc-mid-2026/q1_stem.png', '第1题图：水平放置的L形几何体及正面观察方向', 165);
+  setImg('math9a_tqlc_mid_26_q1_a',    'assets/exams/math9a-tqlc-mid-2026/q1_a.png',    '第1题选项A：长方形左侧含一条竖直虚线', 150);
+  setImg('math9a_tqlc_mid_26_q1_b',    'assets/exams/math9a-tqlc-mid-2026/q1_b.png',    '第1题选项B：长方形左侧含一条竖直实线', 150);
+  setImg('math9a_tqlc_mid_26_q1_c',    'assets/exams/math9a-tqlc-mid-2026/q1_c.png',    '第1题选项C：L形轮廓图（无内部分割线）', 130);
+  setImg('math9a_tqlc_mid_26_q1_d',    'assets/exams/math9a-tqlc-mid-2026/q1_d.png',    '第1题选项D：L形轮廓图（含水平分割实线）', 130);
+  setImg('math9a_tqlc_mid_26_q3',      'assets/exams/math9a-tqlc-mid-2026/q3.png',      '第3题图：△ABC 中 DE ∥ BC（AD : DB = 2 : 3，AE = 4）', 200);
+  setImg('math9a_tqlc_mid_26_q5',      'assets/exams/math9a-tqlc-mid-2026/q5.png',      '第5题图：方格纸格点上的相似四边形 ABCD 与四边形 EFGH', 420);
+  setImg('math9a_tqlc_mid_26_q7',      'assets/exams/math9a-tqlc-mid-2026/q7.png',      '第7题图：△ABC 及 AC 边上一点 P（连结 BP）', 280);
+  setImg('math9a_tqlc_mid_26_q8_a',    'assets/exams/math9a-tqlc-mid-2026/q8_a.png',    '第8题选项A：开口向上抛物线与斜率为负的直线', 155);
+  setImg('math9a_tqlc_mid_26_q8_b',    'assets/exams/math9a-tqlc-mid-2026/q8_b.png',    '第8题选项B：开口向下抛物线与斜率为正的直线', 155);
+  setImg('math9a_tqlc_mid_26_q8_c',    'assets/exams/math9a-tqlc-mid-2026/q8_c.png',    '第8题选项C：开口向上对称轴在y轴右侧抛物线与正截距直线', 155);
+  setImg('math9a_tqlc_mid_26_q8_d',    'assets/exams/math9a-tqlc-mid-2026/q8_d.png',    '第8题选项D：开口向上对称轴在y轴右侧抛物线与负截距正斜率直线', 155);
+  setImg('math9a_tqlc_mid_26_q9',      'assets/exams/math9a-tqlc-mid-2026/q9.png',      '第9题图：等腰 △ABC 中尺规作 ∠ABC 平分线 BM 交 AC 于 D', 210);
+  setImg('math9a_tqlc_mid_26_q10',     'assets/exams/math9a-tqlc-mid-2026/q10.png',     '第10题图：顶点 P(1, n)、开口向下、与 x 轴交于 A、B 的抛物线', 260);
+  setImg('math9a_tqlc_mid_26_q13',     'assets/exams/math9a-tqlc-mid-2026/q13.png',     '第13题图：边长 100 cm、竖直对角线 120 cm 的古典园林菱形空窗', 320);
+  setImg('math9a_tqlc_mid_26_q14',     'assets/exams/math9a-tqlc-mid-2026/q14.png',     '第14题图：点光源 O 经胶片 AB 投影至平行屏幕 CD 的中心投影示意图', 380);
+  setImg('math9a_tqlc_mid_26_q15',     'assets/exams/math9a-tqlc-mid-2026/q15.png',     '第15题图：矩形 ABCD 中动点 E 与平行四边形 BEFG 几何构型', 270);
+  setImg('math9a_tqlc_mid_26_q17',     'assets/exams/math9a-tqlc-mid-2026/q17.png',     '第17题图：菱形 ABCD 边 AD、CD 上的点 E、F 及连线 AF、CE', 280);
+  setImg('math9a_tqlc_mid_26_q18',     'assets/exams/math9a-tqlc-mid-2026/q18.png',     '第18题图：平面直角坐标系网格中的 △ABC（A(1,1)、B(3,1)、C(2,3)）', 360);
+  setImg('math9a_tqlc_mid_26_q18_ans', 'assets/exams/math9a-tqlc-mid-2026/q18_ans.png', '第18题参考作图：位似图形 △A₁B₁C₁ 及第一象限唯一等腰直角点 Q(8,4)', 540);
+  setImg('math9a_tqlc_mid_26_q19',     'assets/exams/math9a-tqlc-mid-2026/q19.png',     '第19题图：Rt△ABC 与 Rt△ACD（∠B = ∠ACD = 90°，AC 平分 ∠BAD）', 280);
+  setImg('math9a_tqlc_mid_26_q20',     'assets/exams/math9a-tqlc-mid-2026/q20.png',     '第20题图：所抽学生参加四类特色课人数不完整条形统计图与扇形统计图', 660);
+  setImg('math9a_tqlc_mid_26_q20_ans', 'assets/exams/math9a-tqlc-mid-2026/q20_ans.png', '第20题(2)参考补全：各类特色课人数完整条形统计图（艺术 = 16人）', 520);
+  setImg('math9a_tqlc_mid_26_q22',     'assets/exams/math9a-tqlc-mid-2026/q22.png',     '第22题图：测量校园景观塔高度的四种方案示意图（影子、镜面、标杆、自制工具）', 680);
+  setImg('math9a_tqlc_mid_26_q23',     'assets/exams/math9a-tqlc-mid-2026/q23.png',     '第23题图：Rt△ABC 动点 P、Q 运动示意图及备用图', 540);
+  setImg('math9a_tqlc_mid_26_q24',     'assets/exams/math9a-tqlc-mid-2026/q24.png',     '第24题图：抛物线 y = ax² + bx - 3 综合探究图 1（AD ⊥ AC）与图 2（PE ⊥ AC）', 620);
+  setImg('math9a_tqlc_mid_26_q25',     'assets/exams/math9a-tqlc-mid-2026/q25.png',     '第25题图：正方形垂直等长、矩形折叠与 120° 等腰三角形探究图 1、图 2、图 3', 680);
+  setImg('math9a_tqlc_mid_26_q25_ans', 'assets/exams/math9a-tqlc-mid-2026/q25_ans.png', '第25题(3)参考补全图形：锐角 60° 的两种有效构图（均得 DG = 3√19 / 19）', 680);
+
+// =========================================================================
+  // 2026年11月济南市高新区九年级（上）期中数学真题卷（2026-2027学年）
+  // 24幅 1:1 纯白底超清原卷图示 + 5幅双色矢量参考作图 (math9a-gx-mid-2026)
+  // =========================================================================
+  setImg('math9a_gx_mid_26_q3',      'assets/exams/math9a-gx-mid-2026/q3.png',      '第3题图：深圳市博物馆收藏的钧瓷月白釉碗实景图', 230);
+  setImg('math9a_gx_mid_26_q4',      'assets/exams/math9a-gx-mid-2026/q4.png',      '第4题图：图①绿植花架实景与图②侧面抽象几何图（AB ∥ CD ∥ EF）', 220);
+  setImg('math9a_gx_mid_26_q5',      'assets/exams/math9a-gx-mid-2026/q5.png',      '第5题图：以点 O 为位似中心的位似图形 △ABC 与 △DEF', 220);
+  setImg('math9a_gx_mid_26_q7',      'assets/exams/math9a-gx-mid-2026/q7.png',      '第7题原图：△ABC 中 ∠A = 65°，AB = 6，AC = 3', 185);
+  setImg('math9a_gx_mid_26_q7_a',    'assets/exams/math9a-gx-mid-2026/q7_a.png',    '第7题选项A：含公共角 ∠B 且截角为 65° 的阴影三角形', 175);
+  setImg('math9a_gx_mid_26_q7_b',    'assets/exams/math9a-gx-mid-2026/q7_b.png',    '第7题选项B：含公共角 ∠B 且 BC 边截角为 65° 的阴影三角形', 175);
+  setImg('math9a_gx_mid_26_q7_c',    'assets/exams/math9a-gx-mid-2026/q7_c.png',    '第7题选项C：含公共角 ∠B 且两边长为 4 与 2 的阴影三角形', 175);
+  setImg('math9a_gx_mid_26_q7_d',    'assets/exams/math9a-gx-mid-2026/q7_d.png',    '第7题选项D：含公共角 ∠A = 65° 且两边长为 1 与 2 的阴影三角形', 175);
+  setImg('math9a_gx_mid_26_q8',      'assets/exams/math9a-gx-mid-2026/q8.png',      '第8题图：盛水玻璃瓶（瓶高 AB = 10 cm，液面高度 AC = ? cm）', 210);
+  setImg('math9a_gx_mid_26_q9',      'assets/exams/math9a-gx-mid-2026/q9.png',      '第9题图：坐标系中正方形 ABCD（B(-2,1)、C(2,0)）与过点 D 的抛物线', 260);
+  setImg('math9a_gx_mid_26_q10',     'assets/exams/math9a-gx-mid-2026/q10.png',     '第10题图：矩形 ABCD 沿 BF 折叠点 C 落于 E 及动点 M、EN ⊥ BM 于 H', 245);
+  setImg('math9a_gx_mid_26_q11',     'assets/exams/math9a-gx-mid-2026/q11.png',     '第11题图：华州皮影戏“灯影”表演实景图', 235);
+  setImg('math9a_gx_mid_26_q13',     'assets/exams/math9a-gx-mid-2026/q13.png',     '第13题图：开口向上抛物线部分图象（对称轴 x = 1，x 轴交点 A(3,0)）', 215);
+  setImg('math9a_gx_mid_26_q14',     'assets/exams/math9a-gx-mid-2026/q14.png',     '第14题图：△ABC 中 AB = 8 cm、AC = 16 cm 及双动点 P、Q 示意图', 240);
+  setImg('math9a_gx_mid_26_q15',     'assets/exams/math9a-gx-mid-2026/q15.png',     '第15题图：开口向下抛物线（顶点 A(-1/3,n)，x 轴一交点位于 0 和 1 之间）', 215);
+  setImg('math9a_gx_mid_26_q17',     'assets/exams/math9a-gx-mid-2026/q17.png',     '第17题图：路灯灯杆 CD 与小光站立位置 AB 示意图', 265);
+  setImg('math9a_gx_mid_26_q17_ans', 'assets/exams/math9a-gx-mid-2026/q17_ans.png', '第17题参考作图：连接 CA 并延长交地面于点 E 得影长 BE，由 △EAB ∽ △ECD 求得 CD = 4.8 m', 540);
+  setImg('math9a_gx_mid_26_q18',     'assets/exams/math9a-gx-mid-2026/q18.png',     '第18题图：△ABC 中边 BD 交 AC 于点 D（∠ABD = ∠C）', 260);
+  setImg('math9a_gx_mid_26_q19',     'assets/exams/math9a-gx-mid-2026/q19.png',     '第19题图：方格纸平面直角坐标系中的位似图形 △OAB 与 △O₁A₁B₁', 430);
+  setImg('math9a_gx_mid_26_q19_ans', 'assets/exams/math9a-gx-mid-2026/q19_ans.png', '第19题参考作图：红虚线三线共点标出位似中心 P(-5,-1)，蓝实线作出同侧 2:1 位似图形 △OA₂B₂', 580);
+  setImg('math9a_gx_mid_26_q20',     'assets/exams/math9a-gx-mid-2026/q20.png',     '第20题图：京剧“踢枪”实景（图1）与花枪抛物线轨迹坐标系（图2）', 520);
+  setImg('math9a_gx_mid_26_q21',     'assets/exams/math9a-gx-mid-2026/q21.png',     '第21题图：图① △ABC 中 DE ∥ BC 及图② △ADE 绕点 A 顺时针旋转示意图', 460);
+  setImg('math9a_gx_mid_26_q22',     'assets/exams/math9a-gx-mid-2026/q22.png',     '第22题图：平面直角坐标系 [-5,5]×[-5,5] 空白网格作图区', 310);
+  setImg('math9a_gx_mid_26_q22_ans', 'assets/exams/math9a-gx-mid-2026/q22_ans.png', '第22题参考作图：抛物线 y = x² - 2x - 3 图象、0 < x < 3 值域蓝段及切线 y = x - 21/4', 540);
+  setImg('math9a_gx_mid_26_q23',     'assets/exams/math9a-gx-mid-2026/q23.png',     '第23题图：利用 25 m 旧围墙 MN 围成矩形花园 ABCD（墙 CD 留 2 m 入口）', 235);
+  setImg('math9a_gx_mid_26_q24',     'assets/exams/math9a-gx-mid-2026/q24.png',     '第24题图：抛物线与坐标轴交于 A、B、C（含主图 PN ⊥ BC 与备用图）', 520);
+  setImg('math9a_gx_mid_26_q24_ans', 'assets/exams/math9a-gx-mid-2026/q24_ans.png', '第24题参考作图：第(2)问铅垂高 PM 最大 9/4 得 PN = 9√2/8 与第(3)问 ∠QAB = 45° 双解 Q₁(2,1)、Q₂(4,-3)', 680);
+  setImg('math9a_gx_mid_26_q25',     'assets/exams/math9a-gx-mid-2026/q25.png',     '第25题图1、图2、图3：矩形与平行四边形内放置三角板 EFG 综合探究三图', 680);
+  setImg('math9a_gx_mid_26_q25_ans', 'assets/exams/math9a-gx-mid-2026/q25_ans.png', '第25题参考作图：图2作 FH ⊥ AD 构造一线三垂直求 BG = 6√3 - 4 与图3作双垂线证双相似求 EG/EF = 7/10', 680);
+
+// =========================================================================
+  // 2026年11月济南市历下区七年级（上）期中数学真题卷（2026-2027学年）
+  // 19幅 1:1 纯白底超清原卷精裁图 + 2幅双色标准矢量参考作图 (math7a-lx-mid-2026)
+  // =========================================================================
+  setImg('math7a_lx_mid_26_q2_stem', 'assets/exams/math7a-lx-mid-2026/q2_stem.png', '第2题图：竖直平面沿平行于轴线方向截圆柱示意图', 170);
+  setImg('math7a_lx_mid_26_q2_a',    'assets/exams/math7a-lx-mid-2026/q2_a.png',    '第2题选项A：长方形截面', 120);
+  setImg('math7a_lx_mid_26_q2_b',    'assets/exams/math7a-lx-mid-2026/q2_b.png',    '第2题选项B：平行四边形截面', 135);
+  setImg('math7a_lx_mid_26_q2_c',    'assets/exams/math7a-lx-mid-2026/q2_c.png',    '第2题选项C：曲边鼓形截面', 120);
+  setImg('math7a_lx_mid_26_q2_d',    'assets/exams/math7a-lx-mid-2026/q2_d.png',    '第2题选项D：圆形截面', 110);
+  setImg('math7a_lx_mid_26_q3',      'assets/exams/math7a-lx-mid-2026/q3.png',      '第3题图：某品牌六棱柱形茶叶包装盒示意图', 130);
+  setImg('math7a_lx_mid_26_q4_stem', 'assets/exams/math7a-lx-mid-2026/q4_stem.png', '第4题图：长方形及其右侧竖直旋转虚线轴', 100);
+  setImg('math7a_lx_mid_26_q4_a',    'assets/exams/math7a-lx-mid-2026/q4_a.png',    '第4题选项A：圆柱', 125);
+  setImg('math7a_lx_mid_26_q4_b',    'assets/exams/math7a-lx-mid-2026/q4_b.png',    '第4题选项B：正方体', 135);
+  setImg('math7a_lx_mid_26_q4_c',    'assets/exams/math7a-lx-mid-2026/q4_c.png',    '第4题选项C：三棱柱', 120);
+  setImg('math7a_lx_mid_26_q4_d',    'assets/exams/math7a-lx-mid-2026/q4_d.png',    '第4题选项D：球体', 120);
+  setImg('math7a_lx_mid_26_q8',      'assets/exams/math7a-lx-mid-2026/q8.png',      '第8题图：有理数 a、0、b 在数轴上的对应点位置（a < 0 < b 且 |a| > |b|）', 300);
+  setImg('math7a_lx_mid_26_q9',      'assets/exams/math7a-lx-mid-2026/q9.png',      '第9题图：输入 x、y 分别经 ( )³ 与 ( )⁴ 运算后相乘输出的“数值转换机”示意图', 520);
+  setImg('math7a_lx_mid_26_q13',     'assets/exams/math7a-lx-mid-2026/q13.png',     '第13题图：印有“泉、城、风、光、如、画”六字的正方体表面展开图', 200);
+  setImg('math7a_lx_mid_26_q15',     'assets/exams/math7a-lx-mid-2026/q15.png',     '第15题图：1 张大正方形卡片与 3 张长 7 宽 4 小长方形卡片摆放示意图（标有 m、n）', 210);
+  setImg('math7a_lx_mid_26_q19',     'assets/exams/math7a-lx-mid-2026/q19.png',     '第19题图：5 个小立方块搭成的立体几何体及从正面、左面、上面看空白 4×4 网格', 640);
+  setImg('math7a_lx_mid_26_q19_ans', 'assets/exams/math7a-lx-mid-2026/q19_ans.png', '第19题(1)参考作图：从正面看（左2中1右1）、从左面看（左2右1）、从上面看（上3下左1）标准阴影图', 640);
+  setImg('math7a_lx_mid_26_q22',     'assets/exams/math7a-lx-mid-2026/q22.png',     '第22题图：长方形儿童活动区设计方案（半径 x 扇形沙池区、直角边 2x 与 x 攀爬区及休息区）', 290);
+  setImg('math7a_lx_mid_26_q23',     'assets/exams/math7a-lx-mid-2026/q23.png',     '第23题图：2026 年 9 月份月历表（图 1）与纵向三格“目”字形框 a、b、c（图 2）', 540);
+  setImg('math7a_lx_mid_26_q25',     'assets/exams/math7a-lx-mid-2026/q25.png',     '第25题图：折线分层摆放的盆栽示意图（第 1～4 层）与备用图', 580);
+  setImg('math7a_lx_mid_26_q25_ans', 'assets/exams/math7a-lx-mid-2026/q25_ans.png', '第25题(2)参考作图：类比折线分层图解 1³ + 2³ + 3³ + …… + n³ = [n(n + 1) / 2]²', 660);
+
+// =========================================================================
+  // Paper #297: 2025年11月济南市章丘区九年级（上）期中化学真题卷（2025-2026学年）
+  // 22幅 1:1 原卷纯白底超清图示
+  // =========================================================================
+  setImg('chem9a_zq_mid_25_q3_a',  'assets/exams/chem9a-zq-mid-2025/q3_a.png',  '第3题选项A：在量筒中溶解氯化钠', 105);
+  setImg('chem9a_zq_mid_25_q3_b',  'assets/exams/chem9a-zq-mid-2025/q3_b.png',  '第3题选项B：托盘天平左码右物称量固体药品', 165);
+  setImg('chem9a_zq_mid_25_q3_c',  'assets/exams/chem9a-zq-mid-2025/q3_c.png',  '第3题选项C：瓶塞正放倾倒液体药品', 155);
+  setImg('chem9a_zq_mid_25_q3_d',  'assets/exams/chem9a-zq-mid-2025/q3_d.png',  '第3题选项D：用手轻轻扇动闻气体气味', 150);
+  setImg('chem9a_zq_mid_25_q6',    'assets/exams/chem9a-zq-mid-2025/q6.png',    '第6题图：硒元素周期表信息框（34 Se 硒 78.96）及①②③④粒子结构示意图', 450);
+  setImg('chem9a_zq_mid_25_q7',    'assets/exams/chem9a-zq-mid-2025/q7.png',    '第7题图：①硫在氧气中燃烧、②硫在空气中燃烧、③铁丝在氧气中燃烧三集气瓶装置图', 490);
+  setImg('chem9a_zq_mid_25_q9',    'assets/exams/chem9a-zq-mid-2025/q9.png',    '第9题图：图甲气压传感器测过氧化氢分解装置及图乙加入猪肝块、土豆块压强—时间曲线', 680);
+  setImg('chem9a_zq_mid_25_q10',   'assets/exams/chem9a-zq-mid-2025/q10.png',   '第10题图：CO₂与H₂合成甲醇（CH₃OH）及水分解循环反应流程图', 340);
+  setImg('chem9a_zq_mid_25_q11',   'assets/exams/chem9a-zq-mid-2025/q11.png',   '第11题图：二氧化碳转化甲醇纳米纤维催化微观示意图（甲+乙→丙+丁及原子图例）', 590);
+  setImg('chem9a_zq_mid_25_q12_a', 'assets/exams/chem9a-zq-mid-2025/q12_a.png', '第12题选项A：碳原子总数随反应时间保持不变的水平直线图像', 165);
+  setImg('chem9a_zq_mid_25_q12_b', 'assets/exams/chem9a-zq-mid-2025/q12_b.png', '第12题选项B：电解水生成H₂与O₂气体质量随时间变化图像（标示2与1）', 170);
+  setImg('chem9a_zq_mid_25_q12_c', 'assets/exams/chem9a-zq-mid-2025/q12_c.png', '第12题选项C：有催化剂与无催化剂分解等量过氧化氢生成O₂质量随时间变化图像', 165);
+  setImg('chem9a_zq_mid_25_q12_d', 'assets/exams/chem9a-zq-mid-2025/q12_d.png', '第12题选项D：加热高锰酸钾固体质量随时间变化折线图像（标示a、m、n、b）', 170);
+  setImg('chem9a_zq_mid_25_q13_a', 'assets/exams/chem9a-zq-mid-2025/q13_a.png', '第13题选项A：短进长出排水入量筒收集并测定氧气体积装置', 195);
+  setImg('chem9a_zq_mid_25_q13_b', 'assets/exams/chem9a-zq-mid-2025/q13_b.png', '第13题选项B：两支盛5mL 5% H₂O₂溶液试管对比加入MnO₂实验', 195);
+  setImg('chem9a_zq_mid_25_q13_c', 'assets/exams/chem9a-zq-mid-2025/q13_c.png', '第13题选项C：100mL空气与足量木炭配25mL水注射器及气球装置', 180);
+  setImg('chem9a_zq_mid_25_q13_d', 'assets/exams/chem9a-zq-mid-2025/q13_d.png', '第13题选项D：手捂烧瓶连接关闭弹簧夹的盛水集气瓶观察玻璃管水柱装置', 195);
+  setImg('chem9a_zq_mid_25_q15',   'assets/exams/chem9a-zq-mid-2025/q15.png',   '第15题图：无色气体X组成探究串联装置（A澄清石灰水→B碱石灰→气体燃烧装置→C浓硫酸→D澄清石灰水→后续装置）', 600);
+  setImg('chem9a_zq_mid_25_q17',   'assets/exams/chem9a-zq-mid-2025/q17.png',   '第17题图：煤综合利用获得甲烷简化工艺流程图（煤→反应室1→反应室2→反应室3→CH₄）', 470);
+  setImg('chem9a_zq_mid_25_q18',   'assets/exams/chem9a-zq-mid-2025/q18.png',   '第18题图：实验室气体制取与收集装置A、B、C、D、E、F（含标号①②、多孔隔板、压强传感器与弹簧夹）', 680);
+  setImg('chem9a_zq_mid_25_q19',   'assets/exams/chem9a-zq-mid-2025/q19.png',   '第19题图：验证质量守恒定律三套装置（图1硫酸铜与铁钉、图2陶土网上镁条、图3玻璃管镁粉配气球）', 680);
+  setImg('chem9a_zq_mid_25_q20',   'assets/exams/chem9a-zq-mid-2025/q20.png',   '第20题图：模拟自来水厂净水及制蒸馏水流程图（河水→A物质静置沉淀→操作①→液体C/泥沙→操作②→液体D→操作③→蒸馏水）', 660);
 })();

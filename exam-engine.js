@@ -353,7 +353,8 @@
 
       (paper.sections || []).forEach((sec) => {
         if (!sec) return;
-        if (sec.type === "sentence" || sec.type === "short") sec.type = "fill";
+        if (sec.type === "sentence" || sec.type === "short" || sec.type === "blank") sec.type = "fill";
+        else if (sec.type === "multi") sec.type = "multi_mcq";
         else if (sec.type === "seven_five" || sec.type === "gapfill") sec.type = "gap75";
         else if (sec.type === "essay") sec.type = "writing";
         else if (sec.type === "mcq" && (/完形/.test(sec.title || "") || /cloze/i.test(sec.id || ""))) {
@@ -1155,7 +1156,7 @@
       return { answered: true, correct: exact, partial, hitCount, partialPts, maxPts, caseHint: false };
     }
 
-    if (sec.type === "fill") {
+    if (sec.type === "fill" || ((sec.type === "mcq" || sec.type === "cloze") && (!Array.isArray(q.options) || q.options.length === 0))) {
       const accepted = String(q.answer || "")
         .split("|")
         .map((s) => normalizeFillAnswer(s))

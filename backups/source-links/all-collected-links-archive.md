@@ -557,3 +557,24 @@
 - **#290 2026.11 天桥区八上期中物理（达成2026.11八上期中物理7/7全满贯，双源去水印26幅超清图+官方红字答案）**：https://www.xiaohongshu.com/discovery/item/6ae9c771000000001e0167cd ｜ 2K辅源：https://v.douyin.com/cQw47RbNOFg/ (https://www.douyin.com/note/7703832000596263142)
 - **#291 2026.6 章丘区八下期末物理（达成2026.6八下期末物理7/7全满贯，8页纯白原卷+39幅超清图）**：https://www.xiaohongshu.com/discovery/item/6a4664de0000000007010523
 - **双区联考升级**：jn-9-phy-licheng-mid-2026 更新为 **天桥区/历城区** 九上期中物理联考共用卷（达成 2026.11 九上期中物理 7/7 全满贯）；pp.js 升级支持多区联合筛选与搜索。
+### Batch 10 2026.11 九上/七上期中数学 + 2025.11 章丘化学期中 + 全站 291 套深度体检修复归档（#292–#297）
+- **#292 2026.11 市中区九上期中数学（2026-2027学年，8页超清PDF，28幅1:1纯白原图与双色辅助线图）**：用户上传PDF 市中区_2026年九年级期中学业质量检测.pdf (https://www.xiaohongshu.com/file/7704280464470035395)
+- **#293 2026.11 槐荫区九上期中数学（2026-2027学年，8页超清PDF，25幅1:1纯白原图与双色辅助线图）**：用户上传PDF 2026-2027学年济南槐荫区九年级期中数学试题.pdf (https://www.xiaohongshu.com/file/7704137875846056415)
+- **#294 2026.11 天桥区/历城区统考九上期中数学（双区联考，6页超清PDF，28幅1:1纯白原图与双色辅助线图）**：用户上传PDF 2026.11.11天桥历城统考九上期中.pdf ｜ 历城印证：https://www.xiaohongshu.com/discovery/item/6afc05fb000000002501cb9b
+- **#295 2026.11 高新区九上期中数学（2026-2027学年，8页零水印纯白原卷，29幅超清图，达成2026.11九上期中数学6/7）**：https://v.douyin.com/ZgGAeVGIPFU/ (https://www.douyin.com/note/7703768557389238499)
+- **#296 2026.11 历下区七上期中数学（2026-2027学年，8页零水印纯白原卷，21幅超清图）**：https://www.xiaohongshu.com/discovery/item/6aebeabb0000000003005351 (PDF: https://www.xiaohongshu.com/file/7704266703473948252)
+- **#297 2025.11 章丘区九上期中化学（2025-2026学年，9页零水印纯白原卷，22幅超清图）**：https://www.xiaohongshu.com/discovery/item/6a8bdfd8000000003302068a
+- **全站 291 套深度体检修复**：exam-engine.js?v=uhd27 补全 blank(260大题)→fill、multi(2大题)→multi_mcq 及无选项混合填空评分；修复 jn-9-phy-b-tianqiao-ym1-2026 / jn-8-phy-b-zhangqiu-fin-2026 多选类型、清理 jn-9-phy-b-zhangqiu-ym2-2026 24处裸LaTeX与破损转义、修复 jn-9-math-a-shizhong-fin-2026 与 jn-9-math-b-zhangqiu-ym1-2025 2处 KaTeX 转义错字。
+- **排重 / 待核实归档（未入库）**：
+  - 2025 历城八下期中数学（博主标题误标，卷头实为 2024-2025 历城八下期末数学，与库内 jn-8-math-b-licheng-fin-2025 完全重复）：https://www.xiaohongshu.com/discovery/item/69df5b600000000021013254
+  - 2026.11 天桥八上期中数学 PDF（与库内 jn-8-math-a-tianqiao-mid-2026 完全重复）
+  - 2026.11 历城八上期中数学 PDF & 小红书（与库内 jn-8-math-a-licheng-mid-2026 完全重复）：https://www.xiaohongshu.com/discovery/item/6af650fd000000002b029b3e
+  - 2026.11 市中八上期中数学（与库内 jn-8-math-a-shizhong-mid-2026 完全重复）：https://www.xiaohongshu.com/discovery/item/6aed2a82000000000b033f53
+  - 2026.4 市中九下数学一模（与库内 jn-9-math-shizhong-ym1-2026 完全重复）：https://www.xiaohongshu.com/discovery/item/69d6210c0000000023024eca
+  - 2026.1 天桥八上期末数学（与库内 jn-8-math-a-tianqiao-fin-2026 重复，已留存 6 页官方答案）：https://www.xiaohongshu.com/discovery/item/6b24bdf0000000000401ef46
+  - 2026.11 高新八上期中数学（与库内 jn-8-math-a-gaoxin-mid-2026 完全重复）：https://www.xiaohongshu.com/discovery/item/6ae945a0000000000e027728
+  - 2026.11 章丘八上期中数学（与库内 jn-8-math-a-zhangqiu-mid-2026 完全重复）：https://www.xiaohongshu.com/discovery/item/6af9b3db0000000024030526
+  - 2025.11 槐荫八上期中数学（与库内 jn-8-math-a-huaiyin-mid-2025 完全重复）：https://www.xiaohongshu.com/discovery/item/6acce727000000001203c62d
+  - 2026.1 历下八上期末数学（与库内 jn-8-math-a-lixia-fin-2026 重复，已留存 6 页官方答案）：https://www.xiaohongshu.com/discovery/item/6b23bc7a0000000004027bc6
+  - 2026.1 高新八上期末数学（与库内 jn-8-math-a-gaoxin-fin-2026 重复）：https://www.xiaohongshu.com/discovery/item/6b25f220000000000d03b140
+  - 待用户确认区属/年月的 8 页《九年级数学学情调研》PDF（Q1左视图、Q6 285社区垃圾分类、Q21 幻方/数独/华容道/鲁班锁盲盒，已转超清 PNG 暂存于 scratch/p295_gx9am_mid_26/，待确认后入库）
