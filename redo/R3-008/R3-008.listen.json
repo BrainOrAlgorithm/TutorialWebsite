@@ -1,0 +1,61 @@
+{
+"id": "R3-008",
+"clips": [
+{
+"kind": "w",
+"key": "what-a-an-adj-n~5908f99b",
+"text": "what a or an, adjective, noun.",
+"ps": "wˌʌt ˈA ɔɹ ˈæn , ˈæʤəktɪv , nˈWn .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.0,
+"asr": [
+"Next word, would a or an adjective noun?",
+"Next word, what a or an adjective noun?"
+],
+"said": "w ʌ ɾ eɪ ɔːɹ ɹ æ n æ dʒ ɪ k t ɪ v n aʊ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.14,
+"peak": -4.4,
+"level": -21.9,
+"head": -140.0,
+"tail": -86.4,
+"floor": -105.7,
+"pause": 0.1,
+"click": 15.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "b4630308",
+"text": "He finds his keys are not in his schoolbag.",
+"ps": "hˌi fˈIndz hɪz kˈiz ɑɹ nˌɑt ɪn hˌɪz skˈulbæɡ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"He finds his keys are not in his school bag."
+],
+"said": "h iː f aɪ n d z h ɪ z k iː z ɑːɹ n ɑː t ɪ n h ɪ z s k uː l b æ ɡ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.37,
+"peak": -4.9,
+"level": -21.7,
+"head": -65.6,
+"tail": -85.8,
+"floor": -99.9,
+"pause": 0.05,
+"click": 22.6,
+"blip": 0
+}
+],
+"alt": {
+"w:what-a-an-adj-n~5908f99b": 7
+}
+}

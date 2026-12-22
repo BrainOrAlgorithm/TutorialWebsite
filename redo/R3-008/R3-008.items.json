@@ -1,0 +1,24 @@
+{
+ "id": "R3-008",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "what a/an + adj. + n.",
+   "pos": "phr.",
+   "key": "what-a-an-adj-n~5908f99b",
+   "text": "what a or an, adjective, noun.",
+   "ps": "wˌʌt ˈA ɔɹ ˈæn , ˈæʤəktɪv , nˈWn .",
+   "file": "audio/w/what-a-an-adj-n~5908f99b.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He finds his keys are not in his schoolbag.",
+   "key": "b4630308",
+   "text": "He finds his keys are not in his schoolbag.",
+   "file": "audio/s/R3-008/b4630308.opus",
+   "ps": "hˌi fˈIndz hɪz kˈiz ɑɹ nˌɑt ɪn hˌɪz skˈulbæɡ ."
+  }
+ ]
+}
