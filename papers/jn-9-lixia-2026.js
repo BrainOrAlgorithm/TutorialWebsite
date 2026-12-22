@@ -6792,7 +6792,69 @@ window.JINAN_PAPERS.push({
               "by doing sth 通过做某事"
             ]
           },
-          "stemZh": "A：Lin Na，你怎样学习新的英语单词？\nB：______。"
+          "stemZh": "A：Lin Na，你怎样学习新的英语单词？\nB：______。",
+          "sit": {
+            "en": "I learn new English words by looking them up in a dictionary.",
+            "zh": "我通过查字典学习新的英语单词。",
+            "see": "图里是一个女孩，下面写着她的名字 Lin Na。她旁边有一本厚厚的字典。",
+            "ask": "A 问 Lin Na, how do you learn new English words?（Lin Na，你怎样学习新的英语单词？）how（怎样）问的是方法。B 就是 Lin Na 自己，用 I（我）开头。看图可以知道，她的方法是查字典。\n说“通过做某事”，用 by + 动词的 -ing 形式。\nA 用的是 do … learn，说的是平时的做法，所以 B 用一般现在时（说平时、经常的事）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "learn",
+                "学习",
+                "learn 是“学习”。说平时的事，主语是 I，动词用原形，不加 s。"
+              ],
+              [
+                "new English words",
+                "新的英语单词",
+                "照着 A 句里的词写就可以。单词不止一个，所以 word 加 s。"
+              ],
+              [
+                "by looking them up",
+                "通过查",
+                "by 是“通过”，后面的动词要加 ing，所以 look 写成 looking。look … up 是固定搭配，意思是“查（单词）”。them（它们）指前面的 new English words（新的英语单词），要放在 look 和 up 中间。"
+              ],
+              [
+                "in a dictionary",
+                "字典",
+                "dictionary 是“字典”。单词是在字典里查的，所以前面用 in（在……里）。"
+              ]
+            ],
+            "also": [
+              [
+                "I learn new English words by using a dictionary.",
+                "using a dictionary 是“使用字典”，using 是 use（使用）的 -ing 形式"
+              ],
+              [
+                "I learn them by looking them up in a dictionary.",
+                "用 them（它们）代替 new English words"
+              ]
+            ],
+            "e": "常见的错有两个：by 后面写成 look，by 后面的动词要加 ing，写 looking；写成 looking up them，them 这样的代词要放在 look 和 up 中间，写 looking them up。",
+            "k": "回答方法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "look up",
+                "phr.",
+                "查（字典、资料）"
+              ],
+              [
+                "dictionary",
+                "n.",
+                "字典；词典"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过（某种方法）"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6831,7 +6893,64 @@ window.JINAN_PAPERS.push({
               "hunger n. 饥饿"
             ]
           },
-          "stemZh": "A：Chen Lei，你为什么最敬佩袁隆平？\nB：______。"
+          "stemZh": "A：Chen Lei，你为什么最敬佩袁隆平？\nB：______。",
+          "sit": {
+            "en": "Because he helped reduce the number of hungry people.",
+            "zh": "因为他帮助减少了饥饿人数。",
+            "see": "图里是一个柱状图，左上角写着“饥饿人数”。“过去”的柱子很高，“现在”的柱子很矮，说明饥饿的人少了很多。",
+            "ask": "A 问 why do you admire Yuan Longping the most?（你为什么最敬佩袁隆平？）why（为什么）问的是原因，所以 B 用 Because（因为）开头。\n看图可以知道，饥饿的人比过去少了，所以原因是：袁隆平帮助减少了饥饿人数。\n这是他已经做过的事，所以动词用过去式（说过去的事时动词的样子）。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "回答 why（为什么），用 Because（因为）开头，后面接一个有主语、有动词的句子。"
+              ],
+              [
+                "he helped",
+                "他帮助",
+                "he（他）指 A 句里的 Yuan Longping（袁隆平）。help（帮助）加 ed，变成过去式 helped。"
+              ],
+              [
+                "reduce",
+                "减少了",
+                "reduce 是“减少”。help 后面接动词原形，也可以接 to + 动词原形。前面的 helped 已经是过去式，表示这是过去的事，reduce 不用再变。"
+              ],
+              [
+                "the number of hungry people",
+                "饥饿人数",
+                "the number of 是“……的数量”，后面接复数名词。hungry 是“饥饿的”。people（人们）本身就是复数，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Because he helped to reduce the number of hungry people.",
+                "help 后面加 to 也可以"
+              ],
+              [
+                "Because he made the number of hungry people smaller.",
+                "made … smaller 是“使……变小”，made 是 make（使）的过去式"
+              ]
+            ],
+            "e": "不要写成 a number of hungry people。a number of 是“许多”，the number of 才是“……的数量”。也不要忘了给 help 加 ed，袁隆平做的是过去的事。",
+            "k": "回答原因：Because + 主语 + 动词 …；the number of + 复数名词",
+            "w": [
+              [
+                "reduce",
+                "v.",
+                "减少"
+              ],
+              [
+                "the number of",
+                "phr.",
+                "……的数量"
+              ],
+              [
+                "hungry",
+                "adj.",
+                "饥饿的"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6866,7 +6985,49 @@ window.JINAN_PAPERS.push({
               "together adv. 一起"
             ]
           },
-          "stemZh": "A：嗨，Rick。______？\nB：是的，而且我的家人会和我一起去。"
+          "stemZh": "A：嗨，Rick。______？\nB：是的，而且我的家人会和我一起去。",
+          "sit": {
+            "en": "Will you have a picnic?",
+            "zh": "你会去野餐吗？",
+            "see": "图里一家三口坐在草地的垫子上野餐，旁边放着篮子。",
+            "ask": "B（Rick）回答 Yes（是的），说明 A 问的是“会不会、是不是”，不用 What（什么）、When（什么时候）这些词开头。\nB 接着说 my family will go together with me（我的家人会和我一起去）。will（会）说的是还没发生的事，所以 A 用 Will you 开头。\n看图可以知道，要去做的事是野餐。",
+            "parts": [
+              [
+                "Will you",
+                "你会",
+                "will 是“会，将要”，说还没发生的事。变成问句时，Will 放到 you 前面。A 在问 Rick，所以用 you（你）。"
+              ],
+              [
+                "have a picnic",
+                "去野餐",
+                "picnic 是“野餐”。have a picnic 是固定搭配，意思是“去野餐”。前面有 Will，所以 have 用原形（动词没有变化的样子）。"
+              ]
+            ],
+            "also": [
+              [
+                "Are you going to have a picnic?",
+                "be going to + 动词原形，也是说打算做的事"
+              ],
+              [
+                "Will you go for a picnic?",
+                "go for a picnic 也是“去野餐”，和 B 说的 go（去）对得上"
+              ]
+            ],
+            "e": "不要写成 Will you having a picnic?，Will 后面的动词用原形 have。picnic 前面的 a 也不要漏掉。",
+            "k": "问将来会不会做：Will you + 动词原形 …?",
+            "w": [
+              [
+                "have a picnic",
+                "phr.",
+                "去野餐"
+              ],
+              [
+                "picnic",
+                "n.",
+                "野餐"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6901,7 +7062,59 @@ window.JINAN_PAPERS.push({
               "plant v. 种植"
             ]
           },
-          "stemZh": "A：Sam，村民们为解决沙尘暴做了些什么？\nB：______。"
+          "stemZh": "A：Sam，村民们为解决沙尘暴做了些什么？\nB：______。",
+          "sit": {
+            "en": "They have planted many trees.",
+            "zh": "他们种了很多树。",
+            "see": "图里有两个人在种树：一个人扶着小树，一个人拿着铁锹。他们后面有很多树。",
+            "ask": "A 问 what have the villagers done to solve sandstorms?（村民们为解决沙尘暴做了些什么？）所以 B 要说出村民们做了什么。看图可以知道是种树。\nA 用了 have … done，这是现在完成时，说的是已经做了、对现在有影响的事。B 也要用 have + 过去分词（动词的一种变化形式，和 have 一起用）。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 句里的 the villagers（村民们）。"
+              ],
+              [
+                "have planted",
+                "种了",
+                "plant 是“种植”，过去分词是 planted，直接加 ed。主语 They 不止一个人，所以用 have，不用 has。"
+              ],
+              [
+                "many trees",
+                "很多树",
+                "many 是“很多”，后面接能一个一个数的东西，要用复数，所以 tree（树）加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "They have planted a lot of trees.",
+                "a lot of 也是“很多”"
+              ],
+              [
+                "The villagers have planted many trees.",
+                "不用 They，直接写 The villagers（村民们）"
+              ]
+            ],
+            "e": "不要写成 They have plant many trees，have 后面要用过去分词 planted。也不要写成 They are planting many trees，A 问的是已经做了什么，不是正在做什么。",
+            "k": "回答已经做了什么：主语 + have + 过去分词 + …",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种植"
+              ],
+              [
+                "villager",
+                "n.",
+                "村民"
+              ],
+              [
+                "sandstorm",
+                "n.",
+                "沙尘暴"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6917,7 +7130,9 @@ window.JINAN_PAPERS.push({
             "When was the station built?",
             "When was Jinan Railway Station completed?",
             "When did people build Jinan Railway Station?",
-            "When did they build Jinan Railway Station?"
+            "When did they build Jinan Railway Station?",
+            "In what year was Jinan Railway Station built?",
+            "What year was Jinan Railway Station built?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时的被动语态（When was ... built?）",
@@ -6931,7 +7146,59 @@ window.JINAN_PAPERS.push({
               "since then 从那以后"
             ]
           },
-          "stemZh": "A：______？\nB：1995 年。从那以后，它已成为中国一个重要的火车站。"
+          "stemZh": "A：______？\nB：1995 年。从那以后，它已成为中国一个重要的火车站。",
+          "sit": {
+            "en": "When was Jinan Railway Station built?",
+            "zh": "济南火车站是什么时候建成的？",
+            "see": "图里是一座火车站，下面写着 Jinan Railway Station（济南火车站）。",
+            "ask": "B 回答 In 1995（在 1995 年），是一个时间，所以 A 问的是“什么时候”，用 When 开头。\nB 接着说 it has become an important railway station（它已成为一个重要的火车站），it（它）就是图里的济南火车站。\n1995 年是过去，车站又是被人建的，所以用 was + 过去分词（动词的一种变化形式），表示“过去被……”。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "问时间，用 When（什么时候）开头。"
+              ],
+              [
+                "was",
+                "是",
+                "说的是过去的事，车站只有一座，所以用 was。变成问句时，was 放到 Jinan Railway Station 前面。"
+              ],
+              [
+                "Jinan Railway Station",
+                "济南火车站",
+                "照着图下面的英文写。这是车站的名字，三个词的第一个字母都要大写。"
+              ],
+              [
+                "built",
+                "建成的",
+                "build（建造）的过去分词是 built，这个词要单独记。was … built 是“被建成”，因为车站是被人建的。"
+              ]
+            ],
+            "also": [
+              [
+                "When was the railway station built?",
+                "不写名字，写 the railway station（这个火车站）"
+              ],
+              [
+                "When did people build Jinan Railway Station?",
+                "用 people（人们）做主语，did 后面用动词原形 build（建造）"
+              ]
+            ],
+            "e": "不要写成 When did Jinan Railway Station build? 这句话的意思变成了“火车站什么时候去建造”。车站是被人建的，要用 was … built。",
+            "k": "问什么时候建成：When was + 建筑 + built?",
+            "w": [
+              [
+                "build",
+                "v.",
+                "建造（过去分词 built）"
+              ],
+              [
+                "railway station",
+                "phr.",
+                "火车站"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

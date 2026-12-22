@@ -2926,7 +2926,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-math-advanced",
-      "title": "四、解答题（21-25题 · 统计应用、方案优化、反比例函数、双抛物线压轴与几何压轴）",
+      "title": "四、解答题（21–25题）",
       "type": "blank",
       "questions": [
         {

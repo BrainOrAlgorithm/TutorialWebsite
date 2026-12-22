@@ -9,10 +9,10 @@
     ["题目|the relationship between parents and them get better","意思相同",3,"promote the emotional relationship between parents and them","promote 是“促进”。促进父母与宝宝之间的感情，就是让他们的关系变得更好。所以 ④ 是对的。","父母与宝宝之间的关系变得更好","促进父母与宝宝之间的情感关系"] ],
   l: "②③④ 都能在第 1 段找到，① 找不到，所以选 B。",
   w: {
-    A: "① 说能让宝宝兴奋起来（get excited），原文没有说。这个选项还漏掉了 ②，原文说了能提高睡眠质量。",
+    A: "① 说有助于让宝宝兴奋起来（get excited），原文没有说。这个选项还漏掉了 ②，原文说了能提高睡眠质量。",
     B: "②③④ 和原文说的三个好处一一对得上。",
-    C: "① 说能让宝宝兴奋起来（get excited），原文没有说。这个选项还漏掉了 ④，原文说了能促进父母与宝宝的关系。",
-    D: "① 说能让宝宝兴奋起来（get excited），原文没有说。这个选项还漏掉了 ③，原文说了能增强宝宝的体质。" },
+    C: "① 说有助于让宝宝兴奋起来（get excited），原文没有说。这个选项还漏掉了 ④，原文说了能促进父母与宝宝的关系。",
+    D: "① 说有助于让宝宝兴奋起来（get excited），原文没有说。这个选项还漏掉了 ③，原文说了能增强宝宝的体质。" },
   k: "细节理解：逐条核对按摩的好处",
   e: "容易把 ① 也算进去，因为第 1 段说宝宝喜欢（love）按摩，但喜欢不等于兴奋，原文没有说会让宝宝兴奋。" },
 "22": {
@@ -192,13 +192,13 @@
   m: [
     ["D|new members","新成员就是他",6,"first civilian","第 1 段说，桂海潮是中国首位平民航天员。“首位”说明以前没有这样的航天员，他就是新成员。","新成员","首位平民"],
     ["D|achievements","具体的成就",14,"over 70 space experiments and research projects","第 4 段说，他们完成了 70 多项太空实验和科研项目。这些就是新取得的成就。","成就","70 多项太空实验和科研项目"],
-    ["D|constantly evolving","意思相近",16,"progressing gradually","evolving 是“发展”，progressing 是“前进、进步”。文章最后说，中国航天员一直在稳步前进，也就是在不断发展。","不断发展","稳步前进"] ],
+    ["D|constantly evolving","意思相近",16,"progressing gradually","evolving 是“发展”，progressing 是“前进、进步”。文章最后说，中国航天员一直在逐步前进，也就是在不断发展。","不断发展","逐步前进"] ],
   l: "有新成员，有新成就，又一直在前进，所以选 D：中国的太空探索在不断发展。",
   w: {
     A: "原文只说桂海潮给团队带来 a unique perspective（独特的视角），没有说平民航天员更有优势。",
     B: "原文说完成了 over 70 space experiments and research projects（70 多项太空实验和科研项目），正好相反。",
     C: "第 3 段说他们 constantly checked and reminded one another（一直在相互检查、相互提醒）。可见他们的任务是有联系的，不是相互独立的。",
-    D: "新成员、新成就、稳步前进，在第 1、4、5 段都能找到。" },
+    D: "新成员、新成就、逐步前进，在第 1、4、5 段都能找到。" },
   k: "推断：每个说法都要有根据",
   e: "容易错选 C，因为第 2 段说队友们专注于各自的领域，但第 3 段说他们一直在相互检查、相互提醒。" },
 "35": {
@@ -221,12 +221,12 @@
   m: [
     ["题目|survival food","就是这个词",6,"survival food","题目里的 survival food（救命粮），在第 2 段第二句里也有。原因就写在第 2 段第三句。","救命粮","救命粮"],
     ["7|It","指的是",6,"lobster was once","第 2 段第三句开头的 It（它），指的是第二句里的 lobster（龙虾）。所以人们饿极了才会吃的，就是龙虾。","它","龙虾曾"],
-    ["D|common","意思相同",7,"there were so many of them","because（因为）后面的第一个原因是龙虾数量太多。数量多，到处都有，就是很常见。","很常见","龙虾数量太多"],
+    ["D|common","意思相同",7,"there were so many of them","because（因为）后面的第一个原因是龙虾数量非常多。数量多，到处都有，就是很常见。","很常见","龙虾数量非常多"],
     ["D|hard to keep fresh","意思相同",7,"it wasn't easy to keep them fresh","第二个原因是不容易保鲜。hard 在这里是“难”，和 not easy（不容易）意思一样。","难以保鲜","不容易保鲜"] ],
   l: "龙虾数量多，又不容易保鲜，所以被当成救命粮，选 D。",
   w: {
-    A: "第 2 段第一句说龙虾 hasn't always been expensive（并不是一直都这么贵），说明以前并不贵。",
-    B: "原文没有说难捕捉，只说 there were so many of them（龙虾数量太多）。",
+    A: "第 2 段第一句说龙虾 hasn't always been expensive（并不是一直都很贵），说明以前并不贵。",
+    B: "原文没有说难捕捉，只说 there were so many of them（龙虾数量非常多）。",
     C: "长相吓人是有些人不想吃它的原因，不是它被当成救命粮的原因。原文也没有说味道不好。",
     D: "和 because（因为）后面的两个原因都对得上：数量多，不容易保鲜。" },
   k: "细节理解：because 后面找原因",
@@ -236,7 +236,7 @@
   m: [
     ["题目|Diamond Jim Brady","用来说明这一句",15,"a symbol of luxury","第 4 段第一句说，龙虾已成为奢侈的象征。接着马上写了这个人的故事。这个故事就是用来说明第一句的。","Diamond Jim Brady","奢侈的象征"],
     ["D|the rich","他就是有钱人",16,"the rich businessman","the rich 是“富人”。Diamond Jim Brady 是一位富商（the rich businessman），正是有钱人。","富人","富商"],
-    ["D|popular","从这里看出来",16,"ate six or seven lobsters in one sitting","据报道，他一顿就能吃下六七只龙虾，说明他非常爱吃。用他作例子，就是说富人很喜欢吃龙虾。","很受欢迎","一顿就能吃下六七只龙虾"] ],
+    ["D|popular","从这里看出来",16,"ate six or seven lobsters in one sitting","据报道，他一顿就吃下了六七只龙虾，说明他非常爱吃。用他作例子，就是说富人很喜欢吃龙虾。","很受欢迎","一顿就吃下了六七只龙虾"] ],
   l: "用一位爱吃龙虾的富商作例子，是为了表明龙虾在富人中很受欢迎，所以选 D。",
   w: {
     A: "原文没有说龙虾对健康好不好，第 4 段说的是龙虾是奢侈的象征。",
@@ -284,7 +284,7 @@
   l: "只有有钱有势的人才买得起，最能说明龙虾很奢侈，所以选 C。",
   w: {
     A: "这句话说的是人们用龙虾派对来庆祝捕捞季，没有说龙虾贵不贵。",
-    B: "这句话说龙虾太多，人们饿极了才吃它，说明那时它并不珍贵，和奢侈正好相反。",
+    B: "这句话说龙虾非常多，人们饿极了才吃它，说明那时它并不珍贵，和奢侈正好相反。",
     C: "只有富人才买得起，正好证明龙虾是奢侈的东西。",
     D: "这句话只说龙虾成了一种文化符号，没有说它贵，也没有说谁才吃得起。" },
   k: "找证据：哪一句能说明奢侈",
@@ -309,10 +309,10 @@
   e: "容易错选 G，因为它也在介绍这个垃圾桶，但文章后面再也没有说到手机（mobile phones）。" },
 "42": {
   ask: "这一空在第 2 段中间。上一句说垃圾桶用摄像头给垃圾分类，下一句说要拍很多照片。要选的句子得把这两句连起来。",
-  z: "为了确保垃圾桶能正确分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片",
+  z: "为了确保垃圾桶能正确地给垃圾分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片",
   m: [
     ["F|took at least 500 pictures","说的是同一件事",6,"take many photos","下一句学生说，他们得拍很多照片。picture 和 photo 在这里都是“照片”。每种商品至少拍 500 张，正好就是“很多”。","至少拍了 500 张照片","拍很多照片"],
-    ["F|sort waste correctly","意思一致",6,"a better rate of accuracy","accuracy 是“准确”。下一句说这样准确率会更高，也就是能把垃圾分得更对。","正确分类","准确率会更高"],
+    ["F|sort waste correctly","意思一致",6,"a better rate of accuracy","accuracy 是“准确”。下一句说这样准确率会更高，也就是能把垃圾分得更对。","正确地给垃圾分类","准确率会更高"],
     ["F|the bin","上一句讲它分类",4,"sorts it into plastic, paper, glass, or other kinds","上一句说，垃圾桶会把垃圾分成塑料、纸、玻璃或其他类别。F 选项接着说怎样保证它分得对。","垃圾桶","把垃圾分成塑料、纸、玻璃或其他类别"] ],
   l: "前面讲分类，后面讲拍照片，F 两样都说到了，所以填 F。",
   w: {
@@ -321,7 +321,7 @@
     C: "“城里的人涌进村子”和垃圾桶怎样分类没有关系。它填在第 3 段的第 43 空。",
     D: "它有 cameras（摄像头）这个词，但说的是花钱买摄像头。下一句说的是拍照片、提高准确率，连不上。",
     E: "“决定研发垃圾桶”是最开始的事，这里已经在讲它怎样工作了。它填在第 5 段的第 44 空。",
-    F: "“正确分类”接上一句，“拍了 500 张照片”接下一句，两边都连得上。",
+    F: "“正确地给垃圾分类”接上一句，“拍了 500 张照片”接下一句，两边都连得上。",
     G: "“把手机和垃圾桶连起来”和下一句的拍照片没有关系，是多出来的选项。" },
   k: "七选五：下一句也说拍照片",
   e: "容易错选 D，因为上一句也有 camera（摄像头），但下一句说的是拍照片，不是买摄像头。" },
@@ -385,7 +385,7 @@
   m: [
     ["____","下一句的回答",2,"really meaningful","下一句 Lucy 先说 really meaningful（真的很有意义）。她说的是对活动的感受，所以 A 问的是“活动怎么样”。","","真的很有意义"],
     ["B|it","指的是",1,"a volunteer activity","选项里的 it 指的是空格前面刚说到的 a volunteer activity（一次志愿活动）。","活动","一次志愿活动"],
-    ["D|What did you do there","后面才问这个",3,"What did you do there","“你在那里做了什么”，A 到第 3 段才问。同一个问题不会连着问两遍，所以这里不能选 D。","你在那里做了什么","你们在那里做了些什么"] ],
+    ["D|What did you do there","后面才问这个",3,"What did you do there","“你们在那里做了些什么”，A 到第 3 段才问。同一个问题不会连着问两遍，所以这里不能选 D。","你们在那里做了些什么","你们在那里做了些什么"] ],
   l: "Lucy 回答说很有意义，A 问的就是“活动怎么样”，所以选 B。",
   w: {
     A: "问“你去了哪里”，要先回答地方。Lucy 先说的是很有意义，不是地方。",
@@ -398,7 +398,7 @@
   ask: "这一空是 Lucy 说的话，在第 4 段中间。前面她说了陪老人做的两件事，后面说老人很开心。要再选一件和老人一起做的事。",
   z: "我们还和他们下了棋",
   m: [
-    ["____","前面是同一类事",4,"talked with them and listened to their stories","前面说，他们和老人聊天，听老人讲故事。这一空用 also（还）再加一件，也应该是和老人一起做的事。","","和他们聊天，听他们讲故事"],
+    ["____","前面是同一类事",4,"talked with them and listened to their stories","前面说，他们和老人聊天，听老人讲自己的故事。这一空用 also（还）再加一件，也应该是和老人一起做的事。","","和他们聊天，听他们讲自己的故事"],
     ["A|them","指的是",2,"the elderly","them（他们）指的是第 2 段里说到的 the elderly（老人）。下棋不用跑和跳，适合老人。","他们","老人"],
     ["____","后面说老人的心情",4,"They seemed really happy","空格后面的 They（他们）也是那些老人。老人看起来很开心，说明是有人陪他们一起做了这件事。","","他们看起来真的很开心"] ],
   l: "要选和老人一起做、又适合老人的事，所以选 A：我们还和他们下了棋。",
@@ -426,7 +426,7 @@
   e: "容易错选 B，因为训练动物听着也有意思，但后面说的志愿工作里没有训练动物。" },
 "49": {
   ask: "这一空是 Lucy 说的话。她刚说了志愿者能做的几件事，A 在下一句说很有趣。所以要再选一件让人高兴的事。",
-  z: "而且，你还能结识很多同样喜爱动物的志愿者",
+  z: "而且，你还能结识很多其他喜爱动物的志愿者",
   m: [
     ["C|Also","再加一个好处",8,"take some of the dogs for a walk","前面说可以喂动物、打扫笼子、带狗散步，都是志愿者能做的事。Also 是“而且”，后面再加一件好事。","而且","带一些狗出去散步"],
     ["____","下一句的回答",9,"a lot of fun","下一句 A 说 a lot of fun（很有趣）。听到的是好事，才会这样说。所以这一空不能是坏消息。","","很有趣"],
@@ -441,7 +441,7 @@
   e: "容易错选 B，因为干活确实会累，但 A 接着说的是很有趣，Lucy 说的不会是坏消息。" },
 "50": {
   ask: "这一空是 Lucy 说的话。先看下一句 A 怎样回答，再想 Lucy 向 A 提了什么建议。",
-  z: "你为什么不去试一试呢",
+  z: "你为什么不试一试呢",
   m: [
     ["A|have a try","意思相同",11,"give it a try","下一句 A 说 I'll give it a try（我会去试一试）。have a try 和 give it a try 都是“试一试”，一个建议，一个答应。","试一试","去试一试"],
     ["____","下一句的回答",11,"Okay","下一句 A 先说 Okay（好的），这是在答应别人的建议。所以这一空是一个建议。","","好的"],
@@ -483,7 +483,7 @@
   k: "形容词辨析：看下一句的忍痛缠足",
   e: "容易用今天的想法去选，觉得小脚不美。但 There was a time（曾经有一段时期）说明这是过去的看法。" },
 "53": {
-  z: "大",
+  z: "更大",
   m: [
     ["____","意思正好相反",3,"small feet","上一句说，人们觉得小脚女子更美。想要脚小，就要不让脚变大，所以这一空是 small（小）的反面。","","小脚"],
     ["____","前面的词在提示",4,"prevent","prevent … from 是“防止……”。要防止的，是自己不想要的结果。那时人们不想要大脚。","","防止"],
@@ -726,7 +726,7 @@
   z: "不能",
   m: [
     ["____","下一句说了要怎样",15,"Bring them home","下一句 Katie 说，把它们带回家吧。她要 Gus 带狗回家，说明她不同意把狗留在外面，所以本句要说“不能”。","","把它们带回家吧"],
-    ["____","外面有暴风雪",14,"in the snowstorm","snowstorm 是“暴风雪”。把狗留在暴风雪里很危险，这也说明本句是“不能”。","","在暴风雪里"],
+    ["____","外面有暴风雪",14,"in the snowstorm","snowstorm 是“暴风雪”。把狗留在暴风雪里很危险，这也说明本句是“不能”。","","暴风雪里"],
     ["them","指的是",12,"the dogs","本句的 them（它们），指的是第 3 段第一句里的 the dogs（这两只狗）。","它们","这两只狗"],
     ["she","指的是",13,"his wife Katie","she（她）指的是上一句里的 his wife Katie（Gus 的妻子 Katie），这句话是她说的。","她","妻子 Katie"] ],
   l: "Katie 要 Gus 把狗带回家，所以本句是“你不能把它们丢在外面”，填 can't 或 cannot（不能）。",
@@ -803,7 +803,8 @@ zw: {
   "sec-reading-c|1|fascinating": "引人入胜",
   "sec-reading-c|1|glimpse": "一窥",
   "sec-reading-c|3|experienced": "经验最丰富",
-  "sec-reading-c|5|various": "各个",
+  "sec-reading-c|5|various": "各种",
+  "sec-reading-c|6|civilian": "平民",
   "sec-reading-c|7|embark on": "开启",
   "sec-reading-c|8|direction": "航向",
   "sec-reading-c|9|partner": "队友",
@@ -812,21 +813,21 @@ zw: {
   "sec-reading-c|11|achieve": "做到",
   "sec-reading-c|13|one another": "相互",
   "sec-reading-c|14|research": "科研",
-  "sec-reading-c|15|obvious": "溢于言表",
-  "sec-reading-c|16|gradually": "稳步",
-  "sec-reading-c|16|find out": "探索",
+  "sec-reading-c|15|obvious": "显而易见",
+  "sec-reading-c|16|gradually": "逐步",
+  "sec-reading-c|16|find out": "发现",
   "sec-reading-d|1|shore": "岸",
   "sec-reading-d|2|island": "岛",
   "sec-reading-d|2|season": "季",
   "sec-reading-d|3|ticket": "门票",
   "sec-reading-d|4|gather": "聚在",
-  "sec-reading-d|4|chat": "谈",
+  "sec-reading-d|4|chat": "聊天",
   "sec-reading-d|5|always": "一直",
   "sec-reading-d|5|expensive": "贵",
   "sec-reading-d|6|survival": "救命",
   "sec-reading-d|7|hungry": "饿",
   "sec-reading-d|7|keep … fresh": "保鲜",
-  "sec-reading-d|9|claw": "爪子",
+  "sec-reading-d|9|claw": "钳子",
   "sec-reading-d|10|favorite": "最爱",
   "sec-reading-d|11|wealth": "有钱",
   "sec-reading-d|11|power": "有势",
@@ -841,8 +842,9 @@ zw: {
   "sec-reading-d|19|taste": "尝一尝",
   "sec-reading-d|20|while": "而#2",
   "sec-reading-d|20|shell": "外壳",
-  "sec-gap75|1|find oneself doing": "",
-  "sec-gap75|1|recyclable": "能不能回收",
+  "sec-gap75|1|find oneself doing": "发现自己",
+  "sec-gap75|1|whether … or not": "能不能",
+  "sec-gap75|1|recyclable": "回收",
   "sec-gap75|4|connect": "相连",
   "sec-gap75|6|rate": "率",
   "sec-gap75|8|crowd into": "涌进了",
@@ -891,7 +893,7 @@ zw: {
   "sec-fill|11|hang up": "挂断",
   "sec-fill|12|closed": "下班了",
   "sec-fill|12|leave a message": "留了言",
-  "sec-fill|14|leave … out": "丢在",
+  "sec-fill|14|leave … out": "丢在外面",
   "sec-fill|16|since": "由于",
   "sec-fill|16|be unable to do": "没办法",
   "sec-fill|17|stay safe": "安全",

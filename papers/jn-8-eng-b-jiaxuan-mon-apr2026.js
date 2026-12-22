@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "I. 听力测试（1–20 题 · 官方答案 + 听前预测技巧）",
+      "title": "I. 听力测试（1–20 题）",
       "type": "mcq",
       "subtitle": "共20小题，每小题1分，满分20分。第1–5题选出所听到的句子；第6–20题听对话或故事回答问题。本卷未附录音。",
       "questions": [

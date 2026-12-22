@@ -222,7 +222,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 文章出处",
-          "analysis": "**① 读题**：文章出处题。要根据全文的内容和写作目的，判断这篇文章最可能出自哪里。\n**② 定位**：开头：“The American Museum of Natural History invites you to explore the mysteries of our planet ... To ensure a smooth visit, here are some important details.”（美国自然历史博物馆邀请您来探索我们星球的奥秘……为确保您参观顺利，以下是一些重要的细节信息。）接着用 Tickets（门票）、Opening Hours（开放时间，含停车）、Photography（拍照）三个小标题分别介绍。\n**③ 推理**：介绍一个参观地点 + 票价 + 开放时间与停车 + 拍照须知，目的是给游客提供参观信息 → 这是旅游指南的典型内容 → A 项 A travel guide（旅游指南）。\n**④ 排除**：B 项 A sports newspaper（体育报纸）——文中与体育无关；C 项 A storybook（故事书）——文章没有人物和情节，不是故事；D 项 A fashion magazine（时尚杂志）——与服装、潮流无关。\n**结论**：文章最可能摘自旅游指南。官方答案：A。",
+          "analysis": "**① 读题**：文章出处题。要根据全文的内容和写作目的，判断这篇文章最可能出自哪里。\n**② 定位**：开头：“The American Museum of Natural History invites you to explore the mysteries of our planet ... To ensure a smooth visit, here are some important details.”（美国自然历史博物馆邀请您来探索我们星球的奥秘……为确保您参观顺利，以下是一些重要的细节信息。）接着用 Tickets（门票）、Opening Hours（开放时间，含停车）、Photography（拍照）三个小标题分别介绍。\n**③ 推理**：介绍一个参观地点 + 票价 + 开放时间与停车 + 拍照规定，目的是给游客提供参观信息 → 这是旅游指南的典型内容 → A 项 A travel guide（旅游指南）。\n**④ 排除**：B 项 A sports newspaper（体育报纸）——文中与体育无关；C 项 A storybook（故事书）——文章没有人物和情节，不是故事；D 项 A fashion magazine（时尚杂志）——与服装、潮流无关。\n**结论**：文章最可能摘自旅游指南。官方答案：A。",
           "handout": {
             "core": "景点介绍 + 票价 + 开放时间 + 游览须知 → travel guide。",
             "trap": "出处题看全文内容和写作目的，不要只凭某一个词判断。",
@@ -316,7 +316,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "beyond",
               "pos": "adv.",
-              "zh": "在更远处；在……之外"
+              "zh": "在更远处；以外"
             }
           ],
           "grammar": [
@@ -655,7 +655,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Photography",
-          "zh": "拍照须知",
+          "zh": "拍照",
           "words": [
             {
               "w": "photography",
@@ -856,7 +856,7 @@ window.JINAN_PAPERS.push({
             "A": "她害怕被人嘲笑。",
             "B": "她没有写完她的故事。",
             "C": "她错过了比赛。",
-            "D": "她对写作没有任何想法。"
+            "D": "她没有写作的思路。"
           }
         },
         {
@@ -925,7 +925,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 事件结果（同义转述 moved many readers）",
-          "analysis": "**① 读题**：细节理解题。问 Emma 交出故事之后发生了什么（after she handed in her story）→ 找“She sent it to the competition.”之后的内容。\n**② 定位**：第 3 段末句：“Although she didn't win, many readers told her that her story brought them warmth and hope.”（虽然她没有获奖，但许多读者告诉她，她的故事给他们带来了温暖和希望。）\n**③ 推理**：同义替换：原文 her story brought them warmth and hope（她的故事给读者带来温暖和希望）= 选项 D She moved many readers with her story（她用故事打动了许多读者；move 在这里意为“感动、打动”）。\n**④ 排除**：A 项 She gave up writing later——第 4 段“she kept on writing and sharing her stories bravely”，她坚持写作，与原文相反；B 项 She won first prize——原文明确说 she didn't win，与原文相反；C 项 She became a famous writer——文中只说她继续写作、用文字给更多人力量，没说她成了著名作家，无中生有。\n**结论**：她的故事打动了许多读者。官方答案：D。",
+          "analysis": "**① 读题**：细节理解题。问 Emma 交出故事之后发生了什么（after she handed in her story）→ 找“She sent it to the competition.”之后的内容。\n**② 定位**：第 3 段末句：“Although she didn't win, many readers told her that her story brought them warmth and hope.”（虽然她没有获胜，但许多读者告诉她，她的故事给他们带来了温暖和希望。）\n**③ 推理**：同义替换：原文 her story brought them warmth and hope（她的故事给读者带来温暖和希望）= 选项 D She moved many readers with her story（她用故事打动了许多读者；move 在这里意为“感动、打动”）。\n**④ 排除**：A 项 She gave up writing later——第 4 段“she kept on writing and sharing her stories bravely”，她坚持写作，与原文相反；B 项 She won first prize——原文明确说 she didn't win，与原文相反；C 项 She became a famous writer——文中只说她继续写作、用文字给更多人力量，没说她成了著名作家，无中生有。\n**结论**：她的故事打动了许多读者。官方答案：D。",
           "handout": {
             "core": "brought them warmth and hope = moved many readers。",
             "trap": "B 项与 Although she didn't win 相反；C 项 famous writer 原文没有提到。",
@@ -967,7 +967,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：标题题。最佳标题要概括全文的中心，而不是只对应某个情节或背景。\n**② 定位**：最后一段是全文的点题句：“Emma understood that true success isn't about winning or being perfect, but about showing what you love and warming others with your heart.”（Emma 明白了，真正的成功不在于获胜或完美，而在于展现你所热爱的东西，并用真心去温暖他人。）\n**③ 推理**：故事线：Emma 爱写故事 → 害怕不够好、不敢参赛 → 受姨妈鼓励投稿 → 没获奖却温暖了读者 → 领悟“真正的成功”是什么。全文的落脚点是 true success，与 D 项 The True Meaning of Success（成功的真正含义）一致。\n**④ 排除**：A 项 A Small Coastal Town（一个沿海小镇）——小镇只是故事的背景；B 项 A Story-Writing Competition（一场故事写作比赛）——比赛只是情节中的一个事件，文章的重点不是比赛本身，而且 Emma 并没有获奖；C 项 Emma's Love for Writing（Emma 对写作的热爱）——只概括了第 1 段，没有体现她克服恐惧后的领悟，以偏概全。\n**结论**：最佳标题是“成功的真正含义”。官方答案：D。",
+          "analysis": "**① 读题**：标题题。最佳标题要概括全文的中心，而不是只对应某个情节或背景。\n**② 定位**：最后一段是全文的点题句：“Emma understood that true success isn't about winning or being perfect, but about showing what you love and warming others with your heart.”（Emma 明白了，真正的成功不在于获胜或完美，而在于展现你所热爱的东西，并用真心去温暖他人。）\n**③ 推理**：故事线：Emma 爱写故事 → 害怕不够好、不敢参赛 → 受姨妈鼓励投稿 → 没获胜却温暖了读者 → 领悟“真正的成功”是什么。全文的落脚点是 true success，与 D 项 The True Meaning of Success（成功的真正含义）一致。\n**④ 排除**：A 项 A Small Coastal Town（一个沿海小镇）——小镇只是故事的背景；B 项 A Story-Writing Competition（一场故事写作比赛）——比赛只是情节中的一个事件，文章的重点不是比赛本身，而且 Emma 并没有获胜；C 项 Emma's Love for Writing（Emma 对写作的热爱）——只概括了第 1 段，没有体现她克服恐惧后的领悟，以偏概全。\n**结论**：最佳标题是“成功的真正含义”。官方答案：D。",
           "handout": {
             "core": "标题题找全文中心句：true success isn't about winning ..., but about ...",
             "trap": "C 项只覆盖第 1 段，B 项只是一个情节，都以偏概全。",
@@ -1452,7 +1452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Although she didn't win, many readers told her that her story brought them warmth and hope.",
-          "zh": "虽然她没有获奖，但许多读者告诉她，她的故事给他们带来了温暖和希望。",
+          "zh": "虽然她没有获胜，但许多读者告诉她，她的故事给他们带来了温暖和希望。",
           "words": [
             {
               "w": "although",
@@ -2005,7 +2005,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now, the earth is getting warmer and warmer, and this is mainly caused by human activities, such as driving cars, running factories, and using coal, oil and gas for energy.",
-          "zh": "如今，地球变得越来越暖，这主要是由人类活动造成的，比如开车、开办工厂，以及使用煤、石油和天然气获取能源。",
+          "zh": "如今，地球变得越来越暖，这主要是由人类活动造成的，比如开车、经营工厂，以及使用煤、石油和天然气获取能源。",
           "words": [
             {
               "w": "warmer and warmer",
@@ -2025,7 +2025,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "run",
               "pos": "v.",
-              "zh": "经营；开办"
+              "zh": "经营；管理"
             },
             {
               "w": "coal",
@@ -2465,7 +2465,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 写作手法（开篇方式）",
-          "analysis": "**① 读题**：写作手法题。问作者怎样开篇 → 看第 1 段开头几句是怎么写的。\n**② 定位**：第 1 段第 1、2 句：“Imagine dining at your favorite restaurant, seated at the best table — next to a window with great views. It is nice and quiet, ...”（想象一下：你在最喜欢的餐厅用餐，坐在最好的位置上——紧挨着一扇窗户，窗外景色很美。这里宜人又安静……）\n**③ 推理**：Imagine（想象）引导读者在脑海中“看到”一个具体画面：餐厅、最好的座位、窗边、美景、安静 → 这是在描述一个场景；作者再借这个场景引出 Habituation（习惯化）这个概念 → D 项 By describing a scene（通过描述一个场景）。\n**④ 排除**：A 项 By telling a story——开头没有具体人物和事情经过，Tali 的故事在第 2 段；B 项 By raising a question——第 1 段的“The reason?”是在描述场景之后才出现的，开篇第一句并不是提问；C 项 By showing a fact——开头是请读者想象的情景，并不是在陈述一个事实或数据。\n**结论**：作者通过描述一个场景开篇。官方答案：D。",
+          "analysis": "**① 读题**：写作手法题。问作者怎样开篇 → 看第 1 段开头几句是怎么写的。\n**② 定位**：第 1 段第 1、2 句：“Imagine dining at your favorite restaurant, seated at the best table — next to a window with great views. It is nice and quiet, ...”（想象一下：你在最喜欢的餐厅用餐，坐在最好的餐桌旁——紧挨着一扇窗户，窗外景色很美。这里宜人又安静……）\n**③ 推理**：Imagine（想象）引导读者在脑海中“看到”一个具体画面：餐厅、最好的座位、窗边、美景、安静 → 这是在描述一个场景；作者再借这个场景引出 Habituation（习惯化）这个概念 → D 项 By describing a scene（通过描述一个场景）。\n**④ 排除**：A 项 By telling a story——开头没有具体人物和事情经过，Tali 的故事在第 2 段；B 项 By raising a question——第 1 段的“The reason?”是在描述场景之后才出现的，开篇第一句并不是提问；C 项 By showing a fact——开头是请读者想象的情景，并不是在陈述一个事实或数据。\n**结论**：作者通过描述一个场景开篇。官方答案：D。",
           "handout": {
             "core": "Imagine ... + 具体画面（餐厅、窗边、美景）→ describing a scene。",
             "trap": "B 项：文中的问句 The reason? 不在开篇第一句，不能算以问题开头。",
@@ -2549,7 +2549,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 段落结论（This suggests ...）",
-          "analysis": "**① 读题**：推理判断题。问从第 3 段能得知什么 → 通读第 3 段，抓住作者的结论句 This suggests ...。\n**② 定位**：第 3 段第 3、4 句：“This suggests you might get most from several small trips spread through the year rather than one long tour. That way, you will experience the pleasure more often.”（这表明，把几次短途旅行分散在一年当中，而不是只来一次长途旅行，你可能会收获最多。那样的话，你就能更频繁地体验到快乐。）\n**③ 推理**：原文 several small trips ... rather than one long tour（几次短途旅行，而不是一次长途旅行）+ get most / experience the pleasure more often（收获最多、更常感受到快乐）→ 短途旅行带来更多快乐 = C 项 Short trips bring more joy。\n**④ 排除**：A 项 Holiday feelings last long——原文“But within a week, they got used to normal life, making it hard to feel any vacation effect on their mood”（不到一周就习惯了日常生活，很难再感受到假期对心情的任何影响），假期的感觉并不持久，与原文相反；B 项 Normal life is difficult to return——原文说一周之内就 got used to normal life（习惯了日常生活），与原文相反；D 项 Long journeys are often tiring——文中没有说长途旅行让人疲惫，无中生有。\n**结论**：第 3 段告诉我们多次短途旅行能带来更多快乐。官方答案：C。",
+          "analysis": "**① 读题**：推理判断题。问从第 3 段能得知什么 → 通读第 3 段，抓住作者的结论句 This suggests ...。\n**② 定位**：第 3 段第 3、4 句：“This suggests you might get most from several small trips spread through the year rather than one long tour. That way, you will experience the pleasure more often.”（这表明，把几次短期旅行分散在一年当中，而不是只来一次长时间的旅行，你可能会收获最多。那样的话，你就能更频繁地体验到快乐。）\n**③ 推理**：原文 several small trips ... rather than one long tour（几次短期旅行，而不是一次长时间的旅行）+ get most / experience the pleasure more often（收获最多、更常感受到快乐）→ 短期旅行带来更多快乐 = C 项 Short trips bring more joy。\n**④ 排除**：A 项 Holiday feelings last long——原文“But within a week, they got used to normal life, making it hard to feel any vacation effect on their mood”（不到一周就习惯了日常生活，很难再感受到假期对心情的任何影响），假期的感觉并不持久，与原文相反；B 项 Normal life is difficult to return——原文说一周之内就 got used to normal life（习惯了日常生活），与原文相反；D 项 Long journeys are often tiring——文中没有说长途旅行让人疲惫，无中生有。\n**结论**：第 3 段告诉我们多次短期旅行能带来更多快乐。官方答案：C。",
           "handout": {
             "core": "several small trips ... rather than one long tour + more often → short trips bring more joy。",
             "trap": "A、B 两项都与 within a week, they got used to normal life 相反。",
@@ -2563,7 +2563,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "假期的感受会持续很久。",
             "B": "很难再回到日常生活中。",
-            "C": "短途旅行带来更多快乐。",
+            "C": "短期旅行带来更多快乐。",
             "D": "长途旅行常常令人疲惫。"
           }
         },
@@ -2606,7 +2606,7 @@ window.JINAN_PAPERS.push({
             "A": "在做的过程中休息一下。",
             "B": "把它们分成小部分。",
             "C": "一口气把它们全部完成。",
-            "D": "尽可能地推迟去做。"
+            "D": "尽可能久地推迟去做。"
           }
         },
         {
@@ -2655,7 +2655,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "D篇 说明文 · 心理学“习惯化”效应解题讲义",
         "corePoints": [
-          "结构：场景引出概念（第 1 段 餐厅窗边座位）→ 应用一：快乐的事（第 2、3 段 假期调查，多次短途旅行更快乐）→ 应用二：不愉快的事（第 4 段 一次性做完，不要中断）→ 总结（第 5 段 少一点痛苦，多一点快乐）。",
+          "结构：场景引出概念（第 1 段 餐厅窗边座位）→ 应用一：快乐的事（第 2、3 段 假期调查，多次短期旅行更快乐）→ 应用二：不愉快的事（第 4 段 一次性做完，不要中断）→ 总结（第 5 段 少一点痛苦，多一点快乐）。",
           "核心概念：habituation 习惯化 = react less and less to things that don't change；dishabituation 去习惯化 = 短暂改变后再回来，重新觉得新鲜。",
           "规律对比：好事分开做（several small trips）→ 快乐更多；坏事一口气做完（not to cut them up）→ 痛苦更少。",
           "词义猜测看后文解释：peaked → happiest + all downhill → 达到顶峰（topped）。",
@@ -2684,7 +2684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Imagine dining at your favorite restaurant, seated at the best table — next to a window with great views.",
-          "zh": "想象一下：你在最喜欢的餐厅用餐，坐在最好的位置上——紧挨着一扇窗户，窗外景色很美。",
+          "zh": "想象一下：你在最喜欢的餐厅用餐，坐在最好的餐桌旁——紧挨着一扇窗户，窗外景色很美。",
           "words": [
             {
               "w": "imagine doing sth",
@@ -2721,7 +2721,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "过去分词·作伴随状语",
               "part": "seated at the best table",
-              "note": "seated 是过去分词，be seated 表示“就座、坐着”；这里分词短语作伴随状语，说明用餐时所处的状态（坐在最好的位置上）。"
+              "note": "seated 是过去分词，be seated 表示“就座、坐着”；这里分词短语作伴随状语，说明用餐时所处的状态（坐在最好的餐桌旁）。"
             }
           ]
         },
@@ -2794,7 +2794,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "less and less",
               "pos": "phr.",
-              "zh": "越来越少"
+              "zh": "越来越少；越来越弱"
             }
           ],
           "grammar": [
@@ -3095,7 +3095,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This suggests you might get most from several small trips spread through the year rather than one long tour.",
-          "zh": "这表明，把几次短途旅行分散在一年当中，而不是只来一次长途旅行，你可能会收获最多。",
+          "zh": "这表明，把几次短期旅行分散在一年当中，而不是只来一次长时间的旅行，你可能会收获最多。",
           "words": [
             {
               "w": "suggest",
@@ -3132,7 +3132,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "过去分词·作后置定语",
               "part": "several small trips spread through the year",
-              "note": "spread 是过去分词（spread-spread-spread），spread through the year 修饰 trips，表示被动：“被分散在一年中的”短途旅行。"
+              "note": "spread 是过去分词（spread-spread-spread），spread through the year 修饰 trips，表示被动：“被分散在一年中的”短期旅行。"
             },
             {
               "g": "固定句型·rather than",
@@ -3161,7 +3161,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What about bad experiences?",
-          "zh": "那么糟糕的经历又怎么样呢？",
+          "zh": "那么，糟糕的经历又怎么样呢？",
           "words": [
             {
               "w": "what about ...?",
@@ -3375,7 +3375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The results of psychological experiments (心理学实验) are clear, however, and being mindful of habituation's powerful effect could help us all experience a bit less pain and a little more pleasure.",
-          "zh": "不过，心理学实验的结果是明确的：留意习惯化的强大作用，能帮助我们所有人少一点痛苦、多一点快乐。",
+          "zh": "不过，心理学实验的结果是明确的，而留意习惯化的强大作用，能帮助我们所有人少一点痛苦、多一点快乐。",
           "words": [
             {
               "w": "psychological",
@@ -3496,7 +3496,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "七选五 · 段中铺垫（Her 指代 + 地理位置解释下文）",
-          "analysis": "**① 空格位置**：第 2 段第 2 句，紧跟在引出人物（一位俄罗斯母亲）之后，介绍她家的位置，为下文“女儿每天过桥上学”做铺垫。\n**② 线索**：空前句：“A Russian mother from Blagoveshchensk, just near the border (边境), shared her experience.”（一位来自边境附近的布拉戈维申斯克的俄罗斯母亲分享了她的经历。）空后句：“It takes her daughter about 20 minutes to go to school across the bridge every day.”（她女儿每天过桥上学大约只需要 20 分钟。）——空格要解释：为什么一个俄罗斯女孩能每天跨境去中国上学，而且过桥只要 20 分钟。\n**③ 代入验证**：D 项“Her hometown is only a river away from Heihe, China.”（她的家乡和中国黑河只隔着一条河。）Her 指这位母亲；only a river away（仅一江之隔）呼应前句 just near the border，又解释了后句的 across the bridge（过桥）和 about 20 minutes（路程短）。连读：一位来自边境附近城市的母亲分享经历 → 她的家乡和黑河只隔一条河 → 女儿每天过桥上学约 20 分钟，逻辑顺畅。\n**④ 排除**：F 项虽然有 hers，但讲“学校为支持她这样的家庭做了很多努力”，后面应接学校的具体做法，而空后是女儿上学的路程，接不上；E 项讲中俄青少年的友谊，与上学的路程无关。\n**结论**：第 42 空说明她的家乡与黑河一河之隔。官方答案：D。",
+          "analysis": "**① 空格位置**：第 2 段第 2 句，紧跟在引出人物（一位俄罗斯母亲）之后，介绍她家的位置，为下文“女儿每天过桥上学”做铺垫。\n**② 线索**：空前句：“A Russian mother from Blagoveshchensk, just near the border (边境), shared her experience.”（一位来自布拉戈维申斯克（就在边境附近）的俄罗斯母亲分享了她的经历。）空后句：“It takes her daughter about 20 minutes to go to school across the bridge every day.”（她女儿每天过桥上学大约只需要 20 分钟。）——空格要解释：为什么一个俄罗斯女孩能每天跨境去中国上学，而且过桥只要 20 分钟。\n**③ 代入验证**：D 项“Her hometown is only a river away from Heihe, China.”（她的家乡和中国黑河只隔着一条河。）Her 指这位母亲；only a river away（仅一江之隔）呼应前句 just near the border，又解释了后句的 across the bridge（过桥）和 about 20 minutes（路程短）。连读：一位来自边境附近城市的母亲分享经历 → 她的家乡和黑河只隔一条河 → 女儿每天过桥上学约 20 分钟，逻辑顺畅。\n**④ 排除**：F 项虽然有 hers，但讲“学校为支持她这样的家庭做了很多努力”，后面应接学校的具体做法，而空后是女儿上学的路程，接不上；E 项讲中俄青少年的友谊，与上学的路程无关。\n**结论**：第 42 空说明她的家乡与黑河一河之隔。官方答案：D。",
           "handout": {
             "core": "a river away ↔ across the bridge / about 20 minutes；Her = the Russian mother。",
             "trap": "F 项的 hers 也能指这位母亲，但它要求后面接学校的做法，放在第 3 段段首才合适。",
@@ -3547,7 +3547,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 段中过渡（That means + 关键词 shopping 复现）",
-          "analysis": "**① 空格位置**：第 4 段第 2 句，位于“黑河是跨境活动中心”和“许多俄罗斯人坐早班渡轮去逛市场”之间，起承上启下的作用。\n**② 线索**：空前句：“Heihe is very close to Russia, so it has long been a center for cross-border activities.”（黑河离俄罗斯很近，所以长期以来一直是跨境活动的中心。）空后句：“That means lots of Russians take the first ferry (渡轮) to visit the famous market. For them, it is the nearest and most convenient place to do some shopping.”（这意味着许多俄罗斯人会搭乘早班渡轮去逛那个著名的市场。对他们来说，那是最近、最方便的购物地点。）——That means 要求空格先给出一个现象，后句再具体解释；后文的 market、do some shopping 都和“购物”有关。\n**③ 代入验证**：C 项“Shopping here is the first choice for many Russians.”（在这里购物是许多俄罗斯人的首选。）here 指黑河；Shopping 与后文 market、do some shopping 复现；first choice 与后文 the nearest and most convenient place 呼应。连读：黑河是跨境活动中心 → 在这里购物是许多俄罗斯人的首选 → 这意味着很多俄罗斯人坐早班渡轮来逛市场，逻辑通顺。\n**④ 排除**：B 项（中国学生学俄语）和 G 项（俄罗斯支持跨境教育）都在讲教育，而本段已经转到跨境购物，与 market、shopping 不符。\n**结论**：第 45 空引出俄罗斯人来黑河购物的话题。官方答案：C。",
+          "analysis": "**① 空格位置**：第 4 段第 2 句，位于“黑河是跨境活动中心”和“许多俄罗斯人坐第一班渡轮去逛市场”之间，起承上启下的作用。\n**② 线索**：空前句：“Heihe is very close to Russia, so it has long been a center for cross-border activities.”（黑河离俄罗斯很近，所以长期以来一直是跨境活动的中心。）空后句：“That means lots of Russians take the first ferry (渡轮) to visit the famous market. For them, it is the nearest and most convenient place to do some shopping.”（这意味着许多俄罗斯人会搭乘第一班渡轮去逛那个著名的市场。对他们来说，那是最近、最方便的购物地点。）——That means 要求空格先给出一个现象，后句再具体解释；后文的 market、do some shopping 都和“购物”有关。\n**③ 代入验证**：C 项“Shopping here is the first choice for many Russians.”（在这里购物是许多俄罗斯人的首选。）here 指黑河；Shopping 与后文 market、do some shopping 复现；first choice 与后文 the nearest and most convenient place 呼应。连读：黑河是跨境活动中心 → 在这里购物是许多俄罗斯人的首选 → 这意味着很多俄罗斯人坐第一班渡轮来逛市场，逻辑通顺。\n**④ 排除**：B 项（中国学生学俄语）和 G 项（俄罗斯支持跨境教育）都在讲教育，而本段已经转到跨境购物，与 market、shopping 不符。\n**结论**：第 45 空引出俄罗斯人来黑河购物的话题。官方答案：C。",
           "handout": {
             "core": "That means 前给出现象；Shopping ↔ market / do some shopping 原词复现。",
             "trap": "最后一段话题已从“教育”转向“购物”，B、G 两项都还在讲教育。",
@@ -3718,7 +3718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A Russian mother from Blagoveshchensk, just near the border (边境), shared her experience.",
-          "zh": "一位来自边境附近城市布拉戈维申斯克的俄罗斯母亲分享了她的经历。",
+          "zh": "一位来自布拉戈维申斯克（就在边境附近）的俄罗斯母亲分享了她的经历。",
           "words": [
             {
               "w": "border",
@@ -3793,7 +3793,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I used to be worried about my daughter's Chinese learning.",
-          "zh": "“我以前很担心女儿的中文学习。",
+          "zh": "“我以前担心女儿的中文学习。",
           "words": [
             {
               "w": "used to do sth",
@@ -3817,7 +3817,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, she now comes back home and teaches us daily expressions such as 'thank you' and 'goodbye' in Chinese.\"",
-          "zh": "然而，现在她回到家会用中文教我们“谢谢”“再见”这样的日常用语。”",
+          "zh": "然而，现在她回到家会教我们用中文说‘谢谢’‘再见’这样的日常用语。”",
           "words": [
             {
               "w": "daily",
@@ -4146,7 +4146,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "That means lots of Russians take the first ferry (渡轮) to visit the famous market.",
-          "zh": "这意味着许多俄罗斯人会搭乘早班渡轮去逛那个著名的市场。",
+          "zh": "这意味着许多俄罗斯人会搭乘第一班渡轮去逛那个著名的市场。",
           "words": [
             {
               "w": "mean",
@@ -4239,8 +4239,8 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "score": 1,
-          "knowledgePoint": "情景交际 · 由答语反推问句（询问最精彩的部分）",
-          "analysis": "**① 空格位置**：对话第 3 句，是 Jane 的问句。Paul 刚说参加了很多有趣的中国传统活动，Jane 先用 Really? 表示感兴趣，再追问。\n**② 线索**：空前 Paul：“I've joined in so many interesting traditional Chinese activities.”（我参加了好多有趣的中国传统活动。）空后 Paul 答：“I learned Chinese calligraphy (书法). Look! I wrote the character \"fu\".”（我学了中国书法。看！我写了个“福”字。）——Paul 从“很多活动”中挑出具体的、印象最深的活动来讲，说明 Jane 问的是“哪部分最精彩”。\n**③ 代入验证**：C 项“What was the best part?”（最精彩的部分是什么？）连读：“我参加了好多有趣的传统活动。”——“真的吗？最精彩的部分是什么？”——“我学了中国书法……”一问一答对应，过去时 was 也和整段回忆一致。\n**④ 排除**：A 项“Where are you now?”——Jane 一开口就说了 Welcome back，Paul 已经回来了，不必问他在哪儿；B 项“How's everything going?”（一切还好吗？）是一般性寒暄，Paul 不会用讲书法来回答；D 项“When will you come back?”——与 Welcome back 矛盾。\n**结论**：Jane 追问旅途中最精彩的部分。官方答案：C。",
+          "knowledgePoint": "情景交际 · 由答语反推问句（询问最棒的部分）",
+          "analysis": "**① 空格位置**：对话第 3 句，是 Jane 的问句。Paul 刚说参加了很多有趣的中国传统活动，Jane 先用 Really? 表示感兴趣，再追问。\n**② 线索**：空前 Paul：“I've joined in so many interesting traditional Chinese activities.”（我参加了好多有趣的中国传统活动。）空后 Paul 答：“I learned Chinese calligraphy (书法). Look! I wrote the character \"fu\".”（我学了中国书法。看！我写了个“福”字。）——Paul 从“很多活动”中挑出具体的、印象最深的活动来讲，说明 Jane 问的是“哪部分最棒”。\n**③ 代入验证**：C 项“What was the best part?”（最棒的部分是什么？）连读：“我参加了好多有趣的传统活动。”——“真的吗？最棒的部分是什么？”——“我学了中国书法……”一问一答对应，过去时 was 也和整段回忆一致。\n**④ 排除**：A 项“Where are you now?”——Jane 一开口就说了 Welcome back，Paul 已经回来了，不必问他在哪儿；B 项“How's everything going?”（一切还好吗？）是一般性寒暄，Paul 不会用讲书法来回答；D 项“When will you come back?”——与 Welcome back 矛盾。\n**结论**：Jane 追问旅途中最棒的部分。官方答案：C。",
           "handout": {
             "core": "答语讲具体活动 → 问句问 What was the best part?",
             "trap": "开头 Welcome back 说明 Paul 已经回来，A、D 两项直接排除。",
@@ -4254,7 +4254,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "你现在在哪里？",
             "B": "一切进展得怎么样？",
-            "C": "最精彩的部分是什么？",
+            "C": "最棒的部分是什么？",
             "D": "你什么时候回来？"
           }
         },
@@ -4366,7 +4366,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 语义承接（That's true 回应正面评价）",
-          "analysis": "**① 空格位置**：Paul 的话末尾。他先说两样都喜欢，再分别评价，空格是他对这两项艺术的总体评价；下一句是 Jane 的回应。\n**② 线索**：空前：“I like them both. Calligraphy is powerful and paper cutting is lovely.”（两个我都喜欢。书法刚劲有力，剪纸灵动可爱。）空后 Jane：“That's true. They are both valuable cultural treasures.”（没错。它们都是珍贵的文化瑰宝。）——Jane 用 That's true 表示赞同，并接着从“文化”的角度评价，说明空格里 Paul 也是从“文化”的角度给出正面评价，主语是 They（书法和剪纸）。\n**③ 代入验证**：D 项“They show the beauty of Chinese culture.”（它们展现了中国文化之美。）连读：“书法刚劲，剪纸可爱。它们展现了中国文化之美。”——“没错，它们都是珍贵的文化瑰宝。”culture 与 cultural 呼应，评价方向一致。\n**④ 排除**：A 项“They are too boring to learn for us.”（太无聊）是负面评价，与前面的 I like them both 矛盾；B 项“They have nothing to do with our country.”（与我们国家无关）——Jane 不会用 That's true 去赞同，也接不上“文化瑰宝”；C 项“They make me feel proud of myself.”（让我为自己感到骄傲）把重点放在 Paul 自己身上，而 Jane 的回应讲的是书法和剪纸本身的文化价值，对应不上。\n**结论**：Paul 评价书法和剪纸展现了中国文化之美。官方答案：D。",
+          "analysis": "**① 空格位置**：Paul 的话末尾。他先说两样都喜欢，再分别评价，空格是他对这两项艺术的总体评价；下一句是 Jane 的回应。\n**② 线索**：空前：“I like them both. Calligraphy is powerful and paper cutting is lovely.”（两个我都喜欢。书法很有力量，剪纸很可爱。）空后 Jane：“That's true. They are both valuable cultural treasures.”（没错。它们都是珍贵的文化瑰宝。）——Jane 用 That's true 表示赞同，并接着从“文化”的角度评价，说明空格里 Paul 也是从“文化”的角度给出正面评价，主语是 They（书法和剪纸）。\n**③ 代入验证**：D 项“They show the beauty of Chinese culture.”（它们展现了中国文化之美。）连读：“书法刚劲，剪纸可爱。它们展现了中国文化之美。”——“没错，它们都是珍贵的文化瑰宝。”culture 与 cultural 呼应，评价方向一致。\n**④ 排除**：A 项“They are too boring to learn for us.”（太无聊）是负面评价，与前面的 I like them both 矛盾；B 项“They have nothing to do with our country.”（与我们国家无关）——Jane 不会用 That's true 去赞同，也接不上“文化瑰宝”；C 项“They make me feel proud of myself.”（让我为自己感到骄傲）把重点放在 Paul 自己身上，而 Jane 的回应讲的是书法和剪纸本身的文化价值，对应不上。\n**结论**：Paul 评价书法和剪纸展现了中国文化之美。官方答案：D。",
           "handout": {
             "core": "空后 That's true. ... cultural treasures → 空格是关于文化的正面评价。",
             "trap": "C 项是讲自己的感受，Jane 的回应讲的是两种艺术本身的价值。",
@@ -4376,7 +4376,7 @@ window.JINAN_PAPERS.push({
               "cultural treasure 文化瑰宝"
             ]
           },
-          "stemZh": "补全第 49 处对话（Paul：……书法刚劲有力，剪纸灵动可爱。______）：",
+          "stemZh": "补全第 49 处对话（Paul：……书法很有力量，剪纸很可爱。______）：",
           "optionsZh": {
             "A": "它们太无聊了，我们学不下去。",
             "B": "它们与我们的国家毫无关系。",
@@ -4533,7 +4533,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Jane: Really? [[46|What was the best part?]]",
-          "zh": "Jane：真的吗？最精彩的部分是什么？",
+          "zh": "Jane：真的吗？最棒的部分是什么？",
           "words": [
             {
               "w": "part",
@@ -4545,7 +4545,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Paul: I learned Chinese calligraphy (书法). Look! I wrote the character \"fu\". It means good luck and happiness. [[47|I also tried paper cutting.]] I made some and put it on the windows.",
-          "zh": "Paul：我学了中国书法。看！我写了一个“福”字，意思是好运和幸福。我还尝试了剪纸。我剪了一些，贴在了窗户上。",
+          "zh": "Paul：我学了中国书法。看！我写了一个“福”字。它的意思是好运和幸福。我还尝试了剪纸。我做了一些，贴在了窗户上。",
           "words": [
             {
               "w": "character",
@@ -4591,7 +4591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Paul: Yes, but it was worth the trouble. Both calligraphy and paper cutting look simple, but they require much patience and practice.",
-          "zh": "Paul：是挺难的，不过这番辛苦是值得的。书法和剪纸看起来都很简单，但都需要很大的耐心和大量的练习。",
+          "zh": "Paul：是的，不过这番辛苦是值得的。书法和剪纸看起来都很简单，但都需要很大的耐心和大量的练习。",
           "words": [
             {
               "w": "be worth the trouble",
@@ -4654,7 +4654,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Paul: I like them both. Calligraphy is powerful and paper cutting is lovely. [[49|They show the beauty of Chinese culture.]]",
-          "zh": "Paul：两个我都喜欢。书法刚劲有力，剪纸灵动可爱。它们展现了中国文化之美。",
+          "zh": "Paul：两个我都喜欢。书法很有力量，剪纸很可爱。它们展现了中国文化之美。",
           "words": [
             {
               "w": "powerful",
@@ -4710,7 +4710,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "Paul: [[50|I can't agree more.]] Chinese culture is so charming, and Chinese people are kind and friendly. The trip has given me so many great memories.",
-          "zh": "Paul：我完全同意。中国文化如此迷人，中国人又善良又友好。这次旅行给我留下了许多美好的回忆。",
+          "zh": "Paul：我完全同意。中国文化如此迷人，中国人又善良又友好。这次旅行给我留下了好多美好的回忆。",
           "words": [
             {
               "w": "can't agree more",
@@ -4936,7 +4936,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "形容词辨析 · wide knowledge",
-          "analysis": "**① 语境**：本句讲王大爷对自行车的了解程度，后半句 making him kind of an expert（让他称得上是个专家）是结果；下一句说他花了大量业余时间学习有关自行车的一切。\n**② 空格要求**：空格是表语形容词，修饰 knowledge（知识），程度要高到能让他“算得上专家”。\n**③ 逐项辨析**：A. wide 广博的——knowledge is wide 指知识面广，能使人成为专家，也与下句 learning everything he can about bicycles 呼应；B. basic 基础的、C. simple 简单的、D. poor 贫乏的——都表示知识少或浅，不能使他成为 expert，与后半句矛盾。只有 A 符合。\n**④ 代入验证**：His knowledge of bicycles is wide, making him kind of an expert.（他对自行车的了解非常广博，这让他称得上是个专家。）\n**结论**：wide knowledge 广博的知识。官方答案：A。",
+          "analysis": "**① 语境**：本句讲王大爷对自行车的了解程度，后半句 making him kind of an expert（让他多少算得上是个专家）是结果；下一句说他花了大量业余时间学习有关自行车的一切。\n**② 空格要求**：空格是表语形容词，修饰 knowledge（知识），程度要高到能让他“算得上专家”。\n**③ 逐项辨析**：A. wide 广博的——knowledge is wide 指知识面广，能使人成为专家，也与下句 learning everything he can about bicycles 呼应；B. basic 基础的、C. simple 简单的、D. poor 贫乏的——都表示知识少或浅，不能使他成为 expert，与后半句矛盾。只有 A 符合。\n**④ 代入验证**：His knowledge of bicycles is wide, making him kind of an expert.（他对自行车的了解很广博，这让他多少算得上是个专家。）\n**结论**：wide knowledge 广博的知识。官方答案：A。",
           "handout": {
             "core": "making him kind of an expert 是结果 → 知识必须广博（wide）。",
             "trap": "B、C、D 三项都表示知识浅，与 expert 矛盾。",
@@ -4946,7 +4946,7 @@ window.JINAN_PAPERS.push({
               "kind of 有点儿；可以说"
             ]
           },
-          "stemZh": "第 54 空：他对自行车的了解很______，这让他称得上是个专家。",
+          "stemZh": "第 54 空：他对自行车的了解很______，这让他多少算得上是个专家。",
           "optionsZh": {
             "A": "广泛的；广博的",
             "B": "基础的",
@@ -5020,7 +5020,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "动词辨析 · fix = repair（下文复现）",
-          "analysis": "**① 语境**：周末可以在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人……自行车。\n**② 空格要求**：空格是定语从句 where he ______ bicycles 的谓语动词（第三人称单数），要与 workshop（作坊）相关；下一句“Wang never accepts payment for his repair ...”（他从不为修理收钱）中的 repair 是关键线索。\n**③ 逐项辨析**：A. rides 骑——“为别人骑车”与作坊和下文 repair 不符；B. shows 展示——在作坊里为有需要的人“展示”自行车，说不通；C. moves 移动——搬动自行车没有意义；D. fixes 修理——在作坊里为有需要的人修车，与下文 repair 同义复现。只有 D 符合。\n**④ 代入验证**：On weekends, you can find him at his small workshop, where he fixes bicycles for children, the elderly, and anyone else in need.（周末，你会在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人修理自行车。）\n**结论**：fix = repair 修理。官方答案：D。",
+          "analysis": "**① 语境**：周末可以在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人……自行车。\n**② 空格要求**：空格是定语从句 where he ______ bicycles 的谓语动词（第三人称单数），要与 workshop（作坊）相关；下一句“Wang never accepts payment for his repair ...”（他从不为修理收钱）中的 repair 是关键线索。\n**③ 逐项辨析**：A. rides 骑——“为别人骑车”与作坊和下文 repair 不符；B. shows 展示——在作坊里为有需要的人“展示”自行车，说不通；C. moves 移动——搬动自行车没有意义；D. fixes 修理——在作坊里为有需要的人修车，与下文 repair 同义复现。只有 D 符合。\n**④ 代入验证**：On weekends, you can find him at his small workshop, where he fixes bicycles for children, the elderly, and anyone else in need.（周末，你可以在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人修理自行车。）\n**结论**：fix = repair 修理。官方答案：D。",
           "handout": {
             "core": "下文 his repair service → 本空 fixes（同义复现）。",
             "trap": "完形填空遇到动词辨析，先到下文找同义词复现。",
@@ -5030,7 +5030,7 @@ window.JINAN_PAPERS.push({
               "in need 有需要的"
             ]
           },
-          "stemZh": "第 56 空：周末，你会在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人______自行车。",
+          "stemZh": "第 56 空：周末，你可以在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人______自行车。",
           "optionsZh": {
             "A": "骑（ride 的三单形式）",
             "B": "展示（show 的三单形式）",
@@ -5062,7 +5062,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · repair service",
-          "analysis": "**① 语境**：王大爷从不为他的修理……收取报酬；下一句说他告诉别人，修车带来的快乐就足够了。\n**② 空格要求**：空格是名词，与 repair 构成 repair ______，是 payment for（为……付的钱）的对象——人们付钱买的是“修理服务”。\n**③ 逐项辨析**：A. interest 兴趣——不能“为兴趣付报酬”；B. energy 精力——repair energy 说不通；C. service 服务——repair service 修理服务，为服务付费，搭配恰当；D. business 生意——他是免费帮忙，不是做生意，与 never accepts payment 矛盾。只有 C 符合。\n**④ 代入验证**：Wang never accepts payment for his repair service.（王大爷从不为他的修理服务收取报酬。）\n**结论**：repair service 修理服务。官方答案：C。",
+          "analysis": "**① 语境**：王大爷从不为他的修理……收取报酬；下一句说他告诉别人，修车带来的快乐就已经绰绰有余了。\n**② 空格要求**：空格是名词，与 repair 构成 repair ______，是 payment for（为……付的钱）的对象——人们付钱买的是“修理服务”。\n**③ 逐项辨析**：A. interest 兴趣——不能“为兴趣付报酬”；B. energy 精力——repair energy 说不通；C. service 服务——repair service 修理服务，为服务付费，搭配恰当；D. business 生意——他是免费帮忙，不是做生意，与 never accepts payment 矛盾。只有 C 符合。\n**④ 代入验证**：Wang never accepts payment for his repair service.（王大爷从不为他的修理服务收取报酬。）\n**结论**：repair service 修理服务。官方答案：C。",
           "handout": {
             "core": "payment for ... service：为服务付费。",
             "trap": "D 项 business 意味着做买卖赚钱，与“从不收钱”矛盾。",
@@ -5104,7 +5104,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "介词辨析 · from 表来源",
-          "analysis": "**① 语境**：他不收钱，而是告诉人们：修理他们的自行车所带来的巨大快乐就已经足够了。\n**② 空格要求**：空格是介词，连接 the great joy 和 working on their bicycles，说明快乐的“来源”。\n**③ 逐项辨析**：A. off 离开——joy off 说不通；B. from 来自——joy from doing sth. 做某事带来的快乐，表来源；C. above 在……之上——表位置，不合语境；D. against 反对；违背——与“快乐”的语义不搭。只有 B 符合。\n**④ 代入验证**：Instead, he tells them the great joy from working on their bicycles is more than enough.（相反，他告诉人们，修理他们的自行车所带来的巨大快乐就已经足够了。）\n**结论**：from 表来源。官方答案：B。",
+          "analysis": "**① 语境**：他不收钱，而是告诉人们：修理他们的自行车所带来的巨大快乐就已经绰绰有余了。\n**② 空格要求**：空格是介词，连接 the great joy 和 working on their bicycles，说明快乐的“来源”。\n**③ 逐项辨析**：A. off 离开——joy off 说不通；B. from 来自——joy from doing sth. 做某事带来的快乐，表来源；C. above 在……之上——表位置，不合语境；D. against 反对；违背——与“快乐”的语义不搭。只有 B 符合。\n**④ 代入验证**：Instead, he tells them the great joy from working on their bicycles is more than enough.（相反，他告诉人们，修理他们的自行车所带来的巨大快乐就已经绰绰有余了。）\n**结论**：from 表来源。官方答案：B。",
           "handout": {
             "core": "the joy from doing sth. 做某事带来的快乐。",
             "trap": "work on 在这里是“修理；从事”，不是“在……上工作”。",
@@ -5114,7 +5114,7 @@ window.JINAN_PAPERS.push({
               "more than enough 绰绰有余"
             ]
           },
-          "stemZh": "第 58 空：相反，他告诉人们，______修理他们的自行车的巨大快乐就已经足够了。",
+          "stemZh": "第 58 空：相反，他告诉人们，______修理他们的自行车的巨大快乐就已经绰绰有余了。",
           "optionsZh": {
             "A": "离开；脱离",
             "B": "从；来自",
@@ -5609,7 +5609,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "His knowledge of bicycles is [[54|wide]], making him kind of an expert.",
-          "zh": "他对自行车的了解非常广博，这让他称得上是个专家。",
+          "zh": "他对自行车的了解很广博，这让他多少算得上是个专家。",
           "words": [
             {
               "w": "knowledge",
@@ -5689,7 +5689,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On weekends, you can find him at his small workshop, where he [[56|fixes]] bicycles for children, the elderly, and anyone else in need.",
-          "zh": "周末，你会在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人修理自行车。",
+          "zh": "周末，你可以在他的小作坊里找到他，他在那里为孩子、老人以及其他有需要的人修理自行车。",
           "words": [
             {
               "w": "workshop",
@@ -5755,7 +5755,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Instead, he tells them the great joy [[58|from]] working on their bicycles is more than enough.",
-          "zh": "相反，他告诉人们，修理他们的自行车所带来的巨大快乐就已经足够了。",
+          "zh": "相反，他告诉人们，修理他们的自行车所带来的巨大快乐就已经绰绰有余了。",
           "words": [
             {
               "w": "instead",
@@ -6053,7 +6053,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "There is one thing the kids are certain about: they hope to learn more about bicycles from Wang.",
-          "zh": "孩子们可以确定的有一件事：他们希望能从王大爷那里学到更多关于自行车的知识。",
+          "zh": "有一件事孩子们是确定的：他们希望能从王大爷那里学到更多关于自行车的知识。",
           "words": [
             {
               "w": "be certain about",
@@ -6107,7 +6107,8 @@ window.JINAN_PAPERS.push({
               "poet n. 诗人",
               "dynasty n. 朝代"
             ]
-          }
+          },
+          "stemZh": "第 66 空：生活在唐朝的李白（701—762）是中国历史上______伟大的诗人。"
         },
         {
           "id": "67",
@@ -6127,7 +6128,8 @@ window.JINAN_PAPERS.push({
               "shine v. 闪耀",
               "make sb do sth 使某人做某事"
             ]
-          }
+          },
+          "stemZh": "第 67 空：……而李白的才华使他在同时代的所有诗人中熠熠______ (shine)。"
         },
         {
           "id": "68",
@@ -6147,7 +6149,8 @@ window.JINAN_PAPERS.push({
               "spirit n. 精神",
               "be famous for 因……而著名"
             ]
-          }
+          },
+          "stemZh": "第 68 空：李白______其非凡的才华和自由不羁的精神而被称为“诗仙”。"
         },
         {
           "id": "69",
@@ -6166,7 +6169,8 @@ window.JINAN_PAPERS.push({
               "experience n. 经历；经验",
               "source n. 来源；源泉"
             ]
-          }
+          },
+          "stemZh": "第 69 空：这些旅行______ (experience) 后来成了他诗歌创作的源泉。"
         },
         {
           "id": "70",
@@ -6186,7 +6190,8 @@ window.JINAN_PAPERS.push({
               "be good at 擅长",
               "describe v. 描写"
             ]
-          }
+          },
+          "stemZh": "第 70 空：他______ (huge) 喜爱大自然，并且擅长描写它的美。"
         },
         {
           "id": "71",
@@ -6206,7 +6211,8 @@ window.JINAN_PAPERS.push({
               "imagination n. 想象力",
               "sincere adj. 真挚的"
             ]
-          }
+          },
+          "stemZh": "第 71 空：直到今天，读者们仍会被他那些充满想象力和真挚情感的诗歌______ (touch)。"
         },
         {
           "id": "72",
@@ -6226,7 +6232,8 @@ window.JINAN_PAPERS.push({
               "famous adj. 著名的",
               "tranquil adj. 宁静的"
             ]
-          }
+          },
+          "stemZh": "第 72 空：他______ (famous) 的诗作之一叫《静夜思》。"
         },
         {
           "id": "73",
@@ -6246,7 +6253,8 @@ window.JINAN_PAPERS.push({
               "peaceful adj. 宁静的",
               "hometown n. 家乡"
             ]
-          }
+          },
+          "stemZh": "第 73 空：这首短小而宁静的作品______ (express) 他对家乡的热爱。"
         },
         {
           "id": "74",
@@ -6265,7 +6273,8 @@ window.JINAN_PAPERS.push({
               "influence n. 影响",
               "have influence on 对……有影响"
             ]
-          }
+          },
+          "stemZh": "第 74 空：李白的诗歌对今天的______ (we) 有很大的影响。"
         },
         {
           "id": "75",
@@ -6286,7 +6295,8 @@ window.JINAN_PAPERS.push({
               "inspire v. 激励",
               "in the future 将来"
             ]
-          }
+          },
+          "stemZh": "第 75 空：将来，它们______ (continue) 激励我们热爱自然……"
         }
       ],
       "handout": {
@@ -6893,6 +6903,64 @@ window.JINAN_PAPERS.push({
               "library n. 图书馆",
               "lose-lost 丢失"
             ]
+          },
+          "stemZh": "A：Bob 在哪里弄丢了他的学生证？\nB：______。",
+          "sit": {
+            "en": "He lost his school ID card in the library.",
+            "zh": "他在图书馆里弄丢了他的学生证。",
+            "see": "图里是一栋两层的楼，门口上方写着 LIBRARY（图书馆）。",
+            "ask": "A 问 Where did Bob lose his school ID card?（Bob 在哪里弄丢了他的学生证？）Where（哪里）问的是地点，看图可以知道是图书馆。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式（表示过去做了某事的形式）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Bob。"
+              ],
+              [
+                "lost",
+                "弄丢了",
+                "原形是 lose（丢失）。事情已经发生了，要用过去式。lose 的过去式是 lost，这个词要单独记。"
+              ],
+              [
+                "his school ID card",
+                "他的学生证",
+                "照着 A 句写下来就行。his 是“他的”，指 Bob 的。school ID card 是“学生证”，ID 两个字母都要大写。"
+              ],
+              [
+                "in the library",
+                "在图书馆里",
+                "library 是“图书馆”。说“在……里面”，前面用 in。说的就是图上这座图书馆，所以加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He lost it in the library.",
+                "用 it（它）代替 his school ID card（他的学生证），句子更短"
+              ],
+              [
+                "Bob lost his school ID card at the library.",
+                "主语直接写 Bob；at the library 也是“在图书馆”"
+              ]
+            ],
+            "e": "不要写成 He loses his school ID card。A 问的是过去的事（did），要用过去式 lost。也不要只写 In the library，这不是完整的句子，还缺主语 He 和动词 lost。",
+            "k": "回答在哪里丢了东西：主语 + lost + 东西 + in the + 地点",
+            "w": [
+              [
+                "lose",
+                "v.",
+                "丢失（过去式是 lost）"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ],
+              [
+                "school ID card",
+                "phr.",
+                "学生证"
+              ]
+            ]
           }
         },
         {
@@ -6927,6 +6995,59 @@ window.JINAN_PAPERS.push({
               "heavy traffic 交通拥堵",
               "take the subway 乘地铁"
             ]
+          },
+          "stemZh": "A：我们能做什么来避开拥堵的交通？\nB：______。",
+          "sit": {
+            "en": "We can take the subway.",
+            "zh": "我们可以坐地铁。",
+            "see": "图里是地铁站台，旁边停着地铁，车门开着，一个背书包的男孩正往车门走。",
+            "ask": "A 问 What can we do to avoid heavy traffic?（我们能做什么来避开拥堵的交通？）问的是办法，看图可以知道办法是坐地铁。\nA 用了 can（可以，能），B 也用 can 回答，后面接动词原形（动词本来的样子）。",
+            "parts": [
+              [
+                "We can",
+                "我们可以",
+                "A 问的是 we（我们），B 也用 We 开头。can 是“可以，能”，后面的动词用原形。"
+              ],
+              [
+                "take",
+                "坐",
+                "take 后面接交通工具，是“乘，坐”。前面有 can，所以 take 不用变。"
+              ],
+              [
+                "the subway",
+                "地铁",
+                "subway 是“地铁”。坐地铁是 take the subway，中间的 the 不能少。"
+              ]
+            ],
+            "also": [
+              [
+                "We can travel by subway.",
+                "travel 是“出行”，by subway 是“坐地铁”，by 后面不加 the"
+              ],
+              [
+                "You can take the metro.",
+                "主语换成 You（你们）；metro 也是“地铁”"
+              ]
+            ],
+            "e": "不要写成 We can by subway。by 不是动词，can 后面一定要有动词，可以写 go by subway，也可以写 take the subway。用 take 的时候，不要漏掉 the。",
+            "k": "说可以用的办法：We can + 动词原形，例：We can take the subway / bus / train.",
+            "w": [
+              [
+                "take the subway",
+                "phr.",
+                "坐地铁"
+              ],
+              [
+                "avoid",
+                "v.",
+                "避开；避免"
+              ],
+              [
+                "heavy traffic",
+                "phr.",
+                "拥堵的交通"
+              ]
+            ]
           }
         },
         {
@@ -6953,6 +7074,59 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "plant trees 植树",
               "yet adv. （用于疑问句）已经"
+            ]
+          },
+          "stemZh": "A：______？\nB：没有，我还没做。我们打算明天做这件事。",
+          "sit": {
+            "en": "Have you planted trees yet?",
+            "zh": "你已经种树了吗？",
+            "see": "图里有两个孩子在草地上种树。女孩扶着小树，男孩拿着铁锹铲土。",
+            "ask": "B 回答 No, I haven't（没有，我还没做）。用 haven't 回答，说明 A 是用 Have you 开头来问的，问的是“你做了没有”。\nB 又说 We are going to do that tomorrow（我们打算明天做这件事）。do that（做这件事）指的就是图里的种树。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方一件事做了没有，用 Have you + 动词的过去分词（和 have 一起用、表示“做了”的形式）。B 用 I haven't 回答，正好对得上。"
+              ],
+              [
+                "planted",
+                "种",
+                "原形是 plant（种植）。前面有 Have，所以用过去分词，加 ed，写成 planted。"
+              ],
+              [
+                "trees",
+                "树",
+                "tree 是“树”。这里不是说某一棵树，所以用复数 trees。"
+              ],
+              [
+                "yet",
+                "已经",
+                "yet 放在问句最后，问事情是不是“已经”做了。不写 yet，句子也对。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you planted any trees yet?",
+                "any 是“一些”，用在问句里，后面接复数 trees"
+              ],
+              [
+                "Have you planted a tree yet?",
+                "只说一棵树，前面加 a，tree 后面不加 s"
+              ]
+            ],
+            "e": "不要写成 Did you plant trees? 用 Did 问，就要用 didn't 回答，和 B 的 I haven't（我还没有）对不上。也不要忘了给 plant 加 ed。",
+            "k": "问一件事做了没有：Have you + 过去分词 … yet?",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种植"
+              ],
+              [
+                "yet",
+                "adv.",
+                "已经（用在问句最后）"
+              ]
             ]
           }
         },
@@ -6988,6 +7162,59 @@ window.JINAN_PAPERS.push({
               "horse n. 马",
               "favorite adj. 最喜欢的"
             ]
+          },
+          "stemZh": "A：你到家的时候，Lisa 正在做什么？\nB：______。它是她最喜欢的动物。",
+          "sit": {
+            "en": "She was painting a horse.",
+            "zh": "她当时正在画一匹马。",
+            "see": "图里有一个女孩，一只手拿着调色板，一只手拿着画笔，正在画一匹白马。",
+            "ask": "A 问 What was Lisa doing when you arrived home?（你到家的时候，Lisa 正在做什么？）看图可以知道，她在画马。\nB 后面又说 It's her favorite animal（它是她最喜欢的动物），It（它）指的就是马这种动物。\nA 用了 was … doing，说的是过去那个时候正在做的事，所以 B 也用 was + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Lisa。"
+              ],
+              [
+                "was painting",
+                "当时正在画",
+                "paint 是“用颜料画”。was + 动词 -ing，表示“当时正在做”。She 是一个人，说的又是过去，所以用 was，不用 is，也不用 were。"
+              ],
+              [
+                "a horse",
+                "一匹马",
+                "horse 是“马”。图里只有一匹，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "She was drawing a horse.",
+                "draw 也是“画”，多指用铅笔、钢笔画"
+              ],
+              [
+                "She was painting a picture of a horse.",
+                "a picture of … 是“一幅……的画”"
+              ]
+            ],
+            "e": "不要写成 She is painting a horse。A 问的是过去那个时候（was），所以这里也要用 was。也不要漏掉 was，写成 She painting a horse。",
+            "k": "过去那个时候正在做某事：was / were + 动词 -ing",
+            "w": [
+              [
+                "paint",
+                "v.",
+                "（用颜料）画"
+              ],
+              [
+                "horse",
+                "n.",
+                "马"
+              ],
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ]
+            ]
           }
         },
         {
@@ -7007,7 +7234,8 @@ window.JINAN_PAPERS.push({
             "How long ago did people build the Great Wall?",
             "When was the Great Wall first built?",
             "When did people start to build the Great Wall?",
-            "When did people begin to build the Great Wall?"
+            "When did people begin to build the Great Wall?",
+            "When was the Great Wall of China built?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时被动语态的特殊疑问句（When was ... built?）",
@@ -7019,6 +7247,59 @@ window.JINAN_PAPERS.push({
               "the Great Wall 长城",
               "build-built-built 建造",
               "ago adv. 以前"
+            ]
+          },
+          "stemZh": "A：______？\nB：2000 多年前。",
+          "sit": {
+            "en": "When was the Great Wall built?",
+            "zh": "长城是什么时候修建的？",
+            "see": "图里是长城，沿着山一直伸向远处。",
+            "ask": "B 回答 More than 2000 years ago（2000 多年前），这是一个时间，所以 A 问的是“什么时候”，用 When 开头。\n图里是长城，2000 多年前发生的事就是修建长城。\n长城是被人修建的，又是过去的事，所以用 was + built，意思是“被修建”。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，问时间，放在句子最前面。"
+              ],
+              [
+                "was",
+                "是",
+                "was 和后面的 built 合起来，表示“被修建”。长城只有一个，又是过去的事，所以用 was。变成问句时，was 放到 the Great Wall 前面。"
+              ],
+              [
+                "the Great Wall",
+                "长城",
+                "the Great Wall 是“长城”的英文名字，前面要有 the，Great 和 Wall 的第一个字母要大写。"
+              ],
+              [
+                "built",
+                "修建",
+                "原形是 build（修建）。was 后面接过去分词（这里表示“被……”的形式），build 的过去分词是 built，要单独记。"
+              ]
+            ],
+            "also": [
+              [
+                "When did people build the Great Wall?",
+                "主语换成 people（人们），是人们去修建，所以用 did … build"
+              ],
+              [
+                "How long ago was the Great Wall built?",
+                "How long ago 是“多久以前”，和 B 的回答也对得上"
+              ]
+            ],
+            "e": "不要写成 When did the Great Wall build? 这样写，意思成了长城自己去修建。长城是被人修建的，要写 was … built。",
+            "k": "问某物是什么时候造的：When was + 东西 + 过去分词?",
+            "w": [
+              [
+                "build",
+                "v.",
+                "修建（过去式、过去分词都是 built）"
+              ],
+              [
+                "the Great Wall",
+                "phr.",
+                "长城"
+              ]
             ]
           }
         }
@@ -7197,7 +7478,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Here is the plan.",
-          "zh": "具体安排如下。",
+          "zh": "方案如下。",
           "words": [
             {
               "w": "plan",

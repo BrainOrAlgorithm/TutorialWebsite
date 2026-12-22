@@ -4772,7 +4772,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-situation",
-      "title": "第七部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
+      "title": "第七部分 写作 · 第一节 情境运用（看图写句子）",
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "type": "fill",
       "questions": [
@@ -4785,7 +4785,9 @@ window.JINAN_PAPERS.push({
             "I have a stomachache.",
             "I've got a stomachache.",
             "I have got a stomachache.",
-            "My stomach hurts."
+            "My stomach hurts.",
+            "I have a stomach ache.",
+            "I have a pain in my stomach."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 常见病痛表达（have a stomachache）",
@@ -4798,7 +4800,54 @@ window.JINAN_PAPERS.push({
               "have a stomachache 胃痛；肚子痛"
             ]
           },
-          "stemZh": "A：汤姆，你怎么了？\nB：______。"
+          "stemZh": "A：汤姆，你怎么了？\nB：______。",
+          "sit": {
+            "en": "I have a stomachache.",
+            "zh": "我肚子疼。",
+            "see": "图里有一个男孩，皱着眉头，双手捂着肚子。",
+            "ask": "A 问 What's the matter with you, Tom?（汤姆，你怎么了？）问的是哪里不舒服。看图可以知道，他肚子疼。\n说的是现在的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己的情况，用 I（我）。"
+              ],
+              [
+                "have",
+                "",
+                "have 是“有”。英语说身体哪里疼，用 have a + 病痛的名称，中文里不用说出“有”。主语是 I，所以用 have，不用 has。"
+              ],
+              [
+                "a stomachache",
+                "肚子疼",
+                "stomach 是“肚子，胃”，ache 是“疼”，合起来是“肚子疼”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "My stomach hurts.",
+                "主语换成 My stomach（我的肚子），hurt 是动词“疼”。主语只有一个，所以 hurt 后面要加 s"
+              ],
+              [
+                "I've got a stomachache.",
+                "have got 和 have 意思一样"
+              ]
+            ],
+            "e": "不要写成 I am a stomachache，这样意思成了“我是肚子疼”，要用 have。也不要漏掉 a，写成 I have stomachache。拼写时分成两段记：stomach（肚子）加 ache（疼），连起来写。",
+            "k": "说哪里疼：主语 + have / has + a + 病痛的名称",
+            "w": [
+              [
+                "stomachache",
+                "n.",
+                "肚子疼；胃疼"
+              ],
+              [
+                "What's the matter?",
+                "phr.",
+                "怎么了？"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4811,7 +4860,9 @@ window.JINAN_PAPERS.push({
             "It was rainy yesterday.",
             "It rained yesterday.",
             "It was raining.",
-            "It was raining yesterday."
+            "It was raining yesterday.",
+            "The weather was rainy.",
+            "It was a rainy day."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 过去天气表达（一般过去时）",
@@ -4824,7 +4875,59 @@ window.JINAN_PAPERS.push({
               "with joy 开心地"
             ]
           },
-          "stemZh": "A：昨天天气怎么样？\nB：______。所以，我在雨中开心地玩。"
+          "stemZh": "A：昨天天气怎么样？\nB：______。所以，我在雨中开心地玩。",
+          "sit": {
+            "en": "It was rainy.",
+            "zh": "当时是雨天。",
+            "see": "图里下着雨，一个孩子穿着雨衣和雨靴，在水坑里开心地玩。",
+            "ask": "A 问 How was the weather yesterday?（昨天天气怎么样？）看图可以知道是下雨天。\nB 后面说 I played with joy in the rain（我在雨中开心地玩），也说明昨天下雨了。\nA 用了 was 和 yesterday（昨天），说的是过去，所以 B 也用 was。",
+            "parts": [
+              [
+                "It",
+                "",
+                "It 指 A 句里的 the weather（天气），中文里不用说出来。"
+              ],
+              [
+                "was",
+                "当时是",
+                "was 是 is 的过去式（说过去的事用的形式）。昨天已经过去了，所以用 was，不用 is。"
+              ],
+              [
+                "rainy",
+                "雨天",
+                "rain 是“雨，下雨”，加 y 变成形容词 rainy，意思是“下雨的”。放在 was 后面，说天气怎么样。"
+              ]
+            ],
+            "also": [
+              [
+                "It rained.",
+                "rain 当动词“下雨”用，过去式加 ed，前面就不写 was"
+              ],
+              [
+                "It was raining.",
+                "was + raining，意思是“当时正在下雨”"
+              ]
+            ],
+            "e": "不要写成 It is rainy。A 问的是昨天，要用 was。也不要写成 It was rain，was 后面要用形容词 rainy。",
+            "k": "说过去的天气：It was + 天气形容词",
+            "w": [
+              [
+                "rainy",
+                "adj.",
+                "下雨的；多雨的"
+              ],
+              [
+                "weather",
+                "n.",
+                "天气"
+              ],
+              [
+                "with joy",
+                "phr.",
+                "开心地"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -4838,8 +4941,8 @@ window.JINAN_PAPERS.push({
             "Whose soccer ball is it?",
             "Whose football is that?",
             "Whose soccer ball is that?",
-            "Whose soccer is this?",
-            "Whose soccer is it?"
+            "Whose is this football?",
+            "Whose is this soccer ball?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · Whose 引导物品归属特殊疑问句",
@@ -4852,7 +4955,64 @@ window.JINAN_PAPERS.push({
               "football / soccer ball 足球"
             ]
           },
-          "stemZh": "A：______？\nB：它一定是莉莉的。她真的很喜欢运动。"
+          "stemZh": "A：______？\nB：它一定是莉莉的。她真的很喜欢运动。",
+          "sit": {
+            "en": "Whose football is this?",
+            "zh": "这是谁的足球？",
+            "see": "图里是一个足球。",
+            "ask": "B 回答 It must be Lily's（它一定是莉莉的）。Lily's 是“莉莉的”，说的是东西属于谁，所以 A 问的是“谁的”，用 Whose 开头。\nB 又说 She really loves sports（她真的很喜欢运动），和图里的足球对得上，所以 A 问的是足球。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "Whose 是“谁的”，问东西属于谁，放在句子最前面。"
+              ],
+              [
+                "football",
+                "足球",
+                "football 是“足球”。Whose 后面直接接东西的名称，中间不加 a，也不加 the。"
+              ],
+              [
+                "is",
+                "是",
+                "只有一个足球，所以用 is。变成问句时，is 放到 this 前面。"
+              ],
+              [
+                "this",
+                "这",
+                "this 是“这，这个”，指眼前的这个足球。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose soccer ball is this?",
+                "soccer ball 也是“足球”，是美国人的说法"
+              ],
+              [
+                "Whose football is that?",
+                "that 是“那，那个”，指离得远一点的足球"
+              ]
+            ],
+            "e": "不要写成 Who's football is this? Who's 是 Who is 的缩写，意思是“谁是”。问“谁的”要写 Whose，两个词读音一样，写法不同。",
+            "k": "问东西是谁的：Whose + 东西 + is this?",
+            "w": [
+              [
+                "whose",
+                "adj. & pron.",
+                "谁的"
+              ],
+              [
+                "football",
+                "n.",
+                "足球"
+              ],
+              [
+                "must be",
+                "phr.",
+                "一定是"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -4865,7 +5025,10 @@ window.JINAN_PAPERS.push({
             "It is geography.",
             "It's geography.",
             "My brother's favourite subject is geography.",
-            "My brother's favorite subject is geography."
+            "My brother's favorite subject is geography.",
+            "Geography is his favourite subject.",
+            "Geography is his favorite subject.",
+            "He likes geography best."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 学科词汇（geography）与主谓一致",
@@ -4878,7 +5041,64 @@ window.JINAN_PAPERS.push({
               "geography 地理"
             ]
           },
-          "stemZh": "A：你哥哥（或弟弟）最喜欢的科目是什么？\nB：______。"
+          "stemZh": "A：你哥哥（或弟弟）最喜欢的科目是什么？\nB：______。",
+          "sit": {
+            "en": "His favourite subject is geography.",
+            "zh": "他最喜欢的科目是地理。",
+            "see": "图里是一个地球仪。",
+            "ask": "A 问 What is your brother's favourite subject?（你哥哥或弟弟最喜欢的科目是什么？）B 要回答一个科目。图里的地球仪是上地理课用的，所以是地理。\nA 用的是 is，说的是现在的情况，所以 B 也用 is。",
+            "parts": [
+              [
+                "His",
+                "他",
+                "His 是“他的”，代替 A 句里的 your brother's（你哥哥或弟弟的）。"
+              ],
+              [
+                "favourite subject",
+                "最喜欢的科目",
+                "照着 A 句写下来就行。favourite 是“最喜欢的”，subject 是“科目”。"
+              ],
+              [
+                "is",
+                "是",
+                "主语是一个科目，只有一个，所以用 is。"
+              ],
+              [
+                "geography",
+                "地理",
+                "geography 是“地理”。科目名称前面不加 a，也不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "It's geography.",
+                "用 It 代替 His favourite subject（他最喜欢的科目），更短"
+              ],
+              [
+                "My brother's favourite subject is geography.",
+                "不用 His，写出 My brother's（我哥哥或弟弟的）"
+              ]
+            ],
+            "e": "不要写成 He favourite subject is geography。He 是“他”，这里要说“他的”，用 His。geography 的拼写也容易错，开头是 geo，结尾是 graphy。",
+            "k": "说最喜欢的科目：His / Her favourite subject is + 科目",
+            "w": [
+              [
+                "geography",
+                "n.",
+                "地理"
+              ],
+              [
+                "subject",
+                "n.",
+                "科目"
+              ],
+              [
+                "favourite",
+                "adj.",
+                "最喜欢的（也写成 favorite）"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -4887,7 +5107,9 @@ window.JINAN_PAPERS.push({
           "answer": "Have you ever been to the Great Wall?",
           "accept": [
             "Have you ever been to the Great Wall?",
-            "Have you been to the Great Wall?"
+            "Have you been to the Great Wall?",
+            "Have you ever visited the Great Wall?",
+            "Have you visited the Great Wall?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 现在完成时一般疑问句（Have you ever been to...?）",
@@ -4900,7 +5122,60 @@ window.JINAN_PAPERS.push({
               "the Great Wall 万里长城"
             ]
           },
-          "stemZh": "A：______？\nB：是的。我去年去了那里。"
+          "stemZh": "A：______？\nB：是的。我去年去了那里。",
+          "sit": {
+            "en": "Have you ever been to the Great Wall?",
+            "zh": "你曾经去过长城吗？",
+            "see": "图里是山上的长城，弯弯曲曲，上面有几座城楼。",
+            "ask": "B 回答 Yes, I have（是的，我去过）。用 have 回答，说明 A 是用 Have you 开头来问的。\nB 又说 I went there last year（我去年去了那里），there（那里）指图里的长城，所以 A 问的是“你去过长城没有”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 动词的过去分词（和 have 一起用、表示“做过”的形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和 been 中间。不写 ever，句子也对。"
+              ],
+              [
+                "been to",
+                "去过",
+                "been 是 be 的过去分词。have been to + 地点，是“去过某地”，人已经回来了。"
+              ],
+              [
+                "the Great Wall",
+                "长城",
+                "the Great Wall 是“长城”的英文名字，前面要有 the，Great 和 Wall 的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you been to the Great Wall?",
+                "去掉 ever（曾经），意思一样"
+              ]
+            ],
+            "e": "不要写成 Have you ever gone to the Great Wall? have gone to 是“去了某地，还没回来”，可是 B 就在眼前说话。问“去过没有”，要用 been to。",
+            "k": "问去过某地没有：Have you ever been to + 地点?",
+            "w": [
+              [
+                "have been to",
+                "phr.",
+                "去过（某地）"
+              ],
+              [
+                "the Great Wall",
+                "phr.",
+                "长城"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -5168,7 +5443,13 @@ window.JINAN_PAPERS.push({
           "person": "介绍自己用第一人称 I；对游客说话用 you 或者用祈使句；号召大家一起做用 we；写泉水用 the springs / they / them",
           "tense": "以一般现在时为主（are, need, come from）；泉水节快到了用 is coming；If 句里用一般现在时，主句用一般将来时（If we all take action, the springs will stay …）",
           "wordLimit": "100 词左右，开头已给出，不计入总词数（落款试卷也已给出，同样不算）。“左右”按 90–110 词把握",
-          "score": ["第一档（21–25 分）：要点齐全，语法错误在 3 处以内，句子通顺、有变化，字数达标。", "第二档（16–20 分）：要点基本齐全，语法错误 4–6 处。", "第三档（11–15 分）：语法错误较多，但意思基本清楚。", "第四档（6–10 分）和第五档（5 分以下）：漏掉的要点多，或者影响理解。", "另外：字迹潦草，酌情扣 1–2 分；拼写错误每个扣 1 分，同一个词写错几次只扣一次。"],
+          "score": [
+            "第一档（21–25 分）：要点齐全，语法错误在 3 处以内，句子通顺、有变化，字数达标。",
+            "第二档（16–20 分）：要点基本齐全，语法错误 4–6 处。",
+            "第三档（11–15 分）：语法错误较多，但意思基本清楚。",
+            "第四档（6–10 分）和第五档（5 分以下）：漏掉的要点多，或者影响理解。",
+            "另外：字迹潦草，酌情扣 1–2 分；拼写错误每个扣 1 分，同一个词写错几次只扣一次。"
+          ],
           "limit": [
             90,
             110

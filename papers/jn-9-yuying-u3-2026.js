@@ -104,7 +104,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 时间转折点（That was when …）",
-          "analysis": "**① 读题**：细节理解题。问作者“什么时候开始喜欢学英语” → 找写态度转变的句子（enjoy / fall in love with）。\n**② 定位**：第 2 段：“When I was in 10th grade, my parents bought me a new computer. It opened a whole new world for me.” 接着写她看英语电视剧 Hannah Montana、每天听英文歌、在网上和外国朋友聊天，段末：“That was when I truly fell in love with this language.”（正是从那时起，我真正爱上了这门语言。）\n**③ 推理**：That 指代前面的一连串经历：搞笑的英语电视剧（“It was really funny”）、英文歌、和外国朋友聊天；第 3 段又补充了下载英文歌、发现文化交流网站。这些都是“有趣的英语学习材料” → 她是在发现了有趣的英语素材时开始喜欢英语的 = 选项 C When she found interesting English materials。\n**④ 排除**：A 项“遇到了好老师”——文中唯一提到的老师让学生每天抄单词十遍，恰恰是她厌烦英语的原因；B 项“加入英语俱乐部”——文中没有提到；D 项“去英语国家旅行”——她是在网上（online）和外国朋友聊天，并没有出国旅行，无中生有。\n**结论**：作者是在找到有趣的英语素材后开始喜欢英语的。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。问作者“什么时候开始喜欢学英语” → 找写态度转变的句子（enjoy / fall in love with）。\n**② 定位**：第 2 段：“When I was in 10th grade, my parents bought me a new computer. It opened a whole new world for me.” 接着写她看英语电视剧 Hannah Montana、每天听英文歌、在网上和外国朋友聊天，段末：“That was when I truly fell in love with this language.”（正是在那时，我真正爱上了这门语言。）\n**③ 推理**：That 指代前面的一连串经历：搞笑的英语电视剧（“It was really funny”）、英文歌、和外国朋友聊天；第 3 段又补充了下载英文歌、发现文化交流网站。这些都是“有趣的英语材料” → 她是在发现了有趣的英语素材时开始喜欢英语的 = 选项 C When she found interesting English materials。\n**④ 排除**：A 项“遇到了好老师”——文中唯一提到的老师让学生每天抄单词十遍，恰恰是她厌烦英语的原因；B 项“加入英语俱乐部”——文中没有提到；D 项“去英语国家旅行”——她是在网上（online）和外国朋友聊天，并没有出国旅行，无中生有。\n**结论**：作者是在找到有趣的英语素材后开始喜欢英语的。官方答案：C。",
           "handout": {
             "core": "That was when ... 的 That 指代前文所有经历，把电视剧、歌曲、网站概括为 interesting English materials。",
             "trap": "D 项把“和外国朋友在网上聊天”偷换成“去英语国家旅行”。",
@@ -118,7 +118,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "当她遇到一位好老师的时候。",
             "B": "当她加入一个英语俱乐部的时候。",
-            "C": "当她发现有趣的英语学习材料的时候。",
+            "C": "当她发现有趣的英语材料的时候。",
             "D": "当她去英语国家旅行的时候。"
           }
         },
@@ -517,7 +517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That was when I truly fell in love with this language.",
-          "zh": "正是从那时起，我真正爱上了这门语言。",
+          "zh": "正是在那时，我真正爱上了这门语言。",
           "words": [
             {
               "w": "truly",
@@ -887,7 +887,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "从最后一段 Sarah 说的话中，你可以了解到什么？",
           "optionsZh": {
-            "A": "说得好不如做得好。",
+            "A": "做比说更好。",
             "B": "伟大的抱负造就伟大的人。",
             "C": "万事开头难。",
             "D": "小小的行动也能带来改变。"
@@ -1180,7 +1180,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "can",
               "pos": "n.",
-              "zh": "罐头；易拉罐"
+              "zh": "罐子；易拉罐"
             },
             {
               "w": "litter",
@@ -1229,7 +1229,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "People stopped to buy it.",
-          "zh": "人们纷纷停下来买橙汁。",
+          "zh": "人们停下来买橙汁。",
           "words": [
             {
               "w": "stop to do sth.",
@@ -1530,7 +1530,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "They organize sales every month to raise money for new projects like bird feeders.",
-          "zh": "她们每个月都组织义卖，为喂鸟器之类的新项目筹钱。",
+          "zh": "他们每个月都组织义卖，为喂鸟器之类的新项目筹钱。",
           "words": [
             {
               "w": "organize",
@@ -1965,7 +1965,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's a powerful study method that helps students learn new knowledge by teaching ideas to other people.",
-          "zh": "这是一种非常有效的学习方法，它让学生通过把想法讲给别人听来学习新知识。",
+          "zh": "这是一种非常有效的学习方法，它帮助学生通过把概念讲给别人听来学习新知识。",
           "words": [
             {
               "w": "powerful",
@@ -2517,7 +2517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Perhaps, like me, enjoy a nice cup of coffee.",
-          "zh": "也许可以像我一样，享受一杯香浓的咖啡。",
+          "zh": "也许可以像我一样，享受一杯好喝的咖啡。",
           "words": [
             {
               "w": "perhaps",
@@ -2583,7 +2583,7 @@ window.JINAN_PAPERS.push({
             "A": "你的朋友问“你喜欢这部电影吗？”，然后认真听你的回答。",
             "B": "你的同学问“你假期做了什么？”，然后说“我去澳大利亚旅行了——太棒了！”",
             "C": "你的老师问“你是怎么完成作业的？”，然后帮你解决你回答中提到的问题。",
-            "D": "你的父母问“你喜欢你的新学校吗？”，然后说“我希望你在那里能交到更多朋友。”"
+            "D": "你的家长问“你喜欢你的新学校吗？”，然后说“我希望你在那里能交到更多朋友。”"
           }
         },
         {
@@ -2610,7 +2610,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "词义猜测 · 转折词 + 后文解释（tricky to outrun）",
-          "analysis": "**① 读题**：词义猜测题。猜 tricky to outrun 的意思 → 看它所在句的转折关系和后文的解释。\n**② 定位**：第 3 段：“However, self-centredness is tricky to outrun. As humans, we mostly think about our own viewpoint. Between 40% and 60% of what people say in conversations is about themselves ... On social media, it's even worse—80% of communication is self-related.”\n**③ 推理**：However 表转折：前一句说在谈话中对别人表示兴趣是好的，“然而”以自我为中心却 tricky to outrun；后文给出原因和数据：人大多从自己的角度想问题，谈话中 40%–60% 在说自己，社交媒体上更是高达 80% → 以自我为中心是普遍的天性，很难甩掉。tricky（棘手的）≈ hard，outrun（跑得比……快 → 甩开）≈ shake off（摆脱）→ 选项 A hard to shake off（难以摆脱）。\n**④ 排除**：B. unusual to see（不常见）——与“40%–60%、80% 都在谈自己”的普遍现象相反；C. pleasant to accept（乐于接受）——原文讨论的是这种倾向难以克服，不是愿不愿意接受；D. simple to deal with（容易处理）——与 However 的转折和 tricky 的词义相反。\n**结论**：tricky to outrun 意为“难以摆脱”。官方答案：A。",
+          "analysis": "**① 读题**：词义猜测题。猜 tricky to outrun 的意思 → 看它所在句的转折关系和后文的解释。\n**② 定位**：第 3 段：“However, self-centredness is tricky to outrun. As humans, we mostly think about our own viewpoint. Between 40% and 60% of what people say in conversations is about themselves ... On social media, it's even worse—80% of communication is self-related.”\n**③ 推理**：However 表转折：前一句说在谈话中对别人表示兴趣是好的，“然而”以自我为中心却 tricky to outrun；后文给出原因和数据：人主要考虑的是自己的观点，谈话中 40%–60% 在说自己，社交媒体上更是高达 80% → 以自我为中心是普遍的天性，很难甩掉。tricky（棘手的）≈ hard，outrun（跑得比……快 → 甩开）≈ shake off（摆脱）→ 选项 A hard to shake off（难以摆脱）。\n**④ 排除**：B. unusual to see（不常见）——与“40%–60%、80% 都在谈自己”的普遍现象相反；C. pleasant to accept（让人乐于接受）——原文讨论的是这种倾向难以克服，不是愿不愿意接受；D. simple to deal with（容易处理）——与 However 的转折和 tricky 的词义相反。\n**结论**：tricky to outrun 意为“难以摆脱”。官方答案：A。",
           "handout": {
             "core": "However 转折 + 后文数据（40%–60%、80%）→ 自我中心很普遍 → 难以摆脱。",
             "trap": "D 项 simple 与 tricky（棘手的）意思相反。",
@@ -2625,7 +2625,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "难以摆脱",
             "B": "难得一见",
-            "C": "乐于接受",
+            "C": "让人乐于接受",
             "D": "容易处理"
           }
         },
@@ -3042,7 +3042,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As humans, we mostly think about our own viewpoint.",
-          "zh": "作为人类，我们大多从自己的角度考虑问题。",
+          "zh": "作为人类，我们主要考虑的是自己的观点。",
           "words": [
             {
               "w": "mostly",
@@ -3329,7 +3329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "People who want others to admire them might pretend (假装) to complain while actually showing off, like saying, \"I'm tired from all the interviews about my new book.\"",
-          "zh": "想让别人钦佩自己的人，可能会假装抱怨，实际上却是在炫耀，比如说：“为了我那本新书接受了一大堆采访，我累坏了。”",
+          "zh": "想让别人钦佩自己的人，可能会假装抱怨，实际上却是在炫耀，比如说：“为了我那本新书接受了一大堆采访，我累了。”",
           "words": [
             {
               "w": "admire",
@@ -3378,7 +3378,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Others wanting to seem higher position might give mixed praise, like \"Your ideas were pretty good, for a beginner.\"",
-          "zh": "另一些想显得自己地位更高的人，可能会给出“褒中带贬”的夸奖，比如“作为新手，你的想法已经相当不错了”。",
+          "zh": "另一些想显得自己地位更高的人，可能会给出“褒中带贬”的夸奖，比如“对一个新手来说，你的想法相当不错”。",
           "words": [
             {
               "w": "position",
@@ -3664,9 +3664,9 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾过渡句（However 引出下文挑战）",
-          "analysis": "**① 空格位置**：第 1 段段尾。第 1 段介绍网上学习资源，第 2–5 段依次讲 The first challenge、The second challenge、should also be used actively、Finally ...，所以空格要承上启下：既承接“资源很多”，又引出后文要解决的问题。\n**② 线索**：空前：“The internet has opened up an enormous world of learning materials. Students can find articles, videos, practice exercises, and digital books on almost any subject.”（资源非常丰富）；空后第 2 段首句：“The first challenge is choosing reliable information.”——出现 challenge（挑战），说明空格处要由“好处”转向“问题”。\n**③ 代入验证**：C 项“However, having more information does not automatically mean learning more effectively.”（然而，拥有更多的信息并不意味着自然就能学得更有效。）However 表转折，more information 承接上文丰富的资源，“不一定学得更有效”自然引出后文一个个挑战，衔接顺畅。\n**④ 排除**：E 项“要尽可能多地看学习视频”、G 项“每天要尽可能多地在网上学习”——都主张“越多越好”，与末句“not simply using as many tools as possible”相反，也引不出后面的 challenge。\n**结论**：第 41 空用 However 转折，引出下文的挑战。官方答案：C。",
+          "analysis": "**① 空格位置**：第 1 段段尾。第 1 段介绍网上学习资料，第 2–5 段依次讲 The first challenge、The second challenge、should also be used actively、Finally ...，所以空格要承上启下：既承接“资料很多”，又引出后文要解决的问题。\n**② 线索**：空前：“The internet has opened up an enormous world of learning materials. Students can find articles, videos, practice exercises, and digital books on almost any subject.”（资料非常丰富）；空后第 2 段首句：“The first challenge is choosing reliable information.”——出现 challenge（挑战），说明空格处要由“好处”转向“问题”。\n**③ 代入验证**：C 项“However, having more information does not automatically mean learning more effectively.”（然而，拥有更多的信息并不意味着自然就能学得更有效。）However 表转折，more information 承接上文丰富的资料，“不一定学得更有效”自然引出后文一个个挑战，衔接顺畅。\n**④ 排除**：E 项“要尽可能多地看学习视频”、G 项“每天要尽可能多地在网上学习”——都主张“越多越好”，与末句“not simply using as many tools as possible”相反，也引不出后面的 challenge。\n**结论**：第 41 空用 However 转折，引出下文的挑战。官方答案：C。",
           "handout": {
-            "core": "空前讲资源多（好处），空后讲 challenge（问题）→ 选 However 转折句。",
+            "core": "空前讲资料多（好处），空后讲 challenge（问题）→ 选 However 转折句。",
             "trap": "E、G 主张“越多越好”，与全文观点相反。",
             "vocab": [
               "enormous adj. 巨大的",
@@ -3717,7 +3717,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "七选五 · 承上启下（概括句 + 具体做法）",
-          "analysis": "**① 空格位置**：第 4 段段中。本段主题句是“Online materials should also be used actively.”（在线资源要主动使用），空格位于“光看不够”和具体做法之间，起承上启下作用。\n**② 线索**：空前：“Watching several videos may feel productive, but learning requires more than watching.”（学习需要的不只是观看）；空后：“Try taking notes, answering questions, summarizing ideas, or using what you learnt to solve a problem.”（做笔记、答题、总结、解决问题）——全是“对信息动手加工”的具体做法。\n**③ 代入验证**：D 项“You need to do something with the information.”（你需要对这些信息做点什么。）既回应了“光看不够”，又被后句的 taking notes、answering questions 等做法具体说明，前后严丝合缝。\n**④ 排除**：E 项“要尽可能多地看学习视频”——与空前“learning requires more than watching”正好相反；C 项虽然也说“信息多不等于学得好”，但它以 However 转折，空前已有 but，不需要再转折，而且它引不出后面一连串具体做法，应放在首段末作过渡。\n**结论**：第 44 空概括“要对信息进行加工”，后文举例说明。官方答案：D。",
+          "analysis": "**① 空格位置**：第 4 段段中。本段主题句是“Online materials should also be used actively.”（在线资料要主动使用），空格位于“光看不够”和具体做法之间，起承上启下作用。\n**② 线索**：空前：“Watching several videos may feel productive, but learning requires more than watching.”（学习需要的不只是观看）；空后：“Try taking notes, answering questions, summarizing ideas, or using what you learnt to solve a problem.”（做笔记、答题、总结、解决问题）——全是“对信息动手加工”的具体做法。\n**③ 代入验证**：D 项“You need to do something with the information.”（你需要对这些信息做点什么。）既回应了“光看不够”，又被后句的 taking notes、answering questions 等做法具体说明，前后严丝合缝。\n**④ 排除**：E 项“要尽可能多地看学习视频”——与空前“learning requires more than watching”正好相反；C 项虽然也说“信息多不等于学得好”，但它以 However 转折，空前已有 but，不需要再转折，而且它引不出后面一连串具体做法，应放在首段末作过渡。\n**结论**：第 44 空概括“要对信息进行加工”，后文举例说明。官方答案：D。",
           "handout": {
             "core": "more than watching → do something with the information → taking notes / answering questions ...",
             "trap": "E 项“多看视频”与前句“学习不只是观看”相反。",
@@ -3749,9 +3749,9 @@ window.JINAN_PAPERS.push({
         }
       ],
       "handout": {
-        "title": "七选五《巧用在线学习资源》· 结构与衔接线索讲义",
+        "title": "七选五《巧用在线学习资料》· 结构与衔接线索讲义",
         "corePoints": [
-          "文章脉络：网上资源极其丰富（现象）→ However 资源多 ≠ 学得好（过渡，41）→ 挑战一：选可靠信息（42）→ 挑战二：保持专注（43）→ 要主动使用（44）→ 资源因人而异，选对工具（45）。",
+          "文章脉络：网上资料极其丰富（现象）→ However 资料多 ≠ 学得好（过渡，41）→ 挑战一：选可靠信息（42）→ 挑战二：保持专注（43）→ 要主动使用（44）→ 资源因人而异，选对工具（45）。",
           "段落主题句定方向：每段首句（The first challenge / The second challenge / should be used actively / one resource may not suit every learner）规定了空格句的话题。",
           "逻辑词线索：However（41）由好处转向问题；Therefore（43）由“容易分心”的原因引出对策。",
           "同义复现：reliable ↔ trusting a source ↔ trusted（42）；more than watching ↔ do something with the information ↔ taking notes …（44）；one resource may not suit every learner ↔ Not every tool works for everyone ↔ choosing tools（45）。",
@@ -3780,7 +3780,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Smart Ways to Use Online Learning Materials",
-          "zh": "巧用在线学习资源的方法",
+          "zh": "巧用在线学习资料的方法",
           "words": [
             {
               "w": "smart",
@@ -3803,7 +3803,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The internet has opened up an enormous world of learning materials.",
-          "zh": "互联网为我们打开了一个巨大的学习资源世界。",
+          "zh": "互联网为我们打开了一个巨大的学习资料世界。",
           "words": [
             {
               "w": "open up",
@@ -3820,7 +3820,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Students can find articles, videos, practice exercises, and digital books on almost any subject.",
-          "zh": "学生几乎能找到任何学科的文章、视频、练习题和电子书。",
+          "zh": "学生能找到几乎任何学科的文章、视频、练习题和电子书。",
           "words": [
             {
               "w": "article",
@@ -4102,7 +4102,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Online materials should also be used actively.",
-          "zh": "在线学习资源还应该被主动地加以利用。",
+          "zh": "在线资料还应该被主动地加以利用。",
           "words": [
             {
               "w": "actively",
@@ -4114,7 +4114,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "被动语态·含情态动词",
               "part": "should also be used",
-              "note": "含情态动词的被动语态：情态动词 + be + 过去分词。学习资源是“被使用”的，所以用 should be used。"
+              "note": "含情态动词的被动语态：情态动词 + be + 过去分词。在线资料是“被使用”的，所以用 should be used。"
             }
           ]
         },
@@ -4984,7 +4984,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "动词辨析 · 先抑后扬的态度铺垫（doubt）",
-          "analysis": "**① 语境**：学校设立了二手书角，作者起初对它是什么态度？下一句解释：“To me, old books were only ___ pages with names and marks.”（在我看来，旧书不过是写着名字、留着记号的纸页。）\n**② 空格要求**：空格是谓语动词（一般过去时）。at first（起初）暗示后来态度变了——后文作者被留言打动，结尾说“I no longer see ordinary books”，可知起初的态度是负面的、不以为然的。\n**③ 逐项辨析**：A. noticed 注意到——只是“注意到”，体现不出下一句的轻视；B. protected 保护——与“旧书不过是旧纸页”的轻视态度矛盾；C. doubted 怀疑——怀疑书角有没有用，与下一句的轻视相呼应，也与后文的态度转变形成对比；D. missed 错过；想念——与语境无关。只有 C 符合。\n**④ 代入验证**：I doubted it at first. To me, old books were only old pages with names and marks.（起初我对它心存怀疑。在我看来，旧书不过是写着名字、留着记号的旧纸罢了。）\n**结论**：填 doubted，起初对书角心存怀疑。官方答案：C。",
+          "analysis": "**① 语境**：学校设立了二手书角，作者起初对它是什么态度？下一句解释：“To me, old books were only ___ pages with names and marks.”（在我看来，旧书不过是一些写着名字、留着记号的______书页罢了。）\n**② 空格要求**：空格是谓语动词（一般过去时）。at first（起初）暗示后来态度变了——后文作者被留言打动，结尾说“I no longer see ordinary books”，可知起初的态度是负面的、不以为然的。\n**③ 逐项辨析**：A. noticed 注意到——只是“注意到”，体现不出下一句的轻视；B. protected 保护——与“旧书不过是旧书页”的轻视态度矛盾；C. doubted 怀疑——怀疑书角有没有用，与下一句的轻视相呼应，也与后文的态度转变形成对比；D. missed 错过；想念——与语境无关。只有 C 符合。\n**④ 代入验证**：I doubted it at first. To me, old books were only old pages with names and marks.（起初我对它心存怀疑。在我看来，旧书不过是一些写着名字、留着记号的旧书页罢了。）\n**结论**：填 doubted，起初对书角心存怀疑。官方答案：C。",
           "handout": {
             "core": "at first + 下一句的轻视 → 起初持怀疑态度（doubted）。",
             "trap": "A 项 noticed 没有态度色彩，体现不出“先抑”。",
@@ -5026,9 +5026,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 前后照应（old）",
-          "analysis": "**① 语境**：作者用这句话解释起初为什么怀疑书角：旧书在他眼里只是一些什么样的纸页。\n**② 空格要求**：空格是形容词，修饰 pages，要体现作者的轻视；only 表示“不过是”；with names and marks（写着名字、留着记号）说明书被人用过。第 4 段“the corner did not look like a box of old paper”（书角看起来不再像一箱旧纸）与此前后照应。\n**③ 逐项辨析**：A. thick 厚的——厚薄与“轻视”无关；B. clean 干净的——与 with names and marks 矛盾；C. bright 明亮的——带褒义，与轻视态度不符；D. old 旧的——“不过是些旧纸页”，与 old books、a box of old paper 前后呼应。只有 D 符合。\n**④ 代入验证**：To me, old books were only old pages with names and marks.（在我看来，旧书不过是一页页写着名字、留着记号的旧纸罢了。）\n**结论**：填 old，与后文 a box of old paper 呼应。官方答案：D。",
+          "analysis": "**① 语境**：作者用这句话解释起初为什么怀疑书角：旧书在他眼里只是一些什么样的书页。\n**② 空格要求**：空格是形容词，修饰 pages，要体现作者的轻视；only 表示“不过是”；with names and marks（写着名字、留着记号）说明书被人用过。第 4 段“the corner did not look like a box of old paper”（书角看起来不再像一箱旧纸）与此前后照应。\n**③ 逐项辨析**：A. thick 厚的——厚薄与“轻视”无关；B. clean 干净的——与 with names and marks 矛盾；C. bright 明亮的——带褒义，与轻视态度不符；D. old 旧的——“不过是些旧书页”，与 old books、a box of old paper 前后呼应。只有 D 符合。\n**④ 代入验证**：To me, old books were only old pages with names and marks.（在我看来，旧书不过是一些写着名字、留着记号的旧书页罢了。）\n**结论**：填 old，与后文 a box of old paper 呼应。官方答案：D。",
           "handout": {
-            "core": "only + with names and marks → 轻视的“旧纸页”；后文 old paper 照应。",
+            "core": "only + with names and marks → 轻视的“旧书页”；后文 old paper 照应。",
             "trap": "B 项 clean 与“写着名字、留着记号”矛盾。",
             "vocab": [
               "mark n. 记号；痕迹",
@@ -5036,7 +5036,7 @@ window.JINAN_PAPERS.push({
               "to me 在我看来"
             ]
           },
-          "stemZh": "第 53 空：在我看来，旧书只不过是写着名字、留着记号的______书页。",
+          "stemZh": "第 53 空：在我看来，旧书不过是一些写着名字、留着记号的______书页罢了。",
           "optionsZh": {
             "A": "厚的",
             "B": "干净的",
@@ -5152,7 +5152,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "动词辨析 · 比喻（open a door）",
-          "analysis": "**① 语境**：留言说“如果你也害怕说英语，就从每天一句开始”，作者读了两遍；紧接着下一段，他就在课上回答了一个问题。\n**② 空格要求**：空格是动词原形（seem to do），与 a small door 构成比喻：这些话给作者带来了什么？下文作者鼓起勇气开口，是积极的变化——这些话为他带来了新的可能。\n**③ 逐项辨析**：A. close 关上——关门是消极的，与后文作者勇敢开口相反；B. open 打开——“打开一扇小门”比喻带来新的希望和可能，与后文的积极变化一致；C. draw 画；拉——“画一扇门”不合语境；D. break 打破——含破坏义，不合温暖的基调。只有 B 符合。\n**④ 代入验证**：The words seemed to open a small door.（这些话仿佛为我打开了一扇小门。）\n**结论**：填 open，比喻留言给作者带来了新的可能。官方答案：B。",
+          "analysis": "**① 语境**：留言说“如果你也害怕说英语，就从每天一句开始”，作者读了两遍；紧接着下一段，他就在课上回答了一个问题。\n**② 空格要求**：空格是动词原形（seem to do），与 a small door 构成比喻：这些话给作者带来了什么？下文作者鼓起勇气开口，是积极的变化——这些话为他带来了新的可能。\n**③ 逐项辨析**：A. close 关上——关门是消极的，与后文作者勇敢开口相反；B. open 打开——“打开一扇小门”比喻带来新的希望和可能，与后文的积极变化一致；C. draw 画；拉——“画一扇门”不合语境；D. break 打破——含破坏义，不合温暖的基调。只有 B 符合。\n**④ 代入验证**：The words seemed to open a small door.（这些话仿佛打开了一扇小门。）\n**结论**：填 open，比喻留言给作者带来了新的可能。官方答案：B。",
           "handout": {
             "core": "open a door 比喻带来希望、开启新的可能；后文作者勇敢开口印证。",
             "trap": "A 项 close 与后文积极的变化方向相反。",
@@ -5404,7 +5404,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "名词辨析 · 留言接力主线（reply）",
-          "analysis": "**① 语境**：第 5 段：越来越多的书回到书角，第一页上多了点什么；下一句：“Some were funny, some were shy, and some were quiet.”（有的风趣，有的羞涩，有的安静。）\n**② 空格要求**：空格是可数名词单数，出现在“第一页”上，而且能用 funny、shy、quiet 来形容——只能是人写下的文字；全文主线正是扉页上的留言接力（留言 → 回复 → 再留言）。\n**③ 逐项辨析**：A. reply 回复——读者们在第一页写下回复，延续留言接力，而且可以有风趣、羞涩、安静等不同风格；B. cover 封面——封面不在第一页里，也不能说封面 shy；C. ticket 票——与书和留言无关；D. photo 照片——全文没有提到照片，也不能说照片 shy。只有 A 符合。\n**④ 代入验证**：More books returned with a reply on the first page.（越来越多的书回到书角时，第一页上都多了一条回复。）\n**结论**：填 reply（回复）。官方答案：A。",
+          "analysis": "**① 语境**：第 5 段：更多的书回到书角，第一页上多了点什么；下一句：“Some were funny, some were shy, and some were quiet.”（有的风趣，有的羞涩，有的安静。）\n**② 空格要求**：空格是可数名词单数，出现在“第一页”上，而且能用 funny、shy、quiet 来形容——只能是人写下的文字；全文主线正是扉页上的留言接力（留言 → 回复 → 再留言）。\n**③ 逐项辨析**：A. reply 回复——读者们在第一页写下回复，延续留言接力，而且可以有风趣、羞涩、安静等不同风格；B. cover 封面——封面不在第一页里，也不能说封面 shy；C. ticket 票——与书和留言无关；D. photo 照片——全文没有提到照片，也不能说照片 shy。只有 A 符合。\n**④ 代入验证**：More books returned with a reply on the first page.（更多的书回到书角时，第一页上都多了一条回复。）\n**结论**：填 reply（回复）。官方答案：A。",
           "handout": {
             "core": "能用 funny / shy / quiet 形容的、写在第一页上的 → reply。",
             "trap": "B 项 cover 是书本身就有的，谈不上“带着封面回来”。",
@@ -5414,7 +5414,7 @@ window.JINAN_PAPERS.push({
               "shy adj. 害羞的"
             ]
           },
-          "stemZh": "第 62 空：越来越多的书回到书角时，第一页上都多了一条______。",
+          "stemZh": "第 62 空：更多的书回到书角时，第一页上都多了一个______。",
           "optionsZh": {
             "A": "回复；答复",
             "B": "封面；盖子",
@@ -5488,7 +5488,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "动词辨析 · 主题呼应（sharing）",
-          "analysis": "**① 语境**：We were not only saving paper.（我们不仅仅是在节约纸张。）本句与之递进：我们还在对“书页背后那些艰难的日子”做什么。\n**② 空格要求**：空格是现在分词（过去进行时 were doing），宾语是 the hard days（艰难的日子）；留言里写的正是各自的困难（害怕说英语、声音发抖、犯错），大家互相讲述、互相鼓励。首句的 book sharing 也与此呼应。\n**③ 逐项辨析**：A. hiding 隐藏——大家把困难写下来与人交流，不是藏起来；B. sharing 分享；分担——把各自的艰难经历写给彼此看、互相支持，与首句 book sharing 呼应；C. counting 数——“数艰难的日子”不合语境；D. changing 改变——留言改变不了过去的日子。只有 B 符合。\n**④ 代入验证**：We were sharing the hard days behind the pages.（我们还在分担书页背后那些艰难的日子。）\n**结论**：填 sharing，与首句 book sharing 呼应。官方答案：B。",
+          "analysis": "**① 语境**：We were not only saving paper.（我们不仅仅是在节约纸张。）本句与之递进：我们是在对“书页背后那些艰难的日子”做什么。\n**② 空格要求**：空格是现在分词（过去进行时 were doing），宾语是 the hard days（艰难的日子）；留言里写的正是各自的困难（害怕说英语、声音发抖、犯错），大家互相讲述、互相鼓励。首句的 book sharing 也与此呼应。\n**③ 逐项辨析**：A. hiding 隐藏——大家把困难写下来与人交流，不是藏起来；B. sharing 分享；分担——把各自的艰难经历写给彼此看、互相支持，与首句 book sharing 呼应；C. counting 数——“数艰难的日子”不合语境；D. changing 改变——留言改变不了过去的日子。只有 B 符合。\n**④ 代入验证**：We were sharing the hard days behind the pages.（我们是在分担书页背后那些艰难的日子。）\n**结论**：填 sharing，与首句 book sharing 呼应。官方答案：B。",
           "handout": {
             "core": "not only saving paper → (also) sharing the hard days；首句 book sharing 呼应。",
             "trap": "A 项 hiding 与“把困难写下来交流”的做法相反。",
@@ -5530,7 +5530,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "形容词辨析 · 首尾对照（ordinary）",
-          "analysis": "**① 语境**：结尾段：现在路过书角，我不再把这些书看作什么样的书，而是看到“hands passing light from one reader to another”（一双双把光亮从一位读者传给另一位读者的手）。\n**② 空格要求**：空格是形容词，修饰 books；no longer（不再）表明看法变了：开头作者认为旧书“only old pages with names and marks”，现在书不再只是平常的东西，而是传递温暖的载体。\n**③ 逐项辨析**：A. ordinary 普通的——“不再只看到普通的书”，与开头的轻视呼应，与后句的升华形成对比；B. popular 受欢迎的——书角越来越受欢迎，说“不再看到受欢迎的书”与事实矛盾；C. difficult 难的——书的难易与文意无关；D. empty 空的——书本来就有内容，谈不上“空的书”，作者要写的是看法的变化，而不是书里有没有字。只有 A 符合。\n**④ 代入验证**：Now when I pass the corner, I no longer see ordinary books.（现在当我经过书角时，我看到的不再是普通的书。）\n**结论**：填 ordinary，与开头的“只是旧纸页”首尾对照。官方答案：A。",
+          "analysis": "**① 语境**：结尾段：现在路过书角，我不再把这些书看作什么样的书，而是看到“hands passing light from one reader to another”（一双双把光亮从一位读者传给另一位读者的手）。\n**② 空格要求**：空格是形容词，修饰 books；no longer（不再）表明看法变了：开头作者认为旧书“only old pages with names and marks”，现在书不再只是平常的东西，而是传递温暖的载体。\n**③ 逐项辨析**：A. ordinary 普通的——“不再只看到普通的书”，与开头的轻视呼应，与后句的升华形成对比；B. popular 受欢迎的——书角越来越受欢迎，说“不再看到受欢迎的书”与事实矛盾；C. difficult 难的——书的难易与文意无关；D. empty 空的——书本来就有内容，谈不上“空的书”，作者要写的是看法的变化，而不是书里有没有字。只有 A 符合。\n**④ 代入验证**：Now when I pass the corner, I no longer see ordinary books.（现在当我经过书角时，我看到的不再是普通的书。）\n**结论**：填 ordinary，与开头的“只是旧书页”首尾对照。官方答案：A。",
           "handout": {
             "core": "no longer + 首尾对照：开头 only old pages → 结尾不再是 ordinary books，而是传递光亮的手。",
             "trap": "D 项 empty 字面上与“有留言”相对，但书本身从来不是空的，作者表达的是看法的转变。",
@@ -5552,7 +5552,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "完形填空《二手书角的留言接力》· 记叙文情感线与复现讲义",
         "corePoints": [
-          "故事线：学校设立二手书角（51）→ 起初怀疑，觉得旧书只是旧纸（52、53）→ 借书时发现鼓励留言（54、55、56）→ 写下自己的经历，以为没人会看，却收到回复（57、58、59）→ 自己再写留言传下去（60、61）→ 越来越多的回复，书变得温暖（62、63、64）→ 不再把它们看作普通的书（65）。",
+          "故事线：学校设立二手书角（51）→ 起初怀疑，觉得旧书只是旧书页（52、53）→ 借书时发现鼓励留言（54、55、56）→ 写下自己的经历，以为没人会看，却收到回复（57、58、59）→ 自己再写留言传下去（60、61）→ 更多的回复，书变得温暖（62、63、64）→ 不再把它们看作普通的书（65）。",
           "原词复现：the corner 在后文出现三次（51）；old books / a box of old paper（53）；I wrote on the same page → I wrote another note（60）；book sharing → sharing the hard days（64）。",
           "情感线“先抑后扬”：开头 doubted、only old pages（轻视）↔ 结尾 no longer see ordinary books、passing light（升华），首尾对照是解 52、53、65 的关键。",
           "逻辑关系：I thought no one would read it（预想）+ But someone had written（事实）→ 57 与 58 要连起来判断，预想与事实相反用 But。",
@@ -5716,7 +5716,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To me, old books were only [[53|old]] pages with names and marks.",
-          "zh": "在我看来，旧书不过是一页页写着名字、留着记号的旧纸罢了。",
+          "zh": "在我看来，旧书不过是一些写着名字、留着记号的旧书页罢了。",
           "words": [
             {
               "w": "to me",
@@ -5815,7 +5815,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The words seemed to [[56|open]] a small door.",
-          "zh": "这些话仿佛为我打开了一扇小门。",
+          "zh": "这些话仿佛打开了一扇小门。",
           "words": [
             {
               "w": "seem to do sth.",
@@ -6009,7 +6009,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "More books returned with a [[62|reply]] on the first page.",
-          "zh": "越来越多的书回到书角时，第一页上都多了一条回复。",
+          "zh": "更多的书回到书角时，第一页上都多了一条回复。",
           "words": [
             {
               "w": "return",
@@ -6086,7 +6086,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "We were [[64|sharing]] the hard days behind the pages.",
-          "zh": "我们还在分担书页背后那些艰难的日子。",
+          "zh": "我们是在分担书页背后那些艰难的日子。",
           "words": [
             {
               "w": "share",
@@ -6189,7 +6189,8 @@ window.JINAN_PAPERS.push({
               "learner n. 学习者",
               "make v. 使成为；造就"
             ]
-          }
+          },
+          "stemZh": "第 66 空：许多关于语言学习的研究都在问这样一个问题：是什么造就了______优秀的学习者？"
         },
         {
           "id": "67",
@@ -6209,7 +6210,8 @@ window.JINAN_PAPERS.push({
               "advice n. 建议（不可数）",
               "suggest v. 建议"
             ]
-          }
+          },
+          "stemZh": "第 67 空：下面是研究中得出的一些最有用的______ (suggest)。"
         },
         {
           "id": "68",
@@ -6228,7 +6230,8 @@ window.JINAN_PAPERS.push({
               "be afraid of doing sth. 害怕做某事",
               "make mistakes 犯错"
             ]
-          }
+          },
+          "stemZh": "第 68 空：不要害怕______ (make) 错。"
         },
         {
           "id": "69",
@@ -6247,7 +6250,8 @@ window.JINAN_PAPERS.push({
               "communicate with 与……交流",
               "use sth. to do sth. 用某物做某事"
             ]
-          }
+          },
+          "stemZh": "第 69 空：人们用语言和他人______ (communicate)。"
         },
         {
           "id": "70",
@@ -6269,7 +6273,8 @@ window.JINAN_PAPERS.push({
               "go over 复习",
               "make notes 做笔记"
             ]
-          }
+          },
+          "stemZh": "第 70 空：做作业______先看看你的笔记。"
         },
         {
           "id": "71",
@@ -6289,7 +6294,8 @@ window.JINAN_PAPERS.push({
               "check v. 查看；核对",
               "meaning n. 意思"
             ]
-          }
+          },
+          "stemZh": "第 71 空：优秀的语言学习者经常用______ (dictionary) 查自己不认识的单词的意思。"
         },
         {
           "id": "72",
@@ -6309,7 +6315,8 @@ window.JINAN_PAPERS.push({
               "phrase n. 短语",
               "think of 想到"
             ]
-          }
+          },
+          "stemZh": "第 72 空：当你购物或走在街上时，想一想______ (use) 单词和短语。"
         },
         {
           "id": "73",
@@ -6329,7 +6336,8 @@ window.JINAN_PAPERS.push({
               "pronounce v. 发音",
               "practice v. 练习"
             ]
-          }
+          },
+          "stemZh": "第 73 空：有时在家里，可以说一说新单词来练习______ (pronounce)。"
         },
         {
           "id": "74",
@@ -6348,7 +6356,8 @@ window.JINAN_PAPERS.push({
               "themselves pron. 他们自己",
               "imagine sb. doing sth. 想象某人做某事"
             ]
-          }
+          },
+          "stemZh": "第 74 空：许多优秀的语言学习者能在脑海中“看到”“听到”______ (them) 用这门语言说话。"
         },
         {
           "id": "75",
@@ -6367,7 +6376,8 @@ window.JINAN_PAPERS.push({
               "It's never too late to do sth. 做某事永远不嫌晚",
               "become v. 成为"
             ]
-          }
+          },
+          "stemZh": "第 75 空：______ (become) 一名优秀的语言学习者，永远都不嫌晚。"
         }
       ],
       "handout": {
@@ -6976,7 +6986,8 @@ window.JINAN_PAPERS.push({
               "do experiments 做实验",
               "by doing sth. 通过做某事"
             ]
-          }
+          },
+          "stemZh": "A：你是怎样学习物理的？\nB：______。"
         },
         {
           "id": "77",
@@ -7005,7 +7016,8 @@ window.JINAN_PAPERS.push({
               "timeline n. 时间轴",
               "make timelines 制作时间轴"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：通过制作时间轴。"
         },
         {
           "id": "78",
@@ -7040,7 +7052,8 @@ window.JINAN_PAPERS.push({
               "improve speaking 提高口语",
               "the best way to do sth. 做某事的最好方法"
             ]
-          }
+          },
+          "stemZh": "A：提高口语的最好方法是什么？\nB：______。"
         },
         {
           "id": "79",
@@ -7077,7 +7090,8 @@ window.JINAN_PAPERS.push({
               "take notes 记笔记",
               "practice v. 练习"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：不，我不这样做。我通常大声朗读来练习英语。"
         },
         {
           "id": "80",
@@ -7111,7 +7125,8 @@ window.JINAN_PAPERS.push({
               "find sth. difficult 觉得某事难",
               "find it difficult to do sth. 觉得做某事难"
             ]
-          }
+          },
+          "stemZh": "A：你觉得学英语难在什么地方？\nB：______。"
         }
       ],
       "handout": {

@@ -11,7 +11,10 @@ window.JINAN_PAPERS.push({
   "subject": "英语",
   "year": "2026",
   "district": "高新区/章丘区",
-  "districts": ["高新区", "章丘区"],
+  "districts": [
+    "高新区",
+    "章丘区"
+  ],
   "sourceOrg": "济南市高新区·章丘区教研室（同卷）",
   "totalScore": 150,
   "duration": 120,
@@ -20,7 +23,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "I. 听力测试（1–20 题 · 官方答案 + 听前预测技巧）",
+      "title": "I. 听力测试（1–20 题）",
       "type": "mcq",
       "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听句子；6–15 题听对话回答问题；16–20 题听短文回答问题。本站暂未附录音及听力原文。",
       "questions": [
@@ -1401,7 +1404,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"I felt like a complete failure,\" Stella said.",
-          "zh": "“我觉得自己彻底失败了，”Stella 说。",
+          "zh": "“我觉得自己是个彻底的失败者，”Stella 说。",
           "words": [
             {
               "w": "feel like",
@@ -1466,7 +1469,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For two weeks, Stella stayed in her room, refusing to talk to anyone.",
-          "zh": "整整两个星期，Stella 一直待在自己的房间里，不肯和任何人说话。",
+          "zh": "两个星期里，Stella 一直待在自己的房间里，不肯和任何人说话。",
           "words": [
             {
               "w": "refuse to do sth.",
@@ -1485,7 +1488,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Her mother tried to comfort her, but Stella pushed her away.",
-          "zh": "妈妈试着安慰她，可 Stella 把妈妈推开了。",
+          "zh": "妈妈试着安慰她，可 Stella 把妈妈推开了（不肯接受安慰）。",
           "words": [
             {
               "w": "comfort",
@@ -1495,7 +1498,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "push away",
               "pos": "phr.",
-              "zh": "推开"
+              "zh": "推开；拒绝（别人的关心）"
             }
           ],
           "grammar": [
@@ -1852,7 +1855,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 人物情感",
-          "analysis": "**① 读题**：细节题，问 Stella 收到考试成绩后的感受 → 找“收到成绩”时的心情描写，在文章开头。\n**② 定位**：第一段第 1 句：“When 16-year-old Stella received her exam results last summer, she was heartbroken.”（去年夏天 Stella 收到考试成绩时伤心欲绝）；第二段第 1 句她说：“I felt like a complete failure”（我觉得自己彻底失败了）。\n**③ 推理**：原文 heartbroken = 选项 heartbroken；原文 felt like a complete failure = 选项 like a failure。两处原文合起来正好是 B 项“She felt heartbroken and like a failure.”。\n**④ 排除**：A 项“为自己的努力感到骄傲”与 heartbroken 相反；C 项“决定转学”属于无中生有，原文只说“I didn't want to show my face at school.”（不想在学校露面），并没有转学；D 项“和朋友庆祝”与原文相反，第三段说她两周待在房间里，不和任何人说话。\n**结论**：她伤心欲绝、觉得自己很失败。官方答案：B。",
+          "analysis": "**① 读题**：细节题，问 Stella 收到考试成绩后的感受 → 找“收到成绩”时的心情描写，在文章开头。\n**② 定位**：第一段第 1 句：“When 16-year-old Stella received her exam results last summer, she was heartbroken.”（去年夏天 Stella 收到考试成绩时伤心欲绝）；第二段第 1 句她说：“I felt like a complete failure”（我觉得自己是个彻底的失败者）。\n**③ 推理**：原文 heartbroken = 选项 heartbroken；原文 felt like a complete failure = 选项 like a failure。两处原文合起来正好是 B 项“She felt heartbroken and like a failure.”。\n**④ 排除**：A 项“为自己的努力感到骄傲”与 heartbroken 相反；C 项“决定转学”属于无中生有，原文只说“I didn't want to show my face at school.”（不想在学校露面），并没有转学；D 项“和朋友庆祝”与原文相反，第三段说她两周待在房间里，不和任何人说话。\n**结论**：她伤心欲绝、觉得自己很失败。官方答案：B。",
           "handout": {
             "core": "heartbroken + felt like a complete failure 两处原文直接对应 B 项。",
             "trap": "C 项把“不想在学校露面”偷换成“决定转学”。",
@@ -1974,7 +1977,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 态度变化",
-          "analysis": "**① 读题**：推理题，问 Stella 对失败的态度“从什么变成了什么” → 对比文章开头和结尾她的状态。\n**② 定位**：开头：“she was heartbroken”“I felt like a complete failure”（伤心欲绝，觉得自己彻底失败）；结尾：“she had gained something she didn't have before: resilience (韧性)”以及她说的“I'm not afraid to fail anymore ... I know I can get back up.”（我再也不怕失败了……我知道我能重新站起来）。\n**③ 推理**：开头 heartbroken / a complete failure → 失望、沮丧（disappointment）；结尾 resilience / not afraid to fail anymore / get back up → 坚韧、能从失败中站起来（resilience）。前后连起来就是“从失望到坚韧”，选 D。\n**④ 排除**：A 项“从害怕到躲藏”——躲在房间里只是中间的低谷阶段，结尾她并没有躲藏；B 项“从接受到愤怒”方向错误，她生自己的气（angry at herself）是在开头，最后并不愤怒；C 项“从骄傲到自我怀疑”与故事的发展方向正好相反。\n**结论**：从失望到坚韧。官方答案：D。",
+          "analysis": "**① 读题**：推理题，问 Stella 对失败的态度“从什么变成了什么” → 对比文章开头和结尾她的状态。\n**② 定位**：开头：“she was heartbroken”“I felt like a complete failure”（伤心欲绝，觉得自己是个彻底的失败者）；结尾：“she had gained something she didn't have before: resilience (韧性)”以及她说的“I'm not afraid to fail anymore ... I know I can get back up.”（我再也不怕失败了……我知道我能重新站起来）。\n**③ 推理**：开头 heartbroken / a complete failure → 失望、沮丧（disappointment）；结尾 resilience / not afraid to fail anymore / get back up → 坚韧、能从失败中站起来（resilience）。前后连起来就是“从失望到坚韧”，选 D。\n**④ 排除**：A 项“从害怕到躲藏”——躲在房间里只是中间的低谷阶段，结尾她并没有躲藏；B 项“从接受到愤怒”方向错误，她生自己的气（angry at herself）是在开头，最后并不愤怒；C 项“从骄傲到自我怀疑”与故事的发展方向正好相反。\n**结论**：从失望到坚韧。官方答案：D。",
           "handout": {
             "core": "态度变化题看首尾：开头 heartbroken（失望）→ 结尾 resilience（韧性）。",
             "trap": "A 项 hiding（躲在房间里）只是中间阶段，不是最终态度。",
@@ -2075,7 +2078,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When we talk, we expect others to listen carefully.",
-          "zh": "我们说话的时候，总希望别人认真听。",
+          "zh": "我们说话的时候，期望别人认真听。",
           "words": [
             {
               "w": "expect sb. to do sth.",
@@ -3646,7 +3649,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "当有人走路时鞋上拖着卫生纸，中国人会怎么做？",
           "optionsZh": {
             "A": "悄悄地嘲笑他。",
-            "B": "让他注意到这个问题。",
+            "B": "让他自己注意到这个问题。",
             "C": "立刻告诉他实情。",
             "D": "当众帮他把纸取下来。"
           }
@@ -4493,12 +4496,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: Hi, Tengfei! I haven't seen you for a few days. [[46|Where have you been recently?]]",
-          "zh": "A：嗨，Tengfei！我好几天没见到你了。你最近去哪儿了？",
+          "zh": "A：嗨，Tengfei！我有几天没见到你了。你最近去哪儿了？",
           "words": [
             {
               "w": "for a few days",
               "pos": "phr.",
-              "zh": "好几天"
+              "zh": "（持续）几天"
             },
             {
               "w": "recently",
@@ -4510,7 +4513,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "现在完成时·否定 + for",
               "part": "I haven't seen you for a few days",
-              "note": "现在完成时 have/has + 过去分词，表示从过去持续到现在的情况。see 是非延续性动词，但在否定句中可以和“for + 一段时间”连用：好几天“一直没见到”。"
+              "note": "现在完成时 have/has + 过去分词，表示从过去持续到现在的情况。see 是非延续性动词，但在否定句中可以和“for + 一段时间”连用：几天来“一直没见到”。"
             },
             {
               "g": "现在完成时·have been",
@@ -4816,7 +4819,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 答语反推问句（Where have you been?）",
-          "analysis": "**① 空格位置**：A 的第一句话末尾，是一个“问句”，B 的下一句就是对它的回答。\n**② 线索**：空前句“I haven't seen you for a few days.”（我好几天没见到你了）；空后 B 的回答“I've been volunteering at the Shandong Museum.”（我一直在山东博物馆做志愿者）——回答的是“最近在哪儿、在做什么”，用的是现在完成进行时。\n**③ 代入验证**：放入 B 项：“我好几天没见到你了。你最近去哪儿了？”——“我一直在山东博物馆做志愿者。”问地点答地点，Where have you been 与 I've been 的时态也一致。\n**④ 排除**：A 项问“你怎么去博物馆”，应回答交通方式；C 项问“周末做什么”，与“好几天没见”不对应；D 项问“以前参观过博物馆吗”，是一般疑问句，答语没有用 Yes / No 回答。\n**结论**：选 B。官方答案：B。",
+          "analysis": "**① 空格位置**：A 的第一句话末尾，是一个“问句”，B 的下一句就是对它的回答。\n**② 线索**：空前句“I haven't seen you for a few days.”（我有几天没见到你了）；空后 B 的回答“I've been volunteering at the Shandong Museum.”（我一直在山东博物馆做志愿者）——回答的是“最近在哪儿、在做什么”，用的是现在完成进行时。\n**③ 代入验证**：放入 B 项：“我有几天没见到你了。你最近去哪儿了？”——“我一直在山东博物馆做志愿者。”问地点答地点，Where have you been 与 I've been 的时态也一致。\n**④ 排除**：A 项问“你怎么去博物馆”，应回答交通方式；C 项问“周末做什么”，与“有几天没见”不对应；D 项问“以前参观过博物馆吗”，是一般疑问句，答语没有用 Yes / No 回答。\n**结论**：选 B。官方答案：B。",
           "handout": {
             "core": "答语说“我一直在某地做某事”→ 问句问“最近去哪儿了”。",
             "trap": "D 项含 museums，与答语中的 Museum 重复，但问的是“以前是否参观过”，答语并没有用 Yes / No 回答。",
@@ -4868,7 +4871,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "它非常令人惊叹。",
+            "A": "那里非常令人惊叹。",
             "B": "那真的很无聊。",
             "C": "它看起来相当小。",
             "D": "我并不怎么喜欢它。"
@@ -5086,7 +5089,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One winter, the weather was quite cold.",
-          "zh": "有一年冬天，天气非常寒冷。"
+          "zh": "有一年冬天，天气相当寒冷。"
         },
         {
           "para": 2,
@@ -5287,7 +5290,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The common people must be suffering [[55|from]] much colder weather.\"",
-          "zh": "普通百姓一定在遭受更加寒冷的天气之苦。”",
+          "zh": "普通百姓一定在遭受比这冷得多的天气之苦。”",
           "words": [
             {
               "w": "common people",
@@ -5510,7 +5513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When we were in the most difficult time and needed help [[61|badly]], he gave us hope.",
-          "zh": "在我们最困难、最急需帮助的时候，他给了我们希望。",
+          "zh": "在我们最困难、急需帮助的时候，他给了我们希望。",
           "words": [
             {
               "w": "need sth. badly",
@@ -5597,7 +5600,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "People use it to describe the [[62|behavior]] of giving support to others in time when they are in terrible trouble and need help the most, just like [[63|sending]] firewood on cold snowy winter days.",
-          "zh": "人们用它来形容在别人身陷困境、最需要帮助的时候及时给予支持的行为，就像在寒冷的冬日雪天里给人送去柴火一样。",
+          "zh": "人们用它来形容在别人陷入严重困境、最需要帮助的时候及时给予支持的行为，就像在寒冷的冬日雪天里给人送去柴火一样。",
           "words": [
             {
               "w": "describe",
@@ -5884,7 +5887,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "介词 · suffer from 遭受",
-          "analysis": "**① 语境**：国王想：我在温暖的宫殿里都觉得冷，普通百姓一定在遭受更加寒冷的天气。\n**② 空格要求**：空格是介词，与动词 suffer 搭配，表示“遭受、受……之苦”。\n**③ 逐项辨析**：A. by 被、通过；B. through 穿过、经过——常与 go / get 搭配表示“度过”（如下一句的 get through）；C. in 在……里；D. from——suffer from 是固定搭配，意为“遭受；受……之苦”。只有 D 符合。\n**④ 代入验证**：普通百姓一定在遭受更加寒冷的天气之苦。\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：国王想：我在温暖的宫殿里都觉得冷，普通百姓一定在遭受比这冷得多的天气。\n**② 空格要求**：空格是介词，与动词 suffer 搭配，表示“遭受、受……之苦”。\n**③ 逐项辨析**：A. by 被、通过；B. through 穿过、经过——常与 go / get 搭配表示“度过”（如下一句的 get through）；C. in 在……里；D. from——suffer from 是固定搭配，意为“遭受；受……之苦”。只有 D 符合。\n**④ 代入验证**：普通百姓一定在遭受比这冷得多的天气之苦。\n**结论**：官方答案：D。",
           "handout": {
             "core": "suffer from 遭受；受……之苦。",
             "trap": "下一句有 get through（度过），不要因此误选 through。",
@@ -5894,7 +5897,7 @@ window.JINAN_PAPERS.push({
               "get through 度过"
             ]
           },
-          "stemZh": "第 55 空：普通百姓一定正受着______更加寒冷的天气之苦。",
+          "stemZh": "第 55 空：普通百姓一定正受着______比这冷得多的天气之苦。",
           "optionsZh": {
             "A": "被；通过；在……旁边",
             "B": "穿过；通过",
@@ -6137,7 +6140,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "副词辨析 · need ... badly 急需",
-          "analysis": "**① 语境**：百姓说，在我们最困难的时候，国王给了我们希望。\n**② 空格要求**：空格是副词，修饰 needed help，要表示需要的“迫切程度”，与前面的 the most difficult time（最困难的时候）呼应。\n**③ 逐项辨析**：A. warmly 热情地——不能修饰 need；B. recently 最近——与 the most difficult time 的语境不搭；C. badly——与 need / want 连用时意为“非常、迫切地”，need help badly 急需帮助，正确；D. unfortunately 不幸地——一般修饰整个句子，不能表示需要的程度。只有 C 符合。\n**④ 代入验证**：在我们最困难、最急需帮助的时候，他给了我们希望。\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：百姓说，在我们最困难的时候，国王给了我们希望。\n**② 空格要求**：空格是副词，修饰 needed help，要表示需要的“迫切程度”，与前面的 the most difficult time（最困难的时候）呼应。\n**③ 逐项辨析**：A. warmly 热情地——不能修饰 need；B. recently 最近——与 the most difficult time 的语境不搭；C. badly——与 need / want 连用时意为“非常、迫切地”，need help badly 急需帮助，正确；D. unfortunately 不幸地——一般修饰整个句子，不能表示需要的程度。只有 C 符合。\n**④ 代入验证**：在我们最困难、急需帮助的时候，他给了我们希望。\n**结论**：官方答案：C。",
           "handout": {
             "core": "need sth. badly 急需某物（badly 表程度）。",
             "trap": "badly 不只是“坏地”，与 need / want 连用时意为“非常、迫切地”。",
@@ -6179,7 +6182,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · behavior 行为",
-          "analysis": "**① 语境**：人们用“雪中送炭”来形容在别人最需要时及时给予支持的（某种东西）。\n**② 空格要求**：空格是名词，后面的 of giving support to others in time（及时给予他人支持）是对它的说明，所以它要能概括“一种做法”。\n**③ 逐项辨析**：A. curiosity 好奇心；B. behavior 行为、举止——giving support to others 是一种行为，正确；C. summary 总结、摘要；D. teamwork 团队合作——强调大家协作完成任务，而这里是一方帮助另一方。只有 B 符合。\n**④ 代入验证**：人们用它来形容在别人身陷困境、最需要帮助时及时给予支持的行为。\n**结论**：官方答案：B。",
+          "analysis": "**① 语境**：人们用“雪中送炭”来形容在别人最需要时及时给予支持的（某种东西）。\n**② 空格要求**：空格是名词，后面的 of giving support to others in time（及时给予他人支持）是对它的说明，所以它要能概括“一种做法”。\n**③ 逐项辨析**：A. curiosity 好奇心；B. behavior 行为、举止——giving support to others 是一种行为，正确；C. summary 总结、摘要；D. teamwork 团队合作——强调大家协作完成任务，而这里是一方帮助另一方。只有 B 符合。\n**④ 代入验证**：人们用它来形容在别人陷入严重困境、最需要帮助时及时给予支持的行为。\n**结论**：官方答案：B。",
           "handout": {
             "core": "giving support to others 是一种做法 → behavior 行为。",
             "trap": "teamwork 强调团队协作，而这里是一方帮助另一方。",
@@ -6517,7 +6520,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, as soon as she tries the Chinese-style dish, she feels like she is eating a new type of vegetable.",
-          "zh": "然而，她一尝到中式做法的菜，就感觉自己像是在吃一种全新的蔬菜。",
+          "zh": "然而，她一尝到中式做法的菜，就感觉自己像是在吃一种新的蔬菜。",
           "words": [
             {
               "w": "as soon as",
@@ -6546,7 +6549,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Viola thinks her Chinese neighbor cooks the [[69|best]] dishes in the world.",
-          "zh": "Viola 认为她的中国邻居做的菜是世界上最好吃的。",
+          "zh": "Viola 认为她的中国邻居做的菜是世界上最好的。",
           "words": [
             {
               "w": "neighbor",
@@ -6597,7 +6600,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So far, she has learnt how [[70|to make]] some special dishes from her.",
-          "zh": "到目前为止，她已经跟这位邻居学会了做几道特色菜。",
+          "zh": "到目前为止，她已经跟这位邻居学会了如何做几道特色菜。",
           "words": [
             {
               "w": "so far",
@@ -6760,7 +6763,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"And I can forget about the world's problems for a short time.\"",
-          "zh": "“而且我可以暂时忘掉世上的烦恼。”",
+          "zh": "“而且我可以暂时忘掉世上的种种问题。”",
           "words": [
             {
               "w": "forget about",
@@ -6861,7 +6864,8 @@ window.JINAN_PAPERS.push({
               "in one's forties 在某人四十多岁时",
               "forty num. 四十"
             ]
-          }
+          },
+          "stemZh": "第 66 空：Viola Wilson 是一位美国女士，她 ______ (forty) 时和家人一起搬到了济南。"
         },
         {
           "id": "67",
@@ -6882,7 +6886,8 @@ window.JINAN_PAPERS.push({
               "be new to sb. 对某人来说是陌生的",
               "the way 方式"
             ]
-          }
+          },
+          "stemZh": "第 67 空：中国的很多蔬菜对 Viola 来说并不陌生，______ 它们的烹饪方式大不相同。"
         },
         {
           "id": "68",
@@ -6902,7 +6907,8 @@ window.JINAN_PAPERS.push({
               "before adv. 以前",
               "tomato n. 西红柿"
             ]
-          }
+          },
+          "stemZh": "第 68 空：例如，Viola 以前就 ______ (eat) 西红柿。"
         },
         {
           "id": "69",
@@ -6913,7 +6919,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "形容词 · 最高级（the + 最高级 + in the world）",
-          "analysis": "**① 句子结构**：Viola thinks 后接宾语从句 her Chinese neighbor cooks the ______ dishes in the world，空格修饰名词 dishes，作定语。\n**② 判断形式**：空前有定冠词 the，空后有表示范围的 in the world（在世界上），是三者及以上的比较，用形容词最高级。\n**③ 得出答案**：good 是不规则变化：good-better-best → best。\n**④ 代入验证**：Viola 认为她的中国邻居做的菜是世界上最好吃的。\n**结论**：官方答案：best。",
+          "analysis": "**① 句子结构**：Viola thinks 后接宾语从句 her Chinese neighbor cooks the ______ dishes in the world，空格修饰名词 dishes，作定语。\n**② 判断形式**：空前有定冠词 the，空后有表示范围的 in the world（在世界上），是三者及以上的比较，用形容词最高级。\n**③ 得出答案**：good 是不规则变化：good-better-best → best。\n**④ 代入验证**：Viola 认为她的中国邻居做的菜是世界上最好的。\n**结论**：官方答案：best。",
           "handout": {
             "core": "the + ____ + in the world → 最高级。",
             "trap": "good 是不规则变化：good-better-best，不能写成 goodest。",
@@ -6922,7 +6928,8 @@ window.JINAN_PAPERS.push({
               "neighbor n. 邻居",
               "dish n. 菜肴"
             ]
-          }
+          },
+          "stemZh": "第 69 空：Viola 认为她的中国邻居做的菜是世界上 ______ (good) 的。"
         },
         {
           "id": "70",
@@ -6933,7 +6940,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · 疑问词 + 不定式",
-          "analysis": "**① 句子结构**：主干是 she has learnt ... from her（她已经向她学会了……），how ______ some special dishes 作 learnt 的宾语。\n**② 判断形式**：how 后面没有主语，不是宾语从句，而是“疑问词 + 动词不定式”结构（how to do sth. 如何做某事），可以作宾语。\n**③ 得出答案**：make → to make。\n**④ 代入验证**：到目前为止，她已经跟这位邻居学会了做几道特色菜。\n**结论**：官方答案：to make。",
+          "analysis": "**① 句子结构**：主干是 she has learnt ... from her（她已经向她学会了……），how ______ some special dishes 作 learnt 的宾语。\n**② 判断形式**：how 后面没有主语，不是宾语从句，而是“疑问词 + 动词不定式”结构（how to do sth. 如何做某事），可以作宾语。\n**③ 得出答案**：make → to make。\n**④ 代入验证**：到目前为止，她已经跟这位邻居学会了如何做几道特色菜。\n**结论**：官方答案：to make。",
           "handout": {
             "core": "how / what / where + to do（疑问词 + 不定式）。",
             "trap": "不能只写 make，也不能写 making。",
@@ -6942,7 +6949,8 @@ window.JINAN_PAPERS.push({
               "so far 到目前为止",
               "learn sth. from sb. 向某人学习某事"
             ]
-          }
+          },
+          "stemZh": "第 70 空：到目前为止，她已经跟这位邻居学会了如何 ______ (make) 几道特色菜。"
         },
         {
           "id": "71",
@@ -6962,7 +6970,8 @@ window.JINAN_PAPERS.push({
               "besides prep. 除……之外",
               "one of ……之一"
             ]
-          }
+          },
+          "stemZh": "第 71 空：除了烹饪，种菜也 ______ (be) 中国人 (72) ______ 空闲时最喜欢的活动之一。"
         },
         {
           "id": "72",
@@ -6981,7 +6990,8 @@ window.JINAN_PAPERS.push({
               "free time 空闲时间",
               "their pron. 他们的"
             ]
-          }
+          },
+          "stemZh": "第 72 空：除了烹饪，种菜也 (71) ______ 中国人 ______ (they) 空闲时最喜欢的活动之一。"
         },
         {
           "id": "73",
@@ -7001,7 +7011,8 @@ window.JINAN_PAPERS.push({
               "farmland n. 农田",
               "greenhouse n. 温室"
             ]
-          }
+          },
+          "stemZh": "第 73 空：他们 ______ 喜欢种菜，以至于在农田里和温室里都种上了蔬菜。"
         },
         {
           "id": "74",
@@ -7020,7 +7031,8 @@ window.JINAN_PAPERS.push({
               "seriously adv. 认真地",
               "reporter n. 记者"
             ]
-          }
+          },
+          "stemZh": "第 74 空：“在农场干活的时候，我就沉浸在自己的小天地里，”Viola ______ (serious) 对记者说。"
         },
         {
           "id": "75",
@@ -7040,7 +7052,8 @@ window.JINAN_PAPERS.push({
               "plan to do 计划做某事",
               "experience v. 经历"
             ]
-          }
+          },
+          "stemZh": "第 75 空：Viola 打算通过制作 ______ (video)，把她在中国的经历讲给朋友们听（原文 his 应为 her）。"
         }
       ],
       "handout": {
@@ -7074,7 +7087,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "VII. 书面表达 · 第一节 情境运用（5 幅原卷插图）",
+      "title": "VII. 书面表达 · 第一节 情境运用（看图写句子）",
       "type": "fill",
       "subtitle": "共5小题，每小题2分，满分10分。请根据所给语句和图片信息，用完整句子完成情境交际。",
       "questions": [
@@ -7112,7 +7125,8 @@ window.JINAN_PAPERS.push({
               "a bunch of flowers 一束花",
               "visit a friend 拜访朋友"
             ]
-          }
+          },
+          "stemZh": "— 我去拜访朋友时应该带什么？\n— ______。"
         },
         {
           "id": "77",
@@ -7153,7 +7167,8 @@ window.JINAN_PAPERS.push({
               "rubbish n. 垃圾",
               "volunteer n. 志愿者"
             ]
-          }
+          },
+          "stemZh": "— 作为一名志愿者，你能做什么？\n— ______。"
         },
         {
           "id": "78",
@@ -7182,7 +7197,8 @@ window.JINAN_PAPERS.push({
               "yet adv. （疑问句）已经；（否定句）还",
               "borrow ... from ... 从……借……"
             ]
-          }
+          },
+          "stemZh": "— ______？\n— 没有，但他已经从图书馆把它借来了。"
         },
         {
           "id": "79",
@@ -7216,7 +7232,8 @@ window.JINAN_PAPERS.push({
               "greet v. 问候；打招呼",
               "each other 互相"
             ]
-          }
+          },
+          "stemZh": "— 在美国，人们怎样互相打招呼？\n— ______。"
         },
         {
           "id": "80",
@@ -7246,7 +7263,8 @@ window.JINAN_PAPERS.push({
               "work as 担任；做……工作",
               "for three years 三年了"
             ]
-          }
+          },
+          "stemZh": "— ______？\n— 三年了。"
         }
       ],
       "handout": {
@@ -7407,7 +7425,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第三段：谈看法——观点 + 原因",
-            "detail": "用 In my opinion 引出自己的看法，先给观点：volunteering is meaningful。volunteering 是动名词作主语，指“做志愿者这件事”，不能写成 Volunteer is …（volunteer 是“志愿者”这个人）。再用 not only … but also … 说原因：It not only helps others but also helps us grow.（帮助别人，也让自己成长）。两个谓语 helps 都是第三人称单数，结构前后对称；help sb. do sth. 中 grow 用原形。",
+            "detail": "用 In my opinion 引出自己的看法，先给观点：volunteering is meaningful。volunteering 是动名词作主语，指“做志愿者这件事”，不能写成 Volunteer is …（volunteer 是“志愿者”这个人）。再用 not only … but also … 说原因：It not only helps others but also helps us grow.（不仅能帮助别人，还能帮助我们成长）。两个谓语 helps 都是第三人称单数，结构前后对称；help sb. do sth. 中 grow 用原形。",
             "write": [
               "In my opinion, volunteering is meaningful.",
               "It not only helps others but also helps us grow."
@@ -7607,7 +7625,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "不仅……而且……",
             "inEssay": "not only helps others but also helps us grow",
-            "inEssayZh": "不仅能帮助别人，还能让我们自己成长"
+            "inEssayZh": "不仅能帮助别人，还能帮助我们成长"
           },
           {
             "w": "hope to do sth.",
@@ -7627,7 +7645,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I'm writing to apply to be a one-day volunteer at your library this summer.",
-            "zh": "我写信是想申请今年暑假到贵馆当一名“一日志愿者”。",
+            "zh": "我写信是想申请今年夏天到贵馆当一名“一日志愿者”。",
             "pattern": "I'm writing to apply to be / for …",
             "note": "应聘信、申请信的标准开头，第二句就点明目的。迁移：I'm writing to apply for the job of a tour guide."
           },
@@ -7645,7 +7663,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "It not only helps others but also helps us grow.",
-            "zh": "它不仅能帮助别人，还能让我们自己成长。",
+            "zh": "它不仅能帮助别人，还能帮助我们成长。",
             "pattern": "It not only does A but also does B.",
             "note": "not only … but also … 连接两个并列的谓语，形式要对称。迁移：Reading not only opens our eyes but also makes us happy."
           }
@@ -7692,7 +7710,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'm writing to apply to be a one-day volunteer at your library this summer.",
-          "zh": "我写信是想申请今年暑假到贵馆当一名“一日志愿者”。",
+          "zh": "我写信是想申请今年夏天到贵馆当一名“一日志愿者”。",
           "words": [
             {
               "w": "apply to do sth.",
@@ -7809,7 +7827,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The Monkey King in it is brave and clever, so kids will love him.",
-          "zh": "书中的美猴王勇敢又聪明，孩子们一定会喜欢他。",
+          "zh": "书中的美猴王勇敢又聪明，所以孩子们会喜爱他。",
           "words": [
             {
               "w": "the Monkey King",
@@ -7906,7 +7924,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It not only helps others but also helps us grow.",
-          "zh": "它不仅能帮助别人，还能让我们自己成长。",
+          "zh": "它不仅能帮助别人，还能帮助我们成长。",
           "words": [
             {
               "w": "not only ... but also ...",

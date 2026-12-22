@@ -64,7 +64,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 数条目（几条建议）",
-          "analysis": "**① 读题**：细节理解（数数）题。问文中一共提到几条建议 → 找文中逐条列出的方法，一条一条数。\n**② 定位**：第 1 段末句：“Here is some advice.”（下面是一些建议。）之后第 2～6 段都以圆点（•）开头，每段第一句就是一条建议；第 7 段“All of the suggestions are helpful.”（所有这些建议都很有帮助。）是总结。\n**③ 推理**：逐条数：① Try to use new information immediately.（马上使用新信息）② Break a big number into smaller parts.（把大数字拆成小段）③ Write out what you need to remember over and over again.（把要记的内容反复写下来）④ Always review information.（经常复习）⑤ Discuss with a friend.（和朋友讨论）→ 一共 5 条 = C 项 Five。\n**④ 排除**：A One、B Three 数少了；D Six 是把第 1 段的引言或第 7 段的总结也当成了一条建议，但这两段并没有提出具体方法；每条建议后面 For example 引出的只是例子，也不能单独计数。\n**结论**：文中一共提到五条建议。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（数数）题。问文中一共提到几条建议 → 找文中逐条列出的方法，一条一条数。\n**② 定位**：第 1 段末句：“Here is some advice.”（下面是一些建议。）之后第 2～6 段都以圆点（•）开头，每段第一句就是一条建议；第 7 段“All of the suggestions are helpful.”（所有这些建议都很有帮助。）是总结。\n**③ 推理**：逐条数：① Try to use new information immediately.（马上使用新信息）② Break a big number into smaller parts.（把大数字拆成小段）③ Write out what you need to remember over and over again.（把要记的内容反复写下来）④ Always review information.（一直坚持复习）⑤ Discuss with a friend.（和朋友讨论）→ 一共 5 条 = C 项 Five。\n**④ 排除**：A One、B Three 数少了；D Six 是把第 1 段的引言或第 7 段的总结也当成了一条建议，但这两段并没有提出具体方法；每条建议后面 For example 引出的只是例子，也不能单独计数。\n**结论**：文中一共提到五条建议。官方答案：C。",
           "handout": {
             "core": "只数圆点后的“方法句”：use new information / break a big number / write out / review / discuss，共 5 条。",
             "trap": "引言段（Here is some advice）、总结段和 For example 举例都不是单独的建议，别多数成 Six。",
@@ -545,7 +545,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "• Always review information.",
-          "zh": "要经常复习学过的信息。",
+          "zh": "要一直坚持复习学过的信息。",
           "words": [
             {
               "w": "review",
@@ -806,12 +806,12 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 情感态度（upset but ...）",
-          "analysis": "**① 读题**：推理判断（情感态度）题。问作者对家乡变化的感受 → 找第 3 段描写变化之后直接表达心情的句子，再结合末段的态度。\n**② 定位**：第 3 段：“Now my hometown has changed greatly. ... It is quite different from the hometown in the past. I feel a little upset, but when I recall my childhood days, I still feel happy and warm.”（如今家乡变化很大……和过去大不相同。我有点失落，但每当回想起童年，依然感到快乐和温暖。）末段：“Life keeps changing like this river ... The river reminds me to be thankful for the past but keep looking forward to the future.”（生活像这条河一样不断变化……要感恩过去，也要一直期待未来。）\n**③ 推理**：情感信息 1：a little upset（有点失落）→ 对应选项中的 upset；情感信息 2：作者认为生活本来就在不断变化（Life keeps changing），并且要 keep looking forward to the future（一直向前看）→ 他没有抗拒变化，而是坦然接受 → 两点合起来 = C 项 He is upset but accepts the changes（他有些失落，但接受了这些变化）。\n**④ 排除**：A He is angry about all the changes——原文只是 a little upset（有点失落），没有 angry（生气），程度过重；B He is happy with the new buildings——作者的快乐来自回忆童年（when I recall my childhood days），不是来自新楼，而且忽略了 upset；D He doesn't care about the changes——作者明确说自己 feel a little upset，说明他是在意的。\n**结论**：作者对家乡的变化有些失落，但能够接受。官方答案：C。",
+          "analysis": "**① 读题**：推理判断（情感态度）题。问作者对家乡变化的感受 → 找第 3 段描写变化之后直接表达心情的句子，再结合末段的态度。\n**② 定位**：第 3 段：“Now my hometown has changed greatly. ... It is quite different from the hometown in the past. I feel a little upset, but when I recall my childhood days, I still feel happy and warm.”（如今家乡变化很大……和过去大不相同。我有点难过，但每当回想起童年，依然感到快乐和温暖。）末段：“Life keeps changing like this river ... The river reminds me to be thankful for the past but keep looking forward to the future.”（生活像这条河一样不断变化……要感恩过去，但也要一直期待未来。）\n**③ 推理**：情感信息 1：a little upset（有点难过）→ 对应选项中的 upset；情感信息 2：作者认为生活本来就在不断变化（Life keeps changing），并且要 keep looking forward to the future（一直向前看）→ 他没有抗拒变化，而是坦然接受 → 两点合起来 = C 项 He is upset but accepts the changes（他感到难过，但接受了这些变化）。\n**④ 排除**：A He is angry about all the changes——原文只是 a little upset（有点难过），没有 angry（生气），程度过重；B He is happy with the new buildings——作者的快乐来自回忆童年（when I recall my childhood days），不是来自新楼，而且忽略了 upset；D He doesn't care about the changes——作者明确说自己 feel a little upset，说明他是在意的。\n**结论**：作者对家乡的变化感到难过，但能够接受。官方答案：C。",
           "handout": {
-            "core": "a little upset（有点失落）+ Life keeps changing / keep looking forward to the future（接受变化）→ upset but accepts。",
+            "core": "a little upset（有点难过）+ Life keeps changing / keep looking forward to the future（接受变化）→ upset but accepts。",
             "trap": "B 项断章取义：happy and warm 是回忆童年时的感受，不是对新楼的感受。",
             "vocab": [
-              "upset 难过的；失落的",
+              "upset 难过的；心烦的",
               "recall 回想起",
               "accept 接受"
             ]
@@ -819,8 +819,8 @@ window.JINAN_PAPERS.push({
           "stemZh": "作者对家乡的变化可能有什么感受？",
           "optionsZh": {
             "A": "他对所有的变化都很生气。",
-            "B": "他对新建的高楼很满意。",
-            "C": "他有些失落，但接受了这些变化。",
+            "B": "他对新建筑很满意。",
+            "C": "他感到难过，但接受了这些变化。",
             "D": "他不在乎这些变化。"
           }
         },
@@ -848,7 +848,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 人物观点（what my grandpa taught me）",
-          "analysis": "**① 读题**：细节理解题。题干关键词 learn from his grandpa → 找末段 what my grandpa taught me 及其后的内容。\n**② 定位**：末段：“I always think of what my grandpa taught me: Life keeps changing like this river, but happy memories stay with us forever.”（我总想起爷爷教我的道理：生活像这条河一样不断变化，但快乐的记忆会永远伴随我们。）末句：“The river reminds me to be thankful for the past but keep looking forward to the future.”（这条河提醒我要感恩过去，也要一直期待未来。）\n**③ 推理**：爷爷的道理 = 生活在变 + 快乐的记忆永远都在；末句中的 the river 就是爷爷那句话里的 this river，它提醒作者的内容正是作者从爷爷的教导中得到的体会：珍惜过去的美好、同时向前看 → be thankful for the past（感恩过去）= C 项 Be thankful for the past（原词复现）。\n**④ 排除**：A Forget the past（忘掉过去）与 happy memories stay with us forever、be thankful for the past 相反；B Life is always the same（生活一成不变）与 Life keeps changing 相反；D Life is like the new buildings in his hometown——原文是把生活比作 this river（这条河），不是比作新楼，张冠李戴。\n**结论**：作者从爷爷那里学到要感恩过去。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。题干关键词 learn from his grandpa → 找末段 what my grandpa taught me 及其后的内容。\n**② 定位**：末段：“I always think of what my grandpa taught me: Life keeps changing like this river, but happy memories stay with us forever.”（我总想起爷爷教我的道理：生活像这条河一样不断变化，但快乐的记忆会永远伴随我们。）末句：“The river reminds me to be thankful for the past but keep looking forward to the future.”（这条河提醒我要感恩过去，但也要一直期待未来。）\n**③ 推理**：爷爷的道理 = 生活在变 + 快乐的记忆永远都在；末句中的 the river 就是爷爷那句话里的 this river，它提醒作者的内容正是作者从爷爷的教导中得到的体会：珍惜过去的美好、同时向前看 → be thankful for the past（感恩过去）= C 项 Be thankful for the past（原词复现）。\n**④ 排除**：A Forget the past（忘掉过去）与 happy memories stay with us forever、be thankful for the past 相反；B Life is always the same（生活一成不变）与 Life keeps changing 相反；D Life is like the new buildings in his hometown——原文是把生活比作 this river（这条河），不是比作新楼，张冠李戴。\n**结论**：作者从爷爷那里学到要感恩过去。官方答案：C。",
           "handout": {
             "core": "末段 what my grandpa taught me 之后的内容 → be thankful for the past（原词复现）。",
             "trap": "D 项偷换了比喻对象：原文是 Life keeps changing like this river，不是像新楼。",
@@ -914,7 +914,7 @@ window.JINAN_PAPERS.push({
         "corePoints": [
           "文章脉络：童年的小河（第 1 段）→ 十岁生日和爷爷钓鱼（第 2 段）→ 家乡巨变与作者的心情（第 3 段）→ 爷爷的道理与感悟（第 4 段）。",
           "词义猜测：先看生词在句中说明谁（paradise 说明 the small river），再看后文的描写（每天去玩、看鱼听鸟），由情感色彩推出词义。",
-          "情感态度题要找“情感词 + 转折词”：I feel a little upset, but ... I still feel happy and warm，再结合末段 keep looking forward to the future，得出“失落但接受”。",
+          "情感态度题要找“情感词 + 转折词”：I feel a little upset, but ... I still feel happy and warm，再结合末段 keep looking forward to the future，得出“难过但接受”。",
           "记叙文主旨看结尾的感悟句：happy memories stay with us forever；只讲某一个情节（钓鱼）的选项是以偏概全。",
           "排除技巧：与原文相反（Forget the past / Life is always the same）、程度过重（angry）、张冠李戴（把生活比作新楼）。"
         ],
@@ -1071,7 +1071,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On my tenth birthday, Grandpa taught me to fish just using a bamboo pole and some bread.",
-          "zh": "在我十岁生日那天，爷爷只用一根竹竿和一些面包就教会了我钓鱼。",
+          "zh": "在我十岁生日那天，爷爷教我只用一根竹竿和一些面包来钓鱼。",
           "words": [
             {
               "w": "teach sb to do sth",
@@ -1208,7 +1208,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "There are completely wide and new roads.",
-          "zh": "现在是一条条又宽又新的马路。",
+          "zh": "现在全都是又宽又新的马路。",
           "words": [
             {
               "w": "completely",
@@ -1225,7 +1225,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Standing by the roads are many tall buildings.",
-          "zh": "马路两旁矗立着许多高楼。",
+          "zh": "马路旁边矗立着许多高楼。",
           "words": [
             {
               "w": "stand",
@@ -1266,7 +1266,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I feel a little upset, but when I recall my childhood days, I still feel happy and warm.",
-          "zh": "我感到有点失落，但每当回想起童年时光，我依然觉得快乐又温暖。",
+          "zh": "我感到有点难过，但每当回想起童年时光，我依然觉得快乐又温暖。",
           "words": [
             {
               "w": "upset",
@@ -1339,7 +1339,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The river reminds me to be thankful for the past but keep looking forward to the future.",
-          "zh": "这条河提醒我，要感恩过去，同时也要一直对未来满怀期待。",
+          "zh": "这条河提醒我，要感恩过去，但也要一直期待未来。",
           "words": [
             {
               "w": "remind sb to do sth",
@@ -1458,7 +1458,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · fluid（上下文解释）",
-          "analysis": "**① 读题**：词义猜测题。问第 5 段画线词 fluid 的意思 → 看 fluid 所在句和上下文中对这个“过程”的描述。\n**② 定位**：第 5 段：“This is a fluid process and you might move things around several times.”（这是一个 ______ 的过程，你可能要把东西挪来挪去好几次。）下文 Drewett 说：“I go back to my work again and again. It may take a few tries to get it right.”（我一次又一次回头调整作品，可能要试好几次才能弄好。）\n**③ 推理**：and 后半句是对 fluid process 的解释：move things around several times（反复挪动位置）+ again and again（一次又一次）+ a few tries（多次尝试）→ 这个过程不是一次定型，而是不断调整、变化的 → fluid 意为“不固定的、易变的” = C 项 Changing（变化的）。\n**④ 排除**：A 项 Boring（无聊的）与全文“full of fun”“enjoy yourself”矛盾；B 项 Natural（自然的）与“反复挪动”没有对应关系；D 项 Strange（奇怪的）文中没有任何线索。\n**结论**：fluid 在这里意为“不断变化的”。官方答案：C。",
+          "analysis": "**① 读题**：词义猜测题。问第 5 段画线词 fluid 的意思 → 看 fluid 所在句和上下文中对这个“过程”的描述。\n**② 定位**：第 5 段：“This is a fluid process and you might move things around several times.”（这是一个 ______ 的过程，你可能要把东西挪来挪去好几次。）下文 Drewett 说：“I go back to my work again and again. It may take a few tries to get it right.”（我会一次又一次地回到我的作品上来，可能要试几次才能把它弄好。）\n**③ 推理**：and 后半句是对 fluid process 的解释：move things around several times（反复挪动位置）+ again and again（一次又一次）+ a few tries（多次尝试）→ 这个过程不是一次定型，而是不断调整、变化的 → fluid 意为“不固定的、易变的” = C 项 Changing（变化的）。\n**④ 排除**：A 项 Boring（无聊的）与全文“full of fun”“enjoy yourself”矛盾；B 项 Natural（自然的）与“反复挪动”没有对应关系；D 项 Strange（奇怪的）文中没有任何线索。\n**结论**：fluid 在这里意为“不断变化的”。官方答案：C。",
           "handout": {
             "core": "fluid process 的解释就在 and 后面：move things around several times → changing。",
             "trap": "不要只凭 fluid 的常见义“液体；流动的”去猜，要看上下文的解释。",
@@ -1581,7 +1581,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：最佳标题题。标题要同时概括全文的话题（写什么）和核心特点（怎么样），不能只对应某一段。\n**② 定位**：第 2 段：“This art form ... is full of fun. One of the best things about magazine collaging is how easy it is to start.”（这种艺术形式充满乐趣……最大的好处之一是入门容易。）同段：“you can start collaging with just a magazine, glue, and a pair of scissors”。末段：“anyone can create their own works with just a few materials and an active imagination.”\n**③ 推理**：话题：magazine collaging 是一种 art form（艺术形式）；特点：easy to start、只需杂志胶水剪刀、anyone can create → 简单 → A 项 A Simple Art Form（一种简单的艺术形式）同时概括了话题和特点。\n**④ 排除**：B 项 A Big Discovery（一项重大发现）——拼贴画是“重新流行”的老爱好，不是新发现；C 项 A Special Magazine（一本特别的杂志）——杂志只是材料，文章并不是介绍某本杂志，以偏概全；D 项 A Beautiful Painting（一幅美丽的画）——拼贴画是剪贴而成而不是绘画，文章介绍的是一种爱好而非某一件作品。\n**结论**：最佳标题是 A Simple Art Form。官方答案：A。",
+          "analysis": "**① 读题**：最佳标题题。标题要同时概括全文的话题（写什么）和核心特点（怎么样），不能只对应某一段。\n**② 定位**：第 2 段：“This art form ... is full of fun. One of the best things about magazine collaging is how easy it is to start.”（这种艺术形式充满乐趣……最好的地方之一，就是它入门非常容易。）同段：“you can start collaging with just a magazine, glue, and a pair of scissors”。末段：“anyone can create their own works with just a few materials and an active imagination.”\n**③ 推理**：话题：magazine collaging 是一种 art form（艺术形式）；特点：easy to start、只需杂志胶水剪刀、anyone can create → 简单 → A 项 A Simple Art Form（一种简单的艺术形式）同时概括了话题和特点。\n**④ 排除**：B 项 A Big Discovery（一项重大发现）——拼贴画是“重新流行”的老爱好，不是新发现；C 项 A Special Magazine（一本特别的杂志）——杂志只是材料，文章并不是介绍某本杂志，以偏概全；D 项 A Beautiful Painting（一幅美丽的画）——拼贴画是剪贴而成而不是绘画，文章介绍的是一种爱好而非某一件作品。\n**结论**：最佳标题是 A Simple Art Form。官方答案：A。",
           "handout": {
             "core": "话题 art form + 特点 easy to start → A Simple Art Form。",
             "trap": "C 项只抓住了高频词 magazine，但杂志只是材料，不是文章的中心。",
@@ -1756,7 +1756,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One of the best things about magazine collaging is how easy it is to start.",
-          "zh": "杂志拼贴画最大的好处之一，就是它入门非常容易。",
+          "zh": "杂志拼贴画最好的地方之一，就是它入门非常容易。",
           "words": [],
           "grammar": [
             {
@@ -1774,7 +1774,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Unlike other hobbies that require expensive materials or training, you can start collaging with just a magazine, glue, and a pair of scissors.",
-          "zh": "和其他需要昂贵材料或专门训练的爱好不同，只要有一本杂志、一些胶水和一把剪刀，你就可以开始做拼贴画了。",
+          "zh": "和其他需要昂贵材料或训练的爱好不同，只要有一本杂志、一些胶水和一把剪刀，你就可以开始做拼贴画了。",
           "words": [
             {
               "w": "unlike",
@@ -2151,7 +2151,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"I go back to my work again and again.",
-          "zh": "“我会一次又一次地回过头来调整我的作品。",
+          "zh": "“我会一次又一次地回到我的作品上来。",
           "words": [
             {
               "w": "go back to",
@@ -2168,7 +2168,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It may take a few tries to get it right.",
-          "zh": "可能要试好几次才能把它弄好。",
+          "zh": "可能要试几次才能把它弄好。",
           "words": [
             {
               "w": "try",
@@ -2226,7 +2226,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Finally, when everything looks good, use the glue to stick them on the paper, and your work of art comes to life.",
-          "zh": "最后，当一切看起来都满意时，用胶水把它们粘在纸上，你的艺术作品就栩栩如生地呈现出来了。",
+          "zh": "最后，当一切看起来都很好时，用胶水把它们粘在纸上，你的艺术作品就栩栩如生地呈现出来了。",
           "words": [
             {
               "w": "stick",
@@ -2260,7 +2260,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Magazine collaging is less about perfection and more about enjoying the act of making and self-expression.",
-          "zh": "杂志拼贴画的重点不在于追求完美，而更在于享受动手制作和自我表达的过程。",
+          "zh": "杂志拼贴画的重点与其说是追求完美，不如说是享受动手制作和自我表达的过程。",
           "words": [
             {
               "w": "less about ... more about",
@@ -2500,7 +2500,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 作者观点（However 之后的结论）",
-          "analysis": "**① 读题**：推理判断（作者观点）题。范围是最后两段（第 5、6 段），找作者的建议。\n**② 定位**：第 5 段：“However, scientists warn that planting trees alone cannot completely solve the problem. ... Because of this, experts believe cities need more solutions. For example, reflective building materials can help. At the same time, ways of cutting greenhouse gas remain necessary.”（然而，科学家警告仅靠种树不能彻底解决问题……因此专家认为城市需要更多的解决办法，例如反光建材；同时，减少温室气体的方法也仍然必要。）第 6 段末句：“they work best as part of a larger plan rather than as the only answer.”（树木最好作为一个更大计划的一部分，而不是唯一的答案。）\n**③ 推理**：However 转折：种树 alone（单靠种树）不够 → need more solutions（需要更多办法）+ part of a larger plan（更大计划的一部分）→ 作者的建议是：除了种树，还需要更多降温的计划和措施 = A 项 More plans are needed to cut heat（需要更多计划来减少热量）。\n**④ 排除**：B Trees help to solve every problem 与 planting trees alone cannot completely solve the problem、rather than as the only answer 相反；C Experts have done enough research——文中没有说研究已经足够，无中生有；D Green spaces will increase greatly——文中没有预测绿地会大量增加，反而说到本世纪中叶城市树木也只能减少一点点热量。\n**结论**：作者认为需要更多的计划来降温。官方答案：A。",
+          "analysis": "**① 读题**：推理判断（作者观点）题。范围是最后两段（第 5、6 段），找作者的建议。\n**② 定位**：第 5 段：“However, scientists warn that planting trees alone cannot completely solve the problem. ... Because of this, experts believe cities need more solutions. For example, reflective building materials can help. At the same time, ways of cutting greenhouse gas remain necessary.”（然而，科学家警告仅靠种树不能彻底解决问题……因此专家认为城市需要更多的解决办法，例如反光建材；同时，减少温室气体的方法也仍然必要。）第 6 段末句：“they work best as part of a larger plan rather than as the only answer.”（把树木当作一个更大计划的一部分，而不是当作唯一的解决办法，效果最好。）\n**③ 推理**：However 转折：种树 alone（单靠种树）不够 → need more solutions（需要更多办法）+ part of a larger plan（更大计划的一部分）→ 作者的建议是：除了种树，还需要更多降温的计划和措施 = A 项 More plans are needed to cut heat（需要更多计划来减少热量）。\n**④ 排除**：B Trees help to solve every problem 与 planting trees alone cannot completely solve the problem、rather than as the only answer 相反；C Experts have done enough research——文中没有说研究已经足够，无中生有；D Green spaces will increase greatly——文中没有预测绿地会大量增加，反而说到本世纪中叶城市树木也只能减少一点点热量。\n**结论**：作者认为需要更多的计划来降温。官方答案：A。",
           "handout": {
             "core": "planting trees alone cannot ... + need more solutions + part of a larger plan = More plans are needed to cut heat。",
             "trap": "B 项 every problem 与 alone cannot completely solve / not the only answer 正好相反。",
@@ -2513,7 +2513,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者在最后两段中表达了什么观点？",
           "optionsZh": {
-            "A": "需要更多的方案来减少热量。",
+            "A": "需要更多的计划来减少热量。",
             "B": "树木有助于解决所有问题。",
             "C": "专家们已经做了足够的研究。",
             "D": "绿地将会大大增加。"
@@ -2566,7 +2566,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "D篇 · 科普说明文：因果细节、段落大意、写作手法与出处讲义",
         "corePoints": [
-          "文章结构：现象（城市比乡村热 = 城市热岛效应）→ 原因（建筑材料白天吸热、夜里放热）→ 对策（树木像天然空调：树荫 + 蒸腾作用）→ 数据证明（近 9000 个城市、减弱近 50%）→ 局限（仅靠种树不够，需要更多办法）→ 总结（树木最好作为更大计划的一部分）。",
+          "文章结构：现象（城市比乡村热 = 城市热岛效应）→ 原因（建筑材料白天吸热、夜里放热）→ 对策（树木像天然空调：树荫 + 蒸腾作用）→ 数据证明（近 9000 个城市、减弱近 50%）→ 局限（仅靠种树不够，需要更多办法）→ 总结（树木作为更大计划的一部分时效果最好）。",
           "原因题找因果标志：This effect is closely connected with ...、As a result；注意“热量的来源（阳光）”不等于“城市更热的原因（建筑材料）”。",
           "段落大意题找主题句 + 层次词：natural air conditioners in two main ways → First ... Second ...，概括为“树木如何降温”。",
           "列数字的目的看数字前后的句子：To understand how effective trees really are ... have an influence on city heat → 说明树木的作用。",
@@ -3008,7 +3008,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Since cities are usually 1~3°C hotter than nearby countryside areas, trees can lower temperatures by about 0.5~1.5°C in many places, which can have an influence on city heat during the long hot summer.",
-          "zh": "由于城市通常比附近的乡村地区高 1～3 摄氏度，而树木在许多地方能把温度降低约 0.5～1.5 摄氏度，这在漫长炎热的夏天里能对城市的高温产生影响。",
+          "zh": "由于城市通常比附近的乡村地区高 1～3 摄氏度，因此树木在许多地方能把温度降低约 0.5～1.5 摄氏度，这在漫长炎热的夏天里能对城市的高温产生影响。",
           "words": [
             {
               "w": "since",
@@ -3178,7 +3178,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Trees are powerful and valuable.",
-          "zh": "树木作用强大，十分宝贵。",
+          "zh": "树木作用强大，也很宝贵。",
           "words": [
             {
               "w": "powerful",
@@ -3219,7 +3219,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "But in a warming world, they work best as part of a larger plan rather than as the only answer.",
-          "zh": "但在一个日益变暖的世界里，树木最好是作为一个更大计划的一部分来发挥作用，而不是作为唯一的解决办法。",
+          "zh": "但在一个日益变暖的世界里，把树木当作一个更大计划的一部分，而不是当作唯一的解决办法，效果最好。",
           "words": [
             {
               "w": "warming",
@@ -5073,7 +5073,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "形容词辨析 · connected（主题照应）",
-          "analysis": "**① 语境**：最后一段总结：社交媒体和科技改变了世界，Sherry 看到人们对中国文化越来越开放。上文刚说“Becoming Chinese”是一座帮助人们 understand each other and get closer（相互理解、拉近距离）的桥梁。\n**② 空格要求**：空格是形容词，作 the world 的宾语补足语（with + 宾语 + making + 宾语 + 形容词）；社交媒体与科技对世界的作用应是积极的“连接”，与 bridge、get closer、information sharing 一致。\n**③ 逐项辨析**：A. separated 分开的——与 get closer 相反；B. connected 有联系的——社交媒体让世界联系更紧密，与 bridge、get closer 呼应；C. polluted 被污染的——与社交媒体无关，而且是消极意义；D. crowded 拥挤的——社交媒体不会让世界更拥挤。只有 B 符合。\n**④ 代入验证**：With social media and technology making the world more connected, Sherry sees growing openness toward Chinese culture.（随着社交媒体和科技让世界联系得越来越紧密，Sherry 看到人们对中国文化越来越开放包容。）\n**结论**：connected 有联系的。官方答案：B。",
+          "analysis": "**① 语境**：最后一段总结：社交媒体和科技改变了世界，Sherry 看到人们对中国文化越来越开放。上文刚说“Becoming Chinese”是一座帮助人们 understand each other and get closer（相互理解、拉近距离）的桥梁。\n**② 空格要求**：空格是形容词，作 the world 的宾语补足语（with + 宾语 + making + 宾语 + 形容词）；社交媒体与科技对世界的作用应是积极的“连接”，与 bridge、get closer、information sharing 一致。\n**③ 逐项辨析**：A. separated 分开的——与 get closer 相反；B. connected 有联系的——社交媒体让世界联系更紧密，与 bridge、get closer 呼应；C. polluted 被污染的——与社交媒体无关，而且是消极意义；D. crowded 拥挤的——社交媒体不会让世界更拥挤。只有 B 符合。\n**④ 代入验证**：With social media and technology making the world more connected, Sherry sees growing openness toward Chinese culture.（随着社交媒体和科技让世界联系得越来越紧密，Sherry 看到人们对中国文化越来越开放。）\n**结论**：connected 有联系的。官方答案：B。",
           "handout": {
             "core": "bridge + get closer + information sharing → the world more connected。",
             "trap": "A 项 separated 与上文 get closer 意思相反。",
@@ -5115,7 +5115,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "名词辨析 · conversations（同义复现）",
-          "analysis": "**① 语境**：Sherry 总结：有了科技和信息共享，人们之间有了更多的……；后一句：“With more communication comes interest, and then understanding and respect”（交流多了就会产生兴趣，进而有了理解和尊重）。\n**② 空格要求**：空格是复数名词，作 have 的宾语；后句以 With more communication 开头，more communication 正是对前句 more ______ 的复述，所以空格应与 communication（交流）意思相同。\n**③ 逐项辨析**：A. plans 计划——与信息共享、交流无关；B. advantages 优势——“人们有了更多优势”与后句 more communication 接不上；C. lessons 课程；教训——与交流无关；D. conversations 交谈；对话——与后句 communication 同义复现。只有 D 符合。\n**④ 代入验证**：\"With technology and information sharing, people have more conversations.（“有了科技和信息共享，人们之间有了更多的交流。）\n**结论**：conversations 交谈；交流。官方答案：D。",
+          "analysis": "**① 语境**：Sherry 总结：有了科技和信息共享，人们之间有了更多的……；后一句：“With more communication comes interest, and then understanding and respect”（交流多了就会产生兴趣，进而有了理解和尊重）。\n**② 空格要求**：空格是复数名词，作 have 的宾语；后句以 With more communication 开头，more communication 正是对前句 more ______ 的复述，所以空格应与 communication（交流）意思相同。\n**③ 逐项辨析**：A. plans 计划——与信息共享、交流无关；B. advantages 优势——“人们有了更多优势”与后句 more communication 接不上；C. lessons 课程；教训——与交流无关；D. conversations 交谈；对话——与后句 communication 同义复现。只有 D 符合。\n**④ 代入验证**：\"With technology and information sharing, people have more conversations.（“有了科技和信息共享，人们之间有了更多的对话。）\n**结论**：conversations 交谈；对话。官方答案：D。",
           "handout": {
             "core": "后句 With more communication 复述前句 → more conversations（同义复现）。",
             "trap": "B 项 advantages 看似合理，但与后文 communication 没有呼应。",
@@ -5464,7 +5464,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "And it went viral (走红) soon.",
-          "zh": "很快它就在网上火了。",
+          "zh": "然后它很快就在网上火了。",
           "words": [
             {
               "w": "go viral",
@@ -5804,7 +5804,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "With social media and technology making the world more [[64|connected]], Sherry sees growing openness toward Chinese culture.",
-          "zh": "随着社交媒体和科技让世界联系得越来越紧密，Sherry 看到人们对中国文化越来越开放包容。",
+          "zh": "随着社交媒体和科技让世界联系得越来越紧密，Sherry 看到人们对中国文化越来越开放。",
           "words": [
             {
               "w": "social media",
@@ -5848,7 +5848,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "\"With technology and information sharing, people have more [[65|conversations]].",
-          "zh": "“有了科技和信息共享，人们之间有了更多的交流。",
+          "zh": "“有了科技和信息共享，人们之间有了更多的对话。",
           "words": [
             {
               "w": "information",
@@ -5921,7 +5921,8 @@ window.JINAN_PAPERS.push({
               "look back on 回顾",
               "stand by sb 支持某人"
             ]
-          }
+          },
+          "stemZh": "第 66 空：回顾我 17 年的人生，那段永不褪色、最温暖的记忆______关于我妈妈的——在我成长路上的每一次失误中，她都始终陪伴、支持着我。"
         },
         {
           "id": "67",
@@ -5941,7 +5942,8 @@ window.JINAN_PAPERS.push({
               "recite 背诵",
               "script 讲稿"
             ]
-          }
+          },
+          "stemZh": "第 67 空：……一场全国英语演讲比赛，并为此做了______ (care) 准备，三个月里把讲稿背了几百遍。"
         },
         {
           "id": "68",
@@ -5961,7 +5963,8 @@ window.JINAN_PAPERS.push({
               "theme 主题",
               "semi-final 半决赛"
             ]
-          }
+          },
+          "stemZh": "第 68 空：但在比赛当天，我把半决赛和决赛的演讲主题______ (mix) 了。"
         },
         {
           "id": "69",
@@ -5981,7 +5984,8 @@ window.JINAN_PAPERS.push({
               "off-topic 跑题的",
               "deliver a speech 发表演讲"
             ]
-          }
+          },
+          "stemZh": "第 69 空：我在全体评委和观众面前发表了一篇______ (complete) 跑题的演讲。"
         },
         {
           "id": "70",
@@ -6001,7 +6005,8 @@ window.JINAN_PAPERS.push({
               "overwhelming 难以抑制的",
               "refuse to do sth 拒绝做某事"
             ]
-          }
+          },
+          "stemZh": "第 70 空：我带着难以抑制的______ (sad) 冲下了舞台，在回家的路上不肯和任何人说话。"
         },
         {
           "id": "71",
@@ -6021,7 +6026,8 @@ window.JINAN_PAPERS.push({
               "discuss 讨论",
               "blame 责怪"
             ]
-          }
+          },
+          "stemZh": "第 71 空：她______ (hold) 我冰冷的双手，和我讨论我该如何勇敢地面对这次挫折……"
         },
         {
           "id": "72",
@@ -6041,7 +6047,8 @@ window.JINAN_PAPERS.push({
               "self-doubt 自我怀疑",
               "instead of 而不是"
             ]
-          }
+          },
+          "stemZh": "第 72 空：……和我讨论我该______勇敢地面对这次挫折，而不是陷在毫无意义的自我怀疑里。"
         },
         {
           "id": "73",
@@ -6061,7 +6068,8 @@ window.JINAN_PAPERS.push({
               "accept 接受",
               "failure 失败"
             ]
-          }
+          },
+          "stemZh": "第 73 空：……而最______ (effect) 的学习方法就是勇敢地接受失败……"
         },
         {
           "id": "74",
@@ -6081,7 +6089,8 @@ window.JINAN_PAPERS.push({
               "to this day 直到今天",
               "sentence 句子"
             ]
-          }
+          },
+          "stemZh": "第 74 空：……这句话我至今仍铭记______心。"
         },
         {
           "id": "75",
@@ -6101,7 +6110,8 @@ window.JINAN_PAPERS.push({
               "moved 感动的",
               "fall apart 崩溃"
             ]
-          }
+          },
+          "stemZh": "第 75 空：那一刻，我感动得一句话也______ (say)，但我深深地懂得……"
         }
       ],
       "handout": {
@@ -6621,7 +6631,8 @@ window.JINAN_PAPERS.push({
               "kitchen 厨房",
               "chicken 小鸡"
             ]
-          }
+          },
+          "stemZh": "A：你有什么记忆方面的问题？\nB：______。"
         },
         {
           "id": "77",
@@ -6655,7 +6666,8 @@ window.JINAN_PAPERS.push({
               "forgetful 健忘的",
               "miss 错过"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：不，我没有。我太健忘了，错过了它。"
         },
         {
           "id": "78",
@@ -6690,7 +6702,8 @@ window.JINAN_PAPERS.push({
               "write it down 把它写下来",
               "take notes 记笔记"
             ]
-          }
+          },
+          "stemZh": "A：他妈妈给了他什么建议？\nB：______。"
         },
         {
           "id": "79",
@@ -6727,7 +6740,8 @@ window.JINAN_PAPERS.push({
               "how to get to 怎样到达",
               "walk straight 直走"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：当然。一直往前走，你就会看到它。"
         },
         {
           "id": "80",
@@ -6762,7 +6776,8 @@ window.JINAN_PAPERS.push({
               "look sad 看起来难过",
               "forget 忘记"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：因为我奶奶忘了我是谁。"
         }
       ],
       "handout": {

@@ -160,11 +160,11 @@ window.JINAN_PAPERS.push({
             "D. Space Exploration"
           ],
           "answer": "D",
-          "analysis": "**① 读题**：推理判断（出处）题。问在报纸的哪个栏目能看到这本小册子 → 先概括话题，再与四个栏目名对照。\n**② 定位**：导语说李华“collected some information for the school newspaper”（为校报收集资料）；正文从“Send the seeds into space”到“China's success in space farming”，讲的都是把种子送上太空、培育优良作物。\n**③ 推理**：话题 = 航天 + 育种，核心场景是 space（太空）→ 与 D 项 Space Exploration（太空探索）栏目最吻合。\n**④ 排除**：A 项 Earth Watch（地球观察）——侧重地球环境，而本文强调的是与地球不同的太空环境。B 项 The Spirit of Sports（体育精神）——与体育无关。C 项 Diet & Health（饮食与健康）——文中虽有 Improve the taste of crops（改善作物口感），但只是一个细节，全文并不讲饮食健康，以偏概全。\n**结论**：小册子最可能刊登在“太空探索”栏目。官方答案：D。",
+          "analysis": "**① 读题**：推理判断（出处）题。问在报纸的哪个栏目能看到这本小册子 → 先概括话题，再与四个栏目名对照。\n**② 定位**：导语说李华“collected some information for the school newspaper”（为校报收集资料）；正文从“Send the seeds into space”到“China's success in space farming”，讲的都是把种子送上太空、培育优良作物。\n**③ 推理**：话题 = 航天 + 育种，核心场景是 space（太空）→ 与 D 项 Space Exploration（太空探索）栏目最吻合。\n**④ 排除**：A 项 Earth Watch（地球观察）——侧重地球环境，而本文强调的是与地球不同的太空环境。B 项 The Spirit of Sports（体育精神）——与体育无关。C 项 Diet & Health（饮食与健康）——文中虽有 Improve the taste of crops（改善作物的味道），但只是一个细节，全文并不讲饮食健康，以偏概全。\n**结论**：小册子最可能刊登在“太空探索”栏目。官方答案：D。",
           "knowledgePoint": "推理判断 · 文章出处（报纸栏目）",
           "handout": {
             "core": "出处题：先用一个词概括话题（space），再找栏目名。",
-            "trap": "C 项只抓住 taste（口感）一个细节；A 项 Earth 与本文的“太空”方向相反。",
+            "trap": "C 项只抓住 taste（味道）一个细节；A 项 Earth 与本文的“太空”方向相反。",
             "vocab": [
               "exploration n. 探索",
               "diet n. 饮食",
@@ -452,7 +452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "• Improve the taste of crops.",
-          "zh": "• 改善农作物的口感。",
+          "zh": "• 改善农作物的味道。",
           "words": [
             {
               "w": "improve",
@@ -462,7 +462,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "taste",
               "pos": "n.",
-              "zh": "味道；口感"
+              "zh": "味道"
             }
           ]
         },
@@ -662,7 +662,7 @@ window.JINAN_PAPERS.push({
             "D. A tool used to measure the weight of tea."
           ],
           "answer": "B",
-          "analysis": "**① 读题**：词义猜测题。猜划线词 strainer 的意思 → 看它所在的句子，以及后面描写“不用 strainer 之后”的几句。\n**② 定位**：第 2 段：“With the bag, people did not need a tea strainer. They just put the bag in a cup, poured hot water and waited. After drinking, they simply took out the bag and threw it away. There was no mess or tea leaves left in the cup.”（有了这种袋子，人们就不需要 tea strainer 了……喝完后只需把袋子取出扔掉，杯子里既没有残渣，也没有剩下的茶叶。）\n**③ 推理**：线索链：用茶包 → 不再需要 strainer → 杯子里没有茶叶残渣。说明茶包代替了 strainer 的作用；而茶包的作用在第 1 段已经说明：有许多 tiny holes, through which water could pass（水能通过、茶叶留在袋里）→ strainer 是把茶叶和茶水分开的工具（滤茶网）= 选项 B A tool used to separate tea from water（separate ... from ... 把……与……分开）。\n**④ 排除**：A 项 keep tea warm（保温）、C 项 test tea quality（检测茶叶质量）、D 项 measure the weight of tea（称茶叶重量）——上下文强调的是“no tea leaves left in the cup”（杯中没有茶叶），与保温、检测、称重都无关。\n**结论**：strainer 是把茶叶和水分开的工具。官方答案：B。",
+          "analysis": "**① 读题**：词义猜测题。猜划线词 strainer 的意思 → 看它所在的句子，以及后面描写“不用 strainer 之后”的几句。\n**② 定位**：第 2 段：“With the bag, people did not need a tea strainer. They just put the bag in a cup, poured hot water and waited. After drinking, they simply took out the bag and threw it away. There was no mess or tea leaves left in the cup.”（有了这种袋子，人们就不需要 tea strainer 了……喝完后只需把袋子取出扔掉，杯子里既不脏乱，也没有剩下的茶叶。）\n**③ 推理**：线索链：用茶包 → 不再需要 strainer → 杯子里不脏乱，也没有剩下的茶叶。说明茶包代替了 strainer 的作用；而茶包的作用在第 1 段已经说明：有许多 tiny holes, through which water could pass（水能通过、茶叶留在袋里）→ strainer 是把茶叶和茶水分开的工具（滤茶网）= 选项 B A tool used to separate tea from water（separate ... from ... 把……与……分开）。\n**④ 排除**：A 项 keep tea warm（保温）、C 项 test tea quality（检测茶叶质量）、D 项 measure the weight of tea（称茶叶重量）——上下文强调的是“no tea leaves left in the cup”（杯中没有茶叶），与保温、检测、称重都无关。\n**结论**：strainer 是把茶叶和水分开的工具。官方答案：B。",
           "knowledgePoint": "词义猜测 · strainer（由上下文推断功能）",
           "handout": {
             "core": "猜词看“替代物”：茶包代替了 strainer → 茶包的作用（水过、叶留）就是 strainer 的作用。",
@@ -720,7 +720,7 @@ window.JINAN_PAPERS.push({
             "D. Unexpected moments can bring new possibilities."
           ],
           "answer": "D",
-          "analysis": "**① 读题**：推理判断（寓意）题。问从故事中能学到什么 → 看最后一段作者的总结。\n**② 定位**：第 4 段：“Not every great invention comes from a careful plan. The tea bag is a good example of this. If we stay open-minded and notice small surprises around us, we may find hidden chances waiting to be discovered.”（并不是每一项伟大的发明都来自周密的计划……如果我们保持开放的心态，留意身边的小意外，就可能发现那些等待被发掘的隐藏机会。）\n**③ 推理**：not from a careful plan（并非出自计划）+ small surprises（小意外）= Unexpected moments（意想不到的时刻）；hidden chances waiting to be discovered（等待被发现的机会）= new possibilities（新的可能）→ 选项 D Unexpected moments can bring new possibilities。故事本身也印证这一点：顾客“没按说明做”的意外，让茶商发现了茶包这个新商机。\n**④ 排除**：A 项 A good businessman never makes mistakes——文中没有讨论商人是否犯错，无中生有。B 项 Customers preferred silk bags to paper ones（顾客更喜欢丝绸袋）——原文说 paper bags replaced silk ones（纸袋取代了丝绸袋），与原文相反。C 项 Tea bags are more convenient than loose tea——第 2 段确实写了茶包方便，但这只是故事中的一个细节，不是作者总结的道理，以偏概全。\n**结论**：意想不到的时刻能带来新的可能。官方答案：D。",
+          "analysis": "**① 读题**：推理判断（寓意）题。问从故事中能学到什么 → 看最后一段作者的总结。\n**② 定位**：第 4 段：“Not every great invention comes from a careful plan. The tea bag is a good example of this. If we stay open-minded and notice small surprises around us, we may find hidden chances waiting to be discovered.”（并不是每一项伟大的发明都来自周密的计划……如果我们保持开放的心态，留意身边意想不到的小事，就可能发现那些等待被发掘的隐藏机会。）\n**③ 推理**：not from a careful plan（并非出自计划）+ small surprises（意想不到的小事）= Unexpected moments（意想不到的时刻）；hidden chances waiting to be discovered（等待被发现的机会）= new possibilities（新的可能）→ 选项 D Unexpected moments can bring new possibilities。故事本身也印证这一点：顾客“没按说明做”的意外，让茶商发现了茶包这个新商机。\n**④ 排除**：A 项 A good businessman never makes mistakes——文中没有讨论商人是否犯错，无中生有。B 项 Customers preferred silk bags to paper ones（顾客更喜欢丝绸袋）——原文说 paper bags replaced silk ones（纸袋取代了丝绸袋），与原文相反。C 项 Tea bags are more convenient than loose tea——第 2 段确实写了茶包方便，但这只是故事中的一个细节，不是作者总结的道理，以偏概全。\n**结论**：意想不到的时刻能带来新的可能。官方答案：D。",
           "knowledgePoint": "推理判断 · 文章寓意（末段总结）",
           "handout": {
             "core": "寓意看末段：small surprises = unexpected moments，hidden chances = new possibilities。",
@@ -744,10 +744,10 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "B篇讲义 · 记叙文：发明故事的细节与寓意",
         "corePoints": [
-          "故事线：寄样品想省钱 → 改用丝绸袋 → 顾客没拆袋直接泡 → 商人发现商机并推广 → 纸袋取代丝绸袋、茶包风靡全球 → 末段寓意：留意意外，发现机会。",
+          "故事线：寄样品想省钱 → 改用丝绸袋 → 顾客没拆袋直接泡 → 商人发现商机并推广 → 纸袋取代丝绸袋、茶包在全世界流行起来 → 末段寓意：留意意想不到的小事，发现机会。",
           "原因题抓 So：So 前面就是原因（26：metal boxes were expensive + cut down costs → silk bags）。",
           "转折题抓 But：商人的设想（open the bags）与顾客的实际做法（put the whole bag into hot water）不同，干扰项常把“设想”当“事实”（27）。",
-          "猜词题往后读：不需要 strainer → 杯子里没有残渣和茶叶 → strainer 的功能是“把茶叶和水分开”（28）。",
+          "猜词题往后读：不需要 strainer → 杯子里不脏乱，也没有剩下的茶叶 → strainer 的功能是“把茶叶和水分开”（28）。",
           "寓意题看末段：small surprises = unexpected moments，hidden chances = new possibilities（30）。"
         ],
         "vocabulary": [
@@ -1036,7 +1036,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There was no mess or tea leaves left in the cup.",
-          "zh": "杯子里既没有残渣，也没有剩下的茶叶。",
+          "zh": "杯子里既不脏乱，也没有剩下的茶叶。",
           "words": [
             {
               "w": "mess",
@@ -1153,7 +1153,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Later, paper bags replaced silk ones, and tea bags slowly became popular across the world.",
-          "zh": "后来，纸袋取代了丝绸袋，茶包也渐渐风靡全世界。",
+          "zh": "后来，纸袋取代了丝绸袋，茶包也渐渐在全世界流行起来。",
           "words": [
             {
               "w": "replace",
@@ -1235,7 +1235,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If we stay open-minded and notice small surprises around us, we may find hidden chances waiting to be discovered.",
-          "zh": "如果我们保持开放的心态，留意身边的小意外，就可能发现那些等待被发掘的隐藏机会。",
+          "zh": "如果我们保持开放的心态，留意身边意想不到的小事，就可能发现那些等待被发掘的隐藏机会。",
           "words": [
             {
               "w": "open-minded",
@@ -1357,7 +1357,7 @@ window.JINAN_PAPERS.push({
             "D. To prove that adults have no free time."
           ],
           "answer": "B",
-          "analysis": "**① 读题**：推理判断（举例目的）题。问作者为什么提到“find a new route to school”（找一条新的上学路线）→ 看这个例子是为哪句话服务的。\n**② 定位**：第⑤段：“Professor Hogendoorn suggests trying new things: find a new route to school, learn a new skill, or meet new people. When we do something new, our brain has more new information to process, and this can make time feel longer again.”（Hogendoorn 教授建议尝试新事物：找一条新的上学路线、学一项新技能或结识新朋友。当我们做新的事情时，大脑就有更多新信息要处理，这能让时间重新感觉变长。）\n**③ 推理**：冒号前是建议 suggests trying new things（建议尝试新事物），冒号后的三件事是这条建议的具体做法 → 换一条路上学，是给生活增加新鲜感的一种方法。原文 new things / something new = 选项中的 freshness（新鲜感），suggests = suggest → 选项 B To suggest a way to bring freshness。\n**④ 排除**：A 项 To show that school life is boring——文中没有评价学校生活，无中生有。C 项 To explain why children walk slowly——与原文无关。D 项 To prove that adults have no free time——文中没有讨论空闲时间。\n**结论**：提到换条路上学，是为了建议一种带来新鲜感的方法。官方答案：B。",
+          "analysis": "**① 读题**：推理判断（举例目的）题。问作者为什么提到“find a new route to school”（找一条新的上学路线）→ 看这个例子是为哪句话服务的。\n**② 定位**：第⑤段：“Professor Hogendoorn suggests trying new things: find a new route to school, learn a new skill, or meet new people. When we do something new, our brain has more new information to process, and this can make time feel longer again.”（Hogendoorn 教授建议尝试新事物：找一条新的上学路线、学一项新技能或认识新的人。当我们做新的事情时，大脑就有更多新信息要处理，这能让我们重新觉得时间变长了。）\n**③ 推理**：冒号前是建议 suggests trying new things（建议尝试新事物），冒号后的三件事是这条建议的具体做法 → 换一条路上学，是给生活增加新鲜感的一种方法。原文 new things / something new = 选项中的 freshness（新鲜感），suggests = suggest → 选项 B To suggest a way to bring freshness。\n**④ 排除**：A 项 To show that school life is boring——文中没有评价学校生活，无中生有。C 项 To explain why children walk slowly——与原文无关。D 项 To prove that adults have no free time——文中没有讨论空闲时间。\n**结论**：提到换条路上学，是为了建议一种带来新鲜感的方法。官方答案：B。",
           "knowledgePoint": "推理判断 · 举例目的",
           "handout": {
             "core": "冒号后的例子服务于冒号前的建议：suggests trying new things。",
@@ -1386,7 +1386,7 @@ window.JINAN_PAPERS.push({
             "D. Why children love new experiences."
           ],
           "answer": "A",
-          "analysis": "**① 读题**：推理判断（推测下文）题。问作者接下来最可能写什么 → 紧盯最后一段，尤其是最后一两句的话题。\n**② 定位**：第⑤段先问“Does this mean we cannot slow down time? Not exactly.”（这是否意味着我们无法让时间慢下来？也不完全是。）接着给出建议 trying new things，末句：“When we do something new, our brain has more new information to process, and this can make time feel longer again.”（做新的事情时，大脑有更多新信息要处理，这能让时间重新感觉变长。）\n**③ 推理**：最后一段的话题已经从“为什么时间变快”转到“怎样通过做新的事让时间重新变慢”，而且只简单列了三个做法 → 下文最自然的是继续展开“如何让日常生活变得新鲜”= 选项 A How to make daily life feel new。\n**④ 排除**：B 项 Why old people forget things easily（老人为什么容易忘事）——全文没有讨论遗忘。C 项 How to make a fixed daily plan（如何制定固定的日程）——“固定、千篇一律”正是第②段说的 routine，它会让时间显得更快，与作者的建议相反。D 项 Why children love new experiences——前文讲的是孩子新经历多，并没有讨论孩子为什么喜欢新经历，而且这属于前文的话题，不是末段的延续。\n**结论**：下文最可能讲如何让日常生活变得新鲜。官方答案：A。",
+          "analysis": "**① 读题**：推理判断（推测下文）题。问作者接下来最可能写什么 → 紧盯最后一段，尤其是最后一两句的话题。\n**② 定位**：第⑤段先问“Does this mean we cannot slow down time? Not exactly.”（这是否意味着我们无法让时间慢下来？也不完全是。）接着给出建议 trying new things，末句：“When we do something new, our brain has more new information to process, and this can make time feel longer again.”（做新的事情时，大脑有更多新信息要处理，这能让我们重新觉得时间变长了。）\n**③ 推理**：最后一段的话题已经从“为什么时间变快”转到“怎样通过做新的事让时间重新变慢”，而且只简单列了三个做法 → 下文最自然的是继续展开“如何让日常生活变得新鲜”= 选项 A How to make daily life feel new。\n**④ 排除**：B 项 Why old people forget things easily（老人为什么容易忘事）——全文没有讨论遗忘。C 项 How to make a fixed daily plan（如何制定固定的日程）——“固定、千篇一律”正是第②段说的 routine，它会让时间显得更快，与作者的建议相反。D 项 Why children love new experiences——前文讲的是孩子新经历多，并没有讨论孩子为什么喜欢新经历，而且这属于前文的话题，不是末段的延续。\n**结论**：下文最可能讲如何让日常生活变得新鲜。官方答案：A。",
           "knowledgePoint": "推理判断 · 推测下文",
           "handout": {
             "core": "推测下文只看最后一段的落脚点：do something new → 如何让生活变新鲜。",
@@ -1593,7 +1593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "These moments are full of fresh information, so our brains work hard to process it, and time feels slower.",
-          "zh": "这些时刻充满了新鲜的信息，所以我们的大脑要努力处理它们，时间也就感觉过得慢一些。",
+          "zh": "这些时刻充满了新鲜的信息，所以我们的大脑要努力处理这些信息，时间也就感觉过得慢一些。",
           "words": [
             {
               "w": "be full of",
@@ -1627,7 +1627,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As we grow older, life becomes more similar and routine, so our brains have less new information to process, and a day, a month, or even a year can feel shorter.",
-          "zh": "随着我们长大，生活变得越来越相似、越来越一成不变，所以大脑需要处理的新信息就少了，一天、一个月甚至一年都会让人感觉更短。",
+          "zh": "随着我们年龄的增长，生活变得越来越相似、越来越一成不变，所以大脑需要处理的新信息就少了，一天、一个月甚至一年都会让人感觉更短。",
           "words": [
             {
               "w": "similar",
@@ -1837,7 +1837,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Professor Hogendoorn suggests trying new things: find a new route to school, learn a new skill, or meet new people.",
-          "zh": "Hogendoorn 教授建议尝试新事物：找一条新的上学路线、学一项新技能，或者结识新朋友。",
+          "zh": "Hogendoorn 教授建议尝试新事物：找一条新的上学路线、学一项新技能，或者认识新的人。",
           "words": [
             {
               "w": "suggest doing sth.",
@@ -1866,7 +1866,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When we do something new, our brain has more new information to process, and this can make time feel longer again.",
-          "zh": "当我们做新的事情时，大脑就有更多新信息要处理，这能让时间重新感觉变长。",
+          "zh": "当我们做新的事情时，大脑就有更多新信息要处理，这能让我们重新觉得时间变长了。",
           "words": []
         }
       ]
@@ -2093,7 +2093,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some students have clear ideas about how to solve the problem, yet no one takes the first step.",
-          "zh": "有些同学对如何解决这个问题已经有了清晰的想法，却没有人迈出第一步。",
+          "zh": "有些同学对如何解决这个问题有清晰的想法，却没有人迈出第一步。",
           "words": [
             {
               "w": "solve",
@@ -2127,7 +2127,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You are willing to help, but you hesitate (犹豫) and hold back.",
-          "zh": "你愿意帮忙，却犹豫不决，迟迟不敢行动。",
+          "zh": "你愿意帮忙，却犹豫不决，退缩不前。",
           "words": [
             {
               "w": "be willing to do",
@@ -2843,7 +2843,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "E",
-          "analysis": "**① 空格位置**：第 2 段第 2 句。前一句刚引出小鼠实验，空格应交代实验的具体做法。\n**② 线索**：空前：“researchers conducted an experiment on mice.”（研究人员对小鼠进行了一项实验。）空后：“If they turned left, they got tasty chocolate milk as a prize. If they turned right, they only got sugar water.”（如果它们向左转，就能得到美味的巧克力牛奶作为奖励；向右转只能得到糖水。）——they 指小鼠；turned left / right 说明小鼠在某种通道里跑并选择方向；milk / sugar water 说明与“喝的东西”有关；后文 Over weeks of training 又提到“训练”。\n**③ 代入验证**：E 项“The mice were trained to run through a tunnel to get a drink.”（小鼠被训练穿过一条隧道去获取饮料。）run through a tunnel 解释了后文的左转、右转；a drink 对应 chocolate milk 和 sugar water；were trained 与 Over weeks of training 呼应；the mice 也让后文的 they 有了明确的指代对象。\n**④ 排除**：B 项“They hoped mice would find new ways to get drinks.”（研究人员希望小鼠找到获取饮料的新方法）——与下文“the mice always chose the correct direction”（小鼠总是选择同一个正确方向）不符，实验要看的是形成固定路线，而不是找新方法；而且 B 项的 They 指研究人员，接在后面的“If they turned left”就会变成研究人员左转，指代混乱。\n**结论**：第 42 空交代实验做法。官方答案：E。",
+          "analysis": "**① 空格位置**：第 2 段第 2 句。前一句刚引出小鼠实验，空格应交代实验的具体做法。\n**② 线索**：空前：“researchers conducted an experiment on mice.”（研究人员对小鼠进行了一项实验。）空后：“If they turned left, they got tasty chocolate milk as a prize. If they turned right, they only got sugar water.”（如果它们向左转，就能得到美味的巧克力牛奶作为奖励；向右转只能得到糖水。）——they 指小鼠；turned left / right 说明小鼠在某种通道里跑并选择方向；milk / sugar water 说明与“喝的东西”有关；后文 Over weeks of training 又提到“训练”。\n**③ 代入验证**：E 项“The mice were trained to run through a tunnel to get a drink.”（小鼠被训练跑着穿过一条隧道去获取饮料。）run through a tunnel 解释了后文的左转、右转；a drink 对应 chocolate milk 和 sugar water；were trained 与 Over weeks of training 呼应；the mice 也让后文的 they 有了明确的指代对象。\n**④ 排除**：B 项“They hoped mice would find new ways to get drinks.”（研究人员希望小鼠找到获取饮料的新方法）——与下文“the mice always chose the correct direction”（小鼠总是选择同一个正确方向）不符，实验要看的是形成固定路线，而不是找新方法；而且 B 项的 They 指研究人员，接在后面的“If they turned left”就会变成研究人员左转，指代混乱。\n**结论**：第 42 空交代实验做法。官方答案：E。",
           "knowledgePoint": "七选五 · 实验步骤与代词指代",
           "handout": {
             "core": "空后 they turned left / right → 空格先出现 the mice 和“跑、选方向”的动作。",
@@ -2893,7 +2893,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "C",
-          "analysis": "**① 空格位置**：第 4 段第 2 句。前一句说研究人员要在小鼠实验中检验这个观点，空格应说明他们想弄清什么（实验目的）。\n**② 线索**：空前：“The researchers tested this idea in the mice experiment as well.”（研究人员也在小鼠实验中检验了这一观点。）空后：“They removed the chocolate milk to see whether the mice would still follow the old routine.”（他们拿走巧克力牛奶，看小鼠是否还会按原来的路线走。）段末：“The mice had formed such a strong habit that it was hard to break.”（小鼠已经形成了非常牢固的习惯，很难改掉。）\n**③ 代入验证**：C 项“They wanted to know if habits could be broken easily.”（他们想知道习惯是否容易被打破。）They = the researchers，与空后 They removed ... 的主语一致；if habits could be broken easily 与段末 it was hard to break 一问一答，前后呼应。\n**④ 排除**：B 项“They hoped mice would find new ways to get drinks.”——实验结果是小鼠 still ran the same way（仍然跑同一条路），B 项说找新方法，与结论相反。E 项是第一轮实验的训练内容，这里已经进入检验阶段。\n**结论**：第 44 空说明实验目的：习惯是否容易被打破。官方答案：C。",
+          "analysis": "**① 空格位置**：第 4 段第 2 句。前一句说研究人员要在小鼠实验中检验这个观点，空格应说明他们想弄清什么（实验目的）。\n**② 线索**：空前：“The researchers tested this idea in the mice experiment as well.”（研究人员也在小鼠实验中检验了这一观点。）空后：“They removed the chocolate milk to see whether the mice would still follow the old routine.”（他们拿走巧克力牛奶，看小鼠是否还会照原来惯常的做法去做。）段末：“The mice had formed such a strong habit that it was hard to break.”（小鼠已经形成了非常牢固的习惯，很难改掉。）\n**③ 代入验证**：C 项“They wanted to know if habits could be broken easily.”（他们想知道习惯是否容易被打破。）They = the researchers，与空后 They removed ... 的主语一致；if habits could be broken easily 与段末 it was hard to break 一问一答，前后呼应。\n**④ 排除**：B 项“They hoped mice would find new ways to get drinks.”——实验结果是小鼠 still ran the same way（仍然跑同一条路），B 项说找新方法，与结论相反。E 项是第一轮实验的训练内容，这里已经进入检验阶段。\n**结论**：第 44 空说明实验目的：习惯是否容易被打破。官方答案：C。",
           "knowledgePoint": "七选五 · 实验目的（broken easily ↔ hard to break）",
           "handout": {
             "core": "实验目的与实验结论呼应：could be broken easily? → hard to break。",
@@ -3094,7 +3094,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|The mice were trained to run through a tunnel to get a drink.]]",
-          "zh": "小鼠被训练穿过一条隧道去获取饮料。",
+          "zh": "小鼠被训练跑着穿过一条隧道去获取饮料。",
           "words": [
             {
               "w": "train",
@@ -3342,7 +3342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They removed the chocolate milk to see whether the mice would still follow the old routine.",
-          "zh": "他们拿走了巧克力牛奶，看小鼠是否还会按原来的路线走。",
+          "zh": "他们拿走了巧克力牛奶，看小鼠是否还会照原来惯常的做法去做。",
           "words": [
             {
               "w": "remove",
@@ -3357,7 +3357,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "routine",
               "pos": "n.",
-              "zh": "惯常的做法；固定路线"
+              "zh": "惯常的做法；常规"
             }
           ],
           "grammar": [
@@ -3521,7 +3521,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "The mice were trained to run through a tunnel to get a drink.",
-          "zh": "小鼠被训练穿过一条隧道去获取饮料。"
+          "zh": "小鼠被训练跑着穿过一条隧道去获取饮料。"
         },
         {
           "key": "F",
@@ -3707,7 +3707,7 @@ window.JINAN_PAPERS.push({
           "connect ... with ... 把……与……联系起来",
           "memorize v. 记住",
           "by the way 顺便问一下",
-          "used to do 过去常常（以前）……",
+          "used to do 过去曾经……（现在已不再）；过去常常……",
           "learn from 向……学习",
           "admirable adj. 令人钦佩的"
         ],
@@ -3874,7 +3874,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "used to do",
               "pos": "phr.",
-              "zh": "过去常常（以前）……"
+              "zh": "过去曾经……（现在已不再）；过去常常……"
             }
           ],
           "grammar": [
@@ -3945,7 +3945,7 @@ window.JINAN_PAPERS.push({
               "brush n. 画笔"
             ]
           },
-          "stemZh": "第 51 空：我发现她花了很多时间______画笔到颜料里，然后再到一碗水里。",
+          "stemZh": "第 51 空：我发现她花了很多时间把画笔______进颜料里，然后再进一碗水里。",
           "optionsZh": {
             "A": "得到；使（get 的 -ing 形式）",
             "B": "放；放置（put 的 -ing 形式）",
@@ -3963,7 +3963,7 @@ window.JINAN_PAPERS.push({
             "D. move"
           ],
           "answer": "C",
-          "analysis": "**① 语境**：女儿把蘸了颜料的画笔放进水里，结果画笔上的大部分颜料……在水里了。\n**② 空格要求**：would 后接动词原形；But then 表转折：本该画到纸上的颜料，却没有留在笔上，而是“留在了水里”，与后文“wasting perfectly good paint”（浪费上好的颜料）呼应。\n**③ 逐项辨析**：A. present 呈现；赠送——不合语境；B. drop 落下；掉——颜料随画笔已经浸在水中，用“掉落”描述不贴切，而且 drop in 常作短语“顺便拜访”；C. stay 停留；留下——stay in the water 留在水里，说明颜料都被洗进了水里，白白浪费；D. move 移动——“在水里移动”说不出事情的结果。只有 C 符合。\n**④ 代入验证**：But then most of the paint on the brush would just stay in the water.（可接着画笔上的大部分颜料就都留在了水里。）\n**结论**：填 stay。官方答案：C。",
+          "analysis": "**① 语境**：女儿把蘸了颜料的画笔放进水里，结果画笔上的大部分颜料……在水里了。\n**② 空格要求**：would 后接动词原形；But then 表转折：本该画到纸上的颜料，却没有留在笔上，而是“留在水里”，与后文“wasting perfectly good paint”（浪费好端端的颜料）呼应。\n**③ 逐项辨析**：A. present 呈现；赠送——不合语境；B. drop 落下；掉——颜料随画笔已经浸在水中，用“掉落”描述不贴切，而且 drop in 常作短语“顺便拜访”；C. stay 停留；留下——stay in the water 留在水里，说明颜料都被洗进了水里，白白浪费；D. move 移动——“在水里移动”说不出事情的结果。只有 C 符合。\n**④ 代入验证**：But then most of the paint on the brush would just stay in the water.（可接着画笔上的大部分颜料就只会留在水里。）\n**结论**：填 stay。官方答案：C。",
           "knowledgePoint": "动词辨析 · stay（留在水里）",
           "handout": {
             "core": "stay in the water = 颜料留在水里（被浪费）。",
@@ -4050,7 +4050,7 @@ window.JINAN_PAPERS.push({
             "D. me"
           ],
           "answer": "C",
-          "analysis": "**① 语境**：“我”双手抱头坐在那里看着……；下一句“She kept repeating the same movement”（她一直重复着同样的动作）。\n**② 空格要求**：watching 后需要宾语；被看的人是正在玩颜料的女儿（第三人称单数、女性），用宾格 her。\n**③ 逐项辨析**：A. it 它——指物，不能指女儿；B. them 他们——复数，现场玩颜料的只有女儿一个人；C. her 她——指女儿，与下句主语 She 一致；D. me 我——主语是 I，“看着我”说不通，表示“看自己”也要用 myself。只有 C 正确。\n**④ 代入验证**：I just sat there with my hands on my head, watching her.（我只能双手抱着头坐在那里，看着她。）\n**结论**：填 her。官方答案：C。",
+          "analysis": "**① 语境**：“我”双手抱头坐在那里看着……；下一句“She kept repeating the same movement”（她一直重复着同样的动作）。\n**② 空格要求**：watching 后需要宾语；被看的人是正在玩颜料的女儿（第三人称单数、女性），用宾格 her。\n**③ 逐项辨析**：A. it 它——指物，不能指女儿；B. them 他们——复数，现场玩颜料的只有女儿一个人；C. her 她——指女儿，与下句主语 She 一致；D. me 我——主语是 I，“看着我”说不通，表示“看自己”也要用 myself。只有 C 正确。\n**④ 代入验证**：I just sat there with my hands on my head, watching her.（我只是双手抱着头坐在那里，看着她。）\n**结论**：填 her。官方答案：C。",
           "knowledgePoint": "代词辨析 · 宾格 her",
           "handout": {
             "core": "watch + 宾格；被看的是女儿 → her。",
@@ -4061,7 +4061,7 @@ window.JINAN_PAPERS.push({
               "repeat v. 重复"
             ]
           },
-          "stemZh": "第 55 空：我只能双手抱着头坐在那里，看着______。",
+          "stemZh": "第 55 空：我只是双手抱着头坐在那里，看着______。",
           "optionsZh": {
             "A": "它",
             "B": "他们；她们；它们（宾格）",
@@ -4108,7 +4108,7 @@ window.JINAN_PAPERS.push({
             "D. excited"
           ],
           "answer": "A",
-          "analysis": "**① 语境**：上段妈妈还觉得“this girl is hopeless”（这孩子没救了）；本段 however 转折，女儿喊道“我把粉色和蓝色混在一起，就变成紫色了！”\n**② 空格要求**：形容词作表语，描写妈妈听到这句话时的心情；however 提示情感出现反转，下句“I had thought ... but she actually had learned something”（我原以为……其实她学到了东西）强调“出乎意料”。\n**③ 逐项辨析**：A. surprised 惊讶的——原以为女儿在浪费颜料，没想到她发现了混色的规律，出乎意料；B. angry 生气的——女儿说出了新发现，没有理由生气；C. sorry 难过的；抱歉的——与情境不符；D. excited 兴奋的——后文强调的是“原以为……其实……”的意外感，而不是兴奋。A 最贴切。\n**④ 代入验证**：I was so surprised when I heard what she said.（听到她说的话，我非常惊讶。）\n**结论**：填 surprised。官方答案：A。",
+          "analysis": "**① 语境**：上段妈妈还觉得“this girl is hopeless”（这女孩没救了）；本段 however 转折，女儿喊道“我把粉色和蓝色混在一起，就变成紫色了！”\n**② 空格要求**：形容词作表语，描写妈妈听到这句话时的心情；however 提示情感出现反转，下句“I had thought ... but she actually had learned something”（我原以为……其实她学到了东西）强调“出乎意料”。\n**③ 逐项辨析**：A. surprised 惊讶的——原以为女儿在浪费颜料，没想到她发现了混色的规律，出乎意料；B. angry 生气的——女儿说出了新发现，没有理由生气；C. sorry 难过的；抱歉的——与情境不符；D. excited 兴奋的——后文强调的是“原以为……其实……”的意外感，而不是兴奋。A 最贴切。\n**④ 代入验证**：I was so surprised when I heard what she said.（听到她说的话，我非常惊讶。）\n**结论**：填 surprised。官方答案：A。",
           "knowledgePoint": "形容词辨析 · 情感反转（surprised）",
           "handout": {
             "core": "however + I had thought ... but actually ... → surprised（意外）。",
@@ -4137,7 +4137,7 @@ window.JINAN_PAPERS.push({
             "D. or"
           ],
           "answer": "C",
-          "analysis": "**① 语境**：“我”原以为她在浪费上好的颜料和纸张，……她其实学到了东西。\n**② 空格要求**：空格连接两个分句：前句 I had thought（我原以为，过去完成时表示过去的看法）与后句 actually（实际上）意思相反，需要表转折的连词。\n**③ 逐项辨析**：A. so 所以（表结果）；B. if 如果（表条件）；C. but 但是（表转折）；D. or 或者；否则。前后是“原以为浪费”与“其实学到了东西”的对比，只有 C 符合。\n**④ 代入验证**：I had thought that she was wasting perfectly good paint and paper, but she actually had learned something.（我原以为她在浪费上好的颜料和纸张，但她其实学到了东西。）\n**结论**：填 but。官方答案：C。",
+          "analysis": "**① 语境**：“我”原以为她在浪费好端端的颜料和纸张，……她其实学到了东西。\n**② 空格要求**：空格连接两个分句：前句 I had thought（我原以为，过去完成时表示过去的看法）与后句 actually（实际上）意思相反，需要表转折的连词。\n**③ 逐项辨析**：A. so 所以（表结果）；B. if 如果（表条件）；C. but 但是（表转折）；D. or 或者；否则。前后是“原以为浪费”与“其实学到了东西”的对比，只有 C 符合。\n**④ 代入验证**：I had thought that she was wasting perfectly good paint and paper, but she actually had learned something.（我原以为她在浪费好端端的颜料和纸张，但她其实学到了东西。）\n**结论**：填 but。官方答案：C。",
           "knowledgePoint": "连词辨析 · 转折 but",
           "handout": {
             "core": "I had thought ... + actually ... → 转折 but。",
@@ -4148,7 +4148,7 @@ window.JINAN_PAPERS.push({
               "perfectly adv. 十分；完全地"
             ]
           },
-          "stemZh": "第 58 空：我原以为她在浪费上好的颜料和纸张，______她其实学到了东西。",
+          "stemZh": "第 58 空：我原以为她在浪费好端端的颜料和纸张，______她其实学到了东西。",
           "optionsZh": {
             "A": "所以",
             "B": "如果",
@@ -4456,7 +4456,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But then most of the paint on the brush would just [[52|stay]] in the water.",
-          "zh": "可接着画笔上的大部分颜料就都留在了水里。",
+          "zh": "可接着画笔上的大部分颜料就只会留在水里。",
           "words": [
             {
               "w": "stay",
@@ -4541,7 +4541,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I just sat there with my hands on my head, watching [[55|her]].",
-          "zh": "我只能双手抱着头坐在那里，看着她。",
+          "zh": "我只是双手抱着头坐在那里，看着她。",
           "words": [],
           "grammar": [
             {
@@ -4612,7 +4612,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was thinking, \"Oh my god, this girl is hopeless.\"",
-          "zh": "我心想：“天哪，这孩子真是没救了。”",
+          "zh": "我心想：“天哪，这女孩真是没救了。”",
           "words": [
             {
               "w": "hopeless",
@@ -4677,7 +4677,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I had thought that she was wasting perfectly good paint and paper, [[58|but]] she actually had learned something.",
-          "zh": "我原以为她在浪费上好的颜料和纸张，但她其实学到了东西。",
+          "zh": "我原以为她在浪费好端端的颜料和纸张，但她其实学到了东西。",
           "words": [
             {
               "w": "waste",
@@ -4849,7 +4849,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I often ask her how, and she tells me, \"I pressed this, and I pressed that, and then it happened magically.\"",
-          "zh": "我常常问她是怎么做到的，她就告诉我：“我按了这个，又按了那个，然后它就神奇地出来了。”",
+          "zh": "我常常问她是怎么做到的，她就告诉我：“我按了这个，又按了那个，然后它就神奇地发生了。”",
           "words": [
             {
               "w": "happen",
@@ -5052,7 +5052,7 @@ window.JINAN_PAPERS.push({
           "num": 66,
           "stem": "第 66 空：This man could not move his hands or legs by ______ (he) for many years.",
           "answer": "himself",
-          "analysis": "**① 句子结构**：主干是 This man could not move his hands or legs（这个男人不能活动手脚）；by ___ 是介词短语，作方式状语，空格作介词 by 的宾语。\n**② 判断形式**：by oneself 是固定搭配，意为“独自；靠自己”；oneself 要和主语保持一致——主语 This man 是第三人称单数、男性，所以用反身代词 himself。\n**③ 得出答案**：he → himself（he 的反身代词）。\n**④ 代入验证**：This man could not move his hands or legs by himself for many years.（多年来，这个男人都无法靠自己活动手脚。）\n**结论**：官方答案：himself。",
+          "analysis": "**① 句子结构**：主干是 This man could not move his hands or legs（这个男人不能活动手和腿）；by ___ 是介词短语，作方式状语，空格作介词 by 的宾语。\n**② 判断形式**：by oneself 是固定搭配，意为“独自；靠自己”；oneself 要和主语保持一致——主语 This man 是第三人称单数、男性，所以用反身代词 himself。\n**③ 得出答案**：he → himself（he 的反身代词）。\n**④ 代入验证**：This man could not move his hands or legs by himself for many years.（多年来，这个男人都无法靠自己活动手和腿。）\n**结论**：官方答案：himself。",
           "knowledgePoint": "阅读填空 · 反身代词（by himself）",
           "handout": {
             "core": "by oneself 靠自己；oneself 随主语变化：This man → himself。",
@@ -5064,7 +5064,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "himself"
-          ]
+          ],
+          "stemZh": "第 66 空：多年来，这个男人都无法靠______ (he) 活动手和腿。"
         },
         {
           "num": 67,
@@ -5082,7 +5083,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "of"
-          ]
+          ],
+          "stemZh": "第 67 空：______医生们做这样一台特殊的手术，是非常勇敢的。"
         },
         {
           "num": 68,
@@ -5101,13 +5103,14 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "discoveries"
-          ]
+          ],
+          "stemZh": "第 68 空：这一领域已经有了大量新______ (discover)。"
         },
         {
           "num": 69,
           "stem": "第 69 空：Some people often wonder ______ this new technology can help students learn better or not.",
           "answer": "whether",
-          "analysis": "**① 句子结构**：主干是 Some people often wonder（有些人常常想知道）；空格后的 this new technology can help students learn better or not 是 wonder 的宾语从句，空格填引导词。\n**② 判断形式**：本空没有提示词。宾语从句中主语（this new technology）、谓语（can help）、宾语都齐全，只缺“是否”的意思；句末有 or not，与之构成 whether ... or not（是否）。\n**③ 得出答案**：表示“是否”且与 or not 呼应 → whether。初中阶段与 or not 连用时统一用 whether，最为稳妥。\n**④ 代入验证**：Some people often wonder whether this new technology can help students learn better or not.（有些人常常想知道这项新技术能否帮助学生学得更好。）\n**结论**：官方答案：whether。",
+          "analysis": "**① 句子结构**：主干是 Some people often wonder（有些人常常想知道）；空格后的 this new technology can help students learn better or not 是 wonder 的宾语从句，空格填引导词。\n**② 判断形式**：本空没有提示词。宾语从句中主语（this new technology）、谓语（can help）、宾语都齐全，只缺“是否”的意思；句末有 or not，与之构成 whether ... or not（是否）。\n**③ 得出答案**：表示“是否”且与 or not 呼应 → whether。初中阶段与 or not 连用时统一用 whether，最为稳妥。\n**④ 代入验证**：Some people often wonder whether this new technology can help students learn better or not.（有些人常常想知道这项新技术是否能帮助学生学得更好。）\n**结论**：官方答案：whether。",
           "knowledgePoint": "阅读填空 · 宾语从句引导词（whether ... or not）",
           "handout": {
             "core": "从句不缺成分 + 句末 or not → whether ... or not（是否）。",
@@ -5120,13 +5123,14 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "whether"
-          ]
+          ],
+          "stemZh": "第 69 空：有些人常常想知道这项新技术______能帮助学生学得更好。"
         },
         {
           "num": 70,
           "stem": "第 70 空：In the past few months, over 200 companies ______ (join) this new area.",
           "answer": "have joined",
-          "analysis": "**① 句子结构**：主语是 over 200 companies（200 多家公司），宾语是 this new area（这个新领域），空格作谓语。\n**② 判断形式**：时间状语 In the past few months（在过去的几个月里）是现在完成时的标志，表示从过去到现在已经发生的情况；主语 companies 是复数 → 助动词用 have。\n**③ 得出答案**：join → have joined（have + 过去分词；join 是规则动词，加 -ed）。\n**④ 代入验证**：In the past few months, over 200 companies have joined this new area.（在过去的几个月里，已有200多家公司进入了这个新领域。）\n**结论**：官方答案：have joined。",
+          "analysis": "**① 句子结构**：主语是 over 200 companies（200 多家公司），宾语是 this new area（这个新领域），空格作谓语。\n**② 判断形式**：时间状语 In the past few months（在过去的几个月里）是现在完成时的标志，表示从过去到现在已经发生的情况；主语 companies 是复数 → 助动词用 have。\n**③ 得出答案**：join → have joined（have + 过去分词；join 是规则动词，加 -ed）。\n**④ 代入验证**：In the past few months, over 200 companies have joined this new area.（在过去的几个月里，已有200多家公司加入了这个新领域。）\n**结论**：官方答案：have joined。",
           "knowledgePoint": "阅读填空 · 现在完成时（in the past few months）",
           "handout": {
             "core": "in the past few months / years → 现在完成时 have / has done。",
@@ -5139,7 +5143,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "have joined"
-          ]
+          ],
+          "stemZh": "第 70 空：在过去的几个月里，200多家公司______ (join) 这个新领域。"
         },
         {
           "num": 71,
@@ -5158,7 +5163,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "are caught"
-          ]
+          ],
+          "stemZh": "第 71 空：来自大脑的微弱信号被医生们非常仔细地______ (catch)。"
         },
         {
           "num": 72,
@@ -5177,7 +5183,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "wonderful"
-          ]
+          ],
+          "stemZh": "第 72 空：一位医生说：“我们能看到病人一天天地好起来。这真是______ (wonder)。”"
         },
         {
           "num": 73,
@@ -5196,13 +5203,14 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "wisely"
-          ]
+          ],
+          "stemZh": "第 73 空：专家们说，我们必须______ (wise) 使用这项技术，绝不能伤害任何人。"
         },
         {
           "num": 74,
           "stem": "第 74 空：With more research in the future, scientists ______ (create) more useful tools to help patients.",
           "answer": "will create",
-          "analysis": "**① 句子结构**：主语是 scientists，宾语是 more useful tools，空格作谓语；With more research in the future 是状语。\n**② 判断形式**：in the future（将来）表示将来的时间 → 一般将来时 will + 动词原形；下一句“If we do, it will make a big ...”也用 will，时态一致。\n**③ 得出答案**：create → will create。（be going to 也能表示将来，are going to create 在语法上同样正确，可视为正确答案；官方答案为 will create。）\n**④ 代入验证**：With more research in the future, scientists will create more useful tools to help patients.（随着将来研究的深入，科学家们将创造出更多有用的工具来帮助病人。）\n**结论**：官方答案：will create。",
+          "analysis": "**① 句子结构**：主语是 scientists，宾语是 more useful tools，空格作谓语；With more research in the future 是状语。\n**② 判断形式**：in the future（将来）表示将来的时间 → 一般将来时 will + 动词原形；下一句“If we do, it will make a big ...”也用 will，时态一致。\n**③ 得出答案**：create → will create。（be going to 也能表示将来，are going to create 在语法上同样正确，可视为正确答案；官方答案为 will create。）\n**④ 代入验证**：With more research in the future, scientists will create more useful tools to help patients.（随着将来研究的增多，科学家们将创造出更多有用的工具来帮助病人。）\n**结论**：官方答案：will create。",
           "knowledgePoint": "阅读填空 · 一般将来时（in the future）",
           "handout": {
             "core": "in the future → will + 动词原形。",
@@ -5217,7 +5225,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "will create",
             "are going to create"
-          ]
+          ],
+          "stemZh": "第 74 空：随着将来研究的增多，科学家们______ (create) 更多有用的工具来帮助病人。"
         },
         {
           "num": 75,
@@ -5236,7 +5245,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "difference"
-          ]
+          ],
+          "stemZh": "第 75 空：如果我们做到了，这将对许多人的生活产生重大______ (different)。"
         }
       ],
       "handout": {
@@ -5306,7 +5316,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "This man could not move his hands or legs by [[66|himself]] for many years.",
-          "zh": "多年来，这个男人都无法靠自己活动手脚。",
+          "zh": "多年来，这个男人都无法靠自己活动手和腿。",
           "words": [
             {
               "w": "by oneself",
@@ -5451,7 +5461,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some people often wonder [[69|whether]] this new technology can help students learn better or not.",
-          "zh": "有些人常常想知道这项新技术能否帮助学生学得更好。",
+          "zh": "有些人常常想知道这项新技术是否能帮助学生学得更好。",
           "words": [
             {
               "w": "wonder",
@@ -5546,7 +5556,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In the past few months, over 200 companies [[70|have joined]] this new area.",
-          "zh": "在过去的几个月里，已有200多家公司进入了这个新领域。",
+          "zh": "在过去的几个月里，已有200多家公司加入了这个新领域。",
           "words": [
             {
               "w": "in the past few months",
@@ -5741,7 +5751,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "With more research in the future, scientists [[74|will create]] more useful tools to help patients.",
-          "zh": "随着将来研究的深入，科学家们将创造出更多有用的工具来帮助病人。",
+          "zh": "随着将来研究的增多，科学家们将创造出更多有用的工具来帮助病人。",
           "words": [
             {
               "w": "research",
@@ -5808,7 +5818,7 @@ window.JINAN_PAPERS.push({
           "num": 76,
           "stem": "A: ________________________?\nB: I often learn it by watching films and repeating dialogues from the native speakers.",
           "answer": "How do you learn English?",
-          "analysis": "**① 情境**：图中一个男孩坐在书桌前，面前有屏幕，正在学习。B 答：“I often learn it by watching films and repeating dialogues from the native speakers.”（我常常通过看电影、跟读母语者的对话来学它。）A 的问句空缺。\n**② 句型**：答句用“by + 动词 -ing”说明学习的方式 → 问句用 How 询问方式；答句是一般现在时、主语是 I → 问句用 How do you ...?；learn it 中的 it 指一门语言，看电影、跟读 native speakers（母语者）的对话，结合九上 Unit 1“学习方法”话题，可确定是学英语，问句中要把 English 说出来，答句的 it 才有指代对象。\n**③ 参考表达**：How do you learn English? / How do you study English? / How do you usually learn English?\n官方参考答案：How do you learn English?（或 How do you study English?）",
+          "analysis": "**① 情境**：图中一个男孩坐在书桌前，面前有屏幕，正在学习。B 答：“I often learn it by watching films and repeating dialogues from the native speakers.”（我经常通过看电影和跟读母语人士的对话来学习它。）A 的问句空缺。\n**② 句型**：答句用“by + 动词 -ing”说明学习的方式 → 问句用 How 询问方式；答句是一般现在时、主语是 I → 问句用 How do you ...?；learn it 中的 it 指一门语言，看电影、跟读 native speakers（母语者）的对话，结合九上 Unit 1“学习方法”话题，可确定是学英语，问句中要把 English 说出来，答句的 it 才有指代对象。\n**③ 参考表达**：How do you learn English? / How do you study English? / How do you usually learn English?\n官方参考答案：How do you learn English?（或 How do you study English?）",
           "knowledgePoint": "情境运用 · How 询问方式（by doing 作答）",
           "handout": {
             "core": "by + doing 回答方式 → How do you ...? 提问。",
@@ -5828,7 +5838,65 @@ window.JINAN_PAPERS.push({
             "How do you often study English?",
             "How do you learn English well?",
             "How do you study English well?"
-          ]
+          ],
+          "stemZh": "A：______？\nB：我经常通过看电影和跟读母语人士的对话来学习它。",
+          "sit": {
+            "en": "How do you learn English?",
+            "zh": "你是怎样学英语的？",
+            "see": "图里有一个男孩坐在桌前学习，桌上摊着书本。",
+            "ask": "B 回答 I often learn it by watching films …（我经常通过看电影……来学习它）。by（通过）后面说的是方法，所以 A 问的是“怎样学”，用 How 开头。\nB 还说到跟读 native speakers（母语人士）的对话，说明 it（它）是一门语言。我们在学校学的是英语，所以写 English。\nB 说的是 often（经常）做的事，所以 A 用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "How",
+                "怎样",
+                "How 是“怎样”，问做事的方法，放在句子最前面。"
+              ],
+              [
+                "do you",
+                "你",
+                "B 说的是 I（我），A 问对方，要换成 you（你）。问平时的事，在 you 前面加 do。"
+              ],
+              [
+                "learn",
+                "学",
+                "learn 是“学习”，B 的回答里也用了这个词。前面有 do，所以用原形。"
+              ],
+              [
+                "English",
+                "英语",
+                "English 是“英语”。语言的名称，第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "How do you study English?",
+                "study 也是“学习”"
+              ],
+              [
+                "How do you usually learn English?",
+                "加了 usually（通常），放在 learn 前面"
+              ]
+            ],
+            "e": "不要漏掉 do，写成 How you learn English? 也不要用 What 开头，What（什么）问的是学什么，B 回答的却是学习的方法。",
+            "k": "问做事的方法：How do you + 动词原形 …?",
+            "w": [
+              [
+                "learn",
+                "v.",
+                "学习"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过（后面接动词 -ing）"
+              ],
+              [
+                "native speaker",
+                "phr.",
+                "母语人士"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -5861,7 +5929,65 @@ window.JINAN_PAPERS.push({
             "I usually pay with my smartphone.",
             "I usually pay by tapping my phone.",
             "My usual way of paying is by phone."
-          ]
+          ],
+          "stemZh": "A：你通常的付款方式是什么？\nB：______。",
+          "sit": {
+            "en": "I usually pay by phone.",
+            "zh": "我通常用手机付款。",
+            "see": "图里是一台收款用的设备，上面的字里能看出“支付”两个字，右边有一个圆形的地方。",
+            "ask": "A 问 What's your usual way of paying?（你通常的付款方式是什么？）问的是用什么付款。图里这种设备，付款时拿手机碰一下圆形的地方就行，所以答案是用手机付款。\nA 说的是 usual（通常的），问的是平时的习惯，所以 B 用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 your（你的），B 回答自己的情况，用 I（我）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "A 用的是 usual（通常的），这里要说“通常怎么做”，加 ly 写成 usually。它放在动词 pay 前面。"
+              ],
+              [
+                "pay",
+                "付款",
+                "pay 是“付款”。说平时的习惯，主语是 I，所以用原形，不加 s。"
+              ],
+              [
+                "by phone",
+                "用手机",
+                "by + 工具，是“用……这种方式”。by 后面直接写 phone，不加 a，也不加 my。"
+              ]
+            ],
+            "also": [
+              [
+                "I usually pay with my phone.",
+                "with 是“用”，后面要写 my phone（我的手机）"
+              ],
+              [
+                "I usually use my phone to pay.",
+                "use … to pay 是“用……来付款”"
+              ]
+            ],
+            "e": "不要写成 I usually pay by my phone。用 by 的时候，后面直接写 phone。想写 my phone，前面就要换成 with。",
+            "k": "说平时用什么付款：I usually pay by + 方式",
+            "w": [
+              [
+                "pay",
+                "v.",
+                "付款"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ],
+              [
+                "by phone",
+                "phr.",
+                "用手机；用电话"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -5894,7 +6020,60 @@ window.JINAN_PAPERS.push({
             "Did you use to get to work by bus?",
             "Did you use to ride the bus?",
             "Did you use to take the bus before?"
-          ]
+          ],
+          "stemZh": "A：______？\nB：是的，但现在我坐地铁。它比以前更快。",
+          "sit": {
+            "en": "Did you use to take the bus?",
+            "zh": "你过去常坐公交车吗？",
+            "see": "图分成左右两半。左边写着“过去”，一个人站在公交车旁边；右边写着“现在”，一个人站在站台上，旁边是地铁。",
+            "ask": "B 回答 Yes（是的），说明 A 问的是“是不是这样”。\nB 又说 but now I take the subway（但现在我坐地铁），说明 A 问的是过去坐什么车。看图的左边，过去坐的是公交车。\n说“过去常做某事”，用 used to + 动词原形（动词本来的样子）。",
+            "parts": [
+              [
+                "Did you",
+                "你",
+                "问过去的事，在 you 前面加 Did。B 说的是 I（我），A 问对方，要用 you（你）。"
+              ],
+              [
+                "use to",
+                "过去常",
+                "used to 是“过去常常”，意思是现在不这样了。前面已经有 Did，used 就变回原形 use。"
+              ],
+              [
+                "take",
+                "坐",
+                "take 后面接交通工具，是“乘，坐”。use to 后面的动词用原形，所以 take 不用变。"
+              ],
+              [
+                "the bus",
+                "公交车",
+                "bus 是“公交车”。坐公交车是 take the bus，也可以说 take a bus。"
+              ]
+            ],
+            "also": [
+              [
+                "Did you use to take the bus to school?",
+                "多说了去哪里：to school（去学校）"
+              ],
+              [
+                "Did you use to go to school by bus?",
+                "用 go to … by bus，是“坐公交车去……”，by 后面不加 the"
+              ]
+            ],
+            "e": "不要写成 Did you used to take the bus? 前面有了 Did，后面要用原形 use，去掉 d。也不要写成 Do you take the bus?，B 说 but now（但现在），说明 A 问的是过去。",
+            "k": "问过去是不是常做某事：Did you use to + 动词原形 …?",
+            "w": [
+              [
+                "used to do",
+                "phr.",
+                "过去常常做某事"
+              ],
+              [
+                "take the bus",
+                "phr.",
+                "坐公交车"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -5927,7 +6106,55 @@ window.JINAN_PAPERS.push({
             "I'm looking up these words in a dictionary.",
             "I'm using a dictionary to look them up.",
             "I am using a dictionary to look them up."
-          ]
+          ],
+          "stemZh": "A：你在做什么，Amanda？\nB：我遇到了一些生词。______。",
+          "sit": {
+            "en": "I'm looking them up in a dictionary.",
+            "zh": "我正在用词典查它们。",
+            "see": "图里有一个女孩坐在桌前，低头翻看一本打开的书，桌上还有别的书。",
+            "ask": "A 问 What are you doing, Amanda?（你在做什么，Amanda？）问的是现在正在做的事，所以 B 用现在进行时：am / is / are + 动词的 -ing 形式。\nB 先说 I've met some new words（我遇到了一些生词）。遇到生词，又在翻书，可以知道她在查词典。",
+            "parts": [
+              [
+                "I'm",
+                "我正在",
+                "I'm 是 I am 的缩写。am 后面接 looking，表示“正在”。"
+              ],
+              [
+                "looking them up",
+                "查它们",
+                "look up 是“查（词典、资料）”。正在做，所以写成 looking。them（它们）代替前面的 some new words（一些生词），要放在 look 和 up 中间。"
+              ],
+              [
+                "in a dictionary",
+                "用词典",
+                "dictionary 是“词典”，说的是一本词典，前面加 a。中文说“用词典查”，英文的说法是“在词典里查”，所以前面用 in（在……里）。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm looking up the new words in a dictionary.",
+                "不用 them，写出 the new words（这些生词），可以放在 up 后面"
+              ],
+              [
+                "I'm looking them up in my dictionary.",
+                "my dictionary 是“我的词典”，有了 my 就不加 a"
+              ]
+            ],
+            "e": "不要写成 I'm looking up them。them（它们）和 it（它）这样的小词，只能放在 look 和 up 中间，写成 look them up。",
+            "k": "查生词：look + them / it + up + in a dictionary",
+            "w": [
+              [
+                "look up",
+                "phr.",
+                "查（词典、资料）"
+              ],
+              [
+                "dictionary",
+                "n.",
+                "词典"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -5951,8 +6178,68 @@ window.JINAN_PAPERS.push({
             "When was the camera first invented?",
             "When was this camera invented?",
             "When were cameras invented?",
-            "When did people invent the camera?"
-          ]
+            "When did people invent the camera?",
+            "What year was the camera invented?",
+            "In which year was the camera invented?"
+          ],
+          "stemZh": "A：______？\nB：在1839年。这项发明使人们能够记录下一个个瞬间。",
+          "sit": {
+            "en": "When was the camera invented?",
+            "zh": "照相机是什么时候发明的？",
+            "see": "图里有一位穿深色礼服的男士，站在一台老式照相机旁边。",
+            "ask": "B 回答 In 1839（在 1839 年），这是一个时间，所以 A 问的是“什么时候”，用 When 开头。\nB 又说 This invention made it possible to record moments（这项发明使人们能够记录下一个个瞬间）。能记录瞬间的发明，就是图里的照相机。\n照相机是被人发明的，又是过去的事，所以用 was + invented，意思是“被发明”。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，问时间，放在句子最前面。"
+              ],
+              [
+                "was",
+                "是",
+                "was 和后面的 invented 合起来，表示“被发明”。the camera 是一样东西，又是过去的事，所以用 was。变成问句时，was 放到 the camera 前面。"
+              ],
+              [
+                "the camera",
+                "照相机",
+                "camera 是“照相机”。这里用 the camera 代表照相机这种东西。"
+              ],
+              [
+                "invented",
+                "发明",
+                "原形是 invent（发明）。was 后面接过去分词（这里表示“被……”的形式），加 ed，写成 invented。"
+              ]
+            ],
+            "also": [
+              [
+                "When was the first camera invented?",
+                "the first camera 是“第一台照相机”"
+              ],
+              [
+                "When did people invent the camera?",
+                "主语换成 people（人们），是人们去发明，所以用 did … invent"
+              ]
+            ],
+            "e": "不要写成 When did the camera invent? 这样写，意思成了照相机自己去发明。照相机是被人发明的，要写 was … invented。",
+            "k": "问某物是什么时候发明的：When was + 东西 + invented?",
+            "w": [
+              [
+                "invent",
+                "v.",
+                "发明"
+              ],
+              [
+                "camera",
+                "n.",
+                "照相机"
+              ],
+              [
+                "invention",
+                "n.",
+                "发明；发明的东西"
+              ]
+            ]
+          }
         }
       ],
       "handout": {
@@ -6255,7 +6542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
-          "zh": "我想对她说：“谢谢您在我都不相信自己的时候，依然相信我。”",
+          "zh": "我想对她说：“谢谢您在我不相信自己的时候相信我。”",
           "words": [
             {
               "w": "thank sb. for doing sth.",
@@ -6392,7 +6679,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "写想对她说的话：用直接引语收尾",
-            "detail": "要点 4 要的是“对她说的话”，最清楚的写法是 I want to say to her, \"…\"：引号前用逗号，引号里第一个词大写，句末的句号放在引号里面。引号里是对老师当面说话，所以用 you。内容不要空喊 You are the best teacher.，而是说出她改变我的关键：Thank you for believing in me when I didn't believe in myself.（谢谢您在我都不相信自己的时候依然相信我）。thank sb. for doing sth. 中 for 是介词，后面接动名词 believing；believe in sb. 是“信任某人、相信某人的能力”，比 believe sb.（相信某人说的话）更贴切；when 引导的时间状语从句把“她相信我”和“我不相信自己”放在一起对比。",
+            "detail": "要点 4 要的是“对她说的话”，最清楚的写法是 I want to say to her, \"…\"：引号前用逗号，引号里第一个词大写，句末的句号放在引号里面。引号里是对老师当面说话，所以用 you。内容不要空喊 You are the best teacher.，而是说出她改变我的关键：Thank you for believing in me when I didn't believe in myself.（谢谢您在我不相信自己的时候相信我）。thank sb. for doing sth. 中 for 是介词，后面接动名词 believing；believe in sb. 是“信任某人、相信某人的能力”，比 believe sb.（相信某人说的话）更贴切；when 引导的时间状语从句把“她相信我”和“我不相信自己”放在一起对比。",
             "write": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
             "why": "一句话完成要点 4，又呼应开头的 never gives up on her students 和全文“从害羞到自信”的主线，结尾有真情实感，不空洞。"
           },
@@ -6599,7 +6886,7 @@ window.JINAN_PAPERS.push({
             "zh": "信任；相信（某人的能力）",
             "note": "believe sb. 相信某人说的话",
             "inEssay": "when I didn't believe in myself",
-            "inEssayZh": "在我都不相信自己的时候"
+            "inEssayZh": "在我不相信自己的时候"
           }
         ],
         "keySentences": [
@@ -6629,7 +6916,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I want to say to her, \"Thank you for believing in me when I didn't believe in myself.\"",
-            "zh": "我想对她说：“谢谢您在我都不相信自己的时候，依然相信我。”",
+            "zh": "我想对她说：“谢谢您在我不相信自己的时候相信我。”",
             "pattern": "I want to say to sb., \"Thank you for doing … when …\"",
             "note": "写“想对某人说的话”用直接引语最清楚；thank sb. for doing 后面加一个 when 从句，感谢就具体了。迁移：I want to say to my mom, \"Thank you for standing by me when I failed.\""
           }

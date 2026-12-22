@@ -19,7 +19,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "第一部分 听力（1–20 题 · 官方答案 + 听前预测技巧）",
+      "title": "第一部分 听力（1–20 题）",
       "type": "mcq",
       "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–20 题根据所听内容回答问题。本站暂未附录音。",
       "questions": [
@@ -1321,7 +1321,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "野火发生时，我们应该去哪里？",
           "optionsZh": {
             "A": "山顶。",
-            "B": "许多高大树木下面的空地。",
+            "B": "许多高大树木下面的地方。",
             "C": "有火坑的地面。",
             "D": "有很多水的地方。"
           }
@@ -1659,7 +1659,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "On the bed, her little boy is ill.",
-          "zh": "床上，她的小儿子病了。",
+          "zh": "床上，她年幼的儿子病了。",
           "words": [
             {
               "w": "ill",
@@ -1671,7 +1671,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He's asking for oranges.",
-          "zh": "他想要橙子吃。",
+          "zh": "他在要橙子吃。",
           "words": [
             {
               "w": "ask for",
@@ -1708,12 +1708,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "How poor they are!",
-          "zh": "他们多么可怜啊！",
+          "zh": "他们多么贫穷啊！",
           "words": [
             {
               "w": "poor",
               "pos": "adj.",
-              "zh": "贫穷的；可怜的"
+              "zh": "贫穷的"
             }
           ],
           "grammar": [
@@ -1727,7 +1727,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Little Swallow, could you please take the red jewel (珠宝) from my sword (剑) to <u>them</u>?\" answers the prince.",
-          "zh": "小燕子，你能把我剑上的那颗红宝石取下来，送给他们吗？”王子回答道。",
+          "zh": "小燕子，能请你把我剑上的那颗红宝石取下来，送给他们吗？”王子回答道。",
           "words": [
             {
               "w": "jewel",
@@ -1976,7 +1976,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · 代词指代",
-          "analysis": "**① 读题**：代词指代题。问第 4 段画线词 them 指代什么 → 回到 them 所在句，再往前找复数的人或物，最后用后文验证。\n**② 定位**：第 4 段末句：“Little Swallow, could you please take the red jewel from my sword to them?”（小燕子，你能把我剑上的红宝石送给他们吗？）前一句：“How poor they are!”（他们多么可怜啊！）\n**③ 推理**：them 与前一句的 they 指同一对象；王子前面描述的是“一个在桌边做衣服的女人（a woman）”和“她生病的小儿子（her little boy）”——这对穷苦母子就是 they / them。第 5 段燕子“flies into the woman's room and puts it near the boy's bed”（飞进女人的房间，把宝石放在男孩床边），宝石正是送给这对母子的 → them = C 项 The boy and his mom。\n**④ 排除**：A 项 Oranges and water 是男孩想要的东西和妈妈仅有的东西，不能作“送宝石”的对象；B 项 The jewel and the sword 是要送的东西和宝石所在的位置，take ... to them 中 them 是接收者，不是物品本身；D 项 The woman's new clothes 是给富人做的衣服，与“送宝石”无关。\n**结论**：them 指那位母亲和她的儿子。官方答案：C。",
+          "analysis": "**① 读题**：代词指代题。问第 4 段画线词 them 指代什么 → 回到 them 所在句，再往前找复数的人或物，最后用后文验证。\n**② 定位**：第 4 段末句：“Little Swallow, could you please take the red jewel from my sword to them?”（小燕子，能请你把我剑上的那颗红宝石取下来，送给他们吗？）前一句：“How poor they are!”（他们多么贫穷啊！）\n**③ 推理**：them 与前一句的 they 指同一对象；王子前面描述的是“一个在桌边做衣服的女人（a woman）”和“她生病的年幼儿子（her little boy）”——这对穷苦母子就是 they / them。第 5 段燕子“flies into the woman's room and puts it near the boy's bed”（飞进女人的房间，把宝石放在男孩床边），宝石正是送给这对母子的 → them = C 项 The boy and his mom。\n**④ 排除**：A 项 Oranges and water 是男孩想要的东西和妈妈仅有的东西，不能作“送宝石”的对象；B 项 The jewel and the sword 是要送的东西和宝石所在的位置，take ... to them 中 them 是接收者，不是物品本身；D 项 The woman's new clothes 是给富人做的衣服，与“送宝石”无关。\n**结论**：them 指那位母亲和她的儿子。官方答案：C。",
           "handout": {
             "core": "代词指代：前找对象，后找验证（宝石最后放在男孩床边）。",
             "trap": "B 项 jewel、sword 就在 them 同一句，最近的名词不一定是指代对象。",
@@ -2077,7 +2077,7 @@ window.JINAN_PAPERS.push({
         "corePoints": [
           "故事线：寒夜里疲倦的燕子落在王子脚边 → 以为下雨，其实是王子在流泪 → 王子讲述穷苦母子的遭遇，请燕子送宝石 → 燕子取下宝石送到男孩床边 → 回来后觉得温暖，安然入睡。",
           "情绪题对准时间点：tired（刚到时）→ surprised / confused（看到泪水时）→ warm（帮助别人之后）。",
-          "代词指代题：them 与前句 they 同指，向前找“女人和她的小儿子”，再用第 5 段“放在男孩床边”验证。",
+          "代词指代题：them 与前句 they 同指，向前找“女人和她年幼的儿子”，再用第 5 段“放在男孩床边”验证。",
           "排序题：先确定第一个事件排除选项，再看相邻事件的先后（先取宝石，再飞进房间）。",
           "寓意题：抓结尾点睛句“That's because you help people.”，对应谚语 A little help goes a long way."
         ],
@@ -2091,7 +2091,7 @@ window.JINAN_PAPERS.push({
           "surprised 惊讶的",
           "confused 困惑的",
           "ask for 要求得到",
-          "poor 贫穷的；可怜的",
+          "poor 贫穷的",
           "jewel 宝石",
           "sword 剑",
           "fall asleep 睡着",
@@ -2202,7 +2202,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Many children left school for this reason so they stayed poor for the rest of their lives.",
-          "zh": "许多孩子因为这个原因辍学了，所以他们一辈子都很贫穷。",
+          "zh": "许多孩子因为这个原因辍学了，所以他们余生一直都很贫穷。",
           "words": [
             {
               "w": "leave school",
@@ -2217,7 +2217,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "for the rest of their lives",
               "pos": "phr.",
-              "zh": "在他们的余生中；一辈子（the rest of one's life 余生）"
+              "zh": "在他们的余生中（the rest of one's life 余生）"
             }
           ],
           "grammar": [
@@ -2287,7 +2287,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "By this time, he realized it was not just bad for schoolchildren but also for the whole family.",
-          "zh": "这时，他意识到煤油灯不仅对学生有害，而且对整个家庭都有害。",
+          "zh": "到这时，他意识到煤油灯不仅对学生有害，而且对整个家庭都有害。",
           "words": [
             {
               "w": "realize",
@@ -2427,7 +2427,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It was difficult to come up with a different kind of lamp that was cheap and good for the environment.",
-          "zh": "想出一种既便宜又对环境有益的新型灯是很困难的。",
+          "zh": "想出一种不同的、既便宜又对环境有益的灯是很困难的。",
           "words": [
             {
               "w": "come up with",
@@ -2526,7 +2526,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Evans built his first solar lamp, and it worked.",
-          "zh": "Evans 造出了他的第一盏太阳能灯，并且成功了。",
+          "zh": "Evans 造出了他的第一盏太阳能灯，而且这盏灯能正常使用。",
           "words": [
             {
               "w": "build",
@@ -2610,7 +2610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, this was a lot of money to many villagers, who only made $34 a week, so Evans made sure he kept the cost down.",
-          "zh": "然而，对许多每周只挣 34 美元的村民来说，这是一大笔钱，所以 Evans 想方设法确保把成本降下来。",
+          "zh": "然而，对许多每周只挣 34 美元的村民来说，这是一大笔钱，所以 Evans 确保把成本控制在低水平。",
           "words": [
             {
               "w": "villager",
@@ -2731,7 +2731,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Julia, a mother of three, said, \"Thanks to Evans, my children have light to read, and I have my own light to cook.\"",
-          "zh": "三个孩子的妈妈 Julia 说：“多亏了 Evans，我的孩子们有灯光读书了，我自己也有灯光做饭了。”",
+          "zh": "三个孩子的妈妈 Julia 说：“多亏了 Evans，我的孩子们有灯光读书了，我做饭也有自己的灯了。”",
           "words": [
             {
               "w": "thanks to",
@@ -2790,7 +2790,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（therefore 前是原因）",
-          "analysis": "**① 读题**：细节理解（原因）题。题干 What makes it hard for Evans to study well?（是什么让 Evans 难以好好学习？）→ 找原文中“学习变困难”的句子，看它前面的原因。\n**② 定位**：第 1 段第 3 句：“Evans' eyes hurt badly and therefore his studying became difficult.”（Evans 的眼睛疼得厉害，因此他的学习变得很困难。）\n**③ 推理**：therefore（因此）前面是原因、后面是结果：原因 eyes hurt badly（眼睛疼得厉害）→ 结果 studying became difficult（学习变困难）。eyes hurt badly = C 项 Having eye problems（眼睛有问题）。而眼睛疼的根源是第 2 句“在煤油灯的光下写作业”。\n**④ 排除**：A 项 Leaving school early——辍学的是村里的 many children（第 1 段末句），Evans 后来还上了大学，张冠李戴；B 项 Having little money 与 D 项 Living a poor life——原文说的是辍学的孩子一辈子贫穷，以及煤油贵使家里买食物的钱变少，都不是题干所问的 Evans 学习困难的直接原因。\n**结论**：让 Evans 学习困难的是眼睛的问题。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干 What makes it hard for Evans to study well?（是什么让 Evans 难以好好学习？）→ 找原文中“学习变困难”的句子，看它前面的原因。\n**② 定位**：第 1 段第 3 句：“Evans' eyes hurt badly and therefore his studying became difficult.”（Evans 的眼睛疼得厉害，因此他的学习变得很困难。）\n**③ 推理**：therefore（因此）前面是原因、后面是结果：原因 eyes hurt badly（眼睛疼得厉害）→ 结果 studying became difficult（学习变困难）。eyes hurt badly = C 项 Having eye problems（眼睛有问题）。而眼睛疼的根源是第 2 句“在煤油灯的光下写作业”。\n**④ 排除**：A 项 Leaving school early——辍学的是村里的 many children（第 1 段末句），Evans 后来还上了大学，张冠李戴；B 项 Having little money 与 D 项 Living a poor life——原文说的是辍学的孩子余生一直贫穷，以及煤油贵使家里买食物的钱变少，都不是题干所问的 Evans 学习困难的直接原因。\n**结论**：让 Evans 学习困难的是眼睛的问题。官方答案：C。",
           "handout": {
             "core": "therefore / so 前是原因，后是结果。",
             "trap": "A 项“辍学”是别的孩子的情况，不是 Evans 的。",
@@ -2832,7 +2832,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 列举计数（First / Also / Besides / Lastly）",
-          "analysis": "**① 读题**：细节理解（计数）题。问文中提到煤油灯的几个问题 → 找第 2 段中表示列举的信号词。\n**② 定位**：第 2 段：“First, it can cause illnesses such as coughs. Also, the light can hurt people's eyes. Besides, it can lead to fires. Lastly, kerosene is expensive, so families have less money for food.”\n**③ 推理**：按信号词逐个数：First → 引发咳嗽等疾病（1）；Also → 光线伤眼（2）；Besides → 可能引发火灾（3）；Lastly → 煤油昂贵，家里买食物的钱变少（4）。Lastly（最后）说明列举到此结束，一共 4 个问题，对应 C 项。\n**④ 排除**：D 项 3 漏数了一项（常把 Also 和 Besides 看成对同一点的补充）；A 项 6、B 项 5 多数了——第 1 段 Evans 眼睛疼，与第 2 段的“伤眼”是同一个问题，孩子辍学、一辈子贫穷是这些问题带来的后果，都不能重复计数。\n**结论**：文中提到煤油灯的 4 个问题。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（计数）题。问文中提到煤油灯的几个问题 → 找第 2 段中表示列举的信号词。\n**② 定位**：第 2 段：“First, it can cause illnesses such as coughs. Also, the light can hurt people's eyes. Besides, it can lead to fires. Lastly, kerosene is expensive, so families have less money for food.”\n**③ 推理**：按信号词逐个数：First → 引发咳嗽等疾病（1）；Also → 光线伤眼（2）；Besides → 可能引发火灾（3）；Lastly → 煤油昂贵，家里买食物的钱变少（4）。Lastly（最后）说明列举到此结束，一共 4 个问题，对应 C 项。\n**④ 排除**：D 项 3 漏数了一项（常把 Also 和 Besides 看成对同一点的补充）；A 项 6、B 项 5 多数了——第 1 段 Evans 眼睛疼，与第 2 段的“伤眼”是同一个问题，孩子辍学、余生一直贫穷是这些问题带来的后果，都不能重复计数。\n**结论**：文中提到煤油灯的 4 个问题。官方答案：C。",
           "handout": {
             "core": "计数题圈出 First / Also / Besides / Lastly 等列举信号词。",
             "trap": "同一问题在不同段落出现，不能重复计数。",
@@ -2868,7 +2868,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 写作意图（举例的目的）",
-          "analysis": "**① 读题**：写作意图题。问作者在第 5 段举 Julia 的例子是为了什么 → 看例子前后的总结句，找例子要证明的观点。\n**② 定位**：第 5 段：“Thousands of people had safe lights.”（成千上万的人用上了安全的灯。）Julia 说：“Thanks to Evans, my children have light to read, and I have my own light to cook.”（多亏了 Evans，我的孩子们有灯光读书，我也有灯光做饭了。）段末：“The solar lamps made a big difference.”（这些太阳能灯带来了巨大的改变。）\n**③ 推理**：例子前一句说成千上万的人受益，例子中 Thanks to Evans 说明改变是 Evans 带来的，例子后一句总结 made a big difference → 举 Julia 的例子是为了具体说明 Evans 的太阳能灯对普通家庭的影响 = B 项 To show Evans' influence（展示 Evans 的影响）。\n**④ 排除**：A 项 To share Julia's experience——Julia 只是一个例子，作者的落脚点是 Evans 的影响，而不是 Julia 本人的经历；C 项 To describe Evans' feelings——这段话表达的是 Julia 的感受，没有写 Evans 的感受；D 项 To introduce Evans' idea——用太阳能灯的想法在第 3 段已经介绍过了。\n**结论**：作者用 Julia 的话来展示 Evans 带来的影响。官方答案：B。",
+          "analysis": "**① 读题**：写作意图题。问作者在第 5 段举 Julia 的例子是为了什么 → 看例子前后的总结句，找例子要证明的观点。\n**② 定位**：第 5 段：“Thousands of people had safe lights.”（成千上万的人用上了安全的灯。）Julia 说：“Thanks to Evans, my children have light to read, and I have my own light to cook.”（多亏了 Evans，我的孩子们有灯光读书了，我做饭也有自己的灯了。）段末：“The solar lamps made a big difference.”（这些太阳能灯带来了巨大的改变。）\n**③ 推理**：例子前一句说成千上万的人受益，例子中 Thanks to Evans 说明改变是 Evans 带来的，例子后一句总结 made a big difference → 举 Julia 的例子是为了具体说明 Evans 的太阳能灯对普通家庭的影响 = B 项 To show Evans' influence（展示 Evans 的影响）。\n**④ 排除**：A 项 To share Julia's experience——Julia 只是一个例子，作者的落脚点是 Evans 的影响，而不是 Julia 本人的经历；C 项 To describe Evans' feelings——这段话表达的是 Julia 的感受，没有写 Evans 的感受；D 项 To introduce Evans' idea——用太阳能灯的想法在第 3 段已经介绍过了。\n**结论**：作者用 Julia 的话来展示 Evans 带来的影响。官方答案：B。",
           "handout": {
             "core": "举例目的看例子前后的总结句：made a big difference。",
             "trap": "A 项只看到了例子本身，没有看到例子要证明的观点。",
@@ -3261,7 +3261,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Out in the park, protection robots like Xiao Chen and Xiao Liang act as safety officers, spreading safety tips and recent messages.",
-          "zh": "在公园里，像 Xiao Chen 和 Xiao Liang 这样的安防机器人充当安全员，传播安全提示和最新消息。",
+          "zh": "在服务站外的公园里，像 Xiao Chen 和 Xiao Liang 这样的安防机器人充当安全员，传播安全提示和最近的消息。",
           "words": [
             {
               "w": "protection",
@@ -4442,7 +4442,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[45|It is time for us to take action to save the rain forest.]]",
-          "zh": "是时候采取行动拯救雨林了。",
+          "zh": "我们是时候采取行动来拯救雨林了。",
           "words": [
             {
               "w": "It is time for sb to do sth",
@@ -4544,7 +4544,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 文末总结号召",
-          "analysis": "**① 空格位置**：全文最后一句（末段段尾），起总结全文、发出号召的作用。\n**② 线索**：空前：“Today, the Amazon is facing a serious problem: tree cutting. Too many trees are being cut down by humans. The loss of forests also affects the world's weather and causes more animals to lose their homes. We can't let the rain forest disappear.”（我们不能让雨林消失。）本段先讲问题和后果，再表明态度，空格应顺着“不能让它消失”提出行动号召。\n**③ 代入验证**：C 项“It is time for us to take action to save the rain forest.”（是时候采取行动拯救雨林了。）save the rain forest 与 can't let the rain forest disappear 意思一致，由“问题”过渡到“呼吁”，作为全文结尾简洁有力。\n**④ 排除**：E 项“This has already caused serious problems for the forest.”最容易误选——它也在谈“问题”，但空前已经把问题（tree cutting）和后果（影响天气、动物失去家园）说完，并用“We can't let the rain forest disappear.”表明态度，此时再说“这已经造成了严重问题”是逻辑倒退，而且 This 指代不清；B 项与第 1 段 hot and wet 矛盾，是多余选项。\n**结论**：第 45 空填 C，以号召收尾。官方答案：C。",
+          "analysis": "**① 空格位置**：全文最后一句（末段段尾），起总结全文、发出号召的作用。\n**② 线索**：空前：“Today, the Amazon is facing a serious problem: tree cutting. Too many trees are being cut down by humans. The loss of forests also affects the world's weather and causes more animals to lose their homes. We can't let the rain forest disappear.”（我们不能让雨林消失。）本段先讲问题和后果，再表明态度，空格应顺着“不能让它消失”提出行动号召。\n**③ 代入验证**：C 项“It is time for us to take action to save the rain forest.”（我们是时候采取行动来拯救雨林了。）save the rain forest 与 can't let the rain forest disappear 意思一致，由“问题”过渡到“呼吁”，作为全文结尾简洁有力。\n**④ 排除**：E 项“This has already caused serious problems for the forest.”最容易误选——它也在谈“问题”，但空前已经把问题（tree cutting）和后果（影响天气、动物失去家园）说完，并用“We can't let the rain forest disappear.”表明态度，此时再说“这已经造成了严重问题”是逻辑倒退，而且 This 指代不清；B 项与第 1 段 hot and wet 矛盾，是多余选项。\n**结论**：第 45 空填 C，以号召收尾。官方答案：C。",
           "handout": {
             "core": "文末空多为总结或号召：It is time for us to take action ...",
             "trap": "E 项话题相关，但放在表态句之后逻辑倒退。",
@@ -4740,7 +4740,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "B: The fisherman catches a huge fish, but sharks eat it on the way back.",
-          "zh": "B：老渔夫捕到了一条大鱼，可在回去的路上，鱼被鲨鱼吃掉了。",
+          "zh": "B：老渔夫捕到了一条巨大的鱼，可在回去的路上，鱼被鲨鱼吃掉了。",
           "words": [
             {
               "w": "huge",
@@ -4883,7 +4883,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "B: Sure! I can lend it to you tomorrow.",
-          "zh": "B：当然可以！我明天就借给你。",
+          "zh": "B：当然可以！我明天可以借给你。",
           "words": [
             {
               "w": "sure",
@@ -4960,7 +4960,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "情景交际 · 由答语反推问句（故事情节）",
-          "analysis": "**① 空格位置**：A 第 3 轮话语的末尾，是一个“问”，B 的下一句是它的答语。\n**② 线索**：空后 B：“The fisherman catches a huge fish, but sharks eat it on the way back.”（渔夫捕到了一条大鱼，但在回去的路上鱼被鲨鱼吃掉了。）答语讲的是故事情节 → 问句应是问“故事里发生了什么”。空前 A 刚说“that sounds like a story about keeping trying”（听起来是个关于坚持不懈的故事），接着追问具体情节也很自然。\n**③ 代入验证**：A 项“What happens in the story?”（故事里发生了什么？）——问情节，答情节，问答对应，而且都用一般现在时（happens / catches / eat）。\n**④ 排除**：B 项“How old is the fisherman?”应回答年龄；C 项“When did you buy it?”应回答时间；D 项“Where is the fisherman from?”应回答地点。三项都与答语不对应。\n**结论**：第 47 处询问故事情节。官方答案：A。",
+          "analysis": "**① 空格位置**：A 第 3 轮话语的末尾，是一个“问”，B 的下一句是它的答语。\n**② 线索**：空后 B：“The fisherman catches a huge fish, but sharks eat it on the way back.”（渔夫捕到了一条巨大的鱼，但在回去的路上鱼被鲨鱼吃掉了。）答语讲的是故事情节 → 问句应是问“故事里发生了什么”。空前 A 刚说“that sounds like a story about keeping trying”（听起来是个关于坚持不懈的故事），接着追问具体情节也很自然。\n**③ 代入验证**：A 项“What happens in the story?”（故事里发生了什么？）——问情节，答情节，问答对应，而且都用一般现在时（happens / catches / eat）。\n**④ 排除**：B 项“How old is the fisherman?”应回答年龄；C 项“When did you buy it?”应回答时间；D 项“Where is the fisherman from?”应回答地点。三项都与答语不对应。\n**结论**：第 47 处询问故事情节。官方答案：A。",
           "handout": {
             "core": "问句空看答语：答语讲情节 → What happens ...?",
             "trap": "B、D 都谈到 fisherman，但答语没有年龄和地点信息。",
@@ -5086,7 +5086,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 提出请求（借书）",
-          "analysis": "**① 空格位置**：A 最后一轮话语的中间，B 随后用“Sure! I can lend it to you tomorrow.”回应，所以空格是 A 提出的一个请求。\n**② 线索**：空后 A：“I can't wait to read it.”（我迫不及待地想读它。）B：“Sure! I can lend it to you tomorrow.”（当然！我明天就可以借给你。）Sure 表示同意请求，lend it to you 说明 A 请求的是“借书”。\n**③ 代入验证**：C 项“Could you lend it to me?”（你能把它借给我吗？）Could you ...? 是礼貌的请求，B 用 Sure 同意，lend 原词复现。连读：“我听说过他。你能把这本书借给我吗？我都迫不及待想读了。”——“当然！我明天就借给你。”完全对应。\n**④ 排除**：A 项“May I know what you do?”是问对方职业，与话题无关；B 项“Can I go with you?”请求同去，与“明天借给你”不对应；D 项“Have you read other books?”应答 Yes / No 并谈其他书，与答语不符。\n**结论**：第 50 处请求对方借书。官方答案：C。",
+          "analysis": "**① 空格位置**：A 最后一轮话语的中间，B 随后用“Sure! I can lend it to you tomorrow.”回应，所以空格是 A 提出的一个请求。\n**② 线索**：空后 A：“I can't wait to read it.”（我迫不及待地想读它。）B：“Sure! I can lend it to you tomorrow.”（当然！我明天可以借给你。）Sure 表示同意请求，lend it to you 说明 A 请求的是“借书”。\n**③ 代入验证**：C 项“Could you lend it to me?”（你能把它借给我吗？）Could you ...? 是礼貌的请求，B 用 Sure 同意，lend 原词复现。连读：“我听说过他。你能把这本书借给我吗？我都迫不及待想读了。”——“当然！我明天可以借给你。”完全对应。\n**④ 排除**：A 项“May I know what you do?”是问对方职业，与话题无关；B 项“Can I go with you?”请求同去，与“明天借给你”不对应；D 项“Have you read other books?”应答 Yes / No 并谈其他书，与答语不符。\n**结论**：第 50 处请求对方借书。官方答案：C。",
           "handout": {
             "core": "Sure! I can lend it to you. → 前面是请求：Could you lend it to me?",
             "trap": "lend 借出，borrow 借入：Could you lend it to me? = Can I borrow it from you?",
@@ -6319,7 +6319,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "While helping her, I noticed another girl trying [[66|to make]] her own swing go high by herself.",
-          "zh": "在帮她的时候，我注意到另一个小女孩正努力靠自己把秋千荡高。",
+          "zh": "在帮她的时候，我注意到另一个小女孩正努力独自让自己的秋千荡高。",
           "words": [
             {
               "w": "notice sb doing sth",
@@ -6423,7 +6423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She smiled and [[68|said]] yes.",
-          "zh": "她笑着答应了。",
+          "zh": "她笑着说“好”。",
           "words": [
             {
               "w": "smile",
@@ -6630,7 +6630,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For years, I have kept her sweet smile and warm hug in my mind.",
-          "zh": "这些年来，我一直把她甜甜的笑容和温暖的拥抱记在心里。",
+          "zh": "多年来，我一直把她甜甜的笑容和温暖的拥抱记在心里。",
           "words": [
             {
               "w": "keep ... in mind",
@@ -6769,7 +6769,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 非谓语动词（try to do）",
-          "analysis": "**① 句子结构**：I noticed another girl trying ___ her own swing go high by herself. 这里是 notice sb doing sth（注意到某人正在做某事）结构，trying 作 girl 的宾语补足语；空格紧跟在 try 后面，作 try 的宾语。\n**② 判断形式**：try 后面接动词有两种形式：try to do sth（努力、设法做某事）和 try doing sth（试着做某事，看看效果）。下一句“She tried hard but she still couldn't make it.”（她很努力，却还是没成功）说明女孩是在努力想办法让秋千荡高，应该用 try to do。空格后 her own swing go high 是 make sth do sth（使某物做某事）结构，make 只需变成不定式。\n**③ 得出答案**：make → to make（动词不定式，try to do sth）。\n**④ 代入验证**：While helping her, I noticed another girl trying to make her own swing go high by herself.（在帮她的时候，我注意到另一个小女孩正努力靠自己把秋千荡高。）\n**结论**：官方答案：to make。",
+          "analysis": "**① 句子结构**：I noticed another girl trying ___ her own swing go high by herself. 这里是 notice sb doing sth（注意到某人正在做某事）结构，trying 作 girl 的宾语补足语；空格紧跟在 try 后面，作 try 的宾语。\n**② 判断形式**：try 后面接动词有两种形式：try to do sth（努力、设法做某事）和 try doing sth（试着做某事，看看效果）。下一句“She tried hard but she still couldn't make it.”（她很努力，却还是没成功）说明女孩是在努力想办法让秋千荡高，应该用 try to do。空格后 her own swing go high 是 make sth do sth（使某物做某事）结构，make 只需变成不定式。\n**③ 得出答案**：make → to make（动词不定式，try to do sth）。\n**④ 代入验证**：While helping her, I noticed another girl trying to make her own swing go high by herself.（在帮她的时候，我注意到另一个小女孩正努力独自让自己的秋千荡高。）\n**结论**：官方答案：to make。",
           "handout": {
             "core": "try to do 努力做某事；try doing 尝试做某事。",
             "trap": "空格前已有 trying，不要再写 making，也不要漏掉 to。",
@@ -6778,7 +6778,8 @@ window.JINAN_PAPERS.push({
               "make sth do sth 使某物做某事",
               "by oneself 靠自己"
             ]
-          }
+          },
+          "stemZh": "在帮她的时候，我注意到另一个小女孩正努力独自______ (make) 自己的秋千荡高。"
         },
         {
           "id": "67",
@@ -6798,7 +6799,8 @@ window.JINAN_PAPERS.push({
               "make it 成功",
               "look v. 看起来"
             ]
-          }
+          },
+          "stemZh": "所以这个小女孩看起来很______ (happy)。"
         },
         {
           "id": "68",
@@ -6809,7 +6811,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 一般过去时（并列谓语）",
-          "analysis": "**① 句子结构**：She smiled and ___ yes. 主语 She 后面有两个由 and 连接的并列谓语：smiled 和空格。\n**② 判断形式**：and 连接的并列谓语时态要一致；前面的 smiled 是一般过去时，而且全段讲的都是过去的事（took、ran、noticed、walked、asked），所以 say 也用过去式。say 是不规则动词，过去式为 said。\n**③ 得出答案**：say → said（不规则动词过去式）。\n**④ 代入验证**：She smiled and said yes.（她笑着答应了。）\n**结论**：官方答案：said。",
+          "analysis": "**① 句子结构**：She smiled and ___ yes. 主语 She 后面有两个由 and 连接的并列谓语：smiled 和空格。\n**② 判断形式**：and 连接的并列谓语时态要一致；前面的 smiled 是一般过去时，而且全段讲的都是过去的事（took、ran、noticed、walked、asked），所以 say 也用过去式。say 是不规则动词，过去式为 said。\n**③ 得出答案**：say → said（不规则动词过去式）。\n**④ 代入验证**：She smiled and said yes.（她笑着说“好”。）\n**结论**：官方答案：said。",
           "handout": {
             "core": "and 连接的并列谓语时态保持一致。",
             "trap": "say 的过去式是 said，不是 sayed。",
@@ -6817,7 +6819,8 @@ window.JINAN_PAPERS.push({
               "say—said—said 说",
               "smile v. 微笑"
             ]
-          }
+          },
+          "stemZh": "她笑着______ (say)“好”。"
         },
         {
           "id": "69",
@@ -6836,7 +6839,8 @@ window.JINAN_PAPERS.push({
               "much + 比较级 ……得多",
               "than conj. 比"
             ]
-          }
+          },
+          "stemZh": "回家的时候，我很累，但我的心却飞得比秋千还要______ (high) 得多。"
         },
         {
           "id": "70",
@@ -6855,7 +6859,8 @@ window.JINAN_PAPERS.push({
               "since prep. 自……以来",
               "feeling n. 感觉"
             ]
-          }
+          },
+          "stemZh": "从那天起，那种快乐的感觉就一直______ (be) 在我的心里。"
         },
         {
           "id": "71",
@@ -6875,7 +6880,8 @@ window.JINAN_PAPERS.push({
               "smile at sb 对某人微笑",
               "come over 走过来"
             ]
-          }
+          },
+          "stemZh": "我在校门外等候时，一个小女孩走过来，______ (sweet) 冲我笑了笑。"
         },
         {
           "id": "72",
@@ -6894,7 +6900,8 @@ window.JINAN_PAPERS.push({
               "hug n. 拥抱",
               "give sb a big hug 给某人一个大大的拥抱"
             ]
-          }
+          },
+          "stemZh": "她在赶公交车之前，给了我______大大的拥抱。（填冠词）"
         },
         {
           "id": "73",
@@ -6913,7 +6920,8 @@ window.JINAN_PAPERS.push({
               "find one's way back 找到回来的路",
               "its pron. 它的"
             ]
-          }
+          },
+          "stemZh": "在生活中，我们给予他人的爱，终会找到______ (it) 回到我们身边的路。"
         },
         {
           "id": "74",
@@ -6933,7 +6941,8 @@ window.JINAN_PAPERS.push({
               "blossom v. 开花",
               "travel v. 传播"
             ]
-          }
+          },
+          "stemZh": "它也许会______一颗心传到另一颗心，也许会在被种下的地方开出花来。（填介词）"
         },
         {
           "id": "75",
@@ -6953,7 +6962,8 @@ window.JINAN_PAPERS.push({
               "happiness n. 幸福；快乐",
               "pleasant adj. 令人愉快的"
             ]
-          }
+          },
+          "stemZh": "我们分享的爱、给予的______ (kind) 和创造的快乐，总会带着令人愉快的惊喜回到我们身边。"
         }
       ],
       "handout": {
@@ -6987,7 +6997,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第四部分 写作 · 第一节 情境运用（5 幅原卷插图看图写句）",
+      "title": "第四部分 写作 · 第一节 情境运用（看图写句子）",
       "type": "fill",
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "questions": [
@@ -7021,7 +7031,8 @@ window.JINAN_PAPERS.push({
               "What's wrong with you? 你怎么了？",
               "What's the matter? 怎么了？"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：我头疼。"
         },
         {
           "id": "77",
@@ -7060,7 +7071,8 @@ window.JINAN_PAPERS.push({
               "greet v. 问候；打招呼",
               "each other 互相"
             ]
-          }
+          },
+          "stemZh": "A：在中国，人们怎样和别人打招呼？\nB：______。"
         },
         {
           "id": "78",
@@ -7092,7 +7104,8 @@ window.JINAN_PAPERS.push({
               "watch TV 看电视",
               "was doing 过去进行时"
             ]
-          }
+          },
+          "stemZh": "A：昨天下午 6 点，那个男孩正在做什么？\nB：______。"
         },
         {
           "id": "79",
@@ -7127,7 +7140,8 @@ window.JINAN_PAPERS.push({
               "volunteer n. 志愿者",
               "as prep. 作为"
             ]
-          }
+          },
+          "stemZh": "A：作为一名志愿者，你做些什么？\nB：______。"
         },
         {
           "id": "80",
@@ -7157,7 +7171,8 @@ window.JINAN_PAPERS.push({
               "classic adj. 经典的",
               "novel n. 小说"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，有过。它是一部经典小说。"
         }
       ],
       "handout": {

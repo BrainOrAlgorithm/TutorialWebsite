@@ -5726,9 +5726,71 @@ window.JINAN_PAPERS.push({
             "How do you learn?",
             "How do you improve your English?",
             "How can we learn English well?",
-            "How can we study better?"
+            "How can we study better?",
+            "How do you prepare for an exam?"
           ],
-          "stemZh": "A: ______？\nB: 通过小组合作。"
+          "stemZh": "A: ______？\nB: 通过小组合作。",
+          "sit": {
+            "en": "How do you study for a test?",
+            "zh": "你怎样准备考试？",
+            "see": "图里四个学生围坐在课桌旁，桌上有书和本子，他们在一起学习。",
+            "ask": "B 回答 By working in groups（通过小组合作）。by + 动词的 -ing 形式，说的是方法，所以 A 问的是“怎样”，用 How 开头。\n图里的学生在一起学习，所以 A 问的是怎样学习。图里没有说为什么学习，答案写的是为考试学习，只写 How do you study?（你怎样学习？）也对。\n问的是平时的做法，用一般现在时（说平时、经常的事）。",
+            "parts": [
+              [
+                "How",
+                "怎样",
+                "问方法，用 How（怎样）开头。"
+              ],
+              [
+                "do you",
+                "你",
+                "study（学习）是动词，变成问句时，要在 you（你）前面加 do。"
+              ],
+              [
+                "study for",
+                "准备",
+                "study 是“学习”，for 是“为了”。study for + 考试，就是“为考试学习”，也就是准备考试。前面有 do，所以 study 用原形（动词没有变化的样子）。"
+              ],
+              [
+                "a test",
+                "考试",
+                "test 是“考试，测验”。说一场考试，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "How do you prepare for exams?",
+                "prepare for 是“为……做准备”，exam 也是“考试”"
+              ],
+              [
+                "How do you study?",
+                "不写 for a test，问的是“你怎样学习？”"
+              ],
+              [
+                "How do you study English?",
+                "问怎样学英语，用 By … 回答也对得上"
+              ]
+            ],
+            "e": "不要漏掉 do，写成 How you study for a test? 也不要用 What 开头，What 问的是“什么”，B 用 By … 回答，说的是“怎样做”。",
+            "k": "问方法：How do you + 动词原形 …?（用 By + 动词 -ing 回答）",
+            "w": [
+              [
+                "study for a test",
+                "phr.",
+                "为考试学习；备考"
+              ],
+              [
+                "test",
+                "n.",
+                "考试；测验"
+              ],
+              [
+                "in groups",
+                "phr.",
+                "分小组；以小组的形式"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -5762,7 +5824,59 @@ window.JINAN_PAPERS.push({
             "Taking notes can help us improve our memory.",
             "Taking notes can help improve our memory."
           ],
-          "stemZh": "A: 我们可以做些什么来提高我们的记忆力？\nB: ______。"
+          "stemZh": "A: 我们可以做些什么来提高我们的记忆力？\nB: ______。",
+          "sit": {
+            "en": "We can take notes.",
+            "zh": "我们可以记笔记。",
+            "see": "图里是一个大本子，上面写着“记笔记”，还画着思维导图。旁边有一个人拿着笔在写。",
+            "ask": "A 问 What can we do to improve our memory?（我们可以做些什么来提高我们的记忆力？）所以 B 要说出一个办法。图上写着“记笔记”，办法就是记笔记。\nA 用 What can we do 来问，B 就用 We can + 动词原形（动词没有变化的样子）来回答。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们），B 也用 We（我们）回答。"
+              ],
+              [
+                "can",
+                "可以",
+                "can 是“可以，能”，后面接动词原形。"
+              ],
+              [
+                "take notes",
+                "记笔记",
+                "note 是“笔记”。take notes 是固定搭配，意思是“记笔记”，note 要加 s。前面有 can，所以 take 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "We can improve our memory by taking notes.",
+                "by + 动词 -ing 是“通过做某事”，意思是“我们可以通过记笔记来提高记忆力”"
+              ],
+              [
+                "We can take notes and make mind maps.",
+                "mind map 是“思维导图”，图里的本子上也画着，所以可以加上 and make mind maps（并且画思维导图）"
+              ]
+            ],
+            "e": "不要写成 We can taking notes，can 后面用动词原形 take。也不要写成 We can take note，表示“记笔记”时 note 要加 s。",
+            "k": "回答可以做什么：We can + 动词原形 …",
+            "w": [
+              [
+                "take notes",
+                "phr.",
+                "记笔记"
+              ],
+              [
+                "improve",
+                "v.",
+                "提高；改善"
+              ],
+              [
+                "memory",
+                "n.",
+                "记忆力"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -5793,9 +5907,62 @@ window.JINAN_PAPERS.push({
             "Have you read Records of the Grand Historian?",
             "Have you ever read The Records of the Grand Historian?",
             "Have you ever read Historical Records?",
-            "Have you ever read The Historical Records?"
+            "Have you ever read The Historical Records?",
+            "Have you read Shiji before?"
           ],
-          "stemZh": "A: ______？\nB: 是的，有过。我认为司马迁写出它，真是了不起。"
+          "stemZh": "A: ______？\nB: 是的，有过。我认为司马迁写出它，真是了不起。",
+          "sit": {
+            "en": "Have you ever read Shiji?",
+            "zh": "你曾经读过《史记》吗？",
+            "see": "图里一个学生坐在桌子前看书，书的封面上写着“史记”。",
+            "ask": "B 回答 Yes, I have（是的，有过）。用 have 回答，说明 A 是用 Have you 开头来问的，问的是“你做过没有”。\nB 又说 it's great of Sima Qian to write it（司马迁写出它，真是了不起），it（它）指司马迁写的书，就是图里的《史记》。\n问“做过没有”，用现在完成时：have + 过去分词（动词的一种变化形式，和 have 一起用）。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，写法不变，读音变成和 red（红色）一样。前面有 Have，表示“读过”。"
+              ],
+              [
+                "Shiji",
+                "《史记》",
+                "书名可以直接写拼音 Shiji，第一个字母大写。英文里没有书名号，不要写《》。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you read the book Shiji?",
+                "加上 the book（这本书），不写 ever"
+              ],
+              [
+                "Have you ever read Records of the Grand Historian?",
+                "Records of the Grand Historian 是《史记》的英文书名"
+              ]
+            ],
+            "e": "不要写成 Did you read Shiji? 用 Did 问，就要用 did 回答，和 B 的 Yes, I have 对不上。也不要写成 Have you ever reading Shiji?，Have you 后面要用过去分词 read。",
+            "k": "问有没有做过：Have you ever + 过去分词 …?",
+            "w": [
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ],
+              [
+                "read",
+                "v.",
+                "读（过去分词还是 read）"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -5832,7 +5999,63 @@ window.JINAN_PAPERS.push({
             "It was bare before.",
             "It was bare in the past."
           ],
-          "stemZh": "A: 这座山变化很大。______。\nB: 但是现在它被树木覆盖着。"
+          "stemZh": "A: 这座山变化很大。______。\nB: 但是现在它被树木覆盖着。",
+          "sit": {
+            "en": "There used to be no trees on it.",
+            "zh": "过去山上没有树。",
+            "see": "图分成左右两半。左半边的山上写着 Before（以前），山光秃秃的，没有树；右半边的山上长满了树。",
+            "ask": "A 说 The mountain has changed a lot（这座山变化很大）。B 说 But now it is covered with trees（但是现在它被树木覆盖着）。\nBut now（但是现在）说明现在和过去不一样，所以空格要说过去的样子：山上没有树。\n说“过去是那样，现在不是了”，用 used to + 动词原形（动词没有变化的样子）。",
+            "parts": [
+              [
+                "There used to be",
+                "过去",
+                "There is / are 是“（某处）有……”，这里的 There 不指哪个地方。used to 说的是过去这样、现在不是了，后面接动词原形，所以 is / are 写成 be。合起来是“过去有……”。"
+              ],
+              [
+                "no trees",
+                "没有树",
+                "no 是“没有”，直接放在名词前面。tree（树）用复数，写成 trees。"
+              ],
+              [
+                "on it",
+                "山上",
+                "it（它）指 A 句里的 the mountain（这座山）。树长在山上，所以用 on（在……上）。"
+              ]
+            ],
+            "also": [
+              [
+                "The mountain used to be bare.",
+                "bare 是形容词“光秃秃的”，前面用 be"
+              ],
+              [
+                "It used to have no trees.",
+                "用 It（这座山）做主语，“有”用 have"
+              ],
+              [
+                "There used to be few trees on it.",
+                "few 是“很少，几乎没有”"
+              ]
+            ],
+            "e": "不要写成 There used to have no trees on it。用 There 开头说“有”，要用 be，不用 have。也不要写成 There are no trees on it，这样说的是现在，和 B 的 But now 对不上。",
+            "k": "过去某处有（没有）……：There used to be + (no) + 名词 + 地点",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去（是、常常）……"
+              ],
+              [
+                "be covered with",
+                "phr.",
+                "被……覆盖"
+              ],
+              [
+                "bare",
+                "adj.",
+                "光秃秃的"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -5868,7 +6091,59 @@ window.JINAN_PAPERS.push({
             "He is called the Father of Hybrid Rice.",
             "He is the Father of Hybrid Rice."
           ],
-          "stemZh": "A: 谁最能激励你？\nB: 袁隆平。______。"
+          "stemZh": "A: 谁最能激励你？\nB: 袁隆平。______。",
+          "sit": {
+            "en": "He developed hybrid rice.",
+            "zh": "他培育了杂交水稻。",
+            "see": "图里一位老人站在稻田里，正低头看水稻。旁边写着“水稻”。",
+            "ask": "A 问 Who inspires you most?（谁最能激励你？）B 先回答 Yuan Longping（袁隆平），空格要接着说他做了什么了不起的事。\n图里有稻田，还写着“水稻”，所以写他培育了杂交水稻。\n这是他过去做的事，所以动词用过去式（说过去的事时动词的样子）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替前面的 Yuan Longping（袁隆平）。"
+              ],
+              [
+                "developed",
+                "培育了",
+                "develop 在这里是“培育，研制”。说过去的事，加 ed，写成 developed，p 不用写两个。"
+              ],
+              [
+                "hybrid rice",
+                "杂交水稻",
+                "hybrid 是“杂交的”，rice 是“水稻，大米”。rice 不能一个一个数，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "He spent his whole life developing hybrid rice.",
+                "spent … developing 是“花了……来培育”，his whole life 是“他的一生”"
+              ],
+              [
+                "He worked hard to develop hybrid rice.",
+                "worked hard to … 是“努力去做……”"
+              ]
+            ],
+            "e": "不要写成 He develops hybrid rice 或 He develop hybrid rice，说的是袁隆平过去做的事，要用过去式 developed。也不要只写 hybrid rice，句子要有主语 He 和动词 developed。",
+            "k": "说某人做过的大事：He / She + 动词过去式 + …",
+            "w": [
+              [
+                "develop",
+                "v.",
+                "培育；研制"
+              ],
+              [
+                "hybrid rice",
+                "phr.",
+                "杂交水稻"
+              ],
+              [
+                "inspire",
+                "v.",
+                "激励；鼓舞"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

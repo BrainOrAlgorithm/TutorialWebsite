@@ -7047,6 +7047,56 @@ window.JINAN_PAPERS.push({
               "live on 继续存在；永存",
               "thought n. 思想；想法"
             ]
+          },
+          "sit": {
+            "en": "His thoughts live on.",
+            "zh": "他的思想永存。",
+            "ask": "先找出谁、做什么：说的是“他的思想”，后面的动作是“永存”，也就是一直存在下去。\n说的是一直这样的情况，用一般现在时（说平时或一直这样的事）。",
+            "parts": [
+              [
+                "His",
+                "他的",
+                "“他的”用 his，后面接名词。he 是“他”，不能放在这里。"
+              ],
+              [
+                "thoughts",
+                "思想",
+                "thought 是名词“思想，想法”。一个人的思想不止一条，所以常用复数 thoughts。"
+              ],
+              [
+                "live on",
+                "永存",
+                "live 是“活着”，on 有“继续”的意思。live on 是固定搭配，意思是“继续存在，流传下去”。主语 thoughts 是复数，所以 live 不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "His ideas live on.",
+                "idea 是“想法，思想”"
+              ],
+              [
+                "His thoughts live on forever.",
+                "加上 forever（永远）"
+              ],
+              [
+                "His thoughts will live on.",
+                "will（会）说的是以后也会一直存在"
+              ]
+            ],
+            "e": "不要写成 His thoughts lives on，thoughts 是复数，live 不加 s。也不要漏掉 on，只写 live 是“活着”，没有“流传下去”的意思。",
+            "k": "说某样东西永存：主语 + live on",
+            "w": [
+              [
+                "thought",
+                "n.",
+                "思想；想法"
+              ],
+              [
+                "live on",
+                "phr.",
+                "继续存在；流传下去"
+              ]
+            ]
           }
         },
         {
@@ -7071,6 +7121,61 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "start from zero / scratch 从零开始"
             ]
+          },
+          "sit": {
+            "en": "I started from zero.",
+            "zh": "我从零开始的。",
+            "ask": "先找出谁、做什么：“我”是 I，“开始”是 start。\n中文最后有一个“的”，说的是已经发生的事，所以动词用过去式（说过去的事时动词的样子）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "“我”用 I，永远大写。"
+              ],
+              [
+                "started",
+                "开始的",
+                "start 是“开始”。说过去的事，加 ed，写成 started。"
+              ],
+              [
+                "from zero",
+                "从零",
+                "from 是“从”，zero 是“零”。中文先说“从零”，英文要把 from zero 放在动词后面。"
+              ]
+            ],
+            "also": [
+              [
+                "I started from scratch.",
+                "from scratch 是固定搭配，意思是“从头，从零”，英语里很常用"
+              ],
+              [
+                "I started from nothing.",
+                "nothing 是“什么都没有”"
+              ],
+              [
+                "I began from zero.",
+                "began 是 begin（开始）的过去式"
+              ]
+            ],
+            "e": "不要写成 I start from zero，说的是过去的事，要用 started。也不要按中文的顺序写成 I from zero started，from zero 要放在动词后面。",
+            "k": "从……开始：主语 + start + from + …",
+            "w": [
+              [
+                "start",
+                "v.",
+                "开始"
+              ],
+              [
+                "from",
+                "prep.",
+                "从"
+              ],
+              [
+                "from scratch",
+                "phr.",
+                "从头；从零"
+              ]
+            ]
           }
         },
         {
@@ -7092,6 +7197,48 @@ window.JINAN_PAPERS.push({
               "inventor n. 发明者",
               "invent v. 发明"
             ]
+          },
+          "sit": {
+            "en": "Who is the inventor?",
+            "zh": "发明者是谁？",
+            "ask": "这是一个问句，问的是“谁”，所以用 Who 开头。\n中文没有说过去的时间，用一般现在时（说现在的情况）就可以。",
+            "parts": [
+              [
+                "Who",
+                "谁",
+                "问人是谁，用 Who（谁）。中文的“谁”在最后，英文的 Who 要放在最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "“是”用 is，因为问的是一个人。问句里 is 放在 the inventor 前面。"
+              ],
+              [
+                "the inventor",
+                "发明者",
+                "invent 是动词“发明”，后面加 or，变成 inventor（发明者）。说的是某样东西的那个发明者，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Who was the inventor?",
+                "was 是 is 的过去式，说的是过去的发明时可以用"
+              ]
+            ],
+            "e": "不要按中文的顺序写成 The inventor is who?，Who 要放在最前面。也不要把 inventor 写成 inventer，最后是 or，不是 er。",
+            "k": "问人是谁：Who + is + the + 名词?",
+            "w": [
+              [
+                "inventor",
+                "n.",
+                "发明者；发明家"
+              ],
+              [
+                "invent",
+                "v.",
+                "发明"
+              ]
+            ]
           }
         },
         {
@@ -7099,7 +7246,8 @@ window.JINAN_PAPERS.push({
           "stem": "79. 你的大脑需要食物。",
           "answer": "Your brain needs food.",
           "accept": [
-            "Your brain needs food."
+            "Your brain needs food.",
+            "Your brain requires food."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 一般现在时第三人称单数",
@@ -7110,6 +7258,42 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "brain n. 大脑",
               "need v. 需要"
+            ]
+          },
+          "sit": {
+            "en": "Your brain needs food.",
+            "zh": "你的大脑需要食物。",
+            "ask": "先找出谁、做什么：说的是“你的大脑”，动作是“需要”，需要的东西是“食物”。\n这是一直都这样的事，用一般现在时（说平时或一直这样的事）。",
+            "parts": [
+              [
+                "Your brain",
+                "你的大脑",
+                "your 是“你的”，brain 是“大脑”。"
+              ],
+              [
+                "needs",
+                "需要",
+                "need 是“需要”。主语 Your brain（你的大脑）只有一个，所以动词后面要加 s。"
+              ],
+              [
+                "food",
+                "食物",
+                "food 是“食物”。这里说的是所有吃的东西，food 不能一个一个数，所以前面不加 a，后面不加 s。"
+              ]
+            ],
+            "e": "不要写成 Your brain need food。看到 Your，容易以为主语是“你”，其实主语是 brain（大脑），只有一个，need 要加 s。",
+            "k": "某样东西需要什么：主语（一个）+ needs + 名词",
+            "w": [
+              [
+                "brain",
+                "n.",
+                "大脑"
+              ],
+              [
+                "need",
+                "v.",
+                "需要"
+              ]
             ]
           }
         },
@@ -7136,6 +7320,57 @@ window.JINAN_PAPERS.push({
               "used to be 过去是",
               "wide adj. 宽的"
             ]
+          },
+          "sit": {
+            "en": "This road used to be very wide.",
+            "zh": "这条路以前很宽。",
+            "ask": "先找出说的是什么、怎么样：说的是“这条路”，以前“很宽”。\n“以前很宽”，意思是现在不是这样了。说“过去是这样，现在不是了”，用 used to + 动词原形（动词没有变化的样子）。",
+            "parts": [
+              [
+                "This road",
+                "这条路",
+                "this 是“这，这个”，road 是“路”。"
+              ],
+              [
+                "used to be",
+                "以前",
+                "used to 是固定搭配，说的是过去这样、现在不是了，后面接动词原形。wide（宽的）是形容词，前面要有 be，所以写 used to be。"
+              ],
+              [
+                "very wide",
+                "很宽",
+                "very 是“很”，wide 是“宽的”。"
+              ]
+            ],
+            "also": [
+              [
+                "This road was very wide in the past.",
+                "was 是 is 的过去式，in the past 是“在过去”"
+              ],
+              [
+                "This road was very wide before.",
+                "before 在这里是“以前”，放在句子最后"
+              ]
+            ],
+            "e": "不要漏掉 be，写成 This road used to very wide。wide（宽的）是形容词，不能直接放在 used to 后面。也不要写成 This road is used to be very wide，used to 前面不加 is。",
+            "k": "以前怎么样，现在不是了：主语 + used to be + 形容词",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去（是、常常）……"
+              ],
+              [
+                "wide",
+                "adj.",
+                "宽的"
+              ],
+              [
+                "road",
+                "n.",
+                "路"
+              ]
+            ]
           }
         },
         {
@@ -7155,6 +7390,53 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "explore v. 探索",
               "space n. 太空"
+            ]
+          },
+          "sit": {
+            "en": "Why do we explore space?",
+            "zh": "我们为什么探索太空？",
+            "ask": "这是一个问句，问的是“为什么”，所以用 Why 开头。\n谁：我们。做什么：探索太空。\n说的不是过去，也不是将来，用一般现在时（说平时的事）。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "问原因，用 Why（为什么）。中文的“为什么”在“我们”后面，英文的 Why 要放在最前面。"
+              ],
+              [
+                "do we",
+                "我们",
+                "explore（探索）是动词，变成问句时，要在 we（我们）前面加 do。"
+              ],
+              [
+                "explore",
+                "探索",
+                "explore 是“探索”。前面有 do，所以用原形（动词没有变化的样子）。"
+              ],
+              [
+                "space",
+                "太空",
+                "space 是“太空”。表示“太空”时，前面不加 the，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Why do we explore outer space?",
+                "outer space 也是“太空”，outer 是“外面的”"
+              ]
+            ],
+            "e": "不要漏掉 do，写成 Why we explore space? 也不要写成 explore the space，space 表示“太空”时前面不加 the。",
+            "k": "问为什么做某事：Why do + 主语 + 动词原形 …?",
+            "w": [
+              [
+                "explore",
+                "v.",
+                "探索"
+              ],
+              [
+                "space",
+                "n.",
+                "太空"
+              ]
             ]
           }
         },
@@ -7178,6 +7460,53 @@ window.JINAN_PAPERS.push({
               "invent v. 发明",
               "plane n. 飞机"
             ]
+          },
+          "sit": {
+            "en": "The first plane was invented in 1903.",
+            "zh": "第一架飞机发明于1903年。",
+            "ask": "先找出说的是什么、怎么了：说的是“第一架飞机”，它在 1903 年被发明出来。\n飞机是被人发明的，不会自己发明，所以用 be + 过去分词（动词的一种变化形式），表示“被……”。\n1903 年是过去，所以 be 写成 was。",
+            "parts": [
+              [
+                "The first plane",
+                "第一架飞机",
+                "first 是“第一”，前面要加 the。plane 是“飞机”。"
+              ],
+              [
+                "was invented",
+                "发明",
+                "invent（发明）的过去分词是 invented，直接加 ed。was invented 是“被发明”。第一架飞机只有一架，说的又是过去，所以用 was。"
+              ],
+              [
+                "in 1903",
+                "于1903年",
+                "说“在哪一年”，年份前面用 in。"
+              ]
+            ],
+            "also": [
+              [
+                "The first airplane was invented in 1903.",
+                "airplane 也是“飞机”"
+              ]
+            ],
+            "e": "中文里没有“被”字，容易写成 The first plane invented in 1903。飞机是被人发明的，要写 was invented。也不要写成 on 1903，年份前面用 in。",
+            "k": "某样东西发明于哪一年：主语 + was invented + in + 年份",
+            "w": [
+              [
+                "invent",
+                "v.",
+                "发明"
+              ],
+              [
+                "plane",
+                "n.",
+                "飞机"
+              ],
+              [
+                "first",
+                "num.",
+                "第一"
+              ]
+            ]
           }
         },
         {
@@ -7191,7 +7520,9 @@ window.JINAN_PAPERS.push({
             "Learning English is very important to me.",
             "To learn English is very important for me.",
             "For me, learning English is very important.",
-            "For me, it is very important to learn English."
+            "For me, it is very important to learn English.",
+            "It is very important for me to study English.",
+            "Studying English is very important for me."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · It is + adj. + for sb. + to do sth. / 动名词作主语",
@@ -7202,6 +7533,57 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "important adj. 重要的",
               "It is + adj. + for sb. + to do sth."
+            ]
+          },
+          "sit": {
+            "en": "It is very important for me to learn English.",
+            "zh": "学习英语对我来说很重要。",
+            "ask": "先找出说的是什么、怎么样：说的是“学习英语”这件事，它“很重要”。\n英语里常用 It is 开头，先说“很重要”，再把“学习英语”放到后面。\n说的是现在的看法，用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "It is",
+                "",
+                "It 在这里不指某样东西，只是先放在句子开头。真正重要的是后面的 to learn English（学习英语）。"
+              ],
+              [
+                "very important",
+                "很重要",
+                "very 是“很”，important 是“重要的”，是形容词，所以前面要有 is。"
+              ],
+              [
+                "for me",
+                "对我来说",
+                "for 是“对……来说”。me 是“我”，放在 for 后面用 me，不用 I。"
+              ],
+              [
+                "to learn English",
+                "学习英语",
+                "learn 是“学习”。在 It is … for me 后面说做什么事，用 to + 动词原形（动词没有变化的样子）。"
+              ]
+            ],
+            "also": [
+              [
+                "Learning English is very important to me.",
+                "把“学习英语”放在开头，learn 要写成 Learning"
+              ],
+              [
+                "For me, it is very important to learn English.",
+                "把 For me（对我来说）放到最前面"
+              ]
+            ],
+            "e": "不要写成 Learn English is very important for me。把“学习英语”放在开头时，learn 要加 ing，写成 Learning English。也不要漏掉 to，写成 It is very important for me learn English。",
+            "k": "做某事对某人来说怎么样：It is + 形容词 + for + 人 + to + 动词原形",
+            "w": [
+              [
+                "important",
+                "adj.",
+                "重要的"
+              ],
+              [
+                "learn",
+                "v.",
+                "学习"
+              ]
             ]
           }
         },
@@ -7217,7 +7599,9 @@ window.JINAN_PAPERS.push({
             "They haven't met for a long time.",
             "They have not met for a long time.",
             "They haven't seen each other for ages.",
-            "They haven't seen each other for a long while."
+            "They haven't seen each other for a long while.",
+            "They haven't seen each other in a long time.",
+            "It has been a long time since they last met."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 现在完成时否定句 + for a long time",
@@ -7228,6 +7612,62 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "each other 互相",
               "for a long time 很长时间"
+            ]
+          },
+          "sit": {
+            "en": "They haven't seen each other for a long time.",
+            "zh": "他们很久没见面了。",
+            "ask": "先找出谁、做什么：“他们”是 they，“没见面”就是没有看到对方。\n“很久没……了”，说的是从过去到现在一直没有做，所以用现在完成时：have + 过去分词（动词的一种变化形式，和 have 一起用）。\n意思是“没有”，所以在 have 后面加 not，缩写成 haven't。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "“他们”用 they，放在句子开头，第一个字母大写。"
+              ],
+              [
+                "haven't seen",
+                "没见面",
+                "haven't 是 have not 的缩写。see（看见）的过去分词是 seen，这个词要单独记。主语 They 不止一个人，所以用 have，不用 has。"
+              ],
+              [
+                "each other",
+                "",
+                "each other 是“互相，对方”。“见面”是两个人互相看到，所以 seen 后面要写 each other。"
+              ],
+              [
+                "for a long time",
+                "很久",
+                "for + 一段时间，说“有多久”。a long time 是“很长时间”。中文的“很久”在前面，英文放在句子最后。"
+              ]
+            ],
+            "also": [
+              [
+                "They haven't met for a long time.",
+                "met 是 meet（见面）的过去分词，后面可以不写 each other"
+              ],
+              [
+                "They haven't seen each other for ages.",
+                "for ages 也是“很久”"
+              ]
+            ],
+            "e": "不要写成 They didn't see each other for a long time。didn't 只说过去，“很久没见面了”说的是一直到现在，要用 haven't seen。也不要漏掉 each other，用了 seen 就要说清楚看见谁。",
+            "k": "很久没做某事：主语 + haven't / hasn't + 过去分词 + for a long time",
+            "w": [
+              [
+                "each other",
+                "phr.",
+                "互相；对方"
+              ],
+              [
+                "for a long time",
+                "phr.",
+                "很久"
+              ],
+              [
+                "see",
+                "v.",
+                "看见；见到（过去分词 seen）"
+              ]
             ]
           }
         },
@@ -7241,7 +7681,8 @@ window.JINAN_PAPERS.push({
             "I think the best way is taking notes.",
             "I think that the best way is taking notes.",
             "I think taking notes is the best way.",
-            "I think that taking notes is the best way."
+            "I think that taking notes is the best way.",
+            "In my opinion, the best way is to take notes."
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 宾语从句 + 不定式作表语",
@@ -7252,6 +7693,62 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "the best way 最好的办法",
               "take notes 记笔记"
+            ]
+          },
+          "sit": {
+            "en": "I think the best way is to take notes.",
+            "zh": "我认为最好的办法是记笔记。",
+            "ask": "先找出谁、做什么：“我认为”是 I think，后面接一个完整的句子“最好的办法是记笔记”。\n后面这个句子说的是“最好的办法”，它“是”记笔记，所以要有 is。\n说的是现在的看法，用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "I think",
+                "我认为",
+                "think 是“认为，想”。主语是 I（我），所以 think 不加 s。"
+              ],
+              [
+                "the best way",
+                "最好的办法",
+                "good（好的）变成“最好的”是 best，前面要加 the。way 是“办法”。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 the best way（最好的办法）只有一个，所以用 is。"
+              ],
+              [
+                "to take notes",
+                "记笔记",
+                "take notes 是固定搭配，意思是“记笔记”，note 要加 s。前面已经有 is，说办法是做什么事，用 to + 动词原形（动词没有变化的样子）。"
+              ]
+            ],
+            "also": [
+              [
+                "I think the best way is taking notes.",
+                "is 后面也可以用 taking notes"
+              ],
+              [
+                "I think taking notes is the best way.",
+                "把“记笔记”放到前面，take 要写成 taking"
+              ]
+            ],
+            "e": "不要写成 I think the best way is take notes。前面已经有 is，后面不能直接放动词原形 take，要写 to take 或 taking。也不要漏掉 best 前面的 the。",
+            "k": "我认为最好的办法是做某事：I think the best way is to + 动词原形",
+            "w": [
+              [
+                "take notes",
+                "phr.",
+                "记笔记"
+              ],
+              [
+                "way",
+                "n.",
+                "办法；方法"
+              ],
+              [
+                "best",
+                "adj.",
+                "最好的"
+              ]
             ]
           }
         }

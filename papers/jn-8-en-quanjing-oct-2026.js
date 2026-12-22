@@ -1290,7 +1290,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Emma smiled, \"Friends help each other, right?\"",
-          "zh": "Emma 笑着说：“朋友之间就该互相帮助，对吧？”",
+          "zh": "Emma 笑着说：“朋友之间会互相帮助，对吧？”",
           "words": [
             {
               "w": "each other",
@@ -1572,7 +1572,7 @@ window.JINAN_PAPERS.push({
             "D. Western letters are more meaningful than Chinese characters."
           ],
           "answer": "A",
-          "analysis": "**① 读题**：例证作用题。问 Lena 举 OUO 这个例子说明了什么 → 例子是为它前面的观点服务的，要看 For example 前面的话。\n**② 定位**：第 4 段：网友说 Lena 似乎比很多中国人更懂汉字之美。Lena 回答：\"It's because they are common to Chinese people,\" ... \"It's the same the other way. For example, I learned from my Chinese friends that the letters 'OUO' together looked like a person smiling to you. However, in English it carries no meaning.\"\n**③ 推理**：观点：汉字对中国人来说太平常（common），所以中国人不会特别留意；Lena 作为外国人却从中看出了画面。It's the same the other way（反过来也一样）→ 例子：中国朋友把 OUO 看成一张笑脸，而在英语里它毫无意义。两个方向合起来 → 不同文化背景的人会用各自的方式看待文化符号 = A。\n**④ 排除**：B——这里讲的不是外语难学；C——例子要说明的是“外来者”能看出本族人注意不到的东西，并不是说中国人更擅长理解符号；D——原文说 \"in English it carries no meaning\"，并没有比较西方字母和汉字哪个更有意义，更没有说西方字母更有意义。\n**结论**：OUO 的例子说明人们以各自的方式看待文化符号。官方答案：A。",
+          "analysis": "**① 读题**：例证作用题。问 Lena 举 OUO 这个例子说明了什么 → 例子是为它前面的观点服务的，要看 For example 前面的话。\n**② 定位**：第 4 段：网友说 Lena 似乎比很多中国人更懂汉字之美。Lena 回答：\"It's because they are common to Chinese people,\" ... \"It's the same the other way. For example, I learned from my Chinese friends that the letters 'OUO' together looked like a person smiling to you. However, in English it carries no meaning.\"\n**③ 推理**：观点：汉字对中国人来说很常见（common），所以中国人不会特别留意；Lena 作为外国人却从中看出了画面。It's the same the other way（反过来也一样）→ 例子：中国朋友把 OUO 看成一张笑脸，而在英语里它毫无意义。两个方向合起来 → 不同文化背景的人会用各自的方式看待文化符号 = A。\n**④ 排除**：B——这里讲的不是外语难学；C——例子要说明的是“外来者”能看出本族人注意不到的东西，并不是说中国人更擅长理解符号；D——原文说 \"in English it carries no meaning\"，并没有比较西方字母和汉字哪个更有意义，更没有说西方字母更有意义。\n**结论**：OUO 的例子说明人们以各自的方式看待文化符号。官方答案：A。",
           "knowledgePoint": "推理判断 · 例证作用（For example 前的观点）",
           "handout": {
             "core": "例证题：例子证明的是前面的观点（It's the same the other way）。",
@@ -1654,7 +1654,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But to Lena, a 20-year-old student in the US, each one tells its own interesting story.",
-          "zh": "但对于 20 岁的美国学生 Lena 来说，每个汉字都讲述着它自己有趣的故事。",
+          "zh": "但对于在美国上学的 20 岁学生 Lena 来说，每个汉字都讲述着它自己有趣的故事。",
           "words": [
             {
               "w": "own",
@@ -1819,7 +1819,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I thought it was amazing.",
-          "zh": "我觉得这太神奇了。",
+          "zh": "我当时觉得这太神奇了。",
           "words": [
             {
               "w": "amazing",
@@ -1921,7 +1921,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some Internet users said Lena seemed to understand the beauty of Chinese characters even better than many Chinese people.",
-          "zh": "一些网友说，Lena 似乎比许多中国人更懂得汉字之美。",
+          "zh": "一些网友说，Lena 似乎甚至比许多中国人更懂得汉字之美。",
           "words": [
             {
               "w": "Internet user",
@@ -1955,7 +1955,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"It's because they are common to Chinese people,\" Lena said, \"It's the same the other way.",
-          "zh": "“这是因为汉字对中国人来说太平常了，”Lena 说，“反过来也一样。",
+          "zh": "“这是因为汉字对中国人来说很常见，”Lena 说，“反过来也一样。",
           "words": [
             {
               "w": "common",
@@ -3128,7 +3128,7 @@ window.JINAN_PAPERS.push({
         {
           "num": 45,
           "answer": "G",
-          "analysis": "**① 空格位置**：第 5 段（Be thankful.）段中，紧跟 \"Try not to take love for granted.\" 之后，应给出表达爱和感谢的具体做法。\n**② 线索**：空前：\"Try not to take love for granted.\"（尽量不要把爱当作理所当然。）空后：\"Studies have shown that a simple thank can make family members feel valued ...\"（研究表明，一句简单的感谢就能让家人感到被重视……）——本段关键词是 thankful / thank / love。\n**③ 代入验证**：G 项“Often say “I love you”, hug and express your thanks by giving small gifts.”（经常说“我爱你”，拥抱家人，并通过送小礼物表达感谢。）love 承接上句的 take love for granted；express your thanks 引出下句关于 a simple thank 作用的研究结果，前后衔接紧密。\n**④ 排除**：A 项“Support each other.”与“感恩”无关，且是小标题格式；D 项“Nothing is more important than your family.”不是具体做法，与下句“感谢的作用”接不上；E 项讲联系家人，属于上一段的话题。\n**结论**：第 45 空填 G，给出表达爱与感谢的具体做法。官方答案：G。",
+          "analysis": "**① 空格位置**：第 5 段（Be thankful.）段中，紧跟 \"Try not to take love for granted.\" 之后，应给出表达爱和感谢的具体做法。\n**② 线索**：空前：\"Try not to take love for granted.\"（尽量不要把爱当作理所当然。）空后：\"Studies have shown that a simple thank can make family members feel valued ...\"（研究表明，一句简单的感谢就能让家人感到被重视……）——本段关键词是 thankful / thank / love。\n**③ 代入验证**：G 项“Often say “I love you”, hug and express your thanks by giving small gifts.”（经常说“我爱你”，经常拥抱，并通过送小礼物来表达你的感谢。）love 承接上句的 take love for granted；express your thanks 引出下句关于 a simple thank 作用的研究结果，前后衔接紧密。\n**④ 排除**：A 项“Support each other.”与“感恩”无关，且是小标题格式；D 项“Nothing is more important than your family.”不是具体做法，与下句“感谢的作用”接不上；E 项讲联系家人，属于上一段的话题。\n**结论**：第 45 空填 G，给出表达爱与感谢的具体做法。官方答案：G。",
           "knowledgePoint": "七选五 · 段中具体做法（thank 复现）",
           "handout": {
             "core": "同词复现：love（空前）+ thanks（空格）+ thank（空后）。",
@@ -3742,7 +3742,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[45|Often say “I love you”, hug and express your thanks by giving small gifts.]]",
-          "zh": "经常说“我爱你”，拥抱家人，并通过送小礼物来表达你的感谢。",
+          "zh": "经常说“我爱你”，经常拥抱，并通过送小礼物来表达你的感谢。",
           "words": [
             {
               "w": "hug",
@@ -4005,7 +4005,7 @@ window.JINAN_PAPERS.push({
             "D. I went there with my cousin."
           ],
           "answer": "D",
-          "analysis": "**① 空格位置**：Jack 的答语中间，前面是 \"Yes,\"，后面是 \"He was so excited during our journey!\"\n**② 线索**：空前 Tina 问：\"Did you go with anyone?\"（你有和谁一起去吗？）Jack 答 Yes，空格应说明和谁一起去；空后的 He 必须在空格中找到指代的男性同伴，our journey 也说明是结伴而行。\n**③ 代入验证**：D 项“I went there with my cousin.”（我是和我表兄弟一起去的。）cousin 为下一句的 He 提供了指代对象：他一路上都特别兴奋。问答、指代都对应。\n**④ 排除**：A 项“I took the plane there.”讲交通方式，没有回答和谁去，He 也找不到指代对象；B 项“I picked some strawberries.”、C 项“I saw some buildings.”都与 Did you go with anyone? 无关。\n**结论**：第 48 空说明同行的人。官方答案：D。",
+          "analysis": "**① 空格位置**：Jack 的答语中间，前面是 \"Yes,\"，后面是 \"He was so excited during our journey!\"\n**② 线索**：空前 Tina 问：\"Did you go with anyone?\"（你有和谁一起去吗？）Jack 答 Yes，空格应说明和谁一起去；空后的 He 必须在空格中找到指代的男性同伴，our journey 也说明是结伴而行。\n**③ 代入验证**：D 项“I went there with my cousin.”（我是和我的表（堂）兄弟一起去的。）cousin 为下一句的 He 提供了指代对象：他一路上都特别兴奋。问答、指代都对应。\n**④ 排除**：A 项“I took the plane there.”讲交通方式，没有回答和谁去，He 也找不到指代对象；B 项“I picked some strawberries.”、C 项“I saw some buildings.”都与 Did you go with anyone? 无关。\n**结论**：第 48 空说明同行的人。官方答案：D。",
           "knowledgePoint": "补全对话 · 代词 He 的指代",
           "handout": {
             "core": "Did you go with anyone? → I went there with ...；下句 He 指代 my cousin。",
@@ -4210,7 +4210,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Jack: Yes, [[48|I went there with my cousin.]] He was so excited during our journey!",
-          "zh": "Jack：是的，我是和我表兄弟一起去的。他一路上都特别兴奋！",
+          "zh": "Jack：是的，我是和我的表（堂）兄弟一起去的。他一路上都特别兴奋！",
           "words": [
             {
               "w": "cousin",
@@ -4479,7 +4479,7 @@ window.JINAN_PAPERS.push({
             "D. care for"
           ],
           "answer": "D",
-          "analysis": "**① 语境**：儿子解释屋外的植物为什么不安全：没有人会在那里……它，动物还可能把它吃掉。\n**② 空格要求**：空格填动词短语，要与 \"not safe at all\" \"Animals may eat it\" 一致，说明屋外的植物“没人照料、保护”。\n**③ 逐项辨析**：A. laugh at 嘲笑；B. take away 拿走；C. cut down 砍倒；D. care for 照顾，照料。“没人在那里砍倒 / 拿走它”反而说明它安全，与 not safe 矛盾；laugh at 不合逻辑。只有 D 符合。\n**④ 代入验证**：No one will be there to care for it. Animals may eat it.（那里没有人照顾它，动物可能会吃掉它。）\n**结论**：没人照料 → 不安全，填 care for。官方答案：D。",
+          "analysis": "**① 语境**：儿子解释屋外的植物为什么不安全：没有人会在那里……它，动物可能会把它吃掉。\n**② 空格要求**：空格填动词短语，要与 \"not safe at all\" \"Animals may eat it\" 一致，说明屋外的植物“没人照料、保护”。\n**③ 逐项辨析**：A. laugh at 嘲笑；B. take away 拿走；C. cut down 砍倒；D. care for 照顾，照料。“没人在那里砍倒 / 拿走它”反而说明它安全，与 not safe 矛盾；laugh at 不合逻辑。只有 D 符合。\n**④ 代入验证**：No one will be there to care for it. Animals may eat it.（那里没有人照顾它，动物可能会吃掉它。）\n**结论**：没人照料 → 不安全，填 care for。官方答案：D。",
           "knowledgePoint": "动词短语辨析 · care for",
           "handout": {
             "core": "not safe + No one will be there to ___ it → 没人照顾。",
@@ -4983,7 +4983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Animals may eat it.\"",
-          "zh": "动物还可能把它吃掉。”",
+          "zh": "动物可能会把它吃掉。”",
           "words": []
         },
         {
@@ -5276,7 +5276,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "especially"
-          ]
+          ],
+          "stemZh": "66. 这里的冬天很冷，______在一月。你需要穿暖和的衣服。"
         },
         {
           "num": 67,
@@ -5295,7 +5296,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "connection"
-          ]
+          ],
+          "stemZh": "67. 一些老师认为，阅读和更好的写作能力之间有明显的______。"
         },
         {
           "num": 68,
@@ -5314,7 +5316,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "planned"
-          ]
+          ],
+          "stemZh": "68. 我们______这个星期五去远足，但是下了大雨。"
         },
         {
           "num": 69,
@@ -5333,7 +5336,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "until"
-          ]
+          ],
+          "stemZh": "69. 她在公交车站等着，______末班车终于来了。"
         },
         {
           "num": 70,
@@ -5352,7 +5356,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "less"
-          ]
+          ],
+          "stemZh": "70. 我的朋友说话比我______，但我遇到麻烦时，她总是认真地倾听。"
         }
       ],
       "handout": {
@@ -5422,7 +5427,7 @@ window.JINAN_PAPERS.push({
           "num": 71,
           "stem": "71. Shanghai Zoo's tiger enclosure is packed with visitors, and it's all thanks to ______ cute female Bengal tiger named Hong Tang or Brown Sugar.",
           "answer": "a",
-          "analysis": "**① 句子结构**：it's all thanks to + 名词短语（这都多亏了……），空格位于 cute female Bengal tiger 之前，作限定词。\n**② 判断形式**：本空没有提示词，考虑冠词。tiger 是单数可数名词，前面必须有限定词；这里是第一次提到这只老虎，意为“一只名叫红糖的可爱雌性孟加拉虎”，用不定冠词；紧跟的 cute 以辅音音素 /k/ 开头，用 a 不用 an。\n**③ 得出答案**：单数可数名词 + 首次提及 + 辅音音素开头 → a。\n**④ 代入验证**：Shanghai Zoo's tiger enclosure is packed with visitors, and it's all thanks to a cute female Bengal tiger named Hong Tang or Brown Sugar.（上海动物园的老虎园区挤满了游客，这都多亏了一只名叫“红糖”的可爱雌性孟加拉虎。）\n**结论**：官方答案：a。",
+          "analysis": "**① 句子结构**：it's all thanks to + 名词短语（这都多亏了……），空格位于 cute female Bengal tiger 之前，作限定词。\n**② 判断形式**：本空没有提示词，考虑冠词。tiger 是单数可数名词，前面必须有限定词；这里是第一次提到这只老虎，意为“一只名叫红糖的可爱雌性孟加拉虎”，用不定冠词；紧跟的 cute 以辅音音素 /k/ 开头，用 a 不用 an。\n**③ 得出答案**：单数可数名词 + 首次提及 + 辅音音素开头 → a。\n**④ 代入验证**：Shanghai Zoo's tiger enclosure is packed with visitors, and it's all thanks to a cute female Bengal tiger named Hong Tang or Brown Sugar.（上海动物园的老虎围场挤满了游客，这都多亏了一只名叫“红糖”的可爱雌性孟加拉虎。）\n**结论**：官方答案：a。",
           "knowledgePoint": "阅读填空 · 不定冠词 a",
           "handout": {
             "core": "单数可数名词第一次出现 → a / an；cute 以辅音音素开头 → a。",
@@ -5435,7 +5440,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "a"
-          ]
+          ],
+          "stemZh": "71. 上海动物园的老虎围场挤满了游客，这全都要归功于______名叫“红糖”（Hong Tang，英文名 Brown Sugar）的可爱雌性孟加拉虎。"
         },
         {
           "num": 72,
@@ -5453,7 +5459,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "the most popular"
-          ]
+          ],
+          "stemZh": "72. 这只小老虎出生于 2024 年 8 月，如今已经成为动物园里______ (popular) 的动物。"
         },
         {
           "num": 73,
@@ -5471,7 +5478,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to see"
-          ]
+          ],
+          "stemZh": "73. 每天都有成千上万的人专程来______ (see) 她，其中还包括来自外地的游客！"
         },
         {
           "num": 74,
@@ -5492,7 +5500,8 @@ window.JINAN_PAPERS.push({
             "because",
             "since",
             "as"
-          ]
+          ],
+          "stemZh": "74. 许多游客说她看起来像一只金色的大猫，______她活泼爱玩，还长着一张可爱的脸。"
         },
         {
           "num": 75,
@@ -5511,7 +5520,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "left"
-          ]
+          ],
+          "stemZh": "75. 她一出生，妈妈就______ (leave) 她，所以是饲养员们把她养大的。"
         },
         {
           "num": 76,
@@ -5530,7 +5540,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "larger"
-          ]
+          ],
+          "stemZh": "76. 三月，动物园把她搬到了一个______ (large) 的家，这样她就有更多的空间玩耍了。"
         },
         {
           "num": 77,
@@ -5549,7 +5560,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "her"
-          ]
+          ],
+          "stemZh": "77. 他们打扫了她的新家，还添置了一些好玩的东西供______ (she) 攀爬和探索。"
         },
         {
           "num": 78,
@@ -5568,7 +5580,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "quickly"
-          ]
+          ],
+          "stemZh": "78. 她的照片和视频在网上被______ (quick) 分享。"
         },
         {
           "num": 79,
@@ -5587,7 +5600,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "importance"
-          ]
+          ],
+          "stemZh": "79. 这些照片和视频吸引了更多游客来到上海动物园，也让人们认识到拯救濒危动物的______ (important)。"
         },
         {
           "num": 80,
@@ -5606,7 +5620,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "hopes"
-          ]
+          ],
+          "stemZh": "80. 每个人都______ (hope) 这能帮助拯救动物。"
         }
       ],
       "subtitle": "共10小题，每小题1分，满分10分。阅读短文，在空白处填入一个适当的词，或填入括号内单词的正确形式。",
@@ -5614,7 +5629,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Shanghai Zoo's tiger enclosure (围场) is packed with visitors, and it's all thanks to [[71|a]] cute female Bengal tiger named Hong Tang or Brown Sugar.",
-          "zh": "上海动物园的老虎园区挤满了游客，这全都要归功于一只名叫“红糖”（Hong Tang，英文名 Brown Sugar）的可爱雌性孟加拉虎。",
+          "zh": "上海动物园的老虎围场挤满了游客，这全都要归功于一只名叫“红糖”（Hong Tang，英文名 Brown Sugar）的可爱雌性孟加拉虎。",
           "words": [
             {
               "w": "enclosure",
@@ -5839,7 +5854,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Thanks to their care, she grew up and loves showing herself off to visitors.",
-          "zh": "多亏了饲养员们的悉心照料，她长大了，而且很喜欢在游客面前展示自己。",
+          "zh": "多亏了饲养员们的照料，她长大了，而且很喜欢在游客面前展示自己。",
           "words": [
             {
               "w": "care",
@@ -5863,7 +5878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In March, the zoo moved her to a [[76|larger]] home, so she has more room to play.",
-          "zh": "三月，动物园把她搬到了一个更大的新家，这样她就有更多的空间玩耍了。",
+          "zh": "三月，动物园把她搬到了一个更大的家，这样她就有更多的空间玩耍了。",
           "words": [
             {
               "w": "move",
@@ -6141,7 +6156,8 @@ window.JINAN_PAPERS.push({
             "I practised playing the flute.",
             "I practiced the flute last night.",
             "I practised the flute last night."
-          ]
+          ],
+          "stemZh": "A: 你昨天晚上做了什么？\nB: ______。"
         },
         {
           "num": 82,
@@ -6173,7 +6189,8 @@ window.JINAN_PAPERS.push({
             "Which boy runs the fastest?",
             "Who runs fastest in the race?",
             "Who runs the fastest in the race?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 是 Mike。"
         },
         {
           "num": 83,
@@ -6207,7 +6224,8 @@ window.JINAN_PAPERS.push({
             "Zhang Hua is taller than Li Kai.",
             "Zhang Hua is more outgoing than Li Kai.",
             "Li Kai is shorter and quieter than Zhang Hua."
-          ]
+          ],
+          "stemZh": "A: Li Kai 和 Zhang Hua 有什么不同？\nB: ______。"
         },
         {
           "num": 84,
@@ -6236,7 +6254,8 @@ window.JINAN_PAPERS.push({
             "Could you please help me feed the fish?",
             "Could you help me feed the fish?",
             "Can you help me feed the fish?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 好的，妈妈。我马上去做。"
         },
         {
           "num": 85,
@@ -6267,7 +6286,8 @@ window.JINAN_PAPERS.push({
             "Did you taste any special food?",
             "Did you try any special food?",
             "Did you have any special food?"
-          ]
+          ],
+          "stemZh": "A: ______？\nB: 是的。我尝了汽锅鸡汤。"
         }
       ],
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用语法正确、意思完整的句子提问或应答。"
@@ -6328,7 +6348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My sweetest family memory is the big clean-up before last Spring Festival.",
-          "zh": "我最甜蜜的家庭回忆，是去年春节前的那次大扫除。",
+          "zh": "我最甜蜜的家庭回忆，是上个春节前的那次大扫除。",
           "words": [
             {
               "w": "clean-up",
@@ -6547,7 +6567,7 @@ window.JINAN_PAPERS.push({
         "outline": [
           {
             "part": "第 1 段 · 开头点题（1 句）",
-            "content": "用一句话说清“我最甜蜜的家庭回忆是什么”：去年春节前的大扫除。",
+            "content": "用一句话说清“我最甜蜜的家庭回忆是什么”：上个春节前的大扫除。",
             "purpose": "开门见山，紧扣征文主题 A Sweet Family Memory；sweetest 直接呼应标题里的 Sweet。"
           },
           {
@@ -6564,7 +6584,7 @@ window.JINAN_PAPERS.push({
         "steps": [
           {
             "title": "开头一句点题：我最甜蜜的家庭回忆是什么",
-            "detail": "征文主题是 A Sweet Family Memory，开头就用最高级 sweetest 接住标题：My sweetest family memory is the big clean-up before last Spring Festival.（我最甜蜜的家庭回忆是去年春节前的那次大扫除。）clean-up 是名词“大扫除”，中间有连字符；动词短语是 clean up（不加连字符）。last Spring Festival 表示“去年春节”，前面不加 the。这一句只交代“是哪件事”，细节留给下一段。",
+            "detail": "征文主题是 A Sweet Family Memory，开头就用最高级 sweetest 接住标题：My sweetest family memory is the big clean-up before last Spring Festival.（我最甜蜜的家庭回忆是上个春节前的那次大扫除。）clean-up 是名词“大扫除”，中间有连字符；动词短语是 clean up（不加连字符）。last Spring Festival 表示“上一个春节”，前面不加 the。这一句只交代“是哪件事”，细节留给下一段。",
             "write": "My sweetest family memory is the big clean-up before last Spring Festival.",
             "why": "一句话点明事件和时间，切题、干脆；最高级 sweetest 与标题呼应，阅卷老师第一眼就知道“没跑题”。"
           },
@@ -6674,7 +6694,7 @@ window.JINAN_PAPERS.push({
             "zh": "大扫除；清扫",
             "note": "动词短语是 clean up（无连字符）",
             "inEssay": "the big clean-up before last Spring Festival",
-            "inEssayZh": "去年春节前的那次大扫除"
+            "inEssayZh": "上个春节前的那次大扫除"
           },
           {
             "w": "clean the windows",
@@ -6783,7 +6803,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "My sweetest family memory is the big clean-up before last Spring Festival.",
-            "zh": "我最甜蜜的家庭回忆，是去年春节前的那次大扫除。",
+            "zh": "我最甜蜜的家庭回忆，是上个春节前的那次大扫除。",
             "pattern": "My + 最高级 + memory is …",
             "note": "记叙文开头一句点题，最高级呼应题目。迁移：My happiest memory is the trip to Mount Tai with my grandparents."
           },

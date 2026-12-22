@@ -47,7 +47,7 @@ window.JINAN_PAPERS.push({
               "emotional adj. 情感的"
             ]
           },
-          "stemZh": "根据短文，给宝宝按摩有哪些好处？\n① 能让宝宝兴奋起来。　② 有助于提高宝宝的睡眠质量。\n③ 有助于宝宝拥有更强壮的身体。　④ 有助于让父母与宝宝之间的关系变得更好。"
+          "stemZh": "根据短文，给宝宝按摩有哪些好处？\n① 有助于让宝宝兴奋起来。　② 有助于提高宝宝的睡眠质量。\n③ 有助于宝宝拥有更强壮的身体。　④ 有助于让父母与宝宝之间的关系变得更好。"
         },
         {
           "num": 22,
@@ -72,7 +72,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "如何决定由谁来参加课程？",
           "optionsZh": {
-            "A": "通过选出故事最精彩的 12 个人。",
+            "A": "通过选出故事最好的 12 个人。",
             "B": "通过开会来看谁的宝宝更小。",
             "C": "通过举办比赛来看谁给宝宝按摩得更好。",
             "D": "通过选取最先报名参加课程的 12 个人。"
@@ -869,7 +869,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And in 2022, the two brothers spent months running along the Great Wall.",
-          "zh": "2022 年，兄弟俩花了几个月的时间沿着长城奔跑。",
+          "zh": "而在 2022 年，兄弟俩花了几个月的时间沿着长城奔跑。",
           "words": [
             {
               "w": "spend … doing",
@@ -1315,7 +1315,7 @@ window.JINAN_PAPERS.push({
             "D. Doubtful and cautious."
           ],
           "answer": "A",
-          "analysis": "**① 读题**：文章语气题（tone）。要根据全文的内容和用词判断作者的语气；每个选项有两个形容词，两个都符合才能选。\n**② 定位**：第 1–4 段介绍三名航天员的身份、分工、健康管理、“零失误”挑战和 70 多项实验成果；第 5 段：“Chinese astronauts have been progressing gradually and they will find out more and realize even bigger dreams with greater courage and knowledge.”（中国航天员一直在稳步前进，他们将以更大的勇气、更丰富的知识去探索更多未知，实现更远大的梦想。）\n**③ 推理**：前四段提供了大量具体信息（成员、分工、实验数量）→ informative（信息丰富的）；文中用 remarkable、outstanding、fascinating、pride 等褒义词，结尾展望“实现更远大的梦想”→ inspiring（鼓舞人心的）。所以选 A 项 Informative and inspiring。\n**④ 排除**：B“批判的、客观的”——全文没有任何批评；C“幽默的、轻松的”——内容是严肃的航天任务介绍，没有幽默成分；D“怀疑的、谨慎的”——作者对中国航天充满信心（will … realize even bigger dreams），没有怀疑。\n**结论**：全文语气信息丰富、鼓舞人心。官方答案：A。",
+          "analysis": "**① 读题**：文章语气题（tone）。要根据全文的内容和用词判断作者的语气；每个选项有两个形容词，两个都符合才能选。\n**② 定位**：第 1–4 段介绍三名航天员的身份、分工、健康管理、“零失误”挑战和 70 多项实验成果；第 5 段：“Chinese astronauts have been progressing gradually and they will find out more and realize even bigger dreams with greater courage and knowledge.”（中国航天员一直在逐步前进，他们将以更大的勇气、更丰富的知识去发现更多的东西，实现更远大的梦想。）\n**③ 推理**：前四段提供了大量具体信息（成员、分工、实验数量）→ informative（信息丰富的）；文中用 remarkable、outstanding、fascinating、pride 等褒义词，结尾展望“实现更远大的梦想”→ inspiring（鼓舞人心的）。所以选 A 项 Informative and inspiring。\n**④ 排除**：B“批判的、客观的”——全文没有任何批评；C“幽默的、轻松的”——内容是严肃的航天任务介绍，没有幽默成分；D“怀疑的、谨慎的”——作者对中国航天充满信心（will … realize even bigger dreams），没有怀疑。\n**结论**：全文语气信息丰富、鼓舞人心。官方答案：A。",
           "knowledgePoint": "推理判断 · 文章语气（tone）",
           "handout": {
             "core": "语气题看两点：内容是否信息丰富；用词和结尾是否积极向上。",
@@ -1344,21 +1344,21 @@ window.JINAN_PAPERS.push({
             "D. China's space exploration is constantly evolving with new members and achievements"
           ],
           "answer": "D",
-          "analysis": "**① 读题**：推理判断题。要选出“能从原文推出”的一项，需要逐项核对第 1、3、4、5 段。\n**② 定位**：第 1 段：“Gui Haichao, China's first civilian astronaut, represents a new chapter in China's space endeavors”（中国首位平民航天员桂海潮代表着中国航天事业的新篇章）；第 4 段：they had completed over 70 space experiments and research projects（完成了 70 多项太空实验和科研项目）；第 5 段：Chinese astronauts have been progressing gradually …（中国航天员一直在稳步前进……）\n**③ 推理**：首位平民航天员加入（新成员）+ 完成 70 多项实验、带回大量样本（新成就）+ 中国航天员一直在进步、将实现更大的梦想 → 中国的太空探索随着新成员和新成就不断发展 = D 项。evolving（发展、演变）对应原文的 progressing（进步）和 a new chapter（新篇章）。\n**④ 排除**：A“平民航天员在太空研究中更有优势”——原文只说他带来了独特的视角（a unique perspective），没有和别人比较优劣，无中生有；B“没有完成任何实验或科研项目”——与第 4 段 over 70 space experiments 相反；C“三名航天员的任务互不相关”——第 3 段说他们 constantly checked and reminded one another（不断相互检查、提醒），强调团队合作，与原文相反。\n**结论**：中国的太空探索随着新成员和新成就不断发展。官方答案：D。",
+          "analysis": "**① 读题**：推理判断题。要选出“能从原文推出”的一项，需要逐项核对第 1、3、4、5 段。\n**② 定位**：第 1 段：“Gui Haichao, China's first civilian astronaut, represents a new chapter in China's space endeavors”（中国首位平民航天员桂海潮代表着中国航天事业的新篇章）；第 4 段：they had completed over 70 space experiments and research projects（完成了 70 多项太空实验和科研项目）；第 5 段：Chinese astronauts have been progressing gradually …（中国航天员一直在逐步前进……）\n**③ 推理**：首位平民航天员加入（新成员）+ 完成 70 多项实验、带回大量样本（新成就）+ 中国航天员一直在进步、将实现更大的梦想 → 中国的太空探索随着新成员和新成就不断发展 = D 项。evolving（发展、演变）对应原文的 progressing（进步）和 a new chapter（新篇章）。\n**④ 排除**：A“平民航天员在航天科研方面更有优势”——原文只说他带来了独特的视角（a unique perspective），没有和别人比较优劣，无中生有；B“没有完成任何实验或科研项目”——与第 4 段 over 70 space experiments 相反；C“三名航天员的任务互不相关”——第 3 段说他们 constantly checked and reminded one another（不断相互检查、提醒），强调团队合作，与原文相反。\n**结论**：中国的太空探索随着新成员和新成就不断发展。官方答案：D。",
           "knowledgePoint": "推理判断 · 综合推断（中国航天不断发展）",
           "handout": {
             "core": "把“首位平民航天员 + 70 多项实验 + 不断进步”三处信息合起来推断。",
             "trap": "A 项“更有优势”是比较级陷阱，原文只说“独特的视角”。",
             "vocab": [
-              "civilian n. 平民",
+              "civilian adj. 平民的",
               "evolve v. 发展；演变",
               "achievement n. 成就"
             ]
           },
           "stemZh": "从短文中我们可以推断出________。",
           "optionsZh": {
-            "A": "平民航天员在太空研究方面更有优势",
-            "B": "没有完成任何太空实验或研究项目",
+            "A": "平民航天员在航天科研方面更有优势",
+            "B": "没有完成任何太空实验或科研项目",
             "C": "三名航天员的任务是相互独立的",
             "D": "随着新成员的加入和新成就的取得，中国的太空探索在不断发展"
           }
@@ -1565,7 +1565,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Zhu Yangzhu, an engineer, brings his technical know-how to ensure the smooth operation (运作) of various systems.",
-          "zh": "工程师朱杨柱发挥自己的专业技术，确保各个系统顺利运行。",
+          "zh": "工程师朱杨柱发挥自己的专业技术，确保各种系统顺利运行。",
           "words": [
             {
               "w": "engineer",
@@ -1607,7 +1607,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "动词不定式·目的状语",
               "part": "to ensure the smooth operation (运作) of various systems",
-              "note": "不定式短语 to ensure … 作目的状语，说明他发挥专业技术的目的：确保各个系统顺利运行。"
+              "note": "不定式短语 to ensure … 作目的状语，说明他发挥专业技术的目的：确保各种系统顺利运行。"
             },
             {
               "g": "同位语",
@@ -1623,8 +1623,8 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "civilian",
-              "pos": "n.",
-              "zh": "平民"
+              "pos": "adj.",
+              "zh": "平民的"
             },
             {
               "w": "represent",
@@ -2001,7 +2001,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His pride in contributing to China's space research was obvious (显而易见的).",
-          "zh": "能为中国航天科研作出贡献，他的自豪之情溢于言表。",
+          "zh": "能为中国航天科研作出贡献，他的自豪之情显而易见。",
           "words": [
             {
               "w": "pride",
@@ -2030,7 +2030,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Chinese astronauts have been progressing gradually and they will find out more and realize even bigger dreams with greater courage and knowledge.",
-          "zh": "中国航天员一直在稳步前进，他们将以更大的勇气、更丰富的知识去探索更多未知，实现更远大的梦想。",
+          "zh": "中国航天员一直在逐步前进，他们将以更大的勇气、更丰富的知识去发现更多的东西，实现更远大的梦想。",
           "words": [
             {
               "w": "progress",
@@ -2062,7 +2062,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "现在完成时·have been doing",
               "part": "have been progressing",
-              "note": "have/has been + 现在分词是现在完成进行时，表示动作从过去开始、一直持续到现在，并且还在继续：中国航天员一直在稳步前进。"
+              "note": "have/has been + 现在分词是现在完成进行时，表示动作从过去开始、一直持续到现在，并且还在继续：中国航天员一直在逐步前进。"
             },
             {
               "g": "比较级·even 修饰比较级",
@@ -2090,7 +2090,7 @@ window.JINAN_PAPERS.push({
             "D. It was common and hard to keep fresh."
           ],
           "answer": "D",
-          "analysis": "**① 读题**：细节理解（原因）题。题干问“历史上龙虾为什么被视为‘救命粮’”，关键词 survival food → 第 2 段原词复现，再找后面的 because。\n**② 定位**：第 2 段第 2、3 句：“lobster was once considered \"survival food\". It was only eaten when people were very hungry because there were so many of them and it wasn't easy to keep them fresh.”（龙虾曾被视为“救命粮”。只有在人们饿极了的时候才会吃它，因为龙虾数量太多，又不容易保鲜。）\n**③ 推理**：because 后面给出两个原因：there were so many of them（数量很多）= common（常见的）；it wasn't easy to keep them fresh（不容易保鲜）= hard to keep fresh → D 项 It was common and hard to keep fresh。\n**④ 排除**：A“通常很贵”——第 2 段首句 lobster hasn't always been expensive 说明过去并不贵，与原文相反；B“很难捕捉”——原文说数量很多，没有说难捕，无中生有；C“样子吓人、味道不好”——原文确实说有些人因为它样子吓人而不想吃，但那是“有人不愿意吃”的原因，不是它被称为救命粮的原因，而“味道不好”原文根本没有提到。\n**结论**：龙虾当时数量多、难保鲜。官方答案：D。",
+          "analysis": "**① 读题**：细节理解（原因）题。题干问“历史上龙虾为什么被视为‘救命粮’”，关键词 survival food → 第 2 段原词复现，再找后面的 because。\n**② 定位**：第 2 段第 2、3 句：“lobster was once considered \"survival food\". It was only eaten when people were very hungry because there were so many of them and it wasn't easy to keep them fresh.”（龙虾曾被视为“救命粮”。只有在人们饿极了的时候才会吃它，因为龙虾数量非常多，又不容易保鲜。）\n**③ 推理**：because 后面给出两个原因：there were so many of them（数量很多）= common（常见的）；it wasn't easy to keep them fresh（不容易保鲜）= hard to keep fresh → D 项 It was common and hard to keep fresh。\n**④ 排除**：A“通常很贵”——第 2 段首句 lobster hasn't always been expensive 说明过去并不贵，与原文相反；B“很难捕捉”——原文说数量很多，没有说难捕，无中生有；C“样子吓人、味道不好”——原文确实说有些人因为它样子吓人而不想吃，但那是“有人不愿意吃”的原因，不是它被称为救命粮的原因，而“味道不好”原文根本没有提到。\n**结论**：龙虾当时数量多、难保鲜。官方答案：D。",
           "knowledgePoint": "细节理解 · 原因（survival food 的由来）",
           "handout": {
             "core": "because 后两个原因：so many of them = common；not easy to keep fresh = hard to keep fresh。",
@@ -2119,7 +2119,7 @@ window.JINAN_PAPERS.push({
             "D. show lobster was popular among the rich"
           ],
           "answer": "D",
-          "analysis": "**① 读题**：写作意图题。问作者在第 4 段提到 Diamond Jim Brady 的目的 → 例子总是为它所在段落的主题句服务，先找第 4 段的主题句。\n**② 定位**：第 4 段主题句：“By the early 1900s, lobster was a symbol of luxury.”（到 20 世纪初，龙虾已成为奢侈的象征。）例子：“It was reported that the rich businessman Diamond Jim Brady ate six or seven lobsters in one sitting.”（据报道，富商 Diamond Jim Brady 一顿就能吃下六七只龙虾。）后一句又说这件事 further fueling the perception of lobster as a high-end delicacy（进一步加深了“龙虾是高档美食”的印象）。\n**③ 推理**：主题句“龙虾是奢侈的象征”+ 例子的主角是 the rich businessman（富商），一顿吃六七只 → 举这个例子是为了说明龙虾在富人中很受欢迎 = D 项 show lobster was popular among the rich。\n**④ 排除**：A“证明龙虾有益健康”——全文没有谈健康，无中生有；B“批评富人的饮食习惯”——作者只是把它当作一则有名的轶事（a well-known anecdote）来叙述，没有批评的意思；C“谈论吃龙虾的历史”——范围太大，那是全文的话题，不是这个例子的具体作用。\n**结论**：举富商的例子，说明龙虾在富人中很受欢迎。官方答案：D。",
+          "analysis": "**① 读题**：写作意图题。问作者在第 4 段提到 Diamond Jim Brady 的目的 → 例子总是为它所在段落的主题句服务，先找第 4 段的主题句。\n**② 定位**：第 4 段主题句：“By the early 1900s, lobster was a symbol of luxury.”（到 20 世纪初，龙虾已成为奢侈的象征。）例子：“It was reported that the rich businessman Diamond Jim Brady ate six or seven lobsters in one sitting.”（据报道，富商 Diamond Jim Brady 一顿就吃下了六七只龙虾。）后一句又说这件事 further fueling the perception of lobster as a high-end delicacy（进一步加深了“龙虾是高档美食”的印象）。\n**③ 推理**：主题句“龙虾是奢侈的象征”+ 例子的主角是 the rich businessman（富商），一顿吃六七只 → 举这个例子是为了说明龙虾在富人中很受欢迎 = D 项 show lobster was popular among the rich。\n**④ 排除**：A“证明龙虾有益健康”——全文没有谈健康，无中生有；B“批评富人的饮食习惯”——作者只是把它当作一则有名的轶事（a well-known anecdote）来叙述，没有批评的意思；C“谈论吃龙虾的历史”——范围太大，那是全文的话题，不是这个例子的具体作用。\n**结论**：举富商的例子，说明龙虾在富人中很受欢迎。官方答案：D。",
           "knowledgePoint": "推理判断 · 写作意图（举例的目的）",
           "handout": {
             "core": "例子服务于段落主题句：a symbol of luxury + the rich businessman。",
@@ -2177,7 +2177,7 @@ window.JINAN_PAPERS.push({
             "D. Lobster has become a symbol of power in some cultures."
           ],
           "answer": "C",
-          "analysis": "**① 读题**：段落主旨题。题干问最后一段的大意 → 读最后一段，抓核心信息，再看它与上一段的关系。\n**② 定位**：最后一段：“Lobster isn't just for eating anymore—it has become a cultural symbol representing celebration, luxury and diverse cultural values.”（龙虾不再只是用来吃的了——它已成为一种文化符号，代表着庆祝、奢华和多元的文化价值。）上一段末句：In some cultures, lobster is seen as a symbol of long life … while in others it stands for power …（在一些文化中龙虾象征长寿……在另一些文化中它代表权力……）\n**③ 推理**：最后一段的核心是“龙虾已成为一种文化符号”（a cultural symbol），而且它代表的意义不止一种（celebration, luxury and diverse cultural values），呼应上一段“在不同地方有不同含义”→ 概括为 C 项 Lobster has different cultural meanings across the world（龙虾在世界各地有不同的文化含义）。diverse cultural values ≈ different cultural meanings。\n**④ 排除**：A“世界各地的人都喜欢吃龙虾”——最后一段恰恰强调龙虾 isn't just for eating anymore（不再只是用来吃的），与段意不符；B“现在有很多不同品种的龙虾”——原文没有提到品种（species），无中生有；D“在一些文化中龙虾是权力的象征”——只是上一段中的一个细节，以偏概全。\n**结论**：最后一段讲龙虾在世界各地有不同的文化含义。官方答案：C。",
+          "analysis": "**① 读题**：段落主旨题。题干问最后一段的大意 → 读最后一段，抓核心信息，再看它与上一段的关系。\n**② 定位**：最后一段：“Lobster isn't just for eating anymore—it has become a cultural symbol representing celebration, luxury and diverse cultural values.”（龙虾不再只是用来吃的了——它已成为一种文化符号，代表着庆祝、奢侈，以及多元的文化价值。）上一段末句：In some cultures, lobster is seen as a symbol of long life … while in others it stands for power …（在一些文化中龙虾象征长寿……在另一些文化中它代表权力……）\n**③ 推理**：最后一段的核心是“龙虾已成为一种文化符号”（a cultural symbol），而且它代表的意义不止一种（celebration, luxury and diverse cultural values），呼应上一段“在不同地方有不同含义”→ 概括为 C 项 Lobster has different cultural meanings across the world（龙虾在世界各地有不同的文化含义）。diverse cultural values ≈ different cultural meanings。\n**④ 排除**：A“世界各地的人都喜欢吃龙虾”——最后一段恰恰强调龙虾 isn't just for eating anymore（不再只是用来吃的），与段意不符；B“现在有很多不同品种的龙虾”——原文没有提到品种（species），无中生有；D“在一些文化中龙虾是权力的象征”——只是上一段中的一个细节，以偏概全。\n**结论**：最后一段讲龙虾在世界各地有不同的文化含义。官方答案：C。",
           "knowledgePoint": "主旨大意 · 段落大意（最后一段）",
           "handout": {
             "core": "段落主旨要概括整段：cultural symbol + diverse cultural values。",
@@ -2220,7 +2220,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "下列哪一项陈述能证明龙虾是奢侈的象征？",
           "optionsZh": {
             "A": "加拿大的人们享受了一场热闹的龙虾派对，以庆祝龙虾捕捞季。",
-            "B": "只有在人们饿极了的时候才会吃龙虾，因为龙虾数量太多。",
+            "B": "只有在人们饿极了的时候才会吃龙虾，因为龙虾数量非常多。",
             "C": "由于龙虾必须活着运输，只有有钱有势的人才买得起。",
             "D": "龙虾不再只是用来吃的了——它已成为一种文化符号。"
           }
@@ -2258,7 +2258,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Having a big lobster (龙虾) meal and lots of fun on the North Shore is a great way to celebrate!",
-          "zh": "在北岸美美地吃上一顿龙虾大餐、尽情玩乐，是一种很棒的庆祝方式！",
+          "zh": "在北岸吃上一顿龙虾大餐、尽情玩乐，是一种很棒的庆祝方式！",
           "words": [
             {
               "w": "lobster",
@@ -2297,7 +2297,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On Oct 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
-          "zh": "10 月 10 日，加拿大爱德华王子岛的人们尽情享受了一场热闹的龙虾派对，以庆祝龙虾捕捞季。",
+          "zh": "10 月 10 日，加拿大爱德华王子岛的人们享受了一场热闹的龙虾派对，以庆祝龙虾捕捞季。",
           "words": [
             {
               "w": "island",
@@ -2343,7 +2343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "People gathered there, chatting and laughing while savoring delicious lobsters.",
-          "zh": "人们聚在那里，一边品尝美味的龙虾，一边谈笑风生。",
+          "zh": "人们聚在那里，一边品尝美味的龙虾，一边聊天说笑。",
           "words": [
             {
               "w": "gather",
@@ -2382,7 +2382,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, lobster hasn't always been expensive.",
-          "zh": "然而，龙虾并不是一直都这么贵。",
+          "zh": "然而，龙虾并不是一直都很贵。",
           "words": [
             {
               "w": "always",
@@ -2435,7 +2435,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It was only eaten when people were very hungry because there were so many of them and it wasn't easy to keep them fresh.",
-          "zh": "只有在人们饿极了的时候才会吃它，因为龙虾数量太多，又不容易保鲜。",
+          "zh": "只有在人们饿极了的时候才会吃它，因为龙虾数量非常多，又不容易保鲜。",
           "words": [
             {
               "w": "hungry",
@@ -2457,7 +2457,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "原因状语从句·because",
               "part": "because there were so many of them and it wasn't easy to keep them fresh",
-              "note": "because 引导原因状语从句，and 连接两个原因：龙虾数量太多；不容易保鲜。"
+              "note": "because 引导原因状语从句，and 连接两个原因：龙虾数量非常多；不容易保鲜。"
             },
             {
               "g": "it 作形式主语",
@@ -2493,7 +2493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They thought its strange shape and sharp claws were off-putting.",
-          "zh": "他们觉得它奇怪的形状和锋利的爪子让人倒胃口。",
+          "zh": "他们觉得它奇怪的形状和锋利的钳子让人倒胃口。",
           "words": [
             {
               "w": "shape",
@@ -2508,7 +2508,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "claw",
               "pos": "n.",
-              "zh": "爪；螯"
+              "zh": "（龙虾、螃蟹等的）螯，钳子；爪"
             },
             {
               "w": "off-putting",
@@ -2717,7 +2717,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It was reported that the rich businessman Diamond Jim Brady ate six or seven lobsters in one sitting.",
-          "zh": "据报道，富商 Diamond Jim Brady 一顿就能吃下六七只龙虾。",
+          "zh": "据报道，富商 Diamond Jim Brady 一顿就吃下了六七只龙虾。",
           "words": [
             {
               "w": "It was reported that …",
@@ -2885,7 +2885,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Lobster isn't just for eating anymore—it has become a cultural symbol representing celebration, luxury and diverse (多样的) cultural values.",
-          "zh": "龙虾不再只是用来吃的了——它已成为一种文化符号，代表着庆祝、奢华和多元的文化价值。",
+          "zh": "龙虾不再只是用来吃的了——它已成为一种文化符号，代表着庆祝、奢侈，以及多元的文化价值。",
           "words": [
             {
               "w": "anymore",
@@ -2987,7 +2987,7 @@ window.JINAN_PAPERS.push({
             "G"
           ],
           "answer": "F",
-          "analysis": "**① 空格位置**：第 2 段中间。前一句讲垃圾桶怎样识别、分类垃圾，后一句是学生讲怎样训练 AI，空格起承上启下的作用。\n**② 线索**：空前：“the bin uses a camera to tell the kind of the waste it receives and sorts it into plastic, paper, glass, or other kinds.”（垃圾桶用摄像头识别收到的垃圾种类，并把它分成塑料、纸、玻璃或其他类别。）空后：“To train the AI, we had to take many photos from different angles so it has a better rate of accuracy”（“为了训练人工智能，我们得从不同角度拍很多照片，这样它的准确率会更高。”）——关键词 take many photos、accuracy。\n**③ 代入验证**：F 项“To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one.”（为了确保垃圾桶能正确分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片。）took at least 500 pictures 与后句 take many photos 同义复现；sort waste correctly 与 accuracy（准确率）呼应；后句的引语正好解释为什么要拍这么多照片。\n**④ 排除**：D 项“They spent a lot of money on buying new cameras for the bin.”虽然与前句的 camera 重复了一个词，但讲的是“花钱买摄像头”，与后句“拍照训练 AI、提高准确率”接不上，是利用原词复现设置的干扰项；G 项讲连接手机，与训练 AI 无关。\n**结论**：第 42 空讲团队拍照测试、提高分类准确度。官方答案：F。",
+          "analysis": "**① 空格位置**：第 2 段中间。前一句讲垃圾桶怎样识别、分类垃圾，后一句是学生讲怎样训练 AI，空格起承上启下的作用。\n**② 线索**：空前：“the bin uses a camera to tell the kind of the waste it receives and sorts it into plastic, paper, glass, or other kinds.”（垃圾桶用摄像头识别收到的垃圾种类，并把它分成塑料、纸、玻璃或其他类别。）空后：“To train the AI, we had to take many photos from different angles so it has a better rate of accuracy”（“为了训练人工智能，我们得从不同角度拍很多照片，这样它的准确率会更高。”）——关键词 take many photos、accuracy。\n**③ 代入验证**：F 项“To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one.”（为了确保垃圾桶能正确地给垃圾分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片。）took at least 500 pictures 与后句 take many photos 同义复现；sort waste correctly 与 accuracy（准确率）呼应；后句的引语正好解释为什么要拍这么多照片。\n**④ 排除**：D 项“They spent a lot of money on buying new cameras for the bin.”虽然与前句的 camera 重复了一个词，但讲的是“花钱买摄像头”，与后句“拍照训练 AI、提高准确率”接不上，是利用原词复现设置的干扰项；G 项讲连接手机，与训练 AI 无关。\n**结论**：第 42 空讲团队拍照测试、提高分类准确度。官方答案：F。",
           "knowledgePoint": "七选五 · 段中句（同义复现 take photos）",
           "handout": {
             "core": "took at least 500 pictures ↔ take many photos；sort correctly ↔ accuracy。",
@@ -3107,7 +3107,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Do you ever find yourself standing in front of rubbish bins, not sure whether the piece of waste in your hand is recyclable or not?",
-          "zh": "你是否曾经站在垃圾桶前，不确定手里的这件垃圾能不能回收？",
+          "zh": "你会不会有时发现自己站在垃圾桶前，不确定手里的这件垃圾能不能回收？",
           "words": [
             {
               "w": "find oneself doing",
@@ -3258,7 +3258,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one.]]",
-          "zh": "为了确保垃圾桶能正确分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片。",
+          "zh": "为了确保垃圾桶能正确地给垃圾分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片。",
           "words": [
             {
               "w": "make sure",
@@ -3302,7 +3302,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"To train the AI, we had to take many photos from different angles (角度) so it has a better rate of accuracy,\" said one of the students who built the AI system.",
-          "zh": "“为了训练人工智能，我们得从不同角度拍很多照片，这样它的准确率会更高。”参与搭建这个 AI 系统的一名学生说。",
+          "zh": "“为了训练人工智能，我们得从不同角度拍很多照片，这样它的准确率会更高。”参与搭建这个人工智能系统的一名学生说。",
           "words": [
             {
               "w": "train",
@@ -3668,7 +3668,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "To make sure the bin can sort waste correctly, the team tested every product in the school shop and took at least 500 pictures of each one.",
-          "zh": "为了确保垃圾桶能正确分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片。"
+          "zh": "为了确保垃圾桶能正确地给垃圾分类，团队测试了学校小卖部里的每一种商品，并给每种商品至少拍了 500 张照片。"
         },
         {
           "key": "G",
@@ -3709,7 +3709,7 @@ window.JINAN_PAPERS.push({
             "A": "你去了哪里？",
             "B": "活动怎么样？",
             "C": "你什么时候开始的？",
-            "D": "你在那里做了什么？"
+            "D": "你们在那里做了些什么？"
           }
         },
         {
@@ -3722,7 +3722,7 @@ window.JINAN_PAPERS.push({
             "D. We also played basketball with them."
           ],
           "answer": "A",
-          "analysis": "**① 空格位置**：B 答语的中间。B 正在列举在敬老院做的事，空格后是“They seemed really happy.”\n**② 线索**：A 问：“What did you do there?”（你们在那里做了些什么？）B 答：“we talked with them and listened to their stories.”（我们和他们聊天，听他们讲故事。）空后：“They seemed really happy.”（他们看起来真的很开心。）——空格要用 also 继续列举“和老人一起”做的事，而且这件事能让老人开心。\n**③ 代入验证**：A 项“We also played chess with them.”（我们还和他们下了棋。）also 表示补充；with them 与前面的 talked with them 并列，都是陪伴老人的活动；下棋适合老人，老人因此很开心，衔接自然。\n**④ 排除**：D 项“和他们打篮球”不适合老年人；C 项“讨论我们的计划”与陪伴老人、让老人开心无关；B 项“We also sang and danced.”没有说明是和老人一起做的，脱离了 with them 这条陪伴主线，不如 A 贴切。\n**结论**：补充“陪老人下棋”。官方答案：A。",
+          "analysis": "**① 空格位置**：B 答语的中间。B 正在列举在敬老院做的事，空格后是“They seemed really happy.”\n**② 线索**：A 问：“What did you do there?”（你们在那里做了些什么？）B 答：“we talked with them and listened to their stories.”（我们和他们聊天，听他们讲自己的故事。）空后：“They seemed really happy.”（他们看起来真的很开心。）——空格要用 also 继续列举“和老人一起”做的事，而且这件事能让老人开心。\n**③ 代入验证**：A 项“We also played chess with them.”（我们还和他们下了棋。）also 表示补充；with them 与前面的 talked with them 并列，都是陪伴老人的活动；下棋适合老人，老人因此很开心，衔接自然。\n**④ 排除**：D 项“和他们打篮球”不适合老年人；C 项“讨论我们的计划”与陪伴老人、让老人开心无关；B 项“We also sang and danced.”没有说明是和老人一起做的，脱离了 with them 这条陪伴主线，不如 A 贴切。\n**结论**：补充“陪老人下棋”。官方答案：A。",
           "knowledgePoint": "补全对话 · 补充同类信息（also + with them）",
           "handout": {
             "core": "also 补充同类活动，with them 与 talked with them 并列。",
@@ -3778,7 +3778,7 @@ window.JINAN_PAPERS.push({
             "D. However, the animals are not very friendly."
           ],
           "answer": "C",
-          "analysis": "**① 空格位置**：B 答语的末尾。B 刚介绍完志愿者的工作内容，空格是补充说明；空后 A 说“That seems like a lot of fun.”\n**② 线索**：空前：“You can help feed the animals, clean their cages, and even take some of the dogs for a walk.”（你可以帮忙喂动物、打扫它们的笼子，甚至还可以带一些狗出去散步。）空后：“That seems like a lot of fun.”（那似乎很有趣。）——A 的评价是正面的，空格内容也应是积极的。\n**③ 代入验证**：C 项“Also, you get to know a lot of other animal-loving volunteers.”（而且，你还能结识很多同样喜爱动物的志愿者。）Also 表示补充好处，内容积极，A 随即评价“那似乎很有趣”，情感一致。\n**④ 排除**：A 项“有时你需要应对困难的情况”、B 项“But it can be really tiring.”（但这可能会很累）、D 项“However, the animals are not very friendly.”（不过那些动物不太友好）都是负面信息，A 不会接着说 That seems like a lot of fun；而且 B、D 用 But / However 转向负面，与 B 一直在鼓励 A 的意图相反。\n**结论**：补充积极的好处。官方答案：C。",
+          "analysis": "**① 空格位置**：B 答语的末尾。B 刚介绍完志愿者的工作内容，空格是补充说明；空后 A 说“That seems like a lot of fun.”\n**② 线索**：空前：“You can help feed the animals, clean their cages, and even take some of the dogs for a walk.”（你可以帮忙喂动物、打扫它们的笼子，甚至还可以带一些狗出去散步。）空后：“That seems like a lot of fun.”（那似乎很有趣。）——A 的评价是正面的，空格内容也应是积极的。\n**③ 代入验证**：C 项“Also, you get to know a lot of other animal-loving volunteers.”（而且，你还能结识很多其他喜爱动物的志愿者。）Also 表示补充好处，内容积极，A 随即评价“那似乎很有趣”，情感一致。\n**④ 排除**：A 项“有时你需要应对困难的情况”、B 项“But it can be really tiring.”（但这可能会很累）、D 项“However, the animals are not very friendly.”（不过那些动物不太友好）都是负面信息，A 不会接着说 That seems like a lot of fun；而且 B、D 用 But / However 转向负面，与 B 一直在鼓励 A 的意图相反。\n**结论**：补充积极的好处。官方答案：C。",
           "knowledgePoint": "补全对话 · 情感色彩（正面补充）",
           "handout": {
             "core": "下文评价正面（a lot of fun）→ 空格内容也要正面。",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "而且有时你需要应对一些棘手的情况。",
             "B": "但那可能真的很累人。",
-            "C": "而且，你还能结识很多同样喜爱动物的志愿者。",
+            "C": "而且，你还能结识很多其他喜爱动物的志愿者。",
             "D": "然而，那些动物不太友好。"
           }
         },
@@ -3806,7 +3806,7 @@ window.JINAN_PAPERS.push({
             "D. You must have your own pet at home."
           ],
           "answer": "A",
-          "analysis": "**① 空格位置**：B 答语的末尾，是 B 给 A 的最后建议；空后 A 说“Okay, I think I'll give it a try.”\n**② 线索**：空前：“Not really. As long as you're patient and love animals, you'll be fine.”（不太需要。只要你有耐心、喜欢动物，就没问题。）空后：“Okay, I think I'll give it a try.”（好的，我想我会去试一试。）——Okay + give it a try 是在接受“去试一试”的建议。\n**③ 代入验证**：A 项“Why don't you have a try?”（你为什么不去试一试呢？）Why don't you …? 表示建议；A 回答“好的，我想我会去试一试”，have a try 与 give it a try 呼应。\n**④ 排除**：B 项“你最好先给他们打个电话”——如果是这个建议，A 应回答 Okay, I'll call them，而不是“试一试”；C 项“他们根本不给志愿者报酬”是消极信息，引不出 Okay, I'll give it a try；D 项“你家里必须有自己的宠物”与 Not really（不需要特殊条件）矛盾。\n**结论**：用 Why don't you …? 提出建议。官方答案：A。",
+          "analysis": "**① 空格位置**：B 答语的末尾，是 B 给 A 的最后建议；空后 A 说“Okay, I think I'll give it a try.”\n**② 线索**：空前：“Not really. As long as you're patient and love animals, you'll be fine.”（不太需要。只要你有耐心、喜欢动物，就没问题。）空后：“Okay, I think I'll give it a try.”（好的，我想我会去试一试。）——Okay + give it a try 是在接受“去试一试”的建议。\n**③ 代入验证**：A 项“Why don't you have a try?”（你为什么不试一试呢？）Why don't you …? 表示建议；A 回答“好的，我想我会去试一试”，have a try 与 give it a try 呼应。\n**④ 排除**：B 项“你最好先给他们打个电话”——如果是这个建议，A 应回答 Okay, I'll call them，而不是“试一试”；C 项“他们根本不给志愿者报酬”是消极信息，引不出 Okay, I'll give it a try；D 项“你家里必须有自己的宠物”与 Not really（不需要特殊条件）矛盾。\n**结论**：用 Why don't you …? 提出建议。官方答案：A。",
           "knowledgePoint": "补全对话 · 提建议与回应（Why don't you …?）",
           "handout": {
             "core": "Why don't you have a try? ↔ Okay, I'll give it a try.",
@@ -3921,7 +3921,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "**B:** Well, we talked with them and listened to their stories. [[47|We also played chess with them.]] They seemed really happy.",
-          "zh": "B：嗯，我们和他们聊天，听他们讲故事。我们还和他们下了棋。他们看起来真的很开心。",
+          "zh": "B：嗯，我们和他们聊天，听他们讲自己的故事。我们还和他们下了棋。他们看起来真的很开心。",
           "words": [
             {
               "w": "play chess",
@@ -4019,7 +4019,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "**B:** You can help feed the animals, clean their cages, and even take some of the dogs for a walk. [[49|Also, you get to know a lot of other animal-loving volunteers.]]",
-          "zh": "B：你可以帮忙喂动物、打扫它们的笼子，甚至还可以带一些狗出去散步。而且，你还能结识很多同样喜爱动物的志愿者。",
+          "zh": "B：你可以帮忙喂动物、打扫它们的笼子，甚至还可以带一些狗出去散步。而且，你还能结识很多其他喜爱动物的志愿者。",
           "words": [
             {
               "w": "feed",
@@ -4075,7 +4075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "**B:** Not really. As long as you're patient and love animals, you'll be fine. [[50|Why don't you have a try?]]",
-          "zh": "B：不太需要。只要你有耐心、喜欢动物，就没问题。你为什么不去试一试呢？",
+          "zh": "B：不太需要。只要你有耐心、喜欢动物，就没问题。你为什么不试一试呢？",
           "words": [
             {
               "w": "as long as",
@@ -4170,7 +4170,7 @@ window.JINAN_PAPERS.push({
               "reveal v. 泄露"
             ]
           },
-          "stemZh": "第 51 空：在它______有一个故事。",
+          "stemZh": "第 51 空：这个成语______有一个故事。",
           "optionsZh": {
             "A": "在……下面",
             "B": "在……之前",
@@ -4217,7 +4217,7 @@ window.JINAN_PAPERS.push({
             "D. bigger"
           ],
           "answer": "D",
-          "analysis": "**① 语境**：因为人们认为小脚更美，年轻女孩们就被要求忍痛缠足，以防止她们的脚变得……。\n**② 空格要求**：prevent … from getting + 形容词比较级，them 指 their feet。缠足的目的是让脚保持“小”，所以要防止的是脚“变大”；下文 her feet grew larger than other women's feet（她的脚长得比其他女子的大）也与此呼应。\n**③ 逐项辨析**：A. shorter 更短的；B. smaller 更小的；C. blacker 更黑的；D. bigger 更大的。“防止脚变小”（B）与缠足的目的相反；A、C 与脚的大小无关、不合逻辑；只有 D 符合。\n**④ 代入验证**：Then young girls would be asked to painfully bind their feet to prevent them from getting bigger.（于是，年轻女孩们会被要求忍痛缠足，以防止脚长大。）\n**结论**：缠足是为了防止脚长大。官方答案：D。",
+          "analysis": "**① 语境**：因为人们认为小脚更美，年轻女孩们就被要求忍痛缠足，以防止她们的脚变得……。\n**② 空格要求**：prevent … from getting + 形容词比较级，them 指 their feet。缠足的目的是让脚保持“小”，所以要防止的是脚“变大”；下文 her feet grew larger than other women's feet（她的脚长得比其他女子的大）也与此呼应。\n**③ 逐项辨析**：A. shorter 更短的；B. smaller 更小的；C. blacker 更黑的；D. bigger 更大的。“防止脚变小”（B）与缠足的目的相反；A、C 与脚的大小无关、不合逻辑；只有 D 符合。\n**④ 代入验证**：Then young girls would be asked to painfully bind their feet to prevent them from getting bigger.（于是，年轻女孩们会被要求忍痛缠足，以防止脚变得更大。）\n**结论**：缠足是为了防止脚长大。官方答案：D。",
           "knowledgePoint": "形容词比较级辨析 · bigger（前后呼应）",
           "handout": {
             "core": "prevent … from doing 阻止……；缠足为保持“小脚”→ 防止变大。",
@@ -4228,7 +4228,7 @@ window.JINAN_PAPERS.push({
               "painfully adv. 痛苦地"
             ]
           },
-          "stemZh": "第 53 空：……以防止它们变得______。",
+          "stemZh": "第 53 空：……以防止脚变得______。",
           "optionsZh": {
             "A": "更短的（short 的比较级）",
             "B": "更小的（small 的比较级）",
@@ -4697,7 +4697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then young girls would be asked to painfully bind (捆绑) their feet to prevent them from getting [[53|bigger]].",
-          "zh": "于是，年轻女孩们会被要求忍痛缠足，以防止脚长大。",
+          "zh": "于是，年轻女孩们会被要求忍痛缠足，以防止脚变得更大。",
           "words": [
             {
               "w": "painfully",
@@ -4833,7 +4833,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "One day, [[57|when]] she was sitting in a carriage near a busy street, a strong wind blew her gown up.",
-          "zh": "有一天，当她坐在一条热闹街道旁的马车里时，一阵大风把她的长袍吹了起来。",
+          "zh": "有一天，当她正坐在一条热闹街道旁的马车里时，一阵大风把她的长袍吹了起来。",
           "words": [
             {
               "w": "carriage",
@@ -5109,7 +5109,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "on"
-          ]
+          ],
+          "stemZh": "第 66 空：……______一个寒冷的冬夜里，两只名叫 Pepper 和 Cooper 的狗发现自己迷了路，孤零零的。"
         },
         {
           "num": 67,
@@ -5128,7 +5129,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "brought"
-          ]
+          ],
+          "stemZh": "第 67 空：Gus 很同情它们，就把它们______ (bring) 上了自己的卡车。"
         },
         {
           "num": 68,
@@ -5147,7 +5149,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "mine"
-          ]
+          ],
+          "stemZh": "第 68 空：“它们已经不是______ (I) 了。”"
         },
         {
           "num": 69,
@@ -5166,7 +5169,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "volunteers"
-          ]
+          ],
+          "stemZh": "第 69 空：意识到这两只狗无家可归，Gus 打电话给救助狗狗的______ (volunteer)，……"
         },
         {
           "num": 70,
@@ -5185,13 +5189,14 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "closed"
-          ]
+          ],
+          "stemZh": "第 70 空：……但办公室当天已经______ (close) 了，于是他留了言。"
         },
         {
           "num": 71,
           "stem": "第 71 空：\"You ______ (can) leave them out in the snowstorm,\" she said. \"Bring them home.\"",
           "answer": "can't",
-          "analysis": "**① 句子结构**：You ___ leave them out in the snowstorm，主语 You，空格后是动词原形 leave，空格是情态动词，和 leave 一起构成谓语。\n**② 判断形式**：看下一句 Katie 说“Bring them home.”（把它们带回家吧）——她不同意把狗留在外面 → 本句应是否定：“你不能把它们丢在暴风雪里”。所以提示词 can 要变成否定形式。\n**③ 得出答案**：can → can't / cannot（cannot 要连写）。\n**④ 代入验证**：\"You can't leave them out in the snowstorm,\" she said. \"Bring them home.\"（“你不能把它们丢在暴风雪里。”她说，“把它们带回家吧。”）\n**结论**：官方答案：can't / cannot。",
+          "analysis": "**① 句子结构**：You ___ leave them out in the snowstorm，主语 You，空格后是动词原形 leave，空格是情态动词，和 leave 一起构成谓语。\n**② 判断形式**：看下一句 Katie 说“Bring them home.”（把它们带回家吧）——她不同意把狗留在外面 → 本句应是否定：“你不能把它们丢在外面的暴风雪里”。所以提示词 can 要变成否定形式。\n**③ 得出答案**：can → can't / cannot（cannot 要连写）。\n**④ 代入验证**：\"You can't leave them out in the snowstorm,\" she said. \"Bring them home.\"（“你不能把它们丢在外面的暴风雪里。”她说，“把它们带回家吧。”）\n**结论**：官方答案：can't / cannot。",
           "knowledgePoint": "阅读填空 · 情态动词否定（can → can't）",
           "handout": {
             "core": "根据下文 Bring them home 判断本句是否定：can → can't / cannot。",
@@ -5205,7 +5210,8 @@ window.JINAN_PAPERS.push({
           "accept": [
             "can't",
             "cannot"
-          ]
+          ],
+          "stemZh": "第 71 空：“你______ (can) 把它们丢在外面的暴风雪里。”她说。“把它们带回家吧。”"
         },
         {
           "num": 72,
@@ -5224,7 +5230,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "unable"
-          ]
+          ],
+          "stemZh": "第 72 空：由于他们______ (able) 一直养着这两只狗，就在自家门廊上为 Pepper 和 Cooper 搭了一个临时住处。"
         },
         {
           "num": 73,
@@ -5243,7 +5250,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "where"
-          ]
+          ],
+          "stemZh": "第 73 空：……Gus 和 Katie 联系了一家______能让两只狗待在一起的特殊收容所。"
         },
         {
           "num": 74,
@@ -5262,7 +5270,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "to find"
-          ]
+          ],
+          "stemZh": "第 74 空：收容所的工作人员决定为它们______ (find) 一个充满爱的家庭。"
         },
         {
           "num": 75,
@@ -5281,7 +5290,8 @@ window.JINAN_PAPERS.push({
           },
           "accept": [
             "calling"
-          ]
+          ],
+          "stemZh": "第 75 空：日子一天天过去，Katie 不停地给收容所______ (call)，询问 Pepper 和 Cooper 的情况。"
         }
       ],
       "handout": {
@@ -5586,7 +5596,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"You [[71|can't]] leave them out in the snowstorm,\" she said.",
-          "zh": "“你不能把它们丢在暴风雪里。”她说。",
+          "zh": "“你不能把它们丢在外面的暴风雪里。”她说。",
           "words": [
             {
               "w": "leave … out",
@@ -5901,7 +5911,55 @@ window.JINAN_PAPERS.push({
             "School starts at 8:00 a.m.",
             "School starts at 8 a.m.",
             "School starts at eight in the morning."
-          ]
+          ],
+          "stemZh": "A：学校几点开始上课？\nB：______。",
+          "sit": {
+            "en": "It begins at 8:00.",
+            "zh": "学校 8 点开始上课。",
+            "see": "图里是一栋教学楼，墙上有一个大钟，钟上的时间是 8 点整。几个背书包的学生在门口。",
+            "ask": "A 问 What time does the school begin?（学校几点开始上课？）What time（几点）问的是时间，看图上的钟可以知道是 8 点。\nA 用的是 does … begin，说的是每天都这样，所以 B 也用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "It",
+                "学校",
+                "A 句里已经说过 the school（学校），回答时用 It（它）代替，不用再说一遍。"
+              ],
+              [
+                "begins",
+                "开始上课",
+                "原形是 begin（开始）。主语 It 是“它”，只有一个，所以动词后面要加 s，写成 begins。"
+              ],
+              [
+                "at 8:00",
+                "8 点",
+                "说“在几点”，前面用 at。8:00 读作 eight o'clock（八点钟）。"
+              ]
+            ],
+            "also": [
+              [
+                "It begins at eight o'clock.",
+                "把 8:00 写成单词 eight o'clock（八点钟）"
+              ],
+              [
+                "The school begins at 8:00.",
+                "不用 It，直接写 The school（学校）"
+              ]
+            ],
+            "e": "常见的错有两个：忘了给 begin 加 s，写成 It begin；把时间写成 8:00 o'clock。写了 8:00，后面就不再写 o'clock。",
+            "k": "回答时间：主语 + 动词 + at + 几点",
+            "w": [
+              [
+                "begin",
+                "v.",
+                "开始"
+              ],
+              [
+                "what time",
+                "phr.",
+                "几点"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -5929,7 +5987,60 @@ window.JINAN_PAPERS.push({
             "How many members are there in your family?",
             "How many members does your family have?",
             "How many family members does your family have?"
-          ]
+          ],
+          "stemZh": "A：______？\nB：六个。我爱我的大家庭。",
+          "sit": {
+            "en": "How many people are there in your family?",
+            "zh": "你家里有多少人？",
+            "see": "图里是一家人在客厅合影，有爷爷、奶奶、爸爸、妈妈、一个男孩和一个女孩，一共 6 个人。",
+            "ask": "B 回答 Six（六个），是一个数量，所以 A 问的是“多少”，用 How many 开头。\nB 接着说 I love my big family（我爱我的大家庭），说的是自己家，所以 A 问的是“你家里有多少人”。",
+            "parts": [
+              [
+                "How many",
+                "多少",
+                "问能一个一个数的人或东西有多少，用 How many，后面的名词用复数（表示不止一个）。"
+              ],
+              [
+                "people",
+                "人",
+                "people 是“人们”，本身就表示不止一个人，后面不加 s。"
+              ],
+              [
+                "are there",
+                "有",
+                "There are … 是“（某处）有……”。变成问句时，are 放到 there 前面。people 是复数，所以用 are，不用 is。"
+              ],
+              [
+                "in your family",
+                "你家里",
+                "in 是“在……里”。B 说的是 my family（我的家），A 问对方，要把 my（我的）换成 your（你的）。"
+              ]
+            ],
+            "also": [
+              [
+                "How many people are in your family?",
+                "省掉 there，意思一样"
+              ],
+              [
+                "How many people does your family have?",
+                "主语换成 your family（你的家），用 does … have（有）来问"
+              ]
+            ],
+            "e": "不要写成 How many people is there。people 虽然没有 s，却是复数，要用 are。也不要用 How much 开头，它问的是不能一个一个数的东西，或者问价钱。",
+            "k": "问数量：How many + 复数名词 + are there …?",
+            "w": [
+              [
+                "how many",
+                "phr.",
+                "多少（后面接复数名词）"
+              ],
+              [
+                "family",
+                "n.",
+                "家；家庭"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -5952,10 +6063,56 @@ window.JINAN_PAPERS.push({
             "She's playing the erhu.",
             "Chen Jie is playing the erhu.",
             "She is playing the erhu there.",
-            "She's playing the erhu there.",
-            "He is playing the erhu.",
-            "He's playing the erhu."
-          ]
+            "She's playing the erhu there."
+          ],
+          "stemZh": "A：Chen Jie 在哪里？\nB：在音乐教室。______。",
+          "sit": {
+            "en": "She is playing the erhu.",
+            "zh": "她正在拉二胡。",
+            "see": "图里有一个女孩坐在椅子上拉二胡，前面有谱架，旁边有一架钢琴。",
+            "ask": "A 问 Where is Chen Jie?（Chen Jie 在哪里？）B 先回答 In the music room（在音乐教室）。空格要接着说她在那里做什么，看图可以知道：她正在拉二胡。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）指 A 句里的 Chen Jie。图里是一个女孩，所以用 She。"
+              ],
+              [
+                "is playing",
+                "正在拉",
+                "play 后面接乐器，是“演奏”，拉二胡、弹钢琴都用 play。is + playing 表示“正在做”。She 是一个人，所以用 is。"
+              ],
+              [
+                "the erhu",
+                "二胡",
+                "erhu 就是“二胡”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Chen Jie is playing the erhu.",
+                "不用 She，直接写名字"
+              ],
+              [
+                "She is playing the erhu there.",
+                "多了 there（那里），指音乐教室"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 She playing the erhu；漏掉 erhu 前面的 the，写成 She is playing erhu。",
+            "k": "正在做某事：is + 动词 -ing；play the + 乐器",
+            "w": [
+              [
+                "play the erhu",
+                "phr.",
+                "拉二胡"
+              ],
+              [
+                "music room",
+                "phr.",
+                "音乐教室"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -5994,7 +6151,55 @@ window.JINAN_PAPERS.push({
             "He took the metro.",
             "He got there by metro.",
             "He went there by metro."
-          ]
+          ],
+          "stemZh": "A：Eric 是怎么到剧院的？\nB：______。",
+          "sit": {
+            "en": "He took the subway.",
+            "zh": "他是坐地铁去的。",
+            "see": "图里是地铁站台，旁边停着地铁，车门开着，一个背书包的男孩正往车门走。",
+            "ask": "A 问 How did Eric get to the theater?（Eric 是怎么到剧院的？）How（怎样）问的是去的方式，看图可以知道是坐地铁。\nA 用了 did，说的是已经发生的事，所以 B 的动词要用过去式（表示过去做了某事的形式）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Eric。"
+              ],
+              [
+                "took",
+                "坐",
+                "原形是 take，后面接交通工具，是“乘，坐”。事情已经发生了，要用过去式。take 的过去式是 took，这个词要单独记。"
+              ],
+              [
+                "the subway",
+                "地铁",
+                "subway 是“地铁”。坐地铁是 take the subway，中间的 the 不能少。"
+              ]
+            ],
+            "also": [
+              [
+                "He got there by subway.",
+                "got 是 get 的过去式，get there 是“到那里”；by 后面不加 the"
+              ],
+              [
+                "He took the subway to the theater.",
+                "多说了去哪里：to the theater（去剧院）"
+              ]
+            ],
+            "e": "不要写成 He takes the subway。A 问的是过去的事（did），要用过去式 took。也不要写成 He took by subway，用了 took 就不再用 by。",
+            "k": "回答去的方式：主语 + took the + subway / bus / train",
+            "w": [
+              [
+                "take the subway",
+                "phr.",
+                "坐地铁"
+              ],
+              [
+                "theater",
+                "n.",
+                "剧院"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -6021,7 +6226,65 @@ window.JINAN_PAPERS.push({
             "Have you ever watched a lion dance?",
             "Have you seen a lion dance?",
             "Have you watched a lion dance?"
-          ]
+          ],
+          "stemZh": "A：______？\nB：是的，有过。它们棒极了。",
+          "sit": {
+            "en": "Have you ever seen lion dances?",
+            "zh": "你曾经看过舞狮吗？",
+            "see": "图里有两个人合扮一头“狮子”，正在街上表演舞狮，旁边有人在看。",
+            "ask": "B 回答 Yes, I have（是的，我看过）。用 have 回答，说明 A 是用 Have you 开头来问的，问的是“你看过没有”。\nB 又说 They're fantastic（它们棒极了），They（它们）指的就是图里的舞狮。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 动词的过去分词（和 have 一起用、表示“做过”的形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "seen",
+                "看过",
+                "原形是 see（看见）。前面有 Have，所以用过去分词 seen，这个词要单独记。"
+              ],
+              [
+                "lion dances",
+                "舞狮",
+                "lion 是“狮子”，dance 是“舞蹈”，合起来是“舞狮”。B 用 They（它们）来说，所以这里用复数，dance 后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you ever watched lion dances?",
+                "watched 是 watch（观看）的过去分词"
+              ],
+              [
+                "Have you ever seen a lion dance?",
+                "只说一场舞狮，前面加 a，dance 后面不加 s"
+              ]
+            ],
+            "e": "不要写成 Have you ever saw lion dances? saw 是 see 的过去式，前面有 Have，要用过去分词 seen。也不要用 Did you 开头，和 B 的 Yes, I have 对不上。",
+            "k": "问有没有做过：Have you ever + 过去分词 …?",
+            "w": [
+              [
+                "lion dance",
+                "phr.",
+                "舞狮"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ],
+              [
+                "fantastic",
+                "adj.",
+                "极好的；棒极了的"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "第一部分 听力（1–20 题 · 官方答案 + 听前预测技巧）",
+      "title": "第一部分 听力（1–20 题）",
       "type": "mcq",
       "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听句子；6–10 题为短对话；11–15 题围绕 Judy 去兰州；16–20 题围绕 John 养宠物与 Ms. Jones。本站暂未附录音。",
       "questions": [
@@ -7246,7 +7246,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第四部分 写作 · 第一节 情境运用（5 幅原卷插图看图写句）",
+      "title": "第四部分 写作 · 第一节 情境运用（看图写句子）",
       "type": "fill",
       "subtitle": "共5小题，每小题2分，满分10分。根据图片和对话情境，用一个完整的句子提问或应答。",
       "questions": [

@@ -30,9 +30,11 @@ async function sheets(sel, name, width) {
     });
     document.body.innerHTML = ""; document.body.style.cssText = "margin:0;background:#fff"; document.body.append(box);
     for (const x of box.querySelectorAll("img")) for (let t = 0; t < 4; t++) { try { await x.decode(); if (x.naturalWidth) break; } catch { const u = x.src; x.removeAttribute("src"); await new Promise((r) => setTimeout(r, 300)); x.src = u; } if (t === 3) x.alt = "图没有加载出来"; }
-    return box.children.length;
+    const lost = [...box.querySelectorAll("img")].filter((x) => !x.naturalWidth).map((x) => x.closest(".cell").firstChild.textContent + " " + x.getAttribute("src"));
+    return { n: box.children.length, lost };
   }, [sel, width]);
-  await p.waitForTimeout(400);
+  if (n.lost.length) console.log("⚠ 这些图没有加载出来：\n  " + n.lost.join("\n  "));
+  await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))); await p.waitForTimeout(900);
   const rows = await p.evaluate(() => { const m = {}; document.querySelectorAll(".cell").forEach((c) => { const t = c.offsetTop; m[t] = Math.max(m[t] || 0, t + c.offsetHeight); }); return Object.entries(m).map(([a, z]) => [+a, z]).sort((x, y) => x[0] - y[0]); });
   const files = []; let from = 0, end = 0;
   const cut = async () => { if (end <= from) return; const f = path.join(out, `${name}_${files.length + 1}.png`); await p.screenshot({ path: f, fullPage: true, clip: { x: 0, y: from, width: width + 14, height: end - from + 6 } }); files.push(f); };
@@ -40,7 +42,7 @@ async function sheets(sel, name, width) {
   await cut();
   // 图解里的文字：互相重叠、超出画布
   const bad = await p.evaluate(() => { const r = []; document.querySelectorAll(".cell").forEach((c) => c.querySelectorAll("svg").forEach((v) => { const V = v.getBoundingClientRect(), T = [...v.querySelectorAll("text")].map((t) => [t.textContent, t.getBoundingClientRect()]).filter((x) => x[0].trim()); T.forEach(([a, x], i) => { if (x.left < V.left - 2 || x.right > V.right + 2 || x.top < V.top - 3 || x.bottom > V.bottom + 3) r.push(`${c.firstChild.textContent} 文字“${a}”超出画布`); T.slice(i + 1).forEach(([b, y]) => { const w = Math.min(x.right, y.right) - Math.max(x.left, y.left), h = Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top); if (w > 3 && h > 5) r.push(`${c.firstChild.textContent} 文字“${a}”与“${b}”重叠`); }); }); })); return r; });
-  await b.close(); return { n, files, bad };
+  await b.close(); return { n: n.n, files, bad };
 }
 (async () => {
   const L = [];

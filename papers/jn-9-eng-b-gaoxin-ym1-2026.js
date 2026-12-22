@@ -4234,7 +4234,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-situation",
-      "title": "第四部分 写作 · 第一节 情境运用（5幅1:1原卷看图写话）",
+      "title": "第四部分 写作 · 第一节 情境运用（看图写句子）",
       "subtitle": "共5小题，每小题2分，满分10分。根据所提供的图片，用一个完整的句子提问或应答。",
       "type": "fill",
       "questions": [
@@ -4258,7 +4258,45 @@ window.JINAN_PAPERS.push({
               "umbrella 雨伞"
             ]
           },
-          "stemZh": "A：这是什么？\nB：______。"
+          "stemZh": "A：这是什么？\nB：______。",
+          "sit": {
+            "en": "It is an umbrella.",
+            "zh": "这是一把雨伞。",
+            "see": "图里是一把撑开的蓝色雨伞。",
+            "ask": "A 问 What's this?（这是什么？）B 要说出图里东西的名称：雨伞。\nA 用的是 is（What's 就是 What is），所以 B 也用 is 回答。",
+            "parts": [
+              [
+                "It is",
+                "这是",
+                "It（它）代替 A 句里的 this（这个），指图里的东西。只有一样东西，所以用 is。"
+              ],
+              [
+                "an",
+                "一把",
+                "an 和 a 都是“一”。umbrella 开头的 u 读元音，所以前面用 an，不用 a。"
+              ],
+              [
+                "umbrella",
+                "雨伞",
+                "umbrella 是“雨伞”。拼写时，最后的 a 前面是两个 l。"
+              ]
+            ],
+            "also": [
+              [
+                "This is an umbrella.",
+                "用 This（这）开头，意思一样"
+              ]
+            ],
+            "e": "不要写成 It is a umbrella。umbrella 开头读的是元音，前面要用 an。也不要只写 Umbrella，要写完整的句子。",
+            "k": "回答这是什么：It is + a / an + 东西",
+            "w": [
+              [
+                "umbrella",
+                "n.",
+                "雨伞"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -4281,7 +4319,54 @@ window.JINAN_PAPERS.push({
               "fly a kite / fly kites 放风筝"
             ]
           },
-          "stemZh": "A：你上周末做了什么？\nB：______。"
+          "stemZh": "A：你上周末做了什么？\nB：______。",
+          "sit": {
+            "en": "I flew a kite.",
+            "zh": "我放风筝了。",
+            "see": "图里有一个女孩，手里牵着线，正在放风筝。",
+            "ask": "A 问 What did you do last weekend?（你上周末做了什么？）看图可以知道是放风筝。\nA 用了 did 和 last weekend（上周末），说的是过去的事，所以 B 的动词要用过去式（表示过去做了某事的形式）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己做的事，用 I（我）。"
+              ],
+              [
+                "flew",
+                "放",
+                "原形是 fly，后面接 kite（风筝）时是“放（风筝）”。上周末的事已经过去了，要用过去式。fly 的过去式是 flew，这个词要单独记。"
+              ],
+              [
+                "a kite",
+                "风筝",
+                "kite 是“风筝”。图里只有一个，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I flew kites.",
+                "用复数 kites，前面就不加 a"
+              ],
+              [
+                "I flew a kite last weekend.",
+                "把 last weekend（上周末）也写出来"
+              ]
+            ],
+            "e": "不要写成 I fly a kite。A 问的是上周末的事，要用过去式。也不要写成 I flyed a kite 或 I flied a kite，fly 的过去式是 flew，不加 ed。",
+            "k": "回答过去做了什么：主语 + 动词过去式 + 其他",
+            "w": [
+              [
+                "fly a kite",
+                "phr.",
+                "放风筝"
+              ],
+              [
+                "last weekend",
+                "phr.",
+                "上周末"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -4303,7 +4388,64 @@ window.JINAN_PAPERS.push({
               "koala 考拉；树袋熊"
             ]
           },
-          "stemZh": "A：______？\nB：因为她觉得它们很可爱。"
+          "stemZh": "A：______？\nB：因为她觉得它们很可爱。",
+          "sit": {
+            "en": "Why does she like koalas?",
+            "zh": "她为什么喜欢考拉？",
+            "see": "图里是一只抱着树枝的考拉。",
+            "ask": "B 用 Because（因为）开头，说的是原因，所以 A 问的是“为什么”，用 Why 开头。\nB 说 she thinks they're cute（她觉得它们很可爱）。she（她）是要问的那个人，they（它们）指考拉这种动物，图里画的就是考拉。觉得可爱，所以问的是“为什么喜欢”。\nB 用的是 thinks，说的是平时的想法，所以 A 用一般现在时（说平时的情况）。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "Why 是“为什么”，问原因，放在句子最前面。"
+              ],
+              [
+                "does she",
+                "她",
+                "主语 she 是一个人，又是说平时的情况，变成问句时，在 she 前面加 does，不用 do。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面已经有 does，所以用原形（动词本来的样子），不加 s。"
+              ],
+              [
+                "koalas",
+                "考拉",
+                "koala 是“考拉”。图里只画了一只，但是问的是喜不喜欢考拉这种动物，B 也用 they（它们）来说，所以用复数，加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Why does she love koalas?",
+                "love 是“爱，很喜欢”，比 like 的程度深"
+              ],
+              [
+                "Why does she like the koalas?",
+                "加了 the，指的是某几只考拉"
+              ]
+            ],
+            "e": "不要写成 Why does she likes koalas? 前面有了 does，like 后面就不加 s。也不要漏掉 koalas 的 s，B 说的是 they（它们）。",
+            "k": "问原因：Why does + she / he + 动词原形 …?",
+            "w": [
+              [
+                "koala",
+                "n.",
+                "考拉"
+              ],
+              [
+                "cute",
+                "adj.",
+                "可爱的"
+              ],
+              [
+                "why",
+                "adv.",
+                "为什么"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -4326,7 +4468,59 @@ window.JINAN_PAPERS.push({
               "play the violin 拉小提琴"
             ]
           },
-          "stemZh": "A：莉莉，昨晚八点你为什么没接我的电话？\nB：______。"
+          "stemZh": "A：莉莉，昨晚八点你为什么没接我的电话？\nB：______。",
+          "sit": {
+            "en": "Because I was playing the violin.",
+            "zh": "因为我当时正在拉小提琴。",
+            "see": "图里有一个长头发的女孩，正在拉小提琴。",
+            "ask": "A 问 why didn't you answer my call at eight last night?（昨晚八点你为什么没接我的电话？）why（为什么）问的是原因，所以 B 用 Because（因为）开头。看图可以知道，她在拉小提琴。\n说的是昨晚八点那个时候正在做的事，所以用 was + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "Because",
+                "因为",
+                "Because 是“因为”，回答 why（为什么）的问题。"
+              ],
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己的情况，用 I（我）。"
+              ],
+              [
+                "was playing",
+                "当时正在拉",
+                "play 后面接乐器，是“演奏”。was + 动词 -ing，表示“当时正在做”。主语是 I，又是过去，所以用 was。"
+              ],
+              [
+                "the violin",
+                "小提琴",
+                "violin 是“小提琴”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I was playing the violin.",
+                "不写 Because，直接说当时在做什么，也能说明原因"
+              ],
+              [
+                "Because I was playing the violin at eight last night.",
+                "把时间 at eight last night（昨晚八点）也写出来"
+              ]
+            ],
+            "e": "不要写成 Because I am playing the violin。A 问的是昨晚八点，已经过去了，要把 am 换成 was。也不要漏掉 violin 前面的 the。",
+            "k": "过去那个时候正在做某事：was / were + 动词 -ing；play the + 乐器",
+            "w": [
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "answer my call",
+                "phr.",
+                "接我的电话"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -4354,7 +4548,64 @@ window.JINAN_PAPERS.push({
               "have been to 去过（已回）"
             ]
           },
-          "stemZh": "A：______？\nB：是的。他去年去那里参观过。"
+          "stemZh": "A：______？\nB：是的。他去年去那里参观过。",
+          "sit": {
+            "en": "Has he ever been to an amusement park?",
+            "zh": "他曾经去过游乐园吗？",
+            "see": "图的上方有一块牌子，写着“游乐园”，下面有很多人在玩。",
+            "ask": "B 回答 Yes, he has（是的，他去过）。用 he has 回答，说明 A 是用 Has he 开头来问的。\nB 又说 He visited there last year（他去年去那里参观过），there（那里）指图里的游乐园，所以 A 问的是“他去过游乐园没有”。",
+            "parts": [
+              [
+                "Has he",
+                "他",
+                "问他有没有做过某事，用 Has he + 动词的过去分词（和 has 一起用、表示“做过”的形式）。主语 he 是一个人，所以用 Has，不用 Have。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 he 和 been 中间。不写 ever，句子也对。"
+              ],
+              [
+                "been to",
+                "去过",
+                "been 是 be 的过去分词。has been to + 地点，是“去过某地”，人已经回来了。"
+              ],
+              [
+                "an amusement park",
+                "游乐园",
+                "amusement 是“娱乐”，park 是“公园”，合起来是“游乐园”。amusement 开头读元音，所以前面用 an，不用 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Has he ever visited an amusement park?",
+                "visited 是 visit（参观）的过去分词，后面直接接地点，不加 to"
+              ],
+              [
+                "Has he been to the amusement park?",
+                "去掉 ever（曾经）；用 the，指图里的这个游乐园"
+              ]
+            ],
+            "e": "不要写成 Have he ever been to …。he 是一个人，要用 Has。也不要写成 Has he ever gone to …，has gone to 是“去了某地，还没回来”，可是 B 说的是去年去过。",
+            "k": "问他去过某地没有：Has he ever been to + 地点?",
+            "w": [
+              [
+                "amusement park",
+                "phr.",
+                "游乐园"
+              ],
+              [
+                "have been to",
+                "phr.",
+                "去过（某地）"
+              ],
+              [
+                "visit",
+                "v.",
+                "参观；拜访"
+              ]
+            ]
+          }
         }
       ]
     },

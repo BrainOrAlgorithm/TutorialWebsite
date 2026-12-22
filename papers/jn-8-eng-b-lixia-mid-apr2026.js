@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "第一部分 听力（1–20 题 · 官方答案 + 听前预测技巧）",
+      "title": "第一部分 听力（1–20 题）",
       "type": "mcq",
       "subtitle": "共四节20小题，每小题1.5分，满分30分。1–5 选出所听句子；6–10 短对话；11–15 长对话（Leo、Sarah 的项目）；16–20 短文（Lin Tao 的故事）。本站暂未附录音及听力原文。",
       "questions": [
@@ -6582,7 +6582,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-6",
-      "title": "第四部分 写作 · 第一节 情境运用（5 幅原卷插图看图写句）",
+      "title": "第四部分 写作 · 第一节 情境运用（看图写句子）",
       "type": "fill",
       "subtitle": "共5小题，每小题2分，满分10分。看图并结合对话情境，用完整的句子提问或应答。",
       "questions": [

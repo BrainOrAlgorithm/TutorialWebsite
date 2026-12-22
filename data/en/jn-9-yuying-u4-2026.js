@@ -4,14 +4,14 @@
   ask: "问的是：短文里一共提到了几条建议。先找到“下面是一些建议”那一句，再数后面有几条。",
   m: [
     ["题目|suggestions","意思相同",4,"advice","题目里的 suggestions 是“建议”，原文的 advice 也是“建议”。这一句说“下面是一些建议”，所以从下一段开始数。","建议","建议"],
-    ["4|advice","第一条是",5,"use new information immediately","第 2 段开头是第一条：马上使用新信息。第 3 段开头是第二条：把大数字拆成几个小部分。第 4 段开头是第三条：一遍又一遍地写出来。第 5 段开头是第四条：经常复习。","建议","马上使用新信息"],
+    ["4|advice","第一条是",5,"use new information immediately","第 2 段开头是第一条：马上使用新信息。第 3 段开头是第二条：把大数字拆成几个小部分。第 4 段开头是第三条：一遍又一遍地写出来。第 5 段开头是第四条：一直坚持复习。","建议","马上使用新信息"],
     ["C|Five","第五条是",16,"Discuss with a friend","第 6 段开头是第五条：和朋友讨论。它是最后一条，数到这里正好是五条。","五","和朋友讨论"],
     ["题目|suggestions","后面是总结",19,"All of the suggestions","第 7 段说，所有这些建议都很有帮助。这是在总结前面的五条，不是新的建议，不能再数。","建议","所有这些建议"] ],
   l: "第 2 段到第 6 段，每段开头是一条建议，一共五条，所以选 C。",
   w: {
     A: "数少了。第 2 段到第 6 段，每段开头都有一条建议，不止一条。",
-    B: "数少了。除了马上使用、拆分数字、反复写，后面还有经常复习、和朋友讨论。",
-    C: "马上使用、拆分数字、反复写、经常复习、和朋友讨论，正好五条。",
+    B: "数少了。除了马上使用、拆分数字、反复写，后面还有一直坚持复习、和朋友讨论。",
+    C: "马上使用、拆分数字、反复写、一直坚持复习、和朋友讨论，正好五条。",
     D: "数多了。第 7 段的 All of the suggestions（所有这些建议）是总结，不是第六条建议。" },
   k: "细节理解：数建议有几条",
   e: "容易错选 D，把第 1 段的开头或第 7 段的总结也算成一条，但这两段都没有说新的办法。" },
@@ -106,15 +106,15 @@
   ask: "问的是：作者对家乡的变化可能有什么感受。先看第 3 段写完变化以后的那一句，再看第 4 段他怎样看待变化。",
   m: [
     ["题目|the changes","就是这些变化",10,"has changed greatly","第 3 段开头说，作者的家乡发生了巨大的变化：旧路不见了，有了新马路和高楼。题目问的就是这些变化。","变化","发生了巨大的变化"],
-    ["C|upset","就是这个词",15,"a little upset","写完这些变化，作者说自己 feel a little upset（感到有点失落）。C 选项里也有 upset（失落）。","失落","有点失落"],
+    ["C|upset","就是这个词",15,"a little upset","写完这些变化，作者说自己 feel a little upset（感到有点难过）。C 选项里也有 upset（难过）。","难过","有点难过"],
     ["C|accepts the changes","从这里推出来",16,"Life keeps changing like this river","第 4 段写了爷爷教给作者的道理：生活就像这条河一样不断变化。作者总会想起这句话，说明他明白变化是正常的。","接受了这些变化","生活就像这条河一样不断变化"],
-    ["C|accepts the changes","也能推出来",18,"keep looking forward to the future","最后一句说，要一直对未来满怀期待。作者愿意往前看，说明他能接受变化。","接受了这些变化","一直对未来满怀期待"] ],
-  l: "作者有点失落，但明白生活总在变，也期待未来，所以选 C：他有些失落，但接受了这些变化。",
+    ["C|accepts the changes","也能推出来",18,"keep looking forward to the future","最后一句说，要一直期待未来。作者愿意往前看，说明他能接受变化。","接受了这些变化","一直期待未来"] ],
+  l: "作者有点难过，但明白生活总在变，也期待未来，所以选 C：他感到难过，但接受了这些变化。",
   w: {
-    A: "原文只说 a little upset（有点失落），没有说生气。",
+    A: "原文只说 a little upset（有点难过），没有说生气。",
     B: "原文没有说喜欢新楼。happy and warm（快乐又温暖）是他回想童年时光时的感受。",
-    C: "a little upset（有点失落）对得上前半句，Life keeps changing（生活不断变化）说明他能接受变化。",
-    D: "他说自己感到有点失落（a little upset），说明他在乎这些变化。" },
+    C: "a little upset（有点难过）对得上前半句，Life keeps changing（生活不断变化）说明他能接受变化。",
+    D: "他说自己感到有点难过（a little upset），说明他在乎这些变化。" },
   k: "推断感受：看第 3 段和第 4 段",
   e: "容易错选 B，因为原文有 happy（快乐的），但那是回想童年时的感受，不是看到新楼的感受。" },
 "29": {
@@ -166,7 +166,7 @@
   ask: "问的是：第 5 段画线的单词 fluid 是什么意思。不认识这个词没关系，看它前后的句子怎样描述这个过程，就能猜出来。",
   m: [
     ["20|fluid process","后面在解释",20,"move things around several times","这句话用 and（和、并且）连接前后两半。前半句说这是一个 fluid 的过程。后半句马上说明这个过程是什么样的：你可能要把东西挪来挪去好几次。","不断变化的过程","把东西挪来挪去好几次"],
-    ["20|move things around several times","说的是同一件事",21,"again and again","下一句是 Drewett 说的话：我会一次又一次地（again and again）回过头来调整作品。这也是说，作品不是一次就摆好的，要反复改动。","把东西挪来挪去好几次","一次又一次"],
+    ["20|move things around several times","说的是同一件事",21,"again and again","下一句是 Drewett 说的话：我会一次又一次地（again and again）回到我的作品上来。这也是说，作品不是一次就摆好的，要反复改动。","把东西挪来挪去好几次","一次又一次"],
     ["C|Changing","意思相同",20,"move things around several times","东西的位置挪来挪去，每次都不一样，这就是“变化的”。","变化的","把东西挪来挪去好几次"] ],
   l: "这个过程要反复挪动、反复调整，一直在变，所以 fluid 的意思是“变化的”，选 C。",
   w: {
@@ -209,7 +209,7 @@
   ask: "问的是：哪一个最适合当这篇文章的标题。标题要说出两点：文章写的是什么，它有什么特点。",
   m: [
     ["A|Art Form","就是这个词",5,"art form","第 2 段把拼贴画叫作 This art form（这种艺术形式）。整篇文章写的就是它，标题里也用了这个词。","艺术形式","艺术形式"],
-    ["A|Simple","意思相同",6,"how easy it is to start","这一句说，拼贴画最大的好处之一，就是入门非常容易。容易，就是 Simple（简单的）。","简单的","入门非常容易"],
+    ["A|Simple","意思相同",6,"how easy it is to start","这一句说，拼贴画最好的地方之一，就是入门非常容易。容易，就是 Simple（简单的）。","简单的","入门非常容易"],
     ["A|Simple","也说明很简单",26,"a few materials","文章最后一句又说，只要有少量材料和活跃的想象力，任何人都能做。需要的材料很少，也说明它很简单。","简单的","少量材料"] ],
   l: "文章写的是拼贴画这种艺术形式，特点是简单，所以标题选 A：一种简单的艺术形式。",
   w: {
@@ -266,9 +266,9 @@
 "39": {
   ask: "问的是：作者在最后两段（第 5、6 段）想告诉我们什么。注意看 However（然而）、Because of this（正因如此）、But（但）后面的话。",
   m: [
-    ["A|More plans are needed","意思相同",17,"need more solutions","第 5 段说，专家们认为城市 need more solutions（需要更多的解决办法）。A 选项的 plans 是“方案”，说的也是办法。","需要更多的方案","需要更多的解决办法"],
+    ["A|More plans are needed","意思相同",17,"need more solutions","第 5 段说，专家们认为城市 need more solutions（需要更多的解决办法）。A 选项的 plans 是“计划”，说的也是办法。","需要更多的计划","需要更多的解决办法"],
     ["17|Because of this","this 指的是",15,"planting trees alone cannot completely solve the problem","Because of this 里的 this（这），指的是前面两句说的事。仅靠种树不能彻底解决问题，城市树木可能也只能减少一点点热量。正因为种树不够，才需要更多的办法。","正因为如此","仅靠种树并不能彻底解决这个问题"],
-    ["A|More plans are needed","说法一致",22,"part of a larger plan","第 6 段最后说，树木最好是作为 a larger plan（一个更大计划）的一部分来发挥作用。这也是说，除了种树还要有别的办法。","需要更多的方案","一个更大计划的一部分"] ],
+    ["A|More plans are needed","说法一致",22,"part of a larger plan","第 6 段最后说，把树木当作 a larger plan（一个更大计划）的一部分，效果最好。这也是说，除了种树还要有别的办法。","需要更多的计划","一个更大计划的一部分"] ],
   l: "只靠种树不够，还需要更多的办法来给城市降温，所以选 A。",
   w: {
     A: "和第 5 段的 need more solutions（需要更多的解决办法）意思一样。",
@@ -644,7 +644,7 @@
   m: [
     ["____","靠它们来联系",28,"social media and technology","social media（社交媒体）和 technology（科技）能让不同地方的人联系起来。所以世界变得“联系更紧密”。","","社交媒体和科技"],
     ["____","意思一致",27,"get closer","上一句说，“Becoming Chinese”是一座桥梁，能拉近人们彼此的距离。距离近了，联系也就更紧密了。","","拉近彼此距离"],
-    ["____","后面接着说",29,"information sharing","下一句说，有了科技和信息共享，人们之间有了更多的交流。这也是在说人们的联系变多了。","","信息共享"] ],
+    ["____","后面接着说",29,"information sharing","下一句说，有了科技和信息共享，人们之间有了更多的对话。这也是在说人们的联系变多了。","","信息共享"] ],
   l: "社交媒体和科技让世界联系得更紧密，所以选 connected（有联系的）。",
   r: "connected 是形容词，说明 the world（世界）变成了什么样。“make + 东西 + 形容词”是“让……变得……”。前面有 more（更），所以是“联系更紧密的”。",
   w: {
@@ -655,11 +655,11 @@
   k: "形容词辨析：看社交媒体的作用",
   e: "容易错选 D，因为 get closer（拉近彼此距离）看着像“挤在一起”，但它说的是人和人更了解、更亲近。" },
 "65": {
-  z: "交流",
+  z: "对话",
   m: [
     ["____","意思相近",30,"more communication","下一句开头就说“交流多了”（With more communication）。它是接着本句往下说的，所以本句说的就是人们的交流变多了。","","交流多了"],
     ["____","引出结果",30,"understanding and respect","下一句还说，接着就会有理解和尊重。人们多交谈，才会互相理解。","","理解和尊重"] ],
-  l: "下一句说“交流多了”，本句说的就是更多的交谈，所以选 conversations（交谈、交流）。",
+  l: "下一句说“交流多了”，本句说的就是更多的交谈，所以选 conversations（交谈、对话）。",
   r: "conversations 是可数名词 conversation 的复数，作 have（有）的宾语。前面有 more（更多的），所以用复数。",
   w: {
     A: ["n.","make a plan 制定计划","We made plans for the winter holiday together.","我们一起制定了寒假{计划}。","“更多的计划”和下一句的 communication（交流）接不上。"],
@@ -787,16 +787,16 @@ zw: {
   "sec-read-b|4|wet": "湿润的",
   "sec-read-b|5|shine": "闪亮",
   "sec-read-b|5|brightest": "最为",
-  "sec-read-b|6|teach sb to do sth": "教会了",
+  "sec-read-b|6|teach sb to do sth": "教",
   "sec-read-b|7|as": "",
   "sec-read-b|9|let sb do sth": "放回",
   "sec-read-b|10|greatly": "巨大的",
   "sec-read-b|11|be gone": "不见了",
-  "sec-read-b|12|completely": "",
+  "sec-read-b|12|completely": "全都",
   "sec-read-b|12|wide": "宽",
   "sec-read-b|13|building": "楼",
   "sec-read-b|14|be different from": "不相同",
-  "sec-read-b|15|upset": "失落",
+  "sec-read-b|15|upset": "难过",
   "sec-read-b|16|keep doing sth": "不断",
   "sec-read-b|18|remind sb to do sth": "提醒",
   "sec-read-b|18|be thankful for": "感恩",
@@ -813,11 +813,11 @@ zw: {
   "sec-read-c|20|fluid": "不断变化的",
   "sec-read-c|20|move around": "挪来挪去",
   "sec-read-c|20|several": "好几",
-  "sec-read-c|21|go back to": "回过头来",
+  "sec-read-c|21|go back to": "回到",
   "sec-read-c|22|try": "试",
   "sec-read-c|23|follow one's heart": "跟随自己的内心",
   "sec-read-c|24|stick": "粘",
-  "sec-read-c|25|less about ... more about": "重点不在于追求完美，而更在于",
+  "sec-read-c|25|less about ... more about": "与其说是追求完美，不如说是",
   "sec-read-c|25|act": "过程",
   "sec-read-d|5|call sb/sth sth": "称为",
   "sec-read-d|6|be connected with": "相关",
@@ -831,6 +831,7 @@ zw: {
   "sec-read-d|13|reduce": "减弱了",
   "sec-read-d|14|since": "由于",
   "sec-read-d|15|alone": "仅靠",
+  "sec-read-d|22|work": "效果",
   "sec-7c5|2|in size": "体积",
   "sec-7c5|4|such as": "之类的",
   "sec-7c5|8|single": "仅仅",
@@ -864,7 +865,7 @@ zw: {
   "sec-cloze|27|each other": "相互",
   "sec-cloze|28|connected": "联系",
   "sec-cloze|28|growing": "越来越#2",
-  "sec-cloze|29|conversation": "交流",
+  "sec-cloze|29|conversation": "对话",
   "sec-grammar|2|stand by sb": "陪伴、支持着",
   "sec-grammar|3|recite": "背",
   "sec-grammar|3|hundreds of": "几百",

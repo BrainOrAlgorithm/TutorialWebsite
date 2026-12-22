@@ -6935,7 +6935,9 @@ window.JINAN_PAPERS.push({
             "Here's a seat for you.",
             "Would you like to take my seat?",
             "Would you like to sit here?",
-            "Would you like to have my seat?"
+            "Would you like to have my seat?",
+            "You can take this seat.",
+            "Please take this seat."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 主动让座（You can sit here.）",
@@ -6949,7 +6951,59 @@ window.JINAN_PAPERS.push({
               "subway 地铁"
             ]
           },
-          "stemZh": "（在地铁上）\nA：您好，奶奶！______。\nB：非常感谢！你真是太好了！"
+          "stemZh": "（在地铁上）\nA：您好，奶奶！______。\nB：非常感谢！你真是太好了！",
+          "sit": {
+            "en": "You can sit here.",
+            "zh": "您可以坐这里。",
+            "see": "图里是地铁车厢，一个背书包的女孩扶着一位老奶奶，旁边有座位。",
+            "ask": "A 在地铁上和老奶奶打招呼。B（老奶奶）回答 Thanks a lot!（非常感谢！），又说 It's really kind of you!（你真是太好了！）。说明 A 说了一句帮助她的话，看图可以知道是让座。\n告诉对方“可以做某事”，用 You can + 动词原形（动词没有变化的样子）。",
+            "parts": [
+              [
+                "You",
+                "您",
+                "A 在对老奶奶说话，用 You（您）。英语里“你”和“您”都是 you。"
+              ],
+              [
+                "can",
+                "可以",
+                "can（可以）后面接动词原形。"
+              ],
+              [
+                "sit here",
+                "坐这里",
+                "sit（坐）是动词，前面有 can，所以用原形。here（这里）指旁边的座位，here 前面不加 in，也不加 at。"
+              ]
+            ],
+            "also": [
+              [
+                "You can take my seat.",
+                "take my seat 是“坐我的座位”，seat 是“座位”"
+              ],
+              [
+                "Please sit here.",
+                "用 Please（请）开头，后面直接接动词原形 sit（坐）"
+              ]
+            ],
+            "e": "常见的错有两个：把 sit（坐）写成 seat（座位），seat 是名词，不能放在 can 后面；写成 You can to sit here，can 后面直接接动词原形，不加 to。",
+            "k": "让座：You can + 动词原形 …；Please + 动词原形 …",
+            "w": [
+              [
+                "sit",
+                "v.",
+                "坐"
+              ],
+              [
+                "seat",
+                "n.",
+                "座位"
+              ],
+              [
+                "take my seat",
+                "phr.",
+                "坐我的座位"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6968,7 +7022,8 @@ window.JINAN_PAPERS.push({
             "What is the elephant's weight?",
             "How much does the elephant weigh?",
             "How much does this elephant weigh?",
-            "How much does that elephant weigh?"
+            "How much does that elephant weigh?",
+            "What does the elephant weigh?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问重量（How heavy ...?）",
@@ -6983,7 +7038,59 @@ window.JINAN_PAPERS.push({
               "weigh v. 重……"
             ]
           },
-          "stemZh": "A：______？\nB：它将近两吨。"
+          "stemZh": "A：______？\nB：它将近两吨。",
+          "sit": {
+            "en": "How heavy is the elephant?",
+            "zh": "这头大象有多重？",
+            "see": "图里是一头大象，它在草地上，长鼻子向上扬起。",
+            "ask": "B 回答 It's nearly two tons（它将近两吨）。ton（吨）是重量单位，所以 A 问的是“有多重”，用 How heavy 开头。\nB 说的 It（它）就是图里的大象，问句里要把 the elephant（大象）写出来。\nB 用的是 It's（It is 的缩写），说的是现在的情况，所以 A 也用一般现在时（说现在或平时的情况）。",
+            "parts": [
+              [
+                "How heavy",
+                "有多重",
+                "how 在这里是“多”，heavy 是形容词“重的”，合起来问“有多重”。"
+              ],
+              [
+                "is",
+                "",
+                "heavy（重的）是形容词，要和 is 一起用。大象只有一头，所以用 is。变成问句时，is 放到 the elephant 前面。"
+              ],
+              [
+                "the elephant",
+                "这头大象",
+                "elephant 是“大象”。说的是图里的这一头，所以前面用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "What's the weight of the elephant?",
+                "weight 是名词“重量”，前面用 What's the"
+              ],
+              [
+                "How much does the elephant weigh?",
+                "weigh 是动词“重（多少）”，前面有 does，所以 weigh 不加 s"
+              ]
+            ],
+            "e": "不要写成 How heavy the elephant is? 问句里 is 要放到 the elephant 前面。也不要写成 How weight is the elephant? weight（重量）是名词，How 后面要用形容词 heavy（重的）。",
+            "k": "问重量：How heavy + is + 主语?",
+            "w": [
+              [
+                "heavy",
+                "adj.",
+                "重的"
+              ],
+              [
+                "weight",
+                "n.",
+                "重量"
+              ],
+              [
+                "ton",
+                "n.",
+                "吨"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -7000,7 +7107,8 @@ window.JINAN_PAPERS.push({
             "Lucy is making a red lantern.",
             "She is making a paper lantern.",
             "She's making a paper lantern.",
-            "She is making a Chinese lantern."
+            "She is making a Chinese lantern.",
+            "Lucy is making a paper lantern."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · Look! 提示现在进行时",
@@ -7014,7 +7122,54 @@ window.JINAN_PAPERS.push({
               "beautiful 漂亮的"
             ]
           },
-          "stemZh": "A：看 Lucy！______。\nB：哇，它真漂亮啊！"
+          "stemZh": "A：看 Lucy！______。\nB：哇，它真漂亮啊！",
+          "sit": {
+            "en": "She is making a lantern.",
+            "zh": "她正在做一个灯笼。",
+            "see": "图里一个女孩坐在桌子前，两只手扶着一个红灯笼，正在做灯笼。桌上有剪刀和红纸。",
+            "ask": "A 说 Look at Lucy!（看 Lucy！），是叫 B 看 Lucy 正在做什么。看图可以知道，她在做灯笼。\nB 说 how beautiful it is（它真漂亮），it（它）指的就是这个灯笼。\n说“正在做某事”，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Lucy，不用再说一遍名字。"
+              ],
+              [
+                "is making",
+                "正在做",
+                "make 是“制作”。正在做，所以用 is + making。make 要去掉最后的 e，再加 ing。"
+              ],
+              [
+                "a lantern",
+                "一个灯笼",
+                "lantern 是“灯笼”。只有一个，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Lucy is making a lantern.",
+                "不用 She，直接写名字"
+              ],
+              [
+                "She is making a red lantern.",
+                "加上颜色 red（红色的），也和图对得上"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 She making a lantern；把 making 写成 makeing，make 的 e 要先去掉。",
+            "k": "正在做某事：主语 + is + 动词 -ing",
+            "w": [
+              [
+                "lantern",
+                "n.",
+                "灯笼"
+              ],
+              [
+                "make",
+                "v.",
+                "制作"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -7033,7 +7188,8 @@ window.JINAN_PAPERS.push({
             "I fed some ducks.",
             "I gave the ducks some food.",
             "I gave some food to the ducks.",
-            "I gave food to the ducks."
+            "I gave food to the ducks.",
+            "I fed two ducks on the farm."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时（feed → fed）",
@@ -7047,7 +7203,54 @@ window.JINAN_PAPERS.push({
               "farm 农场"
             ]
           },
-          "stemZh": "A：亚明，你上周末在农场做了什么？\nB：______。"
+          "stemZh": "A：亚明，你上周末在农场做了什么？\nB：______。",
+          "sit": {
+            "en": "I fed the ducks.",
+            "zh": "我喂了鸭子。",
+            "see": "图里一个男孩弯着腰，正在往木槽里撒吃的，旁边有两只白鸭子。",
+            "ask": "A 问 What did you do on the farm last weekend, Yaming?（亚明，你上周末在农场做了什么？）B 就是 Yaming（亚明）自己，所以用 I（我）开头，说出做了什么。看图可以知道是喂鸭子。\nA 用了 did 和 last weekend（上周末），说的是过去的事，所以 B 的动词要用过去式（说过去的事时动词的样子）。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，用 I（我）。"
+              ],
+              [
+                "fed",
+                "喂了",
+                "feed（喂）的过去式是 fed，不加 ed，这个词要单独记。"
+              ],
+              [
+                "the ducks",
+                "鸭子",
+                "duck 是“鸭子”。图里有两只，所以加 s，写成 ducks。the 指农场里的那些鸭子。"
+              ]
+            ],
+            "also": [
+              [
+                "I fed two ducks.",
+                "写出数量 two（两只），也和图对得上"
+              ],
+              [
+                "I gave the ducks some food.",
+                "gave 是 give（给）的过去式，意思是“我给了鸭子一些吃的”"
+              ]
+            ],
+            "e": "不要写成 I feeded the ducks，feed 的过去式是 fed。也不要写成 I feed the ducks，A 问的是上周末的事，要用过去式。",
+            "k": "回答过去做了什么：I + 动词过去式 + …",
+            "w": [
+              [
+                "feed",
+                "v.",
+                "喂（过去式 fed）"
+              ],
+              [
+                "duck",
+                "n.",
+                "鸭子"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -7073,7 +7276,59 @@ window.JINAN_PAPERS.push({
               "will 将；会"
             ]
           },
-          "stemZh": "A：______？\nB：是的，我会的。我明天会在电视上看它们。"
+          "stemZh": "A：______？\nB：是的，我会的。我明天会在电视上看它们。",
+          "sit": {
+            "en": "Will you watch the dragon boat races?",
+            "zh": "你会看龙舟赛吗？",
+            "see": "图里的水面上有两条龙舟，很多人在划桨，船头有人敲鼓，是龙舟赛。",
+            "ask": "B 回答 Yes, I will（是的，我会的）。用 will 回答，说明 A 是用 Will you 开头来问的，问的是“你会不会做某事”。\nB 又说 I will watch them on TV tomorrow（我明天会在电视上看它们）。them（它们）就是图里的龙舟赛，所以 A 问的是“看龙舟赛”。",
+            "parts": [
+              [
+                "Will you",
+                "你会",
+                "will 是“会，将要”，说还没发生的事。变成问句时，Will 放到 you 前面。"
+              ],
+              [
+                "watch",
+                "看",
+                "watch 是“观看”，看比赛、看电视都用它。前面有 Will，所以用动词原形（动词没有变化的样子）。"
+              ],
+              [
+                "the dragon boat races",
+                "龙舟赛",
+                "dragon 是“龙”，boat 是“船”，race 是“比赛”，合起来是“龙舟赛”。B 用 them（它们）来说，不止一场，所以 race 加 s。the 指图里的这些比赛。"
+              ]
+            ],
+            "also": [
+              [
+                "Will you watch the dragon boat races tomorrow?",
+                "加上 tomorrow（明天），和 B 的话对得上"
+              ],
+              [
+                "Will you watch the dragon boat races on TV?",
+                "加上 on TV（在电视上）"
+              ]
+            ],
+            "e": "不要写成 Do you watch the dragon boat races? B 用 will 回答，A 就要用 Will 来问。也不要把 races 写成 race，B 用 them（它们）来说这些比赛，说明不止一场，所以 A 要写 races。",
+            "k": "问将来会不会做：Will you + 动词原形 …?",
+            "w": [
+              [
+                "dragon boat race",
+                "phr.",
+                "龙舟赛"
+              ],
+              [
+                "race",
+                "n.",
+                "比赛（比速度的）"
+              ],
+              [
+                "watch",
+                "v.",
+                "观看"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

@@ -1361,11 +1361,13 @@
     const vocab = q.handout && Array.isArray(q.handout.vocab) ? q.handout.vocab.filter(Boolean) : [];
     const more = listenOnly || q.solution ? "" : [
       kp && !String(q.analysis || "").includes(kp) ? row("考点", `<p>${renderRichText(kp)}</p>`, "is-kp") : "",
-      core && !(en && String(q.analysis).length > 160) && core !== kp && !String(q.analysis || "").includes(core) ? row("讲解", `<p>${renderRichText(core)}</p>`) : "",
+      core && !q.enx && !(en && String(q.analysis).length > 160) && core !== kp && !String(q.analysis || "").includes(core) ? row("讲解", `<p>${renderRichText(core)}</p>`) : "",
       trap && !kp.includes(trap) ? row("易错", `<p>${renderRichText(trap)}</p>`, "is-trap") : "",
-      vocab.length && !hasTranslation(sec) ? row("积累", `<p class="x-voc">${vocab.map((v) => `<span>${renderRichText(String(v))}</span>`).join("")}</p>`) : ""
+      vocab.length && !q.enx && !hasTranslation(sec) ? row("积累", `<p class="x-voc">${vocab.map((v) => `<span>${renderRichText(String(v))}</span>`).join("")}</p>`) : ""
     ].join("");
     const wrongPick = isSectionGraded(sec.id) && !res.pending && !res.correct && !res.self && userVal;
+    const enH = { sayWord: sayWordHTML, saySent: saySentHTML, vb: (w, pos, zh, en, enzh) => vbBtnHTML(sec, w, pos, zh, en, enzh, false, q.num), rich: renderRichText, t: (x) => escapeHTML(typo(x)) };
+    if (q.sit && window.QCEn && !pend) return `<div class="x-ana">${window.QCEn.sit(q, enH, wrongPick ? userVal : "")}</div>`;
     return `
       <div class="x-ana">
         <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? `${escapeHTML(q.solution.answer)}${ansBody(sec, q)}` : subjectNow() === "语文" ? cnAnswer(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>${enOpt && getOptionBody(enOpt) ? `<span class="en-ansx"><span lang="en">${renderRichText(getOptionBody(enOpt))}</span>${enZh ? `<span class="en-gl">${escapeHTML(typo(enZh))}</span>` : ""}</span>` : ""}`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
@@ -1423,7 +1425,7 @@
   // ==================== 本大题讲义（只展示专门编写的讲义；由逐题考点汇总出来的不再重复显示） ====================
   function renderSectionHandoutHTML(sec) {
     const h = sec.handout;
-    if (!h || h.auto || sec.writingGuide || (sec.questions || []).some((q) => q.enx) || isListeningNoScript(sec) || (engineState.mock && !engineState.submitted)) return "";
+    if (!h || h.auto || sec.writingGuide || (sec.questions || []).some((q) => q.enx || q.sit) || isListeningNoScript(sec) || (engineState.mock && !engineState.submitted)) return "";
     const revealed = sec.type === "writing" || engineState.showAllHandouts || isSectionGraded(sec.id);
     const open = revealed ? !engineState.collapsedHandouts.has(sec.id) : engineState.peekedHandouts.has(sec.id);
     const core = (h.corePoints || []).filter(Boolean), voc = (h.vocabulary || []).filter(Boolean);
@@ -2283,7 +2285,7 @@
   // ==================== 下载 Word（真正的 .docx，由 qc-docx.js 打包） ====================
   let docxLoading = null;
   function loadDocx() {
-    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=5"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
+    if (!docxLoading) docxLoading = new Promise((ok, no) => { const s = document.createElement("script"); s.src = "qc-docx.js?v=6"; s.onload = ok; s.onerror = () => { docxLoading = null; no(new Error("docx load failed")); }; document.head.append(s); });
     return Promise.all([docxLoading, loadKatex()]);
   }
   const docPic = (id, w) => {
@@ -2296,15 +2298,15 @@
   const docPicW = (id, wide) => { const r = figRatio(getIllustrationSVG(id) || ""); return wide || r >= 2.6 ? 560 : r >= 1.75 ? 400 : r >= 1 ? 270 : 190; };
   const arr1 = (v) => (Array.isArray(v) ? v : v ? [v] : []).filter(Boolean);
 
-  function docOptions(sec, q, optVis) {
+  function docOptions(sec, q, optVis, zh) {
     const opts = q.options || [];
     if (!opts.length || sec.type === "gap75") return "";
     if (optVis && opts.some((o) => optVis[getOptionLetter(o)])) {
       const n = opts.length > 2 ? 2 : opts.length, one = (o) => { const l = getOptionLetter(o); return `<td><p data-jc="center"><b>${escapeHTML(l)}</b></p>${docPicP(optVis[l], 230) || `<p>${renderRichText(getOptionBody(o))}</p>`}</td>`; };
       return `<table>${Array.from({ length: Math.ceil(opts.length / n) }, (_, i) => `<tr>${opts.slice(i * n, i * n + n).map(one).join("")}</tr>`).join("")}</table>`;
     }
-    const c = optCols(opts);
-    return `<div class="opts" data-cols="${c === 3 ? 3 : c}">${opts.map((o) => { const l = getOptionLetter(o), b = getOptionBody(o); return `<p>${escapeHTML(l)}. ${renderRichText(b)}</p>`; }).join("")}</div>`;
+    const c = zh ? optCols(opts.map((o) => { const l = getOptionLetter(o); return `${l}. ${getOptionBody(o)} ${zh[l] || ""}${zh[l] || ""}`; })) : optCols(opts);
+    return `<div class="opts" data-cols="${c === 3 ? 3 : c}">${opts.map((o) => { const l = getOptionLetter(o), b = getOptionBody(o); return `<p>${escapeHTML(l)}. ${renderRichText(b)}${zh && zh[l] ? `　<span class="dim">${renderRichText(zh[l])}</span>` : ""}</p>`; }).join("")}</div>`;
   }
 
   // 答案和精讲直接用网页那一份，Word 里只换排版，内容不会比网页少
@@ -2357,8 +2359,8 @@
       }
     } else h += qs.map((q) => {
       const v = getQuestionVisualId(paper, sec, q), pic = v && getIllustrationSVG(v), wide = q.wideVisual;
-      const hasOpt = (q.options || []).length > 0;
-      let o = `<p class="q-stem"${pic || hasOpt ? ' data-keep="1"' : ""}><b>${escapeHTML(q.num)}.</b> ${(blank ? renderRichText : (x) => kStem(q, x))(pic ? stripPictureSpoiler(q.stem) : q.stem)}</p>${pic ? docPicP(v, docPicW(v, wide), hasOpt) : ""}${docOptions(sec, q, getOptionVisualMap(paper, sec, q))}`;
+      const hasOpt = (q.options || []).length > 0, zhIn = isFull && paper.subject === "英语" && !(q.enx && hasOpt); // 选择题的精讲里已经有题目和选项的中文，不重复印
+      let o = `<p class="q-stem"${pic || hasOpt ? ' data-keep="1"' : ""}><b>${escapeHTML(q.num)}.</b> ${(blank ? renderRichText : (x) => kStem(q, x))(pic ? stripPictureSpoiler(q.stem) : q.stem)}</p>${zhIn && q.stemZh ? `<p class="trans-zh"${pic || hasOpt ? ' data-keep="1"' : ""}>${renderRichText(q.stemZh).replace(/_{3,}/g, "______")}</p>` : ""}${pic ? docPicP(v, docPicW(v, wide), hasOpt) : ""}${docOptions(sec, q, getOptionVisualMap(paper, sec, q), zhIn && q.optionsZh)}`;
       if (blank && !(q.options || []).length && !/_{3,}|＿{2,}/.test(String(q.stem))) { const n = onlyDraw(q) ? 6 : q.mode === "draw" || q.mode === "self" || String(q.answer || "").length > 40 ? 6 : 1; o += (cn ? '<p class="wline"></p>' : '<p class="blank"></p>').repeat(n); }
       if (!blank) o += docAnswer(sec, q, isWrong ? docMine("你的作答", (answersMap || {})[qKey(sec.id, q.num)]) : "");
       return o;
@@ -2367,7 +2369,7 @@
     if (isFull && sec.passage && window.QCCn && paper.subject === "语文" && sec.type !== "writing") h = docQuotes(sec, paper.sections.indexOf(sec), h);
     const tr = isFull ? arr1(sec.translation).filter((t) => t && t.en) : [];
     if (tr.length) h += `<h3>逐句翻译${tr.some((t) => arr1(t.grammar).length) ? "和语法点" : ""}</h3><div class="trans-doc-box">${tr.map((it) => { const L = wordLines(it); return `<p>${lineCls(L.en).replace(/<span class="tr-fill-num">(\d+)<\/span>/g, "($1) ").replace(/<span class="tr-fill">/g, "<u>").replace(/<\/span>/g, "</u>")}</p>${it.zh ? `<p class="trans-zh">${lineCls(L.zh)}</p>` : ""}${arr1(it.words).length ? `<p class="trans-words">${it.words.map((w, k) => `<u class="l${(k % 6) + 1}">${escapeHTML(w.w)}</u>${w.pos ? ` ${escapeHTML(w.pos)}` : ""} ${escapeHTML(w.zh || "")}`).join("；")}</p>` : ""}${arr1(it.grammar).map((g) => `<p class="trans-gram"><b>${escapeHTML(g.g)}</b>　${escapeHTML(g.part || "")}${g.note ? `：${renderRichText(g.note)}` : ""}</p>`).join("")}`; }).join("")}</div>`;
-    const k = !blank && !sec.writingGuide && !qs.some((q) => q.solution) && !(paper.sections || []).some((x) => arr1(x.questions).some((q) => q.enx)) && sec.handout;
+    const k = !blank && !sec.writingGuide && !qs.some((q) => q.solution) && !(paper.sections || []).some((x) => arr1(x.questions).some((q) => q.enx || q.sit)) && sec.handout;
     if (k) h += `<div class="handout-doc-box"><p class="handout-doc-title">本大题讲义　${escapeHTML(k.title)}</p>${arr1(k.corePoints).map((x) => `<p>· ${renderRichText(x)}</p>`).join("")}${arr1(k.vocabulary).length ? `<p><b>词块</b>　${k.vocabulary.map(escapeHTML).join("；")}</p>` : ""}${k.tips ? `<p><b>技巧</b>　${renderRichText(k.tips)}</p>` : ""}</div>`;
     return h;
   }

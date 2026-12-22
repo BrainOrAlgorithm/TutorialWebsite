@@ -183,7 +183,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 归纳例子的共同点（different ages）",
-          "analysis": "**① 读题**：推理判断题。问 Passengers' Voices（乘客心声）这一部分说明了什么 → 把三位（组）乘客的身份和评价放在一起，找共同点。\n**② 定位**：三条评价的说话人分别是“Grandpa Li, 65”（65 岁的李爷爷）、“Zhang Xiaoyu, 28”（28 岁的张晓雨）和“The Chen Family”（陈家，提到“Our children enjoy the games...”）。\n**③ 推理**：老人（李爷爷：有扶手和防滑地板，感到安全）+ 年轻人（张晓雨：喜欢在观景车厢拍照）+ 带孩子的家庭（孩子喜欢娱乐车厢的游戏）→ 不同年龄段的乘客都很满意 → 这列火车适合各个年龄段的人，即 A 项 The train is suitable for different ages。\n**④ 排除**：B 项老人免费乘车——第 1 段只说“The ticket price is the same as regular trains.”（票价与普通列车相同），没有说老人免费，无中生有；C 项孩子不喜欢文化表演——陈家只说孩子喜欢游戏，没说不喜欢表演，无中生有；D 项年轻乘客更喜欢慢旅行——张晓雨只说喜欢拍照，没有提到 slow travel。\n**结论**：乘客心声说明这列火车老少皆宜。官方答案：A。",
+          "analysis": "**① 读题**：推理判断题。问 Passengers' Voices（乘客心声）这一部分说明了什么 → 把三位（组）乘客的身份和评价放在一起，找共同点。\n**② 定位**：三条评价的说话人分别是“Grandpa Li, 65”（65 岁的李爷爷）、“Zhang Xiaoyu, 28”（28 岁的张晓雨）和“The Chen Family”（陈家，提到“Our children enjoy the games...”）。\n**③ 推理**：老人（李爷爷：有扶手和防滑地板，感到安全）+ 年轻人（张晓雨：很喜欢从观景车厢里往外拍照）+ 带孩子的家庭（孩子喜欢娱乐车厢的游戏）→ 不同年龄段的乘客都很满意 → 这列火车适合各个年龄段的人，即 A 项 The train is suitable for different ages。\n**④ 排除**：B 项老人免费乘车——第 1 段只说“The ticket price is the same as regular trains.”（票价与普通列车相同），没有说老人免费，无中生有；C 项孩子不喜欢文化表演——陈家只说孩子喜欢游戏，没说不喜欢表演，无中生有；D 项年轻乘客更喜欢慢旅行——张晓雨只说喜欢拍照，没有提到 slow travel。\n**结论**：乘客心声说明这列火车老少皆宜。官方答案：A。",
           "handout": {
             "core": "65 岁老人 + 28 岁青年 + 带孩子的家庭 → suitable for different ages。",
             "trap": "B、C 都是原文没有的信息；归纳题要概括所有例子的共同点，不能只看一个人。",
@@ -415,7 +415,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Two carriages are for fun activities.",
-          "zh": "有两节车厢专门用于娱乐活动。",
+          "zh": "有两节车厢用于娱乐活动。",
           "words": [
             {
               "w": "activity",
@@ -577,7 +577,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "each",
-              "pos": "pron.",
+              "pos": "adj.",
               "zh": "每个"
             },
             {
@@ -707,7 +707,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Zhang Xiaoyu, 28: \"I love taking photos from the observation carriage. The large windows are perfect for pictures.\"",
-          "zh": "张晓雨，28 岁：“我喜欢在观景车厢里拍照。大窗户特别适合拍照。”",
+          "zh": "张晓雨，28 岁：“我很喜欢从观景车厢里往外拍照。大窗户特别适合拍照。”",
           "words": [
             {
               "w": "take photos",
@@ -1296,7 +1296,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "I had heard that smile so many times.",
-          "zh": "那个笑容我已经听过无数次了。",
+          "zh": "那个笑容我已经听过那么多次了。",
           "words": [],
           "grammar": [
             {
@@ -1945,7 +1945,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They competed in football, athletics, dance, and martial arts (武术).",
-          "zh": "它们参加了足球、田径、舞蹈和武术等项目的比赛。",
+          "zh": "它们参加了足球、田径、舞蹈和武术比赛。",
           "words": [
             {
               "w": "compete in",
@@ -2090,7 +2090,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The difference is huge and growing.",
-          "zh": "这一差距很大，而且还在扩大。",
+          "zh": "这一差距巨大，而且还在扩大。",
           "words": [
             {
               "w": "difference",
@@ -2407,7 +2407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "However, hardware (硬件) is only half the story.",
-          "zh": "然而，硬件只是故事的一半。",
+          "zh": "然而，硬件只是事情的一半。",
           "words": [
             {
               "w": "however",
@@ -2752,7 +2752,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 同义替换（what they are doing all day and night = daily activities）",
-          "analysis": "**① 读题**：细节理解题。问科学家能用 Bird Weather 的数据做什么 → 找讲数据用途的句子（第 5 段）。\n**② 定位**：第 5 段第 1 句：“With this wealth of data, scientists can know not only where birds are, but what they are doing all day and night.”（有了这大量的数据，科学家不仅能知道鸟在哪里，还能知道它们一天到晚都在做什么。）\n**③ 推理**：同义替换：what they are doing all day and night（它们一天到晚在做什么）= birds' daily activities（鸟类的日常活动）；can know = can learn about → C 项 They can learn about birds' daily activities。\n**④ 排除**：A 项改变鸟的睡眠习惯——改变鸟类睡眠的是光污染，科学家只是研究它，主体错误；B 项确定鸟能飞多远——原文只说能知道 where birds are（鸟在哪里），没有提飞行距离，无中生有；D 项建更多户外教育中心——outdoor education center 只是第 2 段中 Pease 安装麦克风的地点，与数据用途无关。\n**结论**：科学家能用这些数据了解鸟类的日常活动。官方答案：C。",
+          "analysis": "**① 读题**：细节理解题。问科学家能用 Bird Weather 的数据做什么 → 找讲数据用途的句子（第 5 段）。\n**② 定位**：第 5 段第 1 句：“With this wealth of data, scientists can know not only where birds are, but what they are doing all day and night.”（有了这大量的数据，科学家不仅能知道鸟在哪里，还能知道它们白天黑夜都在做什么。）\n**③ 推理**：同义替换：what they are doing all day and night（它们白天黑夜都在做什么）= birds' daily activities（鸟类的日常活动）；can know = can learn about → C 项 They can learn about birds' daily activities。\n**④ 排除**：A 项改变鸟的睡眠习惯——改变鸟类睡眠的是光污染，科学家只是研究它，主体错误；B 项确定鸟能飞多远——原文只说能知道 where birds are（鸟在哪里），没有提飞行距离，无中生有；D 项建更多户外教育中心——outdoor education center 只是第 2 段中 Pease 安装麦克风的地点，与数据用途无关。\n**结论**：科学家能用这些数据了解鸟类的日常活动。官方答案：C。",
           "handout": {
             "core": "what they are doing all day and night = birds' daily activities。",
             "trap": "A 项主体错误：改变鸟类睡眠的是光污染，不是科学家。",
@@ -2851,7 +2851,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 7 段告诉了我们什么？",
           "optionsZh": {
             "A": "科学家们是如何担心鸟类的。",
-            "B": "这项最新研究的主要发现或结果。",
+            "B": "最近这项研究的主要发现或结果。",
             "C": "减少光污染危害的解决办法。",
             "D": "鸟类喜欢在清晨唱歌这一事实。"
           }
@@ -2880,7 +2880,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "最佳标题 · 首段中心句 + 覆盖全文",
-          "analysis": "**① 读题**：最佳标题题。标题要概括全文中心，不能只覆盖一两段。\n**② 定位**：第 1 段：“scientists discovered that light pollution is leading birds to wake even earlier and to go to sleep later. Bright lights are costing birds an average of 50 minutes of sleep each night.”（科学家发现，光污染正导致鸟类醒得更早、睡得更晚。明亮的灯光让鸟类每晚平均少睡 50 分钟。）\n**③ 推理**：第 1 段点出中心（光污染影响鸟类睡眠）→ 第 2–5 段介绍研究工具和数据来源 → 第 6–8 段讲光污染是什么及其对鸟类作息的具体影响 → 第 9 段是科学家的担忧。全文围绕“光污染如何改变鸟类的睡眠”展开 → A 项 How Light Pollution Changes Birds' Sleep。\n**④ 排除**：B 项为什么有些鸟在暗处筑巢——第 8 段只说在暗处筑巢的鸟受影响不大，没讲原因，且只是细节；C 项为什么鸟在市中心唱得更久——原文说的是 brighter places（更亮的地方），只对应第 7 段的部分内容，以偏概全；D 项新设备如何帮助研究鸟类——PUC 只是第 3–4 段介绍的研究工具，不是全文中心。\n**结论**：最佳标题是“光污染如何改变鸟类的睡眠”。官方答案：A。",
+          "analysis": "**① 读题**：最佳标题题。标题要概括全文中心，不能只覆盖一两段。\n**② 定位**：第 1 段：“scientists discovered that light pollution is leading birds to wake even earlier and to go to sleep later. Bright lights are costing birds an average of 50 minutes of sleep each night.”（科学家发现，光污染正导致鸟类醒得比原来还要早、睡得更晚。明亮的灯光让鸟类每晚平均少睡 50 分钟。）\n**③ 推理**：第 1 段点出中心（光污染影响鸟类睡眠）→ 第 2–5 段介绍研究工具和数据来源 → 第 6–8 段讲光污染是什么及其对鸟类作息的具体影响 → 第 9 段是科学家的担忧。全文围绕“光污染如何改变鸟类的睡眠”展开 → A 项 How Light Pollution Changes Birds' Sleep。\n**④ 排除**：B 项为什么有些鸟在暗处筑巢——第 8 段只说在暗处筑巢的鸟受影响不大，没讲原因，且只是细节；C 项为什么鸟在市中心唱得更久——原文说的是 brighter places（更亮的地方），只对应第 7 段的部分内容，以偏概全；D 项新设备如何帮助研究鸟类——PUC 只是第 3–4 段介绍的研究工具，不是全文中心。\n**结论**：最佳标题是“光污染如何改变鸟类的睡眠”。官方答案：A。",
           "handout": {
             "core": "首段中心句：light pollution → birds wake earlier, sleep later → How Light Pollution Changes Birds' Sleep。",
             "trap": "D 项只对应介绍研究工具的段落，C 项只对应第 7 段，都以偏概全。",
@@ -2956,7 +2956,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But in a recent study, scientists discovered that light pollution is leading birds to wake even earlier and to go to sleep later.",
-          "zh": "但在最近的一项研究中，科学家发现，光污染正导致鸟类醒得更早、睡得更晚。",
+          "zh": "但在最近的一项研究中，科学家发现，光污染正导致鸟类醒得比原来还要早、睡得更晚。",
           "words": [
             {
               "w": "recent",
@@ -3221,7 +3221,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "With this wealth of data, scientists can know not only where birds are, but what they are doing all day and night.",
-          "zh": "有了这大量的数据，科学家不仅能知道鸟在哪里，还能知道它们一天到晚都在做什么。",
+          "zh": "有了这大量的数据，科学家不仅能知道鸟在哪里，还能知道它们白天黑夜都在做什么。",
           "words": [
             {
               "w": "a wealth of",
@@ -3519,7 +3519,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "But they still don't know if staying up longer is harmful to the birds.",
-          "zh": "但他们仍然不知道晚睡更久对鸟类是否有害。",
+          "zh": "但他们仍然不知道醒着的时间变长对鸟类是否有害。",
           "words": [
             {
               "w": "if",
@@ -3700,7 +3700,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "七选五 · 因果承接（self-love ↔ care for themselves；a sense of duty ↔ responsible）",
-          "analysis": "**① 空格位置**：第 5 段段中。前一句讲“想关心他人、对社会有贡献，先要学会关爱和接纳自己”，后一句讲“它引导他们变得更独立、更有责任心” → 空格要把“爱自己”和“对他人、对社会负责”联系起来，承上启下。\n**② 线索**：空前：“if young people want to truly care for others and play a positive role in society, they must first learn to care for and accept themselves.”（年轻人如果想真正关心他人、在社会中发挥积极作用，就必须先学会关爱和接纳自己。）空后：“It guides them to become more independent and responsible as they pursue their dreams.”（它引导他们在追逐梦想时变得更加独立、更有责任心。）\n**③ 代入验证**：D 项“So it helps balance self-love and a sense of duty.”（所以它有助于平衡自爱与责任感。）self-love ↔ care for and accept themselves；a sense of duty ↔ care for others / play a positive role in society，并与后句的 responsible 呼应；So 表示由前一句得出结论。连读通顺。\n**④ 排除**：F 项讲“勇敢面对挑战”，与本段“关爱他人、承担责任”的话题不符，且已用于第 44 空；A 项“它不是一时的流行”与本段讲的教育意义无关；E 项“让生活更忙碌”也与本段无关。\n**结论**：第 45 空填 D，self-love 和 a sense of duty 分别呼应上下文。官方答案：D。",
+          "analysis": "**① 空格位置**：第 5 段段中。前一句讲“想关心他人、对社会有贡献，先要学会关爱和接纳自己”，后一句讲“它引导他们变得更独立、更有责任心” → 空格要把“爱自己”和“对他人、对社会负责”联系起来，承上启下。\n**② 线索**：空前：“if young people want to truly care for others and play a positive role in society, they must first learn to care for and accept themselves.”（年轻人如果想真正关心他人、在社会中发挥积极作用，就必须先学会关爱和接纳自己。）空后：“It guides them to become more independent and responsible as they pursue their dreams.”（它引导他们在追逐梦想时变得更加独立、更有责任心。）\n**③ 代入验证**：D 项“So it helps balance self-love and a sense of duty.”（所以它有助于平衡自爱与责任感。）self-love ↔ care for and accept themselves；a sense of duty ↔ care for others / play a positive role in society，并与后句的 responsible 呼应；So 表示由前一句得出结论。连读通顺。\n**④ 排除**：F 项讲“勇敢面对挑战”，与本段“关爱他人、承担责任”的话题不符，且已用于第 44 空；A 项“它不是一时的流行”与本段讲的教育价值无关；E 项“让生活更忙碌”也与本段无关。\n**结论**：第 45 空填 D，self-love 和 a sense of duty 分别呼应上下文。官方答案：D。",
           "handout": {
             "core": "care for themselves = self-love；care for others / responsible = a sense of duty → D。",
             "trap": "F 项与第 44 空的例子相配，放在这里与“责任”话题不符。",
@@ -4210,7 +4210,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "What's more, this phrase also has important educational value.",
-          "zh": "此外，这句话还有着重要的教育意义。",
+          "zh": "此外，这句话还有着重要的教育价值。",
           "words": [
             {
               "w": "what's more",
@@ -4404,7 +4404,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "补全对话 · 由答语反推问句（问车展看点）",
-          "analysis": "**① 空格位置**：第 4 轮，William 说完“我喜欢最新的科技和炫酷的汽车外观”后提问，Michael 接着介绍车展上的车 → 空格是问句。\n**② 线索**：答语“Lots of amazing cars! They have shiny, modern shapes and bright LED lights.”（有很多令人惊叹的车！它们有着闪亮而现代的造型，还有明亮的 LED 灯。）——回答的是车展上“有什么亮点”。\n**③ 代入验证**：A 项“What's special there?”（那里有什么特别的？）there 指车展；“很多令人惊叹的车 + 造型 + 灯光”正是车展的特别之处。连读：“我喜欢最新的科技和炫酷的汽车外观。那里有什么特别的？”“有很多令人惊叹的车！”问答对应。\n**④ 排除**：B 项“What's your hobby?”问爱好，答语不是爱好；C 项“How do you like cars?”问对汽车的看法，答语应是“I like them very much.”之类；D 项“What's your car like?”问 Michael 自己的车，可答语说的是 Lots of amazing cars（很多车），而且是车展上的车，单复数和对象都对不上。\n**结论**：第 47 处问车展的特别之处。官方答案：A。",
+          "analysis": "**① 空格位置**：第 4 轮，William 说完“我很喜欢最新的科技和炫酷的汽车外观”后提问，Michael 接着介绍车展上的车 → 空格是问句。\n**② 线索**：答语“Lots of amazing cars! They have shiny, modern shapes and bright LED lights.”（有很多令人惊叹的车！它们有着闪亮而现代的造型，还有明亮的 LED 灯。）——回答的是车展上“有什么亮点”。\n**③ 代入验证**：A 项“What's special there?”（那里有什么特别的？）there 指车展；“很多令人惊叹的车 + 造型 + 灯光”正是车展的特别之处。连读：“我很喜欢最新的科技和炫酷的汽车外观。那里有什么特别的？”“有很多令人惊叹的车！”问答对应。\n**④ 排除**：B 项“What's your hobby?”问爱好，答语不是爱好；C 项“How do you like cars?”问对汽车的看法，答语应是“I like them very much.”之类；D 项“What's your car like?”问 Michael 自己的车，可答语说的是 Lots of amazing cars（很多车），而且是车展上的车，单复数和对象都对不上。\n**结论**：第 47 处问车展的特别之处。官方答案：A。",
           "handout": {
             "core": "答语 Lots of amazing cars! They have ... → What's special there?",
             "trap": "D 项问“你的车”，答语却是“很多车”，对象和单复数都不一致。",
@@ -4415,7 +4415,7 @@ window.JINAN_PAPERS.push({
               "modern adj. 现代的"
             ]
           },
-          "stemZh": "补全第 47 处对话：William：“我喜欢最新的科技和炫酷的汽车外观。______”",
+          "stemZh": "补全第 47 处对话：William：“我很喜欢最新的科技和炫酷的汽车外观。______”",
           "optionsZh": {
             "A": "那里有什么特别的？",
             "B": "你的爱好是什么？",
@@ -4490,7 +4490,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "补全对话 · 前后语气一致（感叹科技的好处）",
-          "analysis": "**① 空格位置**：第 8 轮，William 先感叹“That's fantastic!”，空格后又说“我真想亲眼看看那些酷炫的款式，亲身体验高科技” → 空格是 William 对这些高科技功能的评价，语气要积极。\n**② 线索**：空前：Michael 介绍了车能自动停车、听语音指令、有智能屏；William 说“That's fantastic!”（太神奇了！）——正面评价。空后：“I really want to see the cool styles and try the high-tech in person.”——仍是对科技的向往。\n**③ 代入验证**：D 项“Technology does make life easier.”（科技确实让生活更便利。）does 是助动词，放在动词原形 make 前表示强调“确实”；自动泊车、语音控制正是让生活更方便的例子。连读：“太神奇了！科技确实让生活更便利。我真想亲身体验一下高科技。”语气一致。\n**④ 排除**：A 项“Cars are expensive to buy.”（买车很贵）——转到价格，与前后兴奋的语气不符；B 项“Today is a sunny and warm day.”（今天天气晴暖）——与话题无关；C 项“I don't like new things at all.”（我一点也不喜欢新事物）——与 That's fantastic 和 really want to try the high-tech 相矛盾。\n**结论**：第 49 处是对科技的正面感叹。官方答案：D。",
+          "analysis": "**① 空格位置**：第 8 轮，William 先感叹“That's fantastic!”，空格后又说“我真想亲眼看看那些酷炫的款式，亲身体验高科技” → 空格是 William 对这些高科技功能的评价，语气要积极。\n**② 线索**：空前：Michael 介绍了车能自动停车、听语音指令、有智能屏；William 说“That's fantastic!”（太棒了！）——正面评价。空后：“I really want to see the cool styles and try the high-tech in person.”——仍是对科技的向往。\n**③ 代入验证**：D 项“Technology does make life easier.”（科技确实让生活更便利。）does 是助动词，放在动词原形 make 前表示强调“确实”；自动泊车、语音控制正是让生活更方便的例子。连读：“太棒了！科技确实让生活更便利。我真想亲身体验一下高科技。”语气一致。\n**④ 排除**：A 项“Cars are expensive to buy.”（买车很贵）——转到价格，与前后兴奋的语气不符；B 项“Today is a sunny and warm day.”（今天天气晴暖）——与话题无关；C 项“I don't like new things at all.”（我一点也不喜欢新事物）——与 That's fantastic 和 really want to try the high-tech 相矛盾。\n**结论**：第 49 处是对科技的正面感叹。官方答案：D。",
           "handout": {
             "core": "That's fantastic + really want to try the high-tech → Technology does make life easier.（does 表强调）",
             "trap": "C 项与前后积极的语气矛盾；A、B 偏离话题。",
@@ -4501,7 +4501,7 @@ window.JINAN_PAPERS.push({
               "does + 动词原形 确实……（强调）"
             ]
           },
-          "stemZh": "补全第 49 处对话：William：“太神奇了！______我真想亲眼去看看那些炫酷的款式，亲身体验一下高科技。”",
+          "stemZh": "补全第 49 处对话：William：“太棒了！______我真想亲眼去看看那些炫酷的款式，亲身体验一下高科技。”",
           "optionsZh": {
             "A": "汽车买起来很贵。",
             "B": "今天是个晴朗温暖的日子。",
@@ -4668,7 +4668,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "William: Perfect! I love the latest tech and cool car looks. [[47|What's special there?]]",
-          "zh": "William：太好了！我喜欢最新的科技和炫酷的汽车外观。那里有什么特别的？",
+          "zh": "William：太好了！我很喜欢最新的科技和炫酷的汽车外观。那里有什么特别的？",
           "words": [
             {
               "w": "latest",
@@ -4690,7 +4690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Michael: Lots of amazing cars! They have shiny, modern shapes and bright LED lights.",
-          "zh": "Michael：有很多令人惊叹的汽车！它们有着闪亮而时尚的造型，还有明亮的 LED 灯。",
+          "zh": "Michael：有很多令人惊叹的汽车！它们有着闪亮而现代的造型，还有明亮的 LED 灯。",
           "words": [
             {
               "w": "amazing",
@@ -4795,12 +4795,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "William: That's fantastic! [[49|Technology does make life easier.]] I really want to see the cool styles and try the high-tech in person.",
-          "zh": "William：太神奇了！科技确实让生活更便利。我真想亲眼去看看那些炫酷的款式，亲身体验一下高科技。",
+          "zh": "William：太棒了！科技确实让生活更便利。我真想亲眼去看看那些炫酷的款式，亲身体验一下高科技。",
           "words": [
             {
               "w": "fantastic",
               "pos": "adj.",
-              "zh": "极好的；神奇的"
+              "zh": "极好的；很棒的"
             },
             {
               "w": "make life easier",
@@ -5035,7 +5035,7 @@ window.JINAN_PAPERS.push({
               "as a girl 当她还是个女孩时"
             ]
           },
-          "stemZh": "第 53 空：“Clara 姑婆在帝王蝶湖，1925 年 6 月。她______想离开。”",
+          "stemZh": "第 53 空：“Clara 姑姑在帝王蝶湖，1925 年 6 月。她______想离开。”",
           "optionsZh": {
             "A": "总是",
             "B": "有时",
@@ -5677,7 +5677,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On the back, someone had written: \"Aunt Clara at Monarch (帝王) Lake, June 1925. She [[53|never]] wanted to leave.\"",
-          "zh": "照片背面有人写着：“Clara 姑婆在帝王蝶湖，1925 年 6 月。她从来都不想离开。”",
+          "zh": "照片背面有人写着：“Clara 姑姑在帝王蝶湖，1925 年 6 月。她从来都不想离开。”",
           "words": [
             {
               "w": "on the back",
@@ -5787,7 +5787,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She spent weeks searching online maps, reading local history books, and asking old neighbors.",
-          "zh": "她花了好几个星期在网上搜索地图、阅读当地的历史书，还向年长的邻居们打听。",
+          "zh": "她花了好几个星期在网上地图里搜寻、阅读当地的历史书，还向年长的邻居们打听。",
           "words": [
             {
               "w": "spend ... doing sth",
@@ -6033,7 +6033,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "When Lily woke up the next morning, she looked out her window in surprise.",
-          "zh": "第二天早上 Lily 醒来时，她向窗外望去，不禁大吃一惊。",
+          "zh": "第二天早上 Lily 醒来时，她惊讶地向窗外望去。",
           "words": [
             {
               "w": "wake up",
@@ -6254,7 +6254,8 @@ window.JINAN_PAPERS.push({
               "lantern n. 灯笼；花灯",
               "opening ceremony 开幕式"
             ]
-          }
+          },
+          "stemZh": "第 66 空：一盏巨大的彩色花灯像水中的鱼儿一样______ (swim) 过体育馆。"
         },
         {
           "id": "67",
@@ -6265,7 +6266,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 非谓语动词（try to do sth 努力做某事）",
-          "analysis": "**① 句子结构**：that 引导的宾语从句中，主语是 carp（鲤鱼），谓语是 tried；空格紧跟在 tried 后面，作 try 的宾语，句中已有谓语，所以这里要用非谓语形式。\n**② 判断形式**：try 后接动词有两种形式：try to do sth（努力/设法做某事），try doing sth（试着做某事，看看效果）。传说中鲤鱼拼尽全力想跃过龙门、化身为龙，下文还说“those that didn't make it”（那些没成功的），强调“努力去做但不一定成功” → try to do。\n**③ 得出答案**：jump → to jump（动词不定式）。\n**④ 代入验证**：In ancient times, people believed that carp tried to jump over the Dragon Gate to become dragons.（古时候，人们相信鲤鱼会奋力跃过龙门，化身为龙。）\n**结论**：官方答案：to jump。",
+          "analysis": "**① 句子结构**：that 引导的宾语从句中，主语是 carp（鲤鱼），谓语是 tried；空格紧跟在 tried 后面，作 try 的宾语，句中已有谓语，所以这里要用非谓语形式。\n**② 判断形式**：try 后接动词有两种形式：try to do sth（努力/设法做某事），try doing sth（试着做某事，看看效果）。传说中鲤鱼拼尽全力想跃过龙门、化身为龙，下文还说“those that didn't make it”（那些没成功的），强调“努力去做但不一定成功” → try to do。\n**③ 得出答案**：jump → to jump（动词不定式）。\n**④ 代入验证**：In ancient times, people believed that carp tried to jump over the Dragon Gate to become dragons.（古时候，人们相信鲤鱼会努力跃过龙门，好变成龙。）\n**结论**：官方答案：to jump。",
           "handout": {
             "core": "try to do sth 努力做某事（下文 didn't make it 说明是“努力但不一定成功”）。",
             "trap": "try doing 是“试着做某事”，不符合鲤鱼“奋力一跃”的语境；只写 jump 少了 to。",
@@ -6274,7 +6275,8 @@ window.JINAN_PAPERS.push({
               "jump over 跳过；跃过",
               "carp n. 鲤鱼"
             ]
-          }
+          },
+          "stemZh": "第 67 空：古时候，人们相信鲤鱼会努力______ (jump) 过龙门，好变成龙。"
         },
         {
           "id": "68",
@@ -6294,7 +6296,8 @@ window.JINAN_PAPERS.push({
               "make it 成功；办到",
               "dragon n. 龙"
             ]
-          }
+          },
+          "stemZh": "第 68 空：但那些没能跃过去的鲤鱼就会变______鳌鱼，长着龙的头和鱼的身子。"
         },
         {
           "id": "69",
@@ -6314,7 +6317,8 @@ window.JINAN_PAPERS.push({
               "including prep. 包括",
               "culture n. 文化"
             ]
-          }
+          },
+          "stemZh": "第 69 空：在岭南文化中——岭南即中国______ (south)，包括广东、广西和海南——鳌鱼被视为好运的象征。"
         },
         {
           "id": "70",
@@ -6334,7 +6338,8 @@ window.JINAN_PAPERS.push({
               "symbol n. 象征",
               "good luck 好运"
             ]
-          }
+          },
+          "stemZh": "第 70 空：在岭南文化中——岭南即中国南部，包括广东、广西和海南——鳌鱼______ (consider) 好运的象征。"
         },
         {
           "id": "71",
@@ -6345,7 +6350,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 词性转换（protect → protection）",
-          "analysis": "**① 句子结构**：which 引导的非限制性定语从句修饰 pictures of Aoyu；to wish for ... 是目的状语，空格作介词 for 的宾语，后面的 from fire 修饰它。\n**② 判断形式**：介词后接名词（或动名词）；wish for sth 意为“祈求某物”，后面常接名词；protection from ...（对……的防护）是常用搭配 → 填名词 protection。\n**③ 得出答案**：protect（v. 保护）→ protection（n. 保护；防护），加后缀 -ion 构成名词。\n**④ 代入验证**：If you visit old villages there, you can see pictures of Aoyu on the rooftops of temples and old houses, which were placed there to wish for protection from fire.（……这些鳌鱼图案被安放在那里，是为了祈求免遭火灾。）\n**结论**：官方答案：protection。",
+          "analysis": "**① 句子结构**：which 引导的非限制性定语从句修饰 pictures of Aoyu；to wish for ... 是目的状语，空格作介词 for 的宾语，后面的 from fire 修饰它。\n**② 判断形式**：介词后接名词（或动名词）；wish for sth 意为“祈求某物”，后面常接名词；protection from ...（对……的防护）是常用搭配 → 填名词 protection。\n**③ 得出答案**：protect（v. 保护）→ protection（n. 保护；防护），加后缀 -ion 构成名词。\n**④ 代入验证**：If you visit old villages there, you can see pictures of Aoyu on the rooftops of temples and old houses, which were placed there to wish for protection from fire.（……这些鳌鱼图案被安放在那里，是为了祈求得到保护，免遭火灾。）\n**结论**：官方答案：protection。",
           "handout": {
             "core": "介词 for 后接名词：protect → protection。",
             "trap": "不要写动词原形 protect，介词后不能直接接动词原形。",
@@ -6354,7 +6359,8 @@ window.JINAN_PAPERS.push({
               "wish for 祈求；希望得到",
               "rooftop n. 屋顶"
             ]
-          }
+          },
+          "stemZh": "第 71 空：……这些图案被安放在那里，是为了祈求得到______ (protect)，免遭火灾。"
         },
         {
           "id": "72",
@@ -6374,7 +6380,8 @@ window.JINAN_PAPERS.push({
               "peace n. 平安；和平",
               "local adj. 当地的"
             ]
-          }
+          },
+          "stemZh": "第 72 空：当地人相信鳌鱼能驱除不好的东西，给______ (they) 家庭带来平安。"
         },
         {
           "id": "73",
@@ -6394,7 +6401,8 @@ window.JINAN_PAPERS.push({
               "top scholar 状元",
               "later adv. 后来"
             ]
-          }
+          },
+          "stemZh": "第 73 空：后来，这个人通过了科举考试，______成了状元。"
         },
         {
           "id": "74",
@@ -6405,7 +6413,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 形容词最高级（good → best）",
-          "analysis": "**① 句子结构**：It 指“独占鳌头”这个说法；means 后接动名词短语 being the ___ at something 作宾语，空格作 being 的表语。\n**② 判断形式**：空前有定冠词 the，且“独占鳌头”指在某方面名列第一 → 用形容词最高级；be good at（擅长）→ be the best at（在……方面最好），句末的 at something 正好与 be good at 中的 at 呼应；有 the 且表示“在所有人中最好”，不用比较级 better。\n**③ 得出答案**：good 是不规则变化：good - better - best → best。\n**④ 代入验证**：It means being the best at something.（它的意思是在某方面做到最好、名列第一。）\n**结论**：官方答案：best。",
+          "analysis": "**① 句子结构**：It 指“独占鳌头”这个说法；means 后接动名词短语 being the ___ at something 作宾语，空格作 being 的表语。\n**② 判断形式**：空前有定冠词 the，且“独占鳌头”指在某方面名列第一 → 用形容词最高级；be good at（擅长）→ be the best at（在……方面最好），句末的 at something 正好与 be good at 中的 at 呼应；有 the 且表示“在所有人中最好”，不用比较级 better。\n**③ 得出答案**：good 是不规则变化：good - better - best → best。\n**④ 代入验证**：It means being the best at something.（它的意思是在某方面做到最好。）\n**结论**：官方答案：best。",
           "handout": {
             "core": "the + 最高级；good - better - best。",
             "trap": "不要写成 goodest 或 most good；也不要因为没看到 the 而写比较级 better。",
@@ -6414,7 +6422,8 @@ window.JINAN_PAPERS.push({
               "saying n. 说法；俗语",
               "come from 来自；源于"
             ]
-          }
+          },
+          "stemZh": "第 74 空：这就是汉语俗语“独占鳌头”的由来。它的意思是在某方面做到______ (good)。"
         },
         {
           "id": "75",
@@ -6434,7 +6443,8 @@ window.JINAN_PAPERS.push({
               "scale n. 鳞片",
               "to the music 随着音乐"
             ]
-          }
+          },
+          "stemZh": "第 75 空：它身上 128 片特殊的鳞片会变换颜色，并随着音乐______ (beautiful) 舞动。"
         }
       ],
       "handout": {
@@ -6567,7 +6577,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In ancient times, people believed that carp (鲤鱼) tried [[67|to jump]] over the Dragon Gate to become dragons.",
-          "zh": "古时候，人们相信鲤鱼会奋力跃过龙门，化身为龙。",
+          "zh": "古时候，人们相信鲤鱼会努力跃过龙门，好变成龙。",
           "words": [
             {
               "w": "in ancient times",
@@ -6674,7 +6684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If you visit old villages there, you can see pictures of Aoyu on the rooftops (屋顶) of temples and old houses, which were placed there to wish for [[71|protection]] from fire.",
-          "zh": "如果你去那里的古村落参观，就能在寺庙和老房子的屋顶上看到鳌鱼的图案，这些图案被安放在那里，是为了祈求免遭火灾。",
+          "zh": "如果你去那里的古村落参观，就能在寺庙和老房子的屋顶上看到鳌鱼的图案，这些图案被安放在那里，是为了祈求得到保护，免遭火灾。",
           "words": [
             {
               "w": "village",
@@ -6836,7 +6846,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It means being the [[74|best]] at something.",
-          "zh": "它的意思是在某方面做到最好、名列第一。",
+          "zh": "它的意思是在某方面做到最好。",
           "words": [
             {
               "w": "be the best at",
@@ -6983,6 +6993,59 @@ window.JINAN_PAPERS.push({
               "go camping 去露营",
               "weather forecast 天气预报"
             ]
+          },
+          "stemZh": "A：Tom，我们这周六去露营吧。\nB：也许我们去不了，Mary。______。",
+          "sit": {
+            "en": "It will be rainy on Saturday.",
+            "zh": "周六会下雨。",
+            "see": "图里是四天的天气预报。SAT 是 Saturday（周六）的缩写，这一格里的云下面有雨滴。",
+            "ask": "A 说 let's go camping this Saturday（我们这周六去露营吧）。B 说 Maybe we can't（也许我们去不了），空格要接着说去不了的原因。\n看图可以知道，周六有雨，所以去不了。\n周六还没到，说的是以后的事，所以用 will（会，将要）。",
+            "parts": [
+              [
+                "It",
+                "",
+                "说天气时，用 It 作主语。它在这里指天气，中文里不用说出来。"
+              ],
+              [
+                "will be",
+                "会",
+                "will 是“会，将要”，说以后的事，后面接动词原形（动词本来的样子）。rainy 是形容词，不是动词，所以中间要加 be。"
+              ],
+              [
+                "rainy",
+                "下雨",
+                "rain 是“雨，下雨”，加 y 变成形容词 rainy，意思是“下雨的”。"
+              ],
+              [
+                "on Saturday",
+                "周六",
+                "说“在星期几”，前面用 on。Saturday 的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "It will rain on Saturday.",
+                "rain 是动词“下雨”，直接放在 will 后面，不加 be"
+              ],
+              [
+                "It's going to rain on Saturday.",
+                "be going to 也表示将要发生"
+              ]
+            ],
+            "e": "不要写成 It will rainy on Saturday。rainy（下雨的）不是动词，前面要加 be。也不要写成 It will be rain，不加 y 的 rain 要直接跟在 will 后面。",
+            "k": "说以后的天气：It will be + 天气形容词 + on + 星期几",
+            "w": [
+              [
+                "rainy",
+                "adj.",
+                "下雨的；多雨的"
+              ],
+              [
+                "go camping",
+                "phr.",
+                "去露营"
+              ]
+            ]
           }
         },
         {
@@ -7020,6 +7083,59 @@ window.JINAN_PAPERS.push({
               "sweep the floor 扫地",
               "helpful adj. 有用的；有帮助的",
               "robot n. 机器人"
+            ]
+          },
+          "stemZh": "A：哇，你家里有机器人？太酷了！\nB：是的，它真的很有用。看！______。",
+          "sit": {
+            "en": "It's sweeping the floor.",
+            "zh": "它正在扫地。",
+            "see": "图里有一个机器人，手里拿着长柄的清扫工具，正在清扫地面。",
+            "ask": "B 说 it's really helpful（它真的很有用），接着说 Look!（看！），是让 A 看机器人正在做什么。看图可以知道，它在扫地。\n说现在正在做的事，用现在进行时：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "It's",
+                "它正在",
+                "It's 是 It is 的缩写。It（它）指 A 句里的 robot（机器人）。is 后面接 sweeping，表示“正在”。"
+              ],
+              [
+                "sweeping",
+                "扫",
+                "原形是 sweep（扫）。正在做，所以加 ing，写成 sweeping。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面，地板”。说的是家里的地面，前面加 the。sweep the floor 是“扫地”。"
+              ]
+            ],
+            "also": [
+              [
+                "The robot is sweeping the floor.",
+                "不用 It，直接写 The robot（这个机器人）"
+              ],
+              [
+                "It's cleaning the floor.",
+                "clean 是“打扫，弄干净”"
+              ]
+            ],
+            "e": "不要漏掉 is，写成 It sweeping the floor。也不要写成 It sweeps the floor，B 说 Look!（看！），说的是眼前正在做的事，要用 is sweeping。",
+            "k": "Look! 后面说正在做的事：主语 + is + 动词 -ing",
+            "w": [
+              [
+                "sweep the floor",
+                "phr.",
+                "扫地"
+              ],
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "helpful",
+                "adj.",
+                "有用的；有帮助的"
+              ]
             ]
           }
         },
@@ -7061,6 +7177,54 @@ window.JINAN_PAPERS.push({
               "What time ...? 几点……？",
               "Don't be late. 别迟到。"
             ]
+          },
+          "stemZh": "A：______？\nB：在晚上 7:30。别迟到！",
+          "sit": {
+            "en": "When is the movie?",
+            "zh": "电影是什么时候？",
+            "see": "图里是一张电影票，上面写着“时间：19:30”“2号厅”“座位：6排06座”。",
+            "ask": "B 回答 It's at 7:30 PM（在晚上 7:30），这是一个时间，所以 A 问的是“什么时候”，用 When 开头。\n电影票上的 19:30 就是晚上 7:30，所以 It（它）指的是这场电影。\nB 用的是 It's（它是），所以 A 可以用 is 来问。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，问时间，放在句子最前面。"
+              ],
+              [
+                "is",
+                "是",
+                "the movie 只有一场，所以用 is。变成问句时，is 放到 the movie 前面。"
+              ],
+              [
+                "the movie",
+                "电影",
+                "movie 是“电影”。说的是票上的这一场，双方都知道，所以加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "What time is the movie?",
+                "What time 是“几点”，和 B 说的 7:30 也对得上"
+              ],
+              [
+                "When does the movie start?",
+                "start 是动词“开始”。用了 start，前面就用 does"
+              ]
+            ],
+            "e": "不要写成 When is the movie start? is 和 start（开始）不能这样放在一起。用 is 就写 When is the movie?，用 start 就写 When does the movie start?",
+            "k": "问什么时候：When is + 活动?",
+            "w": [
+              [
+                "movie",
+                "n.",
+                "电影"
+              ],
+              [
+                "be late",
+                "phr.",
+                "迟到"
+              ]
+            ]
           }
         },
         {
@@ -7096,6 +7260,64 @@ window.JINAN_PAPERS.push({
               "invention n. 发明",
               "keep food fresh 保持食物新鲜"
             ]
+          },
+          "stemZh": "A：______？\nB：在 1913 年。这项发明让食物保鲜成为可能。",
+          "sit": {
+            "en": "When was the fridge invented?",
+            "zh": "冰箱是什么时候发明的？",
+            "see": "图里是一台开着门的冰箱，里面一层一层放满了东西。",
+            "ask": "B 回答 In 1913（在 1913 年），这是一个时间，所以 A 问的是“什么时候”，用 When 开头。\nB 又说 This invention made it possible to keep food fresh（这项发明让食物保鲜成为可能）。能让食物保鲜的发明，就是图里的冰箱。\n冰箱是被人发明的，又是过去的事，所以用 was + invented，意思是“被发明”。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，问时间，放在句子最前面。"
+              ],
+              [
+                "was",
+                "是",
+                "was 和后面的 invented 合起来，表示“被发明”。the fridge 是一样东西，又是过去的事，所以用 was。变成问句时，was 放到 the fridge 前面。"
+              ],
+              [
+                "the fridge",
+                "冰箱",
+                "fridge 是“冰箱”，中间有字母 d。这里用 the fridge 代表冰箱这种东西。"
+              ],
+              [
+                "invented",
+                "发明",
+                "原形是 invent（发明）。was 后面接过去分词（这里表示“被……”的形式），加 ed，写成 invented。"
+              ]
+            ],
+            "also": [
+              [
+                "When was the refrigerator invented?",
+                "refrigerator 也是“冰箱”，这个词里没有字母 d"
+              ],
+              [
+                "When were fridges invented?",
+                "用复数 fridges，was 就要换成 were"
+              ]
+            ],
+            "e": "不要写成 When did the fridge invent? 这样写，意思成了冰箱自己去发明。冰箱是被人发明的，要写 was … invented。",
+            "k": "问某物是什么时候发明的：When was + 东西 + invented?",
+            "w": [
+              [
+                "fridge",
+                "n.",
+                "冰箱"
+              ],
+              [
+                "invent",
+                "v.",
+                "发明"
+              ],
+              [
+                "fresh",
+                "adj.",
+                "新鲜的"
+              ]
+            ]
           }
         },
         {
@@ -7126,6 +7348,64 @@ window.JINAN_PAPERS.push({
               "check in 办理登机（入住）手续",
               "passport n. 护照",
               "take sth with sb 随身带着某物"
+            ]
+          },
+          "stemZh": "A：我们现在该去办理登机手续了。______？\nB：是的。我把它放进我的包里了。",
+          "sit": {
+            "en": "Have you taken your passport with you?",
+            "zh": "你随身带上你的护照了吗？",
+            "see": "图里有一个人正把手里的证件放进包里。",
+            "ask": "A 先说 We should go check in now（我们现在该去办理登机手续了）。办登机手续要用证件，图里的人往包里放的就是护照。\nB 回答 Yes, I have（是的，我带了）。用 have 回答，说明 A 是用 Have you 开头来问的，问的是“你带了没有”。\nB 又说 I put it in my bag（我把它放进我的包里了），it（它）指的就是护照。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方一件事做了没有，用 Have you + 动词的过去分词（和 have 一起用、表示“做了”的形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "taken",
+                "带上",
+                "原形是 take（带）。前面有 Have，所以用过去分词 taken，这个词要单独记。"
+              ],
+              [
+                "your passport",
+                "你的护照",
+                "passport 是“护照”。B 说的是 my bag（我的包），A 问对方，要用 your（你的）。"
+              ],
+              [
+                "with you",
+                "随身",
+                "take … with you 是“把……带在身边”。不写 with you，句子也对。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you brought your passport with you?",
+                "brought 是 bring（带来）的过去分词"
+              ],
+              [
+                "Have you packed your passport?",
+                "pack 是“收拾，装进包里”"
+              ]
+            ],
+            "e": "不要写成 Have you took your passport? took 是 take 的过去式，前面有 Have，要用过去分词 taken。也不要用 Did you 开头，和 B 的 Yes, I have 对不上。",
+            "k": "问东西带了没有：Have you taken + 东西 + with you?",
+            "w": [
+              [
+                "passport",
+                "n.",
+                "护照"
+              ],
+              [
+                "take … with you",
+                "phr.",
+                "随身带上……"
+              ],
+              [
+                "check in",
+                "phr.",
+                "办理登机手续"
+              ]
             ]
           }
         }

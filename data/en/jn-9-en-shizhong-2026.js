@@ -67,10 +67,10 @@
   w: {
     A: "原文只用地球来作比较，说太空的环境和地球不一样。小册子讲的是太空，不是地球。",
     B: "原文没有讲体育，只讲了把种子送上太空。",
-    C: "原文只有一句说到 Improve the taste of crops（改善农作物的口感），没有讲怎样吃才健康。",
+    C: "原文只有一句说到 Improve the taste of crops（改善农作物的味道），没有讲怎样吃才健康。",
     D: "小册子的标题里都有 space（太空），和这个版块的名字对得上。" },
   k: "文章出处：看全文讲哪方面",
-  e: "容易错选 C，因为文章里有农作物和 taste（口感），但全文讲的是太空，不是饮食。" },
+  e: "容易错选 C，因为文章里有农作物和 taste（味道），但全文讲的是太空，不是饮食。" },
 "26": {
   ask: "问的是：商人一开始为什么用小丝绸袋装茶叶。先找到装茶叶的那一句，再看它前面说的原因。",
   m: [
@@ -105,15 +105,15 @@
   m: [
     ["10|strainer","袋子能代替它",10,"With the bag","这一句说，有了这种袋子，人们就不需要 strainer 了。可见 strainer 能做的事，这种袋子也能做。","滤茶网","有了这种袋子"],
     ["10|With the bag","袋子的作用",7,"many tiny holes, through which water could pass","第 1 段说，袋子上有许多细小的孔，水可以从中渗过。茶叶装在袋子里，水能过去，茶叶就留在袋子里。","有了这种袋子","许多细小的孔，水可以从中渗过"],
-    ["B|separate tea from water","结果就是这样",13,"no mess or tea leaves left","这一句说，杯子里没有残渣，也没有剩下的茶叶。这说明茶叶和水分开了。","把茶叶和水分开","既没有残渣，也没有剩下的茶叶"] ],
+    ["B|separate tea from water","结果就是这样",13,"no mess or tea leaves left","这一句说，杯子里既不脏乱，也没有剩下的茶叶。这说明茶叶和水分开了。","把茶叶和水分开","既不脏乱，也没有剩下的茶叶"] ],
   l: "袋子能把茶叶和水分开，有了它就不需要 strainer，所以 strainer 也是用来分开茶叶和水的，选 B。",
   w: {
     A: "原文没有说给茶保温，只说用了袋子以后，杯子里没有剩下的茶叶。",
-    B: "和 no mess or tea leaves left in the cup（杯子里没有残渣，也没有剩下的茶叶）对得上。",
+    B: "和 no mess or tea leaves left in the cup（杯子里既不脏乱，也没有剩下的茶叶）对得上。",
     C: "原文没有说检测茶叶的质量，只说用了袋子以后，杯子里没有剩下的茶叶。",
     D: "原文没有说称茶叶的重量，只说用了袋子以后，杯子里没有剩下的茶叶。" },
   k: "猜词义：看后面几句的结果",
-  e: "只看画线的这一句猜不出来。要往后读到 no mess or tea leaves left（没有残渣和剩下的茶叶）。" },
+  e: "只看画线的这一句猜不出来。要往后读到 no mess or tea leaves left（既不脏乱，也没有剩下的茶叶）。" },
 "29": {
   ask: "问的是：哪个词最适合用来形容这位商人。看文章怎样写他的眼光，还有他发现机会的快慢。",
   m: [
@@ -132,15 +132,15 @@
   ask: "问的是：这个故事告诉我们什么道理。道理一般写在最后，所以重点看第 4 段。",
   m: [
     ["22|this","指的是",21,"Not every great invention comes from a careful plan","这一句说，茶包就是 this 的一个好例子。this（这方面）指的是前一句的话：不是每一项伟大的发明都来自周密的计划。","这方面","并不是每一项伟大的发明都来自周密的计划"],
-    ["D|Unexpected moments","意思相近",23,"small surprises","surprises 在这里是“意外”，也就是没有想到的事。D 选项的 Unexpected moments 是“意想不到的时刻”，说的是一回事。","意想不到的时刻","小意外"],
-    ["D|new possibilities","意思相近",23,"hidden chances","最后一句说，留意小意外，就可能发现 hidden chances（隐藏机会）。有了机会，就有了新的可能。","新的可能","隐藏机会"],
+    ["D|Unexpected moments","意思相近",23,"small surprises","surprises 在这里是没有想到的事，small surprises 就是“意想不到的小事”。D 选项的 Unexpected moments 是“意想不到的时刻”，说的是一回事。","意想不到的时刻","意想不到的小事"],
+    ["D|new possibilities","意思相近",23,"hidden chances","最后一句说，留意意想不到的小事，就可能发现 hidden chances（隐藏机会）。有了机会，就有了新的可能。","新的可能","隐藏机会"],
     ["D|Unexpected moments","故事里的意外",6,"did something different","第 1 段说，顾客们没有照商人的话做，这就是商人没想到的事。就是这个意外，让他发现了茶包这个机会。","意想不到的时刻","做法却不一样"] ],
-  l: "留意意外的小事，可能会发现新的机会，所以选 D：意想不到的时刻能带来新的可能。",
+  l: "留意意想不到的小事，可能会发现新的机会，所以选 D：意想不到的时刻能带来新的可能。",
   w: {
     A: "原文没有说好商人从不犯错，只说这位商人目光敏锐，抓住了机会。",
     B: "原文没有说顾客更喜欢哪一种，只说 paper bags replaced silk ones（纸袋取代了丝绸袋）。",
     C: "第 2 段确实讲到茶包用起来方便，但这只是故事里的一件事。它不是第 4 段要讲的道理。",
-    D: "和第 4 段的 small surprises（小意外）、hidden chances（隐藏机会）都对得上。" },
+    D: "和第 4 段的 small surprises（意想不到的小事）、hidden chances（隐藏机会）都对得上。" },
   k: "推断道理：看最后一段",
   e: "容易错选 C，因为茶包确实方便，但题目问的是从故事里学到的道理，要看最后一段。" },
 "31": {
@@ -192,7 +192,7 @@
     ["题目|next","先看最后一段",14,"slow down time","题目问接下来写什么，就要看最后一段。第 5 段开头问，我们是不是没有办法让时间慢下来。","接下来","让时间慢下来"],
     ["A|How to","已经开始讲办法",16,"suggests trying new things","教授建议尝试新事物，还举了三个例子。这里已经在讲“怎样做”，后面很可能接着讲。","如何","建议尝试新事物"],
     ["A|feel new","意思一致",17,"do something new","文章最后一句还在说做新的事情。A 选项说的是让日常生活感觉新鲜，正好接得上。","感觉新鲜","做新的事情"],
-    ["17|this","指的是",17,"our brain has more new information to process","this（这）指的是前面说的：大脑有更多新信息要处理。这样一来，时间就能重新感觉变长。","这","大脑就有更多新信息要处理"] ],
+    ["17|this","指的是",17,"our brain has more new information to process","this（这）指的是前面说的：大脑有更多新信息要处理。这样一来，我们就能重新觉得时间变长了。","这","大脑就有更多新信息要处理"] ],
   l: "最后一段在讲多做新的事情，接下来很可能讲怎样让日常生活感觉新鲜，所以选 A。",
   w: {
     A: "接着最后一段的 trying new things（尝试新事物）往下讲，连得上。",
@@ -310,10 +310,10 @@
   e: "容易错选 G，因为它也说到了 memory（记忆），但它讲的是好处，没有回答上一句的“为什么”。" },
 "42": {
   ask: "这一空在第 2 段第二句。前面说对小鼠做了一项实验，后面说向左转、向右转，要选的句子应该说清实验怎样做。",
-  z: "小鼠被训练穿过一条隧道去获取饮料",
+  z: "小鼠被训练跑着穿过一条隧道去获取饮料",
   m: [
     ["E|The mice","下一句用它代替",6,"they","下一句说如果 they（它们）向左转。会向左转、向右转的是小鼠，所以 they 指的是 E 选项里的 The mice（小鼠）。","小鼠","它们"],
-    ["E|run through a tunnel","所以要转弯",6,"turned left","下一句说到向左转，后面又说到向右转。小鼠在隧道里跑，才会有左转和右转。","穿过一条隧道","向左转"],
+    ["E|run through a tunnel","所以要转弯",6,"turned left","下一句说到向左转，后面又说到向右转。小鼠在隧道里跑，才会有左转和右转。","跑着穿过一条隧道","向左转"],
     ["E|a drink","指的是",6,"tasty chocolate milk","a drink（饮料）是能喝的东西。后面说的巧克力牛奶和糖水，都是饮料。","饮料","美味的巧克力牛奶"],
     ["E|were trained","说的是同一件事",8,"weeks of training","这一段后面说到了几周的训练（weeks of training）。E 选项的 were trained（被训练）说的就是这件事。","被训练","几周的训练"] ],
   l: "小鼠跑隧道、去喝饮料，后面的左转、右转和牛奶都对得上，所以填 E。",
@@ -351,12 +351,12 @@
   z: "他们想知道习惯是否容易被打破",
   m: [
     ["C|They","指的是",15,"The researchers","C 选项的 They（他们），指的是上一句开头的 The researchers（研究人员）。下一句开头的 They 也是他们。","他们","研究人员"],
-    ["C|if habits could be broken easily","用这个办法来看",17,"whether the mice would still follow the old routine","下一句说，他们拿走牛奶，看小鼠是否还会按原来的路线走。如果不走了，就说明习惯容易被打破。","习惯是否容易被打破","小鼠是否还会按原来的路线走"],
+    ["C|if habits could be broken easily","用这个办法来看",17,"whether the mice would still follow the old routine","下一句说，他们拿走牛奶，看小鼠是否还会照原来惯常的做法去做。如果不这样做了，就说明习惯容易被打破。","习惯是否容易被打破","小鼠是否还会照原来惯常的做法去做"],
     ["C|if habits could be broken easily","结果在这里",19,"it was hard to break","这一段最后给出了结果：习惯很难改掉。it 指的是小鼠形成的那个牢固的习惯。前面提的问题，这里回答了。","习惯是否容易被打破","很难改掉"] ],
   l: "他们拿走牛奶，是想看习惯容不容易被打破。所以填 C：他们想知道习惯是否容易被打破。",
   w: {
     A: "“重复的动作变成了习惯”是要检验的观点，已经写在第 3 段的最后。它填在第 43 空。",
-    B: "下一句说，他们要看小鼠是否还会按 the old routine（原来的路线）走，不是要小鼠找新方法。它是多出来的选项。",
+    B: "下一句说，他们要看小鼠是否还会照 the old routine（原来惯常的做法）去做，不是要小鼠找新方法。它是多出来的选项。",
     C: "They 指研究人员，“习惯是否容易被打破”和这一段最后的“很难改掉”对得上。",
     D: "This is because（这是因为）要回答“为什么”，可前面没有问原因。它填在第 41 空。",
     E: "小鼠怎样训练在第 2 段就讲过了，填在第 42 空。",
@@ -473,8 +473,8 @@
 "52": {
   z: "留",
   m: [
-    ["in the water","就是这碗水",2,"a bowl of water","上一句说，女儿把画笔放进颜料里，再放进 a bowl of water（一碗水）里。画笔到了水里，上面的颜料也就到了水里。","在了水里","一碗水"],
-    ["____","所以浪费了",14,"wasting perfectly good paint","第 3 段说，妈妈原以为女儿在浪费上好的颜料。颜料留在水里，没有画到纸上，妈妈才会觉得浪费。","","浪费上好的颜料"] ],
+    ["in the water","就是这碗水",2,"a bowl of water","上一句说，女儿把画笔放进颜料里，再放进 a bowl of water（一碗水）里。画笔到了水里，上面的颜料也就到了水里。","在水里","一碗水"],
+    ["____","所以浪费了",14,"wasting perfectly good paint","第 3 段说，妈妈原以为女儿在浪费好端端的颜料。颜料留在水里，没有画到纸上，妈妈才会觉得浪费。","","浪费好端端的颜料"] ],
   l: "颜料到了水里，就留在那里了，所以选 stay（留）。",
   r: "stay 是谓语动词，主语是 most of the paint on the brush（画笔上的大部分颜料）。前面有 would，后面的动词用原形。",
   w: {
@@ -545,7 +545,7 @@
   z: "惊讶",
   m: [
     ["what she said","指的是",12,"when I mix pink and blue, it turns purple","what she said（她说的话）指的是上一句女儿喊的话：把粉色和蓝色混在一起，就变成了紫色。","她说的话","我把粉色和蓝色混在一起，就变成紫色了"],
-    ["____","原来是这样想的",11,"this girl is hopeless","第 2 段最后，妈妈还觉得这孩子没救了。现在女儿有了发现，和妈妈想的完全不一样。","","这孩子真是没救了"],
+    ["____","原来是这样想的",11,"this girl is hopeless","第 2 段最后，妈妈还觉得这女孩没救了。现在女儿有了发现，和妈妈想的完全不一样。","","这女孩真是没救了"],
     ["____","真没想到",14,"actually had learned something","下一句说，妈妈原以为女儿在浪费东西，女儿其实学到了东西。事情和想的不一样，人就会惊讶。","","其实学到了东西"] ],
   l: "女儿的发现是妈妈没有想到的，所以选 surprised（惊讶）。",
   r: "surprised 是形容词，放在 was 后面，说明 I（我）的心情。说人感到惊讶，用词尾是 ed 的 surprised，不用 surprising。",
@@ -559,7 +559,7 @@
 "58": {
   z: "但",
   m: [
-    ["wasting perfectly good paint and paper","意思相反",14,"had learned something","前半句说女儿在浪费颜料和纸张，是坏事。后半句说她学到了东西，是好事。前后意思相反，要用“但是”连接。","浪费上好的颜料和纸张","学到了东西"],
+    ["wasting perfectly good paint and paper","意思相反",14,"had learned something","前半句说女儿在浪费颜料和纸张，是坏事。后半句说她学到了东西，是好事。前后意思相反，要用“但是”连接。","浪费好端端的颜料和纸张","学到了东西"],
     ["had thought","想的和真的不同",14,"actually","had thought 是“原以为”，说的是妈妈原来的想法。actually 是“其实”，说的是真正的情况。","原以为","其实"] ],
   l: "“原以为”和“其实”说的正好相反，所以选 but（但）。",
   r: "but 是连词，连接前后两个完整的句子，表示后面的意思和前面相反。",
@@ -604,7 +604,7 @@
   z: "过程",
   m: [
     ["that","指的是",19,"press buttons","in that … 是“在这个……中”。that（这个）指的是前半句说的事：按按钮。按按钮要一步一步来，是一个过程。","这个","按按钮"],
-    ["____","一步接着一步",20,"I pressed this, and I pressed that, and then it happened magically","下一句里女儿说，她按了这个，又按了那个，然后结果就神奇地出来了。有先有后，这就是一个过程。","","我按了这个，又按了那个，然后它就神奇地出来了"] ],
+    ["____","一步接着一步",20,"I pressed this, and I pressed that, and then it happened magically","下一句里女儿说，她按了这个，又按了那个，然后它就神奇地发生了。有先有后，这就是一个过程。","","我按了这个，又按了那个，然后它就神奇地发生了"] ],
   l: "按这个、按那个，一步接着一步，所以选 process（过程）。",
   r: "process 是可数名词，放在 that 后面，用单数。in that process 是“在这个过程中”。",
   w: {
@@ -708,7 +708,7 @@
   e: "容易只变一步，填成 discovery。前面有 Plenty of（大量的），后面有 have，要用复数。" },
 "69": {
   ask: "这一空没有给词，要自己想。先看句子最后的 or not，再想哪个词能和它一起用。",
-  z: "否",
+  z: "是否",
   m: [
     ["____","固定搭配",9,"or not","句子最后有 or not。whether … or not 是固定的说法，意思是“是否”。","",""],
     ["____","想知道的内容",9,"wonder","wonder 是“想知道”，后面接想知道的事：这项新技术能不能帮助学生。这里缺的就是“是否”这个意思。","","想知道"] ],
@@ -718,7 +718,7 @@
   e: "容易填 that。that 没有“是否”的意思，和句末的 or not 也不能一起用。" },
 "70": {
   ask: "括号里给的是动词 join（加入）。要做的事：找句子里表示时间的词，决定用什么时态。",
-  z: "进入了",
+  z: "加入了",
   m: [
     ["____","说明时间",12,"In the past few months","In the past few months 是“在过去的几个月里”，从过去一直到现在。看到它，一般就用现在完成时：have / has + 过去分词。","","在过去的几个月里"],
     ["____","主语是复数",12,"over 200 companies","主语是 over 200 companies（200 多家公司），是复数，所以用 have，不用 has。","","200多家公司"] ],
@@ -801,13 +801,13 @@ zw: {
   "sec-reading-b|10|strainer": "滤茶网",
   "sec-reading-b|11|pour": "倒入",
   "sec-reading-b|12|simply": "只要",
-  "sec-reading-b|13|mess": "残渣",
+  "sec-reading-b|13|mess": "脏乱",
   "sec-reading-b|15|make a choice": "做出了一个好的选择",
   "sec-reading-b|17|easily": "很方便地",
-  "sec-reading-b|19|popular": "风靡",
+  "sec-reading-b|19|popular": "流行",
   "sec-reading-b|23|open-minded": "开放的心态",
   "sec-reading-b|23|notice": "留意",
-  "sec-reading-b|23|surprise": "意外",
+  "sec-reading-b|23|surprise": "意想不到的小事",
   "sec-reading-c|3|speed up": "过得越来越快",
   "sec-reading-c|3|age": "年龄的增长",
   "sec-reading-c|9|focus on": "着眼于",
@@ -835,7 +835,7 @@ zw: {
   "sec-gap75|12|weak": "微弱",
   "sec-gap75|12|over and over again": "一遍又一遍地",
   "sec-gap75|15|as well": "也",
-  "sec-gap75|17|routine": "路线",
+  "sec-gap75|17|routine": "惯常的做法",
   "sec-dialogue|2|work on": "做",
   "sec-dialogue|5|why not do sth.": "为什么不",
   "sec-dialogue|8|used to do": "以前",
@@ -847,19 +847,19 @@ zw: {
   "sec-cloze|10|all over": "满",
   "sec-cloze|12|shout": "大喊",
   "sec-cloze|12|mix": "混在一起",
-  "sec-cloze|14|perfectly": "上好",
+  "sec-cloze|14|perfectly": "好端端",
   "sec-cloze|17|see sb. doing sth.": "看到",
   "sec-cloze|19|press": "按#1",
   "sec-cloze|19|end up doing sth.": "最后",
-  "sec-cloze|20|happen": "出来了",
+  "sec-cloze|20|happen": "发生了",
   "sec-cloze|21|unexpected": "出人意料",
   "sec-cloze|24|painting": "画",
   "sec-fill|2|inside": "里",
   "sec-fill|4|be able to do": "能够",
   "sec-fill|4|thought": "意念",
   "sec-fill|6|It is + adj. + of sb. to do sth.": "是非常勇敢的",
-  "sec-fill|9|whether ... or not": "否",
-  "sec-fill|12|join": "进入了",
+  "sec-fill|9|whether ... or not": "是否",
+  "sec-fill|12|join": "加入了",
   "sec-fill|16|get better": "好起来",
   "sec-fill|17|wonderful": "太棒了",
   "sec-fill|21|make a difference to": "产生重大影响",

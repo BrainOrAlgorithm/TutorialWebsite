@@ -42,9 +42,9 @@
   k: "细节理解：找不可以做的事",
   e: "容易漏看题目里的 NOT（不），看到 A、B、D 和原文一致就选了，其实要选和原文不一致的那一项。" },
 "24": {
-  ask: "问的是：关于拍照有什么规定。直接看“拍照须知”这一部分，把三句话和四个选项一个一个对照。",
+  ask: "问的是：关于拍照有什么规定。直接看小标题是“拍照”的这一部分，把三句话和四个选项一个一个对照。",
   m: [
-    ["题目|photography","就看这一部分",18,"Photography","题目问的是 photography（拍照）。原文有一个小标题就是 Photography（拍照须知），答案在它下面。","拍照","拍照须知"],
+    ["题目|photography","就看这一部分",18,"Photography","题目问的是 photography（拍照）。原文有一个小标题就是 Photography（拍照），答案在它下面。","拍照","拍照"],
     ["B|Avoid using a flash","意思相同",20,"flashes are not allowed","flash 是“闪光灯”，Avoid 是“避免”。原文说闪光灯不允许使用，也就是要避免使用闪光灯。","避免使用闪光灯","闪光灯都不允许使用"] ],
   l: "原文说闪光灯不允许使用，和“避免使用闪光灯”是一个意思，所以选 B。",
   w: {
@@ -60,7 +60,7 @@
     ["A|travel guide","写给参观的人",4,"To ensure a smooth visit","这一句说，为了确保参观顺利，下面写出一些重要的信息。帮助人们顺利参观，正是旅游指南要做的事。","旅游指南","为了确保您参观顺利"],
     ["4|some important details","第一样信息",5,"Tickets","some important details 是“一些重要的细节信息”。第一样是 Tickets（门票），告诉大家票价是多少。","一些重要的细节信息","门票"],
     ["4|some important details","第二样信息",13,"Opening Hours","第二样是 Opening Hours（开放时间），告诉大家什么时候可以去。","一些重要的细节信息","开放时间"],
-    ["4|some important details","第三样信息",18,"Photography","第三样是 Photography（拍照须知），告诉大家怎样拍照。这三样都是去参观的人想知道的。","一些重要的细节信息","拍照须知"] ],
+    ["4|some important details","第三样信息",18,"Photography","第三样是 Photography（拍照），告诉大家怎样拍照。这三样都是去参观的人想知道的。","一些重要的细节信息","拍照"] ],
   l: "全文介绍一个参观的地方，还写了票价、开放时间和拍照规定。这些像是旅游指南里的内容，所以选 A。",
   w: {
     A: "介绍参观的地方、票价和开放时间，正是旅游指南会写的内容。",
@@ -117,19 +117,19 @@
     ["题目|handed in her story","说的是同一件事",15,"sent it to the competition","hand in 是“交上”。这一句说她把故事寄去参加比赛，也就是把故事交上去了。it（它）指的是上一句里的 her story（她的故事）。","交上她的故事","把故事寄去参加了比赛"],
     ["D|moved","说的是同一件事",16,"warmth and hope","move 在这里是“打动”。她的故事给读者带来了 warmth and hope（温暖和希望），说明读者被打动了。","打动了","温暖和希望"],
     ["16|them","指的是",16,"many readers","这一句里的 them（他们），指的是前面的 many readers（许多读者）。D 选项说的也是许多读者。","他们","许多读者"] ],
-  l: "她没有获奖，但是故事给许多读者带来了温暖和希望，也就是打动了他们，所以选 D。",
+  l: "她没有获胜，但是故事给许多读者带来了温暖和希望，也就是打动了他们，所以选 D。",
   w: {
     A: "第 4 段说 she kept on writing（她坚持写作），和放弃正好相反。",
-    B: "原文说 she didn't win（她没有获奖），正好相反。",
+    B: "原文说 she didn't win（她没有获胜），正好相反。",
     C: "原文没有说她成了著名作家，只说她坚持写作，勇敢地分享自己的故事。",
     D: "和原文的 her story brought them warmth and hope（她的故事给他们带来了温暖和希望）意思一样。" },
   k: "细节理解：交上故事以后的事",
-  e: "容易错选 B，以为参加比赛就会得奖，却漏看了 Although she didn't win（虽然她没有获奖）。" },
+  e: "容易错选 B，以为参加比赛就会得奖，却漏看了 Although she didn't win（虽然她没有获胜）。" },
 "30": {
   ask: "问的是：哪一个最适合当标题。标题要说出整个故事最后想告诉我们的道理，所以重点看最后一段。",
   m: [
     ["D|Success","就是这个词",17,"true success","最后一段说，Emma 明白了什么是 true success（真正的成功）。D 选项说的也是成功。","成功","真正的成功"],
-    ["17|isn't about winning","她的经历就是这样",16,"didn't win","最后一段说，真正的成功不在于获胜（winning）。Emma 自己就没有获奖（didn't win），但是她的故事给许多读者带来了温暖和希望。","不在于获胜","没有获奖"],
+    ["17|isn't about winning","她的经历就是这样",16,"didn't win","最后一段说，真正的成功不在于获胜（winning）。Emma 自己就没有获胜（didn't win），但是她的故事给许多读者带来了温暖和希望。","不在于获胜","没有获胜"],
     ["D|True Meaning","具体就是",17,"showing what you love and warming others with your heart","Meaning 是“含义”。成功的含义写在这一句的后半句：展现你热爱的东西，用真心去温暖别人。","真正含义","展现你所热爱的东西，并用真心去温暖他人"] ],
   l: "整个故事最后说的道理，就是什么才是真正的成功，所以选 D：成功的真正含义。",
   w: {
@@ -243,15 +243,15 @@
 "38": {
   ask: "问的是：从第 3 段能知道什么。这一段的结论在 This suggests（这表明）后面，重点看那一句。",
   m: [
-    ["C|Short trips","意思相同",15,"several small trips","small trips 就是“短途旅行”，和 C 选项的 Short trips 一样。原文说的是一年当中安排几次。","短途旅行","几次短途旅行"],
-    ["15|get most","和长途旅行比较",15,"rather than one long tour","rather than 是“而不是”。作者说，安排几次短途旅行，而不是一次长途旅行，你可能会收获最多。","收获最多","而不是只来一次长途旅行"],
-    ["C|more joy","意思相近",16,"experience the pleasure more often","pleasure 和 joy 都是“快乐”。这一句的 That way（那样的话），指的是上一句说的安排几次短途旅行。体验到快乐的次数多了，快乐也就更多。","更多快乐","更频繁地体验到快乐"] ],
-  l: "几次短途旅行能让人更常体验到快乐，所以选 C。",
+    ["C|Short trips","意思相同",15,"several small trips","small trips 就是“短期旅行”，和 C 选项的 Short trips 一样。原文说的是一年当中安排几次。","短期旅行","几次短期旅行"],
+    ["15|get most","和长时间旅行比较",15,"rather than one long tour","rather than 是“而不是”。作者说，安排几次短期旅行，而不是一次长时间的旅行，你可能会收获最多。","收获最多","而不是只来一次长时间的旅行"],
+    ["C|more joy","意思相近",16,"experience the pleasure more often","pleasure 和 joy 都是“快乐”。这一句的 That way（那样的话），指的是上一句说的安排几次短期旅行。体验到快乐的次数多了，快乐也就更多。","更多快乐","更频繁地体验到快乐"] ],
+  l: "几次短期旅行能让人更常体验到快乐，所以选 C。",
   w: {
     A: "原文说不到一周（within a week），就很难再感受到假期对心情的影响，说明感受不会持续很久。",
     B: "原文说人们回家后不到一周就 got used to normal life（习惯了日常生活），说明不难。",
-    C: "和原文的 several small trips（几次短途旅行）、experience the pleasure more often（更频繁地体验到快乐）一致。",
-    D: "原文没有说长途旅行让人疲惫，只说几次短途旅行可能会让人收获最多。" },
+    C: "和原文的 several small trips（几次短期旅行）、experience the pleasure more often（更频繁地体验到快乐）一致。",
+    D: "原文没有说长途旅行让人疲惫，只说几次短期旅行可能会让人收获最多。" },
   k: "推断：看 This suggests 后面",
   e: "容易错选 A，因为这一段说很多人能从假期回忆中获益。但后面的 But（但）说，不到一周就很难感受到了。" },
 "39": {
@@ -362,7 +362,7 @@
   z: "在这里购物是许多俄罗斯人的首选",
   m: [
     ["C|here","指的是",20,"Heihe","C 选项里的 here（这里），指的是上一句开头的 Heihe（黑河）。","这里","黑河"],
-    ["____","后面说的就是它",22,"That","下一句开头的 That（这），指的是本句说的事。这件事意味着，许多俄罗斯人会坐早班渡轮去逛市场。所以本句说的也应该是买东西。","","这"],
+    ["____","后面说的就是它",22,"That","下一句开头的 That（这），指的是本句说的事。这件事意味着，许多俄罗斯人会坐第一班渡轮去逛市场。所以本句说的也应该是买东西。","","这"],
     ["C|Shopping","说的是同一件事",23,"do some shopping","这一段最后一句说 do some shopping（购物）。C 选项的 Shopping 也是“购物”。","购物","购物"],
     ["C|first choice","原因就是",23,"the nearest and most convenient","first choice 是“首选”，就是最先想去的地方。最后一句说了原因：对俄罗斯人来说，那个市场最近、最方便。","首选","最近、最方便的"] ],
   l: "后面说的是俄罗斯人来逛市场、买东西，所以填 C：在这里购物是许多俄罗斯人的首选。",
@@ -378,16 +378,16 @@
   e: "容易错选 G，因为前面一直在说教育，但最后一段说的已经是购物了。" },
 "46": {
   ask: "这一空是 Jane 问的问题，Paul 在下一句回答她。看 Paul 回答了什么，就知道 Jane 问了什么。",
-  z: "最精彩的部分是什么",
+  z: "最棒的部分是什么",
   m: [
-    ["C|the best part","从这些里面挑",3,"so many interesting traditional Chinese activities","上一句 Paul 说，他参加了好多有趣的中国传统活动。活动很多，Jane 就想知道哪一部分最精彩。","最精彩的部分","好多有趣的中国传统活动"],
-    ["____","后面的回答",5,"I learned Chinese calligraphy","下一句 Paul 回答说，他学了中国书法。他从很多活动里挑出一样来讲，这就是他觉得最精彩的部分。","","我学了中国书法"],
+    ["C|the best part","从这些里面挑",3,"so many interesting traditional Chinese activities","上一句 Paul 说，他参加了好多有趣的中国传统活动。活动很多，Jane 就想知道哪一部分最棒。","最棒的部分","好多有趣的中国传统活动"],
+    ["____","后面的回答",5,"I learned Chinese calligraphy","下一句 Paul 回答说，他学了中国书法。他从很多活动里挑出一样来讲，这就是他觉得最棒的部分。","","我学了中国书法"],
     ["____","已经回来了",2,"Welcome back","Jane 开头就说 Welcome back（欢迎回来）。Paul 已经回来了，不用再问他在哪里、什么时候回来。","","欢迎回来"] ],
   l: "Paul 说参加了很多活动，Jane 接着问哪部分最好，Paul 就讲了书法，所以选 C。",
   w: {
     A: "问“你现在在哪里”，可 Jane 已经说了 Welcome back（欢迎回来），不用再问。",
     B: "问“一切进展得怎么样”，是见面时的问候。Paul 不会用“我学了书法”来回答。",
-    C: "问“最精彩的部分是什么”，Paul 就从很多活动里挑出书法来讲，问和答对得上。",
+    C: "问“最棒的部分是什么”，Paul 就从很多活动里挑出书法来讲，问和答对得上。",
     D: "问“你什么时候回来”，可 Paul 已经回来了，不用再问。" },
   k: "补全对话：看回答，找问句",
   e: "容易错选 B，因为它是常用的问候，但前面 Jane 已经问过 Paul 在中国待得怎么样了。" },
@@ -410,7 +410,7 @@
   ask: "这一空是 Jane 问的问题，Paul 在下一句回答她。看 Paul 的回答，想一想 Jane 问的是什么。",
   z: "学这些难吗",
   m: [
-    ["____","后面的回答",7,"Yes, but it was worth the trouble","下一句 Paul 回答 Yes（是的），还说这番辛苦是值得的。it（它）指的是学书法和剪纸这件事。trouble 是“辛苦、麻烦”，说明 Jane 问的是难不难。","","是挺难的，不过这番辛苦是值得的"],
+    ["____","后面的回答",7,"Yes, but it was worth the trouble","下一句 Paul 回答 Yes（是的），还说这番辛苦是值得的。it（它）指的是学书法和剪纸这件事。trouble 是“辛苦、麻烦”，说明 Jane 问的是难不难。","","是的，不过这番辛苦是值得的"],
     ["D|difficult","说的是同一件事",7,"require much patience and practice","Paul 又说，书法和剪纸都需要很大的耐心和大量的练习。这正是在说它们难学。","难","需要很大的耐心和大量的练习"],
     ["D|them","指的是",7,"calligraphy and paper cutting","D 选项里的 them（这些），指的是 Paul 刚讲过的两样：书法和剪纸。他的回答说的也是这两样。","这些","书法和剪纸"] ],
   l: "Paul 说辛苦是值得的，还说需要耐心和练习，说明 Jane 问的是难不难，所以选 D。",
@@ -497,12 +497,12 @@
 "54": {
   z: "广博",
   m: [
-    ["____","带来的结果",7,"expert","本句后半句说，这让他称得上是个 expert（专家）。能当专家，说明他知道得很多。","","专家"],
+    ["____","带来的结果",7,"expert","本句后半句说，这让他多少算得上是个 expert（专家）。能当专家，说明他知道得很多。","","专家"],
     ["____","是这样学来的",8,"learning everything he can about bicycles","下一句说，他花了很多时间去学习一切关于自行车的知识。学得多，知识面就广。","","学习自己所能学到的一切关于自行车的知识"] ],
-  l: "他称得上是专家，又学了很多，说明知识很广博，所以选 wide（广博的）。",
+  l: "他多少算得上是专家，又学了很多，说明知识很广博，所以选 wide（广博的）。",
   r: "wide 是形容词，放在 is 后面作表语，说明主语 His knowledge（他的知识）怎么样。wide 本来是“宽的”，说知识时是“广博的”。",
   w: {
-    A: ["adj.","a wide river 宽阔的河；wide knowledge 广博的知识","Reading every day gives you wide knowledge of the world.","每天读书能让你对世界有{广博}的了解。","知识广博，才称得上是专家，和后半句对得上。"],
+    A: ["adj.","a wide river 宽阔的河；wide knowledge 广博的知识","Reading every day gives you wide knowledge of the world.","每天读书能让你对世界有{广博}的了解。","知识广博，才算得上是专家，和后半句对得上。"],
     B: ["adj.","basic skills 基本技能","This book teaches you some basic skills for fixing bikes.","这本书教你一些修自行车的{基本}技能。","只有基础的知识，称不上是专家。"],
     C: ["adj.","a simple question 简单的问题","He told us a simple way to clean a bike.","他告诉了我们一个清洗自行车的{简单}方法。","知识很简单，称不上是专家。"],
     D: ["adj.","be poor at sth. 不擅长某事","My memory is poor, so I write everything down.","我的记性很{差}，所以什么都写下来。","知识很差，更称不上是专家，和后半句相反。"] },
@@ -512,7 +512,7 @@
   z: "设法",
   m: [
     ["____","前面有难处",9,"has a good job","他有一份工作，空闲时间就会少一些。but（但）和 still（仍然）说明，就算这样，他还是挤出了时间。","","有一份不错的工作"],
-    ["____","真的做到了",10,"you can find him at his small workshop","下一句说，周末你会在他的小作坊里找到他。这说明他真的留出了时间，不只是想一想。","","你会在他的小作坊里找到他"] ],
+    ["____","真的做到了",10,"you can find him at his small workshop","下一句说，周末你可以在他的小作坊里找到他。这说明他真的留出了时间，不只是想一想。","","你可以在他的小作坊里找到他"] ],
   l: "有工作还能挤出时间，说明他想办法做到了，所以选 manages（设法做到）。",
   r: "manages 是谓语动词，主语是 he。讲的是他现在常做的事，用一般现在时；he 是单数，manage 后面加 s。manage to do sth. 是“设法做到某事”。",
   w: {
@@ -554,7 +554,7 @@
   z: "带来的",
   m: [
     ["joy","是从这里来的",12,"working on their bicycles","work on 在这里是“修理”。快乐是从修自行车这件事里来的，“从……来”就用 from。","快乐","修理他们的自行车"],
-    ["Instead","他不要的是",11,"payment","上一句说他不收 payment（报酬）。Instead 是“相反”，本句说修车带来的快乐就足够了。","相反","报酬"] ],
+    ["Instead","他不要的是",11,"payment","上一句说他不收 payment（报酬）。Instead 是“相反”，本句说修车带来的快乐就已经绰绰有余了。","相反","报酬"] ],
   l: "快乐来自修自行车这件事，表示“来自”，所以选 from。",
   r: "from 是介词，后面接 working on their bicycles，说明快乐是从哪里来的。介词后面的动词要加 ing，所以是 working。",
   w: {
@@ -767,6 +767,7 @@
   e: "容易照抄 continue，因为上一句用的是一般现在时，却漏看了本句开头的 In the future（将来）。" },
 zw: {
   "sec-read-a|2|planet": "星球",
+  "sec-read-a|2|beyond": "之外",
   "sec-read-a|5|ticket": "门票",
   "sec-read-a|8|be divided into": "分为",
   "sec-read-a|8|type": "种",
@@ -788,7 +789,7 @@ zw: {
   "sec-read-b|14|lost in thought": "陷入了沉思",
   "sec-read-b|14|travel across": "远渡",
   "sec-read-b|15|send": "寄去",
-  "sec-read-b|16|win": "获奖",
+  "sec-read-b|16|win": "获胜",
   "sec-read-b|18|from then on": "从那以后",
   "sec-read-b|18|keep on doing sth": "坚持",
   "sec-read-c|3|spend (time) doing sth": "",
@@ -847,7 +848,7 @@ zw: {
   "sec-cloze|4|half one's age": "年龄只有他一半",
   "sec-cloze|5|across": "全",
   "sec-cloze|6|take pride in": "为荣",
-  "sec-cloze|7|kind of": "称得上",
+  "sec-cloze|7|kind of": "多少算得上",
   "sec-cloze|8|spend time doing sth": "花了",
   "sec-cloze|9|manage to do sth": "设法",
   "sec-cloze|10|the elderly": "老人",
@@ -859,7 +860,7 @@ zw: {
   "sec-cloze|19|find out": "了解",
   "sec-cloze|20|think about": "想",
   "sec-cloze|21|wonder": "想过",
-  "sec-cloze|22|be certain about": "可以确定",
+  "sec-cloze|22|be certain about": "确定",
   "sec-cloze|22|hope to do sth": "希望",
   "sec-grammar-fill|1|poet": "诗",
   "sec-grammar-fill|1|immortal": "仙",
@@ -883,7 +884,7 @@ zw: {
   "sec-writing|2|outing": "游",
   "sec-writing|4|give sb. a chance to do": "让我们有机会",
   "sec-writing|4|bring sb. closer": "拉近我们彼此的距离",
-  "sec-writing|5|plan": "安排",
+  "sec-writing|5|plan": "方案",
   "sec-writing|7|two-hour": "两个小时",
   "sec-writing|8|bring": "带" }
 };

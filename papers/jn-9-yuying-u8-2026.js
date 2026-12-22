@@ -414,7 +414,7 @@ window.JINAN_PAPERS.push({
           "words": [
             {
               "w": "each",
-              "pos": "pron.",
+              "pos": "adj.",
               "zh": "每个"
             }
           ],
@@ -1368,7 +1368,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 文体判断（冒险小说）",
-          "analysis": "**① 读题**：文体判断题。问 To the Centre of the Earth 最可能是什么类型的作品 → 看开头的介绍段和选文本身的写法（有没有人物、情节、对话、章节）。\n**② 定位**：第 1 段：“To the Centre of the Earth is about the many dangers and strange creatures. Professor Otto Lidenbrock, his nephew Axel and their guide Hans meet on their way to the centre of the Earth. Axel is the one who tells the story. In Chapter 14, they find the entrance to the Earth's centre.”\n**③ 推理**：线索 1：内容是三个人前往地心途中遇到的 many dangers and strange creatures（许多危险和奇异的生物）→ 冒险经历；线索 2：Axel is the one who tells the story（由 Axel 讲故事）→ 有人物、有情节的故事；线索 3：In Chapter 14（第 14 章）→ 分章节的长篇作品；再加上选文中大量的人物对话和心理描写。综合起来 → 冒险小说 = B adventure novel。\n**④ 排除**：A 项 science article（科学文章）——讲科学事实，不会有虚构人物、对话和章节；C 项 travel diary（旅行日记）——日记按日期记录真实经历，不分 Chapter，而这里是 Axel 讲的“故事”；D 项 history textbook（历史课本）——内容与历史无关。\n**结论**：这是一部分章节、讲述冒险故事的小说。官方答案：B。",
+          "analysis": "**① 读题**：文体判断题。问 To the Centre of the Earth 最可能是什么类型的作品 → 看开头的介绍段和选文本身的写法（有没有人物、情节、对话、章节）。\n**② 定位**：第 1 段：“To the Centre of the Earth is about the many dangers and strange creatures. Professor Otto Lidenbrock, his nephew Axel and their guide Hans meet on their way to the centre of the Earth. Axel is the one who tells the story. In Chapter 14, they find the entrance to the Earth's centre.”\n**③ 推理**：线索 1：内容是三个人前往地心途中遇到的 many dangers and strange creatures（许多危险，以及许多奇异的生物）→ 冒险经历；线索 2：Axel is the one who tells the story（由 Axel 讲故事）→ 有人物、有情节的故事；线索 3：In Chapter 14（第 14 章）→ 分章节的长篇作品；再加上选文中大量的人物对话和心理描写。综合起来 → 冒险小说 = B adventure novel。\n**④ 排除**：A 项 science article（科学文章）——讲科学事实，不会有虚构人物、对话和章节；C 项 travel diary（旅行日记）——日记按日期记录真实经历，不分 Chapter，而这里是 Axel 讲的“故事”；D 项 history textbook（历史课本）——内容与历史无关。\n**结论**：这是一部分章节、讲述冒险故事的小说。官方答案：B。",
           "handout": {
             "core": "dangers and strange creatures + tells the story + Chapter 14 + 人物对话 → adventure novel。",
             "trap": "不要因为出现火山、地心等字眼就选 science article，科学文章没有虚构人物和对话。",
@@ -1410,7 +1410,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（be about to do sth. when ...）",
-          "analysis": "**① 读题**：细节理解（原因）题。关键词 Hans、take hold of（抓住）、at the beginning of the extract（选文开头）→ 到故事开头（第 2 段）找 Hans 出手的情节。\n**② 定位**：第 2 段：“I leaned over the edge of the big hole and looked down. I felt dizzy and my legs shook. ... I was about to fall in when I felt a firm hand holding me back. It was our guide Hans.”（我探身到大洞边往下看……头晕腿抖……我正要掉进去，这时感到一只有力的手把我拉了回来。那是向导 Hans。）\n**③ 推理**：be about to do sth. when ... 意为“正要做某事，这时……”，表示动作马上就要发生。原文 was about to fall in（正要掉进去）= 选项 A almost fell into the hole（差点掉进洞里）；holding me back（把我拉回来）= 题干 take hold of Axel's arm。所以 Hans 拉住他，是因为他差点掉进洞里。\n**④ 排除**：B 项“Axel 想探索火山”——Axel 当时头晕腿抖、不知所措，并不是想去探索；C 项“教授让 Hans 拦住 Axel”——文中没有教授下令的情节，无中生有；D 项“Hans 以为 Axel 看到了奇怪的生物”——creatures 只出现在第 1 段对全书的介绍里，与这个情节无关，张冠李戴。\n**结论**：Axel 差点掉进洞里，Hans 及时拉住了他。官方答案：A。",
+          "analysis": "**① 读题**：细节理解（原因）题。关键词 Hans、take hold of（抓住）、at the beginning of the extract（选文开头）→ 到故事开头（第 2 段）找 Hans 出手的情节。\n**② 定位**：第 2 段：“I leaned over the edge of the big hole and looked down. I felt dizzy and my legs shook. ... I was about to fall in when I felt a firm hand holding me back. It was our guide Hans.”（我从大洞的边缘探出身子，往下看……头晕腿抖……我正要掉进去，这时感到一只有力的手拉住了我。那是向导 Hans。）\n**③ 推理**：be about to do sth. when ... 意为“正要做某事，这时……”，表示动作马上就要发生。原文 was about to fall in（正要掉进去）= 选项 A almost fell into the hole（差点掉进洞里）；holding me back（拉住我）= 题干 take hold of Axel's arm。所以 Hans 拉住他，是因为他差点掉进洞里。\n**④ 排除**：B 项“Axel 想探索火山”——Axel 当时头晕腿抖、不知所措，并不是想去探索；C 项“教授让 Hans 拦住 Axel”——文中没有教授下令的情节，无中生有；D 项“Hans 以为 Axel 看到了奇怪的生物”——creatures 只出现在第 1 段对全书的介绍里，与这个情节无关，张冠李戴。\n**结论**：Axel 差点掉进洞里，Hans 及时拉住了他。官方答案：A。",
           "handout": {
             "core": "was about to fall in（正要掉进去）= almost fell into the hole。",
             "trap": "D 项把第 1 段介绍全书的 strange creatures 挪到了这个情节里。",
@@ -1494,7 +1494,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 人物性格（评价词 + 行为印证）",
-          "analysis": "**① 读题**：人物行为方式题。问哪一项最能体现 Lidenbrock 教授处理问题的方式 → 找作者对教授的直接评价，再用他的具体做法来印证。\n**② 定位**：以“'Like this!'”开头的一段：“I was used to my uncle's impatience. He liked to do things quickly. He put all the non-fragile things into a bag and simply threw it down the hole.”（我习惯了叔叔的急性子。他喜欢雷厉风行地做事。他……干脆把袋子扔进了洞里。）以及：“'Now then,' he cried, 'it's our turn!'”（“好了，该我们了！”）\n**③ 推理**：直接评价：impatience（急躁）+ liked to do things quickly（喜欢快速做事）；具体行动：东西怎么运下去？他不多讨论，装袋后 simply threw（干脆扔下去）；袋子刚下去，他马上喊“it's our turn!”（该我们了）。评价 + 行动 → 他做决定快、说做就做 = 选项 C He made quick decisions and acted at once。\n**④ 排除**：A 项“花几个小时仔细研究地图”——文中没有地图，而且与 do things quickly 相反；B 项“仔细检查每一个小细节”——与 impatience、simply threw it down 相反；D 项“几乎所有事都让 Hans 决定”——拿绳子、装背包、扔袋子都是教授自己决定、自己动手的，与原文不符。\n**结论**：教授处理问题当机立断、雷厉风行。官方答案：C。",
+          "analysis": "**① 读题**：人物行为方式题。问哪一项最能体现 Lidenbrock 教授处理问题的方式 → 找作者对教授的直接评价，再用他的具体做法来印证。\n**② 定位**：以“'Like this!'”开头的一段：“I was used to my uncle's impatience. He liked to do things quickly. He put all the non-fragile things into a bag and simply threw it down the hole.”（我习惯了叔叔的急性子。他喜欢快速地做事。他……干脆把袋子扔进了洞里。）以及：“'Now then,' he cried, 'it's our turn!'”（“好了，该我们了！”）\n**③ 推理**：直接评价：impatience（急躁）+ liked to do things quickly（喜欢快速做事）；具体行动：东西怎么运下去？他不多讨论，装袋后 simply threw（干脆扔下去）；袋子刚下去，他马上喊“it's our turn!”（该我们了）。评价 + 行动 → 他做决定快、说做就做 = 选项 C He made quick decisions and acted at once。\n**④ 排除**：A 项“花几个小时仔细研究地图”——文中没有地图，而且与 do things quickly 相反；B 项“仔细检查每一个小细节”——与 impatience、simply threw it down 相反；D 项“几乎所有事都让 Hans 决定”——拿绳子、装背包、扔袋子都是教授自己决定、自己动手的，与原文不符。\n**结论**：教授处理问题当机立断、动作很快。官方答案：C。",
           "handout": {
             "core": "性格题“评价词 + 行为”双重印证：impatience / do things quickly + simply threw it down + it's our turn!",
             "trap": "A、B 描写的是谨慎细致的人，与教授急性子的特点正好相反。",
@@ -1538,7 +1538,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "推理判断 · 人物言行匹配（台词气泡）",
-          "analysis": "**① 读题**：人物言行匹配题。把图中三个对话气泡 i、ii、iii 分别配给最合适的人物：先判断每句话的语气，再对照三个人物在选文中的表现。\n**② 定位**：三个气泡：i.“Come on, everyone! Time to go into the big hole!”（大家快点！该进大洞了！）ii.“Are you sure it's safe?”（你确定这安全吗？）iii.“Be careful! Don't stand too close to the edge!”（小心！别站得离边缘太近！）原文人物表现：教授——my uncle's impatience、He liked to do things quickly、'it's our turn!'；Axel——I felt dizzy and my legs shook、I thought to myself nervously；Hans——在 Axel 快掉下去时 a firm hand holding me back。\n**③ 推理**：i 催促大家马上进洞，与教授的急性子和“it's our turn!”一致 → Professor Lidenbrock；ii 怀疑是否安全，与 Axel 头晕腿抖、紧张地想“要是我们是山羊也许还能活下来”一致 → Axel；iii 提醒别靠近洞口边缘，与 Hans 在洞口边拉住 Axel 的情节一致 → Hans。顺序为 Professor Lidenbrock; Axel; Hans = 选项 B。\n**④ 排除**：A 项把 i 配给 Axel——胆小紧张的 Axel 不会催大家进洞；C 项把 i 配给 Hans、iii 配给教授——教授只想快点下去，提醒“小心”不符合他的性格；D 项把 ii 配给 Hans、iii 配给 Axel——Hans 沉着可靠，而 Axel 自己就差点掉下去，他不是提醒别人的人。\n**结论**：i 教授、ii Axel、iii Hans。官方答案：B。",
+          "analysis": "**① 读题**：人物言行匹配题。把图中三个对话气泡 i、ii、iii 分别配给最合适的人物：先判断每句话的语气，再对照三个人物在选文中的表现。\n**② 定位**：三个气泡：i.“Come on, everyone! Time to go into the big hole!”（大家快点！该进大洞了！）ii.“Are you sure it's safe?”（你确定这安全吗？）iii.“Be careful! Don't stand too close to the edge!”（小心！别站得离边缘太近！）原文人物表现：教授——my uncle's impatience、He liked to do things quickly、'it's our turn!'；Axel——I felt dizzy and my legs shook、I thought to myself nervously；Hans——在 Axel 快掉下去时 a firm hand holding me back。\n**③ 推理**：i 催促大家马上进洞，与教授的急性子和“it's our turn!”一致 → Professor Lidenbrock；ii 怀疑是否安全，与 Axel 头晕腿抖、紧张地想“要是我们是高山上的山羊，也许还能活下来”一致 → Axel；iii 提醒别靠近洞口边缘，与 Hans 在洞口边拉住 Axel 的情节一致 → Hans。顺序为 Professor Lidenbrock; Axel; Hans = 选项 B。\n**④ 排除**：A 项把 i 配给 Axel——胆小紧张的 Axel 不会催大家进洞；C 项把 i 配给 Hans、iii 配给教授——教授只想快点下去，提醒“小心”不符合他的性格；D 项把 ii 配给 Hans、iii 配给 Axel——Hans 沉着可靠，而 Axel 自己就差点掉下去，他不是提醒别人的人。\n**结论**：i 教授、ii Axel、iii Hans。官方答案：B。",
           "handout": {
             "core": "三人性格：教授急切（催大家进洞）、Axel 紧张（担心安全）、Hans 沉稳（提醒小心）。",
             "trap": "按 i → ii → iii 的顺序逐个核对选项，D 项只是把后两个人物调换了位置，最容易看错。",
@@ -1588,7 +1588,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "To the Centre of the Earth is about the many dangers and strange creatures.",
-          "zh": "《地心游记》讲述的是许多危险和奇异的生物。",
+          "zh": "《地心游记》讲述的是许多危险，以及许多奇异的生物。",
           "words": [
             {
               "w": "centre",
@@ -1700,7 +1700,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I leaned over the edge of the big hole and looked down.",
-          "zh": "我探身到大洞的边缘往下看。",
+          "zh": "我从大洞的边缘探出身子，往下看。",
           "words": [
             {
               "w": "lean over",
@@ -1768,7 +1768,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was about to fall in when I felt a firm hand holding me back.",
-          "zh": "我正要掉进去，这时我感到一只有力的手把我拉了回来。",
+          "zh": "我正要掉进去，这时我感到一只有力的手拉住了我。",
           "words": [
             {
               "w": "be about to do sth",
@@ -1941,7 +1941,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "I was used to my uncle's impatience.",
-          "zh": "我早已习惯了叔叔的急性子。",
+          "zh": "我习惯了叔叔的急性子。",
           "words": [
             {
               "w": "impatience",
@@ -1953,12 +1953,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "He liked to do things quickly.",
-          "zh": "他喜欢雷厉风行地做事。",
+          "zh": "他喜欢快速地做事。",
           "words": [
             {
               "w": "quickly",
               "pos": "adv.",
-              "zh": "迅速地；快地"
+              "zh": "迅速地；快速地"
             }
           ]
         },
@@ -2076,7 +2076,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "'We might stay alive if we were mountain goats...' I thought to myself nervously.",
-          "zh": "“要是我们是山羊，也许还能活下来……”我紧张地暗自想道。",
+          "zh": "“要是我们是高山上的山羊，也许还能活下来……”我紧张地暗自想道。",
           "words": [
             {
               "w": "stay alive",
@@ -2348,7 +2348,7 @@ window.JINAN_PAPERS.push({
           "challenge 挑战",
           "under control 处于控制之下",
           "fence 围栏",
-          "from time to time 时常",
+          "from time to time 不时",
           "attack 攻击",
           "make full use of 充分利用",
           "manage 管理"
@@ -2690,7 +2690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Though solar grazing might seem like an easy win, there can be challenges.",
-          "zh": "虽然光伏放牧看起来像是一件轻松就能成功的好事，但也可能面临一些挑战。",
+          "zh": "虽然光伏放牧可能看起来像是一件轻松就能成功的好事，但也可能面临一些挑战。",
           "words": [
             {
               "w": "though",
@@ -2758,7 +2758,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "from time to time",
               "pos": "phr.",
-              "zh": "时常；不时"
+              "zh": "不时；有时"
             }
           ],
           "grammar": [
@@ -2973,7 +2973,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Pickleball suits serious athletes and weekend players alike.",
-          "zh": "匹克球既适合专业运动员，也适合周末休闲玩家。"
+          "zh": "匹克球既适合认真投入的运动员，也适合周末休闲玩家。"
         },
         {
           "key": "D",
@@ -3003,7 +3003,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "score": 2,
           "knowledgePoint": "七选五 · 段中句（数据支撑 + Its growth 回指）",
-          "analysis": "**① 空格位置**：第 1 段第 2 句，位于段中。前一句说匹克球已风靡全球，后一句说它增长迅猛，空格要用事实或数据把两句连起来。\n**② 线索**：空前：“What began as a simple backyard game in 1965 has become a popular game all over the world.”（这项 1965 年起源于后院的简单游戏，已经成为风靡全世界的运动。）空后：“Its growth is so rapid that \"picklers\" are actively trying to get it included in the Olympic Games.”（它发展得如此迅猛，以至于球迷们正积极努力让它进入奥运会。）——前有 1965 年和 all over the world，后有 Its growth（它的增长），中间应是体现“全球增长”的事实。\n**③ 代入验证**：G 项“By 2025, pickleball was played by over 36 million people around the world.”（到 2025 年，全世界已有超过 3600 万人在打匹克球。）连读：1965 年的后院游戏 → 已风靡全世界 → 到 2025 年全球超过 3600 万人在玩 → 增长如此迅猛……。around the world 呼应 all over the world，3600 万这个数字正好被后句的 Its growth 概括，时间也从 1965 年顺接到 2025 年。\n**④ 排除**：D 项“所需工具很特别，但在体育用品店很容易买到”讲器材，与首段的发展历程无关，而且第 4 段说只要有网、球、拍，任何平整地面都能打，并没说工具“特别”；C 项讲适合哪些人，是第 3 段的话题。\n**结论**：第 41 空用数据说明匹克球在全球的普及。官方答案：G。",
+          "analysis": "**① 空格位置**：第 1 段第 2 句，位于段中。前一句说匹克球已在全世界流行，后一句说它增长迅猛，空格要用事实或数据把两句连起来。\n**② 线索**：空前：“What began as a simple backyard game in 1965 has become a popular game all over the world.”（这项运动在 1965 年刚开始时，是一种简单的后院游戏，如今已经成为全世界流行的运动。）空后：“Its growth is so rapid that \"picklers\" are actively trying to get it included in the Olympic Games.”（它发展得如此迅猛，以至于球迷们正积极努力让它进入奥运会。）——前有 1965 年和 all over the world，后有 Its growth（它的增长），中间应是体现“全球增长”的事实。\n**③ 代入验证**：G 项“By 2025, pickleball was played by over 36 million people around the world.”（到 2025 年，全世界已有超过 3600 万人在打匹克球。）连读：1965 年的后院游戏 → 已在全世界流行 → 到 2025 年全球超过 3600 万人在玩 → 增长如此迅猛……。around the world 呼应 all over the world，3600 万这个数字正好被后句的 Its growth 概括，时间也从 1965 年顺接到 2025 年。\n**④ 排除**：D 项“所需工具很特别，但在体育用品店很容易买到”讲器材，与首段的发展历程无关，而且第 4 段说只要有网、球、拍，任何平整地面都能打，并没说工具“特别”；C 项讲适合哪些人，是第 3 段的话题。\n**结论**：第 41 空用数据说明匹克球在全球的普及。官方答案：G。",
           "handout": {
             "core": "空前 all over the world + 空后 Its growth → 中间填全球玩家人数的数据句。",
             "trap": "D 项讲买器材，与首段“发展历程”的话题不符。",
@@ -3037,7 +3037,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 段中句（前后对应：两类人 ↔ 两种强度）",
-          "analysis": "**① 空格位置**：第 3 段第 2 句，位于段中。本段讲匹克球的吸引力：门槛低、强度可调、适合终身运动，空格要承接“不必很强壮”，并引出“强度可调”。\n**② 线索**：空前：“Part of the attraction is that you don't have to be super strong and athletic to pick it up.”（它的魅力之一在于，你不必非常强壮、擅长运动也能学会。）空后：“You can change the intensity—going all out or taking a slower pace.”（你可以调整强度——全力以赴或放慢节奏。）——空后两种打法 going all out / taking a slower pace 正好对应两类人。\n**③ 代入验证**：C 项“Pickleball suits serious athletes and weekend players alike.”（匹克球既适合专业运动员，也适合周末休闲玩家。）连读：不必很强壮也能学会 → 专业运动员和周末玩家都适合 → 强度可大可小。serious athletes ↔ going all out，weekend players ↔ taking a slower pace，一一对应。\n**④ 排除**：E 项讲有经验的球员用旋转球占优势，强调的是技术高低，与“人人都能玩、强度可调”的话题不符；F 项讲社交，是第 5 段的内容。\n**结论**：第 43 空说明匹克球适合不同水平的人。官方答案：C。",
+          "analysis": "**① 空格位置**：第 3 段第 2 句，位于段中。本段讲匹克球的吸引力：门槛低、强度可调、适合终身运动，空格要承接“不必很强壮”，并引出“强度可调”。\n**② 线索**：空前：“Part of the attraction is that you don't have to be super strong and athletic to pick it up.”（它的魅力之一在于，你不必非常强壮、擅长运动也能学会。）空后：“You can change the intensity—going all out or taking a slower pace.”（你可以调整强度——全力以赴或放慢节奏。）——空后两种打法 going all out / taking a slower pace 正好对应两类人。\n**③ 代入验证**：C 项“Pickleball suits serious athletes and weekend players alike.”（匹克球既适合认真投入的运动员，也适合周末休闲玩家。）连读：不必很强壮也能学会 → 认真投入的运动员和周末玩家都适合 → 强度可大可小。serious athletes ↔ going all out，weekend players ↔ taking a slower pace，一一对应。\n**④ 排除**：E 项讲有经验的球员用旋转球占优势，强调的是技术高低，与“人人都能玩、强度可调”的话题不符；F 项讲社交，是第 5 段的内容。\n**结论**：第 43 空说明匹克球适合不同水平的人。官方答案：C。",
           "handout": {
             "core": "serious athletes ↔ going all out；weekend players ↔ taking a slower pace。",
             "trap": "E 项也讲“球员”，但内容是技巧，与“人人适合”的话题不符。",
@@ -3143,7 +3143,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "What began as a simple backyard game in 1965 has become a popular game all over the world.",
-          "zh": "这项 1965 年起源于后院的简单游戏，如今已经成为风靡全世界的运动。",
+          "zh": "这项运动在 1965 年刚开始时，是一种简单的后院游戏，如今已经成为全世界流行的运动。",
           "words": [
             {
               "w": "begin as",
@@ -3165,7 +3165,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "现在完成时",
               "part": "has become",
-              "note": "has become 是现在完成时，表示从 1965 年起一路发展、到现在的结果：如今已经成为风靡全世界的运动。"
+              "note": "has become 是现在完成时，表示从 1965 年起一路发展、到现在的结果：如今已经成为全世界流行的运动。"
             }
           ]
         },
@@ -3412,7 +3412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[43|Pickleball suits serious athletes and weekend players alike.]]",
-          "zh": "匹克球既适合专业运动员，也适合周末休闲玩家。",
+          "zh": "匹克球既适合认真投入的运动员，也适合周末休闲玩家。",
           "words": [
             {
               "w": "suit",
@@ -3422,7 +3422,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "serious",
               "pos": "adj.",
-              "zh": "认真的；（运动员）专业的"
+              "zh": "认真的；认真投入的"
             },
             {
               "w": "athlete",
@@ -3568,7 +3568,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Any smooth surface will work as long as you have a net, a ball, and a paddle.",
-          "zh": "只要你有一张网、一个球和一副球拍，任何平整的地面都可以。",
+          "zh": "只要你有一张网、一个球和一个球拍，任何平整的地面都可以。",
           "words": [
             {
               "w": "smooth",
@@ -3675,7 +3675,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Joining local leagues (联赛) or relaxed matches creates opportunities to build friendships and find people who share your love for the sport.",
-          "zh": "参加当地的联赛或轻松的友谊赛，能创造机会建立友谊，找到和你一样热爱这项运动的人。",
+          "zh": "参加当地的联赛或轻松的比赛，能创造机会建立友谊，找到和你一样热爱这项运动的人。",
           "words": [
             {
               "w": "league",
@@ -3841,13 +3841,13 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "补全对话 · 现在完成时一般疑问句的答语",
-          "analysis": "**① 空格位置**：对话第 2 轮 B 的第一句，是对 A 的问题“Have you watched the sports meet at our school?”（你看我们学校的运动会了吗？）的直接回答。\n**② 线索**：问句用现在完成时 Have you watched ...?，简略答语的助动词要与之对应，用 have；空后 B 说“I watched it yesterday. It was very exciting!”（我昨天看的，非常精彩！），说明是肯定回答。\n**③ 代入验证**：D 项“Yes, I have.”（是的，我看了。）连读：“你看运动会了吗？”——“是的，我看了。我昨天看的，非常精彩！”助动词一致，肯定回答也与后文“昨天看了”吻合。\n**④ 排除**：A 项“Not yet, but I will.”（还没有，但我会看的）和 B 项“No, I didn't.”都是否定回答，与 I watched it yesterday 矛盾，B 项的助动词 did 也与问句的 have 不对应；C 项“Yes, I do.”虽是肯定，但助动词 do 与 Have you ...? 不对应。\n**结论**：Have you ...? 的肯定回答是 Yes, I have.。官方答案：D。",
+          "analysis": "**① 空格位置**：对话第 2 轮 B 的第一句，是对 A 的问题“Have you watched the sports meet at our school?”（你看我们学校的运动会了吗？）的直接回答。\n**② 线索**：问句用现在完成时 Have you watched ...?，简略答语的助动词要与之对应，用 have；空后 B 说“I watched it yesterday. It was very exciting!”（我昨天看的，非常激动人心！），说明是肯定回答。\n**③ 代入验证**：D 项“Yes, I have.”（是的，我看了。）连读：“你看运动会了吗？”——“是的，我看了。我昨天看的，非常激动人心！”助动词一致，肯定回答也与后文“昨天看了”吻合。\n**④ 排除**：A 项“Not yet, but I will.”（还没有，但我会看的）和 B 项“No, I didn't.”都是否定回答，与 I watched it yesterday 矛盾，B 项的助动词 did 也与问句的 have 不对应；C 项“Yes, I do.”虽是肯定，但助动词 do 与 Have you ...? 不对应。\n**结论**：Have you ...? 的肯定回答是 Yes, I have.。官方答案：D。",
           "handout": {
             "core": "Have you done ...? → Yes, I have. / No, I haven't.（答语助动词与问句一致）。",
             "trap": "C 项 Yes, I do. 意思是肯定，但助动词 do 与问句的 have 不对应。",
             "vocab": [
               "sports meet 运动会",
-              "exciting adj. 精彩的；令人兴奋的"
+              "exciting adj. 激动人心的；令人兴奋的"
             ]
           },
           "optionsZh": {
@@ -3881,7 +3881,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "补全对话 · 答句（下文细节 pass the baton）",
-          "analysis": "**① 空格位置**：对话第 4 轮，B 回答 A 的问题“Which event did you like best?”（你最喜欢哪个项目？），空格应说出一个比赛项目。\n**② 线索**：空后：“It was amazing to see the runners pass the baton so smoothly.”（看到运动员们那么流畅地传递接力棒，真是太精彩了。）——pass the baton（传递接力棒）是接力赛特有的动作。\n**③ 代入验证**：A 项“The relay race.”（接力赛。）连读：“你最喜欢哪个项目？”——“接力赛。看到运动员们那么流畅地交接棒，真是太精彩了。”项目与“交接棒”完全对应。\n**④ 排除**：B 项 The long jump（跳远）、C 项 The high jump（跳高）都不是赛跑项目，既没有 runners，也没有接力棒；D 项 The 100-metre race（百米赛跑）虽是赛跑，但每人独自跑完全程，不需要交接棒。\n**结论**：传递接力棒 → 接力赛。官方答案：A。",
+          "analysis": "**① 空格位置**：对话第 4 轮，B 回答 A 的问题“Which event did you like best?”（你最喜欢哪个项目？），空格应说出一个比赛项目。\n**② 线索**：空后：“It was amazing to see the runners pass the baton so smoothly.”（看到运动员们那么流畅地传递接力棒，真是令人惊叹。）——pass the baton（传递接力棒）是接力赛特有的动作。\n**③ 代入验证**：A 项“The relay race.”（接力赛。）连读：“你最喜欢哪个项目？”——“接力赛。看到运动员们那么流畅地交接棒，真是令人惊叹。”项目与“交接棒”完全对应。\n**④ 排除**：B 项 The long jump（跳远）、C 项 The high jump（跳高）都不是赛跑项目，既没有 runners，也没有接力棒；D 项 The 100-metre race（百米赛跑）虽是赛跑，但每人独自跑完全程，不需要交接棒。\n**结论**：传递接力棒 → 接力赛。官方答案：A。",
           "handout": {
             "core": "pass the baton（传递接力棒）→ the relay race（接力赛）。",
             "trap": "D 项百米赛跑也有 runners，但没有交接棒的环节。",
@@ -3963,7 +3963,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "补全对话 · 由答语反推一般疑问句",
-          "analysis": "**① 空格位置**：对话第 7 轮，是 A 的问句；B 用“Yes.”回答，所以空格是一个一般疑问句。\n**② 线索**：空后：“Yes. Everyone cheered for the runners. It made me feel proud of our class.”（是的。大家都在为运动员们加油。这让我为我们班感到骄傲。）——答语的核心是 cheered for the runners（为运动员加油），用一般过去时。\n**③ 代入验证**：C 项“Did your classmates cheer for the runners?”（你的同学们为运动员们加油了吗？）连读：“同学们给运动员加油了吗？”——“是的，大家都在加油，这让我为班级骄傲。”Did ...? 对应过去时 cheered，cheer for the runners 原词复现，Everyone ... our class 对应 your classmates。\n**④ 排除**：A 项“Did you take part in the race?”（你参加比赛了吗？）——B 回答的是大家加油，没有说自己是否参赛；B 项“Do you like running every day?”（你喜欢每天跑步吗？）时态和话题都对不上；D 项“Were there any judges at the race?”（比赛有裁判吗？）与“加油”无关。\n**结论**：由答语 cheered for the runners 反推问句。官方答案：C。",
+          "analysis": "**① 空格位置**：对话第 7 轮，是 A 的问句；B 用“Yes.”回答，所以空格是一个一般疑问句。\n**② 线索**：空后：“Yes. Everyone cheered for the runners. It made me feel proud of our class.”（是的。大家都为运动员们加油了。这让我为我们班感到骄傲。）——答语的核心是 cheered for the runners（为运动员加油），用一般过去时。\n**③ 代入验证**：C 项“Did your classmates cheer for the runners?”（你的同学们为运动员们加油了吗？）连读：“同学们给运动员加油了吗？”——“是的，大家都在加油，这让我为班级骄傲。”Did ...? 对应过去时 cheered，cheer for the runners 原词复现，Everyone ... our class 对应 your classmates。\n**④ 排除**：A 项“Did you take part in the race?”（你参加比赛了吗？）——B 回答的是大家加油，没有说自己是否参赛；B 项“Do you like running every day?”（你喜欢每天跑步吗？）时态和话题都对不上；D 项“Were there any judges at the race?”（比赛有裁判吗？）与“加油”无关。\n**结论**：由答语 cheered for the runners 反推问句。官方答案：C。",
           "handout": {
             "core": "Yes. Everyone cheered for the runners. → Did your classmates cheer for the runners?",
             "trap": "A 项也是 Did 开头的过去时问句，但问的是“你参赛了吗”，与答语内容不符。",
@@ -4003,9 +4003,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "补全对话 · 观点句（more than just a game ↔ not just about winning）",
-          "analysis": "**① 空格位置**：对话最后一轮 A 的话；B 回答“Yes, I think so.”（是的，我也这么认为），所以空格是 A 表达的一个观点。\n**② 线索**：空后：“Yes, I think so. Sports are not just about winning—they're about bringing us together.”（是的，我也这么认为。体育不只关乎输赢——它关乎把我们凝聚在一起。）——B 同意并解释，说明 A 的观点是“体育不只是比赛、不只是输赢”。\n**③ 代入验证**：B 项“I believe sports are more than just a game.”（我相信体育不仅仅是一场比赛。）连读：“我相信体育不仅仅是一场比赛。”——“是的，我也这么认为。体育不只关乎输赢，它让我们凝聚在一起。”more than just a game ↔ not just about winning，意思完全对应。\n**④ 排除**：A 项“Sports are only about winning.”（体育只关乎输赢）、C 项“Winning is the most important.”（赢最重要）都与 B 的解释 not just about winning 相反；D 项“I think we should do more sports.”（我们应该多运动）虽然也能用 Yes, I think so 回答，但 B 后面解释的是体育的意义，而不是“多运动”，前后接不上。\n**结论**：第 50 处表达“体育不只是比赛”的观点。官方答案：B。",
+          "analysis": "**① 空格位置**：对话最后一轮 A 的话；B 回答“Yes, I think so.”（是的，我也这么认为），所以空格是 A 表达的一个观点。\n**② 线索**：空后：“Yes, I think so. Sports are not just about winning—they're about bringing us together.”（是的，我也这么认为。体育不只关乎获胜——它关乎把我们凝聚在一起。）——B 同意并解释，说明 A 的观点是“体育不只是比赛、不只是为了赢”。\n**③ 代入验证**：B 项“I believe sports are more than just a game.”（我相信体育不仅仅是一场比赛。）连读：“我相信体育不仅仅是一场比赛。”——“是的，我也这么认为。体育不只关乎获胜，它让我们凝聚在一起。”more than just a game ↔ not just about winning，意思完全对应。\n**④ 排除**：A 项“Sports are only about winning.”（体育只关乎获胜）、C 项“Winning is the most important.”（赢最重要）都与 B 的解释 not just about winning 相反；D 项“I think we should do more sports.”（我们应该多运动）虽然也能用 Yes, I think so 回答，但 B 后面解释的是体育的意义，而不是“多运动”，前后接不上。\n**结论**：第 50 处表达“体育不只是比赛”的观点。官方答案：B。",
           "handout": {
-            "core": "more than just a game（不仅仅是比赛）↔ not just about winning（不只关乎输赢）。",
+            "core": "more than just a game（不仅仅是比赛）↔ not just about winning（不只关乎获胜）。",
             "trap": "D 项单看 Yes, I think so 也说得通，但与后面的解释内容不衔接。",
             "vocab": [
               "more than 不仅仅",
@@ -4014,7 +4014,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "体育运动只关乎输赢。",
+            "A": "体育运动只关乎获胜。",
             "B": "我相信体育不仅仅是一场比赛。",
             "C": "赢是最重要的。",
             "D": "我认为我们应该多做运动。"
@@ -4073,12 +4073,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "B: [[46|Yes, I have.]] I watched it yesterday. It was very exciting!",
-          "zh": "B：是的，我看了。我昨天看的。非常精彩！",
+          "zh": "B：是的，我看了。我昨天看的。非常激动人心！",
           "words": [
             {
               "w": "exciting",
               "pos": "adj.",
-              "zh": "令人兴奋的；精彩的"
+              "zh": "令人兴奋的；激动人心的"
             }
           ],
           "grammar": [
@@ -4114,7 +4114,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "B: [[47|The relay race.]] It was amazing to see the runners pass the baton so smoothly.",
-          "zh": "B：接力赛。看到运动员们那么流畅地传递接力棒，真是太精彩了。",
+          "zh": "B：接力赛。看到运动员们那么流畅地传递接力棒，真是令人惊叹。",
           "words": [
             {
               "w": "relay race",
@@ -4218,7 +4218,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "B: Yes. Everyone cheered for the runners. It made me feel proud of our class.",
-          "zh": "B：是的。大家都在为运动员们加油。这让我为我们班感到骄傲。",
+          "zh": "B：是的。大家都为运动员们加油了。这让我为我们班感到骄傲。",
           "words": [
             {
               "w": "be proud of",
@@ -4254,7 +4254,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "B: Yes, I think so. Sports are not just about winning—they're about bringing us together.",
-          "zh": "B：是的，我也这么认为。体育不只关乎输赢——它关乎把我们凝聚在一起。",
+          "zh": "B：是的，我也这么认为。体育不只关乎获胜——它关乎把我们凝聚在一起。",
           "words": [
             {
               "w": "not just",
@@ -4370,7 +4370,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 52 空：Karen 并不觉得自己是在玩。______，她正在用绘图软件画画。",
           "optionsZh": {
-            "A": "总共；总之",
+            "A": "总共；总计",
             "B": "事实上；实际上",
             "C": "起初",
             "D": "例如"
@@ -4860,7 +4860,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "动词辨析 · 动宾搭配（take the job）",
-          "analysis": "**① 语境**：妈妈让 Karen 在画上添新东西，Karen ___了这项任务，并用暑假剩下的时间来画这幅画。\n**② 空格要求**：动词过去式，与 the job（这项工作 / 任务）搭配。后文 spent the rest of the summer working on the painting（花了暑假剩下的时间画这幅画）说明她接受了这项任务。take the job 意为“接受这项工作”。\n**③ 逐项辨析**：A. lost 失去、B. kept 保持——都与“随后花了整个暑假去完成”接不上；C. took 接受——take the job 接下任务，后面接着投入创作，顺理成章；D. found 找到——任务是妈妈直接交给她的，不需要“找”。只有 C 符合。\n**④ 代入验证**：Karen took the job and spent the rest of the summer working on the painting.（Karen 接下了这个任务，用暑假剩下的时间来画这幅画。）\n**结论**：填 took（take the job 接受任务）。官方答案：C。",
+          "analysis": "**① 语境**：妈妈让 Karen 在画上添新东西，Karen ___了这项任务，并用这个夏天剩下的时间来画这幅画。\n**② 空格要求**：动词过去式，与 the job（这项工作 / 任务）搭配。后文 spent the rest of the summer working on the painting（花了这个夏天剩下的时间画这幅画）说明她接受了这项任务。take the job 意为“接受这项工作”。\n**③ 逐项辨析**：A. lost 失去、B. kept 保持——都与“随后用这个夏天剩下的时间去完成”接不上；C. took 接受——take the job 接下任务，后面接着投入创作，顺理成章；D. found 找到——任务是妈妈直接交给她的，不需要“找”。只有 C 符合。\n**④ 代入验证**：Karen took the job and spent the rest of the summer working on the painting.（Karen 接下了这个任务，用这个夏天剩下的时间来画这幅画。）\n**结论**：填 took（take the job 接受任务）。官方答案：C。",
           "handout": {
             "core": "take the job = accept the job（接受这项任务）。",
             "trap": "found the job 是“找到工作”，而任务是妈妈直接交给她的。",
@@ -4870,7 +4870,7 @@ window.JINAN_PAPERS.push({
               "work on 从事；创作"
             ]
           },
-          "stemZh": "第 64 空：Karen ______了这个任务，用暑假剩下的时间来画这幅画。",
+          "stemZh": "第 64 空：Karen ______了这个任务，用这个夏天剩下的时间来画这幅画。",
           "optionsZh": {
             "A": "失去；丢失（lose 的过去式）",
             "B": "保持；保留（keep 的过去式）",
@@ -5461,7 +5461,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Karen [[64|took]] the job and spent the rest of the summer working on the painting.",
-          "zh": "Karen 接下了这个任务，用暑假剩下的时间来画这幅画。",
+          "zh": "Karen 接下了这个任务，用这个夏天剩下的时间来画这幅画。",
           "words": [
             {
               "w": "take the job",
@@ -5535,7 +5535,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 现在完成时 + 主谓一致",
-          "analysis": "**① 句子结构**：主语是 The National Games of China（全国运动会），空格作谓语，a top-level sports event 是表语，since 1959 是时间状语。\n**② 判断形式**：时态：since + 过去的时间点（1959）表示从过去一直持续到现在，用现在完成时 have / has + 过去分词。数：The National Games 虽然以 s 结尾，但这里指“全国运动会”这一项赛事，表语是单数 a top-level sports event，下一句又用单数代词 It has witnessed ... 指代它，所以助动词用 has。\n**③ 得出答案**：be → 过去分词 been；单数主语 → has been。\n**④ 代入验证**：The National Games of China has been a top-level sports event in our country since 1959.（自 1959 年以来，全国运动会一直是我国最高水平的体育赛事。）\n**结论**：官方答案：has been。",
+          "analysis": "**① 句子结构**：主语是 The National Games of China（全国运动会），空格作谓语，a top-level sports event 是表语，since 1959 是时间状语。\n**② 判断形式**：时态：since + 过去的时间点（1959）表示从过去一直持续到现在，用现在完成时 have / has + 过去分词。数：The National Games 虽然以 s 结尾，但这里指“全国运动会”这一项赛事，表语是单数 a top-level sports event，下一句又用单数代词 It has witnessed ... 指代它，所以助动词用 has。\n**③ 得出答案**：be → 过去分词 been；单数主语 → has been。\n**④ 代入验证**：The National Games of China has been a top-level sports event in our country since 1959.（自 1959 年以来，全国运动会一直是我国一项顶级的体育赛事。）\n**结论**：官方答案：has been。",
           "handout": {
             "core": "since + 过去时间点 → 现在完成时；表语 a ... event 和下句 It has 说明主语按单数处理 → has been。",
             "trap": "看到 Games 的 s 就填 have been 是本题最常见的错误。",
@@ -5544,7 +5544,8 @@ window.JINAN_PAPERS.push({
               "top-level 最高级别的",
               "witness 见证"
             ]
-          }
+          },
+          "stemZh": "自 1959 年以来，全国运动会______ (be) 我国一项顶级的体育赛事。"
         },
         {
           "id": "67",
@@ -5563,7 +5564,8 @@ window.JINAN_PAPERS.push({
               "opening ceremony 开幕式",
               "its 它的"
             ]
-          }
+          },
+          "stemZh": "______ (it) 开幕式在广州的广东奥林匹克体育中心举行。"
         },
         {
           "id": "68",
@@ -5582,7 +5584,8 @@ window.JINAN_PAPERS.push({
               "work closely 紧密合作",
               "host 主办"
             ]
-          }
+          },
+          "stemZh": "广东、香港和澳门______ (close) 合作，共同举办这项赛事。"
         },
         {
           "id": "69",
@@ -5601,7 +5604,8 @@ window.JINAN_PAPERS.push({
               "in a wonderful way 以一种精彩的方式",
               "unity 团结"
             ]
-          }
+          },
+          "stemZh": "它以______精彩的方式展现了良好的体育精神、文化和团结。"
         },
         {
           "id": "70",
@@ -5621,7 +5625,8 @@ window.JINAN_PAPERS.push({
               "stage 舞台",
               "round 圆形的"
             ]
-          }
+          },
+          "stemZh": "开幕式是在一个圆形的水上舞台上______ (hold) 的。"
         },
         {
           "id": "71",
@@ -5632,7 +5637,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 并列连词 neither ... nor ...",
-          "analysis": "**① 句子结构**：主干是 ___ the players ___ the audience felt disappointed（运动员……观众……感到失望）；the players 和 the audience 两个名词并列作主语。\n**② 判断形式**：本空没有提示词，句首已有 Neither，考查并列连词的固定搭配 neither ... nor ...（既不……也不……；两者都不）。上文说演出像一场盛大的聚会、令观众惊喜，可知运动员和观众“都没有”失望，正是 neither ... nor ... 的意思。\n**③ 得出答案**：Neither ... nor ... → nor。\n**④ 代入验证**：Neither the players nor the audience felt disappointed.（无论是运动员还是观众，都没有感到失望。）\n**结论**：官方答案：nor。",
+          "analysis": "**① 句子结构**：主干是 ___ the players ___ the audience felt disappointed（运动员……观众……感到失望）；the players 和 the audience 两个名词并列作主语。\n**② 判断形式**：本空没有提示词，句首已有 Neither，考查并列连词的固定搭配 neither ... nor ...（既不……也不……；两者都不）。上文说演出像一场盛大的聚会、让观众感到惊奇，可知运动员和观众“都没有”失望，正是 neither ... nor ... 的意思。\n**③ 得出答案**：Neither ... nor ... → nor。\n**④ 代入验证**：Neither the players nor the audience felt disappointed.（无论是运动员还是观众，都没有感到失望。）\n**结论**：官方答案：nor。",
           "handout": {
             "core": "成对连词：neither ... nor ... / either ... or ... / both ... and ... / not only ... but also ...",
             "trap": "前面是 Neither，不是 Either，不能填 or。",
@@ -5641,7 +5646,8 @@ window.JINAN_PAPERS.push({
               "audience 观众",
               "disappointed 失望的"
             ]
-          }
+          },
+          "stemZh": "无论是运动员______观众，都没有感到失望。"
         },
         {
           "id": "72",
@@ -5662,7 +5668,8 @@ window.JINAN_PAPERS.push({
               "cauldron 主火炬台",
               "moment 时刻"
             ]
-          }
+          },
+          "stemZh": "最激动人心的时刻是他们一起______ (light) 主火炬的那一刻。"
         },
         {
           "id": "73",
@@ -5674,7 +5681,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "阅读填空 · 词性转换（动词 → 名词）",
-          "analysis": "**① 句子结构**：主干是 This showed the unity and ___ of Guangdong, Hong Kong and Macao（这体现了粤港澳的团结与……）；空格与 unity 由 and 连接，一起作 showed 的宾语。\n**② 判断形式**：and 连接的成分词性要一致：前面的 unity（团结）是名词，空格也要用名词；空格又处在 the ... of ... 结构中，同样需要名词。\n**③ 得出答案**：动词 cooperate（合作）→ 名词 cooperation（去 e 加 -ion）。\n**④ 代入验证**：This showed the unity and cooperation of Guangdong, Hong Kong and Macao.（这体现了粤港澳三地的团结与合作。）\n**结论**：官方答案：cooperation。",
+          "analysis": "**① 句子结构**：主干是 This showed the unity and ___ of Guangdong, Hong Kong and Macao（这体现了粤港澳的团结与……）；空格与 unity 由 and 连接，一起作 showed 的宾语。\n**② 判断形式**：and 连接的成分词性要一致：前面的 unity（团结）是名词，空格也要用名词；空格又处在 the ... of ... 结构中，同样需要名词。\n**③ 得出答案**：动词 cooperate（合作）→ 名词 cooperation（去 e 加 -ion）。\n**④ 代入验证**：This showed the unity and cooperation of Guangdong, Hong Kong and Macao.（这体现了广东、香港和澳门的团结与合作。）\n**结论**：官方答案：cooperation。",
           "handout": {
             "core": "and 前后词性一致：unity（n.）and cooperation（n.）。",
             "trap": "拼写：cooperate 去 e 加 -ion → cooperation，不要写成 cooperateion。",
@@ -5683,7 +5690,8 @@ window.JINAN_PAPERS.push({
               "unity 团结",
               "cooperate v. 合作"
             ]
-          }
+          },
+          "stemZh": "这体现了广东、香港和澳门的团结与______ (cooperate)。"
         },
         {
           "id": "74",
@@ -5704,7 +5712,8 @@ window.JINAN_PAPERS.push({
               "secondly 第二",
               "mark 标志着"
             ]
-          }
+          },
+          "stemZh": "______ (one)，它标志着这项大型体育赛事的开始。第二，……"
         },
         {
           "id": "75",
@@ -5723,7 +5732,8 @@ window.JINAN_PAPERS.push({
               "encourage sb. to do sth. 鼓励某人做某事",
               "chase one's dream 追逐梦想"
             ]
-          }
+          },
+          "stemZh": "它还鼓励每个人通过体育______ (chase) 自己的梦想。"
         }
       ],
       "handout": {
@@ -5771,7 +5781,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The National Games of China [[66|has been]] a top-level sports event in our country since 1959.",
-          "zh": "自 1959 年以来，全国运动会一直是我国最高水平的体育赛事。",
+          "zh": "自 1959 年以来，全国运动会一直是我国一项顶级的体育赛事。",
           "words": [
             {
               "w": "top-level",
@@ -6018,7 +6028,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It looked like a great party and surprised the audience.",
-          "zh": "它看起来就像一场盛大的聚会，令观众惊喜不已。",
+          "zh": "它看起来就像一场盛大的聚会，让观众感到惊奇。",
           "words": [
             {
               "w": "surprise",
@@ -6131,7 +6141,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This showed the unity and [[73|cooperation]] of Guangdong, Hong Kong and Macao.",
-          "zh": "这体现了粤港澳三地的团结与合作。",
+          "zh": "这体现了广东、香港和澳门的团结与合作。",
           "words": [
             {
               "w": "cooperation",
@@ -6207,7 +6217,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It also got ready for the exciting competitions later.",
-          "zh": "它还为之后精彩的比赛做好了准备。",
+          "zh": "它还为之后激动人心的比赛做好了准备。",
           "words": [
             {
               "w": "get ready for",
@@ -6284,7 +6294,8 @@ window.JINAN_PAPERS.push({
               "figure skating 花样滑冰",
               "ski jumping 跳台滑雪"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 不，她喜欢跳台滑雪。"
         },
         {
           "id": "77",
@@ -6318,7 +6329,8 @@ window.JINAN_PAPERS.push({
               "pull-up 引体向上",
               "event 比赛项目"
             ]
-          }
+          },
+          "stemZh": "A: 大家都在期待什么项目？\nB: ______。"
         },
         {
           "id": "78",
@@ -6348,7 +6360,8 @@ window.JINAN_PAPERS.push({
               "take part in 参加",
               "Sports Day 运动会"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 是的，我会的。"
         },
         {
           "id": "79",
@@ -6372,7 +6385,8 @@ window.JINAN_PAPERS.push({
               "be held 被举办",
               "badge 徽章"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 它们是在北京举行的。"
         },
         {
           "id": "80",
@@ -6398,7 +6412,8 @@ window.JINAN_PAPERS.push({
               "boxing 拳击",
               "make sb. excited 使某人兴奋"
             ]
-          }
+          },
+          "stemZh": "A: ______？\nB: 因为它让他感到兴奋。"
         }
       ],
       "handout": {
@@ -6438,7 +6453,7 @@ window.JINAN_PAPERS.push({
           "answer": "My Olympic Hero\n    My Olympic hero is not a gold medal winner but a British runner.\n    At the 1992 Olympics, he was running in the 400-meter semi-final. Suddenly, he hurt his leg and fell. Instead of giving up, he stood up and moved on. Then his father rushed onto the track, and they finished the race together as the crowd cheered.\n    He didn't win the race, but he won everyone's respect. To me, the Olympic spirit is not only about winning, but also about fighting to the end.\n    This spirit is important for teenagers' growth. It teaches us to face difficulties bravely and never stop trying.",
           "score": 25,
           "knowledgePoint": "书面表达 · 人物介绍类征文（英雄故事 + 精神理解 + 成长意义）",
-          "analysis": "**① 审题**：校英文报征文 My Olympic Hero；三个要点：简单介绍英雄的故事、结合人物经历写对奥运精神的理解、这种精神对青少年成长的意义；题目提示英雄不一定是金牌得主；不得出现真实人名、校名；100 词左右。\n**② 要点**：英雄——一名没拿金牌的英国赛跑运动员（不写姓名）；故事——1992 年奥运会 400 米半决赛中受伤摔倒，没有放弃，站起来继续，父亲冲上跑道陪他跑完，全场欢呼；理解——他输了比赛却赢得尊敬，奥运精神不仅关乎输赢，更在于坚持到底；意义——教会我们勇敢面对困难、永不停止努力。\n**③ 结构**：亮出英雄 → 故事 → 理解 → 意义，四段。\n**④ 语言**：not … but …；Instead of doing；as the crowd cheered；He didn't win …, but he won …；not only about … but also about …；teach sb. to do。范文正文 103 词。",
+          "analysis": "**① 审题**：校英文报征文 My Olympic Hero；三个要点：简单介绍英雄的故事、结合人物经历写对奥运精神的理解、这种精神对青少年成长的意义；题目提示英雄不一定是金牌得主；不得出现真实人名、校名；100 词左右。\n**② 要点**：英雄——一名没拿金牌的英国赛跑运动员（不写姓名）；故事——1992 年奥运会 400 米半决赛中受伤摔倒，没有放弃，站起来继续，父亲冲上跑道陪他跑完，全场欢呼；理解——他输了比赛却赢得尊敬，奥运精神不仅关乎获胜，也关乎坚持到底；意义——教会我们勇敢面对困难、永不停止努力。\n**③ 结构**：亮出英雄 → 故事 → 理解 → 意义，四段。\n**④ 语言**：not … but …；Instead of doing；as the crowd cheered；He didn't win …, but he won …；not only about … but also about …；teach sb. to do。范文正文 103 词。",
           "handout": {
             "core": "选一位没拿金牌却打动人的运动员：讲清一个感人情节 → 从故事提炼奥运精神 → 落到青少年成长。",
             "trap": "写出运动员真名、故事写得太长挤掉后两个要点、理解脱离故事空喊口号，都会失分。",
@@ -6676,7 +6691,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "To me, the Olympic spirit is not only about winning, but also about fighting to the end.",
-          "zh": "在我看来，奥运精神不仅关乎输赢，更在于坚持到底。",
+          "zh": "在我看来，奥运精神不仅关乎获胜，也关乎坚持到底。",
           "words": [
             {
               "w": "spirit",
@@ -6829,7 +6844,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 3 段 · 我对奥运精神的理解（2 句，约 27 词）",
-            "content": "从故事提炼（输了比赛，赢得尊敬）→ 我的理解（奥运精神不仅关乎输赢，更在于坚持到底）。",
+            "content": "从故事提炼（输了比赛，赢得尊敬）→ 我的理解（奥运精神不仅关乎获胜，也关乎坚持到底）。",
             "purpose": "完成要点 2；“结合人物经历”，观点从故事里自然长出来。"
           },
           {
@@ -6868,7 +6883,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "结合故事谈理解：先对比，再下定义",
-            "detail": "要点 2 要求“结合人物经历”。第一句从故事里提炼：He didn't win the race, but he won everyone's respect. 同一个动词 win 前后对照（没赢比赛，却赢得尊敬），短而有力。第二句说出自己的理解：To me, the Olympic spirit is not only about winning, but also about fighting to the end. To me（在我看来）表明是个人理解；not only … but also … 先承认输赢重要，再强调“坚持到底”——正好对应故事里“受伤后仍站起来跑完”。",
+            "detail": "要点 2 要求“结合人物经历”。第一句从故事里提炼：He didn't win the race, but he won everyone's respect. 同一个动词 win 前后对照（没赢比赛，却赢得尊敬），短而有力。第二句说出自己的理解：To me, the Olympic spirit is not only about winning, but also about fighting to the end. To me（在我看来）表明是个人理解；not only … but also … 先说获胜，再说“坚持到底”，把重点放在后面——正好对应故事里“受伤后仍站起来跑完”。",
             "write": [
               "He didn't win the race, but he won everyone's respect.",
               "To me, the Olympic spirit is not only about winning, but also about fighting to the end."
@@ -7083,7 +7098,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "To me, the Olympic spirit is not only about winning, but also about fighting to the end.",
-            "zh": "在我看来，奥运精神不仅关乎输赢，更在于坚持到底。",
+            "zh": "在我看来，奥运精神不仅关乎获胜，也关乎坚持到底。",
             "pattern": "To me, … is not only about A, but also about B.",
             "note": "给一个概念下“自己的定义”，about 后面的两部分结构一致。迁移：To me, friendship is not only about having fun together, but also about helping each other."
           }

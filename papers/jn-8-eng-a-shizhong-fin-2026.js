@@ -18,7 +18,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "第一部分 听力（1–20 题 · 官方答案 + 听前预测技巧）",
+      "title": "第一部分 听力（1–20 题）",
       "type": "mcq",
       "subtitle": "共20小题，每小题1.5分，满分30分。第一节（1–5）听句子选择恰当的应答语；第二节（6–10）听短对话回答问题；第三节（11–15）听长对话回答问题；第四节（16–20）听短文回答问题。本站暂未附录音。",
       "questions": [
@@ -1614,7 +1614,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "cut up",
               "pos": "phr.",
-              "zh": "剪碎；切碎"
+              "zh": "剪开；切成块"
             },
             {
               "w": "piece",
@@ -1626,7 +1626,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "短语动词·cut it up",
               "part": "cut it up into large pieces",
-              "note": "cut up 意为“剪碎，切碎”，宾语是代词 it 时要放在 cut 和 up 中间：cut it up，不能说 cut up it。"
+              "note": "cut up 意为“剪开，切成块”，宾语是代词 it 时要放在 cut 和 up 中间：cut it up，不能说 cut up it。"
             },
             {
               "g": "同位语",
@@ -1951,7 +1951,7 @@ window.JINAN_PAPERS.push({
             "core": "cut it up into pieces + put the puzzle pieces together to read = 先拼好拼图才能读信。",
             "trap": "B 项把 note（便条）换成 photos（照片），是偷换细节。",
             "vocab": [
-              "cut up 剪碎",
+              "cut up 剪开；切成块",
               "envelope n. 信封",
               "puzzle n. 拼图",
               "not ... until ... 直到……才……"
@@ -2025,7 +2025,7 @@ window.JINAN_PAPERS.push({
           "wish list 愿望清单",
           "including 包括",
           "cousin 堂（表）兄弟姐妹",
-          "cut up 剪碎",
+          "cut up 剪开；切成块",
           "envelope 信封",
           "puzzle 拼图",
           "stay in touch with 与……保持联系",
@@ -2237,7 +2237,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They used fake (假的) leaves with force sensors (传感器) to see how strong the ants are when pulling leaves.",
-          "zh": "他们使用装有力传感器的假叶子，来测量蚂蚁拉叶子时的力气有多大。",
+          "zh": "他们使用装有力传感器的假叶子，来看看蚂蚁拉叶子时的力气有多大。",
           "words": [
             {
               "w": "fake",
@@ -2891,7 +2891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Imagine ordering your favourite burger and having it fly to your door.",
-          "zh": "想象一下：你点了自己最爱吃的汉堡，它就直接飞到了你家门口。",
+          "zh": "想象一下：你点了自己最爱吃的汉堡，它就飞到了你家门口。",
           "words": [
             {
               "w": "imagine",
@@ -3037,7 +3037,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This island is near Stockholm, the capital of Sweden, but it is not easy to get to quickly.",
-          "zh": "这座岛离瑞典首都斯德哥尔摩不远，但很难快速到达。",
+          "zh": "这座岛离瑞典首都斯德哥尔摩不远，但要快速到达那里并不容易。",
           "words": [
             {
               "w": "capital",
@@ -3124,7 +3124,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And tens of thousands of people live there, with tens of thousands more coming to stay for the summer.",
-          "zh": "而且那里住着数万人，夏天还会再有数万人来岛上小住。",
+          "zh": "而且那里住着数万人，还会再有数万人来岛上住一个夏天。",
           "words": [
             {
               "w": "tens of thousands of",
@@ -3245,7 +3245,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They deliver only about 10 meals a week.",
-          "zh": "他们每周只配送大约 10 份餐。",
+          "zh": "无人机每周只配送大约 10 份餐。",
           "words": [
             {
               "w": "deliver",
@@ -3375,7 +3375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "But now, even in the cold weather of Sweden and Norway, the food stays warm when it arrives.",
-          "zh": "但现在，即使在瑞典和挪威的寒冷天气里，食物送到时也依然是热的。",
+          "zh": "但现在，即使在瑞典和挪威的寒冷天气里，食物送到时也依然是温热的。",
           "words": [
             {
               "w": "weather",
@@ -3531,7 +3531,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 原因（为什么选这座岛）",
-          "analysis": "**① 读题**：细节理解（原因）题。问 Aviant 为什么在 Värmdö 岛上测试无人机 → 找第 2、3 段介绍这座岛情况的句子。\n**② 定位**：第 3 段：“As you can see on the map, there are 87,000 people who cannot get a home delivery service ... They live in areas far from the city centre and would like to order takeaway food, but they have no choice.”（正如你在地图上看到的，有 8.7 万人享受不到送货上门服务……他们住在远离市中心的地区，想点外卖，却没得选。）\n**③ 推理**：第 2 段说这座岛“not easy to get to quickly”（很难快速到达），冬天海面结冰时更难去 + 第 3 段 87,000 people cannot get a home delivery service（8.7 万人享受不到送货上门服务）→ 岛上很多人家点不到外卖，这正是无人机送餐要解决的问题 = 选项 C Many homes there can't get food delivery。\n**④ 排除**：A 项 There are no fast-food restaurants nearby——原文只说无人机从一家快餐店送汉堡，并没有说附近没有快餐店，无中生有。B 项 The people there like to order food online——原文是“would like to order takeaway food, but they have no choice”（想点却点不到），没有说他们喜欢网上订餐。D 项 It is far from the city and has very few people——原文“tens of thousands of people live there”（那里住着数万人），与“人很少”相反。\n**结论**：岛上很多人家享受不到外卖配送。官方答案：C。",
+          "analysis": "**① 读题**：细节理解（原因）题。问 Aviant 为什么在 Värmdö 岛上测试无人机 → 找第 2、3 段介绍这座岛情况的句子。\n**② 定位**：第 3 段：“As you can see on the map, there are 87,000 people who cannot get a home delivery service ... They live in areas far from the city centre and would like to order takeaway food, but they have no choice.”（正如你在地图上看到的，有 8.7 万人享受不到送货上门服务……他们住在远离市中心的地区，想点外卖，却没得选。）\n**③ 推理**：第 2 段说这座岛“not easy to get to quickly”（要快速到达并不容易），冬天海面结冰时更难去 + 第 3 段 87,000 people cannot get a home delivery service（8.7 万人享受不到送货上门服务）→ 岛上很多人家点不到外卖，这正是无人机送餐要解决的问题 = 选项 C Many homes there can't get food delivery。\n**④ 排除**：A 项 There are no fast-food restaurants nearby——原文只说无人机从一家快餐店送汉堡，并没有说附近没有快餐店，无中生有。B 项 The people there like to order food online——原文是“would like to order takeaway food, but they have no choice”（想点却点不到），没有说他们喜欢网上订餐。D 项 It is far from the city and has very few people——原文“tens of thousands of people live there”（那里住着数万人），与“人很少”相反。\n**结论**：岛上很多人家享受不到外卖配送。官方答案：C。",
           "handout": {
             "core": "not easy to get to + 87,000 people cannot get a home delivery service → 很多人家点不到外卖。",
             "trap": "D 项前半句“离城市远”没错，但后半句“人很少”与 tens of thousands of people 相反——选项要整句都对。",
@@ -3574,7 +3574,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 最初的问题（At first）",
-          "analysis": "**① 读题**：细节理解题。问无人机起初遇到了什么问题 → 抓题干 at first，回原文找 At first。\n**② 定位**：第 5 段第 2 句：“At first, the food arrived cold or wet!”（起初，食物送到时是凉的或者湿的！）\n**③ 推理**：题干 at first = 原文 At first；原文 the food arrived cold or wet = 选项 B The food arrived cold or wet，原句复现。下一句“But now ... the food stays warm when it arrives.”（但现在……食物送到时也依然是热的）说明这个问题后来解决了，也印证了“起初”的问题就是食物又凉又湿。\n**④ 排除**：A 项 They flew too high（飞得太高）、C 项 They cost too much money（花费太多）——文中都没有提到，无中生有。D 项 Heat stopped them from flying（高温让它们无法飞行）——文中提到的困难是寒冷（cold weather），不是高温，与原文不符。\n**结论**：起初食物送到时又凉又湿。官方答案：B。",
+          "analysis": "**① 读题**：细节理解题。问无人机起初遇到了什么问题 → 抓题干 at first，回原文找 At first。\n**② 定位**：第 5 段第 2 句：“At first, the food arrived cold or wet!”（起初，食物送到时是凉的或者湿的！）\n**③ 推理**：题干 at first = 原文 At first；原文 the food arrived cold or wet = 选项 B The food arrived cold or wet，原句复现。下一句“But now ... the food stays warm when it arrives.”（但现在……食物送到时也依然是温热的）说明这个问题后来解决了，也印证了“起初”的问题就是食物又凉又湿。\n**④ 排除**：A 项 They flew too high（飞得太高）、C 项 They cost too much money（花费太多）——文中都没有提到，无中生有。D 项 Heat stopped them from flying（高温让它们无法飞行）——文中提到的困难是寒冷（cold weather），不是高温，与原文不符。\n**结论**：起初食物送到时又凉又湿。官方答案：B。",
           "handout": {
             "core": "At first ... But now ... 前后对比，At first 后面就是起初的问题。",
             "trap": "D 项把“寒冷”换成了“高温（heat）”。",
@@ -3616,7 +3616,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 数字信息",
-          "analysis": "**① 读题**：细节理解（数字）题。问现在无人机每周送多少份餐 → 关键词 meals、each week、now，回原文找 a week。\n**② 定位**：第 4 段第 1–2 句：“Right now, this drone service is being tested. They deliver only about 10 meals a week.”（目前，这项无人机服务正在测试中。他们每周只配送大约 10 份餐。）\n**③ 推理**：题干 now = 原文 Right now；each week = a week；原文 about 10 meals = 选项 A About 10。\n**④ 排除**：B 项 About 87——由第 3 段的 87,000 people 改造而来，87,000 是享受不到送货上门服务的人数，不是送餐数量。C 项 About 1,000、D 项 About 10,000——文中没有这两个数字；tens of thousands（数以万计）说的是岛上的人口，与送餐量无关。另外，同段的“fly for 10 minutes”“about 10 kilometers”说的是飞行时间和距离，不要混淆。\n**结论**：现在每周大约送 10 份餐。官方答案：A。",
+          "analysis": "**① 读题**：细节理解（数字）题。问现在无人机每周送多少份餐 → 关键词 meals、each week、now，回原文找 a week。\n**② 定位**：第 4 段第 1–2 句：“Right now, this drone service is being tested. They deliver only about 10 meals a week.”（目前，这项无人机服务正在测试中。无人机每周只配送大约 10 份餐。）\n**③ 推理**：题干 now = 原文 Right now；each week = a week；原文 about 10 meals = 选项 A About 10。\n**④ 排除**：B 项 About 87——由第 3 段的 87,000 people 改造而来，87,000 是享受不到送货上门服务的人数，不是送餐数量。C 项 About 1,000、D 项 About 10,000——文中没有这两个数字；tens of thousands（数以万计）说的是岛上的人口，与送餐量无关。另外，同段的“fly for 10 minutes”“about 10 kilometers”说的是飞行时间和距离，不要混淆。\n**结论**：现在每周大约送 10 份餐。官方答案：A。",
           "handout": {
             "core": "数字题：先找题干名词 meals，再找与它连用的数字（10 meals a week）。",
             "trap": "文中有三个“10”（10 meals / 10 minutes / 10 kilometers）和 87,000 people，数字必须与名词对应。",
@@ -3700,7 +3700,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "主旨大意 · 最佳标题",
-          "analysis": "**① 读题**：标题题。最佳标题要能概括全文的核心话题，不能只涉及某个细节。\n**② 定位**：第 1 段：“Imagine ordering your favourite burger and having it fly to your door.”（想象一下：你点了自己最爱吃的汉堡，它就直接飞到了你家门口。）第 2 段：“...is testing a new service: sending food by drone.”（……正在测试一项新服务：用无人机送餐。）\n**③ 推理**：全文以“汉堡飞到家门口”开头，接着介绍无人机送汉堡的原因、现状、测试过程和未来计划，核心话题始终是“用无人机送汉堡” = 选项 A Burgers by Drone（无人机送来的汉堡），简洁并覆盖全文。\n**④ 排除**：B 项 Driving in Winter——冬季交通困难只是第 2 段介绍岛屿的背景，以偏概全。C 项 Summer on an Island——夏天来岛上的人只在第 2 段顺带一提，以偏概全。D 项 Making Fast Food——文章讲的是“送”快餐，而不是“做”快餐，偷换概念。\n**结论**：最佳标题是 Burgers by Drone。官方答案：A。",
+          "analysis": "**① 读题**：标题题。最佳标题要能概括全文的核心话题，不能只涉及某个细节。\n**② 定位**：第 1 段：“Imagine ordering your favourite burger and having it fly to your door.”（想象一下：你点了自己最爱吃的汉堡，它就飞到了你家门口。）第 2 段：“...is testing a new service: sending food by drone.”（……正在测试一项新服务：用无人机送餐。）\n**③ 推理**：全文以“汉堡飞到家门口”开头，接着介绍无人机送汉堡的原因、现状、测试过程和未来计划，核心话题始终是“用无人机送汉堡” = 选项 A Burgers by Drone（无人机送来的汉堡），简洁并覆盖全文。\n**④ 排除**：B 项 Driving in Winter——冬季交通困难只是第 2 段介绍岛屿的背景，以偏概全。C 项 Summer on an Island——夏天来岛上的人只在第 2 段顺带一提，以偏概全。D 项 Making Fast Food——文章讲的是“送”快餐，而不是“做”快餐，偷换概念。\n**结论**：最佳标题是 Burgers by Drone。官方答案：A。",
           "handout": {
             "core": "标题 = 全文核心话题：汉堡 + 无人机配送。",
             "trap": "B、C 只对应第 2 段的背景细节；D 把“送”换成了“做”。",
@@ -3818,7 +3818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "By creating an organized to-do list, you can feel ready for anything in your life.",
-          "zh": "通过制作一份有条理的待办清单，你就能从容应对生活中的任何事情。",
+          "zh": "通过制作一份有条理的待办清单，你就能感到自己为生活中的任何事情都做好了准备。",
           "words": [
             {
               "w": "create",
@@ -4009,7 +4009,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "By creating separate lists, you can focus your attention and energy on one set of tasks at a time.",
-          "zh": "通过制作不同的清单，你可以一次只把注意力和精力集中在一组任务上。",
+          "zh": "通过制作分开的清单，你可以一次只把注意力和精力集中在一组任务上。",
           "words": [
             {
               "w": "separate",
@@ -4249,7 +4249,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "score": 2,
           "knowledgePoint": "七选五 · 首段段尾承上启下",
-          "analysis": "**① 空格位置**：第 1 段段尾。下文是四个小标题（List all of your tasks. / 第 43 空 / Make your list look nice. / Place it where you can see it.），所以本空要承上启下：承接“待办清单的好处”，引出后面的具体方法。\n**② 线索**：空前：“By creating an organized to-do list, you can feel ready for anything in your life.”（通过制作一份有条理的待办清单，你就能从容应对生活中的任何事情。）空后：一连串“怎样做清单”的小标题和说明。\n**③ 代入验证**：G 项“Here are some tips for how to make a good to-do list.”（下面是一些关于如何制作一份好的待办清单的建议。）to-do list 与空前复现，tips（建议）正好引出下文四条小标题建议。连读：做一份有条理的待办清单能让你从容应对一切。下面是怎样做好清单的建议。→ 列出你所有的任务……衔接自然。\n**④ 排除**：A 项“Everyone needs a to-do list.”（每个人都需要一份待办清单。）话题相关，但只是重复“清单有用”，引不出下文的具体方法；D、E 两项分别是后面某一条建议里的具体内容，不能放在首段。\n**结论**：段尾引出下文建议，选 G。官方答案：G。",
+          "analysis": "**① 空格位置**：第 1 段段尾。下文是四个小标题（List all of your tasks. / 第 43 空 / Make your list look nice. / Place it where you can see it.），所以本空要承上启下：承接“待办清单的好处”，引出后面的具体方法。\n**② 线索**：空前：“By creating an organized to-do list, you can feel ready for anything in your life.”（通过制作一份有条理的待办清单，你就能感到自己为生活中的任何事情都做好了准备。）空后：一连串“怎样做清单”的小标题和说明。\n**③ 代入验证**：G 项“Here are some tips for how to make a good to-do list.”（下面是一些关于如何制作一份好的待办清单的建议。）to-do list 与空前复现，tips（建议）正好引出下文四条小标题建议。连读：做一份有条理的待办清单能让你感到对任何事情都做好了准备。下面是怎样做好清单的建议。→ 列出你所有的任务……衔接自然。\n**④ 排除**：A 项“Everyone needs a to-do list.”（每个人都需要一份待办清单。）话题相关，但只是重复“清单有用”，引不出下文的具体方法；D、E 两项分别是后面某一条建议里的具体内容，不能放在首段。\n**结论**：段尾引出下文建议，选 G。官方答案：G。",
           "handout": {
             "core": "首段段尾 + 下文是并列的小标题建议 → 选 Here are some tips ... 这类引出句。",
             "trap": "A 项与话题相关，但不能引出下文的“方法”。",
@@ -4283,7 +4283,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 小标题概括下文",
-          "analysis": "**① 空格位置**：独立成行，与“List all of your tasks.”“Make your list look nice.”“Place it where you can see it.”并列，是第二个小标题，要概括下面一段的内容。\n**② 线索**：其他小标题都是简短的祈使句。空后：“For example, you may have a to-do list for school and a to-do list for home. By creating separate lists, you can focus your attention and energy on one set of tasks at a time.”（比如，你可以有一份学校的待办清单和一份家里的待办清单。通过制作不同的清单，你可以一次只专注于一组任务。）——“学校的、家里的、separate lists”都在讲“分类”。\n**③ 代入验证**：C 项“Sort your tasks into different types.”（把你的任务分成不同的类别。）是祈使句，与其他小标题形式一致；different types 正好由 For example 后面的“学校清单、家庭清单”举例说明，separate lists 也与“分类”呼应。\n**④ 排除**：F 项“This makes it easier to do with your tasks one by one.”与 one set of tasks at a time 意思有些接近，容易误选，但它以 This 开头，是对前文的说明，放在段首时 This 无所指代，也不是祈使句式的小标题；A 项“Everyone needs a to-do list.”不是一条建议，概括不了下文。\n**结论**：小标题概括“分类列清单”，选 C。官方答案：C。",
+          "analysis": "**① 空格位置**：独立成行，与“List all of your tasks.”“Make your list look nice.”“Place it where you can see it.”并列，是第二个小标题，要概括下面一段的内容。\n**② 线索**：其他小标题都是简短的祈使句。空后：“For example, you may have a to-do list for school and a to-do list for home. By creating separate lists, you can focus your attention and energy on one set of tasks at a time.”（比如，你可以有一份学校的待办清单和一份家里的待办清单。通过制作分开的清单，你可以一次只专注于一组任务。）——“学校的、家里的、separate lists”都在讲“分类”。\n**③ 代入验证**：C 项“Sort your tasks into different types.”（把你的任务分成不同的类别。）是祈使句，与其他小标题形式一致；different types 正好由 For example 后面的“学校清单、家庭清单”举例说明，separate lists 也与“分类”呼应。\n**④ 排除**：F 项“This makes it easier to do with your tasks one by one.”与 one set of tasks at a time 意思有些接近，容易误选，但它以 This 开头，是对前文的说明，放在段首时 This 无所指代，也不是祈使句式的小标题；A 项“Everyone needs a to-do list.”不是一条建议，概括不了下文。\n**结论**：小标题概括“分类列清单”，选 C。官方答案：C。",
           "handout": {
             "core": "小标题空：选祈使句、能概括下文（学校清单 / 家庭清单 / separate lists → 分类）。",
             "trap": "F 项与下文意思接近，但 This 开头无所指代，不能作小标题。",
@@ -4332,7 +4332,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "七选五《如何列好待办清单》· 小标题结构与衔接线索讲义",
         "corePoints": [
-          "文章结构：首段引出话题（列待办清单能让人从容应对）+ 四个小标题（列出任务 / 分类 / 让清单好看 / 放在显眼处），每个小标题下面是一段解释。",
+          "文章结构：首段引出话题（列待办清单能让人感到做好了准备）+ 四个小标题（列出任务 / 分类 / 让清单好看 / 放在显眼处），每个小标题下面是一段解释。",
           "段尾承上启下句（41）：首段最后一空要引出下文的几条建议 → Here are some tips ...",
           "小标题空（43）：看其他小标题的形式——都是祈使句（List / Make / Place ...），再看下文内容（学校清单、家庭清单、separate lists）→ Sort your tasks into different types。",
           "代词与举例线索：空后 It will make sure ...（42）中 It 指“把一切写下来”；Just create a list ...（44）前面需要一个具体例子 For example ...。",
@@ -4368,7 +4368,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Amy: Hi, Ken. Our community will hold an activity to clean up the park this Saturday. [[46|Did you hear about it?]]",
-          "zh": "Amy：嗨，Ken。我们社区这周六要举办一场打扫公园的活动。你听说了吗？",
+          "zh": "Amy：嗨，Ken。我们社区这周六要举办一场打扫公园的活动。你听说这件事了吗？",
           "words": [
             {
               "w": "community",
@@ -4752,7 +4752,7 @@ window.JINAN_PAPERS.push({
               "Why don't we ...? 我们何不……？"
             ]
           },
-          "stemZh": "第 47 空：Ken：嗯，我们可能需要手套和垃圾袋。______\nAmy：好主意。我们从家里拿一些吧。",
+          "stemZh": "第 47 空：Ken：嗯，我们可能需要手套和垃圾袋。______\nAmy：好主意。我们从家里带一些去吧。",
           "optionsZh": {
             "A": "你是在哪里买的它们？",
             "B": "我们需要多少？",
@@ -5759,7 +5759,7 @@ window.JINAN_PAPERS.push({
               "make a drink 做饮品"
             ]
           },
-          "stemZh": "第 54 空：Lily 想起了姑姑说过的话，______做这杯饮品。",
+          "stemZh": "第 54 空：______做这杯饮品，Lily 想起了姑姑说过的这句话。",
           "optionsZh": {
             "A": "在哪里",
             "B": "怎样；如何",
@@ -6284,7 +6284,8 @@ window.JINAN_PAPERS.push({
               "make sth + adj. 使……变得……",
               "worse adj. 更坏的；更糟的"
             ]
-          }
+          },
+          "stemZh": "人工智能会让我们的生活变得更好还是______(bad)？"
         },
         {
           "id": "67",
@@ -6306,7 +6307,8 @@ window.JINAN_PAPERS.push({
               "if conj. 如果",
               "rain v. 下雨"
             ]
-          }
+          },
+          "stemZh": "如果明天______(rain)，我们就去野餐。"
         },
         {
           "id": "68",
@@ -6326,7 +6328,8 @@ window.JINAN_PAPERS.push({
               "fashion n. 时装；时尚",
               "designer n. 设计师"
             ]
-          }
+          },
+          "stemZh": "我理想的职业是成为一名时装______(design)。"
         },
         {
           "id": "69",
@@ -6346,7 +6349,8 @@ window.JINAN_PAPERS.push({
               "grow up 成长；长大",
               "healthily adv. 健康地"
             ]
-          }
+          },
+          "stemZh": "父母制定规则来帮助孩子们______(health)成长。"
         },
         {
           "id": "70",
@@ -6366,7 +6370,8 @@ window.JINAN_PAPERS.push({
               "quality n. 品质",
               "one of ……之一"
             ]
-          }
+          },
+          "stemZh": "善良是对我们来说最重要的______(quality)之一。"
         },
         {
           "id": "71",
@@ -6386,7 +6391,8 @@ window.JINAN_PAPERS.push({
               "pumpkin n. 南瓜",
               "pie n. 馅饼；派"
             ]
-          }
+          },
+          "stemZh": "我奶奶______(teach)我做南瓜派。"
         },
         {
           "id": "72",
@@ -6407,7 +6413,8 @@ window.JINAN_PAPERS.push({
               "heavy traffic 交通拥堵",
               "because of 因为"
             ]
-          }
+          },
+          "stemZh": "因为交通拥堵，我要准时到那里是______(possible)。"
         }
       ],
       "handout": {
@@ -6592,7 +6599,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Their boss, Chief Bogo, makes them join a special program [[76|to fix]] their teamwork.",
-          "zh": "他们的上司牛局长（Chief Bogo）让他们参加一个特别的项目，来修补他们的团队合作。",
+          "zh": "他们的上司牛局长（Chief Bogo）让他们参加一个特别的项目，来解决他们团队合作中的问题。",
           "words": [
             {
               "w": "boss",
@@ -6624,7 +6631,7 @@ window.JINAN_PAPERS.push({
             {
               "g": "动词不定式·目的状语",
               "part": "to fix their teamwork",
-              "note": "第 76 空：句中谓语是 makes，fix 不能再作谓语；这里说明参加特别项目的目的（修补团队合作），所以用不定式 to fix 作目的状语。"
+              "note": "第 76 空：句中谓语是 makes，fix 不能再作谓语；这里说明参加特别项目的目的（解决团队合作中的问题），所以用不定式 to fix 作目的状语。"
             },
             {
               "g": "使役动词·make sb. do",
@@ -6902,7 +6909,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "So don't [[80|miss]] the wild ride!",
-          "zh": "所以，千万别错过这场疯狂之旅！",
+          "zh": "所以，别错过这场疯狂之旅！",
           "words": [
             {
               "w": "miss",
@@ -6948,7 +6955,8 @@ window.JINAN_PAPERS.push({
               "full of 充满",
               "teamwork n. 团队合作"
             ]
-          }
+          },
+          "stemZh": "第 73 空：这部电影______ (show) 一座满是会说话的动物的城市，并传递了关于团队合作的美好寓意。"
         },
         {
           "id": "74",
@@ -6968,7 +6976,8 @@ window.JINAN_PAPERS.push({
               "excited adj. 感到激动的",
               "adventure n. 冒险"
             ]
-          }
+          },
+          "stemZh": "第 74 空：如今，《疯狂动物城 2》带着又一段______ (excite) 冒险来了！"
         },
         {
           "id": "75",
@@ -6988,7 +6997,8 @@ window.JINAN_PAPERS.push({
               "police n. 警察",
               "friendship n. 友谊"
             ]
-          }
+          },
+          "stemZh": "第 75 空：警察______ (partner) 发现，他们的友谊还不够牢固。"
         },
         {
           "id": "76",
@@ -6999,7 +7009,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "knowledgePoint": "阅读填空 · 不定式表目的（fix → to fix）",
-          "analysis": "**① 句子结构**：主干 Their boss ... makes them join a special program（让他们参加一个特别的项目），“make sb do sth”中 join 已经是省略 to 的不定式；空格后是 their teamwork，空格引出参加项目的目的。\n**② 判断形式**：句子已有谓语 makes，空格处要用非谓语动词；“为了修补他们的团队合作”表示目的，用动词不定式 to do 作目的状语（也可理解为修饰 program 的定语：一个用来修补团队合作的项目）。\n**③ 得出答案**：fix → to fix。\n**④ 代入验证**：Their boss, Chief Bogo, makes them join a special program to fix their teamwork.（他们的上司牛局长让他们参加一个特别的项目，来修补他们的团队合作。）\n**结论**：官方答案：to fix。",
+          "analysis": "**① 句子结构**：主干 Their boss ... makes them join a special program（让他们参加一个特别的项目），“make sb do sth”中 join 已经是省略 to 的不定式；空格后是 their teamwork，空格引出参加项目的目的。\n**② 判断形式**：句子已有谓语 makes，空格处要用非谓语动词；“为了解决他们团队合作中的问题”表示目的，用动词不定式 to do 作目的状语（也可理解为修饰 program 的定语：一个用来解决团队合作问题的项目）。\n**③ 得出答案**：fix → to fix。\n**④ 代入验证**：Their boss, Chief Bogo, makes them join a special program to fix their teamwork.（他们的上司牛局长让他们参加一个特别的项目，来解决他们团队合作中的问题。）\n**结论**：官方答案：to fix。",
           "handout": {
             "core": "表示目的用不定式 to do：join a program to fix their teamwork。",
             "trap": "make sb do 中省略 to 的是 join，fix 前面不能省略 to。",
@@ -7008,7 +7018,8 @@ window.JINAN_PAPERS.push({
               "program n. 项目",
               "fix v. 修理；解决"
             ]
-          }
+          },
+          "stemZh": "第 76 空：他们的上司牛局长（Chief Bogo）让他们参加一个特别的项目，______ (fix) 他们团队合作中的问题。"
         },
         {
           "id": "77",
@@ -7028,7 +7039,8 @@ window.JINAN_PAPERS.push({
               "as ... as 和……一样",
               "moving adj. 感人的"
             ]
-          }
+          },
+          "stemZh": "第 77 空：《疯狂动物城 2》和______ (one) 部电影一样有趣、感人。"
         },
         {
           "id": "78",
@@ -7049,7 +7061,8 @@ window.JINAN_PAPERS.push({
               "mention v. 提到",
               "be from 来自"
             ]
-          }
+          },
+          "stemZh": "第 78 空：一位______广州的观众提到，这个故事让人感到温暖而真实。"
         },
         {
           "id": "79",
@@ -7069,7 +7082,8 @@ window.JINAN_PAPERS.push({
               "fall in love with 爱上",
               "since conj. 因为"
             ]
-          }
+          },
+          "stemZh": "第 79 空：“我相信更多年轻人______ (fall) 爱上它，因为它把欢笑和发人深省的寓意融合在了一起。”"
         },
         {
           "id": "80",
@@ -7080,7 +7094,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "knowledgePoint": "阅读填空 · 否定祈使句（don't + 动词原形）",
-          "analysis": "**① 句子结构**：So don't ___ the wild ride!，句子没有主语，以 don't 开头，是否定祈使句；空格是谓语动词，the wild ride 是宾语。\n**② 判断形式**：否定祈使句的结构是“Don't + 动词原形 + 其他”，所以 miss 用原形，不加 -s、-ed 或 -ing。\n**③ 得出答案**：miss → miss（保持原形）。\n**④ 代入验证**：So don't miss the wild ride!（所以，千万别错过这场疯狂之旅！）\n**结论**：官方答案：miss。",
+          "analysis": "**① 句子结构**：So don't ___ the wild ride!，句子没有主语，以 don't 开头，是否定祈使句；空格是谓语动词，the wild ride 是宾语。\n**② 判断形式**：否定祈使句的结构是“Don't + 动词原形 + 其他”，所以 miss 用原形，不加 -s、-ed 或 -ing。\n**③ 得出答案**：miss → miss（保持原形）。\n**④ 代入验证**：So don't miss the wild ride!（所以，别错过这场疯狂之旅！）\n**结论**：官方答案：miss。",
           "handout": {
             "core": "Don't + 动词原形：don't miss。",
             "trap": "括号里给了词不一定都要变形，don't 后面必须用原形。",
@@ -7089,7 +7103,8 @@ window.JINAN_PAPERS.push({
               "wild adj. 疯狂的",
               "ride n. 旅程"
             ]
-          }
+          },
+          "stemZh": "第 80 空：所以，别______ (miss) 这场疯狂之旅！"
         }
       ],
       "handout": {
@@ -7123,7 +7138,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-7",
-      "title": "第四部分 写作 · 第一节 情境运用（5 幅原卷插图看图写句）",
+      "title": "第四部分 写作 · 第一节 情境运用（看图写句子）",
       "type": "fill",
       "subtitle": "共5小题，每小题2分，满分10分。根据图片和对话情境，用一个完整的句子提问或应答。",
       "questions": [
@@ -7155,7 +7170,8 @@ window.JINAN_PAPERS.push({
               "do better in 在……方面做得更好",
               "be good at 擅长"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的。Emma 擅长跑步。"
         },
         {
           "id": "82",
@@ -7190,7 +7206,8 @@ window.JINAN_PAPERS.push({
               "medal n. 奖牌",
               "grow up 长大"
             ]
-          }
+          },
+          "stemZh": "A：Li Wei 长大后想当什么？\nB：______。"
         },
         {
           "id": "83",
@@ -7217,7 +7234,8 @@ window.JINAN_PAPERS.push({
               "half a cup of 半杯",
               "milk n. 牛奶"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：我们需要半杯。"
         },
         {
           "id": "84",
@@ -7246,7 +7264,8 @@ window.JINAN_PAPERS.push({
               "in 50 years 50 年后",
               "live longer 活得更久"
             ]
-          }
+          },
+          "stemZh": "A：______？\nB：是的，会有的。人们会活得更久。"
         },
         {
           "id": "85",
@@ -7278,7 +7297,8 @@ window.JINAN_PAPERS.push({
               "be going to 打算",
               "this weekend 这个周末"
             ]
-          }
+          },
+          "stemZh": "A：John，这个周末你打算做什么？\nB：______。"
         }
       ],
       "handout": {
@@ -7500,7 +7520,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "记忆中的那道菜；有回忆的菜",
             "inEssay": "My memory dish is my grandma's tomato and egg noodles.",
-            "inEssayZh": "我的记忆之味是奶奶做的西红柿鸡蛋面。"
+            "inEssayZh": "我记忆中的那道菜是奶奶做的西红柿鸡蛋面。"
           },
           {
             "w": "tomato and egg noodles",
@@ -7545,7 +7565,7 @@ window.JINAN_PAPERS.push({
             "pos": "phr.",
             "zh": "唤起（回忆）；使回想起",
             "inEssay": "This dish brings back a warm memory.",
-            "inEssayZh": "这道菜总能唤起一段温暖的回忆。"
+            "inEssayZh": "这道菜唤起了一段温暖的回忆。"
           },
           {
             "w": "have a fever",
@@ -7654,7 +7674,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "My Memory Dish",
-          "zh": "我的记忆之味",
+          "zh": "我记忆中的那道菜",
           "words": [
             {
               "w": "memory",
@@ -7671,7 +7691,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My memory dish is my grandma's tomato and egg noodles.",
-          "zh": "我的记忆之味是奶奶做的西红柿鸡蛋面。",
+          "zh": "我记忆中的那道菜是奶奶做的西红柿鸡蛋面。",
           "words": [
             {
               "w": "grandma",
@@ -7761,7 +7781,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This dish brings back a warm memory.",
-          "zh": "这道菜总能唤起一段温暖的回忆。",
+          "zh": "这道菜唤起了一段温暖的回忆。",
           "words": [
             {
               "w": "bring back",
@@ -7946,7 +7966,7 @@ window.JINAN_PAPERS.push({
           "stem": "假如你是李华，学校要举办“国际学生美食文化节”，来自不同国家的交换生们将分享他们的传统美食和背后的故事。作为活动组织者之一，请你以“My Memory Dish”为题，用英语写一篇短文，向外国小伙伴们介绍一道对你有特殊意义的菜肴（食物），用于学校活动的英文宣传册。\n内容包括：\n1. 描述一道你家的特色菜（食物）；\n2. 解释这道菜（食物）带给你什么样的回忆或感受；\n3. 说明这道菜（食物）对你的重要意义。\n写作要求：1. 文中应包括所给内容要点，可适当发挥，使文章连贯；2. 文中不得出现考生的真实姓名、校名等信息；3. 词数100左右，题目已给出，不计入总词数。",
           "answer": "My Memory Dish\n    My memory dish is my grandma's tomato and egg noodles. The noodles are soft, and the soup tastes sweet and sour. With red tomatoes and yellow eggs, the whole bowl looks colorful.\n    This dish brings back a warm memory. When I was eight, I had a high fever and couldn't eat anything. Grandma cooked a bowl of these noodles for me. After eating them, I felt much better and deeply loved.\n    To me, this dish is more than food. It is the taste of home and love. Now I'm learning to cook it myself, so that one day I can make it for Grandma.",
           "score": 25,
-          "knowledgePoint": "书面表达 · 介绍性短文（我的记忆之味：描述—回忆—意义）",
+          "knowledgePoint": "书面表达 · 介绍性短文（我记忆中的那道菜：描述—回忆—意义）",
           "analysis": "**① 审题**：为国际学生美食文化节的英文宣传册写稿，读者是外国交换生；题目 My Memory Dish 已给出，不计入词数；第一人称；描述用一般现在时、回忆用一般过去时；词数 100 左右；不得出现真实姓名、校名。\n**② 要点**：1. 描述一道家里的特色菜——奶奶的西红柿鸡蛋面：面软、汤酸甜、红西红柿配黄鸡蛋；2. 回忆或感受——八岁发高烧吃不下饭，奶奶煮了这碗面，吃完感觉好多了，也深深感到被爱；3. 重要意义——不只是食物，是家和爱的味道；现在学做，将来做给奶奶吃。\n**③ 结构**：三段对应三个要点，第 2 段用 This dish brings back a warm memory. 过渡，第 3 段用 To me, this dish is more than food. 升华。\n**④ 语言**：tastes sweet and sour、looks colorful（系动词 + 形容词）；With red tomatoes and yellow eggs, …；When I was eight, …；After eating them, I felt much better and deeply loved.；so that one day I can …。范文正文 104 词。",
           "handout": {
             "core": "三段写三个要点：菜是什么样 → 让我想起什么 → 对我意味着什么。",

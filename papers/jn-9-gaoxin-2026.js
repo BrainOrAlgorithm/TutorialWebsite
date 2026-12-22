@@ -6368,7 +6368,64 @@ window.JINAN_PAPERS.push({
               "for three years 三年之久"
             ]
           },
-          "stemZh": "A: ______？\nB: 我拥有它已经三年了。"
+          "stemZh": "A: ______？\nB: 我拥有它已经三年了。",
+          "sit": {
+            "en": "How long have you had the notebook?",
+            "zh": "你拥有这个笔记本多久了？",
+            "see": "图里是一个本子，封面上写着“笔记本”。",
+            "ask": "B 回答 for three years（三年了），是一段时间，所以 A 问的是“多久”，用 How long 开头。\nB 说的 it（它）就是图里的笔记本，问句里要写出 notebook（笔记本）。\nB 用了 have had（一直拥有），这是现在完成时，说的是从过去到现在一直这样。A 也要用 have + 过去分词（动词的一种变化形式，和 have 一起用）。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "问一段时间有多长，用 How long（多久）。"
+              ],
+              [
+                "have you",
+                "你",
+                "B 说的是 I have had，A 问对方，所以把 I（我）换成 you（你）。变成问句时，have 放到 you 前面。"
+              ],
+              [
+                "had",
+                "拥有",
+                "这里的 had 是 have（拥有）的过去分词。前面的 have 帮忙表示“从过去到现在”，后面的 had 才是“拥有”，两个都要写。"
+              ],
+              [
+                "the notebook",
+                "这个笔记本",
+                "notebook 是“笔记本”，由 note（笔记）和 book（本子）合成。the 指图里的这一本。"
+              ]
+            ],
+            "also": [
+              [
+                "How long have you had your notebook?",
+                "把 the 换成 your（你的）"
+              ],
+              [
+                "How long have you kept the notebook?",
+                "kept 是 keep（保存）的过去分词，keep 在这里是“保存着”"
+              ]
+            ],
+            "e": "不要写成 How long have you bought the notebook? buy（买）是一下子就做完的事，不能用来问“到现在有多久了”，要用 had（拥有）。也不要漏掉 had，写成 How long have you the notebook?",
+            "k": "问拥有多久：How long have you had + 东西?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ],
+              [
+                "notebook",
+                "n.",
+                "笔记本"
+              ],
+              [
+                "have",
+                "v.",
+                "拥有（过去分词 had）"
+              ]
+            ]
+          }
         },
         {
           "id": "77",
@@ -6389,7 +6446,8 @@ window.JINAN_PAPERS.push({
             "She learns English by using word cards.",
             "She studies English by making vocabulary cards.",
             "She studies English with word cards.",
-            "She studies English with flashcards."
+            "She studies English with flashcards.",
+            "She learns English by making flashcards."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · by doing 表方式（一般现在时三单）",
@@ -6403,7 +6461,73 @@ window.JINAN_PAPERS.push({
               "by doing sth 通过做某事"
             ]
           },
-          "stemZh": "A: Cathy 是怎样学习英语的？\nB: ______。"
+          "stemZh": "A: Cathy 是怎样学习英语的？\nB: ______。",
+          "sit": {
+            "en": "She studies English by making word cards.",
+            "zh": "她通过制作单词卡片学习英语。",
+            "see": "图里是一沓穿在一起的单词卡片。最上面一张写着字母 A 和 a，还画着一个苹果。",
+            "ask": "A 问 How does Cathy study English?（Cathy 是怎样学习英语的？）How（怎样）问的是方法。看图可以知道，她的方法是做单词卡片。\n说“通过做某事”，用 by + 动词的 -ing 形式。\nA 用的是 does … study，说的是平时的做法，所以 B 用一般现在时（说平时、经常的事）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Cathy。"
+              ],
+              [
+                "studies",
+                "学习",
+                "原形是 study（学习）。主语是 She（她），说的又是平时的事，所以动词要变。study 的最后是 d 加 y，要把 y 改成 i，再加 es。"
+              ],
+              [
+                "English",
+                "英语",
+                "English 是“英语”，第一个字母要大写。"
+              ],
+              [
+                "by making",
+                "通过制作",
+                "by 是“通过”，后面的动词要加 ing。make（制作）去掉最后的 e 再加 ing，写成 making。"
+              ],
+              [
+                "word cards",
+                "单词卡片",
+                "word 是“单词”，card 是“卡片”。卡片不止一张，所以 card 加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "She studies English by using word cards.",
+                "using 是 use（使用）的 -ing 形式，意思是“使用单词卡片”"
+              ],
+              [
+                "She learns English by making word cards.",
+                "learn 也是“学习”，主语是 She，所以加 s"
+              ],
+              [
+                "She studies English by making flashcards.",
+                "flashcard 也是“学习用的卡片”"
+              ]
+            ],
+            "e": "常见的错有两个：studies 写成 study 或 studys；by 后面写成 make。by 后面的动词要加 ing，写 making。",
+            "k": "回答方法：主语 + 动词 + by + 动词 -ing",
+            "w": [
+              [
+                "word card",
+                "phr.",
+                "单词卡片"
+              ],
+              [
+                "study",
+                "v.",
+                "学习"
+              ],
+              [
+                "by",
+                "prep.",
+                "通过（某种方法）"
+              ]
+            ]
+          }
         },
         {
           "id": "78",
@@ -6423,7 +6547,8 @@ window.JINAN_PAPERS.push({
             "He was reading People's Daily.",
             "He was sitting on a chair and reading a newspaper.",
             "He was sitting in a chair and reading a newspaper.",
-            "He was sitting on a chair reading a newspaper."
+            "He was sitting on a chair reading a newspaper.",
+            "He was reading a newspaper at that time."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 过去进行时",
@@ -6437,7 +6562,54 @@ window.JINAN_PAPERS.push({
               "was / were doing 过去进行时"
             ]
           },
-          "stemZh": "A: 昨晚 7 点 Frank 正在做什么？\nB: ______。"
+          "stemZh": "A: 昨晚 7 点 Frank 正在做什么？\nB: ______。",
+          "sit": {
+            "en": "He was reading a newspaper.",
+            "zh": "他当时正在看报纸。",
+            "see": "图里一个男孩坐在椅子上看报纸，报纸上写着“人民日报”。",
+            "ask": "A 问 What was Frank doing at 7 o'clock last night?（昨晚 7 点 Frank 正在做什么？）所以 B 要说 Frank 那时正在做什么。看图可以知道是看报纸。\nat 7 o'clock last night（昨晚 7 点）是过去的一个时刻。说过去某个时刻正在做的事，用过去进行时：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Frank。Frank 是男孩，用 He。"
+              ],
+              [
+                "was reading",
+                "当时正在看",
+                "看报纸、看书都用 read（读）。was 表示那是过去的事，reading 表示正在做。主语 He 只有一个人，所以用 was，不用 were。"
+              ],
+              [
+                "a newspaper",
+                "报纸",
+                "newspaper 是“报纸”，由 news（新闻）和 paper（纸）合成。只有一份，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Frank was reading a newspaper.",
+                "不用 He，直接写名字"
+              ],
+              [
+                "He was reading a newspaper at 7 o'clock last night.",
+                "把时间也写上，意思一样"
+              ]
+            ],
+            "e": "不要写成 He is reading a newspaper。A 问的是昨晚 7 点（was … doing），要用 was，不用 is。也不要写成 He was looking a newspaper，看报纸用 read（读）。",
+            "k": "过去某个时刻正在做：主语 + was / were + 动词 -ing",
+            "w": [
+              [
+                "newspaper",
+                "n.",
+                "报纸"
+              ],
+              [
+                "read a newspaper",
+                "phr.",
+                "看报纸"
+              ]
+            ]
+          }
         },
         {
           "id": "79",
@@ -6464,7 +6636,8 @@ window.JINAN_PAPERS.push({
             "Could you show me the way to the airport?",
             "Can you show me the way to the airport?",
             "Would you please tell me how to get to the airport?",
-            "Would you please tell me the way to the airport?"
+            "Would you please tell me the way to the airport?",
+            "Could you please show me the way to the airport?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 礼貌问路（Could you please tell me ...?）",
@@ -6479,7 +6652,64 @@ window.JINAN_PAPERS.push({
               "the way to ... 去……的路"
             ]
           },
-          "stemZh": "A: ______？\nB: 当然可以。直走，然后左转。你会看到它的。"
+          "stemZh": "A: ______？\nB: 当然可以。直走，然后左转。你会看到它的。",
+          "sit": {
+            "en": "Could you please tell me how to get to the airport?",
+            "zh": "请问你能告诉我怎么去机场吗？",
+            "see": "图里有一座楼，上面的牌子写着“机场”。楼旁边有一座高塔，天上有一架飞机。",
+            "ask": "B 回答 Sure（当然可以），说明 A 是在请 B 帮忙。\nB 接着说 Go straight and turn left（直走，然后左转），这是在指路，所以 A 是在问路。\nB 说 You will see it（你会看到它的），it（它）就是图里的机场，所以 A 问的是怎么去机场。",
+            "parts": [
+              [
+                "Could you please",
+                "请问你能",
+                "客气地请别人帮忙，用 Could you please …?。这里的 could 不是说过去，只是比 can（能）更客气。"
+              ],
+              [
+                "tell me",
+                "告诉我",
+                "tell 是“告诉”。前面有 Could you please，所以用动词原形（动词没有变化的样子），不加 to。me 是“我”，放在动词后面用 me，不用 I。"
+              ],
+              [
+                "how to get to",
+                "怎么去",
+                "how to + 动词原形，是“怎么做”。get to + 地点，是“到达某地”，to 不能少。"
+              ],
+              [
+                "the airport",
+                "机场",
+                "airport 是“机场”。问的是当地的那个机场，所以前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you tell me the way to the airport?",
+                "the way to + 地点，是“去某地的路”"
+              ],
+              [
+                "Could you tell me where the airport is?",
+                "where the airport is 是“机场在哪里”，is 要放在最后"
+              ]
+            ],
+            "e": "不要写成 Could you please tell me how can I get to the airport? 前面已经是问句了，后面这一段要把 I 放在 can 前面，写 how I can get；用 how to get 更简单。也不要漏掉 get to 的 to。",
+            "k": "客气地问路：Could you please tell me how to get to + 地点?",
+            "w": [
+              [
+                "airport",
+                "n.",
+                "机场"
+              ],
+              [
+                "get to",
+                "phr.",
+                "到达"
+              ],
+              [
+                "turn left",
+                "phr.",
+                "向左转"
+              ]
+            ]
+          }
         },
         {
           "id": "80",
@@ -6494,7 +6724,8 @@ window.JINAN_PAPERS.push({
             "What are the eyeglasses used for?",
             "What are these eyeglasses used for?",
             "What are glasses used to do?",
-            "What are the glasses used to do?"
+            "What are the glasses used to do?",
+            "What do people use glasses for?"
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般现在时被动语态问用途",
@@ -6508,7 +6739,59 @@ window.JINAN_PAPERS.push({
               "be used to do 被用来做……"
             ]
           },
-          "stemZh": "A: ______？\nB: 它们被用来帮助人们看得更清楚。"
+          "stemZh": "A: ______？\nB: 它们被用来帮助人们看得更清楚。",
+          "sit": {
+            "en": "What are glasses used for?",
+            "zh": "眼镜是用来做什么的？",
+            "see": "图里是一副眼镜。",
+            "ask": "B 回答 They are used to help people see more clearly（它们被用来帮助人们看得更清楚），说的是用途，所以 A 问的是“用来做什么”。\nThey（它们）就是图里的眼镜，问句里要写出 glasses（眼镜）。\nB 用了 are used，说的是一直都有的用途，所以 A 也用 are … used。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "问“用来做什么”，用 What（什么）开头。"
+              ],
+              [
+                "are",
+                "是",
+                "glasses（眼镜）是复数，所以用 are。变成问句时，are 放到 glasses 前面。"
+              ],
+              [
+                "glasses",
+                "眼镜",
+                "眼镜有两个镜片，所以英语里总是用复数 glasses。glass 不加 es 时，是“玻璃”或“玻璃杯”。"
+              ],
+              [
+                "used for",
+                "用来做",
+                "used 是 use（使用）的过去分词（动词的一种变化形式）。眼镜是被人用的，所以用 are used。be used for 是固定搭配，意思是“被用来做……”。"
+              ]
+            ],
+            "also": [
+              [
+                "What are these glasses used for?",
+                "加上 these（这些），指图里的这副眼镜"
+              ],
+              [
+                "What are glasses used to do?",
+                "be used to + 动词原形，也是“被用来做……”"
+              ]
+            ],
+            "e": "不要写成 What is glasses used for?，glasses（眼镜）是复数，要用 are。最后的 for 也不能漏，漏了就没有“用来做”的意思了。",
+            "k": "问用途：What + is / are + 东西 + used for?",
+            "w": [
+              [
+                "glasses",
+                "n.",
+                "眼镜"
+              ],
+              [
+                "be used for",
+                "phr.",
+                "被用来做……"
+              ]
+            ]
+          }
         }
       ],
       "handout": {

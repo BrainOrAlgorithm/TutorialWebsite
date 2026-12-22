@@ -19,7 +19,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "Ⅰ. 听力测试（1–20 题 · 官方答案 + 听前预测技巧）",
+      "title": "Ⅰ. 听力测试（1–20 题）",
       "type": "mcq",
       "subtitle": "共20小题。第一节（1–5）选出所听到的句子；6–20 题听对话或短文回答问题（从题干看，11–15 为同一段对话，16–20 为同一篇短文）。本站暂未附录音与听力原文。",
       "questions": [
@@ -1348,7 +1348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She met all of their needs!",
-          "zh": "她满足了所有人的需求！",
+          "zh": "她满足了他们所有的需求！",
           "words": [
             {
               "w": "meet one's needs",
@@ -1705,7 +1705,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 人物品质",
-          "analysis": "**① 读题**：人物性格推断题。要根据 Lucy 的所作所为概括她的品质，选项中的两个形容词都要能在文中找到依据。\n**② 定位**：第 1 段：她为生病、不开心或失去亲人的孩子缝毯子；第 3 段：“Lucy didn't just choose one. She met all of their needs!”（Lucy 没有只挑一条建议，她满足了所有人的需求！）第 4 段：“I love hearing their stories and getting to know them”；第 5 段：缝心是为了让孩子们知道自己被爱着。\n**③ 推理**：主动帮助身处困境的孩子 → kind（善良的）；满足每个人的需要、了解每个孩子的故事、按孩子的兴趣设计样式 → caring（关心他人的）。两个词都有依据 → 选项 C Kind and caring。\n**④ 排除**：A 项 Brave and clever（勇敢、聪明）——文中没有体现勇敢的事例；B 项 Beautiful and quiet（漂亮、安静）——文中没有描写她的外貌，也没有说她安静；D 项 Honest and polite（诚实、有礼貌）——文中没有相关事例。\n**结论**：Lucy 是一个善良、关心他人的女孩。官方答案：C。",
+          "analysis": "**① 读题**：人物性格推断题。要根据 Lucy 的所作所为概括她的品质，选项中的两个形容词都要能在文中找到依据。\n**② 定位**：第 1 段：她为生病、不开心或失去亲人的孩子缝毯子；第 3 段：“Lucy didn't just choose one. She met all of their needs!”（Lucy 没有只挑一条建议，她满足了他们所有的需求！）第 4 段：“I love hearing their stories and getting to know them”；第 5 段：缝心是为了让孩子们知道自己被爱着。\n**③ 推理**：主动帮助身处困境的孩子 → kind（善良的）；满足每个人的需要、了解每个孩子的故事、按孩子的兴趣设计样式 → caring（关心他人的）。两个词都有依据 → 选项 C Kind and caring。\n**④ 排除**：A 项 Brave and clever（勇敢、聪明）——文中没有体现勇敢的事例；B 项 Beautiful and quiet（漂亮、安静）——文中没有描写她的外貌，也没有说她安静；D 项 Honest and polite（诚实、有礼貌）——文中没有相关事例。\n**结论**：Lucy 是一个善良、关心他人的女孩。官方答案：C。",
           "handout": {
             "core": "性格题：每个形容词都要有原文事例支撑。",
             "trap": "积极的形容词看起来都“对”，但没有原文依据的就要排除。",
@@ -1762,7 +1762,7 @@ window.JINAN_PAPERS.push({
             "A": "小小行动，大大的爱",
             "B": "给予与索取",
             "C": "母亲与女儿",
-            "D": "毯子与生命"
+            "D": "毯子与生活"
           }
         }
       ],
@@ -1772,7 +1772,7 @@ window.JINAN_PAPERS.push({
           "故事线：现在（12 岁，为困境中的孩子缝毯子）→ 起因（四年前给朋友做生日礼物）→ 经过（妈妈网上发帖、满足 20 个孩子的需求、已做 800 多条）→ 细节（了解每个孩子、缝上手工心）→ 收获与感悟（朋友遍天下，小善举能改变生活）。",
           "数字推算题：现在的年龄 − 几年前 = 当时的年龄（12 − 4 = 8）；选项中原文直接出现的数字（4、12、20）多是干扰项。",
           "原因题抓表目的的结构：That's to let ... know ...（这是为了让……知道……）。",
-          "人物性格题要有事例支撑：帮助生病、伤心的孩子 + 满足所有人的需求 + 了解每个孩子 → kind and caring。",
+          "人物性格题要有事例支撑：帮助生病、伤心的孩子 + 满足孩子们所有的需求 + 了解每个孩子 → kind and caring。",
           "标题题抓中心句：Even the smallest act of kindness can change lives. → Small Action, Big Love。"
         ],
         "vocabulary": [
@@ -1852,7 +1852,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger.",
-          "zh": "这股潮流最初起源于一位美籍华人生活方式博主制作的一段 TikTok 短视频。",
+          "zh": "整个潮流最初起源于一位美籍华人生活方式博主制作的一段 TikTok 短视频。",
           "words": [
             {
               "w": "start with",
@@ -1866,8 +1866,8 @@ window.JINAN_PAPERS.push({
             },
             {
               "w": "Chinese-American",
-              "pos": "n.",
-              "zh": "美籍华人"
+              "pos": "adj.",
+              "zh": "美籍华人的"
             },
             {
               "w": "lifestyle",
@@ -2211,7 +2211,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 事件起因",
-          "analysis": "**① 读题**：细节理解题。问“Becoming Chinese”这股潮流是怎样开始的 → 找 started / began 等表示“起源”的词所在的句子。\n**② 定位**：第 2 段第 1 句：“The whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger.”（这股潮流最初起源于一位美籍华人生活方式博主制作的一段 TikTok 短视频。）第 3 句接着说她“simply shared some common Chinese daily habits in her life”（只是分享了自己生活中一些常见的中国日常习惯）。\n**③ 推理**：first started with = 题干 begin；a short TikTok video created by a Chinese-American lifestyle blogger + shared ... daily habits in her life = 选项 D A Chinese-American blogger posted her daily life video on TikTok（一位美籍华人博主在 TikTok 上发布了自己日常生活的视频）。\n**④ 排除**：A 项“外国游客在网上分享中国美食”——发视频的是美籍华人博主，不是外国游客，张冠李戴；B 项“许多外国学生在学校学习中国传统”——文中没有提到学校，无中生有；C 项“中国人向外国朋友介绍自己的生活方式”——原文的起点是一位博主在社交媒体上发视频，并不是中国人面对面向外国朋友介绍，与原文不符。\n**结论**：潮流始于一位美籍华人博主在 TikTok 上发布的日常生活视频。官方答案：D。",
+          "analysis": "**① 读题**：细节理解题。问“Becoming Chinese”这股潮流是怎样开始的 → 找 started / began 等表示“起源”的词所在的句子。\n**② 定位**：第 2 段第 1 句：“The whole trend first started with a short TikTok video created by a Chinese-American lifestyle blogger.”（整个潮流最初起源于一位美籍华人生活方式博主制作的一段 TikTok 短视频。）第 3 句接着说她“simply shared some common Chinese daily habits in her life”（只是分享了自己生活中一些常见的中国日常习惯）。\n**③ 推理**：first started with = 题干 begin；a short TikTok video created by a Chinese-American lifestyle blogger + shared ... daily habits in her life = 选项 D A Chinese-American blogger posted her daily life video on TikTok（一位美籍华人博主在 TikTok 上发布了自己日常生活的视频）。\n**④ 排除**：A 项“外国游客在网上分享中国食物”——发视频的是美籍华人博主，不是外国游客，张冠李戴；B 项“许多外国学生在学校学习中国传统”——文中没有提到学校，无中生有；C 项“中国人向外国朋友介绍自己的生活方式”——原文的起点是一位博主在社交媒体上发视频，并不是中国人面对面向外国朋友介绍，与原文不符。\n**结论**：潮流始于一位美籍华人博主在 TikTok 上发布的日常生活视频。官方答案：D。",
           "handout": {
             "core": "first started with = began with，紧跟其后的就是起因。",
             "trap": "A 项把“美籍华人博主”换成了“外国游客”，主体错了。",
@@ -2223,7 +2223,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "“Becoming Chinese”这股潮流是如何开始的？",
           "optionsZh": {
-            "A": "外国游客在网上分享中国美食。",
+            "A": "外国游客在网上分享中国食物。",
             "B": "许多外国学生在学校里学习中国传统。",
             "C": "中国人向外国朋友介绍自己的生活方式。",
             "D": "一位美籍华人博主在 TikTok 上发布了她的日常生活视频。"
@@ -2267,7 +2267,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "他们睡了很长时间，感觉更放松了。",
             "B": "他们过上了更健康、压力更小的生活。",
-            "C": "他们停止了自己的传统生活方式。",
+            "C": "他们放弃了自己的传统生活方式。",
             "D": "他们不再喝咖啡，开始喝枸杞茶。"
           }
         },
@@ -2617,12 +2617,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"While a picture may be worth 1,000 words, a soundscape is worth 1,000 pictures,\" Peter said.",
-          "zh": "“一幅图也许抵得上千言万语，而一段声景却抵得上一千幅图，”Peter 说。",
+          "zh": "“虽然一幅图也许抵得上一千个词，但一段声景抵得上一千幅图，”Peter 说。",
           "words": [
             {
               "w": "while",
               "pos": "conj.",
-              "zh": "然而；虽然（表对比）"
+              "zh": "虽然；尽管（用在句首）"
             },
             {
               "w": "be worth",
@@ -2634,7 +2634,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Our ears tell us the sound of every leaf and animal and speak to the natural sources (来源) of our lives, which may hold the secrets of love for all things, especially our own humanity.\"",
-          "zh": "“我们的耳朵让我们听到每一片树叶、每一种动物的声音，也让我们触及生命的自然本源；而这些本源中，或许藏着热爱万物——尤其是热爱我们自身人性——的秘密。”",
+          "zh": "“我们的耳朵让我们听到每一片树叶、每一种动物的声音，也与我们生命的自然本源对话；而这些本源中，或许藏着热爱万物——尤其是热爱我们自身人性——的秘密。”",
           "words": [
             {
               "w": "leaf",
@@ -3067,7 +3067,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "Perhaps it's hard to just listen when you can't help.",
-          "zh": "当你帮不上忙时，也许只是倾听会很难。"
+          "zh": "当你帮不上忙时，也许很难做到只是倾听。"
         },
         {
           "key": "E",
@@ -3184,7 +3184,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But sharing isn't always easy for everyone.",
-          "zh": "但分享并不是对每个人来说都很容易。",
+          "zh": "但分享并不总是对每个人来说都很容易。",
           "words": [
             {
               "w": "always",
@@ -3600,7 +3600,7 @@ window.JINAN_PAPERS.push({
           "answer": "F",
           "score": 2,
           "knowledgePoint": "七选五 · 段尾总结句（The good news is 转折）",
-          "analysis": "**① 空格位置**：第 2 段段尾。本段先给“分享”下定义，接着列举分享的种种难处；空格是本段的收尾句，要回应这些难处，并为下文“怎样练习分享”作铺垫。\n**② 线索**：空前：“But sharing isn't always easy for everyone. Maybe you don't like handing over a favorite book or letting others know how you feel. Or perhaps you find it hard to say \"no\" when friends ask to borrow your things.”（但分享并不是对每个人来说都很容易。也许你不喜欢把心爱的书交给别人……又或许，朋友要借你的东西时，你觉得很难说“不”。）——前面全是“难处”（相当于坏消息）。后文第 4 段问“So how can you practice sharing in daily life?”（那么在日常生活中该怎样练习分享呢？），说明分享是可以练习的。\n**③ 代入验证**：F 项“The good news is, this is a skill that you can learn gradually.”（好消息是，这是一项你可以逐渐学会的技能。）The good news is 与前面的种种难处形成转折；this 指代 sharing；learn gradually（逐渐学会）又与后文的 practice sharing 相呼应。连读：分享并不容易……好消息是，这是一项可以逐渐学会的技能。前后衔接自然。\n**④ 排除**：B 项“有些人比别人更擅长分享”只是换个说法重复“分享对有些人不容易”，没有回应难处，也引不出后文的“练习”；E 项虽然也说分享是一种技能，但它适合作全文的总结（见第 45 空），而且 F 项的 The good news is 必须紧跟“坏消息”，只有放在这里才说得通。\n**结论**：第 41 空用 F，把“难处”转向“可以学会”。官方答案：F。",
+          "analysis": "**① 空格位置**：第 2 段段尾。本段先给“分享”下定义，接着列举分享的种种难处；空格是本段的收尾句，要回应这些难处，并为下文“怎样练习分享”作铺垫。\n**② 线索**：空前：“But sharing isn't always easy for everyone. Maybe you don't like handing over a favorite book or letting others know how you feel. Or perhaps you find it hard to say \"no\" when friends ask to borrow your things.”（但分享并不总是对每个人来说都很容易。也许你不喜欢把心爱的书交给别人……又或许，朋友要借你的东西时，你觉得很难说“不”。）——前面全是“难处”（相当于坏消息）。后文第 4 段问“So how can you practice sharing in daily life?”（那么在日常生活中该怎样练习分享呢？），说明分享是可以练习的。\n**③ 代入验证**：F 项“The good news is, this is a skill that you can learn gradually.”（好消息是，这是一项你可以逐渐学会的技能。）The good news is 与前面的种种难处形成转折；this 指代 sharing；learn gradually（逐渐学会）又与后文的 practice sharing 相呼应。连读：分享并不容易……好消息是，这是一项可以逐渐学会的技能。前后衔接自然。\n**④ 排除**：B 项“有些人比别人更擅长分享”只是换个说法重复“分享对有些人不容易”，没有回应难处，也引不出后文的“练习”；E 项虽然也说分享是一种技能，但它适合作全文的总结（见第 45 空），而且 F 项的 The good news is 必须紧跟“坏消息”，只有放在这里才说得通。\n**结论**：第 41 空用 F，把“难处”转向“可以学会”。官方答案：F。",
           "handout": {
             "core": "The good news is 前面一定有“坏消息”（困难、问题）。",
             "trap": "E、F 都说分享是技能，要靠 The good news is 和 this 的指代来区分位置。",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mike: How about volunteering to clean up the beach?",
-          "zh": "Mike：去海滩做志愿者、清理垃圾怎么样？",
+          "zh": "Mike：当志愿者去清理海滩怎么样？",
           "words": [
             {
               "w": "How about doing sth?",
@@ -3936,7 +3936,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "补全对话 · 根据下文建议反推",
-          "analysis": "**① 空格位置**：对话第 4 轮，Sarah 回答 Mike 的特殊疑问句“what are you doing for the summer vacation?”（暑假你打算做什么？）。\n**② 线索**：空后：“I want to do something meaningful.”（我想做点有意义的事。）——只是一个笼统的愿望，没有具体安排；接着 Mike 提建议“How about volunteering to clean up the beach?”（去海滩做志愿者、清理垃圾怎么样？）——对方给出建议，说明 Sarah 还没有决定做什么。\n**③ 代入验证**：B 项“I haven't decided yet.”（我还没决定。）连读：“暑假你打算做什么？”——“我还没决定。我想做点有意义的事。”——“去海滩做志愿者怎么样？”问、答、建议环环相扣。\n**④ 排除**：A 项“I'm going shopping.”（我要去购物）和 C 项“I'll stay at home.”（我会待在家里）都是已经定好的安排，Mike 就没必要再提建议，而且购物、待在家都与“做有意义的事”不符；D 项“I hate traveling.”（我讨厌旅行）答非所问。\n**结论**：Sarah 还没决定暑假做什么，用 B。官方答案：B。",
+          "analysis": "**① 空格位置**：对话第 4 轮，Sarah 回答 Mike 的特殊疑问句“what are you doing for the summer vacation?”（暑假你打算做什么？）。\n**② 线索**：空后：“I want to do something meaningful.”（我想做点有意义的事。）——只是一个笼统的愿望，没有具体安排；接着 Mike 提建议“How about volunteering to clean up the beach?”（当志愿者去清理海滩怎么样？）——对方给出建议，说明 Sarah 还没有决定做什么。\n**③ 代入验证**：B 项“I haven't decided yet.”（我还没决定。）连读：“暑假你打算做什么？”——“我还没决定。我想做点有意义的事。”——“当志愿者去清理海滩怎么样？”问、答、建议环环相扣。\n**④ 排除**：A 项“I'm going shopping.”（我要去购物）和 C 项“I'll stay at home.”（我会待在家里）都是已经定好的安排，Mike 就没必要再提建议，而且购物、待在家都与“做有意义的事”不符；D 项“I hate traveling.”（我讨厌旅行）答非所问。\n**结论**：Sarah 还没决定暑假做什么，用 B。官方答案：B。",
           "handout": {
             "core": "下文有人给建议（How about ...?），说明上文的人还没主意。",
             "trap": "A、C 是具体计划，与后面的“想做有意义的事”和 Mike 的建议矛盾。",
@@ -3978,7 +3978,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "补全对话 · 回应建议",
-          "analysis": "**① 空格位置**：对话第 6 轮，Sarah 回应 Mike 的建议“How about volunteering to clean up the beach?”（去海滩做志愿者、清理垃圾怎么样？）。\n**② 线索**：How about ...? 是提建议，回答要表示接受或拒绝；空后“It's a good way to help the environment.”（这是保护环境的好办法。）是积极的评价，说明 Sarah 接受了建议。\n**③ 代入验证**：C 项“That's a great idea!”（真是个好主意！）连读：“去海滩做志愿者怎么样？”——“真是个好主意！这是保护环境的好办法。”态度一致，前后连贯。\n**④ 排除**：A 项“That sounds boring.”（听起来很无聊）、B 项“I'm too busy.”（我太忙了）、D 项“No, thanks.”（不了，谢谢）都表示拒绝，与后面的积极评价矛盾；而且 Sarah 刚说过自己还没决定、想做有意义的事，也不会说自己太忙。\n**结论**：Sarah 接受了建议，用 C。官方答案：C。",
+          "analysis": "**① 空格位置**：对话第 6 轮，Sarah 回应 Mike 的建议“How about volunteering to clean up the beach?”（当志愿者去清理海滩怎么样？）。\n**② 线索**：How about ...? 是提建议，回答要表示接受或拒绝；空后“It's a good way to help the environment.”（这是保护环境的好办法。）是积极的评价，说明 Sarah 接受了建议。\n**③ 代入验证**：C 项“That's a great idea!”（真是个好主意！）连读：“当志愿者去清理海滩怎么样？”——“真是个好主意！这是保护环境的好办法。”态度一致，前后连贯。\n**④ 排除**：A 项“That sounds boring.”（听起来很无聊）、B 项“I'm too busy.”（我太忙了）、D 项“No, thanks.”（不了，谢谢）都表示拒绝，与后面的积极评价矛盾；而且 Sarah 刚说过自己还没决定、想做有意义的事，也不会说自己太忙。\n**结论**：Sarah 接受了建议，用 C。官方答案：C。",
           "handout": {
             "core": "回应建议看后句的态度：积极评价 → 接受建议。",
             "trap": "D 项 No, thanks 是礼貌的拒绝，和后句“好办法”矛盾。",
@@ -4229,7 +4229,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Jason and his father made their way to a [[54|nearby]] building.",
-          "zh": "Jason 和父亲朝附近的一栋建筑跑去。",
+          "zh": "Jason 和父亲朝一栋附近的建筑走去。",
           "words": [
             {
               "w": "make one's way to",
@@ -4263,7 +4263,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Debris (碎片) was falling all over the place.",
-          "zh": "碎片落得到处都是。",
+          "zh": "到处都有碎片在往下落。",
           "words": [
             {
               "w": "debris",
@@ -4280,7 +4280,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Jason couldn't see his [[55|dad]] anymore.",
-          "zh": "Jason 再也看不见爸爸了。",
+          "zh": "Jason 已经看不见爸爸了。",
           "words": [
             {
               "w": "anymore",
@@ -4292,7 +4292,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He also realized that he wasn't getting to the building [[56|quickly]] enough.",
-          "zh": "他还意识到，自己往那栋楼跑得不够快。",
+          "zh": "他还意识到，自己往那栋楼去得不够快。",
           "words": [
             {
               "w": "get to",
@@ -4353,7 +4353,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He scrambled (爬) to the ditch and [[59|lay]] on the ground.",
-          "zh": "他爬进沟里，趴在了地上。",
+          "zh": "他爬到沟渠那里，趴在了地上。",
           "words": [
             {
               "w": "scramble",
@@ -4387,7 +4387,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "His heart was beating hard, and he was [[61|nervous]].",
-          "zh": "他的心怦怦直跳，非常紧张。",
+          "zh": "他的心怦怦直跳，他很紧张。",
           "words": [
             {
               "w": "beat",
@@ -4516,7 +4516,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He ran across the room and held dad in his arms.",
-          "zh": "他跑过房间，一把抱住了爸爸。",
+          "zh": "他跑过房间，把爸爸抱在怀里。",
           "words": [
             {
               "w": "run across",
@@ -4579,7 +4579,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "He did have a [[65|story]] to tell!",
-          "zh": "他这回可真有故事可讲了！",
+          "zh": "他确实有一个故事可讲了！",
           "words": [
             {
               "w": "story",
@@ -4740,7 +4740,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · nearby（紧急避险就近）",
-          "analysis": "**① 语境**：龙卷风要来了，爸爸停下车，让 Jason 赶快下车。“Jason and his father made their way to a ____ building.”（Jason 和父亲朝一栋____建筑走去。）\n**② 空格要求**：形容词，修饰 building。紧急情况下要尽快躲进离自己最近的建筑；后文“he wasn't getting to the building quickly enough”（他往那栋楼跑得不够快）也说明他们是想尽快躲进去。\n**③ 逐项辨析**：A. old 旧的、B. tall 高的、D. beautiful 漂亮的——建筑的新旧、高矮、美丑都与“紧急躲避”无关；C. nearby 附近的——龙卷风来袭时就近躲避最合理。只有 C 符合。\n**④ 代入验证**：Jason and his father made their way to a nearby building.（Jason 和父亲朝附近的一栋建筑跑去。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：龙卷风要来了，爸爸停下车，让 Jason 赶快下车。“Jason and his father made their way to a ____ building.”（Jason 和父亲朝一栋____建筑走去。）\n**② 空格要求**：形容词，修饰 building。紧急情况下要尽快躲进离自己最近的建筑；后文“he wasn't getting to the building quickly enough”（他往那栋楼去得不够快）也说明他们是想尽快躲进去。\n**③ 逐项辨析**：A. old 旧的、B. tall 高的、D. beautiful 漂亮的——建筑的新旧、高矮、美丑都与“紧急躲避”无关；C. nearby 附近的——龙卷风来袭时就近躲避最合理。只有 C 符合。\n**④ 代入验证**：Jason and his father made their way to a nearby building.（Jason 和父亲朝一栋附近的建筑走去。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "紧急避险 → 就近躲避 → nearby。",
             "trap": "tall 看似能形容建筑，但与“快躲起来”无关。",
@@ -4782,7 +4782,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "名词辨析 · 前后文复现（dad）",
-          "analysis": "**① 语境**：风越刮越猛，碎片落得到处都是。“Jason couldn't see his ____ anymore.”（Jason 再也看不见他的____了。）\n**② 空格要求**：名词。前后呼应：后文 Jason 走进那栋楼，“where he saw his dad”（在那里看到了爸爸）；爸爸也说“I couldn't find you anywhere just now!”（我刚才哪儿都找不到你！）——说明两人在风中走散了。\n**③ 逐项辨析**：A. car 汽车——车已经停在路上，他们弃车躲避，看不见车并不是重点；B. dad 爸爸——与后文父子重逢的情节呼应；C. way 路——couldn't see his way 虽能表示“看不清路”，但后文的线索是“找不到爸爸”；D. friend 朋友——文中没有朋友出现。只有 B 符合。\n**④ 代入验证**：Jason couldn't see his dad anymore.（Jason 再也看不见爸爸了。）\n**结论**：官方答案：B。",
+          "analysis": "**① 语境**：风越刮越猛，到处都有碎片在往下落。“Jason couldn't see his ____ anymore.”（Jason 已经看不见他的____了。）\n**② 空格要求**：名词。前后呼应：后文 Jason 走进那栋楼，“where he saw his dad”（在那里看到了爸爸）；爸爸也说“I couldn't find you anywhere just now!”（我刚才哪儿都找不到你！）——说明两人在风中走散了。\n**③ 逐项辨析**：A. car 汽车——车已经停在路上，他们弃车躲避，看不见车并不是重点；B. dad 爸爸——与后文父子重逢的情节呼应；C. way 路——couldn't see his way 虽能表示“看不清路”，但后文的线索是“找不到爸爸”；D. friend 朋友——文中没有朋友出现。只有 B 符合。\n**④ 代入验证**：Jason couldn't see his dad anymore.（Jason 已经看不见爸爸了。）\n**结论**：官方答案：B。",
           "handout": {
             "core": "后文 saw his dad / I couldn't find you → 两人走散了。",
             "trap": "C 项 way 语法可行，但与后文的线索不对应。",
@@ -4792,7 +4792,7 @@ window.JINAN_PAPERS.push({
               "all over the place 到处"
             ]
           },
-          "stemZh": "第 55 空：Jason 再也看不见他的______了。",
+          "stemZh": "第 55 空：Jason 已经看不见他的______了。",
           "optionsZh": {
             "A": "汽车",
             "B": "爸爸",
@@ -4824,7 +4824,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "副词辨析 · quickly enough",
-          "analysis": "**① 语境**：“He also realized that he wasn't getting to the building ____ enough. He was afraid the wind would pick him up ...”（他还意识到，自己往那栋楼去得不够____。他担心大风会把他卷起来……）\n**② 空格要求**：副词，放在 enough 前面（副词 + enough），修饰 getting to the building。龙卷风逼近，他担心来不及 → 速度“不够快”。\n**③ 逐项辨析**：A. slowly 慢慢地——“去得不够慢”不合逻辑；B. high 高——与“到达那栋楼”无关；C. quickly 快地——“去得不够快”，符合紧急情境；D. well 好——“到达得不够好”说不通。只有 C 符合。\n**④ 代入验证**：He also realized that he wasn't getting to the building quickly enough.（他还意识到，自己往那栋楼跑得不够快。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：“He also realized that he wasn't getting to the building ____ enough. He was afraid the wind would pick him up ...”（他还意识到，自己往那栋楼去得不够____。他担心大风会把他卷起来……）\n**② 空格要求**：副词，放在 enough 前面（副词 + enough），修饰 getting to the building。龙卷风逼近，他担心来不及 → 速度“不够快”。\n**③ 逐项辨析**：A. slowly 慢慢地——“去得不够慢”不合逻辑；B. high 高——与“到达那栋楼”无关；C. quickly 快速地——“去得不够快”，符合紧急情境；D. well 好——“到达得不够好”说不通。只有 C 符合。\n**④ 代入验证**：He also realized that he wasn't getting to the building quickly enough.（他还意识到，自己往那栋楼去得不够快。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "enough 放在副词后：quickly enough 足够快。",
             "trap": "A 项 slowly 与语境正好相反。",
@@ -4836,9 +4836,9 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 56 空：他还意识到，自己往那栋楼去得不够______。",
           "optionsZh": {
-            "A": "慢地",
-            "B": "高；高地",
-            "C": "快地；迅速地",
+            "A": "缓慢地",
+            "B": "高；高高地",
+            "C": "快速地；迅速地",
             "D": "好；令人满意地"
           }
         },
@@ -4881,7 +4881,7 @@ window.JINAN_PAPERS.push({
             "A": "叫；打电话",
             "B": "打扫；清洁",
             "C": "修理",
-            "D": "捡；挑选"
+            "D": "捡；拿起"
           }
         },
         {
@@ -4950,7 +4950,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · lie（躺）的过去式 lay",
-          "analysis": "**① 语境**：“He scrambled to the ditch and ____ on the ground. More debris flew overhead.”（他爬到沟里，____在地上。更多的碎片从他头顶上方飞过。）\n**② 空格要求**：不及物动词的过去式（与 scrambled 并列，一般过去时），后接 on the ground。遇到龙卷风时，正确的做法是在低洼处平躺或趴下，所以碎片才会从他头顶上方（overhead）飞过。\n**③ 逐项辨析**：A. lay 躺（lie 的过去式，lie—lay—lain）——主动趴在沟里躲避，符合情境；B. fell 摔倒（fall 的过去式）——表示意外跌倒，而他是主动爬到沟里躲避的；C. beat 敲打、D. hit 击打——都是及物动词，后面要接宾语，语义也不通。只有 A 符合。\n**④ 代入验证**：He scrambled to the ditch and lay on the ground.（他爬进沟里，趴在了地上。）\n**结论**：注意 lay 在这里是 lie（躺）的过去式，不是“放置”的 lay。官方答案：A。",
+          "analysis": "**① 语境**：“He scrambled to the ditch and ____ on the ground. More debris flew overhead.”（他爬到沟渠那里，____在地上。更多的碎片从他头顶上方飞过。）\n**② 空格要求**：不及物动词的过去式（与 scrambled 并列，一般过去时），后接 on the ground。遇到龙卷风时，正确的做法是在低洼处平躺或趴下，所以碎片才会从他头顶上方（overhead）飞过。\n**③ 逐项辨析**：A. lay 躺（lie 的过去式，lie—lay—lain）——主动趴在沟里躲避，符合情境；B. fell 摔倒（fall 的过去式）——表示意外跌倒，而他是主动爬到沟里躲避的；C. beat 敲打、D. hit 击打——都是及物动词，后面要接宾语，语义也不通。只有 A 符合。\n**④ 代入验证**：He scrambled to the ditch and lay on the ground.（他爬到沟渠那里，趴在了地上。）\n**结论**：注意 lay 在这里是 lie（躺）的过去式，不是“放置”的 lay。官方答案：A。",
           "handout": {
             "core": "lie（躺）的过去式是 lay：lie—lay—lain。",
             "trap": "fell 是意外摔倒，而 Jason 是主动趴下躲避。",
@@ -4960,7 +4960,7 @@ window.JINAN_PAPERS.push({
               "overhead adv. 在头顶上方"
             ]
           },
-          "stemZh": "第 59 空：他爬进沟里，______在地上。",
+          "stemZh": "第 59 空：他爬到沟渠那里，______在地上。",
           "optionsZh": {
             "A": "躺；趴（lie 的过去式）",
             "B": "落下；摔倒（fall 的过去式）",
@@ -5034,7 +5034,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "形容词辨析 · nervous（前后复现）",
-          "analysis": "**① 语境**：“His heart was beating hard, and he was ____. He had never been in a tornado before.”（他的心怦怦直跳，他很____。他以前从没遇到过龙卷风。）\n**② 空格要求**：形容词作表语，描写人物心情：心跳加速 + 第一次遇到龙卷风 → 紧张、害怕。下一段“Jason slowly raised his head and nervously looked around”中的 nervously 正是 nervous 的副词形式，前后呼应。\n**③ 逐项辨析**：A. upset 心烦的、难过的——侧重因事情不顺而难过，与心跳加速的紧张不符；B. crazy 疯狂的——不合情理；C. nervous 紧张的——与 heart beating hard、后文 nervously 都对应；D. strange 奇怪的——不能描写他此时的心情。只有 C 符合。\n**④ 代入验证**：His heart was beating hard, and he was nervous.（他的心怦怦直跳，非常紧张。）\n**结论**：官方答案：C。",
+          "analysis": "**① 语境**：“His heart was beating hard, and he was ____. He had never been in a tornado before.”（他的心怦怦直跳，他很____。他以前从没遇到过龙卷风。）\n**② 空格要求**：形容词作表语，描写人物心情：心跳加速 + 第一次遇到龙卷风 → 紧张、害怕。下一段“Jason slowly raised his head and nervously looked around”中的 nervously 正是 nervous 的副词形式，前后呼应。\n**③ 逐项辨析**：A. upset 心烦的、难过的——侧重因事情不顺而难过，与心跳加速的紧张不符；B. crazy 疯狂的——不合情理；C. nervous 紧张的——与 heart beating hard、后文 nervously 都对应；D. strange 奇怪的——不能描写他此时的心情。只有 C 符合。\n**④ 代入验证**：His heart was beating hard, and he was nervous.（他的心怦怦直跳，他很紧张。）\n**结论**：官方答案：C。",
           "handout": {
             "core": "前文 heart beating hard + 后文 nervously → nervous。",
             "trap": "upset 是“难过、心烦”，不是“紧张”。",
@@ -5118,7 +5118,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "副词辨析 · hardly（几乎不）",
-          "analysis": "**① 语境**：“What he saw was a great mess. Jason could ____ recognize the buildings in front of him.”（他看到的是一片狼藉。Jason ____认出眼前的建筑。）\n**② 空格要求**：副词，修饰 recognize。前一句 a great mess（一片狼藉）说明周围被破坏得面目全非 → 他“几乎认不出来”。\n**③ 逐项辨析**：A. almost 几乎——could almost recognize 意为“差不多能认出”，与一片狼藉的破坏程度不符；B. hardly 几乎不——几乎认不出，与 a great mess 吻合；C. easily 容易地、D. clearly 清楚地——都与“一片狼藉”矛盾。只有 B 符合。\n**④ 代入验证**：Jason could hardly recognize the buildings in front of him.（Jason 几乎认不出眼前的建筑了。）\n**结论**：官方答案：B。",
+          "analysis": "**① 语境**：“What he saw was a great mess. Jason could ____ recognize the buildings in front of him.”（他看到的是一片狼藉。Jason ____能认出眼前的建筑。）\n**② 空格要求**：副词，修饰 recognize。前一句 a great mess（一片狼藉）说明周围被破坏得面目全非 → 他“几乎认不出来”。\n**③ 逐项辨析**：A. almost 几乎——could almost recognize 意为“差不多能认出”，与一片狼藉的破坏程度不符；B. hardly 几乎不——几乎认不出，与 a great mess 吻合；C. easily 容易地、D. clearly 清楚地——都与“一片狼藉”矛盾。只有 B 符合。\n**④ 代入验证**：Jason could hardly recognize the buildings in front of him.（Jason 几乎认不出眼前的建筑了。）\n**结论**：官方答案：B。",
           "handout": {
             "core": "a great mess → could hardly recognize（几乎认不出）。",
             "trap": "almost（几乎）是肯定意义，hardly（几乎不）是否定意义。",
@@ -5128,7 +5128,7 @@ window.JINAN_PAPERS.push({
               "recognize v. 认出"
             ]
           },
-          "stemZh": "第 63 空：Jason ______认出眼前的建筑。",
+          "stemZh": "第 63 空：Jason ______能认出眼前的建筑。",
           "optionsZh": {
             "A": "几乎；差不多",
             "B": "几乎不",
@@ -5202,7 +5202,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "名词辨析 · tell a story",
-          "analysis": "**① 语境**：父子重逢，Jason 松了一口气，坐了下来。“He did have a ____ to tell!”（他确实有一个____可讲了！）\n**② 空格要求**：名词，与 tell 搭配（tell a story 讲故事）。他刚刚亲身经历了一场龙卷风，这段惊险的经历就是一个值得讲给别人听的故事；did 用来加强语气，意为“确实”。\n**③ 逐项辨析**：A. book 书——书是“读”的，不说 tell a book；B. joke 笑话——遭遇龙卷风是惊险的事，不是笑话；C. newspaper 报纸——不能“讲”；D. story 故事——tell a story 是固定搭配，也符合他刚刚的惊险经历。只有 D 符合。\n**④ 代入验证**：He did have a story to tell!（他这回可真有故事可讲了！）\n**结论**：官方答案：D。",
+          "analysis": "**① 语境**：父子重逢，Jason 松了一口气，坐了下来。“He did have a ____ to tell!”（他确实有一个____可讲了！）\n**② 空格要求**：名词，与 tell 搭配（tell a story 讲故事）。他刚刚亲身经历了一场龙卷风，这段惊险的经历就是一个值得讲给别人听的故事；did 用来加强语气，意为“确实”。\n**③ 逐项辨析**：A. book 书——书是“读”的，不说 tell a book；B. joke 笑话——遭遇龙卷风是惊险的事，不是笑话；C. newspaper 报纸——不能“讲”；D. story 故事——tell a story 是固定搭配，也符合他刚刚的惊险经历。只有 D 符合。\n**④ 代入验证**：He did have a story to tell!（他确实有一个故事可讲了！）\n**结论**：官方答案：D。",
           "handout": {
             "core": "tell a story 讲故事；did + 动词原形表示强调。",
             "trap": "tell a joke 也是搭配，但与惊险的经历不符。",
@@ -5261,7 +5261,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "A Good Read for a Passionate Reader",
-          "zh": "给热情读者的一本好书",
+          "zh": "给热爱阅读的人的一本好书",
           "words": [
             {
               "w": "read",
@@ -5278,12 +5278,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Xiao Ming is a big reader who loves exploring different kinds of books.",
-          "zh": "小明是个爱读书的人，喜欢探索各种各样的书。",
+          "zh": "小明是个非常爱读书的人，喜欢探索各种各样的书。",
           "words": [
             {
               "w": "reader",
               "pos": "n.",
-              "zh": "读者（a big reader 爱读书的人）"
+              "zh": "读者（a big reader 非常爱读书的人）"
             },
             {
               "w": "explore",
@@ -5558,7 +5558,8 @@ window.JINAN_PAPERS.push({
               "habit n. 习惯",
               "for years 多年来"
             ]
-          }
+          },
+          "stemZh": "第 66 空：多年来，他______ (develop) 良好的阅读习惯。"
         },
         {
           "id": "67",
@@ -5578,7 +5579,8 @@ window.JINAN_PAPERS.push({
               "novel n. 小说",
               "finish v. 完成"
             ]
-          }
+          },
+          "stemZh": "第 67 空：上周，他从写作业的时间里______ (steal) 一些时间，读完了一本小说。"
         },
         {
           "id": "68",
@@ -5598,7 +5600,8 @@ window.JINAN_PAPERS.push({
               "ancient adj. 古代的",
               "wonderful adj. 精彩的"
             ]
-          }
+          },
+          "stemZh": "第 68 空：这是一部关于中国古代的精彩______ (history) 小说。"
         },
         {
           "id": "69",
@@ -5618,7 +5621,8 @@ window.JINAN_PAPERS.push({
               "so ... that ... 如此……以至于……",
               "secretly adv. 偷偷地"
             ]
-          }
+          },
+          "stemZh": "第 69 空：他太入迷了，有一次在数学课上，他______ (secret) 在课桌底下看书。"
         },
         {
           "id": "70",
@@ -5638,7 +5642,8 @@ window.JINAN_PAPERS.push({
               "force sb. to do sth. 强迫某人做某事",
               "brave adj. 勇敢的"
             ]
-          }
+          },
+          "stemZh": "第 70 空：……一个男孩在魔法世界里迷了路，不得不逼着______ (he) 勇敢起来。"
         },
         {
           "id": "71",
@@ -5658,7 +5663,8 @@ window.JINAN_PAPERS.push({
               "imagination n. 想象力",
               "day by day 一天天地"
             ]
-          }
+          },
+          "stemZh": "第 71 空：他认为读这类书能帮助人一天______一天地培养想象力。"
         },
         {
           "id": "72",
@@ -5678,7 +5684,8 @@ window.JINAN_PAPERS.push({
               "mystery n. 推理（悬疑）作品",
               "detective n. 侦探"
             ]
-          }
+          },
+          "stemZh": "第 72 空：昨天，老师让他在课堂上______介绍一本推理小说。"
         },
         {
           "id": "73",
@@ -5698,7 +5705,8 @@ window.JINAN_PAPERS.push({
               "alien n. 外星人",
               "even adv. 甚至"
             ]
-          }
+          },
+          "stemZh": "第 73 空：大多数同学都说读过，______有一个女孩甚至分享说，她刚读完一本科幻小说……"
         },
         {
           "id": "74",
@@ -5718,7 +5726,8 @@ window.JINAN_PAPERS.push({
               "attack v. 攻击；进攻",
               "earth n. 地球"
             ]
-          }
+          },
+          "stemZh": "第 74 空：……一本讲外星人计划______ (attack) 地球的科幻小说。"
         },
         {
           "id": "75",
@@ -5738,7 +5747,8 @@ window.JINAN_PAPERS.push({
               "talk about 谈论",
               "exchange thoughts 交流想法"
             ]
-          }
+          },
+          "stemZh": "第 75 空：学生们______ (talk) 有趣的故事时，老师走进了教室。"
         }
       ],
       "handout": {
@@ -5954,7 +5964,8 @@ window.JINAN_PAPERS.push({
               "ever adv. 曾经",
               "heard（hear 的过去分词）"
             ]
-          }
+          },
+          "stemZh": "汉译英：Peter 曾经听说过这本书吗？"
         },
         {
           "id": "82",

@@ -19,7 +19,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "第一部分 听力（1–20 题 · 听前预测技巧）",
+      "title": "第一部分 听力（1–20 题）",
       "type": "mcq",
       "subtitle": "共四节20小题，每小题1.5分，满分30分。本卷未附录音、听力原文与听力答案，本部分暂不判分，可用题干练习听前预测。",
       "questions": [
