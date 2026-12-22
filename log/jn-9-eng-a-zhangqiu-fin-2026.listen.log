@@ -1,0 +1,14 @@
+jn-9-eng-a-zhangqiu-fin-2026: 245 clips, 234 pass at once
+  seed 1: 11 tried, 1 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 1 now pass
+LISTEN jn-9-eng-a-zhangqiu-fin-2026: clips 245 first 234 other seed 3 left 9
+LEFT s 21fe7126 | For more information, please visit www dot teenlife dot com. | For more information, please visit www.teenlife.com. / For more information, please visit www.teenlife.com. | 0.103 []
+LEFT s 476e0964 | After cycling 1,328 kilometers in 15 days, Ding Wenxin arrived in Beijing on August 17th, 2024, to begin his university life. | After cycling 1,328 km in 15 days, Ding Wenxin arrived in Beijing on August 17, 2024, to begin his university life. / After cycling 1,328 kilometers in 15 days, Ding Wenshin arrived in Beijing on August 17, 2024, to begin his university life. | 0.03 []
+LEFT s 86350da5 | After being accepted, he planned to start his college life in a special way, riding to the university. | After being accepted, he planned to start his college life in a special way, writing to the university. / After being accepted, he planned to start his college life in a special way, writing to the university. | 0.014 []
+LEFT s 3374ae96 | Recently, Jinan Metro Line 8 has been opened to the public, becoming a bright new link connecting Downtown Jinan with Zhangqiu District. | Recently, Jinan Metro Line 8 has been open to the public, becoming a bright new link connecting downtown Jinan with Jiangqiu District. / Recently, Jinan Metro Line 8 has been open to the public, becoming a bright new link connecting downtown Jinan with Jiangqiu District. | 0.042 []
+LEFT s 1eb797dc | It only takes about 25 minutes to go from Xingcun Station in Licheng District to Zhangqiu, which saves nearly an hour compared with driving. | It only takes about 25 minutes to go from Xinswen Station in Licheng District to Zhangqiao, which saves nearly an hour compared with driving. / It only takes about 25 minutes to go from Xinxuan Station in Licheng District to Jiangxiu, which saves nearly an hour compared with driving. | 0.057 []
+LEFT s c4119e28 | It connects Zhangqiu's famous scenic spots, such as Mingshui Ancient City and Longshan Cultural Site, with Jinan's urban area. | It connects Jiang Chiu's famous scenic spots, such as Mingxue ancient city and Longshan cultural site, with Jinan's urban area. / It connects Zhangqiu's famous scenic spots, such as Mingxue Ancient City and Lungshan Cultural Site, with Jinan's urban area. | 0.044 []
+LEFT s be985ba0 | Riding to school is good for your health. | Writing to school is good for your health. / Writing to school is good for your health. | 0.038 []
+LEFT s 446c3c62 | We love Ms. Li for the way she teaches. | We love Ms. Ley for the way she teaches. / We love Ms. Le for the way she teaches. | 0.042 []
+LEFT s 3eb06363 | Although he was tired, he kept riding. | Although he was tired, he kept writing. / Although he was tired, he kept writing. | 0.04 []
