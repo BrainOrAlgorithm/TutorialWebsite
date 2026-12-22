@@ -1240,7 +1240,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Then he put <u>it</u> in his pocket and started to read his newspaper again.",
-          "zh": "然后他把它（那封信）放进口袋里，又接着看起报纸来。",
+          "zh": "然后他把它放进口袋里，又接着看起报纸来。",
           "words": [
             {
               "w": "pocket",

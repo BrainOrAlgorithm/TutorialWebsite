@@ -3151,7 +3151,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But that hasn't stopped scientists from trying to create <u>them</u>.",
-          "zh": "但这并没有阻止科学家们尝试创造出它们（会发光的植物）。",
+          "zh": "但这并没有阻止科学家们尝试创造出它们。",
           "words": [
             {
               "w": "stop sb from doing sth",

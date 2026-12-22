@@ -2007,7 +2007,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "<u>They</u> could never go shopping or visit parks by themselves before, but now their guide dogs walk in front of them carefully.",
-          "zh": "他们（盲人）以前从来不能独自去购物或逛公园，但现在他们的导盲犬会小心地走在他们前面。",
+          "zh": "他们以前从来不能独自去购物或逛公园，但现在他们的导盲犬会小心地走在他们前面。",
           "words": [
             {
               "w": "go shopping",

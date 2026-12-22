@@ -2183,7 +2183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The app recommended (推荐) just <u>that</u>, alongside other cool cultural spots and local dishes.",
-          "zh": "这款应用恰恰推荐了这一项（去雁门关），此外还推荐了其他很棒的文化景点和当地美食。",
+          "zh": "这款应用恰恰推荐了这一项，此外还推荐了其他很棒的文化景点和当地美食。",
           "words": [
             {
               "w": "recommend",

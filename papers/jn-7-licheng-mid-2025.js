@@ -1470,7 +1470,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "<u>They</u> are on the whiteboard.",
-          "zh": "它们（规则）就写在白板上。",
+          "zh": "它们就写在白板上。",
           "words": [
             {
               "w": "whiteboard",

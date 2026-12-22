@@ -43,6 +43,28 @@
     });
   }
   // data/en/<id>.js：英语每道题的线索对应、选项讲解、完形的单词和例句
+  // 旧讲解里的行话换成零基础也能懂的说法（新讲法的稿子本来就不写这些词）
+  const PLAIN = [
+    [/(没有(?:提|说|写|讲|建议|比较|出现|这|交代|涉及)[^。；\n，]*)，(?:属于|是|完全是|纯属)?[“]?无中生有[”]?/g, "$1"], [/只说([^，。；]{1,8}?)(?:是|属于)以偏概全/g, "只说$1，就只说了一部分"],
+    [/原词、同义词或反义词复现/g, "同一个词、意思相近或相反的词"], [/原词(?:复现)?(?:或|与|和|、)同义(?:词)?复现/g, "相同或意思相近的词"], [/([两二三四多几\d])次原词复现/g, "同一个词出现$1次，"],
+    [/同义或原词复现|原词或同义复现/g, "相同或意思相近的词"], [/同义(?:词)?复现/g, "换个说法再次出现"], [/多次(?:原词)?复现/g, "多次出现"], [/复现讲义/g, "词语重复讲义"], [/上文(?:原词)?复现/g, "上文出现过"],
+    [/(与|和)([^，。；：\n与和]{2,60}?) ?原词复现/g, "$1$2 是同一个词"], [/(与|和)((?:前|后|上|下|段|选项)[^，。；：\n与和]{2,60}?) ?复现/g, "$1$2 是同一个词"],
+    [/原词复现与代词衔接/g, "同一个词再次出现，代词接着上文"],
+    [/原词、同根词或同义词复现/g, "相同的词、同一家族的词或意思相近的词"],
+    [/原词复现(?:或|和)(?:简单)?同义(?:替换|转换)/g, "用原来的词，或者换一个意思相近的词"], [/同根复现/g, "是同一家族的词"],
+    [/([A-Za-z’'ʼ”"）]) ?原词复现/g, "$1 再次出现"], [/(句|文|段|中|里)原词复现/g, "$1再次出现"], [/原词复现线索/g, "同一个词再次出现的线索"], [/原词复现/g, "同一个词再次出现"], [/复现(?= ?[A-Za-z“])/g, "又用了"], [/复现词/g, "再次出现的词"], [/复现型/g, "照搬型"], [/复现与指代/g, "词的重复和代词所指"], [/复现/g, "再次出现"],
+    [/同义(?:替换|转换)为/g, "换了一种说法，变成"], [/(注意|找|抓|警惕|理解|掌握)同义(?:替换|转换)/g, "$1意思相同、说法不同的词"], [/同义(?:替换|转换)是/g, "意思相同、说法不同的词是"], [/的同义(?:替换|转换)/g, "的另一种说法"], [/同义(?:替换|转换)/g, "意思相同、说法不同"],
+    [/首尾呼应/g, "开头和结尾互相对应"], [/承上启下/g, "连接上文和下文"],
+    [/(?:属于|是)?张冠李戴(?:式|型|类)?的?(干扰项|选项|陷阱)/g, "是弄错了对象的$1"], [/([，—：])\s*(?:是|属于|都是|也是)?张冠李戴(?=[，。；、”（\n]|$)/g, "$1把甲的事说成了乙的事"], [/张冠李戴/g, "弄错对象"],
+    [/(?:属于|是)([“”]?)以偏概全([“”]?)/g, "只说了一部分"], [/以偏概全/g, "只说了一部分"], [/(?:又|都|就)?(?:是|属于)([“]?)无中生有([”]?)/g, "原文没有说过"], [/无中生有/g, "原文没有说过"], [/偷换概念/g, "把一个东西换成了另一个"],
+    [/合适的指代对象/g, "它能指的词"], [/ ?的指代对象/g, "所指的词"], [/指代对象/g, "所指的词"],
+    [/可以回指的名词/g, "能被代词代替的名词"], [/回指词/g, "代替前文的词"], [/(要|能|可以|用来|用 [A-Za-z]+ )回指/g, "$1指"], [/回指/g, "指的是"],
+  ];
+  const plain = (t) => (typeof t === "string" && /复现|同义|呼应|承上|张冠|以偏|无中|偷换|指代对象|回指/.test(t) ? PLAIN.reduce((x, [re, to]) => x.replace(re, to), t) : t);
+  function plainEn(p) {
+    const deep = (v) => (typeof v === "string" ? plain(v) : Array.isArray(v) ? v.map(deep) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, deep(x)])) : v);
+    (p.sections || []).forEach((s) => { if (s.handout) s.handout = deep(s.handout); (s.questions || []).forEach((q) => { if (q.analysis) q.analysis = deep(q.analysis); }); });
+  }
   function applyEn(p) {
     const a = (window.QC_EN || {})[p.id]; if (!a) return;
     (p.sections || []).forEach((s) => {
@@ -56,7 +78,7 @@
     if (p._full && (p._ready || p._extra)) { window.QCCore.normalizePaper(p); return Promise.resolve(p); }
     if (pending.has(id)) return pending.get(id);
     const job = Promise.all([p._full ? null : script(`${p.src}?v=${p.v}`), p.vis ? script(`data/vis/${id}.js?v=${p.v}`) : null, p.ana ? script(`analysis/${id}.js?v=${p.ana}`).catch(() => null) : null, p.en ? script(`data/en/${id}.js?v=${p.en}`).catch(() => null) : null])
-      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; applyAna(p); window.QCCore.normalizePaper(p); applyEn(p); pending.delete(id); return p; })
+      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; applyAna(p); window.QCCore.normalizePaper(p); if (/英语/.test(p.subject || "")) plainEn(p); applyEn(p); pending.delete(id); return p; })
       .catch((e) => { pending.delete(id); throw e; });
     pending.set(id, job);
     return job;
