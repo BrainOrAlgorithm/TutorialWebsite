@@ -1,0 +1,152 @@
+{
+ "id": "R-064",
+ "unknown": [
+  "mooncakes=mˈuŋkAks"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "pour",
+   "pos": "",
+   "key": "pour",
+   "text": "pour.",
+   "ps": "pˈɔɹ .",
+   "file": "audio/w/pour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "might",
+   "pos": "modal v.",
+   "key": "might",
+   "text": "might.",
+   "ps": "mˈIt .",
+   "file": "audio/w/might.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as ... as one can",
+   "pos": "phr.",
+   "key": "as-as-one-can~e1c4d2f7",
+   "text": "as something as one can.",
+   "ps": "ˌæz sˈʌmθˌɪŋ ˌæz wˈʌn kˈæn .",
+   "file": "audio/w/as-as-one-can~e1c4d2f7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play a part in",
+   "pos": "phr.",
+   "key": "play-a-part-in",
+   "text": "play a part in.",
+   "ps": "plˈA ɐ pˈɑɹt ˈɪn .",
+   "file": "audio/w/play-a-part-in.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Fritz thinks it's because people could change it by themselves.",
+   "key": "02109f7c",
+   "text": "Fritz thinks it's because people could change it by themselves.",
+   "file": "audio/s/R-064/02109f7c.opus",
+   "ps": "fɹˈɪts θˈɪŋks ɪts bəkˈʌz pˈipᵊl kʊd ʧˈAnʤ ɪt bI ðəmsˈɛlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are your gloves made of cotton?",
+   "key": "a10128d8",
+   "text": "Are your gloves made of cotton?",
+   "file": "audio/s/R-064/a10128d8.opus",
+   "ps": "ˌɑɹ jʊɹ ɡlˈʌvz mˌAd ʌv kˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Toddler was different.",
+   "key": "076f2ad7",
+   "text": "Toddler was different.",
+   "file": "audio/s/R-064/076f2ad7.opus",
+   "ps": "tˈɑdləɹ wʌz dˈɪfəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Unfortunately, we have actually lost nearly 90% of the wetlands in the last 100 years, three times faster than forests.",
+   "key": "eabe8b80",
+   "text": "Unfortunately, we have actually lost nearly 90% of the wetlands in the last 100 years, three times faster than forests.",
+   "file": "audio/s/R-064/eabe8b80.opus",
+   "ps": "ˌʌnfˈɔɹʧᵊnətli , wi hæv ˈækʧəwəli lˈɔst nˈɪɹli nˈInti pəɹsˈɛnt ʌv ðə wˈɛtlˌændz ɪn ðə lˈæst wˈʌn hˈʌndɹəd jˈɪɹz , θɹˈi tˈImz fˈæstəɹ ðən fˈɔɹəsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dialogue · Ways to Memorize English Words",
+   "key": "a2d90a06",
+   "text": "Dialogue. Ways to Memorize English Words.",
+   "file": "audio/s/R-064/a2d90a06.opus",
+   "ps": "dˈIəlˌɔɡ . wˈAz tə mˈɛməɹˌIz ˈɪŋɡlɪʃ wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My family photo I'm Lucy from the USA.",
+   "key": "8136ac2b",
+   "text": "My family photo I'm Lucy from the USA.",
+   "file": "audio/s/R-064/8136ac2b.opus",
+   "ps": "mˌI fˈæmᵊli fˈOTˌO ˌIm lˈusi fɹʌm ðə jˌuˌɛsˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We took many photos on the last day of camp.",
+   "key": "855b93c8",
+   "text": "We took many photos on the last day of camp.",
+   "file": "audio/s/R-064/855b93c8.opus",
+   "ps": "wˌi tˈʊk mˈɛni fˈOTˌOz ˌɔn ðə lˈæst dˈA ʌv kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please look at the family photo on the wall.",
+   "key": "2a1ced38",
+   "text": "Please look at the family photo on the wall.",
+   "file": "audio/s/R-064/2a1ced38.opus",
+   "ps": "plˈiz lˈʊk æt ðə fˈæmᵊli fˈOTˌO ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In a well-written sentence, every word should serve a purpose and be in the right place.",
+   "key": "5891d8d3",
+   "text": "In a well-written sentence, every word should serve a purpose and be in the right place.",
+   "file": "audio/s/R-064/5891d8d3.opus",
+   "ps": "ɪn ɐ wˌɛlɹˈɪtᵊn sˈɛntᵊns , ˈɛvəɹi wˈɜɹd ʃˌʊd sˈɜɹv ɐ pˈɜɹpəs ænd bi ɪn ðə ɹˈIt plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They also learn about Chinese culture through (通过) fun activities like learning kung fu and making mooncakes.",
+   "key": "687e6602",
+   "text": "They also learn about Chinese culture through fun activities like learning kung fu and making mooncakes.",
+   "file": "audio/s/R-064/687e6602.opus",
+   "ps": "ðˌA ˈɔlsO lˈɜɹn əbˈWt ʧˌInˈiz kˈʌlʧəɹ θɹu fˈʌn æktˈɪvəTiz lˈIk lˈɜɹnɪŋ kˈʊŋ fˈu ænd mˈAkɪŋ mˈuŋkAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To change their ideas, the children's mum had a good idea—she cut hard, colourful paper with scissors and glued the paper together.",
+   "key": "ad1ffd85",
+   "text": "To change their ideas, the children's mum had a good idea, she cut hard, colourful paper with scissors and glued the paper together.",
+   "file": "audio/s/R-064/ad1ffd85.opus",
+   "ps": "tə ʧˈAnʤ ðɛɹ Idˈiəz , ðə ʧˈɪldɹᵊnz mˈʌm hæd ɐ ɡˈʊd Idˈiə , ʃi kˈʌt hˈɑɹd , kˈʌləɹfᵊl pˈApəɹ wɪð sˈɪzəɹz ænd ɡlˈud ðə pˈApəɹ təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Also known as throat singing, khoomei is a traditional singing technique in which one singer can produce two or more sounds at the same time.",
+   "key": "181f533e",
+   "text": "Also known as throat singing, khoomei is a traditional singing technique in which one singer can produce two or more sounds at the same time.",
+   "file": "audio/s/R-064/181f533e.opus",
+   "ps": "ˈɔlsO nˈOn æz θɹˈOt sˈɪŋɪŋ , hˈumA ɪz ɐ tɹədˈɪʃᵊnəl sˈɪŋɪŋ tɛknˈik ɪn wˌɪʧ wˈʌn sˈɪŋəɹ kæn pɹədˈus tˈu ɔɹ mˈɔɹ sˈWndz æt ðə sˈAm tˈIm ."
+  }
+ ]
+}
