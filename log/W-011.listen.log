@@ -1,0 +1,7 @@
+W-011: 155 clips, 153 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN W-011: clips 155 first 153 other seed 0 left 2
+LEFT w calf | calf. | Next word, CAF. / Next word, calf. | 0.0 []
+LEFT w car | car. | Next word / Next word. | 1.0 []
