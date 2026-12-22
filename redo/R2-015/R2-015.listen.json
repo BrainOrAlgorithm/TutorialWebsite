@@ -1,0 +1,304 @@
+{
+"id": "R2-015",
+"clips": [
+{
+"kind": "w",
+"key": "belong",
+"text": "belong.",
+"ps": "bəlˈɔŋ .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word. Belong.",
+"Next word. Belong."
+],
+"said": "b ᵻ l ɑː ŋ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.73,
+"peak": -7.9,
+"level": -21.7,
+"head": -140.0,
+"tail": -82.8,
+"floor": -140.0,
+"pause": 0.01,
+"click": 18.8,
+"blip": 0
+},
+{
+"kind": "w",
+"key": "get-wrong~9ee1808a",
+"text": "get something wrong.",
+"ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɔŋ .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word, get something wrong.",
+"Next word, get something wrong."
+],
+"said": "ɡ ɛ t s ʌ m θ ɪ ŋ ɹ ɑː ŋ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.17,
+"peak": -7.5,
+"level": -21.8,
+"head": -140.0,
+"tail": -83.3,
+"floor": -140.0,
+"pause": 0.02,
+"click": 22.3,
+"blip": 0
+},
+{
+"kind": "w",
+"key": "the",
+"text": "the.",
+"ps": "ðˈʌ .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word, the.",
+"Next word, the."
+],
+"said": "ð ʌ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.58,
+"peak": -7.4,
+"level": -21.6,
+"head": -140.0,
+"tail": -83.4,
+"floor": -140.0,
+"pause": 0.01,
+"click": 18.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "13e8fa0c",
+"text": "After dinner Max starts cleaning the table, but Grandma stops him.",
+"ps": "ˈæftəɹ dˈɪnəɹ mˈæks stˈɑɹts klˈinɪŋ ðə tˈAbᵊl , bˌʌt ɡɹˈændmˌɑ stˈɑps hˌɪm .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"After dinner, Max starts cleaning the table, but Grandma stops him."
+],
+"said": "æ f t ɚ d ɪ n ɚ m æ k s t ɑːɹ t s k l iː n ɪ ŋ ð ə t eɪ b əl b ʌ t ɡ ɹ æ n d m ɑː s t ɑː p s h ɪ m",
+"diff": [
+[
+"mˈæks",
+3,
+"s",
+"-",
+-4.9
+]
+],
+"weak": 4.9,
+"bad": [],
+"dur": 3.85,
+"peak": -3.0,
+"level": -21.9,
+"head": -72.8,
+"tail": -87.7,
+"floor": -86.9,
+"pause": 0.05,
+"click": 30.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "33b781aa",
+"text": "Cost: $7.50 a time.",
+"ps": "kˈɔst :  sˈɛvən dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"cost, $7.50 a time."
+],
+"said": "k ɑː s t s ɛ v ə n d ɑː l ɚ z æ n d f ɪ f t i s ɛ n t s ɐ t aɪ m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.9,
+"peak": -5.6,
+"level": -22.0,
+"head": -67.2,
+"tail": -85.1,
+"floor": -92.7,
+"pause": 0.15,
+"click": 12.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "57cb34f8",
+"text": "It is big and modern.",
+"ps": "ˌɪt ɪz bˈɪɡ ænd mˈɑdəɹn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"It is big and modern."
+],
+"said": "ɪ ɾ ɪ z b ɪ ɡ æ n d m ɑː d ɚ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.45,
+"peak": -9.7,
+"level": -21.9,
+"head": -64.2,
+"tail": -81.0,
+"floor": -101.1,
+"pause": 0.08,
+"click": 15.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "7a4c743d",
+"text": "Li: We live and learn.",
+"ps": "lˈi : wˌi lˈɪv ænd lˈɜɹn .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Lee, we live and learn."
+],
+"said": "l iː w iː l ɪ v æ n l ɜː n d",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 1.5,
+"peak": -9.5,
+"level": -22.1,
+"head": -58.2,
+"tail": -81.2,
+"floor": -101.2,
+"pause": 0.11,
+"click": 10.1,
+"blip": 0,
+"hiss": [
+[
+"lˈɜɹn",
+1.25,
+-28.8,
+-42.5
+]
+]
+},
+{
+"kind": "s",
+"key": "a59d625d",
+"text": "Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory.",
+"ps": "ɹəsˈɜɹʧəɹz fɹʌm ˌɛmˌItˈi fˈWnd ðæt sˈɪŋɪŋ ɪn ɐ kwˈIəɹ mˈA ɹədˈus lˈOnlinəs ænd ɪnkɹˈis ˈɪntɹəst ɪn lˈIf əmˈʌŋ dəvˈɜɹs ˈOldəɹ ədˈʌlts , ɪnklˈudɪŋ ðOz wɪð ˈɑltshˌIməɹz dəzˈiz hˌu lˈɔst sˌʌm mˈɛməɹi .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory."
+],
+"said": "ɹ ᵻ s ɜː tʃ ɚ z f ɹ ʌ m ɛ m aɪ t iː f aʊ n d ð æ t s ɪ ŋ ɪ ŋ ɪ n ɐ k w aɪ ɚ m eɪ ɹ ᵻ d uː s l oʊ n l i n ə s æ n d ɪ ŋ k ɹ iː s ɪ n t ɹ ə s t ɪ n l aɪ f ɐ m ʌ ŋ d aɪ v ɜː s oʊ l d ɚ ɹ ɐ d ɔ l t s ɪ ŋ k l uː d ɪ ŋ ð oʊ z w ɪ ð ɑː l t t aɪ m ɚ z d ɪ z iː z h uː l ɑː s t s ʌ m m ɛ m ɚ ɹ i",
+"diff": [
+[
+"dəvˈɜɹs",
+1,
+"ə",
+"aɪ",
+-4.7
+]
+],
+"weak": 4.7,
+"bad": [],
+"dur": 12.52,
+"peak": -4.0,
+"level": -21.9,
+"head": -70.5,
+"tail": -86.7,
+"floor": -74.9,
+"pause": 0.3,
+"click": 14.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "c9fa9941",
+"text": "He likes sounds and uses natural sounds as part of his music.",
+"ps": "hˌi lˈIks sˈWndz ænd jˈuzᵻz nˈæʧəɹᵊl sˈWndz æz pˈɑɹt ʌv hɪz mjˈuzɪk .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"He likes sounds and uses natural sounds as part of his music."
+],
+"said": "h iː l aɪ k s aʊ n d z æ n d j uː z ᵻ z n æ tʃ ɹ əl s aʊ n d z æ z p ɑːɹ t ʌ v h ɪ z m j uː z ɪ k",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.9,
+"peak": -5.9,
+"level": -22.0,
+"head": -67.3,
+"tail": -84.8,
+"floor": -89.6,
+"pause": 0.16,
+"click": 19.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "e9027b00",
+"text": "It went viral quickly.",
+"ps": "ˌɪt wˈɛnt vˈIɹəl kwˈɪkli .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"It went viral quickly."
+],
+"said": "ɪ t w ɛ n t v aɪ ɹ əl k w ɪ k l i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.32,
+"peak": -6.6,
+"level": -22.0,
+"head": -58.2,
+"tail": -84.1,
+"floor": -101.4,
+"pause": 0.04,
+"click": 9.2,
+"blip": 0
+}
+],
+"alt": {
+"w:get-wrong~9ee1808a": 1,
+"s:13e8fa0c": "L0",
+"s:57cb34f8": 1,
+"s:a59d625d": "L2",
+"s:c9fa9941": "L0",
+"w:belong": 5,
+"s:7a4c743d": "L0",
+"s:e9027b00": "L0"
+}
+}

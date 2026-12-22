@@ -1,0 +1,96 @@
+{
+ "id": "R2-015",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "belong",
+   "pos": "v.",
+   "key": "belong",
+   "text": "belong.",
+   "ps": "bəlˈɔŋ .",
+   "file": "audio/w/belong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get … wrong",
+   "pos": "",
+   "key": "get-wrong~9ee1808a",
+   "text": "get something wrong.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɔŋ .",
+   "file": "audio/w/get-wrong~9ee1808a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the",
+   "pos": "",
+   "key": "the",
+   "text": "the.",
+   "ps": "ðˈʌ .",
+   "file": "audio/w/the.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After dinner Max starts cleaning the table, but Grandma stops him.",
+   "key": "13e8fa0c",
+   "text": "After dinner Max starts cleaning the table, but Grandma stops him.",
+   "file": "audio/s/R2-015/13e8fa0c.opus",
+   "ps": "ˈæftəɹ dˈɪnəɹ mˈæks stˈɑɹts klˈinɪŋ ðə tˈAbᵊl , bˌʌt ɡɹˈændmˌɑ stˈɑps hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "*Cost: $7.50 a time",
+   "key": "33b781aa",
+   "text": "Cost: $7.50 a time.",
+   "file": "audio/s/R2-015/33b781aa.opus",
+   "ps": "kˈɔst :  sˈɛvən dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is big and modern.",
+   "key": "57cb34f8",
+   "text": "It is big and modern.",
+   "file": "audio/s/R2-015/57cb34f8.opus",
+   "ps": "ˌɪt ɪz bˈɪɡ ænd mˈɑdəɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li: We live and learn.",
+   "key": "7a4c743d",
+   "text": "Li: We live and learn.",
+   "file": "audio/s/R2-015/7a4c743d.opus",
+   "ps": "lˈi : wˌi lˈɪv ænd lˈɜɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory.",
+   "key": "a59d625d",
+   "text": "Researchers from MIT found that singing in a choir may reduce loneliness and increase interest in life among diverse older adults, including those with Alzheimer's disease who lost some memory.",
+   "file": "audio/s/R2-015/a59d625d.opus",
+   "ps": "ɹəsˈɜɹʧəɹz fɹʌm ˌɛmˌItˈi fˈWnd ðæt sˈɪŋɪŋ ɪn ɐ kwˈIəɹ mˈA ɹədˈus lˈOnlinəs ænd ɪnkɹˈis ˈɪntɹəst ɪn lˈIf əmˈʌŋ dəvˈɜɹs ˈOldəɹ ədˈʌlts , ɪnklˈudɪŋ ðOz wɪð ˈɑltshˌIməɹz dəzˈiz hˌu lˈɔst sˌʌm mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He likes sounds and uses natural sounds as part of his music.",
+   "key": "c9fa9941",
+   "text": "He likes sounds and uses natural sounds as part of his music.",
+   "file": "audio/s/R2-015/c9fa9941.opus",
+   "ps": "hˌi lˈIks sˈWndz ænd jˈuzᵻz nˈæʧəɹᵊl sˈWndz æz pˈɑɹt ʌv hɪz mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It went viral quickly.",
+   "key": "e9027b00",
+   "text": "It went viral quickly.",
+   "file": "audio/s/R2-015/e9027b00.opus",
+   "ps": "ˌɪt wˈɛnt vˈIɹəl kwˈɪkli ."
+  }
+ ]
+}
