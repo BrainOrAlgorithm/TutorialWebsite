@@ -1,0 +1,2169 @@
+{
+ "id": "W-018",
+ "unknown": [
+  "dishabituation=dɪshˌæbɪʧuˈAʃən",
+  "donut=dˈOnʌt"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "disappointment",
+   "pos": "n.",
+   "key": "disappointment",
+   "text": "disappointment.",
+   "ps": "dˌɪsəpˈYntmᵊnt .",
+   "file": "audio/w/disappointment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disappointment",
+   "pos": "",
+   "key": "disappointment",
+   "text": "disappointment.",
+   "ps": "dˌɪsəpˈYntmᵊnt .",
+   "file": "audio/w/disappointment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disaster",
+   "pos": "n.",
+   "key": "disaster",
+   "text": "disaster.",
+   "ps": "dəzˈæstəɹ .",
+   "file": "audio/w/disaster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disaster",
+   "pos": "",
+   "key": "disaster",
+   "text": "disaster.",
+   "ps": "dəzˈæstəɹ .",
+   "file": "audio/w/disaster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disclose",
+   "pos": "v.",
+   "key": "disclose",
+   "text": "disclose.",
+   "ps": "dəsklˈOz .",
+   "file": "audio/w/disclose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disclose",
+   "pos": "",
+   "key": "disclose",
+   "text": "disclose.",
+   "ps": "dəsklˈOz .",
+   "file": "audio/w/disclose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discomfort",
+   "pos": "n.",
+   "key": "discomfort",
+   "text": "discomfort.",
+   "ps": "dɪskˈʌmfəɹt .",
+   "file": "audio/w/discomfort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discomfort",
+   "pos": "",
+   "key": "discomfort",
+   "text": "discomfort.",
+   "ps": "dɪskˈʌmfəɹt .",
+   "file": "audio/w/discomfort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discount",
+   "pos": "n.",
+   "key": "discount",
+   "text": "discount.",
+   "ps": "dˈɪskˌWnt .",
+   "file": "audio/w/discount.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discount",
+   "pos": "",
+   "key": "discount",
+   "text": "discount.",
+   "ps": "dˈɪskˌWnt .",
+   "file": "audio/w/discount.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discourage",
+   "pos": "v.",
+   "key": "discourage",
+   "text": "discourage.",
+   "ps": "dəskˈɜɹɪʤ .",
+   "file": "audio/w/discourage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discourage",
+   "pos": "",
+   "key": "discourage",
+   "text": "discourage.",
+   "ps": "dəskˈɜɹɪʤ .",
+   "file": "audio/w/discourage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discouraged",
+   "pos": "adj.",
+   "key": "discouraged",
+   "text": "discouraged.",
+   "ps": "dəskˈɜɹɪʤd .",
+   "file": "audio/w/discouraged.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discover",
+   "pos": "v.",
+   "key": "discover",
+   "text": "discover.",
+   "ps": "dəskˈʌvəɹ .",
+   "file": "audio/w/discover.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discover",
+   "pos": "",
+   "key": "discover",
+   "text": "discover.",
+   "ps": "dəskˈʌvəɹ .",
+   "file": "audio/w/discover.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discovered",
+   "pos": "v.",
+   "key": "discovered",
+   "text": "discovered.",
+   "ps": "dəskˈʌvəɹd .",
+   "file": "audio/w/discovered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discoverer",
+   "pos": "n.",
+   "key": "discoverer",
+   "text": "discoverer.",
+   "ps": "dəskˈʌvəɹəɹ .",
+   "file": "audio/w/discoverer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discovery",
+   "pos": "n.",
+   "key": "discovery",
+   "text": "discovery.",
+   "ps": "dəskˈʌvəɹi .",
+   "file": "audio/w/discovery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discovery",
+   "pos": "",
+   "key": "discovery",
+   "text": "discovery.",
+   "ps": "dəskˈʌvəɹi .",
+   "file": "audio/w/discovery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discuss",
+   "pos": "v.",
+   "key": "discuss",
+   "text": "discuss.",
+   "ps": "dəskˈʌs .",
+   "file": "audio/w/discuss.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discuss",
+   "pos": "",
+   "key": "discuss",
+   "text": "discuss.",
+   "ps": "dəskˈʌs .",
+   "file": "audio/w/discuss.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discuss sth. with sb.",
+   "pos": "",
+   "key": "discuss-sth-with-sb~79c44f9f",
+   "text": "discuss something with somebody.",
+   "ps": "dəskˈʌs sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
+   "file": "audio/w/discuss-sth-with-sb~79c44f9f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discuss sth. with sb.",
+   "pos": "phr.",
+   "key": "discuss-sth-with-sb~79c44f9f",
+   "text": "discuss something with somebody.",
+   "ps": "dəskˈʌs sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
+   "file": "audio/w/discuss-sth-with-sb~79c44f9f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discussed",
+   "pos": "v.",
+   "key": "discussed",
+   "text": "discussed.",
+   "ps": "dəskˈʌst .",
+   "file": "audio/w/discussed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discussing",
+   "pos": "v.",
+   "key": "discussing",
+   "text": "discussing.",
+   "ps": "dɪskˈʌsɪŋ .",
+   "file": "audio/w/discussing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discussion",
+   "pos": "n.",
+   "key": "discussion",
+   "text": "discussion.",
+   "ps": "dəskˈʌʃən .",
+   "file": "audio/w/discussion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discussion",
+   "pos": "",
+   "key": "discussion",
+   "text": "discussion.",
+   "ps": "dəskˈʌʃən .",
+   "file": "audio/w/discussion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discussions",
+   "pos": "n.",
+   "key": "discussions",
+   "text": "discussions.",
+   "ps": "dəskˈʌʃənz .",
+   "file": "audio/w/discussions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disease",
+   "pos": "n.",
+   "key": "disease",
+   "text": "disease.",
+   "ps": "dəzˈiz .",
+   "file": "audio/w/disease.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disease",
+   "pos": "",
+   "key": "disease",
+   "text": "disease.",
+   "ps": "dəzˈiz .",
+   "file": "audio/w/disease.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disguise",
+   "pos": "n.",
+   "key": "disguise",
+   "text": "disguise.",
+   "ps": "dɪsɡˈIz .",
+   "file": "audio/w/disguise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dish",
+   "pos": "n.",
+   "key": "dish",
+   "text": "dish.",
+   "ps": "dˈɪʃ .",
+   "file": "audio/w/dish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dish",
+   "pos": "",
+   "key": "dish",
+   "text": "dish.",
+   "ps": "dˈɪʃ .",
+   "file": "audio/w/dish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dishabituation",
+   "pos": "n.",
+   "key": "dishabituation",
+   "text": "dishabituation.",
+   "ps": "dɪshˌæbɪʧuˈAʃən .",
+   "file": "audio/w/dishabituation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dishes",
+   "pos": "",
+   "key": "dishes",
+   "text": "dishes.",
+   "ps": "dˈɪʃᵻz .",
+   "file": "audio/w/dishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dislike",
+   "pos": "v.",
+   "key": "dislike",
+   "text": "dislike.",
+   "ps": "dɪslˈIk .",
+   "file": "audio/w/dislike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dislike",
+   "pos": "",
+   "key": "dislike",
+   "text": "dislike.",
+   "ps": "dɪslˈIk .",
+   "file": "audio/w/dislike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disobedience",
+   "pos": "n.",
+   "key": "disobedience",
+   "text": "disobedience.",
+   "ps": "dˌɪsəbˈidiəns .",
+   "file": "audio/w/disobedience.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disobedience",
+   "pos": "",
+   "key": "disobedience",
+   "text": "disobedience.",
+   "ps": "dˌɪsəbˈidiəns .",
+   "file": "audio/w/disobedience.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disordered",
+   "pos": "adj.",
+   "key": "disordered",
+   "text": "disordered.",
+   "ps": "dɪsˈɔɹdəɹd .",
+   "file": "audio/w/disordered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disordered",
+   "pos": "",
+   "key": "disordered",
+   "text": "disordered.",
+   "ps": "dɪsˈɔɹdəɹd .",
+   "file": "audio/w/disordered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "display",
+   "pos": "n.",
+   "key": "display",
+   "text": "display.",
+   "ps": "dəsplˈA .",
+   "file": "audio/w/display.opus"
+  },
+  {
+   "kind": "w",
+   "w": "displeasure",
+   "pos": "n.",
+   "key": "displeasure",
+   "text": "displeasure.",
+   "ps": "dɪsplˈɛʒəɹ .",
+   "file": "audio/w/displeasure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "displeasure",
+   "pos": "",
+   "key": "displeasure",
+   "text": "displeasure.",
+   "ps": "dɪsplˈɛʒəɹ .",
+   "file": "audio/w/displeasure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dissatisfaction",
+   "pos": "n.",
+   "key": "dissatisfaction",
+   "text": "dissatisfaction.",
+   "ps": "dɪssˌæTəsfˈækʃən .",
+   "file": "audio/w/dissatisfaction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dissatisfaction",
+   "pos": "",
+   "key": "dissatisfaction",
+   "text": "dissatisfaction.",
+   "ps": "dɪssˌæTəsfˈækʃən .",
+   "file": "audio/w/dissatisfaction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "distance",
+   "pos": "n.",
+   "key": "distance",
+   "text": "distance.",
+   "ps": "dˈɪstᵊns .",
+   "file": "audio/w/distance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "distance",
+   "pos": "",
+   "key": "distance",
+   "text": "distance.",
+   "ps": "dˈɪstᵊns .",
+   "file": "audio/w/distance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "distract",
+   "pos": "v.",
+   "key": "distract",
+   "text": "distract.",
+   "ps": "dəstɹˈækt .",
+   "file": "audio/w/distract.opus"
+  },
+  {
+   "kind": "w",
+   "w": "distract",
+   "pos": "",
+   "key": "distract",
+   "text": "distract.",
+   "ps": "dəstɹˈækt .",
+   "file": "audio/w/distract.opus"
+  },
+  {
+   "kind": "w",
+   "w": "distraction",
+   "pos": "n.",
+   "key": "distraction",
+   "text": "distraction.",
+   "ps": "dəstɹˈækʃən .",
+   "file": "audio/w/distraction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "distraction",
+   "pos": "",
+   "key": "distraction",
+   "text": "distraction.",
+   "ps": "dəstɹˈækʃən .",
+   "file": "audio/w/distraction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "district",
+   "pos": "n.",
+   "key": "district",
+   "text": "district.",
+   "ps": "dˈɪstɹɪkt .",
+   "file": "audio/w/district.opus"
+  },
+  {
+   "kind": "w",
+   "w": "district",
+   "pos": "",
+   "key": "district",
+   "text": "district.",
+   "ps": "dˈɪstɹɪkt .",
+   "file": "audio/w/district.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disturb",
+   "pos": "v.",
+   "key": "disturb",
+   "text": "disturb.",
+   "ps": "dəstˈɜɹb .",
+   "file": "audio/w/disturb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ditch",
+   "pos": "n.",
+   "key": "ditch",
+   "text": "ditch.",
+   "ps": "dˈɪʧ .",
+   "file": "audio/w/ditch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ditch",
+   "pos": "",
+   "key": "ditch",
+   "text": "ditch.",
+   "ps": "dˈɪʧ .",
+   "file": "audio/w/ditch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dive",
+   "pos": "n.",
+   "key": "dive",
+   "text": "dive.",
+   "ps": "dˈIv .",
+   "file": "audio/w/dive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dive",
+   "pos": "",
+   "key": "dive",
+   "text": "dive.",
+   "ps": "dˈIv .",
+   "file": "audio/w/dive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "diverse",
+   "pos": "adj.",
+   "key": "diverse",
+   "text": "diverse.",
+   "ps": "dəvˈɜɹs .",
+   "file": "audio/w/diverse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "diverse",
+   "pos": "",
+   "key": "diverse",
+   "text": "diverse.",
+   "ps": "dəvˈɜɹs .",
+   "file": "audio/w/diverse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "divide into",
+   "pos": "phr.",
+   "key": "divide-into",
+   "text": "divide into.",
+   "ps": "dəvˈId ˈɪntu .",
+   "file": "audio/w/divide-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "divide ... into ...",
+   "pos": "phr.",
+   "key": "divide-into~2ceebaca",
+   "text": "divide something into something.",
+   "ps": "dəvˈId sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/divide-into~2ceebaca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "divide ... into ...",
+   "pos": "",
+   "key": "divide-into~2ceebaca",
+   "text": "divide something into something.",
+   "ps": "dəvˈId sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/divide-into~2ceebaca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "divide up",
+   "pos": "phr.",
+   "key": "divide-up",
+   "text": "divide up.",
+   "ps": "dəvˈId ˌʌp .",
+   "file": "audio/w/divide-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "DIY",
+   "pos": "n.",
+   "key": "diy~6919bdd5",
+   "text": "DIY.",
+   "ps": "dˌiˌIwˈI .",
+   "file": "audio/w/diy~6919bdd5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "DIY (do it yourself)",
+   "pos": "n.",
+   "key": "diy-do-it-yourself~6ae4f539",
+   "text": "DIY, do it yourself.",
+   "ps": "dˌiˌIwˈI , dˈu ɪt jəɹsˈɛlf .",
+   "file": "audio/w/diy-do-it-yourself~6ae4f539.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dizzy",
+   "pos": "adj.",
+   "key": "dizzy",
+   "text": "dizzy.",
+   "ps": "dˈɪzi .",
+   "file": "audio/w/dizzy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dizzy",
+   "pos": "",
+   "key": "dizzy",
+   "text": "dizzy.",
+   "ps": "dˈɪzi .",
+   "file": "audio/w/dizzy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do",
+   "pos": "v.",
+   "key": "do",
+   "text": "do.",
+   "ps": "dˈu .",
+   "file": "audio/w/do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do",
+   "pos": "aux.",
+   "key": "do",
+   "text": "do.",
+   "ps": "dˈu .",
+   "file": "audio/w/do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a good deed",
+   "pos": "phr.",
+   "key": "do-a-good-deed",
+   "text": "do a good deed.",
+   "ps": "dˈu ɐ ɡˈʊd dˈid .",
+   "file": "audio/w/do-a-good-deed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a good deed",
+   "pos": "",
+   "key": "do-a-good-deed",
+   "text": "do a good deed.",
+   "ps": "dˈu ɐ ɡˈʊd dˈid .",
+   "file": "audio/w/do-a-good-deed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a good job",
+   "pos": "phr.",
+   "key": "do-a-good-job",
+   "text": "do a good job.",
+   "ps": "dˈu ɐ ɡˈʊd ʤˈɑb .",
+   "file": "audio/w/do-a-good-job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a good job",
+   "pos": "",
+   "key": "do-a-good-job",
+   "text": "do a good job.",
+   "ps": "dˈu ɐ ɡˈʊd ʤˈɑb .",
+   "file": "audio/w/do-a-good-job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a good job in",
+   "pos": "phr.",
+   "key": "do-a-good-job-in",
+   "text": "do a good job in.",
+   "ps": "dˈu ɐ ɡˈʊd ʤˈɑb ˈɪn .",
+   "file": "audio/w/do-a-good-job-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a great job",
+   "pos": "phr.",
+   "key": "do-a-great-job",
+   "text": "do a great job.",
+   "ps": "dˈu ɐ ɡɹˈAt ʤˈɑb .",
+   "file": "audio/w/do-a-great-job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a great job",
+   "pos": "",
+   "key": "do-a-great-job",
+   "text": "do a great job.",
+   "ps": "dˈu ɐ ɡɹˈAt ʤˈɑb .",
+   "file": "audio/w/do-a-great-job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a lot for",
+   "pos": "phr.",
+   "key": "do-a-lot-for",
+   "text": "do a lot for.",
+   "ps": "dˈu ɐ lˈɑt fɔɹ .",
+   "file": "audio/w/do-a-lot-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a project",
+   "pos": "phr.",
+   "key": "do-a-project",
+   "text": "do a project.",
+   "ps": "dˈu ɐ pɹˈɑʤˌɛkt .",
+   "file": "audio/w/do-a-project.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a study on",
+   "pos": "phr.",
+   "key": "do-a-study-on",
+   "text": "do a study on.",
+   "ps": "dˈu ɐ stˈʌdi ˌɔn .",
+   "file": "audio/w/do-a-study-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a survey",
+   "pos": "phr.",
+   "key": "do-a-survey",
+   "text": "do a survey.",
+   "ps": "dˈu ɐ sˈɜɹvˌA .",
+   "file": "audio/w/do-a-survey.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a survey on",
+   "pos": "phr.",
+   "key": "do-a-survey-on",
+   "text": "do a survey on.",
+   "ps": "dˈu ɐ sˈɜɹvˌA ˌɔn .",
+   "file": "audio/w/do-a-survey-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do a survey on...",
+   "pos": "",
+   "key": "do-a-survey-on~fe2c3916",
+   "text": "do a survey on.",
+   "ps": "dˈu ɐ sˈɜɹvˌA ˌɔn .",
+   "file": "audio/w/do-a-survey-on~fe2c3916.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do all the talking",
+   "pos": "phr.",
+   "key": "do-all-the-talking",
+   "text": "do all the talking.",
+   "ps": "dˈu ˈɔl ðə tˈɔkɪŋ .",
+   "file": "audio/w/do-all-the-talking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do badly in",
+   "pos": "phr.",
+   "key": "do-badly-in",
+   "text": "do badly in.",
+   "ps": "dˈu bˈædli ˈɪn .",
+   "file": "audio/w/do-badly-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do better",
+   "pos": "phr.",
+   "key": "do-better",
+   "text": "do better.",
+   "ps": "dˈu bˈɛTəɹ .",
+   "file": "audio/w/do-better.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do better in",
+   "pos": "phr.",
+   "key": "do-better-in",
+   "text": "do better in.",
+   "ps": "dˈu bˈɛTəɹ ˈɪn .",
+   "file": "audio/w/do-better-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do better in",
+   "pos": "",
+   "key": "do-better-in",
+   "text": "do better in.",
+   "ps": "dˈu bˈɛTəɹ ˈɪn .",
+   "file": "audio/w/do-better-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do better than",
+   "pos": "phr.",
+   "key": "do-better-than",
+   "text": "do better than.",
+   "ps": "dˈu bˈɛTəɹ ðən .",
+   "file": "audio/w/do-better-than.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do business",
+   "pos": "phr.",
+   "key": "do-business",
+   "text": "do business.",
+   "ps": "dˈu bˈɪznəs .",
+   "file": "audio/w/do-business.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do business",
+   "pos": "",
+   "key": "do-business",
+   "text": "do business.",
+   "ps": "dˈu bˈɪznəs .",
+   "file": "audio/w/do-business.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do calligraphy",
+   "pos": "",
+   "key": "do-calligraphy",
+   "text": "do calligraphy.",
+   "ps": "dˈu kəlˈɪɡɹəfi .",
+   "file": "audio/w/do-calligraphy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do calligraphy",
+   "pos": "phr.",
+   "key": "do-calligraphy",
+   "text": "do calligraphy.",
+   "ps": "dˈu kəlˈɪɡɹəfi .",
+   "file": "audio/w/do-calligraphy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do chores",
+   "pos": "phr.",
+   "key": "do-chores",
+   "text": "do chores.",
+   "ps": "dˈu ʧˈɔɹz .",
+   "file": "audio/w/do-chores.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do chores",
+   "pos": "",
+   "key": "do-chores",
+   "text": "do chores.",
+   "ps": "dˈu ʧˈɔɹz .",
+   "file": "audio/w/do-chores.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do exercise",
+   "pos": "phr.",
+   "key": "do-exercise",
+   "text": "do exercise.",
+   "ps": "dˈu ˈɛksəɹsˌIz .",
+   "file": "audio/w/do-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do exercises",
+   "pos": "",
+   "key": "do-exercises",
+   "text": "do exercises.",
+   "ps": "dˈu ˈɛksəɹsˌIzᵻz .",
+   "file": "audio/w/do-exercises.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do exercises",
+   "pos": "phr.",
+   "key": "do-exercises",
+   "text": "do exercises.",
+   "ps": "dˈu ˈɛksəɹsˌIzᵻz .",
+   "file": "audio/w/do-exercises.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do experiments",
+   "pos": "phr.",
+   "key": "do-experiments",
+   "text": "do experiments.",
+   "ps": "dˈu ɪkspˈɛɹəmənts .",
+   "file": "audio/w/do-experiments.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do experiments",
+   "pos": "",
+   "key": "do-experiments",
+   "text": "do experiments.",
+   "ps": "dˈu ɪkspˈɛɹəmənts .",
+   "file": "audio/w/do-experiments.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do experiments on",
+   "pos": "phr.",
+   "key": "do-experiments-on",
+   "text": "do experiments on.",
+   "ps": "dˈu ɪkspˈɛɹəmənts ˌɔn .",
+   "file": "audio/w/do-experiments-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do good",
+   "pos": "phr.",
+   "key": "do-good",
+   "text": "do good.",
+   "ps": "dˈu ɡˈʊd .",
+   "file": "audio/w/do-good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do harm to",
+   "pos": "phr.",
+   "key": "do-harm-to",
+   "text": "do harm to.",
+   "ps": "dˈu hˈɑɹm tu .",
+   "file": "audio/w/do-harm-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do harm to",
+   "pos": "",
+   "key": "do-harm-to",
+   "text": "do harm to.",
+   "ps": "dˈu hˈɑɹm tu .",
+   "file": "audio/w/do-harm-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do homework",
+   "pos": "phr.",
+   "key": "do-homework",
+   "text": "do homework.",
+   "ps": "dˈu hˈOmwˌɜɹk .",
+   "file": "audio/w/do-homework.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do housework",
+   "pos": "",
+   "key": "do-housework",
+   "text": "do housework.",
+   "ps": "dˈu hˈWswˌɜɹk .",
+   "file": "audio/w/do-housework.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do kung fu",
+   "pos": "",
+   "key": "do-kung-fu",
+   "text": "do kung fu.",
+   "ps": "dˈu kˈʊŋ fˈu .",
+   "file": "audio/w/do-kung-fu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do kung fu",
+   "pos": "phr.",
+   "key": "do-kung-fu",
+   "text": "do kung fu.",
+   "ps": "dˈu kˈʊŋ fˈu .",
+   "file": "audio/w/do-kung-fu.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do morning exercises",
+   "pos": "",
+   "key": "do-morning-exercises",
+   "text": "do morning exercises.",
+   "ps": "dˈu mˈɔɹnɪŋ ˈɛksəɹsˌIzᵻz .",
+   "file": "audio/w/do-morning-exercises.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do morning exercises",
+   "pos": "phr.",
+   "key": "do-morning-exercises",
+   "text": "do morning exercises.",
+   "ps": "dˈu mˈɔɹnɪŋ ˈɛksəɹsˌIzᵻz .",
+   "file": "audio/w/do-morning-exercises.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do nothing but do",
+   "pos": "phr.",
+   "key": "do-nothing-but-do",
+   "text": "do nothing but do.",
+   "ps": "dˈu nˈʌθɪŋ bˌʌt dˈu .",
+   "file": "audio/w/do-nothing-but-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do nothing but do",
+   "pos": "",
+   "key": "do-nothing-but-do",
+   "text": "do nothing but do.",
+   "ps": "dˈu nˈʌθɪŋ bˌʌt dˈu .",
+   "file": "audio/w/do-nothing-but-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's best",
+   "pos": "phr.",
+   "key": "do-one-s-best~821c20d4",
+   "text": "do one's best.",
+   "ps": "dˈu wˈʌnz bˈɛst .",
+   "file": "audio/w/do-one-s-best~821c20d4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's best",
+   "pos": "",
+   "key": "do-one-s-best~821c20d4",
+   "text": "do one's best.",
+   "ps": "dˈu wˈʌnz bˈɛst .",
+   "file": "audio/w/do-one-s-best~821c20d4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's homework",
+   "pos": "phr.",
+   "key": "do-one-s-homework~d17a14a4",
+   "text": "do one's homework.",
+   "ps": "dˈu wˈʌnz hˈOmwˌɜɹk .",
+   "file": "audio/w/do-one-s-homework~d17a14a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's homework",
+   "pos": "",
+   "key": "do-one-s-homework~d17a14a4",
+   "text": "do one's homework.",
+   "ps": "dˈu wˈʌnz hˈOmwˌɜɹk .",
+   "file": "audio/w/do-one-s-homework~d17a14a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's part",
+   "pos": "phr.",
+   "key": "do-one-s-part~9228c87f",
+   "text": "do one's part.",
+   "ps": "dˈu wˈʌnz pˈɑɹt .",
+   "file": "audio/w/do-one-s-part~9228c87f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's share",
+   "pos": "phr.",
+   "key": "do-one-s-share~1e791ced",
+   "text": "do one's share.",
+   "ps": "dˈu wˈʌnz ʃˈɛɹ .",
+   "file": "audio/w/do-one-s-share~1e791ced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's share",
+   "pos": "",
+   "key": "do-one-s-share~1e791ced",
+   "text": "do one's share.",
+   "ps": "dˈu wˈʌnz ʃˈɛɹ .",
+   "file": "audio/w/do-one-s-share~1e791ced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do puzzles",
+   "pos": "phr.",
+   "key": "do-puzzles",
+   "text": "do puzzles.",
+   "ps": "dˈu pˈʌzᵊlz .",
+   "file": "audio/w/do-puzzles.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do so",
+   "pos": "phr.",
+   "key": "do-so",
+   "text": "do so.",
+   "ps": "dˈu sˌO .",
+   "file": "audio/w/do-so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do some cleaning",
+   "pos": "phr.",
+   "key": "do-some-cleaning",
+   "text": "do some cleaning.",
+   "ps": "dˈu sˌʌm klˈinɪŋ .",
+   "file": "audio/w/do-some-cleaning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do some reading",
+   "pos": "phr.",
+   "key": "do-some-reading",
+   "text": "do some reading.",
+   "ps": "dˈu sˌʌm ɹˈidɪŋ .",
+   "file": "audio/w/do-some-reading.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do some research",
+   "pos": "phr.",
+   "key": "do-some-research",
+   "text": "do some research.",
+   "ps": "dˈu sˌʌm ɹˈisˌɜɹʧ .",
+   "file": "audio/w/do-some-research.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do some shopping",
+   "pos": "phr.",
+   "key": "do-some-shopping",
+   "text": "do some shopping.",
+   "ps": "dˈu sˌʌm ʃˈɑpɪŋ .",
+   "file": "audio/w/do-some-shopping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do some shopping",
+   "pos": "",
+   "key": "do-some-shopping",
+   "text": "do some shopping.",
+   "ps": "dˈu sˌʌm ʃˈɑpɪŋ .",
+   "file": "audio/w/do-some-shopping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do something for others",
+   "pos": "",
+   "key": "do-something-for-others",
+   "text": "do something for others.",
+   "ps": "dˈu sˈʌmθˌɪŋ fɔɹ ˈʌðəɹz .",
+   "file": "audio/w/do-something-for-others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do something for others",
+   "pos": "phr.",
+   "key": "do-something-for-others",
+   "text": "do something for others.",
+   "ps": "dˈu sˈʌmθˌɪŋ fɔɹ ˈʌðəɹz .",
+   "file": "audio/w/do-something-for-others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do something with",
+   "pos": "phr.",
+   "key": "do-something-with",
+   "text": "do something with.",
+   "ps": "dˈu sˈʌmθˌɪŋ wɪð .",
+   "file": "audio/w/do-something-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do sports",
+   "pos": "phr.",
+   "key": "do-sports",
+   "text": "do sports.",
+   "ps": "dˈu spˈɔɹts .",
+   "file": "audio/w/do-sports.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do sports",
+   "pos": "",
+   "key": "do-sports",
+   "text": "do sports.",
+   "ps": "dˈu spˈɔɹts .",
+   "file": "audio/w/do-sports.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do sth. to sb.",
+   "pos": "phr.",
+   "key": "do-sth-to-sb~97d56293",
+   "text": "do something to somebody.",
+   "ps": "dˈu sˈʌmθˌɪŋ tə sˈʌmbədi .",
+   "file": "audio/w/do-sth-to-sb~97d56293.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do the cleaning",
+   "pos": "phr.",
+   "key": "do-the-cleaning",
+   "text": "do the cleaning.",
+   "ps": "dˈu ðə klˈinɪŋ .",
+   "file": "audio/w/do-the-cleaning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do the cleaning",
+   "pos": "",
+   "key": "do-the-cleaning",
+   "text": "do the cleaning.",
+   "ps": "dˈu ðə klˈinɪŋ .",
+   "file": "audio/w/do-the-cleaning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do the dishes",
+   "pos": "",
+   "key": "do-the-dishes",
+   "text": "do the dishes.",
+   "ps": "dˈu ðə dˈɪʃᵻz .",
+   "file": "audio/w/do-the-dishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do the dishes",
+   "pos": "phr.",
+   "key": "do-the-dishes",
+   "text": "do the dishes.",
+   "ps": "dˈu ðə dˈɪʃᵻz .",
+   "file": "audio/w/do-the-dishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do the same",
+   "pos": "phr.",
+   "key": "do-the-same",
+   "text": "do the same.",
+   "ps": "dˈu ðə sˈAm .",
+   "file": "audio/w/do-the-same.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do well",
+   "pos": "phr.",
+   "key": "do-well",
+   "text": "do well.",
+   "ps": "dˈu wˈɛl .",
+   "file": "audio/w/do-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do well",
+   "pos": "",
+   "key": "do-well",
+   "text": "do well.",
+   "ps": "dˈu wˈɛl .",
+   "file": "audio/w/do-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do well at",
+   "pos": "phr.",
+   "key": "do-well-at",
+   "text": "do well at.",
+   "ps": "dˈu wˈɛl æt .",
+   "file": "audio/w/do-well-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do well in",
+   "pos": "phr.",
+   "key": "do-well-in",
+   "text": "do well in.",
+   "ps": "dˈu wˈɛl ˈɪn .",
+   "file": "audio/w/do-well-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do with",
+   "pos": "phr.",
+   "key": "do-with",
+   "text": "do with.",
+   "ps": "dˈu wɪð .",
+   "file": "audio/w/do-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do with",
+   "pos": "",
+   "key": "do-with",
+   "text": "do with.",
+   "ps": "dˈu wɪð .",
+   "file": "audio/w/do-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do wonders",
+   "pos": "phr.",
+   "key": "do-wonders",
+   "text": "do wonders.",
+   "ps": "dˈu wˈʌndəɹz .",
+   "file": "audio/w/do-wonders.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do wonders",
+   "pos": "",
+   "key": "do-wonders",
+   "text": "do wonders.",
+   "ps": "dˈu wˈʌndəɹz .",
+   "file": "audio/w/do-wonders.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do yoga",
+   "pos": "",
+   "key": "do-yoga",
+   "text": "do yoga.",
+   "ps": "dˈu jˈOɡə .",
+   "file": "audio/w/do-yoga.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dock",
+   "pos": "n.",
+   "key": "dock",
+   "text": "dock.",
+   "ps": "dˈɑk .",
+   "file": "audio/w/dock.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doctor",
+   "pos": "n.",
+   "key": "doctor",
+   "text": "doctor.",
+   "ps": "dˈɑktəɹ .",
+   "file": "audio/w/doctor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doctor",
+   "pos": "",
+   "key": "doctor",
+   "text": "doctor.",
+   "ps": "dˈɑktəɹ .",
+   "file": "audio/w/doctor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "document",
+   "pos": "n.",
+   "key": "document",
+   "text": "document.",
+   "ps": "dˈɑkjəmənt .",
+   "file": "audio/w/document.opus"
+  },
+  {
+   "kind": "w",
+   "w": "documentary",
+   "pos": "adj.",
+   "key": "documentary",
+   "text": "documentary.",
+   "ps": "dˌɑkjəmˈɛntəɹi .",
+   "file": "audio/w/documentary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "documentary",
+   "pos": "n.",
+   "key": "documentary",
+   "text": "documentary.",
+   "ps": "dˌɑkjəmˈɛntəɹi .",
+   "file": "audio/w/documentary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "documentary",
+   "pos": "",
+   "key": "documentary",
+   "text": "documentary.",
+   "ps": "dˌɑkjəmˈɛntəɹi .",
+   "file": "audio/w/documentary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doer",
+   "pos": "n.",
+   "key": "doer",
+   "text": "doer.",
+   "ps": "dˈuəɹ .",
+   "file": "audio/w/doer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "does",
+   "pos": "",
+   "key": "does",
+   "text": "does.",
+   "ps": "dˈʌz .",
+   "file": "audio/w/does.opus"
+  },
+  {
+   "kind": "w",
+   "w": "does have",
+   "pos": "phr.",
+   "key": "does-have",
+   "text": "does have.",
+   "ps": "dˈʌz hˈæv .",
+   "file": "audio/w/does-have.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doesn't have to",
+   "pos": "phr.",
+   "key": "doesn-t-have-to~f79022e2",
+   "text": "doesn't have to.",
+   "ps": "dˈʌzᵊnt hæv tu .",
+   "file": "audio/w/doesn-t-have-to~f79022e2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doesn't just ... also",
+   "pos": "phr.",
+   "key": "doesn-t-just-also~7ebb17ae",
+   "text": "doesn't just something also.",
+   "ps": "dˈʌzᵊnt ʤˈʌst sˈʌmθˌɪŋ ˈɔlsO .",
+   "file": "audio/w/doesn-t-just-also~7ebb17ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doesn't rain",
+   "pos": "",
+   "key": "doesn-t-rain~657ed951",
+   "text": "doesn't rain.",
+   "ps": "dˈʌzᵊnt ɹˈAn .",
+   "file": "audio/w/doesn-t-rain~657ed951.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dog",
+   "pos": "n.",
+   "key": "dog",
+   "text": "dog.",
+   "ps": "dˈɔɡ .",
+   "file": "audio/w/dog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doll",
+   "pos": "",
+   "key": "doll",
+   "text": "doll.",
+   "ps": "dˈɑl .",
+   "file": "audio/w/doll.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dollar",
+   "pos": "n.",
+   "key": "dollar",
+   "text": "dollar.",
+   "ps": "dˈɑləɹ .",
+   "file": "audio/w/dollar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dolls",
+   "pos": "n.",
+   "key": "dolls",
+   "text": "dolls.",
+   "ps": "dˈɑlz .",
+   "file": "audio/w/dolls.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dolphin",
+   "pos": "n.",
+   "key": "dolphin",
+   "text": "dolphin.",
+   "ps": "dˈɑlfən .",
+   "file": "audio/w/dolphin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "domestically",
+   "pos": "adv.",
+   "key": "domestically",
+   "text": "domestically.",
+   "ps": "dəmˈɛstəkᵊli .",
+   "file": "audio/w/domestically.opus"
+  },
+  {
+   "kind": "w",
+   "w": "domestically",
+   "pos": "",
+   "key": "domestically",
+   "text": "domestically.",
+   "ps": "dəmˈɛstəkᵊli .",
+   "file": "audio/w/domestically.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don't … at all",
+   "pos": "phr.",
+   "key": "don-t-at-all~6c012b49",
+   "text": "don't something at all.",
+   "ps": "dˈOnt sˈʌmθˌɪŋ æt ˈɔl .",
+   "file": "audio/w/don-t-at-all~6c012b49.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Don't be late.",
+   "pos": "",
+   "key": "don-t-be-late~f2c700a8",
+   "text": "Don't be late.",
+   "ps": "dˈOnt bi lˈAt .",
+   "file": "audio/w/don-t-be-late~f2c700a8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don't have to",
+   "pos": "phr.",
+   "key": "don-t-have-to~bb7b1086",
+   "text": "don't have to.",
+   "ps": "dˈOnt hæv tu .",
+   "file": "audio/w/don-t-have-to~bb7b1086.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don't have to",
+   "pos": "",
+   "key": "don-t-have-to~bb7b1086",
+   "text": "don't have to.",
+   "ps": "dˈOnt hæv tu .",
+   "file": "audio/w/don-t-have-to~bb7b1086.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don't hesitate to do",
+   "pos": "",
+   "key": "don-t-hesitate-to-do~2db32b52",
+   "text": "don't hesitate to do.",
+   "ps": "dˈOnt hˈɛzətˌAt tə dˈu .",
+   "file": "audio/w/don-t-hesitate-to-do~2db32b52.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don’t mind",
+   "pos": "",
+   "key": "don-t-mind~1ba74c4f",
+   "text": "don’t mind.",
+   "ps": "dˈOnt mˈInd .",
+   "file": "audio/w/don-t-mind~1ba74c4f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don't mind",
+   "pos": "",
+   "key": "don-t-mind~1ba74c4f",
+   "text": "don't mind.",
+   "ps": "dˈOnt mˈInd .",
+   "file": "audio/w/don-t-mind~1ba74c4f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "don't ... until",
+   "pos": "phr.",
+   "key": "don-t-until~6948fecb",
+   "text": "don't something until.",
+   "ps": "dˈOnt sˈʌmθˌɪŋ ˌʌntˈɪl .",
+   "file": "audio/w/don-t-until~6948fecb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Don't worry.",
+   "pos": "",
+   "key": "don-t-worry~0f085c26",
+   "text": "Don't worry.",
+   "ps": "dˈOnt wˈɜɹi .",
+   "file": "audio/w/don-t-worry~0f085c26.opus"
+  },
+  {
+   "kind": "w",
+   "w": "donate",
+   "pos": "v.",
+   "key": "donate",
+   "text": "donate.",
+   "ps": "dˈOnˌAt .",
+   "file": "audio/w/donate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "donate",
+   "pos": "",
+   "key": "donate",
+   "text": "donate.",
+   "ps": "dˈOnˌAt .",
+   "file": "audio/w/donate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "donated",
+   "pos": "v.",
+   "key": "donated",
+   "text": "donated.",
+   "ps": "dˈOnˌATᵻd .",
+   "file": "audio/w/donated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "donation",
+   "pos": "n.",
+   "key": "donation",
+   "text": "donation.",
+   "ps": "dOnˈAʃən .",
+   "file": "audio/w/donation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "donation",
+   "pos": "",
+   "key": "donation",
+   "text": "donation.",
+   "ps": "dOnˈAʃən .",
+   "file": "audio/w/donation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "donut",
+   "pos": "n.",
+   "key": "donut",
+   "text": "donut.",
+   "ps": "dˈOnʌt .",
+   "file": "audio/w/donut.opus"
+  },
+  {
+   "kind": "w",
+   "w": "door",
+   "pos": "n.",
+   "key": "door",
+   "text": "door.",
+   "ps": "dˈɔɹ .",
+   "file": "audio/w/door.opus"
+  },
+  {
+   "kind": "w",
+   "w": "door by door",
+   "pos": "phr.",
+   "key": "door-by-door",
+   "text": "door by door.",
+   "ps": "dˈɔɹ bI dˈɔɹ .",
+   "file": "audio/w/door-by-door.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dot",
+   "pos": "n.",
+   "key": "dot",
+   "text": "dot.",
+   "ps": "dˈɑt .",
+   "file": "audio/w/dot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double",
+   "pos": "adj.",
+   "key": "double",
+   "text": "double.",
+   "ps": "dˈʌbᵊl .",
+   "file": "audio/w/double.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double",
+   "pos": "v.",
+   "key": "double",
+   "text": "double.",
+   "ps": "dˈʌbᵊl .",
+   "file": "audio/w/double.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double",
+   "pos": "",
+   "key": "double",
+   "text": "double.",
+   "ps": "dˈʌbᵊl .",
+   "file": "audio/w/double.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double-check",
+   "pos": "v.",
+   "key": "double-check~65c60d51",
+   "text": "double-check.",
+   "ps": "dˌʌbᵊlʧˈɛk .",
+   "file": "audio/w/double-check~65c60d51.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double-check",
+   "pos": "",
+   "key": "double-check~65c60d51",
+   "text": "double-check.",
+   "ps": "dˌʌbᵊlʧˈɛk .",
+   "file": "audio/w/double-check~65c60d51.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double eyelids",
+   "pos": "",
+   "key": "double-eyelids",
+   "text": "double eyelids.",
+   "ps": "dˈʌbᵊl ˈIlˌɪdz .",
+   "file": "audio/w/double-eyelids.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double reduction",
+   "pos": "phr.",
+   "key": "double-reduction",
+   "text": "double reduction.",
+   "ps": "dˈʌbᵊl ɹədˈʌkʃən .",
+   "file": "audio/w/double-reduction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubles",
+   "pos": "n.",
+   "key": "doubles",
+   "text": "doubles.",
+   "ps": "dˈʌbᵊlz .",
+   "file": "audio/w/doubles.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubles",
+   "pos": "",
+   "key": "doubles",
+   "text": "doubles.",
+   "ps": "dˈʌbᵊlz .",
+   "file": "audio/w/doubles.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubt",
+   "pos": "n.",
+   "key": "doubt",
+   "text": "doubt.",
+   "ps": "dˈWt .",
+   "file": "audio/w/doubt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubt",
+   "pos": "",
+   "key": "doubt",
+   "text": "doubt.",
+   "ps": "dˈWt .",
+   "file": "audio/w/doubt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubt",
+   "pos": "v.",
+   "key": "doubt",
+   "text": "doubt.",
+   "ps": "dˈWt .",
+   "file": "audio/w/doubt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubted",
+   "pos": "v.",
+   "key": "doubted",
+   "text": "doubted.",
+   "ps": "dˈWTᵻd .",
+   "file": "audio/w/doubted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubtful",
+   "pos": "adj.",
+   "key": "doubtful",
+   "text": "doubtful.",
+   "ps": "dˈWtfᵊl .",
+   "file": "audio/w/doubtful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubtfully",
+   "pos": "adv.",
+   "key": "doubtfully",
+   "text": "doubtfully.",
+   "ps": "dˈWtfəli .",
+   "file": "audio/w/doubtfully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubting",
+   "pos": "v.",
+   "key": "doubting",
+   "text": "doubting.",
+   "ps": "dˈWTɪŋ .",
+   "file": "audio/w/doubting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubts",
+   "pos": "n.",
+   "key": "doubts",
+   "text": "doubts.",
+   "ps": "dˈWts .",
+   "file": "audio/w/doubts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dough",
+   "pos": "n.",
+   "key": "dough",
+   "text": "dough.",
+   "ps": "dˈO .",
+   "file": "audio/w/dough.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dough",
+   "pos": "",
+   "key": "dough",
+   "text": "dough.",
+   "ps": "dˈO .",
+   "file": "audio/w/dough.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dough figurine",
+   "pos": "phr.",
+   "key": "dough-figurine",
+   "text": "dough figurine.",
+   "ps": "dˈO fˌɪɡjəɹˈin .",
+   "file": "audio/w/dough-figurine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dough figurine",
+   "pos": "",
+   "key": "dough-figurine",
+   "text": "dough figurine.",
+   "ps": "dˈO fˌɪɡjəɹˈin .",
+   "file": "audio/w/dough-figurine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dough modelling",
+   "pos": "phr.",
+   "key": "dough-modelling",
+   "text": "dough modelling.",
+   "ps": "dˈO mˈɑdᵊlɪŋ .",
+   "file": "audio/w/dough-modelling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down",
+   "pos": "adv.",
+   "key": "down",
+   "text": "down.",
+   "ps": "dˌWn .",
+   "file": "audio/w/down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down",
+   "pos": "adj.",
+   "key": "down",
+   "text": "down.",
+   "ps": "dˌWn .",
+   "file": "audio/w/down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down cluster",
+   "pos": "",
+   "key": "down-cluster",
+   "text": "down cluster.",
+   "ps": "dˌWn klˈʌstəɹ .",
+   "file": "audio/w/down-cluster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down jacket",
+   "pos": "n.",
+   "key": "down-jacket",
+   "text": "down jacket.",
+   "ps": "dˌWn ʤˈækət .",
+   "file": "audio/w/down-jacket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down jacket",
+   "pos": "",
+   "key": "down-jacket",
+   "text": "down jacket.",
+   "ps": "dˌWn ʤˈækət .",
+   "file": "audio/w/down-jacket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down the road",
+   "pos": "phr.",
+   "key": "down-the-road",
+   "text": "down the road.",
+   "ps": "dˌWn ðə ɹˈOd .",
+   "file": "audio/w/down-the-road.opus"
+  },
+  {
+   "kind": "w",
+   "w": "downhill",
+   "pos": "adv.",
+   "key": "downhill",
+   "text": "downhill.",
+   "ps": "dˌWnhˈɪl .",
+   "file": "audio/w/downhill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "downhill",
+   "pos": "",
+   "key": "downhill",
+   "text": "downhill.",
+   "ps": "dˌWnhˈɪl .",
+   "file": "audio/w/downhill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "download",
+   "pos": "v.",
+   "key": "download",
+   "text": "download.",
+   "ps": "dˈWnlˌOd .",
+   "file": "audio/w/download.opus"
+  },
+  {
+   "kind": "w",
+   "w": "downstairs",
+   "pos": "adv.",
+   "key": "downstairs",
+   "text": "downstairs.",
+   "ps": "dˌWnstˈɛɹz .",
+   "file": "audio/w/downstairs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "downstream",
+   "pos": "adj.",
+   "key": "downstream",
+   "text": "downstream.",
+   "ps": "dˌWnstɹˈim .",
+   "file": "audio/w/downstream.opus"
+  },
+  {
+   "kind": "w",
+   "w": "downtown",
+   "pos": "n.",
+   "key": "downtown",
+   "text": "downtown.",
+   "ps": "dˌWntˈWn .",
+   "file": "audio/w/downtown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dozens of",
+   "pos": "phr.",
+   "key": "dozens-of",
+   "text": "dozens of.",
+   "ps": "dˈʌzᵊnz ʌv .",
+   "file": "audio/w/dozens-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draft",
+   "pos": "n.",
+   "key": "draft",
+   "text": "draft.",
+   "ps": "dɹˈæft .",
+   "file": "audio/w/draft.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drag",
+   "pos": "v.",
+   "key": "drag",
+   "text": "drag.",
+   "ps": "dɹˈæɡ .",
+   "file": "audio/w/drag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drag",
+   "pos": "",
+   "key": "drag",
+   "text": "drag.",
+   "ps": "dɹˈæɡ .",
+   "file": "audio/w/drag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dragon",
+   "pos": "n.",
+   "key": "dragon",
+   "text": "dragon.",
+   "ps": "dɹˈæɡən .",
+   "file": "audio/w/dragon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Dragon Boat Festival",
+   "pos": "phr.",
+   "key": "dragon-boat-festival~e3628be8",
+   "text": "Dragon Boat Festival.",
+   "ps": "dɹˈæɡən bˈOt fˈɛstəvᵊl .",
+   "file": "audio/w/dragon-boat-festival~e3628be8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Dragon Boat Festival",
+   "pos": "",
+   "key": "dragon-boat-festival~e3628be8",
+   "text": "Dragon Boat Festival.",
+   "ps": "dɹˈæɡən bˈOt fˈɛstəvᵊl .",
+   "file": "audio/w/dragon-boat-festival~e3628be8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dragon boat race",
+   "pos": "",
+   "key": "dragon-boat-race",
+   "text": "dragon boat race.",
+   "ps": "dɹˈæɡən bˈOt ɹˈAs .",
+   "file": "audio/w/dragon-boat-race.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dragon boat race",
+   "pos": "phr.",
+   "key": "dragon-boat-race",
+   "text": "dragon boat race.",
+   "ps": "dɹˈæɡən bˈOt ɹˈAs .",
+   "file": "audio/w/dragon-boat-race.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dragon boat racing",
+   "pos": "phr.",
+   "key": "dragon-boat-racing",
+   "text": "dragon boat racing.",
+   "ps": "dɹˈæɡən bˈOt ɹˈAsɪŋ .",
+   "file": "audio/w/dragon-boat-racing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dragon boat racing",
+   "pos": "",
+   "key": "dragon-boat-racing",
+   "text": "dragon boat racing.",
+   "ps": "dɹˈæɡən bˈOt ɹˈAsɪŋ .",
+   "file": "audio/w/dragon-boat-racing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drainage system",
+   "pos": "phr.",
+   "key": "drainage-system",
+   "text": "drainage system.",
+   "ps": "dɹˈAnɪʤ sˈɪstəm .",
+   "file": "audio/w/drainage-system.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drainage system",
+   "pos": "",
+   "key": "drainage-system",
+   "text": "drainage system.",
+   "ps": "dɹˈAnɪʤ sˈɪstəm .",
+   "file": "audio/w/drainage-system.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drama",
+   "pos": "n.",
+   "key": "drama",
+   "text": "drama.",
+   "ps": "dɹˈɑmə .",
+   "file": "audio/w/drama.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drama",
+   "pos": "",
+   "key": "drama",
+   "text": "drama.",
+   "ps": "dɹˈɑmə .",
+   "file": "audio/w/drama.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drama club",
+   "pos": "n.",
+   "key": "drama-club",
+   "text": "drama club.",
+   "ps": "dɹˈɑmə klˈʌb .",
+   "file": "audio/w/drama-club.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dramas",
+   "pos": "n.",
+   "key": "dramas",
+   "text": "dramas.",
+   "ps": "dɹˈɑməz .",
+   "file": "audio/w/dramas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dramatic",
+   "pos": "adj.",
+   "key": "dramatic",
+   "text": "dramatic.",
+   "ps": "dɹəmˈæTɪk .",
+   "file": "audio/w/dramatic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drank",
+   "pos": "v.",
+   "key": "drank",
+   "text": "drank.",
+   "ps": "dɹˈæŋk .",
+   "file": "audio/w/drank.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw",
+   "pos": "v.",
+   "key": "draw",
+   "text": "draw.",
+   "ps": "dɹˈɔ .",
+   "file": "audio/w/draw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw",
+   "pos": "",
+   "key": "draw",
+   "text": "draw.",
+   "ps": "dɹˈɔ .",
+   "file": "audio/w/draw.opus"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+W-018: 162 clips, 157 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 1 now pass
+LISTEN W-018: clips 162 first 157 other seed 1 left 4
+LEFT w do-a-good-deed | do a good deed. | Next word, to a good deed. / Next word. Do a good deed. | 0.0 []
+LEFT w do-better-than | do better than. | Next word. Do better then. / Next word, do better than. | 0.0 []
+LEFT w dough-figurine | dough figurine. | Next word, do figurine. / Next word, dough figurine. | 0.0 []
+LEFT w drank | drank. | Next word, drink. / Next word, drink. | 0.2 []
