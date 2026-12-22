@@ -676,6 +676,15 @@
  },
  {
   "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word. Much comparative.",
+  "wer": 1.0,
+  "dur": 1.31,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
   "key": "come-over",
   "text": "come over.",
   "asr": "Next word. Come over.",
@@ -709,6 +718,15 @@
   "wer": 0.0,
   "dur": 1.24,
   "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
  },
  {
   "kind": "w",
@@ -790,6 +808,15 @@
   "wer": 0.0,
   "dur": 1.09,
   "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -1272,10 +1299,10 @@
   "kind": "s",
   "key": "8b6cac00",
   "text": "Evans Wadongo was from a village of Africa.",
-  "asr": "Evans-Wadungaw was from a village of Africa.",
+  "asr": "Evans-Wedango was from a village of Africa.",
   "wer": 0.125,
-  "dur": 2.86,
-  "bytes": 13896
+  "dur": 2.87,
+  "bytes": 13872
  },
  {
   "kind": "s",
@@ -1605,28 +1632,28 @@
   "kind": "s",
   "key": "93e367b7",
   "text": "The most eye-catching robot is Oli, whose lively dance moves attract a great number of visitors and many of them come to take photos with it.",
-  "asr": "The most eye-catching robot is Ollie, whose lively dance moves attract a great number of visitors, and many of them come to take photos with it.",
+  "asr": "The most eye-catching robot is Oly, whose lively dance moves attract a great number of visitors, and many of them come to take photos with it.",
   "wer": 0.037,
-  "dur": 8.24,
-  "bytes": 39216
+  "dur": 8.34,
+  "bytes": 39456
  },
  {
   "kind": "s",
   "key": "14d5a2cf",
   "text": "Oli can communicate in both Chinese and English, and more languages will be added in the future.",
-  "asr": "Ali can communicate in both Chinese and English, and more languages will be added in the future.",
+  "asr": "OLE can communicate in both Chinese and English, and more languages will be added in the future.",
   "wer": 0.059,
-  "dur": 5.64,
-  "bytes": 26784
+  "dur": 5.66,
+  "bytes": 26952
  },
  {
   "kind": "s",
   "key": "82db3132",
   "text": "Ivana, a visitor from France, was deeply impressed.",
-  "asr": "Iwen A, a visitor from France, was deeply impressed.",
-  "wer": 0.25,
-  "dur": 3.15,
-  "bytes": 14904
+  "asr": "Ivana, a visitor from France, was deeply impressed.",
+  "wer": 0.0,
+  "dur": 3.21,
+  "bytes": 15288
  },
  {
   "kind": "s",

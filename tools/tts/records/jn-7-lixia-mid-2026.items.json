@@ -4,8 +4,7 @@
   "Khalai's=kˈɑlIz",
   "Khalai=kˈɑlI",
   "Lubukusu=lˌubjukˈusu",
-  "adj=əʤ",
-  "zi=zˈI"
+  "adj=əʤ"
  ],
  "items": [
   {
@@ -3928,9 +3927,9 @@
    "sec": "sec-read-a",
    "en": "Prices: children under 8: free ｜ aged 8 to 60: ¥20 / person ｜ aged over 60: ¥10 / person",
    "key": "124dc5e2",
-   "text": "Prices: children under 8: free . aged 8 to 60: ¥20 / person . aged over 60: ¥10 / person.",
+   "text": "Prices: children under 8: free . aged 8 to 60: 20 yuan per person . aged over 60: 10 yuan per person.",
    "file": "audio/s/jn-7-lixia-mid-2026/124dc5e2.mp3",
-   "ps": "pɹˈIsᵻz : ʧˈɪldɹᵊn ˈʌndəɹ ˈAt : fɹˈi . ˈAʤd ˈAt tə sˈɪksti :  twˈɛnti slˈæʃ pˈɜɹsᵊn . ˈAʤd ˈOvəɹ sˈɪksti :  tˈɛn slˈæʃ pˈɜɹsᵊn ."
+   "ps": "pɹˈIsᵻz : ʧˈɪldɹᵊn ˈʌndəɹ ˈAt : fɹˈi . ˈAʤd ˈAt tə sˈɪksti: twˈɛnti juˈɑn pɜɹ pˈɜɹsᵊn . ˈAʤd ˈOvəɹ sˈɪksti: tˈɛn juˈɑn pɜɹ pˈɜɹsᵊn ."
   },
   {
    "kind": "s",
@@ -3973,9 +3972,9 @@
    "sec": "sec-read-a",
    "en": "Please call us at 8675-2341 if you want to know more information.",
    "key": "fce5fcd0",
-   "text": "Please call us at 8675-2341 if you want to know more information.",
+   "text": "Please call us at eight six seven five, two three four one if you want to know more information.",
    "file": "audio/s/jn-7-lixia-mid-2026/fce5fcd0.mp3",
-   "ps": "plˈiz kˈɔl ˌʌs æt ˈATi sˈɪks sˈɛvənti fˈIvtwˌɛnti θɹˌi fˌɔɹTi wˌʌn ɪf ju wˈɑnt tə nˈO mˈɔɹ ˌɪnfəɹmˈAʃən ."
+   "ps": "plˈiz kˈɔl ˌʌs æt ˈAt sˈɪks sˈɛvən fˈIv , tˈu θɹˈi fˈɔɹ wˈʌn ɪf ju wˈɑnt tə nˈO mˈɔɹ ˌɪnfəɹmˈAʃən ."
   },
   {
    "kind": "s",
@@ -4281,7 +4280,7 @@
    "key": "cd65f2ae",
    "text": "In China, people say \"Qie zi!\"",
    "file": "audio/s/jn-7-lixia-mid-2026/cd65f2ae.mp3",
-   "ps": "ɪn ʧˈInə , pˈipᵊl sˈA “ ʧjˈɛ zˈI ! ”"
+   "ps": "ɪn ʧˈInə , pˈipᵊl sˈA “ ʧjˈɛ dzˈə ! ”"
   },
   {
    "kind": "s",
@@ -4326,7 +4325,7 @@
    "key": "9ee33257",
    "text": "\"Qie zi\" does the same thing.",
    "file": "audio/s/jn-7-lixia-mid-2026/9ee33257.mp3",
-   "ps": "“ ʧjˈɛ zˈI ” dˈʌz ðə sˈAm θˈɪŋ ."
+   "ps": "“ ʧjˈɛ dzˈə ” dˈʌz ðə sˈAm θˈɪŋ ."
   },
   {
    "kind": "s",

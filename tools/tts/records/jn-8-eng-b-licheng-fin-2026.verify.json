@@ -541,6 +541,15 @@
  },
  {
   "kind": "w",
+  "key": "what-about",
+  "text": "What about?",
+  "asr": "Next word. What about?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
   "key": "snowy",
   "text": "snowy.",
   "asr": "Next word. Snowy.",
@@ -786,10 +795,10 @@
   "kind": "s",
   "key": "fa37b99b",
   "text": "Li Jun's family live on a lovely farm in the countryside.",
-  "asr": "Lee Jun's family live on a lovely farm in the countryside.",
-  "wer": 0.091,
-  "dur": 3.56,
-  "bytes": 17280
+  "asr": "Lee, June's family live on a lovely farm in the countryside.",
+  "wer": 0.182,
+  "dur": 3.49,
+  "bytes": 16992
  },
  {
   "kind": "s",
@@ -840,10 +849,10 @@
   "kind": "s",
   "key": "82048ffc",
   "text": "Cows are Li Jun's mother's favorite.",
-  "asr": "Cows are Lee-John's mother's favorite.",
+  "asr": "Cows are Lee, June's mother's favorite.",
   "wer": 0.333,
-  "dur": 2.07,
-  "bytes": 11184
+  "dur": 2.22,
+  "bytes": 11304
  },
  {
   "kind": "s",
@@ -867,10 +876,10 @@
   "kind": "s",
   "key": "e9374b8c",
   "text": "Li Jun's father loves horses.",
-  "asr": "Lee Jun's father loves horses.",
-  "wer": 0.2,
-  "dur": 1.94,
-  "bytes": 10248
+  "asr": "Lee June's father loves horses.",
+  "wer": 0.4,
+  "dur": 2.01,
+  "bytes": 10536
  },
  {
   "kind": "s",
@@ -921,10 +930,10 @@
   "kind": "s",
   "key": "631c7fc6",
   "text": "Li Jun's grandparents live with them, and they keep a small dog.",
-  "asr": "Lee Jun's grandparents live with them, and they keep a small dog.",
-  "wer": 0.083,
-  "dur": 3.85,
-  "bytes": 17976
+  "asr": "Lee June's grandparents live with them, and they keep a small dog.",
+  "wer": 0.167,
+  "dur": 3.81,
+  "bytes": 18072
  },
  {
   "kind": "s",
@@ -965,11 +974,11 @@
  {
   "kind": "s",
   "key": "1948074a",
-  "text": "Xiamen (12 degrees Celsius~16 degrees Celsius).",
-  "asr": "Xiamen, 12 degrees Celsius tilde, 16 degrees Celsius.",
-  "wer": 0.143,
-  "dur": 4.11,
-  "bytes": 19872
+  "text": "Xiamen (12 degrees Celsius to 16 degrees Celsius).",
+  "asr": "Xiamen, 12 degrees Celsius, to 16 degrees Celsius.",
+  "wer": 0.0,
+  "dur": 3.89,
+  "bytes": 18360
  },
  {
   "kind": "s",
@@ -1019,11 +1028,11 @@
  {
   "kind": "s",
   "key": "ddf508d6",
-  "text": "Guangzhou (13 degrees Celsius~20 degrees Celsius).",
-  "asr": "Guangzhou, 13 degrees celsius tilde 20 degrees celsius.",
-  "wer": 0.143,
-  "dur": 3.91,
-  "bytes": 18816
+  "text": "Guangzhou (13 degrees Celsius to 20 degrees Celsius).",
+  "asr": "Guangzhou, 13 degrees Celsius to 20 degrees Celsius.",
+  "wer": 0.0,
+  "dur": 3.87,
+  "bytes": 18264
  },
  {
   "kind": "s",
@@ -1082,11 +1091,11 @@
  {
   "kind": "s",
   "key": "e76b8591",
-  "text": "Harbin (-20 degrees Celsius~-9 degrees Celsius).",
-  "asr": "Harbin minus 20 degrees Celsius tilde 9 degrees Celsius.",
-  "wer": 0.286,
-  "dur": 4.05,
-  "bytes": 19656
+  "text": "Harbin (-20 degrees Celsius to -9 degrees Celsius).",
+  "asr": "Harbin degrees Celsius to minus 9 degrees Celsius.",
+  "wer": 0.25,
+  "dur": 3.53,
+  "bytes": 17088
  },
  {
   "kind": "s",
@@ -1587,10 +1596,10 @@
   "kind": "s",
   "key": "384fcf50",
   "text": "Linda Miller, a mother of three, knows all about such stress.",
-  "asr": "Lena Miller, a mother of three, knows all about such stress.",
-  "wer": 0.091,
-  "dur": 3.64,
-  "bytes": 17400
+  "asr": "Linda Miller, a mother of three, knows all about such stress.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16416
  },
  {
   "kind": "s",

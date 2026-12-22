@@ -154,6 +154,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.333,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "junior-school",
   "text": "junior school.",
   "asr": "Next word, junior school.",
@@ -406,6 +415,15 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "sports-activities",
   "text": "sports activities.",
   "asr": "Next word, sports activities.",
@@ -430,6 +448,15 @@
   "wer": 0.0,
   "dur": 0.99,
   "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -650,11 +677,11 @@
  {
   "kind": "s",
   "key": "6418086c",
-  "text": "Email Amy at amy20@gmail.com.cn for more information.",
-  "asr": "Email Amy at Amy20 at gmail.com, CN for more information.",
-  "wer": 0.1,
-  "dur": 4.92,
-  "bytes": 22152
+  "text": "Email Amy at amy 20 at gmail dot com dot CN for more information.",
+  "asr": "Email Amy at Amy20 at gmail.com.cn for more information.",
+  "wer": 0.286,
+  "dur": 5.36,
+  "bytes": 24936
  },
  {
   "kind": "s",
@@ -713,11 +740,11 @@
  {
   "kind": "s",
   "key": "fdeff65c",
-  "text": "If you have any questions, please send them to 1823854971@qq.com.",
-  "asr": "If you have any questions, please send them to 1,823,854,971 at qq.com.",
-  "wer": 1.333,
-  "dur": 10.31,
-  "bytes": 46128
+  "text": "If you have any questions, please send them to one eight two three eight five four nine seven one at qq dot com.",
+  "asr": "If you have any questions, please send them to 1-823-854971 at qq.com.",
+  "wer": 0.348,
+  "dur": 7.02,
+  "bytes": 31944
  },
  {
   "kind": "s",
@@ -767,11 +794,11 @@
  {
   "kind": "s",
   "key": "b9f1b4cf",
-  "text": "Call Sarah at 17700986345.",
-  "asr": "Call Sarah at 17,700,980,6,345.",
-  "wer": 3.25,
-  "dur": 6.99,
-  "bytes": 32016
+  "text": "Call Sarah at one seven seven zero zero nine eight six three four five.",
+  "asr": "Call Sarah at 1-777-009-86345.",
+  "wer": 0.5,
+  "dur": 4.6,
+  "bytes": 21576
  },
  {
   "kind": "s",
@@ -930,10 +957,10 @@
   "kind": "s",
   "key": "1961a771",
   "text": "Friederike.",
-  "asr": "Friederreich.",
+  "asr": "Friderica.",
   "wer": 1.0,
-  "dur": 0.91,
-  "bytes": 4416
+  "dur": 0.98,
+  "bytes": 4824
  },
  {
   "kind": "s",

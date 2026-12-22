@@ -55,6 +55,15 @@
  },
  {
   "kind": "w",
+  "key": "lead-to",
+  "text": "lead to.",
+  "asr": "Next word, lead something to something.",
+  "wer": 1.0,
+  "dur": 1.38,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
   "key": "be-certain-to-do-sth",
   "text": "be certain to do something.",
   "asr": "Next word, be certain to do something.",
@@ -343,6 +352,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-to",
+  "text": "turn to.",
+  "asr": "Next word. Turn to.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
   "key": "air-conditioner",
   "text": "air conditioner.",
   "asr": "Next word, air conditioner.",
@@ -514,6 +532,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "the-secret-to",
   "text": "the secret to.",
   "asr": "Next word, the secret to.",
@@ -538,6 +565,15 @@
   "wer": 0.0,
   "dur": 0.7,
   "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "make-sth-adj",
+  "text": "make something adjective.",
+  "asr": "Next word, make something adjective.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 7272
  },
  {
   "kind": "w",
@@ -664,6 +700,15 @@
   "wer": 0.0,
   "dur": 0.65,
   "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-adj",
+  "text": "make somebody adjective.",
+  "asr": "Next word, make somebody adjective.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 7200
  },
  {
   "kind": "w",
@@ -862,6 +907,15 @@
   "wer": 0.0,
   "dur": 0.75,
   "bytes": 4128
+ },
+ {
+  "kind": "w",
+  "key": "too-to",
+  "text": "too something to something.",
+  "asr": "Next word, to something to something.",
+  "wer": 0.25,
+  "dur": 1.23,
+  "bytes": 6864
  },
  {
   "kind": "w",
@@ -1073,11 +1127,11 @@
  {
   "kind": "s",
   "key": "119ef50c",
-  "text": "Say \" ▲ \".",
+  "text": "Say \" \".",
   "asr": "Say.",
   "wer": 0.0,
-  "dur": 0.65,
-  "bytes": 2952
+  "dur": 0.7,
+  "bytes": 3288
  },
  {
   "kind": "s",
@@ -1091,11 +1145,11 @@
  {
   "kind": "s",
   "key": "439d0cc8",
-  "text": "For example, it's hard to memorize 109244153.",
-  "asr": "For example, it's hard to memorize 109,240,4,153.",
-  "wer": 1.857,
-  "dur": 6.79,
-  "bytes": 31872
+  "text": "For example, it's hard to memorize one zero nine two four four one five three.",
+  "asr": "For example, it's hard to memorize 109244153.",
+  "wer": 0.6,
+  "dur": 4.88,
+  "bytes": 23112
  },
  {
   "kind": "s",
@@ -1703,11 +1757,11 @@
  {
   "kind": "s",
   "key": "cc0d5071",
-  "text": "Since cities are usually 1~3 degrees Celsius hotter than nearby countryside areas, trees can lower temperatures by about 0.5~1.5 degrees Celsius in many places, which can have an influence on city heat during the long hot summer.",
-  "asr": "Since cities are usually 1 tilde 3 degrees celsius hotter than nearby countryside areas, trees can lower temperatures by about zero, 5 tilde 1, 5 degrees celsius in many places, which can have an influence on city heat during the long hot summer.",
-  "wer": 0.049,
-  "dur": 17.22,
-  "bytes": 79152
+  "text": "Since cities are usually 1 to 3 degrees Celsius hotter than nearby countryside areas, trees can lower temperatures by about 0.5 to 1.5 degrees Celsius in many places, which can have an influence on city heat during the long hot summer.",
+  "asr": "Since cities are usually 1 to 3 degrees Celsius hotter than nearby countryside areas, trees can lower temperatures by about 0.5 to 1.5 degrees Celsius in many places, which can have an influence on city heat during the long hot summer.",
+  "wer": 0.0,
+  "dur": 16.71,
+  "bytes": 77304
  },
  {
   "kind": "s",

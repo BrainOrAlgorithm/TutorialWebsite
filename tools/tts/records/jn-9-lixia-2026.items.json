@@ -5,9 +5,10 @@
   "Bauhinia=bɔhˈɪniə",
   "Cathy=kˈæθi",
   "Ellie=ˈɛli",
+  "Maren=mˈæɹən",
   "McBee=mək bˈi",
   "Roblox=ɹˈɑblɑks",
-  "a(n=ˈA(ˈɛn"
+  "Suno=sˈunO"
  ],
  "items": [
   {
@@ -4227,8 +4228,8 @@
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -5291,7 +5292,7 @@
    "key": "efac8fba",
    "text": "Maren Altrup, 14, Kenya · 1 hour ago.",
    "file": "audio/s/jn-9-lixia-2026/efac8fba.mp3",
-   "ps": "mˌɑɹˈən ˈɔltɹʌp , fˌɔɹtˈin , kˈɛnjə  wˈʌn ˈWəɹ əɡˈO ."
+   "ps": "mˈæɹən ˈɔltɹʌp , fˌɔɹtˈin , kˈɛnjə  wˈʌn ˈWəɹ əɡˈO ."
   },
   {
    "kind": "s",
@@ -5300,7 +5301,7 @@
    "key": "ce2f16f8",
    "text": "I used an AI tool \"Suno\" to make music for a poem last week.",
    "file": "audio/s/jn-9-lixia-2026/ce2f16f8.mp3",
-   "ps": "ˌI jˈuzd ɐn ˈAˌI tˈul “ sˌunˈɔ ” tə mˌAk mjˈuzɪk fɔɹ ɐ pˈOəm lˈæst wˈik ."
+   "ps": "ˌI jˈuzd ɐn ˈAˌI tˈul “ sˈunO ” tə mˌAk mjˈuzɪk fɔɹ ɐ pˈOəm lˈæst wˈik ."
   },
   {
    "kind": "s",
@@ -6405,9 +6406,9 @@
    "sec": "sec-cloze",
    "en": "That meant finding a(n) job.",
    "key": "750b4961",
-   "text": "That meant finding a(n) job.",
+   "text": "That meant finding a job.",
    "file": "audio/s/jn-9-lixia-2026/750b4961.mp3",
-   "ps": "ðˈæt mˈɛnt fˈIndɪŋ ˈA(ˈɛn ) ʤˈɑb ."
+   "ps": "ðˈæt mˈɛnt fˈIndɪŋ ɐ ʤˈɑb ."
   },
   {
    "kind": "s",

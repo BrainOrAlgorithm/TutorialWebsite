@@ -2147,8 +2147,8 @@
   "text": "why not do something.",
   "asr": "Next word. Why not do something?",
   "wer": 0.0,
-  "dur": 1.17,
-  "bytes": 5784
+  "dur": 1.18,
+  "bytes": 5808
  },
  {
   "kind": "w",
@@ -2190,10 +2190,10 @@
   "kind": "w",
   "key": "learn-from",
   "text": "learn from.",
-  "asr": "Next word, learn from.",
-  "wer": 0.0,
-  "dur": 0.76,
-  "bytes": 3816
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -2702,11 +2702,11 @@
  {
   "kind": "w",
   "key": "it-is-adj-of-sb-to-do-sth",
-  "text": "It is + adj. + of somebody to do something.",
-  "asr": "Next word. It is plus edge, plus of somebody to do something.",
-  "wer": 0.375,
-  "dur": 2.75,
-  "bytes": 13608
+  "text": "It is, adjective, of somebody to do something.",
+  "asr": "Next word, it is adjective of somebody to do something.",
+  "wer": 0.0,
+  "dur": 2.59,
+  "bytes": 13416
  },
  {
   "kind": "w",
@@ -3693,10 +3693,10 @@
   "kind": "s",
   "key": "66bf4bcd",
   "text": "Professor Hinze Hogendoorn, an expert in time perception, explains that our brains judge how much time has passed by counting the new events we experience.",
-  "asr": "Professor Hinza Hojendorn, an expert in time perception, explains that our brains judge how much time has passed by counting the new events we experience.",
+  "asr": "Professor Hinze Högendorn, an expert in time perception, explains that our brains judge how much time has passed by counting the new events we experience.",
   "wer": 0.08,
-  "dur": 10.04,
-  "bytes": 46728
+  "dur": 9.94,
+  "bytes": 46296
  },
  {
   "kind": "s",
@@ -3801,10 +3801,10 @@
   "kind": "s",
   "key": "6e19550d",
   "text": "Professor Hogendoorn suggests trying new things: find a new route to school, learn a new skill, or meet new people.",
-  "asr": "Professor Hojendorn suggests trying new things. Find a new route to school, learn a new skill, or meet new people.",
+  "asr": "Professor Hoegendorn suggests trying new things. Find a new route to school, learn a new skill, or meet new people.",
   "wer": 0.05,
-  "dur": 6.72,
-  "bytes": 30504
+  "dur": 6.77,
+  "bytes": 30744
  },
  {
   "kind": "s",

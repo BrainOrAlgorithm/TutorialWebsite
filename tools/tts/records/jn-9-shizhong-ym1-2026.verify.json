@@ -523,6 +523,15 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "nickname",
   "text": "nickname.",
   "asr": "Next word. Nickname.",
@@ -655,6 +664,15 @@
   "wer": 0.0,
   "dur": 1.09,
   "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -793,6 +811,15 @@
  },
  {
   "kind": "w",
+  "key": "spend-doing-sth",
+  "text": "spend something doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.25,
+  "dur": 1.59,
+  "bytes": 8208
+ },
+ {
+  "kind": "w",
   "key": "county",
   "text": "county.",
   "asr": "Next word, county.",
@@ -835,6 +862,15 @@
   "wer": 0.0,
   "dur": 0.85,
   "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn into.",
+  "asr": "Next word, turn something into something.",
+  "wer": 1.0,
+  "dur": 1.4,
+  "bytes": 7632
  },
  {
   "kind": "w",
@@ -1190,11 +1226,11 @@
  {
   "kind": "s",
   "key": "f7722448",
-  "text": "Home / Travel / China Tours.",
-  "asr": "Home slash travel slash China tour.",
-  "wer": 0.75,
-  "dur": 2.17,
-  "bytes": 11208
+  "text": "Home, Travel, China Tours.",
+  "asr": "Home Travel China Tour",
+  "wer": 0.25,
+  "dur": 1.71,
+  "bytes": 8232
  },
  {
   "kind": "s",
@@ -2144,11 +2180,11 @@
  {
   "kind": "s",
   "key": "22c72163",
-  "text": "It was made by a group named *Bird Weather*.",
-  "asr": "It was made by a group named Asterisk Bird Weather Asterisk.",
-  "wer": 0.222,
-  "dur": 3.89,
-  "bytes": 18960
+  "text": "It was made by a group named Bird Weather .",
+  "asr": "It was made by a group named Bird Weather.",
+  "wer": 0.0,
+  "dur": 2.39,
+  "bytes": 11376
  },
  {
   "kind": "s",
@@ -2162,7 +2198,7 @@
  {
   "kind": "s",
   "key": "3fb1257c",
-  "text": "*Bird Weather* gets data from PUCs all over the world.",
+  "text": "Bird Weather gets data from PUCs all over the world.",
   "asr": "bird weather gets data from PUCs all over the world.",
   "wer": 0.0,
   "dur": 3.39,
@@ -2982,10 +3018,10 @@
   "kind": "s",
   "key": "646c3252",
   "text": "Long ago, two kind Aoyus helped a young man in danger cross the sea.",
-  "asr": "Long ago, two-kind AIS helped a young man in danger cross the sea.",
+  "asr": "Long ago, two-kind auus helped a young man in danger cross the sea.",
   "wer": 0.071,
-  "dur": 4.09,
-  "bytes": 19344
+  "dur": 4.13,
+  "bytes": 19104
  },
  {
   "kind": "s",

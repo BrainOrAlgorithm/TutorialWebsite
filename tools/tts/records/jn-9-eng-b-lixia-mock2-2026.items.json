@@ -2,11 +2,14 @@
  "id": "jn-9-eng-b-lixia-mock2-2026",
  "unknown": [
   "Heidi's=hˈIdiz",
+  "Heidi=hˈIdi",
+  "Lila=lˈilə",
   "Mendez=mˈɛndɛz",
   "Pantanal=pˈæntənᵊl",
   "TikTok=tˈɪk tˈɑk",
+  "diyeasy=dˈɪjizi",
   "livestream=lˈIvstɹim",
-  "www.diyeasy.com=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.dˈɪjizi.kˈɑm"
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
  ],
  "items": [
   {
@@ -2453,8 +2456,8 @@
    "w": "did + verb",
    "pos": "phr.",
    "key": "did-verb",
-   "text": "did + verb.",
-   "ps": "dˈɪd plˈʌs vˈɜɹb .",
+   "text": "did, verb.",
+   "ps": "dˈɪd , vˈɜɹb .",
    "file": "audio/w/did-verb.mp3"
   },
   {
@@ -5153,9 +5156,9 @@
    "sec": "sec-1-g0",
    "en": "If you want more DIY ideas, visit www.diyeasy.com.",
    "key": "4bbcdf3d",
-   "text": "If you want more DIY ideas, visit www.diyeasy.com.",
+   "text": "If you want more DIY ideas, visit www dot diyeasy dot com.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/4bbcdf3d.mp3",
-   "ps": "ˌɪf ju wˈɑnt mˈɔɹ dˌiˌIwˈI Idˈiəz , vˈɪzət dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.dˈɪjizi.kˈɑm ."
+   "ps": "ˌɪf ju wˈɑnt mˈɔɹ dˌiˌIwˈI Idˈiəz , vˈɪzət dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt dˈɪjizi dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -5227,7 +5230,7 @@
    "key": "976e4e80",
    "text": "With the help of his wife, Lila, Carlos began learning to read at the age of 36.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/976e4e80.mp3",
-   "ps": "wˌɪð ðə hˈɛlp ʌv hɪz wˈIf , lˌilˈɑ , kˈɑɹlOz bəɡˈæn lˈɜɹnɪŋ tə ɹˈid æt ði ˈAʤ ʌv θˈɜɹTi sˈɪks ."
+   "ps": "wˌɪð ðə hˈɛlp ʌv hɪz wˈIf , lˈilə , kˈɑɹlOz bəɡˈæn lˈɜɹnɪŋ tə ɹˈid æt ði ˈAʤ ʌv θˈɜɹTi sˈɪks ."
   },
   {
    "kind": "s",
@@ -5920,7 +5923,7 @@
    "key": "2d6a16ca",
    "text": "My 3-year-old daughter Heidi ran around the backyard, playful as usual.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/2d6a16ca.mp3",
-   "ps": "mˌI θɹˈi jˈɪɹ ˈOld dˈɔTəɹ hˌAdˈi ɹˈæn əɹˈWnd ðə bˌækjˈɑɹd , plˈAfᵊl æz jˈuʒəwəl ."
+   "ps": "mˌI θɹˈi jˈɪɹ ˈOld dˈɔTəɹ hˈIdi ɹˈæn əɹˈWnd ðə bˌækjˈɑɹd , plˈAfᵊl æz jˈuʒəwəl ."
   },
   {
    "kind": "s",
@@ -5947,7 +5950,7 @@
    "key": "4eca968a",
    "text": "Heidi screamed with a deep cut on her leg, blood pouring out.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/4eca968a.mp3",
-   "ps": "hˌAdˈi skɹˈimd wɪð ɐ dˈip kˈʌt ˌɔn hɜɹ lˈɛɡ , blˈʌd pˈɔɹɪŋ ˈWt ."
+   "ps": "hˈIdi skɹˈimd wɪð ɐ dˈip kˈʌt ˌɔn hɜɹ lˈɛɡ , blˈʌd pˈɔɹɪŋ ˈWt ."
   },
   {
    "kind": "s",
@@ -6001,7 +6004,7 @@
    "key": "223d64c3",
    "text": "He made Heidi so relaxed that she hardly noticed when he stitched the wound.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/223d64c3.mp3",
-   "ps": "hˌi mˌAd hˌAdˈi sˌO ɹəlˈækst ðæt ʃi hˈɑɹdli nˈOTəst wˌɛn hi stˈɪʧt ðə wˈund ."
+   "ps": "hˌi mˌAd hˈIdi sˌO ɹəlˈækst ðæt ʃi hˈɑɹdli nˈOTəst wˌɛn hi stˈɪʧt ðə wˈund ."
   },
   {
    "kind": "s",
@@ -6028,7 +6031,7 @@
    "key": "4302a986",
    "text": "Heidi laughed and played with her new chicken toy for days until it finally lost its air.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/4302a986.mp3",
-   "ps": "hˌAdˈi lˈæft ænd plˈAd wɪð hɜɹ nˈu ʧˈɪkən tˈY fɔɹ dˈAz ˌʌntˈɪl ɪt fˈInᵊli lˈɔst ɪts ˈɛɹ ."
+   "ps": "hˈIdi lˈæft ænd plˈAd wɪð hɜɹ nˈu ʧˈɪkən tˈY fɔɹ dˈAz ˌʌntˈɪl ɪt fˈInᵊli lˈɔst ɪts ˈɛɹ ."
   },
   {
    "kind": "s",
@@ -6055,7 +6058,7 @@
    "key": "8422fcc9",
    "text": "Heidi looked surprised.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/8422fcc9.mp3",
-   "ps": "hˌAdˈi lˈʊkt səɹpɹˈIzd ."
+   "ps": "hˈIdi lˈʊkt səɹpɹˈIzd ."
   },
   {
    "kind": "s",
@@ -6145,7 +6148,7 @@
    "key": "cfd082bb",
    "text": "Heidi taught me to always look on the bright side.",
    "file": "audio/s/jn-9-eng-b-lixia-mock2-2026/cfd082bb.mp3",
-   "ps": "hˌAdˈi tˈɔt mˌi tʊ ˈɔlwˌAz lˈʊk ˌɔn ðə bɹˈIt sˈId ."
+   "ps": "hˈIdi tˈɔt mˌi tʊ ˈɔlwˌAz lˈʊk ˌɔn ðə bɹˈIt sˈId ."
   },
   {
    "kind": "s",

@@ -1,8 +1,7 @@
 {
  "id": "jn-7-en-tianqiao-2026",
  "unknown": [
-  "Ms=ˌɛmˈɛs",
-  "ma.li8@happyschool.com=mˈɑ.lˈI ˈAt æt hˈæpɪskˌul.kˈɑm"
+  "happyschool=hˈæpɪskˌul"
  ],
  "items": [
   {
@@ -3484,8 +3483,8 @@
    "w": "with + 名词 + 介词短语",
    "pos": "phr.",
    "key": "with",
-   "text": "with + +.",
-   "ps": "wɪð plˈʌs plˈʌs .",
+   "text": "with, noun, prepositional phrase.",
+   "ps": "wɪð , nˈWn , pɹˌɛpəzˈɪʃᵊnəl fɹˈAz .",
    "file": "audio/w/with.mp3"
   },
   {
@@ -3574,9 +3573,9 @@
    "sec": "sec-reading-a",
    "en": "Call Ms Smith at 688-6629 for more information.",
    "key": "653aee1f",
-   "text": "Call Ms Smith at 688-6629 for more information.",
+   "text": "Call Ms Smith at six eight eight, six six two nine for more information.",
    "file": "audio/s/jn-7-en-tianqiao-2026/653aee1f.mp3",
-   "ps": "kˈɔl ˌɛmˈɛs smˈɪθ æt sˌɪks hˌʌndɹəd ˌATi ˌAtsˈɪksti sˈɪks twˈɛnti nˈIn fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+   "ps": "kˈɔl mˈɪz smˈɪθ æt sˈɪks ˈAt ˈAt , sˈɪks sˈɪks tˈu nˈIn fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
   },
   {
    "kind": "s",
@@ -3691,9 +3690,9 @@
    "sec": "sec-reading-a",
    "en": "Email Mary at ma.li8@happyschool.com for more information.",
    "key": "04999425",
-   "text": "Email Mary at ma.li8@happyschool.com for more information.",
+   "text": "Email Mary at ma dot li 8 at happyschool dot com for more information.",
    "file": "audio/s/jn-7-en-tianqiao-2026/04999425.mp3",
-   "ps": "ˈimˌAl mˈɛɹi æt mˈɑ.lˈI ˈAt æt hˈæpɪskˌul.kˈɑm fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+   "ps": "ˈimˌAl mˈɛɹi æt mˈɑ dˈɑt lˈi ˈAt æt hˈæpɪskˌul dˈɑt kˈɑm fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
   },
   {
    "kind": "s",
@@ -3711,7 +3710,7 @@
    "key": "0af26b2e",
    "text": "Our English teacher Ms Chen writes the sentence on the blackboard and says, \"Please write this down.\"",
    "file": "audio/s/jn-7-en-tianqiao-2026/0af26b2e.mp3",
-   "ps": "ˌWəɹ ˈɪŋɡlɪʃ tˈiʧəɹ ˌɛmˈɛs ʧˈən ɹˈIts ðə sˈɛntᵊns ˌɔn ðə blˈækbˌɔɹd ænd sˈɛz , “ plˈiz ɹˈIt ðɪs dˌWn . ”"
+   "ps": "ˌWəɹ ˈɪŋɡlɪʃ tˈiʧəɹ mˈɪz ʧˈən ɹˈIts ðə sˈɛntᵊns ˌɔn ðə blˈækbˌɔɹd ænd sˈɛz , “ plˈiz ɹˈIt ðɪs dˌWn . ”"
   },
   {
    "kind": "s",
@@ -3783,7 +3782,7 @@
    "key": "10d843c1",
    "text": "I look up at Ms Chen.",
    "file": "audio/s/jn-7-en-tianqiao-2026/10d843c1.mp3",
-   "ps": "ˌI lˈʊk ˌʌp æt ˌɛmˈɛs ʧˈən ."
+   "ps": "ˌI lˈʊk ˌʌp æt mˈɪz ʧˈən ."
   },
   {
    "kind": "s",
@@ -3828,7 +3827,7 @@
    "key": "36cce352",
    "text": "\"Ms Chen, there's a mistake,\" I say.",
    "file": "audio/s/jn-7-en-tianqiao-2026/36cce352.mp3",
-   "ps": "“ ˌɛmˈɛs ʧˈən , ðɛɹz ɐ məstˈAk , ” ˌI sˈA ."
+   "ps": "“ mˈɪz ʧˈən , ðɛɹz ɐ məstˈAk , ” ˌI sˈA ."
   },
   {
    "kind": "s",
@@ -4809,7 +4808,7 @@
    "key": "a911dc64",
    "text": "Our class teacher, Ms Zhao teaches us to work together.",
    "file": "audio/s/jn-7-en-tianqiao-2026/a911dc64.mp3",
-   "ps": "ˌWəɹ klˈæs tˈiʧəɹ , ˌɛmˈɛs ʤˈW tˈiʧᵻz ˌʌs tə wˈɜɹk təɡˈɛðəɹ ."
+   "ps": "ˌWəɹ klˈæs tˈiʧəɹ , mˈɪz ʤˈW tˈiʧᵻz ˌʌs tə wˈɜɹk təɡˈɛðəɹ ."
   },
   {
    "kind": "s",

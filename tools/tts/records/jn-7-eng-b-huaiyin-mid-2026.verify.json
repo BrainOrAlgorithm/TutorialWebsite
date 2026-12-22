@@ -172,6 +172,15 @@
  },
  {
   "kind": "w",
+  "key": "one-of-the",
+  "text": "one of the, superlative, plural noun.",
+  "asr": "Next word, one of the superlative plural noun.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9960
+ },
+ {
+  "kind": "w",
   "key": "menu",
   "text": "menu.",
   "asr": "Next word, menu.",
@@ -325,6 +334,15 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "keep-sth-clean",
   "text": "keep something clean.",
   "asr": "Next word. Keep something clean.",
@@ -452,11 +470,11 @@
  {
   "kind": "s",
   "key": "7abfba32",
-  "text": "Cost: ¥25 for members, ¥30 for non-members.",
-  "asr": "Cost 25 for members, yen 30 for non-members.",
-  "wer": 0.111,
-  "dur": 3.76,
-  "bytes": 17544
+  "text": "Cost: 25 yuan for members, 30 yuan for non-members.",
+  "asr": "Cost 25 yuan for members, 30 yuan for non-members.",
+  "wer": 0.0,
+  "dur": 4.18,
+  "bytes": 19728
  },
  {
   "kind": "s",
@@ -479,20 +497,20 @@
  {
   "kind": "s",
   "key": "27647c82",
-  "text": "Cost: ¥45 for members, ¥50 for non-members.",
-  "asr": "Cost 45 for members, 50 for non-members.",
+  "text": "Cost: 45 yuan for members, 50 yuan for non-members.",
+  "asr": "Cost 45 yuan for members, 50 yuan for non-members.",
   "wer": 0.0,
-  "dur": 3.33,
-  "bytes": 16176
+  "dur": 4.0,
+  "bytes": 19176
  },
  {
   "kind": "s",
   "key": "7ef41eec",
-  "text": "Email Li Lin at eatrainbow@happymail.com for more information.",
-  "asr": "Email Leleen at etrainbow at Happamail. Com for more information.",
-  "wer": 0.5,
-  "dur": 4.04,
-  "bytes": 18984
+  "text": "Email Li Lin at eatrainbow at happymail dot com for more information.",
+  "asr": "Email Lee Lean at eTrainbow at hapamale.com for more information.",
+  "wer": 0.417,
+  "dur": 4.4,
+  "bytes": 20376
  },
  {
   "kind": "s",
@@ -533,20 +551,20 @@
  {
   "kind": "s",
   "key": "07ce60b3",
-  "text": "[Sign 1] tells cars, bikes and people to stop.",
-  "asr": "Sign 1 tells cars, bikes, and people to stop.",
+  "text": "Sign 1 tells cars, bikes and people to stop.",
+  "asr": "Sign One tells cars, bikes and people to stop.",
   "wer": 0.0,
-  "dur": 3.18,
-  "bytes": 14496
+  "dur": 3.1,
+  "bytes": 14040
  },
  {
   "kind": "s",
   "key": "2539a79c",
-  "text": "[Sign 2] means you can't put your car or bike there.",
+  "text": "Sign 2 means you can't put your car or bike there.",
   "asr": "Sign 2 means you can't put your car or bike there.",
   "wer": 0.0,
-  "dur": 2.94,
-  "bytes": 13488
+  "dur": 2.69,
+  "bytes": 12960
  },
  {
   "kind": "s",
@@ -560,29 +578,29 @@
  {
   "kind": "s",
   "key": "338e6376",
-  "text": "When you see a [Sign 3], you must not turn left, but go straight or turn right instead.",
+  "text": "When you see a Sign 3, you must not turn left, but go straight or turn right instead.",
   "asr": "When you see a sign 3, you must not turn left, but go straight or turn right instead.",
   "wer": 0.0,
-  "dur": 5.08,
-  "bytes": 23016
+  "dur": 5.0,
+  "bytes": 22752
  },
  {
   "kind": "s",
   "key": "bbf973ac",
-  "text": "If there is a [Sign 4], you should slow down and watch out for people crossing the road.",
+  "text": "If there is a Sign 4, you should slow down and watch out for people crossing the road.",
   "asr": "If there is a sign for, you should slow down and watch out for people crossing the road.",
   "wer": 0.056,
-  "dur": 4.83,
-  "bytes": 21600
+  "dur": 4.88,
+  "bytes": 22128
  },
  {
   "kind": "s",
   "key": "c5cf49c0",
-  "text": "[Sign 5] means \"Danger!\" or \"Be careful!\"",
+  "text": "Sign 5 means \"Danger!\" or \"Be careful!\"",
   "asr": "Sign 5 means danger, or be careful.",
   "wer": 0.0,
-  "dur": 2.73,
-  "bytes": 12696
+  "dur": 2.74,
+  "bytes": 12576
  },
  {
   "kind": "s",
@@ -596,11 +614,11 @@
  {
   "kind": "s",
   "key": "bf8043ee",
-  "text": "In buildings like hospitals, [Sign 6] is where you go in, and [Sign 7] is the way out, this is very important in emergencies, such as in fires or earthquakes.",
-  "asr": "In buildings like hospitals, Sign 6 is where you go in and Sign 7 is the way out. This is very important in emergencies, such as in fires or earthquakes.",
+  "text": "In buildings like hospitals, Sign 6 is where you go in, and Sign 7 is the way out, this is very important in emergencies, such as in fires or earthquakes.",
+  "asr": "In buildings like hospitals, sign 6 is where you go in, and sign 7 is the way out. This is very important in emergencies, such as in fires or earthquakes.",
   "wer": 0.0,
-  "dur": 10.68,
-  "bytes": 48336
+  "dur": 10.45,
+  "bytes": 47568
  },
  {
   "kind": "s",
@@ -614,20 +632,20 @@
  {
   "kind": "s",
   "key": "4658ea5b",
-  "text": "You might see [Sign 8], it helps you go online for free.",
-  "asr": "You might see Sign8, it helps you go online for free.",
+  "text": "You might see Sign 8, it helps you go online for free.",
+  "asr": "You might see Sign8. It helps you go online for free.",
   "wer": 0.167,
-  "dur": 3.17,
-  "bytes": 15240
+  "dur": 3.04,
+  "bytes": 14280
  },
  {
   "kind": "s",
   "key": "bf54390d",
-  "text": "If you see the sign [Sign 9], do you know what it means?",
+  "text": "If you see the sign Sign 9, do you know what it means?",
   "asr": "If you see the sign, sign 9, do you know what it means?",
   "wer": 0.0,
-  "dur": 3.12,
-  "bytes": 14184
+  "dur": 3.0,
+  "bytes": 14064
  },
  {
   "kind": "s",

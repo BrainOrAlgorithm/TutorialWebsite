@@ -397,6 +397,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-to",
+  "text": "turn to.",
+  "asr": "Next word. Turn to.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
   "key": "solar-power",
   "text": "solar power.",
   "asr": "Next word, solar power.",
@@ -568,6 +577,15 @@
  },
  {
   "kind": "w",
+  "key": "what-about",
+  "text": "what about?",
+  "asr": "Next word. What about?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
   "key": "divide-up",
   "text": "divide up.",
   "asr": "Next word, divide up.",
@@ -709,6 +727,15 @@
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
  },
  {
   "kind": "w",
@@ -1179,6 +1206,15 @@
   "bytes": 4584
  },
  {
+  "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
   "kind": "s",
   "key": "04c4bca6",
   "text": "A · The American Museum of Natural History.",
@@ -1280,11 +1316,11 @@
  {
   "kind": "s",
   "key": "1b7be59c",
-  "text": "Children (Ages 3-12): General Price $16 . Resident Price $14.",
-  "asr": "Children ages 312, general price $16, resident price $14.",
-  "wer": 0.1,
-  "dur": 5.91,
-  "bytes": 26808
+  "text": "Children (Ages 3 to 12): General Price $16 . Resident Price $14.",
+  "asr": "Children ages 3 to 12, general price $16, resident price $14.",
+  "wer": 0.0,
+  "dur": 6.26,
+  "bytes": 28608
  },
  {
   "kind": "s",
@@ -2450,11 +2486,11 @@
  {
   "kind": "s",
   "key": "56f7e7b6",
-  "text": "Li Bai (701-762), who lived during the Tang Dynasty, was a great poet in Chinese history.",
-  "asr": "Li Bai, 7001762, who lived during the Tang Dynasty, was a great poet in Chinese history.",
-  "wer": 0.318,
-  "dur": 7.45,
-  "bytes": 34104
+  "text": "Li Bai (701 to 762), who lived during the Tang Dynasty, was a great poet in Chinese history.",
+  "asr": "Li Bai 701-762, who lived during the Tang Dynasty, was a great poet in Chinese history.",
+  "wer": 0.043,
+  "dur": 8.2,
+  "bytes": 37152
  },
  {
   "kind": "s",
@@ -2540,11 +2576,11 @@
  {
   "kind": "s",
   "key": "b0fe3327",
-  "text": "One of his most famous poems is called *Thoughts on a Tranquil Night*.",
-  "asr": "One of his most famous poems is called Thoughts on a Tranquil Night Asterisk.",
-  "wer": 0.077,
-  "dur": 4.47,
-  "bytes": 21360
+  "text": "One of his most famous poems is called Thoughts on a Tranquil Night .",
+  "asr": "One of his most famous poems is called Thoughts on a Tranquil Night.",
+  "wer": 0.0,
+  "dur": 3.65,
+  "bytes": 17520
  },
  {
   "kind": "s",
@@ -2558,11 +2594,11 @@
  {
   "kind": "s",
   "key": "b9ed7093",
-  "text": "In another well-known poem, *Drinking Alone Under the Moon*, he shows a positive attitude toward life through lively descriptions.",
-  "asr": "In another well-known poem, Drinking Alone Under the Moon Asterisk, he shows a positive attitude toward life through lively descriptions.",
-  "wer": 0.05,
-  "dur": 8.65,
-  "bytes": 40728
+  "text": "In another well-known poem, Drinking Alone Under the Moon , he shows a positive attitude toward life through lively descriptions.",
+  "asr": "In another well-known poem, Drinking Alone Under the Moon, he shows a positive attitude toward life through lively descriptions.",
+  "wer": 0.0,
+  "dur": 7.79,
+  "bytes": 35832
  },
  {
   "kind": "s",

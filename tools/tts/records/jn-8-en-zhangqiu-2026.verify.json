@@ -47,11 +47,20 @@
  {
   "kind": "w",
   "key": "m",
-  "text": "m².",
-  "asr": "Next word, M2.",
-  "wer": 1.0,
-  "dur": 0.79,
-  "bytes": 3528
+  "text": "square meter.",
+  "asr": "Next word, square meter.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4776
+ },
+ {
+  "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
  },
  {
   "kind": "w",
@@ -218,11 +227,11 @@
  {
   "kind": "w",
   "key": "it-takes",
-  "text": "it takes +.",
-  "asr": "Next word. It takes.",
+  "text": "it takes, time.",
+  "asr": "Next word. It takes time.",
   "wer": 0.0,
-  "dur": 0.71,
-  "bytes": 3504
+  "dur": 0.94,
+  "bytes": 4368
  },
  {
   "kind": "w",
@@ -379,6 +388,15 @@
  },
  {
   "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "surprise-party",
   "text": "surprise party.",
   "asr": "Next word, surprise party.",
@@ -493,6 +511,15 @@
   "wer": 0.0,
   "dur": 0.99,
   "bytes": 5376
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -641,47 +668,47 @@
  {
   "kind": "s",
   "key": "0a1973e2",
-  "text": "Work out your Body Mass Index: BMI = Weight (kg) / Height (m)².",
-  "asr": "Work out your body mass index, BMI weight KG slash height M2.",
-  "wer": 0.182,
-  "dur": 4.77,
-  "bytes": 20904
+  "text": "Work out your Body Mass Index: BMI equals weight in kilograms divided by height in meters squared.",
+  "asr": "Work out your body mass index. BMI equals weight in kilograms divided by height in meters squared.",
+  "wer": 0.0,
+  "dur": 6.57,
+  "bytes": 29856
  },
  {
   "kind": "s",
   "key": "9b54ad42",
-  "text": "Underweight: < 18.5 . Normal: 18.5 to 24.9 . Overweight: 25 to 29.9 . Obese: 30 to 34.9 . Extremely obese: ≥ 35.",
-  "asr": "Underweight 18.5 Normal 18.5 to 24.9 Overweight 25 to 29.9 Obese 30 to 34.9 extremely obese, greater or equal to 35.",
-  "wer": 0.148,
-  "dur": 15.68,
-  "bytes": 67584
+  "text": "Underweight: less than 18.5 . Normal: 18.5 to 24.9 . Overweight: 25 to 29.9 . Obese: 30 to 34.9 . Extremely obese: at least 35.",
+  "asr": "Underweight, less than 18.5. Normal, 18.5 to 24.9. Overweight, 25 to 29.9. Obese, 30 to 34.9. Extremely obese, at least 35.",
+  "wer": 0.0,
+  "dur": 15.25,
+  "bytes": 66024
  },
  {
   "kind": "s",
   "key": "502fe2f6",
-  "text": "Obesity causes: Heart problems / High blood pressure / High blood sugar / Cancer.",
-  "asr": "obesity causes heart problems slash high blood pressure slash high blood sugar slash cancer",
-  "wer": 0.273,
-  "dur": 6.13,
-  "bytes": 28080
+  "text": "Obesity causes: Heart problems, High blood pressure, High blood sugar, Cancer.",
+  "asr": "obesity causes heart problems high blood pressure high blood sugar cancer",
+  "wer": 0.0,
+  "dur": 4.97,
+  "bytes": 22392
  },
  {
   "kind": "s",
   "key": "4ed693fc",
-  "text": "Reasons for obesity: Eating too much / Some kinds of medicine / Poor sleep / Family history / Too much pressure.",
-  "asr": "Reasons for obesity. Eating too much some kinds of medicine. Poor sleep slash family history. Too much pressure.",
-  "wer": 0.059,
-  "dur": 7.3,
-  "bytes": 32136
+  "text": "Reasons for obesity: Eating too much, Some kinds of medicine, Poor sleep, Family history, Too much pressure.",
+  "asr": "Reasons for obesity. Eating too much. Some kinds of medicine. Poor sleep. Family history. Too much pressure.",
+  "wer": 0.0,
+  "dur": 6.84,
+  "bytes": 31248
  },
  {
   "kind": "s",
   "key": "55a2c5c9",
-  "text": "Ways to control your weight: Drink a lot of water / Eat more fruit and vegetables / Exercise a lot / Keep an eye on your weight / Stay away from food with high sugar or fat / Relax and have enough sleep.",
-  "asr": "Ways to control your weight. Drink a lot of water, slash, eat more fruit and vegetables, slash, exercise a lot, slash, keep an eye on your weight, stay away from food with high sugar or fat relax, and have enough sleep.",
-  "wer": 0.079,
-  "dur": 13.39,
-  "bytes": 60960
+  "text": "Ways to control your weight: Drink a lot of water, Eat more fruit and vegetables, Exercise a lot, Keep an eye on your weight, Stay away from food with high sugar or fat, Relax and have enough sleep.",
+  "asr": "Ways to control your weight. Drink a lot of water, eat more fruit and vegetables, exercise a lot, keep an eye on your weight, stay away from food with high sugar or fat, relax and have enough sleep.",
+  "wer": 0.0,
+  "dur": 11.91,
+  "bytes": 54360
  },
  {
   "kind": "s",
@@ -713,11 +740,11 @@
  {
   "kind": "s",
   "key": "15719723",
-  "text": "The restaurant is about 130 m².",
-  "asr": "The restaurant is about 130 M2.",
-  "wer": 0.125,
-  "dur": 2.93,
-  "bytes": 13752
+  "text": "The restaurant is about 130 square meters.",
+  "asr": "The restaurant is about 130 square meters.",
+  "wer": 0.0,
+  "dur": 3.23,
+  "bytes": 15576
  },
  {
   "kind": "s",
@@ -749,11 +776,11 @@
  {
   "kind": "s",
   "key": "7f2c5145",
-  "text": "Food and other dishes are 6-10 yuan.",
-  "asr": "Food and other dishes are 6-10 U-1.",
-  "wer": 0.25,
-  "dur": 2.43,
-  "bytes": 12408
+  "text": "Food and other dishes are 6 to 10 yuan.",
+  "asr": "Food and other dishes are 6 to 10 yuan.",
+  "wer": 0.0,
+  "dur": 2.65,
+  "bytes": 13512
  },
  {
   "kind": "s",
@@ -875,11 +902,11 @@
  {
   "kind": "s",
   "key": "202ec9b8",
-  "text": "But the term \"food delivery\" was first used in the Song Dynasty (960-1279).",
-  "asr": "But the term food delivery was first used in the Sung Dynasty, 960 1279.",
-  "wer": 0.048,
-  "dur": 6.38,
-  "bytes": 30816
+  "text": "But the term \"food delivery\" was first used in the Song Dynasty (nine six zero, one two seven nine).",
+  "asr": "But the term food delivery was first used in the Sung Dynasty, 960-1279.",
+  "wer": 0.316,
+  "dur": 6.2,
+  "bytes": 29376
  },
  {
   "kind": "s",
@@ -948,9 +975,9 @@
   "kind": "s",
   "key": "37422ce7",
   "text": "The delivery person was called xianhan.",
-  "asr": "The delivery person was called Zion Hen.",
+  "asr": "The delivery person was called Shan Han.",
   "wer": 0.333,
-  "dur": 2.4,
+  "dur": 2.38,
   "bytes": 11568
  },
  {
@@ -977,8 +1004,8 @@
   "text": "In the Song Dynasty, they had a special dish called wenpan.",
   "asr": "In the Song Dynasty, they had a special dish called wen pan.",
   "wer": 0.182,
-  "dur": 3.53,
-  "bytes": 16488
+  "dur": 3.58,
+  "bytes": 16440
  },
  {
   "kind": "s",
@@ -1055,7 +1082,7 @@
  {
   "kind": "s",
   "key": "faccae44",
-  "text": "▲ However, can these plants give water to us?",
+  "text": "However, can these plants give water to us?",
   "asr": "However, can these plants give water to us?",
   "wer": 0.0,
   "dur": 2.42,
@@ -1514,11 +1541,11 @@
  {
   "kind": "s",
   "key": "6cf64df0",
-  "text": "Liu Ping was a(n) artist from Harbin, Heilongjiang Province.",
+  "text": "Liu Ping was an artist from Harbin, Heilongjiang Province.",
   "asr": "Liu Ping was an artist from Harbin, Heilongjiang Province.",
-  "wer": 0.2,
-  "dur": 3.94,
-  "bytes": 17976
+  "wer": 0.0,
+  "dur": 3.56,
+  "bytes": 16464
  },
  {
   "kind": "s",
@@ -1541,11 +1568,11 @@
  {
   "kind": "s",
   "key": "cc252d43",
-  "text": "At that time, she thought her grandfather was like a(n) magician.",
-  "asr": "At that time, she thought her grandfather was like A.N. magician.",
+  "text": "At that time, she thought her grandfather was like a magician.",
+  "asr": "At that time, she thought her grandfather was like a magician.",
   "wer": 0.0,
-  "dur": 3.86,
-  "bytes": 17880
+  "dur": 3.46,
+  "bytes": 15816
  },
  {
   "kind": "s",

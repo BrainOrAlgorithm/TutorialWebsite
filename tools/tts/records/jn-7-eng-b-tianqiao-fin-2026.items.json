@@ -4,10 +4,7 @@
   "Ethan=ˈiθən",
   "Tel=tˈɛl",
   "Ummi=ˈʌmi",
-  "adj=əʤ",
-  "cuju=kˈuʤu",
-  "donut=dˈOnʌt",
-  "¥12.50=jˈɛn twˈɛlv.fˈɪfti"
+  "donut=dˈOnʌt"
  ],
  "items": [
   {
@@ -1329,8 +1326,8 @@
    "w": "keep + 宾语 + adj.",
    "pos": "phr.",
    "key": "keep-adj",
-   "text": "keep +.",
-   "ps": "kˈip plˈʌs .",
+   "text": "keep, something.",
+   "ps": "kˈip , sˈʌmθˌɪŋ .",
    "file": "audio/w/keep-adj.mp3"
   },
   {
@@ -1473,8 +1470,8 @@
    "w": "So + 助动词 + 主语",
    "pos": "phr.",
    "key": "so",
-   "text": "So + +.",
-   "ps": "sˌO plˈʌs plˈʌs .",
+   "text": "So, auxiliary verb, subject.",
+   "ps": "sˌO , ɔɡzˈɪljəɹi vˈɜɹb , sˈʌbʤɛkt .",
    "file": "audio/w/so.mp3"
   },
   {
@@ -1788,8 +1785,8 @@
    "w": "make + 宾语 + adj.",
    "pos": "phr.",
    "key": "make-adj",
-   "text": "make +.",
-   "ps": "mˌAk plˈʌs .",
+   "text": "make, something.",
+   "ps": "mˌAk , sˈʌmθˌɪŋ .",
    "file": "audio/w/make-adj.mp3"
   },
   {
@@ -3282,8 +3279,8 @@
    "w": "the + 比较级 ..., the + 比较级 ...",
    "pos": "phr.",
    "key": "the-the",
-   "text": "the + ..., the +.",
-   "ps": "ðə plˈʌs . . . , ðə plˈʌs .",
+   "text": "the, comparative ..., the, comparative.",
+   "ps": "ðə , kəmpˈɛɹəTɪv . . . , ðə , kəmpˈɛɹəTɪv .",
    "file": "audio/w/the-the.mp3"
   },
   {
@@ -3633,8 +3630,8 @@
    "w": "much + 比较级",
    "pos": "phr.",
    "key": "much",
-   "text": "much +.",
-   "ps": "mˈʌʧ plˈʌs .",
+   "text": "much, comparative.",
+   "ps": "mˈʌʧ , kəmpˈɛɹəTɪv .",
    "file": "audio/w/much.mp3"
   },
   {
@@ -4218,8 +4215,8 @@
    "w": "What a + adj. + n.!",
    "pos": "phr.",
    "key": "what-a-adj-n",
-   "text": "What a + adj. + n.!",
-   "ps": "wˌʌt ɐ plˈʌs əʤ .  ˈɛn !",
+   "text": "What a, adjective, noun!",
+   "ps": "wˌʌt ɐ , ˈæʤəktɪv , nˈWn !",
    "file": "audio/w/what-a-adj-n.mp3"
   },
   {
@@ -4884,9 +4881,9 @@
    "sec": "sec-1-g0",
    "en": "West Area / East Area",
    "key": "d2da19f8",
-   "text": "West Area / East Area.",
+   "text": "West Area, East Area.",
    "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d2da19f8.mp3",
-   "ps": "wˈɛst ˈɛɹiə slˈæʃ ˈist ˈɛɹiə ."
+   "ps": "wˈɛst ˈɛɹiə , ˈist ˈɛɹiə ."
   },
   {
    "kind": "s",
@@ -4902,9 +4899,9 @@
    "sec": "sec-1-g0",
    "en": "Tel: 0531-85958133",
    "key": "891c7026",
-   "text": "Tel: 0531-85958133.",
+   "text": "Telephone: zero five three one, eight five nine five eight one three three.",
    "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/891c7026.mp3",
-   "ps": "tˈɛl : fˌIv θˌɜɹTi wˌʌnˈAt fˈIv nˈIn fˈIv ˈAt wˈʌn θɹˈi θɹˈi ."
+   "ps": "tˈɛləfˌOn : zˈɪɹO fˈIv θɹˈi wˈʌn , ˈAt fˈIv nˈIn fˈIv ˈAt wˈʌn θɹˈi θɹˈi ."
   },
   {
    "kind": "s",
@@ -4929,18 +4926,18 @@
    "sec": "sec-1-g0",
    "en": "Adults (成人): ¥30.00",
    "key": "ada7bc45",
-   "text": "Adults: ¥30.00.",
+   "text": "Adults: 30 yuan.",
    "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ada7bc45.mp3",
-   "ps": "ədˈʌlts :  θˈɜɹTi ."
+   "ps": "ədˈʌlts : θˈɜɹTi juˈɑn ."
   },
   {
    "kind": "s",
    "sec": "sec-1-g0",
    "en": "Students: ¥12.50",
    "key": "9fa58fa0",
-   "text": "Students: ¥12.50.",
+   "text": "Students: 12.5 yuan.",
    "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9fa58fa0.mp3",
-   "ps": "stˈudᵊnts : jˈɛn twˈɛlv.fˈɪfti ."
+   "ps": "stˈudᵊnts : twˈɛlv pYnt fˈIv juˈɑn ."
   },
   {
    "kind": "s",
@@ -5651,7 +5648,7 @@
    "key": "797d1457",
    "text": "French people say \"Maman\", and Arabic speakers call mum \"Ummi\".",
    "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/797d1457.mp3",
-   "ps": "fɹˈɛnʧ pˈipᵊl sˈA “ mˌɑmˈɑn ” , ænd ˈɛɹəbɪk spˈikəɹz kˈɔl mˈʌm “ ˈʌmi ” ."
+   "ps": "fɹˈɛnʧ pˈipᵊl sˈA “ mɑmˈɑn ” , ænd ˈɛɹəbɪk spˈikəɹz kˈɔl mˈʌm “ ˈʌmi ” ."
   },
   {
    "kind": "s",
@@ -5948,7 +5945,7 @@
    "key": "39ae1bca",
    "text": "Li Ming: Of course. By the way, football comes from old Chinese sport cuju. Later common people loved it too.",
    "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/39ae1bca.mp3",
-   "ps": "lˈi mˈiŋ : ˌʌv kˈɔɹs . bˌI ðə wˈA , fˈʊtbˌɔl kˈʌmz fɹʌm ˈOld ʧˌInˈiz spˈɔɹt kˈuʤu . lˈATəɹ kˈɑmən pˈipᵊl lˈʌvd ɪt tˈu ."
+   "ps": "lˈi mˈiŋ : ˌʌv kˈɔɹs . bˌI ðə wˈA , fˈʊtbˌɔl kˈʌmz fɹʌm ˈOld ʧˌInˈiz spˈɔɹt tsˌuʤjˈu . lˈATəɹ kˈɑmən pˈipᵊl lˈʌvd ɪt tˈu ."
   },
   {
    "kind": "s",
@@ -5957,7 +5954,7 @@
    "key": "2cbacde9",
    "text": "Bob: Was cuju popular long ago in China?",
    "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2cbacde9.mp3",
-   "ps": "bˈɑb : wˌʌz kˈuʤu pˈɑpjələɹ lˈɔŋ əɡˈO ɪn ʧˈInə ?"
+   "ps": "bˈɑb : wˌʌz tsˌuʤjˈu pˈɑpjələɹ lˈɔŋ əɡˈO ɪn ʧˈInə ?"
   },
   {
    "kind": "s",

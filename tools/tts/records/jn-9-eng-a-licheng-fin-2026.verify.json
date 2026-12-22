@@ -73,6 +73,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "shelf",
   "text": "shelf.",
   "asr": "Next word, shelf.",
@@ -430,6 +439,15 @@
   "wer": 0.0,
   "dur": 1.73,
   "bytes": 9144
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -847,6 +865,15 @@
  },
  {
   "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word. Much comparative.",
+  "wer": 1.0,
+  "dur": 1.31,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
   "key": "no-matter",
   "text": "no matter.",
   "asr": "Next word. No matter.",
@@ -1222,6 +1249,15 @@
   "wer": 0.0,
   "dur": 0.73,
   "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "prepare-for",
+  "text": "prepare something for something.",
+  "asr": "Next word. Prepare something for something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 8088
  },
  {
   "kind": "w",
@@ -2081,11 +2117,11 @@
  {
   "kind": "s",
   "key": "2adacf40",
-  "text": "Call students aged 10-18!",
-  "asr": "Call students aged 1018.",
-  "wer": 0.4,
-  "dur": 1.86,
-  "bytes": 9264
+  "text": "Call students aged 10 to 18!",
+  "asr": "Call students aged 10 to 18.",
+  "wer": 0.0,
+  "dur": 2.07,
+  "bytes": 10176
  },
  {
   "kind": "s",
@@ -2180,11 +2216,11 @@
  {
   "kind": "s",
   "key": "54c2ada8",
-  "text": "For more information, e-mail us at CultureArts@gmail.com.",
+  "text": "For more information, e-mail us at CultureArts at gmail dot com.",
   "asr": "For more information, email us at culturearts at gmail.com.",
-  "wer": 0.3,
-  "dur": 4.12,
-  "bytes": 19056
+  "wer": 0.25,
+  "dur": 4.21,
+  "bytes": 19224
  },
  {
   "kind": "s",
@@ -2973,18 +3009,18 @@
   "kind": "s",
   "key": "7ef15bc9",
   "text": "The next day, the girls and their mom received a call from the wallet owner Lesa Stricklan, who said she was at Walmart buying coats when she realized her wallet had gone missing.",
-  "asr": "The next day, the girls and their mom received a call from the wallet owner Lesa Strickland, who said she was at Walmart buying coats when she realized her wallet had gone missing.",
-  "wer": 0.03,
-  "dur": 10.33,
-  "bytes": 48264
+  "asr": "The next day, the girls and their mom received a call from the wallet owner Lisa Strickland, who said she was at Walmart buying coats when she realized her wallet had gone missing.",
+  "wer": 0.061,
+  "dur": 10.26,
+  "bytes": 47328
  },
  {
   "kind": "s",
   "key": "d6b1de40",
   "text": "Lesa was very happy that someone turned it in.",
-  "asr": "LaSalle was very happy that someone turned it in.",
+  "asr": "Lisa was very happy that someone turned it in.",
   "wer": 0.111,
-  "dur": 2.72,
+  "dur": 2.77,
   "bytes": 13080
  },
  {
@@ -3000,19 +3036,19 @@
   "kind": "s",
   "key": "55a8944d",
   "text": "Deeply moved by what they had done, Lesa built up a special tie with them.",
-  "asr": "Deeply moved by what they had done, Lessaw built up a special tie with them.",
+  "asr": "Deeply moved by what they had done, Lisa built up a special tie with them.",
   "wer": 0.067,
-  "dur": 4.22,
-  "bytes": 19680
+  "dur": 4.25,
+  "bytes": 19752
  },
  {
   "kind": "s",
   "key": "1e1bf4e3",
   "text": "\"I'm their grandma now,\" Lesa said about the girls.",
-  "asr": "I'm their grandma now, LaSaw said about the girls.",
+  "asr": "I'm their grandma now,\" Lisa said about the girls.",
   "wer": 0.111,
   "dur": 2.87,
-  "bytes": 13536
+  "bytes": 13176
  },
  {
   "kind": "s",

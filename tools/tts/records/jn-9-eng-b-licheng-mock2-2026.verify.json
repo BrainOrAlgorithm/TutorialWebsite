@@ -298,6 +298,15 @@
  },
  {
   "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
   "key": "take-away-from",
   "text": "take away from.",
   "asr": "Next word, take away from.",
@@ -835,6 +844,15 @@
   "wer": 0.0,
   "dur": 1.47,
   "bytes": 7776
+ },
+ {
+  "kind": "w",
+  "key": "prepare-for",
+  "text": "prepare for.",
+  "asr": "Next word. Prepare something for something.",
+  "wer": 1.0,
+  "dur": 1.42,
+  "bytes": 8088
  },
  {
   "kind": "w",
@@ -1848,10 +1866,10 @@
   "kind": "s",
   "key": "51df1c53",
   "text": "In the early 20th century, Gros Michel bananas were the most popular.",
-  "asr": "In the early 20th century, Gro's Mitchell bananas were the most popular.",
-  "wer": 0.083,
-  "dur": 4.32,
-  "bytes": 21336
+  "asr": "In the early 20th century, grow Mitchell bananas were the most popular.",
+  "wer": 0.167,
+  "dur": 4.23,
+  "bytes": 20208
  },
  {
   "kind": "s",
@@ -1866,10 +1884,10 @@
   "kind": "s",
   "key": "af1869df",
   "text": "After an old disease started spreading in the 1950s, Gros Michel bananas disappeared from supermarket shelves within ten years.",
-  "asr": "After an old disease started spreading in the 1950s, Gro's Mitchell bananas disappeared from supermarket shelves within 10 years.",
-  "wer": 0.05,
-  "dur": 8.33,
-  "bytes": 39288
+  "asr": "After an old disease started spreading in the 1950s, Grow Mitchell Bananas disappeared from supermarket shelves within 10 years.",
+  "wer": 0.1,
+  "dur": 8.23,
+  "bytes": 38520
  },
  {
   "kind": "s",
@@ -1884,10 +1902,10 @@
   "kind": "s",
   "key": "0cb60559",
   "text": "After Gros Michel bananas nearly died out, we still had Cavendish bananas to switch to.",
-  "asr": "After Gro's Mitchell bananas nearly died out, we still had Cavendish bananas to switch to.",
-  "wer": 0.067,
-  "dur": 5.45,
-  "bytes": 26184
+  "asr": "After Grow Mitchell Bananas nearly died out, we still had Cavendish bananas to switch to.",
+  "wer": 0.133,
+  "dur": 5.41,
+  "bytes": 25632
  },
  {
   "kind": "s",

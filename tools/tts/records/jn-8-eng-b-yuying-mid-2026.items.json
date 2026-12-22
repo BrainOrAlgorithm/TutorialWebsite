@@ -2,9 +2,6 @@
  "id": "jn-8-eng-b-yuying-mid-2026",
  "unknown": [
   "Heimlich=hˈImlɪk",
-  "Qomolangma=kˈɑməlˌæŋmə",
-  "Thiago=θˈIəɡˌO",
-  "adj=əʤ",
   "hometown=hˈOmtWn"
  ],
  "items": [
@@ -4055,7 +4052,7 @@
    "pos": "",
    "key": "mount-qomolangma",
    "text": "Mount Qomolangma.",
-   "ps": "mˈWnt kˈɑməlˌæŋmə .",
+   "ps": "mˈWnt ʧˌOmOlˈɑŋmə .",
    "file": "audio/w/mount-qomolangma.mp3"
   },
   {
@@ -4261,8 +4258,8 @@
    "w": "one of the most + adj. + n.（复数）",
    "pos": "phr.",
    "key": "one-of-the-most-adj-n",
-   "text": "one of the most + adj. + n.",
-   "ps": "wˈʌn ʌv ðə mˈOst plˈʌs əʤ .  ˈɛn",
+   "text": "one of the most, adjective, noun.",
+   "ps": "wˈʌn ʌv ðə mˈOst , ˈæʤəktɪv , nˈWn .",
    "file": "audio/w/one-of-the-most-adj-n.mp3"
   },
   {
@@ -4767,7 +4764,7 @@
    "key": "e90a8074",
    "text": "Alejo, Argentina.",
    "file": "audio/s/jn-8-eng-b-yuying-mid-2026/e90a8074.mp3",
-   "ps": "ˌɑlˌʌʤˈɔ , ˌɑɹʤəntˈinə ."
+   "ps": "əlˈAhO , ˌɑɹʤəntˈinə ."
   },
   {
    "kind": "s",
@@ -4830,7 +4827,7 @@
    "key": "b5e4f932",
    "text": "Thiago, Brazil.",
    "file": "audio/s/jn-8-eng-b-yuying-mid-2026/b5e4f932.mp3",
-   "ps": "θˈIəɡˌO , bɹəzˈɪl ."
+   "ps": "tiˈɑɡO , bɹəzˈɪl ."
   },
   {
    "kind": "s",

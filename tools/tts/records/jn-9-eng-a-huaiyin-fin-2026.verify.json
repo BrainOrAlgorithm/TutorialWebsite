@@ -334,6 +334,15 @@
  },
  {
   "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "surprising",
   "text": "surprising.",
   "asr": "Next word, surprising.",
@@ -892,12 +901,30 @@
  },
  {
   "kind": "w",
+  "key": "for",
+  "text": "for.",
+  "asr": "Next word. For time.",
+  "wer": 1.0,
+  "dur": 0.78,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
   "key": "changing",
   "text": "changing.",
   "asr": "Next word, changing.",
   "wer": 0.0,
   "dur": 0.71,
   "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "turn-to",
+  "text": "turn to.",
+  "asr": "Next word. Turn to.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3552
  },
  {
   "kind": "w",
@@ -1099,6 +1126,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "be-ready-to-do",
   "text": "be ready to do.",
   "asr": "Next word, be ready to do.",
@@ -1290,7 +1326,7 @@
   "kind": "w",
   "key": "no-problem",
   "text": "No problem.",
-  "asr": "Next word. No problem.",
+  "asr": "Next word, no problem.",
   "wer": 0.0,
   "dur": 0.92,
   "bytes": 3936
@@ -1481,8 +1517,8 @@
   "text": "clean up.",
   "asr": "Next word, clean up.",
   "wer": 0.0,
-  "dur": 0.67,
-  "bytes": 3456
+  "dur": 0.63,
+  "bytes": 3240
  },
  {
   "kind": "w",
@@ -1672,6 +1708,15 @@
   "wer": 0.0,
   "dur": 0.56,
   "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -2145,10 +2190,10 @@
   "kind": "s",
   "key": "7111f033",
   "text": "Liu's day begins early at seven thirty.",
-  "asr": "Liu's day begins early at 7.30.",
-  "wer": 0.0,
-  "dur": 2.47,
-  "bytes": 12120
+  "asr": "Leo's day begins early at 7.30.",
+  "wer": 0.143,
+  "dur": 2.42,
+  "bytes": 11760
  },
  {
   "kind": "s",
@@ -3378,10 +3423,10 @@
   "kind": "s",
   "key": "12476d1e",
   "text": "Years later, when his talent was praised by people, he always said, \"I'm still just Qin Qing's student.\"",
-  "asr": "Years later, when his talent was praised by people, he always said, I'm still just Qin Ching's student.",
-  "wer": 0.056,
-  "dur": 5.83,
-  "bytes": 27984
+  "asr": "Years later, when his talent was praised by people, he always said, I'm still just Ching Ching's student.",
+  "wer": 0.111,
+  "dur": 5.85,
+  "bytes": 27744
  },
  {
   "kind": "s",

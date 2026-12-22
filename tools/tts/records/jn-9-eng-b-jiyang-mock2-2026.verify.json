@@ -128,11 +128,11 @@
  {
   "kind": "w",
   "key": "call-sb-at",
-  "text": "call somebody at +.",
-  "asr": "Next word, call somebody at plus.",
-  "wer": 0.333,
-  "dur": 1.21,
-  "bytes": 6480
+  "text": "call somebody at.",
+  "asr": "Next word, call somebody at.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5664
  },
  {
   "kind": "w",
@@ -439,6 +439,15 @@
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "how-often",
+  "text": "how often.",
+  "asr": "Next word. How often?",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
  },
  {
   "kind": "w",
@@ -907,6 +916,15 @@
   "wer": 0.0,
   "dur": 0.91,
   "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
  },
  {
   "kind": "w",
@@ -1622,11 +1640,11 @@
  {
   "kind": "s",
   "key": "9259f7df",
-  "text": "Call Lucy at 34589999 by seven p.m. Friday.",
-  "asr": "Call Lucy at 34,580, 9,999 by 7 p.m. Friday.",
-  "wer": 1.5,
-  "dur": 7.38,
-  "bytes": 33240
+  "text": "Call Lucy at three four five eight nine nine nine nine by seven p.m. Friday.",
+  "asr": "Call Lucy at 345-899-99 by 7 p.m. Friday.",
+  "wer": 0.333,
+  "dur": 4.79,
+  "bytes": 22296
  },
  {
   "kind": "s",

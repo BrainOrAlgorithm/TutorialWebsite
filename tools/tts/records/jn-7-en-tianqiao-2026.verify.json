@@ -226,6 +226,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "wash-the-dishes",
   "text": "wash the dishes.",
   "asr": "Next word, wash the dishes.",
@@ -469,12 +478,30 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "class-3-grade-7",
   "text": "Class 3, Grade 7.",
   "asr": "Next word. Class 3, grade 7.",
   "wer": 0.0,
   "dur": 1.47,
   "bytes": 7608
+ },
+ {
+  "kind": "w",
+  "key": "with",
+  "text": "with, noun, prepositional phrase.",
+  "asr": "Next word, with noun prepositional phrase.",
+  "wer": 0.0,
+  "dur": 1.96,
+  "bytes": 9792
  },
  {
   "kind": "s",
@@ -560,11 +587,11 @@
  {
   "kind": "s",
   "key": "653aee1f",
-  "text": "Call Ms Smith at 688-6629 for more information.",
-  "asr": "Call MS Smith at 688-6629 for more information.",
-  "wer": 0.0,
-  "dur": 5.48,
-  "bytes": 25776
+  "text": "Call Ms Smith at six eight eight, six six two nine for more information.",
+  "asr": "Call Ms. Smith at 688-6629 for more information.",
+  "wer": 0.429,
+  "dur": 4.28,
+  "bytes": 19872
  },
  {
   "kind": "s",
@@ -677,11 +704,11 @@
  {
   "kind": "s",
   "key": "04999425",
-  "text": "Email Mary at ma.li8@happyschool.com for more information.",
-  "asr": "Email Mariet Ma, lye8 at Happy School, com for more information.",
-  "wer": 0.6,
-  "dur": 4.52,
-  "bytes": 20208
+  "text": "Email Mary at ma dot li 8 at happyschool dot com for more information.",
+  "asr": "Email Mary at ma.lee8 at happascool.com for more information.",
+  "wer": 0.357,
+  "dur": 4.63,
+  "bytes": 21504
  },
  {
   "kind": "s",
@@ -698,8 +725,8 @@
   "text": "Our English teacher Ms Chen writes the sentence on the blackboard and says, \"Please write this down.\"",
   "asr": "Our English teacher, Ms. Chen, writes the sentence on the blackboard and says, Please write this down.",
   "wer": 0.059,
-  "dur": 5.68,
-  "bytes": 26400
+  "dur": 5.4,
+  "bytes": 25464
  },
  {
   "kind": "s",
@@ -768,10 +795,10 @@
   "kind": "s",
   "key": "10d843c1",
   "text": "I look up at Ms Chen.",
-  "asr": "I look up at MS-CHIN.",
+  "asr": "I look up at Ms. Chen.",
   "wer": 0.167,
-  "dur": 1.45,
-  "bytes": 7248
+  "dur": 1.35,
+  "bytes": 6648
  },
  {
   "kind": "s",
@@ -813,10 +840,10 @@
   "kind": "s",
   "key": "36cce352",
   "text": "\"Ms Chen, there's a mistake,\" I say.",
-  "asr": "Ms. Chan, there's a mistake, I say.",
+  "asr": "Ms. Chun, there's a mistake, I say.",
   "wer": 0.286,
-  "dur": 2.21,
-  "bytes": 10656
+  "dur": 2.17,
+  "bytes": 10344
  },
  {
   "kind": "s",
@@ -1794,10 +1821,10 @@
   "kind": "s",
   "key": "a911dc64",
   "text": "Our class teacher, Ms Zhao teaches us to work together.",
-  "asr": "Our class teacher, MS Jow teaches us to work together.",
+  "asr": "Our class teacher, Ms. Zhao, teaches us to work together.",
   "wer": 0.1,
-  "dur": 3.43,
-  "bytes": 16200
+  "dur": 3.25,
+  "bytes": 15312
  },
  {
   "kind": "s",

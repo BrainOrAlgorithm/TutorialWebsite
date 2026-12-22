@@ -10,6 +10,15 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "swimming-pool",
   "text": "swimming pool.",
   "asr": "Next word, swimming pool.",
@@ -37,12 +46,30 @@
  },
  {
   "kind": "w",
+  "key": "so",
+  "text": "so.",
+  "asr": "Next word. So auxiliary verb subject.",
+  "wer": 3.0,
+  "dur": 1.91,
+  "bytes": 9240
+ },
+ {
+  "kind": "w",
   "key": "hedge",
   "text": "hedge.",
   "asr": "Next word, hedge.",
   "wer": 0.0,
   "dur": 0.6,
   "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
  },
  {
   "kind": "w",
@@ -208,6 +235,24 @@
  },
  {
   "kind": "w",
+  "key": "what-time",
+  "text": "what time.",
+  "asr": "Next word. What time?",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "let-s",
+  "text": "let's.",
+  "asr": "Next word. Let's.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
   "key": "sounds-good",
   "text": "Sounds good.",
   "asr": "Next word, sounds good.",
@@ -253,6 +298,15 @@
  },
  {
   "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
   "key": "go-out-of",
   "text": "go out of.",
   "asr": "Next word. Go out of.",
@@ -277,6 +331,15 @@
   "wer": 0.0,
   "dur": 0.8,
   "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -380,11 +443,11 @@
  {
   "kind": "s",
   "key": "124dc5e2",
-  "text": "Prices: children under 8: free . aged 8 to 60: ¥20 / person . aged over 60: ¥10 / person.",
-  "asr": "Prices, children under 8, free, aged 8 to 60, 20-slash-person, aged over 60, 10-slash-person.",
-  "wer": 0.125,
-  "dur": 7.8,
-  "bytes": 36048
+  "text": "Prices: children under 8: free . aged 8 to 60: 20 yuan per person . aged over 60: 10 yuan per person.",
+  "asr": "Prices, children under 8, free. Aged 8 to 60, 20 yuan per person. Aged over 60, 10 yuan per person.",
+  "wer": 0.0,
+  "dur": 8.08,
+  "bytes": 36936
  },
  {
   "kind": "s",
@@ -425,11 +488,11 @@
  {
   "kind": "s",
   "key": "fce5fcd0",
-  "text": "Please call us at 8675-2341 if you want to know more information.",
-  "asr": "Please call us at 86-7523-41 if you want to know more information.",
-  "wer": 0.304,
-  "dur": 5.95,
-  "bytes": 27528
+  "text": "Please call us at eight six seven five, two three four one if you want to know more information.",
+  "asr": "Please call us at 8675-2341 if you want to know more information.",
+  "wer": 0.316,
+  "dur": 5.5,
+  "bytes": 24984
  },
  {
   "kind": "s",
@@ -732,10 +795,10 @@
   "kind": "s",
   "key": "cd65f2ae",
   "text": "In China, people say \"Qie zi!\"",
-  "asr": "In China, people say chia zai.",
+  "asr": "In China, people say chieza.",
   "wer": 0.333,
-  "dur": 2.05,
-  "bytes": 9792
+  "dur": 2.04,
+  "bytes": 9600
  },
  {
   "kind": "s",
@@ -777,10 +840,10 @@
   "kind": "s",
   "key": "9ee33257",
   "text": "\"Qie zi\" does the same thing.",
-  "asr": "Chiezai does the same thing.",
+  "asr": "Chiedzha does the same thing.",
   "wer": 0.333,
-  "dur": 1.77,
-  "bytes": 8496
+  "dur": 1.71,
+  "bytes": 8208
  },
  {
   "kind": "s",

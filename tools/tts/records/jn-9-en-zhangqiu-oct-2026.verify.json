@@ -307,6 +307,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "work-in-teams",
   "text": "work in teams.",
   "asr": "next word work in teams",
@@ -448,6 +457,15 @@
   "wer": 0.667,
   "dur": 0.99,
   "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
  },
  {
   "kind": "w",
@@ -793,6 +811,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "introduce",
   "text": "introduce.",
   "asr": "Next word, introduce.",
@@ -974,11 +1001,11 @@
  {
   "kind": "w",
   "key": "one-of-the",
-  "text": "one of the + +.",
-  "asr": "Next word, one of the plus plus.",
-  "wer": 0.667,
-  "dur": 1.16,
-  "bytes": 6288
+  "text": "one of the, superlative, plural noun.",
+  "asr": "Next word, one of the superlative plural noun.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9960
  },
  {
   "kind": "w",
@@ -1144,12 +1171,30 @@
  },
  {
   "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "Why not do something?",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "useful",
   "text": "useful.",
   "asr": "Next word, useful.",
   "wer": 0.0,
   "dur": 0.74,
   "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "connect-with",
+  "text": "connect something with something.",
+  "asr": "Next word, connect something with something.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 7296
  },
  {
   "kind": "w",
@@ -1199,11 +1244,11 @@
  {
   "kind": "w",
   "key": "why-not-do",
-  "text": "Why not do...?",
+  "text": "Why not do?",
   "asr": "Next word. Why not do?",
   "wer": 0.0,
-  "dur": 0.82,
-  "bytes": 4200
+  "dur": 0.76,
+  "bytes": 3648
  },
  {
   "kind": "w",
@@ -1560,10 +1605,10 @@
   "kind": "w",
   "key": "spend-doing-sth",
   "text": "spend something doing something.",
-  "asr": "Next word, spend something doing something.",
-  "wer": 0.0,
-  "dur": 1.58,
-  "bytes": 8160
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.25,
+  "dur": 1.59,
+  "bytes": 8208
  },
  {
   "kind": "w",
@@ -1762,6 +1807,15 @@
   "wer": 0.0,
   "dur": 1.15,
   "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -2921,8 +2975,8 @@
   "text": "Edison was responsible for leading his team at Menlo Park.",
   "asr": "Edison was responsible for leading his team at Menlo Park.",
   "wer": 0.0,
-  "dur": 3.69,
-  "bytes": 18096
+  "dur": 3.68,
+  "bytes": 18024
  },
  {
   "kind": "s",

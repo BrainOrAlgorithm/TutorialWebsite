@@ -92,11 +92,11 @@
  {
   "kind": "w",
   "key": "adj-enough-to-do-sth",
-  "text": "adj. + enough to do something.",
-  "asr": "Next word, edge enough to do something.",
-  "wer": 0.2,
-  "dur": 1.63,
-  "bytes": 8256
+  "text": "adjective, enough to do something.",
+  "asr": "Next word. Adjective enough to do something.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 9504
  },
  {
   "kind": "w",
@@ -470,11 +470,11 @@
  {
   "kind": "w",
   "key": "make-it-adj-to-do-sth",
-  "text": "make it + adj. + to do something.",
-  "asr": "Next word, make it plus edge, to do something.",
-  "wer": 0.333,
-  "dur": 2.02,
-  "bytes": 9408
+  "text": "make it, adjective, to do something.",
+  "asr": "Next word, make it adjective to do something.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9696
  },
  {
   "kind": "w",
@@ -1335,10 +1335,10 @@
   "kind": "w",
   "key": "so",
   "text": "so.",
-  "asr": "Next word. So.",
-  "wer": 0.0,
-  "dur": 0.53,
-  "bytes": 2544
+  "asr": "Next word. So auxiliary verb subject.",
+  "wer": 3.0,
+  "dur": 1.91,
+  "bytes": 9240
  },
  {
   "kind": "w",
@@ -1531,6 +1531,15 @@
  },
  {
   "kind": "w",
+  "key": "connect-with",
+  "text": "connect with.",
+  "asr": "Next word, connect something with something.",
+  "wer": 1.0,
+  "dur": 1.44,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
   "key": "bring-sb-closer",
   "text": "bring somebody closer.",
   "asr": "Next word, bring somebody closer.",
@@ -1541,11 +1550,11 @@
  {
   "kind": "w",
   "key": "find-it-adj-to-do-sth",
-  "text": "find it + adj. + to do something.",
-  "asr": "Next word find it plus edge to do something",
-  "wer": 0.333,
-  "dur": 2.07,
-  "bytes": 10320
+  "text": "find it, adjective, to do something.",
+  "asr": "Next word. Find it adjective to do something.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9816
  },
  {
   "kind": "w",
@@ -1693,6 +1702,15 @@
  },
  {
   "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
   "key": "see-sth-do",
   "text": "see something do.",
   "asr": "Next word. See something do.",
@@ -1811,20 +1829,20 @@
  {
   "kind": "s",
   "key": "d92adbbd",
-  "text": "Washing way: Wash with warm water and soft brush; do not use hot water (>60 degrees Celsius).",
-  "asr": "Washing way, wash with warm water and soft brush. Do not use hot water, 60 degrees Celsius.",
+  "text": "Washing way: Wash with warm water and soft brush; do not use hot water (more than 60 degrees Celsius).",
+  "asr": "Washing way, wash with warm water and soft brush. Do not use hot water, more than 60 degrees Celsius.",
   "wer": 0.0,
-  "dur": 6.32,
-  "bytes": 28968
+  "dur": 6.85,
+  "bytes": 30720
  },
  {
   "kind": "s",
   "key": "c7c9b323",
-  "text": "Price: ¥39 each; ¥69 for two (free shipping if you buy two or more).",
-  "asr": "Price 39 each, yen 69 for 2, free shipping if you buy 2 or more.",
-  "wer": 0.062,
-  "dur": 5.41,
-  "bytes": 24360
+  "text": "Price: 39 yuan each; 69 yuan for two (free shipping if you buy two or more).",
+  "asr": "Price 39 yuan each, 69 yuan for 2, free shipping if you buy 2 or more.",
+  "wer": 0.0,
+  "dur": 5.96,
+  "bytes": 26976
  },
  {
   "kind": "s",
@@ -1920,10 +1938,10 @@
   "kind": "s",
   "key": "99a3bf2f",
   "text": "Instead, I was placed in the last group with Mauro, Juliette and Rachel, the boy who hardly ever spoke English, the girl who always wore a hat in class, and the girl everyone thought was strange.",
-  "asr": "Instead, I was placed in the last group with Mara, Juliet, and Rachel, the boy who hardly ever spoke English, the girl who always wore a hat in class, and the girl everyone thought was strange.",
+  "asr": "Instead, I was placed in the last group with Marrow, Juliet and Rachel, the boy who hardly ever spoke English, the girl who always wore a hat in class, and the girl everyone thought was strange.",
   "wer": 0.056,
-  "dur": 12.05,
-  "bytes": 55776
+  "dur": 11.67,
+  "bytes": 53832
  },
  {
   "kind": "s",
@@ -1956,10 +1974,10 @@
   "kind": "s",
   "key": "64b5193c",
   "text": "However, she said, \"I know who you want to be with, Karina, but only you can help your group finish this project.",
-  "asr": "However, she said, I know who you want to be with, Karuna, but only you can help your group finish this project.",
+  "asr": "However, she said, I know who you want to be with, Carina, but only you can help your group finish this project.",
   "wer": 0.045,
-  "dur": 6.54,
-  "bytes": 30408
+  "dur": 6.45,
+  "bytes": 29712
  },
  {
   "kind": "s",
@@ -2010,10 +2028,10 @@
   "kind": "s",
   "key": "122554da",
   "text": "In fact, Mauro was making an effort to learn English; Juliette wore a hat for health reasons; Rachel dreamed of being a fashion designer.",
-  "asr": "In fact, Maora was making an effort to learn English. Juliet wore a hat for health reasons. Rachel dreamed of being a fashion designer.",
-  "wer": 0.083,
-  "dur": 8.48,
-  "bytes": 38952
+  "asr": "In fact, Mauro was making an effort to learn English. Juliet wore a hat for health reasons. Rachel dreamed of being a fashion designer.",
+  "wer": 0.042,
+  "dur": 8.23,
+  "bytes": 38112
  },
  {
   "kind": "s",
@@ -2091,10 +2109,10 @@
   "kind": "s",
   "key": "23b1daf4",
   "text": "On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument.",
-  "asr": "On the ICH train, Gilgier, dressed in traditional clothes, sang folk songs and his partner played the orachin jaw harp, a musical instrument.",
-  "wer": 0.087,
-  "dur": 9.36,
-  "bytes": 41832
+  "asr": "On the ICH train, Gulayir, dressed in traditional clothes, sang folk songs and his partner played the orochenja harp, a musical instrument.",
+  "wer": 0.13,
+  "dur": 9.31,
+  "bytes": 41904
  },
  {
   "kind": "s",
@@ -2109,10 +2127,10 @@
   "kind": "s",
   "key": "289d1ddb",
   "text": "Gulayier said the train made it easier to hold tourists' attention on his shows.",
-  "asr": "Gillier said the train made it easier to hold tourists' attention on his shows.",
+  "asr": "Goliath said the train made it easier to hold tourists' attention on his shows.",
   "wer": 0.071,
-  "dur": 4.38,
-  "bytes": 20976
+  "dur": 4.36,
+  "bytes": 20856
  },
  {
   "kind": "s",
@@ -2154,10 +2172,10 @@
   "kind": "s",
   "key": "5f4a8e51",
   "text": "Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains.",
-  "asr": "Professor Xiao Fang from Beijing Normal University shares Guilher's opinion on the new use of ICH trains.",
+  "asr": "Professor Xiao Fang from Beijing Normal University shares Goliath's opinion on the new use of ICH trains.",
   "wer": 0.059,
-  "dur": 7.35,
-  "bytes": 34848
+  "dur": 7.55,
+  "bytes": 35232
  },
  {
   "kind": "s",
@@ -2316,19 +2334,19 @@
   "kind": "s",
   "key": "2f226a27",
   "text": "\"For example, green turtles lay their eggs in Costa Rica and then travel north to Nicaragua,\" the team says.",
-  "asr": "For example, green turtles lay their eggs in Costa Wurzah and then travel north to Nicaragua, the team says.",
-  "wer": 0.053,
-  "dur": 7.14,
-  "bytes": 32736
+  "asr": "For example, green turtles lay their eggs in Costa Rica and then travel north to Nicaragua, the team says.",
+  "wer": 0.0,
+  "dur": 6.93,
+  "bytes": 31872
  },
  {
   "kind": "s",
   "key": "0a90eb8f",
   "text": "\"They are well protected in Costa Rica, but in Nicaragua, people are allowed to catch them, and many die there every year.\"",
-  "asr": "They are well protected in Costa-Rert saw, but in Nicaragua, people are allowed to catch them, and many die there every year.",
-  "wer": 0.091,
-  "dur": 7.49,
-  "bytes": 34536
+  "asr": "They are well protected in Costa Rica, but in Nicaragua, people are allowed to catch them, and many die there every year.",
+  "wer": 0.0,
+  "dur": 7.34,
+  "bytes": 34032
  },
  {
   "kind": "s",

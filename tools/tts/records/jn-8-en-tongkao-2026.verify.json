@@ -55,6 +55,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn into.",
+  "asr": "Next word, turn something into something.",
+  "wer": 1.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "spoon",
   "text": "spoon.",
   "asr": "Next word, spoon.",
@@ -88,6 +97,15 @@
   "wer": 0.0,
   "dur": 0.76,
   "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "how-much",
+  "text": "how much.",
+  "asr": "Next word. How much?",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3528
  },
  {
   "kind": "w",
@@ -304,6 +322,15 @@
   "wer": 0.0,
   "dur": 0.87,
   "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "what-about",
+  "text": "What about?",
+  "asr": "Next word. What about?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -700,6 +727,15 @@
   "wer": 0.0,
   "dur": 0.66,
   "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -1271,11 +1307,11 @@
  {
   "kind": "s",
   "key": "644e64de",
-  "text": "remembering less well / looking older than our age / holes in our teeth / heart problems / liver problems / stomach problems / spending longer time in the bathroom / feeling worried or unhappy easily / getting fat / sleeping less well.",
-  "asr": "Remembering less well looking older than our age slash holes in our teeth slash heart problems slash liver problems, stomach problems, spending longer time in the bathroom slash feeling worried or unhappy easily slash getting fat slash sleeping less well.",
-  "wer": 0.176,
-  "dur": 16.28,
-  "bytes": 74064
+  "text": "remembering less well, looking older than our age, holes in our teeth, heart problems, liver problems, stomach problems, spending longer time in the bathroom, feeling worried or unhappy easily, getting fat, sleeping less well.",
+  "asr": "Remembering less well, looking older than our age, holes in our teeth, heart problems, liver problems, stomach problems, spending longer time in the bathroom, feeling worried or unhappy easily, getting fat, sleeping less well.",
+  "wer": 0.0,
+  "dur": 13.78,
+  "bytes": 63360
  },
  {
   "kind": "s",

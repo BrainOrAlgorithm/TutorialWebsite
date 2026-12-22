@@ -10,6 +10,15 @@
  },
  {
   "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "tel-telephone",
   "text": "Tel telephone.",
   "asr": "Next word, tell telephone.",
@@ -52,6 +61,15 @@
   "wer": 0.0,
   "dur": 1.66,
   "bytes": 8352
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -100,6 +118,15 @@
  },
  {
   "kind": "w",
+  "key": "keep-adj",
+  "text": "keep, something.",
+  "asr": "Next word, keep something.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
   "key": "prepare-to-do-sth",
   "text": "prepare to do something.",
   "asr": "Next word. Prepare to do something.",
@@ -115,6 +142,15 @@
   "wer": 0.0,
   "dur": 0.99,
   "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "so",
+  "text": "So, auxiliary verb, subject.",
+  "asr": "Next word. So auxiliary verb subject.",
+  "wer": 0.0,
+  "dur": 1.91,
+  "bytes": 9240
  },
  {
   "kind": "w",
@@ -155,11 +191,11 @@
  {
   "kind": "w",
   "key": "make-adj",
-  "text": "make +.",
-  "asr": "Next word, make plus.",
-  "wer": 1.0,
-  "dur": 0.81,
-  "bytes": 4008
+  "text": "make, something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4800
  },
  {
   "kind": "w",
@@ -298,6 +334,24 @@
  },
  {
   "kind": "w",
+  "key": "how-often",
+  "text": "how often.",
+  "asr": "Next word. How often?",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
   "key": "military",
   "text": "military.",
   "asr": "Next word, military.",
@@ -344,11 +398,11 @@
  {
   "kind": "w",
   "key": "the-the",
-  "text": "the + ..., the +.",
-  "asr": "Next word, the plus, the plus.",
-  "wer": 1.0,
-  "dur": 1.41,
-  "bytes": 6600
+  "text": "the, comparative ..., the, comparative.",
+  "asr": "Next word, the comparative's the comparative.",
+  "wer": 0.25,
+  "dur": 1.94,
+  "bytes": 9432
  },
  {
   "kind": "w",
@@ -421,6 +475,15 @@
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "much",
+  "text": "much, comparative.",
+  "asr": "Next word. Much comparative.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6216
  },
  {
   "kind": "w",
@@ -529,6 +592,15 @@
   "wer": 0.0,
   "dur": 1.22,
   "bytes": 6192
+ },
+ {
+  "kind": "w",
+  "key": "what-a-adj-n",
+  "text": "What a, adjective, noun!",
+  "asr": "Next word, what an adjective noun.",
+  "wer": 0.25,
+  "dur": 1.35,
+  "bytes": 6648
  },
  {
   "kind": "w",
@@ -677,11 +749,11 @@
  {
   "kind": "s",
   "key": "d2da19f8",
-  "text": "West Area / East Area.",
-  "asr": "west area slash east area.",
-  "wer": 0.25,
-  "dur": 1.91,
-  "bytes": 9672
+  "text": "West Area, East Area.",
+  "asr": "West Area, East Area.",
+  "wer": 0.0,
+  "dur": 1.69,
+  "bytes": 7440
  },
  {
   "kind": "s",
@@ -695,11 +767,11 @@
  {
   "kind": "s",
   "key": "891c7026",
-  "text": "Tel: 0531-85958133.",
-  "asr": "Tell 531-859-58133.",
-  "wer": 2.0,
-  "dur": 3.4,
-  "bytes": 16584
+  "text": "Telephone: zero five three one, eight five nine five eight one three three.",
+  "asr": "telephone 0531-85958133",
+  "wer": 0.769,
+  "dur": 4.71,
+  "bytes": 21216
  },
  {
   "kind": "s",
@@ -722,20 +794,20 @@
  {
   "kind": "s",
   "key": "ada7bc45",
-  "text": "Adults: ¥30.00.",
-  "asr": "Adults 30",
-  "wer": 0.333,
-  "dur": 1.39,
-  "bytes": 6384
+  "text": "Adults: 30 yuan.",
+  "asr": "Adults, 30 yuan.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7272
  },
  {
   "kind": "s",
   "key": "9fa58fa0",
-  "text": "Students: ¥12.50.",
-  "asr": "Students yen 12 50",
-  "wer": 0.333,
-  "dur": 1.98,
-  "bytes": 9552
+  "text": "Students: 12.5 yuan.",
+  "asr": "Students, 12.5, you on.",
+  "wer": 0.5,
+  "dur": 2.09,
+  "bytes": 9936
  },
  {
   "kind": "s",
@@ -1445,8 +1517,8 @@
   "text": "French people say \"Maman\", and Arabic speakers call mum \"Ummi\".",
   "asr": "French people say maman, and Arabic speakers call mum ami.",
   "wer": 0.1,
-  "dur": 3.88,
-  "bytes": 18336
+  "dur": 3.96,
+  "bytes": 18600
  },
  {
   "kind": "s",
@@ -1740,19 +1812,19 @@
   "kind": "s",
   "key": "39ae1bca",
   "text": "Li Ming: Of course. By the way, football comes from old Chinese sport cuju. Later common people loved it too.",
-  "asr": "Li Ming, of course. By the way, football comes from old Chinese sport kuju. Later common people loved it too.",
-  "wer": 0.05,
-  "dur": 7.05,
-  "bytes": 31608
+  "asr": "Li Ming, of course. By the way, football comes from old Chinese sports sujiu. Later common people loved it too.",
+  "wer": 0.1,
+  "dur": 7.22,
+  "bytes": 31824
  },
  {
   "kind": "s",
   "key": "2cbacde9",
   "text": "Bob: Was cuju popular long ago in China?",
-  "asr": "Bob was Kuju popular long ago in China.",
-  "wer": 0.125,
-  "dur": 2.64,
-  "bytes": 12432
+  "asr": "Bob was soo-ju popular long ago in China.",
+  "wer": 0.25,
+  "dur": 2.69,
+  "bytes": 12408
  },
  {
   "kind": "s",

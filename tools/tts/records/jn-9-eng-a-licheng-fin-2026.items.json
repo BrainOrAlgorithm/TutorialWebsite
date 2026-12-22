@@ -1,9 +1,9 @@
 {
  "id": "jn-9-eng-a-licheng-fin-2026",
  "unknown": [
-  "CultureArts@gmail.com=kˈʌlʧəɹɹ ˈɑɹts æt ʤˈimˈAl.kˈɑm",
   "Stricklan=stɹˈɪklən",
-  "Unitree=jˈunɪtɹˌi"
+  "Unitree=jˈunɪtɹˌi",
+  "gmail=ʤˈimˈAl"
  ],
  "items": [
   {
@@ -4853,9 +4853,9 @@
    "sec": "sec-1-g1",
    "en": "Call students aged 10-18!",
    "key": "2adacf40",
-   "text": "Call students aged 10-18!",
+   "text": "Call students aged 10 to 18!",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/2adacf40.mp3",
-   "ps": "kˈɔl stˈudᵊnts ˈAʤd tˌɛnˌAtˈin !"
+   "ps": "kˈɔl stˈudᵊnts ˈAʤd tˈɛn tʊ ˌAtˈin !"
   },
   {
    "kind": "s",
@@ -4952,9 +4952,9 @@
    "sec": "sec-1-g1",
    "en": "For more information, e-mail us at CultureArts@gmail.com.",
    "key": "54c2ada8",
-   "text": "For more information, e-mail us at CultureArts@gmail.com.",
+   "text": "For more information, e-mail us at CultureArts at gmail dot com.",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/54c2ada8.mp3",
-   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , ˈimˌAl ˌʌs æt kˈʌlʧəɹɹ ˈɑɹts æt ʤˈimˈAl.kˈɑm ."
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , ˈimˌAl ˌʌs æt kˈʌlʧəɹˌɑɹts æt ʤˈimˈAl dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -5746,7 +5746,7 @@
    "key": "7ef15bc9",
    "text": "The next day, the girls and their mom received a call from the wallet owner Lesa Stricklan, who said she was at Walmart buying coats when she realized her wallet had gone missing.",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/7ef15bc9.mp3",
-   "ps": "ðə nˈɛkst dˈA , ðə ɡˈɜɹlz ænd ðɛɹ mˈɑm ɹəsˈivd ɐ kˈɔl fɹʌm ðə wˈɑlət ˈOnəɹ lˌʌsˈɑ stɹˈɪklən , hˌu sˈɛd ʃi wʌz æt wˈɔlmˌɑɹt bˈIɪŋ kˈOts wˌɛn ʃi ɹˈiəlˌIzd hɜɹ wˈɑlət hæd ɡɔn mˈɪsɪŋ ."
+   "ps": "ðə nˈɛkst dˈA , ðə ɡˈɜɹlz ænd ðɛɹ mˈɑm ɹəsˈivd ɐ kˈɔl fɹʌm ðə wˈɑlət ˈOnəɹ lˈisə stɹˈɪklən , hˌu sˈɛd ʃi wʌz æt wˈɔlmˌɑɹt bˈIɪŋ kˈOts wˌɛn ʃi ɹˈiəlˌIzd hɜɹ wˈɑlət hæd ɡɔn mˈɪsɪŋ ."
   },
   {
    "kind": "s",
@@ -5755,7 +5755,7 @@
    "key": "d6b1de40",
    "text": "Lesa was very happy that someone turned it in.",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/d6b1de40.mp3",
-   "ps": "lˌʌsˈɑ wʌz vˈɛɹi hˈæpi ðæt sˈʌmwˌʌn tˈɜɹnd ɪt ˈɪn ."
+   "ps": "lˈisə wʌz vˈɛɹi hˈæpi ðæt sˈʌmwˌʌn tˈɜɹnd ɪt ˈɪn ."
   },
   {
    "kind": "s",
@@ -5773,7 +5773,7 @@
    "key": "55a8944d",
    "text": "Deeply moved by what they had done, Lesa built up a special tie with them.",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/55a8944d.mp3",
-   "ps": "dˈipli mˈuvd bI wˌʌt ðA hæd dˈʌn , lˌʌsˈɑ bˈɪlt ˌʌp ɐ spˈɛʃᵊl tˈI wɪð ðˌɛm ."
+   "ps": "dˈipli mˈuvd bI wˌʌt ðA hæd dˈʌn , lˈisə bˈɪlt ˌʌp ɐ spˈɛʃᵊl tˈI wɪð ðˌɛm ."
   },
   {
    "kind": "s",
@@ -5782,7 +5782,7 @@
    "key": "1e1bf4e3",
    "text": "\"I'm their grandma now,\" Lesa said about the girls.",
    "file": "audio/s/jn-9-eng-a-licheng-fin-2026/1e1bf4e3.mp3",
-   "ps": "“ ˌIm ðɛɹ ɡɹˈændmˌɑ nˈW , ” lˌʌsˈɑ sˈɛd əbˈWt ðə ɡˈɜɹlz ."
+   "ps": "“ ˌIm ðɛɹ ɡɹˈændmˌɑ nˈW , ” lˈisə sˈɛd əbˈWt ðə ɡˈɜɹlz ."
   },
   {
    "kind": "s",

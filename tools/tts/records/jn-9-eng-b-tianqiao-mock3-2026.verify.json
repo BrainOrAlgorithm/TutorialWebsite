@@ -1333,6 +1333,15 @@
  },
  {
   "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
   "key": "ban",
   "text": "ban.",
   "asr": "Next word, ban.",
@@ -1371,10 +1380,10 @@
   "kind": "w",
   "key": "make-zongzi",
   "text": "make zongzi.",
-  "asr": "Next word, make Zongzi.",
-  "wer": 0.0,
-  "dur": 0.92,
-  "bytes": 4656
+  "asr": "Next word, make zhong za.",
+  "wer": 1.0,
+  "dur": 1.01,
+  "bytes": 5064
  },
  {
   "kind": "w",
@@ -2264,8 +2273,8 @@
   "text": "Linda: Good morning! I want to join your evening art class.",
   "asr": "Linda, good morning. I want to join your evening art class.",
   "wer": 0.0,
-  "dur": 3.62,
-  "bytes": 16512
+  "dur": 3.57,
+  "bytes": 16248
  },
  {
   "kind": "s",
@@ -2282,8 +2291,8 @@
   "text": "Linda: The Chinese painting class. I really love Chinese painting.",
   "asr": "Linda, the Chinese Painting Class. I really love Chinese painting.",
   "wer": 0.0,
-  "dur": 4.27,
-  "bytes": 20280
+  "dur": 4.17,
+  "bytes": 19632
  },
  {
   "kind": "s",
@@ -2298,10 +2307,10 @@
   "kind": "s",
   "key": "b38582f1",
   "text": "Linda: OK. My name is Linda Green.",
-  "asr": "LeanDah, okay. My name is LeanDah Green.",
-  "wer": 0.429,
-  "dur": 2.73,
-  "bytes": 12408
+  "asr": "Linda, okay. My name is Linda Green.",
+  "wer": 0.143,
+  "dur": 2.63,
+  "bytes": 11928
  },
  {
   "kind": "s",
@@ -2316,9 +2325,9 @@
   "kind": "s",
   "key": "3b2c0230",
   "text": "Linda: I'm from America, but I work and live in China now.",
-  "asr": "Lean Da, I'm from America, but I work and live in China now.",
-  "wer": 0.167,
-  "dur": 3.73,
+  "asr": "Linda, I'm from America, but I work and live in China now.",
+  "wer": 0.0,
+  "dur": 3.68,
   "bytes": 16704
  },
  {
@@ -2334,10 +2343,10 @@
   "kind": "s",
   "key": "e88495fb",
   "text": "Linda: Sure. It's 58 Chang'an Road.",
-  "asr": "Lien Da Shore. It's 58 Chang'an Road.",
-  "wer": 0.429,
-  "dur": 2.91,
-  "bytes": 12648
+  "asr": "Linda Schor, it's 58 Chang'an Road.",
+  "wer": 0.143,
+  "dur": 2.83,
+  "bytes": 12432
  },
  {
   "kind": "s",
@@ -2351,11 +2360,11 @@
  {
   "kind": "s",
   "key": "308c4f0e",
-  "text": "Linda: It's 6254-9957.",
-  "asr": "LeanDah. It's $6,254.9957.",
-  "wer": 0.071,
-  "dur": 3.63,
-  "bytes": 17352
+  "text": "Linda: It's six two five four, nine nine five seven.",
+  "asr": "Linda, it's 6254-9957.",
+  "wer": 0.6,
+  "dur": 3.52,
+  "bytes": 16512
  },
  {
   "kind": "s",
@@ -2379,37 +2388,37 @@
   "kind": "s",
   "key": "a96b7334",
   "text": "Luke was wearing his basketball clothes, waiting in the chair for his chance to play, but until last week, nobody asked him to play.",
-  "asr": "Luca was wearing his basketball clothes, waiting in the chair for his chance to play. But until last week, nobody asked him to play.",
-  "wer": 0.042,
-  "dur": 8.15,
-  "bytes": 38448
+  "asr": "Luke was wearing his basketball clothes, waiting in the chair for his chance to play. But until last week, nobody asked him to play.",
+  "wer": 0.0,
+  "dur": 7.95,
+  "bytes": 37320
  },
  {
   "kind": "s",
   "key": "6681a9ce",
   "text": "Although the 18-year-old student does well in playing basketball, his coach wouldn't like to bring Luke into play.",
-  "asr": "Although the 18-year-old student does well in playing basketball, his coach wouldn't like to bring Luca into play.",
-  "wer": 0.05,
-  "dur": 6.64,
-  "bytes": 30432
+  "asr": "Although the 18-year-old student does well in playing basketball, his coach wouldn't like to bring Luke into play.",
+  "wer": 0.0,
+  "dur": 6.41,
+  "bytes": 29616
  },
  {
   "kind": "s",
   "key": "d07fff6a",
   "text": "He was afraid that Luke would get hurt.",
-  "asr": "He was afraid that Luca would get hurt.",
-  "wer": 0.125,
-  "dur": 2.11,
-  "bytes": 10128
+  "asr": "He was afraid that Luke would get hurt.",
+  "wer": 0.0,
+  "dur": 2.03,
+  "bytes": 9744
  },
  {
   "kind": "s",
   "key": "1ec2716a",
   "text": "This is because it's kind of difficult for Luke to see thing, even when he wears glasses.",
-  "asr": "This is because it's kind of difficult for Luca to see thing, even when he wears glasses.",
-  "wer": 0.059,
-  "dur": 5.26,
-  "bytes": 24576
+  "asr": "This is because it's kind of difficult for Luke to see thing, even when he wears glasses.",
+  "wer": 0.0,
+  "dur": 5.06,
+  "bytes": 24168
  },
  {
   "kind": "s",
@@ -2442,10 +2451,10 @@
   "kind": "s",
   "key": "92f20ced",
   "text": "With the watchers already standing to give him a warm welcome, Luke got into position as he was cheered up by the crowd.",
-  "asr": "With the Watchers already standing to give him a warm welcome, Luca got into position as he was cheered up by the crowd.",
-  "wer": 0.043,
-  "dur": 7.1,
-  "bytes": 32736
+  "asr": "With the Watchers already standing to give him a warm welcome, Luke got into position as he was cheered up by the crowd.",
+  "wer": 0.0,
+  "dur": 6.83,
+  "bytes": 31200
  },
  {
   "kind": "s",
@@ -2496,10 +2505,10 @@
   "kind": "s",
   "key": "cc016c78",
   "text": "As the watchers waited, Luke shot the ball.",
-  "asr": "As the Watchers waited, Luca shot the ball.",
-  "wer": 0.125,
-  "dur": 2.6,
-  "bytes": 12624
+  "asr": "As the Watchers waited, Luke shot the ball.",
+  "wer": 0.0,
+  "dur": 2.41,
+  "bytes": 11880
  },
  {
   "kind": "s",
@@ -2514,10 +2523,10 @@
   "kind": "s",
   "key": "ebf19fa9",
   "text": "\"This whole gym was calling my name,\" Luke told the news reporters.",
-  "asr": "This whole gym was calling my name. Luca told the news reporters.",
-  "wer": 0.083,
-  "dur": 4.03,
-  "bytes": 18480
+  "asr": "This whole gym was calling my name, Luke told the news reporters.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 17664
  },
  {
   "kind": "s",

@@ -379,6 +379,15 @@
  },
  {
   "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
   "key": "couplet",
   "text": "couplet.",
   "asr": "Next word, couplet.",
@@ -502,6 +511,15 @@
   "wer": 0.0,
   "dur": 0.94,
   "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -685,6 +703,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.333,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "be-going-to-do",
   "text": "be going to do.",
   "asr": "Next word, be going to do.",
@@ -749,20 +776,20 @@
  {
   "kind": "s",
   "key": "5138ff49",
-  "text": "Yes, some of them are useful. We should make ourselves better., 92.9%.",
+  "text": "Yes, some of them are useful. We should make ourselves better. 92.9%.",
   "asr": "Yes, some of them are useful. We should make ourselves better. 92.9%.",
   "wer": 0.0,
-  "dur": 5.08,
-  "bytes": 23712
+  "dur": 5.06,
+  "bytes": 23688
  },
  {
   "kind": "s",
   "key": "0d1edfba",
-  "text": "No, the young don't need them., 7.1%.",
+  "text": "No, the young don't need them. 7.1%.",
   "asr": "No, the young don't need them. 7.1 percent.",
   "wer": 0.0,
-  "dur": 3.3,
-  "bytes": 15648
+  "dur": 3.31,
+  "bytes": 15240
  },
  {
   "kind": "s",
@@ -1704,19 +1731,19 @@
   "kind": "s",
   "key": "03a3d017",
   "text": "However, Fiona, her neighbor and friend, was quite different from her.",
-  "asr": "However, Fianna, her neighbor and friend, was quite different from her.",
-  "wer": 0.091,
-  "dur": 3.91,
-  "bytes": 18264
+  "asr": "However, Fiona, her neighbor and friend, was quite different from her.",
+  "wer": 0.0,
+  "dur": 3.79,
+  "bytes": 17448
  },
  {
   "kind": "s",
   "key": "e40708f4",
-  "text": "Fiona was a(n) outgoing girl and she loved to talk with others.",
-  "asr": "Fianna was an outgoing girl, and she loved to talk with others.",
-  "wer": 0.231,
-  "dur": 4.32,
-  "bytes": 19704
+  "text": "Fiona was an outgoing girl and she loved to talk with others.",
+  "asr": "Fiona was an outgoing girl, and she loved to talk with others.",
+  "wer": 0.0,
+  "dur": 3.78,
+  "bytes": 17952
  },
  {
   "kind": "s",

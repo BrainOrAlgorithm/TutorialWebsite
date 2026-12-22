@@ -1695,10 +1695,10 @@
   "kind": "w",
   "key": "much",
   "text": "much.",
-  "asr": "Next word, much.",
-  "wer": 0.0,
-  "dur": 0.64,
-  "bytes": 3216
+  "asr": "Next word. Much comparative.",
+  "wer": 1.0,
+  "dur": 1.31,
+  "bytes": 6216
  },
  {
   "kind": "w",
@@ -3099,10 +3099,10 @@
   "kind": "w",
   "key": "learn-from",
   "text": "learn from.",
-  "asr": "Next word, learn from.",
-  "wer": 0.0,
-  "dur": 0.76,
-  "bytes": 3816
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -3927,10 +3927,10 @@
   "kind": "s",
   "key": "ba22af4f",
   "text": "Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening.",
-  "asr": "Back in 1999, an American exchange teacher, Ronald Sakolsky, was deeply touched by Yin Yuzhan's hard work on desert greening.",
-  "wer": 0.045,
+  "asr": "Back in 1999, an American exchange teacher, Ronald Sakolsky, was deeply touched by Ian Eugene's hard work on desert greening.",
+  "wer": 0.091,
   "dur": 8.84,
-  "bytes": 40368
+  "bytes": 39768
  },
  {
   "kind": "s",
@@ -4899,10 +4899,10 @@
   "kind": "s",
   "key": "8e0c4b25",
   "text": "Over the past few years, Wang's company has made great progress.",
-  "asr": "Over the past few years, Wang's company has made great progress.",
-  "wer": 0.0,
-  "dur": 3.85,
-  "bytes": 18192
+  "asr": "Over the past few years, Wong's company has made great progress.",
+  "wer": 0.091,
+  "dur": 3.83,
+  "bytes": 18264
  },
  {
   "kind": "s",

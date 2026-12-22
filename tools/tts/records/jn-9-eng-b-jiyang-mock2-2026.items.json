@@ -284,8 +284,8 @@
    "w": "call sb at + 号码",
    "pos": "phr.",
    "key": "call-sb-at",
-   "text": "call somebody at +.",
-   "ps": "kˈɔl sˈʌmbədi æt plˈʌs .",
+   "text": "call somebody at.",
+   "ps": "kˈɔl sˈʌmbədi æt .",
    "file": "audio/w/call-sb-at.mp3"
   },
   {
@@ -5324,9 +5324,9 @@
    "sec": "sec-1-g0",
    "en": "Call Lucy at 34589999 by 7:00 p.m. Friday.",
    "key": "9259f7df",
-   "text": "Call Lucy at 34589999 by seven p.m. Friday.",
+   "text": "Call Lucy at three four five eight nine nine nine nine by seven p.m. Friday.",
    "file": "audio/s/jn-9-eng-b-jiyang-mock2-2026/9259f7df.mp3",
-   "ps": "kˈɔl lˈusi æt θˈɜɹTi fˈɔɹ mˈɪljᵊn fˈIv hˈʌndɹəd ˈATi nˈIn θˈWzᵊnd nˈIn hˈʌndɹəd nˈIndi nˈIn bI sˈɛvən pˌiˈɛm fɹˈIdˌA ."
+   "ps": "kˈɔl lˈusi æt θɹˈi fˈɔɹ fˈIv ˈAt nˈIn nˈIn nˈIn nˈIn bI sˈɛvən pˌiˈɛm fɹˈIdˌA ."
   },
   {
    "kind": "s",

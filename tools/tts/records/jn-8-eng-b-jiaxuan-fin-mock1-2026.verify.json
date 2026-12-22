@@ -100,6 +100,15 @@
  },
  {
   "kind": "w",
+  "key": "clean-up",
+  "text": "clean-up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
   "key": "sew",
   "text": "sew.",
   "asr": "Next word. So.",
@@ -370,6 +379,15 @@
  },
  {
   "kind": "w",
+  "key": "the-more-the-better",
+  "text": "the more ..., the better.",
+  "asr": "Next word. The more, the better.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
   "key": "summer-vacation",
   "text": "summer vacation.",
   "asr": "Next word, summer vacation.",
@@ -586,6 +604,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "fantasy",
   "text": "fantasy.",
   "asr": "Next word, fantasy.",
@@ -676,6 +703,15 @@
  },
  {
   "kind": "w",
+  "key": "for",
+  "text": "for, time.",
+  "asr": "Next word. For time.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
   "key": "fluently",
   "text": "fluently.",
   "asr": "Next word, fluently.",
@@ -740,11 +776,11 @@
  {
   "kind": "s",
   "key": "e80e6bc2",
-  "text": "City Museum (Tue, Sat).",
-  "asr": "City Museum, Twesat.",
-  "wer": 0.5,
-  "dur": 1.69,
-  "bytes": 8304
+  "text": "City Museum (Tuesday to Saturday).",
+  "asr": "City Museum, Tuesday to Saturday.",
+  "wer": 0.0,
+  "dur": 2.25,
+  "bytes": 11160
  },
  {
   "kind": "s",
@@ -758,11 +794,11 @@
  {
   "kind": "s",
   "key": "33c05e00",
-  "text": "Email: citymuseum@volunteerjob.lkj.",
-  "asr": "email, sit at Museum at Volunteer Job, LKJ.",
-  "wer": 1.5,
-  "dur": 3.02,
-  "bytes": 14784
+  "text": "Email: citymuseum at volunteerjob dot LKJ.",
+  "asr": "e-mail, sit at museum at volunteerjob.lkj",
+  "wer": 1.0,
+  "dur": 3.24,
+  "bytes": 15720
  },
  {
   "kind": "s",
@@ -785,11 +821,11 @@
  {
   "kind": "s",
   "key": "36853f9e",
-  "text": "Call Mina at 6123-8745 (after 6 p.m.).",
-  "asr": "Call Mina at 61-2387-45 after 6 p.m.",
-  "wer": 0.389,
-  "dur": 5.11,
-  "bytes": 24672
+  "text": "Call Mina at six one two three, eight seven four five (after 6 p.m.).",
+  "asr": "Call Mina at 6123-8745 after 6 p.m.",
+  "wer": 0.429,
+  "dur": 4.91,
+  "bytes": 23040
  },
  {
   "kind": "s",
@@ -803,11 +839,11 @@
  {
   "kind": "s",
   "key": "e18fb1e1",
-  "text": "five thirty p.m. to six thirty p.m., Mon, Fri.",
-  "asr": "5.30 p.m. to 6.30 p.m. Mone Fry.",
-  "wer": 0.222,
-  "dur": 3.51,
-  "bytes": 16704
+  "text": "five thirty p.m. to six thirty p.m. Monday to Friday.",
+  "asr": "5.30 p.m. to 6.30 p.m. Monday to Friday.",
+  "wer": 0.0,
+  "dur": 3.8,
+  "bytes": 17424
  },
  {
   "kind": "s",
@@ -821,11 +857,11 @@
  {
   "kind": "s",
   "key": "2348a41f",
-  "text": "Call Vicky at 6783-4521.",
-  "asr": "Call Vicky at 6783 40, 521.",
-  "wer": 0.133,
-  "dur": 3.78,
-  "bytes": 18552
+  "text": "Call Vicky at six seven eight three, four five two one.",
+  "asr": "Call Vicky at 6783-4521.",
+  "wer": 0.545,
+  "dur": 3.36,
+  "bytes": 15696
  },
  {
   "kind": "s",
@@ -839,11 +875,11 @@
  {
   "kind": "s",
   "key": "54920d0a",
-  "text": "Mon/Wed/Fri mornings; finish by seven thirty a.m.",
-  "asr": "mon slash wed slash fry mornings finished by 7 30 a.m.",
-  "wer": 0.444,
-  "dur": 4.19,
-  "bytes": 19488
+  "text": "Monday, Wednesday, Friday mornings; finish by seven thirty a.m.",
+  "asr": "Monday, Wednesday, Friday mornings, finished by 7.30 a.m.",
+  "wer": 0.111,
+  "dur": 4.33,
+  "bytes": 21072
  },
  {
   "kind": "s",
@@ -1694,11 +1730,11 @@
  {
   "kind": "s",
   "key": "93baba48",
-  "text": "It was a(n) unusual day.",
+  "text": "It was an unusual day.",
   "asr": "It was an unusual day.",
-  "wer": 0.333,
-  "dur": 2.03,
-  "bytes": 10032
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 8232
  },
  {
   "kind": "s",

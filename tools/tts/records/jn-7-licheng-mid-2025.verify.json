@@ -1,6 +1,15 @@
 [
  {
   "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "on-the-left",
   "text": "on the left.",
   "asr": "Next word, on the left.",
@@ -43,6 +52,15 @@
   "wer": 0.0,
   "dur": 0.55,
   "bytes": 2592
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-at",
+  "text": "call somebody at.",
+  "asr": "Next word, call somebody at.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5664
  },
  {
   "kind": "w",
@@ -133,6 +151,15 @@
   "wer": 0.0,
   "dur": 1.04,
   "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
  },
  {
   "kind": "w",
@@ -235,6 +262,15 @@
  },
  {
   "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
   "key": "see-you-tomorrow",
   "text": "See you tomorrow.",
   "asr": "Next word. See you tomorrow.",
@@ -277,6 +313,24 @@
   "wer": 0.0,
   "dur": 0.81,
   "bytes": 4008
+ },
+ {
+  "kind": "w",
+  "key": "so",
+  "text": "so.",
+  "asr": "Next word. So auxiliary verb subject.",
+  "wer": 3.0,
+  "dur": 1.91,
+  "bytes": 9240
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "Why not do something?",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
  },
  {
   "kind": "w",
@@ -605,11 +659,11 @@
  {
   "kind": "s",
   "key": "fa89fc39",
-  "text": "For more information, please call us at 010-446573.",
-  "asr": "For more information, please call us at 1044-6573.",
-  "wer": 0.235,
-  "dur": 4.42,
-  "bytes": 21024
+  "text": "For more information, please call us at zero one zero, four four six five seven three.",
+  "asr": "For more information, please call us at 010-446-573.",
+  "wer": 0.438,
+  "dur": 5.5,
+  "bytes": 25920
  },
  {
   "kind": "s",

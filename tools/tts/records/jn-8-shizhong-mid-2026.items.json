@@ -1,8 +1,6 @@
 {
  "id": "jn-8-shizhong-mid-2026",
  "unknown": [
-  "60-cm=sˈɪkstisˌiˈɛm",
-  "Hua's=hjˈuæz",
   "childcare=ʧˈIldkɛɹ",
   "mooncake=mˈuŋkAk",
   "mooncakes=mˈuŋkAks"
@@ -1489,8 +1487,8 @@
    "w": "one of the + 形容词最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -1993,8 +1991,8 @@
    "w": "call sb./sth. + 名词",
    "pos": "phr.",
    "key": "call-sb-sth",
-   "text": "call somebody +.",
-   "ps": "kˈɔl sˈʌmbədi plˈʌs .",
+   "text": "call somebody, noun.",
+   "ps": "kˈɔl sˈʌmbədi , nˈWn .",
    "file": "audio/w/call-sb-sth.mp3"
   },
   {
@@ -3514,8 +3512,8 @@
    "w": "much + 比较级",
    "pos": "phr.",
    "key": "much",
-   "text": "much +.",
-   "ps": "mˈʌʧ plˈʌs .",
+   "text": "much, comparative.",
+   "ps": "mˈʌʧ , kəmpˈɛɹəTɪv .",
    "file": "audio/w/much.mp3"
   },
   {
@@ -4189,9 +4187,9 @@
    "sec": "sec-read-a",
    "en": "Tips: ✓ Great for plant study; ☀ Mostly outdoor; ⚠ Not good on rainy days.",
    "key": "6cd7fb09",
-   "text": "Tips: Great for plant study; ☀ Mostly outdoor; ⚠ Not good on rainy days.",
+   "text": "Tips: Great for plant study; Mostly outdoor; Not good on rainy days.",
    "file": "audio/s/jn-8-shizhong-mid-2026/6cd7fb09.mp3",
-   "ps": "tˈɪps : ɡɹˈAt fɔɹ plˈænt stˈʌdi ; sˈʌn mˈOstli ˌWtdˈɔɹ ; wˈɔɹnɪŋ nˌɑt ɡˈʊd ˌɔn ɹˈAni dˈAz ."
+   "ps": "tˈɪps : ɡɹˈAt fɔɹ plˈænt stˈʌdi ; mˈOstli ˌWtdˈɔɹ ; nˌɑt ɡˈʊd ˌɔn ɹˈAni dˈAz ."
   },
   {
    "kind": "s",
@@ -4207,9 +4205,9 @@
    "sec": "sec-read-a",
    "en": "Tips: ✓ All indoors; ✓ Good choice on rainy days; ✕ No photos.",
    "key": "23c39e7e",
-   "text": "Tips: All indoors; Good choice on rainy days; ✕ No photos.",
+   "text": "Tips: All indoors; Good choice on rainy days; No photos.",
    "file": "audio/s/jn-8-shizhong-mid-2026/23c39e7e.mp3",
-   "ps": "tˈɪps : ˈɔl ˈɪndˌɔɹz ; ɡˈʊd ʧˈYs ˌɔn ɹˈAni dˈAz ;  nˈO fˈOTOz ."
+   "ps": "tˈɪps : ˈɔl ˈɪndˌɔɹz ; ɡˈʊd ʧˈYs ˌɔn ɹˈAni dˈAz ; nˈO fˈOTOz ."
   },
   {
    "kind": "s",
@@ -4873,9 +4871,9 @@
    "sec": "sec-7c5",
    "en": "The Viral 60-cm Giant Egg Tart",
    "key": "751819fe",
-   "text": "The Viral 60-cm Giant Egg Tart.",
+   "text": "The Viral 60-centimeter Giant Egg Tart.",
    "file": "audio/s/jn-8-shizhong-mid-2026/751819fe.mp3",
-   "ps": "ðə vˈIɹəl sˈɪkstisˌiˈɛm ʤˈIənt ˈɛɡ tˈɑɹt ."
+   "ps": "ðə vˈIɹəl sˈɪksti sˈɛntəmˌiTəɹ ʤˈIənt ˈɛɡ tˈɑɹt ."
   },
   {
    "kind": "s",
@@ -5703,7 +5701,7 @@
    "key": "4cb1a98c",
    "text": "When I left, Li Hua's family saw me off at the door.",
    "file": "audio/s/jn-8-shizhong-mid-2026/4cb1a98c.mp3",
-   "ps": "wˌɛn ˌI lˈɛft , lˈi hjˈuæz fˈæmᵊli sˈɔ mˌi ˈɔf æt ðə dˈɔɹ ."
+   "ps": "wˌɛn ˌI lˈɛft , lˈi hwˈɑz fˈæmᵊli sˈɔ mˌi ˈɔf æt ðə dˈɔɹ ."
   },
   {
    "kind": "s",

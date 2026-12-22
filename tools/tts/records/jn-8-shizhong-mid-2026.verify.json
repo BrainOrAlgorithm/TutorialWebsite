@@ -109,6 +109,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "childcare",
   "text": "childcare.",
   "asr": "Next word, childcare.",
@@ -124,6 +133,15 @@
   "wer": 0.0,
   "dur": 1.02,
   "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "after-school",
+  "text": "after-school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
  },
  {
   "kind": "w",
@@ -187,6 +205,15 @@
   "wer": 0.0,
   "dur": 0.62,
   "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "one-of-the",
+  "text": "one of the, superlative, plural noun.",
+  "asr": "Next word, one of the superlative plural noun.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9960
  },
  {
   "kind": "w",
@@ -286,6 +313,15 @@
   "wer": 0.0,
   "dur": 0.76,
   "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-sth",
+  "text": "call somebody, noun.",
+  "asr": "Next word, call somebody noun.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5664
  },
  {
   "kind": "w",
@@ -511,6 +547,15 @@
   "wer": 0.0,
   "dur": 0.69,
   "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "much",
+  "text": "much, comparative.",
+  "asr": "Next word. Much comparative.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6216
  },
  {
   "kind": "w",
@@ -758,11 +803,11 @@
  {
   "kind": "s",
   "key": "6cd7fb09",
-  "text": "Tips: Great for plant study; ☀ Mostly outdoor; ⚠ Not good on rainy days.",
-  "asr": "Tips great for plant study, sun mostly outdoor. Warning not good on rainy days.",
-  "wer": 0.167,
-  "dur": 5.04,
-  "bytes": 22752
+  "text": "Tips: Great for plant study; Mostly outdoor; Not good on rainy days.",
+  "asr": "Tips great for plant study, mostly outdoor, not good on rainy days.",
+  "wer": 0.0,
+  "dur": 4.39,
+  "bytes": 19920
  },
  {
   "kind": "s",
@@ -776,11 +821,11 @@
  {
   "kind": "s",
   "key": "23c39e7e",
-  "text": "Tips: All indoors; Good choice on rainy days; ✕ No photos.",
+  "text": "Tips: All indoors; Good choice on rainy days; No photos.",
   "asr": "Tips all indoors. Good choice on rainy days, no photos.",
   "wer": 0.0,
-  "dur": 3.82,
-  "bytes": 18168
+  "dur": 3.77,
+  "bytes": 17520
  },
  {
   "kind": "s",
@@ -1442,11 +1487,11 @@
  {
   "kind": "s",
   "key": "751819fe",
-  "text": "The Viral 60-cm Giant Egg Tart.",
-  "asr": "The viral 60cm giant egg tart.",
-  "wer": 0.286,
-  "dur": 2.31,
-  "bytes": 10992
+  "text": "The Viral 60-centimeter Giant Egg Tart.",
+  "asr": "The viral 60 centimeter giant egg tart.",
+  "wer": 0.0,
+  "dur": 2.69,
+  "bytes": 12984
  },
  {
   "kind": "s",
@@ -2271,10 +2316,10 @@
   "kind": "s",
   "key": "4cb1a98c",
   "text": "When I left, Li Hua's family saw me off at the door.",
-  "asr": "When I left, Lee Huwe's family saw me off at the door.",
-  "wer": 0.167,
+  "asr": "When I left, Li Hua's family saw me off at the door.",
+  "wer": 0.0,
   "dur": 3.04,
-  "bytes": 14928
+  "bytes": 14400
  },
  {
   "kind": "s",

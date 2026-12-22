@@ -2,9 +2,7 @@
  "id": "jn-8-eng-b-licheng-fin-2026",
  "unknown": [
   "Cathy=kˈæθi",
-  "Celsius~-9=sˈɛlsiəs tˈɪldə nˈIn",
-  "Celsius~16=sˈɛlsiəs tˈɪldə sˈɪkstin",
-  "Celsius~20=sˈɛlsiəs tˈɪldə twˈɛnti"
+  "Linda=lˈɪndə"
  ],
  "items": [
   {
@@ -4577,7 +4575,7 @@
    "key": "fa37b99b",
    "text": "Li Jun's family live on a lovely farm in the countryside.",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/fa37b99b.mp3",
-   "ps": "lˈi ʤˈʌnz fˈæmᵊli lˈɪv ˌɔn ɐ lˈʌvli fˈɑɹm ɪn ðə kˈʌntɹisˌId ."
+   "ps": "lˈi ʤjˈunz fˈæmᵊli lˈɪv ˌɔn ɐ lˈʌvli fˈɑɹm ɪn ðə kˈʌntɹisˌId ."
   },
   {
    "kind": "s",
@@ -4631,7 +4629,7 @@
    "key": "82048ffc",
    "text": "Cows are Li Jun's mother's favorite.",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/82048ffc.mp3",
-   "ps": "kˈWz ɑɹ lˈi ʤˈʌnz mˈʌðəɹz fˈAvəɹət ."
+   "ps": "kˈWz ɑɹ lˈi ʤjˈunz mˈʌðəɹz fˈAvəɹət ."
   },
   {
    "kind": "s",
@@ -4658,7 +4656,7 @@
    "key": "e9374b8c",
    "text": "Li Jun's father loves horses.",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/e9374b8c.mp3",
-   "ps": "lˈi ʤˈʌnz fˈɑðəɹ lˈʌvz hˈɔɹsᵻz ."
+   "ps": "lˈi ʤjˈunz fˈɑðəɹ lˈʌvz hˈɔɹsᵻz ."
   },
   {
    "kind": "s",
@@ -4712,7 +4710,7 @@
    "key": "631c7fc6",
    "text": "Li Jun's grandparents live with them, and they keep a small dog.",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/631c7fc6.mp3",
-   "ps": "lˈi ʤˈʌnz ɡɹˈændpˌɛɹənts lˈɪv wɪð ðˌɛm , ænd ðA kˈip ɐ smˈɔl dˈɔɡ ."
+   "ps": "lˈi ʤjˈunz ɡɹˈændpˌɛɹənts lˈɪv wɪð ðˌɛm , ænd ðA kˈip ɐ smˈɔl dˈɔɡ ."
   },
   {
    "kind": "s",
@@ -4755,9 +4753,9 @@
    "sec": "sec-1-g1",
    "en": "Xiamen (12°C~16°C)",
    "key": "1948074a",
-   "text": "Xiamen (12 degrees Celsius~16 degrees Celsius).",
+   "text": "Xiamen (12 degrees Celsius to 16 degrees Celsius).",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/1948074a.mp3",
-   "ps": "ʃjˌɑmˈʌn ( twˈɛlv dəɡɹˈiz sˈɛlsiəs tˈɪldə sˈɪkstin dəɡɹˈiz sˈɛlsiəs ) ."
+   "ps": "ʃjˌɑmˈʌn ( twˈɛlv dəɡɹˈiz sˈɛlsiəs tə sˌɪkstˈin dəɡɹˈiz sˈɛlsiəs ) ."
   },
   {
    "kind": "s",
@@ -4809,9 +4807,9 @@
    "sec": "sec-1-g1",
    "en": "Guangzhou (13°C~20°C)",
    "key": "ddf508d6",
-   "text": "Guangzhou (13 degrees Celsius~20 degrees Celsius).",
+   "text": "Guangzhou (13 degrees Celsius to 20 degrees Celsius).",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/ddf508d6.mp3",
-   "ps": "ɡwˌɑŋʤˈO ( θˌɜɹtˈin dəɡɹˈiz sˈɛlsiəs tˈɪldə twˈɛnti dəɡɹˈiz sˈɛlsiəs ) ."
+   "ps": "ɡwˌɑŋʤˈO ( θˌɜɹtˈin dəɡɹˈiz sˈɛlsiəs tə twˈɛnti dəɡɹˈiz sˈɛlsiəs ) ."
   },
   {
    "kind": "s",
@@ -4872,9 +4870,9 @@
    "sec": "sec-1-g1",
    "en": "Harbin (-20°C~-9°C)",
    "key": "e76b8591",
-   "text": "Harbin (-20 degrees Celsius~-9 degrees Celsius).",
+   "text": "Harbin (-20 degrees Celsius to -9 degrees Celsius).",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/e76b8591.mp3",
-   "ps": "hˈɑɹbɪn ( mˈInəs twˈɛnti dəɡɹˈiz sˈɛlsiəs tˈɪldə nˈIn dəɡɹˈiz sˈɛlsiəs ) ."
+   "ps": "hˈɑɹbɪn (  dəɡɹˈiz sˈɛlsiəs tə mˈInəs nˈIn dəɡɹˈiz sˈɛlsiəs ) ."
   },
   {
    "kind": "s",
@@ -5378,7 +5376,7 @@
    "key": "384fcf50",
    "text": "Linda Miller, a mother of three, knows all about such stress.",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/384fcf50.mp3",
-   "ps": "lˌindˈɑ mˈɪləɹ , ɐ mˈʌðəɹ ʌv θɹˈi , nˈOz ˈɔl əbˈWt sˈʌʧ stɹˈɛs ."
+   "ps": "lˈɪndə mˈɪləɹ , ɐ mˈʌðəɹ ʌv θɹˈi , nˈOz ˈɔl əbˈWt sˈʌʧ stɹˈɛs ."
   },
   {
    "kind": "s",

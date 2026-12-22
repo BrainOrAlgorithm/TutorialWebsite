@@ -2,7 +2,7 @@
  "id": "jn-7-eng-a-tianqiao-mid-2025",
  "unknown": [
   "Althoughyou=ˈɔlθOɪˌu",
-  "Davewhite@163.com=dˈAvwIt æt wˈʌnhˈʌndɹɪd sˈɪksti θɹˈi.kˈɑm",
+  "Davewhite=dˈAvwIt",
   "Larry=lˈæɹi",
   "Marcus=mˈɑɹkəs",
   "comfortablehome=kˈʌmftəbᵊlhˌOm",
@@ -1725,8 +1725,8 @@
    "w": "keep + 宾语 + adj.",
    "pos": "phr.",
    "key": "keep-adj",
-   "text": "keep +.",
-   "ps": "kˈip plˈʌs .",
+   "text": "keep, something.",
+   "ps": "kˈip , sˈʌmθˌɪŋ .",
    "file": "audio/w/keep-adj.mp3"
   },
   {
@@ -3570,9 +3570,9 @@
    "sec": "sec-1-g0",
    "en": "English teachers → Bright Hill School",
    "key": "6be924c9",
-   "text": "English teachers → Bright Hill School.",
+   "text": "English teachers, Bright Hill School.",
    "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/6be924c9.mp3",
-   "ps": "ˈɪŋɡlɪʃ tˈiʧəɹz “ bɹˈIt hˈɪl skˈul ."
+   "ps": "ˈɪŋɡlɪʃ tˈiʧəɹz , bɹˈIt hˈɪl skˈul ."
   },
   {
    "kind": "s",
@@ -3588,9 +3588,9 @@
    "sec": "sec-1-g0",
    "en": "Davewhite@163.com",
    "key": "b8b807d7",
-   "text": "Davewhite@163.com.",
+   "text": "Davewhite at one six three dot com.",
    "file": "audio/s/jn-7-eng-a-tianqiao-mid-2025/b8b807d7.mp3",
-   "ps": "dˈAvwIt æt wˈʌnhˈʌndɹɪd sˈɪksti θɹˈi.kˈɑm ."
+   "ps": "dˈAvwIt æt wˈʌn sˈɪks θɹˈi dˈɑt kˈɑm ."
   },
   {
    "kind": "s",

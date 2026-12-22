@@ -7,9 +7,10 @@
   "Burgdorf=bˈɜɹɡdɔɹf",
   "Darwin=dˈɑɹwɪn",
   "Kelton=kˈɛltən",
+  "Laumer=lˈɔməɹ",
   "Northwestern=nɔɹθwˈɛstəɹn",
-  "le=lə",
-  "www.sunshinelibrary.com=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.sˈʌnʃInlˌɪbɹɛɹi.kˈɑm"
+  "sunshinelibrary=sˈʌnʃInlˌɪbɹɛɹi",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
  ],
  "items": [
   {
@@ -5030,9 +5031,9 @@
    "sec": "sec-1-g1",
    "en": "It includes stories, songs and bookmark making activities for children aged 2-5.",
    "key": "aadbc3f2",
-   "text": "It includes stories, songs and bookmark making activities for children aged 2-5.",
+   "text": "It includes stories, songs and bookmark making activities for children aged 2 to 5.",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2025/aadbc3f2.mp3",
-   "ps": "ˌɪt ɪnklˈudz stˈɔɹiz , sˈɔŋz ænd bˈʊkmˌɑɹk mˈAkɪŋ æktˈɪvəTiz fɔɹ ʧˈɪldɹᵊn ˈAʤd tˈufˌIv ."
+   "ps": "ˌɪt ɪnklˈudz stˈɔɹiz , sˈɔŋz ænd bˈʊkmˌɑɹk mˈAkɪŋ æktˈɪvəTiz fɔɹ ʧˈɪldɹᵊn ˈAʤd tˈu tə fˈIv ."
   },
   {
    "kind": "s",
@@ -5075,9 +5076,9 @@
    "sec": "sec-1-g1",
    "en": "The activities are for children aged 2-10.",
    "key": "827f656a",
-   "text": "The activities are for children aged 2-10.",
+   "text": "The activities are for children aged 2 to 10.",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2025/827f656a.mp3",
-   "ps": "ði æktˈɪvəTiz ɑɹ fɔɹ ʧˈɪldɹᵊn ˈAʤd tˈutˌɛn ."
+   "ps": "ði æktˈɪvəTiz ɑɹ fɔɹ ʧˈɪldɹᵊn ˈAʤd tˈu tə tˈɛn ."
   },
   {
    "kind": "s",
@@ -5183,9 +5184,9 @@
    "sec": "sec-1-g1",
    "en": "For more information, please visit our website: www.sunshinelibrary.com.",
    "key": "0baa666b",
-   "text": "For more information, please visit our website: www.sunshinelibrary.com.",
+   "text": "For more information, please visit our website: www dot sunshinelibrary dot com.",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2025/0baa666b.mp3",
-   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz vˈɪzət ˌWəɹ wˈɛbsˌIt : dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.sˈʌnʃInlˌɪbɹɛɹi.kˈɑm ."
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz vˈɪzət ˌWəɹ wˈɛbsˌIt : dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt sˈʌnʃInlˌɪbɹɛɹi dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -5266,7 +5267,7 @@
    "key": "55090958",
    "text": "In a 2024 study, Isabelle Laumer teams watched four apes and found 18 playful teasing behaviors.",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2025/55090958.mp3",
-   "ps": "ɪn ɐ twˈɛnti twˈɛnti fˈɔɹ stˈʌdi , ˌɪsAbˈɛl lˌɑˌumˈɑɹ tˈimz wˈɑʧt fˈɔɹ ˈAps ænd fˈWnd ˌAtˈin plˈAfᵊl tˈizɪŋ bəhˈAvjəɹz ."
+   "ps": "ɪn ɐ twˈɛnti twˈɛnti fˈɔɹ stˈʌdi , ˌɪsAbˈɛl lˈɔməɹ tˈimz wˈɑʧt fˈɔɹ ˈAps ænd fˈWnd ˌAtˈin plˈAfᵊl tˈizɪŋ bəhˈAvjəɹz ."
   },
   {
    "kind": "s",
@@ -5356,7 +5357,7 @@
    "key": "c32263da",
    "text": "“For humans, humor helps break the ice and build relationships,” says Laumer.",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2025/c32263da.mp3",
-   "ps": "“ fˌɔɹ hjˈumənz , hjˈuməɹ hˈɛlps bɹˈAk ði ˈIs ænd bˈɪld ɹəlˈAʃənʃˌɪps , ” sˈɛz lˌɑˌumˈɑɹ ."
+   "ps": "“ fˌɔɹ hjˈumənz , hjˈuməɹ hˈɛlps bɹˈAk ði ˈIs ænd bˈɪld ɹəlˈAʃənʃˌɪps , ” sˈɛz lˈɔməɹ ."
   },
   {
    "kind": "s",
@@ -5381,9 +5382,9 @@
    "sec": "sec-1-g3",
    "en": "The report, which included 857 working adults in the U.S., shows strong connections between owning pets and doing well at work.",
    "key": "58434e91",
-   "text": "The report, which included 857 working adults in the U.S., shows strong connections between owning pets and doing well at work.",
+   "text": "The report, which included 857 working adults in the U.S. shows strong connections between owning pets and doing well at work.",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2025/58434e91.mp3",
-   "ps": "ðə ɹəpˈɔɹt , wˌɪʧ ɪnklˈudᵻd ˈAt hˈʌndɹəd fˈɪfti sˈɛvən wˈɜɹkɪŋ ədˈʌlts ɪn ðə jˌuˈɛs , ʃˈOz stɹˈɔŋ kənˈɛkʃənz bətwˈin ˈOnɪŋ pˈɛts ænd dˈuɪŋ wˈɛl æt wˈɜɹk ."
+   "ps": "ðə ɹəpˈɔɹt , wˌɪʧ ɪnklˈudᵻd ˈAt hˈʌndɹəd fˈɪfti sˈɛvən wˈɜɹkɪŋ ədˈʌlts ɪn ðə jˌuˈɛs ʃˈOz stɹˈɔŋ kənˈɛkʃənz bətwˈin ˈOnɪŋ pˈɛts ænd dˈuɪŋ wˈɛl æt wˈɜɹk ."
   },
   {
    "kind": "s",
@@ -5635,7 +5636,7 @@
    "key": "740999bf",
    "text": "In Chinese, it is: Ni chi le ma?",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2025/740999bf.mp3",
-   "ps": "ɪn ʧˌInˈiz , ɪt ɪz : nˈi kˈI lə mˈɑ ?"
+   "ps": "ɪn ʧˌInˈiz , ɪt ɪz : nˈi ʧˈɜɹ lˈʌ mˈɑ ?"
   },
   {
    "kind": "s",

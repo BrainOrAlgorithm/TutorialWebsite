@@ -2,7 +2,7 @@
  "id": "jn-8-eng-b-gaoxin-fin-2026",
  "unknown": [
   "Rowling=ɹˈWlɪŋ",
-  "elderlycenter@163.com=ˈɛldəɹlˌIsəntəɹ æt wˈʌnhˈʌndɹɪd sˈɪksti θɹˈi.kˈɑm",
+  "elderlycenter=ˈɛldəɹlˌIsəntəɹ",
   "noticeboard=nˈOTɪsbˌɔɹd"
  ],
  "items": [
@@ -461,8 +461,8 @@
    "w": "call sb. at + 号码",
    "pos": "phr.",
    "key": "call-sb-at",
-   "text": "call somebody at +.",
-   "ps": "kˈɔl sˈʌmbədi æt plˈʌs .",
+   "text": "call somebody at.",
+   "ps": "kˈɔl sˈʌmbədi æt .",
    "file": "audio/w/call-sb-at.mp3"
   },
   {
@@ -5024,9 +5024,9 @@
    "sec": "sec-1-g0",
    "en": "If you are interested, please call Ms. Li at 0531-5566789 or send an email to elderlycenter@163.com.",
    "key": "3bf1a742",
-   "text": "If you are interested, please call Ms. Li at 0531-5566789 or send an email to elderlycenter@163.com.",
+   "text": "If you are interested, please call Ms. Li at zero five three one, five five six six seven eight nine or send an email to elderlycenter at one six three dot com.",
    "file": "audio/s/jn-8-eng-b-gaoxin-fin-2026/3bf1a742.mp3",
-   "ps": "ˌɪf ju ɑɹ ˈɪntɹəstᵻd , plˈiz kˈɔl mˈɪz lˈi æt fˌIv θˌɜɹTi wˌʌnfˈIv fˈIv sˈɪks sˈɪks sˈɛvən ˈAt nˈIn ɔɹ sˈɛnd ɐn ˈimˌAl tʊ ˈɛldəɹlˌIsəntəɹ æt wˈʌnhˈʌndɹɪd sˈɪksti θɹˈi.kˈɑm ."
+   "ps": "ˌɪf ju ɑɹ ˈɪntɹəstᵻd , plˈiz kˈɔl mˈɪz lˈi æt zˈɪɹO fˈIv θɹˈi wˈʌn , fˈIv fˈIv sˈɪks sˈɪks sˈɛvən ˈAt nˈIn ɔɹ sˈɛnd ɐn ˈimˌAl tʊ ˈɛldəɹlˌIsəntəɹ æt wˈʌn sˈɪks θɹˈi dˈɑt kˈɑm ."
   },
   {
    "kind": "s",

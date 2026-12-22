@@ -1,13 +1,8 @@
 {
  "id": "jn-8-eng-b-lixia-mid-apr2026",
  "unknown": [
-  "6-km=sˈɪkskˌAˈɛm",
-  "Alxa=əlksˈæ",
-  "Fu's=fˈuz",
   "Pessman=pˈɛsmən",
-  "Qomolangma=kˈɑməlˌæŋmə",
-  "Zhuang's=ʒwˈɑŋz",
-  "ruan=ɹjˈuæn"
+  "Tengger=tˈɛŋəɹ"
  ],
  "items": [
   {
@@ -5056,7 +5051,7 @@
    "pos": "",
    "key": "mount-qomolangma",
    "text": "Mount Qomolangma.",
-   "ps": "mˈWnt kˈɑməlˌæŋmə .",
+   "ps": "mˈWnt ʧˌOmOlˈɑŋmə .",
    "file": "audio/w/mount-qomolangma.mp3"
   },
   {
@@ -5480,7 +5475,7 @@
    "key": "52de021c",
    "text": "Passage A · Tengger Desert Nature Camp.",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/52de021c.mp3",
-   "ps": "pˈæsɪʤ ˈA  tˌəŋɡˈɑɹ dˈɛzəɹt nˈAʧəɹ kˈæmp ."
+   "ps": "pˈæsɪʤ ˈA  tˈɛŋəɹ dˈɛzəɹt nˈAʧəɹ kˈæmp ."
   },
   {
    "kind": "s",
@@ -5489,16 +5484,16 @@
    "key": "8d2b5e02",
    "text": "Destination: Tengger Desert, Ningxia.",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/8d2b5e02.mp3",
-   "ps": "dˌɛstənˈAʃən : tˌəŋɡˈɑɹ dˈɛzəɹt , nˌɪŋʃˈɑ ."
+   "ps": "dˌɛstənˈAʃən : tˈɛŋəɹ dˈɛzəɹt , nˌɪŋʃˈɑ ."
   },
   {
    "kind": "s",
    "sec": "sec-1-g0",
    "en": "Dates: May 1-5 / May 2-6",
    "key": "c530edf1",
-   "text": "Dates: May 1-5 / May 2-6.",
+   "text": "Dates: May 1 to 5, May 2 to 6.",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/c530edf1.mp3",
-   "ps": "dˈAts : mˈA wˈʌnfˌIv slˈæʃ mˈA tˈusˌɪks ."
+   "ps": "dˈAts : mˈA wˈʌn tə fˈIv , mˈA tˈu tə sˈɪks ."
   },
   {
    "kind": "s",
@@ -5568,9 +5563,9 @@
    "sec": "sec-1-g0",
    "en": "Day 2: 6-km hike to Moon Lake Camp (Desert plants & animals, tent setup)",
    "key": "db753114",
-   "text": "Day 2: 6-km hike to Moon Lake Camp (Desert plants and animals, tent setup).",
+   "text": "Day 2: 6-kilometer hike to Moon Lake Camp (Desert plants and animals, tent setup).",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/db753114.mp3",
-   "ps": "dˈA tˈu: sˈɪkskˌAˈɛm hˈIk tə mˈun lˈAk kˈæmp ( dˈɛzəɹt plˈænts ænd ˈænəmᵊlz , tˈɛnt sˈɛTˌʌp ) ."
+   "ps": "dˈA tˈu: sˈɪks kəlˈɑməTəɹ hˈIk tə mˈun lˈAk kˈæmp ( dˈɛzəɹt plˈænts ænd ˈænəmᵊlz , tˈɛnt sˈɛTˌʌp ) ."
   },
   {
    "kind": "s",
@@ -5579,7 +5574,7 @@
    "key": "49c70fe9",
    "text": "Day 3: Visit Alxa SEE Nature Museum (Sand control technology).",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/49c70fe9.mp3",
-   "ps": "dˈA θɹˈi : vˈɪzət əlksˈæ sˈi nˈAʧəɹ mjuzˈiəm ( sˈænd kəntɹˈOl tɛknˈɑləʤi ) ."
+   "ps": "dˈA θɹˈi : vˈɪzət ˈɑlʃɑ sˈi nˈAʧəɹ mjuzˈiəm ( sˈænd kəntɹˈOl tɛknˈɑləʤi ) ."
   },
   {
    "kind": "s",
@@ -5631,9 +5626,9 @@
    "sec": "sec-1-g0",
    "en": "Price: Adult: ¥4380/person | Child (no bed): ¥3780/person",
    "key": "1aa3bf6e",
-   "text": "Price: Adult: ¥4380/person . Child (no bed): ¥3780/person.",
+   "text": "Price: Adult: 4380 yuan per person . Child (no bed): 3780 yuan per person.",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/1aa3bf6e.mp3",
-   "ps": "pɹˈIs : ədˈʌlt :  fˈɔɹTi θɹˈi ˈATi pˈɜɹsᵊn . ʧˈIld ( nˈO bˈɛd  :  θˈɜɹTi sˈɛvən ˈATi pˈɜɹsᵊn ."
+   "ps": "pɹˈIs : ədˈʌlt : fˈɔɹTi θɹˈi ˈATi juˈɑn pɜɹ pˈɜɹsᵊn . ʧˈIld ( nˈO bˈɛd  : θˈɜɹTi sˈɛvən ˈATi juˈɑn pɜɹ pˈɜɹsᵊn ."
   },
   {
    "kind": "s",
@@ -6254,7 +6249,7 @@
    "key": "bd53d898",
    "text": "The idea comes from two old Chinese poems, Du Fu's Spring Night Joyful Rain and Wei Zhuang's Pusa Man.",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/bd53d898.mp3",
-   "ps": "ði Idˈiə kˈʌmz fɹʌm tˈu ˈOld ʧˌInˈiz pˈOəmz , dˈu fˈuz spɹˈɪŋ nˈIt ʤˈYfəl ɹˈAn ænd wˈA ʒwˈɑŋz pˌusˈɑ mˈæn ."
+   "ps": "ði Idˈiə kˈʌmz fɹʌm tˈu ˈOld ʧˌInˈiz pˈOəmz , dˈu fˈuz spɹˈɪŋ nˈIt ʤˈYfəl ɹˈAn ænd wˈA ʤwˈɑŋz pˌusˈɑ mˈæn ."
   },
   {
    "kind": "s",
@@ -6317,7 +6312,7 @@
    "key": "6d0e915d",
    "text": "The music uses the ruan and erhu to paint a lively spring scene.",
    "file": "audio/s/jn-8-eng-b-lixia-mid-apr2026/6d0e915d.mp3",
-   "ps": "ðə mjˈuzɪk jˈuzᵻz ðə ɹjˈuæn ænd əɹhˈu tə pˈAnt ɐ lˈIvli spɹˈɪŋ sˈin ."
+   "ps": "ðə mjˈuzɪk jˈuzᵻz ðə ɹwˈɑn ænd əɹhˈu tə pˈAnt ɐ lˈIvli spɹˈɪŋ sˈin ."
   },
   {
    "kind": "s",

@@ -100,6 +100,15 @@
  },
  {
   "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "very-much",
   "text": "very much.",
   "asr": "Next word. Very much.",
@@ -263,11 +272,11 @@
  {
   "kind": "w",
   "key": "keep-adj",
-  "text": "keep +.",
-  "asr": "Next word, keep plus.",
-  "wer": 1.0,
-  "dur": 0.79,
-  "bytes": 3888
+  "text": "keep, something.",
+  "asr": "Next word, keep something.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4584
  },
  {
   "kind": "w",
@@ -286,6 +295,15 @@
   "wer": 0.0,
   "dur": 0.53,
   "bytes": 2736
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
  },
  {
   "kind": "w",
@@ -605,11 +623,11 @@
  {
   "kind": "s",
   "key": "6be924c9",
-  "text": "English teachers → Bright Hill School.",
+  "text": "English teachers, Bright Hill School.",
   "asr": "English teachers, Bright Hill School.",
   "wer": 0.0,
-  "dur": 2.1,
-  "bytes": 10296
+  "dur": 2.06,
+  "bytes": 9840
  },
  {
   "kind": "s",
@@ -623,11 +641,11 @@
  {
   "kind": "s",
   "key": "b8b807d7",
-  "text": "Davewhite@163.com.",
-  "asr": "Dave White at 163, com.",
-  "wer": 0.5,
-  "dur": 2.7,
-  "bytes": 11880
+  "text": "Davewhite at one six three dot com.",
+  "asr": "Dave White at 163.com.",
+  "wer": 0.714,
+  "dur": 2.07,
+  "bytes": 9888
  },
  {
   "kind": "s",

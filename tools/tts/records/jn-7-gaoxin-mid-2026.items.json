@@ -2,9 +2,7 @@
  "id": "jn-7-gaoxin-mid-2026",
  "unknown": [
   "Cathy's=kˈæθiz",
-  "Cathy=kˈæθi",
-  "Ms=ˌɛmˈɛs",
-  "adj=əʤ"
+  "Cathy=kˈæθi"
  ],
  "items": [
   {
@@ -156,8 +154,8 @@
    "w": "call sb. at +",
    "pos": "",
    "key": "call-sb-at",
-   "text": "call somebody at +.",
-   "ps": "kˈɔl sˈʌmbədi æt plˈʌs .",
+   "text": "call somebody at.",
+   "ps": "kˈɔl sˈʌmbədi æt .",
    "file": "audio/w/call-sb-at.mp3"
   },
   {
@@ -1812,8 +1810,8 @@
    "w": "T-shirt n. T",
    "pos": "",
    "key": "t-shirt-n-t",
-   "text": "T-shirt n. T.",
-   "ps": "tˈiʃˌɜɹt ˈɛn tˈi",
+   "text": "T-shirt.",
+   "ps": "tˈiʃˌɜɹt .",
    "file": "audio/w/t-shirt-n-t.mp3"
   },
   {
@@ -2334,8 +2332,8 @@
    "w": "68-year-old adj. 68",
    "pos": "",
    "key": "68-year-old-adj-68",
-   "text": "68-year-old adj. 68.",
-   "ps": "sˈɪksti ˈAt jˈɪɹ ˈOld əʤ . sˈɪksti ˈAt .",
+   "text": "68-year-old.",
+   "ps": "sˈɪksti ˈAt jˈɪɹ ˈOld .",
    "file": "audio/w/68-year-old-adj-68.mp3"
   },
   {
@@ -2541,8 +2539,8 @@
    "w": "what a/an + adj. + n.",
    "pos": "phr.",
    "key": "what-a-an-adj-n",
-   "text": "what a + adj.",
-   "ps": "wˌʌt ɐ plˈʌs əʤ .",
+   "text": "what a, adjective.",
+   "ps": "wˌʌt ɐ , ˈæʤəktɪv .",
    "file": "audio/w/what-a-an-adj-n.mp3"
   },
   {
@@ -3135,9 +3133,9 @@
    "sec": "sec-read-a",
    "en": "Contact us: For more information, call Ms Black at 386-765.",
    "key": "618f3e93",
-   "text": "Contact us: For more information, call Ms Black at 386-765.",
+   "text": "Contact us: For more information, call Ms Black at three eight six, seven six five.",
    "file": "audio/s/jn-7-gaoxin-mid-2026/618f3e93.mp3",
-   "ps": "kˈɑntækt ˌʌs : fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , kˈɔl ˌɛmˈɛs blˈæk æt θɹˈi hˈʌndɹəd ˈATi sˈɪkssˌɛvən sˌɪksti fˌIv ."
+   "ps": "kˈɑntækt ˌʌs : fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , kˈɔl mˈɪz blˈæk æt θɹˈi ˈAt sˈɪks , sˈɛvən sˈɪks fˈIv ."
   },
   {
    "kind": "s",
@@ -4343,7 +4341,7 @@
    "key": "e3ea0ad5",
    "text": "Every morning, Lucy's grandmother, Ms Lin, takes breakfast to her room.",
    "file": "audio/s/jn-7-gaoxin-mid-2026/e3ea0ad5.mp3",
-   "ps": "ˈɛvəɹi mˈɔɹnɪŋ , lˈusiz ɡɹˈændmˌʌðəɹ , ˌɛmˈɛs lˈin , tˈAks bɹˈɛkfəst tə hɜɹ ɹˈum ."
+   "ps": "ˈɛvəɹi mˈɔɹnɪŋ , lˈusiz ɡɹˈændmˌʌðəɹ , mˈɪz lˈin , tˈAks bɹˈɛkfəst tə hɜɹ ɹˈum ."
   },
   {
    "kind": "s",
@@ -4379,7 +4377,7 @@
    "key": "e0ebc442",
    "text": "One morning, Ms Lin takes breakfast to Lucy's room, but she can't find her granddaughter.",
    "file": "audio/s/jn-7-gaoxin-mid-2026/e0ebc442.mp3",
-   "ps": "wˈʌn mˈɔɹnɪŋ , ˌɛmˈɛs lˈin tˈAks bɹˈɛkfəst tə lˈusiz ɹˈum , bˌʌt ʃi kˈænt fˈInd hɜɹ ɡɹˈændˌɔTəɹ ."
+   "ps": "wˈʌn mˈɔɹnɪŋ , mˈɪz lˈin tˈAks bɹˈɛkfəst tə lˈusiz ɹˈum , bˌʌt ʃi kˈænt fˈInd hɜɹ ɡɹˈændˌɔTəɹ ."
   },
   {
    "kind": "s",

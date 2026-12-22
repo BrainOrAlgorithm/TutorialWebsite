@@ -262,6 +262,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "fake",
   "text": "fake.",
   "asr": "Next word, fake.",
@@ -550,6 +559,15 @@
  },
  {
   "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
   "key": "hear-about",
   "text": "hear about.",
   "asr": "Next word. Hear about.",
@@ -628,6 +646,15 @@
   "wer": 0.0,
   "dur": 0.98,
   "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "so",
+  "text": "so.",
+  "asr": "Next word. So auxiliary verb subject.",
+  "wer": 3.0,
+  "dur": 1.91,
+  "bytes": 9240
  },
  {
   "kind": "w",
@@ -970,6 +997,15 @@
   "wer": 0.0,
   "dur": 0.74,
   "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.5,
+  "dur": 1.01,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -2424,10 +2460,10 @@
   "kind": "s",
   "key": "39a4936d",
   "text": "This time, Judy Hopps and Nick Wilde have a new challenge.",
-  "asr": "This time, Judy Hopps and Nick Wilder have a new challenge.",
-  "wer": 0.091,
-  "dur": 3.25,
-  "bytes": 14712
+  "asr": "This time, Judy Hopps and Nick Wilde have a new challenge.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 14568
  },
  {
   "kind": "s",

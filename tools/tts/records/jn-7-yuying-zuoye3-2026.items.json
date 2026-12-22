@@ -3,7 +3,8 @@
  "unknown": [
   "Betty=bˈɛTi",
   "Eric=ˈɛɹɪk",
-  "adj=əʤ"
+  "Linda=lˈɪndə",
+  "Yukio=jˈukɪˌO"
  ],
  "items": [
   {
@@ -533,8 +534,8 @@
    "w": "What a + adj. + n.!",
    "pos": "phr.",
    "key": "what-a-adj-n",
-   "text": "What a + adj. + n.!",
-   "ps": "wˌʌt ɐ plˈʌs əʤ .  ˈɛn !",
+   "text": "What a, adjective, noun!",
+   "ps": "wˌʌt ɐ , ˈæʤəktɪv , nˈWn !",
    "file": "audio/w/what-a-adj-n.mp3"
   },
   {
@@ -3163,7 +3164,7 @@
    "key": "9df6bb75",
    "text": "Linda: Hello! I'm Linda.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/9df6bb75.mp3",
-   "ps": "lˌindˈɑ : həlˈO ! ˌIm lˌindˈɑ ."
+   "ps": "lˈɪndə : həlˈO ! ˌIm lˈɪndə ."
   },
   {
    "kind": "s",
@@ -3206,9 +3207,9 @@
    "sec": "sec-read-a",
    "en": "My QQ number is 537802678.",
    "key": "51440058",
-   "text": "My QQ number is 537802678.",
+   "text": "My QQ number is five three seven eight zero two six seven eight.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/51440058.mp3",
-   "ps": "mˌI kjˌukjˈu nˈʌmbəɹ ɪz fˈIv hˈʌndɹəd θˈɜɹTi sˈɛvən mˈɪljᵊn ˈAt hˈʌndɹəd tˈu θˈWzᵊnd sˈɪks hˈʌndɹəd sˈɛvənti ˈAt ."
+   "ps": "mˌI kjˌukjˈu nˈʌmbəɹ ɪz fˈIv θɹˈi sˈɛvən ˈAt zˈɪɹO tˈu sˈɪks sˈɛvən ˈAt ."
   },
   {
    "kind": "s",
@@ -3242,9 +3243,9 @@
    "sec": "sec-read-a",
    "en": "My telephone number is 374-1065.",
    "key": "6a95edc1",
-   "text": "My telephone number is 374-1065.",
+   "text": "My telephone number is three seven four, one zero six five.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/6a95edc1.mp3",
-   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz θɹˈi hˈʌndɹəd sˈɛvənti fˈɔɹtˌɛn sˌɪksti fˌIv ."
+   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz θɹˈi sˈɛvən fˈɔɹ , wˈʌn zˈɪɹO sˈɪks fˈIv ."
   },
   {
    "kind": "s",
@@ -3296,18 +3297,18 @@
    "sec": "sec-read-a",
    "en": "My QQ number is 653348721.",
    "key": "b6e7f1ed",
-   "text": "My QQ number is 653348721.",
+   "text": "My QQ number is six five three three four eight seven two one.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/b6e7f1ed.mp3",
-   "ps": "mˌI kjˌukjˈu nˈʌmbəɹ ɪz sˈɪks hˈʌndɹəd fˈɪfti θɹˈi mˈɪljᵊn θɹˈi hˈʌndɹəd fˈɔɹTi ˈAt θˈWzᵊnd sˈɛvən hˈʌndɹəd twˈɛnti wˈʌn ."
+   "ps": "mˌI kjˌukjˈu nˈʌmbəɹ ɪz sˈɪks fˈIv θɹˈi θɹˈi fˈɔɹ ˈAt sˈɛvən tˈu wˈʌn ."
   },
   {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "My telephone number is 612-9314.",
    "key": "f7732531",
-   "text": "My telephone number is 612-9314.",
+   "text": "My telephone number is six one two, nine three one four.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/f7732531.mp3",
-   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz sˌɪks hˌʌndɹəd twˌɛlvnˈIndi θɹˈi fˌɔɹtˈin ."
+   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz sˈɪks wˈʌn tˈu , nˈIn θɹˈi wˈʌn fˈɔɹ ."
   },
   {
    "kind": "s",
@@ -3316,7 +3317,7 @@
    "key": "009eb42b",
    "text": "Yukio: Good morning! My name is Yukio, an 8-year-old boy.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/009eb42b.mp3",
-   "ps": "jˌukˌiˈɔ : ɡˈʊd mˈɔɹnɪŋ ! mˌI nˈAm ɪz jˌukˌiˈɔ , ɐn ˈAt jˈɪɹ ˈOld bˈY ."
+   "ps": "jˈukɪˌO : ɡˈʊd mˈɔɹnɪŋ ! mˌI nˈAm ɪz jˈukɪˌO , ɐn ˈAt jˈɪɹ ˈOld bˈY ."
   },
   {
    "kind": "s",
@@ -3341,9 +3342,9 @@
    "sec": "sec-read-a",
    "en": "My telephone number is 580-7231.",
    "key": "13335783",
-   "text": "My telephone number is 580-7231.",
+   "text": "My telephone number is five eight zero, seven two three one.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/13335783.mp3",
-   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz fˌIv hˌʌndɹəd ˌATisˈɛvənti tˈu θˈɜɹTi wˈʌn ."
+   "ps": "mˌI tˈɛləfˌOn nˈʌmbəɹ ɪz fˈIv ˈAt zˈɪɹO , sˈɛvən tˈu θɹˈi wˈʌn ."
   },
   {
    "kind": "s",
@@ -4034,9 +4035,9 @@
    "sec": "sec-title-match",
    "en": "His phone number is 456-9087.",
    "key": "d7375a44",
-   "text": "His phone number is 456-9087.",
+   "text": "His phone number is four five six, nine zero eight seven.",
    "file": "audio/s/jn-7-yuying-zuoye3-2026/d7375a44.mp3",
-   "ps": "hˌɪz fˈOn nˈʌmbəɹ ɪz fˈɔɹ hˈʌndɹəd fˈɪfti sˈɪksnˌIndi ˌATi sˌɛvən ."
+   "ps": "hˌɪz fˈOn nˈʌmbəɹ ɪz fˈɔɹ fˈIv sˈɪks , nˈIn zˈɪɹO ˈAt sˈɛvən ."
   },
   {
    "kind": "s",

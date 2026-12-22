@@ -109,6 +109,15 @@
  },
  {
   "kind": "w",
+  "key": "sports-day",
+  "text": "Sports Day.",
+  "asr": "Next word, sports day.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
   "key": "as-a-saying-goes",
   "text": "as a saying goes.",
   "asr": "Next word, as a saying goes.",
@@ -262,6 +271,15 @@
  },
  {
   "kind": "w",
+  "key": "how-about",
+  "text": "How about?",
+  "asr": "Next word. How about?",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
   "key": "candy",
   "text": "candy.",
   "asr": "Next word, candy.",
@@ -407,11 +425,11 @@
  {
   "kind": "w",
   "key": "make-sth",
-  "text": "make something +.",
-  "asr": "Next word, make something plus.",
-  "wer": 0.5,
-  "dur": 1.11,
-  "bytes": 5904
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4176
  },
  {
   "kind": "s",
@@ -425,7 +443,7 @@
  {
   "kind": "s",
   "key": "d7cc221e",
-  "text": "*Open: seven thirty a.m. to eight a.m.",
+  "text": "Open: seven thirty a.m. to eight a.m.",
   "asr": "Open 730 a.m. to 8 a.m.",
   "wer": 0.143,
   "dur": 2.57,
@@ -434,7 +452,7 @@
  {
   "kind": "s",
   "key": "0aaa3456",
-  "text": "*Cost: $3.50 a time.",
+  "text": "Cost: $3.50 a time.",
   "asr": "cost $3.50 a time.",
   "wer": 0.0,
   "dur": 2.61,
@@ -479,7 +497,7 @@
  {
   "kind": "s",
   "key": "bdc75da1",
-  "text": "*Open: three p.m. to five thirty p.m.",
+  "text": "Open: three p.m. to five thirty p.m.",
   "asr": "Open 3 p.m. to 5.30 p.m.",
   "wer": 0.0,
   "dur": 2.59,
@@ -488,7 +506,7 @@
  {
   "kind": "s",
   "key": "33b781aa",
-  "text": "*Cost: $7.50 a time.",
+  "text": "Cost: $7.50 a time.",
   "asr": "cost $7.50 a time.",
   "wer": 0.0,
   "dur": 2.86,
@@ -524,11 +542,11 @@
  {
   "kind": "s",
   "key": "81286545",
-  "text": "For more information, call school office at 023-9266-1192.",
-  "asr": "For more information, call school office at 2390-266-1192.",
-  "wer": 0.19,
-  "dur": 5.78,
-  "bytes": 27816
+  "text": "For more information, call school office at zero two three, nine two six six, one one nine two.",
+  "asr": "For more information, call school office at 023-9266-1192.",
+  "wer": 0.444,
+  "dur": 6.09,
+  "bytes": 27744
  },
  {
   "kind": "s",
@@ -1415,11 +1433,11 @@
  {
   "kind": "s",
   "key": "a8035497",
-  "text": "[At the shop].",
+  "text": "At the shop.",
   "asr": "at the shop.",
   "wer": 0.0,
-  "dur": 0.96,
-  "bytes": 4392
+  "dur": 0.94,
+  "bytes": 4248
  },
  {
   "kind": "s",

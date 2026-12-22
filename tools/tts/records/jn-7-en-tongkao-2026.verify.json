@@ -28,6 +28,15 @@
  },
  {
   "kind": "w",
+  "key": "learn-from",
+  "text": "learn something from something.",
+  "asr": "Next word, learn something from something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
   "key": "works",
   "text": "works.",
   "asr": "Next word, works.",
@@ -268,6 +277,15 @@
   "wer": 0.0,
   "dur": 0.81,
   "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
  },
  {
   "kind": "w",
@@ -524,11 +542,11 @@
  {
   "kind": "s",
   "key": "bd654445",
-  "text": "Email Mr Wang at wang@happymail or call him at 0416-3139955 for more information.",
-  "asr": "email Mr. Wong at Wang at Hapamale, or call him at for 1631-39955 for more information.",
-  "wer": 1.0,
-  "dur": 7.58,
-  "bytes": 35400
+  "text": "Email Mr Wang at wang at happymail or call him at zero four one six, three one three nine nine five five for more information.",
+  "asr": "Email Mr. Wong at Wong at Happamail or call him at 0416-313-9955 for more information.",
+  "wer": 0.48,
+  "dur": 8.67,
+  "bytes": 40008
  },
  {
   "kind": "s",
@@ -633,10 +651,10 @@
   "kind": "s",
   "key": "98bfcf48",
   "text": "Kevin.I like to have friends who are smarter than me.",
-  "asr": "Caillouin, I like to have friends who are smarter than me.",
-  "wer": 0.091,
-  "dur": 2.95,
-  "bytes": 14088
+  "asr": "Kevin, I like to have friends who are smarter than me.",
+  "wer": 0.0,
+  "dur": 2.82,
+  "bytes": 13632
  },
  {
   "kind": "s",
@@ -1326,19 +1344,19 @@
   "kind": "s",
   "key": "0b1d133c",
   "text": "Tom: Hello, Ms Jones. I want to join the volunteer group.",
-  "asr": "Tom, hello, M.S. Jones. I want to join the volunteer group.",
-  "wer": 0.182,
-  "dur": 3.85,
-  "bytes": 17592
+  "asr": "Tom, hello, Ms. Jones. I want to join the volunteer group.",
+  "wer": 0.091,
+  "dur": 3.67,
+  "bytes": 16968
  },
  {
   "kind": "s",
   "key": "c19be53a",
   "text": "Ms Jones: Good! May I ask you some questions?",
-  "asr": "Ms. Jones, good. May I ask you some questions?",
+  "asr": "Ms. Jones, good, may I ask you some questions?",
   "wer": 0.111,
-  "dur": 3.08,
-  "bytes": 14304
+  "dur": 2.95,
+  "bytes": 13896
  },
  {
   "kind": "s",
@@ -1355,8 +1373,8 @@
   "text": "Ms Jones: What languages can you speak?",
   "asr": "Ms. Jones, what languages can you speak?",
   "wer": 0.143,
-  "dur": 2.52,
-  "bytes": 12456
+  "dur": 2.49,
+  "bytes": 12240
  },
  {
   "kind": "s",
@@ -1371,10 +1389,10 @@
   "kind": "s",
   "key": "e30f1b97",
   "text": "Ms Jones: OK. Do you have any hobbies?",
-  "asr": "M.S. Jones, okay, do you have any hobbies?",
-  "wer": 0.375,
-  "dur": 2.81,
-  "bytes": 12648
+  "asr": "Ms. Jones, okay, do you have any hobbies?",
+  "wer": 0.25,
+  "dur": 2.72,
+  "bytes": 12192
  },
  {
   "kind": "s",
@@ -1391,8 +1409,8 @@
   "text": "Ms Jones: What other things can you do?",
   "asr": "Ms. Jones, what other things can you do?",
   "wer": 0.125,
-  "dur": 2.44,
-  "bytes": 11760
+  "dur": 2.4,
+  "bytes": 11496
  },
  {
   "kind": "s",
@@ -1407,10 +1425,10 @@
   "kind": "s",
   "key": "4cc8bb7c",
   "text": "Ms Jones: Can you cook?",
-  "asr": "M.S. Jones, can you cook?",
-  "wer": 0.4,
-  "dur": 1.7,
-  "bytes": 7872
+  "asr": "Ms. Jones, can you cook?",
+  "wer": 0.2,
+  "dur": 1.6,
+  "bytes": 7416
  },
  {
   "kind": "s",
@@ -1427,8 +1445,8 @@
   "text": "Ms Jones: Another question... Why do you want to be a volunteer?",
   "asr": "Ms. Jones, another question, why do you want to be a volunteer?",
   "wer": 0.083,
-  "dur": 3.87,
-  "bytes": 18024
+  "dur": 3.75,
+  "bytes": 17352
  },
  {
   "kind": "s",
@@ -1445,8 +1463,8 @@
   "text": "Ms Jones: That's great. Everyone in the group will like you. You can be the group member.",
   "asr": "Ms. Jones, that's great. Everyone in the group will like you. You can be the group member.",
   "wer": 0.059,
-  "dur": 5.14,
-  "bytes": 23544
+  "dur": 4.99,
+  "bytes": 22392
  },
  {
   "kind": "s",

@@ -118,6 +118,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share with.",
+  "asr": "Next word, share with.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
   "key": "february",
   "text": "February.",
   "asr": "Next word, February.",
@@ -205,6 +214,15 @@
   "wer": 0.0,
   "dur": 0.91,
   "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "turn-to",
+  "text": "turn to.",
+  "asr": "Next word. Turn to.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3552
  },
  {
   "kind": "w",
@@ -1045,6 +1063,15 @@
  },
  {
   "kind": "w",
+  "key": "one-of-the",
+  "text": "one of the, superlative, plural noun.",
+  "asr": "Next word, one of the superlative plural noun.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9960
+ },
+ {
+  "kind": "w",
   "key": "official",
   "text": "official.",
   "asr": "Next word, official.",
@@ -1153,12 +1180,30 @@
  },
  {
   "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "finish",
   "text": "finish.",
   "asr": "Next word. Finish.",
   "wer": 0.0,
   "dur": 0.71,
   "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
  },
  {
   "kind": "w",
@@ -1249,6 +1294,15 @@
   "wer": 0.0,
   "dur": 0.73,
   "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "too-to",
+  "text": "too something to something.",
+  "asr": "Next word, to something to something.",
+  "wer": 0.25,
+  "dur": 1.23,
+  "bytes": 6864
  },
  {
   "kind": "w",
@@ -1510,6 +1564,15 @@
   "wer": 0.0,
   "dur": 0.69,
   "bytes": 3312
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
  },
  {
   "kind": "w",
@@ -2036,11 +2099,11 @@
  {
   "kind": "s",
   "key": "7109403d",
-  "text": "Time: two p.m. to four thirty p.m., Sunday, February 1st.",
-  "asr": "Time, 2 p.m. to 4.30 p.m., Sunday, February 1st.",
+  "text": "Time: two p.m. to four thirty p.m. Sunday, February 1st.",
+  "asr": "Time 2 p.m. to 4 30 p.m. Sunday February 1st",
   "wer": 0.0,
-  "dur": 4.38,
-  "bytes": 19920
+  "dur": 4.28,
+  "bytes": 19608
  },
  {
   "kind": "s",
@@ -2063,7 +2126,7 @@
  {
   "kind": "s",
   "key": "f38d0e09",
-  "text": "♡ All materials (wax, honey, vegetable oil) and tools will be provided.",
+  "text": "All materials (wax, honey, vegetable oil) and tools will be provided.",
   "asr": "All materials, wax, honey, vegetable oil, and tools will be provided.",
   "wer": 0.0,
   "dur": 4.38,
@@ -2072,7 +2135,7 @@
  {
   "kind": "s",
   "key": "de2d24e5",
-  "text": "♡ There are only 30 spots available.",
+  "text": "There are only 30 spots available.",
   "asr": "there are only 30 spots available.",
   "wer": 0.0,
   "dur": 2.05,
@@ -2081,11 +2144,11 @@
  {
   "kind": "s",
   "key": "27d5e43b",
-  "text": "♡ To book your spot, please call Anna at 678-912 by six p.m. on Saturday.",
-  "asr": "To book your spot, please call Anna at 678-912 by 6 p.m. on Saturday.",
-  "wer": 0.0,
-  "dur": 6.26,
-  "bytes": 28752
+  "text": "To book your spot, please call Anna at six seven eight, nine one two by six p.m. on Saturday.",
+  "asr": "To book your spot, please call Honor at 678-912 by 6 p.m. on Saturday.",
+  "wer": 0.263,
+  "dur": 5.9,
+  "bytes": 26952
  },
  {
   "kind": "s",
@@ -3405,10 +3468,10 @@
   "kind": "s",
   "key": "588f52e9",
   "text": "An expert named Mihaly Csikszentmihalyi described this feeling as \"flow\".",
-  "asr": "An expert named Mihaly C. Sixcent Mihaly described this feeling as flow.",
-  "wer": 0.3,
-  "dur": 4.7,
-  "bytes": 22200
+  "asr": "An expert named Mihaly Csikszentmihalyi described this feeling as flow.",
+  "wer": 0.0,
+  "dur": 4.11,
+  "bytes": 19536
  },
  {
   "kind": "s",
@@ -3441,10 +3504,10 @@
   "kind": "s",
   "key": "820fdef7",
   "text": "Csikszentmihalyi believed that flow is the key to happiness.",
-  "asr": "C6 Sint Mihili believed that flow is the key to happiness.",
+  "asr": "Chik sent Mihai, believed that flow is the key to happiness.",
   "wer": 0.333,
-  "dur": 3.88,
-  "bytes": 18504
+  "dur": 3.47,
+  "bytes": 16488
  },
  {
   "kind": "s",

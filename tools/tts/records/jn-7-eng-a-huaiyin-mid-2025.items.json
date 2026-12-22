@@ -1,10 +1,6 @@
 {
  "id": "jn-7-eng-a-huaiyin-mid-2025",
- "unknown": [
-  "Fei’s=fˈAz",
-  "Sanmao’s=sˈænmWz",
-  "adj=əʤ"
- ],
+ "unknown": [],
  "items": [
   {
    "kind": "w",
@@ -785,8 +781,8 @@
    "w": "What a + adj. + n. …!",
    "pos": "phr.",
    "key": "what-a-adj-n",
-   "text": "What a + adj. + n. ...!",
-   "ps": "wˌʌt ɐ plˈʌs əʤ .  ˈɛn . . . !",
+   "text": "What a, adjective, noun!",
+   "ps": "wˌʌt ɐ , ˈæʤəktɪv , nˈWn !",
    "file": "audio/w/what-a-adj-n.mp3"
   },
   {
@@ -3514,7 +3510,7 @@
    "key": "cb08921e",
    "text": "Teng Fei knows a lot about Sanmao’s stories, because his father gives him the books to celebrate his 12th birthday.",
    "file": "audio/s/jn-7-eng-a-huaiyin-mid-2025/cb08921e.mp3",
-   "ps": "tˈəŋ fˈA nˈOz ɐ lˈɑt əbˈWt sˈænmWz stˈɔɹiz , bəkˈʌz hɪz fˈɑðəɹ ɡˈɪvz hˌɪm ðə bˈʊks tə sˈɛləbɹˌAt hɪz twˈɛlfθ bˈɜɹθdˌA ."
+   "ps": "tˈəŋ fˈA nˈOz ɐ lˈɑt əbˈWt sˌɑnmˈWz stˈɔɹiz , bəkˈʌz hɪz fˈɑðəɹ ɡˈɪvz hˌɪm ðə bˈʊks tə sˈɛləbɹˌAt hɪz twˈɛlfθ bˈɜɹθdˌA ."
   },
   {
    "kind": "s",

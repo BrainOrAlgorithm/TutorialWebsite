@@ -244,6 +244,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
   "key": "be-surprised-that",
   "text": "be surprised that.",
   "asr": "Next word, be surprised that.",
@@ -694,6 +703,15 @@
  },
  {
   "kind": "w",
+  "key": "take-it-easy",
+  "text": "take it easy.",
+  "asr": "Next word. Take it easy.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4536
+ },
+ {
+  "kind": "w",
   "key": "most-of-all",
   "text": "most of all.",
   "asr": "Next word. Most of all.",
@@ -786,10 +804,10 @@
   "kind": "w",
   "key": "with",
   "text": "with.",
-  "asr": "Next word, with",
-  "wer": 0.0,
-  "dur": 0.48,
-  "bytes": 2328
+  "asr": "Next word, with noun prepositional phrase.",
+  "wer": 3.0,
+  "dur": 1.96,
+  "bytes": 9792
  },
  {
   "kind": "w",
@@ -1154,11 +1172,11 @@
  {
   "kind": "s",
   "key": "9f66265b",
-  "text": "#33 Main Road, Texas . 781-935-0148 . wileylibrary@loc.edu.",
-  "asr": "33 Main Road, Texas, 781-930-5148, Wylie Library at Lock, Edo.",
-  "wer": 0.3,
-  "dur": 7.67,
-  "bytes": 35352
+  "text": "number 33 Main Road, Texas . seven eight one, nine three five, zero one four eight . wileylibrary at loc dot EDU.",
+  "asr": "33 Main Road, Texas, 781-935-0148, Wylie Library at lock.edu.",
+  "wer": 0.571,
+  "dur": 8.55,
+  "bytes": 39264
  },
  {
   "kind": "s",
@@ -1721,29 +1739,29 @@
  {
   "kind": "s",
   "key": "d80b0043",
-  "text": "They took Alvin, a small submersible, and Jason Jr., a tiny robot fixed to Alvin.",
-  "asr": "They took oluene, a small submersible, and Jason JR, a tiny robot fixed to oluene.",
-  "wer": 0.133,
-  "dur": 6.19,
-  "bytes": 27600
+  "text": "They took Alvin, a small submersible, and Jason Junior, a tiny robot fixed to Alvin.",
+  "asr": "They took Alvin, a small submersible, and Jason Jr., a tiny robot fixed to Alvin.",
+  "wer": 0.067,
+  "dur": 5.67,
+  "bytes": 26328
  },
  {
   "kind": "s",
   "key": "f76f2827",
   "text": "The robot could explore narrow, risky spaces that Alvin could not get into safely.",
-  "asr": "The robot could explore narrow, risky spaces that all Ewing could not get into safely.",
-  "wer": 0.143,
-  "dur": 5.2,
-  "bytes": 24864
+  "asr": "The robot could explore narrow, risky spaces that Alvin could not get into safely.",
+  "wer": 0.0,
+  "dur": 5.0,
+  "bytes": 24216
  },
  {
   "kind": "s",
   "key": "c7d7b19a",
-  "text": "Their first two dives failed: Alvin had battery trouble on the first trip, and Jason Jr. nearly got lost on the second.",
-  "asr": "Their first two diveys failed. Allewing had battery trouble on the first trip and Jason JR nearly got lost on the second.",
+  "text": "Their first two dives failed: Alvin had battery trouble on the first trip, and Jason Junior nearly got lost on the second.",
+  "asr": "Their first two divies failed. Alvin had battery trouble on the first trip, and Jason Jr. nearly got lost on the second.",
   "wer": 0.091,
-  "dur": 7.98,
-  "bytes": 36384
+  "dur": 7.53,
+  "bytes": 34536
  },
  {
   "kind": "s",

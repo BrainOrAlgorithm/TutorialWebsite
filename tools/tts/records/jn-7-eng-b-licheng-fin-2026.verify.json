@@ -82,6 +82,15 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "august",
   "text": "August.",
   "asr": "Next word, August.",
@@ -415,6 +424,15 @@
  },
  {
   "kind": "w",
+  "key": "see-you-soon",
+  "text": "See you soon!",
+  "asr": "Next word. See you soon.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
   "key": "by-the-lake",
   "text": "by the lake.",
   "asr": "Next word, by the lake.",
@@ -650,11 +668,11 @@
  {
   "kind": "s",
   "key": "25bbf992",
-  "text": "Time: eight thirty a.m., five thirty p.m.",
+  "text": "Time: eight thirty a.m. five thirty p.m.",
   "asr": "Time 8 30 a.m. 5 30 p.m.",
   "wer": 0.0,
-  "dur": 2.99,
-  "bytes": 13296
+  "dur": 2.82,
+  "bytes": 12600
  },
  {
   "kind": "s",
@@ -731,16 +749,16 @@
  {
   "kind": "s",
   "key": "72d1e68f",
-  "text": "Ways to sign up: 638-225; come to the centre.",
-  "asr": "Ways to sign up, 630-8225, come to the center.",
-  "wer": 0.125,
-  "dur": 4.62,
-  "bytes": 21216
+  "text": "Ways to sign up: 638 to 225; come to the centre.",
+  "asr": "Ways to sign up, 638 to 225, come to the center.",
+  "wer": 0.059,
+  "dur": 5.3,
+  "bytes": 23640
  },
  {
   "kind": "s",
   "key": "f54f6766",
-  "text": "*One class lasts one hour.",
+  "text": "One class lasts one hour.",
   "asr": "One class lasts one hour.",
   "wer": 0.0,
   "dur": 1.71,
@@ -749,7 +767,7 @@
  {
   "kind": "s",
   "key": "0d096d8c",
-  "text": "*Sign up before 28 June.",
+  "text": "Sign up before 28 June.",
   "asr": "Sign up before 28 June.",
   "wer": 0.0,
   "dur": 1.87,
@@ -758,7 +776,7 @@
  {
   "kind": "s",
   "key": "81d27a71",
-  "text": "*Members can get a sports water bottle.",
+  "text": "Members can get a sports water bottle.",
   "asr": "Members can get a sports water bottle.",
   "wer": 0.0,
   "dur": 2.18,

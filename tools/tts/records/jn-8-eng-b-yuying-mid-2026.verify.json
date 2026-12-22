@@ -109,6 +109,15 @@
  },
  {
   "kind": "w",
+  "key": "how-about",
+  "text": "how about.",
+  "asr": "Next word. How about?",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
   "key": "sport",
   "text": "sport.",
   "asr": "Next word, sport.",
@@ -595,6 +604,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.5,
+  "dur": 1.01,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
   "key": "be-determined-to-do",
   "text": "be determined to do.",
   "asr": "Next word, be determined to do.",
@@ -721,6 +739,15 @@
  },
  {
   "kind": "w",
+  "key": "mount-qomolangma",
+  "text": "Mount Qomolangma.",
+  "asr": "Next word, Mount Chomolangma.",
+  "wer": 0.5,
+  "dur": 1.11,
+  "bytes": 5376
+ },
+ {
+  "kind": "w",
   "key": "do-calligraphy",
   "text": "do calligraphy.",
   "asr": "Next word, do calligraphy.",
@@ -772,6 +799,24 @@
   "wer": 0.0,
   "dur": 1.1,
   "bytes": 5640
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
+  "key": "one-of-the-most-adj-n",
+  "text": "one of the most, adjective, noun.",
+  "asr": "Next word, one of the most adjective noun.",
+  "wer": 0.0,
+  "dur": 1.88,
+  "bytes": 9528
  },
  {
   "kind": "s",
@@ -1047,10 +1092,10 @@
   "kind": "s",
   "key": "e90a8074",
   "text": "Alejo, Argentina.",
-  "asr": "Allajaw, Argentina.",
-  "wer": 0.5,
-  "dur": 1.45,
-  "bytes": 7248
+  "asr": "Alejo, Argentina.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 6960
  },
  {
   "kind": "s",
@@ -1110,10 +1155,10 @@
   "kind": "s",
   "key": "b5e4f932",
   "text": "Thiago, Brazil.",
-  "asr": "Thiago, Brazil.",
-  "wer": 0.0,
-  "dur": 1.23,
-  "bytes": 6360
+  "asr": "Tiago, Brazil.",
+  "wer": 0.5,
+  "dur": 1.21,
+  "bytes": 5808
  },
  {
   "kind": "s",

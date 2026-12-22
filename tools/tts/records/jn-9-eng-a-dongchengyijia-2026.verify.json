@@ -111,19 +111,19 @@
   "kind": "w",
   "key": "guzheng",
   "text": "guzheng.",
-  "asr": "Next word, gazhang.",
+  "asr": "Next word, Gujang.",
   "wer": 1.0,
-  "dur": 0.75,
-  "bytes": 3552
+  "dur": 0.73,
+  "bytes": 3336
  },
  {
   "kind": "w",
   "key": "suona",
   "text": "suona.",
-  "asr": "Next word, Siuona.",
+  "asr": "Next word, Swana.",
   "wer": 1.0,
-  "dur": 0.72,
-  "bytes": 3720
+  "dur": 0.69,
+  "bytes": 3432
  },
  {
   "kind": "w",
@@ -538,6 +538,15 @@
   "wer": 0.0,
   "dur": 0.59,
   "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
  },
  {
   "kind": "w",
@@ -1441,6 +1450,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-to",
+  "text": "turn to.",
+  "asr": "Next word. Turn to.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
   "key": "love-for",
   "text": "love for.",
   "asr": "Next word, love for.",
@@ -1811,11 +1829,11 @@
  {
   "kind": "w",
   "key": "find-n-adj",
-  "text": "find + n.",
-  "asr": "Next word, find plus n.",
-  "wer": 0.5,
-  "dur": 1.08,
-  "bytes": 5376
+  "text": "find, noun.",
+  "asr": "Next word, find noun.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5016
  },
  {
   "kind": "w",
@@ -1900,6 +1918,24 @@
  },
  {
   "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "find-hard",
   "text": "find something hard.",
   "asr": "Next word, find something hard.",
@@ -1922,8 +1958,8 @@
   "text": "why not do?",
   "asr": "Next word. Why not do?",
   "wer": 0.0,
-  "dur": 0.82,
-  "bytes": 4200
+  "dur": 0.76,
+  "bytes": 3648
  },
  {
   "kind": "w",
@@ -1982,11 +2018,11 @@
  {
   "kind": "s",
   "key": "200d6cf7",
-  "text": "Teacher: Mrs. Li . Tel: 120-2436885.",
-  "asr": "Teacher Mrs. Lee Tell, 122-436-885",
-  "wer": 1.375,
-  "dur": 4.95,
-  "bytes": 22896
+  "text": "Teacher: Mrs. Li . Telephone: one two zero, two four three six eight eight five.",
+  "asr": "Teacher Mrs. Lee, telephone, 120-243-6885",
+  "wer": 0.571,
+  "dur": 5.01,
+  "bytes": 23544
  },
  {
   "kind": "s",
@@ -2001,10 +2037,10 @@
   "kind": "s",
   "key": "49fefbd7",
   "text": "Play the erhu, guzheng and suona.",
-  "asr": "Play the Erhu, Gajang and Siwona.",
+  "asr": "Play the Erhu, Gujang and Swana.",
   "wer": 0.333,
-  "dur": 2.16,
-  "bytes": 10176
+  "dur": 2.17,
+  "bytes": 10392
  },
  {
   "kind": "s",
@@ -2027,11 +2063,11 @@
  {
   "kind": "s",
   "key": "9cbbd13c",
-  "text": "Teacher: Mr. He . Tel: 120-6238526.",
-  "asr": "Teacher, Mr. Ha, tell, 126-238-526",
-  "wer": 1.375,
-  "dur": 4.85,
-  "bytes": 22584
+  "text": "Teacher: Mr. He . Telephone: one two zero, six two three eight five two six.",
+  "asr": "Teacher Mr. Ha, telephone, 120-623-8526.",
+  "wer": 0.571,
+  "dur": 5.09,
+  "bytes": 23496
  },
  {
   "kind": "s",
@@ -2046,10 +2082,10 @@
   "kind": "s",
   "key": "fa88172d",
   "text": "Make zongzi, mooncakes and jiaozi.",
-  "asr": "Make Songzi, Moon Kicks, and Jai Ozi.",
-  "wer": 1.0,
-  "dur": 2.36,
-  "bytes": 11568
+  "asr": "Make dzongzi, mooncakes, and jiaozi.",
+  "wer": 0.2,
+  "dur": 2.31,
+  "bytes": 11184
  },
  {
   "kind": "s",
@@ -2072,11 +2108,11 @@
  {
   "kind": "s",
   "key": "0dfb64ac",
-  "text": "Teacher: Mrs. Wang . Tel: 120-3541268.",
-  "asr": "Teacher Mrs. Wong Tell, 123-554-1268",
-  "wer": 1.625,
-  "dur": 4.94,
-  "bytes": 22464
+  "text": "Teacher: Mrs. Wang . Telephone: one two zero, three five four one two six eight.",
+  "asr": "Teacher Mrs. Wong, telephone, 120-354-1268",
+  "wer": 0.571,
+  "dur": 5.29,
+  "bytes": 23376
  },
  {
   "kind": "s",
@@ -2117,11 +2153,11 @@
  {
   "kind": "s",
   "key": "ea374ce0",
-  "text": "Teacher: Miss Yang . Tel: 120-1643856.",
-  "asr": "Teacher Miss Yong Tell, 121-643-856",
-  "wer": 1.375,
-  "dur": 4.87,
-  "bytes": 22272
+  "text": "Teacher: Miss Yang . Telephone: one two zero, one six four three eight five six.",
+  "asr": "Teacher Miss Yang, telephone, 120-164-3856.",
+  "wer": 0.5,
+  "dur": 5.14,
+  "bytes": 23616
  },
  {
   "kind": "s",
@@ -2712,10 +2748,10 @@
   "kind": "s",
   "key": "19120278",
   "text": "So they didn't really develop the habit of being in the water,\" cat expert Kristy Vitale told Popular Science.",
-  "asr": "so they didn't really develop the habit of being in the water. Cat expert Christi Weidl told Popular Science.",
-  "wer": 0.105,
-  "dur": 6.63,
-  "bytes": 30312
+  "asr": "so they didn't really develop the habit of being in the water. Cat expert Kristi Vitale told Popular Science.",
+  "wer": 0.053,
+  "dur": 6.7,
+  "bytes": 31152
  },
  {
   "kind": "s",
@@ -3018,19 +3054,19 @@
   "kind": "s",
   "key": "f5bbdab6",
   "text": "This time Lin's parents would let him decide.",
-  "asr": "This time, Lynn's parents would let him decide.",
+  "asr": "This time, Lean's parents would let him decide.",
   "wer": 0.125,
-  "dur": 2.62,
-  "bytes": 12936
+  "dur": 2.52,
+  "bytes": 12120
  },
  {
   "kind": "s",
   "key": "755fcdcc",
   "text": "Lin's eyes moved down the noticeboard and stopped at \"Photography\".",
-  "asr": "Lynn's eyes moved down the notice board and stopped at photography.",
+  "asr": "Lean's eyes moved down the notice board and stopped at photography.",
   "wer": 0.3,
-  "dur": 3.84,
-  "bytes": 18888
+  "dur": 3.9,
+  "bytes": 19200
  },
  {
   "kind": "s",
@@ -3045,10 +3081,10 @@
   "kind": "s",
   "key": "416c3c96",
   "text": "Although Lin's family weren't poor, they weren't rich either, and a camera cost a lot of money.",
-  "asr": "Although Lynn's family weren't poor, they weren't rich either, and a camera cost a lot of money.",
+  "asr": "Although Lean's family weren't poor, they weren't rich either, and a camera cost a lot of money.",
   "wer": 0.059,
-  "dur": 4.98,
-  "bytes": 22248
+  "dur": 5.02,
+  "bytes": 22776
  },
  {
   "kind": "s",

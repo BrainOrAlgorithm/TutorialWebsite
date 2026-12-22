@@ -2,15 +2,8 @@
  "id": "jn-7-eng-a-shizhong-mid-2025",
  "unknown": [
   "Betty=bˈɛTi",
-  "Simon=sˈImən",
-  "[Clue=[klˈu",
-  "☐A.=ˈA.",
-  "☐B.=bˈi.",
-  "☐C.=sˈi.",
-  "☐D.=dˈi.",
-  "☑A.=bˈælət bˈɑks wɪð ʧˈɛk ˈA.",
-  "☑B.=bˈælət bˈɑks wɪð ʧˈɛk bˈi.",
-  "☑C.=bˈælət bˈɑks wɪð ʧˈɛk sˈi."
+  "Mia=mˈiə",
+  "Simon=sˈImən"
  ],
  "items": [
   {
@@ -3132,9 +3125,9 @@
    "sec": "sec-1-g0",
    "en": "The four-way arrow (↔↕) shows the four directions.",
    "key": "3f38d28e",
-   "text": "The four-way arrow (↔↕) shows the four directions.",
+   "text": "The four-way arrow shows the four directions.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/3f38d28e.mp3",
-   "ps": "ðə fˌɔɹwˈA ˈɛɹO ( lˈɛftˌʌp ) ʃˈOz ðə fˈɔɹ dəɹˈɛkʃənz ."
+   "ps": "ðə fˌɔɹwˈA ˈɛɹO ʃˈOz ðə fˈɔɹ dəɹˈɛkʃənz ."
   },
   {
    "kind": "s",
@@ -3186,9 +3179,9 @@
    "sec": "sec-1-g1",
    "en": "☑A. The UK. ☐B. China. ☐C. Canada. ☐D. The US.",
    "key": "a47ea10f",
-   "text": "☑A. The UK. ☐B. China. ☐C. Canada. ☐D. The US.",
+   "text": "A. The UK. B. China. C. Canada. D. The US.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/a47ea10f.mp3",
-   "ps": "bˈælət bˈɑks wɪð ʧˈɛk ˈA. ðə jˌukˈA . bˈi. ʧˈInə . sˈi. kˈænədə . dˈi. ðə jˌuˈɛs ."
+   "ps": "ˈA ðə jˌukˈA . bˈi ʧˈInə . sˈi kˈænədə . dˈi ðə jˌuˈɛs ."
   },
   {
    "kind": "s",
@@ -3204,9 +3197,9 @@
    "sec": "sec-1-g1",
    "en": "☑A. Excellent. ☐B. Good. ☐C. OK. ☐D. Not bad.",
    "key": "753cb28d",
-   "text": "☑A. Excellent. ☐B. Good. ☐C. OK. ☐D. Not bad.",
+   "text": "A. Excellent. B. Good. C. OK. D. Not bad.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/753cb28d.mp3",
-   "ps": "bˈælət bˈɑks wɪð ʧˈɛk ˈA. ˈɛksᵊlənt . bˈi. ɡˈʊd . sˈi. ˌOkˈA . dˈi. nˌɑt bˈæd ."
+   "ps": "ˈA ˈɛksᵊlənt . bˈi ɡˈʊd . sˈi ˌOkˈA . dˈi nˌɑt bˈæd ."
   },
   {
    "kind": "s",
@@ -3222,9 +3215,9 @@
    "sec": "sec-1-g1",
    "en": "☐A. Red. ☐B. Yellow. ☑C. Blue. ☐D. Black.",
    "key": "6a22b30e",
-   "text": "☐A. Red. ☐B. Yellow. ☑C. Blue. ☐D. Black.",
+   "text": "A. Red. B. Yellow. C. Blue. D. Black.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/6a22b30e.mp3",
-   "ps": "ˈA. ɹˈɛd . bˈi. jˈɛlO . bˈælət bˈɑks wɪð ʧˈɛk sˈi. blˈu . dˈi. blˈæk ."
+   "ps": "ˈA ɹˈɛd . bˈi jˈɛlO . sˈi blˈu . dˈi blˈæk ."
   },
   {
    "kind": "s",
@@ -3240,9 +3233,9 @@
    "sec": "sec-1-g1",
    "en": "☐A. Play chess. ☑B. Play football. ☐C. Draw pictures. ☐D. Others: basketball, tennis, baseball, etc.",
    "key": "5c6ec82f",
-   "text": "☐A. Play chess. ☑B. Play football. ☐C. Draw pictures. ☐D. Others: basketball, tennis, baseball, etc.",
+   "text": "A. Play chess. B. Play football. C. Draw pictures. D. Others: basketball, tennis, baseball, etc.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/5c6ec82f.mp3",
-   "ps": "ˈA. plˈA ʧˈɛs . bˈælət bˈɑks wɪð ʧˈɛk bˈi. plˈA fˈʊtbˌɔl . sˈi. dɹˈɔ pˈɪkʧəɹz . dˈi. ˈʌðəɹz : bˈæskətbˌɔl , tˈɛnəs , bˈAsbˌɔl , ɛtsˈɛTəɹə"
+   "ps": "ˈA plˈA ʧˈɛs . bˈi plˈA fˈʊtbˌɔl . sˈi dɹˈɔ pˈɪkʧəɹz . dˈi ˈʌðəɹz : bˈæskətbˌɔl , tˈɛnəs , bˈAsbˌɔl , ɛtsˈɛTəɹə"
   },
   {
    "kind": "s",
@@ -3258,9 +3251,9 @@
    "sec": "sec-1-g1",
    "en": "☑A. Mum. ☐B. Dad. ☐C. I'm not sure. ☐D. Others: ________",
    "key": "ac63e90e",
-   "text": "☑A. Mum. ☐B. Dad. ☐C. I'm not sure. ☐D. Others:.",
+   "text": "A. Mum. B. Dad. C. I'm not sure. D. Others:.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/ac63e90e.mp3",
-   "ps": "bˈælət bˈɑks wɪð ʧˈɛk ˈA. mˈʌm . bˈi. dˈæd . sˈi. ˌIm nˌɑt ʃˈʊɹ . dˈi. ˈʌðəɹz : ."
+   "ps": "ˈA mˈʌm . bˈi dˈæd . sˈi ˌIm nˌɑt ʃˈʊɹ . dˈi ˈʌðəɹz : ."
   },
   {
    "kind": "s",
@@ -3366,9 +3359,9 @@
    "sec": "sec-1-g2",
    "en": "[Clue Card 1]",
    "key": "efe10053",
-   "text": "[Clue Card 1].",
+   "text": "Clue Card 1.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/efe10053.mp3",
-   "ps": "[klˈu kˈɑɹd wˈʌn ) ."
+   "ps": "klˈu kˈɑɹd wˈʌn ."
   },
   {
    "kind": "s",
@@ -3483,9 +3476,9 @@
    "sec": "sec-1-g2",
    "en": "[Clue Card 2]",
    "key": "efe7bc18",
-   "text": "[Clue Card 2].",
+   "text": "Clue Card 2.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/efe7bc18.mp3",
-   "ps": "[klˈu kˈɑɹd tˈu ) ."
+   "ps": "klˈu kˈɑɹd tˈu ."
   },
   {
    "kind": "s",
@@ -3512,7 +3505,7 @@
    "key": "1457e78f",
    "text": "Your sister, Mia.",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/1457e78f.mp3",
-   "ps": "jˌʊɹ sˈɪstəɹ , mjˈɑ ."
+   "ps": "jˌʊɹ sˈɪstəɹ , mˈiə ."
   },
   {
    "kind": "s",
@@ -3906,9 +3899,9 @@
    "sec": "sec-3",
    "en": "And it can make 20-30 liters of milk every day!",
    "key": "aa5f37ee",
-   "text": "And it can make 20-30 liters of milk every day!",
+   "text": "And it can make 20 to 30 liters of milk every day!",
    "file": "audio/s/jn-7-eng-a-shizhong-mid-2025/aa5f37ee.mp3",
-   "ps": "ˌænd ɪt kæn mˌAk twˈɛntiθˌɜɹTi lˈiTəɹz ʌv mˈɪlk ˈɛvəɹi dˈA !"
+   "ps": "ˌænd ɪt kæn mˌAk twˈɛnti tə θˈɜɹTi lˈiTəɹz ʌv mˈɪlk ˈɛvəɹi dˈA !"
   },
   {
    "kind": "s",

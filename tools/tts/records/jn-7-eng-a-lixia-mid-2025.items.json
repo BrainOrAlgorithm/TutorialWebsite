@@ -2,11 +2,12 @@
  "id": "jn-7-eng-a-lixia-mid-2025",
  "unknown": [
   "Atacama=ˌæTəkˈɑmə",
+  "Mia=mˈiə",
   "Vittra=vˈɪtɹə",
   "Waldorf=wˈɔldɔɹf",
+  "Zoe=zˈOi",
   "café=kæfˈA",
   "cafés=kæfˈAz",
-  "fu=fˈu",
   "mooncake=mˈuŋkAk",
   "mooncakes=mˈuŋkAks"
  ],
@@ -1636,8 +1637,8 @@
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -4363,9 +4364,9 @@
    "sec": "sec-1-g0",
    "en": "Please call 575-2819 if you come",
    "key": "35c40cf5",
-   "text": "Please call 575-2819 if you come.",
+   "text": "Please call five seven five, two eight one nine if you come.",
    "file": "audio/s/jn-7-eng-a-lixia-mid-2025/35c40cf5.mp3",
-   "ps": "plˈiz kˈɔl fˈIv hˈʌndɹəd sˈɛvənti fˈIvtwˌɛnti ˌAt nIntˌin ɪf ju kˈʌm ."
+   "ps": "plˈiz kˈɔl fˈIv sˈɛvən fˈIv , tˈu ˈAt wˈʌn nˈIn ɪf ju kˈʌm ."
   },
   {
    "kind": "s",
@@ -5202,7 +5203,7 @@
    "key": "65c7ba26",
    "text": "Sally: Of course. Her name is Zoe. We love playing ping-pong together. What about you?",
    "file": "audio/s/jn-7-eng-a-lixia-mid-2025/65c7ba26.mp3",
-   "ps": "sˈæli : ˌʌv kˈɔɹs . hˌɜɹ nˈAm ɪz dzˌɔˈʌ . wˌi lˈʌv plˈAɪŋ pˈɪŋpˌɔŋ təɡˈɛðəɹ . wˌʌt əbˈWt ju ?"
+   "ps": "sˈæli : ˌʌv kˈɔɹs . hˌɜɹ nˈAm ɪz zˈOi . wˌi lˈʌv plˈAɪŋ pˈɪŋpˌɔŋ təɡˈɛðəɹ . wˌʌt əbˈWt ju ?"
   },
   {
    "kind": "s",
@@ -5211,7 +5212,7 @@
    "key": "2bbac108",
    "text": "Flora: I have two, Anna and Mia. We all like drawing.",
    "file": "audio/s/jn-7-eng-a-lixia-mid-2025/2bbac108.mp3",
-   "ps": "flˈɔɹə : ˌI hæv tˈu , ˈɑnə ænd mjˈɑ . wˌi ˈɔl lˈIk dɹˈYŋ ."
+   "ps": "flˈɔɹə : ˌI hæv tˈu , ˈɑnə ænd mˈiə . wˌi ˈɔl lˈIk dɹˈYŋ ."
   },
   {
    "kind": "s",

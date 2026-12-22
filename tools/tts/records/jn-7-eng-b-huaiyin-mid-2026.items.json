@@ -5,9 +5,8 @@
   "Mohammed=mOhˈæmɪd",
   "Patel's=pətˈɛlz",
   "Patel=pətˈɛl",
-  "[Sign=[sˈIn",
-  "eatrainbow@happymail.com=ˈitɹAnbˌO æt hˈæpɪmˌAl.kˈɑm",
-  "¥30=jˈɛn θˈɜɹTi"
+  "eatrainbow=ˈitɹAnbˌO",
+  "happymail=hˈæpɪmˌAl"
  ],
  "items": [
   {
@@ -2094,8 +2093,8 @@
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -3750,9 +3749,9 @@
    "sec": "sec-2-g0",
    "en": "Cost: ¥25 for members, ¥30 for non-members",
    "key": "7abfba32",
-   "text": "Cost: ¥25 for members, ¥30 for non-members.",
+   "text": "Cost: 25 yuan for members, 30 yuan for non-members.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/7abfba32.mp3",
-   "ps": "kˈɔst :  twˈɛnti fˈIv fɔɹ mˈɛmbəɹz , jˈɛn θˈɜɹTi fɔɹ nˌɑnmˈɛmbəɹz ."
+   "ps": "kˈɔst : twˈɛnti fˈIv juˈɑn fɔɹ mˈɛmbəɹz , θˈɜɹTi juˈɑn fɔɹ nˌɑnmˈɛmbəɹz ."
   },
   {
    "kind": "s",
@@ -3777,18 +3776,18 @@
    "sec": "sec-2-g0",
    "en": "Cost: ¥45 for members, ¥50 for non-members",
    "key": "27647c82",
-   "text": "Cost: ¥45 for members, ¥50 for non-members.",
+   "text": "Cost: 45 yuan for members, 50 yuan for non-members.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/27647c82.mp3",
-   "ps": "kˈɔst :  fˈɔɹTi fˈIv fɔɹ mˈɛmbəɹz ,  fˈɪfti fɔɹ nˌɑnmˈɛmbəɹz ."
+   "ps": "kˈɔst : fˈɔɹTi fˈIv juˈɑn fɔɹ mˈɛmbəɹz , fˈɪfti juˈɑn fɔɹ nˌɑnmˈɛmbəɹz ."
   },
   {
    "kind": "s",
    "sec": "sec-2-g0",
    "en": "Email Li Lin at eatrainbow@happymail.com for more information.",
    "key": "7ef41eec",
-   "text": "Email Li Lin at eatrainbow@happymail.com for more information.",
+   "text": "Email Li Lin at eatrainbow at happymail dot com for more information.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/7ef41eec.mp3",
-   "ps": "ˈimˌAl lˈi lˈin æt ˈitɹAnbˌO æt hˈæpɪmˌAl.kˈɑm fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+   "ps": "ˈimˌAl lˈi lˈin æt ˈitɹAnbˌO æt hˈæpɪmˌAl dˈɑt kˈɑm fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
   },
   {
    "kind": "s",
@@ -3831,18 +3830,18 @@
    "sec": "sec-2-g1",
    "en": "[Sign 1] tells cars, bikes and people to stop.",
    "key": "07ce60b3",
-   "text": "[Sign 1] tells cars, bikes and people to stop.",
+   "text": "Sign 1 tells cars, bikes and people to stop.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/07ce60b3.mp3",
-   "ps": "[sˈIn wˈʌn ) tˈɛlz kˈɑɹz , bˈIks ænd pˈipᵊl tə stˈɑp ."
+   "ps": "sˈIn wˈʌn tˈɛlz kˈɑɹz , bˈIks ænd pˈipᵊl tə stˈɑp ."
   },
   {
    "kind": "s",
    "sec": "sec-2-g1",
    "en": "[Sign 2] means you can't put your car or bike there.",
    "key": "2539a79c",
-   "text": "[Sign 2] means you can't put your car or bike there.",
+   "text": "Sign 2 means you can't put your car or bike there.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/2539a79c.mp3",
-   "ps": "[sˈIn tˈu ) mˈinz ju kˈænt pˌʊt jʊɹ kˈɑɹ ɔɹ bˈIk ðˈɛɹ ."
+   "ps": "sˈIn tˈu mˈinz ju kˈænt pˌʊt jʊɹ kˈɑɹ ɔɹ bˈIk ðˈɛɹ ."
   },
   {
    "kind": "s",
@@ -3858,27 +3857,27 @@
    "sec": "sec-2-g1",
    "en": "When you see a [Sign 3], you must not turn left, but go straight (直行) or turn right instead.",
    "key": "338e6376",
-   "text": "When you see a [Sign 3], you must not turn left, but go straight or turn right instead.",
+   "text": "When you see a Sign 3, you must not turn left, but go straight or turn right instead.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/338e6376.mp3",
-   "ps": "wˌɛn ju sˈi ɐ [sˈIn θɹˈi ) , ju mˈʌst nˌɑt tˈɜɹn lˈɛft , bˌʌt ɡˌO stɹˈAt ɔɹ tˈɜɹn ɹˈIt ɪnstˈɛd ."
+   "ps": "wˌɛn ju sˈi ɐ sˈIn θɹˈi , ju mˈʌst nˌɑt tˈɜɹn lˈɛft , bˌʌt ɡˌO stɹˈAt ɔɹ tˈɜɹn ɹˈIt ɪnstˈɛd ."
   },
   {
    "kind": "s",
    "sec": "sec-2-g1",
    "en": "If there is a [Sign 4], you should slow down and watch out for people crossing the road.",
    "key": "bbf973ac",
-   "text": "If there is a [Sign 4], you should slow down and watch out for people crossing the road.",
+   "text": "If there is a Sign 4, you should slow down and watch out for people crossing the road.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/bbf973ac.mp3",
-   "ps": "ˌɪf ðɛɹ ɪz ɐ [sˈIn fˈɔɹ ) , ju ʃˌʊd slˈO dˌWn ænd wˈɑʧ ˈWt fɔɹ pˈipᵊl kɹˈɔsɪŋ ðə ɹˈOd ."
+   "ps": "ˌɪf ðɛɹ ɪz ɐ sˈIn fˈɔɹ , ju ʃˌʊd slˈO dˌWn ænd wˈɑʧ ˈWt fɔɹ pˈipᵊl kɹˈɔsɪŋ ðə ɹˈOd ."
   },
   {
    "kind": "s",
    "sec": "sec-2-g1",
    "en": "[Sign 5] means \"Danger!\" or \"Be careful!\"",
    "key": "c5cf49c0",
-   "text": "[Sign 5] means \"Danger!\" or \"Be careful!\"",
+   "text": "Sign 5 means \"Danger!\" or \"Be careful!\"",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/c5cf49c0.mp3",
-   "ps": "[sˈIn fˈIv ) mˈinz “ dˈAnʤəɹ ! ” ɔɹ “ bˌi kˈɛɹfᵊl ! ”"
+   "ps": "sˈIn fˈIv mˈinz “ dˈAnʤəɹ ! ” ɔɹ “ bˌi kˈɛɹfᵊl ! ”"
   },
   {
    "kind": "s",
@@ -3894,9 +3893,9 @@
    "sec": "sec-2-g1",
    "en": "In buildings like hospitals, [Sign 6] is where you go in, and [Sign 7] is the way out—this is very important in emergencies (紧急情况), such as in fires (火灾) or earthquakes (地震).",
    "key": "bf8043ee",
-   "text": "In buildings like hospitals, [Sign 6] is where you go in, and [Sign 7] is the way out, this is very important in emergencies, such as in fires or earthquakes.",
+   "text": "In buildings like hospitals, Sign 6 is where you go in, and Sign 7 is the way out, this is very important in emergencies, such as in fires or earthquakes.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/bf8043ee.mp3",
-   "ps": "ɪn bˈɪldɪŋz lˈIk hˈɑspˌɪTᵊlz , [sˈIn sˈɪks ) ɪz wˌɛɹ ju ɡˌO ˈɪn , ænd [sˈIn sˈɛvən ) ɪz ðə wˈA ˈWt , ðɪs ɪz vˈɛɹi ɪmpˈɔɹtᵊnt ɪn əmˈɜɹʤənsiz , sˈʌʧ æz ɪn fˈIəɹz ɔɹ ˈɜɹθkwˌAks ."
+   "ps": "ɪn bˈɪldɪŋz lˈIk hˈɑspˌɪTᵊlz , sˈIn sˈɪks ɪz wˌɛɹ ju ɡˌO ˈɪn , ænd sˈIn sˈɛvən ɪz ðə wˈA ˈWt , ðɪs ɪz vˈɛɹi ɪmpˈɔɹtᵊnt ɪn əmˈɜɹʤənsiz , sˈʌʧ æz ɪn fˈIəɹz ɔɹ ˈɜɹθkwˌAks ."
   },
   {
    "kind": "s",
@@ -3912,18 +3911,18 @@
    "sec": "sec-2-g1",
    "en": "You might see [Sign 8]—it helps you go online for free.",
    "key": "4658ea5b",
-   "text": "You might see [Sign 8], it helps you go online for free.",
+   "text": "You might see Sign 8, it helps you go online for free.",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/4658ea5b.mp3",
-   "ps": "jˌu mˌIt sˈi [sˈIn ˈAt ) , ɪt hˈɛlps ju ɡˌO ˌɑnlˈIn fɔɹ fɹˈi ."
+   "ps": "jˌu mˌIt sˈi sˈIn ˈAt , ɪt hˈɛlps ju ɡˌO ˌɑnlˈIn fɔɹ fɹˈi ."
   },
   {
    "kind": "s",
    "sec": "sec-2-g1",
    "en": "If you see the sign [Sign 9], do you know what it means?",
    "key": "bf54390d",
-   "text": "If you see the sign [Sign 9], do you know what it means?",
+   "text": "If you see the sign Sign 9, do you know what it means?",
    "file": "audio/s/jn-7-eng-b-huaiyin-mid-2026/bf54390d.mp3",
-   "ps": "ˌɪf ju sˈi ðə sˈIn [sˈIn nˈIn ) , dˈu ju nˈO wˌʌt ɪt mˈinz ?"
+   "ps": "ˌɪf ju sˈi ðə sˈIn sˈIn nˈIn , dˈu ju nˈO wˌʌt ɪt mˈinz ?"
   },
   {
    "kind": "s",

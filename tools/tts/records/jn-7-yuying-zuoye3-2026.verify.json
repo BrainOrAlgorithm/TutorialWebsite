@@ -28,6 +28,15 @@
  },
  {
   "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "schoolyard",
   "text": "schoolyard.",
   "asr": "Next word, schoolyard.",
@@ -46,12 +55,30 @@
  },
  {
   "kind": "w",
+  "key": "what-a-adj-n",
+  "text": "What a, adjective, noun!",
+  "asr": "Next word, what an adjective noun.",
+  "wer": 0.25,
+  "dur": 1.35,
+  "bytes": 6648
+ },
+ {
+  "kind": "w",
   "key": "what-is-are-like",
   "text": "What is something like?",
   "asr": "Next word, what is something like?",
   "wer": 0.0,
   "dur": 1.12,
   "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "with",
+  "text": "with.",
+  "asr": "Next word, with noun prepositional phrase.",
+  "wer": 3.0,
+  "dur": 1.96,
+  "bytes": 9792
  },
  {
   "kind": "w",
@@ -70,6 +97,15 @@
   "wer": 0.0,
   "dur": 0.71,
   "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "Why not do something?",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
  },
  {
   "kind": "w",
@@ -97,6 +133,15 @@
   "wer": 0.0,
   "dur": 0.63,
   "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
  },
  {
   "kind": "w",
@@ -133,6 +178,15 @@
   "wer": 0.0,
   "dur": 0.78,
   "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "what-is-like",
+  "text": "What is something like?",
+  "asr": "Next word, what is something like?",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5808
  },
  {
   "kind": "w",
@@ -201,10 +255,10 @@
   "kind": "s",
   "key": "9df6bb75",
   "text": "Linda: Hello! I'm Linda.",
-  "asr": "LeanDah, hello, I'm LeanDah.",
-  "wer": 0.5,
-  "dur": 1.61,
-  "bytes": 7728
+  "asr": "Linda, hello, I'm Linda.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 7464
  },
  {
   "kind": "s",
@@ -245,11 +299,11 @@
  {
   "kind": "s",
   "key": "51440058",
-  "text": "My QQ number is 537802678.",
-  "asr": "My QQ number is 537,800,2678.",
-  "wer": 2.6,
-  "dur": 6.66,
-  "bytes": 29904
+  "text": "My QQ number is five three seven eight zero two six seven eight.",
+  "asr": "My QQ number is 537802678.",
+  "wer": 0.692,
+  "dur": 4.12,
+  "bytes": 19272
  },
  {
   "kind": "s",
@@ -281,11 +335,11 @@
  {
   "kind": "s",
   "key": "6a95edc1",
-  "text": "My telephone number is 374-1065.",
-  "asr": "My telephone number is 370-410-65.",
-  "wer": 0.167,
-  "dur": 4.05,
-  "bytes": 19440
+  "text": "My telephone number is three seven four, one zero six five.",
+  "asr": "My telephone number is 374-1065.",
+  "wer": 0.364,
+  "dur": 3.98,
+  "bytes": 19056
  },
  {
   "kind": "s",
@@ -335,29 +389,29 @@
  {
   "kind": "s",
   "key": "b6e7f1ed",
-  "text": "My QQ number is 653348721.",
-  "asr": "My QQ number is 653,340,8,721.",
-  "wer": 2.8,
-  "dur": 6.63,
-  "bytes": 30096
+  "text": "My QQ number is six five three three four eight seven two one.",
+  "asr": "My QQ number is 653348721.",
+  "wer": 0.692,
+  "dur": 3.93,
+  "bytes": 18552
  },
  {
   "kind": "s",
   "key": "f7732531",
-  "text": "My telephone number is 612-9314.",
+  "text": "My telephone number is six one two, nine three one four.",
   "asr": "My telephone number is 612-9314.",
-  "wer": 0.0,
-  "dur": 3.76,
-  "bytes": 17712
+  "wer": 0.455,
+  "dur": 3.6,
+  "bytes": 16896
  },
  {
   "kind": "s",
   "key": "009eb42b",
   "text": "Yukio: Good morning! My name is Yukio, an 8-year-old boy.",
-  "asr": "Yukia, good morning. My name is Yukia, an eight-year-old boy.",
-  "wer": 0.167,
-  "dur": 4.15,
-  "bytes": 18168
+  "asr": "Yukio, good morning. My name is Yukio, an eight-year-old boy.",
+  "wer": 0.0,
+  "dur": 3.85,
+  "bytes": 16968
  },
  {
   "kind": "s",
@@ -380,11 +434,11 @@
  {
   "kind": "s",
   "key": "13335783",
-  "text": "My telephone number is 580-7231.",
-  "asr": "My telephone number is 580-72-31.",
-  "wer": 0.231,
-  "dur": 4.01,
-  "bytes": 18792
+  "text": "My telephone number is five eight zero, seven two three one.",
+  "asr": "My telephone number is 580-7231.",
+  "wer": 0.455,
+  "dur": 3.77,
+  "bytes": 17592
  },
  {
   "kind": "s",
@@ -1073,11 +1127,11 @@
  {
   "kind": "s",
   "key": "d7375a44",
-  "text": "His phone number is 456-9087.",
-  "asr": "His phone number is 45690, 87.",
-  "wer": 0.417,
-  "dur": 3.58,
-  "bytes": 17496
+  "text": "His phone number is four five six, nine zero eight seven.",
+  "asr": "His phone number is 456-9087.",
+  "wer": 0.364,
+  "dur": 3.57,
+  "bytes": 17328
  },
  {
   "kind": "s",

@@ -208,6 +208,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "remote",
   "text": "remote.",
   "asr": "Next word, remote.",
@@ -232,6 +241,15 @@
   "wer": 0.0,
   "dur": 0.9,
   "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "what-about",
+  "text": "what about.",
+  "asr": "Next word. What about?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -268,6 +286,15 @@
   "wer": 0.0,
   "dur": 0.66,
   "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
  },
  {
   "kind": "w",
@@ -811,6 +838,15 @@
  },
  {
   "kind": "w",
+  "key": "one-of-the",
+  "text": "one of the, superlative, plural noun.",
+  "asr": "Next word, one of the superlative plural noun.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9960
+ },
+ {
+  "kind": "w",
   "key": "turning-point",
   "text": "turning point.",
   "asr": "Next word, turning point.",
@@ -1236,19 +1272,19 @@
   "kind": "s",
   "key": "efac8fba",
   "text": "Maren Altrup, 14, Kenya · 1 hour ago.",
-  "asr": "Marin Altrup, 14, Kenya one hour ago.",
-  "wer": 0.143,
-  "dur": 3.13,
-  "bytes": 14712
+  "asr": "Maren Altrup, 14, Kenya one hour ago.",
+  "wer": 0.0,
+  "dur": 3.16,
+  "bytes": 14568
  },
  {
   "kind": "s",
   "key": "ce2f16f8",
   "text": "I used an AI tool \"Suno\" to make music for a poem last week.",
-  "asr": "I used an AI tool, Suna, to make music for a poem last week.",
-  "wer": 0.071,
-  "dur": 4.12,
-  "bytes": 18888
+  "asr": "I used an AI tool, Suno, to make music for a poem last week.",
+  "wer": 0.0,
+  "dur": 4.27,
+  "bytes": 19560
  },
  {
   "kind": "s",
@@ -2351,11 +2387,11 @@
  {
   "kind": "s",
   "key": "750b4961",
-  "text": "That meant finding a(n) job.",
-  "asr": "That meant finding A and job.",
-  "wer": 0.167,
-  "dur": 1.98,
-  "bytes": 9384
+  "text": "That meant finding a job.",
+  "asr": "That meant finding a job.",
+  "wer": 0.0,
+  "dur": 1.61,
+  "bytes": 7896
  },
  {
   "kind": "s",

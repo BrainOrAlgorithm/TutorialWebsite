@@ -1,12 +1,7 @@
 {
  "id": "jn-8-en-zhangqiu-2026",
  "unknown": [
-  "a(n=ˈA(ˈɛn",
-  "hometown=hˈOmtWn",
-  "kg=kˌAʤˈi",
-  "m)²=ˈɛm)tˈu",
-  "wenpan=wˈɛnpæn",
-  "xianhan=zˈIənhən"
+  "hometown=hˈOmtWn"
  ],
  "items": [
   {
@@ -464,8 +459,8 @@
    "w": "m²",
    "pos": "n.",
    "key": "m",
-   "text": "m².",
-   "ps": "ˈɛm tˈu .",
+   "text": "square meter.",
+   "ps": "skwˈɛɹ mˈiTəɹ .",
    "file": "audio/w/m.mp3"
   },
   {
@@ -1283,8 +1278,8 @@
    "w": "it takes + 时间",
    "pos": "phr.",
    "key": "it-takes",
-   "text": "it takes +.",
-   "ps": "ɪt tˈAks  .",
+   "text": "it takes, time.",
+   "ps": "ɪt tˈAks , tˈIm .",
    "file": "audio/w/it-takes.mp3"
   },
   {
@@ -3515,45 +3510,45 @@
    "sec": "sec-reading-a",
    "en": "Work out your Body Mass Index (身体质量指数): BMI = Weight (kg) / Height (m)²",
    "key": "0a1973e2",
-   "text": "Work out your Body Mass Index: BMI = Weight (kg) / Height (m)².",
+   "text": "Work out your Body Mass Index: BMI equals weight in kilograms divided by height in meters squared.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/0a1973e2.mp3",
-   "ps": "wˈɜɹk ˈWt jʊɹ bˈɑdi mˈæs ˈɪndˌɛks : bˌiˌɛmˈI  wˈAt ( kˌAʤˈi ) slˈæʃ hˈIt ( ˈɛm)tˈu ."
+   "ps": "wˈɜɹk ˈWt jʊɹ bˈɑdi mˈæs ˈɪndˌɛks : bˌiˌɛmˈI ˈikwᵊlz wˈAt ɪn kˈɪləɡɹˌæmz dəvˈIdᵻd bI hˈIt ɪn mˈiTəɹz skwˈɛɹd ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "• Underweight: < 18.5 | Normal: 18.5—24.9 | Overweight: 25—29.9 | Obese: 30—34.9 | Extremely obese: ≥ 35",
    "key": "9b54ad42",
-   "text": "Underweight: < 18.5 . Normal: 18.5 to 24.9 . Overweight: 25 to 29.9 . Obese: 30 to 34.9 . Extremely obese: ≥ 35.",
+   "text": "Underweight: less than 18.5 . Normal: 18.5 to 24.9 . Overweight: 25 to 29.9 . Obese: 30 to 34.9 . Extremely obese: at least 35.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/9b54ad42.mp3",
-   "ps": "ˌʌndəɹwˈAt :  ˌAtˈin pYnt fˈIv . nˈɔɹmᵊl : ˌAtˈin pYnt fˈIv tə twˈɛnti fˈɔɹ pYnt nˈIn . ˈOvəɹwˌAt : twˈɛnti fˈIv tə twˈɛnti nˈIn pYnt nˈIn . Obˈis : θˈɜɹTi tə θˈɜɹTi fˈɔɹ pYnt nˈIn . ɪkstɹˈimli Obˈis : ɡɹˈATəɹɹ ɔɹ ˈikwᵊl tʊ θˈɜɹTi fˈIv ."
+   "ps": "ˌʌndəɹwˈAt : lˈɛs ðən ˌAtˈin pYnt fˈIv . nˈɔɹmᵊl : ˌAtˈin pYnt fˈIv tə twˈɛnti fˈɔɹ pYnt nˈIn . ˈOvəɹwˌAt : twˈɛnti fˈIv tə twˈɛnti nˈIn pYnt nˈIn . Obˈis : θˈɜɹTi tə θˈɜɹTi fˈɔɹ pYnt nˈIn . ɪkstɹˈimli Obˈis : æt lˈist θˈɜɹTi fˈIv ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "• Obesity causes: Heart problems / High blood pressure / High blood sugar / Cancer (癌症)",
    "key": "502fe2f6",
-   "text": "Obesity causes: Heart problems / High blood pressure / High blood sugar / Cancer.",
+   "text": "Obesity causes: Heart problems, High blood pressure, High blood sugar, Cancer.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/502fe2f6.mp3",
-   "ps": "ObˈisəTi kˈɔzᵻz : hˈɑɹt pɹˈɑbləmz slˈæʃ hˈI blˈʌd pɹˈɛʃəɹ slˈæʃ hˈI blˈʌd ʃˈʊɡəɹ slˈæʃ kˈænsəɹ ."
+   "ps": "ObˈisəTi kˈɔzᵻz : hˈɑɹt pɹˈɑbləmz , hˈI blˈʌd pɹˈɛʃəɹ , hˈI blˈʌd ʃˈʊɡəɹ , kˈænsəɹ ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "• Reasons for obesity: Eating too much / Some kinds of medicine / Poor sleep / Family history / Too much pressure",
    "key": "4ed693fc",
-   "text": "Reasons for obesity: Eating too much / Some kinds of medicine / Poor sleep / Family history / Too much pressure.",
+   "text": "Reasons for obesity: Eating too much, Some kinds of medicine, Poor sleep, Family history, Too much pressure.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/4ed693fc.mp3",
-   "ps": "ɹˈizᵊnz fɔɹ ObˈisəTi : ˈiTɪŋ tˈu mˈʌʧ  sˌʌm kˈIndz ʌv mˈɛdəsᵊn  pˈʊɹ slˈip slˈæʃ fˈæmᵊli hˈɪstəɹi  tˈu mˈʌʧ pɹˈɛʃəɹ ."
+   "ps": "ɹˈizᵊnz fɔɹ ObˈisəTi : ˈiTɪŋ tˈu mˈʌʧ , sˌʌm kˈIndz ʌv mˈɛdəsᵊn , pˈʊɹ slˈip , fˈæmᵊli hˈɪstəɹi , tˈu mˈʌʧ pɹˈɛʃəɹ ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "• Ways to control your weight: Drink a lot of water / Eat more fruit and vegetables / Exercise a lot / Keep an eye on your weight / Stay away from food with high sugar or fat / Relax and have enough sleep",
    "key": "55a2c5c9",
-   "text": "Ways to control your weight: Drink a lot of water / Eat more fruit and vegetables / Exercise a lot / Keep an eye on your weight / Stay away from food with high sugar or fat / Relax and have enough sleep.",
+   "text": "Ways to control your weight: Drink a lot of water, Eat more fruit and vegetables, Exercise a lot, Keep an eye on your weight, Stay away from food with high sugar or fat, Relax and have enough sleep.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/55a2c5c9.mp3",
-   "ps": "wˈAz tə kəntɹˈOl jʊɹ wˈAt : dɹˈɪŋk ɐ lˈɑt ʌv wˈɔTəɹ slˈæʃ ˈit mˈɔɹ fɹˈut ænd vˈɛʤtəbəlz slˈæʃ ˈɛksəɹsˌIz ɐ lˈɑt slˈæʃ kˈip ɐn ˈI ˌɔn jʊɹ wˈAt  stˈA əwˈA fɹʌm fˈud wɪð hˈI ʃˈʊɡəɹ ɔɹ fˈæt  ɹəlˈæks ænd hæv ɪnˈʌf slˈip ."
+   "ps": "wˈAz tə kəntɹˈOl jʊɹ wˈAt : dɹˈɪŋk ɐ lˈɑt ʌv wˈɔTəɹ , ˈit mˈɔɹ fɹˈut ænd vˈɛʤtəbəlz , ˈɛksəɹsˌIz ɐ lˈɑt , kˈip ɐn ˈI ˌɔn jʊɹ wˈAt , stˈA əwˈA fɹʌm fˈud wɪð hˈI ʃˈʊɡəɹ ɔɹ fˈæt , ɹəlˈæks ænd hæv ɪnˈʌf slˈip ."
   },
   {
    "kind": "s",
@@ -3587,9 +3582,9 @@
    "sec": "sec-reading-b",
    "en": "The restaurant is about 130 m².",
    "key": "15719723",
-   "text": "The restaurant is about 130 m².",
+   "text": "The restaurant is about 130 square meters.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/15719723.mp3",
-   "ps": "ðə ɹˈɛstəɹənt ɪz əbˈWt wˈʌn hˈʌndɹəd θˈɜɹTi ˈɛm tˈu ."
+   "ps": "ðə ɹˈɛstəɹənt ɪz əbˈWt wˈʌn hˈʌndɹəd θˈɜɹTi skwˈɛɹ mˈiTəɹz ."
   },
   {
    "kind": "s",
@@ -3623,9 +3618,9 @@
    "sec": "sec-reading-b",
    "en": "Food and other dishes are 6-10 yuan.",
    "key": "7f2c5145",
-   "text": "Food and other dishes are 6-10 yuan.",
+   "text": "Food and other dishes are 6 to 10 yuan.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/7f2c5145.mp3",
-   "ps": "fˈud ænd ˈʌðəɹ dˈɪʃᵻz ɑɹ sˈɪkstˌɛn juˈɑn ."
+   "ps": "fˈud ænd ˈʌðəɹ dˈɪʃᵻz ɑɹ sˈɪks tə tˈɛn juˈɑn ."
   },
   {
    "kind": "s",
@@ -3749,9 +3744,9 @@
    "sec": "sec-reading-c",
    "en": "But the term \"food delivery\" was first used in the Song Dynasty (960-1279).",
    "key": "202ec9b8",
-   "text": "But the term \"food delivery\" was first used in the Song Dynasty (960-1279).",
+   "text": "But the term \"food delivery\" was first used in the Song Dynasty (nine six zero, one two seven nine).",
    "file": "audio/s/jn-8-en-zhangqiu-2026/202ec9b8.mp3",
-   "ps": "bˌʌt ðə tˈɜɹm “ fˈud dəlˈɪvəɹi ” wʌz fˈɜɹst jˈuzd ɪn ðə sˈʊŋ dˈInəsti ( nˈIn hˈʌndɹəd sˈɪkstitwˌɛlv sˌɛvənti nˌIn ) ."
+   "ps": "bˌʌt ðə tˈɜɹm “ fˈud dəlˈɪvəɹi ” wʌz fˈɜɹst jˈuzd ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪks zˈɪɹO , wˈʌn tˈu sˈɛvən nˈIn ) ."
   },
   {
    "kind": "s",
@@ -3823,7 +3818,7 @@
    "key": "37422ce7",
    "text": "The delivery person was called xianhan.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/37422ce7.mp3",
-   "ps": "ðə dəlˈɪvəɹi pˈɜɹsᵊn wʌz kˈɔld zˈIənhən ."
+   "ps": "ðə dəlˈɪvəɹi pˈɜɹsᵊn wʌz kˈɔld ʃjˌɛnhˈɑn ."
   },
   {
    "kind": "s",
@@ -3850,7 +3845,7 @@
    "key": "739c9c73",
    "text": "In the Song Dynasty, they had a special dish called wenpan.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/739c9c73.mp3",
-   "ps": "ɪn ðə sˈʊŋ dˈInəsti , ðA hæd ɐ spˈɛʃᵊl dˈɪʃ kˈɔld wˈɛnpæn ."
+   "ps": "ɪn ðə sˈʊŋ dˈInəsti , ðA hæd ɐ spˈɛʃᵊl dˈɪʃ kˈɔld wˌənpˈɑn ."
   },
   {
    "kind": "s",
@@ -3929,9 +3924,9 @@
    "sec": "sec-reading-d",
    "en": "▲ However, can these plants give water to us?",
    "key": "faccae44",
-   "text": "▲ However, can these plants give water to us?",
+   "text": "However, can these plants give water to us?",
    "file": "audio/s/jn-8-en-zhangqiu-2026/faccae44.mp3",
-   "ps": " hWˈɛvəɹ , kæn ðiz plˈænts ɡˈɪv wˈɔTəɹ tʊ ˌʌs ?"
+   "ps": "hWˈɛvəɹ , kæn ðiz plˈænts ɡˈɪv wˈɔTəɹ tʊ ˌʌs ?"
   },
   {
    "kind": "s",
@@ -4388,9 +4383,9 @@
    "sec": "sec-cloze",
    "en": "Liu Ping was a(n) artist from Harbin, Heilongjiang Province.",
    "key": "6cf64df0",
-   "text": "Liu Ping was a(n) artist from Harbin, Heilongjiang Province.",
+   "text": "Liu Ping was an artist from Harbin, Heilongjiang Province.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/6cf64df0.mp3",
-   "ps": "ljˈO pˈiŋ wʌz ˈA(ˈɛn ) ˈɑɹTɪst fɹʌm hˈɑɹbɪn , hˌAlˌɔŋʤiˈɑŋ pɹˈɑvᵊns ."
+   "ps": "ljˈO pˈiŋ wʌz ɐn ˈɑɹTɪst fɹʌm hˈɑɹbɪn , hˌAlˌɔŋʤiˈɑŋ pɹˈɑvᵊns ."
   },
   {
    "kind": "s",
@@ -4415,9 +4410,9 @@
    "sec": "sec-cloze",
    "en": "At that time, she thought her grandfather was like a(n) magician.",
    "key": "cc252d43",
-   "text": "At that time, she thought her grandfather was like a(n) magician.",
+   "text": "At that time, she thought her grandfather was like a magician.",
    "file": "audio/s/jn-8-en-zhangqiu-2026/cc252d43.mp3",
-   "ps": "ˌæt ðˈæt tˈIm , ʃi θˈɔt hɜɹ ɡɹˈændfˌɑðəɹ wʌz lˈIk ˈA(ˈɛn ) məʤˈɪʃən ."
+   "ps": "ˌæt ðˈæt tˈIm , ʃi θˈɔt hɜɹ ɡɹˈændfˌɑðəɹ wʌz lˈIk ɐ məʤˈɪʃən ."
   },
   {
    "kind": "s",

@@ -1,9 +1,6 @@
 {
  "id": "jn-9-en-shizhong-2026",
- "unknown": [
-  "Hogendoorn=hˈOʤəndˌɔɹn",
-  "adj=əʤ"
- ],
+ "unknown": [],
  "items": [
   {
    "kind": "w",
@@ -2953,8 +2950,8 @@
    "w": "It is + adj. + of sb. to do sth.",
    "pos": "phr.",
    "key": "it-is-adj-of-sb-to-do-sth",
-   "text": "It is + adj. + of somebody to do something.",
-   "ps": "ˌɪt ɪz plˈʌs əʤ . plˈʌs ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "text": "It is, adjective, of somebody to do something.",
+   "ps": "ˌɪt ɪz , ˈæʤəktɪv , ʌv sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/it-is-adj-of-sb-to-do-sth.mp3"
   },
   {
@@ -4125,7 +4122,7 @@
    "key": "66bf4bcd",
    "text": "Professor Hinze Hogendoorn, an expert in time perception, explains that our brains judge how much time has passed by counting the new events we experience.",
    "file": "audio/s/jn-9-en-shizhong-2026/66bf4bcd.mp3",
-   "ps": "pɹəfˈɛsəɹ hˌindzˈʌ hˈOʤəndˌɔɹn , ɐn ˈɛkspˌɜɹt ɪn tˈIm pəɹsˈɛpʃən , ɪksplˈAnz ðæt ˌWəɹ bɹˈAnz ʤˈʌʤ hˌW mˈʌʧ tˈIm hæz pˈæst bI kˈWntɪŋ ðə nˈu əvˈɛnts wi ɪkspˈɪɹiəns ."
+   "ps": "pɹəfˈɛsəɹ hˈɪnzə hˈOɡəndˌɔɹn , ɐn ˈɛkspˌɜɹt ɪn tˈIm pəɹsˈɛpʃən , ɪksplˈAnz ðæt ˌWəɹ bɹˈAnz ʤˈʌʤ hˌW mˈʌʧ tˈIm hæz pˈæst bI kˈWntɪŋ ðə nˈu əvˈɛnts wi ɪkspˈɪɹiəns ."
   },
   {
    "kind": "s",
@@ -4233,7 +4230,7 @@
    "key": "6e19550d",
    "text": "Professor Hogendoorn suggests trying new things: find a new route to school, learn a new skill, or meet new people.",
    "file": "audio/s/jn-9-en-shizhong-2026/6e19550d.mp3",
-   "ps": "pɹəfˈɛsəɹ hˈOʤəndˌɔɹn səɡʤˈɛsts tɹˈIɪŋ nˈu θˈɪŋz : fˈInd ɐ nˈu ɹˈut tə skˈul , lˈɜɹn ɐ nˈu skˈɪl , ɔɹ mˈit nˈu pˈipᵊl ."
+   "ps": "pɹəfˈɛsəɹ hˈOɡəndˌɔɹn səɡʤˈɛsts tɹˈIɪŋ nˈu θˈɪŋz : fˈInd ɐ nˈu ɹˈut tə skˈul , lˈɜɹn ɐ nˈu skˈɪl , ɔɹ mˈit nˈu pˈipᵊl ."
   },
   {
    "kind": "s",

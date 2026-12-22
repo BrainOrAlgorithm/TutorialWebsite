@@ -1,19 +1,16 @@
 {
  "id": "jn-8-eng-b-yuying-u7-2026",
  "unknown": [
-  "Antoine=ˈæntYn",
   "Barrie=bˈæɹi",
   "Burnett=bˈɜɹnɪt",
   "Crusoe=kɹˈusO",
   "Harriet=hˈæɹiət",
   "Hodgson=hˈɑʤsən",
   "Holmwood=hˈOmwʊd",
+  "Hugo=hjˈuɡO",
   "Robinson=ɹˈɑbɪnsən",
-  "Saint-Exupéry=sˈAntɛɡzjˈupAɹi",
-  "Wilde's=wˈIldəz",
+  "Sara=sˈɛɹə",
   "Willhite=wˈɪlhIt",
-  "Yong's=jˈɑŋz",
-  "adj=əʤ",
   "de=də"
  ],
  "items": [
@@ -1318,8 +1315,8 @@
    "w": "make it + adj. + for sb to do sth",
    "pos": "phr.",
    "key": "make-it-adj-for-sb-to-do-sth",
-   "text": "make it + adj. + for somebody to do something.",
-   "ps": "mˌAk ɪt plˈʌs əʤ . plˈʌs fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "text": "make it, adjective, for somebody to do something.",
+   "ps": "mˌAk ɪt , ˈæʤəktɪv , fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/make-it-adj-for-sb-to-do-sth.mp3"
   },
   {
@@ -3487,8 +3484,8 @@
    "w": "call sb + 名字",
    "pos": "phr.",
    "key": "call-sb",
-   "text": "call somebody +.",
-   "ps": "kˈɔl sˈʌmbədi plˈʌs .",
+   "text": "call somebody.",
+   "ps": "kˈɔl sˈʌmbədi .",
    "file": "audio/w/call-sb.mp3"
   },
   {
@@ -4621,9 +4618,9 @@
    "sec": "sec-1-g0",
    "en": "¥ 18 (online)",
    "key": "bce3f8a5",
-   "text": "¥ 18 (online).",
+   "text": "18 yuan (online).",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/bce3f8a5.mp3",
-   "ps": "jˈɛn ˌAtˈin ( ˌɑnlˈIn ) ."
+   "ps": "ˌAtˈin juˈɑn ( ˌɑnlˈIn ) ."
   },
   {
    "kind": "s",
@@ -4632,7 +4629,7 @@
    "key": "11da1d90",
    "text": "Rich Sara loses all after her father's death and struggles to adapt to poor life, with her tough personality helping her overcome difficulties.",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/11da1d90.mp3",
-   "ps": "ɹˈɪʧ sˌɑɹˈɑ lˈuzᵻz ˈɔl ˈæftəɹ hɜɹ fˈɑðəɹz dˈɛθ ænd stɹˈʌɡᵊlz tʊ ədˈæpt tə pˈʊɹ lˈIf , wɪð hɜɹ tˈʌf pˌɜɹsᵊnˈæləTi hˈɛlpɪŋ hɜɹ ˌOvəɹkˈʌm dˈɪfəkəltiz ."
+   "ps": "ɹˈɪʧ sˈɛɹə lˈuzᵻz ˈɔl ˈæftəɹ hɜɹ fˈɑðəɹz dˈɛθ ænd stɹˈʌɡᵊlz tʊ ədˈæpt tə pˈʊɹ lˈIf , wɪð hɜɹ tˈʌf pˌɜɹsᵊnˈæləTi hˈɛlpɪŋ hɜɹ ˌOvəɹkˈʌm dˈɪfəkəltiz ."
   },
   {
    "kind": "s",
@@ -4657,9 +4654,9 @@
    "sec": "sec-1-g0",
    "en": "¥ 15 (in bookstores) ¥ 12 (online)",
    "key": "d41920bb",
-   "text": "¥ 15 (in bookstores) ¥ 12 (online).",
+   "text": "15 yuan (in bookstores) 12 yuan (online).",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/d41920bb.mp3",
-   "ps": "jˈɛn fˌɪftˈin ( ɪn bˈʊkstˌɔɹz ) jˈɛn twˈɛlv ( ˌɑnlˈIn ) ."
+   "ps": "fˌɪftˈin juˈɑn ( ɪn bˈʊkstˌɔɹz ) twˈɛlv juˈɑn ( ˌɑnlˈIn ) ."
   },
   {
    "kind": "s",
@@ -4684,9 +4681,9 @@
    "sec": "sec-1-g0",
    "en": "¥ 20 (in bookstores) ¥ 16 (online)",
    "key": "3658527f",
-   "text": "¥ 20 (in bookstores) ¥ 16 (online).",
+   "text": "20 yuan (in bookstores) 16 yuan (online).",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/3658527f.mp3",
-   "ps": "jˈɛn twˈɛnti ( ɪn bˈʊkstˌɔɹz )  sˌɪkstˈin ( ˌɑnlˈIn ) ."
+   "ps": "twˈɛnti juˈɑn ( ɪn bˈʊkstˌɔɹz ) sˌɪkstˈin juˈɑn ( ˌɑnlˈIn ) ."
   },
   {
    "kind": "s",
@@ -4711,9 +4708,9 @@
    "sec": "sec-1-g0",
    "en": "¥ 35 (in bookstores) ¥ 30 (online)",
    "key": "dfe49999",
-   "text": "¥ 35 (in bookstores) ¥ 30 (online).",
+   "text": "35 yuan (in bookstores) 30 yuan (online).",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/dfe49999.mp3",
-   "ps": "jˈɛn θˈɜɹTi fˈIv ( ɪn bˈʊkstˌɔɹz )  θˈɜɹTi ( ˌɑnlˈIn ) ."
+   "ps": "θˈɜɹTi fˈIv juˈɑn ( ɪn bˈʊkstˌɔɹz ) θˈɜɹTi juˈɑn ( ˌɑnlˈIn ) ."
   },
   {
    "kind": "s",
@@ -4974,7 +4971,7 @@
    "key": "77da79d4",
    "text": "The Three-Body Problem, as the most well-known work of Chinese science fiction, won the Hugo Award.",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/77da79d4.mp3",
-   "ps": "ðə θɹˌibˈɑdi pɹˈɑbləm , æz ðə mˈOst wˌɛlnˈOn wˈɜɹk ʌv ʧˌInˈiz sˈIəns fˈɪkʃən , wˈʌn ðə hˌuɡˈɔ əwˈɔɹd ."
+   "ps": "ðə θɹˌibˈɑdi pɹˈɑbləm , æz ðə mˈOst wˌɛlnˈOn wˈɜɹk ʌv ʧˌInˈiz sˈIəns fˈɪkʃən , wˈʌn ðə hjˈuɡO əwˈɔɹd ."
   },
   {
    "kind": "s",
@@ -5118,7 +5115,7 @@
    "key": "21e671cb",
    "text": "When she read Jin Yong's work Legends of the Condor Heroes, she loved the stories and characters in the book.",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/21e671cb.mp3",
-   "ps": "wˌɛn ʃi ɹˈɛd ʤˈɪn jˈɑŋz wˈɜɹk lˈɛʤəndz ʌv ðə kˈɑndˌɔɹ hˈɪɹOz , ʃi lˈʌvd ðə stˈɔɹiz ænd kˈɛɹəktəɹz ɪn ðə bˈʊk ."
+   "ps": "wˌɛn ʃi ɹˈɛd ʤˈin jˈʊŋz wˈɜɹk lˈɛʤəndz ʌv ðə kˈɑndˌɔɹ hˈɪɹOz , ʃi lˈʌvd ðə stˈɔɹiz ænd kˈɛɹəktəɹz ɪn ðə bˈʊk ."
   },
   {
    "kind": "s",
@@ -5982,7 +5979,7 @@
    "key": "e5e482db",
    "text": "The Happy Prince is the main character from Oscar Wilde's famous story The Happy Prince.",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/e5e482db.mp3",
-   "ps": "ðə hˈæpi pɹˈɪns ɪz ðə mˈAn kˈɛɹəktəɹ fɹʌm ˈɑskəɹ wˈIldəz fˈAməs stˈɔɹi ðə hˈæpi pɹˈɪns ."
+   "ps": "ðə hˈæpi pɹˈɪns ɪz ðə mˈAn kˈɛɹəktəɹ fɹʌm ˈɑskəɹ wˈIldz fˈAməs stˈɔɹi ðə hˈæpi pɹˈɪns ."
   },
   {
    "kind": "s",
@@ -6171,7 +6168,7 @@
    "key": "a3e03bad",
    "text": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
    "file": "audio/s/jn-8-eng-b-yuying-u7-2026/a3e03bad.mp3",
-   "ps": "ˌI wʊd lˈIk tə ɹˌɛkəmˈɛnd ðə lˈɪTᵊl pɹˈɪns , ɐ fˈAməs fˈɛɹi tˈAl bI ðə fɹˈɛnʧ ɹˈITəɹ ˈæntYn də sˈAntɛɡzjˈupAɹi ."
+   "ps": "ˌI wʊd lˈIk tə ɹˌɛkəmˈɛnd ðə lˈɪTᵊl pɹˈɪns , ɐ fˈAməs fˈɛɹi tˈAl bI ðə fɹˈɛnʧ ɹˈITəɹ æntwˈɑn də sˌæntˌɛɡzupɛɹˈi ."
   },
   {
    "kind": "s",

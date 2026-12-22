@@ -163,6 +163,15 @@
  },
  {
   "kind": "w",
+  "key": "one-of-the",
+  "text": "one of the, superlative, plural noun.",
+  "asr": "Next word, one of the superlative plural noun.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9960
+ },
+ {
+  "kind": "w",
   "key": "look-out-of",
   "text": "look out of.",
   "asr": "Next word, look out of.",
@@ -244,6 +253,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "startled",
   "text": "startled.",
   "asr": "Next word. Startled.",
@@ -300,10 +318,10 @@
   "kind": "w",
   "key": "call-sb-sth",
   "text": "call somebody something.",
-  "asr": "Next word, call somebody something.",
-  "wer": 0.0,
-  "dur": 1.2,
-  "bytes": 5952
+  "asr": "Next word, call somebody noun.",
+  "wer": 0.333,
+  "dur": 1.1,
+  "bytes": 5664
  },
  {
   "kind": "w",
@@ -739,12 +757,30 @@
  },
  {
   "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "be-open-to",
   "text": "be open to.",
   "asr": "Next word, be open to.",
   "wer": 0.0,
   "dur": 0.91,
   "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "sign-up",
+  "text": "sign up.",
+  "asr": "Next word. Sign up.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3888
  },
  {
   "kind": "w",
@@ -955,6 +991,15 @@
  },
  {
   "kind": "w",
+  "key": "lead-to",
+  "text": "lead something to something.",
+  "asr": "Next word, lead something to something.",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
   "key": "wind",
   "text": "wind.",
   "asr": "Next word, wind.",
@@ -1077,7 +1122,7 @@
   "asr": "Next word. How much?",
   "wer": 0.0,
   "dur": 0.74,
-  "bytes": 3480
+  "bytes": 3528
  },
  {
   "kind": "w",
@@ -1515,10 +1560,10 @@
   "kind": "s",
   "key": "8ce57f18",
   "text": "Claude and Louise are \"giraffes\", so are police officers Hankins and Pearson.",
-  "asr": "Claude and Louisa are giraffes, so are police officers Hankins and Pearson.",
-  "wer": 0.083,
-  "dur": 4.78,
-  "bytes": 23328
+  "asr": "Claude and Louise are giraffes, so are police officers Hankins and Pearson.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 21648
  },
  {
   "kind": "s",
@@ -1596,10 +1641,10 @@
   "kind": "s",
   "key": "bec738c9",
   "text": "Claude and Louise were getting old and they left their work with some money that they saved for future use.",
-  "asr": "Claude and Louisa were getting old, and they left their work with some money that they saved for future use.",
-  "wer": 0.05,
-  "dur": 6.32,
-  "bytes": 28752
+  "asr": "Claude and Louise were getting old, and they left their work with some money that they saved for future use.",
+  "wer": 0.0,
+  "dur": 6.05,
+  "bytes": 27840
  },
  {
   "kind": "s",
@@ -2405,20 +2450,20 @@
  {
   "kind": "s",
   "key": "12eb580b",
-  "text": "And people have used this name since the Tang Dynasty (618-907).",
-  "asr": "And people have used this name since the Tang Dynasty, 618-907.",
+  "text": "And people have used this name since the Tang Dynasty (618 to 907).",
+  "asr": "And people have used this name since the Tang Dynasty, 618 to 907.",
   "wer": 0.0,
-  "dur": 5.13,
-  "bytes": 24264
+  "dur": 5.92,
+  "bytes": 27384
  },
  {
   "kind": "s",
   "key": "0a4dabcf",
-  "text": "In the Song Dynasty (960-1279), the Broken Bridge became a popular sight for visitors.",
-  "asr": "In the Song Dynasty, 960 1279, the Broken Bridge became a popular site for visitors.",
-  "wer": 0.045,
-  "dur": 7.17,
-  "bytes": 32496
+  "text": "In the Song Dynasty (nine six zero, one two seven nine), the Broken Bridge became a popular sight for visitors.",
+  "asr": "In the Song Dynasty, 960-1279, the Broken Bridge became a popular site for visitors.",
+  "wer": 0.3,
+  "dur": 7.29,
+  "bytes": 33024
  },
  {
   "kind": "s",

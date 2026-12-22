@@ -199,6 +199,15 @@
  },
  {
   "kind": "w",
+  "key": "the-more-the-better",
+  "text": "the more ..., the better.",
+  "asr": "Next word. The more, the better.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5952
+ },
+ {
+  "kind": "w",
   "key": "a-waste-of-time",
   "text": "a waste of time.",
   "asr": "Next word, a waste of time.",
@@ -232,6 +241,15 @@
   "wer": 0.0,
   "dur": 0.94,
   "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "make-it-adj-for-sb-to-do-sth",
+  "text": "make it, adjective, for somebody to do something.",
+  "asr": "Next word, make it adjective for somebody to do something.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 13080
  },
  {
   "kind": "w",
@@ -469,12 +487,30 @@
  },
  {
   "kind": "w",
+  "key": "what-about",
+  "text": "What about?",
+  "asr": "Next word. What about?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
   "key": "never-until",
   "text": "never something until.",
   "asr": "Next word, never something until.",
   "wer": 0.0,
   "dur": 1.3,
   "bytes": 6984
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
  },
  {
   "kind": "w",
@@ -550,6 +586,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
   "key": "go-to-sea",
   "text": "go to sea.",
   "asr": "Next word. Go to C.",
@@ -596,11 +641,11 @@
  {
   "kind": "w",
   "key": "call-sb",
-  "text": "call somebody +.",
-  "asr": "Next word, call somebody plus.",
-  "wer": 0.5,
-  "dur": 1.11,
-  "bytes": 5784
+  "text": "call somebody.",
+  "asr": "Next word, call somebody.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4680
  },
  {
   "kind": "w",
@@ -839,20 +884,20 @@
  {
   "kind": "s",
   "key": "bce3f8a5",
-  "text": "¥ 18 (online).",
-  "asr": "YEN18 online.",
-  "wer": 0.5,
-  "dur": 1.6,
-  "bytes": 7464
+  "text": "18 yuan (online).",
+  "asr": "18UON online.",
+  "wer": 0.667,
+  "dur": 1.57,
+  "bytes": 7488
  },
  {
   "kind": "s",
   "key": "11da1d90",
   "text": "Rich Sara loses all after her father's death and struggles to adapt to poor life, with her tough personality helping her overcome difficulties.",
-  "asr": "Rich Sara loses all after her father's death and struggles to adapt to poor life, with her tough personality helping her overcome difficulties.",
-  "wer": 0.0,
-  "dur": 9.18,
-  "bytes": 42504
+  "asr": "Rich Sarah loses all after her father's death and struggles to adapt to poor life, with her tough personality helping her overcome difficulties.",
+  "wer": 0.043,
+  "dur": 9.11,
+  "bytes": 42384
  },
  {
   "kind": "s",
@@ -875,11 +920,11 @@
  {
   "kind": "s",
   "key": "d41920bb",
-  "text": "¥ 15 (in bookstores) ¥ 12 (online).",
-  "asr": "YEN15 in bookstores, YEN12 online.",
-  "wer": 0.4,
-  "dur": 3.09,
-  "bytes": 14640
+  "text": "15 yuan (in bookstores) 12 yuan (online).",
+  "asr": "15 yuan in bookstores, 12 yuan online.",
+  "wer": 0.0,
+  "dur": 3.18,
+  "bytes": 14928
  },
  {
   "kind": "s",
@@ -902,11 +947,11 @@
  {
   "kind": "s",
   "key": "3658527f",
-  "text": "¥ 20 (in bookstores) ¥ 16 (online).",
-  "asr": "Yen 20 in bookstores, 16 online.",
-  "wer": 0.2,
-  "dur": 3.12,
-  "bytes": 14472
+  "text": "20 yuan (in bookstores) 16 yuan (online).",
+  "asr": "20 yuan in bookstores, 16 yuan online.",
+  "wer": 0.0,
+  "dur": 3.49,
+  "bytes": 16584
  },
  {
   "kind": "s",
@@ -929,11 +974,11 @@
  {
   "kind": "s",
   "key": "dfe49999",
-  "text": "¥ 35 (in bookstores) ¥ 30 (online).",
-  "asr": "Yen 35 in bookstores, 30 online.",
-  "wer": 0.167,
-  "dur": 3.1,
-  "bytes": 14808
+  "text": "35 yuan (in bookstores) 30 yuan (online).",
+  "asr": "35 Yuan in bookstores, 30 Yuan online.",
+  "wer": 0.0,
+  "dur": 3.51,
+  "bytes": 16608
  },
  {
   "kind": "s",
@@ -1191,9 +1236,9 @@
   "kind": "s",
   "key": "77da79d4",
   "text": "The Three-Body Problem, as the most well-known work of Chinese science fiction, won the Hugo Award.",
-  "asr": "The three-body problem, as the most well-known work of Chinese science fiction, won the Huga Award.",
-  "wer": 0.056,
-  "dur": 5.93,
+  "asr": "The Three-Body Problem, as the most well-known work of Chinese science fiction, won the Hugo Award.",
+  "wer": 0.0,
+  "dur": 5.91,
   "bytes": 27240
  },
  {
@@ -1335,10 +1380,10 @@
   "kind": "s",
   "key": "21e671cb",
   "text": "When she read Jin Yong's work Legends of the Condor Heroes, she loved the stories and characters in the book.",
-  "asr": "When she read Jin Yang's work, Legends of the Condor Heroes, she loved the stories and characters in the book.",
-  "wer": 0.05,
-  "dur": 6.43,
-  "bytes": 30216
+  "asr": "When she read Jean Young's work, Legends of the Condor Heroes, she loved the stories and characters in the book.",
+  "wer": 0.1,
+  "dur": 6.48,
+  "bytes": 30096
  },
  {
   "kind": "s",
@@ -2199,10 +2244,10 @@
   "kind": "s",
   "key": "e5e482db",
   "text": "The Happy Prince is the main character from Oscar Wilde's famous story The Happy Prince.",
-  "asr": "The Happy Prince is the main character from Oscar Wilde's famous story, The Happy Prince.",
+  "asr": "The Happy Prince is the main character, from Oscar Wilde's famous story, The Happy Prince.",
   "wer": 0.0,
-  "dur": 5.46,
-  "bytes": 25152
+  "dur": 5.41,
+  "bytes": 24816
  },
  {
   "kind": "s",
@@ -2388,10 +2433,10 @@
   "kind": "s",
   "key": "a3e03bad",
   "text": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
-  "asr": "I would like to recommend The Little Prince, a famous fairy tale by the French writer Antoine de Saint-Exupéry.",
+  "asr": "I would like to recommend The Little Prince, a famous fairy tale, by the French writer Antoine de Saint-Exupéry.",
   "wer": 0.0,
-  "dur": 6.59,
-  "bytes": 29856
+  "dur": 6.64,
+  "bytes": 30312
  },
  {
   "kind": "s",

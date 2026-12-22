@@ -298,6 +298,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "stepping-stone",
   "text": "stepping stone.",
   "asr": "Next word, stepping stone.",
@@ -376,6 +385,15 @@
   "wer": 0.0,
   "dur": 1.15,
   "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -934,6 +952,15 @@
   "wer": 0.0,
   "dur": 0.7,
   "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
  },
  {
   "kind": "w",
@@ -1839,10 +1866,10 @@
   "kind": "s",
   "key": "7e163ccf",
   "text": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers, Laszlo Bodi.",
-  "asr": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers, Laszlo Badi.",
-  "wer": 0.05,
-  "dur": 7.25,
-  "bytes": 34176
+  "asr": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers, Laszlo Bodi.",
+  "wer": 0.0,
+  "dur": 7.17,
+  "bytes": 33864
  },
  {
   "kind": "s",
@@ -1850,8 +1877,8 @@
   "text": "Bodi was the lead singer for the band.",
   "asr": "Bodhi was the lead singer for the band.",
   "wer": 0.125,
-  "dur": 2.26,
-  "bytes": 11112
+  "dur": 2.09,
+  "bytes": 10920
  },
  {
   "kind": "s",
@@ -1866,10 +1893,10 @@
   "kind": "s",
   "key": "1307ce3d",
   "text": "Sadly, Bodi passed away in 2013.",
-  "asr": "Sadly, body passed away in 2013.",
+  "asr": "Sadly, Bodhi passed away in 2013.",
   "wer": 0.143,
-  "dur": 2.71,
-  "bytes": 12936
+  "dur": 2.66,
+  "bytes": 12888
  },
  {
   "kind": "s",
@@ -2028,10 +2055,10 @@
   "kind": "s",
   "key": "52ef85bf",
   "text": "Li Qiushuang's parents went to work in Fujian over 20 years ago.",
-  "asr": "Li Kie-shuang's parents went to work in Fujian over 20 years ago.",
+  "asr": "Li Qiu-shuang's parents went to work in Fujian over 20 years ago.",
   "wer": 0.167,
-  "dur": 4.35,
-  "bytes": 20352
+  "dur": 4.32,
+  "bytes": 20520
  },
  {
   "kind": "s",

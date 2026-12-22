@@ -568,6 +568,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "the-way-we-live",
   "text": "the way we live.",
   "asr": "Next word, the way we live.",
@@ -821,11 +830,11 @@
  {
   "kind": "s",
   "key": "984fc275",
-  "text": "Date: June 10~17, 2025.",
-  "asr": "Date June 10 till the 17, 2025.",
-  "wer": 0.286,
-  "dur": 3.38,
-  "bytes": 15864
+  "text": "Date: June 10 to 17, 2025.",
+  "asr": "Date June 10 to 17, 2025.",
+  "wer": 0.0,
+  "dur": 3.19,
+  "bytes": 14976
  },
  {
   "kind": "s",
@@ -866,11 +875,11 @@
  {
   "kind": "s",
   "key": "2adca7d4",
-  "text": "Date: August 7~17, 2025.",
-  "asr": "Date, August 7, till December 17, 2025.",
-  "wer": 0.286,
-  "dur": 3.69,
-  "bytes": 17400
+  "text": "Date: August 7 to 17, 2025.",
+  "asr": "Date, August 7 to 17, 2025.",
+  "wer": 0.0,
+  "dur": 3.42,
+  "bytes": 15840
  },
  {
   "kind": "s",
@@ -911,11 +920,11 @@
  {
   "kind": "s",
   "key": "17a3db7e",
-  "text": "Date: October 10~18, 2025.",
-  "asr": "Date, October 10, Tilda 18, 2025.",
-  "wer": 0.143,
-  "dur": 3.49,
-  "bytes": 16584
+  "text": "Date: October 10 to 18, 2025.",
+  "asr": "Date October 10 to 18, 2025.",
+  "wer": 0.0,
+  "dur": 3.24,
+  "bytes": 15048
  },
  {
   "kind": "s",
@@ -975,10 +984,10 @@
   "kind": "s",
   "key": "d2af7b92",
   "text": "Highlights: First time including ancient Chinese sports like jianzi and dragon boat racing.",
-  "asr": "Highlights, first time including ancient Chinese sports like giant Z and dragon boat racing.",
+  "asr": "Highlights, first time including ancient Chinese sports like jian za and dragon boat racing",
   "wer": 0.154,
-  "dur": 5.74,
-  "bytes": 26568
+  "dur": 5.77,
+  "bytes": 26688
  },
  {
   "kind": "s",
@@ -1731,10 +1740,10 @@
   "kind": "s",
   "key": "1458851c",
   "text": "Kevin is a special swimmer.",
-  "asr": "Caillouin is a special swimmer.",
-  "wer": 0.2,
-  "dur": 1.82,
-  "bytes": 9024
+  "asr": "Kevin is a special swimmer.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8136
  },
  {
   "kind": "s",
@@ -1749,10 +1758,10 @@
   "kind": "s",
   "key": "b12b2318",
   "text": "As a boy, Kevin visited national parks and he learned the Earth is in poor condition.",
-  "asr": "As a boy, Caillouin visited national parks, and he learned the Earth is in poor condition.",
-  "wer": 0.062,
-  "dur": 5.32,
-  "bytes": 24264
+  "asr": "As a boy, Kevin visited national parks, and he learned the Earth is in poor condition.",
+  "wer": 0.0,
+  "dur": 5.16,
+  "bytes": 23592
  },
  {
   "kind": "s",
@@ -1794,10 +1803,10 @@
   "kind": "s",
   "key": "20257093",
   "text": "Kevin said that the swim was so painful that it would be his last time swimming in cold water.",
-  "asr": "Caillouin said that the swim was so painful that it would be his last time swimming in cold water.",
-  "wer": 0.053,
-  "dur": 5.72,
-  "bytes": 26376
+  "asr": "Kevin said that the swim was so painful that it would be his last time swimming in cold water.",
+  "wer": 0.0,
+  "dur": 5.59,
+  "bytes": 26280
  },
  {
   "kind": "s",

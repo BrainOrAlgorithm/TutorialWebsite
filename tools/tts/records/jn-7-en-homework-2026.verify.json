@@ -109,6 +109,15 @@
  },
  {
   "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "have-a-run",
   "text": "have a run.",
   "asr": "Next word. Have a run.",
@@ -128,11 +137,20 @@
  {
   "kind": "w",
   "key": "it-takes-sb",
-  "text": "it takes somebody +.",
-  "asr": "Next word, it takes somebody plus.",
-  "wer": 0.333,
-  "dur": 1.24,
-  "bytes": 6552
+  "text": "it takes somebody, time.",
+  "asr": "Next word. It takes somebody.",
+  "wer": 0.25,
+  "dur": 1.01,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "spend-doing-sth",
+  "text": "spend, time, doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.0,
+  "dur": 1.59,
+  "bytes": 8208
  },
  {
   "kind": "w",
@@ -147,7 +165,7 @@
   "kind": "w",
   "key": "the-answer-to",
   "text": "the answer to.",
-  "asr": "Next word. The answer to.",
+  "asr": "Next word. The answer to...",
   "wer": 0.0,
   "dur": 1.01,
   "bytes": 4968
@@ -848,11 +866,11 @@
  {
   "kind": "s",
   "key": "8e43b5e3",
-  "text": "Then here comes the question: △.",
+  "text": "Then here comes the question:.",
   "asr": "Then here comes the question.",
   "wer": 0.0,
-  "dur": 1.65,
-  "bytes": 8064
+  "dur": 1.72,
+  "bytes": 8376
  },
  {
   "kind": "s",

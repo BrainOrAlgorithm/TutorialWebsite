@@ -361,6 +361,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "start-to-do-sth",
   "text": "start to do something.",
   "asr": "Next word, start to do something.",
@@ -587,11 +596,11 @@
  {
   "kind": "s",
   "key": "940fe56e",
-  "text": "OZCF Family Day Fun!, May 15th, International Day of Families.",
+  "text": "OZCF Family Day Fun! May 15th, International Day of Families.",
   "asr": "OZCF Family Day Fun, May 15th, International Day of Families.",
   "wer": 0.0,
-  "dur": 4.88,
-  "bytes": 22032
+  "dur": 4.98,
+  "bytes": 22536
  },
  {
   "kind": "s",
@@ -623,11 +632,11 @@
  {
   "kind": "s",
   "key": "eea2dbb3",
-  "text": "one thirty p.m. to four p.m. Magic show / Face painting / Fun sports game (Free for all people!).",
-  "asr": "1 30 p.m. to 4 p.m. magic show face painting slash fun sports game free for all people",
-  "wer": 0.059,
-  "dur": 6.81,
-  "bytes": 30504
+  "text": "one thirty p.m. to four p.m. Magic show, Face painting, Fun sports game (Free for all people!).",
+  "asr": "1 30 p.m. to 4 p.m. magic show face painting fun sports game free for all people",
+  "wer": 0.0,
+  "dur": 6.2,
+  "bytes": 28224
  },
  {
   "kind": "s",
@@ -641,11 +650,11 @@
  {
   "kind": "s",
   "key": "b51972f4",
-  "text": "TEL: 415-578 . Email: Clubozcf@gmail.com.",
-  "asr": "TEL 415-578, email klubosk.gmail.com.",
-  "wer": 0.083,
-  "dur": 5.49,
-  "bytes": 24576
+  "text": "Telephone: four one five, five seven eight . Email: Clubozcf at gmail dot com.",
+  "asr": "telephone for one five five seven eight email klubask at gmail dot com",
+  "wer": 0.154,
+  "dur": 5.56,
+  "bytes": 25200
  },
  {
   "kind": "s",

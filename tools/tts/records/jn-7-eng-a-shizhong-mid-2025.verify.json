@@ -19,6 +19,15 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.333,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "teachers-building",
   "text": "teachers' building.",
   "asr": "Next word, teacher's building.",
@@ -88,6 +97,15 @@
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3456
+ },
+ {
+  "kind": "w",
+  "key": "with",
+  "text": "with.",
+  "asr": "Next word, with noun prepositional phrase.",
+  "wer": 3.0,
+  "dur": 1.96,
+  "bytes": 9792
  },
  {
   "kind": "w",
@@ -334,6 +352,24 @@
  },
  {
   "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
   "key": "see-you-soon",
   "text": "see you soon.",
   "asr": "Next word. See you soon.",
@@ -380,11 +416,11 @@
  {
   "kind": "s",
   "key": "3f38d28e",
-  "text": "The four-way arrow (↔↕) shows the four directions.",
-  "asr": "The four-way arrow left up shows the four directions.",
-  "wer": 0.25,
-  "dur": 3.01,
-  "bytes": 14472
+  "text": "The four-way arrow shows the four directions.",
+  "asr": "The four-way arrow shows the four directions.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 12840
  },
  {
   "kind": "s",
@@ -434,11 +470,11 @@
  {
   "kind": "s",
   "key": "a47ea10f",
-  "text": "☑A. The UK. ☐B. China. ☐C. Canada. ☐D. The US.",
-  "asr": "Ballot box with check A. The UK be China C. Canada D. The U.S.",
-  "wer": 0.7,
-  "dur": 5.3,
-  "bytes": 23232
+  "text": "A. The UK. B. China. C. Canada. D. The US.",
+  "asr": "A the UK, B China, C Canada, D the US.",
+  "wer": 0.0,
+  "dur": 3.5,
+  "bytes": 15840
  },
  {
   "kind": "s",
@@ -452,11 +488,11 @@
  {
   "kind": "s",
   "key": "753cb28d",
-  "text": "☑A. Excellent. ☐B. Good. ☐C. OK. ☐D. Not bad.",
-  "asr": "Ballot box with check A. Excellent B. Good C, OK, D, not bad.",
-  "wer": 0.444,
-  "dur": 5.01,
-  "bytes": 21552
+  "text": "A. Excellent. B. Good. C. OK. D. Not bad.",
+  "asr": "A. Excellent. B. Good. C. Okay. D. Not bad.",
+  "wer": 0.111,
+  "dur": 2.84,
+  "bytes": 13200
  },
  {
   "kind": "s",
@@ -470,11 +506,11 @@
  {
   "kind": "s",
   "key": "6a22b30e",
-  "text": "☐A. Red. ☐B. Yellow. ☑C. Blue. ☐D. Black.",
-  "asr": "A red B yellow ballot box with check C blue D black",
-  "wer": 0.5,
-  "dur": 4.53,
-  "bytes": 19824
+  "text": "A. Red. B. Yellow. C. Blue. D. Black.",
+  "asr": "A red, B yellow, C blue, D black.",
+  "wer": 0.0,
+  "dur": 2.73,
+  "bytes": 11976
  },
  {
   "kind": "s",
@@ -488,11 +524,11 @@
  {
   "kind": "s",
   "key": "5c6ec82f",
-  "text": "☐A. Play chess. ☑B. Play football. ☐C. Draw pictures. ☐D. Others: basketball, tennis, baseball, etc.",
-  "asr": "A, play chess, ballot box with check B, play football, C, draw pictures, D, others, basketball, tennis, baseball, etc.",
-  "wer": 0.267,
-  "dur": 9.21,
-  "bytes": 40248
+  "text": "A. Play chess. B. Play football. C. Draw pictures. D. Others: basketball, tennis, baseball, etc.",
+  "asr": "A, play chess, B, play football, C, draw pictures, D, others, basketball, tennis, baseball, etc.",
+  "wer": 0.0,
+  "dur": 6.72,
+  "bytes": 30504
  },
  {
   "kind": "s",
@@ -506,11 +542,11 @@
  {
   "kind": "s",
   "key": "ac63e90e",
-  "text": "☑A. Mum. ☐B. Dad. ☐C. I'm not sure. ☐D. Others:.",
-  "asr": "Ballot box with check A. Mom B. Dad C. I'm not sure. D. Others.",
-  "wer": 0.5,
-  "dur": 4.75,
-  "bytes": 21000
+  "text": "A. Mum. B. Dad. C. I'm not sure. D. Others:.",
+  "asr": "A mom, B dad, C I'm not sure, D others.",
+  "wer": 0.1,
+  "dur": 2.84,
+  "bytes": 13272
  },
  {
   "kind": "s",
@@ -614,11 +650,11 @@
  {
   "kind": "s",
   "key": "efe10053",
-  "text": "[Clue Card 1].",
-  "asr": "Clue card ones.",
-  "wer": 0.333,
-  "dur": 1.13,
-  "bytes": 5640
+  "text": "Clue Card 1.",
+  "asr": "Clue card one.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5016
  },
  {
   "kind": "s",
@@ -731,11 +767,11 @@
  {
   "kind": "s",
   "key": "efe7bc18",
-  "text": "[Clue Card 2].",
-  "asr": "Clue card 2.",
+  "text": "Clue Card 2.",
+  "asr": "Clue card 2",
   "wer": 0.0,
-  "dur": 1.13,
-  "bytes": 5184
+  "dur": 1.08,
+  "bytes": 4824
  },
  {
   "kind": "s",
@@ -761,8 +797,8 @@
   "text": "Your sister, Mia.",
   "asr": "Your sister Mia.",
   "wer": 0.0,
-  "dur": 1.19,
-  "bytes": 6072
+  "dur": 1.13,
+  "bytes": 5664
  },
  {
   "kind": "s",
@@ -1154,11 +1190,11 @@
  {
   "kind": "s",
   "key": "aa5f37ee",
-  "text": "And it can make 20-30 liters of milk every day!",
-  "asr": "and it can make 20-30 liters of milk every day.",
+  "text": "And it can make 20 to 30 liters of milk every day!",
+  "asr": "and it can make 20 to 30 liters of milk every day.",
   "wer": 0.0,
-  "dur": 2.78,
-  "bytes": 14520
+  "dur": 3.07,
+  "bytes": 15816
  },
  {
   "kind": "s",

@@ -433,12 +433,30 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.5,
+  "dur": 1.01,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
   "key": "greenery",
   "text": "greenery.",
   "asr": "Next word, greenery.",
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn into.",
+  "asr": "Next word, turn something into something.",
+  "wer": 1.0,
+  "dur": 1.4,
+  "bytes": 7632
  },
  {
   "kind": "w",
@@ -822,10 +840,10 @@
   "kind": "w",
   "key": "mount-qomolangma",
   "text": "Mount Qomolangma.",
-  "asr": "Next word, Mount Kamalangma.",
+  "asr": "Next word, Mount Chomolangma.",
   "wer": 0.5,
-  "dur": 1.04,
-  "bytes": 5112
+  "dur": 1.11,
+  "bytes": 5376
  },
  {
   "kind": "w",
@@ -912,28 +930,28 @@
   "kind": "s",
   "key": "52de021c",
   "text": "Passage A · Tengger Desert Nature Camp.",
-  "asr": "Passage Etangar Desert Nature Camp.",
+  "asr": "Passage Etanger Desert Nature Camp",
   "wer": 0.333,
-  "dur": 2.31,
-  "bytes": 11304
+  "dur": 2.24,
+  "bytes": 10896
  },
  {
   "kind": "s",
   "key": "8d2b5e02",
   "text": "Destination: Tengger Desert, Ningxia.",
-  "asr": "Destination Tungar Deserting Shah",
+  "asr": "Destination, Tanger Deserting Shaw",
   "wer": 0.75,
-  "dur": 2.57,
-  "bytes": 11880
+  "dur": 2.5,
+  "bytes": 12072
  },
  {
   "kind": "s",
   "key": "c530edf1",
-  "text": "Dates: May 1-5 / May 2-6.",
-  "asr": "dates May 1 5 slash May 2 6",
-  "wer": 0.143,
-  "dur": 2.5,
-  "bytes": 12264
+  "text": "Dates: May 1 to 5, May 2 to 6.",
+  "asr": "Dates, May 1 to 5, May 2 to 6.",
+  "wer": 0.0,
+  "dur": 2.44,
+  "bytes": 11544
  },
  {
   "kind": "s",
@@ -1001,20 +1019,20 @@
  {
   "kind": "s",
   "key": "db753114",
-  "text": "Day 2: 6-km hike to Moon Lake Camp (Desert plants and animals, tent setup).",
-  "asr": "Day 2 6KM Hike to Moon Lake Camp Desert Plants and Animals Tent Setup",
-  "wer": 0.133,
-  "dur": 5.2,
-  "bytes": 23448
+  "text": "Day 2: 6-kilometer hike to Moon Lake Camp (Desert plants and animals, tent setup).",
+  "asr": "Day 2, 6-kilometer hike to Moon Lake Camp, Desert Plants and Animals, Tent Setup",
+  "wer": 0.0,
+  "dur": 5.59,
+  "bytes": 24600
  },
  {
   "kind": "s",
   "key": "49c70fe9",
   "text": "Day 3: Visit Alxa SEE Nature Museum (Sand control technology).",
-  "asr": "Day three, visit Oaksas Sea Nature Museum, Sand Control Technology.",
+  "asr": "Day 3. Visit Alsha Sea Nature Museum, Sand Control Technology.",
   "wer": 0.2,
-  "dur": 4.6,
-  "bytes": 21552
+  "dur": 4.61,
+  "bytes": 21456
  },
  {
   "kind": "s",
@@ -1064,11 +1082,11 @@
  {
   "kind": "s",
   "key": "1aa3bf6e",
-  "text": "Price: Adult: ¥4380/person . Child (no bed): ¥3780/person.",
-  "asr": "Price, adult, 4380 person. Child, no bed, 3780 person.",
+  "text": "Price: Adult: 4380 yuan per person . Child (no bed): 3780 yuan per person.",
+  "asr": "Price, adult, 4380 yuan per person. Child, no bed, 3780 yuan per person.",
   "wer": 0.0,
-  "dur": 5.61,
-  "bytes": 26280
+  "dur": 7.04,
+  "bytes": 32232
  },
  {
   "kind": "s",
@@ -1686,10 +1704,10 @@
   "kind": "s",
   "key": "bd53d898",
   "text": "The idea comes from two old Chinese poems, Du Fu's Spring Night Joyful Rain and Wei Zhuang's Pusa Man.",
-  "asr": "The idea comes from two old Chinese poems, Du Fu's Spring Night Joyful Rain and Wei Zhuang's Posa Man.",
-  "wer": 0.053,
+  "asr": "The idea comes from two old Chinese poems, Dufu's Spring Night Joyful Rain and Wei Zhuang's Posa Man.",
+  "wer": 0.158,
   "dur": 6.79,
-  "bytes": 30864
+  "bytes": 30504
  },
  {
   "kind": "s",
@@ -1749,10 +1767,10 @@
   "kind": "s",
   "key": "6d0e915d",
   "text": "The music uses the ruan and erhu to paint a lively spring scene.",
-  "asr": "The music uses the ryuan and her hu to paint a lively spring scene.",
-  "wer": 0.231,
-  "dur": 3.88,
-  "bytes": 18360
+  "asr": "The music uses the Ruan and her Hu to paint a lively spring scene.",
+  "wer": 0.154,
+  "dur": 3.94,
+  "bytes": 18432
  },
  {
   "kind": "s",

@@ -37,6 +37,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn into.",
+  "asr": "Next word, turn something into something.",
+  "wer": 1.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "tv-show",
   "text": "TV show.",
   "asr": "Next word, TV show.",
@@ -334,6 +343,15 @@
  },
  {
   "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "be-up-to",
   "text": "be up to.",
   "asr": "Next word. Be up to.",
@@ -381,10 +399,10 @@
   "kind": "w",
   "key": "self-centredness",
   "text": "self-centredness.",
-  "asr": "Next word, self-scentedness.",
+  "asr": "Next word, self-centeredness.",
   "wer": 0.5,
-  "dur": 1.13,
-  "bytes": 5976
+  "dur": 1.11,
+  "bytes": 5928
  },
  {
   "kind": "w",
@@ -775,6 +793,15 @@
  },
  {
   "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "weekly",
   "text": "weekly.",
   "asr": "Next word, weekly.",
@@ -898,6 +925,15 @@
   "wer": 0.0,
   "dur": 1.01,
   "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -1797,7 +1833,7 @@
   "asr": "However, self-centeredness is tricky to outrun.",
   "wer": 0.143,
   "dur": 2.8,
-  "bytes": 13248
+  "bytes": 13776
  },
  {
   "kind": "s",
@@ -1902,10 +1938,10 @@
   "kind": "s",
   "key": "ab42aab4",
   "text": "But compared with these ways we try to hide our self-centredness, boomerasking may be worse because it reduces the benefits of asking questions.",
-  "asr": "But compared with these ways, we try to hide our self-scentedness. Boomer asking may be worse because it reduces the benefits of asking questions.",
+  "asr": "But compared with these ways, we try to hide our self-centeredness. Boomer asking may be worse because it reduces the benefits of asking questions.",
   "wer": 0.125,
-  "dur": 8.63,
-  "bytes": 40704
+  "dur": 8.66,
+  "bytes": 40824
  },
  {
   "kind": "s",

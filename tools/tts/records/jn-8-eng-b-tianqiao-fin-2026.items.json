@@ -1,10 +1,9 @@
 {
  "id": "jn-8-eng-b-tianqiao-fin-2026",
  "unknown": [
+  "Jamie=ʤˈAmi",
   "Raydis=ɹˈAdiz",
-  "adj=əʤ",
-  "café=kæfˈA",
-  "fu=fˈu"
+  "café=kæfˈA"
  ],
  "items": [
   {
@@ -1254,8 +1253,8 @@
    "w": "one of the most + adj. + n.",
    "pos": "phr.",
    "key": "one-of-the-most-adj-n",
-   "text": "one of the most + adj.",
-   "ps": "wˈʌn ʌv ðə mˈOst plˈʌs əʤ .",
+   "text": "one of the most, adjective.",
+   "ps": "wˈʌn ʌv ðə mˈOst , ˈæʤəktɪv .",
    "file": "audio/w/one-of-the-most-adj-n.mp3"
   },
   {
@@ -2442,8 +2441,8 @@
    "w": "find it + adj. + to do sth.",
    "pos": "phr.",
    "key": "find-it-adj-to-do-sth",
-   "text": "find it + adj. + to do something.",
-   "ps": "fˈInd ɪt plˈʌs əʤ .  tə dˈu sˈʌmθˌɪŋ .",
+   "text": "find it, adjective, to do something.",
+   "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/find-it-adj-to-do-sth.mp3"
   },
   {
@@ -6053,7 +6052,7 @@
    "key": "009703c8",
    "text": "Finally, Grandma asked her friend Jamie, an expert, for help.",
    "file": "audio/s/jn-8-eng-b-tianqiao-fin-2026/009703c8.mp3",
-   "ps": "fˈInᵊli , ɡɹˈændmˌɑ ˈæskt hɜɹ fɹˈɛnd ʤˌɑmjˈɛ , ɐn ˈɛkspˌɜɹt , fɔɹ hˈɛlp ."
+   "ps": "fˈInᵊli , ɡɹˈændmˌɑ ˈæskt hɜɹ fɹˈɛnd ʤˈAmi , ɐn ˈɛkspˌɜɹt , fɔɹ hˈɛlp ."
   },
   {
    "kind": "s",
@@ -6062,7 +6061,7 @@
    "key": "2fc068ee",
    "text": "\"Maybe you should hit the bottom of the tree to stimulate its roots,\" Jamie said.",
    "file": "audio/s/jn-8-eng-b-tianqiao-fin-2026/2fc068ee.mp3",
-   "ps": "“ mˈAbi ju ʃˌʊd hˈɪt ðə bˈɑTəm ʌv ðə tɹˈi tə stˈɪmjəlˌAt ɪts ɹˈuts , ” ʤˌɑmjˈɛ sˈɛd ."
+   "ps": "“ mˈAbi ju ʃˌʊd hˈɪt ðə bˈɑTəm ʌv ðə tɹˈi tə stˈɪmjəlˌAt ɪts ɹˈuts , ” ʤˈAmi sˈɛd ."
   },
   {
    "kind": "s",

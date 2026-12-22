@@ -46,6 +46,15 @@
  },
  {
   "kind": "w",
+  "key": "with",
+  "text": "with.",
+  "asr": "Next word, with noun prepositional phrase.",
+  "wer": 3.0,
+  "dur": 1.96,
+  "bytes": 9792
+ },
+ {
+  "kind": "w",
   "key": "save-money",
   "text": "save money.",
   "asr": "Next word, save money.",
@@ -200,11 +209,11 @@
  {
   "kind": "w",
   "key": "find-it-adj-to-do",
-  "text": "find it + adj.",
-  "asr": "Next word, find it plus edge.",
-  "wer": 0.667,
-  "dur": 1.18,
-  "bytes": 5856
+  "text": "find it, adjective.",
+  "asr": "Next word. Find it adjective.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6144
  },
  {
   "kind": "w",
@@ -451,6 +460,15 @@
  },
  {
   "kind": "w",
+  "key": "after-school",
+  "text": "after-school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
   "key": "table-tennis",
   "text": "table tennis.",
   "asr": "Next word, table tennis.",
@@ -570,10 +588,10 @@
   "kind": "s",
   "key": "5a849e6b",
   "text": "It's very easy.\", Ms Huang.",
-  "asr": "It's very easy, MS Huang.",
-  "wer": 0.0,
-  "dur": 2.04,
-  "bytes": 9744
+  "asr": "It's very easy, Ms. Huang.",
+  "wer": 0.2,
+  "dur": 2.0,
+  "bytes": 9648
  },
  {
   "kind": "s",
@@ -1128,10 +1146,10 @@
   "kind": "s",
   "key": "f0c5a1f6",
   "text": "Kevin: \"I'm interested in ancient cities.\"",
-  "asr": "Caillouin, I'm interested in ancient cities.",
-  "wer": 0.167,
-  "dur": 2.75,
-  "bytes": 13224
+  "asr": "Kevin, I'm interested in ancient cities.",
+  "wer": 0.0,
+  "dur": 2.52,
+  "bytes": 12384
  },
  {
   "kind": "s",
@@ -1290,28 +1308,28 @@
   "kind": "s",
   "key": "c61fe0a9",
   "text": "Linda: Hi Lucy. This is Linda.",
-  "asr": "LeanDah Hi Lucy. This is LeanDah.",
-  "wer": 0.333,
-  "dur": 2.46,
-  "bytes": 11472
+  "asr": "Linda Hi Lucy, this is Linda.",
+  "wer": 0.0,
+  "dur": 2.3,
+  "bytes": 10584
  },
  {
   "kind": "s",
   "key": "fb1895b9",
   "text": "Lucy: Hi, Linda. How is it going?",
-  "asr": "Lucy Heilin-Dah, how is it going?",
-  "wer": 0.286,
-  "dur": 2.37,
-  "bytes": 11256
+  "asr": "Lucy, hi Linda, how is it going?",
+  "wer": 0.0,
+  "dur": 2.35,
+  "bytes": 10896
  },
  {
   "kind": "s",
   "key": "fb164d4e",
   "text": "Linda: Pretty Good! I really enjoy the life in Shanghai. The life here is colorful.",
-  "asr": "Lin Da, pretty good. I really enjoy the life in Shanghai. The life here is colorful.",
-  "wer": 0.133,
-  "dur": 5.13,
-  "bytes": 23712
+  "asr": "Linda, pretty good. I really enjoy the life in Shanghai. The life here is colorful.",
+  "wer": 0.0,
+  "dur": 5.03,
+  "bytes": 23112
  },
  {
   "kind": "s",
@@ -1326,10 +1344,10 @@
   "kind": "s",
   "key": "2ad8460d",
   "text": "Linda: It's sunny and warm.",
-  "asr": "LeanDah, it's sunny and warm.",
-  "wer": 0.2,
-  "dur": 1.88,
-  "bytes": 8304
+  "asr": "Linda, it's sunny and warm.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 8280
  },
  {
   "kind": "s",
@@ -1344,10 +1362,10 @@
   "kind": "s",
   "key": "395f1b9f",
   "text": "Linda: I'm reading a story named Hua Mulan. I'm trying to know more about Chinese.",
-  "asr": "Lin Da, I'm reading a story named Wamulan. I'm trying to know more about Chinese.",
-  "wer": 0.267,
-  "dur": 4.76,
-  "bytes": 22176
+  "asr": "Linda, I'm reading a story named Wamulan. I'm trying to know more about Chinese.",
+  "wer": 0.133,
+  "dur": 4.69,
+  "bytes": 21528
  },
  {
   "kind": "s",
@@ -1362,10 +1380,10 @@
   "kind": "s",
   "key": "45a7e179",
   "text": "Linda: A girl named Hua Mulan pretended to be a boy to join the army instead of her father.",
-  "asr": "Lineda, a girl named Hua Mulan, pretended to be a boy to join the army instead of her father.",
-  "wer": 0.053,
+  "asr": "Linda, a girl named Hua Mulan, pretended to be a boy to join the army instead of her father.",
+  "wer": 0.0,
   "dur": 5.7,
-  "bytes": 26208
+  "bytes": 26400
  },
  {
   "kind": "s",
@@ -1380,10 +1398,10 @@
   "kind": "s",
   "key": "e70332cd",
   "text": "Linda: No problem. Oh, I have to go now. I'll call you later.",
-  "asr": "Lean dot, no problem. Oh, I have to go now. I'll call you later.",
-  "wer": 0.154,
-  "dur": 3.79,
-  "bytes": 16992
+  "asr": "Linda, no problem. Oh, I have to go now. I'll call you later.",
+  "wer": 0.0,
+  "dur": 3.77,
+  "bytes": 16848
  },
  {
   "kind": "s",

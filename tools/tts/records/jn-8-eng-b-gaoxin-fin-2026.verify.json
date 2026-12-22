@@ -19,6 +19,15 @@
  },
  {
   "kind": "w",
+  "key": "clean-up",
+  "text": "clean-up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
   "key": "protect-the-environment",
   "text": "protect the environment.",
   "asr": "Next word, protect the environment.",
@@ -61,6 +70,15 @@
   "wer": 0.0,
   "dur": 0.85,
   "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-at",
+  "text": "call somebody at.",
+  "asr": "Next word, call somebody at.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5664
  },
  {
   "kind": "w",
@@ -478,6 +496,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "choose-not-to-do-sth",
   "text": "choose not to do something.",
   "asr": "Next word, choose not to do something.",
@@ -727,6 +754,15 @@
   "wer": 0.0,
   "dur": 1.24,
   "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -1073,11 +1109,11 @@
  {
   "kind": "s",
   "key": "3bf1a742",
-  "text": "If you are interested, please call Ms. Li at 0531-5566789 or send an email to elderlycenter@163.com.",
-  "asr": "If you are interested, please call Ms. Lee at 530-15-566-789 or send an email to Elder Licenter at 163-COM.",
-  "wer": 0.52,
-  "dur": 10.55,
-  "bytes": 48528
+  "text": "If you are interested, please call Ms. Li at zero five three one, five five six six seven eight nine or send an email to elderlycenter at one six three dot com.",
+  "asr": "If you are interested, please call Ms. Lee at 0531-556-6789 or send an email to Elder Licenter at 163.com.",
+  "wer": 0.438,
+  "dur": 10.67,
+  "bytes": 48672
  },
  {
   "kind": "s",

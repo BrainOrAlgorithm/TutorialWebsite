@@ -73,6 +73,15 @@
  },
  {
   "kind": "w",
+  "key": "learn-from",
+  "text": "learn something from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 0.333,
+  "dur": 1.46,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
   "key": "eraser",
   "text": "eraser.",
   "asr": "Next word, eraser.",
@@ -119,11 +128,11 @@
  {
   "kind": "w",
   "key": "what-a-adj-n",
-  "text": "What a + adj. + n. ...!",
-  "asr": "Next word. What a plasage, N.",
+  "text": "What a, adjective, noun!",
+  "asr": "Next word, what an adjective noun.",
   "wer": 0.25,
-  "dur": 1.31,
-  "bytes": 6480
+  "dur": 1.35,
+  "bytes": 6648
  },
  {
   "kind": "w",
@@ -223,6 +232,15 @@
   "wer": 0.0,
   "dur": 0.91,
   "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -750,10 +768,10 @@
   "kind": "s",
   "key": "cb08921e",
   "text": "Teng Fei knows a lot about Sanmao’s stories, because his father gives him the books to celebrate his 12th birthday.",
-  "asr": "Tung-Fei knows a lot about Sanmao stories, because his father gives him the books to celebrate his 12th birthday.",
-  "wer": 0.1,
-  "dur": 6.81,
-  "bytes": 32208
+  "asr": "Tung Fe knows a lot about San Mao's stories, because his father gives him the books to celebrate his 12th birthday.",
+  "wer": 0.2,
+  "dur": 6.84,
+  "bytes": 32136
  },
  {
   "kind": "s",

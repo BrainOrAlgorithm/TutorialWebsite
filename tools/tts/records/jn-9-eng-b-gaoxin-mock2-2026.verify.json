@@ -199,6 +199,15 @@
  },
  {
   "kind": "w",
+  "key": "for",
+  "text": "for.",
+  "asr": "Next word. For time.",
+  "wer": 1.0,
+  "dur": 0.78,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
   "key": "by-hand",
   "text": "by hand.",
   "asr": "Next word, by hand.",
@@ -250,6 +259,15 @@
   "wer": 0.0,
   "dur": 0.53,
   "bytes": 2448
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn into.",
+  "asr": "Next word. Turn into.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3912
  },
  {
   "kind": "w",
@@ -586,6 +604,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "repetition",
   "text": "repetition.",
   "asr": "Next word, repetition.",
@@ -691,6 +718,15 @@
   "wer": 0.0,
   "dur": 0.71,
   "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -919,6 +955,15 @@
  },
  {
   "kind": "w",
+  "key": "no-problem",
+  "text": "no problem.",
+  "asr": "Next word, no problem.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
   "key": "plant-vegetables",
   "text": "plant vegetables.",
   "asr": "Next word, plant vegetables.",
@@ -1144,6 +1189,15 @@
  },
  {
   "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "score",
   "text": "score.",
   "asr": "Next word, score.",
@@ -1301,8 +1355,8 @@
   "text": "How often?",
   "asr": "Next word. How often?",
   "wer": 0.0,
-  "dur": 0.9,
-  "bytes": 4440
+  "dur": 0.87,
+  "bytes": 4176
  },
  {
   "kind": "w",
@@ -1598,8 +1652,8 @@
   "text": "Anika, aged 11: At the beginning, I thought I should have excellent handwriting to learn this art, but I was wrong!",
   "asr": "Annika, aged 11. At the beginning, I thought I should have excellent handwriting to learn this art, but I was wrong.",
   "wer": 0.048,
-  "dur": 7.24,
-  "bytes": 33264
+  "dur": 7.0,
+  "bytes": 32040
  },
  {
   "kind": "s",
@@ -2136,10 +2190,10 @@
   "kind": "s",
   "key": "e5122853",
   "text": "Robert Zajonc, the discoverer of the effect, tested how a group of people reacted to a set of disordered shapes.",
-  "asr": "Robert Zajunk, the discoverer of the effect, tested how a group of people reacted to a set of disordered shapes.",
+  "asr": "Robert Zients, the discoverer of the effect, tested how a group of people reacted to a set of disordered shapes.",
   "wer": 0.05,
-  "dur": 6.56,
-  "bytes": 30048
+  "dur": 6.55,
+  "bytes": 29880
  },
  {
   "kind": "s",

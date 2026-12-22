@@ -2657,11 +2657,11 @@
  {
   "kind": "w",
   "key": "find-oneself",
-  "text": "find oneself +.",
-  "asr": "Next word, find oneself plus.",
-  "wer": 0.5,
-  "dur": 1.25,
-  "bytes": 6576
+  "text": "find oneself.",
+  "asr": "Next word, find oneself.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5616
  },
  {
   "kind": "w",
@@ -3017,11 +3017,11 @@
  {
   "kind": "s",
   "key": "03f52ae2",
-  "text": "Classes: October 8: nine a.m., twelve p.m.; October 30: two p.m., five p.m.; November 17: six thirty p.m., nine thirty p.m.",
+  "text": "Classes: October 8: nine a.m. twelve p.m.; October 30: two p.m. five p.m.; November 17: six thirty p.m. nine thirty p.m.",
   "asr": "Classes October 8, 9 a.m. 12 p.m. October 30, 2 p.m. 5 p.m. November 17, 6 30 p.m. 9 30 p.m.",
   "wer": 0.0,
-  "dur": 11.0,
-  "bytes": 48096
+  "dur": 10.52,
+  "bytes": 46560
  },
  {
   "kind": "s",
@@ -3035,11 +3035,11 @@
  {
   "kind": "s",
   "key": "0072d179",
-  "text": "To register, send an email to babymassage@wellness.org with your preferred class.",
-  "asr": "To register, send an email to babeamassageatwellness.org with your preferred class.",
-  "wer": 0.154,
-  "dur": 5.6,
-  "bytes": 25968
+  "text": "To register, send an email to babymassage at wellness dot org with your preferred class.",
+  "asr": "To register, send an email to BabaMessage at Wellness.org with your preferred class.",
+  "wer": 0.133,
+  "dur": 5.75,
+  "bytes": 26496
  },
  {
   "kind": "s",
@@ -3062,29 +3062,29 @@
  {
   "kind": "s",
   "key": "64edbf2d",
-  "text": "For more information, please call us at 385-1258.",
-  "asr": "For more information, please call us at 380-512-58.",
-  "wer": 0.235,
-  "dur": 4.46,
-  "bytes": 21216
+  "text": "For more information, please call us at three eight five, one two five eight.",
+  "asr": "For more information, please call us at 385-1258.",
+  "wer": 0.357,
+  "dur": 4.55,
+  "bytes": 21264
  },
  {
   "kind": "s",
   "key": "361af508",
-  "text": "To: babymassage@wellness.org.",
-  "asr": "to Babe a Message at Wellness org.",
-  "wer": 1.0,
-  "dur": 2.19,
-  "bytes": 10320
+  "text": "To: babymassage at wellness dot org.",
+  "asr": "to babeamassageatwellness.org.",
+  "wer": 0.667,
+  "dur": 2.42,
+  "bytes": 11112
  },
  {
   "kind": "s",
   "key": "1b33dd19",
-  "text": "From: sallyanns63@pmail.com.",
-  "asr": "from SallyN63 at PMail, com.",
-  "wer": 0.4,
-  "dur": 2.88,
-  "bytes": 13296
+  "text": "From: sallyanns 63 at pmail dot com.",
+  "asr": "from SallyAnn63 at PMail.com.",
+  "wer": 0.375,
+  "dur": 3.06,
+  "bytes": 14496
  },
  {
   "kind": "s",
@@ -3512,11 +3512,11 @@
  {
   "kind": "s",
   "key": "b818a6fc",
-  "text": "On Oct 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
-  "asr": "On Oct. 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster catching season.",
+  "text": "On October 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
+  "asr": "On October 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
   "wer": 0.0,
-  "dur": 8.11,
-  "bytes": 37392
+  "dur": 8.3,
+  "bytes": 37320
  },
  {
   "kind": "s",
@@ -3800,11 +3800,11 @@
  {
   "kind": "s",
   "key": "238b3300",
-  "text": "Although school ended at 2 p.m., the team would continue to work on their invention until 6 or 7 p.m. at school.",
+  "text": "Although school ended at 2 p.m. the team would continue to work on their invention until 6 or 7 p.m. at school.",
   "asr": "Although school ended at 2 p.m., the team would continue to work on their invention until 6 or 7 p.m. at school.",
   "wer": 0.0,
-  "dur": 7.39,
-  "bytes": 34080
+  "dur": 7.34,
+  "bytes": 33504
  },
  {
   "kind": "s",
@@ -3954,10 +3954,10 @@
   "kind": "s",
   "key": "16ad85ea",
   "text": "In China, people use the idiom loumajiao (\"to reveal a horse's foot\") to describe a situation in which a secret is revealed.",
-  "asr": "In China, people use the idiom lamejiao to reveal a horse's foot, to describe a situation in which a secret is revealed.",
-  "wer": 0.045,
-  "dur": 8.08,
-  "bytes": 37224
+  "asr": "In China, people use the idiom lo ma jiao to reveal a horse's foot, to describe a situation in which a secret is revealed.",
+  "wer": 0.136,
+  "dur": 8.01,
+  "bytes": 37152
  },
  {
   "kind": "s",
@@ -4044,37 +4044,37 @@
   "kind": "s",
   "key": "2a22baf7",
   "text": "The idiom loumajiao comes from this story.",
-  "asr": "The idiom Lao-mee-jow comes from this story.",
-  "wer": 0.429,
+  "asr": "The idiom Loma Zhao comes from this story.",
+  "wer": 0.286,
   "dur": 2.32,
-  "bytes": 11472
+  "bytes": 11304
  },
  {
   "kind": "s",
   "key": "80117187",
   "text": "However, research shows that loumajiao may have actually come from a kind of ancient practice.",
-  "asr": "However, research shows that L'Almagio may have actually come from a kind of ancient practice.",
-  "wer": 0.067,
-  "dur": 5.51,
-  "bytes": 26064
+  "asr": "However, research shows that lo ma jiao may have actually come from a kind of ancient practice.",
+  "wer": 0.2,
+  "dur": 5.78,
+  "bytes": 26952
  },
  {
   "kind": "s",
   "key": "4f6e9103",
   "text": "The qilin is a mythical animal that stands for good luck.",
-  "asr": "The Killen is a mythical animal that stands for good luck.",
+  "asr": "The chileen is a mythical animal that stands for good luck.",
   "wer": 0.091,
-  "dur": 3.4,
-  "bytes": 15864
+  "dur": 3.42,
+  "bytes": 15960
  },
  {
   "kind": "s",
   "key": "39a89a32",
   "text": "In ancient times, people would paint \"qilin skin\" on a large piece of cloth and put it on a horse so that the horse would look like a qilin.",
-  "asr": "In ancient times, people would paint killin' skin on a large piece of cloth and put it on a horse so that the horse would look like a killin'.",
+  "asr": "In ancient times, people would paint Chilin's skin on a large piece of cloth and put it on a horse so that the horse would look like a Chilin.",
   "wer": 0.069,
-  "dur": 7.91,
-  "bytes": 36120
+  "dur": 8.19,
+  "bytes": 37752
  },
  {
   "kind": "s",
@@ -4089,10 +4089,10 @@
   "kind": "s",
   "key": "bc6fe411",
   "text": "Gradually, loumajiao came to mean \"revealing a secret\".",
-  "asr": "Gradually, La Meijiao came to mean, revealing a secret.",
+  "asr": "Gradually, Loma Zhao came to mean, revealing a secret.",
   "wer": 0.25,
-  "dur": 3.29,
-  "bytes": 16104
+  "dur": 3.3,
+  "bytes": 15600
  },
  {
   "kind": "s",
@@ -4215,10 +4215,10 @@
   "kind": "s",
   "key": "9179fc6d",
   "text": "Then he called his wife Katie.",
-  "asr": "Then he called his wife Katya.",
-  "wer": 0.167,
-  "dur": 1.77,
-  "bytes": 8664
+  "asr": "Then he called his wife Katie.",
+  "wer": 0.0,
+  "dur": 1.63,
+  "bytes": 8496
  },
  {
   "kind": "s",
@@ -4260,10 +4260,10 @@
   "kind": "s",
   "key": "482c7fc9",
   "text": "Knowing Pepper and Cooper needed a forever home, Gus and Katie reached out to a special shelter where the pair could stay together.",
-  "asr": "Knowing Pepper and Cooper needed a forever home, Gus and Katye reached out to a special shelter where the pair could stay together.",
-  "wer": 0.043,
-  "dur": 7.67,
-  "bytes": 35184
+  "asr": "Knowing Pepper and Cooper needed a forever home, Gus and Katie reached out to a special shelter where the pair could stay together.",
+  "wer": 0.0,
+  "dur": 7.45,
+  "bytes": 33768
  },
  {
   "kind": "s",
@@ -4278,10 +4278,10 @@
   "kind": "s",
   "key": "088bb798",
   "text": "Days passed, and Katie kept calling the shelter to check on Pepper and Cooper.",
-  "asr": "Days passed, and Katya kept calling the shelter to check on Pepper and Cooper.",
-  "wer": 0.071,
-  "dur": 4.47,
-  "bytes": 20736
+  "asr": "Days passed, and Katie kept calling the shelter to check on Pepper and Cooper.",
+  "wer": 0.0,
+  "dur": 4.33,
+  "bytes": 20112
  },
  {
   "kind": "s",

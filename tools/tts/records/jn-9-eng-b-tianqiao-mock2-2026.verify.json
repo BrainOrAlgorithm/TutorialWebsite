@@ -10,6 +10,15 @@
  },
  {
   "kind": "w",
+  "key": "how-often",
+  "text": "How often?",
+  "asr": "Next word. How often?",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
   "key": "answer-the-phone",
   "text": "answer the phone.",
   "asr": "Next word, answer the phone.",
@@ -70,6 +79,15 @@
   "wer": 0.0,
   "dur": 0.97,
   "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "from-to",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7464
  },
  {
   "kind": "w",
@@ -187,6 +205,15 @@
   "wer": 0.0,
   "dur": 0.7,
   "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "sign-up",
+  "text": "sign-up.",
+  "asr": "Next word. Sign up.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3888
  },
  {
   "kind": "w",
@@ -775,6 +802,15 @@
  },
  {
   "kind": "w",
+  "key": "adj-enough-to-do-sth",
+  "text": "adjective, enough to do something.",
+  "asr": "Next word. Adjective enough to do something.",
+  "wer": 0.0,
+  "dur": 1.81,
+  "bytes": 9504
+ },
+ {
+  "kind": "w",
   "key": "remember-doing-sth",
   "text": "remember doing something.",
   "asr": "Next word. Remember doing something.",
@@ -1020,7 +1056,7 @@
   "kind": "w",
   "key": "my-pleasure",
   "text": "my pleasure.",
-  "asr": "Next word. My pleasure.",
+  "asr": "Next word, my pleasure.",
   "wer": 0.0,
   "dur": 0.81,
   "bytes": 4128
@@ -1396,6 +1432,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "waste-time",
   "text": "waste time.",
   "asr": "Next word, waste time.",
@@ -1487,11 +1532,11 @@
  {
   "kind": "s",
   "key": "eb50435a",
-  "text": "Track: 200 meters, 400 meters, 800 meters, the 4×100-metre relay, the teacher-student relay race.",
-  "asr": "Track 200 meters, 400 meters, 800 meters, the four times 100 meter relay, the teacher student relay race.",
-  "wer": 0.095,
-  "dur": 8.91,
-  "bytes": 41832
+  "text": "Track: 200 meters, 400 meters, 800 meters, the 4 by 100-metre relay, the teacher-student relay race.",
+  "asr": "Track 200 meters, 400 meters, 800 meters, the 4 by 100 meter relay, the teacher-student relay race.",
+  "wer": 0.045,
+  "dur": 8.51,
+  "bytes": 39888
  },
  {
   "kind": "s",
@@ -1568,11 +1613,11 @@
  {
   "kind": "s",
   "key": "7f025edb",
-  "text": "To sign up, please email Ms Li at Sally@sina.com.",
-  "asr": "To sign up, please email msl at sallyatcena.com.",
-  "wer": 0.364,
-  "dur": 3.39,
-  "bytes": 15912
+  "text": "To sign up, please email Ms Li at Sally at sina dot com.",
+  "asr": "To sign up, please email Ms. Lee at sallyatcena.com.",
+  "wer": 0.462,
+  "dur": 3.48,
+  "bytes": 16488
  },
  {
   "kind": "s",
@@ -1847,7 +1892,7 @@
  {
   "kind": "s",
   "key": "b91e7fa2",
-  "text": "Typical characters are ▲, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
+  "text": "Typical characters are , who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
   "asr": "Typical characters are, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
   "wer": 0.0,
   "dur": 8.65,

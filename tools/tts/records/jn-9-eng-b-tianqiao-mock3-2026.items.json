@@ -2,9 +2,10 @@
  "id": "jn-9-eng-b-tianqiao-mock3-2026",
  "unknown": [
   "@Bobo=æt bˈObO",
+  "Linda=lˈɪndə",
   "Luke's=lˈuks",
-  "wastewater=wˈAstwɔTəɹ",
-  "zongzi=zˈɑŋzi"
+  "Luke=lˈuk",
+  "wastewater=wˈAstwɔTəɹ"
  ],
  "items": [
   {
@@ -4333,7 +4334,7 @@
    "pos": "",
    "key": "make-zongzi",
    "text": "make zongzi.",
-   "ps": "mˌAk zˈɑŋzi .",
+   "ps": "mˌAk dzˌʊŋdzˈə .",
    "file": "audio/w/make-zongzi.mp3"
   },
   {
@@ -5531,7 +5532,7 @@
    "key": "e4124809",
    "text": "Linda: Good morning! I want to join your evening art class.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e4124809.mp3",
-   "ps": "lˌindˈɑ : ɡˈʊd mˈɔɹnɪŋ ! ˌI wˈɑnt tə ʤˈYn jʊɹ ˈivnɪŋ ˈɑɹt klˈæs ."
+   "ps": "lˈɪndə : ɡˈʊd mˈɔɹnɪŋ ! ˌI wˈɑnt tə ʤˈYn jʊɹ ˈivnɪŋ ˈɑɹt klˈæs ."
   },
   {
    "kind": "s",
@@ -5549,7 +5550,7 @@
    "key": "c249f822",
    "text": "Linda: The Chinese painting class. I really love Chinese painting.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/c249f822.mp3",
-   "ps": "lˌindˈɑ : ðə ʧˌInˈiz pˈAntɪŋ klˈæs . ˌI ɹˈiᵊli lˈʌv ʧˌInˈiz pˈAntɪŋ ."
+   "ps": "lˈɪndə : ðə ʧˌInˈiz pˈAntɪŋ klˈæs . ˌI ɹˈiᵊli lˈʌv ʧˌInˈiz pˈAntɪŋ ."
   },
   {
    "kind": "s",
@@ -5567,7 +5568,7 @@
    "key": "b38582f1",
    "text": "Linda: OK. My name is Linda Green.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/b38582f1.mp3",
-   "ps": "lˌindˈɑ : ˌOkˈA . mˌI nˈAm ɪz lˌindˈɑ ɡɹˈin ."
+   "ps": "lˈɪndə : ˌOkˈA . mˌI nˈAm ɪz lˈɪndə ɡɹˈin ."
   },
   {
    "kind": "s",
@@ -5585,7 +5586,7 @@
    "key": "3b2c0230",
    "text": "Linda: I'm from America, but I work and live in China now.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/3b2c0230.mp3",
-   "ps": "lˌindˈɑ : ˌIm fɹʌm əmˈɛɹəkə , bˌʌt ˌI wˈɜɹk ænd lˈɪv ɪn ʧˈInə nˈW ."
+   "ps": "lˈɪndə : ˌIm fɹʌm əmˈɛɹəkə , bˌʌt ˌI wˈɜɹk ænd lˈɪv ɪn ʧˈInə nˈW ."
   },
   {
    "kind": "s",
@@ -5603,7 +5604,7 @@
    "key": "e88495fb",
    "text": "Linda: Sure. It's 58 Chang'an Road.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/e88495fb.mp3",
-   "ps": "lˌindˈɑ : ʃˈʊɹ . ˌɪts fˈɪfti ˈAt ʧˌɑŋˈɑn ɹˈOd ."
+   "ps": "lˈɪndə : ʃˈʊɹ . ˌɪts fˈɪfti ˈAt ʧˌɑŋˈɑn ɹˈOd ."
   },
   {
    "kind": "s",
@@ -5619,9 +5620,9 @@
    "sec": "sec-3",
    "en": "Linda: It's 6254-9957.",
    "key": "308c4f0e",
-   "text": "Linda: It's 6254-9957.",
+   "text": "Linda: It's six two five four, nine nine five seven.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/308c4f0e.mp3",
-   "ps": "lˌindˈɑ : ˌɪts sˌɪksti tˌu fˌɪfti fˌɔɹnˈIndi nˈIn fˈɪfti sˈɛvən ."
+   "ps": "lˈɪndə : ˌɪts sˈɪks tˈu fˈIv fˈɔɹ , nˈIn nˈIn fˈIv sˈɛvən ."
   },
   {
    "kind": "s",
@@ -5648,7 +5649,7 @@
    "key": "a96b7334",
    "text": "Luke was wearing his basketball clothes, waiting in the chair for his chance to play, but until last week, nobody asked him to play.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/a96b7334.mp3",
-   "ps": "lˌukˈʌ wʌz wˈɛɹɪŋ hɪz bˈæskətbˌɔl klˈOðz , wˈATɪŋ ɪn ðə ʧˈɛɹ fɔɹ hɪz ʧˈæns tə plˈA , bˌʌt ˌʌntˈɪl lˈæst wˈik , nˈObˌɑdi ˈæskt hˌɪm tə plˈA ."
+   "ps": "lˈuk wʌz wˈɛɹɪŋ hɪz bˈæskətbˌɔl klˈOðz , wˈATɪŋ ɪn ðə ʧˈɛɹ fɔɹ hɪz ʧˈæns tə plˈA , bˌʌt ˌʌntˈɪl lˈæst wˈik , nˈObˌɑdi ˈæskt hˌɪm tə plˈA ."
   },
   {
    "kind": "s",
@@ -5657,7 +5658,7 @@
    "key": "6681a9ce",
    "text": "Although the 18-year-old student does well in playing basketball, his coach wouldn't like to bring Luke into play.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/6681a9ce.mp3",
-   "ps": "ɔlðˈO ði ˌAtˈin jˈɪɹ ˈOld stˈudᵊnt dˈʌz wˈɛl ɪn plˈAɪŋ bˈæskətbˌɔl , hɪz kˈOʧ wˈʊdᵊnt lˈIk tə bɹˈɪŋ lˌukˈʌ ˈɪntu plˈA ."
+   "ps": "ɔlðˈO ði ˌAtˈin jˈɪɹ ˈOld stˈudᵊnt dˈʌz wˈɛl ɪn plˈAɪŋ bˈæskətbˌɔl , hɪz kˈOʧ wˈʊdᵊnt lˈIk tə bɹˈɪŋ lˈuk ˈɪntu plˈA ."
   },
   {
    "kind": "s",
@@ -5666,7 +5667,7 @@
    "key": "d07fff6a",
    "text": "He was afraid that Luke would get hurt.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/d07fff6a.mp3",
-   "ps": "hˌi wʌz əfɹˈAd ðæt lˌukˈʌ wʊd ɡɛt hˈɜɹt ."
+   "ps": "hˌi wʌz əfɹˈAd ðæt lˈuk wʊd ɡɛt hˈɜɹt ."
   },
   {
    "kind": "s",
@@ -5675,7 +5676,7 @@
    "key": "1ec2716a",
    "text": "This is because it's kind of difficult for Luke to see thing, even when he wears glasses.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/1ec2716a.mp3",
-   "ps": "ðˌɪs ɪz bəkˈʌz ɪts kˈInd ʌv dˈɪfəkəlt fɔɹ lˌukˈʌ tə sˈi θˈɪŋ , ˈivən wˌɛn hi wˈɛɹz ɡlˈæsᵻz ."
+   "ps": "ðˌɪs ɪz bəkˈʌz ɪts kˈInd ʌv dˈɪfəkəlt fɔɹ lˈuk tə sˈi θˈɪŋ , ˈivən wˌɛn hi wˈɛɹz ɡlˈæsᵻz ."
   },
   {
    "kind": "s",
@@ -5711,7 +5712,7 @@
    "key": "92f20ced",
    "text": "With the watchers already standing to give him a warm welcome, Luke got into position as he was cheered up by the crowd.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/92f20ced.mp3",
-   "ps": "wˌɪð ðə wˈɑʧəɹz ˌɔlɹˈɛdi stˈændɪŋ tə ɡˈɪv hˌɪm ɐ wˈɔɹm wˈɛlkəm , lˌukˈʌ ɡɑt ˈɪntu pəzˈɪʃən æz hi wʌz ʧˈɪɹd ˌʌp bI ðə kɹˈWd ."
+   "ps": "wˌɪð ðə wˈɑʧəɹz ˌɔlɹˈɛdi stˈændɪŋ tə ɡˈɪv hˌɪm ɐ wˈɔɹm wˈɛlkəm , lˈuk ɡɑt ˈɪntu pəzˈɪʃən æz hi wʌz ʧˈɪɹd ˌʌp bI ðə kɹˈWd ."
   },
   {
    "kind": "s",
@@ -5765,7 +5766,7 @@
    "key": "cc016c78",
    "text": "As the watchers waited, Luke shot the ball.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/cc016c78.mp3",
-   "ps": "ˌæz ðə wˈɑʧəɹz wˈATᵻd , lˌukˈʌ ʃˈɑt ðə bˈɔl ."
+   "ps": "ˌæz ðə wˈɑʧəɹz wˈATᵻd , lˈuk ʃˈɑt ðə bˈɔl ."
   },
   {
    "kind": "s",
@@ -5783,7 +5784,7 @@
    "key": "ebf19fa9",
    "text": "\"This whole gym was calling my name,\" Luke told the news reporters.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2026/ebf19fa9.mp3",
-   "ps": "“ ðˌɪs hˈOl ʤˈɪm wʌz kˈɔlɪŋ mI nˈAm , ” lˌukˈʌ tˈOld ðə nˈuz ɹəpˈɔɹTəɹz ."
+   "ps": "“ ðˌɪs hˈOl ʤˈɪm wʌz kˈɔlɪŋ mI nˈAm , ” lˈuk tˈOld ðə nˈuz ɹəpˈɔɹTəɹz ."
   },
   {
    "kind": "s",

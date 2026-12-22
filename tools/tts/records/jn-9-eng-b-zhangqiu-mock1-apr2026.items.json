@@ -2,6 +2,7 @@
  "id": "jn-9-eng-b-zhangqiu-mock1-apr2026",
  "unknown": [
   "Hankins=hˈæŋkɪnz",
+  "Louise=luwˈiz",
   "Pearson=pˈɪɹsən"
  ],
  "items": [
@@ -631,8 +632,8 @@
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -4908,7 +4909,7 @@
    "key": "8ce57f18",
    "text": "Claude and Louise are \"giraffes\", so are police officers Hankins and Pearson.",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/8ce57f18.mp3",
-   "ps": "klˈɔd ænd lˌOˌisˈʌ ɑɹ “ ʤəɹˈæfs ” , sˌO ɑɹ pəlˈis ˈɔfəsəɹz hˈæŋkɪnz ænd pˈɪɹsən ."
+   "ps": "klˈɔd ænd luwˈiz ɑɹ “ ʤəɹˈæfs ” , sˌO ɑɹ pəlˈis ˈɔfəsəɹz hˈæŋkɪnz ænd pˈɪɹsən ."
   },
   {
    "kind": "s",
@@ -4989,7 +4990,7 @@
    "key": "bec738c9",
    "text": "Claude and Louise were getting old and they left their work with some money that they saved for future use.",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/bec738c9.mp3",
-   "ps": "klˈɔd ænd lˌOˌisˈʌ wɜɹ ɡˈɛTɪŋ ˈOld ænd ðA lˈɛft ðɛɹ wˈɜɹk wɪð sˌʌm mˈʌni ðæt ðA sˈAvd fɔɹ fjˈuʧəɹ jˈus ."
+   "ps": "klˈɔd ænd luwˈiz wɜɹ ɡˈɛTɪŋ ˈOld ænd ðA lˈɛft ðɛɹ wˈɜɹk wɪð sˌʌm mˈʌni ðæt ðA sˈAvd fɔɹ fjˈuʧəɹ jˈus ."
   },
   {
    "kind": "s",
@@ -5797,18 +5798,18 @@
    "sec": "sec-5",
    "en": "And people have used this name since the Tang Dynasty (618-907).",
    "key": "12eb580b",
-   "text": "And people have used this name since the Tang Dynasty (618-907).",
+   "text": "And people have used this name since the Tang Dynasty (618 to 907).",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/12eb580b.mp3",
-   "ps": "ˌænd pˈipᵊl hæv jˈuzd ðɪs nˈAm sˈɪns ðə tˈɑŋ dˈInəsti ( sˈɪks hˈʌndɹəd ˌAtˈinnˌIn O sˌɛvən ) ."
+   "ps": "ˌænd pˈipᵊl hæv jˈuzd ðɪs nˈAm sˈɪns ðə tˈɑŋ dˈInəsti ( sˈɪks hˈʌndɹəd ˌAtˈin tə nˈIn hˈʌndɹəd sˈɛvən ) ."
   },
   {
    "kind": "s",
    "sec": "sec-5",
    "en": "In the Song Dynasty (960-1279), the Broken Bridge became a popular sight for visitors.",
    "key": "0a4dabcf",
-   "text": "In the Song Dynasty (960-1279), the Broken Bridge became a popular sight for visitors.",
+   "text": "In the Song Dynasty (nine six zero, one two seven nine), the Broken Bridge became a popular sight for visitors.",
    "file": "audio/s/jn-9-eng-b-zhangqiu-mock1-apr2026/0a4dabcf.mp3",
-   "ps": "ɪn ðə sˈʊŋ dˈInəsti ( nˈIn hˈʌndɹəd sˈɪkstitwˌɛlv sˌɛvənti nˌIn ) , ðə bɹˈOkən bɹˈɪʤ bəkˈAm ɐ pˈɑpjələɹ sˈIt fɔɹ vˈɪzəTəɹz ."
+   "ps": "ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪks zˈɪɹO , wˈʌn tˈu sˈɛvən nˈIn ) , ðə bɹˈOkən bɹˈɪʤ bəkˈAm ɐ pˈɑpjələɹ sˈIt fɔɹ vˈɪzəTəɹz ."
   },
   {
    "kind": "s",

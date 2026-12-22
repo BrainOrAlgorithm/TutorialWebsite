@@ -19,6 +19,24 @@
  },
  {
   "kind": "w",
+  "key": "call-sb-at",
+  "text": "call somebody at.",
+  "asr": "Next word, call somebody at.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "with",
+  "text": "with.",
+  "asr": "Next word, with noun prepositional phrase.",
+  "wer": 3.0,
+  "dur": 1.96,
+  "bytes": 9792
+ },
+ {
+  "kind": "w",
   "key": "in-the-tree",
   "text": "in the tree.",
   "asr": "Next word, in the tree.",
@@ -263,11 +281,11 @@
  {
   "kind": "w",
   "key": "t-shirt-n-t",
-  "text": "T-shirt n. T.",
-  "asr": "Next word, T-shirt and T.",
-  "wer": 0.25,
-  "dur": 1.03,
-  "bytes": 5280
+  "text": "T-shirt.",
+  "asr": "Next word, T-shirt.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3696
  },
  {
   "kind": "w",
@@ -353,11 +371,11 @@
  {
   "kind": "w",
   "key": "68-year-old-adj-68",
-  "text": "68-year-old adj. 68.",
-  "asr": "Next word, 68-year-oldage, 68.",
-  "wer": 0.286,
-  "dur": 2.31,
-  "bytes": 11376
+  "text": "68-year-old.",
+  "asr": "Next word, 68-year-old.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 7152
  },
  {
   "kind": "w",
@@ -376,6 +394,15 @@
   "wer": 0.0,
   "dur": 0.83,
   "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "what-a-an-adj-n",
+  "text": "what a, adjective.",
+  "asr": "Next word. What an adjective.",
+  "wer": 0.333,
+  "dur": 1.04,
+  "bytes": 5568
  },
  {
   "kind": "w",
@@ -412,6 +439,15 @@
   "wer": 0.0,
   "dur": 1.42,
   "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "so",
+  "text": "so.",
+  "asr": "Next word. So auxiliary verb subject.",
+  "wer": 3.0,
+  "dur": 1.91,
+  "bytes": 9240
  },
  {
   "kind": "w",
@@ -551,11 +587,11 @@
  {
   "kind": "s",
   "key": "618f3e93",
-  "text": "Contact us: For more information, call Ms Black at 386-765.",
-  "asr": "Contact us. For more information, call MS Black at 380-6765.",
-  "wer": 0.059,
-  "dur": 5.99,
-  "bytes": 28176
+  "text": "Contact us: For more information, call Ms Black at three eight six, seven six five.",
+  "asr": "Contact us. For more information, calm is black at 386-765.",
+  "wer": 0.4,
+  "dur": 5.36,
+  "bytes": 24864
  },
  {
   "kind": "s",
@@ -1760,8 +1796,8 @@
   "text": "Every morning, Lucy's grandmother, Ms Lin, takes breakfast to her room.",
   "asr": "Every morning, Lucy's grandmother, Ms. Lean, takes breakfast to her room.",
   "wer": 0.182,
-  "dur": 4.48,
-  "bytes": 20424
+  "dur": 4.33,
+  "bytes": 19704
  },
  {
   "kind": "s",
@@ -1796,8 +1832,8 @@
   "text": "One morning, Ms Lin takes breakfast to Lucy's room, but she can't find her granddaughter.",
   "asr": "One morning, Ms. Lean takes breakfast to Lucy's room, but she can't find her granddaughter.",
   "wer": 0.133,
-  "dur": 5.44,
-  "bytes": 24720
+  "dur": 5.28,
+  "bytes": 24144
  },
  {
   "kind": "s",

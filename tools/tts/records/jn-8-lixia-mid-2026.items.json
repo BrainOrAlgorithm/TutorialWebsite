@@ -2,12 +2,12 @@
  "id": "jn-8-lixia-mid-2026",
  "unknown": [
   "Café=kæfˈA",
+  "Julie=ʤˈuli",
   "Matt=mˈæt",
-  "Neha's=nˈɛhəz",
   "café=kæfˈA",
-  "filmmaking@ginkgohill.edu.com=fˈɪlmAkɪŋ æt ʤˈɪŋkɡOhˌɪl.ˈɛdu.kˈɑm",
+  "ginkgohill=ʤˈɪŋkɡOhˌɪl",
   "lepidophylla=lˈɛpɪdəfˌɪlə",
-  "www.filmmaking-ginkgohill.edu.com=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.fˈɪlmAkɪŋʤˈɪŋkɡOhˌɪl.ˈɛdu.kˈɑm"
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
  ],
  "items": [
   {
@@ -4695,9 +4695,9 @@
    "sec": "sec-read-a",
    "en": "www.filmmaking-ginkgohill.edu.com",
    "key": "a9846483",
-   "text": "www.filmmaking-ginkgohill.edu.com.",
+   "text": "www dot filmmaking dash ginkgohill dot EDU dot com.",
    "file": "audio/s/jn-8-lixia-mid-2026/a9846483.mp3",
-   "ps": "dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.fˈɪlmAkɪŋʤˈɪŋkɡOhˌɪl.ˈɛdu.kˈɑm ."
+   "ps": "dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt fˈɪlmmˌAkɪŋ dˈæʃ ʤˈɪŋkɡOhˌɪl dˈɑt ˌidˌijˈu dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -4947,9 +4947,9 @@
    "sec": "sec-read-a",
    "en": "Contact us: Phone 87652190, Email filmmaking@ginkgohill.edu.com",
    "key": "b401da9f",
-   "text": "Contact us: Phone 87652190, Email filmmaking@ginkgohill.edu.com.",
+   "text": "Contact us: Phone eight seven six five two one nine zero, Email filmmaking at ginkgohill dot EDU dot com.",
    "file": "audio/s/jn-8-lixia-mid-2026/b401da9f.mp3",
-   "ps": "kˈɑntækt ˌʌs : fˈOn ˈATi sˈɛvən mˈɪljᵊn sˈɪks hˈʌndɹəd fˈɪfti tˈu θˈWzᵊnd wˈʌn hˈʌndɹəd nˈIndi , ˈimˌAl fˈɪlmAkɪŋ æt ʤˈɪŋkɡOhˌɪl.ˈɛdu.kˈɑm ."
+   "ps": "kˈɑntækt ˌʌs : fˈOn ˈAt sˈɛvən sˈɪks fˈIv tˈu wˈʌn nˈIn zˈɪɹO , ˈimˌAl fˈɪlmmˌAkɪŋ æt ʤˈɪŋkɡOhˌɪl dˈɑt ˌidˌijˈu dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -5183,7 +5183,7 @@
    "key": "091eed6e",
    "text": "When Neha Blunt, a 13-year-old student from America, found out that one leaking tap might waste thousands of gallons of clean water each month, she felt truly shocked.",
    "file": "audio/s/jn-8-lixia-mid-2026/091eed6e.mp3",
-   "ps": "wˌɛn nˌʌhˈɑ blˈʌnt , ɐ θˌɜɹtˈin jˈɪɹ ˈOld stˈudᵊnt fɹʌm əmˈɛɹəkə , fˈWnd ˈWt ðæt wˈʌn lˈikɪŋ tˈæp mˌIt wˈAst θˈWzᵊndz ʌv ɡˈælənz ʌv klˈin wˈɔTəɹ ˈiʧ mˈʌnθ , ʃi fˈɛlt tɹˈuli ʃˈɑkt ."
+   "ps": "wˌɛn nˈAhɑ blˈʌnt , ɐ θˌɜɹtˈin jˈɪɹ ˈOld stˈudᵊnt fɹʌm əmˈɛɹəkə , fˈWnd ˈWt ðæt wˈʌn lˈikɪŋ tˈæp mˌIt wˈAst θˈWzᵊndz ʌv ɡˈælənz ʌv klˈin wˈɔTəɹ ˈiʧ mˈʌnθ , ʃi fˈɛlt tɹˈuli ʃˈɑkt ."
   },
   {
    "kind": "s",
@@ -5210,7 +5210,7 @@
    "key": "d0d37855",
    "text": "Neha was crazy about computer science.",
    "file": "audio/s/jn-8-lixia-mid-2026/d0d37855.mp3",
-   "ps": "nˌʌhˈɑ wʌz kɹˈAzi əbˈWt kəmpjˈuTəɹ sˈIəns ."
+   "ps": "nˈAhɑ wʌz kɹˈAzi əbˈWt kəmpjˈuTəɹ sˈIəns ."
   },
   {
    "kind": "s",
@@ -5273,7 +5273,7 @@
    "key": "ef21fdd0",
    "text": "Neha did not stop after finishing the app.",
    "file": "audio/s/jn-8-lixia-mid-2026/ef21fdd0.mp3",
-   "ps": "nˌʌhˈɑ dˈɪd nˌɑt stˈɑp ˈæftəɹ fˈɪnɪʃɪŋ ði ˈæp ."
+   "ps": "nˈAhɑ dˈɪd nˌɑt stˈɑp ˈæftəɹ fˈɪnɪʃɪŋ ði ˈæp ."
   },
   {
    "kind": "s",
@@ -5300,7 +5300,7 @@
    "key": "b0a4a282",
    "text": "According to Action For Nature, Neha's project has helped over 1 million people around the world learn about water protection.",
    "file": "audio/s/jn-8-lixia-mid-2026/b0a4a282.mp3",
-   "ps": "əkˈɔɹdɪŋ tʊ ˈækʃən fˌɔɹ nˈAʧəɹ , nˈɛhəz pɹˈɑʤˌɛkt hæz hˈɛlpt ˈOvəɹ wˈʌn mˈɪljᵊn pˈipᵊl əɹˈWnd ðə wˈɜɹld lˈɜɹn əbˈWt wˈɔTəɹ pɹətˈɛkʃən ."
+   "ps": "əkˈɔɹdɪŋ tʊ ˈækʃən fˌɔɹ nˈAʧəɹ , nˈAhɑz pɹˈɑʤˌɛkt hæz hˈɛlpt ˈOvəɹ wˈʌn mˈɪljᵊn pˈipᵊl əɹˈWnd ðə wˈɜɹld lˈɜɹn əbˈWt wˈɔTəɹ pɹətˈɛkʃən ."
   },
   {
    "kind": "s",
@@ -5327,7 +5327,7 @@
    "key": "efcf7f72",
    "text": "In August this year, Neha won third prize in the International Young Eco-Hero Awards for her project.",
    "file": "audio/s/jn-8-lixia-mid-2026/efcf7f72.mp3",
-   "ps": "ɪn ˈɔɡəst ðɪs jˈɪɹ , nˌʌhˈɑ wˈʌn θˈɜɹd pɹˈIz ɪn ði ˌɪntəɹnˈæʃᵊnəl jˈʌŋ ˌikOhˈɪɹO əwˈɔɹdz fɔɹ hɜɹ pɹˈɑʤˌɛkt ."
+   "ps": "ɪn ˈɔɡəst ðɪs jˈɪɹ , nˈAhɑ wˈʌn θˈɜɹd pɹˈIz ɪn ði ˌɪntəɹnˈæʃᵊnəl jˈʌŋ ˌikOhˈɪɹO əwˈɔɹdz fɔɹ hɜɹ pɹˈɑʤˌɛkt ."
   },
   {
    "kind": "s",
@@ -5336,7 +5336,7 @@
    "key": "f0a9bd2e",
    "text": "Still, Neha thinks the prize is not the most valuable part of her story.",
    "file": "audio/s/jn-8-lixia-mid-2026/f0a9bd2e.mp3",
-   "ps": "stˈɪl , nˌʌhˈɑ θˈɪŋks ðə pɹˈIz ɪz nˌɑt ðə mˈOst vˈæljəwəbᵊl pˈɑɹt ʌv hɜɹ stˈɔɹi ."
+   "ps": "stˈɪl , nˈAhɑ θˈɪŋks ðə pɹˈIz ɪz nˌɑt ðə mˈOst vˈæljəwəbᵊl pˈɑɹt ʌv hɜɹ stˈɔɹi ."
   },
   {
    "kind": "s",
@@ -5894,7 +5894,7 @@
    "key": "96bd09c5",
    "text": "Julie: Sure! What do you want to know about the town?",
    "file": "audio/s/jn-8-lixia-mid-2026/96bd09c5.mp3",
-   "ps": "ʤjˌuljˈɛ : ʃˈʊɹ ! wˌʌt dˈu ju wˈɑnt tə nˈO əbˈWt ðə tˈWn ?"
+   "ps": "ʤˈuli : ʃˈʊɹ ! wˌʌt dˈu ju wˈɑnt tə nˈO əbˈWt ðə tˈWn ?"
   },
   {
    "kind": "s",
@@ -5912,7 +5912,7 @@
    "key": "de1dd453",
    "text": "Julie: Sunlight Café. It serves the smoothest coffee. You'll love it.",
    "file": "audio/s/jn-8-lixia-mid-2026/de1dd453.mp3",
-   "ps": "ʤjˌuljˈɛ : sˈʌnlˌIt kæfˈA . ˌɪt sˈɜɹvz ðə smˈuðɪst kˈɔfi . jˌul lˈʌv ɪt ."
+   "ps": "ʤˈuli : sˈʌnlˌIt kæfˈA . ˌɪt sˈɜɹvz ðə smˈuðɪst kˈɔfi . jˌul lˈʌv ɪt ."
   },
   {
    "kind": "s",
@@ -5930,7 +5930,7 @@
    "key": "70b6f138",
    "text": "Julie: Yes. It has the newest books and the quietest reading corner.",
    "file": "audio/s/jn-8-lixia-mid-2026/70b6f138.mp3",
-   "ps": "ʤjˌuljˈɛ : jˈɛs . ˌɪt hæz ðə nˈuᵻst bˈʊks ænd ðə kwˈIəTᵻst ɹˈidɪŋ kˈɔɹnəɹ ."
+   "ps": "ʤˈuli : jˈɛs . ˌɪt hæz ðə nˈuᵻst bˈʊks ænd ðə kwˈIəTᵻst ɹˈidɪŋ kˈɔɹnəɹ ."
   },
   {
    "kind": "s",
@@ -5948,7 +5948,7 @@
    "key": "24f5427b",
    "text": "Julie: You could take Bus No. 6. It only takes about 15 minutes.",
    "file": "audio/s/jn-8-lixia-mid-2026/24f5427b.mp3",
-   "ps": "ʤjˌuljˈɛ : jˌu kʊd tˈAk bˈʌs nˈʌmbəɹ sˈɪks . ˌɪt ˈOnli tˈAks əbˈWt fˌɪftˈin mˈɪnəts ."
+   "ps": "ʤˈuli : jˌu kʊd tˈAk bˈʌs nˈʌmbəɹ sˈɪks . ˌɪt ˈOnli tˈAks əbˈWt fˌɪftˈin mˈɪnəts ."
   },
   {
    "kind": "s",
@@ -5966,7 +5966,7 @@
    "key": "68869041",
    "text": "Julie: Riverside Gallery. It has the most wonderful paintings.",
    "file": "audio/s/jn-8-lixia-mid-2026/68869041.mp3",
-   "ps": "ʤjˌuljˈɛ : ɹˈɪvəɹsˌId ɡˈæləɹi . ˌɪt hæz ðə mˈOst wˈʌndəɹfᵊl pˈAntɪŋz ."
+   "ps": "ʤˈuli : ɹˈɪvəɹsˌId ɡˈæləɹi . ˌɪt hæz ðə mˈOst wˈʌndəɹfᵊl pˈAntɪŋz ."
   },
   {
    "kind": "s",
@@ -5984,7 +5984,7 @@
    "key": "5b745e76",
    "text": "Julie: Of course. It opens at nine a.m. and closes at five p.m. You can get there now.",
    "file": "audio/s/jn-8-lixia-mid-2026/5b745e76.mp3",
-   "ps": "ʤjˌuljˈɛ : ˌʌv kˈɔɹs . ˌɪt ˈOpᵊnz æt nˈIn ˌAˈɛm ænd klˈOzᵻz æt fˈIv pˌiˈɛm jˌu kæn ɡɛt ðɛɹ nˈW ."
+   "ps": "ʤˈuli : ˌʌv kˈɔɹs . ˌɪt ˈOpᵊnz æt nˈIn ˌAˈɛm ænd klˈOzᵻz æt fˈIv pˌiˈɛm jˌu kæn ɡɛt ðɛɹ nˈW ."
   },
   {
    "kind": "s",
@@ -6002,7 +6002,7 @@
    "key": "3669d631",
    "text": "Julie: My pleasure.",
    "file": "audio/s/jn-8-lixia-mid-2026/3669d631.mp3",
-   "ps": "ʤjˌuljˈɛ : mˌI plˈɛʒəɹ ."
+   "ps": "ʤˈuli : mˌI plˈɛʒəɹ ."
   },
   {
    "kind": "s",

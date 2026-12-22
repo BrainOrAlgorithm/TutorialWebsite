@@ -1,12 +1,9 @@
 {
  "id": "jn-9-eng-b-huaiyin-mock1-apr2026",
  "unknown": [
-  ">60=sˈɪksti",
-  "Gulayier's=ɡjˈʊlAiəɹz",
-  "Gulayier=ɡjˈʊlAiəɹ",
   "Juliette=ʤˌulɪˈɛt",
-  "adj=əʤ",
-  "¥69=jˈɛn sˈɪksti nˈIn"
+  "Karina=kɑɹɹˈinə",
+  "Rica=ɹˈikə"
  ],
  "items": [
   {
@@ -248,8 +245,8 @@
    "w": "adj. + enough to do sth",
    "pos": "phr.",
    "key": "adj-enough-to-do-sth",
-   "text": "adj. + enough to do something.",
-   "ps": "əʤ .  ɪnˈʌf tə dˈu sˈʌmθˌɪŋ .",
+   "text": "adjective, enough to do something.",
+   "ps": "ˈæʤəktɪv , ɪnˈʌf tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/adj-enough-to-do-sth.mp3"
   },
   {
@@ -1400,8 +1397,8 @@
    "w": "make it + adj. + to do sth",
    "pos": "phr.",
    "key": "make-it-adj-to-do-sth",
-   "text": "make it + adj. + to do something.",
-   "ps": "mˌAk ɪt plˈʌs əʤ .  tə dˈu sˈʌmθˌɪŋ .",
+   "text": "make it, adjective, to do something.",
+   "ps": "mˌAk ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/make-it-adj-to-do-sth.mp3"
   },
   {
@@ -4667,8 +4664,8 @@
    "w": "find it + adj. + to do sth",
    "pos": "phr.",
    "key": "find-it-adj-to-do-sth",
-   "text": "find it + adj. + to do something.",
-   "ps": "fˈInd ɪt plˈʌs əʤ .  tə dˈu sˈʌmθˌɪŋ .",
+   "text": "find it, adjective, to do something.",
+   "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/find-it-adj-to-do-sth.mp3"
   },
   {
@@ -5351,18 +5348,18 @@
    "sec": "sec-1-g0",
    "en": "• Washing way: Wash with warm water and soft brush; do not use hot water (>60°C)",
    "key": "d92adbbd",
-   "text": "Washing way: Wash with warm water and soft brush; do not use hot water (>60 degrees Celsius).",
+   "text": "Washing way: Wash with warm water and soft brush; do not use hot water (more than 60 degrees Celsius).",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/d92adbbd.mp3",
-   "ps": "wˈɔʃɪŋ wˈA : wˈɔʃ wɪð wˈɔɹm wˈɔTəɹ ænd sˈɔft bɹˈʌʃ ; dˈu nˌɑt jˈuz hˈɑt wˈɔTəɹ ( sˈɪksti dəɡɹˈiz sˈɛlsiəs ) ."
+   "ps": "wˈɔʃɪŋ wˈA : wˈɔʃ wɪð wˈɔɹm wˈɔTəɹ ænd sˈɔft bɹˈʌʃ ; dˈu nˌɑt jˈuz hˈɑt wˈɔTəɹ ( mˈɔɹ ðən sˈɪksti dəɡɹˈiz sˈɛlsiəs ) ."
   },
   {
    "kind": "s",
    "sec": "sec-1-g0",
    "en": "• Price: ¥39 each; ¥69 for two (free shipping if you buy two or more)",
    "key": "c7c9b323",
-   "text": "Price: ¥39 each; ¥69 for two (free shipping if you buy two or more).",
+   "text": "Price: 39 yuan each; 69 yuan for two (free shipping if you buy two or more).",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/c7c9b323.mp3",
-   "ps": "pɹˈIs :  θˈɜɹTi nˈIn ˈiʧ ; jˈɛn sˈɪksti nˈIn fɔɹ tˈu ( fɹˈi ʃˈɪpɪŋ ɪf ju bˈI tˈu ɔɹ mˈɔɹ ) ."
+   "ps": "pɹˈIs : θˈɜɹTi nˈIn juˈɑn ˈiʧ ; sˈɪksti nˈIn juˈɑn fɔɹ tˈu ( fɹˈi ʃˈɪpɪŋ ɪf ju bˈI tˈu ɔɹ mˈɔɹ ) ."
   },
   {
    "kind": "s",
@@ -5461,7 +5458,7 @@
    "key": "99a3bf2f",
    "text": "Instead, I was placed in the last group with Mauro, Juliette and Rachel, the boy who hardly ever spoke English, the girl who always wore a hat in class, and the girl everyone thought was strange.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/99a3bf2f.mp3",
-   "ps": "ɪnstˈɛd , ˌI wʌz plˈAst ɪn ðə lˈæst ɡɹˈup wɪð mˌɑˌuɹˈɔ , ʤˌulɪˈɛt ænd ɹˈAʧᵊl , ðə bˈY hˌu hˈɑɹdli ˈɛvəɹ spˈOk ˈɪŋɡlɪʃ , ðə ɡˈɜɹl hˌu ˈɔlwˌAz wˈɔɹ ɐ hˈæt ɪn klˈæs , ænd ðə ɡˈɜɹl ˈɛvɹiwən θˈɔt wʌz stɹˈAnʤ ."
+   "ps": "ɪnstˈɛd , ˌI wʌz plˈAst ɪn ðə lˈæst ɡɹˈup wɪð mˈWɹO , ʤˌulɪˈɛt ænd ɹˈAʧᵊl , ðə bˈY hˌu hˈɑɹdli ˈɛvəɹ spˈOk ˈɪŋɡlɪʃ , ðə ɡˈɜɹl hˌu ˈɔlwˌAz wˈɔɹ ɐ hˈæt ɪn klˈæs , ænd ðə ɡˈɜɹl ˈɛvɹiwən θˈɔt wʌz stɹˈAnʤ ."
   },
   {
    "kind": "s",
@@ -5497,7 +5494,7 @@
    "key": "64b5193c",
    "text": "However, she said, \"I know who you want to be with, Karina, but only you can help your group finish this project.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/64b5193c.mp3",
-   "ps": "hWˈɛvəɹ , ʃi sˈɛd , “ ˌI nˈO hˌu ju wˈɑnt tə bi wɪð , kˌɑɹˌɜɹnˈɑ , bˌʌt ˈOnli ju kæn hˈɛlp jʊɹ ɡɹˈup fˈɪnəʃ ðɪs pɹˈɑʤˌɛkt ."
+   "ps": "hWˈɛvəɹ , ʃi sˈɛd , “ ˌI nˈO hˌu ju wˈɑnt tə bi wɪð , kɑɹɹˈinə , bˌʌt ˈOnli ju kæn hˈɛlp jʊɹ ɡɹˈup fˈɪnəʃ ðɪs pɹˈɑʤˌɛkt ."
   },
   {
    "kind": "s",
@@ -5551,7 +5548,7 @@
    "key": "122554da",
    "text": "In fact, Mauro was making an effort to learn English; Juliette wore a hat for health reasons; Rachel dreamed of being a fashion designer.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/122554da.mp3",
-   "ps": "ɪn fˈækt , mˌɑˌuɹˈɔ wʌz mˈAkɪŋ ɐn ˈɛfəɹt tə lˈɜɹn ˈɪŋɡlɪʃ ; ʤˌulɪˈɛt wˈɔɹ ɐ hˈæt fɔɹ hˈɛlθ ɹˈizᵊnz ; ɹˈAʧᵊl dɹˈimd ʌv bˈiɪŋ ɐ fˈæʃən dəzˈInəɹ ."
+   "ps": "ɪn fˈækt , mˈWɹO wʌz mˈAkɪŋ ɐn ˈɛfəɹt tə lˈɜɹn ˈɪŋɡlɪʃ ; ʤˌulɪˈɛt wˈɔɹ ɐ hˈæt fɔɹ hˈɛlθ ɹˈizᵊnz ; ɹˈAʧᵊl dɹˈimd ʌv bˈiɪŋ ɐ fˈæʃən dəzˈInəɹ ."
   },
   {
    "kind": "s",
@@ -5632,7 +5629,7 @@
    "key": "23b1daf4",
    "text": "On the ICH train, Gulayier, dressed in traditional clothes, sang folk songs and his partner played the Oroqen jaw harp, a musical instrument.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/23b1daf4.mp3",
-   "ps": "ˌɔn ði ˌIsˌiˈAʧ tɹˈAn , ɡjˈʊlAiəɹ , dɹˈɛst ɪn tɹədˈɪʃᵊnəl klˈOðz , sˈæŋ fˈOk sˈɔŋz ænd hɪz pˈɑɹtnəɹ plˈAd ði ˌɔɹˌɔʧˈən ʤˈɔ hˈɑɹp , ɐ mjˈuzəkᵊl ˈɪnstɹəmənt ."
+   "ps": "ˌɔn ði ˌIsˌiˈAʧ tɹˈAn , ɡulˈɑjiəɹ , dɹˈɛst ɪn tɹədˈɪʃᵊnəl klˈOðz , sˈæŋ fˈOk sˈɔŋz ænd hɪz pˈɑɹtnəɹ plˈAd ði ˌɔɹOʧˈɛn ʤˈɔ hˈɑɹp , ɐ mjˈuzəkᵊl ˈɪnstɹəmənt ."
   },
   {
    "kind": "s",
@@ -5650,7 +5647,7 @@
    "key": "289d1ddb",
    "text": "Gulayier said the train made it easier to hold tourists' attention on his shows.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/289d1ddb.mp3",
-   "ps": "ɡjˈʊlAiəɹ sˈɛd ðə tɹˈAn mˌAd ɪt ˈiziəɹ tə hˈOld tˈʊɹɪsts ətˈɛnʧən ˌɔn hɪz ʃˈOz ."
+   "ps": "ɡulˈɑjiəɹ sˈɛd ðə tɹˈAn mˌAd ɪt ˈiziəɹ tə hˈOld tˈʊɹɪsts ətˈɛnʧən ˌɔn hɪz ʃˈOz ."
   },
   {
    "kind": "s",
@@ -5695,7 +5692,7 @@
    "key": "5f4a8e51",
    "text": "Professor Xiao Fang from Beijing Normal University shares Gulayier's opinion on the new use of ICH trains.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/5f4a8e51.mp3",
-   "ps": "pɹəfˈɛsəɹ ʃjˈW fˈɑŋ fɹʌm bˌAʤˈɪŋ nˈɔɹmᵊl jˌunəvˈɜɹsəTi ʃˈɛɹz ɡjˈʊlAiəɹz əpˈɪnjᵊn ˌɔn ðə nˈu jˈus ʌv ˌIsˌiˈAʧ tɹˈAnz ."
+   "ps": "pɹəfˈɛsəɹ ʃjˈW fˈɑŋ fɹʌm bˌAʤˈɪŋ nˈɔɹmᵊl jˌunəvˈɜɹsəTi ʃˈɛɹz ɡulˈɑjiəɹz əpˈɪnjᵊn ˌɔn ðə nˈu jˈus ʌv ˌIsˌiˈAʧ tɹˈAnz ."
   },
   {
    "kind": "s",
@@ -5857,7 +5854,7 @@
    "key": "2f226a27",
    "text": "\"For example, green turtles lay their eggs in Costa Rica and then travel north to Nicaragua,\" the team says.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/2f226a27.mp3",
-   "ps": "“ fˌɔɹ ɪɡzˈæmpəl , ɡɹˈin tˈɜɹTᵊlz lˈA ðɛɹ ˈɛɡz ɪn kˈɑstə ɹˌɜɹtsˈɑ ænd ðˈɛn tɹˈævᵊl nˈɔɹθ tə nˌɪkəɹˈɑɡwə , ” ðə tˈim sˈɛz ."
+   "ps": "“ fˌɔɹ ɪɡzˈæmpəl , ɡɹˈin tˈɜɹTᵊlz lˈA ðɛɹ ˈɛɡz ɪn kˈɑstə ɹˈikə ænd ðˈɛn tɹˈævᵊl nˈɔɹθ tə nˌɪkəɹˈɑɡwə , ” ðə tˈim sˈɛz ."
   },
   {
    "kind": "s",
@@ -5866,7 +5863,7 @@
    "key": "0a90eb8f",
    "text": "\"They are well protected in Costa Rica, but in Nicaragua, people are allowed to catch them, and many die there every year.\"",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock1-apr2026/0a90eb8f.mp3",
-   "ps": "“ ðˌA ɑɹ wˈɛl pɹətˈɛktᵻd ɪn kˈɑstə ɹˌɜɹtsˈɑ , bˌʌt ɪn nˌɪkəɹˈɑɡwə , pˈipᵊl ɑɹ əlˈWd tə kˈɛʧ ðˌɛm , ænd mˈɛni dˈI ðɛɹ ˈɛvəɹi jˈɪɹ . ”"
+   "ps": "“ ðˌA ɑɹ wˈɛl pɹətˈɛktᵻd ɪn kˈɑstə ɹˈikə , bˌʌt ɪn nˌɪkəɹˈɑɡwə , pˈipᵊl ɑɹ əlˈWd tə kˈɛʧ ðˌɛm , ænd mˈɛni dˈI ðɛɹ ˈɛvəɹi jˈɪɹ . ”"
   },
   {
    "kind": "s",

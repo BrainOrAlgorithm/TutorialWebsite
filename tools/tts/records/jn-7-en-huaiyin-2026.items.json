@@ -1,8 +1,6 @@
 {
  "id": "jn-7-en-huaiyin-2026",
- "unknown": [
-  "[At=[æt"
- ],
+ "unknown": [],
  "items": [
   {
    "kind": "w",
@@ -2916,8 +2914,8 @@
    "w": "make sth. +",
    "pos": "adj.",
    "key": "make-sth",
-   "text": "make something +.",
-   "ps": "mˌAk sˈʌmθˌɪŋ plˈʌs .",
+   "text": "make something.",
+   "ps": "mˌAk sˈʌmθˌɪŋ .",
    "file": "audio/w/make-sth.mp3"
   },
   {
@@ -3015,18 +3013,18 @@
    "sec": "sec-reading-a",
    "en": "*Open: 7:30 a.m. - 8:00 a.m.",
    "key": "d7cc221e",
-   "text": "*Open: seven thirty a.m. to eight a.m.",
+   "text": "Open: seven thirty a.m. to eight a.m.",
    "file": "audio/s/jn-7-en-huaiyin-2026/d7cc221e.mp3",
-   "ps": " ˈOpᵊn : sˈɛvən θˈɜɹTi ˌAˈɛm tʊ ˈAt ˌAˈɛm"
+   "ps": "ˈOpᵊn : sˈɛvən θˈɜɹTi ˌAˈɛm tʊ ˈAt ˌAˈɛm"
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "*Cost: $3.50 a time",
    "key": "0aaa3456",
-   "text": "*Cost: $3.50 a time.",
+   "text": "Cost: $3.50 a time.",
    "file": "audio/s/jn-7-en-huaiyin-2026/0aaa3456.mp3",
-   "ps": " kˈɔst :  θɹˈi dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
+   "ps": "kˈɔst :  θɹˈi dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
   },
   {
    "kind": "s",
@@ -3069,18 +3067,18 @@
    "sec": "sec-reading-a",
    "en": "*Open: 3:00 p.m. - 5:30 p.m.",
    "key": "bdc75da1",
-   "text": "*Open: three p.m. to five thirty p.m.",
+   "text": "Open: three p.m. to five thirty p.m.",
    "file": "audio/s/jn-7-en-huaiyin-2026/bdc75da1.mp3",
-   "ps": " ˈOpᵊn : θɹˈi pˌiˈɛm tə fˈIv θˈɜɹTi pˌiˈɛm"
+   "ps": "ˈOpᵊn : θɹˈi pˌiˈɛm tə fˈIv θˈɜɹTi pˌiˈɛm"
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "*Cost: $7.50 a time",
    "key": "33b781aa",
-   "text": "*Cost: $7.50 a time.",
+   "text": "Cost: $7.50 a time.",
    "file": "audio/s/jn-7-en-huaiyin-2026/33b781aa.mp3",
-   "ps": " kˈɔst :  sˈɛvən dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
+   "ps": "kˈɔst :  sˈɛvən dˈɑləɹz ænd fˈɪfti sˈɛnts ɐ tˈIm ."
   },
   {
    "kind": "s",
@@ -3114,9 +3112,9 @@
    "sec": "sec-reading-a",
    "en": "For more information, call school office at 023-9266-1192.",
    "key": "81286545",
-   "text": "For more information, call school office at 023-9266-1192.",
+   "text": "For more information, call school office at zero two three, nine two six six, one one nine two.",
    "file": "audio/s/jn-7-en-huaiyin-2026/81286545.mp3",
-   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , kˈɔl skˈul ˈɔfəs æt twˌɛnti θɹˌinˈIndi tˈu sˈɪksti sˈɪksəlˈɛvᵊn nˈIndi tˈu ."
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , kˈɔl skˈul ˈɔfəs æt zˈɪɹO tˈu θɹˈi , nˈIn tˈu sˈɪks sˈɪks , wˈʌn wˈʌn nˈIn tˈu ."
   },
   {
    "kind": "s",
@@ -4005,9 +4003,9 @@
    "sec": "sec-dialogue",
    "en": "[At the shop]",
    "key": "a8035497",
-   "text": "[At the shop].",
+   "text": "At the shop.",
    "file": "audio/s/jn-7-en-huaiyin-2026/a8035497.mp3",
-   "ps": "[æt ðə ʃˈɑp ) ."
+   "ps": "ˌæt ðə ʃˈɑp ."
   },
   {
    "kind": "s",

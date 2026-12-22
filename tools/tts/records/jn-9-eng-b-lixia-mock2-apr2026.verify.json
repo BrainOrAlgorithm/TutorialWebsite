@@ -595,6 +595,15 @@
  },
  {
   "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
   "key": "least",
   "text": "least.",
   "asr": "Next word. Least.",
@@ -1042,6 +1051,15 @@
   "wer": 0.0,
   "dur": 0.85,
   "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -1613,38 +1631,38 @@
  {
   "kind": "s",
   "key": "8e0d1f2d",
-  "text": "Main Functions: Translate words. / Pronounce words and sentences. / Provide English passages to read.",
-  "asr": "Main functions translate words, pronounce words and sentences, slash provide English passages to read.",
-  "wer": 0.077,
-  "dur": 7.33,
-  "bytes": 33456
+  "text": "Main Functions: Translate words. Pronounce words and sentences. Provide English passages to read.",
+  "asr": "Main functions translate words, pronounce words and sentences, provide English passages to read.",
+  "wer": 0.0,
+  "dur": 6.71,
+  "bytes": 31176
  },
  {
   "kind": "s",
   "key": "05435764",
-  "text": "Carrying and Storage: Always put it in its protective cover when carrying it to avoid unexpected knocks. / Store it in a dry, clean and cool place. / Keep it away from direct sunlight or high temperature.",
-  "asr": "carrying and storage. Always put it in its protective cover when carrying it to avoid unexpected knocks. Slash store it in a dry, clean, and cool place. Keep it away from direct sunlight or high temperature.",
-  "wer": 0.029,
-  "dur": 13.32,
-  "bytes": 60696
+  "text": "Carrying and Storage: Always put it in its protective cover when carrying it to avoid unexpected knocks. Store it in a dry, clean and cool place. Keep it away from direct sunlight or high temperature.",
+  "asr": "Carrying and storage. Always put it in its protective cover when carrying it to avoid unexpected knocks. Store it in a dry, clean, and cool place. Keep it away from direct sunlight or high temperature.",
+  "wer": 0.0,
+  "dur": 13.04,
+  "bytes": 59472
  },
  {
   "kind": "s",
   "key": "773a52b7",
-  "text": "Charging Rules: Only use the required charging tools. / Pull it out in time after it's fully charged to avoid overcharging.",
-  "asr": "Charging rules only use the required charging tools. Slash pull it out in time after it's fully charged to avoid overcharging.",
-  "wer": 0.05,
-  "dur": 8.19,
-  "bytes": 37176
+  "text": "Charging Rules: Only use the required charging tools. Pull it out in time after it's fully charged to avoid overcharging.",
+  "asr": "Charging rules only use the required charging tools. Pull it out in time after it's fully charged to avoid overcharging.",
+  "wer": 0.0,
+  "dur": 7.71,
+  "bytes": 34560
  },
  {
   "kind": "s",
   "key": "69e585ac",
-  "text": "Warning (If it cannot work well): Don't take it apart by yourself. / Ask your parents or teachers for help. / Call the service hotline: 400-880-5678.",
-  "asr": "Warning, if it cannot work well, don't take it apart by yourself. Ask your parents or teachers for help. Slash Call the Service Hotline, 408-8056-78.",
-  "wer": 0.176,
-  "dur": 11.29,
-  "bytes": 49368
+  "text": "Warning (If it cannot work well): Don't take it apart by yourself. Ask your parents or teachers for help. Call the service hotline: four zero zero, eight eight zero, five six seven eight.",
+  "asr": "Warning, if it cannot work well, don't take it apart by yourself. Ask your parents or teachers for help. Call the Service Hotline 400-880-5678.",
+  "wer": 0.212,
+  "dur": 11.69,
+  "bytes": 51480
  },
  {
   "kind": "s",
@@ -2054,11 +2072,11 @@
  {
   "kind": "s",
   "key": "dfe9de84",
-  "text": "Since 2019, over N$136 million has been spent on road improvement in national parks.",
-  "asr": "Since 2019, over-end dollar $136 million has been spent on road improvement in national parks.",
-  "wer": 0.105,
-  "dur": 7.57,
-  "bytes": 35040
+  "text": "Since 2019, over 136 million Namibian dollars has been spent on road improvement in national parks.",
+  "asr": "Since 2019, over $136 million Namibian dollars has been spent on road improvement in national parks.",
+  "wer": 0.0,
+  "dur": 8.0,
+  "bytes": 37272
  },
  {
   "kind": "s",
@@ -2084,8 +2102,8 @@
   "text": "Joanna Reeve from Intrepid Travel said it is less crowded than other safari parks, so tourists can often have private views.",
   "asr": "Joanna Reeve from Intrepid Travel said it is less crowded than other safari parks, so tourists can often have private views.",
   "wer": 0.0,
-  "dur": 8.04,
-  "bytes": 37224
+  "dur": 7.87,
+  "bytes": 36480
  },
  {
   "kind": "s",
@@ -2531,11 +2549,11 @@
  {
   "kind": "s",
   "key": "a0b4859a",
-  "text": "I sat down at my kitchen table at seven thirty a.m., made a resolution and held myself to it strictly.",
+  "text": "I sat down at my kitchen table at seven thirty a.m. made a resolution and held myself to it strictly.",
   "asr": "I sat down at my kitchen table at 7.30 a.m., made a resolution, and held myself to it strictly.",
   "wer": 0.0,
-  "dur": 6.58,
-  "bytes": 29904
+  "dur": 6.82,
+  "bytes": 30648
  },
  {
   "kind": "s",

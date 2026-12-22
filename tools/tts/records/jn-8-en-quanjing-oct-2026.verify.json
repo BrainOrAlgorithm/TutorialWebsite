@@ -19,6 +19,15 @@
  },
  {
   "kind": "w",
+  "key": "spend-doing-sth",
+  "text": "spend something doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.25,
+  "dur": 1.59,
+  "bytes": 8208
+ },
+ {
+  "kind": "w",
   "key": "mountainside",
   "text": "mountainside.",
   "asr": "Next word, mountainside.",
@@ -514,6 +523,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "it-takes-time-to-do",
   "text": "it takes time to do.",
   "asr": "Next word. It takes time to do.",
@@ -721,6 +739,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
   "key": "go-out-of-one-s-way",
   "text": "go out of one's way.",
   "asr": "Next word, go out of one's way.",
@@ -745,6 +772,15 @@
   "wer": 0.0,
   "dur": 1.01,
   "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "what-about",
+  "text": "What about?",
+  "asr": "Next word. What about?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -943,6 +979,15 @@
   "wer": 0.0,
   "dur": 0.62,
   "bytes": 2712
+ },
+ {
+  "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -1470,19 +1515,19 @@
   "kind": "s",
   "key": "d2afb1e0",
   "text": "In her eyes, the character \"ren\", meaning \"person\", looks like the nose and mouth of a cat; \"ceng\", meaning \"once\", looks like an angry robot.",
-  "asr": "In her eyes, the character Ren, meaning person, looks like the nose and mouth of a cat. Seng, meaning once, looks like an angry robot.",
+  "asr": "In her eyes, the character Ren, meaning person, looks like the nose and mouth of a cat. Sung, meaning once, looks like an angry robot.",
   "wer": 0.04,
   "dur": 8.73,
-  "bytes": 39192
+  "bytes": 38616
  },
  {
   "kind": "s",
   "key": "5ab01d2b",
   "text": "One day, she spent 30 minutes drawing \"ceng\" and posted it on Xiaohongshu.",
-  "asr": "One day, she spent 30 minutes drawing Sengh and posted it on Xiaohongshu.",
+  "asr": "One day, she spent 30 minutes drawing Sung and posted it on Xiaohongshu.",
   "wer": 0.077,
-  "dur": 4.35,
-  "bytes": 20520
+  "dur": 4.4,
+  "bytes": 20784
  },
  {
   "kind": "s",

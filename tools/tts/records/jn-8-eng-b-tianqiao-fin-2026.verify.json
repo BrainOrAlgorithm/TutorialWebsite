@@ -146,11 +146,11 @@
  {
   "kind": "w",
   "key": "one-of-the-most-adj-n",
-  "text": "one of the most + adj.",
-  "asr": "Next word, one of the most plus edge.",
-  "wer": 0.4,
-  "dur": 1.37,
-  "bytes": 7176
+  "text": "one of the most, adjective.",
+  "asr": "Next word, one of the most adjective.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 8160
  },
  {
   "kind": "w",
@@ -244,6 +244,15 @@
  },
  {
   "kind": "w",
+  "key": "how-often",
+  "text": "how often.",
+  "asr": "Next word. How often?",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
   "key": "positively",
   "text": "positively.",
   "asr": "Next word, positively.",
@@ -277,6 +286,24 @@
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
+ },
+ {
+  "kind": "w",
+  "key": "find-it-adj-to-do-sth",
+  "text": "find it, adjective, to do something.",
+  "asr": "Next word. Find it adjective to do something.",
+  "wer": 0.0,
+  "dur": 1.92,
+  "bytes": 9816
  },
  {
   "kind": "w",
@@ -406,6 +433,15 @@
  },
  {
   "kind": "w",
+  "key": "no-problem",
+  "text": "no problem.",
+  "asr": "Next word, no problem.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
   "key": "sounds-great",
   "text": "Sounds great.",
   "asr": "Next word, sounds great.",
@@ -475,6 +511,15 @@
   "wer": 0.0,
   "dur": 0.83,
   "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So something that...",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -565,6 +610,15 @@
   "wer": 0.0,
   "dur": 1.42,
   "bytes": 7200
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -1758,19 +1812,19 @@
   "kind": "s",
   "key": "009703c8",
   "text": "Finally, Grandma asked her friend Jamie, an expert, for help.",
-  "asr": "Finally, Grandma asked her friend Jamia, an expert for help.",
-  "wer": 0.1,
-  "dur": 3.83,
-  "bytes": 18288
+  "asr": "Finally, Grandma asked her friend Jamie, an expert for help.",
+  "wer": 0.0,
+  "dur": 3.81,
+  "bytes": 18096
  },
  {
   "kind": "s",
   "key": "2fc068ee",
   "text": "\"Maybe you should hit the bottom of the tree to stimulate its roots,\" Jamie said.",
-  "asr": "Maybe you should hit the bottom of the tree to stimulate its roots,\" Jamia said.",
-  "wer": 0.067,
-  "dur": 4.3,
-  "bytes": 20256
+  "asr": "Maybe you should hit the bottom of the tree to stimulate its roots,\" Jamie said.",
+  "wer": 0.0,
+  "dur": 4.22,
+  "bytes": 19704
  },
  {
   "kind": "s",

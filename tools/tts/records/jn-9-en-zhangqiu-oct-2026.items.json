@@ -1,6 +1,7 @@
 {
  "id": "jn-9-en-zhangqiu-oct-2026",
  "unknown": [
+  "Menlo=mˈɛnlO",
   "hometown=hˈOmtWn"
  ],
  "items": [
@@ -2295,8 +2296,8 @@
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -2934,8 +2935,8 @@
    "w": "Why not do…?",
    "pos": "",
    "key": "why-not-do",
-   "text": "Why not do...?",
-   "ps": "wˌI nˌɑt dˈu . . . ?",
+   "text": "Why not do?",
+   "ps": "wˌI nˌɑt dˈu ?",
    "file": "audio/w/why-not-do.mp3"
   },
   {
@@ -5654,7 +5655,7 @@
    "key": "f9a3fa38",
    "text": "Edison was responsible for leading his team at Menlo Park.",
    "file": "audio/s/jn-9-en-zhangqiu-oct-2026/f9a3fa38.mp3",
-   "ps": "ˈɛdəsən wʌz ɹəspˈɑnsəbᵊl fɔɹ lˈidɪŋ hɪz tˈim æt mˌənlˈɔ pˈɑɹk ."
+   "ps": "ˈɛdəsən wʌz ɹəspˈɑnsəbᵊl fɔɹ lˈidɪŋ hɪz tˈim æt mˈɛnlO pˈɑɹk ."
   },
   {
    "kind": "s",

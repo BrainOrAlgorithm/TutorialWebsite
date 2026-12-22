@@ -586,6 +586,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word. Turn into.",
+  "wer": 0.5,
+  "dur": 0.81,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "last-but-not-least",
   "text": "last but not least.",
   "asr": "Next word. Last but not least.",
@@ -605,11 +614,20 @@
  {
   "kind": "w",
   "key": "make-it-adj-for-sb-to-do-sth",
-  "text": "make it + adj. + for somebody to do something.",
-  "asr": "Next word. Make it plus-age. Plus for somebody to do something.",
-  "wer": 0.375,
-  "dur": 2.83,
-  "bytes": 14208
+  "text": "make it, adjective, for somebody to do something.",
+  "asr": "Next word, make it adjective for somebody to do something.",
+  "wer": 0.0,
+  "dur": 2.49,
+  "bytes": 13080
+ },
+ {
+  "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word. Much comparative.",
+  "wer": 1.0,
+  "dur": 1.31,
+  "bytes": 6216
  },
  {
   "kind": "w",
@@ -664,6 +682,15 @@
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -811,6 +838,15 @@
  },
  {
   "kind": "w",
+  "key": "prepare-for",
+  "text": "prepare for.",
+  "asr": "Next word. Prepare something for something.",
+  "wer": 1.0,
+  "dur": 1.42,
+  "bytes": 8088
+ },
+ {
+  "kind": "w",
   "key": "high-school",
   "text": "high school.",
   "asr": "Next word, high school.",
@@ -871,6 +907,15 @@
   "wer": 0.0,
   "dur": 0.84,
   "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "how-often",
+  "text": "How often.",
+  "asr": "Next word. How often?",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
  },
  {
   "kind": "w",
@@ -1488,10 +1533,10 @@
   "kind": "s",
   "key": "17a2e234",
   "text": "\"These AI tour guides show the true spirit of a city.\" said Mafengwo's Sun Yunlei.",
-  "asr": "These A.I. tour guides show the true spirit of a city,\" said Mafinguos Swen Yunlei.",
+  "asr": "These A.I. tour guides show the true spirit of a city,\" said Mafengwaz, Swen Yunlei.",
   "wer": 0.267,
-  "dur": 5.36,
-  "bytes": 24384
+  "dur": 5.23,
+  "bytes": 24480
  },
  {
   "kind": "s",

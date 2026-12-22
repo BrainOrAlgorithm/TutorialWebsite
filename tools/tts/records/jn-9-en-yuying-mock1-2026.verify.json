@@ -1164,10 +1164,10 @@
   "kind": "w",
   "key": "for",
   "text": "for.",
-  "asr": "Next word, four.",
+  "asr": "Next word. For time.",
   "wer": 1.0,
-  "dur": 0.55,
-  "bytes": 2712
+  "dur": 0.78,
+  "bytes": 3744
  },
  {
   "kind": "w",
@@ -1194,7 +1194,7 @@
   "asr": "Next word. Turn to.",
   "wer": 0.0,
   "dur": 0.78,
-  "bytes": 3600
+  "bytes": 3552
  },
  {
   "kind": "w",
@@ -1711,6 +1711,15 @@
  },
  {
   "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "Why not do something?",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "write-down",
   "text": "write down.",
   "asr": "Next word. Write down.",
@@ -1734,7 +1743,7 @@
   "asr": "Next word. What about?",
   "wer": 0.0,
   "dur": 0.71,
-  "bytes": 3600
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -2919,10 +2928,10 @@
   "kind": "s",
   "key": "7c4c9416",
   "text": "Perler beads are tiny colored plastic bits.",
-  "asr": "Parlar beads are tiny colored plastic bits.",
-  "wer": 0.143,
-  "dur": 2.8,
-  "bytes": 13248
+  "asr": "Perler beads are tiny colored plastic bits.",
+  "wer": 0.0,
+  "dur": 2.75,
+  "bytes": 13296
  },
  {
   "kind": "s",
@@ -3243,10 +3252,10 @@
   "kind": "s",
   "key": "79c7458c",
   "text": "Her greatest achievement was proving the 3-D Kakeya conjecture, a famous math problem that mathematicians believed might be true but could not prove for more than 100 years.",
-  "asr": "Her greatest achievement was proving the 3D Kakaya conjecture, a famous math problem that mathematicians believed might be true, but could not prove for more than 100 years.",
-  "wer": 0.1,
-  "dur": 11.83,
-  "bytes": 53712
+  "asr": "Her greatest achievement was proving the 3D Kakeya conjecture, a famous math problem that mathematicians believed might be true, but could not prove for more than 100 years.",
+  "wer": 0.067,
+  "dur": 11.7,
+  "bytes": 53448
  },
  {
   "kind": "s",
@@ -3359,11 +3368,11 @@
  {
   "kind": "s",
   "key": "da8c26b8",
-  "text": "Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015-2016, but scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
-  "asr": "Heat waves warmed up the same Pacific waters in the late 1990s, and again in 2015-2016. But scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
+  "text": "Heat waves warmed up the same Pacific waters in the late 1990s and again in 2015 to 2016, but scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
+  "asr": "Heat waves warmed up the same Pacific waters in the late 1990s, and again in 2015 to 2016. But scientists noticed that these heat waves didn't influence the reefs as badly as the first.",
   "wer": 0.0,
-  "dur": 12.97,
-  "bytes": 59688
+  "dur": 13.12,
+  "bytes": 60408
  },
  {
   "kind": "s",
@@ -3837,10 +3846,10 @@
   "kind": "s",
   "key": "78929fdb",
   "text": "From a musical family, Li grew up with folk songs and his grandfather's traditional instruments, the erhu and guzheng.",
-  "asr": "From a musical family, Li grew up with folk songs and his grandfather's traditional instruments, the Erhu and Gajang.",
+  "asr": "From a musical family, Li grew up with folk songs and his grandfather's traditional instruments, the Erhu and Gujang.",
   "wer": 0.053,
-  "dur": 7.31,
-  "bytes": 34272
+  "dur": 7.36,
+  "bytes": 34992
  },
  {
   "kind": "s",
@@ -3909,10 +3918,10 @@
   "kind": "s",
   "key": "389be304",
   "text": "It mixed the soft melody of the guzheng with electronic beats, creating a unique sound surprising listeners.",
-  "asr": "It mixed the soft melody of the Gajang with electronic beats, creating a unique sound, surprising listeners.",
-  "wer": 0.059,
-  "dur": 6.63,
-  "bytes": 30768
+  "asr": "It mixed the soft melody of the guzheng with electronic beats, creating a unique sound, surprising listeners.",
+  "wer": 0.0,
+  "dur": 6.64,
+  "bytes": 31296
  },
  {
   "kind": "s",
@@ -3972,10 +3981,10 @@
   "kind": "s",
   "key": "cb4b1ff3",
   "text": "They also teach younger students basic erhu and guzheng skills, planting love for traditional music in their hearts.",
-  "asr": "They also teach younger students basic Erhu and Gajang skills, planting love for traditional music in their hearts.",
-  "wer": 0.056,
-  "dur": 6.76,
-  "bytes": 31392
+  "asr": "They also teach younger students basic or hu and gujang skills, planting love for traditional music in their hearts.",
+  "wer": 0.167,
+  "dur": 6.79,
+  "bytes": 31752
  },
  {
   "kind": "s",

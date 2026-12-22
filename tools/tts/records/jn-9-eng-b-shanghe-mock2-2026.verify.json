@@ -527,8 +527,8 @@
   "text": "What time?",
   "asr": "Next word. What time?",
   "wer": 0.0,
-  "dur": 0.72,
-  "bytes": 3312
+  "dur": 0.73,
+  "bytes": 3552
  },
  {
   "kind": "w",
@@ -1371,19 +1371,19 @@
   "kind": "s",
   "key": "0b44e13f",
   "text": "Rachel plays the drums and Annie plays the guitar and piano.",
-  "asr": "Rachel plays the drums, and Anya plays the guitar and piano.",
-  "wer": 0.091,
-  "dur": 3.81,
-  "bytes": 18336
+  "asr": "Rachel plays the drums, and Annie plays the guitar and piano.",
+  "wer": 0.0,
+  "dur": 3.66,
+  "bytes": 17256
  },
  {
   "kind": "s",
   "key": "699950c5",
-  "text": "We have our own website, so to learn more about The Pink Stars, visit www.pinkstars.com.",
+  "text": "We have our own website, so to learn more about The Pink Stars, visit www dot pinkstars dot com.",
   "asr": "We have our own website, so to learn more about the pink stars, visit www.pinkstars.com.",
-  "wer": 0.0,
-  "dur": 6.7,
-  "bytes": 30408
+  "wer": 0.105,
+  "dur": 6.96,
+  "bytes": 31872
  },
  {
   "kind": "s",
@@ -2397,10 +2397,10 @@
   "kind": "s",
   "key": "356e87a2",
   "text": "From a repair shop boy to a world champion, Zhang's journey proves that if you have passion and never give up, your dream will come true one day.",
-  "asr": "From a repair shop boy to a world champion, Zhang's journey proves that if you have passion and never give up, your dream will come true one day.",
-  "wer": 0.0,
-  "dur": 8.58,
-  "bytes": 38736
+  "asr": "From a repair shop boy to a world champion, Jong's journey proves that if you have passion and never give up, your dream will come true one day.",
+  "wer": 0.036,
+  "dur": 8.53,
+  "bytes": 38328
  },
  {
   "kind": "s",

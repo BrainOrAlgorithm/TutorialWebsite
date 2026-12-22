@@ -181,6 +181,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
   "key": "neatly",
   "text": "neatly.",
   "asr": "Next word. Neatly.",
@@ -253,6 +262,15 @@
  },
  {
   "kind": "w",
+  "key": "one-of-the",
+  "text": "one of the, superlative, plural noun.",
+  "asr": "Next word, one of the superlative plural noun.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 9960
+ },
+ {
+  "kind": "w",
   "key": "it-takes-to-do-sth",
   "text": "It takes something to do something.",
   "asr": "Next word. It takes something to do something.",
@@ -286,6 +304,15 @@
   "wer": 0.0,
   "dur": 0.84,
   "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "no-problem",
+  "text": "No problem.",
+  "asr": "Next word, no problem.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 3936
  },
  {
   "kind": "w",
@@ -457,6 +484,15 @@
   "wer": 0.0,
   "dur": 0.69,
   "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "too-to",
+  "text": "too something to something.",
+  "asr": "Next word, to something to something.",
+  "wer": 0.25,
+  "dur": 1.23,
+  "bytes": 6864
  },
  {
   "kind": "w",
@@ -894,10 +930,10 @@
   "kind": "s",
   "key": "8df6158f",
   "text": "Hazel, Jono and Charlie disliked doing chores.",
-  "asr": "Hazel, Jana and Charlie dislike doing chores.",
+  "asr": "Hazel, Jonah and Charlie dislike doing chores.",
   "wer": 0.286,
-  "dur": 3.03,
-  "bytes": 14208
+  "dur": 2.91,
+  "bytes": 13848
  },
  {
   "kind": "s",

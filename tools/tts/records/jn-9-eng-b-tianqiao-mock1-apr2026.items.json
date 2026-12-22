@@ -1,9 +1,6 @@
 {
  "id": "jn-9-eng-b-tianqiao-mock1-apr2026",
- "unknown": [
-  "Mafengwo's=mˈAfəŋɡwˌOz",
-  "adj=əʤ"
- ],
+ "unknown": [],
  "items": [
   {
    "kind": "w",
@@ -2854,8 +2851,8 @@
    "w": "make it + adj. + for sb to do sth",
    "pos": "phr.",
    "key": "make-it-adj-for-sb-to-do-sth",
-   "text": "make it + adj. + for somebody to do something.",
-   "ps": "mˌAk ɪt plˈʌs əʤ . plˈʌs fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "text": "make it, adjective, for somebody to do something.",
+   "ps": "mˌAk ɪt , ˈæʤəktɪv , fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/make-it-adj-for-sb-to-do-sth.mp3"
   },
   {
@@ -5439,7 +5436,7 @@
    "key": "17a2e234",
    "text": "\"These AI tour guides show the true spirit of a city.\" said Mafengwo's Sun Yunlei.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock1-apr2026/17a2e234.mp3",
-   "ps": "“ ðˌiz ˈAˌI tˈʊɹ ɡˈIdz ʃˈO ðə tɹˈu spˈɪɹət ʌv ɐ sˈɪTi . ” sˈɛd mˈAfəŋɡwˌOz swˈən jˌunlˈA ."
+   "ps": "“ ðˌiz ˈAˌI tˈʊɹ ɡˈIdz ʃˈO ðə tɹˈu spˈɪɹət ʌv ɐ sˈɪTi . ” sˈɛd mˌɑfˌəŋwˈɔz swˈən jˌunlˈA ."
   },
   {
    "kind": "s",

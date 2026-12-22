@@ -2,13 +2,10 @@
  "id": "jn-9-eng-a-tianqiao-fin-2026",
  "unknown": [
   "Ann=ˈæn",
-  "Lang's=lˈæŋz",
+  "Linda=lˈɪndə",
   "Maddie=mˈædi",
-  "Ms=ˌɛmˈɛs",
-  "baduanjin=bˈæduˌænʤɪn",
   "copied=kˈɑpɪd",
-  "hahaha=hæhˈɑhə",
-  "sp=ˌɛspˈi"
+  "hahaha=hæhˈɑhə"
  ],
  "items": [
   {
@@ -3274,8 +3271,8 @@
    "w": "take sb to sp",
    "pos": "phr.",
    "key": "take-sb-to-sp",
-   "text": "take somebody to sp.",
-   "ps": "tˈAk sˈʌmbədi tʊ ˌɛspˈi .",
+   "text": "take somebody to somewhere.",
+   "ps": "tˈAk sˈʌmbədi tə sˈʌmhwˌɛɹ .",
    "file": "audio/w/take-sb-to-sp.mp3"
   },
   {
@@ -4832,7 +4829,7 @@
    "pos": "",
    "key": "baduanjin",
    "text": "baduanjin.",
-   "ps": "bˈæduˌænʤɪn .",
+   "ps": "bˌɑdwˌɑnʤˈin .",
    "file": "audio/w/baduanjin.mp3"
   },
   {
@@ -4968,7 +4965,7 @@
    "key": "13c038b5",
    "text": "The writer and director is our drama teacher, Ms Ann Core.",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/13c038b5.mp3",
-   "ps": "ðə ɹˈITəɹ ænd dəɹˈɛktəɹ ɪz ˌWəɹ dɹˈɑmə tˈiʧəɹ , ˌɛmˈɛs ˈæn kˈɔɹ ."
+   "ps": "ðə ɹˈITəɹ ænd dəɹˈɛktəɹ ɪz ˌWəɹ dɹˈɑmə tˈiʧəɹ , mˈɪz ˈæn kˈɔɹ ."
   },
   {
    "kind": "s",
@@ -5895,7 +5892,7 @@
    "key": "5cf4a240",
    "text": "Linda: Hi, Li Mei! What a beautiful painting!",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/5cf4a240.mp3",
-   "ps": "lˌindˈɑ : hˈI , lˈi mˈA ! wˌʌt ɐ bjˈuTəfəl pˈAntɪŋ !"
+   "ps": "lˈɪndə : hˈI , lˈi mˈA ! wˌʌt ɐ bjˈuTəfəl pˈAntɪŋ !"
   },
   {
    "kind": "s",
@@ -5913,7 +5910,7 @@
    "key": "a2df8aa5",
    "text": "Linda: It looks nice.",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/a2df8aa5.mp3",
-   "ps": "lˌindˈɑ : ˌɪt lˈʊks nˈIs ."
+   "ps": "lˈɪndə : ˌɪt lˈʊks nˈIs ."
   },
   {
    "kind": "s",
@@ -5931,7 +5928,7 @@
    "key": "c8d3c76a",
    "text": "Linda: Do they have special meanings?",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/c8d3c76a.mp3",
-   "ps": "lˌindˈɑ : dˈu ðA hæv spˈɛʃᵊl mˈinɪŋz ?"
+   "ps": "lˈɪndə : dˈu ðA hæv spˈɛʃᵊl mˈinɪŋz ?"
   },
   {
    "kind": "s",
@@ -5949,7 +5946,7 @@
    "key": "7539f2dc",
    "text": "Linda: Amazing! Who created this painting?",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/7539f2dc.mp3",
-   "ps": "lˌindˈɑ : əmˈAzɪŋ ! hˌu kɹiˈATᵻd ðɪs pˈAntɪŋ ?"
+   "ps": "lˈɪndə : əmˈAzɪŋ ! hˌu kɹiˈATᵻd ðɪs pˈAntɪŋ ?"
   },
   {
    "kind": "s",
@@ -5967,7 +5964,7 @@
    "key": "34e629ed",
    "text": "Linda: Lucky you! Can you tell me more about it?",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/34e629ed.mp3",
-   "ps": "lˌindˈɑ : lˈʌki ju ! kˌæn ju tˈɛl mˌi mˈɔɹ əbˈWt ɪt ?"
+   "ps": "lˈɪndə : lˈʌki ju ! kˌæn ju tˈɛl mˌi mˈɔɹ əbˈWt ɪt ?"
   },
   {
    "kind": "s",
@@ -5985,7 +5982,7 @@
    "key": "7b75e6bb",
    "text": "Linda: Can we visit the art market?",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/7b75e6bb.mp3",
-   "ps": "lˌindˈɑ : kˌæn wi vˈɪzət ði ˈɑɹt mˈɑɹkət ?"
+   "ps": "lˈɪndə : kˌæn wi vˈɪzət ði ˈɑɹt mˈɑɹkət ?"
   },
   {
    "kind": "s",
@@ -6228,7 +6225,7 @@
    "key": "6517ea12",
    "text": "At the age of 20, he was invited to Shanghai's Lang's Gallery to copy ancient Zisha pot.",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/6517ea12.mp3",
-   "ps": "ˌæt ði ˈAʤ ʌv twˈɛnti , hi wʌz ɪnvˈITᵻd tə ʃˌæŋhˈIz lˈæŋz ɡˈæləɹi tə kˈɑpi ˈAnʧənt dzˌəʃˈɑ pˈɑt ."
+   "ps": "ˌæt ði ˈAʤ ʌv twˈɛnti , hi wʌz ɪnvˈITᵻd tə ʃˌæŋhˈIz lˈɑŋz ɡˈæləɹi tə kˈɑpi ˈAnʧənt dzˌəʃˈɑ pˈɑt ."
   },
   {
    "kind": "s",
@@ -6354,7 +6351,7 @@
    "key": "364c38cd",
    "text": "Second, my grandparents and I practice baduanjin, a traditional Chinese exercise, every morning.",
    "file": "audio/s/jn-9-eng-a-tianqiao-fin-2026/364c38cd.mp3",
-   "ps": "sˈɛkənd , mI ɡɹˈændpˌɛɹənts ænd ˌI pɹˈæktəs bˈæduˌænʤɪn , ɐ tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɛksəɹsˌIz , ˈɛvəɹi mˈɔɹnɪŋ ."
+   "ps": "sˈɛkənd , mI ɡɹˈændpˌɛɹənts ænd ˌI pɹˈæktəs bˌɑdwˌɑnʤˈin , ɐ tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɛksəɹsˌIz , ˈɛvəɹi mˈɔɹnɪŋ ."
   },
   {
    "kind": "s",

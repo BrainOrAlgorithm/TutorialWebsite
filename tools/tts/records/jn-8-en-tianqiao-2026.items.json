@@ -5,7 +5,7 @@
   "Betty=bˈɛTi",
   "Ephron=ˈɛfɹɑn",
   "Fiona's=fɪˈOnəz",
-  "a(n=ˈA(ˈɛn",
+  "Fiona=fɪˈOnə",
   "hometown=hˈOmtWn"
  ],
  "items": [
@@ -4415,18 +4415,18 @@
    "sec": "sec-reading-a",
    "en": "• Yes, some of them are useful. We should make ourselves better. — 92.9%",
    "key": "5138ff49",
-   "text": "Yes, some of them are useful. We should make ourselves better., 92.9%.",
+   "text": "Yes, some of them are useful. We should make ourselves better. 92.9%.",
    "file": "audio/s/jn-8-en-tianqiao-2026/5138ff49.mp3",
-   "ps": "jˈɛs , sˌʌm ʌv ðˌɛm ɑɹ jˈusfᵊl . wˌi ʃˌʊd mˌAk Wɹsˈɛlvz bˈɛTəɹ . , nˈIndi tˈu pYnt nˈIn pəɹsˈɛnt ."
+   "ps": "jˈɛs , sˌʌm ʌv ðˌɛm ɑɹ jˈusfᵊl . wˌi ʃˌʊd mˌAk Wɹsˈɛlvz bˈɛTəɹ . nˈIndi tˈu pYnt nˈIn pəɹsˈɛnt ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "• No, the young don't need them. — 7.1%",
    "key": "0d1edfba",
-   "text": "No, the young don't need them., 7.1%.",
+   "text": "No, the young don't need them. 7.1%.",
    "file": "audio/s/jn-8-en-tianqiao-2026/0d1edfba.mp3",
-   "ps": "nˈO , ðə jˈʌŋ dˈOnt nˈid ðˌɛm . , sˈɛvən pYnt wˈʌn pəɹsˈɛnt ."
+   "ps": "nˈO , ðə jˈʌŋ dˈOnt nˈid ðˌɛm . sˈɛvən pYnt wˈʌn pəɹsˈɛnt ."
   },
   {
    "kind": "s",
@@ -5371,16 +5371,16 @@
    "key": "03a3d017",
    "text": "However, Fiona, her neighbor and friend, was quite different from her.",
    "file": "audio/s/jn-8-en-tianqiao-2026/03a3d017.mp3",
-   "ps": "hWˈɛvəɹ , fˌiˌɔnˈɑ , hɜɹ nˈAbəɹ ænd fɹˈɛnd , wʌz kwˈIt dˈɪfəɹənt fɹʌm hˌɜɹ ."
+   "ps": "hWˈɛvəɹ , fɪˈOnə , hɜɹ nˈAbəɹ ænd fɹˈɛnd , wʌz kwˈIt dˈɪfəɹənt fɹʌm hˌɜɹ ."
   },
   {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "Fiona was a(n) outgoing girl and she loved to talk with others.",
    "key": "e40708f4",
-   "text": "Fiona was a(n) outgoing girl and she loved to talk with others.",
+   "text": "Fiona was an outgoing girl and she loved to talk with others.",
    "file": "audio/s/jn-8-en-tianqiao-2026/e40708f4.mp3",
-   "ps": "fˌiˌɔnˈɑ wʌz ˈA(ˈɛn ) ˈWtɡˌOɪŋ ɡˈɜɹl ænd ʃi lˈʌvd tə tˈɔk wɪð ˈʌðəɹz ."
+   "ps": "fɪˈOnə wʌz ɐn ˈWtɡˌOɪŋ ɡˈɜɹl ænd ʃi lˈʌvd tə tˈɔk wɪð ˈʌðəɹz ."
   },
   {
    "kind": "s",

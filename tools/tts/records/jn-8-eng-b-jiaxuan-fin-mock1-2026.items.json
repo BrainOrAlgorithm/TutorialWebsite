@@ -1,13 +1,12 @@
 {
  "id": "jn-8-eng-b-jiaxuan-fin-mock1-2026",
  "unknown": [
-  "Fri=fɹˈI",
-  "Mon/Wed/Fri=mˈɑn slˈæʃ wˈɛd slˈæʃ fɹˈI",
+  "Mina=mˈinə",
   "TikTok=tˈɪk tˈɑk",
   "Vicky=vˈɪki",
-  "a(n=ˈA(ˈɛn",
-  "citymuseum@volunteerjob.lkj=sˌɪTɪmjuzˈiəm æt vˌɑləntˈɪɹʤɑb.ˌɛlkˌAʤˈA",
-  "goji=ɡˈOʤi"
+  "citymuseum=sˌɪTɪmjuzˈiəm",
+  "goji=ɡˈOʤi",
+  "volunteerjob=vˌɑləntˈɪɹʤɑb"
  ],
  "items": [
   {
@@ -4209,8 +4208,8 @@
    "w": "for + 时间段",
    "pos": "phr.",
    "key": "for",
-   "text": "for +.",
-   "ps": "fɔɹ plˈʌs .",
+   "text": "for, time.",
+   "ps": "fɔɹ , tˈIm .",
    "file": "audio/w/for.mp3"
   },
   {
@@ -4596,9 +4595,9 @@
    "sec": "sec-1-g0",
    "en": "City Museum (Tue–Sat).",
    "key": "e80e6bc2",
-   "text": "City Museum (Tue, Sat).",
+   "text": "City Museum (Tuesday to Saturday).",
    "file": "audio/s/jn-8-eng-b-jiaxuan-fin-mock1-2026/e80e6bc2.mp3",
-   "ps": "sˈɪTi mjuzˈiəm ( twˈɛ , sˈæt ) ."
+   "ps": "sˈɪTi mjuzˈiəm ( tˈuzdˌA tə sˈæTəɹdˌA ) ."
   },
   {
    "kind": "s",
@@ -4614,9 +4613,9 @@
    "sec": "sec-1-g0",
    "en": "Email: citymuseum@volunteerjob.lkj",
    "key": "33c05e00",
-   "text": "Email: citymuseum@volunteerjob.lkj.",
+   "text": "Email: citymuseum at volunteerjob dot LKJ.",
    "file": "audio/s/jn-8-eng-b-jiaxuan-fin-mock1-2026/33c05e00.mp3",
-   "ps": "ˈimˌAl : sˌɪTɪmjuzˈiəm æt vˌɑləntˈɪɹʤɑb.ˌɛlkˌAʤˈA ."
+   "ps": "ˈimˌAl : sˌɪTɪmjuzˈiəm æt vˌɑləntˈɪɹʤɑb dˈɑt ˌɛlkˌAʤˈA ."
   },
   {
    "kind": "s",
@@ -4641,9 +4640,9 @@
    "sec": "sec-1-g0",
    "en": "Call Mina at 6123-8745 (after 6 p.m.)",
    "key": "36853f9e",
-   "text": "Call Mina at 6123-8745 (after 6 p.m.).",
+   "text": "Call Mina at six one two three, eight seven four five (after 6 p.m.).",
    "file": "audio/s/jn-8-eng-b-jiaxuan-fin-mock1-2026/36853f9e.mp3",
-   "ps": "kˈɔl mˌinˈɑ æt sˌɪksti wˌʌn twˌɛnti θɹˌiˈATi sˈɛvən fˈɔɹTi fˈIv ( ˈæftəɹ sˈɪks pˌiˈɛm ) ."
+   "ps": "kˈɔl mˈinə æt sˈɪks wˈʌn tˈu θɹˈi , ˈAt sˈɛvən fˈɔɹ fˈIv ( ˈæftəɹ sˈɪks pˌiˈɛm ) ."
   },
   {
    "kind": "s",
@@ -4659,9 +4658,9 @@
    "sec": "sec-1-g0",
    "en": "5:30 p.m.–6:30 p.m., Mon–Fri.",
    "key": "e18fb1e1",
-   "text": "five thirty p.m. to six thirty p.m., Mon, Fri.",
+   "text": "five thirty p.m. to six thirty p.m. Monday to Friday.",
    "file": "audio/s/jn-8-eng-b-jiaxuan-fin-mock1-2026/e18fb1e1.mp3",
-   "ps": "fˈIv θˈɜɹTi pˌiˈɛm tə sˈɪks θˈɜɹTi pˌiˈɛm , mˈOn , fɹˈI ."
+   "ps": "fˈIv θˈɜɹTi pˌiˈɛm tə sˈɪks θˈɜɹTi pˌiˈɛm mˈʌndˌA tə fɹˈIdˌA ."
   },
   {
    "kind": "s",
@@ -4677,9 +4676,9 @@
    "sec": "sec-1-g0",
    "en": "Call Vicky at 6783-4521",
    "key": "2348a41f",
-   "text": "Call Vicky at 6783-4521.",
+   "text": "Call Vicky at six seven eight three, four five two one.",
    "file": "audio/s/jn-8-eng-b-jiaxuan-fin-mock1-2026/2348a41f.mp3",
-   "ps": "kˈɔl vˈɪki æt sˌɪksti sˌɛvən ˌATi θɹˌifˈɔɹTi fˈIv twˈɛnti wˈʌn ."
+   "ps": "kˈɔl vˈɪki æt sˈɪks sˈɛvən ˈAt θɹˈi , fˈɔɹ fˈIv tˈu wˈʌn ."
   },
   {
    "kind": "s",
@@ -4695,9 +4694,9 @@
    "sec": "sec-1-g0",
    "en": "Mon/Wed/Fri mornings; finish by 7:30 a.m.",
    "key": "54920d0a",
-   "text": "Mon/Wed/Fri mornings; finish by seven thirty a.m.",
+   "text": "Monday, Wednesday, Friday mornings; finish by seven thirty a.m.",
    "file": "audio/s/jn-8-eng-b-jiaxuan-fin-mock1-2026/54920d0a.mp3",
-   "ps": "mˈɑn slˈæʃ wˈɛd slˈæʃ fɹˈI mˈɔɹnɪŋz ; fˈɪnəʃ bI sˈɛvən θˈɜɹTi ˌAˈɛm"
+   "ps": "mˈʌndˌA , wˈɛnzdˌA , fɹˈIdˌA mˈɔɹnɪŋz ; fˈɪnəʃ bI sˈɛvən θˈɜɹTi ˌAˈɛm"
   },
   {
    "kind": "s",
@@ -5550,9 +5549,9 @@
    "sec": "sec-4",
    "en": "It was a(n) unusual day.",
    "key": "93baba48",
-   "text": "It was a(n) unusual day.",
+   "text": "It was an unusual day.",
    "file": "audio/s/jn-8-eng-b-jiaxuan-fin-mock1-2026/93baba48.mp3",
-   "ps": "ˌɪt wʌz ˈA(ˈɛn ) ˌʌnjˈuʒəwəl dˈA ."
+   "ps": "ˌɪt wʌz ɐn ˌʌnjˈuʒəwəl dˈA ."
   },
   {
    "kind": "s",

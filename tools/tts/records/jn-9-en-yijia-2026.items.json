@@ -4,14 +4,13 @@
   "Brady=bɹˈAdi",
   "Elisabeth=ᵻlˈɪzəbəθ",
   "Kalf=kˈælf",
+  "Katie=kˈATi",
   "Lindsay=lˈɪnzi",
-  "Oct=ˈɑkt",
   "Townsend=tˈWnsɛnd",
   "Willem=wˈɪləm",
-  "babymassage@wellness.org=bˈAbɪmˌæsɪʤ æt wˈɛlnəs.ˈɔɹɡ",
-  "loumajiao=lWmˌAʤˈɪW",
-  "qilin=kˈɪlɪn",
-  "sallyanns63@pmail.com=sˈælɪˌænz sˈɪksti θɹˈi æt pˈimˈAl.kˈɑm"
+  "babymassage=bˈAbɪmˌæsɪʤ",
+  "pmail=pˈimˈAl",
+  "sallyanns=sˈælɪˌænz"
  ],
  "items": [
   {
@@ -4267,8 +4266,8 @@
    "w": "find oneself +",
    "pos": "adj.",
    "key": "find-oneself",
-   "text": "find oneself +.",
-   "ps": "fˈInd wˌʌnsˈɛlf plˈʌs .",
+   "text": "find oneself.",
+   "ps": "fˈInd wˌʌnsˈɛlf .",
    "file": "audio/w/find-oneself.mp3"
   },
   {
@@ -4924,9 +4923,9 @@
    "sec": "sec-reading-a",
    "en": "Classes: October 8: 9:00 am–12:00 pm; October 30: 2:00 pm–5:00 pm; November 17: 6:30 pm–9:30 pm",
    "key": "03f52ae2",
-   "text": "Classes: October 8: nine a.m., twelve p.m.; October 30: two p.m., five p.m.; November 17: six thirty p.m., nine thirty p.m.",
+   "text": "Classes: October 8: nine a.m. twelve p.m.; October 30: two p.m. five p.m.; November 17: six thirty p.m. nine thirty p.m.",
    "file": "audio/s/jn-9-en-yijia-2026/03f52ae2.mp3",
-   "ps": "klˈæsᵻz : ɑktˈObəɹ ˈAt : nˈIn ˌAˈɛm , twˈɛlv pˌiˈɛm ; ɑktˈObəɹ θˈɜɹTi : tˈu pˌiˈɛm , fˈIv pˌiˈɛm ; nOvˈɛmbəɹ sˌɛvəntˈin : sˈɪks θˈɜɹTi pˌiˈɛm , nˈIn θˈɜɹTi pˌiˈɛm"
+   "ps": "klˈæsᵻz : ɑktˈObəɹ ˈAt : nˈIn ˌAˈɛm twˈɛlv pˌiˈɛm ; ɑktˈObəɹ θˈɜɹTi : tˈu pˌiˈɛm fˈIv pˌiˈɛm ; nOvˈɛmbəɹ sˌɛvəntˈin : sˈɪks θˈɜɹTi pˌiˈɛm nˈIn θˈɜɹTi pˌiˈɛm"
   },
   {
    "kind": "s",
@@ -4942,9 +4941,9 @@
    "sec": "sec-reading-a",
    "en": "To register, send an email to babymassage@wellness.org with your preferred class.",
    "key": "0072d179",
-   "text": "To register, send an email to babymassage@wellness.org with your preferred class.",
+   "text": "To register, send an email to babymassage at wellness dot org with your preferred class.",
    "file": "audio/s/jn-9-en-yijia-2026/0072d179.mp3",
-   "ps": "tə ɹˈɛʤəstəɹ , sˈɛnd ɐn ˈimˌAl tʊ bˈAbɪmˌæsɪʤ æt wˈɛlnəs.ˈɔɹɡ wɪð jʊɹ pɹifˈɜɹd klˈæs ."
+   "ps": "tə ɹˈɛʤəstəɹ , sˈɛnd ɐn ˈimˌAl tə bˈAbɪmˌæsɪʤ æt wˈɛlnəs dˈɑt ˈɔɹɡ wɪð jʊɹ pɹifˈɜɹd klˈæs ."
   },
   {
    "kind": "s",
@@ -4969,27 +4968,27 @@
    "sec": "sec-reading-a",
    "en": "For more information, please call us at 385-1258.",
    "key": "64edbf2d",
-   "text": "For more information, please call us at 385-1258.",
+   "text": "For more information, please call us at three eight five, one two five eight.",
    "file": "audio/s/jn-9-en-yijia-2026/64edbf2d.mp3",
-   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz kˈɔl ˌʌs æt θɹˈi hˈʌndɹəd ˈATi fˈIvtwˌɛlv fˌɪfti ˌAt ."
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz kˈɔl ˌʌs æt θɹˈi ˈAt fˈIv , wˈʌn tˈu fˈIv ˈAt ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "To: babymassage@wellness.org",
    "key": "361af508",
-   "text": "To: babymassage@wellness.org.",
+   "text": "To: babymassage at wellness dot org.",
    "file": "audio/s/jn-9-en-yijia-2026/361af508.mp3",
-   "ps": "tu : bˈAbɪmˌæsɪʤ æt wˈɛlnəs.ˈɔɹɡ ."
+   "ps": "tu : bˈAbɪmˌæsɪʤ æt wˈɛlnəs dˈɑt ˈɔɹɡ ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-a",
    "en": "From: sallyanns63@pmail.com",
    "key": "1b33dd19",
-   "text": "From: sallyanns63@pmail.com.",
+   "text": "From: sallyanns 63 at pmail dot com.",
    "file": "audio/s/jn-9-en-yijia-2026/1b33dd19.mp3",
-   "ps": "fɹˌʌm : sˈælɪˌænz sˈɪksti θɹˈi æt pˈimˈAl.kˈɑm ."
+   "ps": "fɹˌʌm : sˈælɪˌænz sˈɪksti θɹˈi æt pˈimˈAl dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -5419,9 +5418,9 @@
    "sec": "sec-reading-d",
    "en": "On Oct 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
    "key": "b818a6fc",
-   "text": "On Oct 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
+   "text": "On October 10, people in Prince Edward Island, Canada, enjoyed a lively lobster party to celebrate the lobster-catching season.",
    "file": "audio/s/jn-9-en-yijia-2026/b818a6fc.mp3",
-   "ps": "ˌɔn ˈɑkt tˈɛn , pˈipᵊl ɪn pɹˈɪns ˈɛdwəɹd ˈIlənd , kˈænədə , ɪnʤˈYd ɐ lˈIvli lˈɑbstəɹ pˈɑɹTi tə sˈɛləbɹˌAt ðə lˈɑbstəɹkˌæʧɪŋ sˈizᵊn ."
+   "ps": "ˌɔn ɑktˈObəɹ tˈɛn , pˈipᵊl ɪn pɹˈɪns ˈɛdwəɹd ˈIlənd , kˈænədə , ɪnʤˈYd ɐ lˈIvli lˈɑbstəɹ pˈɑɹTi tə sˈɛləbɹˌAt ðə lˈɑbstəɹkˌæʧɪŋ sˈizᵊn ."
   },
   {
    "kind": "s",
@@ -5707,9 +5706,9 @@
    "sec": "sec-gap75",
    "en": "Although school ended at 2 p.m., the team would continue to work on their invention until 6 or 7 p.m. at school.",
    "key": "238b3300",
-   "text": "Although school ended at 2 p.m., the team would continue to work on their invention until 6 or 7 p.m. at school.",
+   "text": "Although school ended at 2 p.m. the team would continue to work on their invention until 6 or 7 p.m. at school.",
    "file": "audio/s/jn-9-en-yijia-2026/238b3300.mp3",
-   "ps": "ɔlðˈO skˈul ˈɛndᵻd æt tˈu pˌiˈɛm , ðə tˈim wʊd kəntˈɪnju tə wˈɜɹk ˌɔn ðɛɹ ɪnvˈɛnʃən ˌʌntˈɪl sˈɪks ɔɹ sˈɛvən pˌiˈɛm æt skˈul ."
+   "ps": "ɔlðˈO skˈul ˈɛndᵻd æt tˈu pˌiˈɛm ðə tˈim wʊd kəntˈɪnju tə wˈɜɹk ˌɔn ðɛɹ ɪnvˈɛnʃən ˌʌntˈɪl sˈɪks ɔɹ sˈɛvən pˌiˈɛm æt skˈul ."
   },
   {
    "kind": "s",
@@ -5862,7 +5861,7 @@
    "key": "16ad85ea",
    "text": "In China, people use the idiom loumajiao (\"to reveal a horse's foot\") to describe a situation in which a secret is revealed.",
    "file": "audio/s/jn-9-en-yijia-2026/16ad85ea.mp3",
-   "ps": "ɪn ʧˈInə , pˈipᵊl jˈuz ði ˈɪdiəm lWmˌAʤˈɪW ( “ tə ɹəvˈil ɐ hˈɔɹsᵻz fˈʊt ” ) tə dəskɹˈIb ɐ sˌɪʧəwˈAʃən ɪn wˌɪʧ ɐ sˈikɹət ɪz ɹəvˈild ."
+   "ps": "ɪn ʧˈInə , pˈipᵊl jˈuz ði ˈɪdiəm lˌOmˌɑʤjˈW ( “ tə ɹəvˈil ɐ hˈɔɹsᵻz fˈʊt ” ) tə dəskɹˈIb ɐ sˌɪʧəwˈAʃən ɪn wˌɪʧ ɐ sˈikɹət ɪz ɹəvˈild ."
   },
   {
    "kind": "s",
@@ -5952,7 +5951,7 @@
    "key": "2a22baf7",
    "text": "The idiom loumajiao comes from this story.",
    "file": "audio/s/jn-9-en-yijia-2026/2a22baf7.mp3",
-   "ps": "ði ˈɪdiəm lWmˌAʤˈɪW kˈʌmz fɹʌm ðɪs stˈɔɹi ."
+   "ps": "ði ˈɪdiəm lˌOmˌɑʤjˈW kˈʌmz fɹʌm ðɪs stˈɔɹi ."
   },
   {
    "kind": "s",
@@ -5961,7 +5960,7 @@
    "key": "80117187",
    "text": "However, research shows that loumajiao may have actually come from a kind of ancient practice.",
    "file": "audio/s/jn-9-en-yijia-2026/80117187.mp3",
-   "ps": "hWˈɛvəɹ , ɹˈisˌɜɹʧ ʃˈOz ðæt lWmˌAʤˈɪW mˈA hæv ˈækʧəwəli kˈʌm fɹʌm ɐ kˈInd ʌv ˈAnʧənt pɹˈæktəs ."
+   "ps": "hWˈɛvəɹ , ɹˈisˌɜɹʧ ʃˈOz ðæt lˌOmˌɑʤjˈW mˈA hæv ˈækʧəwəli kˈʌm fɹʌm ɐ kˈInd ʌv ˈAnʧənt pɹˈæktəs ."
   },
   {
    "kind": "s",
@@ -5970,7 +5969,7 @@
    "key": "4f6e9103",
    "text": "The qilin is a mythical animal that stands for good luck.",
    "file": "audio/s/jn-9-en-yijia-2026/4f6e9103.mp3",
-   "ps": "ðə kˈɪlɪn ɪz ɐ mˈɪθəkᵊl ˈænəmᵊl ðæt stˈændz fɔɹ ɡˈʊd lˈʌk ."
+   "ps": "ðə ʧˌilˈin ɪz ɐ mˈɪθəkᵊl ˈænəmᵊl ðæt stˈændz fɔɹ ɡˈʊd lˈʌk ."
   },
   {
    "kind": "s",
@@ -5979,7 +5978,7 @@
    "key": "39a89a32",
    "text": "In ancient times, people would paint \"qilin skin\" on a large piece of cloth and put it on a horse so that the horse would look like a qilin.",
    "file": "audio/s/jn-9-en-yijia-2026/39a89a32.mp3",
-   "ps": "ɪn ˈAnʧənt tˈImz , pˈipᵊl wʊd pˈAnt “ kˈɪlɪn skˈɪn ” ˌɔn ɐ lˈɑɹʤ pˈis ʌv klˈɔθ ænd pˌʊt ɪt ˌɔn ɐ hˈɔɹs sˌO ðæt ðə hˈɔɹs wʊd lˈʊk lˈIk ɐ kˈɪlɪn ."
+   "ps": "ɪn ˈAnʧənt tˈImz , pˈipᵊl wʊd pˈAnt “ ʧˌilˈin skˈɪn ” ˌɔn ɐ lˈɑɹʤ pˈis ʌv klˈɔθ ænd pˌʊt ɪt ˌɔn ɐ hˈɔɹs sˌO ðæt ðə hˈɔɹs wʊd lˈʊk lˈIk ɐ ʧˌilˈin ."
   },
   {
    "kind": "s",
@@ -5997,7 +5996,7 @@
    "key": "bc6fe411",
    "text": "Gradually, loumajiao came to mean \"revealing a secret\".",
    "file": "audio/s/jn-9-en-yijia-2026/bc6fe411.mp3",
-   "ps": "ɡɹˈæʤəwəli , lWmˌAʤˈɪW kˈAm tə mˈin “ ɹəvˈilɪŋ ɐ sˈikɹət ” ."
+   "ps": "ɡɹˈæʤəwəli , lˌOmˌɑʤjˈW kˈAm tə mˈin “ ɹəvˈilɪŋ ɐ sˈikɹət ” ."
   },
   {
    "kind": "s",
@@ -6123,7 +6122,7 @@
    "key": "9179fc6d",
    "text": "Then he called his wife Katie.",
    "file": "audio/s/jn-9-en-yijia-2026/9179fc6d.mp3",
-   "ps": "ðˈɛn hi kˈɔld hɪz wˈIf kˌɑtjˈɛ ."
+   "ps": "ðˈɛn hi kˈɔld hɪz wˈIf kˈATi ."
   },
   {
    "kind": "s",
@@ -6168,7 +6167,7 @@
    "key": "482c7fc9",
    "text": "Knowing Pepper and Cooper needed a forever home, Gus and Katie reached out to a special shelter where the pair could stay together.",
    "file": "audio/s/jn-9-en-yijia-2026/482c7fc9.mp3",
-   "ps": "nˈOɪŋ pˈɛpəɹ ænd kˈupəɹ nˈidᵻd ɐ fəɹˈɛvəɹ hˈOm , ɡˈʌs ænd kˌɑtjˈɛ ɹˈiʧt ˈWt tə ɐ spˈɛʃᵊl ʃˈɛltəɹ wˌɛɹ ðə pˈɛɹ kʊd stˈA təɡˈɛðəɹ ."
+   "ps": "nˈOɪŋ pˈɛpəɹ ænd kˈupəɹ nˈidᵻd ɐ fəɹˈɛvəɹ hˈOm , ɡˈʌs ænd kˈATi ɹˈiʧt ˈWt tə ɐ spˈɛʃᵊl ʃˈɛltəɹ wˌɛɹ ðə pˈɛɹ kʊd stˈA təɡˈɛðəɹ ."
   },
   {
    "kind": "s",
@@ -6186,7 +6185,7 @@
    "key": "088bb798",
    "text": "Days passed, and Katie kept calling the shelter to check on Pepper and Cooper.",
    "file": "audio/s/jn-9-en-yijia-2026/088bb798.mp3",
-   "ps": "dˈAz pˈæst , ænd kˌɑtjˈɛ kˈɛpt kˈɔlɪŋ ðə ʃˈɛltəɹ tə ʧˈɛk ˌɔn pˈɛpəɹ ænd kˈupəɹ ."
+   "ps": "dˈAz pˈæst , ænd kˈATi kˈɛpt kˈɔlɪŋ ðə ʃˈɛltəɹ tə ʧˈɛk ˌɔn pˈɛpəɹ ænd kˈupəɹ ."
   },
   {
    "kind": "s",

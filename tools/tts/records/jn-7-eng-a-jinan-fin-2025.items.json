@@ -1,13 +1,12 @@
 {
  "id": "jn-7-eng-a-jinan-fin-2025",
  "unknown": [
-  "1823854971@qq.com=wˈʌn bˈɪliən ˈAthˈʌndɹɪd twˈɛnti θɹˈi mˈɪliən ˈAthˈʌndɹɪd fˈɪfti fˈɔɹ θˈWzənd nˈInhˈʌndɹɪd sˈɛvənti wˈʌn æt kjˌukjˈu.kˈɑm",
-  "Friederike=fɹˈidəɹɹˌIk",
   "Müller=mˈuləɹ",
   "Paul=pˈɔl",
-  "amy20@gmail.com.cn=ˈAmi twˈɛnti æt ʤˈimˈAl.kˈɑm.sˌiˈɛn",
   "café=kæfˈA",
-  "grandchildren=ɡɹˈændʧɪldɹən"
+  "gmail=ʤˈimˈAl",
+  "grandchildren=ɡɹˈændʧɪldɹən",
+  "qq=kjˌukjˈu"
  ],
  "items": [
   {
@@ -3552,9 +3551,9 @@
    "sec": "sec-1-g1",
    "en": "Email Amy at amy20@gmail.com.cn for more information.",
    "key": "6418086c",
-   "text": "Email Amy at amy20@gmail.com.cn for more information.",
+   "text": "Email Amy at amy 20 at gmail dot com dot CN for more information.",
    "file": "audio/s/jn-7-eng-a-jinan-fin-2025/6418086c.mp3",
-   "ps": "ˈimˌAl ˈAmi æt ˈAmi twˈɛnti æt ʤˈimˈAl.kˈɑm.sˌiˈɛn fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+   "ps": "ˈimˌAl ˈAmi æt ˈAmi twˈɛnti æt ʤˈimˈAl dˈɑt kˈɑm dˈɑt sˌiˈɛn fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
   },
   {
    "kind": "s",
@@ -3615,9 +3614,9 @@
    "sec": "sec-1-g1",
    "en": "If you have any questions, please send them to 1823854971@qq.com.",
    "key": "fdeff65c",
-   "text": "If you have any questions, please send them to 1823854971@qq.com.",
+   "text": "If you have any questions, please send them to one eight two three eight five four nine seven one at qq dot com.",
    "file": "audio/s/jn-7-eng-a-jinan-fin-2025/fdeff65c.mp3",
-   "ps": "ˌɪf ju hæv ˈɛni kwˈɛsʧᵊnz , plˈiz sˈɛnd ðˌɛm tə wˈʌn bˈɪliən ˈAthˈʌndɹɪd twˈɛnti θɹˈi mˈɪliən ˈAthˈʌndɹɪd fˈɪfti fˈɔɹ θˈWzənd nˈInhˈʌndɹɪd sˈɛvənti wˈʌn æt kjˌukjˈu.kˈɑm ."
+   "ps": "ˌɪf ju hæv ˈɛni kwˈɛsʧᵊnz , plˈiz sˈɛnd ðˌɛm tə wˈʌn ˈAt tˈu θɹˈi ˈAt fˈIv fˈɔɹ nˈIn sˈɛvən wˈʌn æt kjˌukjˈu dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -3669,9 +3668,9 @@
    "sec": "sec-1-g1",
    "en": "Call Sarah at 17700986345.",
    "key": "b9f1b4cf",
-   "text": "Call Sarah at 17700986345.",
+   "text": "Call Sarah at one seven seven zero zero nine eight six three four five.",
    "file": "audio/s/jn-7-eng-a-jinan-fin-2025/b9f1b4cf.mp3",
-   "ps": "kˈɔl sˈɛɹə æt sˌɛvəntˈin bˈɪljən sˈɛvən hˈʌndɹəd mˈɪljᵊn nˈIn hˈʌndɹəd ˈATi sˈɪks θˈWzᵊnd θɹˈi hˈʌndɹəd fˈɔɹTi fˈIv ."
+   "ps": "kˈɔl sˈɛɹə æt wˈʌn sˈɛvən sˈɛvən zˈɪɹO zˈɪɹO nˈIn ˈAt sˈɪks θɹˈi fˈɔɹ fˈIv ."
   },
   {
    "kind": "s",
@@ -3833,7 +3832,7 @@
    "key": "1961a771",
    "text": "Friederike.",
    "file": "audio/s/jn-7-eng-a-jinan-fin-2025/1961a771.mp3",
-   "ps": "fɹˈidəɹɹˌIk ."
+   "ps": "fɹˌidəɹˈikə ."
   },
   {
    "kind": "s",

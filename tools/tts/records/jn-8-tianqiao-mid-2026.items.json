@@ -1,6 +1,8 @@
 {
  "id": "jn-8-tianqiao-mid-2026",
- "unknown": [],
+ "unknown": [
+  "Jono=ʤˈOnO"
+ ],
  "items": [
   {
    "kind": "w",
@@ -2068,8 +2070,8 @@
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -4734,7 +4736,7 @@
    "key": "8df6158f",
    "text": "Hazel, Jono and Charlie disliked doing chores.",
    "file": "audio/s/jn-8-tianqiao-mid-2026/8df6158f.mp3",
-   "ps": "hˈAzəl , ʤˌɔnˈɔ ænd ʧˈɑɹli dɪslˈIkt dˈuɪŋ ʧˈɔɹz ."
+   "ps": "hˈAzəl , ʤˈOnO ænd ʧˈɑɹli dɪslˈIkt dˈuɪŋ ʧˈɔɹz ."
   },
   {
    "kind": "s",

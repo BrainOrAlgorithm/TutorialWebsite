@@ -821,11 +821,11 @@
  {
   "kind": "s",
   "key": "9a197968",
-  "text": "The club will be available to 10-16 members from grades 7 to 12, and will meet once weekly (Tuesday).",
-  "asr": "The club will be available to 10-16 members from grades 7-12, and will meet once weekly Tuesday.",
-  "wer": 0.05,
-  "dur": 6.68,
-  "bytes": 31584
+  "text": "The club will be available to 10 to 16 members from grades 7 to 12, and will meet once weekly (Tuesday).",
+  "asr": "The club will be available to 10 to 16 members from grades 7 to 12, and will meet once weekly Tuesday.",
+  "wer": 0.0,
+  "dur": 7.0,
+  "bytes": 33240
  },
  {
   "kind": "s",
@@ -848,11 +848,11 @@
  {
   "kind": "s",
   "key": "6ab019e0",
-  "text": "The club will be available to 10-16 members from grades 5 to 8, and will practice twice weekly.",
-  "asr": "The club will be available to 10-16 members from grades 5-8 and will practice twice weekly.",
-  "wer": 0.053,
-  "dur": 5.91,
-  "bytes": 28128
+  "text": "The club will be available to 10 to 16 members from grades 5 to 8, and will practice twice weekly.",
+  "asr": "The club will be available to 10 to 16 members from grades five to eight, and will practice twice weekly.",
+  "wer": 0.0,
+  "dur": 6.16,
+  "bytes": 29352
  },
  {
   "kind": "s",
@@ -884,11 +884,11 @@
  {
   "kind": "s",
   "key": "4c9af5a3",
-  "text": "The club will be available to 10-12 members from grades 7 to 12, and will meet once weekly (Wednesday).",
-  "asr": "The club will be available to 10-12 members from grades 7-12 and will meet once weekly Wednesday.",
-  "wer": 0.05,
-  "dur": 6.43,
-  "bytes": 31080
+  "text": "The club will be available to 10 to 12 members from grades 7 to 12, and will meet once weekly (Wednesday).",
+  "asr": "The club will be available to 10 to 12 members from grades 7 to 12, and will meet once weekly, Wednesday.",
+  "wer": 0.0,
+  "dur": 6.68,
+  "bytes": 31608
  },
  {
   "kind": "s",
@@ -920,11 +920,11 @@
  {
   "kind": "s",
   "key": "f5087825",
-  "text": "The club will be available to 8-12 members from grades 6-12 and will meet once weekly (Monday).",
-  "asr": "The club will be available to 812 members from grades 612 and will meet once weekly Monday.",
-  "wer": 0.105,
-  "dur": 5.96,
-  "bytes": 27936
+  "text": "The club will be available to 8 to 12 members from grades 6 to 12 and will meet once weekly (Monday).",
+  "asr": "The club will be available to 8 to 12 members from grades 6 to 12, and will meet once weekly Monday.",
+  "wer": 0.0,
+  "dur": 6.32,
+  "bytes": 29976
  },
  {
   "kind": "s",
@@ -1283,8 +1283,8 @@
   "text": "New research from Aston University has found that people are indeed influenced by the food photos that their friends post on social media.",
   "asr": "New research from Aston University has found that people are indeed influenced by the food photos that their friends post on social media.",
   "wer": 0.0,
-  "dur": 8.86,
-  "bytes": 42264
+  "dur": 8.96,
+  "bytes": 42960
  },
  {
   "kind": "s",

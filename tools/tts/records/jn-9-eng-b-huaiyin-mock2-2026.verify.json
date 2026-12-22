@@ -307,6 +307,15 @@
  },
  {
   "kind": "w",
+  "key": "turn-to",
+  "text": "turn to.",
+  "asr": "Next word. Turn to.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
   "key": "nod",
   "text": "nod.",
   "asr": "Next word. Nod.",
@@ -865,6 +874,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "dish",
   "text": "dish.",
   "asr": "Next word, dish.",
@@ -991,6 +1009,15 @@
  },
  {
   "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn something from something.",
+  "wer": 1.0,
+  "dur": 1.46,
+  "bytes": 7512
+ },
+ {
+  "kind": "w",
   "key": "i-can-t-agree-more",
   "text": "I can't agree more.",
   "asr": "Next word. I can't agree more.",
@@ -1078,6 +1105,15 @@
   "wer": 0.0,
   "dur": 0.91,
   "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share with.",
+  "wer": 0.5,
+  "dur": 0.73,
+  "bytes": 4056
  },
  {
   "kind": "w",
@@ -1397,11 +1433,11 @@
  {
   "kind": "w",
   "key": "dry-wet",
-  "text": "dry ↔ wet.",
-  "asr": "Next word, dry left right arrow wet.",
-  "wer": 1.5,
-  "dur": 1.59,
-  "bytes": 8040
+  "text": "dry, wet.",
+  "asr": "Next word, dry wet.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4368
  },
  {
   "kind": "s",
@@ -1505,11 +1541,11 @@
  {
   "kind": "s",
   "key": "2d5f1ba3",
-  "text": "Call 555-1234.",
-  "asr": "Call 550-512-34.",
-  "wer": 0.364,
-  "dur": 2.7,
-  "bytes": 13512
+  "text": "Call five five five, one two three four.",
+  "asr": "Call 555-1234.",
+  "wer": 0.625,
+  "dur": 2.71,
+  "bytes": 12528
  },
  {
   "kind": "s",
@@ -2469,10 +2505,10 @@
   "kind": "s",
   "key": "9902a102",
   "text": "Two young French men, Loic Voisot and Benjamin Humblot, made this wonderful dream come true.",
-  "asr": "Two young Frenchmen, Loic Voicat and Benjamin Humblot, made this wonderful dream come true.",
+  "asr": "Two young Frenchmen, Loic Voisot and Benjamin Umbleau, made this wonderful dream come true.",
   "wer": 0.2,
-  "dur": 5.74,
-  "bytes": 26184
+  "dur": 5.82,
+  "bytes": 26400
  },
  {
   "kind": "s",

@@ -7,17 +7,10 @@
   "Ethan's=ˈiθənz",
   "Ethan=ˈiθən",
   "Kristy=kɹˈɪsti",
-  "Lin's=lˈɪnz",
-  "Tel=tˈɛl",
-  "Vitale=vˈITAl",
   "Vonk=vˈɔŋk",
-  "guzheng=ɡʌʒˈɛŋ",
-  "jiaozi=ʤˌIəˈOzi",
   "mooncake=mˈuŋkAk",
   "mooncakes=mˈuŋkAks",
-  "noticeboard=nˈOTɪsbˌɔɹd",
-  "suona=sjuˈOnə",
-  "zongzi=zˈɑŋzi"
+  "noticeboard=nˈOTɪsbˌɔɹd"
  ],
  "items": [
   {
@@ -224,7 +217,7 @@
    "pos": "n.",
    "key": "guzheng",
    "text": "guzheng.",
-   "ps": "ɡʌʒˈɛŋ .",
+   "ps": "ɡˌuʤˈəŋ .",
    "file": "audio/w/guzheng.mp3"
   },
   {
@@ -233,7 +226,7 @@
    "pos": "n.",
    "key": "suona",
    "text": "suona.",
-   "ps": "sjuˈOnə .",
+   "ps": "swˌɔnˈɑ .",
    "file": "audio/w/suona.mp3"
   },
   {
@@ -4273,8 +4266,8 @@
    "w": "find + n. + adj.",
    "pos": "phr.",
    "key": "find-n-adj",
-   "text": "find + n.",
-   "ps": "fˈInd plˈʌs ˈɛn",
+   "text": "find, noun.",
+   "ps": "fˈInd , nˈWn .",
    "file": "audio/w/find-n-adj.mp3"
   },
   {
@@ -4498,8 +4491,8 @@
    "w": "sound +",
    "pos": "adj.",
    "key": "sound",
-   "text": "sound +.",
-   "ps": "sˈWnd plˈʌs .",
+   "text": "sound.",
+   "ps": "sˈWnd .",
    "file": "audio/w/sound.mp3"
   },
   {
@@ -4588,9 +4581,9 @@
    "sec": "sec-1-g0",
    "en": "Teacher: Mrs. Li | Tel: 120-2436885",
    "key": "200d6cf7",
-   "text": "Teacher: Mrs. Li . Tel: 120-2436885.",
+   "text": "Teacher: Mrs. Li . Telephone: one two zero, two four three six eight eight five.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/200d6cf7.mp3",
-   "ps": "tˈiʧəɹ : mˈɪsɪz lˈi . tˈɛl : wˌʌn hˌʌndɹəd twˌɛntitˈu fˈɔɹ θɹˈi sˈɪks ˈAt ˈAt fˈIv ."
+   "ps": "tˈiʧəɹ : mˈɪsɪz lˈi . tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , tˈu fˈɔɹ θɹˈi sˈɪks ˈAt ˈAt fˈIv ."
   },
   {
    "kind": "s",
@@ -4608,7 +4601,7 @@
    "key": "49fefbd7",
    "text": "Play the erhu, guzheng and suona.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/49fefbd7.mp3",
-   "ps": "plˈA ði əɹhˈu , ɡʌʒˈɛŋ ænd sjuˈOnə ."
+   "ps": "plˈA ði əɹhˈu , ɡˌuʤˈəŋ ænd swˌɔnˈɑ ."
   },
   {
    "kind": "s",
@@ -4633,9 +4626,9 @@
    "sec": "sec-1-g0",
    "en": "Teacher: Mr. He | Tel: 120-6238526",
    "key": "9cbbd13c",
-   "text": "Teacher: Mr. He . Tel: 120-6238526.",
+   "text": "Teacher: Mr. He . Telephone: one two zero, six two three eight five two six.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/9cbbd13c.mp3",
-   "ps": "tˈiʧəɹ : mˈɪstəɹ hˈʌ . tˈɛl : wˌʌn hˌʌndɹəd twˌɛntisˈɪks tˈu θɹˈi ˈAt fˈIv tˈu sˈɪks ."
+   "ps": "tˈiʧəɹ : mˈɪstəɹ hˈʌ . tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , sˈɪks tˈu θɹˈi ˈAt fˈIv tˈu sˈɪks ."
   },
   {
    "kind": "s",
@@ -4653,7 +4646,7 @@
    "key": "fa88172d",
    "text": "Make zongzi, mooncakes and jiaozi.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/fa88172d.mp3",
-   "ps": "mˌAk zˈɑŋzi , mˈuŋkAks ænd ʤˌIəˈOzi ."
+   "ps": "mˌAk dzˌʊŋdzˈə , mˈuŋkAks ænd ʤjˌWdzˈə ."
   },
   {
    "kind": "s",
@@ -4678,9 +4671,9 @@
    "sec": "sec-1-g0",
    "en": "Teacher: Mrs. Wang | Tel: 120-3541268",
    "key": "0dfb64ac",
-   "text": "Teacher: Mrs. Wang . Tel: 120-3541268.",
+   "text": "Teacher: Mrs. Wang . Telephone: one two zero, three five four one two six eight.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/0dfb64ac.mp3",
-   "ps": "tˈiʧəɹ : mˈɪsɪz wˈɑŋ . tˈɛl : wˌʌn hˌʌndɹəd twˌɛntiθɹˈi fˈIv fˈɔɹ wˈʌn tˈu sˈɪks ˈAt ."
+   "ps": "tˈiʧəɹ : mˈɪsɪz wˈɑŋ . tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , θɹˈi fˈIv fˈɔɹ wˈʌn tˈu sˈɪks ˈAt ."
   },
   {
    "kind": "s",
@@ -4723,9 +4716,9 @@
    "sec": "sec-1-g0",
    "en": "Teacher: Miss Yang | Tel: 120-1643856",
    "key": "ea374ce0",
-   "text": "Teacher: Miss Yang . Tel: 120-1643856.",
+   "text": "Teacher: Miss Yang . Telephone: one two zero, one six four three eight five six.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/ea374ce0.mp3",
-   "ps": "tˈiʧəɹ : mˈɪs jˈɑŋ . tˈɛl : wˌʌn hˌʌndɹəd twˌɛntiwˈʌn sˈɪks fˈɔɹ θɹˈi ˈAt fˈIv sˈɪks ."
+   "ps": "tˈiʧəɹ : mˈɪs jˈɑŋ . tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , wˈʌn sˈɪks fˈɔɹ θɹˈi ˈAt fˈIv sˈɪks ."
   },
   {
    "kind": "s",
@@ -5319,7 +5312,7 @@
    "key": "19120278",
    "text": "So they didn't really develop the habit of being in the water,\" cat expert Kristy Vitale told Popular Science.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/19120278.mp3",
-   "ps": "sˌO ðA dˈɪdᵊnt ɹˈiᵊli dəvˈɛləp ðə hˈæbət ʌv bˈiɪŋ ɪn ðə wˈɔTəɹ , ” kˈæt ˈɛkspˌɜɹt kɹˈɪsti vˈITAl tˈOld pˈɑpjələɹ sˈIəns ."
+   "ps": "sˌO ðA dˈɪdᵊnt ɹˈiᵊli dəvˈɛləp ðə hˈæbət ʌv bˈiɪŋ ɪn ðə wˈɔTəɹ , ” kˈæt ˈɛkspˌɜɹt kɹˈɪsti vɪtˈɑli tˈOld pˈɑpjələɹ sˈIəns ."
   },
   {
    "kind": "s",
@@ -5625,7 +5618,7 @@
    "key": "f5bbdab6",
    "text": "This time Lin's parents would let him decide.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/f5bbdab6.mp3",
-   "ps": "ðˌɪs tˈIm lˈɪnz pˈɛɹᵊnts wʊd lˈɛt hˌɪm dəsˈId ."
+   "ps": "ðˌɪs tˈIm lˈinz pˈɛɹᵊnts wʊd lˈɛt hˌɪm dəsˈId ."
   },
   {
    "kind": "s",
@@ -5634,7 +5627,7 @@
    "key": "755fcdcc",
    "text": "Lin's eyes moved down the noticeboard and stopped at \"Photography\".",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/755fcdcc.mp3",
-   "ps": "lˈɪnz ˈIz mˈuvd dˌWn ðə nˈOTɪsbˌɔɹd ænd stˈɑpt æt “ fətˈɑɡɹəfi ” ."
+   "ps": "lˈinz ˈIz mˈuvd dˌWn ðə nˈOTɪsbˌɔɹd ænd stˈɑpt æt “ fətˈɑɡɹəfi ” ."
   },
   {
    "kind": "s",
@@ -5652,7 +5645,7 @@
    "key": "416c3c96",
    "text": "Although Lin's family weren't poor, they weren't rich either, and a camera cost a lot of money.",
    "file": "audio/s/jn-9-eng-a-dongchengyijia-2026/416c3c96.mp3",
-   "ps": "ɔlðˈO lˈɪnz fˈæmᵊli wˌɜɹnt pˈʊɹ , ðA wˌɜɹnt ɹˈɪʧ ˈiðəɹ , ænd ɐ kˈæməɹə kˈɔst ɐ lˈɑt ʌv mˈʌni ."
+   "ps": "ɔlðˈO lˈinz fˈæmᵊli wˌɜɹnt pˈʊɹ , ðA wˌɜɹnt ɹˈɪʧ ˈiðəɹ , ænd ɐ kˈæməɹə kˈɔst ɐ lˈɑt ʌv mˈʌni ."
   },
   {
    "kind": "s",

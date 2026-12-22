@@ -1,10 +1,8 @@
 {
  "id": "jn-9-yuying-u8-2026",
  "unknown": [
-  "Guangdong-Hong=ɡwˈɑŋdɑŋhˈɑŋ",
-  "Kong-Macao=kˈɑŋmˈækW",
   "Lidenbrock=lˈIdənbɹˌɑk",
-  "a(n=ˈA(ˈɛn"
+  "Shevegen=ʃˈɛvɛʤən"
  ],
  "items": [
   {
@@ -4683,9 +4681,9 @@
    "sec": "sec-read-a",
    "en": "【baseball / softball】",
    "key": "9e02d176",
-   "text": "baseball / softball.",
+   "text": "baseball, softball.",
    "file": "audio/s/jn-9-yuying-u8-2026/9e02d176.mp3",
-   "ps": "bˈAsbˌɔl slˈæʃ sˈɔftbˌɔl ."
+   "ps": "bˈAsbˌɔl , sˈɔftbˌɔl ."
   },
   {
    "kind": "s",
@@ -5835,9 +5833,9 @@
    "sec": "sec-cloze",
    "en": "In one of them, Karen found a(n) strange painting.",
    "key": "b3782582",
-   "text": "In one of them, Karen found a(n) strange painting.",
+   "text": "In one of them, Karen found a strange painting.",
    "file": "audio/s/jn-9-yuying-u8-2026/b3782582.mp3",
-   "ps": "ɪn wˈʌn ʌv ðˌɛm , kəɹˈɛn fˈWnd ˈA(ˈɛn ) stɹˈAnʤ pˈAntɪŋ ."
+   "ps": "ɪn wˈʌn ʌv ðˌɛm , kəɹˈɛn fˈWnd ɐ stɹˈAnʤ pˈAntɪŋ ."
   },
   {
    "kind": "s",
@@ -5882,7 +5880,7 @@
    "key": "e1f0ce7c",
    "text": "At the museum, there was a painting called Shevegen Sands.",
    "file": "audio/s/jn-9-yuying-u8-2026/e1f0ce7c.mp3",
-   "ps": "ˌæt ðə mjuzˈiəm , ðɛɹ wʌz ɐ pˈAntɪŋ kˈɔld ʃˌʌwˌɛɡˈən sˈændz ."
+   "ps": "ˌæt ðə mjuzˈiəm , ðɛɹ wʌz ɐ pˈAntɪŋ kˈɔld ʃˈɛvɛʤən sˈændz ."
   },
   {
    "kind": "s",
@@ -6195,9 +6193,9 @@
    "sec": "sec-grammar",
    "en": "Secondly, it showed the strong connection and bright future of the Guangdong-Hong Kong-Macao Greater Bay Area.",
    "key": "865f15e4",
-   "text": "Secondly, it showed the strong connection and bright future of the Guangdong-Hong Kong-Macao Greater Bay Area.",
+   "text": "Secondly, it showed the strong connection and bright future of the Guangdong Hong Kong Macao Greater Bay Area.",
    "file": "audio/s/jn-9-yuying-u8-2026/865f15e4.mp3",
-   "ps": "sˈɛkəndli , ɪt ʃˈOd ðə stɹˈɔŋ kənˈɛkʃən ænd bɹˈIt fjˈuʧəɹ ʌv ðə ɡwˈɑŋdɑŋhˈɑŋ kˈɑŋmˈækW ɡɹˈATəɹ bˈA ˈɛɹiə ."
+   "ps": "sˈɛkəndli , ɪt ʃˈOd ðə stɹˈɔŋ kənˈɛkʃən ænd bɹˈIt fjˈuʧəɹ ʌv ðə ɡwɑŋdˈʊŋ hˈɑŋ kˌɑŋ məkˈW ɡɹˈATəɹ bˈA ˈɛɹiə ."
   },
   {
    "kind": "s",

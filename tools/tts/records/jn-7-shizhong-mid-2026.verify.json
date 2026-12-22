@@ -1,6 +1,15 @@
 [
  {
   "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "have-a-talk-with",
   "text": "have a talk with.",
   "asr": "Next word, have a talk with.",
@@ -208,12 +217,30 @@
  },
  {
   "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
   "key": "on-the-second-floor",
   "text": "on the second floor.",
   "asr": "Next word, on the second floor.",
   "wer": 0.0,
   "dur": 1.08,
   "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "with",
+  "text": "with.",
+  "asr": "Next word, with noun prepositional phrase.",
+  "wer": 3.0,
+  "dur": 1.96,
+  "bytes": 9792
  },
  {
   "kind": "w",
@@ -344,47 +371,47 @@
  {
   "kind": "s",
   "key": "680b153a",
-  "text": "eight thirty a.m. ~ nine twenty a.m. Visit the library and the science building.",
-  "asr": "8.30 a.m., 9.20 a.m., visit the library and the science building.",
+  "text": "eight thirty a.m. to nine twenty a.m. Visit the library and the science building.",
+  "asr": "8.30 a.m. to 9.20 a.m. Visit the library and the science building.",
   "wer": 0.0,
-  "dur": 4.74,
-  "bytes": 21840
+  "dur": 4.84,
+  "bytes": 22728
  },
  {
   "kind": "s",
   "key": "c27763d7",
-  "text": "nine thirty a.m. ~ eleven a.m. Have classes with your children.",
-  "asr": "9.30 a.m. 11 a.m. have classes with your children.",
+  "text": "nine thirty a.m. to eleven a.m. Have classes with your children.",
+  "asr": "9.30 a.m. to 11 a.m. have classes with your children.",
   "wer": 0.0,
-  "dur": 4.13,
-  "bytes": 19248
+  "dur": 4.19,
+  "bytes": 19968
  },
  {
   "kind": "s",
   "key": "2edc2655",
-  "text": "eleven thirty a.m. ~ twelve thirty p.m. Have lunch in the dining hall.",
-  "asr": "11.30 a.m. 12.30 p.m. have lunch in the dining hall.",
+  "text": "eleven thirty a.m. to twelve thirty p.m. Have lunch in the dining hall.",
+  "asr": "11.30 a.m. to 12.30 p.m. have lunch in the dining hall.",
   "wer": 0.0,
-  "dur": 4.42,
-  "bytes": 20376
+  "dur": 4.51,
+  "bytes": 20544
  },
  {
   "kind": "s",
   "key": "9ccc7aa6",
-  "text": "one p.m. ~ one forty-five p.m. Have a talk with your children's teachers.",
-  "asr": "1 p.m. 145 p.m. Have a talk with your children's teachers.",
-  "wer": 0.077,
-  "dur": 4.67,
-  "bytes": 21720
+  "text": "one p.m. to one forty-five p.m. Have a talk with your children's teachers.",
+  "asr": "1 p.m. to 1.45 p.m. Have a talk with your children's teachers.",
+  "wer": 0.0,
+  "dur": 4.84,
+  "bytes": 22776
  },
  {
   "kind": "s",
   "key": "29c1e2de",
-  "text": "two p.m. ~ four p.m. Play family sports games in the playground.",
-  "asr": "2 p.m. 4 p.m. Play. Family sports games in the playground.",
+  "text": "two p.m. to four p.m. Play family sports games in the playground.",
+  "asr": "2 p.m. to 4 p.m. play, family sports games in the playground.",
   "wer": 0.0,
-  "dur": 4.23,
-  "bytes": 19656
+  "dur": 4.31,
+  "bytes": 20352
  },
  {
   "kind": "s",
@@ -398,11 +425,11 @@
  {
   "kind": "s",
   "key": "cfccfb01",
-  "text": "If you want to know more, please call 552-336.",
-  "asr": "If you want to know more, please call 550-2336.",
-  "wer": 0.062,
-  "dur": 4.3,
-  "bytes": 20232
+  "text": "If you want to know more, please call five five two, three three six.",
+  "asr": "If you want to know more, please call 552-336.",
+  "wer": 0.286,
+  "dur": 4.02,
+  "bytes": 18144
  },
  {
   "kind": "s",
@@ -678,10 +705,10 @@
   "kind": "s",
   "key": "d9b31c0e",
   "text": "Annie: A primary school student.",
-  "asr": "Anya, a primary school student.",
-  "wer": 0.2,
-  "dur": 2.11,
-  "bytes": 9888
+  "asr": "Annie, a primary school student.",
+  "wer": 0.0,
+  "dur": 1.98,
+  "bytes": 9168
  },
  {
   "kind": "s",
@@ -723,10 +750,10 @@
   "kind": "s",
   "key": "22ede5db",
   "text": "Annie: About ten minutes.",
-  "asr": "Anya, about 10 minutes.",
-  "wer": 0.25,
-  "dur": 1.71,
-  "bytes": 8016
+  "asr": "Annie, about 10 minutes.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 7728
  },
  {
   "kind": "s",
@@ -768,10 +795,10 @@
   "kind": "s",
   "key": "a25eef4f",
   "text": "Annie: Listen to music.",
-  "asr": "Anya, listen to music.",
-  "wer": 0.25,
-  "dur": 1.74,
-  "bytes": 8184
+  "asr": "Annie, listen to music.",
+  "wer": 0.0,
+  "dur": 1.62,
+  "bytes": 7728
  },
  {
   "kind": "s",
@@ -813,10 +840,10 @@
   "kind": "s",
   "key": "31d929ed",
   "text": "Annie: Hmm, just OK. But no one plays with me when they are on it.",
-  "asr": "Anya whom just okay, but no one plays with me when they are on it",
-  "wer": 0.2,
-  "dur": 4.08,
-  "bytes": 19368
+  "asr": "Annie, hmm, just okay. But no one plays with me when they are on it.",
+  "wer": 0.067,
+  "dur": 4.13,
+  "bytes": 19200
  },
  {
   "kind": "s",
@@ -939,10 +966,10 @@
   "kind": "s",
   "key": "2c00cf15",
   "text": "Ms Li often uses it to show us the locations of different countries, so we know where each country is on the map.",
-  "asr": "MS Lee often uses it to show us the locations of different countries, so we know where each country is on the map.",
-  "wer": 0.043,
-  "dur": 6.75,
-  "bytes": 32304
+  "asr": "Ms. Lee often uses it to show us the locations of different countries, so we know where each country is on the map.",
+  "wer": 0.087,
+  "dur": 6.55,
+  "bytes": 31344
  },
  {
   "kind": "s",

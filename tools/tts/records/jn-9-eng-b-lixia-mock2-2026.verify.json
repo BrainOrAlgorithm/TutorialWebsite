@@ -46,6 +46,15 @@
  },
  {
   "kind": "w",
+  "key": "why-not-do-sth",
+  "text": "why not do something.",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
   "key": "diy-do-it-yourself",
   "text": "DIY do it yourself.",
   "asr": "Next word, DIY do-it-yourself.",
@@ -61,6 +70,15 @@
   "wer": 0.0,
   "dur": 1.6,
   "bytes": 8880
+ },
+ {
+  "kind": "w",
+  "key": "for",
+  "text": "for.",
+  "asr": "Next word. For time.",
+  "wer": 1.0,
+  "dur": 0.78,
+  "bytes": 3744
  },
  {
   "kind": "w",
@@ -586,6 +604,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "wildly",
   "text": "wildly.",
   "asr": "Next word, wildly.",
@@ -610,6 +637,15 @@
   "wer": 0.0,
   "dur": 1.22,
   "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
  },
  {
   "kind": "w",
@@ -875,11 +911,11 @@
  {
   "kind": "w",
   "key": "did-verb",
-  "text": "did + verb.",
-  "asr": "Next word. Did plus verb.",
-  "wer": 0.5,
+  "text": "did, verb.",
+  "asr": "Next word, did verb.",
+  "wer": 0.0,
   "dur": 0.89,
-  "bytes": 4488
+  "bytes": 3864
  },
  {
   "kind": "w",
@@ -1360,6 +1396,15 @@
  },
  {
   "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word. Much comparative.",
+  "wer": 1.0,
+  "dur": 1.31,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
   "key": "connected",
   "text": "connected.",
   "asr": "Next word. Connected.",
@@ -1766,11 +1811,11 @@
  {
   "kind": "s",
   "key": "4bbcdf3d",
-  "text": "If you want more DIY ideas, visit www.diyeasy.com.",
+  "text": "If you want more DIY ideas, visit www dot diyeasy dot com.",
   "asr": "If you want more DIY ideas, visit www.deasy.com.",
-  "wer": 0.1,
-  "dur": 5.04,
-  "bytes": 22176
+  "wer": 0.25,
+  "dur": 5.45,
+  "bytes": 24336
  },
  {
   "kind": "s",
@@ -1839,10 +1884,10 @@
   "kind": "s",
   "key": "976e4e80",
   "text": "With the help of his wife, Lila, Carlos began learning to read at the age of 36.",
-  "asr": "With the help of his wife, Leela, Carlos began learning to read at the age of 36.",
+  "asr": "With the help of his wife, Leila, Carlos began learning to read at the age of 36.",
   "wer": 0.056,
-  "dur": 5.35,
-  "bytes": 24744
+  "dur": 5.38,
+  "bytes": 24624
  },
  {
   "kind": "s",
@@ -2532,10 +2577,10 @@
   "kind": "s",
   "key": "2d6a16ca",
   "text": "My 3-year-old daughter Heidi ran around the backyard, playful as usual.",
-  "asr": "My three-year-old daughter, Hadie, ran around the backyard, playful as usual.",
-  "wer": 0.077,
-  "dur": 4.46,
-  "bytes": 20712
+  "asr": "My three-year-old daughter, Heidi, ran around the backyard, playful as usual.",
+  "wer": 0.0,
+  "dur": 4.43,
+  "bytes": 20184
  },
  {
   "kind": "s",
@@ -2559,10 +2604,10 @@
   "kind": "s",
   "key": "4eca968a",
   "text": "Heidi screamed with a deep cut on her leg, blood pouring out.",
-  "asr": "Haiti screamed with a deep cut on her leg, blood pouring out.",
-  "wer": 0.083,
-  "dur": 3.5,
-  "bytes": 16392
+  "asr": "Heidi screamed with a deep cut on her leg, blood pouring out.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 16368
  },
  {
   "kind": "s",
@@ -2613,10 +2658,10 @@
   "kind": "s",
   "key": "223d64c3",
   "text": "He made Heidi so relaxed that she hardly noticed when he stitched the wound.",
-  "asr": "He made Haiti so relaxed that she hardly noticed when he stitched the wound.",
-  "wer": 0.071,
-  "dur": 4.08,
-  "bytes": 20208
+  "asr": "He made Heidi so relaxed that she hardly noticed when he stitched the wound.",
+  "wer": 0.0,
+  "dur": 4.16,
+  "bytes": 20136
  },
  {
   "kind": "s",
@@ -2640,10 +2685,10 @@
   "kind": "s",
   "key": "4302a986",
   "text": "Heidi laughed and played with her new chicken toy for days until it finally lost its air.",
-  "asr": "Hadie laughed and played with her new chicken toy for days, until it finally lost its air.",
-  "wer": 0.059,
-  "dur": 5.26,
-  "bytes": 24960
+  "asr": "Heidi laughed and played with her new chicken toy for days until it finally lost its air.",
+  "wer": 0.0,
+  "dur": 5.23,
+  "bytes": 24744
  },
  {
   "kind": "s",
@@ -2667,10 +2712,10 @@
   "kind": "s",
   "key": "8422fcc9",
   "text": "Heidi looked surprised.",
-  "asr": "Haiti looks surprised.",
-  "wer": 0.667,
+  "asr": "Heidi looks surprised.",
+  "wer": 0.333,
   "dur": 1.42,
-  "bytes": 7104
+  "bytes": 7128
  },
  {
   "kind": "s",
@@ -2757,10 +2802,10 @@
   "kind": "s",
   "key": "cfd082bb",
   "text": "Heidi taught me to always look on the bright side.",
-  "asr": "Haiti taught me to always look on the bright side.",
-  "wer": 0.1,
-  "dur": 2.48,
-  "bytes": 12384
+  "asr": "Heidi taught me to always look on the bright side.",
+  "wer": 0.0,
+  "dur": 2.47,
+  "bytes": 12864
  },
  {
   "kind": "s",

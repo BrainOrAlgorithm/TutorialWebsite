@@ -316,6 +316,15 @@
  },
  {
   "kind": "w",
+  "key": "connect-with",
+  "text": "connect with.",
+  "asr": "Next word, connect something with something.",
+  "wer": 1.0,
+  "dur": 1.44,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
   "key": "throat-singing",
   "text": "throat singing.",
   "asr": "Next word, throat singing.",
@@ -358,6 +367,15 @@
   "wer": 0.0,
   "dur": 0.69,
   "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -523,6 +541,15 @@
  },
  {
   "kind": "w",
+  "key": "lead-to",
+  "text": "lead to.",
+  "asr": "Next word, lead something to something.",
+  "wer": 1.0,
+  "dur": 1.38,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
   "key": "appearance",
   "text": "appearance.",
   "asr": "Next word, appearance.",
@@ -649,6 +676,15 @@
  },
  {
   "kind": "w",
+  "key": "what-about",
+  "text": "What about?",
+  "asr": "Next word. What about?",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
   "key": "home-made",
   "text": "home-made.",
   "asr": "Next word, homemade.",
@@ -673,6 +709,15 @@
   "wer": 0.0,
   "dur": 0.8,
   "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn something from something.",
+  "asr": "Next word, learn something from something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7512
  },
  {
   "kind": "w",
@@ -802,6 +847,15 @@
  },
  {
   "kind": "w",
+  "key": "share-with",
+  "text": "share something with something.",
+  "asr": "Next word, share with.",
+  "wer": 0.5,
+  "dur": 0.73,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
   "key": "do-well-at",
   "text": "do well at.",
   "asr": "Next word, do well at.",
@@ -880,6 +934,15 @@
   "wer": 0.0,
   "dur": 0.68,
   "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn into.",
+  "asr": "Next word, turn something into something.",
+  "wer": 1.0,
+  "dur": 1.4,
+  "bytes": 7632
  },
  {
   "kind": "w",
@@ -1283,8 +1346,8 @@
   "text": "Wang's parents were once worried about the cost of tennis lessons.",
   "asr": "Wang's parents were once worried about the cost of tennis lessons.",
   "wer": 0.0,
-  "dur": 3.72,
-  "bytes": 18240
+  "dur": 3.69,
+  "bytes": 18072
  },
  {
   "kind": "s",
@@ -1317,19 +1380,19 @@
   "kind": "s",
   "key": "7dc88e35",
   "text": "You may not know the name khoomei, but you may have heard its unusual sound in a film or TV program.",
-  "asr": "You may not know the name Kume, but you may have heard its unusual sound in a film or TV program.",
+  "asr": "You may not know the name Humay, but you may have heard its unusual sound in a film or TV program.",
   "wer": 0.048,
-  "dur": 6.14,
-  "bytes": 28992
+  "dur": 6.06,
+  "bytes": 28848
  },
  {
   "kind": "s",
   "key": "181f533e",
   "text": "Also known as throat singing, khoomei is a traditional singing technique in which one singer can produce two or more sounds at the same time.",
-  "asr": "Also known as throat singing, kume is a traditional singing technique in which one singer can produce two or more sounds at the same time.",
+  "asr": "also known as throat singing. Hume is a traditional singing technique in which one singer can produce two or more sounds at the same time.",
   "wer": 0.04,
-  "dur": 7.99,
-  "bytes": 37368
+  "dur": 8.07,
+  "bytes": 37152
  },
  {
   "kind": "s",
@@ -1344,10 +1407,10 @@
   "kind": "s",
   "key": "742f64a5",
   "text": "Khoomei has a long history in Central Asia and is practiced in parts of China, Mongolia, and Russia.",
-  "asr": "Khume has a long history in Central Asia,",
-  "wer": 0.611,
-  "dur": 6.5,
-  "bytes": 30024
+  "asr": "Humei has a long history in Central Asia, and is practiced in parts of China, Mongolia, and Russia.",
+  "wer": 0.056,
+  "dur": 6.46,
+  "bytes": 29352
  },
  {
   "kind": "s",
@@ -1371,10 +1434,10 @@
   "kind": "s",
   "key": "fb2d59d6",
   "text": "In this way, khoomei is more than a form of music.",
-  "asr": "In this way, kume is more than a form of music.",
+  "asr": "In this way, humei is more than a form of music.",
   "wer": 0.091,
-  "dur": 2.8,
-  "bytes": 13392
+  "dur": 2.88,
+  "bytes": 14136
  },
  {
   "kind": "s",
@@ -1407,10 +1470,10 @@
   "kind": "s",
   "key": "af9fda97",
   "text": "For a long time, khoomei was mainly performed by experienced older singers.",
-  "asr": "For a long time, Kume was mainly performed by experienced older singers.",
+  "asr": "For a long time, Hume was mainly performed by experienced older singers.",
   "wer": 0.083,
   "dur": 4.64,
-  "bytes": 22536
+  "bytes": 22944
  },
  {
   "kind": "s",
@@ -1425,10 +1488,10 @@
   "kind": "s",
   "key": "8b7f962e",
   "text": "Khoomei has also reached wider audiences through films and television programs.",
-  "asr": "Kume has also reached wider audiences through films and television programs.",
+  "asr": "Humay has also reached wider audiences through films and television programs.",
   "wer": 0.091,
   "dur": 4.91,
-  "bytes": 23928
+  "bytes": 23856
  },
  {
   "kind": "s",
@@ -1443,10 +1506,10 @@
   "kind": "s",
   "key": "1385f513",
   "text": "Some young musicians are also combining khoomei with modern styles such as jazz and electronic music.",
-  "asr": "Some young musicians are also combining kume with modern styles, such as jazz and electronic music.",
+  "asr": "Some young musicians are also combining hume with modern styles, such as jazz and electronic music.",
   "wer": 0.062,
-  "dur": 6.55,
-  "bytes": 31512
+  "dur": 6.47,
+  "bytes": 30792
  },
  {
   "kind": "s",

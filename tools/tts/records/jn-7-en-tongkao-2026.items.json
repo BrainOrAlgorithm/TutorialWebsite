@@ -1,9 +1,9 @@
 {
  "id": "jn-7-en-tongkao-2026",
  "unknown": [
-  "Ms=ˌɛmˈɛs",
+  "Kevin=kˈɛvɪn",
   "Sophia=sOfˈiə",
-  "wang@happymail=wˈæŋɡ æt hˈæpɪmˌAl"
+  "happymail=hˈæpɪmˌAl"
  ],
  "items": [
   {
@@ -3503,9 +3503,9 @@
    "sec": "sec-reading-a",
    "en": "Email Mr Wang at wang@happymail or call him at 0416-3139955 for more information.",
    "key": "bd654445",
-   "text": "Email Mr Wang at wang@happymail or call him at 0416-3139955 for more information.",
+   "text": "Email Mr Wang at wang at happymail or call him at zero four one six, three one three nine nine five five for more information.",
    "file": "audio/s/jn-7-en-tongkao-2026/bd654445.mp3",
-   "ps": "ˈimˌAl mˈɪstəɹ wˈɑŋ æt wˈæŋɡ æt hˈæpɪmˌAl ɔɹ kˈɔl hˌɪm æt fˌɔɹ sɪkstˌinθɹˈi wˈʌn θɹˈi nˈIn nˈIn fˈIv fˈIv fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+   "ps": "ˈimˌAl mˈɪstəɹ wˈɑŋ æt wˈɑŋ æt hˈæpɪmˌAl ɔɹ kˈɔl hˌɪm æt zˈɪɹO fˈɔɹ wˈʌn sˈɪks , θɹˈi wˈʌn θɹˈi nˈIn nˈIn fˈIv fˈIv fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
   },
   {
    "kind": "s",
@@ -3613,7 +3613,7 @@
    "key": "98bfcf48",
    "text": "Kevin.I like to have friends who are smarter than me.",
    "file": "audio/s/jn-7-en-tongkao-2026/98bfcf48.mp3",
-   "ps": "kˌʌjˌuˈin . ˌI lˈIk tə hæv fɹˈɛndz hˌu ɑɹ smˈɑɹTəɹ ðən mˌi ."
+   "ps": "kˈɛvɪn . ˌI lˈIk tə hæv fɹˈɛndz hˌu ɑɹ smˈɑɹTəɹ ðən mˌi ."
   },
   {
    "kind": "s",
@@ -4306,7 +4306,7 @@
    "key": "0b1d133c",
    "text": "Tom: Hello, Ms Jones. I want to join the volunteer group.",
    "file": "audio/s/jn-7-en-tongkao-2026/0b1d133c.mp3",
-   "ps": "tˈɑm : həlˈO , ˌɛmˈɛs ʤˈOnz . ˌI wˈɑnt tə ʤˈYn ðə vˌɑləntˈɪɹ ɡɹˈup ."
+   "ps": "tˈɑm : həlˈO , mˈɪz ʤˈOnz . ˌI wˈɑnt tə ʤˈYn ðə vˌɑləntˈɪɹ ɡɹˈup ."
   },
   {
    "kind": "s",
@@ -4315,7 +4315,7 @@
    "key": "c19be53a",
    "text": "Ms Jones: Good! May I ask you some questions?",
    "file": "audio/s/jn-7-en-tongkao-2026/c19be53a.mp3",
-   "ps": "ˌɛmˈɛs ʤˈOnz : ɡˈʊd ! mˈA ˌI ˈæsk ju sˌʌm kwˈɛsʧᵊnz ?"
+   "ps": "mˈɪz ʤˈOnz : ɡˈʊd ! mˈA ˌI ˈæsk ju sˌʌm kwˈɛsʧᵊnz ?"
   },
   {
    "kind": "s",
@@ -4333,7 +4333,7 @@
    "key": "da9eba8f",
    "text": "Ms Jones: What languages can you speak?",
    "file": "audio/s/jn-7-en-tongkao-2026/da9eba8f.mp3",
-   "ps": "ˌɛmˈɛs ʤˈOnz : wˌʌt lˈæŋɡwɪʤᵻz kæn ju spˈik ?"
+   "ps": "mˈɪz ʤˈOnz : wˌʌt lˈæŋɡwɪʤᵻz kæn ju spˈik ?"
   },
   {
    "kind": "s",
@@ -4351,7 +4351,7 @@
    "key": "e30f1b97",
    "text": "Ms Jones: OK. Do you have any hobbies?",
    "file": "audio/s/jn-7-en-tongkao-2026/e30f1b97.mp3",
-   "ps": "ˌɛmˈɛs ʤˈOnz : ˌOkˈA . dˈu ju hæv ˈɛni hˈɑbiz ?"
+   "ps": "mˈɪz ʤˈOnz : ˌOkˈA . dˈu ju hæv ˈɛni hˈɑbiz ?"
   },
   {
    "kind": "s",
@@ -4369,7 +4369,7 @@
    "key": "223e6612",
    "text": "Ms Jones: What other things can you do?",
    "file": "audio/s/jn-7-en-tongkao-2026/223e6612.mp3",
-   "ps": "ˌɛmˈɛs ʤˈOnz : wˌʌt ˈʌðəɹ θˈɪŋz kæn ju dˈu ?"
+   "ps": "mˈɪz ʤˈOnz : wˌʌt ˈʌðəɹ θˈɪŋz kæn ju dˈu ?"
   },
   {
    "kind": "s",
@@ -4387,7 +4387,7 @@
    "key": "4cc8bb7c",
    "text": "Ms Jones: Can you cook?",
    "file": "audio/s/jn-7-en-tongkao-2026/4cc8bb7c.mp3",
-   "ps": "ˌɛmˈɛs ʤˈOnz : kˌæn ju kˈʊk ?"
+   "ps": "mˈɪz ʤˈOnz : kˌæn ju kˈʊk ?"
   },
   {
    "kind": "s",
@@ -4405,7 +4405,7 @@
    "key": "cba27019",
    "text": "Ms Jones: Another question... Why do you want to be a volunteer?",
    "file": "audio/s/jn-7-en-tongkao-2026/cba27019.mp3",
-   "ps": "ˌɛmˈɛs ʤˈOnz : ənˈʌðəɹ kwˈɛsʧᵊn . . . wˌI dˈu ju wˈɑnt tə bi ɐ vˌɑləntˈɪɹ ?"
+   "ps": "mˈɪz ʤˈOnz : ənˈʌðəɹ kwˈɛsʧᵊn . . . wˌI dˈu ju wˈɑnt tə bi ɐ vˌɑləntˈɪɹ ?"
   },
   {
    "kind": "s",
@@ -4423,7 +4423,7 @@
    "key": "bec94a38",
    "text": "Ms Jones: That's great. Everyone in the group will like you. You can be the group member.",
    "file": "audio/s/jn-7-en-tongkao-2026/bec94a38.mp3",
-   "ps": "ˌɛmˈɛs ʤˈOnz : ðˈæts ɡɹˈAt . ˈɛvɹiwən ɪn ðə ɡɹˈup wɪl lˈIk ju . jˌu kæn bi ðə ɡɹˈup mˈɛmbəɹ ."
+   "ps": "mˈɪz ʤˈOnz : ðˈæts ɡɹˈAt . ˈɛvɹiwən ɪn ðə ɡɹˈup wɪl lˈIk ju . jˌu kæn bi ðə ɡɹˈup mˈɛmbəɹ ."
   },
   {
    "kind": "s",

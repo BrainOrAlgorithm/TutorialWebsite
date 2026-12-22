@@ -172,6 +172,15 @@
  },
  {
   "kind": "w",
+  "key": "so",
+  "text": "so.",
+  "asr": "Next word. So auxiliary verb subject.",
+  "wer": 3.0,
+  "dur": 1.91,
+  "bytes": 9240
+ },
+ {
+  "kind": "w",
   "key": "booking",
   "text": "booking.",
   "asr": "Next word, booking.",
@@ -676,6 +685,15 @@
  },
  {
   "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word. Much comparative.",
+  "wer": 1.0,
+  "dur": 1.31,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
   "key": "unneeded",
   "text": "unneeded.",
   "asr": "Next word. Unneeded.",
@@ -736,6 +754,15 @@
   "wer": 0.0,
   "dur": 0.82,
   "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -811,6 +838,15 @@
  },
  {
   "kind": "w",
+  "key": "prepare-for",
+  "text": "prepare for.",
+  "asr": "Next word. Prepare something for something.",
+  "wer": 1.0,
+  "dur": 1.42,
+  "bytes": 8088
+ },
+ {
+  "kind": "w",
   "key": "quickly",
   "text": "quickly.",
   "asr": "Next word. Quickly.",
@@ -826,6 +862,15 @@
   "wer": 0.0,
   "dur": 0.94,
   "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "so-that",
+  "text": "so something that.",
+  "asr": "Next word. So that...",
+  "wer": 0.333,
+  "dur": 0.75,
+  "bytes": 3912
  },
  {
   "kind": "w",
@@ -889,6 +934,15 @@
   "wer": 0.0,
   "dur": 1.42,
   "bytes": 7680
+ },
+ {
+  "kind": "w",
+  "key": "turn-into",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7632
  },
  {
   "kind": "w",
@@ -1706,8 +1760,8 @@
   "text": "OpenClaw was independently developed by an Austrian developer named Peter Steinberger.",
   "asr": "OpenClaw was independently developed by an Austrian developer named Peter Steinberger.",
   "wer": 0.0,
-  "dur": 5.42,
-  "bytes": 25272
+  "dur": 5.45,
+  "bytes": 25320
  },
  {
   "kind": "s",

@@ -64,6 +64,15 @@
  },
  {
   "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4488
+ },
+ {
+  "kind": "w",
   "key": "homesick",
   "text": "homesick.",
   "asr": "Next word, homesick.",
@@ -124,6 +133,15 @@
   "wer": 0.0,
   "dur": 1.01,
   "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word. Much comparative.",
+  "wer": 1.0,
+  "dur": 1.31,
+  "bytes": 6216
  },
  {
   "kind": "w",
@@ -298,6 +316,15 @@
  },
  {
   "kind": "w",
+  "key": "welcome-to",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "help",
   "text": "help.",
   "asr": "Next word. Help.",
@@ -398,38 +425,38 @@
  {
   "kind": "s",
   "key": "c7c3a48f",
-  "text": "Teddy Butler, Age: 13 . Class: 2304 . Phone number: 6358927 . From: the UK.",
-  "asr": "Teddy Butler, age 13, class 2304, phone number 6,358,927, from the U.K.",
-  "wer": 0.75,
-  "dur": 10.58,
-  "bytes": 47136
+  "text": "Teddy Butler, Age: 13 . Class: 2304 . Phone number: six three five eight nine two seven . From: the UK.",
+  "asr": "Teddy Butler, age 13, class 2304, phone number 6358927, from the U.K.",
+  "wer": 0.409,
+  "dur": 8.28,
+  "bytes": 37944
  },
  {
   "kind": "s",
   "key": "9848406b",
-  "text": "Leo Burns, Age: 12 . Class: 2311 . Phone number: 6745352 . From: Canada.",
+  "text": "Leo Burns, Age: 12 . Class: 2311 . Phone number: six seven four five three five two . From: Canada.",
   "asr": "Leo Burns Age, 12, Class 2311, phone number 6745352, from Canada.",
-  "wer": 0.0,
-  "dur": 10.47,
-  "bytes": 47328
+  "wer": 0.333,
+  "dur": 7.94,
+  "bytes": 37032
  },
  {
   "kind": "s",
   "key": "2d93e097",
-  "text": "Bernadette Cooper, Age: 13 . Class: 2306 . Phone number: 6346564 . From: the US.",
-  "asr": "Bernadette Cooper, age 13, class 2306, phone number 6,346,564, from the U.S.",
-  "wer": 0.75,
-  "dur": 11.08,
-  "bytes": 49104
+  "text": "Bernadette Cooper, Age: 13 . Class: 2306 . Phone number: six three four six five six four . From: the US.",
+  "asr": "Bernadette Cooper, age 13, Class 2306, phone number 6346564, from the U.S.",
+  "wer": 0.409,
+  "dur": 8.72,
+  "bytes": 39312
  },
  {
   "kind": "s",
   "key": "dbebe7d8",
-  "text": "Gregg Burns, Age: 14 . Class: 2305 . Phone number: 6745382 . From: China.",
-  "asr": "Greg Burns, age, 14, Class 2305, phone number 6745382, from China.",
-  "wer": 0.067,
-  "dur": 10.2,
-  "bytes": 47040
+  "text": "Gregg Burns, Age: 14 . Class: 2305 . Phone number: six seven four five three eight two . From: China.",
+  "asr": "Greg Burns Age, 14, Class 2305, phone number 6745382, from China.",
+  "wer": 0.381,
+  "dur": 7.75,
+  "bytes": 36216
  },
  {
   "kind": "s",
@@ -579,10 +606,10 @@
   "kind": "s",
   "key": "0143a3aa",
   "text": "Hello, my name is Linda.",
-  "asr": "Hello, my name is LeanDah.",
-  "wer": 0.2,
-  "dur": 1.62,
-  "bytes": 8136
+  "asr": "Hello, my name is Linda.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 7656
  },
  {
   "kind": "s",
@@ -732,10 +759,10 @@
   "kind": "s",
   "key": "6114336e",
   "text": "My room is next to Yang Yang's.",
-  "asr": "My room is next to Yang Yang's.",
-  "wer": 0.0,
+  "asr": "My room is next to Yong Yong's.",
+  "wer": 0.286,
   "dur": 1.87,
-  "bytes": 9528
+  "bytes": 9480
  },
  {
   "kind": "s",
@@ -1490,8 +1517,8 @@
   "text": "Ms Wu is a worker in the library.",
   "asr": "Ms. Wu is a worker in the library.",
   "wer": 0.125,
-  "dur": 2.41,
-  "bytes": 11496
+  "dur": 2.37,
+  "bytes": 10872
  },
  {
   "kind": "s",
@@ -1659,19 +1686,19 @@
   "kind": "s",
   "key": "1047ab92",
   "text": "It's Ms Wu's.",
-  "asr": "It's MSWOOS.",
+  "asr": "It's Ms. Woos.",
   "wer": 0.667,
-  "dur": 1.24,
-  "bytes": 6480
+  "dur": 1.1,
+  "bytes": 5664
  },
  {
   "kind": "s",
   "key": "19849b6c",
   "text": "You can call Ms Wu.",
-  "asr": "You can call MSWU.",
-  "wer": 0.4,
-  "dur": 1.45,
-  "bytes": 7704
+  "asr": "You can call Ms. Wu.",
+  "wer": 0.2,
+  "dur": 1.32,
+  "bytes": 6432
  },
  {
   "kind": "s",

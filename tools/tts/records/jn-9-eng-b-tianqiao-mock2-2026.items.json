@@ -1,11 +1,8 @@
 {
  "id": "jn-9-eng-b-tianqiao-mock2-2026",
  "unknown": [
-  "4×100-metre=fˈɔɹ tˈImz wˈʌnhˈʌndɹɪdmˈiTəɹ",
-  "Ms=ˌɛmˈɛs",
-  "Sally@sina.com=sˈæli æt sˈinə.kˈɑm",
   "TikTok=tˈɪk tˈɑk",
-  "adj=əʤ"
+  "sina=sˈinə"
  ],
  "items": [
   {
@@ -2515,8 +2512,8 @@
    "w": "adj. + enough to do sth",
    "pos": "phr.",
    "key": "adj-enough-to-do-sth",
-   "text": "adj. + enough to do something.",
-   "ps": "əʤ .  ɪnˈʌf tə dˈu sˈʌmθˌɪŋ .",
+   "text": "adjective, enough to do something.",
+   "ps": "ˈæʤəktɪv , ɪnˈʌf tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/adj-enough-to-do-sth.mp3"
   },
   {
@@ -5287,9 +5284,9 @@
    "sec": "sec-1-g0",
    "en": "★ Track: 200m, 400m, 800m, the 4×100-metre relay (接力), the teacher-student relay race.",
    "key": "eb50435a",
-   "text": "Track: 200 meters, 400 meters, 800 meters, the 4×100-metre relay, the teacher-student relay race.",
+   "text": "Track: 200 meters, 400 meters, 800 meters, the 4 by 100-metre relay, the teacher-student relay race.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/eb50435a.mp3",
-   "ps": "tɹˈæk : tˈu hˈʌndɹəd mˈiTəɹz , fˈɔɹ hˈʌndɹəd mˈiTəɹz , ˈAt hˈʌndɹəd mˈiTəɹz , ðə fˈɔɹ tˈImz wˈʌnhˈʌndɹɪdmˈiTəɹ ɹˈilˌA , ðə tˌiʧəɹstˈudᵊnt ɹˈilˌA ɹˈAs ."
+   "ps": "tɹˈæk : tˈu hˈʌndɹəd mˈiTəɹz , fˈɔɹ hˈʌndɹəd mˈiTəɹz , ˈAt hˈʌndɹəd mˈiTəɹz , ðə fˈɔɹ bI wˈʌn hˈʌndɹəd mˈiTəɹ ɹˈilˌA , ðə tˌiʧəɹstˈudᵊnt ɹˈilˌA ɹˈAs ."
   },
   {
    "kind": "s",
@@ -5368,9 +5365,9 @@
    "sec": "sec-1-g0",
    "en": "To sign up, please email Ms Li at Sally@sina.com.",
    "key": "7f025edb",
-   "text": "To sign up, please email Ms Li at Sally@sina.com.",
+   "text": "To sign up, please email Ms Li at Sally at sina dot com.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/7f025edb.mp3",
-   "ps": "tə sˈIn ˌʌp , plˈiz ˈimˌAl ˌɛmˈɛs lˈi æt sˈæli æt sˈinə.kˈɑm ."
+   "ps": "tə sˈIn ˌʌp , plˈiz ˈimˌAl mˈɪz lˈi æt sˈæli æt sˈinə dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -5647,9 +5644,9 @@
    "sec": "sec-1-g2",
    "en": "Typical characters are ▲, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
    "key": "b91e7fa2",
-   "text": "Typical characters are ▲, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
+   "text": "Typical characters are , who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2026/b91e7fa2.mp3",
-   "ps": "tˈɪpəkᵊl kˈɛɹəktəɹz ɑɹ  , hˌu wʌz pˈWəɹfᵊl bˌʌt kɹˈuᵊl ɪn ðə tˈIm ʌv ðə θɹˈi kˈɪŋdəmz , ænd ʧˈin hwˈA , hˌu pˌʊt ðə nˈæʃənᵊl hˈɪɹO juˈA fˈA tə dˈɛθ ."
+   "ps": "tˈɪpəkᵊl kˈɛɹəktəɹz ɑɹ , hˌu wʌz pˈWəɹfᵊl bˌʌt kɹˈuᵊl ɪn ðə tˈIm ʌv ðə θɹˈi kˈɪŋdəmz , ænd ʧˈin hwˈA , hˌu pˌʊt ðə nˈæʃənᵊl hˈɪɹO juˈA fˈA tə dˈɛθ ."
   },
   {
    "kind": "s",

@@ -585,8 +585,8 @@
    "w": "it takes sb + 时间",
    "pos": "phr.",
    "key": "it-takes-sb",
-   "text": "it takes somebody +.",
-   "ps": "ɪt tˈAks sˈʌmbədi plˈʌs .",
+   "text": "it takes somebody, time.",
+   "ps": "ɪt tˈAks sˈʌmbədi , tˈIm .",
    "file": "audio/w/it-takes-sb.mp3"
   },
   {
@@ -657,8 +657,8 @@
    "w": "spend + 时间 + doing sth",
    "pos": "phr.",
    "key": "spend-doing-sth",
-   "text": "spend + + doing something.",
-   "ps": "spˈɛnd  plˈʌs dˈuɪŋ sˈʌmθˌɪŋ .",
+   "text": "spend, time, doing something.",
+   "ps": "spˈɛnd , tˈIm , dˈuɪŋ sˈʌmθˌɪŋ .",
    "file": "audio/w/spend-doing-sth.mp3"
   },
   {
@@ -801,8 +801,8 @@
    "w": "It takes sb. +",
    "pos": "",
    "key": "it-takes-sb",
-   "text": "It takes somebody +.",
-   "ps": "ˌɪt tˈAks sˈʌmbədi plˈʌs .",
+   "text": "It takes somebody.",
+   "ps": "ˌɪt tˈAks sˈʌmbədi .",
    "file": "audio/w/it-takes-sb.mp3"
   },
   {
@@ -2871,9 +2871,9 @@
    "sec": "sec-reading",
    "en": "Then here comes the question: ___△___",
    "key": "8e43b5e3",
-   "text": "Then here comes the question: △.",
+   "text": "Then here comes the question:.",
    "file": "audio/s/jn-7-en-homework-2026/8e43b5e3.mp3",
-   "ps": "ðˈɛn hˈɪɹ kˈʌmz ðə kwˈɛsʧᵊn :  ."
+   "ps": "ðˈɛn hˈɪɹ kˈʌmz ðə kwˈɛsʧᵊn : ."
   },
   {
    "kind": "s",

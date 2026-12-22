@@ -1,11 +1,12 @@
 {
  "id": "jn-9-eng-b-shanghe-mock2-2026",
  "unknown": [
+  "Annie=ˈæni",
   "Provine=pɹˈɑvIn",
   "Schacht=ʃˈækt",
   "Superbike=sˈupəɹbˌIk",
-  "Zhang's=ʒˈæŋz",
-  "www.pinkstars.com=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.pˈɪŋkstɑɹz.kˈɑm"
+  "pinkstars=pˈɪŋkstɑɹz",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
  ],
  "items": [
   {
@@ -4677,16 +4678,16 @@
    "key": "0b44e13f",
    "text": "Rachel plays the drums and Annie plays the guitar and piano.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/0b44e13f.mp3",
-   "ps": "ɹˈAʧᵊl plˈAz ðə dɹˈʌmz ænd ˌɑnnjˈɛ plˈAz ðə ɡətˈɑɹ ænd piˈænO ."
+   "ps": "ɹˈAʧᵊl plˈAz ðə dɹˈʌmz ænd ˈæni plˈAz ðə ɡətˈɑɹ ænd piˈænO ."
   },
   {
    "kind": "s",
    "sec": "sec-1-g1",
    "en": "We have our own website, so to learn more about The Pink Stars, visit www.pinkstars.com.",
    "key": "699950c5",
-   "text": "We have our own website, so to learn more about The Pink Stars, visit www.pinkstars.com.",
+   "text": "We have our own website, so to learn more about The Pink Stars, visit www dot pinkstars dot com.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/699950c5.mp3",
-   "ps": "wˌi hæv ˌWəɹ ˈOn wˈɛbsˌIt , sˌO tə lˈɜɹn mˈɔɹ əbˈWt ðə pˈɪŋk stˈɑɹz , vˈɪzət dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu.pˈɪŋkstɑɹz.kˈɑm ."
+   "ps": "wˌi hæv ˌWəɹ ˈOn wˈɛbsˌIt , sˌO tə lˈɜɹn mˈɔɹ əbˈWt ðə pˈɪŋk stˈɑɹz , vˈɪzət dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt pˈɪŋkstɑɹz dˈɑt kˈɑm ."
   },
   {
    "kind": "s",
@@ -5703,7 +5704,7 @@
    "key": "356e87a2",
    "text": "From a repair shop boy to a world champion, Zhang's journey proves that if you have passion and never give up, your dream will come true one day.",
    "file": "audio/s/jn-9-eng-b-shanghe-mock2-2026/356e87a2.mp3",
-   "ps": "fɹˌʌm ɐ ɹəpˈɛɹ ʃˈɑp bˈY tə ɐ wˈɜɹld ʧˈæmpiən , ʒˈæŋz ʤˈɜɹni pɹˈuvz ðæt ɪf ju hæv pˈæʃən ænd nˈɛvəɹ ɡˈɪv ˌʌp , jʊɹ dɹˈim wɪl kˈʌm tɹˈu wˈʌn dˈA ."
+   "ps": "fɹˌʌm ɐ ɹəpˈɛɹ ʃˈɑp bˈY tə ɐ wˈɜɹld ʧˈæmpiən , ʤˈɑŋz ʤˈɜɹni pɹˈuvz ðæt ɪf ju hæv pˈæʃən ænd nˈɛvəɹ ɡˈɪv ˌʌp , jʊɹ dɹˈim wɪl kˈʌm tɹˈu wˈʌn dˈA ."
   },
   {
    "kind": "s",

@@ -1,8 +1,6 @@
 {
  "id": "jn-9-eng-a-shizhong-fin-2026",
  "unknown": [
-  "Csikszentmihalyi=sˈisˈɪkszəntmˌɪhəlˌɪi",
-  "Mihaly=mˈihəli",
   "floorball=flˈɔɹbɔl"
  ],
  "items": [
@@ -2954,8 +2952,8 @@
    "w": "one of the + 最高级 + 复数名词",
    "pos": "phr.",
    "key": "one-of-the",
-   "text": "one of the + +.",
-   "ps": "wˈʌn ʌv ðə plˈʌs plˈʌs .",
+   "text": "one of the, superlative, plural noun.",
+   "ps": "wˈʌn ʌv ðə , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
    "file": "audio/w/one-of-the.mp3"
   },
   {
@@ -5573,9 +5571,9 @@
    "sec": "sec-1-g0",
    "en": "Time: 2:00 p.m. — 4:30 p.m., Sunday, February 1st",
    "key": "7109403d",
-   "text": "Time: two p.m. to four thirty p.m., Sunday, February 1st.",
+   "text": "Time: two p.m. to four thirty p.m. Sunday, February 1st.",
    "file": "audio/s/jn-9-eng-a-shizhong-fin-2026/7109403d.mp3",
-   "ps": "tˈIm : tˈu pˌiˈɛm tə fˈɔɹ θˈɜɹTi pˌiˈɛm , sˈʌndˌA , fˈɛbjəwˌɛɹi fˈɜɹst ."
+   "ps": "tˈIm : tˈu pˌiˈɛm tə fˈɔɹ θˈɜɹTi pˌiˈɛm sˈʌndˌA , fˈɛbjəwˌɛɹi fˈɜɹst ."
   },
   {
    "kind": "s",
@@ -5600,27 +5598,27 @@
    "sec": "sec-1-g0",
    "en": "♡ All materials (wax (蜡), honey, vegetable oil) and tools will be provided.",
    "key": "f38d0e09",
-   "text": "♡ All materials (wax, honey, vegetable oil) and tools will be provided.",
+   "text": "All materials (wax, honey, vegetable oil) and tools will be provided.",
    "file": "audio/s/jn-9-eng-a-shizhong-fin-2026/f38d0e09.mp3",
-   "ps": " ˈɔl mətˈɪɹiəlz ( wˈæks , hˈʌni , vˈɛʤtəbəl ˈYl ) ænd tˈulz wɪl bi pɹəvˈIdᵻd ."
+   "ps": "ˈɔl mətˈɪɹiəlz ( wˈæks , hˈʌni , vˈɛʤtəbəl ˈYl ) ænd tˈulz wɪl bi pɹəvˈIdᵻd ."
   },
   {
    "kind": "s",
    "sec": "sec-1-g0",
    "en": "♡ There are only 30 spots (位置) available.",
    "key": "de2d24e5",
-   "text": "♡ There are only 30 spots available.",
+   "text": "There are only 30 spots available.",
    "file": "audio/s/jn-9-eng-a-shizhong-fin-2026/de2d24e5.mp3",
-   "ps": " ðˌɛɹ ɑɹ ˈOnli θˈɜɹTi spˈɑts əvˈAləbᵊl ."
+   "ps": "ðˌɛɹ ɑɹ ˈOnli θˈɜɹTi spˈɑts əvˈAləbᵊl ."
   },
   {
    "kind": "s",
    "sec": "sec-1-g0",
    "en": "♡ To book your spot, please call Anna at 678-912 by 6:00 p.m. on Saturday.",
    "key": "27d5e43b",
-   "text": "♡ To book your spot, please call Anna at 678-912 by six p.m. on Saturday.",
+   "text": "To book your spot, please call Anna at six seven eight, nine one two by six p.m. on Saturday.",
    "file": "audio/s/jn-9-eng-a-shizhong-fin-2026/27d5e43b.mp3",
-   "ps": " tə bˈʊk jʊɹ spˈɑt , plˈiz kˈɔl ˈɑnə æt sˈɪks hˈʌndɹəd sˈɛvənti ˈAtnˌIn twˌɛlv bI sˈɪks pˌiˈɛm ˌɔn sˈæTəɹdˌA ."
+   "ps": "tə bˈʊk jʊɹ spˈɑt , plˈiz kˈɔl ˈɑnə æt sˈɪks sˈɛvən ˈAt , nˈIn wˈʌn tˈu bI sˈɪks pˌiˈɛm ˌɔn sˈæTəɹdˌA ."
   },
   {
    "kind": "s",
@@ -6943,7 +6941,7 @@
    "key": "588f52e9",
    "text": "An expert named Mihaly Csikszentmihalyi described this feeling as \"flow\".",
    "file": "audio/s/jn-9-eng-a-shizhong-fin-2026/588f52e9.mp3",
-   "ps": "ɐn ˈɛkspˌɜɹt nˈAmd mˈihəli sˈisˈɪkszəntmˌɪhəlˌɪi dəskɹˈIbd ðɪs fˈilɪŋ æz “ flˈO ” ."
+   "ps": "ɐn ˈɛkspˌɜɹt nˈAmd mˈihI ʧˌiksɛntmihˈIi dəskɹˈIbd ðɪs fˈilɪŋ æz “ flˈO ” ."
   },
   {
    "kind": "s",
@@ -6979,7 +6977,7 @@
    "key": "820fdef7",
    "text": "Csikszentmihalyi believed that flow is the key to happiness.",
    "file": "audio/s/jn-9-eng-a-shizhong-fin-2026/820fdef7.mp3",
-   "ps": "sˈisˈɪkszəntmˌɪhəlˌɪi bəlˈivd ðæt flˈO ɪz ðə kˈi tə hˈæpinəs ."
+   "ps": "ʧˌiksɛntmihˈIi bəlˈivd ðæt flˈO ɪz ðə kˈi tə hˈæpinəs ."
   },
   {
    "kind": "s",

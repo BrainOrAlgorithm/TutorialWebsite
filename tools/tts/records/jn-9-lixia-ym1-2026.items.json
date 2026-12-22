@@ -1,13 +1,9 @@
 {
  "id": "jn-9-lixia-ym1-2026",
  "unknown": [
-  "Bai's=bˈIz",
   "Blagoveshchensk=blˌæɡOvʃʧˈɛnsk",
-  "Moon*=mˈun ˈæstəɹɹˌɪsk",
-  "Night*=nˈIt ˈæstəɹɹˌɪsk",
   "Paul=pˈɔl",
   "dishabituation=dɪshˌæbɪʧuˈAʃən",
-  "fu=fˈu",
   "hometown=hˈOmtWn"
  ],
  "items": [
@@ -5659,9 +5655,9 @@
    "sec": "sec-read-a",
    "en": "Children (Ages 3-12): General Price $16 ｜ Resident Price $14",
    "key": "1b7be59c",
-   "text": "Children (Ages 3-12): General Price $16 . Resident Price $14.",
+   "text": "Children (Ages 3 to 12): General Price $16 . Resident Price $14.",
    "file": "audio/s/jn-9-lixia-ym1-2026/1b7be59c.mp3",
-   "ps": "ʧˈɪldɹᵊn ( ˈAʤᵻz θɹˈitwˌɛlv  : ʤˈɛnəɹəl pɹˈIs  sˌɪkstˈin dˈɑləɹz . ɹˈɛzədᵊnt pɹˈIs  fˌɔɹtˈin dˈɑləɹz ."
+   "ps": "ʧˈɪldɹᵊn ( ˈAʤᵻz θɹˈi tə twˈɛlv  : ʤˈɛnəɹəl pɹˈIs  sˌɪkstˈin dˈɑləɹz . ɹˈɛzədᵊnt pɹˈIs  fˌɔɹtˈin dˈɑləɹz ."
   },
   {
    "kind": "s",
@@ -6829,9 +6825,9 @@
    "sec": "sec-grammar-fill",
    "en": "Li Bai (701-762), who lived during the Tang Dynasty, was a great poet in Chinese history.",
    "key": "56f7e7b6",
-   "text": "Li Bai (701-762), who lived during the Tang Dynasty, was a great poet in Chinese history.",
+   "text": "Li Bai (701 to 762), who lived during the Tang Dynasty, was a great poet in Chinese history.",
    "file": "audio/s/jn-9-lixia-ym1-2026/56f7e7b6.mp3",
-   "ps": "lˈi bˈI ( sˈɛvən hˈʌndɹəd wˈʌnsˌɛvən sˌɪksti tˌu ) , hˌu lˈɪvd dˈʊɹɪŋ ðə tˈɑŋ dˈInəsti , wʌz ɐ ɡɹˈAt pˈOət ɪn ʧˌInˈiz hˈɪstəɹi ."
+   "ps": "lˈi bˈI ( sˈɛvən hˈʌndɹəd wˈʌn tə sˈɛvən hˈʌndɹəd sˈɪksti tˈu ) , hˌu lˈɪvd dˈʊɹɪŋ ðə tˈɑŋ dˈInəsti , wʌz ɐ ɡɹˈAt pˈOət ɪn ʧˌInˈiz hˈɪstəɹi ."
   },
   {
    "kind": "s",
@@ -6919,9 +6915,9 @@
    "sec": "sec-grammar-fill",
    "en": "One of his most famous poems is called *Thoughts on a Tranquil Night*.",
    "key": "b0fe3327",
-   "text": "One of his most famous poems is called *Thoughts on a Tranquil Night*.",
+   "text": "One of his most famous poems is called Thoughts on a Tranquil Night .",
    "file": "audio/s/jn-9-lixia-ym1-2026/b0fe3327.mp3",
-   "ps": "wˈʌn ʌv hɪz mˈOst fˈAməs pˈOəmz ɪz kˈɔld  θˈɔts ˌɔn ɐ tɹˈæŋkwəl nˈIt ˈæstəɹɹˌɪsk ."
+   "ps": "wˈʌn ʌv hɪz mˈOst fˈAməs pˈOəmz ɪz kˈɔld θˈɔts ˌɔn ɐ tɹˈæŋkwəl nˈIt ."
   },
   {
    "kind": "s",
@@ -6937,9 +6933,9 @@
    "sec": "sec-grammar-fill",
    "en": "In another well-known poem, *Drinking Alone Under the Moon*, he shows a positive attitude (态度) toward life through lively descriptions.",
    "key": "b9ed7093",
-   "text": "In another well-known poem, *Drinking Alone Under the Moon*, he shows a positive attitude toward life through lively descriptions.",
+   "text": "In another well-known poem, Drinking Alone Under the Moon , he shows a positive attitude toward life through lively descriptions.",
    "file": "audio/s/jn-9-lixia-ym1-2026/b9ed7093.mp3",
-   "ps": "ɪn ənˈʌðəɹ wˌɛlnˈOn pˈOəm ,  dɹˈɪŋkɪŋ əlˈOn ˈʌndəɹ ðə mˈun ˈæstəɹɹˌɪsk , hi ʃˈOz ɐ pˈɑzəTɪv ˈæTətˌud tˈɔɹd lˈIf θɹu lˈIvli dəskɹˈɪpʃənz ."
+   "ps": "ɪn ənˈʌðəɹ wˌɛlnˈOn pˈOəm , dɹˈɪŋkɪŋ əlˈOn ˈʌndəɹ ðə mˈun , hi ʃˈOz ɐ pˈɑzəTɪv ˈæTətˌud tˈɔɹd lˈIf θɹu lˈIvli dəskɹˈɪpʃənz ."
   },
   {
    "kind": "s",

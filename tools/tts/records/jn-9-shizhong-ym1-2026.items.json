@@ -1,12 +1,9 @@
 {
  "id": "jn-9-shizhong-ym1-2026",
  "unknown": [
-  "*Bird=ˈæstəɹɹˌɪsk bˈɜɹd",
-  "Aoyus=ˈAɑjəs",
   "Clara=klˈɑɹɹə",
   "Neil=nˈil",
   "Omdia=ˈɑmdiə",
-  "Weather*=wˈɛðəɹɹ ˈæstəɹɹˌɪsk",
   "reprogrammed=ɹᵻpɹˈOɡɹæmd"
  ],
  "items": [
@@ -5208,9 +5205,9 @@
    "sec": "sec-read-a",
    "en": "Home / Travel / China Tours",
    "key": "f7722448",
-   "text": "Home / Travel / China Tours.",
+   "text": "Home, Travel, China Tours.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/f7722448.mp3",
-   "ps": "hˈOm slˈæʃ tɹˈævᵊl slˈæʃ ʧˈInə tˈʊɹ ."
+   "ps": "hˈOm , tɹˈævᵊl , ʧˈInə tˈʊɹ ."
   },
   {
    "kind": "s",
@@ -6162,9 +6159,9 @@
    "sec": "sec-read-d",
    "en": "It was made by a group named *Bird Weather*.",
    "key": "22c72163",
-   "text": "It was made by a group named *Bird Weather*.",
+   "text": "It was made by a group named Bird Weather .",
    "file": "audio/s/jn-9-shizhong-ym1-2026/22c72163.mp3",
-   "ps": "ˌɪt wʌz mˌAd bI ɐ ɡɹˈup nˈAmd ˈæstəɹɹˌɪsk bˈɜɹd wˈɛðəɹɹ ˈæstəɹɹˌɪsk ."
+   "ps": "ˌɪt wʌz mˌAd bI ɐ ɡɹˈup nˈAmd bˈɜɹd wˈɛðəɹ ."
   },
   {
    "kind": "s",
@@ -6180,9 +6177,9 @@
    "sec": "sec-read-d",
    "en": "*Bird Weather* gets data from PUCs all over the world.",
    "key": "3fb1257c",
-   "text": "*Bird Weather* gets data from PUCs all over the world.",
+   "text": "Bird Weather gets data from PUCs all over the world.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/3fb1257c.mp3",
-   "ps": " bˈɜɹd wˈɛðəɹ  ɡɛts dˈATə fɹʌm pˌijˌusˈiz ˈɔl ˈOvəɹ ðə wˈɜɹld ."
+   "ps": "bˈɜɹd wˈɛðəɹ ɡɛts dˈATə fɹʌm pˌijˌusˈiz ˈɔl ˈOvəɹ ðə wˈɜɹld ."
   },
   {
    "kind": "s",
@@ -7001,7 +6998,7 @@
    "key": "646c3252",
    "text": "Long ago, two kind Aoyus helped a young man in danger cross the sea.",
    "file": "audio/s/jn-9-shizhong-ym1-2026/646c3252.mp3",
-   "ps": "lˈɔŋ əɡˈO , tˈu kˈInd ˈAɑjəs hˈɛlpt ɐ jˈʌŋ mˈæn ɪn dˈAnʤəɹ kɹˈɔs ðə sˈi ."
+   "ps": "lˈɔŋ əɡˈO , tˈu kˈInd ˌWjˈuz hˈɛlpt ɐ jˈʌŋ mˈæn ɪn dˈAnʤəɹ kɹˈɔs ðə sˈi ."
   },
   {
    "kind": "s",

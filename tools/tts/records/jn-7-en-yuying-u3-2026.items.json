@@ -1,10 +1,10 @@
 {
  "id": "jn-7-en-yuying-u3-2026",
  "unknown": [
+  "Katie=kˈATi",
   "Tonbridge=tˈɑnbɹɪʤ",
-  "adj=əʤ",
-  "alan@compail.ca=ˈælən æt kəmpˈAl.kˈɑ",
-  "franksmith@france.fr=fɹˈæŋksmɪθ æt fɹˈæns.ˌɛfˈɑɹ"
+  "compail=kəmpˈAl",
+  "franksmith=fɹˈæŋksmɪθ"
  ],
  "items": [
   {
@@ -885,8 +885,8 @@
    "w": "find it + adj. + to do sth",
    "pos": "phr.",
    "key": "find-it-adj-to-do-sth",
-   "text": "find it + adj. + to do something.",
-   "ps": "fˈInd ɪt plˈʌs əʤ .  tə dˈu sˈʌmθˌɪŋ .",
+   "text": "find it, adjective, to do something.",
+   "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/find-it-adj-to-do-sth.mp3"
   },
   {
@@ -2118,8 +2118,8 @@
    "w": "What a/an + adj. + n.!",
    "pos": "phr.",
    "key": "what-a-an-adj-n",
-   "text": "What a + adj. + n.!",
-   "ps": "wˌʌt ɐ plˈʌs əʤ .  ˈɛn !",
+   "text": "What a, adjective, noun!",
+   "ps": "wˌʌt ɐ , ˈæʤəktɪv , nˈWn !",
    "file": "audio/w/what-a-an-adj-n.mp3"
   },
   {
@@ -2352,8 +2352,8 @@
    "w": "It's + adj. + for sb. + to do sth.",
    "pos": "phr.",
    "key": "it-s-adj-for-sb-to-do-sth",
-   "text": "It's + adj. + for somebody + to do something.",
-   "ps": "ˌɪts  əʤ . plˈʌs fɔɹ sˈʌmbədi plˈʌs tə dˈu sˈʌmθˌɪŋ .",
+   "text": "It's, adjective, for somebody, to do something.",
+   "ps": "ˌɪts , ˈæʤəktɪv , fɔɹ sˈʌmbədi , tə dˈu sˈʌmθˌɪŋ .",
    "file": "audio/w/it-s-adj-for-sb-to-do-sth.mp3"
   },
   {
@@ -2991,18 +2991,18 @@
    "sec": "yy7u3-read-a",
    "en": "To: franksmith@france.fr",
    "key": "2a7d5d5a",
-   "text": "To: franksmith@france.fr.",
+   "text": "To: franksmith at france dot FR.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/2a7d5d5a.mp3",
-   "ps": "tu : fɹˈæŋksmɪθ æt fɹˈæns.ˌɛfˈɑɹ ."
+   "ps": "tu : fɹˈæŋksmɪθ æt fɹˈæns dˈɑt ˌɛfˈɑɹ ."
   },
   {
    "kind": "s",
    "sec": "yy7u3-read-a",
    "en": "From: alan@compail.ca",
    "key": "a0bf06d4",
-   "text": "From: alan@compail.ca.",
+   "text": "From: alan at compail dot CA.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/a0bf06d4.mp3",
-   "ps": "fɹˌʌm : ˈælən æt kəmpˈAl.kˈɑ ."
+   "ps": "fɹˌʌm : ˈælən æt kəmpˈAl dˈɑt sˌiˈA ."
   },
   {
    "kind": "s",
@@ -3108,9 +3108,9 @@
    "sec": "yy7u3-read-a",
    "en": "Classes begin at 8:30 a.m. and finish (结束) at 3:00 p.m., so I have a lot of time to do after-school activities.",
    "key": "10bf871a",
-   "text": "Classes begin at eight thirty a.m. and finish at three p.m., so I have a lot of time to do after-school activities.",
+   "text": "Classes begin at eight thirty a.m. and finish at three p.m. so I have a lot of time to do after-school activities.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/10bf871a.mp3",
-   "ps": "klˈæsᵻz bəɡˈɪn æt ˈAt θˈɜɹTi ˌAˈɛm ænd fˈɪnəʃ æt θɹˈi pˌiˈɛm , sˌO ˌI hæv ɐ lˈɑt ʌv tˈIm tə dˈu ˈæftəɹskˌul æktˈɪvəTiz ."
+   "ps": "klˈæsᵻz bəɡˈɪn æt ˈAt θˈɜɹTi ˌAˈɛm ænd fˈɪnəʃ æt θɹˈi pˌiˈɛm sˌO ˌI hæv ɐ lˈɑt ʌv tˈIm tə dˈu ˈæftəɹskˌul æktˈɪvəTiz ."
   },
   {
    "kind": "s",
@@ -3945,9 +3945,9 @@
    "sec": "yy7u3-match",
    "en": "After 4:30 p.m., our school becomes lively.",
    "key": "052faad6",
-   "text": "After four thirty p.m., our school becomes lively.",
+   "text": "After four thirty p.m. our school becomes lively.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/052faad6.mp3",
-   "ps": "ˈæftəɹ fˈɔɹ θˈɜɹTi pˌiˈɛm , ˌWəɹ skˈul bəkˈʌmz lˈIvli ."
+   "ps": "ˈæftəɹ fˈɔɹ θˈɜɹTi pˌiˈɛm ˌWəɹ skˈul bəkˈʌmz lˈIvli ."
   },
   {
    "kind": "s",
@@ -4271,7 +4271,7 @@
    "key": "a0c21115",
    "text": "It lets us learn to read and write on the bus,\" says Katie.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/a0c21115.mp3",
-   "ps": "ˌɪt lˈɛts ˌʌs lˈɜɹn tə ɹˈid ænd ɹˈIt ˌɔn ðə bˈʌs , ” sˈɛz kˌɑtjˈɛ ."
+   "ps": "ˌɪt lˈɛts ˌʌs lˈɜɹn tə ɹˈid ænd ɹˈIt ˌɔn ðə bˈʌs , ” sˈɛz kˈATi ."
   },
   {
    "kind": "s",

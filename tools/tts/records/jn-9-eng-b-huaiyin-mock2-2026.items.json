@@ -5,10 +5,7 @@
   "Bethune=bˈɛθjun",
   "Costain=kˈɔstAn",
   "Davy=dˈAvi",
-  "Harriet=hˈæɹiət",
-  "Humblot=hˈʌmblɑt",
-  "Loic=lˈOɪk",
-  "Voisot=vˈYsɑt"
+  "Harriet=hˈæɹiət"
  ],
  "items": [
   {
@@ -4840,8 +4837,8 @@
    "w": "dry ↔ wet",
    "pos": "adj.",
    "key": "dry-wet",
-   "text": "dry ↔ wet.",
-   "ps": "dɹˈI lˈɛft ɹˈIt ˈæɹO wˈɛt .",
+   "text": "dry, wet.",
+   "ps": "dɹˈI , wˈɛt .",
    "file": "audio/w/dry-wet.mp3"
   },
   {
@@ -4975,9 +4972,9 @@
    "sec": "sec-1-g0",
    "en": "Call 555-1234.",
    "key": "2d5f1ba3",
-   "text": "Call 555-1234.",
+   "text": "Call five five five, one two three four.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/2d5f1ba3.mp3",
-   "ps": "kˈɔl fˈIv hˈʌndɹəd fˈɪfti fˈIvtwˌɛlv θˌɜɹTi fˌɔɹ ."
+   "ps": "kˈɔl fˈIv fˈIv fˈIv , wˈʌn tˈu θɹˈi fˈɔɹ ."
   },
   {
    "kind": "s",
@@ -5940,7 +5937,7 @@
    "key": "9902a102",
    "text": "Two young French men, Loic Voisot and Benjamin Humblot, made this wonderful dream come true.",
    "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2026/9902a102.mp3",
-   "ps": "tˈu jˈʌŋ fɹˈɛnʧ mˈɛn , lˈOɪk vˈYsɑt ænd bˈɛnʤəmən hˈʌmblɑt , mˌAd ðɪs wˈʌndəɹfᵊl dɹˈim kˈʌm tɹˈu ."
+   "ps": "tˈu jˈʌŋ fɹˈɛnʧ mˈɛn , lOˈik vwɑzˈO ænd bˈɛnʤəmən ʌmblˈO , mˌAd ðɪs wˈʌndəɹfᵊl dɹˈim kˈʌm tɹˈu ."
   },
   {
    "kind": "s",
