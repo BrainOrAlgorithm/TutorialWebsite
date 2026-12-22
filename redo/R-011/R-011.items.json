@@ -1,0 +1,163 @@
+{
+ "id": "R-011",
+ "unknown": [
+  "ProtoCycler=pɹˈOTO sˈIkləɹ",
+  "Ronald=ɹˈɑnᵊld",
+  "Sakolsky=sækˈɑlski"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "burn up",
+   "pos": "",
+   "key": "burn-up",
+   "text": "burn up.",
+   "ps": "bˈɜɹn ˌʌp .",
+   "file": "audio/w/burn-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "whose",
+   "pos": "adj.",
+   "key": "whose",
+   "text": "whose.",
+   "ps": "hˈuz .",
+   "file": "audio/w/whose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have been to",
+   "pos": "",
+   "key": "have-been-to",
+   "text": "have been to.",
+   "ps": "hæv bˈɪn tu .",
+   "file": "audio/w/have-been-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confuse A with B",
+   "pos": "",
+   "key": "confuse-a-with-b~841efa59",
+   "text": "confuse A with B.",
+   "ps": "kənfjˈuz ɐ wɪð bˈi",
+   "file": "audio/w/confuse-a-with-b~841efa59.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What is/are ... like?",
+   "pos": "phr.",
+   "key": "what-is-are-like~16bb2d92",
+   "text": "What is or are something like?",
+   "ps": "wˌʌt ɪz ɔɹ ɑɹ sˈʌmθˌɪŋ lˈIk ?",
+   "file": "audio/w/what-is-are-like~16bb2d92.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Yes!",
+   "key": "d95e1450",
+   "text": "A: Yes!",
+   "file": "audio/s/R-011/d95e1450.opus",
+   "ps": "ˈA : jˈɛs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It has invented the ProtoCycler, which can turn waste plastic, such as bottles, into plastic that can be used in a 3D printer.",
+   "key": "490018d2",
+   "text": "It has invented the ProtoCycler, which can turn waste plastic, such as bottles, into plastic that can be used in a 3D printer.",
+   "file": "audio/s/R-011/490018d2.opus",
+   "ps": "ˌɪt hæz ɪnvˈɛntᵻd ðə pɹˈOTO sˈIkləɹ , wˌɪʧ kæn tˈɜɹn wˈAst plˈæstɪk , sˈʌʧ æz bˈɑTəlz , ˈɪntu plˈæstɪk ðæt kæn bi jˈuzd ɪn ɐ θɹˈi dˈi pɹˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the end, the winners stood proudly on the podium with medals and a trophy.",
+   "key": "e616e001",
+   "text": "In the end, the winners stood proudly on the podium with medals and a trophy.",
+   "file": "audio/s/R-011/e616e001.opus",
+   "ps": "ɪn ði ˈɛnd , ðə wˈɪnəɹz stˈʊd pɹˈWdli ˌɔn ðə pˈOdiəm wɪð mˈɛdᵊlz ænd ɐ tɹˈOfi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We saw lotus flowers everywhere and took many photos.",
+   "key": "b7726d31",
+   "text": "We saw lotus flowers everywhere and took many photos.",
+   "file": "audio/s/R-011/b7726d31.opus",
+   "ps": "wˌi sˈɔ lˈOTəs flˈWəɹz ˈɛvɹiwˌɛɹ ænd tˈʊk mˈɛni fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She finally succeeded in finding her old photos.",
+   "key": "8c080acc",
+   "text": "She finally succeeded in finding her old photos.",
+   "file": "audio/s/R-011/8c080acc.opus",
+   "ps": "ʃˌi fˈInᵊli səksˈidᵻd ɪn fˈIndɪŋ hɜɹ ˈOld fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To make the children's learning interesting, Rao gets training and often visits city kindergartens.",
+   "key": "966df054",
+   "text": "To make the children's learning interesting, Rao gets training and often visits city kindergartens.",
+   "file": "audio/s/R-011/966df054.opus",
+   "ps": "tə mˌAk ðə ʧˈɪldɹᵊnz lˈɜɹnɪŋ ˈɪntɹəstɪŋ , ɹˈW ɡɛts tɹˈAnɪŋ ænd ˈɔfᵊn vˈɪzəts sˈɪTi kˈɪndəɹɡˌɑɹtᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For them, a photo is something big and important, so they want to look serious.",
+   "key": "c4e71560",
+   "text": "For them, a photo is something big and important, so they want to look serious.",
+   "file": "audio/s/R-011/c4e71560.opus",
+   "ps": "fˌɔɹ ðˌɛm , ɐ fˈOTˌO ɪz sˈʌmθˌɪŋ bˈɪɡ ænd ɪmpˈɔɹtᵊnt , sˌO ðA wˈɑnt tə lˈʊk sˈɪɹiəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening.",
+   "key": "ba22af4f",
+   "text": "Back in 1999, an American exchange teacher Ronald Sakolsky was deeply touched by Yin Yuzhen's hard work on desert greening.",
+   "file": "audio/s/R-011/ba22af4f.opus",
+   "ps": "bˈæk ɪn nˌIntˈin nˈInti nˈIn , ɐn əmˈɛɹəkᵊn ɪksʧˈAnʤ tˈiʧəɹ ɹˈɑnᵊld sækˈɑlski wʌz dˈipli tˈʌʧt bI jˈin jˌuʤˈənz hˈɑɹd wˈɜɹk ˌɔn dˈɛzəɹt ɡɹˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Safety Tips:",
+   "key": "d4f284b3",
+   "text": "Safety Tips.",
+   "file": "audio/s/R-011/d4f284b3.opus",
+   "ps": "sˈAfti tˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "outside",
+   "key": "c38eecc4",
+   "text": "outside.",
+   "file": "audio/s/R-011/c38eecc4.opus",
+   "ps": "ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (206 BC-AD 220).",
+   "key": "c9f9f009",
+   "text": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (two oh six BC to AD two twenty).",
+   "file": "audio/s/R-011/c9f9f009.opus",
+   "ps": "ˈɛkspˌɜɹt hˈO jˌinɡwˈɔ sˈɛz dˈInɪŋ sˈɜɹvəsᵻz lˈIk tədˈAz fˈud dəlˈɪvəɹi bəɡˈæn dˈʊɹɪŋ ðə hˈɑn dˈInəsti ( tˈu ˈO sˈɪks bˌisˈi tʊ ˌAdˈi tˈu twˈɛnti ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After cycling 1,328 kilometers in 15 days, Ding Wenxin arrived in Beijing on August 17th, 2024, to begin his university life.",
+   "key": "476e0964",
+   "text": "After cycling 1,328 kilometers in 15 days, Ding Wenxin arrived in Beijing on August 17th, 2024, to begin his university life.",
+   "file": "audio/s/R-011/476e0964.opus",
+   "ps": "ˈæftəɹ sˈIkᵊlɪŋ wˈʌn θˈWzᵊnd θɹˈi hˈʌndɹəd twˈɛnti ˈAt kəlˈɑməTəɹz ɪn fˌɪftˈin dˈAz , dˈiŋ wˌənʃˈin əɹˈIvd ɪn bˌAʤˈɪŋ ˌɔn ˈɔɡəst sˌɛvəntˈinθ , twˈɛnti twˈɛnti fˈɔɹ , tə bəɡˈɪn hɪz jˌunəvˈɜɹsəTi lˈIf ."
+  }
+ ]
+}

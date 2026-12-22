@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2111.58it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 32111.82it/s]
+R-011: 17 clips, 8 pass at once
+  seed 1: 9 tried, 2 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+LISTEN R-011: clips 17 first 8 other seed 5 left 2
+LEFT w burn-up | burn up. | Next word, burn up. / Next word, burn up. | b ɜː n a p | [] 0.0 ['blip']
+LEFT s d95e1450 | A: Yes! | A. Yes. | e j a s | [('jˈɛs', 1, 'ɛ', 'a', -6.2)] 0.0 []
