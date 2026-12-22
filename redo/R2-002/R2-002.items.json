@@ -1,0 +1,96 @@
+{
+ "id": "R2-002",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "check in",
+   "pos": "",
+   "key": "check-in",
+   "text": "check in.",
+   "ps": "ʧˈɛk ˈɪn .",
+   "file": "audio/w/check-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "more of A than B",
+   "pos": "phr.",
+   "key": "more-of-a-than-b~9a8ae5bb",
+   "text": "more of A than B.",
+   "ps": "mˈɔɹ ʌv ˈA ðən bˈi",
+   "file": "audio/w/more-of-a-than-b~9a8ae5bb.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "① Hi there!",
+   "key": "0293d83c",
+   "text": "Hi there!",
+   "file": "audio/s/R2-002/0293d83c.opus",
+   "ps": "hˈI ðˈɛɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"My mom, madam.\"",
+   "key": "25e6f7dc",
+   "text": "\"My mom, madam.\"",
+   "file": "audio/s/R2-002/25e6f7dc.opus",
+   "ps": "“ mˌI mˈɑm , mˈædəm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's like how some might see hard long-distance sports: \"Good for you if you like that, but it seems too tiring for me.\"",
+   "key": "49b3aea1",
+   "text": "It's like how some might see hard long-distance sports: \"Good for you if you like that, but it seems too tiring for me.\"",
+   "file": "audio/s/R2-002/49b3aea1.opus",
+   "ps": "ˌɪts lˈIk hˌW sˌʌm mˌIt sˈi hˈɑɹd lˌɔŋdˈɪstᵊns spˈɔɹts : “ ɡˈʊd fɔɹ ju ɪf ju lˈIk ðˈæt , bˌʌt ɪt sˈimz tˈu tˈIəɹɪŋ fɔɹ mˌi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Wow, why?",
+   "key": "60d1f371",
+   "text": "B: Wow, why?",
+   "file": "audio/s/R2-002/60d1f371.opus",
+   "ps": "bˈi : wˈW , wˌI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yaming: You are welcome.",
+   "key": "8d76e775",
+   "text": "Yaming: You are welcome.",
+   "file": "audio/s/R2-002/8d76e775.opus",
+   "ps": "jˌɑmˈiŋ : jˌu ɑɹ wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Lei: You are welcome.",
+   "key": "b24bf363",
+   "text": "Li Lei: You are welcome.",
+   "file": "audio/s/R2-002/b24bf363.opus",
+   "ps": "lˈi lˈA : jˌu ɑɹ wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What you will learn:",
+   "key": "de9317c4",
+   "text": "What you will learn.",
+   "file": "audio/s/R2-002/de9317c4.opus",
+   "ps": "wˌʌt ju wɪl lˈɜɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom: Thank you. I will have a try.",
+   "key": "f7a5b8c5",
+   "text": "Tom: Thank you. I will have a try.",
+   "file": "audio/s/R2-002/f7a5b8c5.opus",
+   "ps": "tˈɑm : θˈæŋk ju . ˌI wɪl hæv ɐ tɹˈI ."
+  }
+ ]
+}

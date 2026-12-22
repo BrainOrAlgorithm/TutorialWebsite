@@ -1,0 +1,18 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1513.46it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 35406.95it/s]
+R2-002: 10 clips, 1 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 1 now pass
+  seed 4: 8 tried, 0 now pass
+  seed 5: 8 tried, 0 now pass
+  seed 6: 8 tried, 0 now pass
+  seed 7: 8 tried, 0 now pass
+  seed 8: 8 tried, 0 now pass
+  seed L0: 8 tried, 5 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN R2-002: clips 10 first 1 other seed 8 left 2
+LEFT s 49b3aea1 | It's like how some might see hard long-distance sports: "Good for you if you like that, but it seems too tiring for me." | It's like how some might see hard, long-distance sports. Good for you if you like that, but it seems too tiring for me. | ɪ t s l aɪ k h aʊ s ʌ m m aɪ t s iː h ɑːɹ d l ɔ ŋ d ɪ s t ə n t s p ɔːɹ t s ɡ ʊ d f ɚ j uː ɪ f j uː l aɪ k ð æ t b ʌ ɾ ɪ t s iː m z t uː t aɪ ɹ ɪ ŋ f ɚ m i | [('lˌɔŋdˈɪstᵊns', 9, 's', 't', -5.7)] 0.0 []
+LEFT s de9317c4 | What you will learn. | what you will learn. | w ʌ t j uː w ɪ l ɜː n d | [] 0.0 ['hiss']
