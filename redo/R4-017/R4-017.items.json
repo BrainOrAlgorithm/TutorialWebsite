@@ -1,0 +1,51 @@
+{
+ "id": "R4-017",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Your",
+   "pos": "pron.",
+   "key": "your~67d07dca",
+   "text": "Your.",
+   "ps": "jˈʊɹ .",
+   "file": "audio/w/your~67d07dca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It",
+   "pos": "pron.",
+   "key": "it~46e8d230",
+   "text": "It.",
+   "ps": "ˈɪt .",
+   "file": "audio/w/it~46e8d230.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Naturally",
+   "pos": "adv.",
+   "key": "naturally~3671adf5",
+   "text": "Naturally.",
+   "ps": "nˈæʧəɹəli .",
+   "file": "audio/w/naturally~3671adf5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Yet",
+   "pos": "conj.",
+   "key": "yet~baa44135",
+   "text": "Yet.",
+   "ps": "jˈɛt .",
+   "file": "audio/w/yet~baa44135.opus"
+  },
+  {
+   "kind": "w",
+   "w": "During",
+   "pos": "prep.",
+   "key": "during~954ed8a8",
+   "text": "During.",
+   "ps": "dˈʊɹɪŋ .",
+   "file": "audio/w/during~954ed8a8.opus"
+  }
+ ]
+}
