@@ -1,0 +1,2320 @@
+{
+ "id": "jn-9-eng-a-tianqiao-mid-2025",
+ "unknown": [
+  "Alison=ˈælɪsən",
+  "Connor's=kˈɑnəɹz",
+  "Connor=kˈɑnəɹ",
+  "Ethan's=ˈiθənz",
+  "Ethan=ˈiθən",
+  "Kristyn=kɹˈɪstɪn",
+  "Vonk=vˈɔŋk",
+  "mooncakes=mˈuŋkAks",
+  "noticeboard=nˈOTɪsbˌɔɹd"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Chinese Culture Lessons",
+   "key": "75070d23",
+   "text": "Chinese Culture Lessons.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/75070d23.opus",
+   "ps": "ʧˌInˈiz kˈʌlʧəɹ lˈɛsənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Traditional Chinese Art",
+   "key": "87dcd360",
+   "text": "Traditional Chinese Art.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/87dcd360.opus",
+   "ps": "tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Things to do:",
+   "key": "5dab0fc0",
+   "text": "Things to do:.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/5dab0fc0.opus",
+   "ps": "θˈɪŋz tə dˈu : ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ learn about Chinese calligraphy (书法)",
+   "key": "7d021d38",
+   "text": "learn about Chinese calligraphy.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/7d021d38.opus",
+   "ps": "lˈɜɹn əbˈWt ʧˌInˈiz kəlˈɪɡɹəfi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ learn to make Chinese kites",
+   "key": "999d993a",
+   "text": "learn to make Chinese kites.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/999d993a.opus",
+   "ps": "lˈɜɹn tə mˌAk ʧˌInˈiz kˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: 8:00-9:30 on Saturday morning",
+   "key": "57fd5963",
+   "text": "Time: eight o'clock to nine thirty on Saturday morning.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/57fd5963.opus",
+   "ps": "tˈIm : ˈAt əklˈɑk tə nˈIn θˈɜɹTi ˌɔn sˈæTəɹdˌA mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Place: School Art Room",
+   "key": "a74e3606",
+   "text": "Place: School Art Room.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a74e3606.opus",
+   "ps": "plˈAs : skˈul ˈɑɹt ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Teacher: Mrs. Li",
+   "key": "e5c4520c",
+   "text": "Teacher: Mrs. Li.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/e5c4520c.opus",
+   "ps": "tˈiʧəɹ : mˈɪsɪz lˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 120-2436885",
+   "key": "e884dcbe",
+   "text": "Telephone: one two zero, two four three six eight eight five.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/e884dcbe.opus",
+   "ps": "tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , tˈu fˈɔɹ θɹˈi sˈɪks ˈAt ˈAt fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Traditional Chinese Music",
+   "key": "c91b4186",
+   "text": "Traditional Chinese Music.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c91b4186.opus",
+   "ps": "tɹədˈɪʃᵊnəl ʧˌInˈiz mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ learn to play the erhu, the guzheng and the suona",
+   "key": "77283401",
+   "text": "learn to play the erhu, the guzheng and the suona.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/77283401.opus",
+   "ps": "lˈɜɹn tə plˈA ði əɹhˈu , ðə ɡˌuʤˈəŋ ænd ðə swˌɔnˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ enjoy traditional Chinese music",
+   "key": "8798ea50",
+   "text": "enjoy traditional Chinese music.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/8798ea50.opus",
+   "ps": "ɪnʤˈY tɹədˈɪʃᵊnəl ʧˌInˈiz mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: 10:00-11:30 on Sunday morning",
+   "key": "b102fa02",
+   "text": "Time: ten o'clock to eleven thirty on Sunday morning.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b102fa02.opus",
+   "ps": "tˈIm : tˈɛn əklˈɑk tʊ əlˈɛvᵊn θˈɜɹTi ˌɔn sˈʌndˌA mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Place: School Music Room",
+   "key": "659d3700",
+   "text": "Place: School Music Room.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/659d3700.opus",
+   "ps": "plˈAs : skˈul mjˈuzɪk ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Teacher: Mr. He",
+   "key": "1e5ffea9",
+   "text": "Teacher: Mr. He.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/1e5ffea9.opus",
+   "ps": "tˈiʧəɹ : mˈɪstəɹ hˈʌ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 120-6238526",
+   "key": "965e7f6e",
+   "text": "Telephone: one two zero, six two three eight five two six.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/965e7f6e.opus",
+   "ps": "tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , sˈɪks tˈu θɹˈi ˈAt fˈIv tˈu sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Traditional Chinese Food",
+   "key": "3b80cea3",
+   "text": "Traditional Chinese Food.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3b80cea3.opus",
+   "ps": "tɹədˈɪʃᵊnəl ʧˌInˈiz fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ eat traditional Chinese food",
+   "key": "de9a4392",
+   "text": "eat traditional Chinese food.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/de9a4392.opus",
+   "ps": "ˈit tɹədˈɪʃᵊnəl ʧˌInˈiz fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ learn to make zongzi, mooncakes and jiaozi",
+   "key": "81bbdcab",
+   "text": "learn to make zongzi, mooncakes and jiaozi.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/81bbdcab.opus",
+   "ps": "lˈɜɹn tə mˌAk dzˌʊŋdzˈə , mˈuŋkAks ænd ʤjˌWdzˈə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: 2:00-3:30 on Saturday afternoon",
+   "key": "06ecab5b",
+   "text": "Time: two o'clock to three thirty on Saturday afternoon.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/06ecab5b.opus",
+   "ps": "tˈIm : tˈu əklˈɑk tə θɹˈi θˈɜɹTi ˌɔn sˈæTəɹdˌA ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Place: School Dining Hall",
+   "key": "07279292",
+   "text": "Place: School Dining Hall.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/07279292.opus",
+   "ps": "plˈAs : skˈul dˈInɪŋ hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Teacher: Mrs. Wang",
+   "key": "a66493b4",
+   "text": "Teacher: Mrs. Wang.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a66493b4.opus",
+   "ps": "tˈiʧəɹ : mˈɪsɪz wˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 120-3541268",
+   "key": "f3cb4d71",
+   "text": "Telephone: one two zero, three five four one two six eight.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f3cb4d71.opus",
+   "ps": "tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , θɹˈi fˈIv fˈɔɹ wˈʌn tˈu sˈɪks ˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Traditional Chinese Clothes",
+   "key": "adb73511",
+   "text": "Traditional Chinese Clothes.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/adb73511.opus",
+   "ps": "tɹədˈɪʃᵊnəl ʧˌInˈiz klˈOðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ try on Han and Tang clothes",
+   "key": "4743cc76",
+   "text": "try on Han and Tang clothes.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4743cc76.opus",
+   "ps": "tɹˈI ˌɔn hˈɑn ænd tˈɑŋ klˈOðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "★ know about Chinese clothes at different times",
+   "key": "c09776d7",
+   "text": "know about Chinese clothes at different times.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c09776d7.opus",
+   "ps": "nˈO əbˈWt ʧˌInˈiz klˈOðz æt dˈɪfəɹənt tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: 4:00-5:30 on Sunday afternoon",
+   "key": "d4a5c2b4",
+   "text": "Time: four o'clock to five thirty on Sunday afternoon.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d4a5c2b4.opus",
+   "ps": "tˈIm : fˈɔɹ əklˈɑk tə fˈIv θˈɜɹTi ˌɔn sˈʌndˌA ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Place: School Craft Room",
+   "key": "dbb5135b",
+   "text": "Place: School Craft Room.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/dbb5135b.opus",
+   "ps": "plˈAs : skˈul kɹˈæft ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Teacher: Miss Yang",
+   "key": "f8b83690",
+   "text": "Teacher: Miss Yang.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f8b83690.opus",
+   "ps": "tˈiʧəɹ : mˈɪs jˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 120-1643856",
+   "key": "02740345",
+   "text": "Telephone: one two zero, one six four three eight five six.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/02740345.opus",
+   "ps": "tˈɛləfˌOn : wˈʌn tˈu zˈɪɹO , wˈʌn sˈɪks fˈɔɹ θɹˈi ˈAt fˈIv sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Sixteen Years in China: How Experience Changed Connor",
+   "key": "f30dc65e",
+   "text": "Sixteen Years in China: How Experience Changed Connor.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f30dc65e.opus",
+   "ps": "sˌɪkstˈin jˈɪɹz ɪn ʧˈInə : hˌW ɪkspˈɪɹiəns ʧˈAnʤd kˈɑnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Sixteen years ago, American teenager Connor decided to move to China.",
+   "key": "bbba400a",
+   "text": "Sixteen years ago, American teenager Connor decided to move to China.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/bbba400a.opus",
+   "ps": "sˌɪkstˈin jˈɪɹz əɡˈO , əmˈɛɹəkᵊn tˈinˌAʤəɹ kˈɑnəɹ dəsˈIdᵻd tə mˈuv tə ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Neither his friends nor his family understood his decision.",
+   "key": "4bec6327",
+   "text": "Neither his friends nor his family understood his decision.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4bec6327.opus",
+   "ps": "nˈiðəɹ hɪz fɹˈɛndz nˈɔɹ hɪz fˈæmᵊli ˌʌndəɹstˈʊd hɪz dəsˈɪʒᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Just like many Western people, he thought China was a place with a slow life, quiet streets and traditional customs.",
+   "key": "2a8761ca",
+   "text": "Just like many Western people, he thought China was a place with a slow life, quiet streets and traditional customs.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2a8761ca.opus",
+   "ps": "ʤˈʌst lˈIk mˈɛni wˈɛstəɹn pˈipᵊl , hi θˈɔt ʧˈInə wʌz ɐ plˈAs wɪð ɐ slˈO lˈIf , kwˈIət stɹˈits ænd tɹədˈɪʃᵊnəl kˈʌstəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He was excited, but he didn't realize that the reality (现实) would be completely different and would change his life forever.",
+   "key": "a2d4422a",
+   "text": "He was excited, but he didn't realize that the reality would be completely different and would change his life forever.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a2d4422a.opus",
+   "ps": "hˌi wʌz ɪksˈITᵻd , bˌʌt hi dˈɪdᵊnt ɹˈiəlˌIz ðæt ðə ɹiˈæləTi wʊd bi kəmplˈitli dˈɪfəɹənt ænd wʊd ʧˈAnʤ hɪz lˈIf fəɹˈɛvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "When his plane landed in Beijing, he was shocked by the size of the city and the number of people.",
+   "key": "9fd9c0f6",
+   "text": "When his plane landed in Beijing, he was shocked by the size of the city and the number of people.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/9fd9c0f6.opus",
+   "ps": "wˌɛn hɪz plˈAn lˈændᵻd ɪn bˌAʤˈɪŋ , hi wʌz ʃˈɑkt bI ðə sˈIz ʌv ðə sˈɪTi ænd ðə nˈʌmbəɹ ʌv pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "At first, he felt lost.",
+   "key": "5ada3c02",
+   "text": "At first, he felt lost.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/5ada3c02.opus",
+   "ps": "ˌæt fˈɜɹst , hi fˈɛlt lˈɔst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "However, he soon found that Beijing was lively, full of energy, bright lights and non-stop change.",
+   "key": "0cf15b94",
+   "text": "However, he soon found that Beijing was lively, full of energy, bright lights and non-stop change.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/0cf15b94.opus",
+   "ps": "hWˈɛvəɹ , hi sˈun fˈWnd ðæt bˌAʤˈɪŋ wʌz lˈIvli , fˈʊl ʌv ˈɛnəɹʤi , bɹˈIt lˈIts ænd nˌɑnstˈɑp ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Seeing streets rebuilt with new buildings in just a few months made him realize his old ideas about China were wrong.",
+   "key": "9f362525",
+   "text": "Seeing streets rebuilt with new buildings in just a few months made him realize his old ideas about China were wrong.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/9f362525.opus",
+   "ps": "sˈiɪŋ stɹˈits ɹibˈɪlt wɪð nˈu bˈɪldɪŋz ɪn ʤˈʌst ɐ fjˈu mˈʌnθs mˌAd hˌɪm ɹˈiəlˌIz hɪz ˈOld Idˈiəz əbˈWt ʧˈInə wɜɹ ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Living in this active environment was challenging, but Connor gradually adapted.",
+   "key": "0dbe95f5",
+   "text": "Living in this active environment was challenging, but Connor gradually adapted.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/0dbe95f5.opus",
+   "ps": "lˈɪvɪŋ ɪn ðɪs ˈæktɪv ənvˈIɹənmᵊnt wʌz ʧˈælənʤɪŋ , bˌʌt kˈɑnəɹ ɡɹˈæʤəwəli ədˈæptᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He learned Chinese, made friends with local people, and started to understand the new culture around him.",
+   "key": "489ff725",
+   "text": "He learned Chinese, made friends with local people, and started to understand the new culture around him.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/489ff725.opus",
+   "ps": "hˌi lˈɜɹnd ʧˌInˈiz , mˌAd fɹˈɛndz wɪð lˈOkəl pˈipᵊl , ænd stˈɑɹTᵻd tʊ ˌʌndəɹstˈænd ðə nˈu kˈʌlʧəɹ əɹˈWnd hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He found that people here were very knowledgeable and often enjoyed talking about interesting topics.",
+   "key": "30c331d3",
+   "text": "He found that people here were very knowledgeable and often enjoyed talking about interesting topics.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/30c331d3.opus",
+   "ps": "hˌi fˈWnd ðæt pˈipᵊl hˈɪɹ wɜɹ vˈɛɹi nˈɑləʤəbᵊl ænd ˈɔfᵊn ɪnʤˈYd tˈɔkɪŋ əbˈWt ˈɪntɹəstɪŋ tˈɑpɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "What's more, he noticed that this experience changed his own personality.",
+   "key": "92daee7c",
+   "text": "What's more, he noticed that this experience changed his own personality.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/92daee7c.opus",
+   "ps": "wˌʌts mˈɔɹ , hi nˈOTəst ðæt ðɪs ɪkspˈɪɹiəns ʧˈAnʤd hɪz ˈOn pˌɜɹsᵊnˈæləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Back in America, he had been a bit quiet, but living in China helped him become much more outgoing.",
+   "key": "034af9c6",
+   "text": "Back in America, he had been a bit quiet, but living in China helped him become much more outgoing.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/034af9c6.opus",
+   "ps": "bˈæk ɪn əmˈɛɹəkə , hi hæd bɪn ɐ bˈɪt kwˈIət , bˌʌt lˈɪvɪŋ ɪn ʧˈInə hˈɛlpt hˌɪm bəkˈʌm mˈʌʧ mˈɔɹ ˈWtɡˌOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "It was like he discovered a new, more confident part of himself.",
+   "key": "8267338d",
+   "text": "It was like he discovered a new, more confident part of himself.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/8267338d.opus",
+   "ps": "ˌɪt wʌz lˈIk hi dəskˈʌvəɹd ɐ nˈu , mˈɔɹ kˈɑnfədᵊnt pˈɑɹt ʌv hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Now, 16 years later, China is Connor's home.",
+   "key": "84d463c9",
+   "text": "Now, 16 years later, China is Connor's home.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/84d463c9.opus",
+   "ps": "nˈW , sˌɪkstˈin jˈɪɹz lˈATəɹ , ʧˈInə ɪz kˈɑnəɹz hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He married a Chinese woman and they have a son.",
+   "key": "5fdba010",
+   "text": "He married a Chinese woman and they have a son.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/5fdba010.opus",
+   "ps": "hˌi mˈɛɹid ɐ ʧˌInˈiz wˈʊmən ænd ðA hæv ɐ sˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "His life in China taught him it's important to experience things himself instead of believing stereotypes (刻板印象).",
+   "key": "eacd60ed",
+   "text": "His life in China taught him it's important to experience things himself instead of believing stereotypes.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/eacd60ed.opus",
+   "ps": "hˌɪz lˈIf ɪn ʧˈInə tˈɔt hˌɪm ɪts ɪmpˈɔɹtᵊnt tʊ ɪkspˈɪɹiəns θˈɪŋz hɪmsˈɛlf ɪnstˈɛd ʌv bᵻlˈivɪŋ stˈɛɹiətˌIps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "It also taught him that our views on the world can change wonderfully when we open up to new places and people.",
+   "key": "7c206e0e",
+   "text": "It also taught him that our views on the world can change wonderfully when we open up to new places and people.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/7c206e0e.opus",
+   "ps": "ˌɪt ˈɔlsO tˈɔt hˌɪm ðæt ˌWəɹ vjˈuz ˌɔn ðə wˈɜɹld kæn ʧˈAnʤ wˈʌndəɹfᵊli wˌɛn wi ˈOpᵊn ˌʌp tə nˈu plˈAsᵻz ænd pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "For Connor, China is where he truly grew up.",
+   "key": "5f7c02ca",
+   "text": "For Connor, China is where he truly grew up.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/5f7c02ca.opus",
+   "ps": "fˌɔɹ kˈɑnəɹ , ʧˈInə ɪz wˌɛɹ hi tɹˈuli ɡɹˈu ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Smart Technology in Farming and Food Saving",
+   "key": "7fd15610",
+   "text": "Smart Technology in Farming and Food Saving.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/7fd15610.opus",
+   "ps": "smˈɑɹt tɛknˈɑləʤi ɪn fˈɑɹmɪŋ ænd fˈud sˈAvɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Have you ever wondered how food ends up on your plate?",
+   "key": "8b108c70",
+   "text": "Have you ever wondered how food ends up on your plate?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/8b108c70.opus",
+   "ps": "hˌæv ju ˈɛvəɹ wˈʌndəɹd hˌW fˈud ˈɛndz ˌʌp ˌɔn jʊɹ plˈAt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Growing food is hard work, but today, modern technology is making farming smarter and better.",
+   "key": "98f7df07",
+   "text": "Growing food is hard work, but today, modern technology is making farming smarter and better.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/98f7df07.opus",
+   "ps": "ɡɹˈOɪŋ fˈud ɪz hˈɑɹd wˈɜɹk , bˌʌt tədˈA , mˈɑdəɹn tɛknˈɑləʤi ɪz mˈAkɪŋ fˈɑɹmɪŋ smˈɑɹTəɹ ænd bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In China, farmers and scientists are using new ideas to grow more food and, very importantly, to waste less.",
+   "key": "b27d739c",
+   "text": "In China, farmers and scientists are using new ideas to grow more food and, very importantly, to waste less.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b27d739c.opus",
+   "ps": "ɪn ʧˈInə , fˈɑɹməɹz ænd sˈIəntɪsts ɑɹ jˈuzɪŋ nˈu Idˈiəz tə ɡɹˈO mˈɔɹ fˈud ænd , vˈɛɹi ɪmpˈɔɹTᵊntli , tə wˈAst lˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This helps make sure there is enough food for everyone.",
+   "key": "f1c7ca6e",
+   "text": "This helps make sure there is enough food for everyone.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f1c7ca6e.opus",
+   "ps": "ðˌɪs hˈɛlps mˌAk ʃˈʊɹ ðɛɹ ɪz ɪnˈʌf fˈud fɔɹ ˈɛvɹiwən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In some places, the work doesn't stop after the harvest (收获).",
+   "key": "8a4c0f6c",
+   "text": "In some places, the work doesn't stop after the harvest.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/8a4c0f6c.opus",
+   "ps": "ɪn sˌʌm plˈAsᵻz , ðə wˈɜɹk dˈʌzᵊnt stˈɑp ˈæftəɹ ðə hˈɑɹvəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The food, like rice and grain (谷物), is kept in very large buildings.",
+   "key": "84d2626e",
+   "text": "The food, like rice and grain, is kept in very large buildings.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/84d2626e.opus",
+   "ps": "ðə fˈud , lˈIk ɹˈIs ænd ɡɹˈAn , ɪz kˈɛpt ɪn vˈɛɹi lˈɑɹʤ bˈɪldɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In the past, bad insects could sometimes eat the food.",
+   "key": "821d76b7",
+   "text": "In the past, bad insects could sometimes eat the food.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/821d76b7.opus",
+   "ps": "ɪn ðə pˈæst , bˈæd ˈɪnsˌɛkts kʊd sˈʌmtˌImz ˈit ðə fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "But now, some of these buildings have a smart AI system (系统).",
+   "key": "05d054a3",
+   "text": "But now, some of these buildings have a smart AI system.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/05d054a3.opus",
+   "ps": "bˌʌt nˈW , sˌʌm ʌv ðiz bˈɪldɪŋz hæv ɐ smˈɑɹt ˈAˌI sˈɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This computer system watches the food 24 hours a day.",
+   "key": "b5bb81d3",
+   "text": "This computer system watches the food 24 hours a day.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b5bb81d3.opus",
+   "ps": "ðˌɪs kəmpjˈuTəɹ sˈɪstəm wˈɑʧᵻz ðə fˈud twˈɛnti fˈɔɹ ˈWəɹz ɐ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "If it sees any problems, it sends an alarm.",
+   "key": "b332c883",
+   "text": "If it sees any problems, it sends an alarm.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b332c883.opus",
+   "ps": "ˌɪf ɪt sˈiz ˈɛni pɹˈɑbləmz , ɪt sˈɛndz ɐn əlˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This is like having a clever robot guard that keeps the food safe and clean.",
+   "key": "40522017",
+   "text": "This is like having a clever robot guard that keeps the food safe and clean.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/40522017.opus",
+   "ps": "ðˌɪs ɪz lˈIk hˈævɪŋ ɐ klˈɛvəɹ ɹˈObˌɑt ɡˈɑɹd ðæt kˈips ðə fˈud sˈAf ænd klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "There is also smart technology for preparing the food.",
+   "key": "d00e401d",
+   "text": "There is also smart technology for preparing the food.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d00e401d.opus",
+   "ps": "ðˌɛɹ ɪz ˈɔlsO smˈɑɹt tɛknˈɑləʤi fɔɹ pɹɪpˈɛɹɪŋ ðə fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "For example, when we get rice from the fields, it has a brown coat that we need to take off.",
+   "key": "85f1020a",
+   "text": "For example, when we get rice from the fields, it has a brown coat that we need to take off.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/85f1020a.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , wˌɛn wi ɡɛt ɹˈIs fɹʌm ðə fˈildz , ɪt hæz ɐ bɹˈWn kˈOt ðæt wi nˈid tə tˈAk ˈɔf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A company in China has found a new way to do this.",
+   "key": "d4a31f8f",
+   "text": "A company in China has found a new way to do this.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d4a31f8f.opus",
+   "ps": "ɐ kˈʌmpᵊni ɪn ʧˈInə hæz fˈWnd ɐ nˈu wˈA tə dˈu ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Their special machines can take off the coat very carefully.",
+   "key": "64124f4f",
+   "text": "Their special machines can take off the coat very carefully.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/64124f4f.opus",
+   "ps": "ðˌɛɹ spˈɛʃᵊl məʃˈinz kæn tˈAk ˈɔf ðə kˈOt vˈɛɹi kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This method wastes less rice and can produce 32 kilograms more rice for every ton.",
+   "key": "72429049",
+   "text": "This method wastes less rice and can produce 32 kilograms more rice for every ton.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/72429049.opus",
+   "ps": "ðˌɪs mˈɛθəd wˈAsts lˈɛs ɹˈIs ænd kæn pɹədˈus θˈɜɹTi tˈu kˈɪləɡɹˌæmz mˈɔɹ ɹˈIs fɔɹ ˈɛvəɹi tˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It is like peeling an apple perfectly, so that you can eat more of it.",
+   "key": "282e1e8d",
+   "text": "It is like peeling an apple perfectly, so that you can eat more of it.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/282e1e8d.opus",
+   "ps": "ˌɪt ɪz lˈIk pˈilɪŋ ɐn ˈæpᵊl pˈɜɹfəktli , sˌO ðæt ju kæn ˈit mˈɔɹ ʌv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "These new ideas show that farming is not just about working in the fields.",
+   "key": "fde4fa28",
+   "text": "These new ideas show that farming is not just about working in the fields.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/fde4fa28.opus",
+   "ps": "ðˌiz nˈu Idˈiəz ʃˈO ðæt fˈɑɹmɪŋ ɪz nˌɑt ʤˈʌst əbˈWt wˈɜɹkɪŋ ɪn ðə fˈildz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It is also about using science and technology to solve problems.",
+   "key": "6d37efcb",
+   "text": "It is also about using science and technology to solve problems.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6d37efcb.opus",
+   "ps": "ˌɪt ɪz ˈɔlsO əbˈWt jˈuzɪŋ sˈIəns ænd tɛknˈɑləʤi tə sˈɑlv pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "If we are smart about how we grow, keep, and prepare our food, we can make sure that every grain is used well.",
+   "key": "70d7e6d1",
+   "text": "If we are smart about how we grow, keep, and prepare our food, we can make sure that every grain is used well.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/70d7e6d1.opus",
+   "ps": "ˌɪf wi ɑɹ smˈɑɹt əbˈWt hˌW wi ɡɹˈO , kˈip , ænd pɹipˈɛɹ ˌWəɹ fˈud , wi kæn mˌAk ʃˈʊɹ ðæt ˈɛvəɹi ɡɹˈAn ɪz jˈuzd wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This is a great way to help feed more people and take care of our world.",
+   "key": "37d3df48",
+   "text": "This is a great way to help feed more people and take care of our world.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/37d3df48.opus",
+   "ps": "ðˌɪs ɪz ɐ ɡɹˈAt wˈA tə hˈɛlp fˈid mˈɔɹ pˈipᵊl ænd tˈAk kˈɛɹ ʌv ˌWəɹ wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "How Artificial Light Affects City Birds",
+   "key": "1a8f8a0c",
+   "text": "How Artificial Light Affects City Birds.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/1a8f8a0c.opus",
+   "ps": "hˌW ˌɑɹTəfˈɪʃᵊl lˈIt əfˈɛkts sˈɪTi bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "A new study shows that birds in cities stay active longer because of artificial (人为的) light.",
+   "key": "ffdefa4d",
+   "text": "A new study shows that birds in cities stay active longer because of artificial light.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/ffdefa4d.opus",
+   "ps": "ɐ nˈu stˈʌdi ʃˈOz ðæt bˈɜɹdz ɪn sˈɪTiz stˈA ˈæktɪv lˈɔŋɡəɹ bəkˈʌz ʌv ˌɑɹTəfˈɪʃᵊl lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It found that birds in bright city areas sing for more time each day than those in the quiet countryside.",
+   "key": "09235e1b",
+   "text": "It found that birds in bright city areas sing for more time each day than those in the quiet countryside.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/09235e1b.opus",
+   "ps": "ˌɪt fˈWnd ðæt bˈɜɹdz ɪn bɹˈIt sˈɪTi ˈɛɹiəz sˈɪŋ fɔɹ mˈɔɹ tˈIm ˈiʧ dˈA ðən ðOz ɪn ðə kwˈIət kˈʌntɹisˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Light pollution comes from street lights, buildings, and cars.",
+   "key": "6da8cb65",
+   "text": "Light pollution comes from street lights, buildings, and cars.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6da8cb65.opus",
+   "ps": "lˈIt pəlˈuʃən kˈʌmz fɹʌm stɹˈit lˈIts , bˈɪldɪŋz , ænd kˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This brightens the natural darkness and can fool animals into thinking it is daytime for longer than it is.",
+   "key": "aff9b46e",
+   "text": "This brightens the natural darkness and can fool animals into thinking it is daytime for longer than it is.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/aff9b46e.opus",
+   "ps": "ðˌɪs bɹˈItnz ðə nˈæʧəɹᵊl dˈɑɹknəs ænd kæn fˈul ˈænəmᵊlz ˈɪntu θˈɪŋkɪŋ ɪt ɪz dˈAtˌIm fɔɹ lˈɔŋɡəɹ ðən ɪt ɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Scientists studied more than four million bird calls from BirdWeather, a citizen-science project (one where the public gathers the information).",
+   "key": "a51d1b65",
+   "text": "Scientists studied more than four million bird calls from BirdWeather, a citizen-science project (one where the public gathers the information).",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a51d1b65.opus",
+   "ps": "sˈIəntɪsts stˈʌdid mˈɔɹ ðən fˈɔɹ mˈɪljᵊn bˈɜɹd kˈɔlz fɹʌm bˌɜɹdwˈɛðəɹ , ɐ sˈɪTəzᵊnsˌIəns pɹˈɑʤˌɛkt ( wˈʌn wˌɛɹ ðə pˈʌblɪk ɡˈæðəɹz ði ˌɪnfəɹmˈAʃən ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "People send in recordings of birdsong and BirdWeather uses artificial intelligence (AI) to recognise the sounds they send.",
+   "key": "096fe675",
+   "text": "People send in recordings of birdsong and BirdWeather uses artificial intelligence (AI) to recognise the sounds they send.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/096fe675.opus",
+   "ps": "pˈipᵊl sˈɛnd ˈɪn ɹəkˈɔɹdɪŋz ʌv bˈɜɹdsˌɔŋ ænd bˌɜɹdwˈɛðəɹ jˈuzᵻz ˌɑɹTəfˈɪʃᵊl ɪntˈɛləʤᵊns ( ˈAˌI ) tə ɹˈɛkəɡnˌIz ðə sˈWndz ðA sˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Then it uses that information to study birds' behaviour and population changes.",
+   "key": "c0afd8e7",
+   "text": "Then it uses that information to study birds' behaviour and population changes.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c0afd8e7.opus",
+   "ps": "ðˈɛn ɪt jˈuzᵻz ðˈæt ˌɪnfəɹmˈAʃən tə stˈʌdi bˈɜɹdz bəhˈAvjəɹ ænd pˌɑpjəlˈAʃən ʧˈAnʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The information that users sent in was compared with survey of light pollution taken from images collected by satellites (卫星) in space.",
+   "key": "502bd992",
+   "text": "The information that users sent in was compared with survey of light pollution taken from images collected by satellites in space.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/502bd992.opus",
+   "ps": "ði ˌɪnfəɹmˈAʃən ðæt jˈuzəɹz sˈɛnt ˈɪn wʌz kəmpˈɛɹd wɪð sˈɜɹvˌA ʌv lˈIt pəlˈuʃən tˈAkən fɹʌm ˈɪmɪʤᵻz kəlˈɛktᵻd bI sˈæTᵊlˌIts ɪn spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Researchers listened to birdsong from the mornings and evenings when the birds were most active.",
+   "key": "79102f8e",
+   "text": "Researchers listened to birdsong from the mornings and evenings when the birds were most active.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/79102f8e.opus",
+   "ps": "ɹəsˈɜɹʧəɹz lˈɪsᵊnd tə bˈɜɹdsˌɔŋ fɹʌm ðə mˈɔɹnɪŋz ænd ˈivnɪŋz wˌɛn ðə bˈɜɹdz wɜɹ mˈOst ˈæktɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They found that birds in towns or cities, which have lots of light pollution, sing for an average of 50 minutes longer every day.",
+   "key": "8e6941b5",
+   "text": "They found that birds in towns or cities, which have lots of light pollution, sing for an average of 50 minutes longer every day.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/8e6941b5.opus",
+   "ps": "ðˌA fˈWnd ðæt bˈɜɹdz ɪn tˈWnz ɔɹ sˈɪTiz , wˌɪʧ hæv lˈɑts ʌv lˈIt pəlˈuʃən , sˈɪŋ fɔɹ ɐn ˈævəɹɪʤ ʌv fˈɪfti mˈɪnəts lˈɔŋɡəɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They start about 20 minutes earlier in the morning and then continue for about 30 minutes more in the evening.",
+   "key": "67324ddd",
+   "text": "They start about 20 minutes earlier in the morning and then continue for about 30 minutes more in the evening.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/67324ddd.opus",
+   "ps": "ðˌA stˈɑɹt əbˈWt twˈɛnti mˈɪnəts ˈɜɹliəɹ ɪn ðə mˈɔɹnɪŋ ænd ðˈɛn kəntˈɪnju fɔɹ əbˈWt θˈɜɹTi mˈɪnəts mˈɔɹ ɪn ði ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Not all birds act in the same way toward artificial light.",
+   "key": "126d53d1",
+   "text": "Not all birds act in the same way toward artificial light.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/126d53d1.opus",
+   "ps": "nˌɑt ˈɔl bˈɜɹdz ˈækt ɪn ðə sˈAm wˈA tˈɔɹd ˌɑɹTəfˈɪʃᵊl lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Birds with relatively larger eyes seemed more sensitive (敏感的) to it.",
+   "key": "837ad4bc",
+   "text": "Birds with relatively larger eyes seemed more sensitive to it.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/837ad4bc.opus",
+   "ps": "bˈɜɹdz wɪð ɹˈɛləTəvli lˈɑɹʤəɹ ˈIz sˈimd mˈɔɹ sˈɛnsəTɪv tʊ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "American robins, Australian magpie-larks and European goldfinches remain active for a longer time each day than average, while small-eyed birds such as sparrows (麻雀) showed less change.",
+   "key": "77c007c6",
+   "text": "American robins, Australian magpie-larks and European goldfinches remain active for a longer time each day than average, while small-eyed birds such as sparrows showed less change.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/77c007c6.opus",
+   "ps": "əmˈɛɹəkᵊn ɹˈɑbənz , ɔstɹˈAljən mˈæɡpˌIlˌɑɹks ænd jˌʊɹəpˈiən ɡˈOldfˌɪnʧᵻz ɹəmˈAn ˈæktɪv fɔɹ ɐ lˈɔŋɡəɹ tˈIm ˈiʧ dˈA ðən ˈævəɹɪʤ , wˌIl smˈɔlˌId bˈɜɹdz sˈʌʧ æz spˈɛɹOz ʃˈOd lˈɛs ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "However, not all birds act the same.",
+   "key": "d0b1c15e",
+   "text": "However, not all birds act the same.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d0b1c15e.opus",
+   "ps": "hWˈɛvəɹ , nˌɑt ˈɔl bˈɜɹdz ˈækt ðə sˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "More study is needed into how birds are influenced.",
+   "key": "468ac353",
+   "text": "More study is needed into how birds are influenced.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/468ac353.opus",
+   "ps": "mˈɔɹ stˈʌdi ɪz nˈidᵻd ˈɪntu hˌW bˈɜɹdz ɑɹ ˈɪnflʊənst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For example, Dr Brent Pease from Southern Illinois University, said it was unclear if less sleep time is bad for birds.",
+   "key": "d04d99e7",
+   "text": "For example, Dr Brent Pease from Southern Illinois University, said it was unclear if less sleep time is bad for birds.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d04d99e7.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , dˈɑktəɹ bɹˈɛnt pˈiz fɹʌm sˈʌðəɹn ˌɪlənˈY jˌunəvˈɜɹsəTi , sˈɛd ɪt wʌz ˌʌnklˈɪɹ ɪf lˈɛs slˈip tˈIm ɪz bˈæd fɔɹ bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "He pointed out that \"they have developed interesting strategies to deal with loss of sleep during migratory (迁徙的) periods.\"",
+   "key": "18dc7c0a",
+   "text": "He pointed out that \"they have developed interesting strategies to deal with loss of sleep during migratory periods.\"",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/18dc7c0a.opus",
+   "ps": "hˌi pˈYntᵻd ˈWt ðæt “ ðA hæv dəvˈɛləpt ˈɪntɹəstɪŋ stɹˈæTəʤiz tə dˈil wɪð lˈɔs ʌv slˈip dˈʊɹɪŋ mˈIɡɹətˌɔɹi pˈɪɹiədz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Why Most Cats Don't Like Water",
+   "key": "a759055d",
+   "text": "Why Most Cats Don't Like Water.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a759055d.opus",
+   "ps": "wˌI mˈOst kˈæts dˈOnt lˈIk wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "While surfing the internet, you might have seen videos of cats taking a shower.",
+   "key": "b102451a",
+   "text": "While surfing the internet, you might have seen videos of cats taking a shower.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b102451a.opus",
+   "ps": "wˌIl sˈɜɹfɪŋ ði ˈɪntəɹnˌɛt , ju mˌIt hæv sˈin vˈɪdiOz ʌv kˈæts tˈAkɪŋ ɐ ʃˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Most cats fight or look unhappy.",
+   "key": "d1359acc",
+   "text": "Most cats fight or look unhappy.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d1359acc.opus",
+   "ps": "mˈOst kˈæts fˈIt ɔɹ lˈʊk ˌʌnhˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Have you ever wondered why most cats don't like water?",
+   "key": "e52032a3",
+   "text": "Have you ever wondered why most cats don't like water?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/e52032a3.opus",
+   "ps": "hˌæv ju ˈɛvəɹ wˈʌndəɹd wˌI mˈOst kˈæts dˈOnt lˈIk wˈɔTəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Evolution (进化) may be the first reason.",
+   "key": "b1150771",
+   "text": "Evolution may be the first reason.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b1150771.opus",
+   "ps": "ˌɛvəlˈuʃən mˈA bi ðə fˈɜɹst ɹˈizᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Different from dogs, cats haven't changed much over the past 10,000 years.",
+   "key": "1420f768",
+   "text": "Different from dogs, cats haven't changed much over the past 10,000 years.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/1420f768.opus",
+   "ps": "dˈɪfəɹənt fɹʌm dˈɔɡz , kˈæts hˈævᵊnt ʧˈAnʤd mˈʌʧ ˈOvəɹ ðə pˈæst tˈɛn θˈWzᵊnd jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "They still act a lot like their ancestor, the African wildcat.",
+   "key": "cdd580d2",
+   "text": "They still act a lot like their ancestor, the African wildcat.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/cdd580d2.opus",
+   "ps": "ðˌA stˈɪl ˈækt ɐ lˈɑt lˈIk ðɛɹ ˈænsˌɛstəɹ , ði ˈæfɹəkən wˈIldkˌæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"African wildcats are typically going to be hunting on land.",
+   "key": "94921326",
+   "text": "\"African wildcats are typically going to be hunting on land.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/94921326.opus",
+   "ps": "“ ˈæfɹəkən wˈIldkˌæts ɑɹ tˈɪpəkᵊli ɡˈOɪŋ tə bi hˈʌntɪŋ ˌɔn lˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "So they didn't really develop the habit of being in the water,\" cat expert Kristyn Vitale told Popular Science.",
+   "key": "73725fcc",
+   "text": "So they didn't really develop the habit of being in the water,\" cat expert Kristyn Vitale told Popular Science.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/73725fcc.opus",
+   "ps": "sˌO ðA dˈɪdᵊnt ɹˈiᵊli dəvˈɛləp ðə hˈæbət ʌv bˈiɪŋ ɪn ðə wˈɔTəɹ , ” kˈæt ˈɛkspˌɜɹt kɹˈɪstɪn vɪtˈɑli tˈOld pˈɑpjələɹ sˈIəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "So it makes sense that today's cats don't jump into pools with much excitement.",
+   "key": "c5bc1320",
+   "text": "So it makes sense that today's cats don't jump into pools with much excitement.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c5bc1320.opus",
+   "ps": "sˌO ɪt mˌAks sˈɛns ðæt tədˈAz kˈæts dˈOnt ʤˈʌmp ˈɪntu pˈulz wɪð mˈʌʧ ɪksˈItmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Being wet may also influence cats' senses.",
+   "key": "9176666a",
+   "text": "Being wet may also influence cats' senses.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/9176666a.opus",
+   "ps": "bˈiɪŋ wˈɛt mˈA ˈɔlsO ˈɪnflʊəns kˈæts sˈɛnsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Jennifer Vonk, a cat expert from Oakland University, said that cats find being wet uncomfortable, and it can mess with their sense of smell.",
+   "key": "3d4fe21d",
+   "text": "Jennifer Vonk, a cat expert from Oakland University, said that cats find being wet uncomfortable, and it can mess with their sense of smell.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3d4fe21d.opus",
+   "ps": "ʤˈɛnɪfəɹ vˈɔŋk , ɐ kˈæt ˈɛkspˌɜɹt fɹʌm ˈOklənd jˌunəvˈɜɹsəTi , sˈɛd ðæt kˈæts fˈInd bˈiɪŋ wˈɛt ˌʌnkˈʌmfəɹTəbᵊl , ænd ɪt kæn mˈɛs wɪð ðɛɹ sˈɛns ʌv smˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Water can hide a cat's natural smell, making them upset.",
+   "key": "f8d49d01",
+   "text": "Water can hide a cat's natural smell, making them upset.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f8d49d01.opus",
+   "ps": "wˈɔTəɹ kæn hˈId ɐ kˈæts nˈæʧəɹᵊl smˈɛl , mˈAkɪŋ ðˌɛm ˌʌpsˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "It may also bring new smells they don't like, like the chemicals (化学物质) in tap water.",
+   "key": "0b9c5dbc",
+   "text": "It may also bring new smells they don't like, like the chemicals in tap water.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/0b9c5dbc.opus",
+   "ps": "ˌɪt mˈA ˈɔlsO bɹˈɪŋ nˈu smˈɛlz ðA dˈOnt lˈIk , lˈIk ðə kˈɛməkᵊlz ɪn tˈæp wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "On the other hand, getting wet may throw off a cat's balance.",
+   "key": "47524c73",
+   "text": "On the other hand, getting wet may throw off a cat's balance.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/47524c73.opus",
+   "ps": "ˌɔn ði ˈʌðəɹ hˈænd , ɡˈɛTɪŋ wˈɛt mˈA θɹˈO ˈɔf ɐ kˈæts bˈæləns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "For example, whiskers (胡须) help cats explore their surroundings and find their way.",
+   "key": "53cb30a1",
+   "text": "For example, whiskers help cats explore their surroundings and find their way.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/53cb30a1.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , wˈɪskəɹz hˈɛlp kˈæts ɪksplˈɔɹ ðɛɹ səɹˈWndɪŋz ænd fˈInd ðɛɹ wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "When whiskers get wet, cats might not sense movements.",
+   "key": "52aa4a2e",
+   "text": "When whiskers get wet, cats might not sense movements.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/52aa4a2e.opus",
+   "ps": "wˌɛn wˈɪskəɹz ɡɛt wˈɛt , kˈæts mˌIt nˌɑt sˈɛns mˈuvmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"In general, cats do not need to be given a bath by their owners,\" US professor Alison Diesel told VMBS News.",
+   "key": "e03b4bce",
+   "text": "\"In general, cats do not need to be given a bath by their owners,\" US professor Alison Diesel told VMBS News.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/e03b4bce.opus",
+   "ps": "“ ɪn ʤˈɛnəɹəl , kˈæts dˈu nˌɑt nˈid tə bi ɡˈɪvən ɐ bˈæθ bI ðɛɹ ˈOnəɹz , ” jˌuˈɛs pɹəfˈɛsəɹ ˈælɪsən dˈizᵊl tˈOld vˌiˌɛmbˌiˈɛs nˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "She explained that cats can clean themselves.",
+   "key": "1ce724e4",
+   "text": "She explained that cats can clean themselves.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/1ce724e4.opus",
+   "ps": "ʃˌi ɪksplˈAnd ðæt kˈæts kæn klˈin ðəmsˈɛlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Taking showers may also harm cats, which can influence the human-animal relationship.",
+   "key": "afe5ca5c",
+   "text": "Taking showers may also harm cats, which can influence the human-animal relationship.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/afe5ca5c.opus",
+   "ps": "tˈAkɪŋ ʃˈWəɹz mˈA ˈɔlsO hˈɑɹm kˈæts , wˌɪʧ kæn ˈɪnflʊəns ðə hjˌumənˈænəmᵊl ɹəlˈAʃənʃˌɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "The Robot Show",
+   "key": "3eadb8dd",
+   "text": "The Robot Show.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3eadb8dd.opus",
+   "ps": "ðə ɹˈObˌɑt ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Weiwei: Hi, Mark! The robot show is starting today.",
+   "key": "1604c407",
+   "text": "Weiwei: Hi, Mark! The robot show is starting today.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/1604c407.opus",
+   "ps": "wˌAwˈA : hˈI , mˈɑɹk ! ðə ɹˈObˌɑt ʃˈO ɪz stˈɑɹTɪŋ tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Mark: Really? Are there any new kinds of robots?",
+   "key": "ce20a9ac",
+   "text": "Mark: Really? Are there any new kinds of robots?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/ce20a9ac.opus",
+   "ps": "mˈɑɹk : ɹˈiᵊli ? ˌɑɹ ðɛɹ ˈɛni nˈu kˈIndz ʌv ɹˈObˌɑts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Weiwei: Of course! A new home robot named \"Lingbao\" can understand your feelings.",
+   "key": "aba24959",
+   "text": "Weiwei: Of course! A new home robot named \"Lingbao\" can understand your feelings.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/aba24959.opus",
+   "ps": "wˌAwˈA : ˌʌv kˈɔɹs ! ɐ nˈu hˈOm ɹˈObˌɑt nˈAmd “ lˌiŋbˈW ” kæn ˌʌndəɹstˈænd jʊɹ fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Mark: That sounds amazing! Can even a machine understand our feelings? How does it do that?",
+   "key": "d144bc36",
+   "text": "Mark: That sounds amazing! Can even a machine understand our feelings? How does it do that?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d144bc36.opus",
+   "ps": "mˈɑɹk : ðˈæt sˈWndz əmˈAzɪŋ ! kˌæn ˈivən ɐ məʃˈin ˌʌndəɹstˈænd ˌWəɹ fˈilɪŋz ? hˌW dˈʌz ɪt dˈu ðˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Weiwei: By remembering your habits. For example, if you always listen to music after school, the music player will turn itself on.",
+   "key": "1fc6e3ce",
+   "text": "Weiwei: By remembering your habits. For example, if you always listen to music after school, the music player will turn itself on.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/1fc6e3ce.opus",
+   "ps": "wˌAwˈA : bˌI ɹᵻmˈɛmbəɹɪŋ jʊɹ hˈæbəts . fˌɔɹ ɪɡzˈæmpəl , ɪf ju ˈɔlwˌAz lˈɪsᵊn tə mjˈuzɪk ˈæftəɹ skˈul , ðə mjˈuzɪk plˈAəɹ wɪl tˈɜɹn ɪtsˈɛlf ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Mark: Wow, it's like a real friend! Anything else?",
+   "key": "a261d8ff",
+   "text": "Mark: Wow, it's like a real friend! Anything else?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a261d8ff.opus",
+   "ps": "mˈɑɹk : wˈW , ɪts lˈIk ɐ ɹˈiᵊl fɹˈɛnd ! ˈɛniθˌɪŋ ˈɛls ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Weiwei: A robot can now help patients learn to walk again. They're changing our lives.",
+   "key": "6ee072bf",
+   "text": "Weiwei: A robot can now help patients learn to walk again. They're changing our lives.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6ee072bf.opus",
+   "ps": "wˌAwˈA : ɐ ɹˈObˌɑt kæn nˈW hˈɛlp pˈAʃənts lˈɜɹn tə wˈɔk əɡˈɛn . ðˌɛɹ ʧˈAnʤɪŋ ˌWəɹ lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Mark: That's truly meaningful.",
+   "key": "9f6aed2f",
+   "text": "Mark: That's truly meaningful.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/9f6aed2f.opus",
+   "ps": "mˈɑɹk : ðˈæts tɹˈuli mˈinɪŋfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Weiwei: Can common families own these robots?",
+   "key": "cbd10a9b",
+   "text": "Weiwei: Can common families own these robots?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/cbd10a9b.opus",
+   "ps": "wˌAwˈA : kˌæn kˈɑmən fˈæmᵊliz ˈOn ðiz ɹˈObˌɑts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Mark: It is a challenge, but it's getting better.",
+   "key": "870a5971",
+   "text": "Mark: It is a challenge, but it's getting better.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/870a5971.opus",
+   "ps": "mˈɑɹk : ˌɪt ɪz ɐ ʧˈælənʤ , bˌʌt ɪts ɡˈɛTɪŋ bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Weiwei: It seems robots will be our helpful partners in the future.",
+   "key": "d7a4e3d3",
+   "text": "Weiwei: It seems robots will be our helpful partners in the future.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d7a4e3d3.opus",
+   "ps": "wˌAwˈA : ˌɪt sˈimz ɹˈObˌɑts wɪl bi ˌWəɹ hˈɛlpfᵊl pˈɑɹtnəɹz ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Mark: I agree with you. Let's go and see the future for ourselves!",
+   "key": "3ada3117",
+   "text": "Mark: I agree with you. Let's go and see the future for ourselves!",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3ada3117.opus",
+   "ps": "mˈɑɹk : ˌI əɡɹˈi wɪð ju . lˈɛts ɡˌO ænd sˈi ðə fjˈuʧəɹ fɔɹ Wɹsˈɛlvz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The Birthday Gift That Shaped Lin's Life",
+   "key": "a885f52e",
+   "text": "The Birthday Gift That Shaped Lin's Life.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a885f52e.opus",
+   "ps": "ðə bˈɜɹθdˌA ɡˈɪft ðˌæt ʃˈApt lˈinz lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "For his eleventh birthday, Lin was given a gift that would shape his life.",
+   "key": "09e5e0e5",
+   "text": "For his eleventh birthday, Lin was given a gift that would shape his life.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/09e5e0e5.opus",
+   "ps": "fˌɔɹ hɪz əlˈɛvənθ bˈɜɹθdˌA , lˈin wʌz ɡˈɪvən ɐ ɡˈɪft ðæt wʊd ʃˈAp hɪz lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "On that day his father took him to the Children's Activity Centre and said he could choose any course that interested him.",
+   "key": "12a83b4d",
+   "text": "On that day his father took him to the Children's Activity Centre and said he could choose any course that interested him.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/12a83b4d.opus",
+   "ps": "ˌɔn ðˈæt dˈA hɪz fˈɑðəɹ tˈʊk hˌɪm tə ðə ʧˈɪldɹᵊnz æktˈɪvəTi sˈɛntəɹ ænd sˈɛd hi kʊd ʧˈuz ˈɛni kˈɔɹs ðæt ˈɪntɹəstᵻd hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was just one requirement: Lin would have to promise to study it for at least one year.",
+   "key": "17c7abe0",
+   "text": "There was just one requirement: Lin would have to promise to study it for at least one year.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/17c7abe0.opus",
+   "ps": "ðˌɛɹ wʌz ʤˈʌst wˈʌn ɹəkwˈIəɹmᵊnt : lˈin wʊd hæv tə pɹˈɑməs tə stˈʌdi ɪt fɔɹ æt lˈist wˈʌn jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "To that point Lin had had many hobbies, but none kept his interest for more than a week or two.",
+   "key": "c75d6895",
+   "text": "To that point Lin had had many hobbies, but none kept his interest for more than a week or two.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c75d6895.opus",
+   "ps": "tə ðˈæt pˈYnt lˈin hæd hæd mˈɛni hˈɑbiz , bˌʌt nˈʌn kˈɛpt hɪz ˈɪntɹəst fɔɹ mˈɔɹ ðən ɐ wˈik ɔɹ tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His mum once gave him a bag of stamps to encourage stamp collecting.",
+   "key": "c2f39357",
+   "text": "His mum once gave him a bag of stamps to encourage stamp collecting.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c2f39357.opus",
+   "ps": "hˌɪz mˈʌm wˈʌns ɡˈAv hˌɪm ɐ bˈæɡ ʌv stˈæmps tʊ ɪnkˈɜɹɪʤ stˈæmp kəlˈɛktɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That hobby lasted a week.",
+   "key": "479ae6f8",
+   "text": "That hobby lasted a week.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/479ae6f8.opus",
+   "ps": "ðˈæt hˈɑbi lˈæstᵻd ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Then his father got him some paints.",
+   "key": "063eb575",
+   "text": "Then his father got him some paints.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/063eb575.opus",
+   "ps": "ðˈɛn hɪz fˈɑðəɹ ɡɑt hˌɪm sˌʌm pˈAnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Those paints were now under his bed, still unopened.",
+   "key": "954bdfd5",
+   "text": "Those paints were now under his bed, still unopened.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/954bdfd5.opus",
+   "ps": "ðˌOz pˈAnts wɜɹ nˈW ˈʌndəɹ hɪz bˈɛd , stˈɪl ˌʌnˈOpənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This time Lin's parents would let him decide.",
+   "key": "f5bbdab6",
+   "text": "This time Lin's parents would let him decide.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f5bbdab6.opus",
+   "ps": "ðˌɪs tˈIm lˈinz pˈɛɹᵊnts wʊd lˈɛt hˌɪm dəsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lin's eyes moved down the noticeboard and stopped at \"Photography\".",
+   "key": "755fcdcc",
+   "text": "Lin's eyes moved down the noticeboard and stopped at \"Photography\".",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/755fcdcc.opus",
+   "ps": "lˈinz ˈIz mˈuvd dˌWn ðə nˈOTɪsbˌɔɹd ænd stˈɑpt æt “ fətˈɑɡɹəfi ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He liked the idea of taking beautiful pictures, but the notice said that each student needed their own camera.",
+   "key": "a4883f1c",
+   "text": "He liked the idea of taking beautiful pictures, but the notice said that each student needed their own camera.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a4883f1c.opus",
+   "ps": "hˌi lˈIkt ði Idˈiə ʌv tˈAkɪŋ bjˈuTəfəl pˈɪkʧəɹz , bˌʌt ðə nˈOTəs sˈɛd ðæt ˈiʧ stˈudᵊnt nˈidᵻd ðɛɹ ˈOn kˈæməɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although Lin's family weren't poor, they weren't rich either, and a camera cost a lot of money.",
+   "key": "416c3c96",
+   "text": "Although Lin's family weren't poor, they weren't rich either, and a camera cost a lot of money.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/416c3c96.opus",
+   "ps": "ɔlðˈO lˈinz fˈæmᵊli wˌɜɹnt pˈʊɹ , ðA wˌɜɹnt ɹˈɪʧ ˈiðəɹ , ænd ɐ kˈæməɹə kˈɔst ɐ lˈɑt ʌv mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Knowing a camera was more than his family could easily afford (买得起), he continued looking down the noticeboard for other courses.",
+   "key": "c650a99c",
+   "text": "Knowing a camera was more than his family could easily afford, he continued looking down the noticeboard for other courses.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c650a99c.opus",
+   "ps": "nˈOɪŋ ɐ kˈæməɹə wʌz mˈɔɹ ðən hɪz fˈæmᵊli kʊd ˈizᵊli əfˈɔɹd , hi kəntˈɪnjud lˈʊkɪŋ dˌWn ðə nˈOTɪsbˌɔɹd fɔɹ ˈʌðəɹ kˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The next course to catch his eye was \"Cooking\".",
+   "key": "8e499f3e",
+   "text": "The next course to catch his eye was \"Cooking\".",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/8e499f3e.opus",
+   "ps": "ðə nˈɛkst kˈɔɹs tə kˈæʧ hɪz ˈI wʌz “ kˈʊkɪŋ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It sounded like something he would enjoy: inexpensive and convenient.",
+   "key": "06e654c8",
+   "text": "It sounded like something he would enjoy: inexpensive and convenient.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/06e654c8.opus",
+   "ps": "ˌɪt sˈWndᵻd lˈIk sˈʌmθˌɪŋ hi wʊd ɪnʤˈY : ˌɪnɪkspˈɛnsɪv ænd kənvˈinjənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It could be done alone and it was also creative.",
+   "key": "e95a9ece",
+   "text": "It could be done alone and it was also creative.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/e95a9ece.opus",
+   "ps": "ˌɪt kʊd bi dˈʌn əlˈOn ænd ɪt wʌz ˈɔlsO kɹiˈATɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His dad agreed although he had doubts.",
+   "key": "6d5ff9f1",
+   "text": "His dad agreed although he had doubts.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6d5ff9f1.opus",
+   "ps": "hˌɪz dˈæd əɡɹˈid ɔlðˈO hi hæd dˈWts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Much to his parents' surprise, Lin kept his promise.",
+   "key": "e52d411a",
+   "text": "Much to his parents' surprise, Lin kept his promise.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/e52d411a.opus",
+   "ps": "mˈʌʧ tə hɪz pˈɛɹᵊnts səɹpɹˈIz , lˈin kˈɛpt hɪz pɹˈɑməs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He studied cooking at the centre every Saturday, and practised at home, making delicious meals for his family.",
+   "key": "c3d78ab6",
+   "text": "He studied cooking at the centre every Saturday, and practised at home, making delicious meals for his family.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c3d78ab6.opus",
+   "ps": "hˌi stˈʌdid kˈʊkɪŋ æt ðə sˈɛntəɹ ˈɛvəɹi sˈæTəɹdˌA , ænd pɹˈæktəst æt hˈOm , mˈAkɪŋ dəlˈɪʃəs mˈilz fɔɹ hɪz fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lin got great satisfaction from the pleasure his food brought to others.",
+   "key": "a80e6bba",
+   "text": "Lin got great satisfaction from the pleasure his food brought to others.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a80e6bba.opus",
+   "ps": "lˈin ɡɑt ɡɹˈAt sˌæTəsfˈækʃən fɹʌm ðə plˈɛʒəɹ hɪz fˈud bɹˈɔt tʊ ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The months turned to years but his love for cooking never changed.",
+   "key": "f49132ec",
+   "text": "The months turned to years but his love for cooking never changed.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f49132ec.opus",
+   "ps": "ðə mˈʌnθs tˈɜɹnd tə jˈɪɹz bˌʌt hɪz lˈʌv fɔɹ kˈʊkɪŋ nˈɛvəɹ ʧˈAnʤd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Now Lin is an adult and runs a successful restaurant.",
+   "key": "3cc79f00",
+   "text": "Now Lin is an adult and runs a successful restaurant.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3cc79f00.opus",
+   "ps": "nˈW lˈin ɪz ɐn ədˈʌlt ænd ɹˈʌnz ɐ səksˈɛsfᵊl ɹˈɛstəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When customers say they enjoy his meals, he still gets the same pleasure he did as a child, and remembers the special gift he received all those years ago.",
+   "key": "963481f5",
+   "text": "When customers say they enjoy his meals, he still gets the same pleasure he did as a child, and remembers the special gift he received all those years ago.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/963481f5.opus",
+   "ps": "wˌɛn kˈʌstəməɹz sˈA ðA ɪnʤˈY hɪz mˈilz , hi stˈɪl ɡɛts ðə sˈAm plˈɛʒəɹ hi dˈɪd æz ɐ ʧˈIld , ænd ɹəmˈɛmbəɹz ðə spˈɛʃᵊl ɡˈɪft hi ɹəsˈivd ˈɔl ðOz jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The True Prize Is the Journey Itself",
+   "key": "08d3123e",
+   "text": "The True Prize Is the Journey Itself.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/08d3123e.opus",
+   "ps": "ðə tɹˈu pɹˈIz ˌɪz ðə ʤˈɜɹni ɪtsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Every day after school, Ethan would rush home, play his guitar and lose himself in the music.",
+   "key": "c89e851d",
+   "text": "Every day after school, Ethan would rush home, play his guitar and lose himself in the music.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c89e851d.opus",
+   "ps": "ˈɛvəɹi dˈA ˈæftəɹ skˈul , ˈiθən wʊd ɹˈʌʃ hˈOm , plˈA hɪz ɡətˈɑɹ ænd lˈuz hɪmsˈɛlf ɪn ðə mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Playing was his greatest joy.",
+   "key": "cf0f6ad1",
+   "text": "Playing was his greatest joy.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/cf0f6ad1.opus",
+   "ps": "plˈAɪŋ wʌz hɪz ɡɹˈATᵻst ʤˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "One day, there would be a local talent show in his town.",
+   "key": "db225e8f",
+   "text": "One day, there would be a local talent show in his town.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/db225e8f.opus",
+   "ps": "wˈʌn dˈA , ðɛɹ wʊd bi ɐ lˈOkəl tˈælənt ʃˈO ɪn hɪz tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Ethan decided to join, but soon he started to worry.",
+   "key": "c90df17a",
+   "text": "Ethan decided to join, but soon he started to worry.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c90df17a.opus",
+   "ps": "ˈiθən dəsˈIdᵻd tə ʤˈYn , bˌʌt sˈun hi stˈɑɹTᵻd tə wˈɜɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He compared himself with other musicians and began to question his skills.",
+   "key": "4dd00af6",
+   "text": "He compared himself with other musicians and began to question his skills.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4dd00af6.opus",
+   "ps": "hˌi kəmpˈɛɹd hɪmsˈɛlf wɪð ˈʌðəɹ mjuzˈɪʃənz ænd bəɡˈæn tə kwˈɛsʧᵊn hɪz skˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The fear of failure began to weigh on him.",
+   "key": "4fdd244a",
+   "text": "The fear of failure began to weigh on him.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4fdd244a.opus",
+   "ps": "ðə fˈɪɹ ʌv fˈAljəɹ bəɡˈæn tə wˈA ˌɔn hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Ethan's grandfather noticed Ethan was troubled.",
+   "key": "b3f3f501",
+   "text": "Ethan's grandfather noticed Ethan was troubled.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b3f3f501.opus",
+   "ps": "ˈiθənz ɡɹˈændfˌɑðəɹ nˈOTəst ˈiθən wʌz tɹˈʌbᵊld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He then shared a story from when he was young.",
+   "key": "c1d5d4a8",
+   "text": "He then shared a story from when he was young.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c1d5d4a8.opus",
+   "ps": "hˌi ðˈɛn ʃˈɛɹd ɐ stˈɔɹi fɹʌm wˌɛn hi wʌz jˈʌŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "\"I once dreamed of being a painter, but self-doubt held me back,\" he said, \"I went to see an old artist, who told me to paint a picture in front of a crowd.",
+   "key": "3b00acb9",
+   "text": "\"I once dreamed of being a painter, but self-doubt held me back,\" he said, \"I went to see an old artist, who told me to paint a picture in front of a crowd.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3b00acb9.opus",
+   "ps": "“ ˌI wˈʌns dɹˈimd ʌv bˈiɪŋ ɐ pˈAntəɹ , bˌʌt sˌɛlfdˈWt hˈɛld mˌi bˈæk , ” hi sˈɛd , “ ˌI wˈɛnt tə sˈi ɐn ˈOld ˈɑɹTɪst , hˌu tˈOld mˌi tə pˈAnt ɐ pˈɪkʧəɹ ɪn fɹˈʌnt ʌv ɐ kɹˈWd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "I was scared and didn't know what to do.\"",
+   "key": "bd657a95",
+   "text": "I was scared and didn't know what to do.\"",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/bd657a95.opus",
+   "ps": "ˌI wʌz skˈɛɹd ænd dˈɪdᵊnt nˈO wˌʌt tə dˈu . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The artist smiled and said, \"Don't worry about what others think.",
+   "key": "64dcff6e",
+   "text": "The artist smiled and said, \"Don't worry about what others think.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/64dcff6e.opus",
+   "ps": "ði ˈɑɹTɪst smˈIld ænd sˈɛd , “ dˈOnt wˈɜɹi əbˈWt wˌʌt ˈʌðəɹz θˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Paint from your heart.",
+   "key": "51a51106",
+   "text": "Paint from your heart.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/51a51106.opus",
+   "ps": "pˈAnt fɹʌm jʊɹ hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "True beauty comes from being real, not being perfect.\"",
+   "key": "5675f572",
+   "text": "True beauty comes from being real, not being perfect.\"",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/5675f572.opus",
+   "ps": "tɹˈu bjˈuTi kˈʌmz fɹʌm bˈiɪŋ ɹˈiᵊl , nˌɑt bˈiɪŋ pˈɜɹfəkt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "With this advice, Ethan's grandfather let his feelings guide him.",
+   "key": "213766e3",
+   "text": "With this advice, Ethan's grandfather let his feelings guide him.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/213766e3.opus",
+   "ps": "wˌɪð ðɪs ədvˈIs , ˈiθənz ɡɹˈændfˌɑðəɹ lˈɛt hɪz fˈilɪŋz ɡˈId hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The crowd watched as a beautiful picture took shape.",
+   "key": "ef47d053",
+   "text": "The crowd watched as a beautiful picture took shape.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/ef47d053.opus",
+   "ps": "ðə kɹˈWd wˈɑʧt æz ɐ bjˈuTəfəl pˈɪkʧəɹ tˈʊk ʃˈAp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Inspired (启发) by his grandfather's story, Ethan walked onto the stage bravely and played like never before.",
+   "key": "63c71581",
+   "text": "Inspired by his grandfather's story, Ethan walked onto the stage bravely and played like never before.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/63c71581.opus",
+   "ps": "ɪnspˈIəɹd bI hɪz ɡɹˈændfˌɑðəɹz stˈɔɹi , ˈiθən wˈɔkt ˈɑntˌu ðə stˈAʤ bɹˈAvli ænd plˈAd lˈIk nˈɛvəɹ bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "His fingers danced over the strings (弦), creating music that touched the hearts of his listeners.",
+   "key": "eaa26eca",
+   "text": "His fingers danced over the strings, creating music that touched the hearts of his listeners.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/eaa26eca.opus",
+   "ps": "hˌɪz fˈɪŋɡəɹz dˈænst ˈOvəɹ ðə stɹˈɪŋz , kɹiˈATɪŋ mjˈuzɪk ðæt tˈʌʧt ðə hˈɑɹts ʌv hɪz lˈɪsᵊnəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Ethan didn't win the talent show, but he felt like a winner.",
+   "key": "d776cca7",
+   "text": "Ethan didn't win the talent show, but he felt like a winner.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d776cca7.opus",
+   "ps": "ˈiθən dˈɪdᵊnt wˈɪn ðə tˈælənt ʃˈO , bˌʌt hi fˈɛlt lˈIk ɐ wˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He learned that success isn't just about winning a prize-it's about enjoying what you love to do.",
+   "key": "c17dc41f",
+   "text": "He learned that success isn't just about winning a prize-it's about enjoying what you love to do.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c17dc41f.opus",
+   "ps": "hˌi lˈɜɹnd ðæt səksˈɛs ˈɪzᵊnt ʤˈʌst əbˈWt wˈɪnɪŋ ɐ pɹˈIz — ɪts əbˈWt ɛnʤˈYɪŋ wˌʌt ju lˈʌv tə dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The true prize is the journey itself.",
+   "key": "54b2e9d0",
+   "text": "The true prize is the journey itself.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/54b2e9d0.opus",
+   "ps": "ðə tɹˈu pɹˈIz ɪz ðə ʤˈɜɹni ɪtsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Dear mum and dad,",
+   "key": "2a7a7684",
+   "text": "Dear mum and dad.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2a7a7684.opus",
+   "ps": "dˈɪɹ mˈʌm ænd dˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "How's everything going?",
+   "key": "7aafb6c7",
+   "text": "How's everything going?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/7aafb6c7.opus",
+   "ps": "hˌWz ˈɛvəɹiθˌɪŋ ɡˈOɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I'm writing to share my study experience in China with you.",
+   "key": "5d230ef6",
+   "text": "I'm writing to share my study experience in China with you.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/5d230ef6.opus",
+   "ps": "ˌIm ɹˈITɪŋ tə ʃˈɛɹ mI stˈʌdi ɪkspˈɪɹiəns ɪn ʧˈInə wɪð ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "At first, I found Chinese difficult, but now I'm making progress.",
+   "key": "ce696d1a",
+   "text": "At first, I found Chinese difficult, but now I'm making progress.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/ce696d1a.opus",
+   "ps": "ˌæt fˈɜɹst , ˌI fˈWnd ʧˌInˈiz dˈɪfəkəlt , bˌʌt nˈW ˌIm mˈAkɪŋ pɹˈɑɡɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I improve my speaking by talking with my classmates every day.",
+   "key": "1d071e72",
+   "text": "I improve my speaking by talking with my classmates every day.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/1d071e72.opus",
+   "ps": "ˌI ɪmpɹˈuv mI spˈikɪŋ bI tˈɔkɪŋ wɪð mI klˈæsmˌAts ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Besides, I watch Chinese cartoons and keep a diary in Chinese every evening.",
+   "key": "9487eb17",
+   "text": "Besides, I watch Chinese cartoons and keep a diary in Chinese every evening.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/9487eb17.opus",
+   "ps": "bəsˈIdz , ˌI wˈɑʧ ʧˌInˈiz kɑɹtˈunz ænd kˈip ɐ dˈIəɹi ɪn ʧˌInˈiz ˈɛvəɹi ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "What excites me most is paper cutting, a traditional Chinese art with a history of over 1,500 years.",
+   "key": "50ce0325",
+   "text": "What excites me most is paper cutting, a traditional Chinese art with a history of over 1,500 years.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/50ce0325.opus",
+   "ps": "wˌʌt ɪksˈIts mˌi mˈOst ɪz pˈApəɹ kˈʌTɪŋ , ɐ tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɑɹt wɪð ɐ hˈɪstəɹi ʌv ˈOvəɹ wˈʌn θˈWzᵊnd fˈIv hˈʌndɹəd jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Red paper is folded and cut into beautiful shapes like flowers and animals.",
+   "key": "cc831f23",
+   "text": "Red paper is folded and cut into beautiful shapes like flowers and animals.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/cc831f23.opus",
+   "ps": "ɹˈɛd pˈApəɹ ɪz fˈOldᵻd ænd kˈʌt ˈɪntu bjˈuTəfəl ʃˈAps lˈIk flˈWəɹz ænd ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "During the Spring Festival, people put them on windows and doors for good luck.",
+   "key": "083b3461",
+   "text": "During the Spring Festival, people put them on windows and doors for good luck.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/083b3461.opus",
+   "ps": "dˈʊɹɪŋ ðə spɹˈɪŋ fˈɛstəvᵊl , pˈipᵊl pˌʊt ðˌɛm ˌɔn wˈɪndOz ænd dˈɔɹz fɔɹ ɡˈʊd lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I can make simple ones now!",
+   "key": "71d98d2a",
+   "text": "I can make simple ones now!",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/71d98d2a.opus",
+   "ps": "ˌI kæn mˌAk sˈɪmpəl wˈʌnz nˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I love my life here and look forward to hearing from you!",
+   "key": "77c890b6",
+   "text": "I love my life here and look forward to hearing from you!",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/77c890b6.opus",
+   "ps": "ˌI lˈʌv mI lˈIf hˈɪɹ ænd lˈʊk fˈɔɹwəɹd tə hˈɪɹɪŋ fɹʌm ju !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Yours,",
+   "key": "3ddf8235",
+   "text": "Yours.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3ddf8235.opus",
+   "ps": "jˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Tom",
+   "key": "fe9b628b",
+   "text": "Tom.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/fe9b628b.opus",
+   "ps": "tˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I took a swimming course with my cousin last summer.",
+   "key": "886a9aba",
+   "text": "I took a swimming course with my cousin last summer.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/886a9aba.opus",
+   "ps": "ˌI tˈʊk ɐ swˈɪmɪŋ kˈɔɹs wɪð mI kˈʌzᵊn lˈæst sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mum bought me a book about wild animals.",
+   "key": "d503e5ff",
+   "text": "My mum bought me a book about wild animals.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d503e5ff.opus",
+   "ps": "mˌI mˈʌm bˈɔt mˌi ɐ bˈʊk əbˈWt wˈIld ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We played a fun game at my birthday party.",
+   "key": "3a688cb4",
+   "text": "We played a fun game at my birthday party.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3a688cb4.opus",
+   "ps": "wˌi plˈAd ɐ fˈʌn ɡˈAm æt mI bˈɜɹθdˌA pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The teacher put a notice on the classroom door.",
+   "key": "3f85483b",
+   "text": "The teacher put a notice on the classroom door.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3f85483b.opus",
+   "ps": "ðə tˈiʧəɹ pˌʊt ɐ nˈOTəs ˌɔn ðə klˈæsɹˌum dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I would never refuse to help a friend in need.",
+   "key": "a0a84f53",
+   "text": "I would never refuse to help a friend in need.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a0a84f53.opus",
+   "ps": "ˌI wʊd nˈɛvəɹ ɹəfjˈuz tə hˈɛlp ɐ fɹˈɛnd ɪn nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I promise to practise the guitar for an hour every day.",
+   "key": "7da4a28f",
+   "text": "I promise to practise the guitar for an hour every day.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/7da4a28f.opus",
+   "ps": "ˌI pɹˈɑməs tə pɹˈæktəs ðə ɡətˈɑɹ fɔɹ ɐn ˈWəɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Don't forget to bring your paints to class tomorrow.",
+   "key": "6c340b07",
+   "text": "Don't forget to bring your paints to class tomorrow.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6c340b07.opus",
+   "ps": "dˈOnt fəɹɡˈɛt tə bɹˈɪŋ jʊɹ pˈAnts tə klˈæs təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you dare to sing in front of the whole class?",
+   "key": "4e688df3",
+   "text": "Do you dare to sing in front of the whole class?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4e688df3.opus",
+   "ps": "dˈu ju dˈɛɹ tə sˈɪŋ ɪn fɹˈʌnt ʌv ðə hˈOl klˈæs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All of my friends came to the birthday party.",
+   "key": "6c133075",
+   "text": "All of my friends came to the birthday party.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6c133075.opus",
+   "ps": "ˈɔl ʌv mI fɹˈɛndz kˈAm tə ðə bˈɜɹθdˌA pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "None of the boys knew how to cook noodles.",
+   "key": "21abf498",
+   "text": "None of the boys knew how to cook noodles.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/21abf498.opus",
+   "ps": "nˈʌn ʌv ðə bˈYz nˈu hˌW tə kˈʊk nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some of the pictures were taken by my father.",
+   "key": "cc3c8f63",
+   "text": "Some of the pictures were taken by my father.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/cc3c8f63.opus",
+   "ps": "sˌʌm ʌv ðə pˈɪkʧəɹz wɜɹ tˈAkən bI mI fˈɑðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many of my classmates have an interesting hobby.",
+   "key": "705230f2",
+   "text": "Many of my classmates have an interesting hobby.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/705230f2.opus",
+   "ps": "mˈɛni ʌv mI klˈæsmˌAts hæv ɐn ˈɪntɹəstɪŋ hˈɑbi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The new guitar cost my father 800 yuan.",
+   "key": "b38d80a0",
+   "text": "The new guitar cost my father 800 yuan.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b38d80a0.opus",
+   "ps": "ðə nˈu ɡətˈɑɹ kˈɔst mI fˈɑðəɹ ˈAt hˈʌndɹəd juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The birthday party ended at nine o'clock last night.",
+   "key": "94e47052",
+   "text": "The birthday party ended at nine o'clock last night.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/94e47052.opus",
+   "ps": "ðə bˈɜɹθdˌA pˈɑɹTi ˈɛndᵻd æt nˈIn əklˈɑk lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school art show lasted for three days last month.",
+   "key": "7fc00462",
+   "text": "Our school art show lasted for three days last month.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/7fc00462.opus",
+   "ps": "ˌWəɹ skˈul ˈɑɹt ʃˈO lˈæstᵻd fɔɹ θɹˈi dˈAz lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I spent two hours making a birthday cake.",
+   "key": "f0c85a78",
+   "text": "I spent two hours making a birthday cake.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f0c85a78.opus",
+   "ps": "ˌI spˈɛnt tˈu ˈWəɹz mˈAkɪŋ ɐ bˈɜɹθdˌA kˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My camera is broken, so I can't take any pictures.",
+   "key": "0dd5990b",
+   "text": "My camera is broken, so I can't take any pictures.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/0dd5990b.opus",
+   "ps": "mˌI kˈæməɹə ɪz bɹˈOkən , sˌO ˌI kˈænt tˈAk ˈɛni pˈɪkʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The paint box was empty after the art class.",
+   "key": "538c46b9",
+   "text": "The paint box was empty after the art class.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/538c46b9.opus",
+   "ps": "ðə pˈAnt bˈɑks wʌz ˈɛmpti ˈæftəɹ ði ˈɑɹt klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We found the lost stamps behind the old sofa.",
+   "key": "37ac4801",
+   "text": "We found the lost stamps behind the old sofa.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/37ac4801.opus",
+   "ps": "wˌi fˈWnd ðə lˈɔst stˈæmps bəhˈInd ði ˈOld sˈOfə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was an unopened gift on my desk this morning.",
+   "key": "c3c0b495",
+   "text": "There was an unopened gift on my desk this morning.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c3c0b495.opus",
+   "ps": "ðˌɛɹ wʌz ɐn ˌʌnˈOpənd ɡˈɪft ˌɔn mI dˈɛsk ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please check your paper before you hand it in.",
+   "key": "8408c095",
+   "text": "Please check your paper before you hand it in.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/8408c095.opus",
+   "ps": "plˈiz ʧˈɛk jʊɹ pˈApəɹ bəfˈɔɹ ju hˈænd ɪt ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can decide which gift to buy for Mum.",
+   "key": "6e9dabec",
+   "text": "You can decide which gift to buy for Mum.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6e9dabec.opus",
+   "ps": "jˌu kæn dəsˈId wˌɪʧ ɡˈɪft tə bˈI fɔɹ mˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you guess what is in the big box?",
+   "key": "beac2ac1",
+   "text": "Can you guess what is in the big box?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/beac2ac1.opus",
+   "ps": "kˌæn ju ɡˈɛs wˌʌt ɪz ɪn ðə bˈɪɡ bˈɑks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We had to wait outside the centre for an hour.",
+   "key": "354e4291",
+   "text": "We had to wait outside the centre for an hour.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/354e4291.opus",
+   "ps": "wˌi hæd tə wˈAt ˌWtsˈId ðə sˈɛntəɹ fɔɹ ɐn ˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was raining hard, so we stayed at home.",
+   "key": "b5335590",
+   "text": "It was raining hard, so we stayed at home.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/b5335590.opus",
+   "ps": "ˌɪt wʌz ɹˈAnɪŋ hˈɑɹd , sˌO wi stˈAd æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If you like music, you can learn the guitar.",
+   "key": "76e68fc5",
+   "text": "If you like music, you can learn the guitar.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/76e68fc5.opus",
+   "ps": "ˌɪf ju lˈIk mjˈuzɪk , ju kæn lˈɜɹn ðə ɡətˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I like painting, but I am not good at it.",
+   "key": "2b82c5e9",
+   "text": "I like painting, but I am not good at it.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2b82c5e9.opus",
+   "ps": "ˌI lˈIk pˈAntɪŋ , bˌʌt ˌI ɐm nˌɑt ɡˈʊd æt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was happy because she got a new bike.",
+   "key": "4a67c4be",
+   "text": "She was happy because she got a new bike.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4a67c4be.opus",
+   "ps": "ʃˌi wʌz hˈæpi bəkˈʌz ʃi ɡɑt ɐ nˈu bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother likes cooking, and I like it too.",
+   "key": "aa07a34b",
+   "text": "My brother likes cooking, and I like it too.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/aa07a34b.opus",
+   "ps": "mˌI bɹˈʌðəɹ lˈIks kˈʊkɪŋ , ænd ˌI lˈIk ɪt tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I don't have a camera, and she doesn't either.",
+   "key": "688ca592",
+   "text": "I don't have a camera, and she doesn't either.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/688ca592.opus",
+   "ps": "ˌI dˈOnt hæv ɐ kˈæməɹə , ænd ʃi dˈʌzᵊnt ˈiðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He also plays the piano on Saturday mornings.",
+   "key": "3a87cdd9",
+   "text": "He also plays the piano on Saturday mornings.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/3a87cdd9.opus",
+   "ps": "hˌi ˈɔlsO plˈAz ðə piˈænO ˌɔn sˈæTəɹdˌA mˈɔɹnɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can't swim, and neither can my sister.",
+   "key": "89bbccb7",
+   "text": "I can't swim, and neither can my sister.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/89bbccb7.opus",
+   "ps": "ˌI kˈænt swˈɪm , ænd nˈiðəɹ kæn mI sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please close the window before you leave the room.",
+   "key": "80da7803",
+   "text": "Please close the window before you leave the room.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/80da7803.opus",
+   "ps": "plˈiz klˈOz ðə wˈɪndO bəfˈɔɹ ju lˈiv ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She used her hands to cover her eyes.",
+   "key": "c1217338",
+   "text": "She used her hands to cover her eyes.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c1217338.opus",
+   "ps": "ʃˌi jˈuzd hɜɹ hˈændz tə kˈʌvəɹ hɜɹ ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The colourful kite will surely catch your eye.",
+   "key": "4e06556b",
+   "text": "The colourful kite will surely catch your eye.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4e06556b.opus",
+   "ps": "ðə kˈʌləɹfᵊl kˈIt wɪl ʃˈʊɹli kˈæʧ jʊɹ ˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Reading in the dark may hurt your eyes.",
+   "key": "975d4efe",
+   "text": "Reading in the dark may hurt your eyes.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/975d4efe.opus",
+   "ps": "ɹˈidɪŋ ɪn ðə dˈɑɹk mˈA hˈɜɹt jʊɹ ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Online shopping is convenient for people with little time.",
+   "key": "20af720a",
+   "text": "Online shopping is convenient for people with little time.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/20af720a.opus",
+   "ps": "ˌɑnlˈIn ʃˈɑpɪŋ ɪz kənvˈinjənt fɔɹ pˈipᵊl wɪð lˈɪTᵊl tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was difficult for him to get up early.",
+   "key": "f864d533",
+   "text": "It was difficult for him to get up early.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f864d533.opus",
+   "ps": "ˌɪt wʌz dˈɪfəkəlt fɔɹ hˌɪm tə ɡɛt ˌʌp ˈɜɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is important to wash your hands before meals.",
+   "key": "d2b644d4",
+   "text": "It is important to wash your hands before meals.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d2b644d4.opus",
+   "ps": "ˌɪt ɪz ɪmpˈɔɹtᵊnt tə wˈɔʃ jʊɹ hˈændz bəfˈɔɹ mˈilz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cooking shows are very popular in China now.",
+   "key": "7f3d200a",
+   "text": "Cooking shows are very popular in China now.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/7f3d200a.opus",
+   "ps": "kˈʊkɪŋ ʃˈOz ɑɹ vˈɛɹi pˈɑpjələɹ ɪn ʧˈInə nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents have high hopes for my future.",
+   "key": "a43c04e1",
+   "text": "My parents have high hopes for my future.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/a43c04e1.opus",
+   "ps": "mˌI pˈɛɹᵊnts hæv hˈI hˈOps fɔɹ mI fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I had doubts about the plan at first.",
+   "key": "bc852fda",
+   "text": "I had doubts about the plan at first.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/bc852fda.opus",
+   "ps": "ˌI hæd dˈWts əbˈWt ðə plˈæn æt fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Hard work can make your dreams come true.",
+   "key": "007615fc",
+   "text": "Hard work can make your dreams come true.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/007615fc.opus",
+   "ps": "hˈɑɹd wˈɜɹk kæn mˌAk jʊɹ dɹˈimz kˈʌm tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She always has good ideas for birthday gifts.",
+   "key": "90d84214",
+   "text": "She always has good ideas for birthday gifts.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/90d84214.opus",
+   "ps": "ʃˌi ˈɔlwˌAz hæz ɡˈʊd Idˈiəz fɔɹ bˈɜɹθdˌA ɡˈɪfts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cooking is fun when you do it with friends.",
+   "key": "616df2d8",
+   "text": "Cooking is fun when you do it with friends.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/616df2d8.opus",
+   "ps": "kˈʊkɪŋ ɪz fˈʌn wˌɛn ju dˈu ɪt wɪð fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Painting helps me relax after a busy week.",
+   "key": "cb0f97fd",
+   "text": "Painting helps me relax after a busy week.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/cb0f97fd.opus",
+   "ps": "pˈAntɪŋ hˈɛlps mˌi ɹəlˈæks ˈæftəɹ ɐ bˈɪzi wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle teaches photography at a middle school.",
+   "key": "972c0e7b",
+   "text": "My uncle teaches photography at a middle school.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/972c0e7b.opus",
+   "ps": "mˌI ˈʌŋkəl tˈiʧᵻz fətˈɑɡɹəfi æt ɐ mˈɪdᵊl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother does sports with his friends after school.",
+   "key": "f2480d16",
+   "text": "My brother does sports with his friends after school.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f2480d16.opus",
+   "ps": "mˌI bɹˈʌðəɹ dˈʌz spˈɔɹts wɪð hɪz fɹˈɛndz ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This is a true story about a young cook.",
+   "key": "de18ba75",
+   "text": "This is a true story about a young cook.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/de18ba75.opus",
+   "ps": "ðˌɪs ɪz ɐ tɹˈu stˈɔɹi əbˈWt ɐ jˈʌŋ kˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone except Tom brought food to the party.",
+   "key": "c56f6a54",
+   "text": "Everyone except Tom brought food to the party.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/c56f6a54.opus",
+   "ps": "ˈɛvɹiwən ɪksˈɛpt tˈɑm bɹˈɔt fˈud tə ðə pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He made the whole meal without any help.",
+   "key": "4966c5a3",
+   "text": "He made the whole meal without any help.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/4966c5a3.opus",
+   "ps": "hˌi mˌAd ðə hˈOl mˈil wɪðˈWt ˈɛni hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I got a lovely card from my best friend.",
+   "key": "78338908",
+   "text": "I got a lovely card from my best friend.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/78338908.opus",
+   "ps": "ˌI ɡɑt ɐ lˈʌvli kˈɑɹd fɹʌm mI bˈɛst fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She always helps her mum in the kitchen.",
+   "key": "795e730e",
+   "text": "She always helps her mum in the kitchen.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/795e730e.opus",
+   "ps": "ʃˌi ˈɔlwˌAz hˈɛlps hɜɹ mˈʌm ɪn ðə kˈɪʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often eat out on Friday evenings.",
+   "key": "ba8a5012",
+   "text": "We often eat out on Friday evenings.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/ba8a5012.opus",
+   "ps": "wˌi ˈɔfᵊn ˈit ˈWt ˌɔn fɹˈIdˌA ˈivnɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I sometimes cook dinner for my grandparents.",
+   "key": "0c533c1a",
+   "text": "I sometimes cook dinner for my grandparents.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/0c533c1a.opus",
+   "ps": "ˌI sˈʌmtˌImz kˈʊk dˈɪnəɹ fɔɹ mI ɡɹˈændpˌɛɹənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He has never eaten food like this before.",
+   "key": "f6c27491",
+   "text": "He has never eaten food like this before.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/f6c27491.opus",
+   "ps": "hˌi hæz nˈɛvəɹ ˈitn fˈud lˈIk ðɪs bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle builds houses in a small town.",
+   "key": "2bc5b1b7",
+   "text": "My uncle builds houses in a small town.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2bc5b1b7.opus",
+   "ps": "mˌI ˈʌŋkəl bˈɪldz hˈWsᵻz ɪn ɐ smˈɔl tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The shop near my school sells fresh bread.",
+   "key": "65bc8fbf",
+   "text": "The shop near my school sells fresh bread.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/65bc8fbf.opus",
+   "ps": "ðə ʃˈɑp nˌɪɹ mI skˈul sˈɛlz fɹˈɛʃ bɹˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My aunt runs a small flower shop near the park.",
+   "key": "2d0ec8ff",
+   "text": "My aunt runs a small flower shop near the park.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2d0ec8ff.opus",
+   "ps": "mˌI ˈænt ɹˈʌnz ɐ smˈɔl flˈWəɹ ʃˈɑp nˌɪɹ ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My class visits a science museum every spring.",
+   "key": "e3365a96",
+   "text": "My class visits a science museum every spring.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/e3365a96.opus",
+   "ps": "mˌI klˈæs vˈɪzəts ɐ sˈIəns mjuzˈiəm ˈɛvəɹi spɹˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I improve my English by keeping a diary in English.",
+   "key": "02277c8f",
+   "text": "I improve my English by keeping a diary in English.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/02277c8f.opus",
+   "ps": "ˌI ɪmpɹˈuv mI ˈɪŋɡlɪʃ bI kˈipɪŋ ɐ dˈIəɹi ɪn ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I improve my English by writing a diary in English.",
+   "key": "6847c77c",
+   "text": "I improve my English by writing a diary in English.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/6847c77c.opus",
+   "ps": "ˌI ɪmpɹˈuv mI ˈɪŋɡlɪʃ bI ɹˈITɪŋ ɐ dˈIəɹi ɪn ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I improve my English by keeping an English diary.",
+   "key": "da2a5aaa",
+   "text": "I improve my English by keeping an English diary.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/da2a5aaa.opus",
+   "ps": "ˌI ɪmpɹˈuv mI ˈɪŋɡlɪʃ bI kˈipɪŋ ɐn ˈɪŋɡlɪʃ dˈIəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Could you please tell me how to get to the bookstore?",
+   "key": "95056850",
+   "text": "Could you please tell me how to get to the bookstore?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/95056850.opus",
+   "ps": "kˌʊd ju plˈiz tˈɛl mˌi hˌW tə ɡɛt tə ðə bˈʊkstˌɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Could you please tell me how I can get to the bookstore?",
+   "key": "d69c1568",
+   "text": "Could you please tell me how I can get to the bookstore?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/d69c1568.opus",
+   "ps": "kˌʊd ju plˈiz tˈɛl mˌi hˌW ˌI kæn ɡɛt tə ðə bˈʊkstˌɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Can you tell me how to get to the bookstore?",
+   "key": "2223a925",
+   "text": "Can you tell me how to get to the bookstore?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2223a925.opus",
+   "ps": "kˌæn ju tˈɛl mˌi hˌW tə ɡɛt tə ðə bˈʊkstˌɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They usually put up Spring Festival couplets.",
+   "key": "2afa0d22",
+   "text": "They usually put up Spring Festival couplets.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2afa0d22.opus",
+   "ps": "ðˌA jˈuʒəwəli pˌʊt ˌʌp spɹˈɪŋ fˈɛstəvᵊl kˈʌpləts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "People usually put up Spring Festival couplets.",
+   "key": "18326889",
+   "text": "People usually put up Spring Festival couplets.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/18326889.opus",
+   "ps": "pˈipᵊl jˈuʒəwəli pˌʊt ˌʌp spɹˈɪŋ fˈɛstəvᵊl kˈʌpləts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They usually put up couplets.",
+   "key": "64cc48d9",
+   "text": "They usually put up couplets.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/64cc48d9.opus",
+   "ps": "ðˌA jˈuʒəwəli pˌʊt ˌʌp kˈʌpləts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He used to ride a bike to school.",
+   "key": "748469d9",
+   "text": "He used to ride a bike to school.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/748469d9.opus",
+   "ps": "hˌi jˈust tə ɹˈId ɐ bˈIk tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He used to go to school by bike.",
+   "key": "39562383",
+   "text": "He used to go to school by bike.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/39562383.opus",
+   "ps": "hˌi jˈust tə ɡˌO tə skˈul bI bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He used to ride a bike.",
+   "key": "deba6314",
+   "text": "He used to ride a bike.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/deba6314.opus",
+   "ps": "hˌi jˈust tə ɹˈId ɐ bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What is the cap made of?",
+   "key": "108f0825",
+   "text": "What is the cap made of?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/108f0825.opus",
+   "ps": "wˌʌt ɪz ðə kˈæp mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What is this hat made of?",
+   "key": "2e701961",
+   "text": "What is this hat made of?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-mid-2025/2e701961.opus",
+   "ps": "wˌʌt ɪz ðɪs hˈæt mˌAd ʌv ?"
+  }
+ ]
+}

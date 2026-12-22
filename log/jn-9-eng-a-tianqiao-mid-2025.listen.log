@@ -1,0 +1,27 @@
+jn-9-eng-a-tianqiao-mid-2025: 256 clips, 232 pass at once
+  seed 1: 24 tried, 2 now pass
+  seed 2: 22 tried, 0 now pass
+  seed 3: 22 tried, 0 now pass
+LISTEN jn-9-eng-a-tianqiao-mid-2025: clips 256 first 232 other seed 2 left 22
+LEFT s e884dcbe | Telephone: one two zero, two four three six eight eight five. | telephone 120-243-6885. / Telephone 120-243-6885. | 0.486 []
+LEFT s 77283401 | learn to play the erhu, the guzheng and the suona. | Learn to play the Erhu, the Gujang, and the Swana. / Learn to play the Erhu, the Gujang and the Swana. | 0.182 []
+LEFT s 1e5ffea9 | Teacher: Mr. He. | Teacher Mr. Ha / Teacher Mr. Ha | 0.077 []
+LEFT s 965e7f6e | Telephone: one two zero, six two three eight five two six. | Telephone 120-6238526. / Telephone 120-623-8526. | 0.639 []
+LEFT s a66493b4 | Teacher: Mrs. Wang. | Teacher Mrs. Wong. / Teacher, Mrs. Wong | 0.071 []
+LEFT s f3cb4d71 | Telephone: one two zero, three five four one two six eight. | Telephone 120-354-1268 / Telephone 120-354-1268. | 0.639 []
+LEFT s 02740345 | Telephone: one two zero, one six four three eight five six. | telephone 120-1643856. / Telephone 120-164-3856. | 0.526 []
+LEFT s 1fc6e3ce | Weiwei: By remembering your habits. For example, if you always listen to music after school, the music player will turn itself on. | Weigh Weigh by remembering your habits. For example, if you always listen to music after school, the music player will turn itself on. / Way, way by remembering your habits. For example, if you always listen to music after school, the music player will turn itself on. | 0.011 []
+LEFT s cbd10a9b | Weiwei: Can common families own these robots? | WeiWei can common families on these robots. / Weiwei can common families on these robots. | 0.034 []
+LEFT s a885f52e | The Birthday Gift That Shaped Lin's Life. | the birthday gift that shaped Lean's life. / the birthday gift that shaped Lean's life. | 0.038 []
+LEFT s 09e5e0e5 | For his eleventh birthday, Lin was given a gift that would shape his life. | For his 11th birthday, Lean was given a gift that would shape his life. / For his 11th birthday, Lean was given a gift that would shape his life. | 0.02 []
+LEFT s 17c7abe0 | There was just one requirement: Lin would have to promise to study it for at least one year. | There was just one requirement. Lean would have to promise to study it for at least one year. / There was just one requirement. Lean would have to promise to study it for at least one year. | 0.016 []
+LEFT s c75d6895 | To that point Lin had had many hobbies, but none kept his interest for more than a week or two. | To that point, Lean had had many hobbies, but none kept his interest for more than a week or two. / To that point, Lean had had many hobbies, but none kept his interest for more than a week or two. | 0.016 []
+LEFT s c2f39357 | His mum once gave him a bag of stamps to encourage stamp collecting. | His mom once gave him a bag of stamps to encourage stamp collecting. / His mom once gave him a bag of stamps to encourage stamp collecting. | 0.02 []
+LEFT s f5bbdab6 | This time Lin's parents would let him decide. | This time, Lean's parents would let him decide. / This time, Lean's parents would let him decide. | 0.033 []
+LEFT s 755fcdcc | Lin's eyes moved down the noticeboard and stopped at "Photography". | Lean's eyes moved down the notice board and stopped at photography. / Lean's eyes moved down the notice board and stopped at photography. | 0.047 []
+LEFT s 416c3c96 | Although Lin's family weren't poor, they weren't rich either, and a camera cost a lot of money. | Although Lean's family weren't poor, they weren't rich either, and a camera cost a lot of money. / Although Lean's family weren't poor, they weren't rich either, and a camera cost a lot of money. | 0.017 []
+LEFT s e52d411a | Much to his parents' surprise, Lin kept his promise. | Much to his parents' surprise, Lean kept his promise. / Much to his parents' surprise, Lean kept his promise. | 0.027 []
+LEFT s a80e6bba | Lin got great satisfaction from the pleasure his food brought to others. | Lean got great satisfaction from the pleasure his food brought to others. / Lean got great satisfaction from the pleasure his food brought to others. | 0.02 []
+LEFT s 3cc79f00 | Now Lin is an adult and runs a successful restaurant. | Now Lean is an adult and runs a successful restaurant. / Now Lean is an adult and runs a successful restaurant. | 0.026 []
+LEFT s d503e5ff | My mum bought me a book about wild animals. | My mom bought me a book about wild animals. / My mom bought me a book about wild animals. | 0.036 []
+LEFT s 6e9dabec | You can decide which gift to buy for Mum. | You can decide which gift to buy for mom. / you can decide which gift to buy for mom. | 0.037 []
