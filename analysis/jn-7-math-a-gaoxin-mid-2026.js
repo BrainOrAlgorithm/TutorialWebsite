@@ -11,7 +11,7 @@
   options: [
     { key: "A", correct: true, reason: "负号表示失球，$3$ 表示失球的个数。" },
     { key: "B", correct: false, reason: "$+3$ 表示进球 $3$ 个，符号写反了。" },
-    { key: "C", correct: false, reason: "$-1$ 表示失球 $1$ 个。这是把进球数减失球数，算成了 $2-3=-1$。" },
+    { key: "C", correct: false, reason: "$-1$ 表示失球 $1$ 个，个数不对。用进球数减失球数，算 $2-3$，才会得到 $-1$。" },
     { key: "D", correct: false, reason: "$+1$ 表示进球 $1$ 个，符号和个数都不对。" }],
   pitfalls: ["看到进球 $2$ 个、失球 $3$ 个，就去算 $2-3$，会错选 C。题目只问失球 $3$ 个怎样记，不用拿进球数来减。"],
   summary: "先看哪个量规定为正，意思相反的量就写负号，数字照抄。" },
@@ -120,7 +120,7 @@
   keys: [
     { q: "恰好无缝隙地", m: "从某个方向看到的形状，要和空洞的形状一模一样。", at: [["idea", "看到的形状"]] },
     { q: "“墙”上的 3 个空洞", m: "图上 $3$ 个空洞是正方形、三角形、长方形，几何体要能看到这三种形状。", at: [[1, "正方形、三角形、长方形"]] }],
-  knowledge: [{ name: "从不同方向看几何体", content: "三棱柱：从侧面看是长方形（长和宽相等时是正方形），从上面看是三角形。圆柱：从侧面看是长方形，从上面看是圆。圆锥：从侧面看是三角形，从上面看是圆。" }],
+  knowledge: [{ name: "从不同方向看几何体", content: "几何体竖直放置时，三棱柱从正面、从左面看是长方形（长和宽相等时是正方形），从上面看是三角形；圆柱从正面、从左面看是长方形，从上面看是圆；圆锥从正面、从左面看是三角形，从上面看是圆。" }],
   idea: "几何体穿过空洞时，空洞的形状就是从那个方向看到的形状。看哪个几何体能同时看到三角形和两个四边形。",
   steps: [{ title: "三个空洞对应三个方向", work: ["三个空洞依次是正方形、三角形、长方形", "竖直放置的三棱柱，底面是三角形，从上面看是三角形", "三棱柱的侧面是长方形，从正面看、从左面看都是四边形，可以是正方形和长方形", "所以这个几何体是三棱柱"], why: "三角形空洞提醒我们，几何体从一个方向看是三角形；另外两个空洞都是四边形，几何体要有长方形的侧面。" }],
   end: [1, "三棱柱"],
@@ -210,13 +210,13 @@
     { title: "判断 ①", work: ["$3\\ast(-2)=|3+(-2)-3\\times(-2)|$", "$=|1-(-6)|$（$3+(-2)=1$，$3\\times(-2)=-6$）", "$=|7|=7$", "$7$ 不等于 $5$，所以 ① 错误"] },
     { title: "判断 ②", work: ["$a\\ast0=|a+0-a\\times0|$", "$=|a|$", "取 $a=-1$，$|-1|=1$，不等于 $-1$", "所以 ② 错误"], why: "结果带着绝对值，$a$ 是负数时去掉绝对值会变号，所以取一个负数来试。" },
     { title: "判断 ③", work: ["$a\\ast b=|a+b-ab|$", "$b\\ast a=|b+a-ba|$", "$\\because a+b=b+a$，$ab=ba$（加法交换律、乘法交换律）", "$\\therefore a\\ast b=b\\ast a$，所以 ③ 正确"] },
-    { title: "判断 ④", work: ["$a\\ast2=|a+2-2a|$", "$=|2-a|$（合并同类项）", "同样把 $b$ 放在星号前面，$b\\ast2=|2-b|$", "取 $a=1$，$b=3$，$|2-1|=1$，$|2-3|=1$，这时 $a\\ast2=b\\ast2$，但 $a$ 不等于 $b$", "所以 ④ 错误，正确的只有 ③"], why: "互为相反数的两个数绝对值也相等，所以绝对值相等不能推出两个数相等。" }],
+    { title: "判断 ④", work: ["$a\\ast2=|a+2-2a|$", "$=|2-a|$（合并同类项）", "同样把 $b$ 放在星号前面，$b\\ast2=|2-b|$", "取 $a=1$，$b=3$，$|2-1|=1$，$|2-3|=1$，这时 $a\\ast2=b\\ast2$，但 $a$ 不等于 $b$", "所以 ④ 错误，正确的只有 ③"], why: "互为相反数的两个数绝对值也相等，所以 $|2-a|=|2-b|$ 不能推出 $2-a=2-b$。取 $a=1$、$b=3$，是因为 $2-1=1$，$2-3=-1$，$1$ 和 $-1$ 正好互为相反数。" }],
   crux: 4, end: [4, "正确的只有 ③"],
   options: [
     { key: "A", correct: false, reason: "① 的结果是 $7$，② 在 $a$ 是负数时不成立。" },
     { key: "B", correct: true, reason: "只有 ③ 对所有有理数都成立。" },
     { key: "C", correct: false, reason: "多选了 ①。把 $-3\\times(-2)$ 算成 $-6$，会得到 $|1-6|=5$，就误以为 ① 正确。" },
-    { key: "D", correct: false, reason: "多选了 ④。两个数的绝对值相等，这两个数还可能互为相反数。" }],
+    { key: "D", correct: false, reason: "多选了 ④。看到 $|2-a|=|2-b|$ 就以为 $2-a=2-b$，漏了 $2-a$ 和 $2-b$ 互为相反数的情况。" }],
   pitfalls: ["① 里减去 $3\\times(-2)$，就是减去 $-6$，等于加 $6$。符号弄错会算成 $5$。", "② 算到 $|a|$ 就写成 $a$，忘了 $a$ 可能是负数。"],
   summary: "新定义题先照规定代入；判断“对任意数都成立”的结论，专门用负数和特殊的数去试。" },
 
@@ -231,7 +231,7 @@
   steps: [
     { title: "设相等的和是 S，算出 8 个数的总和", work: ["五个和都相等，用 $S$ 表示这个相等的和", "$8$ 个数的总和是 $-1+2+(-2)+(-4)+5+(-5)+6+8=9$"] },
     { title: "求 S", work: ["四个三角形的和加起来是 $4S$", "在 $4S$ 里，外面 $4$ 个圈的数各加了一次，正方形 $4$ 个顶点的数各加了两次", "所以 $4S$ 等于 $8$ 个数的总和，再多加一次正方形 $4$ 个顶点的数，即 $4S=9+S$", "两边都减去 $S$，得 $3S=9$", "两边都除以 $3$，得 $S=3$"], why: "正方形的每个顶点都同时在两个三角形里，所以把四个三角形的和加起来，就能和总和联系上。" },
-    { title: "写出三个等式", work: ["正方形：$-1+c+2+a=3$，所以 $a+c=2$", "上面的三角形：$b+(-1)+c=3$，所以 $b+c=4$", "右边的三角形：$c+2+d=3$，所以 $c+d=1$"] },
+    { title: "写出三个等式", work: ["正方形：$-1+c+2+a=3$，其中 $-1+2=1$，所以 $a+c=3-1=2$", "上面的三角形：$b+(-1)+c=3$，所以 $b+c=3+1=4$", "右边的三角形：$c+2+d=3$，所以 $c+d=3-2=1$"] },
     { title: "拼成要求的式子", work: ["$(a+c)+(b+c)-(c+d)$", "$=a+c+b+c-c-d$（去括号）", "$=a+b+c-d$（合并同类项）", "所以 $a+b+c-d=2+4-1=5$"], why: "$a$、$b$ 前面是加号，$d$ 前面是减号，所以把含 $a$、$b$ 的两个和相加，再减去含 $d$ 的和。" }],
   crux: 2, end: [4, "$a+b+c-d=2+4-1=5$"],
   options: [
@@ -280,7 +280,7 @@
     { title: "分别写出三块的面积", work: ["左上角的正方形，边长是 $x$，面积是 $x^{2}$", "右上角的长方形，长是 $7$，宽是 $x$，面积是 $7x$", "右下角的长方形，长是 $7$，宽是 $2$，面积是 $7\\times2=14$"] },
     { title: "相加", work: ["阴影部分的面积 $=x^{2}+7x+14$"] }],
   crux: 1, end: [2, "$=x^{2}+7x+14$"],
-  check: "取 $x=1$：整个大长方形长 $8$、宽 $3$，面积是 $24$；左下角空白长 $1$、宽 $2$，面积是 $2$；阴影面积是 $24-2=22$。$x^{2}+7x+14=1+7+14=22$，相等。",
+  check: "取 $x=1$：整个大长方形长 $7+1=8$，宽 $1+2=3$，面积是 $24$；左下角空白长 $1$、宽 $2$，面积是 $2$；阴影面积是 $24-2=22$。$x^{2}+7x+14=1+7+14=22$，相等。",
   pitfalls: ["把右下角的长方形漏掉，只写 $x^{2}+7x$。写完要数一数，阴影有三块，式子里也要有三项。"],
   summary: "求不规则图形的面积，分成长方形和正方形，一块一块写，再相加。" },
 
@@ -324,8 +324,8 @@
     { name: "搭配的种数", content: "从一组 $a$ 个数里取一个，再从另一组 $b$ 个数里取一个，一共有 $a\\times b$ 种取法。" }],
   idea: "先想清什么样的两个数相减得奇数，再数奇数、偶数的个数，最后用乘法算搭配的种数。",
   steps: [
-    { title: "弄清要取什么样的两个数", work: ["两数之差是奇数，取的两个数必须是一个奇数、一个偶数"], why: "看题目给的例子：$\\{1,2\\}$、$\\{2,3\\}$ 都是一个奇数、一个偶数。" },
-    { title: "数奇数和偶数的个数", work: ["$1$ 到 $25$ 的奇数是 $1,3,5,\\cdots,25$，共 $13$ 个", "偶数是 $2,4,6,\\cdots,24$，共 $24\\div2=12$ 个"] },
+    { title: "弄清要取什么样的两个数", work: ["两数之差的绝对值，就是较大的数减去较小的数", "两个奇数相减、两个偶数相减，差都是偶数，不合要求", "所以取的两个数必须是一个奇数、一个偶数"], why: "看题目给的例子：$\\{1,2\\}$、$\\{2,3\\}$ 都是一个奇数、一个偶数。" },
+    { title: "数奇数和偶数的个数", work: ["$1$ 到 $25$ 一共 $25$ 个数，其中偶数是 $2,4,6,\\cdots,24$，共 $24\\div2=12$ 个", "剩下的都是奇数：$1,3,5,\\cdots,25$，共 $25-12=13$ 个"] },
     { title: "算取法的种数", work: ["每个奇数都能和 $12$ 个偶数搭配，共有 $13$ 个奇数", "$k=13\\times12=156$"] }],
   crux: 1, end: [3, "$k=13\\times12=156$"],
   check: "用同样的办法算 $n=4$：奇数是 $1$、$3$ 两个，偶数是 $2$、$4$ 两个，$k=2\\times2=4$，和题目给的 $k=4$ 一样。",
@@ -417,7 +417,7 @@
 "23(1)": { answer: "从正面看：底层 $3$ 格，中间一列上面再叠 $1$ 格；从上面看：后排 $3$ 格，前排最左边 $1$ 格（见图解）",
   keys: [
     { q: "图中的几何体", m: "先数清每个位置有几个小正方体，再分方向去看。", at: [[1, "后排从左到右依次是 $1$ 个、$2$ 个、$1$ 个"], [1, "前排只有最左边 $1$ 个"]] },
-    { q: "从左面看到的形状图", m: "左面看有两列，说明前后共有两排；左边一列高 $2$ 格，说明后排最高有 $2$ 层。", at: [[1, "前后共两排"]] },
+    { q: "从左面看到的形状图", m: "从左面看有两列，说明前后共有两排。左边一列是后排，高 $2$ 格，说明后排最高有 $2$ 层；右边一列是前排，高 $1$ 格，说明前排只有 $1$ 层。", at: [[1, "前后共两排"]] },
     { goal: true, q: "从正面、从上面看到的形状图", m: "从正面看，看每一列有几层；从上面看，看每个位置有没有小正方体。" }],
   knowledge: [{ name: "从三个方向看几何体", content: "从正面看，画出每一列最高有几层；从左面看，画出每一排最高有几层；从上面看，画出哪些位置有小正方体，不管叠了几层都只画一格。" }],
   idea: "先弄清每个位置有几个小正方体，再分别画从正面、从上面看到的形状。",
@@ -438,8 +438,8 @@
   knowledge: [{ name: "由形状图限制层数", content: "主视图限制每一列的最高层数，左视图限制每一排的最高层数。一个位置最多能放的层数，是所在列和所在排的最高层数中较小的那个。" }],
   idea: "把从上面看的 $6$ 个位置画成表格，求每个位置最多能放几层，再减去已经有的。",
   steps: [
-    { title: "写出每列、每排的最高层数", work: ["主视图：左、中、右三列最高依次是 $1$、$2$、$1$ 层", "左视图：后排最高 $2$ 层，前排最高 $1$ 层"], why: "要保持两个形状图不变，就不能多出新的列、新的排，也不能比原来更高。" },
-    { title: "看后排能不能添", work: ["后排三个位置最多依次放 $1$、$2$、$1$ 层", "后排已经有 $1$、$2$、$1$ 个，不能再添"] },
+    { title: "写出每列、每排的最高层数", work: ["主视图：左、中、右三列最高依次是 $1$、$2$、$1$ 层", "左视图：左边一列是后排，右边一列是前排，所以后排最高 $2$ 层，前排最高 $1$ 层"], why: "要保持两个形状图不变，就不能多出新的列、新的排，也不能比原来更高。" },
+    { title: "看后排能不能添", work: ["后排最高 $2$ 层，三列最高依次是 $1$、$2$、$1$ 层，每个位置取较小的数，后排三个位置最多依次放 $1$、$2$、$1$ 层", "后排已经有 $1$、$2$、$1$ 个，不能再添"] },
     { title: "看前排能不能添", work: ["前排最高 $1$ 层，每个位置最多放 $1$ 个", "前排左边已经有 $1$ 个，不能再添", "前排中间、前排右边都是空的，各可以添 $1$ 个（图中蓝色）", "一共可以添 $1+1=2$ 个"] }],
   crux: 1, end: [3, "$1+1=2$"],
   figures: [{ svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 186\"><rect x=\"130\" y=\"46\" width=\"56\" height=\"56\" fill=\"#ffffff\" fill-opacity=\"0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"158\" y=\"81\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"20\" fill=\"#1f2937\">1</text><rect x=\"186\" y=\"46\" width=\"56\" height=\"56\" fill=\"#ffffff\" fill-opacity=\"0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"214\" y=\"81\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"20\" fill=\"#1f2937\">2</text><rect x=\"242\" y=\"46\" width=\"56\" height=\"56\" fill=\"#ffffff\" fill-opacity=\"0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"270\" y=\"81\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"20\" fill=\"#1f2937\">1</text><rect x=\"130\" y=\"102\" width=\"56\" height=\"56\" fill=\"#ffffff\" fill-opacity=\"0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"158\" y=\"137\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"20\" fill=\"#1f2937\">1</text><rect x=\"186\" y=\"102\" width=\"56\" height=\"56\" fill=\"#2563eb\" fill-opacity=\"0.16\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"214\" y=\"137\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"20\" fill=\"#2563eb\">+1</text><rect x=\"242\" y=\"102\" width=\"56\" height=\"56\" fill=\"#2563eb\" fill-opacity=\"0.16\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"270\" y=\"137\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"20\" fill=\"#2563eb\">+1</text><text x=\"158\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\">左列</text><text x=\"158\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1f2937\">最高 1 层</text><text x=\"214\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\">中列</text><text x=\"214\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1f2937\">最高 2 层</text><text x=\"270\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\">右列</text><text x=\"270\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1f2937\">最高 1 层</text><text x=\"118\" y=\"79\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\">后排最高 2 层</text><text x=\"118\" y=\"135\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1f2937\">前排最高 1 层</text><text x=\"214\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1f2937\">（下方是正面）</text></svg>", caption: "从上面看的 $6$ 个位置，格子里的数是小正方体的个数。",
@@ -545,14 +545,14 @@
 
 "27(2)": { answer: "$0.9x$；$(0.8x+30)$",
   keys: [
-    { q: "小于 300 但不小于 100", m: "对应表中“低于 300 元但不低于 100 元”这一行，全部打九折。", at: [[1, "全部打九折"]] },
+    { q: "小于 300 但不小于 100", m: "“不小于 $100$”就是大于或等于 $100$。对应表中“低于 300 元但不低于 100 元”这一行，全部打九折。", at: [[1, "全部打九折"]] },
     { q: "大于或等于 300", m: "对应表中最后一行，分成 $300$ 元和超过 $300$ 元的部分。", at: [[2, "前 $300$ 元打九折"], [2, "超过 $300$ 元的部分是 $(x-300)$ 元"]] },
     { q: "用含 x 的式子表示", m: "结果里可以有 $x$，要化到最简单。", at: [[1, "$0.9x$"], [2, "$0.8(x-300)$"]] }],
   knowledge: [{ name: "分段列代数式", content: "不同的范围用不同的算法。先看字母在哪个范围，再照这个范围的规定列式。" }],
-  idea: "把第 (1) 问的算法照搬过来，只是把 $500$ 换成 $x$。",
+  idea: "第一空只有一种折扣，直接打九折。第二空和第 (1) 问一样分两段算，把 $500$ 换成 $x$，再化简。",
   steps: [
     { title: "第一空：x 小于 300 但不小于 100", work: ["全部打九折，实际付款 $0.9x$ 元"] },
-    { title: "第二空：x 大于或等于 300", work: ["前 $300$ 元打九折，付 $300\\times0.9=270$（元）", "超过 $300$ 元的部分是 $(x-300)$ 元，打八折，付 $0.8(x-300)$ 元", "实际付款 $270+0.8(x-300)$", "$=270+0.8x-240$（去括号，$0.8\\times300=240$）", "$=0.8x+30$（元）"], why: "第 (1) 问里 $500-300$ 是超过的部分，这里用 $x-300$ 表示超过的部分。" }],
+    { title: "第二空：x 大于或等于 300", work: ["前 $300$ 元打九折，付 $300\\times0.9=270$（元）", "超过 $300$ 元的部分是 $(x-300)$ 元，打八折，付 $0.8(x-300)$ 元", "实际付款 $270+0.8(x-300)$", "$=270+0.8x-240$（去括号，$0.8\\times300=240$）", "$=0.8x+30$（$270-240=30$）", "所以实际付款 $(0.8x+30)$ 元"], why: "第 (1) 问里 $500-300$ 是超过的部分，这里用 $x-300$ 表示超过的部分。" }],
   crux: 2, end: [2, "$=0.8x+30$"],
   check: "取 $x=500$ 代入第二个式子：$0.8\\times500+30=430$，和第 (1) 问的结果一样。",
   pitfalls: ["第二空写成 $0.8x$，把前 $300$ 元也打了八折。前 $300$ 元打的是九折，要单独算。"],
@@ -567,8 +567,8 @@
   knowledge: [{ name: "整式的加减", content: "先去括号，再合并同类项。括号前面有数时，用这个数去乘括号里的每一项。" }],
   idea: "先表示第二次的货款，判断它在哪个范围，再分别列出两次付的钱，最后相加。",
   steps: [
-    { title: "判断两次购物各在哪个范围", work: ["$a$ 大于 $100$ 并且小于 $300$，第一次在打九折的范围里", "第二次的货款是 $(620-a)$ 元", "$a$ 最多不到 $300$，$620-300=320$，所以 $620-a$ 大于 $320$，超过了 $300$ 元"], why: "两个范围的算法不同，列式之前要先知道 $620-a$ 有没有超过 $300$。" },
-    { title: "分别列出两次付的钱", work: ["$\\because100\\lt a\\lt300$，第一次实际付款 $0.9a$ 元", "第二次实际付款 $0.8(620-a)+30$", "$=496-0.8a+30$（去括号，$0.8\\times620=496$）", "$=526-0.8a$（元）"] },
+    { title: "判断两次购物各在哪个范围", work: ["$a$ 大于 $100$ 并且小于 $300$，第一次在打九折的范围里", "第二次的货款是 $(620-a)$ 元", "$620-300=320$，$a$ 比 $300$ 小，减去的数更小，剩下的就更多，所以 $620-a$ 大于 $320$，超过了 $300$ 元"], why: "两个范围的算法不同，列式之前要先知道 $620-a$ 有没有超过 $300$。" },
+    { title: "分别列出两次付的钱", work: ["$\\because100\\lt a\\lt300$，第一次实际付款 $0.9a$ 元", "第二次实际付款 $0.8(620-a)+30$", "$=496-0.8a+30$（去括号，$0.8\\times620=496$）", "$=526-0.8a$（$496+30=526$）", "所以第二次实际付款 $(526-0.8a)$ 元"] },
     { title: "相加", work: ["$0.9a+526-0.8a$", "$=0.1a+526$（合并同类项）", "答：两次购物实际付款共 $(0.1a+526)$ 元"] }],
   crux: 1, end: [3, "$=0.1a+526$"],
   check: "取 $a=200$：第一次付 $200\\times0.9=180$ 元；第二次货款 $420$ 元，付 $270+120\\times0.8=366$ 元，共 $546$ 元。$0.1\\times200+526=546$，相等。",
@@ -600,17 +600,17 @@
     { title: "化简 2A - B", work: ["$2A-B=(6a^{2}b-4ab^{2}+2abc)-(-2a^{2}b+ab^{2}+2abc)$", "$=6a^{2}b-4ab^{2}+2abc+2a^{2}b-ab^{2}-2abc$（去括号，后面三项都变号）", "$=8a^{2}b-5ab^{2}$（合并同类项，$2abc$ 和 $-2abc$ 相加得 $0$）"] },
     { title: "代入求值", work: ["当 $a=\\dfrac{1}{8}$，$b=\\dfrac{1}{5}$ 时", "$8a^{2}b=8\\times\\left(\\dfrac{1}{8}\\right)^{2}\\times\\dfrac{1}{5}=8\\times\\dfrac{1}{64}\\times\\dfrac{1}{5}=\\dfrac{1}{40}$", "$5ab^{2}=5\\times\\dfrac{1}{8}\\times\\left(\\dfrac{1}{5}\\right)^{2}=5\\times\\dfrac{1}{8}\\times\\dfrac{1}{25}=\\dfrac{1}{40}$", "$2A-B=\\dfrac{1}{40}-\\dfrac{1}{40}=0$"], why: "两项分开算，约分更清楚，也不容易弄错平方。" }],
   crux: 1, end: [2, "$2A-B=\\dfrac{1}{40}-\\dfrac{1}{40}=0$"],
-  pitfalls: ["减 $B$ 时忘了给 $B$ 加括号，写成 $-2a^{2}b+ab^{2}+2abc$ 直接接在后面，符号全错。", "把 $8a^{2}b$ 里的平方当成 $8a$ 的平方。平方只管 $a$，不管前面的 $8$。"],
+  pitfalls: ["减 $B$ 时忘了变号，写成 $6a^{2}b-4ab^{2}+2abc-2a^{2}b+ab^{2}+2abc$，后面三项的符号都错了，算出来的是 $2A+B$。要先给 $B$ 加括号，再去括号。", "把 $8a^{2}b$ 里的平方当成 $8a$ 的平方。平方只管 $a$，不管前面的 $8$。"],
   summary: "整式相减先加括号再去括号，化到最简后代入；没有给值的字母化简后应当消掉。" },
 
 "29(1)": { answer: "$2025$",
   keys: [
     { q: "15² = 225，25² = 625，35² = 1225", m: "末尾两位都是 $25$，再看 $25$ 前面的数和十位数字有什么关系。", at: [[1, "$15^{2}=100\\times1\\times2+25=225$"], [1, "$25^{2}=100\\times2\\times3+25=625$"], [1, "$35^{2}=100\\times3\\times4+25=1225$"]] },
     { goal: true, q: "45²", m: "$45$ 的十位数字是 $4$。" }],
-  knowledge: [{ name: "个位是 5 的两位数的平方", content: "十位数字乘比它大 $1$ 的数，写在前面；末尾写 $25$。写成算式是：$100\\times$ 十位数字 $\\times$（十位数字 $+1$）$+25$。" }],
+  knowledge: [{ name: "个位是 5 的两位数的平方", content: "用十位数字乘比十位数字大 $1$ 的数，积写在前面；末尾写 $25$。写成算式是：$100\\times$ 十位数字 $\\times$（十位数字 $+1$）$+25$。" }],
   idea: "先从三个算式里找出规律，再用到 $45$ 上。",
   steps: [
-    { title: "找规律", work: ["$15^{2}=100\\times1\\times2+25=225$", "$25^{2}=100\\times2\\times3+25=625$", "$35^{2}=100\\times3\\times4+25=1225$", "规律：用十位数字乘比十位数字大 $1$ 的数，再乘 $100$，最后加 $25$"], why: "$225$、$625$、$1225$ 去掉末尾的 $25$，剩下 $2$、$6$、$12$，正好是 $1\\times2$、$2\\times3$、$3\\times4$。" },
+    { title: "找规律", work: ["$15^{2}=100\\times1\\times2+25=225$", "$25^{2}=100\\times2\\times3+25=625$", "$35^{2}=100\\times3\\times4+25=1225$", "规律：用十位数字乘比十位数字大 $1$ 的数，再乘 $100$，最后加 $25$"], why: "$225$、$625$、$1225$ 去掉末尾的 $25$，剩下 $2$、$6$、$12$，正好是 $1\\times2$、$2\\times3$、$3\\times4$。$2$ 后面接着写 $25$ 是 $225$，就是 $2\\times100+25$，所以算式里要乘 $100$。" },
     { title: "用到 45 上", work: ["$45$ 的十位数字是 $4$", "$45^{2}=100\\times4\\times5+25=2025$"] }],
   crux: 1, end: [2, "$45^{2}=100\\times4\\times5+25=2025$"],
   check: "直接相乘：$45\\times45=45\\times40+45\\times5=1800+225=2025$。",
@@ -643,7 +643,7 @@
   idea: "先用字母写出两个两位数和规律的等式，再把左边展开，用 $a+b=10$ 化成右边。",
   steps: [
     { title: "用代数式写出规律", work: ["两个两位数分别是 $10m+a$ 和 $10m+b$", "规律是：$(10m+a)(10m+b)=100m(m+1)+ab$"], why: "照着 $100\\times5\\times6+2\\times8$ 写：$5$ 换成 $m$，$6$ 换成 $m+1$，$2\\times8$ 换成 $ab$。" },
-    { title: "把左边展开", work: ["左边 $=(10m+a)(10m+b)$", "$=10m(10m+b)+a(10m+b)$（乘法分配律）", "$=100m^{2}+10mb+10ma+ab$（乘法分配律）", "$=100m^{2}+10m(a+b)+ab$（反过来用乘法分配律）"], why: "条件是 $a+b=10$，所以要把含 $a$、含 $b$ 的两项放在一起，凑出 $a+b$。" },
+    { title: "把左边展开", work: ["左边 $=(10m+a)(10m+b)$", "$=10m(10m+b)+a(10m+b)$（把 $10m+b$ 看成一个整体，用乘法分配律）", "$=100m^{2}+10mb+10ma+ab$（两个括号分别用乘法分配律）", "$=100m^{2}+10m(a+b)+ab$（反过来用乘法分配律）"], why: "条件是 $a+b=10$，所以要把含 $a$、含 $b$ 的两项放在一起，凑出 $a+b$。" },
     { title: "代入 a + b = 10", work: ["$\\because a+b=10$", "$\\therefore$ 左边 $=100m^{2}+10m\\times10+ab$", "$=100m^{2}+100m+ab$", "$=100m(m+1)+ab$（反过来用乘法分配律）", "右边 $=100m(m+1)+ab$", "$\\therefore$ 左边 $=$ 右边，规律成立"] }],
   crux: 2, end: [1, "$(10m+a)(10m+b)=100m(m+1)+ab$"],
   pitfalls: ["把两位数写成 $ma$，$ma$ 表示 $m$ 乘 $a$，后面就全错了。应写成 $10m+a$。", "只举几个数算一算就说规律成立。举例不能代替证明，要用字母算。"],
@@ -662,20 +662,20 @@
     { title: "检查点 F", work: ["点 $F$ 表示 $6.5$", "$FM=6.5-(-7)=13.5$，$FN=6.5-2=4.5$", "$2FN=2\\times4.5=9$，$13.5$ 不等于 $9$，点 $F$ 不是"] },
     { title: "检查点 G", work: ["点 $G$ 表示 $11$", "$GM=11-(-7)=18$，$GN=11-2=9$", "$2GN=2\\times9=18$，$GM=2GN$，点 $G$ 是【M，N】的追随点"] }],
   crux: 1, end: [4, "$GM=2GN$"],
-  pitfalls: ["把【M，N】的顺序看反，去找到 $N$ 的距离是到 $M$ 的距离 $2$ 倍的点。写在前面的点对应较长的距离。", "算 $-3-(-7)$ 时丢了负号，算成 $-10$。距离不会是负数，算出负数就要检查。"],
+  pitfalls: ["把【M，N】的顺序看反，错用 $EN=2EM$ 这样的关系去检查。【M，N】里 $M$ 写在前面，到 $M$ 的距离才是较长的一段。", "算 $-3-(-7)$ 时丢了负号，算成 $-10$。距离不会是负数，算出负数就要检查。"],
   summary: "新定义题先把定义翻译成一个等式，再把每个点代进去检查。" },
 
 "30(2)": { answer: "$-4$ 或 $-16$",
   keys: [
-    { q: "【N，M】追随点 H", m: "$N$ 写在前面，所以到 $N$ 的距离较长，$HN=2HM$。", at: [[1, "$HN=2HM$"]] },
+    { q: "【N，M】追随点", m: "$N$ 写在前面，所以到 $N$ 的距离较长，$HN=2HM$。", at: [[1, "$HN=2HM$"]] },
     { q: "点 M 表示 -7，点 N 表示 2", src: "大题干", m: "先算出 $MN$ 的长度，再用 $MN$ 和 $HN$、$HM$ 的关系。", at: [[1, "$MN=2-(-7)=9$"]] },
-    { goal: true, q: "点 H 所表示的数", src: "本题的问题", m: "点 $H$ 可能在 $M$、$N$ 之间，也可能在 $M$ 的左边，要分开求。" }],
+    { goal: true, q: "H 所表示的数", m: "点 $H$ 可能在 $M$、$N$ 之间，也可能在 $M$ 的左边，要分开求。" }],
   knowledge: [{ name: "数轴上的分类讨论", content: "题目没有说点在哪里时，用已知的两个点把数轴分成左边、中间、右边三段，每一段分别求，再合起来。" }],
   idea: "先把追随点的意思写成 $HN=2HM$，再按点 $H$ 的位置分三种情况，每种情况用 $MN=9$ 求 $HM$。",
   steps: [
     { title: "写出距离关系", work: ["点 $H$ 是【N，M】的追随点，所以 $HN=2HM$", "$MN=2-(-7)=9$"] },
     { title: "点 H 在 M、N 之间（图中红色的 H₁）", work: ["$HM+HN=MN=9$", "把 $HN$ 换成 $2HM$：$HM+2HM=9$", "$3HM=9$（合并同类项）", "$HM=3$（两边都除以 $3$）", "点 $H$ 在点 $M$ 右边 $3$ 个单位长度，表示的数是 $-7+3=-4$"] },
-    { title: "点 H 在 M 的左边（图中蓝色的 H₂）", work: ["$HN-HM=MN=9$", "把 $HN$ 换成 $2HM$：$2HM-HM=9$", "$HM=9$（合并同类项）", "点 $H$ 在点 $M$ 左边 $9$ 个单位长度，表示的数是 $-7-9=-16$"], why: "$HN$ 比 $HM$ 长，点 $H$ 离 $M$ 更近。点 $H$ 在 $M$ 的左边也符合，这种情况容易漏掉。" },
+    { title: "点 H 在 M 的左边（图中蓝色的 H₂）", work: ["点 $M$ 在 $H$ 和 $N$ 之间，$HN$ 去掉 $HM$ 就是 $MN$，所以 $HN-HM=MN=9$", "把 $HN$ 换成 $2HM$：$2HM-HM=9$", "$HM=9$（合并同类项）", "点 $H$ 在点 $M$ 左边 $9$ 个单位长度，表示的数是 $-7-9=-16$"], why: "$HN$ 比 $HM$ 长，点 $H$ 离 $M$ 更近。点 $H$ 在 $M$ 的左边也符合，这种情况容易漏掉。" },
     { title: "点 H 在 N 的右边", work: ["点 $H$ 在 $N$ 的右边时，$HN$ 比 $HM$ 短，不可能有 $HN=2HM$，这种情况没有", "所以点 $H$ 表示的数是 $-4$ 或 $-16$"] }],
   crux: 3, end: [4, "$-4$ 或 $-16$"],
   figures: [{ svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 124\"><line x1=\"8\" y1=\"38\" x2=\"434\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M440 38l-10 -4v8z\" fill=\"#1f2937\"/><line x1=\"24\" y1=\"33\" x2=\"24\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"44\" y1=\"33\" x2=\"44\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"64\" y1=\"33\" x2=\"64\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"84\" y1=\"33\" x2=\"84\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"104\" y1=\"33\" x2=\"104\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"124\" y1=\"33\" x2=\"124\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"144\" y1=\"33\" x2=\"144\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"164\" y1=\"33\" x2=\"164\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"184\" y1=\"33\" x2=\"184\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"204\" y1=\"33\" x2=\"204\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"224\" y1=\"33\" x2=\"224\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"244\" y1=\"33\" x2=\"244\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"264\" y1=\"33\" x2=\"264\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"284\" y1=\"33\" x2=\"284\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"304\" y1=\"33\" x2=\"304\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"324\" y1=\"33\" x2=\"324\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"344\" y1=\"33\" x2=\"344\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"364\" y1=\"33\" x2=\"364\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"384\" y1=\"33\" x2=\"384\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"404\" y1=\"33\" x2=\"404\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"424\" y1=\"33\" x2=\"424\" y2=\"38\" stroke=\"#1f2937\" stroke-width=\"1\"/><circle cx=\"224\" cy=\"38\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"224\" y=\"25\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"224\" y=\"58\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">−7</text><circle cx=\"404\" cy=\"38\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"404\" y=\"25\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text><text x=\"404\" y=\"58\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2</text><circle cx=\"284\" cy=\"38\" r=\"4\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"284\" y=\"25\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">H₁</text><text x=\"284\" y=\"58\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">−4</text><circle cx=\"44\" cy=\"38\" r=\"4\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"44\" y=\"25\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\">H₂</text><text x=\"44\" y=\"58\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">−16</text><line x1=\"224\" y1=\"84\" x2=\"284\" y2=\"84\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"80\" x2=\"224\" y2=\"88\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"284\" y1=\"80\" x2=\"284\" y2=\"88\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"254\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">3</text><line x1=\"284\" y1=\"84\" x2=\"404\" y2=\"84\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"284\" y1=\"80\" x2=\"284\" y2=\"88\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"404\" y1=\"80\" x2=\"404\" y2=\"88\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"344\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">6</text><line x1=\"44\" y1=\"84\" x2=\"224\" y2=\"84\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"80\" x2=\"44\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"80\" x2=\"224\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"134\" y=\"80\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">9</text><line x1=\"44\" y1=\"112\" x2=\"404\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"108\" x2=\"44\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"404\" y1=\"108\" x2=\"404\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"224\" y=\"108\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">18</text></svg>", caption: "$H_1$ 在 $M$、$N$ 之间，$H_2$ 在 $M$ 的左边，两个点到 $N$ 的距离都是到 $M$ 的距离的 $2$ 倍。",
@@ -696,9 +696,9 @@
   idea: "先用 $t$ 表示 $PN$、$PM$，再看谁是追随点：分成 $P$、$N$、$M$ 三类，每类列出两个倍数关系，解出 $t$ 后检查是否在运动的时间里。",
   steps: [
     { title: "用 t 表示三段距离", work: ["设运动的时间是 $t$ 秒，$MN=2-(-7)=9$", "点 $P$ 从 $N$ 向左走了 $2t$ 个单位长度，$PN=2t$", "$PM=MN-PN=9-2t$", "走完 $MN$ 就停止，$t$ 最大是 $9\\div2=4.5$"] },
-    { title: "点 P 是追随点", work: ["情况一：$PM=2PN$，即 $9-2t=2\\times2t$", "$9-2t=4t$", "$9=6t$（移项、合并同类项）", "$t=\\dfrac{3}{2}$（两边都除以 $6$）", "情况二：$PN=2PM$，即 $2t=2(9-2t)$", "$2t=18-4t$（去括号）", "$6t=18$（移项、合并同类项）", "$t=3$（两边都除以 $6$）", "$\\dfrac{3}{2}$ 和 $3$ 都不超过 $4.5$，都可以"] },
-    { title: "点 N 是追随点", work: ["情况一：$MN=2PN$，即 $9=2\\times2t$", "$9=4t$", "$t=\\dfrac{9}{4}$（两边都除以 $4$），不超过 $4.5$，可以", "情况二：$PN=2MN$，即 $2t=18$", "$t=9$（两边都除以 $2$），$9$ 超过 $4.5$，舍去"], why: "追随点不一定是运动的点 $P$。点 $N$ 不动，但 $N$ 到 $P$ 的距离在变，$N$ 也可能成为追随点。" },
-    { title: "点 M 是追随点", work: ["情况一：$MN=2PM$，即 $9=2(9-2t)$", "$9=18-4t$（去括号）", "$4t=9$（移项、合并同类项）", "$t=\\dfrac{9}{4}$（两边都除以 $4$），和点 $N$ 是追随点时求出的时刻相同", "情况二：$PM=2MN$，但是 $PM$ 最长是 $9$，$2MN=18$，不可能相等"] },
+    { title: "点 P 是追随点", work: ["情况一：$PM=2PN$，即 $9-2t=2\\times2t$", "$9-2t=4t$", "$9=4t+2t$（移项）", "$9=6t$（合并同类项）", "$t=\\dfrac{3}{2}$（两边都除以 $6$）", "情况二：$PN=2PM$，即 $2t=2(9-2t)$", "$2t=18-4t$（去括号）", "$2t+4t=18$（移项）", "$6t=18$（合并同类项）", "$t=3$（两边都除以 $6$）", "$\\dfrac{3}{2}$ 和 $3$ 都不超过 $4.5$，都可以"] },
+    { title: "点 N 是追随点", work: ["情况一：$MN=2PN$，即 $9=2\\times2t$", "$9=4t$", "$t=\\dfrac{9}{4}$（两边都除以 $4$），不超过 $4.5$，可以", "情况二：$PN=2MN$，即 $2t=2\\times9=18$", "$t=9$（两边都除以 $2$），$9$ 超过 $4.5$，舍去"], why: "追随点不一定是运动的点 $P$。点 $N$ 不动，但 $N$ 到 $P$ 的距离在变，$N$ 也可能成为追随点。" },
+    { title: "点 M 是追随点", work: ["情况一：$MN=2PM$，即 $9=2(9-2t)$", "$9=18-4t$（去括号）", "$4t=18-9$（移项）", "$4t=9$", "$t=\\dfrac{9}{4}$（两边都除以 $4$），和点 $N$ 是追随点时求出的时刻相同", "情况二：$PM=2MN$，但是 $PM$ 最长是 $9$，$2MN=18$，不可能相等"] },
     { title: "合起来", work: ["$t=\\dfrac{3}{2}$ 或 $t=3$ 或 $t=\\dfrac{9}{4}$"] }],
   crux: 3, end: [5, "$t=\\dfrac{3}{2}$ 或 $t=3$ 或 $t=\\dfrac{9}{4}$"],
   figures: [{ svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 364\"><text x=\"12\" y=\"20\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1f2937\">t = 3/2：PM 是 PN 的 2 倍，P 是追随点</text><line x1=\"8\" y1=\"58\" x2=\"434\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M440 58l-10 -4v8z\" fill=\"#1f2937\"/><line x1=\"26\" y1=\"53\" x2=\"26\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"62\" y1=\"53\" x2=\"62\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"98\" y1=\"53\" x2=\"98\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"134\" y1=\"53\" x2=\"134\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"170\" y1=\"53\" x2=\"170\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"206\" y1=\"53\" x2=\"206\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"242\" y1=\"53\" x2=\"242\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"278\" y1=\"53\" x2=\"278\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"314\" y1=\"53\" x2=\"314\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"350\" y1=\"53\" x2=\"350\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"386\" y1=\"53\" x2=\"386\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"422\" y1=\"53\" x2=\"422\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"1\"/><circle cx=\"62\" cy=\"58\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"62\" y=\"46\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"62\" y=\"78\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">−7</text><circle cx=\"386\" cy=\"58\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"386\" y=\"46\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text><text x=\"386\" y=\"78\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2</text><circle cx=\"278\" cy=\"58\" r=\"4\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"278\" y=\"46\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">P</text><text x=\"278\" y=\"78\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">−1</text><line x1=\"62\" y1=\"102\" x2=\"278\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"62\" y1=\"98\" x2=\"62\" y2=\"106\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"278\" y1=\"98\" x2=\"278\" y2=\"106\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"170\" y=\"98\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">6</text><line x1=\"278\" y1=\"102\" x2=\"386\" y2=\"102\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"278\" y1=\"98\" x2=\"278\" y2=\"106\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"386\" y1=\"98\" x2=\"386\" y2=\"106\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"332\" y=\"98\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\">3</text><text x=\"12\" y=\"142\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1f2937\">t = 9/4：MN 是 PN、PM 的 2 倍，N、M 是追随点</text><line x1=\"8\" y1=\"180\" x2=\"434\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M440 180l-10 -4v8z\" fill=\"#1f2937\"/><line x1=\"26\" y1=\"175\" x2=\"26\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"62\" y1=\"175\" x2=\"62\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"98\" y1=\"175\" x2=\"98\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"134\" y1=\"175\" x2=\"134\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"206\" y1=\"175\" x2=\"206\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"242\" y1=\"175\" x2=\"242\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"278\" y1=\"175\" x2=\"278\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"314\" y1=\"175\" x2=\"314\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"350\" y1=\"175\" x2=\"350\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"386\" y1=\"175\" x2=\"386\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"422\" y1=\"175\" x2=\"422\" y2=\"180\" stroke=\"#1f2937\" stroke-width=\"1\"/><circle cx=\"62\" cy=\"180\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"62\" y=\"168\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"62\" y=\"200\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">−7</text><circle cx=\"386\" cy=\"180\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"386\" y=\"168\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text><text x=\"386\" y=\"200\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2</text><circle cx=\"224\" cy=\"180\" r=\"4\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"224\" y=\"168\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">P</text><text x=\"224\" y=\"200\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">−2.5</text><line x1=\"62\" y1=\"224\" x2=\"224\" y2=\"224\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"62\" y1=\"220\" x2=\"62\" y2=\"228\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"220\" x2=\"224\" y2=\"228\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"143\" y=\"220\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">4.5</text><line x1=\"224\" y1=\"224\" x2=\"386\" y2=\"224\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"220\" x2=\"224\" y2=\"228\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"386\" y1=\"220\" x2=\"386\" y2=\"228\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"305\" y=\"220\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\">4.5</text><text x=\"12\" y=\"264\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#1f2937\">t = 3：PN 是 PM 的 2 倍，P 是追随点</text><line x1=\"8\" y1=\"302\" x2=\"434\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M440 302l-10 -4v8z\" fill=\"#1f2937\"/><line x1=\"26\" y1=\"297\" x2=\"26\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"62\" y1=\"297\" x2=\"62\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"98\" y1=\"297\" x2=\"98\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"134\" y1=\"297\" x2=\"134\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"170\" y1=\"297\" x2=\"170\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"206\" y1=\"297\" x2=\"206\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"242\" y1=\"297\" x2=\"242\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"278\" y1=\"297\" x2=\"278\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"314\" y1=\"297\" x2=\"314\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"350\" y1=\"297\" x2=\"350\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"386\" y1=\"297\" x2=\"386\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><line x1=\"422\" y1=\"297\" x2=\"422\" y2=\"302\" stroke=\"#1f2937\" stroke-width=\"1\"/><circle cx=\"62\" cy=\"302\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"62\" y=\"290\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"62\" y=\"322\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">−7</text><circle cx=\"386\" cy=\"302\" r=\"4\" fill=\"#1f2937\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"386\" y=\"290\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text><text x=\"386\" y=\"322\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">2</text><circle cx=\"170\" cy=\"302\" r=\"4\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"170\" y=\"290\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">P</text><text x=\"170\" y=\"322\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#e11d48\">−4</text><line x1=\"62\" y1=\"346\" x2=\"170\" y2=\"346\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"62\" y1=\"342\" x2=\"62\" y2=\"350\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"342\" x2=\"170\" y2=\"350\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"116\" y=\"342\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">3</text><line x1=\"170\" y1=\"346\" x2=\"386\" y2=\"346\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"342\" x2=\"170\" y2=\"350\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"386\" y1=\"342\" x2=\"386\" y2=\"350\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"278\" y=\"342\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#16a34a\">6</text></svg>", caption: "三个时刻点 $P$ 的位置。线段下面的数是两点间的距离。",

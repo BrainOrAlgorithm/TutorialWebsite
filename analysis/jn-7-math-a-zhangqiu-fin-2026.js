@@ -32,7 +32,7 @@
     { key: "C", correct: true, reason: "路线越接近连接 $A$、$B$ 两点的线段，路程越短，能解释路程为什么缩短。" },
     { key: "D", correct: false, reason: "这句话只是规定了什么叫“两点间的距离”，没有说明哪条路线短。" }],
   pitfalls: ["把“两点确定一条直线”和“两点之间线段最短”弄混。前一句用来说明位置固定，后一句用来说明路程最短。"],
-  summary: "现象里说“变短、最近”，用“两点之间线段最短”；现象里说“固定、对齐”，用“两点确定一条直线”。" },
+  summary: "解释生活现象，先圈出现象里的关键词，再找意思对得上的那句话。看到“变短、最近”，就找带“最短”的那一句。" },
 
 "3": { answer: "B",
   knowledge: [{ name: "科学记数法", content: "把大于 $10$ 的数写成 $a\\times10^{n}$ 的形式，其中 $1\\le a<10$，$n$ 是正整数。小数点向左移动几位，$n$ 就是几。" }],
@@ -49,7 +49,7 @@
     { key: "B", correct: true, reason: "$1.2$ 在 $1$ 和 $10$ 之间，$n$ 也数对了。" },
     { key: "C", correct: false, reason: "$12$ 比 $10$ 大，不能当 $a$，而且 $n$ 也不对。" },
     { key: "D", correct: false, reason: "$12$ 比 $10$ 大，不能当 $a$，而且 $12\\times10^{4}=120000$，大小也不对。" }],
-  pitfalls: ["把 $n$ 写成整数的位数。$12000$ 是 $5$ 位数，$n$ 要比位数少 $1$，是 $4$。"],
+  pitfalls: ["只顾着让大小相等，写成 $12\\times10^{3}$。虽然 $12\\times10^{3}=12000$，但 $12$ 比 $10$ 大，这不是科学记数法。"],
   summary: "大于 $10$ 的数写成科学记数法，$a$ 只留一位整数，$n$ 等于原数的整数位数减 $1$。" },
 
 "4": { answer: "D",
@@ -93,7 +93,7 @@
     { name: "方位角", content: "从正北或正南方向开始，向东或向西转过多少度，就写成“北偏东多少度”这类说法。描述一条射线的方向时用。" },
     { name: "度和分的换算", content: "$1^\\circ=60'$。分不够减时，从度里借 $1^\\circ$ 当作 $60'$。" }],
   keys: [
-    { q: "∠AOC = 150°43′", m: "$\\angle AOC$ 是射线 $OA$ 和正南方向的夹角，用 $180^\\circ$ 减去它，就是射线 $OA$ 和正北方向的夹角。", at: [[1, "$180^\\circ-150^\\circ43'$"]] },
+    { q: "∠AOC = 150°43′", m: "$\\angle AOC$ 是射线 $OA$ 和正南方向的夹角，用 $180^\\circ$ 减去 $\\angle AOC$，就是射线 $OA$ 和正北方向的夹角。", at: [[1, "$180^\\circ-150^\\circ43'$"]] },
     { q: "射线 OC 指向正南，点 A 在正北方向的东侧", src: "题图", m: "正南和正北在同一条直线上，合起来是 $180^\\circ$；点 $A$ 在东侧，所以是“偏东”。", at: [[1, "正南方向和正北方向在同一条直线上"], [2, "从正北方向向东转"]] },
     { goal: true, q: "射线 OA 的方向", m: "求出射线 $OA$ 从正北方向向东转了多少度。" }],
   idea: "先求射线 $OA$ 和正北方向的夹角，再看射线 $OA$ 偏向哪一边。",
@@ -106,13 +106,13 @@
     { key: "B", correct: true, reason: "从正北方向量起，向东转 $29^\\circ17'$，方向和度数都对。" },
     { key: "C", correct: false, reason: "$150^\\circ43'$ 是射线 $OA$ 和正南方向的夹角，不是和正北方向的夹角。" },
     { key: "D", correct: false, reason: "借 $1^\\circ$ 时当成了 $100'$，用 $100-43=57$ 得到 $57'$。$1^\\circ$ 只有 $60'$。" }],
-  pitfalls: ["度减分时按 $100$ 借位，得到 $29^\\circ57'$。度和分是六十进制，借 $1^\\circ$ 要当作 $60'$。"],
+  pitfalls: ["从 $180^\\circ$ 里借走 $1^\\circ$ 后，忘了把 $180^\\circ$ 改成 $179^\\circ$，得到 $30^\\circ17'$。"],
   summary: "写方位角，先求和正北或正南方向的夹角，再看偏东还是偏西。" },
 
 "7": { answer: "D",
   knowledge: [
     { name: "代数式的值与某个字母无关", content: "合并同类项后，含这个字母的每一项的系数都等于 $0$，这个字母取什么数，结果都不变。" },
-    { name: "完全平方公式", content: "$(x-2)^{2}=x^{2}-4x+4$。展开两数差的平方时用，中间一项是两数乘积的 $2$ 倍。" }],
+    { name: "完全平方公式", content: "$(m-n)^{2}=m^{2}-2mn+n^{2}$，所以 $(x-2)^{2}=x^{2}-4x+4$。展开两数差的平方时用，中间一项是减去两数乘积的 $2$ 倍。" }],
   keys: [
     { q: "- b(x - 2)²", m: "先把 $(x-2)^{2}$ 展开，再用 $-b$ 去乘括号里的每一项，注意变号。", at: [[1, "$-b(x-2)^{2}=-b(x^{2}-4x+4)$"]] },
     { q: "与字母 x 的取值无关", m: "$x^{2}$ 的系数和 $x$ 的系数都必须等于 $0$。", at: [[3, "$2-b=0$"], [3, "$a+4b=0$"]] },
@@ -142,7 +142,7 @@
     { goal: true, q: "所列方程正确的是", m: "只要列出方程，不用求解。" }],
   idea: "两次量用的是同一根绳子。用两种折法分别表示绳子的总长，再让两个式子相等。",
   steps: [
-    { title: "用三折表示绳长", work: ["井深是 $x$ 尺，每一份从井底到井外多出 $4$ 尺，每份长 $(x+4)$ 尺", "共 $3$ 份，$\\therefore$ 绳长是 $3(x+4)$ 尺"], why: "折起来以后，每一份都要从井底伸到井外，所以每一份都多 $4$ 尺。" },
+    { title: "用三折表示绳长", work: ["井深是 $x$ 尺，每一份比井深多 $4$ 尺，每份长 $(x+4)$ 尺", "共 $3$ 份，$\\therefore$ 绳长是 $3(x+4)$ 尺"], why: "折起来以后，每一份都要从井底伸到井外，所以每一份都多 $4$ 尺。" },
     { title: "用四折表示绳长", work: ["每一份比井深多 $1$ 尺，每份长 $(x+1)$ 尺", "共 $4$ 份，$\\therefore$ 绳长是 $4(x+1)$ 尺"], why: "和三折的道理一样，换成 $4$ 份。" },
     { title: "列方程", work: ["绳子的总长不变，$\\therefore 3(x+4)=4(x+1)$"], why: "同一根绳子，不管怎样折，总长都相同。" }],
   crux: 1, end: [3, "$\\therefore 3(x+4)=4(x+1)$"],
@@ -152,7 +152,7 @@
     { key: "C", correct: false, reason: "用了减法，而且把 $1$ 和 $4$ 放反了。绳子露在井外，每一份比井深长，应该用加法。" },
     { key: "D", correct: false, reason: "用了减法，又少了括号。绳子每一份都比井深长，应该在括号里用加法。" }],
   check: "解这个方程得 $x=8$，绳长是 $36$ 尺。三折每份 $12$ 尺，比井深多 $4$ 尺；四折每份 $9$ 尺，比井深多 $1$ 尺，和题意一致。",
-  pitfalls: ["把方程写成 $3x+4=4x+1$。多出的 $4$ 尺是每一份都多出来的，要写成 $3(x+4)$。"],
+  pitfalls: ["把“三折”当成对折三次，以为绳子分成了 $8$ 份。题目里的“三折”是折成 $3$ 等份，“四折”是折成 $4$ 等份。"],
   summary: "同一个量有两种说法时，各用一个式子表示，再用等号连起来。" },
 
 "9": { answer: "B",
@@ -168,20 +168,20 @@
     { title: "列方程求刀数", work: ["$1+3n=100$", "移项，得 $3n=100-1$", "合并，得 $3n=99$", "系数化为 $1$，得 $n=33$"], why: "题目给了最后的段数 $100$，倒过来求 $n$ 就用方程。" }],
   crux: 1, end: [2, "$n=33$"],
   options: [
-    { key: "A", correct: false, reason: "用 $100\\div4=25$，是把每一刀都当成多 $4$ 段。第一刀后有 $4$ 段，是因为原来就有 $1$ 段。" },
+    { key: "A", correct: false, reason: "用 $100\\div4=25$，是把每一刀都当成多 $4$ 段。第一刀后有 $4$ 段，是原来的 $1$ 段加上多出的 $3$ 段。" },
     { key: "B", correct: true, reason: "剪 $33$ 刀，段数正好是 $100$。" },
     { key: "C", correct: false, reason: "剪 $34$ 刀得到 $1+3\\times34=103$ 段，多剪了一刀。" },
-    { key: "D", correct: false, reason: "剪 $49$ 刀得到 $1+3\\times49=148$ 段。这是把每一刀当成只多 $2$ 段算出来的。" }],
+    { key: "D", correct: false, reason: "剪 $49$ 刀得到 $1+3\\times49=148$ 段，比 $100$ 段多。" }],
   pitfalls: ["忘了绳子原来就是 $1$ 段，直接列 $3n=100$，算出来的 $n$ 不是整数。段数要写成 $1+3n$。"],
   summary: "找规律题先看“每次多几个”，再写出“开始的数 + 每次多的数 × 次数”。" },
 
 "10": { answer: "D",
   knowledge: [
-    { name: "去掉绝对值符号", content: "绝对值里面的数是正数或 $0$，直接去掉绝对值符号；里面的数是负数或 $0$，去掉后变成它的相反数。" },
+    { name: "去掉绝对值符号", content: "绝对值里面的数是正数或 $0$，直接去掉绝对值符号；里面的数是负数或 $0$，去掉绝对值符号后，要写成里面这个数的相反数。" },
     { name: "分情况解方程后要检验范围", content: "每种情况都有自己的范围，解出的 $x$ 不在这个范围里，就要舍去。" }],
   keys: [
     { q: "仿照上面的方法", m: "例题按绝对值里面的 $x$ 是正还是负分两种情况；这道题绝对值里面是 $x-3$，要按 $x-3$ 是正还是负来分。", at: [[1, "$x-3>0$"], [1, "$x-3\\le0$"]] },
-    { q: "解得 x = 1 > 0（舍去）", m: "提醒我们：解出 $x$ 后，要看它在不在这种情况的范围里，不在就舍去。", at: [[2, "舍去"], [3, "舍去"]] },
+    { q: "解得 x = 1 > 0（舍去）", m: "提醒我们：解出 $x$ 后，要看 $x$ 在不在这种情况的范围里，不在就舍去。", at: [[2, "舍去"], [3, "舍去"]] },
     { q: "(|x - 3| + 1)/2 = x/3 - 3", m: "分母是 $2$ 和 $3$，两边都乘 $6$ 去分母，右边单独的 $3$ 也要乘 $6$。", at: [[2, "$3(x-2)=2x-18$"], [3, "$3(4-x)=2x-18$"]] },
     { goal: true, q: "的解为", m: "把两种情况里留下来的解合起来。" }],
   idea: "先按 $x-3$ 的正负分成两种情况，去掉绝对值符号，各解一个方程，再看解在不在范围里。",
@@ -197,12 +197,12 @@
     { key: "C", correct: false, reason: "两个数都是只解方程、没有检查范围得到的，都不是原方程的解。" },
     { key: "D", correct: true, reason: "两种情况都没有留下解，说明原方程没有解。" }],
   check: "换个办法看：$|x-3|$ 不会是负数，所以左边至少是 $\\dfrac{1}{2}$。右边 $\\dfrac{x}{3}-3$ 要是正数，$x$ 必须大于 $9$。大于 $9$ 的数只属于情况①，而情况①只解出 $-12$，所以没有解。",
-  pitfalls: ["解出 $x=-12$ 和 $x=6$ 后没有看范围，直接选了 C。每解出一个数，都要和这种情况的范围比一比。", "去分母时右边的 $3$ 忘记乘 $6$，写成 $3(x-2)=2x-3$，后面全错。"],
+  pitfalls: ["去分母时右边的 $3$ 忘记乘 $6$，写成 $3(x-2)=2x-3$，后面全错。"],
   summary: "含绝对值的方程，按绝对值里面的正负分情况，去掉绝对值符号解方程，最后一定检查范围。",
   figures: [{ svg: "<svg viewBox=\"0 0 460 185\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"20.0\" y=\"26.0\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"start\">情况①：范围是 x &gt; 3，解得 x = -12</text><line x1=\"20.0\" y1=\"66.0\" x2=\"430.0\" y2=\"66.0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M430.0 61.0L440.0 66.0L430.0 71.0Z\" fill=\"#1f2937\"/><rect x=\"303.5\" y=\"52.0\" width=\"121.5\" height=\"14.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"303.5\" y1=\"52.0\" x2=\"425.0\" y2=\"52.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"303.5\" y1=\"66.0\" x2=\"303.5\" y2=\"52.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"303.5\" cy=\"66.0\" r=\"3.5\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"71.0\" cy=\"66.0\" r=\"3.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"71.0\" y=\"84.0\" font-size=\"13\" fill=\"#e11d48\" text-anchor=\"middle\">-12</text><text x=\"303.5\" y=\"84.0\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\">3</text><text x=\"257.0\" y=\"84.0\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"middle\">0</text><line x1=\"257.0\" y1=\"62.0\" x2=\"257.0\" y2=\"66.0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"20.0\" y=\"116.0\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"start\">情况②：范围是 x ≤ 3，解得 x = 6</text><line x1=\"20.0\" y1=\"156.0\" x2=\"430.0\" y2=\"156.0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M430.0 151.0L440.0 156.0L430.0 161.0Z\" fill=\"#1f2937\"/><rect x=\"20.0\" y=\"142.0\" width=\"283.5\" height=\"14.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"20.0\" y1=\"142.0\" x2=\"303.5\" y2=\"142.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"303.5\" y1=\"156.0\" x2=\"303.5\" y2=\"142.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"303.5\" cy=\"156.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"350.0\" cy=\"156.0\" r=\"3.5\" fill=\"#e11d48\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><text x=\"350.0\" y=\"174.0\" font-size=\"13\" fill=\"#e11d48\" text-anchor=\"middle\">6</text><text x=\"303.5\" y=\"174.0\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\">3</text><text x=\"257.0\" y=\"174.0\" font-size=\"13\" fill=\"#1f2937\" text-anchor=\"middle\">0</text><line x1=\"257.0\" y1=\"152.0\" x2=\"257.0\" y2=\"156.0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/></svg>", caption: "蓝色是每种情况允许的范围，红点是解出的数。两个红点都不在蓝色范围里，所以都舍去。", legend: [{ color: "#2563eb", style: "fill", label: "这种情况允许的 $x$ 的范围（空心点表示不含 $3$，实心点表示含 $3$）" }, { color: "#e11d48", style: "mark", label: "解方程得到的数" }] }] },
 
 "11": { answer: "$2$",
-  knowledge: [{ name: "互为相反数的两个数的和", content: "两个数互为相反数，它们相加等于 $0$。知道两个式子互为相反数时，用它列方程。" }],
+  knowledge: [{ name: "互为相反数的两个数的和", content: "两个数互为相反数，它们相加等于 $0$。知道两个式子互为相反数时，让两个式子的和等于 $0$，就列出了方程。" }],
   keys: [
     { q: "x + 1 与 2x - 7 的值是互为相反数", m: "两个式子相加等于 $0$，这样就有了方程。", at: [[1, "$(x+1)+(2x-7)=0$"]] },
     { goal: true, q: "x 的值", m: "解出方程里的 $x$。" }],
@@ -225,7 +225,7 @@
     { title: "比较相同字母的指数", work: ["$x$ 的指数：前一项是 $m$，后一项是 $2$，$\\therefore m=2$（同类项的定义）", "$y$ 的指数：前一项的 $y$ 没有写指数，表示指数是 $1$，后一项是 $n$，$\\therefore n=1$（同类项的定义）"], why: "同类项只看字母和指数，前面的系数 $5$ 和 $-3$ 不用管。" },
     { title: "相加", work: ["$m+n=2+1=3$"] }],
   crux: 1, end: [2, "$m+n=2+1=3$"],
-  pitfalls: ["以为 $y$ 没有写指数就是 $0$，得到 $m+n=2$。字母上不写指数时，指数是 $1$。"],
+  pitfalls: ["以为 $y$ 没有写指数，指数就是 $0$，得到 $n=0$，算出 $m+n=2$。"],
   summary: "看到“同类项”，就让相同字母的指数分别相等。" },
 
 "13": { answer: "$-13$",
@@ -239,7 +239,7 @@
     { title: "找出三对相对的面", work: ["竖列 $y$、$2$、$x$ 中，$y$ 和 $x$ 中间隔着 $2$，$\\therefore y$ 和 $x$ 相对", "横行 $-x$、$3$、$2$ 中，$-x$ 和 $2$ 中间隔着 $3$，$\\therefore$ $-x$ 和 $2$ 相对", "只剩下 $-6$ 和 $3$，$\\therefore$ $-6$ 和 $3$ 相对"], why: "先不管数的大小，只看位置，六个面正好配成三对。" },
     { title: "求相对两面的和", work: ["$-6+3=-3$", "$\\therefore$ 每一对相对的面，数字相加都是 $-3$"], why: "三对里只有 $-6$ 和 $3$ 这一对的两个数都知道，所以从这一对开始。" },
     { title: "求 $x$", work: ["$-x+2=-3$（$-x$ 和 $2$ 相对）", "移项：$-x=-3-2$", "合并：$-x=-5$", "系数化为 $1$：$x=5$"] },
-    { title: "求 $y$，再求 $y-x$", work: ["$x+y=-3$（$x$ 和 $y$ 相对）", "把 $x=5$ 代入，得 $5+y=-3$，$\\therefore y=-8$", "$y-x=-8-5=-13$"] }],
+    { title: "求 $y$，再求 $y-x$", work: ["$x+y=-3$（$x$ 和 $y$ 相对）", "把 $x=5$ 代入，得 $5+y=-3$", "移项，得 $y=-3-5=-8$", "$y-x=-8-5=-13$"] }],
   crux: 1, end: [4, "$y-x=-8-5=-13$"],
   pitfalls: ["把挨在一起的两个面当成相对的面，例如把 $3$ 和 $2$ 配成一对。挨在一起的面折起来还是相邻，不会相对。", "把 $-x$ 看成 $x$，得到 $x=-5$。横行最左边的面上写的是 $-x$。"],
   summary: "展开图问题先用“隔一个面”配出三对相对的面，再从两个数都知道的一对开始算。" },
@@ -258,7 +258,7 @@
     { title: "两个幂相乘", work: ["$4^{y}\\cdot2^{x-2}=2^{2y}\\cdot2^{x-2}$", "$=2^{2y+x-2}$（同底数幂相乘）"] },
     { title: "整体代入", work: ["由 $x+2y-4=0$，移项得 $x+2y=4$", "$\\therefore 2^{2y+x-2}=2^{4-2}=2^{2}=4$"], why: "指数里的 $2y+x$ 正好就是 $x+2y$，可以整个换成 $4$。" }],
   crux: 1, end: [3, "$\\therefore 2^{2y+x-2}=2^{4-2}=2^{2}=4$"],
-  check: "取一组满足条件的数，例如 $y=1$，$x=2$：$4^{1}\\times2^{0}=4\\times1=4$，结果相同。",
+  check: "取一组满足条件的数，例如 $y=1$，$x=2$：$4^{1}\\times2^{0}=4\\times1=4$（不等于 $0$ 的数的 $0$ 次幂是 $1$），结果相同。",
   pitfalls: ["底数没有化成相同的，就把 $4^{y}\\cdot2^{x-2}$ 写成 $8^{x+y-2}$。底数不同的幂不能这样合并。"],
   summary: "底数不同的幂相乘，先化成相同的底数，再把指数里的式子整体代入。" },
 
@@ -273,19 +273,19 @@
     { goal: true, q: "阴影部分面积之和", m: "用长方形 $ABCD$ 的面积减去 $8$ 个小长方形的面积。" }],
   idea: "阴影有好几块，不用一块一块算。先求小长方形的长和宽，再求 $AD$，最后用总面积减去空白面积。",
   steps: [
-    { title: "找出小长方形的长和宽的关系", work: ["设小长方形的长为 $a$，宽为 $b$", "左上角横放的小长方形，长是 $a$（图中红色虚线）", "它下面并排 $3$ 个竖放的小长方形，宽加起来是 $3b$（图中左边 $3$ 条蓝色虚线）", "$\\therefore a=3b$"], why: "横放的长和 $3$ 个竖放的宽，左右两端都对齐，所以相等。" },
-    { title: "用 $AB$ 求出长和宽", work: ["沿图中绿色虚线从上往下：横放的宽 $b$，竖放的长 $a$，最下面横放的宽 $b$", "$\\therefore AB=b+a+b=a+2b$", "把 $a=3b$，$AB=5$ 代入，得 $3b+2b=5$", "合并：$5b=5$", "系数化为 $1$：$b=1$", "$\\therefore a=3b=3\\times1=3$"], why: "题目只给了 $AB=5$，所以要找一条从上到下的路线，让它全部由长和宽组成。" },
+    { title: "找出小长方形的长和宽的关系", work: ["设小长方形的长为 $a$，宽为 $b$", "左上角横放的小长方形，长是 $a$（图中红色虚线）", "这个横放的小长方形下面，并排着 $3$ 个竖放的小长方形，$3$ 个宽加起来是 $3b$（图中左边 $3$ 条蓝色虚线）", "$\\therefore a=3b$"], why: "横放的长和 $3$ 个竖放的宽，左右两端都对齐，所以相等。" },
+    { title: "用 $AB$ 求出长和宽", work: ["沿图中绿色虚线从上往下，依次穿过 $3$ 个小长方形：横放的宽 $b$，竖放的长 $a$，最下面横放的宽 $b$", "$\\therefore AB=b+a+b=a+2b$", "把 $a=3b$，$AB=5$ 代入，得 $3b+2b=5$", "合并：$5b=5$", "系数化为 $1$：$b=1$", "$\\therefore a=3b=3\\times1=3$"], why: "题目只给了 $AB=5$，所以要找一条从上到下的竖线，每一段都正好是小长方形的长或宽。" },
     { title: "求 $AD$", work: ["沿 $AD$ 从左往右：一个横放的长 $a$，加上右边 $3$ 个竖放的宽 $3b$", "$\\therefore AD=a+3b=3+3\\times1=6$"], why: "求长方形 $ABCD$ 的面积还缺 $AD$ 的长。" },
     { title: "总面积减去空白面积", work: ["长方形 $ABCD$ 的面积：$5\\times6=30$", "$8$ 个小长方形的面积：$8\\times3\\times1=24$", "阴影部分面积之和：$30-24=6$"], why: "除了 $8$ 个小长方形，剩下的都是阴影。" }],
   crux: 2, end: [4, "$30-24=6$"],
   pitfalls: ["想把每一块阴影的长和宽都求出来，结果求不出来。中间的小长方形上下错开多少，题目没有给，也不需要知道。"],
   summary: "拼图求阴影面积，先由对齐的边求出小长方形的长和宽，再用总面积减去空白面积。",
-  figures: [{ svg: "<svg viewBox=\"0 0 416 345\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40.0\" y=\"30.0\" width=\"336.0\" height=\"280.0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"40.0\" y=\"30.0\" width=\"168.0\" height=\"56.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"40.0\" y=\"142.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"96.0\" y=\"109.5\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"152.0\" y=\"86.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"208.0\" y=\"30.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"264.0\" y=\"60.8\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"320.0\" y=\"86.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"181.7\" y=\"254.0\" width=\"168.0\" height=\"56.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"46.8\" x2=\"208.0\" y2=\"46.8\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"96.0\" y=\"64.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\">a</text><line x1=\"40.0\" y1=\"214.8\" x2=\"96.0\" y2=\"214.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"68.0\" y=\"208.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"96.0\" y1=\"214.8\" x2=\"152.0\" y2=\"214.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"124.0\" y=\"208.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"152.0\" y1=\"214.8\" x2=\"208.0\" y2=\"214.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"192.3\" y=\"208.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"208.0\" y1=\"153.2\" x2=\"264.0\" y2=\"153.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"236.0\" y=\"147.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"264.0\" y1=\"153.2\" x2=\"320.0\" y2=\"153.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"292.0\" y=\"147.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"320.0\" y1=\"153.2\" x2=\"376.0\" y2=\"153.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"348.0\" y=\"147.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"171.6\" y1=\"30.0\" x2=\"171.6\" y2=\"310.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"166.6\" y1=\"30.0\" x2=\"176.6\" y2=\"30.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"166.6\" y1=\"86.0\" x2=\"176.6\" y2=\"86.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"166.6\" y1=\"254.0\" x2=\"176.6\" y2=\"254.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"166.6\" y1=\"310.0\" x2=\"176.6\" y2=\"310.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"161.6\" y=\"74.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">b</text><text x=\"161.6\" y=\"164.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">a</text><text x=\"161.6\" y=\"287.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">b</text><text x=\"26.0\" y=\"32.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">A</text><text x=\"26.0\" y=\"320.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">B</text><text x=\"390.0\" y=\"320.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">C</text><text x=\"390.0\" y=\"32.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">D</text></svg>", caption: "红色和蓝色说明 $a=3b$，绿色说明 $AB=b+a+b$。", legend: [{ color: "#e11d48", style: "dash", label: "左上角横放的小长方形的长 $a$" }, { color: "#2563eb", style: "dash", label: "每个竖放的小长方形的宽 $b$" }, { color: "#16a34a", style: "dash", label: "从 $AD$ 到 $BC$ 的一条竖线，长等于 $AB$，由 $b$、$a$、$b$ 三段组成" }] }] },
+  figures: [{ svg: "<svg viewBox=\"0 0 416 345\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40.0\" y=\"30.0\" width=\"336.0\" height=\"280.0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"40.0\" y=\"30.0\" width=\"168.0\" height=\"56.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"40.0\" y=\"142.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"96.0\" y=\"109.5\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"152.0\" y=\"86.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"208.0\" y=\"30.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"264.0\" y=\"60.8\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"320.0\" y=\"86.0\" width=\"56.0\" height=\"168.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"181.7\" y=\"254.0\" width=\"168.0\" height=\"56.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"46.8\" x2=\"208.0\" y2=\"46.8\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"96.0\" y=\"64.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\" text-anchor=\"middle\">a</text><line x1=\"40.0\" y1=\"214.8\" x2=\"96.0\" y2=\"214.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"68.0\" y=\"208.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"96.0\" y1=\"214.8\" x2=\"152.0\" y2=\"214.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"124.0\" y=\"208.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"152.0\" y1=\"214.8\" x2=\"208.0\" y2=\"214.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"172.0\" y=\"208.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"208.0\" y1=\"153.2\" x2=\"264.0\" y2=\"153.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"236.0\" y=\"147.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"264.0\" y1=\"153.2\" x2=\"320.0\" y2=\"153.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"292.0\" y=\"147.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"320.0\" y1=\"153.2\" x2=\"376.0\" y2=\"153.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"348.0\" y=\"147.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">b</text><line x1=\"195.0\" y1=\"30.0\" x2=\"195.0\" y2=\"310.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"190.0\" y1=\"30.0\" x2=\"200.0\" y2=\"30.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"190.0\" y1=\"86.0\" x2=\"200.0\" y2=\"86.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"190.0\" y1=\"254.0\" x2=\"200.0\" y2=\"254.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"190.0\" y1=\"310.0\" x2=\"200.0\" y2=\"310.0\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"184.0\" y=\"74.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">b</text><text x=\"184.0\" y=\"164.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">a</text><text x=\"207.0\" y=\"287.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">b</text><text x=\"26.0\" y=\"32.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">A</text><text x=\"26.0\" y=\"320.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">B</text><text x=\"390.0\" y=\"320.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">C</text><text x=\"390.0\" y=\"32.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">D</text></svg>", caption: "红色和蓝色说明 $a=3b$，绿色说明 $AB=b+a+b$。", legend: [{ color: "#e11d48", style: "dash", label: "左上角横放的小长方形的长 $a$" }, { color: "#2563eb", style: "dash", label: "每个竖放的小长方形的宽 $b$" }, { color: "#16a34a", style: "dash", label: "从 $AD$ 到 $BC$ 的一条竖线，长等于 $AB$，由 $b$、$a$、$b$ 三段组成" }] }] },
 
 "16": { answer: "（1）$-43$；（2）$-\\dfrac{31}{2}$",
   knowledge: [
     { name: "除法变乘法", content: "除以一个不等于 $0$ 的数，等于乘这个数的倒数。$-\\dfrac{1}{36}$ 的倒数是 $-36$。" },
-    { name: "乘法分配律", content: "$(a+b+c)\\times m=am+bm+cm$。括号里分数的分母都能和括号外的数约分时，用它最快。" },
+    { name: "乘法分配律", content: "$(a+b+c)\\times m=am+bm+cm$。括号里分数的分母都能和括号外的数约分时，用分配律最快。" },
     { name: "混合运算的顺序", content: "先算乘方，再算乘除，最后算加减；有括号先算括号里面的。同级运算从左往右算。" }],
   keys: [
     { q: "÷ (-1/36)", m: "除以 $-\\dfrac{1}{36}$ 等于乘 $-36$，而 $36$ 正好能被 $6$、$9$、$4$ 整除。", at: [[1, "$=\\left(\\dfrac{1}{6}-\\dfrac{2}{9}+\\dfrac{5}{4}\\right)\\times(-36)$"]] },
@@ -300,16 +300,16 @@
     { title: "第（2）题：再算乘除，最后算加减", work: ["$=-16-4\\div(-8)$（先算 $\\dfrac{1}{5}\\times20=4$）", "$=-16-\\left(-\\dfrac{1}{2}\\right)$", "$=-16+\\dfrac{1}{2}$（减去一个负数，等于加上它的相反数）", "$=-\\dfrac{31}{2}$"], why: "$\\dfrac{1}{5}\\times20\\div(-8)$ 只有乘除，从左往右算。" }],
   crux: 1, end: [4, "$=-\\dfrac{31}{2}$"],
   check: "第（1）题也可以先通分：括号里是 $\\dfrac{6}{36}-\\dfrac{8}{36}+\\dfrac{45}{36}=\\dfrac{43}{36}$，再乘 $-36$，得 $-43$，结果相同。",
-  pitfalls: ["把 $-2^{4}$ 算成 $16$。$-2^{4}$ 的底数是 $2$，结果是 $-16$；$(-2)^{4}$ 才等于 $16$。", "把除法也用分配律，写成 $a\\div(b+c)=a\\div b+a\\div c$。只有变成乘法后才能用分配律。"],
+  pitfalls: ["把 $-2^{4}$ 算成 $16$。$-2^{4}$ 的底数是 $2$，结果是 $-16$；$(-2)^{4}$ 才等于 $16$。", "第（1）题把 $-\\dfrac{2}{9}\\times(-36)$ 算成 $-8$，得到 $-6-8-45=-59$。两个负数相乘得正数，这一项是 $+8$。"],
   summary: "有理数混合运算先定顺序，再定符号；除以分数先变成乘倒数，再看能不能用分配律。" },
 
 "17": { answer: "从正面看：$3$ 列，从左到右的高度依次是 $2$、$1$、$3$ 格；从左面看：$3$ 列，从左到右的高度依次是 $3$、$2$、$1$ 格；从上面看：$3$ 行，都靠左对齐，从上到下依次是 $3$、$2$、$1$ 格。图形见图解。",
-  knowledge: [{ name: "从三个方向看几何体", content: "从正面看，每一列画这一列里最高的块数；从左面看，每一列画这一排里最高的块数；从上面看，有小立方块的位置就画一格，不管叠了几块。" }],
+  knowledge: [{ name: "从三个方向看几何体", content: "几何体从左到右分成几列，从后到前分成几排。从正面看，每一列画这一列里最高的块数；从左面看，每一排画成图里的一列，画这一排里最高的块数；从上面看，有小立方块的位置就画一格，不管叠了几块。" }],
   keys: [
     { q: "由 10 个大小相同的小立方块搭成", m: "数出每个位置叠了几块，加起来应当是 $10$，用来检查有没有漏掉挡住的小立方块。", at: [[1, "$2+1+3+2+1+1=10$"]] },
     { q: "箭头指着的一面是正面，后排左边 2 块、中间 1 块、右边 3 块", src: "题图", m: "先认清哪边是前、哪边是后，再一排一排地数。", at: [[1, "后排（离我们最远）：左边 $2$ 块，中间 $1$ 块，右边 $3$ 块"]] },
     { goal: true, q: "从正面，左面和上面看到的形状图", m: "三个方向各画一个图，画在方格里。" }],
-  idea: "先数清每个位置叠了几块，再从三个方向分别看，每一列只看最高的。",
+  idea: "先数清每个位置叠了几块，再从三个方向分别看：正面和左面只看最高的，上面只看哪些位置有小立方块。",
   steps: [
     { title: "数出每个位置的块数", work: ["后排（离我们最远）：左边 $2$ 块，中间 $1$ 块，右边 $3$ 块", "中间一排：左边 $2$ 块，中间 $1$ 块", "前排（离我们最近）：左边 $1$ 块", "检查：$2+1+3+2+1+1=10$，和题目给的 $10$ 个一致"], why: "有的小立方块被挡住了，先数清楚，后面画图就不会错。" },
     { title: "从正面看", work: ["左边一列最高是 $2$ 块，画 $2$ 格", "中间一列最高是 $1$ 块，画 $1$ 格", "右边一列最高是 $3$ 块，画 $3$ 格"], why: "从正面看，前后几排重叠在一起，只能看到每一列最高的那一堆。" },
@@ -322,7 +322,7 @@
 
 "18": { answer: "化简结果是 $-\\dfrac{1}{2}a-2b$，原式的值是 $1$",
   knowledge: [
-    { name: "乘法公式", content: "完全平方公式 $(a-b)^{2}=a^{2}-2ab+b^{2}$，平方差公式 $(a+b)(a-b)=a^{2}-b^{2}$。去括号时直接用。" },
+    { name: "乘法公式", content: "完全平方公式 $(a-b)^{2}=a^{2}-2ab+b^{2}$，平方差公式 $(a+b)(a-b)=a^{2}-b^{2}$。展开这两种式子时直接用。" },
     { name: "多项式除以单项式", content: "用多项式的每一项分别除以这个单项式，再把商相加。" },
     { name: "几个非负数的和是 $0$", content: "绝对值和平方都不会是负数。它们相加等于 $0$，只能每一个都等于 $0$。" }],
   keys: [
@@ -356,7 +356,7 @@
     { title: "第（2）题：去括号，求出 $x$", work: ["去括号：$6x+2-4x=12-3x-6$", "移项：$6x-4x+3x=12-6-2$", "合并：$5x=4$", "系数化为 $1$：$x=\\dfrac{4}{5}$"], why: "$-3(x+2)$ 去括号时，括号里两项都要乘 $-3$，得 $-3x-6$。" }],
   crux: 2, end: [3, "$x=\\dfrac{4}{5}$"],
   check: "第（1）题把 $x=-\\dfrac{3}{5}$ 代入，左边和右边都是 $-\\dfrac{1}{5}$。第（2）题把 $x=\\dfrac{4}{5}$ 代入，左边和右边都是 $\\dfrac{3}{5}$。两个解都正确。",
-  pitfalls: ["第（2）题去分母时，没有分母的 $x$ 和 $2$ 忘记乘 $6$，写成 $x+2(1-2x)=2-3(x+2)$，解就错了。", "$-3(x+2)$ 去括号写成 $-3x+6$。括号前是负号，括号里每一项都要变号。"],
+  pitfalls: ["第（2）题去分母时，没有分母的 $x$ 和 $2$ 忘记乘 $6$，写成 $x+2(1-2x)=2-3(x+2)$，移项后 $x$ 全部消掉了，求不出解。", "第（2）题把 $-3(x+2)$ 去括号写成 $-3x+6$，得到 $x=\\dfrac{16}{5}$。"],
   summary: "解一元一次方程按顺序做：去分母、去括号、移项、合并、系数化为 $1$，最后代入检验。" },
 
 "20": { answer: "（1）$CD=2$；（2）$DE=7$",
@@ -398,7 +398,6 @@
     { title: "第（4）问：求 D 类的圆心角", work: ["D 类所占的百分比：$\\dfrac{120}{800}\\times100\\%=15\\%$", "圆心角：$360^\\circ\\times15\\%=54^\\circ$"], why: "整个圆是 $360^\\circ$，D 类占几分之几，圆心角就占几分之几。" },
     { title: "第（5）问：估计喜欢 A 项目的人数", work: ["A 类所占的百分比：$\\dfrac{240}{800}\\times100\\%=30\\%$", "估计人数：$10000\\times30\\%=3000$（人）"], why: "全区学生没有都调查，只能用抽到的学生的百分比来估计。" }],
   crux: 1, end: [5, "$10000\\times30\\%=3000$"],
-  check: "五类的百分比加起来：$30\\%+25\\%+10\\%+15\\%+20\\%=100\\%$，说明各类人数没有算错。",
   pitfalls: ["第（5）问直接写 $240$ 人。$240$ 是抽到的 $800$ 人里的人数，题目问的是全区 $10000$ 人里的人数。", "补条形图时只画条形，忘了在上方写 $120$。题目括号里要求注明人数。"],
   summary: "两幅统计图一起看，先找人数和百分比都知道的那一类，求出总人数，其余各问就都能算。",
   stemIssue: "第（1）、（3）问写的“七年级学生的总人数”，从图中数据看，指的是被抽取调查的学生总人数（$800$ 人），不是全区的 $10000$ 人。第（5）问写的“该校”应为“该区”，因为 $10000$ 是全区七年级的学生数。",
@@ -412,7 +411,7 @@
     { q: "需要加工零件 600 个", m: "合作完成的个数加上乙单独完成的个数等于 $600$。", at: [[3, "$35y+15(20-y)=600$"]] },
     { q: "剩下的全部由乙单独完成", m: "第二个阶段只有乙在做，每天只加工 $15$ 个。", at: [[3, "乙单独做时每天加工 $15$ 个"]] },
     { q: "恰好 20 天完成任务", m: "合作的天数加上乙单独做的天数是 $20$ 天。", at: [[3, "乙单独做 $(20-y)$ 天"]] },
-    { goal: true, q: "求两人合作的天数", m: "设它为 $y$ 天，列方程求出来。" }],
+    { goal: true, q: "求两人合作的天数", m: "设两人合作 $y$ 天，列方程求出 $y$。" }],
   idea: "第（1）问设乙每天加工的个数，用两人的和列方程。第（2）问把 $20$ 天分成合作和乙单独做两个阶段，两个阶段的个数相加等于 $600$。",
   steps: [
     { title: "第（1）问：设未知数，列方程", work: ["设乙每天加工 $x$ 个零件，则甲每天加工 $(x+5)$ 个", "$x+(x+5)=35$"], why: "甲的个数是和乙比较得来的，设乙为 $x$ 最方便。" },
@@ -431,14 +430,14 @@
   keys: [
     { q: "图 2", m: "左边的长方形和右边缺了一角的正方形，都由同样的两个梯形拼成，阴影面积相等。", at: [[1, "两个图的阴影面积相等"]] },
     { q: "图中大正方形的面积", m: "大正方形的面积可以整个算，也可以分成 $4$ 块来加。", at: [[2, "整个算：边长是 $a+b$"]] },
-    { q: "a + b = 7，ab = 4", m: "知道和与积，不用分别求 $a$、$b$，直接代入变形后的公式。", at: [[3, "$=7^{2}-2\\times4$"]] },
+    { q: "a + b = 7，ab = 4", m: "知道和与积，不用分别求 $a$、$b$，直接代入变形后的公式。", at: [[3, "$a^{2}+b^{2}=7^{2}-2\\times4$"]] },
     { q: "(5 - x)(x - 1) = 3", m: "把 $5-x$ 和 $x-1$ 看成两个数，它们的积是 $3$，而它们的和正好是 $4$。", at: [[4, "$mn=3$"], [5, "$=4^{2}-2\\times3$"]] },
     { goal: true, q: "求 (5 - x)² + (x - 1)² 的值", m: "就是求这两个数的平方和，和第（3）问是同一类题。" }],
   idea: "前两问用两种方法表示同一块面积。第（3）问把公式变形后代入。第（4）问把 $5-x$ 和 $x-1$ 看成两个数，就变成第（3）问的样子。",
   steps: [
     { title: "第（1）问：用两种方法表示图 2 的阴影面积", work: ["左图是长方形，长 $a+b$，宽 $a-b$，面积是 $(a+b)(a-b)$", "右图是边长为 $a$ 的正方形缺了一个边长为 $b$ 的小正方形，面积是 $a^{2}-b^{2}$", "两个图的阴影面积相等，$\\therefore (a+b)(a-b)=a^{2}-b^{2}$"], why: "左图沿斜线分成两个梯形，换个位置就拼成右图，面积没有变。" },
     { title: "第（2）问：用两种方法表示图 3 的大正方形面积", work: ["整个算：边长是 $a+b$，面积是 $(a+b)^{2}$", "分块算：$S_1=a^{2}$，$S_2=ab$，$S_3=ab$，$S_4=b^{2}$，相加得 $a^{2}+2ab+b^{2}$", "$\\therefore (a+b)^{2}=a^{2}+2ab+b^{2}$"], why: "大正方形正好被分成 $4$ 块，整体的面积等于 $4$ 块的和。" },
-    { title: "第（3）问：公式变形后代入", work: ["由 $(a+b)^{2}=a^{2}+2ab+b^{2}$，移项得 $a^{2}+b^{2}=(a+b)^{2}-2ab$", "把 $a+b=7$，$ab=4$ 代入", "$=7^{2}-2\\times4$", "$=49-8=41$"], why: "公式里 $a+b$、$ab$ 都已知，只有 $a^{2}+b^{2}$ 未知，把 $a^{2}+b^{2}$ 单独留在一边。" },
+    { title: "第（3）问：公式变形后代入", work: ["由 $(a+b)^{2}=a^{2}+2ab+b^{2}$，移项得 $a^{2}+b^{2}=(a+b)^{2}-2ab$", "把 $a+b=7$，$ab=4$ 代入，得 $a^{2}+b^{2}=7^{2}-2\\times4$", "$=49-8=41$"], why: "公式里 $a+b$、$ab$ 都已知，只有 $a^{2}+b^{2}$ 未知，把 $a^{2}+b^{2}$ 单独留在一边。" },
     { title: "第（4）问：看成两个数，求出和与积", work: ["设 $5-x=m$，$x-1=n$", "积：$mn=3$（题目给出）", "和：$m+n=(5-x)+(x-1)=4$（$-x$ 和 $x$ 抵消）"], why: "要求的是两个式子的平方和，和第（3）问一样，需要知道和与积。积已经给了，只差和。" },
     { title: "第（4）问：代入公式", work: ["$(5-x)^{2}+(x-1)^{2}=m^{2}+n^{2}=(m+n)^{2}-2mn$", "$=4^{2}-2\\times3$", "$=16-6=10$"] }],
   crux: 4, end: [5, "$=16-6=10$"],
@@ -461,13 +460,13 @@
     { goal: true, q: "求 ∠AOP 和 ∠COQ 的数量关系", m: "求其中一个角是另一个角的几倍。" }],
   idea: "第（1）问直接求出两个角再相减。第（2）问先看出 $\\angle BOD=\\angle AOC$。第（3）问用两个字母表示所有的角，再比较。",
   steps: [
-    { title: "第（1）问：求 $\\angle MON$", work: ["$\\angle AOC=\\dfrac{1}{3}\\angle AOB=\\dfrac{1}{3}\\times120^\\circ=40^\\circ$", "$\\because OM$ 平分 $\\angle AOC$，$\\therefore \\angle AOM=\\dfrac{1}{2}\\angle AOC=\\dfrac{1}{2}\\times40^\\circ=20^\\circ$（角平分线的定义）", "$\\because ON$ 平分 $\\angle AOB$，$\\therefore \\angle AON=\\dfrac{1}{2}\\angle AOB=\\dfrac{1}{2}\\times120^\\circ=60^\\circ$（角平分线的定义）", "$\\therefore \\angle MON=\\angle AON-\\angle AOM=60^\\circ-20^\\circ=40^\\circ$"], why: "$\\angle AOM$ 和 $\\angle AON$ 都从射线 $OA$ 开始量，相减就得到夹在中间的 $\\angle MON$。" },
+    { title: "第（1）问：求 $\\angle MON$", work: ["$\\angle AOC=\\dfrac{1}{3}\\angle AOB=\\dfrac{1}{3}\\times120^\\circ=40^\\circ$（因为 $\\angle AOB=3\\angle AOC$）", "$\\because OM$ 平分 $\\angle AOC$，$\\therefore \\angle AOM=\\dfrac{1}{2}\\angle AOC=\\dfrac{1}{2}\\times40^\\circ=20^\\circ$（角平分线的定义）", "$\\because ON$ 平分 $\\angle AOB$，$\\therefore \\angle AON=\\dfrac{1}{2}\\angle AOB=\\dfrac{1}{2}\\times120^\\circ=60^\\circ$（角平分线的定义）", "$\\therefore \\angle MON=\\angle AON-\\angle AOM=60^\\circ-20^\\circ=40^\\circ$"], why: "$\\angle AOM$ 和 $\\angle AON$ 都从射线 $OA$ 开始量，相减就得到夹在中间的 $\\angle MON$。" },
     { title: "第（2）问：找出相等的角", work: ["$\\because$ 射线 $OD$ 在 $\\angle BOC$ 内部，$\\therefore \\angle BOC-\\angle COD=\\angle BOD$", "由 $\\angle BOC-\\angle AOC=\\angle COD$，移项得 $\\angle BOC-\\angle COD=\\angle AOC$", "$\\therefore \\angle BOD=\\angle AOC$（都等于 $\\angle BOC-\\angle COD$）"], why: "题目给的等式里没有 $\\angle BOD$，换一下顺序，就能看出 $\\angle BOD$ 和 $\\angle AOC$ 相等。" },
-    { title: "第（2）问：求 $\\angle BOM$", work: ["设 $\\angle AOC=x$，则 $\\angle BOD=x$", "$\\because OM$ 平分 $\\angle COD$，$\\therefore$ 可设 $\\angle COM=\\angle DOM=y$（角平分线的定义）", "$\\because \\angle AOC+\\angle COM+\\angle DOM+\\angle BOD=\\angle AOB$", "$\\therefore x+y+y+x=90^\\circ$", "合并：$2(x+y)=90^\\circ$，$\\therefore x+y=45^\\circ$", "$\\therefore \\angle BOM=\\angle BOD+\\angle DOM=x+y=45^\\circ$"], why: "不能求出 $x$ 和 $y$ 各是多少，但 $\\angle BOM$ 正好是 $x+y$，求出和就够了。" },
+    { title: "第（2）问：求 $\\angle BOM$", work: ["设 $\\angle AOC=x$，则 $\\angle BOD=x$", "$\\because OM$ 平分 $\\angle COD$，$\\therefore$ 可设 $\\angle COM=\\angle DOM=y$（角平分线的定义）", "$\\because \\angle AOC+\\angle COM+\\angle DOM+\\angle BOD=\\angle AOB$", "$\\therefore x+y+y+x=90^\\circ$", "合并：$2x+2y=90^\\circ$", "两边都除以 $2$：$x+y=45^\\circ$", "$\\therefore \\angle BOM=\\angle BOD+\\angle DOM=x+y=45^\\circ$"], why: "不能求出 $x$ 和 $y$ 各是多少，但 $\\angle BOM$ 正好是 $x+y$，求出和就够了。" },
     { title: "第（3）问：用字母表示各个角", work: ["设 $\\angle AOC=\\alpha$，则 $\\angle AOB=3\\alpha$", "$\\therefore \\angle BOC=\\angle AOB-\\angle AOC=3\\alpha-\\alpha=2\\alpha$", "设 $\\angle COP=\\beta$，则 $\\angle BOQ=2\\beta$（两个角的比是 $1:2$）"], why: "没有给任何度数，只给了倍数关系，就用字母代替度数。" },
     { title: "第（3）问：比较两个角", work: ["$\\angle AOP=\\angle AOC-\\angle COP=\\alpha-\\beta$", "$\\angle COQ=\\angle BOC-\\angle BOQ=2\\alpha-2\\beta=2(\\alpha-\\beta)$", "$\\therefore \\angle COQ=2\\angle AOP$"], why: "两个角都用 $\\alpha$、$\\beta$ 表示后，提出 $2$，就看出倍数关系。" }],
   crux: 4, end: [5, "$\\therefore \\angle COQ=2\\angle AOP$"],
-  check: "第（2）问取一组数试试：$\\angle AOC=30^\\circ$，则 $\\angle BOC=60^\\circ$，$\\angle COD=30^\\circ$，$\\angle DOM=15^\\circ$，$\\angle BOD=30^\\circ$，$\\angle BOM=45^\\circ$，结果相同。",
+  check: "第（2）问取一个度数试试：设 $\\angle AOC=20^\\circ$，则 $\\angle BOC=90^\\circ-20^\\circ=70^\\circ$，$\\angle COD=70^\\circ-20^\\circ=50^\\circ$，$\\angle DOM=25^\\circ$，$\\angle BOD=70^\\circ-50^\\circ=20^\\circ$，$\\angle BOM=20^\\circ+25^\\circ=45^\\circ$，结果相同。",
   pitfalls: ["第（2）问看图觉得几个角相等，就直接用 $90^\\circ\\div4$ 去算。题目没有说四个小角都相等，只能得到 $\\angle AOC=\\angle BOD$ 和 $\\angle COM=\\angle DOM$。", "第（3）问把倍数写反，写成 $\\angle AOP=2\\angle COQ$。写完看看图，$\\angle COQ$ 明显比 $\\angle AOP$ 大。"],
   summary: "求角的关系，先把大角分成几个小角，设字母表示每个小角，再相加或相减。" },
 
@@ -481,8 +480,8 @@
     { q: "单项式 -(1/3)x²y⁴ 的次数", m: "把 $x$ 和 $y$ 的指数加起来，不看前面的系数。", at: [[1, "$\\therefore c=2+4=6$"]] },
     { q: "以每秒 2 个单位长度的速度沿数轴向右", m: "$t$ 秒走 $2t$，向右用加法。点 $Q$ 每秒走 $1$ 个单位，向左用减法。", at: [[2, "点 $P$：$-3+2t$"], [2, "点 $Q$：$9-t$"]] },
     { q: "点 P、Q、C 中一点是以其他两点为端点的线段的中点", m: "没有说哪一个点是中点，三个点都有可能，要分三种情况。", at: [[3, "点 $Q$ 是线段 $PC$ 的中点"], [4, "点 $P$ 是线段 $QC$ 的中点"], [5, "点 $C$ 是线段 $PQ$ 的中点"]] },
-    { q: "点 N 立即改变运动方向", m: "点 $N$ 相遇前向左、相遇后向右，表示点 $N$ 的式子不同，要分两段。", at: [[6, "相遇前，点 $N$ 向左运动"], [6, "相遇后，点 $N$ 向右运动"]] },
-    { q: "某一阶段为定值", m: "化简后含 $t$ 的项的系数等于 $0$，结果才不随 $t$ 变化。", at: [[8, "$1-2m=0$"]] },
+    { q: "点 N 立即改变运动方向", m: "点 $N$ 相遇前向左、相遇后向右，表示点 $N$ 的式子不同，要分两段。", at: [[6, "相遇前，点 $N$ 向左运动"], [7, "相遇后，点 $N$ 向右运动"]] },
+    { q: "某一阶段为定值", m: "化简后含 $t$ 的项的系数等于 $0$，结果才不随 $t$ 变化。", at: [[9, "$1-2m=0$"]] },
     { goal: true, q: "求出 m 的值", m: "先看每一段里能不能消掉 $t$，能消掉的那一段就求出 $m$。" }],
   idea: "先求 $a$、$b$、$c$，再用 $t$ 表示每个动点对应的数。第（2）问分三种情况列方程。第（3）问以点 $N$ 和点 $P$ 相遇为界分两段，看哪一段能把 $t$ 消掉。",
   steps: [
@@ -491,10 +490,11 @@
     { title: "第（2）问情况①：点 $Q$ 是中点", work: ["点 $Q$ 是线段 $PC$ 的中点，点 $Q$ 对应的数的 $2$ 倍，等于点 $P$、点 $C$ 对应的数的和", "$2(9-t)=(-3+2t)+6$", "去括号：$18-2t=-3+2t+6$", "移项：$-2t-2t=-3+6-18$", "合并：$-4t=-15$", "系数化为 $1$：$t=\\dfrac{15}{4}$"], why: "题目只说“一点”是中点，没有说是哪一点，所以三个点轮流当中点。中点的 $2$ 倍等于两个端点的和，这样列方程没有分母，好算。" },
     { title: "第（2）问情况②：点 $P$ 是中点", work: ["点 $P$ 是线段 $QC$ 的中点，点 $P$ 对应的数的 $2$ 倍，等于点 $Q$、点 $C$ 对应的数的和", "$2(-3+2t)=(9-t)+6$", "去括号：$-6+4t=9-t+6$", "移项：$4t+t=9+6+6$", "合并：$5t=21$", "系数化为 $1$：$t=\\dfrac{21}{5}$"] },
     { title: "第（2）问情况③：点 $C$ 是中点", work: ["点 $C$ 是线段 $PQ$ 的中点，点 $C$ 对应的数的 $2$ 倍，等于点 $P$、点 $Q$ 对应的数的和", "$2\\times6=(-3+2t)+(9-t)$", "去括号：$12=-3+2t+9-t$", "移项：$-2t+t=-3+9-12$", "合并：$-t=-6$", "系数化为 $1$：$t=6$", "答：$t=\\dfrac{15}{4}$ 或 $t=\\dfrac{21}{5}$ 或 $t=6$ 时，三个点中有一点是中点。"] },
-    { title: "第（3）问：找出两段时间，写出点 $N$ 对应的数", work: ["相遇前，点 $N$ 向左运动，对应的数是 $6-t$", "点 $N$ 和点 $P$ 相遇时，两点对应的数相等：$-3+2t=6-t$", "移项：$2t+t=6+3$，合并：$3t=9$，$\\therefore t=3$", "把 $t=3$ 代入 $6-t$，得 $6-3=3$，$\\therefore$ 在 $3$ 这个位置相遇", "相遇后，点 $N$ 向右运动，已经走了 $(t-3)$ 秒，对应的数是 $3+(t-3)=t$", "点 $N$ 和点 $Q$ 相遇时，两点对应的数相等：$t=9-t$", "移项：$t+t=9$，合并：$2t=9$，$\\therefore t=\\dfrac{9}{2}$，这时全部停止", "$\\therefore$ 第一段是 $0\\le t\\le3$，第二段是 $3\\le t\\le\\dfrac{9}{2}$"], why: "点 $N$ 转过一次方向，前后两段的式子不同，要先求出在什么时候转向、什么时候停下。" },
+    { title: "第（3）问：求点 $N$ 什么时候转向", work: ["相遇前，点 $N$ 向左运动，对应的数是 $6-t$", "点 $N$ 和点 $P$ 相遇时，两点对应的数相等：$-3+2t=6-t$", "移项：$2t+t=6+3$", "合并：$3t=9$", "系数化为 $1$：$t=3$", "把 $t=3$ 代入 $6-t$，得 $6-3=3$，$\\therefore$ 点 $N$ 在 $3$ 这个位置转向", "$\\therefore$ 第一段是 $0\\le t\\le3$"], why: "点 $N$ 转过一次方向，转向前和转向后的式子不同，所以先求出点 $N$ 什么时候转向、在哪里转向。" },
+    { title: "第（3）问：求什么时候全部停止", work: ["点 $N$ 和点 $P$ 相遇后，点 $N$ 向右运动，从 $3$ 这个位置走了 $(t-3)$ 秒，对应的数是 $3+(t-3)=t$", "点 $N$ 和点 $Q$ 相遇时，两点对应的数相等：$t=9-t$", "移项：$t+t=9$", "合并：$2t=9$", "系数化为 $1$：$t=\\dfrac{9}{2}$，这时全部停止", "$\\therefore$ 第二段是 $3\\le t\\le\\dfrac{9}{2}$"], why: "题目说点 $N$ 和点 $Q$ 相遇时全部停止，求出这个时刻，才知道第二段到什么时候结束。" },
     { title: "第（3）问：看第一段（$0\\le t\\le3$）", work: ["点 $P$ 在点 $N$ 左边，$PN=(6-t)-(-3+2t)=9-3t$", "点 $N$ 在点 $Q$ 左边，$NQ=(9-t)-(6-t)=3$", "$PN+mNQ=9-3t+3m$", "式子里总有 $-3t$，$m$ 取什么数都消不掉，$\\therefore$ 第一段不是定值"], why: "$m$ 只乘在 $NQ$ 上，而这一段里 $NQ$ 不含 $t$，所以 $PN$ 里的 $t$ 没有办法抵消。" },
     { title: "第（3）问：看第二段（$3\\le t\\le\\dfrac{9}{2}$）", work: ["点 $N$ 在点 $P$ 左边，$PN=(-3+2t)-t=t-3$", "点 $N$ 在点 $Q$ 左边，$NQ=(9-t)-t=9-2t$", "$PN+mNQ=t-3+m(9-2t)$", "去括号、合并：$=(1-2m)t+9m-3$", "要使结果不随 $t$ 变化，$t$ 的系数必须是 $0$：$1-2m=0$", "$\\therefore m=\\dfrac{1}{2}$", "这时定值是 $9\\times\\dfrac{1}{2}-3=\\dfrac{3}{2}$", "答：存在，$m=\\dfrac{1}{2}$。"], why: "“定值”就是不管 $t$ 是多少，结果都一样，所以含 $t$ 的项要消掉。" }],
-  crux: 6, end: [8, "$\\therefore m=\\dfrac{1}{2}$"],
+  crux: 6, end: [9, "$\\therefore m=\\dfrac{1}{2}$"],
   check: "第（3）问用两个时刻验：$t=3$ 时，$PN=0$，$NQ=3$，$PN+\\dfrac{1}{2}NQ=\\dfrac{3}{2}$；$t=\\dfrac{9}{2}$ 时，$PN=\\dfrac{3}{2}$，$NQ=0$，$PN+\\dfrac{1}{2}NQ=\\dfrac{3}{2}$。两次结果相同。",
   pitfalls: ["第（2）问只算点 $C$ 是中点的情况，漏掉另外两种，只得到 $t=6$。题目说“一点”，没有说是哪一点，三个点都要试。", "第（3）问相遇后还用 $6-t$ 表示点 $N$。点 $N$ 从 $3$ 这个位置转向，相遇后只走了 $(t-3)$ 秒，要写成 $3+(t-3)$。"],
   summary: "数轴动点题先用 $t$ 表示每个点对应的数，点转向就分段；求定值就让 $t$ 的系数等于 $0$。",

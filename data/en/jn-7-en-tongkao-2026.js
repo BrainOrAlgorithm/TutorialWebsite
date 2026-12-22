@@ -3,7 +3,7 @@
 "21": {
   ask: "问的是：学生在美术社可以做什么。广告里有一栏叫 What we do（我们做什么），先看这一栏。",
   m: [
-    ["题目|do in the Art Club","就在这一栏里",4,"What we do","题目问在美术社可以做什么。广告里的 What we do 就是“我们做什么”，答案就在它下面的三条里找。","在美术社可以做","我们做什么"],
+    ["题目|can students do in the Art Club","就在这一栏里",4,"What we do","题目问在美术社可以做什么。广告里的 What we do 就是“我们做什么”，答案就在它下面的三条里找。","学生们在美术社可以做","我们做什么"],
     ["B|Draw","就是这个词",5,"Draw","这一栏的第一条说，用铅笔和马克笔画画。Draw 是“画画”，B 选项的前半部分就是它。","画画","画画"],
     ["B|make paper flowers","一字不差",6,"Make paper flowers","这一栏的第二条说，做纸花和纸飞机。B 选项的后半部分“做纸花”，在这里也能找到。","做纸花","做纸花"] ],
   l: "画画和做纸花，在“我们做什么”这一栏里都能找到，所以选 B。",
@@ -23,8 +23,8 @@
   w: {
     A: "原文只招 Students in Grade 7（七年级的学生），不是全校的学生，范围说大了。",
     B: "和原文的 Students in Grade 7（七年级的学生）一字不差。",
-    C: "原文没有说要擅长画画，只说要乐于分享作品（Love to share your works）、按时参加活动（Be on time for club）。",
-    D: "原文没有说要上美术课，只说要招七年级的学生。" },
+    C: "原文没有说要擅长画画，写的是七年级的学生、乐于分享作品（Love to share your works）、按时参加活动（Be on time for club）。",
+    D: "原文没有说要上美术课，写的是 Students in Grade 7（七年级的学生）。" },
   k: "细节理解：找招募的对象",
   e: "容易错选 C，因为觉得进美术社就要会画画，但广告没有这个要求，还说可以跟老师学习绘画。" },
 "23": {
@@ -115,8 +115,8 @@
   ask: "题目说 Mike 很风趣，总是讲笑话。问的是：谁可能最喜欢和他交朋友。要在四个人的话里，找谁想要有趣、会逗人笑的朋友。",
   m: [
     ["题目|funny boy","就是想要的人",14,"a person who is interesting and funny","Mike 是个风趣的男孩。这一句说，和一个有趣、风趣的人交朋友很重要，Mike 正好就是这样的人。","风趣的男孩","一个有趣、风趣的人"],
-    ["15|he","指的是",14,"a person who is interesting and funny","he（他）指的是上一句里那个有趣、风趣的人，也就是这个人想要的朋友。","他","一个有趣、风趣的人"],
-    ["题目|tells funny jokes","意思一致",15,"makes me laugh","Mike 总是讲好笑的笑话，听的人就会笑。这和 makes me laugh（逗我笑）说的是一回事。","讲好笑的笑话","逗我笑"],
+    ["15|he","指的是",14,"a person who is interesting and funny","he（他）指的是上一句里的 a person who is interesting and funny（一个有趣、风趣的人），也就是说这段话的人想要的朋友。","他","一个有趣、风趣的人"],
+    ["题目|tells funny jokes","意思一致",15,"makes me laugh","Mike 总是讲好笑的笑话，能让听的人笑。这和 makes me laugh（逗我笑）说的是一回事。","讲好笑的笑话","逗我笑"],
     ["题目|Who","说话的人是",13,"Alan","第 4 段开头写着 Alan，这一段的话都是他说的。所以想要这种朋友的人是 Alan。","谁","Alan"] ],
   l: "Alan 想要风趣、能逗他笑的朋友，Mike 正好是这样的人，所以选 B。",
   w: {
@@ -209,7 +209,7 @@
   w: {
     A: "原文说他 says kindly（亲切地说）、smiles with kindness（慈祥地笑了笑），和“严格又严肃”相反。",
     B: "给 Tom 端热水是体贴，给 Tom 讲道理是帮助他，两样都对得上。",
-    C: "原文没有说爷爷风趣，也没有说他懒惰，只写了他端来热水，还给 Tom 讲道理。",
+    C: "原文没有说爷爷风趣，也没有说他懒惰。他端来热水，放了茶包，还给 Tom 讲道理。",
     D: "原文没有说爷爷安静或害羞。他主动和 Tom 说话，还给他讲道理。" },
   k: "推断人物性格：看他的言行",
   e: "容易错选 A，因为觉得讲道理的大人很严肃，但原文写爷爷用的是 kindly（亲切地）。" },
@@ -267,7 +267,7 @@
   w: {
     A: "和第 3 段单眼皮、双眼皮的例子一致。",
     B: "原文说，our own choices and experiences（我们自己的选择和经历）也有作用，不是全由基因决定。",
-    C: "原文只说 may look the same（可能长得一样），没有说总是一样。单眼皮的例子就不一样。",
+    C: "原文只说 may look the same（可能长得一样），没有说总是一样。单眼皮的例子里，孩子就和父母长得不一样。",
     D: "原文说经历也 help make us who we are（帮助我们成为现在的自己），和“不会改变”相反。" },
   k: "判断正误：小心说得太满的词",
   e: "容易错选 C，因为第 1 段说孩子常常像父母，但原文用的是 may（可能），不是 always（总是）。" },
@@ -276,7 +276,7 @@
   m: [
     ["C|Genes","前面讲的是它",7,"They make you who you are","第 2 段说，是它们让你成为了现在的你。They（它们）指的是上一句里的 genes（基因）。前 4 段主要讲的就是基因。","基因","是它们让你成为了现在的你"],
     ["C|More Than","还有这两样",20,"our own choices and experiences","第 5 段又说，我们自己的选择和经历也有作用。这就是标题里说的 More Than（不只是）基因。","不只是","我们自己的选择和经历"],
-    ["C|What Makes You, You","意思一致",20,"help make us who we are","原文说这些东西帮助我们成为现在的自己。标题说“是什么让你成为你”，说的是同一件事。","是什么让你成为你","帮助我们成为现在的自己"] ],
+    ["C|What Makes You, You","意思一致",20,"help make us who we are","原文说，选择和经历也帮助我们成为现在的自己。标题说“是什么让你成为你”，说的是同一件事。","是什么让你成为你","帮助我们成为现在的自己"] ],
   l: "文章先讲基因，最后又讲选择和经历，两样都说到的标题只有 C，所以选 C。",
   w: {
     A: "只说了孩子像父母。原文第 3 段还讲了孩子和父母不一样的地方，第 5 段又讲了选择和经历。",
@@ -299,7 +299,7 @@
     C: "“穿舒适的鞋子很重要”，整篇文章都没有讲鞋子，是多出来的选项。",
     D: "“这里有一些对你有用的小建议”后面要接建议，可第 2 段开头讲的是好处。它填在第 42 空。",
     E: "also（也）说明前面已经说过一种运动，可这里还没有说到。它填在第 5 段的第 44 空。",
-    F: "“朋友们可以一起锻炼”是第 6 段的内容，填在第 45 空。",
+    F: "“朋友们可以一起锻炼”说的是和谁一起。这里前后两句都没有说到朋友。它填在第 6 段的第 45 空。",
     G: "这句只说夏天游泳。这里说的是每个人都需要锻炼，两边接不上，是多出来的选项。" },
   k: "七选五：连接前一句和后一段",
   e: "容易错选 D，因为它也能放在文章开头，但它后面要马上接建议，这里后面接的是好处。" },
@@ -308,8 +308,8 @@
   z: "这里有一些对你有用的小建议",
   m: [
     ["____","接着这一句说",6,"Doing sports is easy","上一句说做运动很容易。既然容易，接下来就可以告诉大家怎样做。","","做运动很容易"],
-    ["D|useful tips","第一条建议",8,"You can walk, run or only jump","tips 是“建议”。第 3 段说可以走路、跑步、跳一跳，这就是一条建议。","有用的小建议","你可以走路、跑步，或者只是跳一跳"],
-    ["D|useful tips","又一条建议",11,"Don't do sports too much at a time","第 4 段说不要一次运动过量，这也是一条建议。","有用的小建议","不要一次运动过量"],
+    ["D|useful tips","后面的建议",11,"Don't do sports too much at a time","tips 是“建议”。第 4 段说不要一次运动过量，这就是一条建议。","有用的小建议","不要一次运动过量"],
+    ["D|useful tips","又一条建议",12,"Try all kinds of sports","第 4 段又说，要尝试各种各样的运动，这也是一条建议。","有用的小建议","尝试各种各样的运动"],
     ["D|useful tips","又一条建议",13,"Make good use of the gym or sports field in your school","第 5 段说要好好利用学校的体育馆或操场，这还是一条建议。","有用的小建议","好好利用你们学校的体育馆或操场"] ],
   l: "后面几段讲的都是建议，所以这里先说一句“这里有一些对你有用的小建议”，填 D。",
   w: {
@@ -331,7 +331,7 @@
     ["walk","后面举的例子",10,"you walk to the classrooms every day","这一段又举例说，你每天步行去教室。例子里的 walk 和 A 选项里的 walk 是同一个词。","走路","你每天步行去教室"] ],
   l: "These（这些）指的是走路、跑步和跳，后面的例子又说到走路，所以填 A。",
   w: {
-    A: "walk（走路）、run（跑步）、jump（跳）三样，就是下一句的“这些简单的方法”。",
+    A: "walk（走路）、run（跑步）、jump（跳）三样，就是下一句的 These（这些），它们都是简单的方法。",
     B: "“对我们的健康有好处”讲的是好处，不是方法。它填在第 1 段的第 41 空。",
     C: "“穿舒适的鞋子很重要”，整篇文章都没有讲鞋子，是多出来的选项。",
     D: "“这里有一些对你有用的小建议”里没有说到具体的方法，These are easy ways（这些都是简单的方法）接不上。它填在第 42 空。",
@@ -353,7 +353,7 @@
     C: "“穿舒适的鞋子很重要”，整篇文章都没有讲鞋子，是多出来的选项。",
     D: "“这里有一些对你有用的小建议”要放在所有建议前面，填在第 2 段的第 42 空。",
     E: "sports field（操场）和这一段第一句说的地方一样，also（也）又能接上一句。",
-    F: "“朋友们可以一起锻炼”是第 6 段的内容，填在第 45 空。",
+    F: "“朋友们可以一起锻炼”说的是和谁一起，这一段讲的是在哪里运动。它填在第 6 段的第 45 空。",
     G: "这一段讲的是体育馆和操场，没有讲游泳。它是多出来的选项。" },
   k: "七选五：补上还没讲的地方",
   e: "容易错选 G，因为游泳也是运动，但这一段讲的地方是体育馆和操场，没有讲游泳。" },
@@ -389,7 +389,7 @@
     C: "问的是能不能去公园，和 Tom 想加入志愿者小组没有关系。",
     D: "问的是能不能开门，和 Tom 想加入志愿者小组没有关系。" },
   k: "补全对话：先问能不能提问",
-  e: "容易错选 A，因为第一次见面常常会问名字，但 Tom 后面没有说出名字，Jones 女士问的是别的事。" },
+  e: "容易错选 A，因为报名参加小组时常常会问名字，但 Tom 后面没有说出名字，Jones 女士问的是别的事。" },
 "47": {
   ask: "这一空是 Jones 女士说的问句，Tom 在下一句回答她。看 Tom 回答了什么，就知道她问了什么。",
   z: "你会说哪些语言",
@@ -425,7 +425,7 @@
   m: [
     ["____","回答的是",12,"Why do you want to be a volunteer","上一句 Jones 女士问：你为什么想当志愿者？志愿者要帮助别人，所以原因应该和“别人”有关。","","你为什么想当志愿者"],
     ["C|good with others","后面接着说别人",13,"helping others","Tom 接着说，他喜欢 helping others（帮助别人）。C 选项里也有 others（别人），两句话连得上。","善于和别人相处","帮助别人"],
-    ["C|good with others","所以大家会喜欢",14,"Everyone in the group will like you","下一句 Jones 女士说，小组里的每个人都会喜欢你。善于和别人相处的人，大家才会喜欢。","善于和别人相处","小组里的每个人都会喜欢你"] ],
+    ["C|good with others","所以大家会喜欢",14,"Everyone in the group will like you","下一句 Jones 女士说，小组里的每个人都会喜欢你。善于和别人相处的人，大家往往会喜欢。","善于和别人相处","小组里的每个人都会喜欢你"] ],
   l: "当志愿者要和别人打交道，Tom 说自己善于和别人相处，正好是原因，所以选 C。",
   w: {
     A: "“我擅长唱歌”和帮助别人没有关系，说不出为什么想当志愿者。",
@@ -438,7 +438,7 @@
   ask: "这一空是 Jones 女士最后说的话。先想 Tom 一开始想做什么，再看 Jones 女士对他满意不满意。",
   z: "你可以成为小组的一员了",
   m: [
-    ["D|the group member","就是这个小组",1,"the volunteer group","对话第一句 Tom 说，他想加入 the volunteer group（志愿者小组）。D 选项里的 group（小组）就是这个小组。","小组的一员","志愿者小组"],
+    ["D|group","就是这个小组",1,"the volunteer group","对话第一句 Tom 说，他想加入 the volunteer group（志愿者小组）。D 选项里的 group（小组）就是这个小组。","小组","志愿者小组"],
     ["____","她很满意",14,"That's great","Jones 女士听完 Tom 的回答，说 That's great（太好了）。这说明她对 Tom 很满意。","","太好了"],
     ["____","想让他加入",14,"Everyone in the group will like you","Jones 女士还说，小组里的每个人都会喜欢你的。她已经在说 Tom 加入以后的事，所以接下来就是同意他加入。","","小组里的每个人都会喜欢你的"] ],
   l: "Tom 想加入小组，Jones 女士对他很满意，所以最后同意他加入，选 D：你可以成为小组的一员了。",
@@ -448,7 +448,7 @@
     C: "“我可以帮助你”，可 Tom 是来帮助别人的，他没有请 Jones 女士帮忙。",
     D: "正好回答了 Tom 一开始想加入小组的事。" },
   k: "补全对话：同意 Tom 加入小组",
-  e: "容易错选 C，因为志愿者就是帮助别人的，但 Tom 才是想当志愿者的人，不是他要别人帮忙。" },
+  e: "容易错选 C，因为志愿者就是帮助别人的，但想当志愿者的是 Tom，他没有请 Jones 女士帮忙。" },
 "51": {
   z: "赢",
   m: [
@@ -480,8 +480,8 @@
 "53": {
   z: "俱乐部",
   m: [
-    ["____","就是这个词",13,"some new club members","第 4 段说到 some new club members（俱乐部的一些新成员）。有新成员，说明 Peter 加入的就是这个 club（俱乐部）。","","俱乐部的一些新成员"],
-    ["joins","加入以后就有了",6,"His team","joins 是“加入”，后面要接一个团队。下一句就说到 His team（他的队伍），这支队伍还打进了决赛。","加入了","他的队伍"] ],
+    ["____","就是这个词",13,"some new club members","第 4 段说到 some new club members（俱乐部的一些新成员）。这里的 club（俱乐部），就是 Peter 加入的那一个。","","俱乐部的一些新成员"],
+    ["joins","加入以后就有了",6,"His team","joins 是“加入”，这里加入的是一个团队。下一句就说到 His team（他的队伍），这支队伍还打进了决赛。","加入了","他的队伍"] ],
   l: "能加入、有队伍、还有新成员的，是乒乓球俱乐部，所以选 club。",
   r: "club 是可数名词，作 joins（加入）的宾语。Peter 加入的是一个俱乐部，所以用单数。",
   w: {
@@ -495,7 +495,7 @@
   z: "老师",
   m: [
     ["____","就是这个人",7,"Mr. Li","空格后面的 Mr. Li（李先生），就是这一空说的人。所以要看李先生做了什么，才能知道他是谁。","","李先生"],
-    ["____","他讲的道理",8,"learning and enjoying the game","下一句里，李先生告诉 Peter，打球也关乎学习和享受比赛。给学生讲这样的道理，像是老师会做的事。","","学习和享受比赛"],
+    ["____","他讲的道理",8,"enjoying the game","李先生告诉 Peter，打乒乓球不只是为了赢，也关乎享受比赛。给学生讲这样的道理，像是老师会做的事。","","享受比赛"],
     ["____","他安排的事",13,"asks Peter to help some new club members","第 4 段说，李先生让 Peter 帮助俱乐部的新成员。能安排学校俱乐部的事，说明他是学校的老师。","","让 Peter 帮助俱乐部的一些新成员"] ],
   l: "李先生给 Peter 讲打球的道理，又安排学校俱乐部的事，所以他是老师，选 teacher。",
   r: "teacher 是可数名词，说明 Mr. Li（李先生）是谁。说的是一个人，前面又有 his（他的），所以用单数，不加 a。",
@@ -510,15 +510,15 @@
   z: "学习",
   m: [
     ["It","指的是",7,"Ping-pong","本句的 It（它），指的是上一句里的 Ping-pong（打乒乓球）。李先生在说打乒乓球有什么意义。","它","打乒乓球"],
-    ["____","除了赢还有什么",7,"not only about winning","上一句说，打乒乓球 not only about winning（不只是为了赢）。所以这一空要说一件比输赢更有意义的事。","","不只是为了赢"],
+    ["____","除了赢还有什么",7,"not only about winning","上一句说，打乒乓球 not only about winning（不只是为了赢）。所以这一空要说的，是赢以外的另一件事。","","不只是为了赢"],
     ["____","和它连在一起",8,"enjoying the game","这一空和 enjoying the game（享受比赛）用 and（和）连在一起。享受比赛是好事，这一空也应该是打球带来的好事。","","享受比赛"] ],
   l: "打球不只是为了赢，还能学到东西、享受比赛，所以选 learning（学习）。",
   r: "learning 是 learn 加 ing 变来的。about 是介词，后面的动词要加 ing，和后面的 enjoying 样子一样。",
   w: {
     A: ["v.","greet sb. 和某人打招呼","She likes greeting her classmates with a smile.","她喜欢微笑着和同学{打招呼}。","打招呼不是打乒乓球的意义，和享受比赛放在一起不合适。"],
     B: ["v.","show sth. to sb. 给某人看某物","He enjoys showing his paintings to his classmates.","他喜欢向同学们{展示}自己的画。","“展示”是做给别人看。李先生想让 Peter 别只想着赢，“展示”和这个意思对不上。"],
-    C: ["v.","learn from… 向……学习","Learning a new sport takes a lot of time.","{学习}一项新运动要花很多时间。","“学习和享受比赛”，正好是赢以外更有意义的事。"],
-    D: ["v.","go running 去跑步","My grandfather keeps healthy by running every morning.","爷爷每天早上{跑步}，保持健康。","这里说的是打乒乓球的意义，和跑步没有关系。"] },
+    C: ["v.","learn from… 向……学习","Learning a new sport takes a lot of time.","{学习}一项新运动要花很多时间。","“学习和享受比赛”，说的都是赢以外的好事，意思通顺。"],
+    D: ["v.","go running 去跑步","My grandfather stays healthy by running every morning.","爷爷每天早上{跑步}，保持健康。","这里说的是打乒乓球的意义，和跑步没有关系。"] },
   k: "动词辨析：打球不只是为了赢",
   e: "" },
 "56": {
@@ -567,7 +567,7 @@
   m: [
     ["____","教的是做法",16,"hold the bat","hold the bat 是“握拍”。教别人打球，教的是握拍的方法，也就是“怎样”握拍。","","握拍"],
     ["them","指的是",13,"some new club members","them（他们）指的是第 4 段第一句里的 some new club members（俱乐部的一些新成员）。他们刚加入，所以 Peter 从握拍和击球教起。","他们","俱乐部的一些新成员"],
-    ["____","还不会的人",19,"not very good at hitting the ball","第 5 段说，Tim 不太擅长击球。可见新成员要学的，就是怎样击球。","","不太擅长击球"] ],
+    ["____","新成员还打不好",19,"not very good at hitting the ball","第 5 段说，男孩 Tim 不太擅长击球。可见新成员需要学的是击球的方法，也就是“怎样”击球。","","不太擅长击球"] ],
   l: "教别人打球，教的是方法，所以选 how（怎样）。",
   r: "how 是疑问副词，后面接 to 和动词原形。how to hold the bat 就是“怎样握拍”，说明 Peter 教了什么。",
   w: {
@@ -583,10 +583,10 @@
     ["____","固定搭配",17,"in helping others","find fun in… 是“在……中找到乐趣”。Peter 是在帮助别人的时候找到乐趣的。","","在帮助别人中"],
     ["Slowly","前后对比",14,"doesn't want to","第 4 段说，起初 Peter 并不想帮忙。本句的 Slowly（慢慢地）说明他的想法变了，和起初不一样了。","慢慢地","并不想帮忙"],
     ["____","后来的感受",25,"feels warm","第 6 段说，看到 Tim 的笑容，Peter 心里感到很温暖。可见帮助别人给他带来了好的感受。","","感到很温暖"] ],
-  l: "Peter 起初不想帮忙，后来帮助别人时心里很温暖，可见他找到的是乐趣，所以选 fun。",
+  l: "Peter 起初不想帮忙，后来看到 Tim 的笑容，心里很温暖。可见他在帮助别人中找到的是乐趣，所以选 fun。",
   r: "fun 在这里是不可数名词“乐趣”，作 finds（找到）的宾语。不可数名词前面不加 a，后面也不加 s。",
   w: {
-    A: ["n.","have fun 玩得开心；find fun in… 在……中找到乐趣","There is a lot of fun in playing with friends.","和朋友一起玩有很多{乐趣}。","“在帮助别人中找到乐趣”，和后面的 feels warm（感到很温暖）连得上。"],
+    A: ["n.","have fun 玩得开心；find fun in… 在……中找到乐趣","The fun of this game is playing with your friends.","这个游戏的{乐趣}在于和朋友一起玩。","“在帮助别人中找到乐趣”，和后面的 feels warm（感到很温暖）连得上。"],
     B: ["n.","get a high mark 得高分","She got a high mark in the math test.","她数学考试得了高{分}。","分数是考试得来的，不能在帮助别人中找到。"],
     C: ["n.","a part of… ……的一部分","The last part of the game was exciting.","比赛的最后一{部分}很激动人心。","“在帮助别人中找到部分”，意思说不通。"],
     D: ["n.","the height of… ……的高度","The doctor checked my height and weight this morning.","今天早上医生量了我的{身高}和体重。","“在帮助别人中找到身高”，意思说不通。"] },
@@ -602,7 +602,7 @@
   r: "never 是副词，说明一件事多久发生一次，放在动词 gets 前面。它本身就是“从不”，不用再加 not。",
   w: {
     A: ["adv.","总是；放在动词前面，always do sth.","He always says hello to everyone in the club.","他{总是}和俱乐部的每个人打招呼。","“总是生气”，和后面的 It's OK（没关系）相反。"],
-    B: ["adv.","通常；放在动词前面，usually do sth.","We usually play ping-pong on Friday afternoon.","我们{通常}星期五下午打乒乓球。","“通常会生气”，和后面的 It's OK（没关系）相反。"],
+    B: ["adv.","通常；放在动词前面，usually do sth.","We usually play ping-pong on Friday afternoons.","我们{通常}星期五下午打乒乓球。","“通常会生气”，和后面的 It's OK（没关系）相反。"],
     C: ["adv.","never give up 永不放弃","My teacher never shouts at us when we are wrong.","我们做错时，老师{从不}对我们大喊。","“从不生气”，和后面的 It's OK（没关系）正好一致。"],
     D: ["adv.","sometimes 可以放在动词前面，也可以放在句首","I sometimes forget to bring my bat to school.","我{有时}会忘记带球拍去学校。","“有时生气”还是会生气，和后面说没关系、鼓励 Tim 对不上。"] },
   k: "副词辨析：看后面 Tim 的例子",
@@ -660,7 +660,7 @@
   w: {
     A: ["art.","用在以元音开头的词前面，如 an egg 一个鸡蛋","Tim ate an apple after the game.","比赛后，Tim 吃了{一个}苹果。","an 后面的词要以元音开头，true 开头的音是 /t/，是辅音。"],
     B: ["art.","用在以辅音开头的词前面，如 a boy 一个男孩","He is a kind boy and helps everyone.","他是{一个}善良的男孩，帮助每个人。","true 以辅音开头，说的又是任何一个真正的朋友，用 a 正合适。"],
-    C: ["art.","说前面提到过的，或者大家都知道是哪一个，如 the sun 太阳","Please pass me the bat on the table.","请把桌上的{那个}球拍递给我。","the 说的是某一个特定的朋友，可这里说的是所有真正的朋友都会这样。"],
+    C: ["art.","说前面提到过的，或者大家都知道是哪一个，如 the sun 太阳","Please pass me the bat on the table.","请把桌上的{那个}球拍递给我。","the 说的是某一个特定的朋友，可这里说的是任何一个真正的朋友。"],
     D: ["art.","球类运动前面不加冠词，如 play ping-pong 打乒乓球","We play ping-pong after school every day.","我们每天放学后打{乒乓球}。","friend 是可数名词，只说一个时，前面不能什么都不加。"] },
   k: "冠词辨析：a 用在辅音前面",
   e: "容易错选 C，因为“真正的朋友”听着像在说 Tim，但这里说的是任何一个真正的朋友。" },
@@ -669,7 +669,7 @@
   z: "第三",
   m: [
     ["____","修饰的是",3,"Monday","空格后面的 Monday（星期一）没有加 s，说明这里只说其中一个。three（三）后面要接复数，所以不能照抄 three。","","星期一"],
-    ["____","要说清是第几个",3,"in February","二月里有好几个星期一，所以要说清楚是第几个。空格前面的 the 也在提示，这里用表示“第几”的词。","","二月"] ],
+    ["____","要说清是第几个",3,"in February","二月里有好几个星期一，所以要说清楚是第几个。空格前面的 the 也在提示，这里用表示“第几”的词。","","在二月"] ],
   l: "这里说的是二月的第三个星期一，要用表示“第三”的词，所以填 third。",
   r: "third 是序数词，就是表示“第几”的词，放在名词 Monday 前面。three 变成 third 是特殊变化，要单独记：first（第一）、second（第二）、third（第三）。",
   k: "序数词：three 变成 third",
@@ -740,7 +740,7 @@
   z: "有意义",
   m: [
     ["____","修饰的是",16,"family activity","空格后面的 family activity 是“家庭活动”。说明是什么样的活动，要用形容词。","","家庭活动"],
-    ["____","前面的词在提示",16,"very","very 是“非常”，后面要接形容词。meaning 是名词，不能直接放在 very 后面。","","非常"] ],
+    ["____","前面的词在提示",16,"very","very 是“非常”，这里后面要接形容词。meaning 是名词，不能直接放在 very 后面。","","非常"] ],
   l: "说明是什么样的活动要用形容词，meaning 加 ful 变成形容词，所以填 meaningful（有意义的）。",
   r: "meaningful 是形容词，修饰后面的名词 family activity。名词 meaning 后面加 ful，就变成形容词，意思是“有意义的”。",
   k: "名词变形容词：加 ful",
@@ -767,7 +767,7 @@
   k: "代词 it：代替前面说过的东西",
   e: "容易填 they，因为前面有 families（家庭），但 brings 后面有 s，主语必须是单数，要用 it。" },
 zw: {
-  "sec-reading-a|2|enjoy doing sth": "喜欢",
+  "sec-reading-a|2|enjoy doing sth": "喜欢制作",
   "sec-reading-a|3|club": "社",
   "sec-reading-a|11|be on time": "按时",
   "sec-reading-a|12|Friday": "周五",
@@ -798,9 +798,9 @@ zw: {
   "sec-gap75|8|jump": "跳一跳",
   "sec-gap75|13|make good use of": "好好利用",
   "sec-dialogue|5|I'd like to do sth": "我想学",
-  "sec-dialogue|7|love doing sth": "很喜欢",
+  "sec-dialogue|7|love doing sth": "很喜欢打",
   "sec-dialogue|11|delicious": "好吃的",
-  "sec-dialogue|13|be good with": "善于",
+  "sec-dialogue|13|be good with": "善于和别人相处",
   "sec-dialogue|13|help sb (to) do sth": "帮助别人解决难题",
   "sec-dialogue|14|member": "一员",
   "sec-cloze|2|practice": "练",

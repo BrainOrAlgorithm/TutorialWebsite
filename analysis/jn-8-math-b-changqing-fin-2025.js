@@ -9,7 +9,7 @@
   steps: [
     { title: "把四个图标分别旋转 180° 再比较", work: ["自由式小轮车：图标中间的自行车倒过来后，和原来的自行车不重合。", "游泳、乒乓球、网球：旋转 $180^\\circ$ 后，都和原图重合。", "$\\therefore$ 不是中心对称图形的是自由式小轮车（中心对称图形的定义）。"], why: "中心对称图形的定义就是“旋转 $180^\\circ$ 后和原图重合”，所以直接动手转一转最快。" }],
   options: [
-    { key: "A", correct: false, reason: "图标中间自行车的两部分形状不同，旋转 $180^\\circ$ 后和原图不重合。" },
+    { key: "A", correct: false, reason: "图标中间的自行车倒过来就变了样，旋转 $180^\\circ$ 后和原图不重合。" },
     { key: "B", correct: true, reason: "旋转 $180^\\circ$ 后，上面的人头转到下面，下面的人头转到上面，水波也重合。" },
     { key: "C", correct: true, reason: "旋转 $180^\\circ$ 后，左上的球拍转到右下，右下的球拍转到左上，图标和原图重合。" },
     { key: "D", correct: true, reason: "旋转 $180^\\circ$ 后，左上的球拍转到右下，右上的球拍转到左下，四个小球也重合。" }],
@@ -26,7 +26,7 @@
     { goal: true, q: "判断正确的是", m: "四个选项逐个看，选不等式成立的那一个。" }],
   idea: "先从数轴上读出 $m$、$n$ 的正负和大小，再逐个判断选项。",
   steps: [
-    { title: "从数轴上读出 m、n 的正负和大小", work: ["$m$ 在 $0$ 的左边，所以 $m<0$。", "$n$ 在 $0$ 的右边，所以 $n>0$。", "$\\therefore m<n$（负数小于正数）"], why: "选项里的式子都只和 $m$、$n$ 的正负、大小有关，不需要知道具体的数。" },
+    { title: "从数轴上读出 m、n 的正负和大小", work: ["$m$ 在 $0$ 的左边，所以 $m<0$（原点左边的数是负数）。", "$n$ 在 $0$ 的右边，所以 $n>0$（原点右边的数是正数）。", "$\\therefore m<n$（负数小于正数）"], why: "选项里的式子都只和 $m$、$n$ 的正负、大小有关，不需要知道具体的数。" },
     { title: "判断 mn 的符号", work: ["$\\because m<0$，$n>0$", "$\\therefore mn<0$（两数相乘，异号得负）"], why: "$mn$ 是两个数的积，积的正负由两个数的符号决定。" }],
   crux: 1,
   end: [2, "$\\therefore mn<0$"],
@@ -88,7 +88,7 @@
     { goal: true, q: "说法中正确的是", m: "看每个说法的条件够不够；举得出反例的说法就是错的。" }],
   idea: "把每个说法和判定定理对照，看少了哪个条件。",
   steps: [
-    { title: "和判定定理逐个对照", work: ["平行四边形的判定定理：对角线互相平分的四边形是平行四边形。A 项和它完全一样，正确。", "B、C 两项都少了“对角线互相平分”这个条件。", "D 项少了“对角线相等”这个条件。"], why: "判定特殊四边形时，条件少一个，结论就不一定成立。" }],
+    { title: "和判定定理逐个对照", work: ["平行四边形的判定定理：对角线互相平分的四边形是平行四边形。A 项和这条定理完全一样，正确。", "B、C 两项都少了“对角线互相平分”这个条件。", "D 项少了“对角线相等”这个条件。"], why: "判定特殊四边形时，条件少一个，结论就不一定成立。" }],
   options: [
     { key: "A", correct: true, reason: "这就是平行四边形的一条判定定理。" },
     { key: "B", correct: false, reason: "反例：等腰梯形的对角线相等，但等腰梯形不是矩形。" },
@@ -108,7 +108,7 @@
   steps: [
     { title: "求出增根", work: ["$\\because$ 方程有增根", "$\\therefore x+1=0$（增根使分母等于 $0$）", "$\\therefore x=-1$"], why: "看到“有增根”三个字，就想到分母等于 $0$。" },
     { title: "去分母", work: ["方程两边都乘 $x+1$，得", "$m-(x+1)=2x$"], why: "增根是整式方程的根，不能代入原来的分式方程，所以要先去分母。" },
-    { title: "代入增根求 m", work: ["把 $x=-1$ 代入，得 $m-(-1+1)=2\\times(-1)$", "$\\therefore m-0=-2$", "$\\therefore m=-2$"], why: "增根满足去分母后的整式方程，代入后就只剩 $m$ 一个未知数。" }],
+    { title: "代入增根求 m", work: ["把 $x=-1$ 代入 $m-(x+1)=2x$，得 $m-(-1+1)=2\\times(-1)$", "$\\therefore m-0=-2$", "$\\therefore m=-2$"], why: "增根满足去分母后的整式方程，代入后就只剩 $m$ 一个未知数。" }],
   crux: 1,
   end: [3, "$\\therefore m=-2$"],
   options: [
@@ -132,7 +132,7 @@
   idea: "先求 $\\angle B$，再在等腰三角形 $ABB'$ 里求出 $\\angle BAB'$，最后用 $\\angle BAC$ 减去 $\\angle BAB'$。",
   steps: [
     { title: "求∠B", work: ["在 $\\triangle ABC$ 中，", "$\\angle B=180^\\circ-110^\\circ-25^\\circ=45^\\circ$（三角形内角和是 $180^\\circ$）"], why: "题目给了三角形的两个角，先把第三个角求出来备用。" },
-    { title: "由旋转得到等腰三角形 ABB'", work: ["$\\because\\triangle ABC$ 绕点 $A$ 旋转得到 $\\triangle AB'C'$", "$\\therefore AB=AB'$（对应点到旋转中心的距离相等）", "$\\therefore\\angle AB'B=\\angle B=45^\\circ$（等边对等角）"], why: "旋转会带来相等的线段，$AB$ 和 $AB'$ 又在同一个三角形 $ABB'$ 里，就有了等腰三角形。" },
+    { title: "由旋转得到等腰三角形 ABB'", work: ["$\\because\\triangle ABC$ 绕点 $A$ 旋转得到 $\\triangle AB'C'$", "$\\therefore AB=AB'$（对应点到旋转中心的距离相等）", "$\\because$ 点 $B'$ 在 $BC$ 上，$\\therefore\\angle ABB'$ 就是 $\\angle B$", "$\\therefore\\angle AB'B=\\angle B=45^\\circ$（等边对等角）"], why: "旋转会带来相等的线段，$AB$ 和 $AB'$ 又在同一个三角形 $ABB'$ 里，就有了等腰三角形。" },
     { title: "求∠BAB' 和∠B'AC", work: ["在 $\\triangle ABB'$ 中，$\\angle BAB'=180^\\circ-45^\\circ-45^\\circ=90^\\circ$（三角形内角和是 $180^\\circ$）", "$\\angle B'AC=\\angle BAC-\\angle BAB'$", "$=110^\\circ-90^\\circ=20^\\circ$"], why: "$AB'$ 在 $\\angle BAC$ 的内部，把 $\\angle BAC$ 分成 $\\angle BAB'$ 和 $\\angle B'AC$ 两个角。" }],
   crux: 2,
   end: [3, "$=110^\\circ-90^\\circ=20^\\circ$"],
@@ -178,18 +178,18 @@
     { name: "菱形的性质", content: "菱形的四条边都相等，对边平行，相邻的两个角互补（和是 $180^\\circ$）。" },
     { name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方。" }],
   keys: [
-    { q: "边长为 2 的菱形 ABCD", m: "四条边都是 $2$，所以 $AB=BC=2$；邻角互补，能由 $\\angle B$ 求出 $\\angle A$。", at: [[2, "$\\therefore\\angle A=180^\\circ-135^\\circ=45^\\circ$"], [3, "$\\therefore 2BE^2=2^2=4$"], [4, "$=\\sqrt{2+4}=\\sqrt{6}$"]] },
+    { q: "边长为 2 的菱形 ABCD", m: "四条边都是 $2$，所以 $AB=BC=2$；邻角互补，能由 $\\angle B$ 求出 $\\angle A$。", at: [[2, "$\\therefore\\angle A=180^\\circ-135^\\circ=45^\\circ$"], [3, "$\\therefore 2BE^2=2^2=4$"], [4, "$BC=AB=2$"]] },
     { q: "作直线 MN，交 AD 于点 E", m: "这种作图得到的 $MN$ 是 $AB$ 的垂直平分线，所以点 $E$ 到 $A$、$B$ 的距离相等。", at: [[1, "$\\therefore EA=EB$"]] },
-    { q: "∠B = 135°", m: "$\\angle B$ 就是 $\\angle ABC$，减去 $\\angle EBA$ 就得到 $\\angle EBC$。", at: [[4, "$\\therefore\\angle EBC=135^\\circ-45^\\circ=90^\\circ$"]] },
+    { q: "∠B = 135°", m: "$\\angle B$ 就是 $\\angle ABC$，减去 $\\angle EBA$ 就得到 $\\angle EBC$。", at: [[2, "$\\angle ABC=135^\\circ$"], [4, "$\\therefore\\angle EBC=\\angle ABC-\\angle EBA=135^\\circ-45^\\circ=90^\\circ$"]] },
     { goal: true, q: "CE 的长", m: "把 $CE$ 放进直角三角形 $EBC$，用勾股定理求。" }],
   idea: "连接 $BE$。先由垂直平分线得 $EA=EB$，求出 $BE$；再说明 $\\angle EBC=90^\\circ$，在直角三角形 $EBC$ 中求 $CE$。",
   steps: [
     { title: "连接 BE，得到 EA = EB", work: ["连接 $BE$（图中红色虚线）。", "由作图知，直线 $MN$ 是 $AB$ 的垂直平分线，点 $E$ 在 $MN$ 上。", "$\\therefore EA=EB$（线段垂直平分线上的点到线段两端的距离相等）"], why: "看到以 $A$、$B$ 为圆心画弧、再连 $MN$，就想到垂直平分线，把点 $E$ 和两个端点 $A$、$B$ 都连起来。" },
-    { title: "求∠AEB", work: ["$\\because$ 四边形 $ABCD$ 是菱形，$\\angle ABC=135^\\circ$", "$\\therefore\\angle A=180^\\circ-135^\\circ=45^\\circ$（菱形对边平行，同旁内角互补）", "$\\because EA=EB$", "$\\therefore\\angle EBA=\\angle A=45^\\circ$（等边对等角）", "$\\therefore\\angle AEB=180^\\circ-45^\\circ-45^\\circ=90^\\circ$（三角形内角和是 $180^\\circ$）"], why: "$45^\\circ$ 的等腰三角形，顶角正好是直角，接下来就能用勾股定理。" },
+    { title: "求∠AEB", work: ["$\\because$ 四边形 $ABCD$ 是菱形，$\\angle ABC=135^\\circ$", "$\\therefore\\angle A=180^\\circ-135^\\circ=45^\\circ$（菱形对边平行，同旁内角互补）", "$\\because EA=EB$", "$\\therefore\\angle EBA=\\angle A=45^\\circ$（等边对等角）", "$\\therefore\\angle AEB=180^\\circ-45^\\circ-45^\\circ=90^\\circ$（三角形内角和是 $180^\\circ$）"], why: "等腰三角形的底角是 $45^\\circ$ 时，顶角正好是直角，接下来就能用勾股定理。" },
     { title: "求 BE", work: ["在 $\\mathrm{Rt}\\triangle AEB$ 中，$AE^2+BE^2=AB^2$（勾股定理）", "$\\because AE=BE$，$AB=2$", "$\\therefore 2BE^2=2^2=4$", "$\\therefore BE^2=2$，$BE=\\sqrt{2}$"], why: "$BE$ 既是 $\\triangle AEB$ 的边，又是 $\\triangle EBC$ 的边，求出 $BE$ 才能去求 $CE$。" },
-    { title: "在直角三角形 EBC 中求 CE", work: ["$\\because\\angle ABC=135^\\circ$，$\\angle EBA=45^\\circ$", "$\\therefore\\angle EBC=135^\\circ-45^\\circ=90^\\circ$", "$\\therefore CE=\\sqrt{BE^2+BC^2}$（勾股定理）", "$=\\sqrt{2+4}=\\sqrt{6}$"], why: "$CE$ 所在的 $\\triangle EBC$ 里，$\\angle EBC$ 正好是直角，两条直角边 $BE=\\sqrt{2}$、$BC=2$ 都知道了。" }],
+    { title: "在直角三角形 EBC 中求 CE", work: ["$\\because\\angle ABC=135^\\circ$，$\\angle EBA=45^\\circ$", "$\\therefore\\angle EBC=\\angle ABC-\\angle EBA=135^\\circ-45^\\circ=90^\\circ$", "$\\because BE^2=2$，$BC=AB=2$（菱形的四条边相等）", "$\\therefore CE=\\sqrt{BE^2+BC^2}$（勾股定理）", "$=\\sqrt{2+2^2}=\\sqrt{6}$"], why: "$CE$ 所在的 $\\triangle EBC$ 里，$\\angle EBC$ 正好是直角，两条直角边 $BE=\\sqrt{2}$、$BC=2$ 都知道了。" }],
   crux: 1,
-  end: [4, "$=\\sqrt{2+4}=\\sqrt{6}$"],
+  end: [4, "$=\\sqrt{2+2^2}=\\sqrt{6}$"],
   figures: [{ svg: '<svg viewBox="0 0 400 262" xmlns="http://www.w3.org/2000/svg"><polygon points="128,72 228,172 369.4,30.6" fill="#e11d48" fill-opacity="0.14" stroke="none"/><polygon points="28,172 228,172 369.4,30.6 169.4,30.6" fill="none" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/><line x1="128" y1="30" x2="128" y2="250" stroke="#1f2937" stroke-width="1.2"/><line x1="128" y1="72" x2="369.4" y2="30.6" stroke="#1f2937" stroke-width="1.6"/><line x1="128" y1="72" x2="228" y2="172" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M134.9 122A118 118 0 0 0 119.6 97.6" fill="none" stroke="#1f2937" stroke-width="1"/><path d="M136.4 97.6A118 118 0 0 0 121.1 122" fill="none" stroke="#1f2937" stroke-width="1"/><path d="M119.6 246.4A118 118 0 0 0 134.9 222" fill="none" stroke="#1f2937" stroke-width="1"/><path d="M121.1 222A118 118 0 0 0 136.4 246.4" fill="none" stroke="#1f2937" stroke-width="1"/><path d="M122.3 77.7L128 83.3L133.7 77.7" fill="none" stroke="#2563eb" stroke-width="1.2"/><path d="M222.3 166.3L228 160.7L233.7 166.3" fill="none" stroke="#2563eb" stroke-width="1.2"/><path d="M48 172A20 20 0 0 0 42.1 157.9" fill="none" stroke="#16a34a" stroke-width="1.6"/><path d="M213.9 157.9A20 20 0 0 0 208 172" fill="none" stroke="#16a34a" stroke-width="1.6"/><text x="17" y="185.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">A</text><text x="236" y="191.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">B</text><text x="379.4" y="28" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">C</text><text x="167.4" y="23" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">D</text><text x="114" y="71.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">E</text><text x="145" y="114.8" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">M</text><text x="145" y="240.1" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">N</text><text x="64" y="165.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="12" fill="#16a34a">45°</text></svg>', caption: "连接 BE，∠AEB 和∠EBC 都是直角，CE 是直角三角形 EBC 的斜边。", legend: [
     { color: "#e11d48", style: "dash", label: "新连的线段 BE，BE = AE" },
     { color: "#e11d48", style: "fill", label: "直角三角形 EBC，CE 是斜边" },
@@ -198,7 +198,7 @@
   options: [
     { key: "A", correct: true, reason: "直角边是 $\\sqrt{2}$ 和 $2$，斜边 $CE=\\sqrt{6}$。" },
     { key: "B", correct: false, reason: "用勾股定理算出的 $\\sqrt{6}$ 就是 $CE$ 的长，不需要再减 $1$。" },
-    { key: "C", correct: false, reason: "$CE$ 是直角三角形的斜边，要用平方和再开方，不能把线段的长直接相加。" },
+    { key: "C", correct: false, reason: "$CE$ 是直角三角形 $EBC$ 的斜边，要先求两条直角边的平方和，再开平方，不能把线段的长直接相加。" },
     { key: "D", correct: false, reason: "把直角边 $BE$ 也当成 $2$，算成 $\\sqrt{2^2+2^2}=2\\sqrt{2}$。实际 $BE=\\sqrt{2}$。" }],
   pitfalls: ["没有连接 $BE$，只盯着 $\\triangle CDE$，而 $\\triangle CDE$ 里没有直角，算不下去。"],
   summary: "题目里作了垂直平分线，就把线上的点和线段两端连起来，得到等腰三角形。"
@@ -211,17 +211,17 @@
     { name: "矩形的性质", content: "矩形的对边相等，四个角都是直角。" }],
   keys: [
     { q: "矩形 ABCD", m: "对边相等、四个角是直角，能用来证全等，也能用勾股定理。", at: [[1, "$\\therefore AD=CB$，$\\angle EAD=\\angle FCB=90^\\circ$"], [4, "$\\because\\angle D=90^\\circ$，$DC=AB=3$"]] },
-    { q: "AB = 3，BC = 4", m: "最后的直角三角形 $D'DC$ 的两条直角边由这两个数算出。", at: [[4, "$\\because\\angle D=90^\\circ$，$DC=AB=3$"], [4, "$\\therefore DD'=AD+AD'=4+4=8$"]] },
+    { q: "AB = 3，BC = 4", m: "$AD=BC=4$，$DC=AB=3$，最后用勾股定理算最小值时要用这两个长度。", at: [[4, "$\\because\\angle D=90^\\circ$，$DC=AB=3$"], [4, "$\\therefore DD'=AD+AD'=4+4=8$"]] },
     { q: "AE = CF", m: "有了这组相等的边，$\\triangle ADE$ 和 $\\triangle CBF$ 全等，$BF$ 就能换成 $DE$。", at: [[1, "$\\because AE=CF$"]] },
     { goal: true, q: "BF + CE 的最小值", m: "$BF$ 和 $CE$ 没有公共端点，先换成有公共端点 $E$ 的两条线段。" }],
   idea: "先用全等把 $BF$ 换成 $DE$，让两条线段都从点 $E$ 出发；再把点 $D$ 对称到 $AB$ 的另一侧，拉直后用勾股定理计算。",
   steps: [
     { title: "把 BF 换成 DE", work: ["连接 $DE$（图中红色虚线）。", "$\\because$ 四边形 $ABCD$ 是矩形", "$\\therefore AD=CB$，$\\angle EAD=\\angle FCB=90^\\circ$（矩形的对边相等，四个角都是直角）", "$\\because AE=CF$", "$\\therefore\\triangle ADE\\cong\\triangle CBF$（SAS）", "$\\therefore DE=BF$（全等三角形的对应边相等）", "$\\therefore BF+CE=DE+CE$"], why: "$BF$ 和 $CE$ 是分开的两条线段，没法直接拉直；$AE=CF$ 提醒我们找全等，把 $BF$ 换到点 $E$ 这边来。" },
-    { title: "把点 D 对称到 AB 的左侧", work: ["延长 $DA$ 到点 $D'$，使 $AD'=AD$（图中蓝色虚线 $AD'$），连接 $D'E$（图中蓝色虚线）。", "$\\because AB\\perp DD'$，$AD'=AD$", "$\\therefore AB$ 是 $DD'$ 的垂直平分线", "$\\therefore D'E=DE$（线段垂直平分线上的点到线段两端的距离相等）", "$\\therefore BF+CE=D'E+CE$"], why: "$D$ 和 $C$ 在 $AB$ 的同一侧，$DE+CE$ 拉不直；把 $D$ 换到另一侧，折线才能拉直。" },
-    { title: "拉直，找到最小值", work: ["连接 $CD'$（图中绿色虚线）。", "$D'E+CE\\ge CD'$（两点之间线段最短）", "当点 $E$ 在线段 $CD'$ 上时，$D'E+CE=CD'$，此时 $BF+CE$ 最小。"], why: "从 $D'$ 经过 $E$ 到 $C$ 是一条折线，折线最短就是变成直线段。" },
-    { title: "用勾股定理求 CD'", work: ["$\\because AD=BC=4$，$AD'=AD=4$", "$\\therefore DD'=AD+AD'=4+4=8$", "$\\because\\angle D=90^\\circ$，$DC=AB=3$", "$\\therefore CD'=\\sqrt{DD'^2+DC^2}$（勾股定理）", "$=\\sqrt{64+9}=\\sqrt{73}$", "$\\therefore BF+CE$ 的最小值是 $\\sqrt{73}$。"], why: "$CD'$ 是直角三角形 $D'DC$ 的斜边，两条直角边都能由矩形的边长算出。" }],
+    { title: "把点 D 对称到 AB 的左侧", work: ["延长 $DA$ 到点 $D'$，使 $AD'=AD$（图中蓝色虚线 $AD'$），连接 $D'E$（图中蓝色虚线）。", "$\\because AB\\perp DD'$，$AD'=AD$", "$\\therefore AB$ 是 $DD'$ 的垂直平分线", "$\\because$ 点 $E$ 在 $AB$ 上", "$\\therefore D'E=DE$（线段垂直平分线上的点到线段两端的距离相等）", "$\\therefore BF+CE=D'E+CE$"], why: "$D$ 和 $C$ 在 $AB$ 的同一侧，$DE+CE$ 拉不直；把 $D$ 换到另一侧，折线才能拉直。" },
+    { title: "拉直，找到最小值", work: ["连接 $CD'$（图中绿色虚线）。", "$D'E+CE\\ge CD'$（两点之间线段最短）", "线段 $CD'$ 和边 $AB$ 相交，点 $E$ 能取到这个交点。", "当点 $E$ 在线段 $CD'$ 上时，$D'E+CE=CD'$，此时 $BF+CE$ 最小。"], why: "从 $D'$ 经过 $E$ 到 $C$ 是一条折线，折线最短就是变成直线段。" },
+    { title: "用勾股定理求 CD'", work: ["$\\because AD=BC=4$，$AD'=AD=4$", "$\\therefore DD'=AD+AD'=4+4=8$", "$\\because\\angle D=90^\\circ$，$DC=AB=3$", "$\\therefore CD'=\\sqrt{DD'^2+DC^2}$（勾股定理）", "$=\\sqrt{8^2+3^2}=\\sqrt{73}$", "$\\therefore BF+CE$ 的最小值是 $\\sqrt{73}$。"], why: "$CD'$ 是直角三角形 $D'DC$ 的斜边，两条直角边都能由矩形的边长算出。" }],
   crux: 1,
-  end: [4, "$=\\sqrt{64+9}=\\sqrt{73}$"],
+  end: [4, "$=\\sqrt{8^2+3^2}=\\sqrt{73}$"],
   figures: [{ svg: '<svg viewBox="0 0 420 192" xmlns="http://www.w3.org/2000/svg"><polygon points="206,30 382,30 206,67" fill="#e11d48" fill-opacity="0.14" stroke="none"/><polygon points="382,162 206,162 382,125" fill="#e11d48" fill-opacity="0.14" stroke="none"/><polygon points="206,30 206,162 382,162 382,30" fill="none" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/><line x1="206" y1="162" x2="382" y2="125" stroke="#1f2937" stroke-width="1.6"/><line x1="206" y1="67" x2="382" y2="162" stroke="#1f2937" stroke-width="1.6"/><line x1="206" y1="67" x2="382" y2="30" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="206" y1="30" x2="30" y2="30" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="30" y1="30" x2="206" y2="67" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="30" y1="30" x2="382" y2="162" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="6 4"/><text x="206" y="22.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">A</text><text x="392" y="25.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">D</text><text x="196" y="177.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">B</text><text x="392" y="177.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">C</text><text x="194" y="81.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">E</text><text x="394" y="130.5" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">F</text><text x="24" y="22.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">D′</text></svg>', caption: "BF 换成 DE，再换成 D′E；点 E 落在线段 CD′ 上时，和最小。", legend: [
     { color: "#e11d48", style: "dash", label: "DE，DE = BF" },
     { color: "#e11d48", style: "fill", label: "全等的两个三角形：△ADE 和△CBF" },
@@ -319,7 +319,7 @@
     { title: "写出能直接得到的边", work: ["$\\because$ 四边形 $ABCD$ 是菱形", "$\\therefore BC=AB=2$（菱形的四条边相等）", "$\\because$ 点 $E$ 是 $BC$ 的中点", "$\\therefore BE=\\dfrac{1}{2}BC=1$", "$\\because\\triangle AMN$ 沿 $MN$ 折叠后点 $A$ 落在点 $E$", "$\\therefore ME=MA$（折叠前后对应边相等）"], why: "折叠题先把相等的边找出来，后面设未知数要用。" },
     { title: "作垂线，求 BH 和 EH", work: ["过点 $E$ 作 $EH\\perp AB$，交 $AB$ 的延长线于点 $H$（图中红色虚线）。", "$\\because\\angle ABC=120^\\circ$", "$\\therefore\\angle EBH=180^\\circ-120^\\circ=60^\\circ$（邻补角的和是 $180^\\circ$）", "$\\therefore\\angle BEH=90^\\circ-60^\\circ=30^\\circ$（直角三角形两锐角互余）", "$\\therefore BH=\\dfrac{1}{2}BE=\\dfrac{1}{2}$（$30^\\circ$ 角所对的直角边等于斜边的一半）", "$\\therefore EH^2=BE^2-BH^2=1-\\dfrac{1}{4}=\\dfrac{3}{4}$（勾股定理）"], why: "$120^\\circ$ 旁边就是 $60^\\circ$，作垂线正好得到 $30^\\circ$、$60^\\circ$ 的直角三角形，边长都能算。" },
     { title: "用 x 表示直角三角形 EMH 的边", work: ["设 $ME=x$，则 $MA=ME=x$。", "$MB=AB-MA=2-x$", "$MH=MB+BH=2-x+\\dfrac{1}{2}=\\dfrac{5}{2}-x$"], why: "$\\triangle EMH$ 是直角三角形，三条边都用 $x$ 或数表示出来，就能列方程。" },
-    { title: "用勾股定理列方程", work: ["在 $\\mathrm{Rt}\\triangle EMH$ 中，$MH^2+EH^2=ME^2$（勾股定理）", "$\\left(\\dfrac{5}{2}-x\\right)^2+\\dfrac{3}{4}=x^2$", "$\\dfrac{25}{4}-5x+x^2+\\dfrac{3}{4}=x^2$（完全平方公式）", "$7-5x=0$（合并同类项，两边的 $x^2$ 抵消）", "$5x=7$", "$x=\\dfrac{7}{5}$", "$\\therefore ME=\\dfrac{7}{5}$"], why: "求线段长又没有现成的数，就用勾股定理列方程来解。" }],
+    { title: "用勾股定理列方程", work: ["在 $\\mathrm{Rt}\\triangle EMH$ 中，$MH^2+EH^2=ME^2$（勾股定理）", "$\\left(\\dfrac{5}{2}-x\\right)^2+\\dfrac{3}{4}=x^2$", "$\\dfrac{25}{4}-5x+x^2+\\dfrac{3}{4}=x^2$（完全平方公式）", "两边都减去 $x^2$，得 $\\dfrac{25}{4}-5x+\\dfrac{3}{4}=0$", "合并 $\\dfrac{25}{4}$ 和 $\\dfrac{3}{4}$，得 $7-5x=0$", "移项，得 $5x=7$", "系数化为 $1$，得 $x=\\dfrac{7}{5}$", "$\\therefore ME=\\dfrac{7}{5}$"], why: "求线段长又没有现成的数，就用勾股定理列方程来解。" }],
   crux: 2,
   end: [4, "$\\therefore ME=\\dfrac{7}{5}$"],
   figures: [{ svg: '<svg viewBox="0 0 428 275" xmlns="http://www.w3.org/2000/svg"><polygon points="201,245 338.5,245 338.5,136.7" fill="#e11d48" fill-opacity="0.14" stroke="none"/><line x1="26" y1="245" x2="201" y2="245" stroke="#1f2937" stroke-width="1.6" stroke-dasharray="6 4"/><line x1="26" y1="245" x2="135.4" y2="55.6" stroke="#1f2937" stroke-width="1.6" stroke-dasharray="6 4"/><line x1="135.4" y1="55.6" x2="151" y2="28.5" stroke="#1f2937" stroke-width="1.6"/><line x1="151" y1="28.5" x2="401" y2="28.5" stroke="#1f2937" stroke-width="1.6"/><line x1="401" y1="28.5" x2="276" y2="245" stroke="#1f2937" stroke-width="1.6"/><line x1="201" y1="245" x2="276" y2="245" stroke="#1f2937" stroke-width="1.6"/><line x1="201" y1="245" x2="338.5" y2="136.7" stroke="#1f2937" stroke-width="1.6"/><line x1="338.5" y1="136.7" x2="135.4" y2="55.6" stroke="#1f2937" stroke-width="1.6"/><line x1="201" y1="245" x2="135.4" y2="55.6" stroke="#1f2937" stroke-width="1.6"/><line x1="276" y1="245" x2="338.5" y2="245" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="6 4"/><line x1="338.5" y1="136.7" x2="338.5" y2="245" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M330.5 245L330.5 237L338.5 237" fill="none" stroke="#e11d48" stroke-width="1.2"/><path d="M292 245A16 16 0 0 0 284 231.1" fill="none" stroke="#16a34a" stroke-width="1.6"/><text x="16" y="260.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">A</text><text x="276" y="266.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">B</text><text x="411" y="25.9" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">C</text><text x="147" y="20.9" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">D</text><text x="352.5" y="140.2" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">E</text><text x="201" y="266.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">M</text><text x="122.4" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">N</text><text x="344.5" y="266.4" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="16" fill="#1f2937">H</text><text x="113.5" y="263.8" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="14" fill="#2563eb">x</text><text x="260.8" y="186.6" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="14" fill="#2563eb">x</text><text x="298.2" y="191.6" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" fill="#2563eb">1</text><text x="309" y="238.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="12" fill="#16a34a">60°</text><text x="238.5" y="265.4" text-anchor="middle" font-family="Times New Roman, serif" font-size="13" fill="#2563eb">2−<tspan font-style="italic">x</tspan></text></svg>', caption: "过点 E 作 AB 的垂线，把 ME 放进直角三角形 EMH。", legend: [
@@ -372,7 +372,7 @@
     { name: "不等式两边除以负数", content: "不等式两边除以同一个负数，不等号的方向要改变。" }],
   keys: [
     { q: "3(x + 2) ≥ 2x + 5 ①", m: "先去括号，再移项，解出 $x$ 的一个范围。", at: [[1, "去括号，得 $3x+6\\ge2x+5$"]] },
-    { q: "x - 1 > 3x - 7 ②", m: "移项后 $x$ 的系数是负数，除以负数时要变号。", at: [[2, "移项，得 $x-3x>-7+1$"]] },
+    { q: "x - 1 > 3x - 7 ②", m: "移项、合并后 $x$ 的系数是负数，两边除以负数时，不等号的方向要改变。", at: [[2, "移项，得 $x-3x>-7+1$"]] },
     { q: "正整数解", m: "只要解集中的正整数，$0$ 和负整数不算。", at: [[4, "$\\therefore$ 正整数解为 $1$，$2$。"]] },
     { goal: true, q: "解不等式组", m: "先求解集，再从解集里挑出正整数。" }],
   idea: "分别解两个不等式，在数轴上找公共部分，再从公共部分里挑出正整数。",
@@ -387,7 +387,7 @@
     { color: "#e11d48", style: "solid", label: "不等式①的解集 x ≥ −1，−1 处是实心点" },
     { color: "#2563eb", style: "solid", label: "不等式②的解集 x < 3，3 处是空心圈" },
     { color: "#16a34a", style: "fill", label: "公共部分" }] }],
-  pitfalls: ["由 $-2x>-6$ 写成 $x>3$，忘记变号，两个解集的公共部分就全错了。", "把 $0$ 或 $3$ 也写进正整数解：$0$ 不是正整数，$x<3$ 不包括 $3$。"],
+  pitfalls: ["由 $-2x>-6$ 写成 $x>3$，忘记改变不等号的方向，两个解集的公共部分就全错了。", "把 $0$ 或 $3$ 也写进正整数解：$0$ 不是正整数，$x<3$ 不包括 $3$。"],
   summary: "分别解，画数轴找公共部分，再按题目要求挑整数。"
 },
 "18": {
@@ -412,12 +412,12 @@
 "19": {
   answer: "化简得 $2x+4$，当 $x=2$ 时，原式 $=8$",
   knowledge: [
-    { name: "乘法分配律", content: "$(a-b)\\cdot c=ac-bc$。括号外的式子能和括号里每一项的分母约分时，用它最简单。" },
+    { name: "乘法分配律", content: "$(a-b)\\cdot c=ac-bc$。括号外的式子能和括号里每一项的分母约分时，用分配律最简单。" },
     { name: "平方差公式", content: "$x^2-1=(x+1)(x-1)$。" }],
   keys: [
     { q: "(x² - 1) / x", m: "$x^2-1$ 能分解成 $(x+1)(x-1)$，正好和括号里的两个分母约分。", at: [[1, "$\\cdot\\dfrac{(x+1)(x-1)}{x}$"]] },
     { q: "x = 2", m: "化简完再代入，计算最少。", at: [[3, "当 $x=2$ 时，"]] },
-    { goal: true, q: "先化简，再求值", m: "必须先写出化简过程，不能直接代数。" }],
+    { goal: true, q: "先化简，再求值", m: "必须先写出化简过程，不能一上来就把 $x=2$ 代入。" }],
   idea: "先把 $x^2-1$ 分解因式，再用乘法分配律分别约分，化简后代入 $x=2$。",
   steps: [
     { title: "分解因式", work: ["$\\left(\\dfrac{3x}{x-1}-\\dfrac{x}{x+1}\\right)\\cdot\\dfrac{x^2-1}{x}$", "$=\\left(\\dfrac{3x}{x-1}-\\dfrac{x}{x+1}\\right)$ $\\cdot\\dfrac{(x+1)(x-1)}{x}$（平方差公式）"], why: "括号里的分母是 $x-1$ 和 $x+1$，而 $x^2-1$ 正好等于 $(x+1)(x-1)$，能约分。" },
@@ -431,7 +431,7 @@
 },
 "20(1)": {
   answer: "先向右平移 $5$ 个单位，再向下平移 $2$ 个单位，得 $A_1(3,0)$、$B_1(4,2)$、$C_1(1,3)$，顺次连接得到 $\\triangle A_1B_1C_1$（见图解）",
-  knowledge: [{ name: "平移与坐标", content: "向右平移 $a$ 个单位，横坐标加 $a$；向下平移 $b$ 个单位，纵坐标减 $b$。平移时，图形上每个点的移动都相同。" }],
+  knowledge: [{ name: "平移与坐标", content: "向右平移 $a$ 个单位，横坐标加 $a$；向下平移 $b$ 个单位，纵坐标减 $b$。平移时，图形上每个点移动的方向和距离都相同。" }],
   keys: [
     { q: "A(-2, 2)，B(-1, 4)，C(-4, 5)", m: "这是平移前三个顶点的坐标。", at: [[1, "$C(-4,5)$"], [2, "$A(-2,2)$"], [2, "$B(-1,4)$"]] },
     { q: "点 C₁ 的坐标为 (1, 3)", m: "把点 $C$ 和点 $C_1$ 比较，就知道怎样平移。", at: [[1, "$C_1(1,3)$"]] },
@@ -469,17 +469,17 @@
 "20(3)": {
   answer: "$D(-3,0)$ 或 $D\\left(\\dfrac{5}{3},0\\right)$",
   knowledge: [
-    { name: "割补法求面积", content: "三角形的边是斜的时候，用外面的长方形面积减去四周直角三角形的面积。" },
+    { name: "割补法求面积", content: "三角形的边是斜的时候，用外面的长方形（或正方形）面积减去四周直角三角形的面积。" },
     { name: "用坐标表示距离", content: "点 $D$ 在 $x$ 轴上时，$D$ 到 $x$ 轴上另一点的距离，等于两个横坐标的差（大减小）。" }],
   keys: [
     { q: "$A(-2,2)$，$B(-1,4)$，$C(-4,5)$", src: "大题干", m: "用坐标能算出 $\\triangle ABC$ 的面积，也能求出直线 $AC$。", at: [[1, "$\\therefore S_{\\triangle ABC}=9-1.5-1-3=3.5$"], [2, "$-2k+b=2$，$-4k+b=5$"]] },
     { q: "在 x 轴上找一点 D", m: "$D$ 的纵坐标是 $0$；$D$ 可能在直线 $AC$ 的左边，也可能在右边。", at: [[4, "点 $D$ 在点 $P$ 左边时"], [4, "点 $D$ 在点 $P$ 右边时"]] },
     { q: "△ACD 的面积等于 △ABC 的面积", m: "列出面积相等的方程，求出点 $D$ 的位置。", at: [[3, "$\\therefore\\dfrac{3}{2}DP=3.5$"]] },
     { goal: true, q: "写出点 D 的坐标", m: "要把所有符合条件的点都写出来。" }],
-  idea: "先算 $\\triangle ABC$ 的面积；再延长 $CA$ 交 $x$ 轴于点 $P$，把 $\\triangle ACD$ 的面积看成两个底在 $x$ 轴上的三角形之差；最后分左右两种情况。",
+  idea: "先算 $\\triangle ABC$ 的面积；再延长 $CA$ 交 $x$ 轴于点 $P$，$\\triangle ACD$ 的面积等于 $\\triangle CDP$ 的面积减去 $\\triangle ADP$ 的面积，这两个三角形的底都是 $x$ 轴上的 $DP$；最后分左右两种情况。",
   steps: [
-    { title: "求△ABC 的面积", work: ["用一个长 $3$、宽 $3$ 的长方形把 $\\triangle ABC$ 框起来，长方形的面积是 $3\\times3=9$。", "右上角的直角三角形（斜边是 $BC$）：$\\dfrac{1}{2}\\times3\\times1=1.5$", "右下角的直角三角形（斜边是 $AB$）：$\\dfrac{1}{2}\\times1\\times2=1$", "左下角的直角三角形（斜边是 $AC$）：$\\dfrac{1}{2}\\times2\\times3=3$", "$\\therefore S_{\\triangle ABC}=9-1.5-1-3=3.5$"], why: "$\\triangle ABC$ 的三条边都是斜的，没有现成的底和高，所以用割补法。" },
-    { title: "求直线 AC 与 x 轴的交点 P", work: ["设直线 $AC$ 的解析式为 $y=kx+b$，把 $A(-2,2)$、$C(-4,5)$ 代入，得", "$-2k+b=2$，$-4k+b=5$", "两式相减，得 $2k=-3$，所以 $k=-\\dfrac{3}{2}$。", "把 $k=-\\dfrac{3}{2}$ 代入 $-2k+b=2$，得 $3+b=2$，所以 $b=-1$。", "$\\therefore y=-\\dfrac{3}{2}x-1$", "令 $y=0$，得 $-\\dfrac{3}{2}x-1=0$，所以 $x=-\\dfrac{2}{3}$。", "$\\therefore P\\left(-\\dfrac{2}{3},0\\right)$（图中红色虚线与 $x$ 轴的交点）"], why: "点 $D$ 在 $x$ 轴上，把 $CA$ 延长到 $x$ 轴，就能得到底边 $DP$ 在 $x$ 轴上的三角形，高就是点的纵坐标。" },
+    { title: "求△ABC 的面积", work: ["用一个正方形把 $\\triangle ABC$ 框起来：横向从 $-4$ 到 $-1$，纵向从 $2$ 到 $5$，边长是 $3$，面积是 $3\\times3=9$。", "右上角的直角三角形（斜边是 $BC$，直角边是 $3$ 和 $1$）：$\\dfrac{1}{2}\\times3\\times1=1.5$", "右下角的直角三角形（斜边是 $AB$，直角边是 $1$ 和 $2$）：$\\dfrac{1}{2}\\times1\\times2=1$", "左下角的直角三角形（斜边是 $AC$，直角边是 $2$ 和 $3$）：$\\dfrac{1}{2}\\times2\\times3=3$", "$\\therefore S_{\\triangle ABC}=9-1.5-1-3=3.5$"], why: "$\\triangle ABC$ 的三条边都是斜的，没有现成的底和高，所以用割补法。" },
+    { title: "求直线 AC 与 x 轴的交点 P", work: ["设直线 $AC$ 的解析式为 $y=kx+b$，把 $A(-2,2)$、$C(-4,5)$ 代入，得", "$-2k+b=2$，$-4k+b=5$", "第一个式子减去第二个式子，得 $2k=-3$，所以 $k=-\\dfrac{3}{2}$。", "把 $k=-\\dfrac{3}{2}$ 代入 $-2k+b=2$，得 $3+b=2$，所以 $b=-1$。", "$\\therefore y=-\\dfrac{3}{2}x-1$", "令 $y=0$，得 $-\\dfrac{3}{2}x-1=0$，所以 $x=-\\dfrac{2}{3}$。", "$\\therefore P\\left(-\\dfrac{2}{3},0\\right)$（图中红色虚线与 $x$ 轴的交点）"], why: "点 $D$ 在 $x$ 轴上，把 $CA$ 延长到 $x$ 轴，$\\triangle CDP$ 和 $\\triangle ADP$ 的底就都是 $x$ 轴上的 $DP$，高分别是点 $C$、点 $A$ 的纵坐标，面积容易表示。" },
     { title: "用 DP 表示△ACD 的面积", work: ["点 $C$、$A$ 到 $x$ 轴的距离分别是 $5$ 和 $2$，点 $A$ 在线段 $CP$ 上。", "$S_{\\triangle ACD}=S_{\\triangle CDP}-S_{\\triangle ADP}$", "$=\\dfrac{1}{2}DP\\times5-\\dfrac{1}{2}DP\\times2=\\dfrac{3}{2}DP$", "$\\because S_{\\triangle ACD}=S_{\\triangle ABC}=3.5$", "$\\therefore\\dfrac{3}{2}DP=3.5$", "$\\therefore DP=\\dfrac{7}{3}$"], why: "大三角形 $CDP$ 去掉小三角形 $ADP$，剩下的就是 $\\triangle ACD$。" },
     { title: "分左右两种情况写出点 D", work: ["点 $D$ 在点 $P$ 左边时，横坐标是 $-\\dfrac{2}{3}-\\dfrac{7}{3}=-3$，得 $D(-3,0)$（图中 $D_1$）。", "点 $D$ 在点 $P$ 右边时，横坐标是 $-\\dfrac{2}{3}+\\dfrac{7}{3}=\\dfrac{5}{3}$，得 $D\\left(\\dfrac{5}{3},0\\right)$（图中 $D_2$）。", "$\\therefore$ 点 $D$ 的坐标为 $(-3,0)$ 或 $\\left(\\dfrac{5}{3},0\\right)$。"], why: "到点 $P$ 的距离是 $\\dfrac{7}{3}$ 的点，左边有一个，右边也有一个。" }],
   crux: 3,
@@ -519,14 +519,14 @@
     { q: "点 E，F 分别是 OB，OD 的中点", src: "大题干", m: "$OB=2OE$，能把 $OE$ 和 $OB$ 联系起来。", at: [[2, "$\\because$ 点 $E$ 是 $OB$ 的中点"]] },
     { q: "四边形 AECF 是矩形", m: "矩形的对角线相等：$AC=EF$，所以一半也相等，$OA=OE$。", at: [[1, "$\\therefore AC=EF$"]] },
     { q: "∠BAC = 90°", m: "$\\triangle ABO$ 和 $\\triangle ABC$ 都是直角三角形，都能用勾股定理。", at: [[3, "$\\because\\angle BAC=90^\\circ$，点 $O$ 在 $AC$ 上"], [4, "在 $\\mathrm{Rt}\\triangle ABC$ 中"]] },
-    { q: "AB = 2√3", m: "$AB$ 是两个直角三角形公共的直角边。", at: [[3, "$x^2+(2\\sqrt{3})^2=(2x)^2$"], [4, "$=\\sqrt{12+16}=\\sqrt{28}=2\\sqrt{7}$"]] },
+    { q: "AB = 2√3", m: "$AB$ 是两个直角三角形公共的直角边。", at: [[3, "$x^2+(2\\sqrt{3})^2=(2x)^2$"], [4, "$\\because AB^2=(2\\sqrt{3})^2=12$"]] },
     { goal: true, q: "求 BC 的长", m: "$BC$ 是直角三角形 $ABC$ 的斜边，先求出 $AC$。" }],
-  idea: "先由矩形的对角线相等推出 $OB=2OA$，在 $\\mathrm{Rt}\\triangle ABO$ 中求出 $OA$，再求 $AC$，最后在 $\\mathrm{Rt}\\triangle ABC$ 中求 $BC$。",
+  idea: "先由矩形的对角线相等得到 $OA=OE$，再由点 $E$ 是 $OB$ 的中点推出 $OB=2OA$，在 $\\mathrm{Rt}\\triangle ABO$ 中求出 $OA$，再求 $AC$，最后在 $\\mathrm{Rt}\\triangle ABC$ 中求 $BC$。",
   steps: [
     { title: "由矩形得 OA = OE", work: ["$\\because$ 四边形 $AECF$ 是矩形", "$\\therefore AC=EF$（矩形的对角线相等）", "$\\because OA=\\dfrac{1}{2}AC$，$OE=\\dfrac{1}{2}EF$（矩形的对角线互相平分）", "$\\therefore OA=OE$"], why: "“是矩形”比“是平行四边形”多出来的条件就是对角线相等，要把它用上。" },
     { title: "得到 OB = 2OA", work: ["$\\because$ 点 $E$ 是 $OB$ 的中点", "$\\therefore OB=2OE$（中点的定义）", "$\\therefore OB=2OA$（由 $OA=OE$ 代换）"], why: "$OA$、$OB$ 都是 $\\triangle ABO$ 的边，找到它们的倍数关系，就能用勾股定理列方程。" },
     { title: "在直角三角形 ABO 中求 OA", work: ["$\\because\\angle BAC=90^\\circ$，点 $O$ 在 $AC$ 上", "$\\therefore\\triangle ABO$ 是直角三角形，斜边是 $OB$。", "设 $OA=x$，则 $OB=2x$。", "$OA^2+AB^2=OB^2$（勾股定理）", "$x^2+(2\\sqrt{3})^2=(2x)^2$", "$x^2+12=4x^2$", "$3x^2=12$", "$x^2=4$", "$x=2$（边长是正数）"], why: "一条直角边 $AB$ 已知，另两条边是 $2$ 倍关系，只有一个未知数，能解出来。" },
-    { title: "求 AC 和 BC", work: ["$AC=2OA=2\\times2=4$（平行四边形的对角线互相平分）", "在 $\\mathrm{Rt}\\triangle ABC$ 中，$BC=\\sqrt{AB^2+AC^2}$（勾股定理）", "$=\\sqrt{12+16}=\\sqrt{28}=2\\sqrt{7}$"], why: "$BC$ 是 $\\mathrm{Rt}\\triangle ABC$ 的斜边，两条直角边 $AB$、$AC$ 都知道了。" }],
+    { title: "求 AC 和 BC", work: ["$AC=2OA=2\\times2=4$（平行四边形的对角线互相平分）", "$\\because AB^2=(2\\sqrt{3})^2=12$，$AC^2=4^2=16$", "在 $\\mathrm{Rt}\\triangle ABC$ 中，$BC=\\sqrt{AB^2+AC^2}$（勾股定理）", "$=\\sqrt{12+16}=\\sqrt{28}=2\\sqrt{7}$"], why: "$BC$ 是 $\\mathrm{Rt}\\triangle ABC$ 的斜边，两条直角边 $AB$、$AC$ 都知道了。" }],
   crux: 1,
   end: [4, "$=\\sqrt{12+16}=\\sqrt{28}=2\\sqrt{7}$"],
   pitfalls: ["把 $(2x)^2$ 写成 $2x^2$，方程就错了。$(2x)^2=4x^2$。", "求出 $OA=2$ 就当成 $AC$ 去算 $BC$。$AC$ 是 $OA$ 的 $2$ 倍，等于 $4$。"],
@@ -564,7 +564,7 @@
   steps: [
     { title: "求 A 款架数的范围", work: ["设购买 A 款无人机 $a$ 架，则购买 B 款无人机 $(12-a)$ 架。", "由题意，得 $a\\ge2(12-a)$", "去括号，得 $a\\ge24-2a$", "移项、合并同类项，得 $3a\\ge24$", "系数化为 $1$，得 $a\\ge8$", "又 $\\because$ 一共买 $12$ 架，$\\therefore 8\\le a\\le12$，且 $a$ 是整数。"], why: "费用随架数变化，先知道架数能取哪些值，才能谈“最少”。" },
     { title: "写出总费用的函数", work: ["设总费用为 $w$ 万元，则", "$w=20a+15(12-a)$", "$=20a+180-15a$（去括号）", "$=5a+180$（合并同类项）"], why: "总费用 $=$ A 款的费用 $+$ B 款的费用，用一个字母 $a$ 就能表示。" },
-    { title: "用增减性求最小值", work: ["$\\because k=5>0$", "$\\therefore w$ 随 $a$ 的增大而增大（一次函数的增减性）", "$\\therefore$ 当 $a=8$ 时，$w$ 最小，$w=5\\times8+180=220$", "答：购买 A 款无人机 $8$ 架时花费最少，最少费用是 $220$ 万元。"], why: "A 款比 B 款贵，A 款买得越少总费用越少，所以取 $a$ 能取的最小值 $8$。" }],
+    { title: "用增减性求最小值", work: ["在 $w=5a+180$ 中，$\\because k=5>0$", "$\\therefore w$ 随 $a$ 的增大而增大（一次函数的增减性）", "$\\therefore$ 当 $a=8$ 时，$w$ 最小，$w=5\\times8+180=220$", "答：购买 A 款无人机 $8$ 架时花费最少，最少费用是 $220$ 万元。"], why: "A 款比 B 款贵，A 款买得越少总费用越少，所以取 $a$ 能取的最小值 $8$。" }],
   crux: 1,
   end: [3, "答：购买 A 款无人机 $8$ 架时花费最少，最少费用是 $220$ 万元。"],
   check: "买 $8$ 架 A 款、$4$ 架 B 款：$20\\times8+15\\times4=160+60=220$（万元），而且 $8$ 正好是 $4$ 的 $2$ 倍，符合要求。",
@@ -638,7 +638,7 @@
   idea: "先代入点 $A$ 求 $k$，再求点 $B$、$C$ 的坐标，最后算两条线段的长。",
   steps: [
     { title: "求直线 AB 的解析式", work: ["把 $A(3,0)$ 代入 $y=kx+4$，得 $3k+4=0$", "$\\therefore k=-\\dfrac{4}{3}$", "$\\therefore$ 直线 $AB$ 的解析式为 $y=-\\dfrac{4}{3}x+4$。"], why: "解析式里只有 $k$ 不知道，代入一个点的坐标就够了。" },
-    { title: "求 AB", work: ["在 $y=-\\dfrac{4}{3}x+4$ 中，令 $x=0$，得 $y=4$", "$\\therefore B(0,4)$，$OB=4$", "$\\because A(3,0)$，$\\therefore OA=3$", "在 $\\mathrm{Rt}\\triangle AOB$ 中，$AB=\\sqrt{OA^2+OB^2}$（勾股定理）", "$=\\sqrt{9+16}=5$"], why: "$x$ 轴和 $y$ 轴垂直，$\\triangle AOB$ 是直角三角形，$AB$ 是斜边。" },
+    { title: "求 AB", work: ["在 $y=-\\dfrac{4}{3}x+4$ 中，令 $x=0$，得 $y=4$", "$\\therefore B(0,4)$，$OB=4$", "$\\because A(3,0)$，$\\therefore OA=3$", "在 $\\mathrm{Rt}\\triangle AOB$ 中，$AB=\\sqrt{OA^2+OB^2}$（勾股定理）", "$=\\sqrt{3^2+4^2}=\\sqrt{25}=5$"], why: "$x$ 轴和 $y$ 轴垂直，$\\triangle AOB$ 是直角三角形，$AB$ 是斜边。" },
     { title: "求 AC", work: ["在 $y=2x+4$ 中，令 $y=0$，得 $2x+4=0$", "$\\therefore x=-2$", "$\\therefore C(-2,0)$", "$\\therefore AC=3-(-2)=5$"], why: "$A$、$C$ 都在 $x$ 轴上，用右边点的横坐标减去左边点的横坐标就是距离。" }],
   crux: 1,
   end: [3, "$\\therefore AC=3-(-2)=5$"],
@@ -658,7 +658,7 @@
   idea: "周长是 $2(PD+PE)$。连接 $AP$，把 $\\triangle ABC$ 分成两个三角形，用面积求出 $PD+PE$。",
   steps: [
     { title: "求△ABC 的面积", work: ["$\\because OB\\perp AC$（$y$ 轴垂直于 $x$ 轴）", "$\\therefore S_{\\triangle ABC}=\\dfrac{1}{2}AC\\cdot OB=\\dfrac{1}{2}\\times5\\times4=10$"], why: "$PD$、$PE$ 都是垂线段，可以看成高，所以想到用面积。" },
-    { title: "连接 AP，用面积求 PD + PE", work: ["连接 $AP$（图中红色虚线）。", "$\\because PD\\perp AC$，$PE\\perp AB$", "$\\therefore S_{\\triangle ABC}=S_{\\triangle ACP}+S_{\\triangle ABP}=\\dfrac{1}{2}AC\\cdot PD+\\dfrac{1}{2}AB\\cdot PE$", "$=\\dfrac{1}{2}\\times5\\times PD+\\dfrac{1}{2}\\times5\\times PE$", "$=\\dfrac{5}{2}(PD+PE)$", "$\\therefore\\dfrac{5}{2}(PD+PE)=10$（第 1 步求出面积是 $10$）", "$\\therefore PD+PE=4$"], why: "单独的 $PD$、$PE$ 随点 $P$ 变化，但两个三角形的面积和不变，底又都是 $5$，所以 $PD+PE$ 不变。" },
+    { title: "连接 AP，用面积求 PD + PE", work: ["连接 $AP$（图中红色虚线）。", "$\\because PD\\perp AC$，$PE\\perp AB$（$AC$ 在 $x$ 轴上，所以 $PD\\perp x$ 轴就是 $PD\\perp AC$）", "$\\therefore S_{\\triangle ABC}=S_{\\triangle ACP}+S_{\\triangle ABP}=\\dfrac{1}{2}AC\\cdot PD+\\dfrac{1}{2}AB\\cdot PE$", "$=\\dfrac{1}{2}\\times5\\times PD+\\dfrac{1}{2}\\times5\\times PE$", "$=\\dfrac{5}{2}(PD+PE)$", "$\\therefore\\dfrac{5}{2}(PD+PE)=10$（第 1 步求出面积是 $10$）", "$\\therefore PD+PE=4$"], why: "单独的 $PD$、$PE$ 随点 $P$ 变化，但两个三角形的面积和不变，底又都是 $5$，所以 $PD+PE$ 不变。" },
     { title: "求周长", work: ["$\\because$ 四边形 $PDFE$ 是平行四边形", "$\\therefore DF=PE$，$EF=PD$（平行四边形的对边相等）", "$\\therefore$ 周长 $=2(PD+PE)=2\\times4=8$"], why: "周长只和两条邻边的和有关，正好用上第 2 步的结果。" }],
   crux: 2,
   end: [3, "$=2(PD+PE)=2\\times4=8$"],
@@ -684,7 +684,7 @@
     { title: "求 PD 和 PE", work: ["$\\because$ 平行四边形 $PDFE$ 是菱形", "$\\therefore PD=PE$（菱形的四条边相等）", "$\\because PD+PE=4$（第 ① 问已经求出）", "$\\therefore PD=PE=2$"], why: "两个数相等，和又是 $4$，每个就是 $2$。" },
     { title: "求点 P、D 的坐标", work: ["$\\because PD\\perp x$ 轴，$PD=2$，点 $P$ 在 $x$ 轴上方", "$\\therefore$ 点 $P$ 的纵坐标是 $2$。", "把 $y=2$ 代入 $y=2x+4$，得 $2x+4=2$，解得 $x=-1$", "$\\therefore P(-1,2)$，$D(-1,0)$", "$\\therefore AD=3-(-1)=4$"], why: "点 $P$ 在直线 $BC$ 上，知道纵坐标，代入解析式就能求横坐标。" },
     { title: "用全等求 AE", work: ["连接 $AP$（图中红色虚线）。", "$\\because PD\\perp x$ 轴，$PE\\perp AB$", "$\\therefore\\angle PDA=\\angle PEA=90^\\circ$", "在 $\\mathrm{Rt}\\triangle APD$ 和 $\\mathrm{Rt}\\triangle APE$ 中，$AP=AP$，$PD=PE$", "$\\therefore\\mathrm{Rt}\\triangle APD\\cong\\mathrm{Rt}\\triangle APE$（HL）", "$\\therefore AE=AD=4$（全等三角形的对应边相等）"], why: "求点 $E$ 的坐标需要知道 $E$ 到点 $A$ 有多远，$PD=PE$ 又提醒我们用全等。" },
-    { title: "求点 E 的坐标", work: ["点 $E$ 在直线 $y=-\\dfrac{4}{3}x+4$ 上，设 $E\\left(m,-\\dfrac{4}{3}m+4\\right)$。", "$\\because-\\dfrac{4}{3}m+4=\\dfrac{4}{3}(3-m)$，$A(3,0)$", "$\\therefore AE^2=(3-m)^2+\\left[\\dfrac{4}{3}(3-m)\\right]^2$（勾股定理）", "$=(3-m)^2+\\dfrac{16}{9}(3-m)^2=\\dfrac{25}{9}(3-m)^2$", "$\\because AE=4$，$\\therefore\\dfrac{25}{9}(3-m)^2=16$", "$\\therefore(3-m)^2=\\dfrac{144}{25}$", "$\\because$ 点 $E$ 在线段 $AB$ 上，$m<3$，$\\therefore 3-m=\\dfrac{12}{5}$", "$\\therefore m=\\dfrac{3}{5}$", "点 $E$ 的纵坐标是 $\\dfrac{4}{3}(3-m)=\\dfrac{4}{3}\\times\\dfrac{12}{5}=\\dfrac{16}{5}$", "$\\therefore E\\left(\\dfrac{3}{5},\\dfrac{16}{5}\\right)$"], why: "点 $E$ 满足两个条件：在直线 $AB$ 上，到点 $A$ 的距离是 $4$，用一个字母 $m$ 就能列方程。" },
+    { title: "求点 E 的坐标", work: ["点 $E$ 在直线 $y=-\\dfrac{4}{3}x+4$ 上，设 $E\\left(m,-\\dfrac{4}{3}m+4\\right)$。", "点 $E$ 和点 $A(3,0)$ 横向相差 $3-m$，纵向相差 $-\\dfrac{4}{3}m+4=\\dfrac{4}{3}(3-m)$。", "$\\therefore AE^2=(3-m)^2+\\left[\\dfrac{4}{3}(3-m)\\right]^2$（勾股定理）", "$=(3-m)^2+\\dfrac{16}{9}(3-m)^2=\\dfrac{25}{9}(3-m)^2$", "$\\because AE=4$，$\\therefore\\dfrac{25}{9}(3-m)^2=16$", "$\\therefore(3-m)^2=16\\times\\dfrac{9}{25}=\\dfrac{144}{25}$", "$\\because$ 点 $E$ 在线段 $AB$ 上，$m<3$，$\\therefore 3-m=\\dfrac{12}{5}$", "$\\therefore m=3-\\dfrac{12}{5}=\\dfrac{3}{5}$", "点 $E$ 的纵坐标是 $\\dfrac{4}{3}(3-m)=\\dfrac{4}{3}\\times\\dfrac{12}{5}=\\dfrac{16}{5}$", "$\\therefore E\\left(\\dfrac{3}{5},\\dfrac{16}{5}\\right)$"], why: "点 $E$ 满足两个条件：在直线 $AB$ 上，到点 $A$ 的距离是 $4$，用一个字母 $m$ 就能列方程。" },
     { title: "由点 E 得到点 F", work: ["$\\because$ 四边形 $PDFE$ 是菱形", "$\\therefore EF\\parallel PD$，$EF=PD=2$（菱形的对边平行，四条边相等）", "$\\because PD\\perp x$ 轴，$\\therefore EF\\perp x$ 轴，点 $F$ 在点 $E$ 的正下方。", "$\\therefore$ 点 $F$ 的横坐标是 $\\dfrac{3}{5}$，纵坐标是 $\\dfrac{16}{5}-2=\\dfrac{6}{5}$。", "$\\therefore F\\left(\\dfrac{3}{5},\\dfrac{6}{5}\\right)$"], why: "点 $D$ 在点 $P$ 的正下方 $2$ 个单位处，对边 $EF$ 和 $PD$ 平行且相等，所以点 $F$ 也在点 $E$ 的正下方 $2$ 个单位处。" }],
   crux: 3,
   end: [5, "$\\therefore F\\left(\\dfrac{3}{5},\\dfrac{6}{5}\\right)$"],
@@ -722,9 +722,9 @@
   keys: [
     { q: "对角线互相垂直的四边形叫做“垂美四边形”", src: "大题干", m: "四边形 $BCGE$ 的对角线是 $BG$ 和 $CE$，只要证 $BG\\perp CE$。", at: [[4, "$\\therefore BG\\perp CE$"]] },
     { q: "正方形 ACFG 和正方形 ABDE", m: "得到 $AG=AC$，$AB=AE$，还有两个直角。", at: [[1, "$\\therefore AG=AC$，$AB=AE$，$\\angle CAG=\\angle BAE=90^\\circ$"]] },
-    { q: "BG 与 CE 相交于点 H", m: "只要证 $\\angle BHM=90^\\circ$，就有 $BG\\perp CE$。", at: [[3, "$\\therefore\\angle BHM=180^\\circ-90^\\circ=90^\\circ$"]] },
+    { q: "BG 与 CE 相交于点 H", m: "两条对角线在点 $H$ 处相交，只要证点 $H$ 处的角是 $90^\\circ$，就有 $BG\\perp CE$。", at: [[3, "$\\therefore\\angle BHM=180^\\circ-90^\\circ=90^\\circ$"]] },
     { goal: true, q: "判断四边形 BCGE 是否是“垂美四边形”", m: "先写结论“是”，再写理由。" }],
-  idea: "先证 $\\triangle AGB\\cong\\triangle ACE$，得到 $\\angle ABG=\\angle AEC$；再把直角从 $\\triangle AME$ 转到 $\\triangle BMH$，得到 $BG\\perp CE$。",
+  idea: "先证 $\\triangle AGB\\cong\\triangle ACE$，得到 $\\angle ABG=\\angle AEC$；再设 $AB$ 与 $CE$ 相交于点 $M$，由 $\\triangle AME$ 中的直角推出 $\\triangle BMH$ 中 $\\angle BHM=90^\\circ$，得到 $BG\\perp CE$。",
   steps: [
     { title: "找出相等的边和角", work: ["$\\because$ 四边形 $ACFG$、四边形 $ABDE$ 都是正方形", "$\\therefore AG=AC$，$AB=AE$，$\\angle CAG=\\angle BAE=90^\\circ$（正方形的边相等，角是直角）", "$\\therefore\\angle CAG+\\angle CAB=\\angle BAE+\\angle CAB$（等式两边加同一个角）", "$\\therefore\\angle GAB=\\angle CAE$"], why: "两个正方形共用顶点 $A$，从点 $A$ 出发有两组相等的边，再找夹角就能证全等。" },
     { title: "证△AGB ≌ △ACE", work: ["在 $\\triangle AGB$ 和 $\\triangle ACE$ 中，", "$AG=AC$，$\\angle GAB=\\angle CAE$，$AB=AE$", "$\\therefore\\triangle AGB\\cong\\triangle ACE$（SAS）", "$\\therefore\\angle ABG=\\angle AEC$（全等三角形的对应角相等，图中绿色的两个角）"], why: "$BG$ 在 $\\triangle AGB$ 里，$CE$ 在 $\\triangle ACE$ 里，证这两个三角形全等，就能把 $BG$ 和 $CE$ 联系起来。" },
@@ -751,7 +751,7 @@
     { goal: true, q: "求 GE 的长", m: "先求出 $GE^2$，再开平方。" }],
   idea: "四边形 $BCGE$ 的四条边是 $BC$、$CG$、$GE$、$BE$。先求出前两条和 $BE$ 的平方，再用垂直得到四条边的平方关系，求出 $GE$。",
   steps: [
-    { title: "求 BC、CG、BE 的平方", work: ["在 $\\mathrm{Rt}\\triangle ACB$ 中，$AC=2$，斜边 $AB=3$，", "$BC^2=AB^2-AC^2=9-4=5$（勾股定理）", "在 $\\mathrm{Rt}\\triangle CAG$ 中，$AC=AG=2$，", "$CG^2=AC^2+AG^2=4+4=8$（勾股定理）", "在 $\\mathrm{Rt}\\triangle BAE$ 中，$AB=AE=3$，", "$BE^2=AB^2+AE^2=9+9=18$（勾股定理）"], why: "四边形 $BCGE$ 有三条边能由已知的边长算出，只有 $GE$ 不知道。" },
+    { title: "求 BC、CG、BE 的平方", work: ["在 $\\mathrm{Rt}\\triangle ACB$ 中，$AC=2$，斜边 $AB=3$，", "$BC^2=AB^2-AC^2=9-4=5$（勾股定理）", "在 $\\mathrm{Rt}\\triangle CAG$ 中，$\\angle CAG=90^\\circ$（正方形的角是直角），$AC=AG=2$，", "$CG^2=AC^2+AG^2=4+4=8$（勾股定理）", "在 $\\mathrm{Rt}\\triangle BAE$ 中，$\\angle BAE=90^\\circ$（正方形的角是直角），$AB=AE=3$，", "$BE^2=AB^2+AE^2=9+9=18$（勾股定理）"], why: "四边形 $BCGE$ 有三条边能由已知的边长算出，只有 $GE$ 不知道。" },
     { title: "找出四条边的平方关系", work: ["$\\because BG\\perp CE$（第 (2) 问已经证明）", "$\\therefore$ $\\triangle BHC$、$\\triangle GHE$、$\\triangle CHG$、$\\triangle BHE$ 都是直角三角形。", "$BC^2+GE^2=(HB^2+HC^2)+(HG^2+HE^2)$（勾股定理）", "$CG^2+BE^2=(HC^2+HG^2)+(HB^2+HE^2)$（勾股定理）", "$\\therefore BC^2+GE^2=CG^2+BE^2$（两个式子的右边相同）"], why: "$HB$、$HC$、$HG$、$HE$ 都不容易求，但把对边的平方相加，右边正好一样，可以互相代换。" },
     { title: "求 GE", work: ["把 $BC^2=5$，$CG^2=8$，$BE^2=18$ 代入，得", "$5+GE^2=8+18$", "$\\therefore GE^2=26-5=21$", "$\\because GE>0$", "$\\therefore GE=\\sqrt{21}$"], why: "关系式里只剩 $GE$ 不知道，解方程就行。" }],
   crux: 2,

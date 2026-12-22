@@ -30,7 +30,7 @@
     { key: "A", correct: false, reason: "少数了一个，常见的是漏掉百分数 $12\\%$。" },
     { key: "B", correct: true, reason: "$9\\dfrac{1}{2}$、$12\\%$、$7$ 这三个数都大于 $0$，都是有理数。" },
     { key: "C", correct: false, reason: "把 $0$ 也当成正数，就会多数一个。" },
-    { key: "D", correct: false, reason: "$7$ 个数里有 $3$ 个负数和一个 $0$，去掉这 $4$ 个，剩不下 $5$ 个。" }],
+    { key: "D", correct: false, reason: "$7$ 个数里有 $3$ 个负数和 $1$ 个 $0$，剩下的正数只有 $3$ 个，不可能有 $5$ 个。" }],
   pitfalls: ["看到百分号就认为 $12\\%$ 不是有理数，结果少数一个。"],
   summary: "先按正数、$0$、负数分好类，再数个数。" },
 
@@ -46,7 +46,7 @@
     { key: "B", correct: false, reason: "从正面看是三角形；从上面看是长方形，中间还有一条棱。两个图形不同。" },
     { key: "C", correct: false, reason: "从正面看是三角形；从上面看是圆，圆心处有一个点（圆锥的顶点）。两个图形不同。" },
     { key: "D", correct: false, reason: "从正面看是长方形，从上面看是圆，两个图形不同。" }],
-  pitfalls: ["只看了正面，没有再从上面看，会把圆柱、圆锥也当成符合的几何体。"],
+  pitfalls: ["只从上面看，看到圆柱、圆锥也是圆，就以为它们也符合。圆柱从正面看是长方形，圆锥从正面看是三角形，都不是圆。"],
   summary: "比较形状图时，一个方向一个方向地看，把看到的图形分别说出来再比。" },
 
 "4": { answer: "B",
@@ -69,7 +69,7 @@
 
 "5": { answer: "C",
   keys: [
-    { q: "正确的是", m: "“任何”“一定”这样的话，只要找到一个反例就是错的，先拿 $0$ 去试。", at: [["A", "$0$ 没有倒数"], ["B", "$0$ 的相反数是 $0$"], ["D", "$0^{2}=0$"]] }],
+    { q: "正确的是", m: "看到“任何”“一定”，只要找到一个反例（不符合这句话的例子），这句话就是错的，先拿 $0$ 去试。", at: [["A", "$0$ 没有倒数"], ["B", "$0$ 的相反数是 $0$"], ["D", "$0^{2}=0$"]] }],
   knowledge: [
     { name: "绝对值", content: "一个数的绝对值，就是数轴上表示这个数的点到原点的距离。互为相反数的两个数，绝对值相等。" },
     { name: "倒数", content: "乘积是 $1$ 的两个数互为倒数，$0$ 没有倒数。" }],
@@ -81,24 +81,24 @@
     { key: "B", correct: false, reason: "$0$ 的相反数是 $0$，$-3$ 的相反数是 $3$，都不是负数。" },
     { key: "C", correct: true, reason: "例如 $5$ 和 $-5$ 互为相反数，$|5|=5$，$|-5|=5$；两个 $0$ 的绝对值也相等。" },
     { key: "D", correct: false, reason: "$0^{2}=0$，而 $0$ 不是正数。" }],
-  pitfalls: ["只用正数去试，忘了 $0$，会误以为 A 和 D 都对。"],
+  pitfalls: ["只用正数去试，忘了 $0$，会误以为 A、B、D 都对。"],
   summary: "判断“任何”“一定”的说法，先用 $0$、再用负数找反例。" },
 
 "6": { answer: "B",
   keys: [
-    { q: "点 $a$ 在 $-1$ 和 $0$ 之间", src: "题图", m: "$a$ 是负数，而且绝对值小于 $1$。", at: [[1, "$-1<a<0$"]] },
-    { q: "点 $b$ 在 $1$ 和 $2$ 之间", src: "题图", m: "$b$ 是正数，而且绝对值大于 $1$。", at: [[1, "$1<b<2$"]] }],
+    { q: "表示 $a$ 的点在 $-1$ 和 $0$ 之间", src: "题图", m: "$a$ 是负数，而且绝对值小于 $1$。", at: [[1, "$-1<a<0$"]] },
+    { q: "表示 $b$ 的点在 $1$ 和 $2$ 之间", src: "题图", m: "$b$ 是正数，而且绝对值大于 $1$。", at: [[1, "$1<b<2$"]] }],
   knowledge: [
     { name: "数轴上数的正负", content: "原点左边的点表示负数，原点右边的点表示正数；右边的点表示的数比左边的大。" },
     { name: "有理数运算的符号", content: "两数相乘或相除，同号得正，异号得负。异号两数相加，取绝对值较大的加数的符号。" }],
   idea: "先从数轴上读出 $a$、$b$ 的正负和绝对值的大小，再判断每个式子的正负。",
   steps: [
-    { title: "从数轴上读出 a、b 的范围", work: ["$-1<a<0$，$1<b<2$", "$\\therefore a$ 是负数，$b$ 是正数，且 $|a|<|b|$"], why: "四个选项都在问式子的正负，所以先弄清 $a$ 和 $b$ 的正负。" },
+    { title: "从数轴上读出 a、b 的范围", work: ["$-1<a<0$，$1<b<2$", "$\\therefore a$ 是负数，$b$ 是正数，且 $|a|<|b|$（表示 $a$ 的点到原点的距离小于 $1$，表示 $b$ 的点到原点的距离大于 $1$）"], why: "四个选项都在问式子的正负，所以先弄清 $a$ 和 $b$ 的正负。" },
     { title: "判断商的符号", work: ["$\\because a<0$，$b>0$", "$\\therefore\\dfrac{a}{b}<0$（异号两数相除得负）"] }],
   crux: 1, end: [2, "$\\therefore\\dfrac{a}{b}<0$"],
   options: [
     { key: "A", correct: false, reason: "异号两数相加，取绝对值较大的 $b$ 的符号，$b$ 是正数，应是 $a+b>0$。" },
-    { key: "B", correct: true, reason: "$a$ 负 $b$ 正，商是负数。" },
+    { key: "B", correct: true, reason: "$a$ 是负数，$b$ 是正数，异号两数相除得负。" },
     { key: "C", correct: false, reason: "异号两数相乘得负，应是 $ab<0$。" },
     { key: "D", correct: false, reason: "$a$ 在 $b$ 的左边，$a<b$，较小的数减较大的数得负数，应是 $a-b<0$。" }],
   pitfalls: ["看 $a+b$ 时只看到有负数就写 $a+b<0$。异号相加要先比较绝对值的大小。"],
@@ -126,7 +126,7 @@
 
 "8": { answer: "D",
   keys: [
-    { q: "允许偏差 ±20 mm", m: "实际高度可以比设计高度高或低，但最多相差 $20$ mm。", at: [[2, "最多相差 $20$ mm"]] },
+    { q: "h > 90 cm：允许偏差 ±20 mm", m: "丁的设计高度大于 $90$ cm，要看这一条：实际高度可以比设计高度高或低，但最多相差 $20$ mm。", at: [[2, "大于 $90$ cm"], [2, "最多相差 $20$ mm"]] },
     { q: "丁：设计高度 95.0 cm，实际高度 97.1 cm", m: "两个高度相减得到偏差；高度的单位是 cm，允许偏差的单位是 mm，要换成同一个单位。", at: [[1, "$97.1-95.0=2.1$"]] },
     { goal: true, q: "不符合精度要求的模型", m: "找偏差超过允许范围的那一个。" }],
   knowledge: [{ name: "用正负数表示允许偏差", content: "“$\\pm20$ mm”表示实际尺寸最多比标准大 $20$ mm，最多比标准小 $20$ mm。实际值与标准值之差的绝对值不超过 $20$ mm 就合格。" }],
@@ -136,9 +136,9 @@
     { title: "和允许偏差比较", work: ["丁的设计高度 $95.0$ cm 大于 $90$ cm，最多相差 $20$ mm", "$\\because21>20$", "$\\therefore$ 丁不符合精度要求"] }],
   crux: 1, end: [2, "丁不符合精度要求"],
   options: [
-    { key: "A", correct: true, reason: "$30.0$ cm 属于第一档（不超过 $30$ cm），允许相差 $5$ mm；实际相差 $30.0-29.6=0.4$（cm），是 $4$ mm，符合要求。" },
+    { key: "A", correct: true, reason: "设计高度 $30.0$ cm 不超过 $30$ cm，看第一条要求，允许相差 $5$ mm；实际相差 $30.0-29.6=0.4$（cm），是 $4$ mm，符合要求。" },
     { key: "B", correct: true, reason: "实际高度和设计高度都是 $32.0$ cm，相差 $0$ mm，符合要求。" },
-    { key: "C", correct: true, reason: "$74.0$ cm 在 $60$ cm 和 $90$ cm 之间，允许相差 $15$ mm；实际相差 $74.0-72.8=1.2$（cm），是 $12$ mm，符合要求。" },
+    { key: "C", correct: true, reason: "设计高度 $74.0$ cm 在 $60$ cm 和 $90$ cm 之间，允许相差 $15$ mm；实际相差 $74.0-72.8=1.2$（cm），是 $12$ mm，符合要求。" },
     { key: "D", correct: false, reason: "实际比设计高 $21$ mm，比允许的最大偏差多了 $1$ mm。" }],
   pitfalls: ["没有换单位，直接拿 $2.1$ 和 $20$ 比较，会误以为丁也符合要求。"],
   summary: "偏差问题：先算差，再统一单位，最后和允许偏差比较。" },
@@ -153,7 +153,7 @@
   steps: [
     { title: "表示 M", work: ["$M=10(a+1)+a$", "$M=10a+10+a$", "$M=11a+10$"], why: "题目只给了两个数位上的数字，要先把两位数写成式子才能相加。" },
     { title: "表示 N", work: ["$N=10a+(a+1)$", "$N=11a+1$"] },
-    { title: "求和，写成某个数的倍数", work: ["$M+N=(11a+10)+(11a+1)$", "$M+N=22a+11$", "$M+N=11(2a+1)$", "$\\because a$ 是整数，$\\therefore 2a+1$ 也是整数", "$\\therefore M+N$ 总能被 $11$ 整除"], why: "判断能不能整除，就看能不能写成“这个数 × 整数”的样子。" }],
+    { title: "求和，写成某个数的倍数", work: ["$M+N=(11a+10)+(11a+1)$", "$M+N=22a+11$", "$M+N=11(2a+1)$（$22a=11\\times2a$，$11=11\\times1$，逆用乘法分配律提出 $11$）", "$\\because a$ 是整数，$\\therefore 2a+1$ 也是整数", "$\\therefore M+N$ 总能被 $11$ 整除"], why: "判断能不能整除，就看能不能写成“这个数 × 整数”的样子。" }],
   crux: 1, end: [3, "$\\therefore M+N$ 总能被 $11$ 整除"],
   options: [
     { key: "A", correct: false, reason: "取 $a=2$，$M=32$，$N=23$，$M+N=55$，$55$ 不能被 $3$ 整除。" },
@@ -165,7 +165,7 @@
 
 "10": { answer: "C",
   keys: [
-    { q: "aₙ = |aₙ₋₁ - n|", m: "后一个数等于前一个数减去它自己的序号，再取绝对值，照这个规定接着往下算。", at: [[1, "$a_4=|a_3-4|=|2-4|=2$"]] },
+    { q: "aₙ = |aₙ₋₁ - n|", m: "求第 $n$ 个数 $a_n$，用前一个数减去序号 $n$，再取绝对值。例如求 $a_4$，就用 $a_3$ 减 $4$。", at: [[1, "$a_4=|a_3-4|=|2-4|=2$"]] },
     { q: "a₃ = |a₂ - 3| = |1 - 3| = 2", m: "从 $a_3=2$ 开始往后算几个，规律就出来了。", at: [[1, "$a_4=|a_3-4|=|2-4|=2$"]] },
     { goal: true, q: "a₂₀₂₅ 的值", m: "$2025$ 是奇数，要用序号是奇数时的规律。" }],
   knowledge: [{ name: "找数列的规律", content: "先按规定多算几个数，把序号和对应的数排在一起，再看数和序号有什么关系，最后代入要求的序号。" }],
@@ -177,10 +177,10 @@
   crux: 2, end: [3, "$a_{2025}=(2025+1)\\div2=1013$"],
   options: [
     { key: "A", correct: false, reason: "$1011$ 是 $a_{2021}$ 和 $a_{2022}$ 的值，序号对错了。" },
-    { key: "B", correct: false, reason: "用了 $(2025-1)\\div2=1012$，这其实是 $a_{2024}$ 的值。" },
+    { key: "B", correct: false, reason: "用了 $(2025-1)\\div2=1012$，这其实是 $a_{2023}$ 和 $a_{2024}$ 的值。" },
     { key: "C", correct: true, reason: "$2025$ 是奇数，用（序号 $+1$）$\\div2$ 计算，得 $1013$。" },
     { key: "D", correct: false, reason: "$1014$ 是 $a_{2027}$ 和 $a_{2028}$ 的值，多往后数了一组。" }],
-  check: "规律会一直保持下去：假设某个奇数序号的数是 $k$，它的序号是 $2k-1$，下一个数是 $|k-2k|=k$，再下一个数是 $|k-(2k+1)|=k+1$，正好是“每个数出现两次，然后增加 $1$”（$k$ 是正整数）。",
+  check: "说明规律会一直保持下去：设序号是 $2k-1$ 的数等于 $k$（$k$ 是正整数）。序号是 $2k$ 的数等于 $|k-2k|=k$，序号是 $2k+1$ 的数等于 $|k-(2k+1)|=k+1$。所以每个数都出现两次，然后增加 $1$。",
   pitfalls: ["把 $a_0=0$ 也当成第 $1$ 个数，序号会错开一位，算成 $1012$。"],
   summary: "规律题多算几个，把序号和数对应起来，再代入要求的序号。" },
 
@@ -215,7 +215,7 @@
   idea: "先把 $3x+3y$ 写成 $3(x+y)$，再把 $x+y$ 和 $xy^{2}$ 的值代进去。",
   steps: [
     { title: "变出 x + y", work: ["$3x+3y-4xy^{2}$", "$=3(x+y)-4xy^{2}$（逆用乘法分配律）"], why: "已知的是 $x+y$ 的值，所以要让 $x+y$ 整个出现。" },
-    { title: "代入数值计算", work: ["$=3\\times5-4\\times2$", "$=15-8$", "$=7$"] }],
+    { title: "代入数值计算", work: ["$=3\\times5-4\\times2$（用 $5$ 代替 $x+y$，用 $2$ 代替 $xy^{2}$）", "$=15-8$", "$=7$"] }],
   crux: 1, end: [2, "$=7$"],
   pitfalls: ["想先求出 $x$ 和 $y$ 各是多少。七年级还没有学过这样的方程，也不需要求。"],
   summary: "已知式子的值，就把要求的式子变成含有已知式子的样子，再整体代入。" },
@@ -227,11 +227,11 @@
     { goal: true, q: "最大距离", m: "各种位置都考虑到，再选距离最大的。" }],
   knowledge: [
     { name: "绝对值", content: "$|a|$ 表示数轴上表示 $a$ 的点到原点的距离。绝对值等于一个正数的数有两个，它们互为相反数。" },
-    { name: "数轴上两点间的距离", content: "数轴上表示 $m$ 和 $n$ 的两点间的距离是 $|m-n|$。" }],
+    { name: "数轴上两点间的距离", content: "两点在原点同一侧时，两点间的距离等于较远的点到原点的距离减去较近的点到原点的距离；两点在原点两侧（一左一右）时，两点间的距离等于两点到原点的距离相加。" }],
   idea: "先写出 $m$、$n$ 所有可能的值，再分两点在原点同侧和两侧两种情况求距离。",
   steps: [
     { title: "写出 m、n 可能的值", work: ["$\\because|m|=3$，$\\therefore m=3$ 或 $m=-3$", "$\\because|n|=4$，$\\therefore n=4$ 或 $n=-4$"] },
-    { title: "分两种情况求距离", work: ["点 $M$、$N$ 在原点同侧时（$m=3$，$n=4$ 或 $m=-3$，$n=-4$）：距离 $=4-3=1$（图中紫色线段）", "点 $M$、$N$ 在原点两侧时（$m=3$，$n=-4$ 或 $m=-3$，$n=4$）：距离 $=3+4=7$（图中红色线段）", "$\\because7>1$，$\\therefore$ 最大距离是 $7$"], why: "$m$ 和 $n$ 都有两个可能的值，两点可能在原点的同一侧，也可能在两侧，所以要分类。" }],
+    { title: "分两种情况求距离", work: ["点 $M$、$N$ 在原点同一侧时（$m=3$，$n=4$ 或 $m=-3$，$n=-4$）：点 $N$ 到原点的距离 $4$ 减去点 $M$ 到原点的距离 $3$，得 $4-3=1$（图中紫色线段）", "点 $M$、$N$ 在原点两侧时（$m=3$，$n=-4$ 或 $m=-3$，$n=4$）：两点到原点的距离 $3$ 和 $4$ 相加，得 $3+4=7$（图中红色线段）", "$\\because7>1$，$\\therefore$ 最大距离是 $7$"], why: "$m$ 和 $n$ 都有两个可能的值，两点可能在原点的同一侧，也可能在两侧，所以要分类。" }],
   crux: 2, end: [2, "最大距离是 $7$"],
   figures: [{ svg: "<svg viewBox=\"0 0 440 134\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"24\" y1=\"84\" x2=\"424\" y2=\"84\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polygon points=\"430,84 420,80 420,88\" fill=\"#1f2937\"/><line x1=\"40\" y1=\"84\" x2=\"40\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"40\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">−5</text><line x1=\"76\" y1=\"84\" x2=\"76\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"76\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">−4</text><line x1=\"112\" y1=\"84\" x2=\"112\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"112\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">−3</text><line x1=\"148\" y1=\"84\" x2=\"148\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"148\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">−2</text><line x1=\"184\" y1=\"84\" x2=\"184\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"184\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">−1</text><line x1=\"220\" y1=\"84\" x2=\"220\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"220\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">0</text><line x1=\"256\" y1=\"84\" x2=\"256\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"256\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">1</text><line x1=\"292\" y1=\"84\" x2=\"292\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"292\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">2</text><line x1=\"328\" y1=\"84\" x2=\"328\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"328\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">3</text><line x1=\"364\" y1=\"84\" x2=\"364\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"364\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">4</text><line x1=\"400\" y1=\"84\" x2=\"400\" y2=\"77\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"400\" y=\"104\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">5</text><line x1=\"76\" y1=\"32\" x2=\"328\" y2=\"32\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"76\" y1=\"27\" x2=\"76\" y2=\"37\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"328\" y1=\"27\" x2=\"328\" y2=\"37\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"202\" y=\"25\" font-family=\"Times New Roman, sans-serif\" font-size=\"15\" fill=\"#e11d48\" text-anchor=\"middle\">7</text><line x1=\"328\" y1=\"58\" x2=\"364\" y2=\"58\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><line x1=\"328\" y1=\"53\" x2=\"328\" y2=\"63\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><line x1=\"364\" y1=\"53\" x2=\"364\" y2=\"63\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"346\" y=\"51\" font-family=\"Times New Roman, sans-serif\" font-size=\"15\" fill=\"#7c3aed\" text-anchor=\"middle\">1</text><circle cx=\"112\" cy=\"84\" r=\"4\" fill=\"#2563eb\"/><text x=\"112\" y=\"124\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">M</text><circle cx=\"328\" cy=\"84\" r=\"4\" fill=\"#2563eb\"/><text x=\"328\" y=\"124\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" text-anchor=\"middle\">M</text><circle cx=\"76\" cy=\"84\" r=\"4\" fill=\"#16a34a\"/><text x=\"76\" y=\"124\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">N</text><circle cx=\"364\" cy=\"84\" r=\"4\" fill=\"#16a34a\"/><text x=\"364\" y=\"124\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#16a34a\" text-anchor=\"middle\">N</text></svg>", caption: "点 M 有两个可能的位置，点 N 也有两个可能的位置。两点分别在原点两侧时离得最远。", legend: [
     { color: "#2563eb", style: "mark", label: "点 M 可能的位置：3 或 −3" }, { color: "#16a34a", style: "mark", label: "点 N 可能的位置：4 或 −4" },
@@ -246,13 +246,13 @@
     { q: "按图 2 的方式放入另一个长方形 EFGH 中", m: "图形剪下来以后边长不变，图 1 里算出的边长在图 2 里照样能用。", at: [[3, "$EH=FG=(2x+y)+(x+y)=3x+2y$"]] },
     { goal: true, q: "阴影部分的周长", m: "阴影的边是横平竖直的折线，可以平移成一个长方形来算。" }],
   knowledge: [
-    { name: "平移线段求周长", content: "缺口都在四个角上的“折线形”图形，把横的边平移到最上、最下，竖的边平移到最左、最右，正好拼成一个长方形，周长不变。" },
+    { name: "平移线段求周长", content: "边都是横的或竖的、缺口都在角上的图形，把横的边平移到最上、最下，竖的边平移到最左、最右，正好拼成一个长方形，周长不变。" },
     { name: "整式的加减", content: "合并同类项时，把同类项的系数相加，字母和字母的指数不变。" }],
   idea: "设 $1$ 号、$2$ 号正方形的边长是 $x$、$y$，表示出其他边长。用周长 $32$ 求出 $x+y$，再把阴影部分的周长也写成含有 $x+y$ 的式子。",
   steps: [
-    { title: "看图 1，用 x、y 表示各条边", work: ["设 $1$ 号正方形的边长是 $x$，$2$ 号正方形的边长是 $y$", "$3$ 号的下边正好等于 $2$ 号的上边加 $1$ 号的上边，所以 $3$ 号的边长 $=x+y$", "$4$ 号的左边正好等于 $3$ 号的右边加 $1$ 号的右边，所以 $4$ 号的边长 $=(x+y)+x=2x+y$", "$5$ 号的宽等于 $2$ 号的边长减去 $1$ 号的边长，所以 $5$ 号的宽 $=y-x$"], why: "$1$ 号和 $2$ 号最小，其他图形的边都能由它们加减得到，所以设这两个。" },
-    { title: "由周长 32 求出 x + y", work: ["$AD=(x+y)+(2x+y)=3x+2y$（$3$ 号的边长加 $4$ 号的边长）", "$AB=(x+y)+y=x+2y$（$3$ 号的边长加 $2$ 号的边长）", "$2(3x+2y+x+2y)=32$（长方形的周长 $=2\\times$（长 $+$ 宽））", "$8x+8y=32$", "$x+y=4$（两边都除以 $8$）"] },
-    { title: "看图 2，把阴影的边平移成一个长方形", work: ["把阴影部分的边向外平移，得到图中的红色虚线长方形，它的周长等于阴影部分的周长", "$EH=FG=(2x+y)+(x+y)=3x+2y$（$4$ 号的边长加 $3$ 号的边长）", "红色长方形的长 $=EH-2$ 号的边长，即 $3x+2y-y=3x+y$", "$EF=(y-x)+y+(2x+y)=x+3y$（$5$ 号的宽加 $2$ 号、$4$ 号的边长）", "红色长方形的宽 $=HG-3$ 号的边长，$HG=EF$，即 $x+3y-(x+y)=2y$"], why: "阴影的边很多，一条一条求很麻烦。它的缺口都在角上，平移后就是一个长方形。" },
+    { title: "看图 1，用 x、y 表示各条边", work: ["设 $1$ 号正方形的边长是 $x$，$2$ 号正方形的边长是 $y$", "$3$ 号的下边正好等于 $2$ 号的上边加 $1$ 号的上边，所以 $3$ 号的边长 $=x+y$", "$4$ 号的左边正好等于 $3$ 号的右边加 $1$ 号的右边，所以 $4$ 号的边长 $=(x+y)+x=2x+y$", "$2$ 号的右边分成两段，上面一段是 $1$ 号的左边，下面一段是 $5$ 号的左边，所以 $5$ 号的宽 $=y-x$"], why: "$1$ 号和 $2$ 号最小，其他图形的边都能由它们加减得到，所以设这两个。" },
+    { title: "由周长 32 求出 x + y", work: ["$AD=(x+y)+(2x+y)=3x+2y$（$3$ 号的边长加 $4$ 号的边长）", "$AB=(x+y)+y=x+2y$（$3$ 号的边长加 $2$ 号的边长）", "$2(3x+2y+x+2y)=32$（长方形的周长 $=2\\times$（长 $+$ 宽））", "$2(4x+4y)=32$（合并同类项）", "$8x+8y=32$（去括号）", "$x+y=4$（两边都除以 $8$）"] },
+    { title: "看图 2，把阴影的边平移成一个长方形", work: ["把阴影部分的边向外平移，得到图中的红色虚线长方形。平移不改变边的长短，所以红色长方形的周长等于阴影部分的周长", "$EH=FG=(2x+y)+(x+y)=3x+2y$（$4$ 号的边长加 $3$ 号的边长）", "红色长方形的长等于 $EH$ 减去 $2$ 号正方形的边长：$3x+2y-y=3x+y$", "$EF=(y-x)+y+(2x+y)=x+3y$（$5$ 号的宽加 $2$ 号、$4$ 号的边长）", "$HG=EF=x+3y$（长方形的对边相等）", "红色长方形的宽等于 $HG$ 减去 $3$ 号正方形的边长：$x+3y-(x+y)=2y$"], why: "阴影的边很多，一条一条求很麻烦。阴影部分的缺口都在角上，把边平移后就是一个长方形。" },
     { title: "求阴影部分的周长", work: ["阴影部分的周长 $=2[(3x+y)+2y]$", "$=2(3x+3y)$", "$=6(x+y)$", "$=6\\times4$（第 2 步已求出 $x+y=4$）", "$=24$"] }],
   crux: 3, end: [4, "$=24$"],
   figures: [{ svg: "<svg viewBox=\"0 0 460 271\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"20,34 101.9,34 101.9,115.9 20,115.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"24\" y=\"45\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">3</text><text x=\"61\" y=\"80\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">x+y</text><polygon points=\"101.9,34 211.1,34 211.1,143.2 101.9,143.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"105.9\" y=\"45\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">4</text><text x=\"156.5\" y=\"93.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">2x+y</text><polygon points=\"20,115.9 74.6,115.9 74.6,170.5 20,170.5\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"24\" y=\"126.9\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">2</text><text x=\"47.3\" y=\"148.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">y</text><polygon points=\"74.6,115.9 101.9,115.9 101.9,143.2 74.6,143.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"78.6\" y=\"126.9\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">1</text><text x=\"91.2\" y=\"137.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">x</text><polygon points=\"74.6,143.2 211.1,143.2 211.1,170.5 74.6,170.5\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"78.6\" y=\"154.2\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">5</text><text x=\"14\" y=\"28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">A</text><text x=\"217.1\" y=\"28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">D</text><text x=\"14\" y=\"188.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">B</text><text x=\"217.1\" y=\"188.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">C</text><text x=\"115.6\" y=\"212.5\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">图 1</text><polygon points=\"385.6,34 440.2,34 440.2,115.9 412.9,115.9 412.9,143.2 358.3,143.2 358.3,115.9 303.7,115.9 303.7,61.3 385.6,61.3\" fill=\"#6b7280\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\"/><polygon points=\"249.1,34 385.6,34 385.6,61.3 249.1,61.3\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"253.1\" y=\"45\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">5</text><polygon points=\"249.1,61.3 303.7,61.3 303.7,115.9 249.1,115.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"253.1\" y=\"72.3\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">2</text><text x=\"276.4\" y=\"93.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">y</text><polygon points=\"249.1,115.9 358.3,115.9 358.3,225.1 249.1,225.1\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"253.1\" y=\"126.9\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">4</text><text x=\"303.7\" y=\"175.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">2x+y</text><polygon points=\"358.3,143.2 440.2,143.2 440.2,225.1 358.3,225.1\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"362.3\" y=\"154.2\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">3</text><text x=\"399.3\" y=\"189.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">x+y</text><polygon points=\"412.9,115.9 440.2,115.9 440.2,143.2 412.9,143.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"416.9\" y=\"126.9\" font-family=\"Times New Roman, sans-serif\" font-size=\"11\" fill=\"#6b7280\" text-anchor=\"start\">1</text><text x=\"429.6\" y=\"137.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#2563eb\" text-anchor=\"middle\">x</text><polygon points=\"249.1,34 440.2,34 440.2,225.1 249.1,225.1\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polygon points=\"303.7,34 440.2,34 440.2,143.2 303.7,143.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#e11d48\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"243.1\" y=\"28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">E</text><text x=\"446.2\" y=\"28\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">H</text><text x=\"243.1\" y=\"241.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">F</text><text x=\"446.2\" y=\"241.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\">G</text><text x=\"344.7\" y=\"259.1\" font-family=\"Times New Roman, sans-serif\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">图 2</text></svg>", caption: "左边是图 1，右边是图 2。每个图形左上角的小数字是原题的编号，正方形中间写的是边长。阴影部分三个角上的缺口平移后，正好补成红色虚线长方形。", legend: [
@@ -293,7 +293,7 @@
   knowledge: [
     { name: "有理数除法法则", content: "除以一个不等于 $0$ 的数，等于乘这个数的倒数。" },
     { name: "乘法分配律", content: "$a(b+c)=ab+ac$。括号里的每一项都要乘括号外的数，各项前面的符号也要带上。" }],
-  idea: "先把除法变成乘法，再用乘法分配律，最后把分母相同的数先相加。",
+  idea: "先把除法变成乘法，再用乘法分配律，计算时先加分母相同的两个数。",
   steps: [
     { title: "把除法变成乘法", work: ["原式 $=\\left(\\dfrac{1}{3}-\\dfrac{3}{4}-\\dfrac{5}{6}\\right)\\times\\left(-\\dfrac{24}{5}\\right)$（$-\\dfrac{5}{24}$ 的倒数是 $-\\dfrac{24}{5}$）"], why: "乘法才有分配律，所以先变成乘法。" },
     { title: "用乘法分配律", work: ["$=\\dfrac{1}{3}\\times\\left(-\\dfrac{24}{5}\\right)-\\dfrac{3}{4}\\times\\left(-\\dfrac{24}{5}\\right)-\\dfrac{5}{6}\\times\\left(-\\dfrac{24}{5}\\right)$", "$=-\\dfrac{8}{5}+\\dfrac{18}{5}+4$（后两项都是减去一个负数，变成加上正数）"] },
@@ -342,7 +342,7 @@
   knowledge: [{ name: "分层数小立方块", content: "数搭成几何体的小立方块时，从下往上一层一层数，每一层再按前、中、后排数，最后相加，被挡住的也要数。" }],
   idea: "先数下面一层，再数上面一层，最后相加。",
   steps: [
-    { title: "数下面一层", work: ["前排 $1$ 个", "中排 $3$ 个", "后排 $1$ 个（在上面那个小立方块的正下方，图中只露出右侧面的一小块）", "$1+3+1=5$"], why: "分成前、中、后三排数，就不会漏掉被挡住的那个。" },
+    { title: "数下面一层", work: ["前排（离我们最近的一排）$1$ 个", "中排 $3$ 个", "后排 $1$ 个（在上面那个小立方块的正下方，图中只露出右侧面的一小块）", "$1+3+1=5$"], why: "分成前、中、后三排数，就不会漏掉被挡住的那个。" },
     { title: "数上面一层，再相加", work: ["上面一层有 $1$ 个", "$5+1=6$，所以一共有 $6$ 个小立方块"] }],
   crux: 1, end: [2, "$6$ 个小立方块"],
   pitfalls: ["只数看得清楚的，漏掉上面那个小立方块下面被挡住的 $1$ 个，错写成 $5$。"],
@@ -371,10 +371,10 @@
   knowledge: [{ name: "用标准数求总数", content: "总数 $=$ 标准数 $\\times$ 份数 $+$ 各份与标准的差的和。差有正有负，相加时要带着符号。" }],
   idea: "先把五个超过或低于限额的数相加，再加上 $5$ 份 $20$ kg。",
   steps: [
-    { title: "求与限额的差的总和", work: ["$(+1.5)+(-2.6)+(+3)+(-4.5)+(+1)$", "$=(1.5+3+1)+(-2.6-4.5)$", "$=5.5-7.1$", "$=-1.6$（kg），总共比限额低 $1.6$ kg"], why: "把正数放在一起、负数放在一起，计算不容易出错。" },
-    { title: "求总质量", work: ["$5\\times20=100$（kg）", "$100+(-1.6)=98.4$（kg）", "答：王阿姨一家托运的行李总质量是 $98.4$ kg。"] }],
+    { title: "求与限额的差的总和", work: ["$(+1.5)+(-2.6)+(+3)+(-4.5)+(+1)$", "$=(1.5+3+1)+(-2.6-4.5)$（加法的交换律和结合律）", "$=5.5-7.1$", "$=-1.6$（kg），总共比限额低 $1.6$ kg"], why: "把正数放在一起、负数放在一起，计算不容易出错。" },
+    { title: "求总质量", work: ["$5$ 个人的限额之和：$5\\times20=100$（kg）", "$100+(-1.6)=98.4$（kg）", "答：王阿姨一家托运的行李总质量是 $98.4$ kg。"] }],
   crux: 1, end: [2, "$98.4$ kg"],
-  check: "也可以先求每件行李的质量再相加：$21.5+17.4+23+15.5+21=98.4$（kg），结果相同。",
+  check: "也可以用 $20$ kg 分别加上五个正负数，得到每个人的行李质量是 $21.5$，$17.4$，$23$，$15.5$，$21$（单位 kg）。再相加：$21.5+17.4+23+15.5+21=98.4$（kg），结果相同。",
   pitfalls: ["只算出 $-1.6$ 就当成总质量。$-1.6$ 只是和限额的差，还要加上 $100$ kg。"],
   summary: "先加差，再加标准数的总和。" },
 
@@ -463,7 +463,7 @@
   idea: "小明家是点 $A$，小刚家是点 $C$，用右边的数减去左边的数。",
   steps: [{ title: "求点 A 和点 C 的距离", work: ["$4-(-4)=8$（km）", "答：小明家与小刚家相距 $8$ km。"] }],
   end: [1, "$8$ km"],
-  check: "从小明家到小红家向东走 $2.5$ km，再向西走 $10.5$ km 到小刚家，两家相距 $10.5-2.5=8$（km），结果相同。",
+  check: "从小明家到小红家向东走 $2.5$ km，再向西走 $10.5$ km 到小刚家，所以小明家与小刚家相距 $10.5-2.5=8$（km），结果相同。",
   pitfalls: ["写成 $4-4=0$，漏掉 $-4$ 的负号。"],
   summary: "求数轴上两点的距离，用大数减小数。" },
 
@@ -476,7 +476,7 @@
   idea: "先求返回超市的路程，再求总路程，最后乘每千米的耗油量。",
   steps: [
     { title: "求返回超市的路程", work: ["小刚家在 $-4$ 处，超市在 $0$ 处，返回超市的路程：$|-4|=4$（km）"] },
-    { title: "求总路程", work: ["$4+2.5+10.5+4=21$（km）"], why: "耗油多少只和走了多远有关，和方向无关，所以四段路程都相加。" },
+    { title: "求总路程", work: ["四段路程依次是：超市到小明家 $4$ km，小明家到小红家 $2.5$ km，小红家到小刚家 $10.5$ km，小刚家到超市 $4$ km", "$4+2.5+10.5+4=21$（km）"], why: "耗油多少只和走了多远有关，和方向无关，所以四段路程都相加。" },
     { title: "求耗油量", work: ["$21\\times0.5=10.5$（L）", "答：这辆货车此次送货共耗油 $10.5$ L。"] }],
   crux: 2, end: [3, "$10.5$ L"],
   pitfalls: ["漏掉返回超市的 $4$ km，用 $17\\times0.5$ 算成 $8.5$ L。"],
@@ -505,7 +505,7 @@
   idea: "展开前后体积不变，用体积除以纸宽和厚度的积，得到长度。",
   steps: [
     { title: "用体积不变列出等式", work: ["$lab=V$（$l$ 表示展开后的总长度，$a$ 表示纸宽，$b$ 表示一层纸的厚度）", "$l\\times14\\times0.014=882$"], why: "长度不能直接量，但体积已经求出来了，所以借助体积求长度。" },
-    { title: "求出长度", work: ["$14\\times0.014=0.196$", "$l=882\\div0.196=4500$（厘米）", "答：展开后总长度是 $4500$ 厘米。"] }],
+    { title: "求出长度", work: ["$14\\times0.014=0.196$", "$l\\times0.196=882$", "$l=882\\div0.196=4500$（厘米）（一个因数等于积除以另一个因数）", "答：展开后总长度是 $4500$ 厘米。"] }],
   crux: 1, end: [2, "$l=882\\div0.196=4500$"],
   check: "把长度代回去算体积：$4500\\times14\\times0.014=882$（立方厘米），与第 (1) 问的体积相同。",
   pitfalls: ["除以小数时小数点移错。$882\\div0.196$ 要把两个数都乘 $1000$，变成 $882000\\div196$。"],
@@ -542,15 +542,15 @@
 
 "24②": { answer: "① $3$；② $-1$；综上所述，值为 $3$ 或 $-1$",
   keys: [
-    { q: "正数对应的值是 $1$，负数对应的值是 $-1$", src: "第 (1) 问的结论", m: "只要知道每个字母的正负，就能写出它对应的那一项。", at: [[1, "$=1+1+1$"], [2, "$=1+(-1)+(-1)$"]] },
+    { q: "正数的绝对值除以这个正数得 $1$，负数的绝对值除以这个负数得 $-1$", src: "第 (1) 问的结论", m: "只要知道每个字母的正负，就能写出它对应的那一项。", at: [[1, "$=1+1+1$"], [2, "$=1+(-1)+(-1)$"]] },
     { q: "a > 0，b > 0，c > 0", m: "三个都是正数，三项都是 $1$。", at: [[1, "$=1+1+1$"]] },
     { q: "a > 0，b < 0，c < 0", m: "一个正数、两个负数，一项是 $1$，两项是 $-1$。", at: [[2, "$=1+(-1)+(-1)$"]] },
     { goal: true, q: "综上所述", m: "两种情况都可能出现，两个结果都要写。" }],
   knowledge: [{ name: "几个数相乘的符号", content: "几个不是 $0$ 的数相乘，负因数有偶数个时积为正，负因数有奇数个时积为负。" }],
   idea: "按题目分好的两种情况，用第 (1) 问的结论写出每一项的值，再相加。",
   steps: [
-    { title: "情况一：三个都是正数", work: ["$\\because a>0$，$b>0$，$c>0$", "$\\therefore\\dfrac{|a|}{a}+\\dfrac{|b|}{b}+\\dfrac{|c|}{c}$", "$=1+1+1$（正数对应的每一项都是 $1$）", "$=3$"] },
-    { title: "情况二：一个正数，两个负数", work: ["$\\because a>0$，$b<0$，$c<0$", "$\\therefore\\dfrac{|a|}{a}+\\dfrac{|b|}{b}+\\dfrac{|c|}{c}$", "$=1+(-1)+(-1)$（负数对应的每一项都是 $-1$）", "$=-1$"], why: "换成另外两个字母是负数，也是一个 $1$ 加两个 $-1$，结果一样，所以只算一种就可以。" },
+    { title: "情况一：三个都是正数", work: ["$\\because a>0$，$b>0$，$c>0$", "$\\therefore\\dfrac{|a|}{a}+\\dfrac{|b|}{b}+\\dfrac{|c|}{c}$", "$=1+1+1$（分母是正数的每一项都是 $1$）", "$=3$"] },
+    { title: "情况二：一个正数，两个负数", work: ["$\\because a>0$，$b<0$，$c<0$", "$\\therefore\\dfrac{|a|}{a}+\\dfrac{|b|}{b}+\\dfrac{|c|}{c}$", "$=1+(-1)+(-1)$（分母是正数的一项是 $1$，分母是负数的两项都是 $-1$）", "$=-1$"], why: "换成另外两个字母是负数，也是一个 $1$ 加两个 $-1$，结果一样，所以只算一种就可以。" },
     { title: "合并两种情况", work: ["综上所述，$\\dfrac{|a|}{a}+\\dfrac{|b|}{b}+\\dfrac{|c|}{c}$ 的值为 $3$ 或 $-1$"] }],
   crux: 2, end: [3, "$3$ 或 $-1$"],
   pitfalls: ["最后只写一个结果。分类讨论的题，最后要把每种情况的结果都写上。"],
@@ -559,14 +559,14 @@
 "24③": { answer: "$2026$",
   keys: [
     { q: "x₁x₂…x₂₀₂₅ < 0", m: "乘积是负数，说明没有 $0$，而且负数有奇数个。", at: [[1, "$\\because x_1x_2\\cdots x_{2025}<0$"], [2, "负数的个数是奇数"]] },
-    { q: "正数对应的值是 $1$，负数对应的值是 $-1$", src: "第 (1) 问的结论", m: "$y$ 就是若干个 $1$ 与若干个 $-1$ 的和，只和负数的个数有关。", at: [[1, "正数对应的一项是 $1$，负数对应的一项是 $-1$"], [3, "$y=(2025-k)\\times1+k\\times(-1)$"]] },
+    { q: "正数的绝对值除以这个正数得 $1$，负数的绝对值除以这个负数得 $-1$", src: "第 (1) 问的结论", m: "$y$ 就是若干个 $1$ 与若干个 $-1$ 的和，只和负数的个数有关。", at: [[1, "分母是正数的每一项都是 $1$，分母是负数的每一项都是 $-1$"], [3, "$y=(2025-k)\\times1+k\\times(-1)$"]] },
     { goal: true, q: "求 |y - 1| 的最大值", m: "$y$ 最大时和最小时都要算，再比较哪一个离 $1$ 更远。" }],
   knowledge: [
     { name: "几个数相乘的符号", content: "几个不是 $0$ 的数相乘，负因数有奇数个时积为负；有偶数个时积为正。只要有一个因数是 $0$，积就是 $0$。" },
     { name: "|y − 1| 的意义", content: "$|y-1|$ 表示数轴上表示 $y$ 的点与表示 $1$ 的点之间的距离。" }],
   idea: "先由乘积小于 $0$ 判断负数的个数是奇数，用负数的个数表示 $y$；再求出 $y$ 的最大值和最小值，比较哪个离 $1$ 更远。",
   steps: [
-    { title: "弄清每一项的值", work: ["$\\because x_1x_2\\cdots x_{2025}<0$", "$\\therefore$ 这 $2025$ 个数都不是 $0$（有一个是 $0$，乘积就是 $0$）", "$\\therefore$ 在 $y$ 的式子里，正数对应的一项是 $1$，负数对应的一项是 $-1$（第 (1) 问的结论）"] },
+    { title: "弄清每一项的值", work: ["$\\because x_1x_2\\cdots x_{2025}<0$", "$\\therefore$ 这 $2025$ 个数都不是 $0$（有一个是 $0$，乘积就是 $0$）", "$\\therefore$ 在 $y$ 的式子里，分母是正数的每一项都是 $1$，分母是负数的每一项都是 $-1$（第 (1) 问的结论）"] },
     { title: "判断负数的个数", work: ["$\\because$ 乘积是负数", "$\\therefore$ 负数的个数是奇数（负因数有奇数个时，积为负）", "设负数有 $k$ 个，$k$ 可以是 $1$，$3$，$5$，……，$2025$，正数有 $(2025-k)$ 个"], why: "$y$ 的大小由 $1$ 有几个、$-1$ 有几个决定，所以先找负数的个数。" },
     { title: "用 k 表示 y", work: ["$y=(2025-k)\\times1+k\\times(-1)$", "$y=2025-k-k$", "$y=2025-2k$"] },
     { title: "求 y 的最大值和最小值", work: ["负数最少时 $k=1$，$y=2025-2\\times1=2023$，这是 $y$ 的最大值", "负数最多时 $k=2025$，$y=2025-2\\times2025=-2025$，这是 $y$ 的最小值"], why: "负数越多，$-1$ 就越多，$y$ 就越小。" },

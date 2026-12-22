@@ -21,7 +21,7 @@
   keys: [
     { q: "由如图旋转一周得到", m: "图形绕虚线转一周。离虚线远的地方转出来粗，离虚线近的地方转出来细。", at: [[1, "弧线中间的点离虚线最近，转出来的圆最小。"]] }],
   knowledge: [{ name: "面动成体", content: "一个平面图形绕一条直线旋转一周，会形成一个立体图形。边上每一点都转成一个圆，这一点到直线的距离就是圆的半径。" }],
-  idea: "看右边的弧线离虚线有多远，判断转出来的立体图形哪里粗、哪里细。",
+  idea: "题图里的虚线是旋转时绕的直线，图形右边有一条弧线。看弧线上各处离虚线有多远，判断转出来的立体图形哪里粗、哪里细。",
   steps: [
     { title: "看弧线到虚线的距离", work: ["弧线最上端和最下端的点离虚线最远，转出来的圆最大。", "弧线中间的点离虚线最近，转出来的圆最小。", "所以转出来的立体图形上下粗、中间细。"], why: "旋转时，每一点转出的圆的半径就是这一点到虚线的距离，所以比较距离就能知道粗细。" }],
   end: [1, "上下粗、中间细"],
@@ -89,7 +89,7 @@
 "6": { answer: "C",
   keys: [
     { q: "a² + a²", src: "选项 A", m: "中间是加号，这是合并同类项，指数不变。", at: [["A", "$a^2+a^2=2a^2$"]] },
-    { q: "(-a²)⁵", src: "选项 B", m: "括号里有负号，5 个负数相乘，结果是负数。", at: [["B", "$(-a^2)^5=-a^{10}$"]] },
+    { q: "(-a²)⁵", src: "选项 B", m: "5 个 $-a^2$ 相乘，一共有 5 个负号，所以结果前面要带负号。", at: [["B", "$(-a^2)^5=-a^{10}$"]] },
     { q: "a³b³ = (ab)³", src: "选项 C", m: "$a$ 和 $b$ 的指数都是 3，可以把积的乘方倒过来用。", at: [[1, "$(ab)^3=a^3b^3$"]] },
     { q: "a³·a²", src: "选项 D", m: "中间是乘号，底数都是 $a$，指数要相加。", at: [["D", "$a^3\\cdot a^2=a^{3+2}=a^5$"]] }],
   knowledge: [
@@ -102,7 +102,7 @@
   end: [1, "$a^3b^3=(ab)^3$"],
   options: [
     { key: "A", correct: false, reason: "这是同类项相加，$a^2+a^2=2a^2$。写成 $a^4$，是把指数也加了起来。" },
-    { key: "B", correct: false, reason: "5 个负数相乘得负数，$(-a^2)^5=-a^{10}$。右边漏了负号。" },
+    { key: "B", correct: false, reason: "5 个负号相乘，结果带负号，$(-a^2)^5=-a^{10}$。右边漏了负号。" },
     { key: "C", correct: true, reason: "左右两边都表示 3 个 $a$ 和 3 个 $b$ 相乘。" },
     { key: "D", correct: false, reason: "同底数幂相乘，指数相加，$a^3\\cdot a^2=a^{3+2}=a^5$。写成 $a^6$，是把指数相乘了。" }],
   pitfalls: ["把 $a^2+a^2$ 当成 $a^2\\cdot a^2$，算成 $a^4$。加法是合并同类项，乘法才把指数相加。"],
@@ -119,7 +119,7 @@
   idea: "先求出两个多项式的差并合并同类项，再让含 $x$ 的项系数都等于 0，求出 $a$ 和 $b$。",
   steps: [
     { title: "列式，去括号", work: ["$(ax^2+2x-y^2-7)-(x^2-bx-3y^2+1)$", "$=ax^2+2x-y^2-7-x^2+bx+3y^2-1$（括号前是“$-$”号，括号里每一项都变号）"], why: "要看差里还有没有 $x$，得先把差算出来。" },
-    { title: "合并同类项", work: ["$=(a-1)x^2+(2+b)x+2y^2-8$（$ax^2-x^2=(a-1)x^2$，$2x+bx=(2+b)x$）"], why: "把含 $x^2$ 的项合在一起，含 $x$ 的项合在一起，才能看清它们的系数。" },
+    { title: "合并同类项", work: ["$=(a-1)x^2+(2+b)x+2y^2-8$（$ax^2-x^2=(a-1)x^2$，$2x+bx=(2+b)x$，$-y^2+3y^2=2y^2$，$-7-1=-8$）"], why: "把含 $x^2$ 的项合在一起，含 $x$ 的项合在一起，才能看清它们的系数。" },
     { title: "让含 $x$ 的项系数为 0", work: ["$\\because$ 差与 $x$ 的取值无关（已知）", "$\\therefore a-1=0$，$2+b=0$（含 $x^2$ 的项和含 $x$ 的项系数都为 0）", "解得 $a=1$，$b=-2$", "$\\therefore a-b=1-(-2)=1+2=3$"], why: "系数是 0，这一项就等于 0，$x$ 取什么数都不影响结果。" }],
   crux: 3, end: [3, "$\\therefore a-b=1-(-2)=1+2=3$"],
   check: "把 $a=1$、$b=-2$ 代入题目：第一个多项式是 $x^2+2x-y^2-7$，第二个多项式是 $x^2+2x-3y^2+1$。两个多项式里含 $x$ 的项完全相同，相减后都消掉了。",
@@ -134,17 +134,17 @@
 "8": { answer: "D",
   keys: [
     { q: "国内生产总值及其增长速度", m: "图里有两样东西：长方形上的数是总值，折线上的数是比上一年增长的百分数，不能混着看。", at: [[1, "比较总值的多少，看长方形上的数。"], [1, "比较增长的快慢，看折线上的数。"]] },
-    { q: "不正确", m: "要找的是说错的那一项。", at: [["D", "“总值变低”是错的。"]] }],
+    { q: "不正确", m: "要找的是说错的那一项。", at: [["D", "“2024 年国内生产总值低于 2023 年”是错的。"]] }],
   knowledge: [{ name: "条形统计图和折线统计图", content: "条形统计图能看出每一年的数量是多少，折线统计图能看出数量怎样变化。同一张图里有两种图形时，先弄清每一种表示什么。" }],
   idea: "先分清长方形和折线各表示什么，再把每一项和图里的数对照。",
   steps: [
-    { title: "分清总值和增长速度", work: ["比较总值的多少，看长方形上的数。", "比较增长的快慢，看折线上的数。", "增长速度只要大于 0，这一年的总值就比上一年多。"], why: "D 项把“增长速度下降”和“总值下降”放在一起说，所以要先弄清这两个量的区别。" }],
-  end: [1, "增长速度只要大于 0，这一年的总值就比上一年多。"],
+    { title: "分清总值和增长速度", work: ["比较总值的多少，看长方形上的数。", "比较增长的快慢，看折线上的数。", "增长速度变小，只说明增长变慢，不能说明总值变少。"], why: "D 项把“增长速度下降”和“总值下降”放在一起说，所以要先弄清这两个量的区别。" }],
+  end: [1, "增长速度变小，只说明增长变慢，不能说明总值变少。"],
   options: [
     { key: "A", correct: true, reason: "2024 年的长方形上写着 1349084，单位是亿元。1 万亿等于 10000 亿，$1349084\\div10000=134.9084$，也就是 134.9084 万亿元，比 130 万亿元多。" },
     { key: "B", correct: true, reason: "从 2020 年到 2024 年，长方形上的数依次是 1034688、1178323、1234029、1294272、1349084，一年比一年大。" },
     { key: "C", correct: true, reason: "折线上的数依次是 2.3、8.6、3.1、5.4、5，最大的 8.6 对应 2021 年。" },
-    { key: "D", correct: false, reason: "增长速度从 5.4% 降到 5%，只说明增长得慢了一些，总值还在增加：2024 年是 1349084 亿元，2023 年是 1294272 亿元。“总值变低”是错的。" }],
+    { key: "D", correct: false, reason: "增长速度确实从 5.4% 降到了 5%。但比较总值要看长方形：2024 年是 1349084 亿元，2023 年是 1294272 亿元，2024 年更高。“2024 年国内生产总值低于 2023 年”是错的。" }],
   pitfalls: ["看到折线从 5.4 降到 5，就以为总值也降了。折线下降只表示增长变慢，要比较总值必须看长方形。"],
   summary: "看有两种图形的统计图，先弄清每种图形表示哪个量；增长速度下降不等于总量下降。",
   stemIssue: "题图没有标出单位。长方形上的数单位是亿元，折线上的数单位是 %。" },
@@ -163,12 +163,12 @@
     { title: "写出甲户的费用", work: ["甲户 3 人，分界是表格里的 $400\\ \\text{m}^3$ 和 $800\\ \\text{m}^3$", "假如甲户用了 $800\\ \\text{m}^3$，费用是 $1.5\\times400+3\\times(800-400)=1800$（元）", "这时甲户一家就要交 1800 元，再加上乙户的费用，两户合计会超过 1800 元，和题目不符", "甲户用得超过 $800\\ \\text{m}^3$ 时交得更多，也和题目不符", "$\\therefore 500<x<800$，甲户用到第二阶梯，没有用到第三阶梯", "前 $400\\ \\text{m}^3$ 每立方米 1.5 元，超过的 $(x-400)\\ \\text{m}^3$ 每立方米 3 元", "甲户的费用是 $[1.5\\times400+3(x-400)]$ 元"], why: "只知道甲户超过 500，还不能确定甲户有没有超过 800，所以用总费用 1800 元来判断。" },
     { title: "列方程", work: ["甲户的费用 $+$ 乙户的费用 $=1800$", "$1.5\\times400+3(x-400)+1.5(1000-x)=1800$"], why: "题目给了两户一共交的钱，这就是等量关系。" }],
   crux: 2, end: [3, "$1.5\\times400+3(x-400)+1.5(1000-x)=1800$"],
-  check: "解这个方程：去括号，得 $600+3x-1200+1500-1.5x=1800$；合并、移项，得 $1.5x=900$；$x=600$。600 在 500 和 800 之间，和前面的判断相符。",
+  check: "解这个方程：去括号，得 $600+3x-1200+1500-1.5x=1800$；合并同类项，得 $1.5x+900=1800$；移项，得 $1.5x=900$；两边都除以 1.5，得 $x=600$。600 在 500 和 800 之间，和前面的判断相符。",
   options: [
     { key: "A", correct: false, reason: "甲户的气全按 1.5 元算，漏了超过 400 的部分要按 3 元算；乙户的气又错按 3 元算。" },
     { key: "B", correct: false, reason: "甲户前 400 立方米的钱没有算，超过 400 的部分错按 1.5 元算；乙户的气错按 3 元算。" },
     { key: "C", correct: true, reason: "三部分依次是甲户前 400 立方米的钱、甲户超过 400 立方米部分的钱、乙户的钱。" },
-    { key: "D", correct: false, reason: "$(x-400)$ 立方米的气按两种价格算了两次，还用了第三阶梯的 5 元；甲户没有用到第三阶梯。" }],
+    { key: "D", correct: false, reason: "$(x-400)$ 立方米的气按两种价格算了两次，还用了第三阶梯的 5 元，可是甲户没有用到第三阶梯；乙户的气又错按 3 元算。" }],
   pitfalls: ["把乙户的第一阶梯上限也当成 400，没有看表格右边的补充说明。乙户 4 人，上限是 500。", "把甲户的 $x$ 立方米全部乘 3。只有超过 400 的部分才按 3 元算。"],
   summary: "分段计费的题，先判断每一户用到第几段，再一段一段列出费用，最后用总费用列方程。" },
 
@@ -181,10 +181,10 @@
   idea: "直接数黑点不容易看出规律。先数黑白点一共有多少个，再数白点有多少个，相减得到黑点数。",
   steps: [
     { title: "找总点数的规律", work: ["图形②：3 行 3 列，共 $3\\times3=9$（个）", "图形③：4 行 5 列，共 $4\\times5=20$（个）", "图形④：5 行 7 列，共 $5\\times7=35$（个）", "行数比序号多 1，列数比序号的 2 倍少 1", "第 $n$ 个图形有 $(n+1)$ 行、$(2n-1)$ 列，共 $(n+1)(2n-1)$ 个点"], why: "黑点围着白点排，合在一起是长方形，长方形的点数用行数乘列数就能算。" },
-    { title: "找白点的规律", work: ["图形②：白点 1 个", "图形③：白点 $1+2=3$（个）", "图形④：白点 $1+2+3=6$（个）", "第 $n$ 个图形的白点数，是从 1 开始依次加到 $(n-1)$", "图形③：黑点 $20-3=17$（个），和题目相同"], why: "白点从上往下一行比一行多 1 个，所以是连续整数相加。" },
+    { title: "找白点的规律", work: ["图形②：白点 1 个", "图形③：白点 $1+2=3$（个）", "图形④：白点 $1+2+3=6$（个）", "第 $n$ 个图形的白点数，是从 1 开始依次加到 $(n-1)$（图形①没有白点）", "图形③：黑点 $20-3=17$（个），和题目相同"], why: "白点从上往下一行比一行多 1 个，所以是连续整数相加。" },
     { title: "算图形⑩", work: ["把 $n=10$ 代入：有 $10+1=11$（行）、$2\\times10-1=19$（列）", "总点数：$11\\times19=209$（个）", "白点：$1+2+3+4+5+6+7+8+9=45$（个）", "黑点：$209-45=164$（个）"], why: "序号是 10，白点加到 9 为止。" }],
   crux: 1, end: [3, "黑点：$209-45=164$（个）"],
-  check: "从图形①到图形④，黑点数是 2、8、17、29，依次多 6、9、12，每次多的数又增加 3。照这样加到图形⑩：$2+6+9+12+15+18+21+24+27+30=164$，结果相同。",
+  check: "从图形①到图形④，黑点数是 2、8、17、29（图形④：$35-6=29$），依次多 6、9、12，每次多的数又增加 3。照这样加到图形⑩：$2+6+9+12+15+18+21+24+27+30=164$，结果相同。",
   options: [
     { key: "A", correct: false, reason: "黑点是 161 个时，白点要有 $209-161=48$（个），可是 1 加到 9 只有 45。" },
     { key: "B", correct: false, reason: "黑点是 162 个时，白点要有 $209-162=47$（个），也不是 45。" },
@@ -221,7 +221,7 @@
     { q: "同类项", m: "两个单项式里 $a$ 的指数相同，$b$ 的指数也相同。", at: [[1, "$\\because$ 两个单项式是同类项（已知）"]] },
     { q: "9baᵐ⁺ⁿ", m: "$b$ 的右上角没有写指数，指数是 1；$a$ 的指数是 $m+n$。", at: [[1, "$9ba^{m+n}$ 中 $b$ 的指数是 1"], [2, "$9ba^{m+n}$ 中 $a$ 的指数是 $m+n$"]] },
     { q: "-3a²⁰²⁵bⁿ⁺²", m: "$a$ 的指数是 2025，$b$ 的指数是 $n+2$。", at: [[1, "$-3a^{2025}b^{n+2}$ 中 $b$ 的指数是 $n+2$"], [2, "$-3a^{2025}b^{n+2}$ 中 $a$ 的指数是 2025"]] },
-    { goal: true, q: "mⁿ", m: "$n$ 是负数，要用负整数指数幂来算。" }],
+    { goal: true, q: "mⁿ", m: "先求出 $m$ 和 $n$。后面会求出 $n=-1$，指数是负数，要用负整数指数幂来算。" }],
   knowledge: [
     { name: "同类项", content: "所含字母相同，并且相同字母的指数也相同的项，叫做同类项。和系数、字母的先后顺序无关。" },
     { name: "负整数指数幂", content: "$a^{-p}=\\dfrac{1}{a^p}$（$a\\ne0$，$p$ 是正整数）。指数是负数时用。" }],
@@ -254,7 +254,7 @@
 "15": { answer: "10",
   keys: [
     { q: "两个正方形", m: "正方形四条边相等，四个角都是直角，所以可以只用两个字母表示所有的边。", at: [[1, "设小正方形 $ABCD$ 的边长为 $a$，大正方形 $CEFG$ 的边长为 $b$"]] },
-    { q: "阴影部分的面积之和是 17", m: "写出两个阴影三角形的面积，相加等于 17，得到 $a$、$b$ 的一个等式。", at: [[3, "$\\because$ 阴影部分的面积之和是 17（已知）"]] },
+    { q: "阴影部分的面积之和是 17", m: "写出两个阴影三角形（$\\triangle ABD$ 和 $\\triangle DGF$）的面积，相加等于 17，得到 $a$、$b$ 的一个等式。", at: [[3, "$\\because$ 阴影部分的面积之和是 17（已知）"]] },
     { q: "△DCE 的面积为 11", m: "$\\triangle DCE$ 的两条直角边是 $a$ 和 $b$，由面积能求出 $ab$。", at: [[2, "$\\therefore\\dfrac{1}{2}ab=11$（$\\triangle DCE$ 的面积是 11）"]] },
     { goal: true, q: "线段 BE 的长度", m: "$BE=BC+CE=a+b$，所以要求的是 $a+b$。" }],
   knowledge: [{ name: "完全平方公式", content: "$(a+b)^2=a^2+2ab+b^2$。知道 $a^2+b^2$ 和 $ab$，就能求出 $a+b$。" }],
@@ -279,7 +279,7 @@
     { name: "同底数幂的乘法和除法", content: "$a^m\\cdot a^n=a^{m+n}$；$a^m\\div a^n=a^{m-n}$（$a\\ne0$）。底数相同时用，乘法指数相加，除法指数相减。" }],
   idea: "第 (1) 题先把三个数分别算出来，再相加。第 (2) 题先算乘和除，再合并同类项。",
   steps: [
-    { title: "(1) 分别算出三个数", work: ["$(\\pi-3)^0=1$（不等于 0 的数的 0 次幂等于 1）", "$\\left(\\dfrac{1}{4}\\right)^{-1}=4$（$\\dfrac{1}{4}$ 的倒数是 4）", "$|-15|=15$（负数的绝对值等于这个负数的相反数）"], why: "三个数用的法则不同，一个一个算不容易错。" },
+    { title: "(1) 分别算出三个数", work: ["$(\\pi-3)^0=1$（$\\pi-3\\ne0$，不等于 0 的数的 0 次幂等于 1）", "$\\left(\\dfrac{1}{4}\\right)^{-1}=4$（$\\dfrac{1}{4}$ 的倒数是 4）", "$|-15|=15$（负数的绝对值等于这个负数的相反数）"], why: "三个数用的法则不同，一个一个算不容易错。" },
     { title: "(1) 相加", work: ["原式 $=1+4+15$", "$=20$"], why: "三个数都已经算成整数，直接相加。" },
     { title: "(2) 先算乘和除", work: ["$x^2\\cdot x^4=x^{2+4}=x^6$（同底数幂相乘，指数相加）", "$x^8\\div x^2=x^{8-2}=x^6$（同底数幂相除，指数相减）"], why: "有加有乘除时，先算乘除。" },
     { title: "(2) 再合并同类项", work: ["原式 $=x^6+x^6$", "$=2x^6$（合并同类项，系数 $1+1=2$，指数不变）"], why: "两个结果都是 $x^6$，是同类项，可以合并。" }],
@@ -368,7 +368,7 @@
     { title: "(2) 用面积的差列方程", work: ["扩建后的面积 $-$ 原面积 $=400$", "原面积是 $3a\\cdot2a=6a^2$（平方米）", "$(6a^2+10ax+4x^2)-6a^2=400$", "合并同类项，得 $10ax+4x^2=400$"], why: "“大了 400 平方米”说的是两个面积的差。相减后 $6a^2$ 消掉，方程就简单了。" },
     { title: "(2) 代入 $x=4$，求 $a$", work: ["把 $x=4$ 代入，得 $10a\\times4+4\\times4^2=400$", "计算，得 $40a+64=400$", "移项，得 $40a=400-64$", "合并同类项，得 $40a=336$", "系数化为 1，得 $a=8.4$（两边都除以 40）"], why: "$x$ 换成 4 以后，只剩 $a$ 一个未知数，是一元一次方程。" }],
   crux: 1, end: [4, "$a=8.4$"],
-  check: "$a=8.4$ 时，原来的长是 $3\\times8.4=25.2$（米），宽是 $2\\times8.4=16.8$（米）；扩建后长 33.2 米，宽 24.8 米。$33.2\\times24.8-25.2\\times16.8=400$（平方米），和题目相符。",
+  check: "$a=8.4$ 时，原来的长是 $3\\times8.4=25.2$（米），宽是 $2\\times8.4=16.8$（米）；长和宽都要加 $2\\times4=8$（米），扩建后长 $25.2+8=33.2$（米），宽 $16.8+8=24.8$（米）。$33.2\\times24.8-25.2\\times16.8=400$（平方米），和题目相符。",
   pitfalls: ["长和宽都只加一个 $x$，写成 $(3a+x)(2a+x)$。图上左右两边都扩了，上下两边也都扩了，要加 $2x$。", "把“大了 400”理解成扩建后的面积等于 400，方程就列错了。"],
   summary: "四周都向外扩时，长和宽都要加两份；说面积大了多少，就用两个面积相减列方程。" },
 
@@ -416,7 +416,7 @@
     { q: "90° 角（∠AOB）", m: "$\\angle AOB$ 是三角板的直角，转到哪里都是 $90^\\circ$。", at: [[1, "$\\because\\angle AOB=90^\\circ$，$\\angle COD=30^\\circ$（三角板的角）"], [3, "$\\angle BOD=\\angle AOB-\\angle AOD=90^\\circ-75^\\circ=15^\\circ$"], [4, "从 $OA$ 经过 $OB$ 转到 $OD$，一共是 $\\angle AOB+\\angle BOD=90^\\circ+\\angle BOD$"]] },
     { q: "30° 角（∠COD）", m: "三角板 $COD$ 不动，$\\angle COD$ 一直是 $30^\\circ$，所以 $\\angle MOD$ 一直是 $150^\\circ$。", at: [[2, "$\\angle MOD=180^\\circ-\\angle COD=180^\\circ-30^\\circ=150^\\circ$（$\\angle MOC$ 是平角）"], [4, "$\\angle BOC=\\angle BOD+\\angle COD=\\angle BOD+30^\\circ$（$OD$ 在 $OB$ 和 $OC$ 之间）"]] },
     { q: "射线 OA 平分 ∠MOD", m: "$\\angle AOD$ 是 $\\angle MOD$ 的一半。", at: [[2, "$\\because OA$ 平分 $\\angle MOD$（已知）"]] },
-    { q: "旋转一周", m: "$OA$ 会转到直线 $MN$ 的下方，图 3 只画了一种情况，要想到还有另一种。", at: [[6, "这时 $OA$ 转到了直线 $MN$ 的下方（图解 3）"]] },
+    { q: "旋转一周", m: "$OB$ 在 $\\angle MOD$ 内部时，可以离 $OD$ 近，也可以离 $OM$ 近。图 3 只画了离 $OD$ 近的情况，还要考虑 $\\angle BOD$ 大于 $90^\\circ$ 的情况。", at: [[6, "旋转一周时，$OB$ 还会转到离 $OM$ 近的位置，使 $\\angle BOD>90^\\circ$（图解 3）"]] },
     { q: "线段 OB 在 ∠MOD 内部", m: "$OB$ 在 $OM$ 和 $OD$ 之间，所以 $\\angle BOC$ 等于 $\\angle BOD$ 加 $30^\\circ$。", at: [[4, "$\\because OB$ 在 $\\angle MOD$ 内部（已知）"]] },
     { goal: true, q: "∠AOD 和 ∠BOC 的数量关系", m: "把两个角都用 $\\angle BOD$ 表示，再相减或相加，让 $\\angle BOD$ 消掉。" }],
   knowledge: [
@@ -427,16 +427,16 @@
   steps: [
     { title: "(1) 求 $\\angle BOD$", work: ["$\\because\\angle AOB=90^\\circ$，$\\angle COD=30^\\circ$（三角板的角）", "$\\therefore\\angle BOD=180^\\circ-90^\\circ-30^\\circ=60^\\circ$（$\\angle AOC$ 是平角）"], why: "$OA$ 和 $OC$ 在同一条直线上，$\\angle AOB$、$\\angle BOD$、$\\angle COD$ 拼成一个平角。" },
     { title: "(2) ① 求 $\\angle AOD$", work: ["$\\angle MOD=180^\\circ-\\angle COD=180^\\circ-30^\\circ=150^\\circ$（$\\angle MOC$ 是平角）", "$\\because OA$ 平分 $\\angle MOD$（已知）", "$\\therefore\\angle AOD=\\dfrac{1}{2}\\angle MOD=\\dfrac{1}{2}\\times150^\\circ=75^\\circ$（角平分线的定义）"], why: "看到“平分 $\\angle MOD$”，先求 $\\angle MOD$，再取一半。" },
-    { title: "(2) ① 求 $\\angle BOC$", work: ["$\\angle BOD=\\angle AOB-\\angle AOD=90^\\circ-75^\\circ=15^\\circ$", "$\\angle BOC=\\angle COD-\\angle BOD=30^\\circ-15^\\circ=15^\\circ$（$OB$ 在 $\\angle COD$ 内部，见图解 1）"], why: "$\\angle AOB$ 是 $90^\\circ$，比 $\\angle AOD$ 大，所以 $OB$ 越过了 $OD$，落在 $OD$ 和 $OC$ 之间。" },
-    { title: "(2) ② 用 $\\angle BOD$ 表示 $\\angle BOC$，弄清为什么分两种情况", work: ["$\\because OB$ 在 $\\angle MOD$ 内部（已知）", "$\\angle BOC=\\angle BOD+\\angle COD=\\angle BOD+30^\\circ$（$OD$ 在 $OB$ 和 $OC$ 之间）", "从 $OA$ 经过 $OB$ 转到 $OD$，一共是 $\\angle AOB+\\angle BOD=90^\\circ+\\angle BOD$", "$\\angle BOD\\le90^\\circ$ 时，$90^\\circ+\\angle BOD$ 不超过 $180^\\circ$，就是 $\\angle AOD$", "$\\angle BOD>90^\\circ$ 时，$90^\\circ+\\angle BOD$ 超过 $180^\\circ$，$\\angle AOD$ 要用 $360^\\circ$ 去减"], why: "$\\angle AOD$ 和 $\\angle BOC$ 都随着 $OB$ 变，而且都和 $\\angle BOD$ 有关，所以用 $\\angle BOD$ 把两个角联系起来。" },
+    { title: "(2) ① 求 $\\angle BOC$", work: ["$\\angle BOD=\\angle AOB-\\angle AOD=90^\\circ-75^\\circ=15^\\circ$", "$\\angle BOC=\\angle COD-\\angle BOD=30^\\circ-15^\\circ=15^\\circ$（$OB$ 在 $\\angle COD$ 内部，见图解 1）"], why: "$\\angle AOB$ 是 $90^\\circ$，$\\angle AOD$ 只有 $75^\\circ$，所以从 $OA$ 转到 $OB$ 要越过 $OD$，$OB$ 落在 $OD$ 和 $OC$ 之间。" },
+    { title: "(2) ② 用 $\\angle BOD$ 表示 $\\angle BOC$，弄清为什么分两种情况", work: ["$\\because OB$ 在 $\\angle MOD$ 内部（已知）", "$\\angle BOC=\\angle BOD+\\angle COD=\\angle BOD+30^\\circ$（$OD$ 在 $OB$ 和 $OC$ 之间）", "从 $OA$ 经过 $OB$ 转到 $OD$，一共是 $\\angle AOB+\\angle BOD=90^\\circ+\\angle BOD$（$OA$ 和 $OD$ 在 $OB$ 的两侧）", "$\\angle BOD\\le90^\\circ$ 时，$90^\\circ+\\angle BOD$ 不超过 $180^\\circ$，就是 $\\angle AOD$", "$\\angle BOD>90^\\circ$ 时，$90^\\circ+\\angle BOD$ 超过 $180^\\circ$，$\\angle AOD$ 要用 $360^\\circ$ 去减"], why: "$\\angle AOD$ 和 $\\angle BOC$ 都随着 $OB$ 变，而且都和 $\\angle BOD$ 有关，所以用 $\\angle BOD$ 把两个角联系起来。" },
     { title: "(2) ② 情况一：$\\angle BOD\\le90^\\circ$", work: ["$\\angle AOD=90^\\circ+\\angle BOD$（图解 2）", "$\\angle AOD-\\angle BOC=(90^\\circ+\\angle BOD)-(\\angle BOD+30^\\circ)$", "$\\therefore\\angle AOD-\\angle BOC=60^\\circ$"], why: "两个式子里都是“加 $\\angle BOD$”，相减就能消掉。" },
-    { title: "(2) ② 情况二：$\\angle BOD>90^\\circ$", work: ["这时 $OA$ 转到了直线 $MN$ 的下方（图解 3）", "$\\angle AOD=360^\\circ-(90^\\circ+\\angle BOD)=270^\\circ-\\angle BOD$", "$\\angle AOD+\\angle BOC=(270^\\circ-\\angle BOD)+(\\angle BOD+30^\\circ)$", "$\\therefore\\angle AOD+\\angle BOC=300^\\circ$", "综上，$\\angle AOD-\\angle BOC=60^\\circ$ 或 $\\angle AOD+\\angle BOC=300^\\circ$"], why: "一个式子是“减 $\\angle BOD$”，另一个是“加 $\\angle BOD$”，相加就能消掉。" }],
+    { title: "(2) ② 情况二：$\\angle BOD>90^\\circ$", work: ["旋转一周时，$OB$ 还会转到离 $OM$ 近的位置，使 $\\angle BOD>90^\\circ$（图解 3）", "$\\angle AOD=360^\\circ-(90^\\circ+\\angle BOD)=270^\\circ-\\angle BOD$", "$\\angle AOD+\\angle BOC=(270^\\circ-\\angle BOD)+(\\angle BOD+30^\\circ)$", "$\\therefore\\angle AOD+\\angle BOC=300^\\circ$", "综上，$\\angle AOD-\\angle BOC=60^\\circ$ 或 $\\angle AOD+\\angle BOC=300^\\circ$"], why: "一个式子是“减 $\\angle BOD$”，另一个是“加 $\\angle BOD$”，相加就能消掉。" }],
   crux: 4, end: [6, "$\\angle AOD-\\angle BOC=60^\\circ$ 或 $\\angle AOD+\\angle BOC=300^\\circ$"],
   figures: [
     { svg: "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M175 140 L141 140 A34 34 0 0 1 166.2 107.2 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M141 140 A34 34 0 0 1 166.2 107.2\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 140 L166.2 107.2 A34 34 0 0 1 204.4 123 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M166.2 107.2 A34 34 0 0 1 204.4 123\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 140 L250.3 119.8 A78 78 0 0 1 253 140 Z\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><path d=\"M250.3 119.8 A78 78 0 0 1 253 140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"133.7\" y=\"112.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#e11d48\">75°</text><text x=\"194.9\" y=\"96.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#e11d48\">75°</text><text x=\"288\" y=\"133.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">15°</text><line x1=\"30\" y1=\"140\" x2=\"370\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"322.2\" y2=\"55\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"322.2\" y1=\"55\" x2=\"322.2\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"149.1\" y2=\"43.4\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"175\" y1=\"140\" x2=\"271.6\" y2=\"114.1\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"149.1\" y1=\"43.4\" x2=\"271.6\" y2=\"114.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M313.2 140 L313.2 131 L322.2 131\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M172.7 131.3 L181.4 129 L183.7 137.7\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"145.2\" y=\"34.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"290.1\" y=\"109.7\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"334.2\" y=\"55.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"322.2\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"175\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"18\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"384\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text></svg>", caption: "图解 1：(2) ① $OA$ 平分 $\\angle MOD$", legend: [{ color: "#e11d48", style: "fill", label: "$\\angle MOA=\\angle AOD=75^\\circ$" }, { color: "#2563eb", style: "fill", label: "$\\angle BOC=15^\\circ$" }] },
     { svg: "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M175 140 L147.8 127.3 A30 30 0 0 1 201 125 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M147.8 127.3 A30 30 0 0 1 201 125\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 140 L196.1 94.7 A50 50 0 0 1 225 140 Z\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><path d=\"M196.1 94.7 A50 50 0 0 1 225 140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M175 140 L206.3 72.9 A74 74 0 0 1 239.1 103 Z\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><path d=\"M206.3 72.9 A74 74 0 0 1 239.1 103\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"140\" x2=\"370\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"322.2\" y2=\"55\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"322.2\" y1=\"55\" x2=\"322.2\" y2=\"140\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"140\" x2=\"84.4\" y2=\"97.7\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"175\" y1=\"140\" x2=\"217.3\" y2=\"49.4\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"84.4\" y1=\"97.7\" x2=\"217.3\" y2=\"49.4\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M313.2 140 L313.2 131 L322.2 131\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M166.8 136.2 L170.6 128 L178.8 131.8\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"70.8\" y=\"96.8\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"223.6\" y=\"41.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"334.2\" y=\"55.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"322.2\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"175\" y=\"161.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"18\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"384\" y=\"145.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text></svg>", caption: "图解 2：(2) ② 情况一，$\\angle BOD\\le90^\\circ$", legend: [{ color: "#e11d48", style: "fill", label: "$\\angle AOD$" }, { color: "#2563eb", style: "fill", label: "$\\angle BOC$" }, { color: "#16a34a", style: "fill", label: "$\\angle BOD$" }] },
     { svg: "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M175 125 L199.2 111 A28 28 0 0 1 158.9 147.9 Z\" fill=\"#e11d48\" fill-opacity=\"0.12\"/><path d=\"M199.2 111 A28 28 0 0 1 158.9 147.9\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M175 125 L137.3 98.6 A46 46 0 0 1 221 125 Z\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><path d=\"M137.3 98.6 A46 46 0 0 1 221 125\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M175 125 L120.9 87.1 A66 66 0 0 1 232.2 92 Z\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><path d=\"M120.9 87.1 A66 66 0 0 1 232.2 92\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"125\" x2=\"370\" y2=\"125\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"125\" x2=\"322.2\" y2=\"40\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"322.2\" y1=\"40\" x2=\"322.2\" y2=\"125\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"125\" x2=\"117.6\" y2=\"206.9\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"175\" y1=\"125\" x2=\"93.1\" y2=\"67.6\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><line x1=\"117.6\" y1=\"206.9\" x2=\"93.1\" y2=\"67.6\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M313.2 125 L313.2 116 L322.2 116\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><path d=\"M169.8 132.4 L162.5 127.2 L167.6 119.8\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.2\"/><text x=\"109\" y=\"224.6\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"80.8\" y=\"64.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"334.2\" y=\"40.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"322.2\" y=\"146.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"179\" y=\"174.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">O</text><text x=\"18\" y=\"130.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">M</text><text x=\"384\" y=\"130.4\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">N</text></svg>", caption: "图解 3：(2) ② 情况二，$\\angle BOD>90^\\circ$", legend: [{ color: "#e11d48", style: "fill", label: "$\\angle AOD$（不经过 $OB$ 的那一侧）" }, { color: "#2563eb", style: "fill", label: "$\\angle BOC$" }, { color: "#16a34a", style: "fill", label: "$\\angle BOD$" }] }],
-  pitfalls: ["② 只照着图 3 写出 $\\angle AOD-\\angle BOC=60^\\circ$，漏掉 $OA$ 转到直线 $MN$ 下方的情况。", "情况二还写 $\\angle AOD=90^\\circ+\\angle BOD$，得到的度数超过 $180^\\circ$。这时 $\\angle AOD$ 要用 $360^\\circ$ 减去 $90^\\circ+\\angle BOD$。"],
+  pitfalls: ["② 只照着图 3 写出 $\\angle AOD-\\angle BOC=60^\\circ$，漏掉 $\\angle BOD>90^\\circ$ 的情况（图解 3）。", "情况二还写 $\\angle AOD=90^\\circ+\\angle BOD$，得到的度数超过 $180^\\circ$。这时 $\\angle AOD$ 要用 $360^\\circ$ 减去 $90^\\circ+\\angle BOD$。"],
   summary: "旋转中两个角都在变时，把两个角都用同一个角表示，再相加或相减消掉它；转一周的题要检查角会不会超过 $180^\\circ$。" },
 
 "25": { answer: "(1) 是；(2) $t=3$ 或 $t=4.5$ 或 $t=6$；(3) 点 $C$ 是线段 $BM$ 的“二倍点”，理由见步骤",
@@ -454,8 +454,8 @@
   steps: [
     { title: "(1) 用定义判断中点", work: ["$\\because$ 点 $P$ 是线段 $AB$ 的中点（已知）", "$\\therefore AB=2AP$（线段中点的定义）", "$\\therefore$ 点 $P$ 是线段 $AB$ 的“二倍点”（“二倍点”的定义）"], why: "只要找到一条线段是另一条的两倍，就符合定义。" },
     { title: "(2) 写出 $AP$、$BP$，列出三种情况", work: ["$AP=2t$，$BP=AB-AP=18-2t$", "可能是 $AB=2AP$（这时 $P$ 是中点，也有 $AB=2BP$）、$AP=2BP$、$BP=2AP$ 三种情况", "$AP$ 和 $BP$ 都不会比 $AB$ 长，所以不会是 $AB$ 的两倍"], why: "定义只说“有一条是另一条的两倍”，没有指明是哪一条，所以要把可能的情况一一列出来。" },
-    { title: "(2) 分别列方程求 $t$", work: ["情况一：$AB=2AP$，得 $18=2\\times2t$，即 $4t=18$，$t=4.5$", "情况二：$AP=2BP$，得 $2t=2(18-2t)$", "去括号，得 $2t=36-4t$；移项、合并，得 $6t=36$；$t=6$", "情况三：$BP=2AP$，得 $18-2t=2\\times2t$", "移项、合并，得 $6t=18$；$t=3$", "点 $P$ 走完 $AB$ 要 $18\\div2=9$（秒），3、4.5、6 都不超过 9", "$\\therefore$ 当 $t=3$ 或 $t=4.5$ 或 $t=6$ 时，点 $P$ 是线段 $AB$ 的“二倍点”"], why: "每种情况都是一个等式，把 $2t$ 和 $18-2t$ 代进去，就成了只含 $t$ 的方程。" },
-    { title: "(3) 由 $PB<AP$ 得到 $AP=2BP$", work: ["$\\because PB<AP$（已知）", "$\\therefore$ 点 $P$ 不是 $AB$ 的中点，$AB$ 不等于 $2AP$，也不等于 $2BP$", "$PB$ 比 $AP$ 短，所以 $BP$ 也不等于 $2AP$", "$\\therefore AP=2BP$（点 $P$ 是线段 $AB$ 的“二倍点”）", "设 $BP=a$，则 $AP=2a$"], why: "第 (2) 问已经列出三种情况，用 $PB<AP$ 去掉不符合的两种。" },
+    { title: "(2) 分别列方程求 $t$", work: ["情况一：$AB=2AP$，得 $18=2\\times2t$", "化简，得 $4t=18$", "系数化为 1，得 $t=4.5$（两边都除以 4）", "情况二：$AP=2BP$，得 $2t=2(18-2t)$", "去括号，得 $2t=36-4t$", "移项，得 $2t+4t=36$", "合并同类项，得 $6t=36$", "系数化为 1，得 $t=6$（两边都除以 6）", "情况三：$BP=2AP$，得 $18-2t=2\\times2t$", "化简，得 $18-2t=4t$", "移项，得 $-2t-4t=-18$", "合并同类项，得 $-6t=-18$", "系数化为 1，得 $t=3$（两边都除以 $-6$）", "点 $P$ 走完 $AB$ 要 $18\\div2=9$（秒），3、4.5、6 都不超过 9", "$\\therefore$ 当 $t=3$ 或 $t=4.5$ 或 $t=6$ 时，点 $P$ 是线段 $AB$ 的“二倍点”"], why: "每种情况都是一个等式，把 $2t$ 和 $18-2t$ 代进去，就成了只含 $t$ 的方程。" },
+    { title: "(3) 由 $PB<AP$ 得到 $AP=2BP$", work: ["$\\because PB<AP$（已知）", "$\\therefore$ 点 $P$ 不是 $AB$ 的中点，$AB$ 不等于 $2AP$，也不等于 $2BP$", "$PB$ 比 $AP$ 短，所以 $BP$ 也不等于 $2AP$", "$\\therefore AP=2BP$（已知点 $P$ 是线段 $AB$ 的“二倍点”，三种情况只剩这一种）", "设 $BP=a$，则 $AP=2a$"], why: "第 (2) 问已经列出三种情况，用 $PB<AP$ 去掉不符合的两种。" },
     { title: "(3) 把等式里的线段拆开", work: ["$PC=BP+BC=a+BC$（点 $B$ 在 $P$、$C$ 之间）", "$AM=AP+BP+BM=2a+a+BM=3a+BM$", "$AM-BP=3a+BM-a=2a+BM$", "$\\because 2PC=AM-BP$（已知）", "$\\therefore 2(a+BC)=2a+BM$", "去括号，得 $2a+2BC=2a+BM$", "两边都减去 $2a$，得 $2BC=BM$", "$\\therefore$ 点 $C$ 是线段 $BM$ 的“二倍点”（$BM$ 是 $BC$ 的两倍）"], why: "要判断 $C$ 是不是 $BM$ 的“二倍点”，就要找 $BC$ 和 $BM$ 的关系，所以把 $PC$、$AM$ 都拆成含 $BC$、$BM$ 的式子。" }],
   crux: 2, end: [5, "$\\therefore$ 点 $C$ 是线段 $BM$ 的“二倍点”"],
   check: "第 (2) 问代回去看：$t=3$ 时 $AP=6$、$BP=12$，$BP$ 是 $AP$ 的两倍；$t=4.5$ 时 $AP=9$、$AB=18$，$AB$ 是 $AP$ 的两倍；$t=6$ 时 $AP=12$、$BP=6$，$AP$ 是 $BP$ 的两倍。",
