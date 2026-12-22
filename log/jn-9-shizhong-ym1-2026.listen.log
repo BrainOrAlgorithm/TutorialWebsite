@@ -1,0 +1,17 @@
+jn-9-shizhong-ym1-2026: 298 clips, 285 pass at once
+  seed 1: 13 tried, 1 now pass
+  seed 2: 12 tried, 0 now pass
+  seed 3: 12 tried, 0 now pass
+LISTEN jn-9-shizhong-ym1-2026: clips 298 first 285 other seed 1 left 12
+LEFT s 024e50f3 | The dining car serves 140 kinds of Shandong food, like Zibo barbecue and Tai'an tofu. | The dining car serves 140 kinds of Shandong food, like Zippo BBQ and Taian Tofu. / The dining car serves 140 kinds of Shandong food, like zibo barbecue and tayon tofu. | 0.014 []
+LEFT s dd1b3c3a | I heard something being set on the table in front of me. | I heard something being said on the table in front of me. / I heard something being said on the table in front of me. | 0.027 []
+LEFT s 5fc5afdc | 'Sarah Smith,' the bumps spelled out. | Sarah Smith, the bump spelled out. / Sarah Smith, The Bump Spelled Out. | 0.045 []
+LEFT s cbb8952a | According to Omdia, about 13,000 humanoid robots were shipped worldwide in 2025. | According to Amdia, about 13,000 humanoid robots were shipped worldwide in 2025. / According to Amdia, about 13,000 humanoid robots were shipped worldwide in 2025. | 0.013 []
+LEFT s 4a3aac50 | Then, he began using a special recording device called a PUC. | Then, he began using a special recording device called a puck. / Then, he began using a special recording device called a puck. | 0.111 []
+LEFT s 3fb1257c | Bird Weather gets data from PUCs all over the world. | Bird weather gets data from pucks all over the world. / Birdweather gets data from pucks all over the world. | 0.122 []
+LEFT s 1e100bc5 | Completing the Dialogue · 2026 Qilu Spring Auto Show. | Completing the Dialogue, 2026, Chilu Spring Auto Show. / Completing the Dialog, 2026 Cheeloo Spring Auto Show. | 0.043 []
+LEFT s 4e358e58 | Michael: Hey, William! Are you going to the 2026 Qilu Spring Auto Show? I'm a big fan of new cars and high technology. | Michael, hey, William, are you going to the 2026 Chilu Spring Auto Show? I'm a big fan of new cars and high technology. / Michael, hey, William, are you going to the 2026 Cheeloo Spring Auto Show? I'm a big fan of new cars and high technology. | 0.024 []
+LEFT s 0fc36d5d | William: Sure! When is it held? | William Shure. When is it held? / William Shor. When is it held? | 0.05 []
+LEFT s f856e981 | And the monarch butterflies, they had never forgotten. | and the monarch butterflies they had never forgot. / and the monarch butterflies they had never forgot. | 0.027 []
+LEFT s 646c3252 | Long ago, two kind Aoyus helped a young man in danger cross the sea. | Long ago, two kind auus helped a young man in danger cross the sea. / Long ago, two kind au yous helped a young man in danger cross the sea. | 0.089 []
+LEFT s 83d8244c | This is where the Chinese saying "Du Zhan Ao Tou" comes from. | This is where the Chinese saying, Do John Outo, comes from. / This is where the Chinese saying, du jon ao tou, comes from. | 0.057 []
